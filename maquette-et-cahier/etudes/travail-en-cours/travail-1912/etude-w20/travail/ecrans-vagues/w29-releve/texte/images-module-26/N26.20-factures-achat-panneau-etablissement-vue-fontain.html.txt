@@ -1,0 +1,170 @@
+Factures d'achat · L. Fontaine · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Factures d'achat » du panneau de l'établissement, vue par L. Fontaine, administrateur : la liste de l'établissement de la session, avec les gestes que ce compte a (ecrans.md l. 73).
+Ajout · même écran que pour le responsable de l'établissement : le menu de L. Fontaine est celui de l'établissement de la session, et la liste en est lue sans rien montrer d'un autre établissement (ecrans.md l. 73).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Nouvelle facture d'achat N
+Factures d'achat 5 4 211,76 € validés
+À valider 1 276,91 € en brouillon
+Pièce manquante 1 La facture du fournisseur est à joindre
+Ce mois-ci 0,00 € 0 facture
+Dédouanement à compléter 1 Déclaration en douane à joindre
+TVA étrangère à régulariser 1 TVA d'un autre pays facturée
+TVA à vérifier 1 Écart au-delà des tolérances
+Facture à recevoir 1 Le bon de livraison est là, pas la facture
+Statut
+Tous
+Brouillon
+Validée
+Pièce du fournisseur manquante
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Source
+Toutes
+Saisie manuelle
+Récupérée automatiquement (API)
+Créée par le livre de police
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Nature
+Toutes
+France
+Acquisition UE
+Importation
+Monaco
+Refusée ou contestée
+Toutes
+Refusée
+Contestée
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Fournisseur ↕
+N° fournisseur ↕
+Statut ↕
+TTC ↕
+Date facture ↕
+Actions
+Brouillon
+SCI Oberkampf
+F24282
+Brouillon
+276,91 €
+29/11/2027
+ACH-MTR-2027-000093
+Accessoires Pro Distribution
+EI-93810
+Validée TVA à vérifier
+719,82 €
+20/11/2027
+ACH-MTR-2027-000092
+Distrimobile France
+BL-4471
+Validée Facture à recevoir
+2 143,97 €
+01/12/2027
+ACH-MTR-2027-000091
+Importation · USD
+Shenzhen Accessoires Ltd
+SZ-271105
+Validée Dédouanement à compléter
+2 087,32 €
+05/11/2027
+ACH-MTR-2027-000090
+Acquisition UE · EUR
+Mobilteile Großhandel GmbH
+GM-DE-78110
+Validée TVA étrangère à régulariser
+385,56 €
+10/11/2027
+ACH-MTR-2027-000089
+Reconditionneur Atlantique
+F63759
+Validée
+2 143,97 €
+22/11/2027
+ACH-MTR-2027-000088
+Acquisition UE · EUR
+Mobilteile Großhandel GmbH
+F93283
+Validée Pièce manquante
+1 111,94 €
+13/11/2027
+ACH-MTR-2027-000087
+Récupérée par API
+Accessoires Pro Distribution
+EI-92276
+Validée
+Contestée
+585,49 €
+01/11/2027
+ACH-MTR-2027-000086
+Distrimobile France
+F38467
+Validée
+370,36 €
+18/10/2027
+Affichage de 1 à 5 sur 5 résultats Total TTC : 4 488,67 €
+Par page
+10
+25
+50
+100

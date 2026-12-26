@@ -1,0 +1,35 @@
+W15f : 5 pages ; 0 problèmes ; 8 avertissements ; base c34554af ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 28, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W15)
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-06/N6.5-fiche-d-un-mois-signature-intacte.html (W15f-1) : [light 1280] texte coupé ? SMALL:335>210 | B:201>192 / [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-06/N6.5-fiche-d-un-mois-rupture-trouvee.html (W15f-2) : [light 1280] texte coupé ? SMALL:335>210 | B:201>192 / [dark 1280] texte coupé ? SMALL:335>210 | B:201>192
+  à relire capture : 6 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-06-E6.8-registre-fiche-d-une-ligne.html (W15f-3) : [light 1280] texte coupé ? SMALL:335>210 | B:201>192 | fi-ta:922>920 / [light 390] texte coupé ? fi-ta:360>358 / [light 390] élément hors de l'écran : TABLE | THEAD | TR / [dark 1280] texte coupé ? S…
+  à relire capture : 6 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-06-E6.8-registre-export-xlsx.html (W15f-4) : [light 1280] texte coupé ? SMALL:335>210 | B:201>192 | fi-ta:922>920 / [light 390] texte coupé ? fi-ta:360>358 / [light 390] élément hors de l'écran : TABLE | THEAD | TR / [dark 1280] texte coupé ? S…
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W15) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/etudes/ (3313), maquette-et-cahier/maquette/ (1)
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-1d/images-module-06-E6.8-registre-fiche-d-une-ligne.html · clé SIRET · Document TK-MTR-2027-008192 Empreinte SHA-256 7bbb62135559573378fd2e40ee52fa525c6a8d5226e…
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-1d/images-module-06-E6.8-registre-fiche-d-une-ligne.html · SIREN réel possible · Document TK-MTR-2027-008192 Empreinte SHA-256 7bbb62135559573378fd2e40ee52fa525c6a8d5226e…
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 26 → 28
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 700 : Ajoute `.marque` si elles manquent. [précision de la façon] · N6.5-fiche-d-un-mois-signature-intacte.html
+  hors porte l. 701 : Compte : H. Perrin, responsable de Montreuil · Croix-de-Chavaux, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · N6.5-fiche-d-un-mois-signature-intacte.html
+  hors porte l. 702 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N6.5-fiche-d-un-mois-signature-intacte.html
+  hors porte l. 714 : Ajoute `.marque` si elles manquent. [précision de la façon] · N6.5-fiche-d-un-mois-rupture-trouvee.html
+  hors porte l. 715 : Compte : H. Perrin, comme W15f-1. [compte, scène ou données : la porte ne les vérifie pas] · N6.5-fiche-d-un-mois-rupture-trouvee.html
+  hors porte l. 716 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N6.5-fiche-d-un-mois-rupture-trouvee.html
+  hors porte l. 728 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-06-E6.8-registre-fiche-d-une-ligne.html
+  hors porte l. 729 : Compte : H. Perrin, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · images-module-06-E6.8-registre-fiche-d-une-ligne.html
+  hors porte l. 730 : (la page sous la fenêtre ne change pas) [intitulé de l’écran] · images-module-06-E6.8-registre-fiche-d-une-ligne.html
+  hors porte l. 731 : Fenêtre, juste après la zone principale, dans le balisage de la fenêtre de `images-module-1d/images-module-23-E23.1-fic… [zone principale balisage tête icône corps pied règles CSS déjà] · images-module-06-E6.8-registre-fiche-d-une-ligne.html
+  hors porte l. 733 : Corps, liste des lectures (`<ul class="kv">`), une ligne par lecture, son libellé puis sa valeur, dans cet ordre : « Su… [Corps lectures lecture libellé valeur cet ordre] · images-module-06-E6.8-registre-fiche-d-une-ligne.html
+  hors porte l. 735 : Sous la liste, trois lectures, chacune son libellé (`<p class="fi-desc">`) puis sa valeur entière (`<code class="pg-cod… [trois lectures libellé valeur entière cet ordre] · images-module-06-E6.8-registre-fiche-d-une-ligne.html
+  hors porte l. 747 : Ajoute `.marque` si elles manquent. [précision de la façon] · images-module-06-E6.8-registre-export-xlsx.html
+  hors porte l. 748 : Compte : H. Perrin, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · images-module-06-E6.8-registre-export-xlsx.html
+  hors porte l. 749 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · images-module-06-E6.8-registre-export-xlsx.html
+  hors porte l. 750 : Gestes de l'en-tête, après l'export en CSV : `Exporter le journal (CSV)</button></div></header>` → `Exporter le journal… [l'icône téléchargement l'export CSV] · images-module-06-E6.8-registre-export-xlsx.html
+  hors porte l. 686 (ligne du lot) : Données fixes communes :
+  hors porte l. 687 (ligne du lot) : - société : SAS Mobile Express ; établissement : Montreuil · Croix-de-Chavaux (MTR) ; compte : H. Perrin, responsable de l'établissement ; date du jo…
+  hors porte l. 688 (ligne du lot) : - clôture du mois de novembre 2027 : CLM-MTR-2027-000009, précédente CLM-MTR-2027-000008 ;
+  hors porte l. 689 (ligne du lot) : - ligne du registre : suite « Paiements », n° 8 603, PAIEMENT du 03/12/2027 à 09:07:35, R. Diallo, ticket TK-MTR-2027-008192 ;
+  hors porte l. 690 (ligne du lot) : - empreinte SHA-256 de cette ligne : 7bbb62135559573378fd2e40ee52fa525c6a8d5226eadd57bf266f146c9b4c4f ;
+  hors porte l. 691 (ligne du lot) : - empreinte de la ligne précédente de la suite, n° 8 602 : 264257b0bdea12209373edcee32668725f12731493114c337e6f677616a63efc ;
+  hors porte l. 692 (ligne du lot) : - signature Ed25519 de cette ligne : a4e78b67b3fddda9947f4144c09e18fb8b70675cfcef1999897429df6a6dfb6768bec31733d08331dd84962f3a627d838ae257a83d0422b5…
+  hors porte l. 693 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15f images-module-06 N6.5-fiche-d-un-mois-sign…
+  hors porte l. 694 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W15f.md`, cinq lignes (les quatre pages et la galerie).

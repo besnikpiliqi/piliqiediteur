@@ -1,0 +1,13 @@
+== F21.1-198 fenêtre rachat PAR-041 : pièce « Passeport n° PL5RZVPFE · 18/03/2021 · Préfecture de police de Paris »
+   ligne : PAR-041 07/10 15:50 Smartphone iPhone SE (2022) · 64 Go · rouge IMEI 353912117183201 · Bon état (rayures légères) 120,00 € Virement Bon signé DAVID Amine Particulier 94 avenue de Paris, 94300 Vincennes Passeport n° PL5RZVPFE · 18/03/2021 · Préfecture de police de Paris Contrôlé
+   Manquante: 0 | filtre: ['Pièce manquante 0'] | alerte sans pièce: False | K4TR8N2PX: 0
+== F21.1-202 fenêtre rachat 2027-801 : pièce « Carte nationale d’identité n° E7TXA3R9D · 20/10/2017 · Préfecture de la Loire-Atlantique »
+   ligne : 2027-801 02/10 14:26 Console PlayStation 5 · 825 Go N° de série SNDUPZ7K6AKD · Bon état (rayures légères) 260,00 € Virement Bon signé MARCHAND Nina Particulier 73 quai de Versailles, 44000 Nantes Carte nationale d’identité n° E7TXA3R9D · 20/10/2017 · Préfecture de la Loire-Atlantique Contrôlé
+   Manquante: 0 | filtre: ['Pièce manquante 0'] | alerte sans pièce: False | K4TR8N2PX: 0
+== F21.1-206 fenêtre rachat 2027-127 : pièce « Carte nationale d’identité n° C0DZAFA0N · 03/01/2016 · Préfecture du Rhône »
+   ligne : 2027-147 26/11 16:42 Smartphone iPhone 13 mini · 128 Go · rose IMEI 352086140812713 · Bon état (rayures légères) 280,00 € Virement Bon signé MULLER Gabriel Particulier 40 rue Duguesclin, 69006 Lyon Carte nationale d’identité n° K4TR8N2PX · 09/05/2022 · Préfecture du Rhône Contrôlé
+   ligne : 2027-127 02/10 10:14 Smartphone iPhone 11 · 128 Go · noir IMEI 352086148776480 · Bon état (rayures légères) 170,00 € Espèces Bon signé MARTIN Hugo Particulier 14 rue des Lilas, 69100 Villeurbanne Carte nationale d’identité n° C0DZAFA0N · 03/01/2016 · Préfecture du Rhône Contrôlé
+   Manquante: 0 | filtre: ['Pièce manquante 0'] | alerte sans pièce: False | K4TR8N2PX: 1
+== F21.1-077 fenêtre rachat 2027-147 : pièce « Manquante »
+   ligne : 2027-147 26/11 16:42 Smartphone iPhone 13 mini · 128 Go · rose IMEI 352086140812713 · Bon état (rayures légères) 280,00 € Virement Bon signé MULLER Gabriel Particulier 40 rue Duguesclin, 69006 Lyon Manquante Compléter
+   Manquante: 2 | filtre: ['Pièce manquante 1'] | alerte sans pièce: True | K4TR8N2PX: 0

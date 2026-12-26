@@ -1,0 +1,123 @@
+{
+ "partie": "cabinet/recettes-et-depenses",
+ "ecrans": [
+  {
+   "code": "R16.4",
+   "galerie": "R16.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/R16.4-recettes-et-depenses.html",
+     "titre": "Recettes et dépenses · client non lié (BNC)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dr A. K., médecin",
+     "Le Dr A. K. demande à relier son espace PILIQI",
+     "Recettes et dépensesiLe livre-journal des recettes et des dépenses de l’article 99 est tenu par le médecin ; ce relevé e"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388Dr A. K., médecinMédecin généraliste, secteur 1 · sans salariéCDPR",
+     "Le Dr A. K. demande à relier son espace PILIQIDemande de lien reçue le 01/12/2027 · expire le 08/12/2027. Tant qu’elle n’est pas acceptée, l"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · client non lié",
+     "partie_cible": "cabinet/declaration",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signée hors de PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N16.1 · Demande de lien refusée · Claire D. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · client non lié (BNC)",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · non relié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.4-recettes-et-depenses.html"
+    }
+   ]
+  }
+ ]
+}

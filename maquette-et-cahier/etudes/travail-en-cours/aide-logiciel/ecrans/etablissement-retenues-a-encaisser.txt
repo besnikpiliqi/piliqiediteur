@@ -1,0 +1,12 @@
+### N8.6-retenues-a-encaisser
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Rennes · Rénovation ] Retenues à encaisser | [Exporter la liste] | Retenues à encaisser 4 870,00 € | Échues 1 940,00 € | Pas encore dues 2 450,00 € | Sous opposition 480,00 € | Toutes Échues Pas encore dues Opposition Caution | Chantier | Facture | Retenue | Échéance | Payeur prévu | État | M. et Mme Guéguen Extension de la maison | FAC-RRN-2027-000044 | 1 240,00 € | 12/05/2028 | Client | Échue | [Encaisser] | SARL Bati Ouest Entrepôt, dalle et bardage | FAC-RRN-2027-000047 | 700,00 € | 05/05/2028 | Étude notariale Prigent, Rennes | Échue Consignée | [Encaisser] | Mme Dubreuil Isolation des combles | FAC-RRN-2027-000041 | 480,00 € | 30/04/2028 | Client | Opposition | SCI Les Mouettes Ravalement de façade | FAC-RRN-2027-000108 | 1 850,00 € | 20/05/2028 | Client | Pas encore due | M. et Mme Le Bihan Salle de bains, cuisine et peinture | FAC-RRN-2027-000131 | 600,00 € | Fixée à la réception | Client | Pas encore due | M. Hamon Salle d’eau | 900,00 € | Sans objet | Caution
+### N8.6-retenues-a-encaisser-echues
+Retenue de garantie échue : à encaisser.
+### N8.6-retenues-a-encaisser-lecture-seule
+Cet établissement est en lecture seule : aucune vente, aucune situation, aucun contrat, aucun dépôt reçu et aucun e-mail ne partent plus. Les états et le reversement de la taxe de séjour, la note d’une réception ou d’une opposition, l’encaissement d’une retenue échue et le rendu d’un dépôt continuent.
+### N8.6-retenues-a-encaisser-vide
+Aucune retenue en cours.
+### N8.6-encaisser-la-retenue
+Encaisser la retenue | Chantier M. et Mme Guéguen | Chantier M. et Mme Guéguen · Extension de la maison | Facture FAC-RRN-2027-000044 | Retenue échue le 12/05/2028 | Montant à encaisser 1 240,00 € | Client M. et Mme Guéguen | Consignataire Seulement si la retenue est consignée | Date de l’encaissement | Mode de paiement | Virement | Chèque | Carte bancaire | La TVA de la retenue devient exigible à son encaissement : 112,73 € sur 1 240,00 € à 10 % (HT 1 127,27 €). | [Annuler] [Enregistrer l’encaissement]
+### N8.6-encaisser-la-retenue-consignataire
+Chantier SARL Bati Ouest | Chantier SARL Bati Ouest · Entrepôt, dalle et bardage | Facture FAC-RRN-2027-000047 | Retenue échue le 05/05/2028 | Montant à encaisser 700,00 € | Client SARL Bati Ouest | Consignataire Étude notariale Prigent, Rennes | La TVA de la retenue devient exigible à son encaissement : 63,64 € sur 700,00 € à 10 % (HT 636,36 €).

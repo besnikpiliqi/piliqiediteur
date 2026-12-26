@@ -1,0 +1,63 @@
+Votre profil · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Votre profil · Opérateur A : le profil du compte d'un administrateur de l'éditeur, sous l'en-tête et le menu de l'espace de l'éditeur, ouvert par « Votre profil » du menu du compte (ecrans.md l. 75 ; connexion-et-securite.md l. 53).
+Ajout · nom, identifiant de connexion (8 chiffres, qui se lit et ne se modifie pas), connexion précédente, adresse e-mail et mot de passe, que le compte change lui-même (connexion-et-securite.md l. 19, l. 53 et l. 62 ; administration-de-l-editeur.md l. 27 pour le mot de passe changé chaque année ; le mot de passe actuel se donne dans la fenêtre du geste).
+Ajout · double authentification en service par deux clés de sécurité (FIDO2), l'application en secours (administration-de-l-editeur.md l. 25), exigée dans l'espace de l'éditeur donc sans désactivation ; sans « Générer de nouveaux codes » : un opérateur n'a aucun code de secours, une nouvelle invitation remplace son compte ; « Changer d'application » demande le mot de passe actuel et un code (administration-de-l-editeur.md l. 24, l. 26 et l. 28 ; connexion-et-securite.md l. 33 et l. 36).
+Ajout · « Vos appareils et connexions » : appareils connectés avec « Déconnecter », « Déconnecter tous les autres appareils » et les dernières connexions, réussies ou non ; sans appareil de confiance, ni poste reconnu, ni « Rester connecté », que le compte d'un opérateur n'a pas (administration-de-l-editeur.md l. 24 ; connexion-et-securite.md l. 58).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 1
+Ouvertures 1
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Votre profil
+Administrateur de l'éditeur · Espace de l'éditeur
+Votre compte
+OA
+Opérateur A
+Administrateur de l'éditeur
+Votre identifiant de connexion 58 204 713
+Connexion précédente 03/12/2027 à 09:19
+Votre nom
+Nom
+[CHAMP Opérateur A]
+Il s'affiche dans votre espace. Un changement de nom ne réécrit aucune ligne déjà inscrite au journal de l'éditeur.
+Enregistrer
+Adresse e-mail
+Adresse e-mail
+[CHAMP [adresse masquée]]
+Elle reçoit les alertes de sécurité de votre compte. Elle ne sert pas à vous connecter : vous vous connectez avec votre identifiant, votre mot de passe et votre clé de sécurité, ou en secours le code de l'application.
+Enregistrer
+Mot de passe
+Votre mot de passe Modifié le 08/03/2027, à changer chaque année et à tout soupçon. Au moins 8 caractères, dont trois sortes, ou 15 caractères sans autre règle ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres, ni un mot de passe courant.
+Changer le mot de passe
+Double authentification
+Double authentification : en service Deux clés de sécurité (FIDO2) enregistrées le 08/03/2027, et l'application d'authentification en secours, réglée le même jour. Aucun code de secours : si vous perdez votre second facteur, une nouvelle invitation remplace votre compte.
+En service
+Exigée dans l'espace de l'éditeur : elle ne se désactive pas. La clé de sécurité, ou en secours le code de l'application, se redemande pour chaque geste grave et chaque approbation.
+Changer d'application
+Vos appareils et connexions
+Connectés maintenant
+Ordinateur · Firefox · Windows Cet appareil Active maintenant
+Ordinateur · Chrome · macOS Dernière activité il y a 4 minutes Déconnecter
+Déconnecter tous les autres appareils
+Vos 20 dernières connexions
+03/12/2027 à 09:42 Ordinateur · Firefox · Windows Réussie
+03/12/2027 à 09:19 Ordinateur · Chrome · macOS Réussie
+02/12/2027 à 16:48 Ordinateur · Firefox · Windows Réussie
+02/12/2027 à 08:52 Ordinateur · Firefox · Windows Code refusé
+02/12/2027 à 08:51 Ordinateur · Firefox · Windows Réussie
+Une connexion que vous ne reconnaissez pas ? Changez votre mot de passe, puis déconnectez les autres appareils.

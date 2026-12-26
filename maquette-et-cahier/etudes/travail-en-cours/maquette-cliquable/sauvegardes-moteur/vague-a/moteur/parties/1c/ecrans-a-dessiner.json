@@ -1,0 +1,15 @@
+{
+ "partie": "1c",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "images-module-2c-VS1-verification-administrateur-attente",
+   "index": 15,
+   "libelle": "Revérifier auprès de l’INSEE",
+   "cible": "images-module-2c-VS1-verification-administrateur-valide",
+   "raison": "revérifier auprès de l'INSEE : le second établissement passe à « Contrôlé », l'écran de la société validée (même compte, J. Bonnet, mêmes établissements)"
+  }
+ ]
+}

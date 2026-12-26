@@ -1,0 +1,47 @@
+connect-compta
+connect‑comptaPOWERED BY CHIFT
+L’annuaire
+ComprendreLe baromètreBlogÀ proposRéférencer votre solutionÊtes-vous prêt ?Ressources
+29 septembre 2026
+Ce qui se cache derrière les chiffres #13
+Le baromètre revient, et il voit tout
+Observatoire du raccordement à la facturation électronique · 28 septembre 2026
+La semaine dernière, pas de classement. Nous vous avions promis de revenir avec des chiffres dont vous pouvez être sûrs : les voici, et avec eux un baromètre nettement plus riche. Nous avons profité de cette pause pour reconstruire notre relevé de fond en comble. Il connaît désormais chaque entreprise raccordée une par une, avec toutes ses adresses, toutes ses plateformes et tout ce que chacune accepte.
+Merci de votre patience, et merci pour vos messages pendant cette semaine sans chiffres.
+Le chiffre de la semaine
+4 785 838 entreprises françaises peuvent recevoir une facture électronique, soit 28,7 % des 16,66 millions d'entreprises actives. Il y a deux semaines, elles étaient 4 322 230 : plus de 460 000 entreprises de plus en quinze jours.
+Pour que chaque taux compare des choses comparables, nous ne comptons plus que les entreprises en activité. Les 18 527 entreprises cessées dont l'adresse reste inscrite sur le réseau sont suivies à part.
+Pennylane passe le million
+C'est une première sur le réseau : Pennylane sert désormais 1 004 298 entreprises, une entreprise raccordée sur cinq.
+Derrière, les progressions de la quinzaine sont nettes : Serensia (+65 207), Pennylane (+58 328) et Cecurity.com (+51 226).
+Des nouveaux venus. Macompta.fr fait une entrée remarquée avec 12 206 entreprises, devant ITESOFT (4 046), ICD (2 649) et VENTYA (1 343).
+Le Village Connecté sort de l'ombre
+C'est la belle histoire de la quinzaine. Le Village Connecté signe la plus forte progression du réseau : 128 860 entreprises de plus en deux semaines, soit +66 %. Il gagne une place et devient sixième, avec 323 094 entreprises.
+Mais le chiffre le plus parlant est ailleurs. Il y a deux semaines, moins de 3 % de ses entreprises avaient une fiche dans le registre public : raccordées, mais introuvables par leur nom. L'équipe du Village Connecté nous a contactés après notre baromètre, et nous avons pris le temps d'en parler ensemble lors d'un échange sur la publication des fiches. Ils ont appliqué dans la foulée. Résultat : 89,4 % de leurs entreprises ont aujourd'hui une fiche, soit 288 883 sur 323 094. En quinze jours, plus de 280 000 entreprises sont devenues visibles.
+Merci à eux pour cet échange, et bravo pour la rapidité. C'est exactement ce que nous espérons de ce baromètre : des chiffres qui aident chacun à mieux faire.
+Plusieurs plateformes pour une même entreprise
+Nouveauté de ce relevé : nous savons désormais qu'une entreprise peut passer par plusieurs plateformes. 41 256 entreprises reçoivent leurs factures par au moins deux plateformes, dont 1 115 par trois ou plus. Une pour la comptabilité, une autre pour les achats, une troisième pour un établissement.
+Le duo le plus fréquent réunit Le Village Connecté et Pennylane, avec 1 750 entreprises en commun.
+Viennent ensuite Qonto et Pennylane (1 037), puis Le Village Connecté et Qonto (876).
+Côté achats, Yooz et Sage forment un tandem régulier, sur 828 entreprises.
+Désormais, chaque plateforme est comptée pour chaque entreprise qu'elle sert. Le total des raccordées, lui, reste un compte d'entreprises distinctes.
+Une entreprise raccordée sur quatre est introuvable par son nom
+Le réseau a deux annuaires. Le premier dit où acheminer une facture. Le second, le registre public, permet de trouver une entreprise par son nom : c'est lui que consultent les logiciels avant d'envoyer.
+Le registre compte 4 742 450 fiches françaises, plus de 370 000 de plus en une semaine. Pourtant, 1 104 586 entreprises raccordées n'y ont aucune fiche, soit 23,1 %. Elles reçoivent bien leurs factures, mais un fournisseur qui les cherche par leur nom ne les trouve pas.
+Beaucoup de plateformes font déjà très bien : 40 des 63 plateformes qui servent plus de 1 000 entreprises publient une fiche pour au moins 90 % d'entre elles. Ces entreprises sans fiche, seul un relevé complet du réseau les voit. C'est ce que nous faisons chaque semaine, entreprise par entreprise.
+Trois fun facts
+4 992 entreprises sont nées raccordées. Elles sont si récentes qu'elles ne figurent pas encore dans le répertoire SIRENE : elles ont rejoint le réseau avant même d'y être enregistrées.
+667 513 adresses portent un nom en plus du SIREN, pour un établissement ou un service. Leur nom étant libre, personne ne peut les deviner.
+Être inscrit ne veut pas dire tout recevoir. 732 215 adresses sont bien sur le réseau, mais n'acceptent pas encore de facture : elles servent par exemple à renvoyer les statuts de traitement.
+Qui est raccordé
+Les grandes entreprises et les ETI sont à 73 %, contre 35,5 % pour les PME. Par secteur, la finance et l'assurance mènent à 47,5 %, devant la construction (37,1 %) et l'information et la communication (36,8 %).
+La Vendée reprend seule la tête, avec 39,6 % de ses entreprises raccordées, juste devant l'Aveyron et l'Ille-et-Vilaine, à égalité à 39,4 %. Paris est 33e sur 100, à 33,2 %.
+Ce qui change pour vous, et comment vous en servir
+Vérifier une entreprise. La page de vérification affiche désormais toutes les plateformes d'une entreprise, et plus seulement la première. Elle vous dit aussi si l'entreprise a une fiche dans le registre public. Si la réponse est non, l'entreprise reçoit bien ses factures, mais vos clients ou fournisseurs risquent de ne pas la trouver par son nom : c'est le moment d'en parler à sa plateforme. La page détaille enfin, pour chaque entreprise, les formats qu'elle accepte et si elle reçoit le suivi de ses factures.
+Explorer le baromètre. Quand vous filtrez par plateforme, vous voyez maintenant toutes les entreprises qu'elle sert, y compris celles pour qui elle est la deuxième plateforme. Le classement compte chaque plateforme pour chacune de ses entreprises.
+Le réseau en détail. Une nouvelle page rassemble tout ce que ce niveau de détail révèle : les entreprises sans fiche, les duos de plateformes, les adresses qui reçoivent et celles qui ne reçoivent pas encore, les entreprises nées raccordées. Dès le prochain relevé, elle montrera aussi les mouvements de la semaine : qui arrive, qui ajoute une plateforme, qui change de plateforme.
+Rendez-vous la semaine prochaine
+Le 1er septembre 2027, l'obligation d'émettre s'étendra aux PME, aux TPE et aux micro-entreprises. D'ici là, nous suivrons chaque semaine qui arrive, qui change et qui s'ajoute.
+Bonne semaine à tous !
+connect‑comptaPOWERED BY CHIFTMentions légales et confidentialité
+© 2026 connect‑compta by Chift · annuaire de la réforme facturation électronique

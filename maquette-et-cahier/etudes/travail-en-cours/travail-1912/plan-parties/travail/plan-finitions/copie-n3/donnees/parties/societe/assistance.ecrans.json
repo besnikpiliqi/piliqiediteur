@@ -1,0 +1,200 @@
+{
+ "partie": "societe/assistance",
+ "ecrans": [
+  {
+   "code": "N25.19",
+   "galerie": "N25.19",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-administrateur.html",
+     "titre": "Assistance de PILIQI : refusé à un administrateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-aucune.html",
+     "titre": "Assistance de PILIQI : aucun accès",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-demandee.html",
+     "titre": "Assistance de PILIQI : demandée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-echue.html",
+     "titre": "Assistance de PILIQI : échue",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-en-cours.html",
+     "titre": "Assistance de PILIQI : en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-fermee.html",
+     "titre": "Assistance de PILIQI : fermée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-incident.html",
+     "titre": "Assistance de PILIQI : ouvert par l’éditeur pour un incident",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-pages-lues.html",
+     "titre": "Assistance de PILIQI : pages lues",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.19-assistance-requisition-revelee.html",
+     "titre": "Assistance de PILIQI : réquisition révélée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Assistance de PILIQI",
+     "Permettre à l’éditeur de consulter votre société",
+     "Accès de l’éditeur",
+     "Accès demandé",
+     "Accès expiré",
+     "Accès en cours",
+     "Accès fermé",
+     "Pages lues par l’éditeur"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Instant",
+       "Page",
+       "Objet"
+      ],
+      "exemple": [
+       "03/12/2027 09:04",
+       "TVA",
+       "3f6e5b01-1b4b-43f4-aa00-5c0a1dafc547"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Permettre à l’éditeur de consulter votre sociétéPermettre à l’éditeur de consulter votre société en lecture seule, pour 24 heures au plus.Po",
+     "Accès de l’éditeurAucun accès de l’éditeur pour le moment.Chaque accès, son origine et les pages lues s’inscrivent ici.",
+     "Accès demandéDemandéeL’éditeur n’a pas encore commencé.Demandée le03/12/2027 à 08:55PortéeToute la sociétéMotifAide sur la TVA du moisValabl",
+     "Accès expiréExpiréeLa demande n’a pas été prise dans les sept jours.Demandée le24/11/2027Expirée le01/12/2027",
+     "Accès en coursEn coursL’éditeur consulte votre société en lecture seule jusqu’à 18:30.OrigineÀ votre demandeMotifAide sur la TVA du moisDébu",
+     "Accès ferméFerméOrigineÀ votre demandeMotifAide sur la TVA du moisDébut02/12/2027 à 14:00Fin02/12/2027 à 15:40, par vousPages lues",
+     "Accès de l’éditeurFerméOuvert par l’éditeur pour un incident le 30/11/2027.OrigineIncidentDébut30/11/2027 à 11:00Fin30/11/2027 à 11:30Pages ",
+     "Pages lues par l’éditeurChaque page lue s’inscrit, l’objet par son uuid ; la liste se garde trois ans.InstantPageObjet03/12/2027 09:04TVA3f6",
+     "Accès de l’éditeurFerméOuvert le 03/12/2027 pour répondre à la réquisition d’une autorité.OrigineRéquisition d’une autoritéDébut03/12/2027Fi"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Annuler la demande",
+     "sorte": "affiche",
+     "cible": "N25.19 · Assistance de PILIQI : aucun accès",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.19-assistance-demandee.html"
+    },
+    {
+     "libelle": "Fermer l’accès",
+     "sorte": "affiche",
+     "cible": "N25.19 · Assistance de PILIQI : fermée",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.19-assistance-en-cours.html"
+    },
+    {
+     "libelle": "Ouvrir l’accès",
+     "sorte": "affiche",
+     "cible": "N25.19 · Assistance de PILIQI : demandée",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.19-assistance-aucune.html"
+    },
+    {
+     "libelle": "Pages lues",
+     "sorte": "affiche",
+     "cible": "N25.19 · Assistance de PILIQI : pages lues",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.19-assistance-en-cours.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "affiche",
+     "cible": "N25.19 · Assistance de PILIQI : en cours",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.19-assistance-pages-lues.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.2",
+   "galerie": "R25.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie.html",
+     "titre": "Assistance de PILIQI du cabinet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin.html",
+     "titre": "Assistance de PILIQI du cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Assistance de PILIQI",
+     "Accès fermé",
+     "Accès en cours"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Accès ferméFerméOrigineÀ votre demandeMotifAide sur la clôture de l’exerciceDébut03/12/2027 à 09:00Fin03/12/2027 à 11:15, par vousPages lues",
+     "Accès en coursEn coursL’éditeur consulte votre cabinet en lecture seule jusqu’à 18 h.OrigineÀ votre demandeMotifAide sur la clôture de l’exe"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Fermer l’accès",
+     "sorte": "affiche",
+     "cible": "N25.2 · Assistance de PILIQI du cabinet · PILIQI",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin.html"
+    },
+    {
+     "libelle": "Pages lues",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie.html"
+    }
+   ]
+  }
+ ]
+}

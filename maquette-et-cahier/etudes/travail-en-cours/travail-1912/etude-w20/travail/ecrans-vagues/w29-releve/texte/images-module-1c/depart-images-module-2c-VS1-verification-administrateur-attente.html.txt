@@ -1,0 +1,43 @@
+Vérification de la société · administrateur · en attente du code
+Annotation de maquette · ne se code pas
+Ajout · la page V2 du module 2, vue par un administrateur de la société (« en attente du code ») : la chronologie et l'état restent ; les gestes disparaissent ; une ligne grise le dit.
+A20 · « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent ; la chronologie et les états restent. Une ligne grise s'ajoute (cadre bleu). L'en-tête montre un compte administrateur de la même société.
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces) restent au propriétaire seul.
+Le bouton « Revérifier auprès de l'INSEE » de V2 reste : ni A20 ni Q17 ne le citent parmi les gestes du propriétaire (voir LISEZMOI).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+JB J. Bonnet Administrateur · Brasserie du Quai
+BD BRASSERIE DU QUAI SIREN 006 371 298
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Brasserie du Quai · SIREN 006 371 298
+En attente du code
+Seul le propriétaire mène la vérification.
+Où en est votre courrier
+Inscription confirmée 03/12/2027 à 09:41
+Courrier recommandé envoyé 03/12/2027 · au nom du représentant légal
+Remise contre signature En attente · le code vaut jusqu'au 02/01/2028
+Saisie du code Elle valide la société
+Destinataire du courrier
+Étienne Garnier Président de la SAS Brasserie du Quai 8 quai des Tonneliers 33000 Bordeaux
+Nom lu au registre national des entreprises (INPI) ; adresse officielle du siège. Remise contre signature au destinataire en personne.
+Contrôle des établissements
+Brasserie du Quai · BRA 006 371 298 00016 Contrôlé au répertoire Sirene
+Cave du Quai · CAV 006 371 298 00024 Contrôle en attente
+Chaque établissement est contrôlé au répertoire Sirene avant toute vente.
+Revérifier auprès de l'INSEE
+Le courrier n'arrive pas ?
+Un nouveau courrier recommandé À partir du 18/12/2027 Un seul peut être demandé, au plus tôt 15 jours après le premier : le premier code ne vaut plus.
+Des pièces pour l'éditeur Après le nouveau courrier L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.

@@ -1,0 +1,218 @@
+{
+ "vide": {
+  "option": "--",
+  "messages": [
+   "reste « non lié »",
+   "reste lettre de mission « signée hors de PILIQI »",
+   "reste création d'un dossier à la main",
+   "reste « le cabinet gardant son dossier, sans lien »"
+  ]
+ },
+ "bon-partiel": {
+  "option": "--partiel",
+  "messages": [
+   "AUCUNE ERREUR",
+   "Reste, autre groupe"
+  ]
+ },
+ "mauvais-avant": {
+  "option": "",
+  "messages": [
+   "« avant » ne correspond pas à la ligne actuelle"
+  ]
+ },
+ "ligne-videe": {
+  "option": "",
+  "messages": [
+   "« apres » vide (une ligne ne se retire pas"
+  ]
+ },
+ "saut-de-ligne": {
+  "option": "",
+  "messages": [
+   "saut de ligne dans « apres »"
+  ]
+ },
+ "doublon": {
+  "option": "",
+  "messages": [
+   "deuxième entrée pour cette ligne"
+  ]
+ },
+ "trop-long": {
+  "option": "",
+  "messages": [
+   "caractères après les propositions (limite : moins de 40000)"
+  ]
+ },
+ "question-manquante": {
+  "option": "",
+  "messages": [
+   "QW30-99 cité, sans sa question dans questions-lot2.md"
+  ]
+ },
+ "t2-date-en-lettres": {
+  "option": "",
+  "messages": [
+   "date de décision dans le texte ajouté"
+  ]
+ },
+ "u4-arrete-le": {
+  "option": "",
+  "messages": [
+   "date de décision dans le texte ajouté (« arrêté le 24/12/2026"
+  ]
+ },
+ "bon-arrete-legal": {
+  "option": "--partiel",
+  "messages": [
+   "AUCUNE ERREUR"
+  ]
+ },
+ "t3-titre-mal-ecrit": {
+  "option": "",
+  "messages": [
+   "le renvoi ajouté « voir « Autres misions du cabinet » » ne se lit pas"
+  ]
+ },
+ "t4-forme-inverse": {
+  "option": "",
+  "messages": [
+   "le renvoi ajouté « « une phrase absente de ce fichier » dans `cabinets.md` » ne se lit pas"
+  ]
+ },
+ "t5-dossier-hors-piliqi": {
+  "option": "",
+  "messages": [
+   "reste « dossier d'un client hors de PILIQI »"
+  ]
+ },
+ "t6-dossier-sans-lien": {
+  "option": "",
+  "messages": [
+   "reste « dossier sans lien »"
+  ]
+ },
+ "t7-regle-de-claude-sans-marque": {
+  "option": "",
+  "messages": [
+   "n'en porte aucune marque"
+  ]
+ },
+ "t3b-second-titre-mal-ecrit": {
+  "option": "--partiel",
+  "messages": [
+   "le renvoi ajouté « voir « Équipe et dossiers du cabinet » et « Autres misions du cabinet » » ne se lit pas"
+  ]
+ },
+ "t4b-second-element-absent": {
+  "option": "",
+  "messages": [
+   "ne se lit pas dans .claude/rules/donnees-personnelles.md"
+  ]
+ },
+ "mention-absente": {
+  "option": "",
+  "messages": [
+   "`fichier-qui-n-existe-pas.md` est nommé mais n'existe pas"
+  ]
+ },
+ "bon-v1-suite": {
+  "option": "--partiel",
+  "messages": [
+   "AUCUNE ERREUR"
+  ]
+ },
+ "bon-cabinets": {
+  "option": "--partiel",
+  "messages": [
+   "AUCUNE ERREUR"
+  ]
+ },
+ "bon-fins": {
+  "option": "--partiel",
+  "messages": [
+   "AUCUNE ERREUR"
+  ]
+ },
+ "question-e2": {
+  "option": "",
+  "messages": [
+   "E2 cité, sans sa section dans questions-lot2.md"
+  ]
+ },
+ "nouveau-sans-tableau": {
+  "option": "",
+  "messages": [
+   "essai-suite.md n'a pas sa ligne dans le tableau de CLAUDE.md"
+  ]
+ },
+ "nouveau-sans-paths": {
+  "option": "",
+  "messages": [
+   "doit commencer par un en-tête --- avec une clé « paths »"
+  ]
+ },
+ "reste-ajoute": {
+  "option": "",
+  "messages": [
+   "reste « non lié »"
+  ]
+ },
+ "code-etude": {
+  "option": "",
+  "messages": [
+   "code de l'étude dans le texte ajouté (« K6 »)",
+   "(« N3 »)",
+   "(« E1 »)"
+  ]
+ },
+ "puce-changee": {
+  "option": "",
+  "messages": [
+   "retrait ou puce changés"
+  ]
+ },
+ "mots-gardes": {
+  "option": "",
+  "messages": [
+   "« se garde cinq ans après la fin » ne s'y lit plus"
+  ]
+ },
+ "renvoi-ajoute-casse": {
+  "option": "",
+  "messages": [
+   "le renvoi ajouté"
+  ]
+ },
+ "lois-allonge": {
+  "option": "",
+  "messages": [
+   "lois-a-relire.md ne prend rien de plus"
+  ]
+ },
+ "fin-avec-avant": {
+  "option": "",
+  "messages": [
+   "« avant » doit être vide pour \"fin\""
+  ]
+ },
+ "je-vends": {
+  "option": "",
+  "messages": [
+   "reste « Je vends moi-même ici »"
+  ]
+ },
+ "mois-offerts": {
+  "option": "",
+  "messages": [
+   "reste « trois mois offerts »"
+  ]
+ },
+ "tableau-mal": {
+  "option": "",
+  "messages": [
+   "garde la ligne actuelle en premier"
+  ]
+ }
+}

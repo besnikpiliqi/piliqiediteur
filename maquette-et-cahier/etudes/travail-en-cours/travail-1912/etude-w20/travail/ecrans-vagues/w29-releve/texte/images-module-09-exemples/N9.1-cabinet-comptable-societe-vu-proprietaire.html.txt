@@ -1,0 +1,62 @@
+Cabinet comptable · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Cabinet comptable de SAS Mobile Express, vu par S. Haddad : l'écran du propriétaire où il règle le lien avec Cabinet Exemple (dossier 0641) : établissements et pièces que le cabinet voit, téléchargement par période, fin du lien, déclaration d'un autre expert-comptable, invitation d'un cabinet (ecrans.md l. 105).
+Ajout · le propriétaire seul y règle ce que son cabinet voit ; le lien commence le 06/01/2027, jour de la création de la société (ecrans.md l. 105 ; cabinets.md l. 68).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Cabinet comptable
+Votre cabinet : Cabinet Exemple
+SIREN 009900119 · Lyon · inscrit à l'Ordre sous le n° 14-0042871
+Vérifiée le 29/12/2026 par l'éditeur, sur l'annuaire de l'Ordre
+Lié depuis le 06/01/2027.
+Ont accès à votre société : Claire D., Paul R., Inès B., Sarah V., Marc L.
+Établissements que voit votre cabinet *
+[CHAMP tous] Tous les établissements, présents et futurs
+[CHAMP selection] Seulement les établissements cochés ci-dessous
+Consulter
+[CASE cochee] Factures : voir toutes celles de l'établissement
+[CASE cochee] Paiements : voir
+[CASE cochee] Avoirs : voir
+[CASE cochee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee] Factures d'achat : voir
+[CASE cochee] Avoirs fournisseur : voir
+[CASE cochee] Charges : voir, ajouter, saisir et valider
+Téléchargement des documents par période
+[CASE] Documents : télécharger les documents par période (ZIP ou CSV)
+Jamais accordé par défaut : vous seul le cochez. Votre cabinet n'y reçoit que les documents que ses autres autorisations lui laissent voir.
+Votre cabinet ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.
+Enregistrer
+Mettre fin au lien
+Déclarer votre expert-comptable
+Votre expert-comptable n'a pas encore d'espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée un compte pour chaque personne que vous nommez, qui choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.
+Déclarer un autre expert-comptable
+Désigner votre cabinet
+Cherchez un cabinet d'expertise comptable vérifié par son SIREN ou par son nom.
+[CHAMP ]
+Votre expert-comptable n'est pas encore sur PILIQI ?
+L'inviter à créer son espace

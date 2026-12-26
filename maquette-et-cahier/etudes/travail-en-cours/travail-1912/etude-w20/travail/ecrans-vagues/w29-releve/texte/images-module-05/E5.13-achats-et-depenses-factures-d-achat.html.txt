@@ -1,0 +1,210 @@
+Achats et dépenses
+Annotation de maquette · ne se code pas
+Ajout · E5.13 · La liste des achats de la société avec les factures d'achat de marchandises validées, leur origine « Facture d'achat » et le nom de leur établissement, chacune menant à l'achat dans son établissement, et le lien vers « Achats à vérifier ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Note · les lignes de factures d'achat ajoutées sont des lignes de démonstration : elles ne changent pas le pied du tableau (nombre de lignes, totaux), laissé tel que la maquette le montre.
+Source · achats-et-stock.md et tableau-de-bord.md : seuls les établissements de la portée du compte apparaissent ; la carte « Achats à vérifier » signale les doublons sans refuser.
+R55 · une facture d'achat saisie deux fois : refus dans le même établissement, avertissement ou carte « Achats à vérifier » ailleurs, sans nommer l'autre établissement.
+Note · l'espace de la société peut nommer ses établissements ; le panneau d'un établissement, jamais.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Achats et dépenses
+Factures fournisseurs reçues par la plateforme agréée, et justificatifs que vous déposez.
+Ajouter une charge
+Factures et justificatifs
+Achats à vérifier (4)
+Date
+Fournisseur
+Montant TTC
+Origine
+Au cabinet
+22/11/2027
+Reconditionneur Atlantique F63759
+2 143,97 €
+Facture d'achat · Montreuil · Croix-de-Chavaux
+Validée
+13/11/2027
+Mobilteile Großhandel GmbH F93283
+1 111,94 €
+Facture d'achat · Montreuil · Croix-de-Chavaux
+Validée
+24/11/2027
+Distrimobile France DM-2027-11-0488
+9 120,00 €
+Facture électronique
+En cours de traitement
+15/11/2027
+Mobilteile Großhandel GmbH GM-DE-78110
+2 520,00 €
+Déposée par le client
+En cours de traitement
+22/11/2027
+Restaurant Le Comptoir T-88412
+95,00 €
+Déposée par le client
+En cours de traitement
+25/11/2027
+Hôtel du Parc des Expositions HPE-27-5531
+300,00 €
+Déposée par le client
+En cours de traitement
+27/11/2027
+Station du Canal SC-0091877
+84,00 €
+Déposée par le client
+En cours de traitement
+29/11/2027
+Fleurs et Coffrets FC-2027-1188
+285,00 €
+Déposée par le client
+En cours de traitement
+30/11/2027
+0,00 €
+Déposée par le client
+En cours de traitement
+26/11/2027
+Rachat à un particulier · livre de police n° 2027-315 · Smartphone iPhone 12 · 128 Go · graphite LP-2027-315
+230,00 €
+Déposée par le client
+Comptabilisée
+26/11/2027
+Rachat à un particulier · livre de police n° 2027-306 · Smartphone iPad 9e génération · 64 Go · violet LP-2027-306
+150,00 €
+Déposée par le client
+Comptabilisée
+21/11/2027
+Rachat à un particulier · livre de police n° 2027-314 · Smartphone Galaxy S22 · 256 Go · graphite LP-2027-314
+250,00 €
+Déposée par le client
+Comptabilisée
+21/11/2027
+Rachat à un particulier · livre de police n° 2027-305 · Smartphone iPhone 14 · 128 Go · vert LP-2027-305
+320,00 €
+Déposée par le client
+Comptabilisée
+20/11/2027
+Télécom Pro TP-11-2027-ME
+226,80 €
+Facture électronique
+Comptabilisée
+18/11/2027
+Cabinet Exemple CE-2027-11-0641
+1 320,00 €
+Facture électronique
+Comptabilisée
+16/11/2027
+Rachat à un particulier · livre de police n° 2027-321 · Smartphone Pixel 7 · 128 Go · bleu LP-2027-321
+170,00 €
+Déposée par le client
+Comptabilisée
+16/11/2027
+Rachat à un particulier · livre de police n° 2027-313 · Smartphone iPhone 14 · 128 Go · bleu LP-2027-313
+410,00 €
+Déposée par le client
+Comptabilisée
+11/11/2027
+Reconditionneur Atlantique RA-27-1104
+3 020,00 €
+Facture électronique
+Comptabilisée
+11/11/2027
+Rachat à un particulier · livre de police n° 2027-320 · Smartphone iPhone SE (2022) · 64 Go · vert LP-2027-320
+120,00 €
+Déposée par le client
+Comptabilisée
+09/11/2027
+Accessoires Pro Distribution APD-2027-11-118
+3 432,00 €
+Facture électronique
+Comptabilisée
+06/11/2027
+Énergie Locale EL-11-VIN
+216,00 €
+Facture électronique
+Comptabilisée
+06/11/2027
+Énergie Locale EL-11-MTR
+246,00 €
+Facture électronique
+Comptabilisée
+06/11/2027
+Énergie Locale EL-11-PAR
+312,00 €
+Facture électronique
+Comptabilisée
+06/11/2027
+Rachat à un particulier · livre de police n° 2027-312 · Smartphone Galaxy S22 · 256 Go · bleu LP-2027-312
+230,00 €
+Déposée par le client
+Comptabilisée
+06/11/2027
+Rachat à un particulier · livre de police n° 2027-304 · Smartphone iPhone SE (2022) · 64 Go · noir LP-2027-304
+130,00 €
+Déposée par le client
+Comptabilisée
+05/11/2027
+Assurance Commerce Plus ACP-2027-11-ME
+410,00 €
+Déposée par le client
+Comptabilisée
+03/11/2027
+Distrimobile France DM-2027-11-0441
+13 908,00 €
+Facture électronique
+Comptabilisée
+01/11/2027
+SCI du Château LOY-11-VIN
+3 960,00 €
+Facture électronique
+Comptabilisée
+01/11/2027
+Foncière de l'Est LOY-11-MTR
+3 480,00 €
+Facture électronique
+Comptabilisée
+01/11/2027
+SCI Oberkampf LOY-11-PAR
+5 040,00 €
+Facture électronique
+Comptabilisée
+01/11/2027
+Rachat à un particulier · livre de police n° 2027-311 · Smartphone Redmi Note 12 · 128 Go · graphite LP-2027-311
+70,00 €
+Déposée par le client
+Comptabilisée
+28/10/2027
+Distrimobile France DM-2027-10-0412
+10 752,00 €
+Facture électronique
+Comptabilisée
+Janvier à octobre : achats regroupés par mois dans cette démonstration.

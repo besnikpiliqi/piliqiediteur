@@ -1,0 +1,138 @@
+Facture reçue IR-2027-04418
+Annotation de maquette · ne se code pas
+Exemple · Le doublon est refusé avec le motif de la liste officielle des motifs de refus (statut 210), « DOUBLON · Facture en doublon (déjà émise / reçue) » ; le refus est définitif, aucun geste ne le reprend (règle « Facture électronique (SUPER PDP) »).
+Exemple · La copie ne crée aucune charge : celle de la première réception reste la seule, avec les mêmes montants (89,90 € TTC).
+Exemple · Le fournisseur doit émettre un avoir pour effacer une facture refusée : « Importer en charge », « Refuser » et « Contester » ne sont plus offerts.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+IR-2027-04418
+Reçues
+Facture reçue · IR-2027-04418
+Facture refusée le 23/11/2027 : DOUBLON · Facture en doublon (déjà émise / reçue). Un refus est définitif : le fournisseur devra émettre un avoir.
+Document
+Imprimerie Rapide SARL au capital de 45 000 € · RCS Paris 25 rue du Faubourg-du-Temple, 75010 Paris SIREN 004 407 870 · SIRET 004 407 870 86162 N° de TVA FR00004407870
+FACTURE
+N° IR-2027-04418 Date d'émission : 17/11/2027 Livraison du 16/11/2027
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Livraison de biens
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+PAP
+Papier A4 80 g, ramette de 500 feuilles
+5
+4,00
+—
+20 %
+20,00 €
+CART
+Cartouche d'encre noire haut rendement
+2
+27,46
+—
+20 %
+54,92 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+74,92 €
+14,98 €
+89,90 €
+Total HT 74,92 €
+Total TVA 14,98 €
+Net à payer 89,90 €
+Échéance : 17/12/2027 · Règlement : Virement
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Imprimerie Rapide
+SIREN du fournisseur 004 407 870
+Numéro IR-2027-04418
+Date 17/11/2027
+Reçue le 22/11/2027
+Nature Biens
+Adresse de réception 005569900_00556990067341
+État Refusée
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Papier A4 80 g, ramette de 500 feuilles
+20,00 €
+20 %
+4,00 €
+24,00 €
+Cartouche d'encre noire haut rendement
+54,92 €
+20 %
+10,98 €
+65,90 €
+Total
+74,92 €
+14,98 €
+89,90 €
+Historique des statuts
+Date
+Statut
+Détail
+22/11/2027
+Déposée par le fournisseur
+statut 200
+22/11/2027
+Attribuée à l'établissement
+adresse de réception exacte
+23/11/2027
+Refusée
+statut 210 · DOUBLON · Facture en doublon (déjà émise / reçue)

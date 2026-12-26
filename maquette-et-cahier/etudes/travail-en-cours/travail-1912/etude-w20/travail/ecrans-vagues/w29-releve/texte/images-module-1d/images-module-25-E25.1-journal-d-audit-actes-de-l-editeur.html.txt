@@ -1,0 +1,233 @@
+Journal d'audit : les actes de l'éditeur
+Annotation de maquette · ne se code pas
+Ajout · Journal d'audit de la société, vu par S. Haddad, propriétaire : les actes de l'éditeur sur la société, auteur « L'éditeur ».
+Ajout · catégorie « Accès de l'éditeur » au filtre Catégorie (emails-audit-fichiers.md l. 48).
+Ajout · lignes d'auteur « L'éditeur » : « Accès de l'éditeur ouvert », « Page lue par l'éditeur », « Récupération de l'accès du propriétaire : code saisi », « Suspension levée », « Territoire corrigé », « Mise en demeure envoyée », « Attestation délivrée » ; la ligne montre la nature et la date, jamais le nom de l'opérateur (administration-de-l-editeur.md l. 37).
+D2 · la société lit chaque acte de l'éditeur : auteur « L'éditeur », nature, date, catégorie du motif, ce qui change ; jamais l'opérateur, la justification entière ni la pièce (administration-de-l-editeur.md l. 37).
+Données fixes · lignes d'exemple, ancrées au vendredi 03/12/2027 ; elles s'ajoutent à celles de la partie 24.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · « Affichage de 1 à 9 sur 9 » → « Affichage de 1 à 49 sur 49 » : le compteur compte les 49 lignes de la liste (recompté par script sur la page corrigée) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (le nombre du compteur d'un écran de la maquette unique suit ses lignes)).
+Changé · journal remis dans l'ordre des dates, du plus récent au plus ancien, comme il l'annonce : « 03/12/2027 10:52 » (Fichier retiré d'un brouillon : facture-F93283-page-3.jpg, pièce de l'achat F-2027-0412, ligne 9) ; « 03/12/2027 09:12 » (Connexion depuis « Qui regarde », ligne 21) ; « 03/12/2027 10:05 » (Facture rejetée redéposée, ligne 23) ; « 15/01/2027 12:00 » (Compte créé, ligne 45) → chaque ligne à la place de sa date et de son heure ; les lignes gardent leurs textes (affichage seul) ; le journal entier se range du plus récent au plus ancien, par un tri stable (à date et heure égales, les lignes gardent leur ordre) (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; QM95, option a (les lignes ajoutées à un écran de la maquette unique se rangent à leur place)).
+Changé · « Prestataire de paiement (fictif) » → « Stripe », partout où l'écran le nomme encore (1 fois) (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « Territoire corrigé Fort-de-France · Centre » → « Territoire corrigé Saint-Denis · Centre » : FDF est un établissement de SAS Maison Ferrand, pas de SAS Mobile Express ; dans les lignes d'avant, « Fort-de-France · Centre » se lit « Saint-Denis · Centre » (donnees-fixes-des-images.md l. 174 (QM100), l. 26 et l. 170 ; m01.js l. 101 et l. 102).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · le journal montre ses 25 lignes les plus récentes, comme son pied « par page 25 » (QM102, option a) ; les 24 autres se lisent aux pages suivantes ; « Affichage de 1 à 49 sur 49 résultats » → « Affichage de 1 à 25 sur 49 résultats » ; avant « par page », la barre de pages de la maquette, comme sur E8.9-clotures-location : « <nav aria-label="Pages" class="cx-pg"> », boutons « 1 », « 2 » et « Suivant », « 1 » en cours ; une ligne que la bande cite et qui passe en page 2 ou plus reçoit une ligne « Changé · … se lit en page N » (nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; ecrans.md l. 17 (ce qui manque se complète à l'aspect de la maquette : pagination) ; QM95, option a).
+Changé · parmi les lignes d'auteur « L'éditeur » que la troisième ligne d'avant de la bande cite, « Mise en demeure envoyée » (22/11/2027 09:30, ligne 29 du journal) et « Attestation délivrée » (20/11/2027 11:00, ligne 30) se lisent en page 2, les 4e et 5e lignes de la page ; « Accès de l'éditeur ouvert », « Page lue par l'éditeur », « Récupération de l'accès du propriétaire : code saisi », « Suspension levée » et « Territoire corrigé » restent en page 1 (QM102, option a ; nouveau-piliqi.md l. 35).
+Changé · « 15/01/2027 12:00 » (Compte créé), que la ligne d'avant « journal remis dans l'ordre des dates » cite (« ligne 45 »), se lit en page 2 : ligne 43 du journal, la 18e de la page 2, le journal se lisant du plus récent au plus ancien à raison de 25 lignes par page (QM102, option a ; nouveau-piliqi.md l. 35).
+Changé · l'entrée « Compte de paiement en ligne branché · Stripe » (15/11/2027 09:02), seule ligne que la ligne d'avant « Prestataire de paiement (fictif) » devenu Stripe (« 1 fois ») vise, se lit en page 2 : ligne 34 du journal, la 9e de la page 2 (le journal se lit du plus récent au plus ancien, à raison de 25 lignes par page) (QM102, option a ; nouveau-piliqi.md l. 35).
+Changé · en-tête « 32 entrées » → « 49 entrées » (le même nombre que le pied de la liste ; nouveau-piliqi.md, zéro erreur).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Journal d'audit
+49 entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Accès de l'éditeur
+Établissement
+Tous
+La société (hors établissement)
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Origine
+Tous
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Établissement
+Auteur
+Actions
+03/12/2027 10:52
+Opérations
+Fichier retiré d'un brouillon : facture-F93283-page-3.jpg, pièce de l'achat F-2027-0412
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+03/12/2027 10:41
+Opérations
+Fichier refusé : plan-atelier.gif, 96 Ko, type non accepté
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+03/12/2027 10:38
+Opérations
+Fichier ajouté : facture-F93283.pdf, pièce de l'achat F-2027-0412
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+03/12/2027 10:31
+Opérations
+IBAN affiché : Distrimobile France, compte •••• 8945
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 10:05
+Opérations
+Compte bancaire enregistré : Distrimobile France, compte •••• 7868, à confirmer
+La société (hors établissement)
+T. Girard
+Afficher
+03/12/2027 10:05
+Facture électronique
+Facture rejetée redéposée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+03/12/2027 09:40
+Opérations
+Contact modifié : Distrimobile France (la valeur ne s'inscrit pas)
+La société (hors établissement)
+T. Girard
+Afficher
+03/12/2027 09:31
+Facture électronique
+Période d'e-reporting rectifiée
+La société (hors établissement)
+L. Fontaine
+Afficher
+03/12/2027 09:15
+Opérations
+Abonnement résilié (fin le 31/12/2027)
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 09:12
+Accès de l'éditeur
+Page lue par l'éditeur : TVA
+La société (hors établissement)
+L'éditeur
+Afficher
+03/12/2027 09:12
+Opérations
+Copie lisible ajoutée : facture-F93283-lisible.pdf, pièce de l'achat F-2027-0412
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+03/12/2027 09:12
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 09:00
+Accès de l'éditeur
+Accès de l'éditeur ouvert : à la demande de votre société
+La société (hors établissement)
+L'éditeur
+Afficher
+03/12/2027 08:58
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+02/12/2027 16:20
+Facture électronique
+Facture reçue contestée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+02/12/2027 15:10
+Opérations
+Compte bancaire confirmé : Accessoires Pro Distribution, compte •••• 7727
+La société (hors établissement)
+S. Haddad
+Afficher
+02/12/2027 14:20
+Accès de l'éditeur
+Récupération de l'accès du propriétaire : code saisi
+La société (hors établissement)
+L'éditeur
+Afficher
+02/12/2027 11:02
+Opérations
+Compte bancaire refusé : Distrimobile France, compte •••• 7868, motif écrit
+La société (hors établissement)
+S. Haddad
+Afficher
+02/12/2027 10:42
+Opérations
+Moyen de paiement de l'abonnement changé : prélèvement SEPA, compte ••••1234
+La société (hors établissement)
+S. Haddad
+Afficher
+02/12/2027 08:50
+Opérations
+Document de fournisseur ajouté : RIB-distrimobile-2027.pdf (RIB), Distrimobile France
+La société (hors établissement)
+T. Girard
+Afficher
+01/12/2027 11:42
+Facture électronique
+Facture reçue refusée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+01/12/2027 10:02
+Accès de l'éditeur
+Suspension levée
+La société (hors établissement)
+L'éditeur
+Afficher
+01/12/2027 09:05
+Opérations
+Abonnement réactivé
+La société (hors établissement)
+S. Haddad
+Afficher
+30/11/2027 16:40
+Accès de l'éditeur
+Territoire corrigé
+Saint-Denis · Centre
+L'éditeur
+Afficher
+30/11/2027 14:08
+Facture électronique
+Facture reçue attribuée à un établissement
+Vincennes · Château
+S. Haddad
+Afficher
+Affichage de 1 à 25 sur 49 résultats
+1
+2
+Suivant
+par page
+25

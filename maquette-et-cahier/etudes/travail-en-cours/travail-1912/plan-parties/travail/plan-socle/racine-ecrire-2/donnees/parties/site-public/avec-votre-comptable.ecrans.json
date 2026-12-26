@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/avec-votre-comptable",
+ "ecrans": [
+  {
+   "code": "SP13",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP13-avec-votre-comptable.html",
+     "titre": "PILIQI · Avec votre comptable",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

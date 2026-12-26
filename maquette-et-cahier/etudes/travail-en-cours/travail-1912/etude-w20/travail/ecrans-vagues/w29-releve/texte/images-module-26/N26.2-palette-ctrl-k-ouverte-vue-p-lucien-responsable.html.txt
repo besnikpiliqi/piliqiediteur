@@ -1,0 +1,53 @@
+Palette Ctrl K · P. Lucien, responsable · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Palette Ctrl K ouverte, vue par P. Lucien : la palette « Rechercher, aller à… » ouverte par « Rechercher » (Ctrl K) liste les écrans permis à P. Lucien, responsable de l'établissement (ecrans.md l. 69).
+Ajout · la liste reprend, dans l'ordre du menu de ce compte, ses 12 premiers écrans, chacun avec son groupe et le nom de son espace ; elle ne montre que des écrans permis au compte (ecrans.md l. 69).
+Ajout · la palette ne cherche pas de fiches et ne fait aucun appel au serveur (ecrans.md l. 69).
+P PILIQI Établissement
+Rechercher Ctrl K
+PL P. Lucien Responsable de l'établissement Fort-de-France · Martinique
+FD Fort-de-France · Martinique MAISON FERRAND · FDF
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Maintenance prévue le 05/12/2027 de 02:00 à 04:00 (heure de Paris), soit le 04/12/2027 de 21:00 à 23:00 (heure de la Martinique) : PILIQI sera indisponible.
+Tableau de bord
+Rechercher, aller à…
+[CHAMP ]
+Tableau de bord Fort-de-France · Martinique
+La société Fort-de-France · Martinique
+Caisse Ventes · Fort-de-France · Martinique
+Clients Ventes · Fort-de-France · Martinique
+Devis Ventes · Fort-de-France · Martinique
+Factures Ventes · Fort-de-France · Martinique
+Avoirs Ventes · Fort-de-France · Martinique
+Paiements Ventes · Fort-de-France · Martinique
+Les caisses Ventes · Fort-de-France · Martinique
+Clôtures de caisse Ventes · Fort-de-France · Martinique
+E-reporting Ventes · Fort-de-France · Martinique
+Caisse sécurisée Ventes · Fort-de-France · Martinique

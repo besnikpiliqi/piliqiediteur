@@ -1,0 +1,118 @@
+Facture
+Annotation de maquette · ne se code pas
+Nouveau · N7.4 · Une certification de sortie (MRN) suffit : la puce passe à « Prouvée » et l'« À faire » ne la rappelle plus.
+R71 · preuves d'exonération (D9) : liste fermée par nature, déclaration de l'acquéreur au plus tard le 10 du mois qui suit la livraison, état gardé à côté de la facture.
+Données fixes · « FAC-MTR-2027-000385 » → « FAC-MTR-2027-000399 », à chaque mention ; « Émise le 15/11/2027 à 10:40 » → « Émise le 30/11/2027 à 10:40 » (l'export à Sunrise Trading Ltd ; FAC-MTR-2027-000385 est d'Opérateur Mobile Exemple) (donnees-fixes-des-images.md l. 124 et l. 167).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · date de la certification de sortie (MRN 27FRXXXXXXXXXXXXX1) « 19/11/2027 » → « 02/12/2027 » (dans le tableau des preuves et dans le champ « Date du document ») : une preuve de sortie ne précède pas l'émission de sa facture du 30/11/2027 (donnees-fixes-des-images.md l. 192) (territoires-et-ventes-hors-de-france.md l. 85 et l. 97 ; donnees-fixes-des-images.md l. 167).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000399
+Facture FAC-MTR-2027-000399
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000399
+Statut
+Payée
+Client
+Sunrise Trading Ltd · Royaume-Uni
+Émise le
+30/11/2027 à 10:40
+Échéance
+—
+Créée par
+H. Perrin
+Nature de l'opération
+Export vers un territoire tiers expédié par l'établissement
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+ECR-A15
+Écran de remplacement Galaxy A15
+10
+60,00 €
+60,00 €
+—
+0 %
+600,00 €
+0,00 €
+600,00 €
+Mentions
+Livraison exonérée de TVA : article 262 ter, I du CGI.
+TVA par taux
+Taux
+Base HT
+TVA
+0 %
+600,00 €
+0,00 €
+Totaux et règlement
+Total HT
+600,00 €
+Total TVA
+0,00 €
+Total TTC
+600,00 €
+Preuves de l'opération
+Prouvée
+Type
+Référence
+Date
+Établie par
+Notée par
+Pièce
+Actions
+Certification de sortie (MRN)
+27FRXXXXXXXXXXXXX1
+02/12/2027
+Douane
+H. Perrin
+—
+Annuler
+Noter une preuve

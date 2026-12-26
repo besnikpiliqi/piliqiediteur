@@ -1,0 +1,402 @@
+[
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Ajouter la charge",
+  "cible": "14:R14.2-fenetre-ajouter-une-charge-apres"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Parcourir",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Type de charge",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "N° de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Date de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Date de paiement",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Mois de TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Établissement concerné",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Fournisseur établi hors de France",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "TTC",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Note",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Ajouter un autre taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "Retirer cette ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "libelle": "TVA déductible",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Enregistrer (à valider par le cabinet)",
+  "cible": "14:R14.2-fenetre-ajouter-une-charge-assistante-apres"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Parcourir",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Type de charge",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "N° de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Date de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Date de paiement",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Mois de TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Établissement concerné",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Fournisseur établi hors de France",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "TTC",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Note",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Ajouter un autre taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "Retirer cette ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "libelle": "TVA déductible proposée",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Enregistrer (à valider par le cabinet)",
+  "cible": "14:R14.2-fenetre-ajouter-une-charge-sans-signataire-apres"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Parcourir",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Type de charge",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "N° de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Date de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Date de paiement",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Mois de TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Établissement concerné",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Fournisseur établi hors de France",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "TTC",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Note",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Ajouter un autre taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "Retirer cette ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "libelle": "TVA déductible proposée",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Ajouter la charge",
+  "cible": "14:R14.2-fenetre-ajouter-une-charge-signataire-apres"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Parcourir",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Type de charge",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "N° de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Date de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Date de paiement",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Mois de TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Établissement concerné",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Fournisseur établi hors de France",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "TTC",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Note",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Ajouter un autre taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "Retirer cette ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-signataire",
+  "libelle": "TVA déductible",
+  "cible": "affichage"
+ }
+]

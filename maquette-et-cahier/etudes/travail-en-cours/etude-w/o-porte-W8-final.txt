@@ -1,0 +1,4 @@
+W8 : 23 pages ; 0 problèmes ; 3 avertissements ; base 150ac2d5 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 11, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : porte-C)
+  à relire base 150ac2d5 différente du commit 7464d804 des consignes
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 0 → 11
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : personnes 0 → 1

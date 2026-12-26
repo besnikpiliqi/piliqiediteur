@@ -1,0 +1,1504 @@
+{
+ "lot": "WBi",
+ "objet": "Les fonctions ailleurs dans PILIQI (achats, lien de paiement, guichet unique, régime micro, e-reporting par journée), pages d'une fonction non prise et place pleine.",
+ "vague": "B",
+ "apres_le_lot": "WBc (les écrans nouveaux C24, W30-PLACE-COMPTABLE et W30-FIN-STOCKAGE partent de la page E24.6-a-faire-retard-et-suspension, que WBc corrige)",
+ "copies_avant": "travail/vague-b-dessin/avant/WBi/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante, sinon elle est figée et ne se touche pas ; les pages depart-* ne se touchent jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Chaque page se dessine une seule fois, avec tous les changements qui la touchent : W29, W27i, la carte et W30 lot 1.",
+  "Aucun « Paiement par lien » vendu à la carte ni à 20 € ; sa bulle « i », là où la règle la met, dit « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. ».",
+  "Jamais « neuf fonctions » ni une formule (Simple, Essentielle, Étendue, Complète) : le forfait et huit fonctions.",
+  "Dans un menu du propriétaire, « Caisse » en tête du groupe « Ventes » ; jamais « Je vends moi-même ici » ni « Je facture moi-même ici ».",
+  "Chaque montant vient d'un cas de travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json (champ « calcul » de l'entrée), jamais d'un calcul à la main.",
+  "Aucune marque de travail, aucune citation de règle hors de la bande, tableaux qui tiennent à 1 280 px, jamais le mot « magasin » ; captures avec cap-lot.sh."
+ ],
+ "nombres": {
+  "pages_vivantes": 19,
+  "variantes_a_corriger": 0,
+  "entrees": 19,
+  "variantes_figees": 6,
+  "ecrans_nouveaux": 16,
+  "pages_a_retirer": 1
+ },
+ "calculs": "travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "WBi-C1",
+   "page": "index",
+   "chemin": "images-module-05/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "",
+   "famille": "Achats et prix de vente",
+   "societes": [],
+   "ce_qui_change": [
+    "Le bon de commande et la remise de fidélité sont dans le forfait.",
+    "Bande : la citation du bon de commande renvoie à la ligne du forfait, abonnements-formules.md l. 20, qui le nomme.",
+    "Ôter « dans la Simple ».",
+    "Ôter « l'Essentielle ».",
+    "Ôter « la Simple ».",
+    "Ôter « « Stock » ».",
+    "Ôter le lien et la vignette de la page retirée N5.13-proposer-depuis-le-stock-bas-formule-legere (l. 1472, 1473, 1474 de la page avant le dessin), avec ses images ; aucun href ni src ne la nomme plus."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 314",
+    "texte": "la vignette de N5.13-proposer-depuis-le-stock-bas-formule-legere se retire avec la page (CARTE-7) ; « les trois formules d'arrondi » (F5.6) parle du calcul d'un prix et reste.",
+    "texte_de_la_carte": "la vignette de N5.13-proposer-depuis-le-stock-bas-formule-legere se retire avec la page (CARTE-7) ; « les trois formules d'arrondi » (F5.6) parle du calcul d'un prix et reste.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 20 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "dans la Simple"
+    },
+    {
+     "texte": "l'Essentielle"
+    },
+    {
+     "texte": "la Simple"
+    },
+    {
+     "texte": "« Stock »"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C2",
+   "page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "chemin": "images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Lien de paiement d'une facture",
+   "societes": [],
+   "ce_qui_change": [
+    "Le paiement par lien est dans le forfait : plus de « Complète » ni de fonction à prendre ; il demande un compte Stripe connecté. La commission ne se montre pas ici (commission-paiement-en-ligne.md l. 28).",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 209",
+    "texte": "le paiement par lien est dans le forfait et demande un compte Stripe connecté.",
+    "texte_de_la_carte": "« demande la fonction « Paiement par lien » ».",
+    "corrigee_pour_la_vague_b": [
+     "« « demande la fonction « Paiement par lien » » » devient « le paiement par lien est dans le forfait et demande un compte Stripe connecté »"
+    ]
+   },
+   "raison": "abonnements-formules.md l. 26 ; abonnements-formules.md l. 20 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Lien de paiement d'une facture (abonnements-formules.md l. 26)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C3",
+   "page": "N7.15-guichet-unique-oss",
+   "chemin": "images-module-07/N7.15-guichet-unique-oss.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Guichet unique",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« là où la formule l'a » devient « avec « TVA en temps réel » » ; le guichet unique est dans le forfait."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 311",
+    "texte": "le guichet unique est dans le forfait ; « là où la formule l'a, depuis la page « TVA » » devient « avec « TVA en temps réel », depuis la page « TVA » ».",
+    "texte_de_la_carte": "le guichet unique est dans le forfait ; « là où la formule l'a, depuis la page « TVA » » devient « avec « TVA en temps réel », depuis la page « TVA » ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "guichet-unique-oss.md l. 90 ; abonnements-formules.md l. 22 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "TVA en temps réel"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "là où la formule l'a, depuis la page « TVA »",
+     "consigne": "consigne de la carte : « avec « TVA en temps réel », depuis la page « TVA » » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "avec « TVA en temps réel », depuis la page « TVA »",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Guichet unique (guichet-unique-oss.md l. 90)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C4",
+   "page": "N11.1-tenue-sortie-du-micro",
+   "chemin": "images-module-11/N11.1-tenue-sortie-du-micro.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · EI Atelier Lemoine",
+   "famille": "Sortie du régime micro",
+   "societes": [],
+   "ce_qui_change": [
+    "« la Complète » devient « Comptabilité » (fonction) ; le message du passage au régime réel nomme la fonction.",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « dans la Complète ».",
+    "Ôter « Changer votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 211",
+    "texte": "« … que PILIQI tient avec la fonction « Comptabilité ». » ; bouton « Ajouter « Comptabilité » » (avec « Charges »).",
+    "texte_de_la_carte": "« … que PILIQI tient avec la fonction « Comptabilité ». » ; bouton « Ajouter « Comptabilité » » (avec « Charges »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 23 ; regime-micro-et-reel.md l. 29 ; abonnements-formules.md l. 43 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "dans la Complète"
+    },
+    {
+     "texte": "Changer votre formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [
+    "Comptabilité"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "hors de la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "l'Essentielle",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Sortie du régime micro (abonnements-formules.md l. 23)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C5",
+   "page": "N11.14-bilan-d-ouverture-apres-le-micro",
+   "chemin": "images-module-11/N11.14-bilan-d-ouverture-apres-le-micro.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · EI Atelier Lemoine",
+   "famille": "Sortie du régime micro",
+   "societes": [],
+   "ce_qui_change": [
+    "« la Complète » devient « Comptabilité » (fonction) ; le message du passage au régime réel nomme la fonction."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 304",
+    "texte": "« état illustratif dans la Complète » devient « état illustratif avec « Comptabilité » ».",
+    "texte_de_la_carte": "« état illustratif dans la Complète » devient « état illustratif avec « Comptabilité » ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 23 ; regime-micro-et-reel.md l. 29 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [
+    "Comptabilité"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "état illustratif dans la Complète",
+     "consigne": "consigne de la carte : « état illustratif avec « Comptabilité » » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "état illustratif avec « Comptabilité »",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Sortie du régime micro (abonnements-formules.md l. 23)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C6",
+   "page": "N11.15-a-faire-passage-au-reel-formule",
+   "chemin": "images-module-11/N11.15-a-faire-passage-au-reel-formule.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · EI Atelier Lemoine",
+   "famille": "Sortie du régime micro",
+   "societes": [],
+   "ce_qui_change": [
+    "« la Complète » devient « Comptabilité » (fonction) ; le message du passage au régime réel nomme la fonction.",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « la Complète ».",
+    "Ôter « la formule ».",
+    "Ôter « Changer votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 212",
+    "texte": "« PILIQI la tient avec la fonction « Comptabilité » ; « Votre comptable » pour la tenir avec lui. » ; bouton « Choisir vos fonctions ».",
+    "texte_de_la_carte": "« PILIQI la tient avec la fonction « Comptabilité » ; « Votre comptable » pour la tenir avec lui. » ; bouton « Choisir vos fonctions ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 23 ; regime-micro-et-reel.md l. 29 ; abonnements-formules.md l. 43 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "Changer votre formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [
+    "Comptabilité"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "formule Essentielle",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "les formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "hors de la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "à la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Sortie du régime micro (abonnements-formules.md l. 23)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C7",
+   "page": "N11.15-faire-r-lemoine-sans-rappel-formules-passage-ree",
+   "chemin": "images-module-11/N11.15-faire-r-lemoine-sans-rappel-formules-passage-ree.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · EI Atelier Lemoine",
+   "famille": "Sortie du régime micro",
+   "societes": [],
+   "ce_qui_change": [
+    "« la Complète » devient « Comptabilité » (fonction) ; le message du passage au régime réel nomme la fonction."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 305",
+    "texte": "« jusqu'au passage à la Complète » devient « jusqu'à l'ajout de « Comptabilité » ».",
+    "texte_de_la_carte": "« jusqu'au passage à la Complète » devient « jusqu'à l'ajout de « Comptabilité » ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 23 ; regime-micro-et-reel.md l. 29 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [
+    "Comptabilité"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "comptabilite.md l. 96",
+     "consigne": "citation morte au commit 348f0bf0 (« comptabilite.md l. 96 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « regime-micro-et-reel.md l. 29 » (questions.md Q60)"
+    },
+    {
+     "texte": "à la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "jusqu'au passage à la Complète",
+     "consigne": "consigne de la carte : « jusqu'à l'ajout de « Comptabilité » » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "regime-micro-et-reel.md l. 29",
+     "consigne": "la citation juste, à la place de « comptabilite.md l. 96 »"
+    },
+    {
+     "texte": "jusqu'à l'ajout de « Comptabilité »",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Sortie du régime micro (abonnements-formules.md l. 23)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C8",
+   "page": "index",
+   "chemin": "images-module-11/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "",
+   "famille": "Sortie du régime micro",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« la Complète » devient « Comptabilité » (fonction) ; le message du passage au régime réel nomme la fonction.",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « des formules ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « formule Essentielle ».",
+    "Ôter « la Complète ».",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 315",
+    "texte": "chaque description qui cite une formule se réécrit avec « Comptabilité » ou le forfait, comme les pages qu'elle décrit.",
+    "texte_de_la_carte": "chaque description qui cite une formule se réécrit avec « Comptabilité » ou le forfait, comme les pages qu'elle décrit.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 23 ; regime-micro-et-reel.md l. 29 ; abonnements-formules.md l. 43 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "des formules"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "formule Essentielle"
+    },
+    {
+     "texte": "la Complète"
+    },
+    {
+     "texte": "la formule"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [
+    "Comptabilité"
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C9",
+   "page": "images-module-05-E5.4-liste-achats-lecture-seule",
+   "chemin": "images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "famille": "Achats et prix de vente",
+   "societes": [],
+   "ce_qui_change": [
+    "Le bon de commande et la remise de fidélité sont dans le forfait.",
+    "Bande : la citation du bon de commande renvoie à la ligne du forfait, abonnements-formules.md l. 20, qui le nomme."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 309",
+    "texte": "même consigne : le bon de commande est dans le forfait.",
+    "texte_de_la_carte": "même consigne : le bon de commande est dans le forfait.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 20 — touchée par la carte",
+   "figees": [
+    "images-module-05/E5.4-liste-achats-lecture-seule.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "chaque formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "achats-et-stock.md l. 117",
+     "consigne": "citation morte au commit 348f0bf0 (« achats-et-stock.md l. 117 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « achats-et-stock.md l. 113 » (questions.md Q60)"
+    },
+    {
+     "texte": "abonnements-formules.md l. 36 (le bon de commande est dans chaque formule)",
+     "consigne": "citation glissée : la ligne citée ne dit pas le bon de commande ; la remplacer, dans cette ligne, par la ligne du forfait qui le nomme : « abonnements-formules.md l. 20 (le bon de commande est dans le forfait) » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "achats-et-stock.md l. 113",
+     "consigne": "la citation juste, à la place de « achats-et-stock.md l. 117 »"
+    },
+    {
+     "texte": "abonnements-formules.md l. 20 (le bon de commande est dans le forfait)",
+     "consigne": "citation glissée : la ligne citée ne dit pas le bon de commande ; la remplacer, dans cette ligne, par la ligne du forfait qui le nomme"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Achats et prix de vente (abonnements-formules.md l. 20)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C10",
+   "page": "images-module-05-E5.4-liste-achats-vide",
+   "chemin": "images-module-1d/images-module-05-E5.4-liste-achats-vide.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "famille": "Achats et prix de vente",
+   "societes": [],
+   "ce_qui_change": [
+    "Le bon de commande et la remise de fidélité sont dans le forfait.",
+    "Bande : la citation du bon de commande renvoie à la ligne du forfait, abonnements-formules.md l. 20, qui le nomme."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 310",
+    "texte": "« (le bon de commande est dans chaque formule) » devient « (le bon de commande est dans le forfait) ».",
+    "texte_de_la_carte": "« (le bon de commande est dans chaque formule) » devient « (le bon de commande est dans le forfait) ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 20 — touchée par la carte",
+   "figees": [
+    "images-module-05/E5.4-liste-achats-vide.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "chaque formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "achats-et-stock.md l. 117",
+     "consigne": "citation morte au commit 348f0bf0 (« achats-et-stock.md l. 117 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « achats-et-stock.md l. 113 » (questions.md Q60)"
+    },
+    {
+     "texte": "abonnements-formules.md l. 36 (le bon de commande est dans chaque formule)",
+     "consigne": "citation glissée : la ligne citée ne dit pas le bon de commande ; la remplacer, dans cette ligne, par la ligne du forfait qui le nomme : « abonnements-formules.md l. 20 (le bon de commande est dans le forfait) » à la place"
+    },
+    {
+     "texte": "(le bon de commande est dans chaque formule)",
+     "consigne": "consigne de la carte : « (le bon de commande est dans le forfait) » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "achats-et-stock.md l. 113",
+     "consigne": "la citation juste, à la place de « achats-et-stock.md l. 117 »"
+    },
+    {
+     "texte": "abonnements-formules.md l. 20 (le bon de commande est dans le forfait)",
+     "consigne": "citation glissée : la ligne citée ne dit pas le bon de commande ; la remplacer, dans cette ligne, par la ligne du forfait qui le nomme"
+    },
+    {
+     "texte": "(le bon de commande est dans le forfait)",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Achats et prix de vente (abonnements-formules.md l. 20)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C11",
+   "page": "images-module-05-E5.4-liste-achats",
+   "chemin": "images-module-1d/images-module-05-E5.4-liste-achats.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "famille": "Achats et prix de vente",
+   "societes": [],
+   "ce_qui_change": [
+    "Le bon de commande et la remise de fidélité sont dans le forfait.",
+    "Bande : la citation du bon de commande renvoie à la ligne du forfait, abonnements-formules.md l. 20, qui le nomme."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 308",
+    "texte": "« (le bon de commande est dans chaque formule) » devient « (le bon de commande est dans le forfait) ».",
+    "texte_de_la_carte": "« (le bon de commande est dans chaque formule) » devient « (le bon de commande est dans le forfait) ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 20 — touchée par la carte",
+   "figees": [
+    "images-module-05/E5.4-liste-achats.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 21",
+     "consigne": "citation morte au commit 348f0bf0 (« api-et-webhooks.md l. 21 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « api-et-webhooks.md l. 16 » (questions.md Q60)"
+    },
+    {
+     "texte": "chaque formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "achats-et-stock.md l. 117",
+     "consigne": "citation morte au commit 348f0bf0 (« achats-et-stock.md l. 117 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « achats-et-stock.md l. 113 » (questions.md Q60)"
+    },
+    {
+     "texte": "abonnements-formules.md l. 36 (le bon de commande est dans chaque formule)",
+     "consigne": "citation glissée : la ligne citée ne dit pas le bon de commande ; la remplacer, dans cette ligne, par la ligne du forfait qui le nomme : « abonnements-formules.md l. 20 (le bon de commande est dans le forfait) » à la place"
+    },
+    {
+     "texte": "(le bon de commande est dans chaque formule)",
+     "consigne": "consigne de la carte : « (le bon de commande est dans le forfait) » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "api-et-webhooks.md l. 16",
+     "consigne": "la citation juste, à la place de « api-et-webhooks.md l. 21 »"
+    },
+    {
+     "texte": "achats-et-stock.md l. 113",
+     "consigne": "la citation juste, à la place de « achats-et-stock.md l. 117 »"
+    },
+    {
+     "texte": "abonnements-formules.md l. 20 (le bon de commande est dans le forfait)",
+     "consigne": "citation glissée : la ligne citée ne dit pas le bon de commande ; la remplacer, dans cette ligne, par la ligne du forfait qui le nomme"
+    },
+    {
+     "texte": "(le bon de commande est dans le forfait)",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Achats et prix de vente (abonnements-formules.md l. 20)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C12",
+   "page": "images-module-05-E5.9-prix-de-vente-lecture-seule",
+   "chemin": "images-module-1d/images-module-05-E5.9-prix-de-vente-lecture-seule.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "famille": "Achats et prix de vente",
+   "societes": [],
+   "ce_qui_change": [
+    "Le bon de commande et la remise de fidélité sont dans le forfait.",
+    "Bande : la citation du bon de commande renvoie à la ligne du forfait, abonnements-formules.md l. 20, qui le nomme."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 307",
+    "texte": "« dans les formules qui l'ont » devient « dans le forfait ».",
+    "texte_de_la_carte": "« dans les formules qui l'ont » devient « dans le forfait ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 20 — touchée par la carte",
+   "figees": [
+    "images-module-05/E5.9-prix-de-vente-lecture-seule.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "les formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "dans les formules qui l'ont",
+     "consigne": "consigne de la carte : « dans le forfait » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "dans le forfait",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Achats et prix de vente (abonnements-formules.md l. 20)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C13",
+   "page": "images-module-05-E5.9-prix-de-vente",
+   "chemin": "images-module-1d/images-module-05-E5.9-prix-de-vente.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "famille": "Achats et prix de vente",
+   "societes": [],
+   "ce_qui_change": [
+    "Le bon de commande et la remise de fidélité sont dans le forfait.",
+    "Bande : la citation du bon de commande renvoie à la ligne du forfait, abonnements-formules.md l. 20, qui le nomme."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 306",
+    "texte": "la remise de fidélité « dans les formules qui l'ont » devient « dans le forfait ».",
+    "texte_de_la_carte": "la remise de fidélité « dans les formules qui l'ont » devient « dans le forfait ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 20 — touchée par la carte",
+   "figees": [
+    "images-module-05/E5.9-prix-de-vente.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Achats et prix de vente (abonnements-formules.md l. 20)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null,
+   "paires_de_la_carte_sans_objet": [
+    {
+     "ancien": "dans les formules qui l'ont",
+     "nouveau": "dans le forfait"
+    }
+   ]
+  },
+  {
+   "id": "WBi-C14",
+   "page": "images-module-06-E6.11-paiement-en-ligne-choisi",
+   "chemin": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-choisi.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "famille": "Lien de paiement d'une facture",
+   "societes": [],
+   "ce_qui_change": [
+    "Le paiement par lien est dans le forfait : plus de « Complète » ni de fonction à prendre ; il demande un compte Stripe connecté. La commission ne se montre pas ici (commission-paiement-en-ligne.md l. 28)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 302",
+    "texte": "« dans la Complète » s'ôte : le paiement par lien est dans le forfait.",
+    "texte_de_la_carte": "« dans la Complète » devient « avec « Paiement par lien » ».",
+    "corrigee_pour_la_vague_b": [
+     "« « dans la Complète » devient « avec « Paiement par lien » » » devient « « dans la Complète » s'ôte : le paiement par lien est dans le forfait »"
+    ]
+   },
+   "raison": "abonnements-formules.md l. 26 ; abonnements-formules.md l. 20 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Lien de paiement d'une facture (abonnements-formules.md l. 26)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C15",
+   "page": "images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe",
+   "chemin": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "famille": "Lien de paiement d'une facture",
+   "societes": [],
+   "ce_qui_change": [
+    "Le paiement par lien est dans le forfait : plus de « Complète » ni de fonction à prendre ; il demande un compte Stripe connecté. La commission ne se montre pas ici (commission-paiement-en-ligne.md l. 28)."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "abonnements-formules.md l. 26 ; abonnements-formules.md l. 20 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "dans la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "hors de la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Lien de paiement d'une facture (abonnements-formules.md l. 26)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C16",
+   "page": "images-module-07-E7.9-tva-de-la-societe-guichet-unique",
+   "chemin": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Guichet unique",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« là où la formule l'a » devient « avec « TVA en temps réel » » ; le guichet unique est dans le forfait."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 312",
+    "texte": "« là où la formule a la page « TVA » » devient « avec « TVA en temps réel » ».",
+    "texte_de_la_carte": "« là où la formule a la page « TVA » » devient « avec « TVA en temps réel » ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "guichet-unique-oss.md l. 90 ; abonnements-formules.md l. 22 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "TVA en temps réel"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "là où la formule a la page « TVA »",
+     "consigne": "consigne de la carte : « avec « TVA en temps réel » » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "avec « TVA en temps réel »",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Guichet unique (guichet-unique-oss.md l. 90)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C17",
+   "page": "images-module-2b-N10-politique-de-confidentialite",
+   "chemin": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Politique de confidentialité",
+   "societes": [],
+   "ce_qui_change": [
+    "Le compte Stripe de plateforme reçoit aussi, sans aucune donnée du payeur, la commission que Stripe retient pour PILIQI."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "donnees-personnelles.md l. 39 — touchée par W30 lot 1",
+   "figees": [
+    "images-module-2b/N10-politique-de-confidentialite.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "commission"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Politique de confidentialité (donnees-personnelles.md l. 39)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C18",
+   "page": "N9.6-e-reporting-attente-de-la-cloture",
+   "chemin": "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "E-reporting par journée (reste de la vague A)",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« En attente de la clôture » disparaît : chaque journée se dépose finie à minuit, d'après les ventes et encaissements du jour, jamais d'après une clôture.",
+    "Ôter « En attente de la clôture »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "facture-electronique.md l. 101 — reste de la vague A : « En attente de la clôture », contraire à facture-electronique.md l. 101",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "En attente de la clôture"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "En attente de la clôture",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · E-reporting par journée (reste de la vague A) (facture-electronique.md l. 101)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBi-C19",
+   "page": "index",
+   "chemin": "images-module-09/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "",
+   "famille": "E-reporting par journée (reste de la vague A)",
+   "societes": [],
+   "ce_qui_change": [
+    "« En attente de la clôture » disparaît : chaque journée se dépose finie à minuit, d'après les ventes et encaissements du jour, jamais d'après une clôture.",
+    "Ôter « en attente de la clôture ».",
+    "Ôter « En attente de la clôture »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "facture-electronique.md l. 101 — reste de la vague A : sa vignette de N9.6 dit « en attente de la clôture » (facture-electronique.md l. 101)",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "en attente de la clôture"
+    },
+    {
+     "texte": "En attente de la clôture"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  }
+ ],
+ "pages_a_retirer": [
+  {
+   "chemin": "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html",
+   "raison": "les quantités proposées depuis le stock bas sont dans le forfait (abonnements-formules.md l. 20) : ce refus n'existe plus",
+   "qui": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "images": [
+    "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere-clair-1280.webp",
+    "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere-clair-390.webp",
+    "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere-sombre-1280.webp",
+    "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere-sombre-390.webp"
+   ],
+   "variantes": [],
+   "documents_qui_la_nomment": [
+    {
+     "document": "images-module-05/index.html",
+     "lignes": [
+      1472,
+      1473,
+      1474
+     ],
+     "consigne": "ôter le lien et la vignette de la page retirée : fait par le lot WBi en dessinant cette page (WBi-C1)"
+    },
+    {
+     "document": "images-module-1d/LISEZMOI-ECH-W2.md",
+     "lignes": [
+      18
+     ],
+     "consigne": "écrire « (retirée en vague B) » sur chaque ligne qui la nomme ; rien d'autre ne change"
+    }
+   ]
+  }
+ ],
+ "boutons_otes": [],
+ "exclus": [
+  {
+   "chemin": "images-module-05/E5.4-liste-achats-lecture-seule.html",
+   "raison": "variante figée de images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-05/E5.4-liste-achats-vide.html",
+   "raison": "variante figée de images-module-1d/images-module-05-E5.4-liste-achats-vide.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-05/E5.4-liste-achats.html",
+   "raison": "variante figée de images-module-1d/images-module-05-E5.4-liste-achats.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-05/E5.9-prix-de-vente-lecture-seule.html",
+   "raison": "variante figée de images-module-1d/images-module-05-E5.9-prix-de-vente-lecture-seule.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-05/E5.9-prix-de-vente.html",
+   "raison": "variante figée de images-module-1d/images-module-05-E5.9-prix-de-vente.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-2b/N10-politique-de-confidentialite.html",
+   "raison": "variante figée de images-module-1d/images-module-2b-N10-politique-de-confidentialite.html : son texte visible diffère de la page vivante"
+  }
+ ],
+ "ecrans_nouveaux": [
+  {
+   "lot": "WBi",
+   "id": "C08",
+   "chemin": "images-module-1d/images-module-24-C08-fonction-non-prise-proprietaire.html",
+   "nom": "Page d'une fonction non prise, propriétaire",
+   "depart": "adresse de « Charges » ouverte sans la fonction",
+   "compte": "Propriétaire · EI Atelier Lemoine",
+   "modele": "images-module-24/E24.4-menu-societe-abonnement.html",
+   "regle": "abonnements-formules.md l. 31",
+   "calcul": [],
+   "etats": {
+    "rempli": "« « Charges » n'est pas dans votre abonnement. » et « Ajouter cette fonction »",
+    "vide": "sans objet",
+    "refus": "C08b"
+   },
+   "doit_apparaitre": [
+    "« Charges » n'est pas dans votre abonnement.",
+    "Ajouter cette fonction"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (adresse de « Charges » ouverte sans la fonction) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBi",
+   "id": "C08b",
+   "chemin": "images-module-1d/images-module-24-C08b-fonction-non-prise-autre-compte.html",
+   "nom": "La même, autre compte",
+   "depart": "adresse de « Comptabilité » ouverte sans la fonction",
+   "compte": "Administrateur · SARL Boulangerie des Quais",
+   "modele": "images-module-24/E24.4-menu-societe-abonnement.html",
+   "regle": "abonnements-formules.md l. 31",
+   "calcul": [],
+   "etats": {
+    "rempli": "« « Comptabilité » n'est pas dans votre abonnement. », sans bouton",
+    "vide": "sans objet",
+    "refus": "le geste est refusé avec le même message"
+   },
+   "doit_apparaitre": [
+    "« Comptabilité » n'est pas dans votre abonnement."
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (adresse de « Comptabilité » ouverte sans la fonction) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBi",
+   "id": "C10",
+   "chemin": "images-module-1d/images-module-24-C10-devis-sans-devis-en-ligne.html",
+   "nom": "Fiche d'un devis sans « Devis en ligne »",
+   "depart": "images-module-1d/images-module-07-E7.2-fiche-devis-envoye-envois.html",
+   "compte": "Propriétaire · EI Atelier Lemoine",
+   "modele": "images-module-1d/images-module-07-E7.2-fiche-devis-envoye-envois.html",
+   "regle": "abonnements-formules.md l. 21",
+   "calcul": [],
+   "etats": {
+    "rempli": "« Émettre », imprimer, noter l'accord ou le refus ; ni « Envoyer par e-mail » ni lien",
+    "vide": "sans objet",
+    "refus": "« Envoyer par e-mail » appelé par son adresse : « « Devis en ligne » n'est pas dans votre abonnement. »"
+   },
+   "doit_apparaitre": [
+    "Noter l'accord"
+   ],
+   "page_de_depart": "images-module-1d/images-module-07-E7.2-fiche-devis-envoye-envois.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 07:E7.2-fiche-devis-envoye-envois → 24:C10-devis-sans-devis-en-ligne"
+  },
+  {
+   "lot": "WBi",
+   "id": "C11",
+   "chemin": "images-module-1d/images-module-24-C11-societe-au-forfait-seul.html",
+   "nom": "Menu et tableau de bord de la société au forfait seul",
+   "depart": "images-module-24/E24.4-menu-societe-abonnement.html",
+   "compte": "Propriétaire · EI Atelier Lemoine",
+   "modele": "images-module-24/E24.4-menu-societe-abonnement.html",
+   "regle": "abonnements-formules.md l. 30",
+   "calcul": [],
+   "etats": {
+    "rempli": "ni « TVA », ni « Charges », ni « Trésorerie », ni « Cabinet comptable », ni comptabilité, ni chiffres clés",
+    "vide": "sans objet",
+    "refus": "C08"
+   },
+   "doit_apparaitre": [
+    "Abonnement"
+   ],
+   "page_de_depart": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 24:E24.4-menu-societe-abonnement → 24:C11-societe-au-forfait-seul"
+  },
+  {
+   "lot": "WBi",
+   "id": "C11b",
+   "chemin": "images-module-1d/images-module-24-C11b-etablissement-au-forfait-seul.html",
+   "nom": "Menu d'un établissement au forfait seul",
+   "depart": "tableau de bord d'un établissement",
+   "compte": "Propriétaire · EI Atelier Lemoine",
+   "modele": "images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html",
+   "regle": "abonnements-formules.md l. 30 ; ecrans.md l. 96",
+   "calcul": [],
+   "etats": {
+    "rempli": "« Caisse » en tête de « Ventes » ; « Paiement en ligne » (au forfait) ; ni « Charges » ni chiffres clés ; stock, commandes, inventaire et stock bas restent",
+    "vide": "sans objet",
+    "refus": "C08"
+   },
+   "doit_apparaitre": [
+    "Paiement en ligne",
+    "Caisse"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (tableau de bord d'un établissement) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBi",
+   "id": "C12",
+   "chemin": "images-module-1d/images-module-24-C12-autorisations-hors-abonnement.html",
+   "nom": "Autorisations d'une fonction non prise",
+   "depart": "images-module-1/B-autorisations-vendeur.html",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html",
+   "regle": "abonnements-formules.md l. 31",
+   "calcul": [],
+   "etats": {
+    "rempli": "les autorisations de « Comptabilité » grisées, « Hors de votre abonnement »",
+    "vide": "sans objet",
+    "refus": "les cases grisées ne se cochent pas"
+   },
+   "doit_apparaitre": [
+    "Hors de votre abonnement"
+   ],
+   "page_de_depart": "images-module-1/B-autorisations-vendeur.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 1:B-autorisations-vendeur → 24:C12-autorisations-hors-abonnement"
+  },
+  {
+   "lot": "WBi",
+   "id": "C20",
+   "chemin": "images-module-1d/images-module-24-C20-charges-apres-retrait.html",
+   "nom": "« Charges » en lecture seule après son retrait",
+   "depart": "images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+   "regle": "abonnements-formules.md l. 44",
+   "calcul": [],
+   "etats": {
+    "rempli": "charges, notes de frais et indemnités lisibles et téléchargeables, sans ajout ; bandeau et « Ajouter cette fonction »",
+    "vide": "sans objet",
+    "refus": "ajouter une charge : refusé"
+   },
+   "doit_apparaitre": [
+    "Ajouter cette fonction"
+   ],
+   "page_de_depart": "images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 10:E10.1-charges-entete-et-tva-du-mois → 24:C20-charges-apres-retrait"
+  },
+  {
+   "lot": "WBi",
+   "id": "C21",
+   "chemin": "images-module-1d/images-module-24-C21-tva-apres-retrait.html",
+   "nom": "CA3 notées lisibles après le retrait de « TVA en temps réel »",
+   "depart": "images-module-1d/images-module-03-E3.10-tva-societe-jour-de-depot-non-saisi.html",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-1d/images-module-03-E3.10-tva-societe-jour-de-depot-non-saisi.html",
+   "regle": "abonnements-formules.md l. 44",
+   "calcul": [],
+   "etats": {
+    "rempli": "déclarations déjà notées seules, sans TVA du mois",
+    "vide": "aucune CA3 notée : la page se cache",
+    "refus": "noter une CA3 : refusé"
+   },
+   "doit_apparaitre": [
+    "TVA en temps réel"
+   ],
+   "page_de_depart": "images-module-1d/images-module-03-E3.10-tva-societe-jour-de-depot-non-saisi.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 03:E3.10-tva-societe-jour-de-depot-non-saisi → 24:C21-tva-apres-retrait"
+  },
+  {
+   "lot": "WBi",
+   "id": "C22",
+   "chemin": "images-module-1d/images-module-24-C22-comptabilite-apres-retrait.html",
+   "nom": "« Comptabilité » en lecture seule après son retrait",
+   "depart": "images-module-1d/images-module-11-E11.6-comptabilite-tenue-dans-piliqi.html",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-1d/images-module-11-E11.6-comptabilite-tenue-dans-piliqi.html",
+   "regle": "abonnements-formules.md l. 44",
+   "calcul": [],
+   "etats": {
+    "rempli": "exercices et mois tenus lisibles et téléchargeables, exercice en cours « Tenue hors de PILIQI par mon expert-comptable »",
+    "vide": "sans objet",
+    "refus": "saisir une écriture : refusé"
+   },
+   "doit_apparaitre": [
+    "Tenue hors de PILIQI par mon expert-comptable"
+   ],
+   "page_de_depart": "images-module-1d/images-module-11-E11.6-comptabilite-tenue-dans-piliqi.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 11:E11.6-comptabilite-tenue-dans-piliqi → 24:C22-comptabilite-apres-retrait"
+  },
+  {
+   "lot": "WBi",
+   "id": "C23",
+   "chemin": "images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html",
+   "nom": "Dépôt d'une pièce refusé, place pleine, dans le panneau d'un établissement",
+   "espace": "panneau",
+   "depart": "images-module-1d/images-module-05-E5.6-fiche-achat.html",
+   "compte": "Propriétaire · SARL Boulangerie des Quais (panneau de « Boulangerie des Quais · Lyon 2e »)",
+   "modele": "images-module-1d/images-module-05-E5.6-joindre-la-facture.html",
+   "regle": "place-des-documents.md l. 18 ; abonnements.md l. 37",
+   "calcul": [],
+   "etats": {
+    "rempli": "le 10/01/2028, propriétaire, panneau de « Boulangerie des Quais · Lyon 2e », pièce d'une facture d'achat de son fournisseur : « Ce fichier n'a pas été enregistré : la place des documents déposés de la société est pleine. Rien ne s'efface. » et « Ajoutez « Stockage » dans l'espace de la société, page « Abonnement ». », sans aucun chiffre de la place et sans bouton ; l'achat se valide « pièce du fournisseur manquante » (place-des-documents.md l. 19). Le modèle E5.6 (Mobile Express, Montreuil) ne donne que la mise en page : société, établissement, compte et fournisseur sont ceux de Boulangerie des Quais (questions.md Q70)",
+    "vide": "administrateur qui a accès à tous les établissements (état illustratif, questions.md Q70) : « Ce fichier n'a pas été enregistré : la place des documents déposés de la société est pleine. Rien ne s'efface. » et « Seul le propriétaire change les fonctions et les options. », sans chiffre ni bouton",
+    "refus": "autre compte, deux fichiers déposés (état illustratif) : « Ces fichiers n'ont pas été enregistrés pour le moment. Rien ne s'efface. Demandez au propriétaire. », sans parler de la place"
+   },
+   "doit_apparaitre": [
+    "Ce fichier n'a pas été enregistré : la place des documents déposés de la société est pleine. Rien ne s'efface.",
+    "Ajoutez « Stockage » dans l'espace de la société, page « Abonnement »."
+   ],
+   "doit_manquer": [
+    "Il reste 2,1 Mo ; cet envoi pèse 4,2 Mo.",
+    "Il reste",
+    "utilisés sur",
+    "Mo restant",
+    "Ajouter « Stockage »",
+    "Vos documents déposés occupent"
+   ],
+   "page_de_depart": "images-module-1d/images-module-05-E5.6-fiche-achat.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 05:E5.6-fiche-achat → 24:C23-depot-refuse-place-pleine"
+  },
+  {
+   "lot": "WBi",
+   "id": "C23b",
+   "chemin": "images-module-1d/images-module-24-C23b-depot-refuse-place-pleine-espace-de-la-societe.html",
+   "nom": "Dépôt d'une pièce refusé, place pleine, dans l'espace de la société",
+   "espace": "societe",
+   "depart": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-carburant.html",
+   "compte": "Propriétaire · SARL Boulangerie des Quais (espace de la société)",
+   "modele": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-carburant.html",
+   "regle": "place-des-documents.md l. 18 ; abonnements.md l. 37",
+   "calcul": [],
+   "etats": {
+    "rempli": "le 10/01/2028, propriétaire, espace de la société, « Charges », la pièce d'une charge : « Ce fichier n'a pas été enregistré : la place des documents déposés de la société est pleine. Rien ne s'efface. », « Il reste 2,1 Mo ; cet envoi pèse 4,2 Mo. » et le bouton « Ajouter « Stockage » », qui ouvre « Changer vos fonctions et vos options » sur « Stockage » ; la charge reste à valider, sans TVA déduite (C27). Le modèle (Mobile Express) ne donne que la mise en page : société et compte sont ceux de Boulangerie des Quais (questions.md Q70)",
+    "vide": "administrateur qui a accès à tous les établissements (état illustratif) : le même message et la même place, sans bouton, avec « Seul le propriétaire change les fonctions et les options. »",
+    "refus": "autre compte, deux fichiers déposés (état illustratif) : « Ces fichiers n'ont pas été enregistrés pour le moment. Rien ne s'efface. Demandez au propriétaire. », sans la place"
+   },
+   "doit_apparaitre": [
+    "Ce fichier n'a pas été enregistré : la place des documents déposés de la société est pleine. Rien ne s'efface.",
+    "Il reste 2,1 Mo ; cet envoi pèse 4,2 Mo.",
+    "Ajouter « Stockage »"
+   ],
+   "page_de_depart": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-carburant.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 10:E10.1-ajouter-une-charge-carburant → 24:C23b-depot-refuse-place-pleine-espace-de-la-societe"
+  },
+  {
+   "lot": "WBi",
+   "id": "C24",
+   "chemin": "images-module-1d/images-module-24-C24-a-faire-place-a-80.html",
+   "nom": "« À faire » : place des documents à 80 %",
+   "depart": "« À faire » de l'espace de la société",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-1d/images-module-24-E24.6-a-faire-retard-et-suspension.html",
+   "regle": "place-des-documents.md l. 21",
+   "calcul": [],
+   "etats": {
+    "rempli": "le 13/12/2027 (questions.md Q66) : « Vos documents déposés occupent 819,2 Mo sur 1 Go compris. Au-delà, vos nouveaux dépôts seront refusés ; rien ne s'efface. » avec « Ajouter « Stockage » »",
+    "vide": "sous 80 % : pas d'entrée",
+    "refus": "l'administrateur de tous les établissements : sans bouton, « Seul le propriétaire change les fonctions et les options. »"
+   },
+   "doit_apparaitre": [
+    "Vos documents déposés occupent 819,2 Mo sur 1 Go compris."
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (« À faire » de l'espace de la société) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBi",
+   "id": "W30-PLACE-COMPTABLE",
+   "chemin": "images-module-1d/images-module-24-W30-alerte-place-pleine-envoi-du-comptable.html",
+   "nom": "Alerte : place pleine née d'un envoi du comptable",
+   "depart": "« À faire » et cloche de l'espace de la société",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-1d/images-module-24-E24.6-a-faire-retard-et-suspension.html",
+   "regle": "place-des-documents.md l. 21",
+   "calcul": [],
+   "etats": {
+    "rempli": "chemin illustratif, le 10/01/2028, si un dépôt du comptable avait porté la place à 1 Go avant tout envoi refusé (questions.md Q66) : « La place de vos documents déposés est pleine : vos prochains dépôts seront refusés ; ceux de votre comptable continuent. Rien ne s'efface ; les documents faits par PILIQI et les factures électroniques reçues continuent sans limite. »",
+    "vide": "sans objet",
+    "refus": "l'administrateur : sans bouton"
+   },
+   "doit_apparaitre": [
+    "vos prochains dépôts seront refusés ; ceux de votre comptable continuent."
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (« À faire » et cloche de l'espace de la société) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBi",
+   "id": "W30-FIN-STOCKAGE",
+   "chemin": "images-module-1d/images-module-24-W30-alerte-fin-de-stockage.html",
+   "nom": "Alerte : « Stockage » a pris fin, place au-delà de la place comprise",
+   "depart": "« À faire » et cloche de l'espace de la société, le 01/01/2028",
+   "compte": "Propriétaire · SAS Mobile Express",
+   "modele": "images-module-1d/images-module-24-E24.6-a-faire-retard-et-suspension.html",
+   "regle": "place-des-documents.md l. 23 ; place-des-documents.md l. 21",
+   "calcul": [],
+   "etats": {
+    "rempli": "l'« À faire », la cloche et le bandeau de la page « Abonnement » disent « « Stockage » a pris fin : vos documents déposés occupent 1,4 Go pour 1 Go compris ; vos nouveaux dépôts sont refusés. Rien ne s'efface. », avec « Ajouter « Stockage » » ; l'e-mail dit la même phrase",
+    "vide": "à la fin de « Stockage », place sous 80 % : aucune alerte ; entre 80 % et la place comprise : l'alerte de 80 % (C24)",
+    "refus": "l'administrateur de tous les établissements : la même alerte, sans bouton, « Seul le propriétaire change les fonctions et les options. » ; tout autre compte : aucune alerte ; à un dépôt, « Ces fichiers n'ont pas été enregistrés pour le moment. Rien ne s'efface. Demandez au propriétaire. »"
+   },
+   "doit_apparaitre": [
+    "« Stockage » a pris fin : vos documents déposés occupent 1,4 Go pour 1 Go compris ; vos nouveaux dépôts sont refusés. Rien ne s'efface.",
+    "Ajouter « Stockage »"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (« À faire » et cloche de l'espace de la société, le 01/01/2028) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBi",
+   "id": "C25",
+   "chemin": "images-module-1d/images-module-24-C25-tresorerie-sans-tva.html",
+   "nom": "« Trésorerie » sans « TVA en temps réel »",
+   "depart": "images-module-1d/images-module-10-E10.4-tresorerie.html",
+   "compte": "Propriétaire · EI Studio Marchal (avant le 16/11/2027 : sans « Trésorerie » ; image après)",
+   "modele": "images-module-1d/images-module-10-E10.4-tresorerie.html",
+   "regle": "abonnements-formules.md l. 32",
+   "calcul": [],
+   "etats": {
+    "rempli": "banque, espèces, factures à encaisser, sans TVA estimée ni échéance de la CA3",
+    "vide": "sans objet",
+    "refus": "sans objet"
+   },
+   "doit_apparaitre": [
+    "Factures à encaisser"
+   ],
+   "page_de_depart": "images-module-1d/images-module-10-E10.4-tresorerie.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 10:E10.4-tresorerie → 24:C25-tresorerie-sans-tva"
+  },
+  {
+   "lot": "WBi",
+   "id": "C27",
+   "chemin": "images-module-1d/images-module-24-C27-charge-en-attente-de-sa-piece.html",
+   "nom": "Charge en attente de sa pièce, place pleine",
+   "depart": "images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+   "compte": "Propriétaire · SARL Boulangerie des Quais",
+   "modele": "images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+   "regle": "place-des-documents.md l. 19",
+   "calcul": [],
+   "etats": {
+    "rempli": "le 10/01/2028, après le refus de sa pièce (C23b ; questions.md Q66) : la charge reste « À valider », sans TVA déduite, jusqu'au dépôt de sa pièce",
+    "vide": "sans objet",
+    "refus": "valider : refusé sans pièce"
+   },
+   "doit_apparaitre": [
+    "À valider"
+   ],
+   "page_de_depart": "images-module-1d/images-module-10-E10.1-charges-entete-et-tva-du-mois.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 10:E10.1-charges-entete-et-tva-du-mois → 24:C27-charge-en-attente-de-sa-piece"
+  }
+ ]
+}

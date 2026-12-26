@@ -1,0 +1,264 @@
+
+Fiche du dossier, fiscalité et réglages : code d’activité de Maison Ferrand
+Annotation de maquette · ne se code pas
+Correction proposée
+ · Fiche d’un dossier du cabinet (Maison Ferrand), page E3.11 : le libellé ou le code d’activité faussé (un mot du vocabulaire avait pu réécrire le libellé officiel, par exemple « … en établissement ») est remplacé par un code de la NAF 2025 et son libellé officiel exact. Écran dessiné par Claude en partie 3.
+Données fixes
+ · « 47.29Z · Autres commerces de détail alimentaires en etablissement spécialisé » devient « 47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a. » : le remplacement d’un mot du vocabulaire avait réécrit un libellé officiel de la NAF rév. 2 ; la démonstration prend un code de la NAF 2025 avec son libellé exact, lu dans le fichier de l’INSEE (demonstration.md l. 37).
+Écran touché
+ · le reste de l’écran est gardé tel quel.
+F26.2
+ · libellé faussé de la page images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe ; l’image la plus récente de cet écran est prise.
+Q26.9, question ouverte
+ · le cas réel d’un code de la NAF rév. 2 n’est pas tranché (question ouverte).
+Changé
+ · menu de l’espace du cabinet : l’ancien menu (Tableau de bord, Collaborateurs, Identité, Clients, Nouveau client, groupe « Proposé · cahier des charges », À traiter, Collaborateurs et droits) est remplacé par le menu entier de Claire D., propriétaire du cabinet (page de référence REF-11 : Accueil, Dossiers, Portefeuille, Juridique, Échéancier, Messagerie, les neuf dossiers et « Nouveau dossier », Membres et équipes, Identité du cabinet, Vérification, Télécharger les documents, Honoraires à facturer, Mon temps, Journal d’audit, Données personnelles, Abonnement, API et webhooks, Assistance de PILIQI, groupe « Cabinet », pied « Règles fiscales 2027.4 ») ; l’entrée « Maison Ferrand » est marquée ; « Juridique » suit « Portefeuille » (ecrans.md l. 98 ; nouveau-piliqi.md l. 34 ; missions-du-cabinet.md l. 50) ; « À traiter » n’y est plus : le tableau de bord est le seul endroit où se rassemble ce qui reste à faire (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes
+ · l’en-tête du compte dit « Claire D. » et « Propriétaire du cabinet », comme ses données fixes (ecrans.md l. 98 ; nouveau-piliqi.md l. 34) ; « SIREN 009900119 » s’écrit « 009 900 119 ».
+Retiré
+ · le montant « 2 060 € » de l’échéance « CFE 2027 (solde) » (« Un avis par commune d’implantation · prélèvement à l’échéance ») : une échéance ne porte un montant que d’une déclaration préparée, copiée ou notée, ou d’un calcul d’acompte d’impôt sur les sociétés que le cabinet a remis ; PILIQI n’estime pas la CFE. La ligne garde son intitulé, sa date, son texte et son état, sans montant, comme « TVA de décembre (CA3) · Planifié » (production-comptable-du-cabinet.md l. 31 ; comptabilite.md l. 104).
+Retiré
+ · l’échéance « Déclaration OSS du 4e trimestre (ventes à distance UE) · Guichet unique : TVA de chaque pays de l’Union, payée en une fois · 520 € · Planifié 31 janv. 2028 » : aucune déclaration n’est préparée, copiée ni notée, et PILIQI ne tient pas le guichet unique OSS, limite connue ; la mission « Déclarations OSS trimestrielles » reste, déclaration que le cabinet dépose hors de PILIQI (QM47, option a) (production-comptable-du-cabinet.md l. 30 ; production-comptable-du-cabinet.md l. 31 ; societe-et-etablissements.md l. 121 ; societe-et-etablissements.md l. 129 ; territoires-et-ventes-hors-de-france.md l. 73 ; equipe-du-cabinet.md l. 61).
+Retiré
+ · la pastille « Guichet unique OSS » des réglages fiscaux de 0702 : PILIQI ne tient pas le guichet unique OSS (QM47, option a) (societe-et-etablissements.md l. 121 ; societe-et-etablissements.md l. 129 ; territoires-et-ventes-hors-de-france.md l. 73).
+Données fixes
+ · Mission de 0702 : « Tenue de la comptabilité des 2 établissements et TVA mensuelle » devient « Tenue de la comptabilité des 5 établissements et TVA mensuelle », et « Honoraires : 950 € HT par mois (2 établissements, OSS) » devient « Honoraires : 780 € HT par mois (5 établissements, OSS) », le forfait de la facture FAC-CAB-2027-000292 et de R16.1 ; « Tenue par mon cabinet » couvre tous les établissements de la société ; les anciens textes ne valent plus (donnees-fixes-des-images.md l. 102 ; comptabilite.md l. 16 ; maquette/demo/fictif/m01.js l. 101 à l. 105).
+Données fixes
+ · Équipe du dossier 0702 : « Claire D. · Expert-comptable signataire · propriétaire du cabinet » part de la liste ; le dossier n’a pas de signataire au 03/12/2027 ; Sarah V., gestionnaire de paie, s’y ajoute : l’équipe est « PR IB ML SV », comme sur R13.4 ; l’ancienne équipe ne vaut plus (donnees-fixes-des-images.md l. 102 ; donnees-fixes-des-images.md l. 123 ; equipe-du-cabinet.md l. 32).
+Changé
+ · Barre des onglets du dossier 0702, vue par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : un onglet ne s’y montre qu’aux rôles qui le lisent. Retiré : « Juridique » (ouvert au juriste et au signataire) ; « Conseil et IS » (ouvert aux rôles qui tiennent la comptabilité du dossier). Ajouté : « Paie et DSN » (le propriétaire du cabinet y lit les totaux du mois et l’état des DSN). La barre devient « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers ; QM73, décision de Claude, option recommandée).
+Données fixes
+ · En-tête du dossier 0702 : « Espace relié depuis le 04/01/2027 CD PR IB ML Synthèse » → « Espace relié depuis le 04/01/2027 PR IB ML SV Synthèse » (Claire D. n’a pas de rôle dans 0702 ; Sarah V. en est la gestionnaire de paie) (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Données fixes
+ · « Établissements Lyon · Les Halles · Fort-de-France · Martinique » → « Établissements Lyon · Les Halles · Fort-de-France · Martinique · Marigot · Boutique et location de voitures · Gustavia · Hôtel (fermé le 24/10/2027) · Saint-Pierre · Gîte » (donnees-fixes-des-images.md l. 123 ; societe-et-etablissements.md l. 25 ; maquette/demo/fictif/m01.js l. 101 à l. 105).
+Données fixes
+ · « Mission et équipe » : « Juridique annuel Honoraires 780 € HT par mois (5 établissements, OSS) » → « Juridique annuel Paie et DSN (6 salariés) Honoraires 780 € HT par mois (5 établissements, OSS, paie) » (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Données fixes
+ · « Paie Prestataire de paie : le cabinet comptabilise » → « Paie Tenue par le cabinet · Sarah V., gestionnaire de paie » (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Données fixes
+ · Retrait de la pièce « Contrat du prestataire de paie » du « Dossier permanent » (la paie de 0702 est tenue par le cabinet) ; « Dossier permanent 8/8 » → « Dossier permanent 7/7 » (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Données fixes
+ · DSN de 0702, tenue par le cabinet : « DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 8 454 € » → « DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien 8 454 € », comme la DSN de 0655 sur F18.2-R16.2 et celle de 0702 sur N18.2 (« À déposer avant le 15/12/2027 ») (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Données fixes
+ · En-tête de 0702 : « Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés » → « Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés » (donnees-fixes-des-images.md l. 123 ; maquette/demo/fictif/m01.js l. 101 à l. 105).
+Données fixes
+ · DSN de 0702 : « À déposer avant le 15/12 · PILIQI ne paie rien 8 454 € » → « À déposer avant le 15/12 · PILIQI ne paie rien 5 575 € » : brut 12 900 € moins net 9 776 € (cotisations salariales et prélèvement à la source, 3 124 €), plus 2 451 € de cotisations patronales, chiffres de N18.2-cabinet-dossier-sans-signataire, calculés comme les DSN de R18.2-paie-et-dsn-etablissements-employeurs (missions-du-cabinet.md l. 20 ; donnees-fixes-des-images.md l. 140).
+Changé
+ · la ligne de bande plus haut qui donne « 8 454 € » à la DSN de 0702 (U14 du plan S) ne vaut plus pour ce montant : la DSN de 0702 est de 5 575 €, brut 12 900 € moins net 9 776 € plus 2 451 € de cotisations patronales (missions-du-cabinet.md l. 20 ; donnees-fixes-des-images.md l. 140).
+Changé
+ · Écran du cabinet, où « votre » désigne le membre et non le client : « télétransmise après votre accord » → « télétransmise après l’accord du client », à chaque ligne de CA3 (equipe-du-cabinet.md l. 30).
+Retiré
+ · l’entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l’écran la nomme encore (texte d’une page de référence d’un menu), elle s’ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Ajout
+ · l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d’avant disent de l’API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l’écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d’avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé
+ · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé
+ · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P
+PILIQI
+Espace du cabinet
+Rechercher
+Ctrl K
+5
+CD
+Claire D.
+Propriétaire du cabinet
+CA
+Cabinet Exemple
+SIREN 
+009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427
+ Atelier Morel
+0512
+ Hôtel des Tilleuls
+0388
+ Dr A. K.
+0633
+ Lebrun Mobile
+0641
+ Mobile Express
+0655
+ Troc Multimédia
+0702
+ Maison Ferrand
+0719
+ Boulangerie des Quais
+0731
+ Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d’audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4
+Veille et mises à jour
+Dossiers
+›
+Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 04/01/2027
+PR
+IB
+ML
+SV
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Mission
+Échanges
+Fiche du dossier
+Identité, régimes, mission et dossier permanent, tenus à jour par l’annuaire des entreprises, la liaison Piliqi et les règles 2027.4.
+Identité
+Dénomination
+SAS Maison Ferrand
+Forme
+SAS au capital de 50 000 €
+SIREN
+007 788 995
+Activité
+47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a.
+Siège
+102 cours Lafayette, Lyon 3e
+Dirigeant
+C. Ferrand, président
+Associés
+C. Ferrand (60 %) et L. Ferrand (40 %)
+Établissements
+Lyon · Les Halles · Fort-de-France · Martinique · Marigot · Boutique et location de voitures · Gustavia · Hôtel (fermé le 24/10/2027) · Saint-Pierre · Gîte
+Fiscalité
+Régime
+Impôt sur les sociétés · BIC
+TVA
+CA3 mensuelle · échéance le 24 du mois
+Exercice
+01/01/2027 – 31/12/2027
+Déclaration annuelle
+Liasse 2065 et annexes
+Crédit de TVA de départ
+1 250,00 € · vérifié
+Régime de TVA de la société
+Réel normal, mensuel · depuis le 01/01/2027
+Option pour les débits
+Option depuis le 01/07/2027
+Motifs d’exonération
+Aucun
+Numéro TGCA
+97 000 0123 456 · établissement de Saint-Martin
+Fin de l’exercice en cours
+31/12/2027
+Taux des DOM
+Achats dans l’Union
+Exportations
+Mission et équipe
+Tenue de la comptabilité des 5 établissements et TVA mensuelle
+Déclarations OSS trimestrielles
+Comptes annuels et liasse
+Juridique annuel
+Paie et DSN (6 salariés)
+Honoraires
+780 € HT par mois (5 établissements, OSS, paie)
+Budget temps
+104 h passées sur 130 h prévues
+PR
+Paul R.
+Chef de mission
+IB
+Inès B.
+Comptable au quotidien
+ML
+Marc L.
+Juriste
+SV
+Sarah V.
+Gestionnaire de paie
+Gérer l’équipe
+Chaque personne de l’équipe ouvre ce client, avec son rôle ; vos autres collaborateurs ne le voient pas.
+Social
+Effectif
+6 salariés
+Paie
+Tenue par le cabinet · Sarah V., gestionnaire de paie
+DSN
+Mensuelle, le 15
+Lien avec le client
+Relié depuis le 04/01/2027
+Factures
+Pièces
+Banque
+Paie
+Juridique
+Désignation par le client, actif depuis le 04/01/2027 · demandé par C. Ferrand · accepté par Claire D.
+7 autorisations accordées à votre cabinet
+Avoirs : voir
+Avoirs fournisseur : voir
+Charges : voir, ajouter, saisir et valider
+Clôtures de caisse : voir toutes celles de l’établissement
+Factures : voir toutes celles de l’établissement
+Factures d’achat : voir
+Paiements : voir
+Mettre fin au lien
+Dossier permanent
+7/7
+Statuts à jour
+Extrait Kbis de moins de trois mois
+Pièce d’identité du dirigeant et bénéficiaires effectifs
+Lettre de mission signée
+Mandat de télétransmission (EDI)
+Mandat SEPA et relevé d’identité bancaire
+Bail commercial
+Prochaines obligations
+15
+déc.
+DSN de novembre et cotisations sociales
+À déposer avant le 15/12 · PILIQI ne paie rien
+5 575 €
+Dans 12 jours
+15
+déc.
+Acompte d’impôt sur les sociétés n°4
+Paiement en ligne préparé par le cabinet
+1 900 €
+Dans 12 jours
+15
+déc.
+CFE 2027 (solde)
+Un avis par commune d’implantation · prélèvement à l’échéance
+Dans 12 jours
+24
+déc.
+TVA de novembre (CA3)
+Estimation à date · préparée par le cabinet, télétransmise après l’accord du client
+6 507 €
+Dans 21 jours
+24
+janv. 2028
+TVA de décembre (CA3)
+Préparée par le cabinet
+Planifié

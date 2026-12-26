@@ -1,0 +1,104 @@
+Fiche d'un client
+Annotation de maquette · ne se code pas
+Ajout · E4.3 · Sur la fiche d'un client lié de l'établissement du cabinet, le bouton « Reprendre l'identité du dossier » recopie de nouveau son identité légale (dénomination, SIREN, adresse), lue au moment du geste ; la fenêtre montre ce qui change avant de recopier. Les documents déjà émis ne changent pas.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · cabinets.md : la fiche client de l'établissement du cabinet se crée depuis la lettre de mission du dossier ; le geste est ouvert au propriétaire et au membre de l'équipe du dossier.
+Q4.8 , choix par défaut a : le cabinet reprend à la demande l'identité du dossier : « Reprendre l'identité du dossier », sur la fiche d'un client lié de l'établissement du cabinet, recopie de nouveau son identité légale (dénomination, SIREN, adresse), lue au moment du geste, pour le propriétaire et le membre de l'équipe du dossier (cabinets.md).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Paris · Siège
+PS Paris · Siège CABINET EXEMPLE · SIE
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+NP
+Clients
+Afficher
+SAS Nettoyage Pro Est
+Professionnel SIREN 003 046 893 Montreuil Client depuis le 13/01/2027
+Reprendre l'identité du dossier
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Créée le 13/01/2027 par H. Perrin · modifiée le 02/11/2027 par H. Perrin.
+Synthèse
+Fiche
+Documents 9
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+01 46 55 62 61
+Adresse
+34 rue du Commerce
+93100 Montreuil
+Pays
+FR
+Adresse de livraison
+8 quai de la Marne
+94300 Vincennes
+Adresse de facturation
+Identique à l'adresse
+Contact
+Mme Nadia Lambert
+Identifiants
+Établi en France
+Oui
+SIREN
+003 046 893
+SIRET
+—
+N° TVA intracommunautaire
+—
+Statut
+Entreprise assujettie à la TVA
+Code service
+—
+Paiement
+Délai de paiement
+45 jours
+Mode de paiement préféré
+Virement
+Reprendre l'identité du dossier
+SAS Nettoyage Pro Est · client lié du cabinet
+L'identité légale du dossier est lue maintenant. Elle remplace celle de la fiche.
+Dénomination
+SAS Nettoyage Pro Est · identique
+SIREN
+003 046 893 · identique
+Adresse de la fiche
+34 rue du Commerce, 93100 Montreuil
+Adresse du dossier, lue maintenant
+12 rue des Lilas, 93100 Montreuil · sera recopiée
+Les documents déjà émis ne changent pas : ils gardent le nom et l'adresse qu'ils portent.
+Annuler Reprendre l'identité du dossier

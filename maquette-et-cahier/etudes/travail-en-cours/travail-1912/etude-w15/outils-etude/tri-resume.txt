@@ -1,0 +1,308 @@
+===== T06 C Résultat de « Vérifier la signature » d'une clôture du mois, de l'exercice ou d'une fin anticipée
+  ex: ['images-module-06/N6.5-fiche-d-un-mois', 'images-module-06/N6.5-fiche-d-un-exercice', 'images-module-06/N6.5-fin-anticipee']
+  R caisse-et-clotures.md 64 | Chaque mois et chaque exercice de l'établissement ont une clôture signée, écrite une seule fois
+  R caisse-et-clotures.md 120 | chacune numérotée sans trou et chaînée par l'empreinte de sa ligne précédente
+  R livre-de-police-et-occasion.md 23 | « Chaîne des empreintes vérifiée le JJ/MM/AAAA à HH:MM : intacte. » ou la rupture trouvée, qui prévient aussi l'éditeur
+  R outillage.md 76 | de quoi vérifier les signatures
+   ce_que_fait_le_code : Aucune règle ne dit ce que fait ni ce que montre « Vérifier la signature » d'une clôture : à demander.
+   question : {'id': 'QW15-2', 'titre': "Résultat de « Vérifier la signature » d'une clôture", 'contexte': "Les fiches d'une clôture du mois, d'un exercice et d'une fin anticipée (partie 6) ont « Vérifier la signature ». Les règles disent que la clôture est signée et chaînée, et comment le livre de police dit sa chaîne vérifiée, pas ce que fait ce bouton.", 'options': [{'l': 'a', 'texte': "Pour qui lit la clôtu
+   texte_de_regle_option_a : {'fichier': 'caisse-et-clotures.md', 'ligne_remplacee': 64, 'nouveau_texte': "    - Chaque mois et chaque exercice de l'établissement ont une clôture signée, écrite une seule fois, numérotée, qui ne se modifie ni ne se supprime, produite au lendemain de leur dernière clôture du jour (et à leur fin anticipée, voir « Fermeture, réouverture, résiliation »). « Vérifier la signature », sur la fiche d'u
+===== T07 C Détail d'une ligne du registre signé (« Afficher »)
+  ex: ['images-module-1d/images-module-06-E6.8-registre-attestation-et-archives']
+  R caisse-et-clotures.md 120 | il tient six suites, chacune numérotée sans trou et chaînée par l'empreinte de sa ligne précédente
+  R caisse-et-clotures.md 120 | sa liste les montre ensemble, dans l'ordre de leurs horodatages, et son pied compte la somme des six
+   ce_que_fait_le_code : Aucune règle ne dit ce que montre une ligne du registre ouverte : à demander.
+   question : {'id': 'QW15-3', 'titre': "Ce que montre « Afficher » d'une ligne du registre signé", 'contexte': 'Chaque ligne du registre signé (E6.8, 15 boutons) a « Afficher ». La règle dit ce que tient le registre et comment sa liste se range, pas ce que montre une ligne.', 'options': [{'l': 'a', 'texte': "« Afficher » ouvre la fiche de la ligne, lue par son uuid dans l'établissement actif, sans rien écrire 
+   texte_de_regle_option_a : {'fichier': 'caisse-et-clotures.md', 'ligne_remplacee': 120, 'nouveau_texte': "- Registre signé (décision de Claude, option recommandée, 19/12/2026) : il tient six suites, chacune numérotée sans trou et chaînée par l'empreinte de sa ligne précédente : tickets, factures, avoirs, paiements, clôtures, événements ; sa liste les montre ensemble, dans l'ordre de leurs horodatages, et son pied compte la 
+===== T08 A Export du journal ou du registre de la caisse (« Exporter le journal (CSV) »)
+  ex: ['images-module-1d/images-module-26-E26.5-liste-registre-telephone', 'images-module-1d/images-module-06-E6.8-registre-attestation-et-archives']
+  R emails-audit-fichiers.md 77 | les éditions et les listes s'exportent en CSV et en XLSX
+  R emails-audit-fichiers.md 78 | fait précéder d'une apostrophe un texte qui commence comme une formule
+  R emails-audit-fichiers.md 79 | Chaque export s'inscrit au journal d'audit de la société dont il sort les données
+  R tableau-de-bord.md 89 | les éditions et les listes gardent leurs exports
+  R caisse-et-clotures.md 120 | sa liste les montre ensemble, dans l'ordre de leurs horodatages
+   ce_que_fait_le_code : « Exporter » sort en CSV ou en XLSX les lignes de la liste affichée (sa période, ses filtres, ses colonnes), un texte qui commence comme une formule précédé d'une apostrophe, l'export inscrit au journal d'audit de la société ; le bouton offre les deux formats, pas le seul CSV.
+   question : None
+   texte_de_regle_option_a : None
+===== T09 A « Annuler la nomination » et « Garder » (nomination d'un responsable par un administrateur)
+  ex: ['images-module-1d/images-module-09-E9.8-a-faire-de-la-societe', 'images-module-1d/images-module-24-E24.4-menu-societe-abonnement', 'images-module-1d/images-module-26-E26.1-menu-du-compte-etablissement-ouvert']
+  R comptes-et-equipe.md 43 | le propriétaire en est prévenu et peut l'annuler en un clic ou la garder, chaque geste inscrit au journal d'audit
+  R comptes-et-equipe.md 44 | « Gardez-la, ou annulez-la : <compte> redevient <rôle d'avant>, avec ses autorisations d'avant.
+  R comptes-et-equipe.md 44 | avec les boutons « Annuler la nomination » et « Garder », chacun suivant la garde de son geste
+  R comptes-et-equipe.md 44 | une nomination déjà décidée, ou refaite depuis, est refusée sans rien écrire
+   ce_que_fait_le_code : « Annuler la nomination » rend au compte son rôle et ses autorisations d'avant ; « Garder » confirme la nomination ; l'un ou l'autre retire la carte de l'« À faire » et s'inscrit au journal d'audit ; une carte périmée (nomination déjà décidée ou refaite) est refusée sans rien écrire.
+   question : None
+   texte_de_regle_option_a : None
+===== T10 exclu « Créer ma démonstration » (démonstration propre à la société)
+  ex: ['images-module-1d/images-module-11-E11.5-accueil-de-la-societe', 'images-module-1d/images-module-10-E10.3-a-faire-janvier', 'images-module-26/F26.17-tableau-de-bord-societe-ma-demonstration']
+  R demonstration.md 18 | elle remplace le site de démonstration (copies, bases modèles, lien de chaque société
+  R demonstration.md 19 | le premier lot du code supprime ce site
+  R demonstration.md 20 | un simple lien y mène, depuis les pages publiques du site de PILIQI comme depuis l'espace d'une société
+   ce_que_fait_le_code : Rien ne se code : la démonstration propre à une société n'existe plus ; la carte « Ma démonstration » disparaît (F26.17) ; seul un lien mène à la démonstration publique.
+   question : None
+   texte_de_regle_option_a : None
+===== T11 A Confirmation « Supprimer » une charge à valider
+  ex: ['images-module-1d/images-module-20-E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers', 'images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue']
+  R charges-et-tva.md 46 | Avant la validation, qui l'a déposée ou qui valide la supprime.
+  R charges-et-tva.md 48 | Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit de la société (catégorie « opérations »)
+  R emails-audit-fichiers.md 95 | hors les fichiers d'une charge supprimée avant sa validation ou d'un brouillon d'achat ou d'avoir fournisseur supprimé, effacés avec elle ou avec lui
+   ce_que_fait_le_code : « Supprimer », sur une charge à valider, par qui l'a déposée ou qui valide, après une confirmation : la charge et ses fichiers s'effacent, le geste porte son jeton et s'inscrit au journal d'audit (catégorie « opérations ») ; une charge validée ne se supprime jamais.
+   question : None
+   texte_de_regle_option_a : None
+===== T12 B Fenêtre « Ajouter un type de charge »
+  ex: ['images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue', 'images-module-09-exemples/X9.1-charge-loyer', 'images-module-20b/F20b.1-E10.1-ajouter-une-charge-article-283-pieces']
+  R charges-et-tva.md 31 | la liste de PILIQI, que la société complète de ses types, par son propriétaire ou l'administrateur coché, jamais par le comptable
+  R comptabilite.md 49 | charge validée : le compte de son type (table datée des types de charge)
+  R charges-et-tva.md 61 | La nature de chaque ligne, que propose le type de la charge
+  R charges-et-tva.md 75 | Le mois de TVA proposé est celui de la pièce pour des biens
+  R emails-audit-fichiers.md 65 | (types de charge marqués « achat »)
+   ce_que_fait_le_code : Décidé : qui ajoute un type (le propriétaire ou l'administrateur coché, jamais le comptable). Reste ouvert : les champs du type, qui portent le compte de l'écriture, la nature proposée (TVA déductible), biens ou services (mois de TVA) et la marque « achat ».
+   question : {'id': 'QW15-4', 'titre': "Champs d'un type de charge ajouté par la société", 'contexte': "La fenêtre « Ajouter un type de charge » (parties 9, 20, 20b) n'est décrite par aucune règle. Un type porte pourtant le compte de l'écriture, la nature proposée de chaque ligne (TVA déductible), biens ou services (mois de TVA) et la marque « achat » du registre des achats.", 'options': [{'l': 'a', 'texte': "
+   texte_de_regle_option_a : {'fichier': 'charges-et-tva.md', 'ligne_remplacee': 31, 'nouveau_texte': "    - Le type : la liste de PILIQI, que la société complète de ses types, par son propriétaire ou l'administrateur coché, jamais par le comptable, qui ne touche pas non plus aux types « habituels », réglages de la société ; un type qu'aucune charge ne porte se supprime, un type qui sert s'archive. Un type de la société se cr
+===== T13 A Confirmation « Supprimer un type » de charge
+  ex: ['images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue', 'images-module-09-exemples/X9.1-charge-loyer', 'images-module-20b/F20b.1-E10.1-ajouter-une-charge-article-283-pieces']
+  R charges-et-tva.md 31 | un type qu'aucune charge ne porte se supprime, un type qui sert s'archive.
+  R charges-et-tva.md 31 | par son propriétaire ou l'administrateur coché, jamais par le comptable
+   ce_que_fait_le_code : « Supprimer » ne s'offre qu'à un type de la société qu'aucune charge ne porte, ce que la base contrôle ; un type qui sert s'archive ; par le propriétaire ou l'administrateur coché, jamais par le comptable.
+   question : None
+   texte_de_regle_option_a : None
+===== T14 A Lecture de la pièce d'une charge (« Voir la pièce »)
+  ex: ['images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue']
+  R emails-audit-fichiers.md 104 | Une pièce reçue se télécharge toujours en pièce jointe, jamais affichée dans une page de PILIQI, sauf la copie nettoyée d'une photo, qui peut s'afficher dans l'
+  R charges-et-tva.md 21 | La pièce d'une charge née d'une facture de PILIQI, qui nomme chaque établissement compté, ne se lit que par qui voit tous les établissements de la société
+   ce_que_fait_le_code : « Voir la pièce » télécharge chaque fichier en pièce jointe ; seule la copie nettoyée d'une photo s'affiche dans l'écran de lecture des pièces ; la pièce d'une facture de PILIQI ne s'ouvre qu'à qui voit tous les établissements, sans message pour les autres.
+   question : None
+   texte_de_regle_option_a : None
+===== T15 B Page « Justificatifs » du menu de l'expert-comptable déclaré
+  ex: ['images-module-1d/images-module-16-N16.1-pieces-acces-incomplets', 'images-module-1d/images-module-2-P10-profil-expert-comptable']
+  R cabinet-hors-des-etablissements.md 38 | banque en lecture seule, justificatifs déposés, factures électroniques reçues, paie, juridique ; l'expert-comptable déclaré lit dans l'espace de la société ce q
+  R isolation-cabinets.md 28 | ses justificatifs déposés hors d'une demande et ses factures électroniques reçues, pour les rôles comptables du dossier
+  R comptabilite.md 23 | La page « Pièces » de la comptabilité ne montre, à qui la tient, que les pièces qui attendent un geste : justificatifs déposés
+  R echanges-cabinet-client.md 23 | dépôts à l'endroit d'une demande
+  R echanges-cabinet-client.md 28 | reste dans « Vos dépôts » de la société, « Retiré par [nom] le JJ/MM/AAAA »
+   ce_que_fait_le_code : Décidé : ce que l'expert-comptable déclaré lit (dépôts d'une demande, et hors d'une demande sous le partage « justificatifs déposés ») et que « Pièces » ne garde que ce qui attend un geste. Reste ouvert : ce que montre l'entrée « Justificatifs », qu'aucune page ne dessine.
+   question : {'id': 'QW15-5', 'titre': "Page « Justificatifs » de l'expert-comptable déclaré", 'contexte': "Le menu de l'expert-comptable déclaré a « Justificatifs » à côté de « Pièces » ; aucune page ne la montre. Les règles disent ce que l'expert-comptable déclaré lit et que « Pièces » ne garde que ce qui attend un geste, pas ce que montre « Justificatifs ».", 'options': [{'l': 'a', 'texte': "« Justificatifs
+   texte_de_regle_option_a : {'fichier': 'cabinet-hors-des-etablissements.md', 'ligne_remplacee': 38, 'nouveau_texte': "  - Le client règle aussi, à part des huit cases, les partages de son dossier avec son cabinet lié ou son expert-comptable déclaré, autre référentiel fermé : banque en lecture seule, justificatifs déposés, factures électroniques reçues, paie, juridique ; l'expert-comptable déclaré lit dans l'espace de la soc
+===== T16 B Page « Portefeuille » de l'espace du cabinet
+  ex: ['images-module-16/F16.16-comptabilite-tenue-dans-piliqi', 'images-module-13/R13.3-dossiers-proprietaire']
+  R ecrans.md 100 | chaque page, « Portefeuille » et « Télécharger les documents » compris, n'y montre que les dossiers où ses rôles l'ouvrent
+  R missions-du-cabinet.md 50 | Le menu de l'espace du cabinet a, après « Portefeuille », une entrée « Juridique »
+  R isolation-cabinets.md 33 | dans l'espace du cabinet (accueil, liste des dossiers, dossier et sa comptabilité)
+  R isolation-cabinets.md 34 | à l'accueil et dans la liste des dossiers, pour le propriétaire et les membres dont le rôle lit les pièces
+   ce_que_fait_le_code : Décidé : « Portefeuille » est une page du menu du cabinet qui ne montre que les dossiers où les rôles du membre l'ouvrent ; la liste des dossiers a ses lectures. Reste ouvert : si « Portefeuille » est cette liste ou une autre page (certaines pages ont aussi « Dossiers »), et ce qu'elle montre.
+   question : {'id': 'QW15-6', 'titre': 'Contenu de la page « Portefeuille » du cabinet', 'contexte': "Le menu du cabinet montre « Portefeuille » (53 boutons, partie 16) et, sur certaines pages, aussi « Dossiers ». Les règles nomment la page « Portefeuille » et la liste des dossiers sans dire si c'est la même page ni ce que montre « Portefeuille ».", 'options': [{'l': 'a', 'texte': "« Portefeuille » est la list
+   texte_de_regle_option_a : {'fichier': 'ecrans.md', 'ligne_remplacee': 100, 'nouveau_texte': "  - Dans l'espace du cabinet, le menu est le même pour chaque membre, sans les pages de gestion du propriétaire (nouveau dossier ou client, comptes des membres, journal d'audit du cabinet, abonnement, données personnelles, assistance) ; chaque page, « Portefeuille » et « Télécharger les documents » compris, n'y montre que les dossi
+===== T17 A Frais importés en charge depuis une pièce, côté cabinet
+  ex: ['images-module-16/R16.3-pieces-tenue-dans-piliqi']
+  R comptabilite.md 23 | chacune devient une charge, la pièce d'une écriture saisie ou d'une opération de banque, ou se classe avec un motif écrit, ou fait une question
+  R facture-electronique.md 45 | crée dans « Charges » une charge « à valider » de l'établissement auquel la facture est attribuée
+  R charges-et-tva.md 19 | Le cabinet lié et l'expert-comptable déclaré ont par défaut « Charges : voir, ajouter, saisir et valider »
+  R charges-et-tva.md 19 | une charge qu'ajoute, avec ses chiffres et sa pièce, qui peut la valider naît validée
+   ce_que_fait_le_code : Depuis « Pièces » du dossier, le comptable qui peut ajouter une charge en fait une charge de l'établissement de la pièce, la pièce jointe : « à valider », ou validée quand qui peut la valider l'ajoute avec ses chiffres ; une facture reçue passe « Importée en charge » ; jeton ; la pièce quitte « Pièces ».
+   question : None
+   texte_de_regle_option_a : None
+===== T18 A Choisir l'écriture à laquelle joindre une pièce
+  ex: ['images-module-1d/images-module-16-N16.1-pieces-exercice-clos']
+  R comptabilite.md 23 | la pièce d'une écriture saisie
+  R comptabilite.md 29 | sans pièce, marqué « Pièce à indiquer »
+  R comptabilite.md 30 | sa validation exige sa pièce
+  R comptabilite.md 30 | `PieceRef` et `PieceDate` prennent alors son numéro et sa date
+  R demandes-repetees.md 20 | la pièce jointe à une écriture
+   ce_que_fait_le_code : « Joindre à une écriture » propose les brouillards de l'exercice marqués « Pièce à indiquer » que le compte peut modifier ; le choix joint la pièce, l'écriture prenant son numéro et sa date ; jeton et journal d'audit ; la pièce quitte « Pièces ».
+   question : None
+   texte_de_regle_option_a : None
+===== T19 B Choisir l'opération bancaire à laquelle joindre une pièce
+  ex: ['images-module-1d/images-module-16-N16.1-pieces-expert-comptable-declare']
+  R comptabilite.md 23 | la pièce d'une écriture saisie ou d'une opération de banque
+  R comptabilite.md 30 | une opération bancaire importée
+  R comptabilite-cloture-banque-et-tresorerie.md 36 | PILIQI propose chaque rapprochement sans rien créer
+  R demandes-repetees.md 20 | la pièce jointe à une écriture
+   ce_que_fait_le_code : Décidé : une pièce peut devenir la pièce d'une opération de banque, et une opération importée est une pièce d'écriture ; le geste porte son jeton. Reste ouvert : quelles opérations la fenêtre propose (aucune règle ne les nomme, à la différence des brouillards « Pièce à indiquer » de T18).
+   question : {'id': 'QW15-15', 'titre': 'Opérations proposées pour joindre une pièce à la banque', 'contexte': "La page « Pièces » (partie 16) a « Joindre à une opération » ; la fenêtre qui suit n'est pas dessinée. La règle dit qu'une pièce devient la pièce d'une opération de banque, pas quelles opérations se proposent.", 'options': [{'l': 'a', 'texte': "La fenêtre propose les opérations sans pièce des comptes
+   texte_de_regle_option_a : {'fichier': 'comptabilite-cloture-banque-et-tresorerie.md', 'ligne_remplacee': 36, 'nouveau_texte': "  - PILIQI propose chaque rapprochement sans rien créer : une opération contre une facture et son restant dû, une charge ou une CA3 de la portée de la personne ; un virement rapproché d'une facture ouvre le geste « Encaisser » de son établissement, prérempli à la date de l'opération, pour un compte
+===== T20 A Classer une pièce sans écriture, motif demandé
+  ex: ['images-module-1d/images-module-16-N16.1-pieces-exercice-clos']
+  R comptabilite.md 23 | ou se classe avec un motif écrit
+  R demandes-repetees.md 20 | le classement d'une pièce
+   ce_que_fait_le_code : « Classer sans écriture » demande un motif écrit obligatoire ; la pièce quitte « Pièces », classée avec son motif, son auteur et sa date ; jeton et journal d'audit.
+   question : None
+   texte_de_regle_option_a : None
+===== T21 B Fenêtre « Affecter » d'un remboursement à rapprocher
+  ex: ['images-module-11/N11.7-affecter-une-operation']
+  R comptabilite.md 62 | `4684` « Remboursements aux clients à rapprocher » par chèque ou par virement
+  R comptabilite.md 62 | l'opération de banque qui le paie solde le compte crédité
+  R comptabilite.md 64 | la liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n'a pas encore soldé
+  R comptabilite-cloture-banque-et-tresorerie.md 36 | une opération contre une facture et son restant dû, une charge ou une CA3 de la portée de la personne
+  R comptabilite-cloture-banque-et-tresorerie.md 38 | Une opération se propose aussi contre une facture d'achat validée
+  R demandes-repetees.md 20 | l'affectation d'une opération de banque et sa contre-passation
+   ce_que_fait_le_code : Décidé : l'opération de banque qui paie un remboursement solde le compte qu'il a crédité ; l'affectation porte son jeton. Reste ouvert : quelles opérations se proposent depuis la liste, la liste des rapprochements proposés ne citant pas les remboursements.
+   question : {'id': 'QW15-7', 'titre': "Fenêtre « Affecter » d'un remboursement à rapprocher", 'contexte': "La liste « Remboursements à rapprocher » (N11.7, 18 boutons) a « Affecter ». La règle dit que l'opération de banque qui paie un remboursement solde le compte crédité, mais les rapprochements proposés ne citent que factures, charges, CA3 et factures d'achat.", 'options': [{'l': 'a', 'texte': "« Affecter »
+   texte_de_regle_option_a : {'fichier': 'comptabilite-cloture-banque-et-tresorerie.md', 'ligne_remplacee': 38, 'nouveau_texte': "    - Une opération se propose aussi contre une facture d'achat validée et son restant à payer, ou dite payée par « Noter le paiement » sans opération de banque, d'un établissement de la portée de la personne où elle voit les achats ; son affectation écrit `401` du fournisseur au débit contre le co
+===== T22 B Travail d'inventaire marqué « Sans objet »
+  ex: ['images-module-11/N11.9-travaux-d-inventaire']
+  R comptabilite-cloture-banque-et-tresorerie.md 30 | que qui tient la comptabilité valide ou corrige d'après le comptage
+  R comptabilite-cloture-banque-et-tresorerie.md 33 | propose à la clôture l'écriture `6811` contre `28…` au journal `IN`, que qui tient la comptabilité valide ou corrige
+  R comptabilite-cloture-banque-et-tresorerie.md 33 | les charges et produits constatés d'avance et les provisions se saisissent en écritures d'inventaire, PILIQI n'en calculant aucun
+  R demandes-repetees.md 20 | la validation d'un travail d'inventaire
+   ce_que_fait_le_code : Décidé : le stock et les dotations proposés se valident ou se corrigent ; les charges et produits constatés d'avance et les provisions se saisissent. Reste ouvert : si un travail peut être « Sans objet », lequel, par qui et avec quelle trace.
+   question : {'id': 'QW15-8', 'titre': "« Sans objet » sur un travail d'inventaire", 'contexte': "La page des travaux d'inventaire (N11.9) offre « Sans objet » à côté du stock d'un établissement, d'une charge constatée d'avance et des dotations (12 boutons). Les règles disent que le stock et les dotations proposés se valident ou se corrigent et que les autres travaux se saisissent ; aucune ne parle de « Sans o
+   texte_de_regle_option_a : {'fichier': 'comptabilite-cloture-banque-et-tresorerie.md', 'ligne_remplacee': 30, 'nouveau_texte': "- Travaux d'inventaire (décision de Claude du 12/12/2026) : à la clôture, PILIQI propose, pour chaque établissement qui a coché « Revente d'articles », l'écriture du stock de marchandises (`37`, variation en `6037`) tirée de l'état du stock à la date de clôture (voir « Achats et stock », « État du 
+===== T23 A Fenêtre « Valider » des dotations aux amortissements
+  ex: ['images-module-11/N11.9-travaux-d-inventaire']
+  R comptabilite-cloture-banque-et-tresorerie.md 33 | propose à la clôture l'écriture `6811` contre `28…` au journal `IN`, que qui tient la comptabilité valide ou corrige
+  R comptabilite.md 21 | le chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+  R demandes-repetees.md 20 | la validation d'un travail d'inventaire
+   ce_que_fait_le_code : « Valider » montre l'écriture proposée (`6811` contre `28…`, journal `IN`) et la valide telle quelle ou corrigée, par qui tient la comptabilité (dans un cabinet lié, le chef de mission) ; jeton et journal d'audit. Aucune règle ne fait extourner cette écriture : la note de la page (« hors l'écriture du stock, s'extourne d'elle-même ») n'est pas une règle.
+   question : None
+   texte_de_regle_option_a : None
+===== T24 A Dossier après « Valider cette équipe » proposée
+  ex: ['images-module-1d/images-module-13-R13.3-dossier-equipe-proposee']
+  R equipe-du-cabinet.md 61 | sans équipe ; le propriétaire la compose.
+  R equipe-du-cabinet.md 62 | PILIQI peut lui proposer une équipe (lui-même signataire quand sa qualité est vérifiée et en cours, ou l'équipe d'un autre dossier), qui ne vaut qu'une fois val
+  R demandes-repetees.md 23 | la composition de son équipe et chaque rôle donné ou retiré
+   ce_que_fait_le_code : « Valider cette équipe », par le propriétaire du cabinet, donne d'un geste au dossier les rôles proposés, qui ne valent qu'alors ; jeton et journal d'audit ; le dossier montre son équipe.
+   question : None
+   texte_de_regle_option_a : None
+===== T25 B Fenêtre « Inviter son expert-comptable à créer son espace PILIQI »
+  ex: ['images-module-1d/images-module-13-E13.2-cabinet-comptable-expert-comptable-declare']
+  R cabinets.md 73 | Une société dont l'expert-comptable n'a pas encore d'espace l'invite par e-mail à en créer un
+  R cabinets.md 74 | Seul le propriétaire de la société déclare, en redonnant son mot de passe
+  R cabinets.md 96 | Au plus 50 invitations et demandes de lien par cabinet sur les 24 heures glissantes qui précèdent
+  R emails-audit-fichiers.md 15 | Comptent dans les plafonds les e-mails qu'un compte fait partir vers un client ou un tiers
+   ce_que_fait_le_code : Décidé : la société invite par e-mail son expert-comptable qui n'a pas d'espace. Reste ouvert : qui invite, ce que dit l'e-mail, où il mène et ses limites.
+   question : {'id': 'QW15-9', 'titre': "Invitation de l'expert-comptable à créer son espace", 'contexte': "« L'inviter à créer son espace » (8 pages de la partie 13). La règle dit que la société l'invite par e-mail, pas qui le fait, ce que dit l'e-mail, où il mène ni ses limites.", 'options': [{'l': 'a', 'texte': "Le propriétaire seul saisit une adresse ; l'e-mail de PILIQI nomme la société et mène à la page p
+   texte_de_regle_option_a : {'fichier': 'cabinets.md', 'ligne_remplacee': 73, 'nouveau_texte': "  - Une société dont l'expert-comptable n'a pas encore d'espace l'invite par e-mail à en créer un ou, une fois validée, le déclare, par le SIREN de son cabinet et le nom de chaque personne de ce cabinet qui doit entrer. L'invitation se fait par le propriétaire seul, à une adresse saisie : l'e-mail de PILIQI nomme la société et mèn
+===== T26 B « Relancer le client » pour son accord sur une CA3
+  ex: ['images-module-17/R17.1-tva-envoyee-pour-accord']
+  R declaration-de-tva.md 27 | le chef de mission la valide et l'envoie au client pour accord
+  R declaration-de-tva.md 36 | Seul le propriétaire donne l'accord de la société sur une CA3 préparée par le cabinet lié
+  R echanges-cabinet-client.md 18 | la relance se fait à la main, « Relancer », une fois par jour et par échange au plus, et renvoie le même avis ; aucune relance ne part d'elle-même
+  R declaration-de-tva.md 51 | Chaque geste du circuit porte son jeton de demande répétée et s'inscrit au journal d'audit de la société.
+   ce_que_fait_le_code : Décidé : le chef de mission envoie la CA3 pour accord, le propriétaire seul le donne ; chaque geste du circuit a son jeton ; un échange se relance à la main, une fois par jour. Reste ouvert : la relance de l'accord elle-même.
+   question : {'id': 'QW15-10', 'titre': "« Relancer le client » pour l'accord sur une CA3", 'contexte': "Une CA3 envoyée pour accord (R17.1) a « Relancer le client ». Les règles disent qui l'envoie et qui donne l'accord, et comment se relance un échange, pas la relance de l'accord.", 'options': [{'l': 'a', 'texte': "Le chef de mission relance à la main, une fois par jour au plus et par CA3 : le même avis part 
+   texte_de_regle_option_a : {'fichier': 'declaration-de-tva.md', 'ligne_remplacee': 36, 'nouveau_texte': "    - Seul le propriétaire donne l'accord de la société sur une CA3 préparée par le cabinet lié, ou pose une question à la place, avec la double authentification (voir « Connexion et sécurité des comptes ») ; le chef de mission la télétransmet dès l'accord, et l'accusé de la DGFiP revient dans les deux espaces ; après un
+===== T27 C Feuille maîtresse d'un cycle de révision
+  ex: ['images-module-17/R17.2-revision-cycles-et-visas']
+  R equipe-du-cabinet.md 52 | le réglage des cycles de révision et les modèles de lettres de mission ne se dessinent ni ne se codent tant que l'éditeur ne les a pas définis
+  R equipe-du-cabinet.md 29 | Il fait seul la clôture définitive de l'exercice et vise la révision au niveau 3.
+  R comptabilite-cloture-banque-et-tresorerie.md 47 | sans cycles ni visas, qui restent la révision du cabinet
+   ce_que_fait_le_code : Aucune règle ne définit les cycles de révision ni la feuille maîtresse : à demander.
+   question : {'id': 'QW15-11', 'titre': "Feuille maîtresse d'un cycle de révision", 'contexte': "La page de révision (R17.2) a « Ouvrir la feuille maîtresse » sur chaque cycle. Aucune règle ne définit les cycles ni la feuille maîtresse ; le réglage des cycles attend l'éditeur (QW13-2).", 'options': [{'l': 'a', 'texte': "La feuille maîtresse ne se dessine ni ne se code tant que l'éditeur n'a pas défini les cycl
+   texte_de_regle_option_a : {'fichier': 'equipe-du-cabinet.md', 'ligne_remplacee': 52, 'nouveau_texte': "  - Le propriétaire règle seul les méthodes du cabinet (plans standards, modèles d'écritures, règles d'affectation, cycles de révision, modèles de lettres de mission) ; seuls les plans standards se dessinent et se codent : les modèles d'écritures, les règles d'affectation, le réglage des cycles de révision et les modèles 
+===== T28 B Corriger ou retirer une saisie de temps (« Mon temps »)
+  ex: ['images-module-17/N17.4-mon-temps-saisie-et-semaine']
+  R equipe-du-cabinet.md 43 | chacun saisit son temps passé, que le signataire et le chef de mission lisent pour leur dossier
+  R demandes-repetees.md 26 | la saisie, la correction et le retrait d'un temps passé
+  R production-comptable-du-cabinet.md 28 | le temps passé d'une mission au temps
+  R equipe-du-cabinet.md 77 | les temps passés, les échéances
+   ce_que_fait_le_code : Décidé : chaque membre saisit son temps ; la correction et le retrait d'un temps existent et portent leur jeton ; le temps se garde dix ans. Reste ouvert : qui corrige ou retire, et jusqu'à quand.
+   question : {'id': 'QW15-12', 'titre': 'Corriger ou retirer une saisie de temps', 'contexte': "« Mon temps » (N17.4) a « Corriger » et « Retirer » sur chaque saisie (6 + 6). La règle donne un jeton à ces gestes sans dire qui les fait ni jusqu'à quand.", 'options': [{'l': 'a', 'texte': "Chaque membre corrige ou retire ses seules saisies, en ajout seul : la correction garde l'ancienne valeur, le retrait marque 
+   texte_de_regle_option_a : {'fichier': 'equipe-du-cabinet.md', 'ligne_remplacee': 43, 'nouveau_texte': "  - Le téléchargement des documents par période que le client accorde se fait par le propriétaire, le signataire, le chef de mission et le collaborateur comptable. Les honoraires et la rentabilité se lisent par le propriétaire pour tout le cabinet, et par le signataire et le chef de mission pour leur dossier ; chacun sais
+===== T29 A Confirmation « Retirer » un compte de paiement des impôts
+  ex: ['images-module-17/N17.8-reglages-fiscaux-comptes-de-paiement-des-impots']
+  R comptes-et-equipe.md 98 | l'enregistrement, le changement et le retrait des comptes de paiement des impôts de la société
+  R connexion-et-securite.md 41 | code redemandé même sur un appareil de confiance, pour enregistrer, changer ou retirer un compte de paiement des impôts de la société
+  R demandes-repetees.md 26 | l'enregistrement, le changement et le retrait d'un compte de paiement des impôts
+  R isolation-cabinets.md 75 | l'ancien restant, marqué « Retiré le JJ/MM/AAAA », en ajout seul
+  R isolation-cabinets.md 75 | « Le compte choisi pour le paiement a changé : donnez de nouveau votre accord. »
+   ce_que_fait_le_code : « Retirer », par le propriétaire seul, code de la double authentification redemandé même sur un appareil de confiance : le compte reste, marqué « Retiré le JJ/MM/AAAA » ; un accord sur une CA3 qui le choisissait tombe avec son message ; jeton et journal d'audit.
+   question : None
+   texte_de_regle_option_a : None
+===== T30 ouverte Comptes arrêtés après « Enregistrer l'arrêté » (Q17.7, option a de la page)
+  ex: ['images-module-17/Q17.7-arreter-les-comptes-option-a']
+  R comptabilite-cloture-banque-et-tresorerie.md 15 | « Arrêter les comptes », par qui tient la comptabilité, les fige
+  R demandes-repetees.md 20 | l'arrêté des comptes
+   ce_que_fait_le_code : Question ouverte de l'éditeur (Q17.7), ne pas trancher : la page elle-même dit qu'elle ne s'applique pas et que la règle en vigueur s'applique en attendant (qui tient la comptabilité arrête les comptes) ; « Enregistrer l'arrêté » ne se code pas tant que l'éditeur n'a pas répondu.
+   question : None
+   texte_de_regle_option_a : None
+===== T31 ouverte DSN télétransmise par PILIQI (Q18.2)
+  ex: ['images-module-18/Q18.2-dsn-qui-depose-option-a']
+  R cabinets.md 16 | une DSN ne part pas de PILIQI tant que l'éditeur n'en a pas choisi le canal
+  R missions-du-cabinet.md 31 | Le canal par lequel une DSN partirait de PILIQI attend l'éditeur : tant qu'il n'est pas choisi, aucune DSN ne part de PILIQI.
+   ce_que_fait_le_code : Question ouverte, ne pas trancher. Le rapport de la partie 18 compte un écran, sans nombre de boutons.
+   question : None
+   texte_de_regle_option_a : None
+===== T32 A « Clore » une question ou une demande du comptable
+  ex: ['images-module-15/R15.1-echanges-du-dossier', 'images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd']
+  R echanges-cabinet-client.md 17 | une question du dossier se lit « Posée », « Répondue » ou « Close »
+  R echanges-cabinet-client.md 17 | « Traitée », « Annulée »
+  R echanges-cabinet-client.md 19 | tout membre de l'équipe du dossier écrit des messages, crée, relance et clôt les demandes et les questions du dossier, sauf la consultation, qui lit
+  R demandes-repetees.md 25 | leur annulation, leur clôture et « Redemander »
+   ce_que_fait_le_code : « Clore » passe une question du dossier « Close » et une demande « Traitée », par un membre de l'équipe du dossier hors la consultation, ou par l'expert-comptable déclaré ; jeton et journal d'audit.
+   question : None
+   texte_de_regle_option_a : None
+===== T33 B « Clore le fil » de messages
+  ex: ['images-module-15/R15.1-echanges-du-dossier', 'images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd']
+  R demandes-repetees.md 25 | l'ouverture d'un fil et sa clôture
+  R echanges-cabinet-client.md 16 | Messagerie : un fil par sujet, rattaché au dossier
+  R echanges-cabinet-client.md 19 | crée, relance et clôt les demandes et les questions du dossier, sauf la consultation
+   ce_que_fait_le_code : Décidé : la clôture d'un fil existe et porte son jeton. Reste ouvert : qui clôt un fil et ce que permet un fil clos.
+   question : {'id': 'QW15-13', 'titre': 'Qui clôt un fil de messages, et ce que devient un fil clos', 'contexte': "« Clore le fil » (R15.1, partie 20) ; la page montre « Fil clos le 19/11/2027 ». Les règles donnent un jeton à la clôture d'un fil sans dire qui la fait ni ce que permet un fil clos.", 'options': [{'l': 'a', 'texte': "Comme les demandes et les questions : du côté du comptable, tout membre de l'équ
+   texte_de_regle_option_a : {'fichier': 'echanges-cabinet-client.md', 'ligne_remplacee': 19, 'nouveau_texte': "  - Du côté du cabinet, tout membre de l'équipe du dossier écrit des messages, crée, relance et clôt les demandes et les questions du dossier, sauf la consultation, qui lit ; le propriétaire du cabinet lit sans écrire dans un dossier où il n'a pas de rôle ; une demande s'annule par son auteur, le chef de mission ou 
+===== T34 B Lettre de prolongation du délai de réponse (aperçu du PDF)
+  ex: ['images-module-21/N21.3-demande-prolongee']
+  R donnees-personnelles.md 21 | une prolongation de deux mois au plus se note avant l'échéance, avec son motif, et la lettre qui l'annonce se prépare (RGPD, art. 12, § 3)
+  R donnees-personnelles.md 24 | La réponse est un PDF daté (fait, gardé, pourquoi, jusqu'à quand) que la société télécharge et envoie elle-même
+  R demandes-repetees.md 30 | noter la demande d'une personne, la prolonger, y répondre et la clore
+   ce_que_fait_le_code : Décidé : la prolongation se note avant l'échéance avec son motif, et sa lettre se prépare. Reste ouvert : la forme de la lettre, ses mentions et qui l'envoie.
+   question : {'id': 'QW15-14', 'titre': 'Lettre de prolongation du délai de réponse', 'contexte': "« Préparer la lettre de prolongation » (N21.3). La règle dit que la lettre se prépare, pas sa forme, ses mentions ni qui l'envoie.", 'options': [{'l': 'a', 'texte': "Un PDF daté que la société télécharge et envoie elle-même, comme la réponse : la société, la personne, la date de réception, les droits demandés, l'
+   texte_de_regle_option_a : {'fichier': 'donnees-personnelles.md', 'ligne_remplacee': 21, 'nouveau_texte': "  - L'échéance est la réception plus un mois, au même quantième, ou au dernier jour du mois qui n'en a pas (reçue le 31/01/2027 : le 28/02/2027 ; reçue le 31/01/2028 : le 29/02/2028), au calendrier du territoire du siège de la société (voir « Société et établissements », « Territoire du siège ») ; une prolongation de d
+===== T35 A « Voir le message envoyé » d'un envoi « Reçu de paiement »
+  ex: ['images-module-1d/images-module-23-E23.1-fiche-facture-contestation']
+  R emails-audit-fichiers.md 26 | Chaque envoi d'un document garde le destinataire, l'objet, le message, l'instant, le membre, le PDF joint
+  R emails-audit-fichiers.md 25 | un devis et un reçu partent toujours
+  R documents-de-vente.md 106 | donnent un reçu de paiement en PDF, qui n'est pas une facture
+   ce_que_fait_le_code : « Voir le message envoyé » ouvre en lecture ce que garde l'envoi : destinataire, objet, message tel qu'envoyé, instant, membre, PDF joint (téléchargeable) et état de remise ; rien ne s'écrit. Le texte proposé par défaut d'un e-mail n'est fixé par aucune règle, mais l'écran montre le texte envoyé, gardé avec l'envoi.
+   question : None
+   texte_de_regle_option_a : None
+===== T36 A « En savoir plus sur ces traceurs » (page publique du lien de paiement)
+  ex: ['images-module-23/N23.3-page-publique-a-payer']
+  R integrations-et-paiement-en-ligne.md 19 | et un lien vers la mention d'information (voir « Données personnelles »)
+  R integrations-et-paiement-en-ligne.md 19 | aucune autre page de PILIQI ne charge un script, une police, un cadre ni une image du prestataire
+  R donnees-personnelles.md 39 | La politique de confidentialité, et la mention que la page d'un lien de paiement lie, disent des traceurs de Stripe : leur finalité
+  R ecrans.md 41 | « Cookies et traceurs », qui liste chaque témoin (nom, finalité, durée)
+   ce_que_fait_le_code : Le lien ouvre la mention d'information sur les traceurs de Stripe, page publique de PILIQI : finalité, données lues, noms et durées, destinataire, responsables conjoints, droits ; rien de Stripe ne s'y charge.
+   question : None
+   texte_de_regle_option_a : None
+===== T37 A Caisse après « Abandonner la vente » avant ou pendant une maintenance
+  ex: ['images-module-26/N26.2-maintenance-caisse-15-minutes', 'images-module-26/N26.2-maintenance-caisse-pendant']
+  R administration-de-l-editeur.md 80 | un geste envoyé d'une page déjà ouverte n'enregistre rien, et la caisse le prend comme une perte de la connexion, son panier restant à l'écran
+  R caisse-et-clotures.md 29 | le panier reste à l'écran, jamais gardé dans le navigateur au-delà de la page
+  R caisse-et-clotures.md 87 | S'inscrivent : l'abandon d'une vente
+   ce_que_fait_le_code : Avant la maintenance (« Maintenance dans 15 minutes »), « Abandonner la vente » est l'abandon ordinaire, inscrit au journal des événements, le panier vidé ; pendant la maintenance, le geste n'enregistre rien, la caisse le prend comme une perte de la connexion et le panier reste à l'écran ; l'abandon se refait au retour.
+   question : None
+   texte_de_regle_option_a : None
+===== T38 A Fichier de l'état du stock à une date (PDF ou Excel)
+  ex: ['images-module-1d/images-module-05-E5.12-telecharger-etat-du-stock', 'images-module-05/N5.8-etat-du-stock-societe']
+  R achats-et-stock.md 83 | donne en PDF et en Excel, à la date choisie (la fin du dernier exercice proposée, jamais une date à venir), chaque produit suivi en stock de l'établissement : r
+  R achats-et-stock.md 59 | la valeur du stock à une date se lit au dernier mouvement de chaque produit à cette date, jamais en rejouant le grand livre
+  R isolation-espace-de-la-societe.md 43 | l'état du stock à une date de chaque établissement de la portée de la personne où elle voit la valeur du stock
+  R demandes-repetees.md 24 | celui de l'état du stock à une date
+   ce_que_fait_le_code : Le fichier, en PDF ou en Excel à la date choisie (jamais à venir), liste chaque produit suivi en stock de l'établissement : référence, nom, quantité, coût moyen, valeur HT, date de la dernière vente, puis le total ; dans l'espace de la société, chaque établissement de la portée où la personne voit la valeur du stock ; sans jeton, une entrée au journal d'audit. Le rapport de la partie 5 n'avait pas
+   question : None
+   texte_de_regle_option_a : None
+===== T39 A Export de la liste des produits (« Exporter (CSV ou Excel) »)
+  ex: ['images-module-1d/images-module-05-E5.1-liste-produits-archives']
+  R emails-audit-fichiers.md 77 | les éditions et les listes s'exportent en CSV et en XLSX
+  R emails-audit-fichiers.md 78 | fait précéder d'une apostrophe un texte qui commence comme une formule
+  R emails-audit-fichiers.md 79 | Chaque export s'inscrit au journal d'audit de la société dont il sort les données, au nom du compte qui l'a fait
+  R tableau-de-bord.md 89 | les éditions et les listes gardent leurs exports
+   ce_que_fait_le_code : « Exporter » sort en CSV ou en XLSX la liste des produits telle qu'elle se montre au compte (ses colonnes, ses filtres, archives ou non), un texte qui commence comme une formule précédé d'une apostrophe ; l'export s'inscrit au journal d'audit de la société.
+   question : None
+   texte_de_regle_option_a : None
+===== T40 A Page d'aide ouverte par « En savoir plus » (SP14-aide)
+  ex: ['images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle']
+  R ecrans.md 43 | une bulle « i » d'un écran peut finir par « En savoir plus », qui ouvre sa page d'aide dans un nouvel onglet, sans rien transmettre de la page d'où l'on vient
+  R ecrans.md 43 | ses idées en points numérotés puis son image acceptées par l'éditeur avant sa création
+   ce_que_fait_le_code : « En savoir plus » ouvre la page d'aide du geste dans un nouvel onglet, sans rien transmettre ; la page d'aide elle-même attend ses points et son image acceptés par l'éditeur, comme toute page publique.
+   question : None
+   texte_de_regle_option_a : None
+===== T42 A Point à part : « Revente d'articles » verrouillée à Lyon (C3) et décochée à Lyon (A-modification-decocher-revente)
+  ex: ['images-module-1d/images-module-1-C3-refus-activite-utilisee', 'images-module-1d/images-module-1-A-modification-decocher-revente']
+  R activites-et-limites.md 19 | une case ne se décoche plus dès qu'un document de l'établissement en dépend, ce que la base garantit
+  R activites-et-limites.md 20 | Une case ne se décoche plus dès que l'établissement a, brouillons compris
+  R activites-et-limites.md 21 | pour « Revente d'articles » : un produit suivi en stock, une facture d'achat, un avoir fournisseur ou un inventaire d'ouverture ;
+  R activites-et-limites.md 43 | décocher l'une de ces cases retire, dans le même geste, les autorisations qui n'y ont plus d'objet, ce que la base garantit
+   ce_que_fait_le_code : Le code lit la base : sans produit suivi en stock, facture d'achat, avoir fournisseur ni inventaire d'ouverture, brouillons compris, la case se décoche et retire dans le même geste les autorisations qui n'y ont plus d'objet (A-modification-decocher-revente) ; avec l'un d'eux, elle reste verrouillée (C3). Les deux pages montrent Lyon avec deux états de données différents : c'est une contradiction d
+   question : None
+   texte_de_regle_option_a : None

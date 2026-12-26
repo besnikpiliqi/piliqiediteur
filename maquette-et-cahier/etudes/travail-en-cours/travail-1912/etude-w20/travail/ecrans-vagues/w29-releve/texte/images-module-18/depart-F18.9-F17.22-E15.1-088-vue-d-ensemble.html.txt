@@ -1,0 +1,95 @@
+Vue d'ensemble · Mon cabinet · correction
+Annotation de maquette · ne se code pas
+Correction proposée · Page « E15.1-088-vue-d-ensemble » de la partie 15, corrigée : ce que la règle citée exige. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « Comptable au quotidien » devient « Collaboratrice comptable » : c'est le nom du rôle (F17.22 ; equipe-du-cabinet.md l. 45).
+F17.22 · « Comptable au quotidien » n'est pas un rôle du cabinet.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Vue d'ensemble
+Votre dossier n° 0427 : tout le travail du cabinet sur SAS Atelier Morel, en temps réel.
+Ce que le cabinet attend de vous
+5 en attente
+Question Avenant au crédit-bail du fourgon Inès B. · avant le 10/12
+Répondre
+Signature Lettre de mission 2028 à signer Claire D. · avant le 17/12
+Répondre
+Justificatif bancaire Relevé de novembre du compte Crédit Mutuel Paul R. · en retard · avant le 01/12
+Répondre
+Question sur une pièce Facture d'achat n° 2027-1184 · Martel Bois Inès B. · avant le 08/12
+Répondre
+Voir les 5 en attente
+Où en est votre comptabilité
+60 %
+Pièces et factures 17 / 25 traitées
+Banque 24 / 33 opérations rapprochées
+TVA de novembre À préparer
+Novembre est en cours de traitement : ce suivi se met à jour à chaque action du cabinet.
+Votre équipe au cabinet
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Écrire un message
+Prochaines échéances
+Mes déclarations
+15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 1 846 € Dans 12 jours
+21 déc. TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours
+Vos chiffres, tenus par le cabinet
+Chiffre d'affaires 2027
+724 530 €
+De janvier à novembre
+Résultat provisoire
+73 653 €
+Avant amortissements et impôt
+Trésorerie en comptabilité
+72 926 €
+Banque et caisse au 30/11
+Comptabilité à jour au 30/11/2027. Le détail est dans « Comptabilité ».
+Fil d'activité du dossier
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 02/12 à 15:05
+SV Sarah V. a préparé la DSN de novembre (prête à déposer) 01/12 à 10:15
+SV Sarah V. a publié les 7 bulletins de paie de novembre 26/11 à 14:30
+PR Paul R. a télétransmis la TVA d'octobre (7 318 €) : acceptée par la DGFiP 16/11 à 10:02
+En clair Vous voyez ici chaque action faite sur votre dossier, par le cabinet comme par vous.

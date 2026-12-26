@@ -1,0 +1,533 @@
+[
+[
+"Rechercher (en-tête)",
+"1",
+"N1-reactiver-compte-suspendu-confirmation-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"1",
+"N1-reactiver-compte-suspendu-confirmation-apres",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"1b",
+"N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"1b",
+"N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"1b",
+"N1.1-liste-etablissements-apres-changement-etablissem",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"1b",
+"N1.1-liste-etablissements-apres-changement-etablissem",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"1b",
+"N1.2-liste-etablissements-apres-changement-siret-lyon",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"1b",
+"N1.2-liste-etablissements-apres-changement-siret-lyon",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"2",
+"N2-profil-apres-retrait-appareil-confiance-ligne-di",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"2",
+"N2-profil-apres-retrait-appareil-confiance-ligne-di",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"04",
+"N4.7-modification-service-formulaire-nouveau-service",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"04",
+"N4.7-modification-service-formulaire-nouveau-service",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"07",
+"N7.6-fiche-ticket-annulation-bordereau-notee",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"07",
+"N7.6-fiche-ticket-annulation-bordereau-notee",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"11",
+"N11.9-liste-travaux-inventaire-apres-marquer-sans-obje",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"11",
+"N11.9-liste-travaux-inventaire-apres-marquer-sans-obje",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"11",
+"N11.9-travail-inventaire-repris-sans-objet-faire-avant",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"11",
+"N11.9-travail-inventaire-repris-sans-objet-faire-avant",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"13",
+"N13.2-reintegration-personne-retiree-expert-comptable-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"13",
+"N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"13",
+"N13.2-suspension-personne-expert-comptable-declare-con-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"13",
+"N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"13",
+"N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"13",
+"N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"13",
+"N13.2-page-cabinet-comptable-apres-designation-autre-c",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"13",
+"N13.1-fenetre-redonner-acces-membre-presence-membre-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"17",
+"N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Accueil (menu)",
+"17",
+"N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+"a.ni, button.ni",
+"Accueil",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"17",
+"N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"ailleurs"
+],
+[
+"Dossiers (menu)",
+"17",
+"N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+"a.ni, button.ni",
+"Dossiers",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"17",
+"N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"sur place (affichage)"
+],
+[
+"Dossiers (menu)",
+"17",
+"N17.12-mois-novembre-fige-confirmation-etat-fige",
+"a.ni, button.ni",
+"Dossiers",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"17",
+"N17.12-mois-novembre-fige-confirmation-etat-fige",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"sur place (affichage)"
+],
+[
+"Dossiers (menu)",
+"17",
+"N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres",
+"a.ni, button.ni",
+"Dossiers",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"17",
+"N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"sur place (affichage)"
+],
+[
+"Dossiers (menu)",
+"17",
+"N17.12-fec-produit-remis-societe-etat-fec-remis",
+"a.ni, button.ni",
+"Dossiers",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"17",
+"N17.12-fec-produit-remis-societe-etat-fec-remis",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"sur place (affichage)"
+],
+[
+"Dossiers (menu)",
+"18",
+"R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+"a.ni, button.ni",
+"Dossiers",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"18",
+"R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"ailleurs"
+],
+[
+"Dossiers (menu)",
+"18",
+"R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+"a.ni, button.ni",
+"Dossiers",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"18",
+"R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"ailleurs"
+],
+[
+"Dossiers (menu)",
+"18",
+"R18.1-onglets-paie-0702-sarah-v",
+"a.ni, button.ni",
+"Dossiers",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"18",
+"R18.1-onglets-paie-0702-sarah-v",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"20",
+"N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"20",
+"N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"20",
+"N20.1-fil-comptable-clos",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Accueil (menu)",
+"20",
+"N20.1-fil-comptable-clos",
+"a.ni, button.ni",
+"Accueil",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"20",
+"N20.1-fil-comptable-clos",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"20",
+"N20.1-relance-envoyee-demande-comptable",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Accueil (menu)",
+"20",
+"N20.1-relance-envoyee-demande-comptable",
+"a.ni, button.ni",
+"Accueil",
+0,
+"ailleurs"
+],
+[
+"Synthèse (onglet)",
+"20",
+"N20.1-relance-envoyee-demande-comptable",
+"a.filtre, button.filtre",
+"Synthèse",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"20b",
+"N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"20b",
+"N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"20b",
+"N20.6-confirmation-suppression-charge-valider-apres",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"20b",
+"N20.6-confirmation-suppression-charge-valider-apres",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"23",
+"N23.1-fiche-facture-avec-lien-retire-section-paiement",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"23",
+"N23.1-fiche-facture-avec-lien-retire-section-paiement",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+],
+[
+"Rechercher (en-tête)",
+"23",
+"N23.7-banque-societe-apres-affectation-versement-strip",
+"a.srch, button.srch",
+null,
+0,
+"ailleurs"
+],
+[
+"Tableau de bord (menu)",
+"23",
+"N23.7-banque-societe-apres-affectation-versement-strip",
+"a.ni, button.ni",
+"Tableau de bord",
+0,
+"ailleurs"
+]
+]

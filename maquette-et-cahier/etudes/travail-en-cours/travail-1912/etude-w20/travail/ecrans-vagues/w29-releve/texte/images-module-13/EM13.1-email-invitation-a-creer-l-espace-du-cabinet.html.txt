@@ -1,0 +1,12 @@
+E-mail : invitation à créer l'espace du cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · EM13.1 · e-mail d'invitation à créer l'espace d'un cabinet, envoyé à l'adresse saisie par le propriétaire de la société : il nomme la société et mène à la page publique d'inscription d'un cabinet, sans aucun lien qui ouvre la société (cabinets.md l. 73, QW15-9).
+Ajout · le cabinet qui s'inscrit ne se lie pas de lui-même : la société le désigne ; une invitation par adresse et par 7 × 24 heures, comptée dans les plafonds d'e-mails (cabinets.md l. 73 ; emails-audit-fichiers.md l. 15).
+Données fixes · adresse sur le domaine .example ; société et cabinet de la fenêtre d'invitation ; le texte autour de l'objet est écrit par Claude, à relire.
+E-mail envoyé à l'adresse que le propriétaire d'une société a saisie pour inviter son expert-comptable
+De : PILIQI <[adresse masquée]> À : [adresse masquée] Objet : SARL Troc Multimédia vous invite à créer l'espace de votre cabinet sur PILIQI
+Bonjour,
+SARL Troc Multimédia vous invite à créer l'espace de votre cabinet sur PILIQI.
+Cet e-mail ne donne accès à aucune donnée de la société. Une fois l'espace de votre cabinet créé, c'est SARL Troc Multimédia qui le désigne comme son expert-comptable.
+Inscrire mon cabinet
+Vous recevez cet e-mail parce que le propriétaire de SARL Troc Multimédia a saisi votre adresse. Une société n'envoie qu'une invitation par adresse tous les 7 jours.

@@ -1,0 +1,152 @@
+Grand livre
+Annotation de maquette · ne se code pas
+Corrigé le 20/12/2026 · bouton « Plan de comptes » ajouté près des boutons de téléchargement : il ouvre la page du plan de comptes de la société, la liste de PILIQI et ses subdivisions ; le liseré « Ajout » du menu part (comptabilite-cloture-banque-et-tresorerie.md l. 57).
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.4 · Le grand livre du compte 411 pour un client (Opérateur Mobile Exemple), du 01/11/2027 au 03/12/2027, pour toute la société : solde d'ouverture, dix premières lignes avec leur solde progressif et leur lettre, totaux de la période. Page dessinée au 03/12/2027.
+D1 · cahier 4, R94 · écritures : une écriture enregistrée n'est jamais modifiée ni supprimée, numérotée sans trou par journal et par exercice ; une écriture saisie naît au brouillard, validée elle ne change plus et se corrige par une extourne ; chaque mois se fige d'un geste ou de lui-même au plus tard le dernier jour du mois qui le suit ; une opération d'un mois figé prend le premier jour du mois ouvert.
+D2 · cahier 4, R95 · écritures générées : une par facture, avoir, paiement, remboursement noté, facture d'achat, charge, déclaration de TVA et affectation bancaire, les tickets par clôture du jour ; leurs comptes sont ceux de la liste datée de PILIQI ( 445711… , 44585 , 4674 …) ; une règle qui change ne touche aucune écriture enregistrée.
+Données fixes · Factures d'Opérateur Mobile Exemple de novembre qui deviennent des factures de Paris 11e (QM74, option a ; aucun numéro de Montreuil n'est libre à leurs dates) : « VT-MTR 000368 FAC-MTR-2027-000364 Facture FAC-MTR-2027-000364 » → « VT-PAR 000305 FAC-PAR-2027-000304 Facture FAC-PAR-2027-000304 » (05/11/2027) ; « VT-MTR 000374 FAC-MTR-2027-000370 Facture FAC-MTR-2027-000370 » → « VT-PAR 000309 FAC-PAR-2027-000308 Facture FAC-PAR-2027-000308 » (10/11/2027). Dates, montants, lettres et soldes ne changent pas (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 124 ; donnees-fixes-des-images.md l. 126).
+Données fixes · Suite de la même correction : « VT-MTR 000386 FAC-MTR-2027-000383 Facture FAC-MTR-2027-000383 » → « VT-PAR 000319 FAC-PAR-2027-000318 Facture FAC-PAR-2027-000318 » (19/11/2027) ; « CA-VIR-MTR 000217 PAI-MTR-2027-000370 Paiement de FAC-MTR-2027-000370 » → « CA-VIR-PAR 000188 PAI-PAR-2027-000308 Paiement de FAC-PAR-2027-000308 » (20/11/2027) (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 124 ; donnees-fixes-des-images.md l. 126).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Grand livre
+Plan de comptes Télécharger (PDF) CSV XLSX
+Compte et période
+Compte
+[CHAMP 411]
+Clients
+Compte auxiliaire facultatif
+[CHAMP OPEX · Opérateur Mobile Exemple]
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 03/12/2027]
+Établissement
+Toute la société
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+411 · Clients
+i
+Le solde d'ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est celle du lettrage du compte.
+Date
+Numéro
+Pièce
+Libellé
+Débit
+Crédit
+Solde
+Lettre
+Solde d'ouverture
+1 409,20 D
+02/11/2027
+VT-PAR 000302
+FAC-PAR-2027-000301
+Facture FAC-PAR-2027-000301 · Opérateur Mobile Exemple
+3 000,00
+–
+4 409,20 D
+–
+04/11/2027
+VT-VIN 000244
+FAC-VIN-2027-000243
+Facture FAC-VIN-2027-000243 · Opérateur Mobile Exemple
+205,25
+–
+4 614,45 D
+EA
+04/11/2027
+CA-CB-VIN 000057
+PAI-VIN-2027-000236
+Paiement de FAC-VIN-2027-000236 par carte bancaire · Opérateur Mobile Exemple
+–
+56,00
+4 558,45 D
+DX
+05/11/2027
+VT-PAR 000305
+FAC-PAR-2027-000304
+Facture FAC-PAR-2027-000304 · Opérateur Mobile Exemple
+172,72
+–
+4 731,17 D
+DZ
+10/11/2027
+VT-PAR 000309
+FAC-PAR-2027-000308
+Facture FAC-PAR-2027-000308 · Opérateur Mobile Exemple
+263,59
+–
+4 994,76 D
+DY
+12/11/2027
+VT-PAR 000311
+FAC-PAR-2027-000310
+Facture FAC-PAR-2027-000310 · Opérateur Mobile Exemple
+361,24
+–
+5 356,00 D
+EF
+19/11/2027
+VT-PAR 000319
+FAC-PAR-2027-000318
+Facture FAC-PAR-2027-000318 · Opérateur Mobile Exemple
+86,10
+–
+5 442,10 D
+ED
+20/11/2027
+CA-VIR-PAR 000188
+PAI-PAR-2027-000308
+Paiement de FAC-PAR-2027-000308 par virement · Opérateur Mobile Exemple
+–
+263,59
+5 178,51 D
+DY
+22/11/2027
+VT-PAR 000322
+FAC-PAR-2027-000320
+Facture FAC-PAR-2027-000320 · Opérateur Mobile Exemple
+321,26
+–
+5 499,77 D
+EB
+22/11/2027
+VT-VIN 000258
+FAC-VIN-2027-000257
+Facture FAC-VIN-2027-000257 · Opérateur Mobile Exemple
+77,48
+–
+5 577,25 D
+EI
+Totaux de la période
+5 508,79
+2 564,79
+4 353,20 D
+Lignes 1 à 10 sur 24 · les totaux sont ceux de toute la période, la page ne montre qu'une partie des lignes.

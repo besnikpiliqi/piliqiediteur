@@ -1,0 +1,86 @@
+Nouvel avoir
+Annotation de maquette · ne se code pas
+Ajout · E6.10 · Avant l'émission, l'aperçu dit où le crédit ira : ici sur la facture FAC-MTR-2027-000394, dont il solde d'abord le reste dû ; pour le reste du crédit, le vendeur coche « Avoir » (bon d'avoir) ou « Remboursement » avec son mode.
+C1 · décision de l'éditeur du 12/12/2026 : une facture corrigée donne un avoir que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit ; PILIQI note le remboursement, avec son mode, sa date, son montant et sa référence, sans faire aucune opération de banque et sans rembourser rien lui-même (paiements-et-avoirs.md, « Retours et remboursements »).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+Créer
+Nouvel avoir
+Documents à créditer
+Numéro du ticket ou de la facture [CHAMP FAC-MTR-2027-000394] Le numéro imprimé sur le ticket ou la facture, en majuscules ou en minuscules ; les zéros avant le rang peuvent s'omettre.
+Chercher
+Lignes à créditer
+Ligne
+Vendue
+PU TTC
+À créditer
+Frais de port
+1
+6,90 €
+[CHAMP 1]
+Câble USB-C 1 m
+10
+12,90 €
+[CHAMP 10]
+Coque silicone iPhone 15
+8
+19,90 €
+[CHAMP 8]
+Aperçu de l'avoir
+Montant
+Avoir à émettre (TTC)
+295,10 €
+Imputé sur le reste dû de FAC-MTR-2027-000394
+177,06 €
+Reste dû après l'avoir
+0,00 €
+Crédit restant au client
+118,04 €
+Pour le crédit qui reste au client
+Avoir
+Remboursement
+Avoir : le crédit s'impute sur les autres factures impayées du client, puis lui reste ; au client comptoir, il devient un bon d'avoir. Remboursement : vous rendez l'argent hors de PILIQI et vous le notez.
+Motif de l'avoir *
+Choisir
+Retour d'articles
+Erreur de prix
+Geste commercial
+Annulation
+Autre
+Émettre l'avoir
+Annuler

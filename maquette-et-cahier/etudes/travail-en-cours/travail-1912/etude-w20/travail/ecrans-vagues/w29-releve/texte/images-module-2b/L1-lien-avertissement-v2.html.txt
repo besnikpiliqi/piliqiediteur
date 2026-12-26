@@ -1,0 +1,37 @@
+Lien avec un SIREN · avertissement (v2)
+Annotation de maquette · ne se code pas
+Correction proposée · Le SIRET de l'établissement du Dr A. K. n'était pas celui de son SIREN : il est pris sur 003 344 553 (clé de Luhn valide).
+E21 · le SIRET de l'établissement du Dr A. K. est pris sur son SIREN 003 344 553 (C16) ; il passe la clé de Luhn.
+P PILIQI
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 4 sur 6 Après votre e-mail
+Établissements
+Vos établissements
+Cochez ceux que vous gérez dans PILIQI, un SIRET chacun, et confirmez ce qu'ils font.
+DR A. K.
+SIREN 003 344 553 · entrepreneur individuel · lu au répertoire Sirene le 03/12/2027
+Adresse confirmée
+Établissements actifs de votre SIREN
+[CASE cochee] Cabinet du Dr A. K. Siège 5 rue des Lilas, 63000 Clermont-Ferrand
+003 344 553 00015 · 86.21Y Activités de médecine générale
+Code
+[CHAMP CAB]
+Court, unique dans la société : il entre dans tous les numéros de l'établissement.
+Ses numéros FAC- CAB -2027-000001 Ce que cet établissement fait Cochées d'après son code d'activité 86.21Y : changez-les si besoin.
+[CASE] Revente d'articles
+[CASE] Objets d'occasion
+[CASE] Restauration
+[CASE] Hébergement
+[CASE] Chantiers
+[CASE] Location
+Activité exonérée de TVA : déclarez son motif dans les paramètres fiscaux. Aucune TVA ne s'affichera sur ses documents.
+Un établissement a toujours, sans case : services, devis, factures, avoirs, paiements, caisse sécurisée et clôtures. Les six cases ouvrent ce que la loi demande en plus.
+Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.4-correction-credit-tva-depart-champ-edition",
+  "libelle": "Enregistrer la correction",
+  "cible": "17:N17.4-correction-credit-tva-depart-champ-edition-apres"
+ },
+ {
+  "page": "N17.4-correction-credit-tva-depart-champ-edition",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-correction-credit-tva-depart-champ-edition",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

@@ -1,0 +1,67 @@
+Tenue de l'exercice · EI au BNC · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Tenue de l'exercice · EI au BNC : la page « Tenue de l'exercice » de A. Marchal, propriétaire de STUDIO MARCHAL (BNC, déclaration contrôlée, Complète) : l'exercice 2027 en cours et le suivant, chacun avec sa tenue, le bandeau des douze mois et la documentation (comptabilite.md l. 33).
+Ajout · l'exercice 2027 est « Tenue dans PILIQI » depuis le 01/01/2027, choisie par A. Marchal ; janvier à octobre sont figés, novembre et décembre ouverts : un mois se fige d'un geste de qui tient la comptabilité, ou de lui-même au plus tard le dernier jour du mois qui le suit (comptabilite.md l. 33).
+Ajout · documentation « Comptabilité tenue par PILIQI · description » : datée, une version par changement des règles de génération (comptabilite.md l. 77).
+Ajout · le menu garde « Fichier des écritures » et « Journal d'audit » : l'entrepreneur individuel est le propriétaire, qui tient sa comptabilité (comptabilite.md l. 14 ; comptabilite.md l. 98).
+Ajout · la date de choix (01/01/2027) et la page, vue au 03/12/2027, sont inventées pour cette entreprise fictive.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Tenue de l'exercice
+Exercice 2027
+Exercice en cours
+Période Du 01/01/2027 au 31/12/2027
+Tenue Tenue dans PILIQI
+Depuis le 01/01/2027
+Choisie par A. Marchal
+Changer la tenue
+Exercice 2028
+Exercice suivant
+Période Du 01/01/2028 au 31/12/2028
+Tenue Tenue dans PILIQI
+Depuis le 01/12/2027
+Choisie par Par défaut
+Changer la tenue
+Mois de l'exercice 2027
+i
+Chaque mois de l'exercice se fige d'un geste de qui tient la comptabilité, ou de lui-même au plus tard le dernier jour du mois qui le suit
+Janv. Figé
+Févr. Figé
+Mars Figé
+Avr. Figé
+Mai Figé
+Juin Figé
+Juil. Figé
+Août Figé
+Sept. Figé
+Oct. Figé
+Nov. Ouvert
+Déc. Ouvert
+Un mois se fige d'un geste, ou de lui-même au plus tard le dernier jour du mois qui le suit.
+Documentation
+Comptabilité tenue par PILIQI · description Version 2027.1, datée du 04/01/2027
+Télécharger la description (PDF)

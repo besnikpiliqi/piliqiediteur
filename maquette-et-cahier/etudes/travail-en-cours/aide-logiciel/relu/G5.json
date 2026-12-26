@@ -1,0 +1,1734 @@
+[
+ {
+  "id": "mabonner",
+  "partie": "societe/abonnement",
+  "q": "Comment m’abonner ?",
+  "r": [
+   "Seul le propriétaire s’abonne, pendant l’essai gratuit ou après. Quand le paiement est reçu, un courrier recommandé part : son code valide la société. Si aucune adresse n’est lisible, aucun courrier ne part : déposez des pièces dans « Vérification ». Vos choix se gardent avec « Enregistrer » ; une fois payés, ils ne changent plus avant la validation."
+  ],
+  "pas": [
+   "Cliquez sur « S’abonner », dans vos premières étapes.",
+   "Vérifiez vos fonctions, « Chaque mois » ou « À l’année », et le prix.",
+   "Vérifiez l’adresse du courrier et cochez la case des conditions.",
+   "Payez par carte ou par prélèvement."
+  ],
+  "mots": [
+   "souscrire",
+   "fin de la période de test",
+   "activer mon compte",
+   "acheter PILIQI",
+   "formule"
+  ],
+  "gestes": [
+   "Payer 51,60 € et recevoir le courrier",
+   "Payer 51,60 €",
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "INS80",
+   "INS83",
+   "INS25",
+   "INS91",
+   "AFO42",
+   "INS28",
+   "INS89"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "payer-annee",
+  "partie": "societe/abonnement",
+  "q": "Puis-je payer à l’année ?",
+  "r": [
+   "Oui : douze mois payés d’avance, avec 15 % de moins. L’année se renouvelle d’elle-même, après une annonce au moins un mois avant, et ne se rembourse pas. Seul le propriétaire la choisit, jamais depuis un poste reconnu d’un établissement.",
+   "Choisissez « À l’année » en vous abonnant. Ensuite, dans « Abonnement », « Passer à l’année » prend effet le 1er du mois suivant. « Revenir au paiement chaque mois » prend effet à la fin de l’année payée."
+  ],
+  "pas": [],
+  "mots": [
+   "annuel",
+   "remise",
+   "réduction",
+   "engagement",
+   "tarif à l’an"
+  ],
+  "gestes": [
+   "Passer à l’année",
+   "Revenir au paiement chaque mois"
+  ],
+  "fonction": null,
+  "regles": [
+   "AFO48",
+   "AFO49",
+   "AFO52",
+   "ABO64",
+   "INS83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-moyen-paiement",
+  "partie": "societe/abonnement",
+  "q": "Comment changer ma carte ou mon prélèvement ?",
+  "r": [
+   "Seul le propriétaire le change, jamais depuis un poste reconnu. « Retirer » enlève le moyen de paiement : vos factures de PILIQI restent dues."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Sous « Moyen de paiement », cliquez sur « Changer ».",
+   "Choisissez « Carte » ou « Prélèvement SEPA ».",
+   "Confirmez avec la double authentification, puis terminez sur la page de Stripe."
+  ],
+  "mots": [
+   "CB",
+   "RIB",
+   "IBAN",
+   "mandat",
+   "carte expirée",
+   "coordonnées bancaires"
+  ],
+  "gestes": [
+   "Continuer sur la page de Prestataire d’encaissement (fictif)",
+   "Retirer le moyen de paiement"
+  ],
+  "fonction": null,
+  "regles": [
+   "ABO58",
+   "ABO59",
+   "ABO64",
+   "CEQ101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "paiement-abonnement-refuse",
+  "partie": "societe/abonnement",
+  "q": "Le paiement de mon abonnement est refusé : que se passe-t-il ?",
+  "r": [
+   "Rien ne se bloque tout de suite. Le propriétaire règle la facture par « Régler maintenant », dans « Abonnement », ou par virement. Un prélèvement rejeté n’est pas relancé tout seul.",
+   "Sans paiement 30 jours après l’échéance, la société passe en lecture seule. Tout reprend dès que le paiement est confirmé. Au tout premier paiement, un refus n’envoie aucun courrier : recommencez."
+  ],
+  "pas": [],
+  "mots": [
+   "impayé",
+   "carte rejetée",
+   "suspension",
+   "retard",
+   "solde insuffisant"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ABO36",
+   "ABO62",
+   "ABO68",
+   "ABO70",
+   "INS91",
+   "SOC18"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "factures-piliqi",
+  "partie": "societe/abonnement",
+  "q": "Où trouver les factures de PILIQI ?",
+  "r": [
+   "Elles sont dans « Abonnement », et chacune est envoyée par e-mail le jour de son émission. Le propriétaire les lit, comme l’administrateur qui a accès à tous les établissements."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Cliquez sur « Factures de PILIQI ».",
+   "Cliquez sur « Télécharger le PDF »."
+  ],
+  "mots": [
+   "justificatif",
+   "reçu",
+   "déduire",
+   "comptable",
+   "avoir"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ABO36",
+   "ABO60",
+   "ABO96",
+   "ABO54"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "calculee-facture-piliqi",
+  "partie": "societe/abonnement",
+  "q": "Comment est calculée ma facture de PILIQI ?",
+  "r": [
+   "Le forfait coûte 13 € HT par mois, avec 1 établissement, 1 compte en plus du vôtre, 50 factures et 1 Go de documents. Chaque fonction s’y ajoute à son prix ; forfait et fonctions ne dépassent jamais 79 € HT par mois.",
+   "S’ajoutent, en HT et par mois : 20 € par établissement en plus, 5 € par compte en plus, 2,50 € par 50 factures en plus ; et 0,10 € par facture au-delà. Le forfait et les fonctions d’un mois incomplet se comptent au jour près."
+  ],
+  "pas": [],
+  "mots": [
+   "tarif",
+   "coût",
+   "montant",
+   "combien je paie",
+   "détail du prix"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO19",
+   "AFO33",
+   "AFO54",
+   "ABO30"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "depasser-factures",
+  "partie": "societe/abonnement",
+  "q": "Que se passe-t-il si je dépasse mon nombre de factures ?",
+  "r": [
+   "Rien ne s’arrête. Chaque facture au-delà coûte 0,10 € HT, comptée à la fin du mois. Payé à l’année, c’est au-delà du nombre de l’année.",
+   "Le propriétaire est prévenu à 80 %, au nombre atteint, puis à la première facture en trop. Il peut en prendre plus d’avance : 50 de plus par mois coûtent 2,50 € HT."
+  ],
+  "pas": [],
+  "mots": [
+   "dépassement",
+   "plafond",
+   "limite",
+   "maximum",
+   "quota"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO33",
+   "AFO35",
+   "AFO41",
+   "AFO48"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "factures-comptees",
+  "partie": "societe/abonnement",
+  "q": "Quelles factures comptent ?",
+  "r": [
+   "Chaque facture que vous émettez, même faite d’un ticket payé, et chaque facture reçue par la plateforme agréée.",
+   "Ne comptent jamais : les tickets, les devis, les factures d’acompte, les avoirs, ni la facture qui remplace une facture annulée par un avoir. Votre total du mois ou de l’année se lit dans « Abonnement »."
+  ],
+  "pas": [],
+  "mots": [
+   "nombre",
+   "quota",
+   "compteur",
+   "limite mensuelle"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO39",
+   "AFO48"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "comptes-comptes",
+  "partie": "societe/abonnement",
+  "q": "Qui compte comme un compte ?",
+  "r": [
+   "Chaque compte ouvert dans votre société compte une fois, même avec plusieurs établissements. Une personne qui a deux comptes compte deux fois. Un compte suspendu compte jusqu’à son retrait.",
+   "Ne comptent pas : le propriétaire, votre cabinet lié et l’expert-comptable que vous déclarez. Les membres que celui-ci ajoute comptent."
+  ],
+  "pas": [],
+  "mots": [
+   "utilisateur",
+   "salarié",
+   "employé",
+   "vendeur",
+   "licence"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO37",
+   "AFO38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "prendre-plus-factures-par-mois",
+  "partie": "societe/abonnement",
+  "q": "Comment prendre plus de factures par mois ?",
+  "r": [
+   "Seul le propriétaire le fait, hors d’un poste reconnu, par tranches de 50, sans maximum. La hausse prend effet le jour même. Une baisse attend le 1er du mois suivant, ou la fin de l’année payée."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Cliquez sur « Changer vos fonctions et vos options ».",
+   "Indiquez le nombre sous « Factures par mois ».",
+   "Cliquez sur « Enregistrer le changement » et confirmez avec la double authentification."
+  ],
+  "mots": [
+   "augmenter",
+   "quota",
+   "dépassement",
+   "forfait plus grand",
+   "volume"
+  ],
+  "gestes": [
+   "Enregistrer le changement"
+  ],
+  "fonction": null,
+  "regles": [
+   "AFO33",
+   "AFO42",
+   "AFO43",
+   "CEQ101",
+   "ABO64"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "place-pleine",
+  "partie": "societe/abonnement",
+  "q": "Que se passe-t-il quand la place de mes documents est pleine ?",
+  "r": [
+   "Les nouveaux documents envoyés par votre société sont refusés, comme une pièce d’achat ou de charge. Rien ne s’efface, et votre comptable peut toujours déposer.",
+   "Les documents faits par PILIQI, les factures électroniques reçues et les fichiers que la loi demande ne comptent pas. Le propriétaire lève la limite en ajoutant « Stockage », par « Changer vos fonctions et vos options »."
+  ],
+  "pas": [],
+  "mots": [
+   "espace disque",
+   "quota",
+   "1 Go",
+   "mémoire saturée",
+   "envoi impossible",
+   "capacité"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PLD12",
+   "PLD13",
+   "PLD14",
+   "PLD16",
+   "PLD18"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "resilier",
+  "partie": "societe/abonnement",
+  "q": "Comment résilier mon abonnement ?",
+  "r": [
+   "Le propriétaire résilie en ligne, sans frais ni préavis. Payé chaque mois, l’abonnement s’arrête le soir du jour choisi. À l’année, il va jusqu’au bout, ou s’arrête plus tôt sans remboursement. La société passe ensuite en lecture seule."
+  ],
+  "pas": [
+   "Hors d’un poste reconnu, ouvrez « Abonnement », puis « Résilier l’abonnement ».",
+   "Choisissez la date de fin.",
+   "Retapez le nom de votre société.",
+   "Cliquez sur « Confirmer la résiliation » ou « Résilier », avec la double authentification."
+  ],
+  "mots": [
+   "arrêter",
+   "se désabonner",
+   "fermer mon compte",
+   "stopper",
+   "partir"
+  ],
+  "gestes": [
+   "Résilier (société)",
+   "Confirmer la résiliation"
+  ],
+  "fonction": null,
+  "regles": [
+   "ABO78",
+   "ABO64",
+   "CEQ101",
+   "SOC18"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "jai-resilie-revenir",
+  "partie": "societe/abonnement",
+  "q": "J’ai résilié : puis-je revenir ?",
+  "r": [
+   "Oui, tant que vos données n’ont pas été effacées. L’abonnement reprend le jour même, payé chaque mois, aux prix du jour, avec vos fonctions, vos comptes et votre nombre de factures. Le lien avec votre comptable ne revient pas : il faut le refaire."
+  ],
+  "pas": [
+   "Avec le compte du propriétaire, hors d’un poste reconnu, ouvrez « Abonnement ».",
+   "Cliquez sur « Réactiver l’abonnement ».",
+   "Cliquez sur « Réactiver » et confirmez avec la double authentification."
+  ],
+  "mots": [
+   "reprendre",
+   "réinscription",
+   "retour",
+   "rouvrir mon compte"
+  ],
+  "gestes": [
+   "Réactiver"
+  ],
+  "fonction": null,
+  "regles": [
+   "ABO81",
+   "ABO64",
+   "CEQ101",
+   "AFO46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "veut-dire-lecture-seule",
+  "partie": "societe/abonnement",
+  "q": "Que veut dire « lecture seule » ?",
+  "r": [
+   "Vous consultez et téléchargez vos documents, mais vous ne vendez plus et n’envoyez plus d’e-mails à vos clients, sauf l’accusé de réception d’une rétractation.",
+   "Cela arrive après un impayé, une résiliation, ou dans un établissement fermé. Les clôtures de caisse et l’e-reporting, l’envoi de vos ventes aux impôts, continuent. Si la société est suspendue ou résiliée, vos charges et votre déclaration de TVA s’arrêtent dans PILIQI : déclarez votre TVA vous-même."
+  ],
+  "pas": [],
+  "mots": [
+   "bloqué",
+   "suspendu",
+   "plus de vente",
+   "consultation",
+   "accès limité"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC18",
+   "SOC19",
+   "SOC20",
+   "ABO74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "annuler-resiliation-changement-venir",
+  "partie": "societe/abonnement",
+  "q": "Comment annuler une résiliation ou un changement à venir ?",
+  "r": [
+   "Vous le pouvez jusqu’à la date prévue, avec le compte du propriétaire et hors d’un poste reconnu."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Cliquez sur « Annuler la résiliation », ou sur « Annuler ce changement » pour une baisse ou un retrait.",
+   "Confirmez avec la double authentification."
+  ],
+  "mots": [
+   "revenir en arrière",
+   "rétracter",
+   "garder ma fonction",
+   "changer d’avis"
+  ],
+  "gestes": [
+   "Annuler la résiliation",
+   "Annuler ce changement"
+  ],
+  "fonction": null,
+  "regles": [
+   "ABO64",
+   "ABO78",
+   "AFO42",
+   "CEQ101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-aucun-bouton-abonnement",
+  "partie": "societe/abonnement",
+  "q": "Pourquoi n’ai-je aucun bouton dans « Abonnement » ?",
+  "r": [
+   "Seul le propriétaire change les fonctions et le moyen de paiement, règle une facture ou résilie, et jamais depuis un poste reconnu.",
+   "L’administrateur qui a accès à tous les établissements lit la page sans rien modifier. Les autres comptes ne l’ouvrent pas."
+  ],
+  "pas": [],
+  "mots": [
+   "droits",
+   "grisé",
+   "impossible de modifier",
+   "administrateur bloqué"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ABO36",
+   "ABO37",
+   "ABO64",
+   "CEQ101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-nouvelles-conditions-generales",
+  "partie": "societe/abonnement",
+  "q": "Les conditions générales changent : que faire ?",
+  "r": [
+   "Le propriétaire les voit à sa connexion tant qu’il ne les a pas acceptées. D’ici là, l’ancienne version s’applique."
+  ],
+  "pas": [
+   "Cliquez sur « Lire la nouvelle version ».",
+   "Cochez la case d’acceptation.",
+   "Cliquez sur « Accepter et continuer »."
+  ],
+  "mots": [
+   "CGU",
+   "contrat",
+   "fenêtre qui revient",
+   "mise à jour juridique"
+  ],
+  "gestes": [
+   "Accepter et continuer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ23",
+   "CEQ24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-fonctions",
+  "partie": "societe/fonctions-et-options",
+  "q": "Comment ajouter ou retirer une fonction ?",
+  "r": [
+   "Seul le propriétaire le fait, hors d’un poste reconnu. Un ajout s’ouvre le jour même. Un retrait attend le 1er du mois suivant, ou la fin de l’année payée. « Charges » vient avec « TVA en temps réel » ou « Comptabilité »."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Cliquez sur « Changer vos fonctions et vos options ».",
+   "Ajoutez ou retirez les fonctions voulues.",
+   "Cliquez sur « Enregistrer le changement », ou sur Ajouter ou Retirer dans la fenêtre, avec la double authentification."
+  ],
+  "mots": [
+   "module",
+   "abonnement à la carte",
+   "activer",
+   "désactiver",
+   "formule"
+  ],
+  "gestes": [
+   "Ajouter Votre comptable",
+   "Enregistrer le changement (fonctions et options)",
+   "Retirer Devis en ligne",
+   "Retirer Stockage",
+   "Retirer Votre comptable"
+  ],
+  "fonction": null,
+  "regles": [
+   "AFO32",
+   "AFO42",
+   "AFO43",
+   "AFO44",
+   "CEQ101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "chaque-fonction",
+  "partie": "societe/fonctions-et-options",
+  "q": "À quoi sert chaque fonction ?",
+  "r": [
+   "« Devis en ligne » : envoi et signature du devis en ligne. « TVA en temps réel » : TVA du mois et CA3 préparée. « Charges » : vos frais et leur TVA. « Chiffres clés » : graphiques et marge.",
+   "« Trésorerie » : banque, espèces et échéances. « Stockage » : place sans limite pour vos documents. « Comptabilité » : jusqu’aux comptes annuels. « Votre comptable » : le lien avec votre expert-comptable.",
+   "Vendre, encaisser et suivre le stock sont dans le forfait."
+  ],
+  "pas": [],
+  "mots": [
+   "modules",
+   "différences",
+   "contenu",
+   "liste",
+   "à quoi ça sert"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO20",
+   "AFO21",
+   "AFO22",
+   "AFO23",
+   "AFO24",
+   "AFO28",
+   "AFO56"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quelles-fonctions",
+  "partie": "societe/fonctions-et-options",
+  "q": "Quelles fonctions me faut-il ?",
+  "r": [
+   "Aucune n’est obligatoire : le forfait permet déjà de vendre, faire des devis, encaisser, suivre le stock et utiliser la facture électronique.",
+   "Ajoutez seulement ce qui vous sert. Par exemple, « Devis en ligne » pour faire signer en ligne, « Charges » pour vos frais, « Votre comptable » pour travailler avec lui dans PILIQI. Vous pouvez en ajouter une à tout moment, sauf entre votre premier paiement et la validation de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "choisir",
+   "conseil",
+   "indispensable",
+   "débuter",
+   "options utiles"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO19",
+   "AFO20",
+   "AFO21",
+   "AFO22",
+   "AFO28",
+   "AFO42",
+   "INS89"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fonction-grisee-pourquoi",
+  "partie": "societe/fonctions-et-options",
+  "q": "Une fonction est grisée : pourquoi ?",
+  "r": [
+   "Elle ne sert pas à votre société aujourd’hui, et la raison est écrite sur sa ligne.",
+   "« Comptabilité » est grisée pour une entreprise individuelle au régime micro. « TVA en temps réel » l’est quand vous ne déclarez pas de TVA, comme en franchise en base, ou hors du territoire de la TVA."
+  ],
+  "pas": [],
+  "mots": [
+   "impossible de cocher",
+   "bloquée",
+   "inactive",
+   "case qui ne marche pas"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "passe-quand-retire-fonction",
+  "partie": "societe/fonctions-et-options",
+  "q": "Que se passe-t-il quand je retire une fonction ?",
+  "r": [
+   "Rien ne s’efface : ce que vous avez fait reste lisible et téléchargeable. Le retrait attend le 1er du mois suivant, ou la fin de l’année payée.",
+   "Sans « Votre comptable », le lien avec lui prend fin ; reprendre la fonction ne le fait pas revenir. Sans « Comptabilité », l’exercice en cours n’est plus tenu dans PILIQI. Sans « Stockage », vos envois au-delà de 1 Go sont refusés. « Charges » reste tant que « TVA en temps réel » ou « Comptabilité » est prise."
+  ],
+  "pas": [],
+  "mots": [
+   "supprimer",
+   "désactiver",
+   "perte de données",
+   "historique",
+   "arrêter un module"
+  ],
+  "gestes": [
+   "Retirer Devis en ligne",
+   "Retirer Stockage",
+   "Retirer Votre comptable"
+  ],
+  "fonction": null,
+  "regles": [
+   "AFO32",
+   "AFO42",
+   "AFO44",
+   "AFO45",
+   "PLD16",
+   "AFO46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quest-plafond-prix",
+  "partie": "societe/fonctions-et-options",
+  "q": "Qu’est-ce que le plafond du prix ?",
+  "r": [
+   "Le forfait et les fonctions ne coûtent jamais plus de 79 € HT par mois. Une fois ce prix atteint, une fonction de plus coûte 0 €.",
+   "Les établissements, les comptes et les factures en plus s’ajoutent en dehors du plafond. Payé à l’année, le forfait et les fonctions coûtent au plus 805,80 € HT."
+  ],
+  "pas": [],
+  "mots": [
+   "maximum",
+   "limite de prix",
+   "toutes les fonctions",
+   "tarif le plus haut"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO54",
+   "AFO30",
+   "AFO33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "micro-entrepreneur",
+  "partie": "societe/fonctions-et-options",
+  "q": "Je suis micro-entrepreneur : que me faut-il ?",
+  "r": [
+   "Le forfait suffit pour vendre et tient votre livre des recettes et, si vous vendez des marchandises ou de l’hébergement ou si vous êtes en franchise en base, votre registre des achats.",
+   "Au régime micro, la loi vous dispense de comptabilité : « Comptabilité » est grisée. En franchise en base, « TVA en temps réel » aussi, car vous ne déclarez pas de TVA. Les autres fonctions restent au choix."
+  ],
+  "pas": [],
+  "mots": [
+   "auto-entrepreneur",
+   "autoentrepreneur",
+   "entreprise individuelle",
+   "débutant"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "RMR12",
+   "EAF63",
+   "AFO57",
+   "AFO20"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-invitation-de-mon-cabinet",
+  "partie": "societe/fonctions-et-options",
+  "q": "Mon cabinet m’invite : que dois-je faire ?",
+  "r": [
+   "Si « Votre comptable » manque à votre abonnement, l’« À faire » le signale au propriétaire. L’ajouter transforme l’invitation en lien, avec les accès qu’elle propose. Vous pouvez aussi la refuser. Seul le propriétaire le fait, avec la double authentification, hors d’un poste reconnu."
+  ],
+  "pas": [
+   "Cliquez sur « Changer vos fonctions et vos options », ajoutez « Votre comptable », puis « Enregistrer le changement ».",
+   "Ou cliquez sur « Refuser l’invitation »."
+  ],
+  "mots": [
+   "expert-comptable",
+   "rattachement",
+   "en attente",
+   "accepter le lien"
+  ],
+  "gestes": [
+   "Enregistrer le changement (avec l’invitation du cabinet)",
+   "Refuser l’invitation"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAB52",
+   "AFO28",
+   "AFO43",
+   "CEQ101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-pas-dans-mon-abonnement",
+  "partie": "societe/fonctions-et-options",
+  "q": "Une page dit « n’est pas dans votre abonnement » : pourquoi ?",
+  "r": [
+   "La page ou le bouton appartient à une fonction que la société n’a pas prise. Le propriétaire peut cliquer sur « Ajouter cette fonction » depuis l’espace de la société. Les autres comptes le lui demandent.",
+   "Si la fonction a été retirée, ce qu’elle a fait reste lisible."
+  ],
+  "pas": [],
+  "mots": [
+   "accès refusé",
+   "page bloquée",
+   "message d’erreur",
+   "option manquante"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO31",
+   "AFO44"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "remplir-identite",
+  "partie": "societe/identite",
+  "q": "Que faut-il remplir dans « Identité » ?",
+  "r": [
+   "Votre raison sociale, votre forme juridique, votre capital, votre immatriculation et l’adresse du siège. Ces mentions s’impriment sur vos documents. Ajoutez le médiateur de la consommation et l’assurance professionnelle. Le SIREN ne change jamais.",
+   "Il faut être propriétaire, ou avoir l’autorisation « Paramètres de la société : identité légale, siège, TVA et fin d’exercice (avec tous les établissements) »."
+  ],
+  "pas": [
+   "Ouvrez « Identité ».",
+   "Complétez les champs, ainsi que la taille de l’entreprise si elle est demandée.",
+   "Cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "fiche société",
+   "informations légales",
+   "RCS",
+   "mentions obligatoires",
+   "entête"
+  ],
+  "gestes": [
+   "Enregistrer (identité)"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC65",
+   "SOC73",
+   "SOC99",
+   "ECR93"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-ladresse-siege-forme-societe",
+  "partie": "societe/identite",
+  "q": "Comment changer l’adresse du siège ou la forme de ma société ?",
+  "r": [
+   "Vous le changez dans « Identité ». Le nouveau texte s’imprime sur vos prochains documents ; ceux déjà émis ne changent pas. Si un établissement déménage aussi, changez son SIRET dans « Établissements ». Il faut être propriétaire, ou avoir l’autorisation « Paramètres de la société : identité légale, siège, TVA et fin d’exercice (avec tous les établissements) »."
+  ],
+  "pas": [
+   "Ouvrez « Identité ».",
+   "Modifiez la forme juridique ou l’adresse sous « Siège social ».",
+   "Cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "déménagement",
+   "statuts",
+   "transformation",
+   "SARL en SAS",
+   "mettre à jour"
+  ],
+  "gestes": [
+   "Enregistrer (identité)"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC65",
+   "ECR93",
+   "SOC105"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "indiquer-mediateur-consommation",
+  "partie": "societe/identite",
+  "q": "Où indiquer mon médiateur de la consommation ?",
+  "r": [
+   "Dans « Identité », à la partie « Médiateur de la consommation ». Il s’imprime au pied de chaque devis à un particulier. Tant qu’il manque, l’« À faire » le rappelle au propriétaire. Il faut être propriétaire, ou avoir l’autorisation « Paramètres de la société : identité légale, siège, TVA et fin d’exercice (avec tous les établissements) »."
+  ],
+  "pas": [
+   "Ouvrez « Identité ».",
+   "Saisissez le nom du médiateur et l’adresse de son site.",
+   "Cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "litige",
+   "conciliateur",
+   "obligation client",
+   "mention manquante"
+  ],
+  "gestes": [
+   "Enregistrer (identité)"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC67",
+   "TDB45",
+   "ECR93"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "deposer-assurance-professionnelle-decennale",
+  "partie": "societe/identite",
+  "q": "Où déposer mon assurance professionnelle ou décennale ?",
+  "r": [
+   "Dans « Identité ». Sous « Assurance professionnelle », les champs s’impriment sur vos documents après « Enregistrer ». La décennale se dépose en PDF, à part : sans attestation valable, pas de devis ni de facture pour ces travaux.",
+   "Pour changer les établissements couverts : « Ouvrir la page des attestations », « Établissements couverts », puis « Enregistrer »."
+  ],
+  "pas": [
+   "Cliquez sur « Déposer une attestation ».",
+   "Indiquez le contrat, la période et les établissements couverts, puis joignez le PDF.",
+   "Cliquez sur « Déposer l’attestation »."
+  ],
+  "mots": [
+   "RC pro",
+   "BTP",
+   "bâtiment",
+   "assureur",
+   "garantie dix ans"
+  ],
+  "gestes": [
+   "Déposer l’attestation",
+   "Enregistrer (établissements couverts)",
+   "Enregistrer (identité)"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC65",
+   "HCL92",
+   "HCL93",
+   "HCL95"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-changer-mon-siren",
+  "partie": "societe/identite",
+  "q": "Puis-je changer mon SIREN ?",
+  "r": [
+   "Non, le SIREN d’une société ne change jamais dans PILIQI. Un établissement, lui, peut changer de SIRET, sous le même SIREN.",
+   "Si votre activité est reprise par une autre société, avec un autre SIREN, elle ouvre son propre compte."
+  ],
+  "pas": [],
+  "mots": [
+   "erreur de numéro",
+   "identifiant entreprise",
+   "INSEE",
+   "corriger"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC99",
+   "SOC105",
+   "SOC107"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-societe-en-liquidation",
+  "partie": "societe/identite",
+  "q": "Ma société est en liquidation : que dois-je indiquer ?",
+  "r": [
+   "Cochez la case de liquidation dans « Identité » et donnez le nom du liquidateur. La mention s’imprime alors sur vos devis, factures, tickets et avoirs."
+  ],
+  "pas": [
+   "Ouvrez « Identité ».",
+   "Cochez « Société en liquidation » ; pour un entrepreneur individuel, la case vise la liquidation judiciaire.",
+   "Saisissez le liquidateur, puis « Enregistrer »."
+  ],
+  "mots": [
+   "redressement",
+   "tribunal",
+   "cessation de paiements",
+   "mandataire"
+  ],
+  "gestes": [
+   "Enregistrer (identité)"
+  ],
+  "fonction": null,
+  "regles": [
+   "DOC56",
+   "DOC57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-etablissement",
+  "partie": "societe/etablissements",
+  "q": "Comment ajouter un établissement ?",
+  "r": [
+   "Dans l’espace de la société, sous le même SIREN. L’établissement doit être actif au répertoire Sirene, le fichier officiel des entreprises. Avant de valider, l’écran dit ce qu’il coûtera ou s’il est compris. Il faut être propriétaire, ou administrateur de tous les établissements avec l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir »."
+  ],
+  "pas": [
+   "Ouvrez « Établissements », puis « Créer un établissement ».",
+   "Choisissez-le dans la liste, ou tapez son NIC, les 5 derniers chiffres du SIRET.",
+   "Vérifiez son nom et son code, puis cochez ses activités.",
+   "Redonnez votre mot de passe, puis cliquez sur « Créer l’établissement »."
+  ],
+  "mots": [
+   "deuxième boutique",
+   "succursale",
+   "point de vente",
+   "nouveau local",
+   "multi-sites"
+  ],
+  "gestes": [
+   "Créer l’établissement"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC43",
+   "SOC44",
+   "SOC46",
+   "ACT19",
+   "ABO34",
+   "SOC45",
+   "CEQ45"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "choisir-activites",
+  "partie": "societe/etablissements",
+  "q": "Où choisir ce que vend mon établissement (ses activités) ?",
+  "r": [
+   "Sur la fiche de l’établissement. Les six cases sont « Revente d’articles », « Objets d’occasion » (avec la première), « Restauration », « Hébergement », « Chantiers » et « Location ». Les services n’en demandent aucune. Il faut être propriétaire, ou administrateur de tous les établissements avec l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir »."
+  ],
+  "pas": [
+   "Ouvrez « Établissements », puis « Gérer » sur l’établissement.",
+   "Cochez les cases sous « Activités de l’établissement ».",
+   "Cliquez sur « Enregistrer les activités »."
+  ],
+  "mots": [
+   "métier",
+   "hôtel",
+   "BTP",
+   "friperie",
+   "restaurant",
+   "bar"
+  ],
+  "gestes": [
+   "Enregistrer les activités"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACT18",
+   "ACT19",
+   "ACT27",
+   "ACT29",
+   "ACT35",
+   "CEQ46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "jai-coche-mauvaise-activite-retirer",
+  "partie": "societe/etablissements",
+  "q": "J’ai coché une mauvaise activité : comment la retirer ?",
+  "r": [
+   "Vous la décochez tant que rien n’en dépend dans l’établissement, brouillons compris : par exemple un document, un produit suivi en stock ou un livre de police ouvert. Ensuite, la case reste cochée. La décocher retire aussi les autorisations des comptes qui en dépendent. Il faut être propriétaire, ou administrateur de tous les établissements avec l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir »."
+  ],
+  "pas": [
+   "Ouvrez « Établissements », puis « Gérer ».",
+   "Décochez l’activité.",
+   "Cliquez sur « Enregistrer les activités », et confirmez le retrait des autorisations s’il est demandé."
+  ],
+  "mots": [
+   "erreur",
+   "enlever",
+   "supprimer",
+   "case bloquée",
+   "se tromper"
+  ],
+  "gestes": [
+   "Enregistrer les activités"
+  ],
+  "fonction": null,
+  "regles": [
+   "ACT19",
+   "ACT20",
+   "ACT43",
+   "ACT21",
+   "ACT22",
+   "CEQ46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "etablissement-demenage-siret",
+  "partie": "societe/etablissements",
+  "q": "Mon établissement déménage : que faire du SIRET ?",
+  "r": [
+   "Vous changez son SIRET : il garde son historique, et l’ancien numéro reste réservé. Le nouveau doit être actif au répertoire Sirene ; il prend effet le jour même. Il faut être propriétaire, ou administrateur de tous les établissements avec l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir ».",
+   "Si le déménagement change de territoire, de la métropole à la Guyane par exemple, créez un nouvel établissement. Avec un livre de police ouvert, déclarez aussi ce déménagement au commissariat ou à la mairie."
+  ],
+  "pas": [
+   "Ouvrez « Établissements ».",
+   "Cliquez sur « Changer de SIRET », puis choisissez le nouveau."
+  ],
+  "mots": [
+   "nouvelle adresse",
+   "transfert",
+   "local",
+   "changer d’emplacement"
+  ],
+  "gestes": [
+   "Changer de SIRET"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC105",
+   "SOC106",
+   "CEQ45",
+   "SOC44"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "letablissement-principal",
+  "partie": "societe/etablissements",
+  "q": "À quoi sert l’établissement principal ?",
+  "r": [
+   "C’est une simple indication, utile dans quelques cas, comme le livre de police. Il ne change ni le siège, ni la TVA, ni l’établissement compris dans votre forfait.",
+   "Dans « Établissements », cliquez sur « Indiquer comme principal ». Pour l’enlever : « Ne plus l’indiquer comme principal », ou, sur la fiche, « Ne plus l’indiquer comme établissement principal ». C’est réservé au propriétaire et à l’administrateur autorisé de tous les établissements."
+  ],
+  "pas": [],
+  "mots": [
+   "siège social",
+   "boutique principale",
+   "maison mère",
+   "par défaut"
+  ],
+  "gestes": [
+   "Indiquer comme principal",
+   "Ne plus l’indiquer comme principal",
+   "Ne plus l’indiquer comme établissement principal"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC96",
+   "CEQ45"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fermer-etablissement",
+  "partie": "societe/etablissements",
+  "q": "Comment fermer un établissement ?",
+  "r": [
+   "Il passe en lecture seule : ses documents restent consultables et ne se suppriment jamais. Payé chaque mois, il n’est plus compté après ce jour ; à l’année, il reste payé jusqu’à la fin de l’année. Il faut être propriétaire, ou avoir l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir »."
+  ],
+  "pas": [
+   "Ouvrez « Établissements ».",
+   "Cliquez sur « Fermer l’établissement ».",
+   "Choisissez « Fermeture temporaire » si vous comptez le rouvrir, sinon « Cessation d’activité ».",
+   "Redonnez votre mot de passe, puis cliquez sur « Fermer l’établissement »."
+  ],
+  "mots": [
+   "boutique",
+   "arrêter",
+   "supprimer un local",
+   "vacances",
+   "liquidation d’un point de vente"
+  ],
+  "gestes": [
+   "Fermer l’établissement"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC18",
+   "SOC22",
+   "SOC28",
+   "CAC108",
+   "CAC109",
+   "CEQ45",
+   "ABO27",
+   "ABO20"
+  ],
+  "doute": "Confirmation : SOC22 dit mot de passe redemandé, la fenêtre E24.5 demande le code d’authentification ; la réponse suit la règle."
+ },
+ {
+  "id": "rouvrir-etablissement-ferme",
+  "partie": "societe/etablissements",
+  "q": "Comment rouvrir un établissement fermé ?",
+  "r": [
+   "Vous le rouvrez s’il est actif au répertoire Sirene, le fichier officiel des entreprises. Sa caisse reprend avec les mêmes numéros, et il compte de nouveau dans l’abonnement. Il faut être propriétaire, ou avoir l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir ».",
+   "Un établissement cédé ne se rouvre pas. S’il a été cédé par erreur, écrivez vite à l’éditeur, avant toute autre opération dans cet établissement."
+  ],
+  "pas": [
+   "Ouvrez « Établissements ».",
+   "Cliquez sur « Rouvrir l’établissement ».",
+   "Redonnez votre mot de passe, puis confirmez."
+  ],
+  "mots": [
+   "réactiver",
+   "reprise d’activité",
+   "saison",
+   "remettre en service"
+  ],
+  "gestes": [
+   "Rouvrir l’établissement"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC22",
+   "SOC26",
+   "ADM99",
+   "CAC108",
+   "AFO36",
+   "CEQ45",
+   "CAC109"
+  ],
+  "doute": "Réouverture après une cessation d’activité : SOC22 et CAC109 la permettent, la fenêtre de fermeture E24.5 dit « ferme pour toujours » ; la réponse suit la règle."
+ },
+ {
+  "id": "vends-etablissements",
+  "partie": "societe/etablissements",
+  "q": "Je vends un de mes établissements : comment faire ?",
+  "r": [
+   "Seul le propriétaire le cède, une fois la société validée. L’établissement ferme, son stock sort à son coût moyen et vos factures restent chez vous. L’acheteur utilise son propre compte.",
+   "Cédé par erreur ? Écrivez vite à l’éditeur : il peut annuler la cession tant que rien d’autre n’a été fait dans cet établissement."
+  ],
+  "pas": [
+   "Ouvrez « Établissements ».",
+   "Cliquez sur « Céder l’établissement ».",
+   "Lisez la fenêtre, puis retapez le nom de l’établissement.",
+   "Redonnez votre mot de passe et confirmez."
+  ],
+  "mots": [
+   "fonds de commerce",
+   "cession",
+   "revente du local",
+   "repreneur"
+  ],
+  "gestes": [
+   "Céder l’établissement"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC26",
+   "SOC27",
+   "SOC107",
+   "ACS90",
+   "ACS91",
+   "ACS92",
+   "ADM99"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "etablissements-partagent-ils-leurs-clients",
+  "partie": "societe/etablissements",
+  "q": "Les établissements partagent-ils leurs clients et leur stock ?",
+  "r": [
+   "Non. Chacun garde ses clients, ses produits, son stock, ses ventes, sa caisse et son équipe. Seuls les fournisseurs sont communs à la société.",
+   "La marchandise ne se transfère pas d’un établissement à l’autre, et un retour ou un paiement se fait là où la vente a eu lieu."
+  ],
+  "pas": [],
+  "mots": [
+   "fichier commun",
+   "transfert",
+   "inter-boutiques",
+   "catalogue",
+   "mutualiser"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC96",
+   "SOC98"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "outre-mer",
+  "partie": "societe/etablissements",
+  "q": "Mon établissement est outre-mer : quelle TVA s’applique ?",
+  "r": [
+   "Cela dépend de sa commune, que PILIQI lit au répertoire Sirene. Guadeloupe, Martinique et La Réunion : TVA, à 8,5 % par défaut. Guyane et Mayotte : pas de TVA.",
+   "Saint-Martin : pas de TVA, mais la TGCA, une taxe locale, à 4 % par défaut. Saint-Barthélemy et Saint-Pierre-et-Miquelon : aucune taxe sur les ventes. PILIQI ne calcule pas l’octroi de mer."
+  ],
+  "pas": [],
+  "mots": [
+   "DOM",
+   "Antilles",
+   "Cayenne",
+   "collectivité",
+   "taux"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TER16",
+   "TER17",
+   "TER19",
+   "TER20",
+   "TER21",
+   "TER37",
+   "PTV40",
+   "SOC51"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-modifier-fiche-etablissement",
+  "partie": "societe/etablissements",
+  "q": "Comment modifier la fiche d’un établissement ?",
+  "r": [
+   "Ouvrez sa fiche pour changer son nom, ses coordonnées ou le mode d’exploitation du fonds. L’adresse vient du répertoire Sirene : en cas de déménagement, changez de SIRET. Il faut être propriétaire, ou avoir l’autorisation « Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir »."
+  ],
+  "pas": [
+   "Ouvrez « Établissements », puis « Gérer ».",
+   "Modifiez les champs.",
+   "Cliquez sur « Sauvegarder les modifications » pour la fiche et l’exploitation du fonds, ou sur « Enregistrer » pour les coordonnées."
+  ],
+  "mots": [
+   "téléphone",
+   "e-mail",
+   "location-gérance",
+   "renommer",
+   "enseigne"
+  ],
+  "gestes": [
+   "Enregistrer",
+   "Sauvegarder les modifications"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC96",
+   "SOC46",
+   "CEQ45",
+   "DOC57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-changer-code-etablissement",
+  "partie": "societe/etablissements",
+  "q": "Puis-je changer le code d’un établissement ?",
+  "r": [
+   "Seulement avant son premier document. Ensuite il ne change plus, car il figure dans tous les numéros de factures et de tickets. Seuls le propriétaire et un administrateur de tous les établissements le choisissent."
+  ],
+  "pas": [],
+  "mots": [
+   "abréviation",
+   "numérotation",
+   "préfixe",
+   "trois lettres"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC97"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quels-types-comptes-creer",
+  "partie": "societe/comptes",
+  "q": "Quels types de comptes puis-je créer ?",
+  "r": [
+   "Des administrateurs, qui gèrent la société, pour tous les établissements ou une sélection. Des responsables, qui ont les droits courants dans un établissement.",
+   "Des vendeurs et des observateurs, dont les autorisations se cochent une à une. Le propriétaire, lui, est unique. Seul le propriétaire crée les administrateurs."
+  ],
+  "pas": [],
+  "mots": [
+   "rôles",
+   "profils",
+   "utilisateurs",
+   "salariés",
+   "gérant adjoint"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CEQ32",
+   "CEQ37",
+   "CEQ49",
+   "CEQ50",
+   "CEQ55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "creer-administrateur",
+  "partie": "societe/comptes",
+  "q": "Comment créer un administrateur ?",
+  "r": [
+   "Seul le propriétaire le crée. La première fois, la personne se connecte depuis un poste reconnu et active la double authentification. Cochez ses autorisations sur sa « Fiche » : sans celles de vente, elle ne vend pas."
+  ],
+  "pas": [
+   "Ouvrez « Comptes », puis « Créer un administrateur ».",
+   "Saisissez son nom et choisissez tous les établissements ou une sélection.",
+   "Cliquez sur « Créer l’administrateur ».",
+   "Remettez-lui en main propre l’identifiant affiché."
+  ],
+  "mots": [
+   "associé",
+   "co-gérant",
+   "bras droit",
+   "ajouter un gestionnaire",
+   "nouvel utilisateur"
+  ],
+  "gestes": [
+   "Créer l’administrateur"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ37",
+   "CEQ38",
+   "CNX74",
+   "CNX34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "creer-responsable-vendeur",
+  "partie": "societe/comptes",
+  "q": "Comment créer un responsable ou un vendeur ?",
+  "r": [
+   "Depuis l’établissement, pas depuis « Comptes ». Le propriétaire crée tous ces comptes ; un responsable, les vendeurs et observateurs du sien ; un administrateur, des responsables, avec l’autorisation « Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l’accès (un responsable a tous les droits de son établissement) »."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Équipe de l’établissement ».",
+   "Cliquez sur « Créer un compte ».",
+   "Saisissez le nom, choisissez le rôle, puis « Créer le compte ».",
+   "Remettez l’identifiant en main propre."
+  ],
+  "mots": [
+   "salarié",
+   "employé",
+   "embauche",
+   "caissier",
+   "nouvel arrivant"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CEQ41",
+   "CEQ49",
+   "CEQ52",
+   "CEQ53"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "choisir-autorisations",
+  "partie": "societe/comptes",
+  "q": "Comment choisir ce qu’un compte peut faire ?",
+  "r": [
+   "Les autorisations se cochent une à une ; le rôle ne fait que les précocher. Un responsable a déjà les droits courants de son établissement.",
+   "Pour un vendeur, ouvrez « Équipe de l’établissement », puis « Rôle et autorisations ». Pour un administrateur, le propriétaire ouvre « Comptes », sa « Fiche », puis « Modifier sa portée et ses autorisations de société ». Enregistrez."
+  ],
+  "pas": [],
+  "mots": [
+   "habilitations",
+   "permissions",
+   "accès",
+   "restreindre",
+   "limiter"
+  ],
+  "gestes": [
+   "Modifier sa portée et ses autorisations de société"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ37",
+   "CEQ50",
+   "CEQ55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "comptable-salarie",
+  "partie": "societe/comptes",
+  "q": "Mon comptable est mon salarié : comment lui donner la comptabilité ?",
+  "r": [
+   "Donnez-lui un compte d’administrateur de tous les établissements, puis cochez « Tenir la comptabilité ». Il saisit et valide les écritures, traite les pièces et la banque, valide les charges et prépare la fin d’année.",
+   "Arrêter les comptes, clôturer l’exercice et produire le fichier des écritures (FEC) restent à vous ou à votre expert-comptable. Il faut la fonction « Comptabilité », et la case ne sert pas dans un exercice « Tenue par mon expert-comptable »."
+  ],
+  "pas": [
+   "Ouvrez « Comptes », puis sa « Fiche ».",
+   "Choisissez « Modifier sa portée et ses autorisations de société » et vérifiez « Tous les établissements ».",
+   "Cochez « Tenir la comptabilité », puis « Enregistrer »."
+  ],
+  "mots": [
+   "employé",
+   "aide-comptable",
+   "assistante",
+   "secrétaire",
+   "saisie",
+   "déléguer"
+  ],
+  "gestes": [],
+  "fonction": "Comptabilité",
+  "regles": [
+   "CEQ109",
+   "CEQ110",
+   "CPT19"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "compte-peut-travailler-plusieurs-etablissements",
+  "partie": "societe/comptes",
+  "q": "Un compte peut-il travailler dans plusieurs établissements ?",
+  "r": [
+   "Oui pour un administrateur, et le propriétaire les a tous. Un responsable, un vendeur ou un observateur n’a qu’un seul établissement.",
+   "Une personne qui travaille dans deux établissements a donc un compte dans chacun, avec son propre identifiant. Chaque compte est compté dans l’abonnement."
+  ],
+  "pas": [],
+  "mots": [
+   "multi-sites",
+   "changer de boutique",
+   "mutation",
+   "remplacement",
+   "double accès"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CEQ32",
+   "CEQ37",
+   "CEQ72",
+   "CEQ73",
+   "AFO37"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "salarie-part",
+  "partie": "societe/comptes",
+  "q": "Un salarié s’en va : que faire de son compte ?",
+  "r": [
+   "Retirez son compte : ses connexions se ferment aussitôt et l’historique garde son nom. S’il s’absente seulement, suspendez-le ; il compte encore dans l’abonnement."
+  ],
+  "pas": [
+   "Ouvrez « Équipe de l’établissement », ou « Comptes » puis « Fiche » pour un administrateur.",
+   "Cliquez sur « Retirer de la société » ou sur « Suspendre ».",
+   "Confirmez."
+  ],
+  "mots": [
+   "démission",
+   "licenciement",
+   "supprimer un utilisateur",
+   "ancien employé",
+   "désactiver",
+   "supprimer un vendeur",
+   "enlever un compte"
+  ],
+  "gestes": [
+   "Suspendre",
+   "Retirer de la société"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ75",
+   "CEQ86",
+   "CEQ91",
+   "AFO38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "remettre-compte-suspendu-retire",
+  "partie": "societe/comptes",
+  "q": "Comment remettre un compte suspendu ou retiré ?",
+  "r": [
+   "Un compte suspendu se réactive, un compte retiré se réintègre. La personne doit ensuite se reconnecter. Si le propriétaire l’a suspendu ou retiré, lui seul peut le remettre."
+  ],
+  "pas": [
+   "Ouvrez « Comptes ».",
+   "Repérez-le avec le filtre « Statut ».",
+   "Cliquez sur « Réactiver » ou sur « Réintégrer »."
+  ],
+  "mots": [
+   "retour d’un salarié",
+   "restaurer",
+   "annuler une suppression",
+   "débloquer"
+  ],
+  "gestes": [
+   "Réactiver",
+   "Réintégrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ86",
+   "CEQ87"
+  ],
+  "doute": "Le tableau des boutons dit « dans la limite des comptes de l’abonnement » pour « Réactiver » et « Réintégrer », alors qu’AFO38 dit qu’un compte ne se bloque jamais : aucune limite n’est annoncée."
+ },
+ {
+  "id": "changer-role-dun-compte",
+  "partie": "societe/comptes",
+  "q": "Comment changer le rôle d’un compte ?",
+  "r": [
+   "Le compte garde son identifiant et son historique ; seuls son rôle et ses autorisations changent. Le propriétaire le fait dans « Comptes ». Un vendeur ou un observateur devient aussi responsable par « Nommer responsable », dans son établissement."
+  ],
+  "pas": [
+   "Ouvrez « Comptes », puis « Fiche ».",
+   "Cliquez sur « Changer de rôle ».",
+   "Choisissez le nouveau rôle et confirmez."
+  ],
+  "mots": [
+   "promotion",
+   "promouvoir",
+   "rétrograder",
+   "monter en grade"
+  ],
+  "gestes": [
+   "Changer de rôle"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ76",
+   "CEQ77",
+   "CEQ78",
+   "CEQ84"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "transmettre-societe",
+  "partie": "societe/comptes",
+  "q": "Je cède ma société : comment transmettre l’accès ?",
+  "r": [
+   "La propriété passe à un administrateur actif, qui a choisi son mot de passe et renseigné son e-mail. Il a 24 heures pour accepter. Vous devenez alors administrateur.",
+   "En attendant, « Annuler la transmission » l’arrête et « Renvoyer le lien » remplace le lien. Une autre société qui reprend l’activité ouvre son propre compte."
+  ],
+  "pas": [
+   "Au besoin, créez d’abord à votre successeur un compte d’administrateur.",
+   "Fermez vos caisses personnelles.",
+   "Dans « Comptes », ouvrez sa « Fiche », puis « Transmettre la propriété ».",
+   "Redonnez votre mot de passe et cliquez sur « Envoyer la proposition »."
+  ],
+  "mots": [
+   "vente",
+   "repreneur",
+   "nouveau gérant",
+   "nouveau dirigeant",
+   "rachat"
+  ],
+  "gestes": [
+   "Envoyer la proposition",
+   "Annuler la transmission",
+   "Renvoyer le lien"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ102",
+   "CEQ103",
+   "CEQ104",
+   "CEQ106",
+   "CEQ107",
+   "SOC107"
+  ],
+  "doute": "« Renvoyer le lien » : CEQ104 et le tableau des boutons gardent la même heure de fin, l’écran T9 dit 24 heures ; la réponse ne dit que le remplacement du lien."
+ },
+ {
+  "id": "pourquoi-indiquer-dirigeant-non-salarie",
+  "partie": "societe/comptes",
+  "q": "Pourquoi indiquer un dirigeant non salarié ?",
+  "r": [
+   "Pour que ses notes de frais et ses indemnités kilométriques soient rangées dans le compte des dirigeants, et non comme celles d’un salarié. Cela sert avec la fonction « Charges »."
+  ],
+  "pas": [
+   "Ouvrez « Comptes », puis « Fiche » sur son compte.",
+   "Cochez « Dirigeant non salarié ».",
+   "Cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "gérant majoritaire",
+   "TNS",
+   "remboursement",
+   "président",
+   "comptabilité"
+  ],
+  "gestes": [
+   "Enregistrer (dirigeant non salarié)"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CPT49",
+   "CPT50"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "redonner-lacces-quelquun-perdu-mot",
+  "partie": "societe/comptes",
+  "q": "Comment redonner l’accès à quelqu’un qui a perdu son mot de passe ?",
+  "r": [
+   "Utilisez « Redonner l’accès ». Si la personne est là, elle tape elle-même son nouveau mot de passe sur votre écran. Ses connexions ouvertes se ferment. Le propriétaire le fait pour tout compte, un responsable pour ses vendeurs et observateurs. Pour le sien, il utilise « Mot de passe oublié »."
+  ],
+  "pas": [
+   "Ouvrez « Comptes » ou « Équipe de l’établissement ».",
+   "Sur son compte, cliquez sur « Redonner l’accès ».",
+   "Laissez la personne saisir son mot de passe, puis confirmez."
+  ],
+  "mots": [
+   "réinitialiser",
+   "connexion impossible",
+   "code oublié",
+   "bloqué"
+  ],
+  "gestes": [
+   "Redonner l’accès"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX80",
+   "CNX81",
+   "CNX82",
+   "CNX83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-on-me-propose-la-propriete",
+  "partie": "societe/comptes",
+  "q": "On me propose de devenir propriétaire : que faire ?",
+  "r": [
+   "Vous avez 24 heures pour répondre par le lien reçu, connecté à votre compte. Devenu propriétaire, vous avez tous les droits et votre e-mail sert à vous connecter."
+  ],
+  "pas": [
+   "Ouvrez le lien reçu par e-mail.",
+   "Lisez ce qui change.",
+   "Redonnez votre mot de passe et cliquez sur « Accepter la propriété », ou cliquez sur « Refuser la proposition »."
+  ],
+  "mots": [
+   "reprendre la société",
+   "invitation",
+   "succession",
+   "nouveau patron"
+  ],
+  "gestes": [
+   "Accepter la propriété",
+   "Refuser la proposition"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ102",
+   "CEQ104",
+   "CEQ106"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-transmission-impossible-pourquoi",
+  "partie": "societe/comptes",
+  "q": "Pourquoi ne puis-je pas transmettre à cet administrateur ?",
+  "r": [
+   "Il doit être actif, avoir choisi son propre mot de passe et renseigné lui-même une adresse e-mail différente de la vôtre. La propriété attend aussi que vos caisses personnelles soient fermées. Le message affiché dit ce qui manque."
+  ],
+  "pas": [],
+  "mots": [
+   "refus",
+   "bloqué",
+   "erreur",
+   "successeur introuvable"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CEQ102",
+   "CEQ103",
+   "CEQ106"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-nomination-responsable-a-garder",
+  "partie": "societe/comptes",
+  "q": "Un administrateur a nommé un responsable : puis-je annuler ?",
+  "r": [
+   "Oui. La nomination prend effet tout de suite, mais le propriétaire la voit dans l’« À faire » et décide."
+  ],
+  "pas": [
+   "Ouvrez le tableau de bord de la société.",
+   "Sur la carte, cliquez sur « Garder » ou sur « Annuler la nomination ». Annuler rend à la personne son rôle et ses autorisations d’avant."
+  ],
+  "mots": [
+   "promotion contestée",
+   "revenir en arrière",
+   "valider",
+   "délégation"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CEQ41",
+   "CEQ43",
+   "CEQ44"
+  ],
+  "doute": ""
+ }
+]

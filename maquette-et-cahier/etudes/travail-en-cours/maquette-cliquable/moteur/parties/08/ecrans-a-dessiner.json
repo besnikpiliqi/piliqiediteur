@@ -1,0 +1,1226 @@
+{
+ "partie": "08",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 1,
+ "ecrans": [
+  {
+   "ecran": "Écran « VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO » du menu (HP H. Perrin Responsable de l’établissement Vannes)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E8.3-facturer-la-reservation-non-honoree",
+     "index": 4,
+     "libelle": "VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO",
+     "source": "mecanique",
+     "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "N8.9-recevoir-un-depot",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location)"
+  },
+  {
+   "page": "N8.9-recevoir-un-depot",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location)"
+  },
+  {
+   "page": "N8.9-recevoir-un-depot",
+   "index": 42,
+   "libelle": "Recevoir",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "dépôt reçu : la fiche du contrat avec son dépôt"
+  },
+  {
+   "page": "N8.9-recevoir-un-depot-au-dela-du-prix",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location)"
+  },
+  {
+   "page": "N8.9-recevoir-un-depot-au-dela-du-prix",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location)"
+  },
+  {
+   "page": "N8.9-recevoir-un-depot-au-dela-du-prix",
+   "index": 42,
+   "libelle": "Recevoir",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "dépôt reçu : la fiche du contrat avec son dépôt"
+  },
+  {
+   "page": "N8.9-rendre-le-depot",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-rendre-le-depot",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-rendre-le-depot",
+   "index": 41,
+   "libelle": "Rendre",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "dépôt rendu : la fiche du contrat"
+  },
+  {
+   "page": "N8.9-rendre-le-depot-au-dela-du-reste",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-rendre-le-depot-au-dela-du-reste",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-rendre-le-depot-lecture-seule",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location-lecture-seule",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-lecture-seule)"
+  },
+  {
+   "page": "N8.9-rendre-le-depot-lecture-seule",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location-lecture-seule",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-lecture-seule)"
+  },
+  {
+   "page": "N8.9-rendre-le-depot-lecture-seule",
+   "index": 37,
+   "libelle": "Rendre",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "dépôt rendu : la fiche du contrat"
+  },
+  {
+   "page": "N8.9-garder-une-part-facture-due",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-garder-une-part-facture-due",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-garder-une-part-facture-due",
+   "index": 41,
+   "libelle": "Garder",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "part du dépôt gardée : la fiche du contrat, le reste à rendre"
+  },
+  {
+   "page": "N8.9-garder-une-part-dommage",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-garder-une-part-dommage",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-garder-une-part-dommage",
+   "index": 41,
+   "libelle": "Garder",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "part du dépôt gardée : la fiche du contrat, le reste à rendre"
+  },
+  {
+   "page": "N8.9-garder-une-part-au-dela-du-reste",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.9-garder-une-part-au-dela-du-reste",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-hebergement",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-hebergements)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-hebergement",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-hebergements)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-hebergement",
+   "index": 36,
+   "libelle": "Ajouter",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "ajouter l’hébergement : la liste des hébergements de la taxe de séjour"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-hebergements)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-hebergements)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero",
+   "index": 36,
+   "libelle": "Ajouter",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "ajouter l’hébergement : la liste des hébergements de la taxe de séjour"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-tarif-refuse",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-tarif-refuse",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-taux-refuse",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-taux-refuse",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue",
+   "index": 35,
+   "libelle": "Confirmer",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "tarifs du catalogue confirmés : la page des tarifs"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue",
+   "index": 36,
+   "libelle": "Confirmer",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "tarifs du catalogue confirmés : la page des tarifs"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-tarifs",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-tarifs)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer",
+   "index": 34,
+   "libelle": "Confirmer",
+   "cible": "N8.1-taxe-de-sejour-taxes-additionnelles",
+   "raison": "taxe additionnelle confirmée : la page des taxes additionnelles"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "index": 34,
+   "libelle": "Établir l’état",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "état établi : l’état d’octobre 2027, établi (même écran)"
+  },
+  {
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 34,
+   "libelle": "Établir l’état",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "état établi : l’état d’octobre 2027, établi (même écran)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-etat-a-etablir",
+   "index": 33,
+   "libelle": "Établir l’état",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "état établi : l’état d’octobre 2027, établi (même écran)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 34,
+   "libelle": "Établir l’état",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "état établi : l’état d’octobre 2027, établi (même écran)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-etat-etabli)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-etat-etabli)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 42,
+   "libelle": "Noter le reversement",
+   "cible": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "raison": "reversement noté : la liste des états et reversements"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 34,
+   "libelle": "Établir l’état",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "état établi : l’état d’octobre 2027, établi (même écran)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-etat-etabli)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-etat-etabli)"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-reglages",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "annuler : retour à la page « Taxe de séjour »"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-forfait",
+   "index": 33,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "annuler : retour à la page « Taxe de séjour »"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-lecture-seule",
+   "index": 34,
+   "libelle": "Établir l’état",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "état établi : l’état d’octobre 2027, établi (même écran)"
+  },
+  {
+   "page": "N8.2-sejour",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour",
+   "index": 43,
+   "libelle": "Valider le séjour",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "valider le séjour : la caisse montre la nuitée et la ligne « Taxe de séjour » ajoutées"
+  },
+  {
+   "page": "N8.2-sejour-non-classe",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-non-classe",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-non-classe",
+   "index": 43,
+   "libelle": "Valider le séjour",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "valider le séjour : la caisse montre la nuitée et la ligne « Taxe de séjour » ajoutées"
+  },
+  {
+   "page": "N8.2-sejour-plafond",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-plafond",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-plafond",
+   "index": 43,
+   "libelle": "Valider le séjour",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "valider le séjour : la caisse montre la nuitée et la ligne « Taxe de séjour » ajoutées"
+  },
+  {
+   "page": "N8.2-sejour-formule-petit-dejeuner",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-formule-petit-dejeuner",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-formule-petit-dejeuner",
+   "index": 43,
+   "libelle": "Valider le séjour",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "valider le séjour : la caisse montre la nuitée et la ligne « Taxe de séjour » ajoutées"
+  },
+  {
+   "page": "N8.2-sejour-exoneres-et-domicilie",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-exoneres-et-domicilie",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-exoneres-et-domicilie",
+   "index": 43,
+   "libelle": "Valider le séjour",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "valider le séjour : la caisse montre la nuitée et la ligne « Taxe de séjour » ajoutées"
+  },
+  {
+   "page": "N8.2-sejour-plateforme",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-plateforme",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-plateforme",
+   "index": 43,
+   "libelle": "Valider le séjour",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "valider le séjour : la caisse montre la nuitée et la ligne « Taxe de séjour » ajoutées"
+  },
+  {
+   "page": "N8.2-sejour-refus-aucun-tarif",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-refus-aucun-tarif",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-refus-exoneres",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-refus-exoneres",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-refus-depart-avant-arrivee",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-refus-depart-avant-arrivee",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-meuble-sans-numero",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-meuble-sans-numero",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "N8.2-sejour-meuble-sans-numero",
+   "index": 43,
+   "libelle": "Valider le séjour",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "valider le séjour : la caisse montre la nuitée et la ligne « Taxe de séjour » ajoutées"
+  },
+  {
+   "page": "N8.3-chantiers",
+   "index": 34,
+   "libelle": "Ouvrir un chantier",
+   "cible": "N8.4-chantier",
+   "raison": "chantier ouvert depuis un devis accepté : la fiche du chantier"
+  },
+  {
+   "page": "N8.3-chantiers-receptionnes",
+   "index": 34,
+   "libelle": "Ouvrir un chantier",
+   "cible": "N8.4-chantier",
+   "raison": "chantier ouvert depuis un devis accepté : la fiche du chantier"
+  },
+  {
+   "page": "N8.3-chantiers-vide",
+   "index": 34,
+   "libelle": "Ouvrir un chantier",
+   "cible": "N8.4-chantier",
+   "raison": "chantier ouvert depuis un devis accepté : la fiche du chantier"
+  },
+  {
+   "page": "N8.3-chantiers-vide",
+   "index": 37,
+   "libelle": "Ouvrir un chantier",
+   "cible": "N8.4-chantier",
+   "raison": "chantier ouvert depuis un devis accepté : la fiche du chantier"
+  },
+  {
+   "page": "N8.4-chantier-receptionne",
+   "index": 36,
+   "libelle": "Réserves levées",
+   "cible": "N8.4-chantier-receptionne",
+   "raison": "réserves levées : la fiche du chantier réceptionné (même page)"
+  },
+  {
+   "page": "N8.4-chantier-noter-une-opposition",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.4-chantier-retenue-echue",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.4-chantier-retenue-echue)"
+  },
+  {
+   "page": "N8.4-chantier-noter-une-opposition",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.4-chantier-retenue-echue",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.4-chantier-retenue-echue)"
+  },
+  {
+   "page": "N8.4-chantier-noter-une-opposition-apres-l-echeance",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.4-chantier-retenue-echue",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.4-chantier-retenue-echue)"
+  },
+  {
+   "page": "N8.4-chantier-noter-une-opposition-apres-l-echeance",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.4-chantier-retenue-echue",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.4-chantier-retenue-echue)"
+  },
+  {
+   "page": "N8.5-nouvelle-situation",
+   "index": 36,
+   "libelle": "Émettre la situation",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "situation émise : la fiche de la facture de situation"
+  },
+  {
+   "page": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "index": 36,
+   "libelle": "Émettre la situation",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "situation émise : la fiche de la facture de situation"
+  },
+  {
+   "page": "N8.5-situation-en-autoliquidation",
+   "index": 36,
+   "libelle": "Émettre la situation",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "situation émise : la fiche de la facture de situation"
+  },
+  {
+   "page": "N8.6-encaisser-la-retenue",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "N8.6-retenues-a-encaisser",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.6-retenues-a-encaisser)"
+  },
+  {
+   "page": "N8.6-encaisser-la-retenue",
+   "index": 39,
+   "libelle": "Annuler",
+   "cible": "N8.6-retenues-a-encaisser",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.6-retenues-a-encaisser)"
+  },
+  {
+   "page": "N8.6-encaisser-la-retenue",
+   "index": 40,
+   "libelle": "Enregistrer l’encaissement",
+   "cible": "N8.6-retenues-a-encaisser",
+   "raison": "retenue encaissée : la liste des retenues"
+  },
+  {
+   "page": "N8.6-encaisser-la-retenue-consignataire",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "N8.6-retenues-a-encaisser",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.6-retenues-a-encaisser)"
+  },
+  {
+   "page": "N8.6-encaisser-la-retenue-consignataire",
+   "index": 39,
+   "libelle": "Annuler",
+   "cible": "N8.6-retenues-a-encaisser",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.6-retenues-a-encaisser)"
+  },
+  {
+   "page": "N8.6-encaisser-la-retenue-consignataire",
+   "index": 40,
+   "libelle": "Enregistrer l’encaissement",
+   "cible": "N8.6-retenues-a-encaisser",
+   "raison": "retenue encaissée : la liste des retenues"
+  },
+  {
+   "page": "N8.10-deposer-une-attestation",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.10-attestations-d-assurance)"
+  },
+  {
+   "page": "N8.10-deposer-une-attestation",
+   "index": 30,
+   "libelle": "Annuler",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.10-attestations-d-assurance)"
+  },
+  {
+   "page": "N8.10-deposer-une-attestation",
+   "index": 31,
+   "libelle": "Déposer l’attestation",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "attestation déposée / établissements enregistrés : la liste des attestations"
+  },
+  {
+   "page": "N8.10-deposer-une-attestation-fichier-refuse",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.10-attestations-d-assurance)"
+  },
+  {
+   "page": "N8.10-deposer-une-attestation-fichier-refuse",
+   "index": 30,
+   "libelle": "Annuler",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.10-attestations-d-assurance)"
+  },
+  {
+   "page": "N8.10-etablissements-couverts",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.10-attestations-d-assurance)"
+  },
+  {
+   "page": "N8.10-etablissements-couverts",
+   "index": 30,
+   "libelle": "Annuler",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.10-attestations-d-assurance)"
+  },
+  {
+   "page": "N8.10-etablissements-couverts",
+   "index": 31,
+   "libelle": "Enregistrer",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "attestation déposée / établissements enregistrés : la liste des attestations"
+  },
+  {
+   "page": "N8.11-ouvrir-un-sejour",
+   "index": 38,
+   "libelle": "Ouvrir le séjour",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "« Ouvrir le séjour » : la fiche du séjour en cours"
+  },
+  {
+   "page": "N8.11-ajouter-a-la-note",
+   "index": 40,
+   "libelle": "Ajouter à la note",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "« Ajouter à la note » : la fiche du séjour en cours"
+  },
+  {
+   "page": "N8.11-annuler-une-ligne",
+   "index": 40,
+   "libelle": "Annuler la ligne",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "« Annuler la ligne » : la fiche du séjour en cours"
+  },
+  {
+   "page": "N8.12-tables",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-restauration-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-restauration-tables)"
+  },
+  {
+   "page": "N8.12-tables",
+   "index": 41,
+   "libelle": "Reprendre",
+   "cible": "E8.1-caisse-restauration-sur-place",
+   "raison": "reprendre la table : son panier s’ouvre dans la caisse"
+  },
+  {
+   "page": "N8.12-tables",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-restauration-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-restauration-tables)"
+  },
+  {
+   "page": "N8.12-tables-aucune",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-restauration-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-restauration-tables)"
+  },
+  {
+   "page": "N8.12-tables-aucune",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-restauration-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-restauration-tables)"
+  },
+  {
+   "page": "N8.12-nouvelle-table",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "N8.12-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.12-tables)"
+  },
+  {
+   "page": "N8.12-nouvelle-table",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "N8.12-tables",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.12-tables)"
+  },
+  {
+   "page": "N8.12-nouvelle-table",
+   "index": 42,
+   "libelle": "Ouvrir la table",
+   "cible": "E8.1-caisse-restauration-sur-place",
+   "raison": "table ouverte : elle se remplit comme une vente de la caisse"
+  },
+  {
+   "page": "N8.12-nouvelle-table-numero-deja-ouvert",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "N8.12-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.12-tables)"
+  },
+  {
+   "page": "N8.12-nouvelle-table-numero-deja-ouvert",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "N8.12-tables",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.12-tables)"
+  },
+  {
+   "page": "N8.12-addition-provisoire",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "N8.12-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.12-tables)"
+  },
+  {
+   "page": "N8.12-addition-provisoire",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "N8.12-tables",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.12-tables)"
+  },
+  {
+   "page": "N8.12-table-modifiee",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-restauration-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-restauration-tables)"
+  },
+  {
+   "page": "N8.12-table-modifiee",
+   "index": 41,
+   "libelle": "Reprendre",
+   "cible": "E8.1-caisse-restauration-sur-place",
+   "raison": "reprendre la table : son panier s’ouvre dans la caisse"
+  },
+  {
+   "page": "N8.12-table-modifiee",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-restauration-tables",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-restauration-tables)"
+  },
+  {
+   "page": "E8.1-caisse-hebergement-mettre-sur-la-chambre",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "E8.1-caisse-hebergement-mettre-sur-la-chambre",
+   "index": 44,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "E8.1-caisse-hebergement-mettre-sur-la-chambre",
+   "index": 45,
+   "libelle": "Mettre sur la chambre",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "mettre sur la chambre : le total s’ajoute à la note du séjour (fiche du séjour en cours)"
+  },
+  {
+   "page": "E8.3-facture-sejour",
+   "index": 41,
+   "libelle": "Créer",
+   "cible": "E8.4-fiche-facture-sejour",
+   "raison": "facture créée : la fiche de la facture, autres données d’exemple"
+  },
+  {
+   "page": "E8.3-facture-meuble",
+   "index": 41,
+   "libelle": "Créer",
+   "cible": "E8.4-fiche-facture-sejour",
+   "raison": "facture créée : la fiche de la facture, autres données d’exemple"
+  },
+  {
+   "page": "E8.3-facture-reservation-non-honoree",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "E8.4-fiche-facture-sejour",
+   "raison": "facture créée : la fiche de la facture, autres données d’exemple"
+  },
+  {
+   "page": "E8.3-facture-chantier-situation",
+   "index": 41,
+   "libelle": "Créer",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "facture créée : la fiche de la facture, autres données d’exemple"
+  },
+  {
+   "page": "E8.3-facture-restauration",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "E8.4-fiche-facture-sejour",
+   "raison": "facture créée : la fiche de la facture (autre établissement du même compte), autres données d’exemple"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-chantiers",
+   "index": 35,
+   "libelle": "Caisse",
+   "cible": "E8.1-caisse-restauration-sur-place",
+   "raison": "bouton « Caisse » : la caisse de l’établissement voisin du même compte"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-chantiers",
+   "index": 58,
+   "libelle": "TK-RRN-2027-008192",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-chantiers",
+   "index": 59,
+   "libelle": "TK-RRN-2027-008191",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-chantiers",
+   "index": 60,
+   "libelle": "TK-RRN-2027-008190",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-chantiers",
+   "index": 61,
+   "libelle": "TK-RRN-2027-008189",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-chantiers",
+   "index": 62,
+   "libelle": "TK-RRN-2027-008188",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-chantiers",
+   "index": 63,
+   "libelle": "TK-RRN-2027-008187",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-chantiers",
+   "index": 65,
+   "libelle": "FAC-RRN-2027-000391",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "fiche d’une facture de l’établissement, autres données d’exemple"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-hebergement",
+   "index": 36,
+   "libelle": "Nouveau devis",
+   "cible": "E8.2-devis-chantier",
+   "raison": "nouveau devis : « Créer un devis » d’un établissement « Chantiers » (même compte, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-hebergement",
+   "index": 65,
+   "libelle": "FAC-VGO-2027-000391",
+   "cible": "E8.4-fiche-facture-sejour",
+   "raison": "fiche d’une facture de l’établissement, autres données d’exemple"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 34,
+   "libelle": "Nouvelle facture",
+   "cible": "E8.3-facture-restauration",
+   "raison": "nouvelle facture : « Créer une facture » de l’établissement voisin du même compte (aucune pour celui-ci)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 35,
+   "libelle": "Nouveau devis",
+   "cible": "E8.2-devis-chantier",
+   "raison": "nouveau devis : « Créer un devis » d’un établissement « Chantiers » (même compte, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 56,
+   "libelle": "TK-LOR-2027-008192",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 57,
+   "libelle": "TK-LOR-2027-008191",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 58,
+   "libelle": "TK-LOR-2027-008190",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 59,
+   "libelle": "TK-LOR-2027-008189",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 60,
+   "libelle": "TK-LOR-2027-008188",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 61,
+   "libelle": "TK-LOR-2027-008187",
+   "cible": "E8.4-fiche-ticket-sejour",
+   "raison": "fiche d’un ticket : la fiche du ticket d’hôtel, dessinée pour cet exemple (même écran, autre établissement)"
+  },
+  {
+   "page": "E8.10-tableau-de-bord-location",
+   "index": 62,
+   "libelle": "FAC-LOR-2027-000199",
+   "cible": "E8.4-fiche-facture-sejour",
+   "raison": "fiche d’une facture de l’établissement voisin (même compte), autres données d’exemple"
+  },
+  {
+   "page": "C8.1-garder-une-part-remise-en-etat",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "C8.1-garder-une-part-remise-en-etat",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "C8.1-garder-une-part-remise-en-etat",
+   "index": 41,
+   "libelle": "Garder",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "part du dépôt gardée : la fiche du contrat, le reste à rendre"
+  },
+  {
+   "page": "C8.1-garder-une-part-perte-ou-destruction",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "C8.1-garder-une-part-perte-ou-destruction",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.8-contrat-de-location-depot-a-rendre)"
+  },
+  {
+   "page": "C8.1-garder-une-part-perte-ou-destruction",
+   "index": 41,
+   "libelle": "Garder",
+   "cible": "N8.8-contrat-de-location-depot-a-rendre",
+   "raison": "part du dépôt gardée : la fiche du contrat, le reste à rendre"
+  },
+  {
+   "page": "C8.2-facture-moins-de-1000-euros",
+   "index": 41,
+   "libelle": "Créer",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "facture créée : la fiche de la facture, autres données d’exemple"
+  },
+  {
+   "page": "C8.2-facture-travaux-d-urgence",
+   "index": 41,
+   "libelle": "Créer",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "facture créée : la fiche de la facture, autres données d’exemple"
+  },
+  {
+   "page": "C8.2-fiche-client-attestation-annuelle",
+   "index": 43,
+   "libelle": "FAC-RRN-2027-000394",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "fiche d’une facture de l’établissement, autres données d’exemple"
+  },
+  {
+   "page": "C8.2-fiche-client-attestation-annuelle",
+   "index": 47,
+   "libelle": "Facture FAC-RRN-2027-000394",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "fiche d’une facture de l’établissement, autres données d’exemple"
+  },
+  {
+   "page": "C8.2-fiche-client-attestation-annuelle",
+   "index": 48,
+   "libelle": "Facture FAC-RRN-2027-000390",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "fiche d’une facture de l’établissement, autres données d’exemple"
+  },
+  {
+   "page": "C8.2-fiche-client-attestation-annuelle",
+   "index": 51,
+   "libelle": "Facture FAC-RRN-2027-000387",
+   "cible": "E8.4-fiche-facture-chantier",
+   "raison": "fiche d’une facture de l’établissement, autres données d’exemple"
+  },
+  {
+   "page": "C8.7-hebergements-prestations",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-hebergements)"
+  },
+  {
+   "page": "C8.7-hebergements-prestations",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : N8.1-taxe-de-sejour-hebergements)"
+  },
+  {
+   "page": "C8.7-hebergements-prestations",
+   "index": 36,
+   "libelle": "Ajouter",
+   "cible": "N8.1-taxe-de-sejour-hebergements",
+   "raison": "ajouter l’hébergement : la liste des hébergements de la taxe de séjour"
+  },
+  {
+   "page": "C8.7-sejour-refuse-sans-motif",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "C8.7-sejour-refuse-sans-motif",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "C8.7-sejour-de-plus-de-trente-nuitees",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Fermer » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "C8.7-sejour-de-plus-de-trente-nuitees",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "« Annuler » : la page sous la fenêtre (état fermé le plus proche : E8.1-caisse-hebergement-nuitee)"
+  },
+  {
+   "page": "C8.7-sejour-de-plus-de-trente-nuitees",
+   "index": 43,
+   "libelle": "Valider le séjour",
+   "cible": "E8.1-caisse-hebergement-nuitee",
+   "raison": "valider le séjour : la caisse montre la nuitée et la ligne « Taxe de séjour » ajoutées"
+  }
+ ]
+}

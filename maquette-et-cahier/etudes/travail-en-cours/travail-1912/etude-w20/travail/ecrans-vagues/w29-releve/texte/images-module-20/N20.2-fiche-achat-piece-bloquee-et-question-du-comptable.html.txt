@@ -1,0 +1,174 @@
+Fiche d'une facture d'achat : fichier bloqué et question du comptable
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche d'une facture d'achat (E5.6, complétée par la partie 5) : la pièce du fournisseur et ses fichiers, les documents joints et le n° de votre bon de commande. Seul ce qui est encadré est nouveau.
+Changé · la ligne « Pièce du fournisseur : Manquante » dit « 4 fichiers, dont un bloqué » et le bandeau « Pièce du fournisseur manquante » ne s'affiche plus : la pièce est jointe, et l'achat ne se valide pas tant qu'un fichier est en contrôle (achats-et-stock.md l. 25 et l. 30).
+Ajout · un fichier « Bloqué » dit pourquoi et n'offre plus « Télécharger » : « Le contrôle des fichiers a bloqué ce fichier : il ne se télécharge plus. Demandez une nouvelle copie à votre fournisseur. » (emails-audit-fichiers.md l. 98).
+Ajout · la question du comptable avec son motif « Pièce illisible » et la copie lisible en cours de contrôle (isolation-cabinets.md l. 24).
+Q20.1, recommandation appliquée (a) · les documents joints se lisent avec l'achat, dans son établissement, à côté de sa pièce, jamais à sa place (achats-et-stock.md l. 31).
+D1 · les documents joints sont des pièces de la piste d'audit : dix ans avec l'achat, jamais retirés après la validation (caisse-et-clotures.md l. 115).
+Q20.8, recommandation appliquée (a) · le comptable lit chacun de ces fichiers avec l'achat, sous la même case, et ils entrent dans le ZIP du mois (isolation-cabinets.md l. 24 ; emails-audit-fichiers.md l. 73).
+Données fixes · la question d'Inès B. et la copie lisible en contrôle sont inventées pour montrer l'état.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000088
+Facture d'achat ACH-MTR-2027-000088
+Rattacher des frais
+Modifier
+Créer un avoir fournisseur
+Joindre la pièce
+Facture d'achat
+Numéro
+ACH-MTR-2027-000088
+Statut
+Validée
+Source
+Saisie manuelle
+Fournisseur
+Mobilteile Großhandel GmbH
+N° de facture du fournisseur
+F93283
+Date de la facture du fournisseur
+13/11/2027
+Validée le
+15/11/2027
+Pièce du fournisseur
+4 fichiers, dont un bloqué
+Saisie par
+H. Perrin
+Nature
+Acquisition intracommunautaire
+Date de livraison
+12/11/2027
+Monnaie
+Euro
+Identité du fournisseur
+Mobilteile Großhandel GmbH
+Hauptstraße 12, 80331 München · TVA DE812345674
+N° de votre bon de commande BC-2027-044
+Pièce du fournisseur
+Un fichier bloqué
+Question de votre comptable · Inès B. · 03/12/2027 à 10:12 · Pièce illisible
+« La page 2 est coupée en bas. Pouvez-vous envoyer une copie lisible ? »
+1 · facture-F93283.pdf
+Bloqué
+PDF · 412 Ko · reçu le 15/11/2027 à 14:02 par H. Perrin · empreinte de l'original 9f2c…a41b
+Le contrôle des fichiers a bloqué ce fichier : il ne se télécharge plus. Demandez une nouvelle copie à votre fournisseur.
+Télécharger
+2 · IMG_2041.jpg
+Accepté
+Copie nettoyée de IMG_2041.HEIC (photo d'iPhone, 3,1 Mo, gardée telle quelle) · reçu le 15/11/2027 à 14:03 par H. Perrin
+Télécharger
+3 · facture-F93283-page-2.jpg
+Accepté
+JPEG · 1,8 Mo · reçu le 15/11/2027 à 14:03 par H. Perrin
+Télécharger
+4 · facture-F93283-lisible.pdf
+Contrôle du fichier…
+Copie lisible · PDF · 506 Ko · envoyé à 10:52 par H. Perrin
+Ajouter une page Ajouter une copie lisible
+Historique de la pièce
+15/11/2027 14:02 Fichier ajouté : facture-F93283.pdf · H. Perrin
+15/11/2027 14:03 Fichier ajouté : IMG_2041.HEIC avec sa copie en JPEG · H. Perrin
+15/11/2027 14:03 Fichier ajouté : facture-F93283-page-2.jpg · H. Perrin
+03/12/2027 10:49 Fichier bloqué par le contrôle : facture-F93283.pdf
+Après la validation, rien ne se retire : une page oubliée ou une copie lisible s'ajoute, sans rien recalculer. Une pièce se garde dix ans.
+Documents joints
+bon-de-livraison-BL-7731.pdf
+Accepté
+Bon de livraison · PDF · 238 Ko · reçu le 15/11/2027 à 14:05 par H. Perrin
+Télécharger
+proces-verbal-de-reception.pdf
+Accepté
+Procès-verbal de réception · PDF · 121 Ko · reçu le 16/11/2027 à 09:40 par H. Perrin
+Télécharger
+Ajouter un document
+Un document joint est un fichier de la piste d'audit : il se garde dix ans avec l'achat et ne se retire plus après la validation.
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+Coût d'entrée
+TVA
+Total HT
+Actions
+ECO-BT
+Écouteurs Bluetooth
+Retourné : 3 sur 11 · avoir AVF-MTR-2027-000009
+11
+20,62 €
+20,62 €
+20 %
+226,82 €
+Retourner ce produit
+BAT-EXT10
+Batterie externe 10 000 mAh
+14
+14,45 €
+14,45 €
+20 %
+202,30 €
+Retourner ce produit
+SMS-A15
+Smartphone Galaxy A15 128 Go
+5
+99,50 €
+99,50 €
+20 %
+497,50 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+926,62 €
+185,32 €
+Totaux
+Total HT
+926,62 €
+Total TVA
+185,32 €
+Total TTC
+1 111,94 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+1 037,71 €

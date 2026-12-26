@@ -1,0 +1,70 @@
+Comptes · administration du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Administration de la société du cabinet, page « Comptes » : la page que « Ouvrir l'administration de la société » ouvre à Claire D., propriétaire : elle ne liste que les membres du cabinet (ecrans.md l. 100).
+Ajout · « Comptes » n'y liste que les membres du cabinet, sans autre geste que « Transmettre la propriété » ; leurs comptes se gèrent dans « Membres et équipes », dans l'espace du cabinet (ecrans.md l. 100 ; comptes-et-equipe.md l. 72).
+Ajout · le menu est celui du propriétaire d'une société, sans « Cabinet comptable » ni « Mon cabinet », sans « Vérification », « Identité », « Journal d'audit », « Données personnelles », « Abonnement » ni « Assistance de PILIQI » (ecrans.md l. 100).
+Données fixes · Cabinet Exemple, SIREN 009 900 119, cinq membres du cabinet avec leur identifiant à 8 chiffres, comme la liste « Membres et équipes ».
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple SIREN 009 900 119
+Tableau de bord
+Comptes
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Rémunérations
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Intégrations
+Règles fiscales 2027.4 Veille et mises à jour
+Comptes
+Cabinet Exemple · 5 membres du cabinet
+Les comptes des membres se gèrent dans l'espace du cabinet, « Membres et équipes ».
+Nom
+Identifiant
+Rôle
+Statut
+Actions
+Paul R.
+40718263
+Membre du cabinet
+Actif
+Transmettre la propriété
+Inès B.
+61937205
+Membre du cabinet
+Actif
+Transmettre la propriété
+Sarah V.
+25849031
+Membre du cabinet
+Actif
+Transmettre la propriété
+Marc L.
+87160342
+Membre du cabinet
+Actif
+Transmettre la propriété
+L. Garnier
+28406157
+Membre du cabinet
+Actif
+Transmettre la propriété

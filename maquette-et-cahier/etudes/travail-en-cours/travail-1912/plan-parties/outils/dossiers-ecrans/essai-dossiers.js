@@ -1,0 +1,8 @@
+// Essaie les dossiers fabriqués dans /dev/shm/d : node essai-dossiers.js [écrans par dossier] ; chaque écran s'ouvre dans un onglet neuf, son image doit se charger et remplir son cadre.
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs');const N=+process.argv[2]||30,D=process.env.DOSSIERS?process.env.DOSSIERS.split(' '):['comptable','societe','etablissement','editeur','site-public','connexion'];
+const srv=http.createServer((q,r)=>{const f='/dev/shm/d'+decodeURIComponent(q.url.split('?')[0]);fs.readFile(f,(e,b)=>{r.writeHead(e?404:200,{'content-type':f.endsWith('.webp')?'image/webp':f.endsWith('.json')?'application/json':'text/html; charset=utf-8'});r.end(b)})}).listen(0,async()=>{
+const u='http://127.0.0.1:'+srv.address().port+'/',b=await chromium.launch();let bon=0,mal=[];
+await Promise.all(D.map(async d=>{const E=JSON.parse(fs.readFileSync(`/dev/shm/d/${d}/ecrans.json`)).sort((a,b)=>b.y-a.y),L=E.filter((e,i)=>i%Math.max(1,Math.floor(E.length/N))===0);const c=await b.newContext({viewport:{width:1280,height:900}});await c.route(/fonts\.g/,r=>r.abort());
+ for(const e of L){const p=await c.newPage();try{await p.goto(`${u}${d}/index.html#n-${e.n}`);await p.waitForFunction(()=>{const i=document.querySelector('dialog[open] img');return i&&i.complete&&i.naturalWidth>0},null,{timeout:6000});
+  const x=await p.$eval('dialog[open] .im',m=>{const i=m.querySelector('img'),a=i.getBoundingClientRect();return Math.abs(a.width/a.height-i.naturalWidth/i.naturalHeight)*a.height});if(x<2)bon++;else mal.push(d+' '+e.n+' déformée '+x.toFixed(1))}catch(z){mal.push(d+' '+e.n+' blanche (y '+e.y+')')}await p.close()}}));
+console.log('écrans ouverts',bon,'défauts',mal.length,mal.slice(0,12).join('\n'));await b.close();srv.close()});

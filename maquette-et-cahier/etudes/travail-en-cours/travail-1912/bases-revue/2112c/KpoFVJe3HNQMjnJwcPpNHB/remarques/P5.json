@@ -1,0 +1,1 @@
+{"le": "2026-12-12T10:44:17.561Z", "t": "mais ca il faut que tu me note dans la fiche ou je garde ce que je doit faire au moment quand je met en production: En production, les secrets sont dans le coffre de l'hébergeur, jamais dans un fichier lisible par tous. donc tu oublie jamais ce genre d info à noter car moi je vais oublier."}

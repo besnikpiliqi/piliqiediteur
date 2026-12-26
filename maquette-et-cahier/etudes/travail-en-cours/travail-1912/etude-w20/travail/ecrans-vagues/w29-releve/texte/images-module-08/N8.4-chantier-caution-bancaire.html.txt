@@ -1,0 +1,70 @@
+Chantier · M. Hamon
+Annotation de maquette · ne se code pas
+Nouveau · N8.4 · Une retenue remplacée par une caution bancaire : rien ne se déduit des situations, la facture imprime « Retenue de garantie remplacée par une caution bancaire » avec la banque et sa référence ; la puce « Caution ».
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+Changé · pastille « Caution », en bleu → en neutre, sa couleur dans tout PILIQI (la caution bancaire remplace la retenue : rien à encaisser) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Chantiers
+M. Hamon
+Chantier · M. Hamon
+Retenue de garantie remplacée par une caution bancaire · Banque de l'Exemple, référence CAU-2027-0184.
+Chantier
+Réceptionné
+Client M. Hamon
+Adresse du chantier 9 rue de l'Exemple, 35000 Rennes
+Devis initial DEV-RRN-2027-000052 · accepté le 18/02/2027
+Ouvert le 08/03/2027
+Retenue de garantie Remplacée par une caution bancaire
+Attestation d'assurance de l'ouverture Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, du 01/01/2027 au 31/12/2027
+Voir le devis
+Situations et solde
+Facturé TTC
+Payé
+Retenue
+18 000,00 €
+18 000,00 €
+900,00 €
+Réception et retenue
+Réception 04/06/2027, sans réserve
+Retenue Remplacée par une caution bancaire
+Retenue de garantie 900,00 € remplacés par une caution
+Situation Caution

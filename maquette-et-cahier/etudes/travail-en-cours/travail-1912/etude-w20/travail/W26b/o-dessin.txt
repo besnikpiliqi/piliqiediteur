@@ -1,0 +1,7 @@
+15 pages écrites. Captures à lancer, depuis /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/ :
+bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W26b images-module-2 X1-inscription-close-telecharger-mes-donnees X1-inscription-close-menu-du-compte
+bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W26b images-module-17 N17.10-impots-et-taxes-depot-note-expert-comptable-declare N17.12-charge-validee-collaboratrice F17.7-F16.17-controles-ecart-du-rapprochement F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles
+bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W26b images-module-14 R14.1-fenetre-encaissements-carte-troc-nantes R14.1-fenetre-reglement-du-deposant N14.2-tva-ca3-notee-vue-expert-comptable-declare E14.1-menu-du-compte-expert-comptable-declare E14.1-fenetre-ajouter-une-charge-expert-comptable-declare E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres
+bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W26b images-module-03 N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare
+bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W26b images-module-13 N13.4-comptabilite-tenue-par-le-cabinet-controles
+bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W26b images-module-16 F16.17-controles-ecart-du-rapprochement

@@ -1,0 +1,1129 @@
+{
+ "lot": "W20l",
+ "ecrans": [
+  {
+   "id": "E001",
+   "ecran": "Fenêtre « La pièce » d'une charge : aperçu de la pièce et détail de la charge",
+   "page_nouvelle": "N10.1-fenetre-piece-charge-apercu-piece-detail-charge",
+   "dossier": "images-module-10",
+   "nb_boutons": 129,
+   "parties": {
+    "10": 129
+   },
+   "depart": {
+    "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+    "chemin": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-service-hors-de-france.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Voir la pièce : facture-casque-audio.pdf",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page d'aucune partie ne montre la pièce d'une charge ouverte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Voir la pièce : facture-casque-audio.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E002",
+   "ecran": "Confirmation « Supprimer la charge » d'une charge à valider (la charge et sa pièce s'effacent, au journal d'audit)",
+   "page_nouvelle": "N10.1-confirmation-supprimer-charge-charge-valider-cha",
+   "dossier": "images-module-10",
+   "nb_boutons": 128,
+   "parties": {
+    "10": 128
+   },
+   "depart": {
+    "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+    "chemin": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-service-hors-de-france.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Supprimer",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la confirmation ni la liste sans la charge ; règle : charges-et-tva.md (suppression avant validation)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E021",
+   "ecran": "Fenêtre « Types de charge » : types habituels cochés et types de la société archivés",
+   "page_nouvelle": "N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "dossier": "images-module-10",
+   "nb_boutons": 21,
+   "parties": {
+    "10": 21
+   },
+   "depart": {
+    "page": "E10.1-ajouter-une-charge-service-hors-de-france",
+    "chemin": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-service-hors-de-france.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Types de charge",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne la montre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-bien-union",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-article-283",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-sous-traitance",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-debits-et-immobilisation",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-carburant",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-cadeau",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-ligne-mixte",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-ajouter-une-charge-hotel-en-deplacement",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-charges-entete-et-tva-du-mois",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-charges-tva-du-mois-remboursement-demande",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.1-charges-menu-reprendre-et-avoir",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E068",
+   "ecran": "Fenêtre « Modifier le crédit de TVA de départ »",
+   "page_nouvelle": "N10.3-fenetre-modifier-credit-tva-depart",
+   "dossier": "images-module-10",
+   "nb_boutons": 9,
+   "parties": {
+    "10": 9
+   },
+   "depart": {
+    "page": "E10.3-tva-lignes-de-la-ca3",
+    "chemin": "images-module-1d/images-module-10-E10.3-tva-lignes-de-la-ca3.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Modifier",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de S. Haddad ne la montre (la page 14 du comptable est d'un autre côté)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "10",
+     "page": "E10.3-tva-regularisation-et-retard",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.3-tva-copiee-du-cabinet",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.3-tva-ligne-19-immobilisations",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "F10.1-tva-lignes-de-la-ca3-en-euros",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "F10.2-tva-declaration-calculee-depuis-vos-pieces",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "F10.3-tva-estimation-unique",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "F10.10-tva-regles-appliquees",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "C10.3-tva-ca3-avoirs-en-b5-et-ligne-21",
+     "libelle": "Modifier",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E113",
+   "ecran": "Fenêtre « Ajouter un trajet » (déplacement avec mon véhicule, notes de frais)",
+   "page_nouvelle": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+   "dossier": "images-module-10",
+   "nb_boutons": 5,
+   "parties": {
+    "10": 5
+   },
+   "depart": {
+    "page": "N10.4-mes-notes-de-frais",
+    "chemin": "images-module-10/N10.4-mes-notes-de-frais.html",
+    "compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Ajouter un trajet",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "les pages « trajets » N10.7 à N10.11 ne sont plus dans la galerie : aucun écran ne la montre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "10",
+     "page": "N10.4-aucune-note",
+     "libelle": "Ajouter un trajet",
+     "compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "10",
+     "page": "N10.4-deposer-une-note",
+     "libelle": "Ajouter un trajet",
+     "compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "10",
+     "page": "N10.4-piece-deja-deposee",
+     "libelle": "Ajouter un trajet",
+     "compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "10",
+     "page": "N10.4-remplacer-la-piece",
+     "libelle": "Ajouter un trajet",
+     "compte": "NR N. Roux Vendeur de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E152",
+   "ecran": "Annulation de la nomination d'un administrateur",
+   "page_nouvelle": "N10.3-annulation-nomination-administrateur",
+   "dossier": "images-module-10",
+   "nb_boutons": 3,
+   "parties": {
+    "10": 3
+   },
+   "depart": {
+    "page": "E10.3-a-faire-ca3-non-deposee",
+    "chemin": "images-module-1d/images-module-10-E10.3-a-faire-ca3-non-deposee.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Annuler la nomination",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page dessinée ne montre ce résultat (même décision qu'en parties 23 et 24)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "10",
+     "page": "E10.3-a-faire-ca3-sans-majoration",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.3-a-faire-janvier",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E153",
+   "ecran": "Nomination d'un administrateur gardée",
+   "page_nouvelle": "N10.3-nomination-administrateur-gardee",
+   "dossier": "images-module-10",
+   "nb_boutons": 3,
+   "parties": {
+    "10": 3
+   },
+   "depart": {
+    "page": "E10.3-a-faire-ca3-non-deposee",
+    "chemin": "images-module-1d/images-module-10-E10.3-a-faire-ca3-non-deposee.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Garder",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page dessinée ne montre ce résultat (même décision qu'en parties 23 et 24)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "10",
+     "page": "E10.3-a-faire-ca3-sans-majoration",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "10",
+     "page": "E10.3-a-faire-janvier",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E190",
+   "ecran": "Charges de la société vues par un administrateur d'une sélection d'établissements (A. Morel)",
+   "page_nouvelle": "N10.6-charges-societe-vues-administrateur-selection-et",
+   "dossier": "images-module-10",
+   "nb_boutons": 2,
+   "parties": {
+    "10": 2
+   },
+   "depart": {
+    "page": "N10.6-ventes-portee-limitee",
+    "chemin": "images-module-1d/images-module-10-N10.6-ventes-portee-limitee.html",
+    "compte": "AM A. Morel Administrateur · SAS Mobile Express",
+    "libelle": "Charges",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la page « Charges » de la partie est celle d'un autre compte (S. Haddad) ; rien n'est dessiné pour A. Morel",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "10:E10.1-charges-avoir-fournisseur",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · l’avoir d’un fournisseur sous sa charge"
+    },
+    {
+     "page": "10:E10.1-charges-entete-et-tva-du-mois",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · en-tête et « La TVA du mois »"
+    },
+    {
+     "page": "10:E10.1-charges-franchise-ou-forfait-agricole",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · franchise en base ou remboursement forfaitaire agricole"
+    },
+    {
+     "page": "10:E10.1-charges-menu-reprendre-et-avoir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · menu « ⋯ » d’une charge validée"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "10",
+     "page": "N10.6-recettes-sans-banque",
+     "libelle": "Charges",
+     "compte": "AM A. Morel Administrateur · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E253",
+   "ecran": "Choix du mois de « Reprendre ce mois-ci » : nouvelle charge « à valider » reprise de la charge validée",
+   "page_nouvelle": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge",
+   "dossier": "images-module-10",
+   "nb_boutons": 1,
+   "parties": {
+    "10": 1
+   },
+   "depart": {
+    "page": "E10.1-charges-menu-reprendre-et-avoir",
+    "chemin": "images-module-1d/images-module-10-E10.1-charges-menu-reprendre-et-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Reprendre ce mois-ci",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne la montre ; seule la phrase de la règle la décrit",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E254",
+   "ecran": "Fenêtre « Corriger avec un motif » d'une charge validée (extourne et charge nouvelle)",
+   "page_nouvelle": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou",
+   "dossier": "images-module-10",
+   "nb_boutons": 1,
+   "parties": {
+    "10": 1
+   },
+   "depart": {
+    "page": "E10.1-charges-menu-reprendre-et-avoir",
+    "chemin": "images-module-1d/images-module-10-E10.1-charges-menu-reprendre-et-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Corriger avec un motif",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne la montre pour une charge ; celle de N10.3 est la correction du prorata, pas d'une charge",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E255",
+   "ecran": "Charges de la société · M. Brunet, Ferme du Val (régime agricole)",
+   "page_nouvelle": "N10.3-charges-societe-m-brunet-ferme-val-regime-agrico",
+   "dossier": "images-module-10",
+   "nb_boutons": 1,
+   "parties": {
+    "10": 1
+   },
+   "depart": {
+    "page": "E10.3-tva-remboursement-forfaitaire-agricole",
+    "chemin": "images-module-1d/images-module-10-E10.3-tva-remboursement-forfaitaire-agricole.html",
+    "compte": "MB M. Brunet Propriétaire · SAS Ferme du Val",
+    "libelle": "Charges",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la page « Charges » de la partie est celle d'un autre compte (S. Haddad) ; rien n'est dessiné pour ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "10:E10.1-charges-avoir-fournisseur",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · l’avoir d’un fournisseur sous sa charge"
+    },
+    {
+     "page": "10:E10.1-charges-entete-et-tva-du-mois",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · en-tête et « La TVA du mois »"
+    },
+    {
+     "page": "10:E10.1-charges-franchise-ou-forfait-agricole",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · franchise en base ou remboursement forfaitaire agricole"
+    },
+    {
+     "page": "10:E10.1-charges-menu-reprendre-et-avoir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · menu « ⋯ » d’une charge validée"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E256",
+   "ecran": "Charges de la société · S. Carpentier, Domaine des Cèdres (régime agricole)",
+   "page_nouvelle": "N10.3-charges-societe-s-carpentier-domaine-cedres-regi",
+   "dossier": "images-module-10",
+   "nb_boutons": 1,
+   "parties": {
+    "10": 1
+   },
+   "depart": {
+    "page": "E10.3-tva-simplifie-agricole",
+    "chemin": "images-module-1d/images-module-10-E10.3-tva-simplifie-agricole.html",
+    "compte": "SC S. Carpentier Propriétaire · SAS Domaine des Cèdres",
+    "libelle": "Charges",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la page « Charges » de la partie est celle d'un autre compte (S. Haddad) ; rien n'est dessiné pour ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "10:E10.1-charges-avoir-fournisseur",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · l’avoir d’un fournisseur sous sa charge"
+    },
+    {
+     "page": "10:E10.1-charges-entete-et-tva-du-mois",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · en-tête et « La TVA du mois »"
+    },
+    {
+     "page": "10:E10.1-charges-franchise-ou-forfait-agricole",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · franchise en base ou remboursement forfaitaire agricole"
+    },
+    {
+     "page": "10:E10.1-charges-menu-reprendre-et-avoir",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Charges de la société · menu « ⋯ » d’une charge validée"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E257",
+   "ecran": "Écran « Registres et occasions » du menu (SH S. Haddad Propriétaire · SAS Mobile Express)",
+   "page_nouvelle": "N10.7-ecran-registres-occasions-menu-sh-s-haddad-propr",
+   "dossier": "images-module-10",
+   "nb_boutons": 1,
+   "parties": {
+    "10": 1
+   },
+   "depart": {
+    "page": "F10.7-banque-sous-mon-cabinet",
+    "chemin": "images-module-10/F10.7-banque-sous-mon-cabinet.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Registres et occasions",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E090",
+   "ecran": "Fiche d’un devis refusé",
+   "page_nouvelle": "N7.1-fiche-devis-refuse",
+   "dossier": "images-module-07",
+   "nb_boutons": 6,
+   "parties": {
+    "07": 6
+   },
+   "depart": {
+    "page": "E7.1-devis-colonne-envoi",
+    "chemin": "images-module-1d/images-module-07-E7.1-devis-colonne-envoi.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Voir DEV-MTR-2027-000070",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la fiche d'un devis refusé : manque pour la maquette seulement (devis.md)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "07",
+     "page": "E7.1-devis-filtres-retracte-et-hors-etablissement",
+     "libelle": "Voir DEV-MTR-2027-000070",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "E7.1-devis-etat-retracte",
+     "libelle": "Voir DEV-MTR-2027-000070",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "E7.1-devis-nouvelle-version-remplace",
+     "libelle": "Voir DEV-MTR-2027-000070",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "E7.2-devis-noter-le-refus",
+     "libelle": "Noter le refus",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "F7.8-devis-tuile-a-relancer",
+     "libelle": "Voir DEV-MTR-2027-000070",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E110",
+   "ecran": "Aperçu du PDF d'un avoir",
+   "page_nouvelle": "N7.2-apercu-pdf-avoir",
+   "dossier": "images-module-07",
+   "nb_boutons": 5,
+   "parties": {
+    "07": 5
+   },
+   "depart": {
+    "page": "N7.2-envois",
+    "chemin": "images-module-07/N7.2-envois.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Voir le PDF envoyé",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le PDF d'un avoir : le code le sait par les mentions d'un avoir (documents-de-vente.md)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "07",
+     "page": "N7.2-envois-en-echec",
+     "libelle": "Voir le PDF envoyé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "N7.2-envois-lecture-seule",
+     "libelle": "Voir le PDF envoyé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "N7.3-modele-confirmation-d-acceptation",
+     "libelle": "Voir le PDF envoyé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "N7.3-modele-envoi-d-un-avoir",
+     "libelle": "Voir le PDF envoyé",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E111",
+   "ecran": "Fiche d’un devis transformé en facture (DEV-MTR-2027-000069)",
+   "page_nouvelle": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "dossier": "images-module-07",
+   "nb_boutons": 5,
+   "parties": {
+    "07": 5
+   },
+   "depart": {
+    "page": "E7.1-devis-colonne-envoi",
+    "chemin": "images-module-1d/images-module-07-E7.1-devis-colonne-envoi.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Voir DEV-MTR-2027-000069",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la fiche d'un devis transformé en facture : manque pour la maquette seulement (devis.md)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "07",
+     "page": "E7.1-devis-filtres-retracte-et-hors-etablissement",
+     "libelle": "Voir DEV-MTR-2027-000069",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "E7.1-devis-etat-retracte",
+     "libelle": "Voir DEV-MTR-2027-000069",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "E7.1-devis-nouvelle-version-remplace",
+     "libelle": "Voir DEV-MTR-2027-000069",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "07",
+     "page": "F7.8-devis-tuile-a-relancer",
+     "libelle": "Voir DEV-MTR-2027-000069",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E240",
+   "ecran": "Fiche d’un ticket · annulation du bordereau notée",
+   "page_nouvelle": "N7.6-fiche-ticket-annulation-bordereau-notee",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "N7.6-detaxe-noter-l-annulation",
+    "chemin": "images-module-07/N7.6-detaxe-noter-l-annulation.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Noter l’annulation",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre le ticket après l'annulation du bordereau : manque pour la maquette seulement (règle de documents-de-vente.md, détaxe)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E241",
+   "ecran": "Ventes à distance · fin de l’inscription notée",
+   "page_nouvelle": "N7.8-ventes-distance-fin-inscription-notee",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "N7.8-ventes-a-distance-noter-la-fin-de-l-inscription",
+    "chemin": "images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Noter la fin",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "fin notée : la page de la société après la fin de son inscription, dessinée nulle part",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E242",
+   "ecran": "Déclaration du guichet unique · paiement noté",
+   "page_nouvelle": "N7.15-declaration-guichet-unique-paiement-note",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "N7.15-declaration-oss-noter-le-paiement",
+    "chemin": "images-module-07/N7.15-declaration-oss-noter-le-paiement.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Noter le paiement",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "paiement noté : la déclaration payée, dessinée nulle part",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E243",
+   "ecran": "« Tableau de bord de l’établissement » vu par un observateur de l’établissement (C. Morel), en lecture seule",
+   "page_nouvelle": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "F7.5-fiche-devis-sans-autorisation",
+    "chemin": "images-module-1d/images-module-07-F7.5-fiche-devis-sans-autorisation.html",
+    "compte": "CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l'écran « Tableau de bord de l’établissement » de ce compte n'est dessiné nulle part (seule la fiche d'un devis du compte Observateur l'est) : manque pour la maquette seulement (comptes-et-equipe.md : observateur en lecture seule)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E244",
+   "ecran": "« Tableau de bord » vu par un observateur de l’établissement (C. Morel), en lecture seule",
+   "page_nouvelle": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "F7.5-fiche-devis-sans-autorisation",
+    "chemin": "images-module-1d/images-module-07-F7.5-fiche-devis-sans-autorisation.html",
+    "compte": "CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Tableau de bord",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l'écran « Tableau de bord » de ce compte n'est dessiné nulle part (seule la fiche d'un devis du compte Observateur l'est) : manque pour la maquette seulement (comptes-et-equipe.md : observateur en lecture seule)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "07:E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Tableau de bord · « À faire » : rembourser le client après sa rétractation (C1 de la partie 6)"
+    },
+    {
+     "page": "07:E7.9-tableau-de-bord-a-faire",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Tableau de bord · « À faire » : preuves, visas et rétractation"
+    },
+    {
+     "page": "07:E7.9-tableau-de-bord-de-la-societe-a-faire",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Espace de la société · « À faire » : médiateur, preuves, ventes dans l’Union"
+    },
+    {
+     "page": "07:N7.5-preuves-et-visas-a-suivre",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Preuves et visas à suivre"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E245",
+   "ecran": "« Clients » vu par un observateur de l’établissement (C. Morel), en lecture seule",
+   "page_nouvelle": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "F7.5-fiche-devis-sans-autorisation",
+    "chemin": "images-module-1d/images-module-07-F7.5-fiche-devis-sans-autorisation.html",
+    "compte": "CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Clients",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l'écran « Clients » de ce compte n'est dessiné nulle part (seule la fiche d'un devis du compte Observateur l'est) : manque pour la maquette seulement (comptes-et-equipe.md : observateur en lecture seule)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "07:E7.3-fiche-client-cinq-salaries",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Modifier un client professionnel · « Cinq salariés au plus » (C4)"
+    },
+    {
+     "page": "07:E7.9-fiche-client-prefere-le-papier",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Modifier un client · « Préfère recevoir ses factures sur papier »"
+    },
+    {
+     "page": "04:E4.1-clients-exporter-importer-et-statut",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Clients · « Exporter », « Importer » et le statut d’un professionnel"
+    },
+    {
+     "page": "04:E4.1-clients-societe-non-validee",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Clients · société pas encore validée"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E246",
+   "ecran": "« Factures » vu par un observateur de l’établissement (C. Morel), en lecture seule",
+   "page_nouvelle": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "F7.5-fiche-devis-sans-autorisation",
+    "chemin": "images-module-1d/images-module-07-F7.5-fiche-devis-sans-autorisation.html",
+    "compte": "CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Factures",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l'écran « Factures » de ce compte n'est dessiné nulle part (seule la fiche d'un devis du compte Observateur l'est) : manque pour la maquette seulement (comptes-et-equipe.md : observateur en lecture seule)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’une facture · née d’un devis signé hors de l’établissement"
+    },
+    {
+     "page": "07:E7.6-fiche-facture-envois",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’une facture · section « Envois »"
+    },
+    {
+     "page": "07:E7.8-creer-facture-livraison-enlevee-par-le-client",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Créer Facture · livraison intracommunautaire « Enlevé par le client »"
+    },
+    {
+     "page": "07:F7.1-creer-facture-natures-et-mentions",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Créer Facture · natures d’opération et mentions"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E247",
+   "ecran": "« Avoirs » vu par un observateur de l’établissement (C. Morel), en lecture seule",
+   "page_nouvelle": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "F7.5-fiche-devis-sans-autorisation",
+    "chemin": "images-module-1d/images-module-07-F7.5-fiche-devis-sans-autorisation.html",
+    "compte": "CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Avoirs",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l'écran « Avoirs » de ce compte n'est dessiné nulle part (seule la fiche d'un devis du compte Observateur l'est) : manque pour la maquette seulement (comptes-et-equipe.md : observateur en lecture seule)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "07:E7.7-fiche-avoir-envois",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’un avoir · section « Envois »"
+    },
+    {
+     "page": "07:E7.7-fiche-avoir-retractation",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’un avoir · motif « Rétractation »"
+    },
+    {
+     "page": "07:F7.6-fiche-avoir-envoyer-par-e-mail",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’un avoir · « Envoyer par e-mail »"
+    },
+    {
+     "page": "06:E6.10-avoir-apercu-de-l-imputation",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouvel avoir · aperçu de l’imputation du crédit"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E248",
+   "ecran": "« Factures et devis » vu par un observateur de l’établissement (C. Morel), en lecture seule",
+   "page_nouvelle": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "F7.5-fiche-devis-sans-autorisation",
+    "chemin": "images-module-1d/images-module-07-F7.5-fiche-devis-sans-autorisation.html",
+    "compte": "CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Factures et devis",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l'écran « Factures et devis » de ce compte n'est dessiné nulle part (seule la fiche d'un devis du compte Observateur l'est) : manque pour la maquette seulement (comptes-et-equipe.md : observateur en lecture seule)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "07:E7.4-factures-et-devis-validite-et-conditions",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Factures et devis · validité et conditions de paiement par défaut"
+    },
+    {
+     "page": "07:F7.9-factures-et-devis-delai-fin-de-mois",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Factures et devis · délai de paiement et « Fin de mois »"
+    },
+    {
+     "page": "07:F7.9-factures-et-devis-delai-fin-de-mois-trop-long",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Factures et devis · délai de 50 jours avec « Fin de mois »"
+    },
+    {
+     "page": "08:E8.12-factures-et-devis-chantiers",
+     "compte": "HP H. Perrin Responsable de l’établissement Rennes · Rénovation",
+     "titre": "Factures et devis · réglages d’un établissement « Chantiers »"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E249",
+   "ecran": "« Relances » vu par un observateur de l’établissement (C. Morel), en lecture seule",
+   "page_nouvelle": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "dossier": "images-module-07",
+   "nb_boutons": 1,
+   "parties": {
+    "07": 1
+   },
+   "depart": {
+    "page": "F7.5-fiche-devis-sans-autorisation",
+    "chemin": "images-module-1d/images-module-07-F7.5-fiche-devis-sans-autorisation.html",
+    "compte": "CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Relances",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l'écran « Relances » de ce compte n'est dessiné nulle part (seule la fiche d'un devis du compte Observateur l'est) : manque pour la maquette seulement (comptes-et-equipe.md : observateur en lecture seule)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "07:E7.5-relances-apres-cheque-impaye",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Relances · texte après un chèque rejeté"
+    },
+    {
+     "page": "07:E7.5-relances-entite-publique",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Relances · client entité publique"
+    },
+    {
+     "page": "07:E7.5-relances-texte-des-paliers",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Relances · texte de chaque palier et lien vers les relances parties"
+    },
+    {
+     "page": "07:N7.2-envois",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Envois"
+    }
+   ],
+   "autres_boutons": []
+  }
+ ]
+}

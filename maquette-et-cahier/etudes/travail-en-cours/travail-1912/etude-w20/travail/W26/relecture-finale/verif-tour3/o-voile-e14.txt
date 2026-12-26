@@ -1,0 +1,3 @@
+liens du voile sur 14:E14.1-fenetre-ajouter… : [['14', 62, 'E14.1-fenetre-ajouter-une-charge-expert-comptable-declare', '', 'E14.1-charges-expert-comptable.html', 'lien'], ['14', 62, 'E14.1-fenetre-ajouter-une-charge-expert-comptable-declare', 'Ajouter la charge', 'E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html', 'lien'], ['14', 62, 'E14.1-fenetre-ajouter-une-charge-expert-comptable-declare', 'Annuler', 'E14.1-charges-expert-comptable.html', 'lien']]
+avant W26 inventaire clés ['partie', 'resume', 'pages_retirees', 'pages_manquantes', 'groupes'] list
+avant W26 decisions clés ['partie', 'commencer', 'regles', 'elements']

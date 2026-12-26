@@ -1,0 +1,39 @@
+propositions : 134 dont fin : 7
+lignes gardées : 68
+éléments du cahier dans le relevé : 300
+   31788  .claude/rules/abonnements-formules.md
+   31080  .claude/rules/abonnements.md
+   35652  .claude/rules/achats-et-stock.md
+   11744  .claude/rules/activites-et-limites.md
+   31278  .claude/rules/administration-de-l-editeur.md
+   36419  .claude/rules/cabinets.md
+   31783  .claude/rules/catalogue.md
+   27360  .claude/rules/charges-et-tva.md
+   24172  .claude/rules/comptabilite-cloture-banque-et-tresorerie.md
+   28145  .claude/rules/comptabilite.md
+   29352  .claude/rules/comptes-et-equipe.md
+   25174  .claude/rules/connexion-et-securite.md
+   25176  .claude/rules/declaration-de-tva.md
+   20627  .claude/rules/demandes-repetees.md
+    5697  .claude/rules/demonstration.md
+   15984  .claude/rules/devis.md
+   35519  .claude/rules/emails-audit-fichiers.md
+   35341  .claude/rules/facture-electronique.md
+   26561  .claude/rules/guichet-unique-oss.md
+   34792  .claude/rules/integrations-et-paiement-en-ligne.md
+   28653  .claude/rules/isolation-cabinets.md
+   25472  .claude/rules/isolation-espace-de-la-societe.md
+   26882  .claude/rules/isolation-et-lectures.md
+   37228  .claude/rules/lois-a-relire.md
+   15847  .claude/rules/nouveau-piliqi.md
+   13650  .claude/rules/production-comptable-du-cabinet.md
+   12240  .claude/rules/prorata-et-credit-de-tva.md
+   10883  .claude/rules/regime-micro-et-reel.md
+   34290  .claude/rules/societe-et-etablissements.md
+   26170  .claude/rules/tableau-de-bord.md
+   36973  .claude/rules/tables-de-la-base.md
+   34656  .claude/rules/vitesse-et-tables-de-totaux.md
+renvois cassés avant : 8 après : 8 réparés : []
+mots restants : 32
+lignes où le nombre de « caisse » change : [('.claude/rules/abonnements-formules.md', 20, 1, 4), ('.claude/rules/abonnements-formules.md', 24, 0, 1)]
+ERREURS : 0

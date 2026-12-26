@@ -1,0 +1,68 @@
+Nouveau service
+Annotation de maquette · ne se code pas
+Ajout · E8.6 · Pour une nuitée, le champ « Hébergement vendu » relie le service à l'un des hébergements de l'établissement : sa nature, sa catégorie et son tarif de taxe de séjour s'appliquent à la ligne.
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d'hébergement.
+D3 · cahier 4, R76 · meublé de tourisme et chambre d'hôtes : le numéro de déclaration du meublé s'imprime sur le document et sur l'état, son absence avertit sans refuser ; la nuitée porte la taxe de séjour comme toute nuitée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Créer
+Nouveau service
+[CHAMP ]
+Nom * [CHAMP Nuitée]
+[CASE cochee] Proposé à la caisse
+Éteint, le service n'est plus proposé aux ventes ; il reste sur ses anciens documents.
+[CASE] Frais de livraison ou accessoires : port, emballage, assurance
+Facturés avec des biens, ils suivent leur taux de TVA ; seuls, le taux choisi ici.
+[CASE] Lieu fixé par la loi : le lieu d'exécution, et non le siège du client
+Pour les prestations liées à un immeuble, la restauration, les manifestations ou le transport de personnes.
+Hébergement vendu
+Hôtel du Golfe
+Meublé Les Remparts
+Meublé Les Goélands
+Chambre d'hôtes La Vigie
+La nuitée porte la taxe de séjour de cet hébergement et, pour un meublé de tourisme, son numéro de déclaration.
+Prix de référence TTC [CHAMP ] € Vide : le prix est fixé à chaque vente, par un membre autorisé.
+TVA % du prix de référence
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+Créer
+Annuler

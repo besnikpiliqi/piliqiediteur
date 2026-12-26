@@ -1,0 +1,15 @@
+{
+ "avant": 102,
+ "apres": 93,
+ "garder": 89,
+ "colonne": 3,
+ "retirer": 5,
+ "fondre": 5,
+ "ajouter": 4,
+ "questions": [
+  "Les « désignations de comptes » laissées ouvertes par W31 : colonne de `comptes`, table de la société, ou rien ? Aucune ligne ici tant que ce n'est pas tranché.",
+  "Le seuil de signification d'un exercice (daté, en ajout seul, avec sa base et son calcul, methodes-du-cabinet.md:39) : une ligne de `reglages_cabinet` qui vise le dossier et la date de clôture (option recommandée, sans table de plus), ou sa propre table ?",
+  "L'historique d'un dossier, lu par toute son équipe alors que le journal d'audit du cabinet reste au propriétaire (equipe-du-cabinet.md:52) : des lignes du journal d'audit du cabinet qui visent le dossier, que l'équipe lit (option recommandée, sans table de plus), ou une table à part ? Aucune table ne le tient aujourd'hui.",
+  "`cabinets` en colonnes de `societes` (une table de moins) : à faire seulement si aucune société cliente ne lit la ligne de son cabinet dans `societes` ; à vérifier au lot qui écrit les politiques de lecture."
+ ]
+}

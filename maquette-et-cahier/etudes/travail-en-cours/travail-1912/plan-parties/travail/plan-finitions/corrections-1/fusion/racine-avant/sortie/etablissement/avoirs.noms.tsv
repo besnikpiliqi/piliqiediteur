@@ -1,0 +1,2 @@
+# nom	sorte	signature	partie	lot	etat	source
+nom_essai_b	fonction	(x bigint) RETURNS bigint	etablissement/avoirs-fournisseur	L10	demandé	etablissement/avoirs

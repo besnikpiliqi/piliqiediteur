@@ -1,0 +1,55 @@
+# Résumé des contrôles
+
+Commit : `72467841` · lancé le base-W16 · fichiers : `resultats/base-W16/<sorte>.json`.
+
+## Pages
+
+- 4040 pages, 2811 suivies, 1229 écartées : pas un écran 39, version remplacée 188, page à part 718, copie identique 284.
+
+## Erreurs par contrôle
+
+| Contrôle | Erreurs | Pages touchées | Couvertes par une exception | Par genre |
+|---|---:|---:|---:|---|
+| documents | 0 | 0 | 0 |  |
+| personnes | 1 | 1 | 2 | initiales 1 |
+| dossiers | 0 | 0 | 0 |  |
+| compteurs | 0 | 0 | 0 |  |
+| calculs | 0 | 0 | 0 |  |
+| ordre | 0 | 0 | 0 |  |
+| etats | 12 | 12 | 0 | couleur 12 |
+| identifiants | 31 | 22 | 4 | sélecteur avatar 16, SIREN réel possible 7, clé SIREN 5, clé SIRET 2, SIRET du registre 1 |
+| dates | 0 | 0 | 1 |  |
+| etablissements | 4 | 2 | 2 | nom inconnu 4 |
+| totaux | 0 | 0 | 0 |  |
+| ordre-annonce | 0 | 0 | 0 |  |
+| par-page | 0 | 0 | 0 |  |
+| cellule-etat | 0 | 0 | 0 |  |
+| filtre-couleur | 0 | 0 | 0 |  |
+| stripe | 0 | 0 | 0 |  |
+| dates-calculees | 0 | 0 | 0 |  |
+| bande-ecran | 0 | 0 | 7 |  |
+| api | 0 | 0 | 0 |  |
+| contraste | 0 | 0 | 0 |  |
+| **en tout** | **48** | | | |
+
+## Site public (à part, hors lots)
+
+17 pages de `EC/site-public/` ; « personnes » et « dossiers » ne s’y appliquent pas (LISEZMOI). Fichiers : `resultats/base-W16/site-public/<sorte>.json`.
+
+| Contrôle | Erreurs | Pages touchées | Couvertes par une exception | Par genre |
+|---|---:|---:|---:|---|
+| documents | 0 | 0 | 0 |  |
+| compteurs | 0 | 0 | 0 |  |
+| calculs | 0 | 0 | 0 |  |
+| ordre | 0 | 0 | 0 |  |
+| etats | 0 | 0 | 0 |  |
+| identifiants | 0 | 0 | 0 |  |
+| dates | 0 | 0 | 0 |  |
+| etablissements | 0 | 0 | 0 |  |
+| **en tout** | **0** | | | |
+
+## Conflits du registre (`conflits.md`)
+
+
+Registre : societes 14, etablissements 25, personnes 49, dossiers 9, clients 33, fournisseurs 16, produits 20, documents 307, series 11, selecteurs 38, avatars 5, etats 2, observations_pages 332.
+

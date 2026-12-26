@@ -1,0 +1,966 @@
+<main class="main" id="main">
+<div class="fi-prop">
+<svg/>
+<div>
+<b>Écran proposé</b> par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu.</div>
+</div>
+<div class="dhead">
+<div class="crumb">
+<button type="button" class="lnk " data-a="go" data-r="{&quot;v&quot;:&quot;c&quot;,&quot;t&quot;:&quot;clients&quot;}">Clients</button>
+<span aria-hidden="true">›</span>
+<span>Dossier 0633</span>
+</div>
+<div class="dtop">
+<span class="dcode c-d">0633</span>
+<div class="dtt">
+<h1>SAS Lebrun Mobile</h1>
+<p class="sub">Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés · IS · TVA trimestrielle (CA3)</p>
+</div>
+</div>
+<div class="dmeta">
+<span class="chip ok">
+<svg/>Espace relié depuis le 08/01/2027</span>
+<span class="team">
+<span class="av av-cab sm" title="Claire D. · Expert-comptable associée">CD</span>
+<span class="av av-cab sm" title="Paul R. · Chef de mission">PR</span>
+<span class="av av-cab sm" title="Inès B. · Collaboratrice comptable">IB</span>
+<span class="av av-cab sm" title="Marc L. · Juriste">ML</span>
+</span>
+</div>
+<nav class="tabs" aria-label="Onglets du dossier">
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;syn&quot;}">Synthèse</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;fiche&quot;}">Fiche</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;pieces&quot;}">Pièces</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;vach&quot;}">Ventes et achats</button>
+<button class="tab on" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;charges&quot;}" aria-current="page">Charges</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;banque&quot;}">Banque</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;ecr&quot;}">Écritures</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;comptes&quot;}">Comptes</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;tva&quot;}">TVA</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;stock&quot;}">Stock et occasions</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;ctrl&quot;}">Contrôles</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;juridique&quot;}">Juridique</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;conseil&quot;}">Conseil et IS</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;mission&quot;}">Mission</button>
+<button class="tab" data-a="go" data-r="{&quot;v&quot;:&quot;dos&quot;,&quot;d&quot;:&quot;0633&quot;,&quot;t&quot;:&quot;echanges&quot;}">Échanges</button>
+</nav>
+</div>
+<div class="tabp">
+<div class="fi-stack">
+<dl class="piliqi-charges__tuiles pc-totaux" data-totaux-de-l-annee="2027">
+<div class="piliqi-charges__tuile" data-total="validees">
+<dt>Charges validées en 2027</dt>
+<dd class="v">51 699,40 €</dd>
+<dd class="s">Hors taxes · 116 charges validées</dd>
+</div>
+<div class="piliqi-charges__tuile" data-total="tva">
+<dt>TVA récupérée</dt>
+<dd class="v">9 500,43 €</dd>
+<dd class="s">Sur les charges validées</dd>
+</div>
+<div class="piliqi-charges__tuile" data-total="a_valider">
+<dt>À valider</dt>
+<dd class="v pc-wa">2</dd>
+<dd class="s">Déposées, à vous de valider</dd>
+</div>
+<div class="piliqi-charges__tuile" data-total="renvoyees">
+<dt>Renvoyées à la société</dt>
+<dd class="v">0</dd>
+<dd class="s">Aucune</dd>
+</div>
+</dl>
+<div class="pc-filt">
+<label class="fi-fld ">
+<span class="lb">Période</span>
+<span class="fi-in ">
+<select data-d="0633" name="per" data-c="chfper">
+<option value="a2027" selected="">Année 2027</option>
+<option value="a2026">Année 2026</option>
+</select>
+</span>
+</label>
+<label class="fi-fld ">
+<span class="lb">Vue</span>
+<span class="fi-in ">
+<select data-d="0633" name="vue" data-c="chfvue">
+<option value="toutes" selected="">Toutes les charges</option>
+<option value="a_valider">À valider</option>
+<option value="renvoyees">Renvoyées au client</option>
+</select>
+</span>
+</label>
+<label class="fi-fld ">
+<span class="lb">Établissement</span>
+<span class="fi-in ">
+<select data-d="0633" name="mg" data-c="chfmg">
+<option value="" selected="">Toute la société et tous les établissements</option>
+<option value="_soc">Toute la société seulement</option>
+<option value="LYN">Lyon 3e · Guillotière</option>
+</select>
+</span>
+</label>
+<div class="pc-dl">
+<button type="button" class="fi-btn gray " data-a="chetat" data-d="0633" data-m="cab">
+<svg/>Télécharger</button>
+</div>
+</div>
+<div class="pc-actions" data-gestes-des-charges="">
+<button type="button" class="fi-btn  " data-a="chadd" data-d="0633" data-m="cab">
+<svg/>Ajouter une charge</button>
+<button type="button" class="fi-btn gray " data-a="chtypes" data-d="0633" data-m="cab">
+<svg/>Types de charge</button>
+<button type="button" class="fi-btn gray " data-a="chtyadd" data-d="0633" data-m="cab">
+<svg/>Ajouter un type</button>
+</div>
+<section class="fi-sec  ">
+<div class="sh2">
+<div class="tt">
+<h3>Ce qui est déjà saisi</h3>
+<p>Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.</p>
+</div>
+</div>
+<div class="sb">
+<div class="pc-grid">
+<table data-tableau-des-mois="">
+<thead>
+<tr>
+<th class="tl">Type</th>
+<th>Janv.</th>
+<th>Févr.</th>
+<th>Mars</th>
+<th>Avr.</th>
+<th>Mai</th>
+<th>Juin</th>
+<th>Juil.</th>
+<th>Août</th>
+<th>Sept.</th>
+<th>Oct.</th>
+<th>Nov.</th>
+<th>Déc.</th>
+</tr>
+</thead>
+<tbody>
+<tr data-type-de-charge="loyer">
+<td class="tl">Loyer</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-01" title="Validée" aria-label="Loyer, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-02" title="Validée" aria-label="Loyer, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-03" title="Validée" aria-label="Loyer, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-04" title="Validée" aria-label="Loyer, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-05" title="Validée" aria-label="Loyer, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-06" title="Validée" aria-label="Loyer, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-07" title="Validée" aria-label="Loyer, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-08" title="Validée" aria-label="Loyer, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-09" title="Validée" aria-label="Loyer, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-10" title="Validée" aria-label="Loyer, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-11" title="Validée" aria-label="Loyer, novembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="loyer" data-ym="2027-12" title="Rien de saisi : ajouter une charge loyer, décembre 2027" aria-label="Loyer, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="electricite">
+<td class="tl">Électricité</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-01" title="Validée" aria-label="Électricité, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-02" title="Validée" aria-label="Électricité, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-03" title="Validée" aria-label="Électricité, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-04" title="Validée" aria-label="Électricité, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-05" title="Validée" aria-label="Électricité, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-06" title="Validée" aria-label="Électricité, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-07" title="Validée" aria-label="Électricité, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-08" title="Validée" aria-label="Électricité, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-09" title="Validée" aria-label="Électricité, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-10" title="Validée" aria-label="Électricité, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-11" title="Validée" aria-label="Électricité, novembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="electricite" data-ym="2027-12" title="Rien de saisi : ajouter une charge électricité, décembre 2027" aria-label="Électricité, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="telephone_internet">
+<td class="tl">Téléphone et internet</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-01" title="Validée" aria-label="Téléphone et internet, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-02" title="Validée" aria-label="Téléphone et internet, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-03" title="Validée" aria-label="Téléphone et internet, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-04" title="Validée" aria-label="Téléphone et internet, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-05" title="Validée" aria-label="Téléphone et internet, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-06" title="Validée" aria-label="Téléphone et internet, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-07" title="Validée" aria-label="Téléphone et internet, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-08" title="Validée" aria-label="Téléphone et internet, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-09" title="Validée" aria-label="Téléphone et internet, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-10" title="Validée" aria-label="Téléphone et internet, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-11" title="Validée" aria-label="Téléphone et internet, novembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="telephone_internet" data-ym="2027-12" title="Rien de saisi : ajouter une charge téléphone et internet, décembre 2027" aria-label="Téléphone et internet, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="assurances">
+<td class="tl">Assurances</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-01" title="Validée" aria-label="Assurances, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-02" title="Validée" aria-label="Assurances, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-03" title="Validée" aria-label="Assurances, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-04" title="Validée" aria-label="Assurances, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-05" title="Validée" aria-label="Assurances, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-06" title="Validée" aria-label="Assurances, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-07" title="Validée" aria-label="Assurances, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-08" title="Validée" aria-label="Assurances, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-09" title="Validée" aria-label="Assurances, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-10" title="Validée" aria-label="Assurances, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-11" title="Validée" aria-label="Assurances, novembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="assurances" data-ym="2027-12" title="Rien de saisi : ajouter une charge assurances, décembre 2027" aria-label="Assurances, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="honoraires">
+<td class="tl">Honoraires</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-01" title="Validée" aria-label="Honoraires, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-02" title="Validée" aria-label="Honoraires, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-03" title="Validée" aria-label="Honoraires, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-04" title="Validée" aria-label="Honoraires, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-05" title="Validée" aria-label="Honoraires, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-06" title="Validée" aria-label="Honoraires, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-07" title="Validée" aria-label="Honoraires, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-08" title="Validée" aria-label="Honoraires, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-09" title="Validée" aria-label="Honoraires, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-10" title="Validée" aria-label="Honoraires, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-11" title="Validée" aria-label="Honoraires, novembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="honoraires" data-ym="2027-12" title="Rien de saisi : ajouter une charge honoraires, décembre 2027" aria-label="Honoraires, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="fournitures">
+<td class="tl">Fournitures</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-01" title="Validée" aria-label="Fournitures, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-02" title="Validée" aria-label="Fournitures, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-03" title="Validée" aria-label="Fournitures, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-04" title="Validée" aria-label="Fournitures, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-05" title="Validée" aria-label="Fournitures, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-06" title="Validée" aria-label="Fournitures, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-07" title="Validée" aria-label="Fournitures, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-08" title="Validée" aria-label="Fournitures, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-09" title="Validée" aria-label="Fournitures, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-10" title="Validée" aria-label="Fournitures, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-11" title="Rien de saisi : ajouter une charge fournitures, novembre 2027" aria-label="Fournitures, novembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="fournitures" data-ym="2027-12" title="Rien de saisi : ajouter une charge fournitures, décembre 2027" aria-label="Fournitures, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="frais_bancaires">
+<td class="tl">Frais bancaires</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-01" title="Validée" aria-label="Frais bancaires, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-02" title="Validée" aria-label="Frais bancaires, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-03" title="Validée" aria-label="Frais bancaires, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-04" title="Validée" aria-label="Frais bancaires, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-05" title="Validée" aria-label="Frais bancaires, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-06" title="Validée" aria-label="Frais bancaires, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-07" title="Validée" aria-label="Frais bancaires, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-08" title="Validée" aria-label="Frais bancaires, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-09" title="Validée" aria-label="Frais bancaires, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-10" title="Validée" aria-label="Frais bancaires, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-11" title="Rien de saisi : ajouter une charge frais bancaires, novembre 2027" aria-label="Frais bancaires, novembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="frais_bancaires" data-ym="2027-12" title="Rien de saisi : ajouter une charge frais bancaires, décembre 2027" aria-label="Frais bancaires, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="publicite">
+<td class="tl">Publicité</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-01" title="Validée" aria-label="Publicité, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-02" title="Validée" aria-label="Publicité, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-03" title="Validée" aria-label="Publicité, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-04" title="Validée" aria-label="Publicité, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-05" title="Validée" aria-label="Publicité, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-06" title="Validée" aria-label="Publicité, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-07" title="Validée" aria-label="Publicité, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-08" title="Validée" aria-label="Publicité, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-09" title="Validée" aria-label="Publicité, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-10" title="Validée" aria-label="Publicité, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-11" title="Rien de saisi : ajouter une charge publicité, novembre 2027" aria-label="Publicité, novembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="publicite" data-ym="2027-12" title="Rien de saisi : ajouter une charge publicité, décembre 2027" aria-label="Publicité, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="transport_marchandises">
+<td class="tl">Transport de marchandises</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-01" title="Validée" aria-label="Transport de marchandises, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-02" title="Validée" aria-label="Transport de marchandises, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-03" title="Validée" aria-label="Transport de marchandises, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-04" title="Validée" aria-label="Transport de marchandises, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-05" title="Validée" aria-label="Transport de marchandises, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-06" title="Validée" aria-label="Transport de marchandises, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-07" title="Validée" aria-label="Transport de marchandises, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-08" title="Validée" aria-label="Transport de marchandises, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-09" title="Validée" aria-label="Transport de marchandises, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-10" title="Validée" aria-label="Transport de marchandises, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--a_valider" data-a="chcase" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-11" title="À valider" aria-label="Transport de marchandises, novembre 2027 : À valider" data-case="a_valider">!</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="transport_marchandises" data-ym="2027-12" title="Rien de saisi : ajouter une charge transport de marchandises, décembre 2027" aria-label="Transport de marchandises, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="abonnements_logiciels">
+<td class="tl">Abonnements et logiciels</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-01" title="Validée" aria-label="Abonnements et logiciels, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-02" title="Validée" aria-label="Abonnements et logiciels, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-03" title="Validée" aria-label="Abonnements et logiciels, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-04" title="Validée" aria-label="Abonnements et logiciels, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-05" title="Validée" aria-label="Abonnements et logiciels, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-06" title="Validée" aria-label="Abonnements et logiciels, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-07" title="Validée" aria-label="Abonnements et logiciels, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-08" title="Validée" aria-label="Abonnements et logiciels, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-09" title="Validée" aria-label="Abonnements et logiciels, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-10" title="Validée" aria-label="Abonnements et logiciels, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-11" title="Validée" aria-label="Abonnements et logiciels, novembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="abonnements_logiciels" data-ym="2027-12" title="Rien de saisi : ajouter une charge abonnements et logiciels, décembre 2027" aria-label="Abonnements et logiciels, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+<tr data-type-de-charge="autres">
+<td class="tl">Autres</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-01" title="Validée" aria-label="Autres, janvier 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-02" title="Validée" aria-label="Autres, février 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-03" title="Validée" aria-label="Autres, mars 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-04" title="Validée" aria-label="Autres, avril 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-05" title="Validée" aria-label="Autres, mai 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-06" title="Validée" aria-label="Autres, juin 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-07" title="Validée" aria-label="Autres, juillet 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-08" title="Validée" aria-label="Autres, août 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-09" title="Validée" aria-label="Autres, septembre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--validee" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-10" title="Validée" aria-label="Autres, octobre 2027 : Validée" data-case="validee">✓</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__case piliqi-charges__case--a_valider" data-a="chcase" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-11" title="À valider" aria-label="Autres, novembre 2027 : À valider" data-case="a_valider">!</button>
+</td>
+<td>
+<button type="button" class="piliqi-charges__rien piliqi-charges__rien--ajout" data-a="chadd" data-d="0633" data-m="cab" data-ty="autres" data-ym="2027-12" title="Rien de saisi : ajouter une charge autres, décembre 2027" aria-label="Autres, décembre 2027 : rien de saisi, ajouter une charge">·</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="piliqi-charges__legende">
+<span>
+<span class="piliqi-charges__case piliqi-charges__case--piece_sans_chiffres" aria-hidden="true">◦</span>Pièce sans chiffres</span>
+<span>
+<span class="piliqi-charges__case piliqi-charges__case--a_valider" aria-hidden="true">!</span>À valider</span>
+<span>
+<span class="piliqi-charges__case piliqi-charges__case--validee" aria-hidden="true">✓</span>Validée</span>
+<span>
+<span class="piliqi-charges__case piliqi-charges__case--renvoyee" aria-hidden="true">↩</span>Renvoyée au client</span>
+<span>
+<span class="piliqi-charges__rien" aria-hidden="true">·</span>Rien de saisi</span>
+</div>
+</div>
+</section>
+<section class="fi-sec  pc-liste" id="liste-des-charges" data-liste-du-mois="2027-11">
+<div class="sh2">
+<div class="tt">
+<h3>Charges de novembre 2027</h3>
+<p>Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.</p>
+</div>
+</div>
+<div class="sb">
+<div class="pc-mois" role="group" aria-label="Mois de la liste">
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-01" aria-pressed="false" aria-label="Janvier 2027" title="Janvier 2027">Janv.</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-02" aria-pressed="false" aria-label="Février 2027" title="Février 2027">Févr.</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-03" aria-pressed="false" aria-label="Mars 2027" title="Mars 2027">Mars</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-04" aria-pressed="false" aria-label="Avril 2027" title="Avril 2027">Avr.</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-05" aria-pressed="false" aria-label="Mai 2027" title="Mai 2027">Mai</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-06" aria-pressed="false" aria-label="Juin 2027" title="Juin 2027">Juin</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-07" aria-pressed="false" aria-label="Juillet 2027" title="Juillet 2027">Juil.</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-08" aria-pressed="false" aria-label="Août 2027" title="Août 2027">Août</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-09" aria-pressed="false" aria-label="Septembre 2027" title="Septembre 2027">Sept.</button>
+<button type="button" class="pc-mois-b" data-a="chlm" data-d="0633" data-ym="2027-10" aria-pressed="false" aria-label="Octobre 2027" title="Octobre 2027">Oct.</button>
+<button type="button" class="pc-mois-b on" data-a="chlm" data-d="0633" data-ym="2027-11" aria-pressed="true" aria-label="Novembre 2027" title="Novembre 2027">Nov.</button>
+<button type="button" class="pc-mois-b vide" data-a="chlm" data-d="0633" data-ym="2027-12" aria-pressed="false" aria-label="Décembre 2027, aucune charge" title="Décembre 2027 : aucune charge">Déc.</button>
+</div>
+<div class="pcl">
+<div class="chx-tw">
+<table class="chx-t pcl-t">
+<thead>
+<tr>
+<th>État</th>
+<th>Type et date</th>
+<th>Fournisseur et n°</th>
+<th class="r">TTC</th>
+<th class="r">TVA déductible</th>
+<th class="chx-a">
+<span class="sr">Gestes</span>
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="chx-r" data-charge="e286">
+<td class="chx-et">
+<span class="piliqi-charges__etat">
+<span class="piliqi-charges__case piliqi-charges__case--validee" aria-hidden="true">✓</span>Validée</span>
+<small>Validée par le cabinet</small>
+</td>
+<td class="chx-d pcl-ty" data-l="Type et date">
+<b>Loyer</b>
+<small>Pièce du 01/11/2027</small>
+</td>
+<td class="chx-four" data-l="Fournisseur et n°">
+<b>SCI du Commerce</b>
+<small>N° SCI-LOY-11-2027</small>
+<small>Plateforme agréée</small>
+</td>
+<td class="r chx-ttc" data-l="TTC">
+<b>2 760,00 €</b>
+</td>
+<td class="r chx-d" data-l="TVA déductible">460,00 €</td>
+<td class="chx-a">
+<span>
+<button type="button" class="fi-btn gray sm" data-a="chcorr" data-d="0633" data-id="e286" data-k="e:e286:loyer" data-m="cab">
+<svg/>Corriger</button>
+</span>
+</td>
+</tr>
+<tr class="chx-r" data-charge="e290">
+<td class="chx-et">
+<span class="piliqi-charges__etat">
+<span class="piliqi-charges__case piliqi-charges__case--validee" aria-hidden="true">✓</span>Validée</span>
+<small>Validée par le cabinet</small>
+</td>
+<td class="chx-d pcl-ty" data-l="Type et date">
+<b>Électricité</b>
+<small>Pièce du 05/11/2027</small>
+</td>
+<td class="chx-four" data-l="Fournisseur et n°">
+<b>Énergie Locale</b>
+<small>N° EL-2027-130522</small>
+<small>Plateforme agréée</small>
+</td>
+<td class="r chx-ttc" data-l="TTC">
+<b>288,00 €</b>
+</td>
+<td class="r chx-d" data-l="TVA déductible">48,00 €</td>
+<td class="chx-a">
+<span>
+<button type="button" class="fi-btn gray sm" data-a="chcorr" data-d="0633" data-id="e290" data-k="e:e290:electricite" data-m="cab">
+<svg/>Corriger</button>
+</span>
+</td>
+</tr>
+<tr class="chx-r" data-charge="e295">
+<td class="chx-et">
+<span class="piliqi-charges__etat">
+<span class="piliqi-charges__case piliqi-charges__case--validee" aria-hidden="true">✓</span>Validée</span>
+<small>Validée par le cabinet</small>
+</td>
+<td class="chx-d pcl-ty" data-l="Type et date">
+<b>Téléphone et internet</b>
+<small>Pièce du 20/11/2027</small>
+</td>
+<td class="chx-four" data-l="Fournisseur et n°">
+<b>Télécom Pro</b>
+<small>N° TP-11-2027-LM</small>
+<small>Plateforme agréée</small>
+</td>
+<td class="r chx-ttc" data-l="TTC">
+<b>102,00 €</b>
+</td>
+<td class="r chx-d" data-l="TVA déductible">17,00 €</td>
+<td class="chx-a">
+<span>
+<button type="button" class="fi-btn gray sm" data-a="chcorr" data-d="0633" data-id="e295" data-k="e:e295:telephone_internet" data-m="cab">
+<svg/>Corriger</button>
+</span>
+</td>
+</tr>
+<tr class="chx-r" data-charge="e288">
+<td class="chx-et">
+<span class="piliqi-charges__etat">
+<span class="piliqi-charges__case piliqi-charges__case--validee" aria-hidden="true">✓</span>Validée</span>
+<small>Validée par le cabinet</small>
+</td>
+<td class="chx-d pcl-ty" data-l="Type et date">
+<b>Assurances</b>
+<small>Pièce du 01/11/2027</small>
+</td>
+<td class="chx-four" data-l="Fournisseur et n°">
+<b>Assurance Commerce Plus</b>
+<small>N° ACP-2027-11</small>
+<small>Plateforme agréée</small>
+</td>
+<td class="r chx-ttc" data-l="TTC">
+<b>165,00 €</b>
+</td>
+<td class="r chx-d" data-l="TVA déductible">0,00 €</td>
+<td class="chx-a">
+<span>
+<button type="button" class="fi-btn gray sm" data-a="chcorr" data-d="0633" data-id="e288" data-k="e:e288:assurances" data-m="cab">
+<svg/>Corriger</button>
+</span>
+</td>
+</tr>
+<tr class="chx-r" data-charge="e294">
+<td class="chx-et">
+<span class="piliqi-charges__etat">
+<span class="piliqi-charges__case piliqi-charges__case--validee" aria-hidden="true">✓</span>Validée</span>
+<small>Validée par le cabinet</small>
+</td>
+<td class="chx-d pcl-ty" data-l="Type et date">
+<b>Honoraires</b>
+<small>Pièce du 18/11/2027</small>
+</td>
+<td class="chx-four" data-l="Fournisseur et n°">
+<b>Cabinet Exemple</b>
+<small>N° CE-2027-11-0633</small>
+<small>Plateforme agréée</small>
+</td>
+<td class="r chx-ttc" data-l="TTC">
+<b>936,00 €</b>
+</td>
+<td class="r chx-d" data-l="TVA déductible">156,00 €</td>
+<td class="chx-a">
+<span>
+<button type="button" class="fi-btn gray sm" data-a="chcorr" data-d="0633" data-id="e294" data-k="e:e294:honoraires" data-m="cab">
+<svg/>Corriger</button>
+</span>
+</td>
+</tr>
+<tr class="chx-r" data-charge="pc21">
+<td class="chx-et">
+<span class="piliqi-charges__etat">
+<span class="piliqi-charges__case piliqi-charges__case--a_valider" aria-hidden="true">!</span>À valider</span>
+</td>
+<td class="chx-d pcl-ty" data-l="Type et date">
+<b>Transport de marchandises</b>
+<small>Pièce du 14/11/2027</small>
+</td>
+<td class="chx-four" data-l="Fournisseur et n°">
+<b>Fret Express (transitaire)</b>
+<small>N° FE-27-4410</small>
+<small>Plateforme agréée</small>
+</td>
+<td class="r chx-ttc" data-l="TTC">
+<b>222,00 €</b>
+</td>
+<td class="r chx-d" data-l="TVA déductible">37,00 €</td>
+<td class="chx-a">
+<span>
+<button type="button" class="chx-ib" data-a="chview" data-d="0633" data-id="pc21" data-k="p:pc21" data-m="cab" aria-label="Voir la pièce : FE-27-4410.xml" title="Voir la pièce : FE-27-4410.xml">
+<svg/>
+</button>
+<button type="button" class="fi-btn success sm" data-a="chval" data-d="0633" data-id="pc21" data-k="p:pc21" data-m="cab">
+<svg/>Valider</button>
+<button type="button" class="chx-ib" data-a="chsc" data-d="0633" data-id="pc21" data-k="p:pc21" data-m="cab" title="Écrire les chiffres" aria-label="Écrire les chiffres">
+<svg/>
+</button>
+<button type="button" class="chx-ib danger" data-a="chrenv" data-d="0633" data-id="pc21" data-k="p:pc21" data-m="cab" title="Renvoyer au client" aria-label="Renvoyer au client">
+<svg/>
+</button>
+<button type="button" class="chx-ib danger" data-a="chdel" data-d="0633" data-id="pc21" data-k="p:pc21" data-m="cab" title="Supprimer" aria-label="Supprimer">
+<svg/>
+</button>
+</span>
+</td>
+</tr>
+<tr class="chx-r" data-charge="e287">
+<td class="chx-et">
+<span class="piliqi-charges__etat">
+<span class="piliqi-charges__case piliqi-charges__case--validee" aria-hidden="true">✓</span>Validée</span>
+<small>Validée par le cabinet</small>
+</td>
+<td class="chx-d pcl-ty" data-l="Type et date">
+<b>Abonnements et logiciels</b>
+<small>Pièce du 01/11/2027</small>
+</td>
+<td class="chx-four" data-l="Fournisseur et n°">
+<b>Caisse Pro Solutions</b>
+<small>N° CPS-2711</small>
+<small>Plateforme agréée</small>
+</td>
+<td class="r chx-ttc" data-l="TTC">
+<b>154,80 €</b>
+</td>
+<td class="r chx-d" data-l="TVA déductible">25,80 €</td>
+<td class="chx-a">
+<span>
+<button type="button" class="fi-btn gray sm" data-a="chcorr" data-d="0633" data-id="e287" data-k="e:e287:abonnements_logiciels" data-m="cab">
+<svg/>Corriger</button>
+</span>
+</td>
+</tr>
+<tr class="chx-r" data-charge="pc22">
+<td class="chx-et">
+<span class="piliqi-charges__etat">
+<span class="piliqi-charges__case piliqi-charges__case--a_valider" aria-hidden="true">!</span>À valider</span>
+</td>
+<td class="chx-d pcl-ty" data-l="Type et date">
+<b>Autres</b>
+<small>Pièce du 30/11/2027</small>
+</td>
+<td class="chx-four" data-l="Fournisseur et n°">
+<b>Place de marché en ligne (Irlande)</b>
+<small>N° PDM-COM-11-2027 · établi hors de France</small>
+<small>Saisie du client · N. Lebrun</small>
+</td>
+<td class="r chx-ttc" data-l="TTC">
+<b>311,04 €</b>
+</td>
+<td class="r chx-d" data-l="TVA déductible">62,21 €</td>
+<td class="chx-a">
+<span>
+<button type="button" class="chx-ib" data-a="chview" data-d="0633" data-id="pc22" data-k="p:pc22" data-m="cab" aria-label="Voir la pièce : marketplace-commissions-novembre-2027.pdf" title="Voir la pièce : marketplace-commissions-novembre-2027.pdf">
+<svg/>
+</button>
+<button type="button" class="fi-btn success sm" data-a="chval" data-d="0633" data-id="pc22" data-k="p:pc22" data-m="cab">
+<svg/>Valider</button>
+<button type="button" class="chx-ib" data-a="chsc" data-d="0633" data-id="pc22" data-k="p:pc22" data-m="cab" title="Écrire les chiffres" aria-label="Écrire les chiffres">
+<svg/>
+</button>
+<button type="button" class="chx-ib danger" data-a="chrenv" data-d="0633" data-id="pc22" data-k="p:pc22" data-m="cab" title="Renvoyer au client" aria-label="Renvoyer au client">
+<svg/>
+</button>
+<button type="button" class="chx-ib danger" data-a="chdel" data-d="0633" data-id="pc22" data-k="p:pc22" data-m="cab" title="Supprimer" aria-label="Supprimer">
+<svg/>
+</button>
+</span>
+</td>
+</tr>
+</tbody>
+<tfoot>
+<tr>
+<td class="chx-tl" colspan="3">Total du mois</td>
+<td class="r" data-l="TTC">4 938,84 €</td>
+<td class="r" data-l="TVA déductible">806,01 €</td>
+<td class="chx-a">
+</td>
+</tr>
+</tfoot>
+</table>
+</div>
+</div>
+</div>
+</section>
+<section class="fi-sec  ">
+<div class="sh2">
+<div class="tt">
+<h3>La TVA du mois</h3>
+<p>Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l’estimation avec les charges à valider.</p>
+</div>
+</div>
+<div class="sb">
+<div class="pc-tvm">
+<label class="fi-fld ">
+<span class="lb">Mois</span>
+<span class="fi-in ">
+<select data-d="0633" name="tvm" data-c="chftvm">
+<option value="2027-01">Janvier 2027</option>
+<option value="2027-02">Février 2027</option>
+<option value="2027-03">Mars 2027</option>
+<option value="2027-04">Avril 2027</option>
+<option value="2027-05">Mai 2027</option>
+<option value="2027-06">Juin 2027</option>
+<option value="2027-07">Juillet 2027</option>
+<option value="2027-08">Août 2027</option>
+<option value="2027-09">Septembre 2027</option>
+<option value="2027-10">Octobre 2027</option>
+<option value="2027-11" selected="">Novembre 2027</option>
+<option value="2027-12">Décembre 2027</option>
+</select>
+</span>
+</label>
+</div>
+<dl class="piliqi-charges__tuiles">
+<div class="piliqi-charges__tuile">
+<dt>TVA collectée</dt>
+<dd class="v">5 879,28 €</dd>
+<dd class="s">ventes nettes des avoirs</dd>
+</div>
+<div class="piliqi-charges__tuile">
+<dt>TVA déductible</dt>
+<dd class="v">4 614,80 €</dd>
+<dd class="s">achats 3 908,00 € + charges validées 706,80 €</dd>
+</div>
+<div class="piliqi-charges__tuile">
+<dt>TVA du mois (réelle)</dt>
+<dd class="v">1 264,48 €</dd>
+<dd class="s">avec les seules charges validées, avant le report du crédit</dd>
+</div>
+<div class="piliqi-charges__tuile">
+<dt>TVA du mois (estimation)</dt>
+<dd class="v">1 227,48 €</dd>
+<dd class="s">avec 99,21 € de TVA de charges à valider</dd>
+</div>
+</dl>
+<div class="pc-rep">
+<table>
+<caption>TVA du trimestre après le report du crédit : 4e trimestre 2027</caption>
+<thead>
+<tr>
+<th>
+</th>
+<th>TVA collectée</th>
+<th>TVA déductible</th>
+<th>TVA du trimestre</th>
+<th>Crédit reporté de la période d’avant</th>
+<th>TVA à payer</th>
+<th>Crédit de TVA à reporter</th>
+</tr>
+</thead>
+<tbody>
+<tr data-ligne-du-report="reelle">
+<th scope="row">Réelle</th>
+<td class="piliqi-credit__montant" data-l="TVA collectée">13 646,17 €</td>
+<td class="piliqi-credit__montant" data-l="TVA déductible">9 430,69 €</td>
+<td class="piliqi-credit__montant" data-l="TVA du trimestre">4 215,48 €</td>
+<td class="piliqi-credit__montant" data-l="Crédit reporté de la période d’avant">0,00 €</td>
+<td class="piliqi-credit__montant" data-l="TVA à payer">4 215,48 €</td>
+<td class="piliqi-credit__montant" data-l="Crédit de TVA à reporter">0,00 €</td>
+</tr>
+<tr data-ligne-du-report="estimee">
+<th scope="row">Estimation, avec les charges à valider</th>
+<td class="piliqi-credit__montant" data-l="TVA collectée">13 708,38 €</td>
+<td class="piliqi-credit__montant" data-l="TVA déductible">9 529,90 €</td>
+<td class="piliqi-credit__montant" data-l="TVA du trimestre">4 178,48 €</td>
+<td class="piliqi-credit__montant" data-l="Crédit reporté de la période d’avant">0,00 €</td>
+<td class="piliqi-credit__montant" data-l="TVA à payer">4 178,48 €</td>
+<td class="piliqi-credit__montant" data-l="Crédit de TVA à reporter">0,00 €</td>
+</tr>
+</tbody>
+</table>
+</div>
+<p class="pc-calc">TVA du trimestre 4 215,48 € − crédit reporté 0,00 € (non déclaré).</p>
+<p class="pc-note">Sans les remboursements de crédit de TVA demandés : ils se noteront avec l’état de TVA.</p>
+</div>
+</section>
+</div>
+</div>
+</main>

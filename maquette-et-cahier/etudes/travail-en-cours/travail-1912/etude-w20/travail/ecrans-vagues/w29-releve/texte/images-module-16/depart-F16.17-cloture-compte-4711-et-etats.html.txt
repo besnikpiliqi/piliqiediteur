@@ -1,0 +1,48 @@
+Clôture de l'exercice
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.10 · Les six étapes de la clôture de l'exercice 2027 au 10/02/2028 : tous les mois sont figés (étape 1 faite) ; l'étape 2 est bloquée, trois opérations de banque restent à classer en 4711 pour 412,80 € ; les étapes 3 à 6 attendent ; « Étape suivante » n'est pas permis.
+Nouveau · N11.10 · les étapes se parcourent dans l'ordre : une étape bloquée arrête les suivantes ; la clôture se fait avec la double authentification, à la dernière étape.
+D2 · cahier 4, R95 · écritures générées : une par facture, avoir, paiement, remboursement noté, facture d'achat, charge, déclaration de TVA et affectation bancaire, les tickets par clôture du jour ; leurs comptes sont ceux de la liste datée de PILIQI ( 445711… , 44585 , 4674 …) ; une règle qui change ne touche aucune écriture enregistrée.
+D6 · cahier 4, R99 · comptes annuels : PILIQI propose la catégorie (micro, petite, moyenne, grande) d'après le bilan et le chiffre d'affaires, aux seuils de l'article D. 123-200 ; le nombre de salariés se saisit ; bilan, compte de résultat et annexe en PDF et en tableur ; « Arrêter les comptes » les fige ; PILIQI ne dépose jamais à la place de la société.
+D7 · cahier 4, R100 · liasse fiscale : préparée après l'arrêté des comptes, depuis la balance de clôture, par une table datée qui range chaque compte sur sa case, avec les cases à saisir ; PILIQI ne la transmet jamais à l'administration (Q11.4, recommandation appliquée).
+D9 · cahier 4, R102 · conservation : écritures, journaux, grand livre, balance, FEC et sa description, documentation, inventaire, comptes annuels, liasse et bilan d'ouverture se gardent dix ans (C. com., L. 123-22 ; loi n° 2026-534, art. 36) et entrent dans la liste fermée des effacements.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Clôture de l'exercice
+Étape suivante
+Il reste à classer en 4711 : 3 opérations, 412,80 €.
+Exercice 2027
+En clôture
+Exercice du 01/01/2027 au 31/12/2027 · terminé le 31/12/2027 · page dessinée au 10/02/2028
+Les six étapes
+Tous les mois figés, aucun brouillard Janvier à décembre 2027 sont figés ; aucun brouillard ne reste. Terminée
+2 Toutes les opérations de banque affectées Le compte 4711 doit être soldé. Bloquée Voir la banque
+3 Travaux d'inventaire validés Stocks, factures non parvenues et à établir, charges constatées d'avance, dotations. À venir
+4 Balance contrôlée Totaux égaux colonne à colonne, égale aux écritures. À venir
+5 Comptes annuels arrêtés Bilan, compte de résultat et annexe. À venir
+6 Clôture : FEC et à-nouveaux Le FEC se produit, les à-nouveaux de 2028 s'écrivent au journal AN. À venir

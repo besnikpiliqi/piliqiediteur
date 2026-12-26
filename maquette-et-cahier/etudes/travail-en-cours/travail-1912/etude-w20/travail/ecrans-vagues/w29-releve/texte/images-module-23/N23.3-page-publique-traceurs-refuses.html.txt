@@ -1,0 +1,14 @@
+Lien de paiement : traceurs refusés
+Annotation de maquette · ne se code pas
+Nouvel écran · page publique du lien de paiement de FAC-MTR-2027-000394 après « Refuser » : la carte « Traceurs de Stripe » le dit, et « Payer 177,06 € sur la page de Stripe » reste ; à 390 px : une colonne (integrations-et-paiement-en-ligne.md, « Stripe.js se charge sur la seule page »).
+Ajout · « Vous avez refusé les traceurs de Stripe : rien de Stripe ne se charge sur cette page. » ; le choix ne se garde pas : à la prochaine ouverture du lien, la page le redemande (integrations-et-paiement-en-ligne.md, « Stripe.js se charge sur la seule page » ; S257-Q7, option a).
+ME
+Mobile Express · Montreuil · Croix-de-Chavaux 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Facture n° FAC-MTR-2027-000394 du 19/11/2027
+Votre facture
+Facture n° FAC-MTR-2027-000394 du 19/11/2027 À régler avant le 03/01/2028 Total 295,10 € Reste à payer 177,06 €
+Traceurs de Stripe
+Vous avez refusé les traceurs de Stripe : rien de Stripe ne se charge sur cette page.
+Payer 177,06 € sur la page de Stripe
+Vous payez Mobile Express · Montreuil · Croix-de-Chavaux sur la page sécurisée de Stripe. PILIQI, son logiciel de facturation, ne voit pas votre carte. Aucuns frais ne s'ajoutent.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide Page du lien de paiement, en français.

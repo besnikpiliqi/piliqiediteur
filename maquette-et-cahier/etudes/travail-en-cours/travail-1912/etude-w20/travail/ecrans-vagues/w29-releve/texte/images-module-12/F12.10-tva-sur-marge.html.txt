@@ -1,0 +1,98 @@
+Stock et occasions
+Annotation de maquette · ne se code pas
+Correction proposée · F12.10 · L'onglet « TVA sur marge » (079) : le mois et l'établissement se choisissent ; le tableau se range par taux du bien neuf (20 % : 21 objets, TVA 434,47 € ; 5,5 % : aucun objet ce mois) ; « En clair » écrit le calcul au taux de chaque bien (base × taux ÷ (1 + taux)) sans « × 20/120 », sans frais de remise en état ; les lignes de la CA3 sont A1 (HT de la marge), 08 ou 09 selon le taux, et E2 (part hors marge). Aujourd'hui : le tableau est celui du mois « novembre » écrit dans le code, au taux normal fixe (« × 20/120 »), sur une marge diminuée des frais de remise en état ; l'écran parle de la « ligne 08 » seule. Proposé : un tableau par taux du bien neuf ; chaque TVA est la TVA enregistrée de la ligne ; livre acheté 3,00 € et vendu 8,00 € à 5,5 % : TVA 0,26 € ; les lignes de la CA3 suivent le taux (08 à 20 %, 09 à 5,5 %).
+D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Ajouté · entrée « Stock et occasions », ouverte, hors de « Mon cabinet », à la place que lui donne le menu de référence (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a ; nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Stock et occasions
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 18
+Livre de police
+TVA sur marge
+Mois
+novembre 2027
+octobre 2027
+septembre 2027
+Établissement
+Tous les établissements
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+TVA sur marge : registre et caisses
+Novembre : 434,47 € de TVA sur marge, identique entre le registre des objets et les ventes (Z et ventes en ligne)
+TVA sur marge de novembre 2027, par taux
+Taux du bien neuf
+Objets vendus
+Prix de vente TTC
+Prix d'achat
+Marge TTC
+TVA sur marge
+Marge HT
+20 %
+21
+6 546,90 €
+3 940,00 €
+2 606,90 €
+434,47 €
+2 172,43 €
+5,5 %
+0
+0,00 €
+0,00 €
+0,00 €
+0,00 €
+0,00 €
+Total
+21
+6 546,90 €
+3 940,00 €
+2 606,90 €
+434,47 €
+2 172,43 €
+En clair Exemple à 20 % : iPhone 12 · 128 Go · bleu acheté 230,00 € et revendu 388,90 € ; la remise en état (35,00 €) ne se retranche pas. Marge 158,90 € ; TVA = 158,90 € × 20 ÷ 120 = 26,48 € ; marge HT 132,42 €. À 5,5 % : un livre acheté 3,00 € et vendu 8,00 € donne une TVA de 0,26 €. Le prix d'achat n'est pas taxé : il va en ligne E2 de la CA3 ; la marge HT va en ligne A1 et dans la base de la ligne du taux (08 à 20 %, 09 à 5,5 %), avec sa TVA.
+Lignes de la CA3
+Ligne de la CA3
+Montant
+Contenu
+A1
+2 172 €
+HT de la marge
+08 (20 %)
+2 172 €
+Base de la marge, taxe 434 €
+E2
+3 940 €
+Part hors marge

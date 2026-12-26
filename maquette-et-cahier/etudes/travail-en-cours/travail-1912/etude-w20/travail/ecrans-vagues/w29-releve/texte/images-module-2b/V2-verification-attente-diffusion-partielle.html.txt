@@ -1,0 +1,46 @@
+Vérification de la société · diffusion partielle
+Annotation de maquette · ne se code pas
+Ajout · Nouvel état : le destinataire se limite à son nom et à sa commune.
+Q11 , choix par défaut a : pour une unité en diffusion partielle, V2 ne montre avant la validation que le nom du destinataire et sa commune, jamais la voie (E18). L'entrepreneur individuel « Nadia Perret » est fictif.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NP N. Perret Propriétaire · EI Nadia Perret
+NP EI NADIA PERRET SIREN 005 739 255
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Nadia Perret · SIREN 005 739 255
+En attente du code
+Où en est votre courrier
+Inscription confirmée 03/12/2027 à 09:41
+Courrier recommandé envoyé 03/12/2027 · au nom du représentant légal
+Remise contre signature En attente · le code vaut jusqu'au 02/01/2028
+Saisie du code Elle valide la société
+Destinataire du courrier
+Nadia Perret Rennes
+Ce SIREN est en diffusion partielle : seuls le nom du destinataire et sa commune s'affichent, jamais la voie. Remise contre signature au destinataire en personne.
+Saisir le code
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP ]
+Le code est à usage unique. Il vaut 30 jours.
+Valider
+Contrôle des établissements
+Nadia Perret · PER 005 739 255 00015 Contrôle en attente
+Chaque établissement est contrôlé au répertoire Sirene avant toute vente.
+Revérifier auprès de l'INSEE
+Le courrier n'arrive pas ?
+Un nouveau courrier recommandé À partir du 18/12/2027 Un seul peut être demandé, au plus tôt 15 jours après le premier : le premier code ne vaut plus.
+Demander un nouveau courrier
+Des pièces pour l'éditeur Après le nouveau courrier L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.
+Déposer des pièces pour l'éditeur

@@ -1,0 +1,208 @@
+0 04 N4.13-transmission-propriete-societe-administrateur-fo # 31 Transmettre la propriété || True 
+   CTX: Redonner l’accès Modifier sa portée et ses autorisations de société Changer de rôle Transmettre la propriété Suspendre Retirer de la société
+1 08 N8.10-apercu-pdf-attestation-assurance-deposee # 19 Voir || True 
+   CTX: Mutuelle du Bâtiment de l’Ouest Contrat DEC-2027-48120 01/01/2027 au 31/12/2027 Plomberie, électricité, carrelage, peinture, plâtrerie, maçonnerie France métropolitaine Rennes · Rénovation Finit dans 30 jours Voir Établissements couverts
+2 08 N8.10-apercu-pdf-attestation-assurance-deposee # 22 Voir || True 
+   CTX: Assurances Générales de l’Armor Contrat DEC-2027-77013 01/03/2027 au 29/02/2028 Couverture, étanchéité, zinguerie France métropolitaine Rennes · Rénovation Brest · Rénovation En vigueur Voir Établissements couverts
+3 08 N8.10-apercu-pdf-attestation-assurance-deposee # 25 Voir || True 
+   CTX: Mutuelle du Bâtiment de l’Ouest Contrat DEC-2028-51209 01/01/2028 au 31/12/2028 Plomberie, électricité, carrelage, peinture, plâtrerie, maçonnerie France métropolitaine Rennes · Rénovation À venir Voir Établissements couverts
+4 08 N8.10-apercu-pdf-attestation-assurance-deposee # 28 Voir || True 
+   CTX: Mutuelle du Bâtiment de l’Ouest Contrat DEC-2026-31877 01/01/2026 au 31/12/2026 Plomberie, électricité, carrelage, peinture, plâtrerie, maçonnerie France métropolitaine Rennes · Rénovation Expirée Voir Établissements couverts
+5 09-exemples N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me # 43 Voir || True 
+   CTX: En attente Assurance L’attestation d’assurance de l’établissement finit le 31/12. Voir
+6 09-exemples N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me # 60 Voir les retenues || True 
+   CTX: Retenues à encaisser 5 140,00 € dont 0,00 € échues ; une retenue n’est jamais en retard avant son échéance Voir les retenues
+7 11 C11.1-fec-de-l-expert-comptable-declare # 22 Télécharger le FEC || True 
+   CTX: Fichier Produit Nom 005569900FEC20271231.txt Produit le 15/04/2028 · C. Martin, expert-comptable déclaré Empreinte (SHA-256) b577607bddedc77524c1ad8b5a39bc53b989894d0db1baa132cc5f001bd159ce Télécharger le FEC
+8 11 C11.1-fec-de-l-expert-comptable-declare # 24 Produire à nouveau le FEC || True 
+   CTX: Produire à nouveau le FEC i Le propriétaire et l’expert-comptable de la société, déclaré ou cabinet lié, ont les mêmes droits sur le FEC de la société. Le cabinet lié le produit depuis le dossier de son client, dans l’espace de son cabinet ; l’expert-comptable déclaré, ici, dans l’espace de la société. Chaque productio
+9 13 N13.3-retrait-invitation-envoyee-cabinet-confirmation # 44 Refuser || True 
+   CTX: Dr A. K., médecin · Lyon SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+10 13 N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres # 44 Refuser || True 
+   CTX: Dr A. K., médecin · Lyon SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+11 13 N13.2-suspension-personne-expert-comptable-declare-con-apres # 23 Réactiver || True 
+   CTX: Réactiver Retirer
+12 13 N13.2-suspension-personne-expert-comptable-declare-con-apres # 25 Réactiver || True 
+   CTX: Réactiver Retirer
+13 13 N13.2-reactivation-personne-expert-comptable-declare-c-apres # 23 Suspendre || True 
+   CTX: Suspendre Retirer
+14 13 N13.2-reactivation-personne-expert-comptable-declare-c-apres # 25 Suspendre || True 
+   CTX: Suspendre Retirer
+15 13 N13.1-fenetre-noter-date-fin-relation-avec-client-dont # 63 Refuser || True 
+   CTX: Demande de lien reçue de Dr A. K., médecin SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+16 13 N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres # 63 Refuser || True 
+   CTX: Demande de lien reçue de Dr A. K., médecin SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+17 13 R13.1-accueil-proprietaire-etapes-depliees # 63 Refuser || True 
+   CTX: Demande de lien reçue de Dr A. K., médecin SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+18 17 N17.4-retrait-saisie-temps-confirmation # 27 Retirer || True 
+   CTX: lun. 29/11 Atelier Morel Comptabilité 2 h 30 Saisie des factures de novembre Corriger Retirer
+19 17 N17.4-retrait-saisie-temps-confirmation # 29 Retirer || True 
+   CTX: lun. 29/11 Hôtel des Tilleuls Comptabilité 1 h 15 Rapprochement Corriger Retirer
+20 17 N17.4-retrait-saisie-temps-confirmation # 33 Retirer || True 
+   CTX: mer. 01/12 Atelier Morel Comptabilité 3 h 00 Révision des cycles clients et fournisseurs Corriger Retirer
+21 17 N17.4-retrait-saisie-temps-confirmation # 35 Retirer || True 
+   CTX: jeu. 02/12 Lebrun Mobile Comptabilité 1 h 30 Lettrage Corriger Retirer
+22 17 N17.4-retrait-saisie-temps-confirmation # 37 Retirer || True 
+   CTX: ven. 03/12 Atelier Morel Comptabilité 1 h 45 Questions au client Corriger Retirer
+23 18 E18.1-paie-dsn-deposee-et-historique # 57 Ouvrir le compte rendu || True 
+   CTX: DSN de novembre Déposée le 13/12/2027 Notée le 13/12/2027 par Sarah V., au titre du mandat de Claire D., signataire du dossier. Compte rendu en pièce. Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d’après la DSN : PILIQI ne paie rien et ne déplace aucun fonds. Ouvri
+24 18 E18.1-paie-dsn-deposee-et-historique # 58 Ouvrir le compte rendu || True 
+   CTX: octobre 2027 Déposée le 12/11/2027 Ouvrir le compte rendu
+25 18 E18.1-paie-dsn-deposee-et-historique # 59 Ouvrir le compte rendu || True 
+   CTX: septembre 2027 Déposée le 12/10/2027 Ouvrir le compte rendu
+26 18 E18.1-paie-dsn-deposee-et-historique # 60 Ouvrir le compte rendu || True 
+   CTX: août 2027 Déposée le 10/09/2027 Ouvrir le compte rendu
+27 18 E18.1-paie-dsn-deposee-et-historique # 61 Ouvrir le compte rendu || True 
+   CTX: juillet 2027 Déposée le 12/08/2027 Ouvrir le compte rendu
+28 18 E18.1-paie-dsn-deposee-et-historique # 62 Ouvrir le compte rendu || True 
+   CTX: juin 2027 Déposée le 12/07/2027 Ouvrir le compte rendu
+29 18 E18.1-paie-dsn-deposee-et-historique # 63 Ouvrir le compte rendu || True 
+   CTX: mai 2027 Déposée le 11/06/2027 Ouvrir le compte rendu
+30 18 E18.1-paie-dsn-deposee-et-historique # 64 Ouvrir le compte rendu || True 
+   CTX: avril 2027 Déposée le 12/05/2027 Ouvrir le compte rendu
+31 18 E18.1-paie-dsn-deposee-et-historique # 65 Ouvrir le compte rendu || True 
+   CTX: mars 2027 Déposée le 12/04/2027 Ouvrir le compte rendu
+32 18 E18.1-paie-dsn-deposee-et-historique # 66 Ouvrir le compte rendu || True 
+   CTX: février 2027 Déposée le 12/03/2027 Ouvrir le compte rendu
+33 18 E18.1-paie-dsn-deposee-et-historique # 67 Ouvrir le compte rendu || True 
+   CTX: janvier 2027 Déposée le 12/02/2027 Ouvrir le compte rendu
+34 18 E18.2-juridique-decision-deposee-et-formalites # 52 Ouvrir la décision || True 
+   CTX: Décision déposée Procès-verbal des décisions des associés du 24/06/2027, déposé en PDF par Marc L., juriste du cabinet, le 25/06/2027. Forme Procès-verbal d’assemblée Date de la décision 24/06/2027 Affectation du résultat Bénéfice 2026 de 58 640 € affecté en autres réserves PILIQI ne tient pas les registres légaux et n
+35 18 E18.2-juridique-decision-deposee-et-formalites # 53 Ouvrir || True 
+   CTX: Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) 15/07/2027 Ouvrir
+36 18 E18.2-juridique-decision-deposee-et-formalites # 54 Ouvrir || True 
+   CTX: Procès-verbal des décisions des associés du 24/06/2027 24/06/2027 Ouvrir
+37 18 E18.2-juridique-decision-deposee-et-formalites # 55 Ouvrir || True 
+   CTX: Dépôt des comptes 2026 au greffe 15/07/2027 Ouvrir Bénéficiaires effectifs à noter avec son récépissé
+38 18 E18.2-juridique-delai-passe # 52 Ouvrir || True 
+   CTX: Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) 15/07/2027 Ouvrir
+39 18 E18.2-juridique-delai-passe # 53 Ouvrir || True 
+   CTX: Procès-verbal des décisions des associés du 24/06/2027 24/06/2027 Ouvrir
+40 18 E18.2-juridique-correction # 52 Ouvrir || True 
+   CTX: Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) 15/07/2027 Ouvrir
+41 18 E18.2-juridique-correction # 53 Ouvrir || True 
+   CTX: Procès-verbal des décisions des associés du 24/06/2027 24/06/2027 Ouvrir
+42 18 N18.6-expert-comptable-associes-et-reglages # 19 Modifier les réglages || True 
+   CTX: Réglages juridiques Associé unique Oui L’associé unique est le seul dirigeant Oui Délai d’approbation des statuts (autre SAS) non saisi · « six mois, à vérifier dans vos statuts » Consultation écrite ou acte signé prévu par les statuts Non Seuls le propriétaire et, sous le partage « juridique », le cabinet écrivent ces
+43 18 N18.6-expert-comptable-distribution-et-2777 # 19 Modifier les réglages || True 
+   CTX: Réglages juridiques Associé unique Oui L’associé unique est le seul dirigeant Oui Délai d’approbation des statuts (autre SAS) non saisi · « six mois, à vérifier dans vos statuts » Consultation écrite ou acte signé prévu par les statuts Non Seuls le propriétaire et, sous le partage « juridique », le cabinet écrivent ces
+44 18 Q18.4-foyer-fiscal-dans-la-societe-option-a # 29 Ouvrir || True 
+   CTX: IFU 2026 remis par Troc Multimédia remis par la société au dirigeant Ouvrir
+45 18 Q18.4-foyer-fiscal-dans-la-societe-option-a # 30 Ouvrir || True 
+   CTX: Avis d’impôt sur le revenu 2026 déposé par le cabinet Ouvrir
+46 18 N18.2-apercu-compte-rendu-dsn-pdf # 47 Ouvrir le compte rendu || True 
+   CTX: octobre 2027 Déposée le 12/11/2027 Ouvrir le compte rendu
+47 18 N18.2-apercu-compte-rendu-dsn-pdf # 48 Ouvrir le compte rendu || True 
+   CTX: septembre 2027 Déposée le 12/10/2027 Ouvrir le compte rendu
+48 18 N18.2-apercu-compte-rendu-dsn-pdf # 49 Ouvrir le compte rendu || True 
+   CTX: août 2027 Déposée le 10/09/2027 Ouvrir le compte rendu
+49 18 N18.2-apercu-compte-rendu-dsn-pdf # 50 Ouvrir le compte rendu || True 
+   CTX: juillet 2027 Déposée le 12/08/2027 Ouvrir le compte rendu
+50 18 N18.2-apercu-compte-rendu-dsn-pdf # 51 Ouvrir le compte rendu || True 
+   CTX: juin 2027 Déposée le 12/07/2027 Ouvrir le compte rendu
+51 18 N18.2-apercu-compte-rendu-dsn-pdf # 52 Ouvrir le compte rendu || True 
+   CTX: mai 2027 Déposée le 11/06/2027 Ouvrir le compte rendu
+52 18 N18.2-apercu-compte-rendu-dsn-pdf # 53 Ouvrir le compte rendu || True 
+   CTX: avril 2027 Déposée le 12/05/2027 Ouvrir le compte rendu
+53 18 N18.2-apercu-compte-rendu-dsn-pdf # 54 Ouvrir le compte rendu || True 
+   CTX: mars 2027 Déposée le 12/04/2027 Ouvrir le compte rendu
+54 18 N18.2-apercu-compte-rendu-dsn-pdf # 55 Ouvrir le compte rendu || True 
+   CTX: février 2027 Déposée le 12/03/2027 Ouvrir le compte rendu
+55 18 N18.2-apercu-compte-rendu-dsn-pdf # 56 Ouvrir le compte rendu || True 
+   CTX: janvier 2027 Déposée le 12/02/2027 Ouvrir le compte rendu
+56 18 N18.3-apercu-document-juridique-depose-recepisse-depot # 37 Ouvrir le récépissé || True 
+   CTX: Dépôt des comptes 2026 au greffe Formalité sur le guichet unique, notée avec son récépissé 20/07/2027 Fait Ouvrir le récépissé
+57 18 N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu # 30 Ouvrir || True 
+   CTX: Avis d’impôt sur le revenu 2026 reçu le 03/09/2027 · déposé par Inès B. Ouvrir
+58 18 N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu # 31 Ouvrir || True 
+   CTX: Déclaration de revenus 2026, déposée hors de PILIQI déposée le 02/06/2027 · récépissé en pièce Ouvrir
+59 18 N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu # 32 Ouvrir || True 
+   CTX: IFU 2026 remis par Troc Multimédia remis par la société au dirigeant · déposé comme pièce par Claire D. le 15/02/2027 Ouvrir
+60 18 N18.1-apercu-piece-paie-deposee-bulletins-journal-paie # 53 Ouvrir || True 
+   CTX: 7 bulletins de paie · PDF remis aux salariés par l’employeur, hors de PILIQI Ouvrir
+61 18 N18.1-apercu-piece-paie-deposee-bulletins-journal-paie # 54 Ouvrir || True 
+   CTX: Journal de paie de novembre 2027 · PDF d’où sont repris les montants de chaque salarié Ouvrir
+62 18 N18.1-apercu-piece-paie-deposee-bulletins-journal-paie # 55 Ouvrir || True 
+   CTX: Fichier de la DSN de novembre et son compte rendu Ouvrir
+63 18 N18.2-revue-annuelle-vigilance-dossier # 63 Refuser || True 
+   CTX: Demande de lien reçue de Dr A. K., médecin SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+64 18 N18.2-revue-annuelle-vigilance-dossier # 82 Ouvrir || True 
+   CTX: 1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir
+65 18 N18.2-revue-annuelle-vigilance-dossier-apres # 63 Refuser || True 
+   CTX: Demande de lien reçue de Dr A. K., médecin SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+66 18 N18.2-revue-annuelle-vigilance-dossier-apres # 88 Ouvrir || True 
+   CTX: 0427 SAS Atelier Morel SIREN 001 122 332 · 1 établissement ouvert Fin d’exercice décembre · lié depuis le 11/01/2027 Active Signataire — 5 charges à valider Ouvrir
+67 18 N18.4-relance-demande-variables-envoyee-echange-paie # 19 Relancer || True 
+   CTX: Variables de décembre 2027 Paie Jean P. · expert-comptable déclaré · 01/12/2027 Demande des variables de décembre 2027, à envoyer avant le 20/12/2027. J. Masson · propriétaire · 02/12/2027 Variables envoyées : une prime, une absence en congés payés, une entrée le 03/01/2028 et une sortie le 31/12/2027. Relancé le 03/12
+68 1b N1.3-equipe-etablissement-apres-redonner-acces-vidal # 41 Suspendre || True 
+   CTX: Rôle et autorisations Redonner l’accès Suspendre Retirer de la société
+69 1b N1.3-equipe-etablissement-apres-redonner-acces-vidal # 45 Nommer responsable || True 
+   CTX: Nommer responsable Redonner l’accès Suspendre Retirer de la société
+70 1b N1.3-equipe-etablissement-apres-redonner-acces-vidal # 47 Suspendre || True 
+   CTX: Nommer responsable Redonner l’accès Suspendre Retirer de la société
+71 1b N1.3-equipe-etablissement-apres-redonner-acces-vidal # 51 Nommer responsable || True 
+   CTX: Nommer responsable Redonner l’accès Suspendre Retirer de la société
+72 1b N1.3-equipe-etablissement-apres-redonner-acces-vidal # 53 Suspendre || True 
+   CTX: Nommer responsable Redonner l’accès Suspendre Retirer de la société
+73 20 N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic # 34 Retirer || True 
+   CTX: 1 · facture-0412.pdf Accepté PDF · 412 Ko · envoyé à 10:38 · empreinte 9f2c…a41b Retirer Remplacer
+74 20 N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic # 36 Retirer || True 
+   CTX: 2 · facture-0412-page-2-nette.jpg Accepté JPEG · 1,6 Mo · envoyé à 10:41 Retirer Remplacer
+75 20 N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic # 40 Retirer || True 
+   CTX: bon-de-livraison-BL-7731.pdf Accepté Bon de livraison · PDF · 238 Ko · ajouté à 10:44 Retirer
+76 20 N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic # 41 Retirer || True 
+   CTX: bon-de-commande-BC-2027-044.pdf Accepté Bon de commande · PDF · 96 Ko · ajouté à 10:44 Retirer
+77 20 N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic # 43 Retirer || True 
+   CTX: CHG-USBC20 · Chargeur USB-C 20 W 50 12,87 € 20 % 643,50 € Retirer
+78 20 N20.1-relance-envoyee-demande-comptable # 46 Relancer || True 
+   CTX: Signature Demandée avant le 17/12/2027 CD Claire D. · 02/12/2027 à 16:20 Lettre de mission 2028 à signer Votre lettre de mission est renouvelée pour 2028. Honoraires inchangés. Signée par le cabinet le 02/12/2027 à 16:20 · en attente de la signature du client. Relancer Annuler la demande
+79 20 N20.1-relance-envoyee-demande-comptable # 48 Relancer || True 
+   CTX: Question Demandée avant le 08/12/2027 Paie SV Sarah V. · 01/12/2027 à 09:20 Absence de M. Perrin du 15 au 19 novembre Merci de confirmer les dates pour le bulletin de novembre. Relancer Annuler la demande
+80 20 N20.1-fil-comptable-clos # 57 Clore || True 
+   CTX: Comptabiliser la pièce jointe Catégoriser l’opération Rapprocher la banque Voir les pièces Revoir la pièce Clore
+81 20 N20.1-fil-comptable-clos # 59 Clore || True 
+   CTX: Relevé bancaire Sans document avant le 30/11/2027 PR Paul R. · 22/11/2027 à 10:00 Relevé du compte BNP de septembre Il manque pour clore le rapprochement de septembre. JM J. Morel · 01/12/2027 à 10:05 Je n’ai pas ce document : le compte BNP est fermé depuis juin. Redemander Clore
+82 20 N20.6-fenetre-corriger-charge-validee-motif-obligatoir # 228 Écrire les chiffres || True 
+   CTX: ! À valider Carburant Pièce du 27/11/2027 Station du Canal N° SC-0091877 Saisie du client · H. Perrin 84,00 € 11,20 € sur 14,00 € Écrire les chiffres
+83 20 N20.6-fenetre-corriger-charge-validee-motif-obligatoir # 229 Supprimer || True 
+   CTX: ! À valider Carburant Pièce du 27/11/2027 Station du Canal N° SC-0091877 Saisie du client · H. Perrin 84,00 € 11,20 € sur 14,00 € Écrire les chiffres
+84 20 N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres # 228 Écrire les chiffres || True 
+   CTX: ! À valider Carburant Pièce du 27/11/2027 Station du Canal N° SC-0091877 Saisie du client · H. Perrin 84,00 € 11,20 € sur 14,00 € Écrire les chiffres
+85 20 N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres # 229 Supprimer || True 
+   CTX: ! À valider Carburant Pièce du 27/11/2027 Station du Canal N° SC-0091877 Saisie du client · H. Perrin 84,00 € 11,20 € sur 14,00 € Écrire les chiffres
+86 20b N20.6-confirmation-suppression-charge-valider # 229 Supprimer || True 
+   CTX: ! À valider Carburant Pièce du 27/11/2027 Station du Canal N° SC-0091877 Saisie du client · H. Perrin 84,00 € 11,20 € sur 14,00 € Écrire les chiffres
+87 24 N24.1-fenetre-changer-votre-formule-vos-options-cabine # 32 Changer votre formule et vos options || True 
+   CTX: Changer votre formule et vos options Passer à l’année : 15 % de moins
+88 24 N24.1-fenetre-changer-votre-formule-vos-options-cabine # 34 Changer || True 
+   CTX: Moyen de paiement L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. Prélèvement SEPA IBAN ••••7310 Référence unique du mandat (RUM) PLQ-CE-000398 Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif) Changer
+89 24 N24.1-fenetre-resilier-abonnement-cabinet-exemple # 36 Résilier l’abonnement || True 
+   CTX: Votre contrat Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis. Début 28/12/2026, à la validation de la société Conditions acceptées Version du 15/12/2026 · PDF Durée Sans terme fixé Résilier l’abonnement
+90 26 N26.1-revue-annuelle-vigilance-dossier-cabinet # 88 Ouvrir || True 
+   CTX: 1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir
+91 26 N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet # 3 PR Paul R. Membre du cabinet || True 
+   CTX: P PILIQI Espace du cabinet Rechercher Ctrl K 5 PR Paul R. Membre du cabinet
+92 26 N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet # 3 PR Paul R. Membre du cabinet || True 
+   CTX: P PILIQI Espace du cabinet Rechercher Ctrl K 5 PR Paul R. Membre du cabinet
+93 26 N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c # 3 IB Inès B. Membre du cabinet || True 
+   CTX: P PILIQI Espace du cabinet Rechercher Ctrl K 5 IB Inès B. Membre du cabinet
+94 26 N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c # 3 PR Paul R. Membre du cabinet || True 
+   CTX: P PILIQI Espace du cabinet Rechercher Ctrl K 5 PR Paul R. Membre du cabinet
+95 26 N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet # 3 IB Inès B. Membre du cabinet || True 
+   CTX: P PILIQI Espace du cabinet Rechercher Ctrl K 5 IB Inès B. Membre du cabinet
+96 26 N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet # 3 IB Inès B. Membre du cabinet || True 
+   CTX: P PILIQI Espace du cabinet Rechercher Ctrl K 5 IB Inès B. Membre du cabinet
+97 26b F26.22-R13.1-accueil-proprietaire # 30 Ouvrir l’administration de la société || True 
+   CTX: Votre société Ouvrir l’administration de la société 2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente
+98 26b F26.22-N13.1-fiche-d-un-membre # 41 l’administration de la société, page « Comptes » || True 
+   CTX: La propriété se transmet depuis l’administration de la société, page « Comptes » .
+99 26b F26.22-N13.3-retirer-un-membre # 41 l’administration de la société, page « Comptes » || True 
+   CTX: La propriété se transmet depuis l’administration de la société, page « Comptes » .
+100 26b N26.22-noter-date-fin-relation-avec-client # 82 Ouvrir || True 
+   CTX: 1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir
+101 26b N26.22-noter-date-fin-relation-avec-client-apres # 81 Ouvrir || True 
+   CTX: 1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir
+102 26b N26.22-revue-annuelle-vigilance-dossier # 82 Ouvrir || True 
+   CTX: 1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir
+103 26b N26.22-revue-annuelle-vigilance-dossier-apres # 88 Ouvrir || True 
+   CTX: 0427 SAS Atelier Morel SIREN 001 122 332 · 1 établissement ouvert Fin d’exercice décembre · lié depuis le 11/01/2027 Active Signataire — 5 charges à valider Ouvrir

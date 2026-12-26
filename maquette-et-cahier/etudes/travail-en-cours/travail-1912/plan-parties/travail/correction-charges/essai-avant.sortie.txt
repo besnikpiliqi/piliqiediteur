@@ -1,0 +1,457 @@
+Pager usage is off.
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:13: NOTICE:  database "essai_charges" does not exist, skipping
+DROP DATABASE
+CREATE DATABASE
+You are now connected to database "essai_charges" as user "postgres".
+DO
+REVOKE
+REVOKE
+GRANT
+GRANT
+CREATE EXTENSION
+CREATE EXTENSION
+ALTER DEFAULT PRIVILEGES
+SET
+CREATE FUNCTION
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+GRANT
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+ALTER TABLE
+ALTER TABLE
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+REVOKE
+GRANT
+GRANT
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE FUNCTION
+CREATE FUNCTION
+REVOKE
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+ALTER TABLE
+ALTER TABLE
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+REVOKE
+GRANT
+GRANT
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+ALTER TABLE
+ALTER TABLE
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+REVOKE
+GRANT
+GRANT
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+REVOKE
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+ALTER TABLE
+ALTER TABLE
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+REVOKE
+GRANT
+GRANT
+CREATE FUNCTION
+CREATE FUNCTION
+CREATE FUNCTION
+REVOKE
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE INDEX
+ALTER TABLE
+ALTER TABLE
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+REVOKE
+GRANT
+GRANT
+CREATE FUNCTION
+REVOKE
+CREATE TRIGGER
+CREATE TRIGGER
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE FUNCTION
+REVOKE
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE POLICY
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE FUNCTION
+REVOKE
+GRANT
+CREATE FUNCTION
+REVOKE
+GRANT
+RESET
+INSERT 0 3
+INSERT 0 5
+INSERT 0 3
+INSERT 0 4
+INSERT 0 4
+INSERT 0 3
+INSERT 0 2
+SET
+INSERT 0 1
+INSERT 0 1
+BEGIN
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+COMMIT
+BEGIN
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+COMMIT
+BEGIN
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+COMMIT
+BEGIN
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+COMMIT
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1297: NOTICE:  OK E5 : charge née validée par le cabinet lié, par son lien actif
+DO
+BEGIN
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+COMMIT
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1323: NOTICE:  OK E6 : extourne et charge nouvelle liées à la charge corrigée
+DO
+BEGIN
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+COMMIT
+BEGIN
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+COMMIT
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1360: NOTICE:  OK E10, R27 et R27b : un avoir validé se corrige par son extourne d'avoir ; une extourne ne se corrige pas ; une extourne d'avoir ne vise qu'un avoir : charges_type_et_origine : une extourne, un remplacement ou un avoir ne visent qu'une charge validée, l'extourne d'un avoir un avoir validé / charges_type_et_origine : une extourne, un remplacement ou un avoir ne visent qu'une charge validée, l'extourne d'un avoir un avoir validé
+DO
+BEGIN
+INSERT 0 1
+INSERT 0 1
+INSERT 0 1
+UPDATE 1
+COMMIT
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1387: NOTICE:  OK E11 et R28 : charge autoliquidée validée, TTC = HT + TVA ; un bien de l'Union exige sa date de livraison : new row for relation "charges" violates check constraint "charges_livraison_du_bien_union"
+DO
+INSERT 0 1
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1402: NOTICE:  OK E7 : note de frais sans type ; une charge à valider sans type est refusée : new row for relation "charges" violates check constraint "charges_type_sauf_piece_sans_chiffres"
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1414: NOTICE:  OK R1 nom de type unique sans casse ni accents : duplicate key value violates unique constraint "types_de_charge_de_la_societe_nom_unique"
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1422: NOTICE:  OK R2 : charges_validee_figee : une charge validée ne se modifie jamais ; elle se corrige par une extourne et une charge nouvelle
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1431: NOTICE:  OK R3 : lignes_de_charge_d_une_charge_validee : les lignes d'une charge validée ne changent plus ; une ligne reste à sa charge
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1440: NOTICE:  OK R4 : pieces_de_charge_jamais_modifiees : un fichier ne change jamais ; seuls avancent son analyse, son blocage, son verrou, et, avant la validation, son retrait
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1448: NOTICE:  OK R5 : supprimer_charge_non_validee : charge introuvable, validée ou hors de votre portée
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1466: NOTICE:  OK R6 : permission denied for table charges
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1466: NOTICE:  OK R6b : permission denied for table pieces_de_charge
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1466: NOTICE:  OK R6c : permission denied for table fichiers_en_controle_societe
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1466: NOTICE:  OK R6d : permission denied for table lignes_de_charge
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1477: NOTICE:  OK R7 : charges_coherente : une charge a ses lignes (sauf une pièce sans chiffres), une charge validée sa pièce, une extourne naît validée, et ses totaux sont ceux de ses lignes
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1490: NOTICE:  OK R8 : charges_coherente : une charge a ses lignes (sauf une pièce sans chiffres), une charge validée sa pièce, une extourne naît validée, et ses totaux sont ceux de ses lignes
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1504: NOTICE:  OK R9 : charges_coherente : une charge a ses lignes (sauf une pièce sans chiffres), une charge validée sa pièce, une extourne naît validée, et ses totaux sont ceux de ses lignes
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1515: NOTICE:  OK R10 : duplicate key value violates unique constraint "charges_une_extourne_unique"
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1526: NOTICE:  OK R11 : charges_type_et_origine : une extourne, un remplacement ou un avoir ne visent qu'une charge validée, l'extourne d'un avoir un avoir validé
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1537: NOTICE:  OK R12 : charges_type_et_origine : un type de la société garde le type de PILIQI qu'il précise, et un type archivé ne se choisit plus
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1545: NOTICE:  OK R13 : update or delete on table "types_de_charge_de_la_societe" violates RESTRICT setting of foreign key constraint "charges_type_de_la_societe_fk" on table "charges"
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1560: NOTICE:  OK R14 : charges_type_et_origine : un type de la société garde le type de PILIQI qu'il précise, et un type archivé ne se choisit plus
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1560: NOTICE:  OK R14b : type qu'aucune charge ne porte supprimé
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1587: NOTICE:  OK R15 : charges_auteurs_lien_actif : un comptable n'écrit une charge que par un lien actif
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1587: NOTICE:  OK R16 : new row for relation "charges" violates check constraint "charges_deposant_cabinet_lien"
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1587: NOTICE:  OK R17 : insert or update on table "charges" violates foreign key constraint "charges_deposee_par_cabinet_fk"
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1598: NOTICE:  OK R18 : supprimer_charge_non_validee : charge introuvable, validée ou hors de votre portée
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1641: NOTICE:  OK L1 : l'établissement 1 ne lit que ses charges, leurs lignes et leurs fichiers
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1641: NOTICE:  OK R19 : new row violates row-level security policy for table "charges"
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1641: NOTICE:  OK R20 : new row violates row-level security policy for table "charges"
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1641: NOTICE:  OK R21 : lignes_de_charge_d_une_charge_validee : les lignes d'une charge validée ne changent plus ; une ligne reste à sa charge
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1641: NOTICE:  OK R22 : modification hors portée sans effet (0 ligne)
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1641: NOTICE:  OK R23 : new row violates row-level security policy for table "types_de_charge_de_la_societe"
+DO
+       chemin       | taille | compte_dans_la_place 
+--------------------+--------+----------------------
+ societe-1/bbb.jpg  |   4096 | t
+ societe-1/ccc.heic |   9000 | t
+ societe-1/ccc.jpg  |      0 | f
+ zone/ccc.jpg       |   1000 | t
+(4 rows)
+
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1654: NOTICE:  OK S1 : charge non validée supprimée avec ses lignes, ses fichiers et ses envois
+DO
+INSERT 0 1
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1660: NOTICE:  OK E9 : l'expert-comptable déclaré dépose par sa déclaration en cours
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1682: NOTICE:  OK R26 : charges_coherente : une charge ne se valide pas tant qu'un de ses fichiers est en contrôle
+DO
+UPDATE 1
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1685: NOTICE:  OK E8 : envoi contrôlé, accepté, joint à la pièce, puis charge validée
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1704: NOTICE:  OK R24 : fichiers_en_controle_societe_etat_une_fois : un envoi ne change pas ; son contrôle se termine une fois, et il se joint une fois
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1704: NOTICE:  OK R25 : fichiers_en_controle_societe_ajout : un fichier entre en contrôle, par un lien actif pour un comptable, jamais pour une charge validée
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1734: NOTICE:  OK I1 : la société B ne lit rien de A
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1734: NOTICE:  OK I2 : insert or update on table "charges" violates foreign key constraint "charges_fournisseur_fk"
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1734: NOTICE:  OK I3 : insert or update on table "charges" violates foreign key constraint "charges_deposee_par_fk"
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1734: NOTICE:  OK I4 : new row violates row-level security policy for table "charges"
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1788: NOTICE:  OK K1 à K15 : le cabinet ne lit que par son lien actif, l'extourne comptée en moins, l'extourne d'un avoir en plus, pages par curseur
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1796: NOTICE:  OK K13 : le lien ne se lit que depuis son cabinet
+DO
+psql:/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/essai-charges.sql:1806: NOTICE:  OK C1 : sans contexte, aucune ligne
+DO
+RESET
+ALTER TABLE
+UPDATE 1
+ALTER TABLE
+SET
+    chemin    | taille | compte_dans_la_place | a_effacer 
+--------------+--------+----------------------+-----------
+ zone/ggg.png |    500 | t                    | f
+(1 row)
+
+RESET
+SET
+ controle | id 
+----------+----
+(0 rows)
+
+RESET
+SET
+   controle    | octets 
+---------------+--------
+ place comptée |   2848
+(1 row)
+
+RESET
+ controle | nom | octet_length 
+----------+-----+--------------
+(0 rows)
+
+            relname            | relrowsecurity | relforcerowsecurity |   proprietaire    | lit | efface | vide | controle_ecrit 
+-------------------------------+----------------+---------------------+-------------------+-----+--------+------+----------------
+ charges                       | t              | t                   | piliqi_migrations | t   | f      | f    | f
+ fichiers_en_controle_societe  | t              | t                   | piliqi_migrations | t   | f      | f    | f
+ lignes_de_charge              | t              | t                   | piliqi_migrations | t   | t      | f    | f
+ pieces_de_charge              | t              | t                   | piliqi_migrations | t   | f      | f    | f
+ types_de_charge_de_la_societe | t              | t                   | piliqi_migrations | t   | t      | f    | f
+(5 rows)
+
+                     proname                      | definer |   proprietaire    | app_execute 
+--------------------------------------------------+---------+-------------------+-------------
+ charges_a_valider_des_liens_du_cabinet           | t       | piliqi_migrations | t
+ charges_du_lien_du_mois                          | t       | piliqi_migrations | t
+ charges_garde_lien_actif                         | f       | piliqi_migrations | t
+ charges_verifier_coherence                       | f       | piliqi_migrations | t
+ effacer_envois_de_charges_echus                  | t       | piliqi_migrations | t
+ fichiers_d_une_charge_du_lien                    | t       | piliqi_migrations | t
+ forme_compacte                                   | f       | piliqi_migrations | t
+ garde_charges_auteurs_lien_actif                 | f       | piliqi_migrations | f
+ garde_charges_coherente                          | f       | piliqi_migrations | f
+ garde_charges_coherente_par_la_charge            | f       | piliqi_migrations | f
+ garde_charges_type_et_origine                    | f       | piliqi_migrations | f
+ garde_charges_validee_figee                      | f       | piliqi_migrations | f
+ garde_charges_validee_jamais_effacee             | f       | piliqi_migrations | f
+ garde_fichiers_en_controle_societe_ajout         | f       | piliqi_migrations | f
+ garde_fichiers_en_controle_societe_effaces       | f       | piliqi_migrations | f
+ garde_fichiers_en_controle_societe_etat_une_fois | f       | piliqi_migrations | f
+ garde_lignes_de_charge_d_une_charge_validee      | f       | piliqi_migrations | f
+ garde_pieces_de_charge_ajout                     | f       | piliqi_migrations | f
+ garde_pieces_de_charge_jamais_modifiees          | f       | piliqi_migrations | f
+ garde_pieces_de_charge_jamais_supprimees         | f       | piliqi_migrations | f
+ garde_types_de_charge_auteur_fige                | f       | piliqi_migrations | f
+ garde_types_de_charge_auteur_lien_actif          | f       | piliqi_migrations | f
+ grille_des_charges_du_lien                       | t       | piliqi_migrations | t
+ lien_actif_du_cabinet_pour_les_charges           | t       | piliqi_migrations | f
+ lignes_d_une_charge_du_lien                      | t       | piliqi_migrations | t
+ sans_casse_ni_accents                            | f       | piliqi_migrations | t
+ supprimer_charge_non_validee                     | t       | piliqi_migrations | t
+(27 rows)
+
+           tablename           |                 policyname                  |  cmd   |        roles        
+-------------------------------+---------------------------------------------+--------+---------------------
+ charges                       | charges_ajout                               | INSERT | {piliqi_app}
+ charges                       | charges_lecture                             | SELECT | {piliqi_app}
+ charges                       | charges_lecture_par_le_lien_fn              | SELECT | {piliqi_migrations}
+ charges                       | charges_modification                        | UPDATE | {piliqi_app}
+ charges                       | charges_suppression_fn                      | DELETE | {piliqi_migrations}
+ charges                       | charges_suppression_fn_lecture              | SELECT | {piliqi_migrations}
+ charges                       | charges_suppression_fn_verrou               | UPDATE | {piliqi_migrations}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_ajout          | INSERT | {piliqi_app}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_fn_lecture     | SELECT | {piliqi_migrations}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_lecture        | SELECT | {piliqi_app}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_modification   | UPDATE | {piliqi_app}
+ fichiers_en_controle_societe  | fichiers_en_controle_societe_suppression_fn | DELETE | {piliqi_migrations}
+ lignes_de_charge              | lignes_de_charge_ajout                      | INSERT | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_lecture                    | SELECT | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_lecture_par_le_lien_fn     | SELECT | {piliqi_migrations}
+ lignes_de_charge              | lignes_de_charge_modification               | UPDATE | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_suppression                | DELETE | {piliqi_app}
+ lignes_de_charge              | lignes_de_charge_suppression_fn             | DELETE | {piliqi_migrations}
+ lignes_de_charge              | lignes_de_charge_suppression_fn_lecture     | SELECT | {piliqi_migrations}
+ pieces_de_charge              | pieces_de_charge_ajout                      | INSERT | {piliqi_app}
+ pieces_de_charge              | pieces_de_charge_lecture                    | SELECT | {piliqi_app}
+ pieces_de_charge              | pieces_de_charge_lecture_par_le_lien_fn     | SELECT | {piliqi_migrations}
+ pieces_de_charge              | pieces_de_charge_modification               | UPDATE | {piliqi_app}
+ pieces_de_charge              | pieces_de_charge_suppression_fn             | DELETE | {piliqi_migrations}
+ pieces_de_charge              | pieces_de_charge_suppression_fn_lecture     | SELECT | {piliqi_migrations}
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_ajout         | INSERT | {piliqi_app}
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_lecture       | SELECT | {piliqi_app}
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_modification  | UPDATE | {piliqi_app}
+ types_de_charge_de_la_societe | types_de_charge_de_la_societe_suppression   | DELETE | {piliqi_app}
+ types_de_charge_de_la_societe | types_de_charge_lecture_par_le_lien_fn      | SELECT | {piliqi_migrations}
+(30 rows)
+
+psql=0
+arret=0

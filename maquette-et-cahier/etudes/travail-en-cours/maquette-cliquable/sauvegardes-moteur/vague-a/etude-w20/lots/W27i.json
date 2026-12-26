@@ -1,0 +1,518 @@
+{
+ "lot": "W27i",
+ "objet": "E-reporting par journée : les pages qui disaient l'e-reporting fait « à partir des Z de caisse » (ou « à chaque clôture du jour ») disent « à partir des ventes de chaque journée ».",
+ "apres_le_lot": "W26 (s'il touche une de ces pages, W27i se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27i/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [],
+ "vague": "A",
+ "vagues_note": "Vague A (travail/ecrans-vagues/vague-a.md) : seules les 14 entrées de pages_a_corriger (8 pages vivantes et 6 variantes) se dessinent maintenant ; aucune n’est touchée par W29 ni par une autre étude, et chacune n’est que dans ce lot. Les 10 entrées de renvoyees_a_la_vague_c (7 pages vivantes et 3 variantes), vues par un membre d’un cabinet ou par l’expert-comptable déclaré, ou que W28 change aussi, se dessinent une seule fois en vague C, après le commit des règles du lot 2 de W30, avec les changements de W28 et de W30 qui les touchent (recouvrements.tsv, colonne vague). La porte de la vague A est verif/porte-lot-w29.py, qui vérifie aussi ce lot.",
+ "pages_a_corriger": [
+  {
+   "id": "W27i-C1",
+   "page": "images-module-03-E3.12-declarations-cabinet-exercice-2026",
+   "chemin": "images-module-1d/images-module-03-E3.12-declarations-cabinet-exercice-2026.html",
+   "who": "Rechercher Ctrl K 1 NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [
+    "images-module-03/E3.12-declarations-cabinet-exercice-2026.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C4",
+   "page": "F10.12-impots-et-taxes-quatrieme-acompte",
+   "chemin": "images-module-10/F10.12-impots-et-taxes-quatrieme-acompte.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C5",
+   "page": "images-module-10-F10.12-impots-et-taxes-quatrieme-acompte",
+   "chemin": "images-module-1d/images-module-10-F10.12-impots-et-taxes-quatrieme-acompte.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C6",
+   "page": "F17.20-083-impots-et-taxes-troc-multimedia",
+   "chemin": "images-module-17/F17.20-083-impots-et-taxes-troc-multimedia.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C7",
+   "page": "images-module-17-F17.20-083-impots-et-taxes-troc-multimedia",
+   "chemin": "images-module-1d/images-module-17-F17.20-083-impots-et-taxes-troc-multimedia.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C9",
+   "page": "N17.10-impots-et-taxes-depot-note",
+   "chemin": "images-module-17/N17.10-impots-et-taxes-depot-note.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C10",
+   "page": "images-module-17-N17.10-impots-et-taxes-depot-note",
+   "chemin": "images-module-1d/images-module-17-N17.10-impots-et-taxes-depot-note.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C13",
+   "page": "N17.10-impots-et-taxes-noter-un-depot-proprietaire",
+   "chemin": "images-module-17/N17.10-impots-et-taxes-noter-un-depot-proprietaire.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C14",
+   "page": "images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire",
+   "chemin": "images-module-1d/images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C17",
+   "page": "N17.10-noter-un-depot-fenetre-proprietaire",
+   "chemin": "images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C18",
+   "page": "images-module-17-N17.10-noter-un-depot-fenetre-proprietaire",
+   "chemin": "images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-proprietaire.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C20",
+   "page": "F18.8-F17.20-083-impots-et-taxes-troc-multimedia",
+   "chemin": "images-module-18/F18.8-F17.20-083-impots-et-taxes-troc-multimedia.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C21",
+   "page": "images-module-18-F18.8-F17.20-083-impots-et-taxes-troc-multimedia",
+   "chemin": "images-module-1d/images-module-18-F18.8-F17.20-083-impots-et-taxes-troc-multimedia.html",
+   "who": "Rechercher Ctrl K JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C24",
+   "page": "SP3-facture-electronique",
+   "chemin": "site-public/SP3-facture-electronique.html",
+   "who": "",
+   "ce_qui_change": "« L'e-reporting part de lui-même : ventes aux particuliers à chaque clôture du jour, … » devient « … ventes aux particuliers de chaque journée, … ». Dans la même phrase, « la clôture vous montre en français ce qu'elle déclare » devient « la clôture du jour vous montre en français ce que l'e-reporting de la journée déclarera » : la clôture montre un aperçu, elle n'est pas la source de la déclaration. Pour que la bande se voie en entier à 390 px, elle passe à 12 px à 640 px de large au plus (affichage seul). Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée) ; caisse-et-clotures.md l. 82 (la clôture montre l'aperçu de ce que l'e-reporting déclarera pour la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ventes aux particuliers à chaque clôture du jour"
+    },
+    {
+     "texte": "la clôture vous montre en français ce qu'elle déclare"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "ventes aux particuliers de chaque journée"
+    },
+    {
+     "texte": "la clôture du jour vous montre en français ce que l'e-reporting de la journée déclarera"
+    }
+   ]
+  }
+ ],
+ "renvoyees_a_la_vague_c": [
+  {
+   "id": "W27i-C2",
+   "page": "E3.13-echeancier-sans-jour-de-depot",
+   "chemin": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C3",
+   "page": "F3.15-echeancier-vers-le",
+   "chemin": "images-module-03/F3.15-echeancier-vers-le.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C8",
+   "page": "N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+   "chemin": "images-module-17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C11",
+   "page": "N17.10-impots-et-taxes-expert-comptable-declare",
+   "chemin": "images-module-17/N17.10-impots-et-taxes-expert-comptable-declare.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C12",
+   "page": "images-module-17-N17.10-impots-et-taxes-expert-comptable-declare",
+   "chemin": "images-module-1d/images-module-17-N17.10-impots-et-taxes-expert-comptable-declare.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C15",
+   "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+   "chemin": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C16",
+   "page": "images-module-17-N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+   "chemin": "images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C19",
+   "page": "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+   "chemin": "images-module-17/R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des tickets Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des tickets Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C22",
+   "page": "F18.8-N17.10-impots-et-taxes-expert-comptable-declare",
+   "chemin": "images-module-18/F18.8-N17.10-impots-et-taxes-expert-comptable-declare.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  },
+  {
+   "id": "W27i-C23",
+   "page": "images-module-18-F18.8-N17.10-impots-et-taxes-expert-comptable-declare",
+   "chemin": "images-module-1d/images-module-18-F18.8-N17.10-impots-et-taxes-expert-comptable-declare.html",
+   "who": "",
+   "ce_qui_change": "La ligne de l'e-reporting des ventes aux particuliers dit « Transmis automatiquement par la plateforme agréée à partir des ventes de chaque journée » au lieu de « … à partir des Z de caisse » : l'e-reporting se fait par journée, d'après les ventes à leur date, et la clôture du jour le recoupe. Rien d'autre ne change.",
+   "raison": "facture-electronique.md l. 100 (les ventes aux particuliers se déclarent par journée, à la date de chaque vente, jamais d'après le contenu d'une clôture) et caisse-et-clotures.md l. 52 (le net de la clôture recoupe l'e-reporting de la journée), propositions W27 qui restent",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "à partir des Z de caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "à partir des ventes de chaque journée"
+    }
+   ],
+   "renvoi": "vague C : page du cabinet ou de l’expert-comptable déclaré (recouvrements.tsv) ; se dessine avec W28 et W30 lot 2, jamais avant"
+  }
+ ],
+ "exclus": [
+  {
+   "chemin": "images-module-03/E3.12-declarations-cabinet-exercice-2026.html",
+   "raison": "variante figée (texte visible différent de la page vivante) : ne se touche pas"
+  }
+ ]
+}

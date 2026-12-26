@@ -1,0 +1,26 @@
+Fiche d'un fournisseur : page non ouverte à ce compte
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche d'un fournisseur de la société pour un administrateur qui n'a pas « Gérer les fournisseurs de la société » : le compte bancaire et les documents ne s'ouvrent pas.
+Ajout · « Cette page n'est pas ouverte à votre compte. » à la place de la fiche : jamais « Accès refusé » (ecrans.md l. 70).
+IL20.1 · le compte et les documents d'un fournisseur ne se lisent que pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » (catalogue.md l. 100 ; isolation-et-lectures.md l. 61).
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Fournisseurs
+Cette page n'est pas ouverte à votre compte.

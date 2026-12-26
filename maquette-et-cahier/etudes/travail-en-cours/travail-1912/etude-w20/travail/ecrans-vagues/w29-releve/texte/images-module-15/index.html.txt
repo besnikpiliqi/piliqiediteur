@@ -1,0 +1,793 @@
+Partie 15 · images
+Partie 15 · échanges entre le comptable et la société, « Mon cabinet »
+69 écrans, chacun en mode clair et en sombre, à 1 280 px et à 390 px (276 images, au facteur 2, plus 118 images « Tel qu'il est » dans la section de chaque écran) : 25 écrans du cabinet modernisés (dont 216, retiré), 13 ajouts aux écrans existants, 7 corrections proposées et 24 écrans nouveaux. Données fictives, ancrées au vendredi 03/12/2027 ; le cabinet est Cabinet Exemple (SIREN 009 900 119). Chaque écran s'ouvre aussi en page HTML autonome ; les notes qui valent pour toutes les pages, ce qui n'est pas dessiné et les textes écrits par Claude sont dans LISEZMOI.md .
+Écrans du cabinet modernisés
+R15.1 · « Échanges » du dossier
+R15.2 · « À traiter » fondu dans l'« À faire »
+R15.3 · « Messagerie » du cabinet
+Ajouts aux écrans existants
+E15.1 · 088 « Vue d'ensemble » de « Mon cabinet »
+E15.2 · 089 « À faire » de « Mon cabinet »
+E15.3 · 090 « Messages » de « Mon cabinet »
+E15.4 · 091 « Documents » de « Mon cabinet »
+E15.6 · Établissement : « À faire » et listes de pièces
+E15.7 · 075 « Bonjour » : bloc « Mon cabinet »
+Corrections proposées
+F15.6 · « Poser une question sur cet écran »
+F15.7 · L'administrateur lit, le propriétaire écrit
+F15.11 · Phrase d'en-tête de 090
+Écrans nouveaux
+N15.1 · « Échanges » de l'expert-comptable déclaré
+N15.2 · Fenêtre « Nouvelle demande au client »
+N15.3 · Fenêtre « Répondre »
+N15.4 · « Mon expert-comptable »
+N15.5 · « Questions de votre comptable »
+Écrans du cabinet modernisés
+Écrans de l'espace du cabinet, modernisés dans le style du module 2d, avec toutes leurs fonctionnalités et ce qui manquait ; l'écran 216 est retiré. Chaque page se compare à son image « Tel qu'il est » dans sa section.
+R15.1 · « Échanges » du dossier — L'onglet « Échanges » d'un dossier lié (122, et 134, 141, 155, 169, 183, 196 qui lui ressemblent), dessiné une fois sur Atelier Morel : demandes, questions sur les pièces, dépôts, fils par sujet, états et gestes selon les rôles.
+Annuler une demande
+Modernisé R15.1-annuler-une-demande
+Confirmation avant d'annuler une demande. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-annuler-une-demande
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · cabinet non vérifié
+Modernisé R15.1-echanges-cabinet-non-verifie
+Échanges quand le cabinet n'est plus vérifié. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-echanges-cabinet-non-verifie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · consultation
+Modernisé R15.1-echanges-consultation
+Échanges du dossier en lecture seule pour un membre en consultation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (134) Ouvrir la page depart-R15.1-echanges-consultation
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messagerie du cabinet · juriste
+Nouveau N15.1-messagerie-cabinet-vue-marc
+La messagerie du cabinet telle que la voit Marc L., sans le fil « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Échanges du dossier · non relié
+Modernisé R15.1-echanges-dossier-non-relie
+Dossier non relié : « Échanges indisponibles » et invitation à relier l'espace. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges d'un dossier non relié (141) Ouvrir la page depart-R15.1-echanges-dossier-non-relie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · signataire
+Modernisé R15.1-echanges-du-dossier
+Onglet « Échanges » d'un dossier lié : nombres, demandes, questions sur les pièces, dépôts, fils et fil ouvert. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-echanges-du-dossier
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · gestionnaire de paie
+Modernisé R15.1-echanges-gestionnaire-de-paie
+Échanges du dossier vus par la gestionnaire de paie : demande et fil marqués « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-echanges-gestionnaire-de-paie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · lien terminé
+Modernisé R15.1-echanges-lien-termine
+Échanges d'un dossier dont le lien est terminé : lecture seule, demandes « Close, lien terminé ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-echanges-lien-termine
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · membre retiré
+Modernisé R15.1-echanges-membre-retire
+Échanges après le retrait d'un membre : nom gardé, demande reprise par le chef de mission. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-echanges-membre-retire
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messagerie du cabinet · chef de mission
+Nouveau N15.1-messagerie-cabinet-vue-paul-r-chef-mission
+La messagerie du cabinet telle que la voit Paul R., chef de mission, signataire du dossier Paie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Échanges du dossier · propriétaire en lecture
+Modernisé R15.1-echanges-proprietaire-en-lecture
+Échanges d'un dossier sans rôle pour le propriétaire : lecture seule. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (196) Ouvrir la page depart-R15.1-echanges-proprietaire-en-lecture
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · aucun échange
+Modernisé R15.1-echanges-sans-echange
+Échanges d'un dossier lié sans aucun échange : états vides avec leur geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges d'un dossier non relié (141) Ouvrir la page depart-R15.1-echanges-sans-echange
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · chef de mission
+Modernisé R15.1-echanges-sans-paie
+Échanges du dossier vus par un chef de mission : aucun échange « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-echanges-sans-paie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Joindre des fichiers
+Modernisé R15.1-joindre-des-fichiers
+Fenêtre avec fichiers joints : un refus de poids et des photos. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-joindre-des-fichiers
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Nouveau fil
+Modernisé R15.1-nouveau-fil
+Fenêtre « Nouveau fil » : sujet, message, fichiers, case « Concerne la paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-nouveau-fil
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Passer en Paie
+Modernisé R15.1-passer-en-paie
+Confirmation du passage d'un fil en Paie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-passer-en-paie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Redemander
+Modernisé R15.1-redemander
+Fenêtre « Redemander » avec mot obligatoire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-R15.1-redemander
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Échanges du dossier · question close et fil clos
+Nouvel écran R15.1-echanges-question-close-et-fil-clos
+Une question répondue close, passée dans les échanges déjà traités, et un fil clos, qui se lit sans plus recevoir de message. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+R15.2 · « À traiter » fondu dans l'« À faire » — L'écran 216 « À traiter » est retiré : ses lignes passent dans l'« À faire » de l'accueil du cabinet (R13.1), qui reçoit les échanges.
+À faire du cabinet · chef de mission
+Modernisé R15.2-a-faire-borne-au-role
+« À faire » d'un chef de mission : ses dossiers, rien de « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Accueil du cabinet (R13.1, image acceptée de la partie 13) Ouvrir la page depart-R15.2-a-faire-borne-au-role
+Clair · 1 280 px
+Clair · 390 px
+À faire de l'accueil du cabinet · propriétaire
+Modernisé R15.2-a-faire-du-cabinet
+« À faire » de l'accueil du cabinet complété : lignes d'échanges, filtre par dossier, contenu de « À traiter ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Accueil du cabinet (R13.1, image acceptée de la partie 13) Ouvrir la page depart-R15.2-a-faire-du-cabinet
+Clair · 1 280 px
+Clair · 390 px
+Tel qu'il est · À traiter (216) Ouvrir la page depart-R15.2-a-faire-du-cabinet-b
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+À faire du cabinet · filtré par dossier
+Modernisé R15.2-a-faire-filtre-par-dossier
+« À faire » de l'accueil filtré sur un dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À traiter (216) Ouvrir la page depart-R15.2-a-faire-filtre-par-dossier
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+À faire du cabinet · vide
+Modernisé R15.2-a-faire-vide
+« À faire » vide : « Rien à traiter. Tout est à jour. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À traiter (216) Ouvrir la page depart-R15.2-a-faire-vide
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+À traiter retiré : où va son contenu
+Retiré R15.2-a-traiter-retire
+« À traiter » (216) retiré : où va chacune de ses 29 lignes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À traiter (216) Ouvrir la page depart-R15.2-a-traiter-retire
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+R15.3 · « Messagerie » du cabinet — L'écran 218 : les fils de tous les dossiers liés de la personne, un fil par sujet.
+Messagerie du cabinet · propriétaire
+Modernisé R15.3-messagerie
+« Messagerie » du cabinet : fils par sujet, filtres, fil ouvert. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messagerie (218) Ouvrir la page depart-R15.3-messagerie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messagerie · cabinet non vérifié
+Modernisé R15.3-messagerie-cabinet-non-verifie
+« Messagerie » quand le cabinet n'est plus vérifié. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messagerie (218) Ouvrir la page depart-R15.3-messagerie-cabinet-non-verifie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messagerie du cabinet · gestionnaire de paie
+Modernisé R15.3-messagerie-gestionnaire-de-paie
+« Messagerie » vue par la gestionnaire de paie : un fil « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messagerie (218) Ouvrir la page depart-R15.3-messagerie-gestionnaire-de-paie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messagerie · aucun fil
+Modernisé R15.3-messagerie-vide
+« Messagerie » vide d'un membre sans dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messagerie (218) Ouvrir la page depart-R15.3-messagerie-vide
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messagerie · nouveau fil
+Modernisé R15.3-nouveau-fil
+Fenêtre « Nouveau fil » de la messagerie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messagerie (218) Ouvrir la page depart-R15.3-nouveau-fil
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Ajouts aux écrans existants
+Écrans de l'espace de la société et de l'établissement gardés tels qu'ils sont ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ».
+E15.1 · 088 « Vue d'ensemble » de « Mon cabinet » — Écran gardé ; ajouts : les questions sur les pièces comptées et listées avec les demandes.
+Vue d'ensemble de Mon cabinet · cabinet non vérifié
+Ajout E15.1-088-cabinet-non-verifie
+Écran 088 : bandeau du cabinet qui n'est plus vérifié. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Vue d'ensemble (088) Ouvrir la page depart-E15.1-088-cabinet-non-verifie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Vue d'ensemble de Mon cabinet · questions sur les pièces
+Ajout E15.1-088-vue-d-ensemble
+Écran 088 gardé ; ajouts : questions sur les pièces comptées et listées avec les demandes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Vue d'ensemble (088) Ouvrir la page depart-E15.1-088-vue-d-ensemble
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+E15.2 · 089 « À faire » de « Mon cabinet » — Écran gardé ; ajouts : question sur une pièce, relance, fichiers, « Je n'ai pas ce document », échange « Paie », « Annulée ».
+À faire de Mon cabinet · questions, relance, paie
+Ajout E15.2-089-a-faire
+Écran 089 gardé ; ajouts : question sur une pièce, relance, « Je n'ai pas ce document », échange « Paie », « Annulée ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À faire (089) Ouvrir la page depart-E15.2-089-a-faire
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+À faire de Mon cabinet · signer la lettre de mission
+Nouveau N15.2-signature-lettre-mission-proprietaire-client-lec
+La lettre de mission lue puis signée par le propriétaire du client (nom, qualité, code de double authentification). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E15.3 · 090 « Messages » de « Mon cabinet » — Écran gardé ; ajouts : liste des fils, fil ouvert, pièces jointes, fil « Paie », fil vide.
+Messages de Mon cabinet · fil Paie
+Ajout E15.3-090-fil-paie
+Écran 090 : un fil marqué « Paie » ouvert par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messages (090) Ouvrir la page depart-E15.3-090-fil-paie
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messages de Mon cabinet · nouveau fil
+Nouveau N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje
+Un nouveau fil de la messagerie du client : sujet, premier message, fichiers, case « Concerne la paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Messages de Mon cabinet · fil créé
+Nouveau N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres
+Le fil créé, en tête de « Vos fils », avec son premier message. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Messages de Mon cabinet · fil vide
+Ajout E15.3-090-fil-vide
+Écran 090 : un fil créé sans message, état vide. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messages (090) Ouvrir la page depart-E15.3-090-fil-vide
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messages de Mon cabinet · fils
+Ajout E15.3-090-messages
+Écran 090 gardé ; ajouts : liste des fils, fil ouvert, pièces jointes, joindre des fichiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messages (090) Ouvrir la page depart-E15.3-090-messages
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+E15.4 · 091 « Documents » de « Mon cabinet » — Écran gardé ; ajouts : « Retirer » un dépôt et « Retiré par », copie des échanges remise à la fin du lien.
+Documents de Mon cabinet · copie des échanges
+Ajout E15.4-091-copie-des-echanges
+Écran 091 : la copie figée des échanges remise à la fin du lien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Documents (091) Ouvrir la page depart-E15.4-091-copie-des-echanges
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Document remis · copie des échanges
+Nouveau N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin
+La copie figée des échanges (PDF) remise à la fin du lien, lue dans une fenêtre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Document remis · bulletins de paie
+Nouveau N15.4-visionneuse-document-remis-cabinet-pdf-bulletins
+Un bulletin de paie PDF remis par le cabinet, lu dans une fenêtre, avec « Remis le … par … ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Documents de Mon cabinet · retirer un dépôt
+Ajout E15.4-091-depots-retirer
+Écran 091 gardé ; ajouts : « Retirer » un dépôt pas encore utilisé, état « Retiré par … ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Documents (091) Ouvrir la page depart-E15.4-091-depots-retirer
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+E15.6 · Établissement : « À faire » et listes de pièces — Écrans 001 et 018 gardés ; ajouts : la ligne « Comptable » de l'« À faire », la puce et la valeur de filtre « Question du comptable ».
+Tableau de bord de l'établissement · question de votre comptable
+Ajout E15.6-001-a-faire-question-du-comptable
+Écran 001 gardé ; ajout : une ligne « Comptable » dans « À faire ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Tableau de bord de l'établissement (001) Ouvrir la page depart-E15.6-001-a-faire-question-du-comptable
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Factures d'achat de l'établissement · puce « Question du comptable »
+Ajout E15.6-018-factures-d-achat-puce-du-comptable
+Écran 018 gardé ; ajouts : puce et valeur du filtre « Statut ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Factures d'achat de l'établissement (018) Ouvrir la page depart-E15.6-018-factures-d-achat-puce-du-comptable
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+E15.7 · 075 « Bonjour » : bloc « Mon cabinet » — Écran gardé ; ajouts : questions sur les pièces, « En retard », ligne « Paie », bloc de l'administrateur, bloc « Mon expert-comptable ».
+Bonjour · bloc Mon cabinet de l'administrateur
+Ajout E15.7-075-administrateur
+Écran 075 de l'administrateur : le bloc « Mon cabinet » en lecture (« Voir »). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Bonjour (075) Ouvrir la page depart-E15.7-075-administrateur
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Le dossier vu par le cabinet · administrateur
+Nouveau N15.7-dossier-vu-cabinet-vu-fontaine-administrateur
+« Le dossier vu par le cabinet » en lecture, pour un administrateur de tous les établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Documents de Mon cabinet · administrateur
+Nouveau N15.7-documents-mon-cabinet-vus-administrateur-fontain
+Les documents de « Mon cabinet » en lecture, pour un administrateur sans l'autorisation « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bonjour J. Morel · bloc Mon cabinet
+Ajout E15.7-075-mon-cabinet
+Écran 075 gardé ; ajouts : questions sur les pièces, « En retard », ligne « Paie » dans le bloc « Mon cabinet ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Bonjour J. Morel (075) Ouvrir la page depart-E15.7-075-mon-cabinet
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Bonjour · bloc Mon expert-comptable
+Ajout E15.7-075-mon-expert-comptable
+Écran 075 : le bloc « Mon expert-comptable » d'une société sans cabinet lié. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Bonjour (075) Ouvrir la page depart-E15.7-075-mon-expert-comptable
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Corrections proposées
+Écrans gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ».
+F15.6 · « Poser une question sur cet écran » — Le bouton de 098 ouvre un fil avec un sujet.
+Poser une question sur cet écran
+Correction proposée F15.6-098-poser-une-question
+Correction : la question sur un écran ouvre un fil avec un sujet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Le dossier vu par le cabinet (098) Ouvrir la page depart-F15.6-098-poser-une-question
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+F15.7 · L'administrateur lit, le propriétaire écrit — Les écrans 088, 089, 090 et 098 vus par l'administrateur de tous les établissements ; l'onglet « Échanges » du miroir en lecture seule.
+Vue d'ensemble de Mon cabinet · administrateur
+Correction proposée F15.7-088-administrateur
+Correction : l'administrateur lit, sans bouton d'écriture ni « Répondre ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Vue d'ensemble (088) Ouvrir la page depart-F15.7-088-administrateur
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+À faire de Mon cabinet · administrateur
+Correction proposée F15.7-089-administrateur
+Correction : l'administrateur lit les demandes ; seul le propriétaire y répond ; il répond aux questions sur les pièces qu'il voit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À faire (089) Ouvrir la page depart-F15.7-089-administrateur
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Messages de Mon cabinet · administrateur
+Correction proposée F15.7-090-administrateur
+Correction : l'administrateur lit les messages, sans zone d'écriture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messages (090) Ouvrir la page depart-F15.7-090-administrateur
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Le dossier vu par le cabinet · administrateur
+Correction proposée F15.7-098-administrateur
+Correction : l'administrateur ne pose pas de question sur un écran. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Le dossier vu par le cabinet (098) Ouvrir la page depart-F15.7-098-administrateur
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Documents de Mon cabinet · administrateur
+Nouveau N15.7-documents-mon-cabinet-vus-r-lambert-administrate
+Les documents de « Mon cabinet » en lecture, avec la paie et les copies figées, pour un administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Messages de Mon cabinet · administrateur
+Nouveau N15.7-messages-mon-cabinet-vus-r-lambert-administrateu
+Les messages de « Mon cabinet » en lecture seule, sans composer ni nouveau fil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vue d'ensemble de Mon cabinet · administrateur
+Nouveau N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr
+La vue d'ensemble de « Mon cabinet » en lecture, pour un administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Le dossier vu par le cabinet · Échanges en lecture seule
+Correction proposée F15.7-098-echanges-lecture-seule
+Correction : l'onglet « Échanges » du miroir ne s'écrit plus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Le dossier vu par le cabinet, onglet Échanges (098) Ouvrir la page depart-F15.7-098-echanges-lecture-seule
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+F15.11 · Phrase d'en-tête de 090 — La phrase dit qui lit : l'équipe du dossier et, en lecture, le propriétaire du cabinet.
+Messages de Mon cabinet · phrase d'en-tête
+Correction proposée F15.11-090-phrase-d-en-tete
+Correction : la phrase d'en-tête de « Messages » dit qui lit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Messages (090) Ouvrir la page depart-F15.11-090-phrase-d-en-tete
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Écrans nouveaux
+Écrans et fenêtres qui n'existent pas encore : marque « Nouvel écran ».
+N15.1 · « Échanges » de l'expert-comptable déclaré — La page « Échanges » de l'espace de la société lu par l'expert-comptable déclaré.
+Échanges · expert-comptable
+Nouvel écran N15.1-echanges-expert-comptable
+Page « Échanges » de l'expert-comptable déclaré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Échanges · expert-comptable · sans échange
+Nouvel écran N15.1-echanges-sans-echange
+Page « Échanges » de l'expert-comptable déclaré. État sans échange. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N15.2 · Fenêtre « Nouvelle demande au client » — Type, cible, objet, texte, date, « Concerne la paie », « Plusieurs pièces » ; au cabinet et à l'expert-comptable déclaré.
+Nouvelle demande au client
+Nouvel écran N15.2-nouvelle-demande
+Fenêtre « Nouvelle demande au client », remplie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-N15.2-nouvelle-demande
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Nouvelle demande · expert-comptable
+Nouvel écran N15.2-nouvelle-demande-expert-comptable
+Fenêtre « Nouvelle demande au client » de l'expert-comptable déclaré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouvelle demande · plusieurs pièces
+Nouvel écran N15.2-nouvelle-demande-plusieurs-pieces
+Fenêtre « Nouvelle demande au client » avec la case « Plusieurs pièces ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-N15.2-nouvelle-demande-plusieurs-pieces
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Nouvelle demande · refus
+Nouvel écran N15.2-nouvelle-demande-refus
+Fenêtre « Nouvelle demande au client » avec les deux refus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Échanges du dossier (122) Ouvrir la page depart-N15.2-nouvelle-demande-refus
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+N15.3 · Fenêtre « Répondre » — La réponse du client : fichiers, refus, photos d'une facture papier, « Je n'ai pas ce document », réponse envoyée.
+Répondre · vide
+Nouvel écran N15.3-repondre
+Fenêtre « Répondre » avant toute saisie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Répondre · contrôle des fichiers
+Nouvel écran N15.3-repondre-controle
+Fenêtre « Répondre » : PDF dangereux, antivirus, contrôle indisponible. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Répondre · réponse envoyée
+Nouvel écran N15.3-repondre-envoyee
+Fenêtre « Répondre » une fois la réponse envoyée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Répondre · fichiers joints
+Nouvel écran N15.3-repondre-fichiers
+Fenêtre « Répondre » avec une réponse et deux fichiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Répondre · photos d'une facture papier
+Nouvel écran N15.3-repondre-photos
+Fenêtre « Répondre » avec trois photos d'une facture papier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Répondre · fichiers refusés
+Nouvel écran N15.3-repondre-refus-fichiers
+Fenêtre « Répondre » avec un fichier trop lourd, un type refusé et trop de fichiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Répondre · je n'ai pas ce document
+Nouvel écran N15.3-repondre-sans-document
+Fenêtre « Répondre » avec « Je n'ai pas ce document » et son mot. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N15.4 · « Mon expert-comptable » — Société sans cabinet lié : À faire, Messages, Documents, anciens échanges, rattachement.
+Mon expert-comptable · Anciens échanges
+Nouvel écran N15.4-anciens-echanges
+Anciens échanges d'une déclaration retirée, en lecture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À faire (089) Ouvrir la page depart-N15.4-anciens-echanges
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Mon expert-comptable · À faire
+Nouvel écran N15.4-mon-expert-comptable-a-faire
+Écran « À faire » de « Mon expert-comptable ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À faire (089) Ouvrir la page depart-N15.4-mon-expert-comptable-a-faire
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Mon expert-comptable · Documents
+Nouvel écran N15.4-mon-expert-comptable-documents
+Écran « Documents » de « Mon expert-comptable ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À faire (089) Ouvrir la page depart-N15.4-mon-expert-comptable-documents
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Mon expert-comptable · Messages
+Nouvel écran N15.4-mon-expert-comptable-messages
+Écran « Messages » de « Mon expert-comptable ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À faire (089) Ouvrir la page depart-N15.4-mon-expert-comptable-messages
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Mon expert-comptable · Rattachement au cabinet
+Nouvel écran N15.4-rattachement-au-cabinet
+Après le rattachement à un cabinet : les anciens échanges restent en lecture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · À faire (089) Ouvrir la page depart-N15.4-rattachement-au-cabinet
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+N15.5 · « Questions de votre comptable » — Panneau de l'établissement : liste filtrée, fiche de la pièce, réponse, lien terminé.
+Facture d'achat ACH-MTR-2027-000088
+Nouvel écran N15.5-fiche-de-la-piece
+Fiche d'une pièce avec la question de votre comptable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Factures d'achat de l'établissement (018) Ouvrir la page depart-N15.5-fiche-de-la-piece
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Facture d'achat ACH-MTR-2027-000088 · lien terminé
+Nouvel écran N15.5-fiche-lien-termine
+Fiche d'une pièce dont le comptable ne suit plus le dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Factures d'achat de l'établissement (018) Ouvrir la page depart-N15.5-fiche-lien-termine
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Facture d'achat ACH-MTR-2027-000088 · répondue
+Nouvel écran N15.5-fiche-repondue
+Fiche d'une pièce dont la question est répondue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Factures d'achat de l'établissement (018) Ouvrir la page depart-N15.5-fiche-repondue
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Questions de votre comptable
+Nouvel écran N15.5-questions-de-votre-comptable
+Liste filtrée des pièces en question, où mène la ligne de l'« À faire ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Factures d'achat de l'établissement (018) Ouvrir la page depart-N15.5-questions-de-votre-comptable
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px
+Répondre à votre comptable
+Nouvel écran N15.5-repondre
+Fenêtre « Répondre » ouverte depuis la fiche d'une pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est · Factures d'achat de l'établissement (018) Ouvrir la page depart-N15.5-repondre
+Clair · 1 440 px (image de la galerie, avec la bande de démonstration)
+Clair · 390 px

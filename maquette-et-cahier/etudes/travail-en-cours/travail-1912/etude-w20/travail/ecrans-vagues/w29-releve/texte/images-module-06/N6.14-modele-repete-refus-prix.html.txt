@@ -1,0 +1,38 @@
+Modèle répété
+Annotation de maquette · ne se code pas
+Nouvel écran · création et fiche du modèle répété de SAS Nettoyage Pro Est ; état “refus” ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf
+Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « refus » ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176) ; à 390 px : formulaire en une colonne (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+Changé · en-tête et menu de A. Morin, vendeur de Paris 11e · Oberkampf : avatar « AM », « Vendeur de l'établissement », sélecteur « PA » « Paris 11e · Oberkampf » (m01.js l. 128 ; donnees-fixes-des-images.md l. 156) (seulement dans cet état) (ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156)
+Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « Seul un compte autorisé à accorder des remises peut fixer ce prix. » (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+P PILIQI Établissement
+Rechercher Ctrl K
+AM A. Morin Vendeur de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Modèles répétés
+Nouveau modèle
+Nouveau modèle
+Modèle
+Client *
+SAS Nettoyage Pro Est
+Service ou produit *
+Entretien de la flotte de téléphones (forfait mensuel)
+Prix TTC de la ligne
+[CHAMP 80,00]
+Seul un compte autorisé à accorder des remises peut fixer ce prix.
+Rythme
+Mensuel
+Trimestriel
+Semestriel
+Annuel
+Jour du mois
+Le 3
+Annuler Créer le modèle

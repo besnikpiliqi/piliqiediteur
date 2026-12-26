@@ -1,0 +1,84 @@
+E-reporting du 02/12/2027
+Annotation de maquette · ne se code pas
+Correction proposée · F9.2 · Sur la fiche d'une journée d'e-reporting, « Encaissements des prestations de services » : un seul total (561,60 €) ; la proposition donne une ligne par taux, le taux et le montant encaissé, comme l'annexe II (242 nonies P) le demande. Aujourd'hui : un seul total, sans taux : 561,60 €. Proposé : une ligne par taux, le taux, le montant encaissé TTC et la TVA comprise : 20 % : 561,60 € dont 93,60 € de TVA. Le calcul au prorata reste celui de S144 de CONTRADICTIONS.md.
+D5 · cahier 4, R86 · paiements : le statut « Encaissée » part à chaque paiement de services avec son montant par taux et sa date d'encaissement effectif ; les paiements des particuliers se déclarent par jour et par taux.
+Changé · Numéro de ticket Z sur six chiffres, comme tous les numéros de documents : « Z-MTR-2027-0258 » devient « Z-MTR-2027-000258 » (seule la forme change ; les lignes de bande qui l'écrivent sur quatre chiffres ne valent plus) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; caisse-et-clotures.md l. 47 ; donnees-fixes-des-images.md l. 112).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+02/12/2027
+E-reporting du 02/12/2027
+Journée
+Journée
+02/12/2027
+Numéro
+ER-MTR-2027-0051
+Statut
+Aperçu, non transmis
+Aperçu de l'e-reporting (non transmis)
+Totaux journaliers
+Date
+Catégorie
+Taux
+Base HT
+TVA
+Motif
+02/12/2027
+TLB1
+20 %
+1 966,48 €
+393,33 €
+—
+02/12/2027
+TPS1
+20 %
+248,26 €
+49,64 €
+—
+Total déclaré
+2 214,74 € HT · 442,97 € de TVA
+Contrôle
+Égal aux ventes aux particuliers de la clôture Z-MTR-2027-000258, moins leurs avoirs
+Encaissements des prestations de services
+Taux
+Encaissé TTC
+dont TVA
+20 %
+561,60 €
+93,60 €

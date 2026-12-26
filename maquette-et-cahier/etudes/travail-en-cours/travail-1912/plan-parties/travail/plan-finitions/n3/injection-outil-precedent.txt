@@ -1,0 +1,5 @@
+1 partie(s) ; 0 problème(s) ; 0 avis ; porte seule, rien d’assemblé
+commun/tables-de-la-base : 0 problème(s) ; 0 avis ; règles au commit : 84734c3d ; taille assemblée : 29262 (cible 34500, limite 40000)
+annexes : tables-de-la-base.donnees-2.md 32633, tables-de-la-base.donnees-3.md 29798, tables-de-la-base.donnees.md 33861
+citations : id 104
+

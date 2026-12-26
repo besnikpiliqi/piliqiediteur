@@ -1,0 +1,87 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Ajout · E8.3 · Sur « Créer Facture » d'un établissement « Hébergement » : « Ajouter une nuitée » ouvre la fenêtre « Séjour » (N8.2), la section « Séjour » reprend l'hébergement, les dates, les personnes et les exonérés, la ligne « Taxe de séjour » (5,94 €, hors TVA) s'ajoute aux lignes ; nuitée de 330,00 € TTC à 10 %.
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d'hébergement.
+D2 · cahier 4, R75 · état de la taxe de séjour et reversement : l'état de chaque période reprend la liste de L. 2333-34, III ; la taxe compte dans la période de la date du document qui la porte ; un état établi ne change plus ; le reversement se note ; une taxe collectée par une plateforme reste hors du montant à reverser ; un départ sans paiement se signale au maire sous huit jours.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Mme Sophie Le Goff
+Échéance
+Total HT 300,00 € · TVA 30,00 € · Taxe de séjour 5,94 € (hors TVA) · Total TTC à payer 335,94 €
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP Nuitée · Hôtel du Golfe] NUIT-GOLFE
+Quantité * [CHAMP 3]
+PU HT [CHAMP 100.00]
+PU TTC * [CHAMP 110.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Taxe de séjour
+Ligne calculée [CHAMP Taxe de séjour · hors TVA]
+Montant [CHAMP 5,94 €]
+Ajouter un produit
+Ajouter un service
+Ajouter une nuitée
+Totaux
+Total HT 300,00 € · TVA 30,00 € · Total TTC 330,00 €
+Séjour
+Hébergement
+Hôtel du Golfe
+Personnes [CHAMP 3]
+Arrivée [CHAMP 03/12/2027]
+Départ [CHAMP 06/12/2027]
+Exonérés et non assujettis [CHAMP 1 mineur]
+Créer
+Créer & Ajouter un autre
+Annuler

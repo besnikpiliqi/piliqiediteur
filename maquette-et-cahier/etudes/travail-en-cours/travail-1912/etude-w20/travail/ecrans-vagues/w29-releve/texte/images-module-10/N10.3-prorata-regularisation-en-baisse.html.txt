@@ -1,0 +1,66 @@
+TVA
+Annotation de maquette · ne se code pas
+Nouveau · N10.3 · Si le prorata définitif de 2027 était de 91 % (celui en vigueur étant de 92 %), les écarts seraient négatifs : − 3,29 € au total, à rendre en ligne 15 de la CA3 (3 €).
+D2 · cahier 4, R91 · avoirs, contre-passations, avoirs fournisseur et retards : jamais un montant négatif sur une ligne ; chaque correction va sur sa ligne de régularisation (5B, 15, 21), avec sa mention dans le cadre de correspondance.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · Numéro de la facture d'honoraires de novembre de SAS Mobile Express : « CE-2027-11-0641 » → « FAC-CAB-2027-000293 », partout sur la page (charge « Pièce du 18/11/2027 », liste des factures d'achat, régularisations du prorata) : la facture de Cabinet Exemple · Lyon 2e prend le numéro suivant de sa série « FAC » ; montants inchangés (1 320,00 € TTC, 220,00 € de TVA) (documents-de-vente.md l. 27, l. 28 et l. 33 ; production-comptable-du-cabinet.md l. 28 ; donnees-fixes-des-images.md l. 88 (QM48, option a) ; donnees-fixes-des-images.md l. 120).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Assurances Assurance Commerce Plus Pièce ACP-2027-11-ME TVA 68,00 € 62,56 € 61,88 € − 0,68 € » → (l'assurance n'a pas de TVA (F4.12 : 410,00 €, TVA 0,00 €) : sa ligne ne se régularise pas au prorata) (charges-et-tva.md l. 133 ; CGI, art. 261 C, 2° ; QM129 a ; QM195 a)
+Changé · « Total des régularisations − 3,29 € » → « Total des régularisations − 2,61 € » (électricité 0,41 € et honoraires 2,20 € ; la ligne de la CA3 reste à 3 €) (charges-et-tva.md l. 133 ; CGI, art. 261 C, 2° ; QM129 a ; QM195 a)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+TVA
+SAS Mobile Express · CA3 mensuelle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable.
+Prorata définitif de 2027
+Ventes ouvrant droit à déduction 1 243 000,00 €
+Toutes les ventes 1 367 000,00 €
+Prorata, arrondi par excès au centième 91 %
+État À confirmer
+Confirmer le prorata définitif Corriger avec un motif Télécharger le détail
+Régularisations de 2027
+Ligne mixte
+TVA déjà déduite
+TVA au prorata définitif
+Écart
+Électricité · Montreuil · Croix-de-Chavaux
+Pièce EL-11-MTR · TVA 41,00 €
+37,72 €
+37,31 €
+− 0,41 €
+Honoraires · Cabinet Exemple
+Pièce FAC-CAB-2027-000293 · TVA 220,00 €
+202,40 €
+200,20 €
+− 2,20 €
+Total des régularisations − 2,61 €
+Ligne de la CA3 15 · 3 €
+Un écart négatif va en ligne 15 de la CA3 : la TVA déduite en trop se rend.

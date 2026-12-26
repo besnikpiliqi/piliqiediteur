@@ -1,0 +1,125 @@
+Facture électronique
+Annotation de maquette · ne se code pas
+C9.3, recommandation appliquée (a) : la société connectée après sa date d'obligation rattrape aussi les périodes d'e-reporting dues depuis cette date (01/09/2027), rien avant. (règle : facture-electronique.md : une société connectée après la date de son obligation rattrape les périodes d'e-reporting dues depuis cette date, et rien avant ; « Tout rattraper » les transmet ; décision de Claude, option recommandée, 13/12/2026.)
+Q9.1 , recommandation appliquée (a) : une facture à une entreprise assujettie s'émet même quand la société, obligée, n'est pas connectée, après l'alerte « Votre société doit émettre ses factures par une plateforme agréée depuis le JJ/MM/AAAA. Cette facture ne partira qu'après la connexion de la société. » ; elle entre dans l'« À faire » et dans l'onglet « À rattraper », d'où elle se transmet dès la connexion (règle : facture-electronique.md ).
+Q9.5 , recommandation appliquée (a) : une page « Facture électronique » de l'espace de la société, avec quatre onglets : « Plateforme », « À attribuer », « E-reporting » et « À rattraper » ; chaque onglet suit la garde de son geste : « Plateforme » et « À attribuer » pour le propriétaire et les administrateurs autorisés, « E-reporting » pour qui voit la TVA de la société, « À rattraper » pour qui suit la plateforme agréée (règle : facture-electronique.md ).
+Nouveau · C9.3 · L'onglet « À rattraper » d'une société connectée le 30/09/2027, après sa date d'obligation (01/09/2027) : en plus des factures émises avant la connexion, les périodes d'e-reporting dues depuis le 01/09/2027 (trois décades de transactions et le mois de paiements de septembre 2027), « En retard », avec « Transmettre » par ligne ; les montants de septembre sont fictifs, la maquette n'a pas de ventes avant octobre.
+D1 · cahier 4, R82 · e-reporting : chaque journée close se dépose à la plateforme avec le régime de TVA daté de la société ; les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime (réel normal mensuel : transactions par décade, paiements par mois) ; une journée close après la transmission de sa période fait rectifier toute la période ; la période, son total, son échéance, son état et le motif d'un rejet ne se lisent que dans l'espace de la société.
+D2 · cahier 4, R83 · date de l'obligation : 01/09/2026 pour une grande entreprise ou une ETI, 01/09/2027 pour une PME ou une microentreprise, d'après la taille déclarée ; les factures émises avant la connexion se transmettent par un bouton ; une société connectée après la date de son obligation rattrape aussi les périodes d'e-reporting dues depuis cette date, et rien avant (« Tout rattraper ») ; les sanctions se disent, PILIQI n'en calcule aucune (règle : facture-electronique.md ).
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Données fixes · « FAC-RRN-2027-000124 SCI Les Lilas 17/09/2027 » → « FAC-RRN-2027-000124 SCI Les Lilas 14/09/2027 » (avant FAC-RRN-2027-000131 du 15/09/2027 ; l'erreur d'ordre de E8.4-fiche-facture-chantier vient de cette date et part avec elle) (documents-de-vente.md l. 27 ; donnees-fixes-des-images.md l. 167).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Facture électronique
+Plateforme À attribuer E-reporting À rattraper
+Factures émises avant la connexion
+Factures à transmettre 5
+TTC de ces factures 7 379,00 €
+Émises du 08/09/2027 au 27/09/2027
+Tout transmettre
+i
+Une facture qui n'est pas émise sous forme électronique coûte 50 € par facture, au plus 15 000 € par année civile ; une transmission manquée de données de transaction ou de paiement, 500 €, chacune au plus 15 000 € par année civile ; la réception d'une facture électronique, une mise en demeure de trois mois, puis 500 €, puis 1 000 € après chaque nouveau délai de trois mois. Aucune de ces amendes pour une première infraction réparée d'elle-même ou dans les trente jours d'une première demande. PILIQI ne calcule aucune amende.
+Établissement
+Facture
+Émise le
+TTC
+État
+Montreuil · Croix-de-Chavaux
+FAC-MTR-2027-000384 SAS Nettoyage Pro Est
+08/09/2027
+1 184,40 €
+Non transmise émise avant la connexion
+Transmettre
+Montreuil · Croix-de-Chavaux
+FAC-MTR-2027-000385 Opérateur Mobile Exemple
+15/09/2027
+842,00 €
+Non transmise émise avant la connexion
+Transmettre
+Montreuil · Croix-de-Chavaux
+FAC-MTR-2027-000386 Éco-organisme (bonus réparation)
+27/09/2027
+312,60 €
+Non transmise émise avant la connexion
+Transmettre
+Lyon · Presqu'île
+FAC-LYP-2027-000042 SAS Cabinet Girard
+21/09/2027
+480,00 €
+Non transmise émise avant la connexion
+Transmettre
+Rennes · Rénovation
+FAC-RRN-2027-000124 SCI Les Lilas
+14/09/2027
+4 560,00 €
+Non transmise émise avant la connexion
+Transmettre
+Les factures émises avant la connexion se transmettent par ce bouton ; les périodes d'e-reporting dues depuis la date de l'obligation se rattrapent dans la carte suivante, rien avant cette date.
+Périodes d'e-reporting dues depuis la date de l'obligation
+Périodes à rattraper 4
+Depuis 01/09/2027
+Dernière échéance 10/10/2027
+Tout rattraper
+i
+Une facture qui n'est pas émise sous forme électronique coûte 50 € par facture, au plus 15 000 € par année civile ; une transmission manquée de données de transaction ou de paiement, 500 €, chacune au plus 15 000 € par année civile ; la réception d'une facture électronique, une mise en demeure de trois mois, puis 500 €, puis 1 000 € après chaque nouveau délai de trois mois. Aucune de ces amendes pour une première infraction réparée d'elle-même ou dans les trente jours d'une première demande. PILIQI ne calcule aucune amende.
+Période
+Ce qu'elle transmet
+Échéance
+Montant
+État
+01/09/2027 au 10/09/2027
+Transactions
+20/09/2027
+31 050,60 € HT · 6 210,12 € TVA
+En retard avant la connexion
+Transmettre
+11/09/2027 au 20/09/2027
+Transactions
+30/09/2027
+32 884,00 € HT · 6 576,80 € TVA
+En retard avant la connexion
+Transmettre
+21/09/2027 au 30/09/2027
+Transactions
+10/10/2027
+34 117,90 € HT · 6 823,58 € TVA
+En retard avant la connexion
+Transmettre
+01/09/2027 au 30/09/2027
+Paiements
+10/10/2027
+51 184,80 € TTC · 8 530,80 € TVA
+En retard avant la connexion
+Transmettre
+E-reporting des périodes dues depuis le 01/09/2027 en retard : transmettez-les au plus vite ; la première infraction réparée vite n'est pas sanctionnée.

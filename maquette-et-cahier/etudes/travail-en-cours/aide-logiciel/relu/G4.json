@@ -1,0 +1,2243 @@
+[
+ {
+  "id": "retenues-encaisser",
+  "partie": "etablissement/retenues-a-encaisser",
+  "q": "À quoi sert « Retenues à encaisser » ?",
+  "r": [
+   "La page « Retenues à encaisser » liste les retenues de garantie de vos situations de travaux. La retenue est la part du prix, 5 % au plus, que le client vous paie plus tard.",
+   "Pour chacune, vous voyez le chantier, la facture, le montant, l’échéance et l’état : « Échue », « Pas encore due », « Opposition », « Consignée » ou « Caution »."
+  ],
+  "pas": [],
+  "mots": [
+   "solde travaux",
+   "garantie chantier",
+   "argent bloqué",
+   "suivi",
+   "impayé",
+   "cinq pour cent"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL75",
+   "HCL76",
+   "PAI78"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quand-reclamer-retenue-garantie",
+  "partie": "etablissement/retenues-a-encaisser",
+  "q": "Quand puis-je réclamer une retenue de garantie ?",
+  "r": [
+   "Vous la réclamez un an après la réception des travaux, jamais avant. Notez la réception sur le chantier, avec « Noter la réception », pour fixer l’échéance. Pour l’encaisser, il vous faut l’autorisation « Enregistrer un encaissement »."
+  ],
+  "pas": [
+   "Quand le paiement arrive, ouvrez « Retenues à encaisser » et cliquez sur « Encaisser ».",
+   "Indiquez la date et le mode de paiement, puis « Enregistrer l’encaissement »."
+  ],
+  "mots": [
+   "délai",
+   "douze mois",
+   "fin de chantier",
+   "solde",
+   "relance"
+  ],
+  "gestes": [
+   "Encaisser",
+   "Enregistrer l’encaissement"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL69",
+   "HCL98",
+   "PAI78"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-soppose-payer-retenue",
+  "partie": "etablissement/retenues-a-encaisser",
+  "q": "Mon client s’oppose à payer la retenue : que faire ?",
+  "r": [
+   "Notez son opposition : la retenue n’est plus à encaisser tant qu’elle n’est pas levée. Elle porte sur des travaux mal ou non exécutés et doit vous être notifiée avant l’échéance."
+  ],
+  "pas": [
+   "Sur la fiche du chantier, cliquez sur « Noter une opposition ».",
+   "Saisissez la date de notification et le motif, et joignez la lettre.",
+   "Quand le désaccord est réglé, cliquez sur « Lever l’opposition »."
+  ],
+  "mots": [
+   "litige",
+   "malfaçon",
+   "contestation",
+   "réserves",
+   "refus de payer",
+   "courrier"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL99",
+   "PAI80"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-retenue-caution-consignee",
+  "partie": "etablissement/retenues-a-encaisser",
+  "q": "Que faire d’une retenue sous caution ou consignée ?",
+  "r": [
+   "Avec une caution bancaire, rien n’est retenu : le client paie la facture sans retenue. Une retenue consignée est gardée par un tiers, le consignataire.",
+   "Quand il vous la verse, encaissez-la depuis « Retenues à encaisser », avec « Consignataire » comme payeur."
+  ],
+  "pas": [],
+  "mots": [
+   "banque",
+   "séquestre",
+   "garantie bancaire",
+   "notaire",
+   "argent bloqué"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL100",
+   "PAI80"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "attestations-dassurance",
+  "partie": "etablissement/attestations-d-assurance",
+  "q": "À quoi sert « Attestations d’assurance » ?",
+  "r": [
+   "La page « Attestations d’assurance » montre l’attestation d’assurance décennale qui couvre votre établissement : assureur, contrat, période, activités et zone couvertes.",
+   "PILIQI la joint aux devis et factures qui portent des travaux soumis à cette assurance. Elle se consulte ici ; pour en déposer une, demandez-le au propriétaire de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "chantier",
+   "garantie dix ans",
+   "document à joindre",
+   "preuve",
+   "maçon"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL92",
+   "HCL93"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "attestation-dassurance-expiree-passe",
+  "partie": "etablissement/attestations-d-assurance",
+  "q": "Mon attestation d’assurance est expirée : que se passe-t-il ?",
+  "r": [
+   "Les devis et factures portant une ligne « Travaux soumis à l’assurance décennale » ne s’émettent et ne s’envoient plus s’il n’existe aucune attestation valable à la date concernée : celle du devis, l’ouverture du chantier ou la date de la prestation.",
+   "Demandez au propriétaire de la société de déposer la nouvelle. « À faire » vous prévient dans les 30 jours qui précèdent la fin."
+  ],
+  "pas": [],
+  "mots": [
+   "périmée",
+   "refus",
+   "renouveler",
+   "facture bloquée",
+   "devis bloqué",
+   "validité"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL95",
+   "TDB40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "contrat-location",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment faire un contrat de location ?",
+  "r": [
+   "Le contrat réunit le client, le bien, les dates, le prix, la périodicité des loyers et le dépôt prévu. PILIQI lui donne un numéro à la signature."
+  ],
+  "pas": [
+   "Ouvrez « Contrats de location », puis « Nouveau contrat ».",
+   "Remplissez le formulaire, puis « Enregistrer le brouillon ».",
+   "Envoyez-le par lien (fonction « Devis en ligne ») ou imprimez-le pour le faire signer."
+  ],
+  "mots": [
+   "bail",
+   "louer du matériel",
+   "caution",
+   "loueur",
+   "véhicule"
+  ],
+  "gestes": [
+   "Enregistrer le brouillon"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL113",
+   "HCL114",
+   "AFO21",
+   "ACT33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "encaisser-rendre-depot-garantie",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment encaisser puis rendre un dépôt de garantie ?",
+  "r": [
+   "Le dépôt se reçoit et se rend depuis la fiche du contrat ; il n’est pas une vente. Il vous faut l’autorisation « Enregistrer un encaissement ». Une empreinte de carte ne s’enregistre pas."
+  ],
+  "pas": [
+   "Cliquez sur « Recevoir le dépôt ».",
+   "Saisissez le montant et le mode, puis « Recevoir ».",
+   "Au retour du bien, cliquez sur « Rendre ».",
+   "Saisissez le montant à rendre, puis « Rendre »."
+  ],
+  "mots": [
+   "caution",
+   "arrhes",
+   "restitution",
+   "remboursement",
+   "garantie locative"
+  ],
+  "gestes": [
+   "Recevoir",
+   "Rendre"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL102",
+   "HCL110",
+   "PAI82",
+   "PAI83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "lobjet-loue-revient-abime-garder",
+  "partie": "etablissement/contrats-de-location",
+  "q": "L’objet loué revient abîmé : comment garder une partie du dépôt ?",
+  "r": [
+   "Utilisez « Garder une part » sur la fiche du contrat : selon le motif choisi, la somme règle une facture restée due ou couvre un dommage, avec sa pièce. La part gardée ne dépasse jamais ce qui reste du dépôt. Il vous faut l’autorisation « Enregistrer un encaissement »."
+  ],
+  "pas": [
+   "Cliquez sur « Garder une part ».",
+   "Choisissez le « Motif » et saisissez le montant gardé.",
+   "Cliquez sur « Garder », puis rendez le reste avec « Rendre »."
+  ],
+  "mots": [
+   "dégâts",
+   "casse",
+   "rayure",
+   "retenir la caution",
+   "perte",
+   "réparation"
+  ],
+  "gestes": [
+   "Garder",
+   "Rendre"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL102",
+   "HCL103",
+   "PAI84",
+   "PAI86",
+   "PAI87"
+  ],
+  "doute": "Règles HCL103 et PAI85 : un dommage est une indemnité sans TVA ; l’écran propose « Remise en état du bien loué » avec une facture avec TVA."
+ },
+ {
+  "id": "facturer-loyers",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment facturer les loyers ?",
+  "r": [
+   "À chaque échéance, PILIQI prépare la facture du loyer en brouillon. Aucune ne s’émet toute seule : c’est vous qui l’émettez, puis vous l’envoyez au client comme toute facture."
+  ],
+  "pas": [
+   "Ouvrez « Contrats de location », puis « À émettre ».",
+   "Vérifiez les factures et cochez-les : une fois émises, elles ne changent plus.",
+   "Cliquez sur « Émettre la sélection »."
+  ],
+  "mots": [
+   "mensualité",
+   "échéancier",
+   "quittance",
+   "abonnement",
+   "facturation récurrente"
+  ],
+  "gestes": [
+   "Émettre la sélection (1)"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL115",
+   "DOC16"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "finir-contrat-location",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment finir un contrat de location ?",
+  "r": [
+   "Cliquez sur « Clore le contrat » sur sa fiche, puis réglez le dépôt : rendez-le, ou gardez-en une part avec son motif. Tant que ce n’est pas fait, « À faire » signale un dépôt à rendre."
+  ],
+  "pas": [],
+  "mots": [
+   "terminer",
+   "résilier",
+   "fin de location",
+   "restitution",
+   "arrêter les loyers"
+  ],
+  "gestes": [
+   "Clore le contrat"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL113",
+   "TDB41",
+   "PAI84"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "signer-contrat-location",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment faire signer un contrat de location ?",
+  "r": [
+   "Deux façons : sur papier, ou en ligne. L’envoi par lien demande la fonction « Devis en ligne » ; l’acceptation en ligne du client vaut signature."
+  ],
+  "pas": [
+   "Pour le lien, ouvrez le brouillon et cliquez sur « Envoyer ».",
+   "Sur papier, imprimez « Contrat (PDF) » et faites-le signer.",
+   "Cliquez ensuite sur « Noter la signature sur papier ».",
+   "Saisissez la date, puis « Noter la signature »."
+  ],
+  "mots": [
+   "signature électronique",
+   "accord du client",
+   "paraphe",
+   "validation",
+   "à distance"
+  ],
+  "gestes": [
+   "Envoyer",
+   "Noter la signature"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL113",
+   "HCL114",
+   "AFO21"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-vendeur",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Comment ajouter un vendeur ?",
+  "r": [
+   "Vous créez son compte dans « Équipe de l’établissement ». Seuls le propriétaire et le responsable créent les vendeurs. PILIQI lui attribue un identifiant de connexion à 8 chiffres, qui ne change jamais.",
+   "Il n’a pas besoin d’adresse e-mail : il se connecte avec cet identifiant et son mot de passe. Ses ventes portent son nom."
+  ],
+  "pas": [
+   "Ouvrez « Équipe de l’établissement », puis « Créer un compte ».",
+   "Saisissez son « Nom complet » et choisissez le rôle « Vendeur ».",
+   "Cliquez sur « Créer le compte ».",
+   "Pour sa première connexion, il lui faut un poste reconnu de l’établissement : il y choisit son mot de passe."
+  ],
+  "mots": [
+   "salarié",
+   "employé",
+   "nouvel utilisateur",
+   "recruter",
+   "accès",
+   "caissier",
+   "e-mail",
+   "identifiant"
+  ],
+  "gestes": [
+   "Créer le compte"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ53",
+   "CNX15",
+   "CNX21",
+   "CNX74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-peut-compte",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Comment changer ce que peut faire un compte ?",
+  "r": [
+   "Ses autorisations se cochent une à une. Le rôle ne fait que les précocher au départ ; « Revenir au modèle » remet les cases du rôle."
+  ],
+  "pas": [
+   "Ouvrez « Équipe de l’établissement » et le compte concerné.",
+   "Cliquez sur « Rôle et autorisations ».",
+   "Cochez ou décochez les cases.",
+   "Cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "droits",
+   "permissions",
+   "limiter",
+   "interdire",
+   "ajouter un accès"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "vendeur-oublie-mot-passe",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Un vendeur a oublié son mot de passe : que faire ?",
+  "r": [
+   "Redonnez-lui l’accès : la personne, à côté de vous, tape elle-même son nouveau mot de passe sur votre écran. Ses sessions ouvertes se ferment. Le propriétaire et le responsable peuvent le faire pour un vendeur."
+  ],
+  "pas": [
+   "Ouvrez « Équipe de l’établissement » et son compte.",
+   "Cliquez sur « Redonner l’accès ».",
+   "Indiquez qu’il est là, laissez-le taper son nouveau mot de passe, puis confirmez avec « Redonner l’accès »."
+  ],
+  "mots": [
+   "mdp",
+   "perdu",
+   "réinitialiser",
+   "bloqué",
+   "connexion impossible"
+  ],
+  "gestes": [
+   "Redonner l’accès"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX80",
+   "CNX81",
+   "CNX82"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suspendre-compte-retirer",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Comment suspendre un compte ou le retirer ?",
+  "r": [
+   "« Suspendre » bloque la connexion jusqu’à « Réactiver » ; le compte garde son rôle et son historique. « Retirer de l’établissement » ou « Retirer de la société » le sort de l’équipe : il ne se connecte plus. Dans les deux cas, ses sessions se ferment aussitôt.",
+   "Un compte suspendu ou retiré par le propriétaire ne revient que par lui."
+  ],
+  "pas": [],
+  "mots": [
+   "départ",
+   "démission",
+   "licenciement",
+   "congé",
+   "désactiver",
+   "employé parti",
+   "supprimer un vendeur",
+   "enlever un compte",
+   "effacer un compte"
+  ],
+  "gestes": [
+   "Suspendre",
+   "Réactiver",
+   "Retirer de l’établissement",
+   "Retirer de la société"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ75",
+   "CEQ86"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "nommer-responsable",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Comment nommer un responsable ?",
+  "r": [
+   "Le propriétaire, ou un administrateur qu’il y autorise, nomme le responsable. La personne garde son compte, son identifiant et son historique. Elle a alors tous les droits dans l’établissement, hors le téléchargement des documents par période, les graphiques et l’ajout des charges, que seul le propriétaire lui coche."
+  ],
+  "pas": [
+   "Ouvrez « Équipe de l’établissement » et le compte.",
+   "Cliquez sur « Nommer responsable »."
+  ],
+  "mots": [
+   "chef",
+   "gérant",
+   "manager",
+   "promouvoir",
+   "adjoint"
+  ],
+  "gestes": [
+   "Nommer responsable"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ49",
+   "CEQ50",
+   "CEQ52"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "bouton-manque-vendeur-pourquoi",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Un bouton manque à un vendeur : pourquoi ?",
+  "r": [
+   "Un bouton ne s’affiche que si le geste est permis. Le plus souvent, l’autorisation n’est pas cochée dans « Rôle et autorisations ».",
+   "Il peut aussi manquer parce que l’activité n’est pas cochée pour l’établissement, ou que la fonction n’est pas prise : demandez alors au propriétaire de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "disparu",
+   "grisé",
+   "introuvable",
+   "accès refusé",
+   "menu incomplet"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR80",
+   "ECR70",
+   "AFO30",
+   "CEQ55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "voit-vendeur-piliqi",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Que voit un vendeur dans PILIQI ?",
+  "r": [
+   "Un vendeur voit seulement les pages permises par ses autorisations. Il ne voit et n’encaisse que ses propres factures, sauf avec l’autorisation « Voir celles de toute l’équipe ».",
+   "Les graphiques du tableau de bord ne se montrent jamais à un vendeur, même s’il voit les ventes de toute l’équipe."
+  ],
+  "pas": [],
+  "mots": [
+   "droits",
+   "menu",
+   "confidentialité",
+   "chiffre d’affaires",
+   "collègues",
+   "graphiques"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TDB14",
+   "ECR70",
+   "CEQ54",
+   "CEQ55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "poste-reconnu",
+  "partie": "etablissement/postes-reconnus",
+  "q": "À quoi sert un poste reconnu ?",
+  "r": [
+   "Un poste reconnu est un ordinateur ou une tablette de l’établissement que PILIQI connaît. Un compte qui n’a pas encore choisi son mot de passe ne s’ouvre que sur un tel poste.",
+   "On s’y connecte à chaque fois : « Rester connecté » n’y est pas proposé."
+  ],
+  "pas": [],
+  "mots": [
+   "ordinateur de caisse",
+   "appareil partagé",
+   "matériel",
+   "première connexion",
+   "comptoir"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CNX30",
+   "CNX74",
+   "CNX47"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "reconnaitre-ordinateur-tablette",
+  "partie": "etablissement/postes-reconnus",
+  "q": "Comment reconnaître un ordinateur ou une tablette ?",
+  "r": [
+   "Faites-le depuis l’appareil lui-même, qui doit appartenir à l’établissement, jamais un appareil personnel ou public. C’est possible pour le propriétaire, le responsable ou un administrateur autorisé."
+  ],
+  "pas": [
+   "Ouvrez « Postes reconnus » sur cet appareil.",
+   "Cliquez sur « Reconnaître ce navigateur ».",
+   "Donnez un « Nom du poste », puis « Reconnaître »."
+  ],
+  "mots": [
+   "ajouter un appareil",
+   "enregistrer",
+   "caisse",
+   "PC",
+   "installer"
+  ],
+  "gestes": [
+   "Reconnaître ce navigateur"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX76",
+   "CNX78"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "retirer-poste-perdu-vole",
+  "partie": "etablissement/postes-reconnus",
+  "q": "Comment retirer un poste perdu ou volé ?",
+  "r": [
+   "Retirez-le aussitôt dans « Postes reconnus » : les sessions ouvertes depuis ce poste se ferment, sauf la vôtre. C’est toujours permis, même en lecture seule."
+  ],
+  "pas": [
+   "Ouvrez « Postes reconnus ».",
+   "Sur la ligne du poste, cliquez sur « Retirer ».",
+   "Confirmez avec « Confirmer »."
+  ],
+  "mots": [
+   "cambriolage",
+   "tablette disparue",
+   "supprimer",
+   "bloquer",
+   "sécurité"
+  ],
+  "gestes": [
+   "Retirer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX76",
+   "CNX77",
+   "CNX78"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-piliqi-refuse-connexion-poste",
+  "partie": "etablissement/postes-reconnus",
+  "q": "Pourquoi PILIQI refuse-t-il la connexion sur ce poste ?",
+  "r": [
+   "Si PILIQI demande un poste reconnu, c’est que le compte n’a pas encore choisi son mot de passe et que l’appareil n’est pas, ou plus, reconnu. Il est oublié après effacement des données du navigateur, ou après 13 mois sans connexion.",
+   "Faites reconnaître l’appareil, puis connectez-vous et choisissez votre mot de passe."
+  ],
+  "pas": [],
+  "mots": [
+   "bloqué",
+   "première fois",
+   "identifiant",
+   "navigateur vidé",
+   "impossible d’entrer"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CNX74",
+   "CNX75"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "telecharger-documents",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Comment télécharger mes documents d’une période ?",
+  "r": [
+   "La page « Télécharger les documents » rassemble ventes, avoirs, achats, clôtures, encaissements et charges. Il vous faut l’autorisation « Télécharger les documents par période »."
+  ],
+  "pas": [
+   "Ouvrez « Télécharger les documents ».",
+   "Choisissez la période, avec « Du » et « Au », puis les types.",
+   "Cochez les documents, un par un ou avec « Tout sélectionner ».",
+   "Choisissez le format, puis « Télécharger ».",
+   "Une notification vous prévient quand le fichier est prêt : son lien vaut sept jours."
+  ],
+  "mots": [
+   "export",
+   "archive",
+   "factures du mois",
+   "trimestre",
+   "contrôle"
+  ],
+  "gestes": [
+   "Télécharger"
+  ],
+  "fonction": null,
+  "regles": [
+   "EAF55",
+   "EAF57",
+   "EAF72",
+   "CSE27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "sous-quels-formats-telecharger-documents",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Sous quels formats puis-je télécharger mes documents ?",
+  "r": [
+   "Deux formats : « PDF (ZIP) », les documents réunis dans un seul dossier compressé, ou « Récapitulatif (CSV) », la liste à ouvrir dans un tableur. Les fichiers comptables, dont le FEC, ne passent pas par cette page."
+  ],
+  "pas": [],
+  "mots": [
+   "Excel",
+   "archive",
+   "compatibilité",
+   "exporter",
+   "type de sortie"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "EAF55",
+   "EAF60"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fichier-preparation-retrouver",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Mon fichier est en préparation : où le retrouver ?",
+  "r": [
+   "Il est dans la liste de vos téléchargements, sur la même page. La liste se met à jour seule : l’état passe de « En préparation » à « Prêt ».",
+   "Une notification vous prévient aussi. Le fichier reste disponible 7 jours, pour vous seul."
+  ],
+  "pas": [],
+  "mots": [
+   "attente",
+   "long",
+   "où est passé",
+   "cloche",
+   "lien"
+  ],
+  "gestes": [
+   "Télécharger"
+  ],
+  "fonction": null,
+  "regles": [
+   "EAF55",
+   "EAF70",
+   "CSE27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "donner-documents-comptable-sil-nest",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Comment donner mes documents à mon comptable s’il n’est pas dans PILIQI ?",
+  "r": [
+   "Téléchargez-les vous-même, puis transmettez-les-lui. Il vous faut l’autorisation « Télécharger les documents par période ».",
+   "Les écritures comptables ne passent pas par cette page : demandez-les au propriétaire de la société."
+  ],
+  "pas": [
+   "Ouvrez « Télécharger les documents ».",
+   "Choisissez la période et les documents, puis « Télécharger ».",
+   "Une notification vous prévient quand le fichier est prêt : ouvrez-la, puis envoyez-lui le fichier."
+  ],
+  "mots": [
+   "expert-comptable",
+   "envoyer",
+   "pièces",
+   "cabinet",
+   "bilan"
+  ],
+  "gestes": [
+   "Télécharger"
+  ],
+  "fonction": null,
+  "regles": [
+   "AFO28",
+   "EAF60",
+   "EAF72"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-telechargement-plus-disponible",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Pourquoi mon téléchargement n’est plus disponible ?",
+  "r": [
+   "Soit ses 7 jours sont passés, soit vos droits ont changé depuis sa préparation : compte, autorisation ou accès. PILIQI les relit au moment du clic. Préparez un nouveau téléchargement ; s’il vous manque l’autorisation, demandez-la au propriétaire de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "expiré",
+   "lien mort",
+   "refus",
+   "périmé",
+   "erreur"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "EAF74",
+   "CSE27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-ne-pas-changer-regime",
+  "partie": "etablissement/la-societe",
+  "q": "Pourquoi ne puis-je pas changer le régime de TVA ici ?",
+  "r": [
+   "Cette page est en lecture seule. Le régime de TVA est un réglage commun à toute la société : seul le propriétaire, ou un administrateur qu’il y autorise, le change. Demandez-le au propriétaire de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "modifier",
+   "franchise",
+   "réel",
+   "taxe",
+   "bloqué",
+   "grisé"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC68",
+   "SOC69",
+   "INS74",
+   "CNX40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-ladresse-telephone-mail-imprimes",
+  "partie": "etablissement/la-societe",
+  "q": "Comment changer l’adresse, le téléphone ou l’e-mail imprimés sur mes documents ?",
+  "r": [
+   "Les coordonnées de contact se changent dans « Coordonnées », par le responsable de l’établissement ou un compte autorisé. Elles s’impriment sur les devis, factures et avoirs.",
+   "Le nom, l’adresse et le SIRET viennent du répertoire officiel des entreprises et ne se modifient pas là. En cas de déménagement, demandez au propriétaire de la société."
+  ],
+  "pas": [
+   "Ouvrez « Coordonnées ».",
+   "Modifiez l’e-mail ou le contact.",
+   "Cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "numéro",
+   "courriel",
+   "en-tête",
+   "pied de page",
+   "contact client",
+   "déménager"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC96",
+   "SOC46",
+   "CEQ50",
+   "SOC31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-nom",
+  "partie": "acces/profil",
+  "q": "Comment changer mon nom ?",
+  "r": [
+   "Vous le changez vous-même dans « Votre profil ». Ce nom paraît sur les documents que vous signez ; ceux déjà émis ne changent pas."
+  ],
+  "pas": [
+   "Ouvrez le menu du compte, puis « Votre profil ».",
+   "Modifiez le champ « Nom ».",
+   "Cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "prénom",
+   "mariage",
+   "identité",
+   "corriger",
+   "orthographe"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX53"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-email",
+  "partie": "acces/profil",
+  "q": "Comment changer mon adresse e-mail de connexion ?",
+  "r": [
+   "Seul le propriétaire a une adresse de connexion : les autres comptes se connectent avec leur identifiant. La nouvelle adresse ne vaut qu’après confirmation, et l’ancienne est prévenue."
+  ],
+  "pas": [
+   "Ouvrez « Votre profil », puis « Changer d’adresse ».",
+   "Saisissez la nouvelle adresse et votre mot de passe, puis « Envoyer le lien ».",
+   "Sous 24 heures, connecté, ouvrez le lien reçu et cliquez sur « Confirmer cette adresse ».",
+   "Lien non reçu ou erreur d’adresse ? « Renvoyer le lien » ou « Annuler le changement »."
+  ],
+  "mots": [
+   "courrier électronique",
+   "courriel",
+   "login",
+   "modifier",
+   "messagerie"
+  ],
+  "gestes": [
+   "Envoyer le lien",
+   "Confirmer cette adresse",
+   "Renvoyer le lien",
+   "Annuler le changement"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX21",
+   "CNX53",
+   "CNX54",
+   "CNX61"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-mot-passe",
+  "partie": "acces/profil",
+  "q": "Comment changer mon mot de passe ?",
+  "r": [
+   "Dans « Votre profil », avec votre mot de passe actuel. Le nouveau mêle au moins 8 caractères de trois sortes (majuscules, minuscules, chiffres, signes), ou compte au moins 15 caractères, sans contenir votre identifiant. Vos autres sessions se ferment."
+  ],
+  "pas": [
+   "Dans « Votre profil », cliquez sur « Changer le mot de passe ».",
+   "Saisissez votre mot de passe actuel, puis deux fois le nouveau.",
+   "Confirmez avec « Changer le mot de passe »."
+  ],
+  "mots": [
+   "mdp",
+   "modifier",
+   "sécurité",
+   "majuscule",
+   "renouveler"
+  ],
+  "gestes": [
+   "Changer le mot de passe"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX53",
+   "CNX62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "double-authentification",
+  "partie": "acces/profil",
+  "q": "Comment mettre en place la double authentification ?",
+  "r": [
+   "Vous la mettez en service dans « Votre profil ». Propriétaire et administrateurs : PILIQI la demande d’office à la première connexion ; « Me déconnecter » permet de sortir sans la faire."
+  ],
+  "pas": [
+   "Installez une application d’authentification sur votre téléphone.",
+   "Cliquez sur « Mettre en service » et donnez votre mot de passe.",
+   "Scannez le QR code, saisissez le code à six chiffres, puis « Activer ».",
+   "Gardez les dix codes de secours, montrés une seule fois, puis « Terminer »."
+  ],
+  "mots": [
+   "2FA",
+   "A2F",
+   "authentificateur",
+   "sécurité",
+   "validation en deux étapes"
+  ],
+  "gestes": [
+   "Activer",
+   "Terminer",
+   "Me déconnecter"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX33",
+   "CNX34",
+   "CNX36",
+   "CNX37"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "sont-codes-secours",
+  "partie": "acces/profil",
+  "q": "Que sont les codes de secours ?",
+  "r": [
+   "Dix codes à usage unique qui remplacent le code de votre téléphone s’il vous manque. Ils ne se montrent qu’une fois : gardez-les en lieu sûr. « Générer de nouveaux codes » en crée d’autres et annule les anciens."
+  ],
+  "pas": [
+   "Dans « Votre profil », cliquez sur « Générer de nouveaux codes ».",
+   "Saisissez votre mot de passe et un code, puis confirmez avec « Générer de nouveaux codes ».",
+   "Gardez les nouveaux codes, puis cliquez sur « Terminer » : ils ne servent qu’après ce clic."
+  ],
+  "mots": [
+   "backup",
+   "dépannage",
+   "imprimer",
+   "réserve",
+   "perdu"
+  ],
+  "gestes": [
+   "Générer de nouveaux codes"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX33",
+   "CNX36",
+   "CNX37"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "telephone-perdu",
+  "partie": "acces/profil",
+  "q": "J’ai perdu le téléphone qui me donne mes codes",
+  "r": [
+   "Connectez-vous avec un de vos codes de secours : chacun sert une fois.",
+   "Plus aucun code ? Demandez la remise à zéro à qui peut vous redonner l’accès. Propriétaire : écrivez à l’éditeur, qui vous rend l’accès par un courrier recommandé au siège."
+  ],
+  "pas": [
+   "À la connexion, cliquez sur « Utiliser un code de secours ».",
+   "Dans « Votre profil », choisissez « Changer d’application », avec votre mot de passe et un autre code de secours."
+  ],
+  "mots": [
+   "smartphone volé",
+   "nouveau portable",
+   "2FA",
+   "authentificateur",
+   "téléphone cassé"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CNX33",
+   "CNX36",
+   "CNX38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-telephone-codes",
+  "partie": "acces/profil",
+  "q": "Comment changer de téléphone pour mes codes ?",
+  "r": [
+   "Changez d’application dans « Votre profil » : il faut votre mot de passe et un code de l’ancienne application, ou un code de secours. Vos appareils de confiance sont alors retirés et vos autres sessions fermées."
+  ],
+  "pas": [
+   "Dans « Votre profil », cliquez sur « Changer d’application ».",
+   "Saisissez votre mot de passe et un code de l’ancienne application, ou un code de secours.",
+   "Scannez le QR code avec la nouvelle application et saisissez le code qu’elle affiche.",
+   "Cliquez sur « Remplacer l’application »."
+  ],
+  "mots": [
+   "nouveau mobile",
+   "transférer",
+   "migrer",
+   "smartphone",
+   "2FA"
+  ],
+  "gestes": [
+   "Remplacer l’application"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX36",
+   "CNX38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quest-quun-appareil-confiance",
+  "partie": "acces/profil",
+  "q": "Qu’est-ce qu’un appareil de confiance ?",
+  "r": [
+   "C’est un appareil personnel où PILIQI ne redemande pas le code pendant 30 jours, si vous cochez « Ne plus demander le code sur cet appareil pendant 30 jours ». Certains gestes importants le redemandent quand même.",
+   "Vous le retirez dans « Votre profil », sous « Appareils de confiance », avec « Retirer »."
+  ],
+  "pas": [],
+  "mots": [
+   "mémoriser",
+   "mon ordinateur",
+   "trop de codes",
+   "se souvenir",
+   "2FA"
+  ],
+  "gestes": [
+   "Retirer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX47"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fermer-session-autre-appareil",
+  "partie": "acces/profil",
+  "q": "Comment fermer ma session sur un autre appareil ?",
+  "r": [
+   "Dans « Votre profil », sous « Vos appareils et connexions », vous voyez les appareils connectés et vos dernières connexions. Si vous n’en reconnaissez pas une, changez aussi votre mot de passe."
+  ],
+  "pas": [
+   "Cliquez sur « Déconnecter » en face de l’appareil.",
+   "Ou « Déconnecter tous les autres appareils », avec votre mot de passe."
+  ],
+  "mots": [
+   "ordinateur oublié",
+   "logout",
+   "à distance",
+   "piratage",
+   "quelqu’un d’autre"
+  ],
+  "gestes": [
+   "Déconnecter",
+   "Déconnecter tous les autres appareils"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX58"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "passer-theme-sombre",
+  "partie": "acces/profil",
+  "q": "Comment passer en thème sombre ?",
+  "r": [
+   "Ouvrez le menu du compte, en haut à droite, et cliquez sur « Thème clair ou sombre ». Le même choix sert à revenir au clair. Il est gardé dans votre compte et vous suit sur vos appareils."
+  ],
+  "pas": [],
+  "mots": [
+   "mode nuit",
+   "fond noir",
+   "yeux",
+   "affichage",
+   "couleurs"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR77"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "aller-plus-vite-avec-recherche",
+  "partie": "acces/profil",
+  "q": "Comment aller plus vite avec la recherche Ctrl K ?",
+  "r": [
+   "Appuyez sur Ctrl et K, ou cliquez sur « Rechercher » en haut de l’écran : une fenêtre liste les pages ouvertes à votre compte. Tapez quelques lettres et choisissez la page. Elle ne cherche pas de clients ni de factures."
+  ],
+  "pas": [],
+  "mots": [
+   "raccourci clavier",
+   "naviguer",
+   "menu",
+   "trouver",
+   "gagner du temps"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR69"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "cloche",
+  "partie": "acces/profil",
+  "q": "À quoi sert la cloche ?",
+  "r": [
+   "La cloche réunit vos notifications. Quand une nouvelle arrive, elle s’affiche aussi quelques secondes en carte. Ouvrez-la dans la cloche pour la lire : elle est alors marquée comme lue."
+  ],
+  "pas": [],
+  "mots": [
+   "alerte",
+   "message",
+   "pastille",
+   "nouveauté",
+   "prévenir"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR48",
+   "ECR53"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "veut-dire-cette-page-nest",
+  "partie": "acces/profil",
+  "q": "Que veut dire « Cette page n’est pas ouverte à votre compte » ?",
+  "r": [
+   "La page existe, mais votre compte n’y a pas accès. Demandez l’autorisation à votre responsable ou au propriétaire de la société. « Page introuvable. » signifie au contraire qu’aucune fiche ne répond à cette adresse."
+  ],
+  "pas": [],
+  "mots": [
+   "accès refusé",
+   "droits",
+   "interdit",
+   "bloqué",
+   "permission"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR71"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "piliqi-affiche-erreur-geste-enregistre",
+  "partie": "acces/profil",
+  "q": "PILIQI affiche une erreur : mon geste est-il enregistré ?",
+  "r": [
+   "Tout dépend du message. Une alerte en français explique pourquoi le geste est refusé : corrigez, puis recommencez.",
+   "Avec « Une erreur est survenue », le geste n’a peut-être pas été enregistré : rechargez la page et vérifiez avant de recommencer. Notez la « Référence » affichée."
+  ],
+  "pas": [],
+  "mots": [
+   "bug",
+   "plantage",
+   "panne",
+   "doublon",
+   "message rouge"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR24",
+   "ECR83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "connexion-coupe-pendant-saisissais",
+  "partie": "acces/profil",
+  "q": "Ma connexion a coupé pendant que je saisissais : que faire ?",
+  "r": [
+   "Hors de la caisse, un bandeau dit « Connexion perdue : ce que vous venez de faire n’est pas encore enregistré. » Votre saisie reste dans la page et les boutons qui enregistrent sont désactivés.",
+   "Ne rechargez pas la page. Au retour de la connexion, renvoyez votre geste : rien ne repart seul."
+  ],
+  "pas": [],
+  "mots": [
+   "internet",
+   "wifi",
+   "hors ligne",
+   "réseau",
+   "perdu mon travail"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR30"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ecrire-lediteur-piliqi",
+  "partie": "acces/profil",
+  "q": "Comment écrire à l’éditeur de PILIQI ?",
+  "r": [
+   "Ouvrez le menu du compte et cliquez sur « Écrire à l’éditeur » : la messagerie de votre appareil s’ouvre avec la bonne adresse. Le même bouton est au pied de cette aide, qu’ouvre « Aide et contact » dans le même menu."
+  ],
+  "pas": [],
+  "mots": [
+   "support",
+   "assistance",
+   "réclamation",
+   "joindre",
+   "question",
+   "problème"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR75",
+   "ECR76",
+   "ECR116"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-desactiver-double-authentification",
+  "partie": "acces/profil",
+  "q": "Puis-je désactiver la double authentification ?",
+  "r": [
+   "Oui, si elle n’est pas obligatoire pour votre rôle. Elle l’est pour le propriétaire, les administrateurs et les comptes d’un cabinet : le bouton ne s’affiche alors pas."
+  ],
+  "pas": [
+   "Dans « Votre profil », cliquez sur « Désactiver ».",
+   "Saisissez votre mot de passe et un code, puis confirmez."
+  ],
+  "mots": [
+   "supprimer",
+   "enlever",
+   "retirer le code",
+   "2FA",
+   "trop contraignant"
+  ],
+  "gestes": [
+   "Désactiver"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX33",
+   "CNX34",
+   "CNX36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-telecharger-donnees-compte",
+  "partie": "acces/profil",
+  "q": "Comment télécharger les données de mon compte ?",
+  "r": [
+   "Dans « Votre profil », utilisez « Télécharger mes données » : identité, adresses, connexions, appareils de confiance et conditions acceptées, en PDF et en fichier de données. Les documents de l’entreprise se prennent par le téléchargement des documents."
+  ],
+  "pas": [],
+  "mots": [
+   "RGPD",
+   "droit d’accès",
+   "copie",
+   "informations personnelles",
+   "vie privée"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CNX59"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "mot-de-passe",
+  "partie": "acces/connexion",
+  "q": "J’ai oublié mon mot de passe : que faire ?",
+  "r": [
+   "Si vous êtes le propriétaire, vous recevez un lien par e-mail. Sinon, demandez au propriétaire ou à votre responsable de vous redonner l’accès, puis tapez vous-même votre nouveau mot de passe sur son écran."
+  ],
+  "pas": [
+   "Propriétaire : sur l’écran de connexion, cliquez sur « Mot de passe oublié ? ».",
+   "Saisissez votre adresse, puis « Envoyer le lien ».",
+   "Ouvrez le lien dans les 60 minutes et choisissez un nouveau mot de passe."
+  ],
+  "mots": [
+   "mdp",
+   "perdu",
+   "réinitialiser",
+   "connexion impossible",
+   "identifiant"
+  ],
+  "gestes": [
+   "Envoyer le lien"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX61",
+   "CNX80",
+   "CNX81"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suis-vendeur-jai-oublie-mot",
+  "partie": "acces/connexion",
+  "q": "Je suis vendeur et j’ai oublié mon mot de passe : que faire ?",
+  "r": [
+   "Demandez à votre responsable ou au propriétaire de vous redonner l’accès : aucun lien par e-mail n’existe pour un vendeur. Vous tapez vous-même votre nouveau mot de passe sur son écran, et vos sessions ouvertes se ferment."
+  ],
+  "pas": [],
+  "mots": [
+   "mdp",
+   "réinitialiser",
+   "employé",
+   "caissier",
+   "bloqué"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CNX80",
+   "CNX81",
+   "CNX82",
+   "CNX61"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-piliqi-demande-code",
+  "partie": "acces/connexion",
+  "q": "Pourquoi PILIQI me demande-t-il un code ?",
+  "r": [
+   "C’est la double authentification : en plus du mot de passe, un code à six chiffres de votre application. Saisissez-le, puis « Vérifier » ; sans téléphone, « Utiliser un code de secours ». Certains gestes importants le redemandent avec « Confirmer ».",
+   "Si PILIQI demande de la mettre en service, suivez l’écran, puis « Activer » et « Terminer »."
+  ],
+  "pas": [],
+  "mots": [
+   "2FA",
+   "SMS",
+   "validation",
+   "sécurité",
+   "deux étapes"
+  ],
+  "gestes": [
+   "Vérifier",
+   "Confirmer",
+   "Activer",
+   "Terminer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX33",
+   "CNX34",
+   "CNX37",
+   "CNX40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-ai-ete-deconnecte",
+  "partie": "acces/connexion",
+  "q": "Pourquoi ai-je été déconnecté ?",
+  "r": [
+   "Souvent, la session a expiré : après 2 heures sans activité, ou 12 heures sur un poste reconnu. Elle se ferme aussi si le mot de passe change, si l’accès est suspendu ou redonné, ou si on la déconnecte depuis un autre appareil.",
+   "Reconnectez-vous : la saisie non envoyée reste dans le navigateur."
+  ],
+  "pas": [],
+  "mots": [
+   "expiration",
+   "logout",
+   "coupé",
+   "session perdue",
+   "revenir"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CNX31",
+   "CNX32",
+   "CNX58",
+   "CNX82",
+   "CEQ86"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-me-connecter",
+  "partie": "acces/connexion",
+  "q": "Comment me connecter à PILIQI ?",
+  "r": [
+   "Avec votre identifiant à 8 chiffres et votre mot de passe ; le propriétaire peut aussi utiliser son adresse e-mail. « Rester connecté » est réservé au propriétaire, sur un appareil personnel."
+  ],
+  "pas": [
+   "Saisissez vos informations, puis « Se connecter ».",
+   "Pas encore de mot de passe à vous ? Connectez-vous depuis un poste reconnu de l’établissement, puis « Choisir mon mot de passe ».",
+   "Pour sortir sans le faire, « Me déconnecter »."
+  ],
+  "mots": [
+   "première fois",
+   "login",
+   "entrer",
+   "ouvrir ma session",
+   "accéder"
+  ],
+  "gestes": [
+   "Se connecter",
+   "Choisir mon mot de passe",
+   "Me déconnecter"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX15",
+   "CNX21",
+   "CNX30",
+   "CNX62",
+   "CNX74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-conditions-generales-changent",
+  "partie": "acces/connexion",
+  "q": "Les conditions générales changent : que faire ?",
+  "r": [
+   "C’est au propriétaire de répondre. Lisez la nouvelle version, cochez la case, puis « Accepter et continuer ». « Plus tard » vous laisse travailler ; la version précédente s’applique jusqu’à votre acceptation, et l’écran revient à la connexion suivante."
+  ],
+  "pas": [],
+  "mots": [
+   "CGU",
+   "contrat",
+   "nouvelles règles",
+   "valider",
+   "signer"
+  ],
+  "gestes": [
+   "Accepter et continuer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ23",
+   "CEQ24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-nouveau-mot-de-passe-impose",
+  "partie": "acces/connexion",
+  "q": "Pourquoi PILIQI m’impose un nouveau mot de passe ?",
+  "r": [
+   "Par précaution : votre mot de passe a pu figurer dans une fuite de données. Saisissez-en un nouveau deux fois, puis « Enregistrer et continuer ». Vos autres sessions se ferment. Changez-le aussi ailleurs si vous utilisiez le même."
+  ],
+  "pas": [],
+  "mots": [
+   "obligatoire",
+   "renouvellement",
+   "piratage",
+   "sécurité",
+   "forcé"
+  ],
+  "gestes": [
+   "Enregistrer et continuer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX84"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "montre-tableau-bord-societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "Que montre le tableau de bord de la société ?",
+  "r": [
+   "Il réunit ce qui attend dans « À faire », la vérification de la société et la liste « Vos établissements », avec ce qui reste à encaisser.",
+   "Avec la fonction « Chiffres clés », il montre aussi les chiffres du mois et vos graphiques. Il se limite aux établissements auxquels vous avez accès."
+  ],
+  "pas": [],
+  "mots": [
+   "accueil",
+   "résumé",
+   "vue d’ensemble",
+   "ventes",
+   "indicateurs"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TDB16",
+   "AFO24",
+   "TDB43"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "par-commencer-quand-societe-vient",
+  "partie": "societe/tableau-de-bord",
+  "q": "Par où commencer quand ma société vient d’être inscrite ?",
+  "r": [
+   "Suivez « Vos premières étapes » sur le « Tableau de bord » : protégez votre compte, préparez établissements et équipe, choisissez vos fonctions et le régime de TVA, abonnez-vous et saisissez le code du courrier.",
+   "Aucune vente réelle avant la validation."
+  ],
+  "pas": [
+   "Mettez en service la double authentification.",
+   "Vérifiez vos établissements et créez votre équipe.",
+   "Choisissez vos fonctions et le paiement, puis « Enregistrer »."
+  ],
+  "mots": [
+   "démarrer",
+   "configuration",
+   "installation",
+   "première fois",
+   "paramétrer"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CNX34",
+   "INS51",
+   "AFO42",
+   "SOC59"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "veut-dire-ligne-lespace-societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "Que veut dire une ligne d’« À faire » dans l’espace de la société ?",
+  "r": [
+   "Chaque ligne est une chose qui attend, avec un nombre et une phrase. Cliquez dessus : vous arrivez au document, ou à la liste des documents concernés avec la raison sur chaque ligne.",
+   "Les filtres « Urgent », « En attente » et « Pour information » n’en montrent qu’une partie."
+  ],
+  "pas": [],
+  "mots": [
+   "alerte",
+   "tâche",
+   "notification",
+   "à traiter",
+   "rappel"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TDB19",
+   "TDB24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "aller-etablissement-revenir-societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "Comment aller dans un établissement, puis revenir à la société ?",
+  "r": [
+   "Dans le menu du compte, choisissez l’établissement sous « Mes établissements » : il s’ouvre dans le même onglet.",
+   "Pour revenir à la société, cliquez sur « Déconnexion » dans le menu du compte, puis reconnectez-vous."
+  ],
+  "pas": [],
+  "mots": [
+   "retour",
+   "changer",
+   "boutique",
+   "basculer",
+   "sortir"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR78",
+   "ECR79",
+   "ECR73"
+  ],
+  "doute": "ECR73 et ECR78 : aucun chemin ne ramène d’un établissement à la société ; la fiche societe/tableau-de-bord met pourtant « Administration de la société » au menu du compte d’un établissement."
+ },
+ {
+  "id": "ranger-graphiques",
+  "partie": "societe/tableau-de-bord",
+  "q": "Comment ranger mes graphiques ?",
+  "r": [
+   "Avec la fonction « Chiffres clés », vous choisissez vos graphiques et leur ordre sur le « Tableau de bord ». Votre choix est gardé pour votre compte.",
+   "Touchez une barre pour voir son détail : une année ou un trimestre par mois, un mois par jours. « Revenir » ramène au graphique."
+  ],
+  "pas": [
+   "Pour en ajouter un, ouvrez « Ajouter un graphique ».",
+   "Pour changer l’ordre, touchez « Monter » ou « Descendre » ; pour en enlever un, sa croix « Retirer ».",
+   "Pour voir par trimestre ou par année, changez « Découper par ».",
+   "Pour comparer deux années, choisissez « Écart en % sur un an » ; pour suivre le mouvement général, cochez « Ajouter la tendance »."
+  ],
+  "mots": [
+   "organiser",
+   "déplacer",
+   "courbes",
+   "personnaliser",
+   "tableaux"
+  ],
+  "gestes": [
+   "Monter",
+   "Descendre",
+   "Retirer"
+  ],
+  "fonction": "Chiffres clés",
+  "regles": [
+   "TDB79",
+   "TDB92",
+   "TDB93",
+   "TDB94",
+   "TDB96",
+   "AFO24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "piliqi-signale-achat-saisi-deux",
+  "partie": "societe/tableau-de-bord",
+  "q": "PILIQI me signale un achat saisi deux fois : que faire ?",
+  "r": [
+   "Vérifiez les deux pièces : même fournisseur et même numéro. Rien n’est effacé. En cas de doublon, corrigez par un avoir fournisseur ou en corrigeant la charge ; si les deux sont voulues, dites que c’est vérifié."
+  ],
+  "pas": [
+   "Dans « Achats à vérifier », cliquez sur « Voir la liste ».",
+   "Ouvrez chaque pièce et comparez.",
+   "S’il n’y a pas d’erreur, cliquez sur « C’est vérifié »."
+  ],
+  "mots": [
+   "facture en double",
+   "payée deux fois",
+   "erreur de saisie",
+   "alerte",
+   "répétition"
+  ],
+  "gestes": [
+   "C’est vérifié (achats saisis deux fois)"
+  ],
+  "fonction": null,
+  "regles": [
+   "TDB43",
+   "ACS108"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-responsable-nomme-par-administrateur",
+  "partie": "societe/tableau-de-bord",
+  "q": "Un administrateur a nommé un responsable : que faire ?",
+  "r": [
+   "La nomination a déjà pris effet. Seul le propriétaire voit cette carte dans « À faire » : « Garder » la confirme, « Annuler la nomination » rend à la personne son rôle et ses autorisations d’avant. Votre choix est inscrit au journal d’audit."
+  ],
+  "pas": [],
+  "mots": [
+   "équipe",
+   "promotion",
+   "valider",
+   "refuser",
+   "chef"
+  ],
+  "gestes": [
+   "Garder",
+   "Annuler la nomination"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ43",
+   "CEQ44"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-compte-bancaire-fournisseur-verifier",
+  "partie": "societe/tableau-de-bord",
+  "q": "Que faire d’un compte bancaire fournisseur à vérifier ?",
+  "r": [
+   "Appelez le fournisseur, à un numéro que vous connaissiez déjà, avant de payer. Pour un compte « À confirmer », seul le propriétaire clique sur « Confirmer », avec la double authentification.",
+   "Pour une facture qui porte un autre compte, cliquez sur « Vérifié après appel » une fois le compte contrôlé. PILIQI compare, il ne paie pas."
+  ],
+  "pas": [],
+  "mots": [
+   "RIB",
+   "IBAN",
+   "fraude",
+   "virement",
+   "escroquerie"
+  ],
+  "gestes": [
+   "Confirmer (compte bancaire d’un fournisseur)",
+   "Vérifié après appel"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT105",
+   "TDB44",
+   "FEL51",
+   "CNX42"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-confirmer-fin-exercice",
+  "partie": "societe/tableau-de-bord",
+  "q": "Pourquoi confirmer la fin de mon exercice ?",
+  "r": [
+   "La date de fin de votre exercice en cours fixe votre première déclaration de TVA et les clôtures de l’exercice. PILIQI la propose d’après le mois de fin d’exercice : contrôlez-la dans « À faire », puis « Confirmer ». C’est au propriétaire, ou à un administrateur autorisé."
+  ],
+  "pas": [],
+  "mots": [
+   "année comptable",
+   "date de clôture",
+   "bilan",
+   "premier exercice",
+   "décembre"
+  ],
+  "gestes": [
+   "Confirmer (fin de l’exercice en cours)"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC95",
+   "SOC92"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-documents-emis-en-franchise",
+  "partie": "societe/tableau-de-bord",
+  "q": "Que faire des documents émis en franchise ?",
+  "r": [
+   "Ils ont été émis sans TVA alors que la franchise avait pris fin. PILIQI ne recalcule rien : la correction se décide avec votre comptable."
+  ],
+  "pas": [
+   "Dans « À faire », cliquez sur « Voir la liste ».",
+   "Vérifiez chaque document avec votre comptable.",
+   "Cliquez sur « C’est vérifié »."
+  ],
+  "mots": [
+   "seuil dépassé",
+   "TVA oubliée",
+   "micro-entreprise",
+   "régularisation",
+   "factures sans taxe"
+  ],
+  "gestes": [
+   "C’est vérifié (documents émis en franchise)"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC89",
+   "TEX71"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-passage-au-regime-reel",
+  "partie": "societe/tableau-de-bord",
+  "q": "Pourquoi le message « Important » sur le régime réel ?",
+  "r": [
+   "Votre entreprise passe au régime réel : la loi lui demande une comptabilité. La fonction « Comptabilité » la tient dans PILIQI, et « Votre comptable » la partage avec lui. « Changer vos fonctions et vos options » les ajoute ; « J’ai compris » retire seulement le message. Seul le propriétaire peut le faire."
+  ],
+  "pas": [],
+  "mots": [
+   "micro-entrepreneur",
+   "plafond",
+   "obligation",
+   "bilan",
+   "changement de régime"
+  ],
+  "gestes": [
+   "J’ai compris"
+  ],
+  "fonction": null,
+  "regles": [
+   "RMR29"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-invitation-cabinet-refuser",
+  "partie": "societe/tableau-de-bord",
+  "q": "Un cabinet attend mon lien : que faire ?",
+  "r": [
+   "Ajoutez la fonction « Votre comptable » : son invitation devient votre lien, avec les établissements et les droits proposés. Si vous n’en voulez pas, le propriétaire clique sur « Refuser l’invitation »."
+  ],
+  "pas": [],
+  "mots": [
+   "expert-comptable",
+   "demande",
+   "rattachement",
+   "accepter",
+   "partage"
+  ],
+  "gestes": [
+   "Refuser l’invitation"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAB52",
+   "AFO28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "comptable-demande-un-compte",
+  "partie": "societe/tableau-de-bord",
+  "q": "Mon comptable demande un compte pour son équipe : que faire ?",
+  "r": [
+   "Votre expert-comptable veut faire travailler un membre de son équipe sur votre dossier. C’est vous qui choisissez le nombre de comptes ouverts à son équipe.",
+   "« Ajouter un compte » ouvre « Changer vos fonctions et vos options », où vous augmentez le nombre. Un compte ne se paie que du jour où un membre le prend. « Refuser » retire la demande, et rien ne change."
+  ],
+  "pas": [
+   "Ouvrez « À faire », sur votre tableau de bord.",
+   "Choisissez « Ajouter un compte » ou « Refuser ».",
+   "Pour ajouter, montez le nombre à la ligne « Membres de votre cabinet comptable », puis « Enregistrer le changement »."
+  ],
+  "mots": [
+   "collaborateur",
+   "équipe",
+   "membre",
+   "expert-comptable",
+   "accès",
+   "demande"
+  ],
+  "gestes": [
+   "Refuser (demande d’un compte)"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "EQC82",
+   "EQC83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "essai-gratuit",
+  "partie": "acces/inscription",
+  "q": "Comment marche l’essai gratuit ?",
+  "r": [
+   "Vous avez 14 jours gratuits, sans carte bancaire. Dès votre inscription, la démonstration du logiciel, remplie d’exemples, vous montre en détail comment il fonctionne, et vous préparez votre espace. Rien ne se paie tout seul."
+  ],
+  "pas": [
+   "Cliquez sur « Inscrire ma société », remplissez, puis « Recevoir le lien d’inscription ».",
+   "Ouvrez le lien reçu par e-mail, valable 24 heures.",
+   "Cochez vos établissements et confirmez votre type d’activité, qui ne pourra plus changer, puis cliquez sur « Commencer l’essai gratuit ».",
+   "Dans vos premières étapes, cliquez sur « Voir la démonstration »."
+  ],
+  "mots": [
+   "démo",
+   "démonstration",
+   "tester",
+   "version d’évaluation",
+   "sans CB",
+   "découverte"
+  ],
+  "gestes": [
+   "Recevoir le lien d’inscription",
+   "Commencer l’essai gratuit",
+   "Voir la démonstration"
+  ],
+  "fonction": null,
+  "regles": [
+   "INS81",
+   "INS82",
+   "INS85",
+   "CEQ19",
+   "SOC38",
+   "INS68"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "essai-vendre",
+  "partie": "acces/inscription",
+  "q": "Puis-je vendre et facturer pendant l’essai ?",
+  "r": [
+   "Non. Pendant l’essai, aucune vente ni facture réelle n’est possible. Vous préparez vos établissements, votre équipe et votre catalogue.",
+   "Les ventes s’ouvrent après la saisie du code du courrier recommandé, envoyé quand vous payez votre abonnement, et le choix de votre régime de TVA, là où il se choisit."
+  ],
+  "pas": [],
+  "mots": [
+   "ticket",
+   "encaisser",
+   "commencer à travailler",
+   "devis réel",
+   "validation"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "INS51",
+   "INS83",
+   "INS37",
+   "SOC59",
+   "TER16"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "essai-fin",
+  "partie": "acces/inscription",
+  "q": "Que se passe-t-il à la fin des 14 jours ?",
+  "r": [
+   "Votre espace se bloque et rien n’est prélevé. Le propriétaire choisit « S’abonner », et tout rouvre tel quel, ou « Quitter PILIQI ». Chaque compte peut encore prendre ses données.",
+   "Sans abonnement 30 jours plus tard, l’inscription est close. Un e-mail prévient le propriétaire avant la fin de l’essai, le jour du blocage et avant la clôture."
+  ],
+  "pas": [],
+  "mots": [
+   "expiration",
+   "période d’essai terminée",
+   "prélèvement automatique",
+   "compte bloqué",
+   "deux semaines"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "INS85",
+   "INS86",
+   "INS48"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "preparer-pendant-quatorze-jours-gratuits",
+  "partie": "acces/inscription",
+  "q": "Que puis-je préparer pendant mes quatorze jours gratuits ?",
+  "r": [
+   "Préparez tout avant d’ouvrir les ventes : identité de la société, établissements et activités, équipe et catalogue ; les achats aussi, avec l’activité « Revente d’articles ». Vos premières étapes indiquent les jours qui restent."
+  ],
+  "pas": [],
+  "mots": [
+   "paramétrer",
+   "configurer",
+   "produits",
+   "clients",
+   "démarrage"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "INS51",
+   "INS82"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quitter-piliqi-pendant-lessai",
+  "partie": "acces/inscription",
+  "q": "Comment quitter PILIQI pendant l’essai ?",
+  "r": [
+   "Seul le propriétaire le peut, avec « Quitter PILIQI » : l’inscription est close aussitôt. PILIQI demande la double authentification et un nom à retaper, puis propose d’effacer ou de garder les données. Pensez à télécharger vos données avant."
+  ],
+  "pas": [],
+  "mots": [
+   "résilier",
+   "annuler",
+   "supprimer mon compte",
+   "arrêter",
+   "fermer"
+  ],
+  "gestes": [
+   "Quitter PILIQI"
+  ],
+  "fonction": null,
+  "regles": [
+   "INS86",
+   "INS48",
+   "CEQ101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-piliqi-verifie-societe-par",
+  "partie": "societe/verification",
+  "q": "Pourquoi PILIQI vérifie-t-il ma société par courrier ?",
+  "r": [
+   "Pour s’assurer que c’est bien votre société : la lettre part à son siège officiel, au nom de son représentant légal, et seul le code qu’elle contient la valide.",
+   "Jusque-là, vous préparez votre espace, mais aucune vente réelle n’est possible."
+  ],
+  "pas": [],
+  "mots": [
+   "sécurité",
+   "usurpation",
+   "preuve",
+   "activation",
+   "recommandé"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "INS25",
+   "INS37",
+   "INS51"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "courrier-depart",
+  "partie": "societe/verification",
+  "q": "Quand le courrier recommandé part-il, et à quelle adresse ?",
+  "r": [
+   "Il part dès que le paiement de votre abonnement réussit : aussitôt par carte, quelques jours après par prélèvement.",
+   "C’est une lettre recommandée au nom de votre représentant légal, à l’adresse officielle du siège de votre société. Elle lui est remise en main propre, contre signature."
+  ],
+  "pas": [],
+  "mots": [
+   "activation",
+   "gérant",
+   "envoi du code",
+   "délai",
+   "lettre postale"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "INS25",
+   "INS91"
+  ],
+  "doute": "La réponse ne dit pas le cas rare où aucune adresse n’est lisible et où aucun courrier ne part (INS28)."
+ },
+ {
+  "id": "courrier-code",
+  "partie": "societe/verification",
+  "q": "Où saisir le code du courrier ?",
+  "r": [
+   "Dans la page « Vérification » de votre espace. Le code vaut 30 jours ; sans lui, l’inscription est ensuite close, sans remboursement.",
+   "La personne qui le saisit devient le propriétaire de la société. Si elle n’est pas la personne inscrite, les comptes créés avant sont retirés.",
+   "Les ventes s’ouvrent ensuite, une fois votre régime de TVA choisi, là où il se choisit."
+  ],
+  "pas": [
+   "Ouvrez « Vérification », ou scannez le QR code.",
+   "Tapez le code et, après le QR code, l’adresse e-mail et le mot de passe de votre inscription.",
+   "Cliquez sur « Valider »."
+  ],
+  "mots": [
+   "activer mon compte",
+   "lettre reçue",
+   "validation",
+   "activation",
+   "recommandé reçu"
+  ],
+  "gestes": [
+   "Valider (code du courrier)"
+  ],
+  "fonction": null,
+  "regles": [
+   "INS29",
+   "INS37",
+   "INS43",
+   "INS44",
+   "INS51",
+   "INS93",
+   "SOC59",
+   "TER16"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "courrier-absent",
+  "partie": "societe/verification",
+  "q": "Le courrier n’arrive pas",
+  "r": [
+   "Le propriétaire peut demander un seul nouveau courrier, au plus tôt 15 jours après le premier ; l’ancien code ne vaut plus.",
+   "S’il n’arrive toujours pas, écrivez à l’éditeur et déposez vos pièces : un extrait Kbis ou du registre national des entreprises de moins de trois mois et la pièce d’identité du représentant légal. Ce que vous avez payé n’est pas remboursé si le code n’est pas saisi : n’attendez pas la fin des 30 jours."
+  ],
+  "pas": [
+   "Dans « Vérification », « Demander un nouveau courrier », puis « Envoyer un nouveau courrier ».",
+   "Ensuite, « Déposer des pièces pour l’éditeur », puis « Déposer la pièce »."
+  ],
+  "mots": [
+   "lettre",
+   "recommandé",
+   "pas reçu",
+   "perdu",
+   "poste",
+   "retard"
+  ],
+  "gestes": [
+   "Envoyer un nouveau courrier",
+   "Déposer la pièce"
+  ],
+  "fonction": null,
+  "regles": [
+   "INS33",
+   "INS93"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "adresse-change-depuis-linscription",
+  "partie": "societe/verification",
+  "q": "Mon adresse a changé depuis l’inscription : que faire ?",
+  "r": [
+   "Le courrier part à l’adresse officielle du siège de votre société, jamais à une adresse que vous tapez.",
+   "Si vous ne le recevez pas, demandez un nouveau courrier, puis déposez vos pièces : après leur examen, un courrier part à l’adresse du siège que montre l’extrait récent."
+  ],
+  "pas": [],
+  "mots": [
+   "déménagement",
+   "nouveau siège",
+   "mauvaise adresse",
+   "Kbis",
+   "domiciliation"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "INS25",
+   "INS33"
+  ],
+  "doute": "Ni les règles ni les écrans ne disent quoi faire si le siège a changé avant le premier courrier."
+ },
+ {
+  "id": "avant-davoir-code",
+  "partie": "societe/verification",
+  "q": "Que puis-je faire avant d’avoir le code ?",
+  "r": [
+   "Vous préparez tout : identité, établissements et activités, équipe, catalogue, et les achats avec l’activité « Revente d’articles ». Ni ticket, ni facture, ni avoir, ni paiement, ni devis numéroté, ni e-mail à un client avant la validation."
+  ],
+  "pas": [],
+  "mots": [
+   "en attendant",
+   "préparer",
+   "limites",
+   "ventes bloquées",
+   "saisir des produits"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "INS51"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "code-refuse",
+  "partie": "societe/verification",
+  "q": "Mon code est refusé : que faire ?",
+  "r": [
+   "Vérifiez que vous tapez le code du dernier courrier : il sert une fois et vaut 30 jours, et un nouveau courrier annule le précédent. Contrôlez aussi le SIREN.",
+   "Après le QR code, saisissez l’adresse et le mot de passe de votre inscription. En cas d’échec répété, réessayez plus tard."
+  ],
+  "pas": [],
+  "mots": [
+   "erreur",
+   "invalide",
+   "expiré",
+   "ne marche pas",
+   "incorrect"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "INS29",
+   "INS33",
+   "CNX27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-etablissement-controle-en-attente",
+  "partie": "societe/verification",
+  "q": "Un établissement est « Contrôle en attente » : que faire ?",
+  "r": [
+   "Chaque établissement est contrôlé au répertoire officiel des entreprises avant toute vente. Dans « Vérification », cliquez sur « Revérifier auprès de l’INSEE » pour relancer le contrôle."
+  ],
+  "pas": [],
+  "mots": [
+   "SIRET",
+   "Sirene",
+   "bloqué",
+   "pas validé",
+   "boutique"
+  ],
+  "gestes": [
+   "Revérifier auprès de l’INSEE"
+  ],
+  "fonction": null,
+  "regles": [
+   "INS53",
+   "INS23"
+  ],
+  "doute": ""
+ }
+]

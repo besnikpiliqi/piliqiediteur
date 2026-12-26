@@ -1,0 +1,74 @@
+{
+ "partie": "site-public/accueil",
+ "ecrans": [
+  {
+   "code": "SP1",
+   "galerie": "PILIQI, accueil",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP1-accueil.html",
+     "titre": "PILIQI, accueil"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse, factures, TVA et comptabilité dans un seul logiciel",
+     "Ce que vous faites avec PILIQI",
+     "Du devis à la facture payée",
+     "La caisse, au comptoir",
+     "L’achat validé remplit le stock",
+     "Votre TVA se calcule depuis vos pièces",
+     "Vos documents, par période",
+     "40 articles reçus. 0 prix à taper.",
+     "Suivez un chargeur, du fournisseur à la déclaration de TVA",
+     "PILIQI s’ouvre à votre métier",
+     "Fait pour la vraie vie d’une société",
+     "Vos factures électroniques, reçues pour vous",
+     "Une caisse sécurisée dans chaque établissement",
+     "Chaque établissement chez lui",
+     "Votre expert-comptable lit ce que vous lui ouvrez",
+     "Chaque loi s’applique à sa date",
+     "Votre SIREN est à vous",
+     "Où sont vos données",
+     "De conservation",
+     "Pour partir avec tout",
+     "Vous n’êtes jamais seul : l’aide répond à vos questions",
+     "Je sais ce que je paie",
+     "Commencez par 14 jours gratuits"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Vendre",
+      "type": "radio",
+      "nom": "vue"
+     },
+     {
+      "libelle": "Encaisser",
+      "type": "radio",
+      "nom": "vue"
+     },
+     {
+      "libelle": "Acheter",
+      "type": "radio",
+      "nom": "vue"
+     },
+     {
+      "libelle": "Déclarer",
+      "type": "radio",
+      "nom": "vue"
+     },
+     {
+      "libelle": "Garder",
+      "type": "radio",
+      "nom": "vue"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

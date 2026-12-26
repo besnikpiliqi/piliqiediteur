@@ -1,0 +1,17 @@
+Mot de passe oublié · la demande (v2)
+Annotation de maquette · ne se code pas
+Ajout · L'anti-robot et le lien « Aide et contact » s'ajoutent.
+Q7 , choix par défaut a : test anti-robot calculé par le navigateur sur « Mot de passe oublié » (M22). La réponse reste la même quelle que soit l'adresse.
+M25 · « il s'adresse à l'éditeur » devient un lien vers « Aide et contact » (N13).
+P PILIQI
+Mot de passe oublié
+Le propriétaire reçoit un lien pour choisir un nouveau mot de passe.
+Adresse e-mail de connexion
+[CHAMP [adresse masquée]]
+Celle de votre compte de propriétaire, confirmée par un lien.
+Vérification anti-robot faite Calculée par votre navigateur, en quelques secondes. Rien n'est envoyé à un site extérieur.
+Faite
+Envoyer le lien
+Vous n'êtes pas le propriétaire ? Vous n'avez pas d'adresse de connexion : demandez à votre responsable, ou au propriétaire, de vous redonner l'accès. Personne ne redonne l'accès du propriétaire : s'il n'a plus son adresse, il s'adresse à l'éditeur depuis la page Aide et contact .
+Retour à la connexion
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

@@ -1,0 +1,62 @@
+Remboursements à rapprocher · après l'affectation · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Banque de la société · remboursement rapproché : la liste des remboursements à rapprocher après « Affecter » : AV-MTR-2027-000014 est lettré avec l'opération du 25/10/2027 et sort de la liste, le total passe à 458,00 € (comptabilite-cloture-banque-et-tresorerie.md l. 38).
+Ajout · l'affectation écrit au débit le compte 4684 contre la banque, se lettre avec le remboursement et le sort de la liste ; elle porte son jeton et s'inscrit au journal d'audit (comptabilite.md l. 62 ; demandes-repetees.md l. 20).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Banque de la société
+Importer un relevé Télécharger
+Les relevés se déposent par la société : aucun service extérieur ne synchronise la banque.
+AV-MTR-2027-000014 est lettré avec l'opération du 25/10/2027 : il sort de la liste des remboursements à rapprocher.
+Remboursements à rapprocher
+i
+la liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n'a pas encore soldé ; au-delà de 30 jours, il entre à l'« À faire » de qui voit la banque de la société.
+Date
+Établissement
+Avoir
+Mode
+Montant
+Âge
+Gestes
+26/10/2027
+Vincennes · Château
+AV-VIN-2027-000007
+Chèque
+312,00 €
+38 jours
+Affecter
+22/11/2027
+Paris 11e · Oberkampf
+AV-PAR-2027-000021
+Virement
+146,00 €
+11 jours
+Affecter
+Remboursement de 312,00 € par chèque du 26/10 : toujours pas rapproché de la banque.
+Remboursements notés par chèque ou par virement que la banque n'a pas encore soldés : 458,00 € au total, sur le compte 4684. Les espèces n'y figurent jamais.

@@ -1,0 +1,44 @@
+Paramètres fiscaux · page non ouverte au compte
+Annotation de maquette · ne se code pas
+Ajout · E3.1 · Un responsable ou un administrateur d'une sélection d'établissements : « Cette page n'est pas ouverte à votre compte. »
+Retiré · le contenu de la page « Paramètres fiscaux » (formulaire du régime de TVA, option pour les débits, mois de fin d'exercice, groupe TVA) sous le refus : dans le panneau d'un établissement, une page de la société affiche « Cette page n'est pas ouverte à votre compte. », sans la page (ecrans.md l. 72).
+Correction proposée · E3.1 · le compte devant le refus est un responsable, Y. Bernard, dans le panneau de son établissement, Lyon 3e · Guillotière : le propriétaire n'est jamais refusé à cette page. S'applique, sauf si vous dites non.
+Changé · compte montré (en-tête, rôle) : N. Lebrun, « Propriétaire · SAS Lebrun Mobile », dans l'administration de la société → Y. Bernard, « Responsable de l'établissement Lyon 3e · Guillotière », dans le panneau de cet établissement : le propriétaire a tous les droits sans qu'aucune autorisation ne lui soit demandée (comptes-et-equipe.md l. 32) et le responsable n'a jamais les droits de la société (comptes-et-equipe.md l. 51) ; dans le panneau d'un établissement, une page de la société affiche « Cette page n'est pas ouverte à votre compte. » (ecrans.md l. 72).
+Retiré · le menu de l'espace de la société, toutes ses entrées et le groupe « Avec votre cabinet proposé » : dans le panneau d'un établissement, le menu est celui de l'établissement de la session, jamais celui de la société (ecrans.md l. 72 ; comptes-et-equipe.md l. 51).
+Ajout · le menu de l'établissement Lyon 3e · Guillotière, celui du responsable : tous les droits de l'établissement sans case (comptes-et-equipe.md l. 50 ; ecrans.md l. 72). Il n'a ni « Charges de l'établissement » ni « Télécharger les documents », cases que seul le propriétaire coche (comptes-et-equipe.md l. 50 et l. 58 ; ecrans.md l. 96), et Y. Bernard n'en a aucune en plus ; ni le groupe « Occasions » ni « Livre de police », Lyon 3e n'ayant coché que « Revente d'articles » (ecrans.md l. 69).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+YB Y. Bernard Responsable de l'établissement Lyon 3e · Guillotière
+LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paramètres fiscaux de la société
+Cette page n'est pas ouverte à votre compte.

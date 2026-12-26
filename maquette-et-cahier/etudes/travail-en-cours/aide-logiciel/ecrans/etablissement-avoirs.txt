@@ -1,0 +1,54 @@
+### F6.12-avoirs-sans-encadre-propose
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | Avoirs | [Nouvel avoir N ] | [ Avoirs 3 410,90 € crédités ] [ Crédit restant 410,90 € 3 avoirs pas encore utilisés ] [ Ce mois-ci 0 0,00 € crédités ] | Crédit Tous | Avec un crédit restant | Soldés | Période Toutes les dates | Aujourd’hui | 7 derniers jours | Ce mois-ci | Le mois dernier | Cette année | {Numéro, document crédité, client, motif…} / | [Colonnes] | [Numéro ↕ ] | Documents crédités | [Client ↕ ] | [TTC ↕ ] | [Reste à utiliser ↕ ] | [Motif ↕ ] | [Émis par ↕ ] | Actions | AV-MTR-2027-000035 27/10/2027 | TK-MTR-2027-007628 | Client comptoir | 199,00 € | 199,00 € | Erreur de modèle | R. Diallo | AV-MTR-2027-000034 21/10/2027 | TK-MTR-2027-007583 | Client comptoir | 12,90 € | 12,90 € | Retour sous 14 jours | H. Perrin | AV-MTR-2027-000033 20/10/2027 | TK-MTR-2027-007556 | Client comptoir | 199,00 € | 199,00 € | Article défectueux | R. Diallo | Affichage de 1 à 3 sur 3 résultats Total TTC : 410,90 € Par page 10 | 25 | 50 | 100 | Proposé : les compteurs qui filtrent, la période, les colonnes « Client » et « Reste à utiliser » et le total de la sélection n’existent pas encore dans PILIQI. Les colonnes, les statuts, les filtres et les droits sont ceux de PILIQI.
+### N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr
+[ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | Nature Toutes | Sur ticket | Sur facture | Avoir d’acompte | Avoir d’annulation | AV-MTR-2027-000035 21/10/2027 | AV-MTR-2027-000034 27/10/2027
+### images-module-26-E26.5-liste-avoirs-telephone
+Trier par [Numéro ↕] [Client ↕] [TTC ↕] [Reste à utiliser ↕] [Motif ↕] [Émis par ↕] | Client | TTC | Reste à utiliser | Motif | Émis par | Client | TTC | Reste à utiliser | Motif | Émis par | Client | TTC | Reste à utiliser | Motif | Émis par
+### images-module-06-E6.4-avoirs-colonne-rembourse
+[Remboursé ↕ ]
+### images-module-06-E6.4-avoirs-nature
+
+### images-module-06-E6.4-fiche-avoir-rembourser
+Avoir AV-MTR-2027-000033 | [Rembourser] | [Télécharger le PDF] | Avoir | Numéro | AV-MTR-2027-000033 | [TK-MTR-2027-007556] | Émis le | 20/10/2027 | Lignes | Référence | Article | Quantité | PU HT | PU TTC | Remise | Taux TVA | Total HT | TVA | Total TTC | SMS-A15 | Smartphone Galaxy A15 128 Go | 165,83 € | 20 % | 165,83 € | 33,17 € | Totaux | Total HT | 165,83 € | Total TVA | 33,17 € | Total TTC | Reste sur le bon d’avoir | Crédit appliqué | Le bon d’avoir n’a pas encore servi : son numéro règle une prochaine vente à la caisse.
+### images-module-06-E6.4-fiche-avoir-d-annulation
+Annulation du ticket, transformé en facture | Imputé en entier sur la facture née de la transformation du ticket TK-MTR-2027-007556. Cet avoir n’est pas un bon d’avoir.
+### N26.20-avoirs-panneau-etablissement-vue-fontaine-admini
+[ Rechercher Ctrl K ] [ 1 ] [ LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux ]
+### N7.5-avoirs-vu-observateur-etablissement-c-morel-lect
+[ Rechercher Ctrl K ] [ CM C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux ]
+### C9.1-avoir-interne-non-transmis
+Avoir AV-MTR-2027-000040 | AV-MTR-2027-000040 | [FAC-MTR-2027-000394] | 03/12/2027 | Annulation de la facture FAC-MTR-2027-000394 rejetée par la plateforme : avoir non transmis. | SAS Nettoyage Pro Est | Service | Frais de port | 5,75 € | 6,90 € | 5,75 € | 1,15 € | 6,90 € | CAB-USBC1 | Câble USB-C 1 m | 10 | 10,75 € | 107,50 € | 21,50 € | 129,00 € | COQ-IP15 | Coque silicone iPhone 15 | 16,58 € | 19,90 € | 132,67 € | 26,53 € | 159,20 € | 245,92 € | 49,18 € | 295,10 € | 295,10 € | Cet avoir est interne : il annule la facture dans PILIQI et n’est transmis ni à la plateforme ni au client. Le paiement de 118,04 € reçu sur la facture reste à rendre ou à déduire.
+### images-module-06-E6.10-avoir-apercu-de-l-imputation
+Nouvel avoir | Documents à créditer | Numéro du ticket ou de la facture {TK-... ou FAC-...} Le numéro imprimé sur le ticket ou la facture, en majuscules ou en minuscules ; les zéros avant le rang peuvent s’omettre. | [Chercher] | Lignes à créditer | Ligne | Vendue | À créditer | Aperçu de l’avoir | Montant | Avoir à émettre (TTC) | Imputé sur le reste dû de FAC-MTR-2027-000394 | 177,06 € | Reste dû après l’avoir | 0,00 € | Crédit restant au client | 118,04 € | Pour le crédit qui reste au client Avoir | Remboursement | Avoir : le crédit s’impute sur les autres factures impayées du client, puis lui reste ; au client comptoir, il devient un bon d’avoir. Remboursement : vous rendez l’argent hors de PILIQI et vous le notez. | Motif de l’avoir * Choisir | Retour d’articles | Erreur de prix | Geste commercial | Annulation | Autre | [Émettre l’avoir] [Annuler]
+### images-module-06-E6.10-avoir-d-acompte
+Acompte | Reçu le | RAC-MTR-2027-000009 · devis DEV-MTR-2027-000076 | 28/11/2027 | 300,00 € | Mode du remboursement Espèces | Carte bancaire | Chèque | Virement | Paiement en ligne | Référence {Numéro du virement, du chèque ou de l’opération} Facultative : PILIQI ne fait aucune opération de banque et note seulement le remboursement.
+### images-module-06-E6.10-avoir-detaxe
+Bordereau de détaxe. Ce ticket porte un bordereau de détaxe : après l’avoir, annulez-le dans PABLO, puis émettez-en un nouveau s’il reste des articles. | Smartphone Redmi Note 13 | 229,00 €
+### images-module-06-E6.10-avoir-motif-en-liste
+Carte microSD 128 Go | Précisez le motif * Remplacement offert après une erreur d’étiquette.
+### images-module-06-E6.10-avoir-refus-deja-credite
+Ce document est déjà entièrement crédité par l’avoir AV-MTR-2027-000033. | Cherchez d’abord le document à créditer.
+### images-module-06-E6.10-avoir-refus-ticket-transforme
+Ce ticket est déjà transformé en facture n° FAC-MTR-2027-000418 : créditez la facture.
+### images-module-07-E7.7-fiche-avoir-envois
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] Avoir AV-MTR-2027-000039 | [Télécharger le PDF] [Envoyer par e-mail] | AV-MTR-2027-000039 | FAC-MTR-2027-000414 | Rétractation | Camille Roux | ECR-A15 | Écran de remplacement Galaxy A15 | 65,83 € | 79,00 € | 65,83 € | 13,17 € | 79,00 € | Pose et main d’œuvre | 32,50 € | 39,00 € | 32,50 € | 6,50 € | 39,00 € | FILM-A15 | Film de protection écran | 12,42 € | 14,90 € | 12,42 € | 2,48 € | 14,90 € | 110,75 € | 22,15 € | 132,90 € | 50,00 € | Appliqué à la facture FAC-MTR-2027-000414 : 82,90 €, son restant dû, est soldé. Le reste du crédit, 50,00 €, est le bon d’avoir de ce client. | Envois | Date et heure | Nature | Destinataire | État | 03/12/2027 à 17:02 | camille.roux@courriel.example | Remis au serveur du destinataire | [Voir le message envoyé]
+### images-module-07-E7.7-fiche-avoir-retractation
+
+### images-module-07-E7.7-avoir-envoyer-par-e-mail
+Envoyer par e-mail | Le document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu. | Adresse e-mail * | Objet | Message (facultatif) Ajouté au texte de l’e-mail, avant votre signature. | 0 / 1 000 M’envoyer une copie | [Aperçu] | [Envoyer] [Annuler]
+### images-module-07-E7.7-avoir-prefere-le-papier
+Ce client a demandé ses factures sur papier. Imprimez-la et remettez-la-lui.
+### E8.4-fiche-avoir-situation
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Rennes · Rénovation ] | Avoir AV-RRN-2027-000007 | AV-RRN-2027-000007 | FAC-RRN-2027-000140 | Avancement surévalué | Mme Kerloc’h | GO-27 | Gros œuvre · avoir de la situation n° 1 | 3 636,36 € | 4 000,00 € | 10 % | 3 636,36 € | 363,64 € | 4 000,00 € | 3 636,36 € | 363,64 € | 4 000,00 € | 4 000,00 € | Avancement ramené | TTC au devis | Avancement avant | Avancement ramené à | TTC déjà facturé | Gros œuvre | 20 000,00 € | 80 % | 60 % | 16 000,00 € | 4 000,00 € | Une situation ne descend jamais sous l’avancement de son dernier document : la situation n° 2 à 70 % facturera 14 000,00 € − 12 000,00 € = 2 000,00 €.
+### F7.6-fiche-avoir-envoyer-par-e-mail
+
+### images-module-23-E23.8-rembourser-paiement-en-ligne
+Rembourser | Avoir AV-MTR-2027-000033 · Client comptoir | Crédit qui reste 199,00 € | Moyen du paiement d’origine Carte bancaire | PILIQI ne rembourse rien : vous rendez l’argent à votre client hors de PILIQI, puis vous le notez ici. | Montant (€) | Mode | Espèces | Le mode du paiement d’origine est proposé. | Le remboursement d’un paiement en ligne se fait dans votre compte chez Stripe, puis se note ici. | Date du remboursement | Le jour où l’argent est rendu : pas avant l’avoir, pas après aujourd’hui. | Référence facultatif | Numéro du virement, du chèque ou de l’opération. | [Annuler] [Noter le remboursement]
+### images-module-23-E23.8-rembourser-prerempli-depuis-la-facture
+Avoir AV-MTR-2027-000041 | Facture d’origine FAC-MTR-2027-000394 | Client SAS Nettoyage Pro Est | Émis le 03/12/2027 | Total 177,06 € | Avoir AV-MTR-2027-000041 · SAS Nettoyage Pro Est | Avoir AV-MTR-2027-000041 | Crédit qui reste 177,06 € | Moyen du paiement d’origine Paiement en ligne | Ouverte depuis « Noter le remboursement » de la facture FAC-MTR-2027-000394 : Stripe a signalé le remboursement du 03/12/2027. Chaque champ reste modifiable. | Prérempli : le mode du paiement d’origine. | Prérempli : le jour où Stripe dit avoir rendu l’argent. | Référence du remboursement chez Stripe.
+### N6.9-rembourser
+
+### N6.9-rembourser-especes
+Les espèces sortent de votre caisse ouverte (H. Perrin, ouverte le 03/12/2027) : le relevé de caisse les compte à part. Au-delà de 1 000,00 €, un remboursement en espèces est refusé (code monétaire et financier, L. 112-6). | Accord exprès du client pour un autre moyen Demandée pour une rétractation ou une résolution pour défaut de conformité : un autre mode que celui du paiement d’origine.
+### N6.9-rembourser-refus-montant
+Le remboursement ne dépasse pas le crédit qui reste : 199,00 €.

@@ -1,0 +1,71 @@
+Banque
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Mon cabinet · Cabinet Exemple
+Banque
+Votre compte professionnel, synchronisé chaque jour.
+Compte courant professionnel · Banque Exemple FR76 •••• •••• •••• 06411
+Solde au 03/12/2027 198 490,13 €
+Partagé avec le cabinet · lecture seule
+Opérations de novembre et décembre
+02/12 PRLV SEPA SCI OBERKAMPF LOYER DEC −5 040,00 € En cours au cabinet
+01/12 REMISE CB 29-30/11 TPE VIN +2 548,11 € En cours au cabinet
+01/12 REMISE CB 29-30/11 TPE MTR +2 742,57 € En cours au cabinet
+01/12 REMISE CB 29-30/11 TPE PAR +3 615,84 € En cours au cabinet
+30/11 FRAIS TENUE DE COMPTE NOVEMBRE −45,00 € En cours au cabinet
+30/11 COMMISSIONS CB NOVEMBRE (3 TPE) −747,39 € En cours au cabinet
+30/11 PRLV OPERATEUR MOBILE EXEMPLE RECHARGES 01-21/11 −5 358,00 € En cours au cabinet
+30/11 VERSEMENT ESPECES VIN +404,20 € En cours au cabinet
+30/11 VERSEMENT ESPECES MTR +485,06 € En cours au cabinet
+30/11 VERSEMENT ESPECES PAR +974,53 € En cours au cabinet
+30/11 CB PARKING SAINT-AMBROISE 30/11 −12,50 € En cours au cabinet
+30/11 VIR SALAIRES NOVEMBRE 2027 (7 VIREMENTS) −15 565,64 € Rapprochée par le cabinet
+29/11 REMISE CB 22-28/11 TPE VIN +7 887,14 € En cours au cabinet
+29/11 REMISE CB 22-28/11 TPE MTR +10 173,18 € En cours au cabinet
+29/11 REMISE CB 22-28/11 TPE PAR +12 711,24 € En cours au cabinet
+29/11 CB FLEURS ET COFFRETS 29/11 −285,00 € En cours au cabinet
+29/11 VIR SEPA MOBILTEILE GROSSHANDEL GM-DE-78110 −2 520,00 € En cours au cabinet
+27/11 CB STATION DU CANAL 27/11 −84,00 € En cours au cabinet
+26/11 VIR ECO-ORGANISME BONUS REPARATION 10/2027 +525,00 € En cours au cabinet
+26/11 VIR SEPA RECONDITIONNEUR ATLANTIQUE RA-27-1104 −3 020,00 € Rapprochée par le cabinet
+25/11 VIR SEPA OPERATEUR MOBILE EXEMPLE AF-OPE-10-2027 +3 000,00 € En cours au cabinet
+25/11 CB HOTEL DU PARC DES EXPOSITIONS −300,00 € En cours au cabinet
+25/11 PRLV SEPA CABINET EXEMPLE HONORAIRES −1 320,00 € Rapprochée par le cabinet
+23/11 CB BOUTIQUE EN LIGNE 23/11 −129,90 € En cours au cabinet
+22/11 CB RESTAURANT LE COMPTOIR 22/11 −95,00 € En cours au cabinet
+22/11 REMISE CB SEMAINE 3 TPE VIN +7 628,70 € Rapprochée par le cabinet
+22/11 REMISE CB SEMAINE 3 TPE MTR +9 765,84 € Rapprochée par le cabinet
+22/11 REMISE CB SEMAINE 3 TPE PAR +12 947,37 € Rapprochée par le cabinet
+21/11 VIR INST RACHAT LIVRE DE POLICE 2027-305 −320,00 € Rapprochée par le cabinet
+20/11 PRLV SEPA ENERGIE LOCALE VIN −216,00 € Rapprochée par le cabinet
+Afficher plus

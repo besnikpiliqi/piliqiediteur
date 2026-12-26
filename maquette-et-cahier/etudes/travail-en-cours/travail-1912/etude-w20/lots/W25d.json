@@ -1,0 +1,85 @@
+{
+ "lot": "W25d",
+ "ecrans": [
+  {
+   "id": "W25d-1",
+   "ecran": "Fenêtre de lecture du paiement d'un rachat RB-NTE-2027-0412, dans le suivi des pièces du dossier, vue par Inès B. : la pièce d'achat du rachat avec, sous la même case, son paiement (montant, mode, date, référence et, en espèces, la caisse et sa clôture) ; lecture seule, « Fermer ».",
+   "page_nouvelle": "R14.1-fenetre-paiement-du-rachat",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-suivi-des-pieces",
+    "chemin": "images-module-14/R14.1-suivi-des-pieces.html",
+    "compte": "Inès B., membre du cabinet, collaboratrice comptable du dossier",
+    "libelle": "RB-NTE-2027-0412",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 20 (le paiement d'un rachat se lit sur sa pièce d'achat, sous la même case)",
+   "modeles_vus_par_un_autre_compte": [
+    "14:R14.1-fenetre-rachat"
+   ],
+   "autres_boutons": [
+    "la même carte dans R14.1-fenetre-poser-une-question*, et dans N14.1-ventes-et-achats-suivi-des-pieces (Jean P.)"
+   ]
+  },
+  {
+   "id": "W25d-2",
+   "ecran": "Page « TVA » de SARL Troc Multimédia vue par Jean P., expert-comptable déclaré, juste après « Noter la CA3 » : la CA3 du 3e trimestre 2027 notée (montant payé, crédit reporté), bandeau de réussite court ; même état que E17.1 (vu par le propriétaire), avec l'en-tête et le menu de Jean P.",
+   "page_nouvelle": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "E14.2-noter-une-ca3",
+    "chemin": "images-module-14/E14.2-noter-une-ca3.html",
+    "compte": "Jean P., expert-comptable déclaré de SARL Troc Multimédia",
+    "libelle": "Noter la CA3",
+    "menu": "contenu"
+   },
+   "raison": "declaration-de-tva.md (noter une CA3 déposée) ; charges-et-tva.md (même écran pour la société et pour son comptable)",
+   "modeles_vus_par_un_autre_compte": [
+    "17:E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare"
+   ],
+   "autres_boutons": [
+    "« Noter la CA3 » de 17:F17.4-E14.2-noter-une-ca3 #24"
+   ]
+  },
+  {
+   "id": "W25d-3",
+   "ecran": "Fenêtre « Contre-passer l'affectation » d'une opération déjà affectée de la banque de SAS Mobile Express, vue par C. Martin : même fenêtre que N11.7 (vue par le propriétaire), avec l'en-tête et le menu de C. Martin ; son bouton principal mène à -apres (l'opération revenue à affecter, l'écriture de contre-passation notée).",
+   "page_nouvelle": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable",
+   "dossier": "images-module-11",
+   "depart": {
+    "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+    "chemin": "images-module-11/N11.1-banque-societe-vue-expert-comptable-declare-c-ma.html",
+    "compte": "C. Martin, expert-comptable déclaré de SAS Mobile Express",
+    "libelle": "Contre-passer l’affectation",
+    "menu": "contenu"
+   },
+   "raison": "comptabilite-cloture-banque-et-tresorerie.md (banque, rapprochement, lettrage, compte d'attente) : lire ce qui dit la contre-passation d'une affectation",
+   "modeles_vus_par_un_autre_compte": [
+    "11:N11.7-contre-passer-l-affectation"
+   ],
+   "autres_boutons": [
+    "« Contre-passer l’affectation » #26 et #29 de la même page"
+   ]
+  },
+  {
+   "id": "W25d-4",
+   "ecran": "Fenêtre « Affecter un remboursement » à une opération de la banque de SAS Mobile Express, vue par C. Martin : même fenêtre que N11.7-affecter-un-remboursement (vue par le propriétaire), avec l'en-tête et le menu de C. Martin ; son bouton principal mène à -apres.",
+   "page_nouvelle": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "dossier": "images-module-11",
+   "depart": {
+    "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+    "chemin": "images-module-11/N11.1-banque-societe-vue-expert-comptable-declare-c-ma.html",
+    "compte": "C. Martin, expert-comptable déclaré de SAS Mobile Express",
+    "libelle": "Affecter",
+    "menu": "contenu"
+   },
+   "raison": "paiements-et-avoirs.md (remboursement noté) ; comptabilite-cloture-banque-et-tresorerie.md (banque)",
+   "modeles_vus_par_un_autre_compte": [
+    "11:N11.7-affecter-un-remboursement"
+   ],
+   "autres_boutons": [
+    "« Affecter » #34 et #35 de la même page"
+   ]
+  }
+ ]
+}

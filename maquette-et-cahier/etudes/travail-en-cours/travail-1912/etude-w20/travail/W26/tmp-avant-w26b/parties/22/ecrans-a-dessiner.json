@@ -1,0 +1,71 @@
+{
+ "partie": "22",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 31,
+   "libelle": "Lyon 3e · Guillotière Clos le 03/12/2027",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000089",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee",
+   "index": 54,
+   "libelle": "Voir ACH-MTR-2027-000088",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee",
+   "index": 56,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "index": 46,
+   "libelle": "Voir ACH-MTR-2027-000089",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "index": 47,
+   "libelle": "Voir ACH-MTR-2027-000088",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "raison": "liste des factures d'achat du même compte (H. Perrin) : la liste dessinée, sans filtre « brouillon » (même écran, autres données)"
+  },
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 50,
+   "libelle": "Voir",
+   "cible": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "raison": "liste des factures d'achat du même compte (H. Perrin) : la liste dessinée, sans filtre « piece » (même écran, autres données)"
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+PDF de l'attestation de l'éditeur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · PDF de l'attestation de l'éditeur : le fichier PDF que donne « Télécharger l'attestation (PDF) » de l'écran de l'attestation, lu dans une fenêtre : l'établissement, son SIRET, la version de PILIQI, la date d'acquisition, le volet 1 de l'éditeur et le volet 2 encore à signer (caisse-et-clotures.md l. 114 à l. 118).
+Ajout · une attestation individuelle par établissement et par version majeure, établie au nom du représentant légal de l'éditeur, qui en signe le modèle ; la date d'acquisition est celle de la validation de la société (caisse-et-clotures.md l. 114).
+Ajout · l'attestation dit « caisse sécurisée », jamais « certifiée », et ne couvre que ce qui est enregistré dans PILIQI (caisse-et-clotures.md l. 115 et l. 116).
+Ajout · l'obligation et la preuve citent l'art. L. 216-40 du CIBS et les art. 286, I, 3° bis et 1770 duodecies du CGI dans leur rédaction en vigueur (caisse-et-clotures.md l. 117).
+Ajout · le volet 2, à signer par le représentant légal de la société, dans l'application ou à la main (caisse-et-clotures.md l. 118).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Attestation
+Attestation de la caisse sécurisée
+Attestation individuelle de l'éditeur
+Établissement Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 00029
+Version de PILIQI 1.4.0
+Établie le 15/01/2027
+Télécharger l'attestation (PDF)
+Volet 2 · signature du représentant légal
+Signataire S. Haddad, représentant légal
+État À signer
+Votre mot de passe
+[CHAMP ]
+Il est redemandé pour signer.
+Signer le volet 2
+Ce que dit la loi
+L'obligation de la caisse sécurisée est celle de l'art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve par l'attestation est celle des art. 286, I, 3° bis et 1770 duodecies du CGI, dans leur rédaction issue de la loi n° 2026-103 du 19/02/2026 et, pour l'art. 286, de la loi n° 2026-534 du 25/06/2026.
+Attestation de la caisse sécurisée
+Fichier PDF téléchargé : attestation-caisse-securisee-MTR-1.4.0.pdf
+Attestation de la caisse sécurisée Attestation individuelle de l'éditeur
+PILIQI Version 1.4.0
+Établissement
+Société
+SAS Mobile Express · SIREN 005 569 900
+Établissement
+Montreuil · Croix-de-Chavaux
+SIRET
+005 569 900 00029
+Version de PILIQI
+1.4.0 (version majeure 1)
+Date d'acquisition
+15/01/2027, jour de la validation de la société
+Établie le
+15/01/2027
+Volet 1 · attestation de l'éditeur
+L'éditeur de PILIQI, par son représentant légal, atteste que la caisse sécurisée de PILIQI, dans sa version majeure 1, satisfait aux conditions d'inaltérabilité, de sécurisation, de conservation et d'archivage des données d'encaissement.
+L'obligation de la caisse sécurisée est celle de l'art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve par l'attestation est celle des art. 286, I, 3° bis et 1770 duodecies du CGI, dans leur rédaction issue de la loi n° 2026-103 du 19/02/2026 et, pour l'art. 286, de la loi n° 2026-534 du 25/06/2026.
+L'attestation ne couvre que ce qui est enregistré dans PILIQI : un autre outil qui encaisse lui-même des particuliers a ses propres obligations (CGI, art. 286, I, 3° bis ; BOI-TVA-DECLA-30-10-30, § 40 et 280).
+Pour l'éditeur
+Le représentant légal de l'éditeur
+Modèle signé pour la version majeure 1
+Volet 2 · signature du représentant légal de la société
+Signataire
+S. Haddad, représentant légal de SAS Mobile Express
+État
+À signer
+Date
+Signature du représentant légal
+Attestation délivrée par établissement et par version majeure de PILIQI, valable pour ses versions mineures · PILIQI dit « caisse sécurisée », jamais « certifiée ».
+Fermer

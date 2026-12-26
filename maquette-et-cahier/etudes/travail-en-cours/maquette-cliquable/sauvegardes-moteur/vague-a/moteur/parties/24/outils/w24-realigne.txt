@@ -1,0 +1,12 @@
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #102 -> #109 « Annuler »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #101 -> #108 « Fermer »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #103 -> #110 « Continuer sur la page de Prestataire d’encaissement (fictif) »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #92 -> #95 « Ouvrir »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #93 -> #96 « Ouvrir »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #94 -> #98 « Ouvrir »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #95 -> #100 « Ouvrir »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #96 -> #103 « Ouvrir »
+w20.json : retirée (élément disparu) : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #97 « Ouvrir » (hors)
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #98 -> #105 « Ouvrir »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #99 -> #106 « Ouvrir »
+w20.json : déplacée : N24.2-fenetre-changer-moyen-paiement-cabinet-exemple #100 -> #107 « Ouvrir »

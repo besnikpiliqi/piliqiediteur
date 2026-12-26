@@ -1,0 +1,142 @@
+Factures d'achat · onglet « Reçues »
+Annotation de maquette · ne se code pas
+Nouveau · N9.4 · Aucun motif choisi : le refus est refusé en alerte claire, « Refuser la facture » reste sans effet, rien n'est envoyé.
+Cycle de vie · un refus de facture reçue (statut 210) porte un motif de la liste officielle et ne se reprend pas ; une contestation (statut 207, « En litige ») se reprend (règle : facture-electronique.md ).
+Décision du 12/12/2026 · les factures reçues se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (règle : facture-electronique.md ).
+Q9.4 , recommandation appliquée (a) : « Refuser » (statut 210, motif obligatoire) et « Contester » (statut 207, en litige) ; les autres statuts facultatifs ne s'envoient pas (règle : facture-electronique.md ).
+Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).
+Retiré · « Charges de l'établissement » : cette entrée ne se montre qu'au responsable coché « Charges : ajouter », le propriétaire voyant ces charges à la page « Charges » de l'espace de la société (ecrans.md l. 96).
+Changé · Adresse de réception de Montreuil · Croix-de-Chavaux : « 005569900_00556990067341 » devient « 005569900_00556990000029 », le SIREN et le SIRET de la base (maquette/demo/fictif/m01.js l. 98 ; nouveau-piliqi.md l. 34).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+DM-2027-118452
+Facture reçue · DM-2027-118452
+Importer en brouillon d'achat
+Refuser
+Contester
+Document
+Distrimobile France
+SAS · 18 rue des Entrepôts, 94200 Ivry-sur-Seine
+SIREN 009 307 554 · SIRET 009 307 554 00015
+N° de TVA FR60009307554
+Facture n° DM-2027-118452
+Date : 02/12/2027
+Échéance : 01/01/2028
+Nature : Livraisons de biens
+Facturé à
+SAS Mobile Express
+SIREN 005 569 900 · N° de TVA FR07005569900
+Établissement Montreuil · Croix-de-Chavaux, 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Désignation
+Qté
+PU HT
+TVA
+Total HT
+Smartphones Nova A15 128 Go
+12
+98,00 €
+20 %
+1 176,00 €
+Total HT 1 176,00 €
+TVA 20 % sur 1 176,00 € 235,20 €
+Net à payer 1 411,20 €
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Distrimobile France
+SIREN du fournisseur 009 307 554
+Numéro DM-2027-118452
+Date 02/12/2027
+Reçue le 02/12/2027
+Adresse de réception 005569900_00556990000029
+Genre Marchandises : elle s'importe en brouillon de facture d'achat.
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+TVA
+Smartphones Nova A15 128 Go × 12
+1 176,00 €
+20 %
+Total
+1 176,00 €
+TVA 235,20 € · TTC 1 411,20 €
+Historique des statuts
+Date
+Statut
+Détail
+02/12/2027
+Déposée par le fournisseur
+statut 200
+02/12/2027
+Attribuée à l'établissement
+adresse de réception exacte
+Refuser la facture
+Distrimobile France · DM-2027-118452
+Un refus est définitif : le fournisseur devra émettre un avoir.
+Facture DM-2027-118452 · Distrimobile France
+TTC 1 411,20 €
+Motif du refus
+Choisir un motif
+Montant de la facture erroné (MONTANT_ERR)
+Montant total erroné (MONTANTTOTAL_ERR)
+Erreur de calcul de la facture (CALCUL_ERR)
+Taux de TVA erroné (TX_TVA_ERR)
+Prix unitaires incorrects (PU_ERR)
+Quantité facturée incorrecte (QTE_ERR)
+Remise erronée (REM_ERR)
+Article facturé incorrect (ART_ERR)
+Livraison incomplète / non effectuée (LIVR_INCOMP)
+Qualité d'article livré incorrecte (QUALITE_ERR)
+Facture non conforme à la commande (FACT_NON_CONFORME)
+Transaction inconnue (TRANSAC_INC)
+Facture en doublon (déjà émise / reçue) (DOUBLON)
+Mention légale manquante (NON_CONFORME)
+Modalités de paiement incorrectes (MODPAI_ERR)
+Référence incorrecte (REF_ERR)
+Contrat terminé (CONTRAT_TERM)
+Erreur de destinataire (DEST_ERR)
+Erreur de routage (ROUTAGE_ERR)
+Autre (AUTRE)
+Liste de l'annexe 7 des spécifications externes. Les motifs permis pour un refus restent à vérifier dans la norme XP Z12-012.
+Précision facultative
+Le taux de TVA des chargeurs est de 20 %, la ligne indique 10 %.
+Code de votre application d'authentification
+[CHAMP ]
+Saisissez les 6 chiffres du code.
+Annuler
+Refuser la facture

@@ -1,0 +1,75 @@
+Couper le compte : fenêtre
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre « Couper le compte de la société », ouverte sur N23.8-compte-de-la-societe-branche par S. Haddad, propriétaire (integrations-et-paiement-en-ligne.md l. 19, l. 20, l. 21 et l. 22 (QP1) ; donnees-fixes-des-images.md l. 170 (QM99)).
+Changé · la page derrière la fenêtre → celle de N23.8-compte-de-la-societe-branche (integrations-et-paiement-en-ligne.md l. 19, l. 20, l. 21 et l. 22 (QP1) ; donnees-fixes-des-images.md l. 170 (QM99)).
+Changé · « Couper le compte Mobile Express · Montreuil · Croix-de-Chavaux » → « Couper le compte Stripe de la société » (integrations-et-paiement-en-ligne.md l. 19, l. 20, l. 21 et l. 22 (QP1) ; donnees-fixes-des-images.md l. 170 (QM99)).
+Changé · « Les liens ouverts se ferment et aucun nouveau ne s'ouvre. » → « Les liens ouverts de tous les établissements qui se servent de ce compte se ferment (Paris 11e · Oberkampf, Rennes · Rénovation) et aucun nouveau ne s'ouvre. Les établissements qui ont leur propre compte le gardent. » (integrations-et-paiement-en-ligne.md l. 19, l. 20, l. 21 et l. 22 (QP1) ; donnees-fixes-des-images.md l. 170 (QM99)).
+Changé · le titre de la page « Paiement en ligne » → « Compte Stripe de la société » et son sous-titre « Mobile Express · Montreuil · Croix-de-Chavaux » → « SAS Mobile Express » : l'écran est celui de la société, pas celui d'un établissement (le plan ne le dit pas ; integrations-et-paiement-en-ligne.md l. 19, l. 20, l. 21 et l. 22 (QP1) ; donnees-fixes-des-images.md l. 170 (QM99)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · ligne « Mobile Express · Créteil · Soleil » de la liste des établissements (sous la fenêtre aussi, sur les deux pages de fenêtre) : « Son propre compte » → « Son propre compte · Coupé d'office » (fermé le 30/11/2027, comme N23.5 le montre déjà) ; les ajouts hors plan (titre « Compte Stripe de la société », sous-titre « SAS Mobile Express », fenêtres « Brancher le compte » / « Couper le compte » avec « Stripe de … », cibles du menu N23.9 « PAR ») restent (QM105, option a) (donnees-fixes-des-images.md l. 174 ; integrations-et-paiement-en-ligne.md l. 34).
+Changé · pastille d'état « Branché » → « Connecté » (même couleur, QM213) (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe » ; integrations-et-paiement-en-ligne.md, « Connexion (Stripe Connect »)
+Changé · « Titulaire lu chez Stripe SAS Mobile Express · SIREN 005 569 900 » → « Nom lu chez Stripe SAS Mobile Express » : Stripe ne donne pas le SIREN (integrations-et-paiement-en-ligne.md, « À la connexion, PILIQI lit chez Stripe le nom légal »)
+Changé · « Branché le 22/11/2027 à 10:05 par S. Haddad » → « Connecté le 22/11/2027 à 10:05 par S. Haddad » : les écrans disent « connecter » le compte Stripe (integrations-et-paiement-en-ligne.md, « Connexion (Stripe Connect » ; integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe »)
+Changé · « Changer le secret des notifications Couper le compte » → « Couper le compte » : aucun écran d'une société n'a de geste sur un secret (integrations-et-paiement-en-ligne.md, « PILIQI ne garde d'un compte connecté »)
+Changé · « Son propre compte · Coupé d'office » → « Son propre compte · Coupé » (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe » ; integrations-et-paiement-en-ligne.md, « “Couper le compte” (propriétaire »)
+Ajout · dans la liste « Établissements », le bouton « Connecter un autre compte » sur les lignes de Paris 11e · Oberkampf et de Rennes · Rénovation, et « Ouvrir » sur les lignes qui ont leur propre compte (QM210) (integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision » ; comptes-et-equipe.md, « Lui sont aussi réservés, avec la double authentification, la connexion »)
+Changé · « Les contestations et remboursements de vos paiements passés seront encore lus jusqu'au 03/03/2029. » → « Les contestations, les remboursements et les versements de vos paiements passés se liront encore jusqu'au 03/03/2029 ; PILIQI débranchera ensuite le compte chez Stripe. » (integrations-et-paiement-en-ligne.md, « “Couper le compte” (propriétaire »)
+Changé · « Vous pourrez brancher un compte plus tard. » → « Vous pourrez connecter un compte plus tard. » (integrations-et-paiement-en-ligne.md, « Connexion (Stripe Connect »)
+Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d'écran des notifications ni des versements sur la page d'un compte ; « Intégrations » montre l'état des comptes et les paiements pas encore versés, les versements se lisent et s'affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).
+Retiré · « Dernière notification reçue » de la carte : aucune règle ne la demande ; une notification de Stripe ne se garde que réduite, dans le journal des interfaces, qui n'est pas un écran de la société (emails-audit-fichiers.md l. 46).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Compte Stripe de la société
+SAS Mobile Express
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte Stripe de SAS Mobile Express : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+ST
+Compte Stripe de la société
+Compte de SAS Mobile Express, pour chaque établissement qui n'a pas son propre compte
+Connecté
+Identifiant chez Stripe acct_…4K9D
+Nom lu chez Stripe SAS Mobile Express
+Connecté le 22/11/2027 à 10:05 par S. Haddad
+Couper le compte
+Établissements
+ST
+Paris 11e · Oberkampf
+Se sert du compte de la société
+Connecter un autre compte
+ST
+Rennes · Rénovation
+Se sert du compte de la société
+Connecter un autre compte
+ST
+Montreuil · Croix-de-Chavaux
+Son propre compte
+Ouvrir
+ST
+Mobile Express · Vincennes
+Son propre compte
+Ouvrir
+ST
+Mobile Express · Créteil · Soleil
+Son propre compte · Coupé
+Ouvrir
+Couper le compte
+Stripe de la société
+Les liens ouverts de tous les établissements qui se servent de ce compte se ferment (Paris 11e · Oberkampf, Rennes · Rénovation) et aucun nouveau ne s'ouvre. Les établissements qui ont leur propre compte le gardent. Les contestations, les remboursements et les versements de vos paiements passés se liront encore jusqu'au 03/03/2029 ; PILIQI débranchera ensuite le compte chez Stripe.
+Vous pourrez connecter un compte plus tard.
+Annuler Couper

@@ -1,0 +1,36 @@
+Votre lien · NIC refusé
+P PILIQI
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 4 sur 6 Après votre e-mail
+Établissements
+Vos établissements
+Cochez ceux que vous gérez dans PILIQI, un SIRET chacun, et confirmez ce qu'ils font.
+BRASSERIE DU QUAI
+SIREN 006 371 298 · SAS · lu au répertoire Sirene le 03/12/2027
+Adresse confirmée
+Établissements saisis à la main : cinq essais refusés
+NIC de l'établissement
+[CHAMP 123]
+Le NIC compte 5 chiffres : les derniers chiffres du SIRET de l'établissement, après le SIREN.
+NIC de l'établissement
+[CHAMP 00017]
+Ce SIRET n'est pas valide : vérifiez le NIC de l'établissement.
+NIC de l'établissement
+[CHAMP 00099]
+Ce SIRET est inconnu du répertoire Sirene de l'INSEE : vérifiez le NIC.
+NIC de l'établissement
+[CHAMP 00057]
+Cet établissement est fermé au répertoire Sirene de l'INSEE.
+NIC de l'établissement
+[CHAMP 00010]
+Cet établissement n'est pas rattaché à cette entreprise au répertoire Sirene de l'INSEE.
+Chaque refus dit pourquoi, sous le champ ; rien ne s'enregistre tant qu'un NIC est refusé.
+Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

@@ -1,0 +1,139 @@
+{
+ "partie": "site-public/abonnements",
+ "ecrans": [
+  {
+   "code": "SP8",
+   "galerie": "Abonnements de PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP8-abonnements.html",
+     "titre": "Abonnements de PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "13 € par mois, et vous ajoutez ce qui vous sert",
+     "Le forfait",
+     "Les fonctions que vous ajoutez",
+     "En plus, hors du plafond",
+     "Vous payez",
+     "Votre abonnement",
+     "Ce que comprend déjà le forfait",
+     "Vendre",
+     "Encaisser",
+     "Paiement par lien iChaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en plus des frais de Stripe.",
+     "Acheter et stocker",
+     "Facture électronique",
+     "Votre équipe",
+     "Votre activité",
+     "Garder",
+     "Huit fonctions, une à une",
+     "TVA en temps réel",
+     "Charges",
+     "Devis en ligne",
+     "Chiffres clés",
+     "Trésorerie",
+     "Comptabilité",
+     "Votre comptable",
+     "Stockage",
+     "Trois sociétés, trois prix",
+     "Une boutique",
+     "Un restaurant",
+     "Trois établissements",
+     "Vous gardez la main sur ce que vous payez",
+     "Votre mois commence plus tard",
+     "Ajouter, retirer",
+     "Douze mois sans hausse",
+     "Partir",
+     "Ce qu’on nous demande sur les prix",
+     "Commencez par 14 jours gratuits"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "TVA en temps réel 8 €La TVA de chaque mois et la déclaration (CA3) préparée.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges 8 €Vos frais, leur pièce et leur TVA déductible.Prise avec « TVA en temps réel » ou « Compta",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Comptabilité 15 €Des écritures à la liasse fiscale.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Votre comptable 15 €Il travaille avec vous, sur ce que vous lui ouvrez.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Devis en ligne 8 €Votre client l’accepte et le signe par un lien.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chiffres clés 5 €Graphiques, bénéfice et meilleurs produits.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Trésorerie 5 €Banque, espèces et semaines à venir.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Stockage 5 €Vos pièces déposées, sans limite de place.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Autres établissements, 20 € chacunAucun1 de plus2 de plus3 de plus4 de plus5 de plus",
+      "type": "select",
+      "choix": [
+       "Aucun",
+       "1 de plus",
+       "2 de plus",
+       "3 de plus",
+       "4 de plus",
+       "5 de plus"
+      ]
+     },
+     {
+      "libelle": "Autres comptes, 5 € chacunAucun1 de plus2 de plus3 de plus5 de plus10 de plus",
+      "type": "select",
+      "choix": [
+       "Aucun",
+       "1 de plus",
+       "2 de plus",
+       "3 de plus",
+       "5 de plus",
+       "10 de plus"
+      ]
+     },
+     {
+      "libelle": "Factures par mois50, comprises100 factures200 factures500 factures1 000 factures2 000 factures",
+      "type": "select",
+      "choix": [
+       "50, comprises",
+       "100 factures",
+       "200 factures",
+       "500 factures",
+       "1 000 factures",
+       "2 000 factures"
+      ]
+     },
+     {
+      "libelle": "Chaque mois",
+      "type": "radio",
+      "nom": "rythme"
+     },
+     {
+      "libelle": "À l’année, 15 % de moins",
+      "type": "radio",
+      "nom": "rythme"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

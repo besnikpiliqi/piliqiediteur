@@ -1,0 +1,76 @@
+DSN télétransmise · option a de la question Q18.2 · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Nouvel écran · DSN télétransmise par PILIQI : la page du dossier 0655 après « Télétransmettre la DSN », option a de la question Q18.2 : l'état « Télétransmise le 13/12/2027 », le mandat du signataire et l'accusé de réception, sans le bouton qui vient de servir (equipe-du-cabinet.md l. 31).
+Question ouverte · Q18.2 : option a de l'étude, recommandée et non appliquée ; la décision de l'éditeur du 07/12/2026 s'applique en attendant : le canal par lequel une DSN partirait de PILIQI n'est pas choisi, aucune DSN n'en part, et celle qui est déposée hors de PILIQI se note (missions-du-cabinet.md l. 31).
+Question ouverte · si l'éditeur dit non, cette page se retire : les écrans « DSN à déposer » et « Noter le dépôt de la DSN » valent pour toute option.
+Changé · Barre des onglets du dossier 0655, vue par Sarah V., gestionnaire de paie : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » s'ouvre ; « Juridique » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+DSN de novembre télétransmise
+Télétransmise le 13/12/2027 par le partenaire DSN de PILIQI ; l'accusé de réception est reçu.
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Gestionnaire de paie dépose les pièces de paie et note les DSN
+Salariés
+2
+au journal de paie de novembre
+Brut de novembre
+4 300,00 €
+repris du journal de paie
+Net du mois
+3 281,00 €
+repris du journal de paie
+Charges patronales
+817,00 €
+au dépôt du journal
+DSN de novembre · échéance le 15/12/2027
+Pièces de paie déposées
+À déposer avant le 15/12
+Télétransmise le 13/12
+État Télétransmise le 13/12/2027
+Télétransmise par le partenaire DSN de PILIQI au titre du mandat de Claire D., expert-comptable inscrite au tableau de l'Ordre de Lyon, n° 14-0042871. Accusé de réception reçu par l'interface.
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Noter le dépôt de la DSN

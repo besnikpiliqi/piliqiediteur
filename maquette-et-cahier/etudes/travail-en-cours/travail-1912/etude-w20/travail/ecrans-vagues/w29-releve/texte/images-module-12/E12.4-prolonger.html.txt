@@ -1,0 +1,128 @@
+Stock et occasions
+Annotation de maquette · ne se code pas
+Ajout · E12.4 · La fenêtre « Prolonger » sur le dépôt n° 2027-829 : la nouvelle date de fin et le nouveau prix de vente convenu ; elle ajoute une mention datée à la ligne du livre, sans rien changer à la ligne.
+D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police, dépôt-vente et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 5
+Livre de police
+Dépôt-vente 3
+TVA sur marge
+Objets en dépôt
+3
+760,00 € au prix convenu
+Vendus, à régler
+1
+105,00 € dus aux déposants
+Arrivés à échéance
+1
+Dépôt n° 2027-829
+Registre des dépôts · 6 lignes
+Tous 6
+Arrivés à échéance 1
+Vendus, à régler 1
+N° d'ordre
+Déposé le
+Objet
+Déposant
+Prix convenu
+Somme due
+Fin du dépôt
+État
+2027-827
+22/11
+Console PlayStation 4 Pro et 2 manettes
+MEUNIER Ilyes
+180,00 €
+126,00 € 70 %
+—
+Réglé le 02/12
+Imprimer le contrat
+2027-828
+23/11
+Guitare électrique et petit ampli
+AUBERT Rose
+260,00 €
+182,00 € 70 %
+21/02/2028
+En dépôt
+Prolonger
+Rendre l'objet
+2027-829
+24/11
+Casque de réalité virtuelle
+BLANCHARD Théo
+210,00 €
+147,00 € 70 %
+02/12/2027
+À l'échéance
+Rendre l'objet
+Prolonger
+2027-830
+25/11
+Enceinte connectée haut de gamme
+AUBERT Sami
+150,00 €
+105,00 € 70 %
+23/02/2028
+Vendu, à régler
+Régler le déposant
+2027-831
+26/11
+Tablette graphique et stylet
+BARRE Lina
+90,00 €
+63,00 € 70 %
+—
+Rendu le 02/12
+Imprimer la restitution
+2027-832
+27/11
+Drone de loisir avec 3 batteries
+VIDAL Emma
+290,00 €
+203,00 € 70 %
+25/02/2028
+En dépôt
+Prolonger
+Rendre l'objet
+En clair En dépôt-vente, l'objet reste au déposant jusqu'à la vente ; l'établissement le vend en son nom, sur la marge : prix de vente moins la somme due au déposant. Le déposant se règle à part, par « Régler le déposant ».
+Prolonger · n° 2027-829
+Dépôt n° 2027-829 · Casque de réalité virtuelle
+Fin actuelle : 02/12/2027 · prix convenu : 210,00 €.
+Nouvelle date de fin [CHAMP 02/03/2028]
+Nouveau prix de vente convenu (€) [CHAMP 189,00] Pas au-dessous du prix minimum du contrat, s'il en a un.
+La ligne n° 2027-829 du livre reçoit une mention datée : nouvelle date de fin et nouveau prix.
+Annuler
+Prolonger le dépôt

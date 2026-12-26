@@ -1,0 +1,48 @@
+Refus : activités, administrateur d'une sélection
+Annotation de maquette · ne se code pas
+Données fixes · SIREN 007 788 995 de Maison Ferrand : l'ancien numéro avait une clé fausse (demonstration.md l. 34) (F1.4).
+Données fixes · les SIRET du même SIREN suivent (00778899500020) : chacun passe la clé de Luhn, comme les SIRET de Maison Ferrand du module 1 (images-module-1/LISEZMOI.md l. 29 à 35) (F1.4).
+Retiré · rien : tout l'écran d'origine est gardé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+LF L. Ferrand Administrateur, une partie des établissements (Fort-de-France)
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Charges
+Télécharger les documents
+Établissements
+Fort-de-France · Martinique
+Fort-de-France · Martinique
+Ouvert
+[CHAMP FDF]
+Répertoire Sirene
+SIRET
+00778899500020
+Établissement au répertoire Sirene
+vérifié
+Territoire
+Martinique
+Lu au répertoire Sirene, à la commune de l'établissement, il fixe le taux de TVA proposé et l'heure de l'établissement, et ne change plus.
+NIC de l'établissement [CHAMP 00020] Les 5 derniers chiffres du SIRET, après le SIREN : il se corrige tant que votre société n'est pas validée, contrôlé au répertoire Sirene.
+Adresse [CHAMP 12 rue Victor Hugo]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 97200]
+Ville [CHAMP Fort-de-France]
+Pays * [CHAMP FR]
+Établissement
+Nom de l'établissement * [CHAMP Fort-de-France · Martinique]
+Code de l'établissement [CHAMP FDF] Il figure déjà dans les numéros des documents de l'établissement : il ne change plus.
+Adresse e-mail de l'établissement [CHAMP [adresse masquée]]
+Activités de l'établissement
+Elles ouvrent ce que la loi demande en plus ; le code d'activité du répertoire Sirene les propose.
+Votre compte n'a pas l'autorisation « Accès à tous les établissements de la société ».
+[CASE cochee grisee] Revente d'articles Produits suivis en stock, achats de marchandises, fournisseurs, stock, inventaire.
+[CASE grisee] Objets d'occasion Livre de police, rachats, dépôt-vente, TVA sur la marge. Demande aussi « Revente d'articles ».
+[CASE grisee] Restauration « Sur place » ou « À emporter » sur chaque vente, deux taux par article.
+[CASE grisee] Hébergement Nuitées, taxe de séjour, son état et son reversement.
+[CASE grisee] Chantiers Factures de situation, retenue de garantie, autoliquidation de la sous-traitance.
+[CASE grisee] Location Contrats de location à durée, dépôts de garantie reçus, rendus ou gardés.

@@ -1,0 +1,73 @@
+Changer le numéro ou l'état de la TGCA · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Changer le numéro de la TGCA ou son état : fenêtre ouverte par « Changer » dans « TGCA de Saint-Martin » par C. Ferrand, propriétaire de SAS Maison Ferrand : le numéro d'identification et l'état mensuel ou trimestriel, avec le code de double authentification (territoires-et-ventes-hors-de-france.md l. 32).
+Ajout · l'état de la TGCA est mensuel, ou trimestriel au choix quand la TGCA de l'année est inférieure à 2 000 € ; réglage daté, en ajout seul (territoires-et-ventes-hors-de-france.md l. 32).
+Ajout · enregistrer un réglage fiscal commun, la TGCA comprise, demande un code de la double authentification, même sur un appareil de confiance (tva-exigible-et-regimes.md l. 74 ; connexion-et-securite.md l. 40).
+Données fixes · numéro 97 000 0123 456 et état trimestriel depuis le 01/01/2027, comme la fenêtre « TGCA de Saint-Martin » ; la date d'effet 01/01/2028 est un exemple.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Paramètres fiscaux de la société
+Régime de TVA *
+Réel normal, déclaration mensuelle (CA3)
+Réel normal, déclaration trimestrielle (CA3)
+Franchise en base de TVA
+Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d'affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l'année précédente et 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n'existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l'e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.
+[CASE] Option pour les débits
+Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d'après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises.
+Mois de fin d'exercice *
+Janvier
+Février
+Mars
+Avril
+Mai
+Juin
+Juillet
+Août
+Septembre
+Octobre
+Novembre
+Décembre
+Verrouillé depuis la première vente de l'un de vos établissements.
+[CASE] La société est membre d'un assujetti unique (groupe TVA, art. 256 C du CGI)
+PILIQI ne gère pas encore les sociétés membres d'un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n'est possible.
+Enregistrer
+Changer le numéro ou l'état
+TGCA de Saint-Martin · SAS Maison Ferrand · SIREN 007 788 995
+Numéro d'identification TGCA
+[CHAMP 97 000 0123 456]
+Actuel : 97 000 0123 456 · depuis le 01/01/2027.
+État de la TGCA
+[CHAMP et-m] Mensuel
+[CHAMP et-t] Trimestriel Permis quand la TGCA de l'année est inférieure à 2 000 €.
+Date d'effet
+[CHAMP 01/01/2028]
+Premier jour d'un mois. Actuel : trimestriel depuis le 01/01/2027.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres, même sur un appareil de confiance.
+Annuler Enregistrer

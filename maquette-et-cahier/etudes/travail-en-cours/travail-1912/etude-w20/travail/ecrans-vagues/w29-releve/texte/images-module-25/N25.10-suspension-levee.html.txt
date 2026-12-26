@@ -1,0 +1,43 @@
+Lever une suspension
+Annotation de maquette · ne se code pas
+Nouvel écran · Levée d'une suspension par deux opérateurs.
+Ajout · seul l'éditeur la lève, par deux opérateurs, notifiée de même ; ni une réouverture ni un paiement ne la lèvent (administration-de-l-editeur.md l. 55 ; societe-et-etablissements.md l. 22).
+D5 · suspension d'une société ou d'un seul établissement, par deux opérateurs ; la suspension pour impayé est distincte et se lève au paiement (administration-de-l-editeur.md l. 56).
+Données fixes · société, établissement et dates de la maquette ; justification et pièce inventées.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Lever la suspension
+Procédure de l'éditeur · à deux opérateurs
+La règle. Seul l'éditeur lève sa suspension, par deux opérateurs ; ni une réouverture ni un paiement ne la lèvent.
+La règle. Seul l'éditeur lève sa suspension, par deux opérateurs ; ni une réouverture ni un paiement ne la lèvent.
+Ce que vous saisissez
+Société
+SARL Atelier Morel · 001 122 332
+Justification
+Le motif a cessé : vérifié avec la société le 02/12/2027.
+Vingt caractères au moins.
+Ce que verra la société
+Journal d'audit « Suspension levée »
+Bandeau ou « À faire » « La suspension a été levée par l'éditeur le 03/12/2027. » (une fois)
+E-mail E-mail : « La suspension est levée » (EM25.9)
+Ce geste se prépare ici ; un autre opérateur l'approuve depuis sa propre session, dans les 24 heures, sinon il échoit.
+Préparer Annuler

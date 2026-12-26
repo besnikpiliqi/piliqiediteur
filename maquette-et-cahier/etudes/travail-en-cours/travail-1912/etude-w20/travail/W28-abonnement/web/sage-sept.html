@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html>
+    <head>
+		<link rel="shortcut icon" href="/portal/app/images/customportlets/sage/images/favicon.ico" />
+
+		<!--START CSS-->
+<!--html standard-->
+<meta charset="utf-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--link rel="icon" href="https://ux-repo.sage.com/favicon.ico"-->
+<!--link rel="shortcut icon" type="image/png" href="https://ux-repo.sage.com/favicon-32x32.png"-->
+<link rel="icon" href="https://sage.rightanswers.com/portal/app/customportlets/sage/images/favicon.ico">
+
+<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.6.3/css/font-awesome.css">
+<link rel="stylesheet" href="/portal/app/css/generated/social-ss-styles.css">
+
+<link rel="stylesheet" href="https://fonts.sage.com/sage.css">
+<link rel="stylesheet" href="https://ux-repo.sage.com/sage-dls-custom-2022.css">
+<!-- link rel="stylesheet" href="https://ux-repo.sage.com/stylesheets/sage-dls-custom-2022-ra.css" -->
+<!-- use the local style sheet include below, and comment out the one above, when asked to do design work -->
+<link rel="stylesheet" href="/portal/app/customportlets/sage-cdn/sage-dls-custom-2022-ra.css">
+
+
+<!-- script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js" --><!-- /script -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
+<script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.2.1/react.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/react/15.2.1/react-dom.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/autocomplete.js/0.20.1/autocomplete.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/classnames/2.2.5/index.min.js"></script>
+<script type="text/javascript" src="/portal/app/javascript/main.js"></script>
+
+<script src="/portal/app/javascript/config-ss.jsp"></script>
+<script src="/portal/app/javascript/social-ss/labels.jsp?v=21"></script>
+<script src="/portal/app/javascript/social-ss/app.js"></script>
+<script src="/portal/app/javascript/social-ss/bundle.min.js?v=22"></script>
+
+<!-- Tealium  -->
+<script type="text/javascript" src="https://tags.tiqcdn.com/utag/sage/knowledgebase/prod/utag.sync.js"></script>
+
+<script>
+  (function() {
+    var host = window.location.hostname;
+
+var langMap = {
+  "gb-kb":     "en-GB",
+  "fr-kb":     "fr-FR",
+  "de-kb":     "de-DE",
+  "es-kb":     "es-ES",
+  "pt-kb":     "pt-PT",
+  "za-kb":     "en-ZA",
+  "ke-kb":     "en-KE",
+  "ie-kb":     "en-IE",
+  "africa-kb": "en-ZA",
+  "asia-kb":   "en-GB",
+  "au-kb":     "en-AU",
+  "ng-kb":     "en-NG"
+};
+
+    for (var key in langMap) {
+      if (host.indexOf(key) !== -1) {
+        document.documentElement.lang = langMap[key];
+        break;
+      }
+    }
+  })();
+</script>
+
+<script type="text/javascript">
+    var utag_data = {
+    }
+  </script>
+
+  <!-- Tealium Universal Tag -->
+  <script type="text/javascript">
+      (function (a, b, c, d) {
+        a = 'https://tags.tiqcdn.com/utag/sage/knowledgebase/prod/utag.js';
+        b = document; c = 'script'; d = b.createElement(c); d.src = a;
+        d.type = 'text/java' + c; d.async = true;
+        a = b.getElementsByTagName(c)[0]; a.parentNode.insertBefore(d, a)
+      })();
+  </script>
+
+<script>
+$(function() {
+    var actionList = $(".actions-list");
+    var bodyHeight = $("body").height();
+    $(window).scroll(function() {
+        if (bodyHeight <= $(window).height() + $(window).scrollTop() + 30) {
+          actionList.hide();
+        } else {
+          actionList.fadeIn();
+        }
+    });
+});
+</script>
+
+<!-- Bot Proof of concept -->
+<script src="https://webchathub.sage.com/genesys/build-v2.0.5/WebMessenger.es5.js"></script>
+
+<style type="text/css">
+
+.hero {
+	background-image: url('https://ux-repo.sage.com/assets/kb/hero.png');
+min-height: 490px;
+}
+.hero--home {
+	background-image: url('https://ux-repo.sage.com/assets/kb/hero.png');
+min-height: 490px;
+}
+#other-links-aside {
+	background: #fff url('/portal/app/customportlets/sage-ui/illustration-quick-links@2x.png') no-repeat 100% 101%;
+	background-size: 75%;
+	padding-bottom: 220px;
+}
+
+div :nth-child(3 of h4.filter__title) { color: green; }
+
+.faq-question {
+  font-size: 22px;
+}
+
+.faq-collapse {
+  text-decoration: none;
+  color: #000;
+  font-weight: 700;
+}
+
+.faq-collapse > .glyphicon {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+#search-highlight {
+  text-decoration: none;
+}
+
+#search-highlight-input {
+  vertical-align: top;
+}
+#kbResults .filter:nth-of-type(6){
+display:none;
+}
+.view-link__hit-summary {
+Display : none;
+}
+
+.view-link__hit-summary{
+   display: none;
+}
+.solution-list .view-link__icon{
+      position: unset;
+}
+div#favoriteFilter > nav.text-center{
+             text-align: left;
+}
+.listing-fv .aside__ctrls {
+   position: unset !important; 
+   bottom: 0px; 
+  left: 0px; 
+}
+
+blockquote:before {
+margin-top: 0px !IMPORTANT;
+}
+
+.filter__item .ra-check__label {
+  word-break: break-word;
+}
+
+
+</style>
+
+<!-- START: ACCESSIBILITY CHANGES TO BE MIGRATED TO SAGE CDN -->
+<style>
+
+/* Accessibility Changes */
+
+.ra-message-card {
+    display: flex;
+    border: 1px solid #e0e0e0;
+    border-radius: 6px;
+    overflow: hidden;
+    max-width: fit-content;
+    min-height: 58px;
+    margin: 10px 0;
+}
+ 
+.ra-message-card-icon {
+    background-color: #00821f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 6px;
+}
+ 
+.ra-message-card-icon svg {
+    width: 24px;
+    height: 24px;
+    fill: none;
+    stroke-width: 2;
+    display: block;
+}
+ 
+.ra-message-card-icon img {
+    width: 24px;
+    height: 24px;
+}
+ 
+.ra-message-card-content {
+    flex: 1;
+    padding: 16px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+ 
+.ra-message-card-heading {
+   font-weight: bolder !important;
+   margin: 0 0 4px 0 !important;
+   font-size: 16px !important;
+}
+ 
+.ra-message-card-description {
+    margin: 0;
+    font-size: 16px; 
+    line-height: 1.4;
+}
+
+span.ra-content-note-1, span.ra-content-note {
+     color: #00821f !important;
+}
+span.ra-content-tip-1 , span.ra-content-tip {
+     color: #0060a7 !important;
+}
+span.ra-content-caution-1 , span.ra-content-caution {
+     color: #cd384b !important;
+}
+span.ra-content-updated-1 , span.ra-content-updated {
+     color: #d64309 !important;
+}
+
+button:focus,
+a:focus,
+input:focus,
+select:focus {
+  outline: none !important;
+  box-shadow: 0 0 0 2px #1b1b1b, 0 0 0 4px #FFB500 !important;
+}
+main a {
+   text-decoration: underline !important;
+}
+
+.aside-seemore a {
+ text-decoration: none !important;
+}
+
+a.shortcut-panel__link,
+a.actions-list__link {
+   text-decoration: none !important;
+}
+/* CRI2 FIX START */
+.view-link__sub-line{ 
+    display: flex;
+    li {
+       margin-left: 10px;
+   }
+}
+
+.star-rating{
+    margin-top: 18px;
+}
+/* CRI2 FIX END */
+
+/* SEER8 FIX */
+.solution-list .preview-pane {
+   color: #6B6B6B;
+}
+/* SEER8 FIX END */
+
+/* SER 1 FIX */
+.skip-link {
+    display: none;
+    justify-content: center;
+    width: 100%;
+    height: 1px;
+    min-height: 0;
+    font-size: 15px;
+    line-height: 1.4;
+    font-weight: 500;
+    color: rgba(0, 0, 0, 0.9);    
+    text-decoration: none;
+    background-color: #ffb500 !important;
+    padding: 0;
+    border-radius: 0;
+    border-width: 0;
+    z-index: 102;
+    transition: all 0.4s ease-out;
+    margin-top: -1px;
+    align-items: center;
+}
+ 
+.skip-link.visible {
+    height: 40px;
+    display: flex;
+    position: absolute;
+}
+/* SER 1 FIX END */
+
+@media (max-width: 767px) {
+    .filter-col .filter-toggle {
+        right: 0px;
+    }
+}
+
+.ra-check__label {
+   margin-bottom: 0px;
+   font-weight: 400;
+}
+
+.ra-check__box {
+   margin: 0
+}
+
+.filter__item .ra-check__box {
+    border: 1px solid  #C2C2C2;
+    appearance: none;
+    -webkit-appearance: none; 
+    -moz-appearance: none; 
+    width: 14px; 
+    height: 14px;
+    margin: 0;
+}
+
+.filter__item .ra-check__box:checked {
+    background-color: white;
+}
+
+.shortcut-panel__link:focus,
+.shortcut-panel__link:active {
+    outline: none !important;
+    border: none !important;
+    box-shadow: none !important;
+}
+
+.shortcut-panel__item:has(> .shortcut-panel__link:focus), 
+.shortcut-panel__item:has(> .shortcut-panel__link:active) {
+    box-shadow: 0 0 0 2px #1b1b1b, 0 0 0 4px #FFB500 !important;
+}
+
+.shortcut-panel__item > div > .shortcut-panel__link:focus,
+.shortcut-panel__item > div > .shortcut-panel__link:active {
+    box-shadow: 0 0 0 2px #1b1b1b, 0 0 0 4px #FFB500 !important;
+    border: 1px solid transparent !important;
+}
+
+.shortcut-panel__item:has(> div > .shortcut-panel__link:focus),
+.shortcut-panel__item:has(> div > .shortcut-panel__link:active) {
+    box-shadow: 0px 4px 25px rgba(0, 0, 0, 0.1) !important;
+}
+
+#btnShowMoreProducts:focus{
+  box-shadow: 0 0 0 2px #1b1b1b, 0 0 0 4px #FFB500 !important;
+  border: none;
+}
+
+.actions-list__link span:nth-child(2) {
+   margin-left: 10px;
+}
+.page-solution .actions-list__link {
+   display: flex;
+   width: 100%;
+   border-radius: 0;
+}
+
+@media (min-width: 1200px) {
+    .page-solution .actions-list__link {
+       padding: 16px 8px;
+    }
+}
+
+.search-criteria {
+    display: none !important;
+}
+
+.visually-hidden {
+    clip: rect(0 0 0 0);
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+#header-language-icon:focus{
+    border: 1px solid;
+}
+.page-solution .solution-content a {
+     color: #007E45;
+}
+.page-solution .solution-content a:hover {
+     color: #006738;
+}
+.shortcut-panel__column .shortcut-panel__title {
+    text-decoration: underline !important;
+}
+.filter__item .ra-check__label {
+    text-decoration: underline !important;
+}
+
+.header .main-search-header .main-search__input-header:not(button) {
+	border-radius: 4px;
+}
+
+.header .main-search-header button {
+	display: none;
+}
+
+#announcementSection {
+display: none;
+}
+
+.table a {
+text-decoration: underline;
+}
+
+#solutionContent .expand-collapse:last-child > .ec-deep-link {
+  padding-bottom: 0 !important;
+}
+
+</style>
+
+<!-- END: ACCESSIBILITY CHANGES TO BE MIGRATED TO SAGE CDN -->
+
+<!--END CSS--><style type="text/css">
+			body {
+				background: #FFFFFF;
+				color: #333333;
+			}
+		</style>
+
+        <title>Sage for Accountants September 2025 Changes</title>
+    </head>
+    <body>
+
+	<div class="container-fluid">
+		<div>
+			<div class="pull-right">
+				<button class="btn btn-small" id="printButton">Print</button>
+			</div>
+			<h1>Sage for Accountants September 2025 Changes</h1>
+		</div>
+
+		<div id="solutionContent">
+			<h3 class="fieldHeader">Summary</h3>
+						<div>From September 2025 Sage for Accountants is becoming a flexible platform that adapts to your practice— giving you the tools you need, when you need them.</div>
+					<h3 class="fieldHeader">Description</h3>
+							<div><div> <div> <p><span>Sage for Accountants Platform</span></p> </div> <div> <p><strong><span>From September 2025 Sage for Accountants is becoming a flexible platform that adapts to your practice—giving you the tools you need, when you need them.</span></strong></p> </div> <div> <p><span>Sage for Accountants is moving from three subscription tiers (Essentials, Standard, Premium) to a single free tier. This lets you customise and pay only for the features you need, when you need them. If you use AutoEntry or GoProposal within Sage for Accountants already, you’ll notice more flexible usage and plan options, giving you full control over your workflows and client management.&nbsp;</span></p> </div> <div> <p><span>Rest assured, your data and user access will remain unchanged with this update. Your client subscriptions and access to all current products will stay the same, with new features added for enhanced functionality.&nbsp;</span></p> </div> <div> <p><span>Additionally, your billing date, Sage Points balance, discounts, and any active Volume Purchase Agreements will continue as before.</span></p> </div> <div> <p><strong><span>What is included for free for my practice within Sage for Accountants?</span></strong></p> </div> <div> <p><span>As part of your Sage for Accountants subscription you will receive&nbsp;</span></p> </div> <div> <ul> <li aria-setsize="-1"><span>Client Management&nbsp;</span></li> </ul> </div> <div> <ul> <li aria-setsize="-1"><span>Sage Business Cloud Accounting (Plus)</span></li> </ul> </div> <div> <ul> <li aria-setsize="-1"><span>Sage Business Cloud Payroll with Core HR &amp; Leave, Timesheets, Expenses</span></li> </ul> </div> <div> <ul> <li aria-setsize="-1"><span>Payroll Bureau View</span></li> </ul> </div> <div> <ul> <li aria-setsize="-1"><span>Cash Flow Forecasting&nbsp;</span></li> </ul> </div> <div> <p><strong><span>What allowances do I receive for free every month as part of Sage for Accountants?</span></strong></p> </div> <div> <ul> <li aria-setsize="-1"><span>25 automated data credits per month&nbsp;</span></li> </ul> </div> <div> <ul> <li aria-setsize="-1"><span>100 Purchase Automation Documents/AI captured receipts &amp; invoices</span></li> </ul> </div> <div> <ul> <li aria-setsize="-1"><span>1 pricing proposal&nbsp;</span></li> </ul> </div> <div> <ul> <li aria-setsize="-1"><span>1 KYC check &amp; risk assessment&nbsp;</span></li> </ul> </div> <div> <ul> <li aria-setsize="-1"><span>1 Smart engagement letter&nbsp;</span></li> </ul> </div> </div> <div> <p>&nbsp;</p> </div> <div> <p><strong><span>What are the allowance and overage costs for the various features?</span></strong></p> </div> <div> <div> <div aria-hidden="true"></div> <table style="border-collapse: collapse; border-width: 1px;" border="1" aria-rowcount="11"> <tbody> <tr aria-rowindex="1"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Feature</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Included for Free</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Monthly Cost (ex VAT)</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Flex Pricing</span></strong></p> </div> </div> </td> </tr> <tr aria-rowindex="2"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Automated pricing and proposals</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p>&nbsp;</p> </div> <div> <p>&nbsp;</p> </div> <div> <p><span>1</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>6 proposals = £70</span><span><br></span><span>11 proposals = £105</span><span><br></span><span>51 proposals = £140</span><span><br></span><span>Unlimited proposals = £220</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p>&nbsp;</p> </div> <div> <p><span>£15 per proposal</span></p> </div> </div> </td> </tr> <tr aria-rowindex="3"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Automated data entry</span></strong></p> </div> <div> <p><em><span>Credit usage: 1 per document, 2 per line-item extraction, 3 per bank statement)</span></em></p> </div> <div> <p><strong><em><span>*Additional credit allowances are available within SfA</span></em></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p>&nbsp;</p> </div> <div> <p>&nbsp;</p> </div> <div> <p><span>25 credits</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>75 credits = £14</span><span><br></span><span>125 credits = £25</span><span><br></span><span>225 credits = £47</span><span><br></span><span>525 credits = £108</span><span><br></span><span>1,525 credits = £300</span><span><br></span><span>2,525 credits = £469</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p>&nbsp;</p> </div> <div> <p>&nbsp;</p> </div> <div> <p><span>£0.30 per credit</span></p> </div> </div> </td> </tr> <tr aria-rowindex="4"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Purchase Automation Documents/AI captured receipts &amp; invoices</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p>&nbsp;</p> </div> <div> <p><span>100</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>N/A</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>£0.20 per credit</span></p> </div> </div> </td> </tr> <tr aria-rowindex="5"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>KYC (Know Your Client) Risk Assessments</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>1</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>11 assessments = £35</span><span><br></span><span>51 assessments = £60</span><span><br></span><span>Unlimited assessments = £85</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>£5.50 per assessment</span></p> </div> </div> </td> </tr> <tr aria-rowindex="6"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Smart Engagement Letters</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>1</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>16 letters = £45</span><span><br></span><span>51 letters = £66</span><span><br></span><span>Unlimited letters = £90</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>£5.00 per letter</span></p> </div> </div> </td> </tr> <tr aria-rowindex="7"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Basic Anti-Money Laundering (AML) service</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>0</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>N/A</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>£1.50 per service</span></p> </div> </div> </td> </tr> <tr aria-rowindex="8"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Biometric AML service</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>0</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>N/A</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>£8.50 per service</span></p> </div> </div> </td> </tr> <tr aria-rowindex="9"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Document AML service</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>0</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>N/A</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>£4.50 per service</span></p> </div> </div> </td> </tr> <tr aria-rowindex="10"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>International address verification AML service</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>0</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>N/A</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>£7.50 per service</span></p> </div> </div> </td> </tr> <tr aria-rowindex="11"> <td style="border-width: 1px;"> <div> <div> <p><strong><span>Sage Copilot</span></strong></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>0</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>N/A</span></p> </div> </div> </td> <td style="border-width: 1px;"> <div> <div> <p><span>£20.00 per user</span></p> </div> </div> </td> </tr> </tbody> </table> </div> </div> <div> <p>&nbsp;</p> </div> <div> <p><strong><span>When will my Sage for Accountants in product allowances renew and when will I be billed?</span></strong></p> </div> <div> <ul> <li><span>Allowances are renewed on the next billing date. Upon choosing an allowance the associated cost will be prorated to the reflect the portion of the billing period remaining. Customer billing is conducted on a fixed monthly schedule</span></li> </ul> </div> <div> <p><strong><span>How will this new design improve my day-to-day workflow?</span></strong></p> </div> <div> <ul> <li><span>Sage for Accountants has been redesigned for efficiency and flexibility, letting you manage all tasks and subscriptions in one place. Access the tools you need, when you need them, saving time and adapting easily as your practice grows</span></li> </ul> </div> <div> <p><strong><span>What happens to my current AutoEntry or GoProposal account within Sage for Accountants?</span></strong></p> </div> <div> <ul> <li><span>If you currently pay for </span><strong><span>AutoEntry</span></strong><span> or </span><strong><span>GoProposal</span></strong><span> separately from Sage for Accountants then this will not change as part of this release and you can continue to use them as you currently do</span></li> </ul> </div> <div> <p><strong><span>Can I customise my Sage for Accountants Allowance to fit my firm’s specific needs?</span></strong></p> </div> <div> <ul> <li><span>Yes, we’ve enhanced Sage for Accountants to offer greater flexibility. You can now select usage allowances tailored specifically to your practice’s needs, allowing you to scale up or down as required. This means you only pay for the features and volumes you actually use, helping you manage costs more effectively while maintaining full control over your workflows</span></li> </ul> </div> <div> <p><strong><span>What does this mean for my practice and how I manage my clients?</span></strong></p> </div> <div> <ul> <li><span>There is no change to the way you work within Sage for Accountants today. However we have thoughtfully designed Sage for Accountants with your needs in mind, providing seamless access to all your other Sage tools directly within one place. This integrated experience helps you work more efficiently by streamlining your workflow and keeping everything you need in one easy-to-navigate place</span></li> </ul> </div> <div> <p><strong><span>How does the updated product support compliance with tax regulations like MTD?</span></strong></p> </div> <div> <ul> <li><span>We developed this product specifically with Making Tax Digital (MTD) requirements in mind, ensuring your practice stays fully compliant with HMRC regulations. Our solution simplifies the entire tax filing process, automating data collection and submission to make filing tax returns faster, more accurate, and less stressful</span></li> </ul> </div> <div> <p><strong><span>Can I still access all my historical data and reports in the new design?</span></strong></p> </div> <div> <ul> <li><span>All your existing data will stay safe and ready in Sage for Accountants, so you can keep serving your clients smoothly from day one</span></li> </ul> </div> <div> <p><strong><span>How does Sage for Accountants help me manage multiple clients more efficiently?</span></strong></p> </div> <div> <ul> <li><span>Sage for Accountants lets you choose feature allowances tailored to your needs, giving you more control without rigid bundles and allowing you to serve client needs seamlessly</span></li> </ul> </div> <div> <p><strong><span>Are there any plans for future updates or additional features for Sage for Accountants?</span></strong></p> </div> <div> <ul> <li><span>Yes— we’re continuously improving Sage for Accountants with features designed specifically for your needs. Stay tuned for upcoming updates! If you have any ideas for how we can improve Sage for Accountants, please use the ‘Give Feedback’ in the ‘Help’ navigation menu within the product</span></li> </ul> </div> <div> <p>&nbsp;</p> </div> <div> <p><span>If you have any further queries please contact your account manager or contact our team on <strong>0191 479 5999&nbsp;</strong>(<em>press option 2, then option 2</em>).</span></p> </div></div>
+						<h3 class="fieldHeader">Solution Properties</h3>
+				<dl>
+					<dt>Solution ID</dt>
+					<dd>250812145212860</dd>
+					<dt>Last Modified Date</dt>
+					<dd>Thu Aug 28 13:07:22 UTC 2025</dd>
+
+					<dt>Views</dt>
+						<dd>1774</dd>
+					</dl>
+			</div>
+	</div>
+
+	<script type="text/javascript">
+		$(pageReady);
+
+			function pageReady() {
+				// Resize images and add listener to resize images on window resize
+				resizeImages();
+				expandAllSections();
+				$(window).resize(resizeImages);
+
+				// Show print dialog
+				if (window.print) {
+					window.print();
+					$("#printButton").click( function() { window.print() } );
+				}
+			}
+
+			function resizeImages() {
+				$("#solutionContent img").each( function() {
+					var maxWidth = $("#solutionContent").width();
+					if ($(this).width() > maxWidth) $(this).width(maxWidth);
+				});
+			}
+
+            function expandAllSections() {
+                let expandCollapse = $("#solutionContent").find("div.expand-collapse");
+                for (let i = 0; i < expandCollapse.length; i++) {
+                    let fieldContentDivs = $(expandCollapse[i]).find('div[id^="ec-"]');
+                    for (let j = 0; j < fieldContentDivs.length; j++) {
+                        let divClass = $(fieldContentDivs[j]).attr('class');
+                        if (divClass && divClass.indexOf('in') === -1) {
+                            $(fieldContentDivs[j]).attr('class', divClass + ' in');
+                        }
+                    }
+                }
+            }
+	</script>
+
+    <script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6db484a6fc3251b',t:'MTc5NzkwMjE5OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6db484a6fc3251b',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>

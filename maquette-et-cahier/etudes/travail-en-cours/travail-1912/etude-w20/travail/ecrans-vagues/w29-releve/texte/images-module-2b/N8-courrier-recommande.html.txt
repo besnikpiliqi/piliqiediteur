@@ -1,0 +1,21 @@
+Le courrier recommandé
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N8 · le courrier recommandé, document PDF de format A4 : identité de l'éditeur (partie 9), destinataire, objet, texte, encadré du code et du QR code, information de l'article 14 en bas (PC17, M29, M1, R10).
+Le code se lit au format XXXX-XXXX-XXXX ; il est fictif.
+Lettre recommandée
+P PILIQI
+[dénomination de l'éditeur]
+[adresse de l'éditeur]
+[adresse e-mail]
+Étienne Garnier Président de la SAS Brasserie du Quai
+8 quai des Tonneliers
+33000 Bordeaux
+Le 03/12/2027
+Objet : Vérification de l'inscription de la SAS Brasserie du Quai dans PILIQI
+Le 03/12/2027, une personne a demandé l'inscription de votre entreprise, SIREN 006 371 298, dans PILIQI, logiciel de facturation et de caisse.
+Pour la valider, saisissez le code ci-dessous sur [adresse de la page du code] , ou scannez le QR code. Ce code vaut 30 jours, jusqu'au 02/01/2028, et ne sert qu'une fois. La personne qui le saisit devient propriétaire de l'inscription.
+Si vous n'avez pas demandé cette inscription, ne saisissez pas ce code : sans lui, l'inscription sera close le 02/01/2028 et votre SIREN libéré. Vous pouvez aussi le signaler à l'éditeur : [adresse e-mail] .
+Votre code K7QD-4MWX-9PB2 Code à usage unique · valable jusqu'au 02/01/2028
+Vos données. Vous recevez ce courrier parce que vous êtes le représentant légal de la SAS Brasserie du Quai et que quelqu'un a demandé l'inscription de cette entreprise dans PILIQI. L'éditeur de PILIQI, [dénomination de l'éditeur] , responsable du traitement, a lu votre nom, votre qualité et l'adresse officielle du siège au registre national des entreprises, deux sources publiques ; il s'en sert pour vérifier que l'entreprise s'inscrit elle-même. Ces données sont transmises à La Poste pour acheminer ce courrier ; elles sont gardées le temps de la relation puis 5 ans, ou 5 ans après la clôture d'une inscription non validée.
+Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l'usage, vous y opposer, et adresser une réclamation à la CNIL. Écrivez à [adresse e-mail] ; la politique de confidentialité est sur [adresse du site] .

@@ -1,0 +1,296 @@
+rang	table	vise	cles_posees_apres
+1	baremes_kilometriques		
+2	cache		
+3	cache_locks		
+4	calendrier_fiscal		
+5	codes_du_site		
+6	demandes_inscription		
+7	demandes_recuperation		
+8	failed_jobs		
+9	formulaires_fiscaux		
+10	cases_formulaires	formulaires_fiscaux	
+11	jobs		
+12	maintenances		
+13	modeles_attestation_editeur		
+14	modeles_de_mentions		
+15	operateurs_editeur		
+16	actions_traitees_editeur	operateurs_editeur	
+17	cles_securite_editeur	operateurs_editeur	
+18	journaux_systeme	operateurs_editeur	
+19	pcg_comptes		
+20	pieces_demande_recuperation	demandes_recuperation	
+21	referentiel_autorisations_etablissement		
+22	sessions		
+23	sessions_editeur		
+24	sous_traitants_ulterieurs		
+25	tarifs_abonnement		
+26	taux_tva_territoires		
+27	taxe_de_sejour_du_site		
+28	tetes_journal_editeur		
+29	types_de_charge_piliqi		
+30	versions_des_regles		
+31	violations_editeur		
+32	societes	users	societes_id_instruction_depart_par_id_fk
+33	etablissements	societes	
+34	alertes_editeur	etablissements operateurs_editeur societes	
+35	categories_produits	etablissements	
+36	commissions_mois	societes	
+37	comptes_paiement_en_ligne	etablissements	
+38	echanges_interfaces	comptes_paiement_en_ligne etablissements	
+39	gestes_a_deux	etablissements operateurs_editeur societes	
+40	adresses_ip_editeur	gestes_a_deux	
+41	hebergements	etablissements	
+42	journal_editeur	etablissements gestes_a_deux operateurs_editeur societes	
+43	periodes_taxe_sejour	etablissements	
+44	place_documents	societes	
+45	releves_marge_globale	societes	
+46	reprises_totaux	etablissements	
+47	reprises_totaux_societe	societes	
+48	sequences_documents	etablissements	
+49	series_factures_editeur	societes	
+50	services	categories_produits etablissements hebergements	
+51	sirets_etablissements	etablissements	
+52	tarifs_taxe_sejour	etablissements	
+53	tetes_journal_audit	etablissements	
+54	tetes_registre_fiscal	etablissements	
+55	totaux_a_payer	etablissements	
+56	totaux_ajustements_stock_jour	etablissements	
+57	totaux_depots_jour	etablissements	
+58	totaux_factures_jour	etablissements	
+59	totaux_micro_jour	etablissements	
+60	totaux_pieces_jour	etablissements	
+61	totaux_stock_jour	etablissements	
+62	totaux_ventes_taux_jour	etablissements	
+63	totaux_ventes_union_mois	etablissements	
+64	unites_produits	etablissements	
+65	verifications_societe	etablissements	
+66	users	etablissements liens_cabinet societes	users_societe_id_lien_id_fk
+67	liens_cabinet	societes users	
+68	abonnements	societes users	
+69	actions_traitees	etablissements liens_cabinet users	
+70	actions_traitees_societe	liens_cabinet societes users	
+71	affectations	etablissements users	
+72	appareils_de_confiance	societes users	
+73	associes	liens_cabinet societes users	
+74	attestations_assurance	societes users	
+75	attestations_assurance_etablissements	attestations_assurance etablissements users	
+76	attestations_editeur	etablissements modeles_attestation_editeur users	
+77	autorisations_affectations	affectations etablissements referentiel_autorisations_etablissement	
+78	autorisations_cabinet	liens_cabinet referentiel_autorisations_etablissement societes	
+79	autorisations_societe	referentiel_autorisations_etablissement societes users	
+80	bordereaux_detaxe	etablissements users	
+81	cabinets	societes users	
+82	clotures_caisse	etablissements users	
+83	clotures_caisse_personnelles	etablissements users	
+84	clotures_periodes	clotures_caisse etablissements	
+85	archives_fiscales	clotures_periodes etablissements	
+86	codes_de_secours	societes users	
+87	comptes	liens_cabinet societes users	
+88	comptes_bancaires_societe	comptes liens_cabinet societes users	
+89	comptes_paiement_impots	societes users	
+90	connexions_pdp	societes users	
+91	adresses_reception_pdp	connexions_pdp etablissements	
+92	connexions_stripe_en_cours	etablissements users	
+93	credits_de_tva	liens_cabinet societes users	
+94	cycles_revision	societes users	
+95	decisions_associes	liens_cabinet societes users	
+96	declarations_fiscales	comptes_paiement_impots liens_cabinet societes users	
+97	declarations_prealables	societes users	
+98	designations_comptes	comptes liens_cabinet societes users	
+99	distributions	decisions_associes liens_cabinet societes users	
+100	dossiers_cabinet	etablissements liens_cabinet societes	
+101	ecarts_sirene	etablissements users	
+102	equipes_dossier	dossiers_cabinet societes users	
+103	etablissements_cabinet	etablissements liens_cabinet	
+104	exercices	liens_cabinet societes users	
+105	changements_fin_exercice	exercices gestes_a_deux societes	
+106	comptes_annuels	exercices liens_cabinet societes users	
+107	controles_societe	exercices liens_cabinet societes users	
+108	documentation_comptable	exercices societes	
+109	documents_remis	exercices liens_cabinet societes users	
+110	echeances	declarations_fiscales exercices liens_cabinet societes users	
+111	estimations_is	exercices liens_cabinet societes users	
+112	fec_generes	exercices liens_cabinet societes users	
+113	fiches_stock	categories_produits etablissements users	
+114	fils_messages	liens_cabinet societes users	
+115	fonctions_societe	societes users	
+116	formalites	liens_cabinet societes users	
+117	fournisseurs	etablissements societes users	
+118	commandes_fournisseur	etablissements fournisseurs users	
+119	foyers_fiscaux	dossiers_cabinet societes users	
+120	imports_ecritures	exercices liens_cabinet societes users	
+121	imports_fichiers	etablissements users	
+122	clients	dossiers_cabinet etablissements imports_fichiers societes users	
+123	consultations_vies	clients etablissements users	
+124	contrats_location	clients etablissements services users	
+125	demandes_personnes	clients etablissements users	
+126	engagements_clients	clients etablissements users	
+127	etablissements_facturation_dossier	clients dossiers_cabinet etablissements societes users	
+128	exports_personnes	demandes_personnes liens_cabinet societes users	
+129	imports_fournisseurs	societes users	
+130	inscriptions_oss	societes users	
+131	inventaires_ouverture	etablissements imports_fichiers users	
+132	invitations_cabinet	etablissements societes users	
+133	journal_audit	dossiers_cabinet etablissements liens_cabinet users	
+134	journaux	comptes_bancaires_societe etablissements societes	
+135	lectures_fils	fils_messages liens_cabinet societes users	
+136	lignes_cloture	clotures_caisse clotures_periodes etablissements	
+137	lignes_distribution	associes distributions liens_cabinet societes users	
+138	lignes_import_fichier	etablissements imports_fichiers	
+139	lignes_import_fournisseurs	imports_fournisseurs societes	
+140	livres_police	declarations_prealables etablissements users	
+141	membres_foyer	foyers_fiscaux societes users	
+142	messages	fils_messages liens_cabinet societes users	
+143	modeles_ecriture	societes users	
+144	modeles_lettre_mission	societes users	
+145	lettres_mission	dossiers_cabinet liens_cabinet modeles_lettre_mission societes users	
+146	attestations	dossiers_cabinet lettres_mission liens_cabinet societes users	
+147	missions_dossier	dossiers_cabinet lettres_mission societes	
+148	honoraires_dossier	dossiers_cabinet lettres_mission missions_dossier societes	
+149	modeles_repetes	clients etablissements users	
+150	moyens_paiement_abonnement	societes users	
+151	notifications	etablissements users	
+152	operations_juridiques	dossiers_cabinet societes users	
+153	ouvertures_editeur	etablissements gestes_a_deux operateurs_editeur users	
+154	lectures_ouverture	ouvertures_editeur societes	
+155	paiements_oss	declarations_fiscales liens_cabinet societes users	
+156	paniers_caisse	clients etablissements users	
+157	periodes_activite	etablissements users	
+158	periodes_comptables	exercices liens_cabinet societes users	
+159	pieces_internes	exercices liens_cabinet societes users	
+160	pieces_jointes_fournisseurs	fournisseurs societes users	
+161	pieces_verification	societes users	
+162	plaquettes	attestations dossiers_cabinet liens_cabinet societes users	
+163	postes_reconnus	etablissements users	
+164	preparations_modele_repete	etablissements modeles_repetes	
+165	presentations_livre	etablissements livres_police users	
+166	prorata_deduction	liens_cabinet societes users	
+167	qualites_membres_cabinet	societes users	
+168	recuperations_propriete	demandes_recuperation gestes_a_deux societes users	
+169	codes_confirmation	recuperations_propriete societes users	
+170	regimes_tva_societe	societes users	
+171	reglages_abonnement	societes users	
+172	reglages_cabinet	societes users	
+173	reglages_dates	etablissements users	
+174	reglages_missions_societe	liens_cabinet societes users	
+175	regles_affectation	dossiers_cabinet liens_cabinet societes users	
+176	relations_dossier	dossiers_cabinet liens_cabinet societes users	
+177	beneficiaires_effectifs	dossiers_cabinet relations_dossier societes users	
+178	releves_bancaires	comptes_bancaires_societe liens_cabinet societes users	
+179	rapprochements_bancaires	comptes_bancaires_societe liens_cabinet releves_bancaires societes users	
+180	remboursements_credit_tva	declarations_fiscales liens_cabinet societes users	
+181	revisions_cycle	cycles_revision dossiers_cabinet reglages_cabinet societes users	
+182	controles_revision	dossiers_cabinet revisions_cycle societes users	
+183	feuilles_travail	controles_revision dossiers_cabinet liens_cabinet reglages_cabinet revisions_cycle societes users	
+184	pieces_dossier	dossiers_cabinet feuilles_travail foyers_fiscaux relations_dossier societes users	
+185	echeances_foyer	foyers_fiscaux pieces_dossier societes users	
+186	honoraires_a_facturer	dossiers_cabinet lettres_mission missions_dossier pieces_dossier societes users	
+187	paiements_sous_mandat	dossiers_cabinet lettres_mission pieces_dossier societes users	
+188	points_en_suspens	dossiers_cabinet liens_cabinet revisions_cycle societes	
+189	rib_fournisseurs	fournisseurs pieces_jointes_fournisseurs societes users	
+190	tarifs_propres	societes users	
+191	telechargements_documents	liens_cabinet societes users	
+192	temps_passes	dossiers_cabinet honoraires_a_facturer missions_dossier societes users	
+193	tiers	clients etablissements fournisseurs societes	
+194	lettrages	comptes liens_cabinet societes tiers users	
+195	soldes_comptes_jour	comptes etablissements exercices journaux tiers	
+196	totaux_a_encaisser	etablissements users	
+197	totaux_achats_jour	etablissements fournisseurs	
+198	totaux_clients_jour	clients etablissements	
+199	totaux_encaissements_jour	etablissements users	
+200	totaux_paie_mois	etablissements liens_cabinet users	
+201	lignes_paie_mois	etablissements totaux_paie_mois	
+202	pieces_paie	etablissements liens_cabinet totaux_paie_mois users	
+203	dsn_societe	etablissements liens_cabinet pieces_paie users	
+204	totaux_temps_jour	dossiers_cabinet missions_dossier societes users	
+205	totaux_ventes_jour	etablissements users	
+206	traces_audit	etablissements journal_audit	
+207	transmissions_edi	dossiers_cabinet lettres_mission liens_cabinet societes users	
+208	transmissions_propriete	recuperations_propriete societes users	
+209	travaux_conseil	dossiers_cabinet societes users	
+210	types_de_charge_de_la_societe	liens_cabinet societes users	
+211	charges	etablissements fournisseurs liens_cabinet types_de_charge_de_la_societe users	
+212	lignes_de_charge	charges comptes etablissements	
+213	tva_collectee_des_cadeaux	lignes_de_charge prorata_deduction societes	
+214	valeurs_declaration	comptes_annuels declarations_fiscales societes	
+215	vehicules_personnels	societes users	
+216	trajets	charges etablissements users vehicules_personnels	
+217	verifications_documents	regimes_tva_societe societes users versions_des_regles	
+218	vigilances_lcbft	dossiers_cabinet relations_dossier societes users	
+219	violations_signalees	societes users violations_editeur	
+220	visas_revision	dossiers_cabinet revisions_cycle societes users	
+221	bilans_ouverture	ecritures exercices imports_ecritures liens_cabinet societes users	bilans_ouverture_societe_id_ecriture_id_fk
+222	chantiers	clients devis etablissements	chantiers_etablissement_id_client_id_devis_id_fk
+223	devis	attestations_assurance chantiers clients etablissements users	
+224	factures	attestations_assurance chantiers clients clotures_caisse consultations_vies contrats_location devis etablissements lettres_mission liens_cabinet periodes_taxe_sejour preparations_modele_repete users	
+225	liens_paiement	etablissements factures users	
+226	preuves_operation	etablissements factures users	
+227	pieces_fiche_stock	bordereaux_detaxe chantiers devis engagements_clients etablissements factures fiches_stock preuves_operation users	
+228	recus_paiement	clients contrats_location devis etablissements honoraires_a_facturer lettres_mission users	
+229	avoirs	bordereaux_detaxe clients clotures_caisse etablissements factures periodes_taxe_sejour recus_paiement users	
+230	envois_documents	avoirs commandes_fournisseur contrats_location devis etablissements factures liens_paiement recus_paiement users	
+231	etats_preuve_facture	avoirs etablissements factures	
+232	liens_des_devis	contrats_location devis envois_documents etablissements users	
+233	lignes_recu_paiement	etablissements factures recus_paiement	
+234	sejours	clients etablissements factures hebergements	
+235	tickets_bordereau_detaxe	bordereaux_detaxe etablissements factures	
+236	totaux_avoirs_ouverts	avoirs clients etablissements	
+237	avoirs_fournisseur	avoirs etablissements factures_achat users	avoirs_fournisseur_etablissement_id_facture_achat_id_fk
+238	clotures_caisse_personnelles_paiements	clotures_caisse_personnelles etablissements factures paiements	clotures_caisse_personnelles_paiements_etablissement_id_66ec118
+239	consultations_livre	etablissements livres_police rachats users	consultations_livre_etablissement_id_livre_id_rachat_id_fk
+240	contrats_depot	etablissements livres_police rachats	contrats_depot_etablissement_id_livre_id_rachat_id_fk
+241	factures_achat	etablissements factures fournisseurs rachats users	factures_achat_etablissement_id_rachat_id_fk
+242	pieces_fournisseur	avoirs_fournisseur etablissements factures_achat users	
+243	taux_factures_achat	avoirs_fournisseur etablissements factures_achat users	
+244	transmissions_pdp	avoirs avoirs_fournisseur charges etablissements factures factures_achat rib_fournisseurs users	
+245	pieces_de_charge	charges etablissements liens_cabinet transmissions_pdp users	
+246	evenements_transmission_pdp	etablissements paiement_allocations transmissions_pdp users	evenements_transmission_pdp_etablissement_id_paiement_a_03bd54d
+247	factures_editeur	abonnements moyens_paiement_abonnement societes suspensions_societe	factures_editeur_societe_id_suspension_id_fk
+248	paiements_factures_editeur	factures_editeur moyens_paiement_abonnement societes	
+249	relances_factures_editeur	factures_editeur societes	
+250	suspensions_societe	etablissements factures_editeur	
+251	commissions_paiement_en_ligne	etablissements factures_editeur paiements_en_ligne	commissions_paiement_en_ligne_etablissement_id_paiement_497b544
+252	lignes_facture_editeur	commissions_paiement_en_ligne etablissements factures_editeur	
+253	remboursements_commissions	commissions_paiement_en_ligne factures_editeur societes	
+254	immobilisations	bilans_ouverture comptes ecritures liens_cabinet lignes_de_charge societes users	immobilisations_societe_id_sortie_ecriture_id_fk
+255	annuites_amortissement	ecritures exercices immobilisations liens_cabinet societes users	annuites_amortissement_societe_id_ecriture_id_fk
+256	lignes_a_lettrer	comptes lignes_ecriture societes tiers	lignes_a_lettrer_societe_id_ligne_ecriture_id_fk
+257	lignes_avoir	avoirs etablissements lignes_facture	lignes_avoir_etablissement_id_ligne_facture_id_fk
+258	lignes_commande	commandes_fournisseur etablissements produits	lignes_commande_etablissement_id_produit_id_fk
+259	lignes_achat	categories_produits etablissements factures_achat lignes_commande produits unites_produits	lignes_achat_etablissement_id_produit_id_fk
+260	rachats	etablissements lignes_achat livres_police users	
+261	objets_rachetes	etablissements livres_police rachats	
+262	lignes_avoir_fournisseur	avoirs_fournisseur etablissements lignes_achat objets_rachetes	
+263	produits	categories_produits etablissements fournisseurs objets_rachetes unites_produits	
+264	lignes_devis	devis etablissements produits services	
+265	lignes_facture	etablissements factures honoraires_a_facturer lignes_devis produits recus_paiement services	
+266	lignes_fiche_stock	etablissements fiches_stock produits users	
+267	lignes_inventaire_ouverture	categories_produits etablissements inventaires_ouverture produits unites_produits	
+268	lignes_modele_repete	etablissements modeles_repetes produits services users	
+269	lignes_sejour	etablissements produits sejours services users	
+270	prix_de_vente	etablissements produits users	
+271	totaux_produits_jour	etablissements produits	
+272	fichiers_en_controle	avoirs_fournisseur etablissements factures_achat fiches_stock mentions_rachat objets_rachetes rachats users	fichiers_en_controle_etablissement_id_rachat_id_mention_de2b3cc
+273	lignes_ecriture	comptes ecritures societes tiers	lignes_ecriture_societe_id_ecriture_id_fk lignes_ecriture_societe_id_ecriture_id_date_ecriture_jo_3ad090c
+274	lignes_lettrage	lettrages lignes_ecriture societes	
+275	mentions_rachat	avoirs_fournisseur etablissements fiches_stock livres_police objets_rachetes paiements rachats users	mentions_rachat_etablissement_id_paiement_id_fk
+276	mouvements_stock	avoirs avoirs_fournisseur contrats_depot etablissements factures factures_achat fiches_stock inventaires_ouverture mentions_rachat objets_rachetes periodes_activite produits users	
+277	pieces_rachat	etablissements livres_police mentions_rachat objets_rachetes rachats users	
+278	paiement_allocations	avoirs etablissements factures paiements users	paiement_allocations_etablissement_id_paiement_id_fk
+279	enregistrements_fiscaux	avoirs clotures_caisse clotures_periodes etablissements factures paiement_allocations paiements users	enregistrements_fiscaux_etablissement_id_paiement_id_fk
+280	traces_evenements	enregistrements_fiscaux etablissements	
+281	paiements	avoirs bordereaux_detaxe clients clotures_caisse contrats_location etablissements operations_bancaires rachats recus_paiement users	paiements_societe_id_operation_bancaire_id_fk
+282	repartitions_encaissements	avoirs etablissements factures paiement_allocations paiements recus_paiement	
+283	suivis_pieces_cabinet	avoirs avoirs_fournisseur clotures_caisse etablissements factures factures_achat liens_cabinet paiements users	
+284	questions_pieces	etablissements liens_cabinet societes suivis_pieces_cabinet users	
+285	demandes_documents	liens_cabinet operations_bancaires societes suivis_pieces_cabinet users	demandes_documents_societe_id_operation_bancaire_id_fk
+286	variables_paie	demandes_documents etablissements liens_cabinet societes users	
+287	paiements_en_ligne	comptes_paiement_en_ligne etablissements liens_paiement paiements versements_prestataire	paiements_en_ligne_societe_id_versement_prestataire_id_fk
+288	remboursements_signales	etablissements paiements paiements_en_ligne	
+289	pieces_deposees	demandes_documents etablissements liens_cabinet messages questions_dossier questions_pieces societes users	pieces_deposees_societe_id_question_id_fk
+290	ecritures	avoirs avoirs_fournisseur bordereaux_detaxe charges clotures_caisse clotures_caisse_personnelles decisions_associes declarations_fiscales etablissements exercices factures factures_achat fiches_stock journaux liens_cabinet operations_bancaires paiement_allocations paiements pieces_deposees pieces_internes pieces_paie remboursements_credit_tva societes transmissions_pdp tva_collectee_des_cadeaux users	ecritures_societe_id_operation_bancaire_id_fk
+291	operations_bancaires	comptes_bancaires_societe ecritures liens_cabinet paiements_oss pieces_deposees releves_bancaires societes transmissions_pdp users	
+292	questions_dossier	ecritures liens_cabinet operations_bancaires societes users	
+293	fichiers_en_controle_societe	charges comptes_bancaires_societe declarations_prealables demandes_documents ecritures etablissements exercices fournisseurs liens_cabinet messages questions_dossier questions_pieces users vehicules_personnels	
+294	travaux_inventaire	ecritures etablissements exercices liens_cabinet societes users	
+295	versements_prestataire	comptes_paiement_en_ligne etablissements operations_bancaires	

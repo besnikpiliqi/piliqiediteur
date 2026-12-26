@@ -1,0 +1,22 @@
+{
+ "lot": "W23f",
+ "ecrans": [
+  {
+   "id": "W23f-1",
+   "ecran": "Page « Charges » du dossier 0633 vue par la collaboratrice comptable, refaite à l’identique de l’écran d’origine (maquette unique), avec « Types de charge » et « Ajouter un type ».",
+   "page_nouvelle": "R14.2-charges-collaboratrice",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-collaboratrice",
+    "chemin": "images-module-14/R14.2-charges-collaboratrice.html",
+    "compte": "collaboratrice comptable (Inès B.)",
+    "libelle": "Charges",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 12 et l. 31 (décision du 21/12/2026) ; refusé par l’éditeur : « tu fais comme l’écran d’origine »",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [],
+   "raccord": "page existante corrigée en place ; aucune page nouvelle"
+  }
+ ]
+}

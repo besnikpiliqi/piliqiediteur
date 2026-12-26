@@ -1,0 +1,22 @@
+134 parties, 22 fichiers communs ; 4168 lignes de règles, 3565 écrans ; 290 problème(s)
+sous-puce achats-et-stock.md:22 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:37 dans etablissement/inventaire-d-ouverture, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:42 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:48 dans etablissement/avoirs-fournisseur, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:54 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:60 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:61 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:66 dans commun/vitesse-et-tables-de-totaux, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:67 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:72 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:74 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:82 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:89 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:94 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:95 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:113 dans etablissement/commandes-aux-fournisseurs, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce cabinet-hors-des-etablissements.md:16 dans societe/cabinet-comptable, sa ligne mère cabinet-hors-des-etablissements.md:15 dans cabinet/ventes-et-achats
+sous-puce cabinet-hors-des-etablissements.md:36 dans cabinet/echanges, sa ligne mère cabinet-hors-des-etablissements.md:15 dans cabinet/ventes-et-achats
+sous-puce cabinet-hors-des-etablissements.md:37 dans societe/cabinet-comptable, sa ligne mère cabinet-hors-des-etablissements.md:15 dans cabinet/ventes-et-achats
+sous-puce cabinet-hors-des-etablissements.md:38 dans societe/cabinet-comptable, sa ligne mère cabinet-hors-des-etablissements.md:15 dans cabinet/ventes-et-achats
+sous-puce cabinet-hors-des-etablissements.md:39 dans commun/dossie

@@ -1,0 +1,96 @@
+PDF du reçu de paiement RP-MTR-2027-000001 · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · PDF du reçu de paiement : le fichier PDF que donne « Télécharger le reçu (PDF) » de la fiche d'un paiement, lu dans une fenêtre : numéro de la série « RP », date, client, mode, montant, référence et documents réglés (documents-de-vente.md l. 106).
+Ajout · chaque encaissement donne un reçu de paiement en PDF, numéroté sur la série « RP » de l'établissement ; il n'est pas une facture et ne modifie jamais le document (documents-de-vente.md l. 32 ; documents-de-vente.md l. 106).
+Ajout · la mention « Ce reçu n'est pas une facture » (documents-de-vente.md l. 106).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+27/11/2027
+Paiement du 27/11/2027
+Télécharger le reçu (PDF)
+Contre-passer
+Paiement
+Reçu le
+27/11/2027
+Client
+SAS Nettoyage Pro Est
+Mode
+Virement
+Montant
+118,04 €
+Référence
+VIR 20271127-685
+Enregistré par
+H. Perrin
+Correction
+—
+N° du reçu
+RP-MTR-2027-000001
+Documents réglés
+Document
+Montant imputé
+FAC-MTR-2027-000394
+118,04 €
+Reçu de paiement · RP-MTR-2027-000001
+Fichier PDF téléchargé : recu-RP-MTR-2027-000001.pdf
+SAS Mobile Express Montreuil · Croix-de-Chavaux (MTR)
+SIREN 005 569 900 · SIRET 005 569 900 00029
+Reçu de paiement RP-MTR-2027-000001
+Ce reçu n'est pas une facture
+Paiement
+Reçu le
+27/11/2027
+Client
+SAS Nettoyage Pro Est
+Mode
+Virement
+Montant
+118,04 €
+Référence
+VIR 20271127-685
+Enregistré par
+H. Perrin
+Documents réglés
+Document
+Montant imputé
+FAC-MTR-2027-000394
+118,04 €
+Total
+118,04 €
+Reçu de paiement de la série « RP » : il ne modifie jamais le document réglé.
+Fermer

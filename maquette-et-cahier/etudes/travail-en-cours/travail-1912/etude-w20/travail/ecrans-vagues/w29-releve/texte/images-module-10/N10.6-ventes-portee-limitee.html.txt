@@ -1,0 +1,85 @@
+Ventes
+Annotation de maquette · ne se code pas
+Nouveau · N10.6 · Un administrateur qui n'a l'accès qu'à une sélection d'établissements ne lit que les documents de ceux-ci : ni le nom, ni le nombre, ni un total des autres établissements ne paraît, et son menu n'a ni « TVA », ni « Banque », ni « Cabinet comptable » (règles : comptes-et-equipe.md , isolation-et-lectures.md ).
+Règle · isolation-et-lectures.md · dans l'espace de la société, les écrans « Ventes » et « Recettes » résument les documents des établissements de la portée de la personne (numéro, date, établissement, client tel qu'il est écrit sur le document, montants, état), chacun seulement dans un établissement où elle voit ces documents, chaque ligne menant au document dans son établissement ; dans « Recettes », pour qui voit la banque seulement, les recettes arrivées par la banque sans document de PILIQI.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Retiré · l'entrée « Identité » du menu : elle ne se montre qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (ecrans.md l. 91).
+Retiré · l'entrée « Paramètres fiscaux » du menu : elle ne se montre qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (ecrans.md l. 91).
+Données fixes · A. Morel, administrateur d'une sélection (Montreuil · Croix-de-Chavaux, Vincennes · Château) : compte que la base m01.js n'a pas ; sa société, son rôle, sa portée et ses cases (« Gérer les fournisseurs de la société », « Charges : ajouter », « Paie », « Documents : télécharger les documents par période (ZIP ou CSV) ») sont ceux de donnees-fixes-des-images.md, section « Comptes que la base n'a pas ».
+Changé · Numéros sur six chiffres : « AV-MTR-2027-00003 » devient « AV-MTR-2027-000036 » (avoir du 25/11/2027, QM78) ; « TK-MTR-2027-00819 » devient « TK-MTR-2027-008136 » ; « TK-VIN-2027-00402 » devient « TK-VIN-2027-004802 » (tickets du 30/11/2027, entre les numéros de leurs séries montrés ailleurs) (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 131 (QM78, option a)).
+Changé · Liste « Documents » remise dans l'ordre des dates : la ligne de l'avoir AV-MTR-2027-000036 du 25/11/2027 monte au-dessus de celles de FAC-MTR-2027-000396 du 24/11/2027 et de FAC-MTR-2027-000395 du 22/11/2027 ; chaque ligne garde ses chiffres (affichage seul, aucune règle ne change ; aucun ordre n'est fixé pour « Ventes ») (isolation-espace-de-la-societe.md l. 40).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Morel Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Ventes
+Recettes
+Charges
+Télécharger les documents
+Ventes
+Les documents de vos établissements, en lecture : chaque numéro ouvre le document dans son établissement. Aucune facture ne s'émet depuis l'espace de la société.
+Documents
+Tout Factures Tickets Avoirs Établissements de votre accès : Montreuil · Croix-de-Chavaux, Vincennes · Château
+Numéro
+Date
+Établissement
+Client
+Total TTC
+Reste dû
+État
+TK-MTR-2027-008136
+Ouvrir dans Montreuil
+30/11/2027
+Montreuil · Croix-de-Chavaux
+—
+59,90 €
+—
+Encaissé
+TK-VIN-2027-004802
+Ouvrir dans Vincennes
+30/11/2027
+Vincennes · Château
+—
+129,00 €
+—
+Encaissé
+AV-MTR-2027-000036
+Ouvrir dans Montreuil
+25/11/2027
+Montreuil · Croix-de-Chavaux
+Opérateur Mobile Exemple
+− 118,04 €
+—
+Émis
+FAC-MTR-2027-000396
+Ouvrir dans Montreuil
+24/11/2027
+Montreuil · Croix-de-Chavaux
+Éco-organisme (bonus réparation)
+1 929,10 €
+1 929,10 €
+Envoyée
+FAC-MTR-2027-000395
+Ouvrir dans Montreuil
+22/11/2027
+Montreuil · Croix-de-Chavaux
+Opérateur Mobile Exemple
+1 572,80 €
+1 572,80 €
+Envoyée
+FAC-VIN-2027-000058
+Ouvrir dans Vincennes
+20/11/2027
+Vincennes · Château
+SAS Nettoyage Pro Est
+318,00 €
+—
+Payée

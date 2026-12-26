@@ -1,0 +1,1891 @@
+{
+ "partie": "16",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "R16.3-pieces-tenue-par-mon-cabinet",
+   "index": 43,
+   "libelle": "Valider l’écriture",
+   "cible": "N16.6-fiche-ecriture-validee",
+   "raison": "écriture validée : sa fiche « validée et lettrée » (même dossier, autre écriture)"
+  },
+  {
+   "page": "N16.3-piece-rejetee-avec-son-motif-onglet-rejetees",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.3-piece-rejetee-avec-son-motif-onglet-rejetees",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.3-liste-apres-validation-lot-propositions-pretes",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.3-liste-apres-validation-lot-propositions-pretes",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R16.3-pieces-sans-signataire",
+   "index": 45,
+   "libelle": "Rapprocher aussi l’opération bancaire",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "rapprochement avec l'opération bancaire : la banque du dossier (même dossier, compte de la collaboratrice)"
+  },
+  {
+   "page": "R16.4-banque-tenue-par-mon-cabinet",
+   "index": 47,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-tenue-par-mon-cabinet",
+   "index": 50,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-tenue-par-mon-cabinet",
+   "index": 55,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-tenue-par-mon-cabinet",
+   "index": 56,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-tenue-par-mon-cabinet",
+   "index": 57,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-tenue-par-mon-cabinet",
+   "index": 59,
+   "libelle": "Arrêter l’état au 30/11",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "état de rapprochement arrêté : la page « état de rapprochement » (autre dossier : Lebrun Mobile)"
+  },
+  {
+   "page": "R16.4-banque-tenue-par-mon-cabinet",
+   "index": 63,
+   "libelle": "Ouvrir",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "état de rapprochement arrêté : la page « état de rapprochement » (autre dossier : Lebrun Mobile)"
+  },
+  {
+   "page": "R16.4-banque-tenue-par-mon-cabinet",
+   "index": 64,
+   "libelle": "Ouvrir",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "état de rapprochement arrêté : la page « état de rapprochement » (autre dossier : Lebrun Mobile)"
+  },
+  {
+   "page": "N16.12-regles-du-dossier",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-regles-du-dossier-vide",
+   "index": 39,
+   "libelle": "Banque",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "N16.1-journal-dossiers-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier",
+   "index": 32,
+   "libelle": "Écritures",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-apres",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "N16.1-journal-dossiers-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-apres",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-apres",
+   "index": 32,
+   "libelle": "Écritures",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-apres",
+   "index": 44,
+   "libelle": "Monter",
+   "cible": "N16.7-regles-d-affectation-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-apres",
+   "index": 48,
+   "libelle": "Monter",
+   "cible": "N16.7-regles-d-affectation-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 43,
+   "libelle": "Valider les 4 propositions prêtes",
+   "cible": "N16.3-liste-apres-validation-lot-propositions-pretes",
+   "raison": "W25 : « Valider les 4 propositions prêtes » valide le lot (methodes-du-cabinet.md l. 30) ; même cible que le même bouton de la banque d’Inès B. (R16.4), au plus proche ; la page montrée est celle des pièces, la banque après lot n’est pas dessinée."
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 47,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 48,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 50,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 51,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 52,
+   "libelle": "Valider",
+   "cible": "N16.4-banque-apres-validation-proposition-affectation",
+   "raison": "W25 : « Valider » une proposition d’affectation passe l’opération en « Affectées » : page de la banque après validation, dessinée pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 53,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 54,
+   "libelle": "Valider",
+   "cible": "N16.4-banque-apres-validation-proposition-affectation",
+   "raison": "W25 : « Valider » une proposition d’affectation passe l’opération en « Affectées » : page de la banque après validation, dessinée pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 55,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 56,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 57,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 58,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 60,
+   "libelle": "Arrêter l’état au 30/11",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 62,
+   "libelle": "Classer",
+   "cible": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "raison": "W25 : « Classer » sort une opération du compte d’attente 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40) : page dessinée pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 63,
+   "libelle": "Classer",
+   "cible": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "raison": "W25 : « Classer » sort une opération du compte d’attente 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40) : page dessinée pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 64,
+   "libelle": "Ouvrir",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "W25 : « Ouvrir » un état arrêté mène à l’état de rapprochement de la banque du dossier, dessiné pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 65,
+   "libelle": "Ouvrir",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "W25 : « Ouvrir » un état arrêté mène à l’état de rapprochement de la banque du dossier, dessiné pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+   "index": 66,
+   "libelle": "Fermer",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-refus-version",
+   "index": 39,
+   "libelle": "Banque",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-refus-version",
+   "index": 44,
+   "libelle": "Monter",
+   "cible": "N16.7-regles-d-affectation-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-fenetre-regle-du-dossier-refus-version",
+   "index": 45,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 43,
+   "libelle": "Valider les 4 propositions prêtes",
+   "cible": "N16.3-liste-apres-validation-lot-propositions-pretes",
+   "raison": "W25 : « Valider les 4 propositions prêtes » valide le lot (methodes-du-cabinet.md l. 30) ; même cible que le même bouton de la banque d’Inès B. (R16.4), au plus proche ; la page montrée est celle des pièces, la banque après lot n’est pas dessinée."
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 16:N16.12-fenetre-regle-du-dossier-depuis-une-operation (#45) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 47,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 16:N16.12-fenetre-regle-du-dossier-depuis-une-operation (#47) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 48,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 50,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 16:N16.12-fenetre-regle-du-dossier-depuis-une-operation (#50) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 51,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 52,
+   "libelle": "Valider",
+   "cible": "N16.4-banque-apres-validation-proposition-affectation",
+   "raison": "W25 : « Valider » une proposition d’affectation passe l’opération en « Affectées » : page de la banque après validation, dessinée pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 53,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 16:N16.12-fenetre-regle-du-dossier-depuis-une-operation (#53) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 54,
+   "libelle": "Valider",
+   "cible": "N16.4-banque-apres-validation-proposition-affectation",
+   "raison": "W25 : « Valider » une proposition d’affectation passe l’opération en « Affectées » : page de la banque après validation, dessinée pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 55,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 16:N16.12-fenetre-regle-du-dossier-depuis-une-operation (#55) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 56,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 57,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 58,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 60,
+   "libelle": "Arrêter l’état au 30/11",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 16:N16.12-fenetre-regle-du-dossier-depuis-une-operation (#60) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 62,
+   "libelle": "Classer",
+   "cible": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "raison": "W25 : « Classer » sort une opération du compte d’attente 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40) : page dessinée pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 63,
+   "libelle": "Classer",
+   "cible": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "raison": "W25 : « Classer » sort une opération du compte d’attente 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40) : page dessinée pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 64,
+   "libelle": "Ouvrir",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "W25 : « Ouvrir » un état arrêté mène à l’état de rapprochement de la banque du dossier, dessiné pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.12-banque-regle-du-dossier-creee",
+   "index": 65,
+   "libelle": "Ouvrir",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "W25 : « Ouvrir » un état arrêté mène à l’état de rapprochement de la banque du dossier, dessiné pour Inès B. (même côté : cabinet), au plus proche."
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 43,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 46,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 47,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 49,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 51,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 52,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 53,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "index": 54,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 43,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 44,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 46,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 47,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 49,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 51,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 52,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 53,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-banque-apres-validation-proposition-affectation",
+   "index": 54,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+   "index": 46,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+   "index": 49,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+   "index": 54,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+   "index": 55,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+   "index": 56,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 43,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 46,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 48,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 49,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 51,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 52,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 53,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+   "index": 54,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 43,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 46,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 48,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 49,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 51,
+   "libelle": "Affecter",
+   "cible": "F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 52,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 53,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+   "index": 54,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-non-partagee",
+   "index": 35,
+   "libelle": "Écritures",
+   "cible": "R16.5-ecritures-exercice-clos",
+   "raison": "onglet « Écritures » : même compte, autre dossier (Atelier Morel) : l'écran le plus proche"
+  },
+  {
+   "page": "R16.4-banque-tenue-dans-piliqi",
+   "index": 41,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-tenue-dans-piliqi",
+   "index": 48,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-tenue-dans-piliqi",
+   "index": 49,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "R16.4-banque-tenue-dans-piliqi",
+   "index": 51,
+   "libelle": "Arrêter l’état au 30/11",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "état de rapprochement arrêté : la page « état de rapprochement » (autre dossier : Lebrun Mobile)"
+  },
+  {
+   "page": "R16.4-recettes-et-depenses",
+   "index": 38,
+   "libelle": "Importer un relevé",
+   "cible": "N16.4-importer-un-releve",
+   "raison": "import d’un relevé : fenêtre « Importer un relevé » du dossier Hôtel des Tilleuls"
+  },
+  {
+   "page": "R16.5-ecritures-brouillards",
+   "index": 39,
+   "libelle": "Nouvelle écriture",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "nouvelle écriture : la fenêtre « Saisir une écriture » du dossier (état « prête à valider », seul état sans erreur)"
+  },
+  {
+   "page": "R16.5-ecritures-brouillards",
+   "index": 40,
+   "libelle": "Figer novembre",
+   "cible": "N16.5-edition-livre-journal",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.11-fenetre-ecriture-depuis-un-modele",
+   "index": 11,
+   "libelle": "Portefeuille",
+   "cible": "N16.1-portefeuille-cabinet-entree-menu",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:N18.8-saisie-ecriture-de-paie (#11)"
+  },
+  {
+   "page": "N16.11-fenetre-ecriture-depuis-un-modele",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "N16.11-fenetre-ecriture-depuis-un-modele-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.11-fenetre-ecriture-depuis-un-modele-apres",
+   "index": 11,
+   "libelle": "Portefeuille",
+   "cible": "N16.1-portefeuille-cabinet-entree-menu",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 17:R17.2-controles-assistante-lecture (#11)"
+  },
+  {
+   "page": "N16.11-fenetre-ecriture-depuis-un-modele-mois-fige",
+   "index": 11,
+   "libelle": "Portefeuille",
+   "cible": "N16.1-portefeuille-cabinet-entree-menu",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:N18.8-saisie-ecriture-de-paie (#11)"
+  },
+  {
+   "page": "N16.11-fenetre-ecriture-depuis-un-modele-vide",
+   "index": 11,
+   "libelle": "Portefeuille",
+   "cible": "N16.1-portefeuille-cabinet-entree-menu",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:N18.8-saisie-ecriture-de-paie (#11)"
+  },
+  {
+   "page": "R16.5-ecritures-validees-et-extourne",
+   "index": 40,
+   "libelle": "Saisir la correction",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "correction d’une écriture extournée : la fenêtre « Saisir une écriture »"
+  },
+  {
+   "page": "R16.6-comptes-fournisseurs",
+   "index": 44,
+   "libelle": "Lettrer",
+   "cible": "N16.3-lettrage-total",
+   "raison": "lettrage fait : « lettrage total » (même compte, même dossier)"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-membre",
+   "index": 26,
+   "libelle": "Ouvrir",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "propositions d’écriture validées : les pièces du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-membre",
+   "index": 27,
+   "libelle": "Ouvrir",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires affectées : la banque du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-membre",
+   "index": 28,
+   "libelle": "Ouvrir",
+   "cible": "R16.5-ecritures-validees-et-extourne",
+   "raison": "écritures validées / mois figé : les écritures du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-membre",
+   "index": 29,
+   "libelle": "Ouvrir",
+   "cible": "R16.5-ecritures-validees-et-extourne",
+   "raison": "écritures validées / mois figé : les écritures du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-membre",
+   "index": 33,
+   "libelle": "Ouvrir",
+   "cible": "R16.5-ecritures-validees-et-extourne",
+   "raison": "écritures validées / mois figé : les écritures du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-membre",
+   "index": 34,
+   "libelle": "Ouvrir",
+   "cible": "N16.3-lettrage-total",
+   "raison": "lettrage total du compte 411000 : l’écran de lettrage (même dossier)"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-proprietaire",
+   "index": 29,
+   "libelle": "Ouvrir",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "propositions d’écriture validées : les pièces du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-proprietaire",
+   "index": 30,
+   "libelle": "Ouvrir",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "opérations bancaires affectées : la banque du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-proprietaire",
+   "index": 31,
+   "libelle": "Ouvrir",
+   "cible": "R16.5-ecritures-validees-et-extourne",
+   "raison": "écritures validées / mois figé : les écritures du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-proprietaire",
+   "index": 32,
+   "libelle": "Ouvrir",
+   "cible": "R16.5-ecritures-validees-et-extourne",
+   "raison": "écritures validées / mois figé : les écritures du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-proprietaire",
+   "index": 33,
+   "libelle": "Ouvrir",
+   "cible": "R16.5-ecritures-validees-et-extourne",
+   "raison": "écritures validées / mois figé : les écritures du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-proprietaire",
+   "index": 35,
+   "libelle": "Ouvrir",
+   "cible": "R16.5-ecritures-validees-et-extourne",
+   "raison": "écritures validées / mois figé : les écritures du dossier Atelier Morel"
+  },
+  {
+   "page": "R16.7-journal-des-dossiers-proprietaire",
+   "index": 40,
+   "libelle": "Ouvrir",
+   "cible": "N16.3-lettrage-total",
+   "raison": "lettrage total du compte 411000 : l’écran de lettrage (même dossier)"
+  },
+  {
+   "page": "F16.16-comptabilite-tenue-dans-piliqi",
+   "index": 62,
+   "libelle": "Saisir une écriture",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "saisie d’une écriture : la fenêtre « Saisir une écriture » du dossier"
+  },
+  {
+   "page": "F16.16-comptabilite-tenue-dans-piliqi",
+   "index": 63,
+   "libelle": "Figer novembre",
+   "cible": "N16.5-edition-livre-journal",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F16.16-comptabilite-tenue-dans-piliqi",
+   "index": 64,
+   "libelle": "Télécharger le livre-journal",
+   "cible": "N16.5-edition-livre-journal",
+   "raison": "téléchargement du livre-journal : la fenêtre d’édition de novembre (même dossier)"
+  },
+  {
+   "page": "F16.16-comptabilite-assistant",
+   "index": 56,
+   "libelle": "Saisir au brouillard",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "saisie d’une écriture : la fenêtre « Saisir une écriture » du dossier"
+  },
+  {
+   "page": "F16.16-comptabilite-sans-signataire",
+   "index": 62,
+   "libelle": "Saisir au brouillard",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "saisie d’une écriture : la fenêtre « Saisir une écriture » du dossier"
+  },
+  {
+   "page": "F16.16-comptabilite-sans-signataire",
+   "index": 63,
+   "libelle": "Télécharger le livre-journal",
+   "cible": "N16.5-edition-livre-journal",
+   "raison": "téléchargement du livre-journal : la fenêtre d’édition de novembre (même dossier)"
+  },
+  {
+   "page": "F16.17-controles-ecart-du-rapprochement",
+   "index": 38,
+   "libelle": "Corriger",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièces reçues non comptabilisées : les pièces du dossier (autre dossier : Atelier Morel)"
+  },
+  {
+   "page": "F16.17-banque-etat-de-rapprochement",
+   "index": 44,
+   "libelle": "Voir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce reçue à comptabiliser : les pièces du dossier (même compte et dossier), autre pièce"
+  },
+  {
+   "page": "N16.1-pieces-acces-incomplets",
+   "index": 25,
+   "libelle": "Classer sans écriture",
+   "cible": "N16.1-classer-sans-ecriture",
+   "raison": "« Classer sans écriture » reste offert quand la déclaration n'ouvre pas la comptabilité (les deux jointures sont grisées) : la fenêtre est dessinée sur la page des pièces à accès complet, même pièce ; avant : à dessiner"
+  },
+  {
+   "page": "N16.1-pieces-expert-comptable-declare-apres-jointure-p",
+   "index": 12,
+   "libelle": "Justificatifs",
+   "cible": "N16.1-justificatifs-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.1-pieces-expert-comptable-declare-apres-jointure-p-2",
+   "index": 12,
+   "libelle": "Justificatifs",
+   "cible": "N16.1-justificatifs-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.1-pieces-expert-comptable-declare-apres-classement",
+   "index": 12,
+   "libelle": "Justificatifs",
+   "cible": "N16.1-justificatifs-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-desequilibree",
+   "index": 38,
+   "libelle": "Nouvelle écriture",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "nouvelle écriture : la fenêtre « Saisir une écriture » du dossier (état « prête à valider », seul état sans erreur)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-desequilibree",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "« Fermer » : la liste des écritures du dossier sous la fenêtre (dessinée pour le compte PR : état le plus proche)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-desequilibree",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "« Annuler » : la liste des écritures du dossier sous la fenêtre (dessinée pour le compte PR : état le plus proche)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-desequilibree",
+   "index": 42,
+   "libelle": "Enregistrer au brouillard",
+   "cible": "N16.6-fiche-ecriture-brouillard",
+   "raison": "écriture enregistrée au brouillard : sa fiche « brouillard et historique » (autre compte du cabinet, même dossier)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-sans-piece",
+   "index": 38,
+   "libelle": "Nouvelle écriture",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "nouvelle écriture : la fenêtre « Saisir une écriture » du dossier (état « prête à valider », seul état sans erreur)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-sans-piece",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "« Fermer » : la liste des écritures du dossier sous la fenêtre (dessinée pour le compte PR : état le plus proche)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-sans-piece",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "« Annuler » : la liste des écritures du dossier sous la fenêtre (dessinée pour le compte PR : état le plus proche)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-sans-piece",
+   "index": 42,
+   "libelle": "Enregistrer au brouillard",
+   "cible": "N16.6-fiche-ecriture-brouillard",
+   "raison": "écriture enregistrée au brouillard : sa fiche « brouillard et historique » (autre compte du cabinet, même dossier)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-mois-fige",
+   "index": 38,
+   "libelle": "Nouvelle écriture",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "nouvelle écriture : la fenêtre « Saisir une écriture » du dossier (état « prête à valider », seul état sans erreur)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-mois-fige",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "« Fermer » : la liste des écritures du dossier sous la fenêtre (dessinée pour le compte PR : état le plus proche)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-mois-fige",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "« Annuler » : la liste des écritures du dossier sous la fenêtre (dessinée pour le compte PR : état le plus proche)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-mois-fige",
+   "index": 42,
+   "libelle": "Enregistrer au brouillard",
+   "cible": "N16.6-fiche-ecriture-brouillard",
+   "raison": "écriture enregistrée au brouillard : sa fiche « brouillard et historique » (autre compte du cabinet, même dossier)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-mois-fige",
+   "index": 43,
+   "libelle": "Valider",
+   "cible": "N16.6-fiche-ecriture-validee",
+   "raison": "écriture validée : sa fiche « validée et lettrée » (même dossier et compte, autre écriture)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-prete",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "« Fermer » : la liste des écritures du dossier sous la fenêtre (dessinée pour le compte PR : état le plus proche)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-prete",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "R16.5-ecritures-brouillards",
+   "raison": "« Annuler » : la liste des écritures du dossier sous la fenêtre (dessinée pour le compte PR : état le plus proche)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-prete",
+   "index": 42,
+   "libelle": "Enregistrer au brouillard",
+   "cible": "N16.6-fiche-ecriture-brouillard",
+   "raison": "écriture enregistrée au brouillard : sa fiche « brouillard et historique » (autre compte du cabinet, même dossier)"
+  },
+  {
+   "page": "N16.2-saisie-ecriture-prete",
+   "index": 43,
+   "libelle": "Valider",
+   "cible": "N16.6-fiche-ecriture-validee",
+   "raison": "écriture validée : sa fiche « validée et lettrée » (même dossier et compte, autre écriture)"
+  },
+  {
+   "page": "N16.3-lettrage-partiel",
+   "index": 45,
+   "libelle": "Délettrer",
+   "cible": "N16.3-lettrage-partiel",
+   "raison": "groupe délettré : les lignes redeviennent « non lettrées » (même compte, même dossier)"
+  },
+  {
+   "page": "N16.3-lettrage-partiel",
+   "index": 49,
+   "libelle": "Délettrer",
+   "cible": "N16.3-lettrage-partiel",
+   "raison": "groupe délettré : les lignes redeviennent « non lettrées » (même compte, même dossier)"
+  },
+  {
+   "page": "N16.3-lettrage-partiel",
+   "index": 50,
+   "libelle": "Délettrer",
+   "cible": "N16.3-lettrage-partiel",
+   "raison": "groupe délettré : les lignes redeviennent « non lettrées » (même compte, même dossier)"
+  },
+  {
+   "page": "N16.3-lettrage-total",
+   "index": 45,
+   "libelle": "Délettrer",
+   "cible": "N16.3-lettrage-partiel",
+   "raison": "groupe délettré : les lignes redeviennent « non lettrées » (même compte, même dossier)"
+  },
+  {
+   "page": "N16.3-lettrage-total",
+   "index": 49,
+   "libelle": "Délettrer",
+   "cible": "N16.3-lettrage-partiel",
+   "raison": "groupe délettré : les lignes redeviennent « non lettrées » (même compte, même dossier)"
+  },
+  {
+   "page": "N16.3-lettrage-total",
+   "index": 50,
+   "libelle": "Délettrer",
+   "cible": "N16.3-lettrage-partiel",
+   "raison": "groupe délettré : les lignes redeviennent « non lettrées » (même compte, même dossier)"
+  },
+  {
+   "page": "N16.4-importer-un-releve",
+   "index": 35,
+   "libelle": "Écritures",
+   "cible": "R16.5-ecritures-exercice-clos",
+   "raison": "onglet « Écritures » : même compte, autre dossier (Atelier Morel) : l'écran le plus proche"
+  },
+  {
+   "page": "N16.4-importer-un-releve-deja-importe",
+   "index": 35,
+   "libelle": "Écritures",
+   "cible": "R16.5-ecritures-exercice-clos",
+   "raison": "onglet « Écritures » : même compte, autre dossier (Atelier Morel) : l'écran le plus proche"
+  },
+  {
+   "page": "N16.4-releves-et-continuite",
+   "index": 35,
+   "libelle": "Écritures",
+   "cible": "R16.5-ecritures-exercice-clos",
+   "raison": "onglet « Écritures » : même compte, autre dossier (Atelier Morel) : l'écran le plus proche"
+  },
+  {
+   "page": "N16.4-releves-et-continuite",
+   "index": 45,
+   "libelle": "Ouvrir",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "état de rapprochement arrêté : la page « état de rapprochement » (autre dossier : Lebrun Mobile)"
+  },
+  {
+   "page": "N16.4-releves-et-continuite",
+   "index": 46,
+   "libelle": "Ouvrir",
+   "cible": "F16.17-banque-etat-de-rapprochement",
+   "raison": "état de rapprochement arrêté : la page « état de rapprochement » (autre dossier : Lebrun Mobile)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fichier-pdf-livre-journal-novembre-telechargemen",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fichier-pdf-livre-journal-novembre-telechargemen",
+   "index": 27,
+   "libelle": "Pièces",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.5-fichier-pdf-livre-journal-novembre-telechargemen",
+   "index": 30,
+   "libelle": "Banque",
+   "cible": "R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.6-fiche-ecriture-validee",
+   "index": 39,
+   "libelle": "Ouvrir la pièce",
+   "cible": "R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "pièce déposée par le client : les pièces du dossier (même dossier et compte), autre pièce"
+  },
+  {
+   "page": "N16.6-fiche-ecriture-validee",
+   "index": 40,
+   "libelle": "Extourner",
+   "cible": "R16.5-ecritures-validees-et-extourne",
+   "raison": "écriture extournée : la liste « validées et extournées » (même dossier)"
+  },
+  {
+   "page": "N16.6-fiche-ecriture-validee",
+   "index": 41,
+   "libelle": "Saisir la correction",
+   "cible": "N16.2-saisie-ecriture-prete",
+   "raison": "correction d’une écriture extournée : la fenêtre « Saisir une écriture »"
+  },
+  {
+   "page": "N16.7-modele-de-lettre-de-mission-refus-version",
+   "index": 35,
+   "libelle": "Méthodes du cabinet",
+   "cible": "N16.11-fenetre-ecriture-depuis-un-modele-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.7-modele-de-lettre-de-mission-vide",
+   "index": 35,
+   "libelle": "Méthodes du cabinet",
+   "cible": "N16.11-fenetre-ecriture-depuis-un-modele-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 35,
+   "libelle": "Changer les seuils",
+   "cible": "N16.7-cycles-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 36,
+   "libelle": "Nouveau cycle",
+   "cible": "N16.7-fenetre-cycle-de-revision-vide",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 37,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 39,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 41,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 43,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 45,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 47,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 49,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 51,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 53,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 55,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 57,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision",
+   "index": 59,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision-apres",
+   "index": 35,
+   "libelle": "Changer les seuils",
+   "cible": "N16.7-fenetre-seuils-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-seuils-de-revision-apres",
+   "index": 36,
+   "libelle": "Nouveau cycle",
+   "cible": "N16.7-fenetre-cycle-de-revision-vide",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 35,
+   "libelle": "Changer les seuils",
+   "cible": "N16.7-fenetre-seuils-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 36,
+   "libelle": "Nouveau cycle",
+   "cible": "N16.7-fenetre-cycle-de-revision-vide",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 37,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 39,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 41,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 43,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 45,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 47,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 49,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 51,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 53,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 55,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 57,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision",
+   "index": 59,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-modele-d-ecriture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-cycle-de-revision-apres",
+   "index": 35,
+   "libelle": "Changer les seuils",
+   "cible": "N16.7-fenetre-seuils-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-regle-d-affectation",
+   "index": 35,
+   "libelle": "Nouvelle règle",
+   "cible": "N16.12-fenetre-regle-du-dossier",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-regle-d-affectation",
+   "index": 37,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-regle-d-affectation",
+   "index": 41,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-regle-d-affectation",
+   "index": 44,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-regle-d-affectation-refus-tiers",
+   "index": 35,
+   "libelle": "Nouvelle règle",
+   "cible": "N16.12-fenetre-regle-du-dossier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.7-fenetre-regle-d-affectation-refus-version",
+   "index": 35,
+   "libelle": "Nouvelle règle",
+   "cible": "N16.12-fenetre-regle-du-dossier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.7-fenetre-regle-d-affectation-vide",
+   "index": 35,
+   "libelle": "Nouvelle règle",
+   "cible": "N16.12-fenetre-regle-du-dossier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.7-fenetre-modele-d-ecriture",
+   "index": 35,
+   "libelle": "Nouveau modèle",
+   "cible": "N16.7-fenetre-modele-d-ecriture-vide",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-modele-d-ecriture",
+   "index": 36,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-modele-d-ecriture",
+   "index": 38,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-modele-d-ecriture",
+   "index": 40,
+   "libelle": "Changer",
+   "cible": "N16.7-fenetre-cycle-de-revision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-modele-d-ecriture",
+   "index": 41,
+   "libelle": "Réactiver",
+   "cible": "N16.7-modeles-d-ecritures-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-modele-d-ecriture-apres",
+   "index": 41,
+   "libelle": "Réactiver",
+   "cible": "N16.7-modeles-d-ecritures-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-modele-de-la-plaquette",
+   "index": 35,
+   "libelle": "Enregistrer le modèle",
+   "cible": "N16.11-fenetre-ecriture-depuis-un-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+   "index": 35,
+   "libelle": "Ajouter une subdivision",
+   "cible": "N16.7-fenetre-ajouter-subdivision-plan-standard-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+   "index": 40,
+   "libelle": "Désigner un compte",
+   "cible": "N16.7-fenetre-designer-compte-plan-standard",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-ajouter-subdivision-plan-standard-apres",
+   "index": 35,
+   "libelle": "Ajouter une subdivision",
+   "cible": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-ajouter-subdivision-plan-standard-apres",
+   "index": 40,
+   "libelle": "Désigner un compte",
+   "cible": "N16.7-fenetre-designer-compte-plan-standard",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-designer-compte-plan-standard",
+   "index": 35,
+   "libelle": "Ajouter une subdivision",
+   "cible": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-designer-compte-plan-standard",
+   "index": 40,
+   "libelle": "Désigner un compte",
+   "cible": "N16.3-balance-agee-et-relance",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-designer-compte-plan-standard-apres",
+   "index": 35,
+   "libelle": "Ajouter une subdivision",
+   "cible": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.7-fenetre-designer-compte-plan-standard-apres",
+   "index": 40,
+   "libelle": "Désigner un compte",
+   "cible": "N16.7-fenetre-designer-compte-plan-standard",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "Q16.1-tenue-hors-de-piliqi-d-un-client-lie",
+   "index": 41,
+   "libelle": "Exporter les écritures de gestion",
+   "cible": "N16.11-fenetre-ecriture-depuis-un-modele-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  }
+ ]
+}

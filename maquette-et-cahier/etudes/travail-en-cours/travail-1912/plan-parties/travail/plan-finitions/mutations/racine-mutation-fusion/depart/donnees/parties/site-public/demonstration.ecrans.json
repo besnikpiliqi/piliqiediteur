@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/demonstration",
+ "ecrans": [
+  {
+   "code": "SP11",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP11-demonstration.html",
+     "titre": "PILIQI · Démonstration",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

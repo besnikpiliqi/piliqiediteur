@@ -1,0 +1,134 @@
+Caisse sécurisée · fiche d'une ligne
+Annotation de maquette · ne se code pas
+Ajout · « Afficher », sur une ligne du registre, ouvre sa fiche, lue par son uuid dans l'établissement actif, sans rien écrire : suite, numéro, horodatage, opérateur, document désigné par son numéro, empreinte entière, empreinte de la ligne précédente et signature entière (caisse-et-clotures.md l. 120, QW15-3).
+Ajout · le numéro du document mène à sa fiche, pour qui la lit seulement (caisse-et-clotures.md l. 120).
+Données fixes · la première ligne de la liste ; ses empreintes et sa signature sont inventées, de leur longueur, la signature commençant comme dans la liste.
+Repris · l'en-tête, le menu et les couleurs de images-module-06-E6.8-registre-attestation-et-archives, avec les corrections que dit sa bande.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Attestation
+Archives
+Vérifier l'intégrité
+Exporter le journal (CSV)
+Chaîne
+Toutes
+Tickets
+Factures
+Avoirs
+Paiements
+Clôtures
+Événements
+Du [CHAMP 2027-12-03]
+Au [CHAMP ]
+Code de l'événement
+Tous
+AVOIR_EMIS
+CLOTURE_JOURNEE
+FACTURE_EMISE
+OUVERTURE_REGISTRE
+PAIEMENT
+TICKET_EMIS
+TICKET_REMIS
+TICKET_REIMPRIME
+REGLAGES_CAISSE
+NON_RESIDENT_DECLARE
+VOLET_2_SIGNE
+Chaîne
+Séquence
+Type ou code
+Horodatage
+Opérateur
+Document
+Signature
+Actions
+Paiements
+8 603
+PAIEMENT
+03/12/2027 à 09:07:35
+R. Diallo
+TK-MTR-2027-008192
+a4e78b67b3fd…
+Afficher
+Tickets
+8 192
+TICKET_EMIS
+03/12/2027 à 09:07:04
+R. Diallo
+TK-MTR-2027-008192
+5fb401fc1175…
+Afficher
+Paiements
+8 602
+PAIEMENT
+03/12/2027 à 09:03:35
+H. Perrin
+TK-MTR-2027-008191
+c84fb4e6469a…
+Afficher
+Tickets
+8 191
+TICKET_EMIS
+03/12/2027 à 09:03:04
+H. Perrin
+TK-MTR-2027-008191
+963b0f00d231…
+Afficher
+Clôtures
+267
+CLOTURE_JOURNEE
+03/12/2027 à 00:00:01
+Automatique
+Z-MTR-2027-000258
+d5f62badf3d6…
+Afficher
+Affichage de 1 à 5 sur 5 résultats
+Paiements · n° 8 603
+Suite Paiements
+Numéro 8 603
+Code PAIEMENT
+Horodatage 03/12/2027 à 09:07:35
+Opérateur R. Diallo
+Document
+TK-MTR-2027-008192
+Empreinte SHA-256
+7bbb62135559573378fd2e40ee52fa525c6a8d5226eadd57bf266f146c9b4c4f
+Empreinte de la ligne précédente, n° 8 602
+264257b0bdea12209373edcee32668725f12731493114c337e6f677616a63efc
+Signature Ed25519
+a4e78b67b3fddda9947f4144c09e18fb8b70675cfcef1999897429df6a6dfb6768bec31733d08331dd84962f3a627d838ae257a83d0422b5635812b8bb229ed6
+Fermer

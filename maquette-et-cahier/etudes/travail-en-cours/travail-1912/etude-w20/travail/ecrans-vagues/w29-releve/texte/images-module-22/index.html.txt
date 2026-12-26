@@ -1,0 +1,239 @@
+Partie 22 · images
+Partie 22 · suites de l'API publique non retenue et compléments de la partie 21
+18 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (72 images, au facteur 2, plus 34 images « Tel qu'il est ») : 1 ajout à un écran existant, 13 corrections proposées et 4 compléments de la partie 21. L'éditeur ne retient pas l'API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : les autres pages de cette partie sont retirées et restent dans le dossier, sans entrée ici, nommées dans LISEZMOI.md . Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Ajouts aux écrans existants
+E22.9 · « À faire » d'un établissement
+Corrections proposées
+F21b.1 · N18.4 : la bande
+F21b.2 · F15.7 : les bandes
+F21b.3 · Livre de police : phrase sur le cabinet
+F21b.4 · Stock et occasions : phrase sur le cabinet
+F22.1 · Origine d'une facture d'achat reçue par la plateforme
+F22.2 · Phrases du profil et du téléchargement
+Compléments de la partie 21
+C21b.1 · « À faire » d'un établissement
+C21b.2 · Menu de l'administrateur d'une sélection
+C21b.3 · Conservation du cabinet
+C21b.4 · PDF « Attestation de départ »
+Ajouts aux écrans existants
+Écran existant, ou déjà complété par une partie précédente, gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu'il est ».
+E22.9 · « À faire » d'un établissement : les demandes nées de ses fiches et les fiches à anonymiser.
+Tableau de bord d'un établissement : « À faire »
+Ajout E22.9-tableau-de-bord-d-un-etablissement-a-faire
+Le « À faire » d'un établissement : demandes nées de ses fiches, fiches à anonymiser. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E22.9-tableau-de-bord-d-un-etablissement-a-faire
+Clair · 1280 px
+Clair · 390 px
+Corrections proposées
+Écrans déjà dessinés ou de la maquette unique que la partie 21 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu'il est ».
+F21b.1 · N18.4 : la bande : Un compte « Paie » n'ouvre pas « Mon cabinet » à tout compte.
+N18.4 : bande corrigée, compte « Paie » en lecture seule
+Correction proposée F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande
+Correction de la seule bande de N18.4 : « Paie » n'ouvre pas « Mon cabinet » à tout compte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande
+Clair · 1280 px
+Clair · 390 px
+F21b.2 · F15.7 : les bandes : Le cas de l'administrateur d'une sélection qui a « Paie ».
+F15.7 vue d'ensemble · administrateur : bande précisée
+Correction proposée F21b.2-F15.7-088-administrateur-bande
+Précision de la seule bande de F15.7 (écran 088 « Vue d'ensemble ») : le cas de l'administrateur d'une sélection qui a « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21b.2-F15.7-088-administrateur-bande
+Clair · 1280 px
+Clair · 390 px
+F15.7 à faire · administrateur : bande précisée
+Correction proposée F21b.2-F15.7-089-administrateur-bande
+Précision de la seule bande de F15.7 (écran 089 « À faire ») : le cas de l'administrateur d'une sélection qui a « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21b.2-F15.7-089-administrateur-bande
+Clair · 1280 px
+Clair · 390 px
+F15.7 messages · administrateur : bande précisée
+Correction proposée F21b.2-F15.7-090-administrateur-bande
+Précision de la seule bande de F15.7 (écran 090 « Messages ») : le cas de l'administrateur d'une sélection qui a « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21b.2-F15.7-090-administrateur-bande
+Clair · 1280 px
+Clair · 390 px
+F15.7 miroir · administrateur : bande précisée
+Correction proposée F21b.2-F15.7-098-administrateur-bande
+Précision de la seule bande de F15.7 (écran 098 « Le dossier vu par le cabinet ») : le cas de l'administrateur d'une sélection qui a « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21b.2-F15.7-098-administrateur-bande
+Clair · 1280 px
+Clair · 390 px
+Contrôles du dossier vu par le cabinet · lecture seule
+Nouveau N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul
+Onglet « Contrôles » du dossier 0427 vu par R. Lambert, administrateur de tous les établissements de SAS Atelier Morel : les contrôles du dossier du cabinet, en lecture seule, avec la date de leur calcul Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F15.7 miroir · échanges : bande précisée
+Correction proposée F21b.2-F15.7-098-echanges-lecture-seule-bande
+Précision de la seule bande de F15.7 (écran 098, onglet « Échanges ») : le cas de l'administrateur d'une sélection qui a « Paie ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21b.2-F15.7-098-echanges-lecture-seule-bande
+Clair · 1280 px
+Clair · 390 px
+F21b.3 · Livre de police : phrase sur le cabinet : Le cabinet ne lit pas le livre.
+Livre de police : la phrase sur le cabinet
+Correction proposée F21b.3-livre-de-police-phrase-du-cabinet
+Correction de la phrase qui dit que le cabinet rapproche le livre de police. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21b.3-livre-de-police-phrase-du-cabinet
+Clair · 1280 px
+Clair · 390 px
+Clore le livre de police
+Nouveau N21b.3-cloture-livre-police-etablissement-confirmation
+Confirmation de la clôture du livre de police de Lyon 3e · Guillotière, par le propriétaire : le livre ne reçoit plus de rachat, reste consultable, et ses lignes se gardent dix ans Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livre de police clos
+Nouveau N21b.3-cloture-livre-police-etablissement-confirmation-apres
+Livre de police de Lyon 3e · Guillotière après « Clore le livre » : « Clos le 03/12/2027 », sans « Nouveau rachat » ni « Clore », toujours consultable et présentable Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récépissé de la déclaration préalable
+Nouveau N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph
+Aperçu du récépissé de la déclaration préalable de SAS Lebrun Mobile, ouvert par « Voir le récépissé » : le fichier joint (PDF ou photo) se revoit et s'imprime, avec le numéro, la date et la préfecture saisis Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F21b.4 · Stock et occasions : phrase sur le cabinet : Le cabinet ne voit pas les registres.
+Stock et occasions : la phrase sur le cabinet
+Correction proposée F21b.4-stock-et-occasions-phrase-du-cabinet
+Correction de la phrase qui dit que le cabinet contrôle les registres d'occasion. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21b.4-stock-et-occasions-phrase-du-cabinet
+Clair · 1280 px
+Clair · 390 px
+F22.1 · Origine d'une facture d'achat reçue par la plateforme : « Récupérée par API » devient « Reçue par la plateforme agréée ».
+Factures d'achat : origine « Reçue par la plateforme agréée » (E9.6)
+Correction proposée F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee
+Correction de l'origine d'une facture reçue par la plateforme agréée, sur l'écran E9.6 dessiné par Claude. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture d'achat : origine corrigée
+Correction proposée F22.1-fiche-d-une-facture-d-achat-origine
+Correction de la ligne « Source » de la fiche d'une facture d'achat reçue par la plateforme. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F22.1-fiche-d-une-facture-d-achat-origine
+Clair · 1280 px
+Clair · 390 px
+Liste des factures d'achat de l'établissement : origine corrigée
+Correction proposée F22.1-liste-d-achats-de-l-etablissement-origine
+Correction de l'origine d'une facture d'achat reçue par la plateforme, sur la liste vivante de la maquette. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F22.1-liste-d-achats-de-l-etablissement-origine
+Clair · 1280 px
+Clair · 390 px
+F22.2 · Phrases du profil et du téléchargement : Les jetons de l'API et les adresses de webhook sont retirés de ce que le fichier contient.
+Votre profil : phrase de « Vos données »
+Correction proposée F22.2-P1-profil-vos-donnees-phrase
+Correction de la phrase de la carte « Vos données » du profil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F22.2-P1-profil-vos-donnees-phrase
+Clair · 1280 px
+Clair · 390 px
+Télécharger mes données : phrase de la fenêtre
+Correction proposée F22.2-P16-telecharger-mes-donnees-phrase
+Correction de la phrase de la fenêtre « Télécharger mes données ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F22.2-P16-telecharger-mes-donnees-phrase
+Clair · 1280 px
+Clair · 390 px
+Compléments de la partie 21
+Ce que la partie 21 n'a pas dessiné : le « À faire » d'un établissement, le menu de l'administrateur d'une sélection, la conservation du cabinet, l'attestation de départ « Garder jusqu'aux délais légaux ».
+C21b.1 · « À faire » d'un établissement : Demandes nées d'une fiche et fiches à anonymiser, pour le responsable.
+Tableau de bord d'un établissement : demandes et fiches à anonymiser
+Ajout C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser
+Le « À faire » d'un établissement pour son responsable : demandes nées d'une de ses fiches, fiches à anonymiser. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser
+Clair · 1280 px
+Clair · 390 px
+C21b.2 · Menu de l'administrateur d'une sélection : Ce qu'il ouvre, ce qui reste fermé.
+Menu de l'administrateur d'une sélection d'établissements
+Nouvel écran C21b.2-menu-de-l-administrateur-d-une-selection
+Le menu de l'espace de la société pour l'administrateur d'une sélection : ce qu'il ouvre, ce qui reste fermé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+C21b.3 · Conservation du cabinet : La vigilance anti-blanchiment, cinq ans après la fin de la relation.
+Données personnelles du cabinet : conservation
+Ajout C21b.3-donnees-personnelles-du-cabinet-conservation
+L'onglet « Conservation » du cabinet, avec la vigilance gardée cinq ans après la fin de la relation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-C21b.3-donnees-personnelles-du-cabinet-conservation
+Clair · 1280 px
+Clair · 390 px
+C21b.4 · PDF « Attestation de départ » : « Garder jusqu'aux délais légaux » : un « Gardé jusqu'au » par catégorie.
+PDF « Attestation de départ » : garder jusqu'aux délais légaux
+Nouvel écran C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux
+L'aperçu du PDF de l'attestation de départ quand la société choisit de garder ses données jusqu'aux délais légaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux
+Clair · 1280 px
+Clair · 390 px

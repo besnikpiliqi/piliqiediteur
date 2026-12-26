@@ -1,0 +1,14 @@
+# Ajout à `donnees-fixes-des-images.md` (étude W16)
+
+Une seule ligne, à ajouter telle quelle à la fin de `en-cours/donnees-fixes-des-images.md`, après la ligne « - États illustratifs du lot W15 … » (ligne 202 au commit 72467841), par l'appelant, une fois les lots W16a à W16h dessinés. Les dessinateurs ne touchent pas à ce fichier.
+
+```
+- États illustratifs du lot W16 (étude W16, 20/12/2026 ; `documents-de-vente.md` l. 32, l. 34, l. 110 et l. 111, `nouveau-piliqi.md` l. 36, `achats-et-stock.md` l. 83, `charges-et-tva.md` l. 32, `facture-electronique.md` l. 45 et l. 50, `ecrans.md` l. 43) : W16a, numéros des reçus de paiement, chacun gardant le numéro d’ordre de son ancien numéro « REC-… » : RP-MTR-2027-000001 (paiement de 118,04 € du 27/11/2027, comme W15g), RP-MTR-2027-000002, RP-RRN-2027-000118, RP-RRN-2027-000051 ; le reçu d’acompte de M. et Mme Le Bihan, particuliers, RAC-RRN-2027-000019 ; R17.1, dossier 0427 (J. Morel), CA3 à déposer vers le 21/12/2027, chaque état daté de son dernier geste daté : préparée le 10/12/2027 (dans 11 jours), envoyée au client et accord relancé le 13/12/2027 (dans 8 jours), accord donné, lettre de mission non signée ou rejet le 14/12/2027 (dans 7 jours), dépôt noté le 17/12/2027 (dans 4 jours). W16g : la fenêtre « État du stock à une date » de SAS Mobile Express propose le 31/12/2026, fin de son exercice 2026 ; dans les grilles des charges, la charge à valider de novembre (pièce du 25/11/2027) est du type « Entretien d’un véhicule de tourisme », et « Location d’un véhicule de tourisme » n’a rien de saisi. W16h : SP16 « Texte à jour au 03/12/2027. » ; la facture CMA-2027-0611 de Cabinet Martin & Associés, 540,00 €, Montreuil · Croix-de-Chavaux, vue par S. Haddad, dont la dernière charge validée de ce fournisseur est du type « Honoraires », avec le type de la société « Réparations sous-traitées (écrans) » ; la facture de PILIQI K7Q2XD9M4PTH8WRC-000012, 308,12 €, importée en charge de « Toute la société », type « Abonnements et logiciels » proposé.
+```
+
+Vérifications faites sur cette ligne :
+- elle commence par « - États illustratifs du lot W16 », comme les lignes des lots W14 et W15 ;
+- dates : de chaque état au 21/12/2027, 10/12 → 11 jours, 13/12 → 8 jours, 14/12 → 7 jours, 17/12 → 4 jours ; chaque date est la dernière date de geste de sa page (relu dans les pages du commit 72467841) ;
+- RP-MTR-2027-000001 est le paiement de 118,04 € du 27/11/2027 (VIR 20271127-685) que montrent `images-module-06/F6.16-fiche-facture-numero-du-recu.html` et les pages qui portaient « REC-MTR-00665 » ;
+- noms, numéros, montants et types repris des pages de départ (N9.4-facture-recue-charge, images-module-24-E24.7-a-attribuer-facture-de-piliqi, E10.1 pour le type de la société, E5.12 et l’exercice 2026 de SAS Mobile Express) ;
+- aucun pronom genré pour une personne nommée.

@@ -1,0 +1,230 @@
+Paie et DSN · DSN déposée et notée
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Modernisé · 222, vu par Claire D., signataire : la DSN de novembre est déposée hors de PILIQI et notée au titre de son mandat.
+Ajout · « DSN déposée hors de PILIQI et notée le JJ/MM/AAAA par [nom], au titre du mandat de [signataire] » : le nom et la qualité du signataire s'enregistrent (D2 ; missions-du-cabinet.md l. 29).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+Données fixes · dépôt noté le lundi 13/12/2027 : état illustratif, la maquette actuelle est ancrée au 03/12/2027.
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+D1 · PILIQI ne calcule aucune paie.
+D2 · la DSN se note ; elle ne part pas de PILIQI.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Salariés
+7
+au journal de paie de novembre : 6 salariés et le président assimilé salarié
+Brut de novembre
+22 970,00 €
+repris du journal de paie
+Net du mois
+17 144,23 €
+repris du journal de paie
+Charges patronales
+7 637,00 €
+au dépôt du journal
+DSN de novembre · échéance le 15/12/2027
+i
+La DSN est due le 15 du mois suivant ; le 5 pour un employeur d'au moins cinquante salariés qui paie dans le mois du travail. Une échéance qui tombe un jour non ouvré passe au jour ouvrable suivant.
+Pièces de paie déposées le 26/11
+À déposer avant le 15/12
+Déposée (notée) le 13/12
+État Déposée le 13/12/2027
+Cotisations Urssaf 9 473,24 €
+Retraite complémentaire et prévoyance 3 187,16 €
+Prélèvement à la source 802,37 €
+Total que les organismes prélèvent d'après la DSN 13 462,77 €
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+DSN déposée hors de PILIQI et notée le 13/12/2027 par Sarah V., au titre du mandat de Claire D., signataire (n° 14-0042871). Compte rendu : compte rendu du 13/12/2027 en pièce.
+Le canal par lequel une DSN partirait de PILIQI n'est pas encore choisi : la DSN se dépose hors de PILIQI, sur net-entreprises, et se note ici.
+Ouvrir le compte rendu
+Décembre 2027 : variables reçues
+Variables reçues de J. Morel le 02/12/2027, par l'échange « Paie ».
+Salarié
+Prime
+Heures sup.
+Absence, entrée ou sortie
+Julien M. Président (assimilé salarié)
+–
+–
+–
+Louis G. Chef d'atelier · CDI
+500,00 €
+–
+–
+Thomas B. Menuisier · CDI
+300,00 €
+6 h
+–
+Karim D. Menuisier · CDI
+300,00 €
+–
+Congés payés · 1 jour · 20/12/2027
+Mélanie P. Menuisière poseuse · CDI
+300,00 €
+–
+–
+Nicolas F. Poseur · CDI
+300,00 €
+4 h
+Sortie le 31/12/2027 · démission
+Chloé R. Assistante · CDI 80 %
+300,00 €
+–
+–
+Hugo L. Menuisier · CDI
+–
+–
+Entrée le 03/01/2028 · CDI
+Entrée de Hugo L. le 03/01/2028 : la déclaration préalable à l'embauche se fait avant l'embauche.
+Sortie de Nicolas F. le 31/12/2027 : la fin du contrat se déclare dans les cinq jours ouvrés.
+N'indiquez jamais le motif médical d'une absence ni ne joignez de certificat.
+Ouvrir l'échange « Paie »
+Pièces de paie de novembre 2027 · déposées le 26/11/2027
+i
+Le journal de paie se fait dans le logiciel du cabinet, de l'expert-comptable ou du prestataire de la société ; ses pièces se déposent ici, avec les montants de chaque salarié.
+Pièces déposées le 26/11/2027 par Sarah V. Les montants ci-dessous sont repris du journal de paie : PILIQI ne calcule aucun bulletin et n'en remet aucun à un salarié.
+7 bulletins de paie · PDF remis aux salariés par l'employeur, hors de PILIQI
+Journal de paie de novembre 2027 · PDF d'où sont repris les montants de chaque salarié
+Fichier de la DSN de novembre · compte rendu pièces de la DSN
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+Julien M. Président (assimilé salarié)
+6 000,00 €
+1 290,00 €
+478,33 €
+4 231,67 €
+Ouvrir
+Louis G. Chef d'atelier · CDI
+3 650,00 €
+803,00 €
+150,50 €
+2 696,50 €
+Ouvrir
+Thomas B. Menuisier · CDI
+2 900,00 €
+638,00 €
+56,27 €
+2 205,73 €
+Ouvrir
+Karim D. Menuisier · CDI
+2 430,00 €
+534,60 €
+0,00 €
+1 895,40 €
+Ouvrir
+Mélanie P. Menuisière poseuse · CDI
+2 900,00 €
+638,00 €
+75,03 €
+2 186,97 €
+Ouvrir
+Nicolas F. Poseur · CDI
+2 750,00 €
+605,00 €
+42,24 €
+2 102,76 €
+Ouvrir
+Chloé R. Assistante · CDI 80 %
+2 340,00 €
+514,80 €
+0,00 €
+1 825,20 €
+Ouvrir
+Total
+22 970,00 €
+5 023,40 €
+802,37 €
+17 144,23 €
+Déposer les pièces de paie
+DSN des mois passés
+Mois
+État
+Compte rendu
+octobre 2027
+Déposée le 12/11/2027
+Ouvrir le compte rendu
+septembre 2027
+Déposée le 12/10/2027
+Ouvrir le compte rendu
+août 2027
+Déposée le 10/09/2027
+Ouvrir le compte rendu
+juillet 2027
+Déposée le 12/08/2027
+Ouvrir le compte rendu
+juin 2027
+Déposée le 12/07/2027
+Ouvrir le compte rendu
+mai 2027
+Déposée le 11/06/2027
+Ouvrir le compte rendu
+avril 2027
+Déposée le 12/05/2027
+Ouvrir le compte rendu
+mars 2027
+Déposée le 12/04/2027
+Ouvrir le compte rendu
+février 2027
+Déposée le 12/03/2027
+Ouvrir le compte rendu
+janvier 2027
+Déposée le 12/02/2027
+Ouvrir le compte rendu

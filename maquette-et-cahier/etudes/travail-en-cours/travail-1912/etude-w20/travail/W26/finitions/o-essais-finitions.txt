@@ -1,0 +1,9 @@
+serveur 200
+1043 pages à fenêtre
+tout code 0 ; erreurs aucune
+fenetres : erreurs aucune
+104 sortes 380 essais
+menu : erreurs JS 0 []
+gestes : TOTAL {"réagit":178,"rien":118,"introuvable":84,"erreur":0} erreurs JS 0 []
+entete : erreurs JS 0 []
+fin des essais

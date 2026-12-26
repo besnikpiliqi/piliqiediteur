@@ -1,0 +1,104 @@
+Facture de PILIQI : hausse en cours d'année
+Annotation de maquette · ne se code pas
+Nouvel écran · aperçu de la facture de la hausse du 03/12/2027, T4W8HN2Q6ZKD9R3V-000004, de SARL Hôtel des Tilleuls ; état “rempli”
+Ajout · nouvel écran : aperçu de la facture de la hausse du 03/12/2027, T4W8HN2Q6ZKD9R3V-000004, de SARL Hôtel des Tilleuls ; état « rempli » (abonnements-formules.md l. 41 ; l. 57 ; QM168, QM176)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls
+HT HOTEL DES TILLEULS SIREN 002 233 443
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Intégrations
+Factures de PILIQI
+SARL Hôtel des Tilleuls
+Abonnement
+Factures de PILIQI
+Toutes
+À payer
+Avoirs
+Factures et avoirs de PILIQI
+25 par page · chaque facture se télécharge en PDF.
+Facture
+Émise le
+HT
+Échéance
+État
+Transmission
+T4W8HN2Q6ZKD9R3V-000004 Hausse du 03/12/2027 Télécharger le PDF
+03/12/2027
+7,27 € 8,72 € TTC
+17/12/2027
+Due le 17/12/2027
+Déposée sur la plateforme le 03/12/2027
+T4W8HN2Q6ZKD9R3V-000003 Factures au-delà · novembre 2027 Télécharger le PDF
+01/12/2027
+2,10 € 2,52 € TTC
+15/12/2027
+Due le 15/12/2027
+Déposée sur la plateforme le 01/12/2027
+T4W8HN2Q6ZKD9R3V-000002 Factures au-delà · octobre 2027 Télécharger le PDF
+01/11/2027
+1,20 € 1,44 € TTC
+15/11/2027
+Payée le 15/11/2027
+Déposée sur la plateforme le 01/11/2027
+T4W8HN2Q6ZKD9R3V-000001 Année du 06/02/2027 au 05/02/2028 Télécharger le PDF
+06/02/2027
+805,80 € 966,96 € TTC
+20/02/2027
+Payée le 06/02/2027
+Déposée sur la plateforme le 06/02/2027
+Aperçu du PDF
+Facture de PILIQI : hausse en cours d'année
+[Dénomination de l'éditeur] [forme] , capital [capital]
+[adresse du siège]
+SIREN [SIREN] · RCS [RCS]
+N° de TVA [n° de TVA]
+Facture
+n° T4W8HN2Q6ZKD9R3V-000004
+Date d'émission : 03/12/2027
+Échéance : 17/12/2027
+Facturé à
+SARL Hôtel des Tilleuls · 3 place des Tilleuls, 21200 Beaune
+SIREN 002 233 443 · N° de TVA FR66 002 233 443
+Prestations de services
+Hausse en cours d'année, du 03/12/2027 au 05/02/2028 · date de la prestation : la période
+Ligne
+Période
+Jours
+Prix
+Montant HT
+Taux ou mention
+Factures en plus
+de 20 à 40 par mois
+du 03/12/2027 au 05/02/2028
+65 jours sur 365
+40,80 € pour un an, 15 % de moins compris
+7,27 €
+20 %
+Total HT
+7,27 €
+TVA à 20 %
+1,45 €
+Total TTC
+8,72 €
+Règlement
+Échéance : 17/12/2027 · À régler par carte depuis « Factures de PILIQI », ou par virement à l'IBAN FR76 0000 0000 0000 0000 0000 000 (BIC EXEMPLEXXXX), en indiquant T4W8HN2Q6ZKD9R3V-000004.
+Pénalités de retard : 3 fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Facture déposée sur la plateforme agréée de l'éditeur le 03/12/2027 · empreinte SHA-256 e07a…41d5 Page 1 sur 1
+Fermer Télécharger le PDF

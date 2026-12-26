@@ -1,0 +1,92 @@
+Synthèse · société suspendue
+Annotation de maquette · ne se code pas
+Modernisé · Synthèse du dossier 0633 Lebrun Mobile dont la société est suspendue, vue par Claire D., signataire (142).
+Ajout · bannière « La société Lebrun Mobile est suspendue » : le dossier est en lecture seule, aucun geste n'est possible tant que la suspension dure (isolation-cabinets.md l. 33).
+Retiré · tuiles et graphique (cabinets.md l. 24 ; Q16.2 ouverte) ; les gestes « Tout voir » et « Voir tous les contrôles » restent des liens de lecture.
+F16.18 · pas de tuile TVA.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Retiré · le montant « 640 € » de l'échéance « CFE 2027 (solde) » (« Avis dans l'espace professionnel · prélèvement à l'échéance ») : une échéance ne porte un montant que d'une déclaration préparée, copiée ou notée, ou d'un calcul d'acompte d'impôt sur les sociétés que le cabinet a remis ; PILIQI n'estime pas la CFE. La ligne garde son intitulé, sa date, son texte et son état, sans montant, comme « TVA de décembre (CA3) · Planifié » (production-comptable-du-cabinet.md l. 31 ; comptabilite.md l. 104).
+Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « 08/01/2027 » devient « 10/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Données fixes · Activité sur le dossier 0633 : les lignes « PR Paul R. a préparé la DSN de novembre (prête à déposer) 01/12 à 10:15 » et « CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 02/12 à 16:20 » sont celles du dossier 0427 (mêmes jours et heures sur R13.1 et R17.4), et la lettre de 0633 ne prévoit pas la paie, faite par un prestataire ; elles laissent la place à une ligne de 0633 : « IB Inès B. a saisi l'écriture de paie de novembre (PA-11, journal de paie du prestataire) au brouillard 01/12 à 10:15 » (donnees-fixes-des-images.md l. 106 ; missions-du-cabinet.md l. 15 et l. 22 ; donnees-fixes-des-images.md l. 123).
+Changé · Barre des onglets du dossier 0633, vue par Claire D., propriétaire du cabinet, signataire : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent que la lettre de mission ne les prévoit pas ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Lié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+La société Lebrun Mobile est suspendue
+Le dossier est en lecture seule : aucun geste n'est possible tant que la suspension dure.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Tenue de l'exercice
+Exercice 2027 (du 01/01/2027 au 31/12/2027) Tenue par mon cabinet · Ouvert · dernier mois figé : octobre
+Exercice 2026 Tenue par mon cabinet · Clos le 20/02/2027
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Ouvert Déc. Ouvert
+Avancement de novembre
+60 %
+Pièces et factures 17 / 25 traitées
+Banque 24 / 34 opérations affectées
+TVA de novembre À préparer
+Prochaines échéances
+Tout voir
+15 déc. 0633 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+Équipe du dossier
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+ML Marc L. Juriste
+Mission 2027
+Tenue de la comptabilité et TVA
+Comptes annuels et liasse
+780 € HT par mois (tenue, TVA, comptes annuels)
+Activité sur le dossier
+IB Inès B. a saisi l'écriture de paie de novembre (PA-11, journal de paie du prestataire) au brouillard 01/12 à 10:15

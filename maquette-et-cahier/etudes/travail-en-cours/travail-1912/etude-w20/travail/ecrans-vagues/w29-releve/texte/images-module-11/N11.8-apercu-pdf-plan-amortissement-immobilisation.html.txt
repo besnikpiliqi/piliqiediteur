@@ -1,0 +1,111 @@
+Aperçu du PDF · plan d'amortissement · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF du plan d'amortissement : le plan d'amortissement de la fiche « Serveur et sauvegarde » de SAS Mobile Express, lu dans une fenêtre au-dessus de la fiche (comptabilite-cloture-banque-et-tresorerie.md l. 33).
+Ajout · le plan reprend la fiche : compte, mise en service, valeur HT, durée, puis une ligne par année avec sa dotation, son cumul et sa valeur nette ; PILIQI calcule seulement l'amortissement linéaire au prorata des jours (comptabilite-cloture-banque-et-tresorerie.md l. 33).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Serveur et sauvegarde
+Retour à la liste
+Serveur et sauvegarde
+En cours
+Immobilisation Serveur et sauvegarde
+Compte 2183 · Matériel de bureau et matériel informatique
+Mise en service 03/02/2025
+Valeur HT 5 200,00 €
+Amortissement Linéaire · 4 ans
+Cumul au 03/12/2027 3 686,94 €
+Valeur nette 1 513,06 €
+Charge d'origine Facture d'achat · Caisse Pro Solutions
+Sortir ou céder Télécharger le plan
+Plan d'amortissement
+Année
+Dotation
+Cumul
+Valeur nette
+2025
+1 184,44 €
+1 184,44 €
+4 015,56 €
+2026
+1 300,00 €
+2 484,44 €
+2 715,56 €
+2027 · en cours
+1 300,00 €
+3 784,44 €
+1 415,56 €
+2028
+1 300,00 €
+5 084,44 €
+115,56 €
+2029
+115,56 €
+5 200,00 €
+–
+Total
+5 200,00 €
+–
+–
+Aperçu du PDF · Plan d'amortissement
+Serveur et sauvegarde · SAS Mobile Express
+SAS Mobile Express SIREN 005 569 900
+Exercice du 01/01/2027 au 31/12/2027
+Plan d'amortissement Au 03/12/2027
+Plan d'amortissement · Serveur et sauvegarde
+Une fiche d'immobilisation · amortissement linéaire au prorata des jours (année de 360 jours)
+Serveur et sauvegarde
+Compte 2183 · Matériel de bureau et matériel informatique
+Mise en service le 03/02/2025 · valeur HT 5 200,00 € · amortissement linéaire sur 4 ans
+Charge d'origine : facture d'achat · Caisse Pro Solutions
+Année
+Dotation
+Cumul
+Valeur nette
+2025
+1 184,44 €
+1 184,44 €
+4 015,56 €
+2026
+1 300,00 €
+2 484,44 €
+2 715,56 €
+2027 · en cours
+1 300,00 €
+3 784,44 €
+1 415,56 €
+2028
+1 300,00 €
+5 084,44 €
+115,56 €
+2029
+115,56 €
+5 200,00 €
+–
+Total
+5 200,00 €
+Plan tiré de la fiche d'immobilisation : ce n'est pas une écriture. Page 1 sur 1.
+Fermer

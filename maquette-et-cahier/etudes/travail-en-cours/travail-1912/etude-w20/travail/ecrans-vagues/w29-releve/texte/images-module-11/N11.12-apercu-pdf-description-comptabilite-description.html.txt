@@ -1,0 +1,279 @@
+Description de la comptabilité (PDF) · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fichier des écritures · description en PDF : le PDF « Comptabilité tenue par PILIQI · description », version du 12/12/2026, lu dans une fenêtre : plan de comptes, journaux, écritures générées, numérotation, validation, périodes, clôture, FEC, conservation (comptabilite.md l. 77).
+Ajout · les neuf rubriques sont celles de la documentation de PILIQI, datée, une version par changement de ses règles de génération (comptabilite.md l. 77).
+Ajout · le contenu du FEC : dix-huit champs, tabulation, AAAAMMJJ, nom SIRENFECAAAAMMJJ, établissement dans JournalCode (comptabilite.md l. 72).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Fichier des écritures
+Télécharger la description (PDF)
+FEC de l'exercice 2027 produit : tous les contrôles ont réussi.
+Fichier
+Produit
+Nom 005569900FEC20271231.txt
+Format 18 champs, tabulation
+Produit le 15/04/2028 · S. Haddad
+Lignes 13773 lignes · 3975 écritures
+Empreinte (SHA-256) b577607bddedc77524c1ad8b5a39bc53b989894d0db1baa132cc5f001bd159ce
+Télécharger le FEC
+Contrôles avant la remise
+Contrôle
+Résultat
+Chaque écriture est équilibrée (3975 écritures)
+Contrôlé
+Les numéros se suivent par journal (24 journaux)
+Contrôlé
+Toutes les dates sont dans l'exercice, du 01/01/2027 au 31/12/2027
+Contrôlé
+PieceRef est rempli sur chaque ligne
+Contrôlé
+Aucune ligne sans compte
+Contrôlé
+Les totaux (7 660 707,17 € de chaque côté) sont ceux de la balance de clôture
+Contrôlé
+Premières lignes
+JournalCode
+JournalLib
+EcritureNum
+EcritureDate
+CompteNum
+CompteLib
+CompAuxNum
+CompAuxLib
+PieceRef
+PieceDate
+EcritureLib
+Debit
+Credit
+EcritureLet
+DateLet
+ValidDate
+Montantdevise
+Idevise
+AN
+À-nouveaux
+000001
+20270101
+2183
+Matériel de bureau et matériel informatique
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+20500,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+2184
+Mobilier
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+41500,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+2154
+Matériel industriel
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+18900,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+37
+Stocks de marchandises
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+142300,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+OPEX
+Opérateur Mobile Exemple
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+2580,00
+0,00
+EV
+20270115
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+NETPE
+SAS Nettoyage Pro Est
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+1412,40
+0,00
+FB
+20270111
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+ECOO
+Éco-organisme (bonus réparation)
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+967,20
+0,00
+FH
+20270115
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+530
+Caisse
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+1800,00
+0,00
+–
+–
+20270101
+–
+–
+Lignes 1 à 8 sur 13773 · les à-nouveaux viennent en premiers numéros.
+Produire à nouveau le FEC
+i
+Le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, ont les mêmes droits sur le FEC de la société. Le cabinet lié le produit depuis le dossier de son client, dans l'espace de son cabinet ; l'expert-comptable déclaré, ici, dans l'espace de la société. Chaque production s'inscrit au journal d'audit avec son auteur.
+Qui le produit Le propriétaire et l'expert-comptable de la société
+Où Dans l'espace de la société ; le cabinet lié, depuis le dossier de son client
+Double authentification Exigée de chacun pour produire le FEC
+Code de votre application d'authentification
+[CHAMP ]
+La double authentification est exigée pour produire le FEC : tapez le code à 6 chiffres.
+Produire à nouveau le FEC
+Productions de ce FEC
+Produit le
+Par
+Fichier
+Empreinte
+Contrôle
+15/04/2028
+S. Haddad · propriétaire
+005569900FEC20271231.txt
+b577607bddedc775…
+Contrôlé
+02/05/2028
+C. Martin · expert-comptable déclaré
+005569900FEC20271231.txt
+b577607bddedc775…
+Contrôlé
+Une nouvelle production du même exercice donne le même fichier, de même empreinte.
+Description du FEC
+Les champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », version du 12/12/2026.
+Télécharger la description (PDF)
+Comptabilité tenue par PILIQI · description
+Version du 12/12/2026 · PDF
+Comptabilité tenue par PILIQI · description Rédigée par PILIQI
+Version du 12/12/2026 Exercice 2027 · SAS Mobile Express · SIREN 005 569 900
+1. Plan de comptes
+Le plan comptable général en vigueur (règlement ANC n° 2014-03, modifié par le règlement n° 2022-06) et ses subdivisions de PILIQI, chacune avec son compte parent et son intitulé : par exemple 530 caisse, 5115 cartes, 5118 paiements en ligne, 4684 « Remboursements aux clients à rapprocher », 4711 opérations bancaires à classer.
+2. Journaux
+Par établissement : VT (ventes), AC (achats) et la caisse par mode (CA-ESP, CA-CB, CA-CHQ, CA-VIR, CA-TR, CA-DG, CA-EL), suffixés du code de l'établissement. Pour la société : CH (charges), BQ01… (un par compte bancaire), TV, OD, IN (inventaire) et AN (à-nouveaux).
+3. Écritures générées
+Facture : 411 du client au débit du TTC ; au crédit, chaque ligne sur le compte de sa nature et la TVA exigible.
+Avoir : les comptes de la vente qu'il corrige, en sens inverse.
+Paiement : le compte de son mode contre 411.
+Facture d'achat : 607 et 44566 au débit, 401 du fournisseur au crédit.
+Charge, déclaration de TVA, affectation bancaire : une écriture chacune ; une écriture par clôture du jour pour les tickets.
+4. Numérotation
+Continue par journal et par exercice, dans l'ordre de validation, sans trou, doublon ni inversion.
+5. Validation
+Une écriture générée naît validée ; une écriture saisie naît au brouillard. Validée, elle ne change plus : une erreur se corrige par une extourne liée, puis une nouvelle écriture.
+6. Périodes
+Chaque mois se fige d'un geste de qui tient la comptabilité, ou de lui-même au plus tard le dernier jour du mois qui le suit. Une opération d'un mois figé prend le premier jour du premier mois ouvert ; sa date de survenance reste dans PieceDate et dans son libellé.
+7. Clôture et à-nouveaux
+Une écriture d'inventaire est datée du dernier jour de l'exercice. Les à-nouveaux prennent les premiers numéros du FEC suivant ; PieceRef y vaut « Bilan d'ouverture » ou « À-nouveaux ».
+8. Contenu du FEC
+Dix-huit champs séparés par une tabulation, dans l'ordre de l'article A. 47 A-1 du LPF : JournalCode, JournalLib, EcritureNum, EcritureDate, CompteNum, CompteLib, CompAuxNum, CompAuxLib, PieceRef, PieceDate, EcritureLib, Debit, Credit, EcritureLet, DateLet, ValidDate, Montantdevise, Idevise. Dates en AAAAMMJJ, fichier nommé SIRENFECAAAAMMJJ ; l'établissement se lit dans JournalCode et JournalLib.
+9. Conservation
+Écritures, journaux, grand livre, balance, FEC et cette description se gardent dix ans (C. com., L. 123-22).
+Version du 12/12/2026 · une version par changement des règles de génération · gardée aussi longtemps que les documents qu'elle décrit.
+Fermer

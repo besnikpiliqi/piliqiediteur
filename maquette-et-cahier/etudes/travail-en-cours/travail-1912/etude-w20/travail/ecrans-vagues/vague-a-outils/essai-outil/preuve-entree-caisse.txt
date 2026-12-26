@@ -1,0 +1,4 @@
+{'identique': 1335, 'identique sauf « on » (page de la caisse)': 85, 'différent': 1}
+différent images-module-1/C1-refus-caisse-ouverte.html
+  attendu <button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;caisse&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-
+  fait    <button class="ni" data-a="go" data-r="{&quot;v&quot;:&quot;m&quot;,&quot;g&quot;:&quot;LYO&quot;,&quot;t&quot;:&quot;caisse&quot;}"><svg class="i" width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-

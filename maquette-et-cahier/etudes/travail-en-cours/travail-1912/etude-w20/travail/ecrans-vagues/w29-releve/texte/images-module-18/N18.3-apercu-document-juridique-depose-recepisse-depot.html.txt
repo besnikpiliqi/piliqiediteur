@@ -1,0 +1,111 @@
+Décision des associés déposée · aperçu · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · le fond suit la disposition de l'écran du modèle, comme la page refaite dans ce lot qui montre le même dossier (2 Mobile Express) ; la fenêtre, le menu ou le bandeau ouvert dessus ne change pas (nouveau-piliqi.md l. 19). La fiche y a aussi sa ligne « Siège », comme sur la page refaite.
+Nouvel écran · Aperçu d'un document juridique déposé : la fenêtre de lecture qui s'ouvre depuis « Ouvrir la décision » de « Vie sociale », au-dessus de « Juridique » du dossier 0641 : la décision signée des associés, en PDF (missions-du-cabinet.md l. 34).
+Ajout · la décision signée se lit telle qu'elle a été déposée : sa date, sa forme et l'affectation du résultat ; PILIQI ne tient aucun registre légal et ne fait signer aucun procès-verbal (missions-du-cabinet.md l. 34).
+Ajout · « Déposée en PDF par Marc L., juriste du cabinet » : la décision se dépose par le juriste ou le signataire du dossier, sous le partage « juridique » (missions-du-cabinet.md l. 33).
+Ajout · l'affectation du résultat : 96 400,00 € de bénéfice, 66 400,00 € en réserves et 30 000,00 € de dividendes, comme sur la ligne « Affectation du résultat 2026 » de la page (missions-du-cabinet.md l. 37).
+Changé · Barre des onglets du dossier 0641, vue par Marc L., juriste : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Juridique » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Lié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Juriste tient la vie sociale : décisions, distributions, formalités
+Vie sociale
+Événement
+Date
+État
+Approbation des comptes 2026 · décisions des associés Décision signée déposée par Marc L.
+25/06/2027
+Fait
+Ouvrir la décision
+Affectation du résultat 2026 Bénéfice 2026 de 96 400,00 € : 66 400,00 € en réserves, 30 000,00 € de dividendes
+25/06/2027
+Fait
+Dépôt des comptes 2026 au greffe Formalité sur le guichet unique, notée avec son récépissé
+20/07/2027
+Fait
+Ouvrir le récépissé
+Approbation des comptes 2027 Six mois après la clôture : « six mois, à vérifier dans vos statuts »
+Avant le 30/06/2028
+À programmer
+Programmer l'approbation des comptes 2027 Déposer une décision signée Noter une distribution Noter une formalité
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Associés et réglages juridiques
+Forme SAS au capital de 30 000 €
+Dirigeant S. Haddad, président
+Associés S. Haddad (70 %) et L. Fontaine (30 %)
+SIREN 005 569 900
+Siège 112 rue Oberkampf, 75011 Paris
+Clôture 31 décembre
+[CASE] Associé unique
+[CASE] L'associé unique est le seul dirigeant (président ou gérant)
+[CASE] La consultation écrite ou l'acte signé de tous les associés est prévu par les statuts
+Délai d'approbation des statuts (autre SAS)
+[CHAMP ]
+Sans saisie : « six mois, à vérifier dans vos statuts »
+Enregistrer les réglages
+Décision des associés du 25/06/2027
+Approbation des comptes 2026 · déposée par Marc L.
+SAS Mobile Express SIREN 005 569 900 · capital de 30 000 €
+Décision des associés du 25/06/2027
+Procès-verbal des décisions des associés
+Fichier déposé : decision-associes-2027-06-25.pdf
+Associés présents
+S. Haddad, président et associé (70 %) · L. Fontaine, associée (30 %)
+Première décision · approbation des comptes
+Les associés approuvent les comptes de l'exercice clos le 31/12/2026.
+Deuxième décision · affectation du résultat
+Bénéfice de l'exercice 2026
+96 400,00 €
+Affecté en réserves
+66 400,00 €
+Distribué en dividendes
+30 000,00 €
+S. Haddad, président
+L. Fontaine, associée
+Décision signée hors de PILIQI, déposée en PDF par Marc L., juriste du cabinet, le 25/06/2027.
+Fermer

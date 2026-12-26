@@ -1,0 +1,4 @@
+partie 03 : 108 pages (0 retirées écartées), 3814 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2950 (77 %) ; à décider : 864 (23 %) en 124 gestes distincts
+  par règle : {"5": 569, "3": 2255, "7": 77, "6": 1, "4": 48}
+  4.4 s

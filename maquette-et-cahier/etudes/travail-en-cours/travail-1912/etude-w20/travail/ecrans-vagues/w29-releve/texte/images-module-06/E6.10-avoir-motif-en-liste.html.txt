@@ -1,0 +1,69 @@
+Nouvel avoir
+Annotation de maquette · ne se code pas
+Ajout · E6.10 · Le motif de l'avoir se choisit dans une liste : « Retour d'articles », « Erreur de prix », « Geste commercial », « Annulation » et « Autre », qui exige un texte ; le motif s'imprime sur l'avoir et s'inscrit au journal d'audit. Le vendeur coche aussi ce que devient le crédit qui reste : « Avoir » ou « Remboursement », avec son mode.
+C1 · décision de l'éditeur du 12/12/2026 : une facture corrigée donne un avoir que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit ; PILIQI note le remboursement, avec son mode, sa date, son montant et sa référence, sans faire aucune opération de banque et sans rembourser rien lui-même (paiements-et-avoirs.md, « Retours et remboursements »).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+Créer
+Nouvel avoir
+Documents à créditer
+Numéro du ticket ou de la facture [CHAMP TK-MTR-2027-008192] Le numéro imprimé sur le ticket ou la facture, en majuscules ou en minuscules ; les zéros avant le rang peuvent s'omettre.
+Chercher
+Lignes à créditer
+Ligne
+Vendue
+PU TTC
+À créditer
+Carte microSD 128 Go
+2
+19,90 €
+[CHAMP 1]
+Pour le crédit qui reste au client
+Avoir
+Remboursement
+Avoir : le crédit s'impute sur les autres factures impayées du client, puis lui reste ; au client comptoir, il devient un bon d'avoir. Remboursement : vous rendez l'argent hors de PILIQI et vous le notez.
+Motif de l'avoir *
+Choisir
+Retour d'articles
+Erreur de prix
+Geste commercial
+Annulation
+Autre
+Précisez le motif * Remplacement offert après une erreur d'étiquette.
+Émettre l'avoir
+Annuler

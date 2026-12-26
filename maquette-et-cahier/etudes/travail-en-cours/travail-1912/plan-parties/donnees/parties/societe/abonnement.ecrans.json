@@ -1,0 +1,3813 @@
+{
+ "partie": "societe/abonnement",
+ "ecrans": [
+  {
+   "code": "E24.3",
+   "galerie": "Société résiliée : factures et réactivation",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html",
+     "titre": "Société résiliée : factures et réactivation"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "Télécharger vos documents",
+     "Vos factures de PILIQI",
+     "Vos factures d’achat"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Télécharger vos documentsTous vos documents restent téléchargeables, période par période.Télécharger les documents",
+     "Vos factures de PILIQI112,80 € TTC restent dus : votre départ et vos téléchargements n’en dépendent pas.Dernière facture : H3M8WQ5R2NXV7D4P-"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger les documents",
+     "sorte": "mène à",
+     "cible": "E11.4 · Télécharger les documents",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html"
+    },
+    {
+     "libelle": "Ouvrir « Après votre départ »",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : export prêt et choix",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html"
+    },
+    {
+     "libelle": "Réactiver l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.5 · Réactiver l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html"
+    }
+   ]
+  },
+  {
+   "code": "E24.4",
+   "galerie": "Menu de la société : « Abonnement »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html",
+     "titre": "Menu de la société : « Abonnement »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "À confirmer",
+     "Factures avec un autre compte",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Mon expert-comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "Ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Découper par",
+      "type": "select",
+      "choix": [
+       "Mois",
+       "Trimestre",
+       "Année"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Cumul depuis le début de l’année",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes par vendeurVentes et achats HT par moisChiffre d’affaires HT p",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes par vendeur",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Écart en % sur un an"
+      ]
+     },
+     {
+      "libelle": "Ajouter la tendance",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "TVA collectée",
+      "2 994,71 €"
+     ],
+     [
+      "− TVA déductible",
+      "1 736,93 €"
+     ],
+     [
+      "TVA du mois",
+      "1 257,78 €"
+     ],
+     [
+      "− Crédit reporté",
+      "0,00 €"
+     ],
+     [
+      "= À payer",
+      "1 257,78 €"
+     ]
+    ],
+    "cartes": [
+     "À faireAchats à vérifier · 4 factures semblent saisies deux foisMême fournisseur, même numéro de facture, même montant.Voir la liste",
+     "À faireComptes bancaires à vérifier · 1 compte à confirmer, 1 facture avec un autre comptePILIQI compare, il ne paie pas : la société paie d",
+     "UrgentDonnées personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027Une personne a demandé ses données : la société répond, ",
+     "Chiffre d’affaires HT par moisBarresLignesÉcart en % sur un an✓BarresLignesÉcart en % sur un anAjouter la tendanceLes ventes HT émises, moin"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Voir la liste",
+     "sorte": "mène à",
+     "cible": "N5.9 · Tableau de bord",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "mène à",
+     "cible": "N20.3 · Compte bancaire d’un fournisseur : nouveau compte à confirmer, vu par le propriétaire",
+     "partie_cible": "societe/fournisseurs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Vérifié après appel",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : demandes ouvertes",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Lire l’avis",
+     "sorte": "mène à",
+     "cible": "N21.7 · Violations signalées : un avis non lu",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N21.6 · Effacer un exercice",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Lire l’annonce",
+     "sorte": "mène à",
+     "cible": "N21.1 · Données personnelles : nouveau sous-traitant annoncé",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Annuler la nomination",
+     "sorte": "mène à",
+     "cible": "N5.9 · Nomination annulée · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "mène à",
+     "cible": "N5.9 · Nomination gardée · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "✓Barres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Lignes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Écart en % sur un an",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Voir les chiffres",
+     "sorte": "mène à",
+     "cible": "N9.8 · Chiffres détaillés d’un graphique · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Mon expert-comptable · vu par le propriétaire · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "10",
+     "sorte": "mène à",
+     "cible": "E6.12 · Ventes",
+     "partie_cible": "societe/ventes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock",
+     "sorte": "mène à",
+     "cible": "E11.1 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stoc",
+     "sorte": "mène à",
+     "cible": "E11.2 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+    }
+   ]
+  },
+  {
+   "code": "E24.9",
+   "galerie": "Les conditions changent : le prix",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-E24.9-conditions-changent-prix.html",
+     "titre": "Les conditions changent : le prix"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html",
+     "titre": "Conditions générales : la partie « Abonnement »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les conditions générales changent",
+     "Conditions générales d’utilisation",
+     "Les étapes du contrat",
+     "Les comptes de l’équipe",
+     "Les données",
+     "L’abonnement",
+     "Les versions"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "J’accepte les conditions générales d’utilisation de PILIQI, version du 03/12/2027.",
+      "type": "checkbox",
+      "nom": "cgu-v2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Les conditions générales changentLa version du 03/12/2027 remplace celle du 01/09/2027, que votre société a acceptée le 12/10/2027. Tant que"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html"
+    },
+    {
+     "libelle": "Lire la nouvelle version",
+     "sorte": "mène à",
+     "cible": "E24.9 · Conditions générales : la partie « Abonnement »",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html"
+    },
+    {
+     "libelle": "Version acceptée (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 01/09/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html"
+    },
+    {
+     "libelle": "Accepter et continuer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html"
+    },
+    {
+     "libelle": "Plus tard",
+     "sorte": "mène à",
+     "cible": "E11.5 · Accueil",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html"
+    },
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Versions précédentes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Inscription",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Versions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Corriger, archiver, conserver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Avant la validation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Le code saisi par une autre personne, la clôture sans code",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.1",
+   "galerie": "E-mail : votre facture, carte",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.1-email-votre-facture-carte.html",
+     "titre": "E-mail : votre facture, carte"
+    },
+    {
+     "chemin": "en-cours/images-module-24/EM24.1-email-votre-facture-prelevement.html",
+     "titre": "E-mail : votre facture, prélèvement SEPA"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Vos factures",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.1-email-votre-facture-carte.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.10",
+   "galerie": "E-mail : rappel mensuel, nouvelle plateforme",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.10-email-rappel-designer-plateforme.html",
+     "titre": "E-mail : rappel mensuel, nouvelle plateforme"
+    },
+    {
+     "chemin": "en-cours/images-module-24/EM24.10-email-resiliation-de-votre-abonnement.html",
+     "titre": "E-mail : résiliation de votre abonnement"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir « Après votre départ »",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : export prêt et choix",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.10-email-rappel-designer-plateforme.html"
+    },
+    {
+     "libelle": "Ouvrir « Après votre départ »",
+     "sorte": "mène à",
+     "cible": "N21.8 · Après votre départ : export prêt et choix",
+     "partie_cible": "societe/donnees-personnelles",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.10-email-resiliation-de-votre-abonnement.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.11",
+   "galerie": "E-mail : le prix change",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.11-email-le-prix-change.html",
+     "titre": "E-mail : le prix change"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir mon abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : changement de prix annoncé",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.11-email-le-prix-change.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.12",
+   "galerie": "E-mail : alerte de sécurité, moyen de paiement changé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.12-email-alerte-moyen-de-paiement-change.html",
+     "titre": "E-mail : alerte de sécurité, moyen de paiement changé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir « Abonnement »",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.12-email-alerte-moyen-de-paiement-change.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.16",
+   "galerie": "E-mail : l’année se renouvelle",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.16-email-annee-qui-se-renouvelle.html",
+     "titre": "E-mail : l’année se renouvelle"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir mon abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : l’année se renouvelle",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.16-email-annee-qui-se-renouvelle.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.17",
+   "galerie": "E-mail : place des documents déposés à 80 %",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.17-email-place-des-documents-a-80.html",
+     "titre": "E-mail : place des documents déposés à 80 %"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ajouter « Stockage »",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : place à 80 % · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.17-email-place-des-documents-a-80.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.18",
+   "galerie": "E-mail : place des documents déposés pleine",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.18-email-place-des-documents-pleine.html",
+     "titre": "E-mail : place des documents déposés pleine"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ajouter « Stockage »",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : place pleine · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.18-email-place-des-documents-pleine.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.2",
+   "galerie": "E-mail : paiement refusé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.2-email-paiement-refuse.html",
+     "titre": "E-mail : paiement refusé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.2-email-paiement-refuse.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.3",
+   "galerie": "E-mail : facture en retard",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.3-email-facture-en-retard.html",
+     "titre": "E-mail : facture en retard"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.3-email-facture-en-retard.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.4",
+   "galerie": "E-mail : rappel",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.4-email-rappel-facture.html",
+     "titre": "E-mail : rappel"
+    },
+    {
+     "chemin": "en-cours/images-module-24/EM24.4-email-rappel-facture-carte.html",
+     "titre": "E-mail : rappel après une carte refusée"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.4-email-rappel-facture.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.5",
+   "galerie": "E-mail : mise en demeure",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.5-email-mise-en-demeure.html",
+     "titre": "E-mail : mise en demeure"
+    },
+    {
+     "chemin": "en-cours/images-module-24/EM24.5-email-mise-en-demeure-resolution.html",
+     "titre": "E-mail : mise en demeure avant la résolution"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.5-email-mise-en-demeure.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.6",
+   "galerie": "E-mail : société suspendue pour impayé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html",
+     "titre": "E-mail : société suspendue pour impayé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.7",
+   "galerie": "E-mail : société de nouveau active",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.7-email-societe-de-nouveau-active.html",
+     "titre": "E-mail : société de nouveau active"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir PILIQI",
+     "sorte": "mène à",
+     "cible": "E11.5 · Accueil",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.7-email-societe-de-nouveau-active.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.8",
+   "galerie": "E-mail : carte qui expire",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.8-email-carte-expire-bientot.html",
+     "titre": "E-mail : carte qui expire"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Changer la carte",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : carte",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.8-email-carte-expire-bientot.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.9",
+   "galerie": "E-mail : mandat de prélèvement plus valable",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.9-email-mandat-n-est-plus-valable.html",
+     "titre": "E-mail : mandat de prélèvement plus valable"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ajouter un moyen de paiement",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.9-email-mandat-n-est-plus-valable.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.1",
+   "galerie": "Abonnement : payé à l’année",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-a-l-annee.html",
+     "titre": "Abonnement : payé à l’année"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-actif.html",
+     "titre": "Abonnement : actif"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-annee-qui-se-renouvelle.html",
+     "titre": "Abonnement : l’année se renouvelle"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-au-dela-du-nombre.html",
+     "titre": "Abonnement : au-delà du nombre de factures"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-baisse-a-venir.html",
+     "titre": "Abonnement : une baisse à venir"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html",
+     "titre": "Abonnement du cabinet · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-carte-expire.html",
+     "titre": "Abonnement : carte qui expire"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-N24.1-abonnement-compte-sans-acces.html",
+     "titre": "Abonnement : compte sans accès"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-en-retard.html",
+     "titre": "Abonnement : en retard"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-fonction-ajoutee.html",
+     "titre": "Abonnement : fonction ajoutée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-forfait-seul.html",
+     "titre": "Abonnement : forfait seul · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-mandat-revoque.html",
+     "titre": "Abonnement : mandat révoqué"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-nombre-de-factures-proche.html",
+     "titre": "Abonnement : le nombre de factures est proche"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-paiement-echoue.html",
+     "titre": "Abonnement : paiement échoué"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-place-a-80.html",
+     "titre": "Abonnement : place à 80 % · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-place-au-dela.html",
+     "titre": "Abonnement : place pleine · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-poste-reconnu.html",
+     "titre": "Abonnement : poste reconnu"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-prix-annonce.html",
+     "titre": "Abonnement : changement de prix annoncé"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+     "titre": "Abonnement : résiliation à venir"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-resiliee.html",
+     "titre": "Abonnement : résiliée"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html",
+     "titre": "Abonnement : suspendue par l’éditeur"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-suspendue-pour-impaye.html",
+     "titre": "Abonnement : suspendue pour impayé"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-suspension-annoncee.html",
+     "titre": "Abonnement : suspension annoncée"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html",
+     "titre": "Abonnement : vue de l’administrateur"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html",
+     "titre": "Quitter PILIQI · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres.html",
+     "titre": "Départ du cabinet confirmé · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-onglet-factures-piliqi-cabinet-exemple.html",
+     "titre": "Factures de PILIQI du cabinet · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-24-N24.1-abonnement-compte-sans-acces.html",
+     "titre": "Abonnement : compte sans accès"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html",
+     "titre": "Abonnement : vue de l’administrateur"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Place des documents déposés",
+     "Votre année",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat",
+     "Ce mois-ci",
+     "Factures des commissions",
+     "Factures de PILIQI",
+     "Factures et avoirs de PILIQI"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Période",
+       "Jours ou nombre",
+       "HT",
+       "Taux"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "Forfait et fonctions, ramenés au plafondavec Hôtel des Tille",
+       "du 06/02/2027 au 05/02/2028",
+       "12 mois",
+       "805,80 €",
+       "20 %"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "lignes": 17,
+      "exemple": [
+       "Forfait · avec Mobile Express · Paris 11e · OberkampfPAR · M",
+       "31 jours sur 31",
+       "13,00 €",
+       "20 %"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facture",
+       "Émise le",
+       "État"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "C9M4XQ7R2TLH5WBD-000001Commissions de novembre 2027 · 14 pai",
+       "01/12/2027",
+       "Payée, retenue par Stripe"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facture",
+       "Émise le",
+       "État",
+       "Transmission"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "C9M4XQ7R2TLH5WBD-000001Commissions de novembre 2027 · 14 pai",
+       "01/12/2027",
+       "Payée, retenue par Stripe",
+       "Déposée sur la plateforme le 01/12/2027"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementForfait et huit fonctions · à l’année, jusqu’au 05/02/2028 · le forfait comprend « Paiement par lien » Actif69,28 €HT par mo",
+     "Place des documents déposés2,3 Go utilisés · sans limite avec « Stockage »Ne comptent pas : les documents faits par PILIQI, les factures éle",
+     "Votre annéeDu 06/02/2027 au 05/02/2028 · état au 03/12/2027.LignePériodeJours ou nombreHTTauxForfait et fonctions, ramenés au plafondavec Hô",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureL’année se paie d’avance : sa facture part le premier jour de l’année payée et se prélève à son échéance.Année payéefacture",
+     "Votre contratPayé à l’année : la résiliation prend effet à la fin de l’année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez ",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Actif226,50 €HT par mois : le forfait et",
+     "Place des documents déposés1,4 Go utilisés · sans limite avec « Stockage »Ne comptent pas : les documents faits par PILIQI, les factures éle",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Mobi",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureK7Q2XD9M4PTH8WRC-000012 · 28",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début08/01/2027, à la validation de la sociétéC",
+     "Votre annéeDu 06/02/2027 au 05/02/2028 · état au 07/01/2028.LignePériodeJours ou nombreHTTauxForfait et fonctions, ramenés au plafondavec Hô",
+     "Votre abonnementForfait et huit fonctions · à l’année, jusqu’au 05/02/2028 · le forfait comprend « Paiement par lien » Actif67,15 €HT par mo",
+     "Votre annéeDu 06/02/2027 au 05/02/2028 · état au 30/11/2027.LignePériodeJours ou nombreHTTauxForfait et fonctions, ramenés au plafondavec Hô",
+     "Votre abonnementPILIQI est gratuit pour un cabinet d’expertise comptable, sans limite de membres ni de place. Une commission de 0,20 € TTC s",
+     "Factures des commissionsFactureÉmise leÉtatC9M4XQ7R2TLH5WBD-000001Commissions de novembre 2027 · 14 paiements · 2,80 € TTCTélécharger le PDF",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Ca",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » En retard226,50 €HT par mois : le forfai",
+     "Ce mois-ciNovembre 2027 · Montant prévu au 25/11/2027 : la facture du 01/12/2027 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Mobi",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureK7Q2XD9M4PTH8WRC-000010 · 27",
+     "Votre abonnementForfait et six fonctions · chaque mois · le forfait comprend « Paiement par lien » Actif74,74 €HT prévus en décembre 2027 : ",
+     "Place des documents déposés819,2 Mo utilisés sur 1 Go comprisNe comptent pas : les documents faits par PILIQI, les factures électroniques re",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 16/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Boul",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Prochaine facture01/01/2028Montant prévu89,6",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Conditions acceptéesVersion du 15/12/2026 · PDF",
+     "Votre abonnementForfait seul · chaque mois · le forfait comprend « Paiement par lien » Actif13,00 €HT par mois : le forfait, avec 1 établiss",
+     "Place des documents déposés37 Mo utilisés sur 1 Go comprisNe comptent pas : les documents faits par PILIQI, les factures électroniques reçue",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 10/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Atel",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureN6R2TP8K4XWD5QZH-000009 · ém",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début02/03/2027, à la validation de la sociétéC",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Sans moyen de paiement226,50 €HT par moi",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Au",
+     "Votre annéeDu 06/02/2027 au 05/02/2028 · état au 21/09/2027.LignePériodeJours ou nombreHTTauxForfait et fonctions, ramenés au plafondavec Hô",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Paiement échoué226,50 €HT par mois : le ",
+     "Ce mois-ciNovembre 2027 · Montant prévu au 16/11/2027 : la facture du 01/12/2027 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Mobi",
+     "Votre abonnementForfait et cinq fonctions · chaque mois · le forfait comprend « Paiement par lien » Actif67,00 €HT par mois : le forfait et ",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 13/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Boul",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Prochaine facture01/01/2028Montant prévu80,4",
+     "Votre abonnementForfait et six fonctions · chaque mois · le forfait comprend « Paiement par lien » Actif82,00 €HT par mois : le forfait et s",
+     "Place des documents déposés1,2 Go utilisés sur 1 Go compris · 0 Mo restantNe comptent pas : les documents faits par PILIQI, les factures éle",
+     "Ce mois-ciJanvier 2028 · Montant prévu au 20/01/2028 : la facture du 01/02/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Boula",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière facturefacture du 01/01/2028 · prél",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Résiliation à venir226,50 €HT par mois :",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Résiliée · conservation légale94,00 €HT ",
+     "Place des documents déposés860,5 Mo utilisés · sans limite avec « Stockage »Ne comptent pas : les documents faits par PILIQI, les factures é",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Atel",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Votre dernière facture est celle du 01/12/20",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début11/01/2027, à la validation de la sociétéC",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Suspendue par l’éditeur94,00 €HT par moi",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Aucune facture n’est émise pour les jours de",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Suspendue pour impayé94,00 €HT par mois ",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Suspension annoncée226,50 €HT par mois :",
+     "Factures et avoirs de PILIQI25 par page · chaque facture se télécharge en PDF.FactureÉmise leÉtatTransmissionC9M4XQ7R2TLH5WBD-000001Commissi"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Quitter PILIQI",
+     "intitules": [
+      "Quitter PILIQI"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Aujourd’hui, 03/12/2027Le départ prend effet ce soir.",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "À une autre date : 31/12/2027Le départ s’annule jusqu’à cette date.",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Retapez le nom du cabinet",
+       "type": "input"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "Prendre plus de factures",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : plus de factures à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "En savoir plus : Paiement par lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "Revenir au paiement chaque mois",
+     "sorte": "mène à",
+     "cible": "N24.13 · Revenir au paiement chaque mois : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.4 · Résilier l’abonnement : à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-a-l-annee.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-actif.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-actif.html"
+    },
+    {
+     "libelle": "Passer à l’année : 15 % de moins",
+     "sorte": "mène à",
+     "cible": "N24.13 · Passer à l’année : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-actif.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-actif.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-actif.html"
+    },
+    {
+     "libelle": "Prendre plus de factures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-au-dela-du-nombre.html"
+    },
+    {
+     "libelle": "Annuler ce changement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-baisse-a-venir.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.1 · Factures de PILIQI du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.1 · Factures de PILIQI du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html"
+    },
+    {
+     "libelle": "Quitter PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.1 · Quitter PILIQI · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html"
+    },
+    {
+     "libelle": "Changer la carte",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : carte",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-carte-expire.html"
+    },
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-en-retard.html"
+    },
+    {
+     "libelle": "Prendre plus de factures",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-en-retard.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-fonction-ajoutee.html"
+    },
+    {
+     "libelle": "Ajouter « Stockage »",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-fonction-ajoutee.html"
+    },
+    {
+     "libelle": "Passer à l’année : 15 % de moins",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-fonction-ajoutee.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-fonction-ajoutee.html"
+    },
+    {
+     "libelle": "Ajouter un moyen de paiement",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-mandat-revoque.html"
+    },
+    {
+     "libelle": "Annuler la résiliation",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-resiliation-a-venir.html"
+    },
+    {
+     "libelle": "Réactiver l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.5 · Réactiver l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-resiliee.html"
+    },
+    {
+     "libelle": "Contacter l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Demander la récupération ou le transfert",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html"
+    },
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-suspendue-pour-impaye.html"
+    },
+    {
+     "libelle": "Quitter PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html"
+    },
+    {
+     "libelle": "Annuler le départ",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres.html"
+    },
+    {
+     "libelle": "Abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-onglet-factures-piliqi-cabinet-exemple.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-onglet-factures-piliqi-cabinet-exemple.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-onglet-factures-piliqi-cabinet-exemple.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.10",
+   "galerie": "Changer vos fonctions et vos options : plus de factures à l’année",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html",
+     "titre": "Changer vos fonctions et vos options : plus de factures à l’année"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Votre année",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Période",
+       "Jours ou nombre",
+       "HT",
+       "Taux"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Forfait et 8 fonctions, au plafond de 79 € HT par mois · ave",
+       "du 06/02/2027 au 05/02/2028",
+       "12 mois",
+       "805,80 €",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementForfait et 8 fonctions · à l’année, jusqu’au 05/02/2028 · Paiement par lien iChaque paiement réussi par un lien : 0,20 € TTC",
+     "Votre annéeDu 06/02/2027 au 05/02/2028 · état au 03/12/2027.LignePériodeJours ou nombreHTTauxForfait et 8 fonctions, au plafond de 79 € HT p",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureL’année se paie d’avance : sa facture part le premier jour de l’année payée et se prélève à son échéance.Année payéefacture",
+     "Votre contratPayé à l’année : la résiliation prend effet à la fin de l’année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer vos fonctions et vos options",
+     "intitules": [
+      "Changer vos fonctions et vos options",
+      "Vos fonctions",
+      "Vos options"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes p",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités ki",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Stockage · 5,00 € HTLa place des documents déposés sans limite.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Votre comptable · 15,00 € HTLe lien avec votre expert-comptable dans PILIQI.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "affiche",
+     "cible": "N24.10 · Changer vos fonctions et vos options : plus de factures à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Revenir au paiement chaque mois",
+     "sorte": "mène à",
+     "cible": "N24.13 · Revenir au paiement chaque mois : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.4 · Résilier l’abonnement : à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : le nombre de factures est proche",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : le nombre de factures est proche",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    },
+    {
+     "libelle": "Enregistrer le changement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : payé à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.11",
+   "galerie": "S’abonner · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-N24.11-s-abonner.html",
+     "titre": "S’abonner · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-N24.11-s-abonner-adresse-introuvable.html",
+     "titre": "S’abonner : adresse introuvable · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-N24.11-s-abonner-paiement-refuse.html",
+     "titre": "S’abonner : paiement refusé · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-N24.11-s-abonner-siren-deja-pris.html",
+     "titre": "S’abonner : SIREN déjà pris · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Bienvenue dans PILIQI",
+     "Essai gratuit · il vous reste 14 jours",
+     "Vos fonctions"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes p",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités ki",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Stockage · 5,00 € HTLa place des documents déposés sans limite.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Votre comptable · 15,00 € HTLe lien avec votre expert-comptable dans PILIQI.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Chaque mois",
+      "type": "radio",
+      "nom": "paiement"
+     },
+     {
+      "libelle": "À l’année, 15 % de moins",
+      "type": "radio",
+      "nom": "paiement"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Essai gratuit · il vous reste 14 joursJusqu’au 17/12/2027, sans moyen de paiement.S’abonnerVoir la démonstrationQuitter PILIQI",
+     "Vos fonctionsLe forfait est choisi d’office, sans aucune fonction cochée. Votre choix se change jusqu’à votre paiement.Forfait · 13,00 € HT "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "S’abonner",
+     "intitules": [
+      "S’abonner"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Chaque mois",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "À l’année, 15 % de moins",
+       "type": "radio",
+       "nom": "rythme"
+      },
+      {
+       "libelle": "J’accepte les conditions générales de l’abonnement.",
+       "type": "checkbox",
+       "nom": "cga"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "S’abonner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Voir la démonstration",
+     "sorte": "mène à",
+     "cible": "E21.1 · Tableau de bord : « À faire » des données personnelles",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Quitter PILIQI",
+     "sorte": "mène à",
+     "cible": "X2 · Votre essai gratuit est terminé · quitter PILIQI · PILIQI",
+     "partie_cible": "acces/inscription",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Lire les conditions de l’abonnement",
+     "sorte": "mène à",
+     "cible": "E24.9 · Conditions générales : la partie « Abonnement »",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "E24.8 · Premières étapes : premier mois payé, en attente du code · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.11 · Premières étapes pendant l’essai gratuit · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.11 · Premières étapes pendant l’essai gratuit · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Payer 51,60 € et recevoir le courrier",
+     "sorte": "mène à",
+     "cible": "E24.8 · Premières étapes : premier mois payé, en attente du code · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner.html"
+    },
+    {
+     "libelle": "Payer 51,60 €",
+     "sorte": "mène à",
+     "cible": "V2 · Vérification de la société · courrier impossible",
+     "partie_cible": "societe/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Saisir le code du courrier",
+     "sorte": "mène à",
+     "cible": "K1 · Le code du courrier · la saisie (v2)",
+     "partie_cible": "societe/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner-siren-deja-pris.html"
+    },
+    {
+     "libelle": "Contacter l’éditeur",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner-siren-deja-pris.html"
+    },
+    {
+     "libelle": "Payer 51,60 € et recevoir le courrier",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.11-s-abonner-siren-deja-pris.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.13",
+   "galerie": "Passer à l’année : fenêtre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.13-passer-a-l-annee-fenetre.html",
+     "titre": "Passer à l’année : fenêtre"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.13-revenir-au-mois-fenetre.html",
+     "titre": "Revenir au paiement chaque mois : fenêtre"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Ce mois-ci",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat",
+     "Votre année"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "lignes": 17,
+      "exemple": [
+       "Forfait · avec Mobile Express · Paris 11e · OberkampfPAR · M",
+       "31 jours sur 31",
+       "13,00 €",
+       "20 %"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ligne",
+       "Période",
+       "Jours ou nombre",
+       "HT",
+       "Taux"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "Forfait et 8 fonctions, au plafond de 79 € HT par mois · ave",
+       "du 06/02/2027 au 05/02/2028",
+       "12 mois",
+       "805,80 €",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementForfait et 8 fonctions · chaque mois · Paiement par lien iChaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en pl",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Mobi",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureK7Q2XD9M4PTH8WRC-000012 · 28",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début08/01/2027, à la validation de la sociétéC",
+     "Votre abonnementForfait et 8 fonctions · à l’année, jusqu’au 05/02/2028 · Paiement par lien iChaque paiement réussi par un lien : 0,20 € TTC",
+     "Votre annéeDu 06/02/2027 au 05/02/2028 · état au 03/12/2027.LignePériodeJours ou nombreHTTauxForfait et 8 fonctions, au plafond de 79 € HT p",
+     "Prochaine factureL’année se paie d’avance : sa facture part le premier jour de l’année payée et se prélève à son échéance.Année payéefacture",
+     "Votre contratPayé à l’année : la résiliation prend effet à la fin de l’année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Passer à l’année",
+     "intitules": [
+      "Passer à l’année"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Revenir au paiement chaque mois",
+     "intitules": [
+      "Revenir au paiement chaque mois"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Passer à l’année : 15 % de moins",
+     "sorte": "affiche",
+     "cible": "N24.13 · Passer à l’année : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.4 · Résilier l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Passer à l’année",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-revenir-au-mois-fenetre.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-revenir-au-mois-fenetre.html"
+    },
+    {
+     "libelle": "Revenir au paiement chaque mois",
+     "sorte": "affiche",
+     "cible": "N24.13 · Revenir au paiement chaque mois : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-revenir-au-mois-fenetre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-revenir-au-mois-fenetre.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.13-revenir-au-mois-fenetre.html"
+    },
+    {
+     "libelle": "Revenir au paiement chaque mois",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.13-revenir-au-mois-fenetre.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.2",
+   "galerie": "Factures de PILIQI : avec factures, avoir et reste dû",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html",
+     "titre": "Factures de PILIQI : avec factures, avoir et reste dû"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.2-factures-de-piliqi-vide.html",
+     "titre": "Factures de PILIQI : aucune facture"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Factures de PILIQI",
+     "Factures et avoirs de PILIQI"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Émise le",
+       "HT",
+       "Échéance",
+       "État",
+       "Transmission"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "K7Q2XD9M4PTH8WRC-000014Avoir d’une commission remboursée · c",
+       "03/12/2027",
+       "−0,17 €−0,20 € TTC",
+       "—",
+       "AvoirDéjà remboursé par Stripe · rien à payer",
+       "Déposé sur la plateforme le 03/12/2027"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Factures et avoirs de PILIQI25 par page · chaque facture se télécharge en PDF.FactureÉmise leHTÉchéanceÉtatTransmissionK7Q2XD9M4PTH8WRC-0000"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : en retard",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html"
+    },
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html"
+    },
+    {
+     "libelle": "À payer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "N24.6 · Avoir d’une commission remboursée · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html"
+    },
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.2-factures-de-piliqi-vide.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.3",
+   "galerie": "Moyen de paiement : carte",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.3-fenetre-carte.html",
+     "titre": "Moyen de paiement : carte"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.3-fenetre-code-incorrect.html",
+     "titre": "Moyen de paiement : code incorrect"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.3-fenetre-prelevement-sepa.html",
+     "titre": "Moyen de paiement : prélèvement SEPA"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-N24.3-fenetre-retirer-le-moyen-de-paiement.html",
+     "titre": "Abonnement · Retirer le moyen de paiement"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.3-regler-maintenant-choix.html",
+     "titre": "Régler maintenant : choix"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.3-regler-maintenant-rien-a-payer.html",
+     "titre": "Régler maintenant : rien à payer"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.3-regler-maintenant-virement.html",
+     "titre": "Régler maintenant : virement"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Ce mois-ci",
+     "Place des documents déposés",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "lignes": 17,
+      "exemple": [
+       "Forfaitavec Mobile Express · Paris 11e · Oberkampf, PAR · Mé",
+       "31 jours sur 31",
+       "13,00 €",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementForfait et huit fonctions · chaque mois · « Paiement par lien » compris dans le forfait iChaque paiement réussi par un lien ",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfaitavec Mobile ",
+     "Place des documents déposés1,4 Go utilisés · sans limite avec « Stockage »Ne comptent pas : les documents faits par PILIQI, les factures éle",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureK7Q2XD9M4PTH8WRC-000012 · 28",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début08/01/2027, à la validation de la sociétéC",
+     "Ce mois-ciNovembre 2027 · Montant prévu au 25/11/2027 : la facture du 01/12/2027 le fixe.LigneJours ou nombreHT prévuTauxForfaitavec Mobile ",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureK7Q2XD9M4PTH8WRC-000010 · 27"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer le moyen de paiement",
+     "intitules": [
+      "Changer le moyen de paiement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Prélèvement SEPAVous signez un mandat sur la page de Prestataire d’encaissement (fictif). Chaque fac",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "CarteVotre carte s’enregistre sur la page de Prestataire d’encaissement (fictif) ; PILIQI n’en garde",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer le moyen de paiement",
+     "intitules": [
+      "Retirer le moyen de paiement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Régler maintenant",
+     "intitules": [
+      "Régler maintenant"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Par carte ou par prélèvementVous réglez sur la page de Prestataire d’encaissement (fictif) ; la fact",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Payer par virementVous virez le montant à l’éditeur en indiquant la référence de la facture.",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "mène à",
+     "cible": "N24.3 · Abonnement · Retirer le moyen de paiement",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Passer à l’année : 15 % de moins",
+     "sorte": "mène à",
+     "cible": "N24.13 · Passer à l’année : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.4 · Résilier l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Continuer sur la page de Prestataire d’encaissement (fictif)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.3-fenetre-carte.html"
+    },
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-code-incorrect.html"
+    },
+    {
+     "libelle": "Continuer sur la page de Prestataire d’encaissement (fictif)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Retour du prestataire : moyen de paiement enregistré",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.3-fenetre-code-incorrect.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "affiche",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-fenetre-prelevement-sepa.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-N24.3-fenetre-retirer-le-moyen-de-paiement.html"
+    },
+    {
+     "libelle": "Retirer le moyen de paiement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-N24.3-fenetre-retirer-le-moyen-de-paiement.html"
+    },
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "affiche",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-regler-maintenant-choix.html"
+    },
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.3-regler-maintenant-rien-a-payer.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.4",
+   "galerie": "Résilier l’abonnement : à l’année",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.4-resilier-a-l-annee.html",
+     "titre": "Résilier l’abonnement : à l’année"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.4-resilier-date-future.html",
+     "titre": "Résilier l’abonnement : date future"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.4-resilier-fenetre.html",
+     "titre": "Résilier l’abonnement : fenêtre"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.4-resilier-refus-code.html",
+     "titre": "Résilier l’abonnement : code incorrect"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.4-resilier-refus-nom.html",
+     "titre": "Résilier l’abonnement : nom incorrect"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.4-resilier-refus-poste-reconnu.html",
+     "titre": "Résilier l’abonnement : poste reconnu"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Votre année",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat",
+     "Ce mois-ci"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Période",
+       "Jours ou nombre",
+       "HT",
+       "Taux"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "Forfait et fonctions, ramenés au plafondavec Hôtel des Tille",
+       "du 06/02/2027 au 05/02/2028",
+       "12 mois",
+       "805,80 €",
+       "20 %"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "lignes": 17,
+      "exemple": [
+       "Forfait · avec Mobile Express · Paris 11e · OberkampfPAR · M",
+       "31 jours sur 31",
+       "13,00 €",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementForfait et huit fonctions · à l’année, jusqu’au 05/02/2028 · le forfait comprend « Paiement par lien » Actif69,28 €HT par mo",
+     "Votre annéeDu 06/02/2027 au 05/02/2028 · état au 03/12/2027.LignePériodeJours ou nombreHTTauxForfait et fonctions, ramenés au plafondavec Hô",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureL’année se paie d’avance : sa facture part le premier jour de l’année payée et se prélève à son échéance.Année payéefacture",
+     "Votre contratPayé à l’année : la résiliation prend effet à la fin de l’année payée, le 05/02/2028, ou plus tôt, au jour que vous choisissez ",
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Actif226,50 €HT par mois : le forfait et",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Mobi",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureK7Q2XD9M4PTH8WRC-000012 · 28",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début08/01/2027, à la validation de la sociétéC"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Résilier l’abonnement",
+     "intitules": [
+      "Résilier l’abonnement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "À la fin de l’année payée, le 05/02/2028 au soirProposée d’office.",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Plus tôt, au jour de votre choix : 31/12/2027Aujourd’hui ou plus tard ; les jours qui restent ne son",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "Retapez le nom de la société",
+       "type": "input"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      },
+      {
+       "libelle": "Aujourd’hui, 03/12/2027Les jours comptés s’arrêtent ce soir.",
+       "type": "radio",
+       "nom": "m"
+      },
+      {
+       "libelle": "À une autre date : 31/12/2027Vous pourrez annuler la résiliation jusqu’à cette date.",
+       "type": "radio",
+       "nom": "m"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "En savoir plus : Paiement par lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Revenir au paiement chaque mois",
+     "sorte": "mène à",
+     "cible": "N24.13 · Revenir au paiement chaque mois : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "affiche",
+     "cible": "N24.4 · Résilier l’abonnement : à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : payé à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : payé à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Confirmer la résiliation",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.4-resilier-a-l-annee.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-date-future.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-date-future.html"
+    },
+    {
+     "libelle": "Passer à l’année : 15 % de moins",
+     "sorte": "mène à",
+     "cible": "N24.13 · Passer à l’année : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-date-future.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-date-future.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-date-future.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.4 · Résilier l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.4-resilier-date-future.html"
+    },
+    {
+     "libelle": "Résilier",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : résiliation à venir",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.4-resilier-date-future.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.5",
+   "galerie": "Réactiver l’abonnement : fenêtre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.5-reactiver-fenetre.html",
+     "titre": "Réactiver l’abonnement : fenêtre"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.5-reactiver-refus-societe-effacee.html",
+     "titre": "Réactiver : société effacée"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.5-reactiver-refus-societe-revoquee.html",
+     "titre": "Réactiver : société révoquée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Ce mois-ci",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "lignes": 10,
+      "exemple": [
+       "Forfait · avec Atelier Morel · Grands ChampsATM · Métropole ",
+       "0 jour · résiliée le 30/11/2027",
+       "—",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementForfait et huit fonctions · chaque mois · le forfait comprend « Paiement par lien » Résiliée · conservation légale94,00 €HT ",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Atel",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Votre dernière facture est celle du 01/12/20",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début11/01/2027, à la validation de la sociétéC"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Réactiver l’abonnement",
+     "intitules": [
+      "Réactiver l’abonnement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "Réactiver l’abonnement",
+     "sorte": "affiche",
+     "cible": "N24.5 · Réactiver l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "En savoir plus : Paiement par lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : résiliée",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : résiliée",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.5-reactiver-fenetre.html"
+    },
+    {
+     "libelle": "Réactiver l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.5 · Réactiver l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.5-reactiver-refus-societe-effacee.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.6",
+   "galerie": "Avoir d’une commission remboursée · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.6-avoir-d-une-commission-remboursee.html",
+     "titre": "Avoir d’une commission remboursée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.6-avoir-de-piliqi.html",
+     "titre": "Avoir de PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.6-facture-complementaire-des-commissions.html",
+     "titre": "Facture complémentaire des commissions de novembre 2027 · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.6-facture-de-l-annee.html",
+     "titre": "Facture de PILIQI : facture de l’année"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+     "titre": "Facture de PILIQI : deux territoires"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.6-facture-des-commissions.html",
+     "titre": "Facture des commissions de novembre 2027 · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.6-facture-factures-au-dela.html",
+     "titre": "Facture de PILIQI : factures au-delà"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.6-facture-hausse-en-cours-d-annee.html",
+     "titre": "Facture de PILIQI : hausse en cours d’année"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Factures de PILIQI",
+     "Factures et avoirs de PILIQI"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Émise le",
+       "HT",
+       "Échéance",
+       "État",
+       "Transmission"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "K7Q2XD9M4PTH8WRC-000012Novembre 2027Télécharger le PDF",
+       "01/12/2027",
+       "239,90 €282,56 € TTC",
+       "15/12/2027",
+       "Prélèvement prévu le 15/12/2027",
+       "Déposée sur la plateforme le 01/12/2027"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Factures et avoirs de PILIQI25 par page · chaque facture se télécharge en PDF.FactureÉmise leHTÉchéanceÉtatTransmissionK7Q2XD9M4PTH8WRC-0000",
+     "Factures et avoirs de PILIQI25 par page · chaque facture se télécharge en PDF.FactureÉmise leHTÉchéanceÉtatTransmissionT4W8HN2Q6ZKD9R3V-0000"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF",
+     "intitules": [
+      "Aperçu du PDF",
+      "Avoir",
+      "Adressé à",
+      "Prestations de services",
+      "Remboursement",
+      "Effet sur votre reste dû",
+      "Facture",
+      "Facturé à",
+      "Facture complémentaire des commissions de novembre 2027",
+      "Récapitulatif par taux",
+      "Règlement"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Date du paiement",
+        "Établissement",
+        "Référence PILIQI",
+        "Qté",
+        "Prix unitaire HT",
+        "Montant HT",
+        "Taux"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "14/11/2027",
+        "Mobile Express · Montreuil · Croix-de-Chavaux MTR",
+        "PS-7Q2F-0A27",
+        "1",
+        "−0,166667 €",
+        "−0,17 €",
+        "20 %"
+       ]
+      },
+      {
+       "colonnes": [],
+       "lignes": 2,
+       "exemple": [
+        "TVA à 20 %",
+        "−0,03 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Établissement",
+        "Motif",
+        "Jours comptés",
+        "Montant HT",
+        "Taux"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "Établissement en plusMobile Express · Créteil · SoleilCRS · ",
+        "Établissement compté deux fois, par erreur de l’éditeur",
+        "31 sur 31",
+        "−20,00 €",
+        "20 %"
+       ]
+      },
+      {
+       "colonnes": [
+        "Taux",
+        "Paiements",
+        "Total HT",
+        "TVA",
+        "TTC"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "20 %",
+        "1",
+        "0,17 €",
+        "0,03 €",
+        "0,20 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Ligne",
+        "Quantité × prix HT",
+        "Montant HT",
+        "Taux ou mention"
+       ],
+       "lignes": 11,
+       "exemple": [
+        "Forfait · avec Hôtel des TilleulsHTL · Métropole (siège) ; «",
+        "12 mois × 13,00 €",
+        "156,00 €",
+        "20 %"
+       ]
+      },
+      {
+       "colonnes": [
+        "Ligne",
+        "Période",
+        "Jours ou nombre",
+        "Prix HT",
+        "Montant HT",
+        "Taux ou mention"
+       ],
+       "lignes": 18,
+       "exemple": [
+        "Forfait · avec Mobile Express · Paris 11e · OberkampfPAR · M",
+        "du 01/11 au 30/11/2027",
+        "30 sur 30",
+        "13,00 €",
+        "13,00 €",
+        "20 %"
+       ]
+      },
+      {
+       "colonnes": [
+        "Ligne",
+        "Période",
+        "Nombre",
+        "Prix HT",
+        "Montant HT",
+        "Taux ou mention"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "Factures au-delà611 factures de l’année pour 600, dont 4 fac",
+        "novembre 2027",
+        "7",
+        "0,10 €",
+        "0,70 €",
+        "20 %"
+       ]
+      },
+      {
+       "colonnes": [
+        "Ligne",
+        "Période",
+        "Jours",
+        "Prix",
+        "Montant HT",
+        "Taux ou mention"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "Factures en plusde 50 à 100 par mois",
+        "du 03/12/2027 au 05/02/2028",
+        "65 jours sur 365",
+        "25,50 € pour un an, 15 % de moins compris",
+        "4,54 €",
+        "20 %"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : en retard",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Régler maintenant",
+     "sorte": "mène à",
+     "cible": "N24.3 · Régler maintenant : choix",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "À payer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "N24.6 · Avoir d’une commission remboursée · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "N24.6 · Facture des commissions de novembre 2027 · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.6-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.6-avoir-de-piliqi.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.6-facture-de-l-annee.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.9",
+   "galerie": "Aperçu du PDF des conditions générales · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.9-apercu-pdf-version-conditions-generales.html",
+     "titre": "Aperçu du PDF des conditions générales · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.9-enregistrement-en-cours.html",
+     "titre": "Retour du prestataire : enregistrement en cours"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.9-moyen-enregistre.html",
+     "titre": "Retour du prestataire : moyen de paiement enregistré"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.9-moyen-refuse.html",
+     "titre": "Retour du prestataire : moyen refusé"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.9-paiement-en-cours-de-confirmation.html",
+     "titre": "Retour du prestataire : paiement du reste dû"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.9-rien-enregistre.html",
+     "titre": "Retour du prestataire : rien enregistré"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Conditions générales d’utilisation",
+     "Les étapes du contrat",
+     "Les comptes de l’équipe",
+     "Les données",
+     "L’abonnement",
+     "Les versions",
+     "Enregistrement en cours…",
+     "Moyen de paiement",
+     "Paiement de votre facture"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Enregistrement en cours…",
+     "Enregistrement en cours…Nous attendons la confirmation de Prestataire d’encaissement (fictif). Cette page se met à jour dès qu’elle arrive.",
+     "Moyen de paiement",
+     "Moyen de paiement enregistré : prélèvement SEPA, IBAN ••••1234, RUM PLQ-ME-000417.Revenir à l’abonnement",
+     "Prestataire d’encaissement (fictif) n’a pas accepté ce moyen de paiement. Essayez-en un autre.Revenir à l’abonnement",
+     "Paiement de votre facture",
+     "Merci. Prestataire d’encaissement (fictif) traite votre paiement de 247,80 €.La facture K7Q2XD9M4PTH8WRC-000010 se met à jour dès sa confirm",
+     "Vous n’avez rien enregistré : votre moyen de paiement n’a pas changé.Revenir à l’abonnement"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF",
+     "intitules": [
+      "Aperçu du PDF",
+      "Version du 03/12/2027",
+      "Les étapes du contrat",
+      "Les comptes de l’équipe",
+      "Les données",
+      "L’abonnement"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions précédentes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Inscription",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Corriger, archiver, conserver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Avant la validation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Le code saisi par une autre personne, la clôture sans code",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "affiche",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E24.9 · Conditions générales : la partie « Abonnement »",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Revenir à l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-moyen-enregistre.html"
+    },
+    {
+     "libelle": "Revenir à l’abonnement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-moyen-refuse.html"
+    },
+    {
+     "libelle": "Revenir aux factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.9-paiement-en-cours-de-confirmation.html"
+    }
+   ]
+  },
+  {
+   "code": "W30",
+   "galerie": "Alerte : « Stockage » a pris fin · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-W30-alerte-fin-de-stockage.html",
+     "titre": "Alerte : « Stockage » a pris fin · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-W30-alerte-place-pleine-envoi-du-comptable.html",
+     "titre": "Alerte : place pleine née d’un envoi du comptable · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "BOULANGERIE DES QUAIS",
+     "Bonjour E. Collin"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Urgent« Stockage » a pris fin : vos documents déposés occupent 1,4 Go pour 1 Go compris ; vos nouveaux dépôts sont refusés. Rien ne s’efface",
+     "UrgentLa place de vos documents déposés est pleine : vos prochains dépôts seront refusés ; ceux de votre comptable continuent. Rien ne s’eff"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-W30-alerte-fin-de-stockage.html"
+    },
+    {
+     "libelle": "Ajouter « Stockage »",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-W30-alerte-fin-de-stockage.html"
+    },
+    {
+     "libelle": "Ajouter « Stockage »",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : place pleine · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-W30-alerte-place-pleine-envoi-du-comptable.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,35 @@
+Vérification de la société
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+MV M. Vasseur Propriétaire · SAS Librairie Vasseur
+LV LIBRAIRIE VASSEUR SIREN 009 214 891
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Librairie Vasseur · SIREN 009 214 891
+Dernier courrier envoyé
+Où en est votre courrier
+Premier courrier envoyé 30/10/2027 · son code ne vaut plus
+Nouveau courrier envoyé 15/11/2027 · le seul permis
+Code non saisi Il vaut jusqu'au 15/12/2027
+Saisie du code Elle valide la société
+Saisir le code
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP ]
+Le code est à usage unique. Il vaut 30 jours.
+Valider
+Le courrier n'arrive pas ?
+Un nouveau courrier recommandé Déjà demandé Le nouveau courrier est parti le 15/11/2027 : aucun autre ne peut être demandé.
+Des pièces pour l'éditeur Possible L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.
+Déposer des pièces pour l'éditeur

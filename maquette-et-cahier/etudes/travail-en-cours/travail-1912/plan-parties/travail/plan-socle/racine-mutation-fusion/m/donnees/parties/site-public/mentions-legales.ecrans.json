@@ -1,0 +1,105 @@
+{
+ "partie": "site-public/mentions-legales",
+ "ecrans": [
+  {
+   "code": "N9",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N9-mentions-legales.html",
+     "titre": "Mentions légales",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mentions légales",
+     "L’éditeur",
+     "Nous joindre",
+     "L’hébergeur",
+     "Les autres pages",
+     "La langue"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Mentions légales",
+     "sorte": "affiche",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    }
+   ]
+  }
+ ]
+}

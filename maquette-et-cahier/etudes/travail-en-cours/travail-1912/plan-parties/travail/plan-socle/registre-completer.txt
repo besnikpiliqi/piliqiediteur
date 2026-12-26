@@ -1,0 +1,4 @@
+ÉCRIT	donnees/noms-partages.tsv
+ÉCRIT	sortie/etablissement/factures.noms.tsv
+ÉCRIT	sortie/etablissement/tableau-de-bord.noms.tsv
+ÉCRIT	sortie/societe/charges.noms.tsv

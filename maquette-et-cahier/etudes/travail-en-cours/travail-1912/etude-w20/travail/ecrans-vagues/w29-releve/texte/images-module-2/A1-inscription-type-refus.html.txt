@@ -1,0 +1,21 @@
+Inscrire votre société
+P PILIQI
+Déjà inscrit ? Se connecter
+Votre demande
+Après votre e-mail
+1 Activité
+2 Entreprise
+3 Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 1 sur 6 Demande
+Activité
+Inscrire votre société
+Quelques minutes : votre entreprise, son propriétaire, puis un lien envoyé par e-mail pour terminer.
+Votre activité
+[CHAMP type-entreprise] Entreprise Commerce, artisanat, bâtiment, hôtellerie, restauration, profession libérale, service, agriculture, association assujettie : l'espace de la société et ses établissements, chacun avec ses activités.
+[CHAMP type-cabinet] Cabinet d'expertise comptable Réservé aux cabinets inscrits au tableau de l'Ordre des experts-comptables, dont le code d'activité est 69.20Y ou 69.20Z : l'espace du cabinet pour suivre ses clients, plus ses établissements, où il facture ses honoraires.
+Choisissez le type d'activité de votre société.
+Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

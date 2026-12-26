@@ -1,0 +1,482 @@
+A: CGI, art. 287 et 293 A, jusqu'au 31/12/2026, l'article du CIBS se relisant au lot qui le code ; décision de Claude, option recommandée, 13/12/2026
+  N: CGI, art. 287 et 293 A, jusqu'au 31/12/2026, l'article du CIBS se relisant au lot qui le code ; décision de Claude, option recommandée
+A: CIBS L. 233-3 ; décision de Claude du 09/12/2026
+  N: CIBS L. 233-3 ; décision de Claude
+A: EURL au régime micro : décision de l'éditeur du 19/12/2026, S067-9
+  N: None
+A: Filament 3 n'a plus de correctif de sécurité après le 01/01/2027 ; décision de l'éditeur du 19/12/2026, S256
+  N: Filament 3 n'a plus de correctif de sécurité après le 01/01/2027
+A: L. 2333-34, III ; décision de Claude, option recommandée, 13/12/2026
+  N: L. 2333-34, III ; décision de Claude, option recommandée
+A: Mailtrap, décision du 01/11/2026
+  N: Mailtrap
+A: PILIQI n'offre aucun OAuth ; il n'est que client de celui de Stripe pour connecter le compte d'une société : décision de l'éditeur du 19/12/2026, S257-Q1
+  N: PILIQI n'offre aucun OAuth ; il n'est que client de celui de Stripe pour connecter le compte d'une société
+A: Q24.4 : décision de l'éditeur du 19/12/2026
+  N: None
+A: Q24.4 : décision de l'éditeur du 19/12/2026, remarque sur S257-Q5
+  N: None
+A: QR code : décision de l'éditeur du 20/12/2026
+  N: None
+A: RGPD, art. 14 ; décision de Claude du 09/12/2026
+  N: RGPD, art. 14 ; décision de Claude
+A: Stripe Connect : décision de l'éditeur du 19/12/2026, S257 ; un seul bouton, PILIQI ne créant aucun compte : décision de l'éditeur du 19/12/2026, S257-Q1
+  N: Stripe Connect ; un seul bouton, PILIQI ne créant aucun compte
+A: ZIP : décision de Claude du 13/12/2026
+  N: ZIP : décision de Claude
+A: `707` les marchandises, `701` les articles fabriqués ou préparés par l'entreprise, `704` les services d'un établissement « Chantiers », `706` les autres services et toute ligne « Sur place » d'un établissement « Restauration », `7085` les frais de port ; `701` et `704` : PCG, art. 1011-5 et 1222-70, décision de Claude, option recommandée, 13/12/2026
+  N: `707` les marchandises, `701` les articles fabriqués ou préparés par l'entreprise, `704` les services d'un établissement « Chantiers », `706` les autres services et toute ligne « Sur place » d'un établissement « Restauration », `7085` les frais de port ; `701` et `704` : PCG, art. 1011-5 et 1222-70, décision de Claude, option recommandée
+A: `b2bint_invoices`, décision de Claude
+  N: `b2bint_invoices`, décision de Claude
+A: `cabinets.md`, `tableau-de-bord.md` ; décision du 09/12/2026
+  N: `cabinets.md`, `tableau-de-bord.md`
+A: `cahier/5-plan-de-construction.md`, décision de l'éditeur du 08/12/2026
+  N: `cahier/5-plan-de-construction.md`
+A: `organisation-du-travail.md`, décision de l'éditeur du 11/11/2026
+  N: `organisation-du-travail.md`
+A: `organisation-du-travail.md`, décision de l'éditeur du 13/12/2026
+  N: `organisation-du-travail.md`
+A: `societe-et-etablissements.md`, « aucun transfert de marchandises entre établissements », venue des décisions de l'éditeur du 09/10/2026
+  N: `societe-et-etablissements.md`, « aucun transfert de marchandises entre établissements »
+A: approbation et dépôt noté : décision de Claude du 13/12/2026
+  N: approbation et dépôt noté : décision de Claude
+A: balise et adresse du secret : décision de Claude du 19/12/2026, S257-Q2
+  N: balise et adresse du secret : décision de Claude
+A: brouillard d'un autre : décision de Claude, option recommandée, 13/12/2026
+  N: brouillard d'un autre : décision de Claude, option recommandée
+A: brouillards marqués « en cours » ; comptabilité du dossier : décision de Claude du 13/12/2026
+  N: brouillards marqués « en cours » ; comptabilité du dossier : décision de Claude
+A: charges : décision de l'éditeur du 16/12/2026 ; devis en ligne : décision de l'éditeur du 17/12/2026 ; paiement par un lien : décision de l'éditeur du 18/12/2026
+  N: None
+A: ci-dessus, « Chaque table de totaux est une table » ; décision de l'éditeur du 19/12/2026, S109
+  N: ci-dessus, « Chaque table de totaux est une table »
+A: clause écrite par Claude, validée par l'éditeur : décision de l'éditeur du 19/12/2026, S257-Q6
+  N: None
+A: comptable : décision de Claude du 13/12/2026
+  N: comptable : décision de Claude
+A: compte d'attente : décision de Claude du 13/12/2026
+  N: compte d'attente : décision de Claude
+A: compte de plateforme : décision de l'éditeur du 19/12/2026, S257 ; détail : décision de l'éditeur du 19/12/2026, S257-Q5 ; abonnements de PILIQI sur ce compte : remarque de l'éditeur du 19/12/2026 sur S257-Q5
+  N: None
+A: compte débranché : décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur
+  N: compte débranché : décision de Claude, option recommandée
+A: comptes de paiement : décision de Claude du 13/12/2026 ; lettre de mission : décision de Claude, option recommandée, 13/12/2026
+  N: comptes de paiement : décision de Claude ; lettre de mission : décision de Claude, option recommandée
+A: condition de l'expert-comptable déclaré et cabinet lié : décision de Claude du 13/12/2026
+  N: condition de l'expert-comptable déclaré et cabinet lié : décision de Claude
+A: condition de la TVA de la société : décision de Claude du 13/12/2026
+  N: condition de la TVA de la société : décision de Claude
+A: condition et « Bonjour » : décision de Claude du 13/12/2026
+  N: condition et « Bonjour » : décision de Claude
+A: de la mise en attente au lot : décision de Claude du 13/12/2026
+  N: de la mise en attente au lot : décision de Claude
+A: durée des alertes : décision de Claude, option recommandée, 19/12/2026, S067
+  N: durée des alertes : décision de Claude, option recommandée
+A: décision de Claude ; elle borne la dernière CA12, voir « TVA exigible et régimes de TVA »
+  N: décision de Claude ; elle borne la dernière CA12, voir « TVA exigible et régimes de TVA »
+A: décision de Claude ; le cahier des tests s'est arrêté le 09/12/2026, `nouveau-piliqi.md`
+  N: décision de Claude, voir `nouveau-piliqi.md`
+A: décision de Claude du 09/12/2026 ; RGPD, art. 33 et 34
+  N: décision de Claude ; RGPD, art. 33 et 34
+A: décision de Claude du 09/12/2026 ; RGPD, art. 5, § 1, e
+  N: décision de Claude ; RGPD, art. 5, § 1, e
+A: décision de Claude du 09/12/2026, CNIL, délibération n° 2022-100, § 36 et 37
+  N: décision de Claude, CNIL, délibération n° 2022-100, § 36 et 37
+A: décision de Claude du 09/12/2026, CNIL, délibération n° 2022-100, § 55 ; durée de 72 heures : décision de l'éditeur du 10/12/2026
+  N: décision de Claude, CNIL, délibération n° 2022-100, § 55 ; durée de 72 heures : décision de l'éditeur
+A: décision de Claude du 09/12/2026, procédure « Violation de données » de `developpement.md`
+  N: décision de Claude, procédure « Violation de données » de `developpement.md`
+A: décision de Claude du 12/12/2026 ; banque et trésorerie : décision de Claude, option recommandée, 13/12/2026
+  N: décision de Claude ; banque et trésorerie : décision de Claude, option recommandée
+A: décision de Claude du 12/12/2026 ; comptes de paiement des impôts : décision de Claude du 13/12/2026
+  N: décision de Claude
+A: décision de Claude du 12/12/2026 ; date d'effacement : décision de Claude, option recommandée, 13/12/2026
+  N: décision de Claude ; date d'effacement : décision de Claude, option recommandée
+A: décision de Claude du 12/12/2026 ; lecture : décision de Claude, option recommandée, 13/12/2026
+  N: décision de Claude ; lecture : décision de Claude, option recommandée
+A: décision de Claude du 12/12/2026 ; pièces internes, relevés, états de rapprochement, lettrages et FEC remis : décision de Claude du 13/12/2026
+  N: décision de Claude
+A: décision de Claude du 13/12/2026 ; QP1, décision de Claude, option recommandée, 15/12/2026
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; Simple et Essentielle : décision de Claude, option recommandée, 19/12/2026, QM174 ; décision de Claude, option recommandée, 19/12/2026, S125
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; ce que tient son dossier : décision de Claude, option recommandée, 13/12/2026
+  N: décision de Claude ; ce que tient son dossier : décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; date d'effet : décision de Claude, option recommandée, 13/12/2026 ; à l'année : décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM179 ; décision de l'éditeur du 19/12/2026, S100
+  N: décision de l'éditeur, précisée par Claude, option recommandée ; à l'année : décision de l'éditeur
+A: décision de Claude du 13/12/2026 ; dix fichiers : décision de Claude, option recommandée, 13/12/2026
+  N: décision de Claude ; dix fichiers : décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM180 ; décision de l'éditeur du 19/12/2026, S094 ; reste dû des factures échues : décision de Claude, option recommandée, 19/12/2026, S182
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S119, S139
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S126
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S128
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S182
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; facture de l'année, d'une hausse en cours d'année et des factures au-delà : décision de Claude, option recommandée, 19/12/2026, QM176 ; décision de Claude, option recommandée, 19/12/2026, S123
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; forfait : décision de l'éditeur du 16/12/2026
+  N: décision de Claude ; forfait : décision de l'éditeur
+A: décision de Claude du 13/12/2026 ; formule et paiement : décision de Claude, option recommandée, 19/12/2026, QM177, QM166 ; décision de Claude, option recommandée, 19/12/2026, S118
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; formule, options et paiement : décision de Claude, option recommandée, 19/12/2026, S131
+  N: décision de Claude ; formule, options et paiement : décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; lignes de la société : décision de Claude, option recommandée, 19/12/2026, QM158 ; décision de Claude, option recommandée, 19/12/2026, S124
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; lignes du forfait : décision de Claude, option recommandée, 19/12/2026, QM161, QM166 ; décision de Claude, option recommandée, 19/12/2026, S121, S136
+  N: décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; lots et dates limites : décision de Claude, option recommandée, 13/12/2026
+  N: décision de Claude ; lots et dates limites : décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; pièces, documents joints et documents d'une fiche : décision de Claude, option recommandée, 13/12/2026
+  N: décision de Claude ; pièces, documents joints et documents d'une fiche : décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; remboursement à l'année d'une suspension sans faute : décision de l'éditeur du 17/12/2026 ; suspension pour faute non remboursée : décision de l'éditeur du 19/12/2026, S103 ; décision de Claude, option recommandée, 19/12/2026, S136, question posée à l'éditeur
+  N: décision de Claude, option recommandée ; remboursement à l'année d'une suspension sans faute : décision de l'éditeur ; suspension pour faute non remboursée : décision de l'éditeur
+A: décision de Claude du 13/12/2026 ; réception : décision de Claude, option recommandée, 13/12/2026
+  N: décision de Claude ; réception : décision de Claude, option recommandée
+A: décision de Claude du 13/12/2026 ; traceurs de Stripe : décision de l'éditeur du 19/12/2026, S257-Q7
+  N: décision de Claude ; traceurs de Stripe : décision de l'éditeur
+A: décision de Claude du 13/12/2026 ; voir « Abonnements »
+  N: décision de Claude ; voir « Abonnements »
+A: décision de Claude du 13/12/2026 ; voir « Administration de l'éditeur »
+  N: décision de Claude ; voir « Administration de l'éditeur »
+A: décision de Claude du 13/12/2026 ; voir « Données personnelles »
+  N: décision de Claude ; voir « Données personnelles »
+A: décision de Claude du 13/12/2026 ; voir « Société et établissements »
+  N: décision de Claude ; voir « Société et établissements »
+A: décision de Claude pour leur forme
+  N: décision de Claude, pour leur forme
+A: décision de Claude, 20/12/2026, QW15-4 ; le comptable : décision de l'éditeur du 21/12/2026
+  N: décision de Claude ; le comptable : décision de l'éditeur
+A: décision de Claude, comme pour la correction d'une charge, voir « Charges et TVA »
+  N: décision de Claude, comme pour la correction d'une charge, voir « Charges et TVA »
+A: décision de Claude, d'après la consigne de l'éditeur du 20/12/2026 de suivre la pratique des cabinets, 20/12/2026, QW22-2, question posée à l'éditeur
+  N: décision de Claude, option recommandée, d'après la pratique des cabinets
+A: décision de Claude, d'après la consigne de l'éditeur du 20/12/2026 de suivre la pratique des cabinets, qui remplace QW13-2
+  N: décision de Claude, d'après la pratique des cabinets
+A: décision de Claude, d'après la même consigne, qui remplace QW15-11
+  N: décision de Claude, d'après la pratique des cabinets
+A: décision de Claude, d'après la pratique des cabinets et CGI, art. 271, II, 1, a, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et CGI, art. 271, II, 1, a
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, A4, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et NP 2300, A4
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, A7, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et NP 2300, A7
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, A8, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et NP 2300, A8
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, A8, 20/12/2026, QW22-1, question posée à l'éditeur
+  N: décision de Claude, option recommandée, d'après la pratique des cabinets et NP 2300, A8
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, A8, 20/12/2026, QW22-5, question posée à l'éditeur
+  N: décision de Claude, option recommandée, d'après la pratique des cabinets et NP 2300, A8
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, A9, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et NP 2300, A9
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, § 11, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et NP 2300, § 11
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, § 13 à 15, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et NP 2300, § 13 à 15
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, § 13, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et NP 2300, § 13
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, § 16, 20/12/2026, QW22-6, question posée à l'éditeur
+  N: décision de Claude, option recommandée, d'après la pratique des cabinets et NP 2300, § 16
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, § 16, 20/12/2026, QW22-8, question posée à l'éditeur
+  N: décision de Claude, option recommandée, d'après la pratique des cabinets et NP 2300, § 16
+A: décision de Claude, d'après la pratique des cabinets et NP 2300, § 8, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et NP 2300, § 8
+A: décision de Claude, d'après la pratique des cabinets et PCG, art. 1021-1, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et PCG, art. 1021-1
+A: décision de Claude, d'après la pratique des cabinets et PCG, art. 1031-1, 20/12/2026, QW22-3, question posée à l'éditeur
+  N: décision de Claude, option recommandée, d'après la pratique des cabinets et PCG, art. 1031-1
+A: décision de Claude, d'après la pratique des cabinets et PCG, art. 1031-3, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et PCG, art. 1031-3
+A: décision de Claude, d'après la pratique des cabinets et PCG, art. 1121-1, 20/12/2026, QW22-4, question posée à l'éditeur
+  N: décision de Claude, option recommandée, d'après la pratique des cabinets et PCG, art. 1121-1
+A: décision de Claude, d'après la pratique des cabinets et décret n° 2012-432, art. 151, 20/12/2026
+  N: décision de Claude, d'après la pratique des cabinets et décret n° 2012-432, art. 151
+A: décision de Claude, d'après la pratique des cabinets et décret n° 2012-432, art. 151, 20/12/2026, QW22-7, question posée à l'éditeur
+  N: décision de Claude, option recommandée, d'après la pratique des cabinets et décret n° 2012-432, art. 151
+A: décision de Claude, option recommandée, 13/12/2026 ; QP2, décision de Claude, option recommandée, 15/12/2026
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 13/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM156, QM164, QM165
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 13/12/2026 ; suspension et révocation : décision de Claude du 13/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S096
+  N: décision de Claude, option recommandée ; suspension et révocation : décision de Claude
+A: décision de Claude, option recommandée, 14/12/2026 ; comptes et factures reçues : décision de Claude, option recommandée, 19/12/2026, QM155, QM160 ; décision de Claude, option recommandée, 19/12/2026, S127
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 14/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM161, QM158 ; décision de Claude, option recommandée, 19/12/2026, S122
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 14/12/2026 ; factures reçues : décision de Claude, option recommandée, 19/12/2026, QM155 ; table de totaux par jour : décision de l'éditeur du 19/12/2026, S109
+  N: décision de Claude, option recommandée ; table de totaux par jour : décision de l'éditeur
+A: décision de Claude, option recommandée, 14/12/2026 ; options : décision de Claude, option recommandée, 19/12/2026, QM171 ; décision de Claude, option recommandée, 19/12/2026, S115
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 15/12/2026 ; indemnités kilométriques : décision de l'éditeur du 16/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S113
+  N: décision de Claude, option recommandée ; indemnités kilométriques : décision de l'éditeur
+A: décision de Claude, option recommandée, 15/12/2026 ; reste dû des factures échues : décision de Claude, option recommandée, 19/12/2026, S182
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, QM159, QM158 ; décision de Claude, option recommandée, 19/12/2026, S136 ; suspension : décision de l'éditeur du 19/12/2026, S103
+  N: décision de Claude, option recommandée ; suspension : décision de l'éditeur
+A: décision de Claude, option recommandée, 19/12/2026, QM163, QM156 ; décision de Claude, option recommandée, 19/12/2026, S112, S066, S140
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, QM165 ; décision de Claude, option recommandée, 19/12/2026, S117
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, QM166, QM167 ; décision de Claude, option recommandée, 19/12/2026, S160
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, QM171 ; décision de Claude, option recommandée, 19/12/2026, S114
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, QM172 ; décision de Claude, option recommandée, 19/12/2026, S110, S098 ; nombre de l'année : décision de l'éditeur du 19/12/2026, S097-an
+  N: décision de Claude, option recommandée ; nombre de l'année : décision de l'éditeur
+A: décision de Claude, option recommandée, 19/12/2026, QM173 ; plus de 510 factures par mois : décision de Claude, option recommandée, 19/12/2026, S097-30, question posée à l'éditeur ; isolation de la formule propre : décision de Claude, option recommandée, 19/12/2026, S133
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, QM181, QM156 ; décision de Claude, option recommandée, 19/12/2026, S174
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S016, S018, question posée à l'éditeur ; franchise en base : S016, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S018 ; d'office : S018, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S042 ; S054, question posée à l'éditeur ; Tenue hors de PILIQI : S054, S065, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S047, S064 ; cabinet actif : S205, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S051 ; régime micro : décision de l'éditeur du 19/12/2026, S067
+  N: décision de Claude, option recommandée ; régime micro : décision de l'éditeur
+A: décision de Claude, option recommandée, 19/12/2026, S057 ; espèces et caisses : S045, S057, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S064 ; cabinet actif : S064, S205, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S068 ; « Tenue dans PILIQI » seulement : S068, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S093 ; « Tenue dans PILIQI » seulement : S093, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S096, S136, question posée à l'éditeur ; suspension : décision de l'éditeur du 19/12/2026, S103
+  N: décision de Claude, option recommandée ; suspension : décision de l'éditeur
+A: décision de Claude, option recommandée, 19/12/2026, S152 ; un seul nouveau dépôt : décision de Claude, option recommandée, 19/12/2026, S152, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S161 ; régime micro : décision de l'éditeur du 19/12/2026, S067
+  N: décision de Claude, option recommandée ; régime micro : décision de l'éditeur
+A: décision de Claude, option recommandée, 19/12/2026, S190 ; dépôt qui répond à une demande : S192, S198, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S191 ; `lignes_a_lettrer` : question posée à l'éditeur, B-Q2 ; compte des factures : décision de l'éditeur du 19/12/2026, S109
+  N: décision de Claude, option recommandée ; compte des factures : décision de l'éditeur
+A: décision de Claude, option recommandée, 19/12/2026, S198 ; dépôt qui répond à une demande : S192, S198, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S205 ; états d'un cabinet actif : S205, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S252 ; S257, question posée à l'éditeur
+  N: décision de Claude, option recommandée
+A: décision de Claude, option recommandée, 19/12/2026, S252 ; quinze mois du compte coupé : décision de l'éditeur du 19/12/2026, S257-Q3 ; décision de l'éditeur du 19/12/2026, S257-Q4
+  N: décision de l'éditeur, précisée par Claude, option recommandée ; quinze mois du compte coupé : décision de l'éditeur
+A: décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur ; abonnements de PILIQI : remarque de l'éditeur du 19/12/2026 sur S257-Q5
+  N: décision de Claude, option recommandée ; abonnements de PILIQI : décision de l'éditeur
+A: décision de Claude, option recommandée, 20/12/2026, QW15-2, question posée à l'éditeur ; message : décision de l'éditeur du 20/12/2026
+  N: décision de Claude, option recommandée ; message : décision de l'éditeur
+A: décision de l'éditeur du 10/12/2026, `nouveau-piliqi.md`
+  N: `nouveau-piliqi.md`
+A: décision de l'éditeur du 15/12/2026 ; `integrations-et-paiement-en-ligne.md`
+  N: `integrations-et-paiement-en-ligne.md`
+A: décision de l'éditeur du 15/12/2026, `api-et-webhooks.md`
+  N: `api-et-webhooks.md`
+A: décision de l'éditeur du 16/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM155 ; décision de Claude, option recommandée, 19/12/2026, S107, S137
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 16/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM156, QM164 ; décision de Claude, option recommandée, 19/12/2026, S117, S095
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 16/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM166, QM170
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 16/12/2026 ; propriétaire, tout autre compte, seuls les comptes actifs : décision de l'éditeur du 19/12/2026, S138 ; compte suspendu compté jusqu'à son retrait : décision de l'éditeur du 19/12/2026, S138-jour ; décision de Claude, option recommandée, 19/12/2026, QM160
+  N: propriétaire, tout autre compte, seuls les comptes actifs : décision de l'éditeur ; compte suspendu compté jusqu'à son retrait : décision de l'éditeur ; décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026 ; 20 factures comprises, factures ajoutées au forfait à 0,20 € HT chacune et, au-delà des factures du forfait, 0,30 € HT : décision de l'éditeur du 19/12/2026, S097 ; le nombre choisi s'ajoute aux 20 comprises : décision de l'éditeur du 19/12/2026, S097-30 ; devis au-delà de 490 en plus : décision de Claude, option recommandée, 19/12/2026, S097-30, question posée à l'éditeur ; décision de Claude, option recommandée, 19/12/2026, S108
+  N: 20 factures comprises, factures ajoutées au forfait à 0,20 € HT chacune et, au-delà des factures du forfait, 0,30 € HT : décision de l'éditeur ; le nombre choisi s'ajoute aux 20 comprises : décision de l'éditeur ; décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM162, QM177, QM178 ; décision de Claude, option recommandée, 19/12/2026, S111, S131 ; décision de Claude, option recommandée, 20/12/2026, QW13-6, question posée à l'éditeur
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S174
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026 ; dépôt de la CA3 : décision de Claude, option recommandée, 19/12/2026, QM175 ; décision de Claude, option recommandée, 19/12/2026, S046
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026 ; relances : décision de Claude, option recommandée, 19/12/2026, QM157 ; réglages fiscaux : décision de Claude, option recommandée, 19/12/2026, S141 ; régime micro : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur
+  N: relances : décision de Claude, option recommandée ; réglages fiscaux : décision de Claude, option recommandée ; régime micro : décision de Claude, option recommandée
+A: décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM163
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM170 ; suspension pour faute non remboursée : décision de l'éditeur du 19/12/2026, S103
+  N: décision de l'éditeur, précisée par Claude, option recommandée ; suspension pour faute non remboursée : décision de l'éditeur
+A: décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S116 ; résiliation plus tôt : décision de l'éditeur du 19/12/2026, S100 ; factures comptées sur l'année : décision de l'éditeur du 19/12/2026, S097-an
+  N: décision de l'éditeur, précisée par Claude, option recommandée ; résiliation plus tôt : décision de l'éditeur ; factures comptées sur l'année : décision de l'éditeur
+A: décision de l'éditeur du 18/12/2026 ; comptable : décision de Claude, option recommandée, 19/12/2026, QM156 ; livres du régime micro : décision de l'éditeur du 19/12/2026, S067 ; après le régime micro : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur
+  N: comptable : décision de Claude, option recommandée ; livres du régime micro : décision de l'éditeur ; après le régime micro : décision de Claude, option recommandée
+A: décision de l'éditeur du 19/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S104
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 19/12/2026 ; partage du fichier, CLAUDE.md : un fichier de règles reste sous 40 000 caractères ; décision de Claude, option recommandée, 19/12/2026, S173
+  N: un fichier de règles reste sous 40 000 caractères, `CLAUDE.md`
+A: décision de l'éditeur du 19/12/2026, S257-Q1 ; décision de Claude, option recommandée, 19/12/2026, S243, S257, question posée à l'éditeur
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 19/12/2026, S257-Q1 ; décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur
+  N: décision de l'éditeur, précisée par Claude, option recommandée
+A: décision de l'éditeur du 19/12/2026, S257-Q1 ; décision de l'éditeur du 19/12/2026, S257-Q4
+  N: None
+A: décision de l'éditeur du 20/12/2026 ; PCG, art. 1121-1, qui laisse à l'entité les subdivisions dont elle a besoin
+  N: PCG, art. 1121-1, qui laisse à l'entité les subdivisions dont elle a besoin
+A: décision de l'éditeur du 20/12/2026 ; les trois vues de « Ventes et achats » dans `cabinet-hors-des-etablissements.md`
+  N: les trois vues de « Ventes et achats » dans `cabinet-hors-des-etablissements.md`
+A: décision de l'éditeur du 20/12/2026, `nouveau-piliqi.md`
+  N: `nouveau-piliqi.md`
+A: décision de l'éditeur du 20/12/2026, d'après la pratique des cabinets, qui remplace celle du 20/12/2026 sur QW13-3
+  N: d'après la pratique des cabinets
+A: décision de l'éditeur du 21/12/2026 ; date proposée : décision de Claude
+  N: date proposée : décision de Claude
+A: décision de l'éditeur, voir « Outillage » ; décision de Claude, option recommandée, 19/12/2026, S104
+  N: voir « Outillage » ; décision de Claude, option recommandée
+A: décision de l'éditeur, voir « Outillage » ; décision de l'éditeur du 15/12/2026
+  N: voir « Outillage »
+A: décision du 02/11/2026 ; le restant dû et la fin du lien : décision de Claude ; carte seule : QP2, décision de Claude, option recommandée, 15/12/2026
+  N: le restant dû et la fin du lien : décision de Claude ; carte seule : décision de Claude, option recommandée
+A: décision du 07/12/2026, voir « Achats et stock »
+  N: voir « Achats et stock »
+A: décision du 08/12/2026 ; bases dont la TVA est devenue exigible, arrondi par excès et prévisionnel de la première année, comme l'impose la loi
+  N: bases dont la TVA est devenue exigible, arrondi par excès et prévisionnel de la première année, comme l'impose la loi
+A: décision du 08/12/2026 ; seuil apprécié sur deux années, comme l'impose la loi
+  N: seuil apprécié sur deux années, comme l'impose la loi
+A: décision du 08/12/2026 ; taux de la Corse et des départements d'outre-mer, comme l'impose la loi
+  N: taux de la Corse et des départements d'outre-mer, comme l'impose la loi
+A: décision du 08/12/2026, voir « Type d'activité de la société » et « Activités de l'établissement »
+  N: voir « Type d'activité de la société » et « Activités de l'établissement »
+A: décision du 09/12/2026 ; formule : décision de l'éditeur du 18/12/2026
+  N: None
+A: décision du 09/12/2026 ; voir « Paiements et avoirs, demandes répétées », « Paiement en ligne »
+  N: voir « Paiements et avoirs, demandes répétées », « Paiement en ligne »
+A: décisions de l'éditeur du 06/12/2026, voir « Outillage »
+  N: voir « Outillage »
+A: décisions du 09/12/2026, `nouveau-piliqi.md`
+  N: `nouveau-piliqi.md`
+A: déclaration : décision de Claude, option recommandée, 13/12/2026
+  N: déclaration : décision de Claude, option recommandée
+A: délettrage, relevé et dossier : décision de Claude du 13/12/2026
+  N: délettrage, relevé et dossier : décision de Claude
+A: dépôt noté : décision de Claude, option recommandée, 13/12/2026
+  N: dépôt noté : décision de Claude, option recommandée
+A: exception : décision de Claude du 13/12/2026
+  N: exception : décision de Claude
+A: factures comptées sur l'année : décision de l'éditeur du 19/12/2026, S097-an ; décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM166, QM168, QM169 ; heure et première année : décision de Claude, option recommandée, 19/12/2026, S139
+  N: factures comptées sur l'année : décision de l'éditeur ; décision de l'éditeur, précisée par Claude, option recommandée
+A: fiche : décision de Claude du 13/12/2026
+  N: fiche : décision de Claude
+A: fiches : décision de Claude du 13/12/2026
+  N: fiches : décision de Claude
+A: formule : décision de l'éditeur du 18/12/2026
+  N: None
+A: identifiant d'un compte Stripe : décision de l'éditeur du 19/12/2026, S257-Q4
+  N: None
+A: import : décision de Claude du 13/12/2026
+  N: import : décision de Claude
+A: les 100 000 mots de passe les plus fréquents des fuites publiques, décision de l'éditeur du 10/12/2026, plus « piliqi », le nom de la société, son SIREN et l'identifiant
+  N: les 100 000 mots de passe les plus fréquents des fuites publiques, plus « piliqi », le nom de la société, son SIREN et l'identifiant
+A: ligne gardée et pièces de PILIQI : décision de Claude du 13/12/2026 ; réception : décision de Claude, option recommandée, 13/12/2026
+  N: ligne gardée et pièces de PILIQI : décision de Claude ; réception : décision de Claude, option recommandée
+A: livre de police, décision du 07/12/2026
+  N: livre de police
+A: majuscules, minuscules, chiffres, caractères spéciaux ; décision du 09/12/2026, recommandation de la CNIL
+  N: majuscules, minuscules, chiffres, caractères spéciaux ; recommandation de la CNIL
+A: matières premières : décision de Claude du 13/12/2026
+  N: matières premières : décision de Claude
+A: message : remarque de l'éditeur du 19/12/2026 sur S067-4 ; place, texte et « J'ai compris » : décision de Claude, option recommandée, 19/12/2026, S067-4
+  N: message : décision de l'éditeur ; place, texte et « J'ai compris » : décision de Claude, option recommandée
+A: micro : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur
+  N: micro : décision de Claude, option recommandée
+A: montants et condition : décision de Claude du 13/12/2026
+  N: montants et condition : décision de Claude
+A: même renvoi ; décision de Claude du 13/12/2026
+  N: même renvoi ; décision de Claude
+A: ni devis, ni facture, ni ticket ; décision de Claude
+  N: ni devis, ni facture, ni ticket ; décision de Claude
+A: options : décision de l'éditeur du 16/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S105, S253
+  N: options : décision de l'éditeur ; décision de Claude, option recommandée
+A: paiement d'une facture par un lien, par Stripe Connect, décision de l'éditeur du 19/12/2026, S257, voir « Intégrations et paiement en ligne » ; encaissement des abonnements de l'éditeur sur son propre compte Stripe, Q24.4, décision de l'éditeur du 19/12/2026, voir « Abonnements »
+  N: paiement d'une facture par un lien, par Stripe Connect, voir « Intégrations et paiement en ligne » ; encaissement des abonnements de l'éditeur sur son propre compte Stripe, voir « Abonnements »
+A: pain, plat, meuble, panier de légumes ; décision du 08/12/2026
+  N: pain, plat, meuble, panier de légumes
+A: panneau d'un établissement : décision de Claude du 13/12/2026
+  N: panneau d'un établissement : décision de Claude
+A: pour un trop-perçu, au paiement qui l'a fait : décision de Claude, option recommandée, 20/12/2026, QW13-4, question posée à l'éditeur
+  N: pour un trop-perçu, au paiement qui l'a fait : décision de Claude, option recommandée
+A: production : décision de Claude du 13/12/2026
+  N: production : décision de Claude
+A: quatre formules, options, prix : décisions de l'éditeur des 16 au 19/12/2026
+  N: None
+A: quinze mois du compte coupé : décision de l'éditeur du 19/12/2026, S257-Q3 ; décision de l'éditeur du 19/12/2026, S257-Q4
+  N: None
+A: quinze mois puis débranchement : décision de l'éditeur du 19/12/2026, S257-Q3
+  N: None
+A: remboursement à l'année d'une suspension sans faute : décision de l'éditeur du 17/12/2026 ; jour de suspension et suspension pour faute non remboursée : décision de l'éditeur du 19/12/2026, S103
+  N: None
+A: renvoi : décision de Claude du 13/12/2026
+  N: renvoi : décision de Claude
+A: retirés ensuite : décision de l'éditeur du 19/12/2026, S260
+  N: RETIRES-ENSUITE
+A: retrait : décision de Claude du 13/12/2026
+  N: retrait : décision de Claude
+A: reçu du paiement en ligne : décision de Claude, 20/12/2026, QW17-4
+  N: reçu du paiement en ligne : décision de Claude
+A: règlement 282/2011, art. 61, § 1, et 61 bis, § 1 ; guide de l'OSS, partie 2, question 11 ; décision de Claude, option recommandée, 20/12/2026, QW20-3
+  N: règlement 282/2011, art. 61, § 1, et 61 bis, § 1 ; guide de l'OSS, partie 2, question 11 ; décision de Claude, option recommandée
+A: régime d'imposition des bénéfices : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur
+  N: régime d'imposition des bénéfices : décision de Claude, option recommandée
+A: régime micro : décision de Claude, option recommandée, 19/12/2026, S067
+  N: régime micro : décision de Claude, option recommandée
+A: régime micro : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur
+  N: régime micro : décision de Claude, option recommandée
+A: sans page de l'état du service : décision de l'éditeur du 19/12/2026, S264
+  N: sans page de l'état du service
+A: signature du client : décision de Claude, option recommandée, 13/12/2026
+  N: signature du client : décision de Claude, option recommandée
+A: son seul total par mission et par mois, face au budget de la lettre de mission, jamais par membre ; décision de Claude, option recommandée, 13/12/2026
+  N: son seul total par mission et par mois, face au budget de la lettre de mission, jamais par membre ; décision de Claude, option recommandée
+A: toujours « carte », Apple Pay et Google Pay compris ; QP2, décision de Claude, option recommandée, 15/12/2026
+  N: toujours « carte », Apple Pay et Google Pay compris ; décision de Claude, option recommandée
+A: trimestre, ventes et services, identité du client : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur
+  N: trimestre, ventes et services, identité du client : décision de Claude, option recommandée
+A: un seul compte : remarque de l'éditeur du 20/12/2026 ; décision de Claude, 20/12/2026, S303, QW19-3
+  N: un seul compte : décision de l'éditeur ; décision de Claude
+A: version majeure, représentant légal, date d'acquisition : décision de Claude du 13/12/2026
+  N: version majeure, représentant légal, date d'acquisition : décision de Claude
+A: voir « Caisse et clôtures », « Réglages de la caisse » ; décision de Claude du 10/12/2026
+  N: voir « Caisse et clôtures », « Réglages de la caisse » ; décision de Claude
+A: voir « Charges et TVA », décision du 09/12/2026
+  N: voir « Charges et TVA »
+A: voir « Connexion et sécurité des comptes », « Postes reconnus » ; décision de l'éditeur du 10/12/2026
+  N: voir « Connexion et sécurité des comptes », « Postes reconnus »
+A: voir « Connexion et sécurité des comptes », « Télécharger mes données » ; décision de l'éditeur du 10/12/2026
+  N: voir « Connexion et sécurité des comptes », « Télécharger mes données »
+A: voir « Données personnelles », « Au bout des dix ans » ; décision de Claude, option recommandée, 13/12/2026
+  N: voir « Données personnelles », « Au bout des dix ans » ; décision de Claude, option recommandée
+A: voir « Données personnelles », « Violation, du côté de la société » ; décision de Claude du 13/12/2026
+  N: voir « Données personnelles », « Violation, du côté de la société » ; décision de Claude
+A: voir « Inscription et vérification de la société », « Courrier recommandé » ; décision de l'éditeur du 10/12/2026
+  N: voir « Inscription et vérification de la société », « Courrier recommandé »
+A: voir « Paiement en ligne » ; décision du 09/12/2026 ; lien et QR code depuis la fenêtre du paiement, sur place ou par e-mail : décision de l'éditeur du 20/12/2026
+  N: voir « Paiement en ligne »
+A: voir « Paiement en ligne » ; décision du 09/12/2026, et pour la contre-passation décision de Claude
+  N: voir « Paiement en ligne » ; contre-passation : décision de Claude
+A: voir « Paiements et avoirs, demandes répétées », « Paiement en ligne » ; décision de Claude ; compte débranché : décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur
+  N: voir « Paiements et avoirs, demandes répétées », « Paiement en ligne » ; décision de Claude ; compte débranché : décision de Claude, option recommandée
+A: voir « Paiements et avoirs, demandes répétées », « Retours et remboursements » ; décision de l'éditeur du 12/12/2026
+  N: voir « Paiements et avoirs, demandes répétées », « Retours et remboursements »
+A: « Bonjour » : décision de Claude, option recommandée, 13/12/2026 ; Union, e-reporting et téléchargement : décision de Claude du 13/12/2026
+  N: « Bonjour » : décision de Claude, option recommandée ; Union, e-reporting et téléchargement : décision de Claude
+A: « Comptabilité » et partages : décision de l'éditeur du 12/12/2026
+  N: None
+A: « Le registre des entreprises ne répond pas : rien n’a été créé. Réessayez plus tard. », décision de Claude, option recommandée, 20/12/2026, QW13-5, question posée à l'éditeur
+  N: « Le registre des entreprises ne répond pas : rien n’a été créé. Réessayez plus tard. », décision de Claude, option recommandée
+A: à l'année : décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM159 ; décision de Claude, option recommandée, 19/12/2026, S096
+  N: à l'année : décision de l'éditeur ; décision de Claude, option recommandée
+A: échanges : décision de Claude, option recommandée, 13/12/2026
+  N: échanges : décision de Claude, option recommandée
+A: échanges « Paie » : décision de Claude du 13/12/2026
+  N: échanges « Paie » : décision de Claude
+A: écritures saisies, à-nouveaux, pièces justificatives, lettrage, rapprochement bancaire, grand livre, balance, immobilisations et amortissements, charges et produits constatés d'avance, provisions, stocks de clôture, clôture et réouverture de l'exercice, comptes annuels et liasse fiscale ; décision du 09/12/2026
+  N: écritures saisies, à-nouveaux, pièces justificatives, lettrage, rapprochement bancaire, grand livre, balance, immobilisations et amortissements, charges et produits constatés d'avance, provisions, stocks de clôture, clôture et réouverture de l'exercice, comptes annuels et liasse fiscale
+A: établissement fermé ou cédé : décision de l'éditeur du 19/12/2026, S138 ; compte suspendu : décision de l'éditeur du 19/12/2026, S138-jour ; compte de plusieurs établissements, membre du cabinet et alerte : décision de Claude, option recommandée, 19/12/2026, S138-jour
+  N: établissement fermé ou cédé : décision de l'éditeur ; compte suspendu : décision de l'éditeur ; compte de plusieurs établissements, membre du cabinet et alerte : décision de Claude, option recommandée
+A: établissement « Chantiers », décision du 08/12/2026
+  N: établissement « Chantiers »
+A: établissement « Hébergement » ou « Restauration », décision de Claude du 10/12/2026
+  N: établissement « Hébergement » ou « Restauration », décision de Claude
+A: établissement « Location », décision du 08/12/2026 ; part gardée pour une facture : paiement taxable, comme l'impose la loi
+  N: établissement « Location » ; part gardée pour une facture : paiement taxable, comme l'impose la loi

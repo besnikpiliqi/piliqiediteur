@@ -1,0 +1,145 @@
+Facture reçue IR-2027-04418
+Annotation de maquette · ne se code pas
+Exemple · Le doublon est refusé avec le motif de la liste officielle des motifs de refus (statut 210), « DOUBLON · Facture en doublon (déjà émise / reçue) » ; le refus est définitif, aucun geste ne le reprend (règle « Facture électronique (SUPER PDP) »).
+Exemple · La copie ne crée aucune charge : celle de la première réception reste la seule, avec les mêmes montants (89,90 € TTC).
+Exemple · Le fournisseur doit émettre un avoir pour effacer une facture refusée : « Importer en charge », « Refuser » et « Contester » ne sont plus offerts.
+Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).
+Retiré · « Charges de l'établissement » : cette entrée ne se montre qu'au responsable coché « Charges : ajouter », le propriétaire voyant ces charges à la page « Charges » de l'espace de la société (ecrans.md l. 96).
+Données fixes · Client « SAS Mobile Express » : l'adresse « 12 rue de Paris, 93100 Montreuil » devient « 4 place de la Croix-de-Chavaux, 93100 Montreuil », celle de Montreuil · Croix-de-Chavaux, dont la facture porte l'adresse de réception (le nom de l'établissement est celui de maquette/demo/fictif/m01.js l. 98 ; l'adresse est celle que montrent déjà les pages acceptées, par exemple images-module-24/N24.6-avoir-de-piliqi.html). « 12 rue de Paris » ne vaut plus (maquette/demo/fictif/m01.js l. 98 ; nouveau-piliqi.md l. 34).
+Données fixes · Le SIRET de Montreuil · Croix-de-Chavaux « 005 569 900 67341 » devient « 005 569 900 00029 » ; l'adresse de réception « 005569900_00556990067341 » devient « 005569900_00556990000029 », comme sur les 90 autres pages, dont E9.12 ; « 67341 » ne vaut plus (maquette/demo/fictif/m01.js l. 98 ; nouveau-piliqi.md l. 34).
+Changé · colonne « Statut » : « Attribuée à l'établissement », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte ( fi-badge success ) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte ( fi-badge success ) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « Statut » : « Refusée », écrit sans pastille (1 ligne) → le même mot dans sa pastille rouge ( fi-badge danger ) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+IR-2027-04418
+Reçues
+Facture reçue · IR-2027-04418
+Facture refusée le 23/11/2027 : DOUBLON · Facture en doublon (déjà émise / reçue). Un refus est définitif : le fournisseur devra émettre un avoir.
+Document
+Imprimerie Rapide SARL au capital de 45 000 € · RCS Paris 25 rue du Faubourg-du-Temple, 75010 Paris SIREN 004 407 870 · SIRET 004 407 870 86162 N° de TVA FR00004407870
+FACTURE
+N° IR-2027-04418 Date d'émission : 17/11/2027 Livraison du 16/11/2027
+Client
+SAS Mobile Express
+4 place de la Croix-de-Chavaux, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 00029
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Livraison de biens
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+PAP
+Papier A4 80 g, ramette de 500 feuilles
+5
+4,00
+—
+20 %
+20,00 €
+CART
+Cartouche d'encre noire haut rendement
+2
+27,46
+—
+20 %
+54,92 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+74,92 €
+14,98 €
+89,90 €
+Total HT 74,92 €
+Total TVA 14,98 €
+Net à payer 89,90 €
+Échéance : 17/12/2027 · Règlement : Virement
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Imprimerie Rapide
+SIREN du fournisseur 004 407 870
+Numéro IR-2027-04418
+Date 17/11/2027
+Reçue le 22/11/2027
+Nature Biens
+Adresse de réception 005569900_00556990000029
+État Refusée
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Papier A4 80 g, ramette de 500 feuilles
+20,00 €
+20 %
+4,00 €
+24,00 €
+Cartouche d'encre noire haut rendement
+54,92 €
+20 %
+10,98 €
+65,90 €
+Total
+74,92 €
+14,98 €
+89,90 €
+Historique des statuts
+Date
+Statut
+Détail
+22/11/2027
+Déposée par le fournisseur
+statut 200
+22/11/2027
+Attribuée à l'établissement
+adresse de réception exacte
+23/11/2027
+Refusée
+statut 210 · DOUBLON · Facture en doublon (déjà émise / reçue)

@@ -1,0 +1,113 @@
+Journal d'audit
+Annotation de maquette · ne se code pas
+Ajout · Journal d'audit de la société (102) vu par son propriétaire : le filtre « Exports de mon expert-comptable ».
+Ajout · un filtre « Exports de mon expert-comptable » et les lignes de chaque export ou ZIP demandé par son expert-comptable déclaré (qui, quoi, quel établissement), au journal d'audit de la société (emails-audit-fichiers.md, lignes 77 et 78).
+Note · l'espace est celui du propriétaire, pas celui de l'expert-comptable ; l'entrée ne change jamais une fois écrite.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Journal d'audit
+6 entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Établissement
+Tous
+La société (hors établissement)
+Nantes · Talensac
+Origine
+Tous
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+Exports de mon expert-comptable
+Tous les événements
+Seulement ses exports
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Établissement
+Auteur
+Actions
+02/12/2027 17:03
+Opérations
+ZIP du mois d'octobre 2027 préparé
+Nantes · Talensac
+Jean P., Cabinet Voisin
+03/12/2027 08:41
+Opérations
+Export du journal des ventes de novembre 2027 (CSV)
+Nantes · Talensac
+Jean P., Cabinet Voisin
+03/12/2027 09:12
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+J. Masson
+Afficher
+02/12/2027 21:10
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+J. Masson
+Afficher
+09/02/2027 12:00
+Accès
+Compte créé
+Nantes · Talensac
+J. Masson
+Afficher
+08/02/2027 12:00
+Accès
+Compte créé
+Nantes · Talensac
+J. Masson
+Afficher
+04/02/2027 11:00
+Opérations
+Établissement créé
+Nantes · Talensac
+J. Masson
+Afficher
+04/02/2027 10:30
+Accès
+Première connexion
+La société (hors établissement)
+J. Masson
+Afficher
+Affichage de 1 à 6 sur 6 résultats
+par page
+25

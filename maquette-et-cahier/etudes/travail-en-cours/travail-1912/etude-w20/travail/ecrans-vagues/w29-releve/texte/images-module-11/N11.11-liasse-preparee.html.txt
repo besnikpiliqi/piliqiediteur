@@ -1,0 +1,77 @@
+Comptes annuels et liasse
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Q11.4 , recommandation appliquée (a) : PILIQI prépare les tableaux de la liasse et ne la transmet jamais : au régime simplifié, la société la dépose dans son espace professionnel ou par un partenaire EDI ; au réel normal, par un partenaire EDI seulement, son expert-comptable par exemple.
+Nouveau · N11.11 · La liasse de 2027 préparée depuis la balance de clôture : une ligne par case (tableau, intitulé, comptes, montant, état), les cases que PILIQI ne sait pas remplir à saisir, et le message qui dit que PILIQI ne transmet jamais la liasse, qu'au réel normal un partenaire EDI la dépose seul (Q11.4, recommandation appliquée (a)).
+D7 · cahier 4, R100 · liasse fiscale : préparée après l'arrêté des comptes, depuis la balance de clôture, par une table datée qui range chaque compte sur sa case, avec les cases à saisir ; PILIQI ne la transmet jamais à l'administration (Q11.4, recommandation appliquée).
+D9 · cahier 4, R102 · conservation : écritures, journaux, grand livre, balance, FEC et sa description, documentation, inventaire, comptes annuels, liasse et bilan d'ouverture se gardent dix ans (C. com., L. 123-22 ; loi n° 2026-534, art. 36) et entrent dans la liste fermée des effacements.
+Changé · pastille « Préparée », en vert → en bleu, sa couleur dans tout PILIQI (prête, la validation ou le dépôt reste à venir) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Comptes annuels et liasse
+Retour aux comptes annuels
+Liasse fiscale de 2027
+Préparée
+Tableau
+Case
+Comptes
+Montant
+État
+2050 · bilan actif
+Matériel et outillage, amortissements
+2154, 2815
+18 900,00 €
+Préparée
+2050 · bilan actif
+Stocks de marchandises
+37
+148 120,00 €
+Préparée
+2050 · bilan passif
+Emprunts auprès d'établissements de crédit
+164
+67 920,00 €
+Préparée
+2052 · résultat
+Ventes de marchandises
+707
+1 131 488,31 €
+Préparée
+2058-A · résultat fiscal
+Déficits reportables
+à saisir
+–
+À saisir
+2058-A · résultat fiscal
+Réintégrations et déductions
+à saisir
+–
+À saisir
+PILIQI ne transmet jamais la liasse : au réel normal, elle se dépose par un partenaire EDI seulement, votre expert-comptable par exemple.
+Télécharger (PDF) Télécharger (tableur)

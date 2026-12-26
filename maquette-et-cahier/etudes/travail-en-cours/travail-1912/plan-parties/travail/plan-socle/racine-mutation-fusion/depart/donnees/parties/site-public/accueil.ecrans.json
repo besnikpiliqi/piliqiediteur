@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/accueil",
+ "ecrans": [
+  {
+   "code": "SP1",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP1-accueil.html",
+     "titre": "PILIQI · Accueil",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

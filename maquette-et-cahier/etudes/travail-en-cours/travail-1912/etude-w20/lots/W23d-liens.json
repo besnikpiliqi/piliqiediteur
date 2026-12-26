@@ -1,0 +1,77 @@
+[
+ {
+  "page": "R14.1-fenetre-poser-une-question",
+  "libelle": "Fermer",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question",
+  "libelle": "Votre question",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question",
+  "libelle": "Réponse attendue le",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question",
+  "libelle": "Annuler",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question",
+  "libelle": "Envoyer la question",
+  "cible": "14:R14.1-fenetre-poser-une-question-apres"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-texte-manquant",
+  "libelle": "Fermer",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-texte-manquant",
+  "libelle": "Votre question",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-texte-manquant",
+  "libelle": "Réponse attendue le",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-texte-manquant",
+  "libelle": "Annuler",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-texte-manquant",
+  "libelle": "Envoyer la question",
+  "cible": "14:R14.1-fenetre-poser-une-question-apres"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-plusieurs",
+  "libelle": "Fermer",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-plusieurs",
+  "libelle": "Votre question",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-plusieurs",
+  "libelle": "Réponse attendue le",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-plusieurs",
+  "libelle": "Annuler",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-plusieurs",
+  "libelle": "Envoyer la question",
+  "cible": "14:R14.1-fenetre-poser-une-question-apres"
+ }
+]

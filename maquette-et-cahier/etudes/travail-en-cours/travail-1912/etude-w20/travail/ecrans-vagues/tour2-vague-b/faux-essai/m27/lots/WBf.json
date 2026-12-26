@@ -1,0 +1,4394 @@
+{
+ "lot": "WBf",
+ "objet": "« Paiement en ligne » de l'établissement : la commission dite, la case de la connexion, « Caisse » en tête de « Ventes ».",
+ "vague": "B",
+ "apres_le_lot": "vague A commitée (maquette 28b7ae5c) ; règles 348f0bf0",
+ "copies_avant": "travail/vague-b-dessin/avant/WBf/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante, sinon elle est figée et ne se touche pas ; les pages depart-* ne se touchent jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Chaque page se dessine une seule fois, avec tous les changements qui la touchent : W29, W27i, la carte et W30 lot 1.",
+  "Aucun « Paiement par lien » vendu à la carte ni à 20 € ; sa bulle « i », là où la règle la met, dit « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. ».",
+  "Jamais « neuf fonctions » ni une formule (Simple, Essentielle, Étendue, Complète) : le forfait et huit fonctions.",
+  "Dans un menu du propriétaire, « Caisse » en tête du groupe « Ventes » ; jamais « Je vends moi-même ici » ni « Je facture moi-même ici ».",
+  "Chaque montant vient d'un cas de travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json (champ « calcul » de l'entrée), jamais d'un calcul à la main.",
+  "Aucune marque de travail, aucune citation de règle hors de la bande, tableaux qui tiennent à 1 280 px, jamais le mot « magasin » ; captures avec cap-lot.sh."
+ ],
+ "nombres": {
+  "pages_vivantes": 21,
+  "variantes_a_corriger": 17,
+  "entrees": 38,
+  "variantes_figees": 0,
+  "ecrans_nouveaux": 3,
+  "pages_a_retirer": 0
+ },
+ "calculs": "travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "WBf-C1",
+   "page": "images-module-23-N23.1-compte-a-reconnecter",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C2",
+   "page": "N23.1-compte-a-reconnecter",
+   "chemin": "images-module-23/N23.1-compte-a-reconnecter.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C3",
+   "page": "images-module-23-N23.1-compte-branche",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-branche.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C4",
+   "page": "N23.1-compte-branche",
+   "chemin": "images-module-23/N23.1-compte-branche.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-branche.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C5",
+   "page": "images-module-23-N23.1-compte-coupe-d-office",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C6",
+   "page": "N23.1-compte-coupe-d-office",
+   "chemin": "images-module-23/N23.1-compte-coupe-d-office.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C7",
+   "page": "images-module-23-N23.1-compte-coupe",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-coupe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C8",
+   "page": "N23.1-compte-coupe",
+   "chemin": "images-module-23/N23.1-compte-coupe.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-coupe.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C9",
+   "page": "images-module-23-N23.1-compte-en-attente-de-verification",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C10",
+   "page": "N23.1-compte-en-attente-de-verification",
+   "chemin": "images-module-23/N23.1-compte-en-attente-de-verification.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C11",
+   "page": "images-module-23-N23.1-compte-en-erreur",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-en-erreur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C12",
+   "page": "N23.1-compte-en-erreur",
+   "chemin": "images-module-23/N23.1-compte-en-erreur.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-en-erreur.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C13",
+   "page": "images-module-23-N23.1-compte-non-branche",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-non-branche.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C14",
+   "page": "N23.1-compte-non-branche",
+   "chemin": "images-module-23/N23.1-compte-non-branche.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-non-branche.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C15",
+   "page": "images-module-23-N23.1-compte-poste-reconnu",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-poste-reconnu.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C16",
+   "page": "N23.1-compte-poste-reconnu",
+   "chemin": "images-module-23/N23.1-compte-poste-reconnu.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-poste-reconnu.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C17",
+   "page": "images-module-23-N23.1-compte-societe-suspendue",
+   "chemin": "images-module-1d/images-module-23-N23.1-compte-societe-suspendue.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C18",
+   "page": "N23.1-compte-societe-suspendue",
+   "chemin": "images-module-23/N23.1-compte-societe-suspendue.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-compte-societe-suspendue.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C19",
+   "page": "images-module-23-N23.1-versements",
+   "chemin": "images-module-1d/images-module-23-N23.1-versements.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement : onglet « Versements »",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "L'onglet « Versements », qui fait partie de la page « Paiement en ligne » vue par le propriétaire et le responsable, montre pour chaque versement ce qu'il porte : la colonne « Frais » devient les frais de Stripe, et une colonne « Commission de PILIQI » s'ajoute, le net versé ne changeant pas (integrations-et-paiement-en-ligne.md l. 48 ; commission-paiement-en-ligne.md l. 28 ; questions.md Q56) : cas VERS-7Q2F-1202, VERS-7Q2F-1125 et VERS-7Q2F-1118.",
+    "Montants : « 28,60 € » devient « 27,16 € » (cas VERS-7Q2F-1202) ; « 19,30 € » devient « 18,34 € » (cas VERS-7Q2F-1125) ; « 11,80 € » devient « 11,32 € » (cas VERS-7Q2F-1118).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 48 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "VERS-7Q2F-1202",
+    "VERS-7Q2F-1125",
+    "VERS-7Q2F-1118",
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    },
+    {
+     "texte": "28,60 €"
+    },
+    {
+     "texte": "19,30 €"
+    },
+    {
+     "texte": "11,80 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    },
+    {
+     "texte": "Commission de PILIQI"
+    },
+    {
+     "texte": "27,16 €"
+    },
+    {
+     "texte": "18,34 €"
+    },
+    {
+     "texte": "11,32 €"
+    },
+    {
+     "texte": "1,44 €"
+    },
+    {
+     "texte": "0,96 €"
+    },
+    {
+     "texte": "0,48 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement : onglet « Versements » (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C20",
+   "page": "N23.1-versements",
+   "chemin": "images-module-23/N23.1-versements.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.1-versements.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement : onglet « Versements »",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "L'onglet « Versements », qui fait partie de la page « Paiement en ligne » vue par le propriétaire et le responsable, montre pour chaque versement ce qu'il porte : la colonne « Frais » devient les frais de Stripe, et une colonne « Commission de PILIQI » s'ajoute, le net versé ne changeant pas (integrations-et-paiement-en-ligne.md l. 48 ; commission-paiement-en-ligne.md l. 28 ; questions.md Q56) : cas VERS-7Q2F-1202, VERS-7Q2F-1125 et VERS-7Q2F-1118.",
+    "Montants : « 28,60 € » devient « 27,16 € » (cas VERS-7Q2F-1202) ; « 19,30 € » devient « 18,34 € » (cas VERS-7Q2F-1125) ; « 11,80 € » devient « 11,32 € » (cas VERS-7Q2F-1118).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 48 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "VERS-7Q2F-1202",
+    "VERS-7Q2F-1125",
+    "VERS-7Q2F-1118",
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    },
+    {
+     "texte": "28,60 €"
+    },
+    {
+     "texte": "19,30 €"
+    },
+    {
+     "texte": "11,80 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    },
+    {
+     "texte": "Commission de PILIQI"
+    },
+    {
+     "texte": "27,16 €"
+    },
+    {
+     "texte": "18,34 €"
+    },
+    {
+     "texte": "11,32 €"
+    },
+    {
+     "texte": "1,44 €"
+    },
+    {
+     "texte": "0,96 €"
+    },
+    {
+     "texte": "0,48 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement : onglet « Versements » (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C21",
+   "page": "images-module-23-N23.2-notifications-vide",
+   "chemin": "images-module-1d/images-module-23-N23.2-notifications-vide.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C22",
+   "page": "N23.2-notifications-vide",
+   "chemin": "images-module-23/N23.2-notifications-vide.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.2-notifications-vide.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C23",
+   "page": "images-module-23-N23.2-notifications",
+   "chemin": "images-module-1d/images-module-23-N23.2-notifications.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C24",
+   "page": "N23.2-notifications",
+   "chemin": "images-module-23/N23.2-notifications.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.2-notifications.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C25",
+   "page": "images-module-23-N23.6-fenetre-brancher-le-compte",
+   "chemin": "images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Connexion du compte Stripe d'un établissement : la case",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La case « J'accepte que Stripe retienne pour PILIQI, sur chaque paiement réussi par un lien, 0,20 € HT, plus la TVA du territoire de chaque établissement, en plus de ses propres frais. » avant d'aller chez Stripe, sans laquelle le bouton reste grisé ; décochée sur cette image.",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 31 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "J'accepte que Stripe retienne pour PILIQI, sur chaque paiement réussi par un lien, 0,20 € HT, plus la TVA du territoire de chaque établissement, en plus de ses propres frais."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Connexion du compte Stripe d'un établissement : la case (commission-paiement-en-ligne.md l. 28)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C26",
+   "page": "N23.6-fenetre-brancher-le-compte",
+   "chemin": "images-module-23/N23.6-fenetre-brancher-le-compte.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Connexion du compte Stripe d'un établissement : la case",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La case « J'accepte que Stripe retienne pour PILIQI, sur chaque paiement réussi par un lien, 0,20 € HT, plus la TVA du territoire de chaque établissement, en plus de ses propres frais. » avant d'aller chez Stripe, sans laquelle le bouton reste grisé ; décochée sur cette image.",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 31 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "J'accepte que Stripe retienne pour PILIQI, sur chaque paiement réussi par un lien, 0,20 € HT, plus la TVA du territoire de chaque établissement, en plus de ses propres frais."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Connexion du compte Stripe d'un établissement : la case (commission-paiement-en-ligne.md l. 28)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C27",
+   "page": "images-module-23-N23.6-fenetre-brancher-titulaire-refuse",
+   "chemin": "images-module-1d/images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C28",
+   "page": "N23.6-fenetre-brancher-titulaire-refuse",
+   "chemin": "images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C29",
+   "page": "images-module-23-N23.6-fenetre-changer-le-secret",
+   "chemin": "images-module-1d/images-module-23-N23.6-fenetre-changer-le-secret.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C30",
+   "page": "N23.6-fenetre-changer-le-secret",
+   "chemin": "images-module-23/N23.6-fenetre-changer-le-secret.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.6-fenetre-changer-le-secret.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C31",
+   "page": "images-module-23-N23.6-fenetre-couper-le-compte",
+   "chemin": "images-module-1d/images-module-23-N23.6-fenetre-couper-le-compte.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C32",
+   "page": "N23.6-fenetre-couper-le-compte",
+   "chemin": "images-module-23/N23.6-fenetre-couper-le-compte.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.6-fenetre-couper-le-compte.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C33",
+   "page": "images-module-23-N23.6-fenetre-double-authentification",
+   "chemin": "images-module-1d/images-module-23-N23.6-fenetre-double-authentification.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C34",
+   "page": "N23.6-fenetre-double-authentification",
+   "chemin": "images-module-23/N23.6-fenetre-double-authentification.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-module-23-N23.6-fenetre-double-authentification.html",
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).",
+     "consigne": "supprimer la ligne (W29 : « Caisse » revient en tête de « Ventes »)"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C35",
+   "page": "N23.1-compte-debranche",
+   "chemin": "images-module-23/N23.1-compte-debranche.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C36",
+   "page": "N23.1-compte-vue-du-responsable",
+   "chemin": "images-module-23/N23.1-compte-vue-du-responsable.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Responsable de l'établissement Montreuil · Croix-de-Chavaux",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBf-C37",
+   "page": "N23.9-paiement-en-ligne-compte-de-la-societe",
+   "chemin": "images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "« Paiement en ligne » de l'établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Menu (W29) : ajouter l'entrée « Caisse » en tête du groupe « Ventes » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône).",
+    "La page dit la commission : « Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe. » (établissement de métropole).",
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient la commission de PILIQI (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "ecrans.md l. 96 ; commission-paiement-en-ligne.md l. 28 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "COMMISSION"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi : 0,24 € retenus par Stripe pour PILIQI (0,20 € HT et TVA), en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Paiement en ligne » de l'établissement (ecrans.md l. 96)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances",
+    "Paiement en ligne"
+   ]
+  },
+  {
+   "id": "WBf-C38",
+   "page": "index",
+   "chemin": "images-module-23/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "",
+   "famille": "Index du module 23 : écrans nouveaux du paiement en ligne",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Les écrans nouveaux de WBf y prennent leur vignette, comme les autres : lien vers la page, images claire et sombre 1280, légende et attribut alt ; rien d'autre ne change.",
+    "Ajouter la vignette de chaque écran nouveau de ce module (WBf W30-PEL-SANS-TVA, WBf W30-PEL-ZERO, WBf W30-CASE-COCHEE), comme les autres vignettes de l'index : lien vers la page, image claire 1280, image sombre 1280 si les autres en ont, légende et attribut alt."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "commission-paiement-en-ligne.md l. 38 ; commission-paiement-en-ligne.md l. 28 — index du module 23 : les écrans nouveaux de WBf y prennent leur vignette (commission-paiement-en-ligne.md l. 38)",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "N23.1-compte-branche-cayenne.html"
+    },
+    {
+     "texte": "N23.1-compte-branche-sans-commission.html"
+    },
+    {
+     "texte": "N23.6-fenetre-brancher-case-cochee.html"
+    },
+    {
+     "texte": "N23.1-compte-branche-cayenne-clair-1280.webp"
+    },
+    {
+     "texte": "N23.1-compte-branche-sans-commission-clair-1280.webp"
+    },
+    {
+     "texte": "N23.6-fenetre-brancher-case-cochee-clair-1280.webp"
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  }
+ ],
+ "pages_a_retirer": [],
+ "boutons_otes": [],
+ "exclus": [],
+ "ecrans_nouveaux": [
+  {
+   "lot": "WBf",
+   "id": "W30-PEL-SANS-TVA",
+   "chemin": "images-module-23/N23.1-compte-branche-cayenne.html",
+   "nom": "« Paiement en ligne » d'un établissement sans TVA (Cayenne)",
+   "depart": "menu de l'établissement Cayenne · Centre, « Paiement en ligne »",
+   "compte": "Propriétaire · SAS Mobile Express",
+   "modele": "images-module-1d/images-module-23-N23.1-compte-branche.html",
+   "regle": "commission-paiement-en-ligne.md l. 28 ; ecrans.md l. 96",
+   "calcul": [
+    "COMMISSION"
+   ],
+   "etats": {
+    "rempli": "« Chaque paiement réussi : 0,20 € HT retenus par Stripe pour PILIQI, sans TVA, en plus des frais de Stripe. »",
+    "vide": "sans objet",
+    "refus": "un administrateur n'a pas l'entrée (ecrans.md l. 96)"
+   },
+   "doit_apparaitre": [
+    "Chaque paiement réussi : 0,20 € HT retenus par Stripe pour PILIQI, sans TVA, en plus des frais de Stripe."
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (menu de l'établissement Cayenne · Centre, « Paiement en ligne ») : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBf",
+   "id": "W30-PEL-ZERO",
+   "chemin": "images-module-23/N23.1-compte-branche-sans-commission.html",
+   "nom": "« Paiement en ligne » sans commission (forfait propre à 0 €)",
+   "depart": "menu d'un établissement de SAS Logistique Rivage, « Paiement en ligne »",
+   "compte": "Propriétaire · SAS Logistique Rivage",
+   "modele": "images-module-1d/images-module-23-N23.1-compte-branche.html",
+   "regle": "commission-paiement-en-ligne.md l. 28 ; commission-paiement-en-ligne.md l. 27",
+   "calcul": [],
+   "etats": {
+    "rempli": "« Aucune commission pour PILIQI. »",
+    "vide": "sans objet",
+    "refus": "voir W30-PEL-SANS-TVA"
+   },
+   "doit_apparaitre": [
+    "Aucune commission pour PILIQI."
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (menu d'un établissement de SAS Logistique Rivage, « Paiement en ligne ») : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBf",
+   "id": "W30-CASE-COCHEE",
+   "chemin": "images-module-23/N23.6-fenetre-brancher-case-cochee.html",
+   "nom": "Connexion du compte Stripe : case cochée",
+   "depart": "images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html, la case cochée",
+   "compte": "Propriétaire · SAS Mobile Express",
+   "modele": "images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html",
+   "regle": "commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 31",
+   "calcul": [
+    "COMMISSION"
+   ],
+   "etats": {
+    "rempli": "la case cochée, le bouton vers Stripe actif",
+    "vide": "case décochée, bouton grisé (page corrigée de WBf)",
+    "refus": "à 0 €, pas de case (W30-PEL-ZERO)"
+   },
+   "doit_apparaitre": [
+    "J'accepte que Stripe retienne pour PILIQI 0,20 € HT sur chaque paiement."
+   ],
+   "page_de_depart": "images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html",
+   "lien_maquette_cliquable": "page de départ images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html hors de la maquette cliquable (retirée de sa partie dans le moteur) : l'écran est un état de cette fenêtre, sans bouton qui l'ouvre"
+  }
+ ]
+}

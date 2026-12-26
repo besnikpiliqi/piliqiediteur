@@ -1,0 +1,4 @@
+partie 25 : 229 pages (0 retirées écartées), 4537 éléments dont 0 notes ignorées
+  décidés mécaniquement : 1792 (39 %) ; à décider : 2745 (61 %) en 186 gestes distincts
+  par règle : {"5": 514, "3": 1003, "7": 175, "4": 6, "2": 90, "6": 4}
+  7.7 s

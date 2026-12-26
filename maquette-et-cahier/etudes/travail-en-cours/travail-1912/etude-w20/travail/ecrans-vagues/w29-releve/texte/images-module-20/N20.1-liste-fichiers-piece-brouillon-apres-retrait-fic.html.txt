@@ -1,0 +1,156 @@
+Fichiers d'une pièce de brouillon après le retrait d'un fichier · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fichiers d'une pièce de brouillon après un retrait : la liste des fichiers de la pièce après « Retirer » : le fichier reste gardé, marqué « Retiré », les autres gardent leur ordre (achats-et-stock.md l. 30).
+Ajout · dans un brouillon un fichier se retire ou se remplace, gardé et marqué ; après la validation, rien ne se retire (achats-et-stock.md l. 30).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Fichier retiré
+IMG_2041.HEIC ne fait plus partie de la pièce ; il reste gardé, marqué « Retiré ». Le retrait est inscrit au journal d'audit.
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+N° de facture du fournisseur * [CHAMP F-2027-0412]
+N° de votre bon de commande facultatif [CHAMP BC-2027-044] 35 caractères au plus, s'il y en a un.
+Date de la facture du fournisseur * [CHAMP 02/12/2027]
+Escompte obtenu [CHAMP ] € HT, s'il figure sur la facture.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+PDF, JPEG, PNG ou photo d'iPhone, 10 Mo au plus par fichier, dix fichiers au plus.
+1 · facture-0412.pdf
+Accepté
+PDF · 412 Ko · envoyé à 10:38 · empreinte 9f2c…a41b
+Retirer Remplacer
+IMG_2041.HEIC
+Retiré · gardé
+Photo d'iPhone · 3,1 Mo · retirée à 10:47 par H. Perrin · gardée avec sa copie IMG_2041.jpg
+2 · facture-0412-page-2-nette.jpg
+Accepté
+JPEG · 1,6 Mo · envoyé à 10:41
+Retirer Remplacer
+facture-0412-page-2.jpg
+Remplacé · gardé
+JPEG · 1,8 Mo · remplacé à 10:41 par facture-0412-page-2-nette.jpg
+[CASE] Une seule pièce les photos se rangent dans leur ordre dans un seul PDF ; chaque photo reste gardée telle qu'elle est reçue
+[CASE] C'est une facture papier la copie doit être complète, lisible et fidèle avant de jeter le papier · Numériser vos factures papier
+Documents joints (2)
+bon-de-livraison-BL-7731.pdf
+Accepté
+Bon de livraison · PDF · 238 Ko · ajouté à 10:44
+Retirer
+bon-de-commande-BC-2027-044.pdf
+Accepté
+Bon de commande · PDF · 96 Ko · ajouté à 10:44
+Retirer
+Ajouter un document
+Un document joint se garde dix ans avec l'achat, à côté de la pièce, jamais à sa place : sans pièce du fournisseur, l'achat reste « pièce du fournisseur manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+CHG-USBC20 · Chargeur USB-C 20 W
+50
+12,87 €
+20 %
+643,50 €
+Retirer
+CAB-USBC1 · Câble USB-C 1 m
+40
+5,48 €
+20 %
+219,20 €
+Retirer
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP ]
+Total du lot hors TVA [CHAMP ] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Ajouter le lot
+Total de la facture d'achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA)
+TVA par taux
+Taux
+Base HT proposée
+Base HT de la facture
+TVA proposée
+TVA de la facture
+20 %
+862,70 €
+[CHAMP 862,70]
+172,54 €
+[CHAMP 172,55]
+PILIQI accepte ces montants sans rien demander jusqu'à 0,02 € d'écart par ligne pour le HT et 1 centime par ligne du taux pour la TVA.
+Créer
+Annuler

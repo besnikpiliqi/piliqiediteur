@@ -1,0 +1,10 @@
+{'boutons': 0, 'boutons_refuses': 0, 'liens': 145, 'liens_introuvables': 0, 'depart': 392, 'modele': 93, 'reste_a_dessiner': 0, 'cible_absente': 0, 'proche': 37, 'doublons': 573, 'menu_autre_compte': 73, 'reparees': 902}
+73 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-preparer.txt
+téléchargements : 88 boutons dans 8 parties
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-telechargements.txt
+suite : {'liens': 433, 'telechargements': 20, 'menus_vers_relier': 48, 'autre_cote_laisses': 0, 'sans_ecran_dessine': 144}
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-suite.txt
+manuel : {'ecrites': 1504, 'a_dessiner_laisses': 23, 'refusees': 0}
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-manuel.txt
+corrigees : {'ecrites': 1294, 'refusees': 8}
+8 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-corrigees.txt

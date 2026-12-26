@@ -1,0 +1,78 @@
+PDF · lettre de prolongation
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.4 · aperçu du PDF de la lettre de prolongation, ouvert par « Préparer la lettre de prolongation » : un PDF daté que la société télécharge et envoie elle-même (donnees-personnelles.md l. 21, QW15-14).
+Ajout · la lettre dit la société, la personne, la date de réception, les droits demandés, l'échéance d'origine, la nouvelle échéance et le motif, avec le renvoi à l'article 12, § 3, du RGPD (donnees-personnelles.md l. 21).
+Ajout · comme la réponse, elle se télécharge, et la société l'envoie elle-même (donnees-personnelles.md l. 24).
+Données fixes · la demande de Julien Faure de la page de départ ; le texte de la lettre est écrit par Claude, à relire.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Julien Faure
+Demande du 04/11/2027 · Accès
+Retour aux demandes
+La demande
+Personne Julien Faure · [adresse masquée]
+Ce qu'elle demande Accès
+Reçue le 04/11/2027 · E-mail
+Échéance 04/02/2028 Dans 63 jours
+État Prolongée
+Établissements visés Trois établissements
+Prolongation
+Prolongée de deux mois le 02/12/2027 par S. Haddad : « Demande d'accès portant sur trois établissements : recherche longue. » La lettre qui l'annonce à la personne se prépare ici ; vous l'envoyez vous-même.
+Préparer la lettre de prolongation
+Rechercher la personne
+Nom ou adresse e-mail
+Julien Faure
+Rechercher
+Fiche
+Établissement
+Documents
+Origine
+[CASE cochee]
+Fiche client · Julien Faure
+Montreuil · Croix-de-Chavaux
+6 documents
+Créée le 06/11/2027
+[CASE cochee]
+Fiche client · Julien Faure
+Paris 11e · Oberkampf
+2 documents
+Importée le 15/03/2027 (origine : fichier de l'établissement)
+La recherche ne lit que le nom et l'adresse e-mail, dans tous les établissements de la société ; elle s'inscrit au journal d'audit. PILIQI ne demande ni ne garde aucune copie d'une pièce d'identité : en cas de doute, posez vos questions à la personne.
+Ce que vous faites
+Préparer l'export Anonymiser Limiter Prolonger de deux mois Préparer la réponse Prévenir mon cabinet
+Historique
+04/11/2027 Demande reçue par e-mail et notée par S. Haddad.
+02/12/2027 Prolongée jusqu'au 04/02/2028, motif noté.
+Aperçu du PDF · Lettre de prolongation
+Julien Faure · lettre du 02/12/2027
+SAS Mobile Express SIREN 005 569 900
+112 rue Oberkampf, Paris 11e
+Julien Faure [adresse masquée]
+Prolongation du délai de réponse à votre demande
+Demande reçue le 04/11/2027 · lettre du 02/12/2027
+Vous nous avez demandé l'accès à vos données.
+Délai de réponse
+Nous devions vous répondre au plus tard le 04/12/2027. Nous prolongeons ce délai de deux mois : nous vous répondrons au plus tard le 04/02/2028.
+Motif
+Demande d'accès portant sur trois établissements : recherche longue.
+Fondement
+Règlement général sur la protection des données (RGPD), article 12, paragraphe 3 : le délai d'un mois peut être prolongé de deux mois, compte tenu de la complexité et du nombre de demandes.
+Lettre établie le 02/12/2027 par S. Haddad, pour SAS Mobile Express. Document à envoyer par la société elle-même.
+Fermer Télécharger le PDF

@@ -1,0 +1,442 @@
+{
+ "partie": "societe/livres-du-micro-entrepreneur",
+ "ecrans": [
+  {
+   "code": "C11.6",
+   "galerie": "Livre des recettes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/C11.6-micro-entrepreneur-livres-seulement.html",
+     "titre": "Livre des recettes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre des recettes",
+     "Période",
+     "Ce que la loi ne demande pas au régime micro"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Pièce",
+       "Client",
+       "Nature",
+       "Vente ou service",
+       "Mode",
+       "Montant",
+       "Dont espèces"
+      ],
+      "lignes": 11,
+      "exemple": [
+       "02/11/2027",
+       "FAC-ATL-2027-000041",
+       "Mme Aubry",
+       "Réparation d’écran",
+       "Service",
+       "Carte",
+       "89,00 €",
+       "–"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "text",
+      "nom": "du"
+     },
+     {
+      "libelle": "Au",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "nom": "etab",
+      "choix": [
+       "Atelier Lemoine · Lyon 3e"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PériodeDuAuÉtablissementAtelier Lemoine · Lyon 3e",
+     "Livre des recettesDatePièceClientNatureVente ou serviceModeMontantDont espèces02/11/2027FAC-ATL-2027-000041Mme AubryRéparation d’écranServic",
+     "Ce que la loi ne demande pas au régime microAu régime micro, la loi dispense votre entreprise de clôture, d’inventaire, de comptes annuels, "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.13 · Aperçu du PDF · livre des recettes · PILIQI",
+     "partie_cible": "societe/livres-du-micro-entrepreneur",
+     "zone": "page",
+     "premiere_page": "images-module-11/C11.6-micro-entrepreneur-livres-seulement.html"
+    },
+    {
+     "libelle": "Télécharger (tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/C11.6-micro-entrepreneur-livres-seulement.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.13",
+   "galerie": "Aperçu du PDF · livre des recettes · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.13-apercu-pdf-livre-recettes-micro-entrepreneur.html",
+     "titre": "Aperçu du PDF · livre des recettes · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.13-apercu-pdf-registre-achats-micro-entrepreneur.html",
+     "titre": "Aperçu du PDF · registre des achats · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.13-livre-des-recettes.html",
+     "titre": "Livre des recettes"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.13-livre-sans-recette.html",
+     "titre": "Livre des recettes"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.13-registre-des-achats.html",
+     "titre": "Registre des achats"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.13-registre-non-demande.html",
+     "titre": "Registre des achats"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Livre des recettes",
+     "Période",
+     "Registre des achats",
+     "Récapitulatif par année"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Pièce",
+       "Client",
+       "Nature",
+       "Vente ou service",
+       "Mode",
+       "Montant",
+       "Dont espèces"
+      ],
+      "lignes": 11,
+      "exemple": [
+       "02/11/2027",
+       "FAC-ATL-2027-000041",
+       "Mme Aubry",
+       "Réparation d’écran",
+       "Service",
+       "Carte",
+       "89,00 €",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Fournisseur",
+       "Pièce",
+       "Nature",
+       "Mode",
+       "Montant"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "03/11/2027",
+       "Pièces Mobiles France",
+       "FA-88213",
+       "Facture d’achat",
+       "Virement",
+       "186,40 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Année",
+       "Achats",
+       "Avoirs fournisseur",
+       "Total"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "2027",
+       "644,85 €",
+       "– 24,00 €",
+       "620,85 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "text",
+      "nom": "du"
+     },
+     {
+      "libelle": "Au",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "nom": "etab",
+      "choix": [
+       "Atelier Lemoine · Lyon 3e"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "PériodeDuAuÉtablissementAtelier Lemoine · Lyon 3e",
+     "Livre des recettesiLe livre suit les recettes perçues, distingue les espèces, les ventes et les services, et se totalise à la fin de chaque ",
+     "Registre des achatsDateFournisseurPièceNatureModeMontant03/11/2027Pièces Mobiles FranceFA-88213Facture d’achatVirement186,40 €08/11/2027Écra",
+     "Récapitulatif par annéeAnnéeAchatsAvoirs fournisseurTotal2027644,85 €– 24,00 €620,85 €",
+     "Livre des recettesAucune recette sur cette période.",
+     "Registre des achatsVotre activité ne demande pas de registre des achats."
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Livre des recettes",
+     "intitules": [
+      "Aperçu du PDF · Livre des recettes",
+      "Livre des recettes"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Date",
+        "Pièce",
+        "Client",
+        "Nature",
+        "Vente ou service",
+        "Mode",
+        "Montant",
+        "Dont espèces"
+       ],
+       "lignes": 8,
+       "exemple": [
+        "02/11/2027",
+        "FAC-ATL-2027-000041",
+        "Mme Aubry",
+        "Réparation d’écran",
+        "Service",
+        "Carte",
+        "89,00 €",
+        "–"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du PDF · Registre des achats",
+     "intitules": [
+      "Aperçu du PDF · Registre des achats",
+      "Registre des achats",
+      "Récapitulatif par année"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Date",
+        "Fournisseur",
+        "Pièce",
+        "Nature",
+        "Mode",
+        "Montant"
+       ],
+       "lignes": 5,
+       "exemple": [
+        "03/11/2027",
+        "Pièces Mobiles France",
+        "FA-88213",
+        "Facture d’achat",
+        "Virement",
+        "186,40 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Année",
+        "Achats",
+        "Avoirs fournisseur",
+        "Total"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "2027",
+        "644,85 €",
+        "– 24,00 €",
+        "620,85 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.13-apercu-pdf-livre-recettes-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Télécharger (tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.13-apercu-pdf-livre-recettes-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.13-apercu-pdf-livre-recettes-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.13 · Livre des recettes",
+     "partie_cible": "societe/livres-du-micro-entrepreneur",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.13-apercu-pdf-livre-recettes-micro-entrepreneur.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.13 · Aperçu du PDF · livre des recettes · PILIQI",
+     "partie_cible": "societe/livres-du-micro-entrepreneur",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.13-livre-des-recettes.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.15",
+   "galerie": "Régime micro · Rester au régime micro",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-11-N11.15-fenetre-rester-au-regime-micro.html",
+     "titre": "Régime micro · Rester au régime micro"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "ATELIER LEMOINE",
+     "Bonjour R. Lemoine",
+     "À faire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faireRégime micro · 2026 et 2027 ont dépassé le plafond du régime micro : le régime réel s’applique depuis le 01/01/2028. Enregistrez-le d"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rester au régime micro",
+     "intitules": [
+      "Rester au régime micro"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif (obligatoire)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.15-fenetre-rester-au-regime-micro.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.15-fenetre-rester-au-regime-micro.html"
+    },
+    {
+     "libelle": "Voir les réglages fiscaux",
+     "sorte": "mène à",
+     "cible": "E3.1 · Paramètres fiscaux · case « Micro-entrepreneur »",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.15-fenetre-rester-au-regime-micro.html"
+    },
+    {
+     "libelle": "Rester au régime micro",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.15-fenetre-rester-au-regime-micro.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.15 · « À faire » · plafond du régime micro",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-11-N11.15-fenetre-rester-au-regime-micro.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N11.15 · « À faire » · plafond du régime micro",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-11-N11.15-fenetre-rester-au-regime-micro.html"
+    },
+    {
+     "libelle": "Rester au régime micro",
+     "sorte": "mène à",
+     "cible": "N11.15 · « À faire » · plafond du régime micro",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-11-N11.15-fenetre-rester-au-regime-micro.html"
+    }
+   ]
+  }
+ ]
+}

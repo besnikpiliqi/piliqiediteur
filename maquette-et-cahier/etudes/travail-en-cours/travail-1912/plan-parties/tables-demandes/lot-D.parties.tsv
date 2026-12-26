@@ -1,0 +1,4 @@
+cabinet/controles	controles_societe	nouvelle table (societe_id, calcule_le, résultats)	dernier calcul des contrôles de la comptabilité d'un exercice (code, résultat, détail, date du calcul, soldes au), commun à la page « Contrôles » de la société et à celle du dossier ; la même table que la demande de societe/controles	comptabilite-cloture-banque-et-tresorerie.md:47
+cabinet/declaration	comptes_annuels	sorte	valeur pour la déclaration 2035 préparée depuis « Recettes et dépenses », sans comptes arrêtés (le déclencheur comptes_annuels_20_dans_l_ordre refuse une liasse avant l'arrêté)	missions-du-cabinet.md:48
+cabinet/pieces	pieces_deposees	classee_le, motif_classement	« Classer sans écriture » avec son motif écrit	comptabilite.md:23
+cabinet/pieces	transmissions_pdp	classee_le, motif_classement	« Classer sans écriture » d'une facture électronique reçue	comptabilite.md:23

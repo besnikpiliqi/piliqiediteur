@@ -1,0 +1,63 @@
+[
+ {
+  "code": "B11",
+  "depart": "14:R14.1-fenetre-encaissements-carte-troc-nantes | r12 Inès B. Membre du cabinet",
+  "role_depart": "r12",
+  "element": "Poser une question #2",
+  "info": {
+   "tag": "A",
+   "href": "R14.1-fenetre-poser-une-question.html",
+   "cls": "bouton bouton--secondaire essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "14:R14.1-fenetre-poser-une-question | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Ventes et achats"
+  ],
+  "attendu": "14:R14.1-fenetre-poser-une-question (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "B11",
+  "depart": "14:R14.1-fenetre-reglement-du-deposant | r12 Inès B. Membre du cabinet",
+  "role_depart": "r12",
+  "element": "Poser une question #2",
+  "info": {
+   "tag": "A",
+   "href": "R14.1-fenetre-poser-une-question.html",
+   "cls": "bouton bouton--secondaire essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "14:R14.1-fenetre-poser-une-question | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Ventes et achats"
+  ],
+  "attendu": "14:R14.1-fenetre-poser-une-question (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "B4",
+  "depart": "14:E14.2-tva-credit-a-verifier | r5 ",
+  "role_depart": "r12",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../18/N18.4-expert-comptable-variables-du-mois.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "18:N18.4-expert-comptable-variables-du-mois | r5 ",
+  "role_arrivee": "r12",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable (liste des échanges)",
+  "erreurs_js": []
+ }
+]

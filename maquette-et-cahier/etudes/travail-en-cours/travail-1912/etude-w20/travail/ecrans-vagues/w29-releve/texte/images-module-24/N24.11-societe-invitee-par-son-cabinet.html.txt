@@ -1,0 +1,36 @@
+Premières étapes : société invitée par son cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · premières étapes d'une société invitée par Cabinet Exemple (SAS Boulangerie des Quais, R24.1) : la Complète choisie d'office ; état “invitée”
+Ajout · nouvel écran : premières étapes d'une société invitée par Cabinet Exemple (SAS Boulangerie des Quais, R24.1) : la Complète choisie d'office ; état « invitée » (abonnements-formules.md l. 34 ; l. 51 ; QM164, QM177)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · « Votre société attend le code de son courrier recommandé » → « Votre société est validée » : une société invitée par son cabinet naît validée, sans courrier ni QR code, quand la personne accepte l'invitation ; le courrier recommandé ne sert qu'aux sociétés qui s'inscrivent elles-mêmes (cabinets.md l. 50 ; comptes-et-equipe.md l. 30 ; inscription-et-verification.md l. 38).
+Changé · « Inscription confirmée » → « Invitation acceptée » ; « Courrier recommandé envoyé » → « Société validée » (cabinets.md l. 50).
+Retiré · l'étape « Saisir le code du courrier » et son bouton « Saisir le code » : une société invitée n'a aucun code à saisir (cabinets.md l. 50 ; inscription-et-verification.md l. 38).
+Retiré · le bloc « Votre formule ». La personne choisit sa formule sur la page de l'invitation, avant d'accepter (N13.5), et l'acceptation valide la société et commence l'abonnement ; ensuite, la formule ne change que par « Changer votre formule et vos options ». « Votre choix se change jusqu'à la validation », « Rien n'est facturé avant la validation » et « Enregistrer » n'ont plus d'objet. « Comptes 1 sur 3 compris » non plus : il comptait le propriétaire, alors que les comptes compris s'ajoutent au sien. abonnements-formules.md l. 42 le dit depuis QW13-6, option a (cabinets.md l. 50 ; cabinets.md l. 52 ; abonnements-formules.md l. 28 ; abonnements-formules.md l. 42 ; abonnements-formules.md l. 19).
+Données fixes · invitation envoyée le 03/12/2027 à 09:41, acceptée le 06/12/2027, comme sur les écrans N13.5.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+PR Propriétaire SAS Boulangerie des Quais
+BQ BOULANGERIE DES QUAIS SIREN 004 981 270
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Bienvenue dans PILIQI
+Boulangerie des Quais · SIREN 004 981 270
+Votre société est validée
+Vous avez accepté l'invitation de Cabinet Exemple le 06/12/2027 : votre société est validée, sans courrier recommandé.
+Invitation acceptée Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple le 03/12/2027 à 09:41, acceptée le 06/12/2027 Fait
+Société validée Sans courrier : l'invitation de Cabinet Exemple en est la preuve, le 06/12/2027 Fait
+Vérifier vos établissements Leur contrôle au répertoire Sirene, leurs activités et leur vente À faire
+Créer votre équipe Administrateurs, responsables, vendeurs et observateurs À faire
+Choisir le régime de TVA de la société Exigé avant la première vente d'un établissement en métropole À faire

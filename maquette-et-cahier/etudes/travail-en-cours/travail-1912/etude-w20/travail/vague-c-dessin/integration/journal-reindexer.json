@@ -1,0 +1,14 @@
+[
+ "2b:P10-profil-expert-comptable-v2 -> P16-profil-telecharger-mes-donnees : cabinet/société, affichage",
+ "2b:P10-profil-expert-comptable-v2 -> P4-profil-mot-de-passe-v2 : cabinet/société, affichage",
+ "2b P10-profil-expert-comptable-v2 #15 « Générer de nouveaux codes » : lien vers P14-profil-nouveaux-codes-etape-1, page d'un compte de l'autre côté (cabinet ↔ société) (« SM S. Marchetti Expert-comptable · SAS Maison Ferrand » → « CF C. Ferrand Propriétaire · SAS Maison Ferrand ») : un lien de contenu mène au même compte, ou au même écran d'un autre compte d'exemple du même côté",
+ "2b P10-profil-expert-comptable-v2 #16 « Changer d’application » : lien vers P13-profil-changer-application, page d'un compte de l'autre côté (cabinet ↔ société) (« SM S. Marchetti Expert-comptable · SAS Maison Ferrand » → « CF C. Ferrand Propriétaire · SAS Maison Ferrand ») : un lien de contenu mène au même compte, ou au même écran d'un autre compte d'exemple du même côté",
+ "2b:P10-profil-expert-comptable-v2 -> P4-profil-mot-de-passe-v2 : cabinet/société, affichage",
+ "2b:P10-profil-expert-comptable-v2 -> P16-profil-telecharger-mes-donnees : cabinet/société, affichage",
+ "2b P10-profil-expert-comptable-v2 #15 « Générer de nouveaux codes » : lien vers P14-profil-nouveaux-codes-etape-1, page d'un compte de l'autre côté (cabinet ↔ société) (« SM S. Marchetti Expert-comptable · SAS Maison Ferrand » → « CF C. Ferrand Propriétaire · SAS Maison Ferrand ») : un lien de contenu mène au même compte, ou au même écran d'un autre compte d'exemple du même côté",
+ "2b P10-profil-expert-comptable-v2 #16 « Changer d’application » : lien vers P13-profil-changer-application, page d'un compte de l'autre côté (cabinet ↔ société) (« SM S. Marchetti Expert-comptable · SAS Maison Ferrand » → « CF C. Ferrand Propriétaire · SAS Maison Ferrand ») : un lien de contenu mène au même compte, ou au même écran d'un autre compte d'exemple du même côté",
+ "2b:P10-profil-expert-comptable-v2 -> P16-profil-telecharger-mes-donnees : cabinet/société, affichage",
+ "2b:P10-profil-expert-comptable-v2 -> P4-profil-mot-de-passe-v2 : cabinet/société, affichage",
+ "24 WC13-reactivation-refusee-depart-en-cours #35 « Réactiver l’abonnement » : lien vers N24.5-reactiver-fenetre, page d'un compte de l'autre côté (cabinet ↔ société) (« CD Claire D. Propriétaire du cabinet » → « JM J. Morel Propriétaire · SAS Atelier Morel ») : un lien de contenu mène au même compte, ou au même écran d'un autre compte d'exemple du même côté",
+ "24 WC13-reactivation-refusee-depart-en-cours #35 « Réactiver l’abonnement » : lien vers N24.5-reactiver-fenetre, page d'un compte de l'autre côté (cabinet ↔ société) (« CD Claire D. Propriétaire du cabinet » → « JM J. Morel Propriétaire · SAS Atelier Morel ») : un lien de contenu mène au même compte, ou au même écran d'un autre compte d'exemple du même côté"
+]

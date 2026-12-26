@@ -1,0 +1,369 @@
+{
+ "partie": "site-public/aide-et-contact",
+ "ecrans": [
+  {
+   "code": "E25.5",
+   "galerie": "Demander la récupération ou le transfert",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html",
+     "titre": "Demander la récupération ou le transfert"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Demander la récupération ou le transfert",
+     "Votre demande",
+     "Après l’envoi",
+     "Ce qui se passe ensuite",
+     "Dans cette page",
+     "Pages légales"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre nom",
+      "type": "input"
+     },
+     {
+      "libelle": "Votre adresse e-mail",
+      "type": "input"
+     },
+     {
+      "libelle": "SIREN de la société",
+      "type": "input"
+     },
+     {
+      "libelle": "Nature de la demandeJe n’ai plus accès au compte du propriétaire",
+      "type": "select",
+      "choix": [
+       "Je n’ai plus accès au compte du propriétaire"
+      ]
+     },
+     {
+      "libelle": "Compte désigné (transfert)Un administrateur, ou « Créer un compte pour moi »Pour un transfert : le p",
+      "type": "select",
+      "choix": [
+       "Un administrateur, ou « Créer un compte pour moi »"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aller au contenu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Ce que fait PILIQI",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Pour votre activité",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Facture électronique",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Abonnements",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Cabinets",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Menu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Cabinets d’expertise comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Envoyer la demande",
+     "sorte": "affiche",
+     "cible": "E25.5 · Demander la récupération ou le transfert",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Votre demande",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Après l’envoi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Ce qui se passe ensuite",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Conditions générales",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "« Cookies et traceurs »",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Sécurité et données",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Avec votre comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Commencer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-E25.5-aide-et-contact-formulaire.html"
+    }
+   ]
+  },
+  {
+   "code": "N13",
+   "galerie": "Aide et contact",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N13-aide-et-contact.html",
+     "titre": "Aide et contact"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Aide et contact",
+     "Les cas les plus fréquents",
+     "Nous écrire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Je n’ai plus accès au compte du propriétaireÉcrivez-nous : l’éditeur enverra un courrier recommandé au représentant légal de la société. Fai",
+     "Par e-mail[adresse e-mail]",
+     "Par courrier[adresse postale de l’éditeur]"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N13-aide-et-contact.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N13-aide-et-contact.html"
+    },
+    {
+     "libelle": "Faire la demande",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N13-aide-et-contact.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N13-aide-et-contact.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N13-aide-et-contact.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N13-aide-et-contact.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "affiche",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N13-aide-et-contact.html"
+    }
+   ]
+  },
+  {
+   "code": "SP10",
+   "galerie": "Aide et contact",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP10-aide-et-contact.html",
+     "titre": "Aide et contact"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Une question ? L’aide y répond",
+     "L’aide, tout de suite",
+     "Par e-mail",
+     "Par courrier",
+     "Les réponses, avant de nous écrire",
+     "Commencez par 14 jours gratuits"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

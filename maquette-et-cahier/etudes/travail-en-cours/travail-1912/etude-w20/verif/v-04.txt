@@ -1,0 +1,28 @@
+partie 04 · pages construites : 83 (index compris : 84)
+  éléments cliquables contrôlés : 4549 ; décisions : 2695 mécaniques, 1446 par règle, 405 par élément, 3 à décider
+  marques : a-decider 3, affichage 836, hors 591, lien 1079, lien-exemple 44, lien-partie 1995, sans-effet 1
+  entrées de menu reliées à une autre partie : 1995
+  atteignables depuis index.html : 84 / 84
+  atteignables depuis « Commencer » par les seuls liens des pages : 30 / 83
+
+ERREURS (20) :
+   reliure : N4.1-fournisseurs-de-la-societe #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.1-fournisseurs-de-la-societe-archives #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.1-fournisseurs-de-la-societe-vide #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.1-fournisseurs-de-la-societe-sans-revente #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.1-fournisseurs-de-la-societe-administrateur #6 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.1-nouveau-fournisseur #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.1-nouveau-fournisseur-siret-deja-pris #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.1-nouveau-fournisseur-siren-de-la-societe #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.1-nouveau-fournisseur-doublon-de-siren #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.2-fiche-fournisseur-de-la-societe #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.2-fiche-fournisseur-de-la-societe-archive #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.2-archiver-un-fournisseur #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.2-fiche-fournisseur-administrateur #6 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N4.7-importer-des-fournisseurs-apercu #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : E4.12-charges-fournisseur-de-la-societe #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : F4.12-charges-aide-du-fournisseur #7 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   reliure : E4.13-101-comptes-portee-et-autorisations-de-societe #27 « Comptes » n'est pas un élément « hors » (relancer relier.py)
+   N4.1-fournisseurs-de-la-societe-administrateur #6 « Comptes » : encore à décider
+   N4.2-fiche-fournisseur-administrateur #6 « Comptes » : encore à décider
+   E4.13-101-comptes-portee-et-autorisations-de-societe #27 « Comptes » : encore à décider

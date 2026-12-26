@@ -1,0 +1,174 @@
+Banque de la société
+Annotation de maquette · ne se code pas
+Correction proposée · Fenêtre « Affecter une opération » de N11.7 sans document correspondant : le compte 4711 n'est jamais proposé par défaut (F16.12).
+Changé · « l'opération va au compte 4711 « Opérations bancaires à classer » jusqu'à ce qu'un document la solde » ne s'applique plus tout seul : la part « Compte · 4711 » préremplie disparaît ; l'opération ne va en 4711 que par « Mettre en attente », avec un motif écrit (comptabilite.md l. 94 ; D2).
+Ajout · le bouton « Mettre en attente » et le champ « Motif de la mise en attente » (obligatoire) ; en attente après la fin du mois qui suit son mois, l'opération entre à l'« À faire » de qui tient la comptabilité.
+F16.12 · l'affectation propose les documents de la société ; sans document, le geste est « Mettre en attente », jamais une affectation à 4711 par défaut.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · « 01/11/2027 – 30/11/2027 CAMT.053 86 » → « 01/11/2027 – 02/12/2027 CAMT.053 86 » (le relevé de novembre porte les opérations du 01/12 et du 02/12 que la liste montre, et son solde est celui « au dernier relevé, le 02/12/2027 ») (comptabilite.md l. 91 ; QM147 a ; QM192 a)
+Changé · « 4674 » → « 4684 » : un remboursement par chèque ou par virement crédite le compte 4684 « Remboursements aux clients à rapprocher » (comptabilite.md l. 62 et l. 68).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Banque de la société
+Importer un relevé Télécharger
+Les relevés se déposent par la société : aucun service extérieur ne synchronise la banque.
+Il reste à classer en 4711 : 3 opérations, 412,80 €.
+Comptes
+Compte
+Solde au dernier relevé
+Cabinet
+Banque Exemple · compte professionnel
+FR76 •••• •••• •••• 6411
+170 553,73 €
+au dernier relevé, le 02/12/2027
+Partagé avec le cabinet · lecture seule
+Relevés importés
+Période
+Format
+Opérations
+Importé par
+Importé le
+01/11/2027 – 02/12/2027
+CAMT.053
+86
+S. Haddad
+02/12/2027
+01/10/2027 – 31/10/2027
+CAMT.053
+91
+S. Haddad
+03/11/2027
+01/09/2027 – 30/09/2027
+OFX
+79
+S. Haddad
+04/10/2027
+Opérations
+Toutes À affecter Affectées À classer
+Date
+Libellé
+Montant
+État
+Affectée à
+Gestes
+02/12/2027
+VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-PAR-2027-000301
++ 4 353,20 €
+À affecter
+–
+Affecter
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-MTR-2027-000098
+− 1 750,22 €
+Affectée
+ACH-MTR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-PAR-2027-000098
+− 1 973,46 €
+Affectée
+ACH-PAR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+CB Fournitures Bureau Express
+− 200,00 €
+À classer
+Compte 4711
+Affecter
+29/11/2027
+VIR SEPA Accessoires Pro Distribution · ACH-MTR-2027-000097
+− 2 131,68 €
+Affectée
+ACH-MTR-2027-000097
+Contre-passer l'affectation
+26/11/2027
+PRLV Autoroutes de l'Est · télépéage de novembre
+− 191,80 €
+À classer
+Compte 4711
+Affecter
+24/11/2027
+CB Station du Port
+− 21,00 €
+À classer
+Compte 4711
+Affecter
+Remboursements à rapprocher
+i
+la liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n'a pas encore soldé ; au-delà de 30 jours, il entre à l'« À faire » de qui voit la banque de la société.
+Date
+Établissement
+Avoir
+Mode
+Montant
+Âge
+Gestes
+21/10/2027
+Montreuil · Croix-de-Chavaux
+AV-MTR-2027-000014
+Virement
+180,00 €
+43 jours
+Affecter
+26/10/2027
+Vincennes · Château
+AV-VIN-2027-000007
+Chèque
+312,00 €
+38 jours
+Affecter
+22/11/2027
+Paris 11e · Oberkampf
+AV-PAR-2027-000021
+Virement
+146,00 €
+11 jours
+Affecter
+Remboursement de 180,00 € par virement du 21/10 : toujours pas rapproché de la banque.
+Remboursement de 312,00 € par chèque du 26/10 : toujours pas rapproché de la banque.
+Remboursements notés par chèque ou par virement que la banque n'a pas encore soldés : 638,00 € au total, sur le compte 4684. Les espèces n'y figurent jamais.
+Affecter une opération
+Banque Exemple · compte professionnel
+Date 30/11/2027
+Libellé CB Fournitures Bureau Express
+Montant − 200,00 €
+Vers
+Document
+Montant
+[CHAMP Document]
+[CHAMP ]
+[CHAMP 200,00]
+Parts 200,00 € Opération 200,00 € Reste 0,00 €
+Aucun document ne correspond. Affectez l'opération à un document, ou mettez-la en attente avec un motif.
+Motif de la mise en attente
+Facture du fournisseur attendue, demandée au client le 02/12.
+Obligatoire pour mettre l'opération en attente.
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Mettre en attente Affecter

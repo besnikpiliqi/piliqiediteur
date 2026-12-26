@@ -1,0 +1,57 @@
+[
+ {
+  "page": "R14.1-fenetre-paiement-du-rachat",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.1-fenetre-paiement-du-rachat",
+  "libelle": "Marquer traitée",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.1-fenetre-paiement-du-rachat",
+  "libelle": "Poser une question",
+  "cible": "14:R14.1-fenetre-poser-une-question"
+ },
+ {
+  "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable",
+  "libelle": "Motif",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable",
+  "libelle": "Contre-passer l’affectation",
+  "cible": "11:N11.1-fenetre-contre-passer-l-affectation-expert-comptable-apres"
+ },
+ {
+  "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable-apres",
+  "libelle": "Affecter",
+  "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet"
+ },
+ {
+  "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+  "libelle": "Affecter",
+  "cible": "11:N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres"
+ }
+]

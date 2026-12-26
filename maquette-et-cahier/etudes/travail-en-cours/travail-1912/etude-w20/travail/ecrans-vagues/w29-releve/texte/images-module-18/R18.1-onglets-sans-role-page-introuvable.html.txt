@@ -1,0 +1,37 @@
+Onglets · sans rôle dans le dossier : page introuvable
+Annotation de maquette · ne se code pas
+Modernisé · Idem : Marc L., juriste, n'a aucun rôle dans le dossier 0655 Troc Multimédia : l'adresse de son onglet « Conseil et IS » répond « Page introuvable. ».
+Ajout · « Page introuvable. » : un membre sans rôle dans le dossier n'y lit rien, et le dossier n'est pas dans son menu (N13.2 ; equipe-du-cabinet.md l. 44 ; ecrans.md l. 71).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+F18.3 · la matrice des droits valable pour tout le cabinet ouvrait l'onglet à tout juriste, sans les rôles du dossier.
+Données fixes · Marc L. n'est ni dans l'équipe de 0655 ni dans son menu.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers
+Page introuvable.
+Cette page n'existe pas ou n'est pas dans votre périmètre.

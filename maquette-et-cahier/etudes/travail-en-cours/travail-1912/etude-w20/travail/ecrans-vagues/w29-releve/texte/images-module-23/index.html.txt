@@ -1,0 +1,777 @@
+Partie 23 · images
+Partie 23 · intégrations et paiement en ligne
+79 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (316 images, au facteur 2, plus 64 images « Tel qu'il est ») : 26 ajouts aux écrans existants, 2 corrections proposées, 4 écrans modernisés et 47 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Ajouts aux écrans existants
+E23.1 · Fiche d'une facture
+E23.2 · N7.3 · modèles d'e-mail « Envoi d'une facture » et « Relance »
+E23.3 · Fenêtres « Envoyer par e-mail » et « Relancer »
+E23.6 · Menu d'un établissement
+E23.7 · « Banque » de la société et « Affecter une opération »
+E23.8 · Fenêtre « Rembourser »
+E23.9 · Tableaux de bord : « À faire »
+E23.10 · Menu de la société
+E23.11 · Journal d'audit de la société
+Corrections proposées
+F23.1 · Liste des paiements et clôture du jour
+Écrans modernisés
+R23.1 · « Ventes et achats » du dossier
+R23.2 · « Banque » du dossier
+Écrans nouveaux
+N23.1 · Page « Paiement en ligne » d'un établissement
+N23.8 · Compte Stripe de la société
+N23.9 · Paiement en ligne avec le compte de la société
+N23.10 · « Banque » : versement du compte de la société
+N23.11 · Retour de Stripe
+N23.12 · Compte Stripe d'un établissement
+N23.13 · Contre-passer un paiement en ligne
+N23.3 · Page publique du lien de paiement
+N23.4 · Pages de retour de Stripe
+N23.5 · Page « Intégrations » de la société
+EM23.1 · E-mail : paiement en ligne contesté
+EM23.2 · E-mail : compte à reconnecter
+EM23.3 · E-mails : alerte de sécurité
+Ajouts aux écrans existants
+Écran existant, ou déjà complété par une partie précédente, gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu'il est ».
+E23.1 · Fiche d'une facture : Le bouton « Lien de paiement », le bandeau d'attente, la section « Paiement en ligne », les fenêtres du lien, les refus et le délai de sept jours.
+Fiche d'une facture : paiement en ligne contesté
+Ajout E23.1-fiche-facture-contestation
+Un paiement en ligne contesté : la contre-passation faite par PILIQI et la facture de nouveau due. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-fiche-facture-contestation
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture : lien créé
+Ajout E23.1-fiche-facture-fenetre-lien-cree
+La fenêtre « Lien de paiement » : le lien montré une seule fois, avec « Copier le lien ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-fiche-facture-fenetre-lien-cree
+Clair · 1280 px
+Clair · 390 px
+Fiche de la facture · lien de paiement retiré · PILIQI
+Nouveau N23.1-fiche-facture-avec-lien-retire-section-paiement
+Fiche de la facture, lien retiré : la section « Paiement en ligne » après « Retirer le lien » : état « Retiré », plus d'adresse ni de lien à retirer, les passages passés gardés (integrations-et-paiement-en-ligne.md l. 36). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture : fenêtre « Nouveau lien »
+Ajout E23.1-fiche-facture-fenetre-nouveau-lien
+La fenêtre « Lien de paiement » : le nouveau lien remplace l'ouvert. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-fiche-facture-fenetre-nouveau-lien
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture : lien refusé sous sept jours
+Ajout E23.1-fiche-facture-lien-devis-signe-hors-etablissement
+Un devis signé hors de l'établissement : le lien de paiement ne s'ouvre qu'au huitième jour. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-fiche-facture-lien-devis-signe-hors-etablissement
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture : paiement en ligne en attente
+Ajout E23.1-fiche-facture-paiement-en-attente
+Le bouton « Lien de paiement », le bandeau d'attente et la section « Paiement en ligne » de la fiche d'une facture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-fiche-facture-paiement-en-attente
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture : payée en ligne
+Ajout E23.1-fiche-facture-paiement-en-ligne-recu
+Une facture soldée par un paiement en ligne : la ligne « Paiement en ligne » sans « Contre-passer » et le lien fermé « Payé ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-fiche-facture-paiement-en-ligne-recu
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture : remboursement à noter
+Ajout E23.1-fiche-facture-remboursement-a-noter
+Le remboursement signalé par Stripe : la ligne « à noter », « Noter le remboursement » et l'alerte sans avoir. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-fiche-facture-remboursement-a-noter
+Clair · 1280 px
+Clair · 390 px
+Lien de paiement refusé : compte non branché
+Ajout E23.1-lien-de-paiement-refus-compte-non-branche
+Le refus du serveur « Branchez d'abord le compte de paiement en ligne de l'établissement. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-lien-de-paiement-refus-compte-non-branche
+Clair · 1280 px
+Clair · 390 px
+Lien de paiement refusé : devis
+Ajout E23.1-lien-de-paiement-refus-devis
+Le refus du serveur « Un devis ne se paie pas en ligne : transformez-le en facture. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-lien-de-paiement-refus-devis
+Clair · 1280 px
+Clair · 390 px
+Lien de paiement refusé : facture soldée
+Ajout E23.1-lien-de-paiement-refus-rien-a-payer
+Le refus du serveur « Cette facture n'a plus rien à payer. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.1-lien-de-paiement-refus-rien-a-payer
+Clair · 1280 px
+Clair · 390 px
+E23.2 · N7.3 · modèles d'e-mail « Envoi d'une facture » et « Relance » : Le bloc « Payer en ligne » de l'e-mail.
+E-mail : envoi d'une facture avec « Payer en ligne »
+Ajout E23.2-modele-envoi-payer-en-ligne
+Le bloc « Payer en ligne » dans l'aperçu du modèle « Envoi d'une facture ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.2-modele-envoi-payer-en-ligne
+Clair · 1280 px
+Clair · 390 px
+E-mail : relance avec « Payer en ligne »
+Ajout E23.2-modele-relance-payer-en-ligne
+Le bloc « Payer en ligne » dans l'aperçu du modèle « Relance ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.2-modele-relance-payer-en-ligne
+Clair · 1280 px
+Clair · 390 px
+E23.3 · Fenêtres « Envoyer par e-mail » et « Relancer » : La case « Joindre le lien de paiement en ligne ».
+Envoyer par e-mail : joindre le lien de paiement
+Ajout E23.3-facture-envoyer-par-e-mail-lien
+La case « Joindre le lien de paiement en ligne » dans la fenêtre d'envoi d'une facture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.3-facture-envoyer-par-e-mail-lien
+Clair · 1280 px
+Clair · 390 px
+Relancer : joindre le lien de paiement
+Ajout E23.3-facture-relancer-lien
+La case « Joindre le lien de paiement en ligne » dans la fenêtre « Relancer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.3-facture-relancer-lien
+Clair · 1280 px
+Clair · 390 px
+Fiche de la facture · après la relance · PILIQI
+Nouveau N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance
+Fiche de la facture après la relance : la facture FAC-MTR-2027-000391 après « Relancer » : confirmation et ligne dans « Envois » (integrations-et-paiement-en-ligne.md l. 34). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E23.6 · Menu d'un établissement : L'entrée « Paiement en ligne » du groupe « Paramètres ».
+Menu d'un établissement : « Paiement en ligne »
+Ajout E23.6-menu-etablissement-paiement-en-ligne
+L'entrée « Paiement en ligne » du groupe « Paramètres », après « Relances », pour le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.6-menu-etablissement-paiement-en-ligne
+Clair · 1280 px
+Clair · 390 px
+E23.7 · « Banque » de la société et « Affecter une opération » : Les versements de Stripe à affecter et les paiements pas encore versés.
+Affecter une opération : frais en attente
+Ajout E23.7-affecter-versement-du-prestataire-attente
+Les frais de Stripe mis en attente en 4711, motif « Frais de Stripe, facture attendue ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.7-affecter-versement-du-prestataire-attente
+Clair · 1280 px
+Clair · 390 px
+Banque de la société · versement de Stripe affecté · PILIQI
+Nouveau N23.7-banque-societe-apres-affectation-versement-strip
+Banque de la société après l'affectation d'un versement de Stripe : l'opération du versement VERS-7Q2F-1202 passée « Affectée », avec « Contre-passer l'affectation » dans ses gestes (integrations-et-paiement-en-ligne.md l. 48). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Affecter une opération : frais vers la charge de Stripe
+Ajout E23.7-affecter-versement-du-prestataire-charge
+Les parts remplies d'un versement de Stripe, les frais vers la charge saisie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.7-affecter-versement-du-prestataire-charge
+Clair · 1280 px
+Clair · 390 px
+Affecter une opération : versement de Stripe
+Ajout E23.7-affecter-versement-du-prestataire-choix
+La part « Versement de Stripe » et la proposition « même montant ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.7-affecter-versement-du-prestataire-choix
+Clair · 1280 px
+Clair · 390 px
+Banque : versements de Stripe
+Ajout E23.7-banque-versements-du-prestataire
+Les versements de Stripe à affecter et les paiements en ligne pas encore versés, dans « Banque ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.7-banque-versements-du-prestataire
+Clair · 1280 px
+Clair · 390 px
+E23.8 · Fenêtre « Rembourser » : La bulle du mode « Paiement en ligne » et la fenêtre préremplie par la note du remboursement.
+Rembourser : mode « Paiement en ligne »
+Ajout E23.8-rembourser-paiement-en-ligne
+La bulle qui dit où se fait le remboursement d'un paiement en ligne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.8-rembourser-paiement-en-ligne
+Clair · 1280 px
+Clair · 390 px
+Rembourser : prérempli depuis la facture
+Ajout E23.8-rembourser-prerempli-depuis-la-facture
+La fenêtre « Rembourser » préremplie par la note du remboursement signalé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.8-rembourser-prerempli-depuis-la-facture
+Clair · 1280 px
+Clair · 390 px
+E23.9 · Tableaux de bord : « À faire » : Contestation, remboursement à noter, trop-perçu, compte à reconnecter, versements à affecter.
+« À faire » de l'établissement : propriétaire
+Ajout E23.9-a-faire-etablissement-proprietaire
+Les entrées du paiement en ligne dans l'« À faire » de l'établissement, vues par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.9-a-faire-etablissement-proprietaire
+Clair · 1280 px
+Clair · 390 px
+« À faire » de l'établissement : responsable
+Ajout E23.9-a-faire-etablissement-responsable
+Les entrées du paiement en ligne dans l'« À faire » de l'établissement, vues par le responsable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.9-a-faire-etablissement-responsable
+Clair · 1280 px
+Clair · 390 px
+« À faire » de la société : paiement en ligne
+Ajout E23.9-a-faire-societe
+Les entrées du paiement en ligne dans l'« À faire » de la société : versements à affecter, notifications, établissement fermé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.9-a-faire-societe
+Clair · 1280 px
+Clair · 390 px
+E23.10 · Menu de la société : L'entrée « Intégrations ».
+Menu de la société : « Intégrations »
+Ajout E23.10-menu-societe-integrations
+L'entrée « Intégrations » du menu de l'espace de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.10-menu-societe-integrations
+Clair · 1280 px
+Clair · 390 px
+E23.11 · Journal d'audit de la société : Compte branché, coupé, secret changé, lien créé, lien retiré.
+Journal d'audit : paiement en ligne
+Ajout E23.11-journal-d-audit-paiement-en-ligne
+Les cinq entrées du paiement en ligne dans le journal d'audit de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E23.11-journal-d-audit-paiement-en-ligne
+Clair · 1280 px
+Clair · 390 px
+Corrections proposées
+Écrans déjà dessinés ou de la maquette unique que la partie 23 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu'il est ».
+F23.1 · Liste des paiements et clôture du jour : Le mode « Paiement en ligne » manque au filtre des paiements et à la clôture.
+Clôture du jour : ligne « Paiement en ligne »
+Correction proposée F23.1-cloture-du-jour-paiement-en-ligne
+La ligne « Paiement en ligne » du tableau des encaissements d'une clôture, et le détail des paiements en ligne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F23.1-cloture-du-jour-paiement-en-ligne
+Clair · 1280 px
+Clair · 390 px
+Liste des paiements : filtre « Paiement en ligne »
+Correction proposée F23.1-paiements-liste-filtre-paiement-en-ligne
+Le filtre « Mode » de la liste des paiements sans « Paiement en ligne », corrigé, et les deux lignes de ce mode. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F23.1-paiements-liste-filtre-paiement-en-ligne
+Clair · 1280 px
+Clair · 390 px
+Écrans modernisés
+Écrans de l'espace du cabinet, au style des écrans du cabinet de la partie 18 : marque « Modernisé ». Chaque page se compare à son image « Tel qu'il est ».
+R23.1 · « Ventes et achats » du dossier : Le mode « Paiement en ligne » dans les journaux « Encaissements » et « Clôtures de caisse ».
+Ventes et achats : clôtures avec paiement en ligne
+Modernisé R23.1-ventes-et-achats-clotures-paiement-en-ligne
+La colonne « Paiement en ligne » du journal « Clôtures de caisse » du dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R23.1-ventes-et-achats-clotures-paiement-en-ligne
+Clair · 1280 px
+Clair · 390 px
+Ventes et achats : encaissements en ligne
+Modernisé R23.1-ventes-et-achats-encaissements-paiement-en-ligne
+Le mode « Paiement en ligne » dans le journal « Encaissements » du dossier : filtre, lignes, export. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R23.1-ventes-et-achats-encaissements-paiement-en-ligne
+Clair · 1280 px
+Clair · 390 px
+R23.2 · « Banque » du dossier : Le versement de Stripe proposé à l'affectation, puis affecté.
+Banque du dossier : versement de Stripe à affecter
+Modernisé R23.2-banque-versement-du-prestataire-a-affecter
+Le versement de Stripe proposé à l'affectation dans la banque d'un dossier tenu par le cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R23.2-banque-versement-du-prestataire-a-affecter
+Clair · 1280 px
+Clair · 390 px
+Banque du dossier : versement de Stripe affecté
+Modernisé R23.2-banque-versement-du-prestataire-affecte
+L'opération affectée à un versement de Stripe, avec ses parts, dans la banque d'un dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R23.2-banque-versement-du-prestataire-affecte
+Clair · 1280 px
+Clair · 390 px
+Écrans nouveaux
+Écrans, fenêtres, PDF, pages publiques et e-mails qui n'existent pas encore : marque « Nouvel écran ».
+N23.1 · Page « Paiement en ligne » d'un établissement : Les états du compte, lus sans geste, la vue du responsable, le compte débranché.
+Paiement en ligne : compte à reconnecter
+Nouvel écran N23.1-compte-a-reconnecter
+La carte « Compte chez Stripe » : compte à reconnecter. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : compte connecté
+Nouvel écran N23.1-compte-branche
+La carte « Compte chez Stripe » : compte connecté. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : compte coupé
+Nouvel écran N23.1-compte-coupe
+La carte « Compte chez Stripe » : compte coupé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : compte coupé à la fermeture
+Nouvel écran N23.1-compte-coupe-d-office
+Le compte coupé d'office à la fermeture d'un établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : à compléter chez Stripe
+Nouvel écran N23.1-compte-en-attente-de-verification
+La carte « Compte chez Stripe » : à compléter chez Stripe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : compte en erreur
+Nouvel écran N23.1-compte-en-erreur
+La carte « Compte chez Stripe » : compte en erreur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : compte non connecté
+Nouvel écran N23.1-compte-non-branche
+La carte « Compte chez Stripe » : compte non connecté. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : vue du responsable
+Nouvel écran N23.1-compte-vue-du-responsable
+La page « Paiement en ligne » vue par un responsable, sans bouton. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page introuvable
+Nouvel écran N23.7-page-introuvable
+La page « Page introuvable. » du panneau. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : page non ouverte
+Nouvel écran N23.7-page-non-ouverte-a-votre-compte
+Le refus d'un compte sans accès à la page. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement en ligne : compte débranché
+Nouvel écran N23.1-compte-debranche
+La carte « Compte chez Stripe » : compte coupé le 20/11/2027 puis débranché chez Stripe le 02/12/2027, lu sans geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.8 · Compte Stripe de la société : La page de l'espace de la société, ouverte depuis « Intégrations », non connectée puis connectée, refusée depuis un poste reconnu, et ses fenêtres « Connecter votre compte Stripe » et « Couper le compte de la société ».
+Compte Stripe de la société : non connecté
+Nouvel écran N23.8-compte-de-la-societe-non-branche
+La page « Compte Stripe de la société » de l'espace de la société, ouverte depuis « Intégrations » : l'état d'avant le 22/11/2027, où le compte n'est pas encore connecté. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connecter votre compte Stripe : fenêtre
+Nouvel écran N23.8-fenetre-brancher-le-compte-de-la-societe
+La fenêtre « Connecter votre compte Stripe », ouverte par le propriétaire sur la page du compte non connecté. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Compte Stripe de la société : connecté
+Nouvel écran N23.8-compte-de-la-societe-branche
+La page « Compte Stripe de la société », compte connecté, vue par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Compte Stripe de Créteil · Soleil, coupé · PILIQI
+Nouveau N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m
+Compte Stripe propre de Créteil · Soleil, coupé : la page du compte propre d'un établissement dont le compte est coupé : état « Coupé », date de la coupure, lecture encore permise quinze mois (integrations-et-paiement-en-ligne.md l. 28). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Couper le compte : fenêtre
+Nouvel écran N23.8-fenetre-couper-le-compte-de-la-societe
+La fenêtre « Couper le compte de la société », ouverte par le propriétaire sur la page du compte connecté. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Compte Stripe de la société, coupé · PILIQI
+Nouveau N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre
+Compte Stripe de la société, coupé : la page du compte de la société après « Couper » : état « Coupé », date de la coupure, lecture permise quinze mois (integrations-et-paiement-en-ligne.md l. 28). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Compte Stripe de la société : double authentification
+Nouvel écran N23.8-fenetre-double-authentification
+La fenêtre de double authentification redemandée avant d'aller chez Stripe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Compte Stripe de la société : poste reconnu
+Nouvel écran N23.8-compte-de-la-societe-poste-reconnu
+La page « Compte Stripe de la société » ouverte depuis un poste reconnu : la connexion est refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.9 · Paiement en ligne d'un établissement qui se sert du compte de la société : La page « Paiement en ligne » de Paris 11e · Oberkampf.
+Paiement en ligne : compte de la société
+Nouvel écran N23.9-paiement-en-ligne-compte-de-la-societe
+La page « Paiement en ligne » de Paris 11e · Oberkampf, qui se sert du compte Stripe de la société ; aucun texte ne dit que le compte sert à d'autres établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.10 · « Banque » de la société : Le versement du compte Stripe de la société.
+Banque : versement du compte Stripe de la société
+Nouvel écran N23.10-banque-versement-du-compte-de-la-societe
+« Banque » de la société le 06/12/2027 (état illustratif) : un versement du compte de la société, avec ses paiements établissement par établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.11 · Retour de Stripe : confirmer le compte, compte refusé, connexion qui n'a pas abouti
+Retour de Stripe : confirmer le compte
+Nouvel écran N23.11-confirmer-le-compte-stripe
+La page de confirmation au retour de Stripe, pour le compte de la société, le 22/11/2027 à 10:05 : le nom lu contient la dénomination. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour de Stripe : nom lu différent
+Nouvel écran N23.11-confirmer-le-compte-stripe-nom-different
+La même page quand le nom lu ne contient pas la dénomination : un avertissement rouge qui ne bloque pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour de Stripe : compte refusé
+Nouvel écran N23.11-compte-stripe-refuse
+Un compte refusé : déjà connecté pour une autre société, ou contrôlé par une autre plateforme. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour de Stripe : connexion qui n'a pas abouti
+Nouvel écran N23.11-connexion-n-a-pas-abouti
+Une connexion en échec : state faux, expiré ou déjà servi, refus chez Stripe, ou échange du code en échec. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.12 · Compte Stripe d'un établissement : sa page dans “Intégrations” de l'espace de la société
+Compte Stripe d'un établissement : connecté
+Nouvel écran N23.12-compte-d-un-etablissement
+La page « Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux » de l'espace de la société : le compte propre de l'établissement, connecté, que le propriétaire coupe ici. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fenêtre couper le compte propre d'un établissement · PILIQI
+Nouveau N23.12-fenetre-couper-compte-compte-propre-etablissemen
+Couper le compte propre d'un établissement : la confirmation qui s'ouvre depuis « Couper le compte » de la page du compte propre de Montreuil · Croix-de-Chavaux ; elle ne touche que ses liens, jamais ceux des autres établissements (integrations-et-paiement-en-ligne.md l. 28). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Compte propre de Montreuil, coupé · PILIQI
+Nouveau N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres
+Compte propre de Montreuil, coupé : la page du compte propre après « Couper » : état « Coupé », date de la coupure, lecture permise quinze mois (integrations-et-paiement-en-ligne.md l. 28). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.13 · Contre-passer un paiement en ligne : la fiche d'une facture payée en ligne dont le compte n'est plus connecté, et sa fenêtre
+Contre-passer un paiement en ligne : la fiche
+Nouvel écran N23.13-contre-passer-un-paiement-en-ligne
+La fiche de FAC-MTR-2027-000394 payée en ligne, le compte de l'établissement débranché chez Stripe : « Contre-passer » se montre sur la ligne « Paiement en ligne ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Contre-passer un paiement en ligne : la fenêtre
+Nouvel écran N23.13-contre-passer-un-paiement-en-ligne-fenetre
+La fenêtre « Contre-passer le paiement » : un motif unique, sans vendeur ni caisse. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche de la facture · paiement en ligne contre-passé · PILIQI
+Nouveau N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p
+Fiche de la facture, paiement en ligne contre-passé : la facture après « Contre-passer » sur un paiement en ligne du compte Stripe débranché : restant dû rétabli, ligne « Contre-passation » au motif « Paiement en ligne contesté » (integrations-et-paiement-en-ligne.md l. 46). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.3 · Page publique du lien de paiement : À payer, en attente, payée, réglée autrement, expirée, sept jours, indisponible, introuvable, puis la page de Stripe.
+Page de Stripe
+Nouvel écran N23.3-page-du-prestataire
+La page de Stripe, où le client paie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : à payer
+Nouvel écran N23.3-page-publique-a-payer
+La page publique du lien, facture à payer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Traceurs de Stripe · PILIQI
+Nouveau N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou
+Notice sur les traceurs de Stripe : la mention d'information que lie « En savoir plus sur ces traceurs » : finalité, données lues, noms et durées des traceurs, responsables, droits, liens vers Stripe (donnees-personnelles.md l. 39). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : traceurs refusés
+Nouvel écran N23.3-page-publique-traceurs-refuses
+La page du lien après « Refuser » : rien de Stripe ne se charge, « Payer » reste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : traceurs acceptés
+Nouvel écran N23.3-page-publique-traceurs-acceptes
+La page du lien après « Accepter » : le script de Stripe se charge dans le navigateur, « Payer » reste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : paiement en attente
+Nouvel écran N23.3-page-publique-en-attente
+La page du lien, paiement en attente de confirmation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : lien expiré
+Nouvel écran N23.3-page-publique-expiree
+La page d'un lien expiré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : paiement indisponible
+Nouvel écran N23.3-page-publique-indisponible
+La page du lien quand le paiement en ligne est indisponible. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : lien introuvable
+Nouvel écran N23.3-page-publique-introuvable
+La page « Lien introuvable ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : facture payée
+Nouvel écran N23.3-page-publique-payee
+La page du lien, facture payée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : facture réglée autrement
+Nouvel écran N23.3-page-publique-reglee-autrement
+La page du lien, facture réglée autrement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lien de paiement : devis signé hors de l'établissement
+Nouvel écran N23.3-page-publique-sept-jours
+La page du lien avant le huitième jour d'un devis signé hors de l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.4 · Pages de retour de Stripe : Paiement réussi, en attente, non fait.
+Retour de Stripe : paiement en attente
+Nouvel écran N23.4-retour-en-attente
+Le retour d'un paiement en attente de confirmation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour de Stripe : paiement non fait
+Nouvel écran N23.4-retour-refuse
+Le retour d'un paiement non fait. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour de Stripe : paiement réussi
+Nouvel écran N23.4-retour-reussi
+Le retour après un paiement fait. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N23.5 · Page « Intégrations » de la société : Les cartes du paiement en ligne, de la plateforme agréée et de la banque.
+Intégrations : vue d'un administrateur
+Nouvel écran N23.5-integrations-administrateur
+La page « Intégrations » de la société : paiement en ligne, plateforme agréée, banque. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Intégrations : vue du propriétaire
+Nouvel écran N23.5-integrations-proprietaire
+La page « Intégrations » de la société : paiement en ligne, plateforme agréée, banque. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM23.1 · E-mail : paiement en ligne contesté : Au propriétaire et au responsable.
+E-mail : paiement en ligne contesté
+Nouvel écran EM23.1-email-paiement-en-ligne-conteste
+Le propriétaire et le responsable sont prévenus d'une contestation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM23.2 · E-mail : compte à reconnecter : Au propriétaire.
+E-mail : compte à reconnecter
+Nouvel écran EM23.2-email-compte-a-reconnecter
+Le propriétaire est prévenu que le compte est à reconnecter. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM23.3 · E-mails : alerte de sécurité : Compte connecté, compte coupé, compte débranché.
+E-mail : alerte de sécurité, compte connecté
+Nouvel écran EM23.3-email-alerte-de-securite-branche
+Alerte de sécurité : un compte Stripe est connecté. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : alerte de sécurité, compte coupé
+Nouvel écran EM23.3-email-alerte-de-securite-coupe
+Alerte de sécurité : un compte de paiement en ligne est coupé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : alerte de sécurité, compte débranché
+Nouvel écran EM23.3-email-alerte-de-securite-debranche
+Alerte de sécurité : le compte Stripe de Montreuil · Croix-de-Chavaux est débranché chez Stripe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

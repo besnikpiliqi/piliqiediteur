@@ -1,0 +1,27 @@
+Impôts et taxes
+Annotation de maquette · ne se code pas
+Q10.3 , recommandation appliquée (a) : « Trésorerie » ne montre que ce que PILIQI tient (solde de la banque, espèces des caisses, factures à encaisser, TVA estimée, échéances connues) et « Impôts et taxes » que les échéances notées par la société ou remises par le cabinet lié ; l'impôt sur les sociétés et la CFE passent aux missions du cabinet (règle : comptabilite.md ).
+Ajout · E10.5 · Selon Q10.3 a, « Impôts et taxes » ne montre que les échéances que PILIQI tient (la CA3), que la société note (ici la CFE, avec sa pièce) ou que le cabinet lié remet ; l'estimation de l'impôt sur les sociétés quitte la page, et le quatrième acompte n'a plus qu'un seul montant.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Impôts et taxes
+Les échéances que PILIQI tient.
+Échéances fiscales
+Noter une échéance
+15 déc. CFE 2027 (solde) Échéance notée par la société · avis-cfe-2027.pdf 2 940 € Notée
+20 déc. TVA de novembre (CA3) Vers le 20/12/2027, à la date de votre espace professionnel sur impots.gouv.fr · estimation, déclarée par vous hors de PILIQI puis notée 10 922,73 € À noter
+PILIQI ne montre ici que les échéances qu'il tient : celles que la société note et celles que son cabinet lié remet.

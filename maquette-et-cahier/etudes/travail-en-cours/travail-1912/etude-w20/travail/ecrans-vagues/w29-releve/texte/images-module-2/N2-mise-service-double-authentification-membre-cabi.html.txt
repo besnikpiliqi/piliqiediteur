@@ -1,0 +1,32 @@
+Double authentification · membre du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Mise en service de la double authentification d'un membre du cabinet : fenêtre ouverte par « Activer la double authentification » à la première connexion de L. Garnier : application, QR code, premier code (connexion-et-securite.md l. 34).
+Ajout · tout compte d'un cabinet met la double authentification en service à sa première connexion, sur l'écran de mise en service qui passe avant toute autre page (connexion-et-securite.md l. 34).
+Ajout · la mise en service demande le mot de passe actuel, avec le premier code de l'application (connexion-et-securite.md l. 36).
+Données fixes · la clé et le QR code sont de démonstration : ils ne relient aucun compte.
+P PILIQI Espace du cabinet
+1
+LG L. Garnier Membre du cabinet · Cabinet Exemple
+Votre cabinet exige la double authentification
+Les comptes d'un cabinet d'expertise comptable ouvrent les dossiers de ses clients : la double authentification est obligatoire pour s'y connecter.
+Installez une application d'authentification
+Par exemple FreeOTP, Aegis, Google Authenticator ou Microsoft Authenticator, sur votre téléphone.
+Scannez le QR code de PILIQI
+Vous le verrez à l'étape suivante, avec dix codes de secours à garder.
+Saisissez le code à six chiffres
+Il confirme que l'application est bien réglée.
+Activer la double authentification Me déconnecter
+Mettre en service la double authentification
+Compte L. Garnier
+Installez une application d'authentification
+FreeOTP, Aegis, Google Authenticator, Microsoft Authenticator : toute application de codes à usage unique convient.
+Scannez ce QR code
+Ou saisissez la clé ci-dessous, si votre application ne lit pas le QR code.
+Clé à saisir à la main JBSW Y3DP EHPK 3PXP
+Saisissez le code à six chiffres
+Celui que l'application affiche maintenant : il confirme que le réglage est bon.
+Code à six chiffres
+[CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ]
+Mot de passe actuel
+[CHAMP ••••••••]
+Annuler Activer

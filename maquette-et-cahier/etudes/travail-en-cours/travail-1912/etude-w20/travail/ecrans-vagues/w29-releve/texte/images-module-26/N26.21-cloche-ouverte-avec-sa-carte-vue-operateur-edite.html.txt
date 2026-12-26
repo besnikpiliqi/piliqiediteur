@@ -1,0 +1,53 @@
+Cloche ouverte avec sa carte · Opérateur A · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Cloche ouverte avec sa carte, vue par Opérateur A, administrateur de l'éditeur : une notification arrivée pendant que la page est ouverte glisse en carte, en haut à droite, sous la barre du haut (ecrans.md l. 48).
+Ajout · la carte porte l'icône, le titre, le texte, le bouton « Voir », une croix et la barre du temps qui reste ; elle reste 8 secondes et n'écrit rien sur la notification (ecrans.md l. 48).
+Ajout · le titre et le texte sont ceux d'une notification que la cloche de ce compte lui montre : « Ouverture demandée » (administration-de-l-editeur.md l. 41).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 1
+Ouvertures 1
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Tableau de bord
+Espace de l'éditeur · 03/12/2027
+À traiter
+Ouvrir « À traiter »
+2 Codes saisis courriers recommandés
+1 Pièces à examiner dépôts de pièces
+1 Oppositions se terminent dans 24 heures
+3 Gestes à approuver préparés par un autre opérateur
+2 Demandes transmises demandes de personnes
+1 Ouvertures demandées à prendre sous 7 jours
+Alertes
+Chaque alerte nomme la société ; le lien passe par son uuid.
+Ticket Z non signé SARL Atelier Nord · 3f6b36bb-1b31-43da… · journée du 02/12/2027
+À voir Ouvrir la société
+Écart de la vérification de la nuit SAS Maison Ferrand · 3f6b17cc-1b30-43d9… · un établissement relu au répertoire Sirene
+À voir Ouvrir la société
+Connexion inhabituelle Opérateur B · adresse IP 198.51.100.24 nouvelle de la liste · 03/12/2027 08:41
+À voir Ouvrir le journal
+Aujourd'hui
+Ouvrir les statistiques
+1 482 Tickets hier, 02/12/2027
+214 Factures hier
+moins de 10 Avoirs hier
+41 Sociétés validées dont 3 cabinets
+Des comptes, sans montant ni société ; sous dix, « moins de 10 ».
+Ouverture demandée
+Le propriétaire d'une société demande une ouverture : à prendre sous 7 jours.
+Voir
+il y a 1 min

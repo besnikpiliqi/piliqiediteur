@@ -1,0 +1,95 @@
+État du stock à une date · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Correction proposée · Fenêtre « État du stock à une date » de l'expert-comptable déclaré de la société (partie 14), refaite comme celle du cabinet. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · le tableau par famille et origine, en « valeur d'achat », devient l'état de l'établissement : référence, nom du produit, quantité, coût moyen, valeur HT, dernière vente, total (isolation-cabinets.md l. 26 ; achats-et-stock.md l. 87).
+Retiré · la ligne « Objets du dépôt-vente » : un objet en dépôt n'entre pas dans l'état du stock (achats-et-stock.md l. 84) ; et rien qui montre le fournisseur, le prix de vente ni un numéro de série : l'expert-comptable déclaré lit le même stock avec les mêmes exclusions que le cabinet (isolation-espace-de-la-societe.md l. 41 ; isolation-cabinets.md l. 26).
+Ajout · la phrase « Dernier inventaire complet le 20/01/2027 ; 12 produits comptés depuis. », la case « Regrouper par catégorie » et le bouton « Voir les fiches de comptage et de casse de l'exercice » : la liste en lecture seule des fiches validées (isolation-cabinets.md l. 26).
+Ajout · aucun bouton de comptage, de casse, de transfert, de catégorie, d'unité ni d'import : un expert-comptable déclaré ne saisit rien dans un établissement.
+F19.7 · même défaut que pour le cabinet : l'écran regroupait par famille et origine, en valeur d'achat, et comptait les objets en dépôt.
+M19.27 · ce que lit l'expert-comptable : l'état du stock et les fiches validées ; jamais un brouillon, ni le fournisseur, ni le prix de vente, ni un numéro de série.
+Données fixes · les quantités sont illustratives (celles de la fenêtre du cabinet) ; le total de 4 535,20 € est la somme des lignes.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · mois par mois
+Journaux
+Mois par mois
+Suivi des pièces
+Voir l'état du stock à une date
+État du stock à une date
+À la date du [CHAMP 03/12/2027]
+Établissement
+Nantes · Talensac
+Référence Produit Quantité Coût moyen Valeur HT Dernière vente
+CAB-USBC1
+Câble USB-C 1 m
+112
+5,4800 €
+613,76 €
+02/12/2027
+CHG-USBC20
+Chargeur USB-C 20 W
+48
+12,8700 €
+617,76 €
+03/12/2027
+COQ-IP15
+Coque silicone iPhone 15
+64
+8,6200 €
+551,68 €
+01/12/2027
+VTR-IP15
+Verre trempé iPhone 15
+140
+7,2000 €
+1 008,00 €
+03/12/2027
+SMS-A15
+Smartphone Galaxy A15 128 Go
+12
+99,5000 €
+1 194,00 €
+29/11/2027
+LYG-0112
+iPhone 12 · 128 Go · graphite · Grade B
+1
+230,0000 €
+230,00 €
+—
+LYG-0113
+Pixel 7 · 128 Go · bleu · Grade A
+1
+170,0000 €
+170,00 €
+—
+LYG-0114
+iPad 9e génération · 64 Go · violet · Grade B
+1
+150,0000 €
+150,00 €
+—
+Total de l'établissement
+379
+4 535,20 €
+Dernier inventaire complet le 20/01/2027 ; 12 produits comptés depuis. Les objets d'occasion comptent à leur prix d'achat, sans nom de vendeur ni de déposant, sans numéro de série : un nom ne se lit qu'avec sa pièce.
+[CASE] Regrouper par catégorie
+Fermer
+Voir les fiches de comptage et de casse de l'exercice
+Télécharger en XLSX
+Télécharger en CSV

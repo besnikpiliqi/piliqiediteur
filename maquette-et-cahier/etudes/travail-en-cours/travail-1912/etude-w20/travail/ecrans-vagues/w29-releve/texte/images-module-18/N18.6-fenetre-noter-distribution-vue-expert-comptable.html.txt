@@ -1,0 +1,79 @@
+Noter une distribution · expert-comptable déclaré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Noter une distribution : la fenêtre qui s'ouvre depuis « Noter une distribution » de « Associés et dividendes », vue par Jean P., expert-comptable déclaré, sous le partage « juridique » : montant, date de mise en paiement et part de chaque associé (missions-du-cabinet.md l. 37).
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · le montant de chaque associé est proposé au prorata de ses titres ; le changer demande un motif (missions-du-cabinet.md l. 37).
+Ajout · « Mise en paiement avant le 30/09/2028 (neuf mois après la clôture). » : une date au-delà se refuse sans décision de justice jointe (missions-du-cabinet.md l. 37).
+Ajout · l'avertissement du travailleur indépendant, pour J. Masson (missions-du-cabinet.md l. 41).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SARL au capital de 8 000 €
+Associés J. Masson (100 %)
+Dirigeant J. Masson, gérant
+Comptes courants d'associés 9 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 22 900 € affecté en réserves
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Réglages juridiques
+Associé unique Oui
+L'associé unique est le seul dirigeant Oui
+Délai d'approbation des statuts (autre SAS) non saisi · « six mois, à vérifier dans vos statuts »
+Consultation écrite ou acte signé prévu par les statuts Non
+Seuls le propriétaire et, sous le partage « juridique », le cabinet écrivent ces réglages.
+Modifier les réglages
+Distribution
+Pour J. Masson
+Pour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+Dépôt des comptes signés avant le 30/06/2028 : il vaut approbation.
+Mise en paiement avant le 30/09/2028 (neuf mois après la clôture).
+PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux : la société les déclare sur la 2777 et les paie au plus tard le 15 du mois qui suit le paiement.
+Noter une distribution
+Décisions des associés
+Décision
+Date
+Déposée
+Approbation des comptes 2026 · bénéfice de 22 900 € affecté en réserves
+28/06/2027
+le 29/06/2027 par Jean P., expert-comptable déclaré
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Déposer une décision signée
+Noter une distribution
+Noter une distribution
+Troc Multimédia · décision du 03/12/2027
+Mise en paiement avant le 30/09/2028 (neuf mois après la clôture).
+Montant total des dividendes (€)
+[CHAMP 10 000,00]
+Date de mise en paiement
+[CHAMP 03/12/2027]
+Au plus tard neuf mois après la clôture ; au-delà, une décision de justice jointe.
+J. Masson · 100 % · proposé 10 000,00 €
+[CHAMP 10 000,00]
+Changer le montant demande un motif.
+Motif d'un montant changé (facultatif)
+[CHAMP ]
+Obligatoire si un montant diffère du prorata.
+Pour J. Masson
+Pour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+Annuler Noter la distribution

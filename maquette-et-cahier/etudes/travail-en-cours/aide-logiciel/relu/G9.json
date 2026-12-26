@@ -1,0 +1,1162 @@
+[
+ {
+  "id": "ajouter-charge-etablissement",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Comment ajouter une charge de mon établissement ?",
+  "r": [
+   "Passez par « Charges de l’établissement ». La page s’ouvre au responsable qui a l’autorisation « Ajouter des charges » ; la société doit avoir la fonction « Charges »."
+  ],
+  "pas": [
+   "Appuyez sur « Ajouter une charge ».",
+   "Joignez la pièce (facture ou ticket), obligatoire pour que la charge soit validée.",
+   "Choisissez le type de charge, le fournisseur et la date de la pièce.",
+   "Recopiez les montants, une ligne par taux de TVA.",
+   "Appuyez sur « Enregistrer (à valider par le comptable) »."
+  ],
+  "mots": [
+   "dépense",
+   "loyer",
+   "électricité",
+   "saisir",
+   "facture de frais"
+  ],
+  "gestes": [
+   "Enregistrer (à valider par le comptable)"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "ECR98",
+   "CEQ57",
+   "CHT29",
+   "CHT37",
+   "CHT44",
+   "CHT94"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "deposer-note-frais",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Comment déposer une note de frais ?",
+  "r": [
+   "Ouvrez « Mes notes de frais ». Il vous faut l’autorisation « Déposer mes notes de frais », et la société doit avoir la fonction « Charges ». Vous n’y voyez que vos propres notes."
+  ],
+  "pas": [
+   "Appuyez sur « Déposer une note de frais ».",
+   "Joignez la photo ou le PDF du ticket (dix fichiers au plus, 10 Mo chacun).",
+   "Complétez les informations demandées.",
+   "Appuyez sur « Déposer la note »."
+  ],
+  "mots": [
+   "remboursement",
+   "reçu",
+   "repas",
+   "parking",
+   "justificatif"
+  ],
+  "gestes": [
+   "Déposer la note"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT22",
+   "CHT30",
+   "CHT44",
+   "CHT94",
+   "ECR98"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-trajet-vehicule",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Comment me faire rembourser un trajet fait avec mon véhicule ?",
+  "r": [
+   "Enregistrez d’abord votre véhicule dans « Votre profil » (menu de votre compte), sous « Mes véhicules ». Le montant se calcule à la validation, au barème kilométrique. La société doit avoir la fonction « Charges »."
+  ],
+  "pas": [
+   "Dans « Mes notes de frais », appuyez sur « Ajouter un trajet ».",
+   "Indiquez le véhicule, la date, le départ, l’arrivée et le motif.",
+   "Saisissez les kilomètres du trajet entier, retour compris.",
+   "Au premier trajet de l’année, ajoutez les kilomètres déjà remboursés hors de PILIQI.",
+   "Appuyez sur « Déposer le trajet »."
+  ],
+  "mots": [
+   "indemnité",
+   "voiture",
+   "déplacement",
+   "moto",
+   "essence"
+  ],
+  "gestes": [
+   "Déposer le trajet"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT50",
+   "CHT51",
+   "CHT52",
+   "CHT53",
+   "CHT94"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suivre-note-frais",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Où en est ma note de frais ?",
+  "r": [
+   "Ouvrez « Mes notes de frais » : la liste « Mes notes » montre ce que vous avez déposé. Une note à corriger porte « Renvoyée ».",
+   "Votre comptable, ou le propriétaire de la société quand aucun comptable ne valide les charges, contrôle vos notes. Vous n’y voyez ni la validation ni la TVA. Pour savoir où en est le remboursement, demandez au propriétaire."
+  ],
+  "pas": [],
+  "mots": [
+   "suivi",
+   "remboursée",
+   "payée",
+   "statut",
+   "délai"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT22",
+   "CHT45",
+   "CHT94"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "remplacer-piece-note",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Comment remplacer la photo ou le fichier d’une note de frais ?",
+  "r": [
+   "Sur une note « Renvoyée », le bouton « Remplacer la pièce » permet d’envoyer un nouveau fichier, avant la validation. L’ancien reste gardé, marqué comme remplacé."
+  ],
+  "pas": [
+   "Ouvrez « Mes notes de frais ».",
+   "Sur la note, appuyez sur « Remplacer la pièce ».",
+   "Choisissez la nouvelle photo ou le PDF, puis confirmez."
+  ],
+  "mots": [
+   "illisible",
+   "floue",
+   "mauvaise",
+   "ticket",
+   "changer"
+  ],
+  "gestes": [
+   "Remplacer la pièce"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT30",
+   "CHT45"
+  ],
+  "doute": "Les écrans ne montrent le bouton que sur une note renvoyée ; la règle permet de remplacer avant la validation."
+ },
+ {
+  "id": "charge-a-valider-etablissement",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Ma charge est « à valider » : que se passe-t-il ?",
+  "r": [
+   "Elle attend le contrôle du comptable, ou du propriétaire quand aucun comptable ne valide les charges. Sa TVA ne compte qu’en estimation. Validée, elle ne change plus ; sinon elle vous revient « Renvoyée au client », avec un mot.",
+   "Une charge « Pièce sans chiffres » se complète par « Écrire les chiffres », puis « Enregistrer les chiffres » : elle passe « à valider »."
+  ],
+  "pas": [],
+  "mots": [
+   "attente",
+   "validation",
+   "montants manquants",
+   "refusée",
+   "orange"
+  ],
+  "gestes": [
+   "Enregistrer les chiffres"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT17",
+   "CHT37",
+   "CHT44",
+   "CHT45",
+   "CHT46",
+   "CHT85"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "corriger-supprimer-charge-etablissement",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Comment corriger ou supprimer une charge ?",
+  "r": [
+   "Tant qu’une charge n’est pas validée, la personne qui l’a déposée peut la supprimer, avec ses fichiers. Une charge « Renvoyée au client » se corrige et redevient « à valider ».",
+   "Une charge validée ne se modifie et ne se supprime jamais. Seul celui qui valide les charges la corrige, par « Corriger » et avec un motif : demandez-le au propriétaire de la société."
+  ],
+  "pas": [
+   "Sur la charge non validée, appuyez sur « Supprimer ».",
+   "Confirmez par « Supprimer la charge »."
+  ],
+  "mots": [
+   "erreur",
+   "annuler",
+   "effacer",
+   "montant faux",
+   "doublon"
+  ],
+  "gestes": [
+   "Supprimer",
+   "Supprimer la charge",
+   "Corriger"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "CHT45",
+   "CHT46",
+   "CHT18"
+  ],
+  "doute": "Des écrans du panneau d’un établissement montrent « Corriger », que la règle réserve à qui valide."
+ },
+ {
+  "id": "charge-refusee-etablissement",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Pourquoi ne puis-je pas ajouter de charge ?",
+  "r": [
+   "Vérifiez que vous avez l’autorisation « Ajouter des charges », que seul le propriétaire coche, et que la société a la fonction « Charges ». Un vendeur, lui, dépose seulement ses notes de frais, dans « Mes notes de frais ».",
+   "Un établissement fermé, ou une société suspendue, ne fait plus que consulter ses charges. Une seconde charge du même fournisseur avec le même numéro est refusée. En cas de doute, demandez au propriétaire de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "bouton absent",
+   "bloqué",
+   "impossible",
+   "menu",
+   "lecture seule"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CEQ57",
+   "CHT22",
+   "CHT94",
+   "CHT15",
+   "CHT49",
+   "CHT41"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-piece-refusee",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Pourquoi mon fichier est-il refusé ?",
+  "r": [
+   "PILIQI accepte un PDF, un JPEG, un PNG ou une photo d’iPhone, de 10 Mo au plus, dix fichiers au plus.",
+   "Un PDF qui contient par exemple un programme ou un formulaire qui s’envoie est refusé : suivez le message pour obtenir une copie propre. « Cette pièce est déjà déposée. » signale un fichier déjà utilisé."
+  ],
+  "pas": [],
+  "mots": [
+   "image",
+   "trop lourd",
+   "document",
+   "pièce jointe",
+   "HEIC"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT29",
+   "CHT30",
+   "EAF94",
+   "PLD16",
+   "PLD17"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-enregistrer-mon-vehicule",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Comment enregistrer mon véhicule personnel ?",
+  "r": [
+   "Il se note dans votre profil, avec sa carte grise, exigée pour valider un trajet. Il ne doit être ni acheté ni loué par la société."
+  ],
+  "pas": [
+   "Dans le menu de votre compte, ouvrez « Votre profil », puis « Mes véhicules ».",
+   "Appuyez sur « Ajouter un véhicule ».",
+   "Indiquez le type, la puissance et l’immatriculation, puis joignez la carte grise.",
+   "Appuyez sur « Ajouter le véhicule »."
+  ],
+  "mots": [
+   "voiture",
+   "scooter",
+   "moto",
+   "immatriculer",
+   "indemnités"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT51",
+   "CHT94"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-telecharger-etat-charges",
+  "partie": "etablissement/charges-de-l-etablissement",
+  "q": "Comment télécharger la liste des charges ?",
+  "r": [
+   "Le bouton « Télécharger », à droite des filtres de « Charges de l’établissement », donne l’état des charges en PDF ou en Excel. Il reprend les filtres choisis et seulement les charges que vous voyez. C’est un document de travail, pas une déclaration de TVA."
+  ],
+  "pas": [],
+  "mots": [
+   "export",
+   "tableau",
+   "imprimer",
+   "récapitulatif",
+   "comptable"
+  ],
+  "gestes": [],
+  "fonction": "Charges",
+  "regles": [
+   "CHT89",
+   "CHT90",
+   "CHT93"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-fournisseur-etablissement",
+  "partie": "etablissement/fournisseurs-etablissement",
+  "q": "Comment ajouter un fournisseur ?",
+  "r": [
+   "Il vous faut l’autorisation « Fournisseurs : créer ». Un fournisseur établi en France exige son SIREN ; ailleurs, son n° de TVA ou un autre identifiant."
+  ],
+  "pas": [
+   "Ouvrez « Fournisseurs ».",
+   "Appuyez sur « Nouveau fournisseur ».",
+   "Saisissez le nom, le pays, l’identifiant et les coordonnées.",
+   "Appuyez sur « Créer »."
+  ],
+  "mots": [
+   "nouvelle fiche",
+   "nouveau partenaire",
+   "grossiste",
+   "achat",
+   "société"
+  ],
+  "gestes": [
+   "Créer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT85",
+   "CAT88",
+   "CAT92"
+  ],
+  "doute": "L’écran des autorisations montre aussi une case « Créer » pour les fournisseurs, absente des règles."
+ },
+ {
+  "id": "modifier-fournisseur-etablissement",
+  "partie": "etablissement/fournisseurs-etablissement",
+  "q": "Comment modifier la fiche d’un fournisseur ?",
+  "r": [
+   "Ouvrez la fiche puis modifiez-la. Il vous faut les autorisations « Fournisseurs : voir » et « Fournisseurs : modifier »."
+  ],
+  "pas": [
+   "Ouvrez « Fournisseurs », puis la fiche.",
+   "Appuyez sur « Modifier ».",
+   "Corrigez l’adresse, le contact ou les autres informations.",
+   "Appuyez sur « Enregistrer »."
+  ],
+  "mots": [
+   "changer",
+   "coordonnées",
+   "téléphone",
+   "mail",
+   "mise à jour"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT85",
+   "CAT86",
+   "CAT88",
+   "CAT100"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "siret-refuse-fournisseur",
+  "partie": "etablissement/fournisseurs-etablissement",
+  "q": "Pourquoi PILIQI refuse-t-il le SIREN ou le SIRET d’un fournisseur ?",
+  "r": [
+   "Pour un fournisseur établi en France, le SIREN (9 chiffres) est exigé. Le SIRET (14 chiffres) est facultatif et doit commencer par ce SIREN.",
+   "Un SIRET déjà pris veut dire qu’une fiche existe, peut-être archivée : demandez au propriétaire de la société de la restaurer. Le SIREN de votre propre entreprise est aussi refusé. Hors de France ou à Monaco, ne saisissez pas de SIREN."
+  ],
+  "pas": [],
+  "mots": [
+   "numéro",
+   "erreur",
+   "déjà utilisé",
+   "identifiant",
+   "étranger"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT91",
+   "CAT92",
+   "CAT93",
+   "CAT21"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "achats-chez-fournisseur",
+  "partie": "etablissement/fournisseurs-etablissement",
+  "q": "Où voir ce que j’ai acheté à un fournisseur ?",
+  "r": [
+   "Ouvrez « Fournisseurs » : la liste montre les achats de l’année et la « Dernière facture ». Sur la fiche, la partie « Factures d’achat » reprend les achats de votre établissement chez ce fournisseur, et « Afficher » ouvre une facture. Les avoirs s’y retrouvent aussi."
+  ],
+  "pas": [],
+  "mots": [
+   "historique",
+   "total",
+   "montant",
+   "factures reçues",
+   "dépenses"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT96"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "archiver-fournisseur-etablissement",
+  "partie": "etablissement/fournisseurs-etablissement",
+  "q": "Je ne travaille plus avec un fournisseur : que faire de sa fiche ?",
+  "r": [
+   "Demandez au propriétaire de la société de l’archiver : cela ne se fait pas depuis votre établissement, et une fiche ne se supprime jamais. Une fois archivée, elle n’est plus proposée sur un nouvel achat ni montrée dans votre liste. La société peut la restaurer."
+  ],
+  "pas": [],
+  "mots": [
+   "supprimer",
+   "retirer",
+   "ancien",
+   "inactif",
+   "masquer"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT85",
+   "CAT88",
+   "CAT89",
+   "CAT90",
+   "CAT31"
+  ],
+  "doute": "Un écran de la fiche dans l’établissement montre « Archiver », que les règles interdisent."
+ },
+ {
+  "id": "plus-bouton-fournisseur-absent",
+  "partie": "etablissement/fournisseurs-etablissement",
+  "q": "Pourquoi n’ai-je pas le bouton « Nouveau fournisseur » ?",
+  "r": [
+   "Ce bouton demande l’autorisation « Fournisseurs : créer ». Sans elle, vous lisez les fiches sans pouvoir en créer. La page « Fournisseurs » elle-même n’existe que dans un établissement qui a l’activité « Revente d’articles »."
+  ],
+  "pas": [],
+  "mots": [
+   "ajouter",
+   "grisé",
+   "invisible",
+   "droit",
+   "menu"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT88",
+   "ECR80",
+   "ECR101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-rib-fournisseur",
+  "partie": "etablissement/fournisseurs-etablissement",
+  "q": "Où enregistrer le RIB d’un fournisseur ?",
+  "r": [
+   "Cela ne se fait pas depuis votre établissement : le compte bancaire et les documents d’un fournisseur ne s’y lisent pas et ne s’y saisissent pas. Demandez-le au propriétaire de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "IBAN",
+   "virement",
+   "attestation",
+   "banque",
+   "paiement"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT102"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-coordonnees",
+  "partie": "etablissement/coordonnees",
+  "q": "Comment changer le téléphone ou l’e-mail de l’établissement ?",
+  "r": [
+   "Cela se fait dans « Coordonnées ». Un responsable peut le faire d’office ; tout autre compte a besoin de l’autorisation « Paramètres de l’établissement »."
+  ],
+  "pas": [
+   "Ouvrez « Coordonnées ».",
+   "Corrigez « Adresse e-mail » ou « Téléphone ».",
+   "Appuyez sur « Enregistrer »."
+  ],
+  "mots": [
+   "modifier",
+   "numéro",
+   "contact",
+   "courriel",
+   "mise à jour"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CEQ50",
+   "SOC96"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ou-coordonnees-imprimees",
+  "partie": "etablissement/coordonnees",
+  "q": "Où ces coordonnées s’impriment-elles ?",
+  "r": [
+   "Elles figurent en tête des devis, des factures et des avoirs de l’établissement, et dans ses e-mails aux clients. Vérifiez-les avant d’émettre : un document déjà émis ne se modifie pas."
+  ],
+  "pas": [],
+  "mots": [
+   "en-tête",
+   "PDF",
+   "papier",
+   "affichage"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DOC62",
+   "DPE29"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "coordonnees-grisees",
+  "partie": "etablissement/coordonnees",
+  "q": "Pourquoi ne puis-je pas tout changer sur cette page ?",
+  "r": [
+   "Le nom, l’adresse et le SIRET de l’établissement se lisent ici sans se changer : l’adresse et le SIRET viennent du répertoire Sirene, la liste officielle des entreprises. S’ils sont faux ou ont changé, par exemple après un déménagement, demandez au propriétaire de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "grisé",
+   "bloqué",
+   "raison sociale",
+   "lecture seule"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "SOC46",
+   "SOC105",
+   "SOC96"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-references-fournisseurs",
+  "partie": "etablissement/coordonnees",
+  "q": "À quoi servent les références de mes fournisseurs ?",
+  "r": [
+   "Le champ « Références que vos fournisseurs vous donnent » garde vos numéros de client chez eux. PILIQI s’en sert pour reconnaître les factures électroniques qu’ils vous envoient."
+  ],
+  "pas": [
+   "Ouvrez « Coordonnées ».",
+   "Tapez une référence dans le champ, puis appuyez sur Entrée.",
+   "Appuyez sur « Enregistrer »."
+  ],
+  "mots": [
+   "numéro client",
+   "facture électronique",
+   "acheteur",
+   "code client"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ISS25",
+   "SOC96"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-demande-ses-donnees",
+  "partie": "etablissement/donnees-personnelles-etablissement",
+  "q": "Un client demande à voir ou à effacer ses données : que faire ?",
+  "r": [
+   "Faites noter sa demande sans attendre : il faut répondre dans le mois qui suit sa réception. PILIQI suit l’échéance, mais ne répond pas à votre place.",
+   "Seuls le propriétaire et le responsable de l’établissement notent une demande depuis la fiche du client. Si vous êtes vendeur, prévenez votre responsable. La société envoie ensuite la réponse."
+  ],
+  "pas": [],
+  "mots": [
+   "RGPD",
+   "vie privée",
+   "droit d’accès",
+   "suppression",
+   "informations"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DPE17",
+   "DPE18",
+   "DPE21",
+   "DPE24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "noter-demande-client",
+  "partie": "etablissement/donnees-personnelles-etablissement",
+  "q": "Comment noter la demande d’un client ?",
+  "r": [
+   "Le propriétaire ou le responsable de l’établissement le fait depuis la fiche du client. La demande apparaît ensuite dans « Données personnelles »."
+  ],
+  "pas": [
+   "Ouvrez « Clients », puis la fiche du client.",
+   "Appuyez sur « Noter une demande ».",
+   "Choisissez ce qu’il demande, la date de réception et le canal (e-mail, courrier, comptoir…).",
+   "Appuyez sur « Noter la demande »."
+  ],
+  "mots": [
+   "RGPD",
+   "accès",
+   "effacement",
+   "rectification",
+   "enregistrer"
+  ],
+  "gestes": [
+   "Noter la demande"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE18",
+   "DPE20",
+   "DPE21"
+  ],
+  "doute": "La page « Données personnelles » renvoie au menu « ⋯ » de la fiche, alors que la fiche montre directement « Noter une demande »."
+ },
+ {
+  "id": "plus-effacement-factures-gardees",
+  "partie": "etablissement/donnees-personnelles-etablissement",
+  "q": "Si un client demande l’effacement, ses factures disparaissent-elles ?",
+  "r": [
+   "Non. La loi oblige à garder les documents, et un document émis ne change jamais. Seule sa fiche peut être anonymisée, c’est-à-dire vidée de son nom et de ses coordonnées. C’est refusé tant qu’il a une facture due, un devis sans réponse ou un brouillon."
+  ],
+  "pas": [],
+  "mots": [
+   "supprimer",
+   "droit à l’oubli",
+   "anonymiser",
+   "RGPD",
+   "historique"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DPE29",
+   "DPE30",
+   "DPE31",
+   "CAT34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "voir-caisses-societe",
+  "partie": "societe/les-caisses-de-la-societe",
+  "q": "Où voir les caisses de mes établissements ?",
+  "r": [
+   "Ouvrez « Les caisses ». Pour chaque établissement, la page montre la journée en cours, les caisses encore ouvertes, les relevés fermés et la dernière clôture du jour. Un administrateur n’y voit que les établissements où il voit les relevés de toute l’équipe."
+  ],
+  "pas": [
+   "Choisissez un jour sous « Relevés du » pour revenir en arrière.",
+   "Appuyez sur « Ouvrir dans l’établissement » pour le détail."
+  ],
+  "mots": [
+   "encaissements",
+   "recette",
+   "boutiques",
+   "surveiller"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC85",
+   "CAC36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ticket-z-manquant",
+  "partie": "societe/les-caisses-de-la-societe",
+  "q": "Un ticket Z manque : que faire ?",
+  "r": [
+   "Le ticket Z est le récapitulatif d’une journée, produit à sa clôture. Sans clôture à la main, PILIQI clôture la journée de lui-même après minuit et rattrape les journées manquées, dans l’ordre.",
+   "Pour regarder l’établissement concerné, appuyez sur « Ouvrir dans l’établissement »."
+  ],
+  "pas": [],
+  "mots": [
+   "oubli",
+   "absent",
+   "alerte",
+   "fin de service"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC47",
+   "CAC48"
+  ],
+  "doute": "Ni les règles ni les écrans ne disent quoi faire quand « Ticket Z manquant » reste affiché."
+ },
+ {
+  "id": "ecart-de-caisse-societe",
+  "partie": "societe/les-caisses-de-la-societe",
+  "q": "Que veut dire un écart de caisse ?",
+  "r": [
+   "C’est la différence entre les espèces comptées à la fermeture d’une caisse et les espèces attendues : fond de caisse, plus les espèces reçues, moins les espèces sorties. Un montant négatif signale qu’il manque de l’argent.",
+   "L’écart ne change aucune vente ni clôture. Le comptage est facultatif, et une fermeture automatique ne compte rien."
+  ],
+  "pas": [],
+  "mots": [
+   "trou de caisse",
+   "trop-perçu",
+   "erreur",
+   "monnaie",
+   "billets"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-caisse-encore-ouverte",
+  "partie": "societe/les-caisses-de-la-societe",
+  "q": "Que faire d’une caisse encore ouverte ?",
+  "r": [
+   "Rien d’obligatoire : la clôture du jour la ferme d’office, au plus tard à minuit. Pour la fermer avant, ouvrez l’établissement : le propriétaire ou un responsable peut fermer la caisse d’un vendeur."
+  ],
+  "pas": [],
+  "mots": [
+   "oubliée",
+   "fermeture",
+   "bloquée",
+   "soir"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC38",
+   "CAC39"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "telecharger-documents-societe",
+  "partie": "societe/telecharger-de-la-societe",
+  "q": "Comment télécharger les documents de ma société ?",
+  "r": [
+   "Un administrateur a besoin de l’autorisation « Télécharger les documents par période ». Le fichier se prépare en arrière-plan ; une notification vous prévient, et son lien vaut sept jours, pour vous seul."
+  ],
+  "pas": [
+   "Ouvrez « Télécharger les documents ».",
+   "Choisissez les dates, ou un raccourci comme « Mois dernier ».",
+   "Cochez les types, les établissements et les documents (ou « Tout sélectionner »).",
+   "Choisissez « PDF (ZIP) » ou « Récapitulatif (CSV) ».",
+   "Appuyez sur « Télécharger »."
+  ],
+  "mots": [
+   "export",
+   "exporter",
+   "trimestre",
+   "archive",
+   "comptable"
+  ],
+  "gestes": [
+   "Télécharger"
+  ],
+  "fonction": null,
+  "regles": [
+   "EAF55",
+   "EAF71",
+   "EAF72"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quels-documents-telecharger",
+  "partie": "societe/telecharger-de-la-societe",
+  "q": "Quels documents puis-je télécharger ?",
+  "r": [
+   "Les ventes, les avoirs des clients, les factures d’achat et avoirs fournisseur, les clôtures du jour (tickets Z), le relevé des encaissements et les charges avec leurs pièces. Selon votre activité : état du stock, fiches de stock, taxe de séjour.",
+   "Vous ne recevez que ce que vous avez le droit de voir. « Joindre les pièces originales des fournisseurs » est réservé au propriétaire."
+  ],
+  "pas": [],
+  "mots": [
+   "liste",
+   "types",
+   "PDF",
+   "reçus",
+   "inventaire"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "EAF57",
+   "EAF61",
+   "EAF62",
+   "EAF73",
+   "EAF75"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "documents-comptable-hors-piliqi",
+  "partie": "societe/telecharger-de-la-societe",
+  "q": "Comment donner mes documents à un comptable qui n’est pas dans PILIQI ?",
+  "r": [
+   "Téléchargez la période et remettez-lui les fichiers : les documents en « PDF (ZIP) » et, pour un tableau à ouvrir dans un tableur, le « Récapitulatif (CSV) ».",
+   "Les écritures comptables s’obtiennent à part, plus bas sur la même page : le « Fichier des écritures » (FEC) d’un exercice clos, les « Écritures de l’exercice en cours », ou les écritures de gestion quand l’exercice n’est pas tenu dans PILIQI. Un code de la double authentification est demandé."
+  ],
+  "pas": [],
+  "mots": [
+   "expert-comptable",
+   "externe",
+   "FEC",
+   "envoyer",
+   "transmettre"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "AFO28",
+   "EAF55",
+   "EAF60",
+   "CPT74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "conservation-documents",
+  "partie": "societe/telecharger-de-la-societe",
+  "q": "Combien de temps PILIQI garde-t-il mes documents ?",
+  "r": [
+   "Dix ans, sans purge, même après la résiliation. Rien ne s’efface pour faire de la place. Au bout des dix ans, un exercice ne s’efface qu’avec l’accord du propriétaire.",
+   "Si vous quittez PILIQI, un export complet vous est remis, puis le propriétaire choisit : garder les documents jusqu’aux délais légaux, ce qui se fait sans autre choix, ou tout effacer. Le lien d’un téléchargement, lui, ne vaut que sept jours."
+  ],
+  "pas": [],
+  "mots": [
+   "archivage",
+   "durée",
+   "légal",
+   "suppression",
+   "années"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CSE16",
+   "CSE53",
+   "DPE48",
+   "DPE49",
+   "CSE27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-lien-telechargement-expire",
+  "partie": "societe/telecharger-de-la-societe",
+  "q": "Pourquoi mon téléchargement est-il « Expiré » ?",
+  "r": [
+   "Un fichier préparé ne se garde que sept jours. Il expire aussi aussitôt que vos accès changent, par exemple si une autorisation vous est retirée. Préparez-le de nouveau : les documents eux-mêmes restent dans PILIQI."
+  ],
+  "pas": [],
+  "mots": [
+   "ne marche plus",
+   "périmé",
+   "indisponible",
+   "trop tard"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CSE27",
+   "EAF74",
+   "CSE16"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-livres-micro-entrepreneur",
+  "partie": "societe/telecharger-de-la-societe",
+  "q": "Où sont mon livre des recettes et mon registre des achats ?",
+  "r": [
+   "Pour une entreprise individuelle au régime micro, PILIQI les produit tout seul. Le registre des achats concerne la vente de marchandises, l’hébergement ou la franchise en base (sans TVA facturée)."
+  ],
+  "pas": [
+   "Ouvrez « Télécharger les documents ».",
+   "Choisissez la période.",
+   "En bas, appuyez sur « Télécharger (PDF) » ou « Télécharger (tableur) »."
+  ],
+  "mots": [
+   "auto-entrepreneur",
+   "micro-entreprise",
+   "obligatoire",
+   "comptabilité"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "EAF63"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ecrire-comptable",
+  "partie": "societe/echanges-avec-le-comptable",
+  "q": "Comment écrire à mon comptable ?",
+  "r": [
+   "Utilisez « Échanges », avec la fonction « Votre comptable ». Seul le propriétaire écrit ; votre comptable est prévenu."
+  ],
+  "pas": [
+   "Ouvrez « Échanges », puis « Fils ».",
+   "Ouvrez le fil du sujet.",
+   "Écrivez dans « Votre message ».",
+   "Appuyez sur « Envoyer »."
+  ],
+  "mots": [
+   "messagerie",
+   "contacter",
+   "expert-comptable",
+   "question",
+   "cabinet"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "AFO28",
+   "CEQ68",
+   "ECH16"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "envoyer-document-comptable",
+  "partie": "societe/echanges-avec-le-comptable",
+  "q": "Comment envoyer un document à mon comptable ?",
+  "r": [
+   "Une facture ou un ticket de dépense se dépose dans « Charges » (fonction « Charges »), avec sa pièce : votre comptable le reçoit aussitôt. Tout autre document se joint à un message, par « Joindre des fichiers », ou à la réponse à une demande.",
+   "Formats : PDF, JPEG, PNG ou photo d’iPhone ; dix fichiers au plus, 10 Mo chacun. Seul le propriétaire envoie."
+  ],
+  "pas": [],
+  "mots": [
+   "pièce jointe",
+   "transmettre",
+   "scan",
+   "déposer",
+   "relevé"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CEQ68",
+   "ECH17",
+   "CHT94",
+   "PLD16"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "nouveau-sujet-comptable",
+  "partie": "societe/echanges-avec-le-comptable",
+  "q": "Comment ouvrir un nouveau sujet avec mon comptable ?",
+  "r": [
+   "Chaque sujet a son fil, c’est-à-dire sa propre conversation. Seul le propriétaire l’ouvre."
+  ],
+  "pas": [
+   "Ouvrez « Échanges », puis « Fils ».",
+   "Appuyez sur « Nouveau fil ».",
+   "Écrivez le « Sujet » et le « Premier message ».",
+   "Cochez « Concerne la paie » si besoin : cette marque ne s’enlève plus.",
+   "Appuyez sur « Créer le fil »."
+  ],
+  "mots": [
+   "discussion",
+   "thème",
+   "nouvelle question",
+   "contacter"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "ECH16",
+   "ECH21",
+   "CEQ68"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "retirer-document-envoye",
+  "partie": "societe/echanges-avec-le-comptable",
+  "q": "J’ai envoyé un document par erreur : puis-je le retirer ?",
+  "r": [
+   "Oui, tant que votre comptable n’en a rien fait : le propriétaire appuie sur « Retirer » dans « Vos dépôts ». Le dépôt quitte les listes du comptable, reste chez vous marqué comme retiré, et le fichier se garde dix ans.",
+   "Une fois le dépôt utilisé, le bouton disparaît : écrivez à votre comptable."
+  ],
+  "pas": [],
+  "mots": [
+   "annuler",
+   "supprimer",
+   "mauvais fichier",
+   "effacer"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "ECH28",
+   "CEQ68"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "elements-paie-mois",
+  "partie": "societe/echanges-avec-le-comptable",
+  "q": "Comment envoyer les éléments de la paie du mois ?",
+  "r": [
+   "Si vous partagez la paie avec votre comptable, sa demande des variables du mois paraît dans « Échanges », avec une date limite. Seul le propriétaire répond. N’indiquez jamais le motif médical d’une absence et ne joignez aucun papier médical."
+  ],
+  "pas": [
+   "Ouvrez « Échanges », puis la demande des variables.",
+   "Indiquez par salarié les primes, heures supplémentaires, absences, entrées et sorties.",
+   "Appuyez sur « Envoyer les variables de » suivi du mois."
+  ],
+  "mots": [
+   "salaires",
+   "bulletins",
+   "congés",
+   "maladie",
+   "employés"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "MIS23",
+   "ECH21",
+   "ECH22",
+   "CEQ68"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "qui-lit-echanges",
+  "partie": "societe/echanges-avec-le-comptable",
+  "q": "Qui lit mes échanges avec le comptable ?",
+  "r": [
+   "Le propriétaire, l’administrateur de tous les établissements et votre comptable. L’administrateur lit sans écrire.",
+   "Un échange « Paie » est plus réservé : dans la société, seuls le propriétaire et les comptes qui ont l’autorisation « Paie » le lisent. Une question posée sur une pièce se lit aussi sur la fiche de cette pièce, par les comptes qui la voient."
+  ],
+  "pas": [],
+  "mots": [
+   "confidentialité",
+   "accès",
+   "salariés",
+   "voir",
+   "privé"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CEQ64",
+   "CEQ66",
+   "CEQ68",
+   "ECH21",
+   "ECH26"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-repondre-demande-comptable",
+  "partie": "societe/echanges-avec-le-comptable",
+  "q": "Comment répondre à une demande de mon comptable ?",
+  "r": [
+   "Seul le propriétaire répond. Passé la date attendue, la demande est « En retard »."
+  ],
+  "pas": [
+   "Ouvrez « Échanges », puis « Demandes » ou « Questions ».",
+   "Écrivez votre réponse ou joignez le document.",
+   "Appuyez sur « Envoyer la réponse ».",
+   "Sans le document, appuyez sur « Je n’ai pas ce document » et dites pourquoi."
+  ],
+  "mots": [
+   "justificatif",
+   "relance",
+   "pièce manquante",
+   "à faire"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CEQ68",
+   "ECH17",
+   "ECH18"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-ecriture-comptable-impossible",
+  "partie": "societe/echanges-avec-le-comptable",
+  "q": "Pourquoi ne puis-je pas écrire à mon comptable ?",
+  "r": [
+   "Seul le propriétaire ouvre une discussion avec le comptable. Il faut aussi la fonction « Votre comptable » et un comptable désigné dans « Mon expert-comptable ». Un fil clos par le comptable ne reçoit plus de message : ouvrez-en un nouveau.",
+   "Quand votre comptable pose une question sur une pièce, chaque compte qui voit cette pièce peut lui répondre, sur sa fiche."
+  ],
+  "pas": [],
+  "mots": [
+   "bloqué",
+   "bouton absent",
+   "lecture seule",
+   "fil fermé"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CEQ68",
+   "AFO28",
+   "ECH16",
+   "ECH19",
+   "ECH26"
+  ],
+  "doute": ""
+ }
+]

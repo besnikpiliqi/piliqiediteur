@@ -1,0 +1,37 @@
+Journal des dossiers · Sarah V. · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Nouvel écran · Journal des dossiers lu par Sarah V., membre du cabinet : l'historique du seul dossier où elle a un rôle, 0427 Atelier Morel, selon ce que ses rôles d'assistante et de gestionnaire de paie ouvrent ; 6 actions sur la période (equipe-du-cabinet.md l. 53).
+Ajout · aucune ligne des autres dossiers, où elle n'a pas de rôle, ni de la TVA, que seuls le signataire, le chef de mission et le collaborateur comptable préparent ; la préparation de la DSN, que lit le gestionnaire de paie, y est (equipe-du-cabinet.md l. 45 et l. 53).
+Ajout · la période (trois mois au plus par lecture), les filtres « Dossier », « Membre » et « Nature » (equipe-du-cabinet.md l. 53).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Journal des dossiers
+Chaque action de l'équipe sur vos dossiers, et chaque événement du lien, horodatés et conservés. Rien ne s'efface : une correction est une nouvelle ligne.
+Actions
+Du 03/09/2027 au 03/12/2027 Dossier : tous mes dossiers Membre : tous Nature : toutes
+Affichage de 1 à 6 sur 6 actions · 50 par page · trois mois au plus par lecture
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 Équipe 02/12 à 16:20 Ouvrir
+IB Inès B. a validé les 12 propositions d'écriture de novembre (ventes et achats) 0427 Écritures 02/12 à 15:40 Ouvrir
+IB Inès B. a affecté les opérations bancaires de novembre au fil de l'eau 0427 Banque 02/12 à 15:05 Ouvrir
+SV Sarah V. a préparé la DSN de novembre (prête à déposer) 0427 Équipe 01/12 à 10:15 Ouvrir
+PR Paul R. a figé le mois d'octobre 0427 Figement 30/11 à 09:12 Ouvrir
+PR Paul R. a lettré le compte 411000 : 3 lignes, lettrage total 0427 Lettrage 26/11 à 15:02 Ouvrir

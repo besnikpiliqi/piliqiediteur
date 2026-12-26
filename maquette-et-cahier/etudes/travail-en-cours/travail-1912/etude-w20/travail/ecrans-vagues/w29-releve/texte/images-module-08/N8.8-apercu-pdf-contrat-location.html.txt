@@ -1,0 +1,117 @@
+Aperçu du PDF · contrat de location · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF · contrat de location : le contrat CTR-LOR-2027-000014 imprimé en PDF, ouvert par « Contrat (PDF) » : objet loué, durée, prix, périodicité des loyers, dépôt et conditions de restitution, signatures (hebergement-chantiers-location.md l. 113 et l. 114).
+Ajout · numéro de la série « CTR », donné à la signature, par établissement et par année (hebergement-chantiers-location.md l. 113).
+Ajout · conditions de restitution : le dépôt est rendu déduction faite d'un loyer dû ou d'une indemnité pour dommage (hebergement-chantiers-location.md l. 102 à l. 106).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LO Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Contrats de location
+CTR-LOR-2027-000014
+Contrat CTR-LOR-2027-000014
+Contrat (PDF) Clore le contrat
+Contrat
+En cours
+Client Atelier Menuiserie Le Gall
+Objet Mini-pelle 1,8 t
+Début 01/11/2027
+Fin 31/01/2028
+Prix TTC 480,00 € par mois
+Périodicité Mensuelle
+Moyen de transport Non
+Dépôt prévu 500,00 €
+Signature Sur papier, le 28/10/2027
+Dépôt de garantie
+En cours
+Dépôt prévu 500,00 €
+Reçu 500,00 €
+Rendu 0,00 €
+Gardé 0,00 €
+Reste à rendre 500,00 €
+Date
+Mouvement
+Montant
+Détail
+Document
+02/11/2027
+Reçu
+500,00 €
+Carte bancaire · caisse de R. Diallo
+—
+Recevoir le dépôt Rendre Garder une part
+Un dépôt de garantie n'est ni une vente ni le paiement d'une facture : hors chiffre d'affaires et hors TVA. Une empreinte de carte bancaire n'encaisse rien et ne s'enregistre pas.
+Factures du contrat
+Facture
+Objet
+Échéance
+TTC
+État
+FAC-LOR-2027-000198
+Loyer de novembre 2027
+01/11/2027
+480,00 €
+Payée
+Brouillon
+Loyer de décembre 2027 · préparé le 01/12/2027
+01/12/2027
+480,00 €
+À émettre
+À chaque échéance, PILIQI prépare la facture du loyer en brouillon dans cet établissement ; la liste « À émettre » l'émet d'un geste. Aucune facture de loyer ne s'émet sans ce geste.
+Ouvrir la liste « À émettre »
+Aperçu du PDF · Contrat de location
+CTR-LOR-2027-000014 · Atelier Menuiserie Le Gall
+Mobile Express · Lorient · Location Loueur
+Atelier Menuiserie Le Gall Locataire
+Contrat de location CTR-LOR-2027-000014
+Signé sur papier le 28/10/2027
+Objet loué
+Mini-pelle 1,8 t
+Durée
+du 01/11/2027 au 31/01/2028
+Prix
+480,00 € TTC par mois
+Périodicité des loyers
+Mensuelle, le 1er de chaque mois
+Dépôt de garantie
+500,00 €
+Moyen de transport
+Non
+Conditions de restitution
+Le bien est restitué à la fin du contrat. Le dépôt de garantie, qui n'est ni une vente ni le paiement d'une facture, est rendu à la restitution, déduction faite d'un loyer resté dû ou de l'indemnité d'un dommage au bien loué.
+Le loueur
+Le locataire
+Contrat numéroté à sa signature dans la série CTR de l'établissement.
+Fermer

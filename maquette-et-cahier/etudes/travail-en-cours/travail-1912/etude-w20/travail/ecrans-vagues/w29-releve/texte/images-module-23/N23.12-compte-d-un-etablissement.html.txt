@@ -1,0 +1,40 @@
+Compte Stripe d'un établissement
+Annotation de maquette · ne se code pas
+Nouvel écran · page “Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux” de l'espace de la société : le compte propre d'un établissement, connecté, que le propriétaire coupe ici ; état “connecté”
+Ajout · nouvel écran : la page du compte propre de Montreuil · Croix-de-Chavaux dans « Intégrations » de l'espace de la société, ouverte depuis sa ligne de N23.5 ; le propriétaire y coupe et y reconnecte ce compte (QM210) ; à 390 px : une colonne (integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision » ; comptes-et-equipe.md, « Lui sont aussi réservés, avec la double authentification, la connexion » ; integrations-et-paiement-en-ligne.md, « À la page “Intégrations” de l'espace de la société »)
+Changé · titre et carte : « Compte Stripe de la société » devient « Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux » ; « Compte de SAS Mobile Express, pour chaque établissement qui n'a pas son propre compte » → « Compte propre de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express » (integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision »)
+Changé · « Identifiant chez Stripe acct_…4K9D » → « Identifiant chez Stripe acct_…7Q2F » ; « Connecté le 22/11/2027 à 10:05 par S. Haddad » → « Connecté le 15/11/2027 à 09:02 par S. Haddad » ; « Dernière notification reçue 02/12/2027 à 16:41 » → « Dernière notification reçue 03/12/2027 à 08:47 » (integrations-et-paiement-en-ligne.md, « À la page “Intégrations” de l'espace de la société » ; donnees-fixes-des-images.md, « Paiement en ligne avec Stripe »)
+Retiré · la liste « Établissements » : un compte propre ne sert qu'à son établissement (integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision »)
+Ajout · textes de cet état : « Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux » ; « Identifiant chez Stripe acct_…7Q2F » ; « Connecté le 15/11/2027 à 09:02 par S. Haddad » ; « Couper le compte » (integrations-et-paiement-en-ligne.md, « Le compte Stripe (décision » ; comptes-et-equipe.md, « Lui sont aussi réservés, avec la double authentification, la connexion » ; integrations-et-paiement-en-ligne.md, « À la page “Intégrations” de l'espace de la société »)
+Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d'écran des notifications ni des versements sur la page d'un compte ; « Intégrations » montre l'état des comptes et les paiements pas encore versés, les versements se lisent et s'affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).
+Retiré · « Dernière notification reçue » de la carte : aucune règle ne la demande ; une notification de Stripe ne se garde que réduite, dans le journal des interfaces, qui n'est pas un écran de la société (emails-audit-fichiers.md l. 46).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux
+SAS Mobile Express
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte Stripe de SAS Mobile Express : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+ST
+Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux
+Compte propre de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express
+Connecté
+Identifiant chez Stripe acct_…7Q2F
+Nom lu chez Stripe SAS Mobile Express
+Connecté le 15/11/2027 à 09:02 par S. Haddad
+Couper le compte

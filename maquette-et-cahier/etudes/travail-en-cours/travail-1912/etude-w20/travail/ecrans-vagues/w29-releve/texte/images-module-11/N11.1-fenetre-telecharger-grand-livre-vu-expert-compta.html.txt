@@ -1,0 +1,149 @@
+Télécharger le grand livre · expert-comptable déclaré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Télécharger le grand livre : la fenêtre « Télécharger » du grand livre du compte 411, ouverte par C. Martin, expert-comptable déclaré de SAS Mobile Express, au choix PDF, CSV ou XLSX (comptabilite.md l. 35).
+Ajout · le grand livre s'édite en PDF, centralisé par mois ; le CSV a une ligne par écriture ; le tableur désamorce les cellules qui commenceraient par =, +, - ou @ (comptabilite.md l. 35).
+Ajout · l'expert-comptable déclaré a, sur la comptabilité de la société, les mêmes droits que le propriétaire, donc le même téléchargement ; chaque téléchargement s'inscrit au journal d'audit de la société (comptabilite.md l. 14).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CM C. Martin Expert-comptable déclaré · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Grand livre
+Télécharger (PDF) CSV XLSX
+Compte et période
+Compte
+[CHAMP 411]
+Clients
+Compte auxiliaire facultatif
+[CHAMP OPEX · Opérateur Mobile Exemple]
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 03/12/2027]
+Établissement
+Toute la société
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+411 · Clients
+i
+Le solde d'ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est celle du lettrage du compte.
+Date
+Numéro
+Pièce
+Libellé
+Débit
+Crédit
+Solde
+Lettre
+Solde d'ouverture
+1 409,20 D
+02/11/2027
+VT-PAR 000302
+FAC-PAR-2027-000301
+Facture FAC-PAR-2027-000301 · Opérateur Mobile Exemple
+3 000,00
+–
+4 409,20 D
+–
+04/11/2027
+VT-VIN 000244
+FAC-VIN-2027-000243
+Facture FAC-VIN-2027-000243 · Opérateur Mobile Exemple
+205,25
+–
+4 614,45 D
+EA
+04/11/2027
+CA-CB-VIN 000057
+PAI-VIN-2027-000236
+Paiement de FAC-VIN-2027-000236 par carte bancaire · Opérateur Mobile Exemple
+–
+56,00
+4 558,45 D
+DX
+05/11/2027
+VT-PAR 000305
+FAC-PAR-2027-000304
+Facture FAC-PAR-2027-000304 · Opérateur Mobile Exemple
+172,72
+–
+4 731,17 D
+DZ
+10/11/2027
+VT-PAR 000309
+FAC-PAR-2027-000308
+Facture FAC-PAR-2027-000308 · Opérateur Mobile Exemple
+263,59
+–
+4 994,76 D
+DY
+12/11/2027
+VT-PAR 000311
+FAC-PAR-2027-000310
+Facture FAC-PAR-2027-000310 · Opérateur Mobile Exemple
+361,24
+–
+5 356,00 D
+EF
+19/11/2027
+VT-PAR 000319
+FAC-PAR-2027-000318
+Facture FAC-PAR-2027-000318 · Opérateur Mobile Exemple
+86,10
+–
+5 442,10 D
+ED
+20/11/2027
+CA-VIR-PAR 000188
+PAI-PAR-2027-000308
+Paiement de FAC-PAR-2027-000308 par virement · Opérateur Mobile Exemple
+–
+263,59
+5 178,51 D
+DY
+22/11/2027
+VT-PAR 000322
+FAC-PAR-2027-000320
+Facture FAC-PAR-2027-000320 · Opérateur Mobile Exemple
+321,26
+–
+5 499,77 D
+EB
+22/11/2027
+VT-VIN 000258
+FAC-VIN-2027-000257
+Facture FAC-VIN-2027-000257 · Opérateur Mobile Exemple
+77,48
+–
+5 577,25 D
+EI
+Totaux de la période
+5 508,79
+2 564,79
+4 353,20 D
+Lignes 1 à 10 sur 24 · les totaux sont ceux de toute la période, la page ne montre qu'une partie des lignes.
+Télécharger le grand livre
+411 · Clients
+format
+[CHAMP pdf] PDF Le grand livre du compte, centralisé par mois.
+[CHAMP csv] CSV Une ligne par écriture, séparée par un point-virgule.
+[CHAMP xlsx] XLSX Un tableur : les cellules qui commenceraient par =, +, - ou @ sont désamorcées.
+Le fichier reprend la période et le compte choisis ; chaque téléchargement s'inscrit au journal d'audit.
+Annuler Télécharger

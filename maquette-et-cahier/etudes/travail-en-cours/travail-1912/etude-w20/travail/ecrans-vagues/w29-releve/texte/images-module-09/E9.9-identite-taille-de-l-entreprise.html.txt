@@ -1,0 +1,81 @@
+Identité et paramètres fiscaux
+Annotation de maquette · ne se code pas
+Ajout · E9.9 · L'écran « Identité et paramètres fiscaux » reçoit la section « Taille de l'entreprise » : la taille déclarée par le propriétaire (PME), la date de la déclaration, la date de l'obligation d'émettre (01/09/2027), la réception depuis le 01/09/2026, et, passée la date de l'obligation, la taille en lecture seule ; la déclaration se fait avant (N9.1). Taille montrée : PME, obligation au 01/09/2027.
+Correction proposée · « Commerce ou atelier » devient « Entreprise » (inscription-et-verification.md l. 60 à 63) (F14.11b).
+D2 · cahier 4, R83 · date de l'obligation : 01/09/2026 pour une grande entreprise ou une ETI, 01/09/2027 pour une PME ou une microentreprise, d'après la taille déclarée ; les factures émises avant la connexion se transmettent par un bouton ; une société connectée après la date de son obligation rattrape aussi les périodes d'e-reporting dues depuis cette date, et rien avant (« Tout rattraper ») ; les sanctions se disent, PILIQI n'en calcule aucune (règle : facture-electronique.md ).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Identité de la société
+Identité légale
+Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements.
+SIREN
+005569900
+Type d'activité
+Entreprise
+Choisi à l'inscription, il ne change jamais.
+Raison sociale [CHAMP MOBILE EXPRESS]
+Forme juridique
+SARL
+EURL
+SAS
+SASU
+SA
+SCA
+SE
+SNC
+SCS
+Entrepreneur individuel (micro-entrepreneur compris)
+Autre forme
+Libellé exact de la forme [CHAMP ] Pour une variante (SELARL, SA coopérative...) ou une autre forme : le libellé imprimé sur vos documents.
+Capital social [CHAMP 30000] € Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné.
+[CASE] Capital variable
+Immatriculation [CHAMP RCS Paris] RCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artisan (ex. RM 69), ou la mention de la dispense qui s'applique.
+N° TVA intracommunautaire [CHAMP FR07005569900]
+Taille de l'entreprise
+Taille de l'entreprise PME
+Déclarée le 14/06/2027 par S. Haddad
+Date de l'obligation d'émettre 01/09/2027
+Réception des factures Depuis le 01/09/2026
+Depuis le 01/09/2027, la taille déclarée ne se change plus ici. Vous pouvez connecter la plateforme agréée avant la date de l'obligation.
+Siège social
+Adresse [CHAMP 112 rue Oberkampf]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 75011]
+Ville [CHAMP Paris]
+Assurance professionnelle
+Facultative. Renseignée, elle s'imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l'activité exige une assurance professionnelle, notamment la garantie décennale des travaux du bâtiment.
+Assureur ou garant [CHAMP ] Obligatoire dès qu'un autre champ de l'assurance est renseigné.
+N° de contrat [CHAMP ]
+Adresse de l'assureur ou du garant [CHAMP ]
+Couverture géographique [CHAMP ]
+Enregistrer

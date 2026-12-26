@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052190117</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/19/01/LEGIARTI000052190117.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L312-10</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226222">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226220">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226214">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226200">Section 2 : Publicité</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2016-07-01" etat="ABROGE_DIFF" fin="2026-11-20" id="LEGIARTI000032226188" num="L312-10" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052190117" num="L312-10" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.</p>
+<p>Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les communications publicitaires et commerciales susceptibles de faire naître chez l'emprunteur de fausses attentes concernant la disponibilité, le coût du crédit ou encore le montant total dû sont interdites.</p>
+<p>Il est interdit dans toute publicité d'indiquer qu'une opération ou un contrat de crédit, ou une opération de crédit consistant à regrouper des crédits antérieurs peut être consenti sans élément d'information permettant d'apprécier la situation financière de l'emprunteur, ou de laisser entendre que le prêt améliore la situation financière ou le budget de l'emprunteur, entraîne une augmentation de ressources, constitue un substitut d'épargne ou accorde une réserve automatique d'argent immédiatement disponible sans contrepartie financière identifiable.</p>
+<p>Lorsqu'une publicité compare le montant des échéances d'un ou plusieurs crédits antérieurs, et le cas échéant d'autres dettes, à celui d'une échéance résultant d'une opération de regroupement de crédits, elle mentionne de manière claire et apparente, d'une part, la somme des coûts totaux des crédits antérieurs et, d'autre part, le coût total du crédit postérieur à l'opération précitée.</p>
+<p>Il est interdit dans toute publicité de mettre en avant la facilité d'obtention d'un crédit. Il est également interdit dans toute publicité de mentionner l'existence d'une période de franchise de paiement de loyers ou de remboursement des échéances du crédit supérieure à trois mois. Cette interdiction ne s'applique pas aux prêts aidés par l'Etat destinés au financement d'une formation à la conduite et à la sécurité routière et aux prêts garantis par l'Etat destinés au financement de leurs études par les étudiants.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032209352" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n°2016-301 du 14 mars 2016 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000052184230" datesignatexte="2025-09-03" id="LEGIARTI000052185319" naturetexte="ORDONNANCE" nortexte="ECOT2515537R" num="10" numtexte="2025-880" sens="cible" typelien="MODIFIE">Ordonnance n°2025-880 du 3 septembre 2025 - art. 10</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000028748025" naturetexte="CODE" nortexte="" num="L311-5" numtexte="" sens="source" typelien="CONCORDANCE">Code de la consommation - art. L311-5, alinéas 3 et 4 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

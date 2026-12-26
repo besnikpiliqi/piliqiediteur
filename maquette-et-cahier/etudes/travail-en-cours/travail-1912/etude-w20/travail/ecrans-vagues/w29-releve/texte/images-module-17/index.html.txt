@@ -1,0 +1,1809 @@
+Partie 17 · images
+Partie 17 · production comptable du cabinet, seconde partie
+133 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (532 images, au facteur 2, plus 204 images « Tel qu'il est ») : 41 écrans du cabinet modernisés, 12 ajouts aux écrans de la société, 30 corrections proposées, 49 écrans nouveaux et 1 questions ouvertes. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Écrans du cabinet modernisés
+R17.1 · Onglet « TVA » du dossier
+R17.2 · Onglet « Contrôles » du dossier
+R17.3 · Déclaration 2035
+R17.4 · Onglet « Mission » du dossier
+R17.5 · Échéancier
+Ajouts aux écrans existants
+E17.1 · Déclarations de « Mon cabinet » (094)
+E17.2 · Mission et honoraires de « Mon cabinet » (097)
+Corrections proposées
+F17.2 · TVA du mois de la société (081)
+F17.4 · CA3 notée, ligne 32 (partie 14)
+F17.7 · Recalcul des contrôles (parties 13 et 16)
+F17.12 · Numéro des factures d'honoraires (parties 13, 14 et 16)
+F17.13 · Factures d'honoraires de 097
+F17.20 · Date et dépôt de la liasse (094, 083 et partie 16)
+F17.22 · Rôle « Collaboratrice comptable » (097 et partie 15)
+Écrans nouveaux
+N17.1 · Clôture de l'exercice
+N17.2 · Liasse et déclarations annuelles
+N17.3 · Comptes annuels, attestation et remise
+N17.4 · Temps passé
+N17.5 · Honoraires à facturer
+N17.6 · Lettre de mission : rédaction et signature du cabinet
+N17.7 · Lettre de mission : signature du client
+N17.8 · Comptes de paiement des impôts et accord sur la CA3
+N17.9 · Contrôles de la comptabilité de la société
+N17.10 · Dépôts notés et échéances de la société
+Questions ouvertes
+Q17.7 · Qui arrête les comptes annuels
+Écrans du cabinet modernisés
+Écrans de l'espace du cabinet, modernisés dans le style de la partie 13, avec toutes leurs fonctionnalités. Chaque page se compare à son image « Tel qu'il est ».
+R17.1 · Onglet « TVA » du dossier : La CA3 d'un dossier (118 et ses jumeaux) : préparation, accord du client, télétransmission, rejet, remplacement, rectificative, selon le rôle, la tenue et le lien.
+TVA · à préparer
+Modernisé R17.1-tva-a-preparer
+La CA3 de novembre 2027 à préparer : échéance « vers le 21 », estimation de la période, charges à valider. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-a-preparer
+Clair · 1280 px
+Clair · 390 px
+TVA · préparée, vue par la collaboratrice comptable
+Modernisé R17.1-tva-collaboratrice-prepare-sans-valider
+TVA · préparée, vue par la collaboratrice comptable Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-collaboratrice-prepare-sans-valider
+Clair · 1280 px
+Clair · 390 px
+TVA · préparée
+Modernisé R17.1-tva-preparee
+TVA · préparée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-preparee
+Clair · 1280 px
+Clair · 390 px
+TVA · dossier sans chef de mission
+Modernisé R17.1-tva-sans-chef-de-mission
+TVA · dossier sans chef de mission Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-sans-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+TVA · envoyée pour accord
+Modernisé R17.1-tva-envoyee-pour-accord
+TVA · envoyée pour accord Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-envoyee-pour-accord
+Clair · 1280 px
+Clair · 390 px
+TVA · accord donné
+Modernisé R17.1-tva-accord-donne
+TVA · accord donné Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-accord-donne
+Clair · 1280 px
+Clair · 390 px
+TVA · lettre de mission non signée
+Modernisé R17.1-tva-lettre-de-mission-non-signee
+TVA · lettre de mission non signée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-lettre-de-mission-non-signee
+Clair · 1280 px
+Clair · 390 px
+TVA · télétransmise
+Modernisé R17.1-tva-teletransmise
+TVA · télétransmise Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-teletransmise
+Clair · 1280 px
+Clair · 390 px
+TVA · rejetée
+Modernisé R17.1-tva-rejetee
+TVA · rejetée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-rejetee
+Clair · 1280 px
+Clair · 390 px
+TVA · rejetée après l'échéance
+Modernisé R17.1-tva-rejetee-apres-l-echeance
+TVA · rejetée après l'échéance Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-rejetee-apres-l-echeance
+Clair · 1280 px
+Clair · 390 px
+TVA · dépôt qui remplace le précédent
+Modernisé R17.1-tva-remplace-un-depot
+TVA · dépôt qui remplace le précédent Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-remplace-un-depot
+Clair · 1280 px
+Clair · 390 px
+TVA · rectificative
+Modernisé R17.1-tva-rectificative-apres-la-date-limite
+TVA · rectificative Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-rectificative-apres-la-date-limite
+Clair · 1280 px
+Clair · 390 px
+TVA · rectificative à la baisse
+Modernisé R17.1-tva-rectificative-a-la-baisse
+TVA · rectificative à la baisse Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-rectificative-a-la-baisse
+Clair · 1280 px
+Clair · 390 px
+TVA · le lien n'ouvre pas toute la TVA
+Modernisé R17.1-tva-lien-partiel
+TVA · le lien n'ouvre pas toute la TVA Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-lien-partiel
+Clair · 1280 px
+Clair · 390 px
+TVA · dossier non lié
+Modernisé R17.1-tva-dossier-non-lie
+TVA · dossier non lié Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-dossier-non-lie
+Clair · 1280 px
+Clair · 390 px
+TVA · noter le dépôt
+Modernisé R17.1-tva-noter-le-depot
+TVA · noter le dépôt Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-noter-le-depot
+Clair · 1280 px
+Clair · 390 px
+Mon temps · propriétaire du cabinet · PILIQI
+Nouveau R17.1-mon-temps-proprietaire-du-cabinet
+« Mon temps » du propriétaire : semaine de 6 h 00, saisie préremplie Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Temps ajouté · mon temps du propriétaire du cabinet · PILIQI
+Nouveau R17.1-mon-temps-proprietaire-du-cabinet-apres
+Ligne de temps ajoutée, total de la semaine 7 h 15 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · CA3 déposée et notée
+Nouveau N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de
+page TVA d'un dossier non lié : CA3 « Déposée », notée le 17/12/2027 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · trimestrielle, marge et ventes dans l'Union
+Modernisé R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union
+TVA · trimestrielle, marge et ventes dans l'Union Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union
+Clair · 1280 px
+Clair · 390 px
+TVA · dossier sans signataire
+Modernisé R17.1-tva-sans-signataire
+TVA · dossier sans signataire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-sans-signataire
+Clair · 1280 px
+Clair · 390 px
+TVA · société suspendue
+Modernisé R17.1-tva-societe-suspendue
+TVA · société suspendue Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-societe-suspendue
+Clair · 1280 px
+Clair · 390 px
+TVA · lien terminé
+Modernisé R17.1-tva-lien-termine
+TVA · lien terminé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.1-tva-lien-termine
+Clair · 1280 px
+Clair · 390 px
+TVA · relance envoyée
+Nouvel écran R17.1-tva-relance-envoyee
+Après la relance du propriétaire : la note de la relance et le refus d'une seconde relance le même jour. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+R17.2 · Onglet « Contrôles » du dossier : Les contrôles datés (119 et ses jumeaux), le compte 4711 qui bloque la clôture, la révision par cycles et visas.
+Contrôles · chef de mission
+Modernisé R17.2-controles
+Contrôles datés et calculés, 4711 bloque la clôture, carte de clôture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.2-controles
+Clair · 1280 px
+Clair · 390 px
+Contrôles · collaboratrice comptable
+Modernisé R17.2-controles-collaboratrice-comptable
+Contrôles vus par la collaboratrice comptable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.2-controles-collaboratrice-comptable
+Clair · 1280 px
+Clair · 390 px
+Contrôles · assistante
+Modernisé R17.2-controles-assistante-lecture
+Contrôles lus par l'assistante : aucun geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.2-controles-assistante-lecture
+Clair · 1280 px
+Clair · 390 px
+Contrôles · exercice clos
+Modernisé R17.2-controles-exercice-clos
+Contrôles d'un exercice clos, en lecture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.2-controles-exercice-clos
+Clair · 1280 px
+Clair · 390 px
+Contrôles · révision
+Modernisé R17.2-revision-cycles-et-visas
+Révision : cycles, visas des trois niveaux, revue analytique, points en suspens. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.2-revision-cycles-et-visas
+Clair · 1280 px
+Clair · 390 px
+Seuil de signification · proposition
+Nouveau N17.14-fenetre-seuil-de-signification
+Fenêtre « Seuil de signification de l'exercice 2027 » ouverte par « Fixer le seuil » : les bases cochées par le cabinet, la proposition de 4 500,00 € et le montant retenu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Révision · seuil fixé
+Nouveau N17.14-fenetre-seuil-de-signification-apres
+Retour à la révision : « Seuil de signification : 4 500,00 €, fixé le 03/12/2027 par Paul R. », avec « Seuil de signification fixé. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Seuil de signification · autre montant
+Nouveau N17.14-fenetre-seuil-de-signification-autre-montant
+Montant de 4 800,00 € différent de la proposition, avec son motif écrit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Seuil de signification · refus
+Nouveau N17.14-fenetre-seuil-de-signification-refus
+Refus : « Le seuil ne change plus : une feuille est visée au niveau 2. Rouvrez-la d'abord. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Seuil de signification · sans réglage du cabinet
+Nouveau N17.14-fenetre-seuil-de-signification-sans-reglage
+« Votre cabinet ne propose aucune base : saisissez le seuil et son motif. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · Trésorerie
+Nouveau N17.13-feuille-maitresse-d-un-cycle
+La feuille maîtresse du cycle Trésorerie en cours de travail : deux lignes « À justifier », un point en suspens, le visa grisé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · à revoir
+Nouveau N17.13-feuille-maitresse-d-un-cycle-a-revoir
+« À revoir : les soldes ont changé depuis le visa du 03/12/2027 », les visas gardés à l'historique sans plus compter. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · exercice clos
+Nouveau N17.13-feuille-maitresse-d-un-cycle-exercice-clos
+Exercice 2026 clos : la feuille se lit, sans aucun geste, avec le visa de niveau 3. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · prête à viser
+Nouveau N17.13-feuille-maitresse-d-un-cycle-prete
+Tout est justifié, les diligences sont faites, la conclusion est écrite : « Viser au niveau 1 » est offert à Inès B. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · demande refusée
+Nouveau N17.13-feuille-maitresse-d-un-cycle-refus-role
+Refus : « Votre rôle dans ce dossier ne permet pas de viser. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · sans objet
+Nouveau N17.13-feuille-maitresse-d-un-cycle-sans-objet
+Cycle « Stocks et en-cours » : « Aucun compte de ce cycle n'a de solde : cette feuille ne se vise pas. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · visée niveau 1
+Nouveau N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1
+Version du 03/12/2027 visée au niveau 1 par Inès B. ; « Viser au niveau 2 » est offert à Paul R. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · visée niveau 2
+Nouveau N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2
+Version du 03/12/2027, visée par Inès B. (niveau 1) et Paul R. (niveau 2), en lecture avec « Rouvrir ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Justifier une ligne · vide
+Nouveau N17.13-fenetre-justifier-une-ligne
+Fenêtre « Justifier la ligne 512000 » ouverte par « Justifier » : le compte, ses deux soldes, la justification vide, les pièces jointes et les renvois. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · ligne justifiée
+Nouveau N17.13-fenetre-justifier-une-ligne-apres
+Retour à la feuille : 512000 passe « Justifiée », avec « Justification enregistrée. », et la bulle compte une ligne à justifier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Justifier une ligne · refus
+Nouveau N17.13-fenetre-justifier-une-ligne-refus
+Refus : « Écrivez la justification : un renvoi seul ne suffit pas. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Justifier une ligne · remplie
+Nouveau N17.13-fenetre-justifier-une-ligne-remplie
+Justification de 512000 écrite, avec le renvoi « État au 30/11/2027, écart 0,00 € ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Contrôles · dossier BNC
+Modernisé R17.2-controles-dossier-bnc
+Contrôles d'un dossier BNC non lié. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.2-controles-dossier-bnc
+Clair · 1280 px
+Clair · 390 px
+R17.3 · Déclaration 2035 : La 2035 d'un dossier BNC (138) : préparée, déposée hors de PILIQI et notée.
+Déclaration 2035 · préparée
+Modernisé R17.3-declaration-2035-preparee
+La 2035 préparée, ses rubriques, l'échéance à confirmer et « Noter le dépôt ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.3-declaration-2035-preparee
+Clair · 1280 px
+Clair · 390 px
+Déclaration 2035 · à préparer
+Modernisé R17.3-declaration-2035-a-preparer
+La 2035 à préparer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.3-declaration-2035-a-preparer
+Clair · 1280 px
+Clair · 390 px
+Déclaration 2035 · déposée et notée
+Modernisé R17.3-declaration-2035-deposee-et-notee
+La 2035 déposée hors de PILIQI et notée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.3-declaration-2035-deposee-et-notee
+Clair · 1280 px
+Clair · 390 px
+Déclaration 2035 · noter le dépôt
+Modernisé R17.3-declaration-2035-noter-le-depot
+La fenêtre « Noter le dépôt » de la 2035. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.3-declaration-2035-noter-le-depot
+Clair · 1280 px
+Clair · 390 px
+R17.4 · Onglet « Mission » du dossier : La lettre de mission, le temps passé face au budget et les factures d'honoraires (121 et ses jumeaux).
+Mission · chef de mission
+Modernisé R17.4-mission-chef-de-mission
+Lettre de mission signée, temps passé et honoraires, vus par le chef de mission. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.4-mission-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+Mission · signataire, lettre à signer
+Modernisé R17.4-mission-signataire-lettre-a-signer
+La lettre 2028 en brouillon, offerte à la signature du signataire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.4-mission-signataire-lettre-a-signer
+Clair · 1280 px
+Clair · 390 px
+Mission · collaboratrice comptable
+Modernisé R17.4-mission-collaboratrice-son-temps
+La mission vue par la collaboratrice : son temps seulement, sans les honoraires. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.4-mission-collaboratrice-son-temps
+Clair · 1280 px
+Clair · 390 px
+Mission · temps au-delà du budget
+Modernisé R17.4-mission-temps-au-dela-du-budget
+Le temps passé dépasse le budget de la lettre de mission. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.4-mission-temps-au-dela-du-budget
+Clair · 1280 px
+Clair · 390 px
+Mission · lettre non signée
+Modernisé R17.4-mission-lettre-non-signee
+La lettre signée par le cabinet seulement : télétransmission et attestation en attente. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.4-mission-lettre-non-signee
+Clair · 1280 px
+Clair · 390 px
+Mission · signée hors de PILIQI
+Modernisé R17.4-mission-signee-hors-de-piliqi
+La lettre d'un client non lié signée hors de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.4-mission-signee-hors-de-piliqi
+Clair · 1280 px
+Clair · 390 px
+R17.5 · Échéancier : Les échéances du membre (217), par rôle, vingt jours par page, avec leurs états.
+Échéancier · chef de mission
+Modernisé R17.5-echeancier-chef-de-mission
+Échéancier · chef de mission Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.5-echeancier-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+Échéancier · gestionnaire de paie
+Modernisé R17.5-echeancier-gestionnaire-de-paie
+Échéancier · gestionnaire de paie Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.5-echeancier-gestionnaire-de-paie
+Clair · 1280 px
+Clair · 390 px
+Échéancier · juriste
+Modernisé R17.5-echeancier-juriste
+Échéancier · juriste Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.5-echeancier-juriste
+Clair · 1280 px
+Clair · 390 px
+Échéancier · dates 2028 à confirmer
+Modernisé R17.5-echeancier-dates-2028-a-confirmer
+Échéancier · dates 2028 à confirmer Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.5-echeancier-dates-2028-a-confirmer
+Clair · 1280 px
+Clair · 390 px
+Échéancier · états des échéances
+Modernisé R17.5-echeancier-etats-et-natures
+Échéancier · états des échéances Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R17.5-echeancier-etats-et-natures
+Clair · 1280 px
+Clair · 390 px
+Ajouts aux écrans existants
+Écran de la société gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ».
+E17.1 · Déclarations de « Mon cabinet » (094) : L'écran de la société gardé tel quel ; en liseré, l'accord sur la CA3, le prélèvement, le rejet, la rectificative et les dépôts.
+Déclarations · CA3 en attente de votre accord
+Ajout E17.1-declarations-en-attente-de-votre-accord
+Déclarations · CA3 en attente de votre accord (094). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-declarations-en-attente-de-votre-accord
+Clair · 1280 px
+Clair · 390 px
+Déclarations · accord donné, prélèvement prévu
+Ajout E17.1-declarations-accord-donne-et-prelevement-prevu
+Déclarations · accord donné, prélèvement prévu (094). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-declarations-accord-donne-et-prelevement-prevu
+Clair · 1280 px
+Clair · 390 px
+Déclarations · CA3 télétransmise
+Ajout E17.1-declarations-teletransmise-par-le-partenaire-edi
+Déclarations · CA3 télétransmise (094). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-declarations-teletransmise-par-le-partenaire-edi
+Clair · 1280 px
+Clair · 390 px
+Déclarations · CA3 rejetée
+Ajout E17.1-declarations-rejetee-par-la-dgfip
+Déclarations · CA3 rejetée (094). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-declarations-rejetee-par-la-dgfip
+Clair · 1280 px
+Clair · 390 px
+Déclarations · dépôt qui remplace, rectificative
+Ajout E17.1-declarations-depot-qui-remplace-et-rectificative
+Déclarations · dépôt qui remplace, rectificative (094). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-declarations-depot-qui-remplace-et-rectificative
+Clair · 1280 px
+Clair · 390 px
+Déclarations · autres échéances
+Ajout E17.1-declarations-autres-echeances
+Autres échéances de 094 : remises par le cabinet, faites, passées, à confirmer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-declarations-autres-echeances
+Clair · 1280 px
+Clair · 390 px
+Déclarations · liasse déposée, comptes au greffe
+Ajout E17.1-declarations-liasse-deposee-et-comptes-au-greffe
+Autres échéances de 094 après le dépôt de la liasse et des comptes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-declarations-liasse-deposee-et-comptes-au-greffe
+Clair · 1280 px
+Clair · 390 px
+TVA de la société · en attente de votre accord
+Ajout E17.1-tva-de-la-societe-en-attente-de-votre-accord
+La page « TVA » de la société, avec l'accord attendu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-tva-de-la-societe-en-attente-de-votre-accord
+Clair · 1280 px
+Clair · 390 px
+TVA · indiquer mon crédit de TVA
+Nouveau N17.1-saisie-ou-modification-credit-tva-societe-son-pr
+le propriétaire indique son crédit de TVA de départ : déclaration et solde Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · crédit de TVA indiqué
+Nouveau N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres
+le crédit saisi, « à vérifier par votre comptable », avec son geste « Modifier » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · rejetée
+Ajout E17.1-tva-de-la-societe-rejetee
+La page « TVA » de la société, avec la CA3 rejetée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-tva-de-la-societe-rejetee
+Clair · 1280 px
+Clair · 390 px
+TVA de la société · CA3 notée par l'expert-comptable déclaré
+Ajout E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare
+La page « TVA » de Troc Multimédia avec une CA3 notée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare
+Clair · 1280 px
+Clair · 390 px
+E17.2 · Mission et honoraires de « Mon cabinet » (097) : L'écran de la société gardé tel quel ; en liseré, le mandat, le temps passé et la signature des deux côtés.
+Mission et honoraires · ajouts
+Ajout E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre
+Mission et honoraires (097) avec le mandat, le temps passé et l'inscription de l'expert-comptable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre
+Clair · 1280 px
+Clair · 390 px
+Mission et honoraires · lettre signée
+Ajout E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes
+Mission et honoraires (097) une fois la lettre 2028 signée des deux côtés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes
+Clair · 1280 px
+Clair · 390 px
+Corrections proposées
+Écrans déjà dessinés (parties 13 à 16) ou de la maquette actuelle, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à l'image de départ.
+F17.2 · TVA du mois de la société (081) : Échéance « vers le 21 », estimation de la période et paiement par le compte choisi.
+TVA du mois (081) · correction
+Correction proposée F17.2-F17.3-F17.4-081-tva-du-mois
+La page « TVA » de la société, corrigée pour l'échéance, l'en-tête des montants et le paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.2-F17.3-F17.4-081-tva-du-mois
+Clair · 1280 px
+Clair · 390 px
+F17.4 · CA3 notée, ligne 32 (partie 14) : « Prélevé sur le compte de la société » ne vaut pas pour une CA3 notée.
+TVA · noter une CA3 · correction
+Correction proposée F17.4-E14.2-noter-une-ca3
+Correction de la page « E14.2-noter-une-ca3 » (partie 14). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.4-E14.2-noter-une-ca3
+Clair · 1280 px
+Clair · 390 px
+TVA · modifier le crédit de départ
+Nouveau N17.4-modification-credit-tva-depart-expert-comptable
+modification du crédit de TVA de départ par l'expert-comptable déclaré Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · crédit modifié par le comptable
+Nouveau N17.4-modification-credit-tva-depart-expert-comptable-apres
+crédit modifié à -613,89 €, vérifié, avec auteur, date et motif Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · correction du crédit de départ
+Nouveau N17.4-correction-credit-tva-depart-champ-edition
+correction du crédit de TVA de départ par le comptable : solde et motif obligatoire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · crédit corrigé par le comptable
+Nouveau N17.4-correction-credit-tva-depart-champ-edition-apres
+crédit corrigé à -613,89 €, vérifié, avec auteur, date et motif Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA · crédit de départ à vérifier · correction
+Correction proposée F17.4-E14.2-tva-credit-a-verifier
+Correction de la page « E14.2-tva-credit-a-verifier » (partie 14). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.4-E14.2-tva-credit-a-verifier
+Clair · 1280 px
+Clair · 390 px
+F17.7 · Recalcul des contrôles (parties 13 et 16) : Les contrôles ne se recalculent pas à chaque écriture.
+Comptabilité du dossier · tenue par le cabinet · contrôles · correction
+Correction proposée F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles
+Correction de la page « N13.4-comptabilite-tenue-par-le-cabinet-controles » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue par le cabinet · contrôles · correction
+Correction proposée F17.7-F16.17-controles-ecart-du-rapprochement
+Correction de la page « F16.17-controles-ecart-du-rapprochement » (partie 16). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.7-F16.17-controles-ecart-du-rapprochement
+Clair · 1280 px
+Clair · 390 px
+F17.12 · Numéro des factures d'honoraires (parties 13, 14 et 16) : La série de l'établissement de facturation, jamais un numéro par dossier.
+Comptabilité du dossier · assistant · correction
+Correction proposée F17.12-N13.4-comptabilite-assistant-brouillard
+Correction de la page « N13.4-comptabilite-assistant-brouillard » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-N13.4-comptabilite-assistant-brouillard
+Clair · 1280 px
+Clair · 390 px
+Produire le FEC · double authentification · correction
+Correction proposée F17.12-N13.4-comptabilite-double-authentification
+Correction de la page « N13.4-comptabilite-double-authentification » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-N13.4-comptabilite-double-authentification
+Clair · 1280 px
+Clair · 390 px
+Écritures · extraction produite
+Nouveau N17.12-fec-produit-dossier-telechargement-etat-fec-prod
+extraction « Écritures de l'exercice en cours » d'un dossier dont l'exercice est ouvert Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · novembre figé
+Nouveau N17.12-mois-novembre-fige-confirmation-etat-fige
+novembre « Figé » après le geste, décembre ouvert Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · saisir une écriture
+Nouveau N17.12-saisie-ecriture-formulaire-nouvelle-ecriture
+saisie d'une écriture au brouillard : journal, date, libellé, pièce, lignes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écritures · écriture au brouillard
+Nouveau N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres
+l'écriture au brouillard dans la liste Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Remise du FEC à la société · correction
+Correction proposée F17.12-N13.4-comptabilite-remise-du-fec
+Correction de la page « N13.4-comptabilite-remise-du-fec » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-N13.4-comptabilite-remise-du-fec
+Clair · 1280 px
+Clair · 390 px
+Écritures · FEC remis à la société
+Nouveau N17.12-fec-produit-remis-societe-etat-fec-remis
+FEC de l'exercice remis à la société par le cabinet, avec auteur, date et empreinte Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptabilité du dossier · sans signataire · correction
+Correction proposée F17.12-N13.4-comptabilite-sans-signataire
+Correction de la page « N13.4-comptabilite-sans-signataire » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-N13.4-comptabilite-sans-signataire
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue dans PILIQI · correction
+Correction proposée F17.12-N13.4-comptabilite-tenue-dans-piliqi
+Correction de la page « N13.4-comptabilite-tenue-dans-piliqi » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-N13.4-comptabilite-tenue-dans-piliqi
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue par le cabinet · écritures · correction
+Correction proposée F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures
+Correction de la page « N13.4-comptabilite-tenue-par-le-cabinet-ecritures » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures
+Clair · 1280 px
+Clair · 390 px
+Charges · expert-comptable déclaré · correction
+Correction proposée F17.12-E14.1-charges-expert-comptable
+Correction de la page « E14.1-charges-expert-comptable » (partie 14). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-E14.1-charges-expert-comptable
+Clair · 1280 px
+Clair · 390 px
+Charges · corriger une charge validée
+Nouveau N17.12-correction-charge-validee-formulaire-charge-edit
+correction d'une charge validée : motif obligatoire et nouvelle charge Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · charge corrigée
+Nouveau N17.12-correction-charge-validee-formulaire-charge-edit-apres
+la charge d'origine, son extourne et la nouvelle charge ; totaux et TVA du mois recalculés Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · TVA du mois, « votre tableau de bord » · correction
+Correction proposée F17.12-F14.10-tva-du-mois-votre-tableau-de-bord
+Correction de la page « F14.10-tva-du-mois-votre-tableau-de-bord » (partie 14). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord
+Clair · 1280 px
+Clair · 390 px
+Charges · écrire les chiffres de la pièce
+Nouveau N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form
+formulaire des chiffres d'une pièce déposée sans chiffres, au plus simple (champs préremplis de la ligne) Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · chiffres de la pièce saisis
+Nouveau N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres
+la charge garde l'état « à valider » avec ses chiffres saisis Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · supprimer la charge
+Nouveau N17.12-suppression-charge-confirmation
+confirmation de la suppression d'une charge « à valider » et de sa pièce Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · charge supprimée
+Nouveau N17.12-suppression-charge-confirmation-apres
+la liste du mois sans la charge supprimée ; la TVA estimée ne change pas Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · la pièce d'une charge
+Nouveau N17.12-apercu-piece-charge
+la pièce déposée d'une charge (facture du Garage du Port) lue à côté du détail de la charge Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · types de charge montrés au comptable · correction
+Correction proposée F17.12-F14.9-types-de-charge-montres-au-comptable
+Correction de la page « F14.9-types-de-charge-montres-au-comptable » (partie 14). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-F14.9-types-de-charge-montres-au-comptable
+Clair · 1280 px
+Clair · 390 px
+Charges · collaboratrice comptable · correction
+Correction proposée F17.12-R14.2-charges-collaboratrice
+Correction de la page « R14.2-charges-collaboratrice » (partie 14). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-R14.2-charges-collaboratrice
+Clair · 1280 px
+Clair · 390 px
+Charges · charge validée
+Nouveau N17.12-charge-validee-collaboratrice
+La charge Fret Express validée, totaux et TVA à jour. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · modifier une charge
+Nouveau N17.12-modification-charge-formulaire-edition
+formulaire d'une charge « à valider » en modification Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · charge modifiée
+Nouveau N17.12-modification-charge-formulaire-edition-apres
+la liste après la modification, avec l'auteur de la modification Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charges · renvoyer une charge · correction
+Correction proposée F17.12-R14.2-renvoyer-une-charge
+Correction de la page « R14.2-renvoyer-une-charge » (partie 14). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-R14.2-renvoyer-une-charge
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · assistant · correction
+Correction proposée F17.12-F16.16-comptabilite-assistant
+Correction de la page « F16.16-comptabilite-assistant » (partie 16). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-F16.16-comptabilite-assistant
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · sans signataire · correction
+Correction proposée F17.12-F16.16-comptabilite-sans-signataire
+Correction de la page « F16.16-comptabilite-sans-signataire » (partie 16). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-F16.16-comptabilite-sans-signataire
+Clair · 1280 px
+Clair · 390 px
+Comptabilité du dossier · tenue dans PILIQI · correction
+Correction proposée F17.12-F16.16-comptabilite-tenue-dans-piliqi
+Correction de la page « F16.16-comptabilite-tenue-dans-piliqi » (partie 16). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-F16.16-comptabilite-tenue-dans-piliqi
+Clair · 1280 px
+Clair · 390 px
+F17.13 · Factures d'honoraires de 097 : Numéro de la série et état du paiement.
+Mission et honoraires (097) · factures d'honoraires · correction
+Correction proposée F17.12-F17.13-097-mission-et-honoraires-factures
+Les factures d'honoraires corrigées : numéro de la série et état du paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.12-F17.13-097-mission-et-honoraires-factures
+Clair · 1280 px
+Clair · 390 px
+F17.20 · Date et dépôt de la liasse (094, 083 et partie 16) : La liasse ne passe pas par le partenaire EDI ; sa date reste à confirmer.
+Synthèse · client non lié (BNC) · correction
+Correction proposée F17.20-R16.1-synthese-client-non-lie
+Correction de la page « R16.1-synthese-client-non-lie » (partie 16). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.20-R16.1-synthese-client-non-lie
+Clair · 1280 px
+Clair · 390 px
+Déclarations (094) · correction
+Correction proposée F17.20-094-declarations
+La ligne de la liasse corrigée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.20-094-declarations
+Clair · 1280 px
+Clair · 390 px
+Impôts et taxes (083) · correction
+Correction proposée F17.20-083-impots-et-taxes
+La ligne de la liasse corrigée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.20-083-impots-et-taxes
+Clair · 1280 px
+Clair · 390 px
+Impôts et taxes (083) · Troc Multimédia · correction
+Correction proposée F17.20-083-impots-et-taxes-troc-multimedia
+La ligne de la liasse corrigée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.20-083-impots-et-taxes-troc-multimedia
+Clair · 1280 px
+Clair · 390 px
+F17.22 · Rôle « Collaboratrice comptable » (097 et partie 15) : « Comptable au quotidien » n'est pas un rôle ; la signature porte la qualité.
+Vue d'ensemble · Mon cabinet · correction
+Correction proposée F17.22-E15.1-088-vue-d-ensemble
+Correction de la page « E15.1-088-vue-d-ensemble » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.22-E15.1-088-vue-d-ensemble
+Clair · 1280 px
+Clair · 390 px
+Vue d'ensemble · correction
+Correction proposée F17.22-E15.1-088-cabinet-non-verifie
+Correction de la page « E15.1-088-cabinet-non-verifie » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.22-E15.1-088-cabinet-non-verifie
+Clair · 1280 px
+Clair · 390 px
+Vue d'ensemble · administrateur · correction
+Correction proposée F17.22-F15.7-088-administrateur
+Correction de la page « F15.7-088-administrateur » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.22-F15.7-088-administrateur
+Clair · 1280 px
+Clair · 390 px
+Miroir · administrateur · correction
+Correction proposée F17.22-F15.7-098-administrateur
+Correction de la page « F15.7-098-administrateur » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.22-F15.7-098-administrateur
+Clair · 1280 px
+Clair · 390 px
+Poser une question sur cet écran · correction
+Correction proposée F17.22-F15.6-098-poser-une-question
+Correction de la page « F15.6-098-poser-une-question » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.22-F15.6-098-poser-une-question
+Clair · 1280 px
+Clair · 390 px
+Révision vue par la société
+Nouveau N17.17-revision-vue-par-la-societe
+La révision 2027 en cours, lue par J. Morel : six feuilles avec leurs états et leurs visas, les comptes de la feuille Trésorerie et les deux questions du cabinet, avec « Répondre ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Révision vue par la société · pas commencée
+Nouveau N17.17-revision-vue-par-la-societe-aucune-revision
+« Votre cabinet n'a pas encore commencé la révision de 2027. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Révision vue par la société · lien terminé
+Nouveau N17.17-revision-vue-par-la-societe-lien-termine
+« Page introuvable. » : le lien avec le cabinet est terminé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Révision vue par la société · visée au niveau 3
+Nouveau N17.17-revision-vue-par-la-societe-visee-niveau-3
+Révision visée au niveau 3 : toutes les feuilles visées au niveau 2 et aucune question ouverte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mission et honoraires (097) · équipe et signature · correction
+Correction proposée F17.10-F17.22-097-mission-et-honoraires-equipe
+Les rôles et la signature du cabinet, corrigés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F17.10-F17.22-097-mission-et-honoraires-equipe
+Clair · 1280 px
+Clair · 390 px
+Écrans nouveaux
+Écrans qui n'existent pas encore : style de l'espace du cabinet ou de l'espace de la société, marque « Nouvel écran ».
+N17.1 · Clôture de l'exercice : L'assistant en six étapes et ses états : sans signataire, société suspendue, lien terminé, rôle refusé, exercice clos.
+Clôture · étape 1, contrôles bloquants
+Nouvel écran N17.1-cloture-etape-1-controles-bloquants
+Clôture · étape 1, contrôles bloquants Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.1-cloture-etape-1-controles-bloquants
+Clair · 1280 px
+Clair · 390 px
+Clôture · étape 2, rapprochements et lettrages
+Nouvel écran N17.1-cloture-etape-2-rapprochements-et-lettrages
+Clôture · étape 2, rapprochements et lettrages Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · étape 3, inventaire et extournes
+Nouvel écran N17.1-cloture-etape-3-inventaire-et-extournes
+Clôture · étape 3, inventaire et extournes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · étape 4, comptes arrêtés
+Nouvel écran N17.1-cloture-etape-5-comptes-arretes
+Clôture · étape 4, comptes arrêtés Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · étape 5, révision visée
+Nouvel écran N17.1-cloture-etape-4-revision-visee
+Clôture · étape 5, révision visée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Viser la révision · niveau 3
+Nouveau N17.15-fenetre-viser-la-revision-niveau-3
+Fenêtre « Viser la révision de l'exercice 2027 au niveau 3 » : les huit feuilles, toutes visées au niveau 2 ou sans objet, et la note de synthèse écrite. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · révision visée
+Nouveau N17.15-fenetre-viser-la-revision-niveau-3-apres
+Retour à l'étape 5 de la clôture : « Révision visée » faite, « Visée par Claire D. le 03/12/2027 », l'étape 6 en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Viser la révision · feuilles non visées
+Nouveau N17.15-fenetre-viser-la-revision-niveau-3-refus-feuilles
+Refus : « 2 feuilles ne sont pas visées au niveau 2 : Fournisseurs, Personnel. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Viser la révision · sans signataire valable
+Nouveau N17.15-fenetre-viser-la-revision-niveau-3-refus-signataire
+Refus : « Dossier 0427 Atelier Morel n'a pas de signataire valable : désignez-en un. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Révision · niveau 3 visé
+Nouveau N17.15-revision-de-l-exercice-visee-niveau-3
+Retour à la révision : « Révision de l'exercice : niveau 3 · Claire D. · 03/12/2027 », pastille « Visée ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · étape 5, révision sans objet
+Nouvel écran N17.1-cloture-etape-5-revision-sans-objet
+Clôture · étape 5, révision sans objet Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · étape 6, clôture définitive
+Nouvel écran N17.1-cloture-etape-6-cloture-definitive
+Clôture · étape 6, clôture définitive Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · rôle refusé
+Nouvel écran N17.1-cloture-role-refuse
+La clôture refusée à un rôle qui ne la fait pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · dossier sans signataire
+Nouvel écran N17.1-cloture-sans-signataire
+Clôture · dossier sans signataire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · société suspendue
+Nouvel écran N17.1-cloture-societe-suspendue
+Clôture · société suspendue Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · lien terminé
+Nouvel écran N17.1-cloture-lien-termine
+Clôture · lien terminé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clôture · exercice clos
+Nouvel écran N17.1-cloture-exercice-clos
+Clôture · exercice clos Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N17.2 · Liasse et déclarations annuelles : Les imprimés, les relevés remis au client, le dépôt noté.
+Liasse · préparée
+Nouvel écran N17.2-liasse-preparee
+Liasse · préparée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Liasse · déposée et notée
+Nouvel écran N17.2-liasse-deposee-et-notee
+Liasse · déposée et notée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Liasse · noter le dépôt
+Nouvel écran N17.2-noter-le-depot-de-la-liasse
+Liasse · noter le dépôt Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N17.3 · Comptes annuels, attestation et remise : Composer, signer l'attestation, remettre au client, remplacer.
+Livrables · composer
+Nouvel écran N17.3-livrables-composer-et-attestation
+Les livrables de l'exercice avant leur remise. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livrables · composer la plaquette
+Nouveau N17.3-fenetre-composer-la-plaquette
+Sections toujours présentes sans case, trois cases cochées dont la page de commentaires (212 / 4 000), aperçu de la couverture marquée « Projet », « Page 1 sur 14 », « Enregistrer la composition ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livrables · attestation refusée
+Nouvel écran N17.3-attestation-refusee
+L'attestation refusée avant les comptes arrêtés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livrables · remettre au client
+Nouvel écran N17.3-remettre-au-client
+La fenêtre de remise des livrables. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livrables · remis et remplacés
+Nouvel écran N17.3-livrables-remis-et-remplaces
+Les livrables remis, ouverts et remplacés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livrables · client non lié
+Nouvel écran N17.3-livrables-client-non-lie
+Les livrables d'un client non lié. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N17.4 · Temps passé : La saisie de chaque membre et la lecture du signataire.
+Mon temps · saisie et semaine
+Nouvel écran N17.4-mon-temps-saisie-et-semaine
+La saisie du temps passé et la semaine du membre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mon temps · retirer une saisie
+Nouveau N17.4-retrait-saisie-temps-confirmation
+confirmation du retrait d'une saisie de temps (marquée « Retirée », jamais effacée) Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mon temps · corriger une saisie
+Nouveau N17.4-correction-saisie-temps-ligne-semaine-edition
+correction d'une saisie de temps de la semaine Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Mon temps · durée refusée
+Nouvel écran N17.4-mon-temps-duree-refusee
+Une durée refusée dans la page. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Temps passé · dossier par membre
+Nouvel écran N17.4-temps-passe-du-dossier-par-membre
+Le temps du dossier par membre, lu par le signataire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.4-temps-passe-du-dossier-par-membre
+Clair · 1280 px
+Clair · 390 px
+Mon temps · corrigée, retirée, facturée
+Nouvel écran N17.4-mon-temps-corrigee-retiree-facturee
+Une saisie corrigée qui garde l'ancienne valeur, une retirée qui reste, une reprise dans une facture qui ne change plus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N17.5 · Honoraires à facturer : Les lignes à émettre, « Émettre », « Mettre de côté ».
+Honoraires à facturer
+Nouvel écran N17.5-honoraires-a-facturer-liste
+Honoraires à facturer Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Honoraires · cinq factures émises
+Nouveau N17.5-honoraires-facturer-apres-emission-cinq-factures
+honoraires à facturer après l'émission des cinq factures prêtes ; une ligne reste à préciser Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Honoraires · émettre
+Nouvel écran N17.5-honoraires-emettre-une-facture
+Honoraires · émettre Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Honoraires · mettre de côté
+Nouvel écran N17.5-honoraires-mettre-de-cote
+Honoraires · mettre de côté Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Honoraires · lecture sans droit de vendre
+Nouvel écran N17.5-honoraires-lecture-sans-droit-de-vendre
+Honoraires · lecture sans droit de vendre Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N17.6 · Lettre de mission : rédaction et signature du cabinet : Le modèle, les préalables, la signature du cabinet, l'envoi, le dépôt hors de PILIQI.
+Lettre de mission · modèle et rubriques
+Nouvel écran N17.6-lettre-de-mission-modele-et-rubriques
+Lettre de mission · modèle et rubriques Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.6-lettre-de-mission-modele-et-rubriques
+Clair · 1280 px
+Clair · 390 px
+Préparer la lettre · nouvelle version
+Nouveau N17.16-fenetre-preparer-la-lettre-de-mission
+Fenêtre « Préparer la lettre de mission » ouverte par « Repartir du modèle » : le modèle actif, les missions cochées et le choix « Partir de la version du 03/12/2027 » ou « Repartir du modèle ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettre de mission · préparée
+Nouveau N17.16-fenetre-preparer-la-lettre-de-mission-apres
+Retour à la lettre : « Lettre préparée d'après le modèle « Présentation et paie » du 01/12/2027 », rubriques remplies et vides. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Préparer la lettre · première lettre
+Nouveau N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre
+La même fenêtre pour une première lettre : le modèle et les missions, sans choix de version. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Préparer la lettre · aucune mission
+Nouveau N17.16-fenetre-preparer-la-lettre-de-mission-refus
+Refus : « Cochez au moins une mission. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Préparer la lettre · sans modèle
+Nouveau N17.16-fenetre-preparer-la-lettre-de-mission-sans-modele
+« Aucun modèle de lettre de mission : le propriétaire du cabinet les règle dans Méthodes du cabinet. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettre de mission · signer pour le cabinet
+Nouvel écran N17.6-lettre-de-mission-signer-pour-le-cabinet
+Lettre de mission · signer pour le cabinet Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettre de mission · envoyer et versions
+Nouvel écran N17.6-lettre-de-mission-envoyer-au-client-et-versions
+Lettre de mission · envoyer et versions Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.6-lettre-de-mission-envoyer-au-client-et-versions
+Clair · 1280 px
+Clair · 390 px
+Lettre de mission · déposer hors de PILIQI
+Nouvel écran N17.6-lettre-de-mission-deposer-hors-de-piliqi
+Lettre de mission · déposer hors de PILIQI Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.6-lettre-de-mission-deposer-hors-de-piliqi
+Clair · 1280 px
+Clair · 390 px
+N17.7 · Lettre de mission : signature du client : La fenêtre du propriétaire de la société et la lecture d'un administrateur.
+Lettre de mission · signature du client
+Nouvel écran N17.7-lettre-de-mission-signature-du-client
+La fenêtre de signature de la lettre de mission par le propriétaire de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.7-lettre-de-mission-signature-du-client
+Clair · 1280 px
+Clair · 390 px
+Lettre de mission · lecture du PDF
+Nouveau N17.7-lecture-pdf-lettre-mission-version-2
+lecture du PDF de la lettre de mission (version 2) dans une fenêtre Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lettre de mission · lecture par un administrateur
+Nouvel écran N17.7-lettre-de-mission-lecture-par-un-administrateur
+La même fenêtre pour un administrateur qui ne signe pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.7-lettre-de-mission-lecture-par-un-administrateur
+Clair · 1280 px
+Clair · 390 px
+N17.8 · Comptes de paiement des impôts et accord sur la CA3 : La section des réglages fiscaux et la fenêtre d'accord, dans ses états.
+Réglages fiscaux · comptes de paiement des impôts
+Nouvel écran N17.8-reglages-fiscaux-comptes-de-paiement-des-impots
+Les comptes de paiement des impôts dans les réglages fiscaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.8-reglages-fiscaux-comptes-de-paiement-des-impots
+Clair · 1280 px
+Clair · 390 px
+Réglages fiscaux · ajouter un compte
+Nouvel écran N17.8-ajouter-un-compte-de-paiement-des-impots
+La fenêtre d'ajout d'un compte de paiement des impôts. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.8-ajouter-un-compte-de-paiement-des-impots
+Clair · 1280 px
+Clair · 390 px
+Accord sur la CA3 · compte et montant
+Nouvel écran N17.8-accord-sur-la-ca3-compte-et-montant
+Accord sur la CA3 · compte et montant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.8-accord-sur-la-ca3-compte-et-montant
+Clair · 1280 px
+Clair · 390 px
+Accord sur la CA3 · paiement partiel
+Nouvel écran N17.8-accord-sur-la-ca3-paiement-partiel
+Accord sur la CA3 · paiement partiel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.8-accord-sur-la-ca3-paiement-partiel
+Clair · 1280 px
+Clair · 390 px
+Accord sur la CA3 · sans compte enregistré
+Nouvel écran N17.8-accord-sur-la-ca3-sans-compte
+Accord sur la CA3 · sans compte enregistré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.8-accord-sur-la-ca3-sans-compte
+Clair · 1280 px
+Clair · 390 px
+Accord sur une rectificative à la baisse
+Nouvel écran N17.8-accord-sur-une-rectificative-a-la-baisse
+Accord sur une rectificative à la baisse. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.8-accord-sur-une-rectificative-a-la-baisse
+Clair · 1280 px
+Clair · 390 px
+Réglages fiscaux · retirer un compte
+Nouvel écran N17.8-retirer-un-compte-de-paiement-fenetre
+Le retrait d'un compte de paiement des impôts, avec le code de la double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Réglages fiscaux · compte de paiement retiré
+Nouvel écran N17.8-compte-de-paiement-retire
+Le compte retiré reste dans la liste, avec sa date de retrait et sans geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N17.9 · Contrôles de la comptabilité de la société : La page « Contrôles » du propriétaire et de l'expert-comptable déclaré.
+Contrôles de la comptabilité · propriétaire
+Nouvel écran N17.9-controles-de-la-comptabilite-proprietaire
+Les contrôles de la comptabilité de la société, vus par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Contrôles de la comptabilité · expert-comptable déclaré
+Nouvel écran N17.9-controles-de-la-comptabilite-expert-comptable-declare
+Les mêmes contrôles vus par l'expert-comptable déclaré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N17.10 · Dépôts notés et échéances de la société : « Impôts et taxes » et « Noter un dépôt », pour le propriétaire et l'expert-comptable déclaré.
+Impôts et taxes · noter un dépôt, propriétaire
+Nouvel écran N17.10-impots-et-taxes-noter-un-depot-proprietaire
+Impôts et taxes avec « Noter un dépôt », vu par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.10-impots-et-taxes-noter-un-depot-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Noter un dépôt · propriétaire
+Nouvel écran N17.10-noter-un-depot-fenetre-proprietaire
+La fenêtre « Noter un dépôt », vue par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.10-noter-un-depot-fenetre-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Impôts et taxes · expert-comptable déclaré
+Nouvel écran N17.10-impots-et-taxes-expert-comptable-declare
+Impôts et taxes vu par l'expert-comptable déclaré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.10-impots-et-taxes-expert-comptable-declare
+Clair · 1280 px
+Clair · 390 px
+Noter un dépôt · expert-comptable déclaré
+Nouvel écran N17.10-noter-un-depot-fenetre-expert-comptable-declare
+La fenêtre « Noter un dépôt » vue par l'expert-comptable déclaré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.10-noter-un-depot-fenetre-expert-comptable-declare
+Clair · 1280 px
+Clair · 390 px
+Impôts et taxes · dépôt noté
+Nouveau N17.10-impots-et-taxes-depot-note-expert-comptable-declare
+La liasse fiscale 2027 passe à « Faite ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Impôts et taxes · dépôt noté
+Nouvel écran N17.10-impots-et-taxes-depot-note
+Impôts et taxes après la note du dépôt. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N17.10-impots-et-taxes-depot-note
+Clair · 1280 px
+Clair · 390 px
+Questions ouvertes
+Questions sans réponse écrite : l'option a est dessinée pour que l'éditeur voie, elle ne s'applique pas.
+Q17.7 · Qui arrête les comptes annuels : Question ouverte : l'option a est dessinée, non appliquée.
+Arrêter les comptes · option a
+Question ouverte Q17.7-arreter-les-comptes-option-a
+L'option a de Q17.7 : l'arrêté enregistré par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-Q17.7-arreter-les-comptes-option-a
+Clair · 1280 px
+Clair · 390 px
+Comptabilité · comptes arrêtés
+Nouveau N17.7-comptes-arretes-apres-enregistrement-arrete-prop
+comptes arrêtés par le Gérant le 15/04/2028 (option a de Q17.7, question ouverte) Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Viser la feuille · niveau 1
+Nouveau N17.13-fenetre-viser-la-feuille
+Fenêtre « Viser la feuille Trésorerie au niveau 1 » ouverte par Inès B. : résumé de la feuille et texte du visa. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · visée
+Nouveau N17.13-fenetre-viser-la-feuille-apres
+Retour à la feuille : « Version du 03/12/2027, visée par Inès B. (niveau 1). », le niveau 2 revenant à Paul R. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Viser la feuille · niveau 2
+Nouveau N17.13-fenetre-viser-la-feuille-niveau-2
+La même fenêtre pour le niveau 2, ouverte par Paul R. une fois le niveau 1 donné. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Viser la feuille · feuille changée
+Nouveau N17.13-fenetre-viser-la-feuille-refus-version
+Refus : « Cette feuille a changé depuis l'ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir son état. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Viser la feuille · sans collaborateur comptable
+Nouveau N17.13-fenetre-viser-la-feuille-sans-titulaire
+Dossier sans collaborateur comptable : « Visée aux niveaux 1 et 2 par Paul R. : le dossier n'a pas de collaborateur comptable. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rouvrir la feuille · vide
+Nouveau N17.13-fenetre-rouvrir-la-feuille
+Fenêtre « Rouvrir la feuille Trésorerie » ouverte par « Rouvrir » : le motif, exigé, est vide. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Feuille maîtresse · rouverte
+Nouveau N17.13-fenetre-rouvrir-la-feuille-apres
+Retour à la feuille « En cours » : les visas du 03/12/2027 restent à l'historique, grisés, « ne compte plus ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rouvrir la feuille · attestation signée
+Nouveau N17.13-fenetre-rouvrir-la-feuille-refus-attestation
+Refus : « L'attestation est signée : la révision de 2027 ne se rouvre plus. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rouvrir la feuille · remplie
+Nouveau N17.13-fenetre-rouvrir-la-feuille-remplie
+Le motif écrit, prêt pour « Rouvrir la feuille ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

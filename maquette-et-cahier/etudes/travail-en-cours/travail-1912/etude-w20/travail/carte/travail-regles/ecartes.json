@@ -1,0 +1,737 @@
+[
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/cabinet-hors-des-etablissements.md",
+  "ligne": 27,
+  "texte": "    - L'export d'un journal, pour un mois ou un exercice, se fait en CSV pour un tableur français (UTF-8 avec BOM, point-virgule, virgule décimale, dates JJ/MM/AAAA) ou en XLSX (montants en vrais nomb"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/catalogue.md",
+  "ligne": 44,
+  "texte": "  - Dans un établissement qui a coché « Hébergement », une formule à prix unique (chambre et petit-déjeuner, demi-pension) garde de même sur sa fiche ses composants et leur prix TTC à la carte, dont l"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/charges-et-tva.md",
+  "ligne": 91,
+  "texte": "    - Excel, trois feuilles (tableau, liste des charges, TVA par mois) : montants en vrais nombres, aucune formule, un texte qui commencerait comme une formule précédé d'une apostrophe."
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/emails-audit-fichiers.md",
+  "ligne": 78,
+  "texte": "  - Tout CSV et tout tableur fait précéder d'une apostrophe un texte qui commence comme une formule (la cellule `=SOMME(A1:A9)` s'écrit `'=SOMME(A1:A9)`)."
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/emails-audit-fichiers.md",
+  "ligne": 92,
+  "texte": "    - Un fichier d'import (clients, services, articles fabriqués, fournisseurs, inventaire d'ouverture) est un CSV au modèle de PILIQI : UTF-8, une marque d'ordre des octets acceptée, séparateur point"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/hebergement-chantiers-location.md",
+  "ligne": 30,
+  "texte": "    - pour une formule à prix unique (chambre et petit-déjeuner, demi-pension), dont la fiche garde les composants et leur prix TTC à la carte, comme un menu (voir « Clients, produits, fournisseurs »)"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/hebergement-chantiers-location.md",
+  "ligne": 42,
+  "texte": "    - Une formule à prix unique d'un hébergement dont la nuitée est exonérée se partage comme un menu (voir « Prix et TVA des ventes », « Restauration ») : la part de l'hébergement est une ligne exoné"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/prix-et-tva.md",
+  "ligne": 25,
+  "texte": "    - Le barème de l'établissement (Paramètres, « Prix de vente ») peut ramener ce prix à un prix rond, selon la formule que l'établissement choisit quand il coche « Arrondir le prix de vente », décoc"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/prix-et-tva.md",
+  "ligne": 26,
+  "texte": "    - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + le taux de TVA que porte la vente du produit : 0 % en franchise en base, au remboursement forf"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/prix-et-tva.md",
+  "ligne": 27,
+  "texte": "    - Ces trois formules restent celles du nouveau PILIQI ; le bouton « Essayer le barème » montre le prix obtenu avant tout enregistrement, sans rien écrire."
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/prix-et-tva.md",
+  "ligne": 28,
+  "texte": "    - Quand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sous 2,50 € pour le multiple de 5 €, sous 0,50 € pour l'euro), et quand « Arrondir le prix de vente » n'est pas"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/prix-et-tva.md",
+  "ligne": 34,
+  "texte": "      - le barème ne donne jamais un prix sous le seuil : quand sa formule y tombe, il prend le cran suivant de la même formule (l'euro suivant, le multiple de 5 € suivant, le prix en 9 de la dizaine "
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/prix-et-tva.md",
+  "ligne": 38,
+  "texte": "    - Le bénéfice du barème est un pourcentage du prix d'achat du barème, saisi dans les paramètres « Prix de vente » de l'établissement, de 0 % à 1 000 % avec deux décimales, 0 % au départ, réglage d"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/prix-et-tva.md",
+  "ligne": 63,
+  "texte": "      - En Corse, une pension ou une demi-pension à prix unique se partage comme un menu (ligne « Un menu à prix unique » ci-dessus), au prorata des prix TTC à la carte de ses composants gardés sur sa"
+ },
+ {
+  "fichier": "/home/user/piliqiediteur/.claude/rules/tva-exigible-et-regimes.md",
+  "ligne": 49,
+  "texte": "    - Tant qu'il n'est pas utilisé, il garde sa répartition : sa part cumulée de k suit la même formule, avec R' et a(k) ; sa TVA cumulée de k est arrondi(w(k) × R' ÷ α)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/1-cahier-des-charges.md",
+  "ligne": 362,
+  "texte": "| Le responsable de l'établissement | Inscrit chaque rachat de son établissement, au moment où il a lieu. Complète une pièce oubliée par une mention datée. | Ne voit pas le livre des autres établissem"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/1-cahier-des-charges.md",
+  "ligne": 1067,
+  "texte": "| EF-M18-16 | Rôles par établissement côté société, les mêmes que dans Piliqi : propriétaire, administrateur de tous les établissements, administrateur d'une partie des établissements, responsable d'é"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/5-plan-de-construction.md",
+  "ligne": 1116,
+  "texte": "  - chaque formule, chaque milieu, chaque bord de dizaine ;"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/5-plan-de-construction.md",
+  "ligne": 1120,
+  "texte": "- **Marques** : « À revoir après une étude : correction S148 (les écrans 026 et 064 doivent montrer les trois formules de la règle) ; anciennes maquettes n° 18 »."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/5-plan-de-construction.md",
+  "ligne": 1533,
+  "texte": "- **Règles appliquées** : `emails-audit-fichiers.md`, « Téléchargement des documents par période » et ses sous-puces ; `isolation-espace-de-la-societe.md`, « Téléchargement des documents par période »"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/5-plan-de-construction.md",
+  "ligne": 1755,
+  "texte": "  - export : état des charges en PDF et en Excel, mêmes requêtes que la page, aucune formule, texte désamorcé, journal d'audit sans contenu ;"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/5-plan-de-construction.md",
+  "ligne": 1840,
+  "texte": "  - export des listes : mêmes requêtes que l'écran, formules désamorcées ;"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/5-plan-de-construction.md",
+  "ligne": 2760,
+  "texte": "  - étude de la partie 19 (M19.56) : chaque cas de D1 à D6, la limite de douze mois du rappel de part et d'autre, deux comptes qui comptent la même fiche en même temps (groupe `concurrence`), deux val"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/5-plan-de-construction.md",
+  "ligne": 5486,
+  "texte": "Treize maquettes s'intègrent en partie et une telle quelle. Les quinze « déjà couvertes » et les trois « dépassées » ne changent aucun lot. Les trois choix que la note soumettait à l'éditeur sont tran"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/5-plan-de-construction.md",
+  "ligne": 5597,
+  "texte": "| S148 | Produits : naissance, fiche, archivage, barème | L17, L19 | 070 non codé et les trois formules de la règle codées ; marque « À revoir » pour les écrans 026 et 064 |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/2-base-de-donnees/formules_abonnement.md",
+  "ligne": 41,
+  "texte": "  - `formules_abonnement_dates_dans_l_ordre` : `annoncee_le <= valable_du AND (valable_au IS NULL OR valable_au >= valable_du)`"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/2-base-de-donnees/formules_abonnement.md",
+  "ligne": 42,
+  "texte": "  - `formules_abonnement_limites_objet` : `jsonb_typeof(limites) = 'object' AND jsonb_typeof(fonctionnalites) = 'array'`"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/2-base-de-donnees/formules_abonnement.md",
+  "ligne": 44,
+  "texte": "  - `formules_abonnement_sans_suppression_delete`"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/2-base-de-donnees/formules_abonnement.md",
+  "ligne": 45,
+  "texte": "  - `formules_abonnement_sans_suppression_truncate`"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/2-base-de-donnees/formules_abonnement.md",
+  "ligne": 46,
+  "texte": "  - `formules_abonnement_figee`"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/2-base-de-donnees/formules_abonnement.md",
+  "ligne": 47,
+  "texte": "  - `formules_abonnement_sans_chevauchement`"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/2-base-de-donnees/formules_abonnement.md",
+  "ligne": 49,
+  "texte": "  - `formules_abonnement_sans_suppression_delete` et `formules_abonnement_sans_suppression_truncate` : refusent toute suppression et tout `TRUNCATE` ; une facture de PILIQI cite sa version pour dix an"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/2-base-de-donnees/imports_fichiers.md",
+  "ligne": 82,
+  "texte": "- Le fichier est un fichier reçu, contrôlé avant tout aperçu (CSV au modèle de PILIQI, UTF-8 valide sans octet nul, type lu dans son contenu, antivirus), puis lu par une tâche en file d'attente par pa"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 65,
+  "texte": "- Clair : prix du matériel et des paiements, unité « par point de vente ». Pas clair : formules de la caisse, essai, conformité."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 195,
+  "texte": "- Tarifs : aucun ; des formules (Basic, Starter, Premium) au contenu « à définir ensemble »."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 229,
+  "texte": "- Tarifs : aucun montant ; « facturé par chambre », exemple pour 10 chambres derrière un formulaire ; frais de paiement à part ; aide 24 h/24 pour la formule Pro."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 314,
+  "texte": "- Tarifs : formule gratuite (devis et factures), puis payantes de 12,50 € à 250 € HT/mois selon des comparateurs ; non affichés sur l'accueil ; essai de 14 jours."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 315,
+  "texte": "- Aide : humaine, en France, par chat, e-mail ou téléphone « selon la formule »."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 411,
+  "texte": "| 5 | Tactill | commerce indépendant | Demander un devis | B, M | 5 étoiles (sans nombre) | R (29-69 €) | formule | R (15 j) / vidéo | « certifiée », sans détail | — | — | téléphone |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 413,
+  "texte": "| 7 | Kash.click | petit commerce | Créer ma caisse gratuite | M | « 2 million » (invérifiable) | oui, en dollars | formule | gratuit / vidéo | affirmée, sans norme | — | flou | formulaire |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 428,
+  "texte": "| 22 | Batappli | bâtiment | S'abonner | M, problèmes | 4,7/5 (668 avis), CAPEB, FFB | oui, HT | formule, utilisateur | 10 j / oui | sans objet | — | — | téléphone, horaires publiés |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 431,
+  "texte": "| 25 | Costructor | bâtiment | Essayez, c'est gratuit | B, M | 4,9/5 (650 avis) | non | formule | 14 j / oui | « compatible loi anti-fraude » | — | — | France, selon formule |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 432,
+  "texte": "| 26 | Booqable | location | Start free trial | M, étapes | 4,8 (1 000 avis) | oui, en dollars | formule | 14 j / oui | sans objet | — | — | — |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 433,
+  "texte": "| 27 | Louez | location | Start for free | M, B | 14 500 loueurs | oui, en dollars | % ou formule | gratuit / oui | sans objet | Europe, hébergeurs nommés | — | formulaire |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-caisse-et-metiers.md",
+  "ligne": 513,
+  "texte": "9. « Illimité » démenti plus bas par des crédits limités (Batappli) ou une aide réservée aux formules payantes (Costructor)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 44,
+  "texte": "- **Tarifs** : prix affichés HT par mois, par utilisateur (une personne par formule) : 7 €, 14 €, 24 €, 79 € ; « jusqu'à 1200 factures/an » ; essai de 15 jours ; sans engagement, résiliation à tout mo"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 57,
+  "texte": "- **Tarifs** (page « prix ») : deux formules, TPE (moins de 10 salariés) à 97 € par utilisateur et par mois, « Dès 58.2€/mois » avec un engagement de 3 ans (remises de 20 %, 30 %, 40 % sur 1, 2 ou 3 a"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 70,
+  "texte": "- **Tarifs** : HT, par utilisateur, deux utilisateurs au moins pour l'offre groupée ; 29 € à 99 € par mois selon le produit et la formule ; **engagement de 12 mois** ; quotas (factures par mois, signa"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 74,
+  "texte": "- **Clair** : le découpage par taille dès l'accueil ; un bloc « souverain, sécurisé » concret. **Pas clair** : grille de prix très chargée (trois produits × trois formules × quotas), engagement annuel"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 83,
+  "texte": "- **Tarifs** : une formule gratuite, puis des formules HT par mois selon le **nombre de salariés** (9,99 € à 65,99 €, sur devis au-delà de 20) ; factures illimitées ; 60 jours d'essai ; sans engagemen"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 96,
+  "texte": "- **Tarifs** : par entreprise, jamais par utilisateur ; une formule à 0 €, puis 9 € à 149 € HT par mois selon le statut juridique et le niveau d'accompagnement (expert-comptable inclus dans les plus c"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 109,
+  "texte": "- **Tarifs** : deux formules HT, 29 € et 49 € par mois (290 € et 490 € par an) ; un accès inclus puis 9 € par utilisateur ; quotas (signatures, virements, OCR, comptes bancaires, stockage) ; essai de "
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 118,
+  "texte": "- **Accueil** : « Devis, factures et paiements : maîtrisés en 2 minutes, gratuitement » ; « Simple même pour un débutant, conforme à la facture électronique et gratuit pour tous depuis 10 ans. » ; bou"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 122,
+  "texte": "- **Tarifs** : gratuit « Sans limite de temps, de factures, ni de clients » ; formules payantes nommées sans prix sur l'accueil."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 135,
+  "texte": "- **Tarifs** : sur l'accueil : 0 €, 9 €, 15 €, 33 € HT par mois ; 14 jours d'essai ; jusqu'à 20 % de moins à l'année ; la formule gratuite « sans carte bancaire »."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 138,
+  "texte": "- **Démo, essai, aide** : pas de démonstration ; centre d'aide, webinaires ; assistance juridique dans la formule la plus chère."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 148,
+  "texte": "- **Tarifs** : une seule formule, 12,50 € TTC par mois à l'année, tout inclus ; aucune commission sur les virements."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 152,
+  "texte": "- **Clair** : sections numérotées, une seule formule, prix TTC ; dit franchement qu'il est une solution compatible et nomme sa plateforme. **Pas clair** : aucun mot sur la sécurité et l'hébergement."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 188,
+  "texte": "- **Enseignement** : plusieurs pages d'un même éditeur donnent des prix d'appel différents ; « le prix final dépend du pack, du nombre d'utilisateurs, des options et de la formule d'assistance »."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 218,
+  "texte": "- **Preuves** : logos de cabinets connus ; NF 203 ; Qualiopi ; « Certifié RGPD » (le RGPD ne délivre pas de certificat sous ce nom : formule à éviter)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 285,
+  "texte": "- **Accueil** : « Tout votre business sur une plateforme. » ; « Simple, efficace, et abordable ! » et un prix par mois pour « TOUTES les apps » (affiché en dollars canadiens à la lecture : le site dev"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 306,
+  "texte": "- **Tarifs** : pas de prix sur l'accueil ; une formule gratuite pour les micro-entrepreneurs ; 30 jours d'essai « sans engagement, sans frais d'installation ni carte de crédit » ; « plusieurs entrepri"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 307,
+  "texte": "- **Facture électronique** : plateforme agréée (sur la liste officielle), incluse dans toutes les formules ; pas de dates."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 317,
+  "texte": "- **Clair** : l'origine des chiffres dite (« étude interne ») ; prix par taille sur l'accueil. **Pas clair** : trois prix pour la même formule selon la banque du client."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 410,
+  "texte": "- **Tarifs** : trois formules ; un interrupteur « assujetti à la TVA / non assujetti » ; **prix de lancement et prix normal côte à côte**, hors TVA dit ; options chiffrées."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 418,
+  "texte": "- **Tarifs** : quatre formules par entreprise, **limite exprimée en clients facturés** (5, 50, illimité) ; personnes de l'équipe à 11 $ par mois chacune ; 30 jours d'essai sans carte ; **« 30-day mone"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 439,
+  "texte": "| 5 | Indy | indépendants | « Démarrer » | oui | entreprise, selon le statut | formule gratuite | sans | lien seulement | PA (« ex-PDP ») ; pas de dates | vidéo de 5 min |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 441,
+  "texte": "| 7 | Henrri | TPE, micro, associations | « Créez un compte gratuit » | oui, page à part | nombre de comptes | formule gratuite | sans | France ; disponibilité constatée par huissier | SC, plateforme "
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 443,
+  "texte": "| 9 | Freebe | indépendants | « Essayer 30 jours gratuitement » | oui, TTC | formule unique | 30 j sans carte | résiliable en un clic | — | SC (SUPER PDP) ; dates justes | vidéo |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 444,
+  "texte": "| 10 | Zervant | petites entreprises | « Créer un compte gratuit » | page à part | — | formule gratuite | — | — | « sera » une « PDP » : périmé | non |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 471,
+  "texte": "| 37 | Xero (R.-U.) | petites | « Get one month free » | oui, hors TVA dit | formule | 1 mois | — | — | obligation du pays en tête | non |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 472,
+  "texte": "| 38 | FreshBooks (É.-U.) | petites | « Buy Now & Save » | page à part | formule + par personne | 30 j sans carte | remboursé sous 30 j | lien seulement | — | non |"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 493,
+  "texte": "- Un essai gratuit (7 à 60 jours) ou une formule gratuite, « sans engagement », souvent « sans carte bancaire »."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 503,
+  "texte": "4. **Un prix lisible, avec son unité et ses conditions à côté.** Stripe (chaque prix porte son unité), Xero (prix de lancement et prix normal côte à côte, TVA dite), Freebe (une formule, en TTC), Abby"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 515,
+  "texte": "- **Prix cachés ou conditionnels** : « Dès 58.2€/mois » qui suppose trois ans d'engagement sans le dire (Axonaut) ; engagement de 12 mois, quotas et prix barrés d'une promotion (Sellsy) ; prix d'appel"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/etude-des-sites-gestion.md",
+  "ligne": 541,
+  "texte": "   - Ailleurs : aucun site ne compte ni ne présente le travail par établissement ; Libeo parle de « multi-établissements » pour les seuls achats, VosFactures de « plusieurs entreprises sur un seul com"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 1379,
+  "texte": "        \"texte\": \"Un seul prix par établissement ouvert et par mois, toutes les fonctions comprises, celles des activités cochées aussi : la règle compte les établissements, et chaque fonction que mon"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 1384,
+  "texte": "        \"texte\": \"Deux ou trois formules, chacune avec ses fonctions, comme la feuille de route le prévoit (« plans, limites, fonctionnalités par plan »).\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2419,
+  "texte": "    \"source\": \"`prix-et-tva.md` (« une remise qui met une ligne d'un produit suivi en stock sous son seuil avertit, sans refuser : « Ce prix est sous votre prix d'achat. » »). Complète l'idée 27.\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2429,
+  "texte": "    \"source\": \"`achats-et-stock.md` (« un achat dont la marchandise arrive avant la facture se valide « Facture à recevoir » ») et (« le stock entre au coût attendu ») et (« la facture arrivée, « Join"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2439,
+  "texte": "    \"source\": \"`tableau-de-bord.md` (« « Comparer avec l'année précédente » ») et (« marge brute des articles suivis au coût moyen rejoué du grand livre ») et (« meilleurs produits ») et (« « Tous mes"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2480,
+  "texte": "    \"source\": \"`equipe-du-cabinet.md` (« Le signataire signe d'abord, avec la double authentification redemandée ») et (« puis seul le propriétaire du client la signe, dans « Mon cabinet », avec la do"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2500,
+  "texte": "    \"source\": \"`abonnements.md` (« de la formule de base à la formule complète, qui a toutes les fonctions de PILIQI ») ; `comparaison/formules/questions.txt`, QA1.\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2505,
+  "texte": "        \"texte\": \"Trois formules, un prix HT par établissement compté et par mois : Légère 15 € (50 factures par mois), Étendue 29 € (300 factures, chiffres clés, graphiques, « Trésorerie »), Complète"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2510,
+  "texte": "        \"texte\": \"Deux formules : Légère 15 € (50 factures) et Complète 49 € (sans limite, toutes les fonctions).\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2515,
+  "texte": "        \"texte\": \"Les trois formules de a, sans aucune fonction réservée : seule la limite de factures change.\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2523,
+  "texte": "    \"section\": \"Les formules\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2526,
+  "texte": "    \"source\": \"`comparaison/formules/regles-proposees.md` (« Les trois formules, prix HT par établissement compté et par mois ») ; `abonnements.md` (« chacune avec son prix mensuel HT par établissemen"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2527,
+  "texte": "    \"conditionnelle\": \"QA1 de l'étude des formules (Q24.1) ; si l'éditeur retient aussi QL3, QL4 et QL8 de l'étude des logiciels, l'Étendue nomme en plus « vos semaines à venir, vos commandes proposée"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2533,
+  "texte": "    \"section\": \"Les formules\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2536,
+  "texte": "    \"source\": \"`comparaison/formules/regles-proposees.md` (« ne comptent jamais les tickets, les avoirs, les devis, les reçus, les factures d'acompte ni la facture qui remplace une facture de la série"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2537,
+  "texte": "    \"conditionnelle\": \"QA2 de l'étude des formules\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2546,
+  "texte": "    \"source\": \"`comparaison/formules/regles-proposees.md` (« Une limite de formule ne bloque jamais rien, ni une facture, ni une vente à la caisse ») et (« À 80 % de la limite, à la limite et à la pre"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2547,
+  "texte": "    \"conditionnelle\": \"QA3 et QA4 de l'étude des formules\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2553,
+  "texte": "    \"section\": \"Les formules\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2556,
+  "texte": "    \"source\": \"`ecrans.md` (« Un geste qui ne change que l'affichage n'appelle jamais le serveur ») ; `comparaison/formules/regles-proposees.md`.\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2557,
+  "texte": "    \"conditionnelle\": \"QA1 de l'étude des formules (Q24.1)\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2566,
+  "texte": "    \"source\": \"`abonnements.md` (« Ni un impayé, ni une suspension, ni une limite de formule ne bloque jamais ») ; `societe-et-etablissements.md` (« Ce qu'a tout établissement, sans case ») ; `compara"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2571,
+  "texte": "        \"texte\": \"Un bloc « Dans chaque formule » sous le tableau : caisse sécurisée et clôtures, facture électronique par plateforme agréée, comptabilité et FEC, courrier recommandé de la vérificatio"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2576,
+  "texte": "        \"texte\": \"« Tout compris » sous la seule formule Complète, et la liste des fonctions sous chacune des deux autres.\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2584,
+  "texte": "    \"section\": \"Changer de formule\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2587,
+  "texte": "    \"source\": \"`comparaison/formules/regles-proposees.md` (« monter prend effet le jour même, descendre à la fin du jour qu'il choisit ») et (« Descendre n'efface rien »).\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2588,
+  "texte": "    \"conditionnelle\": \"QA7 de l'étude des formules\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2597,
+  "texte": "    \"source\": \"`comparaison/formules/regles-proposees.md` (« la société garde, pour chaque formule, le prix, la limite et le supplément en vigueur à sa validation ») ; `abonnements.md` (« aucune hauss"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2598,
+  "texte": "    \"conditionnelle\": \"QA7 de l'étude des formules\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2607,
+  "texte": "    \"source\": \"`comparaison/formules/regles-proposees.md` (« Un cabinet choisit sa formule comme toute société ») et (« la formule d'une société ne change jamais ce que lisent ou font son cabinet lié "
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2608,
+  "texte": "    \"conditionnelle\": \"QA6 de l'étude des formules\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2617,
+  "texte": "    \"source\": \"`comparaison/formules/etude-formules.md`, § 3 (« dès », prix barrés et badges relevés chez Dougs, Sage, Sellsy et Axonaut).\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2618,
+  "texte": "    \"conditionnelle\": \"QA1 de l'étude des formules (Q24.1)\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2627,
+  "texte": "    \"source\": \"`comparaison/formules/regles-proposees.md` (« Les trois formules ») ; `abonnements.md` (« La société résilie à tout moment, en ligne, sans frais ni préavis »).\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2628,
+  "texte": "    \"conditionnelle\": \"QA1 de l'étude des formules (Q24.1)\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2921,
+  "texte": "    \"source\": \" Option a de Claude ramenée à QA11 a de l'étude des formules (`comparaison/formules/questions.txt`) : la proposition « à partir de … » de l'étude de l'aspect est retirée.\","
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.json",
+  "ligne": 2926,
+  "texte": "        \"texte\": \"Les trois prix ensemble, « 15 €, 29 € ou 49 € HT par établissement et par mois », sans « dès », sans « à partir de », sans « tout compris » et sans formule mise en avant ; les formul"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 518,
+  "texte": "- a. (recommandée) Un seul prix par établissement ouvert et par mois, toutes les fonctions comprises, celles des activités cochées aussi : la règle compte les établissements, et chaque fonction que mo"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 519,
+  "texte": "- b. Deux ou trois formules, chacune avec ses fonctions, comme la feuille de route le prévoit (« plans, limites, fonctionnalités par plan »)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1006,
+  "texte": "- Complète l'idée 27."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1010,
+  "texte": "- Complète l'idée 26."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1016,
+  "texte": "- Complète l'idée 42."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1038,
+  "texte": "- Complète l'idée 97."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1068,
+  "texte": "Étude des formules du 14/12/2026 (`comparaison/formules/etude-formules.md`), après la décision de l'éditeur du 14/12/2026 : plusieurs formules, de la base à la complète (`abonnements.md` l. 25). Les i"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1073,
+  "texte": "- **a (décision de Claude, option recommandée)** : Trois formules, un prix HT par établissement compté et par mois : Légère 15 € (50 factures par mois), Étendue 29 € (300 factures, chiffres clés, grap"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1074,
+  "texte": "- **b** : Deux formules : Légère 15 € (50 factures) et Complète 49 € (sans limite, toutes les fonctions)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1075,
+  "texte": "- **c** : Les trois formules de a, sans aucune fonction réservée : seule la limite de factures change."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1076,
+  "texte": "- Source : `abonnements.md` (« de la formule de base à la formule complète, qui a toutes les fonctions de PILIQI ») ; `comparaison/formules/questions.txt`, QA1."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1079,
+  "texte": "- Source : `comparaison/formules/regles-proposees.md` (« Les trois formules, prix HT par établissement compté et par mois ») ; `abonnements.md` (« chacune avec son prix mensuel HT par établissement co"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1080,
+  "texte": "- Vaut si : QA1 de l'étude des formules (Q24.1) ; si l'éditeur retient aussi QL3, QL4 et QL8 de l'étude des logiciels, l'Étendue nomme en plus « vos semaines à venir, vos commandes proposées depuis le"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1083,
+  "texte": "- Source : `comparaison/formules/regles-proposees.md` (« ne comptent jamais les tickets, les avoirs, les devis, les reçus, les factures d'acompte ni la facture qui remplace une facture de la série « F"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1084,
+  "texte": "- Vaut si : QA2 de l'étude des formules."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1087,
+  "texte": "- Source : `comparaison/formules/regles-proposees.md` (« Une limite de formule ne bloque jamais rien, ni une facture, ni une vente à la caisse ») et (« À 80 % de la limite, à la limite et à la premièr"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1088,
+  "texte": "- Vaut si : QA3 et QA4 de l'étude des formules."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1091,
+  "texte": "- Source : `ecrans.md` (« Un geste qui ne change que l'affichage n'appelle jamais le serveur ») ; `comparaison/formules/regles-proposees.md`."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1092,
+  "texte": "- Vaut si : QA1 de l'étude des formules (Q24.1)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1095,
+  "texte": "- **a (décision de Claude, option recommandée)** : Un bloc « Dans chaque formule » sous le tableau : caisse sécurisée et clôtures, facture électronique par plateforme agréée, comptabilité et FEC, cour"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1096,
+  "texte": "- **b** : « Tout compris » sous la seule formule Complète, et la liste des fonctions sous chacune des deux autres."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1097,
+  "texte": "- Source : `abonnements.md` (« Ni un impayé, ni une suspension, ni une limite de formule ne bloque jamais ») ; `societe-et-etablissements.md` (« Ce qu'a tout établissement, sans case ») ; `comparaison"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1100,
+  "texte": "- Source : `comparaison/formules/regles-proposees.md` (« monter prend effet le jour même, descendre à la fin du jour qu'il choisit ») et (« Descendre n'efface rien »)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1101,
+  "texte": "- Vaut si : QA7 de l'étude des formules."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1104,
+  "texte": "- Source : `comparaison/formules/regles-proposees.md` (« la société garde, pour chaque formule, le prix, la limite et le supplément en vigueur à sa validation ») ; `abonnements.md` (« aucune hausse da"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1105,
+  "texte": "- Vaut si : QA7 de l'étude des formules."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1108,
+  "texte": "- Source : `comparaison/formules/regles-proposees.md` (« Un cabinet choisit sa formule comme toute société ») et (« la formule d'une société ne change jamais ce que lisent ou font son cabinet lié et s"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1109,
+  "texte": "- Vaut si : QA6 de l'étude des formules."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1112,
+  "texte": "- Source : `comparaison/formules/etude-formules.md`, § 3 (« dès », prix barrés et badges relevés chez Dougs, Sage, Sellsy et Axonaut)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1113,
+  "texte": "- Vaut si : QA1 de l'étude des formules (Q24.1)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1118,
+  "texte": "- Source : `comparaison/formules/regles-proposees.md` (« Les trois formules ») ; `abonnements.md` (« La société résilie à tout moment, en ligne, sans frais ni préavis »)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1119,
+  "texte": "- Vaut si : QA1 de l'étude des formules (Q24.1)."
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1183,
+  "texte": "- **a (décision de Claude, option recommandée)** : Les trois prix ensemble, « 15 €, 29 € ou 49 € HT par établissement et par mois », sans « dès », sans « à partir de », sans « tout compris » et sans f"
+ },
+ {
+  "fichier": "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/cahier/9-site-public/idees-des-pages.md",
+  "ligne": 1185,
+  "texte": "- Source :  Option a de Claude ramenée à QA11 a de l'étude des formules (`comparaison/formules/questions.txt`) : la proposition « à partir de … » de l'étude de l'aspect est retirée."
+ }
+]

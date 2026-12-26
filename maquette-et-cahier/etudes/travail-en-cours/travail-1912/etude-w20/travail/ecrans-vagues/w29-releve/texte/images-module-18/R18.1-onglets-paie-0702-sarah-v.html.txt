@@ -1,0 +1,74 @@
+Paie et DSN · 0702 · Sarah V. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Paie et DSN · 0702 · Sarah V. · dossier sans signataire : l'onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Sarah V., gestionnaire de paie : la paie et la DSN de novembre d'un dossier sans signataire, aucune fenêtre ouverte (missions-du-cabinet.md l. 15).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, l'en-tête, le menu et la page se cliquent et tout s'y fait au clavier ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · « Ce dossier n'a pas de signataire : rien ne se dépose, ne se note ni ne se remet. » : sans signataire valable, rien ne part ni ne se note, et le dossier n'accepte que la collecte des pièces, la saisie en brouillard et les questions au client (equipe-du-cabinet.md l. 27, l. 31 et l. 33).
+Ajout · « Paie et DSN » s'ouvre au gestionnaire de paie du dossier (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 41).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Lié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Ce dossier n'a pas de signataire : rien ne se dépose, ne se note ni ne se remet.
+Seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles.
+Votre rôle dans ce dossier : Gestionnaire de paie dépose les pièces de paie et note les DSN
+Salariés
+6
+au journal de paie de novembre
+Brut de novembre
+12 900,00 €
+repris du journal de paie
+Net du mois
+9 776,00 €
+repris du journal de paie
+Charges patronales
+2 451,00 €
+au dépôt du journal
+DSN de novembre · échéance le 15/12/2027
+Pièces de paie déposées
+2 À déposer avant le 15/12
+3 Déposée (notée)
+État À déposer avant le 15/12/2027
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Noter le dépôt de la DSN Déposer les pièces de paie

@@ -1,0 +1,199 @@
+Bilan d'ouverture · dossier 0719 · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Bilan d'ouverture du dossier 0719 : la page que « Préparer le bilan d'ouverture » ouvre sur l'étape 3 de la mise en place de SARL Boulangerie des Quais, pour Claire D., propriétaire du cabinet : la société tenait sa comptabilité ailleurs ; une balance importée, contrôlée équilibrée, est prête à valider par le cabinet qui tient la comptabilité (comptabilite-cloture-banque-et-tresorerie.md l. 24 à 28).
+Ajout · le premier exercice tenu dans PILIQI d'une société qui tenait sa comptabilité ailleurs s'ouvre par un bilan d'ouverture égal au bilan de clôture précédent (C. com., L. 123-19), importé d'un FEC ou d'une balance, ou saisi (comptabilite-cloture-banque-et-tresorerie.md l. 24 et l. 25).
+Ajout · le contrôle d'équilibre : total des débits égal au total des crédits, écart 0,00 € ; le résultat de l'exercice précédent reste en 120 jusqu'à son affectation ; les comptes de tiers gardent leurs comptes auxiliaires (comptabilite-cloture-banque-et-tresorerie.md l. 25 à 27).
+Ajout · validé par qui tient la comptabilité, il donne l'écriture d'à-nouveaux au journal AN ; aucune écriture saisie de l'exercice ne se valide avant lui ; le geste porte son jeton unique (comptabilite-cloture-banque-et-tresorerie.md l. 26).
+Ajout · le dossier garde son en-tête, son menu et ses onglets : l'étape 3 de « Mise en place » y mène, d'où l'onglet « Mise en place » allumé ; le modèle N11.14 est celui de l'espace de la société, repris ici dans le dossier du cabinet (production-comptable-du-cabinet.md l. 16).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d'audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers
+› Dossier 0719
+0719
+SARL Boulangerie des Quais
+Boulangerie-pâtisserie · 4 salariés · Société commerciale à l'IS · invitation envoyée le 28/11/2027
+Mise en place · 0/6 Invitation envoyée CD
+Mise en place
+Fiche du dossier
+Lettre de mission
+Bilan d'ouverture
+Premier exercice tenu dans PILIQI : il s'ouvre par le bilan de clôture de l'exercice précédent, tenu ailleurs.
+Recommencer
+Valider le bilan d'ouverture
+Source du bilan d'ouverture
+[CHAMP ] FEC de l'exercice précédent
+PILIQI en lit les soldes des classes 1 à 5, par compte et par compte auxiliaire.
+[CHAMP ] Balance (CSV)
+Compte, libellé, auxiliaire, débit, crédit.
+[CHAMP ] Saisie
+Vous saisissez chaque compte et son solde.
+Fichier
+Contrôlé
+Fichier balance-2026-boulangerie-des-quais.csv
+Déposé le 03/12/2027 par Claire D.
+Exercice repris 01/01/2026 – 31/12/2026
+Aperçu des comptes
+Équilibrée
+Compte
+Libellé
+Auxiliaire
+Débit
+Crédit
+2135
+Installations générales, agencements
+–
+21 500,00
+–
+2154
+Matériel industriel
+–
+38 400,00
+–
+2183
+Matériel de bureau et matériel informatique
+–
+4 200,00
+–
+2184
+Mobilier
+–
+6 800,00
+–
+28154
+Amortissements du matériel industriel
+–
+–
+14 200,00
+28183
+Amortissements du matériel de bureau et du matériel informatique
+–
+–
+3 150,00
+28184
+Amortissements du mobilier
+–
+–
+2 450,00
+31
+Matières premières
+–
+3 150,00
+–
+411
+Clients
+Mairie de Villeurbanne
+1 860,00
+–
+411
+Clients
+Traiteur Les Quais
+640,00
+–
+44566
+TVA déductible sur autres biens et services
+–
+1 275,00
+–
+512
+Banque
+–
+24 318,55
+–
+530
+Caisse
+–
+420,00
+–
+401
+Fournisseurs
+Grands Moulins du Rhône
+–
+4 920,00
+401
+Fournisseurs
+Crèmerie Lyonnaise
+–
+1 380,00
+421
+Personnel, rémunérations dues
+–
+–
+6 120,00
+431
+Sécurité sociale
+–
+–
+4 980,00
+44571
+TVA collectée
+–
+–
+2 340,00
+164
+Emprunts auprès des établissements de crédit
+–
+–
+28 000,00
+101
+Capital
+–
+–
+8 000,00
+1068
+Autres réserves
+–
+–
+5 000,00
+110
+Report à nouveau (solde créditeur)
+–
+–
+12 000,00
+120
+Résultat de l'exercice (bénéfice)
+–
+–
+10 023,55
+Totaux
+102 563,55
+102 563,55
+Le résultat de l'exercice précédent reste en 120 jusqu'à son affectation. Les comptes de tiers gardent leurs comptes auxiliaires, pour le lettrage des factures émises avant PILIQI.
+Contrôle d'équilibre
+Total des débits 102 563,55 €
+Total des crédits 102 563,55 €
+Écart 0,00 €
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.

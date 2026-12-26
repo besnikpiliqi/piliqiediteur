@@ -1,0 +1,28 @@
+
+sorte            porte-P  sans-passe  simulation   (MONTÉ : plus haut que sans la passe)
+documents             0           0           0
+personnes             0           0           0
+dossiers              0           0           0
+compteurs            16          16          16
+calculs               0           0           0
+ordre                 0           0           0
+etats                 0           1           1
+identifiants          0           0           0
+dates                 0           0           0
+etablissements        0           0           0
+totaux               37          28          28
+ordre-annonce         2           0           0
+par-page             12           0           0
+cellule-etat          1           0           0
+filtre-couleur       30           0           0
+stripe              124           0           0
+dates-calculees       4           0           0
+bande-ecran           2           0           0
+api                   2           0           0
+contraste             0           0           0
+pages 3873 ; suivies 2661 ; écartées {'pas un écran': 39, 'version remplacée': 168, 'page à part': 711, 'copie identique': 294}
+pages à part de la passe C : 5 ; origines encore suivies 0 ; pages à part suivies 5 ; écartées []
+écrans gardés sans page à part : 176 ; suivis 176 ; leur page à part calculée 0
+pages dont le suivi change par rapport au témoin sans la passe : 10 ['images-module-05/E5.1-liste-produits-lecture-seule.html', 'images-module-06/E6.11-paiement-lecture-seule.html', 'images-module-10/E10.2-charges-etablissement-ferme.html', 'images-module-19/E19.1-produits-lecture-seule.html', 'images-module-19/E19.10-bandeau-cession-en-cours.html', 'images-module-1d/images-module-05-E5.1-liste-produits-lecture-seule.html', 'images-module-1d/images-module-06-E6.11-paiement-lecture-seule.html', 'images-module-1d/images-module-10-E10.2-charges-etablissement-ferme.html', 'images-module-1d/images-module-19-E19.1-produits-lecture-seule.html', 'images-module-1d/images-module-19-E19.10-bandeau-cession-en-cours.html']
+conflits ouverts 0
+sortes montées : aucune

@@ -1,0 +1,25 @@
+Votre lien · confirmation
+P PILIQI
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+Propriétaire
+Établissements
+Votre vente
+6 Confirmation
+Étape 6 sur 6 Après votre e-mail
+Confirmation
+Confirmez votre inscription
+Relisez : à la confirmation, votre société et votre compte sont créés.
+Société BRASSERIE DU QUAI SAS · SIREN 006 371 298
+Propriétaire [adresse masquée] L'adresse sert à se connecter une fois confirmée par un lien. Modifier
+Établissements Brasserie du Quai · BRA Restauration Cave du Quai · CAV Revente d'articles Modifier
+Votre vente Brasserie du Quai « Je vends moi-même ici » cochée ; décochée à la Cave du Quai Modifier
+Votre activité
+[CHAMP ct-entreprise] Entreprise
+[CHAMP ct-cabinet] Cabinet d'expertise comptable
+[CASE cochee] J'ai compris que ce type d'activité ne pourra plus changer.
+Un courrier recommandé partira aussitôt au représentant légal de votre entreprise, à l'adresse officielle de son siège, avec le code qui valide l'inscription. Vous serez connecté à l'espace de votre société, que vous pourrez configurer en attendant ce code.
+Confirmer et envoyer le courrier recommandé Retour
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

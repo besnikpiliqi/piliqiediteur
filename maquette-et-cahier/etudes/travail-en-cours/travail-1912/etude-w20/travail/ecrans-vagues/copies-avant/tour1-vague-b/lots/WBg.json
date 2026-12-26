@@ -1,0 +1,951 @@
+{
+ "lot": "WBg",
+ "objet": "Compte Stripe de la société, page « Intégrations » et versements de Stripe : la commission retenue par Stripe.",
+ "vague": "B",
+ "apres_le_lot": "vague A commitée (maquette 28b7ae5c) ; règles 348f0bf0",
+ "copies_avant": "travail/vague-b-dessin/avant/WBg/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante, sinon elle est figée et ne se touche pas ; les pages depart-* ne se touchent jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Chaque page se dessine une seule fois, avec tous les changements qui la touchent : W29, W27i, la carte et W30 lot 1.",
+  "Aucun « Paiement par lien » vendu à la carte ni à 20 € ; sa bulle « i », là où la règle la met, dit « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. ».",
+  "Jamais « neuf fonctions » ni une formule (Simple, Essentielle, Étendue, Complète) : le forfait et huit fonctions.",
+  "Dans un menu du propriétaire, « Caisse » en tête du groupe « Ventes » ; jamais « Je vends moi-même ici » ni « Je facture moi-même ici ».",
+  "Chaque montant vient d'un cas de travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json (champ « calcul » de l'entrée), jamais d'un calcul à la main.",
+  "Aucune marque de travail, aucune citation de règle hors de la bande, tableaux qui tiennent à 1 280 px, jamais le mot « magasin » ; captures avec cap-lot.sh."
+ ],
+ "nombres": {
+  "pages_vivantes": 23,
+  "variantes_a_corriger": 1,
+  "entrees": 24,
+  "variantes_figees": 4,
+  "ecrans_nouveaux": 0,
+  "pages_a_retirer": 0
+ },
+ "calculs": "travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "WBg-C1",
+   "page": "images-module-23-N23.5-integrations-administrateur",
+   "chemin": "images-module-1c/images-module-23-N23.5-integrations-administrateur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de tous les établissements",
+   "famille": "Page « Intégrations »",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "La page dit la commission par le texte de la bulle : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 16 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Page « Intégrations » (commission-paiement-en-ligne.md l. 28)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C2",
+   "page": "N23.5-integrations-administrateur",
+   "chemin": "images-module-23/N23.5-integrations-administrateur.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1c/images-module-23-N23.5-integrations-administrateur.html",
+   "who": "Administrateur de tous les établissements",
+   "famille": "Page « Intégrations »",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "La page dit la commission par le texte de la bulle : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 16 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Page « Intégrations » (commission-paiement-en-ligne.md l. 28)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C3",
+   "page": "images-module-23-E23.7-affecter-versement-du-prestataire-attente",
+   "chemin": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Versements de Stripe",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le versement porte, par paiement, les frais de Stripe et la commission de PILIQI retenue ; à l'affectation, la commission va en 4711, motif « Commission de PILIQI, facture attendue »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 48 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [
+    "images-module-23/E23.7-affecter-versement-du-prestataire-attente.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Commission de PILIQI, facture attendue"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Versements de Stripe (integrations-et-paiement-en-ligne.md l. 48)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C4",
+   "page": "images-module-23-E23.7-affecter-versement-du-prestataire-charge",
+   "chemin": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Versements de Stripe",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le versement porte, par paiement, les frais de Stripe et la commission de PILIQI retenue ; à l'affectation, la commission va en 4711, motif « Commission de PILIQI, facture attendue »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 48 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [
+    "images-module-23/E23.7-affecter-versement-du-prestataire-charge.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Commission de PILIQI, facture attendue"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Versements de Stripe (integrations-et-paiement-en-ligne.md l. 48)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C5",
+   "page": "images-module-23-E23.7-affecter-versement-du-prestataire-choix",
+   "chemin": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Versements de Stripe",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le versement porte, par paiement, les frais de Stripe et la commission de PILIQI retenue ; à l'affectation, la commission va en 4711, motif « Commission de PILIQI, facture attendue »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 48 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [
+    "images-module-23/E23.7-affecter-versement-du-prestataire-choix.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Commission de PILIQI, facture attendue"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Versements de Stripe (integrations-et-paiement-en-ligne.md l. 48)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C6",
+   "page": "images-module-23-E23.7-banque-versements-du-prestataire",
+   "chemin": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Versements de Stripe",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le versement porte, par paiement, les frais de Stripe et la commission de PILIQI retenue ; à l'affectation, la commission va en 4711, motif « Commission de PILIQI, facture attendue »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 48 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [
+    "images-module-23/E23.7-banque-versements-du-prestataire.html"
+   ],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Commission de PILIQI, facture attendue"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Versements de Stripe (integrations-et-paiement-en-ligne.md l. 48)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C7",
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "chemin": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Versements de Stripe",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le versement porte, par paiement, les frais de Stripe et la commission de PILIQI retenue ; à l'affectation, la commission va en 4711, motif « Commission de PILIQI, facture attendue »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 48 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Commission de PILIQI, facture attendue"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Versements de Stripe (integrations-et-paiement-en-ligne.md l. 48)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C8",
+   "page": "N23.11-compte-stripe-refuse",
+   "chemin": "images-module-23/N23.11-compte-stripe-refuse.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C9",
+   "page": "N23.11-confirmer-le-compte-stripe-nom-different",
+   "chemin": "images-module-23/N23.11-confirmer-le-compte-stripe-nom-different.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C10",
+   "page": "N23.11-confirmer-le-compte-stripe",
+   "chemin": "images-module-23/N23.11-confirmer-le-compte-stripe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C11",
+   "page": "N23.11-connexion-n-a-pas-abouti",
+   "chemin": "images-module-23/N23.11-connexion-n-a-pas-abouti.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C12",
+   "page": "N23.12-compte-d-un-etablissement",
+   "chemin": "images-module-23/N23.12-compte-d-un-etablissement.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C13",
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres",
+   "chemin": "images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C14",
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "chemin": "images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C15",
+   "page": "N23.5-integrations-proprietaire",
+   "chemin": "images-module-23/N23.5-integrations-proprietaire.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Page « Intégrations »",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "La page dit la commission par le texte de la bulle : « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 16 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Page « Intégrations » (commission-paiement-en-ligne.md l. 28)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C16",
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "chemin": "images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Versements de Stripe",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Le versement porte, par paiement, les frais de Stripe et la commission de PILIQI retenue ; à l'affectation, la commission va en 4711, motif « Commission de PILIQI, facture attendue »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 48 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Commission de PILIQI, facture attendue"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Versements de Stripe (integrations-et-paiement-en-ligne.md l. 48)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C17",
+   "page": "N23.8-compte-de-la-societe-branche",
+   "chemin": "images-module-23/N23.8-compte-de-la-societe-branche.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C18",
+   "page": "N23.8-compte-de-la-societe-non-branche",
+   "chemin": "images-module-23/N23.8-compte-de-la-societe-non-branche.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C19",
+   "page": "N23.8-compte-de-la-societe-poste-reconnu",
+   "chemin": "images-module-23/N23.8-compte-de-la-societe-poste-reconnu.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C20",
+   "page": "N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m",
+   "chemin": "images-module-23/N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C21",
+   "page": "N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre",
+   "chemin": "images-module-23/N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C22",
+   "page": "N23.8-fenetre-brancher-le-compte-de-la-societe",
+   "chemin": "images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Connexion du compte Stripe de la société : la case",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "La case « J'accepte que Stripe retienne pour PILIQI, sur chaque paiement réussi par un lien, 0,20 € HT, plus la TVA du territoire de chaque établissement, en plus de ses propres frais. » avant d'aller chez Stripe, sans laquelle le bouton reste grisé ; décochée sur cette image.",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "commission-paiement-en-ligne.md l. 28 ; integrations-et-paiement-en-ligne.md l. 31 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "J'accepte que Stripe retienne pour PILIQI, sur chaque paiement réussi par un lien, 0,20 € HT, plus la TVA du territoire de chaque établissement, en plus de ses propres frais."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Connexion du compte Stripe de la société : la case (commission-paiement-en-ligne.md l. 28)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C23",
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "chemin": "images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBg-C24",
+   "page": "N23.8-fenetre-double-authentification",
+   "chemin": "images-module-23/N23.8-fenetre-double-authentification.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "famille": "Compte Stripe de la société et d'un établissement",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "Plus jamais « PILIQI … ne prend rien dessus » : Stripe retient sur chaque paiement réussi la commission de PILIQI et la verse au compte de plateforme (integrations-et-paiement-en-ligne.md l. 16).",
+    "Ôter « ne prend rien dessus »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "integrations-et-paiement-en-ligne.md l. 16 ; commission-paiement-en-ligne.md l. 22 — touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "ne prend rien dessus"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Compte Stripe de la société et d'un établissement (integrations-et-paiement-en-ligne.md l. 16)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  }
+ ],
+ "pages_a_retirer": [],
+ "boutons_otes": [],
+ "exclus": [
+  {
+   "chemin": "images-module-23/E23.7-affecter-versement-du-prestataire-attente.html",
+   "raison": "variante figée de images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-23/E23.7-affecter-versement-du-prestataire-charge.html",
+   "raison": "variante figée de images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-23/E23.7-affecter-versement-du-prestataire-choix.html",
+   "raison": "variante figée de images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html : son texte visible diffère de la page vivante"
+  },
+  {
+   "chemin": "images-module-23/E23.7-banque-versements-du-prestataire.html",
+   "raison": "variante figée de images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html : son texte visible diffère de la page vivante"
+  }
+ ],
+ "ecrans_nouveaux": []
+}

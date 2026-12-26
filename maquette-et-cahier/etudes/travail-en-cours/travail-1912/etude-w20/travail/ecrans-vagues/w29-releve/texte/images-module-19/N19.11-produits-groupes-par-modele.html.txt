@@ -1,0 +1,133 @@
+Produits · groupés par modèle
+Annotation de maquette · ne se code pas
+Nouvel écran · “Produits” de Paris 11e · Oberkampf, bascule “Grouper par modèle” ouverte ; état “rempli”
+Ajout · nouvel écran : « Produits » de Paris 11e · Oberkampf, bascule « Grouper par modèle » ouverte ; état « rempli » ; à 390 px : le modèle en carte (nom, nombre de déclinaisons, stock), ses déclinaisons dessous (catalogue.md l. 51 et l. 52 ; demandes-repetees.md l. 34)
+Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l'établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d'un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+Changé · « Affichage de 1 à 11 sur 11 » → « Affichage de 1 à 3 sur 3 » : la recherche “coque cuir” est saisie, la liste groupée ne montre que le modèle Coque cuir iPhone 15 et ses trois déclinaisons (donnees-fixes-des-images.md l. 177)
+Retiré · les 11 produits de Montreuil, dont CHG-USBC20 et SMS-RN13, et sa rangée de tuiles (« Valeur du stock 7 696,74 € HT, au coût moyen pondéré » et les suivantes) : aucune image ne détaille le stock de Paris 11e produit par produit (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; donnees-fixes-des-images.md l. 177)
+Ajout · textes de cet état : « Grouper par modèle » ; « Coque cuir iPhone 15 » ; « CCU-IP15 » ; « 3 déclinaisons » ; « 13 en stock » ; « Noir » ; « CCU-IP15-NOI » ; « 6 » ; « Marron » ; « CCU-IP15-MAR » ; « 4 » ; « Bleu » ; « CCU-IP15-BLE » ; « 3 » ; « 29,90 € » (catalogue.md l. 51 et l. 52 ; demandes-repetees.md l. 34)
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Nouvel article fabriqué
+Exporter (CSV ou Excel)
+État du stock à une date
+Nouveau modèle
+Nouveau produit N
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Catégorie
+Toutes
+Accessoires
+Audio
+Déplacement
+Livraison
+Packs
+Protection
+Réparation
+Smartphones
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Type
+Tous
+Produit suivi en stock
+Article fabriqué
+Prix
+Tous
+Prix à revoir
+[CHAMP coque cuir] /
+Grouper par modèle
+Colonnes
+Produit ↑
+Stock ↕
+PV TTC ↕
+TVA ↕
+Dernière vente ↕
+Marge HT ↕
+Actions
+Coque cuir iPhone 15
+CCU-IP15 3 déclinaisons 13 en stock
+Noir
+CCU-IP15-NOI 2715320114402
+6 seuil d'alerte : 1
+29,90 €
+20 %
+—
+—
+Marron
+CCU-IP15-MAR 2715320114419
+4 seuil d'alerte : 1
+29,90 €
+20 %
+—
+—
+Bleu
+CCU-IP15-BLE 2715320114426
+3 seuil d'alerte : 1
+29,90 €
+20 %
+—
+—
+Affichage de 1 à 3 sur 3 résultats
+Par page
+10
+25
+50
+100

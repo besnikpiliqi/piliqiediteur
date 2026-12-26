@@ -1,0 +1,2 @@
+table	colonne ou clé	pourquoi
+ecritures	decision_associes_id | → decisions_associes | oui ; piece_paie_id | → pieces_paie | oui, parmi les pièces d’une écriture (une seule remplie)	l’écriture d’affectation et de distribution a la décision pour pièce, l’écriture de paie le journal de paie (missions-du-cabinet.md:22,42)

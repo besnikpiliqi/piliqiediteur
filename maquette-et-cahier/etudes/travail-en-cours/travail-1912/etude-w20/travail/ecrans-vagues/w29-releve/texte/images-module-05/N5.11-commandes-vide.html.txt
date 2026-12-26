@@ -1,0 +1,47 @@
+Commandes
+Annotation de maquette · ne se code pas
+Nouvel écran · liste “Commandes” de Montreuil, ouverte depuis “Factures d'achat” ; état “vide”
+Ajout · nouvel écran : liste « Commandes » de Montreuil, ouverte depuis « Factures d'achat » ; état « vide » ; à 390 px : chaque commande en carte (achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d'achat : voir »))
+Changé · « Factures d'achat » (titre) → « Commandes » ; « Nouvelle facture d'achat » → « Nouvelle commande » (achats-et-stock.md l. 117)
+Retiré · les tuiles des factures d'achat (« 9 548,43 € validés », « 1 276,91 € en brouillon », « Pièce manquante 1 » et les suivantes), leurs filtres et la liste de ACH-MTR-2027-000086 à 000093 avec « Affichage de 1 à 9 sur 9 résultats » et « Total TTC : 9 825,34 € » (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « Commandes » ; « Aucune commande » ; « Nouvelle commande » (achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d'achat : voir »))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Commandes
+Nouvelle commande
+Aucune commande
+Nouvelle commande

@@ -1,0 +1,108 @@
+{
+ "lot": "W25f",
+ "ecrans": [
+  {
+   "id": "W25f-1",
+   "ecran": "Page « Charges » de SAS Mobile Express lue par Opérateur B dans le cadre rouge de l'ouverture : même bandeau rouge fixe et même cadre que N25.11-ouverte-cadre-rouge, contenu de la page « Charges » de la société (celle que voit le propriétaire S. Haddad), en lecture seule : aucun bouton d'écriture, ni e-mail, ni téléchargement ; les boutons d'écriture de la page de la société n'y figurent pas.",
+   "page_nouvelle": "N25.11-cadre-rouge-charges",
+   "dossier": "images-module-25",
+   "depart": {
+    "page": "N25.11-ouverte-cadre-rouge",
+    "chemin": "images-module-25/N25.11-ouverte-cadre-rouge.html",
+    "compte": "Opérateur B, opérateur de l'éditeur, pendant une ouverture d'accès à SAS Mobile Express (cadre rouge)",
+    "libelle": "Charges",
+    "menu": "menu"
+   },
+   "raison": "administration-de-l-editeur.md l. 40 à 42 (l'ouverture vise l'espace de la société, qui ne montre que ses pages, en lecture seule, dans un cadre rouge)",
+   "modeles_vus_par_un_autre_compte": [
+    "25:N25.11-ouverte-cadre-rouge",
+    "10:E10.1-charges-entete-et-tva-du-mois"
+   ],
+   "autres_boutons": [
+    "« Charges » du menu de N25.11-page-interdite"
+   ]
+  },
+  {
+   "id": "W25f-2",
+   "ecran": "Page « TVA » de SAS Mobile Express lue par Opérateur B dans le cadre rouge de l'ouverture : même bandeau rouge fixe et même cadre que N25.11-ouverte-cadre-rouge, contenu de la page « TVA » de la société (celle que voit le propriétaire S. Haddad), en lecture seule : aucun bouton d'écriture, ni e-mail, ni téléchargement ; les boutons d'écriture de la page de la société n'y figurent pas.",
+   "page_nouvelle": "N25.11-cadre-rouge-tva",
+   "dossier": "images-module-25",
+   "depart": {
+    "page": "N25.11-ouverte-cadre-rouge",
+    "chemin": "images-module-25/N25.11-ouverte-cadre-rouge.html",
+    "compte": "Opérateur B, opérateur de l'éditeur, pendant une ouverture d'accès à SAS Mobile Express (cadre rouge)",
+    "libelle": "TVA",
+    "menu": "menu"
+   },
+   "raison": "administration-de-l-editeur.md l. 40 à 42 (l'ouverture vise l'espace de la société, qui ne montre que ses pages, en lecture seule, dans un cadre rouge)",
+   "modeles_vus_par_un_autre_compte": [
+    "25:N25.11-ouverte-cadre-rouge",
+    "10:E10.3-tva-regularisation-et-retard"
+   ],
+   "autres_boutons": [
+    "« TVA » du menu de N25.11-page-interdite"
+   ]
+  },
+  {
+   "id": "W25f-3",
+   "ecran": "Page « Paramètres fiscaux » de SAS Mobile Express lue par Opérateur B dans le cadre rouge de l'ouverture : même bandeau rouge fixe et même cadre que N25.11-ouverte-cadre-rouge, contenu de la page « Paramètres fiscaux » de la société (celle que voit le propriétaire S. Haddad), en lecture seule : aucun bouton d'écriture, ni e-mail, ni téléchargement ; les boutons d'écriture de la page de la société n'y figurent pas.",
+   "page_nouvelle": "N25.11-cadre-rouge-parametres-fiscaux",
+   "dossier": "images-module-25",
+   "depart": {
+    "page": "N25.11-ouverte-cadre-rouge",
+    "chemin": "images-module-25/N25.11-ouverte-cadre-rouge.html",
+    "compte": "Opérateur B, opérateur de l'éditeur, pendant une ouverture d'accès à SAS Mobile Express (cadre rouge)",
+    "libelle": "Paramètres fiscaux",
+    "menu": "menu"
+   },
+   "raison": "administration-de-l-editeur.md l. 40 à 42 (l'ouverture vise l'espace de la société, qui ne montre que ses pages, en lecture seule, dans un cadre rouge)",
+   "modeles_vus_par_un_autre_compte": [
+    "25:N25.11-ouverte-cadre-rouge",
+    "09:E9.9-parametres-fiscaux-rythme-de-l-e-reporting"
+   ],
+   "autres_boutons": [
+    "« Paramètres fiscaux » du menu de N25.11-page-interdite"
+   ]
+  },
+  {
+   "id": "W25f-4",
+   "ecran": "Page « Identité » de SAS Mobile Express lue par Opérateur B dans le cadre rouge de l'ouverture : même bandeau rouge fixe et même cadre que N25.11-ouverte-cadre-rouge, contenu de la page « Identité » de la société (celle que voit le propriétaire S. Haddad), en lecture seule : aucun bouton d'écriture, ni e-mail, ni téléchargement ; les boutons d'écriture de la page de la société n'y figurent pas.",
+   "page_nouvelle": "N25.11-cadre-rouge-identite",
+   "dossier": "images-module-25",
+   "depart": {
+    "page": "N25.11-ouverte-cadre-rouge",
+    "chemin": "images-module-25/N25.11-ouverte-cadre-rouge.html",
+    "compte": "Opérateur B, opérateur de l'éditeur, pendant une ouverture d'accès à SAS Mobile Express (cadre rouge)",
+    "libelle": "Identité",
+    "menu": "menu"
+   },
+   "raison": "administration-de-l-editeur.md l. 40 à 42 (l'ouverture vise l'espace de la société, qui ne montre que ses pages, en lecture seule, dans un cadre rouge)",
+   "modeles_vus_par_un_autre_compte": [
+    "25:N25.11-ouverte-cadre-rouge",
+    "09:E9.9-identite-taille-de-l-entreprise"
+   ],
+   "autres_boutons": [
+    "« Identité » du menu de N25.11-page-interdite"
+   ]
+  },
+  {
+   "id": "W25f-5",
+   "ecran": "Page « Votre profil » d'Opérateur A, administrateur de l'éditeur, dans l'espace de l'éditeur : nom, identifiant, mot de passe, double authentification (exigée dans l'espace de l'éditeur), appareils et connexions ; en-tête et menu de l'espace de l'éditeur.",
+   "page_nouvelle": "N26.21-profil-operateur-editeur",
+   "dossier": "images-module-26",
+   "depart": {
+    "page": "N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "chemin": "images-module-26/N26.21-menu-compte-ouvert-vu-operateur-editeur.html",
+    "compte": "Opérateur A, administrateur de l'éditeur",
+    "libelle": "Votre profil",
+    "menu": "menu"
+   },
+   "raison": "ecrans.md l. 75 ; connexion-et-securite.md (profil) ; administration-de-l-editeur.md (sécurité de son espace)",
+   "modeles_vus_par_un_autre_compte": [
+    "2b:P9-profil-membre-v2",
+    "2b:P15-profil-appareils-connexions"
+   ],
+   "autres_boutons": []
+  }
+ ]
+}

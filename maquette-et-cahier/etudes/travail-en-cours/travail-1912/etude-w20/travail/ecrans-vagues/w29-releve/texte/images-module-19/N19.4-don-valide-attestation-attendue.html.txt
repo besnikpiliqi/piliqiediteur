@@ -1,0 +1,71 @@
+Fiche de casse · don validé, attestation attendue
+Annotation de maquette · ne se code pas
+Nouvel écran · Le don CAS-MTR-2027-0003, validé, attend l'attestation du bénéficiaire.
+Ajout · la puce « Attestation attendue », le message « Don n° CAS-MTR-2027-0003 à Association Solidarité 93 : joignez l'attestation du bénéficiaire. » et le seul bouton « Joindre l'attestation » : une fiche validée ne se change plus (achats-et-stock.md l. 80).
+Ajout · douze mois après la validation sans attestation, le comptable en est averti (E19.5, « À faire ») : PILIQI ne reverse rien de lui-même.
+Données fixes · Montreuil, le 03/12/2027 ; les lignes de la fiche sont celles de la liste N19.1 quand la fiche y est déjà, sinon des quantités fictives ; coût au coût moyen, quatre décimales, TVA déduite moyenne par unité (20 % du coût).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Comptages et casses
+Don
+Don
+Validée le 20/11/2027 par H. Perrin
+Don n° CAS-MTR-2027-0003 à Association Solidarité 93 : joignez l'attestation du bénéficiaire.
+Fiche de casse
+Numéro CAS-MTR-2027-0003
+Motif Don
+Date 20/11/2027
+Bénéficiaire Association Solidarité 93
+Type Association ou fondation reconnue d'utilité publique
+État Attestation attendue
+Lignes
+Produit
+Quantité sortie
+En stock
+Coût moyen
+Valeur HT
+Coque silicone iPhone 15 COQ-IP15
+6
+31
+8,6200 €
+51,72 €
+Aucune TVA à reverser : don à une association reconnue d'utilité publique.
+Valeur au coût de revient, pour votre réduction d'impôt : 51,72 €
+Joindre l'attestation

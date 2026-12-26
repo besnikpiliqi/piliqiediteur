@@ -1,0 +1,2 @@
+etape1 code 0
+reindex analyse code 0

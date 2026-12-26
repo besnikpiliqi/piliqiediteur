@@ -1,0 +1,147 @@
+partie	ecrans	pages	boutons	champs	donnees_affichees	lignes_regles
+acces/connexion	33	53	165	74	30	41
+acces/inscription	12	38	91	60	9	26
+acces/profil	21	50	189	97	6	8
+cabinet/accueil	14	30	291	7	119	2
+cabinet/banque	6	25	186	11	33	
+cabinet/bilan-d-ouverture	1	2	18	3	5	
+cabinet/comptes	4	20	79	4	38	2
+cabinet/conseil-et-is	4	30	123	27	3	4
+cabinet/controles	10	58	252	13	36	18
+cabinet/declaration	2	5	10	3	0	
+cabinet/dossiers	9	16	104	9	60	
+cabinet/echanges	25	82	238	76	26	15
+cabinet/echeancier	7	22	39	0	54	4
+cabinet/ecritures	12	32	310	22	4	
+cabinet/fiche	9	18	134	25	20	
+cabinet/foyer-fiscal	2	12	20	8	4	2
+cabinet/honoraires-a-facturer	1	5	7	1	6	9
+cabinet/identification-du-client	5	11	115	23	40	
+cabinet/inviter-le-client	2	3	0	12	8	4
+cabinet/journal-des-dossiers	3	5	8	0	0	
+cabinet/juridique	8	52	139	41	58	7
+cabinet/membres-et-equipes	5	23	59	20	48	3
+cabinet/methodes-du-cabinet	1	42	47	107	42	4
+cabinet/mission	11	26	126	26	24	3
+cabinet/mon-temps	2	7	12	11	12	
+cabinet/nouveau-dossier	2	2	10	20	6	
+cabinet/paie-et-dsn	10	56	153	61	60	8
+cabinet/pieces	3	23	94	16	15	
+cabinet/recettes-et-depenses	1	1	10	0	0	1
+cabinet/synthese	11	27	115	0	17	1
+cabinet/ventes-et-achats	4	44	214	20	78	
+cabinet/verification	7	24	28	5	10	2
+commun/cloche	6	14	159	15	29	
+commun/coquille-des-ecrans	19	29	151	15	64	
+commun/menu-du-compte	8	16	127	19	64	
+commun/recherche	5	12	28	19	19	
+commun/veille-et-mises-a-jour	7	11	18	0	27	
+editeur/a-traiter	5	50	24	2	10	1
+editeur/abonnements	1	4	6	1	6	1
+editeur/attestations	1	4	6	1	6	1
+editeur/connexion	2	10	17	8	0	
+editeur/journal-de-l-editeur	1	5	1	0	5	4
+editeur/journaux-du-systeme	1	3	2	0	7	
+editeur/maintenances	2	14	75	9	22	6
+editeur/operateurs	2	12	15	1	11	
+editeur/ouvertures	4	20	24	4	66	
+editeur/profil	1	1	6	2	0	
+editeur/recuperations	11	37	33	3	5	9
+editeur/societes	7	36	40	2	33	8
+editeur/statistiques	1	3	1	0	5	1
+editeur/tableau-de-bord	1	3	6	0	0	
+editeur/violations-et-demandes	2	8	13	0	10	6
+etablissement/attestations-d-assurance	1	2	0	0	0	
+etablissement/avoirs	13	28	114	48	216	15
+etablissement/avoirs-fournisseur	7	16	74	40	85	8
+etablissement/caisse	18	71	291	164	4	11
+etablissement/caisse-securisee	10	24	44	20	44	14
+etablissement/chantiers	3	28	26	16	28	22
+etablissement/clients	17	56	470	177	118	29
+etablissement/clotures-de-caisse	14	29	132	32	265	45
+etablissement/commandes-aux-fournisseurs	5	15	28	21	40	1
+etablissement/contrats-de-location	4	23	45	21	43	25
+etablissement/devis	15	46	183	88	197	48
+etablissement/e-reporting	6	11	34	9	64	
+etablissement/equipe-de-l-etablissement	5	19	117	104	0	11
+etablissement/factures	47	159	571	305	901	31
+etablissement/factures-d-achat	45	134	535	317	777	52
+etablissement/factures-et-devis	6	10	16	25	0	
+etablissement/inventaire-d-ouverture	11	25	59	19	103	5
+etablissement/la-societe	7	10	7	0	79	1
+etablissement/les-caisses	9	18	48	11	72	4
+etablissement/lien-de-paiement	2	15	0	0	0	2
+etablissement/lien-du-devis	1	20	0	5	29	
+etablissement/livre-de-police	15	41	312	323	195	48
+etablissement/paiement-en-ligne	7	17	12	0	41	4
+etablissement/paiements	11	28	138	57	114	10
+etablissement/postes-reconnus	9	23	35	2	57	4
+etablissement/prix-de-vente	3	5	14	36	9	17
+etablissement/produits	34	108	392	224	313	34
+etablissement/reglages-de-la-caisse	1	3	5	10	0	5
+etablissement/relances	6	16	43	36	10	9
+etablissement/retenues-a-encaisser	1	6	6	6	7	4
+etablissement/sejours-en-cours	1	12	17	18	10	7
+etablissement/services	10	15	142	65	33	7
+etablissement/tableau-de-bord	25	41	552	8	17	25
+etablissement/taxe-de-sejour	2	25	24	39	23	19
+etablissement/telecharger-les-documents	19	31	252	905	136	25
+site-public/abonnements	1	1	0	21	6	1
+site-public/accueil	1	1	0	0	0	
+site-public/aide	3	5	0	1	0	
+site-public/aide-et-contact	4	6	20	0	0	
+site-public/avec-votre-comptable	1	1	0	0	0	
+site-public/cabinets	1	1	0	0	0	
+site-public/caisse-securisee	1	1	0	0	0	
+site-public/ce-que-fait-piliqi	1	1	0	0	0	
+site-public/commencer	1	1	0	0	0	
+site-public/conditions-generales	3	4	65	1	0	1
+site-public/cookies-et-traceurs	1	1	7	0	0	
+site-public/demonstration	1	1	0	0	0	27
+site-public/facture-electronique	1	1	0	2	0	
+site-public/mentions-legales	1	1	8	0	0	2
+site-public/politique-de-confidentialite	2	2	38	0	0	1
+site-public/pour-votre-activite	1	1	0	0	0	
+site-public/securite-et-donnees	1	1	0	0	0	
+site-public/sous-traitance	1	3	16	0	0	3
+societe/abonnement	25	79	199	33	75	75
+societe/achats-et-depenses	3	4	8	0	20	
+societe/assistance	2	11	7	1	3	
+societe/associes-et-dividendes	5	19	29	46	25	7
+societe/banque	11	37	75	11	160	2
+societe/bonjour	2	3	4	0	8	
+societe/cabinet-comptable	12	41	65	128	0	3
+societe/charges	41	151	1140	497	1126	89
+societe/cloture-de-l-exercice	7	28	72	13	27	3
+societe/comptabilite	4	9	79	0	37	1
+societe/comptes	26	41	91	75	118	64
+societe/controles	1	2	2	1	0	
+societe/credit-de-tva-et-prorata	5	24	54	27	54	38
+societe/declaration-ca3	8	19	39	20	138	52
+societe/donnees-personnelles	17	64	145	26	49	45
+societe/ecritures	9	36	42	23	80	1
+societe/etablissements	27	58	338	158	5	87
+societe/facture-electronique	7	39	56	14	71	2
+societe/fichier-des-ecritures	6	17	166	9	73	2
+societe/fonctions-et-options	6	11	28	16	8	26
+societe/fournisseurs	21	61	517	137	181	25
+societe/grand-livre-et-balance	6	23	61	39	76	
+societe/guichet-unique-oss	3	16	28	16	34	82
+societe/identite	11	23	33	152	28	12
+societe/immobilisations	2	11	22	10	17	1
+societe/impots-et-taxes	5	15	20	7	0	
+societe/integrations	5	18	44	8	7	13
+societe/journal-d-audit	11	18	63	47	66	2
+societe/lettrage	3	7	13	9	39	
+societe/livres-du-micro-entrepreneur	2	7	6	6	26	23
+societe/parametres-fiscaux	23	88	139	183	0	80
+societe/recettes	1	5	5	1	11	
+societe/remunerations	8	21	31	12	31	2
+societe/stock-et-occasions	25	53	377	62	272	1
+societe/tableau-de-bord	38	68	380	112	149	
+societe/tenue-de-l-exercice	5	24	45	12	11	13
+societe/tresorerie	3	6	10	0	0	1
+societe/tva	21	58	143	15	283	58
+societe/ventes	4	6	4	1	50	
+societe/verification	20	28	83	34	0	12
+societe/vue-d-ensemble	6	10	78	0	0	

@@ -1,0 +1,133 @@
+Créer un jeton : cases grisées
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.3 · C. Lemoine, administrateur d'une sélection, crée un jeton dans l'établissement de sa portée : les cases qu'il n'a pas sont grisées.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · fenêtre « Créer un jeton » : nom (100 caractères au plus), portée, durée de 30, 90 (par défaut), 180 ou 365 jours avec la date d'expiration calculée en direct sans appel au serveur (api-et-webhooks.md l. 24).
+Ajout · tableau des cases : « Lire » et « Écrire » par ressource ; « Écrire » absent des ressources en lecture seule (tickets, clôtures, charges, stock, établissements) (api-et-webhooks.md l. 25 ; api-et-webhooks.md l. 31).
+Ajout · « Votre compte n'a pas ce droit » sous chaque ressource dont le compte n'a pas le droit, ses deux cases grisées (devis, factures, avoirs, paiements : aucune autorisation de vente ; fournisseurs : pas de « Gérer les fournisseurs de la société ») (api-et-webhooks.md l. 25).
+Changé · dans l'établissement, la portée ne se choisit pas (« Ce jeton ne vaut que dans cet établissement ») et la ressource « Établissements » ne se montre pas (api-et-webhooks.md l. 37).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · les autorisations de C. Lemoine (aucune vente, pas de gestion des fournisseurs) sont celles de l'exemple de la partie 21.
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CL C. Lemoine Administrateur · Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+API et webhooks
+API et webhooks
+Montreuil · Croix-de-Chavaux
+Documentation de l'API Créer un jeton
+Jetons
+Webhooks
+Conditions d'utilisation
+Tous
+Actifs
+Près d'expirer
+Expirés
+Révoqués
+Jeton
+Portée
+Expire le
+Dernière utilisation
+État
+Boutique en ligne
+pq1_3f9c… · Clients, devis, factures, paiements
+Montreuil · Croix-de-Chavaux
+01/05/2028
+03/12/2027 à 09:07
+Actif
+La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat.
+i
+PILIQI ne couvre que ce qui est enregistré dans PILIQI et n'écrit jamais qu'un outil est « dispensé » ni « conforme » (BOI-TVA-DECLA-30-10-30, § 40 et 280).
+Créer un jeton
+L'outil agira à votre nom, avec les seules cases que vous cochez.
+Nom du jeton
+Suivi des achats
+100 caractères au plus. Il sert à retrouver l'outil.
+Portée
+Montreuil · Croix-de-Chavaux
+Ce jeton ne vaut que dans cet établissement.
+Durée
+30 jours 90 jours 180 jours 365 jours
+Expire le 02/03/2028 (heure de Paris). Un jeton ne se prolonge jamais : vous en créerez un autre.
+Ce que l'outil peut faire
+Ressource
+Lire
+Écrire
+Clients
+[CASE cochee]
+[CASE cochee]
+Produits et services
+[CASE cochee]
+[CASE]
+Fournisseurs Votre compte n'a pas ce droit
+[CASE grisee]
+[CASE grisee]
+Devis Votre compte n'a pas ce droit
+[CASE grisee]
+[CASE grisee]
+Factures Votre compte n'a pas ce droit
+[CASE grisee]
+[CASE grisee]
+Avoirs Votre compte n'a pas ce droit
+[CASE grisee]
+[CASE grisee]
+Paiements Votre compte n'a pas ce droit
+[CASE grisee]
+[CASE grisee]
+Factures d'achat
+[CASE cochee]
+[CASE]
+Avoirs fournisseur
+[CASE]
+[CASE]
+Téléchargements des documents
+[CASE]
+[CASE]
+Tickets
+[CASE]
+—
+Clôtures de caisse
+[CASE]
+—
+Charges
+[CASE]
+—
+Stock
+[CASE]
+—
+Les paiements en espèces et les tickets ne passent pas par l'API.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.
+Annuler Créer le jeton

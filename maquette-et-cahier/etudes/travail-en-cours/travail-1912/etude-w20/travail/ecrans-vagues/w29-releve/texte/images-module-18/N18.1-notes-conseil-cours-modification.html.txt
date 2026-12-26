@@ -1,0 +1,90 @@
+Notes de conseil · en cours de modification · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Nouvel écran · Notes en cours de modification : la page « Conseil et IS » du dossier 0427 quand « Modifier les notes » est ouvert : le texte des notes de conseil devient modifiable, avec « Enregistrer les notes » et « Annuler » (missions-du-cabinet.md l. 48)
+Ajout · les notes de conseil sont un texte du cabinet, remis en PDF avec l'estimation de l'impôt sur les sociétés ; « Conseil et IS » n'est offert que parce que la lettre de mission prévoit le conseil (missions-du-cabinet.md l. 48).
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Estimation de l'impôt sur les sociétés 2027
+i
+L'estimation est un travail du comptable : PILIQI n'en calcule aucune pour la société. Le taux réduit ne s'applique que si les trois conditions sont cochées.
+Si l'impôt définitif dépasse l'estimation, la différence non versée supporte l'intérêt de retard et la majoration.
+Résultat estimé de décembre (€) [CHAMP 6 695,72] Par défaut : moyenne des 11 premiers mois
+Amortissements de l'année (€) [CHAMP 18 509,53] Calculés à partir du tableau des immobilisations
+Réintégrations fiscales (€) [CHAMP 0,00] Amendes, part non déductible…
+Conditions du taux réduit · le taux réduit ne s'applique que si les trois sont cochées
+[CASE cochee] Chiffre d'affaires de l'exercice, ramené à douze mois, d'au plus 10 millions d'euros
+[CASE cochee] Capital entièrement libéré
+[CASE cochee] Capital détenu de manière continue pour 75 % au moins par des personnes physiques
+Résultat comptable au 30/11 73 652,91 €
++ Résultat estimé de décembre 6 695,72 €
+− Amortissements de l'année 18 509,53 €
++ Réintégrations fiscales 0,00 €
+Bénéfice fiscal estimé 61 839,00 €
+Impôt au taux réduit de 15 % jusqu'à 42 500 €, 25 % au-delà 11 210,00 €
+Acomptes déjà versés (mars, juin, septembre) · lus dans la comptabilité, compte 444, le 03/12/2027 10 410,00 €
+4e acompte du 15/12 (limité) 800,00 € au lieu de 3 470,00 €
+Solde estimé au 15/05/2028 0,00 €
+Taux de la table de l'exercice 2027 · CGI, art. 219, version en vigueur à la clôture. Le bénéfice se compte à l'euro ; l'impôt est arrondi à l'euro le plus proche.
+Message au client Bonjour, l'impôt sur les sociétés 2027 est estimé à 11 210,00 €. Le 4e acompte du 15 décembre peut être limité à 800,00 € au lieu de 3 470 €, soit 2 670 € de trésorerie conservée ; nous cochons la case « minoration » du relevé d'acompte. Si l'impôt définitif dépasse cette estimation, la différence non versée supporte l'intérêt de retard et la majoration prévus par la loi. Cabinet Exemple Prérempli : le cabinet le relit avant de remettre l'estimation.
+Enregistrer l'estimation Remettre au client
+Notes de conseil
+i
+Le conseil est une estimation : elle est recalculée à la clôture avec les écritures d'inventaire.
+Notes de conseil • Constituer une réserve de trésorerie pour le solde du 15/05/2028.
+• Comparer rémunération et dividendes une fois le résultat connu.
+• Suivre le chantier en cours. Un texte du cabinet, remis en PDF avec l'estimation. Il n'est offert que parce que la lettre de mission prévoit le conseil.
+Enregistrer les notes Annuler
+Historique des estimations
+Estimation du 02/12/2027 par Paul R. Non remise · le cabinet la relit En cours
+Estimation du 15/10/2027 par Inès B. Remplacée par celle du 02/12/2027 · elle reste lisible Remplacée

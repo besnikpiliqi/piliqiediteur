@@ -1,0 +1,187 @@
+[
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-LYO-2027-000250",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-LYO-2027-000251",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-LYO-2027-000252",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-LYO-2027-000253",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-LYO-2027-000254",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-FDF-2027-000237",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-FDF-2027-000238",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-FDF-2027-000239",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "Z-FDF-2027-000240",
+  "cible": "14:R14.1-fenetre-ventes-au-comptoir"
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "libelle": "FAC-LYO-2027-000391",
+  "cible": "14:R14.1-fenetre-facture"
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "libelle": "F-2027-0988",
+  "cible": "14:R14.1-fenetre-piece-en-question"
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "libelle": "F-2027-1011",
+  "cible": "14:R14.1-fenetre-facture-d-achat-piece-manquante"
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "libelle": "RB-NTE-2027-0412",
+  "cible": "14:R14.1-fenetre-rachat"
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "libelle": "RB-NTE-2027-0413",
+  "cible": "14:R14.1-fenetre-rachat"
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "libelle": "RB-NTE-2027-0415",
+  "cible": "14:R14.1-piece-et-questions"
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "libelle": "DV-NTE-2027-0031",
+  "cible": "14:R14.1-fenetre-facture-d-achat"
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "libelle": "DV-NTE-2027-0032",
+  "cible": "14:R14.1-fenetre-facture-d-achat"
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "libelle": "AV-2027-0044",
+  "cible": "14:R14.1-fenetre-facture-d-achat"
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "libelle": "TK-LYN-2027-005012",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "libelle": "TK-LYN-2027-005013",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "libelle": "FAC-LYN-2027-000118",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "libelle": "TK-LYN-2027-005021",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "libelle": "TK-LYN-2027-005030",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "libelle": "TK-LYN-2027-005031",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "libelle": "TK-LYN-2027-005044",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "libelle": "TK-LYN-2027-005046",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-journal-clotures",
+  "libelle": "Z-PAR-2027-000228",
+  "cible": "14:R14.1-fenetre-cloture-de-caisse"
+ },
+ {
+  "page": "R14.1-journal-clotures",
+  "libelle": "Z-MTR-2027-000228",
+  "cible": "14:R14.1-fenetre-cloture-de-caisse"
+ },
+ {
+  "page": "R14.1-journal-clotures",
+  "libelle": "Z-VIN-2027-000228",
+  "cible": "14:R14.1-fenetre-cloture-de-caisse"
+ },
+ {
+  "page": "R14.1-journal-clotures",
+  "libelle": "Z-PAR-2027-000229",
+  "cible": "14:R14.1-fenetre-cloture-de-caisse"
+ },
+ {
+  "page": "R14.1-journal-clotures",
+  "libelle": "TK-PAR-2027-008971",
+  "cible": "14:R14.1-ticket-ouvert"
+ },
+ {
+  "page": "R14.1-suivi-des-pieces",
+  "libelle": "TK-NTE-2027-008041",
+  "cible": "14:R14.1-fenetre-encaissements"
+ },
+ {
+  "page": "R14.1-suivi-des-pieces",
+  "libelle": "F-2027-1011",
+  "cible": "14:R14.1-fenetre-facture-d-achat-piece-manquante"
+ },
+ {
+  "page": "R14.1-suivi-des-pieces",
+  "libelle": "DV-NTE-2027-0031",
+  "cible": "14:R14.1-fenetre-facture-d-achat"
+ },
+ {
+  "page": "R14.1-suivi-des-pieces",
+  "libelle": "RB-NTE-2027-0415",
+  "cible": "14:R14.1-piece-et-questions"
+ },
+ {
+  "page": "R14.1-suivi-des-pieces",
+  "libelle": "F-2027-0988",
+  "cible": "14:R14.1-fenetre-piece-en-question"
+ },
+ {
+  "page": "R14.1-suivi-des-pieces",
+  "libelle": "RB-NTE-2027-0412",
+  "cible": "14:R14.1-fenetre-rachat"
+ }
+]

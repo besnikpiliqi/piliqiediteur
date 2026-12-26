@@ -1,0 +1,68 @@
+(lot W27i seul ; fichier complet : /tmp/claude-0/s/776445562285/scratchpad/prep-vague-a/tmp/w27i/o-porte.txt)
+== A. Montants : 0 problème(s)
+== B. Consignes justes avant le dessin : 0 problème(s)
+== C. Pages corrigées : 0 problème(s)
+== D. Liens et documents : 0 problème(s) (pas encore dessiné)
+== E. Écrans : 57 problème(s)
+   W27i : page dessinée, mais dessin-1d/ECH-W27i/rapport-cumule.json absent ou illisible
+   images-module-03-E3.12-declarations-cabinet-exercice-2026 : image absente clair-1280
+   images-module-03-E3.12-declarations-cabinet-exercice-2026 : image absente clair-390
+   images-module-03-E3.12-declarations-cabinet-exercice-2026 : image absente sombre-1280
+   images-module-03-E3.12-declarations-cabinet-exercice-2026 : image absente sombre-390
+   F10.12-impots-et-taxes-quatrieme-acompte : image absente clair-1280
+   F10.12-impots-et-taxes-quatrieme-acompte : image absente clair-390
+   F10.12-impots-et-taxes-quatrieme-acompte : image absente sombre-1280
+   F10.12-impots-et-taxes-quatrieme-acompte : image absente sombre-390
+   images-module-10-F10.12-impots-et-taxes-quatrieme-acompte : image absente clair-1280
+   images-module-10-F10.12-impots-et-taxes-quatrieme-acompte : image absente clair-390
+   images-module-10-F10.12-impots-et-taxes-quatrieme-acompte : image absente sombre-1280
+   images-module-10-F10.12-impots-et-taxes-quatrieme-acompte : image absente sombre-390
+   F17.20-083-impots-et-taxes-troc-multimedia : image absente clair-1280
+   F17.20-083-impots-et-taxes-troc-multimedia : image absente clair-390
+   F17.20-083-impots-et-taxes-troc-multimedia : image absente sombre-1280
+   F17.20-083-impots-et-taxes-troc-multimedia : image absente sombre-390
+   images-module-17-F17.20-083-impots-et-taxes-troc-multimedia : image absente clair-1280
+   images-module-17-F17.20-083-impots-et-taxes-troc-multimedia : image absente clair-390
+   images-module-17-F17.20-083-impots-et-taxes-troc-multimedia : image absente sombre-1280
+   images-module-17-F17.20-083-impots-et-taxes-troc-multimedia : image absente sombre-390
+   N17.10-impots-et-taxes-depot-note : image absente clair-1280
+   N17.10-impots-et-taxes-depot-note : image absente clair-390
+   N17.10-impots-et-taxes-depot-note : image absente sombre-1280
+   N17.10-impots-et-taxes-depot-note : image absente sombre-390
+   images-module-17-N17.10-impots-et-taxes-depot-note : image absente clair-1280
+   images-module-17-N17.10-impots-et-taxes-depot-note : image absente clair-390
+   images-module-17-N17.10-impots-et-taxes-depot-note : image absente sombre-1280
+   images-module-17-N17.10-impots-et-taxes-depot-note : image absente sombre-390
+   N17.10-impots-et-taxes-noter-un-depot-proprietaire : image absente clair-1280
+   N17.10-impots-et-taxes-noter-un-depot-proprietaire : image absente clair-390
+   N17.10-impots-et-taxes-noter-un-depot-proprietaire : image absente sombre-1280
+   N17.10-impots-et-taxes-noter-un-depot-proprietaire : image absente sombre-390
+   images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire : image absente clair-1280
+   images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire : image absente clair-390
+   images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire : image absente sombre-1280
+   images-module-17-N17.10-impots-et-taxes-noter-un-depot-proprietaire : image absente sombre-390
+   N17.10-noter-un-depot-fenetre-proprietaire : image absente clair-1280
+   N17.10-noter-un-depot-fenetre-proprietaire : image absente clair-390
+   N17.10-noter-un-depot-fenetre-proprietaire : image absente sombre-1280
+   N17.10-noter-un-depot-fenetre-proprietaire : image absente sombre-390
+   images-module-17-N17.10-noter-un-depot-fenetre-proprietaire : image absente clair-1280
+   images-module-17-N17.10-noter-un-depot-fenetre-proprietaire : image absente clair-390
+   images-module-17-N17.10-noter-un-depot-fenetre-proprietaire : image absente sombre-1280
+   images-module-17-N17.10-noter-un-depot-fenetre-proprietaire : image absente sombre-390
+   F18.8-F17.20-083-impots-et-taxes-troc-multimedia : image absente clair-1280
+   F18.8-F17.20-083-impots-et-taxes-troc-multimedia : image absente clair-390
+   F18.8-F17.20-083-impots-et-taxes-troc-multimedia : image absente sombre-1280
+   F18.8-F17.20-083-impots-et-taxes-troc-multimedia : image absente sombre-390
+   images-module-18-F18.8-F17.20-083-impots-et-taxes-troc-multimedia : image absente clair-1280
+   images-module-18-F18.8-F17.20-083-impots-et-taxes-troc-multimedia : image absente clair-390
+   images-module-18-F18.8-F17.20-083-impots-et-taxes-troc-multimedia : image absente sombre-1280
+   images-module-18-F18.8-F17.20-083-impots-et-taxes-troc-multimedia : image absente sombre-390
+   SP3-facture-electronique : image absente clair-1280
+   SP3-facture-electronique : image absente clair-390
+   SP3-facture-electronique : image absente sombre-1280
+   SP3-facture-electronique : image absente sombre-390
+== Reste à dessiner : 210 page(s) (pas encore dessiné)
+== F. Reste à retirer (coordinateur) : 16 page(s)
+== G. Reste à relier (maquette cliquable, après le dessin) : 93 lien(s)
+TOTAL : 376 (dont 210 à dessiner, 16 à retirer et 93 à relier)
+== Lignes qui ne sont d’aucun lot : 0

@@ -1,0 +1,100 @@
+## E24.1 | redessiner | « Votre abonnement commence » nomme la formule choisie, sa limite, le supplément et son plafond, le prix HT et TTC par établissement ; le propriétaire voit « Changer de formule » jusqu'à la validation ; l'administrateur lit sans bouton.
+    im-1c/im-24-E24.1-verification-validee-abonnement-administrateur.html True
+    im-1d/im-24-E24.1-verification-validee-abonnement-administrateur.html True
+    im-24/E24.1-verification-validee-abonnement-administrateur.html True
+    im-24/E24.1-verification-validee-abonnement-proprietaire.html True
+## E24.3 | redessiner | L'annotation seule : le prix de 49 € devient celui de la formule Complète, nommée ; la réactivation propose la dernière formule.
+    im-1d/im-24-E24.3-societe-resiliee-factures-et-reactivation.html True
+    im-24/E24.3-societe-resiliee-factures-et-reactivation.html True
+## E24.5 | redessiner | « Dès son ouverture, cet établissement est compté » dit le prix de la formule de la société et sa limite de factures.
+    im-1d/im-24-E24.5-creation-derniere-etape-apres-la-validation.html True
+    im-24/E24.5-creation-derniere-etape-apres-la-validation.html True
+## E24.6 | redessiner | L'« À faire » du changement de prix nomme la formule dont le prix change.
+    im-1d/im-24-E24.6-a-faire-changement-de-prix.html False
+    im-24/E24.6-a-faire-changement-de-prix.html False
+## E24.8 | redessiner | « Premières étapes » : « Rien n'est facturé avant la validation » ; une étape « Choisir votre formule » (Légère choisie si rien n'est choisi).
+    im-24/E24.8-premieres-etapes-rien-n-est-facture.html True
+## E24.9 | redessiner | Les conditions générales, partie « Abonnement » : les trois formules, leurs limites, le supplément et son plafond, le passage d'une formule à l'autre, la garantie de prix des douze premiers mois pour chaque formule.
+    im-24/E24.9-conditions-changent-prix.html False
+    im-24/E24.9-conditions-generales-abonnement.html True
+## E25.3 | relire | « 58,80 € TTC restent dus » reste juste en Complète ; rien d'autre ne change.
+    im-1d/im-25-E25.3-societe-revoquee.html False
+    im-25/E25.3-societe-revoquee.html False
+## EM24.11 | redessiner | « Le prix de votre abonnement change » nomme la formule et dit les prix des autres formules.
+    im-24/EM24.11-email-le-prix-change.html True
+## EM24.2 | relire | Les montants restent justes si la société de l'exemple est en Complète (49 €) ; rien d'autre ne change.
+    im-24/EM24.2-email-paiement-refuse.html False
+## EM24.3 | relire | Même raison.
+    im-24/EM24.3-email-facture-en-retard.html False
+## EM24.4 | relire | Même raison.
+    im-24/EM24.4-email-rappel-facture-carte.html False
+## EM24.6 | relire | Même raison.
+    im-24/EM24.6-email-societe-suspendue-pour-impaye.html False
+## N24.1 | redessiner | L'en-tête « Un seul prix, sans limite : caisses, comptes, documents, plateforme agréée et export au départ » devient la carte de la formule : nom, prix HT et TTC, limite, supplément ; sous elle, le compte du mois de chaque établissement (« 32 factures sur 50 ») ; « Changer de formule » pour le propriétaire seul ; « Comptes et caisses sans limite » reste. Pour le cabinet, la ligne « Espace du cabinet » dit le prix de sa formule.
+    im-1c/im-24-N24.1-abonnement-vue-de-l-administrateur.html True
+    im-1d/im-24-N24.1-abonnement-cabinet-espace-du-cabinet.html True
+    im-1d/im-24-N24.1-abonnement-cabinet.html True
+    im-1d/im-24-N24.1-abonnement-vue-de-l-administrateur.html True
+    im-24/N24.1-abonnement-actif.html True
+    im-24/N24.1-abonnement-cabinet-espace-du-cabinet.html True
+    im-24/N24.1-abonnement-cabinet.html True
+    im-24/N24.1-abonnement-carte-expire.html True
+    im-24/N24.1-abonnement-en-retard.html True
+    im-24/N24.1-abonnement-mandat-revoque.html True
+    im-24/N24.1-abonnement-paiement-echoue.html True
+    im-24/N24.1-abonnement-poste-reconnu.html True
+    im-24/N24.1-abonnement-prix-annonce.html True
+    im-24/N24.1-abonnement-resiliation-a-venir.html True
+    im-24/N24.1-abonnement-resiliee.html True
+    im-24/N24.1-abonnement-suspendue-par-l-editeur.html True
+    im-24/N24.1-abonnement-suspendue-pour-impaye.html True
+    im-24/N24.1-abonnement-suspension-annoncee.html True
+    im-24/N24.1-abonnement-vue-de-l-administrateur.html True
+## N24.2 | redessiner | Chaque ligne de la facture nomme la formule ; la liste montre un supplément quand il y en a un.
+    im-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html True
+## N24.3 | redessiner | La page « Abonnement » derrière la fenêtre prend la carte de la formule.
+    im-24/N24.3-fenetre-carte.html True
+    im-24/N24.3-fenetre-code-incorrect.html True
+    im-24/N24.3-fenetre-prelevement-sepa.html True
+    im-24/N24.3-regler-maintenant-choix.html True
+    im-24/N24.3-regler-maintenant-rien-a-payer.html True
+    im-24/N24.3-regler-maintenant-virement.html True
+## N24.4 | redessiner | Même chose ; la fenêtre de la résiliation ne change pas.
+    im-24/N24.4-resilier-date-future.html True
+    im-24/N24.4-resilier-fenetre.html True
+    im-24/N24.4-resilier-refus-code.html True
+    im-24/N24.4-resilier-refus-nom.html True
+    im-24/N24.4-resilier-refus-poste-reconnu.html True
+## N24.5 | redessiner | La réactivation propose la dernière formule et laisse en choisir une autre.
+    im-24/N24.5-reactiver-fenetre.html True
+    im-24/N24.5-reactiver-refus-societe-effacee.html True
+    im-24/N24.5-reactiver-refus-societe-revoquee.html True
+## N24.6 | redessiner | La facture et l'avoir de PILIQI : la ligne de chaque établissement nomme sa formule (« Complète, 31 jours sur 31 ») ; la ligne « Factures au-delà de la limite » quand il y en a.
+    im-24/N24.6-avoir-de-piliqi.html True
+    im-24/N24.6-facture-de-piliqi-deux-territoires.html True
+## N24.8 | redessiner | Le bandeau du changement de prix nomme la formule (« Le prix de la formule Complète passe à … »).
+    im-24/N24.8-changement-de-prix.html False
+## N25.16 | redessiner | Côté éditeur : la facture, l'avoir et la vue du mois nomment la formule de chaque ligne et montrent le supplément.
+    im-25/N25.16-avoir-de-piliqi.html True
+    im-25/N25.16-facture-de-piliqi.html False
+    im-25/N25.16-vue-du-mois.html False
+## SP1 | redessiner | Le prix unique devient « Trois formules : 15 €, 29 € ou 49 € HT par établissement et par mois », avec le lien vers « Abonnements » ; jamais « dès ».
+    site-public/SP1-accueil.html True
+## SP8 | redessiner | La phrase « 49 € HT par établissement ouvert et par mois, tout compris » devient le tableau des trois formules (Légère 15 €, Étendue 29 €, Complète 49 € HT par établissement compté et par mois), chacune avec son TTC à 20 %, à 8,5 % et sans TVA, sa limite de factures, le supplément de 0,20 € HT et son plafond, et ses fonctions en plus. Le calculateur demande aussi les factures du mois et donne le prix de chaque formule, sans appeler le serveur. « Tout est dans le prix » devient « Dans chaque formule » (caisse sécurisée et clôtures, factures et facture électronique, comptabilité, courrier recomm
+    site-public/SP8-abonnements.html True
+62
+
+** {"page": "E24.8-premieres-etapes-choisir-votre-formule", "ce_qu_elle_montre": "Premières étapes, avec l'étape « Choisir votre formule » ouverte : les trois formules, leurs limites, le supplément."}
+** {"page": "N24.10-fenetre-choisir-la-formule-avant-la-validation", "ce_qu_elle_montre": "La fenêtre du choix avant la validation, sans double authentification puisque rien n'est facturé."}
+** {"page": "N24.10-fenetre-changer-de-formule-monter", "ce_qu_elle_montre": "Monter : effet aujourd'hui, ce jour à la nouvelle formule, fonctions ouvertes aussitôt ; double authentification."}
+** {"page": "N24.10-fenetre-changer-de-formule-descendre", "ce_qu_elle_montre": "Descendre : date d'effet (fin du jour choisi), ce que coûtera le mois en cours d'après les factures déjà émises, ce qui se cache ; double authentification."}
+** {"page": "N24.10-refus-poste-reconnu", "ce_qu_elle_montre": "« L'abonnement ne se gère pas depuis un poste reconnu. »"}
+** {"page": "N24.1-abonnement-changement-de-formule-a-venir", "ce_qu_elle_montre": "La descente programmée, annulable jusqu'à sa date."}
+** {"page": "N24.1-abonnement-limite-proche", "ce_qu_elle_montre": "Le bandeau « Boutique du port a émis 40 des 50 factures de la formule Légère ce mois-ci » et le compte de chaque établissement."}
+** {"page": "N24.1-abonnement-au-dela-de-la-limite", "ce_qu_elle_montre": "Le compte au-delà de la limite, le supplément prévu à ce jour et le plafond atteint ou non."}
+** {"page": "E24.6-a-faire-limite-proche-et-depassee", "ce_qu_elle_montre": "Les deux lignes de l'« À faire » de l'espace de la société, pour le propriétaire et l'administrateur de tous les établissements."}
+** {"page": "N24.6-facture-de-piliqi-avec-supplement", "ce_qu_elle_montre": "Une ligne d'établissement en Légère, puis « Factures au-delà de la limite : 30 × 0,20 € = 6,00 € HT », et le plafond quand il joue."}
+** {"page": "N24.6-facture-de-piliqi-deux-formules-dans-le-mois", "ce_qu_elle_montre": "Une ligne « Légère du 01 au 19, Étendue du 20 au 31 » arrondie une fois (20,42 € HT)."}
+** {"page": "EM24.13-email-limite-proche", "ce_qu_elle_montre": "L'e-mail du seuil de 80 %, un par établissement et par mois, au propriétaire et à l'administrateur de tous les établissements."}
+** {"page": "EM24.14-email-limite-depassee", "ce_qu_elle_montre": "L'e-mail de la première facture au-delà, avec le supplément et son plafond."}
+** {"page": "EM24.15-email-formule-changee", "ce_qu_elle_montre": "La confirmation du changement de formule, avec sa date d'effet et le prix."}

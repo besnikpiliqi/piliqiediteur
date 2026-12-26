@@ -1,0 +1,78 @@
+        # ---- gestes de contenu et de fenêtre propres à chaque page ----
+        if l == 'exporter' and z == 'contenu':
+            if cab: page_(p, e, 'R14.1-export', '« Exporter » : la fenêtre d’export (CSV ou XLSX), %s' % ('même compte (Paul R.)' if c == 'PR' else 'dessinée pour Paul R. (autres données)'), c != 'PR')
+            else: hors(p, e, '14:R14.1-export', 'fenêtre d’export : dessinée pour le cabinet (R14.1) seulement ; pas de lien société ↔ cabinet')
+            continue
+        if l == 'exporter' and z == 'fenetre':
+            aff(p, e, 'télécharge le fichier CSV ou XLSX : aucun autre écran'); continue
+        if l.startswith('préparer le zip du mois') and z == 'contenu':
+            if cab: page_(p, e, 'R14.1-zip-du-mois', '« Préparer le ZIP du mois » : la fenêtre de préparation, %s' % ('même compte (Paul R.)' if c == 'PR' else 'dessinée pour Paul R. (autres données)'), c != 'PR')
+            else: hors(p, e, '14:R14.1-zip-du-mois', 'fenêtre du ZIP du mois : dessinée pour le cabinet (R14.1) seulement ; pas de lien société ↔ cabinet')
+            continue
+        if l == 'préparer le zip' and z == 'fenetre':
+            page_(p, e, 'R14.4-telechargement-pret-et-expire', 'le ZIP se prépare : la liste « Vos téléchargements » (prêts, en préparation, expirés), même compte (Paul R.)'); continue
+        if l == 'préparer le téléchargement':
+            page_(p, e, 'R14.4-telechargement-pret-et-expire', 'le téléchargement se prépare : la liste « Vos téléchargements », %s' % ('même compte (Paul R.)' if c == 'PR' else 'dessinée pour Paul R. (autres données)'), c != 'PR'); continue
+        if l.startswith('afficher les') and 'lignes suivantes' in l:
+            aff(p, e, 'affiche la suite des lignes de la page déjà chargée : change l’affichage seulement'); continue
+        if l == 'afficher' and da == 'go':
+            hors(p, e, '1b:E1.1-journal-d-audit-periode-et-export', 'détail d’une entrée du journal d’audit : écran du journal dessiné en partie 1b (candidat à relire)'); continue
+        if l.startswith('ouvrir « mois par mois'):
+            page_(p, e, 'R14.1-mois-par-mois', '« Ouvrir Mois par mois » : la vue du même dossier (Lebrun Mobile), même compte'); continue
+        if l.startswith('voir l’état du stock'):
+            if cab: page_(p, e, 'N14.2-etat-du-stock-cabinet', 'fenêtre « État du stock à une date » du cabinet : même compte (Inès B.), même dossier')
+            else:
+                t = 'N14.2-etat-du-stock-expert-comptable'
+                if p == t: aff(p, e, 'la fenêtre est déjà ouverte')
+                else: page_(p, e, t, 'fenêtre « État du stock à une date » de l’expert-comptable déclaré : même compte (Jean P.)')
+            continue
+        if l == 'poser une question':
+            t = 'R14.1-piece-et-questions' if cab else 'N14.1-ventes-et-achats-piece-ouverte'
+            if p == t: page_(p, e, p, 'la question posée se lit dans le fil de la même fenêtre', True)
+            else: page_(p, e, t, 'fenêtre de la pièce avec le fil des questions : %s' % ('dessinée pour Inès B., dossier Troc Multimédia (autres données)' if cab and c != 'IB' else 'même compte, même dossier'), cab and c != 'IB')
+            continue
+        if l in ('remettre à traiter','marquer traitée','marquer traitées'):
+            t = 'R14.1-suivi-des-pieces' if cab else 'N14.1-ventes-et-achats-suivi-des-pieces'
+            page_(p, e, t, 'la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche', True); continue
+        if l == 'fermer' and z == 'fenetre':
+            F = {'R14.1-export':'R14.1-societe-suspendue','R14.1-zip-du-mois':'R14.1-societe-suspendue','R14.1-piece-et-questions':'R14.1-suivi-des-pieces',
+                 'R14.1-ticket-ouvert':'R14.1-journal-clotures','N14.2-etat-du-stock-cabinet':'R14.1-mois-par-mois',
+                 'N14.2-etat-du-stock-expert-comptable':'N14.1-ventes-et-achats-mois-par-mois','N14.2-etat-du-stock-sans-produit':'N14.1-ventes-et-achats-mois-par-mois',
+                 'N14.1-ventes-et-achats-piece-ouverte':'N14.1-ventes-et-achats-suivi-des-pieces'}
+            page_(p, e, F[p], '« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)', True); continue
+        if l == 'annuler' and z == 'fenetre':
+            page_(p, e, 'R14.1-societe-suspendue', '« Annuler » : la page sous la fenêtre (état dessiné le plus proche, même compte et même dossier)', True); continue
+        if l in ('modifier','corriger') and z == 'contenu' and cab:
+            if l == 'corriger':
+                hors(p, e, '17:F17.12-R14.2-charges-collaboratrice', 'fenêtre « Corriger » une charge : dessinée en partie 17 (F17.12, correction de R14.2)'); continue
+            hors(p, e, '04:E4.12-charges-fournisseur-de-la-societe', '« Modifier » une charge : le formulaire de charge, dessiné en partie 04 (société du propriétaire, même côté ; candidat à relire)'); continue
+        if l == 'renvoyer' and z == 'contenu':
+            if cab: page_(p, e, 'R14.2-renvoyer-une-charge', 'fenêtre « Renvoyer au client » : ' + ('même compte, même dossier' if c == 'IB' else 'dessinée pour Inès B. (autres données)'), c != 'IB')
+            else: hors(p, e, '14:R14.2-renvoyer-une-charge', 'fenêtre « Renvoyer » : dessinée pour le cabinet (R14.2) seulement ; pas de lien société ↔ cabinet')
+            continue
+        if l == 'valider' and z == 'contenu':
+            page_(p, e, p, 'la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)', True); continue
+        if l == 'renvoyer au client' and z == 'fenetre':
+            page_(p, e, 'R14.2-charges-collaboratrice', 'la charge passe à « Renvoyée au client » (case rouge) : la liste des charges, même compte', True); continue
+        if p.startswith('E14.1') and l == 'valider les 3 charges':
+            page_(p, e, p, 'les trois charges passent à « Validée par le cabinet » : la même page, au plus proche', True); continue
+        if p.startswith('E14.1') and l == 'voir les charges à valider':
+            aff(p, e, 'filtre « À valider » de la vue : change l’affichage seulement'); continue
+        if p.startswith('E14.1') and l == 'corriger':
+            hors(p, e, '17:F17.12-E14.1-charges-expert-comptable', 'fenêtre « Corriger » une charge : dessinée en partie 17 (F17.12, correction de E14.1)'); continue
+        if p.startswith('E14.2') and l == 'confirmer le crédit':
+            dess(p, e, 'TVA après « Confirmer le crédit » : bandeau « à vérifier » retiré, crédit marqué vérifié', 'aucune page ne montre la TVA après la confirmation du crédit de départ (charges-et-tva.md l. 112)'); continue
+        if p.startswith('E14.2') and l == 'corriger':
+            dess(p, e, 'Fenêtre pour corriger le crédit de TVA de départ avec un motif obligatoire', 'aucune page ne montre cette fenêtre (charges-et-tva.md l. 112)'); continue
+        if p.startswith('E14.2') and l == 'noter une ca3':
+            page_(p, e, 'E14.2-noter-une-ca3', '« Noter une CA3 » : la fenêtre, même compte (Jean P.)'); continue
+        if p.startswith('E14.2') and da == 'crmod':
+            page_(p, e, 'E14.2-noter-une-ca3', '« Modifier » la CA3 notée : la fenêtre « Noter une CA3 », au plus proche', True); continue
+        if p.startswith('E14.2') and l == 'noter la ca3':
+            hors(p, e, '10:E10.3-tva-sans-cabinet', 'CA3 notée : la TVA de la société avec ses CA3 notées, dessinée en partie 10 (candidat à relire)'); continue
+        if p.startswith('E14.4') and l == 'enregistrer':
+            sans(p, e, 'page en lecture seule pour l’expert-comptable déclaré : le bouton n’agit pas'); continue
+        if p == 'N14.3-bonjour-expert-comptable':
+            T = {'ouvrir le suivi':'N14.1-ventes-et-achats-suivi-des-pieces','lire la réponse':'N14.1-ventes-et-achats-piece-ouverte','ouvrir les charges':'E14.1-charges-expert-comptable','ouvrir la tva':'E14.2-tva-credit-a-verifier'}
+            page_(p, e, T[l], '« %s » de l’accueil : la page de la partie, même compte (Jean P.)' % lab); continue
+        inconnus.append((p, e['i'], lab, z, da))

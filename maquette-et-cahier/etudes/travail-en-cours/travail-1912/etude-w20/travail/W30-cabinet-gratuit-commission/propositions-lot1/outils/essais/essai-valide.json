@@ -1,0 +1,20 @@
+[
+ {
+  "fichier": "CLAUDE.md",
+  "ligne": 68,
+  "avant": "| Abonnements, suite : le forfait et les neuf fonctions, leurs liens et leur plafond, cabinet à part, menus et contrôle des fonctions, options (établissements, comptes, factures en plus), factures comptées et alertes, « Stockage » (la place des documents déposés : `place-des-documents.md`), ajout et retrait d'une fonction et leurs gardes, ce que cache un retrait, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |",
+  "apres": "| Abonnements, suite : le forfait (paiement par lien compris) et les huit fonctions, leurs liens et leur plafond, cabinet gratuit, menus et contrôle des fonctions, options (établissements, comptes, factures en plus), factures comptées et alertes, « Stockage » (la place des documents déposés : `place-des-documents.md`), ajout et retrait d'une fonction et leurs gardes, ce que cache un retrait, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |",
+  "raison": "neuf → huit fonctions",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/abonnements.md",
+  "ligne": 37,
+  "avant": "    - aucun autre compte n'en voit la page ni le menu (« Cette page n'est pas ouverte à votre compte. ») ; aucun écran d'un établissement ne montre l'abonnement, une facture de PILIQI ni le moyen de paiement, seulement le bandeau de la lecture seule, sans montant ni nom d'un autre établissement, et, au propriétaire et à l'administrateur qui a accès à tous les établissements, le refus d'un dépôt faute de place, sans chiffre ni bouton (voir « Place des documents déposés », « Refus faute de place »), et, à tous, le refus d'une fonction qui n'est pas prise, sans bouton ni montant (voir « Abonnements · forfait et fonctions », « Chaque route, chaque action et chaque tâche d'une fonction ») ;",
+  "apres": "    - aucun autre compte n'en voit la page ni le menu (« Cette page n'est pas ouverte à votre compte. ») ; aucun écran d'un établissement ne montre l'abonnement, une facture de PILIQI ni le moyen de paiement, seulement le bandeau de la lecture seule, sans montant ni nom d'un autre établissement, et, au propriétaire et à l'administrateur qui a accès à tous les établissements, le refus d'un dépôt faute de place, sans chiffre ni bouton (voir « Place des documents déposés », « Refus faute de place »), et, à tous, le refus d'une fonction qui n'est pas prise, sans bouton ni montant (voir « Abonnements · forfait et fonctions », « Chaque route, chaque action et chaque tâche d'une fonction »)  (QW30-1) ;",
+  "raison": "question citée qui existe",
+  "questions": [
+   "QW30-1"
+  ]
+ }
+]

@@ -1,0 +1,87 @@
+Invitation de votre cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · N13.5 · page publique de l'invitation d'un cabinet, ouverte par son lien, étape 1 : la personne invitée voit en lecture seule l'entreprise, les établissements et les coordonnées choisis par le cabinet, et ne choisit que son mot de passe et sa formule (cabinets.md l. 44 ; cabinets.md l. 48 ; cabinets.md l. 52).
+Ajout · « Invitation envoyée le … · valable jusqu'au … » : 7 × 24 heures après l'envoi (cabinets.md l. 45 ; comptes-et-equipe.md l. 30).
+Ajout · établissements et activités en lecture seule, choisis par le cabinet au répertoire Sirene ; s'ils ne conviennent pas, la personne refuse l'invitation (cabinets.md l. 48).
+Ajout · données légales lues au registre national des entreprises à l'acceptation ; l'e-mail et le téléphone saisis par le cabinet ne remplissent que ce que les registres ne donnent pas, vus ici, corrigés ensuite dans la société (cabinets.md l. 51).
+Ajout · l'adresse de l'invitation devient l'adresse de connexion, en lecture seule (cabinets.md l. 49).
+Ajout · « Votre formule », la Complète choisie d'office, comme N24.11 ; « Comptes 3 compris, en plus du vôtre » : les comptes compris s'ajoutent à celui du propriétaire (cabinets.md l. 52 ; abonnements-formules.md l. 19 ; abonnements-formules.md l. 33).
+Retiré · la vérification anti-robot, le champ de l'adresse et « Je déclare agir pour cette entreprise » de l'inscription ordinaire : le lien secret de l'invitation et l'invitation du cabinet en tiennent lieu (cabinets.md l. 50 ; QW13-5, option a).
+Données fixes · SARL Boulangerie des Quais et ses deux établissements viennent de R13.3 ; les activités, les adresses e-mail et le téléphone sont inventés.
+Changé · « vérifier votre entreprise par courrier recommandé » → « vérifier votre entreprise au répertoire Sirene » : la société invitée naît validée, sans courrier, et PILIQI la contrôle au répertoire Sirene (cabinets.md l. 47 ; cabinets.md l. 50).
+P PILIQI
+Déjà inscrit ? Se connecter
+1 Votre compte et votre formule
+2 Votre abonnement commence
+Étape 1 sur 2
+Votre compte et votre formule
+Cabinet Exemple vous invite sur PILIQI
+Cabinet Exemple, votre cabinet d'expertise comptable, vous invite à inscrire SARL Boulangerie des Quais sur PILIQI. En acceptant, vous en devenez le propriétaire.
+Invitation envoyée le 03/12/2027 à 09:41 · valable jusqu'au 10/12/2027 à 09:41
+Votre entreprise
+SARL Boulangerie des Quais · SIREN 004 981 270
+Ses données légales (dénomination, forme juridique, capital, immatriculation, siège, représentant légal, n° de TVA) sont lues au registre national des entreprises quand vous acceptez.
+Vos établissements, choisis par Cabinet Exemple
+Boulangerie des Quais · Lyon 2e · SIRET 004 981 270 00012 · Revente d'articles, Restauration
+Boulangerie des Quais · Villeurbanne · SIRET 004 981 270 00020 · Revente d'articles
+Ils ne conviennent pas ? Refusez l'invitation : Cabinet Exemple pourra vous en envoyer une nouvelle.
+Vos coordonnées, saisies par Cabinet Exemple
+Adresse e-mail [adresse masquée]
+Téléphone 01 99 00 07 19
+Elles ne remplissent que ce que les registres ne donnent pas. Vous les corrigerez ensuite dans votre société.
+Votre compte de propriétaire
+Adresse de connexion
+[adresse masquée]
+L'adresse de l'invitation devient votre adresse de connexion.
+Votre mot de passe
+[CHAMP ••••••••••]
+Confirmez-le
+[CHAMP ••••••••••]
+Choisissez l'une des deux voies
+i
+La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n'est interrogé.
+Voie courte
+Au moins 8 caractères
+Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux
+ou
+Voie longue
+Au moins 15 caractères
+Aucune autre règle de composition
+Pas un seul caractère répété
+Pas une suite de chiffres
+Pas un mot de passe courant
+Jusqu'à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.
+Votre formule
+Cabinet Exemple vous invite sur PILIQI : la Complète est choisie d'office.
+Ce qu'il vous faut
+[CASE] Des devis signés en ligne : déjà dans votre formule
+[CASE] La comptabilité générale : déjà dans votre formule
+[CASE] Votre comptable dans PILIQI : déjà dans votre formule
+[CASE] La TVA en temps réel : déjà dans votre formule
+[CASE] Vos charges et notes de frais : déjà dans votre formule
+[CASE] Vos chiffres clés et graphiques : déjà dans votre formule
+[CASE] La « Trésorerie » : déjà dans votre formule
+[CASE] Le stock bas et la fidélité : déjà dans votre formule
+[CASE] Le paiement par lien : déjà dans votre formule
+Rien n'est coché : la Complète est choisie d'office. Une case en vert, sans coche, est déjà dans votre formule.
+[CHAMP ] Simple 13 € HT Tout ce qu'a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements. 1 compte compris.
+[CHAMP ] Essentielle 25 € HT 2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptation et signature en ligne.
+[CHAMP ] Étendue 45 € HT 3 comptes compris. Ajoute la TVA en temps réel, les charges, les chiffres clés et la trésorerie. Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous
+[CHAMP ] Complète 79 € HT · choisie : elle a votre lien avec Cabinet Exemple 3 comptes compris. Ajoute la comptabilité générale et le paiement par lien. Votre comptable · Votre déclaration de TVA déposée par votre cabinet, après votre accord
+Dans une autre formule, l'invitation de votre cabinet attend que vous preniez la Complète.
+Paiement
+[CHAMP ] Chaque mois
+[CHAMP ] À l'année, 15 % de moins
+Factures par mois
+20
+Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis.
+Établissements
+2, dont 1 compris : 20,00 € HT pour Villeurbanne
+Comptes
+3 compris, en plus du vôtre
+Votre abonnement dès la validation : 99,00 € HT (118,80 € TTC) par mois.
+Les conditions générales de l'abonnement s'acceptent avant la validation, avant tout paiement. Lire les conditions de l'abonnement
+Rien n'est facturé avant la validation ; vous changez votre choix jusque-là.
+Vos données. L'éditeur de PILIQI, [dénomination de l'éditeur] , est responsable de leur traitement. Il utilise votre adresse e-mail, votre mot de passe (gardé haché), votre SIREN et l'adresse IP de votre demande pour créer votre compte, vérifier votre entreprise au répertoire Sirene, prouver votre acceptation des conditions et protéger le service. Ses bases : le contrat et son intérêt légitime. Ces données sont gardées le temps de la relation puis 5 ans ; l'adresse IP, un an ; une demande non suivie, 30 jours. Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l'usage, vous y opposer, les recevoir, et adresser une réclamation à la CNIL : voir la politique de confidentialité . Contact : [adresse e-mail] .
+Continuer Refuser l'invitation
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

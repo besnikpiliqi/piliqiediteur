@@ -1,0 +1,31 @@
+Échanges · fil « Paie » en lecture seule
+Annotation de maquette · ne se code pas
+Nouvel écran · Échange « Paie » (N18.4) vu par un compte à qui J. Masson a coché l'autorisation « Paie » : aucune zone de réponse.
+Ajout · un compte de la société qui a l'autorisation « Paie » lit l'échange « Paie » sans y écrire : « Seul le propriétaire écrit au comptable. » (D1 ; echanges-cabinet-client.md l. 21 ; comptes-et-equipe.md l. 69).
+Ajout · la ligne « Paie » du menu ne paraît qu'aux comptes qui ont l'autorisation « Paie » et la paie des établissements de leur portée (D1 ; comptes-et-equipe.md l. 72).
+Données fixes · compte fictif C. Perrin, administrateur de tous les établissements, état illustratif.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+CP C. Perrin Administrateur · Paie · Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Règles fiscales 2027.4 Veille et mises à jour
+Échange « Paie »
+Variables de décembre 2027 · Cabinet Exemple
+Fil « Paie »
+Paie
+Sarah V. · cabinet · 01/12/2027 Demande des variables de décembre 2027, à envoyer avant le 20/12/2027.
+J. Masson · propriétaire · 02/12/2027 Variables envoyées : une prime, une absence en congés payés, une entrée le 03/01/2028 et une sortie le 31/12/2027.
+Lecture seule
+Seul le propriétaire écrit au comptable. Vous lisez cet échange parce que vous avez l'autorisation « Paie ».

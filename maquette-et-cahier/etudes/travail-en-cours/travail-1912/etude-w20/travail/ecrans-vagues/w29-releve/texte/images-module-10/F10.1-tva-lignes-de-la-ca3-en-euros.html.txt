@@ -1,0 +1,199 @@
+TVA
+Annotation de maquette · ne se code pas
+Correction proposée · F10.1 · Les lignes de la CA3 de novembre 2027 sont en centimes (83 096,93 €, 16 619,37 €, 5 356,80 €), alors que la liste « Déclarations de TVA 2027 » est en euros ; la notice de la CA3 est en euros entiers. Aujourd'hui : chaque ligne en centimes. Proposé : chaque ligne de la CA3 à l'euro, la taxe de la ligne d'un taux étant la plus haute de la taxe enregistrée et de la base arrondie × le taux ; la TVA nette et le total à payer se déduisent des lignes arrondies ; les cartes de l'estimation gardent leurs centimes.
+D1 · cahier 4, R90 · lignes de la CA3 que PILIQI remplit : chaque montant va sur la ligne que la notice lui donne ; PILIQI laisse vides les lignes qu'il ne peut pas justifier par ses pièces et le dit.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · « échéance le lundi 20 décembre 2027 » → « à déposer vers le 20 décembre 2027, à la date de votre espace professionnel » (jamais un jour fixe) (declaration-de-tva.md l. 34)
+Changé · « Échéance 20/12/2027 Dans 17 jours » → « Échéance Vers le 20/12/2027 À la date de votre espace professionnel » (jamais un jour fixe) (declaration-de-tva.md l. 34)
+Changé · « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » → « août 2027 104 708 € 22 402 € 13 225 € 9 177 € » (une CA3 en euros : payée = collectée − déductible, 22 402 − 13 225 (ligne 28 = 16 − 23, sommes des lignes arrondies)) (declaration-de-tva.md l. 66 ; declaration-de-tva.md l. 68 à 71 ; QM191 a)
+Changé · « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » → « juillet 2027 114 453 € 24 487 € 14 259 € 10 228 € » (24 487 − 14 259) (declaration-de-tva.md l. 66 ; declaration-de-tva.md l. 68 à 71 ; QM191 a)
+Changé · « Avec les pièces en attente 16 309,03 € À payer 12 pièces pas encore validées » → « Avec les pièces en attente 11 242,73 € À payer 12 pièces pas encore validées » (des pièces en attente n'ajoutent que de la TVA déductible : l'estimation avec elles ne dépasse jamais la TVA des écritures validées, 11 262,57 € sur le même écran ; 11 242,73 €, l'estimation de F10.3) (charges-et-tva.md l. 97 ; nouveau-piliqi.md l. 41)
+Changé · bulle « La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. » sur l'échéance « vers le 20/12/2027 » (page « TVA » et ses états) : la date exacte change selon les mois (declaration-de-tva.md l. 34)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+TVA
+SAS Mobile Express · CA3 mensuelle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable.
+TVA de novembre 2027 · CA3
+novembre 2027 · à déposer vers le 20 décembre 2027, à la date de votre espace professionnel
+Montant à payer 11 262 €
+Selon la comptabilité
+11 262,57 €
+À payer · écritures validées
+Avec les pièces en attente
+11 242,73 €
+À payer · 12 pièces pas encore validées
+État de la déclaration
+À préparer
+Échéance
+Vers le 20/12/2027
+À la date de votre espace professionnel
+1 À préparer
+2 Préparée
+3 Envoyée au client
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+Le cabinet prépare la déclaration à partir de la comptabilité.
+Déclaration CA3 · calculée en direct depuis la comptabilité
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période, dont la marge des occasions.
+83 097 €
+E2
+Autres opérations non imposables Occasions : la part du prix de vente qui n'est pas de la marge (le prix d'achat, ou tout le prix d'un objet vendu à perte).
+2 920 €
+08
+Taux normal de 20 % Dont la marge hors taxes des occasions : 1 706,93 €.
+83 097 €
+16 619 €
+16
+Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l'État.
+16 619 €
+19
+TVA déductible sur immobilisations Aucun investissement sur la période.
+0 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées.
+5 357 €
+22
+Report du crédit de TVA de la période précédente Pas de crédit à reporter.
+0 €
+23
+Total de la TVA déductible
+5 357 €
+28
+TVA nette due
+11 262 €
+32
+Total à payer Prélevé sur le compte de la société à l'échéance.
+11 262 €
+Comment ce montant est calculé
+TVA collectée à 20 % 16 278,00 €
+TVA sur marge des occasions 1 706,93 € de marge hors taxes, calculée objet par objet 341,37 €
+= TVA due 16 619,37 €
+− TVA récupérée sur les achats de marchandises 2 890,00 €
+− TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 2 466,80 €
+= TVA à payer 11 262,57 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Règles appliquées
+CA3 mensuelle : chiffre d'affaires de plus de 1 000 000 €.
+Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d'occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d'occasion ».
+Recharges vendues au nom et pour le compte de l'opérateur (mandat écrit, sommes en compte 467, relevé rendu à l'opérateur) : hors chiffre d'affaires, seule la commission est taxée.
+Achats dans l'Union et importations : TVA autoliquidée, due et déductible du même montant.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Votre crédit de TVA
+Indiquez le crédit de TVA de l'une de vos déclarations déposées, du mois d'arrivée (janvier 2027) ou d'un mois suivant. PILIQI calcule votre TVA à partir du mois qui suit celui de la déclaration.
+Faites vérifier ce montant par votre expert-comptable.
+Il figure à la ligne « Crédit de TVA à reporter » de votre déclaration. Une erreur fausse toute la TVA à payer qui suit.
+Déclaration
+Solde
+État
+Gestes
+Actions
+Septembre 2027 point de départ du report
+Aucun crédit (0,00 €)
+Vérifié par le comptable
+Saisi par Paul R. le 21/10/2027. Vérifié par Paul R. le 21/10/2027.
+Modifier
+Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. » Pour changer de déclaration ou de montant, utilisez « Modifier ».
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+octobre 2027
+112 196 €
+23 965 €
+14 054 €
+9 911 €
+Déposée
+septembre 2027
+127 805 €
+27 255 €
+15 188 €
+12 067 €
+Déposée
+août 2027
+104 708 €
+22 402 €
+13 225 €
+9 177 €
+Déposée
+juillet 2027
+114 453 €
+24 487 €
+14 259 €
+10 228 €
+Déposée
+juin 2027
+106 494 €
+22 751 €
+13 416 €
+9 335 €
+Déposée
+mai 2027
+107 482 €
+22 942 €
+13 053 €
+9 889 €
+Déposée
+avril 2027
+99 200 €
+21 230 €
+12 659 €
+8 571 €
+Déposée
+mars 2027
+98 726 €
+21 129 €
+12 666 €
+8 463 €
+Déposée
+février 2027
+92 459 €
+19 688 €
+11 613 €
+8 075 €
+Déposée
+janvier 2027
+96 604 €
+20 659 €
+12 527 €
+8 132 €
+Déposée

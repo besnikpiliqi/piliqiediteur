@@ -1,0 +1,1201 @@
+{
+ "partie": "societe/grand-livre-et-balance",
+ "ecrans": [
+  {
+   "code": "N11.12",
+   "galerie": "Balance · lue par un administrateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.12-balance-lue-administrateur-fontaine-sas-mobile-e.html",
+     "titre": "Balance · lue par un administrateur · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Balance",
+     "Période et niveau",
+     "Balance au 03/12/2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Ouverture",
+       "Mouvements",
+       "Solde",
+       "Débit",
+       "Crédit",
+       "Débit",
+       "Crédit",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 44,
+      "exemple": [
+       "101",
+       "Capital",
+       "–",
+       "10 000,00",
+       "–",
+       "–",
+       "–",
+       "10 000,00"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "text",
+      "nom": "du"
+     },
+     {
+      "libelle": "Au",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "nom": "etab",
+      "choix": [
+       "Toute la société",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Période et niveauDuAuÉtablissementToute la sociétéParis 11e · OberkampfMontreuil · Croix-de-ChavauxVincennes · ChâteauComptesComptes auxilia",
+     "Balance au 03/12/2027ÉquilibréeCompteIntituléOuvertureMouvementsSoldeDébitCréditDébitCréditDébitCrédit101Capital–10 000,00–––10 000,001068Au"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-balance-lue-administrateur-fontaine-sas-mobile-e.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-balance-lue-administrateur-fontaine-sas-mobile-e.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-balance-lue-administrateur-fontaine-sas-mobile-e.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-balance-lue-administrateur-fontaine-sas-mobile-e.html"
+    },
+    {
+     "libelle": "Éditions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-balance-lue-administrateur-fontaine-sas-mobile-e.html"
+    },
+    {
+     "libelle": "101",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.12-balance-lue-administrateur-fontaine-sas-mobile-e.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.17",
+   "galerie": "Balance · entrepreneur individuel au BNC · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma.html",
+     "titre": "Balance · entrepreneur individuel au BNC · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.17-page-grand-livre-menu-entrepreneur-individuel-bn.html",
+     "titre": "Grand livre · EI au BNC · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Balance",
+     "Période et niveau",
+     "Balance au 03/12/2027",
+     "Grand livre",
+     "Compte et période",
+     "411 · Clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Ouverture",
+       "Mouvements",
+       "Solde",
+       "Débit",
+       "Crédit",
+       "Débit",
+       "Crédit",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 15,
+      "exemple": [
+       "108",
+       "Compte de l’exploitant",
+       "–",
+       "7 850,40",
+       "6 000,00",
+       "–",
+       "–",
+       "1 850,40"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Numéro",
+       "Pièce",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "Solde",
+       "Lettre"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Solde d’ouverture",
+       "",
+       "",
+       "1 200,00 D",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "text",
+      "nom": "du"
+     },
+     {
+      "libelle": "Au",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Compte",
+      "type": "text",
+      "nom": "compte"
+     },
+     {
+      "libelle": "Compte auxiliaire facultatif",
+      "type": "text",
+      "nom": "aux"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Période et niveauDuAuComptesComptes auxiliaires",
+     "Balance au 03/12/2027ÉquilibréeCompteIntituléOuvertureMouvementsSoldeDébitCréditDébitCréditDébitCrédit108Compte de l’exploitant–7 850,406 00",
+     "Compte et périodeCompteClientsCompte auxiliaire facultatifDuAu",
+     "411 · ClientsiLe solde d’ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est celle du lettrag"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma.html"
+    },
+    {
+     "libelle": "Éditions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-grand-livre-menu-entrepreneur-individuel-bn.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-grand-livre-menu-entrepreneur-individuel-bn.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-grand-livre-menu-entrepreneur-individuel-bn.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-page-grand-livre-menu-entrepreneur-individuel-bn.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.4",
+   "galerie": "Grand livre du compte 411 (PDF) · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html",
+     "titre": "Grand livre du compte 411 (PDF) · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-fenetre-designer-une-subdivision.html",
+     "titre": "Plan de comptes · désigner une subdivision · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-fenetre-designer-une-subdivision-apres.html",
+     "titre": "Plan de comptes · subdivision désignée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-fenetre-ouvrir-une-subdivision.html",
+     "titre": "Plan de comptes · ouvrir une subdivision · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-fenetre-ouvrir-une-subdivision-apres.html",
+     "titre": "Plan de comptes · subdivision ouverte · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-grand-livre.html",
+     "titre": "Grand livre"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-11-N11.4-grand-livre-administrateur.html",
+     "titre": "Grand livre"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-grand-livre-aucun-mouvement.html",
+     "titre": "Grand livre"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-grand-livre-telecharger.html",
+     "titre": "Grand livre"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-grand-livre-un-etablissement.html",
+     "titre": "Grand livre"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.4-plan-de-comptes-de-la-societe.html",
+     "titre": "Plan de comptes · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-11-N11.4-grand-livre-administrateur.html",
+     "titre": "Grand livre"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Grand livre",
+     "Compte et période",
+     "411 · Clients",
+     "Plan de comptes",
+     "Subdivisions archivées",
+     "512 · Banque",
+     "6037 · Variation des stocks de marchandises",
+     "707 · Ventes de marchandises"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Numéro",
+       "Pièce",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "Solde",
+       "Lettre"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "Solde d’ouverture",
+       "",
+       "",
+       "1 409,20 D",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte de PILIQI",
+       "Intitulé",
+       "Vos subdivisions",
+       "Compte des écritures générées",
+       "Depuis le",
+       "Gestes"
+      ],
+      "lignes": 9,
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Numéro",
+       "Intitulé",
+       "Compte de PILIQI",
+       "Archivée le",
+       "Ce qui reste"
+      ],
+      "lignes": 1,
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Compte",
+      "type": "text",
+      "nom": "compte"
+     },
+     {
+      "libelle": "Compte auxiliaire facultatif",
+      "type": "text",
+      "nom": "aux"
+     },
+     {
+      "libelle": "Du",
+      "type": "text",
+      "nom": "du"
+     },
+     {
+      "libelle": "Au",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "nom": "etab",
+      "choix": [
+       "Toute la société",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Rechercher un compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Compte et périodeCompteClientsCompte auxiliaire facultatifDuAuÉtablissementToute la sociétéParis 11e · OberkampfMontreuil · Croix-de-Chavaux",
+     "411 · ClientsiLe solde d’ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est celle du lettrag",
+     "Votre plan est la liste datée des comptes de PILIQI, gardée entière, que vous complétez de vos subdivisions. Pour chaque compte de PILIQI, v",
+     "Subdivisions archivéesNuméroIntituléCompte de PILIQIArchivée leCe qui reste512300Ancien compte courant512 · Banques15/06/2027Ne reçoit plus ",
+     "Compte et périodeCompteBanqueCompte auxiliaire facultatifDuAuÉtablissementToute la sociétéParis 11e · OberkampfMontreuil · Croix-de-ChavauxV",
+     "512 · BanqueiLe solde d’ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est celle du lettrage",
+     "Compte et périodeCompteVariation des stocks de marchandisesCompte auxiliaire facultatifDuAuÉtablissementToute la sociétéParis 11e · Oberkamp",
+     "6037 · Variation des stocks de marchandisesAucun mouvement sur ce compte pendant la période.",
+     "Compte et périodeCompteVentes de marchandisesCompte auxiliaire facultatifDuAuÉtablissementToute la sociétéParis 11e · OberkampfMontreuil · C",
+     "707 · Ventes de marchandisesiLe solde d’ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est c"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Grand livre · 411 Clients",
+     "intitules": [
+      "Grand livre · 411 Clients",
+      "411 · Clients"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Date",
+        "Numéro",
+        "Pièce",
+        "Libellé",
+        "Débit",
+        "Crédit",
+        "Solde",
+        "Lettre"
+       ],
+       "lignes": 7,
+       "exemple": [
+        "Solde d’ouverture",
+        "1 409,20 D",
+        ""
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Désigner une subdivision",
+     "intitules": [
+      "Désigner une subdivision"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Subdivision",
+       "type": "select",
+       "nom": "subdivision",
+       "choix": [
+        "401100 · Fournisseurs de marchandises"
+       ]
+      },
+      {
+       "libelle": "À partir du",
+       "type": "text",
+       "nom": "depuis"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ouvrir une subdivision",
+     "intitules": [
+      "Ouvrir une subdivision"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Numéro",
+       "type": "text",
+       "nom": "numero"
+      },
+      {
+       "libelle": "Intitulé",
+       "type": "text",
+       "nom": "intitule"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Télécharger le grand livre",
+     "intitules": [
+      "Télécharger le grand livre",
+      "format"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "PDFLe grand livre du compte, centralisé par mois.",
+       "type": "radio",
+       "nom": "format"
+      },
+      {
+       "libelle": "CSVUne ligne par écriture, séparée par un point-virgule.",
+       "type": "radio",
+       "nom": "format"
+      },
+      {
+       "libelle": "XLSXUn tableur : les cellules qui commenceraient par =, +, - ou @ sont désamorcées.",
+       "type": "radio",
+       "nom": "format"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html"
+    },
+    {
+     "libelle": "FAC-PAR-2027-000301",
+     "sorte": "mène à",
+     "cible": "E7.6 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html"
+    },
+    {
+     "libelle": "FAC-VIN-2027-000243",
+     "sorte": "mène à",
+     "cible": "E7.6 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html"
+    },
+    {
+     "libelle": "PAI-VIN-2027-000236",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.4-apercu-pdf-grand-livre-compte-apres-telecharger.html"
+    },
+    {
+     "libelle": "Ouvrir une subdivision",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision.html"
+    },
+    {
+     "libelle": "Désigner une subdivision",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision.html"
+    },
+    {
+     "libelle": "Archiver",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision.html"
+    },
+    {
+     "libelle": "Changer l’intitulé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N11.4 · Plan de comptes · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision.html"
+    },
+    {
+     "libelle": "Désigner",
+     "sorte": "mène à",
+     "cible": "N11.4 · Plan de comptes · subdivision désignée · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision.html"
+    },
+    {
+     "libelle": "Ouvrir une subdivision",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision-apres.html"
+    },
+    {
+     "libelle": "Désigner une subdivision",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-fenetre-designer-une-subdivision-apres.html"
+    },
+    {
+     "libelle": "Changer l’intitulé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-fenetre-ouvrir-une-subdivision.html"
+    },
+    {
+     "libelle": "Ouvrir ce compte",
+     "sorte": "mène à",
+     "cible": "N11.4 · Plan de comptes · subdivision ouverte · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.4-fenetre-ouvrir-une-subdivision.html"
+    },
+    {
+     "libelle": "Plan de comptes",
+     "sorte": "mène à",
+     "cible": "N11.4 · Plan de comptes · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-grand-livre.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-grand-livre.html"
+    },
+    {
+     "libelle": "PAI-PAR-2027-000308",
+     "sorte": "mène à",
+     "cible": "E6.5 · Paiement",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-grand-livre.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.4-grand-livre-administrateur.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.4-grand-livre-administrateur.html"
+    },
+    {
+     "libelle": "VIR-PAR-2027-000089",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.4-grand-livre-administrateur.html"
+    },
+    {
+     "libelle": "VIR-PAIE-10",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.4-grand-livre-administrateur.html"
+    },
+    {
+     "libelle": "VIR-MTR-2027-000089",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.4-grand-livre-administrateur.html"
+    },
+    {
+     "libelle": "VIR-00072",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.4-grand-livre-administrateur.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-grand-livre-telecharger.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "affiche",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-grand-livre-telecharger.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "affiche",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-grand-livre-telecharger.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre du compte 411 (PDF) · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.4-grand-livre-telecharger.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000395",
+     "sorte": "mène à",
+     "cible": "E7.6 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-grand-livre-un-etablissement.html"
+    },
+    {
+     "libelle": "Z-MTR-2027-000248",
+     "sorte": "mène à",
+     "cible": "F6.1 · Clôtures de caisse",
+     "partie_cible": "etablissement/clotures-de-caisse",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-grand-livre-un-etablissement.html"
+    },
+    {
+     "libelle": "Ouvrir une subdivision",
+     "sorte": "mène à",
+     "cible": "N11.4 · Plan de comptes · ouvrir une subdivision · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-plan-de-comptes-de-la-societe.html"
+    },
+    {
+     "libelle": "Désigner une subdivision",
+     "sorte": "mène à",
+     "cible": "N11.4 · Plan de comptes · désigner une subdivision · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-plan-de-comptes-de-la-societe.html"
+    },
+    {
+     "libelle": "Archiver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-plan-de-comptes-de-la-societe.html"
+    },
+    {
+     "libelle": "Supprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.4-plan-de-comptes-de-la-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.5",
+   "galerie": "Balance",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.5-balance.html",
+     "titre": "Balance"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.5-balance-comptes-auxiliaires.html",
+     "titre": "Balance"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.5-balance-correction-en-cours.html",
+     "titre": "Balance en cours de correction · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.5-balance-ecart.html",
+     "titre": "Balance"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.5-balance-un-etablissement.html",
+     "titre": "Balance"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx.html",
+     "titre": "Télécharger la balance · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres.html",
+     "titre": "Balance téléchargée · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Balance",
+     "Période et niveau",
+     "Balance au 03/12/2027",
+     "Balance des clients (411) au 03/12/2027",
+     "Balance de Montreuil · Croix-de-Chavaux au 03/12/2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Ouverture",
+       "Mouvements",
+       "Solde",
+       "Débit",
+       "Crédit",
+       "Débit",
+       "Crédit",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 44,
+      "exemple": [
+       "101",
+       "Capital",
+       "–",
+       "10 000,00",
+       "–",
+       "–",
+       "–",
+       "10 000,00"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Du",
+      "type": "text",
+      "nom": "du"
+     },
+     {
+      "libelle": "Au",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "nom": "etab",
+      "choix": [
+       "Toute la société",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Période et niveauDuAuÉtablissementToute la sociétéParis 11e · OberkampfMontreuil · Croix-de-ChavauxVincennes · ChâteauComptesComptes auxilia",
+     "Balance au 03/12/2027ÉquilibréeCompteIntituléOuvertureMouvementsSoldeDébitCréditDébitCréditDébitCrédit101Capital–10 000,00–––10 000,001068Au",
+     "Balance des clients (411) au 03/12/2027ÉquilibréeCompteIntituléOuvertureMouvementsSoldeDébitCréditDébitCréditDébitCrédit411 ATLIERAteliers d",
+     "Balance au 03/12/2027Contrôle échouéCompteIntituléOuvertureMouvementsSoldeDébitCréditDébitCréditDébitCrédit101Capital–10 000,00–––10 000,001",
+     "Balance de Montreuil · Croix-de-Chavaux au 03/12/2027ÉquilibréeCompteIntituléOuvertureMouvementsSoldeDébitCréditDébitCréditDébitCrédit2183Ma"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Télécharger la balance",
+     "intitules": [
+      "Télécharger la balance",
+      "format"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "PDFLa balance de la période, au niveau Comptes.",
+       "type": "radio",
+       "nom": "format"
+      },
+      {
+       "libelle": "CSVUne ligne par compte, séparée par un point-virgule.",
+       "type": "radio",
+       "nom": "format"
+      },
+      {
+       "libelle": "XLSXUn tableur : un texte qui commencerait comme une formule est précédé d’une apostrophe.",
+       "type": "radio",
+       "nom": "format"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.5 · Télécharger la balance · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "mène à",
+     "cible": "N11.5 · Télécharger la balance · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "mène à",
+     "cible": "N11.5 · Télécharger la balance · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance.html"
+    },
+    {
+     "libelle": "Éditions",
+     "sorte": "mène à",
+     "cible": "11:N11.25-editions.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance.html"
+    },
+    {
+     "libelle": "101",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance.html"
+    },
+    {
+     "libelle": "411 ATLIER",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "411 CPTR",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "411 DELMAS",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "411 ECOO",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "411 LEMOIN",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "411 NETPE",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "411 OPEX",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "411 PLACE",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "411 VALDR",
+     "sorte": "mène à",
+     "cible": "N11.4 · Grand livre",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-comptes-auxiliaires.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-correction-en-cours.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-correction-en-cours.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-correction-en-cours.html"
+    },
+    {
+     "libelle": "101",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-balance-correction-en-cours.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.5 · Balance",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N11.5 · Balance",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N11.5 · Balance téléchargée · PILIQI",
+     "partie_cible": "societe/grand-livre-et-balance",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres.html"
+    }
+   ]
+  }
+ ]
+}

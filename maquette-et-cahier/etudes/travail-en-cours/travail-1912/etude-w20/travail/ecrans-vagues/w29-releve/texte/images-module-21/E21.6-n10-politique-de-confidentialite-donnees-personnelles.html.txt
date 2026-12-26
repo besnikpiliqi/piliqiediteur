@@ -1,0 +1,70 @@
+Politique de confidentialité : données personnelles
+Annotation de maquette · ne se code pas
+Ajout · N10 « Politique de confidentialité » : le délégué, la partie « entreprises », la demande à une entreprise, les durées nouvelles.
+Ajout · « Notre délégué à la protection des données : [nom ou organisme], [adresse e-mail]. » dans « Qui est responsable » (donnees-personnelles.md l. 52).
+Ajout · partie « Les données que nous traitons pour les entreprises » : sous-traitant et contrat, traces techniques d'un an, réponse à un devis, séjours et locations, numéro de sécurité sociale des salariés, pièces d'identité, mineurs et patients (donnees-personnelles.md l. 37 ; donnees-personnelles.md l. 45 ; donnees-personnelles.md l. 46 ; donnees-personnelles.md l. 47).
+Ajout · « Si une entreprise qui utilise PILIQI détient vos données, adressez-lui votre demande : c'est elle qui vous répond. Si vous nous écrivez en la nommant, nous lui transmettons votre demande, sans chercher vos données. » dans « Vos droits » (donnees-personnelles.md l. 36).
+Ajout · phrase sur les factures électroniques et la plateforme agréée dans « Qui reçoit les données » (donnees-personnelles.md l. 38).
+Ajout · quatre lignes de durées : demande et réponse cinq ans, fichier préparé sept jours, nom de contact d'une entreprise cliente trois ans, documents d'un exercice dix ans puis effacés sur accord (donnees-personnelles.md l. 26 ; catalogue.md l. 34 ; donnees-personnelles.md l. 49).
+D3, D4, D5, D6, D7, D8, Q21.4, Q21.5, Q21.6 · les phrases PC21.1 à PC21.10 de l'étude sont reprises ; les crochets (délégué, plateforme agréée) sont ceux de l'éditeur.
+Données fixes · la colonne « Pour quoi » et « Base » des quatre lignes de durées est écrite par Claude, à relire.
+P PILIQI
+Déjà inscrit ? Se connecter
+Politique de confidentialité
+En vigueur Version du 03/12/2027
+Responsable
+Vos données
+Vos droits
+Sécurité
+Qui est responsable
+Le responsable du traitement est [dénomination de l'éditeur] , [adresse du siège] , éditeur de PILIQI. Pour toute question : [adresse e-mail] .
+Les deux rôles de PILIQI
+Pour les comptes, la connexion, la double authentification, la vérification de votre société et la preuve des conditions acceptées, l'éditeur décide de l'usage de vos données : il en est responsable. Pour les données de l'activité de votre société (clients, ventes, documents), PILIQI agit pour votre société, qui en est responsable, selon le contrat de sous-traitance des conditions générales.
+Notre délégué à la protection des données : [nom ou organisme] , [adresse e-mail] .
+Les données que nous traitons pour les entreprises
+Pour les données de leur activité (clients, ventes, achats, livre de police, paie), chaque entreprise est responsable et PILIQI est son sous-traitant : nous ne les traitons que sur ses instructions, selon notre contrat de sous-traitance. Lire le contrat de sous-traitance · Les sous-traitants de PILIQI
+L'adresse IP et le navigateur de chaque geste se gardent un an. L'adresse e-mail donnée pour un ticket, et la déclaration d'un client sans domicile fiscal en France, se gardent avec le document, dix ans.
+Quand vous répondez à un devis ou renoncez à un contrat par le lien reçu, l'entreprise garde votre nom, votre adresse e-mail et l'instant, avec son devis ou son contrat, dix ans.
+Pour un séjour, l'hôtel ne note dans PILIQI que le nombre de personnes et d'exonérés, et leur motif, jamais leur identité. Une location garde le contrat et son locataire avec le document, dix ans.
+Les fichiers de paie déposés contiennent le numéro de sécurité sociale des salariés : PILIQI les garde chiffrés et ne lit, n'extrait ni n'affiche jamais ce numéro.
+PILIQI ne garde aucune copie de pièce d'identité. Aucun de ses services ne s'adresse à un mineur. Il ne reçoit jamais l'identité d'un patient.
+Vos données, leurs usages, leurs bases et leurs durées
+Voir le tableau des données
+Données Adresse e-mail et mot de passe du propriétaire (haché) Pour quoi Créer le compte, se connecter, recevoir les liens Base Contrat Gardées Le temps du compte, puis 5 ans après son retrait ; une demande d'inscription non suivie, 30 jours
+Données Identifiant de connexion de 8 chiffres Pour quoi Se connecter Base Contrat Gardées Le temps du compte
+Données Nom de chaque personne qui a un compte Pour quoi Montrer qui fait quoi : documents, journal d'audit Base Intérêt légitime Gardées Aussi longtemps que les documents qui le portent sont gardés
+Données SIREN, dénomination, code d'activité, établissements lus au répertoire Sirene Pour quoi Vérifier que l'entreprise existe, préparer ses établissements Base Intérêt légitime Gardées Le temps de la relation, puis 5 ans
+Données Nom et qualité du représentant légal, adresse officielle du siège Pour quoi Envoyer le courrier recommandé de vérification Base Intérêt légitime Gardées Le temps de la relation, puis 5 ans
+Données Code du courrier (haché), dates d'envoi et de remise Pour quoi Valider la société et le prouver Base Intérêt légitime Gardées Le code, 30 jours après sa fin ; la preuve, 5 ans
+Données Pièces déposées pour la vérification (chiffrées) Pour quoi Vérifier la société à la main Base Intérêt légitime Gardées Jusqu'à la décision de l'éditeur, 30 jours au plus
+Données Version des conditions acceptée, instant, société, personne Pour quoi Prouver le contrat Base Contrat Gardées Le temps de la relation, puis 5 ans
+Données Adresse IP et navigateur Pour quoi Sécurité des connexions, limite des essais, journal d'audit Base Intérêt légitime Gardées 1 an
+Données Secret de l'application d'authentification (chiffré), codes de secours (hachés) Pour quoi Double authentification Base Contrat Gardées Tant qu'elle est en service
+Données Appareil de confiance (témoin) Pour quoi Ne pas redemander le code sur l'appareil personnel choisi Base Contrat Gardées 30 jours, ou jusqu'au retrait
+Données Demande d'exercice de vos droits et sa réponse Pour quoi Répondre à la personne, prouver la réponse Base Obligation légale Gardées Cinq ans après la réponse
+Données Fichier de vos données préparé pour vous Pour quoi Vous remettre vos données Base Obligation légale Gardées Sept jours
+Données Nom de contact d'une entreprise cliente Pour quoi Joindre le client Base Intérêt légitime Gardées Trois ans après son dernier document, paiement ou changement de sa fiche
+Données Documents d'un exercice Pour quoi Obligation comptable et fiscale Base Obligation légale Gardées Dix ans, puis effacés quand l'entreprise l'accepte
+D'où viennent les données
+Le répertoire Sirene de l'INSEE et le registre national des entreprises de l'INPI, deux sources publiques, donnent l'identité de l'entreprise, le nom et la qualité de son représentant légal et l'adresse de son siège. Votre société nous donne votre nom quand elle vous ouvre un compte, et le nom et l'adresse professionnelle de son expert-comptable.
+Qui reçoit les données
+Vos données ne sont ni vendues ni louées. Les reçoivent, chacun pour sa part :
+l'hébergeur de PILIQI, [dénomination] ;
+[prestataire d'envoi des e-mails] , qui achemine les e-mails de PILIQI ;
+La Poste, qui imprime, achemine et remet le courrier recommandé ;
+l'INSEE et l'INPI, que PILIQI interroge avec le SIREN saisi.
+PILIQI et ses sauvegardes sont hébergés en France ou dans un autre pays de l'Union européenne.
+Les factures que l'entreprise émet ou reçoit passent par la plateforme agréée qu'elle a désignée, [SUPER PDP] , puis par l'administration fiscale, comme la loi le prévoit.
+Vos droits
+Vous pouvez demander l'accès à vos données, leur rectification et leur effacement, la limitation de leur traitement, et vous opposer à un traitement fondé sur notre intérêt légitime. Vous pouvez aussi les recevoir dans un format lisible par machine : Télécharger mes données , depuis votre profil.
+Certaines données ne peuvent pas être effacées tant que la loi oblige à les garder, par exemple les documents de vente et le journal de la caisse sécurisée.
+Si une entreprise qui utilise PILIQI détient vos données, adressez-lui votre demande : c'est elle qui vous répond. Si vous nous écrivez en la nommant, nous lui transmettons votre demande, sans chercher vos données.
+Vous pouvez adresser une réclamation à la CNIL, sur www.cnil.fr.
+La sécurité de votre compte
+Ce que PILIQI fait pour votre compte
+Votre mot de passe est gardé haché, jamais en clair. Il compte au moins 8 caractères dont trois sortes, ou au moins 15 caractères ; un mot de passe trop courant ou connu des fuites est refusé. Après cinq essais manqués, la connexion fait attendre deux minutes, puis le double à chaque série, sans jamais bloquer votre compte pour de bon.
+La double authentification est obligatoire pour le propriétaire et les administrateurs, proposée aux autres comptes ; ses codes de secours sont gardés hachés. Votre profil montre les appareils connectés et vos 20 dernières connexions. Un e-mail vous prévient d'une connexion depuis un appareil jamais vu, d'un mot de passe changé, d'une double authentification désactivée ou de nouveaux codes de secours.
+Si une violation de vos données présente un risque élevé pour vous, nous vous en informons dans les meilleurs délais.
+Les comptes ouverts par la société
+Si votre société vous a ouvert un compte, elle nous a donné votre nom ; pour un expert-comptable de la société, aussi son adresse professionnelle. Nous les utilisons pour gérer votre accès et sa sécurité, et votre nom reste attaché aux documents que vous faites.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

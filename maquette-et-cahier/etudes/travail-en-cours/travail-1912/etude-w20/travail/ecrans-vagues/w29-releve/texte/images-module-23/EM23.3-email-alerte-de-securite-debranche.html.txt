@@ -1,0 +1,17 @@
+E-mail : alerte de sécurité, compte débranché
+Annotation de maquette · ne se code pas
+Nouvel écran · e-mail d'alerte de sécurité : compte Stripe de Montreuil · Croix-de-Chavaux débranché chez Stripe ; état “débranché”
+Ajout · nouvel écran : l'alerte de sécurité envoyée au propriétaire quand le compte Stripe est débranché chez Stripe, avec le nom lu ; à 390 px : une colonne (connexion-et-securite.md, « L'alerte part aussi au propriétaire quand le compte Stripe »)
+Changé · « E-mail envoyé au propriétaire après la coupure d'un compte Stripe (alerte de sécurité) » → « E-mail envoyé au propriétaire après le débranchement d'un compte Stripe chez Stripe (alerte de sécurité) » (légende de la page) (connexion-et-securite.md, « L'alerte part aussi au propriétaire quand le compte Stripe »)
+Changé · « Un compte Stripe a été coupé pour » → « Le compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux a été débranché chez Stripe » (objet ; le nom de l'établissement qui suivait passe dans la phrase) (connexion-et-securite.md, « L'alerte part aussi au propriétaire quand le compte Stripe »)
+Changé · « Le compte Stripe a été coupé le 20/11/2027 à 16:12 par S. Haddad » → « Le compte Stripe a été débranché chez Stripe le 02/12/2027 à 17:30 » ; retiré « depuis un appareil personnel (Chrome sur Mac, Paris) » : le débranchement se fait chez Stripe, pas dans PILIQI (connexion-et-securite.md, « L'alerte part aussi au propriétaire quand le compte Stripe » ; integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe »)
+Changé · « Les liens ouverts sont fermés. Ce n'est pas vous ? Coupez-le et changez votre mot de passe. » → « Les contestations et les remboursements de ses paiements n'arriveront plus. Reconnectez-le dans Intégrations, ou notez-les vous-même. » (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe »)
+Changé · « il part à chaque coupure d'un compte Stripe » → « il part à chaque débranchement d'un compte Stripe » (connexion-et-securite.md, « L'alerte part aussi au propriétaire quand le compte Stripe »)
+Ajout · textes de cet état : « Le compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux a été débranché chez Stripe » ; « Le compte Stripe a été débranché chez Stripe le 02/12/2027 à 17:30. » ; « Nom lu chez Stripe : SAS Mobile Express. » ; « Reconnectez-le dans Intégrations, ou notez-les vous-même. » (connexion-et-securite.md, « L'alerte part aussi au propriétaire quand le compte Stripe »)
+E-mail envoyé au propriétaire après le débranchement d'un compte Stripe chez Stripe (alerte de sécurité)
+De : PILIQI <[adresse masquée]> À : S. Haddad <[adresse masquée]> Objet : Le compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux a été débranché chez Stripe
+Bonjour S. Haddad,
+Le compte Stripe a été débranché chez Stripe le 02/12/2027 à 17:30. Nom lu chez Stripe : SAS Mobile Express.
+Les contestations et les remboursements de ses paiements n'arriveront plus. Reconnectez-le dans Intégrations, ou notez-les vous-même.
+Ouvrir « Intégrations »
+Cet e-mail est une alerte de sécurité : il part à chaque débranchement d'un compte Stripe.

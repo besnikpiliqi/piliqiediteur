@@ -1,0 +1,180 @@
+Questions de l'étude des abonnements · quatre formules (19/12/2026)
+
+Source : page des quatre formules de l'éditeur (etude-w/formules-editeur/abonnements-quatre-formules-v7.html et quatre-formules-texte.txt), décisions des 16, 17 et 18/12/2026, acceptée telle quelle le 19/12/2026 ; règles actuelles (.claude/rules/abonnements.md et les autres thèmes cités). Chaque point « à trancher », « à confirmer » ou « proposé » de la page, et chaque point qu'aucune règle ni la page ne tranche, est une question. L'option a est la recommandation de Claude ; c'est elle que suivent regles-proposees.md, plan.json et donnees-fixes-proposees.md, chacune citée « décision de Claude, option recommandée, 19/12/2026, QMnnn ». Les montants des exemples sont dans montants.json (calcul : scripts/calc.py).
+
+### QM155 · Factures comptées : avoirs, factures d'acompte, factures hors plateforme, facture qui en remplace une autre
+
+La page : « À trancher : avoirs et acomptes. Un avoir et une facture d'acompte passent aussi par la plateforme et vous coûtent 0,15 € chacun. Aujourd'hui, ils ne comptent jamais (abonnements.md) : les compter garde votre marge ; ne pas les compter rend la correction gratuite pour le client. » Décidé : les factures émises et reçues comptent ensemble, pour toute la société (16/12/2026). Non tranché : l'avoir, la facture d'acompte, la facture qui remplace une facture annulée par un avoir (aujourd'hui gratuite, l. 27), la facture d'un établissement hors du territoire de la TVA (Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon, Guyane, Mayotte), qui ne passe pas par la plateforme.
+
+- a (recommandée) : comptent une fois chacune les factures émises (série « FAC », facture faite d'un ticket, facture d'acompte) et les factures reçues par la plateforme, toutes territoires compris ; ne comptent jamais les avoirs, émis ou reçus, ni la facture qui remplace une facture annulée par un avoir, ni les tickets, les devis, les reçus et les factures de PILIQI. Pourquoi : une facture d'acompte est une vraie facture (CGI, art. 289, I, 1, c), que le client paie, et elle coûte à l'éditeur ; corriger une erreur reste gratuit, ce qui garde l'esprit de « une facture émise se corrige par un avoir » et n'invite pas à corriger hors de PILIQI ; une seule règle, simple à dire : « vos factures et vos factures d'acompte, émises ou reçues ».
+- b : tout compte, avoirs compris (la marge est gardée sur chaque document de la plateforme).
+- c : comme aujourd'hui, ni les avoirs ni les factures d'acompte.
+
+### QM156 · « Sans comptable » et abonnements.md l. 42
+
+La page : « « Sans comptable » contredit abonnements.md l. 42 (la formule ne change jamais ce que lit le cabinet) : à trancher. » La Simple, l'Essentielle et l'Étendue disent « Sans comptable dans PILIQI : vous lui donnez vos documents et vos écritures exportées ».
+
+- a (recommandée) : le cabinet lié et l'expert-comptable déclaré ne sont que dans la Complète ; dans la Complète, la formule ne limite jamais ce que lit ou fait le comptable (le reste de l. 42 est gardé) ; une société qui quitte la Complète voit son lien ou sa déclaration finir le jour où la baisse prend effet, avec la copie des échanges en PDF de echanges-cabinet-client.md ; le cabinet garde son dossier, sans lien. Pourquoi : c'est ce que dit la page de l'éditeur (« le comptable dans la Complète », 16/12/2026) ; un lien qui marcherait à moitié dans une formule plus basse ne se décrirait pas simplement.
+- b : le lien reste possible dans chaque formule ; seuls les échanges et la validation des charges par le comptable sont dans la Complète.
+
+### QM157 · Les relances des factures impayées dans chaque formule
+
+La page : « À confirmer : les relances dans chaque formule, Simple comprise. »
+
+- a (recommandée) : oui, dans chaque formule. Pourquoi : activites-et-limites.md l. 27 met les relances dans « ce qu'a tout établissement, sans case » ; la page les écrit dans « Vendre » ; les retirer de la Simple obligerait à suivre les impayés hors de PILIQI.
+- b : relances dans l'Essentielle et au-dessus.
+
+### QM158 · Le territoire de chaque ligne, l'établissement compris, la société de plusieurs territoires
+
+Le prix est par société (16/12/2026), mais la TVA de PILIQI dépend du territoire de l'établissement servi (abonnements.md l. 60 ; CGI, art. 259, 1°, 294, 1, et 296, 1°, b).
+
+- a (recommandée) : la ligne de la formule, celle des comptes en plus, celle des factures en plus et celle des factures au-delà prennent le territoire du siège, la société étant servie à son siège ; chaque établissement en plus a sa ligne, à son nom et à la TVA de son territoire ; l'établissement compris dans la formule est celui du siège s'il est ouvert, sinon le plus ancien établissement ouvert ; la ligne « Espace du cabinet » garde le territoire du siège. Pourquoi : c'est la règle actuelle (l. 60) appliquée au prix par société ; une société de Saint-Denis de La Réunion et de Paris paie 8,5 % sur ce qui sert La Réunion et 20 % sur le reste.
+- b : toute la facture au territoire du siège.
+
+### QM159 · Les établissements comptés suivent les établissements ouverts (abonnements.md l. 20)
+
+Décidé : « tout ce qui est choisi à la validation est un forfait payé chaque mois : la formule, les établissements, les comptes et le nombre de factures » (16/12/2026). Mais l. 20 (décision de l'éditeur, étape 12) : « l'abonnement d'un établissement s'arrête à sa fermeture et reprend à sa réouverture ». Et rien ne bloque jamais la création d'un établissement (l. 83).
+
+- a (recommandée) : le nombre d'établissements du forfait est celui des établissements ouverts, jamais un nombre tapé à part : ouvrir ou rouvrir un établissement l'ajoute le jour même ; chaque mois, le fermer l'arrête après son dernier jour (l. 20 gardée) ; à l'année, un établissement fermé reste payé jusqu'à la fin de l'année payée, sans remboursement, et un établissement ouvert en cours d'année se paie pour les jours qui restent (17/12/2026). Pourquoi : la société ne paie jamais un établissement qu'elle n'a pas, et la décision de l'étape 12 reste vraie ; les « Des établissements en plus » de la page publique servent à faire son prix.
+- b : un nombre choisi, payé même si moins d'établissements sont ouverts, monté d'office quand on en ouvre plus.
+
+### QM160 · Les comptes comptés
+
+Décidé : un compte par membre, une fois pour toute la société ; ni le cabinet lié ni l'expert-comptable déclaré ne comptent ; jamais sous les comptes compris (16 et 17/12/2026).
+
+- a (recommandée) : comptent le propriétaire et chaque membre non retiré, actif ou suspendu, avec ou sans e-mail (identifiant de 8 chiffres) ; ne comptent ni un compte retiré, ni un poste reconnu, ni le cabinet lié, ni l'expert-comptable déclaré, ni un opérateur de l'éditeur ; le nombre suit l'équipe comme les établissements (QM159) : créer un compte l'ajoute le jour même, sans jamais bloquer (l. 83), le retirer l'arrête après son dernier jour chaque mois, à la fin de l'année payée à l'année. Pourquoi : un compte suspendu garde ses droits et se rétablit d'un geste ; le compter évite de suspendre pour payer moins.
+- b : seuls les comptes actifs comptent.
+
+### QM161 · Chaque mois : les jours comptés et les factures en plus
+
+Décidé : monter le nombre de factures prend effet le jour même « pour le mois en cours » ; le reste du forfait se paie chaque mois.
+
+- a (recommandée) : chaque ligne du forfait d'un mois incomplet (mois de la validation, établissement ou compte ajouté ou arrêté, formule montée, jours de suspension, résiliation) se paie au prorata des jours comptés : prix × jours ÷ jours du mois, arrondi une fois au centime (l. 39 et l. 54 gardées) ; le jour d'un changement compte à la plus haute des deux formules (l. 31) ; les factures en plus se paient pour le mois entier, au plus haut nombre du mois, sans prorata. Pourquoi : on ne paie que les jours où l'on a ce qu'on paie ; mais un nombre de factures monté le 30 pour couvrir tout le mois doit se payer pour tout le mois, sinon il coûterait moins que les 0,30 € de chaque facture au-delà.
+- b : chaque ligne se paie pour le mois entier dès son premier jour.
+
+### QM162 · Baisser chaque mois
+
+Décidé : moins de factures, au mois suivant (accord du 16/12/2026) ; « chaque mois, rien ne change » pour la résiliation (17/12/2026). abonnements.md l. 31 fait descendre la formule à la fin du jour choisi.
+
+- a (recommandée) : chaque mois, baisser la formule ou le nombre de factures prend effet le 1er du mois suivant, annulable jusque-là ; la résiliation garde l. 87 (fin du jour choisi) ; un établissement fermé ou un compte retiré s'arrête après son dernier jour (QM159, QM160). Pourquoi : une seule date pour toute baisse choisie, celle des factures que l'éditeur a choisie ; la page publique dit « moins : au mois suivant ».
+- b : la formule baisse à la fin du jour choisi (l. 31 gardée), seules les factures au mois suivant.
+
+### QM163 · Ce qui se cache quand on baisse
+
+abonnements.md l. 32 et l. 33 ne parlent que des trois formules d'avant.
+
+- a (recommandée) : baisser n'efface jamais rien ; ce que la nouvelle formule n'a pas se lit, se télécharge et s'exporte encore, sans geste nouveau : sous l'Essentielle, un devis déjà envoyé par son lien reste acceptable jusqu'à sa date de validité et un contrat de location déjà envoyé jusqu'à sa date, rien de nouveau ne part par lien ; sous l'Étendue, la « TVA » en temps réel, la « Trésorerie », les chiffres clés et les graphiques se cachent, les charges, notes de frais et indemnités kilométriques déjà saisies restent lisibles et exportables sans ajout ni validation, les CA3 déjà déposées restent lisibles, les quantités proposées depuis le stock bas et la remise de fidélité ne se proposent plus et les remises faites restent sur leurs documents ; sous la Complète, la comptabilité passe en lecture seule (écritures, grand livre, balance, FEC des exercices clos se lisent et se téléchargent), les écritures continuent de se faire d'elles-mêmes et s'exportent au format du FEC, l'exercice devient « Tenue hors de PILIQI par mon expert-comptable », le lien du cabinet finit (QM156) et un lien de paiement déjà envoyé reste payable (l. 32). Pourquoi : rien de ce que la loi fait garder ne se perd, et remonter rend tout comme avant.
+- b : les données des fonctions retirées se cachent jusqu'à ce qu'on remonte.
+
+### QM164 · Un client invité par son cabinet, dans une formule sans « Votre comptable »
+
+- a (recommandée) : la société invitée par son cabinet, ou venue par la déclaration de son expert-comptable, trouve la Complète choisie à ses premières étapes, avec « Votre cabinet vous a invité : le lien avec lui est dans la Complète » ; elle peut choisir moins : le lien ne commence pas et reste « En attente » chez le cabinet, sans la raison (l. 49 : le cabinet ne voit rien de l'abonnement) ; il commence le jour où elle passe à la Complète. Chaque société paie son propre abonnement (l. 43 gardée). Pourquoi : la société garde le choix et paie elle-même ; le cabinet n'apprend pas sa formule.
+- b : une invitation du cabinet impose la Complète.
+
+### QM165 · Le cabinet d'expertise comptable, sa formule et sa ligne « Espace du cabinet »
+
+abonnements.md l. 41 et l. 42 : le cabinet choisit sa formule comme toute société ; sans établissement ouvert, une ligne « Espace du cabinet » au prix d'un établissement.
+
+- a (recommandée) : le cabinet choisit l'une des quatre formules ; l'espace du cabinet (dossiers, production, échanges, équipe des dossiers) est dans chaque formule, sans prix par dossier et sans supplément ; chaque membre du cabinet est un compte du cabinet et compte comme tel ; sans établissement ouvert, tant qu'il a au moins un lien actif, le cabinet paie sa formule seule, son établissement compris s'appelant « Espace du cabinet », au territoire du siège ; sans lien actif ni établissement ouvert, il ne paie rien (l. 41 gardée pour ce cas). Pourquoi : un cabinet n'a pas besoin de « Votre comptable » ; ses membres travaillent comme les comptes d'une société ; Cabinet Exemple prend l'Étendue (ses charges et sa TVA en temps réel), sa propre comptabilité restant hors de PILIQI.
+- b : l'espace du cabinet seulement dans la Complète.
+
+### QM166 · Passer à l'année, revenir au mois, la facture de l'année et sa TVA
+
+Décidé : payer chaque mois ou à l'année, 15 % de moins sur tout, 12 mois payés d'avance, rien remboursé (17/12/2026). abonnements.md l. 53 émet une facture le 1er du mois pour le mois écoulé.
+
+- a (recommandée) : le paiement se choisit aux premières étapes et se change ensuite par le propriétaire seul ; passer à l'année prend effet le 1er du mois suivant (le mois en cours reste payé au mois) ; revenir au mois prend effet à la fin de l'année payée. La facture de l'année part le premier jour de l'année payée, pour les 12 mois (du … au …), chaque ligne avec son prix d'un mois, × 12, et la remise « Paiement à l'année, 15 % » chiffrée sur la facture (CGI, ann. II, art. 242 nonies A, I, 8° et 9° ; C. com., L. 441-9, I) ; payée d'avance, elle est la facture de l'acompte (CGI, art. 289, I, 1, c ; BOI-TVA-DECLA-30-20-10-10, § 120) et porte déjà toutes les mentions ; aucune autre facture à la fin de l'année ; la TVA reste exigible à l'encaissement (l. 61 gardée ; CGI, art. 269, 2, c ; BOI-TVA-BASE-20-20, § 30 et § 70). Chaque mois, la facture garde l. 53. Pourquoi : un prix connu d'avance pour l'année se facture une fois, avec sa remise lisible.
+- b : passer à l'année le jour même, avec un prorata du mois en cours.
+
+### QM167 · Fin de l'année payée et nouvelle année
+
+- a (recommandée) : l'année se renouvelle d'elle-même pour 12 mois, aux prix en vigueur ce jour-là ; trente jours avant, un e-mail, un bandeau de la page « Abonnement » et l'« À faire » disent au propriétaire et à l'administrateur qui a accès à tous les établissements la date, le montant HT et TTC prévu et comment baisser, revenir au mois ou résilier avant cette date. Pourquoi : le code de la consommation n'impose rien entre professionnels (C. conso., L. 215-1 et L. 215-3), mais le prévenir évite qu'une société paie une année qu'elle n'attendait pas.
+- b : l'année ne se renouvelle pas : la société revient au mois si elle ne choisit rien.
+
+### QM168 · Monter en cours d'année : le calcul et la facture
+
+Décidé : monter prend effet le jour même et se paie pour les jours qui restent de l'année, avec ses 15 % de moins (17/12/2026).
+
+- a (recommandée) : une facture part le jour même de la hausse : prix d'un an de ce qui est ajouté (prix d'un mois × 12, moins 15 %) × jours qui restent, le jour de la hausse compris ÷ jours de l'année payée (365 ou 366), arrondi une fois au centime ; une formule montée se paie pour la différence de prix ; échéance comme QM176. Exemple : SARL Hôtel des Tilleuls, année du 06/02/2027 au 05/02/2028, passe de 20 à 40 factures le 03/12/2027 : 40,80 € × 65 ÷ 365 = 7,27 € HT. Pourquoi : un seul arrondi, comme l. 54 ; l'année de 366 jours se compte telle qu'elle est.
+- b : la hausse s'ajoute à la facture de l'année suivante.
+
+### QM169 · Les factures au-delà pour une société payée à l'année
+
+Décidé : à l'année, les factures au-delà du nombre choisi restent à 0,30 € HT, comptées et payées chaque mois, sans remise (17/12/2026).
+
+- a (recommandée) : le 1er du mois, une facture part pour les factures au-delà du mois écoulé, seulement s'il y en a, au territoire du siège ; aucune facture sans facture au-delà. Pourquoi : pas de facture à zéro, pas de dette qui s'accumule sur l'année.
+- b : les factures au-delà s'additionnent et se facturent à la fin de l'année payée.
+
+### QM170 · Rien remboursé, sauf quand l'arrêt vient de l'éditeur
+
+Décidé : à l'année, rien n'est remboursé ; baisser ou résilier prend effet à la fin de l'année payée (17/12/2026). Non tranché : l'éditeur qui met fin à l'abonnement sans faute de la société (l. 82), qui suspend une société sans faute d'elle, ou qui cesse le service.
+
+- a (recommandée) : rien n'est remboursé quand la société baisse, résilie, ferme un établissement, retire un compte ou est suspendue pour impayé ; l'éditeur rembourse, par un avoir, les jours entiers payés et non servis quand l'arrêt ou la suspension vient de lui sans faute de la société (fin de l'abonnement avec le préavis de l. 82, suspension par l'éditeur levée sans faute retenue, révocation d'office sans faute) ; l'année n'est jamais prolongée. Pourquoi : garder le prix d'un service que l'éditeur refuse de rendre créerait un déséquilibre (C. civ., art. 1171 ; C. com., L. 442-1, I, 2°) et ne survivrait pas à la restitution que suit la fin du contrat (C. civ., art. 1229).
+- b : rien n'est jamais remboursé.
+
+### QM171 · Les douze mois de prix gardés (abonnements.md l. 36) et le changement de prix à l'année
+
+l. 36 garde pendant douze mois le prix, la limite et le supplément de chaque formule ; ces mots ne disent plus rien des options.
+
+- a (recommandée) : pendant les douze mois qui suivent sa validation, la société garde les prix en vigueur à sa validation pour chaque formule et chaque option (établissement, compte, factures en plus, factures au-delà), même si elle change de formule ; à l'année, l'année payée garde ses prix jusqu'à sa fin, et un nouveau prix s'applique à la première année qui commence après sa date ; l. 91 (trois mois d'avis, résiliation sans frais jusque-là) est gardée, la résiliation d'une société payée à l'année prenant effet à la fin de son année. Pourquoi : la protection de l. 36 couvre ce qu'on paie vraiment ; ce qui est payé d'avance ne change pas.
+- b : supprimer l. 36 : seuls les trois mois d'avis de l. 91 protègent.
+
+### QM172 · Les alertes du nombre de factures
+
+abonnements.md l. 30 : à 80 %, à la limite et à la première facture au-delà, par établissement.
+
+- a (recommandée) : par société et par mois civil : à 80 % du nombre choisi, à ce nombre et à la première facture au-delà, l'« À faire », un bandeau de la page « Abonnement » et un e-mail par seuil le disent au propriétaire et à l'administrateur qui a accès à tous les établissements, avec « Prendre plus de factures » ; rien n'attend de confirmation, rien ne bloque (l. 83). Pourquoi : le compte est pour toute la société (16/12/2026) ; une société prévenue monte son nombre (0,20 €) au lieu de payer 0,30 €.
+- b : une seule alerte, à la première facture au-delà.
+
+### QM173 · 500 factures ou plus : « sur devis »
+
+La page : « 500 factures ou plus par mois : nous vous faisons un devis » ; « Demander un devis ».
+
+- a (recommandée) : « Demander un devis » ouvre « Écrire à l'éditeur » (QL10) avec le sujet « Devis pour 500 factures ou plus · <société> » ; le devis accepté devient une formule datée propre à cette société (son prix, son nombre de factures, ses fonctions, au moins celles de la formule qu'elle a), écrite par deux opérateurs dans l'espace de l'éditeur ; d'ici là, la société garde sa formule, au plus 490 factures en plus, et chaque facture au-delà à 0,30 € HT. Sur la page publique, le bouton mène à « Aide et contact » (SP10), sans formulaire. Pourquoi : aucune vente ne s'arrête et rien ne s'envoie depuis la page publique.
+- b : au-delà de 490, le nombre se tape sans plafond, à 0,20 € HT les 10.
+
+### QM174 · La facture de PILIQI d'une société sans charges (Simple, Essentielle)
+
+abonnements.md l. 63 : la facture de PILIQI s'importe en charge de « Toute la société ». La Simple et l'Essentielle n'ont pas « Importer en charge » (16/12/2026).
+
+- a (recommandée) : dans la Simple et l'Essentielle, la facture de PILIQI se lit et se télécharge dans « Factures de PILIQI » et dans les factures reçues de la société (« À attribuer » la montre « Facture de PILIQI · sans charges dans votre formule »), sans bouton d'import ; dans l'Étendue et la Complète, l. 63 est gardée. Pourquoi : la société la donne à son comptable comme toute pièce, et rien ne promet une fonction qu'elle n'a pas.
+- b : l'import en charge de la seule facture de PILIQI reste dans chaque formule.
+
+### QM175 · « Déposée par votre cabinet » dans l'Étendue
+
+La liste de l'Étendue dit : « Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par votre cabinet après votre accord ou par vous » ; or le cabinet n'est que dans la Complète.
+
+- a (recommandée) : dans l'Étendue, la CA3 se prépare et se dépose par la société ; le dépôt par le cabinet après l'accord de la société est dans la Complète ; la ligne de la page reste telle que l'éditeur l'a acceptée (elle est vraie de la Complète, qui a tout de l'Étendue), et la règle le précise. Pourquoi : la page est acceptée telle quelle ; la règle dit ce qui se code.
+- b : changer la ligne de la page en « déposée par vous ».
+
+### QM176 · L'échéance d'une facture émise en cours de mois
+
+abonnements.md l. 58 : échéance le 15 du mois d'émission ; jamais moins de quatorze jours entre l'envoi et le prélèvement.
+
+- a (recommandée) : la facture de l'année, celle d'une hausse en cours d'année et celle des factures au-delà ont pour échéance le 15 du mois d'émission, ou le quatorzième jour après leur envoi s'il tombe plus tard (Hôtel des Tilleuls : hausse du 03/12/2027, échéance le 17/12/2027) ; jamais plus de soixante jours après l'émission (C. com., L. 441-10, I). Pourquoi : c'est l. 58 telle qu'elle est, appliquée à des factures qui ne partent pas le 1er.
+- b : trente jours après l'émission.
+
+### QM177 · Les premières étapes : formule, paiement, nombre de factures
+
+abonnements.md l. 31 : la Légère choisie sans choix. La page : « la Simple est choisie et rien n'est coché d'office ».
+
+- a (recommandée) : aux premières étapes, la carte « Votre formule » montre les quatre formules, la Simple choisie (la Complète pour une société invitée, QM164), rien coché dans « Ce qu'il vous faut », « Chaque mois » choisi, 20 factures ; les établissements et les comptes sont ceux déjà créés (QM159, QM160) ; le propriétaire change tout cela jusqu'à la validation ; « Votre abonnement commence » montre ensuite la formule, le paiement, chaque ligne de prix HT et TTC et la date de la première facture. Pourquoi : c'est la page de l'éditeur, appliquée à une société qui existe déjà.
+- b : aucune formule choisie d'office : la validation attend un choix.
+
+### QM178 · La fenêtre « Changer votre formule et vos options » dans PILIQI
+
+- a (recommandée) : la page « Abonnement » a « Changer votre formule et vos options », réservé au propriétaire (double authentification redemandée, jamais depuis un poste reconnu, comme l. 73) : la même carte des quatre formules et la même liste « Ce qu'il vous faut » que la page publique, la formule active d'elle-même par ce qui est coché, le nombre de factures par 10 ; elle dit, avant l'envoi, la date d'effet (le jour même pour monter, le 1er du mois suivant ou la fin de l'année payée pour baisser), le montant à payer tout de suite s'il y en a, et ce qui se cache (QM163). Chaque geste porte son jeton, s'inscrit au journal d'audit et part en e-mail au propriétaire. Pourquoi : un seul geste, le même que celui que la société a vu avant de s'inscrire.
+- b : trois gestes séparés (formule, factures, paiement).
+
+### QM179 · Arrêter avant la fin de l'année payée
+
+Décidé : à l'année, la résiliation prend effet à la fin de l'année payée ; tout reste ouvert jusque-là (17/12/2026). Non tranché : la société qui cesse son activité ou veut partir tout de suite.
+
+- a (recommandée) : la résiliation d'une société payée à l'année prend toujours effet à la fin de l'année payée ; d'ici là, le propriétaire peut faire son export et son départ quand il veut (l. 92), fermer ses établissements et retirer ses comptes, sans remboursement ni nouvelle facture, sauf celles des factures au-delà déjà faites. Pourquoi : la décision de l'éditeur est gardée, et la société n'est jamais retenue (export et départ ne dépendent jamais du paiement).
+- b : « Arrêter aujourd'hui, sans remboursement » met fin à l'abonnement le jour même.
+
+### QM180 · Formule, options et paiement à la réactivation
+
+Les règles disent : « Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une fois le reste dû payé, reprend son abonnement le jour même, ses établissements ouverts comptés dès ce jour » (abonnements.md l. 90). Ni elles ni la page ne disent dans quelle formule elle reprend.
+
+- a (recommandée) : la société reprend le jour même la formule, les comptes et le nombre de factures qu'elle avait le dernier jour compté, payés chaque mois, au prix de la formule datée en vigueur ce jour-là ; le propriétaire peut en changer ensuite par « Changer votre formule et vos options » ; une société suspendue pour impayé à l'année reprend son année payée, sans la prolonger. La fenêtre « Réactiver l'abonnement » le dit. Pourquoi : rien ne change sans le geste du propriétaire, et le paiement à l'année, qui se paie d'avance, ne repart jamais sans son choix.
+- b : la société choisit sa formule dans la fenêtre « Réactiver l'abonnement », la Simple choisie d'office.

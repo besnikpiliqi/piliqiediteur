@@ -1,0 +1,85 @@
+État du stock à une date · cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « État du stock à une date » du cabinet, ouverte depuis « Mois par mois » de Lebrun Mobile (même fenêtre que N14.2-etat-du-stock-expert-comptable).
+Retiré · l'ancien onglet « Stock et occasions » du dossier ne revient pas : règles cabinets.md et livre-de-police-et-occasion.md (R14.3) ; seul l'état du stock se lit.
+Règle · le stock se lit sans case à cocher (cabinets.md, ligne 20 ; isolation-cabinets.md, ligne 25).
+D1 · aucun nom de vendeur ni de déposant, aucun IMEI.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 08/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 8
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+État du stock à une date
+SAS Lebrun Mobile · fiche du cabinet
+À la date du
+[CHAMP 03/12/2027]
+Un jour, jamais dans le futur.
+Lyon 3e · Guillotière
+Par origine
+Famille Origine Quantité Valeur d'achat
+Smartphones d'occasion
+Rachat
+118
+42 100,00 €
+Consoles d'occasion
+Rachat
+41
+18 930,00 €
+Objets du dépôt-vente
+Dépôt-vente
+36
+24 500,00 €
+Accessoires neufs
+—
+260
+3 800,00 €
+Sans nom de vendeur ni de déposant : un nom ne se lit qu'avec sa pièce.
+Fermer Télécharger en XLSX Télécharger en CSV

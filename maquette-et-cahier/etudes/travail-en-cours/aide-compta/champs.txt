@@ -1,0 +1,760 @@
+## societe/tableau-de-bord 16
+   select | Établissement | 1,2,3,4,6,7 34
+   checkbox | Comparer avec l’année précédente | 1,2,3,4,6,7 34
+   select | Ajouter un graphique | 1,2,3,4,6,7 34
+   select | Type du graphique | 1,2,3,4,6,7 35
+   text | Motif facultatif | 15 1
+   checkbox | Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne. | 58,59 2
+   checkbox | TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées. | 58,59 2
+   checkbox | Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques. | 58,59 2
+   checkbox | Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits. | 58,59 2
+   checkbox | Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir. | 58,59 2
+   checkbox | Stockage · 5,00 € HTLa place des documents déposés sans limite. | 58,59 2
+   checkbox | Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.Au régime micro, la loi vous en dispense : vos livres du micro-entrepreneu | 58 1
+   checkbox | Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI. | 58,59 2
+   radio | Chaque mois | 58,59 2
+   radio | À l’année, 15 % de moins | 58,59 2
+   checkbox | Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC. | 59 1
+## societe/cabinet-comptable 43
+   text | Votre nom | 75,111 2
+   text | Votre qualité | 75,111 2
+   checkbox | J’ai lu la lettre de mission et je l’accepte au nom de SAS Atelier Morel. | 75,111 2
+   radio | Tous les établissements, présents et futurs | 76,77,78,79,80,81 22
+   radio | Seulement les établissements cochés ci-dessous | 76,77,78,79,80,81 22
+   checkbox | Factures : voir toutes celles de l’établissement | 76,77,78,79,80,81 22
+   checkbox | Paiements : voir | 76,77,78,79,80,81 22
+   checkbox | Avoirs : voir | 76,77,78,79,80,81 22
+   checkbox | Clôtures de caisse : voir toutes celles de l’établissement | 76,77,78,79,80,81 22
+   checkbox | Factures d’achat : voir | 76,77,78,79,80,81 22
+   checkbox | Avoirs fournisseur : voir | 76,77,78,79,80,81 22
+   checkbox | Charges : voir, ajouter, saisir et valider | 76,77,78,79,80,81 22
+   checkbox | Documents : télécharger les documents par période (ZIP ou CSV) | 76,77,78,79,80,81 22
+   checkbox | Compte bancaire, en lecture seule | 76,77,78,79,80,81 23
+   checkbox | Justificatifs déposés | 76,77,78,79,80,81 23
+   checkbox | Factures électroniques | 76,77,78,79,80,81 23
+   checkbox | Paie | 76,77,78,79,80,81 23
+   checkbox | Juridique | 76,77,78,79,80,81 23
+   radio | Un membre de son cabinet | 78 1
+   select | Membre de son cabinet | 78 1
+   radio | Une nouvelle personne | 78 1
+   text | Nom | 78,79 2
+   text | Adresse e-mail professionnelle | 78,79 2
+   text | SIREN du cabinet | 79 1
+   text | Adresse e-mail de votre expert-comptable | 82 1
+   text | Adresse e-mail | 92 1
+   password | Votre mot de passe | 103 1
+   password | Confirmez-le | 103 1
+   checkbox | Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne. | 103 1
+   checkbox | TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées. | 103 1
+   checkbox | Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.Ajoutée avec « TVA en temps réel » ou « Comptabilité », el | 103 1
+   checkbox | Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits. | 103 1
+   checkbox | Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir. | 103 1
+   checkbox | Stockage · 5,00 € HTLa place des documents déposés sans limite. | 103 1
+   checkbox | Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC. | 103 1
+   checkbox | Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.Cochée d’office : Cabinet Exemple vous invite. | 103 1
+   radio | Chaque mois | 103 1
+   radio | À l’année, 15 % de moins | 103 1
+   checkbox | J’accepte les conditions générales d’utilisation de PILIQI.Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées. | 106,109 2
+   textarea | Votre réponse | 111 1
+   file | Joindre un fichier | 111 1
+   checkbox | Joindre l’exemple « avenant-credit-bail-fourgon.pdf » | 111 1
+   file | Joindre des fichiers | 111 1
+## cabinet/echanges 20
+   textarea | Votre message | 112,113,114,116,117,135 6
+   file | Joindre des fichiers | 112,113,114,116,117,118 16
+   text | Sujet | 117 1
+   textarea | Premier message | 117 1
+   checkbox | Concerne la paieLa marque « Paie » ne s’enlève jamais. Dans votre société, seuls le propriétaire et les comptes qui ont l’autorisation « Paie » lisent ce fil. | 117 1
+   textarea | Votre réponse | 118,119,120,121,122,123 11
+   file | Joindre un fichier | 118,119,120,121,122,123 9
+   checkbox | Joindre l’exemple « avenant-credit-bail-fourgon.pdf » | 118,119,120,121,122,123 9
+   checkbox | Une seule pièce | 122 1
+   checkbox | C’est une facture papier | 122 1
+   textarea | Un mot pour dire pourquoi (obligatoire) | 125 1
+   text | Prime de Hugo B. | 127 1
+   text | Heures supplémentaires de Hugo B. | 127 1
+   select | Nature de l’absence de Hugo B. | 127 1
+   text | Prime de Lucie D. | 127 1
+   text | Heures supplémentaires de Lucie D. | 127 1
+   text | Prime de Amine K. | 127 1
+   text | Heures supplémentaires de Amine K. | 127 1
+   select | Nature de l’absence de Amine K. | 127 1
+   text | Message | 127 1
+## societe/comptes 28
+   select | Rôle | 136,137,139,140,141,142 11
+   checkbox | Dirigeant non salarié | 138 1
+   radio | Responsable de son établissement | 148 1
+   radio | Vendeur | 148 1
+   radio | Observateur | 148 1
+   select | Établissement de son identifiant | 148 1
+   password | Votre mot de passe | 151,156,157,158,159,160 9
+   text | Nom complet | 153 1
+   radio | Tous les établissements, présents et futurs | 153,175 2
+   radio | Une sélection d’établissements | 153,175 2
+   checkbox | Montreuil · Croix-de-Chavaux | 153 1
+   checkbox | Paris 11e · Oberkampf | 153 1
+   checkbox | Vincennes · Château | 153 1
+   select | Établissement | 154,155,161,165,166,167 7
+   checkbox | Comparer avec l’année précédente | 154,155,161,165,166,167 7
+   select | Ajouter un graphique | 154,155,161,165,166,167 7
+   select | Type du graphique | 154,155,161,165,166,167 7
+   radio | L. Fontainel.fontaine@exemple.fr · administrateur de tous les établissements | 173,174 2
+   radio | K. PerrotPas encore d’adresse e-mail : elle est exigée pour recevoir le lien. | 173 1
+   radio | K. PerrotAdministrateur de tous les établissementsCe compte doit d’abord renseigner lui-même son adresse e-mail dans son profil. | 174 1
+   radio | M. Jolym.joly@exemple.fr · administrateur de Fort-de-FranceCe compte doit d’abord choisir son propre mot de passe dans son profil. | 174 1
+   radio | N. Garniers.haddad@exemple.fr · administrateur de tous les établissementsL’adresse de ce compte est la vôtre : il doit renseigner la sienne dans son profil. | 174 1
+   checkbox | Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir | 175 1
+   checkbox | Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l’accès (un responsable a tous les droits de son établissement | 175 1
+   checkbox | Paramètres de la société : identité légale, siège, TVA et fin d’exercice (avec tous les établissements) | 175 1
+   checkbox | Accès : redonner l’accès aux vendeurs et aux observateurs de ses établissements (la personne présente choisit son mot de passe ; absente, il redevient son identifiant) | 175 1
+   checkbox | Gérer les fournisseurs de la sociétéCréer, modifier, archiver et restaurer les fiches des fournisseurs, avec leur compte bancaire et leurs documents ; voir les achats et  | 175 1
+   checkbox | Je refuse la propriété de la société. | 176 1
+## societe/verification 8
+   text | Code du courrier (XXXX-XXXX-XXXX) | 180,181,184,185,186,194 14
+   text | SIREN | 194,195,196,197,198,199 6
+   email | Adresse e-mail | 194,195,196,197,198 5
+   password | Confirmation du mot de passe (si vous le choisissez maintenant) | 194,195,196,197,198 5
+   checkbox | J’accepte les conditions générales d’utilisation de PILIQI.Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées. | 194,195,196,197,198 5
+   checkbox | Je déclare agir pour cette entreprise.Seule la saisie du code du courrier recommandé en fait la preuve. | 194,195,196,197,198 5
+   radio | Extrait Kbis ou extrait du registre national des entreprises | 204 1
+   radio | Pièce d’identité du représentant légal | 204 1
+## societe/identite 26
+   text | Raison sociale | 205,206,207,208,209,210 6
+   select | Forme juridique | 205,206,207,208,209,210 6
+   text | Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libellé imprimé sur vos documents. | 205,206,207,208,209,210 6
+   text | Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné. | 205,206,207,208,209,210 6
+   checkbox | Capital variable | 205,206,207,208,209,210 6
+   checkbox | Société en liquidation | 205,206 2
+   text | ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artisan (ex. RM 69), ou la mention de la dispense qui s’applique. | 205,206,207,208,209,210 6
+   text | N° TVA intracommunautaire | 205,206,207,208,209,210 6
+   text | Adresse | 205,206,207,208,209,210 6
+   text | Complément d’adresse | 205,206,207,208,209,210 6
+   text | Code postal | 205,206,207,208,209,210 6
+   text | Ville | 205,206,207,208,209,210 6
+   text | Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné. | 205,206,207,208,209,210 6
+   text | N° de contrat | 205,206,207,208,209,210 6
+   text | Adresse de l’assureur ou du garant | 205,206,207,208,209,210 6
+   text | Couverture géographique | 205,206,207,208,209,210 8
+   text | Nom du ou des liquidateurs*Obligatoire tant que la case est cochée. | 206 1
+   text | Nom du médiateur | 207 1
+   text | Adresse de son siteImprimée au pied de chaque devis à un particulier (code de la consommation, L. 616-1 et R. 616-1). | 207 1
+   text | Assureur | 215,217 2
+   text | Numéro du contrat | 215,217 2
+   text | Début de la période | 215,217 2
+   text | Fin de la période | 215,217 2
+   text | Activités couvertes | 215,217 2
+   checkbox | Rennes · Rénovation | 215,216,217 3
+   checkbox | Brest · Rénovation | 215,216,217 3
+## societe/etablissements 53
+   radio | Cave Ferrand · 5 place des Terreaux, 69001 Lyon · SIRET 007 788 995 00038 · Métropole | 225 1
+   radio | Sans enseigne · 12 avenue du Général de Gaulle, 97300 Cayenne · SIRET 007 788 995 00053 · Guyane : un autre territoire. Ce déménagement passe par un nouvel établissement. | 225 1
+   checkbox | Revente d’articles Stock, achats, inventaire Proposée | 227,237 2
+   checkbox | Objets d’occasion Livre de police, rachats Avec Revente d’articles | 227,233,234,235,236,237 9
+   checkbox | Restauration Sur place ou à emporter | 227,233,234,235,236,237 12
+   checkbox | Hébergement Nuitées, taxe de séjour | 227,233,234,235,236,237 10
+   checkbox | Chantiers Situations, retenue de garantie | 227,233,234,235,236,237 13
+   checkbox | Location Contrats, dépôts de garantie | 227,233,234,235,236,237 13
+   radio | Cave Ferrand 5 place des Terreaux, 69001 Lyon SIRET 007 788 995 00038Code d’activité 47.25Y | 228,229,231 3
+   radio | Sans enseigne 12 avenue du Général de Gaulle, 97300 Cayenne SIRET 007 788 995 00053Code d’activité 47.27H | 228,229,231 3
+   radio | Saisir un NIC Un établissement absent de la liste | 228,229,231 3
+   text | Nom | 228,229,231,233,234,235 10
+   text | Code | 228,229,231,233,234,235 8
+   email | E-mail facultatif | 228,229,231,233,234,235 10
+   password | Votre mot de passe* | 230,241 2
+   tel | Téléphone | 233,234,235,236,238,259 7
+   checkbox | Revente d’articles Stock, achats, inventaire | 233,234,235,238,248,249 10
+   checkbox | Revente d’articles Stock, achats, inventaire Utilisée par des documents | 236 1
+   text | NIC de l’établissementLes 5 derniers chiffres du SIRET, après le SIREN : il se corrige tant que votre société n’est pas validée, contrôlé au répertoire Sirene. | 239,251,253,254 4
+   text | Adresse | 239,250,251,253,254 5
+   text | Complément d’adresse | 239,251,253,254 4
+   text | Code postal | 239,251,253,254 4
+   text | Ville | 239,251,253,254 4
+   text | Pays* | 239,251,253,254 4
+   text | Nom de l’établissement* | 239,251,253,254 4
+   text | Code de l’établissementIl figure déjà dans les numéros des documents de l’établissement : il ne change plus. | 239,251,253,254 4
+   email | Adresse e-mail de l’établissement | 239,251,253,254 4
+   radio | En propre | 239,253,254 3
+   radio | Location-gérance | 239,253,254 3
+   radio | Gérance-mandat | 239,253,254 3
+   checkbox | Revente d’articlesProduits suivis en stock, achats de marchandises, fournisseurs, stock, inventaire. | 239,251,253,254 4
+   checkbox | Objets d’occasionLivre de police, rachats, dépôt-vente, TVA sur la marge. Demande aussi « Revente d’articles ». | 239,251,253,254 4
+   checkbox | Restauration« Sur place » ou « À emporter » sur chaque vente, deux taux par article. | 239,251,253,254 4
+   checkbox | HébergementNuitées, taxe de séjour, son état et son reversement. | 239,251,253,254 4
+   checkbox | ChantiersFactures de situation, retenue de garantie, autoliquidation de la sous-traitance. | 239,251,253,254 4
+   checkbox | LocationContrats de location à durée, dépôts de garantie reçus, rendus ou gardés. | 239,251,253,254 4
+   checkbox | Revente d’articlesStock, achats, inventaireProposée | 240 1
+   checkbox | Objets d’occasionLivre de police, rachatsAvec Revente d’articles | 240 1
+   checkbox | RestaurationSur place ou à emporter | 240 1
+   checkbox | HébergementNuitées, taxe de séjour | 240 1
+   checkbox | ChantiersSituations, retenue de garantie | 240 1
+   checkbox | LocationContrats, dépôts de garantie | 240 1
+   radio | Fermeture temporaire · L’établissement se rouvre quand vous le décidez. | 244 1
+   radio | Cessation d’activité · L’établissement arrête son activité : ses clôtures finales sont faites. | 244 1
+   password | Votre mot de passe | 244,262,263,264 4
+   checkbox | Objets d’occasion Livre de police, rachats | 248,249,250,252 4
+   checkbox | Hébergement Nuitées, taxe de séjour Proposée | 249,250,252 3
+   select | Nature | 250 1
+   select | Catégorie | 250 1
+   text | Libellé de l’hébergement | 250 1
+   text | Numéro de déclaration facultatif | 250 1
+   checkbox | Restauration Sur place ou à emporter À cocher ? | 252 1
+   text | Retapez le nom de l’établissement : Vincennes · Château | 262,263,264 3
+## etablissement/les-caisses 1
+   date | Relevés du | 268,269,270,271 4
+## societe/parametres-fiscaux 63
+   select | Régime de TVA*Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. D | 272,273,274,275,276,277 69
+   checkbox | Option pour les débits | 272,273,274,275,276,277 72
+   select | Mois de fin d’exercice*Verrouillé depuis la première vente de l’un de vos établissements. | 272,273,274,275,276,277 68
+   checkbox | La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI) | 272,273,274,275,276,277 71
+   radio | Globaliser la marge | 273 1
+   radio | Ne plus globaliser | 273 1
+   text | Date d’effetCette date toucherait des documents déjà émis : choisissez le 01/12/2027 ou une date plus tardive. | 273 1
+   select | Rythme de la CA3Depuis le 01/01/2027 · À venir : mensuel le 01/01/2028 | 275 1
+   select | Rythme de la CA3Depuis le 01/01/2027 | 278,280,338 3
+   select | Mois de fin d’exercice*L’exercice d’une entreprise individuelle au régime micro est l’année civile. | 278,338 2
+   select | Rythme de la CA3Au réel normal seulement, sans valeur par défaut. | 284 1
+   checkbox | La société est membre d’un assujetti unique (groupe TVA, article L. 234-2 du CIBS (ancien art. 256 C du CGI)) | 285 1
+   select | Régime de TVA*Exigé avant la première vente d’un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion : il dit comment PILIQI calcule votre  | 286 1
+   text | Titulaire du compte | 290 1
+   text | IBAN | 290 1
+   text | BIC | 290 1
+   checkbox | Je certifie que mes ventes de l’année dernière et de cette année, faites dans PILIQI et ailleurs, sont sous les plafonds de la franchise. | 298,312,321,328,332 5
+   radio | Aucune de ces professions | 299 1
+   radio | Avocat | 299 1
+   radio | Auteur d’œuvres de l’esprit | 299 1
+   radio | Artiste-interprète | 299 1
+   radio | Un plafond de l’année en cours a été dépassé le | 300,301 2
+   text | Date du dépassement | 300 1
+   radio | L’année 2026 a fini au-delà du plafond de l’année précédente | 300,301 2
+   text | Motif | 304,305 2
+   select | Régime de TVA*Obligatoire avant toute facture, tout avoir ou tout encaissement : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration tr | 306,307 2
+   select | Mois de fin d’exercice*Verrouillé depuis la première facture de l’un de vos établissements. | 306,307 2
+   radio | Réel normalVous facturez la TVA et la déclarez chaque mois ou chaque trimestre.iChaque vente porte sa TVA, que PILIQI déclare à votre rythme (formulaire CA3) ; vous récup | 307,309,310,311,312,313 25
+   radio | Franchise en baseVous ne facturez pas de TVA, sous des plafonds de ventes.iAucune TVA sur vos ventes, tant que vos ventes de l’année dernière et de cette année restent so | 307,309,310,311,312,313 25
+   radio | Régime simplifié agricoleExploitant agricole : une déclaration par an et des acomptes.iRéservé aux exploitants agricoles : une déclaration de TVA par an, avec deux acompt | 307,309,310,311,312,313 25
+   radio | Remboursement forfaitaire agricoleExploitant agricole sous 46 000 € de recettes : pas de TVA sur vos ventes.iVous ne facturez pas de TVA ; l’État vous rembourse un forfai | 307,309,310,311,312,313 25
+   radio | Activité exonéréeToutes vos ventes sont exonérées : aucune TVA, chaque ligne avec son motif.iPour une société dont toutes les opérations sont exonérées de TVA par la loi  | 307,309,310,311,312,313 25
+   radio | Mensuel | 307,310,311,313,314,317 18
+   radio | Trimestriel | 307,310,311,313,314,317 17
+   text | Date d’effet | 307,309,310,311,312,313 39
+   radio | Premier choix | 307,309,310,311,312,313 25
+   radio | J’ai opté pour payer la TVA | 307,309,310,311,312,313 23
+   radio | J’ai dépassé un plafond de la franchise | 307,309,310,311,312,313 23
+   radio | Date fixée par le service des impôts | 307,309,310,311,312,313 34
+   select | Régime de TVA | 308 1
+   text | Entrée dans un assujetti unique le | 333 1
+   text | Sortie le | 334 1
+   radio | Micro-BICCommerçant ou artisan : vous déclarez vos recettes, sans bilan. | 338 1
+   radio | Micro-BNCProfession libérale : vous déclarez vos recettes, sans bilan. | 338 1
+   radio | Réel simplifié (BIC)Commerçant ou artisan : comptabilité d’engagement et liasse simplifiée. | 338 1
+   radio | Réel normal (BIC)Commerçant ou artisan : comptabilité complète et liasse détaillée. | 338 1
+   radio | Déclaration contrôlée (BNC)Profession libérale : comptabilité des recettes et des dépenses. | 338 1
+   radio | Plafond du micro dépassé | 338 1
+   radio | Option pour le régime réel | 338 1
+   text | Prend effet le | 338 1
+   radio | Option pour la déclaration mensuelle | 339,340,341,342 4
+   radio | Seuil dépassé en novembre 2027 | 339,340,341,342 4
+   radio | Retour au trimestriel | 339,340,341,342 4
+   text | Jour habituel de dépôt facultatifiLa date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. | 339,340,341,342 4
+   radio | Prothèses dentairesExonération de TVA, article L. 213-100 du CIBSiDentistes et prothésistes dentaires. | 346,347,348,350 4
+   radio | Enseignement scolaire, supérieur et organismes listésExonération de TVA, articles L. 213-87 à L. 213-89 du CIBSiÉtablissements d’enseignement et organismes que la loi lis | 346,347,348,349,350 5
+   radio | Location d’un logement, hors hébergementExonération de TVA, article L. 231-21 du CIBSiLocation nue ou meublée d’un logement à usage d’habitation. | 346,347,348,349,350 5
+   radio | Soins à finalité thérapeutique des professions de santéExonération de TVA, article L. 213-98 du CIBSiSanté, ostéopathes, chiropracteurs, psychologues, psychothérapeutes e | 350 1
+   text | Numéro d’identification TGCA | 351 1
+   radio | TrimestrielPermis quand la TGCA de l’année est inférieure à 2 000 €. | 351 1
+   radio | À l’encaissement | 353 1
+   radio | D’après les débits, sur option, à partir du premier jour du mois qui suit | 353 1
+   text | Votre exercice en cours finit le | 355,356,357 3
+## societe/facture-electronique 7
+   text | Établissement | 367 1
+   text | Code de routage | 367 1
+   password | Votre mot de passe | 368,369,393,394,395 5
+   select | Taille de l’entreprise | 370 1
+   select | Attribuer à l’établissement | 373 1
+   select | Type de la charge | 391 1
+   text | Retapez le nom de la société | 393,394,395 3
+## societe/integrations 7
+   select | Établissement | 398 1
+   checkbox | Comparer avec l’année précédente | 398 1
+   select | Ajouter un graphique | 398 1
+   select | Type du graphique | 398 1
+   checkbox | Ce compte Stripe est celui de SAS Mobile Express, SIREN 005 569 900 | 399,400 2
+   text | Code à 6 chiffres | 405,413 2
+   checkbox | J’accepte que Stripe retienne pour PILIQI, sur chaque paiement réussi par un lien, 0,20 € TTC, en plus de ses propres frais. | 411 1
+## societe/fournisseurs 19
+   select | Pays ou territoire | 414,415,417,418,419,422 14
+   text | Nom du fournisseur | 422,423,424,425,426,448 7
+   text | SIREN | 422,423,424,425,426,448 7
+   text | SIRET facultatif | 422,423,424,425,426,448 7
+   text | N° de TVA facultatif | 422,423,424,425,426,448 7
+   text | Adresse facultatif | 422,423,424,425,426,448 7
+   text | Code postal et ville facultatif | 422,423,424,425,426,448 7
+   text | Téléphone facultatif | 422,423,424,425,426,448 7
+   text | E-mail facultatif | 422,423,424,425,426,448 7
+   text | Titulaire du compte | 436,440,441,442,443 5
+   text | IBAN | 436,440,441,442,443 5
+   text | BIC facultatif | 436,440,441,442,443 5
+   checkbox | J’ai confirmé ce compte par un appel au fournisseur, à un numéro que je connaissais avant ce message. | 436,439,440,441,442,443 6
+   text | IBAN à comparer | 437,438 2
+   textarea | Motif du refus | 444 1
+   text | Contactfacultatif | 448 1
+   text | Fonctionfacultatif | 448 1
+   text | Contact facultatif | 452 1
+   text | Fonction facultatif | 452 1
+## societe/achats-et-depenses 0
+## societe/charges 74
+   select | Établissement | 463,464,465,466,467,468 70
+   file | Glissez-déposez vos fichiers ou Parcourir | 471,472,473,474,475,476 16
+   select | Type de charge* | 471,472,473,474,475,476 32
+   text | FournisseurTexte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n’est créée. | 471,472,473,474,475,476 28
+   text | N° de la pièceFacultatif pour un ticket. | 471,472,473,474,475,476 32
+   text | Date de la pièce* | 471,472,473,474,475,476 32
+   text | Date de paiement | 471,472,473,474,475,476 32
+   text | Mois de TVA proposéCalculé par défaut depuis les dates ; le comptable fixe le mois définitif. | 471,472,473,474,475,476 32
+   select | Établissement concerné | 471,472,473,474,475,476 32
+   select | AutoliquidationAutoliquidation : la ligne se saisit HT ; sa TVA est due en entier et se déduit selon sa nature : seule sa part non déductible pèse sur la TVA à payer. | 471,472,473,474,475,476 18
+   checkbox | Fournisseur qui a opté pour les débits | 471,472,473,474,475,476 18
+   checkbox | Véhicule utilitaire (100 %) | 471,472,473,474,475,476 30
+   select | Taux* | 471,472,473,474,475,476 32
+   text | HT | 471,472,473,474,475,476 32
+   text | TVA | 471,472,473,474,475,476 32
+   text | TTC | 471,472,473,474,475,476 32
+   text | TVA déductible proposéeToute la TVA de la ligne : service situé en France, autoliquidé. | 471,482 2
+   select | Nature de la ligne | 471,472,473,474,475,476 20
+   textarea | Note | 471,472,473,474,475,476 32
+   text | Date de la livraison*Une acquisition intracommunautaire prend le mois de TVA de la livraison. | 472,483 2
+   text | TVA déductible proposéeToute la TVA de la ligne : acquisition intracommunautaire, due et déduite le même mois. | 472,483 2
+   text | Bénéficiaire du cadeau*Le seuil de 73 € TTC se cumule par bénéficiaire et par année. | 473,484 2
+   text | TVA déductible proposéeAucune TVA déductible : le cumul de ce bénéficiaire (90,00 € TTC) dépasse 73,00 € TTC. | 473,484 2
+   text | TVA déductible proposée80 % de la TVA : gazole d’un véhicule de tourisme. | 474,481 2
+   text | TVA déductible proposée100 % de la TVA : électricité de recharge. | 474,481 2
+   text | TVA déductible proposéeToute la TVA de la ligne : immobilisation, ligne 19 de la CA3. | 475,485 2
+   checkbox | Immobilisation | 475,485 2
+   checkbox | Immeuble | 475,485 2
+   text | TVA déductible proposéePart des tiers : 1 personne sur 2 est un client, la moitié de la TVA de 18,00 € se déduit. | 476,486 2
+   text | TVA déductible proposéeMixte : 40,00 € de TVA × prorata de 92 % (celui de 2026). | 477,487 2
+   text | TVA déductible proposéeSans TVA : établissement hors des territoires de la TVA, la taxe de la pièce est comprise dans le montant. | 478,488,520,521 4
+   text | TVA déductible proposéeToute la TVA de la ligne : logiciel d’un prestataire hors de France, autoliquidée. | 479,489 2
+   text | TVA déductible proposéeToute la TVA de la ligne : travaux sous-traités, autoliquidés. | 480,490 2
+   file | Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par fichier, dix fichiers au plus. | 481,482,483,484,485,486 16
+   text | Nom du type | 492 1
+   select | Type de PILIQI qu’il précise | 492 1
+   select | Type | 495,496,497,516 4
+   select | Mois de la nouvelle charge | 505 1
+   textarea | Motif*Obligatoire : il est inscrit au journal d’audit de la société. | 508 1
+   checkbox | Loyer | 510 1
+   checkbox | Électricité | 510 1
+   checkbox | Gaz | 510 1
+   checkbox | Eau | 510 1
+   checkbox | Téléphone et internet | 510 1
+   checkbox | Assurances | 510 1
+   checkbox | Honoraires | 510 1
+   checkbox | Entretien et réparations | 510 1
+   checkbox | Fournitures | 510 1
+   checkbox | Carburant | 510 1
+   checkbox | Location d’un véhicule de tourisme | 510 1
+   checkbox | Entretien d’un véhicule de tourisme | 510 1
+   checkbox | Hébergement | 510 1
+   checkbox | Repas et réceptions | 510 1
+   checkbox | Cadeaux | 510 1
+   checkbox | Transport de personnes | 510 1
+   checkbox | Frais bancaires | 510 1
+   checkbox | Publicité | 510 1
+   checkbox | Transport de marchandises | 510 1
+   checkbox | Sous-traitance | 510 1
+   checkbox | Location de matériel | 510 1
+   checkbox | Formation | 510 1
+   checkbox | Abonnements et logiciels | 510 1
+   checkbox | Autres | 510 1
+   text | Nom | 515,516 2
+   email | Adresse e-mail de connexion | 515,516 2
+   text | Puissance administrative (CV) | 516 1
+   text | Immatriculation | 516 1
+   checkbox | 100 % électrique | 516 1
+   text | HT de la pièce | 520,521 2
+   text | Taxe de la pièce (TGCA) | 520,521 2
+   text | FournisseurTexte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n’est créée.Fournisseurs de la sociétéDistrimobile FranceR | 522,523 2
+   checkbox | Fournisseur établi hors de France | 522,523,524,525,526,527 10
+   text | TVA déductible proposée | 522,523,524,525,526,527 10
+   text | FournisseurTexte libre, ou un fournisseur de la société ; aucune fiche n’est créée. | 530,531 2
+## societe/stock-et-occasions 15
+   checkbox | A. Morin | 542,543,544,572 4
+   checkbox | B. Lemaire | 542,543,544,572 4
+   text | Numéro du récépissé | 543 1
+   text | Date du récépissé | 543 1
+   text | Préfecture | 543 1
+   text | Date de clôture (dernière ligne) | 544 1
+   text | Où est-il rangé ? | 544 1
+   select | Établissement | 545,549,550,551,552,556 12
+   select | Taux | 549,550,551,552,569,570 6
+   checkbox | S. Petit | 561,567,568,573 4
+   text | Date | 571,574 2
+   radio | PDFPour votre comptable. | 571,574 2
+   radio | ExcelPour le retravailler. | 571,574 2
+   checkbox | Seulement les produits en stock | 571,574 2
+   checkbox | Regrouper par catégorieAffichage et fichier ; un produit sans catégorie va dans « Sans catégorie ». | 571 1
+## societe/ventes 1
+   select | Établissement | 575 1
+## societe/recettes 1
+   select | Origine de la recette | 585 1
+## societe/tva 1
+   radio | Compte courant · •••• 4821Aucun nouveau prélèvement : la rectificative baisse le montant dû | 610 1
+## societe/declaration-ca3 9
+   text | TVA nette due (ligne 28) | 617,618,619,620,621,622 7
+   text | Crédit de TVA (ligne 25) | 617,618,619,620,621,622 7
+   text | Remboursement demandé (ligne 26) | 617,618,619,620,621,622 7
+   text | Crédit à reporter (ligne 27) | 617,618,619,620,621,622 7
+   text | Date de dépôt | 617,618,619,620,621,622 7
+   text | Motif de la nouvelle note | 618 1
+   radio | Compte courant · •••• 48217 855 € à prélever à l’échéance | 624 1
+   radio | Compte de TVA · •••• 1190Aucun montant | 624,625 2
+   radio | Compte courant · •••• 48215 000 € à prélever à l’échéance | 625 1
+## societe/credit-de-tva-et-prorata 17
+   text | Date de la décision | 633,634,635 3
+   text | Pièce de l’administration | 633,634,635 3
+   text | Versée | 633,634,635 3
+   text | Imputée sur une dette fiscale | 633,634,635 3
+   text | Refusée en la forme | 633,634,635 3
+   text | Refusée au fond | 633,634,635 3
+   select | Période qui reprend la part refusée en la forme | 633,634,635 3
+   text | Prorata corrigé, en pourcentage | 642 1
+   text | Motif | 642 1
+   select | Déclaration | 643,646,648,650 4
+   text | Solde de la déclaration (€)Négatif pour un crédit, 0,00 sans crédit. Un montant positif est refusé. | 643,646,648,650 4
+   text | Ventes prévues ouvrant droit à déduction | 644 1
+   text | Toutes les ventes prévues | 644 1
+   select | Établissement | 647,648 2
+   checkbox | Comparer avec l’année précédente | 647,648 2
+   select | Ajouter un graphique | 647,648 2
+   select | Type du graphique | 647,648 2
+## societe/guichet-unique-oss 11
+   text | Date du dépôt | 657 1
+   text | Numéro de référence unique | 657 1
+   text | Total à payer déclaré | 657 1
+   text | Date du paiement | 658 1
+   text | Montant | 658 1
+   text | Référence du virement | 658 1
+   checkbox | Le seuil de 10 000 € HT des ventes à distance est dépassé | 659,660,661,662,663,664 9
+   text | Date de la demande | 665,666 2
+   select | Date d’effet | 665,666 2
+   select | Motif | 666 1
+   textarea | Motif (obligatoire) | 667 1
+## societe/impots-et-taxes 4
+   text | Date du dépôt | 670 1
+   text | Titre | 673 1
+   text | Date | 673 1
+   text | Montant facultatif | 673 1
+## societe/livres-du-micro-entrepreneur 4
+   text | Du | 677,678,679,681,682,683 6
+   text | Au | 677,678,679,681,682,683 6
+   select | Établissement | 677,678,679,681,682,683 6
+   textarea | Motif (obligatoire) | 684 1
+## societe/tenue-de-l-exercice 19
+   radio | Tenue dans PILIQILes écritures se génèrent, se saisissent, se clôturent et se produisent dans PILIQI. Choix par défaut. | 693,694 2
+   radio | Tenue par mon expert-comptableVotre expert-comptable saisit, valide et clôture cet exercice, dans la comptabilité de votre société. Vous la lisez à tout moment. | 693,694 2
+   radio | Tenue hors de PILIQIPILIQI ne produit aucun FEC de cet exercice et ne saisit ni ne clôture rien ; il exporte ses écritures de gestion, au format du FEC, pour votre expert | 693,694 2
+   radio | FEC de l’exercice précédentPILIQI en lit les soldes des classes 1 à 5, par compte et par compte auxiliaire. | 700,702,708,709 4
+   radio | Balance (CSV)Compte, libellé, auxiliaire, débit, crédit. | 700,702,708,709 4
+   radio | SaisieVous saisissez chaque compte et son solde. | 700,702,708,709 4
+   select | Ranger sur | 701 1
+   text | Compte | 704 1
+   text | Libellé | 704 1
+   text | Auxiliaire | 704 1
+   text | Débit | 704 1
+   text | Crédit | 704 1
+   text | Désignation | 704 1
+   text | Valeur d’origine (€) | 704 1
+   text | Mise en service | 704 1
+   text | Durée (années) | 704 1
+   text | Amortissements déjà faits (€) | 704 1
+   radio | Tenue par mon expert-comptableLe dossier de votre cabinet bâtit les écritures à partir des seules pièces que le lien lui ouvre ; la société ne saisit ni ne clôture rien d | 710 1
+   radio | Tenue hors de PILIQI par mon expert-comptablePILIQI ne produit aucun FEC de cet exercice et ne saisit ni ne clôture rien ; il exporte ses écritures de gestion, au format  | 710 1
+## societe/ecritures 7
+   text | Date de l’extourneUne date dans un mois ouvert : décembre. | 721 1
+   text | Du | 724,725 2
+   text | Au | 724,725 2
+   select | Journal | 726,727,728,729,730,731 11
+   text | Date | 726,727,728,729,730,731 11
+   select | Pièce | 726,727,728,729,730,731 11
+   text | Intitulé | 730 1
+## societe/grand-livre-et-balance 15
+   text | Du | 737,738,739,740,741,742 16
+   text | Au | 737,738,739,740,741,742 16
+   select | Établissement | 737,740,741,742,743,749 14
+   text | Compte | 739,740,741,742,743,749 7
+   text | Compte auxiliaire facultatif | 739,740,741,742,743,749 7
+   select | Subdivision | 747 1
+   text | À partir du | 747 1
+   text | Numéro | 748 1
+   text | Intitulé | 748 1
+   radio | PDFLe grand livre du compte, centralisé par mois. | 749 1
+   radio | CSVUne ligne par écriture, séparée par un point-virgule. | 749 1
+   radio | XLSXUn tableur : les cellules qui commenceraient par =, +, - ou @ sont désamorcées. | 749 1
+   radio | PDFLa balance de la période, au niveau Comptes. | 757 1
+   radio | CSVUne ligne par compte, séparée par un point-virgule. | 757 1
+   radio | XLSXUn tableur : un texte qui commencerait comme une formule est précédé d’une apostrophe. | 757 1
+## societe/lettrage 3
+   select | Compte | 758,759,760,761,762,763 7
+   text | Compte auxiliaire | 758,759,760,761,762,763 7
+   checkbox | Choisir la ligne | 758,759,760,761,762,763 7
+## societe/banque 5
+   text | Choisir un versement | 771 1
+   select | Compte | 777,778,780 3
+   textarea | Explication de l’écart (obligatoire) | 782 1
+   text | Motif | 791 1
+   textarea | Motif de la mise en attente | 795 1
+## societe/tresorerie 0
+## societe/immobilisations 10
+   text | Libellé | 807,811 2
+   select | Compte | 807,811 2
+   text | Date de mise en service | 807,811 2
+   text | Valeur HT | 807,811 2
+   text | Durée d’amortissement | 807,811 2
+   select | Mode | 807,811 2
+   radio | Sortie sans prixMise au rebut : la valeur nette part en charge (compte 657). | 810 1
+   radio | CessionLe prix se compte en produit (compte 757) et se facture avec la ligne « Cession d’un bien d’investissement de la société ». | 810 1
+   text | Date | 810 1
+   text | Prix de cession HT | 810 1
+## societe/remunerations 9
+   text | Établissement employeur | 823,824 2
+   text | Bulletins de paie (PDF)Un fichier par salarié ou un seul fichier | 823 1
+   text | Journal de paie (PDF) | 823 1
+   text | Fichier de la DSN | 823 1
+   text | Compte rendu de la DSNJoint quand la DSN est déposée | 823 1
+   text | Cotisations patronales du mois (€) | 823 1
+   text | Date du dépôtJour ouvré : le dépôt est dû avant le 15/12/2027 | 824 1
+   text | Compte rendu (pièce jointe) | 824 1
+   text | ÉtatDéposée ou rejetée | 824 1
+## societe/associes-et-dividendes 25
+   text | Pièce | 833 1
+   text | Date de l’écriture | 833 1
+   text | Exercice | 834 1
+   text | NatureApprobation des comptes, ou autre | 834 1
+   text | Date de la décision | 834 1
+   text | FormeAssemblée ; consultation écrite ou acte signé de tous (si prévu par les statuts) ; associé unique ; dépôt des comptes valant approbation ; décision du gérant, du con | 834 1
+   text | Décision signée (PDF) | 834 1
+   text | Bilan certifié (PDF)Un acompte sur dividende se décide sur un bilan certifié | 834 1
+   text | Réserve légale proposée | 834 1
+   text | Dividende de J. Masson · 100 % · proposé 10 000,00 €Changer le montant demande un motif. | 834 1
+   text | Date de mise en paiementMise en paiement avant le 30/09/2028 (neuf mois après la clôture). | 834 1
+   text | Paiement à J. Masson | 835 1
+   text | Dispense de prélèvement demandée leLa dispense se note avec la date de sa demande. | 835 1
+   text | 2777 déposée le2777 et paiement au plus tard le 15 du mois qui suit le paiement : 15/01/2028 | 835 1
+   text | BaseMontants lus sur la 2777 déposée : PILIQI ne les calcule pas | 835 1
+   text | Prélèvement | 835 1
+   text | Prélèvements sociaux | 835 1
+   text | Pièce (PDF) | 835 1
+   text | Formalité | 838 1
+   text | Date du dépôt | 838 1
+   text | Récépissé (PDF) | 838 1
+   checkbox | Associé unique | 840 1
+   checkbox | L’associé unique est le seul dirigeant (président ou gérant) | 840 1
+   checkbox | La consultation écrite ou l’acte signé de tous les associés est prévu par les statuts | 840 1
+   text | Délai d’approbation des statuts (autre SAS) | 840 1
+## societe/cloture-de-l-exercice 8
+   checkbox | Je clôture sans état de rapprochement justifié pour Banque 2. | 842 1
+   text | Travail | 863,866 2
+   text | Date de l’écriture | 863,866 2
+   text | Montant compté | 864 1
+   text | Crédit du compte 28154 | 865 1
+   text | Crédit du compte 28183 | 865 1
+   text | Crédit du compte 28184 | 865 1
+   textarea | Motif | 867 1
+## societe/controles 1
+   select | Exercice | 868 1
+## societe/fichier-des-ecritures 0
+## etablissement/telecharger-les-documents 113
+   date | Du | 880,881,882,883,884,885 12
+   date | Au | 880,881,882,883,884,885 12
+   checkbox | Ventes (factures et tickets) | 880,881,882,883,884,885 12
+   checkbox | Avoirs des clients | 880,881,882,883,884,885 12
+   checkbox | Factures d’achat | 880,881,882,883,884,885 12
+   checkbox | Avoirs fournisseur | 880,881,882,883,884,885 12
+   checkbox | Clôtures du jour (tickets Z) | 880,881,882,883,884,885 12
+   checkbox | Relevé des encaissementsune ligne par remboursement, en négatif, avec son mode et « À rapprocher » ou « Rapproché » | 880,881,886,887,890 5
+   checkbox | Charges (pièces) | 880,881,882,883,884,885 12
+   checkbox | État du stock à une date | 880,881 2
+   checkbox | État de la taxe de séjour | 880,881 2
+   radio | Toutes | 880,881,882,883,884,885 12
+   radio | Saisie manuelle | 880,881,882,883,884,885 12
+   radio | Reçues automatiquement | 880,881,882,883,884,885 12
+   checkbox | Seulement ceux dont la pièce du fournisseur manque | 880,881,882,883,884,885 12
+   radio | Seulement les charges validées | 880,881,882,883,884,885 12
+   radio | Toutes les charges, quel que soit leur état | 880,881,882,883,884,885 12
+   checkbox | Toute la société (charges sans établissement) | 880,881,882,883,884,885 12
+   checkbox | Paris 11e · Oberkampf (PAR) | 880,881,882,883,884,885 7
+   checkbox | Montreuil · Croix-de-Chavaux (MTR) | 880,881,882,883,884,885 8
+   checkbox | Vincennes · Château (VIN) | 880,881,882,883,884,885 8
+   checkbox | Choisir ACH-MTR-2027-000087 | 880,881,882,883,884,885 8
+   checkbox | Choisir ACH-PAR-2027-000085 | 880,881,882,883,884,885 7
+   checkbox | Choisir ACH-VIN-2027-000083 | 880,881,882,883,884,885 8
+   checkbox | Choisir LOY-11-MTR | 880,881,882,883,884,885 8
+   checkbox | Choisir LOY-11-PAR | 880,881,882,883,884,885 7
+   checkbox | Choisir LOY-11-VIN | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007736 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007737 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007738 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007739 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007740 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007741 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007742 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007743 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007744 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007745 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007746 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-MTR-2027-007747 | 880,881,882,883,884,885 8
+   checkbox | Choisir TK-PAR-2027-008929 | 880,881,882,883,884,885 7
+   checkbox | Choisir TK-PAR-2027-008930 | 880,881,882,883,884,885 7
+   checkbox | Choisir TK-PAR-2027-008931 | 880,881,882,883,884,885 7
+   checkbox | Choisir TK-PAR-2027-008932 | 880,881,882,883,884,885 7
+   checkbox | Choisir TK-PAR-2027-008933 | 880,881,882,883,884,885 7
+   checkbox | Choisir TK-PAR-2027-008934 | 880,881,882,883,884,885 7
+   checkbox | Choisir TK-PAR-2027-008935 | 880,881,882,883,884,885 7
+   radio | PDF (ZIP) | 880,881,882,883,884,885 12
+   radio | Récapitulatif (CSV) | 880,881,882,883,884,885 12
+   checkbox | Fiches de stockchaque fiche de comptage et de casse validée de la période, en PDF avec ses pièces jointes | 881 1
+   checkbox | Relevé des encaissements | 882,883,884,885,888,889 7
+   checkbox | Choisir ACH-MTR-2027-000079 | 882 1
+   checkbox | Joindre les pièces originales des fournisseursLes PDF et photos des factures reçues, rangés par fournisseur. Réservé au propriétaire de la société. | 882,883 2
+   checkbox | Factures reçues par la plateforme (fichiers) | 884 1
+   checkbox | Factures émises : fichiers convertis et rapports de validation | 884 1
+   checkbox | Périodes d’e-reporting et leurs accusés | 884 1
+   checkbox | Choisir TR-005569900-20271120-T1 | 884 1
+   checkbox | Choisir FAC-MTR-2027-000394 | 884 1
+   checkbox | Choisir DM-2027-118452 | 884 1
+   checkbox | Atelier Lemoine · Lyon 3e (ATL) | 886 1
+   checkbox | Choisir FAC-ATL-2027-000041 | 886 1
+   checkbox | Choisir TK-ATL-2027-000112 | 886 1
+   checkbox | Choisir TK-ATL-2027-000113 | 886 1
+   checkbox | Choisir TK-ATL-2027-000114 | 886 1
+   checkbox | Choisir TK-ATL-2027-000115 | 886 1
+   checkbox | Choisir TK-ATL-2027-000116 | 886 1
+   checkbox | Choisir TK-ATL-2027-000117 | 886 1
+   checkbox | Choisir TK-ATL-2027-000118 | 886 1
+   checkbox | Choisir ACH-ATL-2027-000031 | 886 1
+   checkbox | Choisir FAC-ATL-2027-000042 | 886 1
+   checkbox | Choisir ACH-ATL-2027-000032 | 886 1
+   checkbox | Choisir FAC-ATL-2027-000043 | 886 1
+   checkbox | Choisir AV-ATL-2027-000004 | 886 1
+   checkbox | Choisir AVF-ATL-2027-000002 | 886 1
+   checkbox | Choisir TK-ATL-2027-000119 | 886 1
+   checkbox | Choisir TK-ATL-2027-000120 | 886 1
+   checkbox | Choisir TK-ATL-2027-000121 | 886 1
+   checkbox | Choisir TK-ATL-2027-000122 | 886 1
+   checkbox | Choisir TK-ATL-2027-000123 | 886 1
+   checkbox | Choisir FAC-ATL-2027-000044 | 886 1
+   checkbox | Choisir ACH-ATL-2027-000033 | 886 1
+   checkbox | Choisir CHG-2027-00018 | 886 1
+   checkbox | Choisir FAC-ATL-2027-000045 | 886 1
+   checkbox | Atelier Colin · Tours (TOU) | 887 1
+   checkbox | Choisir FAC-TOU-2027-000212 | 887 1
+   checkbox | Choisir ACH-TOU-2027-000141 | 887 1
+   checkbox | Choisir FAC-TOU-2027-000213 | 887 1
+   checkbox | Choisir LOY-11-TOU | 887 1
+   checkbox | Choisir FAC-TOU-2027-000214 | 887 1
+   checkbox | Choisir ACH-TOU-2027-000142 | 887 1
+   checkbox | Atelier Rey (REY) | 888 1
+   checkbox | Choisir LOY-11-REY | 888 1
+   checkbox | Choisir ACH-REY-2027-000009 | 888 1
+   checkbox | Choisir FAC-REY-2027-000031 | 888 1
+   checkbox | Choisir FAC-REY-2027-000032 | 888 1
+   checkbox | Choisir FAC-REY-2027-000033 | 888 1
+   checkbox | Choisir AV-REY-2027-000002 | 888 1
+   checkbox | Choisir ACH-REY-2027-000010 | 888 1
+   checkbox | Choisir FAC-REY-2027-000034 | 888 1
+   checkbox | Studio Marchal (STU) | 890 1
+   checkbox | Choisir FAC-STU-2027-000029 | 890 1
+   checkbox | Choisir CHG-2027-00012 | 890 1
+   checkbox | Choisir FAC-STU-2027-000030 | 890 1
+   checkbox | Choisir TZ-STU-2027-000019 | 890 1
+   checkbox | Choisir CHG-2027-00013 | 890 1
+   checkbox | Choisir TK-VIN-2027-005201 | 891 1
+   checkbox | Choisir TK-VIN-2027-005202 | 891 1
+   checkbox | Choisir TK-VIN-2027-005203 | 891 1
+   checkbox | Choisir TK-VIN-2027-005204 | 891 1
+   checkbox | Choisir TK-VIN-2027-005205 | 891 1
+   checkbox | Choisir TK-VIN-2027-005206 | 891 1
+   checkbox | Choisir TK-VIN-2027-005207 | 891 1
+   checkbox | Choisir TK-VIN-2027-005208 | 891 1
+   checkbox | Choisir TK-VIN-2027-005209 | 891 1
+## societe/abonnement 26
+   checkbox | J’accepte les conditions générales d’utilisation de PILIQI, version du 03/12/2027. | 920,921,925 3
+   select | Établissement | 924 1
+   checkbox | Comparer avec l’année précédente | 924 1
+   select | Ajouter un graphique | 924 1
+   select | Type du graphique | 924 1
+   checkbox | Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne. | 950,1082,1083,200,1084 5
+   checkbox | TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées. | 950,1082,1083,200,1084 5
+   checkbox | Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.Ajoutée avec « TVA en temps réel » ou « Comptabilité », el | 950 1
+   checkbox | Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits. | 950,1082,1083,200,1084 5
+   checkbox | Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir. | 950,1082,1083,200,1084 5
+   checkbox | Stockage · 5,00 € HTLa place des documents déposés sans limite. | 950,1082,1083,200,1084 5
+   checkbox | Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC. | 950,1082,1083,200,1084 5
+   checkbox | Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI. | 950,1082,1083,200,1084 5
+   checkbox | Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques. | 1082,1083,200,1084 4
+   radio | Chaque mois | 1082,1083,200,1084 4
+   radio | À l’année, 15 % de moins | 1082,1083,200,1084 4
+   checkbox | J’accepte les conditions générales de l’abonnement. | 1082,1083,200,1084 4
+   radio | Prélèvement SEPAVous signez un mandat sur la page de Prestataire d’encaissement (fictif). Chaque facture vous est envoyée le 1er et prélevée le 15. | 953,954,955 3
+   radio | CarteVotre carte s’enregistre sur la page de Prestataire d’encaissement (fictif) ; PILIQI n’en garde que les quatre derniers chiffres. | 953,954,955 3
+   radio | Par carte ou par prélèvementVous réglez sur la page de Prestataire d’encaissement (fictif) ; la facture se met à jour dès que le prestataire confirme. | 957 1
+   radio | Payer par virementVous virez le montant à l’éditeur en indiquant la référence de la facture. | 957 1
+   radio | À la fin de l’année payée, le 05/02/2028 au soirProposée d’office. | 960 1
+   radio | Plus tôt, au jour de votre choix : 31/12/2027Aujourd’hui ou plus tard ; les jours qui restent ne sont pas remboursés. | 960 1
+   text | Retapez le nom de la société | 960,961,962,963,964 5
+   radio | Aujourd’hui, 03/12/2027Les jours comptés s’arrêtent ce soir. | 961,962,963,964 4
+   radio | À une autre date : 31/12/2027Vous pourrez annuler la résiliation jusqu’à cette date. | 961,962,963,964 4
+## societe/fonctions-et-options 28
+   checkbox | Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne. | 984,986,987,993 4
+   checkbox | TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.Cochée à l’instant : 8,00 € de plus par mois. | 984 1
+   checkbox | Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.Ajoutée avec « TVA en temps réel » ou « Comptabilité », el | 984,986,987,993 4
+   checkbox | Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits. | 984,986,987,993 4
+   checkbox | Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir. | 984,987,993 3
+   checkbox | Stockage · 5,00 € HTLa place des documents déposés sans limite.5,00 € de plus par mois. | 984,985,993 3
+   checkbox | Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.15,00 € de plus par mois. | 984,993 2
+   checkbox | Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.15,00 € de plus par mois. | 984,985 2
+   checkbox | Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.8,00 € de plus par mois. | 985 1
+   checkbox | TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées.8,00 € de plus par mois ; « Charges » s’ajoute avec elle, à s | 985 1
+   checkbox | Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.8,00 € de plus par mois. | 985 1
+   checkbox | Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.5,00 € de plus par mois. | 985 1
+   checkbox | Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.5,00 € de plus par mois. | 985 1
+   checkbox | Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.Au régime micro, la loi vous en dispense : vos livres du micro-entrepreneu | 985 1
+   checkbox | TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées. | 986,987,993 3
+   checkbox | Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.2,00 € de plus par mois ; cochée : 79,00 € HT, plafond atteint. | 986 1
+   checkbox | Stockage · 5,00 € HTLa place des documents déposés sans limite. | 986,987 2
+   checkbox | Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC. | 986,987 2
+   checkbox | Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI. | 986,987 2
+   checkbox | Devis en ligneDans votre forfait propre. Envoi par e-mail, lien, acceptation et signature en ligne. | 988 1
+   checkbox | TVA en temps réelDans votre forfait propre. La page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes préparées. | 988 1
+   checkbox | ChargesDans votre forfait propre. Chaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités kilométriques.Ajoutée avec « TVA en temps réel » ou « Com | 988 1
+   checkbox | Chiffres clésDans votre forfait propre. Chiffres clés, graphiques, marge brute et meilleurs produits. | 988 1
+   checkbox | TrésorerieDans votre forfait propre. Banque, espèces, factures à encaisser, échéances et semaines à venir. | 988 1
+   checkbox | Stockage · 5,00 € HTLa place des documents déposés sans limite.5,00 € de plus par mois, sous le plafond de votre forfait propre. | 988 1
+   checkbox | Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.15,00 € de plus par mois, sous le plafond de votre forfait propre. | 988 1
+   checkbox | Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.15,00 € de plus par mois, sous le plafond de votre forfait propre. | 988 1
+   checkbox | Votre comptable · 15,00 € HTLe lien avec votre cabinet d’expertise comptable dans PILIQI.Ajoutée en enregistrant : 15,00 € de plus par mois. | 993 1
+## societe/donnees-personnelles 17
+   radio | Garder jusqu’aux délais légaux (choix par défaut) · chaque donnée reste jusqu’au terme que la loi lui donne : documents et comptabilité dix ans, pièces de paie dix ans, i | 1009,1040,1041,1042,1053 5
+   radio | Effacer maintenant · votre instruction écrite : toutes les données de votre activité s’effacent aussitôt ; il ne reste que la ligne de la société et de ses établissements | 1009,1040,1041,1042,1053 5
+   checkbox | Choisir cette fiche | 1016,1019,1020,1025,1026,1027 13
+   checkbox | Fiche client · Camille Roux · Montreuil · Croix-de-Chavaux · 6 documents | 1025,1026,1027,1029 4
+   checkbox | Fiche client · Camille Roux · Paris 11e · Oberkampf · 2 documents | 1025,1026,1027,1029 4
+   radio | Exactitude contestée | 1028 1
+   radio | Traitement illicite dont la personne refuse l’effacement | 1028 1
+   radio | Données gardées pour un droit en justice de la personne | 1028 1
+   radio | Opposition en cours d’examen | 1028 1
+   checkbox | Fiche client · Camille Roux · Montreuil · Croix-de-Chavaux | 1032 1
+   checkbox | Fiche client · Camille Roux · Paris 11e · Oberkampf | 1032 1
+   checkbox | Accès | 1043,1044,1045,1046,1047,1048 6
+   checkbox | Rectification | 1043,1044,1045,1046,1047,1048 6
+   checkbox | Effacement | 1043,1044,1045,1046,1047,1048 6
+   checkbox | Limitation | 1043,1044,1045,1046,1047,1048 6
+   checkbox | Opposition | 1043,1044,1045,1046,1047,1048 6
+   checkbox | Portabilité | 1043,1044,1045,1046,1047,1048 6
+## societe/journal-d-audit 4
+   select | Catégorie | 1054,1055,1056,1057,1058,1059 12
+   select | Établissement | 1054,1055,1056,1057,1058,1059 12
+   select | Origine | 1054,1055,1056,1057,1058,1059 12
+   select | Exports de mon expert-comptable | 1057 1
+## societe/assistance 0
+## commun/aide-du-logiciel 0

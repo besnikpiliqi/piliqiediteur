@@ -1,0 +1,5692 @@
+{
+ "groupe": "autres",
+ "parties": [
+  {
+   "id": "acces/inscription",
+   "titre": "Inscription d’une société",
+   "espace": "acces",
+   "boutons": [
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "page publique",
+     "comptes": "visiteur (site public, page de connexion)"
+    },
+    {
+     "libelle": "Lien d’inscription reçu par e-mail (/inscription/{jeton})",
+     "sorte": "page hors menu",
+     "comptes": "futur propriétaire"
+    },
+    {
+     "libelle": "Inscription close (page seule d’un compte d’une inscription close)",
+     "sorte": "page hors menu",
+     "comptes": "propriétaire d’une inscription close"
+    },
+    {
+     "libelle": "Votre essai gratuit est terminé (page seule d’un compte d’une société dont l’essai est fini sans abonnement)",
+     "sorte": "page hors menu",
+     "comptes": "chaque compte de la société ; « S’abonner » et « Quitter PILIQI » au propriétaire seul"
+    }
+   ],
+   "vient_de": [
+    "acces/inscription",
+    "acces/connexion",
+    "commun/ecrans-et-gestes"
+   ],
+   "description": "Demande du lien (SIREN, type d’activité, adresse et mot de passe du propriétaire, deux cases des conditions générales et de la politique de confidentialité, anti-robot), refus d’après le répertoire Sirene, lien valable 24 heures, page du lien (établissements, NIC, vente, confirmation, courriers), « Commencer l’essai gratuit », qui crée la société et son propriétaire sans courrier ni moyen de paiement, accusé de réception, essai gratuit de quatorze jours, ses e-mails, l’espace bloqué à sa fin, « Quitter PILIQI », clôture de l’inscription et page « Inscription close » avec son menu du compte. Tables : demandes_inscription ; le courrier et son premier code partent au paiement de l’abonnement (societe/abonnement) ou à « Demander le courrier » d’un cabinet (cabinet/verification) ; crée societes, etablissements, users du propriétaire. Les règles des conditions générales (comptes-et-equipe.md:21-25) sont dans commun/conditions-generales ; leurs versions et leurs acceptations n’ont pas encore de table dans cahier/2 (remarques, « Points ouverts — acces/inscription »). L’inscription par le lien d’invitation d’un cabinet (comptes-et-equipe.md:30) est dans societe/cabinet-comptable, qui a ses écrans N13.5 ; la saisie du code du courrier (K1–K6) est dans societe/verification. E-mails : EM01 (lien), EM02 (accusé), EM07 (clôture), et ceux de l’essai (trois jours avant sa fin, le jour où l’espace se bloque, sept jours avant la clôture).",
+   "paths": [
+    "app/Domain/Tenancy/**/*Inscription*",
+    "app/Integrations/Sirene/**",
+    "routes/web.php",
+    "tests/Feature/Inscription/**",
+    "tests/Browser/Inscription/**",
+    "**/*{Inscription,DemandeInscription,ConditionsGenerales,TypeActivite,Sirene}*",
+    "**/*{Inscription,DemandeInscription,ConditionsGenerales,TypeActivite,Sirene}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/conditions-generales",
+    "commun/verification-par-courrier",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L09",
+    "L46",
+    "L48",
+    "L04"
+   ],
+   "meres_en_renvoi": [
+    "comptes-et-equipe.md:16"
+   ]
+  },
+  {
+   "id": "acces/connexion",
+   "titre": "Connexion, double authentification et accès perdu",
+   "espace": "acces",
+   "boutons": [
+    {
+     "libelle": "Se connecter",
+     "sorte": "page publique",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Mot de passe oublié",
+     "sorte": "page hors menu",
+     "comptes": "propriétaire, expert-comptable déclaré"
+    },
+    {
+     "libelle": "Double authentification à la connexion (code, code de secours, appareil de confiance, mise en service exigée)",
+     "sorte": "étape",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Premier mot de passe et nouveau mot de passe imposé",
+     "sorte": "étape",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Les conditions générales changent",
+     "sorte": "étape",
+     "comptes": "propriétaire"
+    },
+    {
+     "libelle": "Confirmez avec la double authentification (geste sensible)",
+     "sorte": "étape",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Déconnexion (menu du compte des trois espaces)",
+     "sorte": "entrée de menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    }
+   ],
+   "vient_de": [
+    "acces/connexion",
+    "acces/profil"
+   ],
+   "description": "Identifiant de 8 chiffres, connexion (adresse ou identifiant), essais manqués, sessions et leur durée, « Rester connecté », écrans de la double authentification à la connexion (code, code de secours, mise en service à la première connexion, rappel du secret professionnel d’un membre du cabinet, code redemandé pour un geste sensible), premier mot de passe, mot de passe oublié, accès perdu et redonné, alertes de sécurité (e-mails EM04, EM05, EM08 à EM10e), nouvelle version des conditions générales acceptée à la connexion (C6), fin de session (C1). Tables : doubles_authentifications, codes_de_secours, identifiants (et les colonnes de connexion de users) ; elle décrit aussi les tables de Laravel sessions et password_reset_tokens, rangées dans « tables_techniques ». Les règles de la double authentification (connexion-et-securite.md:33-47) sont dans commun/double-authentification, celles des conditions générales dans commun/conditions-generales ; la connexion des opérateurs de l’éditeur est dans editeur/connexion, la récupération de l’accès du propriétaire dans editeur/recuperations.",
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Models/User.php",
+    "app/Filament/App/Pages/Auth/**",
+    "app/Http/Controllers/Auth/**",
+    "tests/Feature/Connexion/**",
+    "tests/Browser/Connexion/**",
+    "**/*{Connexion,MotDePasse,Identifiant,Session,Authentification,Secours,Appareil,AlerteSecurite}*",
+    "**/*{Connexion,MotDePasse,Identifiant,Session,Authentification,Secours,Appareil,AlerteSecurite}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/double-authentification",
+    "commun/conditions-generales",
+    "commun/verification-par-courrier",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L07",
+    "L04",
+    "L08",
+    "L87"
+   ]
+  },
+  {
+   "id": "acces/profil",
+   "titre": "Votre profil",
+   "espace": "acces",
+   "boutons": [
+    {
+     "libelle": "Votre profil",
+     "sorte": "entrée de menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet (menu du compte)"
+    },
+    {
+     "libelle": "Vos appareils et connexions",
+     "sorte": "sous-menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "sous-menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    }
+   ],
+   "vient_de": [
+    "acces/profil"
+   ],
+   "description": "Nom, adresse e-mail (confirmation de la nouvelle adresse, e-mails EM03 et EM03b) et mot de passe, gestion de la double authentification depuis le profil (P5 à P8, P13, P14, fenêtres N2 : mise en service, changement d’application, nouveaux codes de secours, désactivation, dont les règles sont dans commun/double-authentification), postes reconnus en lecture, appareils et connexions, « Télécharger mes données » du compte. « Mes véhicules » et la page « Postes reconnus » sont dans d’autres parties (parties_d_autres_espaces) ; le profil d’un opérateur de l’éditeur est dans editeur/profil.",
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Models/User.php",
+    "app/Filament/App/Pages/Auth/**",
+    "tests/Feature/Profil/**",
+    "tests/Browser/Profil/**",
+    "**/*{Profil,NouvelleAdresse,AppareilsEtConnexions,TelechargerMesDonnees}*",
+    "**/*{Profil,NouvelleAdresse,AppareilsEtConnexions,TelechargerMesDonnees}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/double-authentification",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L07",
+    "L80"
+   ]
+  },
+  {
+   "id": "editeur/tableau-de-bord",
+   "titre": "Tableau de bord de l’éditeur",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Tableau de bord",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "editeur/tableau-de-bord"
+   ],
+   "description": "Page d’arrivée de l’espace de l’éditeur : ce qui attend (gestes à approuver, procédures, récupérations, ouvertures demandées, alertes), vue selon le rôle (N25.2). Aucune table à elle : elle lit les tables des autres parties de l’éditeur, par la lecture permise de administration-de-l-editeur.md:91 ; les règles de tout l’espace (l. 14, 18, 75, et la loi S167, lois-a-relire.md:185, 187) sont dans commun/espace-de-l-editeur.",
+   "paths": [
+    "app/Filament/Editeur/Pages/TableauDeBord*",
+    "tests/Feature/Editeur/TableauDeBord*",
+    "tests/Browser/Editeur/TableauDeBord*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84"
+   ]
+  },
+  {
+   "id": "editeur/societes",
+   "titre": "Sociétés, fiche d’une société et suspension par l’éditeur",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Sociétés",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    },
+    {
+     "libelle": "Fiche d’une société (Établissements, Comptes, Abonnement, Ouvertures, Procédures, Vérification)",
+     "sorte": "sous-menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    },
+    {
+     "libelle": "Suspendre ou lever une suspension (société ou établissement)",
+     "sorte": "page hors menu",
+     "comptes": "administrateur de l’éditeur, opérateur (geste à deux)"
+    },
+    {
+     "libelle": "Écrire une formule propre à une société",
+     "sorte": "page hors menu",
+     "comptes": "administrateur de l’éditeur, opérateur (geste à deux)"
+    }
+   ],
+   "vient_de": [
+    "editeur/societes"
+   ],
+   "description": "Recherche des sociétés (SIREN, SIRET, dénomination, adresse du propriétaire), fiche d’une société, de ses établissements, de ses comptes et de son abonnement (N25.4, N25.21) sans donnée d’activité, mise en demeure, suspension et levée par l’éditeur (e-mails EM25.8 et EM25.9), formule propre à une société. Table : suspensions_societe ; lectures permises des lignes 87-88. Ce que montre la fiche hors d’une ouverture est dans commun/ouvertures-de-l-editeur (l. 46), ce qu’elle montre de l’abonnement dans commun/espace-de-l-editeur (l. 97) ; les formulaires des procédures ouverts depuis la fiche sont dans editeur/a-traiter. Forfait propre d’une société, fixé dans sa fiche : tarifs_propres (administration-de-l-editeur.md:32).",
+   "paths": [
+    "app/Filament/Editeur/Resources/Societe*/**",
+    "tests/Feature/Editeur/Societes/**",
+    "tests/Browser/Editeur/Societes/**",
+    "**/*{SuspensionSociete,SuspensionEtablissement,MiseEnDemeure,FormulePropre,InterventionDeLEditeur}*",
+    "**/*{SuspensionSociete,SuspensionEtablissement,MiseEnDemeure,FormulePropre,InterventionDeLEditeur}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/demandes-repetees",
+    "commun/conservation",
+    "commun/ouvertures-de-l-editeur",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84",
+    "L83"
+   ]
+  },
+  {
+   "id": "editeur/a-traiter",
+   "titre": "À traiter : gestes à deux et procédures de l’éditeur",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "À traiter",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    },
+    {
+     "libelle": "Les procédures de l’éditeur (chaque formulaire de procédure)",
+     "sorte": "sous-menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    },
+    {
+     "libelle": "Geste à deux : préparer, approuver, refuser",
+     "sorte": "page hors menu",
+     "comptes": "administrateur de l’éditeur, opérateur, compte limité à l’approbation"
+    }
+   ],
+   "vient_de": [
+    "editeur/a-traiter",
+    "editeur/societes"
+   ],
+   "description": "File « À traiter », gestes à deux personnes (liste, préparation, approbation, refus, échéance de 24 heures), procédures à l’écran reprises des commandes editeur:* (clôture d’une inscription, pièces, courriers, révocation, SIREN, SIRET, Ordre, fin d’exercice, cession, ticket Z, territoire, référentiel) et leurs modèles (N25.6, N25.8, e-mails EM25.10). Tables : gestes_a_deux, changements_fin_exercice ; ses jetons dans actions_traitees_editeur, table de tous de commun/demandes-repetees. Les règles des gestes à deux (l. 30-35) et des procédures à l’écran (l. 61-66), qui valent pour plusieurs parties, sont dans commun/espace-de-l-editeur ; la partie tient la lecture permise de la l. 89.",
+   "paths": [
+    "app/Filament/Editeur/Pages/ATraiter*",
+    "app/Console/Commands/Editeur/**",
+    "tests/Feature/Editeur/Procedures/**",
+    "tests/Browser/Editeur/Procedures/**",
+    "**/*{GesteADeux,ProcedureEditeur,ProcedureDeLEditeur,ModeleProcedure}*",
+    "**/*{GesteADeux,ProcedureEditeur,ProcedureDeLEditeur,ModeleProcedure}*/**",
+    "app/Domain/Tenancy/**/ChangementFinExercice*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/demandes-repetees",
+    "commun/conservation",
+    "commun/calcul-des-ventes",
+    "commun/ouvertures-de-l-editeur",
+    "commun/verification-par-courrier",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/commission-du-paiement-en-ligne"
+   ],
+   "lots": [
+    "L84",
+    "L107",
+    "L26"
+   ]
+  },
+  {
+   "id": "editeur/recuperations",
+   "titre": "Récupération de l’accès du propriétaire et transfert forcé",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Récupérations",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    },
+    {
+     "libelle": "Plus de code : les étapes de la récupération (côté propriétaire)",
+     "sorte": "page hors menu",
+     "comptes": "propriétaire"
+    },
+    {
+     "libelle": "Je m’oppose : page d’opposition à une récupération ou à un transfert (e-mail, « À faire » et cloche de la société ; « À faire » de l’accueil du cabinet)",
+     "sorte": "page hors menu",
+     "comptes": "propriétaire et administrateurs de tous les établissements de la société ; propriétaire du cabinet, pour la société de son cabinet (« À faire » de l’accueil du cabinet) ; pendant les sept jours de la procédure, connecté, double authentification redemandée"
+    }
+   ],
+   "vient_de": [
+    "editeur/recuperations"
+   ],
+   "description": "Demande reçue depuis « Aide et contact » (le formulaire public E25.5 est dans site-public/aide-et-contact, qui l’écrit par l’action de cette partie), pièces, courrier recommandé et son code, opposition de sept jours et sa page « Je m’oppose » (N25.20, vue de la société et vue du propriétaire du cabinet, arrêtée, terminée), ouverte par l’e-mail, l’« À faire » et la cloche de la société et par l’« À faire » de l’accueil du cabinet, double authentification redemandée, décision à deux, récupération ou transfert forcé par invitation, e-mails EM25 à EM25.7. Tables : demandes_recuperation, pieces_demande_recuperation, recuperations_propriete.",
+   "paths": [
+    "app/Filament/Editeur/Resources/Recuperation*/**",
+    "tests/Feature/Editeur/Recuperations/**",
+    "tests/Browser/Editeur/Recuperations/**",
+    "**/*{DemandeRecuperation,RecuperationPropriete,PieceDemandeRecuperation,Opposition}*",
+    "**/*{DemandeRecuperation,RecuperationPropriete,PieceDemandeRecuperation,Opposition}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/demandes-repetees",
+    "commun/conservation",
+    "commun/double-authentification",
+    "commun/verification-par-courrier",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84"
+   ]
+  },
+  {
+   "id": "editeur/ouvertures",
+   "titre": "Ouvertures : accès de l’éditeur aux données d’une société",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Ouvertures",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    },
+    {
+     "libelle": "Lecture dans le cadre rouge",
+     "sorte": "page hors menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "editeur/ouvertures"
+   ],
+   "description": "Ouverture demandée par le propriétaire, pour un incident ou une réquisition, prise, lecture seule dans le cadre rouge, pages jamais lues, fin, réquisition cachée ; e-mails EM25.1 à EM25.3. Tables : ouvertures_editeur, lectures_ouverture. Ses règles (administration-de-l-editeur.md:40-46 et 90) sont dans commun/ouvertures-de-l-editeur, que lisent aussi editeur/societes, editeur/a-traiter , la page « Assistance de PILIQI » de la société (societe/assistance) et les cinq pages de la société lues dans le cadre rouge (societe/identite, societe/parametres-fiscaux, societe/charges, societe/tva, societe/tenue-de-l-exercice).",
+   "paths": [
+    "app/Filament/Editeur/Resources/Ouverture*/**",
+    "tests/Feature/Editeur/Ouvertures/**",
+    "tests/Browser/Editeur/Ouvertures/**",
+    "**/*{OuvertureEditeur,LectureOuverture,CadreRouge}*",
+    "**/*{OuvertureEditeur,LectureOuverture,CadreRouge}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/ouvertures-de-l-editeur",
+    "commun/isolation-espace-de-la-societe",
+    "commun/demandes-repetees",
+    "commun/conservation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84"
+   ]
+  },
+  {
+   "id": "editeur/abonnements",
+   "titre": "Abonnements et factures de PILIQI",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Abonnements",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "editeur/abonnements"
+   ],
+   "description": "Vue du mois des abonnements, factures et avoirs de PILIQI (« Factures de PILIQI », N25.16), virement reçu noté. Tables : factures_editeur, lignes_facture_editeur, paiements_factures_editeur, series_factures_editeur, relances_factures_editeur (le reste des abonnements est dans les parties de la société). Qui lit ces factures : administration-de-l-editeur.md:97, dans commun/espace-de-l-editeur ; le prestataire d’encaissement de l’éditeur reste ouvert (Q24.4). Prix datés de la carte : tarifs_abonnement et tarifs_fonctions, tables du site où seul l’éditeur ajoute un prix daté (tables-de-la-base.md:226).",
+   "paths": [
+    "app/Domain/Editeur/Facturation/**",
+    "app/Filament/Editeur/Resources/FactureEditeur*/**",
+    "tests/Feature/Editeur/Abonnements/**",
+    "tests/Browser/Editeur/Abonnements/**",
+    "**/*{FactureEditeur,FacturesEditeur,AvoirEditeur,VirementRecu}*",
+    "**/*{FactureEditeur,FacturesEditeur,AvoirEditeur,VirementRecu}*/**",
+    "app/Domain/Abonnements/**/Tarif*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/demandes-repetees",
+    "commun/conservation",
+    "commun/calcul-des-ventes",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/commission-du-paiement-en-ligne"
+   ],
+   "lots": [
+    "L83",
+    "L84"
+   ]
+  },
+  {
+   "id": "editeur/attestations",
+   "titre": "Attestations de l’éditeur",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Attestations",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "editeur/attestations"
+   ],
+   "description": "Attestation par établissement et par version majeure, modèle signé par le représentant légal, copie redonnée (N25.15). Tables : attestations_editeur, modeles_attestation_editeur.",
+   "paths": [
+    "app/Filament/Editeur/Resources/Attestation*/**",
+    "tests/Feature/Editeur/Attestations/**",
+    "tests/Browser/Editeur/Attestations/**",
+    "**/*{AttestationEditeur,ModeleAttestation}*",
+    "**/*{AttestationEditeur,ModeleAttestation}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/conservation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84"
+   ]
+  },
+  {
+   "id": "editeur/violations-et-demandes",
+   "titre": "Violations et demandes transmises",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Violations et demandes",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "editeur/violations-et-demandes",
+    "editeur/societes"
+   ],
+   "description": "Registre des violations de l’éditeur, fiche d’une violation, demandes des personnes transmises à une société, avec le formulaire de la procédure « Transmettre une demande d’une personne » (N25.8 et N25.17, même geste). Table : violations_editeur. La demande transmise s’écrit dans demandes_personnes, table de societe/donnees-personnelles, par l’action de cette partie-là. Les règles du registre et de la transmission (administration-de-l-editeur.md:65-66) sont dans commun/espace-de-l-editeur, avec leur ligne mère « Procédures à l’écran » ; la partie tient la l. 98.",
+   "paths": [
+    "app/Filament/Editeur/Resources/Violation*/**",
+    "app/Domain/Rgpd/**",
+    "tests/Feature/Editeur/Violations/**",
+    "tests/Browser/Editeur/Violations/**",
+    "**/*{ViolationEditeur,DemandePersonne,Violation}*",
+    "**/*{ViolationEditeur,DemandePersonne,Violation}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L80",
+    "L84",
+    "L82"
+   ]
+  },
+  {
+   "id": "editeur/journal-de-l-editeur",
+   "titre": "Journal de l’éditeur",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Journal de l’éditeur",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "editeur/journal-de-l-editeur"
+   ],
+   "description": "Journal chaîné de chaque acte, durées de conservation, vérification de chaque nuit (N25.12). Tables : journal_editeur, tetes_journal_editeur. Les tables du site et les tâches de la nuit de l’éditeur (l. 92, 94) sont dans commun/espace-de-l-editeur.",
+   "paths": [
+    "app/Filament/Editeur/Pages/Journal*",
+    "tests/Feature/Editeur/Journal/**",
+    "tests/Browser/Editeur/Journal/**",
+    "**/*{JournalEditeur,TeteJournalEditeur,TetesJournalEditeur}*",
+    "**/*{JournalEditeur,TeteJournalEditeur,TetesJournalEditeur}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/conservation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84"
+   ]
+  },
+  {
+   "id": "editeur/operateurs",
+   "titre": "Opérateurs de l’éditeur",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Opérateurs",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur"
+    }
+   ],
+   "vient_de": [
+    "editeur/operateurs"
+   ],
+   "description": "Comptes d’opérateurs et leurs rôles, invitation de 24 heures (e-mail EM25.12), changement de rôle, désactivation, revue trimestrielle, second facteur perdu, adresses IP autorisées, trop de gestes graves (N25.14). Table : operateurs_editeur. Les règles des opérateurs (bloc administration-de-l-editeur.md:20-29) et de la sécurité de l’espace (l. 72-73) sont dans commun/espace-de-l-editeur ; la connexion et la session de l’opérateur sont dans editeur/connexion, son profil dans editeur/profil.",
+   "paths": [
+    "app/Filament/Editeur/Resources/Operateur*/**",
+    "config/editeur.php",
+    "tests/Feature/Editeur/Operateurs/**",
+    "tests/Browser/Editeur/Operateurs/**",
+    "**/*{OperateurEditeur,RegistreDesOperateurs,AdresseIp,RevueDesComptes}*",
+    "**/*{OperateurEditeur,RegistreDesOperateurs,AdresseIp,RevueDesComptes}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/demandes-repetees",
+    "commun/conservation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84",
+    "L87"
+   ]
+  },
+  {
+   "id": "editeur/connexion",
+   "titre": "Connexion de l’opérateur",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Connexion de l’opérateur (sous-domaine de l’éditeur)",
+     "sorte": "page hors menu",
+     "comptes": "administrateur de l’éditeur, opérateur, compte limité à l’approbation"
+    },
+    {
+     "libelle": "Déconnexion (menu du compte de l’opérateur)",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "editeur/operateurs",
+    "acces/connexion",
+    "commun/ecrans-et-gestes"
+   ],
+   "description": "Connexion par identifiant, mot de passe et code de l’application ou clé de sécurité, première connexion depuis l’invitation (engagement et avis de journalisation), échec, compte suspendu, mot de passe à changer, trop d’essais, session expirée (N25.1), déconnexion (F26.21). Tables : sessions_editeur, cles_securite_editeur. Ses règles (administration-de-l-editeur.md:21, 23-26) sont dans commun/espace-de-l-editeur, avec le bloc « Opérateurs ».",
+   "paths": [
+    "app/Filament/Editeur/Pages/Auth/**",
+    "config/auth.php",
+    "tests/Feature/Editeur/Connexion/**",
+    "tests/Browser/Editeur/Connexion/**",
+    "**/*{SessionEditeur,CleSecuriteEditeur,ConnexionEditeur}*",
+    "**/*{SessionEditeur,CleSecuriteEditeur,ConnexionEditeur}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/demandes-repetees",
+    "commun/conservation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84",
+    "L87"
+   ]
+  },
+  {
+   "id": "editeur/profil",
+   "titre": "Votre profil (opérateur de l’éditeur)",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Votre profil (menu du compte de l’opérateur)",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "editeur/operateurs",
+    "acces/profil"
+   ],
+   "description": "Le profil du compte connecté d’un opérateur ou d’un administrateur de l’éditeur (N26.21-profil), sous l’en-tête et le menu de l’espace de l’éditeur. Aucune table à elle : il lit operateurs_editeur (editeur/operateurs) et cles_securite_editeur (editeur/connexion) ; ses règles sont dans commun/espace-de-l-editeur.",
+   "paths": [
+    "app/Filament/Editeur/Pages/Profil*",
+    "tests/Feature/Editeur/Profil*",
+    "tests/Browser/Editeur/Profil*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/conservation",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84"
+   ]
+  },
+  {
+   "id": "editeur/journaux-du-systeme",
+   "titre": "Journaux du système",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Journaux du système",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur"
+    }
+   ],
+   "vient_de": [
+    "editeur/journaux-et-statistiques",
+    "editeur/tableau-de-bord"
+   ],
+   "description": "Journaux du système, sans donnée personnelle, effacés un an après leur écriture ; page refusée à un opérateur simple (N25.13). Table : journaux_systeme. Ses règles (bloc « Statistiques et journaux du système », administration-de-l-editeur.md:68-71) sont dans commun/espace-de-l-editeur.",
+   "paths": [
+    "app/Filament/Editeur/Pages/JournauxDuSysteme*",
+    "tests/Feature/Editeur/JournauxDuSysteme*",
+    "tests/Browser/Editeur/JournauxDuSysteme*",
+    "**/*{JournalSysteme,JournauxSysteme,JournauxDuSysteme}*",
+    "**/*{JournalSysteme,JournauxSysteme,JournauxDuSysteme}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/conservation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84"
+   ]
+  },
+  {
+   "id": "editeur/statistiques",
+   "titre": "Statistiques de l’éditeur",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Statistiques",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur"
+    }
+   ],
+   "vient_de": [
+    "editeur/journaux-et-statistiques",
+    "editeur/tableau-de-bord"
+   ],
+   "description": "Nombres des jours affichés, lus sur totaux_ventes_jour et l’index des états, jamais par société ni un montant, « moins de 10 » sous 10 ; page refusée à un opérateur simple (N25.18). Tient la lecture permise de la l. 93 ; le bloc « Statistiques et journaux du système » (l. 68-71) est dans commun/espace-de-l-editeur.",
+   "paths": [
+    "app/Filament/Editeur/Pages/Statistiques*",
+    "tests/Feature/Editeur/Statistiques*",
+    "tests/Browser/Editeur/Statistiques*",
+    "**/*Statistique*",
+    "**/*Statistique*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84",
+    "L91"
+   ]
+  },
+  {
+   "id": "editeur/maintenances",
+   "titre": "Maintenances",
+   "espace": "editeur",
+   "boutons": [
+    {
+     "libelle": "Maintenances",
+     "sorte": "entrée de menu",
+     "comptes": "administrateur de l’éditeur"
+    },
+    {
+     "libelle": "Bandeau d’une maintenance annoncée et page « PILIQI est en maintenance »",
+     "sorte": "sans bouton",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet, visiteurs des pages de connexion"
+    }
+   ],
+   "vient_de": [
+    "editeur/maintenances",
+    "commun/ecrans-et-gestes"
+   ],
+   "description": "Annonce (48 heures avant, jamais en journée ouvrée), annulation, intervention urgente, bandeau dans les trois espaces et sur les pages de connexion, page pendant la maintenance. Table : maintenances.",
+   "paths": [
+    "app/Filament/Editeur/Resources/Maintenance*/**",
+    "app/Http/Middleware/*Maintenance*",
+    "tests/Feature/Editeur/Maintenances/**",
+    "tests/Browser/Editeur/Maintenances/**",
+    "**/*Maintenance*",
+    "**/*Maintenance*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/espace-de-l-editeur",
+    "commun/demandes-repetees",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L84",
+    "L87"
+   ]
+  },
+  {
+   "id": "site-public/accueil",
+   "titre": "Accueil",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Accueil (logo PILIQI)",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP1 « Accueil » (en-cours/site-public/SP1-accueil.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; la phrase de la loi s’y lit en haut (nouveau-piliqi.md:38), avec le fil de PILIQI, les prix des quatre formules et les liens vers les autres pages. Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/accueil*",
+    "app/Http/Controllers/SitePublic/Accueil*",
+    "tests/Feature/SitePublic/Accueil*",
+    "tests/Browser/SitePublic/Accueil*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/ce-que-fait-piliqi",
+   "titre": "Ce que fait PILIQI",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Ce que fait PILIQI",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP2 « Ce que fait PILIQI » (en-cours/site-public/SP2-ce-que-fait-piliqi.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; elle s’ouvre sur la phrase de la loi et présente chaque fonction reliée aux autres (nouveau-piliqi.md:38-39). Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/ce-que-fait-piliqi*",
+    "app/Http/Controllers/SitePublic/CeQueFaitPiliqi*",
+    "tests/Feature/SitePublic/CeQueFaitPiliqi*",
+    "tests/Browser/SitePublic/CeQueFaitPiliqi*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/facture-electronique",
+   "titre": "Facture électronique",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Facture électronique",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP3 « Facture électronique » (en-cours/site-public/SP3-facture-electronique.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; chaque phrase reste vraie selon facture-electronique.md. Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/facture-electronique*",
+    "app/Http/Controllers/SitePublic/FactureElectronique*",
+    "tests/Feature/SitePublic/FactureElectronique*",
+    "tests/Browser/SitePublic/FactureElectronique*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/caisse-securisee",
+   "titre": "Caisse sécurisée",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP4 « Caisse sécurisée » (en-cours/site-public/SP4-caisse-securisee.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; chaque phrase reste vraie selon caisse-et-clotures.md. Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/caisse-securisee*",
+    "app/Http/Controllers/SitePublic/CaisseSecurisee*",
+    "tests/Feature/SitePublic/CaisseSecurisee*",
+    "tests/Browser/SitePublic/CaisseSecurisee*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/pour-votre-activite",
+   "titre": "Pour votre activité",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Pour votre activité",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP5 « Pour votre activité » (en-cours/site-public/SP5-pour-votre-activite.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; une seule page, huit sections de métier, sans fonction écartée (nouveau-piliqi.md:41). Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/pour-votre-activite*",
+    "app/Http/Controllers/SitePublic/PourVotreActivite*",
+    "tests/Feature/SitePublic/PourVotreActivite*",
+    "tests/Browser/SitePublic/PourVotreActivite*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/cabinets",
+   "titre": "Cabinets d’expertise comptable",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Cabinets d’expertise comptable",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP6 « Cabinets d’expertise comptable » (en-cours/site-public/SP6-cabinets.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; chaque phrase reste vraie selon cabinets.md. Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/cabinets*",
+    "app/Http/Controllers/SitePublic/Cabinets*",
+    "tests/Feature/SitePublic/Cabinets*",
+    "tests/Browser/SitePublic/Cabinets*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/commission-du-paiement-en-ligne"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/securite-et-donnees",
+   "titre": "Sécurité et données",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Sécurité et données",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP7 « Sécurité et données » (en-cours/site-public/SP7-securite-et-donnees.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; la carte « Après une panne » dit la reprise (outillage.md:78) sans le lien « État du service » que l’image montre encore (outillage.md:79-80, L110). Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/securite-et-donnees*",
+    "app/Http/Controllers/SitePublic/SecuriteEtDonnees*",
+    "tests/Feature/SitePublic/SecuriteEtDonnees*",
+    "tests/Browser/SitePublic/SecuriteEtDonnees*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/commencer",
+   "titre": "Commencer",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Commencer",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP9 « Commencer » (en-cours/site-public/SP9-commencer.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; elle mène à « Inscrire ma société » (acces/inscription). Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/commencer*",
+    "app/Http/Controllers/SitePublic/Commencer*",
+    "tests/Feature/SitePublic/Commencer*",
+    "tests/Browser/SitePublic/Commencer*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110"
+   ]
+  },
+  {
+   "id": "site-public/avec-votre-comptable",
+   "titre": "Avec votre comptable",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Avec votre comptable",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page publique SP13 « Avec votre comptable » (en-cours/site-public/SP13-avec-votre-comptable.html, absente du relevé des écrans) : texte seul, sans donnée ni table, rédigé depuis cahier/9-site-public/ (idées de la page : en-cours/site-public/LISEZMOI.md) ; chaque phrase reste vraie selon cabinets.md et cabinet-hors-des-etablissements.md. Aucune ligne de règle à elle : ses règles sont dans commun/site-public (nouveau-piliqi.md:27, 37-40) et commun/outillage (outillage.md:74, phrase de Scaleway).",
+   "paths": [
+    "resources/views/site-public/avec-votre-comptable*",
+    "app/Http/Controllers/SitePublic/AvecVotreComptable*",
+    "tests/Feature/SitePublic/AvecVotreComptable*",
+    "tests/Browser/SitePublic/AvecVotreComptable*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/abonnements",
+   "titre": "Abonnements",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Abonnements",
+     "sorte": "page publique",
+     "comptes": "visiteur"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Page SP8 (en-cours/site-public/SP8-abonnements.html, absente du relevé des écrans) : la carte publique, forfait et neuf fonctions, prix en vigueur et à venir lus dans tarifs_abonnement et tarifs_fonctions (editeur/abonnements), jamais un forfait propre à une société (abonnements.md:95), avec le calculateur, d’affichage seul ; un cabinet est renvoyé à sa page dédiée, sans prix.",
+   "paths": [
+    "resources/views/site-public/abonnements*",
+    "app/Http/Controllers/SitePublic/Abonnements*",
+    "tests/Feature/SitePublic/Abonnements*",
+    "tests/Browser/SitePublic/Abonnements*",
+    "**/*{FormuleAbonnement,FormulesPubliques}*",
+    "**/*{FormuleAbonnement,FormulesPubliques}*/**"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/commission-du-paiement-en-ligne"
+   ],
+   "lots": [
+    "L110",
+    "L83"
+   ]
+  },
+  {
+   "id": "site-public/aide-et-contact",
+   "titre": "Aide et contact",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Aide et contact (pied du site public, lien « Aide » des pages de connexion et des e-mails)",
+     "sorte": "page publique",
+     "comptes": "visiteur, propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Aide et contact (menu du compte des trois espaces, nouvel onglet ; chaque « Contacter l’éditeur »)",
+     "sorte": "entrée de menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Faire la demande (formulaire de la récupération ou du transfert)",
+     "sorte": "page hors menu",
+     "comptes": "visiteur, propriétaire, représentant légal"
+    }
+   ],
+   "vient_de": [
+    "editeur/recuperations"
+   ],
+   "description": "Page publique « Aide et contact » (SP10 : en-cours/site-public/SP10-aide-et-contact.html, absente du relevé ; N13 ; E21.5 « Exercer mes droits » ; E25.5-aide-et-contact-demande), adresse e-mail et adresse postale de l’éditeur, sans formulaire sur la page ; N13-aide-et-contact-recuperation est la même page, sans formulaire, ouverte avec l’objet « Récupération de l’accès du propriétaire ». Le formulaire de la demande de récupération ou de transfert est la page à part E25.5-aide-et-contact-formulaire, ouverte par « Faire la demande » : il écrit demandes_recuperation et pieces_demande_recuperation par l’action de editeur/recuperations. « Écrire à l’éditeur » du menu du compte est dans commun/menu-du-compte ; les pages d’aide, dans site-public/aide.",
+   "paths": [
+    "resources/views/site-public/aide-et-contact*",
+    "app/Http/Controllers/SitePublic/AideEtContact*",
+    "tests/Feature/SitePublic/AideEtContact*",
+    "tests/Browser/SitePublic/AideEtContact*",
+    "**/*{AideEtContact,DemandeDeRecuperationPublique}*",
+    "**/*{AideEtContact,DemandeDeRecuperationPublique}*/**"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/emails-audit-et-fichiers",
+    "commun/isolation",
+    "commun/conservation",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L108",
+    "L84"
+   ]
+  },
+  {
+   "id": "site-public/aide",
+   "titre": "L’aide, geste par geste",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "L’aide, geste par geste (page « Aide et contact »)",
+     "sorte": "page publique",
+     "comptes": "visiteur, propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "En savoir plus (bulle d’un écran, nouvel onglet)",
+     "sorte": "page publique",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    }
+   ],
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "description": "Pages publiques de l’aide, une par geste, rangées comme les menus, avec leur sommaire et leur recherche faite dans le navigateur, sans appel au serveur ni traceur : SP14 (sommaire, recherche sans réponse, page introuvable), SP15 « Émettre les factures répétées », SP16 « Enregistrer un paiement reçu » (en-cours/site-public/SP14-aide.html, SP14-aide-recherche-sans-reponse.html, SP14-aide-page-introuvable.html, SP15-aide-emettre-les-factures-repetees.html, SP16-aide-enregistrer-un-paiement-recu.html, absentes du relevé des écrans). Aucune table. Ses règles (ecrans.md:42-43) sont dans commun/ecrans-et-gestes, sous-points de ecrans.md:24.",
+   "paths": [
+    "resources/views/site-public/aide/**",
+    "app/Http/Controllers/SitePublic/Aide/**",
+    "tests/Feature/SitePublic/Aide/**",
+    "tests/Browser/SitePublic/Aide/**",
+    "**/*{PageAide,PagesAide}*",
+    "**/*{PageAide,PagesAide}*/**"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L108"
+   ]
+  },
+  {
+   "id": "acces/demonstration",
+   "titre": "Démonstration",
+   "espace": "acces",
+   "boutons": [
+    {
+     "libelle": "Voir la démonstration (premières étapes et accueil du cabinet)",
+     "sorte": "page hors menu",
+     "comptes": "chaque compte connecté d’une société inscrite dont l’espace n’est ni bloqué, ni fermé, ni suspendu"
+    }
+   ],
+   "vient_de": [
+    "site-public/demonstration"
+   ],
+   "description": "La maquette, réservée aux comptes connectés d’une société inscrite, pendant l’essai gratuit comme après, chacune celle de son type (« Entreprise » ou « Cabinet d’expertise comptable ») : fichiers statiques d’un stockage privé, sur leur propre domaine, ouverts par une adresse signée de deux heures ; données fictives fixes, rien envoyé ni gardé, sans l’espace de l’éditeur ; aucune page du site public n’y mène ; L01 retire l’ancien site de démonstration (demonstration.md:19).",
+   "paths": [
+    "**/*{Demonstration,Demo}*",
+    "**/*{Demonstration,Demo}*/**",
+    "tests/Feature/Demonstration/**",
+    "tests/Browser/Demonstration/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/ecrans-et-gestes"
+   ],
+   "lots": [
+    "L88",
+    "L80",
+    "L01",
+    "L84"
+   ]
+  },
+  {
+   "id": "site-public/mentions-legales",
+   "titre": "Mentions légales",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Mentions légales",
+     "sorte": "page publique",
+     "comptes": "visiteur, propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet (menu du compte, Informations légales)"
+    }
+   ],
+   "vient_de": [
+    "site-public/pages-legales",
+    "editeur/recuperations"
+   ],
+   "description": "Page des mentions légales (N9), loi n° 2004-575 (lois-a-relire.md:189, 191).",
+   "paths": [
+    "resources/views/site-public/mentions-legales*",
+    "tests/Browser/SitePublic/MentionsLegales*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L88"
+   ]
+  },
+  {
+   "id": "site-public/politique-de-confidentialite",
+   "titre": "Politique de confidentialité",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "page publique",
+     "comptes": "visiteur, propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet (menu du compte, Informations légales)"
+    }
+   ],
+   "vient_de": [
+    "site-public/pages-legales",
+    "editeur/recuperations"
+   ],
+   "description": "Politique de confidentialité de l’éditeur (N10, E21.6), délégué à la protection des données.",
+   "paths": [
+    "resources/views/site-public/politique-de-confidentialite*",
+    "tests/Browser/SitePublic/PolitiqueDeConfidentialite*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110",
+    "L80"
+   ]
+  },
+  {
+   "id": "site-public/conditions-generales",
+   "titre": "Conditions générales d’utilisation",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Conditions générales",
+     "sorte": "page publique",
+     "comptes": "visiteur, propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet (menu du compte, Informations légales)"
+    },
+    {
+     "libelle": "Télécharger (PDF) d’une version des conditions générales",
+     "sorte": "page hors menu",
+     "comptes": "visiteur, propriétaire"
+    }
+   ],
+   "vient_de": [
+    "site-public/pages-legales",
+    "editeur/recuperations",
+    "acces/profil"
+   ],
+   "description": "Texte des conditions générales (N11) et aperçu du PDF de chaque version (N24.9, N2b) ; partie « Abonnement » des conditions (abonnements-formules.md:53). Versions et acceptations : commun/conditions-generales (comptes-et-equipe.md:21-25).",
+   "paths": [
+    "resources/views/site-public/conditions-generales*",
+    "tests/Browser/SitePublic/ConditionsGenerales*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/conditions-generales"
+   ],
+   "lots": [
+    "L110",
+    "L83",
+    "L09"
+   ]
+  },
+  {
+   "id": "site-public/cookies-et-traceurs",
+   "titre": "Cookies et traceurs",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "page publique",
+     "comptes": "visiteur, propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    }
+   ],
+   "vient_de": [
+    "editeur/recuperations"
+   ],
+   "description": "Page « Cookies et traceurs » (N12) : les seuls témoins exemptés de consentement.",
+   "paths": [
+    "resources/views/site-public/cookies-et-traceurs*",
+    "tests/Browser/SitePublic/CookiesEtTraceurs*"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L110"
+   ]
+  },
+  {
+   "id": "site-public/sous-traitance",
+   "titre": "Contrat de sous-traitance et sous-traitants de PILIQI",
+   "espace": "site-public",
+   "boutons": [
+    {
+     "libelle": "Contrat de sous-traitance et sous-traitants de PILIQI",
+     "sorte": "page publique",
+     "comptes": "visiteur, propriétaire"
+    }
+   ],
+   "vient_de": [
+    "site-public/pages-legales"
+   ],
+   "description": "Pages publiques du contrat de sous-traitance (annexe des conditions générales) et de la liste des sous-traitants ultérieurs, changement annoncé (N21.10). Table : sous_traitants_ulterieurs.",
+   "paths": [
+    "resources/views/site-public/sous-traitance*",
+    "app/Domain/Rgpd/**",
+    "tests/Browser/SitePublic/SousTraitance*",
+    "**/*{SousTraitant,SousTraitance}*",
+    "**/*{SousTraitant,SousTraitance}*/**"
+   ],
+   "communs": [
+    "commun/site-public",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base"
+   ],
+   "lots": [
+    "L80",
+    "L110"
+   ]
+  },
+  {
+   "id": "commun/menu-du-compte",
+   "titre": "Menu du compte",
+   "espace": "commun",
+   "boutons": [
+    {
+     "libelle": "Bouton du compte (initiales, nom et rôle) dans l’en-tête",
+     "sorte": "sous-menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet, opérateurs de l’éditeur"
+    },
+    {
+     "libelle": "Informations légales",
+     "sorte": "sous-menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "entrée de menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    },
+    {
+     "libelle": "Thème clair ou sombre",
+     "sorte": "sans bouton",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet, administrateur de l’éditeur, opérateur"
+    }
+   ],
+   "vient_de": [
+    "commun/ecrans-et-gestes"
+   ],
+   "description": "Le menu du compte des trois espaces et de l’espace de l’éditeur (E14.1, E26.1, E26.2, F26.20, N26.2, N26.8, N26.21, R26.1) : changement d’espace, d’établissement, profil, « Aide et contact » (site-public/aide-et-contact, nouvel onglet), informations légales, « Écrire à l’éditeur » (messagerie de l’appareil vers l’adresse de « Aide et contact », sujet réduit au nom de la société, sans appel au serveur, absente du menu de l’éditeur), thème, déconnexion. Règles : ecrans.md:74-79, dans commun/ecrans-et-gestes ; chaque entrée mène à sa partie.",
+   "paths": [
+    "app/Filament/Concerns/**",
+    "tests/Browser/MenuDuCompte/**",
+    "**/*{MenuDuCompte,EcrireALEditeur}*",
+    "**/*{MenuDuCompte,EcrireALEditeur}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L06",
+    "L07",
+    "L108",
+    "L86"
+   ]
+  },
+  {
+   "id": "commun/cloche",
+   "titre": "Cloche et cartes de notification",
+   "espace": "commun",
+   "boutons": [
+    {
+     "libelle": "Notifications (cloche de l’en-tête)",
+     "sorte": "sous-menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet, opérateurs de l’éditeur"
+    }
+   ],
+   "vient_de": [
+    "commun/ecrans-et-gestes"
+   ],
+   "description": "La cloche des trois espaces et de l’espace de l’éditeur, ses cartes (N26.2, N26.5, N26.8, N26.20, N26.21, R26.2). Règles : ecrans.md:48-54, dans commun/ecrans-et-gestes. Table : notifications.",
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Notifications/**",
+    "app/Filament/Concerns/**",
+    "tests/Feature/Notifications/**",
+    "tests/Browser/Cloche/**",
+    "**/*{Cloche,Notification}*",
+    "**/*{Cloche,Notification}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/conservation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L08",
+    "L06"
+   ]
+  },
+  {
+   "id": "commun/recherche",
+   "titre": "Recherche Ctrl K",
+   "espace": "commun",
+   "boutons": [
+    {
+     "libelle": "Rechercher · Ctrl K",
+     "sorte": "sous-menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet, opérateurs de l’éditeur"
+    }
+   ],
+   "vient_de": [
+    "commun/ecrans-et-gestes"
+   ],
+   "description": "La palette Ctrl K des trois espaces et de l’espace de l’éditeur (E26.11, N26.2, N26.8, N26.20, N26.21), qui ne propose que les pages du menu du compte connecté. Règles : ecrans.md:69-70, dans commun/ecrans-et-gestes.",
+   "paths": [
+    "app/Domain/Recherche/**",
+    "app/Filament/Concerns/**",
+    "tests/Browser/Palette/**",
+    "**/*{Palette,Recherche}*",
+    "**/*{Palette,Recherche}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L06",
+    "L86"
+   ]
+  },
+  {
+   "id": "commun/coquille-des-ecrans",
+   "titre": "Coquille des écrans : menu de côté, pages du serveur, impression",
+   "espace": "commun",
+   "boutons": [
+    {
+     "libelle": "Ouvrir le menu (menu de côté selon le rôle)",
+     "sorte": "sous-menu",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet, opérateurs de l’éditeur"
+    },
+    {
+     "libelle": "Pages du serveur : page introuvable, erreur du serveur, trop de demandes, connexion perdue",
+     "sorte": "sans bouton",
+     "comptes": "tous"
+    },
+    {
+     "libelle": "Imprimer une fiche ou une liste",
+     "sorte": "sans bouton",
+     "comptes": "propriétaire, administrateur, responsable, vendeur, observateur, expert-comptable déclaré, membres du cabinet"
+    }
+   ],
+   "vient_de": [
+    "commun/ecrans-et-gestes"
+   ],
+   "description": "Les trois panneaux, leur menu de côté selon le rôle (menus de référence REF-1 à REF-14), pages du serveur (N23.7, N26.1, N26.3, N26.4) et impression (N26.6). Règles : ecrans.md, dans commun/ecrans-et-gestes (l. 30, 70-73, 80-87, 92-105).",
+   "paths": [
+    "app/Providers/Filament/**",
+    "app/Filament/Concerns/**",
+    "resources/views/errors/**",
+    "resources/css/**",
+    "bootstrap/app.php",
+    "tests/Browser/Coquille/**",
+    "**/*{Coquille,PageDuServeur,Impression}*",
+    "**/*{Coquille,PageDuServeur,Impression}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L06",
+    "L86"
+   ]
+  },
+  {
+   "id": "commun/veille-et-mises-a-jour",
+   "titre": "Veille et mises à jour",
+   "espace": "commun",
+   "boutons": [
+    {
+     "libelle": "Veille et mises à jour",
+     "sorte": "entrée de menu",
+     "comptes": "membres du cabinet"
+    },
+    {
+     "libelle": "Règles fiscales (version) · Veille et mises à jour, au pied du menu",
+     "sorte": "entrée de menu",
+     "comptes": "propriétaire, administrateurs, expert-comptable déclaré, membres du cabinet"
+    }
+   ],
+   "vient_de": [
+    "commun/versions-des-regles-fiscales"
+   ],
+   "description": "Page des versions des règles fiscales (en vigueur, à venir, rétroactives), dossiers concernés, documents à vérifier (E3.4, F3.10-13, N3.4, N3.9). Règles : commun/versions-des-regles-fiscales (developpement.md:50-55) et ecrans.md:90-91 (commun/ecrans-et-gestes). Table : versions_des_regles.",
+   "paths": [
+    "app/Filament/**/Pages/Veille*",
+    "tests/Browser/Veille/**",
+    "**/*{VersionDesRegles,VersionsDesRegles,Veille}*",
+    "**/*{VersionDesRegles,VersionsDesRegles,Veille}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/versions-des-regles-fiscales",
+    "commun/isolation-cabinets",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L06"
+   ]
+  },
+  {
+   "id": "commun/demandes-repetees",
+   "titre": "Jeton unique lié au contenu de la demande et gestes qui le portent",
+   "espace": "commun",
+   "boutons": [],
+   "vient_de": [
+    "commun:demandes-repetees"
+   ],
+   "description": "Fichier commun des demandes répétées (demandes-repetees.md:14-37) : jeton unique lié au contenu de la demande, gestes qui le portent, réponse déjà enregistrée rendue sans doublon. Il tient les tables de tous des jetons (organisation-du-travail.md:54) : actions_traitees (jetons de la société et de ses établissements, L08) et actions_traitees_editeur (jetons de l’espace de l’éditeur, L84) ; chaque partie qui porte un geste de la liste les lit et les écrit par les actions de ce fichier. Sans bouton.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "tests/Feature/Facturation/**",
+    "**/*{Jeton,Repet,Idempotence}*",
+    "**/*{Jeton,Repet,Idempotence}*/**",
+    "app/Domain/Editeur/**",
+    "app/Domain/**/*ActionTraitee*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L08",
+    "L84"
+   ]
+  },
+  {
+   "id": "commun/emails-audit-et-fichiers",
+   "titre": "E-mails, journal d’audit, exports, téléchargements",
+   "espace": "commun",
+   "boutons": [],
+   "vient_de": [
+    "commun:emails-audit-et-fichiers",
+    "commun:outillage"
+   ],
+   "description": "Fichier commun des e-mails, du journal d’audit, des exports et des téléchargements ; les fichiers reçus et la place des documents sont dans commun/fichiers-recus-et-place. Il tient les tables de tous du journal d’audit (organisation-du-travail.md:54), nées en L05 : journal_audit, tetes_journal_audit et traces_audit ; chaque partie y inscrit ses gestes par les actions de ce fichier ; la page « Journal d’audit » qui les montre est societe/journal-d-audit. Sans bouton.",
+   "paths": [
+    "app/Mail/**",
+    "app/Notifications/**",
+    "app/Integrations/Courriel/**",
+    "**/*Export*",
+    "**/*Export*/**",
+    "app/Domain/Tenancy/**/JournalAudit*",
+    "app/Domain/Tenancy/**/TeteJournalAudit*",
+    "app/Domain/Tenancy/**/TraceAudit*",
+    "**/*{Mail,Email,Notification,Relance,Audit,Telechargement}*",
+    "**/*{Mail,Email,Notification,Relance,Audit,Telechargement}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place"
+   ],
+   "lots": [
+    "L05"
+   ],
+   "meres_en_renvoi": [
+    "comptes-et-equipe.md:16"
+   ]
+  },
+  {
+   "id": "commun/fichiers-recus-et-place",
+   "titre": "Fichiers reçus et place des documents déposés",
+   "espace": "commun",
+   "boutons": [],
+   "vient_de": [
+    "commun:emails-audit-et-fichiers"
+   ],
+   "description": "Fichier commun des fichiers reçus (contrôles, antivirus, HEIC, photo sans métadonnées, PDF d’une photo de facture papier, attente hors de toute pièce, refus et leur raison) et de la place des documents déposés (ce qui compte, place comprise de 1 Go, contrôle dans la transaction de l’envoi, refus faute de place, alertes, place à la fermeture, à la cession et au départ, cabinet, tests) : emails-audit-fichiers.md:83-106 et :124, place-des-documents.md:12-26 hors :22. La table place_documents est à societe/abonnement, qui en tient la page ; chaque partie qui reçoit un fichier appelle les actions de ce fichier. Sans bouton.",
+   "paths": [
+    "**/*{Piece,Fichier,Antivirus,Upload}*",
+    "**/*{Piece,Fichier,Antivirus,Upload}*/**",
+    "app/Domain/Fichiers/**",
+    "app/Integrations/Antivirus/**",
+    "**/*{PlaceDocuments,PlaceDesDocuments}*",
+    "**/*{PlaceDocuments,PlaceDesDocuments}*/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/emails-audit-et-fichiers",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fonctions-de-la-societe"
+   ],
+   "lots": [],
+   "meres_en_renvoi": []
+  },
+  {
+   "id": "commun/fonctions-de-la-societe",
+   "titre": "Fonctions de la société et leur garde",
+   "espace": "commun",
+   "boutons": [],
+   "vient_de": [],
+   "description": "Fichier commun de ce que chaque fonction ajoute au forfait et de la garde commune des fonctions (abonnements-formules.md:20-24, :28, :30, :31, :44, :55-57) : menus qui ne montrent que les fonctions prises ce jour-là, lecture des fonctions prises dans la transaction de chaque route, action et tâche, page « [Fonction] n’est pas dans votre abonnement. », ce que garde une fonction retirée, Stockage, ce qui ne sert pas à une société. Toute partie dont un écran, une action ou une tâche dépend d’une fonction le lit. Les tables fonctions_societe et reglages_abonnement sont à societe/fonctions-et-options, qui tient les pages du choix. Sans bouton.",
+   "paths": [
+    "app/Domain/Abonnements/**/Fonction*",
+    "app/Domain/Abonnements/**/GardeDesFonctions*",
+    "app/Http/Middleware/*Fonction*",
+    "**/*{GardeDesFonctions,FonctionsPrises,FonctionNonPrise}*",
+    "tests/**/*GardeDesFonctions*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [],
+   "meres_en_renvoi": []
+  },
+  {
+   "id": "commun/ce-que-voit-un-cabinet",
+   "titre": "Ce que voit un cabinet dans sa société et ses établissements",
+   "espace": "commun",
+   "boutons": [],
+   "vient_de": [
+    "commun:cabinets-et-liens"
+   ],
+   "description": "Fichier commun de ce que voit un cabinet d’expertise comptable dans l’espace de sa société et le panneau de ses établissements (cabinets.md:99-102) : ni activité, ni caisse, ni « Ma caisse », « Les caisses », « Réglages de la caisse », « Moyens de paiement » ; ce qu’il garde (clients, factures d’honoraires, provisions, avoirs, paiements, relances, débours, services, factures reçues, notes de frais et indemnités kilométriques) ; ce que n’a pas l’espace de sa société. Toute partie de l’établissement et de la société le lit, pour savoir si ses écrans se montrent à un cabinet. Sans bouton.",
+   "paths": [
+    "app/Domain/Cabinets/**/CeQueVoitUnCabinet*",
+    "**/*{EtablissementDuCabinet,SocieteDuCabinet}*",
+    "tests/**/*{EtablissementDuCabinet,SocieteDuCabinet}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/cabinets-et-liens",
+    "commun/ecrans-et-gestes",
+    "commun/organisation"
+   ],
+   "lots": [],
+   "meres_en_renvoi": []
+  }
+ ],
+ "parties_d_autres_espaces": [
+  {
+   "bouton": "Mes véhicules (dans « Votre profil »)",
+   "partie": "societe/charges",
+   "raison": "Véhicules et trajets du compte : données des indemnités kilométriques (charges-et-tva.md), écrans N10.9-mes-vehicules* et N2b-fenetre-ajouter-vehicule* rangés dans societe/charges ; acces/profil n’en garde que l’entrée de « Télécharger mes données » (connexion-et-securite.md:60). Le bouton manque encore aux boutons de societe/charges : demande faite au groupe de la société (remarques)."
+  },
+  {
+   "bouton": "Postes reconnus (lien du profil)",
+   "partie": "etablissement/postes-reconnus",
+   "raison": "La page « Postes reconnus » d’un établissement ; le profil ne les montre qu’en lecture."
+  },
+  {
+   "bouton": "Saisir le code du courrier (K1 à K6)",
+   "partie": "societe/verification",
+   "raison": "Validation de la société par le code du courrier recommandé, après l’inscription."
+  },
+  {
+   "bouton": "Lien d’invitation d’un cabinet (/invitation-cabinet/{jeton})",
+   "partie": "societe/cabinet-comptable",
+   "raison": "Écrans de l’invitation (N13.5) ; la règle de l’inscription par ce lien (comptes-et-equipe.md:30) y est rangée avec eux ; la création de la société passe par l’action de acces/inscription."
+  },
+  {
+   "bouton": "Mes établissements (menu du compte)",
+   "partie": "etablissement/tableau-de-bord",
+   "raison": "Passage au panneau d’un établissement."
+  },
+  {
+   "bouton": "Administration de la société (menu du compte)",
+   "partie": "societe/tableau-de-bord",
+   "raison": "Passage à l’espace de la société."
+  },
+  {
+   "bouton": "Espace du cabinet (menu du compte)",
+   "partie": "cabinet/accueil",
+   "raison": "Passage à l’espace du cabinet."
+  },
+  {
+   "bouton": "Aide et contact (menu du compte connecté)",
+   "partie": "site-public/aide-et-contact",
+   "raison": "ecrans.md:75 : ouvre la page publique dans un nouvel onglet."
+  },
+  {
+   "bouton": "Assistance de PILIQI (demande d’ouverture par le propriétaire)",
+   "partie": "societe/assistance",
+   "raison": "Côté société ; l’éditeur prend la demande dans editeur/ouvertures. Les règles de l’ouverture, dont administration-de-l-editeur.md:44 (ce que voit le propriétaire), sont dans commun/ouvertures-de-l-editeur, que societe/assistance doit nommer."
+  },
+  {
+   "bouton": "Cadre rouge d’une ouverture : Identité",
+   "partie": "societe/identite",
+   "raison": "Page de la société lue en lecture seule pendant une ouverture."
+  },
+  {
+   "bouton": "Cadre rouge d’une ouverture : Paramètres fiscaux",
+   "partie": "societe/parametres-fiscaux",
+   "raison": "Page de la société lue en lecture seule pendant une ouverture."
+  },
+  {
+   "bouton": "Cadre rouge d’une ouverture : Charges",
+   "partie": "societe/charges",
+   "raison": "Page de la société lue en lecture seule pendant une ouverture."
+  },
+  {
+   "bouton": "Cadre rouge d’une ouverture : TVA",
+   "partie": "societe/tva",
+   "raison": "Page de la société lue en lecture seule pendant une ouverture."
+  },
+  {
+   "bouton": "Cadre rouge d’une ouverture : Comptabilité",
+   "partie": "societe/tenue-de-l-exercice",
+   "raison": "Page de la société lue en lecture seule pendant une ouverture."
+  }
+ ],
+ "communs_proposes": [
+  {
+   "id": "commun/isolation",
+   "sujet": "Isolation des sociétés et des établissements, lectures permises hors portée",
+   "vient_de": [
+    "commun:isolation"
+   ],
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Domain/Authorization/**",
+    "app/Filament/Societe/**",
+    "app/Filament/Cabinet/**",
+    "app/Filament/EspaceDeLaSociete.php",
+    "app/Console/**",
+    "app/Jobs/**",
+    "tests/Feature/Tenancy/**",
+    "tests/AuditIntegriteSql/**",
+    "**/*{Scope,Isolation,Portee,Graphique,TableauDeBord}*",
+    "**/*{Scope,Isolation,Portee,Graphique,TableauDeBord}*/**",
+    "app/Models/**",
+    "database/**"
+   ],
+   "taille_estimee": 28241
+  },
+  {
+   "id": "commun/isolation-cabinets",
+   "sujet": "Lectures permises aux cabinets et entre cabinets et sociétés",
+   "vient_de": [
+    "commun:isolation-cabinets"
+   ],
+   "paths": [
+    "app/Domain/Cabinets/**",
+    "app/Domain/Tenancy/**",
+    "app/Filament/Cabinet/**",
+    "tests/Feature/Cabinets/**",
+    "tests/Feature/Tenancy/**",
+    "**/*{Cabinet,ExpertComptable,Dossier,Lien,Rattachement,Invitation,Scope,Isolation,Portee}*",
+    "**/*{Cabinet,ExpertComptable,Dossier,Lien,Rattachement,Invitation,Scope,Isolation,Portee}*/**"
+   ],
+   "taille_estimee": 29160
+  },
+  {
+   "id": "commun/isolation-espace-de-la-societe",
+   "sujet": "Lectures permises dans l’espace de la société",
+   "vient_de": [
+    "commun:isolation-espace-de-la-societe"
+   ],
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Domain/Authorization/**",
+    "app/Filament/Societe/**",
+    "app/Filament/Cabinet/**",
+    "app/Filament/EspaceDeLaSociete.php",
+    "app/Console/**",
+    "app/Jobs/**",
+    "tests/Feature/Tenancy/**",
+    "tests/AuditIntegriteSql/**",
+    "**/*{Scope,Isolation,Portee,Graphique,TableauDeBord}*",
+    "**/*{Scope,Isolation,Portee,Graphique,TableauDeBord}*/**"
+   ],
+   "taille_estimee": 25921
+  },
+  {
+   "id": "commun/developpement-et-securite",
+   "sujet": "Développement : repartir de zéro, semis, types, sécurité de la base",
+   "vient_de": [
+    "commun:developpement-et-securite"
+   ],
+   "paths": [
+    "app/**",
+    "bootstrap/**",
+    "config/**",
+    "database/**",
+    "lang/**",
+    "resources/**",
+    "routes/**",
+    "tests/**"
+   ],
+   "taille_estimee": 6403
+  },
+  {
+   "id": "commun/ecrans-et-gestes",
+   "sujet": "Écrans et gestes : erreurs, alertes, menus, cloche, palette, pages du serveur, langue, accessibilité, version des règles au pied du menu",
+   "vient_de": [
+    "commun:ecrans-et-gestes",
+    "commun/ecrans-et-gestes",
+    "commun:versions-des-regles-fiscales"
+   ],
+   "paths": [
+    "app/Filament/**",
+    "resources/views/**",
+    "resources/css/**",
+    "public/css/**",
+    "tests/Browser/**"
+   ],
+   "taille_estimee": 36433,
+   "meres_en_renvoi": [
+    "catalogue.md:18"
+   ]
+  },
+  {
+   "id": "commun/versions-des-regles-fiscales",
+   "sujet": "Versions des règles fiscales et seuils datés",
+   "vient_de": [
+    "commun:versions-des-regles-fiscales",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "paths": [
+    "app/**",
+    "bootstrap/**",
+    "config/**",
+    "database/**",
+    "lang/**",
+    "resources/**",
+    "routes/**",
+    "tests/**",
+    "**/*{VersionDesRegles,VersionsDesRegles,Seuil,Taux,Bareme,Veille}*",
+    "**/*{VersionDesRegles,VersionsDesRegles,Seuil,Taux,Bareme,Veille}*/**"
+   ],
+   "taille_estimee": 4003
+  },
+  {
+   "id": "commun/vitesse-et-tables-de-totaux",
+   "sujet": "Vitesse : lectures de chaque écran, tables de totaux, index",
+   "vient_de": [
+    "commun:vitesse-et-tables-de-totaux"
+   ],
+   "paths": [
+    "app/**",
+    "database/**",
+    "resources/**",
+    "tests/**"
+   ],
+   "taille_estimee": 35647,
+   "meres_en_renvoi": [
+    "achats-et-stock.md:21"
+   ]
+  },
+  {
+   "id": "commun/conservation",
+   "sujet": "Conservation de dix ans et liste fermée des effacements",
+   "vient_de": [
+    "commun:conservation"
+   ],
+   "paths": [
+    "app/Domain/CaisseSecurisee/**",
+    "tests/Feature/CaisseSecurisee/**",
+    "**/*{Caisse,Cloture,TicketZ,Registre,Journal,Signature,Chain,Archive,Exercice,Integrite}*",
+    "**/*{Caisse,Cloture,TicketZ,Registre,Journal,Signature,Chain,Archive,Exercice,Integrite}*/**",
+    "app/Mail/**",
+    "app/Notifications/**",
+    "**/*{Mail,Email,Notification,Relance,Audit,Telechargement,Piece,Fichier,Antivirus,Upload}*",
+    "**/*{Mail,Email,Notification,Relance,Audit,Telechargement,Piece,Fichier,Antivirus,Upload}*/**",
+    "app/Domain/Rgpd/**",
+    "app/Console/**",
+    "app/Jobs/**",
+    "**/*{Conservation,Effacement}*",
+    "**/*{Conservation,Effacement}*/**"
+   ],
+   "taille_estimee": 16294,
+   "meres_en_renvoi": [
+    "caisse-et-clotures.md:16"
+   ]
+  },
+  {
+   "id": "commun/outillage",
+   "sujet": "Outillage : paquets, versions, PostgreSQL, heures et fuseaux, tests, déploiement, hébergement, consignes de Laravel Boost",
+   "vient_de": [
+    "commun:outillage",
+    "site-public/presentation"
+   ],
+   "paths": [
+    "**/*.php",
+    "composer.json",
+    "composer.lock",
+    "package.json",
+    "phpunit.xml",
+    "phpstan.neon",
+    "config/**",
+    ".github/**",
+    "database/**",
+    "tests/**",
+    "routes/console.php",
+    "app/Domain/Calendrier/**",
+    "**/*{Calendrier,Fuseau,Horodat,Planificat,Schedule,Naf}*",
+    "**/*{Calendrier,Fuseau,Horodat,Planificat,Schedule,Naf}*/**"
+   ],
+   "taille_estimee": 26217
+  },
+  {
+   "id": "commun/organisation",
+   "sujet": "Organisation du travail, nouveau PILIQI, lois à relire (sommaire)",
+   "vient_de": [
+    "commun:organisation"
+   ],
+   "paths": [
+    ".claude/feuille-de-route.md",
+    ".github/**",
+    "notes/**",
+    "maquette-et-cahier/**"
+   ],
+   "taille_estimee": 26445
+  },
+  {
+   "id": "commun/espace-de-l-editeur",
+   "sujet": "Espace de l’éditeur : décisions qui valent pour tout l’espace (accord préalable Q25.7, étape 13, NIS 2 et S167), opérateurs et leur connexion, gestes à deux, procédures à l’écran, statistiques et journaux du système, sécurité de l’espace, lectures permises communes (introduction, file « À traiter », tables du site, tâches de la nuit, abonnement d’une société et « Factures de PILIQI »)",
+   "vient_de": [
+    "editeur/tableau-de-bord",
+    "editeur/operateurs",
+    "editeur/a-traiter",
+    "editeur/societes",
+    "editeur/journal-de-l-editeur",
+    "editeur/journaux-et-statistiques",
+    "editeur/violations-et-demandes",
+    "editeur/abonnements"
+   ],
+   "paths": [
+    "app/Domain/Editeur/**",
+    "app/Console/Commands/Editeur/**",
+    "app/Filament/Editeur/**",
+    "app/Http/Controllers/Editeur/**",
+    "config/editeur.php",
+    "tests/Feature/Editeur/**",
+    "tests/Browser/Editeur/**",
+    "**/*{OperateurEditeur,SessionEditeur,GesteADeux,JournalEditeur,OuvertureEditeur,LectureOuverture,DemandeRecuperation,RecuperationPropriete,JournalSysteme,AttestationEditeur,ModeleAttestation,ViolationEditeur,InterventionDeLEditeur,ProcedureDeLEditeur}*",
+    "**/*{OperateurEditeur,SessionEditeur,GesteADeux,JournalEditeur,OuvertureEditeur,LectureOuverture,DemandeRecuperation,RecuperationPropriete,JournalSysteme,AttestationEditeur,ModeleAttestation,ViolationEditeur,InterventionDeLEditeur,ProcedureDeLEditeur}*/**"
+   ],
+   "taille_estimee": 19244
+  },
+  {
+   "id": "commun/ouvertures-de-l-editeur",
+   "sujet": "Ouverture : l’accès de l’éditeur aux données d’une société, côté éditeur et côté propriétaire (« Assistance de PILIQI »), ce que montre la fiche d’une société hors d’une ouverture, et sa lecture permise (administration-de-l-editeur.md:40-46 et 90)",
+   "vient_de": [
+    "editeur/ouvertures"
+   ],
+   "paths": [
+    "app/Domain/Editeur/**",
+    "app/Filament/Editeur/**",
+    "app/Filament/Societe/**/*Assistance*",
+    "tests/Feature/Editeur/Ouvertures/**",
+    "**/*{OuvertureEditeur,LectureOuverture,CadreRouge,AssistanceDePiliqi}*",
+    "**/*{OuvertureEditeur,LectureOuverture,CadreRouge,AssistanceDePiliqi}*/**"
+   ],
+   "taille_estimee": 4353
+  },
+  {
+   "id": "commun/site-public",
+   "sujet": "Site public : ce qu’il montre, la phrase de la loi, tout PILIQI présenté, aspect et comparaison (nouveau-piliqi.md:27, 37-40)",
+   "vient_de": [
+    "site-public/presentation"
+   ],
+   "paths": [
+    "resources/views/site-public/**",
+    "app/Http/Controllers/SitePublic/**",
+    "tests/Feature/SitePublic/**",
+    "tests/Browser/SitePublic/**",
+    "routes/web.php"
+   ],
+   "taille_estimee": 4075
+  },
+  {
+   "id": "commun/double-authentification",
+   "sujet": "Double authentification : application et codes de secours, mise en service, gestion depuis le profil, gestes qui la redemandent (réglages fiscaux, compte de paiement des impôts, lettre de mission, compte bancaire d’un fournisseur, Stripe, moyen de paiement de l’abonnement), clés d’accès, appareil de confiance (connexion-et-securite.md:33-47)",
+   "vient_de": [
+    "acces/connexion"
+   ],
+   "paths": [
+    "app/Domain/Tenancy/**/*Authentification*",
+    "app/Filament/App/Pages/Auth/**",
+    "app/Models/User.php",
+    "tests/Feature/Connexion/**",
+    "**/*{DoubleAuthentification,Authentification,Secours,AppareilDeConfiance}*",
+    "**/*{DoubleAuthentification,Authentification,Secours,AppareilDeConfiance}*/**"
+   ],
+   "taille_estimee": 7834
+  },
+  {
+   "id": "commun/conditions-generales",
+   "sujet": "Conditions générales : lien sous la case, version et PDF, ajout seul et empreinte, acceptation gardée, nouvelle version montrée à la connexion, cases avant le code du courrier (comptes-et-equipe.md:21-25)",
+   "vient_de": [
+    "acces/inscription"
+   ],
+   "paths": [
+    "resources/views/site-public/conditions-generales*",
+    "tests/Browser/SitePublic/ConditionsGenerales*",
+    "**/*ConditionsGenerales*",
+    "**/*ConditionsGenerales*/**"
+   ],
+   "taille_estimee": 2310,
+   "meres_en_renvoi": [
+    "comptes-et-equipe.md:19"
+   ]
+  },
+  {
+   "id": "commun/tables-de-la-base",
+   "sujet": "Tables de la base : fiche de création de chaque table, niveaux, clés composées, unicités, colonnes et contraintes de contrôle, index",
+   "vient_de": [],
+   "paths": [
+    "app/**",
+    "config/database.php",
+    "database/**",
+    "tests/**"
+   ],
+   "taille_estimee": 18527
+  },
+  {
+   "id": "commun/securite-de-la-base",
+   "sujet": "Sécurité de la base : sécurité au niveau des lignes, rôles et droits de la base, déclencheurs, création des tables, tests de chaque table, modèles, tables de l'abonnement",
+   "vient_de": [],
+   "paths": [
+    "app/**",
+    "config/database.php",
+    "database/**",
+    "tests/**"
+   ],
+   "taille_estimee": 19540
+  },
+  {
+   "id": "commun/commission-du-paiement-en-ligne",
+   "sujet": "Commission de chaque paiement réussi par un lien : naissance, prix TTC et retenue par Stripe, HT et TVA tirés de la retenue, facture du mois et facture complémentaire, remboursement et contestation, annonce, tables et leur base, rapprochement de chaque nuit, lecture de l’éditeur, comptes de la société, cabinet, tests, lois à relire ; suit la connexion du compte Stripe, le lien de paiement, l’abonnement, l’espace de l’éditeur et les pages publiques des prix.",
+   "vient_de": [],
+   "paths": [
+    "**/*{Commission,Commissions}*",
+    "**/*{Commission,Commissions}*/**"
+   ],
+   "taille_estimee": 19000
+  }
+ ],
+ "regles": [
+  {
+   "id": "abonnements-formules.md:53",
+   "partie": "site-public/conditions-generales"
+  },
+  {
+   "id": "abonnements.md:85",
+   "partie": "editeur/abonnements"
+  },
+  {
+   "id": "abonnements.md:95",
+   "partie": "site-public/abonnements"
+  },
+  {
+   "id": "administration-de-l-editeur.md:14",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:18",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:20",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:21",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:22",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:23",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:24",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:25",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:26",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:27",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:28",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:29",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:30",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:31",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:32",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:33",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:34",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:35",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:36",
+   "partie": "editeur/journal-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:37",
+   "partie": "editeur/journal-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:38",
+   "partie": "editeur/journal-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:39",
+   "partie": "editeur/journal-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:40",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:41",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:42",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:43",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:44",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:45",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:46",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:47",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:48",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:49",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:50",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:51",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:52",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:53",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:54",
+   "partie": "editeur/societes"
+  },
+  {
+   "id": "administration-de-l-editeur.md:55",
+   "partie": "editeur/societes"
+  },
+  {
+   "id": "administration-de-l-editeur.md:56",
+   "partie": "editeur/societes"
+  },
+  {
+   "id": "administration-de-l-editeur.md:57",
+   "partie": "editeur/societes"
+  },
+  {
+   "id": "administration-de-l-editeur.md:58",
+   "partie": "editeur/societes"
+  },
+  {
+   "id": "administration-de-l-editeur.md:59",
+   "partie": "editeur/societes"
+  },
+  {
+   "id": "administration-de-l-editeur.md:61",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:62",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:63",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:64",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:65",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:66",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:68",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:69",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:70",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:71",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:72",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:73",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:75",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:83",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:85",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:87",
+   "partie": "editeur/societes"
+  },
+  {
+   "id": "administration-de-l-editeur.md:88",
+   "partie": "editeur/societes"
+  },
+  {
+   "id": "administration-de-l-editeur.md:89",
+   "partie": "editeur/a-traiter"
+  },
+  {
+   "id": "administration-de-l-editeur.md:90",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:91",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:92",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:93",
+   "partie": "editeur/statistiques"
+  },
+  {
+   "id": "administration-de-l-editeur.md:94",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:95",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:96",
+   "partie": "editeur/recuperations"
+  },
+  {
+   "id": "administration-de-l-editeur.md:97",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:98",
+   "partie": "editeur/violations-et-demandes"
+  },
+  {
+   "id": "cabinets.md:39",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:40",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "catalogue.md:69",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "comptes-et-equipe.md:19",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "comptes-et-equipe.md:20",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "comptes-et-equipe.md:21",
+   "partie": "commun/conditions-generales"
+  },
+  {
+   "id": "comptes-et-equipe.md:22",
+   "partie": "commun/conditions-generales"
+  },
+  {
+   "id": "comptes-et-equipe.md:23",
+   "partie": "commun/conditions-generales"
+  },
+  {
+   "id": "comptes-et-equipe.md:24",
+   "partie": "commun/conditions-generales"
+  },
+  {
+   "id": "comptes-et-equipe.md:25",
+   "partie": "commun/conditions-generales"
+  },
+  {
+   "id": "comptes-et-equipe.md:26",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "comptes-et-equipe.md:27",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "comptes-et-equipe.md:28",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "comptes-et-equipe.md:29",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "comptes-et-equipe.md:30",
+   "partie": "societe/cabinet-comptable"
+  },
+  {
+   "id": "comptes-et-equipe.md:31",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "connexion-et-securite.md:15",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:16",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:17",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:18",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:19",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:20",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:21",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:22",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:23",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:24",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:25",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:26",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:27",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:28",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:29",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:30",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:31",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:32",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:33",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:34",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:35",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:36",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:37",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:38",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:39",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:40",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:41",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:42",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:43",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:44",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:45",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:46",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:47",
+   "partie": "commun/double-authentification"
+  },
+  {
+   "id": "connexion-et-securite.md:48",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:49",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:50",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:51",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:52",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:53",
+   "partie": "acces/profil"
+  },
+  {
+   "id": "connexion-et-securite.md:54",
+   "partie": "acces/profil"
+  },
+  {
+   "id": "connexion-et-securite.md:55",
+   "partie": "acces/profil"
+  },
+  {
+   "id": "connexion-et-securite.md:56",
+   "partie": "acces/profil"
+  },
+  {
+   "id": "connexion-et-securite.md:57",
+   "partie": "acces/profil"
+  },
+  {
+   "id": "connexion-et-securite.md:58",
+   "partie": "acces/profil"
+  },
+  {
+   "id": "connexion-et-securite.md:59",
+   "partie": "acces/profil"
+  },
+  {
+   "id": "connexion-et-securite.md:60",
+   "partie": "acces/profil"
+  },
+  {
+   "id": "connexion-et-securite.md:61",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:62",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:63",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:64",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:65",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:66",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:68",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:69",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:70",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:71",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:72",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:73",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:74",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:80",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:81",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:82",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:83",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "connexion-et-securite.md:84",
+   "partie": "acces/connexion"
+  },
+  {
+   "id": "developpement.md:50",
+   "partie": "commun/versions-des-regles-fiscales"
+  },
+  {
+   "id": "developpement.md:51",
+   "partie": "commun/versions-des-regles-fiscales"
+  },
+  {
+   "id": "developpement.md:52",
+   "partie": "commun/versions-des-regles-fiscales"
+  },
+  {
+   "id": "developpement.md:53",
+   "partie": "commun/versions-des-regles-fiscales"
+  },
+  {
+   "id": "developpement.md:54",
+   "partie": "commun/versions-des-regles-fiscales"
+  },
+  {
+   "id": "developpement.md:55",
+   "partie": "commun/versions-des-regles-fiscales"
+  },
+  {
+   "id": "developpement.md:56",
+   "partie": "editeur/violations-et-demandes"
+  },
+  {
+   "id": "developpement.md:57",
+   "partie": "editeur/violations-et-demandes"
+  },
+  {
+   "id": "donnees-personnelles.md:36",
+   "partie": "editeur/violations-et-demandes"
+  },
+  {
+   "id": "donnees-personnelles.md:37",
+   "partie": "site-public/sous-traitance"
+  },
+  {
+   "id": "donnees-personnelles.md:38",
+   "partie": "site-public/sous-traitance"
+  },
+  {
+   "id": "donnees-personnelles.md:39",
+   "partie": "site-public/sous-traitance"
+  },
+  {
+   "id": "donnees-personnelles.md:52",
+   "partie": "site-public/politique-de-confidentialite"
+  },
+  {
+   "id": "donnees-personnelles.md:63",
+   "partie": "editeur/violations-et-demandes"
+  },
+  {
+   "id": "ecrans.md:13",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:15",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:16",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:17",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:18",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:19",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:20",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:22",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:24",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:25",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:26",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:27",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:28",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:29",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:30",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:31",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:32",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:33",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:34",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:35",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:36",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:37",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:38",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:39",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:40",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:41",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:42",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:43",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:44",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:45",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:46",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:47",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:48",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:49",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:50",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:51",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:52",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:53",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:54",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:55",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:56",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:57",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:58",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:59",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:60",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:61",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:62",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:63",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:64",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:65",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:66",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:67",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:68",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:69",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:70",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:71",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:72",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:73",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:74",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:75",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:76",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:77",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:78",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:79",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:80",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:81",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:82",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:83",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:84",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:85",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:86",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:87",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:88",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:89",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:90",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:91",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:92",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:93",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:94",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:95",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:96",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:97",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:98",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:99",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:100",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:101",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:102",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:103",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:104",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:105",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "ecrans.md:106",
+   "partie": "commun/ecrans-et-gestes"
+  },
+  {
+   "id": "emails-audit-fichiers.md:35",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:36",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "inscription-et-verification.md:19",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:20",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:21",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:22",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:23",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:47",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:48",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:49",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:50",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:64",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:65",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:66",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:67",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:68",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:69",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:70",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:71",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:72",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:73",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:65",
+   "partie": "editeur/violations-et-demandes"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:7",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:9",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:10",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:12",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:14",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:16",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:18",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:19",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:21",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:23",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:25",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:27",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:28",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:29",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:31",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:33",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:35",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:37",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:38",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:40",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:42",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:44",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:46",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:48",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:50",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:52",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:54",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:55",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:56",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:58",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:60",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:61",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:62",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:64",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:66",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:68",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:69",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:70",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:71",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:72",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:73",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:75",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:77",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:79",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:80",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:82",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:84",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:86",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:87",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:88",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:89",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:90",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:92",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:94",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:96",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:97",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:98",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:100",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:102",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:104",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:106",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:108",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:110",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:112",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:114",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:115",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:116",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:118",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:120",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:122",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:123",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:125",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:127",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:129",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:130",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:131",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:133",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:135",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:136",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:137",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "laravel-boost/laravel-boost.md:139",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "lois-a-relire.md:19",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "lois-a-relire.md:21",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "lois-a-relire.md:44",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "lois-a-relire.md:46",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "lois-a-relire.md:47",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "lois-a-relire.md:48",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "lois-a-relire.md:49",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "lois-a-relire.md:50",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "lois-a-relire.md:185",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "lois-a-relire.md:187",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "lois-a-relire.md:189",
+   "partie": "site-public/mentions-legales"
+  },
+  {
+   "id": "lois-a-relire.md:191",
+   "partie": "site-public/mentions-legales"
+  },
+  {
+   "id": "nouveau-piliqi.md:27",
+   "partie": "commun/site-public"
+  },
+  {
+   "id": "nouveau-piliqi.md:30",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "nouveau-piliqi.md:31",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "nouveau-piliqi.md:34",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "nouveau-piliqi.md:37",
+   "partie": "commun/site-public"
+  },
+  {
+   "id": "nouveau-piliqi.md:38",
+   "partie": "commun/site-public"
+  },
+  {
+   "id": "nouveau-piliqi.md:39",
+   "partie": "commun/site-public"
+  },
+  {
+   "id": "nouveau-piliqi.md:40",
+   "partie": "commun/site-public"
+  },
+  {
+   "id": "organisation-du-travail.md:23",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "organisation-du-travail.md:50",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "organisation-du-travail.md:52",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "organisation-du-travail.md:53",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "organisation-du-travail.md:54",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "organisation-du-travail.md:55",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "outillage.md:23",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:24",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:25",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:26",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:27",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:28",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:29",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:30",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:31",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:32",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:33",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:34",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:35",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:36",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:37",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:38",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:39",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:40",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:41",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:42",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:43",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:44",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:45",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:46",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:47",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:48",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:49",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:50",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:51",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:52",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:53",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:54",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:55",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:56",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:57",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:58",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:59",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:60",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:61",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:62",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:63",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:64",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:65",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:66",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:67",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:68",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:69",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:70",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:71",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:72",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:73",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:74",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:75",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:78",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:79",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "outillage.md:80",
+   "partie": "commun/outillage"
+  },
+  {
+   "id": "prix-et-tva.md:15",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "prix-et-tva.md:17",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "prix-et-tva.md:18",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "prix-et-tva.md:144",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "prix-et-tva.md:145",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "prix-et-tva.md:146",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "prix-et-tva.md:147",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "securite-du-code.md:17",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:18",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:19",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:20",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:21",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:22",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:23",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:27",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:28",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:29",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:30",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:34",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:35",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:36",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:37",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:38",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:39",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:40",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:41",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:42",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:43",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:44",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:48",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "securite-du-code.md:49",
+   "partie": "commun/developpement-et-securite"
+  },
+  {
+   "id": "tables-de-la-base.md:14",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:15",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:16",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:17",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:18",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:19",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:20",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:21",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:22",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:23",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:24",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:25",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:29",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:30",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:31",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:32",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:33",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:34",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:35",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:36",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:37",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:38",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:39",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:40",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:44",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:45",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:46",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:47",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:48",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:49",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:50",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:51",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:52",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:53",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:54",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:55",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:56",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:57",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:58",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:59",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:60",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:61",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:62",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:63",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:64",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:65",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:66",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:67",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:68",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:72",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:73",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:74",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:75",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:76",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:77",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:78",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:79",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:80",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:81",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:82",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:83",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:84",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:85",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:86",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:87",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:88",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:89",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:90",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:91",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:92",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:93",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:94",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:95",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:99",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:100",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:101",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:102",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:103",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:104",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:105",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:106",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:107",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:108",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:109",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:110",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:111",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:112",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:113",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:114",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:118",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:119",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:120",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:121",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:122",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:123",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:124",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:125",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:126",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:127",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:128",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:129",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:130",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:131",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:132",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:133",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:134",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:135",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:136",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:137",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:138",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:139",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:140",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:141",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:142",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:143",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:144",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:145",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:146",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:147",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:148",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:149",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:150",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:151",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:152",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:156",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:157",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:158",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:159",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:160",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:161",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:162",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:163",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:164",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:165",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:166",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:167",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:168",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:169",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:170",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:171",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:172",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:173",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:174",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:178",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:179",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:180",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:181",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:182",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:186",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:187",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:188",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:189",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:190",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:191",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:192",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:196",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:197",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:198",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:199",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:200",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:201",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:202",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:203",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:204",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:205",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:206",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:207",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:208",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:209",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:213",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:214",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:215",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:216",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:217",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:218",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:219",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:220",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:221",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:222",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:223",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:224",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base.md:226",
+   "partie": "commun/securite-de-la-base"
+  },
+  {
+   "id": "emails-audit-fichiers.md:83",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:84",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:85",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:86",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:87",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:88",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:89",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:90",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:91",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:92",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:93",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:94",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:95",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:96",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:97",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:98",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:99",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:100",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:101",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:102",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:103",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:104",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:105",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:106",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "emails-audit-fichiers.md:124",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:12",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:13",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:14",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:15",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:16",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:17",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:18",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:19",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:20",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:21",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:23",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:24",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:25",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "place-des-documents.md:26",
+   "partie": "commun/fichiers-recus-et-place"
+  },
+  {
+   "id": "abonnements-formules.md:20",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:21",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:22",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:23",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:24",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:28",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:30",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:31",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:44",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:55",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:56",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:57",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "abonnements-formules.md:58",
+   "partie": "commun/fonctions-de-la-societe"
+  },
+  {
+   "id": "cabinets.md:99",
+   "partie": "commun/ce-que-voit-un-cabinet"
+  },
+  {
+   "id": "cabinets.md:100",
+   "partie": "commun/ce-que-voit-un-cabinet"
+  },
+  {
+   "id": "cabinets.md:101",
+   "partie": "commun/ce-que-voit-un-cabinet"
+  },
+  {
+   "id": "cabinets.md:102",
+   "partie": "commun/ce-que-voit-un-cabinet"
+  },
+  {
+   "id": "abonnements-formules.md:19",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:26",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:27",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:29",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:32",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:42",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:43",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:45",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:46",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements.md:97",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "comptes-et-equipe.md:94",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:14",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:15",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:16",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:17",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:22",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:23",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:24",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:25",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:26",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:27",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:29",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:30",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:31",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:32",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:33",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:77",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:78",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:79",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:80",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "cabinets-suite.md:15",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:16",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:17",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:18",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:19",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:20",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:21",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:22",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:23",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:35",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:36",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:37",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:38",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:39",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:47",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:48",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:49",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:50",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:51",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:52",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:53",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:57",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:58",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:59",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:60",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:61",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:62",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:63",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:64",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:65",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:66",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:67",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:68",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:69",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:70",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:27",
+   "partie": "cabinet/inviter-le-client"
+  },
+  {
+   "id": "cabinets-suite.md:28",
+   "partie": "cabinet/inviter-le-client"
+  },
+  {
+   "id": "cabinets-suite.md:29",
+   "partie": "cabinet/inviter-le-client"
+  },
+  {
+   "id": "cabinets-suite.md:30",
+   "partie": "cabinet/inviter-le-client"
+  },
+  {
+   "id": "cabinets-suite.md:31",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets-suite.md:43",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:20",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:21",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:22",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:23",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:24",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:25",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:26",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:27",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:28",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:29",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:30",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:31",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:32",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:33",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:34",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:35",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:36",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:37",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "commission-paiement-en-ligne.md:38",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "lois-a-relire-suite.md:12",
+   "partie": "commun/organisation"
+  },
+  {
+   "id": "lois-a-relire-suite.md:16",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "lois-a-relire-suite.md:17",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "lois-a-relire-suite.md:18",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "lois-a-relire-suite.md:19",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "lois-a-relire-suite.md:20",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "lois-a-relire-suite.md:21",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "lois-a-relire-suite.md:22",
+   "partie": "commun/commission-du-paiement-en-ligne"
+  },
+  {
+   "id": "lois-a-relire-suite.md:23",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "lois-a-relire-suite.md:25",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "lois-a-relire-suite.md:26",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "id": "lois-a-relire-suite.md:27",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "lois-a-relire-suite.md:28",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:14",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:15",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:16",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:17",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:18",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:19",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:20",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:21",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:22",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:23",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:24",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:25",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:26",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "tables-de-la-base-suite.md:27",
+   "partie": "commun/tables-de-la-base"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:42",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "id": "inscription-et-verification.md:80",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:81",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:82",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:83",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:84",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:85",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:86",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:87",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:88",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:89",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:90",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:91",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:92",
+   "partie": "acces/inscription"
+  },
+  {
+   "id": "inscription-et-verification.md:93",
+   "partie": "acces/inscription"
+  }
+ ],
+ "meres_titres": [
+  "connexion-et-securite.md:20",
+  "societe-et-etablissements.md:64",
+  "declaration-de-tva.md:12",
+  "hebergement-chantiers-location.md:23",
+  "hebergement-chantiers-location.md:65",
+  "devis.md:16",
+  "prix-et-tva-des-achats.md:14"
+ ],
+ "lots_transversaux": [
+  {
+   "lot": "L85",
+   "sujet": "Analyse statique au plus strict (Larastan, Psalm), couverture et tests de mutation sur tout le code, par la CI : aucun écran ni aucune table."
+  },
+  {
+   "lot": "L89",
+   "sujet": "Passage de toute la suite de tests sous faketime aux changements d’heure et d’année, par la CI : aucun écran ni aucune table."
+  },
+  {
+   "lot": "L109",
+   "sujet": "Hébergement chez Scaleway, sauvegardes chiffrées et test de restauration trimestriel : infrastructure, aucun écran ni aucune table."
+  }
+ ]
+}

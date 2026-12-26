@@ -1,0 +1,109 @@
+Comptabilité du dossier · tenue par le cabinet · banque · tel qu'il est
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 08/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Opérations bancaires
+À traiter 16
+Rapprochées 23
+Toutes 39
+Valider les 11 propositions prêtes
+02/12 PRLV SEPA SCI DU COMMERCE LOYER DEC Loyer mensuel (bail commercial, quittance de décembre) → 613200 Loyers immobiliers −2 760,00 €
+Valider
+Affecter
+01/12 REMISE CB 29-30/11 (TPE BOUTIQUE) Pièce reçue, à comptabiliser d'abord : Caisse de la boutique Z-11-5 +2 316,56 €
+Voir la pièce
+01/12 VIR PLACE DE MARCHE VERSEMENT 16-30/11 +1 737,12 €
+Valider
+Affecter
+30/11 FRAIS TENUE DE COMPTE NOVEMBRE Frais bancaires (règle habituelle) → 627000 Services bancaires −22,00 €
+Valider
+Affecter
+30/11 COMMISSIONS CB NOVEMBRE Commissions carte bancaire → 627800 Commissions sur cartes bancaires −191,94 €
+Valider
+Affecter
+30/11 VERSEMENT ESPECES AGENCE Dépôt des espèces du Z n°3 (moins les rachats payés en espèces) → 530000 Caisse +632,72 €
+Valider
+Affecter
+29/11 CB EMBALLAGES EXPRESS 28/11 Aucune facture ni pièce correspondante −58,80 €
+Demander au client
+Affecter
+29/11 REMISE CB 22-28/11 (TPE BOUTIQUE) Pièce reçue, à comptabiliser d'abord : Caisse de la boutique Z-11-4 +8 134,09 €
+Voir la pièce
+28/11 PRLV SEPA TELECOM PRO TP-11-2027-LM Facture TP-11-2027-LM · Télécom Pro : lettrage automatique −102,00 €
+Valider
+Affecter
+26/11 VIR ECO-ORGANISME BONUS REPARATION 10/2027 Remboursement des bonus réparation d'octobre → 467300 Éco-organisme : bonus réparation à recevoir +475,00 €
+Valider
+Affecter
+25/11 VIR SEPA OPERATEUR MOBILE EXEMPLE AF-OPE-10-2027 Facture AF-OPE-10-2027 · Opérateur Mobile Exemple : lettrage automatique +1 452,00 €
+Valider
+Affecter
+24/11 VIR SEPA MOBILTEILE GROSSHANDEL GM-DE-77341 Pièce reçue, à comptabiliser d'abord : Mobilteile Großhandel GmbH GM-DE-77341 −1 860,00 €
+Voir la pièce
+22/11 REMISE CB 15-21/11 (TPE BOUTIQUE) Remise carte bancaire du Z n°3 → 511500 Cartes bancaires à encaisser +8 541,28 €
+Valider
+Affecter
+19/11 VIR SEPA SARL TRANSPORTS BELLET LM2027-0141 Facture LM2027-0141 · SARL Transports Bellet : lettrage automatique +4 896,00 €
+Valider
+Affecter
+16/11 VIR PLACE DE MARCHE VERSEMENT 01-15/11 +543,84 €
+Valider
+Affecter
+15/11 CB FRET EXPRESS 14/11 Pièce reçue, à comptabiliser d'abord : Fret Express (transitaire) FE-27-4410 −222,00 €
+Voir la pièce
+État de rapprochement
+Solde du relevé bancaire au 30/11/2027 49 885,18 €
+Opérations du relevé pas encore comptabilisées (13) -22 218,19 €
+Chèques émis, pas encore débités (0) 0,00 €
+Solde du compte 512 « Banque » en comptabilité 27 666,99 €
+Écart inexpliqué 0,00 €
+En clair Le relevé et la comptabilité concordent : la différence vient seulement des opérations encore à traiter.

@@ -1,0 +1,135 @@
+{
+ "partie": "editeur/journaux-et-statistiques",
+ "ecrans": [
+  {
+   "code": "N25.13",
+   "galerie": "N25.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.13-journaux-liste.html",
+     "titre": "Journaux du système",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.13-journaux-tout-lu.html",
+     "titre": "Journaux du système",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journaux du système"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Source",
+       "Gravité",
+       "Résumé",
+       "Instant",
+       "Effacement",
+       ""
+      ],
+      "exemple": [
+       "Erreur",
+       "Vérification de la nuit",
+       "Erreur",
+       "Écart de la vérification de la nuit : un établissement de te",
+       "03/12/2027 03:11",
+       "S’efface le 03/12/2028",
+       "Marquer comme lu"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Marquer comme lu",
+     "sorte": "affiche",
+     "cible": "N25.13 · Journaux du système",
+     "partie_cible": "editeur/journaux-et-statistiques",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.13-journaux-liste.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.13-journaux-liste.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.18",
+   "galerie": "N25.18",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.18-statistiques-jour.html",
+     "titre": "Statistiques",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.18-statistiques-territoires.html",
+     "titre": "Statistiques",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Statistiques",
+     "Tickets par jour",
+     "Factures par jour",
+     "Établissements par territoire et par activité",
+     "Comptes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Territoire",
+       "Établissements",
+       "Restauration",
+       "Hébergement",
+       "Objets d’occasion"
+      ],
+      "exemple": [
+       "Métropole, Corse comprise",
+       "168",
+       "17",
+       "moins de 10",
+       "moins de 10"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Tickets par jour14 derniers jours · nombres de la table des totaux de ventes par jour, tous établissements.20/1122/1124/1126/1128/1130/1102/",
+     "Factures par jour20/1122/1124/1126/1128/1130/1102/12",
+     "Établissements par territoire et par activitéUn nombre inférieur à 10 s’affiche « moins de 10 » ; aucun nombre ne se montre ni ne se garde p",
+     "Comptes1 031Comptes actifsmoins de 10Cabinets231Établissements"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.18-statistiques-jour.html"
+    }
+   ]
+  }
+ ]
+}

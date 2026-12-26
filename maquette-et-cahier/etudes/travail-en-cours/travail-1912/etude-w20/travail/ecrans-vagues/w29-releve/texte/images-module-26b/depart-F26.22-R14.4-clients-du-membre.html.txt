@@ -1,0 +1,61 @@
+Télécharger les documents · clients du membre
+Annotation de maquette · ne se code pas
+Modernisé · Choix du client sur la page de téléchargement, vu par Paul R. : la liste ne propose que ses dossiers permis.
+F14.13 · la liste s'arrête aux dossiers où le rôle du membre prépare des téléchargements (signataire, chef de mission, collaborateur comptable) ; les dossiers où il est assistant ou en consultation n'y sont pas, sans mention de ceux qui manquent.
+D2 · les droits se relisent au clic.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Télécharger les documents
+Période et documents
+Client
+Mobile Express (SIREN 005 569 900)
+Période
+Ce mois Mois dernier Trimestre en cours Exercice en cours Exercice précédent
+Du
+[CHAMP 01/01/2027]
+Au
+[CHAMP 03/12/2027]
+Les jours sont ceux du calendrier de chaque établissement.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat avec bons de rachat et contrats de dépôt, lus avec la pièce
+[CASE cochee] Avoirs fournisseur
+[CASE] Clôtures du jour (tickets Z)
+[CASE] Relevé des encaissements
+[CASE cochee] Charges (pièces) celles des mois que la période touche
+Établissements
+[CASE cochee] Paris 11e · Oberkampf (PAR)
+[CASE cochee] Montreuil · Croix-de-Chavaux (MTR)
+[CASE cochee] Vincennes · Château (VIN)
+Documents trouvés : 1 482
+Préparer le téléchargement
+Seulement les dossiers où votre rôle prépare des téléchargements
+0641 Mobile Express · Signataire
+0702 Maison Ferrand · Chef de mission
+0633 Lebrun Mobile · Collaborateur comptable
+0655 Troc Multimédia · Collaborateur comptable

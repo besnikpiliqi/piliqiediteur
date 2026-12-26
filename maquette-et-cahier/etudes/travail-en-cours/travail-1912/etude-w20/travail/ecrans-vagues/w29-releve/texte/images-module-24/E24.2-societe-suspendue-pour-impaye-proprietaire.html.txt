@@ -1,0 +1,47 @@
+Société suspendue pour impayé : propriétaire
+Annotation de maquette · ne se code pas
+Ajout · Page d'une société suspendue pour impayé, vue par H. Morel, propriétaire : la cause, le montant dû, « Régler maintenant ».
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Changé · la pastille « Suspendue » devient « Suspendue pour impayé » (abonnements.md l. 63).
+Ajout · sous le bandeau, « 143,08 € TTC restent dus depuis le 15/10/2027 (factures …) » et « Votre société reprend dès que le paiement est confirmé. » ; « Régler maintenant » (propriétaire seul, N24.3) et « Voir les factures de PILIQI » (abonnements.md l. 63).
+Ajout · dans « Ce qui reste possible », deux lignes : « Payer votre abonnement et télécharger vos factures de PILIQI. » et « Recevoir vos factures d'achat. » : ni un impayé ni une suspension ne bloquent jamais ces deux gestes (abonnements.md l. 66).
+Écran touché · la ligne « Clôturer vos caisses, déposer et faire valider vos déclarations de TVA. » reste ici telle que dessinée : elle est corrigée par F24.1, avec sa règle, dans une page à part.
+Données fixes · Atelier Morel (SIREN 001 122 332, H. Morel) est la société de S1 ; ses factures impayées (septembre, octobre et novembre : 58,80 €, 58,80 € et 25,48 € TTC) sont celles de N24.1 ; le reste de la page est celui de S1.
+D5 · la suspension pour impayé a les effets de toute suspension et se lève d'elle-même au paiement confirmé (abonnements.md l. 63).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+HM H. Morel Propriétaire · SARL Atelier Morel
+Vous êtes connecté. Dernière connexion : 02/12/2027 à 18:04.
+AM ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Tableau de bord
+Atelier Morel · SIREN 001 122 332
+Suspendue pour impayé
+Votre société est suspendue
+Tous vos établissements sont en lecture seule : plus aucune vente ni aucun e-mail aux clients. Vous consultez et téléchargez encore vos documents, vous gérez votre équipe, et vos clôtures, déclarations et preuves continuent jusqu'au bout.
+143,08 € TTC restent dus depuis le 15/10/2027 (factures …000009, …000010 et …000011).
+Votre société reprend dès que le paiement est confirmé.
+Régler maintenant Voir les factures de PILIQI
+Ce qui reste possible
+Consulter et télécharger vos documents, registres et journaux.
+Gérer votre équipe et fermer un établissement.
+Clôturer vos caisses, déposer et faire valider vos déclarations de TVA.
+Payer votre abonnement et télécharger vos factures de PILIQI.
+Recevoir vos factures d'achat.
+Ce qui est arrêté
+Créer un ticket, une facture, un avoir, un devis numéroté ou un encaissement.
+Envoyer un e-mail à un client.
+Créer ou rouvrir un établissement, modifier ses paramètres ou ses activités.
+Une question sur la suspension ? Contacter l'éditeur

@@ -1,0 +1,20 @@
+{
+ "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha": [
+  "[light 1280] texte coupé ? B:201>192 | fi-ta:922>920",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? B:201>192 | fi-ta:922>920",
+  "[dark 390] texte coupé ? fi-ta:360>358",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : pg-t | THEAD | TR",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : pg-t | THEAD | TR"
+ ],
+ "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ]
+}

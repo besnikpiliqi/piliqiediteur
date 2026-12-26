@@ -1,0 +1,60 @@
+Factures et devis
+Annotation de maquette · ne se code pas
+Ajout · E8.12 · Dans les réglages « Factures et devis » d'un établissement « Chantiers » : le taux de retenue de garantie par défaut (5 %) et son mode (déduite, caution, consignation), et une ligne qui dit que l'attestation d'assurance se joint d'office aux devis et aux factures des travaux soumis.
+D6 · cahier 4, R79 · attestation d'assurance décennale : la société dépose ses attestations, chaque établissement « Chantiers » désigne celles qui le couvrent ; tout devis et toute facture de travaux soumis à l'assurance décennale joint l'attestation en vigueur ; sans elle, ni émission ni envoi.
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures et devis
+Paiement
+Délai de paiement par défaut * [CHAMP 30] jours L'échéance d'une facture est sa date d'émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi plafonne le délai à 60 jours.
+Devis
+[CASE] Dépannage, réparation ou entretien à domicile
+Le devis porte alors le lieu de l'intervention et, signé chez le client, le droit de rétractation (arrêté du 24 janvier 2017).
+Prix du devis [CHAMP ] € TTC Vide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d'établir le devis.
+Chantiers
+Taux de retenue de garantie par défaut [CHAMP 5] % Au plus 5 % du TTC de chaque situation ; repris par chaque nouveau chantier.
+Mode par défaut
+Retenue déduite de chaque situation
+Caution bancaire
+Consignation
+Un chantier peut en changer à son ouverture.
+Attestation d'assurance
+L'attestation d'assurance décennale en vigueur se joint d'office aux devis et aux factures des travaux soumis à l'assurance décennale.
+Enregistrer

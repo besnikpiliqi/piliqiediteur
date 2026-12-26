@@ -1,0 +1,151 @@
+Tel qu'il est · D113
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 11/01/2027 CD PR IB SV ML
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+À traiter 8
+Comptabilisées 0
+Rejetées 0
+Toutes 8
+15 factures de novembre déjà comptabilisées automatiquement (plateforme agréée, ventes Piliqi)
+Scierie Durand AV-27-0091 · 30/11 · Facture électronique Avoir -312,00 €
+Télécom Pro TP-11-2027 · 28/11 · Facture électronique 95,99 €
+Outillage Pro Lyon OPL-77812 · 24/11 · Facture électronique Immobilisation 7 776,00 €
+Restaurant L'Établi NE-2311-118 · 23/11 · Photo (application mobile) Commentaire 104,00 €
+Station du Pont T-221127-0457 · 21/11 · Photo (application mobile) Lecture 88 % 126,00 €
+Scierie Durand SD-27-1184 · 04/11 · Déposée par le client Doublon 3 744,00 €
+Quincaillerie Martel QM-5631 · 09/11 · Déposée par le client 223,80 €
+Énergie Locale EL-2027-118843 · 03/11 · Facture électronique 375,00 €
+Toutes les pièces
+Scierie Durand AV-27-0091
+Facture électronique · reçue le 30/11/2027 · AV-27-0091.xml
+Données structurées reçues de la plateforme agréée : rien à lire ni à ressaisir
+Scierie Durand AVOIR n° AV-27-0091
+Date : 30/11/2027 Échéance : 04/12/2027 Client : SAS Atelier Morel
+Désignation
+HT
+TVA
+Avoir : planches de chêne retournées (défaut de séchage)
+-260,00
+20 %
+Total HT -260,00 TVA -52,00 Total TTC -312,00
+[CHAMP pc8]
+Écriture proposée · journal des achats
+Compte
+205000 · Logiciels
+207000 · Fonds commercial
+211000 · Terrains
+213500 · Installations générales, agencements
+215400 · Matériel industriel
+215500 · Outillage industriel (atelier de réparation)
+218200 · Matériel de transport
+218300 · Matériel de bureau et informatique
+218400 · Mobilier
+231300 · Constructions et agencements en cours
+601000 · Achats de matières premières (bois, panneaux)
+601100 · Achats de denrées alimentaires
+602200 · Fournitures consommables
+603700 · Variation des stocks de marchandises
+604000 · Prestations incorporées (façonnage)
+606100 · Énergie (électricité, gaz)
+606110 · Électricité
+606140 · Carburant
+606300 · Petit équipement et outillage
+606400 · Fournitures administratives
+606800 · Produits d'accueil et d'entretien
+607010 · Achats d'épicerie fine
+607020 · Achats de vins et spiritueux
+607040 · Achats de rhums et vins · Martinique
+607050 · Achats d'épicerie · Martinique
+607100 · Achats de boissons alcoolisées
+607200 · Achats de boissons sans alcool
+607300 · Achats de téléphones neufs
+607400 · Achats de téléphones d'occasion (régime de la marge)
+607410 · Achats de consoles et jeux d'occasion (régime de la marge)
+607420 · Achats d'ordinateurs et tablettes d'occasion (régime de la marge)
+607500 · Achats de pièces détachées
+607600 · Achats d'accessoires
+607800 · Achats de jeux vidéo et consoles neufs
+612200 · Crédit-bail mobilier
+613200 · Loyers immobiliers
+613500 · Locations de matériel
+615200 · Entretien des locaux et de la climatisation
+615500 · Entretien et réparations
+616000 · Primes d'assurance
+616100 · Assurance multirisque
+622200 · Commissions de réservation
+622600 · Honoraires
+622800 · Commissions de la place de marché
+623000 · Publicité
+623400 · Cadeaux à la clientèle
+624100 · Transports sur achats et dédouanement
+624200 · Transports sur ventes
+625100 · Déplacements
+625110 · Voyages et déplacements
+625600 · Missions (hébergement)
+625700 · Réceptions
+626000 · Télécommunications
+627000 · Services bancaires
+627800 · Commissions sur cartes bancaires
+628100 · Abonnements (caisse certifiée, outils de diagnostic)
+628400 · Blanchisserie
+635110 · Cotisation foncière des entreprises
+635120 · Taxe foncière
+Montant HT [CHAMP -260,00]
+TVA
+Sans TVA
+5,5 %
+10 %
+20 %
+Fournisseur : Scierie Durand (F0042 · compte 401000) Date 30/11/2027 · échéance 04/12/2027
+Total HT -260,00 € TVA déductible -52,00 € Total TTC -312,00 €
+Concorde avec le total du document
+Valider l'écriture
+Rejeter

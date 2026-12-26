@@ -1,0 +1,69 @@
+Pièce ouverte d'un expert-comptable déclaré : fichiers reçus et documents joints
+Annotation de maquette · ne se code pas
+Ajout · Pièce ouverte de l'expert-comptable déclaré (N14.1, partie 14), au même endroit et avec les mêmes gestes que celle du cabinet lié : les fichiers reçus, les documents joints et le motif de sa question. Seul ce qui est encadré est nouveau.
+Données fixes · la pièce ouverte est une facture d'achat (F-2027-0988, Distrib. Électro Ouest, Nantes · Talensac) et non le rachat de l'image d'origine : seuls les achats, les avoirs fournisseur et les charges ont des fichiers reçus et des documents joints (achats-et-stock.md l. 30 ; charges-et-tva.md l. 30) ; le rachat du livre de police s'ouvre comme avant, rien n'y change.
+Ajout · le bloc « Fichiers reçus » : chaque fichier, son type, sa taille, « Télécharger » (copie nettoyée ou fichier reçu, en pièce jointe) ; un fichier « Bloqué » le dit (isolation-cabinets.md l. 24).
+Ajout · le bloc « Documents joints » (Q20.8, recommandation appliquée (a) ; isolation-cabinets.md l. 24).
+Ajout · « Poser une question » demande un motif : « Pièce illisible », « Pièce incomplète (pages manquantes) », « Ce n'est pas la facture de cet achat » ou « Autre » (echanges-cabinet-client.md l. 24).
+Q20.8, recommandation appliquée (a) · le comptable lit chacun de ces fichiers avec l'achat, sous la même case, et ils entrent dans le ZIP du mois (isolation-cabinets.md l. 24 ; emails-audit-fichiers.md l. 73).
+D1 · les documents joints sont des fichiers reçus de la piste d'audit : dix ans avec l'achat (achats-et-stock.md l. 32).
+IL20.2 · le comptable ne lit jamais un contact, un compte ni un document de fiche de fournisseur, et n'écrit rien de cette partie (isolation-cabinets.md l. 24).
+Données fixes · facture F-2027-0988 du 03/11/2027 de la partie 14 (1 840,00 € HT, 2 208,00 € TTC) ; fichiers et question inventés.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · suivi des pièces de novembre 2027
+Journaux
+Mois par mois
+Suivi des pièces
+Facture d'achat n° F-2027-0988
+Facture n° F-2027-0988
+03/11/2027 · Distrib. Électro Ouest · Nantes · Talensac
+Consoles et manettes 1 840,00 €
+TVA 20 % 368,00 €
+Total TTC 2 208,00 €
+Fichiers reçus
+1 · facture-F-2027-0988.pdf
+Accepté
+PDF · 356 Ko · reçu le 03/11/2027 à 15:20 par H. Perrin
+Télécharger
+2 · IMG_1980.jpg
+Accepté
+Copie nettoyée de IMG_1980.HEIC · reçu le 03/11/2027 à 15:21 par H. Perrin
+Télécharger
+3 · facture-F-2027-0988-page-3.jpg
+Bloquée
+JPEG · 1,6 Mo · reçu le 03/11/2027 à 15:21 par H. Perrin
+Le contrôle des fichiers a bloqué ce fichier : il ne se télécharge plus. Demandez une nouvelle copie à votre fournisseur.
+Télécharger
+Documents joints
+bon-de-livraison-BL-5521.pdf
+Accepté
+Bon de livraison · PDF · 201 Ko · reçu le 03/11/2027 à 15:24 par H. Perrin
+Télécharger
+Question de Jean P. · 03/12/2027
+La page 3 est coupée en bas. Pouvez-vous envoyer une copie lisible ?
+Motif de la question
+Pièce illisible
+Pièce incomplète (pages manquantes)
+Ce n'est pas la facture de cet achat
+Autre
+Votre question [CHAMP ]
+Remettre à traiter
+Poser une question
+Marquer traitée

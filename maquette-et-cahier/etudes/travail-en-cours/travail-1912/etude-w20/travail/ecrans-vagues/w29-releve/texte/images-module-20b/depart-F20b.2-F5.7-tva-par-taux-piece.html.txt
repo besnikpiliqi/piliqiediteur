@@ -1,0 +1,126 @@
+Nouvelle facture d'achat
+Annotation de maquette · ne se code pas
+Correction proposée · F5.7 · Le total et la TVA de la saisie d'une facture d'achat. Aujourd'hui : la TVA se calcule ligne par ligne et s'additionne ; les montants de la facture ne se saisissent pas ; aucune tolérance. Proposé : la TVA proposée par taux (total HT du taux × taux, arrondi une fois), remplacée par celle de la facture, avec les tolérances de la règle et la marque « TVA à vérifier ».
+Source · prix-et-tva-des-achats.md : « Achats ».
+Note · le détail des états de cette section (écart accepté, confirmation, marque) est dessiné en E5.5.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+N° de facture du fournisseur * [CHAMP DM-2027-12-0517]
+Date de la facture du fournisseur * [CHAMP 03/12/2027]
+Escompte obtenu [CHAMP ] € HT, s'il figure sur la facture.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+CHG-USBC20 · Chargeur USB-C 20 W
+50
+12,87 €
+20 %
+643,50 €
+Retirer
+CAB-USBC1 · Câble USB-C 1 m
+40
+5,48 €
+20 %
+219,20 €
+Retirer
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP ]
+Total du lot hors TVA [CHAMP ] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Ajouter le lot
+Total de la facture d'achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA)
+TVA par taux
+Taux
+Base HT proposée
+Base HT de la facture
+TVA proposée
+TVA de la facture
+20 %
+862,70 €
+[CHAMP 862,70]
+172,54 €
+[CHAMP 172,55]
+PILIQI accepte ces montants sans rien demander jusqu'à 0,02 € d'écart par ligne pour le HT et 1 centime par ligne du taux pour la TVA.
+Créer
+Annuler

@@ -1,0 +1,470 @@
+{
+ "partie": "1c",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 28,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 32,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 36,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 40,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 44,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 48,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 52,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.2-fiche-fournisseur-administrateur",
+   "index": 14,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 14,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.12-apercu-pdf-description-comptabilite-description",
+   "raison": "W20 : écran dessiné (E023, W20d)",
+   "w20": "W20d",
+   "page": "images-module-11-N11.1-lecture-seule",
+   "index": 23,
+   "libelle": "Télécharger la description (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-fichier-liste-operations-banque-societe-telechar",
+   "raison": "W20 : écran dessiné (E070, W20d)",
+   "w20": "W20d",
+   "page": "images-module-11-N11.7-banque-lecture-seule",
+   "index": 23,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.2-apercu-pdf-livre-journal-societe",
+   "raison": "W20 : écran dessiné (E040, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.2-lecture-seule",
+   "index": 22,
+   "libelle": "Télécharger le livre-journal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.8-apercu-pdf-tableau-immobilisations-amortissement",
+   "raison": "W20 : écran dessiné (E093, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.8-immobilisations-administrateur",
+   "index": 22,
+   "libelle": "Télécharger le tableau des immobilisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.11-apercu-pdf-comptes-annuels-arretes",
+   "raison": "W20 : écran dessiné (E160, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.11-lecture-seule",
+   "index": 22,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+   "index": 30,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 36,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2:P10-profil-expert-comptable (#22)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2-P10-profil-expert-comptable",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-mettre-service-double-authentification-e",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2:P10-profil-expert-comptable (#23)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2-P10-profil-expert-comptable",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2b:P10-profil-expert-comptable-v2 (#22)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-mettre-service-double-authentification-e",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2b:P10-profil-expert-comptable-v2 (#23)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2b:P10-profil-expert-comptable-v2 (#24)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 24,
+   "libelle": "Télécharger mes données",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-attente",
+   "index": 3,
+   "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-courrier-epuise",
+   "index": 3,
+   "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-expire-bientot",
+   "index": 3,
+   "libelle": "CR C. Roux Administrateur · SARL Garage Lambert"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-piece-deposee",
+   "index": 3,
+   "libelle": "BL B. Lacroix Administrateur · SAS Librairie Vasseur"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-2c-VS1-verification-administrateur-valide",
+   "index": 3,
+   "libelle": "JB J. Bonnet Administrateur · SAS Brasserie du Quai"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-04-N4.2-fiche-fournisseur-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-10-N10.6-recettes-sans-banque",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-10-N10.6-ventes-portee-limitee",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-15-F15.7-098-administrateur",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-17-F17.22-F15.7-098-administrateur",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 3,
+   "libelle": "AR A. Roux Administrateur · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-18-F18.9-F17.22-F15.7-098-administrateur",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-18-N18.4-societe-compte-paie-en-lecture-seule",
+   "index": 3,
+   "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-21-E21.3-084-remunerations-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-21-N21.1-donnees-personnelles-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 3,
+   "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-22-F21b.2-F15.7-098-administrateur-bande",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-23-N23.5-integrations-administrateur",
+   "index": 3,
+   "libelle": "AB A. Bernard Administrateur de tous les établissements"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-24-E24.1-verification-validee-abonnement-administrateur",
+   "index": 3,
+   "libelle": "MB M. Bailly Administrateur de tous les établissements"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-24-E24.7-a-attribuer-sans-le-bouton",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur d’une sélection"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "images-module-24-N24.1-abonnement-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur d’une sélection"
+  }
+ ]
+}

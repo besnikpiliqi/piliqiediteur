@@ -1,0 +1,10 @@
+commun/tables-de-la-base : 6 problème(s) ; 0 avis ; règles au commit : 84734c3d ; taille assemblée : 33565 (cible 34500, limite 40000)
+annexes : tables-de-la-base.donnees-2.md 32939, tables-de-la-base.donnees-3.md 31390, tables-de-la-base.donnees.md 33859
+citations : id 121, inconnu 1
+problèmes par contrôle : C11 2, C12 2, C22 2
+PROBLÈME	[C11] 2 citation(s) de forme refusée, identifiant entre accents graves (`fichier.md:N`) au lieu de fichier.md:N : tables-de-la-base.md:109, tables-de-la-base.donnees-2.md:160
+PROBLÈME	[C11] 1 citation(s) de forme refusée, fichier inconnu, ou fichier du cahier sans cahier/2/ : inconnu-zz.md:3 (tables-de-la-base.md:79)
+PROBLÈME	[C12] citation vers une ligne vide ou inexistante : isolation-et-lectures.md:9999 (tables-de-la-base.md:71)
+PROBLÈME	[C12] citation vers une ligne vide ou inexistante : isolation-et-lectures.md:9999 (tables-de-la-base.donnees-2.md:350)
+PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles (comptes-et-equipe.md:33 : le propriétaire a d'office les autorisations de vente dans chaque établissement de sa société, sans case), écrit 1 fois : tables-de-la-base.md:75
+PROBLÈME	[C22] « Je facture moi-même ici », retiré des règles (comptes-et-equipe.md:34 : dans un établissement d'un cabinet, le propriétaire a d'office « Facturer », sans case), écrit 1 fois : tables-de-la-base.donnees-2.md:378

@@ -1,0 +1,2979 @@
+[
+{
+"page": "03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "13:N13.4-comptabilite-assistant-brouillard",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "13:N13.4-comptabilite-lien-insuffisant",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "PR Paul R. Membre du cabinet"
+},
+{
+"page": "14:E14.1-charges-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.1-menu-du-compte-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.2-noter-une-ca3",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.2-tva-credit-a-verifier",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.3-telechargement-expire",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.3-telecharger-etat-du-stock",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.4-banque-lecture-seule",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.4-comptabilite-lecture-seule",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.4-identite-en-lecture-seule",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:E14.4-parametres-fiscaux-en-lecture-seule",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:F14.10-tva-du-mois-votre-tableau-de-bord",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:F14.9-types-de-charge-montres-au-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.1-ventes-et-achats-case-fermee",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.1-ventes-et-achats-journaux",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.1-ventes-et-achats-mois-par-mois",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.1-ventes-et-achats-piece-ouverte",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.1-ventes-et-achats-suivi-des-pieces",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.2-etat-du-stock-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.2-etat-du-stock-sans-produit",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.3-bonjour-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.3-bonjour-expert-comptable-rien-a-faire",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.4-tva-sur-la-marge-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "14:R14.1-avant-votre-lien",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "14:R14.1-case-close",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "14:R14.1-journal-clotures",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:Q16.2-tuiles-et-graphique-de-la-synthese",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "14:R14.1-mois-sans-piece",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "14:R14.1-role-assistante",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:Q16.2-tuiles-et-graphique-de-la-synthese",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "14:R14.2-charges-assistante",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:Q16.2-tuiles-et-graphique-de-la-synthese",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "14:R14.2-fenetre-ajouter-une-charge-assistante-apres",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "15:N15.1-echanges-sans-echange",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "15:N15.2-nouvelle-demande-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "15:R15.1-echanges-consultation",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "15:R15.1-echanges-question-close-et-fil-clos",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "16:F16.16-comptabilite-assistant",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "16:F16.17-controles-ecart-du-rapprochement",
+"zone": "contenu",
+"libelle": "Banque",
+"sorte": "cible changée",
+"avant": [
+"13:N13.4-comptabilite-tenue-par-le-cabinet-banque",
+false
+],
+"apres": [
+"16:F16.17-banque-etat-de-rapprochement",
+false
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.1-classer-sans-ecriture",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-fichier-depot-societe-telecharge-piece-jointe-ju",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-joindre-a-une-ecriture",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-joindre-a-une-operation-bancaire",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-justificatifs-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-pieces-acces-incomplets",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-pieces-exercice-clos",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-pieces-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-pieces-expert-comptable-declare-apres-classement",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-pieces-expert-comptable-declare-apres-jointure-p",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.1-pieces-expert-comptable-declare-apres-jointure-p-2",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "16:N16.11-fenetre-ecriture-depuis-un-modele-apres",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "16:N16.12-regles-du-dossier-refus",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.12-regles-du-dossier-vue-par-ines",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.3-lettrage-partiel",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.3-lettrage-total",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.3-liste-apres-validation-lot-propositions-pretes",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.3-piece-rejetee-avec-son-motif-onglet-rejetees",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.4-banque-apres-validation-proposition-affectation",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.4-operation-classee-attente-compte-4711-cote-cabin",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.5-editions-du-dossier",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:N16.6-fiche-ecriture-validee",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:R16.3-pieces-assistante",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "16:R16.3-pieces-tenue-par-mon-cabinet",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:R16.4-banque-tenue-par-mon-cabinet",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:R16.6-comptes-balance",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:R16.6-comptes-clients",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:R16.6-comptes-fournisseurs",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:R16.6-comptes-grand-livre",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "16:R16.6-comptes-grand-livre-sans-mouvement",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "17:F17.12-E14.1-charges-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:F17.12-F14.9-types-de-charge-montres-au-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:F17.12-F16.16-comptabilite-assistant",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "17:F17.12-N13.4-comptabilite-assistant-brouillard",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "17:F17.4-E14.2-noter-une-ca3",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:F17.4-E14.2-tva-credit-a-verifier",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.1-cloture-etape-1-controles-bloquants",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.1-cloture-etape-2-rapprochements-et-lettrages",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.1-cloture-etape-4-revision-visee",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.1-cloture-etape-5-comptes-arretes",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.1-cloture-exercice-clos",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.1-cloture-role-refuse",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.10-impots-et-taxes-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.12-apercu-piece-charge",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.12-suppression-charge-confirmation",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.12-suppression-charge-confirmation-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.13-fenetre-viser-la-feuille-apres",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "17:N17.13-feuille-maitresse-d-un-cycle-prete",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "17:N17.13-feuille-maitresse-d-un-cycle-refus-role",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "17:N17.15-fenetre-viser-la-revision-niveau-3-apres",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.15-revision-de-l-exercice-visee-niveau-3",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.2-liasse-deposee-et-notee",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.3-attestation-refusee",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.3-livrables-composer-et-attestation",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.3-livrables-remis-et-remplaces",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.4-correction-credit-tva-depart-champ-edition",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.4-correction-credit-tva-depart-champ-edition-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.4-modification-credit-tva-depart-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.4-modification-credit-tva-depart-expert-comptable-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:N17.4-temps-passe-du-dossier-par-membre",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.6-lettre-de-mission-envoyer-au-client-et-versions",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.6-lettre-de-mission-modele-et-rubriques",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:N17.9-controles-de-la-comptabilite-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "17:R17.1-tva-collaboratrice-prepare-sans-valider",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "17:R17.1-tva-sans-chef-de-mission",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:R17.1-tva-societe-suspendue",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:Q16.2-tuiles-et-graphique-de-la-synthese",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "PR Paul R. Membre du cabinet"
+},
+{
+"page": "17:R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:R17.2-controles-assistante-lecture",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "17:R17.2-controles-collaboratrice-comptable",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "17:R17.4-mission-collaboratrice-son-temps",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "17:R17.4-mission-lettre-non-signee",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "17:R17.4-mission-signataire-lettre-a-signer",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "18:N18.2-dsn-teletransmise-piliqi-option-question-q18-2",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:N18.4-expert-comptable-variables-du-mois",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.4-relance-demande-variables-envoyee-echange-paie",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.5-expert-comptable-dsn-notee",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.5-expert-comptable-remunerations",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.6-expert-comptable-associes-et-reglages",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.6-expert-comptable-distribution-et-2777",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.6-fenetre-noter-distribution-vue-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:N18.6-fenetre-noter-paiement-2777-vue-expert-comptable-apres",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "18:Q18.2-dsn-qui-depose-option-a",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.1-conseil-et-is-estimation-remise",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-dossier-sans-signataire",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-partage-ferme-juridique",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-partage-ferme-paie",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-conseil-0427-marc-l",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-conseil-0641-marc-l",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-conseil-0655-sarah-v",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-juridique-0427-ines-b",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-juridique-0427-sarah-v",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-juridique-0512-ines-b",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-juridique-0512-paul-r",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "PR Paul R. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-juridique-0633-ines-b",
+"zone": "contenu",
+"libelle": "Banque",
+"sorte": "cible changée",
+"avant": [
+"13:N13.4-comptabilite-tenue-par-le-cabinet-banque",
+false
+],
+"apres": [
+"16:F16.17-banque-etat-de-rapprochement",
+false
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-juridique-0655-sarah-v",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-paie-0427-ines-b",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-paie-0427-marc-l",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-paie-0512-ines-b",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-paie-0512-paul-r",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"affichage",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "PR Paul R. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+"zone": "contenu",
+"libelle": "Banque",
+"sorte": "cible changée",
+"avant": [
+"13:N13.4-comptabilite-tenue-par-le-cabinet-banque",
+false
+],
+"apres": [
+"16:F16.17-banque-etat-de-rapprochement",
+false
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-role-sans-acces-paie-0641-marc-l",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.1-onglets-societe-suspendue",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+false
+],
+"apres": [
+"16:R16.1-synthese-lien-insuffisant",
+true
+],
+"compte": "PR Paul R. Membre du cabinet"
+},
+{
+"page": "18:R18.2-paie-et-dsn-aucune-paie",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.2-paie-et-dsn-dsn-deposee",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "18:R18.2-paie-et-dsn-dsn-rejetee",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.2-paie-et-dsn-etablissements-employeurs",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "18:R18.2-paie-et-dsn-proprietaire-sans-role",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "18:R18.3-juridique-associe-unique-dirigeant",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-dans-piliqi",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "18:R18.3-juridique-comptes-a-approuver",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.3-juridique-comptes-approuves",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "18:R18.3-juridique-delai-passe",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"compte": "ML Marc L. Membre du cabinet"
+},
+{
+"page": "19:E19.13-etat-du-stock-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "19:N19.1-comptages-et-casses-expert-comptable",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "19:N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "20:E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "20:N20.1-fil-comptable-clos",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "20:N20.1-relance-envoyee-demande-comptable",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+"zone": "contenu",
+"libelle": "Pièce manquante 0",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"sans_effet",
+false
+]
+},
+{
+"page": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+"zone": "contenu",
+"libelle": "Pièce manquante 1",
+"sorte": "élément retiré",
+"avant": [
+"affichage",
+false
+],
+"apres": null
+},
+{
+"page": "21:R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "23:R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:R16.1-synthese-societe-suspendue",
+false
+],
+"apres": [
+"16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+true
+],
+"compte": "CD Claire D. Propriétaire du cabinet"
+},
+{
+"page": "23:R23.2-banque-versement-du-prestataire-a-affecter",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+false
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "23:R23.2-banque-versement-du-prestataire-affecte",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"26b:F14.11a-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "26b:F14.11a-R18.2-paie-et-dsn-dsn-a-deposer",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "26b:F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"26b:F14.11a-R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "IB Inès B. Membre du cabinet"
+},
+{
+"page": "26b:F14.11b-identite-type-d-activite",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+},
+{
+"page": "26b:F18.19-R18.2-paie-et-dsn-dsn-a-deposer",
+"zone": "contenu",
+"libelle": "Synthèse",
+"sorte": "cible changée",
+"avant": [
+"16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+true
+],
+"apres": [
+"16:R16.1-synthese-tenue-par-mon-cabinet",
+true
+],
+"compte": "SV Sarah V. Membre du cabinet"
+},
+{
+"page": "roles:REF-5-menu-expert-comptable-declare",
+"zone": "menu",
+"libelle": "Échanges",
+"sorte": "cible changée",
+"avant": [
+"18:N18.4-expert-comptable-variables-du-mois",
+false
+],
+"apres": [
+"15:N15.1-echanges-expert-comptable",
+false
+],
+"compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+}
+]

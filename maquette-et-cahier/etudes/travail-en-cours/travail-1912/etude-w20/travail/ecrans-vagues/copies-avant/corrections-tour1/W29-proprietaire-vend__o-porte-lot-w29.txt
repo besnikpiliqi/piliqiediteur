@@ -1,0 +1,102 @@
+== A. Montants : 0 problème(s)
+== B. Consignes justes avant le dessin : 0 problème(s)
+== C. Pages corrigées : 0 problème(s)
+== D. Liens et documents : 0 problème(s)
+== E. Écrans : 0 problème(s)
+== Reste à dessiner : 0 page(s) (pas encore dessiné)
+== F. Reste à retirer (coordinateur) : 0 page(s)
+== G. Reste à relier (maquette cliquable, après le dessin) : 93 lien(s)
+   parties/08/decisions.json : règle « contenu|continuer| » mène encore à 1:A-creation-etape-3
+   parties/1/decisions.json : A-creation #31 « Continuer » mène encore à 1:A-creation-etape-3
+   parties/1/decisions.json : élément #27 de la page retirée 1:A-creation-etape-3
+   parties/1/decisions.json : élément #30 de la page retirée 1:A-creation-etape-3
+   parties/1/decisions.json : élément #31 de la page retirée 1:A-creation-etape-3
+   parties/1/decisions.json : A-creation-etape-4 #29 « Modifier » mène encore à 1:A-creation-etape-3
+   parties/1/decisions.json : A-creation-etape-4 #30 « Retour » mène encore à 1:A-creation-etape-3
+   parties/1/decisions.json : élément #38 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #43 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #49 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #57 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #39 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #44 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #50 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #38 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #43 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #49 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #57 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : B-equipe #32 «  » mène encore à 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #40 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #46 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #52 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #41 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #47 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #53 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #40 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #46 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #52 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #42 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #48 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #54 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #43 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #49 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #55 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #42 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #48 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #54 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #41 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #47 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #53 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #42 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #48 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #54 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #41 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #47 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #53 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #45 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #51 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #46 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #52 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #45 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #51 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #30 de la page retirée 1:B-cocher-je-vends
+   parties/1/decisions.json : élément #31 de la page retirée 1:C1-refus-caisse-ouverte
+   parties/1/decisions.json : élément #30 de la page retirée 1:C2-refus-mot-de-passe
+   parties/1/decisions.json : élément #7 de la page retirée 1:A-creation-etape-3
+   parties/12/decisions.json : E12.6-limites-occasion #32 « Continuer » mène encore à 1:A-creation-etape-3
+   parties/2/decisions.json : élément #3 de la page retirée 2:L2-lien-vente
+   parties/2/decisions.json : élément #3 de la page retirée 2:L2-lien-vente-mot-de-passe
+   parties/2/decisions.json : élément #2 de la page retirée 2:L2-lien-vente
+   parties/2/decisions.json : élément #2 de la page retirée 2:L2-lien-vente-mot-de-passe
+   parties/2/decisions.json : L3-lien-confirmation #5 « Retour » mène encore à 2:L2-lien-vente
+   parties/2/decisions.json : L3-lien-case-non-cochee #5 « Retour » mène encore à 2:L2-lien-vente
+   parties/2/decisions.json : L3-lien-trop-de-courriers #5 « Retour » mène encore à 2:L2-lien-vente
+   parties/2/decisions.json : L3-lien-confirmation #3 « Modifier » mène encore à 2:L2-lien-vente
+   parties/2/decisions.json : L3-lien-case-non-cochee #3 « Modifier » mène encore à 2:L2-lien-vente
+   parties/2/decisions.json : L3-lien-trop-de-courriers #3 « Modifier » mène encore à 2:L2-lien-vente
+   parties/2/decisions.json : règle « contenu|continuer| » mène encore à 2:L2-lien-vente
+   parties/2b/decisions.json : L3-lien-adresse-introuvable #5 « Retour » mène encore à 2:L2-lien-vente
+   parties/2b/decisions.json : L1-lien-avertissement-v2 #1 « Continuer » mène encore à 2:L2-lien-vente
+   parties/2b/decisions.json : L1-lien-diffusion-partielle-v2 #1 « Continuer » mène encore à 2:L2-lien-vente
+   parties/2b/decisions.json : L3-lien-adresse-introuvable #3 « Modifier » mène encore à 2:L2-lien-vente
+   _reliure.json : liens de la page retirée 1:A-creation-etape-3
+   _reliure.json : liens de la page retirée 1:B-cocher-je-vends
+   _reliure.json : liens de la page retirée 1:C1-refus-caisse-ouverte
+   _reliure.json : liens de la page retirée 1:C2-refus-mot-de-passe
+   _reliure.json : liens de la page retirée 2:L2-lien-vente
+   _reliure.json : liens de la page retirée 2:L2-lien-vente-mot-de-passe
+   _reliure.json : 2b:L1-lien-avertissement-v2 #1 mène encore à 2:L2-lien-vente
+   _reliure.json : 2b:L1-lien-diffusion-partielle-v2 #1 mène encore à 2:L2-lien-vente
+   _reliure.json : 2b:L3-lien-adresse-introuvable #3 mène encore à 2:L2-lien-vente
+   _reliure.json : 2b:L3-lien-adresse-introuvable #5 mène encore à 2:L2-lien-vente
+   _reliure.json : 08:E8.8-creation-limites-connues #22 mène encore à 1:A-creation-etape-3
+   _reliure.json : 08:E8.8-creation-premier-hebergement #22 mène encore à 1:A-creation-etape-3
+   _reliure.json : 08:E8.8-creation-code-68-20-logements #22 mène encore à 1:A-creation-etape-3
+   _reliure.json : 08:F8.2-creation-code-55-restauration #22 mène encore à 1:A-creation-etape-3
+   _reliure.json : 12:E12.6-limites-occasion #32 mène encore à 1:A-creation-etape-3
+   parties/_global.json : la page retirée 1:A-creation-etape-3 y est encore
+   parties/_global.json : la page retirée 1:B-cocher-je-vends y est encore
+   parties/_global.json : la page retirée 1:C1-refus-caisse-ouverte y est encore
+   parties/_global.json : la page retirée 1:C2-refus-mot-de-passe y est encore
+   parties/_global.json : la page retirée 2:L2-lien-vente y est encore
+   parties/_global.json : la page retirée 2:L2-lien-vente-mot-de-passe y est encore
+TOTAL : 93 (dont 0 à dessiner, 0 à retirer et 93 à relier)

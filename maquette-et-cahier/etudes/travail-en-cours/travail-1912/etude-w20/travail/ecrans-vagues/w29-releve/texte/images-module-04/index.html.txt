@@ -1,0 +1,647 @@
+Module 4 · images
+Partie 4 · clients, fournisseurs de la société, services, VIES
+74 écrans, chacun en mode clair et sombre, à 1 280 px et à 390 px (296 images, au facteur 2) : 32 écrans nouveaux, 33 ajouts aux écrans existants et 9 corrections proposées. Données fictives, ancrées au 03/12/2027. Chaque écran s'ouvre aussi en page HTML autonome ; les recommandations appliquées pour les questions (Q4.1 à Q4.8) et les textes proposés sont dans LISEZMOI.md .
+Écrans nouveaux
+N4.1 · Les fournisseurs de la société
+N4.2 · La fiche d'un fournisseur de la société
+N4.3 · Vérifier sur VIES
+N4.4 · TGCA et engagement stock
+N4.5 · Les données personnelles du client
+N4.6 · Les fiches à anonymiser
+N4.7 · Importer
+Ajouts aux écrans existants
+E4.1 · Clients (liste)
+E4.2 · Créer Client
+E4.3 · Fiche d'un client
+E4.4 · Création rapide d'un client
+E4.5 · Services (liste)
+E4.6 · Nouveau service
+E4.7 · Fournisseurs de l'établissement
+E4.8 · Nouveau fournisseur et sa fiche
+E4.10 · Créer Facture
+E4.11 · Nouvelle facture d'achat
+E4.12 · Charges
+Corrections proposées
+F4.2 · F4.2
+F4.3 · F4.3
+F4.4 · F4.4
+F4.5 · F4.5
+F4.6 · F4.6
+F4.7 · F4.7
+F4.8 · F4.8
+F4.11 · F4.11
+F4.12 · F4.12
+Écrans nouveaux
+Écrans de la partie 4 qui n'existent pas dans la maquette (N4.1 à N4.7), dessinés dans le style des modules 1 à 3.
+N4.1 · Les fournisseurs de la société — La page de l'espace de la société : liste, archivés, états, vue d'un administrateur, création et ses refus.
+Fournisseurs de la société · liste
+Nouveau N4.1-fournisseurs-de-la-societe
+La page « Fournisseurs » de l'espace de la société : trois tuiles (fournisseurs, achats de l'année, archivés), filtres Actifs, Archivés, Tous, pays ou territoire, recherche, colonnes SIREN, SIRET, n° de TVA, « Créée dans », achats de l'année et dernière facture, menu « ⋯ » de la ligne ouvert, boutons « Exporter » et « Nouveau fournisseur ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fournisseurs · modifier un fournisseur
+Nouveau N4.1-modification-fournisseur-societe-formulaire-remp
+Le formulaire de modification d'un fournisseur de la société, rempli avec sa fiche. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fournisseurs de la société · archivés
+Nouveau N4.1-fournisseurs-de-la-societe-archives
+Le filtre « Archivés » : les fournisseurs retirés de tous les établissements, la puce « Archivé » sur chaque ligne, « Restaurer » dans le menu « ⋯ ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fournisseurs de la société · aucune fiche
+Nouveau N4.1-fournisseurs-de-la-societe-vide
+La page avant toute fiche : trois tuiles à zéro et la phrase de la règle, avec « Nouveau fournisseur ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fournisseurs de la société · aucun établissement ne revend d'articles
+Nouveau N4.1-fournisseurs-de-la-societe-sans-revente
+La page d'une société dont aucun établissement n'a coché « Revente d'articles » : aucune fiche de fournisseur, la phrase de la règle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fournisseurs de la société · vue d'un administrateur d'une sélection d'établissements
+Nouveau N4.1-fournisseurs-de-la-societe-administrateur
+La page d'un administrateur dont la portée est une sélection d'établissements : « Créée dans » écrit « — » pour une fiche créée dans un établissement hors de sa portée, que rien ne nomme ; les achats de l'année sont ceux de sa portée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau fournisseur · fenêtre de la page de la société
+Nouveau N4.1-nouveau-fournisseur
+La fenêtre de création d'une fiche de fournisseur dans l'espace de la société : pays ou territoire en liste, nom, SIREN exigé pour un fournisseur établi en France, SIRET facultatif, n° de TVA, adresse, téléphone, e-mail. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau fournisseur · SIRET déjà pris dans la société
+Nouveau N4.1-nouveau-fournisseur-siret-deja-pris
+Le refus d'un SIRET déjà porté par un autre fournisseur de la société, dans l'espace de la société : le message dit d'afficher les fournisseurs archivés pour le restaurer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau fournisseur · SIREN de la société elle-même
+Nouveau N4.1-nouveau-fournisseur-siren-de-la-societe
+Le refus du SIREN de la société sur une fiche de fournisseur : le message ne nomme aucun établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau fournisseur · même SIREN qu'une fiche existante
+Nouveau N4.1-nouveau-fournisseur-doublon-de-siren
+L'alerte de doublon : plusieurs fiches d'un même SIREN (plusieurs SIRET) sont permises, l'alerte demande seulement de vérifier que ce n'est pas un doublon. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N4.2 · La fiche d'un fournisseur de la société — Identité, achats par établissement, archivage et restauration, vue d'un administrateur.
+Fiche d'un fournisseur · espace de la société
+Nouveau N4.2-fiche-fournisseur-de-la-societe
+La fiche d'un fournisseur dans l'espace de la société : identité (SIREN, SIRET, n° de TVA, adresse, téléphone, e-mail), phrase grise « Créée le … dans … par … · modifiée le … », tableau « Achats par établissement », boutons « Modifier » et « Archiver ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un fournisseur · archivé
+Nouveau N4.2-fiche-fournisseur-de-la-societe-archive
+La fiche d'un fournisseur archivé : puce « Archivé », bandeau « Ce fournisseur n'est plus proposé dans vos établissements. », bouton « Restaurer » à la place de « Archiver ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Archiver un fournisseur · fenêtre
+Nouveau N4.2-archiver-un-fournisseur
+La fenêtre « Archiver ce fournisseur » : la phrase de la règle (il n'est plus proposé, un achat en brouillon chez lui ne peut plus se valider), rien n'est supprimé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un fournisseur · vue d'un administrateur d'une sélection
+Nouveau N4.2-fiche-fournisseur-administrateur
+La fiche vue par un administrateur d'une sélection d'établissements : le tableau « Achats par établissement » ne montre que les établissements de sa portée, et la phrase grise ne dit rien d'une écriture faite hors de sa portée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N4.3 · Vérifier sur VIES — La fenêtre de la fiche d'un client de l'Union : avant, valide, non valide, indisponible, sans n° de consultation, nom différent.
+Vérifier sur VIES · avant la réponse
+Nouveau N4.3-vies-avant
+La fenêtre ouverte depuis le menu « ⋯ » de la fiche : le n° à vérifier et son pays, la phrase qui dit à quoi sert la vérification, « Vérifier » et « Fermer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérifier sur VIES · réponse valide
+Nouveau N4.3-vies-valide
+La fenêtre « Vérifier sur VIES » après une réponse « Valide » : le n° et son pays, la puce de l'état, le n° de consultation, le n° de TVA de la société envoyé comme demandeur, le nom et l'adresse renvoyés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérifier sur VIES · réponse non valide
+Nouveau N4.3-vies-non-valide
+La réponse « Non valide » : la vente ne peut pas être exonérée ; le message de la règle propose de vérifier le n° avec le client ou d'émettre avec la TVA française. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérifier sur VIES · VIES indisponible
+Nouveau N4.3-vies-indisponible
+L'état « VIES indisponible » : aucune réponse du pays, rien de gardé comme preuve, la phrase de la règle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérifier sur VIES · société sans n° de TVA
+Nouveau N4.3-vies-sans-numero-de-consultation
+Une société sans n° de TVA vérifie sans être demandeur : « Sans n° de consultation », la réponse « Valide » garde sa valeur de preuve. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérifier sur VIES · nom renvoyé différent de la fiche
+Nouveau N4.3-vies-nom-different
+Le nom renvoyé par VIES est très différent de celui de la fiche : un avertissement qui ne bloque rien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N4.4 · TGCA et engagement stock — Saint-Martin : le n° d'identification TGCA et les engagements du client.
+TGCA et engagement stock · fenêtre de la fiche d'un client de Saint-Martin
+Nouveau N4.4-tgca-et-engagement-stock
+La fenêtre de la fiche d'un client professionnel d'un établissement de Saint-Martin : « N° d'identification TGCA », la liste des engagements « Comptabiliser en stock les biens achetés » (date, qui l'a noté, puce), « Enregistrer le n° » et « Noter un engagement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TGCA et engagement stock · client sans n° TGCA
+Nouveau N4.4-tgca-sans-numero
+Un client qui n'a ni n° TGCA ni engagement : une ligne « stock » ne lui est pas vendue ; la fenêtre le dit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TGCA et engagement stock · annuler un engagement
+Nouveau N4.4-tgca-annuler-un-engagement
+Un engagement noté par erreur s'annule avec son motif : la ligne reste, avec la puce « Annulé » et le motif ; rien ne s'efface. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N4.5 · Les données personnelles du client — Ce que PILIQI garde, l'export et l'anonymisation de la fiche.
+Données personnelles du client · fenêtre
+Nouveau N4.5-donnees-personnelles-du-client
+La fenêtre du menu « ⋯ » de la fiche d'un particulier : ce que PILIQI garde (fiche, nombre de documents, dernière activité), la durée de garde des documents, ce que l'anonymisation efface, « Exporter ses données » et « Anonymiser la fiche ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles du client · confirmer l'anonymisation
+Nouveau N4.5-anonymiser-la-fiche
+Le geste « Anonymiser la fiche » demande une confirmation : la phrase dit que cela ne se défait pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N4.6 · Les fiches à anonymiser — La fenêtre de l'« À faire » (Q4.6, recommandation appliquée).
+Fiches à anonymiser · fenêtre de l'« À faire »
+Nouveau N4.6-fiches-a-anonymiser
+La fenêtre ouverte depuis la carte « Fiches à anonymiser » de l'« À faire » : les fiches de particuliers inactives depuis 3 ans (nom, dernière activité, nombre de documents), cases à cocher, « Tout cocher », « Anonymiser les fiches cochées », « Garder » et « Fermer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiches à anonymiser · aucune fiche
+Nouveau N4.6-fiches-a-anonymiser-vide
+La fenêtre quand aucune fiche n'est inactive depuis 3 ans. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N4.7 · Importer — L'import des clients, des services et des fournisseurs (Q4.1, recommandation appliquée).
+Importer des clients · étape 1, le fichier
+Nouveau N4.7-importer-des-clients-fichier
+Étape 1 de l'import : « Télécharger le modèle » et le dépôt du fichier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Importer des clients · fichier refusé
+Nouveau N4.7-importer-des-clients-fichier-refuse
+Un fichier qui n'est pas au format du modèle est refusé avant tout aperçu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Importer des clients · étape 2, l'aperçu
+Nouveau N4.7-importer-des-clients-apercu
+Étape 2 : l'aperçu ligne par ligne, lignes prêtes, à vérifier (doublon possible) et refusées avec leur raison (« SIREN de 8 chiffres », « Pays inconnu »), « Importer 3 fiches ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Importer des clients · étape 3, le résultat
+Nouveau N4.7-importer-des-clients-resultat
+Étape 3 : ce qui est créé, ignoré et refusé, avec le rapport à télécharger. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Importer des services · aperçu
+Nouveau N4.7-importer-des-services-apercu
+L'import des services d'un établissement : même fenêtre, colonnes propres aux services (catégorie, prix TTC). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Services · modifier un service
+Nouveau N4.7-modification-service-formulaire-nouveau-service
+Le formulaire de modification du service « Diagnostic », rempli. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Importer des fournisseurs · aperçu, espace de la société
+Nouveau N4.7-importer-des-fournisseurs-apercu
+L'import des fournisseurs, qui se fait seulement dans l'espace de la société : SIREN et doublons de SIREN. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouts aux écrans existants
+Page existante gardée telle quelle ; seule la fonction qui manquait est ajoutée, entourée d'un liseré en tirets et marquée « Ajout ».
+E4.1 · Clients (liste) — « Exporter », « Importer », statut d'un professionnel, société non validée, carte de l'« À faire ».
+Clients · « Exporter », « Importer » et le statut d'un professionnel
+Ajout E4.1-clients-exporter-importer-et-statut
+La liste des clients : le bouton « Exporter », « Importer des clients » dans le menu « ⋯ » de la page, et le statut d'un professionnel dans la puce de type (« Pro · Entité publique », « Pro · Non assujetti »). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clients · société pas encore validée
+Ajout E4.1-clients-societe-non-validee
+La liste des clients avant la validation de la société : le bandeau de la règle dit que les fiches se créent dès maintenant et que les ventes attendent la validation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · carte « Fiches à anonymiser » de l'« À faire »
+Ajout E4.1-a-faire-fiches-a-anonymiser
+La carte « Fiches à anonymiser » dans l'« À faire » de l'établissement, pour le propriétaire et le responsable : le nombre de fiches de particuliers inactives depuis 3 ans et le bouton « Voir » qui ouvre N4.6. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.2 · Créer Client — Pays en liste, statut, SIRET exigé, code service, adresses, contact, délai, notes, refus.
+Créer Client · un particulier : adresses, notes
+Ajout E4.2-creer-client-particulier
+Le formulaire d'un particulier : « Pays ou territoire » en liste, l'adresse de livraison et l'adresse de facturation quand elles diffèrent, le mode préféré parmi tous les modes acceptés, la bulle et la limite de 1 000 caractères des notes, « Ce que PILIQI contrôle » complété. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Client · un professionnel, entité publique
+Ajout E4.2-creer-client-entite-publique
+Le formulaire d'un professionnel établi en France : « Statut » à choisir, SIRET exigé et « Code service » pour une entité publique, « Nom du contact », délai de 0 à 60 jours avec la case « Fin de mois ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Client · SIREN de la société et délai trop long
+Ajout E4.2-creer-client-refus
+Les refus du formulaire : le SIREN de la société elle-même (qui ne nomme aucun établissement) et un délai de paiement de plus de 60 jours entre professionnels. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Client · SIREN dont la clé de contrôle est fausse
+Ajout E4.2-creer-client-siren-inexistant
+Le refus d'un SIREN dont la clé de contrôle est fausse : « Ce SIREN n'existe pas : vérifiez ses 9 chiffres. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Client · un professionnel de l'Union européenne
+Ajout E4.2-creer-client-union-europeenne
+Un client établi dans l'Union : « Pays ou territoire » en liste, n° de TVA vérifié sur VIES à l'émission, sans SIREN. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Client · un professionnel de Saint-Martin
+Ajout E4.2-creer-client-saint-martin
+Dans un établissement de Saint-Martin : « N° d'identification TGCA » d'un professionnel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.3 · Fiche d'un client — Phrase grise, statut, adresses, menu « Données personnelles », archivé, doublon, anonymisé, onglet VIES, « Reprendre l'identité du dossier » (fiche d'un client lié au cabinet).
+Fiche d'un client professionnel · phrase grise, statut, adresses, contact
+Ajout E4.3-fiche-client-professionnel
+La fiche d'un professionnel : la phrase grise « Créée le … par … · modifiée le … par … », le statut et le code service dans « Identifiants », les adresses de livraison et de facturation et le contact dans « Coordonnées ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche client professionnel · menu « ⋯ »
+Nouveau E4.3-fiche-client-professionnel-menu
+La fiche de SAS Nettoyage Pro Est, menu « Autres actions » ouvert : « Noter une demande », « Limiter l'utilisation », « Archiver » ; jamais « Données personnelles » ni l'anonymisation. Le responsable a le droit des trois gestes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un particulier · « Données personnelles » dans le menu « ⋯ »
+Ajout E4.3-fiche-client-particulier-menu
+Le menu « ⋯ » de la fiche d'un particulier reçoit « Données personnelles », qui ouvre la fenêtre N4.5, pour le propriétaire et le responsable de l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un client archivé · lecture seule et « Restaurer »
+Ajout E4.3-fiche-client-archivee
+La fiche d'un client archivé, ouverte depuis un document : lecture seule, bandeau « Ce client est archivé : il n'est plus proposé. », « Restaurer » pour qui le peut. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un client · « Doublon archivé »
+Ajout E4.3-fiche-client-doublon-archive
+La fiche gardée après l'archivage d'un doublon : « Doublon archivé : <nom> » avec un lien vers la fiche archivée, dont les documents restent sous elle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un client anonymisée
+Ajout E4.3-fiche-client-anonymisee
+La fiche d'un particulier anonymisée : « Client anonymisé », nom, adresses, téléphone, e-mail et notes effacés ; ses documents restent. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un client · onglet « VIES » : état, demandeur, document
+Ajout E4.3-fiche-client-verifications-vies
+L'onglet « VIES » de la fiche d'un client de l'Union : les colonnes « État », « Demandeur » et « Document », les puces « Indisponible » et « Non communiqué », et le bouton « Vérifier sur VIES » ouvert à qui émet une facture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un client lié · « Reprendre l'identité du dossier »
+Ajout E4.3-fiche-client-reprendre-l-identite
+Sur la fiche d'un client lié de l'établissement du cabinet, le bouton « Reprendre l'identité du dossier » recopie de nouveau son identité légale (dénomination, SIREN, adresse), lue au moment du geste ; la fenêtre montre ce qui change avant de recopier. Les documents déjà émis ne changent pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.4 · Création rapide d'un client — Statut, SIRET, pays en liste et phrase VIES dans la fenêtre ouverte par « + ».
+Création rapide d'un client · statut, SIRET et pays en liste
+Ajout E4.4-creation-rapide-d-un-client
+La fenêtre « Nouveau client » ouverte par « + » dans la vente : le statut et le SIRET d'une entité publique, « Pays ou territoire » en liste, la phrase sur la vérification VIES et l'adresse facultative avec sa bulle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.5 · Services (liste) — « Exporter », « Importer » et la catégorie du lieu.
+Services · « Exporter », « Importer » et la catégorie du lieu
+Ajout E4.5-services-exporter-importer-et-categories
+La liste des services : « Exporter », « Importer des services » dans le menu « ⋯ », et une puce de catégorie du lieu quand elle n'est pas « Règle générale » (« Électronique », « Prestation immatérielle »). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.6 · Nouveau service — « Où ce service est-il taxé ? », « Unité », prix en lecture seule.
+Nouveau service · « Où ce service est-il taxé ? » et « Unité »
+Ajout E4.6-nouveau-service-ou-taxe
+Le formulaire d'un service : la liste « Où ce service est-il taxé ? » à la place de l'interrupteur « Lieu fixé par la loi », les cases du service électronique et de la prestation immatérielle, le champ « Unité ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau service · prix de référence en lecture seule
+Ajout E4.6-nouveau-service-prix-en-lecture-seule
+Le formulaire d'un service vu par un compte qui n'a pas « Accorder des remises et fixer le prix d'un service » : le prix de référence se lit sans se changer ; l'aide des frais accessoires dit les plusieurs taux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.7 · Fournisseurs de l'établissement — La colonne « SIREN », le pays en clair, « Exporter ».
+Fournisseurs de l'établissement · colonne « SIREN » et pays en clair
+Ajout E4.7-fournisseurs-colonne-siren-et-pays
+La liste des fournisseurs d'un établissement : la colonne « SIREN » (ou « Sans SIREN » pour un fournisseur établi hors de France), le pays ou territoire écrit en clair, « Exporter » et le menu « ⋯ » sans importer (l'import des fournisseurs se fait dans l'espace de la société). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.8 · Nouveau fournisseur et sa fiche — SIREN, pays en liste, refus du SIRET et du SIREN, fiche sans autre établissement.
+Nouveau fournisseur · « SIREN » et « Pays ou territoire » en liste
+Ajout E4.8-nouveau-fournisseur-siren-et-pays
+Le formulaire d'un fournisseur d'un établissement : le SIREN, exigé pour un fournisseur établi en France, le SIRET facultatif, « Pays ou territoire » en liste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau fournisseur · SIRET déjà pris dans la société
+Ajout E4.8-nouveau-fournisseur-siret-deja-pris
+Le refus d'un SIRET déjà porté par un autre fournisseur de la société, vu d'un établissement : le message demande à la société de le restaurer et ne nomme rien d'autre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouveau fournisseur · SIREN de la société elle-même
+Ajout E4.8-nouveau-fournisseur-siren-de-la-societe
+Le refus du SIREN de la société sur une fiche de fournisseur : le message ne nomme aucun établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un fournisseur dans l'établissement · SIREN, achats de l'établissement seulement
+Ajout E4.8-fiche-fournisseur-de-l-etablissement
+La fiche d'un fournisseur vue dans un établissement : le SIREN dans l'identité, les seuls achats et avoirs fournisseur de cet établissement, aucune phrase « Créée dans … par … » : rien ne dit qu'un autre établissement achète chez lui. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fournisseurs · modifier un fournisseur
+Nouveau N4.8-modification-fournisseur-etablissement-formulair
+Le formulaire de modification d'un fournisseur établi hors de France, rempli (n° de TVA, sans SIREN). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.10 · Créer Facture — Adresse, livraison, référence, entité publique, refus de VIES, échéance fin de mois.
+Créer Facture · adresse du client, livraison, référence
+Ajout E4.10-creer-facture-adresse-et-reference
+Sous le client, son adresse ; « Adresse de livraison » reprise de la fiche et modifiable ; « Votre référence (n° de commande) » ; l'échéance « fin de mois » de la fiche. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Facture · adresse du client manquante
+Ajout E4.10-creer-facture-adresse-manquante
+Un client sans adresse est refusé à l'émission : le message renvoie à sa fiche, le brouillon reste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Facture · client entité publique
+Ajout E4.10-creer-facture-entite-publique
+Pour une entité publique : « N° d'engagement… » et « Code service » repris de la fiche, l'avertissement sans blocage et, tant que le bac à sable de SUPER PDP n'a pas confirmé l'envoi, le message qui dit de déposer le PDF sur Chorus Pro. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Facture · n° de TVA refusé par VIES
+Ajout E4.10-creer-facture-vies-non-valide
+Une vente exonérée à un client de l'Union dont VIES refuse le n° : le message de la règle, sans exonération possible. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Facture · VIES indisponible
+Ajout E4.10-creer-facture-vies-indisponible
+Quand VIES ne répond pas pour le pays du client : le message de la règle propose de réessayer ou d'émettre avec la TVA française. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.11 · Nouvelle facture d'achat — Choix du fournisseur : « + », recherche, fournisseur archivé.
+Nouvelle facture d'achat · choix du fournisseur : « + » et recherche
+Ajout E4.11-nouvelle-facture-d-achat-fournisseur
+Le choix du fournisseur d'un achat : le bouton « + » qui crée une fiche dans une fenêtre sans quitter l'achat, la recherche par nom, SIREN ou SIRET à la place d'une longue liste, aucun fournisseur archivé proposé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nouvelle facture d'achat · brouillon chez un fournisseur archivé
+Ajout E4.11-nouvelle-facture-d-achat-fournisseur-archive
+Un achat en brouillon chez un fournisseur que la société a archivé ne se valide plus avant sa restauration : l'alerte claire ne nomme personne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E4.12 · Charges — Le champ « Fournisseur » propose les fiches de la société.
+Ajouter une charge · le champ « Fournisseur » propose les fiches de la société
+Ajout E4.12-charges-fournisseur-de-la-societe
+Le champ « Fournisseur » d'une charge : les fiches de fournisseurs non archivés de la société, à part des noms déjà tapés dans les charges que le compte voit ; l'aide dit « Texte libre, ou un fournisseur de la société ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corrections proposées
+Page existante gardée telle quelle ; seule la partie à corriger est encadrée, et une phrase dit ce qui change.
+F4.2
+Fiche d'un fournisseur · « Archiver » retiré de l'établissement
+Correction proposée F4.2-fiche-fournisseur-sans-archiver
+Aujourd'hui : un responsable d'établissement archive et restaure un fournisseur depuis la fiche de son établissement. Proposé : ce bouton disparaît ; archiver et restaurer un fournisseur ne se font que dans la page « Fournisseurs » de l'espace de la société (N4.2), et la case « Fournisseurs : archiver et restaurer » n'existe plus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F4.3
+Fournisseurs de l'établissement · tuile « Archivés » retirée
+Correction proposée F4.3-fournisseurs-sans-tuile-archives
+Aujourd'hui : la liste d'un établissement montre la tuile « Archivés » et son filtre. Proposé : la tuile et le filtre disparaissent, la tuile « Hors de France » reste seule à côté de « Fournisseurs » ; l'établissement ne voit jamais un fournisseur archivé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F4.4
+Fournisseurs de l'établissement · « Hors de France » ne compte plus Monaco
+Correction proposée F4.4-fournisseurs-hors-de-france-et-de-monaco
+Aujourd'hui : « Hors de France · Leurs factures n'ont pas de TVA française », faux pour un fournisseur de Monaco, qui facture la TVA française ; la page 056 dit « Tous en France ». Proposé : « Établis hors de France et de Monaco » compte les fournisseurs qui ne sont ni en France, outre-mer compris, ni à Monaco ; la page 056 dit « Aucun fournisseur hors de France et de Monaco ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F4.5
+Fournisseurs de l'établissement · un fournisseur allemand aux données cohérentes
+Correction proposée F4.5-fournisseur-allemand-donnees-coherentes
+Aujourd'hui : « Mobilteile Großhandel GmbH » a pour pays DE mais pour ville Vincennes, un SIRET français et un n° de TVA FR. Proposé : ville Munich, aucun SIRET (un fournisseur établi hors de France n'en a pas), n° de TVA DE812345674. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F4.6
+Fournisseurs de l'établissement · « Nouveau fournisseur » selon l'autorisation
+Correction proposée F4.6-fournisseurs-bouton-selon-l-autorisation
+Aujourd'hui : un observateur, qui n'a que « Fournisseurs : voir », reçoit le bouton « Nouveau fournisseur » (les pages 017 et 056). Proposé : le bouton n'est montré qu'avec « Fournisseurs : modifier » ; sans elle, la page ne propose aucune création. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F4.7
+Fiche d'un client · « Modifier » selon l'autorisation du vendeur
+Correction proposée F4.7-client-modifier-selon-l-autorisation
+Aujourd'hui : un vendeur n'a jamais « Modifier » sur la fiche d'un client, même avec « Clients : modifier » cochée, que le modèle du vendeur précoche. Proposé : le bouton « Modifier » (et le crayon de la liste) est montré à tout compte qui a « Clients : modifier », et à lui seul. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F4.8
+Services de l'établissement · « Nouveau service » selon l'autorisation
+Correction proposée F4.8-services-bouton-selon-l-autorisation
+Aujourd'hui : créer et modifier un service est gardé par le droit des achats, sans rapport avec le catalogue de vente (les pages 016, 038, 055 et 071). Proposé : « Nouveau service » et le crayon n'apparaissent qu'avec « Services : modifier » ; le prix de référence se règle par « Remises et prix ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F4.11
+Fiche d'un client · n° XI pour les biens seulement, EL pour la Grèce
+Correction proposée F4.11-client-numero-xi-et-grece
+Aujourd'hui : un n° XI d'Irlande du Nord est vérifiable et utilisable pour toute nature, et un préfixe GR n'est pas refusé. Proposé : un n° XI ne vaut que pour des biens (« Un n° XI ne vaut que pour des biens : pour un service, ce client est établi au Royaume-Uni. ») et un préfixe GR est refusé : « Pour la Grèce, le n° de TVA commence par EL. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F4.12
+Ajouter une charge · l'aide du champ « Fournisseur »
+Correction proposée F4.12-charges-aide-du-fournisseur
+Aujourd'hui : « Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n'est créée. », avec une liste de noms tirés de toutes les charges. Proposé : « Texte libre, ou un fournisseur de la société ; aucune fiche n'est créée. », la liste limitée aux fiches non archivées et aux charges que le compte voit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · changer de rôle
+Nouveau N4.13-changement-role-administrateur-fontaine-fenetre
+Le changement de rôle de L. Fontaine, administrateur : nouveau rôle et établissement de son identifiant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · transmettre la propriété
+Nouveau N4.13-transmission-propriete-societe-administrateur-fo
+La transmission de la propriété à L. Fontaine : lien de 24 heures, ce que devient le propriétaire, mot de passe redonné. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · suspendre un compte
+Nouveau N4.13-suspension-compte-administrateur-fontaine-confir
+La confirmation de la suspension du compte de L. Fontaine. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · retirer un compte de la société
+Nouveau N4.13-retrait-compte-administrateur-fontaine-societe-c
+La confirmation du retrait du compte de L. Fontaine de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · fiche après enregistrement
+Nouveau N4.13-fiche-administrateur-apres-enregistrement-sa-por
+La fiche de L. Fontaine après l'enregistrement de sa portée et de ses autorisations de société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

@@ -1,0 +1,53 @@
+Geste refusé par le rôle
+Annotation de maquette · ne se code pas
+Nouvel écran · refus d'un geste que le rôle de la personne n'ouvre pas, ici « Produire le FEC » tenté par une collaboratrice comptable.
+Ajout · chaque membre voit, sur chacun de ses dossiers, son rôle ; un geste que son rôle n'ouvre pas ne lui est pas offert et, demandé quand même, le serveur le refuse avec « Votre rôle dans ce dossier ne permet pas de [geste]. » (equipe-du-cabinet.md l. 45).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Note · la fiche du dossier n'est dessinée ici que pour ce que la partie 13 y met ; le geste refusé est dessiné sur l'écran de la comptabilité (N13.4).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+SAS Lebrun Mobile
+Dossier 0633 · SIREN 004 459 954
+Lié
+Votre rôle dans ce dossier ne permet pas de produire le FEC.
+Votre rôle dans ce dossier : collaboratrice comptable
+Vous saisissez et validez les écritures, préparez la CA3 sans la valider ni l'envoyer. Le FEC se produit par le chef de mission ou le signataire.
+Le dossier
+État
+Lié
+SIREN
+004 459 954
+Établissement de facturation
+Cabinet Exemple · Lyon (siège)
+Activité
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+Équipe du dossier
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+ML Marc L. Juriste

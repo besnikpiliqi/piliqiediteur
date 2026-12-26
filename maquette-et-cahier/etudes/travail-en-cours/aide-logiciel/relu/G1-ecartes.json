@@ -1,0 +1,12 @@
+{
+ "etablissement/tableau-de-bord": {},
+ "etablissement/caisse": {
+  "Choisir Marron": "exemple de la maquette : nom d’une couleur",
+  "Choisir Bleu": "exemple de la maquette : nom d’une couleur",
+  "Valider le séjour": "expliqué par plus-ajouter-nuitee-sejour"
+ },
+ "etablissement/clients": {
+  "Créer la fiche": "bouton d’un établissement de cabinet comptable",
+  "Reprendre l’identité du dossier": "bouton d’un établissement de cabinet comptable"
+ }
+}

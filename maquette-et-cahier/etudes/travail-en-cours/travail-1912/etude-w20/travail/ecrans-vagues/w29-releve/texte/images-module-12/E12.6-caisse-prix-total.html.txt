@@ -1,0 +1,76 @@
+L'occasion dans les autres écrans
+Annotation de maquette · ne se code pas
+Ajout · E12.6 · La ligne d'un objet d'occasion (589,00 €) à la caisse : la case « TVA sur le prix total », décochée par défaut, sort la ligne de la marge pour cette seule vente ; cochée, la ligne prend le calcul ordinaire à 20 % depuis son TTC (TVA 98,17 €, HT 490,83 €).
+Ajout · E12.6 · la case n'existe que sur une ligne dont l'objet est sur la marge ; le défaut du taux 0 sur la fiche actuelle (« TVA % : 0 ») est une correction à part, F12.9.
+D9 · R112 · vente hors de France sur la marge : une ligne sur la marge vendue dans l'Union reste une vente en France, hors OSS ; pas de détaxe sur une telle ligne.
+D11 · R114 · chiffre d'affaires d'une ligne sur la marge : son TTC moins la TVA de sa marge ; marge brute : ce chiffre moins le prix d'achat.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Smartphone Samsung Galaxy S23 · 128 Go · noir] Référence : MTR-086
+Quantite * [CHAMP 1]
+PU HT [CHAMP 589.00]
+PU TTC * [CHAMP 589.00]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+[CASE cochee] TVA sur le prix total
+Sans cette case, l'objet se vend sur la marge : la TVA ne porte que sur la différence avec son prix d'achat (320,00 €) et n'est écrite sur aucun document du client. Cochée, la ligne suit le calcul ordinaire, depuis son TTC, pour cette seule vente.
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 490,83 € · TVA 98,17 € · Total TTC 589,00 €
+Règlement
+Total à payer 589,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser

@@ -1,0 +1,53 @@
+{
+ "partie": "site-public/aide",
+ "ecrans": [
+  {
+   "code": "SP14",
+   "galerie": "Aide",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP14-aide.html",
+     "titre": "Aide"
+    },
+    {
+     "chemin": "en-cours/site-public/SP14-aide-page-introuvable.html",
+     "titre": "Aide, page introuvable"
+    },
+    {
+     "chemin": "en-cours/site-public/SP14-aide-recherche-sans-reponse.html",
+     "titre": "Aide, recherche sans réponse"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Une question ? La réponse est ici",
+     "Découvrir PILIQI",
+     "S’inscrire et commencer",
+     "Prix et abonnement",
+     "Entrer dans votre compte",
+     "Votre métier",
+     "La caisse",
+     "Paiement par lien",
+     "Facture électronique",
+     "TVA et comptabilité",
+     "Votre comptable",
+     "Vos données",
+     "Vous ne trouvez pas ?",
+     "Cette page d’aide n’existe pas"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre question",
+      "type": "search",
+      "nom": "q"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+DafTech 2026 - Pennylane accélère sur l’IA et s’étend en Europe
+Abaques & Automates
+S'abonnerSe connecter
+Translate
+DafTech 2026 - Pennylane accélère sur l’IA et s’étend en Europe
+#HorsBilan - Les annonces, les retours de DAF et trois projections pour les mois à venir
+Hervé Gakpe
+oct. 01, 2026
+1
+Partager
+Bienvenue sur Abaques & Automates, la newsletter qui documente l’implémentation de l’IA dans les process financiers.
+Cette édition est un hors-série et aujourd’hui on parle de Pennylane !
+Au programme :
+les annonces IA de Pennylane à DafTech 2026,
+ce que des DAF disent de leur usage de l’IA,
+ce que je vois arriver pour les prochains mois.
+Abonnez-vous pour recevoir les prochaines éditions !
+S'abonner
+La semaine dernière, j’étais au 104, à Paris, pour la 2ème édition de DafTech, l’événement que Pennylane organise pour les directions financières. Plus de 1 500 DAF et financiers étaient sur place pour parler d’IA mais aussi des nouveautés sur l’outil.
+En bref, ce que je retiens de la journée :
+Côté Pennylane : l’IA n’est plus une fonctionnalité parmi d’autres, c’est devenu un produit à part entière et de grandes nouveautés sont à venir,
+Côté DAF : la phase de découverte est révolue et les premiers cas d’usage commencent à sortir de terre. Plus personne ne parle de « tester l’IA » mais plutôt de comment la déployer. Les questions portent sur la qualité de la donnée, sur le contrôle et sur la bonne manière de passer à l’échelle.
+Let’s go !
+Pennylane en septembre 2026
+Pour ceux qui ne connaissent pas encore : Pennylane est un logiciel français de comptabilité et de gestion financière.
+Il est utilisé par les experts-comptables et entreprises, essentiellement TPE et PME et la société est devenue une licorne en 2024 avec une levée de 40 M€.
+En janvier dernier, elle a levé 175 M€ pour une valorisation de 3,5 milliards d’euros.
+Arthur Waller, Co-founder et CEO, a donné quelques updates sur les chiffres à date et c’est assez impressionnant :
+1,5 million d’entreprises ont leur compta tenue sur Pennylane, soit environ une entreprise française sur trois,
+7 500 cabinets d’expertise comptable savent accompagner leurs clients avec l’outil,
+l’entreprise dépasse 200 millions d’euros de revenus récurrents annuels,
+16 000 PME et ETI représentent 1 % des clients, mais 25 à 30 % du chiffre d’affaires.
+Le sujet de l’année reste l’entrée en vigueur de la facturation électronique.
+Depuis le 1er septembre 2026, toute entreprise assujettie à la TVA doit pouvoir recevoir des factures électroniques. L’émission deviendra obligatoire pour les PME et les micro-entreprises à compter du 1er septembre 2027.
+Selon Pennylane, 1 million d’entreprises l’ont déjà désignée comme plateforme agréée, 1 million de factures électroniques y ont été reçues, et 700 déclarations d’e-reporting y ont été faites depuis le 1er septembre.
+Pour les DAF, c’est plutôt une bonne nouvelle.
+Les données d’achat et de vente vont arriver de manière structurée, normée, et presque en temps réel.
+C'est la base de tout projet IA, car une donnée propre est justement ce qui manque à la plupart d'entre eux aujourd’hui.
+Les grosses annonces
+Arthur a détaillé les évolutions produit à venir.
+Sa ligne directrice : faire de Pennylane le socle sur lequel on branche tout le reste, les autres outils de la stack finance, les filiales et bien sûr l'IA.
+Le Studio
+Présenté comme « l’équivalent Claude Cowork, Lovable, spécialisé pour les DAF » : le Studio Pennylane sera une interface qui permettra de générer à la volée des reportings, des tableaux de bord ou des fichiers Word et Excel, en interrogeant Pennylane mais aussi vos autres outils, dès lors qu'ils sont connectés via MCP.
+Les données resteront sur les serveurs de Pennylane en Europe, et seront traitées par un modèle IA spécialisé sur les cas d'usage des DAF et des directions comptables. La sortie est prévue fin 2026, et courant 2027 on pourra aussi coder ses propres outils métier directement dans Pennylane.
+Pourquoi c’est important ?
+En mai, dans une interview, Arthur Waller disait craindre que tout éditeur SaaS devienne « une simple base de données manipulée depuis Claude ou OpenAI ».
+Le Studio est sa réponse : c’est la même idée que Claude/ChatGPT, mais avec une donnée qui reste chez Pennylane, un modèle disposant d’un contexte spécial directement adapté à la finance et des connecteurs déjà branchés.
+Cette annonce souligne que pour survivre à l’ère de l'IA, un éditeur de SaaS ne peut plus seulement vendre une app : il doit détenir et agréger du contexte spécifique, et le rendre exploitable en sécurité.
+Le MCP
+Il est sorti cet été et permet aux LLM (Claude, ChatGPT, Mistral) de lire la donnée de Pennylane à distance depuis une fenêtre de conversation ou avec un agent IA.
+Selon Arthur Waller, 1 000 des 16 000 PME et ETI clientes l’utilisent déjà.
+API first
+Arthur a repris une critique qu’il entend souvent chez ses intégrateurs : Pennylane serait encore trop « app first », et tout ce qu’on fait dans l’outil ne se fait pas encore par l’API. Les équipes ont accéléré pour combler cet écart avec plus de webhooks, de meilleurs standards de connexion et un connecteur Excel enrichi.
+Avec l’arrivée des agents IA, c’est essentiel, car un logiciel qu’une IA ne peut pas piloter par API perd beaucoup de valeur.
+Multi-entités
+La version complète arrive en mai 2027, avec des sorties progressives : plan comptable groupe, intercos, et possibilité d’intégrer la compta d’une filiale de n’importe quel pays, dans n’importe quelle devise (en compta et TVA, mais sans fiscalité locale hors France, Allemagne et Espagne).
+Ouverture de l’Espagne
+L'Espagne devient le troisième pays de Pennylane après la France et l'Allemagne (où il y a déjà 1 000 sociétés utilisatrices). D'ici la fin de l'année, les filiales espagnoles pourront y être gérées et les déclarations fiscales de bout en bout sont prévues pour 2027.
+Pilotage et cockpit financier
+Le module de trésorerie a été refondu cette année : scénarios, prévisionnel, analytique. Un cockpit financier arrive fin 2026/début 2027 : trésorerie et compte de résultat d'abord, puis budget, forecast et scénarios, pour une société comme pour un groupe.
+L’impact de l’IA chez Pennylane
+Cyril Allard, responsable de l’IA chez Pennylane, a résumé le sujet en une phrase :
+« L’IA connaît tout à propos du monde, mais quasi rien du vôtre. »
+En effet, sans le contexte adapté, l’IA n’apporte qu’une « intelligence » générique. Un éditeur comme Pennylane a un énorme avantage : il a déjà à disposition une grosse partie du contexte financier.
+Chez Pennylane, la réponse s’observe directement dans le produit.
+Jusqu'à maintenant, son IA ne faisait que des suggestions. Avec le mode Autopilote, elle agit directement en arrière-plan : grâce à la facture électronique, les suggestions sont assez fiables pour se transformer en écritures, et l’IA s’attaque déjà en partie à la révision comptable. Elle ne s'active que brique par brique, car il y a encore « trop de cas particuliers » selon Arthur Waller. L'Assistant est lui, une IA conversationnelle qui tourne sur Claude, hébergée en Europe, et qui répond à partir de la donnée comptable, des données internes de gestion, de la GED et du BOFIP.
+Pennylane applique aussi l’IA à sa propre organisation.
+Dans un épisode de Clef de voûte (très bon podcast pour les amateurs de sujets produit, animé par Timothé Frin), Tancrède Besnard, Co-founder et CPO chez Pennylane, raconte comment l’entreprise pilote cette transition avec 1 100 salariés.
+Chaque salarié entre dans l’une des deux catégories suivantes selon son usage IA :
+les « explorer » passent au moins un jour par semaine à construire des agents que d’autres utiliseront, et à trouver de nouveaux use cases internes,
+les « adopter » passent au moins deux heures par semaine sur ces outils IA pour les éprouver en conditions réelles et faire du feedback.
+En complément, une équipe dédiée appelée Apex, composée de six ingénieurs seniors, ne construit pas de fonctionnalités mais développe l’outillage interne de demain pour le produit, le design et l’engineering (par exemple, ils ont un agent interne qui traite déjà seul certains bugs : on lui assigne le ticket, il retrouve l'erreur, propose le correctif et l'intègre si tous les tests passent).
+L’adoption vient par l’exemple et le concret. Pennylane commence par se l’appliquer à elle-même.
+Mais attention, tout cela a un prix : Arthur Waller a reconnu que la facture de tokens de Pennylane se compte déjà en centaines de milliers d’euros par mois.
+L’impact de l’IA chez les DAF
+Tout au long de la journée, plusieurs sessions ont réuni des profils différents de DAF autour de l’IA, et le constat est largement partagé : après l’effet wow de ChatGPT puis une accalmie, les usages ont nettement accéléré ces derniers mois, notamment depuis la percée de Claude en début d’année.
+En les écoutant, j’en dégage trois tendances :
+Produire moins, mais contrôler plus : une partie du temps gagné sur la production est réinvestie dans le contrôle. L’un des intervenants expliquait qu’il ne relisait plus le travail de ses équipes ligne à ligne : il le croisait avec la source, et ne regardait que ce qui ne collait pas.
+Data first : « La qualité de la donnée reste le nerf de la guerre », résumait une intervenante. Il faut des chiffres propres, mais aussi la documentation qui leur donne du contexte. Une participante expliquait même avoir renoncé à déployer son nouvel outil de planification financière, faute d’une donnée assez propre. (C’est d’ailleurs tout le sujet de l’édition #2 d’Abaques & Automates)
+Gagner en autonomie tech : les DAF construisent eux-mêmes ce qu’ils attendaient hier des équipes techniques, comme un reporting en ligne ou un assistant qui répond aux questions de process internes. Jean-François Bandet, le dirigeant de Bo&Mie, a d’ailleurs fait une démo live des outils qu’il s’est construits lui-même pour piloter son réseau de boulangeries.
+Ce que je vois arriver pour les prochains mois
+Interrogé pendant l’événement, Arthur Waller a appelé à « arrêter de parler au futur » pour « parler au présent ». Je pense qu’à l’issue de cette journée, le présent laisse déjà entrevoir plusieurs choses :
+La course au contexte est lancée : avec le Studio, Pennylane va tenter de démontrer qu’un éditeur qui détient le contexte peut garder l’IA chez lui, et les autres outils de la stack finance vont suivre. En attendant qu’un standard émerge, chaque direction financière devra construire sa propre couche de contexte pour disposer d’une IA efficace en finance.
+Les forfaits IA vont arriver dans Pennylane : un Studio IA capable de générer des mini apps financières consommera bien plus de tokens que quelques suggestions d’imputation. Pour l’instant, c’est Pennylane qui absorbe le coût des tokens de ses utilisateurs. Mais quand ceux de ses propres équipes lui coûtent déjà plusieurs centaines de milliers d’euros par mois, ça ne pourra plus durer très longtemps. Je pense que des forfaits IA et un complément de prix à l’usage vont arriver dans les prochains mois.
+La confiance sera le prochain chantier : Autopilote passe désormais des écritures en direct, et Pennylane dispose d'assez de données pour que l'IA décide elle-même quand elle est suffisamment sûre d'elle. Mais pour tous ceux qui construisent leurs propres agents, hors d'un outil comme Pennylane, la question reste entière : qui autorise l'IA à agir, à partir de quel seuil, et comment vérifier ce qu'elle a produit ?
+Ce sont ces questions que je vais creuser dans les prochaines éditions !
+Abonnez-vous pour les recevoir !
+S'abonner
+À bientôt 👋🏾
+Hervé
+1
+Partager
+PrécédentSuivant
+Discussion à propos de ce post
+CommentairesRestacks
+PopulairesRécentsDiscussions
+Envie d'en lire plus ?
+S'abonner
+© 2026 Hervé Gakpe · Confidentialité ∙ Conditions ∙ Avis de collecte
+Lancez votre SubstackObtenir l’appli
+Substack est le chez-soi de l’écriture, du podcast, et des fondateurs de médias.

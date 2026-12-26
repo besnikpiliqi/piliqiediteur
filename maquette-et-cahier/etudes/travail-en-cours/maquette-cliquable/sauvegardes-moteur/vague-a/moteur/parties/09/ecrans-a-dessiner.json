@@ -1,0 +1,435 @@
+{
+ "partie": "09",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N9.1-connecter",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N9.1-plateforme-non-connectee",
+   "raison": "la page sous la fenêtre « Connecter » (société obligée, non connectée)"
+  },
+  {
+   "page": "N9.1-connecter",
+   "index": 31,
+   "libelle": "Annuler",
+   "cible": "N9.1-plateforme-non-connectee",
+   "raison": "la page sous la fenêtre « Connecter » (société obligée, non connectée)"
+  },
+  {
+   "page": "N9.1-connecter-mot-de-passe-incorrect",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N9.1-plateforme-non-connectee",
+   "raison": "la page sous la fenêtre « Connecter » (société obligée, non connectée)"
+  },
+  {
+   "page": "N9.1-connecter-mot-de-passe-incorrect",
+   "index": 31,
+   "libelle": "Annuler",
+   "cible": "N9.1-plateforme-non-connectee",
+   "raison": "la page sous la fenêtre « Connecter » (société obligée, non connectée)"
+  },
+  {
+   "page": "N9.1-declarer-la-taille",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "N9.1-plateforme-societe-non-validee",
+   "raison": "la page d’où s’ouvre « Déclarer la taille » (« Connecter » possible avant la validation) ; la page sous la fenêtre n’est pas dessinée (date du 07/06/2027)"
+  },
+  {
+   "page": "N9.1-declarer-la-taille",
+   "index": 31,
+   "libelle": "Annuler",
+   "cible": "N9.1-plateforme-societe-non-validee",
+   "raison": "la page d’où s’ouvre « Déclarer la taille » ; la page sous la fenêtre n’est pas dessinée (date du 07/06/2027)"
+  },
+  {
+   "page": "N9.5-attribuer",
+   "index": 33,
+   "libelle": "Fermer",
+   "cible": "N9.5-a-attribuer",
+   "raison": "la page sous la fenêtre « Attribuer à »"
+  },
+  {
+   "page": "N9.5-attribuer",
+   "index": 34,
+   "libelle": "Annuler",
+   "cible": "N9.5-a-attribuer",
+   "raison": "la page sous la fenêtre « Attribuer à »"
+  },
+  {
+   "page": "N9.5-attribuer",
+   "index": 35,
+   "libelle": "Attribuer",
+   "cible": "N9.5-a-attribuer",
+   "raison": "facture attribuée : la liste « À attribuer » (état suivant non dessiné : la plus proche)"
+  },
+  {
+   "page": "N9.6-accuse-reception-periode-e-reporting-fichier",
+   "index": 10,
+   "libelle": "Établissements",
+   "cible": "E9.12-etablissements-adresse-de-reception",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.6-accuse-reception-periode-e-reporting-fichier",
+   "index": 13,
+   "libelle": "Charges",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-redeposer-la-facture-rejetee",
+   "index": 42,
+   "libelle": "Redéposer sous le même numéro",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la facture est déposée : la fiche « Déposée » (autre numéro dessiné : 000393)"
+  },
+  {
+   "page": "N9.7-retransmettre-la-facture-refusee",
+   "index": 42,
+   "libelle": "Retransmettre",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la facture repart : la fiche « Déposée » (autre numéro dessiné : 000393)"
+  },
+  {
+   "page": "N9.8-facture-ou-periode-rattrapee-ligne-passe-transmi",
+   "index": 10,
+   "libelle": "Établissements",
+   "cible": "E9.12-etablissements-adresse-de-reception",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.8-facture-ou-periode-rattrapee-ligne-passe-transmi",
+   "index": 13,
+   "libelle": "Charges",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E9.3-fiche-facture-non-transmise-incident",
+   "index": 34,
+   "libelle": "Relancer la transmission",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la transmission relancée : la fiche « Déposée » (autre numéro dessiné : 000393)"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 56,
+   "libelle": "Voir FAC-MTR-2027-000392",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 58,
+   "libelle": "Voir FAC-MTR-2027-000390",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 59,
+   "libelle": "Voir FAC-MTR-2027-000389",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 60,
+   "libelle": "Voir FAC-MTR-2027-000388",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 61,
+   "libelle": "Voir FAC-MTR-2027-000387",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.5-creer-facture-plateforme-agreee",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la facture créée part par la plateforme : fiche « Déposée » (même écran, autre numéro dessiné)"
+  },
+  {
+   "page": "E9.5-creer-facture-plateforme-agreee",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.5-creer-facture-e-reporting",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F9.1-circuit-reglementaire-de-la-facture",
+   "raison": "la facture créée pour un non-assujetti : sa fiche avec son « Circuit réglementaire » (e-reporting)"
+  },
+  {
+   "page": "E9.5-creer-facture-e-reporting",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.5-creer-facture-entite-publique",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F9.1-circuit-reglementaire-de-la-facture",
+   "raison": "la facture créée pour une entité publique, hors plateforme : la fiche avec son « Circuit réglementaire »"
+  },
+  {
+   "page": "E9.5-creer-facture-entite-publique",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.5-creer-facture-entite-publique-par-la-plateforme",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la facture part par SUPER PDP : fiche « Déposée » (même écran, autre numéro dessiné)"
+  },
+  {
+   "page": "E9.5-creer-facture-entite-publique-par-la-plateforme",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.5-creer-facture-societe-non-connectee",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F9.1-circuit-reglementaire-de-la-facture",
+   "raison": "la facture créée sans plateforme : la fiche avec son « Circuit réglementaire »"
+  },
+  {
+   "page": "E9.5-creer-facture-societe-non-connectee",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider",
+   "index": 10,
+   "libelle": "Établissements",
+   "cible": "E9.12-etablissements-adresse-de-reception",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider",
+   "index": 224,
+   "libelle": "Voir la pièce : facture-casque-audio.pdf",
+   "cible": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider",
+   "index": 228,
+   "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+   "cible": "N9.7-confirmation-supprimer-charge-valider-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider",
+   "index": 231,
+   "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider",
+   "index": 234,
+   "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider",
+   "index": 237,
+   "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider",
+   "index": 240,
+   "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider-apres",
+   "index": 10,
+   "libelle": "Établissements",
+   "cible": "E9.12-etablissements-adresse-de-reception",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider-apres",
+   "index": 211,
+   "libelle": "·",
+   "cible": "E9.7-ajouter-un-type-de-charge",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider-apres",
+   "index": 224,
+   "libelle": "Voir la pièce : facture-casque-audio.pdf",
+   "cible": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider-apres",
+   "index": 228,
+   "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider-apres",
+   "index": 231,
+   "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider-apres",
+   "index": 234,
+   "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-confirmation-supprimer-charge-valider-apres",
+   "index": 237,
+   "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "index": 10,
+   "libelle": "Établissements",
+   "cible": "E9.12-etablissements-adresse-de-reception",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "index": 224,
+   "libelle": "Voir la pièce : facture-casque-audio.pdf",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "index": 228,
+   "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+   "cible": "N9.7-confirmation-supprimer-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "index": 231,
+   "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "index": 234,
+   "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "index": 237,
+   "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+   "index": 240,
+   "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E9.7-ajouter-un-type-de-charge",
+   "index": 245,
+   "libelle": "Ajouter le type",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "le type créé n'apparaît que dans la liste de la fenêtre : la fenêtre se ferme sur l'écran « Charges » (même compte), sans autre écran dessiné pour le résultat"
+  },
+  {
+   "page": "E9.7-supprimer-un-type-de-charge",
+   "index": 244,
+   "libelle": "Supprimer",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "le type supprimé n'apparaît que dans la liste de la fenêtre : la fenêtre se ferme sur l'écran « Charges » (même compte), sans autre écran dessiné pour le résultat"
+  },
+  {
+   "page": "E9.7-supprimer-un-type-de-charge",
+   "index": 245,
+   "libelle": "Archiver",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "le type archivé n'apparaît que dans la liste de la fenêtre : la fenêtre se ferme sur l'écran « Charges » (même compte), sans autre écran dessiné pour le résultat"
+  },
+  {
+   "page": "E9.8-a-faire-de-la-societe",
+   "index": 32,
+   "libelle": "Annuler la nomination",
+   "cible": "E9.8-a-faire-nomination-deja-decidee",
+   "raison": "la nomination de K. Benali, décidée entre-temps depuis un autre onglet, le geste est refusé en alerte claire et la carte quitte l'« À faire » (annotation de la page de la partie 9) : seul écran dessiné du résultat ; même compte, autres données"
+  },
+  {
+   "page": "E9.8-a-faire-de-la-societe",
+   "index": 33,
+   "libelle": "Garder",
+   "cible": "E9.8-a-faire-nomination-deja-decidee",
+   "raison": "la nomination de K. Benali, décidée entre-temps depuis un autre onglet, le geste est refusé en alerte claire et la carte quitte l'« À faire » (annotation de la page de la partie 9) : seul écran dessiné du résultat ; même compte, autres données"
+  },
+  {
+   "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+   "index": 13,
+   "libelle": "Charges",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+   "index": 13,
+   "libelle": "Charges",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R9.4-identification-du-client-vigilance",
+   "index": 42,
+   "libelle": "Préparer le bilan d’ouverture",
+   "cible": "R9.4-bilan-d-ouverture-du-dossier",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R9.4-identification-du-client-vigilance-apres",
+   "index": 41,
+   "libelle": "Préparer le bilan d’ouverture",
+   "cible": "R9.4-bilan-d-ouverture-du-dossier",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  }
+ ]
+}

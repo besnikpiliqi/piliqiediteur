@@ -1,0 +1,235 @@
+{
+ "lot": "W27h",
+ "objet": "Panneau d'un établissement sans caisse au comptoir : SAS Logistique Rivage · Lyon · Vaise (LYV), vu par P. Delaunay, responsable (nouveau compte fictif) ; menus « Registre sécurisé », « Clôtures », « Moyens de paiement » ; factures seulement ; espèces notées « Hors des caisses » ; clôture du jour faite d'elle-même à minuit.",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27h/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [
+  {
+   "id": "W27h-1",
+   "ecran": "Tableau de bord de l'établissement Logistique Rivage · Lyon · Vaise, vu par P. Delaunay : Menu de l'établissement sans caisse au comptoir : ni « Caisse », ni « Ma caisse », ni « Les caisses », ni « Réglages de la caisse », ni « Ventes en attente » ; à leur place « Registre sécurisé » (registre signé, journal des événements, attestation, archives), « Clôtures » (clôtures du jour faites d'elles-mêmes à minuit, du mois et de l'exercice) et « Moyens de paiement » (modes acceptés, plafonds des espèces) ; « Factures », « Devis », « Avoirs », « Paiements », « Clients » restent. Carte « Ventes du jour » en factures seulement ; encadré « Pas de caisse au comptoir ici : vos ventes se font en factures. La journée se clôt d'elle-même à minuit. Seul le propriétaire active la caisse. » ; pas de bouton « Clôturer la journée ».",
+   "page_nouvelle": "E11.7-tableau-de-bord-lyon-vaise-sans-caisse",
+   "dossier": "images-module-11",
+   "who": "PD P. Delaunay Responsable · SAS Logistique Rivage",
+   "depart": {
+    "page": "SP11-demonstration",
+    "chemin": "site-public/SP11-demonstration.html",
+    "compte": "visiteur de la démonstration",
+    "libelle": "Responsable de Lyon · Vaise (sans caisse)",
+    "menu": "contenu"
+   },
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses ») ; caisse-et-clotures.md l. 128 (« Seul le propriétaire active la caisse. »)",
+   "modeles_vus_par_un_autre_compte": [
+    "11:E11.1-tableau-de-bord-d-un-etablissement"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Registre sécurisé",
+    "Clôtures",
+    "Moyens de paiement",
+    "Pas de caisse au comptoir ici",
+    "Seul le propriétaire active la caisse."
+   ],
+   "contenu_interdit": [
+    "Ma caisse",
+    "Les caisses",
+    "Clôturer la journée"
+   ]
+  },
+  {
+   "id": "W27h-2",
+   "ecran": "Menu de l'établissement ouvert (vue étroite, 390 px) pour P. Delaunay : Menu de l'établissement sans caisse au comptoir : ni « Caisse », ni « Ma caisse », ni « Les caisses », ni « Réglages de la caisse », ni « Ventes en attente » ; à leur place « Registre sécurisé » (registre signé, journal des événements, attestation, archives), « Clôtures » (clôtures du jour faites d'elles-mêmes à minuit, du mois et de l'exercice) et « Moyens de paiement » (modes acceptés, plafonds des espèces) ; « Factures », « Devis », « Avoirs », « Paiements », « Clients » restent.",
+   "page_nouvelle": "N6.17-menu-responsable-sans-caisse",
+   "dossier": "images-module-06",
+   "who": "PD P. Delaunay Responsable · SAS Logistique Rivage",
+   "depart": {
+    "page": "E11.7-tableau-de-bord-lyon-vaise-sans-caisse",
+    "chemin": "images-module-11/E11.7-tableau-de-bord-lyon-vaise-sans-caisse.html",
+    "compte": "P. Delaunay, responsable de Logistique Rivage · Lyon · Vaise (nouveau compte fictif, à ajouter aux données fixes : modèle du responsable, « Je vends moi-même ici » sans objet)",
+    "libelle": "menu (vue étroite)",
+    "menu": "menu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modeles_vus_par_un_autre_compte": [
+    "11:E11.1-tableau-de-bord-d-un-etablissement (menu ouvert)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Registre sécurisé",
+    "Clôtures",
+    "Moyens de paiement"
+   ],
+   "contenu_interdit": [
+    "Ma caisse",
+    "Les caisses"
+   ]
+  },
+  {
+   "id": "W27h-3",
+   "ecran": "Page « Moyens de paiement » de Logistique Rivage · Lyon · Vaise : modes acceptés : espèces (toujours acceptées, sous leurs plafonds : 1 000 € ; 10 000 € pour un particulier sans domicile fiscal en France qui n'achète pas pour son activité professionnelle, justificatif vu, comme le dit la page d'aide SP16), carte, chèque, virement, et les titres-restaurant et chèques-vacances, que l'établissement qui ne les accepte pas retire ici ; « Refuser des espèces est interdit (code pénal, art. R. 642-3) ; seul un montant au-delà du plafond se refuse. » ; ce que montraient les réglages de la caisse sur ces points, sans fond de caisse ni imprimante de tickets.",
+   "page_nouvelle": "N6.18-moyens-de-paiement-sans-caisse",
+   "dossier": "images-module-06",
+   "who": "PD P. Delaunay Responsable · SAS Logistique Rivage",
+   "depart": {
+    "page": "E11.7-tableau-de-bord-lyon-vaise-sans-caisse",
+    "chemin": "images-module-11/E11.7-tableau-de-bord-lyon-vaise-sans-caisse.html",
+    "compte": "P. Delaunay, responsable de Logistique Rivage · Lyon · Vaise (nouveau compte fictif, à ajouter aux données fixes : modèle du responsable, « Je vends moi-même ici » sans objet)",
+    "libelle": "Moyens de paiement",
+    "menu": "menu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses ») ; paiements-et-avoirs.md (plafonds des espèces)",
+   "modeles_vus_par_un_autre_compte": [
+    "06:E6.1-caisse-refus-especes (plafonds)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Moyens de paiement",
+    "R. 642-3"
+   ],
+   "contenu_interdit": [
+    "Fond de caisse"
+   ]
+  },
+  {
+   "id": "W27h-4",
+   "ecran": "Fenêtre « Encaisser » d'une facture de Logistique Rivage · Lyon · Vaise, mode « Espèces » : montant, date, « Reçu par P. Delaunay » ; sous le montant « Noté hors des caisses : ce paiement va dans « Hors des caisses » de la clôture du jour. » ; le plafond des espèces s'applique comme à la caisse ; « Annuler » et « Encaisser ».",
+   "page_nouvelle": "N6.19-encaisser-en-especes-sans-caisse",
+   "dossier": "images-module-06",
+   "who": "PD P. Delaunay Responsable · SAS Logistique Rivage",
+   "depart": {
+    "page": "E11.7-tableau-de-bord-lyon-vaise-sans-caisse",
+    "chemin": "images-module-11/E11.7-tableau-de-bord-lyon-vaise-sans-caisse.html",
+    "compte": "P. Delaunay, responsable de Logistique Rivage · Lyon · Vaise (nouveau compte fictif, à ajouter aux données fixes : modèle du responsable, « Je vends moi-même ici » sans objet)",
+    "libelle": "Factures",
+    "menu": "menu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 132 (tout mouvement en espèces se note depuis sa fiche, au nom de qui le note, « Hors des caisses »)",
+   "modeles_vus_par_un_autre_compte": [
+    "06:E6.3-encaisser-refus-especes"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Hors des caisses",
+    "Reçu par P. Delaunay"
+   ],
+   "contenu_interdit": []
+  },
+  {
+   "id": "W27h-5",
+   "ecran": "Fiche de la clôture du jour de Logistique Rivage · Lyon · Vaise, faite d'elle-même à minuit : « Clôture faite à minuit par PILIQI » ; totaux des factures, avoirs et paiements par mode ; relevé « Hors des caisses » (le paiement en espèces de N6.19, au nom de P. Delaunay) ; ticket Z, empreinte et numéro sur six chiffres ; aucune caisse personnelle, aucun comptage.",
+   "page_nouvelle": "N6.20-cloture-du-jour-hors-des-caisses",
+   "dossier": "images-module-06",
+   "who": "PD P. Delaunay Responsable · SAS Logistique Rivage",
+   "depart": {
+    "page": "N6.21-clotures-sans-caisse",
+    "chemin": "images-module-06/N6.21-clotures-sans-caisse.html",
+    "compte": "P. Delaunay, responsable de Logistique Rivage · Lyon · Vaise (nouveau compte fictif, à ajouter aux données fixes : modèle du responsable, « Je vends moi-même ici » sans objet)",
+    "libelle": "clôture du jour",
+    "menu": "menu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modeles_vus_par_un_autre_compte": [
+    "06:E6.7-fiche-cloture-contenu"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Hors des caisses",
+    "minuit"
+   ],
+   "contenu_interdit": [
+    "Compter la caisse"
+   ]
+  },
+  {
+   "id": "W27h-6",
+   "ecran": "Liste « Clôtures » de Logistique Rivage · Lyon · Vaise : onglets du jour, du mois et de l'exercice ; chaque jour clos à minuit par PILIQI ; pas de bouton « Clôturer la journée » ; archives et attestation sous « Registre sécurisé ».",
+   "page_nouvelle": "N6.21-clotures-sans-caisse",
+   "dossier": "images-module-06",
+   "who": "PD P. Delaunay Responsable · SAS Logistique Rivage",
+   "depart": {
+    "page": "E11.7-tableau-de-bord-lyon-vaise-sans-caisse",
+    "chemin": "images-module-11/E11.7-tableau-de-bord-lyon-vaise-sans-caisse.html",
+    "compte": "P. Delaunay, responsable de Logistique Rivage · Lyon · Vaise (nouveau compte fictif, à ajouter aux données fixes : modèle du responsable, « Je vends moi-même ici » sans objet)",
+    "libelle": "Clôtures",
+    "menu": "menu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modeles_vus_par_un_autre_compte": [
+    "06:E6.7-clotures-onglets-et-archives"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Clôtures",
+    "minuit"
+   ],
+   "contenu_interdit": [
+    "Clôturer la journée"
+   ]
+  },
+  {
+   "id": "W27h-7",
+   "ecran": "Page rendue par une route de la caisse (adresse de la caisse tapée ou ancien favori) dans Logistique Rivage · Lyon · Vaise, vue par P. Delaunay : « La caisse au comptoir n'est pas activée dans cet établissement. » ; lien « Revenir au tableau de bord » ; pas de bouton « Activer la caisse » (réservé au propriétaire, qui le lit sur la même page et va à l'espace de la société).",
+   "page_nouvelle": "N6.22-caisse-non-activee",
+   "dossier": "images-module-06",
+   "who": "PD P. Delaunay Responsable · SAS Logistique Rivage",
+   "depart": {
+    "page": "E11.7-tableau-de-bord-lyon-vaise-sans-caisse",
+    "chemin": "images-module-11/E11.7-tableau-de-bord-lyon-vaise-sans-caisse.html",
+    "compte": "P. Delaunay, responsable de Logistique Rivage · Lyon · Vaise (nouveau compte fictif, à ajouter aux données fixes : modèle du responsable, « Je vends moi-même ici » sans objet)",
+    "libelle": "(adresse de la caisse)",
+    "menu": "menu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 132 (une route de la caisse rend « La caisse au comptoir n'est pas activée dans cet établissement. »)",
+   "modeles_vus_par_un_autre_compte": [
+    "06:E6.1-caisse-societe-non-validee (page qui refuse la caisse)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "La caisse au comptoir n'est pas activée dans cet établissement."
+   ],
+   "contenu_interdit": [
+    "Activer la caisse"
+   ]
+  },
+  {
+   "id": "W27h-8",
+   "ecran": "Équipe de Logistique Rivage · Lyon · Vaise vue par C. Delmas, propriétaire : la bulle de « Je vends moi-même ici » dit « Cochée, elle vous donne ici les autorisations de vente, pour les factures et leurs paiements ; cet établissement n'a pas de caisse au comptoir. » ; pas de colonne « Caisse personnelle ».",
+   "page_nouvelle": "B-equipe-etablissement-sans-caisse",
+   "dossier": "images-module-1",
+   "who": "CD C. Delmas Propriétaire · SAS Logistique Rivage",
+   "depart": {
+    "page": "N24.1-abonnement-formule-propre",
+    "chemin": "images-module-24/N24.1-abonnement-formule-propre.html",
+    "compte": "C. Delmas, propriétaire de SAS Logistique Rivage",
+    "libelle": "Établissements",
+    "menu": "menu"
+   },
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » vaut pour les factures, sans caisse personnelle)",
+   "modeles_vus_par_un_autre_compte": [
+    "1:B-equipe"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "cet établissement n'a pas de caisse au comptoir"
+   ],
+   "contenu_interdit": [
+    "Caisse personnelle"
+   ]
+  }
+ ],
+ "pages_a_corriger": []
+}

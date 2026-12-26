@@ -1,0 +1,38 @@
+Lien avec un SIREN · diffusion partielle (v2)
+Annotation de maquette · ne se code pas
+Correction proposée · Le texte disait que le courrier part à l'adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ».
+Q11 , choix par défaut a : le courrier part toujours à l'adresse officielle du siège (E12).
+P PILIQI
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 4 sur 6 Après votre e-mail
+Établissements
+Vos établissements
+Cochez ceux que vous gérez dans PILIQI, un SIRET chacun, et confirmez ce qu'ils font.
+Entrepreneur individuel
+SIREN 005 739 255 · diffusion partielle
+Adresse confirmée
+Établissements actifs de votre SIREN
+[CASE cochee] Établissement non diffusé Rennes · 74.14Y Autres activités spécialisées de design : seules la commune et le code d'activité sont publics.
+NIC de l'établissement
+[CHAMP 00015]
+Les 5 derniers chiffres de votre SIRET.
+Code
+[CHAMP ATE]
+Adresse de l'établissement
+[CHAMP 17 rue de Fougères]
+À taper : le répertoire ne la diffuse pas.
+Code postal
+[CHAMP 35000]
+Commune
+[CHAMP Rennes]
+Celle du répertoire : elle ne change pas.
+Le courrier recommandé part au représentant légal, à l'adresse officielle du siège lue au registre national des entreprises (INPI), jamais à celle que vous tapez ici.
+Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

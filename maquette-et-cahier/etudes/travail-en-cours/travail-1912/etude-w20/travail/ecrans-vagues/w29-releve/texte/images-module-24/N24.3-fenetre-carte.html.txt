@@ -1,0 +1,136 @@
+Moyen de paiement : carte
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre ouverte par « Changer » (ou « Ajouter un moyen de paiement ») sur la page « Abonnement » ; le fond est inerte.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · fenêtre « Comment voulez-vous payer ? » : « Prélèvement SEPA » (mandat signé sur la page du prestataire) ou « Carte » (enregistrée sur cette page), le code de double authentification redemandé même sur un appareil de confiance, puis « Continuer sur la page de Prestataire d'encaissement (fictif) », un simple lien, sans formulaire ni script du prestataire dans PILIQI (abonnements.md l. 52 ; connexion-et-securite.md l. 45).
+D4 · l'éditeur est créancier : prélèvement SEPA de base ou carte chez son prestataire ; PILIQI ne garde ni IBAN entier ni numéro de carte (abonnements.md l. 51 ; abonnements.md l. 52).
+D4 · une alerte de sécurité part au propriétaire quand le moyen de paiement change (connexion-et-securite.md l. 52).
+Données fixes · le code 482 917 est fictif ; le prestataire est « Prestataire d'encaissement (fictif) », jamais le nom d'un vrai prestataire.
+Changé · « Début 04/01/2027, à la validation de la société » devient « Début 08/01/2027, à la validation de la société », et le mandat « Signé le 04/01/2027 » devient « Signé le 08/01/2027 » : SAS Mobile Express est validée le 08/01/2027 et son abonnement commence à sa validation (abonnements.md l. 23 ; m01.js l. 70 ; donnees-fixes-des-images.md l. 111 ; nouveau-piliqi.md l. 34).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · « Mobile Express · Lyon LYO · Métropole » → « Mobile Express · Créteil · Soleil CRS · Métropole » ; « Mobile Express · Fort-de-France · Centre FDF · Martinique » → « Mobile Express · Saint-Denis · Centre SDE · La Réunion » ; LYO et FDF sont des établissements de SAS Maison Ferrand ; une ligne de bande nouvelle dit que « Lyon » et « Fort-de-France · Centre », dans les lignes d'avant, se lisent « Créteil · Soleil » et « Saint-Denis · Centre » (QM100) (donnees-fixes-des-images.md l. 174 (QM100), l. 26 et l. 170 ; m01.js l. 101 et l. 102).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « Comment voulez-vous payer ? Prélèvement SEPA » (abonnements-formules.md l. 46)
+Changé · « Formule Complète · chaque mois · tout de l'Étendue, plus la comptabilité générale, votre comptable et le paiement par lien. » (abonnements-formules.md l. 21, l. 25, l. 39)
+Changé · « 245,00 € HT par mois : la Complète, 79,00 € HT, avec 1 établissement, 3 comptes et 20 factures compris ; vos options : 4 établissements, 10 comptes et 180 factures en plus. Un établissement en plus se compte au jour près, les jours où il est ouvert. » ; l'étiquette Prix fictif part avec la phrase (abonnements-formules.md l. 21, l. 25, l. 27, l. 28, l. 29, l. 30 ; l. 46 (Q24.1 close))
+Changé · « Ligne Jours ou nombre HT prévu Taux » ; en-tête du tableau du mois (abonnements-formules.md l. 55)
+Changé · « Formule Complète · avec Mobile Express · Paris 11e · Oberkampf PAR · Métropole (siège) 31 jours sur 31 79,00 € 20 % » ; ligne placée en tête du tableau ; QM158 (abonnements-formules.md l. 55 ; l. 58 (TVA : siège pour la formule, les comptes et les factures ; territoire de chaque établissement en plus))
+Changé · « Établissement en plus · Mobile Express · Montreuil · Croix-de-Chavaux MTR · Métropole 31 jours sur 31 20,00 € 20 % » (abonnements-formules.md l. 55 ; l. 58 (TVA : siège pour la formule, les comptes et les factures ; territoire de chaque établissement en plus) ; abonnements-formules.md l. 27, l. 29)
+Changé · « Établissement en plus · Mobile Express · Vincennes · Château VIN · Métropole 31 jours sur 31 20,00 € 20 % » (abonnements-formules.md l. 55 ; l. 58 (TVA : siège pour la formule, les comptes et les factures ; territoire de chaque établissement en plus) ; abonnements-formules.md l. 27, l. 29)
+Changé · « Établissement en plus · Mobile Express · Créteil · Soleil CRS · Métropole 0 jour · fermé le 30/11/2027 — 20 % » (abonnements-formules.md l. 29 ; abonnements.md l. 20)
+Changé · « Établissement en plus · Mobile Express · Saint-Denis · Centre SDE · La Réunion 31 jours sur 31 20,00 € 8,5 % » (abonnements-formules.md l. 55 ; l. 58 (TVA : siège pour la formule, les comptes et les factures ; territoire de chaque établissement en plus))
+Changé · « Établissement en plus · Mobile Express · Cayenne · Centre CAY · Guyane 31 jours sur 31 20,00 € Sans TVA » (abonnements-formules.md l. 55 ; l. 58 (TVA : siège pour la formule, les comptes et les factures ; territoire de chaque établissement en plus))
+Ajout · sous les établissements, deux lignes : « Comptes en plus · 13 comptes, dont 3 compris · 10 × 5,00 € · 50,00 € · 20 % » et « Factures en plus · 200 par mois, dont 20 comprises · 18 × 2,00 € · 36,00 € · 20 % » (abonnements-formules.md l. 27, l. 28, l. 30 ; l. 55, l. 58)
+Changé · « Total HT prévu 245,00 € TVA 42,70 € Total TTC prévu 287,70 € » ; TVA : 41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 € (Saint-Denis) ; Cayenne sans TVA (abonnements-formules.md l. 58)
+Changé · « K7Q2XD9M4PTH8WRC-000012 · 308,12 € TTC » ; facture de novembre : 261,20 € HT, dont 14 factures au-delà, 4,20 € HT (abonnements-formules.md l. 53, l. 55)
+Changé · « Montant prévu 287,70 € TTC » (abonnements-formules.md l. 53)
+Changé · « Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis. » (abonnements-formules.md l. 39 ; abonnements.md l. 87)
+Ajout · sous le prix, la ligne « Vos factures ce mois-ci : 23 sur 200 au 03/12/2027 » et sa barre (11 %) (abonnements-formules.md l. 31, l. 32, l. 33 ; QM155, QM172)
+Ajout · sous le prix, pour le propriétaire seul, deux boutons : « Changer votre formule et vos options » (ouvre N24.10) et « Passer à l'année : 15 % de moins » (ouvre N24.13), à côté de « Résilier l'abonnement » (abonnements-formules.md l. 34, l. 39, l. 40 ; abonnements.md l. 73 ; QM178, QM166)
+Ajout · ligne de bande seule : « Q24.1 close le 19/12/2026 : formules, prix et options sont ceux de la page des quatre formules acceptée par l'éditeur ; le prestataire d'encaissement et la plateforme restent des exemples (Q24.4, Q24.5). » ; l'ancienne ligne Q24.1 reste telle quelle au-dessus (abonnements-formules.md l. 46)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Intégrations
+Abonnement
+SAS Mobile Express
+Abonnement
+Factures de PILIQI
+Votre abonnement
+Formule Complète · chaque mois · tout de l'Étendue, plus la comptabilité générale, votre comptable et le paiement par lien.
+Actif
+245,00 € HT par mois : la Complète, 79,00 € HT, avec 1 établissement, 3 comptes et 20 factures compris ; vos options : 4 établissements, 10 comptes et 180 factures en plus.
+Un établissement en plus se compte au jour près, les jours où il est ouvert.
+Vos factures ce mois-ci : 23 sur 200 au 03/12/2027
+Changer votre formule et vos options Passer à l'année : 15 % de moins
+Ce mois-ci
+Décembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.
+Ligne
+Jours ou nombre
+HT prévu
+Taux
+Formule Complète · avec Mobile Express · Paris 11e · Oberkampf PAR · Métropole (siège)
+31 jours sur 31
+79,00 €
+20 %
+Établissement en plus Mobile Express · Montreuil · Croix-de-Chavaux MTR · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus Mobile Express · Vincennes · Château VIN · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus Mobile Express · Créteil · Soleil CRS · Métropole
+0 jour · fermé le 30/11/2027
+—
+20 %
+Établissement en plus Mobile Express · Saint-Denis · Centre SDE · La Réunion
+31 jours sur 31
+20,00 €
+8,5 %
+Établissement en plus Mobile Express · Cayenne · Centre CAY · Guyane
+31 jours sur 31
+20,00 €
+Sans TVA
+Comptes en plus 13 comptes, dont 3 compris
+10 × 5,00 €
+50,00 €
+20 %
+Factures en plus 200 par mois, dont 20 comprises
+18 × 2,00 €
+36,00 €
+20 %
+Total HT prévu
+245,00 €
+TVA
+42,70 €
+Total TTC prévu
+287,70 €
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••1234
+Référence unique du mandat (RUM) PLQ-ME-000417
+Signé le 08/01/2027 sur la page de Prestataire d'encaissement (fictif)
+Changer
+Prochaine facture
+Elle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.
+Dernière facture K7Q2XD9M4PTH8WRC-000012 · 308,12 € TTC · prélèvement prévu le 15/12/2027
+Prochaine facture 01/01/2028
+Montant prévu 287,70 € TTC
+Prélèvement prévu 15/01/2028
+Voir les factures de PILIQI
+Votre contrat
+Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.
+Début 08/01/2027, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé
+Résilier l'abonnement
+Changer le moyen de paiement
+Abonnement · SAS Mobile Express
+Comment voulez-vous payer ?
+[CHAMP ] Prélèvement SEPA Vous signez un mandat sur la page de Prestataire d'encaissement (fictif). Chaque facture vous est envoyée le 1er et prélevée le 15.
+[CHAMP ] Carte Votre carte s'enregistre sur la page de Prestataire d'encaissement (fictif) ; PILIQI n'en garde que les quatre derniers chiffres.
+Code de votre application d'authentification
+[CHAMP 482 917]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Continuer sur la page de Prestataire d'encaissement (fictif)

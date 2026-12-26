@@ -1,0 +1,61 @@
+Fiche d'une société : Abonnement, formule propre en vigueur
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche d'une société, onglet « Abonnement », après l'approbation : la formule propre en vigueur, datée, avec ses nombres et les gestes pour la changer ou la retirer.
+Ajout · bloc « Formule propre » à l'état « En vigueur » : formule de base, date d'entrée en vigueur, factures comprises par mois, établissements et comptes compris, pièce ; l'abonnement suit chaque jour la formule en vigueur (abonnements.md l. 24, « Formule »).
+Ajout · « Préparer un changement » et « Préparer le retrait » : chacun est un geste à deux opérateurs ; un changement est une nouvelle formule datée, jamais une formule modifiée (administration-de-l-editeur.md l. 30, « Gestes à deux personnes » ; abonnements.md l. 24, « Formule »).
+Ajout · la fiche ne montre aucun prix ni le nombre de factures d'un mois ; les prix de la formule se lisent dans le geste approuvé (administration-de-l-editeur.md l. 97, « De l'abonnement d'une société »).
+Ajout · la formule propre ne se lit que dans l'espace de sa société et dans la fiche de l'éditeur ; la page publique et la facturation des autres sociétés ne la lisent jamais (administration-de-l-editeur.md l. 32, « Une formule propre à une société » ; abonnements.md l. 95, « La page publique des abonnements »).
+Données fixes · SAS Logistique Rivage, SIREN 812 604 337, uuid, adresse, devis n° 2027-0412 et dossier 2027-131 inventés ; Opérateur A prépare, Opérateur B approuve ; montants d'exemple, la règle ne fixe pas les prix d'un devis.
+Texte d'exemple · Textes d'exemple, la règle ne les fixe pas : « Formule propre · En vigueur », la note sur le changement et le retrait, « Voir le geste approuvé », « propre à cette société » ; ce que fait un retrait (la formule publique revient) n'est pas dit par la règle.
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+SAS Logistique Rivage
+Fiche d'une société, vue par l'éditeur · 7d2e51a8-4c39-4b7f-a1d6-93e0c8b2f4a7
+SAS Logistique Rivage
+SIREN 812 604 337 · Entreprise · 27 quai de la Saône, 69009 Lyon
+Validée
+Préparer une suspension Envoyer un courrier Ouvrir un accès
+Identité et état
+Établissements
+Comptes
+Vérification
+Abonnement
+Procédures
+Ouvertures
+Abonnement
+Ouvrir dans « Abonnements »
+État Actif
+Formule Étendue · propre à cette société
+Établissements 6, dont 1 compris
+Comptes 9, dont 3 compris
+Factures par mois 800, comprises dans la formule propre
+Prochaine facture 01/02/2028
+Formule propre
+En vigueur
+En vigueur depuis 01/01/2028
+Formule de base Étendue · chaque mois
+Factures comprises par mois 800
+Établissements compris 1
+Comptes compris 3
+Écrite le 03/12/2027 · préparée par Opérateur A, approuvée par Opérateur B
+Pièce devis-2027-0412-accepte.pdf
+Une formule propre ne se modifie jamais : un changement est une nouvelle formule datée, un retrait remet la formule publique. Chacun se prépare et s'approuve par deux opérateurs.
+Préparer un changement Préparer le retrait Voir le geste approuvé
+Cette fiche ne montre aucun prix ni le nombre de factures d'un mois : les prix de la formule se lisent dans le geste approuvé. Seule cette société lit cette formule : la page publique, « Changer votre formule et vos options » et la facturation des autres sociétés ne la lisent jamais ; elle porte l'identifiant de cette société.

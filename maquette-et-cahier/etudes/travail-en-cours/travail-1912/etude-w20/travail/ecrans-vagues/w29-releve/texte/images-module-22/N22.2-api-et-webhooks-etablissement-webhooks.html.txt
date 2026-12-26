@@ -1,0 +1,63 @@
+API et webhooks d'un établissement : les adresses
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.2 · l'onglet « Webhooks » de l'établissement, vue du propriétaire : les adresses de cet établissement seulement.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · la même page que celle de la société, bornée aux jetons et aux adresses de cet établissement ; un jeton de la société ne s'y montre pas (il se gère dans l'espace de la société) ; aucun nombre ni nom d'un autre établissement (isolation-et-lectures.md l. 73).
+D5 · adresse en https:// seulement, aucune adresse interne, signature et secret montré une seule fois (api-et-webhooks.md l. 48 ; api-et-webhooks.md l. 49 ; api-et-webhooks.md l. 50).
+Q22.3, recommandation appliquée (a) · le journal des appels et celui des envois se lisent par leur créateur et par le propriétaire ; l'administrateur ne voit que ses jetons et ses adresses (api-et-webhooks.md l. 44).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+API et webhooks
+API et webhooks
+Montreuil · Croix-de-Chavaux
+Documentation de l'API Ajouter une adresse
+Jetons
+Webhooks
+Conditions d'utilisation
+Tous
+Actifs
+En échec
+Désactivées
+Adresse
+Portée
+Dernier envoi réussi
+État
+boutique.example
+Facture émise · Facture soldée · Paiement noté
+Montreuil · Croix-de-Chavaux
+03/12/2027 à 09:07
+Actif

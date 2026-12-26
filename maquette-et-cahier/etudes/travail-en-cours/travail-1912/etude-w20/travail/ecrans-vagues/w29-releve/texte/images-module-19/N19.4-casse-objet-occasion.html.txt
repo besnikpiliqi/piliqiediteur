@@ -1,0 +1,73 @@
+Fiche de casse · objet d'occasion
+Annotation de maquette · ne se code pas
+Nouvel écran · Perte d'un iPhone 12 d'occasion acheté à un particulier.
+Ajout · quantité fixée à 1 et la mention annoncée sur la ligne du livre de police (livre-de-police-et-occasion.md l. 76) ; aucune TVA à reverser pour un objet acheté à un particulier (même ligne).
+Ajout · un objet d'occasion ne s'ajoute jamais à un comptage ni à un transfert : il n'y a pas de bouton « Ajouter un produit » pour lui dans ces fiches.
+Données fixes · l'objet « iPhone 12 64 Go · occasion », OCC-MTR-0003 à 180,00 €, est fictif.
+Q19.3, recommandation appliquée (a) · l'objet d'occasion sort par la fiche de casse.
+Retiré · le choix « Transfert » de la liste « Nature » (« Casse Transfert ») → seule « Casse » reste (une fiche de casse ne devient jamais un transfert) (achats-et-stock.md l. 119 (Q19.2 bis) ; societe-et-etablissements.md l. 96).
+Ajout · le transfert entre établissements des lignes d'avant (Q19.2 a) ne vaut plus : PILIQI n'en fait aucun ; les lignes d'avant ne sont pas réécrites (achats-et-stock.md l. 119 (Q19.2 bis) ; societe-et-etablissements.md l. 96).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Comptages et casses
+Perte
+Perte
+Brouillon · créé le 03/12/2027 par H. Perrin
+Fiche de casse
+Numéro [CHAMP Donné à la validation] Série CAS- de l'établissement, sans trou.
+Nature
+Casse
+Motif
+Choisir un motif
+Destruction
+Perte
+Vol
+Don
+Date de l'événement [CHAMP 03/12/2027] Jamais à venir.
+Objet d'occasion
+Objet
+Quantité sortie
+Coût d'achat
+iPhone 12 64 Go · occasion OCC-MTR-0003
+1
+180,00 €
+Un objet d'occasion sort par une fiche de casse, quantité 1 : une mention datée (motif, numéro de la fiche) s'ajoute à sa ligne du livre de police.
+Aucune TVA à reverser : objet acheté à un particulier.
+Ajouter un produit Joindre une pièce Enregistrer le brouillon Valider la fiche Supprimer le brouillon

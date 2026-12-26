@@ -1,0 +1,331 @@
+<title>Écrans du lot W18</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : l'éditeur regarde les écrans du lot W13 et refuse, s'il le veut, celui qui ne lui va pas
+   IDEA un cahier de planches d'atelier : chaque écran épinglé avec sa légende courte
+   PICTURE les écrans eux-mêmes, en grand, rangés par sujet
+   COLOUR fond blanc, encre vert-noir, vert PILIQI pour l'action, une couleur par sujet
+   TYPE IBM Plex Sans
+   LAYOUT titre et décompte, puis les planches en deux colonnes ; au téléphone, une colonne */
+:root{
+  --bg:#ffffff; --surface:#f5f8f6; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --warn-s:#fbf1dc; --err:#a3262a;
+  --g-ab:#17694f; --g-mi:#8a5a00; --g-st:#5b3fa8; --g-co:#2d5ba8; --g-ca:#b4561f; --g-cb:#0f7a8a; --g-di:#5d6b66;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+    --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --warn-s:#33280f; --err:#f29a9c;
+  --g-ab:#5cc69e; --g-mi:#f0c46a; --g-st:#b59cf2; --g-co:#86a9f0; --g-ca:#f0905a; --g-cb:#5cc8d6; --g-di:#a9bab3;
+}
+html{background:var(--bg)}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;
+  padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px));padding-block:28px 64px}
+.page{max-width:1240px;margin:0 auto}
+h1,h2,h3{line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(30px,4.6vw,46px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+p{margin:0 0 10px}
+.chapo{color:var(--ink2);max-width:72ch}
+.g--ab{--g:var(--g-ab)} .g--mi{--g:var(--g-mi)} .g--st{--g:var(--g-st)} .g--co{--g:var(--g-co)} .g--ca{--g:var(--g-ca)} .g--cb{--g:var(--g-cb)} .g--di{--g:var(--g-di)}
+.t--ab{--g:var(--g-ab)} .t--mi{--g:var(--g-mi)} .t--st{--g:var(--g-st)} .t--co{--g:var(--g-co)} .t--ca{--g:var(--g-ca)} .t--cb{--g:var(--g-cb)} .t--di{--g:var(--g-di)}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin-top:12px;max-width:62ch}
+.decompte{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.decompte > div{border-top:5px solid;padding-top:8px;min-width:0}
+.decompte .d1{border-color:var(--ac)} .decompte .d2{border-color:var(--err)} .decompte .d3{border-color:var(--warn)}
+.decompte b{display:block;font-size:clamp(30px,4vw,44px);font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1}
+.decompte span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:6px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+.compte b{color:var(--ink)}
+
+.legende{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--ink2);margin-top:20px}
+.lg{display:inline-flex;align-items:center;gap:6px}
+.lg i{width:14px;height:14px;border-radius:3px;background:var(--g);display:inline-block}
+.grille{list-style:none;padding:0;margin:10px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:8px}
+.grille li{min-width:0}
+.t{display:flex;flex-direction:column;gap:2px;padding:9px 11px;border-radius:10px;border:1.5px solid var(--ln);border-left:6px solid var(--g);
+  text-decoration:none;color:var(--ink);min-width:0;height:100%;box-sizing:border-box}
+.t:hover{border-color:var(--g)}
+.t:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.t--imp{border-color:var(--ink);border-left-color:var(--g)}
+.t__id{font-weight:700;font-size:13px;color:var(--g);font-variant-numeric:tabular-nums}
+.t__nom{font-size:15px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.t__etat{font-size:13px;color:var(--ink2)}
+.t.fait{background:var(--ac-s);border-color:var(--ac)}
+.t.fait .t__etat{color:var(--ac);font-weight:600}
+
+section{margin-top:40px}
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__tete h3{flex:1 1 320px;min-width:0}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__imp{font-size:13px;font-weight:600;color:var(--err);border:1.5px solid var(--err);border-radius:999px;padding:1px 9px}
+.q__groupe{font-size:13px;color:var(--g);font-weight:600}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:10px;color:var(--ink);max-width:78ch;font-size:15.5px}
+.points{margin:10px 0 0;padding-left:1.4em;display:grid;gap:6px}.points li{padding-left:.2em}
+.opts{display:grid;gap:8px;margin-top:8px}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .otexte{min-width:0}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.note-bas{font-size:14px;color:var(--ink2)}
+
+.stripe{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:start}
+.stripe > *{min-width:0}
+.etapes{margin:0;padding-left:24px}
+.etapes li{margin-bottom:6px}
+.cout{border-top:5px solid var(--g-st);padding-top:10px}
+.cout b.gros{display:block;font-size:44px;font-weight:700;letter-spacing:-.03em;line-height:1}
+.cout p{font-size:15px;color:var(--ink2)}
+
+@media (max-width:900px){
+  .tete,.stripe{grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media (max-width:640px){
+  .grille{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .t__nom{font-size:14px}
+}
+
+.ecrans{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 24px;margin-top:14px}
+.ecran{display:flex;flex-direction:column;gap:10px;min-width:0;border-top:4px solid var(--g);padding-top:12px}
+.ecran__img{display:block;border:1px solid var(--ln);border-radius:8px;overflow:hidden;background:var(--surface)}
+.ecran__img img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;object-position:top}
+.ecran__img:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran__texte{min-width:0}
+.ecran__texte h3{margin:6px 0 4px}
+.ecran__texte p{margin:0 0 6px;color:var(--ink2);font-size:15px}
+.ecran__nom{font-size:13px!important;font-variant-numeric:tabular-nums}
+.tag{display:inline-block;font-size:12.5px;font-weight:600;border-radius:999px;padding:1px 9px;background:var(--surface);color:var(--ink2)}
+.tag--n{background:var(--ac-s);color:var(--ac)}
+.refus{font:inherit;font-size:14px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;margin-top:4px}
+.refus[aria-pressed="true"]{border-color:var(--err);background:var(--err);color:var(--bg)}
+.refus:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.ecran.refuse .ecran__img{outline:3px solid var(--err)}
+.sec-ve{--g:var(--g-ab)} .sec-in{--g:var(--g-co)} .sec-ca{--g:var(--g-ca)} .sec-cb{--g:var(--g-cb)} .sec-st{--g:var(--g-st)}
+.sec-mi{--g:var(--g-mi)}
+.sec-di{--g:var(--g-di)}
+.lien{color:var(--ac);font-weight:600}
+.retirees{columns:2;column-gap:28px;padding-left:20px;font-size:15px;color:var(--ink2)}
+@media (max-width:760px){ .ecrans{grid-template-columns:minmax(0,1fr)} .retirees{columns:1} }
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Maquette · lot W18 · 20/12/2026</div>
+      <h1>Lot W18 : vos remarques du 20/12 appliquées, 1 écran nouveau et 8 mis à jour, tous acceptés sauf refus</h1>
+      <p class="tete__intro">Vos réponses du 20/12/2026 : QW17-5 et QW17-6 sont vos décisions. QW17-4, que vous m’avez laissée : la loi veut la facture remise dès la vente, et, pour un service de 25 € ou plus à un particulier, avant le paiement ; l’e-mail du lien ne joint donc le PDF de la facture que si elle n’est pas encore partie au client, et dès que Stripe confirme le paiement, le client reçoit de lui-même son reçu à la même adresse. Votre remarque sur l’e-reporting est juste : il se transmet de lui-même, et plus aucun écran ne dit « à transmettre ». Touchez « Je refuse cet écran » seulement si l’un ne vous va pas ; touchez une image pour l’ouvrir en grand.</p>
+    </div>
+    <div>
+      <div class="decompte">
+        <div class="d1"><b>9</b><span>écrans montrés</span></div>
+        <div class="d2"><b>1</b><span>nouveaux</span></div>
+        <div class="d3"><b>1</b><span>question, option a déjà appliquée (QW18-1)</span></div>
+      </div>
+      <div class="etat-base">
+        <span class="statut" id="statut" data-s="attente">Lecture des réponses…</span>
+        <span class="compte"><b id="c-ref">0</b><span id="c-ref-t"> écran refusé</span></span>
+      </div>
+    </div>
+  </header>
+
+  <section class="sec-li" aria-labelledby="t-li">
+    <h2 id="t-li">L’e-mail du lien et le reçu</h2>
+    <p class="chapo">Votre remarque sur QW17-4 : le lien pour payer, puis le reçu envoyé de lui-même après le paiement, dans les limites de la loi.</p>
+    <div class="ecrans"><article class="ecran" id="e-E6.11-email"><a class="ecran__img" href="img/E6.11-email-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E6.11-email-clair-390.webp"><img src="img/E6.11-email-clair-1280.webp" alt="Envoyer le lien par e-mail" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Envoyer le lien par e-mail</h3><p>La facture est déjà partie au client le 19/11/2027 : l’e-mail ne joint que le QR code du lien. Il dit aussi que, dès que Stripe confirme le paiement, PILIQI envoie au client le reçu en PDF, à la même adresse.</p><p class="ecran__nom">E6.11-email</p><button type="button" class="refus" data-refus="E6.11-email" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E6.11-email" data-rq="E6.11-email" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E23.1-message"><a class="ecran__img" href="img/E23.1-message-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E23.1-message-clair-390.webp"><img src="img/E23.1-message-clair-1280.webp" alt="L’e-mail du lien envoyé" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>L’e-mail du lien envoyé</h3><p>Plus de PDF de la facture joint, seulement le QR code ; le message dit : « Dès que votre paiement est confirmé, son reçu vous est envoyé à cette adresse. »</p><p class="ecran__nom">E23.1-message</p><button type="button" class="refus" data-refus="E23.1-message" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E23.1-message" data-rq="E23.1-message" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-E23.1-recu"><a class="ecran__img" href="img/E23.1-recu-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E23.1-recu-clair-390.webp"><img src="img/E23.1-recu-clair-1280.webp" alt="Le reçu envoyé de lui-même" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag tag--n">Nouvel écran</span><h3>Le reçu envoyé de lui-même</h3><p>Paiement confirmé par Stripe le 02/12/2027 à 14:05 : à 14:06, PILIQI envoie « Paiement reçu : facture FAC-MTR-2027-000394 » au client, au nom de l’établissement, avec le reçu RP-MTR-2027-000002 en PDF. Il se garde dans les envois de la facture.</p><p class="ecran__nom">E23.1-recu</p><button type="button" class="refus" data-refus="E23.1-recu" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E23.1-recu" data-rq="E23.1-recu" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+  <section class="sec-er" aria-labelledby="t-er">
+    <h2 id="t-er">E-reporting : il se transmet de lui-même</h2>
+    <p class="chapo">Votre remarque sur E9.8 : chaque journée close part d’elle-même à la plateforme agréée ; l’« À faire » ne montre une ligne que si quelque chose bloque, et dit quoi.</p>
+    <div class="ecrans"><article class="ecran" id="e-E9.8-societe"><a class="ecran__img" href="img/E9.8-societe-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/E9.8-societe-clair-390.webp"><img src="img/E9.8-societe-clair-1280.webp" alt="« À faire » de la société" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>« À faire » de la société</h3><p>Au lieu de « à transmettre avant le 20/12 » : « transmise le 11/12, sans réponse de la plateforme, échéance le 20/12 : PILIQI la suit, rien à faire de votre côté. »</p><p class="ecran__nom">E9.8-societe</p><button type="button" class="refus" data-refus="E9.8-societe" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-E9.8-societe" data-rq="E9.8-societe" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N9.6-retard"><a class="ecran__img" href="img/N9.6-retard-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N9.6-retard-clair-390.webp"><img src="img/N9.6-retard-clair-1280.webp" alt="Échéance dépassée, sans réponse de la plateforme" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Échéance dépassée, sans réponse de la plateforme</h3><p>La période n’attend plus la clôture d’une journée passée, que la clôture automatique fait d’elle-même : elle est « Déposée · sans réponse de la plateforme », et la ligne en rouge dit que PILIQI la suit.</p><p class="ecran__nom">N9.6-retard</p><button type="button" class="refus" data-refus="N9.6-retard" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N9.6-retard" data-rq="N9.6-retard" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N9.6-rejetee"><a class="ecran__img" href="img/N9.6-rejetee-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N9.6-rejetee-clair-390.webp"><img src="img/N9.6-rejetee-clair-1280.webp" alt="Période rejetée" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Période rejetée</h3><p>La ligne dit la cause et le geste : « rejetée par la plateforme, échéance le 30/11 : rectifiez-la. »</p><p class="ecran__nom">N9.6-rejetee</p><button type="button" class="refus" data-refus="N9.6-rejetee" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N9.6-rejetee" data-rq="N9.6-rejetee" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N9.6-attente"><a class="ecran__img" href="img/N9.6-attente-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N9.6-attente-clair-390.webp"><img src="img/N9.6-attente-clair-1280.webp" alt="Période qui attend la clôture du jour" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Période qui attend la clôture du jour</h3><p>« À transmettre » devient « Pas encore transmise », en bleu : elle part d’elle-même dès que la journée du 30/11 est close dans un établissement.</p><p class="ecran__nom">N9.6-attente</p><button type="button" class="refus" data-refus="N9.6-attente" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N9.6-attente" data-rq="N9.6-attente" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N14.4-cabinet"><a class="ecran__img" href="img/N14.4-cabinet-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N14.4-cabinet-clair-390.webp"><img src="img/N14.4-cabinet-clair-1280.webp" alt="Vue du cabinet" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Vue du cabinet</h3><p>« À transmettre avant le 10/12 » devient « Pas encore transmise · échéance le 10/12 », en bleu : rien n’est à faire à la main.</p><p class="ecran__nom">N14.4-cabinet</p><button type="button" class="refus" data-refus="N14.4-cabinet" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N14.4-cabinet" data-rq="N14.4-cabinet" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article><article class="ecran" id="e-N14.4-expert"><a class="ecran__img" href="img/N14.4-expert-clair-1280.webp" target="_blank" rel="noopener"><picture><source media="(max-width: 640px)" srcset="img/N14.4-expert-clair-390.webp"><img src="img/N14.4-expert-clair-1280.webp" alt="Vue de l’expert-comptable" loading="lazy"></picture></a><div class="ecran__texte"><span class="tag">Écran mis à jour</span><h3>Vue de l’expert-comptable</h3><p>La même pastille, « Pas encore transmise · échéance le 10/12 », en bleu.</p><p class="ecran__nom">N14.4-expert</p><button type="button" class="refus" data-refus="N14.4-expert" aria-pressed="false">Je refuse cet écran</button><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-e-N14.4-expert" data-rq="N14.4-expert" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></div></article></div>
+  </section>
+
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">Questions de ces écrans</h2>
+    <p class="chapo">Sans réponse de votre part, l’option a s’applique : elle est déjà écrite dans les règles et sert au dessin. Choisissez une autre option seulement si vous la préférez.</p>
+    <div class="qs"><article class="q" id="q-QW18-1"><header class="q__tete"><span class="q__id">QW18-1</span><h3>Que dit la ligne de l’e-reporting dans l’« À faire » ?</h3><span class="q__etat" data-etat="QW18-1"></span></header><div class="q__corps"><p>La transmission se fait d’elle-même : chaque journée se clôt, au plus tard d’elle-même passé minuit, et part à la plateforme agréée, qui transmet la période. Une ligne ne sert que si quelque chose bloque, trois jours avant l’échéance d’une période pas encore acceptée.</p></div><div class="opts" role="group" aria-label="Options de QW18-1"><button type="button" class="opt" data-q="QW18-1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée, appliquée sans réponse</span>La ligne dit la cause et ce qu’il y a à faire : rejetée (« rectifiez-la »), à rattraper après une connexion tardive (« Tout rattraper » la transmet) ou partie sans réponse (« PILIQI la suit, rien à faire de votre côté ») ; en rouge dès le lendemain de l’échéance ; jamais « à transmettre ». Une période pas encore partie se dit « Pas encore transmise · échéance le JJ/MM », en bleu.</span></button><button type="button" class="opt" data-q="QW18-1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Ne montrer dans l’« À faire » que ce qui demande un geste (rejet, rattrapage) ; une période partie sans réponse ne se lit que sur la page « Facture électronique ».</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QW18-1" data-rq="QW18-1" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article></div>
+  </section>
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : tous les écrans sont acceptés et les options a restent.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+</div>
+
+<script type="application/json" id="plan">{"ecrans": ["E6.11-email", "E23.1-message", "E23.1-recu", "E9.8-societe", "N9.6-retard", "N9.6-rejetee", "N9.6-attente", "N14.4-cabinet", "N14.4-expert"], "questions": [{"id": "QW18-1"}]}</script>
+<script>
+(function () {
+  'use strict';
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var ECR = PLAN.ecrans, QS = PLAN.questions.map(function (q) { return q.id; });
+  var etat = { e: {}, q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'ecrans-w18-v1';
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + String(id).replace(/"/g, '') + '"]'); }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) { if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees }; ecrireLocal(); return; }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () { statut('ok', 'Réponses enregistrées'); })
+      .catch(function () { statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.'); });
+  }
+  function texteResume() {
+    var l = [];
+    ECR.forEach(function (id) {
+      var r = (etat.rq[id] || '').trim();
+      if (etat.e[id] || r) l.push(id + ' : ' + (etat.e[id] ? 'refusé' : 'accepté') + (r ? ' · remarque : ' + r : ''));
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'option a (sans réponse)') + (r ? ' · remarque : ' + r : ''));
+    });
+    return l.length ? l.join('\n') : 'Aucune réponse : tous les écrans sont acceptés et les options a restent.';
+  }
+  function rendre() {
+    var n = 0;
+    ECR.forEach(function (id) {
+      var r = !!etat.e[id]; if (r) n++;
+      sel('data-refus', id).forEach(function (b) {
+        b.setAttribute('aria-pressed', r ? 'true' : 'false');
+        b.textContent = r ? 'Refusé (toucher pour accepter)' : 'Je refuse cet écran';
+        var a = document.getElementById('e-' + id); if (a) a.classList.toggle('refuse', r);
+      });
+    });
+    QS.forEach(function (id) {
+      var c = etat.q[id];
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      sel('data-etat', id).forEach(function (et) { et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse : a s’applique'; et.classList.toggle('choisi', !!c); });
+    });
+    ECR.concat(QS).forEach(function (id) {
+      sel('data-rq', id).forEach(function (z) { if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; } });
+    });
+    document.getElementById('c-ref').textContent = String(n);
+    document.getElementById('c-ref-t').textContent = n > 1 ? ' écrans refusés' : ' écran refusé';
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+  document.querySelectorAll('.refus').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-refus'), nv = !etat.e[id];
+      if (nv) etat.e[id] = true; else delete etat.e[id];
+      rendre(); ecrire('ecrans', id, nv ? { refus: true, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nv = etat.q[id] === l ? null : l;
+      if (nv) etat.q[id] = nv; else delete etat.q[id];
+      rendre(); ecrire('questions', id, nv ? { choix: nv, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre(); ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), el = document.getElementById('copie-etat');
+    try { navigator.clipboard.writeText(t).then(function () { el.textContent = 'Copié.'; }, function () { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }); }
+    catch (err) { el.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data(); if (!v) return;
+      if (nom === 'ecrans' && ECR.indexOf(d.id) >= 0 && v.refus === true) cible[d.id] = true;
+      if (nom === 'questions' && QS.indexOf(d.id) >= 0 && typeof v.choix === 'string' && /^[abcd]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && (ECR.indexOf(d.id) >= 0 || QS.indexOf(d.id) >= 0) && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'ecrans') etat.e = cible;
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) { if (document.activeElement === z) cible[z.getAttribute('data-rq')] = z.value; });
+      etat.rq = cible;
+    }
+    rendre();
+  }
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { ecrans: false, questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    Object.keys(recus).forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.ecrans && recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () { clearTimeout(minuterie); statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.'); });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.e = Object.assign({}, l.e || {}, etat.e); etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal(); rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') { c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal); }
+  else passerEnLocal();
+})();
+</script>

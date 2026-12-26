@@ -1,0 +1,9 @@
+1 partie(s) ; 2 problème(s) ; 1 avis ; assemblées dans /tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/plan-finitions/n3/blocs
+commun/tables-de-la-base : 2 problème(s) ; 1 avis ; règles au commit : 84734c3d ; taille assemblée : 29714 (cible 34500, limite 40000)
+annexes : tables-de-la-base.donnees-2.md 32860, tables-de-la-base.donnees-3.md 30109, tables-de-la-base.donnees.md 34561
+citations : id 104
+problèmes par contrôle : C04 1, C11 1
+PROBLÈME	[C11] 2 citation(s) de forme refusée, identifiant entre accents graves (`fichier.md:N`) au lieu de fichier.md:N : tables-de-la-base.md:101, tables-de-la-base.donnees.md:302
+PROBLÈME	[C04] annexe donnees de 34561 caractères, cible 34500 (36000 moins une marge de 1500)
+AVIS	[C11] 27 citation(s) non réécrite(s) en « partie, bloc » (13 règle(s) distincte(s)) : outillage.md:44 (commun/outillage sans .regles.json qui la range) ; outillage.md:46 (commun/outillage sans .regles.json qui la range) ; demandes-repetees.md:36 (commun/demandes-repetees sans .regles.json qui la range) ; comptes-et-equipe.md:103 (societe/comptes sans .regles.json qui la range) ; demandes-repetees.md:35 (commun/demandes-repetees sans .regles.json qui la range) ; comptes-et-equipe.md:58 (societe/comptes sans .regles.json qui la range) ; cabinets.md:61 (commun/cabinets-et-liens sans .regles.json qui la range) ; tables-de-la-base.md:78 (entre accents graves, forme refusée par C11) ; demandes-repetees.md:14 (commun/demandes-repetees sans .regles.json qui la range) ; comptes-et-equipe.md:57 (societe/comptes sans .regles.json qui la range) ; connexion-et-securite.md:77 (etablissement/postes-reconnus sans .regles.json qui la range) ; tables-de-la-base.md:32 (entre accents graves, forme refusée par C11) ; connexion-et-securite.md:58 (acces/profil sans .regles.json qui la range)
+

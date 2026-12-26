@@ -1,0 +1,82 @@
+Achats et dépenses
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Achats et dépenses
+Factures fournisseurs reçues par la plateforme agréée, et justificatifs que vous déposez.
+Ajouter une charge
+Factures et justificatifs
+Date
+Fournisseur
+Montant TTC
+Origine
+Au cabinet
+24/11/2027
+Distrimobile France DM-2027-11-0488
+9 120,00 €
+Facture électronique
+En cours de traitement
+15/11/2027
+Mobilteile Großhandel GmbH GM-DE-78110
+2 520,00 €
+Déposée par le client
+En cours de traitement
+22/11/2027
+Restaurant Le Comptoir T-88412
+95,00 €
+Déposée par le client
+En cours de traitement
+25/11/2027
+Hôtel du Parc des Expositions HPE-27-5531
+300,00 €
+Déposée par le client
+En cours de traitement
+27/11/2027
+Station du Canal SC-0091877
+84,00 €
+Déposée par le client
+En cours de traitement
+29/11/2027
+Fleurs et Coffrets FC-2027-1188
+285,00 €
+Déposée par le client
+En cours de traitement
+30/11/2027
+0,00 €
+Déposée par le client
+En cours de traitement
+26/11/2027
+Rachat à un particulier · livre de police n° 2027-315 · Smartphone iPhone 12 · 128 Go · graphite LP-2027-315
+230,00 €
+Déposée par le client
+Comptabilisée
+Janvier à octobre : achats regroupés par mois dans cette démonstration.

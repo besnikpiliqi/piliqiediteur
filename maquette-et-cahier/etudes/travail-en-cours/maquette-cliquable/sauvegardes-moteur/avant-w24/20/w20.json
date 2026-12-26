@@ -1,0 +1,6277 @@
+{
+ "partie": "20",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-aucun-compte-a-verifier",
+   "index": 35,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-aucun-compte-a-verifier",
+   "index": 39,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-aucun-compte-a-verifier",
+   "index": 42,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-administrateur",
+   "index": 33,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-administrateur",
+   "index": 37,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-administrateur",
+   "index": 40,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-proprietaire",
+   "index": 37,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-proprietaire",
+   "index": 41,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-proprietaire",
+   "index": 44,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-aucun-compte-a-verifier",
+   "index": 30,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-proprietaire",
+   "index": 32,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-aucun-compte-a-verifier",
+   "index": 31,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-proprietaire",
+   "index": 33,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-fiche-fournisseur-archivee-compte-et-documents",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 33,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 37,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 41,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 45,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 49,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 53,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 57,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "index": 35,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "index": 39,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "index": 43,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "index": 47,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "index": 51,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "index": 55,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "index": 59,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-un-document-a-la-fiche-du-fournisseur",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-changer-de-compte-case-a-cocher",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-comparer-un-iban-c-est-le-compte",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-comparer-un-iban-ce-n-est-pas-le-compte",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 14,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-compte-bancaire-a-confirmer-proprietaire",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-compte-bancaire-aucun-compte",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-compte-bancaire-fiche-archivee-compte-a-changer",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-compte-bancaire-iban-affiche",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-compte-bancaire-refuse",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-confirmer-le-compte",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-enregistrer-un-compte",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-enregistrer-un-compte-deja-un-autre-fournisseur",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-enregistrer-un-compte-iban-invalide",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-enregistrer-un-compte-pays-sans-iban",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.3-refuser-le-compte-motif-obligatoire",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.5-documents-de-la-fiche-document-retire",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe",
+   "raison": "W20 : écran dessiné (E011, W20n)",
+   "w20": "W20n",
+   "page": "N20.5-documents-de-la-fiche-du-fournisseur",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.5-fiche-fournisseur-archivee-compte-et-documents",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 34,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.5-fiche-fournisseur-archivee-compte-et-documents",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 35,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 36,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.4-aucun-compte-a-verifier",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 4,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.4-aucun-compte-a-verifier",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 18,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 20,
+   "libelle": "Restaurer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 21,
+   "libelle": "Appeler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 22,
+   "libelle": "Écrire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.3-compte-bancaire-iban-affiche",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 23,
+   "libelle": "Afficher l’IBAN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.3-comparer-un-iban-c-est-le-compte",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 24,
+   "libelle": "Comparer un IBAN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 25,
+   "libelle": "Changer de compte",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 27,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-documents-de-la-fiche-document-retire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 28,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 29,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-documents-de-la-fiche-document-retire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 30,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 31,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-documents-de-la-fiche-document-retire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 32,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-joindre-un-document-a-la-fiche-du-fournisseur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 33,
+   "libelle": "Ajouter un document",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.4-page-modifier-fournisseur-etablissement",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.4-aucun-compte-a-verifier",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 4,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.4-aucun-compte-a-verifier",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 18,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 20,
+   "libelle": "Restaurer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 21,
+   "libelle": "Appeler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 22,
+   "libelle": "Écrire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.3-compte-bancaire-iban-affiche",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 23,
+   "libelle": "Afficher l’IBAN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.3-comparer-un-iban-c-est-le-compte",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 24,
+   "libelle": "Comparer un IBAN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 25,
+   "libelle": "Changer de compte",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 27,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-documents-de-la-fiche-document-retire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 28,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 29,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-documents-de-la-fiche-document-retire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 30,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 31,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.5-documents-de-la-fiche-document-retire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 32,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-joindre-un-document-a-la-fiche-du-fournisseur",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 33,
+   "libelle": "Ajouter un document",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.4-page-modifier-fournisseur-etablissement",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 19,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "index": 34,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "index": 36,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "index": 38,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "index": 42,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "index": 43,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle",
+   "index": 34,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle",
+   "index": 35,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-acceptes",
+   "index": 41,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-acceptes",
+   "index": 44,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-acceptes",
+   "index": 48,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-connexion-perdue",
+   "index": 41,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 41,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 42,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 43,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 44,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 45,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 46,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 47,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 48,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 49,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 50,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-en-controle",
+   "index": 41,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-fichier-trop-lourd",
+   "index": 41,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page",
+   "index": 46,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-des-fichiers-refuses",
+   "index": 41,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-un-document-a-la-fiche-du-fournisseur",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-un-document-a-la-fiche-du-fournisseur",
+   "index": 25,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-un-document-a-la-fiche-du-fournisseur",
+   "index": 29,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-un-document-libelle",
+   "index": 41,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-un-document-libelle",
+   "index": 44,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 : écran dessiné (E012, W20n)",
+   "w20": "W20n",
+   "page": "N20.1-joindre-un-document-libelle",
+   "index": 48,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 33,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 35,
+   "libelle": "Remplacer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 37,
+   "libelle": "Remplacer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 38,
+   "libelle": "Numériser vos factures papier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-joindre-un-document-libelle",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 42,
+   "libelle": "Ajouter un document",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 44,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 46,
+   "libelle": "Ajouter le lot",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 47,
+   "libelle": "Créer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 48,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "raison": "W20 : écran dessiné (E173, W20n)",
+   "w20": "W20n",
+   "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+   "index": 45,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "raison": "W20 : écran dessiné (E173, W20n)",
+   "w20": "W20n",
+   "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+   "index": 47,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "raison": "W20 : écran dessiné (E173, W20n)",
+   "w20": "W20n",
+   "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+   "index": 49,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-nouveau-dossier",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 24,
+   "libelle": "Nouveau dossier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 27,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 28,
+   "libelle": "Dossiers",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:N15.2-nouvelle-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 44,
+   "libelle": "Nouvelle demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-annuler-une-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 45,
+   "libelle": "Annuler la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-annuler-une-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 47,
+   "libelle": "Annuler la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-annuler-une-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 49,
+   "libelle": "Annuler la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-annuler-une-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 50,
+   "libelle": "Annuler la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 51,
+   "libelle": "Comptabiliser la pièce jointe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 52,
+   "libelle": "Catégoriser l’opération",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 53,
+   "libelle": "Rapprocher la banque",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 54,
+   "libelle": "Voir les pièces",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 55,
+   "libelle": "Revoir la pièce",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-redemander",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 57,
+   "libelle": "Redemander",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 60,
+   "libelle": "Voir la pièce",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 61,
+   "libelle": "Voir la pièce",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 62,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-nouveau-fil",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 63,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-joindre-des-fichiers",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 65,
+   "libelle": "Joindre des fichiers",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 66,
+   "libelle": "Envoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-fil-comptable-clos",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 56,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-fil-comptable-clos",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 58,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-fil-comptable-clos",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 64,
+   "libelle": "Clore le fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-fil-comptable-clos",
+   "raison": "W20 : écran dessiné (E174, W20n)",
+   "w20": "W20n",
+   "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+   "index": 57,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-fil-comptable-clos",
+   "raison": "W20 : écran dessiné (E174, W20n)",
+   "w20": "W20n",
+   "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+   "index": 59,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-fil-comptable-clos",
+   "raison": "W20 : écran dessiné (E174, W20n)",
+   "w20": "W20n",
+   "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+   "index": 65,
+   "libelle": "Clore le fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-nouveau-dossier",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 24,
+   "libelle": "Nouveau dossier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 27,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 28,
+   "libelle": "Dossiers",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:N15.2-nouvelle-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 44,
+   "libelle": "Nouvelle demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-annuler-une-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 46,
+   "libelle": "Annuler la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-annuler-une-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 48,
+   "libelle": "Annuler la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-annuler-une-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 50,
+   "libelle": "Annuler la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-annuler-une-demande",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 51,
+   "libelle": "Annuler la demande",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 52,
+   "libelle": "Comptabiliser la pièce jointe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 53,
+   "libelle": "Catégoriser l’opération",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 54,
+   "libelle": "Rapprocher la banque",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 55,
+   "libelle": "Voir les pièces",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 56,
+   "libelle": "Revoir la pièce",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-redemander",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 58,
+   "libelle": "Redemander",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 61,
+   "libelle": "Voir la pièce",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 62,
+   "libelle": "Voir la pièce",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 63,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-nouveau-fil",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 64,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 45,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 47,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20n",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 49,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.8-fenetre-noter-paiement-facture-achat",
+   "raison": "W20 : écran dessiné (E175, W20n)",
+   "w20": "W20n",
+   "page": "F20.8-E5.6-fiche-achat-bandeau-comptable",
+   "index": 37,
+   "libelle": "Noter le paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.8-fenetre-noter-paiement-facture-achat",
+   "raison": "W20 : écran dessiné (E175, W20n)",
+   "w20": "W20n",
+   "page": "F20.8-E5.6-fiche-achat-bandeau-sans-comptable",
+   "index": 37,
+   "libelle": "Noter le paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.8-E5.6-fiche-achat-bandeau-comptable",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 43,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.8-E5.6-fiche-achat-bandeau-comptable",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 44,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 37,
+   "libelle": "Noter le paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 45,
+   "libelle": "Noter le paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 33,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.5-frais",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 34,
+   "libelle": "Rattacher des frais",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.3-avoir-recherche",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 36,
+   "libelle": "Créer un avoir fournisseur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-joindre-des-fichiers-vide",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 38,
+   "libelle": "Joindre la pièce",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.3-avoir-avec-retour",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 39,
+   "libelle": "Retourner ce produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.3-avoir-avec-retour",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 40,
+   "libelle": "Retourner ce produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.3-avoir-avec-retour",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat",
+   "index": 41,
+   "libelle": "Retourner ce produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.4-liste-achats",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "index": 33,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.5-frais",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "index": 34,
+   "libelle": "Rattacher des frais",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.3-avoir-recherche",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "index": 36,
+   "libelle": "Créer un avoir fournisseur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-joindre-des-fichiers-vide",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "index": 37,
+   "libelle": "Joindre la pièce",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.3-avoir-avec-retour",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "index": 38,
+   "libelle": "Retourner ce produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.3-avoir-avec-retour",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "index": 39,
+   "libelle": "Retourner ce produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:N5.3-avoir-avec-retour",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.8-fenetre-noter-paiement-facture-achat-apres",
+   "index": 40,
+   "libelle": "Retourner ce produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.4-page-modifier-fournisseur-etablissement",
+   "raison": "W20 : écran dessiné (E329, W20n)",
+   "w20": "W20n",
+   "page": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "index": 34,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N20.4-page-modifier-fournisseur-etablissement",
+   "index": 34,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N20.4-page-modifier-fournisseur-etablissement",
+   "index": 35,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N20.4-page-modifier-fournisseur-etablissement",
+   "index": 33,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.4-page-modifier-fournisseur-etablissement",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "raison": "W20 : écran dessiné (E330, W20n)",
+   "w20": "W20n",
+   "page": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "index": 234,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 230,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 231,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 232,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 33,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 34,
+   "libelle": "Ajouter une charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 35,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 36,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 37,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 38,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 39,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 40,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 41,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 42,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 43,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 44,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 45,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 46,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 47,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 48,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 49,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 50,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 51,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 52,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 53,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 54,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 55,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 56,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 57,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 58,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 59,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 60,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 61,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 62,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 63,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 64,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 65,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 66,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 67,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 68,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 69,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 70,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 71,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 72,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 73,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 74,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 75,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 76,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 77,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 78,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 79,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 80,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 81,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 82,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 83,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 84,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 85,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 86,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 87,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 88,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 89,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 90,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 91,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 92,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 93,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 94,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 95,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 96,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 97,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 98,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 99,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 100,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 101,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 102,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 103,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 104,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 105,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 106,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 107,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 108,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 109,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 110,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 111,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 112,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 113,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 114,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 115,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 116,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 117,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 118,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 119,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 120,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 121,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 122,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 123,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 124,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 125,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 126,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 127,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 128,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 129,
+   "libelle": "!",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 130,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 131,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 132,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 133,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 134,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 135,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 136,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 137,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 138,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 139,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 140,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 141,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 142,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 143,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 144,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 145,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 146,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 147,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 148,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 149,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 150,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 151,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 152,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 153,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 154,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 155,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 156,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 157,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 158,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 159,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 160,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 161,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 162,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 163,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 164,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 165,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 166,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 167,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 168,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 169,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 170,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 171,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 172,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 173,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 174,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 175,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 176,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 177,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 178,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 179,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 180,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 181,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 182,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 183,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 184,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 185,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 186,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 187,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 188,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 189,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 190,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 191,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 192,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 193,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 194,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 195,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 196,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 197,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 198,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 199,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 200,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 201,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 202,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 203,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 204,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 205,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 206,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 207,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 208,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 209,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 210,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 211,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 212,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 213,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 214,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 227,
+   "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 33,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 34,
+   "libelle": "Ajouter une charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 35,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 36,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 37,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 38,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 39,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 40,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 41,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 42,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 43,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 44,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 45,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 46,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 47,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 48,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 49,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 50,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 51,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 52,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 53,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 54,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 55,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 56,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 57,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 58,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 59,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 60,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 61,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 62,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 63,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 64,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 65,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 66,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 67,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 68,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 69,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 70,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 71,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 72,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 73,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 74,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 75,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 76,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 77,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 78,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 79,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 80,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 81,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 82,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 83,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 84,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 85,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 86,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 87,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 88,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 89,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 90,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 91,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 92,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 93,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 94,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 95,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 96,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 97,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 98,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 99,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 100,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 101,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 102,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 103,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 104,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 105,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 106,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 107,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 108,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 109,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 110,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 111,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 112,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 113,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 114,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 115,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 116,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 117,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 118,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 119,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 120,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 121,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 122,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 123,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 124,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 125,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 126,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 127,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 128,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 129,
+   "libelle": "!",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 130,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 131,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 132,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 133,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 134,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 135,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 136,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 137,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 138,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 139,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 140,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 141,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 142,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 143,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 144,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 145,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 146,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 147,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 148,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 149,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 150,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 151,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 152,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 153,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 154,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 155,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 156,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 157,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 158,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 159,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 160,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 161,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 162,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 163,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 164,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 165,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 166,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 167,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 168,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 169,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 170,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 171,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 172,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 173,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 174,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 175,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 176,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 177,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 178,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 179,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 180,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 181,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 182,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 183,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 184,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 185,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 186,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 187,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 188,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 189,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 190,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 191,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 192,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 193,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 194,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 195,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 196,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 197,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 198,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 199,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 200,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 201,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 202,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 203,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 204,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 205,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 206,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 207,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 208,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 209,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 210,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 211,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 212,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 213,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 214,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 227,
+   "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 225,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 231,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 234,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 237,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 240,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 225,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 231,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 234,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 237,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : écran dessiné (E003, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 240,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers",
+   "index": 229,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "index": 229,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 226,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 229,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 232,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 235,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 238,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 241,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "index": 229,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 226,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 229,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 232,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 235,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 238,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : écran dessiné (E004, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 241,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "raison": "W20 : écran dessiné (E034, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "raison": "W20 : écran dessiné (E034, W20p)",
+   "w20": "W20p",
+   "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "E20.4-072-nouveau-fournisseur-contact",
+   "index": 33,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E20.4-072-nouveau-fournisseur-contact",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "index": 33,
+   "libelle": "Fournisseurs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 manuel : « Retirer » un fichier ou une pièce d'un brouillon : la liste après le retrait, fichier gardé et marqué « Retiré » (même compte, H. Perrin)",
+   "w20": "manuel",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 34,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 manuel : « Retirer » un fichier ou une pièce d'un brouillon : la liste après le retrait, fichier gardé et marqué « Retiré » (même compte, H. Perrin)",
+   "w20": "manuel",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 36,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 manuel : « Retirer » un fichier ou une pièce d'un brouillon : la liste après le retrait, fichier gardé et marqué « Retiré » (même compte, H. Perrin)",
+   "w20": "manuel",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 40,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 manuel : « Retirer » un fichier ou une pièce d'un brouillon : la liste après le retrait, fichier gardé et marqué « Retiré » (même compte, H. Perrin)",
+   "w20": "manuel",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 41,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "raison": "W20 manuel : « Retirer » sur une ligne du brouillon d'achat : le brouillon est montré après un retrait par cette page (même compte, H. Perrin) ; ce n'est pas un fichier mais aucune page ne montre le retrait d'une ligne",
+   "w20": "manuel",
+   "page": "N20.1-liste-fichiers-piece-brouillon-apres-retrait-fic",
+   "index": 43,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "raison": "W20 manuel : « Relancer » une demande du comptable : la relance notée, geste grisé jusqu'au lendemain, c'est cette page (même compte, Claire D.)",
+   "w20": "manuel",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 46,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "raison": "W20 manuel : « Relancer » une demande du comptable : la relance notée, geste grisé jusqu'au lendemain, c'est cette page (même compte, Claire D.)",
+   "w20": "manuel",
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 48,
+   "libelle": "Relancer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-question-close-et-fil-clos",
+   "raison": "W20 manuel : « Clore » une question ou une demande du dossier : elle passe dans « Déjà traité » avec l'état « Close » (même compte, Claire D.) ; même choix que « Clore » en partie 15",
+   "w20": "manuel",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 57,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-question-close-et-fil-clos",
+   "raison": "W20 manuel : « Clore » une question ou une demande du dossier : elle passe dans « Déjà traité » avec l'état « Close » (même compte, Claire D.) ; même choix que « Clore » en partie 15",
+   "w20": "manuel",
+   "page": "N20.1-fil-comptable-clos",
+   "index": 59,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 manuel : « Écrire les chiffres » d'une charge déposée sans chiffres : la fenêtre dessinée en 20b (même compte, H. Perrin)",
+   "w20": "manuel",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 manuel : « Supprimer » une charge à valider : la confirmation de suppression dessinée en 20b (même compte, H. Perrin) ; même choix que les autres pages de charges",
+   "w20": "manuel",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir",
+   "index": 229,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 manuel : « Écrire les chiffres » d'une charge déposée sans chiffres : la fenêtre dessinée en 20b (même compte, H. Perrin)",
+   "w20": "manuel",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "20b:N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 manuel : « Supprimer » une charge à valider : la confirmation de suppression dessinée en 20b (même compte, H. Perrin) ; même choix que les autres pages de charges",
+   "w20": "manuel",
+   "page": "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres",
+   "index": 229,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  }
+ ]
+}

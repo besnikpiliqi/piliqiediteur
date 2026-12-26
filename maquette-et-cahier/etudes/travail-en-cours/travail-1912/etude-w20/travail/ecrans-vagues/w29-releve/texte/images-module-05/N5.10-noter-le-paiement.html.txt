@@ -1,0 +1,149 @@
+Noter le paiement
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre “Noter le paiement” de la fiche de ACH-MTR-2027-000088 ; état “rempli”
+Ajout · nouvel écran : fenêtre « Noter le paiement » de la fiche de ACH-MTR-2027-000088 ; état « rempli » ; à 390 px : la fenêtre prend tout l'écran (comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22 (« Noter le paiement » : date, puis virement, prélèvement, chèque ou carte, jamais espèces) ; caisse-et-clotures.md l. 27 (le comptage ne sort aucune espèce pour un achat))
+Ajout · la fenêtre s'ouvre par-dessus la fiche de ACH-MTR-2027-000088 telle que le lot W1 la change (prix-et-tva-des-achats.md l. 22)
+Ajout · textes de cet état : « 03/12/2027 » ; « Virement » ; « Une fois noté, l'achat est payé le 03/12/2027, sort des achats à payer et reste proposé à la banque, qui confirmera le paiement. Vous pouvez le retirer tant qu'aucune opération ne l'a confirmé. » ; « Annuler » ; « Noter le paiement » (comptabilite.md l. 94 ; prix-et-tva-des-achats.md l. 22 (« Noter le paiement » : date, puis virement, prélèvement, chèque ou carte, jamais espèces) ; caisse-et-clotures.md l. 27 (le comptage ne sort aucune espèce pour un achat))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000088
+Facture d'achat ACH-MTR-2027-000088
+Rattacher des frais
+Modifier
+Noter le paiement
+Créer un avoir fournisseur
+Joindre la pièce
+Pièce du fournisseur manquante. Joignez le PDF ou la photo de la facture reçue : votre cabinet comptable en a besoin pour la déduction de la TVA.
+Facture d'achat
+Numéro
+ACH-MTR-2027-000088
+Statut
+Validée
+Source
+Saisie manuelle
+Fournisseur
+Mobilteile Großhandel GmbH
+N° de facture du fournisseur
+F93283
+Date de la facture du fournisseur
+13/11/2027
+Échéance
+13/12/2027
+Validée le
+15/11/2027
+Pièce du fournisseur
+Manquante
+Saisie par
+H. Perrin
+Nature
+Acquisition intracommunautaire
+Date de livraison
+12/11/2027
+Monnaie
+Euro
+Identité du fournisseur
+Mobilteile Großhandel GmbH
+Hauptstraße 12, 80331 München · TVA DE812345674
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+Coût d'entrée
+TVA
+Total HT
+Actions
+ECO-BT
+Écouteurs Bluetooth
+Retourné : 3 sur 11 · avoir AVF-MTR-2027-000009
+11
+20,62 €
+20,62 €
+20 %
+226,82 €
+Retourner ce produit
+BAT-EXT10
+Batterie externe 10 000 mAh
+14
+14,45 €
+14,45 €
+20 %
+202,30 €
+Retourner ce produit
+SMS-A15
+Smartphone Galaxy A15 128 Go
+5
+99,50 €
+99,50 €
+20 %
+497,50 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+926,62 €
+185,32 €
+Totaux
+Total HT
+926,62 €
+Total TVA
+185,32 €
+Total TTC
+1 111,94 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+1 037,71 €
+Restant à payer
+864,76 €
+i
+Ce que demande la facture du fournisseur : son HT, la TVA étant autoliquidée, net de ses avoirs fournisseur (926,62 € − 61,86 €).
+Noter le paiement
+Facture d'achat ACH-MTR-2027-000088
+Restant à payer 864,76 € ACH-MTR-2027-000088 · Mobilteile Großhandel GmbH · échéance 13/12/2027
+Date du paiement
+[CHAMP 03/12/2027]
+Mode
+[CHAMP virement] Virement
+[CHAMP prélèvement] Prélèvement
+[CHAMP chèque] Chèque
+[CHAMP carte] Carte
+Une fois noté, l'achat est payé le 03/12/2027, sort des achats à payer et reste proposé à la banque, qui confirmera le paiement. Vous pouvez le retirer tant qu'aucune opération ne l'a confirmé.
+Annuler Noter le paiement

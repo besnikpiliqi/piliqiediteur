@@ -1,0 +1,178 @@
+================= S003 option-a ['G1-3', 'G2-13', 'G1-30'] remplacee
+RESUME: Le transfert de marchandises entre établissements est retiré (achats-et-stock.md l. 119, societe-et-etablissements.md l. 96) mais ses lignes restent écrites ailleurs, et l. 119 renvoie à une ligne qui n'existe pas (paiements-et-avoirs.md l. 104).
+OPTION_A: `achats-et-stock.md` l. 119 (décision de Claude du 14/12/2026) dit que `societe-et-etablissements.md` l. 96 (« aucun transfert de marchandises entre établissements ») prime et que « ne valent ni « Transfert entre établissements de la société » et ses lignes, ni la fiche de transfert des fiches de stock, ni l'entrée d'un transfert qui régularise une quantité négative, ni la ligne du transfert de l'isolation du stock avancé », ni le transfert de quatre lignes d'autres fichiers. Les lignes neutralisées restent écrites telles quelles : un agent qui lit seulement `achats-et-stock.md` l. 89 à 91 coderait le transfert. Textes consolidés (ce qui doit valoir) :
+
+- `achats-et-stock.md` l. 62 :
+S'ajoute aux documents de la liste ci-dessus, et la base l'accepte de même : la fiche de comptage ou de casse validée de l'établissement, un mouvement par ligne qui a un écart ou une quantité, au nom de qui la valide (voir « Comptage, casse et don ») (décision de Claude du 13/12/2026).
+- `achats-et-stock.md` l. 70 :
+L'inventaire qui régularise une quantité négative est une fiche de comptage validée (décision de Claude du 13/12/2026).
+- `achats-et-stock.md` l. 75 :
+une fiche de stock est de comptage ou de casse ; elle est de son établissement, qui a coché « Revente d'articles », et ne s'ouvre qu'après sa première entrée en stock ; elle porte le numéro de sa série, par établissement et par année, continue et sans trou, donné à sa validation, et sa date, jamais à venir ; la saisissent et la valident les comptes de la ligne ci-dessus, jamais un compte d'un cabinet ni un expert-comptable déclaré ; validée, elle ne change plus et se corrige par une nouvelle fiche ; un brouillon se supprime avec ses lignes et ses pièces ; un article fabriqué n'entre dans aucune fiche ;
+- `achats-et-stock.md` l. 79, la parenthèse de la TVA déduite moyenne devient :
+(entrée d'achat : TVA déductible de sa ligne ; inventaire d'ouverture : son taux de TVA déduite à l'achat ; objet sur la marge ou entré par le livre de police : rien ; une sortie la garde)
+- `demandes-repetees.md` l. 28, son début devient :
+Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : la validation d'une fiche de comptage ou de casse, la suppression de son brouillon et chaque pièce ou attestation qui s'y joint ; […la suite de la ligne sans changement]
+
+Disparaissent en entier : `achats-et-stock.md` l. 89, l. 90, l. 91 (« Transfert entre établissements de la société » et ses deux points) et l. 99 (« Un transfert de marchandises entre deux établissements… »), la l. 98 restant. Hors du groupe, perdent le mot « transfert » et ce qui ne vaut que pour lui : `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60. La l. 119 elle-même se réduit alors à : « Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md` l. 96) ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » — la seconde moitié de cette phrase est une proposition (option a) ; option b : ne rien dire de plus que la première moitié. Sa référence cassée est en G1-30.
+DISPARAIT: en entier : `achats-et-stock.md` l. 89, l. 90, l. 91 (« Transfert entre établissements de la société » et ses deux points) et l. 99 (« Un transfert de marchandises entre deux établissements… »), la l. 98 restant. Hors du groupe, perdent le mot « transfert » et ce qui ne vaut que pour lui : `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60. La l. 119 elle-même se réduit alors à : « Aucun transfert de marchandises entre établissements (`societe-et-etablissements.md` l. 96) ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » — la seconde moitié de cette phrase est une proposition (option a) ; option b : ne rien dire de plus que la première moitié. Sa référence cassée est en G1-30.
+NOTE: 
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "remplacer",
+ "ligne": 62,
+ "section": "",
+ "ligne_actuelle": "    - S'ajoute aux documents de la liste ci-dessus, et la base l'accepte de même : la fiche de comptage, de casse ou de transfert validée de l'établissement, un mouvement par ligne qui a un écart ou une quantité, au nom de qui la valide (voir « Comptage, casse et don ») (décision de Claude du 13/12/2026 ; transfert : décision de Claude, option recommandée, 13/12/2026).",
+ "texte_consolide": null
+}
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "remplacer",
+ "ligne": 70,
+ "section": "",
+ "ligne_actuelle": "      - L'inventaire qui régularise une quantité négative est une fiche de comptage validée ; l'entrée d'un transfert validée la régularise aussi (décision de Claude du 13/12/2026 ; transfert : décision de Claude, option recommandée, 13/12/2026).",
+ "texte_consolide": null
+}
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "remplacer",
+ "ligne": 75,
+ "section": "",
+ "ligne_actuelle": "    - une fiche de stock est de comptage, de casse ou de transfert (voir « Transfert entre établissements de la société ») ; elle est de son établissement, qui a coché « Revente d'articles », et ne s'ouvre qu'après sa première entrée en stock ; elle porte le numéro de sa série, par établissement et par année, continue et sans trou, donné à sa validation, et sa date, jamais à venir ; la saisissent et la valident les comptes de la ligne ci-dessus, jamais un compte d'un cabinet ni un expert-comptable déclaré ; validée, elle ne change plus et se corrige par une nouvelle fiche ; un brouillon se supprime avec ses lignes et ses pièces ; un article fabriqué n'entre dans aucune fiche ;",
+ "texte_consolide": null
+}
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "remplacer",
+ "ligne": 79,
+ "section": "",
+ "ligne_actuelle": "    - TVA à reverser : la TVA déduite des unités sorties se reverse (CGI, ann. II, art. 207, VI), sauf destruction justifiée, vol avec plainte, don à une association ou une fondation reconnue d'utilité publique ou à une banque alimentaire (CGI, art. 273 septies D) et manquant d'un comptage noté « Démarque inconnue », sans plainte, dans un établissement qui vend au détail, avec un avertissement qui rappelle que la dispense ne vaut que dans les proportions habituelles et montre la démarque des douze derniers mois (BOI-TVA-DED-60-30, § 20 à 70) ; une ligne la vaut en unités sorties × TVA déduite moyenne de l'unité, arrondie au centime une fois, à la validation, en centimes entiers, et elle ne se recalcule jamais ; la TVA déduite moyenne se tient comme le coût moyen, sur les mêmes mouvements et avec le même arrondi (entrée d'achat : TVA déductible de sa ligne ; inventaire d'ouverture : son taux de TVA déduite à l'achat ; entrée d'un transfert : celle de son bon ; objet sur la marge ou entré par le livre de police : rien ; une sortie la garde) ; elle va en ligne 15 de la CA3 (voir « Déclaration de TVA ») et fait son écriture (voir « Comptabilité de la société ») ;",
+ "texte_consolide": null
+}
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "supprimer",
+ "ligne": 89,
+ "section": "la règle est dite par achats-et-stock.md l. 119 réécrite et societe-et-etablissements.md l. 96",
+ "ligne_actuelle": "  - Transfert entre établissements de la société (décision de Claude, option recommandée, 13/12/2026) : deux documents, chacun dans son établissement, sans lien en base, aucun écran d'un établissement ne nommant l'autre ; un transfert ne fait naître aucun produit et ne vise jamais un objet d'occasion :"
+}
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "supprimer",
+ "ligne": 90,
+ "section": "idem l. 89",
+ "ligne_actuelle": "    - au départ, une fiche de transfert en sortie, « Vers un autre établissement de la société », au coût moyen, sans TVA à reverser ; son bon imprimé porte, par produit, la quantité, le coût moyen et la TVA déduite moyenne de l'unité ; elle ne se valide qu'avec la confirmation « L'établissement qui reçoit est dans le même territoire que celui-ci », un envoi entre deux territoires étant une expédition, hors de ce transfert ;"
+}
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "supprimer",
+ "ligne": 91,
+ "section": "idem l. 89",
+ "ligne_actuelle": "    - à l'arrivée, l'entrée se fait par l'inventaire d'ouverture avant la première vente, ou ensuite par une fiche de transfert en entrée, « Reçu d'un autre établissement de la société », sur un produit déjà né dans cet établissement, au coût et à la TVA déduite de l'unité recopiés du bon, qui entrent dans le coût moyen comme un achat ; un produit nouveau pour lui n'y entre que par une facture d'achat ou l'inventaire d'ouverture."
+}
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "supprimer",
+ "ligne": 99,
+ "section": "idem l. 89 ; la l. 98 reste",
+ "ligne_actuelle": "    - Un transfert de marchandises entre deux établissements de la société se fait par deux documents, chacun dans son établissement, sans lien en base ; aucun écran d'un établissement ne nomme l'autre (décision de Claude, option recommandée, 13/12/2026)."
+}
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "remplacer",
+ "ligne": 119,
+ "section": "« Aucun transfert de marchandises entre établissements (societe-et-etablissements.md, « aucun transfert ») ; un établissement qui reçoit des marchandises d'un autre les enregistre par une facture d'achat ou son inventaire d'ouverture. » (référence cassée à paiements-et-avoirs.md l. 104 retirée)",
+ "ligne_actuelle": "- Transfert entre établissements (Q19.2 bis, décision de Claude, option recommandée, 14/12/2026) : `societe-et-etablissements.md` l. 96, venue des décisions de l'éditeur du 09/10/2026, dit « aucun transfert de marchandises entre établissements » et prime sur Q19.2 a. Tant que l'éditeur ne choisit pas le transfert, PILIQI n'en fait aucun : ne valent ni « Transfert entre établissements de la société » et ses lignes, ni la fiche de transfert des fiches de stock, ni l'entrée d'un transfert qui régularise une quantité négative, ni la ligne du transfert de l'isolation du stock avancé, ni le transfert de `developpement.md` l. 76, `caisse-et-clotures.md` l. 114, `emails-audit-fichiers.md` l. 60 et `paiements-et-avoirs.md` l. 104 ; les écrans du transfert se retirent de la maquette.",
+ "garder_mention": [
+  "décisions de l'éditeur du 09/10/2026"
+ ],
+ "texte_consolide": null
+}
+  OU: {
+ "fichier": "demandes-repetees.md",
+ "mode": "remplacer",
+ "ligne": 28,
+ "section": "",
+ "ligne_actuelle": "  - Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent au journal d'audit de la société : la validation d'une fiche de comptage, de casse ou de transfert, en sortie comme en entrée, la suppression de son brouillon et chaque pièce ou attestation qui s'y joint ; la validation d'un inventaire d'ouverture ; le dépôt d'un fichier d'import, son application et son abandon, de toute nature ; la cession d'un établissement, protégée aussi par l'unicité de sa période d'activité ; porte aussi le sien, sans entrée au journal d'audit, chaque ajout à une ligne de comptage, lecture d'un code-barres comprise ; la création d'une catégorie ou d'une unité est protégée par l'unicité de son nom dans l'établissement, son archivage par son état (voir « Clients, produits, fournisseurs », « Catégories et unités ») (décision de Claude du 13/12/2026).",
+ "texte_consolide": null
+}
+  OU: {
+ "fichier": "caisse-et-clotures.md",
+ "mode": "remplacer",
+ "ligne": 114,
+ "section": "retirer le transfert (G2-13)",
+ "ligne_actuelle": "      - Les fiches de stock (comptage, casse, transfert), leurs lignes, leurs pièces et leurs événements, et chaque inventaire d'ouverture avec le fichier qui l'a importé, se gardent de même dix ans, sans altération (C. com., L. 123-22 et R. 123-177) (décision de Claude du 13/12/2026).",
+ "texte_consolide": null
+}
+  OU: {
+ "fichier": "developpement.md",
+ "mode": "remplacer",
+ "ligne": 76,
+ "section": "retirer « transfert »",
+ "ligne_actuelle": "  - Stock avancé : comptage, casse, transfert, import et cession (décision de Claude du 13/12/2026) :",
+ "texte_consolide": null
+}
+  OU: {
+ "fichier": "emails-audit-fichiers.md",
+ "mode": "remplacer",
+ "ligne": 60,
+ "section": "retirer « transfert »",
+ "ligne_actuelle": "    - Pour un tel établissement, le téléchargement, dans l'établissement comme dans l'espace de la société, propose aussi la case « Fiches de stock » : chaque fiche de comptage, de casse et de transfert validée de la période, en PDF avec ses pièces jointes, jamais un brouillon ; elle ne se montre qu'à qui voit la valeur du stock, le PDF d'une fiche portant coûts et TVA (voir « Achats et stock ») (décision de Claude du 13/12/2026).",
+ "texte_consolide": null
+}
+================= S009 option-a ['G1-9'] trou
+RESUME: Le bon d'avoir se prend avec son seul numéro, qui se devine (argent, sécurité)
+OPTION_A: à la fin de « Bon d'avoir » dans `paiements-et-avoirs.md` :
+
+Un bon d'avoir imprime, sous son numéro, un code de contrôle de huit caractères tirés au hasard, et un code-barres qui porte les deux ; son crédit ne s'impute qu'avec le numéro et ce code, ou par la lecture du code-barres ; cinq codes faux de suite sur un même bon le bloquent jusqu'au lendemain, au calendrier de l'établissement, et s'inscrivent au journal des événements ; chaque imputation d'un bon s'inscrit au journal d'audit, avec le compte qui l'a faite.
+DISPARAIT: 
+NOTE: 
+  OU: {
+ "fichier": "paiements-et-avoirs.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "« Bon d'avoir », à la fin"
+}
+================= S011 option-a ['G1-11'] trou
+RESUME: Formule à prix unique dont la nuitée est exonérée
+OPTION_A: à la fin de « Hébergements » dans `hebergement-chantiers-location.md` :
+
+Une formule à prix unique d'un hébergement dont la nuitée est exonérée se partage comme un menu (voir « Prix et TVA des ventes », « Restauration ») : la part de l'hébergement est une ligne exonérée, avec le motif « Location d'un logement, hors hébergement », les repas des lignes de leur taux ; la taxe de séjour prend le HT de la ligne d'hébergement ; sans ce motif déclaré, la formule ne se vend pas, avec le message de la nuitée.
+DISPARAIT: 
+NOTE: 
+  OU: {
+ "fichier": "hebergement-chantiers-location.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "« Hébergements », à la fin"
+}
+================= S012 option-a ['G1-12'] trou
+RESUME: Dans quels états un devis reçoit-il un acompte ?
+OPTION_A: à la fin de « Acompte » dans `paiements-et-avoirs.md` :
+
+Un acompte ne se reçoit que sur un devis émis ou accepté, ni refusé, ni expiré, ni rétracté, ni remplacé, ni transformé : « Ce devis ne peut plus recevoir d'acompte : il est [état]. » ; le devis fait pour un paiement reçu avant tout document s'émet (« Émettre ») dans le même geste que l'enregistrement de l'acompte, avec toutes les mentions d'un devis, et son acceptation se note ensuite comme toute réponse notée.
+DISPARAIT: 
+NOTE: 
+  OU: {
+ "fichier": "paiements-et-avoirs.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "« Acompte », à la fin"
+}
+================= S013 option-a ['G1-13'] trou
+RESUME: Deux lignes du même produit sur une facture reçue (`achats-et-stock.md` l. 47)
+OPTION_A: achats-et-stock.md l. 47 devient :
+    - deux lignes du même produit d'une facture reçue, au même taux de TVA, se réunissent d'office en une, à la quantité totale et au prix moyen, comme deux prix d'un même produit (ligne ci-dessus), l'écran le disant (« 2 lignes du fournisseur réunies ») ; deux lignes du même produit à deux taux passent en saisie manuelle.
+
+(texte du rapport : remplacer `achats-et-stock.md` l. 47 par :
+
+deux lignes du même produit d'une facture reçue, au même taux de TVA, se réunissent d'office en une, à la quantité totale et au prix moyen, comme deux prix d'un même produit (ligne ci-dessus), l'écran le disant (« 2 lignes du fournisseur réunies ») ; deux lignes du même produit à deux taux passent en saisie manuelle.)
+DISPARAIT: 
+NOTE: 
+  OU: {
+ "fichier": "achats-et-stock.md",
+ "mode": "remplacer",
+ "ligne": 47,
+ "section": "",
+ "ligne_actuelle": "    - à l'étape 2, deux lignes du même produit d'une facture reçue se réunissent en une ou passent en saisie manuelle, à trancher au lot de cette étape.",
+ "texte_consolide": "    - deux lignes du même produit d'une facture reçue, au même taux de TVA, se réunissent d'office en une, à la quantité totale et au prix moyen, comme deux prix d'un même produit (ligne ci-dessus), l'écran le disant (« 2 lignes du fournisseur réunies ») ; deux lignes du même produit à deux taux passent en saisie manuelle."
+}

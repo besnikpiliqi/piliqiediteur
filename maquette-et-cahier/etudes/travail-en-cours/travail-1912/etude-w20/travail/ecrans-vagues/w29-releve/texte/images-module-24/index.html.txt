@@ -1,0 +1,1164 @@
+Partie 24 · images
+Partie 24 · abonnements et facturation des sociétés par l'éditeur
+118 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (472 images, au facteur 2, plus 60 images « Tel qu'il est ») : 25 ajouts aux écrans existants, 1 corrections proposées, 4 écrans modernisés et 88 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Ajouts aux écrans existants
+E24.1 · Vérification de la société, validée
+E24.2 · Société suspendue
+E24.3 · Société résiliée
+E24.4 · Menu de la société
+E24.5 · Établissements
+E24.6 · Tableaux de bord : « À faire »
+E24.7 · Facture électronique : « À attribuer »
+E24.8 · Premières étapes de la société
+E24.9 · Conditions générales
+E24.10 · Après votre départ
+E24.11 · Journal d'audit de la société
+Corrections proposées
+F24.1 · Société suspendue
+Écrans modernisés
+R24.1 · Clients du cabinet
+R24.2 · Accueil du cabinet
+Écrans nouveaux
+N24.1 · Page « Abonnement »
+N24.2 · Onglet « Factures de PILIQI »
+N24.3 · Moyen de paiement et « Régler maintenant »
+N24.4 · « Résilier l'abonnement »
+N24.5 · « Réactiver l'abonnement »
+N24.6 · Facture et avoir de PILIQI (PDF)
+N24.8 · Bandeaux de l'abonnement
+N24.9 · Pages de retour du prestataire
+N24.10 · Changer votre formule et vos options
+N24.11 · Premières étapes : votre formule
+N24.12 · « À faire » : nombre de factures
+N24.13 · Passer à l'année, revenir au mois
+N24.14 · Invitation en attente de la Complète
+EM24.1 · E-mail : Votre facture
+EM24.2 · E-mail : Paiement refusé
+EM24.3 · E-mail : Facture en retard
+EM24.4 · E-mail : Rappel
+EM24.5 · E-mail : Mise en demeure
+EM24.6 · E-mail : Société suspendue pour impayé
+EM24.7 · E-mail : Société de nouveau active
+EM24.8 · E-mail : Carte qui expire
+EM24.9 · E-mail : Mandat plus valable
+EM24.10 · E-mail : Résiliation
+EM24.11 · E-mail : Le prix change
+EM24.12 · E-mail : Alerte de sécurité
+EM24.13 · E-mail : Nombre de factures proche
+EM24.14 · E-mail : Première facture au-delà du nombre
+EM24.15 · E-mail : Formule ou options changées
+EM24.16 · E-mail : L'année se renouvelle
+Ajouts aux écrans existants
+Écran existant, ou déjà complété par une partie précédente, gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu'il est ».
+E24.1 · Vérification de la société, validée : La carte « Votre abonnement commence », vue par le propriétaire et par l'administrateur.
+Vérification de la société, validée : « Votre abonnement commence », administrateur
+Ajout E24.1-verification-validee-abonnement-administrateur
+La carte « Votre abonnement commence » de la page « Vérification » validée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.1-verification-validee-abonnement-administrateur
+Clair · 1280 px
+Clair · 390 px
+Vérification de la société, validée : « Votre abonnement commence », propriétaire
+Ajout E24.1-verification-validee-abonnement-proprietaire
+La carte « Votre abonnement commence » de la page « Vérification » validée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.1-verification-validee-abonnement-proprietaire
+Clair · 1280 px
+Clair · 390 px
+E24.2 · Société suspendue : La cause (impayé ou éditeur), « Régler maintenant », « Seul le propriétaire peut régler. », deux gestes toujours permis.
+Société suspendue par l'éditeur
+Ajout E24.2-societe-suspendue-par-l-editeur
+La suspension par l'éditeur, sans bouton de paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.2-societe-suspendue-par-l-editeur
+Clair · 1280 px
+Clair · 390 px
+Société suspendue pour impayé : administrateur
+Ajout E24.2-societe-suspendue-pour-impaye-administrateur
+La même page pour l'administrateur : « Seul le propriétaire peut régler. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.2-societe-suspendue-pour-impaye-administrateur
+Clair · 1280 px
+Clair · 390 px
+Société suspendue pour impayé : propriétaire
+Ajout E24.2-societe-suspendue-pour-impaye-proprietaire
+La suspension pour impayé : le montant dû, « Régler maintenant » et les deux gestes toujours permis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.2-societe-suspendue-pour-impaye-proprietaire
+Clair · 1280 px
+Clair · 390 px
+E24.3 · Société résiliée : Les factures de PILIQI, la réception des factures d'achat, « Réactiver l'abonnement ».
+Société résiliée : factures et réactivation
+Ajout E24.3-societe-resiliee-factures-et-reactivation
+La société résiliée : ses factures de PILIQI, la réception de ses factures d'achat, « Réactiver l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.3-societe-resiliee-factures-et-reactivation
+Clair · 1280 px
+Clair · 390 px
+E24.4 · Menu de la société : L'entrée « Abonnement ».
+Menu de la société : « Abonnement »
+Ajout E24.4-menu-societe-abonnement
+L'entrée « Abonnement » du menu de l'espace de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.4-menu-societe-abonnement
+Clair · 1280 px
+Clair · 390 px
+E24.5 · Établissements : La ligne « Compté ce mois », la création, la fermeture et la réouverture d'un établissement.
+Création d'un établissement : le coût, société validée
+Ajout E24.5-creation-derniere-etape-apres-la-validation
+La phrase ajoutée à la dernière étape de la création. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.5-creation-derniere-etape-apres-la-validation
+Clair · 1280 px
+Clair · 390 px
+Liste des établissements : établissement créé
+Nouveau N24.5-liste-etablissements-maison-ferrand-avec-nouvel
+Liste des établissements de Maison Ferrand avec le nouvel établissement créé, société validée : Cave Ferrand · Terreaux (CAV) est compté dès aujourd'hui Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Création d'un établissement : rien n'est facturé, société à valider
+Ajout E24.5-creation-derniere-etape-avant-la-validation
+La phrase ajoutée à la dernière étape de la création. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.5-creation-derniere-etape-avant-la-validation
+Clair · 1280 px
+Clair · 390 px
+Liste des établissements : établissement créé, société à valider
+Nouveau N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2
+Liste des établissements de Maison Ferrand avec le nouvel établissement créé, société à valider : Cave Ferrand · Terreaux (CAV) est créé et rien n'est facturé avant la validation de la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Établissements : « Compté ce mois »
+Ajout E24.5-etablissements-compte-ce-mois
+La liste des établissements avec les jours comptés du mois. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.5-etablissements-compte-ce-mois
+Clair · 1280 px
+Clair · 390 px
+Fermer un établissement : fenêtre
+Ajout E24.5-fermer-un-etablissement-fenetre
+La fenêtre de fermeture avec sa phrase sur l'abonnement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.5-fermer-un-etablissement-fenetre
+Clair · 1280 px
+Clair · 390 px
+Liste des établissements : après la fermeture de Marigot
+Nouveau N24.5-liste-etablissements-maison-ferrand-apres-fermet
+Liste des établissements de Maison Ferrand après la fermeture de Marigot : l'établissement est fermé temporairement, les fermés passent à 2 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rouvrir un établissement : fenêtre
+Ajout E24.5-rouvrir-un-etablissement-fenetre
+La fenêtre de réouverture avec sa phrase sur l'abonnement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.5-rouvrir-un-etablissement-fenetre
+Clair · 1280 px
+Clair · 390 px
+Liste des établissements : après la réouverture de Gustavia
+Nouveau N24.5-liste-etablissements-maison-ferrand-apres-reouve
+Liste des établissements de Maison Ferrand après la réouverture de Gustavia : l'établissement est de nouveau ouvert, les ouverts passent à 5 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E24.6 · Tableaux de bord : « À faire » : Moyen de paiement, facture en retard, suspension annoncée, changement de prix, plateforme à désigner.
+« À faire » : changement de prix
+Ajout E24.6-a-faire-changement-de-prix
+La ligne de l'« À faire » sur le changement de prix. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.6-a-faire-changement-de-prix
+Clair · 1280 px
+Clair · 390 px
+« À faire » : moyen de paiement de l'abonnement
+Ajout E24.6-a-faire-moyen-de-paiement
+Les lignes de l'« À faire » sur le moyen de paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.6-a-faire-moyen-de-paiement
+Clair · 1280 px
+Clair · 390 px
+« À faire » : plateforme à désigner après la résiliation
+Ajout E24.6-a-faire-plateforme-a-designer
+La ligne qui demande de désigner une autre plateforme agréée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.6-a-faire-plateforme-a-designer
+Clair · 1280 px
+Clair · 390 px
+« À faire » : facture en retard et suspension annoncée
+Ajout E24.6-a-faire-retard-et-suspension
+Les lignes de l'« À faire » sur la facture en retard et la suspension annoncée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.6-a-faire-retard-et-suspension
+Clair · 1280 px
+Clair · 390 px
+« À faire » : vue de l'administrateur
+Ajout E24.6-a-faire-vue-de-l-administrateur
+Les mêmes lignes vues par l'administrateur, sans bouton. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.6-a-faire-vue-de-l-administrateur
+Clair · 1280 px
+Clair · 390 px
+E24.7 · Facture électronique : « À attribuer » : « Importer en charge de toute la société », la facture de PILIQI, la page sans le bouton.
+« À attribuer » : la facture de PILIQI
+Ajout E24.7-a-attribuer-facture-de-piliqi
+La facture de PILIQI dans « À attribuer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.7-a-attribuer-facture-de-piliqi
+Clair · 1280 px
+Clair · 390 px
+« À attribuer » : importer en charge de toute la société
+Ajout E24.7-a-attribuer-importer-en-charge-de-toute-la-societe
+Le bouton « Importer en charge de toute la société » de la page « À attribuer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.7-a-attribuer-importer-en-charge-de-toute-la-societe
+Clair · 1280 px
+Clair · 390 px
+« À attribuer » : sans le bouton
+Ajout E24.7-a-attribuer-sans-le-bouton
+La page « À attribuer » sans le bouton, pour un compte qui ne peut pas ajouter une charge de toute la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.7-a-attribuer-sans-le-bouton
+Clair · 1280 px
+Clair · 390 px
+E24.8 · Premières étapes de la société : « Rien n'est facturé avant la validation ».
+Premières étapes : « Rien n'est facturé avant la validation »
+Ajout E24.8-premieres-etapes-rien-n-est-facture
+La ligne « Rien n'est facturé avant la validation » des premières étapes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.8-premieres-etapes-rien-n-est-facture
+Clair · 1280 px
+Clair · 390 px
+E24.9 · Conditions générales : La partie « Abonnement » et l'écran « Les conditions changent » quand le prix change.
+Les conditions changent : le prix
+Ajout E24.9-conditions-changent-prix
+La phrase sur le prix et le lien « Résilier l'abonnement » de l'écran « Les conditions changent ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.9-conditions-changent-prix
+Clair · 1280 px
+Clair · 390 px
+Conditions générales : la partie « Abonnement »
+Ajout E24.9-conditions-generales-abonnement
+La partie « Abonnement » des conditions générales. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.9-conditions-generales-abonnement
+Clair · 1280 px
+Clair · 390 px
+Aperçu du PDF des conditions générales
+Nouveau N24.9-apercu-pdf-version-conditions-generales
+Aperçu du PDF d'une version des conditions générales : « Télécharger (PDF) » ouvre, par-dessus la page, la version du 03/12/2027 en lecture, avec « Fermer » et « Télécharger le PDF » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E24.10 · Après votre départ : Les factures de PILIQI et l'attente de la réception avant « Effacer maintenant ».
+Après votre départ : les factures de PILIQI
+Ajout E24.10-apres-votre-depart-factures-de-piliqi
+Les factures de PILIQI et l'attente de la réception dans « Après votre départ ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.10-apres-votre-depart-factures-de-piliqi
+Clair · 1280 px
+Clair · 390 px
+E24.11 · Journal d'audit de la société : Les entrées de l'abonnement.
+Journal d'audit : l'abonnement
+Ajout E24.11-journal-d-audit-abonnement
+Les entrées de l'abonnement dans le journal d'audit de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E24.11-journal-d-audit-abonnement
+Clair · 1280 px
+Clair · 390 px
+Corrections proposées
+Écrans de la maquette unique que la partie 24 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu'il est ».
+F24.1 · Société suspendue : La déclaration de TVA que la carte « Ce qui reste possible » promet à tort.
+Société suspendue : la déclaration de TVA
+Correction proposée F24.1-societe-suspendue-declaration-de-tva
+La carte « Ce qui reste possible » sans la promesse de déposer la déclaration de TVA, et la ligne ajoutée à « Ce qui est arrêté ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F24.1-societe-suspendue-declaration-de-tva
+Clair · 1280 px
+Clair · 390 px
+Écrans modernisés
+Écrans de l'espace du cabinet, au style des écrans du cabinet de la partie 18 : marque « Modernisé ». Chaque page se compare à son image « Tel qu'il est ».
+R24.1 · Clients du cabinet : Qui paie l'abonnement d'un client invité.
+Dossiers : invitations envoyées, qui paie
+Modernisé R24.1-dossiers-invitations-envoyees-qui-paie
+La phrase sur l'abonnement du client sous « Invitations envoyées ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R24.1-dossiers-invitations-envoyees-qui-paie
+Clair · 1280 px
+Clair · 390 px
+Retrait d'une invitation du cabinet
+Nouveau N24.1-retrait-invitation-envoyee-cabinet-confirmation
+Retrait d'une invitation envoyée par le cabinet : la confirmation que le propriétaire du cabinet voit en cliquant « Retirer » sur une invitation sans réponse, avec « Annuler » et « Retirer l'invitation » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Invitation du cabinet retirée
+Nouveau N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres
+Invitation retirée : après « Retirer l'invitation », la ligne de SARL Boulangerie des Quais a quitté la liste « Invitations envoyées » et un bandeau le dit Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inviter sur PILIQI : qui paie l'abonnement
+Modernisé R24.1-inviter-sur-piliqi-qui-paie
+La phrase sur l'abonnement du client dans la fenêtre « Inviter sur PILIQI ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R24.1-inviter-sur-piliqi-qui-paie
+Clair · 1280 px
+Clair · 390 px
+R24.2 · Accueil du cabinet : Le lien « Abonnement » et la ligne de l'« À faire », avec « Espace du cabinet ».
+Accueil du cabinet : « Espace du cabinet »
+Modernisé R24.2-accueil-du-cabinet-espace-du-cabinet
+Le lien « Abonnement » et la ligne de l'« À faire » de l'accueil du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R24.2-accueil-du-cabinet-espace-du-cabinet
+Clair · 1280 px
+Clair · 390 px
+Accueil du cabinet : « Abonnement » et « À faire »
+Modernisé R24.2-accueil-du-cabinet-menu-et-a-faire
+Le lien « Abonnement » et la ligne de l'« À faire » de l'accueil du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R24.2-accueil-du-cabinet-menu-et-a-faire
+Clair · 1280 px
+Clair · 390 px
+Changer le moyen de paiement du cabinet
+Nouveau N24.2-fenetre-changer-moyen-paiement-cabinet-exemple
+Fenêtre « Changer le moyen de paiement » de Cabinet Exemple, ouverte par « Ajouter un moyen de paiement » de l'« À faire » de l'accueil du cabinet : Claire D., propriétaire, choisit le prélèvement SEPA ou la carte Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écrans nouveaux
+Écrans, fenêtres, PDF, pages publiques et e-mails qui n'existent pas encore : marque « Nouvel écran ».
+N24.1 · Page « Abonnement » : Tous les états : actif, paiement échoué, en retard, suspension annoncée, suspendue, résiliation à venir, résiliée, vue de l'administrateur, compte sans accès, poste reconnu, cabinet.
+Abonnement : actif
+Nouvel écran N24.1-abonnement-actif
+La page « Abonnement » d'une société en règle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : un cabinet
+Nouvel écran N24.1-abonnement-cabinet
+La page « Abonnement » du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Résilier l'abonnement du cabinet
+Nouveau N24.1-fenetre-resilier-abonnement-cabinet-exemple
+Fenêtre « Résilier l'abonnement » de Cabinet Exemple, ouverte depuis sa page « Abonnement » : le cabinet choisit le jour de la fin (ici le 31/12/2027), retape son nom et saisit le code Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement du cabinet : résiliation à venir
+Nouveau N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres
+Abonnement du cabinet après la résiliation : « Résiliation à venir », un bandeau dit que l'abonnement prend fin le 31/12/2027 au soir et que la dernière facture arrive le 01/01/2028 ; le bloc « Votre contrat » dit « Fin le 31/12/2027 » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Factures de PILIQI du cabinet
+Nouveau N24.1-onglet-factures-piliqi-cabinet-exemple
+Onglet « Factures de PILIQI » de Cabinet Exemple : les factures mensuelles de l'abonnement du cabinet, de juin à novembre 2027, avec leur état et leur dépôt sur la plateforme Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Passer à l'année : fenêtre du cabinet
+Nouveau N24.1-fenetre-passer-annee-cabinet-exemple
+Fenêtre « Passer à l'année » de Cabinet Exemple, ouverte depuis sa page « Abonnement » : 877,20 € HT pour douze mois payés d'avance, au lieu de 1 032,00 € HT payés chaque mois Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement du cabinet : passage à l'année
+Nouveau N24.1-fenetre-passer-annee-cabinet-exemple-apres
+Abonnement du cabinet après « Passer à l'année » : un bandeau annonce l'année payée d'avance dès le 01/01/2028, le mois de décembre restant payé au mois Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Changer la formule du cabinet
+Nouveau N24.1-fenetre-changer-votre-formule-vos-options-cabine
+Fenêtre « Changer votre formule et vos options » de Cabinet Exemple, ouverte depuis sa page « Abonnement » : la formule Étendue du cabinet, ses options et un passage de 50 à 60 factures par mois Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement du cabinet : options changées
+Nouveau N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres
+Abonnement du cabinet après le changement : 60 factures par mois dès aujourd'hui, prix, lignes du mois et prochaine facture recalculés, avec un bandeau qui le dit Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : un cabinet sans établissement ouvert
+Nouvel écran N24.1-abonnement-cabinet-espace-du-cabinet
+La page « Abonnement » du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : carte qui expire
+Nouvel écran N24.1-abonnement-carte-expire
+La page « Abonnement » : carte qui expire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : compte sans accès
+Nouvel écran N24.1-abonnement-compte-sans-acces
+Le refus d'un compte sans accès. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : en retard
+Nouvel écran N24.1-abonnement-en-retard
+La page « Abonnement » : en retard. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : mandat révoqué
+Nouvel écran N24.1-abonnement-mandat-revoque
+La page « Abonnement » : mandat révoqué. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : paiement échoué
+Nouvel écran N24.1-abonnement-paiement-echoue
+La page « Abonnement » : paiement échoué. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : poste reconnu
+Nouvel écran N24.1-abonnement-poste-reconnu
+La page « Abonnement » : poste reconnu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : changement de prix annoncé
+Nouvel écran N24.1-abonnement-prix-annonce
+La page « Abonnement » : changement de prix annoncé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : résiliation à venir
+Nouvel écran N24.1-abonnement-resiliation-a-venir
+La page « Abonnement » : résiliation à venir. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : résiliée
+Nouvel écran N24.1-abonnement-resiliee
+La page « Abonnement » : résiliée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : suspendue par l'éditeur
+Nouvel écran N24.1-abonnement-suspendue-par-l-editeur
+La page « Abonnement » : suspendue par l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : suspendue pour impayé
+Nouvel écran N24.1-abonnement-suspendue-pour-impaye
+La page « Abonnement » : suspendue pour impayé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : suspension annoncée
+Nouvel écran N24.1-abonnement-suspension-annoncee
+La page « Abonnement » : suspension annoncée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : vue de l'administrateur
+Nouvel écran N24.1-abonnement-vue-de-l-administrateur
+La page « Abonnement » : vue de l'administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : payé à l'année
+Nouvel écran N24.1-abonnement-a-l-annee
+La page « Abonnement » d'une société payée à l'année, après la hausse à 40 factures du jour. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : nombre de factures proche
+Nouvel écran N24.1-abonnement-nombre-de-factures-proche
+La page « Abonnement » à 80 % du nombre de factures choisi : 16 factures sur 20. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : au-delà du nombre choisi
+Nouvel écran N24.1-abonnement-au-dela-du-nombre
+La page « Abonnement » au-delà du nombre de factures choisi : 27 factures sur 20, 7 au-delà. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : baisse à venir
+Nouvel écran N24.1-abonnement-baisse-a-venir
+La page « Abonnement » avec une baisse du nombre de factures enregistrée, à venir, qu'on peut annuler. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : année qui se renouvelle
+Nouvel écran N24.1-abonnement-annee-qui-se-renouvelle
+La page « Abonnement » trente jours avant le renouvellement de l'année payée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnement : formule propre
+Nouvel écran N24.1-abonnement-formule-propre
+La page « Abonnement » d'une société qui a une formule propre, en vigueur depuis le 01/01/2028 : ses prix, sa formule de base, ses 800 factures comprises par mois, la facture au-delà et ses options. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.2 · Onglet « Factures de PILIQI » : Factures, avoir, reste dû, et l'état vide.
+Factures de PILIQI : avec factures, avoir et reste dû
+Nouvel écran N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du
+L'onglet « Factures de PILIQI » avec ses factures, un avoir et un reste dû. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Factures de PILIQI : aucune facture
+Nouvel écran N24.2-factures-de-piliqi-vide
+L'onglet vide d'une société nouvellement validée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.3 · Moyen de paiement et « Régler maintenant » : Fenêtres du prélèvement SEPA et de la carte, code refusé, règlement par carte, prélèvement ou virement.
+Moyen de paiement : carte
+Nouvel écran N24.3-fenetre-carte
+La fenêtre de choix du moyen de paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Moyen de paiement : code incorrect
+Nouvel écran N24.3-fenetre-code-incorrect
+La fenêtre de choix du moyen de paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Moyen de paiement : prélèvement SEPA
+Nouvel écran N24.3-fenetre-prelevement-sepa
+La fenêtre de choix du moyen de paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régler maintenant : choix
+Nouvel écran N24.3-regler-maintenant-choix
+La fenêtre « Régler maintenant ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régler maintenant : rien à payer
+Nouvel écran N24.3-regler-maintenant-rien-a-payer
+La fenêtre « Régler maintenant ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régler maintenant : virement
+Nouvel écran N24.3-regler-maintenant-virement
+La fenêtre « Régler maintenant ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.4 · « Résilier l'abonnement » : La fenêtre, la date future et les refus.
+Résilier l'abonnement : date future
+Nouvel écran N24.4-resilier-date-future
+La fenêtre « Résilier l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Résilier l'abonnement : fenêtre
+Nouvel écran N24.4-resilier-fenetre
+La fenêtre « Résilier l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Résilier l'abonnement : code incorrect
+Nouvel écran N24.4-resilier-refus-code
+La fenêtre « Résilier l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Résilier l'abonnement : nom incorrect
+Nouvel écran N24.4-resilier-refus-nom
+La fenêtre « Résilier l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Résilier l'abonnement : poste reconnu
+Nouvel écran N24.4-resilier-refus-poste-reconnu
+La fenêtre « Résilier l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Résilier l'abonnement : payé à l'année
+Nouvel écran N24.4-resilier-a-l-annee
+La fenêtre « Résilier l'abonnement » d'une société payée à l'année. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.5 · « Réactiver l'abonnement » : La fenêtre et les refus (société révoquée ou effacée).
+Réactiver l'abonnement : fenêtre
+Nouvel écran N24.5-reactiver-fenetre
+La fenêtre « Réactiver l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Réactiver : société effacée
+Nouvel écran N24.5-reactiver-refus-societe-effacee
+La fenêtre « Réactiver l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Réactiver : société révoquée
+Nouvel écran N24.5-reactiver-refus-societe-revoquee
+La fenêtre « Réactiver l'abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.6 · Facture et avoir de PILIQI (PDF) : Une facture à deux territoires (trois taux ou mentions) et un avoir.
+Avoir de PILIQI
+Nouvel écran N24.6-avoir-de-piliqi
+Le PDF d'un avoir de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture de PILIQI : deux territoires
+Nouvel écran N24.6-facture-de-piliqi-deux-territoires
+Le PDF d'une facture de PILIQI dont les établissements sont dans trois territoires. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture de l'année (PDF)
+Nouvel écran N24.6-facture-de-l-annee
+L'aperçu de la facture de l'année de PILIQI, payée d'avance pour douze mois. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture des factures au-delà (PDF)
+Nouvel écran N24.6-facture-factures-au-dela
+L'aperçu de la facture des factures au-delà du nombre choisi, du mois écoulé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture d'une hausse en cours d'année (PDF)
+Nouvel écran N24.6-facture-hausse-en-cours-d-annee
+L'aperçu de la facture d'une hausse en cours d'année, pour les jours qui restent. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.8 · Bandeaux de l'abonnement : Sans moyen de paiement, prélèvement rejeté, suspension annoncée, changement de prix, plateforme à désigner.
+Bandeau : changement de prix
+Nouvel écran N24.8-changement-de-prix
+Le bandeau « Le prix de la formule Complète passe à 84,00 € HT par mois le 01/04/2028. Prix fictif ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bandeau : plateforme agréée à désigner
+Nouvel écran N24.8-plateforme-a-designer
+Le bandeau « Désignez une autre plateforme agréée : PILIQI reçoit vos factures jusq ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bandeau : prélèvement rejeté
+Nouvel écran N24.8-prelevement-rejete
+Le bandeau « Le prélèvement de votre facture K7Q2XD9M4PTH8WRC-000010 a été rejeté. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bandeau : ajouter un moyen de paiement
+Nouvel écran N24.8-sans-moyen
+Le bandeau « Ajoutez un moyen de paiement avant le 15/12/2027. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bandeau : suspension annoncée
+Nouvel écran N24.8-suspension-annoncee
+Le bandeau « Votre société sera suspendue le 15/12/2027 faute de paiement de 270,00 ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.9 · Pages de retour du prestataire : Enregistrement en cours, moyen enregistré, rien enregistré, moyen refusé, paiement du reste dû.
+Retour du prestataire : enregistrement en cours
+Nouvel écran N24.9-enregistrement-en-cours
+La page « enregistrement en cours ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour du prestataire : moyen de paiement enregistré
+Nouvel écran N24.9-moyen-enregistre
+La page « moyen de paiement enregistré ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour du prestataire : moyen refusé
+Nouvel écran N24.9-moyen-refuse
+La page « moyen refusé ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour du prestataire : paiement du reste dû
+Nouvel écran N24.9-paiement-en-cours-de-confirmation
+La page « paiement du reste dû ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retour du prestataire : rien enregistré
+Nouvel écran N24.9-rien-enregistre
+La page « rien enregistré ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.10 · Changer votre formule et vos options : La fenêtre de changement, ce que perd une société qui descend de la Complète, le refus depuis un poste reconnu, la hausse en cours d'année.
+Changer votre formule et vos options
+Nouvel écran N24.10-changer-votre-formule-fenetre
+La fenêtre « Changer votre formule et vos options » : une baisse du nombre de factures, qui prend effet le 1er du mois suivant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Changer votre formule : ce que vous perdez de la Complète
+Nouvel écran N24.10-changer-votre-formule-sous-la-complete
+La même fenêtre avec l'Étendue choisie : ce que la société perd de la Complète, et la fin du lien avec son cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Changer votre formule : refus depuis un poste reconnu
+Nouvel écran N24.10-changer-votre-formule-refus-poste-reconnu
+Le refus de « Changer votre formule et vos options » depuis un poste reconnu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prendre plus de factures, payé à l'année
+Nouvel écran N24.10-prendre-plus-de-factures-a-l-annee
+La hausse en cours d'année, de 20 à 40 factures par mois : prise le jour même, payée pour les jours qui restent. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Changer votre formule et vos options : formule propre
+Nouvel écran N24.10-changer-votre-formule-formule-propre
+La fenêtre « Changer votre formule et vos options » d'une société qui a une formule propre : elle est en tête, son nombre de factures ne change que par un nouveau devis, les quatre formules restent à choisir et mettent fin à la formule propre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.11 · Premières étapes : votre formule : Le choix de la formule, du paiement et du nombre de factures, rempli, et les premières étapes d'une société invitée par son cabinet, validée sans courrier.
+Premières étapes : votre formule
+Nouvel écran N24.11-premieres-etapes-votre-formule
+Les premières étapes avec « Votre formule » : la Complète choisie, le paiement, le nombre de factures, les conditions de l'abonnement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Premières étapes : société invitée par son cabinet
+Nouvel écran N24.11-societe-invitee-par-son-cabinet
+Les premières étapes d'une société invitée par son cabinet, validée dès son acceptation, sans courrier ; sa formule se choisit sur la page de l'invitation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.12 · « À faire » : nombre de factures : L'alerte à 80 % du nombre de factures choisi.
+« À faire » : nombre de factures
+Nouvel écran N24.12-a-faire-nombre-de-factures
+L'« À faire » à 80 % du nombre de factures choisi : 16 factures sur 20. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.13 · Passer à l'année, revenir au mois : Les deux fenêtres du paiement chaque mois ou à l'année.
+Passer à l'année
+Nouvel écran N24.13-passer-a-l-annee-fenetre
+La fenêtre « Passer à l'année » : 15 % de moins, payé d'avance, dès le 1er du mois suivant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Revenir au paiement chaque mois
+Nouvel écran N24.13-revenir-au-mois-fenetre
+La fenêtre « Revenir au paiement chaque mois », à la fin de l'année payée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N24.14 · Invitation en attente de la Complète : La carte du propriétaire, le refus de l'invitation, la Complète prise depuis la carte, qui fait naître le lien, et l'invitation en attente vue par le cabinet.
+Cabinet Exemple attend votre lien
+Nouvel écran N24.14-a-faire-cabinet-attend-votre-lien
+Le propriétaire d'une société validée sans la Complète voit que son cabinet attend le lien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Refuser l'invitation
+Nouvel écran N24.14-refuser-l-invitation-fenetre
+La fenêtre où le propriétaire refuse l'invitation en attente de son cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+À faire après le refus de l'invitation
+Nouveau N24.14-faire-apres-refus-sans-entree-avec-invitation-ca
+« À faire » après le refus de l'invitation : l'entrée « Cabinet Exemple attend votre lien » s'arrête et le bandeau dit « Invitation de Cabinet Exemple refusée. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prendre la Complète
+Nouvel écran N24.14-changer-votre-formule-prendre-la-complete
+La Complète prise depuis la carte : l'invitation en attente devient le lien, dans le même geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Liaison et partage · lien né de l'invitation
+Nouveau N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne
+« Liaison et partage » de SARL Boulangerie des Quais, le jour où le lien naît de l'invitation de Cabinet Exemple : la société a pris la Complète, le menu montre « Cabinet comptable » et le groupe « Mon cabinet », et aucun partage n'est encore ouvert Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers : invitation en attente
+Nouvel écran N24.14-dossiers-invitation-en-attente
+La page des dossiers du cabinet : l'invitation acceptée sans la Complète est en attente, sans date de fin. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.1 · E-mail : Votre facture : Prélèvement SEPA et carte.
+E-mail : votre facture, carte
+Nouvel écran EM24.1-email-votre-facture-carte
+Variante de l'e-mail de la facture pour une société qui paie par carte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : votre facture, prélèvement SEPA
+Nouvel écran EM24.1-email-votre-facture-prelevement
+Le propriétaire et l'administrateur reçoivent leur facture du mois. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.2 · E-mail : Paiement refusé : Au propriétaire et à l'administrateur.
+E-mail : paiement refusé
+Nouvel écran EM24.2-email-paiement-refuse
+Le propriétaire est prévenu du rejet d'un prélèvement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.3 · E-mail : Facture en retard : Lendemain de l'échéance.
+E-mail : facture en retard
+Nouvel écran EM24.3-email-facture-en-retard
+Relance du lendemain de l'échéance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.4 · E-mail : Rappel : Sept jours après l'échéance, prélèvement ou carte.
+E-mail : rappel
+Nouvel écran EM24.4-email-rappel-facture
+Deuxième relance, sept jours après l'échéance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : rappel après une carte refusée
+Nouvel écran EM24.4-email-rappel-facture-carte
+Variante du rappel pour une carte refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.5 · E-mail : Mise en demeure : Quinzième jour, et variante après trois mois de suspension.
+E-mail : mise en demeure
+Nouvel écran EM24.5-email-mise-en-demeure
+La mise en demeure du quinzième jour annonce la suspension. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : mise en demeure avant la résolution
+Nouvel écran EM24.5-email-mise-en-demeure-resolution
+Variante après trois mois de suspension : la résolution du contrat est annoncée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.6 · E-mail : Société suspendue pour impayé : Au propriétaire.
+E-mail : société suspendue pour impayé
+Nouvel écran EM24.6-email-societe-suspendue-pour-impaye
+La suspension est notifiée par e-mail. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.7 · E-mail : Société de nouveau active : Paiement reçu.
+E-mail : société de nouveau active
+Nouvel écran EM24.7-email-societe-de-nouveau-active
+La levée de la suspension est notifiée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.8 · E-mail : Carte qui expire : Avant le prochain débit.
+E-mail : carte qui expire
+Nouvel écran EM24.8-email-carte-expire-bientot
+La carte enregistrée expire bientôt. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.9 · E-mail : Mandat plus valable : Révoqué ou caduc.
+E-mail : mandat de prélèvement plus valable
+Nouvel écran EM24.9-email-mandat-n-est-plus-valable
+Le mandat révoqué ou caduc est signalé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.10 · E-mail : Résiliation : Fin de l'abonnement et rappel mensuel de la plateforme.
+E-mail : rappel mensuel, nouvelle plateforme
+Nouvel écran EM24.10-email-rappel-designer-plateforme
+Le rappel mensuel tant que la réception continue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : résiliation de votre abonnement
+Nouvel écran EM24.10-email-resiliation-de-votre-abonnement
+La résiliation est confirmée par e-mail. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.11 · E-mail : Le prix change : Trois mois avant.
+E-mail : le prix change
+Nouvel écran EM24.11-email-le-prix-change
+Le changement de prix est annoncé trois mois avant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.12 · E-mail : Alerte de sécurité : Moyen de paiement changé, au propriétaire.
+E-mail : alerte de sécurité, moyen de paiement changé
+Nouvel écran EM24.12-email-alerte-moyen-de-paiement-change
+L'alerte de sécurité du changement du moyen de paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.13 · E-mail : Nombre de factures proche : L'e-mail à 80 % du nombre de factures choisi.
+E-mail : nombre de factures proche
+Nouvel écran EM24.13-email-nombre-de-factures-proche
+L'e-mail du propriétaire à 80 % du nombre de factures choisi : 16 factures sur 20. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.14 · E-mail : Première facture au-delà du nombre : L'e-mail de la première facture au-delà du nombre choisi.
+E-mail : première facture au-delà du nombre
+Nouvel écran EM24.14-email-premiere-facture-au-dela
+L'e-mail de la première facture au-delà du nombre choisi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.15 · E-mail : Formule ou options changées : L'e-mail qui confirme le changement.
+E-mail : formule ou options changées
+Nouvel écran EM24.15-email-formule-ou-options-changees
+L'e-mail qui confirme au propriétaire le changement de formule ou d'options : 150 factures par mois dès le 01/01/2028. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM24.16 · E-mail : L'année se renouvelle : L'e-mail du renouvellement de l'année.
+E-mail : l'année se renouvelle
+Nouvel écran EM24.16-email-annee-qui-se-renouvelle
+L'e-mail qui annonce le renouvellement de l'année, avec son montant HT et TTC. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Chiffres détaillés d'un graphique
+Nouveau N9.8-chiffres-detailles-graphique-tableau-bord
+Chiffres détaillés d'un graphique : la carte « Chiffre d'affaires HT par mois » déplie, sous son graphique, les douze mois au centime, et le bouton devient « Masquer les chiffres » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nomination annulée
+Nouveau N5.9-annulation-nomination-administrateur
+Annulation de la nomination d'un administrateur : la carte « En attente » de K. Benali disparaît de l'« À faire » et un bandeau dit que la nomination est annulée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nomination gardée
+Nouveau N5.9-nomination-administrateur-gardee
+Nomination d'un administrateur gardée : la carte « En attente » de K. Benali disparaît de l'« À faire » et un bandeau dit que la nomination est gardée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Alerte vérifiée après appel
+Nouveau N24-confirmation-verifie-apres-appel-alerte
+Alerte « Vérifié après appel » : la facture quitte la carte « Comptes bancaires à vérifier » de l'« À faire » ; l'administrateur, qui ne confirme pas le compte, garde le seul groupe « À confirmer » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

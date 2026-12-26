@@ -1,0 +1,1336 @@
+{
+ "partie": "editeur/recuperations",
+ "ecrans": [
+  {
+   "code": "E25.4",
+   "galerie": "E25.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html",
+     "titre": "Plus de code : les étapes de la récupération",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vous n’avez plus de code"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vous n’avez plus de codeCFC. FerrandPropriétaire · SAS Maison FerrandPersonne d’autre que vous ne peut redonner l’accès au compte du proprié"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : la demande de récupération ou de transfert",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html"
+    },
+    {
+     "libelle": "Annuler la connexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html"
+    },
+    {
+     "libelle": "Revenir au code de l’application",
+     "sorte": "mène à",
+     "cible": "D1 · Double authentification",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : le formulaire de demande",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.4-plus-de-code-proprietaire-les-etapes.html"
+    }
+   ]
+  },
+  {
+   "code": "E25.6",
+   "galerie": "E25.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html",
+     "titre": "Page du code : récupération, code reconnu",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Saisir le code du courrier"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text",
+      "nom": "siren"
+     },
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir le code du courrierObjet du courrier : récupération de l’accès du propriétaire. Saisissez le SIREN et le code imprimés sur le courrie"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "E25.6 · Page du code : récupération, code reconnu",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : la demande de récupération ou de transfert",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.6-code-du-courrier-recuperation-code-reconnu.html"
+    }
+   ]
+  },
+  {
+   "code": "EM25",
+   "galerie": "EM25",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25-courrier-recommande-recuperation.html",
+     "titre": "Courrier recommandé : récupération de l’accès du propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25-courrier-recommande-transfert.html",
+     "titre": "Courrier recommandé : transfert de la propriété",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Lettre recommandée avec avis de réception",
+     "Récupération de l’accès du propriétaire",
+     "Si cette demande vient de vous",
+     "Si vous n’avez rien demandé",
+     "Vos données (RGPD, art. 14)",
+     "Transfert de la propriété"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "EM25.4",
+   "galerie": "EM25.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.4-email-courrier-recommande-part.html",
+     "titre": "E-mail : un courrier recommandé part",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.4-email-recue.html",
+     "titre": "E-mail : votre demande est reçue",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.4-email-refusee.html",
+     "titre": "E-mail : votre demande est refusée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "EM25.5",
+   "galerie": "EM25.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.5-email-recuperation.html",
+     "titre": "E-mail : récupération de l’accès du propriétaire en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.5-email-transfert.html",
+     "titre": "E-mail : transfert de la propriété demandé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Je m’oppose",
+     "sorte": "mène à",
+     "cible": "N25.20 · Opposition : récupération en cours",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/EM25.5-email-recuperation.html"
+    }
+   ]
+  },
+  {
+   "code": "EM25.6",
+   "galerie": "EM25.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.6-email-la-procedure-est-arretee-par-une-opposition.html",
+     "titre": "E-mail : la procédure est arrêtée par une opposition",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "EM25.7",
+   "galerie": "EM25.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.7-email-confirmez-votre-adresse-de-connexion.html",
+     "titre": "E-mail : confirmez votre adresse de connexion",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.7-email-l-acces-du-proprietaire-a-ete-rendu.html",
+     "titre": "E-mail : l’accès du propriétaire a été rendu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.7-email-la-propriete-de-la-societe-a-change.html",
+     "titre": "E-mail : la propriété de la société a changé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Confirmer mon adresse",
+     "sorte": "mène à",
+     "cible": "P11 · Adresse confirmée",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/EM25.7-email-confirmez-votre-adresse-de-connexion.html"
+    }
+   ]
+  },
+  {
+   "code": "F25.1",
+   "galerie": "F25.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html",
+     "titre": "Plus de code : ce que fait le code du courrier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vous n’avez plus de code"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vous n’avez plus de codeCFC. FerrandPropriétaire · SAS Maison FerrandPersonne d’autre que vous ne peut redonner l’accès au compte du proprié"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : la demande de récupération ou de transfert",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html"
+    },
+    {
+     "libelle": "Annuler la connexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html"
+    },
+    {
+     "libelle": "Revenir au code de l’application",
+     "sorte": "mène à",
+     "cible": "D1 · Double authentification",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : le formulaire de demande",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.1-plus-de-code-proprietaire-le-code-du-courrier.html"
+    }
+   ]
+  },
+  {
+   "code": "N10",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N10-politique-de-confidentialite.html",
+     "titre": "Politique de confidentialité",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Politique de confidentialité",
+     "Qui est responsable",
+     "Vos données, leurs usages, leurs bases et leurs durées",
+     "Vos droits",
+     "La sécurité de votre compte",
+     "Les comptes ouverts par la société"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ce que PILIQI fait pour votre compte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "D’où viennent les données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Les deux rôles de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Paiement par un lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "affiche",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Qui reçoit les données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Responsable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Sécurité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Voir le tableau des données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Vos données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Vos droits",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "La politique de confidentialité de Stripe",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Les réglages des témoins de Stripe",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "mène à",
+     "cible": "P16 · Télécharger mes données",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    }
+   ]
+  },
+  {
+   "code": "N11",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N11-conditions-generales.html",
+     "titre": "Conditions générales d’utilisation",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Conditions générales d’utilisation",
+     "Les étapes du contrat",
+     "Les comptes de l’équipe",
+     "Les données",
+     "Les versions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Avant la validation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "affiche",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Corriger, archiver, conserver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Inscription",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Le code saisi par une autre personne, la clôture sans code",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions précédentes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "mène à",
+     "cible": "N2b · Aperçu du PDF des conditions générales du 15/03/2027 · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    }
+   ]
+  },
+  {
+   "code": "N12",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N12-cookies-et-traceurs.html",
+     "titre": "Cookies et traceurs",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Cookies et traceurs",
+     "Les témoins de PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Ce que Stripe en fait et vos droits : la politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    }
+   ]
+  },
+  {
+   "code": "N13",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N13-aide-et-contact-recuperation.html",
+     "titre": "Aide et contact · récupération de l’accès",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/N13-aide-et-contact.html",
+     "titre": "Aide et contact",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Aide et contact",
+     "Les cas les plus fréquents",
+     "Nous écrire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Je n’ai plus accès au compte du propriétaireÉcrivez-nous : l’éditeur enverra un courrier recommandé au représentant légal de la société.Mon ",
+     "Par e-mail[adresse e-mail]",
+     "Par courrier[adresse postale de l’éditeur]"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "affiche",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.9",
+   "galerie": "N25.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide.html",
+     "titre": "Pièce du demandeur · extrait Kbis · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-a-decider.html",
+     "titre": "Récupération : décision à préparer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-abandonnee.html",
+     "titre": "Récupération : abandonnée, code non saisi en 30 jours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-arretee-par-une-opposition.html",
+     "titre": "Récupération : arrêtée par une opposition",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-close-propriete-transmise.html",
+     "titre": "Récupération : close, propriété transmise par le propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-courrier-envoye.html",
+     "titre": "Récupération : courrier envoyé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-decidee.html",
+     "titre": "Récupération : décidée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-decision-refusee-proprietaire-change.html",
+     "titre": "Transfert forcé : décision refusée, le propriétaire a changé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-opposition-en-cours.html",
+     "titre": "Récupération : code saisi, opposition en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-recue.html",
+     "titre": "Récupération : demande reçue, à examiner",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-refusee.html",
+     "titre": "Récupération : refusée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-transfert-compte-existant.html",
+     "titre": "Transfert forcé : compte désigné, administrateur actif",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperation-transfert-compte-nouveau.html",
+     "titre": "Transfert forcé : compte nouveau par invitation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.9-recuperations-liste.html",
+     "titre": "Récupérations et transferts : liste",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Récupération de l’accès du propriétaire",
+     "Déroulement",
+     "Pièces du demandeur",
+     "Comparaison au registre national des entreprises",
+     "Décision",
+     "Ce que verra la société",
+     "Courrier recommandé",
+     "Transfert forcé de la propriété",
+     "Opposition",
+     "Récupérations et transferts"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Société",
+       "Nature",
+       "État",
+       "Demandée le",
+       "Échéance"
+      ],
+      "exemple": [
+       "SAS Mobile Express",
+       "Récupération de l’accès du propriétaire",
+       "Opposition en cours",
+       "29/11/2027",
+       "Opposition jusqu’au 09/12/2027"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déroulement1Demande reçue29/11/2027 · à examiner sous dix jours2Courrier recommandéAu représentant légal, au siège3Code saisiDans les 30 jou",
+     "Pièces du demandeurOuvertes dans la page, jamais téléchargées ; effacées 30 jours après la décision.Extrait Kbis du 12/11/2027Moins de trois",
+     "Comparaison au registre national des entreprisesReprésentant légal inscritS. HaddadReprésentant légal de l’extraitS. HaddadSiège inscrit112 ",
+     "DéroulementDemande reçue29/11/2027Courrier recommandé envoyé30/11/2027Code saisi02/12/2027Aucune oppositionDélai échu le 09/12/2027 à 14:205",
+     "DécisionLa décision se prépare ici ; un autre opérateur l’approuve. L’action refuse une société dont le propriétaire a changé depuis la dema",
+     "DéroulementDemande reçue29/11/2027Courrier recommandé envoyé30/11/2027AbandonnéeCode non saisi en 30 jours, le 30/12/2027",
+     "DéroulementDemande reçue29/11/2027Courrier recommandé envoyé30/11/2027Code saisi02/12/2027 à 14:20Opposée le 05/12/2027La procédure est arrê",
+     "DéroulementDemande reçue29/11/2027Courrier recommandé envoyé30/11/2027Code saisi02/12/2027Close : propriété transmise par le propriétaireLe ",
+     "DéroulementDemande reçue29/11/20272Courrier recommandé envoyé30/11/2027 · code à saisir avant le 30/12/20273Code saisi4OppositionSept jours5",
+     "Courrier recommandéEnvoyé le30/11/2027AuReprésentant légal, au siège inscrit au registreCodeValable 30 jours · saisi sur sa page par le repr",
+     "DéroulementDemande reçue29/11/2027Courrier recommandé envoyé30/11/2027Code saisi02/12/2027Aucune opposition09/12/2027Décidée le 10/12/2027Ap",
+     "DécisionCompte désigné par le représentant légalL. Fontaine · administrateur actifUn administrateur actif, ou « Créer un compte pour moi » :",
+     "DéroulementDemande reçue29/11/2027Courrier recommandé envoyé30/11/2027Code saisi02/12/2027 à 14:20 · le propriétaire et les administrateurs ",
+     "OppositionIl reste 5 jours : jusqu’au 09/12/2027 à 14:20. Une opposition arrête la procédure ; l’éditeur ne sait pas, et ne dit pas, qui s’e",
+     "DéroulementDemande reçue29/11/2027RefuséeMotif : les pièces ne permettent pas de décider · 01/12/2027 · la réponse au demandeur est la même,",
+     "DécisionCompte désigné par le représentant légalCréer un compte pour moi : « Sophie Haddad », invitation à s.haddad@courriel.exampleUn admin"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Pièce du demandeur · Extrait Kbis du 12/11/2027",
+     "intitules": [
+      "Pièce du demandeur · Extrait Kbis du 12/11/2027",
+      "SAS Mobile Express"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "SIREN"
+       ],
+       "exemple": [
+        "SIREN",
+        "005 569 900"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Envoyer le courrier",
+     "sorte": "affiche",
+     "cible": "N25.9 · Récupération : courrier envoyé",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide.html"
+    },
+    {
+     "libelle": "Ouvrir dans la page",
+     "sorte": "affiche",
+     "cible": "N25.9 · Pièce du demandeur · extrait Kbis · PILIQI",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-25/N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "affiche",
+     "cible": "N25.9 · Récupération : refusée",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide.html"
+    },
+    {
+     "libelle": "Préparer la décision",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-25/N25.9-recuperation-opposition-en-cours.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N25.9 · Récupération : demande reçue, à examiner",
+     "partie_cible": "editeur/recuperations",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide.html"
+    }
+   ]
+  },
+  {
+   "code": "N8",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N8-courrier-recommande-recuperation.html",
+     "titre": "Le courrier recommandé · récupération de l’accès",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N9",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N9-mentions-legales.html",
+     "titre": "Mentions légales",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mentions légales",
+     "L’éditeur",
+     "Nous joindre",
+     "L’hébergeur",
+     "Les autres pages",
+     "La langue"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Mentions légales",
+     "sorte": "affiche",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,114 @@
+Fiche d'un ticket
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+TK-MTR-2027-008192
+Ticket TK-MTR-2027-008192
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+TK-MTR-2027-008192
+Statut
+Payée
+Client
+Client comptoir
+Émise le
+03/12/2027 à 09:07
+Créée par
+R. Diallo
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SD-128
+Carte microSD 128 Go
+2
+16,58 €
+19,90 €
+—
+20 %
+33,17 €
+6,63 €
+39,80 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+33,17 €
+6,63 €
+Totaux et règlement
+Total HT
+33,17 €
+Total TVA
+6,63 €
+Total TTC
+39,80 €
+Payé
+39,80 €
+Crédité par avoir
+0,00 €
+Restant dû
+0,00 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+03/12/2027
+Carte bancaire
+39,80 €
+—
+Imprimé sur le document
+Contre-passer

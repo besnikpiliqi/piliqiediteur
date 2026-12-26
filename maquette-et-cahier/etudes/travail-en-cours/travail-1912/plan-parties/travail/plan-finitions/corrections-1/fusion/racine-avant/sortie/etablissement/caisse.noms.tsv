@@ -1,0 +1,3 @@
+# nom	sorte	signature	partie	lot	etat	source
+nom_essai_a	fonction	(x bigint) RETURNS bigint	etablissement/caisse	L10	fixé	repris de etablissement/caisse-securisee
+nom_essai_c	fonction	(x bigint) RETURNS bigint	etablissement/caisse	L10	fixé	etablissement/caisse (essai)

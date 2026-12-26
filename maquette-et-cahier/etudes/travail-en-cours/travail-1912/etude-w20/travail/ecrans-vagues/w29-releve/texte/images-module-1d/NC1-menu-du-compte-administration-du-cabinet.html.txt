@@ -1,0 +1,62 @@
+Menu du compte · administration du cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · NC1 · le menu du compte de Claire D., propriétaire de Cabinet Exemple, ouvert sur le tableau de bord de l'administration de la société du cabinet : « Espace du cabinet » s'y ajoute juste avant « Mes établissements » ; « Mes établissements » liste « Cabinet Exemple · Lyon 2e » et « Cabinet Exemple · Lyon 7e ». Le menu latéral est celui de REF-14.
+Règle · ecrans.md l. 101 : « Passage d'un espace à l'autre, en complément du menu du compte des trois espaces (ci-dessus) : le menu du compte de l'espace du cabinet propose à son propriétaire « Administration de la société », juste après « Votre profil », puis « Mes établissements » ; celui de l'espace de la société du cabinet propose « Espace du cabinet » juste avant « Mes établissements » ; chacun ouvre l'espace choisi dans le même onglet, la session y passant ; dans l'espace du cabinet, « Mes établissements » se montre aussi au membre qui a au moins une autorisation d'établissement et ne lui liste que ces établissements, sans dire combien le cabinet en a ; du panneau d'un établissement, on revient par « Déconnexion » puis une nouvelle connexion, qui mène à l'espace du cabinet (décision de Claude, option recommandée, 14/12/2026). »
+Règle · ecrans.md l. 73 : « Menu du compte des trois espaces : il garde ses entrées et leur ordre, et ne perd que ce que le panneau d'un établissement en retire ci-dessus (décision de Claude du 13/12/2026) : »
+Règle · ecrans.md l. 76 : « « Mes établissements », dans l'espace de la société, ouvre le panneau de l'établissement choisi dans le même onglet, la session passant dans ce panneau ; aucun chemin n'y ramène à la société, où l'on revient par « Déconnexion » puis une nouvelle connexion (décision de Claude, option recommandée, 13/12/2026) ; »
+Geste · « Espace du cabinet » ouvre l'espace du cabinet dans le même onglet, la session y passant ; « Mes établissements » ouvre le panneau de l'établissement choisi dans le même onglet (ecrans.md l. 101 ; l. 76).
+Données fixes · Cabinet Exemple (SIREN 009 900 119), propriétaire Claire D., établissements « Cabinet Exemple · Lyon 2e » (CAB) et « Cabinet Exemple · Lyon 7e » (LY7) (donnees-fixes-des-images.md ; m01.js l. 107 et l. 143). La ligne « À faire » est un exemple (tableau-de-bord.md l. 62 ; facture-electronique.md).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · « Aide et contact Informations légales » → « Aide et contact Écrire à l'éditeur Informations légales » (sujet du message : « Question de Cabinet Exemple ») (ecrans.md l. 76 (« Écrire à l'éditeur » suit « Aide et contact » dans les trois espaces) ; abonnements-formules.md l. 36 ; donnees-fixes-des-images.md l. 187)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple SIREN 009 900 119
+Tableau de bord
+Comptes
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Rémunérations
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Intégrations
+Règles fiscales 2027.4 Veille et mises à jour
+Cabinet Exemple
+CD
+Bonjour Claire D.
+Propriétaire de Cabinet Exemple
+Déconnexion
+À faire
+Urgent Facture électronique
+Votre société doit émettre ses factures par une plateforme agréée depuis le 01/09/2027 : connectez-la.
+Connecter
+Claire D. Propriétaire · Cabinet Exemple
+Votre profil
+Espace du cabinet
+Mes établissements
+Cabinet Exemple · Lyon 2e (CAB)
+Cabinet Exemple · Lyon 7e (LY7)
+Thème clair ou sombre
+Aide et contact
+Écrire à l'éditeur
+Informations légales
+Déconnexion

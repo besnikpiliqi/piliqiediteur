@@ -1,0 +1,11 @@
+serveur PID 16757
+serveur 200
+page absente : /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/relecture-finale/verif/essais/moteur/parties/1/sortie/A-etablissements.html
+tout code 0 ; erreurs aucune
+tail: cannot open '/tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/relecture-finale/verif/essais/fenetres.txt' for reading: No such file or directory
+fenetres : 
+104 sortes 380 essais
+menu : erreurs JS 0 []
+gestes : TOTAL {"réagit":178,"rien":118,"introuvable":84,"erreur":0} erreurs JS 0 []
+entete : erreurs JS 0 []
+fin des essais

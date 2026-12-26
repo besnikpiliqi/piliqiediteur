@@ -1,0 +1,584 @@
+{
+ "partie": "2",
+ "entrees": [
+  {
+   "decision": "page",
+   "cible": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E172, W20p)",
+   "w20": "W20p",
+   "page": "P6-profil-codes-de-secours",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E172, W20p)",
+   "w20": "W20p",
+   "page": "P7-profil-2fa-en-service",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E172, W20p)",
+   "w20": "W20p",
+   "page": "P8-profil-2fa-desactiver",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P6-profil-codes-de-secours",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "raison": "W20 : écran dessiné (E212, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable",
+   "index": 15,
+   "libelle": "Justificatifs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "index": 20,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "index": 21,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "index": 22,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "index": 23,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "raison": "W20 : écran dessiné (E213, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "index": 28,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "index": 24,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "index": 29,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "index": 20,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "index": 21,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+   "index": 20,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+   "index": 21,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-fenetre-mettre-service-double-authentification-e",
+   "raison": "W20 : écran dessiné (E214, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e",
+   "index": 25,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e",
+   "index": 24,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e",
+   "index": 26,
+   "libelle": "Activer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e",
+   "index": 20,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e",
+   "index": 21,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : la page proposée est d’un compte de l’autre côté (cabinet ↔ société)",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 28,
+   "libelle": "Terminer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : la page proposée est d’un compte de l’autre côté (cabinet ↔ société)",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 24,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 25,
+   "libelle": "Copier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 26,
+   "libelle": "Imprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 27,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 20,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 21,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-mise-service-double-authentification-membre-cabi",
+   "raison": "W20 : écran dessiné (E328, W20p)",
+   "w20": "W20p",
+   "page": "D5-2fa-obligatoire",
+   "index": 3,
+   "libelle": "Activer la double authentification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "D5-2fa-obligatoire",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N2-mise-service-double-authentification-membre-cabi",
+   "index": 6,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "D5-2fa-obligatoire",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N2-mise-service-double-authentification-membre-cabi",
+   "index": 5,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-mise-service-double-authentification-membre-cabi-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N2-mise-service-double-authentification-membre-cabi",
+   "index": 7,
+   "libelle": "Activer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:Q13.4-rappel-du-secret-professionnel",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+   "index": 9,
+   "libelle": "Terminer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:Q13.4-rappel-du-secret-professionnel",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+   "index": 5,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+   "index": 6,
+   "libelle": "Copier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+   "index": 7,
+   "libelle": "Imprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20p",
+   "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+   "index": 8,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2-fenetre-mettre-service-double-authentification-e",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2-fenetre-mettre-service-double-authentification-e",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-mise-service-double-authentification-membre-cabi",
+   "raison": "W20 suite : écran dessiné (E328, W20p)",
+   "w20": "suite",
+   "page": "N2-mise-service-double-authentification-membre-cabi",
+   "index": 3,
+   "libelle": "Activer la double authentification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2-mise-service-double-authentification-membre-cabi",
+   "raison": "W20 suite : écran dessiné (E328, W20p)",
+   "w20": "suite",
+   "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+   "index": 3,
+   "libelle": "Activer la double authentification",
+   "w16": "nouveau"
+  }
+ ]
+}

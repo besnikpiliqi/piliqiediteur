@@ -1,0 +1,74 @@
+{
+ "partie": "editeur/journaux-du-systeme",
+ "ecrans": [
+  {
+   "code": "N25.13",
+   "galerie": "Journaux du système",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.13-journaux-liste.html",
+     "titre": "Journaux du système"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.13-journaux-operateur-simple.html",
+     "titre": "Journaux du système : refusé à un opérateur simple"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.13-journaux-tout-lu.html",
+     "titre": "Journaux du système"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journaux du système",
+     "Tableau de bord"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Source",
+       "Gravité",
+       "Résumé",
+       "Instant",
+       "Effacement",
+       ""
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Erreur",
+       "Vérification de la nuit",
+       "Erreur",
+       "Écart de la vérification de la nuit : un établissement de te",
+       "03/12/2027 03:11",
+       "S’efface le 03/12/2028",
+       "Marquer comme lu"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.13-journaux-liste.html"
+    },
+    {
+     "libelle": "Marquer comme lu",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.13-journaux-liste.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+Statistiques
+Annotation de maquette · ne se code pas
+Nouvel écran · Statistiques du site : tickets, factures, avoirs et comptes, par jour.
+Q25.7 , en attente de l'éditeur : aucun outil extérieur d'administration, de surveillance, de journaux ou de statistiques n'est dessiné ni nommé ; tout se fait dans l'espace de l'éditeur.
+Ajout · nombres de tickets, factures et avoirs des seuls jours affichés, jour, semaine ou mois ; aucun montant, aucune société (administration-de-l-editeur.md l. 66 ; administration-de-l-editeur.md l. 90).
+Ajout · changer la période déjà chargée n'appelle pas le serveur (administration-de-l-editeur.md l. 66).
+D6 · aucune table du site ne garde ces nombres ; un nombre inférieur à 10 s'affiche « moins de 10 » ; réservé à l'administrateur de l'éditeur ; sa lecture s'inscrit au journal de l'éditeur (administration-de-l-editeur.md l. 66).
+Données fixes · nombres d'exemple.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 3
+Ouvertures 2
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Statistiques
+Réservé à l'administrateur de l'éditeur
+Jour Semaine Mois
+2 184 Tickets le 03/12/2027
+613 Factures
+41 Avoirs
+212 Sociétés dont moins de 10 cabinets d'expertise comptable
+Tickets par jour
+14 derniers jours · nombres de la table des totaux de ventes par jour, tous établissements.
+20/11 22/11 24/11 26/11 28/11 30/11 02/12
+Factures par jour
+20/11 22/11 24/11 26/11 28/11 30/11 02/12
+Aucun montant, aucune société : la page compte, pour les seuls jours affichés, les tickets, factures et avoirs de tous les établissements ; un nombre inférieur à 10 s'affiche « moins de 10 ». Chaque lecture s'inscrit au journal de l'éditeur.

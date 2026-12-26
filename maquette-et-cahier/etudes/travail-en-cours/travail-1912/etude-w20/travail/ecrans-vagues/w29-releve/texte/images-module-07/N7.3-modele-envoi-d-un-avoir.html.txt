@@ -1,0 +1,106 @@
+Envois
+Annotation de maquette · ne se code pas
+Nouveau · N7.3 · L'e-mail d'un avoir au client : le PDF joint, la même phrase « sur papier » au premier envoi, le montant du crédit.
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+Données fixes · Devis de Montreuil dans l'ordre de leurs dates (table donnees-fixes-des-images.md l. 125) : « DEV-MTR-2027-000078 » (SAS Nettoyage Pro Est, créé le 14/10/2027, 223,90 €) → « DEV-MTR-2027-000069 » ; « DEV-MTR-2027-000077 » (Place de marché en ligne, 24/10/2027) → « DEV-MTR-2027-000070 » ; « DEV-MTR-2027-000075 » (Opérateur Mobile Exemple, 07/11/2027) → « DEV-MTR-2027-000072 » ; « DEV-MTR-2027-000076 » (Éco-organisme (bonus réparation), 21/11/2027) → « DEV-MTR-2027-000073 ». Les quatre remplacements se font ensemble ; une liste triée par numéro remet ses lignes dans l'ordre des numéros (documents-de-vente.md l. 27 et l. 33 ; documents-de-vente.md l. 31 ; devis.md l. 27).
+Données fixes · Relance du 02/12/2027 à 14:30 à SAS Nettoyage Pro Est (QM75, option a) : « FAC-MTR-2027-000388 Relance 1 [adresse masquée] » → « FAC-MTR-2027-000384 Relance 1 [adresse masquée] » (000388 est la facture d'Éco-organisme (bonus réparation) du 06/10/2027, pas encore échue ; 000384 de SAS Nettoyage Pro Est est échue le 23/10/2027) (documents-de-vente.md l. 27 et l. 33 ; paiements-et-avoirs.md l. 72 ; donnees-fixes-des-images.md l. 124).
+Changé · ligne d'envoi du 01/12/2027 à 17:48 à SAS Nettoyage Pro Est : « FAC-MTR-2027-000412 » devient « FAC-MTR-2027-000408 », comme sur la liste des envois (N7.2) : 000412 n'est émise que le 03/12/2027 à 09:07 (donnees-fixes-des-images.md l. 124 ; documents-de-vente.md l. 27).
+Changé · dans l'aperçu de l'e-mail de l'avoir AV-MTR-2027-000034 du 02/12/2027, « qui réduit votre facture FAC-MTR-2027-000412 » devient « qui réduit votre facture FAC-MTR-2027-000408 » : un avoir du 02/12/2027 ne peut réduire une facture émise le 03/12/2027 ; il réduit la facture du 01/12/2027 de SAS Nettoyage Pro Est (donnees-fixes-des-images.md l. 124).
+Données fixes · Avoir du 02/12/2027 à SAS Nettoyage Pro Est (59,00 €, sur FAC-MTR-2027-000408) : « AV-MTR-2027-000034 » devient « AV-MTR-2027-000038 » partout à l'écran (ligne d'envoi, aperçu de l'e-mail, objet, pièce jointe) ; la ligne de bande qui dit « l'avoir AV-MTR-2027-000034 du 02/12/2027 » ne vaut plus pour le numéro : cet avoir est AV-MTR-2027-000038, le numéro 000034 est celui de l'avoir du 27/10/2027 (aperçu de l'e-mail, bande) (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 131 (QM78, option a) ; donnees-fixes-des-images.md l. 124).
+Changé · « SIRET 005 569 900 67341 » → « SIRET 005 569 900 00029 » (SIRET de Montreuil · Croix-de-Chavaux (MTR)) (registre.json, établissement MTR (m01.js, numeros-fictifs.json)).
+Changé · pastille « Envoyé », en neutre → en bleu, sa couleur dans tout PILIQI (parti, la réponse du destinataire reste à venir) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Envois
+Les e-mails partis de l'établissement vers ses clients : devis, factures, avoirs, relances. Montreuil · Croix-de-Chavaux.
+Tous En échec Refusés Relances Période : 30 derniers jours
+Date et heure
+Document
+Destinataire
+État
+03/12/2027 à 10:05 H. Perrin
+DEV-MTR-2027-000072 Rappel
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+03/12/2027 à 09:41 Envoi automatique
+DEV-MTR-2027-000079 Confirmation d'acceptation
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+02/12/2027 à 14:30 H. Perrin
+FAC-MTR-2027-000384 Relance 1
+[adresse masquée]
+Refusé : adresse inconnue Adresse inconnue : corrigez l'adresse sur la fiche du client, puis renvoyez.
+Renvoyer
+Voir le PDF envoyé
+02/12/2027 à 11:02 R. Diallo
+AV-MTR-2027-000038 Envoi
+[adresse masquée]
+En échec Le serveur du destinataire n'a pas répondu après trois essais.
+Renvoyer
+Voir le PDF envoyé
+01/12/2027 à 17:48 R. Diallo
+FAC-MTR-2027-000408 Envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le PDF envoyé
+29/11/2027 à 15:20 R. Diallo
+DEV-MTR-2027-000079 Envoi
+[adresse masquée]
+Envoyé
+Voir le message envoyé
+Aperçu de l'e-mail
+Avoir AV-MTR-2027-000038
+Aperçu : le texte est celui du modèle, rien n'est envoyé.
+De
+Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)
+À
+[adresse masquée]
+Objet
+Votre avoir AV-MTR-2027-000038 de Mobile Express
+Bonjour,
+Vous trouverez en pièce jointe l'avoir n° AV-MTR-2027-000038 du 02/12/2027, d'un montant de 59,00 € TTC, qui réduit votre facture FAC-MTR-2027-000408.
+Vous recevez vos factures par e-mail. Si vous préférez les recevoir sur papier, dites-le à Mobile Express · Montreuil · Croix-de-Chavaux.
+AV-MTR-2027-000038.pdf · 61 Ko
+Mobile Express · Montreuil · Croix-de-Chavaux
+4 place de la Croix-de-Chavaux, 93100 Montreuil
+SIRET 005 569 900 00029 · [adresse masquée]
+Cet e-mail est envoyé par PILIQI pour Mobile Express. Il ne contient aucun pixel ni lien de suivi. Vos données ne servent qu'à cet envoi : voir la politique de confidentialité.
+Fermer

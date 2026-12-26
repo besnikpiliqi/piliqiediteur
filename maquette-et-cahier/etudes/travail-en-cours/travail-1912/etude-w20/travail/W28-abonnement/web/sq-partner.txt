@@ -1,0 +1,26 @@
+
+Access denied | squareup.com used Cloudflare to restrict access | squareup.com | Cloudflare
+                Please enable cookies.
+Error
+1015
+Ray ID: a6db50d50bb0115b •
+2026-12-22 01:22:29 UTC
+                        You are being rate limited
+                            What happened?
+The owner of this website (squareup.com) has banned you temporarily from accessing this website.
+                            Please see
+this troubleshooting page
+                            for more details.
+        Was this page helpful?
+            Yes
+            No
+        Thank you for your feedback!
+Cloudflare Ray ID: 
+a6db50d50bb0115b
+•
+        Your IP:
+Click to reveal
+160.79.106.237
+•
+Performance & security by
+Cloudflare

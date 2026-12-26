@@ -1,0 +1,103 @@
+Factures d'achat · onglet « Reçues »
+Annotation de maquette · ne se code pas
+Nouveau · N9.4 · Une facture de frais : elle ne crée jamais de produit ni d'entrée en stock ; « Importer en charge » la range en charge à valider de l'établissement ; « Refuser » et « Contester » restent offerts.
+Décision du 12/12/2026 · les factures reçues se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (règle : facture-electronique.md ).
+Importer en charge · « Importer en charge », sur une facture reçue de frais, crée dans « Charges » une charge « à valider » de l'établissement : ses lignes, la TVA déductible proposée selon la nature de chaque ligne, le mois de TVA proposé et la facture reçue jointe comme pièce ; elle passe à « Importée en charge » (règle : facture-electronique.md , charges-et-tva.md ).
+Q9.4 , recommandation appliquée (a) : « Refuser » (statut 210, motif obligatoire) et « Contester » (statut 207, en litige) ; les autres statuts facultatifs ne s'envoient pas (règle : facture-electronique.md ).
+Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).
+Retiré · « Charges de l'établissement » : cette entrée ne se montre qu'au responsable coché « Charges : ajouter », le propriétaire voyant ces charges à la page « Charges » de l'espace de la société (ecrans.md l. 96).
+Données fixes · L'adresse de réception « 005569900_00556990067341 » devient « 005569900_00556990000029 », comme sur les 90 autres pages, dont E9.12 ; « 67341 » ne vaut plus (maquette/demo/fictif/m01.js l. 98 ; nouveau-piliqi.md l. 34).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+CMA-2027-0611
+Facture reçue · CMA-2027-0611
+Importer en charge
+Refuser
+Contester
+Document
+Cabinet Martin & Associés
+SELARL · 16 rue de Valmy, 93100 Montreuil
+SIREN 008 431 256 · SIRET 008 431 256 00018
+N° de TVA FR60008431256
+Facture n° CMA-2027-0611
+Date : 30/11/2027
+Échéance : 30/12/2027
+Nature : Prestations de services
+Facturé à
+SAS Mobile Express
+SIREN 005 569 900 · N° de TVA FR07005569900
+Établissement Montreuil · Croix-de-Chavaux, 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Désignation
+TVA
+Total HT
+Honoraires de tenue et de révision, novembre 2027
+20 %
+450,00 €
+Total HT 450,00 €
+TVA 20 % sur 450,00 € 90,00 €
+Net à payer 540,00 €
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Cabinet Martin & Associés
+SIREN du fournisseur 008 431 256
+Numéro CMA-2027-0611
+Date 30/11/2027
+Reçue le 30/11/2027
+Adresse de réception 005569900_00556990000029
+Genre Frais : jamais de produit ni d'entrée en stock.
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+TVA
+Honoraires de tenue et de révision, novembre 2027
+450,00 €
+20 %
+Total
+450,00 €
+TVA 90,00 € · TTC 540,00 €
+Historique des statuts
+Date
+Statut
+Détail
+30/11/2027
+Déposée par le fournisseur
+statut 200
+30/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

@@ -1,0 +1,2530 @@
+[
+ {
+  "id": "montre-tableau-bord-etablissement",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Que montre le tableau de bord de mon établissement ?",
+  "r": [
+   "Il réunit ce qui vous attend : des raccourcis, le bloc « Aujourd’hui » (ventes, encaissements, caisses), votre chiffre d’affaires, « À faire », les dernières ventes, les factures à encaisser et le stock à surveiller. Vous n’y voyez que ce que vos autorisations ouvrent.",
+   "Avec la fonction « Chiffres clés », des graphiques s’ajoutent pour le propriétaire et les comptes autorisés."
+  ],
+  "pas": [],
+  "mots": [
+   "accueil",
+   "page de départ",
+   "résumé",
+   "synthèse",
+   "vue d’ensemble"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TDB16",
+   "TDB25",
+   "TDB26",
+   "TDB27",
+   "TDB29",
+   "TDB30",
+   "TDB31",
+   "TDB84"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "veut-dire",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Que veut dire « À faire » ?",
+  "r": [
+   "C’est la liste de ce que vous pouvez faire vous-même, avec le bouton du geste : émettre un brouillon, transformer un devis accepté, valider un achat.",
+   "« À surveiller » montre ce que votre équipe doit faire. Chaque ligne donne un nombre et une phrase, et un clic mène à la fiche ou à la liste. Filtrez avec « Urgent », « En attente » ou « Pour information »."
+  ],
+  "pas": [],
+  "mots": [
+   "tâches",
+   "rappels",
+   "choses en retard",
+   "to do",
+   "alertes"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TDB17",
+   "TDB18",
+   "TDB19",
+   "TDB20",
+   "TDB24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-ligne-ne-sen-va",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Pourquoi une ligne d’« À faire » ne s’en va-t-elle pas ?",
+  "r": [
+   "Une ligne reste tant que le travail n’est pas fait : rien ne se masque. Ouvrez-la et traitez le document : émettez ou supprimez le brouillon, transformez le devis accepté, validez l’achat.",
+   "Ce qui est écrit en gris se fera tout seul, sans geste de votre part."
+  ],
+  "pas": [],
+  "mots": [
+   "disparaît pas",
+   "cacher",
+   "effacer",
+   "enlever",
+   "bloquée"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TDB19",
+   "TDB20",
+   "TDB23"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ranger-ajouter-retirer-graphiques",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Comment ranger, ajouter ou retirer les graphiques ?",
+  "r": [
+   "Il faut la fonction « Chiffres clés ». Les graphiques se voient par le propriétaire et les comptes qui ont l’autorisation « Voir les graphiques », jamais par un vendeur ni un observateur. Votre choix est gardé pour votre compte."
+  ],
+  "pas": [
+   "Pour changer l’ordre, touchez « Monter » ou « Descendre ».",
+   "Pour enlever une carte, touchez « Retirer » (la croix).",
+   "Pour la présentation, choisissez « Barres », « Lignes » ou « Écart en % sur un an », et cochez « Ajouter la tendance » si vous la voulez.",
+   "Pour voir par trimestre ou par année, changez « Découper par ».",
+   "Pour en ajouter une, ouvrez « Ajouter un graphique »."
+  ],
+  "mots": [
+   "courbe",
+   "diagramme",
+   "déplacer",
+   "personnaliser",
+   "statistiques"
+  ],
+  "gestes": [
+   "Monter",
+   "Descendre",
+   "Retirer",
+   "Type du graphique"
+  ],
+  "fonction": "Chiffres clés",
+  "regles": [
+   "TDB79",
+   "TDB84",
+   "TDB88",
+   "CEQ56"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "voir-detail-graphique",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Comment voir le détail d’un mois, comparer les années ou les vendeurs ?",
+  "r": [
+   "Touchez une barre : une année ou un trimestre s’ouvre par mois, un mois par jours ; touchez un jour pour ouvrir ses documents. « Revenir » ramène au graphique.",
+   "« Découper par » montre vos ventes par mois, par trimestre ou par année, sur dix ans au plus. « Comparer avec l’année précédente » et « Cumul depuis le début de l’année » s’ajoutent par mois et par trimestre. « Ventes par vendeur » montre le chiffre d’affaires de chaque vendeur."
+  ],
+  "pas": [],
+  "mots": [
+   "trimestre",
+   "année",
+   "cumul",
+   "évolution",
+   "vendeur",
+   "tendance",
+   "jour par jour"
+  ],
+  "gestes": [],
+  "fonction": "Chiffres clés",
+  "regles": [
+   "TDB92",
+   "TDB93",
+   "TDB94",
+   "TDB95",
+   "TDB96"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "chiffre-daffaires-affiche-ht-ttc",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Le chiffre d’affaires affiché est-il HT ou TTC ?",
+  "r": [
+   "Les deux : le HT, avec le TTC à côté. Dans le bloc « Aujourd’hui », c’est l’inverse : les ventes du jour montrent le TTC en premier et le HT dessous.",
+   "Les avoirs sont déduits. Les débours, la taxe de séjour et les dépôts de garantie ne comptent pas : ce ne sont pas des ventes."
+  ],
+  "pas": [],
+  "mots": [
+   "hors taxes",
+   "toutes taxes",
+   "CA",
+   "montant",
+   "recettes"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TDB14",
+   "TDB27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fiches-clients-anonymiser",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Que faire des fiches de clients à anonymiser ?",
+  "r": [
+   "Ce sont des fiches de particuliers sans document, paiement ni modification depuis 3 ans. Anonymiser efface leur identité ; leurs documents restent. Cela ne se défait pas.",
+   "Seuls le propriétaire ou un responsable de l’établissement le confirment. « Garder » laisse une fiche de côté pour 3 ans."
+  ],
+  "pas": [
+   "Dans « À faire », ouvrez la fenêtre « Fiches à anonymiser ».",
+   "Cochez les fiches concernées.",
+   "Touchez « Anonymiser les fiches cochées »."
+  ],
+  "mots": [
+   "RGPD",
+   "données personnelles",
+   "vieux clients",
+   "nettoyer",
+   "vie privée"
+  ],
+  "gestes": [
+   "Anonymiser les fiches cochées",
+   "Garder"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT33",
+   "CAT34",
+   "TDB57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-voir-que-mes-ventes",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Pourquoi je ne vois que mes ventes ?",
+  "r": [
+   "Un vendeur voit par défaut ses seules ventes et ses seuls encaissements : son tableau de bord dit « Mes ventes » et « Ma caisse ». Pour voir les documents de toute l’équipe, il faut l’autorisation « Voir celles de toute l’équipe »."
+  ],
+  "pas": [],
+  "mots": [
+   "collègue",
+   "chiffres manquants",
+   "total",
+   "droits",
+   "autres vendeurs"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TDB14",
+   "TDB27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "vendre-caisse",
+  "partie": "etablissement/caisse",
+  "q": "Comment faire une vente à la caisse ?",
+  "r": [
+   "La vente se fait dans « Caisse », et votre première vente, ou votre premier encaissement, ouvre votre caisse. Il faut les autorisations de vente, comme « Créer un ticket ou une facture » ; le propriétaire les a d’office.",
+   "Avant la validation de votre société, aucune vente n’est possible."
+  ],
+  "pas": [
+   "Ouvrez « Caisse ».",
+   "Ajoutez les articles avec « Ajouter un produit » ou « Ajouter un service ».",
+   "Choisissez le mode de paiement.",
+   "Touchez « Encaisser ».",
+   "Choisissez « Imprimer », « Envoyer par e-mail » ou « Pas de ticket » s’il est proposé, puis « Valider »."
+  ],
+  "mots": [
+   "encaisser un client",
+   "comptoir",
+   "panier",
+   "ticket de caisse",
+   "point de vente"
+  ],
+  "gestes": [
+   "Ajouter un produit",
+   "Ajouter un service",
+   "Encaisser",
+   "Imprimer",
+   "Valider"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC18",
+   "PAI16",
+   "CAC100",
+   "CAC101",
+   "CEQ32",
+   "CEQ38",
+   "INS51"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "vendre-sans-fiche",
+  "partie": "etablissement/caisse",
+  "q": "Puis-je vendre sans créer de fiche client ?",
+  "r": [
+   "Oui. Sans rien saisir, la vente va au « Client comptoir » : aucune fiche à créer. S’il veut ensuite une facture, vous transformez son ticket et saisissez alors le client.",
+   "À un client professionnel, vous devez une facture : créez sa fiche pendant la vente avec « Nouveau client », sans quitter la caisse."
+  ],
+  "pas": [],
+  "mots": [
+   "client de passage",
+   "anonyme",
+   "sans nom",
+   "particulier inconnu",
+   "vente rapide"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT61",
+   "CAT64",
+   "CAT75",
+   "DOC123",
+   "DOC128"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-article-vente-avec-douchette",
+  "partie": "etablissement/caisse",
+  "q": "Comment ajouter un article à la vente avec une douchette ?",
+  "r": [
+   "Dans « Caisse », lisez le code-barres avec la douchette dans « Scanner ou taper une référence ». Vous pouvez aussi taper la référence exacte, puis Entrée.",
+   "Lire deux fois le même article augmente la quantité de sa ligne : un produit n’a qu’une ligne par ticket."
+  ],
+  "pas": [],
+  "mots": [
+   "lecteur de code-barres",
+   "bip",
+   "scan",
+   "pistolet",
+   "ajouter vite"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT72",
+   "DOC139"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "vendre-service-caisse",
+  "partie": "etablissement/caisse",
+  "q": "Comment vendre un service à la caisse ?",
+  "r": [
+   "Dans « Caisse », touchez « Ajouter un service » et choisissez la prestation dans votre catalogue, puis encaissez comme un produit.",
+   "Changer le prix d’un service demande l’autorisation « Remises et prix d’un service ». Le propriétaire et les responsables l’ont toujours. Une vente de services de 25 € TTC ou plus à un particulier donne d’office un ticket."
+  ],
+  "pas": [],
+  "mots": [
+   "prestation",
+   "main-d’œuvre",
+   "réparation",
+   "coupe",
+   "forfait de travail"
+  ],
+  "gestes": [
+   "Ajouter un service"
+  ],
+  "fonction": null,
+  "regles": [
+   "PTV68",
+   "PTV69",
+   "CAC101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "article-existe-plusieurs-couleurs-tailles",
+  "partie": "etablissement/caisse",
+  "q": "Un article existe en plusieurs couleurs ou tailles : comment choisir ?",
+  "r": [
+   "La caisse ouvre « Choisir la déclinaison » : chaque taille et couleur y figure avec son stock. Chaque déclinaison a sa référence et son code-barres : en scannant le sien, vous la prenez directement.",
+   "Sans stock, la vente est refusée, sauf pour un compte autorisé à « Vendre sans stock »."
+  ],
+  "pas": [
+   "Touchez « Ajouter un produit ».",
+   "Choisissez le modèle.",
+   "Choisissez la taille et la couleur voulues.",
+   "Touchez « Choisir cette déclinaison » : le bouton prend le nom de votre choix."
+  ],
+  "mots": [
+   "variante",
+   "modèle",
+   "pointure",
+   "coloris",
+   "plusieurs versions"
+  ],
+  "gestes": [
+   "Ajouter un produit",
+   "Choisir cette déclinaison"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT52",
+   "ACS67",
+   "ACS68",
+   "DOC139"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "remise",
+  "partie": "etablissement/caisse",
+  "q": "Comment faire une remise ?",
+  "r": [
+   "La remise se fait sur un article ou sur le total ; sur le total, elle se saisit en % ou en euros. Elle demande l’autorisation « Remises et prix d’un service » ; le propriétaire et les responsables l’ont toujours.",
+   "PILIQI peut aussi proposer une remise de fidélité à un client connu."
+  ],
+  "pas": [
+   "Ajoutez les articles à la vente.",
+   "Saisissez la remise sur la ligne ou dans « Remise sur le total ».",
+   "Touchez « Encaisser »."
+  ],
+  "mots": [
+   "réduction",
+   "rabais",
+   "promo",
+   "geste commercial",
+   "ristourne",
+   "baisser le prix"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PTV68",
+   "PTV69",
+   "PTV77",
+   "CAT83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "marche-remise-fidelite",
+  "partie": "etablissement/caisse",
+  "q": "Comment marche la remise de fidélité ?",
+  "r": [
+   "Vous fixez un seuil en euros HT et un pourcentage dans « Prix de vente ». Quand les achats d’un client identifié, avoirs déduits, atteignent le seuil depuis sa dernière remise, la caisse la propose : il n’y a ni points ni carte.",
+   "L’appliquer demande l’autorisation « Remises et prix d’un service » ; sinon la caisse signale seulement qu’elle est possible."
+  ],
+  "pas": [
+   "Choisissez le client de la vente.",
+   "Ajoutez les articles.",
+   "Sous « Remise de fidélité proposée », touchez « Appliquer »."
+  ],
+  "mots": [
+   "client régulier",
+   "carte de fidélité",
+   "récompense",
+   "points",
+   "avantage"
+  ],
+  "gestes": [
+   "Appliquer 5 %"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT83",
+   "PTV68",
+   "PTV71",
+   "PTV77"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "deux-modes",
+  "partie": "etablissement/caisse",
+  "q": "Mon client veut payer en deux modes : est-ce possible ?",
+  "r": [
+   "Oui. Vous encaissez en un ou plusieurs modes, d’un seul geste. La somme des parts doit égaler le total. La monnaie se rend seulement sur les espèces.",
+   "Au-delà de 1 000 € TTC, aucune part ne se paie en espèces, sauf, sous conditions, pour un client domicilié hors de France."
+  ],
+  "pas": [
+   "Dans « Caisse », ajoutez les articles.",
+   "Saisissez le premier mode et son montant.",
+   "Touchez « Ajouter un mode de paiement » pour le reste.",
+   "Touchez « Encaisser »."
+  ],
+  "mots": [
+   "paiement mixte",
+   "moitié carte moitié liquide",
+   "partager le paiement",
+   "plusieurs moyens",
+   "chèque et CB"
+  ],
+  "gestes": [
+   "Encaisser"
+  ],
+  "fonction": null,
+  "regles": [
+   "PAI16",
+   "PAI18",
+   "CAC18",
+   "PAI26",
+   "PAI27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "especes-maximum",
+  "partie": "etablissement/caisse",
+  "q": "Jusqu’à combien un client peut-il payer en espèces ?",
+  "r": [
+   "Jusqu’à 1 000 € TTC par vente, 1 000 € compris. Au-delà, rien ne se paie en espèces, même en partie : choisissez un autre moyen.",
+   "La limite monte à 10 000 € pour un particulier ou le client comptoir dont le domicile fiscal est hors de France, et qui n’achète pas pour son métier. Vous cochez la case prévue, après avoir vu un justificatif."
+  ],
+  "pas": [],
+  "mots": [
+   "liquide",
+   "cash",
+   "plafond",
+   "billets",
+   "touriste étranger",
+   "limite légale"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PAI26",
+   "PAI27",
+   "PAI28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "titres-restaurant",
+  "partie": "etablissement/caisse",
+  "q": "Comment accepter les titres-restaurant et les chèques-vacances ?",
+  "r": [
+   "La caisse les propose d’office. Elle vous avertit, sans bloquer, au-delà du plafond journalier des titres-restaurant, ou s’ils servent un dimanche ou un jour férié. Elle ne contrôle pas les produits payés ainsi."
+  ],
+  "pas": [
+   "Dans « Caisse », choisissez titre-restaurant ou chèque-vacances comme mode de paiement.",
+   "Complétez avec un autre mode si besoin.",
+   "Touchez « Encaisser ».",
+   "Pour ne plus les proposer, retirez-les dans « Réglages de la caisse », puis « Enregistrer »."
+  ],
+  "mots": [
+   "ticket resto",
+   "Swile",
+   "Edenred",
+   "ANCV",
+   "carte déjeuner"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PAI17",
+   "PAI16",
+   "CAC19",
+   "CAC20",
+   "CAC21",
+   "CAC24"
+  ],
+  "doute": "LOI76 : les produits payables changent en 2027, puis le dimanche et les plafonds en 2028 ; l’avertissement du dimanche sera alors à revoir."
+ },
+ {
+  "id": "mettre-vente-attente-reprendre",
+  "partie": "etablissement/caisse",
+  "q": "Comment mettre une vente en attente et la reprendre ?",
+  "r": [
+   "« Mettre en attente » garde le panier sous un nom libre ; vous ou un autre vendeur le reprenez avec « Reprendre ». Il ne réserve pas de stock et relit les prix à la reprise.",
+   "Les paniers encore en attente sont abandonnés à la clôture du jour."
+  ],
+  "pas": [
+   "Touchez « Mettre en attente » et donnez un nom au panier.",
+   "Pour le reprendre, touchez « En attente », puis « Reprendre ».",
+   "Pour le jeter, touchez « Abandonner un panier »."
+  ],
+  "mots": [
+   "client parti chercher",
+   "garder le panier",
+   "suspendre",
+   "pause",
+   "plus tard"
+  ],
+  "gestes": [
+   "Mettre en attente",
+   "Reprendre",
+   "Abandonner un panier"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC27",
+   "CAC87"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ouvrir-table-imprimer-laddition",
+  "partie": "etablissement/caisse",
+  "q": "Comment ouvrir une table et imprimer l’addition ?",
+  "r": [
+   "Dans un établissement de restauration, chaque table garde son panier ; tout vendeur de l’équipe peut la reprendre. L’addition est provisoire : le ticket naît à l’encaissement.",
+   "Une table encore ouverte à la clôture du jour est abandonnée."
+  ],
+  "pas": [
+   "Dans « Caisse », touchez « Tables », puis « Nouvelle table ».",
+   "Saisissez le numéro, et les couverts si vous voulez.",
+   "Touchez « Ouvrir la table », puis ajoutez les plats.",
+   "Touchez « Imprimer l’addition », puis encaissez quand le client part."
+  ],
+  "mots": [
+   "restaurant",
+   "serveuse",
+   "note",
+   "salle",
+   "commande à table"
+  ],
+  "gestes": [
+   "Ouvrir la table",
+   "Reprendre",
+   "Imprimer l’addition"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC31",
+   "CAC32",
+   "CAC33",
+   "CAC34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "mettre-vente-chambre-dun-client",
+  "partie": "etablissement/caisse",
+  "q": "Comment mettre une vente sur la chambre d’un client ?",
+  "r": [
+   "Dans un établissement d’hébergement, vous ajoutez une consommation à la note d’un séjour en cours. Rien n’est encaissé : tout se règle au départ.",
+   "Une ligne ajoutée ne s’efface pas ; elle s’annule par une ligne tracée."
+  ],
+  "pas": [
+   "Dans « Caisse », ajoutez les articles.",
+   "Touchez « Mettre sur la chambre ».",
+   "Choisissez le séjour en cours, puis confirmez."
+  ],
+  "mots": [
+   "hôtel",
+   "gîte",
+   "consommation",
+   "note du séjour",
+   "bar de l’hôtel"
+  ],
+  "gestes": [
+   "Mettre sur la chambre"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL55",
+   "HCL57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "retirer-article-abandonner-vente-cours",
+  "partie": "etablissement/caisse",
+  "q": "Comment retirer un article ou abandonner la vente en cours ?",
+  "r": [
+   "Pour enlever un article, touchez « Supprimer » sur sa ligne ; « Déplacer » change seulement l’ordre. « Abandonner la vente » vide tout le panier : rien n’est encaissé.",
+   "Les lignes retirées et les ventes abandonnées sont notées au journal des événements."
+  ],
+  "pas": [],
+  "mots": [
+   "annuler",
+   "enlever",
+   "client change d’avis",
+   "vider",
+   "corriger avant paiement"
+  ],
+  "gestes": [
+   "Supprimer",
+   "Déplacer",
+   "Abandonner la vente"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC87"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "erreur-ticket",
+  "partie": "etablissement/caisse",
+  "q": "Je me suis trompé sur un ticket : comment le corriger ?",
+  "r": [
+   "Un ticket encaissé ne se modifie pas : un avoir annule tout ou partie de la vente, puis vous la refaites. Il faut l’autorisation « Créer » des avoirs.",
+   "Seul le mode de paiement est faux ? Dans « Factures », sur le ticket, « Contre-passer » avec le motif « Erreur de saisie », puis « Encaisser » avec le bon mode. Il faut « Contre-passer » et « Enregistrer un encaissement »."
+  ],
+  "pas": [
+   "Ouvrez « Caisse », puis « Retrouver un ticket ».",
+   "Touchez « Retour d’articles ».",
+   "Choisissez les lignes, le motif, puis « Avoir » ou « Remboursement » (vous rendez l’argent vous-même).",
+   "Touchez « Émettre l’avoir »."
+  ],
+  "mots": [
+   "annuler une vente",
+   "ticket faux",
+   "mauvais prix",
+   "supprimer un ticket",
+   "rectifier"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DOC16",
+   "PAI59",
+   "PAI53",
+   "PAI55",
+   "DOC127",
+   "CEQ39"
+  ],
+  "doute": "Certaines pages de la caisse nomment ce bouton « Retour d’un ticket » et d’autres « Retrouver un ticket »."
+ },
+ {
+  "id": "facture-apres-ticket",
+  "partie": "etablissement/caisse",
+  "q": "Mon client veut une facture après son ticket : comment faire ?",
+  "r": [
+   "Vous transformez le ticket en facture, sans refaire la vente. Il doit être entièrement payé, sans avoir ni détaxe, et pas déjà transformé. Il faut les autorisations « Créer » des avoirs et « Émettre »."
+  ],
+  "pas": [
+   "Ouvrez « Caisse », puis « Retrouver un ticket ».",
+   "Retrouvez le ticket par son numéro.",
+   "Touchez « Transformer en facture ».",
+   "Saisissez le client, puis confirmez."
+  ],
+  "mots": [
+   "note de frais",
+   "justificatif",
+   "facture pour entreprise",
+   "facturette",
+   "après coup"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DOC122",
+   "DOC123",
+   "DOC124",
+   "DOC127"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "retrouver-ticket-renvoyer-par-e",
+  "partie": "etablissement/caisse",
+  "q": "Comment retrouver un ticket et le renvoyer par e-mail ?",
+  "r": [
+   "Ouvrez « Retrouver un ticket » et lisez son code-barres ou saisissez son numéro. Ticket perdu : cherchez par jour et par montant TTC.",
+   "L’adresse e-mail ne sert qu’à cet envoi. La première impression est l’original ; les suivantes portent « Duplicata »."
+  ],
+  "pas": [
+   "Dans « Caisse », touchez « Retrouver un ticket ».",
+   "Saisissez le numéro, ou le jour et le montant.",
+   "Touchez « Envoyer par e-mail » ou « Réimprimer »."
+  ],
+  "mots": [
+   "ticket perdu",
+   "renvoi",
+   "double",
+   "mail",
+   "historique"
+  ],
+  "gestes": [
+   "Envoyer par e-mail"
+  ],
+  "fonction": null,
+  "regles": [
+   "EAF24",
+   "CAC102",
+   "DOC122"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-doit-toujours-recevoir-ticket",
+  "partie": "etablissement/caisse",
+  "q": "Le client doit-il toujours recevoir un ticket ?",
+  "r": [
+   "Non : le ticket n’est remis que si le client le demande, sauf exceptions. Il est donné d’office à un particulier pour un bien avec garantie légale, ou pour des services de 25 € TTC ou plus.",
+   "Affichez dans votre établissement que le ticket se remet à la demande."
+  ],
+  "pas": [],
+  "mots": [
+   "obligation",
+   "papier",
+   "loi antigaspillage",
+   "refus de ticket",
+   "imprimer"
+  ],
+  "gestes": [
+   "Imprimer",
+   "Valider"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC99",
+   "CAC100",
+   "CAC101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "vendre-entreprise-depuis-caisse",
+  "partie": "etablissement/caisse",
+  "q": "Comment vendre à une entreprise depuis la caisse ?",
+  "r": [
+   "Choisissez l’entreprise comme client, ou créez-la avec « Nouveau client » ; en France, son SIREN est demandé. « Encaisser » émet alors sa facture, à la place du ticket.",
+   "Si la caisse a donné un ticket, ouvrez « Retrouver un ticket » puis « Transformer en facture ». Vous pouvez aussi faire la facture depuis « Factures »."
+  ],
+  "pas": [],
+  "mots": [
+   "professionnel",
+   "société cliente",
+   "client pro",
+   "facture obligatoire",
+   "B2B"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT18",
+   "CAT75",
+   "DOC123",
+   "DOC128",
+   "DOC127"
+  ],
+  "doute": "Les règles ne disent pas si la caisse émet d’elle-même une facture à un client professionnel."
+ },
+ {
+  "id": "pourquoi-bouton-encaisser-reste-gris",
+  "partie": "etablissement/caisse",
+  "q": "Pourquoi le bouton « Encaisser » reste-t-il gris ?",
+  "r": [
+   "Vérifiez que la somme des paiements égale le total. Si la vente dépasse 1 000 € TTC, aucune part ne se paie en espèces. La caisse refuse aussi si votre société n’est pas validée, si le régime de TVA reste à choisir, si la journée est clôturée, ou si votre caisse est ouverte sur un autre poste.",
+   "Un établissement fermé ne vend plus, et un produit sans stock demande « Vendre sans stock »."
+  ],
+  "pas": [],
+  "mots": [
+   "bloqué",
+   "impossible de payer",
+   "grisé",
+   "refus",
+   "ne marche pas"
+  ],
+  "gestes": [
+   "Encaisser"
+  ],
+  "fonction": null,
+  "regles": [
+   "PAI18",
+   "PAI26",
+   "INS51",
+   "CAC38",
+   "CAC46",
+   "ACS67",
+   "CAC18",
+   "SOC18"
+  ],
+  "doute": "Aucune règle ne dit quand le bouton devient gris : la réponse donne les refus de la caisse."
+ },
+ {
+  "id": "internet-coupe",
+  "partie": "etablissement/caisse",
+  "q": "Et si internet coupe ?",
+  "r": [
+   "La caisse affiche « Connexion perdue » : la vente n’est pas encore enregistrée, elle le sera au retour de la connexion. Gardez la page ouverte, le panier reste à l’écran.",
+   "Une vente renvoyée après une réponse perdue ne compte jamais deux fois."
+  ],
+  "pas": [],
+  "mots": [
+   "connexion",
+   "panne",
+   "réseau",
+   "wifi",
+   "hors",
+   "ligne",
+   "box"
+  ],
+  "gestes": [
+   "Encaisser"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC29",
+   "DRE14"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "materiel",
+  "partie": "etablissement/caisse",
+  "q": "Quel matériel faut-il pour la caisse ?",
+  "r": [
+   "PILIQI s’ouvre dans votre navigateur, même sur un téléphone, sans application à installer. Il faut une connexion Internet : sans elle, la vente ne s’enregistre pas tout de suite.",
+   "Le ticket de 80 mm s’imprime depuis votre navigateur. Vous pouvez ajouter les articles avec une douchette (lecteur de code-barres). La carte bancaire se paie sur votre propre terminal de paiement."
+  ],
+  "pas": [],
+  "mots": [
+   "imprimante",
+   "scanner",
+   "TPE",
+   "équipement",
+   "ordinateur"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR36",
+   "CAC29",
+   "CAC104",
+   "DOC139",
+   "CAT72",
+   "PAI16"
+  ],
+  "doute": "Aucune règle ne liste les modèles compatibles d’imprimante ou de douchette, ni le tiroir-caisse."
+ },
+ {
+  "id": "utiliser-piliqi-telephone-tablette",
+  "partie": "etablissement/caisse",
+  "q": "Puis-je utiliser PILIQI sur un téléphone ou une tablette ?",
+  "r": [
+   "Oui. PILIQI s’ouvre dans le navigateur de votre téléphone ou de votre tablette, sans application à installer. Sur un téléphone, les listes s’affichent en cartes, et vous pouvez prendre une photo depuis le navigateur."
+  ],
+  "pas": [],
+  "mots": [
+   "smartphone",
+   "iPad",
+   "mobile",
+   "application",
+   "installer"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ECR36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-ajouter-nuitee-sejour",
+  "partie": "etablissement/caisse",
+  "q": "Comment ajouter une nuitée et la taxe de séjour à la vente ?",
+  "r": [
+   "Dans un établissement d’hébergement, la nuitée se saisit avec ses dates et ses personnes ; PILIQI calcule la taxe de séjour et l’ajoute au panier sur une ligne à part, hors TVA."
+  ],
+  "pas": [
+   "Dans « Caisse », touchez « Ajouter une nuitée ».",
+   "Saisissez l’hébergement, l’arrivée, le départ, les personnes et le prix.",
+   "Indiquez les personnes exonérées, s’il y en a.",
+   "Touchez « Valider le séjour », puis encaissez."
+  ],
+  "mots": [
+   "hôtel",
+   "chambre",
+   "gîte",
+   "arrivée",
+   "nuit"
+  ],
+  "gestes": [
+   "Valider le séjour"
+  ],
+  "fonction": null,
+  "regles": [
+   "HCL31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "servent-caisse-caisses",
+  "partie": "etablissement/les-caisses",
+  "q": "À quoi servent « Ma caisse » et « Les caisses » ?",
+  "r": [
+   "Elles montrent les relevés de caisse. « Ma caisse » est le menu de celui qui tient une caisse sans voir ceux de toute l’équipe. « Les caisses » est celui des autres comptes, qui y voient aussi les caisses encore ouvertes."
+  ],
+  "pas": [],
+  "mots": [
+   "relevés",
+   "vendeurs",
+   "équipe",
+   "suivi",
+   "qui a vendu"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC84",
+   "CAC28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ouvrir-caisse",
+  "partie": "etablissement/les-caisses",
+  "q": "Comment ouvrir ma caisse ?",
+  "r": [
+   "Il n’y a rien à faire : votre caisse s’ouvre d’elle-même à votre première vente, dans « Caisse ». Chaque vendeur a la sienne. Il faut les autorisations de vente.",
+   "Une caisse restée ouverte sur un autre poste doit d’abord être fermée."
+  ],
+  "pas": [],
+  "mots": [
+   "démarrer",
+   "commencer la journée",
+   "prise de poste",
+   "fond de caisse",
+   "matin"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC18",
+   "CEQ38",
+   "CAC38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fermer-caisse-compter-especes",
+  "partie": "etablissement/les-caisses",
+  "q": "Comment fermer ma caisse et compter mes espèces ?",
+  "r": [
+   "Le comptage est facultatif : il compare vos espèces à celles attendues, soit le fond de caisse plus les espèces reçues, moins les espèces sorties. Comptez avant de fermer."
+  ],
+  "pas": [
+   "Ouvrez « Ma caisse » ou « Les caisses ».",
+   "Touchez « Fermer ma caisse » : la fenêtre « Compter la caisse » s’ouvre.",
+   "Saisissez les espèces comptées et, si besoin, une note.",
+   "Touchez « Enregistrer le comptage » : la caisse se ferme.",
+   "Sans compter, touchez « Fermer sans compter »."
+  ],
+  "mots": [
+   "fin de service",
+   "liquide",
+   "billets",
+   "soir",
+   "recompter"
+  ],
+  "gestes": [
+   "Fermer ma caisse",
+   "Enregistrer le comptage",
+   "Fermer sans compter"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC28",
+   "CAC40",
+   "CAC38"
+  ],
+  "doute": "L’écran « Ma caisse » d’un vendeur ne montre que « Fermer ma caisse » ; « Compter » se voit sur « Les caisses ». La règle ouvre le comptage à toute caisse personnelle."
+ },
+ {
+  "id": "ecart-especes",
+  "partie": "etablissement/les-caisses",
+  "q": "Mes espèces ne tombent pas juste : que faire ?",
+  "r": [
+   "Saisissez ce que vous comptez : PILIQI garde l’écart avec votre note sur le relevé. Aucune vente ni clôture ne change.",
+   "Les espèces attendues comprennent le fond de caisse : vérifiez son montant dans « Réglages de la caisse »."
+  ],
+  "pas": [
+   "Ouvrez « Ma caisse » ou « Les caisses ».",
+   "Touchez « Fermer ma caisse » : la fenêtre « Compter la caisse » s’ouvre.",
+   "Saisissez les espèces comptées et une note.",
+   "Touchez « Enregistrer le comptage » : la caisse se ferme."
+  ],
+  "mots": [
+   "trou de caisse",
+   "erreur de monnaie",
+   "il manque de l’argent",
+   "liquide en trop",
+   "différence"
+  ],
+  "gestes": [
+   "Enregistrer le comptage"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC28",
+   "CAC26",
+   "CAC84"
+  ],
+  "doute": "Les règles ne disent pas ce qu’il faut faire après un écart."
+ },
+ {
+  "id": "vendeur-parti-sans-fermer-caisse",
+  "partie": "etablissement/les-caisses",
+  "q": "Un vendeur est parti sans fermer sa caisse : que faire ?",
+  "r": [
+   "Le propriétaire, un responsable ou un compte autorisé à « Clôturer la journée » peut la fermer à sa place. Sinon, la clôture du jour la ferme d’office, sans comptage."
+  ],
+  "pas": [
+   "Ouvrez « Les caisses ».",
+   "Touchez « Fermer la caisse d’un vendeur ».",
+   "Choisissez le vendeur concerné, puis validez."
+  ],
+  "mots": [
+   "oubli",
+   "absent",
+   "caisse restée ouverte",
+   "collègue",
+   "à sa place"
+  ],
+  "gestes": [
+   "Fermer la caisse d’un vendeur"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC38",
+   "CAC39",
+   "CAC28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "contient-releve-caisse",
+  "partie": "etablissement/les-caisses",
+  "q": "Que contient le relevé de caisse ?",
+  "r": [
+   "Le relevé montre le vendeur, les heures, la façon dont la caisse a été fermée, les ventes, le TTC vendu, l’encaissé par mode, le crédit d’avoir et le reste dû. Les rachats et les dépôts de garantie sont comptés à part.",
+   "Les paiements en ligne n’entrent dans aucune caisse."
+  ],
+  "pas": [],
+  "mots": [
+   "colonnes",
+   "récapitulatif",
+   "détail",
+   "chiffres du vendeur",
+   "bilan"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC41",
+   "CAC43",
+   "CAC44",
+   "TDB15",
+   "CAC28",
+   "CAC38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-fond-caisse",
+  "partie": "etablissement/les-caisses",
+  "q": "Comment changer le fond de caisse ?",
+  "r": [
+   "Le fond de caisse se règle dans « Réglages de la caisse ». Il est le même pour chaque vendeur et sert seulement à calculer les espèces attendues au comptage.",
+   "Le changement revient au propriétaire, à un administrateur ou à un responsable autorisé à modifier les paramètres."
+  ],
+  "pas": [
+   "Ouvrez « Réglages de la caisse ».",
+   "Saisissez le nouveau montant du fond de caisse.",
+   "Touchez « Enregistrer »."
+  ],
+  "mots": [
+   "monnaie de départ",
+   "fonds",
+   "billets du matin",
+   "montant initial",
+   "tiroir"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC26"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "cloturer-journee",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Comment clôturer ma journée de caisse ?",
+  "r": [
+   "La clôture produit le ticket Z, le récapitulatif de la journée, ferme les caisses ouvertes et abandonne les ventes en attente. Ensuite, jusqu’à minuit, plus aucune vente ni aucun avoir n’est possible. Il faut l’autorisation « Clôturer la journée ».",
+   "La journée ne se rouvre pas. Pour compter vos espèces, faites-le avant, dans « Ma caisse » ou « Les caisses » : la clôture ferme les caisses sans compter."
+  ],
+  "pas": [
+   "Ouvrez « Clôtures de caisse ».",
+   "Touchez « Clôturer la journée ».",
+   "Confirmez."
+  ],
+  "mots": [
+   "fermer le soir",
+   "fin de journée",
+   "Z de caisse",
+   "arrêter la caisse"
+  ],
+  "gestes": [
+   "Clôturer la journée"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC38",
+   "CAC45",
+   "CAC46",
+   "CAC27",
+   "CAC34",
+   "CAC28",
+   "CAC76"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "cloture-oubliee",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "J’ai oublié de clôturer hier : que se passe-t-il ?",
+  "r": [
+   "Rien à faire. Sans clôture de votre part, PILIQI clôture la journée après minuit, ferme les caisses restées ouvertes et produit le ticket Z. Les journées manquées sont rattrapées dans l’ordre.",
+   "Les espèces ne sont alors pas comptées, et les ventes restées en attente sont abandonnées."
+  ],
+  "pas": [],
+  "mots": [
+   "caisse restée ouverte",
+   "pas fermé",
+   "automatique",
+   "oubli du Z",
+   "veille"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC47",
+   "CAC38",
+   "CAC48",
+   "CAC28",
+   "CAC27",
+   "CAC34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "retrouver-ticket-z",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Où retrouver un ancien ticket Z ?",
+  "r": [
+   "Dans « Clôtures de caisse ». Chaque journée y a son ticket Z. Il est numéroté et ne se modifie ni ne se supprime. Il se garde dix ans."
+  ],
+  "pas": [
+   "Ouvrez « Clôtures de caisse ».",
+   "Choisissez la journée voulue.",
+   "Touchez « Télécharger le PDF »."
+  ],
+  "mots": [
+   "rapport journalier",
+   "historique",
+   "réimprimer",
+   "archives",
+   "comptable demande le Z"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC76",
+   "CAC48",
+   "CSE16",
+   "CAC65"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quy-ticket-z",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Qu’y a-t-il dans un ticket Z ?",
+  "r": [
+   "Le ticket Z résume la journée : les ventes et les avoirs par taux de TVA, les ventes sur la marge, les acomptes, les débours, la taxe de séjour, les dépôts, les factures aux professionnels, les encaissements par mode et le crédit d’avoir utilisé.",
+   "Il porte aussi les grands totaux depuis la première vente, jamais remis à zéro."
+  ],
+  "pas": [],
+  "mots": [
+   "contenu",
+   "détail",
+   "rapport de fin de journée",
+   "totaux",
+   "TVA du jour"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC49",
+   "CAC58",
+   "CAC62",
+   "CAC68",
+   "CAC75"
+  ],
+  "doute": "Le détail des rubriques vient de la fiche de clôture affichée à l’écran."
+ },
+ {
+  "id": "encore-vendre-apres-cloture-jour",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Je dois encore vendre après la clôture du jour : que faire ?",
+  "r": [
+   "Ce n’est plus possible jusqu’à minuit : la journée clôturée ne se rouvre pas. Ventes, factures, avoirs, remboursements et paiements en espèces reprennent après minuit.",
+   "Un paiement reçu hors de la caisse, autrement qu’en espèces, se note encore ; il comptera dans la clôture suivante."
+  ],
+  "pas": [],
+  "mots": [
+   "client tardif",
+   "rouvrir",
+   "journée fermée",
+   "après le Z",
+   "encore un client"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC45",
+   "CAC46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "servent-clotures-mois-lexercice",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "À quoi servent les clôtures du mois et de l’exercice ?",
+  "r": [
+   "Elles additionnent les clôtures des jours d’un mois ou d’un exercice (l’année comptable). PILIQI les produit seul, au lendemain de leur dernière journée : vous n’avez rien à faire. Elles sont signées, numérotées et ne changent jamais.",
+   "La clôture d’exercice donne une archive signée, gardée dix ans."
+  ],
+  "pas": [],
+  "mots": [
+   "mensuelle",
+   "annuelle",
+   "fin d’année",
+   "bilan",
+   "récapitulatif"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC64",
+   "CAC65",
+   "CAC66"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "annuler-refaire-cloture",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Puis-je annuler ou refaire une clôture ?",
+  "r": [
+   "Non. Une clôture est écrite une seule fois, numérotée ; elle ne se modifie ni ne se supprime, et la journée ne se rouvre pas.",
+   "Une erreur sur une vente se corrige par un avoir, qui comptera dans la clôture du jour où vous le faites."
+  ],
+  "pas": [],
+  "mots": [
+   "erreur de Z",
+   "corriger",
+   "supprimer",
+   "revenir en arrière",
+   "recommencer"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC76",
+   "CAC64",
+   "DOC16",
+   "CAC46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "verifier-quune-cloture-na-pas",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Comment vérifier qu’une clôture n’a pas changé ?",
+  "r": [
+   "Sur la fiche d’une clôture du mois ou de l’exercice, « Vérifier la signature » confirme qu’elle est intacte, avec la date du contrôle. Si une rupture est trouvée, PILIQI en recherche la cause : rien n’est à faire de votre côté."
+  ],
+  "pas": [
+   "Ouvrez « Clôtures de caisse ».",
+   "Choisissez « Mois » ou « Exercices », puis la clôture.",
+   "Touchez « Vérifier la signature »."
+  ],
+  "mots": [
+   "contrôle",
+   "falsification",
+   "intégrité",
+   "preuve",
+   "modifiée"
+  ],
+  "gestes": [
+   "Vérifier la signature"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC64"
+  ],
+  "doute": "L’écran ne montre ce bouton que sur les clôtures du mois et de l’exercice, pas sur le ticket Z."
+ },
+ {
+  "id": "pourquoi-vente-manque-elle-ticket",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Pourquoi une vente manque-t-elle au ticket Z d’hier ?",
+  "r": [
+   "Un ticket Z couvre une journée, de minuit à minuit, à l’heure de votre établissement : une vente faite après minuit est du lendemain. Un paiement enregistré après la clôture compte dans la clôture suivante.",
+   "Regardez aussi l’heure du ticket dans « Retrouver un ticket »."
+  ],
+  "pas": [],
+  "mots": [
+   "oubliée",
+   "total différent",
+   "écart",
+   "pas dans le Z",
+   "manquante"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC36",
+   "CAC58",
+   "CAC46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "page-caisse-securisee",
+  "partie": "etablissement/caisse-securisee",
+  "q": "À quoi sert la page « Caisse sécurisée » ?",
+  "r": [
+   "C’est le registre signé de votre établissement : tickets, factures, avoirs, paiements, clôtures et événements, chacun numéroté et chaîné au précédent. On y consulte et on n’y modifie rien.",
+   "Vous y trouvez aussi les archives et l’attestation. La page demande l’autorisation « Consulter, exporter »."
+  ],
+  "pas": [],
+  "mots": [
+   "registre",
+   "journal",
+   "inaltérable",
+   "traçabilité",
+   "preuve"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC17",
+   "CAC120"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "attestation-caisse",
+  "partie": "etablissement/caisse-securisee",
+  "q": "Qu’est-ce qui prouve ma caisse sécurisée ?",
+  "r": [
+   "L’attestation individuelle de l’éditeur, que la loi reconnaît comme preuve. Votre établissement reçoit la sienne, à son nom, d’elle-même. Vous la téléchargez en PDF pour la présenter en cas de contrôle.",
+   "Elle ne couvre que ce qui est enregistré dans PILIQI."
+  ],
+  "pas": [
+   "Ouvrez « Caisse sécurisée », puis « Attestation ».",
+   "Touchez « Télécharger l’attestation (PDF) »."
+  ],
+  "mots": [
+   "NF525",
+   "loi antifraude",
+   "conforme",
+   "contrôle",
+   "justificatif"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC114",
+   "CAC115",
+   "CAC116"
+  ],
+  "doute": "LOI64 : il n’est pas confirmé que l’attestation individuelle suffise encore après le 31/12/2026."
+ },
+ {
+  "id": "signer-volet-2-lattestation",
+  "partie": "etablissement/caisse-securisee",
+  "q": "Comment signer le volet 2 de l’attestation ?",
+  "r": [
+   "Le volet 2 se signe par le représentant légal de votre société ou son mandataire. Le propriétaire qui a validé la société avec le code du courrier recommandé signe dans PILIQI, avec son mot de passe. Sinon, on signe à la main et on dépose le document."
+  ],
+  "pas": [
+   "Ouvrez « Caisse sécurisée », puis « Attestation ».",
+   "Saisissez votre mot de passe et touchez « Signer le volet 2 ».",
+   "Ou signez à la main, puis déposez-le avec « Choisir un fichier »."
+  ],
+  "mots": [
+   "signature électronique",
+   "gérant",
+   "attestation incomplète",
+   "à signer",
+   "dirigeant"
+  ],
+  "gestes": [
+   "Signer le volet 2",
+   "Choisir un fichier"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC118"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "verifier-donnees-caisse-sont-intactes",
+  "partie": "etablissement/caisse-securisee",
+  "q": "Comment vérifier que mes données de caisse sont intactes ?",
+  "r": [
+   "Dans « Caisse sécurisée », « Vérifier l’intégrité » contrôle que la chaîne des enregistrements est intacte et donne la date du contrôle. En cas de rupture, PILIQI en recherche la cause : rien n’est à faire de votre côté."
+  ],
+  "pas": [
+   "Ouvrez « Caisse sécurisée ».",
+   "Touchez « Vérifier l’intégrité »."
+  ],
+  "mots": [
+   "contrôle",
+   "modification",
+   "falsification",
+   "chaîne",
+   "sécurité"
+  ],
+  "gestes": [
+   "Vérifier l’intégrité"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC120"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "larchive-caisse",
+  "partie": "etablissement/caisse-securisee",
+  "q": "À quoi sert l’archive de la caisse ?",
+  "r": [
+   "C’est la copie signée des données de la caisse, produite d’elle-même à la clôture d’un exercice (l’année comptable) et gardée dix ans. La première naît à la clôture de votre premier exercice.",
+   "Vous pouvez la télécharger et vérifier qu’elle est intacte."
+  ],
+  "pas": [
+   "Ouvrez « Caisse sécurisée », puis « Archives ».",
+   "Touchez « Télécharger », ou « Vérifier l’archive »."
+  ],
+  "mots": [
+   "sauvegarde",
+   "conservation",
+   "fin d’année",
+   "contrôle",
+   "fichier"
+  ],
+  "gestes": [
+   "Vérifier l’archive"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC66",
+   "CSE16",
+   "CAC67",
+   "CAC120"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "controle-fiscal",
+  "partie": "etablissement/caisse-securisee",
+  "q": "Que montrer en cas de contrôle ?",
+  "r": [
+   "Pour votre caisse, présentez l’attestation individuelle de l’éditeur et son volet 2 signé. Vos tickets Z sont dans « Clôtures de caisse », les archives dans « Caisse sécurisée ».",
+   "Pour le fichier des écritures (FEC), la copie de la comptabilité, demandez-le au propriétaire de la société."
+  ],
+  "pas": [
+   "Ouvrez « Caisse sécurisée », puis « Attestation ».",
+   "Téléchargez l’attestation et le volet 2 signé.",
+   "Ouvrez « Archives » pour les archives à présenter."
+  ],
+  "mots": [
+   "inspecteur des impôts",
+   "vérification",
+   "administration fiscale",
+   "preuve",
+   "justificatif de conformité"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC114",
+   "CAC115",
+   "CAC118",
+   "CAC76",
+   "CAC66",
+   "AFO23"
+  ],
+  "doute": "LOI64 : il n’est pas confirmé que l’attestation individuelle de l’éditeur suffise encore après le 31/12/2026 (un certificat d’organisme pourrait être exigé). La liste de ce qu’un contrôle demande n’est pas écrite dans les règles."
+ },
+ {
+  "id": "regle-on-reglages-caisse",
+  "partie": "etablissement/reglages-de-la-caisse",
+  "q": "Que règle-t-on dans « Réglages de la caisse » ?",
+  "r": [
+   "Les moyens de paiement acceptés, le format du ticket, le fond de caisse et la proposition de compter les espèces à la fermeture. Les changer demande d’être propriétaire, administrateur ou responsable autorisé à modifier les « Paramètres de l’établissement »."
+  ],
+  "pas": [
+   "Ouvrez « Réglages de la caisse ».",
+   "Faites vos changements.",
+   "Touchez « Enregistrer »."
+  ],
+  "mots": [
+   "paramètres",
+   "options",
+   "configurer",
+   "préférences",
+   "paiement"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC24",
+   "CAC26",
+   "CAC28",
+   "CAC104"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "retirer-mode-paiement-caisse",
+  "partie": "etablissement/reglages-de-la-caisse",
+  "q": "Comment retirer un mode de paiement de la caisse ?",
+  "r": [
+   "La carte, le chèque, le virement, les titres-restaurant et les chèques-vacances se retirent ; les espèces, jamais, car elles ont cours légal.",
+   "Affichez dans votre établissement les moyens de paiement que vous n’acceptez pas."
+  ],
+  "pas": [
+   "Ouvrez « Réglages de la caisse ».",
+   "Décochez le moyen de paiement.",
+   "Touchez « Enregistrer »."
+  ],
+  "mots": [
+   "refuser le chèque",
+   "désactiver",
+   "enlever",
+   "mode de règlement",
+   "ne plus accepter"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "choisir-format-tickets",
+  "partie": "etablissement/reglages-de-la-caisse",
+  "q": "Comment choisir le format de mes tickets ?",
+  "r": [
+   "Choisissez « Ticket de caisse (80 mm) », imprimé par votre navigateur sur une imprimante à tickets, ou « Page A4 ».",
+   "La version PDF en A4 reste le document archivé et envoyé par e-mail."
+  ],
+  "pas": [
+   "Ouvrez « Réglages de la caisse ».",
+   "Choisissez le format sous « Ticket imprimé ».",
+   "Touchez « Enregistrer »."
+  ],
+  "mots": [
+   "imprimante",
+   "rouleau",
+   "papier",
+   "thermique",
+   "taille du ticket"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC104"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "regler-remise-fidelite",
+  "partie": "etablissement/reglages-de-la-caisse",
+  "q": "Comment régler la remise de fidélité ?",
+  "r": [
+   "Le réglage n’est pas dans les réglages de la caisse : il se fait dans « Prix de vente ». Il faut un seuil en euros HT et un pourcentage, et l’autorisation « Barème des prix de vente ».",
+   "La caisse propose ensuite la remise au client identifié qui atteint le seuil."
+  ],
+  "pas": [
+   "Ouvrez « Prix de vente ».",
+   "Dans « Remise de fidélité », saisissez le seuil et le pourcentage.",
+   "Touchez « Enregistrer »."
+  ],
+  "mots": [
+   "client fidèle",
+   "récompense",
+   "pourcentage",
+   "seuil",
+   "promotion"
+  ],
+  "gestes": [
+   "Enregistrer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT83",
+   "PTV24"
+  ],
+  "doute": "Le nom exact de l’autorisation diffère entre la page « Prix de vente » et la page de l’équipe."
+ },
+ {
+  "id": "creer-fiche-dun-client",
+  "partie": "etablissement/clients",
+  "q": "Comment créer la fiche d’un client ?",
+  "r": [
+   "Ouvrez « Clients », puis « Nouveau client ». Il faut l’autorisation « Créer » des clients. Pendant une vente ou un document, vous pouvez aussi créer la fiche sur place, sans quitter l’écran."
+  ],
+  "pas": [
+   "Saisissez l’identité : nom et type de client.",
+   "Saisissez les coordonnées.",
+   "Complétez le paiement et les notes.",
+   "Touchez « Créer », ou « Créer & Ajouter un autre »."
+  ],
+  "mots": [
+   "ajouter un client",
+   "nouvelle fiche",
+   "enregistrer",
+   "contact",
+   "fichier"
+  ],
+  "gestes": [
+   "Créer",
+   "Créer & Ajouter un autre"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT26",
+   "CAT75"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quelles-informations-client-professionnel",
+  "partie": "etablissement/clients",
+  "q": "Quelles informations faut-il pour un client professionnel ?",
+  "r": [
+   "En France, un SIREN (9 chiffres) ou un SIRET (14 chiffres), et son adresse, dès la création. À l’étranger, un n° de TVA ou un autre identifiant. Une entité publique a besoin de son SIRET.",
+   "PILIQI vérifie le SIREN saisi et refuse celui de votre propre entreprise."
+  ],
+  "pas": [],
+  "mots": [
+   "entreprise cliente",
+   "numéro",
+   "statut",
+   "identifiant",
+   "fiche pro"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT18",
+   "CAT20",
+   "CAT21",
+   "CAT23"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-particulier-professionnel-quelle-difference",
+  "partie": "etablissement/clients",
+  "q": "Client particulier ou professionnel : quelle différence ?",
+  "r": [
+   "Pour un particulier, le nom, le téléphone et l’e-mail suffisent. Un professionnel a ses identifiants et son adresse, un délai de paiement de 60 jours au plus, et on lui doit une facture.",
+   "Les relances automatiques ne vont d’office qu’aux professionnels."
+  ],
+  "pas": [],
+  "mots": [
+   "type de client",
+   "B2B",
+   "B2C",
+   "personne",
+   "société"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT18",
+   "CAT25",
+   "CAT26",
+   "DOC128",
+   "CAT66"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "verifier-tva-dun-client-europeen",
+  "partie": "etablissement/clients",
+  "q": "Comment vérifier le n° de TVA d’un client européen ?",
+  "r": [
+   "La fiche interroge le service européen VIES et garde chaque vérification. Elle ne sert jamais de preuve pour une facture d’un autre jour. Un nom très différent donne un avertissement, sans bloquer. Il faut pouvoir modifier le client ou émettre une facture."
+  ],
+  "pas": [
+   "Ouvrez la fiche du client, onglet « VIES ».",
+   "Touchez « Vérifier sur VIES », puis « Vérifier ».",
+   "Si le service est indisponible, touchez « Vérifier de nouveau »."
+  ],
+  "mots": [
+   "numéro intracommunautaire",
+   "Europe",
+   "client étranger",
+   "validité",
+   "contrôle"
+  ],
+  "gestes": [
+   "Vérifier",
+   "Vérifier de nouveau"
+  ],
+  "fonction": null,
+  "regles": [
+   "TER55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "importer-clients-depuis-fichier",
+  "partie": "etablissement/clients",
+  "q": "Comment importer mes clients depuis un fichier ?",
+  "r": [
+   "Avec l’autorisation « Créer » des clients, vous importez un fichier CSV (un tableau enregistré en texte) au modèle de PILIQI, de 5 Mo et 20 000 lignes au plus. Rien n’est créé avant votre validation ; les lignes en erreur sont écartées avec leur raison.",
+   "Un fichier venu d’une autre entreprise demande d’informer ces clients dans le mois."
+  ],
+  "pas": [
+   "Dans « Clients », touchez « Importer des clients ».",
+   "Indiquez d’où vient le fichier et suivez le modèle.",
+   "Touchez « Choisir un fichier » et vérifiez l’aperçu.",
+   "Touchez « Importer »."
+  ],
+  "mots": [
+   "ancien logiciel",
+   "tableur",
+   "Excel",
+   "reprendre",
+   "liste de clients"
+  ],
+  "gestes": [
+   "Choisir un fichier",
+   "Importer 3 fiches"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT76",
+   "CAT78",
+   "CAT79",
+   "EAF92"
+  ],
+  "doute": "La fenêtre d’import affiche une limite de 1 000 lignes, la règle 20 000."
+ },
+ {
+  "id": "modifier-archiver-fiche-dun-client",
+  "partie": "etablissement/clients",
+  "q": "Comment modifier ou archiver la fiche d’un client ?",
+  "r": [
+   "Ouvrez la fiche dans « Clients ». Modifier demande l’autorisation « Modifier » des clients, archiver et restaurer celle « Archiver et restaurer ».",
+   "Un client archivé n’est plus proposé, mais reste sur ses anciens documents."
+  ],
+  "pas": [
+   "Touchez « Modifier », corrigez, puis « Sauvegarder les modifications ».",
+   "Ou touchez « Archiver ».",
+   "Pour le reprendre, touchez « Restaurer »."
+  ],
+  "mots": [
+   "changer",
+   "corriger",
+   "cacher",
+   "mettre de côté",
+   "mise à jour"
+  ],
+  "gestes": [
+   "Sauvegarder les modifications",
+   "Archiver",
+   "Restaurer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT28",
+   "CAT31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "supprimer-client",
+  "partie": "etablissement/clients",
+  "q": "Puis-je supprimer un client ?",
+  "r": [
+   "Non, une fiche ne se supprime jamais. Vous pouvez l’archiver : elle n’est plus proposée mais reste lisible. Un particulier qui demande l’effacement s’anonymise : son nom et ses coordonnées s’effacent, ses documents restent."
+  ],
+  "pas": [],
+  "mots": [
+   "effacer",
+   "enlever",
+   "retirer",
+   "nettoyer la liste",
+   "bouton supprimer"
+  ],
+  "gestes": [
+   "Archiver"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT31",
+   "CAT33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "jai-deux-fiches-meme-client",
+  "partie": "etablissement/clients",
+  "q": "J’ai deux fiches pour le même client : que faire ?",
+  "r": [
+   "Deux fiches ne se fusionnent pas. Archivez le doublon en désignant la fiche à garder : il garde ses documents, et la fiche gardée affiche « Doublon archivé » avec un lien vers lui."
+  ],
+  "pas": [
+   "Ouvrez la fiche en double.",
+   "Touchez « Archiver » et désignez la fiche à garder.",
+   "Confirmez."
+  ],
+  "mots": [
+   "doublon",
+   "fusionner",
+   "en double",
+   "regrouper",
+   "deux comptes"
+  ],
+  "gestes": [
+   "Archiver"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "jai-change-ladresse-dun-client",
+  "partie": "etablissement/clients",
+  "q": "J’ai changé l’adresse d’un client : ses anciennes factures changent-elles ?",
+  "r": [
+   "Non : les documents déjà émis ne changent jamais, ils gardent l’ancienne adresse. La nouvelle sert aux documents suivants. Si une adresse était fausse sur une facture, corrigez la fiche, puis faites un avoir et une nouvelle facture."
+  ],
+  "pas": [
+   "Ouvrez la fiche du client.",
+   "Touchez « Modifier » et changez l’adresse.",
+   "Touchez « Sauvegarder les modifications »."
+  ],
+  "mots": [
+   "déménagement",
+   "mauvaise adresse",
+   "facture fausse",
+   "mise à jour",
+   "coordonnées"
+  ],
+  "gestes": [
+   "Sauvegarder les modifications"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE29",
+   "DOC16",
+   "DOC59"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "donner-delai-paiement-client",
+  "partie": "etablissement/clients",
+  "q": "Comment donner un délai de paiement à un client ?",
+  "r": [
+   "Sur sa fiche, dans « Paiement et notes », saisissez « Délai de paiement (jours) » : de 0 à 60 jours pour un professionnel, 45 au plus en fin de mois, et de 0 à 365 pour un particulier. Vide, le délai par défaut de l’établissement s’applique. Cliquez ensuite sur « Sauvegarder les modifications »."
+  ],
+  "pas": [],
+  "mots": [
+   "échéance",
+   "payer plus tard",
+   "crédit",
+   "fin de mois",
+   "à 30 jours"
+  ],
+  "gestes": [
+   "Sauvegarder les modifications"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "noter-lengagement-dun-client-professionnel",
+  "partie": "etablissement/clients",
+  "q": "Comment noter l’engagement d’un client professionnel ?",
+  "r": [
+   "C’est propre aux établissements de Saint-Martin : la fiche d’un professionnel garde son numéro d’identification TGCA et son engagement de comptabiliser en stock les biens qu’il achète.",
+   "Un engagement noté par erreur s’annule, avec un motif ; l’annulation reste tracée."
+  ],
+  "pas": [
+   "Ouvrez la fiche, puis « TGCA et engagement stock ».",
+   "Saisissez le numéro et touchez « Enregistrer le n° ».",
+   "Touchez « Noter un engagement ».",
+   "En cas d’erreur, touchez « Annuler l’engagement »."
+  ],
+  "mots": [
+   "Saint-Martin",
+   "taxe locale",
+   "exonération",
+   "achat pour revente",
+   "attestation"
+  ],
+  "gestes": [
+   "Enregistrer le n°",
+   "Noter un engagement",
+   "Annuler l’engagement"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT30",
+   "TER24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-veut-copie-donnees",
+  "partie": "etablissement/clients",
+  "q": "Un client veut la copie de ses données : comment faire ?",
+  "r": [
+   "La fiche permet au propriétaire et aux responsables de télécharger la fiche et les documents du client, en PDF et en CSV (tableau) dans un dossier compressé. Vous l’envoyez vous-même.",
+   "Notez aussi la demande : vous avez un mois pour répondre."
+  ],
+  "pas": [
+   "Ouvrez la fiche du client, puis « Noter une demande ».",
+   "Choisissez la nature, puis touchez « Noter la demande ».",
+   "Ouvrez « Données personnelles », puis « Exporter ses données »."
+  ],
+  "mots": [
+   "RGPD",
+   "accès",
+   "portabilité",
+   "CNIL",
+   "téléchargement"
+  ],
+  "gestes": [
+   "Exporter ses données",
+   "Noter la demande"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAT27",
+   "DPE18",
+   "DPE21",
+   "DPE28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-efface",
+  "partie": "etablissement/clients",
+  "q": "Un client me demande d’effacer ses données : que faire ?",
+  "r": [
+   "Vous avez un mois pour répondre, et la réponse, c’est vous qui l’envoyez. Seuls le propriétaire ou un responsable traitent la demande. Une facture due, un devis sans réponse ou un brouillon retardent l’effacement.",
+   "Ses documents émis restent. Seule la fiche d’un particulier ou d’un entrepreneur individuel s’anonymise."
+  ],
+  "pas": [
+   "Sur sa fiche, touchez « Noter une demande » (Effacement), puis « Noter la demande ».",
+   "Ouvrez « Données personnelles ».",
+   "Touchez « Anonymiser la fiche » : cela ne se défait pas."
+  ],
+  "mots": [
+   "RGPD",
+   "droit à l’oubli",
+   "suppression",
+   "vie privée",
+   "CNIL",
+   "supprimer un client"
+  ],
+  "gestes": [
+   "Noter la demande",
+   "Anonymiser la fiche"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE18",
+   "DPE21",
+   "DPE24",
+   "DPE30",
+   "DPE31",
+   "CAT33",
+   "CAT34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-ne-veut-plus-etre",
+  "partie": "etablissement/clients",
+  "q": "Un client ne veut plus être relancé ni contacté : que faire ?",
+  "r": [
+   "Le propriétaire ou un responsable note sa demande sur sa fiche, avec la nature « Opposition ». Pendant l’examen, vous pouvez limiter la fiche : elle ne se choisit plus sur un document nouveau.",
+   "L’opposition d’un particulier se traite en anonymisant sa fiche : c’est définitif, et refusé tant qu’il a une facture due, un devis sans réponse ou un brouillon."
+  ],
+  "pas": [
+   "Ouvrez la fiche, puis « Noter une demande ».",
+   "Choisissez « Opposition », puis « Noter la demande ».",
+   "Si besoin, touchez « Limiter l’utilisation » ; « Lever la limitation » la rétablit.",
+   "Ouvrez « Données personnelles », puis « Anonymiser la fiche »."
+  ],
+  "mots": [
+   "désinscription",
+   "plus de relances",
+   "spam",
+   "RGPD",
+   "stop"
+  ],
+  "gestes": [
+   "Noter la demande",
+   "Limiter l’utilisation",
+   "Lever la limitation",
+   "Anonymiser la fiche"
+  ],
+  "fonction": null,
+  "regles": [
+   "DPE18",
+   "DPE30",
+   "DPE32",
+   "CAT33",
+   "CAT34",
+   "DPE31"
+  ],
+  "doute": "Aucun réglage n’arrête les relances d’un seul client d’après les règles lues."
+ },
+ {
+  "id": "faire-devis",
+  "partie": "etablissement/devis",
+  "q": "Comment faire un devis ?",
+  "r": [
+   "Avec l’autorisation « Créer » des devis, vous préparez un brouillon dans « Devis », puis vous l’émettez une fois votre société validée et son régime de TVA choisi. Émis, il ne change plus. Pour l’envoyer par e-mail depuis PILIQI, il faut la fonction « Devis en ligne »."
+  ],
+  "pas": [
+   "Ouvrez « Devis », puis « Nouveau devis ».",
+   "Choisissez le client et ajoutez vos produits ou services, avec la date prévue ou le délai après l’acceptation.",
+   "Cliquez sur « Créer » pour garder le brouillon, ou « Créer & Ajouter un autre ».",
+   "Cliquez sur « Émettre » pour le numéroter et le remettre à votre client."
+  ],
+  "mots": [
+   "chiffrage",
+   "estimation",
+   "proposition de prix",
+   "offre commerciale"
+  ],
+  "gestes": [
+   "Créer",
+   "Créer & Ajouter un autre",
+   "Émettre"
+  ],
+  "fonction": null,
+  "regles": [
+   "DVS20",
+   "DVS27",
+   "DVS29",
+   "AFO21",
+   "DVS73",
+   "INS51",
+   "DVS22",
+   "DVS33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "devis-accepte",
+  "partie": "etablissement/devis",
+  "q": "Comment mon client accepte-t-il un devis en ligne ?",
+  "r": [
+   "Avec la fonction « Devis en ligne », votre client répond depuis un lien reçu par e-mail. Il peut aussi refuser, et vous êtes prévenu. Sans cette fonction, vous notez son accord sur le devis."
+  ],
+  "pas": [
+   "Ouvrez le devis, touchez « Envoyer par e-mail », puis « Envoyer ».",
+   "Votre client ouvre le lien et lit le devis.",
+   "Il tape son nom, coche « Bon pour accord » et choisit « Vérifier ma réponse ».",
+   "Il confirme son acceptation."
+  ],
+  "mots": [
+   "signature",
+   "signer à distance",
+   "valider un devis"
+  ],
+  "gestes": [
+   "Envoyer"
+  ],
+  "fonction": "Devis en ligne",
+  "regles": [
+   "DVS38",
+   "DVS40",
+   "DVS41",
+   "DVS53",
+   "DVS73",
+   "AFO21"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "sans-devis-en-ligne",
+  "partie": "etablissement/devis",
+  "q": "Et si je n’ai pas « Devis en ligne » ?",
+  "r": [
+   "Vous faites quand même vos devis : « Émettre » les numérote, vous les imprimez ou les remettez en main propre. Vous notez ensuite l’accord ou le refus du client, puis transformez le devis accepté en facture."
+  ],
+  "pas": [],
+  "mots": [
+   "imprimer",
+   "papier",
+   "signature",
+   "accord"
+  ],
+  "gestes": [
+   "Émettre"
+  ],
+  "fonction": null,
+  "regles": [
+   "DVS73",
+   "AFO21",
+   "DVS27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "noter-client-accepte-refuse-devis",
+  "partie": "etablissement/devis",
+  "q": "Comment noter que mon client a accepté ou refusé un devis ?",
+  "r": [
+   "Sur un devis émis, notez la réponse : sa forme, sa date et le signataire pour un accord. Il faut l’autorisation « Envoyer » des devis. Une acceptation après la fin de la validité est refusée.",
+   "Pour un particulier, au-delà de 1 500 €, un accord oral avertit : gardez un écrit."
+  ],
+  "pas": [
+   "Ouvrez le devis dans « Devis ».",
+   "Touchez « Noter l’acceptation » ou « Noter le refus ».",
+   "Saisissez la date et les informations demandées.",
+   "Confirmez."
+  ],
+  "mots": [
+   "accord oral",
+   "bon pour accord",
+   "signé sur place",
+   "réponse",
+   "papier"
+  ],
+  "gestes": [
+   "Noter l’acceptation",
+   "Noter le refus"
+  ],
+  "fonction": null,
+  "regles": [
+   "DVS53",
+   "DVS54",
+   "DVS55"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "devis-en-facture",
+  "partie": "etablissement/devis",
+  "q": "Comment transformer un devis en facture ?",
+  "r": [
+   "Un devis accepté devient une facture en un geste, avec ses lignes et ses prix, une seule fois. Il vous faut « Créer un ticket ou une facture » et « Émettre ». Pour un chantier, vous facturez par situations, selon l’avancement des travaux."
+  ],
+  "pas": [
+   "Ouvrez le devis dans « Devis ».",
+   "Si son acceptation n’est pas encore enregistrée, choisissez « Noter l’acceptation ».",
+   "Cliquez sur « Transformer en facture ».",
+   "Relisez la facture, puis « Émettre »."
+  ],
+  "mots": [
+   "convertir",
+   "conversion",
+   "devis signé",
+   "bon pour accord"
+  ],
+  "gestes": [
+   "Transformer en facture"
+  ],
+  "fonction": null,
+  "regles": [
+   "DVS53",
+   "DVS70",
+   "DVS71",
+   "DOC25",
+   "HCL72",
+   "CEQ38"
+  ],
+  "doute": "Les règles ne disent pas en toutes lettres que « Transformer en facture » crée un brouillon : c’est déduit des tables écrites (aucune série de numéros)."
+ },
+ {
+  "id": "demander-acompte",
+  "partie": "etablissement/devis",
+  "q": "Comment demander un acompte ?",
+  "r": [
+   "PILIQI enregistre l’acompte reçu sur un devis émis ou accepté, puis la facture finale le déduit. Un professionnel reçoit une facture d’acompte, un particulier un reçu. Un devis ne se paie pas en ligne. Signé chez un particulier, il ne reçoit aucun paiement pendant sept jours, sauf intervention urgente."
+  ],
+  "pas": [
+   "Faites et émettez le devis.",
+   "Une fois l’argent reçu, ouvrez « Paiements », puis « Encaisser un acompte ».",
+   "Indiquez le devis, le montant et le mode de paiement.",
+   "Validez avec « Encaisser l’acompte »."
+  ],
+  "mots": [
+   "arrhes",
+   "avance",
+   "provision",
+   "versement à la commande"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PAI37",
+   "PAI42",
+   "PAI48",
+   "DOC110",
+   "DOC114",
+   "PAI47",
+   "DVS68"
+  ],
+  "doute": "Un écran du devis dit que l’acompte ne s’enregistre pas encore dans PILIQI ; les règles disent le contraire."
+ },
+ {
+  "id": "modifier-devis-deja-envoye",
+  "partie": "etablissement/devis",
+  "q": "Comment modifier un devis déjà envoyé ?",
+  "r": [
+   "Un devis émis ne se modifie plus. « Nouvelle version » prépare un brouillon qui reçoit un nouveau numéro à son émission et indique qu’il remplace l’ancien. Tant que la validité court, une confirmation vous rappelle que le retirer engage votre responsabilité."
+  ],
+  "pas": [
+   "Ouvrez le devis envoyé ou accepté.",
+   "Touchez « Nouvelle version ».",
+   "Corrigez le brouillon, puis envoyez-le ou émettez-le."
+  ],
+  "mots": [
+   "changer un devis",
+   "erreur",
+   "mauvais prix",
+   "refaire",
+   "corriger"
+  ],
+  "gestes": [
+   "Nouvelle version"
+  ],
+  "fonction": null,
+  "regles": [
+   "DVS22",
+   "DVS30",
+   "DVS27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "combien-temps-devis-valable",
+  "partie": "etablissement/devis",
+  "q": "Combien de temps un devis est-il valable ?",
+  "r": [
+   "La validité se propose d’après les réglages « Factures et devis » : 30 jours au départ, et vous la changez sur chaque devis. Passée cette date, le devis expire tout seul et ne s’envoie plus.",
+   "Pour un particulier, indiquez aussi quand la prestation sera faite."
+  ],
+  "pas": [],
+  "mots": [
+   "durée",
+   "date limite",
+   "expiration",
+   "périmé",
+   "échéance"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DVS34",
+   "DVS21",
+   "DVS26",
+   "DVS33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "rappeler-devis-reste-sans-reponse",
+  "partie": "etablissement/devis",
+  "q": "Comment rappeler un devis resté sans réponse ?",
+  "r": [
+   "Avec la fonction « Devis en ligne », « Rappeler au client » renvoie le même lien, à partir du troisième jour après l’envoi et jusqu’à la fin de la validité, une fois par jour au plus. Vous pouvez modifier le message. Aucun rappel ne part tout seul."
+  ],
+  "pas": [
+   "Ouvrez le devis envoyé.",
+   "Touchez « Rappeler au client ».",
+   "Relisez le message, puis touchez « Rappeler »."
+  ],
+  "mots": [
+   "relance",
+   "sans nouvelles",
+   "pas de réponse",
+   "devis oublié",
+   "suivi"
+  ],
+  "gestes": [
+   "Rappeler"
+  ],
+  "fonction": "Devis en ligne",
+  "regles": [
+   "EAF28",
+   "AFO21"
+  ],
+  "doute": "Un écran donne une date de rappel qui diffère d’un jour de la règle."
+ },
+ {
+  "id": "client-retracte",
+  "partie": "etablissement/devis",
+  "q": "Mon client se rétracte : que faire ?",
+  "r": [
+   "S’il s’est rétracté par courrier ou e-mail, notez-le sur le devis accepté : il devient « Rétracté » et ne se transforme plus. Si une facture existe, « À faire » demande son avoir ; le remboursement se fait dans les quatorze jours.",
+   "Un particulier qui a accepté en ligne peut aussi se rétracter depuis son lien."
+  ],
+  "pas": [
+   "Ouvrez le devis accepté.",
+   "Touchez « Noter une rétractation ».",
+   "Saisissez la date de réception et joignez la pièce.",
+   "Touchez « Noter la rétractation »."
+  ],
+  "mots": [
+   "changement d’avis",
+   "annulation",
+   "délai de 14 jours",
+   "consommateur",
+   "renoncer"
+  ],
+  "gestes": [
+   "Noter la rétractation"
+  ],
+  "fonction": null,
+  "regles": [
+   "DVS56",
+   "DVS31",
+   "DVS45",
+   "DVS46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "copier-devis-autre-client",
+  "partie": "etablissement/devis",
+  "q": "Comment copier un devis pour un autre client ?",
+  "r": [
+   "« Dupliquer » crée un nouveau brouillon avec les mêmes lignes et quantités, aux prix d’aujourd’hui ; vous choisissez le client. Cela marche sur tout devis, même refusé ou expiré."
+  ],
+  "pas": [
+   "Ouvrez le devis à reprendre.",
+   "Touchez « Dupliquer ».",
+   "Choisissez le client et vérifiez les lignes."
+  ],
+  "mots": [
+   "copie",
+   "modèle de devis",
+   "réutiliser",
+   "même chantier",
+   "recommencer"
+  ],
+  "gestes": [
+   "Dupliquer"
+  ],
+  "fonction": null,
+  "regles": [
+   "DVS25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "retirer-lien-dun-devis",
+  "partie": "etablissement/devis",
+  "q": "Comment retirer le lien d’un devis ?",
+  "r": [
+   "« Retirer le lien de réponse » coupe le lien du client. Si la validité court encore, une confirmation vous prévient : le retirer avant engage votre responsabilité. Le client qui l’ouvre lit que le devis a été retiré."
+  ],
+  "pas": [
+   "Ouvrez le devis envoyé.",
+   "Touchez « Retirer le lien de réponse ».",
+   "Ajoutez un motif si vous le voulez, puis confirmez."
+  ],
+  "mots": [
+   "désactiver le lien",
+   "annuler l’offre",
+   "bloquer",
+   "reprendre un devis",
+   "lien envoyé par erreur"
+  ],
+  "gestes": [
+   "Retirer le lien de réponse"
+  ],
+  "fonction": "Devis en ligne",
+  "regles": [
+   "DVS30",
+   "DVS73"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "voit-client-quand-ouvre-lien",
+  "partie": "etablissement/devis",
+  "q": "Que voit mon client quand il ouvre le lien du devis ?",
+  "r": [
+   "Avec la fonction « Devis en ligne », il lit le devis en entier et le télécharge en PDF. Il l’accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse. Il confirme en deux temps, et répond une seule fois.",
+   "PILIQI ne mesure pas s’il a ouvert l’e-mail."
+  ],
+  "pas": [],
+  "mots": [
+   "page du client",
+   "signature en ligne",
+   "réponse",
+   "ouverture",
+   "lu"
+  ],
+  "gestes": [],
+  "fonction": "Devis en ligne",
+  "regles": [
+   "DVS38",
+   "DVS39",
+   "DVS40",
+   "DVS41",
+   "EAF27"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "pourquoi-devis-na-pas-numero",
+  "partie": "etablissement/devis",
+  "q": "Pourquoi mon devis n’a-t-il pas de numéro ?",
+  "r": [
+   "C’est un brouillon. Le numéro « DEV » et la date d’émission sont donnés à sa première émission : quand vous l’envoyez par e-mail ou touchez « Émettre ».",
+   "L’émission est refusée tant que la société n’est pas validée ou que son régime de TVA reste à choisir."
+  ],
+  "pas": [],
+  "mots": [
+   "référence",
+   "brouillon",
+   "non numéroté",
+   "DEV",
+   "vide"
+  ],
+  "gestes": [
+   "Émettre"
+  ],
+  "fonction": null,
+  "regles": [
+   "DVS27",
+   "DVS29"
+  ],
+  "doute": ""
+ }
+]

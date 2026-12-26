@@ -1,0 +1,70 @@
+Fiche d'une adresse désactivée par une réponse 410
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.8 · une adresse qui répond 410 : « Réactiver » se refuse tant que la cause demeure.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · fiche d'une adresse : domaine, adresse complète, portée, événements, créée par et le, état avec son motif, dernier envoi réussi (api-et-webhooks.md l. 45 ; api-et-webhooks.md l. 51).
+Ajout · journal « Envois » (30 jours) : événement, objet (type et uuid), instant, état « Réussi », « Nouvel essai à HH:MM (essai [n] sur 7) » ou « Abandonné », code de réponse, durée ; jamais la réponse reçue (api-et-webhooks.md l. 50 ; api-et-webhooks.md l. 53).
+Ajout · gestes « Essayer », « Modifier » (événements et description ; l'adresse elle-même ne change pas), « Changer le secret » (api-et-webhooks.md l. 52 ; api-et-webhooks.md l. 49).
+Ajout · « Réactiver » grisé : il se refuse tant que la cause d'une désactivation d'office demeure (api-et-webhooks.md l. 52).
+D5 · adresse en https:// seulement, aucune adresse interne, signature et secret montré une seule fois (api-et-webhooks.md l. 48 ; api-et-webhooks.md l. 49 ; api-et-webhooks.md l. 50).
+Données fixes · le texte « Cette adresse répond 410 : elle ne veut plus recevoir d'envois. » est écrit par Claude, à relire ; la règle ne donne pas de texte.
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+stock.example
+Adresse de webhook · SAS Mobile Express
+Retour à la liste
+stock.example
+Désactivée
+Adresse https://stock.example/piliqi
+Portée Vincennes · Château
+Créée par L. Fontaine le 18/09/2027
+Dernier envoi réussi 24/11/2027 à 16:20
+Description Outil de stock
+Événements
+Facture d'achat validée
+Désactivée le 27/11/2027, réponse 410
+Essayer Modifier Changer le secret Réactiver
+Cette adresse répond 410 : elle ne veut plus recevoir d'envois. « Réactiver » se refuse tant que la cause demeure.
+Envois
+Tous
+Réussis
+En attente
+Abandonnés
+Instant
+Événement
+Objet
+État
+Réponse
+Durée
+26/11/2027 08:40
+Facture d'achat validée
+facture d'achat · 5b19d7a2…
+Abandonné
+410
+10 s
+24/11/2027 16:20
+Facture d'achat validée
+facture d'achat · e630c4f8…
+Réussi
+200
+402 ms
+Les 30 derniers jours : jamais la réponse reçue. Le corps envoyé se lit sur un clic.

@@ -1,0 +1,57 @@
+Justificatifs · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · N16.1 · page « Justificatifs » de l'expert-comptable déclaré : la liste en lecture, par mois, des dépôts de la société que l'expert-comptable déclaré lit, ceux d'une demande et, sous le partage des justificatifs déposés, ceux faits hors d'une demande, avec leur état, nouveau ou utilisé ; un dépôt retiré quitte la liste (cabinet-hors-des-etablissements.md l. 38, QW15-5 ; echanges-cabinet-client.md l. 28 ; isolation-cabinets.md l. 28).
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · chaque fichier se télécharge en pièce jointe, jamais affiché dans une page de PILIQI ; les gestes sur un dépôt se font depuis la page des pièces (cabinet-hors-des-etablissements.md l. 38 ; emails-audit-fichiers.md l. 104 ; comptabilite.md l. 23).
+Retiré · les filtres d'état, la carte des pièces du mois et la pièce sélectionnée : ils appartiennent à la page des pièces.
+Données fixes · quatre dépôts de novembre 2027 de J. Masson, propriétaire de SARL Troc Multimédia ; les noms des fichiers sont inventés, ceux d'Énergie Nantes et d'Assurance Atlantique repris de la page des pièces.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Justificatifs
+Troc Multimédia · les dépôts de la société que vous lisez, mois par mois ; leurs gestes se font depuis « Pièces »
+Exercice
+Exercice 2027
+Exercice 2026
+Mois
+novembre 2027
+octobre 2027
+Dépôts de novembre 2027
+Fichier
+Dépôt
+État
+Télécharger
+loyer-novembre-2027.pdf
+Hors d'une demande · déposé par J. Masson le 02/11/2027
+Utilisé
+Télécharger
+energie-nantes-EN-1127.pdf
+Hors d'une demande · déposé par J. Masson le 03/11/2027
+Nouveau
+Télécharger
+releve-banque-octobre-2027.pdf
+Demande de documents du 05/11/2027 · déposé par J. Masson le 08/11/2027
+Utilisé
+Télécharger
+assurance-atlantique-AT-4410.pdf
+Hors d'une demande · déposé par J. Masson le 27/11/2027
+Nouveau
+Télécharger
+Lecture seule : chaque fichier se télécharge en pièce jointe. Pour comptabiliser un dépôt, le joindre ou le classer, ouvrez « Pièces ».

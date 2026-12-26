@@ -1,0 +1,2 @@
+ERREURS dans decisions.json :
+   regles[137] : clé « contenu|créer ma démonstration|demcree » inconnue de l'inventaire

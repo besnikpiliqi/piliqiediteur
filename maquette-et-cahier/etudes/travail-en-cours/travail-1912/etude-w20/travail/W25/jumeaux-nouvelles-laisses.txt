@@ -1,0 +1,19 @@
+03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare #12 « Factures reçues »
+03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare #13 « Paie »
+03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare #14 « Juridique »
+10:N10.9-fenetre-changer-le-nom-apres #6 « Mes notes de frais »
+14:N14.2-tva-ca3-notee-vue-expert-comptable-declare #12 « Factures reçues »
+14:N14.2-tva-ca3-notee-vue-expert-comptable-declare #13 « Paie »
+14:N14.2-tva-ca3-notee-vue-expert-comptable-declare #14 « Juridique »
+14:R14.2-fenetre-ajouter-une-charge-assistante-apres #185 « Modifier »
+14:R14.2-fenetre-ajouter-une-charge-sans-signataire-apres #190 « Modifier »
+14:R14.2-fenetre-supprimer-une-charge-apres #148 « · »
+2:X1-inscription-close-menu-du-compte #1 « 1 »
+2:X1-inscription-close-menu-du-compte #5 « Télécharger mes données »
+25:N25.11-cadre-rouge-charges #129 « Déc. »
+26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses #1 « Rechercher Ctrl K »
+26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses #26 « Nouveau devis »
+26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses #29 « Les caisses »
+26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses #35 « Voir »
+26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses #36 « Voir »
+26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses #37 « Voir »

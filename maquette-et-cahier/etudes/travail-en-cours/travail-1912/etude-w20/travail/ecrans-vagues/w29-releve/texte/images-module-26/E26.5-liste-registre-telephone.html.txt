@@ -1,0 +1,180 @@
+« Caisse sécurisée » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « Caisse sécurisée » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Caisse sécurisée » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Chaîne, Séquence, Type ou code, Horodatage, Opérateur, Document, Signature, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau (aucune colonne de cette liste ne se trie) (ecrans.md l. 36).
+Écran touché · Les 8 premières lignes sur 100 sont dessinées ; les suivantes ont la même forme.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · image « Tel qu'il est » : les 12 premières des 100 lignes du tableau, la page entière dépassant la hauteur permise d'une image.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Vérifier l'intégrité
+Exporter le journal (CSV)
+Chaîne
+Toutes
+Tickets
+Factures
+Avoirs
+Paiements
+Clôtures
+Événements
+Du [CHAMP ]
+Au [CHAMP ]
+Code de l'événement
+Tous
+AVOIR_EMIS
+CLOTURE_JOURNEE
+FACTURE_EMISE
+OUVERTURE_REGISTRE
+PAIEMENT
+TICKET_EMIS
+Paiements
+Séquence
+864
+Type ou code
+PAIEMENT
+Horodatage
+03/12/2027 à 09:07:35
+Opérateur
+R. Diallo
+Document
+TK-MTR-2027-008192
+Signature
+a4e78b67b3fd…
+Afficher
+Tickets
+Séquence
+860
+Type ou code
+TICKET_EMIS
+Horodatage
+03/12/2027 à 09:07:04
+Opérateur
+R. Diallo
+Document
+TK-MTR-2027-008192
+Signature
+5fb401fc1175…
+Afficher
+Paiements
+Séquence
+863
+Type ou code
+PAIEMENT
+Horodatage
+03/12/2027 à 09:03:35
+Opérateur
+H. Perrin
+Document
+TK-MTR-2027-008191
+Signature
+c84fb4e6469a…
+Afficher
+Tickets
+Séquence
+859
+Type ou code
+TICKET_EMIS
+Horodatage
+03/12/2027 à 09:03:04
+Opérateur
+H. Perrin
+Document
+TK-MTR-2027-008191
+Signature
+963b0f00d231…
+Afficher
+Clôtures
+Séquence
+54
+Type ou code
+CLOTURE_JOURNEE
+Horodatage
+03/12/2027 à 00:00:01
+Opérateur
+Automatique
+Document
+Z-MTR-2027-0258
+Signature
+d5f62badf3d6…
+Afficher
+Paiements
+Séquence
+862
+Type ou code
+PAIEMENT
+Horodatage
+02/12/2027 à 18:52:35
+Opérateur
+R. Diallo
+Document
+TK-MTR-2027-008190
+Signature
+d56d3ead0461…
+Afficher
+Tickets
+Séquence
+858
+Type ou code
+TICKET_EMIS
+Horodatage
+02/12/2027 à 18:52:04
+Opérateur
+R. Diallo
+Document
+TK-MTR-2027-008190
+Signature
+fe4bf7ec8519…
+Afficher
+Paiements
+Séquence
+861
+Type ou code
+PAIEMENT
+Horodatage
+02/12/2027 à 18:26:35
+Opérateur
+R. Diallo
+Document
+TK-MTR-2027-008189
+Signature
+cf0ec196b333…
+Afficher
+Affichage de 1 à 100 sur 100 résultats
+Les 100 plus récents sur 1792 : affinez par la chaîne, la période ou le code.

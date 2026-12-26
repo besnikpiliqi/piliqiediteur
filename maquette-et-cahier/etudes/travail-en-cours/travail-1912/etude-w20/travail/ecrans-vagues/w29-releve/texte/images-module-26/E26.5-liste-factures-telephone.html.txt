@@ -1,0 +1,210 @@
+« Factures » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « Factures » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Factures » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Numéro, Client, Statut, TTC, Reste dû, Échéance, Créée par, À faire, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau : Numéro, Client, Statut, TTC, Reste dû, Échéance, Créée par (ecrans.md l. 36).
+Écran touché · Les 8 premières lignes sur 25 sont dessinées ; les suivantes ont la même forme.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Nouvelle facture N
+Ventes 872 12 factures · 860 tickets
+À émettre 2 2 brouillons pas encore émis
+À encaisser 7 727,32 € 7 factures ouvertes
+En retard 1 353,20 € 1 facture échue
+Tout 872
+Factures 12
+Tickets 860
+Statut
+Toutes
+Brouillon
+Émise
+Envoyée
+Partiellement payée
+Payée
+En retard
+À encaisser
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Vendeur
+Tous
+H. Perrin
+R. Diallo
+[CHAMP ] /
+Colonnes
+Trier par
+Numéro ↕
+Client ↕
+Statut ↕
+TTC ↕
+Reste dû ↕
+Échéance ↕
+Créée par ↕
+Brouillon
+Facture
+Client
+SAS Nettoyage Pro Est
+Statut
+Brouillon
+TTC
+45,70 €
+Reste dû
+—
+Échéance
+—
+Créée par
+R. Diallo
+À faire
+À émettre
+Brouillon
+Facture
+Client
+Place de marché en ligne
+Statut
+Brouillon
+TTC
+507,80 €
+Reste dû
+—
+Échéance
+—
+Créée par
+H. Perrin
+À faire
+À émettre
+TK-MTR-2027-008192
+Ticket 03/12/2027 à 09:07
+Client
+Client comptoir
+Statut
+Payée
+TTC
+39,80 €
+Reste dû
+0,00 €
+Échéance
+—
+Créée par
+R. Diallo
+TK-MTR-2027-008191
+Ticket 03/12/2027 à 09:03
+Client
+Client comptoir
+Statut
+Payée
+TTC
+19,90 €
+Reste dû
+0,00 €
+Échéance
+—
+Créée par
+H. Perrin
+TK-MTR-2027-008190
+Ticket 02/12/2027 à 18:52
+Client
+Client comptoir
+Statut
+Payée
+TTC
+268,00 €
+Reste dû
+0,00 €
+Échéance
+—
+Créée par
+R. Diallo
+TK-MTR-2027-008189
+Ticket 02/12/2027 à 18:26
+Client
+Client comptoir
+Statut
+Payée
+TTC
+5,00 €
+Reste dû
+0,00 €
+Échéance
+—
+Créée par
+R. Diallo
+TK-MTR-2027-008188
+Ticket 02/12/2027 à 17:54
+Client
+Client comptoir
+Statut
+Payée
+TTC
+39,80 €
+Reste dû
+0,00 €
+Échéance
+—
+Créée par
+H. Perrin
+TK-MTR-2027-008187
+Ticket 02/12/2027 à 17:29
+Client
+Client comptoir
+Statut
+Payée
+TTC
+19,90 €
+Reste dû
+0,00 €
+Échéance
+—
+Créée par
+R. Diallo
+Affichage de 1 à 25 sur 872 résultats Total TTC : 107 017,91 €
+1
+2
+…
+35
+Suivant
+Par page
+10
+25
+50
+100

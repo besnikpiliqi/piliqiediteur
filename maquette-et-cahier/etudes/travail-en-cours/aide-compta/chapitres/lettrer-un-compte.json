@@ -1,0 +1,46 @@
+{
+ "id": "lettrer-un-compte",
+ "titre": "Lettrer un compte",
+ "page": "Lettrage",
+ "partie": "societe/lettrage",
+ "moment": "mois",
+ "fonction": "Comptabilité",
+ "seul": "Vous vérifiez, vous lettrez et vous délettrez.",
+ "avec": "En « Tenue dans PILIQI », vous et lui. En « Tenue par mon expert-comptable », lui seul.",
+ "but": "Lettrer, c’est relier une facture à son paiement avec la même lettre. Ce qui reste sans lettre est ce qui n’est pas encore payé.",
+ "avant": ["La banque du mois, classée", "Le nom du client ou du fournisseur à vérifier"],
+ "etapes": [
+  "Dans « Lettrage », choisissez le compte, puis le client ou le fournisseur.",
+  "Cochez les lignes qui se répondent : la facture et ses paiements.",
+  "Vérifiez la somme en bas, puis « Lettrer ».",
+  "Erreur : cochez les lignes lettrées, puis « Délettrer »."
+ ],
+ "groupes": [
+  {"t": "Choisir quoi lettrer", "champs": [
+   {"c": "Compte", "q": "411 : clients, 401 : fournisseurs, 4191 : acomptes reçus, 4117 : retenues de garantie (part que le client garde un temps).", "o": "La liste affichée.", "e": "411 · Clients", "a": ""},
+   {"c": "Compte auxiliaire", "q": "Le client ou le fournisseur à vérifier, un à la fois.", "o": "Le nom ou son code.", "e": "OPEX · Opérateur Mobile Exemple", "a": ""},
+   {"c": "Choisir la ligne", "q": "Cochez une facture et ce qui la paie : paiements ou avoirs (notes qui annulent une somme).", "o": "Les « Lignes non lettrées ».", "e": "Facture 1 353,20 et virement 1 000,00", "a": "Ne reliez pas deux lignes seulement parce que les montants se ressemblent."}
+  ]},
+  {"t": "Lettrer ou défaire", "champs": [
+   {"c": "Somme", "libre": true, "q": "Le total des lignes cochées : 0,00 €, tout est payé. « D » : le client doit encore.", "o": "Sous les lignes.", "e": "353,20 € D", "a": "Une somme qui reste veut dire un paiement partiel."},
+   {"c": "Lettrer", "libre": true, "q": "Donne la même lettre aux lignes cochées. Un paiement partiel reçoit une lettre en minuscules.", "o": "Bouton sous les lignes.", "e": "Lettre EE", "a": "Deux factures seules ne se lettrent pas : il faut en face un paiement ou un avoir."},
+   {"c": "Proposer", "libre": true, "q": "PILIQI vous suggère des lignes qui vont ensemble. Rien n’est lettré sans vous.", "o": "Bouton sous les lignes.", "e": "Facture et virement du même montant", "a": "Relisez chaque proposition."},
+   {"c": "Délettrer", "libre": true, "q": "Retire la lettre d’un groupe de lignes. Les écritures ne changent pas.", "o": "Cochez les lignes lettrées, puis le bouton.", "e": "Lettre EE", "a": ""}
+  ]}
+ ],
+ "reperes": [
+  {"t": "Ce que PILIQI lettre seul", "tete": ["Opération", "Qui lettre"], "lignes": [
+   ["Une facture et son paiement noté dans PILIQI", "PILIQI"],
+   ["Un avoir déduit d’une facture, ou un crédit laissé au client puis utilisé", "PILIQI"],
+   ["Un autre rapprochement", "Vous : PILIQI propose"]
+  ]}
+ ],
+ "exemples": [
+  {"t": "Un client paie 1 000 € sur une facture de 1 353,20 €", "champs": [["Compte", "411 · Clients"], ["Compte auxiliaire", "OPEX · Opérateur Mobile Exemple"], ["Facture FAC-MTR-2027-000391", "1 353,20"], ["Virement reçu", "1 000,00"], ["Somme", "353,20 € D"]], "note": "Lettrage partiel : il reste 353,20 € à lettrer. D veut dire que le client vous doit encore."},
+  {"t": "Une facture de 157,51 € payée par chèque", "champs": [["Facture FAC-MTR-2027-000397", "157,51"], ["Paiement par chèque", "157,51"], ["Lettre", "EE"]], "note": "La somme vaut 0,00 € : la facture est soldée."}
+ ],
+ "hors": [],
+ "suite": ["Les lignes passent dans « Lignes lettrées », avec leur lettre.", "À la clôture, PILIQI montre les lignes de clients et de fournisseurs restées sans lettre.", "« Tout est lettré sur ce compte » : rien à faire."],
+ "regles": ["CCB43", "CCB44", "CCB46", "CPT19", "CPT17", "CCB34"],
+ "ecrans": ["758", "761"]
+}

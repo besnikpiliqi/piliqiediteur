@@ -1,0 +1,85 @@
+{
+ "partie": "editeur/journal-de-l-editeur",
+ "ecrans": [
+  {
+   "code": "N25.12",
+   "galerie": "Journal de l’éditeur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.12-journal-aucun-resultat.html",
+     "titre": "Journal de l’éditeur"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.12-journal-chaine-rompue.html",
+     "titre": "Journal de l’éditeur"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.12-journal-ligne.html",
+     "titre": "Acte du 02/12/2027 à 11:05"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.12-journal-ligne-connexion.html",
+     "titre": "Échec de connexion du 30/11/2027"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.12-journal-liste.html",
+     "titre": "Journal de l’éditeur"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal de l’éditeur",
+     "Acte du 02/12/2027 à 11:05",
+     "Acte",
+     "Justification et pièce",
+     "Ce qui a changé",
+     "Avant",
+     "Après",
+     "Chaîne",
+     "Ce que lit la société dans son journal d’audit",
+     "Échec de connexion du 30/11/2027",
+     "Échec de connexion"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Instant",
+       "Opérateur(s)",
+       "Action",
+       "Société",
+       "Résultat"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "03/12/2027 09:00",
+       "Opérateur B",
+       "Demande d’ouverture prise",
+       "SAS Mobile Express 3f6abaff…",
+       "Fait"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ActeInstant02/12/2027 11:05ActionSuspension levéeOpérateursOpérateur A (prépare), Opérateur B (approuve)SociétéSARL Atelier Morel · 3f6ad9ee",
+     "Justification et pièceLues ici, jamais envoyées à la société.JustificationLe motif a cessé : vérifié avec la société le 02/12/2027.PièceAucu",
+     "Ce qui a changéAvantSuspendue par l’éditeurAprèsNon suspendue",
+     "ChaîneEmpreinte de la ligne3f9a1c…e07bEmpreinte de la ligne précédenteb21d84…5a30VérificationVérifiée cette nuit à 03:10",
+     "Échec de connexionLes connexions, les échecs et les sessions sont les seules lignes qui gardent l’adresse IP, un an.Instant30/11/2027 22:31I"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.12-journal-aucun-resultat.html"
+    }
+   ]
+  }
+ ]
+}

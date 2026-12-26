@@ -1,0 +1,112 @@
+Liaison et partage · cabinet lié
+Annotation de maquette · ne se code pas
+Ajout · écran 099 « Liaison et partage » gardé tel qu'il est ; seules les parties entourées de tirets s'ajoutent.
+Ajout · « Ce que le cabinet peut faire » : « Tenir votre comptabilité dans PILIQI, et produire votre FEC. » (cabinets.md l. 15 et l. 45 ; comptabilite.md).
+Q13.1, recommandation appliquée (a) · Ajout · la télétransmission de la TVA passe par un partenaire EDI agréé, nommé ici, dans l'accord du client et sur la page de la CA3 : « Votre cabinet peut télétransmettre vos déclarations de TVA, après votre accord pour chacune, par [partenaire EDI]. Vous les retrouvez ensuite dans votre espace professionnel sur impots.gouv.fr. » Le partenaire est un fournisseur externe choisi par l'éditeur, que « Mon cabinet » nomme au client dès le lien (D2 ; inscription-et-verification.md l. 58 ; declaration-de-tva.md l. 29).
+D2 · Ajout · ce que le cabinet ne fait jamais : recevoir ou garder les identifiants de l'espace professionnel des impôts ; se connecter à votre place. Aucun champ ni écran ne reçoit ces identifiants (declaration-de-tva.md l. 31). Les deux lignes « Faire un paiement ou un virement » et « Modifier vos factures émises » restent.
+Ajout · le code de double authentification demandé à chaque changement d'un partage (connexion-et-securite.md : le propriétaire du client règle seul le lien, cabinets.md l. 83).
+Note · la ligne « Dossier n° 0427 · expert-comptable : Claire D. · chef de mission : Paul R. » est écrite dans le code : défaut F13.16, proposé à part ; « Partenaire EDI Exemple » est un nom d'exemple : le partenaire est choisi par l'éditeur (Q13.1).
+Retiré · rien : tout l'écran d'origine est gardé.
+Correction proposée · en-tête et menu de l'espace de la société selon les pages de référence : l'écran ne change pas, seuls son en-tête et son menu. Elle s'applique, sauf si vous dites non.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Correction proposée · Changé · le partage « Juridique » ne parle plus de registres ni de procès-verbaux, que PILIQI ne tient pas : il ouvre « Associés et dividendes » (« Associés et dividendes : associés, décisions déposées, distributions. ») (missions-du-cabinet.md l. 34 ; cabinets.md l. 39 ; cabinets.md l. 107). Elle s'applique, sauf si vous dites non.
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Liaison et partage
+Vous décidez de ce que le cabinet voit. Chaque changement s'applique immédiatement.
+Espace relié au Cabinet Exemple depuis le 11/01/2027
+Dossier n° 0427 · expert-comptable : Claire D. · chef de mission : Paul R.
+Ce que vous partagez
+[CASE cochee] Compte bancaire, en lecture seule
+Compte bancaire, en lecture seule
+Les opérations de votre compte professionnel, chaque jour. Aucun paiement possible.
+Partagé
+[CASE cochee] Justificatifs déposés
+Justificatifs déposés
+Les photos et PDF que vous déposez : tickets, factures papier, notes de frais.
+Partagé
+[CASE cochee] Factures électroniques
+Factures électroniques
+Vos factures reçues et émises par la plateforme agréée.
+Partagé
+[CASE cochee] Paie
+Paie
+Les variables du mois et les documents du personnel.
+Partagé
+[CASE cochee] Juridique
+Juridique
+Associés et dividendes : associés, décisions déposées, distributions.
+Partagé
+Code de votre application d'authentification [CHAMP ]
+Chaque changement d'un partage demande ce code, même sur un appareil de confiance.
+Ce que le cabinet peut faire
+Voir ce que vous partagez, et rien d'autre.
+Vous envoyer des demandes, des messages et des documents.
+Préparer vos déclarations : la TVA n'est déposée qu'après votre accord.
+Tenir votre comptabilité dans PILIQI, et produire votre FEC.
+Télétransmettre vos déclarations de TVA, après votre accord pour chacune, par Partenaire EDI Exemple. Vous les retrouvez ensuite dans votre espace professionnel sur impots.gouv.fr.
+Faire un paiement ou un virement.
+Modifier vos factures émises.
+Recevoir ou garder vos identifiants de l'espace professionnel des impôts.
+Se connecter à votre place.
+Historique
+Espace relié le 11/01/2027. Aucun changement depuis.

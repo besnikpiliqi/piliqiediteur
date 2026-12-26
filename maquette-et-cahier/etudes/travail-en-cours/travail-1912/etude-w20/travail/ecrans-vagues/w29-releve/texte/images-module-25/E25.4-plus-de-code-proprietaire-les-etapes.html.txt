@@ -1,0 +1,26 @@
+Plus de code : les étapes de la récupération
+Annotation de maquette · ne se code pas
+Ajout · Page « Vous n'avez plus de code », vue par C. Ferrand, propriétaire : les cinq étapes de la récupération, telles qu'elles se passent. Écran de la partie 2 (D6, de Claude).
+Ajout · les étapes numérotées : la demande, le courrier recommandé au représentant légal, le code saisi sur sa page, sept jours d'opposition des administrateurs, la fin par l'éditeur (administration-de-l-editeur.md l. 46).
+Ajout · le bouton « Écrire à l'éditeur », gardé tel quel, ouvre le formulaire de la demande (E25.5), qui part de « Aide et contact » (administration-de-l-editeur.md l. 46).
+Écran touché · D6, de la partie 2 de Claude : la phrase « Le code de ce courrier vous rendra l'accès… » est corrigée à part, en F25.1.
+F25.1 · le texte de D6 promettait l'accès au code ; il est corrigé dans F25.1.
+Données fixes · C. Ferrand, propriétaire de la SAS Maison Ferrand, est la personne de D6.
+P PILIQI
+Vous n'avez plus de code
+CF C. Ferrand
+Propriétaire · SAS Maison Ferrand
+Personne d'autre que vous ne peut redonner l'accès au compte du propriétaire.
+Demandez à l'éditeur la récupération de votre accès : il enverra un courrier recommandé au représentant légal de votre société, à l'adresse officielle de son siège. Le code de ce courrier vous rendra l'accès et remettra à zéro votre double authentification.
+1
+Vous faites la demande Avec un extrait Kbis de moins de trois mois et une pièce d'identité.
+2
+L'éditeur envoie un courrier recommandé Au représentant légal, au siège.
+3
+Le code du courrier se saisit sur sa page
+4
+Les administrateurs de la société sont prévenus Ils ont sept jours pour s'opposer.
+5
+L'éditeur termine, et vous écrit À votre nouvelle adresse.
+Écrire à l'éditeur Revenir au code de l'application Annuler la connexion
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

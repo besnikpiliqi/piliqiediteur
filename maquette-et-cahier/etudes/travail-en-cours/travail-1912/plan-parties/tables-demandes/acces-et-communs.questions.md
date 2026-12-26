@@ -1,0 +1,27 @@
+- notifications : la règle veut `id uuid` donné par Laravel (tables-de-la-base.md:58) ; le programme refuse une colonne `id` écrite dans une fiche. La table a donc l'`id` et l'`uuid` de toutes les autres, et le canal de PILIQI écrit l'uuid de Laravel dans `uuid`.
+- notifications : aucune règle ne dit quand une notification s'efface, et la liste fermée des effacements ne la nomme pas ; elle se garde jusqu'au départ de la société, sans aucun nom.
+- notifications : « des uuid seulement » (tables-de-la-base.md:58) est lu ainsi : une ligne ne s'y cite que par son uuid ; une clé `valeurs` porte les nombres et les dates du texte, sans lesquels « Un compte de plus : [n] comptes » ne s'afficherait pas (abonnements-formules.md:38).
+- actions_traitees_editeur : son niveau « Site (globale) » la laisse sans sécurité au niveau des lignes, et ce niveau ne prévoit que la lecture et l'ajout ; le niveau « Éditeur » conviendrait mieux.
+- demandes_inscription : même niveau « Site (globale) », sans sécurité au niveau des lignes, pour une adresse, une adresse IP et l'empreinte d'un mot de passe ; aucune société n'existe encore pour la filtrer.
+- actions_traitees et actions_traitees_societe : le jeton va dans la table de l'espace où le geste se fait (panneau d'un établissement, ou espace de la société, du cabinet et du comptable) ; l'auteur est vide pour un geste fait par un lien, sans compte (réponse à un devis, refus d'une invitation).
+- actions_traitees_societe : un envoi qui crée plusieurs lignes sous un seul jeton rend la première ; aucune règle ne dit de les rendre toutes.
+- journal_audit : une acceptation des conditions générales va dans la catégorie « verification », la seule gardée toute la relation puis cinq ans (emails-audit-fichiers.md:111).
+- journal_audit : une entrée expirée se vide et garde son rang et ses empreintes, dans toutes les catégories ; les règles ne le disent en toutes lettres que des connexions (emails-audit-fichiers.md:52) et des tables chaînées (tables-de-la-base.md:173).
+- journal_audit : les empreintes sont calculées avec une clé gardée hors de la base (HMAC-SHA256), comme au journal de l'éditeur ; la règle dit seulement « chaîné et protégé contre toute modification » (emails-audit-fichiers.md:39).
+- journal_audit : une connexion s'inscrit à la société, sans établissement ; un compte qui n'ouvre qu'un panneau ne la lirait pas, donc « Vos appareils et connexions » la lit par une fonction de la base limitée au compte de la session.
+- journal_audit : le terme d'une entrée se calcule depuis sa catégorie et sa date ; aucune colonne ne le garde.
+- codes_confirmation : aucune règle ne limite le nombre de codes faux saisis ; aucune colonne ne les compte, car annuler un code après plusieurs erreurs laisserait un tiers annuler le courrier d'une société ; la page fait attendre et garde son test anti-robot.
+- codes_confirmation : l'avis de réception se garde par le numéro du recommandé et l'instant de la remise, sans l'image de la signature.
+- codes_confirmation : la libération d'un SIREN ou d'un SIRET vise la société qui l'a pris à tort ; le courrier part à l'entreprise du SIREN écrit sur la ligne.
+- pieces_verification : une pièce ne se remplace pas avant la décision ; le propriétaire dépose au besoin un autre fichier dans le même dépôt.
+- pieces_verification : la ligne d'un fichier effacé reste, sans son nom, pour compter les deux dépôts permis.
+- verifications_societe : une société validée par l'invitation de son cabinet n'y a pas de ligne ; sa preuve est au journal d'audit (cabinets.md:50).
+- ecarts_sirene : un même écart, avec la même valeur lue, ne revient pas après « C'est vérifié » ; une autre date de fermeture ou un autre code en fait un nouveau.
+- ecarts_sirene : aucune durée n'est dite ; il se garde comme les vérifications.
+- echanges_interfaces : la notification d'un établissement fermé reste dans l'« À faire » du propriétaire jusqu'à son terme ; aucune règle ne dit quel geste l'en retire (integrations-et-paiement-en-ligne.md:52).
+- echanges_interfaces : aucune règle ne donne la durée d'un échange avec la plateforme agréée, le partenaire EDI ou l'annuaire de l'Ordre ; un an, leurs statuts et accusés se gardant dix ans dans leurs propres tables.
+- echanges_interfaces : un appel fait avant que la société existe (contrôle du SIREN à l'inscription) ne s'y inscrit pas ; la vérification garde ce qui en est retenu.
+- appareils_de_confiance : rien ne garde le témoin d'un appareil déjà vu (`postes_connus`) ; il est tout entier dans le navigateur, signé.
+- traces_audit : son niveau « Société » laisse le panneau d'un établissement lire les adresses IP des entrées des autres établissements, que journal_audit lui cache ; le niveau « Société et établissement » l'éviterait.
+- codes_confirmation : le courrier d'une récupération se supprime avec sa procédure, dix ans après sa fin, ou plus tôt au terme de la vérification de la société.
+- codes_confirmation : aucun motif pour la correction d'un SIREN ; aucune règle n'y attache de courrier, contrairement à la libération d'un SIREN ou d'un SIRET (inscription-et-verification.md:59).

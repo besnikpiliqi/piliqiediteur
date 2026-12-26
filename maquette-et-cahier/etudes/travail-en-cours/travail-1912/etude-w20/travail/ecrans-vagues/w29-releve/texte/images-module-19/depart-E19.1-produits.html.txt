@@ -1,0 +1,181 @@
+Produits
+Annotation de maquette · ne se code pas
+Ajout · E5.1 · La liste « Produits » avec ce qui lui manquait : la tuile « Archivés », les filtres « Type » et « Prix », les puces « Article fabriqué » et « Prix à revoir », la colonne « Dernière vente », « Nouvel article fabriqué » et le menu « ⋯ » (exporter, état du stock à une date).
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · catalogue.md : une fiche d'article ne se supprime jamais, elle s'archive et se restaure ; l'article fabriqué n'a ni stock ni coût d'achat.
+Note · si la correction F5.1 est acceptée, « Nouveau produit » disparaît de la liste et « Nouvel article fabriqué » le remplace ; la liste de ce repère montre les deux pour ne rien retirer de l'écran existant.
+R54 · seuil de revente à perte : coût d'entrée × (1 + taux de TVA), arrondi au centime supérieur, × 1,10 pour une denrée alimentaire jusqu'au 15/04/2028 ; le barème ne propose jamais moins.
+Note · l'article fabriqué « Pack protection iPhone 15 » est une ligne de démonstration, comme les autres lignes de la liste.
+Q5.6 , choix par défaut a : la puce « Prix à revoir » sur la liste et la fiche, et « Appliquer le prix du barème » ; le prix ne change jamais tout seul.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Nouvel article fabriqué
+Exporter (CSV ou Excel)
+État du stock à une date
+Nouveau produit N
+Produits 10 10 suivis en stock
+À réapprovisionner 1 Au seuil d'alerte ou en dessous
+En rupture 0 Aucune rupture
+Valeur du stock 7 696,74 € HT, au coût moyen pondéré
+Archivés 2 Retirés de la liste
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Type
+Tous
+Produit suivi en stock
+Article fabriqué
+Prix
+Tous
+Prix à revoir
+[CHAMP ] /
+Colonnes
+Produit ↑
+Stock ↕
+PV TTC ↕
+TVA ↕
+Dernière vente ↕
+Marge HT ↕
+Actions
+Batterie externe 10 000 mAh
+BAT-EXT10 3712018223780
+7 seuil d'alerte : 3
+29,90 €
+20 %
+02/12/2027
+10,47 € 42 % du prix HT
+Câble USB-C 1 m
+CAB-USBC1 3713831339465
+21 seuil d'alerte : 3
+12,90 €
+20 %
+03/12/2027
+5,27 € 49 % du prix HT
+Carte microSD 128 Go Prix à revoir
+SD-128 3714165906107
+1 Stock bas seuil d'alerte : 3
+19,90 €
+20 %
+03/12/2027
+6,80 € 41 % du prix HT
+Chargeur USB-C 20 W
+CHG-USBC20 3711952099042
+31 seuil d'alerte : 3
+24,90 €
+20 %
+01/12/2027
+7,88 € 38 % du prix HT
+Coque silicone iPhone 15
+COQ-IP15 3712086319994
+31 seuil d'alerte : 3
+19,90 €
+20 %
+03/12/2027
+7,96 € 48 % du prix HT
+Écouteurs Bluetooth
+ECO-BT 3713898449941
+14 seuil d'alerte : 3
+39,90 €
+20 %
+02/12/2027
+12,63 € 38 % du prix HT
+Smartphone Galaxy A15 128 Go
+SMS-A15 3711951113304
+29 seuil d'alerte : 3
+199,00 €
+20 %
+30/11/2027
+66,33 € 40 % du prix HT
+Smartphone Redmi Note 13
+SMS-RN13 3711884002828
+36 seuil d'alerte : 3
+229,00 €
+20 %
+03/12/2027
+97,32 € 51 % du prix HT
+Support voiture magnétique
+SUP-VOIT 3714233016583
+10 seuil d'alerte : 3
+19,90 €
+20 %
+27/11/2027
+7,46 € 45 % du prix HT
+Verre trempé iPhone 15
+VTR-IP15 3712019209518
+24 seuil d'alerte : 3
+14,90 €
+20 %
+02/12/2027
+5,22 € 42 % du prix HT
+Pack protection iPhone 15 Article fabriqué
+PACK-IP15
+Non suivi
+34,90 €
+20 %
+03/12/2027
+—
+Affichage de 1 à 10 sur 10 résultats
+Par page
+10
+25
+50
+100

@@ -1,0 +1,998 @@
+{
+ "partie": "societe/identite",
+ "ecrans": [
+  {
+   "code": "E1.2",
+   "galerie": "E1.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/E1.2-identite-societe-en-liquidation-cochee.html",
+     "titre": "Identité et paramètres fiscaux",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1b/E1.2-identite-societe-en-liquidation.html",
+     "titre": "Identité et paramètres fiscaux",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-1b-E1.2-identite-societe-en-liquidation-cochee.html",
+     "titre": "Identité et paramètres fiscaux",
+     "etat": "sans original (dossier 1d)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-1b-E1.2-identite-societe-en-liquidation.html",
+     "titre": "Identité et paramètres fiscaux",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité de la société",
+     "Identité légale",
+     "Siège social",
+     "Assurance professionnelle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Raison sociale",
+      "type": "text",
+      "nom": "rs"
+     },
+     {
+      "libelle": "Forme juridique",
+      "type": "select",
+      "nom": "forme",
+      "choix": [
+       "SARL",
+       "EURL",
+       "SAS",
+       "SASU",
+       "SA",
+       "SCA",
+       "SE",
+       "SNC",
+       "SCS",
+       "Entrepreneur individuel (micro-entrepreneur compri",
+       "Autre forme"
+      ]
+     },
+     {
+      "libelle": "Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libel",
+      "type": "text",
+      "nom": "autre"
+     },
+     {
+      "libelle": "Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est r",
+      "type": "input",
+      "nom": "cap"
+     },
+     {
+      "libelle": "Capital variable",
+      "type": "checkbox",
+      "nom": "capv"
+     },
+     {
+      "libelle": "Société en liquidation",
+      "type": "checkbox",
+      "nom": "liq"
+     },
+     {
+      "libelle": "Nom du ou des liquidateurs*Obligatoire tant que la case est cochée.",
+      "type": "text",
+      "nom": "liqnom",
+      "obligatoire": true
+     },
+     {
+      "libelle": "ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artis",
+      "type": "text",
+      "nom": "imm"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text",
+      "nom": "tva"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné.",
+      "type": "text",
+      "nom": "ass"
+     },
+     {
+      "libelle": "N° de contrat",
+      "type": "text",
+      "nom": "ctr"
+     },
+     {
+      "libelle": "Adresse de l’assureur ou du garant",
+      "type": "text",
+      "nom": "assAdr"
+     },
+     {
+      "libelle": "Couverture géographique",
+      "type": "text",
+      "nom": "couv"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.2-identite-societe-en-liquidation-cochee.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E1.2 · Identité et paramètres fiscaux",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/E1.2-identite-societe-en-liquidation-cochee.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.9",
+   "galerie": "E7.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/E7.9-identite-de-la-societe-mediateur.html",
+     "titre": "Identité de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité de la société",
+     "Identité légale",
+     "Siège social",
+     "Médiateur de la consommation",
+     "Assurance professionnelle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Raison sociale",
+      "type": "text",
+      "nom": "rs"
+     },
+     {
+      "libelle": "Forme juridique",
+      "type": "select",
+      "nom": "forme",
+      "choix": [
+       "SARL",
+       "EURL",
+       "SAS",
+       "SASU",
+       "SA",
+       "SCA",
+       "SE",
+       "SNC",
+       "SCS",
+       "Entrepreneur individuel (micro-entrepreneur compri",
+       "Autre forme"
+      ]
+     },
+     {
+      "libelle": "Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libel",
+      "type": "text",
+      "nom": "autre"
+     },
+     {
+      "libelle": "Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est r",
+      "type": "input",
+      "nom": "cap"
+     },
+     {
+      "libelle": "Capital variable",
+      "type": "checkbox",
+      "nom": "capv"
+     },
+     {
+      "libelle": "ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artis",
+      "type": "text",
+      "nom": "imm"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text",
+      "nom": "tva"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Nom du médiateur",
+      "type": "input",
+      "nom": "med"
+     },
+     {
+      "libelle": "Adresse de son siteImprimée au pied de chaque devis à un particulier (code de la consommation, L. 61",
+      "type": "input",
+      "nom": "site"
+     },
+     {
+      "libelle": "Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné.",
+      "type": "text",
+      "nom": "ass"
+     },
+     {
+      "libelle": "N° de contrat",
+      "type": "text",
+      "nom": "ctr"
+     },
+     {
+      "libelle": "Adresse de l’assureur ou du garant",
+      "type": "text",
+      "nom": "assAdr"
+     },
+     {
+      "libelle": "Couverture géographique",
+      "type": "text",
+      "nom": "couv"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.9-identite-de-la-societe-mediateur.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E7.9 · Identité de la société",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/E7.9-identite-de-la-societe-mediateur.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.7",
+   "galerie": "E8.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/E8.7-identite-attestations.html",
+     "titre": "Identité de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité de la société",
+     "Identité légale",
+     "Siège social",
+     "Assurance professionnelle"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Attestation",
+       "Période",
+       "Fichier",
+       "État"
+      ],
+      "exemple": [
+       "Mutuelle du Bâtiment de l’Ouest · DEC-2027-48120",
+       "01/01/2027 au 31/12/2027",
+       "attestation-DEC-2027-48120.pdf",
+       "Finit dans 30 jours"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Raison sociale",
+      "type": "text",
+      "nom": "rs"
+     },
+     {
+      "libelle": "Forme juridique",
+      "type": "select",
+      "nom": "forme",
+      "choix": [
+       "SARL",
+       "EURL",
+       "SAS",
+       "SASU",
+       "SA",
+       "SCA",
+       "SE",
+       "SNC",
+       "SCS",
+       "Entrepreneur individuel (micro-entrepreneur compri",
+       "Autre forme"
+      ]
+     },
+     {
+      "libelle": "Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libel",
+      "type": "text",
+      "nom": "autre"
+     },
+     {
+      "libelle": "Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est r",
+      "type": "input",
+      "nom": "cap"
+     },
+     {
+      "libelle": "Capital variable",
+      "type": "checkbox",
+      "nom": "capv"
+     },
+     {
+      "libelle": "ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artis",
+      "type": "text",
+      "nom": "imm"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text",
+      "nom": "tva"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné.",
+      "type": "text",
+      "nom": "ass"
+     },
+     {
+      "libelle": "N° de contrat",
+      "type": "text",
+      "nom": "ctr"
+     },
+     {
+      "libelle": "Adresse de l’assureur ou du garant",
+      "type": "text",
+      "nom": "assAdr"
+     },
+     {
+      "libelle": "Couverture géographique",
+      "type": "text",
+      "nom": "couv"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.7-identite-attestations.html"
+    },
+    {
+     "libelle": "Déposer une attestation",
+     "sorte": "affiche",
+     "cible": "N8.10 · Attestations d’assurance",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-08/E8.7-identite-attestations.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E8.7 · Identité de la société",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/E8.7-identite-attestations.html"
+    },
+    {
+     "libelle": "Ouvrir la page des attestations",
+     "sorte": "mène à",
+     "cible": "N8.10 · Attestations d’assurance",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.7-identite-attestations.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.9",
+   "galerie": "E9.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/E9.9-identite-taille-de-l-entreprise.html",
+     "titre": "Identité et paramètres fiscaux",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité de la société",
+     "Identité légale",
+     "Siège social",
+     "Assurance professionnelle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Raison sociale",
+      "type": "text",
+      "nom": "rs"
+     },
+     {
+      "libelle": "Forme juridique",
+      "type": "select",
+      "nom": "forme",
+      "choix": [
+       "SARL",
+       "EURL",
+       "SAS",
+       "SASU",
+       "SA",
+       "SCA",
+       "SE",
+       "SNC",
+       "SCS",
+       "Entrepreneur individuel (micro-entrepreneur compri",
+       "Autre forme"
+      ]
+     },
+     {
+      "libelle": "Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libel",
+      "type": "text",
+      "nom": "autre"
+     },
+     {
+      "libelle": "Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est r",
+      "type": "input",
+      "nom": "cap"
+     },
+     {
+      "libelle": "Capital variable",
+      "type": "checkbox",
+      "nom": "capv"
+     },
+     {
+      "libelle": "ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artis",
+      "type": "text",
+      "nom": "imm"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text",
+      "nom": "tva"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné.",
+      "type": "text",
+      "nom": "ass"
+     },
+     {
+      "libelle": "N° de contrat",
+      "type": "text",
+      "nom": "ctr"
+     },
+     {
+      "libelle": "Adresse de l’assureur ou du garant",
+      "type": "text",
+      "nom": "assAdr"
+     },
+     {
+      "libelle": "Couverture géographique",
+      "type": "text",
+      "nom": "couv"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.9-identite-taille-de-l-entreprise.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E9.9 · Identité et paramètres fiscaux",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-09/E9.9-identite-taille-de-l-entreprise.html"
+    }
+   ]
+  },
+  {
+   "code": "F8.1",
+   "galerie": "F8.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/F8.1-identite-assurance-professionnelle.html",
+     "titre": "Identité de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité de la société",
+     "Identité légale",
+     "Siège social",
+     "Assurance professionnelle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Raison sociale",
+      "type": "text",
+      "nom": "rs"
+     },
+     {
+      "libelle": "Forme juridique",
+      "type": "select",
+      "nom": "forme",
+      "choix": [
+       "SARL",
+       "EURL",
+       "SAS",
+       "SASU",
+       "SA",
+       "SCA",
+       "SE",
+       "SNC",
+       "SCS",
+       "Entrepreneur individuel (micro-entrepreneur compri",
+       "Autre forme"
+      ]
+     },
+     {
+      "libelle": "Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libel",
+      "type": "text",
+      "nom": "autre"
+     },
+     {
+      "libelle": "Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est r",
+      "type": "input",
+      "nom": "cap"
+     },
+     {
+      "libelle": "Capital variable",
+      "type": "checkbox",
+      "nom": "capv"
+     },
+     {
+      "libelle": "ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artis",
+      "type": "text",
+      "nom": "imm"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text",
+      "nom": "tva"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné.",
+      "type": "text",
+      "nom": "ass"
+     },
+     {
+      "libelle": "N° de contrat",
+      "type": "text",
+      "nom": "ctr"
+     },
+     {
+      "libelle": "Adresse de l’assureur ou du garant",
+      "type": "text",
+      "nom": "assAdr"
+     },
+     {
+      "libelle": "Couverture géographique",
+      "type": "text",
+      "nom": "couv"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/F8.1-identite-assurance-professionnelle.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "F8.1 · Identité de la société",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/F8.1-identite-assurance-professionnelle.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.10",
+   "galerie": "N8.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.10-apercu-pdf-attestation-assurance-deposee.html",
+     "titre": "Aperçu du PDF · attestation d’assurance décennale · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.10-attestations-d-assurance-aucune.html",
+     "titre": "Attestations d’assurance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.10-attestations-d-assurance-expiree.html",
+     "titre": "Attestations d’assurance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.10-attestations-d-assurance.html",
+     "titre": "Attestations d’assurance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.10-deposer-une-attestation-fichier-refuse.html",
+     "titre": "Attestations d’assurance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.10-deposer-une-attestation.html",
+     "titre": "Attestations d’assurance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.10-etablissements-couverts.html",
+     "titre": "Attestations d’assurance",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Attestations d’assurance"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Assureur",
+       "Période",
+       "Activités couvertes et couverture",
+       "Établissements couverts",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "Mutuelle du Bâtiment de l’OuestContrat DEC-2027-48120",
+       "01/01/2027 au 31/12/2027",
+       "Plomberie, électricité, carrelage, peinture, plâtrerie, maço",
+       "Rennes · Rénovation",
+       "Finit dans 30 jours",
+       "VoirÉtablissements couverts"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déposez votre attestation d’assurance décennale.Déposer une attestation"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Attestation d’assurance décennale",
+     "intitules": [
+      "Aperçu du PDF · Attestation d’assurance décennale",
+      "Attestation d’assurance décennale"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Période de validité"
+       ],
+       "exemple": [
+        "Période de validité",
+        "du 01/01/2027 au 31/12/2027"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Déposer une attestation",
+     "intitules": [
+      "Déposer une attestation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Assureur",
+       "type": "text",
+       "nom": "att-assureur"
+      },
+      {
+       "libelle": "Numéro du contrat",
+       "type": "text",
+       "nom": "att-contrat"
+      },
+      {
+       "libelle": "Début de la période",
+       "type": "text",
+       "nom": "att-debut"
+      },
+      {
+       "libelle": "Fin de la période",
+       "type": "text",
+       "nom": "att-fin"
+      },
+      {
+       "libelle": "Activités couvertes",
+       "type": "text",
+       "nom": "att-activites"
+      },
+      {
+       "libelle": "Couverture géographique",
+       "type": "text",
+       "nom": "att-zone"
+      },
+      {
+       "libelle": "Rennes · Rénovation",
+       "type": "checkbox",
+       "nom": "cov"
+      },
+      {
+       "libelle": "Brest · Rénovation",
+       "type": "checkbox",
+       "nom": "cov"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Établissements couverts",
+     "intitules": [
+      "Établissements couverts"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Rennes · Rénovation",
+       "type": "checkbox",
+       "nom": "cov"
+      },
+      {
+       "libelle": "Brest · Rénovation",
+       "type": "checkbox",
+       "nom": "cov"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.10-apercu-pdf-attestation-assurance-deposee.html"
+    },
+    {
+     "libelle": "Déposer une attestation",
+     "sorte": "affiche",
+     "cible": "N8.10 · Attestations d’assurance",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.10-apercu-pdf-attestation-assurance-deposee.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "affiche",
+     "cible": "N8.10 · Aperçu du PDF · attestation d’assurance décennale · PILIQI",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/N8.10-apercu-pdf-attestation-assurance-deposee.html"
+    },
+    {
+     "libelle": "Établissements couverts",
+     "sorte": "affiche",
+     "cible": "N8.10 · Attestations d’assurance",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.10-apercu-pdf-attestation-assurance-deposee.html"
+    },
+    {
+     "libelle": "Identité",
+     "sorte": "mène à",
+     "cible": "E8.7 · Identité de la société",
+     "partie_cible": "societe/identite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.10-apercu-pdf-attestation-assurance-deposee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N8.10 · Attestations d’assurance",
+     "partie_cible": "societe/identite",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.10-deposer-une-attestation-fichier-refuse.html"
+    },
+    {
+     "libelle": "Déposer l’attestation",
+     "sorte": "affiche",
+     "cible": "N8.10 · Attestations d’assurance",
+     "partie_cible": "societe/identite",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.10-deposer-une-attestation.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N8.10 · Attestations d’assurance",
+     "partie_cible": "societe/identite",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.10-etablissements-couverts.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N8.10 · Attestations d’assurance",
+     "partie_cible": "societe/identite",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.10-apercu-pdf-attestation-assurance-deposee.html"
+    },
+    {
+     "libelle": "Déposer l’attestation",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.10-deposer-une-attestation-fichier-refuse.html"
+    }
+   ]
+  }
+ ]
+}

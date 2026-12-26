@@ -1,0 +1,39 @@
+Vérification de la société · courrier impossible
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Q11 , choix par défaut a : V2 montre « Des pièces pour l'éditeur : possible » dès la création, sans courrier ni saisie de code (N7).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+EG É. Garnier Propriétaire · SAS Brasserie du Quai
+BD BRASSERIE DU QUAI SIREN 006 371 298
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Brasserie du Quai · SIREN 006 371 298
+Sur pièces
+Où en est votre courrier
+Inscription confirmée 03/12/2027 à 09:41
+Aucun courrier envoyé Aucune adresse lisible au registre
+Dépôt de pièces Possible dès maintenant
+Décision de l'éditeur Elle valide la société, sur pièces
+Courrier recommandé
+Aucune adresse n'est lisible : le registre ne donne pas l'adresse du siège. Aucun courrier n'est parti ; l'éditeur a été prévenu.
+Des pièces pour l'éditeur
+Déposer des pièces Possible L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.
+Déposer des pièces pour l'éditeur
+Contrôle des établissements
+Brasserie du Quai · BRA 006 371 298 00016 Contrôlé au répertoire Sirene
+Cave du Quai · CAV 006 371 298 00024 Contrôle en attente
+Chaque établissement est contrôlé au répertoire Sirene avant toute vente.
+Revérifier auprès de l'INSEE

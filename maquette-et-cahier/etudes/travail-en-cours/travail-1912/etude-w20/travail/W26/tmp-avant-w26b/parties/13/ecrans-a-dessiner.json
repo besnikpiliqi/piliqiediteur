@@ -1,0 +1,1890 @@
+{
+ "partie": "13",
+ "nombre_ecrans": 2,
+ "nombre_boutons": 2,
+ "ecrans": [
+  {
+   "ecran": "Suite de « Connecter » (R13.1-credit-de-tva-de-depart-societe-du-cabinet)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+     "index": 35,
+     "libelle": "Connecter",
+     "source": "element",
+     "raison": "W20 : aucun élément pareil dans la page de départ ni dans le modèle"
+    }
+   ]
+  },
+  {
+   "ecran": "Suite de « Voir » (R13.1-credit-de-tva-de-depart-societe-du-cabinet)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+     "index": 37,
+     "libelle": "Voir",
+     "source": "element",
+     "raison": "W20 : aucun élément pareil dans la page de départ ni dans le modèle"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "R13.1-accueil-proprietaire",
+   "index": 41,
+   "libelle": "Ouvrir",
+   "cible": "R13.3-dossier-equipe-proposee",
+   "raison": "inviter le Dr A. K. : la fiche de son dossier (même compte, sans la fenêtre d’invitation dessinée pour lui)"
+  },
+  {
+   "page": "R13.1-accueil-proprietaire",
+   "index": 65,
+   "libelle": "Ouvrir",
+   "cible": "R13.3-inviter-sur-piliqi",
+   "raison": "invitation non activée de Garage Dubois : même fenêtre « Inviter sur PILIQI » que celle de la Boulangerie des Quais (autre dossier)"
+  },
+  {
+   "page": "R13.1-accueil-proprietaire",
+   "index": 66,
+   "libelle": "Voir la fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche de Sarah V. : seule la fiche de Paul R. est dessinée sans fenêtre (autre membre)"
+  },
+  {
+   "page": "R13.1-accueil-proprietaire-etapes-depliees",
+   "index": 70,
+   "libelle": "Accepter",
+   "cible": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R13.1-accueil-proprietaire-etapes-depliees",
+   "index": 86,
+   "libelle": "Noter la date",
+   "cible": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+   "index": 62,
+   "libelle": "Accepter",
+   "cible": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres",
+   "index": 62,
+   "libelle": "Accepter",
+   "cible": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R13.3-dossier-equipe-proposee",
+   "index": 29,
+   "libelle": "Reprendre l’équipe de Atelier Morel",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "reprendre l’équipe d’un autre dossier : la fenêtre « Équipe du dossier » avec le choix « Reprendre l’équipe de Atelier Morel » (dessinée pour le dossier 0702)"
+  },
+  {
+   "page": "R13.3-dossier-equipe-proposee",
+   "index": 30,
+   "libelle": "Composer l’équipe",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "composer l’équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.3-dossier-equipe-validee",
+   "index": 28,
+   "libelle": "Composer l’équipe",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "composer l’équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.3-dossier-lien-termine",
+   "index": 29,
+   "libelle": "Composer l’équipe",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "composer l’équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation",
+   "index": 43,
+   "libelle": "Accepter",
+   "cible": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation",
+   "index": 45,
+   "libelle": "Retirer",
+   "cible": "N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation",
+   "index": 46,
+   "libelle": "Retirer",
+   "cible": "N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation",
+   "index": 47,
+   "libelle": "Retirer",
+   "cible": "N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres",
+   "index": 43,
+   "libelle": "Accepter",
+   "cible": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres",
+   "index": 45,
+   "libelle": "Retirer",
+   "cible": "N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres",
+   "index": 46,
+   "libelle": "Retirer",
+   "cible": "N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R13.3-inviter-limite-du-jour",
+   "index": 29,
+   "libelle": "Composer l’équipe",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "composer l’équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.3-inviter-limite-du-jour",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "R13.3-dossiers-proprietaire",
+   "raison": "la fiche du dossier 0719 n’est dessinée qu’avec la fenêtre : la liste des dossiers, qui montre son invitation"
+  },
+  {
+   "page": "R13.3-inviter-limite-du-jour",
+   "index": 31,
+   "libelle": "Fermer",
+   "cible": "R13.3-dossiers-proprietaire",
+   "raison": "la fiche du dossier 0719 n’est dessinée qu’avec la fenêtre : la liste des dossiers, qui montre son invitation"
+  },
+  {
+   "page": "R13.3-inviter-sur-piliqi",
+   "index": 29,
+   "libelle": "Composer l’équipe",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "composer l’équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.3-inviter-sur-piliqi",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "R13.3-dossiers-proprietaire",
+   "raison": "la fiche du dossier 0719 n’est dessinée qu’avec la fenêtre : la liste des dossiers, qui montre son invitation"
+  },
+  {
+   "page": "R13.3-inviter-sur-piliqi",
+   "index": 32,
+   "libelle": "Annuler",
+   "cible": "R13.3-dossiers-proprietaire",
+   "raison": "la fiche du dossier 0719 n’est dessinée qu’avec la fenêtre : la liste des dossiers, qui montre son invitation"
+  },
+  {
+   "page": "R13.3-inviter-sur-piliqi",
+   "index": 33,
+   "libelle": "Envoyer l’invitation",
+   "cible": "R13.3-dossiers-proprietaire",
+   "raison": "invitation envoyée : la liste des dossiers montre la ligne « Invitation envoyée » de la Boulangerie des Quais"
+  },
+  {
+   "page": "R13.3-mettre-fin-au-lien",
+   "index": 29,
+   "libelle": "Composer l’équipe",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "composer l’équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.3-mettre-fin-au-lien",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "R13.3-dossiers-proprietaire",
+   "raison": "la fiche du dossier 0633 n’est dessinée qu’avec la fenêtre : la liste des dossiers"
+  },
+  {
+   "page": "R13.3-mettre-fin-au-lien",
+   "index": 31,
+   "libelle": "Annuler",
+   "cible": "R13.3-dossiers-proprietaire",
+   "raison": "la fiche du dossier 0633 n’est dessinée qu’avec la fenêtre : la liste des dossiers"
+  },
+  {
+   "page": "R13.3-mettre-fin-au-lien",
+   "index": 32,
+   "libelle": "Mettre fin au lien",
+   "cible": "R13.3-dossier-lien-termine",
+   "raison": "lien terminé : la fiche d’un dossier dont le lien est terminé (dessinée pour le Café Rivoli, autre dossier)"
+  },
+  {
+   "page": "R13.3-nouveau-dossier",
+   "index": 45,
+   "libelle": "Créer le dossier",
+   "cible": "R13.3-dossiers-proprietaire",
+   "raison": "dossier créé : la liste des dossiers (le nouveau dossier non lié n’a pas de page dessinée)"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 31,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (CD) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 33,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "fiche d’Inès B. (dessinée suspendue ; la liste la montre en service)"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 34,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (SV) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 35,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (ML) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 41,
+   "libelle": "Désigner",
+   "cible": "R13.4-membres",
+   "raison": "responsable désigné : la liste des membres"
+  },
+  {
+   "page": "R13.4-equipes-des-dossiers",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.4-equipes-des-dossiers",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.4-equipes-des-dossiers",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.4-equipes-des-dossiers",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.4-equipes-des-dossiers",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.4-equipes-des-dossiers",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.4-equipes-des-dossiers",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.4-equipes-des-dossiers",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "R13.4-membres",
+   "index": 34,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (CD) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-membres",
+   "index": 36,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "fiche d’Inès B. (dessinée suspendue ; la liste la montre en service)"
+  },
+  {
+   "page": "R13.4-membres",
+   "index": 37,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (SV) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-membres",
+   "index": 38,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (ML) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 31,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (CD) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 33,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "fiche d’Inès B. (dessinée suspendue ; la liste la montre en service)"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 34,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (SV) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 35,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (ML) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 40,
+   "libelle": "Créer le membre",
+   "cible": "N13.1-fiche-membre-sans-role",
+   "raison": "membre créé : sa fiche « sans rôle, à mettre en service »"
+  },
+  {
+   "page": "E13.1-liaison-et-partage-code-de-double-authentification",
+   "index": 54,
+   "libelle": "Confirmer",
+   "cible": "E13.1-liaison-et-partage-cabinet-lie",
+   "raison": "partage modifié : la page « Liaison et partage » (même compte)"
+  },
+  {
+   "page": "E13.2-ajouter-une-personne",
+   "index": 34,
+   "libelle": "Envoyer le lien",
+   "cible": "E13.2-cabinet-comptable-expert-comptable-declare",
+   "raison": "lien envoyé : la liste des personnes montre « Lien envoyé le 02/12/2027 » (même compte)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 27,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 28,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 30,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 31,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 29,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 30,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 23,
+   "libelle": "Suspendre",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 24,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 25,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 26,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 27,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 28,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 21,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 22,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 23,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 24,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 25,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 26,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 27,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "E13.2-declarer-un-autre-expert-comptable",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "E13.2-designer-un-autre-cabinet",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "E13.2-fin-du-lien",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "E13.2-inviter-votre-expert-comptable",
+   "index": 34,
+   "libelle": "Envoyer l’invitation",
+   "cible": "E13.2-cabinet-comptable-expert-comptable-declare",
+   "raison": "« Envoyer l'invitation » : l'écran « Cabinet comptable » de la société une fois l'invitation envoyée ; la page qui le montre est celle de l'expert-comptable déclaré (même compte), comme « Envoyer le lien » de « Ajouter une personne »"
+  },
+  {
+   "page": "F13.17-ont-acces-equipe-du-dossier",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "F13.19-code-avant-enregistrer-et-fin-du-lien",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 30,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 31,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "la fiche de Sarah V. n’est dessinée qu’avec la fenêtre : la fiche d’un autre membre, sans fenêtre"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "la fiche de Sarah V. n’est dessinée qu’avec la fenêtre : la fiche d’un autre membre, sans fenêtre"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 36,
+   "libelle": "Déclarer",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "qualité déclarée : la fiche d’un membre, dessinée pour Paul R. (autre membre ; la fiche de Sarah V. n’est dessinée qu’avec la fenêtre)"
+  },
+  {
+   "page": "N13.1-fenetre-redonner-acces-membre-presence-membre-apres",
+   "index": 32,
+   "libelle": "Redonner l’accès",
+   "cible": "N13.1-fenetre-redonner-acces-membre-presence-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 29,
+   "libelle": "Changer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "changer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 30,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 38,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 29,
+   "libelle": "Changer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "changer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 30,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 37,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-retire",
+   "index": 29,
+   "libelle": "Déclarer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "déclarer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-retire",
+   "index": 30,
+   "libelle": "Réintégrer, sans rôle",
+   "cible": "N13.1-fiche-membre-sans-role",
+   "raison": "membre réintégré sans rôle : la fiche d’un membre sans rôle (L. Garnier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-sans-role",
+   "index": 29,
+   "libelle": "Déclarer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "déclarer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-sans-role",
+   "index": 31,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 29,
+   "libelle": "Déclarer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "déclarer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 30,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 36,
+   "libelle": "Réactiver",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "réactiver un membre : la fiche d’un membre en service (Paul R.)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 41,
+   "libelle": "Me désigner signataire",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "signataire désigné : la liste des équipes (le dossier 0702 y a alors un signataire)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 42,
+   "libelle": "Reprendre l’équipe de Atelier Morel",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "équipe reprise : la liste des équipes"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier",
+   "index": 44,
+   "libelle": "Enregistrer l’équipe",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "équipe enregistrée : la liste des équipes"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 41,
+   "libelle": "Me désigner signataire",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "signataire désigné : la liste des équipes (le dossier 0702 y a alors un signataire)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 42,
+   "libelle": "Reprendre l’équipe de Atelier Morel",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "équipe reprise : la liste des équipes"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 44,
+   "libelle": "Enregistrer l’équipe",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "équipe enregistrée : la liste des équipes"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 41,
+   "libelle": "Me désigner signataire",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "signataire désigné : la liste des équipes (le dossier 0702 y a alors un signataire)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 42,
+   "libelle": "Reprendre l’équipe de Atelier Morel",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "équipe reprise : la liste des équipes"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 44,
+   "libelle": "Enregistrer l’équipe",
+   "cible": "R13.4-equipes-des-dossiers",
+   "raison": "équipe enregistrée : la liste des équipes"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 29,
+   "libelle": "Changer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "changer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 30,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "N13.2-equipe-du-dossier",
+   "raison": "équipe d’un dossier : la fenêtre « Équipe du dossier », dessinée pour le dossier 0702 (autre dossier)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 38,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 44,
+   "libelle": "Retirer du cabinet",
+   "cible": "N13.1-fiche-membre-retire",
+   "raison": "membre retiré : sa fiche « retiré »"
+  },
+  {
+   "page": "N13.4-comptabilite-assistant-brouillard",
+   "index": 18,
+   "libelle": "Dossiers",
+   "cible": "R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers (dessinée pour Inès B. ; page propre non dessinée)"
+  },
+  {
+   "page": "N13.4-comptabilite-double-authentification",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers (dessinée pour Inès B. ; page propre non dessinée)"
+  },
+  {
+   "page": "N13.4-comptabilite-exercice-clos",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers (dessinée pour Inès B. ; page propre non dessinée)"
+  },
+  {
+   "page": "N13.4-comptabilite-lien-insuffisant",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers (dessinée pour Inès B. ; page propre non dessinée)"
+  },
+  {
+   "page": "N13.4-comptabilite-remise-du-fec",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers (dessinée pour Inès B. ; page propre non dessinée)"
+  },
+  {
+   "page": "N13.4-comptabilite-sans-signataire",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers (dessinée pour Inès B. ; page propre non dessinée)"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-dans-piliqi",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers (dessinée pour Inès B. ; page propre non dessinée)"
+  },
+  {
+   "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+   "index": 45,
+   "libelle": "Valider",
+   "cible": "N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+   "index": 25,
+   "libelle": "Dossiers",
+   "cible": "R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers (dessinée pour Inès B. ; page propre non dessinée)"
+  }
+ ]
+}

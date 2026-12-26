@@ -1,0 +1,191 @@
+## F17.12 60 fen: ['Renvoyer la charge au client']
+    images-module-17 F17.12-R14.2-charges-collaboratrice.html | Charges · collaboratrice comptable · correction | écran
+    images-module-17 F17.12-R14.2-renvoyer-une-charge.html | Charges · renvoyer une charge · correction | écran
+    images-module-17 F17.12-E14.1-charges-expert-comptable.html | Charges · expert-comptable déclaré · correction | écran
+    images-module-17 F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html | Charges · TVA du mois, « votre tableau de bord » · correction | écran
+    images-module-17 F17.12-F14.9-types-de-charge-montres-au-comptable.html | Charges · types de charge montrés au comptable · correction | écran
+## N17.12 67 fen: ['Modifier la charge', 'La pièce', 'Corriger avec un motif', 'Écrire les chiffres de la pièce', 'Supprimer la charge']
+    images-module-17 N17.12-modification-charge-formulaire-edition-apres.html | Charges · charge modifiée · PILIQI | écran
+    images-module-17 N17.12-modification-charge-formulaire-edition.html | Charges · modifier une charge · PILIQI | écran
+    images-module-17 N17.12-apercu-piece-charge.html | Charges · la pièce d’une charge · PILIQI | écran
+    images-module-17 N17.12-correction-charge-validee-formulaire-charge-edit-apres.html | Charges · charge corrigée · PILIQI | écran
+    images-module-17 N17.12-correction-charge-validee-formulaire-charge-edit.html | Charges · corriger une charge validée · PILIQI | écran
+    images-module-17 N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres.html | Charges · chiffres de la pièce saisis · PILIQI | écran
+    images-module-17 N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form.html | Charges · écrire les chiffres de la pièce · PILIQI | écran
+    images-module-17 N17.12-suppression-charge-confirmation-apres.html | Charges · charge supprimée · PILIQI | écran
+    images-module-17 N17.12-suppression-charge-confirmation.html | Charges · supprimer la charge · PILIQI | écran
+## R14.2 80 fen: ['La pièce', 'Ajouter une charge', 'Transport de marchandises · novembre 2027', 'Corriger avec un motif', 'Supprimer la charge', 'Renvoyer la charge au client']
+    images-module-14 R14.2-apercu-piece-charge.html | La pièce d’une charge · collaboratrice comptable · PILIQI | écran
+    images-module-14 R14.2-charges-assistante.html | Charges · assistante | écran
+    images-module-14 R14.2-charges-collaboratrice.html | Charges · collaboratrice comptable | écran
+    images-module-14 R14.2-charges-sans-report-du-credit.html | Charges · sans le report du crédit | écran
+    images-module-14 R14.2-charges-sans-signataire.html | Charges · dossier sans signataire | écran
+    images-module-14 R14.2-fenetre-ajouter-une-charge-apres.html | Charge ajoutée · collaboratrice comptable · PILIQI | écran
+    images-module-14 R14.2-fenetre-ajouter-une-charge-assistante-apres.html | Charge ajoutée · assistante · PILIQI | écran
+    images-module-14 R14.2-fenetre-ajouter-une-charge-assistante.html | Ajouter une charge · assistante · PILIQI | écran
+    images-module-14 R14.2-fenetre-ajouter-une-charge-sans-signataire-apres.html | Charge ajoutée · dossier sans signataire · PILIQI | écran
+    images-module-14 R14.2-fenetre-ajouter-une-charge-sans-signataire.html | Ajouter une charge · dossier sans signataire · PILIQI | écran
+    images-module-14 R14.2-fenetre-ajouter-une-charge-signataire-apres.html | Charge ajoutée · signataire · PILIQI | écran
+    images-module-14 R14.2-fenetre-ajouter-une-charge-signataire.html | Ajouter une charge · signataire · PILIQI | écran
+    images-module-14 R14.2-fenetre-ajouter-une-charge.html | Ajouter une charge · collaboratrice comptable · PILIQI | écran
+    images-module-14 R14.2-fenetre-charges-d-une-case.html | Charges d’une case · PILIQI | écran
+    images-module-14 R14.2-fenetre-corriger-une-charge-apres.html | Charge corrigée · collaboratrice comptable · PILIQI | écran
+    images-module-14 R14.2-fenetre-corriger-une-charge.html | Corriger une charge validée · collaboratrice comptable · PILIQI | écran
+    images-module-14 R14.2-fenetre-supprimer-une-charge-apres.html | Charge supprimée · collaboratrice comptable · PILIQI | écran
+    images-module-14 R14.2-fenetre-supprimer-une-charge.html | Supprimer une charge · collaboratrice comptable · PILIQI | écran
+    images-module-14 R14.2-renvoyer-une-charge.html | Charges · renvoyer une charge | écran
+    images-module-14 R14.2-role-sans-acces.html | Charges · rôle sans accès | écran
+## C10.2 33 fen: ['Ajouter une charge']
+    images-module-10 C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece.html | Charges | écran
+## E10.1 57 fen: ['Ajouter une charge']
+    images-module-10 E10.1-ajouter-une-charge-article-283.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-bien-union.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-cadeau.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-carburant.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-debits-et-immobilisation.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-hotel-en-deplacement.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-ligne-mixte.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-saint-martin.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-service-hors-de-france.html | Charges | écran
+    images-module-10 E10.1-ajouter-une-charge-sous-traitance.html | Charges | écran
+    images-module-10 E10.1-charges-avoir-fournisseur.html | Charges | écran
+    images-module-10 E10.1-charges-entete-et-tva-du-mois.html | Charges | écran
+    images-module-10 E10.1-charges-franchise-ou-forfait-agricole.html | Charges | écran
+    images-module-10 E10.1-charges-menu-reprendre-et-avoir.html | Charges | écran
+    images-module-10 E10.1-charges-societe-mixte-sans-prorata.html | Charges | écran
+    images-module-10 E10.1-charges-societe-suspendue.html | Charges | écran
+    images-module-10 E10.1-charges-tva-du-mois-remboursement-demande.html | Charges | écran
+## E10.2 23 fen: ['Ajouter une charge']
+    images-module-10 E10.2-ajouter-une-charge-etablissement.html | Charges de l’établissement | écran
+    images-module-10 E10.2-charges-etablissement-ferme.html | Charges de l’établissement | écran
+    images-module-10 E10.2-charges-etablissement-ligne-mixte.html | Charges de l’établissement | écran
+## E14.1 25 fen: ['Ajouter une charge']
+    images-module-14 E14.1-charges-expert-comptable.html | Charges · expert-comptable déclaré | écran
+    images-module-14 E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html | Charge ajoutée · expert-comptable déclaré · PILIQI | écran
+    images-module-14 E14.1-fenetre-ajouter-une-charge-expert-comptable-declare.html | Ajouter une charge · expert-comptable déclaré · PILIQI | écran
+## E20.6 22 fen: ['Pièce de la charge']
+    images-module-20 E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers.html | Charges de l’établissement : lecture d’une pièce en plusieurs fichiers | écran
+    images-module-20 E20.6-charges-lecture-d-une-piece-illisible-corriger.html | Charges de l’établissement : pièce illisible d’une charge validée | écran
+## E4.12 27 fen: ['Ajouter une charge']
+    images-module-04 E4.12-charges-fournisseur-de-la-societe.html | Charges | écran
+## E9.7 49 fen: ['Ajouter un type de charge', 'Supprimer un type de charge']
+    images-module-09 E9.7-charges-a-valider-d-une-facture-recue.html | Charges | écran
+    images-module-1d images-module-09-E9.7-ajouter-un-type-de-charge.html | Charges · ajouter un type | sans original (dossier 1d)
+    images-module-1d images-module-09-E9.7-supprimer-un-type-de-charge.html | Charges · supprimer un type | sans original (dossier 1d)
+## F10.13 34 fen: ['Ajouter une charge']
+    images-module-10 F10.13-ajouter-une-charge-autoliquidation.html | Charges | écran
+## F10.5 32 fen: []
+    images-module-10 F10.5-charges-sans-les-remboursements.html | Charges | écran
+## F10.8 34 fen: ['Ajouter une charge']
+    images-module-10 F10.8-ajouter-une-charge-taux.html | Charges | écran
+## F10.9 34 fen: ['Ajouter une charge']
+    images-module-10 F10.9-ajouter-une-charge-nature-de-la-ligne.html | Charges | écran
+## F14.10 25 fen: []
+    images-module-14 F14.10-tva-du-mois-votre-tableau-de-bord.html | Charges · TVA du mois, « votre tableau de bord » | écran
+## F14.9 25 fen: []
+    images-module-14 F14.9-types-de-charge-montres-au-comptable.html | Charges · types de charge montrés au comptable | écran
+## F20.2 29 fen: ['Ajouter une charge']
+    images-module-20 F20.2-E10.1-ajouter-une-charge-carburant-pieces.html | Ajouter une charge de carburant : pièce en plusieurs fichiers | écran
+    images-module-20 F20.2-E10.2-ajouter-une-charge-etablissement-pieces.html | Ajouter une charge dans l’établissement : pièce en plusieurs fichiers | écran
+    images-module-20 F20.2-E4.12-charges-fournisseur-de-la-societe-pieces.html | Ajouter une charge à un fournisseur de la société : pièce en plusieurs | écran
+## F20.6 6 fen: ['Déposer une note de frais', 'Remplacer la pièce']
+    images-module-20 F20.6-N10.4-piece-deja-deposee-message.html | Déposer une note de frais : le même fichier est déjà la pièce d’une ch | écran
+    images-module-20 F20.6-N10.4-remplacer-la-piece-ancienne-gardee.html | Remplacer la pièce d’une note de frais : l’ancienne pièce reste gardée | écran
+## F20b.1 30 fen: ['Ajouter une charge']
+    images-module-20b F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces.html | Ajouter une charge à Saint-Martin, HT et taxe de la pièce : pièce en p | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-article-283-pieces.html | Ajouter une charge : article 283 : pièce en plusieurs fichiers | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-bien-union-pieces.html | Ajouter une charge : bien expédié d’un autre pays de l’Union : pièce e | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-cadeau-pieces.html | Ajouter une charge : cadeau : pièce en plusieurs fichiers | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-debits-et-immobilisation-pieces.html | Ajouter une charge : débits et immobilisation : pièce en plusieurs fic | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-hotel-en-deplacement-pieces.html | Ajouter une charge : hôtel en déplacement : pièce en plusieurs fichier | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-ligne-mixte-pieces.html | Ajouter une charge : ligne mixte : pièce en plusieurs fichiers | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-saint-martin-pieces.html | Ajouter une charge : Saint-Martin : pièce en plusieurs fichiers | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-service-hors-de-france-pieces.html | Ajouter une charge : service hors de France : pièce en plusieurs fichi | écran
+    images-module-20b F20b.1-E10.1-ajouter-une-charge-sous-traitance-pieces.html | Ajouter une charge : sous-traitance : pièce en plusieurs fichiers | écran
+    images-module-20b F20b.1-F10.13-ajouter-une-charge-autoliquidation-pieces.html | Ajouter une charge : autoliquidation : pièce en plusieurs fichiers | écran
+    images-module-20b F20b.1-F10.8-ajouter-une-charge-taux-pieces.html | Ajouter une charge : taux de TVA : pièce en plusieurs fichiers | écran
+    images-module-20b F20b.1-F10.9-ajouter-une-charge-nature-de-la-ligne-pieces.html | Ajouter une charge : nature de la ligne : pièce en plusieurs fichiers | écran
+    images-module-20b F20b.1-F4.12-charges-aide-du-fournisseur-pieces.html | Ajouter une charge à un fournisseur de la société, aide du fournisseur | écran
+## F4.12 27 fen: ['Ajouter une charge']
+    images-module-04 F4.12-charges-aide-du-fournisseur.html | Charges | écran
+## N10.1 45 fen: ['Reprendre ce mois-ci', 'Supprimer la charge', 'Loyer · novembre 2027', 'Corriger avec un motif', 'La pièce', 'Types de charge']
+    images-module-10 N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge-apres.html | Charge reprise · PILIQI | écran
+    images-module-10 N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge.html | Reprendre ce mois-ci · PILIQI | écran
+    images-module-10 N10.1-confirmation-supprimer-charge-charge-valider-cha-apres.html | Charge supprimée · PILIQI | écran
+    images-module-10 N10.1-confirmation-supprimer-charge-charge-valider-cha.html | Supprimer la charge · PILIQI | écran
+    images-module-10 N10.1-fenetre-charges-d-une-case.html | Charges d’une case · PILIQI | écran
+    images-module-10 N10.1-fenetre-corriger-avec-motif-charge-validee-extou-apres.html | Charge corrigée · PILIQI | écran
+    images-module-10 N10.1-fenetre-corriger-avec-motif-charge-validee-extou.html | Corriger avec un motif · PILIQI | écran
+    images-module-10 N10.1-fenetre-piece-charge-apercu-piece-detail-charge.html | La pièce d’une charge · PILIQI | écran
+    images-module-10 N10.1-fenetre-types-charge-types-habituels-coches-type.html | Types de charge · PILIQI | écran
+## N10.10 1 fen: []
+    images-module-10 N10.10-etat-annuel-des-trajets-sans-trajet.html | État annuel des trajets | écran
+    images-module-10 N10.10-etat-annuel-des-trajets.html | État annuel des trajets | écran
+## N10.11 21 fen: []
+    images-module-10 N10.11-trajet-dans-les-charges-refus-carte-grise.html | Charges · trajets | écran
+    images-module-10 N10.11-trajet-dans-les-charges-sans-trajet.html | Charges · trajets | écran
+    images-module-10 N10.11-trajet-dans-les-charges.html | Charges · trajets | écran
+## N10.3 0 fen: []
+    images-module-10 N10.3-charges-societe-m-brunet-ferme-val-regime-agrico.html | Charges · M. Brunet, Ferme du Val · PILIQI | écran
+    images-module-10 N10.3-charges-societe-s-carpentier-domaine-cedres-regi.html | Charges · S. Carpentier, Domaine des Cèdres · PILIQI | écran
+## N10.4 8 fen: ['Déposer une note de frais', 'Ajouter un trajet', 'Remplacer la pièce']
+    images-module-10 N10.4-aucune-note.html | Mes notes de frais | écran
+    images-module-10 N10.4-deposer-une-note.html | Mes notes de frais | écran
+    images-module-10 N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi-apres.html | Trajet déposé · PILIQI | écran
+    images-module-10 N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi.html | Ajouter un trajet · PILIQI | écran
+    images-module-10 N10.4-lecture-seule.html | Mes notes de frais | écran
+    images-module-10 N10.4-mes-notes-de-frais.html | Mes notes de frais | écran
+    images-module-10 N10.4-piece-deja-deposee.html | Mes notes de frais | écran
+    images-module-10 N10.4-remplacer-la-piece.html | Mes notes de frais | écran
+## N10.6 0 fen: []
+    images-module-10 N10.6-charges-societe-vues-administrateur-selection-et.html | Charges · vues par A. Morel · PILIQI | écran
+## N10.8 2 fen: ['Ajouter un trajet']
+    images-module-10 N10.8-ajouter-un-trajet-premier-trajet.html | Ajouter un trajet | écran
+    images-module-10 N10.8-ajouter-un-trajet-refus-kilometres.html | Ajouter un trajet | écran
+    images-module-10 N10.8-ajouter-un-trajet.html | Ajouter un trajet | écran
+## N10.9 6 fen: ['Confirmer avec votre mot de passe']
+    images-module-10 N10.9-fenetre-changer-l-adresse-de-contact-apres.html | Adresse de contact enregistrée · PILIQI | écran
+    images-module-10 N10.9-fenetre-changer-l-adresse-de-contact.html | Changer l’adresse de contact · PILIQI | écran
+    images-module-10 N10.9-fenetre-changer-le-nom-apres.html | Nom changé · PILIQI | écran
+    images-module-10 N10.9-fenetre-changer-le-nom.html | Changer le nom · PILIQI | écran
+    images-module-10 N10.9-mes-vehicules-refus-format.html | Mes véhicules | écran
+    images-module-10 N10.9-mes-vehicules-vide.html | Mes véhicules | écran
+    images-module-10 N10.9-mes-vehicules.html | Mes véhicules | écran
+## N20.2 24 fen: ['Types de charge']
+    images-module-20b N20.2-fenetre-types-charge-societe-liste-types-societe.html | Types de charge de la société · PILIQI | écran
+## N20.6 31 fen: ['Corriger avec un motif', 'Supprimer la charge', 'Écrire les chiffres']
+    images-module-20 N20.6-email-compte-bancaire-a-confirmer.html | E-mail : compte bancaire d’un fournisseur à confirmer | écran
+    images-module-20 N20.6-email-compte-bancaire-confirme.html | E-mail : compte bancaire d’un fournisseur confirmé | écran
+    images-module-20 N20.6-email-compte-bancaire-enregistre.html | E-mail : compte bancaire d’un fournisseur enregistré | écran
+    images-module-20 N20.6-email-compte-bancaire-refuse.html | E-mail : compte bancaire d’un fournisseur refusé | écran
+    images-module-20 N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres.html | Charge corrigée · PILIQI | écran
+    images-module-20 N20.6-fenetre-corriger-charge-validee-motif-obligatoir.html | Fenêtre corriger une charge validée · PILIQI | écran
+    images-module-20b N20.6-confirmation-suppression-charge-valider-apres.html | Charge supprimée · PILIQI | écran
+    images-module-20b N20.6-confirmation-suppression-charge-valider.html | Supprimer une charge à valider · PILIQI | écran
+    images-module-20b N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres.html | Chiffres de la charge écrits · PILIQI | écran
+    images-module-20b N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif.html | Écrire les chiffres d’une charge · PILIQI | écran
+## N2b 12 fen: ['Ajouter un véhicule']
+    images-module-2b N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres.html | Véhicule ajouté · PILIQI | écran
+    images-module-2b N2b-fenetre-ajouter-vehicule-profil-type-puissance-i.html | Ajouter un véhicule · PILIQI | écran
+## N9.7 39 fen: ['Supprimer la charge', 'Pièce de la charge']
+    images-module-09 N9.7-confirmation-supprimer-charge-valider-apres.html | Charge supprimée · charges de novembre · PILIQI | écran
+    images-module-09 N9.7-confirmation-supprimer-charge-valider.html | Supprimer une charge · confirmation · PILIQI | écran
+    images-module-09 N9.7-lecture-piece-charge-ecran-lecture-pieces.html | Pièce de la charge · lecture · PILIQI | écran
+## X9.1 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.1-charge-loyer.html | Charge LOY-2027-12-0418 | écran
+## X9.10 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.10-charge-cadeaux.html | Charge FC-2027-1342 | écran
+## X9.2 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.2-charge-electricite.html | Charge EL-2027-11-47112 | écran
+## X9.3 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.3-charge-telephone.html | Charge TP-2027-11-308841 | écran
+## X9.4 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.4-charge-honoraires.html | Charge FAC-CAB-2027-000294 | écran
+## X9.5 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.5-charge-gazole.html | Charge SC-2027-0092417 | écran
+## X9.6 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.6-charge-hotel.html | Charge HPE-2027-6218 | écran
+## X9.7 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.7-charge-fournitures.html | Charge IR-2027-04418 | écran
+## X9.8 25 fen: ['Charge à valider']
+    images-module-09-exemples X9.8-charge-sous-traitance.html | Charge MLG-2027-0233 | écran

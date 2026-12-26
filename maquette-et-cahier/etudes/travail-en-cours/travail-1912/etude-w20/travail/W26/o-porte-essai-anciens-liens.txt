@@ -1,0 +1,25 @@
+24 problème(s)
+R18.1-onglets-role-sans-acces-paie-0633-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0633
+R18.1-onglets-role-sans-acces-juridique-0633-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0633
+R18.1-onglets-role-sans-acces-juridique-0427-sarah-v « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-estimation-preparee : la cible est du compte Paul R., la page de Sarah V.
+R18.1-onglets-role-sans-acces-paie-0512-paul-r « Conseil et IS » (W26a-liens) → 18:R18.1-onglets-societe-suspendue : un onglet ouvre l’état d’un autre cas (suspendu)
+R18.1-onglets-role-sans-acces-juridique-0512-paul-r « Conseil et IS » (W26a-liens) → 18:R18.1-onglets-societe-suspendue : un onglet ouvre l’état d’un autre cas (suspendu)
+R18.1-onglets-lien-termine-paie-0731-claire-d « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-dossier-non-lie : un onglet ouvre le dossier 0719 depuis le dossier 0731
+R18.1-onglets-role-sans-acces-paie-0655-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0655
+R18.1-onglets-role-sans-acces-juridique-0655-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0655
+R18.1-onglets-proprietaire-juridique-0641-claire-d « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-estimation-remise : un onglet ouvre le dossier 0427 depuis le dossier 0641
+R18.1-onglets-proprietaire-juridique-0641-claire-d « Ouvrir la décision » (W26a-liens) → 18:N18.3-apercu-document-juridique-depose-recepisse-depot : la cible est du compte Marc L., la page de Claire D.
+R18.1-onglets-proprietaire-juridique-0641-claire-d « Ouvrir le récépissé » (W26a-liens) → 18:N18.3-apercu-document-juridique-depose-recepisse-depot : la cible est du compte Marc L., la page de Claire D.
+R18.1-onglets-sans-mission-juridique-0633-claire-d « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-estimation-remise : un onglet ouvre le dossier 0427 depuis le dossier 0633
+R18.1-onglets-role-sans-acces-paie-0731-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0731
+R18.1-onglets-role-sans-acces-juridique-0731-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0731
+R18.1-onglets-role-sans-acces-paie-0641-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0641
+R18.1-onglets-role-sans-acces-juridique-0641-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0641
+R18.1-onglets-role-sans-acces-paie-0655-paul-r « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-dispense-du-4e-acompte : un onglet ouvre le dossier 0633 depuis le dossier 0655
+R18.1-onglets-role-sans-acces-juridique-0655-paul-r « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-dispense-du-4e-acompte : un onglet ouvre le dossier 0633 depuis le dossier 0655
+R18.1-onglets-role-sans-acces-paie-0427-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0427
+R18.1-onglets-role-sans-acces-juridique-0427-ines-b « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice : un onglet ouvre le dossier 0512 depuis le dossier 0427
+R18.1-onglets-role-sans-acces-paie-0731-paul-r « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-dispense-du-4e-acompte : un onglet ouvre le dossier 0633 depuis le dossier 0731
+R18.1-onglets-role-sans-acces-juridique-0731-paul-r « Conseil et IS » (W26a-liens) → 18:R18.1-conseil-et-is-dispense-du-4e-acompte : un onglet ouvre le dossier 0633 depuis le dossier 0731
+R18.1-onglets-role-sans-acces-juridique-0702-sarah-v « Paie et DSN » (W26a-liens) → 18:N18.2-cabinet-dossier-sans-signataire : un onglet ouvre une page à fenêtre ouverte
+R18.1-onglets-role-sans-acces-conseil-0702-sarah-v « Paie et DSN » (W26a-liens) → 18:N18.2-cabinet-dossier-sans-signataire : un onglet ouvre une page à fenêtre ouverte

@@ -1,0 +1,359 @@
+289
+dict_keys(['id', 'points', 'sorte', 'classe', 'abonnements', 'fichiers', 'resume', 'option_a', 'disparait', 'option_b', 'ou', 'source_loi', 'loi_a_relire', 'gravite', 'note'])
+##### S008 option-a [('isolation-et-lectures.md', None)] ['G1-8']
+RESUME: Isolation : la recherche d'un document par son numéro tapé
+OPTION_A: à la fin de `isolation-et-lectures.md` :
+
+Un numéro de document tapé ou lu à la douchette (bon d'avoir, ticket à transformer en facture, document à rembourser) se cherche seulement dans l'établissement actif, par une requête filtrée par lui ; un numéro d'un autre établissement ou d'une autre société, ou qui n'existe pas, rend le même message par le même chemin du code, sans autre lecture : « Aucun document ne porte ce numéro. » ; un test le vérifie pour chaque champ.
+DISPARAIT: 
+##### S048 option-a [('isolation-espace-de-la-societe.md', 28)] ['G2-7']
+RESUME: Chiffre d'affaires du seuil du rythme de la CA3
+OPTION_A: isolation-espace-de-la-societe.md l. 28 devient :
+    - dans l'« À faire » de l'espace de la société, pour le propriétaire et l'administrateur qui peut modifier les réglages fiscaux, au trimestriel, le seul fait que le chiffre d'affaires HT de ses établissements situés dans un territoire de la TVA (voir « TVA exigible et régimes de TVA », « Rythme de la CA3 »), ventes nettes des avoirs, dépasse 1 000 000 € sur l'année civile précédente ou 1 100 000 € sur l'année en cours, avec le mois du dépassement, sans aucun montant ;
+
+(texte du rapport : les territoires de la TVA, comme le dit la règle du thème. Texte qui remplace, dans `isolation-espace-de-la-societe.md` l. 28, « de tous les établissements de la société » :
+
+« de ses établissements situés dans un territoire de la TVA (voir « TVA exigible et régimes de TVA », « Rythme de la CA3 ») ».)
+DISPARAIT: 
+##### S082 loi-a-relire [('comptabilite.md', None), ('production-comptable-du-cabinet.md', 19)] ['G2-46', 'G4-58']
+RESUME: Numéros d'articles du plan comptable général cités (dont PCG 1031-4) non vérifiés.
+OPTION_A: `comptabilite.md` cite PCG, art. 1011-2, 1011-5, 1021-1, 1021-2, 1031-1 à 1031-4, 1032-1, 1032-2, 1213, 1214-46, 1214-47, 1221-60, 1222-70 et 811-7. La nouvelle numérotation existe (le plan 2025 de l'ANC cite « l'article 1121-1 du règlement ANC n° 2014-03 ») ; chaque numéro n'a pas pu être lu (Légifrance refuse ; texte consolidé de l'ANC non lu). « 811-7 » a la forme de l'ancienne numérotation : à relire au lot.
+DISPARAIT: 
+##### S083 loi-a-relire [('comptabilite.md', 63), ('production-comptable-du-cabinet.md', 25)] ['G2-47', 'G2-55', 'G4-50']
+RESUME: Format du FEC : 18 champs justes, forme incomplète, code de l'établissement et tableaux de trésorerie non relus.
+OPTION_A: BOFiP, BOI-CF-IOR-60-40-20 (version du 07/06/2017, https://bofip.impots.gouv.fr/bofip/9028-PGP.html) : § 70, une donnée absente reste vide, jamais « 0 » ni des espaces ; § 210, montants en euros, exemples avec la virgule ; § 240, `EcritureLet` et `DateLet` ; § 370, nom `SIRENFECAAAAMMJJ`. Le séparateur, le codage des caractères et le séparateur décimal sont fixés par l'art. A. 47 A-1, VI et XII, non lu : voir G2-55.
+DISPARAIT: 
+##### S094 editeur [('inscription-et-verification.md', None), ('abonnements.md', 90), ('abonnements-formules.md', 63), ('societe-et-etablissements.md', 28), ('isolation-et-lectures.md', 82)] ['G3-1', 'G3-40']
+RESUME: Société effacée ou révoquée : elle garde son SIREN et ses SIRET, mais le message de la réactivation dit « inscrivez-la de nouveau », ce qu'aucun index unique ne permet.
+OPTION_A: à écrire à la fin de « Vérification de la société » (`inscription-et-verification.md`) :
+
+Le SIREN est unique parmi les sociétés qui ne sont ni effacées ni révoquées (index unique partiel). Une société effacée ou révoquée garde sa ligne, son SIREN, ses SIRET et ses codes d'établissement. Une nouvelle inscription du même SIREN crée une autre société, qui peut reprendre ces SIRET, mais jamais un code d'établissement déjà porté sous ce SIREN, pour qu'aucun numéro de document ne soit redonné.
+
+À corriger aussi :
+- `societe-et-etablissements.md` l. 28, ajouter : « … sauf à un établissement de la société qui inscrit de nouveau le même SIREN après l'effacement ou la révocation de la première » ;
+- `isolation-et-lectures.md` l. 82 : « révoquée, effacée ou dont l'éditeur a corrigé le SIREN ».
+DISPARAIT: 
+##### S095 option-a [('cabinets.md', None), ('cabinets.md', 46), ('cabinets.md', 43), ('abonnements-formules.md', 51), ('abonnements-formules.md', 66)] ['G4-1', 'G3-2', 'G3-29']
+RESUME: Société invitée par son cabinet hors de la Complète : la règle la fait garder l'invitation « En attente », ce qui est impossible (l'invitation expire en 7 jours, la personne ne choisit que son mot de passe, la société naît validée).
+OPTION_A: (elle suit la décision la plus récente, QM164). Texte prêt à écrire à la fin de cabinets.md :
+« Sur la page de son invitation, la personne choisit aussi sa formule, la Complète proposée d'office, puis voit l'écran « Votre abonnement commence » ; accepter valide la société et commence l'abonnement. Avec la Complète, le lien naît dans la même transaction. Avec une autre formule, la société est validée sans lien : l'invitation passe « En attente », sans expiration, le cabinet la voyant « En attente », sans la raison ; elle devient le lien, avec les établissements et les autorisations de l'invitation, dans la transaction où la société prend la Complète, et prend fin si le cabinet la retire ou si le propriétaire la refuse depuis son espace ; elle s'efface 48 heures après sa fin. »
+
+  Modifier aussi deux lignes :
+  - l. 46 : remplacer « ne choisit que son mot de passe » par « ne choisit que son mot de passe et sa formule » ;
+  - l. 43 : ajouter « , hors l'invitation « En attente » d'une société validée ».
+
+  L'état « En attente » s'ajoute à la liste des états de l'invitation, contrainte en base.
+
+À la suite, venu de G3-2 :
+
+L'« À faire » de l'espace de la société dit : « [Cabinet] attend votre lien : le lien avec un cabinet est dans la Complète. », avec « Changer votre formule et vos options ».
+
+Une demande de rattachement reçue par une société hors de la Complète s'affiche dans le même « À faire ». Sa page propose « Passer à la Complète et accepter » : un seul geste, avec les gardes d'un changement de formule (G3-45). La demande expire après 7 jours.
+DISPARAIT: 
+##### S129 option-a [('cabinets.md', 92), ('abonnements-formules.md', 66)] ['G3-43', 'G4-14']
+RESUME: cabinets.md l. 92 (abonnement d'un cabinet) remplacée par abonnements-formules.md l. 66 et l. 50 : les deux rapports proposent un texte différent.
+OPTION_A: L'abonnement d'un cabinet suit sa formule, ses membres comptant comme ses comptes. Chaque client, invité ou venu par la déclaration de son expert-comptable, paie le sien. Le lien avec un cabinet et la déclaration d'un expert-comptable ne valent que dans la Complète du client (voir G3-2 pour l'invitation). Un client qui quitte la Complète voit le lien finir le jour où la baisse prend effet.
+DISPARAIT: « compte ses établissements comme ceux de toute société ».
+##### S170 loi-a-relire [('donnees-personnelles.md', None), ('equipe-du-cabinet.md', 61)] ['G3-89', 'G4-58']
+RESUME: RGPD (art. 28, sous-traitance, dont la paie) et clauses types non relus.
+OPTION_A: **Non relus en source officielle.** Ils sont cohérents avec ce que je sais de ces textes :
+- RGPD, art. 5, 12, 14, 15, 17 à 21, 28, 30, 33, 37 et 87 ;
+- décision d'exécution (UE) 2021/915 : clause 7.7, option 2 ; clause 9.2 ; clause 10, d.
+
+L'art. 37 n'oblige pas PILIQI à désigner un délégué : la désignation est un choix, ce que la règle permet.
+DISPARAIT: 
+##### S171 loi-a-relire [('administration-de-l-editeur.md', 67), ('donnees-personnelles.md', 45), ('connexion-et-securite.md', 35), ('echanges-cabinet-client.md', 25)] ['G3-90']
+RESUME: CNIL, délibération n° 2021-122, § 8 (journaux d'un an) ; décret n° 2019-341 (NIR) ; ordonnance n° 45-2138, art. 21
+OPTION_A: **Non relus.** Ils sont cohérents avec la pratique connue.
+DISPARAIT: 
+##### S184 option-a [('cabinets.md', 69), ('abonnements-formules.md', None)] ['G4-3']
+RESUME: Société résiliée ou hors de la Complète : déclarer, désigner, accepter
+OPTION_A: cabinets.md l. 69 devient :
+  - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend son code.
+
+(texte du rapport : Texte prêt à écrire dans cabinets.md, à la place de l. 69 :
+« Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend son code. »
+
+  Puis, à la fin de abonnements-formules.md :
+« La suspension et la résiliation ne sont pas une baisse : le lien ou la déclaration qui dure continue en lecture (voir « Le cabinet hors des établissements ») ; une société résiliée ne déclare plus, ne désigne plus et n'accepte plus de demande. Une société hors de la Complète qui reçoit une demande de rattachement ou veut désigner un cabinet voit « Le lien avec un cabinet est dans la Complète. » et « Passer à la Complète » ; la demande reste ouverte pendant son délai. »)
+DISPARAIT: 
+##### S185 option-a [('missions-du-cabinet.md', 46)] ['G4-4']
+RESUME: Foyer fiscal du dirigeant : donnée du cabinet ou lue par la société ?
+OPTION_A: Le foyer fiscal ne se lit jamais depuis une société. Textes prêts à écrire :
+  - isolation-cabinets.md l. 53 :
+« les données de paie, pour les seuls comptes que désigne « Comptes et équipe » ; jamais le foyer fiscal d'un dirigeant, dossier du cabinet sans lien avec la société (voir « Autres missions du cabinet ») ; »
+  - cabinet-hors-des-etablissements.md l. 38 : retirer « et le foyer fiscal » ;
+  - comptes-et-equipe.md l. 71 :
+« Paie : côté société, elle se lit par le propriétaire et par les comptes à qui il coche l'autorisation de société « Paie » ; côté cabinet, par les rôles du dossier que désigne « Cabinets d'expertise comptable ». Le foyer fiscal d'un dirigeant n'est jamais une donnée de la société. »
+DISPARAIT: 
+##### S186 option-a [('isolation-cabinets.md', 54)] ['G4-5']
+RESUME: Pièces de paie : ligne de la société ou livrable, et qui les lit
+OPTION_A: isolation-cabinets.md l. 54 devient :
+      - les pièces de paie ne se remettent pas comme un livrable : ce sont les lignes de la société que le cabinet dépose sous le partage « paie » (voir « Autres missions du cabinet »), lues dans « Rémunérations » par les comptes que désigne « Comptes et équipe », un administrateur d'une sélection pour les seuls établissements employeurs de sa portée ; un échange « Paie » et ses pièces jointes, qui peuvent viser tout établissement, ne se lisent que par le propriétaire et les comptes qui ont « Paie » et l'accès à tous les établissements ;
+
+(texte du rapport : Texte prêt à écrire dans isolation-cabinets.md, à la place de l. 54 :
+« les pièces de paie ne se remettent pas comme un livrable : ce sont les lignes de la société que le cabinet dépose sous le partage « paie » (voir « Autres missions du cabinet »), lues dans « Rémunérations » par les comptes que désigne « Comptes et équipe », un administrateur d'une sélection pour les seuls établissements employeurs de sa portée ; un échange « Paie » et ses pièces jointes, qui peuvent viser tout établissement, ne se lisent que par le propriétaire et les comptes qui ont « Paie » et l'accès à tous les établissements ; »)
+DISPARAIT: 
+##### S187 option-a [('missions-du-cabinet.md', 15), ('missions-du-cabinet.md', 50)] ['G4-6']
+RESUME: Propriétaire du cabinet : onglets « Juridique » et « Conseil et IS »
+OPTION_A: Texte prêt à écrire, à la fin de missions l. 15 :
+« Le propriétaire du cabinet sans ces rôles lit les onglets « Juridique » et « Conseil et IS » de tout dossier, sans aucun geste ; de « Paie et DSN », seulement les totaux du mois et l'état des DSN. »
+
+  Et à la fin de l. 50 :
+« … des seuls dossiers où le membre est juriste ou signataire et, pour le propriétaire, de tous les dossiers qui ont la mission juridique, en lecture ; « Aucun dossier » à qui n'en a pas. »
+DISPARAIT: 
+##### S188 option-a [('production-comptable-du-cabinet.md', None)] ['G4-7']
+RESUME: Plan de comptes d'un dossier et propositions d'écritures
+OPTION_A: Texte prêt à écrire à la fin de production-comptable-du-cabinet.md :
+« Le plan standard d'un cabinet part de la liste datée des comptes de PILIQI, qu'il garde entière et complète de ses subdivisions ; pour chaque compte de PILIQI, le propriétaire peut désigner l'une de ses subdivisions comme compte des propositions, dans une table datée du cabinet, en ajout seul ; une proposition prend ce compte, sinon celui de PILIQI ; un compte de PILIQI ne se retire jamais d'un plan standard, ce que la base garantit ; dans un dossier, « la liste en vigueur » est le plan du dossier. »
+DISPARAIT: 
+##### S189 option-a [('isolation-cabinets.md', 19)] ['G4-8']
+RESUME: Établissements d'un client lié montrés au cabinet
+OPTION_A: Texte prêt à écrire, à la place de la fin de isolation-cabinets l. 19 :
+« … et des seuls établissements que le lien de chacun ouvre (nom, code, ville, statut), jamais un établissement non choisi ni le nombre des établissements du client ; »
+DISPARAIT: 
+##### S190 option-a [('cabinets.md', None)] ['G4-9']
+RESUME: Banque, justificatifs et factures électroniques reçues, quand le lien n'ouvre qu'une sélection
+OPTION_A: Texte prêt à écrire à la fin de cabinets.md :
+« Le partage « banque en lecture seule » ne s'offre qu'avec « Tous les établissements, présents et futurs » ; passer à une sélection le retire dans le même geste, après la confirmation « Votre comptable ne verra plus votre banque. », ce que la base garantit ; avec une sélection, un justificatif déposé ou une facture électronique reçue ne s'ouvre que s'il vise un établissement de la sélection. »
+DISPARAIT: 
+##### S192 option-a [('isolation-et-lectures.md', 43)] ['G4-12']
+RESUME: À qui sont les tables d'échanges d'un lien
+OPTION_A: Texte prêt à écrire dans isolation-et-lectures.md l. 43, à insérer dans la ligne après sa première phrase :
+« Font exception les tables du dossier (fils, messages, demandes et questions du dossier, dépôts, lettres de mission, livrables avant leur copie) : elles sont du cabinet (`BelongsToSociete` sur le cabinet), et le client n'y lit et n'y écrit que par le lien actif, filtré explicitement, aux conditions de « Mon cabinet » ; les échanges d'une déclaration sont des tables de la société. »
+DISPARAIT: 
+##### S193 option-a [('cabinets.md', 59)] ['G4-13']
+RESUME: « Une seule case » pour les factures et les clôtures
+OPTION_A: cabinets.md l. 59 devient :
+  - Pour un cabinet comme pour l'expert-comptable déclaré, « Factures : voir toutes celles de l'établissement » et « Clôtures de caisse : voir toutes celles de l'établissement » sont deux cases, chacune pour toutes les pièces de sa nature de l'établissement, jamais celles d'un seul vendeur ou d'une seule caisse.
+
+(texte du rapport : Texte prêt à écrire, à la place de cabinets l. 59 :
+« Pour un cabinet comme pour l'expert-comptable déclaré, « Factures : voir toutes celles de l'établissement » et « Clôtures de caisse : voir toutes celles de l'établissement » sont deux cases, chacune pour toutes les pièces de sa nature de l'établissement, jamais celles d'un seul vendeur ou d'une seule caisse. »)
+DISPARAIT: 
+##### S194 option-a [('cabinets.md', 15)] ['G4-16']
+RESUME: cabinets.md l. 15, limitée sans le dire par la Complète
+OPTION_A: écrire au début de l. 15 « Dans la Complète du client (voir « Abonnements, suite »), l'expert-comptable de la société… ».
+DISPARAIT: rien en pratique, puisque le cabinet n'existe que dans la Complète. La règle doit pourtant le dire, pour que le code ne lise pas un droit hors de la Complète.
+##### S195 option-a [('cabinets.md', 16), ('equipe-du-cabinet.md', 30)] ['G4-17']
+RESUME: Télétransmission de la DSN, retirée par missions-du-cabinet.md l. 29 et l. 31
+OPTION_A: - cabinets l. 16 :
+« … et la télétransmission de la CA3 au titre du mandat d'un signataire vérifié ; une DSN ne part pas de PILIQI tant que l'éditeur n'en a pas choisi le canal, et le cabinet note celle qu'il dépose hors de PILIQI (voir « Autres missions du cabinet ») ; … »
+  - equipe l. 30 :
+« Chaque télétransmission d'une CA3 et chaque note d'une DSN déposée hors de PILIQI se fait au titre de son mandat et enregistre son nom ; sans signataire valable, rien ne part ni ne se note, et une CA3 ne part qu'après l'accord du client. »
+DISPARAIT: la télétransmission de la DSN.
+##### S196 option-a [('equipe-du-cabinet.md', 34)] ['G4-18']
+RESUME: « Publie les livrables » (equipe-du-cabinet.md l. 34), redéfini par l. 35 et par production l. 36
+OPTION_A: de l. 34** :
+« chef de mission (un au plus) : supervise, valide, vise au niveau 2, clôture les périodes, valide la CA3 et l'envoie au client pour accord, la télétransmet après cet accord, remet les livrables au client (« Remettre au client », voir « Production comptable du cabinet ») ; »
+DISPARAIT: l. 35, qui ne faisait que renommer le geste, et le mot « publier » (il y a un seul geste et un seul nom dans le code).
+##### S197 option-a [('cabinets.md', 43), ('cabinets.md', 44), ('cabinets.md', 46), ('cabinets.md', 50), ('cabinets.md', 51), ('cabinets.md', 69)] ['G4-19']
+RESUME: Lignes de cabinets.md changées sans le dire par les décisions sur la Complète
+OPTION_A: ceux de G4-1, G4-3 et G4-11.
+- **À faire en même temps** : à chaque ligne réécrite, ajouter « Elle remplace cabinets.md l. N », comme le prévoit abonnements-formules.md l. 17, pour qu'un développeur ne code pas l'ancienne version.
+DISPARAIT: 
+##### S198 option-a [('isolation-et-lectures.md', None)] ['G4-20', 'G4-62']
+RESUME: Une ligne qui cite deux sociétés (cabinet et client) : `societe_id` désigne deux sociétés ; lier l'auteur au lien.
+OPTION_A: Texte prêt à écrire à la fin de isolation-et-lectures.md :
+« Une ligne qui cite deux sociétés les tient par le lien. La table des liens (déclarations comprises) porte les unicités (societe_id, id, cabinet_id) et (cabinet_id, id, societe_id). Une ligne de la société cliente que le cabinet écrit vise le lien par (societe_id, lien_id, cabinet_id) et son auteur par (cabinet_id, user_id). Une ligne du cabinet que le client écrit porte `client_societe_id`, vise le lien par (societe_id, lien_id, client_societe_id) vers (cabinet_id, id, societe_id) et son auteur par (client_societe_id, user_id). La base exige exactement un auteur, et `app:verifier-isolation` contrôle chaque table qui porte deux sociétés. »
+DISPARAIT: 
+##### S199 option-a [('isolation-et-lectures.md', None)] ['G4-21']
+RESUME: Références à une pièce de plusieurs natures possibles
+OPTION_A: Texte prêt à écrire à la fin de isolation-et-lectures.md :
+« Une ligne qui peut viser des pièces de plusieurs natures porte une colonne par nature (facture_id, avoir_id, paiement_id, cloture_id, facture_achat_id, avoir_fournisseur_id, fiche_stock_id…), chacune avec sa clé composée (etablissement_id, x_id) vers l'unicité (etablissement_id, id) de sa table, et une contrainte qui exige exactement une colonne remplie ; une charge, pièce de la société, se vise par (societe_id, charge_id) ; jamais une paire (type, id) sans clé. »
+DISPARAIT: 
+##### S201 option-a [('cabinets.md', None)] ['G4-23']
+RESUME: Un seul lien ou une seule déclaration par société, garanti par la base
+OPTION_A: Texte prêt à écrire à la fin de cabinets.md :
+« Une société a au plus un lien actif ou une déclaration en cours, ce que garantit un index unique partiel sur la table des liens ; chaque geste qui crée, rattache ou termine un lien ou une déclaration, la tâche de chaque heure comprise, verrouille d'abord la ligne de la société et relit l'état ; il y a au plus une demande ouverte entre une société et un cabinet, par un index unique partiel ; chaque paire de gestes a son test du groupe `concurrence`. »
+DISPARAIT: 
+##### S202 option-a [('isolation-cabinets.md', None)] ['G4-24']
+RESUME: Table des invitations et des demandes de lien
+OPTION_A: Texte prêt à écrire à la fin de isolation-cabinets.md :
+« Les invitations et demandes de lien sont une table du cabinet (`BelongsToSociete` sur le cabinet) : SIREN invité, `client_societe_id` quand ce SIREN est inscrit (nul sinon), sens, état, dates ; la société lit et répond aux siennes par une requête filtrée explicitement par `client_societe_id` égal à la société active, limitée aux colonnes de « Pour le propriétaire d'une société » ; au plus une demande ouverte par (cabinet, SIREN), par un index unique partiel. »
+DISPARAIT: 
+##### S203 option-a [('isolation-et-lectures.md', None)] ['G4-25']
+RESUME: Relire et verrouiller le lien avant une écriture du comptable
+OPTION_A: Texte prêt à écrire à la fin de isolation-et-lectures.md :
+« Tout geste d'un compte du cabinet ou de l'expert-comptable déclaré qui lit ou écrit chez le client relit, dans sa transaction, la ligne du lien, verrouillée en partage, et vérifie qu'il est actif, que la case ou le partage et l'établissement visés sont encore ouverts et que le rôle du compte l'autorise encore ; la fin du lien, le retrait d'une case, d'un partage ou d'un établissement et le changement d'un rôle verrouillent la ligne du lien en écriture ; chaque paire a son test du groupe `concurrence`. »
+DISPARAIT: 
+##### S204 option-a [('isolation-cabinets.md', 74)] ['G4-26']
+RESUME: Compte de paiement des impôts changé après l'accord sur la CA3
+OPTION_A: isolation-cabinets.md l. 74 devient :
+    - au moment de télétransmettre une CA3, le compte de paiement des impôts que le propriétaire a choisi dans son accord (titulaire, IBAN, BIC), lu dans la société par la tâche du partenaire EDI, depuis son contexte, filtré par la société du lien actif et l'uuid du compte, jamais gardé dans le cabinet, l'équipe du dossier n'en lisant que les quatre derniers chiffres ; ni les réglages fiscaux communs que lit le cabinet, ni leur note au dossier ne portent ces comptes, dont un changement ne s'y dit que par « Comptes de paiement des impôts modifiés » et les quatre derniers chiffres, écrit par une tâche de PILIQI comme la note d'un réglage fiscal commun (décision de Claude du 13/12/2026) ; Un compte de paiement des impôts ne se modifie jamais : un changement crée un nouveau compte, avec un nouvel uuid, l'ancien restant, marqué « Retiré le JJ/MM/AAAA », en ajout seul ; la tâche du partenaire EDI refuse de télétransmettre si le compte de l'accord est retiré, l'accord tombant, avec « Le compte choisi pour le paiement a changé : donnez de nouveau votre accord. » dans l'« À faire » du propriétaire et du chef de mission.
+
+(texte du rapport : Texte prêt à écrire dans isolation-cabinets.md, à la fin de l. 74 :
+« Un compte de paiement des impôts ne se modifie jamais : un changement crée un nouveau compte, avec un nouvel uuid, l'ancien restant, marqué « Retiré le JJ/MM/AAAA », en ajout seul ; la tâche du partenaire EDI refuse de télétransmettre si le compte de l'accord est retiré, l'accord tombant, avec « Le compte choisi pour le paiement a changé : donnez de nouveau votre accord. » dans l'« À faire » du propriétaire et du chef de mission. »)
+DISPARAIT: 
+##### S205 option-a [('equipe-du-cabinet.md', None)] ['G4-27', 'G4-64']
+RESUME: « Signataire valable », « lien actif », « cabinet actif » : jamais définis ; un signataire suspendu est-il valable ?
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« Un signataire dont le compte est suspendu n'est pas valable tant que dure la suspension : rien ne part ni ne se note en son nom, et l'« À faire » du propriétaire du cabinet dit « [Dossier] n'a pas de signataire valable : désignez-en un. » »
+DISPARAIT: 
+##### S206 option-a [('equipe-du-cabinet.md', None)] ['G4-28']
+RESUME: Dossier sans équipe : à qui va son « À faire »
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« Tant qu'un dossier n'a pas de signataire, chaque entrée de son « À faire » va au propriétaire du cabinet, en tête « Composez l'équipe de [dossier]. » ; un rôle sans titulaire renvoie ses entrées au rôle au-dessus de lui (assistant, collaborateur comptable, chef de mission, signataire, puis propriétaire). »
+DISPARAIT: 
+##### S208 option-a [('echanges-cabinet-client.md', None)] ['G4-32']
+RESUME: Demandes et questions ouvertes au moment du rattachement
+OPTION_A: Texte prêt à écrire à la fin de echanges-cabinet-client.md :
+« Au rattachement, chaque fil, demande et question du dossier ouverts de la déclaration se ferment du côté de la société, marqués « Repris par [cabinet] le JJ/MM/AAAA », et continuent seulement dans leur copie du dossier, à laquelle la société répond dans « Mon cabinet » ; les copies portent le nom et la qualité de leurs auteurs, écrits, sans clé vers les comptes retirés. »
+DISPARAIT: 
+##### S209 option-a [('equipe-du-cabinet.md', None)] ['G4-33']
+RESUME: Changement de l'établissement de facturation d'un dossier
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« Le dossier garde l'historique de ses établissements de facturation, en ajout seul (établissement, fiche client visée par (etablissement_id, client_id), date) ; changer d'établissement crée, dans la même transaction, la fiche client dans le nouvel établissement ou reprend celle qui y existe ; l'onglet « Mission » lit les factures de chaque ligne de l'historique, chacune filtrée par son établissement et sa fiche. »
+DISPARAIT: 
+##### S210 option-a [('equipe-du-cabinet.md', None)] ['G4-34']
+RESUME: Fiche client créée par un membre sans accès à l'établissement
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« La fiche client d'un dossier se crée par le propriétaire du cabinet ou par un membre de l'équipe du dossier qui a, dans l'établissement de facturation, l'autorisation de créer un client ; la facture d'honoraires s'émet par un compte autorisé à vendre dans cet établissement, comme toute facture. »
+DISPARAIT: 
+##### S211 option-a [('cabinets.md', None)] ['G4-35']
+RESUME: « Par jour » et « 7 jours »
+OPTION_A: Texte prêt à écrire à la fin de cabinets.md :
+« Ces délais se comptent en instants UTC : une invitation ou une demande expire 7 × 24 heures après son envoi ; « 50 par jour » se compte sur les 24 heures glissantes qui précèdent ; le renouvellement est permis 7 × 24 heures après le refus, le retrait ou l'expiration. »
+DISPARAIT: 
+##### S212 option-a [('echanges-cabinet-client.md', 20)] ['G4-36']
+RESUME: Questions sur les pièces d'un membre retiré
+OPTION_A: echanges-cabinet-client.md l. 20 devient :
+    - Les demandes ouvertes d'un membre retiré de l'équipe restent ouvertes et reviennent au chef de mission, ou au signataire quand le dossier n'en a pas ou que la demande est marquée « Paie » (décision de Claude du 13/12/2026). Les questions ouvertes d'un membre retiré sur les pièces suivent ses demandes.
+
+(texte du rapport : Texte prêt à écrire, à la fin de echanges l. 20 :
+« Les questions ouvertes d'un membre retiré sur les pièces suivent ses demandes. »)
+DISPARAIT: 
+##### S213 option-a [('equipe-du-cabinet.md', None)] ['G4-37']
+RESUME: Rentabilité d'un dossier : la formule
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« La rentabilité d'un dossier, par mission et par exercice, est le rapport des honoraires HT facturés au dossier (factures moins avoirs de sa fiche client, dans ses établissements de facturation) aux heures saisies : « [n] € HT par heure », calculé à la lecture, sans aucun taux horaire ni salaire. »
+DISPARAIT: 
+##### S214 option-a [('equipe-du-cabinet.md', None)] ['G4-38']
+RESUME: Revues de la vigilance : quand une revue est « échue »
+OPTION_A: Texte prêt à écrire à la fin de equipe-du-cabinet.md :
+« Le propriétaire ou le responsable du dispositif fixe, dans les réglages du cabinet, le délai de revue de chaque niveau de risque, en mois, daté, en ajout seul ; chaque revue date la suivante ; une revue passée sa date est « échue » et entre à l'« À faire » du signataire et du responsable du dispositif ; PILIQI ne propose aucun délai par défaut. »
+DISPARAIT: 
+##### S215 option-a [('cabinets.md', 90)] ['G4-39']
+RESUME: Révocation de la société cliente
+OPTION_A: cabinets.md l. 90 devient :
+  - La déclaration prend fin aussi, ses comptes retirés, quand le propriétaire la retire et à la révocation de la société. La révocation d'une société cliente met fin de même à son lien, avec les effets d'une fin décidée du côté du client ; le message au cabinet dit seulement « Le lien avec [dénomination] (SIREN [SIREN]) a pris fin le JJ/MM/AAAA. »
+
+(texte du rapport : Texte prêt à écrire dans cabinets.md, à la fin de l. 90 :
+« La révocation d'une société cliente met fin de même à son lien, avec les effets d'une fin décidée du côté du client ; le message au cabinet dit seulement « Le lien avec [dénomination] (SIREN [SIREN]) a pris fin le JJ/MM/AAAA. » »)
+DISPARAIT: 
+##### S216 option-a [('cabinet-hors-des-etablissements.md', None)] ['G4-40']
+RESUME: Export d'un journal : quelle case et quels rôles
+OPTION_A: Texte prêt à écrire à la fin de cabinet-hors-des-etablissements.md :
+« L'export d'un journal ne demande que la case des pièces qu'il liste, jamais « Documents », qui ne vaut que pour les ZIP et CSV des téléchargements par période ; il se fait par le propriétaire, le signataire, le chef de mission et le collaborateur comptable, jamais par l'assistant ni par la consultation. »
+DISPARAIT: 
+##### S217 option-a [('echanges-cabinet-client.md', None)] ['G4-41']
+RESUME: Échanges « Paie » de l'expert-comptable déclaré
+OPTION_A: Texte prêt à écrire à la fin de echanges-cabinet-client.md :
+« L'expert-comptable déclaré lit et écrit les échanges « Paie » seulement sous le partage « paie » ; sans ce partage, il n'en crée pas et ne lit plus ceux qui existent. »
+DISPARAIT: 
+##### S218 loi-fausse [('production-comptable-du-cabinet.md', 33)] ['G4-42', 'G4-43']
+RESUME: Dates des déclarations de résultats BIC et BNC (« deuxième jour ouvré qui suit le 1er avril », fausse) et du solde de l'impôt sur les sociétés (règle générale sans le cas du 31 décembre) dans production-comptable-du-cabinet.md l. 33.
+OPTION_A: production-comptable-du-cabinet.md l. 33 devient :
+  - Règles légales : liasse et déclaration de résultat de l'impôt sur les sociétés dans les trois mois de la clôture, le deuxième jour ouvré qui suit le 1er mai pour une clôture au 31 décembre (CGI, art. 223) ; déclarations de résultats des bénéfices industriels et commerciaux et des bénéfices non commerciaux, le deuxième jour ouvré qui suit le 1er mai, la date retenue étant celle du calendrier publié (art. 175) ; acomptes de l'impôt sur les sociétés les 15 mars, 15 juin, 15 septembre et 15 décembre, relevé de solde le 15 du quatrième mois qui suit la clôture, le 15 mai pour une clôture au 31 décembre ou sans clôture dans l'année (art. 1668) ; approbation et dépôt des comptes (voir « Comptabilité de la société », « Comptes annuels ») ; le délai de plus que l'administration accorde aux téléprocédures et le report d'une date qui tombe un samedi, un dimanche ou un jour férié se lisent au calendrier publié (mai 2027 : liasse au 04/05/2027, 19/05/2027 en téléprocédure ; relevé de solde au 18/05/2027).
+DISPARAIT: « le deuxième jour ouvré qui suit le 1er avril, délai prorogé chaque année par l'administration, jamais au-delà du 1er juillet » (le « 1er juillet » n'est lu sur aucune source) ; la règle générale du solde sans le cas du 31 décembre.
+##### S220 loi-a-relire [('missions-du-cabinet.md', 27)] ['G4-45']
+RESUME: Échéance de la DSN (CSS, R. 133-14 et R. 243-6) : JUSTE, un point non relu
+OPTION_A: - **Source** : https://entreprendre.service-public.gouv.fr/vosdroits/F34059 (vérifiée le 04/05/2026 par la DILA) :
+  - la DSN est due le 5 du mois suivant à partir de 50 salariés, le 15 sinon ;
+  - l'échéance est reportée au jour ouvré suivant.
+- La règle (missions-du-cabinet.md l. 27) ajoute que le 5 ne vaut que pour qui paie dans le mois du travail. C'est ce que dit R. 243-6 pour la paie décalée (non relu sur Légifrance).
+- « Elle se dépose chaque mois, même sans salaire versé » : non relu sur une source officielle. Il faut le relire sur net-entreprises.fr (la DSN « néant ») au lot de la paie.
+DISPARAIT: 
+##### S222 option-a [('missions-du-cabinet.md', 43)] ['G4-47']
+RESUME: Taux réduit de l'impôt sur les sociétés (CGI, art. 219, I, b) : À PRÉCISER
+OPTION_A: (missions-du-cabinet.md l. 43) : ajouter « apprécié, pour une société détenue par une société, sur le chiffre d'affaires de son groupe ».
+- Le seuil de 10 M€ et la part de 42 500 € à 15 % sont confirmés. Le capital libéré et les 75 % n'ont pas été relus.
+DISPARAIT: 
+##### S223 loi-a-relire [('missions-du-cabinet.md', 39)] ['G4-48']
+RESUME: Déclaration 2777 et IFU (CGI, art. 117 quater, 242 ter et 1671 C) : JUSTE pour le délai
+OPTION_A: - **Source** : https://www.impots.gouv.fr/node/9698 : la 2777 se dépose dans les 15 premiers jours du mois qui suit le paiement (missions-du-cabinet.md l. 39).
+- Le 15 février pour l'IFU et l'annexe III, art. 49 D, n'ont pas été relus.
+DISPARAIT: 
+##### S224 loi-a-relire [('missions-du-cabinet.md', 41)] ['G4-49']
+RESUME: Dividendes d'un dirigeant travailleur indépendant (CSS, L. 136-3) : À PRÉCISER
+OPTION_A: - **Règle** : missions-du-cabinet.md l. 41.
+- **Sources** : les PDF d'urssaf.fr refusent la lecture (HTTP 503) : `independant-notice-revenus-2026.pdf`, puis `Independant-Notice-revenus-2024.pdf`. Leurs extraits, tels que le moteur de recherche les rend, disent la même chose dans les notices 2023, 2024 et 2026 :
+  - la part au-delà de 10 % du capital social, des primes d'émission et des comptes courants d'associé est soumise aux cotisations ;
+  - le calcul compte aussi les dividendes du conjoint, du partenaire de PACS et des enfants mineurs non émancipés.
+- Le message de la règle oublie ces proches. **Correction** du message :
+« Pour [nom], travailleur indépendant, la part des dividendes perçus par cette personne, son conjoint ou partenaire de PACS et ses enfants mineurs non émancipés, au-delà de 10 % du capital, des primes d'émission et des comptes courants d'associé qu'ils détiennent, est soumise aux cotisations sociales. »
+- L'article à citer (L. 136-3 ou L. 131-6 du CSS) est à relire sur Légifrance, qui refuse la lecture automatique.
+DISPARAIT: 
+##### S226 option-a [('production-comptable-du-cabinet.md', 28), ('equipe-du-cabinet.md', 61)] ['G4-52']
+RESUME: Ordonnance n° 45-2138, art. 18 : À PRÉCISER
+OPTION_A: s** :
+  - production-comptable-du-cabinet.md l. 28 : écrire « suivi de la mention du tableau de l'Ordre de sa circonscription (ordonnance n° 45-2138, art. 18) et de son n° d'inscription » ;
+  - equipe-du-cabinet.md l. 61 : citer l'art. 18 seulement pour la mention du tableau. Le contenu de la lettre de mission relève du décret n° 2012-432, art. 151.
+DISPARAIT: 
+##### S228 loi-a-relire [('equipe-du-cabinet.md', 70)] ['G4-54']
+RESUME: Conservation de la vigilance (CMF, L. 561-12 ; règlement (UE) 2024/1624, art. 77) : À PRÉCISER
+OPTION_A: - **Règle** : equipe-du-cabinet.md l. 70, « se garde cinq ans après la fin de la relation […] puis s'efface ».
+- **Sources** : EUR-Lex refuse la lecture automatique (réponse vide, en HTML puis en PDF, `TXT/PDF/?uri=CELEX:32024R1624` et `?uri=OJ:L_202401624`) ; Légifrance refuse aussi (HTTP 403). Les extraits d'EUR-Lex rendus par le moteur de recherche (fiche `LSU/?uri=CELEX:32024R1624` et texte) disent :
+  - le règlement s'applique au 10/07/2027 ;
+  - art. 77, § 3 : conservation de cinq ans à partir de la fin de la relation, de la transaction occasionnelle ou du refus ; l'autorité de contrôle peut exiger, au cas par cas, une conservation plus longue, de cinq ans au plus ; les données personnelles s'effacent à la fin de la période ;
+  - art. 77, § 4 : des documents liés à une procédure pendante au 10/07/2027 peuvent se garder cinq ans à partir de cette date.
+- Le délai et la date de la règle sont donc justes. Il manque un cas : l'effacement doit pouvoir être retenu. **Correction**, à la fin de l. 70 :
+« L'effacement d'une vigilance se suspend, pour la durée qu'il note (cinq ans au plus), quand le signataire ou le responsable du dispositif note une demande de l'autorité de contrôle ou une procédure en cours, avec sa référence ; la suspension et sa fin s'inscrivent au journal d'audit du cabinet. »
+- Le règlement est une loi à venir déjà publiée. La règle prévoit déjà sa date, et le code doit l'appliquer de lui-même au 10/07/2027.
+DISPARAIT: 
+##### S229 loi-a-relire [('missions-du-cabinet.md', 32)] ['G4-55']
+RESUME: Approbation des comptes (C. com., L. 223-26, L. 223-27, L. 223-31, L. 225-100, L. 227-1 et L. 227-9) : non relu, un point à préciser
+OPTION_A: - **Règle** : missions-du-cabinet.md l. 32. Six mois pour une SARL, une SA et une SAS à associé unique : c'est conforme à ce que je sais.
+- Pour une SAS à plusieurs associés, le délai de six mois de L. 225-100 est en général tenu pour applicable par L. 227-1. La phrase par défaut « six mois, à vérifier dans vos statuts » est donc prudente : la garder.
+- Il faut relire les articles au lot.
+DISPARAIT: 
+##### S230 loi-a-relire [('missions-du-cabinet.md', 34)] ['G4-56']
+RESUME: Renvois R. 221-3 et L. 561-46 : À PRÉCISER, non relu
+OPTION_A: - missions-du-cabinet.md :
+  - l. 34 : R. 221-3 ne vise que les procès-verbaux d'une SNC. Il faut citer aussi R. 223-24 (SARL) et R. 225-106 (SA) ;
+  - l. 36 : L. 561-46 du CMF porte sur le registre des bénéficiaires effectifs ; le guichet unique relève de C. com., L. 123-33.
+- Le code n'est pas touché : ce n'est que le texte d'aide.
+DISPARAIT: 
+##### S231 option-a [('missions-du-cabinet.md', 44)] ['G4-57']
+RESUME: Acomptes de l'impôt sur les sociétés (CGI, art. 1668, 4 bis, 1727 et 1731 ; BOI-IS-DECLA-20-10) : À PRÉCISER
+OPTION_A: de la citation : « (CGI, art. 1727, 1731 et 1731 A) ».
+- La règle « jamais pour une entreprise dont le chiffre d'affaires atteint 250 millions d'euros » doit dire plutôt que, pour ces entreprises, le dernier acompte suit les § 280 et § 310, et que PILIQI n'en propose pas la limitation.
+DISPARAIT: 
+##### S232 loi-a-relire [('missions-du-cabinet.md', 19)] ['G4-58']
+RESUME: Textes cités pour le cabinet et non relus : décret n° 2012-432 (art. 147 à 168), norme NP 2300 (norme de l'Ordre agréée par arrêté), C. trav. L. 3243-2, CGI art. 99.
+OPTION_A: - Décret n° 2012-432, art. 147, 148, 151, 151-2, 151-3, 154 4°, 163 et 168 : conformes à ce que je sais. Art. 151-3 est cohérent avec l'ordonnance, art. 22, alinéa 4 (lu, G4-51).
+- NP 2300 : c'est une norme de l'Ordre, agréée par arrêté, pas un texte de l'État. Il faut le dire dans la règle et citer l'arrêté qui l'agrée.
+- C. trav., L. 3243-2 (missions-du-cabinet.md l. 19) : conforme.
+- RGPD, art. 28, pour la paie (equipe-du-cabinet.md l. 61) : conforme.
+- CGI, art. 99 (production-comptable-du-cabinet.md l. 26) : conforme.
+- PCG, art. 1031-4 (production-comptable-du-cabinet.md l. 19) : à relire, avec le groupe Comptabilité.
+DISPARAIT: 
+##### S233 option-a [('equipe-du-cabinet.md', None)] ['G4-59']
+RESUME: Groupes de rôles nommés sans définition
+OPTION_A: à ajouter à la fin de equipe-du-cabinet.md :
+« Dans toutes les règles : « rôles qui lisent les pièces » et « rôles comptables » sont le signataire, le chef de mission, le collaborateur comptable, l'assistant et la consultation ; « rôles qui tiennent la comptabilité » sont les mêmes sans la consultation, chacun pour ses gestes ; « qui préparent la TVA » sont le signataire, le chef de mission et le collaborateur comptable ; le gestionnaire de paie et le juriste n'en sont pas. »
+DISPARAIT: 
+##### S234 option-a [('equipe-du-cabinet.md', 25)] ['G4-60']
+RESUME: « S'y ajoutent » (equipe-du-cabinet.md l. 25)
+OPTION_A: « gestionnaire de paie et juriste, rôles en plus qu'un membre peut avoir seuls ou avec l'un des cinq rôles ; seuls, ils n'ouvrent que la paie ou le juridique du dossier. »
+DISPARAIT: 
+##### S235 option-a [('equipe-du-cabinet.md', 24), ('isolation-et-lectures.md', None)] ['G4-61']
+RESUME: « La fiche » des dossiers pour le responsable du dispositif (equipe-du-cabinet.md l. 24, isolation-et-lectures.md l. 45)
+OPTION_A: « … il lit, de tous les dossiers, la fiche (dénomination, SIREN, état du lien, signataire) et la vigilance… »
+DISPARAIT: 
+##### S236 option-a [('isolation-cabinets.md', 23), ('isolation-cabinets.md', 27), ('isolation-cabinets.md', 35)] ['G4-63']
+RESUME: « Établissements ouverts »
+OPTION_A: dans les fichiers du groupe, écrire « établissements que le lien ouvre » ; garder « ouvert » pour l'état d'un établissement.
+DISPARAIT: 
+##### S238 option-a [('isolation-cabinets.md', 57)] ['G4-67']
+RESUME: « Rien d'autre du cabinet » (isolation-cabinets.md l. 57)
+OPTION_A: « il n'y écrit rien d'autre du cabinet, et n'en lit que ce que nomment les lignes de « Mon cabinet » ».
+DISPARAIT: 
+##### S250 option-a [('api-et-webhooks.md', None), ('caisse-et-clotures.md', 30), ('caisse-et-clotures.md', 141), ('comptes-et-equipe.md', 53), ('comptes-et-equipe.md', 81), ('connexion-et-securite.md', 43), ('connexion-et-securite.md', 50), ('connexion-et-securite.md', 59), ('connexion-et-securite.md', 62), ('demandes-repetees.md', 31), ('developpement.md', 103), ('developpement.md', 107), ('developpement.md', 108), ('developpement.md', 109), ('developpement.md', 143), ('donnees-personnelles.md', 42), ('emails-audit-fichiers.md', 43), ('isolation-et-lectures.md', 74), ('tableau-de-bord.md', 58), ('achats-et-stock.md', 46), ('achats-et-stock.md', 25), ('achats-et-stock.md', 48), ('catalogue.md', 70), ('documents-de-vente.md', 142), ('isolation-et-lectures.md', 95), ('ecrans.md', 102), ('emails-audit-fichiers.md', 81), ('feuille-de-route.md', 25), ('CLAUDE.md', 72), ('api-et-webhooks.md', None)] ['G5-12', 'G3-102', 'G5-35', 'G5-16']
+RESUME: API publique refusée par l'éditeur le 15/12/2026 : des lignes « si l'API est acceptée », la feuille de route (étape 10) et le chargement de api-et-webhooks.md la font encore coder.
+OPTION_A: de `api-et-webhooks.md` (tout le fichier) : « L'API publique, ses webhooks et OAuth 2.0 ne se font pas (décision de l'éditeur du 15/12/2026) : aucune route `/api`, aucun jeton, aucune adresse de webhook, aucun écran ni aucune entrée de menu « API et webhooks », aucune ligne de journal ni de conservation propre à l'API, et rien dans la démonstration. Une écriture de PILIQI vient toujours d'un écran, de SUPER PDP, du livre de police ou d'une tâche de PILIQI. Si l'éditeur revient sur sa décision, ce fichier se réécrit depuis l'étude de la partie 22. »
+- `outillage.md` l. 28 : retirer « API publique REST avec webhooks et OAuth 2.0 » de la liste.
+- `CLAUDE.md` l. 72 : « | API publique : refusée (décision du 15/12/2026), rien ne se code | `api-et-webhooks.md` | ».
+- `catalogue.md` l. 70 : « … Elle est facultative : quand elle manque, elle se génère … » ; l. 71 : « … toute autre référence qui la prend est refusée ».
+DISPARAIT: les jetons, les ressources, les limites, les webhooks, leurs journaux, leurs lectures hors portée, l'en-tête `Idempotency-Key`, les entrées de l'« À faire » et du profil, et l'origine d'achat « Saisie par l'API ». À garder ailleurs : la règle « quel que soit l'écran » de `achats-et-stock.md` l. 46 et de `documents-de-vente.md` l. 142, qui protège aussi les écrans.
+
+Le fichier garde ses `paths`, dont `**/*{…,Webhook}*` et `app/Http/Resources/**` : voir G5-35.

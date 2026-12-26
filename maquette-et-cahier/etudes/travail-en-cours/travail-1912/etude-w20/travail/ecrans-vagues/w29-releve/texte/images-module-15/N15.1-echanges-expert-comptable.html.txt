@@ -1,0 +1,79 @@
+Échanges · expert-comptable
+Annotation de maquette · ne se code pas
+Nouvel écran · page « Échanges » de l'espace de l'expert-comptable déclaré (Troc Multimédia), au style de l'espace de la société.
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cette page est la page « Échanges » de son espace, dessinée avec les mêmes cartes et les mêmes gestes que R15.1 (Q15.1, recommandation appliquée (a) ; cabinets.md).
+N15.1 · Ajout · nombres en haut, « Demandes et questions », « Fils », « Nouvelle demande » (N15.2), « Nouveau fil », et les questions sur les pièces posées depuis « Ventes et achats » (N14.1), en lecture ; l'en-tête dit « Échanges avec [dénomination de la société] ».
+Ajout · l'entrée « Échanges » du menu, à côté de « Ventes et achats » ; l'icône de « Factures reçues » change pour ne pas la dupliquer.
+M15.12 · Note · il pose des questions sur les pièces et renvoie des charges ; il ne peut ni écrire à la société sur une opération bancaire ou une écriture de la comptabilité qu'il tient dans la société, ni lui demander un document sur elles.
+Note · déclaration retirée ou rattachement au cabinet : ses comptes se ferment et la page n'existe plus pour lui ; elle n'est donc pas dessinée.
+Retiré · l'entrée « Factures reçues » du menu de Jean P., expert-comptable déclaré : il n'a pas d'entrée « Factures reçues », les factures électroniques reçues que la société lui partage se lisent dans « Ventes et achats » et, quand il tient la comptabilité, dans « Pièces » (ecrans.md l. 97 ; facture-electronique.md l. 37).
+Changé · « Paie » → « Rémunérations » : sous le partage « paie », l'expert-comptable déclaré ouvre « Rémunérations » (cabinets.md l. 107).
+Changé · « Juridique » → « Associés et dividendes » : sous le partage « juridique », l'expert-comptable déclaré ouvre « Associés et dividendes » (cabinets.md l. 107).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Échanges avec Troc Multimédia
+SARL Troc Multimédia · demandes, questions et fils de votre déclaration
+En attente du client 2 2 demandes
+En retard 1 Écart de caisse du 12/11
+Réponse reçue 1 à traiter
+Non lus 1 fil non lu
+Demandes et questions
+Nouvelle demande
+Document Demandée avant le 10/12/2027
+JP Jean P. · 02/12/2027 à 14:30
+Contrat de dépôt n° 32 signé
+Le contrat de dépôt du 09/11 est resté sans papier signé.
+Relancer Annuler la demande
+Question Demandée En retard avant le 01/12/2027
+JP Jean P. · 24/11/2027 à 10:15
+Écart de caisse du 12/11
+La clôture du 12/11 montre un écart de 18,00 € : à quoi correspond-il ?
+Relancée 1 fois, le 03/12/2027 à 09:10.
+Déjà relancé aujourd'hui : prochaine relance possible demain. Annuler la demande
+Question sur une pièce Répondue
+Rachat n° RB-NTE-2027-0415
+Nantes · Talensac · 05/11/2027 · 98,00 €
+Le bon n° 0415 est resté sans papier signé. Pouvez-vous le retrouver ?
+JP Jean P. · 03/12/2027 à 09:40
+JM J. Masson · 03/12/2027 à 11:25
+Bon retrouvé, il est ajouté à la pièce.
+Voir la pièce
+Fils
+Nouveau fil
+JM Clôture de novembre J. Masson : Les tickets Z sont à jour. 02/12
+1
+JP Contrat de dépôt n° 32 Jean P. : Merci de le retrouver avant le 10/12. 02/12
+Fil ouvert
+Clore le fil
+Fil Ouvert
+Clôture de novembre
+JP
+Jean P. Expert-comptable 30/11/2027 à 16:00
+Pouvez-vous confirmer que les caisses de novembre sont toutes clôturées ?
+JM
+J. Masson Société 02/12/2027 à 08:50
+Les tickets Z sont à jour pour les deux caisses.
+Écrire un message…
+Joindre des fichiers
+Envoyer

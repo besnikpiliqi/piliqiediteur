@@ -1,0 +1,64 @@
+Rémunérations : accès corrigé (page d'accès refusé)
+Annotation de maquette · ne se code pas
+Correction proposée · page d'accès refusé : « Rémunérations » est un écran de l'espace courant que ce compte n'a pas, donc la page dit « Cette page n'est pas ouverte à votre compte. » (titre « Rémunérations », alerte, sans « Page introuvable. » : ecrans.md l. 70) ; l'annotation de la page dit que « Rémunérations » ne s'ouvre qu'au propriétaire et à l'administrateur de tous les établissements, ce qui est faux. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · l'annotation « la page ne s'ouvre qu'au propriétaire et à l'administrateur de tous les établissements qui ont « Paie » » devient « la page s'ouvre au propriétaire et à l'administrateur qui a « Paie » : celui de tous les établissements, parmi les finances ; celui d'une sélection d'établissements, seule page des finances qu'il ouvre, pour ses seuls établissements employeurs » (F21.3 ; comptes-et-equipe.md l. 66).
+Q21.3, recommandation appliquée (a) · l'administrateur d'une sélection d'établissements qui a « Paie » ouvre « Rémunérations » filtrée sur ses établissements employeurs, mais ni « Mon cabinet » ni les échanges « Paie » (comptes-et-equipe.md l. 65 ; echanges-cabinet-client.md l. 21).
+Données fixes · l'écran, tel que la partie 18 l'a dessiné, ne change que par son corps, désormais le refus de ecrans.md l. 70 : la vue d'un administrateur d'une sélection est dessinée en E21.3.
+Changé · S. Renaud, « Propriétaire · SARL Hôtel des Tilleuls », pied « Propriétaire » → N. Bernard, « Administrateur · SAS Atelier Morel », administrateur de tous les établissements sans l'autorisation « Paie », pied « Administrateur », comme dans images-module-26c/E18.3-remunerations-correction-acces : « Rémunérations » ne s'ouvre qu'au propriétaire et à l'administrateur qui a « Paie », donc pas à ce compte (comptes-et-equipe.md l. 66).
+Retiré · l'entrée « Journal d'audit » du menu, dans les deux groupes « La société » (en haut et en bas) : consulter le journal d'audit est un geste réservé au propriétaire (ecrans.md l. 90).
+Changé · corps de la page : « Page introuvable. Cette page n'existe pas ou n'est pas dans votre périmètre. » → titre « Rémunérations » et alerte « Cette page n'est pas ouverte à votre compte. », comme images-module-18/E18.3-remunerations-correction-acces : un écran de l'espace courant que le compte n'a pas (ecrans.md l. 70).
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-3 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, en lecture, sans « À faire » ni « Banque », sans « Cabinet comptable », qui n'est qu'au propriétaire, et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 90 et l. 103 ; cabinets.md l. 83 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-3 pour N. Bernard, administrateur de tous les établissements de SAS Atelier Morel, sans « Paie » : ni « Rémunérations » ni « Paie » (comptes-et-equipe.md l. 66) ; avec « Télécharger les documents », que montre son image E24.2, sans « Stock et occasions » (pas d'établissement « Objets d'occasion ») (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NB N. Bernard Administrateur · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Rémunérations
+Cette page n'est pas ouverte à votre compte.

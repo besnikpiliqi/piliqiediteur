@@ -1,0 +1,101 @@
+Enregistrer un compte bancaire
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Enregistrer un compte » : titulaire, IBAN, BIC, document du RIB, case de l'appel au fournisseur, code de la double authentification.
+Ajout · le titulaire écrit comme sur le RIB, l'IBAN à la clé contrôlée, le BIC facultatif, le document du RIB facultatif (zone de N20.1) et la case « J'ai confirmé ce compte par un appel au fournisseur, à un numéro que je connaissais avant ce message. » (catalogue.md l. 103).
+Ajout · le code de la double authentification, redemandé même sur un appareil de confiance (connexion-et-securite.md l. 42).
+Q20.4, recommandation appliquée (a) · une case confirme l'appel au fournisseur ; saisi par un administrateur, le compte reste « À confirmer » jusqu'au propriétaire, l'ancien restant en cours (catalogue.md l. 103 ; comptes-et-equipe.md l. 95).
+D4 · IBAN à la clé contrôlée, chiffré, montré par ses quatre derniers caractères ; la fiche dit que PILIQI ne vérifie pas le compte et ne fait aucun virement (catalogue.md l. 101).
+Q20.6, recommandation appliquée (a) · PILIQI ne prépare aucun fichier de virements : la société paie depuis sa banque (catalogue.md l. 104).
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Distrimobile France
+Distrimobile France
+Modifier Archiver
+Nom
+Distrimobile France
+SIREN
+009 307 554
+SIRET
+009 307 554 87459
+N° de TVA
+FR60009307554
+Adresse
+12 rue de la Réunion, 75020 Paris
+Pays
+France métropolitaine
+Téléphone
+01 55 00 12 34
+E-mail
+[adresse masquée]
+Créée le 12/03/2027 dans La société par N. Lebrun · modifiée le 04/11/2027 dans Vincennes · Château par T. Girard.
+Compte bancaire
+Compte en cours
+Titulaire DISTRIMOBILE FRANCE SAS
+BIC ZZZZFRPPXXX
+Depuis le 12/03/2027
+Enregistré par · confirmé par N. Lebrun · S. Haddad
+IBAN •••• 8945 Afficher l'IBAN
+PILIQI ne vérifie pas ce compte et ne fait aucun virement : votre banque vérifiera, à chaque virement, que le nom du titulaire correspond à l'IBAN. Écrivez le titulaire exactement comme sur le RIB.
+Comparer un IBAN Changer de compte
+Historique des comptes
+12/03/2027 14:20 Compte •••• 8945 enregistré par N. Lebrun, confirmé par S. Haddad le 12/03/2027
+Un compte remplacé ou refusé se garde dix ans : ses quatre derniers caractères, son titulaire et ses dates.
+Achats par établissement
+Établissement
+Factures d'achat
+Avoirs fournisseur
+Total TTC
+Dernière facture
+Montreuil · Croix-de-Chavaux
+2
+0
+1 111,94 €
+13/11/2027
+Vincennes · Château
+1
+1
+286,20 €
+02/11/2027
+Paris 11e · Oberkampf
+1
+0
+370,36 €
+18/10/2027
+Enregistrer un compte
+Distrimobile France
+Titulaire du compte
+[CHAMP DISTRIMOBILE FRANCE SAS]
+Écrivez-le exactement comme sur le RIB.
+IBAN
+[CHAMP FR76 9999 9001 0104 1200 0567 868]
+IBAN du fournisseur, avec ses espaces ou sans.
+BIC facultatif
+[CHAMP ZZZZFRPPXXX]
+Document du RIB facultatif
+Glissez vos fichiers ici ou Parcourir PDF, JPEG, PNG ou photo d'iPhone · 10 Mo au plus par fichier
+PILIQI ne vérifie pas ce compte et ne fait aucun virement : votre banque vérifiera, à chaque virement, que le nom du titulaire correspond à l'IBAN. Écrivez le titulaire exactement comme sur le RIB.
+[CASE cochee] J'ai confirmé ce compte par un appel au fournisseur, à un numéro que je connaissais avant ce message.
+Code de votre application d'authentification
+[CHAMP 482 913]
+Le code est demandé même sur un appareil de confiance.
+Annuler Enregistrer le compte

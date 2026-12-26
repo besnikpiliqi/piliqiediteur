@@ -1,0 +1,146 @@
+Poser une question au client · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Poser une question au client : la fenêtre que « Question » ouvre aussitôt sur la pièce F-2027-1011 (facture d'achat À traiter du suivi de novembre 2027), champ vide, date de réponse proposée (cabinet-hors-des-etablissements.md l. 23).
+Ajout · Pièce visée (numéro, établissement, date), phrase « Le client la reçoit dans son espace ; la pièce reste « Question au client » jusqu'à ce que vous la marquiez traitée. », « Votre question » exigée (astérisque), « Réponse attendue le » proposée sept jours après le jour de la question (03/12/2027 → 10/12/2027), que l'auteur change, « Envoyer la question » et « Annuler » (cabinet-hors-des-etablissements.md l. 23).
+Ajout · La pièce reste « Question » jusqu'à ce que le cabinet la marque « Traitée », même après la réponse du client (cabinet-hors-des-etablissements.md l. 29).
+Ajout · « Envoyer la question » porte un jeton unique, lié au contenu de la demande, et s'inscrit au journal d'audit de la société de la pièce, au nom du compte du cabinet (demandes-repetees.md l. 24).
+Changé · Barre des onglets du dossier 0655, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Espace relié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 4
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Suivi des pièces · novembre 2027
+À traiter 4
+Questions au client 1
+Traitées 2
+Toutes 7
+Toutes
+Ventes
+Achats
+Avoirs
+Encaissements
+Journées de caisse
+Tout sélectionner
+3 pièces sélectionnées
+Marquer traitées
+Remettre à traiter
+Poser une question
+Mardi 23 novembre 2027
+[CASE]
+Encaissement
+TK-NTE-2027-008041
+Nantes · Talensac · Ventes au comptoir · CA-CB-NTE
+189,00 € TTC Traitée
+Remettre à traiter
+Question
+Vendredi 12 novembre 2027
+[CASE]
+Facture d'achat
+F-2027-1011
+Nantes · Talensac · Câbles et Co · AC-NTE
+Pièce nouvelle d'un mois déjà traité · ajoutée après le 25/11
+504,00 € TTC À traiter
+Traitée
+Question
+Lundi 8 novembre 2027
+[CASE cochee]
+Règlement du déposant
+DV-NTE-2027-0031
+Nantes · Talensac · Étienne Gaillard · CA-VIR-NTE
+Papier lu
+360,00 € TTC À traiter
+Traitée
+Question
+Vendredi 5 novembre 2027
+[CASE cochee]
+Rachat
+RB-NTE-2027-0415
+Nantes · Talensac · Anaïs Bonnet · AC-NTE
+Papier manquant
+98,00 € TTC À traiter
+Traitée
+Question
+Mercredi 3 novembre 2027
+[CASE]
+Facture d'achat
+F-2027-0988
+Nantes · Talensac · Distrib. Électro Ouest · AC-NTE
+Réponse reçue le 02/12
+2 208,00 € TTC Question au client
+Traitée
+Mardi 2 novembre 2027
+[CASE]
+Rachat
+RB-NTE-2027-0412
+Nantes · Talensac · Léa Dupuy · AC-NTE
+Papier lu
+210,00 € TTC Traitée
+Remettre à traiter
+Question
+[CASE cochee]
+Paiement du rachat
+RB-NTE-2027-0412
+Nantes · Talensac · Léa Dupuy · CA-ESP-NTE
+Papier lu
+210,00 € TTC À traiter
+Traitée
+Question
+Un paiement de rachat et un règlement de déposant se lisent ici, sous « Factures d'achat », avec le papier du rachat ou du dépôt.
+Poser une question au client
+F-2027-1011 Nantes · Talensac · 12/11/2027
+Le client la reçoit dans son espace ; la pièce reste « Question au client » jusqu'à ce que vous la marquiez traitée.
+Votre question *
+Réponse attendue le
+10/12/2027
+Proposée sept jours après aujourd'hui ; vous pouvez la changer.
+Annuler Envoyer la question

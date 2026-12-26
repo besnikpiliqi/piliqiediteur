@@ -1,0 +1,76 @@
+Votre profil · désactiver la double authentification (v2)
+Annotation de maquette · ne se code pas
+Ajout · Variante dessinée pour un responsable : aide selon le rôle ou code de l'application demandé.
+E17 · « Code de votre application ou code de secours » sous « Mot de passe actuel » (Q2). Dessiné pour un responsable : la section est cachée pour le propriétaire et les administrateurs (Q1).
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+MJ M. Joseph Responsable · Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Votre profil
+Responsable · Lyon · Les Halles
+Votre compte
+MJ
+M. Joseph
+Responsable
+Votre identifiant de connexion 73 019 482
+Dernière connexion 02/12/2027 à 17:40
+Votre nom
+Nom
+[CHAMP M. Joseph]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail de contact (facultative)
+Adresse e-mail de contact (facultative)
+[CHAMP ]
+Un simple contact : elle ne sert ni à vous connecter, ni à retrouver votre accès, que vous redonne la personne qui gère votre compte.
+Enregistrer
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères, dont trois sortes, ou 15 caractères sans autre règle ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres, ni un mot de passe courant.
+Changer le mot de passe
+Double authentification
+Double authentification : en service Application d'authentification réglée le 03/12/2027. Codes de secours : 10 sur 10 disponibles.
+En service
+Générer de nouveaux codes Changer d'application Désactiver
+Postes reconnus
+Poste de la caisse · Lyon · Les Halles Ce poste Reconnu le 02/11/2027 par M. Joseph
+Poste du bureau · Lyon · Les Halles Reconnu le 14/09/2027 par C. Ferrand
+Un poste reconnu est un ordinateur d'un établissement que le propriétaire ou un responsable a reconnu : il permet l'accès avec un identifiant pour mot de passe. Reconnaître ou retirer un poste se fait dans « Postes reconnus » de l'établissement.
+Désactiver la double authentification
+Sans double authentification, votre mot de passe seul protège ce compte. Vous ne pourrez plus donner l'accord de la société sur une déclaration de TVA ni gérer le lien avec un cabinet.
+Mot de passe actuel
+[CHAMP ••••••••••]
+Code de votre application ou code de secours
+[CHAMP ]
+Le code à six chiffres affiché maintenant, ou l'un de vos codes de secours.
+Annuler Désactiver

@@ -1,0 +1,46 @@
+button|||| {"réagit":0,"rien":2,"introuvable":2,"erreur":0,"ex":"03:N3.7-historique-des-reglages-fiscaux-vide « Tout »"}
+button||||on {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"03:N3.9-veille-et-mises-a-jour-loi-retroactive « Règles fiscales 2027.4Veille et mises à jour »"}
+button|||dial| {"réagit":1,"rien":3,"introuvable":0,"erreur":0,"ex":"04:N4.13-transmission-propriete-societe-administrateur-fo « Afficher le mot de passe »"}
+button||tab|| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"05:E5.2-fiche-produit-achats « Achats »"}
+button||tab||on {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"1c:images-module-24-N24.1-abonnement-vue-de-l-administrateur « Abonnement »"}
+button|autcol||dial| {"réagit":0,"rien":1,"introuvable":0,"erreur":0,"ex":"24:C12-autorisations-hors-abonnement « Voir »"}
+button|auttout||dial| {"réagit":0,"rien":1,"introuvable":0,"erreur":0,"ex":"24:C12-autorisations-hors-abonnement « Tout cocher »"}
+button|avch||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"06:E6.10-avoir-apercu-de-l-imputation « Chercher »"}
+button|capadd||| {"réagit":1,"rien":3,"introuvable":0,"erreur":0,"ex":"06:E6.1-caisse-bon-d-avoir « Ajouter un mode de paiement »"}
+button|chgladd||dial| {"réagit":2,"rien":2,"introuvable":0,"erreur":0,"ex":"10:C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece « Ajouter un autre taux »"}
+button|chlm|||on {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"09:E9.7-charges-a-valider-d-une-facture-recue « Novembre 2027 Nov. »"}
+button|chsc||| {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"14:R14.2-fenetre-ajouter-une-charge-apres « Écrire les chiffres »"}
+button|chsc||dial| {"réagit":0,"rien":1,"introuvable":0,"erreur":0,"ex":"14:R14.2-fenetre-charges-d-une-case « Écrire les chiffres »"}
+button|chtypes||| {"réagit":0,"rien":1,"introuvable":0,"erreur":0,"ex":"17:F17.12-R14.2-charges-collaboratrice « Types de charge »"}
+button|chval||| {"réagit":0,"rien":2,"introuvable":1,"erreur":0,"ex":"17:N17.12-charge-validee-collaboratrice « Valider »"}
+button|chval||dial| {"réagit":0,"rien":1,"introuvable":0,"erreur":0,"ex":"14:R14.2-fenetre-charges-d-une-case « Valider »"}
+button|clf|||on {"réagit":0,"rien":2,"introuvable":2,"erreur":0,"ex":"04:E4.1-clients-exporter-importer-et-statut « Clients115 professionnels · 6 particuliers »"}
+button|crefx||| {"réagit":0,"rien":3,"introuvable":0,"erreur":0,"ex":"26:N26.20-coordonnees-panneau-etablissement-vue-fontaine-a « Retirer CLI-2473 »"}
+button|dbfilt|||on {"réagit":0,"rien":2,"introuvable":2,"erreur":0,"ex":"03:E3.8-tableau-de-bord-etablissement-regime-non-choisi « Tout9 »"}
+button|dlgo||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"11:N11.1-telecharger-documents-societe-micro-entrepreneur « Télécharger »"}
+button|dlrien||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"11:N11.1-telecharger-documents-societe-micro-entrepreneur « Tout désélectionner »"}
+button|ecrire||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"26:N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet « Écrire à l’éditeur »"}
+button|go|||on {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"03:E3.1-parametres-fiscaux-activite-exoneree « Paramètres fiscaux »"}
+button|go|tab||on {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"04:E4.3-fiche-client-anonymisee « Synthèse »"}
+button|grmvoir||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"11:E11.1-ajouter-un-graphique « Voir les chiffres »"}
+button|invnew||| {"réagit":0,"rien":2,"introuvable":0,"erreur":0,"ex":"26:N26.20-inventaire-ouverture-panneau-etablissement-vue-f « Nouvel inventaire d’ouverture »"}
+button|legal||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"26:N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet « Informations légales »"}
+button|lpfilt|||on {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"12:C12.1-ligne-du-livre « Tous10 »"}
+button|lpobjadd||dial| {"réagit":0,"rien":1,"introuvable":0,"erreur":0,"ex":"26:E26.10-photo-de-l-objet-telephone « Ajouter un objet au lot »"}
+button|lpsel|||on {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"12:E12.2-livre-societe « Paris 11e · Oberkampf6 lignes »"}
+button|lxf|||on {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"06:E6.2-factures-lecture-seule « Tout6 »"}
+button|lxpage|||on {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"06:E6.2-factures-lecture-seule « 1 »"}
+button|lxt|||on {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"04:E4.5-services-exporter-importer-et-categories « Services66 proposés à la caisse »"}
+button|palette||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"11:N11.17-page-ecritures-menu-entrepreneur-individuel-bnc « RechercherCtrl K »"}
+button|palrun||dial| {"réagit":2,"rien":2,"introuvable":0,"erreur":0,"ex":"26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c « DossiersCabinet Exemple »"}
+button|palrun||dial|on {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"26:E26.11-palette-ouverte « Tableau de bordMontreuil · Croix-de-Chavaux »"}
+button|pdf||dial| {"réagit":0,"rien":1,"introuvable":0,"erreur":0,"ex":"22:N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph « Ouvrir le fichier »"}
+button|ppessayer||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"05:E5.9-essai-arrondi-au-dessus « Essayer le barème »"}
+button|pvclcherche||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"04:E4.10-creer-facture-adresse-et-reference « Chercher un client »"}
+button|pvclpick||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"04:E4.10-creer-facture-adresse-et-reference « SAS Nettoyage Pro Est »"}
+button|pvprod||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"04:E4.10-creer-facture-adresse-et-reference « Ajouter un produit »"}
+button|pvserv||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"04:E4.10-creer-facture-adresse-et-reference « Ajouter un service »"}
+button|regverif||| {"réagit":0,"rien":2,"introuvable":0,"erreur":0,"ex":"26:N26.20-caisse-securisee-panneau-etablissement-vue-fonta « Vérifier l’intégrité »"}
+button|umenu||| {"réagit":3,"rien":1,"introuvable":0,"erreur":0,"ex":"2:X1-inscription-close-menu-du-compte « Menu du compte JLJ. LambertInscription close · SAR »"}
+span||tab||on {"réagit":0,"rien":3,"introuvable":1,"erreur":0,"ex":"14:R14.1-avant-votre-lien « Suivi des pièces0 »"}
+TOTAL {"réagit":182,"rien":124,"introuvable":94,"erreur":0} erreurs JS 0 []

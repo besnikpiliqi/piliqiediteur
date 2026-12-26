@@ -1,0 +1,43 @@
+téléchargements : 88 boutons dans 8 parties
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-telechargements.txt
+suite : {'liens': 431, 'telechargements': 20, 'menus_vers_relier': 48, 'autre_cote_laisses': 0, 'sans_ecran_dessine': 144}
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-suite.txt
+manuel : {'ecrites': 1504, 'a_dessiner_laisses': 23, 'refusees': 0}
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-manuel.txt
+corrigees : {'ecrites': 1294, 'refusees': 8}
+8 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-corrigees.txt
+03 : 140 entrées W20 (éléments 443 -> 443)
+04 : 553 entrées W20 (éléments 804 -> 804)
+05 : 266 entrées W20 (éléments 1259 -> 1259)
+06 : 334 entrées W20 (éléments 454 -> 454)
+07 : 183 entrées W20 (éléments 507 -> 507)
+08 : 151 entrées W20 (éléments 1128 -> 1128)
+09 : 877 entrées W20 (éléments 1388 -> 1388)
+09-exemples : 69 entrées W20 (éléments 98 -> 98)
+1 : 228 entrées W20 (éléments 335 -> 335)
+10 : 777 entrées W20 (éléments 2445 -> 2445)
+11 : 803 entrées W20 (éléments 1436 -> 1436)
+12 : 117 entrées W20 (éléments 895 -> 895)
+13 : 973 entrées W20 (éléments 2068 -> 2068)
+14 : 1608 entrées W20 (éléments 1713 -> 1711)
+15 : 213 entrées W20 (éléments 549 -> 549)
+16 : 1925 entrées W20 (éléments 2193 -> 2193)
+17 : 1663 entrées W20 (éléments 2061 -> 2061)
+18 : 1667 entrées W20 (éléments 3177 -> 3177)
+19 : 326 entrées W20 (éléments 1822 -> 1822)
+1b : 91 entrées W20 (éléments 200 -> 200)
+1c : 21 entrées W20 (éléments 169 -> 169)
+2 : 151 entrées W20 (éléments 339 -> 339)
+20 : 647 entrées W20 (éléments 2301 -> 2301)
+20b : 1185 entrées W20 (éléments 4122 -> 4122)
+21 : 347 entrées W20 (éléments 425 -> 425)
+22 : 21 entrées W20 (éléments 43 -> 43)
+23 : 308 entrées W20 (éléments 593 -> 593)
+24 : 384 entrées W20 (éléments 1091 -> 1091)
+25 : 524 entrées W20 (éléments 676 -> 676)
+26 : 1244 entrées W20 (éléments 1995 -> 1995)
+26b : 468 entrées W20 (éléments 796 -> 796)
+2b : 211 entrées W20 (éléments 425 -> 425)
+2c : 16 entrées W20 (éléments 77 -> 77)
+roles : 29 entrées W20 (éléments 29 -> 29)
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-appliquer.txt

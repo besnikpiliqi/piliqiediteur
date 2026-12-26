@@ -1,0 +1,40 @@
+API et webhooks : conditions d'utilisation
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.1 · l'onglet « Conditions d'utilisation » : la version acceptée, sa date, qui l'a acceptée.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · version acceptée, date et heure, compte qui l'a acceptée, et la phrase « La société choisit l'outil, lui remet le jeton et répond de ce qu'il en fait. » (api-et-webhooks.md l. 23 ; api-et-webhooks.md l. 54).
+D6 · la société répond de l'outil qu'elle branche ; le premier jeton demande la case des conditions (api-et-webhooks.md l. 23 ; api-et-webhooks.md l. 54).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+API et webhooks
+Un jeton permet à un outil (site de vente, logiciel de gestion) de lire ou d'écrire dans PILIQI à votre nom. Un webhook prévient cet outil quand un document change.
+Documentation de l'API Créer un jeton
+Jetons
+Webhooks
+Conditions d'utilisation
+Conditions d'utilisation de l'API
+Version acceptée Version du 01/09/2027
+Acceptée le 03/11/2027 à 10:18
+Acceptée par S. Haddad
+Pour SAS Mobile Express
+La société choisit l'outil, lui remet le jeton et répond de ce qu'il en fait. L'outil est un destinataire que vous choisissez, jamais un sous-traitant de PILIQI.
+Lire les conditions

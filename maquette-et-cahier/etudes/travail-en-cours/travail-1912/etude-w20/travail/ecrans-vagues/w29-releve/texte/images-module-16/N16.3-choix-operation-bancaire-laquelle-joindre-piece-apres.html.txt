@@ -1,0 +1,68 @@
+Pièces après la jointure à une opération · Inès B. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · pièces du dossier 0655 Troc Multimédia, vues par Inès B., une fois la pièce Lambert Avocats jointe à l'opération bancaire du 01/12/2027 : elle quitte « À traiter » (4 devient 3) et rejoint « Classées » (6 devient 7) (comptabilite-cloture-banque-et-tresorerie.md l. 36 ; comptabilite.md l. 23).
+Ajout · bandeau de réussite : la pièce est jointe à l'opération et à l'écriture de son affectation, sans rien créer d'autre (comptabilite-cloture-banque-et-tresorerie.md l. 36).
+Retiré · « Pièce sélectionnée » et sa proposition d'écriture : la pièce n'est plus à traiter.
+Changé · Barre des onglets du dossier 0655, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Comptabilité · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+À traiter 3
+Classées 7
+Toutes 10
+Mois : novembre 2027
+[CHAMP ]
+Pièce jointe : la facture FA-2027-088 de Lambert Avocats est la pièce de l'opération du 01/12/2027 · PRLV SEPA LAMBERT AVOCATS (− 1 200,00 €) et de l'écriture de son affectation.
+Pièces du mois
+41 documents de PILIQI comptabilisés d'eux-mêmes ce mois Factures, tickets et clôtures de caisse, paiements, avoirs, factures d'achat, charges validées : ils ont leur écriture générée. Ventes et achats
+2 pièces d'octobre sans écriture Fin de mois : ces pièces attendent encore un geste.
+Pièces à traiter
+Énergie Nantes EN-1127 03/11 · Justificatif déposé par la société 375,00 €
+Assurance Atlantique AT-4410 27/11 · Justificatif déposé par la société 642,00 €
+Journal de paie novembre 30/11 · Pièce de paie déposée — Paie

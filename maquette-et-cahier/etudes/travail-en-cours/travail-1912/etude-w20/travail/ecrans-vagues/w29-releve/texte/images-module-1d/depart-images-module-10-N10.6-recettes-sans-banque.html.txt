@@ -1,0 +1,73 @@
+Recettes
+Annotation de maquette · ne se code pas
+Nouveau · N10.6 · Un administrateur d'une sélection d'établissements ne lit que les encaissements des documents de ses établissements : la carte des recettes de la banque n'existe pas pour lui, sans mot ni vide qui la laisse deviner, car un libellé de la banque peut nommer le client ou le fournisseur d'un autre établissement.
+Règle · isolation-et-lectures.md · « Ventes » liste les documents de vente ; « Recettes » liste, dans l'ordre de leur date, les encaissements de ces documents (date, mode de paiement, les espèces distinguées, document, établissement, client, montant encaissé) et chaque remboursement noté, en négatif, comme le livre des recettes ; un document encore à encaisser n'est que dans « Ventes ».
+Règle · isolation-et-lectures.md · la banque se lit pour qui voit les finances de la société (propriétaire, administrateur de tous les établissements), jamais dans un établissement ni par un administrateur d'une sélection d'établissements.
+Q10.5 , recommandation appliquée (a) : « Recettes » liste, dans l'ordre de leur date, une ligne par encaissement des documents (date, mode de paiement, espèces distinguées, document, établissement, client, montant encaissé) et chaque remboursement noté, en négatif, comme le livre des recettes ; un document encore à encaisser n'est que dans « Ventes » (règles : isolation-et-lectures.md , emails-audit-fichiers.md ).
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Morel Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Charges
+Télécharger les documents
+Recettes
+Les encaissements de vos documents, dans l'ordre de leur date, et chaque remboursement noté en négatif, comme le livre des recettes : chaque numéro ouvre le document dans son établissement.
+Encaissements des documents
+Tout Encaissements Remboursements Espèces
+Date
+Mode
+Document
+Établissement
+Client
+Montant encaissé
+22/11/2027
+Chèque
+FAC-VIN-2027-000058
+Ouvrir dans Vincennes
+Vincennes · Château
+SAS Nettoyage Pro Est
+218,00 €
+25/11/2027
+Espèces
+FAC-VIN-2027-000058
+Ouvrir dans Vincennes
+Vincennes · Château
+SAS Nettoyage Pro Est
+100,00 €
+26/11/2027
+Virement
+AV-MTR-2027-00003
+Ouvrir dans Montreuil Remboursement noté
+Montreuil · Croix-de-Chavaux
+Opérateur Mobile Exemple
+− 118,04 €
+30/11/2027
+Espèces
+TK-MTR-2027-00819
+Ouvrir dans Montreuil
+Montreuil · Croix-de-Chavaux
+—
+59,90 €
+30/11/2027
+Carte
+TK-VIN-2027-00402
+Ouvrir dans Vincennes
+Vincennes · Château
+—
+129,00 €
+Encaissements 506,90 €
+dont en espèces 159,90 €
+Remboursements notés − 118,04 €
+Net 388,86 €
+Un document encore à encaisser n'apparaît que dans « Ventes » ; les règlements en espèces sont distingués des autres.

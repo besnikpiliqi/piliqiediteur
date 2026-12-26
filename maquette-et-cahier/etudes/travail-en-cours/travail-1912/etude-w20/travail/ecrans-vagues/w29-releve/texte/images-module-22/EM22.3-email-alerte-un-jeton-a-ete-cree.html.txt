@@ -1,0 +1,16 @@
+E-mail : un jeton de l'API a été créé à votre nom
+Annotation de maquette · ne se code pas
+Nouvel écran · EM22.3 · alerte de sécurité à la personne au nom de qui un jeton est créé.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · objet « Un jeton de l'API a été créé à votre nom » ; le corps dit quoi, quand, depuis quel appareil, la portée et les cases, et « Si ce n'est pas vous, révoquez-le et changez votre mot de passe. » (connexion-et-securite.md l. 50 ; api-et-webhooks.md l. 21).
+Ajout · le pied reprend la phrase de toute alerte de sécurité : « Ce n'est pas vous ? Changez votre mot de passe dans votre profil, ou écrivez à l'éditeur. » ; l'e-mail ne contient jamais le jeton (connexion-et-securite.md l. 50 ; api-et-webhooks.md l. 24).
+Données fixes · adresses sur le domaine .example ; personnes, dates et chiffres inventés, ancrés au vendredi 03/12/2027 ; le texte autour de l'objet imposé est écrit par Claude, à relire.
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+E-mail d'alerte de sécurité envoyé à la personne
+De : PILIQI <[adresse masquée]> À : L. Fontaine <[adresse masquée]> Objet : Un jeton de l'API a été créé à votre nom
+Bonjour L. Fontaine,
+Un jeton de l'API « Boutique en ligne » a été créé à votre nom le 03/11/2027 à 10:18 , depuis Chrome sur Windows .
+Portée : Montreuil · Croix-de-Chavaux. Cases : lire les clients, les produits et services, les devis, les factures, les avoirs et les paiements ; écrire les clients, les devis, les factures et les paiements.
+Si ce n'est pas vous, révoquez-le et changez votre mot de passe.
+Ouvrir mon profil
+Ce n'est pas vous ? Changez votre mot de passe dans votre profil, ou écrivez à l'éditeur.

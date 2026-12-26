@@ -1,0 +1,84 @@
+Aperçu du PDF · modèle d'attestation de l'éditeur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · PDF · modèle d'attestation de l'éditeur : le modèle de la version majeure 1, que le représentant légal de l'éditeur signe une fois ; les champs de l'établissement se remplissent à la délivrance de chaque attestation (caisse-et-clotures.md l. 114 ; administration-de-l-editeur.md l. 67).
+Ajout · champs entre crochets : établissement, société, SIRET, version, date d'acquisition, lieu, date et nom du signataire (caisse-et-clotures.md l. 114).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 3
+Ouvertures 2
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Attestations de l'éditeur
+Par établissement et par version majeure
+Attestation de l'éditeur : version majeure 1
+Le représentant légal de l'éditeur signe le modèle de chaque version majeure ; les attestations se délivrent ensuite d'elles-mêmes.
+Modèle Version majeure 1.x
+Représentant légal de l'éditeur [nom du représentant légal]
+État Modèle à signer
+Ouvrir le PDF du modèle Signer le modèle de la version majeure 1
+Attestations délivrées
+Établissement
+Société
+Version majeure
+Date d'acquisition
+Délivrée le
+Cayenne · Centre (CAY)
+SAS Mobile Express
+1
+12/03/2027
+12/03/2027
+Redonner une copie
+Montreuil · Croix-de-Chavaux (MTR)
+SAS Mobile Express
+1
+12/03/2027
+12/03/2027
+Redonner une copie
+Siège (SIE)
+SARL Atelier Nord
+1
+02/06/2027
+02/06/2027
+Redonner une copie
+Siège (SIE)
+Brasserie du Quai
+1
+20/11/2027
+À délivrer
+Établissement validé sans attestation
+Aperçu du PDF · Modèle d'attestation de l'éditeur
+Version majeure 1.x · modèle à signer
+PILIQI Éditeur du logiciel
+[Dénomination de l'éditeur]
+Modèle · version majeure 1 versions 1.x
+Attestation individuelle de l'éditeur
+Caisse sécurisée · modèle à signer par le représentant légal de l'éditeur
+Je soussigné [nom du représentant légal] , représentant légal de [Dénomination de l'éditeur] , atteste que le logiciel PILIQI, en ses versions 1.x, utilisé par l'établissement désigné ci-dessous, satisfait aux conditions d'inaltérabilité, de sécurisation, de conservation et d'archivage des données exigées pour les logiciels de caisse (CGI, art. 286, I, 3° bis).
+Établissement
+[établissement]
+Société
+[société]
+SIRET
+[SIRET]
+Version de PILIQI
+[version]
+Date d'acquisition
+[date de la validation de la société, ou de la création de l'établissement]
+Fait à [lieu] , le [date]
+[nom du représentant légal]
+Signature
+Modèle signé une fois par version majeure ; chaque attestation se délivre ensuite d'elle-même, établissement par établissement (BOI-TVA-DECLA-30-10-30, § 370 à 390).
+Fermer

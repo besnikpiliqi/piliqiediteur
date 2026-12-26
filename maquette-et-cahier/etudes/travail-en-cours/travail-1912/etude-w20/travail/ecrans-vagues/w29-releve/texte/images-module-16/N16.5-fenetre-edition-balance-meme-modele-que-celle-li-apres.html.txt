@@ -1,0 +1,113 @@
+balance-2027.pdf · Inès B. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · aperçu du fichier « balance-2027.pdf », téléchargé en pièce jointe depuis la fenêtre « Édition de la balance » du dossier 0427, vu par Inès B. : le document porte la période et la date d'édition, le nom de qui l'a faite, et aucune écriture n'est créée ni modifiée (comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77). Aucune règle ne dessine le fichier lui-même : aperçu dessiné au plus simple, de la table de l'aperçu de l'édition.
+Ajout · « Édité le 03/12/2027 par Inès B. » : l'édition s'inscrit au journal des dossiers avec le nom de qui l'a faite (emails-audit-fichiers.md l. 77).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Balance
+Grand livre
+Clients
+Fournisseurs
+Lettrage
+Éditions
+Éditions du dossier
+Exercice 2027 Du 01/11/2027 au 30/11/2027
+Livre-journal Chaque journal, centralisé par mois et par compte PDF Tableur
+Centralisateur mensuel Totaux de chaque journal par mois PDF Tableur
+Grand livre Chaque compte avec son solde d'ouverture, ses lignes et ses totaux PDF Tableur
+Balance Ouverture, mouvements et soldes de chaque compte PDF Tableur
+Balance âgée Clients et fournisseurs par tranches de retard PDF Tableur
+La centralisation est une édition : elle ne crée jamais d'écriture. Chaque édition s'inscrit au journal des dossiers et, pour la comptabilité de la société, au journal d'audit de la société.
+Dernières éditions
+IB Inès B. a édité le livre-journal d'octobre (PDF) 02/12 à 15:12
+PR Paul R. a édité la balance au 31/10 (tableur) 30/11 à 09:40
+IB Inès B. a édité le grand livre d'octobre (PDF) 02/11 à 16:05
+balance-2027.pdf
+Fichier PDF · Atelier Morel · édité le 03/12/2027
+Le fichier « balance-2027.pdf » se télécharge en pièce jointe. Voici le document qu'il contient.
+Cabinet Exemple Atelier Morel · dossier 0427
+Balance générale
+Du 01/01/2027 au 03/12/2027 · exercice 2027
+Compte Intitulé Ouverture débit Ouverture crédit Mouvements débit Mouvements crédit Solde débiteur Solde créditeur
+601000
+Achats de matières premières
+–
+–
+203 840,01 €
+2 150,00 €
+201 690,01 €
+–
+701000
+Ventes de produits finis
+–
+–
+–
+208 595,00 €
+–
+208 595,00 €
+704000
+Travaux (agencement, pose)
+–
+–
+–
+489 785,00 €
+–
+489 785,00 €
+Totaux de la balance (tous les comptes)
+588 736,48 €
+588 736,48 €
+3 759 694,93 €
+3 759 694,93 €
+1 260 676,05 €
+1 260 676,05 €
+Édité le 03/12/2027 par Inès B. · Page 1 sur 1
+Fermer

@@ -1,0 +1,84 @@
+
+Changer la formule du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Changer votre formule et vos options » de Cabinet Exemple, ouverte depuis sa page « Abonnement » : la formule Étendue du cabinet, ses options et un passage de 50 à 60 factures par mois (abonnements-formules.md l. 42 et l. 43).
+Ajout · les quatre formules, la sienne marquée « votre formule », et ce que chacune ajoute ; l’espace du cabinet est dans chaque formule, sans prix par dossier (abonnements-formules.md l. 27 et l. 30).
+Ajout · les options : établissements et comptes qui suivent ceux du cabinet, et le nombre de factures par mois, par dizaine de 30 à 490 (abonnements-formules.md l. 33 et l. 37).
+Ajout · une hausse prend effet le jour même ; le code à 6 chiffres est redemandé, même sur un appareil de confiance ; le propriétaire seul change la formule (abonnements-formules.md l. 42 et l. 43).
+PPILIQIEspace du cabinet
+RechercherCtrl K
+5
+CDClaire D.Propriétaire du cabinet
+CACabinet ExempleSIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d’audit
+Données personnelles
+Abonnement
+Portefeuille
+Échéancier
+Messagerie
+Dossiers0427 Atelier Morel0512 Hôtel des Tilleuls0388 Dr A. K.0633 Lebrun Mobile0641 Mobile Express0655 Troc Multimédia0702 Maison Ferrand0719 Boulangerie des Quais0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4Veille et mises à jour
+Abonnement
+Cabinet Exemple
+AbonnementFactures de PILIQI
+Votre abonnement
+Formule Étendue · chaque mois · tout de l’Essentielle, plus la TVA en temps réel, les charges, les chiffres clés et la trésorerie ; l’espace du cabinet est dans chaque formule.Actif
+86,00 €HT par mois : l’Étendue, 45,00 € HT, avec 1 établissement, 3 comptes et 20 factures compris ; vos options : 1 établissement, 3 comptes et 30 factures en plus.
+Un établissement en plus se compte au jour près, les jours où il est ouvert.
+Vos factures ce mois-ci : 4 sur 50 au 03/12/2027
+Changer votre formule et vos optionsPasser à l’année : 15 % de moins
+Ce mois-ci
+Décembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.
+LigneJours ou nombreHT prévuTaux
+Formule Étendue · avec Cabinet Exemple · Lyon 2e (siège)CAB · Métropole31 jours sur 3145,00 €20 %
+Établissement en plus · Cabinet Exemple · Lyon 7eLY7 · Métropole31 jours sur 3120,00 €20 %
+Comptes en plus6 comptes, dont 3 compris3 × 5,00 €15,00 €20 %
+Factures en plus50 par mois, dont 20 comprises3 × 2,00 €6,00 €20 %
+Total HT prévu86,00 €
+TVA17,20 €
+Total TTC prévu103,20 €
+Moyen de paiement
+L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.
+Prélèvement SEPAIBAN ••••7310
+Référence unique du mandat (RUM)PLQ-CE-000398
+Signé le04/01/2027 sur la page de Prestataire d’encaissement (fictif)
+Changer
+Prochaine facture
+Elle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.
+Prochaine facture01/01/2028
+Montant prévu103,20 € TTC
+Prélèvement prévu15/01/2028
+Voir les factures de PILIQI
+Votre contrat
+Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.
+Début28/12/2026, à la validation de la société
+Conditions acceptéesVersion du 15/12/2026 · PDF
+DuréeSans terme fixé
+Résilier l’abonnement
+Changer votre formule et vos options
+Cabinet Exemple
+Chaque formule a tout ce qu’a celle d’en dessous. Une hausse prend effet le jour même.
+ Simple 13 € HTTout ce qu’a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements. 1 compte compris. Essentielle 25 € HT2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptation et signature en ligne. Étendue 45 € HT · votre formule3 comptes compris. Ajoute la TVA en temps réel, les charges, les chiffres clés et la trésorerie.Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous Complète 79 € HT3 comptes compris. Ajoute la comptabilité générale et le paiement par lien.Votre comptable · Votre déclaration de TVA déposée par votre cabinet, après votre accord
+Vos options
+Établissements
+2, dont 1 compris : ils suivent vos établissements ouverts
+Comptes
+6, dont 3 compris : ils suivent votre équipe
+Factures par mois
+60 (aujourd’hui 50)
+Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis.
+Dès aujourd’hui : 88,00 € HT par mois (105,60 € TTC), au lieu de 86,00 € HT.
+Une hausse prend effet le jour même.
+Code de votre application d’authentification
+Confirmez l’enregistrement avec le code à 6 chiffres.
+AnnulerEnregistrer le changement

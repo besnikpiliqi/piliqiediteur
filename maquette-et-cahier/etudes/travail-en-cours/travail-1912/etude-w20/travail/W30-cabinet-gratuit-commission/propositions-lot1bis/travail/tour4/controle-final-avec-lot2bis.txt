@@ -1,0 +1,55 @@
+ERREURS (54) :
+- proposition-lot2bis-1446.json #5 (.claude/rules/cabinets.md:34) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #11 (.claude/rules/cabinets.md:71) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #13 (.claude/rules/cabinets-suite.md:nouveau) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #23 (.claude/rules/isolation-cabinets.md:81) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #27 (.claude/rules/tables-de-la-base-suite.md:nouveau) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #31 (.claude/rules/abonnements.md:78) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #51 (.claude/rules/equipe-du-cabinet.md:69) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #52 (.claude/rules/equipe-du-cabinet.md:72) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #56 (.claude/rules/production-comptable-du-cabinet.md:28) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #57 (.claude/rules/production-comptable-du-cabinet.md:30) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #60 (.claude/rules/production-comptable-du-cabinet.md:fin) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #64 (.claude/rules/conservation-et-effacements.md:52) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #66 (.claude/rules/donnees-personnelles.md:49) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #74 (.claude/rules/paiements-et-avoirs.md:48) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #75 (.claude/rules/documents-de-vente.md:109) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #77 (.claude/rules/demandes-repetees.md:26) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #79 (.claude/rules/emails-audit-fichiers.md:86) : « questions » doit être une liste de QW30-n
+- proposition-lot2bis-1446.json #13 (.claude/rules/cabinets-suite.md:nouveau) : QW30-10 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #17 (.claude/rules/isolation-cabinets.md:39) : QW30-10 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #3 (.claude/rules/cabinets.md:26) : QW30-10 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #38 (.claude/rules/lois-a-relire-suite.md:fin) : QW30-10 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #13 (.claude/rules/cabinets-suite.md:nouveau) : QW30-11 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #13 (.claude/rules/cabinets-suite.md:nouveau) : QW30-12 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #86 (.claude/rules/comptabilite.md:17) : QW30-12 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #55 (.claude/rules/production-comptable-du-cabinet.md:27) : QW30-13 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #22 (.claude/rules/isolation-cabinets.md:78) : QW30-6 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #63 (.claude/rules/echanges-cabinet-client.md:29) : QW30-6 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #69 (.claude/rules/place-des-documents.md:14) : QW30-6 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #13 (.claude/rules/cabinets-suite.md:nouveau) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #18 (.claude/rules/isolation-cabinets.md:40) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #60 (.claude/rules/production-comptable-du-cabinet.md:fin) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #13 (.claude/rules/cabinets-suite.md:nouveau) : QW30-8 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #53 (.claude/rules/equipe-du-cabinet.md:76) : QW30-8 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #65 (.claude/rules/conservation-et-effacements.md:34) : QW30-8 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #66 (.claude/rules/donnees-personnelles.md:49) : QW30-8 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #20 (.claude/rules/isolation-cabinets.md:54) : QW30-9 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #27 (.claude/rules/tables-de-la-base-suite.md:nouveau) : QW30-9 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #45 (.claude/rules/equipe-du-cabinet.md:59) : QW30-9 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #62 (.claude/rules/missions-du-cabinet.md:46) : QW30-9 cité, sans sa question dans questions-lot1.md
+- proposition-lot2bis-1446.json #78 (.claude/rules/demandes-repetees.md:27) : QW30-9 cité, sans sa question dans questions-lot1.md
+- .claude/rules/cabinets-suite.md:23 : reste « somme rendue » : « … répartition et l'avoir d'acompte de la part rendue ; sur un crédit, son imputation et son … »
+- .claude/rules/cabinets-suite.md:61 : reste « somme rendue » : « …partition d'une provision non imputée : part rendue et part gardée dont la somme égale le r… »
+- .claude/rules/cabinets-suite.md:65 : reste « somme rendue » : « … à régler et son « À faire » à la seule part rendue déjà notée, jusqu'à son avoir d'acompte… »
+- .claude/rules/demandes-repetees.md:23 : reste « somme rendue » : « …la fin du lien, l'avoir d'acompte de sa part rendue portant le jeton de son émission, « Qui… »
+- .claude/rules/documents-de-vente.md:109 : reste « somme rendue » : « …ision non imputée se répartit entre une part rendue et une part gardée (voir « Production c… »
+- .claude/rules/equipe-du-cabinet.md:61 : reste « somme rendue » : « …epuis la fin du lien revient à la seule part rendue déjà notée, qui reste dans l'« À faire … »
+- .claude/rules/equipe-du-cabinet.md:72 : reste « somme rendue » : « … répartition et l'avoir d'acompte de sa part rendue, et, sur un crédit, son imputation et s… »
+- .claude/rules/lois-a-relire-suite.md:26 : reste « somme rendue » : « …a été reçu sans être dû, intérêts d'une somme rendue), et décret n° 2012-432, art. 156, 158,… »
+- .claude/rules/production-comptable-du-cabinet.md:42 : reste « somme rendue » : « …ule d'abord par un avoir d'acompte ; la part rendue se constate par un avoir d'acompte (voi… »
+- .claude/rules/tables-de-la-base-suite.md:15 : reste « somme rendue » : « …t permis l'avoir, avoir d'acompte de la part rendue compris, le paiement, le lien de paieme… »
+- .claude/rules/tables-de-la-base-suite.md:23 : reste « somme rendue » : « …ité (etablissement_id, acompte_id) ; la part rendue et la part gardée en centimes, chacune … »
+- .claude/rules/tables-de-la-base-suite.md:24 : reste « somme rendue » : « …des acomptes hors la part gardée notée, part rendue comprise jusqu'à son avoir d'acompte, l… »
+- .claude/rules/tables-de-la-base-suite.md:26 : reste « somme rendue » : « …n cabinet parti ; la reliaison avec une part rendue notée, comptée jusqu'à son avoir d'acom… »
+- CLAUDE.md : nombre de lignes changé (aucune ligne ne s'insère ni ne s'enlève au milieu)

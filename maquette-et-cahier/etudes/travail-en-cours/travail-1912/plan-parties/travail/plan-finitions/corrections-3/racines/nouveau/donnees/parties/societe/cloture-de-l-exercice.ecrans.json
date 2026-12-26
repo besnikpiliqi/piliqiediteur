@@ -1,0 +1,1310 @@
+{
+ "partie": "societe/cloture-de-l-exercice",
+ "ecrans": [
+  {
+   "code": "F16.17",
+   "galerie": "F16.17",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/F16.17-cloture-compte-4711-et-etats.html",
+     "titre": "Clôture de l’exercice",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôture de l’exercice",
+     "Exercice 2027",
+     "Les six étapes",
+     "États de rapprochement au 31/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Je clôture sans état de rapprochement justifié pour Banque 2.",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Exercice 2027En clôtureExercice du 01/01/2027 au 31/12/2027 · terminé le 31/12/2027 · page dessinée au 10/02/2028",
+     "Les six étapesTous les mois figés, aucun brouillardJanvier à décembre 2027 sont figés ; aucun brouillard ne reste.Terminée2Toutes les opérat",
+     "États de rapprochement au 31/12/2027Banque 1 · compte professionnelRelevé du 31/12/2027 : 18 940,35 € · opérations pas encore affectées 0,00"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Étape suivante",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-16/F16.17-cloture-compte-4711-et-etats.html"
+    },
+    {
+     "libelle": "Voir la banque",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/F16.17-cloture-compte-4711-et-etats.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.10",
+   "galerie": "N11.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.10-cloture-etapes.html",
+     "titre": "Clôture de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.10-cloturer-l-exercice.html",
+     "titre": "Clôture de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.10-exercice-clos.html",
+     "titre": "Clôture de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.10-lecture-seule.html",
+     "titre": "Clôture de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.10-mois-non-figes.html",
+     "titre": "Clôture de l’exercice",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôture de l’exercice",
+     "Exercice 2027",
+     "Les six étapes",
+     "Fichier des écritures comptables"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Exercice 2027En clôtureExercice du 01/01/2027 au 31/12/2027 · terminé le 31/12/2027 · page dessinée au 10/02/2028",
+     "Les six étapesTous les mois figés, aucun brouillardJanvier à décembre 2027 sont figés ; aucun brouillard ne reste.Terminée2Toutes les opérat",
+     "Exercice 2027En clôtureExercice du 01/01/2027 au 31/12/2027 · page dessinée au 15/04/2028",
+     "Les six étapesTous les mois figés, aucun brouillardJanvier à décembre 2027 sont figés ; aucun brouillard ne reste.TerminéeToutes les opérati",
+     "Exercice 2027ClosExercice du 01/01/2027 au 31/12/2027 · clos le 15/04/2028",
+     "Fichier des écritures comptablesFichier005569900FEC20271231.txtProduit le15/04/2028 · S. HaddadContrôleContrôléTélécharger",
+     "Exercice 2027En clôtureExercice du 01/01/2027 au 31/12/2027 · terminé le 31/12/2027 · page dessinée au 20/01/2028",
+     "Les six étapes1Tous les mois figés, aucun brouillardJanvier à novembre 2027 sont figés ; décembre ne l’est pas.BloquéeVoir les écritures2Tou"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Clôturer l’exercice 2027",
+     "intitules": [
+      "Clôturer l’exercice 2027"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Clôturer l’exercice",
+     "sorte": "affiche",
+     "cible": "N11.10 · Clôture de l’exercice",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-11/N11.10-cloturer-l-exercice.html"
+    },
+    {
+     "libelle": "Étape suivante",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-11/N11.10-cloture-etapes.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "N11.12 · Fichier des écritures",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.10-exercice-clos.html"
+    },
+    {
+     "libelle": "Voir la banque",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.10-cloture-etapes.html"
+    },
+    {
+     "libelle": "Voir les écritures",
+     "sorte": "mène à",
+     "cible": "N11.2 · Écritures",
+     "partie_cible": "societe/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.10-mois-non-figes.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.10 · Clôture de l’exercice",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.10-cloturer-l-exercice.html"
+    },
+    {
+     "libelle": "Clôturer l’exercice",
+     "sorte": "affiche",
+     "cible": "N11.10 · Clôture de l’exercice",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.10-cloturer-l-exercice.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.10 · Clôture de l’exercice",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.10-cloturer-l-exercice.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.11",
+   "galerie": "N11.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.11-apercu-pdf-comptes-annuels-arretes.html",
+     "titre": "Aperçu du PDF · comptes annuels arrêtés · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-apercu-pdf-liasse-fiscale-preparee.html",
+     "titre": "Aperçu du PDF · liasse fiscale préparée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-arreter-les-comptes.html",
+     "titre": "Comptes annuels et liasse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-comptes-annuels.html",
+     "titre": "Comptes annuels et liasse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-comptes-arretes.html",
+     "titre": "Comptes annuels et liasse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-entrepreneur-individuel.html",
+     "titre": "Comptes annuels et liasse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-lecture-seule.html",
+     "titre": "Comptes annuels et liasse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-liasse-preparee.html",
+     "titre": "Comptes annuels et liasse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.11-societe-micro-entreprise.html",
+     "titre": "Comptes annuels et liasse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptes annuels et liasse",
+     "Taille de la société",
+     "Bilan au 31/12/2027 · actif",
+     "Bilan au 31/12/2027 · passif",
+     "Compte de résultat de 2027",
+     "Annexe",
+     "Téléchargements",
+     "Liasse fiscale de 2027",
+     "Dépôt des comptes au greffe"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Poste",
+       "2027",
+       "2026"
+      ],
+      "exemple": [
+       "Immobilisations corporelles, brutes",
+       "82 190,00 €",
+       "à saisir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Tableau",
+       "Case",
+       "Comptes",
+       "Montant",
+       "État"
+      ],
+      "exemple": [
+       "2050 · bilan actif",
+       "Matériel et outillage, amortissements",
+       "2154, 2815",
+       "18 900,00 €",
+       "Préparée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Taille de la sociétéiLa catégorie est proposée d’après le bilan et le chiffre d’affaires net de l’exercice et du précédent, aux seuils de l’",
+     "Bilan au 31/12/2027 · actifArrêtésPoste20272026Immobilisations corporelles, brutes82 190,00 €à saisirAmortissements−54 218,62 €à saisirStock",
+     "Bilan au 31/12/2027 · passifArrêtésPoste20272026Capital et réserves94 431,21 €à saisirRésultat de l’exercice précédent18 000,00 €à saisirRés",
+     "Compte de résultat de 2027ArrêtésPoste20272026Chiffre d’affaires net1 451 468,34 €à saisirAchats de marchandises et variation de stock– 818 ",
+     "AnnexeLes mentions de l’annexe (règles et méthodes comptables, engagements, effectif) : PILIQI remplit ce qu’il sait, le reste est à saisir.",
+     "TéléchargementsTélécharger (PDF)Télécharger (tableur)Arrêtés le 12/04/2028 par S. Haddad. Chaque téléchargement s’inscrit au journal d’audit",
+     "Liasse fiscale de 2027PréparéeTableauCaseComptesMontantÉtat2050 · bilan actifMatériel et outillage, amortissements2154, 281518 900,00 €Prépa",
+     "Bilan au 31/12/2027 · actifProposéPoste20272026Immobilisations corporelles, brutes82 190,00 €à saisirAmortissements−54 218,62 €à saisirStock",
+     "Bilan au 31/12/2027 · passifProposéPoste20272026Capital et réserves94 431,21 €à saisirRésultat de l’exercice précédent18 000,00 €à saisirRés",
+     "Compte de résultat de 2027ProposéPoste20272026Chiffre d’affaires net1 451 468,34 €à saisirAchats de marchandises et variation de stock– 818 ",
+     "Dépôt des comptes au greffeAucun dépôt au greffe pour un entrepreneur individuel.PILIQI ne dépose jamais les comptes à votre place.",
+     "Dépôt des comptes au greffeVotre société peut déclarer ses comptes non publics lors de leur dépôt (micro-entreprise).PILIQI ne dépose jamais"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Comptes annuels",
+     "intitules": [
+      "Aperçu du PDF · Comptes annuels",
+      "Comptes annuels · exercice 2027",
+      "Bilan au 31/12/2027 · actif",
+      "Bilan au 31/12/2027 · passif",
+      "Compte de résultat de 2027",
+      "Annexe"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Poste",
+        "2027",
+        "2026"
+       ],
+       "exemple": [
+        "Immobilisations corporelles, brutes",
+        "82 190,00 €",
+        "à saisir"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du PDF · Liasse fiscale",
+     "intitules": [
+      "Aperçu du PDF · Liasse fiscale",
+      "Liasse fiscale · exercice 2027"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Tableau",
+        "Case",
+        "Comptes",
+        "Montant",
+        "État"
+       ],
+       "exemple": [
+        "2050 · bilan actif",
+        "Matériel et outillage, amortissements",
+        "2154, 2815",
+        "18 900,00 €",
+        "Préparée"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Arrêter les comptes de 2027",
+     "intitules": [
+      "Arrêter les comptes de 2027"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Arrêter les comptes",
+     "sorte": "affiche",
+     "cible": "N11.11 · Comptes annuels et liasse",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-11/N11.11-arreter-les-comptes.html"
+    },
+    {
+     "libelle": "Préparer la liasse",
+     "sorte": "affiche",
+     "cible": "N11.11 · Comptes annuels et liasse",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.11-apercu-pdf-comptes-annuels-arretes.html"
+    },
+    {
+     "libelle": "Retour aux comptes annuels",
+     "sorte": "affiche",
+     "cible": "N11.11 · Comptes annuels et liasse",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.11-apercu-pdf-liasse-fiscale-preparee.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "N11.11 · Aperçu du PDF · comptes annuels arrêtés · PILIQI",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.11-comptes-arretes.html"
+    },
+    {
+     "libelle": "Télécharger (tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.11-apercu-pdf-comptes-annuels-arretes.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.11-apercu-pdf-comptes-annuels-arretes.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.11 · Comptes annuels et liasse",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.11-arreter-les-comptes.html"
+    },
+    {
+     "libelle": "Arrêter les comptes",
+     "sorte": "affiche",
+     "cible": "N11.11 · Comptes annuels et liasse",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.11-arreter-les-comptes.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.11 · Comptes annuels et liasse",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.11-apercu-pdf-comptes-annuels-arretes.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.17",
+   "galerie": "N11.17",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.17-page-cloture-exercice-menu-entrepreneur-individu.html",
+     "titre": "Clôture de l’exercice · entrepreneur individuel au BNC · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clôture de l’exercice",
+     "Exercice 2027",
+     "Les six étapes"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Exercice 2027En clôtureExercice du 01/01/2027 au 31/12/2027 · terminé le 31/12/2027",
+     "Les six étapes1Tous les mois figés, aucun brouillardJanvier à novembre 2027 sont figés ; décembre ne l’est pas.BloquéeVoir les écritures2Tou"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir les écritures",
+     "sorte": "mène à",
+     "cible": "N11.17 · Écritures · entrepreneur individuel au BNC · PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.17-page-cloture-exercice-menu-entrepreneur-individu.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.9",
+   "galerie": "N11.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.9-ajouter-un-travail.html",
+     "titre": "Travaux d’inventaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-lecture-seule.html",
+     "titre": "Travaux d’inventaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-liste-travaux-inventaire-apres-marquer-sans-obje.html",
+     "titre": "Travaux d’inventaire · travail sans objet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-sans-objet-avec-motif.html",
+     "titre": "Travaux d’inventaire · marquer sans objet",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-tout-valide.html",
+     "titre": "Travaux d’inventaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-travail-inventaire-repris-sans-objet-faire-avant.html",
+     "titre": "Travaux d’inventaire · travail repris · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-travaux-d-inventaire.html",
+     "titre": "Travaux d’inventaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-valider-le-stock.html",
+     "titre": "Travaux d’inventaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-valider-les-dotations.html",
+     "titre": "Travaux d’inventaire · valider les dotations",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.9-valider-une-charge-constatee-d-avance.html",
+     "titre": "Travaux d’inventaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Travaux d’inventaire",
+     "Exercice 2027",
+     "Travaux à faire avant la clôture"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Travail",
+       "Montant proposé",
+       "État",
+       "Gestes"
+      ],
+      "exemple": [
+       "Stock de marchandises · Paris 11e · OberkampfComptes 37, 603",
+       "52 900,00 €variation + 1 700,00 €",
+       "Validé",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "Travail",
+       "Montant proposé",
+       "État"
+      ],
+      "exemple": [
+       "Stock de marchandises · Paris 11e · OberkampfComptes 37, 603",
+       "52 900,00 €variation + 1 700,00 €",
+       "Validé"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Exercice 2027En clôtureExercice 2027 · terminé le 31/12/2027 · page dessinée au 10/02/2028Janv.FigéFévr.FigéMarsFigéAvr.FigéMaiFigéJuinFigéJ",
+     "Travaux à faire avant la clôtureiChaque écriture d’inventaire est datée du dernier jour de l’exercice.TravailMontant proposéÉtatGestesStock ",
+     "Travaux à faire avant la clôtureiChaque écriture d’inventaire est datée du dernier jour de l’exercice.TravailMontant proposéÉtatStock de mar"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter un travail",
+     "intitules": [
+      "Ajouter un travail"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Libellé",
+        "Débit",
+        "Crédit"
+       ],
+       "exemple": [
+        "",
+        "",
+        "",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Travail",
+       "type": "text",
+       "nom": "travail"
+      },
+      {
+       "libelle": "Date de l’écriture",
+       "type": "text",
+       "nom": "date"
+      },
+      {
+       "libelle": "",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Marquer sans objet",
+     "intitules": [
+      "Marquer sans objet"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "textarea",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Valider le travail",
+     "intitules": [
+      "Valider le travail"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Intitulé",
+        "Débit",
+        "Crédit"
+       ],
+       "exemple": [
+        "6037",
+        "Variation des stocks de marchandises",
+        "43 200,00",
+        "–"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Montant compté",
+       "type": "text",
+       "nom": "compte"
+      },
+      {
+       "libelle": "Crédit du compte 28154",
+       "type": "input"
+      },
+      {
+       "libelle": "Crédit du compte 28183",
+       "type": "input"
+      },
+      {
+       "libelle": "Crédit du compte 28184",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Ajouter un travail",
+     "sorte": "affiche",
+     "cible": "N11.9 · Travaux d’inventaire",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "Passer à la clôture",
+     "sorte": "affiche",
+     "cible": "N11.10 · Clôture de l’exercice",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-11/N11.9-tout-valide.html"
+    },
+    {
+     "libelle": "Reprendre",
+     "sorte": "affiche",
+     "cible": "N11.9 · Travaux d’inventaire · travail repris · PILIQI",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.9-sans-objet-avec-motif.html"
+    },
+    {
+     "libelle": "Sans objet",
+     "sorte": "affiche",
+     "cible": "N11.9 · Travaux d’inventaire · marquer sans objet",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "N11.9 · Travaux d’inventaire",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "Passer à la clôture",
+     "sorte": "mène à",
+     "cible": "N11.10 · Clôture de l’exercice",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "Ajouter le travail",
+     "sorte": "affiche",
+     "cible": "N11.9 · Travaux d’inventaire",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.9 · Travaux d’inventaire",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.9 · Travaux d’inventaire",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.9-ajouter-un-travail.html"
+    },
+    {
+     "libelle": "Marquer sans objet",
+     "sorte": "affiche",
+     "cible": "N11.9 · Travaux d’inventaire · travail sans objet · PILIQI",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.9-sans-objet-avec-motif.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.7",
+   "galerie": "Q17.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html",
+     "titre": "Comptabilité · comptes arrêtés · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures du cabinet"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "exemple": [
+       "janvier",
+       "30 717,50 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "421",
+       "Personnel - Rémunérations dues",
+       "3 280,99 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires par mois010 k€20 k€30 k€40 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O9,02 k€nov.Ndéc.DVoir le tableauMois202",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.341 560,48 €− Achats consommésMarchandise",
+     "Clients en retard de paiementAucun client en retard de paiement",
+     "Dernières écritures du cabinet30/11BQ01Salaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421Personnel - Rémuné"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "15/11BQ01Prélèvement à la source d’octobre (DSN)Comptabilisée73,01 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "17/11AC-NTERachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 GoFacture émise dans Pili",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "17/11CA-ESP-NTEPaiement du rachat n° 2027-824 en espèces · Smartphone Galaxy S21 · 128 GoComptabilisée160,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "18/11CHCabinet Exemple · Honoraires de novembre (forfait mensuel)Facture électronique reçue (plateforme agréée)780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "19/11AC-NTERachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoFacture émis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "19/11BQ01Paiement du rachat n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoComptabilisée220,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "21/11AC-NTEFacture d’achat du dépôt-vente · objet vendu le 21/11/2027 · somme due au déposantCréée par le dépôt-vente784",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "21/11AC-NTERachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoFacture émise dans ",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "21/11BQ01Paiement du rachat n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoComptabilisée420,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "21/11CA-ESP-NTEClôture du jour du 21/11/2027 · Nantes · TalensacClôture du jour · pièce : ticket Z-NTE-2027-0002763 468,",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-000276Comptabilisée3 052,54 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "25/11BQ01Prélèvement honoraires Cabinet ExempleComptabilisée780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "30/11BQ01Salaires de novembre (virements)Comptabilisée3 280,99 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · journal de paie du cabinet (2 salariés)Comptabilisée5 117,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.7-comptes-arretes-apres-enregistrement-arrete-prop.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F17.12 · Mission et honoraires (097) · factures d’honoraires",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/N17.7-lettre-de-mission-signature-du-client.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.7 · Lettre de mission · signature du client",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.7-lecture-pdf-lettre-mission-version-2.html"
+    },
+    {
+     "libelle": "Lire la lettre (PDF, version 2)",
+     "sorte": "affiche",
+     "cible": "N17.7 · Lettre de mission · lecture du PDF · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.7-lettre-de-mission-signature-du-client.html"
+    },
+    {
+     "libelle": "Signer la lettre",
+     "sorte": "affiche",
+     "cible": "E17.2 · Mission et honoraires · lettre signée",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/N17.7-lettre-de-mission-signature-du-client.html"
+    },
+    {
+     "libelle": "Poser une question au cabinet",
+     "sorte": "mène à",
+     "cible": "F17.22 · Poser une question sur cet écran · correction",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.7-lettre-de-mission-signature-du-client.html"
+    }
+   ]
+  },
+  {
+   "code": "Q17.7",
+   "galerie": "Q17.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/Q17.7-arreter-les-comptes-option-a.html",
+     "titre": "Arrêter les comptes · option a",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures du cabinet"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "exemple": [
+       "janvier",
+       "30 717,50 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "421",
+       "Personnel - Rémunérations dues",
+       "3 280,99 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires par mois010 k€20 k€30 k€40 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O9,02 k€nov.Ndéc.DVoir le tableauMois202",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.341 560,48 €− Achats consommésMarchandise",
+     "Clients en retard de paiementAucun client en retard de paiement",
+     "Dernières écritures du cabinet30/11BQ01Salaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421Personnel - Rémuné"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Enregistrer l’arrêté des comptes",
+     "intitules": [
+      "Enregistrer l’arrêté des comptes"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Organe qui arrête les comptes",
+       "type": "text",
+       "nom": "q-org"
+      },
+      {
+       "libelle": "Date de l’arrêté",
+       "type": "text",
+       "nom": "q-dt"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "15/11BQ01Prélèvement à la source d’octobre (DSN)Comptabilisée73,01 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "17/11AC-NTERachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 GoFacture émise dans Pili",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "17/11CA-ESP-NTEPaiement du rachat n° 2027-824 en espèces · Smartphone Galaxy S21 · 128 GoComptabilisée160,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "18/11CHCabinet Exemple · Honoraires de novembre (forfait mensuel)Facture électronique reçue (plateforme agréée)780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "19/11AC-NTERachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoFacture émis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "19/11BQ01Paiement du rachat n° 2027-825 · Tablette iPad Air (4e génération) · 64 GoComptabilisée220,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "21/11AC-NTEFacture d’achat du dépôt-vente · objet vendu le 21/11/2027 · somme due au déposantCréée par le dépôt-vente784",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "21/11AC-NTERachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoFacture émise dans ",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "21/11BQ01Paiement du rachat n° 2027-826 · Ordinateur MacBook Air M1 · 256 GoComptabilisée420,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "21/11CA-ESP-NTEClôture du jour du 21/11/2027 · Nantes · TalensacClôture du jour · pièce : ticket Z-NTE-2027-0002763 468,",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "22/11BQ01Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-000276Comptabilisée3 052,54 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "25/11BQ01Prélèvement honoraires Cabinet ExempleComptabilisée780,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "30/11BQ01Salaires de novembre (virements)Comptabilisée3 280,99 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "30/11ODPaie de novembre 2027 · journal de paie du cabinet (2 salariés)Comptabilisée5 117,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "Enregistrer l’arrêté",
+     "sorte": "affiche",
+     "cible": "N17.7 · Comptabilité · comptes arrêtés · PILIQI",
+     "partie_cible": "societe/cloture-de-l-exercice",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N17.9 · Contrôles de la comptabilité · propriétaire",
+     "partie_cible": "societe/controles",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N17.9 · Contrôles de la comptabilité · propriétaire",
+     "partie_cible": "societe/controles",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+    }
+   ]
+  }
+ ]
+}

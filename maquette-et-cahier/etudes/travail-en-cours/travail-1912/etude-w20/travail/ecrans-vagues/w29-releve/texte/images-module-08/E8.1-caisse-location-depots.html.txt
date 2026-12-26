@@ -1,0 +1,64 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E8.1 · Sur la caisse ouverte d'un établissement « Location », « Recevoir un dépôt » et « Rendre un dépôt » ouvrent les fenêtres de N8.9 : un dépôt ne passe jamais par une vente, il est hors chiffre d'affaires et hors TVA.
+D8 · cahier 4, R81 · location : la part d'un versement qui dépasse les risques couverts n'est pas un dépôt, elle se reçoit comme un acompte du contrat ; une empreinte de carte n'est jamais un dépôt ; la location longue d'un moyen de transport à un client établi hors de France est refusée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LL Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Recevoir un dépôt
+Rendre un dépôt
+Retour d'un ticket
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Aucun article. Scannez un code-barres, ou cliquez sur « Ajouter un produit » ou « Ajouter un service ».
+Ajouter un produit
+Ajouter un service
+Règlement
+Total à payer 0,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser

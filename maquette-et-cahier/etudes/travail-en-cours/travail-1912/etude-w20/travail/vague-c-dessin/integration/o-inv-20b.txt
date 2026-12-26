@@ -1,0 +1,4 @@
+partie 20b : 55 pages (0 retirées écartées), 5844 éléments dont 0 notes ignorées
+  décidés mécaniquement : 1724 (30 %) ; à décider : 4120 (70 %) en 54 gestes distincts
+  par règle : {"5": 471, "3": 1248, "4": 2, "6": 3}
+  5.1 s

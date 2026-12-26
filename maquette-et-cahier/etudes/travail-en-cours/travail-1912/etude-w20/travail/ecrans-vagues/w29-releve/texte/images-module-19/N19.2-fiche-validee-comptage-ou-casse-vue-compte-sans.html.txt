@@ -1,0 +1,53 @@
+Comptage validé sans valeur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Comptage validé, sans la valeur du stock : la fiche CMP-MTR-2027-0002 vue par R. Diallo : seulement ses quantités (achats-et-stock.md l. 81).
+Ajout · qui ne voit pas la valeur du stock ne voit ni le coût ni la TVA d'une fiche, seulement ses quantités (achats-et-stock.md l. 81).
+Ajout · un écart de plus de 10 % de la quantité du livre exige une note sur sa ligne, que la fiche garde ; validée, elle ne change plus (achats-et-stock.md l. 75 ; achats-et-stock.md l. 77).
+Données fixes · Montreuil · Croix-de-Chavaux, comptage partiel « Vitrine » du 20/11/2027 comme la liste N19.1 (3 produits, écart −1) ; les quantités des produits et la note sont des exemples.
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Produits
+Comptages et casses
+Comptage partiel
+Comptage CMP-MTR-2027-0002
+Validé le 20/11/2027 par H. Perrin
+Fiche de comptage
+Numéro CMP-MTR-2027-0002
+Nature Comptage partiel
+Zone Vitrine
+Date 20/11/2027
+Validée par H. Perrin
+État Validée
+Lignes
+Produit
+Quantité du livre
+Quantité comptée
+Écart
+Carte microSD 128 Go SD-128
+2
+1
+−1
+Coque silicone iPhone 15 COQ-IP15
+31
+31
+0
+Film verre trempé iPhone 15 FIL-IP15
+9
+9
+0
+Note de la ligne « Carte microSD 128 Go » : une carte manque en vitrine, une seule est comptée.

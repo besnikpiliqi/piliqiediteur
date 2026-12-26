@@ -1,0 +1,54 @@
+Trajet déposé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Mes notes de frais · trajet déposé : la liste des notes après le dépôt d'un trajet : une ligne « à valider », sans montant avant la validation (charges-et-tva.md l. 50 et l. 53).
+Ajout · la pièce du trajet est l'état du trajet établi par PILIQI (charges-et-tva.md l. 52).
+P PILIQI Établissement
+Rechercher Ctrl K
+NR N. Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Trajet déposé
+Il naît « à valider » dans les charges de l'établissement ; son montant se calcule à la validation.
+Mes notes de frais
+Montreuil · Croix-de-Chavaux
+Déposer une note de frais Ajouter un trajet
+Mes notes
+Date
+Objet
+Montant TTC
+Pièce
+État
+02/12/2027
+Trajet Montreuil – Reims
+320 km, aller et retour · Peugeot 208 · GE-418-KT
+Estimation, calculée à la validation
+État du trajet
+À valider
+02/12/2027
+Repas avec un client, Lyon
+48,60 €
+ticket-restaurant-0212.pdf
+À valider
+28/11/2027
+Billet de train Paris-Lyon
+La date du voyage ne figure pas sur la pièce.
+86,00 €
+billet-train-2811.pdf
+Renvoyée Remplacer la pièce
+25/11/2027
+Parking de la gare de Lyon
+14,50 €
+parking-2511.jpg
+À valider
+12/11/2027
+Taxi aéroport
+52,00 €
+taxi-1211.pdf
+À valider

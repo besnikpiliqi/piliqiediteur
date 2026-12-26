@@ -1,0 +1,64 @@
+Envois
+Annotation de maquette · ne se code pas
+Nouveau · N7.2 · Le filtre « En échec » : les envois à reprendre, chacun avec sa cause en clair et « Renvoyer » (nouvel envoi, nouveau jeton).
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+Q7.4 , recommandation appliquée (a) : l'état de remise seulement, aucune mesure d'ouverture du lien.
+Données fixes · Relance du 02/12/2027 à 14:30 à SAS Nettoyage Pro Est (QM75, option a) : « FAC-MTR-2027-000388 Relance 1 [adresse masquée] » → « FAC-MTR-2027-000384 Relance 1 [adresse masquée] » (000388 est la facture d'Éco-organisme (bonus réparation) du 06/10/2027, pas encore échue ; 000384 de SAS Nettoyage Pro Est est échue le 23/10/2027) (documents-de-vente.md l. 27 et l. 33 ; paiements-et-avoirs.md l. 72 ; donnees-fixes-des-images.md l. 124).
+Données fixes · Avoir du 02/12/2027 à SAS Nettoyage Pro Est (59,00 €, sur FAC-MTR-2027-000408) : « AV-MTR-2027-000034 » → « AV-MTR-2027-000038 » sur la page (ligne d'envoi du 02/12/2027 à 11:02) (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 131 (QM78, option a) ; donnees-fixes-des-images.md l. 124).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Envois
+Les e-mails partis de l'établissement vers ses clients : devis, factures, avoirs, relances. Montreuil · Croix-de-Chavaux.
+Tous En échec Refusés Relances Période : 30 derniers jours
+Date et heure
+Document
+Destinataire
+État
+02/12/2027 à 14:30 H. Perrin
+FAC-MTR-2027-000384 Relance 1
+[adresse masquée]
+Refusé : adresse inconnue Adresse inconnue : corrigez l'adresse sur la fiche du client, puis renvoyez.
+Renvoyer
+Voir le PDF envoyé
+02/12/2027 à 11:02 R. Diallo
+AV-MTR-2027-000038 Envoi
+[adresse masquée]
+En échec Le serveur du destinataire n'a pas répondu après trois essais.
+Renvoyer
+Voir le PDF envoyé

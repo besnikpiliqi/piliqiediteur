@@ -1,0 +1,149 @@
+Ventes et achats · mois par mois
+Annotation de maquette · ne se code pas
+Modernisé · Vue « Mois par mois » de Lebrun Mobile : chiffres du mois et tableau des mois de l'exercice, nouvelle vue du « Ventes et achats » (voir la rubrique « Mois par mois » de cabinets.md).
+Ajout · la vue « Mois par mois » : ventes HT, TVA collectée par taux, marge à 20 % et sa TVA, stock à la fin du mois, charges et pièces « à vérifier » ; elle remplace les cases de totaux de l'ancienne image.
+Ajout · bouton « Voir l'état du stock à une date » : il ouvre « Télécharger les documents » sur ce type de document (R14.4).
+Règle · le stock est lu sans case à cocher ; il ne dit ni fournisseur ni client (cabinets.md, ligne 20 ; isolation-cabinets.md, ligne 25).
+Note · les chiffres sont ceux des journaux, sans brouillon ; « Marge à 20 % » n'apparaît que si l'établissement vend d'occasion.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 08/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 8
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Novembre 2027, tel que la société le compte
+i
+Les chiffres viennent des journaux de la société, sans brouillon : ce que vous lisez ici est ce que la déclaration de TVA reprendra.
+Mois Exercice
+Ventes HT 41 298,66 € novembre 2027
+TVA collectée 7 846,74 € 20 % : 6 277,39 € · 5,5 % : 1 569,35 €
+Stock à la fin du mois 37 731,14 € valeur d'achat
+Marge à 20 % 6 120,00 € TVA sur la marge : 1 020,00 €
+Les montants de ce mois sont ceux du mois entier. « À vérifier » compte les pièces sans suite à donner (papier manquant, question ouverte).
+Voir l'état du stock à une date Exporter
+Mois par mois · exercice 2027
+Mois Ventes HT TVA collectée Achats HT Charges Stock fin de mois À vérifier
+Janvier 2027
+42 300,10 €
+8 037,01 €
+21 996,05 €
+5 499,01 €
+39 834,74 €
+—
+Février 2027
+42 043,51 €
+7 988,26 €
+21 862,62 €
+5 465,65 €
+37 050,23 €
+—
+Mars 2027
+43 130,49 €
+8 194,79 €
+22 427,85 €
+5 606,96 €
+42 987,40 €
+2 à vérifier
+Avril 2027
+41 987,24 €
+7 977,57 €
+21 833,36 €
+5 458,34 €
+36 050,75 €
+2 à vérifier
+Mai 2027
+47 498,75 €
+9 024,76 €
+24 699,35 €
+6 174,83 €
+33 050,88 €
+—
+Juin 2027
+37 594,56 €
+7 142,96 €
+19 549,17 €
+4 887,29 €
+43 425,99 €
+—
+Juillet 2027
+41 010,39 €
+7 791,97 €
+21 325,40 €
+5 331,35 €
+43 639,16 €
+1 à vérifier
+Août 2027
+40 835,14 €
+7 758,67 €
+21 234,27 €
+5 308,56 €
+39 951,82 €
+—
+Septembre 2027
+39 460,13 €
+7 497,42 €
+20 519,26 €
+5 129,81 €
+34 828,34 €
+2 à vérifier
+Octobre 2027
+42 460,01 €
+8 067,40 €
+22 079,20 €
+5 519,80 €
+44 198,12 €
+1 à vérifier
+Novembre 2027
+41 298,66 €
+7 846,74 €
+21 475,30 €
+5 368,82 €
+37 731,14 €
+—

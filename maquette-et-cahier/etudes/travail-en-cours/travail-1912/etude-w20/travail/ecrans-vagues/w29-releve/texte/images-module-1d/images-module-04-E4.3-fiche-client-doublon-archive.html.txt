@@ -1,0 +1,128 @@
+Fiche d'un client
+Annotation de maquette · ne se code pas
+Correction proposée · E4.3 · Dans la liste des documents de la fiche du client, le devis du 14/10/2027 de Montreuil · Croix-de-Chavaux prend le numéro que la série des devis de Montreuil lui donne à cette date. Aujourd'hui : « DEV-MTR-2027-000078 ». Proposé : « DEV-MTR-2027-000069 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · E4.3 · La fiche gardée après l'archivage d'un doublon : « Doublon archivé : » avec un lien vers la fiche archivée, dont les documents restent sous elle.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Note · Q4.2 a : il n'y a pas de fusion ; l'historique d'un client reste sur deux fiches.
+Q4.2 , choix par défaut a : pas de fusion : on archive le doublon, ses documents restent sous sa fiche, et la fiche gardée dit « Doublon archivé : » avec un lien.
+Données fixes · Devis de Montreuil dans l'ordre de leurs dates (table donnees-fixes-des-images.md l. 125) : « DEV-MTR-2027-000078 » (SAS Nettoyage Pro Est, créé le 14/10/2027, 223,90 €) → « DEV-MTR-2027-000069 » ; « DEV-MTR-2027-000077 » (Place de marché en ligne, 24/10/2027) → « DEV-MTR-2027-000070 » ; « DEV-MTR-2027-000075 » (Opérateur Mobile Exemple, 07/11/2027) → « DEV-MTR-2027-000072 » ; « DEV-MTR-2027-000076 » (Éco-organisme (bonus réparation), 21/11/2027) → « DEV-MTR-2027-000073 ». Les quatre remplacements se font ensemble ; une liste triée par numéro remet ses lignes dans l'ordre des numéros (documents-de-vente.md l. 27 et l. 33 ; documents-de-vente.md l. 31 ; devis.md l. 27).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+NP
+Clients
+Afficher
+SAS Nettoyage Pro Est
+Professionnel SIREN 003 046 893 Montreuil Client depuis le 13/01/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Créée le 13/01/2027 par H. Perrin · modifiée le 02/11/2027 par H. Perrin.
+Doublon archivé : SAS Nettoyage Pro Est (ancienne fiche)
+Facturé en 2027 5 002,50 € 3 factures émises
+À encaisser 177,06 € 1 facture ouverte
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat 19/11/2027 Il y a 14 jours
+Synthèse
+Fiche
+Documents 9
+À encaisser
+FAC-MTR-2027-000394
+Émise le 19/11/2027 · échéance 03/01/2028
+177,06 € Partiellement payée
+Activité récente
+Paiement virement
+27/11/2027
+118,04 € Reçu
+Paiement virement
+24/11/2027
+2 672,70 € Reçu
+Devis DEV-MTR-2027-000074
+23/11/2027
+488,80 € Envoyé
+Facture FAC-MTR-2027-000394
+19/11/2027
+295,10 € Partiellement payée
+Facture FAC-MTR-2027-000390
+19/10/2027
+2 672,70 € Payée
+Paiement virement
+18/10/2027
+2 034,70 € Reçu
+Devis DEV-MTR-2027-000069
+14/10/2027
+223,90 € Transformé en facture
+Facture FAC-MTR-2027-000387
+01/10/2027
+2 034,70 € Payée
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+01 46 55 62 61
+Adresse
+34 rue du Commerce
+93100 Montreuil
+Pays
+FR
+Adresse de livraison
+8 quai de la Marne
+94300 Vincennes
+Adresse de facturation
+Identique à l'adresse
+Contact
+Mme Nadia Lambert
+Identifiants
+Établi en France
+Oui
+SIREN
+003 046 893
+SIRET
+—
+N° TVA intracommunautaire
+—
+Statut
+Entreprise assujettie à la TVA
+Code service
+—
+Paiement
+Délai de paiement
+45 jours
+Mode de paiement préféré
+Virement

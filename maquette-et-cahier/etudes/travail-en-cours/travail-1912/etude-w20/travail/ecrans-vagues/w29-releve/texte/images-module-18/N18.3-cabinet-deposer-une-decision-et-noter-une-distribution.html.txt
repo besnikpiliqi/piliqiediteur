@@ -1,0 +1,102 @@
+Juridique · déposer une décision, noter une distribution
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · le fond suit la disposition de l'écran du modèle, comme la page refaite dans ce lot qui montre le même dossier (3 Troc Multimédia) ; la fenêtre, le menu ou le bandeau ouvert dessus ne change pas (nouveau-piliqi.md l. 19).
+Nouvel écran · Fenêtre « Déposer une décision signée » (N18.3) du dossier 0655, vue par Claire D., signataire.
+Ajout · exercice, nature, date, forme (assemblée, consultation écrite ou acte signé seulement si prévu par les statuts, associé unique, dépôt des comptes valant approbation, décision du gérant, du conseil d'administration ou du directoire pour un acompte sur dividende), PDF signé, affectation et montant de chaque associé proposé au prorata de ses titres (D3 ; missions-du-cabinet.md l. 34).
+Ajout · « Mise en paiement avant le 30/09/2028 (neuf mois après la clôture). » : une date au-delà se refuse sans décision de justice jointe (D4 ; missions-du-cabinet.md l. 37).
+Ajout · l'avertissement du travailleur indépendant : J. Masson, gérant associé unique (D4 ; missions-du-cabinet.md l. 41).
+Ajout · « Saisir l'écriture » d'affectation et de distribution, la décision pour pièce, jamais passée seule (D4 ; missions-du-cabinet.md l. 42).
+Données fixes · distribution d'un acompte sur dividende de 10 000,00 € à J. Masson (100 %), illustrative : capital de 8 000 €, le dixième est 800,00 €.
+Changé · rôle du dossier 0655 : « Signataire » seul, Paul R. étant chef de mission ; une personne n'a qu'un rôle par dossier (equipe-du-cabinet.md l. 25) (F26.22).
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · En-tête du dossier 0655 : « 2 salariés CD PR IB Lié depuis le 01/02/2027 » → « 2 salariés CD PR IB SV Lié depuis le 01/02/2027 » (même pile que N18.1-cabinet-deposer-les-pieces-de-paie) (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Corrigé le 20/12/2026 : la liste des formes ajoute « Décision du gérant, du conseil d'administration ou du directoire », seuls compétents pour un acompte sur dividende (code de commerce, R. 232-17) ; le reste du formulaire ne change pas (missions-du-cabinet.md l. 42).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice · fige les mois, valide les travaux d'inventaire et produit le FEC
+Vie sociale
+Troc Multimédia · J. Masson, associé unique et gérant · exercice 2027 en cours.
+Déposer une décision signée Noter une distribution Noter une formalité
+Déposer une décision signée
+Troc Multimédia · décision de l'associé unique
+Exercice
+[CHAMP 2027]
+Nature
+[CHAMP Autre : acompte sur dividende]
+Approbation des comptes, ou autre
+Date de la décision
+[CHAMP 03/12/2027]
+Forme
+[CHAMP Décision de l'associé unique]
+Assemblée ; consultation écrite ou acte signé de tous (si prévu par les statuts) ; associé unique ; dépôt des comptes valant approbation ; décision du gérant, du conseil d'administration ou du directoire (seuls compétents pour un acompte sur dividende)
+Décision signée (PDF)
+[CHAMP decision-associe-unique-2027-12-03.pdf]
+Bilan certifié (PDF)
+[CHAMP bilan-intermediaire-2027-11.pdf]
+Un acompte sur dividende se décide sur un bilan certifié
+Réserve légale proposée
+[CHAMP à proposer à l'approbation des comptes 2027]
+Dividende de J. Masson · 100 % · proposé 10 000,00 €
+[CHAMP 10 000,00]
+Changer le montant demande un motif.
+Date de mise en paiement
+[CHAMP 15/12/2027]
+Mise en paiement avant le 30/09/2028 (neuf mois après la clôture).
+Pour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+PILIQI propose l'écriture d'affectation et de distribution, la décision pour pièce ; elle ne s'enregistre jamais seule.
+Saisir l'écriture
+Annuler Déposer la décision

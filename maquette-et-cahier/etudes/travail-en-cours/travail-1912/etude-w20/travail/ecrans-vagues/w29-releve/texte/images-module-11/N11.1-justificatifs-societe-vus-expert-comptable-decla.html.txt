@@ -1,0 +1,58 @@
+Justificatifs · expert-comptable déclaré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Justificatifs · expert-comptable déclaré : la page « Justificatifs » de C. Martin dans l'espace de la société : en lecture, par mois, les dépôts de la société qu'il lit, avec leur état, nouveau ou utilisé, chaque fichier se téléchargeant en pièce jointe (cabinet-hors-des-etablissements.md l. 38).
+Ajout · la liste montre les dépôts d'une demande qu'il lit et, sous le partage « justificatifs déposés », ceux faits hors d'une demande ; un dépôt retiré quitte la liste (cabinet-hors-des-etablissements.md l. 38 ; echanges-cabinet-client.md l. 28).
+Ajout · lecture seule : aucun geste sur un dépôt ; ils se font depuis « Pièces » (cabinet-hors-des-etablissements.md l. 38).
+Ajout · les quatre dépôts de novembre 2027 et leurs noms de fichier sont des exemples inventés pour cette page ; le dépositaire est S. Haddad, propriétaire.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CM C. Martin Expert-comptable déclaré · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Justificatifs
+Choix du mois
+Exercice
+Exercice 2027
+Exercice 2026
+Mois
+novembre 2027
+octobre 2027
+Dépôts de novembre 2027
+4 dépôts
+Fichier
+Dépôt
+État
+Télécharger
+loyer-novembre-2027-oberkampf.pdf
+Hors d'une demande · déposé par S. Haddad le 02/11/2027
+Utilisé
+Télécharger
+energie-montreuil-EM-1127.pdf
+Hors d'une demande · déposé par S. Haddad le 03/11/2027
+Nouveau
+Télécharger
+releve-banque-octobre-2027.pdf
+Demande de documents du 05/11/2027 · déposé par S. Haddad le 08/11/2027
+Utilisé
+Télécharger
+assurance-flotte-AF-4410.pdf
+Hors d'une demande · déposé par S. Haddad le 27/11/2027
+Nouveau
+Télécharger
+Lecture seule : chaque fichier se télécharge en pièce jointe, jamais affiché dans une page de PILIQI. Un dépôt retiré par la société quitte la liste. Pour comptabiliser un dépôt, le joindre ou le classer, ouvrez « Pièces ».

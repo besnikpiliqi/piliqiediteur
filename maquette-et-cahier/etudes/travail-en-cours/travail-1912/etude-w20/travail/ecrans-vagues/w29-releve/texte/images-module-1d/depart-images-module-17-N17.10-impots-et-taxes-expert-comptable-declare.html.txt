@@ -1,0 +1,39 @@
+Impôts et taxes · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · « Impôts et taxes » vu par Jean P., expert-comptable déclaré (Cabinet Voisin) de Troc Multimédia, avec le menu de N14.3 ; mêmes données et mêmes gestes que le propriétaire.
+Ajout · l'entrée « Impôts et taxes » au menu de l'expert-comptable déclaré, qui lit les échéances de la société comme le cabinet lié les remet et note les dépôts qu'il fait (Q17.2 a ; comptabilite.md l. 79).
+Q17.2, recommandation appliquée (a) · l'expert-comptable déclaré lit et note les échéances dans « Impôts et taxes ».
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Impôts et taxes
+Les impôts de la société, leurs échéances et leur estimation.
+Impôt sur les sociétés 2027
+Estimation au 30/11 1 133 €
+Bénéfice fiscal estimé 7 552 €
+Acomptes déjà versés 1 830 €
+4e acompte du 15/12 Dispense possible
+En clair Taux réduit de 15 % jusqu'à 42 500 € de bénéfice pour les PME qui remplissent les conditions, 25 % au-delà. Le cabinet affine l'estimation avant chaque acompte.
+Échéances fiscales
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+15 déc. Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à confirmer avec le cabinet) 0 € Planifié
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 520 € Dans 12 jours
+19 janv. 2028 TVA du 4e trimestre (CA3) Estimation à date · préparée par le cabinet en janvier (octobre à décembre), télétransmise après votre accord 1 463 € Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI date légale 03/05/2028, à confirmer au calendrier fiscal 2028 · dépôt hors de PILIQI, à noter Planifié
+Ces échéances sont celles que le cabinet lié remet à la société ; vous les lisez et vous notez les dépôts que vous faites (Q17.2).
+Noter un dépôt

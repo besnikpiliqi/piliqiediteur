@@ -1,0 +1,229 @@
+
+ Facturation - numérique -Facturation électronique : c’est pour bientôt ! | Service Public Entreprendre
+ Javascript est desactivé dans votre navigateur.
+Contenu
+Menu
+Recherche
+Pied de page
+ République 
+Française
+ recherche
+ menu
+ Accéder au site pour les particuliers
+ Fermer
+ Recherche
+ Rechercher sur le site
+ Sélectionnez une commune dans la liste des suggestions
+Une erreur est survenue pendant la recherche, merci de réessayer.
+Nouveau
+ Filtrer les contenus pour
+toutes les formes juridiquesles micro-entrepreneurs
+les entrepreneurs individuels (EI)
+les sociétés
+ Fermer
+Accueil
+ Actualités
+ Gestion de l’entreprise
+ Baux
+Comptabilité - Facturation
+Difficultés financières
+Environnement
+Financement
+Fiscalité
+Fonctionnement de l’entreprise
+ Voir toute la gestion de l’entreprise
+ Étapes de vie
+ Je crée
+Je reprends
+Je transmets
+Je clos
+ Secteurs d’activité
+ Activités de services
+Agriculture
+Arts et culture
+BTP - Bâtiment et travaux publics
+Commerce
+Juridique et financier
+Tourisme - Restauration
+ Voir tous les secteurs d’activité
+ Démarches
+ Démarches en ligne
+ Formulaires Cerfa
+ Boîte à outils
+ Simulateurs de situation et calcul
+ Modèles de document
+ Annuaire des entreprises
+ Autres outils pratiques
+Fermer
+La page que vous consultez ne concerne pas les micro-entrepreneurs
+ "Facturation électronique : c’est pour bientôt !"
+ ne concerne que et les micro-entreprises
+Rester sur la page
+Voir les contenus pour les micro-entrepreneurs
+ Voir le fil d'ariane
+ Accueil
+Actualités
+Facturation électronique : c’est pour bientôt !
+Focus
+FR - FrançaisFR - Français
+EN - English
+Partager la page
+Facebook
+X
+Linkedin
+ Courriel
+Copier le lien
+ Lien copié
+Facturation - numérique
+Facturation électronique : c’est pour bientôt !
+Publié le 19 janvier 2026 - Mise à jour le 27 février 2026 - Entreprendre Service Public / Direction de l'information légale et administrative (Premier ministre)
+L'obligation pour les entreprises établies en France d'émettre et de recevoir des factures électroniques s'appliquera progressivement à partir du 1er septembre 2026. Dans le cadre de cette réforme, il est impératif de choisir une plateforme agréée par l’État.
+Image 1Crédits: SERGEI - stock.adobe.com
+L'émission et la réception des factures électroniques concerneront l'ensemble des opérations réalisées entre les entreprises assujetties à la TVA, établies en France.
+Obligation d'émission et de réception de factures électroniques : quel calendrier ?
+L'obligation d'émettre des factures électroniques prendra effet :
+le 1er septembre 2026 pour les grandes entreprises et les entreprises de taille intermédiaire (ETI) ;
+le 1er septembre 2027 pour les petites et moyennes entreprises (PME) et les micro-entreprises.
+L'obligation de recevoir des factures électroniques s'appliquera pour l'ensemble des entreprises dès le 1er septembre 2026.
+À savoir 
+À partir du 1er septembre 2026, les entreprises devront transmettre leurs factures par l’intermédiaire d’une plateforme agréée par l’État, directement ou au travers d’une solution compatible. Chaque entreprise doit désigner sa plateforme pour émettre et recevoir ses factures électroniques ou déclarer ses données.
+Découvrez la liste des plateformes agréées immatriculées par l’administration fiscale.
+À noter 
+Ce calendrier sera également utilisé pour la mise en place de la transmission à l’administration des données de transaction de l'entreprise (e-reporting).
+Ouverture d’un numéro d’assistance
+Un numéro national d’assistance est disponible : 0 806 807 807 (service gratuit + prix appel).
+Il permet de répondre aux questions des entreprises relatives à la facturation électronique (obligations, calendrier...).
+Champ d'application de la facturation électronique
+Comme indiqué précédemment, la facturation électronique concerne l'ensemble des opérations réalisées entre entreprises établies en France et assujetties à la TVA. Sont donc soumis à la facturation électronique :
+les livraisons de biens ou les prestations de services situées en France qu'un assujetti effectue avec un autre assujetti et qui ne sont pas exonérées de TVA ;
+les acomptes se rapportant à ces opérations ;
+les livraisons aux enchères publiques de biens d'occasion, d'œuvres d'art, d'objets de collection ou d'antiquité.
+De nouvelles mentions obligatoires
+De plus, de nouvelles mentions devront être ajoutées sur les factures émises au 1er septembre 2026 pour les grandes entreprises et les entreprises de taille intermédiaire (ETI) et au 1er septembre 2027 pour les petites et moyennes entreprises (PME) et les micro-entreprises :
+le numéro SIREN du client ;
+l'adresse de livraison des biens, lorsqu'elle est différente de l'adresse de facturation ;
+l'information selon laquelle les opérations donnant lieu à une facture sont constituées exclusivement de livraisons de biens ou de prestations de services ou sont constituées de ces deux catégories d'opérations ;
+le paiement de la TVA sur les débits, lorsque le prestataire a opté pour celui-ci.
+Sécurisation et conservation des factures électroniques
+Il est possible d'avoir recours au cachet électronique qualifié afin de sécuriser les factures électroniques. Ce cachet est utilisé par les personnes morales afin de garantir l'authenticité de l'origine, l'intégrité du contenu et la lisibilité de la facture. Il permet d'attester que le créateur de cachet est bien à l'origine du document.
+Il a été également posé que les documents (dont les factures) établis ou reçus sur support informatique doivent être conservés sous cette forme pendant un délai de 6 ans. Ce délai court à compter de la date à laquelle la facture a été établie.
+À noter 
+Les conditions d'émission, de cachet et de stockage des factures électroniques ont été précisées dans un décret du 16 mai 2023.
+Une transition à préparer pour l'entreprise
+Afin d'être prêtes lorsque ce changement majeur aura lieu, les entreprises doivent identifier les acteurs concernés par cette réforme et faire un état des lieux afin de savoir quelles seront les modifications à apporter. L'entreprise devra aussi adapter son processus de traitement des factures et donc choisir une plateforme de réception des factures électroniques. Il conviendra d'intégrer ces changements dans l'organisation de la facturation et de la comptabilité de l'entreprise.
+À cet effet, la Mission facturation électronique de la Direction générale des Finances publiques (DGFIP) a publié une FAQ destinée aux PME et aux micro-entreprises. Une page « Je passe à la facturation électronique » est également disponible sur impots.gouv.fr.
+Des objectifs précis
+Les objectifs de cet important changement sont multiples pour l'administration fiscale :
+lutter plus efficacement contre la fraude à la TVA ;
+améliorer la compétitivité des entreprises grâce à la dématérialisation. Celle-ci permet une diminution des délais de paiement et donc une baisse de la charge administrative ;
+simplifier, à terme, les obligations déclaratives de TVA grâce au pré-remplissage des déclarations ;
+améliorer la connaissance de l'activité des entreprises en temps réel.
+Application dans les Outre-mer
+Les opérateurs établis en Guadeloupe, en Martinique et à La Réunion sont concernés par la facturation électronique et l'e-reporting, la TVA étant applicable dans ces départements.
+Ne sont donc pas concernés par la facturation électronique :
+la Guyane ;
+Mayotte ;
+Saint-Pierre-et-Miquelon ;
+Saint-Barthélemy ;
+Saint-Martin ;
+la Nouvelle-Calédonie ;
+la Polynésie française ;
+Wallis-et-Futuna ;
+les Terres australes et antarctiques françaises.
+Rappel 
+Les opérations de l'assujetti établi en France métropolitaine entrent dans le champ du e-reporting (transmission des données de transaction à l'administration fiscale).
+ Textes de loi et références
+Loi n° 2023-1322 du 29 décembre 2023 de finances pour 2024 - Article 91
+Loi n° 2022-1726 du 30 décembre 2022 de finances pour 2023 - Article 62
+Décret n° 2022-1299 du 7 octobre 2022 relatif à la généralisation de la facturation électronique dans les transactions entre assujettis à la taxe sur la valeur ajoutée et à la transmission des données de transaction
+Ordonnance n° 2021-1190 du 15 septembre 2021 relative à la généralisation de la facturation électronique dans les transactions entre assujettis à la taxe sur la valeur ajoutée et à la transmission des données de transaction
+ Voir aussi
+Mentions obligatoires sur une facture
+Tout savoir sur la facturation
+Ouverture de l’annuaire dédié à la facturation électronique
+Facturation électronique : publication de la liste des plateformes agréées
+Direction générale des finances publiques (DGFiP)
+Facturation électronique entre entreprises : une obligation et des opportunités pour les TPE-PME
+France Num
+Tout savoir sur la facturation électronique pour les entreprises
+Ministère chargé de l'économie
+ Une remarque ?
+Recevoir la lettre Bercy infos Entreprises
+en partenariat avec Entreprendre Service Public
+Chaque semaine, les dernières actualités fiscales, comptables, RH
+ et financières utiles à la gestion de votre activité - abonnement gratuit
+ S’abonner
+Voir
+ toutes les lettres
+ Suivez-nous 
+sur les réseaux sociaux
+ Facebook
+ TikTok
+ Linkedin
+ Instagram
+ YouTube
+Gestion de l'entreprise
+Baux
+Comptabilité - Facturation
+Difficultés financières
+Environnement
+Financement
+Fiscalité
+Fonctionnement de l'entreprise
+Pratiques commerciales
+Ressources humaines
+Étapes de vie
+Je crée
+Je reprends
+Je transmets
+Je clos
+Secteurs d'activité
+Activités de services
+Agriculture
+Arts et culture
+BTP - Bâtiment et Travaux Publics
+Commerce
+Juridique et financier
+Tourisme - Restauration
+Transports
+Urbanisme
+Démarches et outils
+Démarches en ligne
+Formulaires administratifs (cerfas)
+Simulateurs
+Modèles de document
+Outils de recherche
+Annuaire de l'administration
+Nous connaître
+Politique éditoriale
+Service Public Entreprendre en chiffres
+Mise à disposition des données (open data)
+Vous êtes journaliste ?
+Aide
+Une question ?
+République 
+Française
+Le site officiel d’information administrative pour les entreprises.
+Retrouvez toutes les informations et démarches administratives
+ nécessaires à la création, à la gestion et au développement de votre entreprise.
+legifrance.gouv.fr
+info.gouv.fr
+service-public.gouv.fr
+data.gouv.fr
+Nos partenaires
+Plan du site
+Accessibilité : totalement conforme
+Accessibilité des services en ligne
+Mentions légales
+Données personnelles et sécurité
+Conditions générales d'utilisation
+Gestion des cookies
+ Paramètres d'affichage
+ Fermer
+ Paramètres d’affichage
+ Choisissez un thème pour personnaliser l’apparence du site.
+ Thème clair
+ Thème sombre
+ Système
+ Utilise les paramètres système.
+Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0 

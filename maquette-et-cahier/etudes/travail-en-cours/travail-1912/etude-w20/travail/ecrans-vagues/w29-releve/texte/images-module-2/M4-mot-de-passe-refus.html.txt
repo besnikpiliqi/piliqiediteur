@@ -1,0 +1,12 @@
+Mot de passe refusé
+P PILIQI Établissement
+1
+MJ M. Joseph Responsable · Lyon · Les Halles
+Choisissez votre mot de passe
+Votre mot de passe est encore votre identifiant : avec les droits de votre compte, choisissez-en un à vous, que vous seul connaîtrez.
+Votre nouveau mot de passe
+[CHAMP ••••••••••]
+Le mot de passe ne doit être ni votre identifiant, ni le contenir.
+Confirmez-le
+[CHAMP ••••••••••]
+Choisir mon mot de passe

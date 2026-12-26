@@ -1,0 +1,892 @@
+{
+ "partie": "societe/associes-et-dividendes",
+ "ecrans": [
+  {
+   "code": "E18.4",
+   "galerie": "E18.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/E18.4-associes-et-dividendes-associe-unique.html",
+     "titre": "Associés et dividendes · associé unique et dirigeant",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/E18.4-associes-et-dividendes-distribution-et-2777.html",
+     "titre": "Associés et dividendes · distribution et 2777",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/E18.4-associes-et-dividendes-reglages-et-decisions.html",
+     "titre": "Associés et dividendes · réglages et décisions",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Associés et dividendes",
+     "Capital et associés",
+     "Dividendes",
+     "Réglages juridiques",
+     "Distribution",
+     "Distribution 2026",
+     "Décisions des associés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Associé",
+       "Titres",
+       "Dividende",
+       "Paiement",
+       "2777"
+      ],
+      "exemple": [
+       "S. Renaud",
+       "60 %",
+       "12 000,00 €",
+       "Payée le 05/07/2027",
+       "2777 déposée le 12/08/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Décision",
+       "Date",
+       "Déposée"
+      ],
+      "exemple": [
+       "Approbation des comptes 2026 · bénéfice de 58 640 € en autre",
+       "24/06/2027",
+       "le 25/06/2027 par Marc L."
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Capital et associésFormeSARL au capital de 8 000 €AssociésJ. Masson (100 %)DirigeantJ. Masson, gérantComptes courants d’associés9 000,00 €",
+     "DividendesRésultat 2026Bénéfice 2026 de 22 900 € affecté en réservesRésultat 2027Distribution possible après l’approbation des comptes (avan",
+     "DistributionPour J. MassonPour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d’émission ",
+     "Capital et associésFormeSARL au capital de 50 000 €AssociésS. Renaud (60 %) et M. Renaud (40 %)DirigeantS. Renaud, gérant majoritaireComptes",
+     "DividendesRésultat 2026Bénéfice 2026 de 64 300 € : 44 300 € en réserves, 20 000 € de dividendesRésultat 2027Distribution possible après l’ap",
+     "Distribution 2026Décidée le 28/06/2027 · mise en paiement avant le 30/09/2027 (neuf mois après la clôture).AssociéTitresDividendePaiement277",
+     "Capital et associésFormeSAS au capital de 20 000 €AssociésJ. Morel (85 %) et A. Morel (15 %)DirigeantJ. Morel, présidentComptes courants d’a",
+     "DividendesRésultat 2026Bénéfice 2026 de 58 640 € affecté en autres réservesRésultat 2027Distribution possible après l’approbation des compte",
+     "Décisions des associésDécisionDateDéposéeApprobation des comptes 2026 · bénéfice de 58 640 € en autres réserves24/06/2027le 25/06/2027 par M"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/E18.4-associes-et-dividendes-associe-unique.html"
+    },
+    {
+     "libelle": "Déposer une décision signée",
+     "sorte": "affiche",
+     "cible": "N18.3 · Associés et dividendes · déposer une décision",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/E18.4-associes-et-dividendes-reglages-et-decisions.html"
+    },
+    {
+     "libelle": "Modifier les réglages",
+     "sorte": "affiche",
+     "cible": "N18.4 · Modifier les réglages juridiques · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/E18.4-associes-et-dividendes-associe-unique.html"
+    },
+    {
+     "libelle": "Noter une distribution",
+     "sorte": "affiche",
+     "cible": "N18.3 · Associés et dividendes · déposer une décision",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/E18.4-associes-et-dividendes-associe-unique.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.3",
+   "galerie": "E18.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.3-associes-dividendes-espace-nb-n-bernard-administ.html",
+     "titre": "Associés et dividendes · N. Bernard · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.3-ecriture-affectation-distribution-proposee-vue-s-apres.html",
+     "titre": "Écriture saisie au brouillard · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.3-ecriture-affectation-distribution-proposee-vue-s.html",
+     "titre": "Écriture d’affectation et de distribution · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.3-societe-deposer-une-decision.html",
+     "titre": "Associés et dividendes · déposer une décision",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.3-societe-noter-le-paiement-et-la-2777.html",
+     "titre": "Associés et dividendes · noter le paiement et la 2777",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Associés et dividendes",
+     "Capital et associés",
+     "Dividendes",
+     "Réglages juridiques",
+     "Décisions des associés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Décision",
+       "Date",
+       "Déposée"
+      ],
+      "exemple": [
+       "Approbation des comptes 2026 · bénéfice de 58 640 € en autre",
+       "24/06/2027",
+       "le 25/06/2027 par Marc L."
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Capital et associésFormeSAS au capital de 20 000 €AssociésJ. Morel (85 %) et A. Morel (15 %)DirigeantJ. Morel, présidentComptes courants d’a",
+     "DividendesRésultat 2026Bénéfice 2026 de 58 640 € affecté en autres réservesRésultat 2027Distribution possible après l’approbation des compte",
+     "Décisions des associésDécisionDateDéposéeApprobation des comptes 2026 · bénéfice de 58 640 € en autres réserves24/06/2027le 25/06/2027 par M",
+     "Capital et associésFormeSARL au capital de 8 000 €AssociésJ. Masson (100 %)DirigeantJ. Masson, gérantComptes courants d’associés9 000,00 €",
+     "DividendesRésultat 2026Bénéfice 2026 de 22 900 € affecté en réservesRésultat 2027Distribution possible après l’approbation des comptes (avan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer une décision signée",
+     "intitules": [
+      "Déposer une décision signée"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Exercice",
+       "type": "input"
+      },
+      {
+       "libelle": "NatureApprobation des comptes, ou autre",
+       "type": "input"
+      },
+      {
+       "libelle": "Date de la décision",
+       "type": "input"
+      },
+      {
+       "libelle": "FormeAssemblée ; consultation écrite ou acte signé de tous (si prévu par les statuts) ; associé uniq",
+       "type": "input"
+      },
+      {
+       "libelle": "Décision signée (PDF)",
+       "type": "input"
+      },
+      {
+       "libelle": "Bilan certifié (PDF)Un acompte sur dividende se décide sur un bilan certifié",
+       "type": "input"
+      },
+      {
+       "libelle": "Réserve légale proposée",
+       "type": "input"
+      },
+      {
+       "libelle": "Dividende de J. Masson · 100 % · proposé 10 000,00 €Changer le montant demande un motif.",
+       "type": "input"
+      },
+      {
+       "libelle": "Date de mise en paiementMise en paiement avant le 30/09/2028 (neuf mois après la clôture).",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Écriture d’affectation et de distribution",
+     "intitules": [
+      "Écriture d’affectation et de distribution"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Intitulé",
+        "Débit",
+        "Crédit"
+       ],
+       "exemple": [
+        "1209",
+        "Acomptes sur dividendes",
+        "10 000,00",
+        "–"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Pièce",
+       "type": "input"
+      },
+      {
+       "libelle": "Date de l’écriture",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter le paiement et la 2777",
+     "intitules": [
+      "Noter le paiement et la 2777"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Paiement à J. Masson",
+       "type": "input"
+      },
+      {
+       "libelle": "Dispense de prélèvement demandée leLa dispense se note avec la date de sa demande.",
+       "type": "input"
+      },
+      {
+       "libelle": "2777 déposée le2777 et paiement au plus tard le 15 du mois qui suit le paiement : 15/01/2028",
+       "type": "input"
+      },
+      {
+       "libelle": "BaseMontants lus sur la 2777 déposée : PILIQI ne les calcule pas",
+       "type": "input"
+      },
+      {
+       "libelle": "Prélèvement",
+       "type": "input"
+      },
+      {
+       "libelle": "Prélèvements sociaux",
+       "type": "input"
+      },
+      {
+       "libelle": "Pièce (PDF)",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-associes-dividendes-espace-nb-n-bernard-administ.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E18.4 · Associés et dividendes · associé unique et dirigeant",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.3-ecriture-affectation-distribution-proposee-vue-s-apres.html"
+    },
+    {
+     "libelle": "Déposer la décision",
+     "sorte": "affiche",
+     "cible": "E18.4 · Associés et dividendes · réglages et décisions",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.3-ecriture-affectation-distribution-proposee-vue-s-apres.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E18.4 · Associés et dividendes · associé unique et dirigeant",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.3-ecriture-affectation-distribution-proposee-vue-s-apres.html"
+    },
+    {
+     "libelle": "Noter",
+     "sorte": "affiche",
+     "cible": "E18.4 · Associés et dividendes · distribution et 2777",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.3-societe-noter-le-paiement-et-la-2777.html"
+    },
+    {
+     "libelle": "Saisir au brouillard",
+     "sorte": "affiche",
+     "cible": "N18.3 · Écriture saisie au brouillard · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.3-ecriture-affectation-distribution-proposee-vue-s.html"
+    },
+    {
+     "libelle": "Saisir l’écriture",
+     "sorte": "affiche",
+     "cible": "N18.3 · Écriture d’affectation et de distribution · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.3-societe-deposer-une-decision.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.4",
+   "galerie": "E18.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.4-reglages-juridiques-societe-modification-associe-apres.html",
+     "titre": "Réglages juridiques enregistrés · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-reglages-juridiques-societe-modification-associe.html",
+     "titre": "Modifier les réglages juridiques · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Associés et dividendes",
+     "Capital et associés",
+     "Dividendes",
+     "Réglages juridiques",
+     "Décisions des associés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Décision",
+       "Date",
+       "Déposée"
+      ],
+      "exemple": [
+       "Approbation des comptes 2026 · bénéfice de 58 640 € en autre",
+       "24/06/2027",
+       "le 25/06/2027 par Marc L."
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Capital et associésFormeSAS au capital de 20 000 €AssociésJ. Morel (85 %) et A. Morel (15 %)DirigeantJ. Morel, présidentComptes courants d’a",
+     "DividendesRésultat 2026Bénéfice 2026 de 58 640 € affecté en autres réservesRésultat 2027Distribution possible après l’approbation des compte",
+     "Décisions des associésDécisionDateDéposéeApprobation des comptes 2026 · bénéfice de 58 640 € en autres réserves24/06/2027le 25/06/2027 par M"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Modifier les réglages juridiques",
+     "intitules": [
+      "Modifier les réglages juridiques"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Associé unique",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "L’associé unique est le seul dirigeant (président ou gérant)",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "La consultation écrite ou l’acte signé de tous les associés est prévu par les statuts",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Délai d’approbation des statuts (autre SAS)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.4-reglages-juridiques-societe-modification-associe-apres.html"
+    },
+    {
+     "libelle": "Déposer une décision signée",
+     "sorte": "affiche",
+     "cible": "N18.3 · Associés et dividendes · déposer une décision",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/N18.4-reglages-juridiques-societe-modification-associe-apres.html"
+    },
+    {
+     "libelle": "Modifier les réglages",
+     "sorte": "affiche",
+     "cible": "N18.4 · Modifier les réglages juridiques · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-reglages-juridiques-societe-modification-associe-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E18.4 · Associés et dividendes · réglages et décisions",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.4-reglages-juridiques-societe-modification-associe.html"
+    },
+    {
+     "libelle": "Enregistrer les réglages",
+     "sorte": "affiche",
+     "cible": "N18.4 · Réglages juridiques enregistrés · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-reglages-juridiques-societe-modification-associe.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E18.4 · Associés et dividendes · réglages et décisions",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.4-reglages-juridiques-societe-modification-associe.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.6",
+   "galerie": "N18.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.6-expert-comptable-associes-et-reglages.html",
+     "titre": "Associés et dividendes · vue par l’expert-comptable déclaré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.6-expert-comptable-distribution-et-2777.html",
+     "titre": "Associés et dividendes · distribution et 2777 (expert-comptable déclaré)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres.html",
+     "titre": "Décision signée déposée · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.6-fenetre-deposer-decision-signee-vue-expert-compt.html",
+     "titre": "Déposer une décision signée · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.6-fenetre-modifier-reglages-juridiques-expert-comptable.html",
+     "titre": "Associés et dividendes · modifier les réglages juridiques · expert-comptable déclaré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.6-fenetre-noter-distribution-vue-expert-comptable.html",
+     "titre": "Noter une distribution · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.6-fenetre-noter-paiement-2777-vue-expert-comptable-apres.html",
+     "titre": "Paiement et 2777 notés · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.6-fenetre-noter-paiement-2777-vue-expert-comptable.html",
+     "titre": "Noter le paiement et la 2777 · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Associés et dividendes",
+     "Capital et associés",
+     "Dividendes",
+     "Réglages juridiques",
+     "Distribution",
+     "Décisions des associés",
+     "Distribution du 03/12/2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Décision",
+       "Date",
+       "Déposée"
+      ],
+      "exemple": [
+       "Approbation des comptes 2026 · bénéfice de 22 900 € affecté ",
+       "28/06/2027",
+       "le 29/06/2027 par Jean P., expert-comptable déclaré"
+      ]
+     },
+     {
+      "colonnes": [
+       "Associé",
+       "Titres",
+       "Dividende",
+       "Paiement",
+       "2777"
+      ],
+      "exemple": [
+       "J. Masson",
+       "100 %",
+       "10 000,00 €",
+       "Payé le 03/12/2027",
+       "2777 déposée le 03/12/2027"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Capital et associésFormeSARL au capital de 8 000 €AssociésJ. Masson (100 %)DirigeantJ. Masson, gérantComptes courants d’associés9 000,00 €",
+     "DividendesRésultat 2026Bénéfice 2026 de 22 900 € affecté en réservesRésultat 2027Distribution possible après l’approbation des comptes (avan",
+     "DistributionPour J. MassonPour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d’émission ",
+     "Décisions des associésDécisionDateDéposéeApprobation des comptes 2026 · bénéfice de 22 900 € affecté en réserves28/06/2027le 29/06/2027 par ",
+     "Distribution du 03/12/2027Acompte sur dividende décidé le 03/12/2027 sur bilan certifié, déposé par Jean P., expert-comptable déclaré · mise"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer une décision signée",
+     "intitules": [
+      "Déposer une décision signée"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Exercice",
+       "type": "input"
+      },
+      {
+       "libelle": "NatureApprobation des comptes, ou autre",
+       "type": "input"
+      },
+      {
+       "libelle": "Date de la décision",
+       "type": "input"
+      },
+      {
+       "libelle": "FormeAssemblée ; consultation écrite ou acte signé de tous (si prévu par les statuts) ; associé uniq",
+       "type": "input"
+      },
+      {
+       "libelle": "Décision signée (PDF)",
+       "type": "input"
+      },
+      {
+       "libelle": "Bilan certifié (PDF)Un acompte sur dividende se décide sur un bilan certifié",
+       "type": "input"
+      },
+      {
+       "libelle": "Réserve légale proposée",
+       "type": "input"
+      },
+      {
+       "libelle": "Dividende de J. Masson · 100 % · proposé 10 000,00 €Changer le montant demande un motif.",
+       "type": "input"
+      },
+      {
+       "libelle": "Date de mise en paiementMise en paiement avant le 30/09/2028 (neuf mois après la clôture).",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Modifier les réglages juridiques",
+     "intitules": [
+      "Modifier les réglages juridiques"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Associé unique",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "L’associé unique est le seul dirigeant (président ou gérant)",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "La consultation écrite ou l’acte signé de tous les associés est prévu par les statuts",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Délai d’approbation des statuts (autre SAS)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter une distribution",
+     "intitules": [
+      "Noter une distribution"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Montant total des dividendes (€)",
+       "type": "text"
+      },
+      {
+       "libelle": "Date de mise en paiement",
+       "type": "text"
+      },
+      {
+       "libelle": "J. Masson · 100 % · proposé 10 000,00 €",
+       "type": "text"
+      },
+      {
+       "libelle": "Motif d’un montant changé (facultatif)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter le paiement et la 2777",
+     "intitules": [
+      "Noter le paiement et la 2777"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Paiement à J. Masson",
+       "type": "input"
+      },
+      {
+       "libelle": "Dispense de prélèvement demandée leLa dispense se note avec la date de sa demande.",
+       "type": "input"
+      },
+      {
+       "libelle": "2777 déposée le2777 et paiement au plus tard le 15 du mois qui suit le paiement : 15/01/2028",
+       "type": "input"
+      },
+      {
+       "libelle": "BaseMontants lus sur la 2777 déposée : PILIQI ne les calcule pas",
+       "type": "input"
+      },
+      {
+       "libelle": "Prélèvement",
+       "type": "input"
+      },
+      {
+       "libelle": "Prélèvements sociaux",
+       "type": "input"
+      },
+      {
+       "libelle": "Pièce (PDF)",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.6-expert-comptable-associes-et-reglages.html"
+    },
+    {
+     "libelle": "Déposer une décision signée",
+     "sorte": "affiche",
+     "cible": "N18.6 · Déposer une décision signée · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-expert-comptable-associes-et-reglages.html"
+    },
+    {
+     "libelle": "Modifier les réglages",
+     "sorte": "affiche",
+     "cible": "N18.6 · Associés et dividendes · modifier les réglages juridiques · expert-comptable déclaré",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-expert-comptable-associes-et-reglages.html"
+    },
+    {
+     "libelle": "Noter la 2777",
+     "sorte": "affiche",
+     "cible": "N18.6 · Noter le paiement et la 2777 · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-expert-comptable-distribution-et-2777.html"
+    },
+    {
+     "libelle": "Noter une distribution",
+     "sorte": "affiche",
+     "cible": "N18.6 · Noter une distribution · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-expert-comptable-associes-et-reglages.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N18.6 · Associés et dividendes · vue par l’expert-comptable déclaré",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-fenetre-deposer-decision-signee-vue-expert-compt.html"
+    },
+    {
+     "libelle": "Déposer la décision",
+     "sorte": "affiche",
+     "cible": "N18.6 · Décision signée déposée · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-fenetre-deposer-decision-signee-vue-expert-compt.html"
+    },
+    {
+     "libelle": "Enregistrer les réglages",
+     "sorte": "affiche",
+     "cible": "N18.6 · Associés et dividendes · vue par l’expert-comptable déclaré",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-fenetre-modifier-reglages-juridiques-expert-comptable.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N18.6 · Associés et dividendes · vue par l’expert-comptable déclaré",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-fenetre-deposer-decision-signee-vue-expert-compt.html"
+    },
+    {
+     "libelle": "Noter",
+     "sorte": "affiche",
+     "cible": "N18.6 · Paiement et 2777 notés · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-fenetre-noter-paiement-2777-vue-expert-comptable.html"
+    },
+    {
+     "libelle": "Noter la distribution",
+     "sorte": "affiche",
+     "cible": "N18.6 · Associés et dividendes · distribution et 2777 (expert-comptable déclaré)",
+     "partie_cible": "societe/associes-et-dividendes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.6-fenetre-noter-distribution-vue-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.9",
+   "galerie": "F18.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.9-associes-dividendes-espace-rl-r-lambert-administ.html",
+     "titre": "Associés et dividendes · R. Lambert · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Associés et dividendes",
+     "Capital et associés",
+     "Dividendes",
+     "Réglages juridiques",
+     "Décisions des associés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Décision",
+       "Date",
+       "Déposée"
+      ],
+      "exemple": [
+       "Approbation des comptes 2026 · bénéfice de 58 640 € en autre",
+       "24/06/2027",
+       "le 25/06/2027 par Marc L."
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Capital et associésFormeSAS au capital de 20 000 €AssociésJ. Morel (85 %) et A. Morel (15 %)DirigeantJ. Morel, présidentComptes courants d’a",
+     "DividendesRésultat 2026Bénéfice 2026 de 58 640 € affecté en autres réservesRésultat 2027Distribution possible après l’approbation des compte",
+     "Décisions des associésDécisionDateDéposéeApprobation des comptes 2026 · bénéfice de 58 640 € en autres réserves24/06/2027le 25/06/2027 par M"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.9-associes-dividendes-espace-rl-r-lambert-administ.html"
+    }
+   ]
+  }
+ ]
+}

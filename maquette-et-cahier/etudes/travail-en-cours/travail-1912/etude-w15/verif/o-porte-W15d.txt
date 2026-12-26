@@ -1,0 +1,55 @@
+W15d : 6 pages ; 0 problèmes ; 6 avertissements ; base c34554af ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 15, filtre-couleur 0, identifiants 31, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W15)
+  à relire capture : 4 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-11/N11.7-affecter-un-remboursement.html (W15d-1) : [light 1280] élément hors de l'écran : apercu__table | THEAD | TR / [light 390] élément hors de l'écran : apercu__table | THEAD | TR / [dark 1280] élément hors de l'écran : apercu__table | THEAD | TR…
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-11/N11.9-valider-les-dotations.html (W15d-3) : [light 390] élément hors de l'écran : apercu__table | THEAD | TR / [dark 390] élément hors de l'écran : apercu__table | THEAD | TR
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-20/N20.4-carte-apres-verifie-administrateur.html (W15d-4) : [light 390] élément hors de l'écran : pg-t | THEAD | TR / [dark 390] élément hors de l'écran : pg-t | THEAD | TR
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W15) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/etudes/ (3326), maquette-et-cahier/maquette/ (1)
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : etats 0 → 15
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 26 → 31
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 430 : Ajoute `.marque` si elles manquent. [précision de la façon] · N11.7-affecter-un-remboursement.html
+  hors porte l. 431 : Compte : S. Haddad, propriétaire de SAS Mobile Express, dans l'espace de la société (« Banque »), comme la page de dépa… [compte, scène ou données : la porte ne les vérifie pas] · N11.7-affecter-un-remboursement.html
+  hors porte l. 432 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N11.7-affecter-un-remboursement.html
+  hors porte l. 434 : Fenêtre, juste après la zone principale, comme celle de `images-module-11/N11.7-affecter-une-operation.html` : `</main>… [zone principale comme] · N11.7-affecter-un-remboursement.html
+  hors porte l. 434 : elle reprend sa tête, ses lectures, sa liste de propositions, son tableau, ses phrases grises et son pied, avec ces seu… [elle reprend tête lectures propositions phrases grises pied seuls con…] · N11.7-affecter-un-remboursement.html
+  hors porte l. 436 : lectures, dans le balisage des lectures de la fenêtre de départ : « Date » · « 21/10/2027 », « Mode » · « Virement », «… [lectures balisage lectures départ] · N11.7-affecter-un-remboursement.html
+  hors porte l. 438 : liste des propositions, une seule ligne, cochée comme dans la fenêtre de départ : « 25/10/2027 · VIR SEPA REMBOURSEMENT… [propositions seule cochée comme départ] · N11.7-affecter-un-remboursement.html
+  hors porte l. 440 : première ligne : « 4684 » · « Remboursements aux clients à rapprocher » · débit : « 180,00 » [débit] · N11.7-affecter-un-remboursement.html
+  hors porte l. 441 : seconde ligne : « 512 » · « Banque Exemple · compte professionnel » · crédit : « 180,00 » [crédit] · N11.7-affecter-un-remboursement.html
+  hors porte l. 444 : pied : « Annuler » (secondaire) et « Affecter » (principal). [secondaire principal] · N11.7-affecter-un-remboursement.html
+  hors porte l. 445 : La fenêtre n'a pas de « Ajouter une part ». [n'a] · N11.7-affecter-un-remboursement.html
+  hors porte l. 456 : Ajoute `.marque` si elles manquent. [précision de la façon] · N11.9-sans-objet-avec-motif.html
+  hors porte l. 457 : Compte : S. Haddad, propriétaire de SAS Mobile Express, qui tient la comptabilité, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · N11.9-sans-objet-avec-motif.html
+  hors porte l. 458 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N11.9-sans-objet-avec-motif.html
+  hors porte l. 460 : Retiré de l'écran : le menu `<details class="menu-gestes">…` (deux fois), avec son seul geste, Sans objet, sur la ligne… [menu deux fois seul geste Sans objet stock Vincennes Château dotation…] · N11.9-sans-objet-avec-motif.html
+  hors porte l. 460 : le menu de la ligne des charges constatées d’avance reste. [menu charges constatées d’avance] · N11.9-sans-objet-avec-motif.html
+  hors porte l. 464 : Dans la ligne « Produits constatés d’avance », dans la ligne « Dépréciation des stocks » et dans la ligne « Créances do… [tiret gris cellule gestes secondaire] · N11.9-sans-objet-avec-motif.html
+  hors porte l. 467 : Retirées de la fenêtre : les lectures `<div class="lectures">…` et le tableau `<div class="apercu apercu--defile"><tabl… [lectures entier] · N11.9-sans-objet-avec-motif.html
+  hors porte l. 471 : Pied : le bouton principal « Valider » → « Marquer sans objet » [principal] · N11.9-sans-objet-avec-motif.html
+  hors porte l. 484 : Ajoute `.marque` si elles manquent. [précision de la façon] · N11.9-valider-les-dotations.html
+  hors porte l. 485 : Compte : S. Haddad, comme W15d-2. [compte, scène ou données : la porte ne les vérifie pas] · N11.9-valider-les-dotations.html
+  hors porte l. 486 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N11.9-valider-les-dotations.html
+  hors porte l. 488 : Retiré de l'écran : le menu `<details class="menu-gestes">…` (deux fois), avec son seul geste, Sans objet, sur la ligne… [menu deux fois seul geste Sans objet stock Vincennes Château dotation…] · N11.9-valider-les-dotations.html
+  hors porte l. 488 : le menu de la ligne des charges constatées d’avance reste. [menu charges constatées d’avance] · N11.9-valider-les-dotations.html
+  hors porte l. 492 : Dans la ligne « Produits constatés d’avance », dans la ligne « Dépréciation des stocks » et dans la ligne « Créances do… [tiret gris cellule gestes secondaire] · N11.9-valider-les-dotations.html
+  hors porte l. 496 : La lecture de la date, « 31/12/2027 · journal IN », reste. [lecture date] · N11.9-valider-les-dotations.html
+  hors porte l. 497 : Retirées de la fenêtre : les quatre lignes de l'écriture du stock, avec « Variation des stocks de marchandises » et « S… [quatre l'écriture stock deux fois total] · N11.9-valider-les-dotations.html
+  hors porte l. 498 : À leur place, dans le balisage des lignes retirées, cinq lignes, dans cet ordre, les montants au crédit dans des champs… [balisage cinq cet ordre montants crédit corrigent] · N11.9-valider-les-dotations.html
+  hors porte l. 499 : « 6811 » · « Dotations aux amortissements des immobilisations incorporelles et corporelles » · débit : « 11 162,42 » [débit] · N11.9-valider-les-dotations.html
+  hors porte l. 500 : « 28154 » · « Amortissements du matériel industriel » · crédit, en saisie : « 3 780,00 » [crédit saisie] · N11.9-valider-les-dotations.html
+  hors porte l. 501 : « 28183 » · « Amortissements du matériel de bureau et informatique » · crédit, en saisie : « 3 232,42 » [crédit saisie] · N11.9-valider-les-dotations.html
+  hors porte l. 502 : « 28184 » · « Amortissements du mobilier » · crédit, en saisie : « 4 150,00 » [crédit saisie] · N11.9-valider-les-dotations.html
+  hors porte l. 503 : ligne de total : « Total » et « 11 162,42 », au débit et au crédit. [débit crédit] · N11.9-valider-les-dotations.html
+  hors porte l. 506 : La phrase grise du jeton, « Annuler » et « Valider » restent. [phrase grise jeton] · N11.9-valider-les-dotations.html
+  hors porte l. 519 : Ajoute `.marque` si elles manquent. [précision de la façon] · N20.4-carte-apres-verifie-administrateur.html
+  hors porte l. 520 : Compte : A. Bernard, administrateur de SAS Mobile Express, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · N20.4-carte-apres-verifie-administrateur.html
+  hors porte l. 521 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N20.4-carte-apres-verifie-administrateur.html
+  hors porte l. 523 : Retiré de l'écran : le groupe `<div class="p20-faire__g"><h4>Factures avec un autre compte</h4>…`, en entier, avec « Fa… [entier] · N20.4-carte-apres-verifie-administrateur.html
+  hors porte l. 525 : Retiré de l'écran : `<div id="ma-demonstration">…`, en entier, avec « Ma démonstration » et « Créer ma démonstration ». [entier] · N20.4-carte-apres-verifie-administrateur.html
+  hors porte l. 417 (ligne du lot) : Données fixes communes :
+  hors porte l. 418 (ligne du lot) : - société : SAS Mobile Express (MOBILE EXPRESS, SIREN 005 569 900), propriétaire S. Haddad, administrateur A. Bernard ; exercice 2027, terminé le 31/…
+  hors porte l. 419 (ligne du lot) : - banque : « Banque Exemple · compte professionnel » (de `images-module-11/N11.7-affecter-une-operation.html`) ;
+  hors porte l. 420 (ligne du lot) : - remboursement à rapprocher : avoir AV-MTR-2027-000014, Montreuil · Croix-de-Chavaux, par virement le 21/10/2027, 180,00 € (de `images-module-11/N11…
+  hors porte l. 421 (ligne du lot) : - dotations aux amortissements de 2027 : 11 162,42 €, de la liste des travaux d'inventaire, réparties en 3 780,00 € (28154), 3 232,42 € (28183) et 4 …
+  hors porte l. 422 (ligne du lot) : - Pages W15d-2 et W15d-3 : même liste des travaux d'inventaire, changée de la même façon ; chacune y change la fenêtre.
+  hors porte l. 423 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15d images-module-11 N11.7-affecter-un-rembour…
+  hors porte l. 424 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W15d.md`, six lignes (les quatre pages et les deux galeries).

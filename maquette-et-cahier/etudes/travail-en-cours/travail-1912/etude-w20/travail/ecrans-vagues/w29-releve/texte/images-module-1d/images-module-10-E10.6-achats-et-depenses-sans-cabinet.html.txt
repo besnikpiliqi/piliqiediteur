@@ -1,0 +1,75 @@
+Achats et dépenses
+Annotation de maquette · ne se code pas
+Ajout · E10.6 · Sans cabinet lié, la colonne « Au cabinet », qui lit la comptabilité du cabinet, laisse place à l'état de la charge (« À valider », « Renvoyée », « Validée par … »).
+Correction proposée · menu de l'espace de la société : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Ajout · entrée « Achats et dépenses » du menu de l'espace de la société, marquée parce que la page est celle de cet écran ; elle se place après « Les caisses » et avant « Charges », où « Recettes » la précède dans le menu complet (cette page n'a pas « Recettes » dans son menu) (isolation-espace-de-la-societe.md l. 72 ; QM15, option a).
+Changé · pastille « Renvoyée », en rouge → en orange, sa couleur dans tout PILIQI (renvoyée pour être refaite) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Achats et dépenses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Achats et dépenses
+Factures fournisseurs reçues par la plateforme agréée, et justificatifs que vous déposez.
+Ajouter une charge
+Factures et justificatifs
+Date
+Fournisseur
+Montant TTC
+Origine
+État
+24/11/2027
+Distrimobile France DM-2027-11-0488
+9 120,00 €
+Facture électronique
+En cours de traitement
+15/11/2027
+Mobilteile Großhandel GmbH GM-DE-78110
+2 520,00 €
+Déposée par le client
+En cours de traitement
+22/11/2027
+Restaurant Le Comptoir T-88412
+95,00 €
+Déposée par le client
+En cours de traitement
+25/11/2027
+Hôtel du Parc des Expositions HPE-27-5531
+300,00 €
+Déposée par le client
+En cours de traitement
+26/11/2027
+Énergie Locale EL-11-MTR
+246,00 €
+Charge · Électricité · Montreuil
+Validée par Paul R.
+25/11/2027
+Fleurs et Coffrets FC-27-0187
+285,00 €
+Charge · Cadeaux clients · Montreuil
+À valider
+28/11/2027
+Billet de train Paris-Lyon N. Roux
+86,00 €
+Note de frais · Montreuil
+Renvoyée
+02/12/2027
+Énergie Locale AV-11-MTR
+− 60,00 €
+Avoir fournisseur · rattaché à EL-11-MTR
+Validé par Paul R.
+Janvier à octobre : achats regroupés par mois dans cette démonstration.

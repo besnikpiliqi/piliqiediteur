@@ -1,0 +1,57 @@
+Coordonnées · responsable de Fort-de-France · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Coordonnées de l'établissement : l'écran « Coordonnées » du menu, vu par P. Lucien, responsable de Fort-de-France · Martinique : l'identité de l'établissement en lecture seule, puis le téléphone et l'adresse e-mail imprimés sur ses documents (societe-et-etablissements.md l. 46 et l. 96 ; documents-de-vente.md l. 62).
+Ajout · nom, SIRET, adresse, commune et territoire sont ceux du répertoire Sirene, montrés en lecture seule (societe-et-etablissements.md l. 46).
+Ajout · les coordonnées sont un réglage local de l'établissement, que son responsable change ; elles figurent en tête de ses documents (societe-et-etablissements.md l. 96 ; documents-de-vente.md l. 62 ; comptes-et-equipe.md l. 50).
+Ajout · le bandeau de maintenance annoncée de la page de départ reste affiché (administration-de-l-editeur.md, maintenance).
+P PILIQI Établissement
+Rechercher Ctrl K
+PL P. Lucien Responsable de l'établissement Fort-de-France · Martinique
+FD Fort-de-France · Martinique MAISON FERRAND · FDF
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Maintenance prévue le 05/12/2027 de 02:00 à 04:00 (heure de Paris), soit le 04/12/2027 de 21:00 à 23:00 (heure de la Martinique) : PILIQI sera indisponible.
+Coordonnées
+Établissement
+Nom, SIRET et adresse sont ceux du répertoire Sirene : ils se lisent ici sans se changer.
+Nom
+Fort-de-France · Martinique
+SIRET
+007 788 995 00073
+Adresse
+12 rue Victor Schœlcher
+Code postal et commune
+97200 Fort-de-France
+Territoire
+Martinique
+Contact imprimé sur les documents
+Ces coordonnées figurent en tête des factures, des devis et des avoirs de l'établissement.
+Téléphone [CHAMP 05 96 70 12 34]
+Adresse e-mail [CHAMP [adresse masquée]]
+Enregistrer

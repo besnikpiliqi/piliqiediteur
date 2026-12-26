@@ -1,0 +1,139 @@
+Factures d'achat · onglet « Reçues » · importer en charge
+Annotation de maquette · ne se code pas
+Nouvel écran · N9.4 · fenêtre « Importer en charge » d'une facture reçue de frais : elle demande le type de la charge, sans lequel la charge ne se crée pas, et propose le type de la dernière charge validée du même fournisseur, ici « Honoraires » (facture-electronique.md l. 45).
+Ajout · la liste de PILIQI, dans son ordre, sans « Indemnités kilométriques », qui ne se choisit qu'au dépôt d'un trajet, puis les types de la société (charges-et-tva.md l. 32).
+Ajout · le geste porte son jeton ; la charge naît « à valider » dans l'établissement de la facture, et la facture reçue passe à « Importée en charge » (facture-electronique.md l. 45).
+Données fixes · la dernière charge validée de Cabinet Martin & Associés, que S. Haddad voit, est du type « Honoraires ».
+Repris · la fiche de la facture reçue de N9.4-facture-recue-charge, sous la fenêtre ; la forme de la fenêtre, de N9.4-refuser-la-facture.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+CMA-2027-0611
+Facture reçue · CMA-2027-0611
+Importer en charge
+Refuser
+Contester
+Document
+Cabinet Martin & Associés
+SELARL · 16 rue de Valmy, 93100 Montreuil
+SIREN 008 431 256 · SIRET 008 431 256 00018
+N° de TVA FR60008431256
+Facture n° CMA-2027-0611
+Date : 30/11/2027
+Échéance : 30/12/2027
+Nature : Prestations de services
+Facturé à
+SAS Mobile Express
+SIREN 005 569 900 · N° de TVA FR07005569900
+Établissement Montreuil · Croix-de-Chavaux, 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Désignation
+TVA
+Total HT
+Honoraires de tenue et de révision, novembre 2027
+20 %
+450,00 €
+Total HT 450,00 €
+TVA 20 % sur 450,00 € 90,00 €
+Net à payer 540,00 €
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Cabinet Martin & Associés
+SIREN du fournisseur 008 431 256
+Numéro CMA-2027-0611
+Date 30/11/2027
+Reçue le 30/11/2027
+Adresse de réception 005569900_00556990000029
+Genre Frais : jamais de produit ni d'entrée en stock.
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+TVA
+Honoraires de tenue et de révision, novembre 2027
+450,00 €
+20 %
+Total
+450,00 €
+TVA 90,00 € · TTC 540,00 €
+Historique des statuts
+Date
+Statut
+Détail
+30/11/2027
+Déposée par le fournisseur
+statut 200
+30/11/2027
+Attribuée à l'établissement
+adresse de réception exacte
+Importer en charge
+Cabinet Martin & Associés · CMA-2027-0611
+Facture CMA-2027-0611 · Cabinet Martin & Associés
+TTC 540,00 €
+Établissement Montreuil · Croix-de-Chavaux
+Type de la charge
+Matières premières et fournitures
+Autres approvisionnements
+Sous-traitance
+Fournitures
+Électricité
+Gaz
+Eau
+Carburant
+Loyer
+Location de matériel
+Location d'un véhicule de tourisme
+Entretien et réparations
+Entretien d'un véhicule de tourisme
+Assurances
+Formation
+Honoraires
+Publicité
+Cadeaux
+Transport de marchandises
+Repas et réceptions
+Transport de personnes
+Hébergement
+Téléphone et internet
+Frais bancaires
+Autres
+Impôts et taxes
+Abonnements et logiciels
+Réparations sous-traitées (écrans)
+Proposé : le type de la dernière charge validée de ce fournisseur. La charge ne se crée pas sans son type.
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même charge.
+Annuler
+Importer en charge

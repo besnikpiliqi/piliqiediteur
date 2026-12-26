@@ -1,0 +1,76 @@
+Pager usage is off.
+W7 déclaration 2 terminée : écritures du compte 5 avec et sans son lien (piliqi_app, espace de la société A)
+BEGIN
+UPDATE 1
+ id | societe_id | cabinet_id |  etat   
+----+------------+------------+---------
+  2 |          1 |            | termine
+(1 row)
+
+SET
+NOTICE:  W7a pièce, compte 5 avec sa déclaration terminée : fichiers_en_controle_societe_ajout : un fichier entre en contrôle, par un lien actif pour un comptable, jamais pour une charge validée
+NOTICE:  W7b pièce, compte 5 sans lien, déclaration terminée : ACCEPTÉ par la base
+NOTICE:  W7c type, compte 5 avec sa déclaration terminée : types_de_charge_auteur_lien_actif : un comptable n'écrit que par un lien actif
+NOTICE:  W7d type, compte 5 sans lien, déclaration terminée : ACCEPTÉ par la base
+DO
+ROLLBACK
+X15 à X18 : index d écrans non montrés par l essai (enable_seqscan = off)
+BEGIN
+SET
+SET
+X15 filtre « Renvoyées » d un établissement (charges_renvoyees_idx)
+                                                                                                                                            QUERY PLAN                                                                                                                                             
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Result
+         One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+         ->  Index Scan using charges_renvoyees_idx on charges
+               Index Cond: ((societe_id = 1) AND (etablissement_id = 1))
+               Filter: (((etablissement_id IS NULL) AND (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text) IS NULL)) OR (etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])))
+(6 rows)
+
+X16 « Corrigée » et avoirs d une charge (charges_origine_idx)
+                                                                                                                                         QUERY PLAN                                                                                                                                          
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Result
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   ->  Bitmap Heap Scan on charges
+         Recheck Cond: ((societe_id = 1) AND (charge_d_origine_id = 1))
+         Filter: (((etablissement_id IS NULL) AND (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text) IS NULL)) OR (etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])))
+         ->  Bitmap Index Scan on charges_origine_idx
+               Index Cond: ((societe_id = 1) AND (charge_d_origine_id = 1))
+(7 rows)
+
+X17 même fichier sur une autre charge (pieces_de_charge_empreinte_idx)
+                                                                                                                                                                         QUERY PLAN                                                                                                                                                                         
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Result
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   ->  Index Scan using pieces_de_charge_empreinte_idx on pieces_de_charge
+         Index Cond: (societe_id = 1)
+         Filter: (EXISTS(SubPlan 1) AND ((empreinte)::text = 'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'::text))
+         SubPlan 1
+           ->  Result
+                 One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = pieces_de_charge.societe_id)
+                 ->  Index Scan using charges_pkey on charges c
+                       Index Cond: (id = pieces_de_charge.charge_id)
+                       Filter: ((societe_id = pieces_de_charge.societe_id) AND (((etablissement_id IS NULL) AND (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text) IS NULL)) OR (etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[]))))
+(11 rows)
+
+X18 cumul des cadeaux d un bénéficiaire et d une nature d article (lignes_de_charge_cadeaux_idx)
+                                                                                                                                                                         QUERY PLAN                                                                                                                                                                         
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Result
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   ->  Index Scan using lignes_de_charge_cadeaux_idx on lignes_de_charge
+         Index Cond: ((societe_id = 1) AND (beneficiaire_cle = 'dupont'::text) AND (nature_article = 'vin'::text))
+         Filter: EXISTS(SubPlan 1)
+         SubPlan 1
+           ->  Result
+                 One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = lignes_de_charge.societe_id)
+                 ->  Index Scan using charges_pkey on charges c
+                       Index Cond: (id = lignes_de_charge.charge_id)
+                       Filter: ((societe_id = lignes_de_charge.societe_id) AND (((etablissement_id IS NULL) AND (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text) IS NULL)) OR (etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[]))))
+(11 rows)
+
+ROLLBACK

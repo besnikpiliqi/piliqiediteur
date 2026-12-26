@@ -1,0 +1,207 @@
+[
+ {
+  "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N8.10-apercu-pdf-attestation-assurance-deposee",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N8.8-apercu-pdf-contrat-location",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N8.11-apercu-pdf-note-provisoire-sejour",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N9.6-accuse-reception-periode-e-reporting-fichier",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N8.7-liste-emettre-brouillons-factures-etablissement",
+  "libelle": "Contrats de location",
+  "cible": "08:N8.7-contrats-de-location"
+ },
+ {
+  "page": "N8.7-liste-emettre-brouillons-factures-etablissement",
+  "libelle": "Émettre la sélection (1)",
+  "cible": "08:N8.7-liste-emettre-brouillons-factures-etablissement-apres"
+ },
+ {
+  "page": "N8.7-liste-emettre-brouillons-factures-etablissement",
+  "libelle": "Brouillon · Loyer de décembre 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N8.7-liste-emettre-brouillons-factures-etablissement-apres",
+  "libelle": "Contrats de location",
+  "cible": "08:N8.7-contrats-de-location"
+ },
+ {
+  "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N9.7-lecture-piece-charge-ecran-lecture-pieces",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N9.7-confirmation-supprimer-charge-valider",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N9.7-confirmation-supprimer-charge-valider",
+  "libelle": "Supprimer",
+  "cible": "09:N9.7-confirmation-supprimer-charge-valider-apres"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+  "libelle": "Établissements",
+  "cible": "09:E9.12-etablissements-adresse-de-reception"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+  "libelle": "Équipe",
+  "cible": "1:B-equipe"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+  "libelle": "Changer de SIRET",
+  "cible": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+  "libelle": "Fermer l’établissement",
+  "cible": "24:E24.5-fermer-un-etablissement-fenetre"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+  "libelle": "Céder l’établissement",
+  "cible": "19:E19.9-ceder-etablissement"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+  "libelle": "Établissements",
+  "cible": "09:E9.12-etablissements-adresse-de-reception"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+  "libelle": "Équipe",
+  "cible": "1:B-equipe"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+  "libelle": "Changer de SIRET",
+  "cible": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+  "libelle": "Fermer l’établissement",
+  "cible": "24:E24.5-fermer-un-etablissement-fenetre"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+  "libelle": "Céder l’établissement",
+  "cible": "19:E19.9-ceder-etablissement"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+  "libelle": "Enregistrer",
+  "cible": "09:N9.12-fiche-gestion-etablissement-bouton-gerer-apres"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+  "libelle": "Enregistrer les activités",
+  "cible": "09:N9.12-fiche-gestion-etablissement-bouton-gerer-apres"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+  "libelle": "Enregistrer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+  "libelle": "Enregistrer les activités",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin",
+  "libelle": "Pages lues",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin",
+  "libelle": "Fermer l’accès",
+  "cible": "25:N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie"
+ },
+ {
+  "page": "N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie",
+  "libelle": "Pages lues",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de",
+  "libelle": "Préparer",
+  "cible": "25:N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de-apres"
+ },
+ {
+  "page": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de-apres",
+  "libelle": "Retirer ma préparation",
+  "cible": "depart"
+ },
+ {
+  "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+  "libelle": "Enregistrer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+  "libelle": "Mettre fin au lien",
+  "cible": "13:E13.2-fin-du-lien"
+ },
+ {
+  "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+  "libelle": "Déclarer un autre expert-comptable",
+  "cible": "13:E13.2-declarer-un-autre-expert-comptable"
+ },
+ {
+  "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+  "libelle": "L’inviter à créer son espace",
+  "cible": "13:R13.3-inviter-sur-piliqi"
+ }
+]

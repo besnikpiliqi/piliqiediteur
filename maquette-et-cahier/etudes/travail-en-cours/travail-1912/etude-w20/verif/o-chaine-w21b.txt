@@ -1,0 +1,122 @@
+{'boutons': 2402, 'boutons_refuses': 32, 'liens': 1771, 'liens_introuvables': 408, 'depart': 3922, 'modele': 156, 'reste_a_dessiner': 81, 'cible_absente': 2, 'proche': 813, 'menu_autre_compte': 129, 'autre_cote': 39, 'doublons': 1039, 'reparees': 2098, 'regles_corrigees': 15}
+691 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-preparer.txt
+téléchargements : 88 boutons dans 8 parties
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-telechargements.txt
+suite : {'liens': 450, 'telechargements': 20, 'menus_vers_relier': 48, 'autre_cote_laisses': 0, 'sans_ecran_dessine': 107}
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-suite.txt
+manuel : {'ecrites': 1504, 'a_dessiner_laisses': 23, 'refusees': 0}
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-manuel.txt
+03 : 59 entrées W20 (éléments 364 -> 364)
+04 : 535 entrées W20 (éléments 786 -> 786)
+05 : 266 entrées W20 (éléments 1259 -> 1259)
+06 : 297 entrées W20 (éléments 417 -> 417)
+07 : 183 entrées W20 (éléments 507 -> 507)
+08 : 151 entrées W20 (éléments 1128 -> 1128)
+09 : 842 entrées W20 (éléments 1355 -> 1355)
+09-exemples : 60 entrées W20 (éléments 89 -> 89)
+1 : 228 entrées W20 (éléments 335 -> 335)
+10 : 544 entrées W20 (éléments 2286 -> 2286)
+11 : 719 entrées W20 (éléments 1356 -> 1354)
+12 : 104 entrées W20 (éléments 882 -> 882)
+13 : 852 entrées W20 (éléments 1857 -> 1857)
+14 : 187 entrées W20 (éléments 290 -> 290)
+15 : 163 entrées W20 (éléments 529 -> 529)
+16 : 822 entrées W20 (éléments 1091 -> 1091)
+17 : 816 entrées W20 (éléments 1232 -> 1232)
+18 : 739 entrées W20 (éléments 2268 -> 2268)
+19 : 282 entrées W20 (éléments 1809 -> 1809)
+1b : 90 entrées W20 (éléments 200 -> 200)
+1c : 16 entrées W20 (éléments 169 -> 169)
+2 : 58 entrées W20 (éléments 247 -> 247)
+20 : 629 entrées W20 (éléments 2298 -> 2298)
+20b : 1185 entrées W20 (éléments 4122 -> 4122)
+21 : 103 entrées W20 (éléments 187 -> 187)
+22 : 17 entrées W20 (éléments 39 -> 39)
+23 : 71 entrées W20 (éléments 397 -> 397)
+24 : 332 entrées W20 (éléments 1052 -> 1052)
+25 : 193 entrées W20 (éléments 356 -> 356)
+26 : 1126 entrées W20 (éléments 1901 -> 1901)
+26b : 375 entrées W20 (éléments 717 -> 717)
+2b : 133 entrées W20 (éléments 348 -> 348)
+2c : 16 entrées W20 (éléments 77 -> 77)
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-appliquer.txt
+appliquer ok
+parties : 03 04 05 06 07 08 09-exemples 09 1 10 11 12 13 14 15 16 17 18 19 1b 1c 2 20 20b 21 22 23 24 25 26 26b 2b 2c 
+03 : RÉSULTAT : OK
+04 : RÉSULTAT : OK
+05 : RÉSULTAT : OK
+06 : RÉSULTAT : OK
+07 : RÉSULTAT : OK
+08 : RÉSULTAT : OK
+09-exemples : RÉSULTAT : OK
+09 : RÉSULTAT : OK
+1 : RÉSULTAT : OK
+10 : RÉSULTAT : OK
+11 : 
+12 : RÉSULTAT : OK
+13 : RÉSULTAT : OK
+14 : RÉSULTAT : OK
+15 : RÉSULTAT : OK
+16 : RÉSULTAT : OK
+17 : RÉSULTAT : OK
+18 : RÉSULTAT : OK
+19 : RÉSULTAT : OK
+1b : RÉSULTAT : OK
+1c : RÉSULTAT : OK
+2 : RÉSULTAT : OK
+20 : RÉSULTAT : OK
+20b : RÉSULTAT : OK
+21 : RÉSULTAT : OK
+22 : RÉSULTAT : OK
+23 : RÉSULTAT : OK
+24 : RÉSULTAT : OK
+25 : RÉSULTAT : OK
+26 : RÉSULTAT : OK
+26b : RÉSULTAT : OK
+2b : RÉSULTAT : OK
+2c : RÉSULTAT : OK
+relier code 0
+{'relies': 36374, 'relies_meme_sorte': 12206, 'relies_meme_cote': 3383, 'hors_menu': 53919, 'sans_page_du_meme_compte': 264, 'exclus': 1300, 'seulement_dans_la_partie': 98, 'contenu_hors': 25233, 'contenu_relies': 17811, 'contenu_meme_sorte': 3147, 'contenu_meme_cote': 3299, 'contenu_sans_cible': 486, 'contenu_refuses': 490, 'deconnexion': 13, 'deconnexion_dans_la_partie': 0, 'menu_cible_proposee': 281, 'cartes': 1222, 'cartes_sans_accueil_relie': 78}
+refaire-tout code 0
+      1 03 RÉSULTAT : OK
+      1 04 RÉSULTAT : OK
+      1 05 RÉSULTAT : OK
+      1 06 RÉSULTAT : OK
+      1 07 RÉSULTAT : OK
+      1 08 RÉSULTAT : OK
+      1 09 RÉSULTAT : OK
+      1 09-exemples RÉSULTAT : OK
+      1 1 RÉSULTAT : OK
+      1 10 RÉSULTAT : OK
+      1 11 RÉSULTAT : OK
+      1 12 RÉSULTAT : OK
+      1 13 RÉSULTAT : OK
+      1 14 RÉSULTAT : OK
+      1 15 RÉSULTAT : OK
+      1 16 RÉSULTAT : OK
+      1 17 RÉSULTAT : OK
+      1 18 RÉSULTAT : OK
+      1 19 RÉSULTAT : OK
+      1 1b RÉSULTAT : OK
+      1 1c RÉSULTAT : OK
+      1 2 RÉSULTAT : OK
+      1 20 RÉSULTAT : OK
+      1 20b RÉSULTAT : OK
+      1 21 RÉSULTAT : OK
+      1 22 RÉSULTAT : OK
+      1 23 RÉSULTAT : OK
+      1 24 RÉSULTAT : OK
+      1 25 RÉSULTAT : OK
+      1 26 RÉSULTAT : OK
+      1 26b RÉSULTAT : OK
+      1 26c RÉSULTAT : OK
+      1 2b RÉSULTAT : OK
+      1 2c RÉSULTAT : OK
+      1 2d RÉSULTAT : OK
+      1 roles RÉSULTAT : OK
+assembler code 0
+/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/publie-tout : 36 parties, 3457 pages, 176 fichiers, 73.3 Mo
+serveur 200
+Terminated
+fin
+code 0

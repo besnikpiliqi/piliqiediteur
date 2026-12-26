@@ -1,0 +1,117 @@
+Accueil
+Annotation de maquette · ne se code pas
+Correction proposée · F11.4 · L'accueil de la société vu par A. Morel, administrateur de Montreuil · Croix-de-Chavaux et de Vincennes · Château avec la case « voir les graphiques » : les graphiques s'affichent, la carte « TVA à payer » ne s'affiche pas ; la TVA reste au propriétaire et à l'administrateur de tous les établissements. Aujourd'hui : tout administrateur voit les graphiques, sans la case ; un administrateur d'une sélection voit la carte « TVA à payer ». Proposé : graphiques avec la case seulement ; TVA au propriétaire et à l'administrateur de tous les établissements.
+Correction proposée · F11.4 · un administrateur sans la case ne voit aucun graphique : cette page montre celui qui l'a, sans la carte de TVA.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+D3 · cahier 4, R96 · remboursement noté d'un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+Changé · L. Fontaine, « Administrateur · Paris 11e et Vincennes » → A. Morel, « Administrateur · SAS Mobile Express », administrateur d'une sélection d'établissements (Montreuil · Croix-de-Chavaux et Vincennes · Château) avec les cases de donnees-fixes-des-images.md, section « Comptes que la base n'a pas » (« Gérer les fournisseurs de la société », « Charges : ajouter », « Paie », « Documents : télécharger les documents par période (ZIP ou CSV) »), plus « Tableau de bord : voir les graphiques » que cette page montre : L. Fontaine est administratrice de tous les établissements ; la page montre un administrateur d'une sélection (comptes-et-equipe.md l. 37).
+Données fixes · « Bonjour A. Morel · Administrateur » à la place de « Bonjour L. Fontaine · Propriétaire de MOBILE EXPRESS » ; Paris 11e · Oberkampf sort de la page, hors de la portée de A. Morel : option du filtre « Établissement », ligne de « Vos établissements », barre du graphique « Chiffre d'affaires par établissement », redessiné sur Montreuil et Vincennes à leurs montants, et carte « En attente · Équipe » de la nomination de K. Benali à Paris 11e, réservée au propriétaire (isolation-et-lectures.md l. 54 ; comptes-et-equipe.md l. 44).
+Retiré · l'entrée « Cabinet comptable » du menu : « Mon cabinet » et ses pages s'ouvrent au propriétaire et à l'administrateur de tous les établissements, jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65).
+Retiré · l'entrée « Identité » du menu : elle ne se montre qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (ecrans.md l. 91).
+Retiré · l'entrée « Paramètres fiscaux » du menu : elle ne se montre qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (ecrans.md l. 91).
+Retiré · l'entrée « TVA » du menu : la TVA de la société ne se montre jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65 ; declaration-de-tva.md l. 22).
+Retiré · tout le groupe « Avec votre cabinet proposé » du menu, avec ses 13 entrées (Vue d'ensemble, À faire, Messages, Documents, Banque, Comptabilité, Déclarations, Registres et occasions, Trésorerie, Juridique, Mission et honoraires, Le dossier vu par le cabinet, Liaison et partage) et sa phrase de bas de menu, qui ne parlait que d'elles : il ne s'ouvre pas à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65).
+Retiré · le message « Crédit de TVA vérifié par votre comptable le 21/10/2027 … Modifier » de l'accueil : la TVA de la société ne s'ouvre jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65).
+Retiré · la section « Cabinet comptable » de l'accueil : « Mon cabinet » ne s'ouvre jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65).
+Données fixes · les chiffres couvrent Montreuil et Vincennes seuls (isolation-et-lectures.md l. 54, « limités à la portée de la personne ») : « CA HT du mois » 8 235,45 € (14 973,54 € pour les trois établissements), « Achats HT du mois » 4 776,56 € (8 684,65 €), « Restant dû des clients » 4 566,66 € dont 311,94 € en retard, somme des deux lignes du tableau « Vos établissements » ; les douze mois du graphique « Chiffre d'affaires HT par mois » font 765 339,68 €, somme des barres de Montreuil (431 373,28 €) et de Vincennes (333 966,40 €) ; les montants du mois et des douze mois sont ceux d'origine ramenés au poids de ces deux établissements (rapport 0,5500), le total d'origine des trois étant 1 391 526,68 €.
+Changé · colonne « État » : « ouvert », écrit sans pastille (2 lignes) → le même mot dans sa pastille bleue (`fi-badge info`, ou la classe bleue de la page), écrit « Ouvert » avec sa majuscule, comme le mot du tableau des états (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · la carte « Ma démonstration » et son geste « Créer ma démonstration » : la démonstration propre à une société ou à un cabinet n'existe plus, celle de PILIQI est sa maquette publique (demonstration.md l. 17 et l. 18).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Morel Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Charges
+Télécharger les documents
+MOBILE EXPRESS
+AM
+Bonjour A. Morel
+Administrateur
+Déconnexion
+À faire
+Urgent Charges
+1 charge renvoyée par votre comptable : corrigez ou remplacez sa pièce, elle repassera « à valider ».
+Corriger
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+CA HT du mois
+8 235,45 €
++4,3 % sur un an
+Achats HT du mois
+4 776,56 €
+-3 % sur un an
+Restant dû des clients
+4 566,66 €
+dont 311,94 € en retard
+Période
+12 derniers mois
+Année 2027 (exercice en cours)
+Année 2026 (exercice précédent)
+Établissement
+Tous mes établissements
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+[CASE] Comparer avec l'année précédente
+Ajouter un graphique
+— Choisir —
+Ventes et achats HT par mois
+Chiffre d'affaires HT par an
+Marge brute HT par mois
+Ventes par taux de TVA
+Particuliers et professionnels
+Encaissements par mode de paiement
+Meilleurs produits
+Meilleurs clients
+Achats par fournisseur
+Factures à encaisser par ancienneté
+Valeur du stock au coût moyen
+Nombre de ventes et panier moyen
+Avoirs émis par mois
+Ventes par jour de la semaine
+Articles et services
+Écart des prix d'achat
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+Chiffre d'affaires par établissement
+Barres
+Lignes
+Aires
+Les ventes HT nettes des avoirs de chaque établissement, sur la période.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 08/01/2027.
+SIREN : 005569900
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Montreuil · Croix-de-Chavaux (MTR)
+00556990000029 · établissement vérifié
+Ouvert
+10
+611,15 €
+1 · 185,45 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €)
+Vincennes · Château (VIN)
+00556990000037 · établissement vérifié
+Ouvert
+6
+3 955,51 €
+1 · 126,49 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stock bas · 3 avoirs non utilisés (50,21 €)

@@ -1,0 +1,3968 @@
+{
+ "partie": "15",
+ "commencer": "R15.1-echanges-du-dossier",
+ "regles": [
+  {
+   "cle": "contenu|nouvelle demande|",
+   "decision": "page",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "bouton « Nouvelle demande » du dossier 0427 de Claire D. : la fenêtre « Nouvelle demande au client » (même compte, même dossier)",
+   "pages": [
+    "R15.1-echanges-du-dossier",
+    "R15.1-annuler-une-demande",
+    "R15.1-joindre-des-fichiers",
+    "R15.1-nouveau-fil",
+    "R15.1-passer-en-paie",
+    "R15.1-redemander",
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus"
+   ]
+  },
+  {
+   "cle": "contenu|nouvelle demande|",
+   "decision": "page",
+   "cible": "N15.2-nouvelle-demande-expert-comptable",
+   "raison": "« Nouvelle demande » vue par l'expert-comptable déclaré : sa fenêtre (même compte)",
+   "pages": [
+    "N15.1-echanges-expert-comptable",
+    "N15.1-echanges-sans-echange",
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|nouvelle demande|",
+   "decision": "page",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "« Nouvelle demande » d'un autre dossier ou d'un autre compte du cabinet : la même fenêtre, avec d'autres données d'exemple",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|annuler la demande|",
+   "decision": "page",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "bouton « Annuler la demande » d'une ligne du dossier 0427 de Claire D. : la fenêtre de confirmation (même compte, même demande « Relevé de novembre »)",
+   "pages": [
+    "R15.1-echanges-du-dossier",
+    "R15.1-annuler-une-demande",
+    "R15.1-joindre-des-fichiers",
+    "R15.1-nouveau-fil",
+    "R15.1-passer-en-paie",
+    "R15.1-redemander",
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus"
+   ]
+  },
+  {
+   "cle": "contenu|annuler la demande|",
+   "decision": "page",
+   "cible": "R15.1-annuler-une-demande",
+   "raison": "« Annuler la demande » d'un autre compte (ou de l'expert-comptable déclaré) : la même fenêtre de confirmation, autre exemple",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|annuler la demande|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "confirmer l'annulation : la demande passe dans « Déjà traité » avec l'état « Annulée » (la ligne « Partage du compte Crédit Mutuel » montre cet état)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|garder la demande|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "refuser l'annulation : la page sous la fenêtre, demande inchangée"
+  },
+  {
+   "cle": "contenu|relancer|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Relancer » : la ligne passe à « Relancée 2 fois … déjà relancé aujourd'hui », état que montre la ligne « Relevé de novembre » de cette page",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|clore|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore » une question ou une demande : elle passe dans « Déjà traité » avec l'état « Traitée » (la ligne « Accord de la TVA d'octobre » le montre)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|clore le fil|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Clore le fil » : le fil passe en « Fil clos » dans la liste (la ligne « Annexe du bilan 2026 » montre cet état)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|voir la pièce|",
+   "decision": "hors",
+   "cible_hors": "14:N14.1-ventes-et-achats-piece-ouverte",
+   "raison": "« Voir la pièce » d'un échange de l'expert-comptable déclaré : la pièce ouverte dans « Ventes et achats » (partie 14)",
+   "pages": [
+    "N15.1-echanges-expert-comptable",
+    "N15.1-echanges-sans-echange",
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|voir la pièce|",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "raison": "« Voir la pièce » : la pièce et ses questions dans « Ventes et achats » du dossier (partie 14)"
+  },
+  {
+   "cle": "contenu|revoir la pièce|",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-piece-et-questions",
+   "raison": "« Revoir la pièce » : la pièce et ses questions dans « Ventes et achats » (partie 14)"
+  },
+  {
+   "cle": "contenu|voir les pièces|",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "« Voir les pièces » : l'onglet « Pièces » du dossier (partie 16)"
+  },
+  {
+   "cle": "contenu|comptabiliser la pièce jointe|",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "« Comptabiliser la pièce jointe » : la pièce à traiter dans l'onglet « Pièces » du dossier (partie 16)"
+  },
+  {
+   "cle": "contenu|catégoriser l’opération|",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "« Catégoriser l'opération » : l'onglet « Banque » du dossier (partie 16)"
+  },
+  {
+   "cle": "contenu|rapprocher la banque|",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "« Rapprocher la banque » : l'onglet « Banque » du dossier (partie 16)"
+  },
+  {
+   "cle": "contenu|voir|",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-pieces-expert-comptable-declare",
+   "raison": "« Voir » un dépôt de la société vu par l'expert-comptable déclaré : l'onglet « Pièces » (partie 16)",
+   "pages": [
+    "N15.1-echanges-expert-comptable",
+    "N15.1-echanges-sans-echange",
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|voir|",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "« Voir » un dépôt du client : la pièce déposée dans l'onglet « Pièces » du dossier (partie 16)",
+   "pages": [
+    "R15.1-echanges-du-dossier",
+    "R15.1-annuler-une-demande",
+    "R15.1-joindre-des-fichiers",
+    "R15.1-nouveau-fil",
+    "R15.1-passer-en-paie",
+    "R15.1-redemander",
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus",
+    "R15.1-echanges-gestionnaire-de-paie",
+    "R15.1-echanges-membre-retire",
+    "R15.1-echanges-sans-paie",
+    "R15.1-echanges-sans-echange",
+    "R15.1-echanges-consultation",
+    "R15.1-echanges-proprietaire-en-lecture",
+    "R15.1-echanges-lien-termine",
+    "R15.1-echanges-dossier-non-relie",
+    "R15.1-echanges-cabinet-non-verifie",
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|voir|",
+   "decision": "page",
+   "cible": "N15.5-questions-de-votre-comptable",
+   "raison": "ligne « Comptable · 1 question de votre comptable » de l'« À faire » de H. Perrin : la liste « Questions de votre comptable » (même compte)",
+   "pages": [
+    "E15.6-001-*"
+   ]
+  },
+  {
+   "cle": "contenu|voir|",
+   "decision": "page",
+   "cible": "F15.7-089-administrateur",
+   "raison": "demande du cabinet qui attend le propriétaire : « À faire de Mon cabinet » vu par l'administrateur (même compte)",
+   "pages": [
+    "E15.7-075-administrateur"
+   ]
+  },
+  {
+   "cle": "contenu|redemander|",
+   "decision": "page",
+   "cible": "R15.1-redemander",
+   "raison": "« Redemander » une demande « Sans document » : la fenêtre « Redemander » (même compte, même demande)",
+   "pages": [
+    "R15.1-echanges-du-dossier",
+    "R15.1-annuler-une-demande",
+    "R15.1-joindre-des-fichiers",
+    "R15.1-nouveau-fil",
+    "R15.1-passer-en-paie",
+    "R15.1-redemander",
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus"
+   ]
+  },
+  {
+   "cle": "contenu|redemander|",
+   "decision": "page",
+   "cible": "R15.1-redemander",
+   "raison": "« Redemander » d'un autre compte : la même fenêtre, autre exemple",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|redemander|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "confirmer « Redemander » : la demande repasse en « Demandée » avec le mot au client (état des lignes de cette page)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|nouveau fil|",
+   "decision": "page",
+   "cible": "R15.1-nouveau-fil",
+   "raison": "« Nouveau fil » du dossier 0427 de Claire D. : la fenêtre « Nouveau fil » (même compte, même dossier)",
+   "pages": [
+    "R15.1-echanges-du-dossier",
+    "R15.1-annuler-une-demande",
+    "R15.1-joindre-des-fichiers",
+    "R15.1-nouveau-fil",
+    "R15.1-passer-en-paie",
+    "R15.1-redemander",
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus"
+   ]
+  },
+  {
+   "cle": "contenu|nouveau fil|",
+   "decision": "page",
+   "cible": "R15.3-nouveau-fil",
+   "raison": "« Nouveau fil » de la messagerie du cabinet : sa fenêtre (autre exemple pour un autre compte du cabinet)",
+   "pages": [
+    "R15.3-messagerie",
+    "R15.3-messagerie-gestionnaire-de-paie",
+    "R15.3-nouveau-fil"
+   ]
+  },
+  {
+   "cle": "contenu|nouveau fil|",
+   "decision": "a_dessiner",
+   "ecran": "Fenêtre « Nouveau fil » du client (J. Morel / J. Masson) : sujet, premier message, joindre des fichiers",
+   "raison": "aucune page ne montre la fenêtre « Nouveau fil » côté société ; seule celle du cabinet est dessinée (cabinet ↔ société refusé dans un lien de contenu)",
+   "pages": [
+    "E15.3-*",
+    "N15.4-*"
+   ]
+  },
+  {
+   "cle": "contenu|nouveau fil|",
+   "decision": "page",
+   "cible": "R15.1-nouveau-fil",
+   "raison": "« Nouveau fil » de l'expert-comptable déclaré : la fenêtre « Nouveau fil » du cabinet, même écran pour un autre compte",
+   "pages": [
+    "N15.1-echanges-expert-comptable",
+    "N15.1-echanges-sans-echange",
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|nouveau fil|",
+   "decision": "page",
+   "cible": "R15.1-nouveau-fil",
+   "raison": "« Nouveau fil » d'un autre dossier ou compte du cabinet : la même fenêtre, autre exemple",
+   "au_plus_proche": true,
+   "pages": [
+    "R15.1-echanges-gestionnaire-de-paie",
+    "R15.1-echanges-membre-retire",
+    "R15.1-echanges-sans-paie",
+    "R15.1-echanges-sans-echange",
+    "R15.1-echanges-consultation",
+    "R15.1-echanges-proprietaire-en-lecture",
+    "R15.1-echanges-lien-termine",
+    "R15.1-echanges-dossier-non-relie",
+    "R15.1-echanges-cabinet-non-verifie"
+   ]
+  },
+  {
+   "cle": "contenu|joindre des fichiers|",
+   "decision": "page",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » : les fichiers joints au message ou au nouveau fil (même compte pour Claire D.)",
+   "pages": [
+    "R15.1-echanges-du-dossier",
+    "R15.1-annuler-une-demande",
+    "R15.1-joindre-des-fichiers",
+    "R15.1-nouveau-fil",
+    "R15.1-passer-en-paie",
+    "R15.1-redemander",
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus",
+    "R15.3-messagerie",
+    "R15.3-nouveau-fil"
+   ]
+  },
+  {
+   "cle": "contenu|joindre des fichiers|",
+   "decision": "page",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » d'un autre compte : les mêmes fichiers joints, autre exemple",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|joindre des fichiers|",
+   "decision": "page",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "« Joindre des fichiers » dans la fenêtre « Nouveau fil » : les trois fichiers joints, dont le fichier trop lourd refusé",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|créer le fil|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Créer le fil » : le fil apparaît dans la liste des fils du dossier",
+   "au_plus_proche": true,
+   "pages": [
+    "R15.1-*"
+   ]
+  },
+  {
+   "cle": "fenetre|créer le fil|",
+   "decision": "page",
+   "cible": "R15.3-messagerie",
+   "raison": "« Créer le fil » depuis la messagerie : le fil apparaît dans la liste des fils",
+   "au_plus_proche": true,
+   "pages": [
+    "R15.3-*"
+   ]
+  },
+  {
+   "cle": "fenetre|passer en paie|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "confirmer « Passer en Paie » : le fil porte la marque « Paie » dans la liste (le fil « Variables de paie de novembre » la montre)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|envoyer|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » un message dans le fil ouvert : le message s'ajoute au fil (même fil que celui de cette page)",
+   "au_plus_proche": true,
+   "pages": [
+    "R15.1-echanges-du-dossier",
+    "R15.1-annuler-une-demande",
+    "R15.1-joindre-des-fichiers",
+    "R15.1-nouveau-fil",
+    "R15.1-passer-en-paie",
+    "R15.1-redemander",
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus",
+    "R15.1-echanges-gestionnaire-de-paie",
+    "R15.1-echanges-membre-retire",
+    "R15.1-echanges-sans-paie",
+    "R15.1-echanges-sans-echange",
+    "R15.1-echanges-consultation",
+    "R15.1-echanges-proprietaire-en-lecture",
+    "R15.1-echanges-lien-termine",
+    "R15.1-echanges-dossier-non-relie",
+    "R15.1-echanges-cabinet-non-verifie"
+   ]
+  },
+  {
+   "cle": "contenu|envoyer|",
+   "decision": "page",
+   "cible": "R15.3-messagerie",
+   "raison": "« Envoyer » un message dans le fil ouvert de la messagerie : le message s'ajoute au fil",
+   "au_plus_proche": true,
+   "pages": [
+    "R15.3-messagerie",
+    "R15.3-messagerie-gestionnaire-de-paie",
+    "R15.3-nouveau-fil"
+   ]
+  },
+  {
+   "cle": "contenu|envoyer|",
+   "decision": "page",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "« Envoyer » un message dans le fil de l'expert-comptable déclaré : le message s'ajoute au fil",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.1-echanges-expert-comptable",
+    "N15.1-echanges-sans-echange",
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|envoyer|",
+   "decision": "page",
+   "cible": "E15.3-090-messages",
+   "raison": "« Envoyer » un message dans le fil ouvert côté client : le message s'ajoute au fil",
+   "au_plus_proche": true,
+   "pages": [
+    "E15.3-*",
+    "F15.11-*"
+   ]
+  },
+  {
+   "cle": "contenu|envoyer|",
+   "decision": "page",
+   "cible": "N15.4-mon-expert-comptable-messages",
+   "raison": "« Envoyer » un message à l'expert-comptable déclaré : le message s'ajoute au fil",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.4-*"
+   ]
+  },
+  {
+   "cle": "fenetre|envoyer|",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "« Envoyer » la demande au client : elle apparaît dans « Demandes au client » de cette page",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus"
+   ]
+  },
+  {
+   "cle": "fenetre|envoyer|",
+   "decision": "page",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "« Envoyer » la demande à l'expert-comptable déclaré : elle apparaît dans la liste de cette page",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "fenetre|envoyer|",
+   "decision": "page",
+   "cible": "E15.3-090-messages",
+   "raison": "« Envoyer » la question sur cet écran : un fil s'ouvre dans « Messages » (liste des fils)",
+   "au_plus_proche": true,
+   "pages": [
+    "F15.6-*"
+   ]
+  },
+  {
+   "cle": "fenetre|document|",
+   "decision": "page",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "type « Document » : la fenêtre « Nouvelle demande au client » (type choisi) ; les types restent sur la fenêtre",
+   "pages": [
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus"
+   ]
+  },
+  {
+   "cle": "fenetre|question|",
+   "decision": "page",
+   "cible": "N15.2-nouvelle-demande",
+   "raison": "type « Question » : la fenêtre « Nouvelle demande au client »",
+   "pages": [
+    "N15.2-nouvelle-demande",
+    "N15.2-nouvelle-demande-plusieurs-pieces",
+    "N15.2-nouvelle-demande-refus"
+   ]
+  },
+  {
+   "cle": "fenetre|document|",
+   "decision": "page",
+   "cible": "N15.2-nouvelle-demande-expert-comptable",
+   "raison": "type « Document » : la fenêtre de l'expert-comptable déclaré",
+   "pages": [
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "fenetre|question|",
+   "decision": "page",
+   "cible": "N15.2-nouvelle-demande-expert-comptable",
+   "raison": "type « Question » : la fenêtre de l'expert-comptable déclaré",
+   "pages": [
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "fenetre|ajouter une pièce|",
+   "decision": "page",
+   "cible": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "raison": "« Ajouter une pièce » : une pièce de plus dans la même fenêtre (état « plusieurs pièces »)"
+  },
+  {
+   "cle": "contenu|dossiers|",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "raison": "fil d'Ariane « Dossiers » d'un membre du cabinet : la liste de ses dossiers (partie 13)",
+   "pages": [
+    "R15.1-echanges-gestionnaire-de-paie",
+    "R15.1-echanges-membre-retire",
+    "R15.1-echanges-sans-paie",
+    "R15.1-echanges-consultation",
+    "R15.2-a-faire-borne-au-role",
+    "R15.3-messagerie-gestionnaire-de-paie",
+    "R15.3-messagerie-vide"
+   ]
+  },
+  {
+   "cle": "contenu|dossiers|",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-proprietaire",
+   "raison": "fil d'Ariane « Dossiers » : la liste des dossiers du cabinet pour le propriétaire (partie 13)"
+  },
+  {
+   "cle": "contenu|ouvrir la vérification|",
+   "decision": "hors",
+   "cible_hors": "2c:VC1-verification-cabinet-v2",
+   "raison": "cabinet non vérifié : l'écran « Vérification du cabinet » (partie 2c)"
+  },
+  {
+   "cle": "contenu|accepter|",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossier-equipe-proposee",
+   "raison": "accepter la demande de lien du Dr A. K. : le dossier avec l'équipe proposée (partie 13)"
+  },
+  {
+   "cle": "contenu|refuser|",
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "refuser la demande de lien : la demande quitte l'« À faire » du cabinet",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|ouvrir l’administration de la société|",
+   "decision": "hors",
+   "cible_hors": "24:R24.2-accueil-du-cabinet-espace-du-cabinet",
+   "raison": "carte « Votre société » : l'administration de la société du cabinet (partie 24)"
+  },
+  {
+   "cle": "contenu|composer l’équipe|",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-proprietaire",
+   "raison": "« Composer l'équipe » d'un dossier sans signataire, vu par le propriétaire (partie 13)"
+  },
+  {
+   "cle": "contenu|ouvrir le dossier|",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-membre",
+   "raison": "dossier sans signataire vu par un membre : le dossier sans signataire (partie 13)"
+  },
+  {
+   "cle": "contenu|voir la fiche|",
+   "decision": "hors",
+   "cible_hors": "13:N13.1-fiche-d-un-membre",
+   "raison": "qualité déclarée par Sarah V. : la fiche du membre (partie 13)"
+  },
+  {
+   "cle": "contenu|noter la date|",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossier-lien-termine",
+   "raison": "date de fin de relation d'un client dont le lien a pris fin : le dossier au lien terminé (partie 13)"
+  },
+  {
+   "cle": "contenu|échéancier|",
+   "decision": "hors",
+   "cible_hors": "17:R17.5-echeancier-chef-de-mission",
+   "raison": "carte « Échéances à venir » : l'échéancier du cabinet (partie 17)"
+  },
+  {
+   "cle": "contenu|ouvrir l’« à faire » de l’accueil|",
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "l'« À traiter » retiré renvoie à l'« À faire » de l'accueil du cabinet, même compte"
+  },
+  {
+   "cle": "contenu|voir tout|",
+   "decision": "affichage",
+   "raison": "pagination de « Déjà traité » : déplie la liste sur la page"
+  },
+  {
+   "cle": "contenu|répondre|",
+   "decision": "page",
+   "cible": "N15.3-repondre",
+   "raison": "« Répondre » à la demande du cabinet : la fenêtre « Répondre » (même compte pour J. Morel)",
+   "au_plus_proche": true,
+   "pages": [
+    "E15.7-075-mon-cabinet",
+    "E15.1-088-vue-d-ensemble"
+   ]
+  },
+  {
+   "cle": "contenu|répondre|",
+   "decision": "page",
+   "cible": "N15.3-repondre",
+   "raison": "« Répondre » à une demande de l'expert-comptable déclaré : la fenêtre « Répondre », même écran d'un autre compte de société",
+   "pages": [
+    "E15.7-075-mon-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|répondre|",
+   "decision": "page",
+   "cible": "N15.5-repondre",
+   "raison": "« Répondre » à la question du comptable sur une pièce : la fenêtre « Répondre à votre comptable » (même compte)",
+   "pages": [
+    "N15.5-*"
+   ]
+  },
+  {
+   "cle": "contenu|répondre|",
+   "decision": "page",
+   "cible": "F15.7-088-administrateur",
+   "raison": "l'administrateur lit, le propriétaire répond : « Vue d'ensemble » en lecture (même compte)",
+   "pages": [
+    "E15.7-075-administrateur"
+   ]
+  },
+  {
+   "cle": "contenu|répondre dans « messages »|",
+   "decision": "page",
+   "cible": "E15.3-090-messages",
+   "raison": "répondre depuis le miroir en lecture seule : l'écran « Messages » de Mon cabinet (même compte)"
+  },
+  {
+   "cle": "contenu|envoyer la réponse|",
+   "decision": "page",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » : « Votre réponse est partie à votre comptable » (même compte)",
+   "pages": [
+    "E15.2-089-a-faire",
+    "N15.3-repondre-envoyee",
+    "N15.3-repondre-fichiers",
+    "N15.3-repondre-controle",
+    "N15.3-repondre-photos",
+    "N15.3-repondre-refus-fichiers"
+   ]
+  },
+  {
+   "cle": "contenu|envoyer la réponse|",
+   "decision": "page",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » : réponse partie ; autre pièce que celle de la fenêtre dessinée",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.3-repondre",
+    "N15.3-repondre-sans-document"
+   ]
+  },
+  {
+   "cle": "contenu|envoyer la réponse|",
+   "decision": "page",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » côté société : la réponse envoyée (même écran, autre compte ou autre pièce)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "fenetre|envoyer la réponse|",
+   "decision": "page",
+   "cible": "N15.5-fiche-repondue",
+   "raison": "« Envoyer la réponse » de H. Perrin : la fiche de la pièce répondue (même compte)",
+   "pages": [
+    "N15.5-*"
+   ]
+  },
+  {
+   "cle": "fenetre|envoyer la réponse|",
+   "decision": "page",
+   "cible": "N15.3-repondre-envoyee",
+   "raison": "« Envoyer la réponse » : « Votre réponse est partie à votre comptable »",
+   "pages": [
+    "N15.3-*"
+   ]
+  },
+  {
+   "cle": "fenetre|je n’ai pas ce document|",
+   "decision": "page",
+   "cible": "N15.3-repondre-sans-document",
+   "raison": "« Je n'ai pas ce document » : la fenêtre avec le mot obligatoire (même compte pour J. Morel)",
+   "pages": [
+    "N15.3-*"
+   ]
+  },
+  {
+   "cle": "fenetre|je n’ai pas ce document|",
+   "decision": "page",
+   "cible": "N15.3-repondre-sans-document",
+   "raison": "« Je n'ai pas ce document » de H. Perrin : la même fenêtre, d'un autre compte de société",
+   "pages": [
+    "N15.5-*"
+   ]
+  },
+  {
+   "cle": "contenu|je n’ai pas ce document|",
+   "decision": "page",
+   "cible": "N15.3-repondre-sans-document",
+   "raison": "« Je n'ai pas ce document » : la fenêtre avec le mot obligatoire (même compte)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|lire et signer|signcli",
+   "decision": "a_dessiner",
+   "ecran": "Signature de la lettre de mission par le propriétaire du client : lecture puis signature (double authentification)",
+   "raison": "la signature du côté cabinet est dessinée en partie 17, celle du client (propriétaire de la société) n'est dessinée nulle part"
+  },
+  {
+   "cle": "contenu|voir les chiffres|grvoir",
+   "decision": "affichage",
+   "raison": "« Voir les chiffres » d'un graphique : affichage seulement (ecrans.md)"
+  },
+  {
+   "cle": "contenu||go",
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-d-un-etablissement",
+   "raison": "carte d'un établissement : son tableau de bord (partie 11)"
+  },
+  {
+   "cle": "contenu|brouillons de facture · devis qui expire · achat à valider · pièce du fournisseur manquante · produit en stock bas · avoirs non utilisés ()|go",
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-d-un-etablissement",
+   "raison": "carte d'un établissement : son tableau de bord avec « À faire » (partie 11)"
+  },
+  {
+   "cle": "contenu|indiquer ou voir le crédit de tva|chcredgo",
+   "decision": "hors",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "raison": "crédit de TVA de départ : l'écran de saisie ou de vérification (partie 14)"
+  },
+  {
+   "cle": "contenu|voir|chcredgo",
+   "decision": "hors",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "raison": "crédit de TVA saisi à vérifier : l'écran de vérification (partie 14)"
+  },
+  {
+   "cle": "contenu|modifier|chcredgo",
+   "decision": "hors",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "raison": "modifier le crédit de TVA saisi : l'écran de saisie du crédit (partie 14)"
+  },
+  {
+   "cle": "contenu|déconnexion|umout",
+   "decision": "hors",
+   "cible_hors": "2:C1-connexion",
+   "raison": "« Déconnexion » : retour à l'écran de connexion (partie 2)"
+  },
+  {
+   "cle": "contenu|ouvrir « mon cabinet »|",
+   "decision": "page",
+   "cible": "F15.7-088-administrateur",
+   "raison": "« Ouvrir « Mon cabinet » » de l'administrateur : « Vue d'ensemble » de Mon cabinet en lecture (même compte)"
+  },
+  {
+   "cle": "contenu|ouvrir « mon expert-comptable »|",
+   "decision": "page",
+   "cible": "N15.4-mon-expert-comptable-a-faire",
+   "raison": "« Ouvrir « Mon expert-comptable » » de J. Masson : « À faire » de son expert-comptable déclaré (même compte)"
+  },
+  {
+   "cle": "contenu|créer ma démonstration|demcree",
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "« Créer ma démonstration » : société fictive, écran dessiné ailleurs (démonstration), pas de page sûre"
+  },
+  {
+   "cle": "contenu|voir les en attente|",
+   "decision": "page",
+   "cible": "E15.2-089-a-faire",
+   "raison": "« Voir les 5 en attente » : « À faire de Mon cabinet » (même compte)"
+  },
+  {
+   "cle": "contenu|écrire un message|go",
+   "decision": "page",
+   "cible": "E15.3-090-messages",
+   "raison": "« Écrire un message » à l'équipe du cabinet : « Messages de Mon cabinet » (même compte)",
+   "pages": [
+    "E15.1-088-vue-d-ensemble"
+   ]
+  },
+  {
+   "cle": "contenu|écrire un message|go",
+   "decision": "page",
+   "cible": "E15.3-090-messages",
+   "raison": "« Écrire un message » : « Messages de Mon cabinet » ; cabinet non vérifié, état voisin",
+   "au_plus_proche": true,
+   "pages": [
+    "E15.1-088-cabinet-non-verifie"
+   ]
+  },
+  {
+   "cle": "contenu|ajouter une charge|mcch",
+   "decision": "hors",
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe",
+   "raison": "« Ajouter une charge » : la fenêtre d'ajout d'une charge (partie 4)"
+  },
+  {
+   "cle": "contenu|retirer|",
+   "decision": "page",
+   "cible": "E15.4-091-depots-retirer",
+   "raison": "« Retirer » un dépôt : « Retiré par … » dans la liste des dépôts (même compte)",
+   "pages": [
+    "E15.4-*"
+   ]
+  },
+  {
+   "cle": "contenu|retirer|",
+   "decision": "page",
+   "cible": "E15.4-091-depots-retirer",
+   "raison": "« Retirer » un dépôt d'un autre compte de société : même écran, autre exemple",
+   "pages": [
+    "N15.4-*"
+   ]
+  },
+  {
+   "cle": "contenu|ouvrir|docview",
+   "decision": "a_dessiner",
+   "ecran": "Visionneuse d'un document remis par le cabinet (PDF) : bulletins de paie, accusé de la CA3, comptes annuels, PV, liasse, lettre de mission",
+   "raison": "aucune page ne montre l'ouverture d'un document remis depuis « Documents de Mon cabinet »"
+  },
+  {
+   "cle": "contenu|ouvrir|",
+   "decision": "a_dessiner",
+   "ecran": "Visionneuse de la copie figée des échanges (PDF) remise à la fin du lien",
+   "raison": "aucune page ne montre le PDF « Échanges avec … du … au … »",
+   "pages": [
+    "E15.4-*",
+    "N15.4-*"
+   ]
+  },
+  {
+   "cle": "contenu|poser une question sur cet écran|mirask",
+   "decision": "page",
+   "cible": "F15.6-098-poser-une-question",
+   "raison": "« Poser une question sur cet écran » : la fenêtre (même compte, J. Morel)"
+  },
+  {
+   "cle": "contenu|voir tous les contrôles|go",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "« Voir tous les contrôles » du dossier vu par le cabinet : l'onglet « Contrôles » (partie 17)"
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "decision": "proposition",
+   "raison": "fermer la fenêtre : la page proche proposée par l'inventaire (fond identique ou très proche)",
+   "pages": [
+    "F15.6-*"
+   ]
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "decision": "proposition",
+   "raison": "annuler la fenêtre : la page proche proposée par l'inventaire (fond très proche)",
+   "pages": [
+    "F15.6-*"
+   ]
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "fermer « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.3-*"
+   ]
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "annuler « Répondre » : le tableau de bord de J. Morel sous la fenêtre, bloc « Mon cabinet »",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.3-*"
+   ]
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "decision": "page",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "fermer la fenêtre : la page « Échanges » sous la fenêtre",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "decision": "page",
+   "cible": "N15.1-echanges-expert-comptable",
+   "raison": "annuler la demande : la page « Échanges » sous la fenêtre",
+   "au_plus_proche": true,
+   "pages": [
+    "N15.2-nouvelle-demande-expert-comptable"
+   ]
+  },
+  {
+   "cle": "menu|CD *|ca cabinet exemple siren",
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet",
+   "raison": "carte du cabinet : l'identité du cabinet (partie 13)"
+  },
+  {
+   "cle": "menu|CD *|règles fiscales veille et mises à jour",
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "veille et mises à jour des règles fiscales du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|PR *|ca cabinet exemple siren",
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet-membre",
+   "raison": "carte du cabinet : l'identité du cabinet (partie 13)"
+  },
+  {
+   "cle": "menu|PR *|règles fiscales veille et mises à jour",
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "veille et mises à jour des règles fiscales du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|SV *|ca cabinet exemple siren",
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet-membre",
+   "raison": "carte du cabinet : l'identité du cabinet (partie 13)"
+  },
+  {
+   "cle": "menu|SV *|règles fiscales veille et mises à jour",
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "veille et mises à jour des règles fiscales du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|LG *|ca cabinet exemple siren",
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet-membre",
+   "raison": "carte du cabinet : l'identité du cabinet (partie 13)"
+  },
+  {
+   "cle": "menu|LG *|règles fiscales veille et mises à jour",
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "veille et mises à jour des règles fiscales du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|ML *|ca cabinet exemple siren",
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet-membre",
+   "raison": "carte du cabinet : l'identité du cabinet (partie 13)"
+  },
+  {
+   "cle": "menu|ML *|règles fiscales veille et mises à jour",
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "veille et mises à jour des règles fiscales du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|CD *|portefeuille",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-proprietaire",
+   "raison": "« Portefeuille » : la liste des dossiers du cabinet (partie 13)"
+  },
+  {
+   "cle": "menu|CD *|nouveau dossier",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-nouveau-dossier",
+   "raison": "« Nouveau dossier » : la fenêtre de création d'un dossier (partie 13)"
+  },
+  {
+   "cle": "menu|PR *|portefeuille",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "raison": "« Portefeuille » : la liste des dossiers d'un membre (partie 13)"
+  },
+  {
+   "cle": "menu|SV *|portefeuille",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "raison": "« Portefeuille » : la liste des dossiers d'un membre (partie 13)"
+  },
+  {
+   "cle": "menu|LG *|portefeuille",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "raison": "« Portefeuille » : la liste des dossiers d'un membre (partie 13)"
+  },
+  {
+   "cle": "menu|ML *|portefeuille",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "raison": "« Portefeuille » : la liste des dossiers d'un membre (partie 13)"
+  },
+  {
+   "cle": "menu|CD *|hôtel des tilleuls",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "dossier 0512 de Claire D. : sa synthèse (partie 16) ; aucune page de la partie 15 ne le montre pour ce compte"
+  },
+  {
+   "cle": "menu|CD *|messagerie",
+   "decision": "page",
+   "cible": "R15.3-messagerie",
+   "raison": "« Messagerie » de Claire D. : la liste des fils du cabinet (état courant)"
+  },
+  {
+   "cle": "menu|CD *|accueil",
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "« Accueil » de Claire D. : l'« À faire » de l'accueil du cabinet (état courant)"
+  },
+  {
+   "cle": "menu|CD *|atelier morel",
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "dossier 0427 de Claire D. : son onglet « Échanges » (état courant, signataire)"
+  },
+  {
+   "cle": "menu|PR *|atelier morel",
+   "decision": "page",
+   "cible": "R15.1-echanges-sans-paie",
+   "raison": "dossier 0427 de Paul R. (chef de mission) : son onglet « Échanges » (état courant)"
+  },
+  {
+   "cle": "menu|PR *|café rivoli",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-lien-termine",
+   "raison": "dossier 0731 de Paul R. : sa TVA au lien terminé (partie 17)"
+  },
+  {
+   "cle": "menu|PR *|dr a. k.",
+   "decision": "hors",
+   "cible_hors": "17:R17.3-declaration-2035-a-preparer",
+   "raison": "dossier 0388 de Paul R. : sa déclaration 2035 (partie 17)"
+  },
+  {
+   "cle": "menu|PR *|hôtel des tilleuls",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-societe-suspendue",
+   "raison": "dossier 0512 de Paul R. : sa TVA, société suspendue (partie 17)"
+  },
+  {
+   "cle": "menu|PR *|lebrun mobile",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-lien-partiel",
+   "raison": "dossier 0633 de Paul R. : sa TVA, lien partiel (partie 17)"
+  },
+  {
+   "cle": "menu|PR *|maison ferrand",
+   "decision": "hors",
+   "cible_hors": "13:N13.2-dossier-sans-signataire-membre",
+   "raison": "dossier 0702 de Paul R. : dossier sans signataire (partie 13)"
+  },
+  {
+   "cle": "menu|PR *|messagerie",
+   "decision": "a_dessiner",
+   "ecran": "Messagerie du cabinet vue par Paul R. (chef de mission)",
+   "raison": "règle 7 : la messagerie n'est dessinée que pour Claire D., Sarah V. et L. Garnier ; celle de Paul R. n'est dessinée nulle part"
+  },
+  {
+   "cle": "menu|SV *|accueil",
+   "decision": "hors",
+   "cible_hors": "13:R13.2-accueil-assistante-paie",
+   "raison": "« Accueil » de Sarah V. (gestionnaire de paie) : son accueil (partie 13)"
+  },
+  {
+   "cle": "menu|SV *|maison ferrand",
+   "decision": "hors",
+   "cible_hors": "18:N18.2-cabinet-dossier-sans-signataire",
+   "raison": "dossier 0702 de Sarah V. : la DSN d'un dossier sans signataire (partie 18)"
+  },
+  {
+   "cle": "menu|LG *|accueil",
+   "decision": "hors",
+   "cible_hors": "13:R13.2-accueil-membre-sans-role",
+   "raison": "« Accueil » de L. Garnier (membre sans rôle) : son accueil (partie 13)"
+  },
+  {
+   "cle": "menu|ML *|accueil",
+   "decision": "hors",
+   "cible_hors": "13:R13.2-accueil-membre-sans-role",
+   "raison": "« Accueil » d'un membre : l'accueil dessiné en partie 13 pour L. Garnier (même type de compte, membre) ; celui de Marc L. n'est dessiné nulle part"
+  },
+  {
+   "cle": "menu|ML *|atelier morel",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "dossier 0427 de Marc L. (juriste) : son onglet « Juridique » (partie 18)"
+  },
+  {
+   "cle": "menu|ML *|lebrun mobile",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-lettre-de-mission-sans-juridique",
+   "raison": "dossier 0633 de Marc L. : onglets du dossier sans juridique (partie 18)"
+  },
+  {
+   "cle": "menu|ML *|maison ferrand",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-delai-passe",
+   "raison": "dossier 0702 de Marc L. : son onglet « Juridique » (partie 18)"
+  },
+  {
+   "cle": "menu|ML *|messagerie",
+   "decision": "a_dessiner",
+   "ecran": "Messagerie du cabinet vue par Marc L.",
+   "raison": "règle 7 : la messagerie n'est dessinée que pour d'autres comptes du cabinet"
+  },
+  {
+   "cle": "menu|JM J. Morel*|at atelier morel siren",
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "carte de la société : son tableau de bord, dessiné en partie 11 (autre société)"
+  },
+  {
+   "cle": "menu|JM J. Morel*|documents",
+   "decision": "page",
+   "cible": "E15.4-091-depots-retirer",
+   "raison": "« Documents » de J. Morel : la liste des dépôts de Mon cabinet (état courant)"
+  },
+  {
+   "cle": "menu|JM J. Morel*|messages",
+   "decision": "page",
+   "cible": "E15.3-090-messages",
+   "raison": "« Messages » de J. Morel : la liste des fils de Mon cabinet (état courant)"
+  },
+  {
+   "cle": "menu|JM J. Morel*|vue d’ensemble",
+   "decision": "page",
+   "cible": "E15.1-088-vue-d-ensemble",
+   "raison": "« Vue d'ensemble » de J. Morel : Mon cabinet avec les questions sur les pièces (état courant)"
+  },
+  {
+   "cle": "menu|JM J. Morel*|tableau de bord",
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "« Tableau de bord » de J. Morel : le bloc « Mon cabinet » (état courant)"
+  },
+  {
+   "cle": "menu|JM J. Masson*|messages",
+   "decision": "page",
+   "cible": "N15.4-mon-expert-comptable-messages",
+   "raison": "« Messages » de J. Masson : les messages de son expert-comptable déclaré (état courant)"
+  },
+  {
+   "cle": "menu|JM J. Masson*|tr troc multimédia siren",
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "carte de la société : son tableau de bord, dessiné en partie 11 (autre société)"
+  },
+  {
+   "cle": "menu|HP *|mt montreuil · croix-de-chavaux mobile express · mtr",
+   "decision": "page",
+   "cible": "E15.6-001-a-faire-question-du-comptable",
+   "raison": "carte de l'établissement de H. Perrin : son tableau de bord (état courant)"
+  },
+  {
+   "cle": "menu|HP *|tableau de bord",
+   "decision": "page",
+   "cible": "E15.6-001-a-faire-question-du-comptable",
+   "raison": "« Tableau de bord » de H. Perrin avec la ligne « Comptable » (état courant)"
+  },
+  {
+   "cle": "menu|HP *|factures d’achat",
+   "decision": "page",
+   "cible": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "raison": "« Factures d'achat » de H. Perrin avec la puce « Question du comptable » (état courant)"
+  },
+  {
+   "cle": "menu|LF *|documents",
+   "decision": "a_dessiner",
+   "ecran": "Documents de Mon cabinet vus par l'administrateur L. Fontaine (lecture)",
+   "raison": "règle 7 : « Documents » n'est dessiné que pour J. Morel (propriétaire) ; l'écran de l'administrateur n'est dessiné nulle part"
+  },
+  {
+   "cle": "menu|LF *|le dossier vu par le cabinet",
+   "decision": "a_dessiner",
+   "ecran": "Le dossier vu par le cabinet vu par L. Fontaine (administrateur)",
+   "raison": "règle 7 : le miroir n'est dessiné que pour R. Lambert et J. Morel ; celui de L. Fontaine n'est dessiné nulle part"
+  },
+  {
+   "cle": "menu|LF *|tableau de bord",
+   "decision": "page",
+   "cible": "E15.7-075-administrateur",
+   "raison": "« Tableau de bord » de L. Fontaine : le bloc « Mon cabinet » de l'administrateur (état courant)"
+  },
+  {
+   "cle": "menu|LF *|mo mobile express siren",
+   "decision": "page",
+   "cible": "E15.7-075-administrateur",
+   "raison": "carte de la société de L. Fontaine : son tableau de bord avec le bloc « Mon cabinet » (état courant)"
+  },
+  {
+   "cle": "menu|RL *|at atelier morel siren",
+   "decision": "hors",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur",
+   "raison": "carte de la société d'un administrateur : tableau de bord dessiné en partie 11"
+  },
+  {
+   "cle": "menu|RL *|tableau de bord",
+   "decision": "hors",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur",
+   "raison": "tableau de bord d'un administrateur : dessiné en partie 11"
+  },
+  {
+   "cle": "menu|RL *|documents",
+   "decision": "a_dessiner",
+   "ecran": "Documents de Mon cabinet vus par R. Lambert (administrateur)",
+   "raison": "règle 7 : écran dessiné seulement pour J. Morel (propriétaire)"
+  },
+  {
+   "cle": "menu|RL *|messages",
+   "decision": "a_dessiner",
+   "ecran": "Messages de Mon cabinet vus par R. Lambert (administrateur)",
+   "raison": "règle 7 : écran dessiné seulement pour L. Fontaine (autre administrateur)"
+  },
+  {
+   "cle": "menu|RL *|vue d’ensemble",
+   "decision": "a_dessiner",
+   "ecran": "Vue d'ensemble de Mon cabinet vue par R. Lambert (administrateur)",
+   "raison": "règle 7 : écran dessiné seulement pour L. Fontaine (autre administrateur)"
+  },
+  {
+   "cle": "menu|JP *|justificatifs",
+   "decision": "hors",
+   "cible_hors": "16:N16.1-pieces-expert-comptable-declare",
+   "raison": "« Justificatifs » de l'expert-comptable déclaré : l'écran « Pièces » (partie 16)"
+  },
+  {
+   "cle": "menu|JP *|tr troc multimédia siren",
+   "decision": "hors",
+   "cible_hors": "14:N14.1-ventes-et-achats-suivi-des-pieces",
+   "raison": "carte de la société suivie par l'expert-comptable déclaré : son espace (partie 14)"
+  }
+ ],
+ "elements": [
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 30,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-sans-paie"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 31,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0512 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-consultation"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 32,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-sans-paie"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 33,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0633 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-sans-echange"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 35,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-sans-paie"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 36,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-sans-paie"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 37,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0702 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-proprietaire-en-lecture"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 38,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 39,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 40,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 41,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 42,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 43,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 44,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 45,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 46,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 47,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 48,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 49,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "charges à valider d'un dossier : l'onglet « Charges » (partie 14)",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 50,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "charges à valider d'un dossier : l'onglet « Charges » (partie 14)",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 51,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "charges à valider d'un dossier : l'onglet « Charges » (partie 14)",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 52,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "charges à valider d'un dossier : l'onglet « Charges » (partie 14)",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 53,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 54,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 55,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 56,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 57,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "crédit de TVA de départ à vérifier : l'écran de vérification (partie 14)",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier"
+  },
+  {
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 58,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "proposer le partage de la banque : « Banque · non partagée » (partie 16)",
+   "cible_hors": "16:R16.4-banque-non-partagee"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 35,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-du-dossier"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 36,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0512 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-consultation"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 37,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-du-dossier"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 38,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0633 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-sans-echange"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 39,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "dépôt de la DSN du dossier : l'onglet « Paie et DSN » (partie 18)",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 40,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "inviter un client sur PILIQI : la fenêtre d'invitation (partie 13)",
+   "cible_hors": "13:R13.3-inviter-sur-piliqi"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 41,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "crédit de TVA de départ à vérifier : l'écran de vérification (partie 14)",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 43,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-du-dossier"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 44,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-du-dossier"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 45,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0702 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-proprietaire-en-lecture"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 46,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 47,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 48,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 49,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 50,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 51,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 52,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 53,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 54,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 55,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 56,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 57,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "charges à valider d'un dossier : l'onglet « Charges » (partie 14)",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 58,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "charges à valider d'un dossier : l'onglet « Charges » (partie 14)",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 59,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "charges à valider d'un dossier : l'onglet « Charges » (partie 14)",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 60,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "charges à valider d'un dossier : l'onglet « Charges » (partie 14)",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 63,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "invitation à suivre : la liste des dossiers avec les invitations (partie 13)",
+   "cible_hors": "13:R13.3-dossiers-proprietaire"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 64,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "invitation à suivre : la liste des dossiers avec les invitations (partie 13)",
+   "cible_hors": "13:R13.3-dossiers-proprietaire"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 66,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 67,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 68,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 69,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 70,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "proposer le partage de la banque : « Banque · non partagée » (partie 16)",
+   "cible_hors": "16:R16.4-banque-non-partagee"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 71,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l'approbation des comptes : la fenêtre de l'onglet « Juridique » (partie 18)",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 72,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l'approbation des comptes : la fenêtre de l'onglet « Juridique » (partie 18)",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 73,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l'approbation des comptes : la fenêtre de l'onglet « Juridique » (partie 18)",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 74,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l'approbation des comptes : la fenêtre de l'onglet « Juridique » (partie 18)",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 75,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l'approbation des comptes : la fenêtre de l'onglet « Juridique » (partie 18)",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 76,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l'approbation des comptes : la fenêtre de l'onglet « Juridique » (partie 18)",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 78,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "inventaire de fin d'exercice : l'étape 3 de la clôture (partie 17)",
+   "cible_hors": "17:N17.1-cloture-etape-3-inventaire-et-extournes"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 79,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "lettres de mission à signer : la fenêtre de signature (partie 17)",
+   "cible_hors": "17:N17.6-lettre-de-mission-signer-pour-le-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 80,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "clôture définitive à faire : l'étape 6 de la clôture (partie 17)",
+   "cible_hors": "17:N17.1-cloture-etape-6-cloture-definitive"
+  },
+  {
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 81,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "vigilance à revoir : l'onglet « Conservation » du cabinet (partie 22)",
+   "cible_hors": "22:C21b.3-donnees-personnelles-du-cabinet-conservation"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 33,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-du-dossier"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 34,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-du-dossier"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 35,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "dépôt de la DSN du dossier : l'onglet « Paie et DSN » (partie 18)",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 36,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-du-dossier"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 37,
+   "libelle": "Ouvrir les échanges",
+   "decision": "page",
+   "raison": "ligne d'échange du dossier 0427 : l'onglet « Échanges » de ce dossier",
+   "cible": "R15.1-echanges-du-dossier"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 38,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "pièces à traiter d'un dossier : l'onglet « Pièces » (partie 16)",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 39,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "opérations bancaires à affecter : l'onglet « Banque » du dossier (partie 16)",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 40,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "préparer la TVA d'un dossier : l'onglet « TVA » (partie 17)",
+   "cible_hors": "17:R17.1-tva-a-preparer"
+  },
+  {
+   "page": "R15.2-a-faire-filtre-par-dossier",
+   "index": 41,
+   "libelle": "Ouvrir",
+   "decision": "hors",
+   "raison": "programmer l'approbation des comptes : la fenêtre de l'onglet « Juridique » (partie 18)",
+   "cible_hors": "18:R18.3-juridique-fenetre-programmer"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 34,
+   "libelle": "Nouvelle facture",
+   "decision": "hors",
+   "raison": "« Nouvelle facture » : l'écran de création (partie 7)",
+   "cible_hors": "07:F7.1-creer-facture-natures-et-mentions"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 35,
+   "libelle": "Nouveau devis",
+   "decision": "hors",
+   "raison": "« Nouveau devis » : l'écran de création (partie 7)",
+   "cible_hors": "07:F7.1-creer-devis-natures-et-mentions"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 36,
+   "libelle": "Facture d’achat",
+   "decision": "hors",
+   "raison": "« Facture d'achat » : l'écran de création (partie 4)",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 45,
+   "libelle": "Voir",
+   "decision": "hors",
+   "raison": "facture en retard : la liste des factures (partie 6)",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 46,
+   "libelle": "Voir",
+   "decision": "hors",
+   "raison": "brouillons de facture : la liste des factures (partie 6)",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 47,
+   "libelle": "Voir",
+   "decision": "hors",
+   "raison": "devis qui expire : la liste des devis (partie 7)",
+   "cible_hors": "07:E7.1-devis-colonne-envoi"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 48,
+   "libelle": "Voir",
+   "decision": "hors",
+   "raison": "devis accepté à transformer : la liste des devis (partie 7)",
+   "cible_hors": "07:E7.1-devis-colonne-envoi"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 49,
+   "libelle": "Voir",
+   "decision": "hors",
+   "raison": "facture d'achat à valider : la liste des factures d'achat (partie 5)",
+   "cible_hors": "05:E5.4-liste-achats"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 51,
+   "libelle": "Voir",
+   "decision": "hors",
+   "raison": "pièce du fournisseur manquante : la liste des factures d'achat (partie 5)",
+   "cible_hors": "05:E5.4-liste-achats"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 52,
+   "libelle": "Voir",
+   "decision": "hors",
+   "raison": "produit en stock bas : stock à surveiller (partie 5)",
+   "cible_hors": "05:E5.11-tableau-de-bord-stock-a-surveiller"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 56,
+   "libelle": "TK-MTR-2027-008192",
+   "decision": "hors",
+   "raison": "fiche du ticket (partie 6)",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 57,
+   "libelle": "TK-MTR-2027-008191",
+   "decision": "hors",
+   "raison": "fiche du ticket (partie 6)",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 58,
+   "libelle": "TK-MTR-2027-008190",
+   "decision": "hors",
+   "raison": "fiche du ticket (partie 6)",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 59,
+   "libelle": "TK-MTR-2027-008189",
+   "decision": "hors",
+   "raison": "fiche du ticket (partie 6)",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 60,
+   "libelle": "TK-MTR-2027-008188",
+   "decision": "hors",
+   "raison": "fiche du ticket (partie 6)",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 61,
+   "libelle": "TK-MTR-2027-008187",
+   "decision": "hors",
+   "raison": "fiche du ticket (partie 6)",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 62,
+   "libelle": "FAC-MTR-2027-000391",
+   "decision": "hors",
+   "raison": "fiche de la facture à encaisser (partie 6)",
+   "cible_hors": "06:E6.3-encaisser-titres-restaurant-et-date"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 63,
+   "libelle": "Voir les factures à encaisser",
+   "decision": "hors",
+   "raison": "factures à encaisser : la liste des factures (partie 6)",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 64,
+   "libelle": "Produits en stock bas",
+   "decision": "hors",
+   "raison": "stock à surveiller (partie 5)",
+   "cible_hors": "05:E5.11-tableau-de-bord-stock-a-surveiller"
+  },
+  {
+   "page": "E15.6-001-a-faire-question-du-comptable",
+   "index": 65,
+   "libelle": "Carte microSD 128 Go",
+   "decision": "hors",
+   "raison": "fiche du produit en stock bas (partie 5)",
+   "cible_hors": "05:E5.2-fiche-produit-sans-valeur"
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 33,
+   "libelle": "Nouvelle facture d’achat N",
+   "decision": "hors",
+   "raison": "« Nouvelle facture d'achat » : l'écran de création (partie 4)",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur"
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 45,
+   "libelle": "Voir le brouillon",
+   "decision": "hors",
+   "raison": "brouillon d'une facture d'achat (partie 4)",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur-archive"
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 46,
+   "libelle": "Voir ACH-MTR-2027-000089",
+   "decision": "page",
+   "raison": "fiche d'une facture d'achat validée : la fiche dessinée pour ACH-MTR-2027-000088 (même compte, autre facture)",
+   "cible": "N15.5-fiche-de-la-piece",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 47,
+   "libelle": "Voir ACH-MTR-2027-000088",
+   "decision": "page",
+   "raison": "fiche d'une facture d'achat validée : la fiche dessinée pour ACH-MTR-2027-000088 (même compte, autre facture)",
+   "cible": "N15.5-fiche-de-la-piece",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "decision": "page",
+   "raison": "fiche d'une facture d'achat validée : la fiche dessinée pour ACH-MTR-2027-000088 (même compte, autre facture)",
+   "cible": "N15.5-fiche-de-la-piece",
+   "au_plus_proche": true
+  },
+  {
+   "page": "E15.6-018-factures-d-achat-puce-du-comptable",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "decision": "page",
+   "raison": "fiche d'une facture d'achat validée : la fiche dessinée pour ACH-MTR-2027-000088 (même compte, autre facture)",
+   "cible": "N15.5-fiche-de-la-piece",
+   "au_plus_proche": true
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-annuler-une-demande",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 23,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 24,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 25,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 26,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 27,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 28,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 29,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 30,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 31,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 32,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-consultation",
+   "index": 33,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-dossier-non-relie",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-du-dossier",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 19,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 20,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 21,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 22,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 23,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 24,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 25,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 26,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 27,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 28,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 29,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 30,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-gestionnaire-de-paie",
+   "index": 31,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-lien-termine",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-lien-termine",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-lien-termine",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 26,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 27,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 28,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 29,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 30,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 31,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 32,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 33,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 34,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 35,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 36,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-membre-retire",
+   "index": 37,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 40,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-echange",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-echange",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-echange",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 26,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 27,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 28,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 29,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 30,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 31,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 32,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 33,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 34,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 35,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 36,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-echanges-sans-paie",
+   "index": 37,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-nouveau-fil",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-passer-en-paie",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "R15.1-redemander",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 54,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 55,
+   "libelle": "Pièces 8",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 56,
+   "libelle": "Charges 5",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 57,
+   "libelle": "Banque 10",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 58,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 59,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 60,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 61,
+   "libelle": "Contrôles 2",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 62,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.6-098-poser-une-question",
+   "index": 63,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 46,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 47,
+   "libelle": "Pièces 8",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 48,
+   "libelle": "Charges 5",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 49,
+   "libelle": "Banque 10",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 50,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 51,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 52,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 53,
+   "libelle": "Contrôles 2",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 54,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-administrateur",
+   "index": 55,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 54,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 55,
+   "libelle": "Pièces 8",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 56,
+   "libelle": "Charges 5",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 57,
+   "libelle": "Banque 10",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 58,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 59,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 60,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 61,
+   "libelle": "Contrôles 2",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 62,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 63,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 29,
+   "libelle": "Synthèse",
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 30,
+   "libelle": "Fiche",
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 31,
+   "libelle": "Pièces",
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 32,
+   "libelle": "Ventes et achats",
+   "decision": "hors",
+   "cible_hors": "14:R14.1-suivi-des-pieces",
+   "raison": "onglet « Ventes et achats » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 33,
+   "libelle": "Charges",
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "onglet « Charges » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 34,
+   "libelle": "Banque",
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 35,
+   "libelle": "Écritures",
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "onglet « Écritures » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 36,
+   "libelle": "Comptes",
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "onglet « Comptes » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 37,
+   "libelle": "TVA",
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "onglet « TVA » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 38,
+   "libelle": "Contrôles",
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "onglet « Contrôles » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "decision": "hors",
+   "cible_hors": "18:R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "onglet « Paie et DSN » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 40,
+   "libelle": "Juridique",
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 41,
+   "libelle": "Conseil et IS",
+   "decision": "hors",
+   "cible_hors": "18:R18.1-conseil-et-is-estimation-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  },
+  {
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 42,
+   "libelle": "Mission",
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-chef-de-mission",
+   "raison": "onglet « Mission » du dossier : l'écran de cet onglet, dessiné dans une autre partie"
+  }
+ ]
+}

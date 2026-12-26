@@ -1,0 +1,73 @@
+La société
+Annotation de maquette · ne se code pas
+Ajout · E3.3 · Dans un établissement de Saint-Martin seulement : le numéro d'identification TGCA de la société.
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+Note · l'établissement de Saint-Martin de cette image est fictif : le bandeau reprend la page de la maquette, avec son nom changé.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Marigot · Rue de la République
+MT Marigot · Rue de la République MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+La société
+Identité et réglages fiscaux
+En lecture seule : seul le propriétaire de la société les change.
+Dénomination
+MOBILE EXPRESS
+SIREN
+005 569 900
+Forme juridique
+SAS
+Type d'activité
+Vente au détail et réparation de téléphones
+Immatriculation
+RCS Paris
+N° de TVA
+FR07005569900
+Siège
+112 rue Oberkampf, 75011 Paris
+Régime de TVA
+Réel normal, déclaration mensuelle (CA3)
+Depuis le 01/01/2027
+Mois de fin d'exercice
+Décembre
+Option pour les débits
+Option depuis le 01/07/2027 : la mention « Option pour le paiement de la taxe d'après les débits » s'imprime sur vos factures
+Numéro d'identification TGCA
+97 000 0123 456
+Type de société
+Entreprise
+Code d'activité de l'établissement
+95.10Y · Réparation et entretien d'ordinateurs et d'équipements de communication
+Activités cochées
+Revente d'articles · Objets d'occasion

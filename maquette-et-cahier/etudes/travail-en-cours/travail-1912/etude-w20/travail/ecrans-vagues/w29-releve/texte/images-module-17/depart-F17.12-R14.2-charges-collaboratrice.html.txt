@@ -1,0 +1,140 @@
+Charges · collaboratrice comptable
+Annotation de maquette · ne se code pas
+Modernisé · Charges de Lebrun Mobile (écran 146) vues par Inès B., collaboratrice comptable : elle valide, renvoie et corrige.
+Changé · le bandeau « Écran proposé par le cabinet » n'est plus montré (F14.1) ; l'écran passe au style de l'espace du cabinet : tuiles en rang, filtres en pastilles, tableau type par mois en cases colorées, liste du mois en fiches au téléphone.
+Retiré · « Types de charge », « Ajouter un type » et « Supprimer un type » : règle charges-et-tva.md, ligne 29, ces réglages sont ceux de la société, le comptable ne les touche pas (F14.9).
+Changé · « La TVA du mois, telle que votre tableau de bord la compte » devient « La TVA du mois, telle que la société la compte » : ce n'est pas le tableau de bord du cabinet (F14.10).
+Changé · les gestes de l'ancienne image gardés en boutons : « Pièce », « Modifier », « Renvoyer » (avec un mot pour le client), « Supprimer » avant la validation et « Valider » sur une charge à valider, « Pièce » et « Corriger » sur une charge validée ; filtres d'année, de vue et d'établissement conservés.
+F14.1 · bandeau « Écran proposé » retiré.
+F14.9 · types de charge retirés du comptable.
+F14.10 · la TVA du mois se dit « telle que la société la compte ».
+D2 · les gestes sont relus au clic avec le rôle du dossier.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 08/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaboratrice comptable marque les pièces, valide les charges
+Charges validées en 2027 51 699,40 € 116 charges validées, hors taxes
+TVA récupérée 9 500,43 € sur les charges validées
+À valider 2 déposées, à valider par le cabinet
+Renvoyées à la société 0 aucune
+Année 2027 Toute la société et tous les établissements
+Toutes les charges À valider 2 Renvoyées au client 0
+Télécharger Ajouter une charge
+Ce qui est déjà saisi
+i
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend, vide quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée. Un clic ouvre ses charges.
+Janv J Févr F Mars M Avr A Mai M Juin J Juil J Août A Sept S Oct O Nov N Déc D
+Loyer ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ·
+Électricité ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ·
+Téléphone et internet ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ·
+Assurances ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ·
+Honoraires ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ·
+Fournitures ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · ·
+Frais bancaires ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · ·
+Publicité ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · ·
+Transport de marchandises ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ! ·
+Abonnements et logiciels ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ·
+Autres ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ! ·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+État Type et date Fournisseur et n° TTC TVA déductible Gestes
+Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI du Commerce N° SCI-LOY-11-2027 Plateforme agréée
+2 760,00 €
+460,00 €
+Pièce Corriger
+Validée Validée par le cabinet
+Électricité Pièce du 05/11/2027
+Énergie Locale N° EL-2027-130522 Plateforme agréée
+288,00 €
+48,00 €
+Pièce Corriger
+Validée Validée par le cabinet
+Téléphone et internet Pièce du 20/11/2027
+Télécom Pro N° TP-11-2027-LM Plateforme agréée
+102,00 €
+17,00 €
+Pièce Corriger
+Validée Validée par le cabinet
+Assurances Pièce du 01/11/2027
+Assurance Commerce Plus N° ACP-2027-11 Plateforme agréée
+165,00 €
+0,00 €
+Pièce Corriger
+Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° CE-2027-11-0633 Plateforme agréée
+936,00 €
+156,00 €
+Pièce Corriger
+À valider
+Transport de marchandises Pièce du 14/11/2027
+Fret Express (transitaire) N° FE-27-4410 Plateforme agréée
+222,00 €
+37,00 €
+Pièce Modifier Renvoyer Supprimer Valider
+Validée Validée par le cabinet
+Abonnements et logiciels Pièce du 01/11/2027
+Caisse Pro Solutions N° CPS-2711 Plateforme agréée
+154,80 €
+25,80 €
+Pièce Corriger
+À valider
+Autres Pièce du 30/11/2027
+Place de marché en ligne (Irlande) N° PDM-COM-11-2027 · établi hors de France Saisie du client
+311,04 €
+62,21 €
+Pièce Modifier Renvoyer Supprimer Valider
+Total du mois TTC 4 938,84 € TVA déductible 806,01 €
+La TVA du mois, telle que la société la compte
+i
+Ce sont les chiffres de la société : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+TVA collectée 14 312,00 € ventes du mois
+TVA déductible 9 025,00 € achats et charges validées
+TVA du mois 5 287,00 € réelle, avec les charges validées
+TVA estimée 4 916,00 € avec les 2 charges à valider
+TVA du mois après le report du crédit : 0,00 €.

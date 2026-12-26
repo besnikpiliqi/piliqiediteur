@@ -1,0 +1,2354 @@
+[
+{
+"partie": "03",
+"page": "R3.5-menu-du-cabinet-version-des-regles",
+"i": 36,
+"i_avant": 36,
+"cle": [
+"contenu",
+"Ouvrir l’administration de la société",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"26:N25.2-administration-societe-cabinet-vue-proprietaire"
+],
+"w_avant": "W24-fond",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "03",
+"page": "R3.5-menu-du-cabinet-version-des-regles",
+"i": 88,
+"i_avant": 88,
+"cle": [
+"contenu",
+"Ouvrir",
+34
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"26:N26.1-revue-annuelle-vigilance-dossier-cabinet"
+],
+"w_avant": "W24-fond",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "03",
+"page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+"i": 87,
+"i_avant": 87,
+"cle": [
+"contenu",
+"Ouvrir",
+34
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"26:N26.1-revue-annuelle-vigilance-dossier-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "03",
+"page": "F3.15-a-traiter-echeance-vers-le",
+"i": 86,
+"i_avant": 86,
+"cle": [
+"contenu",
+"Ouvrir",
+34
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"26:N26.1-revue-annuelle-vigilance-dossier-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "10",
+"page": "N10.9-fenetre-changer-le-nom-apres",
+"i": 6,
+"i_avant": 6,
+"cle": [
+"menu",
+"Mes notes de frais",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N10.4-mes-notes-de-frais",
+null
+],
+"w_avant": "W25e",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "11",
+"page": "N11.4-grand-livre",
+"i": 27,
+"i_avant": 27,
+"cle": [
+"contenu",
+"CSV",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N11.4-grand-livre-telecharger",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "11",
+"page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+"i": 4,
+"i_avant": 4,
+"cle": [
+"menu",
+"MO MOBILE EXPRESS SIREN 005 569 900",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N11.1-accueil-societe-vu-expert-comptable-declare-c-ma",
+null
+],
+"w_avant": "W25d",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "11",
+"page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable-apres",
+"i": 4,
+"i_avant": 4,
+"cle": [
+"menu",
+"MO MOBILE EXPRESS SIREN 005 569 900",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N11.1-accueil-societe-vu-expert-comptable-declare-c-ma",
+null
+],
+"w_avant": "W25d",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "13",
+"page": "R13.1-accueil-proprietaire",
+"i": 82,
+"i_avant": 82,
+"cle": [
+"contenu",
+"Ouvrir",
+34
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"18:N18.2-revue-annuelle-vigilance-dossier"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "13",
+"page": "N13.4-comptabilite-tenue-dans-piliqi",
+"i": 67,
+"i_avant": 65,
+"cle": [
+"contenu",
+"Figer novembre",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"16:N16.5-fenetre-figer-novembre-dossier-cote-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "13",
+"page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+"i": 46,
+"i_avant": 44,
+"cle": [
+"contenu",
+"Affecter",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"16:N16.4-fenetre-affecter-operation-cote-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "13",
+"page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+"i": 49,
+"i_avant": 47,
+"cle": [
+"contenu",
+"Affecter",
+1
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"16:N16.4-fenetre-affecter-operation-cote-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "13",
+"page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+"i": 51,
+"i_avant": 49,
+"cle": [
+"contenu",
+"Affecter",
+2
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"16:N16.4-fenetre-affecter-operation-cote-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "13",
+"page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+"i": 53,
+"i_avant": 51,
+"cle": [
+"contenu",
+"Affecter",
+3
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"16:N16.4-fenetre-affecter-operation-cote-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "13",
+"page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+"i": 55,
+"i_avant": 53,
+"cle": [
+"contenu",
+"Affecter",
+4
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"16:N16.4-fenetre-affecter-operation-cote-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 52,
+"i_avant": 50,
+"cle": [
+"contenu",
+"Z-LYO-2027-000250",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 53,
+"i_avant": 51,
+"cle": [
+"contenu",
+"Z-FDF-2027-000237",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 54,
+"i_avant": 52,
+"cle": [
+"contenu",
+"Z-LYO-2027-000251",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 55,
+"i_avant": 53,
+"cle": [
+"contenu",
+"Z-FDF-2027-000238",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 56,
+"i_avant": 54,
+"cle": [
+"contenu",
+"FAC-LYO-2027-000391",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-facture",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 57,
+"i_avant": 55,
+"cle": [
+"contenu",
+"Z-LYO-2027-000252",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 58,
+"i_avant": 56,
+"cle": [
+"contenu",
+"Z-FDF-2027-000239",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 59,
+"i_avant": 57,
+"cle": [
+"contenu",
+"Z-LYO-2027-000253",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 60,
+"i_avant": 58,
+"cle": [
+"contenu",
+"Z-FDF-2027-000240",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-societe-suspendue",
+"i": 61,
+"i_avant": 59,
+"cle": [
+"contenu",
+"Z-LYO-2027-000254",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-ventes-au-comptoir",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-suivi-des-pieces",
+"i": 54,
+"i_avant": 52,
+"cle": [
+"contenu",
+"Tout sélectionner",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"affichage",
+null,
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-apres",
+"i": 58,
+"i_avant": 56,
+"cle": [
+"contenu",
+"TK-NTE-2027-008041",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-encaissements-carte-troc-nantes",
+null
+],
+"w_avant": "W23d",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-apres",
+"i": 61,
+"i_avant": 59,
+"cle": [
+"contenu",
+"F-2027-1011",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-facture-d-achat-piece-manquante",
+null
+],
+"w_avant": "W23d",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-apres",
+"i": 63,
+"i_avant": 61,
+"cle": [
+"contenu",
+"DV-NTE-2027-0031",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-reglement-du-deposant",
+null
+],
+"w_avant": "W23d",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-apres",
+"i": 66,
+"i_avant": 64,
+"cle": [
+"contenu",
+"RB-NTE-2027-0415",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-piece-et-questions",
+null
+],
+"w_avant": "W23d",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-apres",
+"i": 69,
+"i_avant": 67,
+"cle": [
+"contenu",
+"F-2027-0988",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-piece-en-question",
+null
+],
+"w_avant": "W23d",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-apres",
+"i": 71,
+"i_avant": 69,
+"cle": [
+"contenu",
+"RB-NTE-2027-0412",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"page",
+"R14.1-fenetre-rachat",
+null
+],
+"w_avant": "W23d",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.2-fenetre-ajouter-une-charge-assistante-apres",
+"i": 186,
+"i_avant": 185,
+"cle": [
+"contenu",
+"Modifier",
+1
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"17:N17.12-modification-charge-formulaire-edition"
+],
+"w_avant": "W25a",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "14",
+"page": "R14.2-fenetre-ajouter-une-charge-sans-signataire-apres",
+"i": 192,
+"i_avant": 190,
+"cle": [
+"contenu",
+"Modifier",
+1
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"17:N17.12-modification-charge-formulaire-edition"
+],
+"w_avant": "W25a",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "16",
+"page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+"i": 37,
+"i_avant": 35,
+"cle": [
+"contenu",
+"Conseil et IS",
+0
+],
+"avant": [
+"affichage",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"18:R18.1-onglets-sans-mission-conseil-0702-ines-b"
+],
+"w_avant": "W20f",
+"w_apres": "corrigees",
+"fenetre": false
+},
+{
+"partie": "16",
+"page": "Q16.1-tenue-hors-de-piliqi-d-un-client-lie",
+"i": 41,
+"i_avant": 41,
+"cle": [
+"contenu",
+"Exporter les écritures de gestion",
+0
+],
+"avant": [
+"page",
+"N16.11-fenetre-ecriture-depuis-un-modele-apres",
+null
+],
+"apres": [
+"affichage",
+null,
+null
+],
+"w_avant": "reparation",
+"w_apres": "telechargements",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "R17.1-tva-sans-signataire",
+"i": 38,
+"i_avant": 36,
+"cle": [
+"contenu",
+"Conseil et IS",
+0
+],
+"avant": [
+"page",
+"N17.2-liasse-preparee",
+null
+],
+"apres": [
+"hors",
+null,
+"18:R18.1-onglets-lettre-de-mission-sans-conseil"
+],
+"w_avant": null,
+"w_apres": "corrigees",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+"i": 25,
+"i_avant": 25,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.2-page-dossiers-vue-pr-paul-r"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+"i": 25,
+"i_avant": 25,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.2-page-dossiers-vue-pr-paul-r"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-feuille-maitresse-d-un-cycle-prete",
+"i": 24,
+"i_avant": 24,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:R13.3-dossiers-membre"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-feuille-maitresse-d-un-cycle-refus-role",
+"i": 18,
+"i_avant": 18,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.2-page-dossiers-vue-sv-sarah-v"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+"i": 25,
+"i_avant": 25,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.2-page-dossiers-vue-pr-paul-r"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+"i": 25,
+"i_avant": 25,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.2-page-dossiers-vue-pr-paul-r"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+"i": 25,
+"i_avant": 25,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.2-page-dossiers-vue-pr-paul-r"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-fenetre-justifier-une-ligne-apres",
+"i": 25,
+"i_avant": 25,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.2-page-dossiers-vue-pr-paul-r"
+],
+"w_avant": "W22",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-fenetre-justifier-une-ligne-apres",
+"i": 48,
+"i_avant": 46,
+"cle": [
+"contenu",
+"Expliquer",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"affichage",
+null,
+null
+],
+"w_avant": "W22",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "F17.4-E14.2-tva-credit-a-verifier",
+"i": 19,
+"i_avant": 19,
+"cle": [
+"contenu",
+"Corriger",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "F17.12-N13.4-comptabilite-sans-signataire",
+"i": 38,
+"i_avant": 36,
+"cle": [
+"contenu",
+"Conseil et IS",
+0
+],
+"avant": [
+"page",
+"N17.2-liasse-preparee",
+null
+],
+"apres": [
+"hors",
+null,
+"18:R18.1-onglets-lettre-de-mission-sans-conseil"
+],
+"w_avant": null,
+"w_apres": "corrigees",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "F17.12-E14.1-charges-expert-comptable",
+"i": 168,
+"i_avant": 168,
+"cle": [
+"contenu",
+"Corriger",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.12-correction-charge-validee-formulaire-charge-edit",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "F17.12-E14.1-charges-expert-comptable",
+"i": 169,
+"i_avant": 169,
+"cle": [
+"contenu",
+"Corriger",
+1
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.12-correction-charge-validee-formulaire-charge-edit",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "F17.12-R14.2-charges-collaboratrice",
+"i": 194,
+"i_avant": 192,
+"cle": [
+"contenu",
+"Valider",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.12-charge-validee-collaboratrice",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "F17.12-F16.16-comptabilite-sans-signataire",
+"i": 36,
+"i_avant": 34,
+"cle": [
+"contenu",
+"Conseil et IS",
+0
+],
+"avant": [
+"page",
+"N17.2-liasse-preparee",
+null
+],
+"apres": [
+"hors",
+null,
+"18:R18.1-onglets-lettre-de-mission-sans-conseil"
+],
+"w_avant": null,
+"w_apres": "corrigees",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.1-cloture-sans-signataire",
+"i": 38,
+"i_avant": 36,
+"cle": [
+"contenu",
+"Conseil et IS",
+0
+],
+"avant": [
+"page",
+"N17.2-liasse-preparee",
+null
+],
+"apres": [
+"hors",
+null,
+"18:R18.1-onglets-lettre-de-mission-sans-conseil"
+],
+"w_avant": null,
+"w_apres": "corrigees",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 26,
+"i_avant": 26,
+"cle": [
+"contenu",
+"Corriger",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 27,
+"i_avant": 27,
+"cle": [
+"contenu",
+"Retirer",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 29,
+"i_avant": 29,
+"cle": [
+"contenu",
+"Retirer",
+1
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 30,
+"i_avant": 30,
+"cle": [
+"contenu",
+"Corriger",
+2
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 32,
+"i_avant": 32,
+"cle": [
+"contenu",
+"Corriger",
+3
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 33,
+"i_avant": 33,
+"cle": [
+"contenu",
+"Retirer",
+3
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 34,
+"i_avant": 34,
+"cle": [
+"contenu",
+"Corriger",
+4
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 35,
+"i_avant": 35,
+"cle": [
+"contenu",
+"Retirer",
+4
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 36,
+"i_avant": 36,
+"cle": [
+"contenu",
+"Corriger",
+5
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-saisie-et-semaine",
+"i": 37,
+"i_avant": 37,
+"cle": [
+"contenu",
+"Retirer",
+5
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-corrigee-retiree-facturee",
+"i": 26,
+"i_avant": 26,
+"cle": [
+"contenu",
+"Corriger",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-corrigee-retiree-facturee",
+"i": 27,
+"i_avant": 27,
+"cle": [
+"contenu",
+"Retirer",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-corrigee-retiree-facturee",
+"i": 28,
+"i_avant": 28,
+"cle": [
+"contenu",
+"Corriger",
+1
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-corrigee-retiree-facturee",
+"i": 29,
+"i_avant": 29,
+"cle": [
+"contenu",
+"Retirer",
+1
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-corrigee-retiree-facturee",
+"i": 30,
+"i_avant": 30,
+"cle": [
+"contenu",
+"Corriger",
+2
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-corrigee-retiree-facturee",
+"i": 31,
+"i_avant": 31,
+"cle": [
+"contenu",
+"Retirer",
+2
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-corrigee-retiree-facturee",
+"i": 32,
+"i_avant": 32,
+"cle": [
+"contenu",
+"Corriger",
+3
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-correction-saisie-temps-ligne-semaine-edition",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.4-mon-temps-corrigee-retiree-facturee",
+"i": 33,
+"i_avant": 33,
+"cle": [
+"contenu",
+"Retirer",
+3
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.4-retrait-saisie-temps-confirmation",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+"i": 21,
+"i_avant": 21,
+"cle": [
+"fenetre",
+"Enregistrer le dépôt",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-fenetre-viser-la-feuille-apres",
+"i": 24,
+"i_avant": 24,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:R13.3-dossiers-membre"
+],
+"w_avant": "W22",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "17",
+"page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+"i": 25,
+"i_avant": 25,
+"cle": [
+"contenu",
+"Dossiers",
+0
+],
+"avant": [
+"a_dessiner",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.2-page-dossiers-vue-pr-paul-r"
+],
+"w_avant": "W22",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "18",
+"page": "R18.1-onglets-lettre-de-mission-sans-paie",
+"i": 46,
+"i_avant": 46,
+"cle": [
+"contenu",
+"Juridique",
+0
+],
+"avant": [
+"page",
+"R18.1-onglets-lettre-de-mission-sans-juridique",
+null
+],
+"apres": [
+"page",
+"R18.1-onglets-sans-mission-juridique-0633-claire-d",
+null
+],
+"w_avant": null,
+"w_apres": "corrigees",
+"fenetre": false
+},
+{
+"partie": "18",
+"page": "R18.1-onglets-lien-termine",
+"i": 38,
+"i_avant": 38,
+"cle": [
+"contenu",
+"Paie et DSN",
+0
+],
+"avant": [
+"page",
+"R18.1-onglets-partage-ferme-paie",
+null
+],
+"apres": [
+"page",
+"R18.1-onglets-lien-termine-paie-0731-claire-d",
+null
+],
+"w_avant": null,
+"w_apres": "corrigees",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "E19.5-a-faire",
+"i": 51,
+"i_avant": 51,
+"cle": [
+"contenu",
+"Voir",
+6
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N19.2-fiche-comptage-brouillon",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "E19.5-a-faire",
+"i": 52,
+"i_avant": 52,
+"cle": [
+"contenu",
+"Voir",
+7
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N19.4-casse-motif-vide",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "E19.5-a-faire",
+"i": 53,
+"i_avant": 53,
+"cle": [
+"contenu",
+"Voir",
+8
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N19.4-don-valide-attestation-attendue",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "E19.5-a-faire-comptable-don",
+"i": 31,
+"i_avant": 31,
+"cle": [
+"contenu",
+"Indiquer",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"07:E7.9-identite-de-la-societe-mediateur"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "E19.5-a-faire-comptable-don",
+"i": 32,
+"i_avant": 32,
+"cle": [
+"contenu",
+"Voir",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"07:N7.5-preuves-et-visas-a-suivre"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "E19.5-a-faire-comptable-don",
+"i": 33,
+"i_avant": 33,
+"cle": [
+"contenu",
+"Voir",
+1
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N19.4-don-valide-attestation-attendue",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "E19.5-a-faire-comptable-don",
+"i": 34,
+"i_avant": 34,
+"cle": [
+"contenu",
+"Voir",
+2
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"07:N7.9-ventes-dans-l-union"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "N19.11-produits-groupes-par-modele-vide",
+"i": 35,
+"i_avant": 35,
+"cle": [
+"contenu",
+"Exporter (CSV ou Excel)",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"affichage",
+null,
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "19",
+"page": "N19.12-fiche-modele-vide",
+"i": 34,
+"i_avant": 34,
+"cle": [
+"contenu",
+"Annuler",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N19.11-produits-groupes-par-modele",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "2",
+"page": "X1-inscription-close",
+"i": 1,
+"i_avant": 1,
+"cle": [
+"contenu",
+"Télécharger mes données",
+0
+],
+"avant": [
+"hors",
+null,
+"2b:P16-profil-telecharger-mes-donnees"
+],
+"apres": [
+"page",
+"X1-inscription-close-telecharger-mes-donnees",
+null
+],
+"w_avant": "W25-agents",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "2",
+"page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+"i": 22,
+"i_avant": 22,
+"cle": [
+"contenu",
+"Changer le mot de passe",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N2-fenetre-changer-mot-passe-expert-comptable-decla",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "2",
+"page": "N2-fenetre-changer-mot-passe-expert-comptable-decla-apres",
+"i": 23,
+"i_avant": 23,
+"cle": [
+"contenu",
+"Mettre en service",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"page",
+"N2-fenetre-mettre-service-double-authentification-e",
+null
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "25",
+"page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+"i": 72,
+"i_avant": 72,
+"cle": [
+"contenu",
+"Voir la fiche",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.1-fiche-d-un-membre"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "25",
+"page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+"i": 84,
+"i_avant": 84,
+"cle": [
+"contenu",
+"Noter la date",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"13:N13.1-fenetre-noter-date-fin-relation-avec-client-dont"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "25",
+"page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+"i": 88,
+"i_avant": 88,
+"cle": [
+"contenu",
+"Ouvrir",
+34
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"26:N26.1-revue-annuelle-vigilance-dossier-cabinet"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "26",
+"page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+"i": 26,
+"i_avant": 26,
+"cle": [
+"contenu",
+"Nouveau devis",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"07:F7.1-creer-devis-natures-et-mentions"
+],
+"w_avant": "W20c",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "26",
+"page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+"i": 29,
+"i_avant": 29,
+"cle": [
+"contenu",
+"Les caisses",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"06:N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop"
+],
+"w_avant": "W20c",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "26",
+"page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+"i": 35,
+"i_avant": 35,
+"cle": [
+"contenu",
+"Voir",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"06:E6.2-factures-nature-et-recherche"
+],
+"w_avant": "W20c",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "26",
+"page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+"i": 36,
+"i_avant": 36,
+"cle": [
+"contenu",
+"Voir",
+1
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"06:E6.2-factures-nature-et-recherche"
+],
+"w_avant": "W20c",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "26",
+"page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+"i": 37,
+"i_avant": 37,
+"cle": [
+"contenu",
+"Voir",
+2
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"06:N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr"
+],
+"w_avant": "W20c",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "26",
+"page": "N26.2-maintenance-bandeau-connexion",
+"i": 3,
+"i_avant": 3,
+"cle": [
+"contenu",
+"Se connecter",
+0
+],
+"avant": [
+"hors",
+null,
+null
+],
+"apres": [
+"hors",
+null,
+"2b:C1-connexion-v2"
+],
+"w_avant": "reparation",
+"w_apres": "W25-agents",
+"fenetre": false
+},
+{
+"partie": "26b",
+"page": "F26.22-R15.1-echanges-lien-termine",
+"i": 39,
+"i_avant": 39,
+"cle": [
+"contenu",
+"Paie et DSN",
+0
+],
+"avant": [
+"hors",
+null,
+"18:R18.1-onglets-lien-termine"
+],
+"apres": [
+"hors",
+null,
+"18:R18.1-onglets-lien-termine-paie-0731-claire-d"
+],
+"w_avant": null,
+"w_apres": "corrigees",
+"fenetre": false
+}
+]

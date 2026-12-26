@@ -1,0 +1,186 @@
+Ventes et achats · journal des achats
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · colonnes de l'écran d'origine ajoutées (« N° du fournisseur » et « Pièce jointe »), en plus de celles de l'écran modernisé (cabinet-hors-des-etablissements.md l. 23).
+Corrigé le 21/12/2026 · disposition de l'écran d'origine reprise, avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (cabinet-hors-des-etablissements.md l. 23).
+Modernisé · Journal « Achats » de novembre 2027 de Troc Multimédia (écran 173), vu par la collaboratrice comptable.
+Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d'achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l'onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).
+Changé · le bandeau « Écran proposé par le cahier des charges » n'est plus montré, le mot de l'ancienne image pour les établissements est remplacé par « établissements » (F3.4) ; l'écran passe au style de l'espace du cabinet : en-tête du dossier, trois vues en boutons, barre exercice, mois et établissement, journaux en onglets à puces de nombre, dans une seule carte avec leur tableau, qui devient des fiches au téléphone.
+Ajout · les rachats, les factures du dépôt-vente et les avoirs du fournisseur se lisent dans le même journal que les factures d'achat (code AC-NTE) ; le contrat de dépôt et le bon de rachat se lisent avec la pièce (cabinets.md).
+Ajout · pastille rouge « Bon de rachat manquant : rachat n° … » ou « Contrat de dépôt manquant : dépôt n° … » sur la ligne qui n'a pas son papier.
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+D1 · le contrat de dépôt et le bon de rachat se lisent avec la pièce, jamais le numéro de pièce d'identité.
+Note · une marge sur l'objet d'occasion n'a pas de TVA récupérable : la colonne TVA reste vide sur un rachat.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Barre des onglets du dossier 0655, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête du dossier 0655 : « 2 salariés CD PR IB Espace relié depuis le 01/02/2027 » → « 2 salariés CD PR IB SV Espace relié depuis le 01/02/2027 » (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Espace relié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 6
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Ventes 41
+Achats 8
+Encaissements 63
+Clôtures de caisse 26
+Achats · novembre 2027
+i
+Les factures d'achat, les rachats, les factures du dépôt-vente et les avoirs des fournisseurs.
+AC
+Préparer le ZIP du mois
+Exporter
+Date
+Pièce
+Journal
+Libellé
+Nom sur la pièce
+N° du fournisseur
+HT
+TVA
+TTC
+Pièce jointe
+02/11/2027
+RB-NTE-2027-0412
+Nantes · Talensac
+AC-NTE
+Rachat Smartphone reconditionnable · bon de rachat lu avec la pièce
+Léa Dupuy
+—
+210,00 €
+—
+210,00 €
+Jointe
+03/11/2027
+F-2027-0988
+Nantes · Talensac
+AC-NTE
+Facture d'achat Consoles et manettes
+Distrib. Électro Ouest
+DEO-2111-5524
+1 840,00 €
+368,00 €
+2 208,00 €
+Électronique
+04/11/2027
+RB-NTE-2027-0413
+Nantes · Talensac
+AC-NTE
+Rachat Console de salon · bon de rachat lu avec la pièce
+Marc Leroy
+—
+145,00 €
+—
+145,00 €
+Jointe
+05/11/2027
+RB-NTE-2027-0415
+Nantes · Talensac
+AC-NTE
+Rachat Bon de rachat manquant : rachat n° 0415
+Anaïs Bonnet
+—
+98,00 €
+—
+98,00 €
+Manquante
+08/11/2027
+DV-NTE-2027-0031
+Nantes · Talensac
+AC-NTE
+Facture du dépôt-vente Contrat de dépôt lu avec la pièce
+Étienne Gaillard
+—
+360,00 €
+—
+360,00 €
+Jointe
+09/11/2027
+DV-NTE-2027-0032
+Nantes · Talensac
+AC-NTE
+Facture du dépôt-vente Contrat de dépôt manquant : dépôt n° 32
+Chloé Morin
+—
+125,00 €
+—
+125,00 €
+Manquante
+10/11/2027
+AV-2027-0044
+Nantes · Talensac
+AC-NTE
+Avoir du fournisseur sur la facture F-2027-0988
+Distrib. Électro Ouest
+DEO-AV-2111-0147
+−120,00 €
+−24,00 €
+−144,00 €
+Jointe
+12/11/2027
+F-2027-1011
+Nantes · Talensac
+AC-NTE
+Facture d'achat Accessoires
+Câbles et Co
+CC-2111-0387
+420,00 €
+84,00 €
+504,00 €
+Manquante
+Total · 8 lignes
+3 078,00 €
+428,00 €
+3 506,00 €
+Le paiement d'un rachat et le règlement d'un déposant se lisent sous « Factures d'achat » du suivi des pièces.
+TVA déductible par taux 20 % base 2 140,00 € · TVA 428,00 €

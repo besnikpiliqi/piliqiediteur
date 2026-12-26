@@ -1,0 +1,981 @@
+{
+ "partie": "09",
+ "nombre_ecrans": 8,
+ "nombre_boutons": 98,
+ "ecrans": [
+  {
+   "ecran": "Accusé de réception d’une période d’e-reporting (fichier)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.6-e-reporting-detail-de-la-periode",
+     "index": 27,
+     "libelle": "Télécharger l’accusé",
+     "source": "regle",
+     "raison": "fichier reçu de la plateforme : aucun aperçu de fichier dessiné pour ce document"
+    }
+   ]
+  },
+  {
+   "ecran": "Une facture ou une période rattrapée : la ligne passe à « Transmise »",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 29,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 30,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 31,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 32,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 33,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 36,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 37,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 38,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-a-rattraper",
+     "index": 39,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 29,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 30,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 31,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 32,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 33,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 36,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 37,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 38,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "N9.8-tout-transmettre",
+     "index": 39,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 29,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 30,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 31,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 32,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 33,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 36,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 37,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 38,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-a-rattraper-periodes-depuis-l-obligation",
+     "index": 39,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 29,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 30,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 31,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 32,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 33,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 36,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 37,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 38,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    },
+    {
+     "page": "C9.3-tout-rattraper",
+     "index": 39,
+     "libelle": "Transmettre",
+     "source": "regle",
+     "raison": "aucune page ne montre l’état suivant d’une seule ligne"
+    }
+   ]
+  },
+  {
+   "ecran": "Lecture de la pièce d’une charge (écran de lecture des pièces)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 224,
+     "libelle": "Voir la pièce : facture-casque-audio.pdf",
+     "source": "element",
+     "raison": "aucune page ne montre l’écran de lecture des pièces"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 228,
+     "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+     "source": "element",
+     "raison": "aucune page ne montre l’écran de lecture des pièces"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 231,
+     "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+     "source": "element",
+     "raison": "aucune page ne montre l’écran de lecture des pièces"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 234,
+     "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+     "source": "element",
+     "raison": "aucune page ne montre l’écran de lecture des pièces"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 237,
+     "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+     "source": "element",
+     "raison": "aucune page ne montre l’écran de lecture des pièces"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 240,
+     "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+     "source": "element",
+     "raison": "aucune page ne montre l’écran de lecture des pièces"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 224,
+     "libelle": "Voir la pièce : facture-casque-audio.pdf",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 228,
+     "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 231,
+     "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 234,
+     "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 237,
+     "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 240,
+     "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 224,
+     "libelle": "Voir la pièce : facture-casque-audio.pdf",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 228,
+     "libelle": "Voir la pièce : ticket-station-du-canal.jpg",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 231,
+     "libelle": "Voir la pièce : facture-hotel-salon-mobile.pdf",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 234,
+     "libelle": "Voir la pièce : ticket-restaurant-le-comptoir.jpg",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 237,
+     "libelle": "Voir la pièce : facture-fleurs-et-coffrets.pdf",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 240,
+     "libelle": "Voir la pièce : photo-ticket-parking.jpg",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    }
+   ]
+  },
+  {
+   "ecran": "Confirmation « Supprimer » une charge à valider",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 226,
+     "libelle": "Supprimer",
+     "source": "regle",
+     "raison": "aucune page ne montre cette confirmation"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 230,
+     "libelle": "Supprimer",
+     "source": "regle",
+     "raison": "aucune page ne montre cette confirmation"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 233,
+     "libelle": "Supprimer",
+     "source": "regle",
+     "raison": "aucune page ne montre cette confirmation"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 236,
+     "libelle": "Supprimer",
+     "source": "regle",
+     "raison": "aucune page ne montre cette confirmation"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 239,
+     "libelle": "Supprimer",
+     "source": "regle",
+     "raison": "aucune page ne montre cette confirmation"
+    },
+    {
+     "page": "E9.7-charges-a-valider-d-une-facture-recue",
+     "index": 242,
+     "libelle": "Supprimer",
+     "source": "regle",
+     "raison": "aucune page ne montre cette confirmation"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 226,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 230,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 233,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 236,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 239,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-ajouter-un-type-de-charge",
+     "index": 242,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 226,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 230,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 233,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 236,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 239,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    },
+    {
+     "page": "E9.7-supprimer-un-type-de-charge",
+     "index": 242,
+     "libelle": "Supprimer",
+     "source": "element",
+     "raison": "même geste, même compte et mêmes données que sur la page de départ E9.7-charges-a-valider-d-une-facture-recue"
+    }
+   ]
+  },
+  {
+   "ecran": "Chiffres détaillés d’un graphique du tableau de bord",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E9.8-a-faire-de-la-societe",
+     "index": 39,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    },
+    {
+     "page": "E9.8-a-faire-de-la-societe",
+     "index": 43,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    },
+    {
+     "page": "E9.8-a-faire-de-la-societe",
+     "index": 46,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    },
+    {
+     "page": "E9.8-a-faire-de-la-societe-non-connectee",
+     "index": 37,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    },
+    {
+     "page": "E9.8-a-faire-de-la-societe-non-connectee",
+     "index": 41,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    },
+    {
+     "page": "E9.8-a-faire-de-la-societe-non-connectee",
+     "index": 44,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    },
+    {
+     "page": "E9.8-a-faire-nomination-deja-decidee",
+     "index": 37,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    },
+    {
+     "page": "E9.8-a-faire-nomination-deja-decidee",
+     "index": 41,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    },
+    {
+     "page": "E9.8-a-faire-nomination-deja-decidee",
+     "index": 44,
+     "libelle": "Voir les chiffres",
+     "source": "regle",
+     "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)"
+    }
+   ]
+  },
+  {
+   "ecran": "Fenêtre « Créer un administrateur »",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 27,
+     "libelle": "Créer un administrateur N",
+     "source": "regle",
+     "raison": "aucune page ne montre cette fenêtre"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche d’un compte de la société (propriétaire de la société)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 28,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    },
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 29,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    },
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 30,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    },
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 31,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    },
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 32,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    },
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 33,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    },
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 34,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    },
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 35,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    },
+    {
+     "page": "E9.10-comptes-autorisations-facture-electronique",
+     "index": 36,
+     "libelle": "Fiche",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche d’un compte vue du propriétaire"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche de gestion d’un établissement (bouton « Gérer »)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E9.12-etablissements-adresse-de-reception",
+     "index": 32,
+     "libelle": "Gérer",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche de gestion d’un établissement vue du propriétaire"
+    },
+    {
+     "page": "E9.12-etablissements-adresse-de-reception",
+     "index": 37,
+     "libelle": "Gérer",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche de gestion d’un établissement vue du propriétaire"
+    },
+    {
+     "page": "E9.12-etablissements-adresse-de-reception",
+     "index": 43,
+     "libelle": "Gérer",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche de gestion d’un établissement vue du propriétaire"
+    },
+    {
+     "page": "E9.12-etablissements-ceder-adresse-retiree",
+     "index": 32,
+     "libelle": "Gérer",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche de gestion d’un établissement vue du propriétaire"
+    },
+    {
+     "page": "E9.12-etablissements-ceder-adresse-retiree",
+     "index": 37,
+     "libelle": "Gérer",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche de gestion d’un établissement vue du propriétaire"
+    },
+    {
+     "page": "E9.12-etablissements-ceder-adresse-retiree",
+     "index": 43,
+     "libelle": "Gérer",
+     "source": "regle",
+     "raison": "aucune page ne montre la fiche de gestion d’un établissement vue du propriétaire"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "N9.1-connecter",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N9.1-plateforme-non-connectee",
+   "raison": "la page sous la fenêtre « Connecter » (société obligée, non connectée)"
+  },
+  {
+   "page": "N9.1-connecter",
+   "index": 31,
+   "libelle": "Annuler",
+   "cible": "N9.1-plateforme-non-connectee",
+   "raison": "la page sous la fenêtre « Connecter » (société obligée, non connectée)"
+  },
+  {
+   "page": "N9.1-connecter-mot-de-passe-incorrect",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N9.1-plateforme-non-connectee",
+   "raison": "la page sous la fenêtre « Connecter » (société obligée, non connectée)"
+  },
+  {
+   "page": "N9.1-connecter-mot-de-passe-incorrect",
+   "index": 31,
+   "libelle": "Annuler",
+   "cible": "N9.1-plateforme-non-connectee",
+   "raison": "la page sous la fenêtre « Connecter » (société obligée, non connectée)"
+  },
+  {
+   "page": "N9.1-declarer-la-taille",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "N9.1-plateforme-societe-non-validee",
+   "raison": "la page d’où s’ouvre « Déclarer la taille » (« Connecter » possible avant la validation) ; la page sous la fenêtre n’est pas dessinée (date du 07/06/2027)"
+  },
+  {
+   "page": "N9.1-declarer-la-taille",
+   "index": 31,
+   "libelle": "Annuler",
+   "cible": "N9.1-plateforme-societe-non-validee",
+   "raison": "la page d’où s’ouvre « Déclarer la taille » ; la page sous la fenêtre n’est pas dessinée (date du 07/06/2027)"
+  },
+  {
+   "page": "N9.5-attribuer",
+   "index": 33,
+   "libelle": "Fermer",
+   "cible": "N9.5-a-attribuer",
+   "raison": "la page sous la fenêtre « Attribuer à »"
+  },
+  {
+   "page": "N9.5-attribuer",
+   "index": 34,
+   "libelle": "Annuler",
+   "cible": "N9.5-a-attribuer",
+   "raison": "la page sous la fenêtre « Attribuer à »"
+  },
+  {
+   "page": "N9.5-attribuer",
+   "index": 35,
+   "libelle": "Attribuer",
+   "cible": "N9.5-a-attribuer",
+   "raison": "facture attribuée : la liste « À attribuer » (état suivant non dessiné : la plus proche)"
+  },
+  {
+   "page": "N9.7-redeposer-la-facture-rejetee",
+   "index": 42,
+   "libelle": "Redéposer sous le même numéro",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la facture est déposée : la fiche « Déposée » (autre numéro dessiné : 000393)"
+  },
+  {
+   "page": "N9.7-retransmettre-la-facture-refusee",
+   "index": 42,
+   "libelle": "Retransmettre",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la facture repart : la fiche « Déposée » (autre numéro dessiné : 000393)"
+  },
+  {
+   "page": "E9.3-fiche-facture-non-transmise-incident",
+   "index": 34,
+   "libelle": "Relancer la transmission",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la transmission relancée : la fiche « Déposée » (autre numéro dessiné : 000393)"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 56,
+   "libelle": "Voir FAC-MTR-2027-000392",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 58,
+   "libelle": "Voir FAC-MTR-2027-000390",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 59,
+   "libelle": "Voir FAC-MTR-2027-000389",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 60,
+   "libelle": "Voir FAC-MTR-2027-000388",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.3-liste-des-factures-transmission",
+   "index": 61,
+   "libelle": "Voir FAC-MTR-2027-000387",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "facture « Approuvée » : la fiche d’une facture transmise la plus proche (« Déposée »), même écran dessiné pour un autre état"
+  },
+  {
+   "page": "E9.5-creer-facture-plateforme-agreee",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la facture créée part par la plateforme : fiche « Déposée » (même écran, autre numéro dessiné)"
+  },
+  {
+   "page": "E9.5-creer-facture-plateforme-agreee",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.5-creer-facture-e-reporting",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F9.1-circuit-reglementaire-de-la-facture",
+   "raison": "la facture créée pour un non-assujetti : sa fiche avec son « Circuit réglementaire » (e-reporting)"
+  },
+  {
+   "page": "E9.5-creer-facture-e-reporting",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.5-creer-facture-entite-publique",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F9.1-circuit-reglementaire-de-la-facture",
+   "raison": "la facture créée pour une entité publique, hors plateforme : la fiche avec son « Circuit réglementaire »"
+  },
+  {
+   "page": "E9.5-creer-facture-entite-publique",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.5-creer-facture-entite-publique-par-la-plateforme",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E9.3-fiche-facture-deposee",
+   "raison": "la facture part par SUPER PDP : fiche « Déposée » (même écran, autre numéro dessiné)"
+  },
+  {
+   "page": "E9.5-creer-facture-entite-publique-par-la-plateforme",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.5-creer-facture-societe-non-connectee",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F9.1-circuit-reglementaire-de-la-facture",
+   "raison": "la facture créée sans plateforme : la fiche avec son « Circuit réglementaire »"
+  },
+  {
+   "page": "E9.5-creer-facture-societe-non-connectee",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E9.3-liste-des-factures-transmission",
+   "raison": "la page d’où l’on vient : la liste des factures de Montreuil"
+  },
+  {
+   "page": "E9.7-ajouter-un-type-de-charge",
+   "index": 245,
+   "libelle": "Ajouter le type",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "le type créé n'apparaît que dans la liste de la fenêtre : la fenêtre se ferme sur l'écran « Charges » (même compte), sans autre écran dessiné pour le résultat"
+  },
+  {
+   "page": "E9.7-supprimer-un-type-de-charge",
+   "index": 244,
+   "libelle": "Supprimer",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "le type supprimé n'apparaît que dans la liste de la fenêtre : la fenêtre se ferme sur l'écran « Charges » (même compte), sans autre écran dessiné pour le résultat"
+  },
+  {
+   "page": "E9.7-supprimer-un-type-de-charge",
+   "index": 245,
+   "libelle": "Archiver",
+   "cible": "E9.7-charges-a-valider-d-une-facture-recue",
+   "raison": "le type archivé n'apparaît que dans la liste de la fenêtre : la fenêtre se ferme sur l'écran « Charges » (même compte), sans autre écran dessiné pour le résultat"
+  },
+  {
+   "page": "E9.8-a-faire-de-la-societe",
+   "index": 32,
+   "libelle": "Annuler la nomination",
+   "cible": "E9.8-a-faire-nomination-deja-decidee",
+   "raison": "la nomination de K. Benali, décidée entre-temps depuis un autre onglet, le geste est refusé en alerte claire et la carte quitte l'« À faire » (annotation de la page de la partie 9) : seul écran dessiné du résultat ; même compte, autres données"
+  },
+  {
+   "page": "E9.8-a-faire-de-la-societe",
+   "index": 33,
+   "libelle": "Garder",
+   "cible": "E9.8-a-faire-nomination-deja-decidee",
+   "raison": "la nomination de K. Benali, décidée entre-temps depuis un autre onglet, le geste est refusé en alerte claire et la carte quitte l'« À faire » (annotation de la page de la partie 9) : seul écran dessiné du résultat ; même compte, autres données"
+  },
+  {
+   "page": "E9.8-a-faire-de-la-societe-non-connectee",
+   "index": 30,
+   "libelle": "Annuler la nomination",
+   "cible": "E9.8-a-faire-nomination-deja-decidee",
+   "raison": "la nomination de K. Benali, décidée entre-temps depuis un autre onglet, le geste est refusé en alerte claire et la carte quitte l'« À faire » (annotation de la page de la partie 9) : seul écran dessiné du résultat ; même compte, autres données"
+  },
+  {
+   "page": "E9.8-a-faire-de-la-societe-non-connectee",
+   "index": 31,
+   "libelle": "Garder",
+   "cible": "E9.8-a-faire-nomination-deja-decidee",
+   "raison": "la nomination de K. Benali, décidée entre-temps depuis un autre onglet, le geste est refusé en alerte claire et la carte quitte l'« À faire » (annotation de la page de la partie 9) : seul écran dessiné du résultat ; même compte, autres données"
+  }
+ ]
+}

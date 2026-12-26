@@ -1,0 +1,37 @@
+W13c : 6 pages ; 0 problèmes ; 4 avertissements ; base f6f8bcbb ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 23, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W13)
+  à relire « Établissements » encore 1 fois à l’écran (1 au commit de base ; consignes l. 262), mais l’élément d’avant (`<span class="parcours__nom">`) est parti : le texte vient d’un autre élément, à relire : images-module-13/N13.5-invitation-du-cabinet.html (W13c-1)
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 294 : Retirés de A3 : tout ce que l'étape 1 retire, plus les champs du mot de passe. · ni texte entre « » ni code : rien à vérifier · images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html
+  à relire données fixes : 1 ligne(s) « États illustratifs du lot W13 » ajoutée(s) à la fin
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W13) : maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (2313), maquette-et-cahier/maquette/ (1)
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 246 : Ajoute `.marque` si elles manquent. [précision de la façon] · N13.5-invitation-du-cabinet.html
+  hors porte l. 247 : Compte : la personne invitée, pas encore connectée (page publique du lien de l'invitation). [compte, scène ou données : la porte ne les vérifie pas] · N13.5-invitation-du-cabinet.html
+  hors porte l. 249 : Étapes : la liste d'étapes de A3 devient « 1 Votre compte et votre formule » (en cours) et « 2 Votre abonnement commenc… [d'étapes A3 cours] · N13.5-invitation-du-cabinet.html
+  hors porte l. 253 : Bloc « Votre entreprise », en lecture seule : « SARL Boulangerie des Quais · SIREN 004 981 270 », et « Ses données léga… [lecture seule] · N13.5-invitation-du-cabinet.html
+  hors porte l. 254 : Bloc « Vos établissements, choisis par Cabinet Exemple », en lecture seule, deux rangées : « Boulangerie des Quais · Ly… [lecture seule deux] · N13.5-invitation-du-cabinet.html
+  hors porte l. 255 : Bloc « Vos coordonnées, saisies par Cabinet Exemple », en lecture seule : « Adresse e-mail contact@boulangerie-des-quai… [lecture seule] · N13.5-invitation-du-cabinet.html
+  hors porte l. 256 : Bloc « Votre compte de propriétaire » : « Adresse de connexion gerance@boulangerie-des-quais.example », en lecture seul… [lecture seule] · N13.5-invitation-du-cabinet.html
+  hors porte l. 256 : puis « Votre mot de passe », « Confirmez-le » et le bloc « Choisissez l’une des deux voies » de A3, tels quels. [A3] · N13.5-invitation-du-cabinet.html
+  hors porte l. 257 : Bloc « Votre formule » : recopie celui de `images-module-24/N24.11-societe-invitee-par-son-cabinet.html` (formules, cas… [formules paiement factures établissements comptes prix phrase conditi…] · N13.5-invitation-du-cabinet.html
+  hors porte l. 261 : Boutons : « Continuer » (principal) et « Refuser l’invitation » (secondaire). [principal secondaire] · N13.5-invitation-du-cabinet.html
+  hors porte l. 262 : Retirés de A3 : les intitulés « Votre demande » et « Après votre e-mail » de la liste d'étapes, les étapes « Activité »… [intitulés d'étapes étapes il va 2 phrase TVA vérification anti-robot] · N13.5-invitation-du-cabinet.html
+  hors porte l. 284 : aspect de « Votre abonnement commence » (la porte ne compare pas l’aspect) · N13.5-invitation-du-cabinet-votre-abonnement-commence.html
+  hors porte l. 279 : Compte : la personne invitée, pas encore connectée. [compte, scène ou données : la porte ne les vérifie pas] · N13.5-invitation-du-cabinet-votre-abonnement-commence.html
+  hors porte l. 281 : Étapes : « 1 Votre compte et votre formule » (fait) et « 2 Votre abonnement commence » (en cours) [fait cours] · N13.5-invitation-du-cabinet-votre-abonnement-commence.html
+  hors porte l. 284 : Carte « Votre abonnement », dans l'aspect de la carte « Votre abonnement commence » de `images-module-1d/images-module-… [l'aspect] · N13.5-invitation-du-cabinet-votre-abonnement-commence.html
+  hors porte l. 287 : « Établissements comptés dès ce jour · 2, dont 1 compris dans la formule », avec les deux noms [deux noms] · N13.5-invitation-du-cabinet-votre-abonnement-commence.html
+  hors porte l. 292 : Bloc « Ce que vous acceptez », de A3, avec ces seuls changements : la case « J’accepte les conditions générales d’utili… [A3 seuls changements] · N13.5-invitation-du-cabinet-votre-abonnement-commence.html
+  hors porte l. 293 : Boutons : « Accepter l’invitation » (principal), « Retour » (secondaire), « Refuser l’invitation » (secondaire). [principal secondaire secondaire] · N13.5-invitation-du-cabinet-votre-abonnement-commence.html
+  hors porte l. 308 : Compte : aucun (page publique). [compte, scène ou données : la porte ne les vérifie pas] · N13.5-invitation-du-cabinet-lien-plus-valable.html
+  hors porte l. 322 : Compte : la personne invitée, au moment d'accepter. [compte, scène ou données : la porte ne les vérifie pas] · N13.5-invitation-du-cabinet-adresse-deja-utilisee.html
+  hors porte l. 336 : Compte : la personne invitée. [compte, scène ou données : la porte ne les vérifie pas] · N13.5-invitation-du-cabinet-cabinet-suspendu.html
+  hors porte l. 340 : un seul bouton, « Refuser l’invitation » (secondaire). [seul secondaire] · N13.5-invitation-du-cabinet-cabinet-suspendu.html
+  hors porte l. 340 : La ligne du code du courrier est retirée. [code courrier] · N13.5-invitation-du-cabinet-cabinet-suspendu.html
+  hors porte l. 350 : la phrase de chaque carte [la consigne ne la donne pas] · index.html
+  hors porte l. 234 (ligne du lot) : Données fixes communes (de `images-module-13/R13.3-inviter-sur-piliqi.html`, sauf mention) :
+  hors porte l. 235 (ligne du lot) : - cabinet qui invite : Cabinet Exemple ;
+  hors porte l. 236 (ligne du lot) : - entreprise invitée : SARL Boulangerie des Quais, SIREN 004 981 270 ; établissements « Boulangerie des Quais · Lyon 2e », SIRET 004 981 270 00012, e…
+  hors porte l. 237 (ligne du lot) : - activités choisies par le cabinet (inventées, parmi les six de PILIQI) : Lyon 2e « Revente d’articles » et « Restauration » ; Villeurbanne « Revent…
+  hors porte l. 238 (ligne du lot) : - invitation envoyée le 03/12/2027 à 09:41, valable jusqu'au 10/12/2027 à 09:41 ; ouverte le 06/12/2027 ;
+  hors porte l. 239 (ligne du lot) : - adresse de l'invitation (inventée) : gerance@boulangerie-des-quais.example ; coordonnées saisies par le cabinet dans son dossier (inventées) : cont…
+  hors porte l. 240 (ligne du lot) : - Pages publiques : en-tête « P PILIQI » et « Déjà inscrit ? Se connecter » ; pied « Mentions légales Politique de confidentialité Conditions général…

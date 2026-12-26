@@ -1,0 +1,31 @@
+(lot W29c seul ; fichier complet : /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W29-proprietaire-vend/o-porte-lot-w29.txt)
+== A. Montants : 0 problème(s)
+== B. Consignes justes avant le dessin : 0 problème(s)
+== C. Pages corrigées : 0 problème(s)
+== D. Liens et documents : 0 problème(s) (pas encore dessiné)
+== E. Écrans : 0 problème(s)
+== Reste à dessiner : 0 page(s) (pas encore dessiné)
+== F. Reste à retirer (coordinateur) : 16 page(s)
+   images-module-1/A-creation-etape-3.html (encore dans la maquette ; le coordinateur la retire après le dessin de son lot)
+   images-module-1d/images-module-1-A-creation-etape-3.html (encore dans la maquette ; le coordinateur la retire après le dessin de son lot)
+   images-module-1d/images-remises-p1-p2-A-creation-etape-3.html (encore dans la maquette ; le coordinateur la retire après le dessin de son lot)
+   images-remises-p1-p2/A-creation-etape-3.html (encore dans la maquette ; le coordinateur la retire après le dessin de son lot)
+== G. Reste à relier (maquette cliquable, après le dessin) : 93 lien(s)
+   parties/08/decisions.json : règle « contenu|continuer| » mène encore à 1:A-creation-etape-3
+   parties/1/decisions.json : A-creation #31 « Continuer » mène encore à 1:A-creation-etape-3
+   parties/1/decisions.json : élément #27 de la page retirée 1:A-creation-etape-3
+   parties/1/decisions.json : élément #30 de la page retirée 1:A-creation-etape-3
+   parties/1/decisions.json : élément #31 de la page retirée 1:A-creation-etape-3
+   parties/1/decisions.json : A-creation-etape-4 #29 « Modifier » mène encore à 1:A-creation-etape-3
+   parties/1/decisions.json : A-creation-etape-4 #30 « Retour » mène encore à 1:A-creation-etape-3
+   parties/1/decisions.json : élément #7 de la page retirée 1:A-creation-etape-3
+   parties/12/decisions.json : E12.6-limites-occasion #32 « Continuer » mène encore à 1:A-creation-etape-3
+   _reliure.json : liens de la page retirée 1:A-creation-etape-3
+   _reliure.json : 08:E8.8-creation-limites-connues #22 mène encore à 1:A-creation-etape-3
+   _reliure.json : 08:E8.8-creation-premier-hebergement #22 mène encore à 1:A-creation-etape-3
+   _reliure.json : 08:E8.8-creation-code-68-20-logements #22 mène encore à 1:A-creation-etape-3
+   _reliure.json : 08:F8.2-creation-code-55-restauration #22 mène encore à 1:A-creation-etape-3
+   _reliure.json : 12:E12.6-limites-occasion #32 mène encore à 1:A-creation-etape-3
+   parties/_global.json : la page retirée 1:A-creation-etape-3 y est encore
+TOTAL : 109 (dont 0 à dessiner, 16 à retirer et 93 à relier)
+== Lignes qui ne sont d’aucun lot : 0

@@ -1,0 +1,35 @@
+Transmettre la propriété · refus (v2)
+Annotation de maquette · ne se code pas
+Correction proposée · « collaborateur actif » devient « membre du cabinet actif », mot de la règle des cabinets.
+E20 · « collaborateur » devient « membre du cabinet » (C13).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+ME MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Transmettre la propriété
+SAS Mobile Express · SIREN 005 569 900
+Transmettre la propriété
+SAS Mobile Express
+Administrateur qui devient propriétaire
+[CHAMP adm1] L. Fontaine [adresse masquée] · administrateur de tous les établissements
+[CHAMP adm2] K. Perrot Administrateur de tous les établissements
+Ce compte doit d'abord renseigner lui-même son adresse e-mail dans son profil.
+[CHAMP adm3] M. Joly [adresse masquée] · administrateur de Fort-de-France
+Ce compte doit d'abord choisir son propre mot de passe dans son profil.
+[CHAMP adm4] N. Garnier [adresse masquée] · administrateur de tous les établissements
+L'adresse de ce compte est la vôtre : il doit renseigner la sienne dans son profil.
+La propriété ne se transmet qu'à un administrateur actif de la société, ou, dans un cabinet d'expertise comptable, à un membre du cabinet actif.
+Annuler Envoyer la proposition

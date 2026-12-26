@@ -1,0 +1,42 @@
+Une caisse où rien ne se réécrit
+Chaque ticket Z porte sa signature et celle du précédent. Une ligne d’hier changée casserait la chaîne, et cela se verrait aussitôt.
+Ticket Z 000256
+30/11/2027 · 21 tickets1 976,01 €
+Suit
+8c41…e07bSignature
+b93e…5a12
+Ticket Z 000257
+01/12/2027 · 20 tickets2 977,92 €
+Suit
+b93e…5a12Signature
+47d0…c6f8
+Ticket Z 000258
+02/12/2027 · 23 tickets2 657,71 €
+Suit
+47d0…c6f8Signature
+d5f6…bad3
+Aujourd’hui
+03/12/2027 · la caisse vendEn cours
+Suit
+d5f6…bad3Signature
+à la clôture
+Un ticket Z chaque jour, même à zéro
+Tout établissement a sa caisse sécurisée, avec ses clôtures, même quand la loi ne l’exige pas.
+ Une journée oubliée se clôt d’elle-même après minuit
+ Une ligne retirée ou un prix baissé avant la validation s’inscrit au journal
+ Un geste suffit pour vérifier que rien n’a été changé
+Du jour au mois, du mois à l’exercice
+Chaque clôture réunit les précédentes, et porte sa propre signature.
+Le jour
+Un ticket Z numéroté et signé, avec les ventes par mode de paiement et par taux de TVA.
+Le mois
+Une clôture signée, qui reprend tous les tickets Z du mois.
+L’exercice
+Une clôture signée et son archive signée, gardée dix ans. Les grands totaux de l’établissement continuent : ils ne reviennent jamais à zéro.
+L’attestation à présenter en cas de contrôle
+Chaque établissement reçoit la sienne, établie par l’éditeur et conforme au modèle de l’administration. Vous la téléchargez en PDF quand vous en avez besoin.
+ La loi reconnaît l’attestation individuelle de l’éditeur.
+ La vôtre porte le nom de votre établissement et couvre ce que la loi demande à une caisse : des ventes que rien ne modifie, sécurisées, conservées et archivées.CIBS, art. L. 216-40 ; CGI, art. 286, I, 3° bis et 1770 duodecies.
+Préparez votre caisse dès aujourd’hui
+14 jours gratuits, sans carte bancaire et sans engagement, pour découvrir PILIQI et préparer votre espace.
+Inscrire ma société

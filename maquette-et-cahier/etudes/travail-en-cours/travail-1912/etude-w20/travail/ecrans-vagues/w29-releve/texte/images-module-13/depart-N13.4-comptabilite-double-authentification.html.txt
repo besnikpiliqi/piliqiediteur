@@ -1,0 +1,660 @@
+Produire le FEC · double authentification · tel qu'il est
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 08/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Écritures
+[CHAMP 0633]
+Journal
+Tous les journaux
+Ventes
+Achats
+Banque
+Paie
+Opérations diverses
+À-nouveaux
+Mois
+Toute l'année 2027
+janvier
+février
+mars
+avril
+mai
+juin
+juillet
+août
+septembre
+octobre
+novembre
+décembre
+Rechercher [CHAMP ]
+Filtrer
+Nouvelle écriture
+138 écritures · 2 024 418,73 € au débit. Cliquez sur une écriture pour voir ses lignes.
+30/11 BQ Salaires de novembre (virements) REL-11 · Comptabilisée 4 883,34 €
+Compte
+Intitulé
+Débit
+Crédit
+421000
+Personnel, rémunérations dues
+4 883,34 €
+512000
+Banque
+4 883,34 €
+30/11 PA Paie de novembre 2027 · journal de paie du prestataire (3 salariés) PA-11 · Comptabilisée 7 616,00 €
+Compte
+Intitulé
+Débit
+Crédit
+641100
+Salaires
+6 400,00 €
+645100
+Cotisations Urssaf
+972,80 €
+645300
+Cotisations de retraite complémentaire
+243,20 €
+421000
+Personnel, rémunérations dues
+4 883,34 €
+431000
+Urssaf
+1 958,40 €
+437100
+Retraite complémentaire et prévoyance
+665,60 €
+442100
+Prélèvement à la source
+108,66 €
+30/11 AC Rachat à un particulier · livre de police n° 2027-150 · Smartphone iPhone XR · 64 Go · rouge LP-2027-150 · Facture émise dans Piliqi par la société 90,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+90,00 €
+530000
+Caisse
+90,00 €
+30/11 VT Place de marché en ligne · ventes du 16 au 30/11 (6 téléphones d'occasion, régime de la marge) PDM-11-B · Comptabilisée 1 974,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Place de marché en ligne
+1 974,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+1 865,83 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+108,17 €
+29/11 AC Rachat à un particulier · livre de police n° 2027-149 · Smartphone Galaxy S22 · 128 Go · vert LP-2027-149 · Facture émise dans Piliqi par la société 260,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+260,00 €
+512000
+Banque
+260,00 €
+27/11 AC Rachat à un particulier · livre de police n° 2027-148 · Tablette iPad (9e génération) · 64 Go · Wi-Fi LP-2027-148 · Facture émise dans Piliqi par la société 170,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+170,00 €
+512000
+Banque
+170,00 €
+26/11 AC Rachat à un particulier · livre de police n° 2027-147 · Smartphone iPhone 13 mini · 128 Go · rose LP-2027-147 · Facture émise dans Piliqi par la société 280,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+280,00 €
+512000
+Banque
+280,00 €
+25/11 BQ Prélèvement honoraires Cabinet Exemple REL-11 · Comptabilisée 936,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Cabinet Exemple lettré AH
+936,00 €
+512000
+Banque
+936,00 €
+21/11 VT Z de caisse du 15 au 21/11 (boutique et atelier) Z-11-3 · Z de caisse 9 434,00 €
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+742,72 €
+511500
+Cartes bancaires à encaisser
+8 541,28 €
+467300
+Éco-organisme : bonus réparation à recevoir
+150,00 €
+707300
+Ventes de téléphones neufs
+3 000,00 €
+707500
+Ventes d'accessoires
+1 120,00 €
+707600
+Ventes de pièces détachées
+160,00 €
+706400
+Réparations (main-d'œuvre et pièces)
+1 930,00 €
+706600
+Services (transfert de données, configuration)
+230,00 €
+445712
+TVA collectée (20 %)
+1 288,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+1 625,00 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+81,00 €
+20/11 BQ Prélèvement Énergie Locale REL-11 · Comptabilisée 288,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Énergie Locale lettré AG
+288,00 €
+512000
+Banque
+288,00 €
+20/11 AC Télécom Pro · Téléphonie et internet de la boutique, novembre TP-11-2027-LM · Facture électronique reçue (plateforme agréée) 102,00 €
+Compte
+Intitulé
+Débit
+Crédit
+626000
+Télécommunications
+85,00 €
+445660
+TVA déductible sur autres biens et services
+17,00 €
+401000
+Fournisseurs · Télécom Pro
+102,00 €
+19/11 BQ Règlement Reconditionneur Atlantique RA-27-0912 REL-11 · Comptabilisée 2 480,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Reconditionneur Atlantique lettré AF
+2 480,00 €
+512000
+Banque
+2 480,00 €
+19/11 AC Rachat à un particulier · livre de police n° 2027-146 · Smartphone Galaxy A53 · 128 Go · bleu LP-2027-146 · Facture émise dans Piliqi par la société 110,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+110,00 €
+530000
+Caisse
+110,00 €
+18/11 AC Cabinet Exemple · Honoraires de novembre (forfait mensuel) CE-2027-11-0633 · Facture électronique reçue (plateforme agréée) 936,00 €
+Compte
+Intitulé
+Débit
+Crédit
+622600
+Honoraires
+780,00 €
+445660
+TVA déductible sur autres biens et services
+156,00 €
+401000
+Fournisseurs · Cabinet Exemple lettré AH
+936,00 €
+18/11 VT Cabinet infirmier des Lilas · Remplacement de 2 écrans et transfert des données LM2027-0142 · Facture émise dans Piliqi par la société 333,60 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Cabinet infirmier des Lilas
+333,60 €
+706400
+Réparations (main-d'œuvre et pièces)
+238,00 €
+706600
+Services (transfert de données, configuration)
+40,00 €
+445712
+TVA collectée (20 %)
+55,60 €
+17/11 AC Distrimobile France · Téléphones neufs (9) DM-2027-11-0364 · Facture électronique reçue (plateforme agréée) 7 488,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607300
+Achats de téléphones neufs
+6 240,00 €
+445660
+TVA déductible sur autres biens et services
+1 248,00 €
+401000
+Fournisseurs · Distrimobile France
+7 488,00 €
+16/11 BQ Dépôt des espèces des Z n°1 et n°2 (moins les rachats payés en espèces) REL-11 · Comptabilisée 911,68 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+911,68 €
+530000
+Caisse
+911,68 €
+16/11 AC Rachat à un particulier · livre de police n° 2027-145 · Smartphone iPhone 14 · 128 Go · bleu LP-2027-145 · Facture émise dans Piliqi par la société 450,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+450,00 €
+512000
+Banque
+450,00 €
+15/11 BQ Remise carte bancaire du Z n°2 REL-11 · Comptabilisée 7 741,80 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+7 741,80 €
+511500
+Cartes bancaires à encaisser
+7 741,80 €
+15/11 BQ Prélèvement à la source d'octobre (DSN) REL-11 · Comptabilisée 108,66 €
+Compte
+Intitulé
+Débit
+Crédit
+442100
+Prélèvement à la source
+108,66 €
+512000
+Banque
+108,66 €
+15/11 BQ Retraite complémentaire et prévoyance d'octobre (DSN) REL-11 · Comptabilisée 665,60 €
+Compte
+Intitulé
+Débit
+Crédit
+437100
+Retraite complémentaire et prévoyance
+665,60 €
+512000
+Banque
+665,60 €
+15/11 BQ Cotisations Urssaf d'octobre (DSN) REL-11 · Comptabilisée 1 958,40 €
+Compte
+Intitulé
+Débit
+Crédit
+431000
+Urssaf
+1 958,40 €
+512000
+Banque
+1 958,40 €
+15/11 VT Place de marché en ligne · ventes du 1er au 15/11 (2 téléphones d'occasion, régime de la marge) PDM-11-A · Comptabilisée 618,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Place de marché en ligne
+618,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+583,33 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+34,67 €
+14/11 VT Z de caisse du 08 au 14/11 (boutique et atelier) Z-11-2 · Z de caisse 8 515,00 €
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+673,20 €
+511500
+Cartes bancaires à encaisser
+7 741,80 €
+467300
+Éco-organisme : bonus réparation à recevoir
+100,00 €
+707300
+Ventes de téléphones neufs
+3 000,00 €
+707500
+Ventes d'accessoires
+1 120,00 €
+707600
+Ventes de pièces détachées
+160,00 €
+706400
+Réparations (main-d'œuvre et pièces)
+1 930,00 €
+706600
+Services (transfert de données, configuration)
+230,00 €
+445712
+TVA collectée (20 %)
+1 288,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+739,16 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+47,84 €
+12/11 BQ Règlement Pacific Parts PP-HK-2027-118 REL-11 · Comptabilisée 2 960,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Pacific Parts Ltd (Hong Kong) lettré AE
+2 960,00 €
+512000
+Banque
+2 960,00 €
+12/11 BQ Règlement Distrimobile DM-2027-10-0298 REL-11 · Comptabilisée 9 396,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Distrimobile France lettré AD
+9 396,00 €
+512000
+Banque
+9 396,00 €
+12/11 AC Rachat à un particulier · livre de police n° 2027-144 · Smartphone Pixel 7 · 128 Go · obsidienne LP-2027-144 · Facture émise dans Piliqi par la société 230,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+230,00 €
+512000
+Banque
+230,00 €
+12/11 AC Pacific Parts Ltd (Hong Kong) · Écrans OLED et batteries · importation, DAU 27FRL6930001847, TVA autoliquidée PP-HK-2027-118 · Pièce déposée par le client 3 552,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607500
+Achats de pièces détachées
+2 960,00 €
+445663
+TVA déductible sur importations
+592,00 €
+445203
+TVA due sur importations (autoliquidation)
+592,00 €
+401000
+Fournisseurs · Pacific Parts Ltd (Hong Kong) lettré AE
+2 960,00 €
+10/11 BQ Échéance du prêt « agencement boutique » REL-11 · Comptabilisée 438,00 €
+Compte
+Intitulé
+Débit
+Crédit
+164000
+Emprunts auprès des établissements de crédit
+377,13 €
+661100
+Intérêts des emprunts
+60,87 €
+512000
+Banque
+438,00 €
+09/11 AC Rachat à un particulier · livre de police n° 2027-143 · Smartphone iPhone 11 · 64 Go · blanc LP-2027-143 · Facture émise dans Piliqi par la société 150,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+150,00 €
+530000
+Caisse
+150,00 €
+09/11 AC Reconditionneur Atlantique · 8 smartphones reconditionnés (régime particulier, biens d'occasion) RA-27-0912 · Facture électronique reçue (plateforme agréée) 2 480,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+2 480,00 €
+401000
+Fournisseurs · Reconditionneur Atlantique lettré AF
+2 480,00 €
+08/11 BQ Remise carte bancaire du Z n°1 REL-11 · Comptabilisée 7 572,52 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+7 572,52 €
+511500
+Cartes bancaires à encaisser
+7 572,52 €
+08/11 VT Opérateur Mobile Exemple · commissions sur les abonnements de octobre (autofacturation) AF-OPE-10-2027 · Comptabilisée 1 452,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Opérateur Mobile Exemple
+1 452,00 €
+706500
+Commissions des opérateurs (autofacturation)
+1 210,00 €
+445712
+TVA collectée (20 %)
+242,00 €
+07/11 VT Z de caisse du 01 au 07/11 (boutique et atelier) Z-11-1 · Z de caisse 8 356,00 €
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+658,48 €
+511500
+Cartes bancaires à encaisser
+7 572,52 €
+467300
+Éco-organisme : bonus réparation à recevoir
+125,00 €
+707300
+Ventes de téléphones neufs
+3 000,00 €
+707500
+Ventes d'accessoires
+1 120,00 €
+707600
+Ventes de pièces détachées
+160,00 €
+706400
+Réparations (main-d'œuvre et pièces)
+1 930,00 €
+706600
+Services (transfert de données, configuration)
+230,00 €
+445712
+TVA collectée (20 %)
+1 288,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+590,00 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+38,00 €
+06/11 AC Rachat à un particulier · livre de police n° 2027-142 · Smartphone Redmi Note 11 · 128 Go · gris LP-2027-142 · Facture émise dans Piliqi par la société 60,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+60,00 €
+530000
+Caisse
+60,00 €
+05/11 BQ Prélèvement assurance multirisque REL-11 · Comptabilisée 165,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Assurance Commerce Plus lettré AC
+165,00 €
+512000
+Banque
+165,00 €
+05/11 BQ Prélèvement Caisse Pro Solutions REL-11 · Comptabilisée 154,80 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Caisse Pro Solutions lettré AB
+154,80 €
+512000
+Banque
+154,80 €
+05/11 AC Rachat à un particulier · livre de police n° 2027-141 · Smartphone iPhone 13 · 128 Go · minuit LP-2027-141 · Facture émise dans Piliqi par la société 340,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+340,00 €
+512000
+Banque
+340,00 €
+05/11 AC Énergie Locale · Électricité de la boutique, octobre EL-2027-130522 · Facture électronique reçue (plateforme agréée) 288,00 €
+Compte
+Intitulé
+Débit
+Crédit
+606100
+Énergie (électricité, gaz)
+240,00 €
+445660
+TVA déductible sur autres biens et services
+48,00 €
+401000
+Fournisseurs · Énergie Locale lettré AG
+288,00 €
+05/11 VT SARL Transports Bellet · Flotte de 6 smartphones professionnels et coques LM2027-0141 · Facture émise dans Piliqi par la société 4 896,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · SARL Transports Bellet
+4 896,00 €
+707300
+Ventes de téléphones neufs
+3 900,00 €
+707500
+Ventes d'accessoires
+180,00 €
+445712
+TVA collectée (20 %)
+816,00 €
+Afficher 40 de plus

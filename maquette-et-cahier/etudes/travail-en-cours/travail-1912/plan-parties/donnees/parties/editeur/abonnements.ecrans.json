@@ -1,0 +1,450 @@
+{
+ "partie": "editeur/abonnements",
+ "ecrans": [
+  {
+   "code": "N25.16",
+   "galerie": "Avoir d’une commission remboursée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.16-avoir-d-une-commission-remboursee.html",
+     "titre": "Avoir d’une commission remboursée"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-avoir-de-piliqi.html",
+     "titre": "Émettre un avoir de PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-commissions-liste-du-mois.html",
+     "titre": "Commissions : liste d’un mois"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-commissions-refus-approbation.html",
+     "titre": "Commissions : page fermée à ce compte"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-commissions-totaux-du-mois.html",
+     "titre": "Commissions : totaux de chaque mois"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-facture-de-piliqi.html",
+     "titre": "Facture de PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-25-N25.16-rembourser-le-credit.html",
+     "titre": "Rembourser le crédit"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-virement-recu.html",
+     "titre": "Noter un virement reçu"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-vue-du-mois.html",
+     "titre": "Abonnements et factures"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir d’une commission remboursée",
+     "La société",
+     "Remboursements de commissions sans avoir",
+     "Récapitulatif de l’avoir",
+     "Ce que verra la société",
+     "Émettre un avoir de PILIQI",
+     "Avant",
+     "Après",
+     "Abonnements et factures",
+     "Commissions de novembre 2027",
+     "Totaux de chaque mois",
+     "Novembre 2027, par société",
+     "Facture de PILIQI",
+     "Facture K7Q2XD9M4PTH8WRC-000010",
+     "Rembourser le crédit",
+     "Le crédit",
+     "Ce que vous saisissez",
+     "Ce qui va changer",
+     "Noter un virement reçu",
+     "Rendre un excédent",
+     "Factures et avoirs de PILIQI"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Choisi",
+       "Paiement",
+       "Facture de la commission",
+       "Remboursé le",
+       "Montant"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "",
+       "PS-7Q2F-0A27",
+       "Commissions de novembre 2027K7Q2XD9M4PTH8WRC-000013",
+       "02/12/2027",
+       "0,20 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Société",
+       "Établissement",
+       "Référence PILIQI",
+       "Taux",
+       "Somme retenue",
+       "État et facture"
+      ],
+      "lignes": 11,
+      "exemple": [
+       "30/11/2027",
+       "SAS Mobile Express3f6abaff-1b2d… · SIREN 005 569 900",
+       "Créteil · SoleilCRS",
+       "PS-7Q2F-0B19",
+       "20 %",
+       "0,20 €",
+       "FacturéeK7Q2XD9M4PTH8WRC-000013"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "Paiements",
+       "Somme retenue",
+       ""
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Novembre 2027",
+       "82",
+       "16,40 €",
+       "Voir la liste"
+      ]
+     },
+     {
+      "colonnes": [
+       "Société",
+       "Paiements",
+       "Somme retenue",
+       ""
+      ],
+      "lignes": 2,
+      "exemple": [
+       "SAS Mobile Express3f6abaff-1b2d… · SIREN 005 569 900",
+       "57",
+       "11,40 €",
+       "Voir la liste"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facture",
+       "Société",
+       "Émise le",
+       "État",
+       "Total",
+       ""
+      ],
+      "lignes": 5,
+      "exemple": [
+       "K7Q2XD9M4PTH8WRC-000013Commissions de novembre 2027",
+       "SAS Mobile Express",
+       "01/12/2027",
+       "Payée",
+       "11,40 € TTC",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Remboursement choisi",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     },
+     {
+      "libelle": "Société (SIREN ou dénomination)",
+      "type": "search",
+      "nom": "societe"
+     },
+     {
+      "libelle": "Demande de la société reçue le",
+      "type": "text"
+     },
+     {
+      "libelle": "Moyen",
+      "type": "select",
+      "choix": [
+       "Virement"
+      ]
+     },
+     {
+      "libelle": "Date du remboursement",
+      "type": "text"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "La sociétéSociétéSAS Mobile ExpressSIREN005 569 900Identifiant3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459",
+     "Remboursements de commissions sans avoirChoisiPaiementFacture de la commissionRemboursé leMontantPS-7Q2F-0A27Commissions de novembre 2027K7Q",
+     "Récapitulatif de l’avoirTotal HT−0,17 €TVA à 20 %−0,03 €Total TTC−0,20 €RèglementDéjà remboursé par Stripe, sans rien à payer ni crédit lais",
+     "Émettre un avoir de PILIQIFactureK7Q2XD9M4PTH8WRC-000010Lignes à corrigerAbonnement d’octobre 2027 · un établissement en plus compté deux fo",
+     "Commissions de novembre 2027Toutes les sociétés, par date, la plus récente en tête.SociétésToutesUne sociétéSociété (SIREN ou dénomination)D",
+     "Totaux de chaque moisCommissions de chaque paiement en ligne, toutes les sociétés additionnées.MoisPaiementsSomme retenueNovembre 20278216,4",
+     "Novembre 2027, par sociétéSociété (SIREN ou dénomination)SociétéPaiementsSomme retenueSAS Mobile Express3f6abaff-1b2d… · SIREN 005 569 90057",
+     "Facture K7Q2XD9M4PTH8WRC-000010SociétéSAS Mobile ExpressÉmise le01/11/2027Échéance15/11/2027Total271,80 € TTCCorrigée parAvoir 000011 du 22/",
+     "Le créditSociétéSARL Hôtel des TilleulsFacture payéeT4W8HN2Q6ZKD9R3V-000002 · 0,48 € TTC · payée le 15/11/2027AvoirT4W8HN2Q6ZKD9R3V-000005 ·",
+     "Ce que vous saisissezDemande de la société reçue leMoyenVirementDate du remboursement",
+     "Ce qui va changerAvantCrédit de 0,48 € TTC, à imputer sur la facture suivante.AprèsCrédit de 0,00 € : 0,48 € TTC remboursés par virement.",
+     "Noter un virement reçuFactureK7Q2XD9M4PTH8WRC-000010Date de réception03/12/2027Montant reçu247,80 €RéférenceVIR 2027-12-03-8841Recevoir ce q",
+     "Rendre un excédentFactureK7Q2XD9M4PTH8WRC-000010Reçu en deux virements495,60 €Dû247,80 €À rendre247,80 €Date de votre virement03/12/2027Réfé",
+     "Factures et avoirs de PILIQIMoisOctobre 2027Novembre 2027Décembre 2027ÉtatToutesEn retardRejetéesSuspension pour impayéFactureSociétéÉmise l"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Retirer ma préparation",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-avoir-d-une-commission-remboursee.html"
+    },
+    {
+     "libelle": "Avoir d’une commission remboursée",
+     "sorte": "mène à",
+     "cible": "N25.16 · Avoir d’une commission remboursée",
+     "partie_cible": "editeur/abonnements",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-avoir-de-piliqi.html"
+    },
+    {
+     "libelle": "Préparer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-avoir-de-piliqi.html"
+    },
+    {
+     "libelle": "Émettre un avoir de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-commissions-liste-du-mois.html"
+    },
+    {
+     "libelle": "Noter un virement reçu",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-commissions-liste-du-mois.html"
+    },
+    {
+     "libelle": "Factures et avoirs",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-commissions-liste-du-mois.html"
+    },
+    {
+     "libelle": "Commissions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-commissions-liste-du-mois.html"
+    },
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-commissions-liste-du-mois.html"
+    },
+    {
+     "libelle": "Voir la liste",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-commissions-totaux-du-mois.html"
+    },
+    {
+     "libelle": "Voir la liste",
+     "sorte": "mène à",
+     "cible": "N25.16 · Commissions : liste d’un mois",
+     "partie_cible": "editeur/abonnements",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-commissions-totaux-du-mois.html"
+    },
+    {
+     "libelle": "Émettre un avoir de PILIQI",
+     "sorte": "mène à",
+     "cible": "N25.16 · Émettre un avoir de PILIQI",
+     "partie_cible": "editeur/abonnements",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Noter un virement reçu",
+     "sorte": "mène à",
+     "cible": "N25.16 · Noter un virement reçu",
+     "partie_cible": "editeur/abonnements",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Préparer le remboursement",
+     "sorte": "mène à",
+     "cible": "N25.7 · Geste à deux : vu par l’opérateur qui l’a préparé",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-N25.16-rembourser-le-credit.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N25.16 · Abonnements et factures",
+     "partie_cible": "editeur/abonnements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-N25.16-rembourser-le-credit.html"
+    },
+    {
+     "libelle": "Noter le virement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-virement-recu.html"
+    },
+    {
+     "libelle": "Noter le virement rendu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-virement-recu.html"
+    },
+    {
+     "libelle": "Factures et avoirs",
+     "sorte": "mène à",
+     "cible": "N25.16 · Rembourser le crédit",
+     "partie_cible": "editeur/abonnements",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-vue-du-mois.html"
+    },
+    {
+     "libelle": "Commissions",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-vue-du-mois.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-vue-du-mois.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.16 · Facture de PILIQI",
+     "partie_cible": "editeur/abonnements",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.16-vue-du-mois.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.8",
+   "galerie": "Résoudre le contrat pour impayé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-25-N25.8-resoudre-le-contrat-pour-impaye.html",
+     "titre": "Résoudre le contrat pour impayé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Résoudre le contrat pour impayé",
+     "Société visée",
+     "Ce qui fonde la résolution",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Société viséeSociétéSAS Atelier MorelSIREN001 122 332ÉtatSuspendue pour impayé",
+     "Ce qui fonde la résolutionSuspendue depuis14/11/2027Reste dû274,48 € TTCMise en demeureEnvoyée le 15/02/2028 · paiement avant le 29/02/2028D",
+     "Ce qui va changerAvantSuspendue pour impayé.AprèsRésiliée · conservation légale. Les 274,48 € TTC restent dus."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-N25.8-resoudre-le-contrat-pour-impaye.html"
+    },
+    {
+     "libelle": "Préparer la résolution",
+     "sorte": "mène à",
+     "cible": "N25.7 · Geste à deux : vu par l’opérateur qui l’a préparé",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-N25.8-resoudre-le-contrat-pour-impaye.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-25-N25.8-resoudre-le-contrat-pour-impaye.html"
+    }
+   ]
+  }
+ ]
+}

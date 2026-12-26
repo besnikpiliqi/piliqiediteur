@@ -1,0 +1,23 @@
+W19a : 8 pages (claude 1, cabinet 0, part 0, copie 0, nouveau 6, ajout-a-part 1, galerie 0)
+W19b : 7 pages (claude 0, cabinet 0, part 0, copie 0, nouveau 6, ajout-a-part 0, galerie 1)
+W19c : 4 pages (claude 0, cabinet 2, part 0, copie 0, nouveau 1, ajout-a-part 0, galerie 1)
+problème : W19a : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.8-ventes-a-distance-seuil-depasse.html
+problème : W19a : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.8-ventes-a-distance-noter-l-inscription.html
+problème : W19a : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.8-ventes-a-distance-inscrite-au-guichet-unique.html
+problème : W19a : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription.html
+problème : W19a : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.14-creer-facture-vente-a-distance-taux-du-pays.html
+problème : W19a : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html
+problème : W19a : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays.html
+problème : W19a : page changée ou créée dans le dossier de travail (git status) : images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html
+problème : W19b : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.15-guichet-unique-oss.html
+problème : W19b : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.15-declaration-oss-prete.html
+problème : W19b : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.15-declaration-oss-noter-le-depot.html
+problème : W19b : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.15-declaration-oss-deposee.html
+problème : W19b : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.15-declaration-oss-noter-le-paiement.html
+problème : W19b : page changée ou créée dans le dossier de travail (git status) : images-module-07/N7.15-declaration-oss-en-retard.html
+problème : W19b : page changée ou créée dans le dossier de travail (git status) : images-module-07/index.html
+problème : W19c : page changée ou créée dans le dossier de travail (git status) : images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html
+problème : W19c : page changée ou créée dans le dossier de travail (git status) : images-module-03/E3.13-echeancier-sans-jour-de-depot.html
+problème : W19c : page changée ou créée dans le dossier de travail (git status) : images-module-14/N14.5-guichet-unique-oss-cabinet.html
+problème : W19c : page changée ou créée dans le dossier de travail (git status) : images-module-14/index.html
+19 problème(s), 0 texte(s) non lu(s) ; base HEAD ; sha256 b3183338dbb21120

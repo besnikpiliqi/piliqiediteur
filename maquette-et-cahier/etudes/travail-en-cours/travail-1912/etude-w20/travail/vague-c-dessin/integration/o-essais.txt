@@ -1,0 +1,11 @@
+serveur 200
+tout code 0 ; erreurs aucune
+1005 pages à fenêtre
+fenetres code 0 : erreurs aucune
+menu code 0 : erreurs JS 0 []
+gestes code 0 : TOTAL {"réagit":177,"rien":127,"introuvable":84,"erreur":0} erreurs JS 0 []
+entete code 0 : erreurs JS 0 []
+liste voile 0 : liens dans un voile « affichage » : 240 sur 63 pages ; 0 vers une page absente de la maquette
+liens dans le voile (essai.html) code 0 : erreurs 0
+liens dans le voile (page.html) code 0 : erreurs 0
+fin des essais

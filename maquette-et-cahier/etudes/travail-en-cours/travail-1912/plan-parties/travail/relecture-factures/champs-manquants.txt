@@ -1,0 +1,39 @@
+pages lues 159 libellés absents 38
+Adresse de facturation* Reprise de la fi | E6.9
+Adresse de livraisonReprise de la fiche | E21.4,E4.10
+Adresse e-mail* | E23.3,E7.6
+Adresse facultatifiExigée pour émettre u | E4.4
+Au même prix TTC : 600,00 € TTC, soit 50 | N7.7
+Code de votre application d’authentifica | C9.1,N9.7
+Complément d’adresse | E7.8,F7.1,F7.2,N7.14
+Conditions de paiementUn acompte reçu av | C8.2,E12.6,E21.4,E4.10,E4.4,E6.15,E6.9,E7.8,E8.3,E9.5,F12.9,F7.1,F7.2,N7.14
+Date du document* | N7.4
+Date du document*Au plus tard aujourd’hu | N7.4
+Date du document*La date du document ne | N7.4
+Devis certifiéUn devis certifié porte la | E8.3
+Exonérés et non assujettis | E8.3
+Goods | N7.4
+Le client paie la TVA en plus : 600,00 € | N7.7
+Ligne calculée | E8.3
+Message (facultatif)Ajouté au texte de l | E23.3,E7.6
+Montant*La TVA des deux tickets : 36,48 | N7.6
+Motif*Indiquez le motif de l’annulation. | N7.4
+M’envoyer une copie | E23.3,E7.6
+Numéro de déclaration du meubléIl s’impr | E8.3
+N° du nouveau bordereauSi des articles r | N7.6
+N° du reçu | C9.1,E23.1,E23.2,E23.3,E6.3,E7.6,E8.4,E9.3,F6.10,F6.16,N23.1,N23.13,N6.1,N7.3,N9.7
+N° d’engagement, de bon de commande ou r | E4.10
+Pays*Code du pays à deux lettres : DE, U | E7.8,F7.1
+Prix TTC de la ligne | N6.14
+Qté | F12.9,N6.1
+Quantity | N7.4
+Reprise à imputer La reprise règle cette | E12.6
+Référence facultatif | E6.3
+Référence*Cette preuve est déjà notée. | N7.4
+TK-MTR-2027-008138 · 30/11/2027 · 49,90 | N7.6
+TK-MTR-2027-008139 · 30/11/2027 · 229,00 | N7.6
+Type* La liste dépend de la nature de la | N7.4
+Votre référence (n° de commande) faculta | N6.1
+Votre référence (n° de commande)Facultat | E21.4,E4.10
+Votre référence (n° de commande)Imprimée | E6.9
+Établie par*Qui a délivré le document : | N7.4

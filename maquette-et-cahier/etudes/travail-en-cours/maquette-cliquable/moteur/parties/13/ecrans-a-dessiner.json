@@ -1,0 +1,1135 @@
+{
+ "partie": "13",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 1,
+ "ecrans": [
+  {
+   "ecran": "Suite de « Connecter » (R13.1-credit-de-tva-de-depart-societe-du-cabinet)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+     "index": 33,
+     "libelle": "Connecter",
+     "source": "element",
+     "raison": "W20 : aucun élément pareil dans la page de départ ni dans le modèle"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "R13.1-accueil-proprietaire-etapes-depliees",
+   "index": 87,
+   "libelle": "Noter la date",
+   "cible": "26b:N26.22-noter-date-fin-relation-avec-client",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "N13.2-page-0702-maison-ferrand-vue-sv-sarah-v",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-page-0702-maison-ferrand-vue-sv-sarah-v",
+   "index": 14,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.2-page-identite-cabinet-vue-sv-sarah-v",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-page-identite-cabinet-vue-sv-sarah-v",
+   "index": 14,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.2-page-membres-equipes-vue-sv-sarah-v",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-page-membres-equipes-vue-sv-sarah-v",
+   "index": 14,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+   "index": 14,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.2-page-membres-equipes-vue-pr-paul-r",
+   "index": 12,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R13.3-dossier-equipe-proposee",
+   "index": 34,
+   "libelle": "Reprendre l’équipe de Atelier Morel",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "R13.3-dossier-equipe-proposee",
+   "index": 35,
+   "libelle": "Composer l’équipe",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "R13.3-dossier-equipe-validee",
+   "index": 33,
+   "libelle": "Composer l’équipe",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "R13.3-inviter-limite-du-jour",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R13.3-inviter-limite-du-jour",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "raison": "Vague C : comme le même bouton de la page R13.3-inviter-sur-piliqi"
+  },
+  {
+   "page": "R13.3-inviter-limite-du-jour",
+   "index": 41,
+   "libelle": "Envoyer l’invitation",
+   "cible": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "raison": "Vague C : comme le même bouton de la page R13.3-inviter-sur-piliqi"
+  },
+  {
+   "page": "R13.3-inviter-sur-piliqi",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R13.3-inviter-sur-piliqi",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R13.3-inviter-sur-piliqi",
+   "index": 41,
+   "libelle": "Envoyer l’invitation",
+   "cible": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R13.3-mettre-fin-au-lien",
+   "index": 34,
+   "libelle": "Composer l’équipe",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "R13.3-mettre-fin-au-lien",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R13.3-mettre-fin-au-lien",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "26b:F26.22-R13.3-dossiers-proprietaire",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R13.3-mettre-fin-au-lien",
+   "index": 37,
+   "libelle": "Mettre fin au lien",
+   "cible": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 36,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (CD) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 38,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "fiche d’Inès B. (dessinée suspendue ; la liste la montre en service)"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 39,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (SV) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 40,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (ML) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-designer-responsable",
+   "index": 46,
+   "libelle": "Désigner",
+   "cible": "R13.4-membres",
+   "raison": "responsable désigné : la liste des membres"
+  },
+  {
+   "page": "R13.4-membres",
+   "index": 39,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (CD) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-membres",
+   "index": 41,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "fiche d’Inès B. (dessinée suspendue ; la liste la montre en service)"
+  },
+  {
+   "page": "R13.4-membres",
+   "index": 42,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (SV) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-membres",
+   "index": 43,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (ML) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 36,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (CD) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 38,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "fiche d’Inès B. (dessinée suspendue ; la liste la montre en service)"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 39,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (SV) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 40,
+   "libelle": "Fiche",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "fiche d’un membre sans page propre (ML) : la fiche de Paul R., autre membre"
+  },
+  {
+   "page": "R13.4-nouveau-membre",
+   "index": 45,
+   "libelle": "Créer le membre",
+   "cible": "N13.1-fiche-membre-sans-role",
+   "raison": "membre créé : sa fiche « sans rôle, à mettre en service »"
+  },
+  {
+   "page": "R13.5-identite-du-cabinet-membre",
+   "index": 12,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reintegration-personne-retiree-expert-comptable-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 27,
+   "libelle": "Réactiver",
+   "cible": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-reactivation-personne-expert-comptable-declare-c-apres",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 20,
+   "libelle": "Réactiver",
+   "cible": null,
+   "raison": "Vague C : comme le même bouton de la page N13.2-reactivation-personne-expert-comptable-declare-c"
+  },
+  {
+   "page": "N13.2-suspension-personne-expert-comptable-declare-con-apres",
+   "index": 28,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 20,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 21,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "Vague C : comme le même bouton de la page N13.2-reintegration-personne-retiree-expert-comptable"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 20,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 21,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "Vague C : comme le même bouton de la page N13.2-reintegration-personne-retiree-expert-comptable-apres"
+  },
+  {
+   "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 20,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 21,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": null,
+   "raison": "Vague C : comme le même bouton de la page N13.2-reactivation-personne-expert-comptable-declare-c"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 20,
+   "libelle": "Corriger l’adresse",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 21,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "Vague C : comme le même bouton de la page N13.2-reactivation-personne-expert-comptable-declare-c-apres"
+  },
+  {
+   "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 20,
+   "libelle": "Envoyer un nouveau lien",
+   "cible": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.2-retrait-personne-expert-comptable-declare-confir-apres",
+   "index": 29,
+   "libelle": "Réintégrer",
+   "cible": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E13.2-cabinet-comptable-cabinet-lie-verifie",
+   "index": 22,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "E13.2-declarer-un-autre-expert-comptable",
+   "index": 22,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "E13.2-designer-un-autre-cabinet",
+   "index": 22,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "E13.2-fin-du-lien",
+   "index": 22,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "E13.2-inviter-votre-expert-comptable",
+   "index": 35,
+   "libelle": "Envoyer l’invitation",
+   "cible": "E13.2-cabinet-comptable-expert-comptable-declare",
+   "raison": "« Envoyer l'invitation » : l'écran « Cabinet comptable » de la société une fois l'invitation envoyée ; la page qui le montre est celle de l'expert-comptable déclaré (même compte), comme « Envoyer le lien » de « Ajouter une personne »"
+  },
+  {
+   "page": "F13.19-code-avant-enregistrer-et-fin-du-lien",
+   "index": 22,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "E13.2-inviter-votre-expert-comptable",
+   "raison": "« L'inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour une autre société d'exemple du même côté (J. Masson)"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 36,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "la fiche de Sarah V. n’est dessinée qu’avec la fenêtre : la fiche d’un autre membre, sans fenêtre"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "la fiche de Sarah V. n’est dessinée qu’avec la fenêtre : la fiche d’un autre membre, sans fenêtre"
+  },
+  {
+   "page": "N13.1-declarer-la-qualite",
+   "index": 41,
+   "libelle": "Déclarer",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "qualité déclarée : la fiche d’un membre, dessinée pour Paul R. (autre membre ; la fiche de Sarah V. n’est dessinée qu’avec la fenêtre)"
+  },
+  {
+   "page": "N13.1-fenetre-redonner-acces-membre-presence-membre-apres",
+   "index": 37,
+   "libelle": "Redonner l’accès",
+   "cible": "N13.1-fenetre-redonner-acces-membre-presence-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 34,
+   "libelle": "Changer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "changer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 40,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 42,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-d-un-membre",
+   "index": 43,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 34,
+   "libelle": "Changer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "changer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 41,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-qualite-radiee",
+   "index": 42,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-retire",
+   "index": 34,
+   "libelle": "Déclarer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "déclarer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-retire",
+   "index": 35,
+   "libelle": "Réintégrer, sans rôle",
+   "cible": "N13.1-fiche-membre-sans-role",
+   "raison": "membre réintégré sans rôle : la fiche d’un membre sans rôle (L. Garnier)"
+  },
+  {
+   "page": "N13.1-fiche-membre-sans-role",
+   "index": 34,
+   "libelle": "Déclarer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "déclarer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-sans-role",
+   "index": 36,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 34,
+   "libelle": "Déclarer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "déclarer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.1-fiche-membre-suspendu",
+   "index": 41,
+   "libelle": "Réactiver",
+   "cible": "N13.1-fiche-d-un-membre",
+   "raison": "réactiver un membre : la fiche d’un membre en service (Paul R.)"
+  },
+  {
+   "page": "N13.2-dossier-sans-signataire-membre",
+   "index": 12,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 40,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 41,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 43,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 45,
+   "libelle": "Me désigner signataire",
+   "cible": "26b:F26.22-R13.4-equipes-des-dossiers",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 46,
+   "libelle": "Reprendre l’équipe de Atelier Morel",
+   "cible": "26b:F26.22-R13.4-equipes-des-dossiers",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-deja-un-signataire",
+   "index": 48,
+   "libelle": "Enregistrer l’équipe",
+   "cible": "26b:F26.22-R13.4-equipes-des-dossiers",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 40,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 41,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 43,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 45,
+   "libelle": "Me désigner signataire",
+   "cible": "26b:F26.22-R13.4-equipes-des-dossiers",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 46,
+   "libelle": "Reprendre l’équipe de Atelier Morel",
+   "cible": "26b:F26.22-R13.4-equipes-des-dossiers",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.2-equipe-du-dossier-qualite-perdue",
+   "index": 48,
+   "libelle": "Enregistrer l’équipe",
+   "cible": "26b:F26.22-R13.4-equipes-des-dossiers",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 34,
+   "libelle": "Changer la qualité",
+   "cible": "N13.1-declarer-la-qualite",
+   "raison": "changer la qualité : la fenêtre « Déclarer la qualité » (dessinée pour Sarah V.)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 40,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 42,
+   "libelle": "Équipe du dossier",
+   "cible": "26b:F26.22-N13.2-equipe-du-dossier",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 43,
+   "libelle": "Suspendre",
+   "cible": "N13.1-fiche-membre-suspendu",
+   "raison": "suspendre un membre : la fiche d’un membre suspendu (Inès B.)"
+  },
+  {
+   "page": "N13.3-retirer-un-membre",
+   "index": 49,
+   "libelle": "Retirer du cabinet",
+   "cible": "N13.1-fiche-membre-retire",
+   "raison": "membre retiré : sa fiche « retiré »"
+  },
+  {
+   "page": "N13.4-comptabilite-assistant-brouillard",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-assistant-brouillard",
+   "index": 20,
+   "libelle": "Dossiers",
+   "cible": "26b:F26.22-R13.3-dossiers-membre",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-assistant-brouillard",
+   "index": 21,
+   "libelle": "Synthèse",
+   "cible": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-double-authentification",
+   "index": 27,
+   "libelle": "Dossiers",
+   "cible": "26b:F26.22-R13.3-dossiers-membre",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-exercice-clos",
+   "index": 12,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.4-comptabilite-exercice-clos",
+   "index": 27,
+   "libelle": "Dossiers",
+   "cible": "26b:F26.22-R13.3-dossiers-membre",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-lien-insuffisant",
+   "index": 12,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.4-comptabilite-lien-insuffisant",
+   "index": 27,
+   "libelle": "Dossiers",
+   "cible": "26b:F26.22-R13.3-dossiers-membre",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-lien-insuffisant",
+   "index": 28,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N13.4-comptabilite-remise-du-fec",
+   "index": 27,
+   "libelle": "Dossiers",
+   "cible": "26b:F26.22-R13.3-dossiers-membre",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-sans-signataire",
+   "index": 12,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.4-comptabilite-sans-signataire",
+   "index": 27,
+   "libelle": "Dossiers",
+   "cible": "26b:F26.22-R13.3-dossiers-membre",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-dans-piliqi",
+   "index": 12,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-dans-piliqi",
+   "index": 27,
+   "libelle": "Dossiers",
+   "cible": "26b:F26.22-R13.3-dossiers-membre",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-dans-piliqi",
+   "index": 67,
+   "libelle": "Figer novembre",
+   "cible": "16:N16.5-fenetre-figer-novembre-dossier-cote-cabinet",
+   "raison": "W25 : production-comptable-du-cabinet.md : le chef de mission fige les mois ; fenêtre « Figer novembre » de Paul R. déjà dessinée (dossier 0427 au lieu de 0633)"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : banque du dossier tenu par le cabinet : fenêtre « Affecter une opération » d’Inès B., comme « Affecter » #55 et #57 de la même page"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+   "index": 48,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : banque du dossier tenu par le cabinet : fenêtre « Affecter une opération » d’Inès B., comme « Affecter » #55 et #57 de la même page"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+   "index": 50,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : banque du dossier tenu par le cabinet : fenêtre « Affecter une opération » d’Inès B., comme « Affecter » #55 et #57 de la même page"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+   "index": 52,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : banque du dossier tenu par le cabinet : fenêtre « Affecter une opération » d’Inès B., comme « Affecter » #55 et #57 de la même page"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+   "index": 54,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : banque du dossier tenu par le cabinet : fenêtre « Affecter une opération » d’Inès B., comme « Affecter » #55 et #57 de la même page"
+  },
+  {
+   "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+   "index": 44,
+   "libelle": "Valider",
+   "cible": "N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+   "index": 12,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+   "index": 27,
+   "libelle": "Dossiers",
+   "cible": "26b:F26.22-R13.3-dossiers-membre",
+   "raison": "La page dessinée pour ce geste"
+  }
+ ]
+}

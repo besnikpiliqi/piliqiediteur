@@ -1,0 +1,214 @@
+{
+ "lot": "W25e",
+ "ecrans": [
+  {
+   "id": "W25e-1",
+   "ecran": "Fenêtre « Confirmer avec votre mot de passe » après « Enregistrer » du nom, dans le profil de N. Roux, vendeur : le nouveau nom écrit, le mot de passe actuel demandé ; son bouton principal mène à -apres (nom changé, bandeau de réussite court, « Un changement de nom ne réécrit aucun document déjà émis »).",
+   "page_nouvelle": "N10.9-fenetre-changer-le-nom",
+   "dossier": "images-module-10",
+   "depart": {
+    "page": "N10.9-mes-vehicules",
+    "chemin": "images-module-10/N10.9-mes-vehicules.html",
+    "compte": "N. Roux, vendeur de l'établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Enregistrer",
+    "menu": "contenu"
+   },
+   "raison": "connexion-et-securite.md l. 53 (chacun change son nom, son adresse e-mail et son mot de passe en donnant son mot de passe actuel)",
+   "modeles_vus_par_un_autre_compte": [
+    "2b:P9-profil-membre-v2",
+    "2b:P4-profil-mot-de-passe-v2"
+   ],
+   "autres_boutons": [
+    "« Enregistrer » #12 de N10.9-mes-vehicules-refus-format et N10.9-mes-vehicules-vide"
+   ]
+  },
+  {
+   "id": "W25e-2",
+   "ecran": "Fenêtre « Confirmer avec votre mot de passe » après « Enregistrer » de l'adresse e-mail de contact, dans le profil de N. Roux : la nouvelle adresse de contact, le mot de passe actuel demandé ; son bouton principal mène à -apres (adresse de contact enregistrée ; un simple contact, qui ne sert pas à se connecter).",
+   "page_nouvelle": "N10.9-fenetre-changer-l-adresse-de-contact",
+   "dossier": "images-module-10",
+   "depart": {
+    "page": "N10.9-mes-vehicules",
+    "chemin": "images-module-10/N10.9-mes-vehicules.html",
+    "compte": "N. Roux, vendeur",
+    "libelle": "Enregistrer",
+    "menu": "contenu"
+   },
+   "raison": "connexion-et-securite.md l. 53 et l. 54 (seules l'adresse de connexion du propriétaire et celle d'un expert-comptable de la société demandent une confirmation par lien)",
+   "modeles_vus_par_un_autre_compte": [
+    "2b:P9-profil-membre-v2",
+    "2:P3-profil-changer-adresse"
+   ],
+   "autres_boutons": [
+    "« Enregistrer » #13 de N10.9-mes-vehicules-refus-format et N10.9-mes-vehicules-vide"
+   ]
+  },
+  {
+   "id": "W25e-3",
+   "ecran": "Fiche du modèle « Coque cuir iPhone 15 » juste après « Détacher » : la déclinaison Bleu CCU-IP15-BLE détachée, le modèle n'a plus que ses autres déclinaisons, bandeau de réussite court ; la fiche, ses documents et son stock n'ont pas changé.",
+   "page_nouvelle": "N19.12-fiche-modele-detacher-apres",
+   "dossier": "images-module-19",
+   "depart": {
+    "page": "N19.12-fiche-modele-detacher",
+    "chemin": "images-module-19/N19.12-fiche-modele-detacher.html",
+    "compte": "K. Benali, responsable de l'établissement Paris 11e · Oberkampf",
+    "libelle": "Détacher",
+    "menu": "contenu"
+   },
+   "raison": "catalogue.md l. 52 (modèle et déclinaisons)",
+   "modeles_vus_par_un_autre_compte": [
+    "19:N19.12-fiche-modele"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25e-4",
+   "ecran": "Menu du compte ouvert de J. Lambert, compte d'une inscription close : seulement « Télécharger mes données », « Votre profil » et « Déconnexion », par-dessus la page « Inscription close ».",
+   "page_nouvelle": "X1-inscription-close-menu-du-compte",
+   "dossier": "images-module-2",
+   "depart": {
+    "page": "X1-inscription-close",
+    "chemin": "images-module-2/X1-inscription-close.html",
+    "compte": "J. Lambert, compte d'une inscription close de SARL Garage Lambert",
+    "libelle": "JL J. Lambert Inscription close · SARL Garage Lambert",
+    "menu": "entete"
+   },
+   "raison": "inscription-et-verification.md l. 50",
+   "modeles_vus_par_un_autre_compte": [
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "2:P3-profil-inscription-close"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25e-5",
+   "ecran": "Modèle répété « SAS Nettoyage Pro Est » juste après « Suspendre » : état « Suspendu », plus aucun brouillon préparé tant qu'il l'est, boutons « Reprendre » et « Arrêter », bandeau de réussite court.",
+   "page_nouvelle": "N6.14-modele-repete-suspendu",
+   "dossier": "images-module-06",
+   "depart": {
+    "page": "N6.14-modele-repete",
+    "chemin": "images-module-06/N6.14-modele-repete.html",
+    "compte": "K. Benali, responsable de l'établissement Paris 11e · Oberkampf",
+    "libelle": "Suspendre",
+    "menu": "contenu"
+   },
+   "raison": "documents-de-vente.md l. 118 (un modèle répété se suspend, reprend ou s'arrête, et ne se supprime jamais)",
+   "modeles_vus_par_un_autre_compte": [
+    "06:N6.14-modele-repete"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25e-6",
+   "ecran": "Confirmation « Arrêter ce modèle répété ? » (fenêtre) sur N6.14-modele-repete : ce que fait l'arrêt (plus aucun brouillon, les factures déjà préparées restent, il ne se supprime pas et ne reprend plus), « Annuler » et « Arrêter » ; son bouton « Arrêter » mène à -apres (état « Arrêté », lecture seule, bandeau court).",
+   "page_nouvelle": "N6.14-modele-repete-arreter",
+   "dossier": "images-module-06",
+   "depart": {
+    "page": "N6.14-modele-repete",
+    "chemin": "images-module-06/N6.14-modele-repete.html",
+    "compte": "K. Benali",
+    "libelle": "Arrêter",
+    "menu": "contenu"
+   },
+   "raison": "documents-de-vente.md l. 118",
+   "modeles_vus_par_un_autre_compte": [
+    "06:N6.14-modele-repete"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25e-7",
+   "ecran": "Caisse de Montreuil juste après « Appliquer 5 % » : la remise de fidélité inscrite sur le total, marquée « Fidélité », le total du ticket recalculé une fois, ligne par ligne.",
+   "page_nouvelle": "N6.16-remise-de-fidelite-appliquee",
+   "dossier": "images-module-06",
+   "depart": {
+    "page": "N6.16-remise-de-fidelite-proposee",
+    "chemin": "images-module-06/N6.16-remise-de-fidelite-proposee.html",
+    "compte": "H. Perrin, responsable de l'établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Appliquer 5 %",
+    "menu": "contenu"
+   },
+   "raison": "catalogue.md l. 83 ; prix-et-tva.md (remise sur le total, répartie sur les lignes)",
+   "modeles_vus_par_un_autre_compte": [
+    "06:N6.16-remise-de-fidelite-proposee"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25e-8",
+   "ecran": "Profil de S. Marchetti, expert-comptable de SAS Maison Ferrand, juste après « Terminer » la mise en service de la double authentification : « Double authentification : en service », codes de secours en service, bandeau de réussite court.",
+   "page_nouvelle": "N2-profil-expert-comptable-2fa-en-service",
+   "dossier": "images-module-2",
+   "depart": {
+    "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+    "chemin": "images-module-2/N2-fenetre-mettre-service-double-authentification-e-apres.html",
+    "compte": "S. Marchetti, expert-comptable de SAS Maison Ferrand",
+    "libelle": "Terminer",
+    "menu": "contenu"
+   },
+   "raison": "connexion-et-securite.md l. 37 (un lot de codes n'est en service qu'après « Terminer »)",
+   "modeles_vus_par_un_autre_compte": [
+    "2b:P10-profil-expert-comptable-v2",
+    "2b:P7-profil-2fa-en-service-v2"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25e-9",
+   "ecran": "Fenêtre « Désactiver la double authentification » de S. Marchetti, expert-comptable de SAS Maison Ferrand, depuis son profil : mot de passe actuel et code de l'application ou code de secours ; « Désactiver » mène au profil sans double authentification.",
+   "page_nouvelle": "N2-fenetre-desactiver-double-authentification-expert-comptable",
+   "dossier": "images-module-2",
+   "depart": {
+    "page": "N2-profil-expert-comptable-2fa-en-service",
+    "chemin": "images-module-2/N2-profil-expert-comptable-2fa-en-service.html",
+    "compte": "S. Marchetti, expert-comptable de SAS Maison Ferrand",
+    "libelle": "Désactiver",
+    "menu": "contenu"
+   },
+   "raison": "connexion-et-securite.md l. 33 (la double authentification est proposée, non obligatoire, à ce compte : il peut la désactiver) et l. 36 (mot de passe actuel et code de l'application ou code de secours)",
+   "modeles_vus_par_un_autre_compte": [
+    "2b:P8-profil-2fa-desactiver-v2",
+    "2b:P10-profil-expert-comptable-v2"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25e-10",
+   "ecran": "Fenêtre « Changer d'application d'authentification » de S. Marchetti, expert-comptable de SAS Maison Ferrand : mot de passe actuel, code de l'application actuelle ou code de secours, QR code et code de la nouvelle application ; page d'après : profil avec la date du réglage de la nouvelle application et un bandeau court.",
+   "page_nouvelle": "N2-fenetre-changer-d-application-expert-comptable",
+   "dossier": "images-module-2",
+   "depart": {
+    "page": "N2-profil-expert-comptable-2fa-en-service",
+    "chemin": "images-module-2/N2-profil-expert-comptable-2fa-en-service.html",
+    "compte": "S. Marchetti, expert-comptable de SAS Maison Ferrand",
+    "libelle": "Changer d’application",
+    "menu": "contenu"
+   },
+   "raison": "connexion-et-securite.md l. 33 (la double authentification est proposée, non obligatoire, à ce compte : il peut la désactiver) et l. 36 (mot de passe actuel et code de l'application ou code de secours)",
+   "modeles_vus_par_un_autre_compte": [
+    "2b:P13-profil-changer-application",
+    "2b:P13-profil-application-changee"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25e-11",
+   "ecran": "Fenêtre « Nouveaux codes de secours » de S. Marchetti, expert-comptable de SAS Maison Ferrand : étape 1, mot de passe actuel et code de l'application ou code de secours ; page d'après : étape 2, les dix nouveaux codes montrés une seule fois, les anciens ne valant plus, « Terminer » ramène au profil.",
+   "page_nouvelle": "N2-fenetre-nouveaux-codes-de-secours-expert-comptable",
+   "dossier": "images-module-2",
+   "depart": {
+    "page": "N2-profil-expert-comptable-2fa-en-service",
+    "chemin": "images-module-2/N2-profil-expert-comptable-2fa-en-service.html",
+    "compte": "S. Marchetti, expert-comptable de SAS Maison Ferrand",
+    "libelle": "Générer de nouveaux codes",
+    "menu": "contenu"
+   },
+   "raison": "connexion-et-securite.md l. 33 (la double authentification est proposée, non obligatoire, à ce compte : il peut la désactiver) et l. 36 (mot de passe actuel et code de l'application ou code de secours)",
+   "modeles_vus_par_un_autre_compte": [
+    "2b:P14-profil-nouveaux-codes-etape-1",
+    "2b:P14-profil-nouveaux-codes-etape-2"
+   ],
+   "autres_boutons": []
+  }
+ ]
+}

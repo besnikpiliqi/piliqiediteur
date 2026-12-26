@@ -1,0 +1,127 @@
+Factures
+Annotation de maquette · ne se code pas
+Correction proposée · E7.6 · Le devis et la facture de Marion Lefèvre prennent leurs numéros dans les séries DEV-MTR-2027 et FAC-MTR-2027 de Montreuil (donnees-fixes-des-images.md l. 124 et l. 125). Aujourd'hui : « DEV-MTR-2027-000073 », « FAC-MTR-2027-000415 ». Proposé : « DEV-MTR-2027-000081 », « FAC-MTR-2027-000410 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · E7.6 · Quand le devis porte « Intervention urgente demandée par le client (pièces et travaux strictement nécessaires) », le paiement se reçoit : aucun refus, la fenêtre d'encaissement est celle de toute facture.
+R67 · devis signé hors de l'établissement (D5) : aucun paiement avant la fin du septième jour qui suit la signature, sauf intervention urgente demandée par le client.
+Données fixes · Devis de Marion Lefèvre (accepté le 01/12/2027) : « DEV-MTR-2027-000073 » devient « DEV-MTR-2027-000081 » (devis émis le 01/12/2027) (documents-de-vente.md l. 27 et l. 33 ; devis.md l. 27 ; donnees-fixes-des-images.md l. 125).
+Données fixes · Facture de Marion Lefèvre émise le 02/12/2027 à 14:12 : « FAC-MTR-2027-000415 » devient « FAC-MTR-2027-000410 » (000413 à 000415 sont du 03/12/2027) (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 124).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000410
+Facture FAC-MTR-2027-000410
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Devis signé hors de l'établissement le 01/12, avec intervention urgente demandée par le client. Le paiement se reçoit tout de suite : l'interdiction des sept jours est levée (code de la consommation, L. 221-10, 4°).
+Facture
+Numéro
+FAC-MTR-2027-000410
+Statut
+Émise
+Client
+Marion Lefèvre
+Émise le
+02/12/2027 à 14:12
+Échéance
+01/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+DEV-MTR-2027-000081 · accepté le 01/12/2027
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Dépannage : remplacement du connecteur de charge
+1
+45,00 €
+54,00 €
+—
+20 %
+45,00 €
+9,00 €
+54,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+45,00 €
+9,00 €
+Totaux et règlement
+Total HT
+45,00 €
+Total TVA
+9,00 €
+Total TTC
+54,00 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+54,00 €
+Paiements reçus
+Aucun paiement reçu.
+Encaisser
+[CHAMP f413]
+Restant dû : 54,00 € . Un encaissement fait après l'émission donne un reçu de paiement en PDF, qui n'est pas une facture et ne modifie jamais le document.
+Mode de paiement
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Montant * [CHAMP 54,00] €
+Référence [CHAMP ]
+Reçu le [CHAMP 03/12/2027]
+Encaisser
+Annuler

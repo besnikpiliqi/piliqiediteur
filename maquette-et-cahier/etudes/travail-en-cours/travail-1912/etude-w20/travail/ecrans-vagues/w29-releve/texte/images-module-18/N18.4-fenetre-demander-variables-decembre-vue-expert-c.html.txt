@@ -1,0 +1,72 @@
+Demander les variables de décembre · expert-comptable déclaré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Demander les variables de décembre : la fenêtre qui s'ouvre depuis « Demander les variables à J. Masson » de l'échange « Paie », vue par Jean P., expert-comptable déclaré : date limite et message (missions-du-cabinet.md l. 23).
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · « N'indiquez jamais le motif médical d'une absence ni ne joignez de certificat. » (missions-du-cabinet.md l. 23).
+Ajout · l'échange porte la marque « Paie » : il ne se lit que par le propriétaire et les comptes de la société qui ont l'autorisation « Paie » (comptes-et-equipe.md l. 70).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Échanges
+Troc Multimédia · échange « Paie »
+Variables de décembre 2027
+Paie
+Jean P. · expert-comptable déclaré · 01/12/2027 Demande des variables de décembre 2027, à envoyer avant le 20/12/2027.
+J. Masson · propriétaire · 02/12/2027 Variables envoyées : une prime, une absence en congés payés, une entrée le 03/01/2028 et une sortie le 31/12/2027.
+Demander les variables à J. Masson
+Relancer
+Salarié
+Prime (€)
+Heures sup.
+Absence : nature et dates
+Entrée ou sortie
+Hugo B.
+[CHAMP ]
+[CHAMP ]
+Aucune
+Congés payés
+Maladie
+Accident du travail
+Autre
+Aucune
+Lucie D.
+[CHAMP ]
+[CHAMP ]
+Congés payés · 20/12/2027 au 21/12/2027
+Sortie le 31/12/2027 · démission
+Amine K.
+[CHAMP ]
+[CHAMP ]
+Aucune
+Congés payés
+Maladie
+Accident du travail
+Autre
+Entrée le 03/01/2028 · CDI
+Demander les variables de décembre
+Troc Multimédia · échange « Paie »
+Date limite de réponse
+[CHAMP 20/12/2027]
+Le propriétaire répond avant cette date ; une relance se propose après.
+Message
+[CHAMP Bonjour, voici la demande des variables de décembre 2027. Merci de me répondre avant le 20/12.]
+N'indiquez jamais le motif médical d'une absence ni ne joignez de certificat.
+Cet échange porte la marque « Paie » : il ne se lit que par les comptes de la société qui lisent la paie.
+Annuler Envoyer la demande

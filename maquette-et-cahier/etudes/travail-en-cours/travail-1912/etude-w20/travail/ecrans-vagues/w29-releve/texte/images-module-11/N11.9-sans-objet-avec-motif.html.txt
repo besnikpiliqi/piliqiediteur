@@ -1,0 +1,105 @@
+Travaux d'inventaire · marquer sans objet
+Annotation de maquette · ne se code pas
+Nouvel écran · N11.9 · fenêtre « Marquer sans objet », ouverte par le geste du même nom sur un travail que PILIQI ne calcule pas, ici les charges constatées d'avance : un motif écrit, obligatoire ; le travail se reprend jusqu'à l'arrêté des comptes (comptabilite-cloture-banque-et-tresorerie.md l. 30, QW15-8).
+Ajout · le geste est à qui valide les travaux d'inventaire ; il porte son jeton et s'inscrit au journal d'audit de la société (comptabilite-cloture-banque-et-tresorerie.md l. 30 ; comptabilite.md l. 21 ; demandes-repetees.md l. 20).
+Retiré · le menu du geste sans objet sur l'écriture du stock et sur les dotations : elles se valident ou se corrigent, jamais sans objet (comptabilite-cloture-banque-et-tresorerie.md l. 30).
+Changé · « Charge constatée d'avance · logiciel de sauvegarde » → « Charges constatées d'avance », sans montant proposé ni bouton de validation : elles se saisissent en écritures d'inventaire, PILIQI n'en calculant aucune (comptabilite-cloture-banque-et-tresorerie.md l. 33).
+Ajout · « Reprendre » sur chaque travail sans objet, jusqu'à l'arrêté des comptes (comptabilite-cloture-banque-et-tresorerie.md l. 30).
+Changé · la bulle ne dit plus qu'une écriture d'inventaire s'extourne d'elle-même : aucune règle ne le dit.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Travaux d'inventaire
+Ajouter un travail Passer à la clôture
+Exercice 2027
+En clôture
+Exercice 2027 · terminé le 31/12/2027 · page dessinée au 10/02/2028
+Janv. Figé
+Févr. Figé
+Mars Figé
+Avr. Figé
+Mai Figé
+Juin Figé
+Juil. Figé
+Août Figé
+Sept. Figé
+Oct. Figé
+Nov. Figé
+Déc. Figé
+Travaux à faire avant la clôture
+i
+Chaque écriture d'inventaire est datée du dernier jour de l'exercice.
+Travail
+Montant proposé
+État
+Gestes
+Stock de marchandises · Paris 11e · Oberkampf Comptes 37, 6037 · État du stock au 31/12/2027 · Paris 11e · Oberkampf
+52 900,00 € variation + 1 700,00 €
+Validé
+–
+Stock de marchandises · Montreuil · Croix-de-Chavaux Comptes 37, 6037 · État du stock au 31/12/2027 · Montreuil · Croix-de-Chavaux
+49 650,00 € variation + 1 750,00 €
+Validé
+–
+Stock de marchandises · Vincennes · Château Comptes 37, 6037 · État du stock au 31/12/2027 · Vincennes · Château
+45 570,00 € variation + 2 370,00 €
+À faire
+Valider
+Facture non parvenue · honoraires de décembre Comptes 408, 44586 · Honoraires du cabinet comptable, décembre 2027
+1 320,00 €
+Validé
+–
+Facture à établir · maintenance de décembre Comptes 418, 44587 · Contrat de maintenance Opérateur Mobile Exemple, décembre 2027
+2 880,00 €
+Validé
+–
+Charges constatées d'avance Comptes 486 · Se saisissent à la main : PILIQI n'en calcule aucune.
+–
+À faire
+Sans objet
+Dotations aux amortissements de 2027 Comptes 681 · Tableau des immobilisations de 2027
+11 162,42 €
+À faire
+Valider
+Produits constatés d'avance Comptes 487 · Aucun produit encaissé ne couvre une période après le 31/12/2027.
+–
+Sans objet
+Reprendre
+Dépréciation des stocks Comptes 397 · Se saisit à la main d'après le comptage : PILIQI n'en calcule aucune.
+–
+Sans objet
+Reprendre
+Créances douteuses et provisions Comptes 416, 491, 15 · Aucune créance douteuse ni risque provisionné.
+–
+Sans objet
+Reprendre
+Marquer sans objet
+Charges constatées d'avance · exercice 2027
+Motif
+Aucune charge payée en 2027 ne couvre une période après le 31/12/2027.
+Obligatoire. Le travail se reprend jusqu'à l'arrêté des comptes.
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Marquer sans objet

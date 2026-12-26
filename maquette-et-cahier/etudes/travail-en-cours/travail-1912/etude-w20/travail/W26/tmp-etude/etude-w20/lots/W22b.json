@@ -1,0 +1,21 @@
+{
+ "lot": "W22b",
+ "ecrans": [
+  {
+   "id": "W22b-1",
+   "ecran": "Étape 5 « Révision visée » de la clôture d'un dossier dont la lettre de mission signée ne prévoit pas la présentation des comptes : « Sans objet », la clôture n'attend pas la révision, qui reste possible.",
+   "page_nouvelle": "N17.1-cloture-etape-5-revision-sans-objet",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "N17.1-cloture-etape-5-comptes-arretes",
+    "chemin": "images-module-17/N17.1-cloture-etape-5-comptes-arretes.html",
+    "compte": "signataire (Claire D.)",
+    "libelle": "Étape suivante",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 54",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

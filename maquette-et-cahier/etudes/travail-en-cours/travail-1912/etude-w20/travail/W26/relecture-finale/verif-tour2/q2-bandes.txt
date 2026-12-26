@@ -1,0 +1,234 @@
+50 pages
+== images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Lebrun le 02/12/2027 » (dossier 0633), s’ajoute aux 42 lignes, dont les nombres passent à 43 (« À faire », « Tout », « Tous les dossiers »), 13 (« Pour information ») et 5 (« Lebrun Mobile ») (cabinets
+== images-module-03/F3.15-a-traiter-echeance-vers-le.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     2), « Accueil » marquée, les 42 lignes de l’accueil gardées
+     les quatre lignes « Préparer la TVA de novembre » disent « échéance vers le 21/12 » (0427), « vers le 17/12 » (0512), « vers le 19/12 » (0641) et « vers le 2
+     Changé · les compteurs suivent la nouvelle ligne : « À faire » 43 (la tuile, la carte, « Tout » et « Tous les dossiers »), « Pour information » 13 et « Lebrun Mobile » 5
+     la ligne de bande « les 42 lignes de l’accueil gardées » et les chiffres de 42 de la bande au-dessus sont ceux d’avant cette ligne (cabinets
+== images-module-03/R3.5-menu-du-cabinet-version-des-regles.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     les lignes de cette bande qui le datent du 28/12/2026 ne valent plus (cabinets
+== images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html | tuile [[42, '8 urgentes']] | Tout 42 | PI 12 | LM 5 | lignes 42
+     Ajout · « À faire » passe de 43 à 42 et « Pour information » de 13 à 12
+== images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+== images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+== images-module-13/R13.1-accueil-proprietaire.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · tuiles : « À traiter », « Pièces à comptabiliser », « Opérations bancaires » et « Échéances sous 20 jours » deviennent « À faire », « Pièces à traiter », « Opérations à affecter » et « Échéances des 20 jours »
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de R15
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-15/R15.2-a-faire-du-cabinet.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     , propriétaire : 42 lignes, filtrées par urgence et par dossier
+     ses 29 lignes deviennent des lignes de l’« À faire » (voir la page « À traiter retiré »)
+     1 et son bouton « Voir les 30 actions » se fondent dans cette carte : leurs cinq lignes y sont déjà
+     la tuile « À faire » passe de 7 à 42
+     Changé · les compteurs suivent la nouvelle ligne : « À faire » 43 (la tuile, la carte, « Tout » et « Tous les dossiers »), « Pour information » 13 et « Lebrun Mobile » 5
+     les chiffres de 42 que disent les lignes de la bande au-dessus sont ceux d’avant cette ligne (cabinets
+     Changé · la ligne « la tuile « À faire » passe de 7 à 42 » ne vaut plus, pas plus que les « 42 lignes » de la première ligne : la tuile et la carte « À faire » disent 43, avec la ligne « Pour information » de 0633 ajoutée plus haut (cabinets
+== images-module-18/F18.2-R13.1-accueil-proprietaire.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-18/F18.2-R15.2-a-faire-du-cabinet.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · les compteurs suivent la nouvelle ligne : « À faire » 43 (la tuile, la carte, « Tout » et « Tous les dossiers »), « Pour information » 13 et « Lebrun Mobile » 5 (cabinets
+== images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+== images-module-18/N18.2-revue-annuelle-vigilance-dossier.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+== images-module-1d/images-module-13-R13.1-accueil-proprietaire.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · tuiles : « À traiter », « Pièces à comptabiliser », « Opérations bancaires » et « Échéances sous 20 jours » deviennent « À faire », « Pièces à traiter », « Opérations à affecter » et « Échéances des 20 jours »
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de R15
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-1d/images-module-15-R15.2-a-faire-du-cabinet.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     , propriétaire : 42 lignes, filtrées par urgence et par dossier
+     ses 29 lignes deviennent des lignes de l’« À faire » (voir la page « À traiter retiré »)
+     1 et son bouton « Voir les 30 actions » se fondent dans cette carte : leurs cinq lignes y sont déjà
+     la tuile « À faire » passe de 7 à 42
+     Changé · les compteurs suivent la nouvelle ligne : « À faire » 43 (la tuile, la carte, « Tout » et « Tous les dossiers »), « Pour information » 13 et « Lebrun Mobile » 5
+     les chiffres de 42 que disent les lignes de la bande au-dessus sont ceux d’avant cette ligne (cabinets
+     Changé · la ligne « la tuile « À faire » passe de 7 à 42 » ne vaut plus, pas plus que les « 42 lignes » de la première ligne : la tuile et la carte « À faire » disent 43, avec la ligne « Pour information » de 0633 ajoutée plus haut (cabinets
+== images-module-1d/images-module-18-F18.2-R13.1-accueil-proprietaire.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · les compteurs suivent la nouvelle ligne : « À faire » 43 (la tuile, la carte, « Tout » et « Tous les dossiers »), « Pour information » 13 et « Lebrun Mobile » 5 (cabinets
+== images-module-1d/images-module-21-R21.1-menu-du-cabinet-donnees-personnelles.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-1d/images-module-24-R24.2-accueil-du-cabinet-espace-du-cabinet.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     2-a-faire-du-cabinet : 43 entrées, dont 8 urgentes
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     Les compteurs restent 43 : tuile « 43 · 8 urgentes », carte, « Tout », « Tous les dossiers » (tableau-de-bord
+     La ligne « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43 (cabinets
+== images-module-1d/images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire.html | tuile [[44, '8 urgentes']] | Tout 44 | PI 13 | LM 5 | lignes 44
+     2-a-faire-du-cabinet : 43 entrées, dont 8 urgentes
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 44 »
+     2-a-faire-du-cabinet : 43 entrées, dont 8 urgentes » et « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le co
+     Cette page montre 44 entrées, les 43 de F18
+== images-module-1d/images-module-25-R25.2-menu-du-cabinet-assistance-de-piliqi.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26-N26.2-maintenance-bandeau-cabinet.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26-N26.3-trop-de-demandes-cabinet.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26-N26.4-connexion-cabinet-perdue.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-informations-legales.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-ouvert.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-ouverture-de-session.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-trois-cartes.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-une-carte.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · tuiles : « À traiter », « Pièces à comptabiliser », « Opérations bancaires » et « Échéances sous 20 jours » deviennent « À faire », « Pièces à traiter », « Opérations à affecter » et « Échéances des 20 jours »
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de R15
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-21/R21.1-menu-du-cabinet-donnees-personnelles.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-24/N24.2-fenetre-changer-moyen-paiement-cabinet-exemple.html | tuile [[44, '8 urgentes']] | Tout 44 | PI 13 | LM 5 | lignes 44
+== images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     2-a-faire-du-cabinet : 43 entrées, dont 8 urgentes
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     Les compteurs restent 43 : tuile « 43 · 8 urgentes », carte, « Tout », « Tous les dossiers » (tableau-de-bord
+     La ligne « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43 (cabinets
+== images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html | tuile [[44, '8 urgentes']] | Tout 44 | PI 13 | LM 5 | lignes 44
+     2-a-faire-du-cabinet : 43 entrées, dont 8 urgentes
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 44 »
+     2-a-faire-du-cabinet : 43 entrées, dont 8 urgentes » et « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le co
+     Cette page montre 44 entrées, les 43 de F18
+== images-module-25/R25.2-menu-du-cabinet-assistance-de-piliqi.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+== images-module-26/N26.2-maintenance-bandeau-cabinet.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26/N26.3-trop-de-demandes-cabinet.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26/N26.4-connexion-cabinet-perdue.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26/R26.1-menu-du-compte-du-cabinet-ouvert.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26/R26.2-carte-de-notification-cabinet-ouverture-de-session.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26/R26.2-carte-de-notification-cabinet-trois-cartes.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26/R26.2-carte-de-notification-cabinet-une-carte.html | tuile [[46, '9 urgentes']] | Tout 46 | PI 14 | LM 5 | lignes 46
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de F18
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+     Changé · les lignes que cette page ajoute en tête de l’« À faire » gardent leur place, devant les 43 lignes de F18
+     « Tout 43 » → « Tout 46 »
+     Changé · les lignes de bande « Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes… » et « Changé · les lignes que cette page ajoute en tête de l’« À faire » … ne sont pas comptées dans les 43, comme le compteur « 7 » d’avant ne les comptait pas (cab
+     Cette page montre 46 entrées, les 43 de F18
+== images-module-26b/F26.22-R13.1-accueil-proprietaire.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Changé · tuiles : « À traiter », « Pièces à comptabiliser », « Opérations bancaires » et « Échéances sous 20 jours » deviennent « À faire », « Pièces à traiter », « Opérations à affecter » et « Échéances des 20 jours »
+     Changé · la tuile et la carte « À faire » passent à 43 entrées, dont 8 urgentes, celles de R15
+     Retiré · la carte « Vos priorités » et son bouton « Voir les 30 actions » : leurs cinq lignes sont dans l’« À faire », seul endroit où se rassemble ce qui reste à faire (tableau-de-bord
+== images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html | tuile [[42, '8 urgentes']] | Tout 42 | PI 12 | LM 5 | lignes 42
+     Données fixes · « À faire » 43 devient 42, « Pour information » 13 devient 12, « Café Rivoli » 1 devient 0
+== images-module-26b/N26.22-noter-date-fin-relation-avec-client.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+     Données fixes · Café Rivoli, SIREN 009 663 345, lien terminé le 30/11/2027 à l’initiative du client, comme l’« À faire »
+== images-module-26b/N26.22-revue-annuelle-vigilance-dossier-apres.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43
+== images-module-26b/N26.22-revue-annuelle-vigilance-dossier.html | tuile [[43, '8 urgentes']] | Tout 43 | PI 13 | LM 5 | lignes 43

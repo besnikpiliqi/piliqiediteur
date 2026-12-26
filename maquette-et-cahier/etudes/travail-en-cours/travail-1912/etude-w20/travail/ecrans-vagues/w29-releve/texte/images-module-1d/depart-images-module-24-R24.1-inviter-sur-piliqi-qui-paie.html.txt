@@ -1,0 +1,67 @@
+Inviter sur PILIQI : qui paie l'abonnement
+Annotation de maquette · ne se code pas
+Modernisé · Fenêtre « Inviter sur PILIQI » du cabinet, vue par Claire D., signataire : la phrase qui dit qui paie l'abonnement du client.
+Ajout · « Votre client paie son propre abonnement à PILIQI, dès la validation de sa société. » (cabinets.md l. 120).
+Q24.3, recommandation appliquée (a) · chaque société paie son propre abonnement, y compris le client d'un cabinet : le cabinet ne paie pour aucun client et ne voit rien de ses établissements comptés (cabinets.md l. 120).
+Données fixes · SARL Boulangerie des Quais (dossier 0719, SIREN 004 981 270) et sa fenêtre sont celles de R13.3 ; le style est celui des écrans du cabinet.
+Données fixes · numéros et codes d'exemple corrigés (code d'activité).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+SARL Boulangerie des Quais
+Dossier 0719 · SIREN 004 981 270
+Invitation envoyée Inviter sur PILIQI
+Le dossier
+État
+Invitation envoyée
+SIREN
+004 981 270
+Établissement de facturation
+Cabinet Exemple · Lyon (siège)
+Activité
+Boulangerie-pâtisserie · 4 salariés
+Équipe du dossier
+Composer l'équipe
+CD Claire D. Signataire
+Inviter sur PILIQI
+SARL Boulangerie des Quais · dossier 0719
+Le client n'est pas encore inscrit sur PILIQI. L'invitation part à l'adresse ci-dessous ; elle vaut 7 jours.
+Votre client paie son propre abonnement à PILIQI, dès la validation de sa société.
+Établissements à ouvrir au lien (répertoire Sirene)
+[CASE cochee] Boulangerie des Quais · Lyon 2e SIRET 004 981 270 00012 · activité principale 10.71H
+[CASE cochee] Boulangerie des Quais · Villeurbanne SIRET 004 981 270 00020 · activité principale 10.71H
+Activités à cocher pour chaque établissement
+[CASE cochee] Vente de produits de boulangerie
+[CASE] Restauration sur place
+Adresse e-mail de la personne invitée
+[CHAMP [adresse masquée]]
+L'invitation lui est envoyée ; la création du compte du client lui revient.
+Annuler Envoyer l'invitation

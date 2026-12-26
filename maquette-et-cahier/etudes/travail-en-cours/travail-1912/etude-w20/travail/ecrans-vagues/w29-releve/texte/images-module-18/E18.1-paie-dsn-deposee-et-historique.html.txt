@@ -1,0 +1,184 @@
+Paie · DSN déposée et historique
+Annotation de maquette · ne se code pas
+Ajout · 095 « Paie » après le dépôt de la DSN de novembre, vu par J. Morel (état illustratif du 13/12/2027) : la DSN notée et l'historique des douze derniers mois.
+Ajout · « Déposée le 13/12/2027 » : « Notée par Sarah V., au titre du mandat de Claire D., signataire du dossier » ; le nom et la qualité du signataire s'enregistrent (D2 ; missions-du-cabinet.md l. 29).
+Ajout · « DSN des mois passés » : janvier à octobre, chacune déposée et son compte rendu en pièce (D2 ; missions-du-cabinet.md l. 28).
+Données fixes · dépôt noté le lundi 13/12/2027 : état illustratif, la maquette actuelle est ancrée au 03/12/2027.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Paie
+7 salariés · bulletins, DSN et charges sociales gérés par Sarah V.
+Décembre 2027 : vos variables
+[CHAMP 0427]
+Salarié
+Prime (€)
+Heures sup.
+Absences (jours)
+J. Morel Président (assimilé salarié)
+[CHAMP ]
+[CHAMP ]
+[CHAMP ]
+L. Garnier Chef d'atelier · CDI
+[CHAMP 500,00]
+[CHAMP ]
+[CHAMP ]
+T. Bernard Menuisier · CDI
+[CHAMP 300,00]
+[CHAMP 6]
+[CHAMP ]
+K. Diallo Menuisier · CDI
+[CHAMP 300,00]
+[CHAMP ]
+[CHAMP 1]
+M. Petit Menuisière poseuse · CDI
+[CHAMP 300,00]
+[CHAMP ]
+[CHAMP ]
+N. Faure Poseur · CDI
+[CHAMP 300,00]
+[CHAMP 4]
+[CHAMP ]
+C. Roux Assistante · CDI 80 %
+[CHAMP 300,00]
+[CHAMP ]
+[CHAMP ]
+Message pour Sarah V. Prime de fin d'année pour l'équipe. Atelier fermé du 24 au 31 décembre (congés payés).
+Envoyer les variables de décembre
+Avant le 20/12 · bulletins le 23/12 · virements le 29/12
+Novembre 2027
+Bulletins 7 bulletins publiés le 26/11
+Net versé le 29/11 17 144,23 €
+DSN de novembre Prête · dépôt avant le 15/12
+Charges sociales prélevées le 15/12 13 462,77 €
+En clair Le 15 décembre, l'Urssaf, la caisse de retraite et la DGFiP (prélèvement à la source) prélèvent les montants déclarés dans la DSN de novembre.
+Pièces de paie de novembre
+Déposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet. PILIQI ne calcule aucun bulletin : le journal de paie se fait dans le logiciel du cabinet, et la remise des bulletins aux salariés reste à l'employeur. Remettez-les à vos salariés : PILIQI ne les leur envoie pas.
+7 bulletins de paie · PDF remis aux salariés par l'employeur, hors de PILIQI
+Ouvrir
+Journal de paie de novembre 2027 · PDF d'où sont repris les montants de chaque salarié
+Ouvrir
+Fichier de la DSN de novembre et son compte rendu
+Ouvrir
+Déposer les pièces de paie
+DSN de novembre
+Déposée le 13/12/2027
+Notée le 13/12/2027 par Sarah V., au titre du mandat de Claire D., signataire du dossier. Compte rendu en pièce.
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Ouvrir le compte rendu
+DSN des mois passés
+Mois
+État
+Compte rendu
+octobre 2027
+Déposée le 12/11/2027
+Ouvrir le compte rendu
+septembre 2027
+Déposée le 12/10/2027
+Ouvrir le compte rendu
+août 2027
+Déposée le 10/09/2027
+Ouvrir le compte rendu
+juillet 2027
+Déposée le 12/08/2027
+Ouvrir le compte rendu
+juin 2027
+Déposée le 12/07/2027
+Ouvrir le compte rendu
+mai 2027
+Déposée le 11/06/2027
+Ouvrir le compte rendu
+avril 2027
+Déposée le 12/05/2027
+Ouvrir le compte rendu
+mars 2027
+Déposée le 12/04/2027
+Ouvrir le compte rendu
+février 2027
+Déposée le 12/03/2027
+Ouvrir le compte rendu
+janvier 2027
+Déposée le 12/02/2027
+Ouvrir le compte rendu
+Bulletins de novembre 2027
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+J. Morel Président (assimilé salarié)
+6 000,00 €
+1 290,00 €
+478,33 €
+4 231,67 €
+L. Garnier Chef d'atelier · CDI
+3 650,00 €
+803,00 €
+150,50 €
+2 696,50 €
+T. Bernard Menuisier · CDI
+2 900,00 €
+638,00 €
+56,27 €
+2 205,73 €
+K. Diallo Menuisier · CDI
+2 430,00 €
+534,60 €
+0,00 €
+1 895,40 €
+M. Petit Menuisière poseuse · CDI
+2 900,00 €
+638,00 €
+75,03 €
+2 186,97 €
+N. Faure Poseur · CDI
+2 750,00 €
+605,00 €
+42,24 €
+2 102,76 €
+C. Roux Assistante · CDI 80 %
+2 340,00 €
+514,80 €
+0,00 €
+1 825,20 €
+Total
+22 970,00 €
+5 023,40 €
+802,37 €
+17 144,23 €

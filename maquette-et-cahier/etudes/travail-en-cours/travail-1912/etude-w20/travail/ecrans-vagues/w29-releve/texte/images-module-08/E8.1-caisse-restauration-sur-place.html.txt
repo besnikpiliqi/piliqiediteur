@@ -1,0 +1,90 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E8.1 · Sur la caisse d'un établissement « Restauration », le champ « Mode de la vente » (« Sur place » ou « À emporter ») apparaît au-dessus des lignes ; chaque ligne garde le mode et le taux qu'il lui donne : ici « Sur place », tout à 10 % (un menu, deux cafés, une eau).
+Q8.1 , choix par défaut a : le mode « Sur place » ou « À emporter » de la vente s'applique d'office à chaque ligne et se change ligne par ligne ; le ticket regroupe ses lignes par mode et par taux.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LP Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Mode de la vente
+Sur place
+À emporter
+Le mode de la vente s'applique à chacune de ses lignes et leur donne leur taux.
+Produit
+Sur place · 10 %
+Produit [CHAMP Menu du jour] MENU-JOUR
+Quantité * [CHAMP 2]
+PU HT [CHAMP 17.73]
+PU TTC * [CHAMP 19.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Produit
+Sur place · 10 %
+Produit [CHAMP Café] CAFE
+Quantité * [CHAMP 2]
+PU HT [CHAMP 2.27]
+PU TTC * [CHAMP 2.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Produit
+Sur place · 10 %
+Produit [CHAMP Eau minérale 1 L] EAU-1L
+Quantité * [CHAMP 1]
+PU HT [CHAMP 3.18]
+PU TTC * [CHAMP 3.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 43,18 € · TVA 4,32 € · Total TTC 47,50 €
+Règlement
+Total à payer 47,50 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 47,50] €
+Ajouter un mode de paiement
+Encaisser

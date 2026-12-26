@@ -1,0 +1,67 @@
+Méthodes · modèle désactivé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Modèles d'écritures · modèle désactivé : la ligne « Échéance d'emprunt » passée « Désactivé le 03/12/2027 », avec « Réactiver » et le message « Modèle désactivé. » (methodes-du-cabinet.md l. 17 et l. 22 à 25 ; equipe-du-cabinet.md l. 52).
+Ajout · l'onglet « Modèles d'écritures » de la page « Méthodes du cabinet », que le propriétaire du cabinet règle seul ; le tableau dit le nom, le journal proposé, le nombre de lignes, la version et l'état de chaque modèle (methodes-du-cabinet.md l. 17 et l. 23).
+Ajout · « Désactiver » retire le modèle des choix et « Réactiver » l'y remet, sans fenêtre, chacun avec son jeton ; un modèle ne se supprime pas, et un modèle changé ne touche aucune écriture déjà créée (methodes-du-cabinet.md l. 18 à 20).
+Données fixes · les trois modèles, leurs journaux, leurs nombres de lignes et leurs dates sont inventés ; PILIQI n'en livre aucun (methodes-du-cabinet.md l. 23).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Un modèle prépare un brouillard dans un dossier ; il ne valide rien et ne change aucune écriture déjà créée.
+Modèle désactivé.
+Nouveau modèle
+Nom Journal Lignes Version du État Gestes
+Loyer mensuel
+OD
+3
+01/12/2027
+Actif
+Changer Désactiver
+Échéance d'emprunt
+OD
+4
+15/10/2027
+Désactivé le 03/12/2027
+Changer Réactiver
+Salaires du mois
+OD
+5
+02/09/2027
+Désactivé le 15/11/2027
+Changer Réactiver

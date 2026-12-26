@@ -1,0 +1,96 @@
+Lettrage
+Annotation de maquette · ne se code pas
+Correction proposée · Page « Lettrage » de N11.6 avec un lettrage partiel : un paiement qui ne solde pas la facture se lettre, il reste un solde à lettrer (D3). Numéro F16.23 proposé : l'étude s'arrête à F16.22.
+Changé · « Les lignes choisies ne s'équilibrent pas : écart de 4 353,20 €. » (« Lettrer » refusé) devient « Ce lettrage est partiel : il reste 353,20 € à lettrer. » : le lettrage partiel porte un code en minuscules, le total un code en majuscules (comptabilite.md l. 97).
+Changé · les lignes non lettrées montrent la facture et le virement reçu : une facture et un paiement qui ne la solde pas se lettrent partiellement ; « Lettrer » est offert.
+Ajout · « Délettrer » inscrit une nouvelle ligne qui annule la précédente, l'historique restant entier ; le lettrage créé par PILIQI (facture et paiement) est signé « PILIQI », tout autre lettrage est proposé, jamais créé seul (D3).
+D3 · le lettrage est une ligne d'une table à part, jamais une écriture modifiée.
+Données fixes · Facture du 27/11/2027 d'Opérateur Mobile Exemple (157,51 €, payée par chèque le 30/11/2027) : « FAC-MTR-2027-000393 » → « FAC-MTR-2027-000397 », sur la ligne de la facture et sur celle de son paiement (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 124).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Lettrage
+Compte de tiers
+Compte
+411 · Clients
+4117 · Clients, retenues de garantie
+401 · Fournisseurs
+4191 · Clients, acomptes reçus
+Compte auxiliaire
+[CHAMP OPEX · Opérateur Mobile Exemple]
+Lignes non lettrées
+Non lettrée
+Date
+Numéro
+Libellé
+Débit
+Crédit
+[CASE cochee]
+23/10/2027
+VT-MTR 000354
+Facture FAC-MTR-2027-000391 · Opérateur Mobile Exemple
+1 353,20
+–
+[CASE]
+02/11/2027
+VT-PAR 000302
+Facture FAC-PAR-2027-000301 · Opérateur Mobile Exemple
+3 000,00
+–
+[CASE cochee]
+02/12/2027
+BQ01 000477
+Virement reçu · Opérateur Mobile Exemple
+–
+1 000,00
+Lignes choisies 2 Somme 353,20 € D
+Ce lettrage est partiel : il reste 353,20 € à lettrer.
+Lettrer Délettrer Proposer
+Lignes lettrées
+i
+PILIQI lettre de lui-même une facture et les paiements ou avoirs qui la soldent : ce qui reste ici est ce qu'aucun paiement ne solde encore.
+Date
+Numéro
+Libellé
+Débit
+Crédit
+Lettre
+[CASE]
+27/11/2027
+VT-MTR 000396
+Facture FAC-MTR-2027-000397 · Opérateur Mobile Exemple
+157,51
+–
+EE
+[CASE]
+30/11/2027
+CA-CHQ-MTR 000085
+Paiement de FAC-MTR-2027-000397 par chèque · Opérateur Mobile Exemple
+–
+157,51
+EE

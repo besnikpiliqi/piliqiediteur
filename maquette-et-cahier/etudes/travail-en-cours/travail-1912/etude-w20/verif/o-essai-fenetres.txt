@@ -1,0 +1,5 @@
+1280 : 956 pages à fenêtre ouvertes, 578 fenêtres plus hautes que l’écran ou à corps défilant (molette essayée)
+390 : 956 pages à fenêtre ouvertes, 664 fenêtres plus hautes que l’écran ou à corps défilant (molette essayée)
+erreurs 10
+  1280 #p-26-29 N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable : voile changé en lien
+  1280 #p-26-34 N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc : voile changé en lien

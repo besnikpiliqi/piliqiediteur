@@ -1,0 +1,347 @@
+Charge FAC-CAB-2027-000294
+Annotation de maquette · ne se code pas
+Exemple · Les honoraires sont un service, mais le fournisseur a opté pour les débits : le mois de TVA proposé est celui de la pièce, novembre 2027, sans « à confirmer au paiement » (règle « Charges et TVA »).
+Proposition de Claude · Aucune règle ne dit qui valide la charge des honoraires du cabinet lui-même : elle est dessinée « À valider » comme toute charge, le cabinet la valide, sans traitement à part.
+Proposition de Claude · La charge née d'une facture reçue, avec son lien « Voir la facture reçue » et sa fenêtre de lecture, est la suite de « Importer en charge », qu'aucune règle n'écrit : elle est dessinée comme la charge de l'écran E9.7, avec les natures et les montants proposés, que le comptable corrige.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · Facture reçue de Cabinet Exemple du 19/11/2027 (Montreuil · Croix-de-Chavaux, 450,00 € HT, 90,00 € de TVA, 540,00 € TTC) : « CE-2027-1147 » → « FAC-CAB-2027-000294 », partout sur la page, titre compris (QM70, option a) (documents-de-vente.md l. 27, l. 28 et l. 33 ; production-comptable-du-cabinet.md l. 28 ; donnees-fixes-des-images.md l. 88 (QM48, option a) ; donnees-fixes-des-images.md l. 120).
+Données fixes · Désignation de la facture FAC-CAB-2027-000294 : « Honoraires de la mission courante, novembre 2027 : tenue des comptes et déclaration de TVA » → « Honoraires complémentaires, novembre 2027 : tenue de la comptabilité de Montreuil · Croix-de-Chavaux » (ligne de la facture et « Lignes et totaux par taux ») ; là où la page l'écrit, « Mission de novembre 2027 » devient « Honoraires complémentaires de novembre 2027 ». Le forfait de novembre de SAS Mobile Express est la facture FAC-CAB-2027-000293 (QM70, option a) (donnees-fixes-des-images.md l. 120).
+Changé · « 000 996 538 » → « 009 900 119 » (SIREN de Cabinet Exemple) (registre.json, société CAB (m01.js, numeros-fictifs.json)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Charges
+Charges validées en 2027
+156 855,23 €
+Hors taxes · 164 charges validées
+TVA récupérée
+28 740,80 €
+Sur les charges validées
+À valider par le cabinet
+1
+dont 0 pièce sans chiffres
+Renvoyées par le cabinet
+0
+Rien en attente d'une correction
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Rennes · Rénovation
+Vincennes · Château
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Supprimer un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+·
+Électricité
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Entretien et réparations
+✓
+·
+✓
+·
+✓
+·
+✓
+·
+✓
+·
+·
+·
+Fournitures
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Carburant
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Hébergement
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Cadeaux
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Transport de personnes
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Abonnements et logiciels
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+! À valider
+Honoraires Pièce du 19/11/2027
+Cabinet Exemple N° FAC-CAB-2027-000294 Plateforme agréée
+Montreuil · Croix-de-Chavaux
+540,00 €
+90,00 € proposée
+Total du mois 1 charge chiffrée sur 1
+540,00 €
+90,00 €
+Charge à valider
+Honoraires · Cabinet Exemple · FAC-CAB-2027-000294
+Cette charge est née de la facture reçue FAC-CAB-2027-000294 par la plateforme agréée. Elle attend la validation de votre comptable : la TVA déductible ci-dessous est une proposition, qu'il confirme ou corrige.
+Type de charge Honoraires
+Fournisseur Cabinet Exemple
+SIREN du fournisseur 009 900 119
+N° de la pièce FAC-CAB-2027-000294
+Date de la pièce 19/11/2027
+Établissement Montreuil · Croix-de-Chavaux
+Origine Plateforme agréée
+Date de paiement Pas encore saisie
+Mois de TVA proposé Novembre 2027
+Autoliquidation Aucune
+Fournisseur qui a opté pour les débits Oui, la pièce porte l'option
+Mois de la pièce, sans « à confirmer au paiement » : le fournisseur a opté pour les débits.
+Nature de la ligne
+Taux
+HT
+TVA
+TTC
+TVA déductible proposée
+Honoraires complémentaires, novembre 2027 : tenue de la comptabilité de Montreuil · Croix-de-Chavaux Nature : Toute la TVA de la ligne Des honoraires n'ont pas de nature particulière.
+20 %
+450,00 €
+90,00 €
+540,00 €
+90,00 €
+TVA de la pièce 90,00 €
+TVA déductible proposée 90,00 €
+Part non récupérable 0,00 € reste dans le coût
+Coût de la charge 450,00 € HT, hors TVA déduite
+La TVA déductible de chaque ligne est la TVA de la pièce du fournisseur multipliée par le pourcentage de sa nature, arrondie une seule fois au centime, jamais au-dessus de cette TVA.
+Facture reçue d'origine Fermer

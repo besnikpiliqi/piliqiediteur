@@ -1,0 +1,375 @@
+Ajouter une charge · expert-comptable déclaré · PILIQI
+Annotation de maquette · ne se code pas
+Changé · Menu de gauche de l'expert-comptable déclaré : « Factures reçues », « Paie » et « Juridique » disparaissent, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Nouvel écran · Ajouter une charge, vu par Jean P., expert-comptable déclaré : la fenêtre que le clic sur la case vide « Loyer, décembre 2027 » ouvre au-dessus de « Charges » de Troc Multimédia, type et mois déjà choisis (charges-et-tva.md l. 25).
+Ajout · Les champs de la fenêtre du propriétaire : pièce, type, fournisseur, n° et date de la pièce, date de paiement, établissement, autoliquidation, une ligne par taux, note (charges-et-tva.md l. 29 à 35, 37).
+Ajout · « Mois de TVA » et « TVA déductible » se saisissent : le mois est fixé par qui valide les charges, et le comptable corrige toujours les propositions, alors que le client les voit sans les écrire (charges-et-tva.md l. 36 et 60).
+Ajout · Phrase grise : avec ses chiffres et sa pièce, la charge qu'ajoute l'expert-comptable déclaré, qui peut la valider, naît validée (charges-et-tva.md l. 19).
+Ajout · « Ajouter la charge » remplace « Enregistrer (à valider par le comptable) » du propriétaire (charges-et-tva.md l. 19).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Charges
+Charges validées en 2027
+46 943,84 €
+Hors taxes · 92 charges validées
+TVA récupérée
+8 717,50 €
+Sur les charges validées
+À valider par le cabinet
+3
+Déposées par la société
+Renvoyées par le cabinet
+0
+Aucune
+3 charges attendent votre validation
+Vous validez, renvoyez avec un mot ou corrigez les charges de la société, dans les établissements de votre déclaration.
+Valider les 3 charges
+Voir les charges à valider
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Nantes · Talensac
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Véhicule de tourisme (achat, location, entretien)
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Autres
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI Talensac N° LOY-11 Plateforme agréée
+Nantes · Talensac
+2 520,00 €
+420,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° CE-2027-11-0655 Plateforme agréée
+Toute la société
+780,00 €
+130,00 €
+Corriger
+! À valider
+Véhicule de tourisme (achat, location, entretien) Pièce du 25/11/2027
+Garage du Port N° GP-27-3310 Saisie du client · J. Masson
+Toute la société
+426,00 €
+0,00 € sur 71,00 €
+Valider
+Renvoyer
+! À valider
+Publicité Pièce du 22/11/2027
+Régie Pub Ouest N° RPO-2027-1187 Plateforme agréée
+Toute la société
+576,00 €
+96,00 €
+Valider
+Renvoyer
+! À valider
+Autres Pièce du 30/11/2027
+Place de marché en ligne (Irlande) N° PDM-COM-11-2027-TM · établi hors de France Saisie du client · J. Masson
+Toute la société
+412,80 €
+82,56 €
+Valider
+Renvoyer
+Total du mois
+4 714,80 €
+728,56 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+1 277,11 €
+ventes nettes des avoirs
+TVA déductible
+1 426,00 €
+achats 876,00 € + charges validées 550,00 €
+TVA du mois (réelle)
+-148,89 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+-244,89 €
+avec 178,56 € de TVA de charges à valider
+TVA du trimestre après le report du crédit : 4e trimestre 2027
+TVA collectée
+TVA déductible
+TVA du trimestre
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+5 298,00 €
+3 387,59 €
+1 910,41 €
+600,00 €
+1 310,41 €
+0,00 €
+Estimation, avec les charges à valider
+5 380,56 €
+3 566,15 €
+1 814,41 €
+600,00 €
+1 214,41 €
+0,00 €
+TVA du trimestre 1 910,41 € − crédit reporté 600,00 € = 1 310,41 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.
+Ajouter une charge
+[CHAMP soc]
+La pièce (PDF, JPEG ou PNG)
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Facultative pour l'enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Elle remplace la pièce d'avant.
+Type de charge *
+Loyer
+Électricité
+Gaz
+Eau
+Téléphone et internet
+Assurances
+Honoraires
+Entretien et réparations
+Fournitures
+Carburant
+Véhicule de tourisme (achat, location, entretien)
+Hébergement
+Repas et réceptions
+Cadeaux
+Transport de personnes
+Frais bancaires
+Publicité
+Transport de marchandises
+Sous-traitance
+Location de matériel
+Formation
+Abonnements et logiciels
+Autres
+Fournisseur [CHAMP ] Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n'est créée.
+N° de la pièce [CHAMP ] Facultatif pour un ticket.
+Date de la pièce * [CHAMP 2027-12-01]
+Date de paiement [CHAMP ]
+Mois de TVA [CHAMP 2027-12] Proposé depuis les dates, à confirmer au paiement ; vous fixez le mois définitif.
+Établissement concerné
+Toute la société
+Nantes · Talensac
+[CASE] Fournisseur établi hors de France
+Autoliquidation : la ligne se saisit HT, sa TVA est à la fois due et déductible, sans effet sur la TVA à payer.
+Une ligne par taux
+Taux *
+20 %
+10 %
+8,5 %
+5,5 %
+2,1 %
+0 % ou sans TVA
+HT [CHAMP ]
+TVA [CHAMP ]
+TTC [CHAMP ]
+TVA déductible [CHAMP ] Proposée selon la nature de la ligne : toute la TVA d'un loyer.
+Ajouter un autre taux
+[CHAMP 1] [CHAMP 1] [CHAMP 0655] [CHAMP 0]
+Note
+Avec ses chiffres et sa pièce, la charge que vous ajoutez est validée aussitôt.
+Ajouter la charge
+Annuler

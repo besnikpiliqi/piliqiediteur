@@ -1,0 +1,151 @@
+Comptes : colonne « Paie » (administrateur d'une sélection)
+Annotation de maquette · ne se code pas
+Ajout · 101 « Comptes », écran de la maquette vivante : une ligne d'exemple, C. Lemoine, administrateur de deux établissements, montre la cellule « Ses établissements ».
+Ajout · colonne « Paie » entre « Établissements » et « Statut » : « Oui » pour le propriétaire et l'administrateur de tous les établissements qui ont l'autorisation « Paie », « — » pour les autres (comptes-et-equipe.md l. 66).
+Ajout · pour un administrateur d'une sélection d'établissements coché « Paie », la cellule dit « Ses établissements » : il lit « Rémunérations » pour ses seuls établissements employeurs, jamais « Mon cabinet » (comptes-et-equipe.md l. 66 ; comptes-et-equipe.md l. 67).
+Ajout · entrée « Données personnelles » au menu : propriétaire et administrateur de tous les établissements (donnees-personnelles.md l. 20).
+Q21.3, recommandation appliquée (a) · l'administrateur d'une sélection d'établissements qui a « Paie » ouvre « Rémunérations » pour ses établissements employeurs seulement.
+Données fixes · écran figé de la maquette vivante (9 comptes) ; la ligne C. Lemoine, son identifiant et ses deux établissements sont inventés et n'existent pas dans la maquette (états illustratifs) ; l'ancienne image de « Comptes et rôles » (101) garde l'ancien vocabulaire des établissements : elle n'est pas reprise.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Comptes
+SAS Mobile Express · 10 comptes
+Créer un administrateur N
+Rôle
+Tous
+Propriétaire
+Vendeur
+Observateur
+Responsable
+Administrateur
+Statut
+Tous
+Actif
+Suspendu
+Retiré
+[CASE] Mot de passe encore l'identifiant
+[CHAMP ] /
+Nom
+Identifiant
+Rôle
+Établissements
+Ajout Paie
+i
+Il lit la paie de ses seuls établissements employeurs, dans « Rémunérations ». Le propriétaire et l'administrateur de tous les établissements qui ont « Paie » la lisent pour toute la société.
+Statut
+À surveiller
+Actions
+S. Haddad
+48207913
+Propriétaire
+Tous les établissements
+Oui
+Actif
+—
+Fiche
+A. Morin
+31872064
+Vendeur
+Paris 11e · Oberkampf
+—
+Actif
+Mot de passe : l'identifiant Jamais connecté
+Fiche
+B. Lemaire
+19573640
+Vendeur
+Paris 11e · Oberkampf
+—
+Retiré
+—
+Fiche
+E. Caron
+62905318
+Observateur
+Vincennes · Château
+—
+Suspendu
+—
+Fiche
+H. Perrin
+26581430
+Responsable
+Montreuil · Croix-de-Chavaux
+—
+Actif
+—
+Fiche
+K. Benali
+57360928
+Responsable
+Paris 11e · Oberkampf
+—
+Actif
+—
+Fiche
+L. Fontaine
+73019482
+Administrateur
+Tous les établissements
+Oui
+Actif
+—
+Fiche
+R. Diallo
+84126537
+Vendeur
+Montreuil · Croix-de-Chavaux
+—
+Actif
+—
+Fiche
+T. Girard
+90437215
+Vendeur
+Vincennes · Château
+—
+Actif
+—
+Fiche
+C. Lemoine
+35618204
+Administrateur
+Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux
+Ses établissements
+Actif
+—
+Fiche
+Affichage de 1 à 10 sur 10 résultats
+par page
+25

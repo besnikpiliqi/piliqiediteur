@@ -1,0 +1,36 @@
+{
+ "W19a": {
+  "titre": "Inscription au guichet unique notée, vente à distance au taux du pays du client",
+  "intro": [
+   "Une correction de N7.8 (la carte du guichet unique sur la page du seuil), trois fenêtres et états nouveaux de N7.8 (noter l’inscription, la société inscrite, noter la fin), trois écrans nouveaux N7.14 (créer une facture au taux de la Belgique, la vente refusée faute d’inscription, la fiche de la facture) et une page à part nouvelle de la page TVA de la société (le lien vers le guichet unique). Chaque texte se recopie tel quel.",
+   "Données fixes communes : SAS Mobile Express, numéro de TVA FR07005569900 ; S. Haddad, propriétaire ; seuil des ventes à distance dépassé en 2026 (14 000,00 €), case cochée le 08/01/2027 ; inscription au guichet unique demandée le 08/01/2027, date d’effet le 01/04/2027 ; à Montreuil · Croix-de-Chavaux, H. Perrin, responsable de l’établissement. Les pages N7.14 de la vente refusée et N7.8 de W19a-1 et W19a-2 montrent la société pas encore inscrite."
+  ],
+  "captures": [
+   "`bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W19a images-module-07 N7.8-ventes-a-distance-seuil-depasse N7.8-ventes-a-distance-noter-l-inscription N7.8-ventes-a-distance-inscrite-au-guichet-unique N7.8-ventes-a-distance-noter-la-fin-de-l-inscription N7.14-creer-facture-vente-a-distance-taux-du-pays N7.14-creer-facture-vente-a-distance-refusee N7.14-fiche-facture-vente-a-distance-taux-du-pays`",
+   "`bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W19a images-module-1d images-module-07-E7.9-tva-de-la-societe-guichet-unique`"
+  ]
+ },
+ "W19b": {
+  "titre": "Déclarations du guichet unique, leur dépôt et leur paiement notés",
+  "intro": [
+   "Six écrans nouveaux N7.15, tous partis de N7.9-ventes-dans-l-union : la page « Guichet unique (OSS) » et ses déclarations par trimestre, la déclaration à déposer, la fenêtre « Noter le dépôt », la déclaration déposée qui reste à payer, la fenêtre « Noter le paiement » et la déclaration en retard ; puis la galerie de la partie 7, avec les pages nouvelles de W19a et de W19b. W19b se dessine après W19a. Chaque texte se recopie tel quel.",
+   "Données fixes communes : SAS Mobile Express, inscrite au guichet unique depuis le 01/04/2027, numéro de TVA FR07005569900 ; S. Haddad, propriétaire ; déclaration du 4e trimestre 2027, date limite le 31/01/2028, total à payer 842,41 €, vue le 10/01/2028 (à déposer), le 24/01/2028 (dépôt noté), le 25/01/2028 (paiement) ou le 03/02/2028 (en retard) ; la liste est vue le 03/12/2027."
+  ],
+  "captures": [
+   "`bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W19b images-module-07 N7.15-guichet-unique-oss N7.15-declaration-oss-prete N7.15-declaration-oss-noter-le-depot N7.15-declaration-oss-deposee N7.15-declaration-oss-noter-le-paiement N7.15-declaration-oss-en-retard`",
+   "`images-module-07/index.html` ne se capture pas (galerie)."
+  ]
+ },
+ "W19c": {
+  "titre": "Le guichet unique dans l’espace du cabinet",
+  "intro": [
+   "Deux corrections d’écrans du cabinet, qui avaient retiré le guichet unique quand PILIQI ne le tenait pas (QM47) : la pastille des réglages fiscaux de 0702 (E3.11) et son échéance du 31/01/2028 (E3.13) ; un écran nouveau N14.5, l’onglet « TVA » d’un dossier avec ses déclarations du guichet ; la galerie de la partie 14. Chaque texte se recopie tel quel.",
+   "Données fixes communes : Cabinet Exemple ; dossier 0702 SAS Maison Ferrand, mission « Déclarations OSS trimestrielles », Paul R. chef de mission ; dossier 0633 SAS Lebrun Mobile, vu par Inès B., collaboratrice comptable ; tout est vu le 03/12/2027."
+  ],
+  "captures": [
+   "`bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W19c images-module-03 E3.11-dossier-fiche-fiscalite-reglages-de-la-societe E3.13-echeancier-sans-jour-de-depot`",
+   "`bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W19c images-module-14 N14.5-guichet-unique-oss-cabinet`",
+   "`images-module-14/index.html` ne se capture pas (galerie)."
+  ]
+ }
+}

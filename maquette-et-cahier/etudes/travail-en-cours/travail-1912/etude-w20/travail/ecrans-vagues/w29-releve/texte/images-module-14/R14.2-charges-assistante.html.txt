@@ -1,0 +1,334 @@
+Charges · assistante
+Annotation de maquette · ne se code pas
+Changé · « TVA du mois (estimation) » refaite d'après les charges à valider de la page : Bois du Jura BJ-44512 (TVA 204,00 €) et Fret Express FE-27-4488 (TVA 56,00 €), soit 5 287,00 − 260,00 = 5 027,00 € et une TVA déductible estimée de 9 285,00 € ; elle valait 4 916,00 € (371,00 € de moins que la TVA réelle) quelles que soient les charges à valider (charges-et-tva.md l. 20 ; donnees-fixes-des-images.md l. 261).
+Corrigé le 21/12/2026 · même écran que la page de la société, celui de la maquette unique, avec tout ce que l'écran modernisé y avait ajouté ; seuls les gestes suivent les droits du rôle (charges-et-tva.md l. 12).
+Modernisé · Charges d'Atelier Morel (écran 114) vues par Sarah V., assistante : elle saisit, elle ne valide pas.
+Changé · le bandeau « Écran proposé par le cabinet » n'est plus montré (F14.1) ; sous les onglets, la page est l'écran de la maquette unique : tuiles, filtres « Période », « Vue » et « Établissement », « Télécharger », « Ajouter une charge », « Ce qui est déjà saisi », « Charges de novembre 2027 » et « La TVA du mois ».
+Retiré · « Types de charge » et « Ajouter un type » : seul le comptable qui valide les charges règle les types de la société ; l'assistante, qui ne valide pas, ne les a pas (charges-et-tva.md l. 31, changée le 21/12/2026).
+Changé · « La TVA du mois » reprend l'écran d'origine : son texte, ses quatre tuiles et le tableau « Réelle / Estimation » à la place de la phrase « TVA du mois après le report du crédit » (charges-et-tva.md l. 124).
+Ajout · pas de « Valider », de « Renvoyer » ni de « Corriger » pour l'assistante, qui saisit sans valider ; « Ajouter une charge », « Modifier » et « Supprimer » restent, et l'icône de la pièce se lit encore (charges-et-tva.md l. 20 ; equipe-du-cabinet.md l. 39).
+F14.11 · l'onglet « Ventes et achats » existe aussi pour ce client, seul onglet absent de l'ancienne image 114.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Rôle de Sarah V. dans 0427 : « Assistante pose des questions et saisit les charges, sans rien valider » → « Assistante Gestionnaire de paie pose des questions et saisit les charges, sans rien valider » ; barre du dossier : « Contrôles Juridique Conseil et IS » → « Contrôles Paie et DSN Conseil et IS » (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 ; equipe-du-cabinet.md l. 45 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0427, vue par Sarah V., assistante et gestionnaire de paie : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » s'ouvrent ; « Juridique » dit seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Espace relié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Assistante Gestionnaire de paie pose des questions et saisit les charges, sans rien valider
+Charges validées en 2027
+38 214,80 €
+Hors taxes · 84 charges validées
+TVA récupérée
+6 903,10 €
+Sur les charges validées
+À valider
+2
+Déposées, à valider par le cabinet
+Renvoyées à la société
+1
+En attente d'une correction
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Atelier Morel · Grands Champs
+Télécharger
+Ajouter une charge
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv. J
+Févr. F
+Mars M
+Avr. A
+Mai M
+Juin J
+Juil. J
+Août A
+Sept. S
+Oct. O
+Nov. N
+Déc. D
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Fournitures
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+↩
+·
+Transport de marchandises
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Autres
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI du Commerce N° ATM-LOY-11 Saisie du comptable
+1 850,00 €
+308,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 05/11/2027
+Énergie Locale N° EL-2027-9120 Plateforme agréée
+412,00 €
+68,70 €
+! À valider
+Fournitures Pièce du 09/11/2027
+Bois du Jura N° BJ-44512 Saisie du comptable
+1 224,00 €
+204,00 €
+! À valider
+Transport de marchandises Pièce du 17/11/2027
+Fret Express N° FE-27-4488 Plateforme agréée
+336,00 €
+56,00 €
+Total du mois
+3 822,00 €
+636,70 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+14 312,00 €
+ventes nettes des avoirs
+TVA déductible
+9 025,00 €
+achats et charges validées
+TVA du mois (réelle)
+5 287,00 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+5 027,00 €
+avec les 2 charges à valider
+TVA du mois après le report du crédit : Novembre 2027
+TVA collectée
+TVA déductible
+TVA du mois
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+14 312,00 €
+9 025,00 €
+5 287,00 €
+0,00 €
+5 287,00 €
+0,00 €
+Estimation, avec les charges à valider
+14 312,00 €
+9 285,00 €
+5 027,00 €
+0,00 €
+5 027,00 €
+0,00 €
+TVA du mois 5 287,00 € − crédit reporté 0,00 € = 5 287,00 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.

@@ -1,0 +1,63 @@
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #43 -> #44 « Affecter »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #45 -> #46 « Affecter »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #48 -> #49 « Affecter »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #51 -> #52 « Affecter »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #53 -> #54 « Affecter »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #42 -> #43 « Valider »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #44 -> #45 « Valider »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #50 -> #51 « Valider »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #52 -> #53 « Valider »
+w20.json : déplacée : N16.7-plan-standard-du-cabinet #32 -> #36 « Désigner un autre compte »
+w20.json : déplacée : N16.7-plan-standard-du-cabinet #33 -> #37 « Désigner un autre compte »
+w20.json : déplacée : N16.7-plan-standard-du-cabinet #35 -> #39 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #37 -> #43 « Fermer »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #38 -> #44 « Annuler »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #39 -> #45 « Désigner ce compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #29 -> #35 « Ajouter une subdivision »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #34 -> #40 « Désigner un compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard-apres #29 -> #35 « Ajouter une subdivision »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard-apres #34 -> #40 « Désigner un compte »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #41 -> #42 « Valider les 4 propositions prêtes »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #60 -> #61 « Classer »
+w20.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #61 -> #62 « Classer »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #37 -> #43 « Fermer »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #38 -> #44 « Annuler »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #39 -> #45 « Ajouter la subdivision »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #29 -> #35 « Ajouter une subdivision »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #34 -> #40 « Désigner un compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard-apres #29 -> #35 « Ajouter une subdivision »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard-apres #34 -> #40 « Désigner un compte »
+w20.json : déplacée : N16.7-modele-de-la-plaquette #31 -> #35 « Enregistrer le modèle »
+w20.json : déplacée : N16.7-modele-de-la-plaquette-apres #31 -> #35 « Enregistrer le modèle »
+w20.json : déplacée : N16.7-plan-standard-du-cabinet #31 -> #35 « Ajouter une subdivision »
+w20.json : déplacée : N16.7-plan-standard-du-cabinet #36 -> #40 « Désigner un compte »
+w20.json : déplacée : N16.7-plan-standard-du-cabinet #34 -> #38 « Désigner un autre compte »
+w20.json : déplacée : N16.7-plan-standard-du-cabinet #37 -> #41 « Désigner un autre compte »
+w20.json : déplacée : N16.7-plan-standard-du-cabinet #38 -> #42 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #30 -> #36 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #31 -> #37 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #32 -> #38 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #33 -> #39 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #35 -> #41 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard #36 -> #42 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard-apres #30 -> #36 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard-apres #31 -> #37 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard-apres #32 -> #38 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard-apres #33 -> #39 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard-apres #35 -> #41 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-ajouter-subdivision-plan-standard-apres #36 -> #42 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #30 -> #36 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #31 -> #37 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #32 -> #38 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #33 -> #39 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #35 -> #41 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard #36 -> #42 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard-apres #30 -> #36 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard-apres #31 -> #37 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard-apres #32 -> #38 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard-apres #33 -> #39 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard-apres #35 -> #41 « Désigner un autre compte »
+w20.json : déplacée : N16.7-fenetre-designer-compte-plan-standard-apres #36 -> #42 « Désigner un autre compte »
+decisions.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #58 -> #59 « Arrêter l’état au 30/11 »
+decisions.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #62 -> #63 « Ouvrir »
+decisions.json : déplacée : R16.4-banque-tenue-par-mon-cabinet #63 -> #64 « Ouvrir »

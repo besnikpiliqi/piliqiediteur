@@ -1,0 +1,16 @@
+E-mail · première connexion d'un compte
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+E-mail 8 · première connexion d'un compte, au propriétaire.
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+M. Joseph s'est connecté pour la première fois
+De
+PILIQI [adresse d'envoi]
+À
+[adresse masquée]
+Objet
+M. Joseph s'est connecté pour la première fois
+P PILIQI
+Bonjour,
+Le compte de M. Joseph (responsable) s'est connecté pour la première fois à la SAS Maison Ferrand, le 03/12/2027 à 09:05.
+PILIQI · [dénomination de l'éditeur] · Politique de confidentialité

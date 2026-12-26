@@ -1,0 +1,32 @@
+Courrier recommandé : récupération de l'accès du propriétaire
+Annotation de maquette · ne se code pas
+Nouvel écran · Le courrier recommandé au représentant légal, au siège : le code, sa page, « valable 30 jours », l'opposition de sept jours.
+Ajout · la demande (date, nom de la personne), le code et sa page, « valable 30 jours », « Une fois le code saisi, les comptes de votre société ont sept jours pour s'opposer. », « Si vous n'avez rien demandé, ne saisissez pas ce code et écrivez à l'éditeur. » (administration-de-l-editeur.md l. 47).
+Ajout · l'information du représentant légal (RGPD, art. 14) : qui écrit, quelles données, d'où elles viennent, combien de temps, ses droits (inscription-et-verification.md l. 33).
+D4 · le courrier part comme celui de la vérification, au représentant légal, au siège inscrit au registre (administration-de-l-editeur.md l. 46).
+Données fixes · le code est fictif ; les coordonnées de l'éditeur restent entre crochets.
+Changé · « Nom de la personne : J. Aubry » devient « Nom de la personne : S. Haddad » : le demandeur est S. Haddad, représentant légal de SAS Mobile Express dans la base ; l'adresse du destinataire du courrier (« 4 place de la Croix-de-Chavaux, 93100 Montreuil ») n'a pas changé (maquette/demo/fictif/m01.js l. 70 ; donnees-fixes-des-images.md l. 116).
+Données fixes · SAS Mobile Express prend, dans l'espace de l'éditeur, l'identité de la base : siège 112 rue Oberkampf, 75011 Paris ; représentant légal S. Haddad ; validée le 08/01/2027 ; quatre établissements (donnees-fixes-des-images.md l. 116 ; QM63, option a).
+Changé · adresse du destinataire du courrier : « à l'attention de S. Haddad, 4 place de la Croix-de-Chavaux, 93100 Montreuil » devient « à l'attention de S. Haddad, 112 rue Oberkampf, 75011 Paris », le siège inscrit de SAS Mobile Express, où part le courrier recommandé ; la ligne de cette bande qui disait que l'adresse « n'a pas changé » ne vaut plus (administration-de-l-editeur.md l. 46 ; donnees-fixes-des-images.md l. 116).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+[Dénomination de l'éditeur]
+[adresse du siège de l'éditeur]
+Lettre recommandée avec avis de réception
+Remise contre signature au destinataire en personne
+Au représentant légal
+de SAS Mobile Express
+à l'attention de S. Haddad
+112 rue Oberkampf
+75011 Paris
+Récupération de l'accès du propriétaire
+Le 29/11/2027, une personne a demandé à l'éditeur de PILIQI : récupération de l'accès du propriétaire , pour la société SAS Mobile Express (SIREN 005 569 900). Nom de la personne : S. Haddad.
+Si cette demande vient de vous
+Saisissez le code ci-dessous sur la page indiquée. Il est valable 30 jours et ne sert qu'une fois.
+K7Q2-XD9M-4PTH
+Page : https://piliqi.example/code · ou scannez le code QR ci-dessous.
+Une fois le code saisi, les comptes de votre société ont sept jours pour s'opposer.
+Si vous n'avez rien demandé
+Ne saisissez pas ce code et écrivez à l'éditeur.
+Vos données (RGPD, art. 14)
+[Dénomination de l'éditeur] vous écrit parce qu'une demande concerne votre société. Données : votre nom, votre qualité et l'adresse du siège, lus au registre national des entreprises. Durée : le temps de la procédure. Vos droits : accès, rectification, opposition, auprès de l'éditeur ; réclamation à la CNIL.

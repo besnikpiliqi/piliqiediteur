@@ -1,0 +1,155 @@
+Facture FAC-MTR-2027-000395
+Annotation de maquette · ne se code pas
+C9.1, recommandation appliquée (a) : une facture rejetée ou refusée pour un autre motif que l'erreur de routage s'annule par un avoir interne non transmis, puis se refait en nouvelle facture, au lieu du redépôt sous le même numéro ; seul un rapport de validation en erreur avant tout dépôt, ou le refus ROUTAGE_ERR, garde le même numéro. (règle : facture-electronique.md, « Annuler et refaire » : toute facture rejetée (213) ou refusée par le client (210) autre que pour erreur de routage ou erreur de conversion s'annule par un avoir interne, jamais transmis, puis se refait ; décision de Claude, option recommandée, 13/12/2026.)
+Ajout · C9.1 · Une facture refusée par le client pour une erreur dans le document (« Taux de TVA erroné ») : « Annulez-la par un avoir et refaites-la. » et le geste « Annuler et refaire » ; une facture refusée pour erreur de routage garde « Retransmettre ».
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+Changé · colonne « État » : « Déposée », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte ( fi-badge success ) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « État » : « En préparation », écrit sans pastille (1 ligne) → le même mot dans sa pastille bleue ( fi-badge info ) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « État » : « Refusée », écrit sans pastille (1 ligne) → le même mot dans sa pastille rouge ( fi-badge danger ) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000395
+Facture FAC-MTR-2027-000395
+Annuler et refaire
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture refusée par le client : Taux de TVA erroné. Annulez-la par un avoir et refaites-la.
+Facture
+Numéro
+FAC-MTR-2027-000395
+Statut
+Envoyée
+Client
+Opérateur Mobile Exemple
+Émise le
+22/11/2027 à 11:41
+Échéance
+22/12/2027
+Créée par
+R. Diallo
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SMS-A15
+Smartphone Galaxy A15 128 Go
+6
+165,83 €
+199,00 €
+—
+20 %
+995,00 €
+199,00 €
+1 194,00 €
+ECO-BT
+Écouteurs Bluetooth
+8
+33,25 €
+39,90 €
+—
+20 %
+266,00 €
+53,20 €
+319,20 €
+VTR-IP15
+Verre trempé iPhone 15
+4
+12,42 €
+14,90 €
+—
+20 %
+49,67 €
+9,93 €
+59,60 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 310,67 €
+262,13 €
+Totaux et règlement
+Total HT
+1 310,67 €
+Total TVA
+262,13 €
+Total TTC
+1 572,80 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+1 572,80 €
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+État de la transmission
+Refusée par le client
+Référence de dépôt
+SPDP-20271122-000395
+Motif en clair
+Taux de TVA erroné
+Historique de la transmission
+Quand
+État
+Détail
+22/11/2027 à 11:41
+En préparation
+Conversion en Factur-X
+22/11/2027 à 11:42
+Déposée
+statut 200 · référence de dépôt reçue
+23/11/2027 à 09:40
+Refusée par le client
+statut 210 · Taux de TVA erroné

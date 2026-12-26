@@ -1,0 +1,87 @@
+Comptabilité du dossier · tenue par le cabinet · banque
+Annotation de maquette · ne se code pas
+Modernisé · écran 147 « Banque » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l'espace du cabinet.
+Changé · filtres « À traiter / Rapprochées / Toutes », « Valider les 11 propositions prêtes », « Valider », « Affecter », « Voir la pièce », « Demander au client » et « État de rapprochement » gardés, au style du cabinet.
+Ajout · les gestes suivent le rôle : « Valider » et « Affecter » au collaborateur comptable et au-dessus ; l'assistant et la consultation lisent ; « Demander au client » (question au client) à qui lit la banque. (règle : equipe-du-cabinet.md l. 33 à 40).
+Retiré · le bandeau « Écran proposé par le cahier des charges » (démonstration).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · « compte 512 » → « compte 512000 », et « 627000 », « 627800 » et « 613200 » restent : dans un dossier, le compte de banque du plan standard de Cabinet Exemple est 512000 (production-comptable-du-cabinet.md l. 18 ; nouveau-piliqi.md l. 34 ; donnees-fixes-des-images.md l. 91).
+Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « 08/01/2027 » devient « 10/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Stock et occasions · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable
+Opérations bancaires
+À traiter 16
+Rapprochées 23
+Toutes 39
+Valider les 11 propositions prêtes
+PRLV SEPA SCI DU COMMERCE LOYER DEC 02/12 · Loyer mensuel (bail commercial, quittance de décembre) → 613200 Loyers immobiliers −2 760,00 € Valider Affecter
+REMISE CB 29-30/11 (TPE BOUTIQUE) 01/12 · Pièce reçue, à comptabiliser d'abord : Caisse de la boutique Z-11-5 +2 316,56 € Voir la pièce
+VIR PLACE DE MARCHE VERSEMENT 16-30/11 01/12 · Aucune proposition +1 737,12 € Valider Affecter
+FRAIS TENUE DE COMPTE NOVEMBRE 30/11 · Frais bancaires (règle habituelle) → 627000 Services bancaires −22,00 € Valider Affecter
+COMMISSIONS CB NOVEMBRE 30/11 · Commission carte bancaire → 627800 Commissions sur cartes bancaires −191,94 € Valider Affecter
+CB EMBALLAGES EXPRESS 28/11 29/11 · Aucune facture ni pièce correspondante −58,80 € Demander au client Affecter
+PRLV SEPA TELECOM PRO TP-11-2027-LM 28/11 · Facture TP-11-2027-LM · Télécom Pro : lettrage automatique −102,00 € Valider Affecter
+VIR ECO-ORGANISME BONUS REPARATION 10/2027 26/11 · Remboursement des bonus réparation d'octobre → 467300 Éco-organisme : bonus réparation à recevoir +475,00 € Valider Affecter
+Afficher 8 de plus
+État de rapprochement
+Solde du relevé bancaire au 30/11/2027
+49 885,18 €
+Opérations du relevé pas encore comptabilisées (13)
+−22 218,19 €
+Chèques émis, pas encore débités (0)
+0,00 €
+Solde du compte 512000 « Banque » en comptabilité
+27 666,99 €

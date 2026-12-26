@@ -1,0 +1,99 @@
+Identification enregistrée · mise en place du dossier 0719 · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Identification du client enregistrée : la mise en place du dossier 0719 après l'enregistrement de l'identification : l'étape 1 est faite, « 1 sur 6 étapes faites », et « Envoyer pour signature » devient possible, la lettre de mission ne se signant qu'une fois l'identification et le niveau de risque enregistrés (equipe-du-cabinet.md l. 30).
+Ajout · la page est celle de Claire D., propriétaire du cabinet et signataire du dossier, qui lit la vigilance ; le chef de mission et le collaborateur comptable y déposent des éléments sans la lire, et le client ne la voit jamais (equipe-du-cabinet.md l. 49).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d'audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers
+› Dossier 0719
+0719
+SARL Boulangerie des Quais
+Boulangerie-pâtisserie · 4 salariés · Société commerciale à l'IS · invitation envoyée le 28/11/2027
+Mise en place · 1/6 Invitation envoyée CD
+Mise en place
+Fiche du dossier
+Lettre de mission
+Identification enregistrée
+Dossier 0719 : niveau de risque « Moyen », vigilance standard, mission acceptée.
+Mise en place du dossier
+Piliqi a déjà paramétré le dossier ; il reste les étapes qui demandent le client ou le cabinet.
+1 sur 6 étapes faites
+Étapes
+1
+Identification du client (vigilance LCB-FT)
+Pièce d'identité du dirigeant, bénéficiaires effectifs, niveau de risque : à faire avant d'accepter la mission.
+Identification enregistrée : niveau de risque « Moyen », vigilance standard, mission acceptée.
+Fait
+2
+Lettre de mission
+Générée à partir du type de dossier et des missions cochées, signée électroniquement par le client.
+Relire
+Envoyer pour signature
+3
+Bilan d'ouverture
+Le bilan de clôture de l'exercice précédent, importé d'un FEC ou d'une balance, ou saisi, contrôlé puis validé par le cabinet.
+Préparer le bilan d'ouverture
+4
+Mandats et accès
+Ce que le client confie au cabinet pour déclarer et payer à sa place.
+[CASE] Mandat de télétransmission (EDI) sur impots.gouv
+[CASE] Accès à l'espace professionnel (avis de CFE, compte fiscal)
+[CASE] Mandat SEPA pour les honoraires
+5
+Espace Piliqi du client
+Le client relie son espace : pièces, factures et messages se synchronisent avec le cabinet.
+Inviter le client
+6
+Banque
+Partage du compte bancaire (DSP2) depuis l'espace du client : relevés quotidiens et rapprochements automatiques.
+Après la liaison
+Paramétré automatiquement
+Fait
+Plan comptable Plan comptable général (règlement ANC 2014-03 modifié, dont le règlement ANC 2022-06)
+Journaux Achats, Ventes, Banque, Opérations diverses
+TVA CA3 mensuelle
+Déclaration annuelle Liasse 2065 et annexes
+Exercice 01/01/2027 – 31/12/2027
+Facturation électronique : réception depuis le 01/09/2026, émission et e-reporting depuis le 01/09/2026 pour les grandes entreprises et les ETI, depuis le 01/09/2027 pour les PME et les microentreprises, par la plateforme agréée reliée à Piliqi.
+Règles 2027.4 : les changements de loi s'appliquent seuls à ce dossier.
+Prochaines obligations
+15/12/2027 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance
+19/01/2028 TVA de décembre 2027 (CA3) Puis chaque mois · télétransmise après l'accord du client
+15/03/2028 Acompte d'impôt sur les sociétés n°1 Puis le 15/06, le 15/09 et le 15/12
+03/05/2028 Liasse 2065 et annexes · exercice 2027 Télétransmise par le cabinet · 15 jours de plus en EDI
+15/05/2028 Solde de l'impôt sur les sociétés 2027 Relevé 2572, calculé avec la liasse
+30/06/2028 Approbation des comptes 2027 Dans les six mois de la clôture, puis dépôt au greffe

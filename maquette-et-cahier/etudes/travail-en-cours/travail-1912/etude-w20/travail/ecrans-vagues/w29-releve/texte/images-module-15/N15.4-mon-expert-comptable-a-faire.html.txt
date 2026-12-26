@@ -1,0 +1,49 @@
+Mon expert-comptable
+Annotation de maquette · ne se code pas
+Nouvel écran · écran « Mon expert-comptable » d'une société qui n'a pas de cabinet lié, dessiné à l'aspect de 089, 090 et 091.
+Q15.1, recommandation appliquée (a) · Nouvel écran · société sans cabinet lié, expert-comptable déclaré : une entrée « Mon expert-comptable » avec trois vues, « À faire », « Messages » et « Documents », pour le propriétaire, l'administrateur en lecture et, pour la paie, les comptes qui la lisent (comptes-et-equipe.md, l. 68 ; echanges-cabinet-client.md, l. 22).
+Ajout · mêmes cartes que 089 : questions sur les pièces et demandes, relance reçue, « En retard », formulaire de réponse avec les règles de fichiers (N15.3).
+Note · la société de la démonstration a aussi un cabinet lié : le groupe « Mon cabinet » est ici remplacé pour montrer une société qui n'en a pas ; les noms et les dates sont des données de la démonstration.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon expert-comptable proposé
+À faire
+Messages
+Documents
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Mon expert-comptable · Cabinet Voisin
+À faire
+Jean P., expert-comptable déclaré par la société · CABINET VOISIN (dénomination du répertoire Sirene) · Qualité non vérifiée par PILIQI.
+Question sur une pièce Avant le 10/12 JP Jean P. · 02/12 à 14:30
+Rachat n° RB-NTE-2027-0415
+Le bon n° 0415 est resté sans papier signé : pouvez-vous le retrouver ?
+Pièce : rachat n° RB-NTE-2027-0415 du 05/11/2027 · 98,00 € · établissement « Nantes · Talensac ».
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse
+Question En retard · 01/12 Relancé le 03/12/2027 JP Jean P. · 24/11 à 10:15
+Écart de caisse du 12/11
+La clôture du 12/11 montre un écart de 18,00 € : à quoi correspond-il ?
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse
+Déjà traité
+Justificatif du dépôt-vente n° 31 Document · demandé par Jean P. le 08/11/2027 Traitée

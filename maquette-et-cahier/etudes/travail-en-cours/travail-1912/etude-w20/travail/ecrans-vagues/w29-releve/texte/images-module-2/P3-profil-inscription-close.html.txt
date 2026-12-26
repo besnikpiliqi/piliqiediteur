@@ -1,0 +1,23 @@
+Profil
+Annotation de maquette · ne se code pas
+Changé · page redessinée pour J. Lambert, SARL Garage Lambert, inscription close, sur l'en-tête de la page « Inscription close » : ni menu de gauche, ni recherche, ni cloche ; identifiant, adresse de connexion retirée, mot de passe et double authentification en service (inscription-et-verification.md l. 50 ; connexion-et-securite.md l. 34 et l. 53).
+Données fixes · identifiant 61 304 728, dernière connexion le 05/12/2027 à 09:12, mot de passe choisi le 05/11/2027, double authentification réglée le 06/11/2027 : états illustratifs de J. Lambert, au lieu de ceux de C. Ferrand.
+Changé · le nom « Inscription close · SARL Garage Lambert » se lit entier dans le bouton du compte : sa largeur passe de 210 à 240 px ; aucun texte ne change (ecrans.md l. 65).
+P PILIQI Administration de la société
+JL J. Lambert Inscription close · SARL Garage Lambert
+Votre profil
+Inscription close · SARL Garage Lambert
+Votre compte
+JL
+J. Lambert
+Propriétaire
+Votre identifiant de connexion 61 304 728
+Dernière connexion 05/12/2027 à 09:12
+Adresse e-mail de connexion
+L'inscription de votre société est close : votre compte n'a plus d'adresse de connexion et s'ouvre seulement avec votre identifiant.
+Mot de passe
+Votre mot de passe Choisi le 05/11/2027, à l'inscription. Au moins 8 caractères ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres.
+Changer le mot de passe
+Double authentification
+Double authentification : en service Application d'authentification réglée le 06/11/2027, à votre première connexion : votre rôle l'exige. Codes de secours : 10 sur 10 disponibles.
+En service

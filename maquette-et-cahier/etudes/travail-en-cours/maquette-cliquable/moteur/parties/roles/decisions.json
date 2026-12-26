@@ -1,0 +1,643 @@
+{
+ "partie": "roles",
+ "commencer": "REF-1-menu-proprietaire-espace-de-la-societe",
+ "regles": [
+  {
+   "cle": "menu|*",
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "entrée du menu complet de ce compte : reliée par relier.py à l'écran de ce compte, ou du même rôle, dans les autres parties"
+  },
+  {
+   "cle": "contenu|*↕|",
+   "decision": "affichage",
+   "raison": "tri d'une colonne : le résultat reste sur la page"
+  },
+  {
+   "cle": "contenu|*",
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "geste du fond de la page de référence : son écran est dessiné dans les parties, la page de référence ne sert qu'au menu"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 22:C21b.2-menu-de-l-administrateur-d-une-selection (#17)",
+   "w20": "W25-jumeau",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 19,
+   "libelle": "Exporter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Nouveau fournisseur » ouvre la fenêtre de création d’un fournisseur de la société, dessinée pour le propriétaire (autre exemple), l’administrateur d’une sélection ayant « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 21,
+   "libelle": "Nouveau fournisseur",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.1-nouveau-fournisseur",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : Le filtre ouvre la liste des fournisseurs de la société filtrée sur le compte bancaire, que montre la page E20.7 pour le propriétaire (autre exemple), comme « Archivés » ouvre la page des archivés.",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 28,
+   "libelle": "Sans compte bancaire",
+   "w16": "nouveau",
+   "cible_hors": "20:E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : Le filtre ouvre la liste des fournisseurs de la société filtrée sur le compte bancaire, que montre la page E20.7 pour le propriétaire (autre exemple), comme « Archivés » ouvre la page des archivés.",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 29,
+   "libelle": "Compte à confirmer",
+   "w16": "nouveau",
+   "cible_hors": "20:E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 36,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-fiche-fournisseur-administrateur"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 37,
+   "libelle": "Modifier",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 38,
+   "libelle": "Archiver",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-archiver-un-fournisseur",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 40,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-fiche-fournisseur-administrateur"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 41,
+   "libelle": "Modifier",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 42,
+   "libelle": "Archiver",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-archiver-un-fournisseur",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 44,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-fiche-fournisseur-administrateur"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 45,
+   "libelle": "Modifier",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 46,
+   "libelle": "Archiver",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-archiver-un-fournisseur",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 48,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-fiche-fournisseur-administrateur"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 49,
+   "libelle": "Modifier",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 50,
+   "libelle": "Archiver",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-archiver-un-fournisseur",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 52,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-fiche-fournisseur-administrateur"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 53,
+   "libelle": "Modifier",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 54,
+   "libelle": "Archiver",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-archiver-un-fournisseur",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 56,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-fiche-fournisseur-administrateur"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 57,
+   "libelle": "Modifier",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 58,
+   "libelle": "Archiver",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-archiver-un-fournisseur",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 60,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-fiche-fournisseur-administrateur"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 61,
+   "libelle": "Modifier",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89).",
+   "w20": "W25-agents",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 62,
+   "libelle": "Archiver",
+   "w16": "nouveau",
+   "cible_hors": "04:N4.2-archiver-un-fournisseur",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "REF-4-menu-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express"
+  },
+  {
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "page": "REF-5-menu-expert-comptable-declare",
+   "index": 11,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "candidats_hors": [
+    "26:N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+    "26:E26.11-palette-ouverte",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+    "26:N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "REF-5-menu-expert-comptable-declare",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.5-carte-de-notification-societe-une-carte",
+   "candidats_hors": [
+    "26:N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+    "26:N26.5-carte-de-notification-etablissement-une-carte",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "REF-5-menu-expert-comptable-declare",
+   "index": 2,
+   "libelle": "Notifications",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "26:E26.2-menu-du-compte-societe-informations-legales",
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "26:N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "2:X1-inscription-close-menu-du-compte",
+    "26:E26.1-menu-du-compte-etablissement-ouvert"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26:R26.1-menu-du-compte-du-cabinet-ouvert",
+   "page": "REF-5-menu-expert-comptable-declare",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : la page visée n’existe plus, geste sur place",
+   "page": "REF-7-menu-administratrice-panneau-de-montreuil",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : la page visée n’existe plus, geste sur place",
+   "page": "REF-7-menu-administratrice-panneau-de-montreuil",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "REF-11-menu-proprietaire-espace-du-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "REF-11-menu-proprietaire-espace-du-cabinet",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "REF-11-menu-proprietaire-espace-du-cabinet",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "REF-11-menu-proprietaire-espace-du-cabinet",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "13:N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+    "26b:N16.10-refus-demande-lien-dr-k-apres",
+    "13:N13.2-page-dossiers-vue-lg-garnier",
+    "13:N13.2-page-dossiers-vue-sv-sarah-v",
+    "26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-membre",
+   "page": "REF-12-menu-membre-chef-de-mission-espace-du-cabinet",
+   "index": 6,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "13:N13.3-page-0731-cafe-rivoli-vue-ib-ines-b"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "REF-12-menu-membre-chef-de-mission-espace-du-cabinet",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "REF-12-menu-membre-chef-de-mission-espace-du-cabinet",
+   "index": 26,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "candidats_hors": [
+    "04:E4.10-creer-facture-adresse-manquante",
+    "04:E4.10-creer-facture-entite-publique",
+    "04:E4.10-creer-facture-vies-indisponible",
+    "04:E4.10-creer-facture-vies-non-valide",
+    "06:E6.15-creer-facture-debours"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+   "index": 8,
+   "libelle": "Factures",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:B-equipe",
+   "candidats_hors": [
+    "1:N1-creer-compte-dans-etablissement-role-identifiant-apres",
+    "1:N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+    "1:N1-reactiver-compte-suspendu-confirmation-apres",
+    "1:N1-retirer-compte-societe-confirmation-apres",
+    "1:N1-suspendre-compte-etablissement-confirmation-apres"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+   "index": 18,
+   "libelle": "Équipe de l’établissement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "REF-1-menu-proprietaire-espace-de-la-societe",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Entrée de menu reliée par relier.py",
+   "page": "REF-1-menu-proprietaire-espace-de-la-societe",
+   "index": 35,
+   "libelle": "Contrôles",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "22:F21b.2-F15.7-090-administrateur-bande",
+   "candidats_hors": [
+    "15:E15.3-090-fil-paie",
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "REF-3-menu-administratrice-de-tous-les-etablissements",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Entrée de menu reliée par relier.py",
+   "page": "REF-5-menu-expert-comptable-declare",
+   "index": 9,
+   "libelle": "Télécharger les documents",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-du-proprietaire",
+   "candidats_hors": [
+    "23:E23.9-a-faire-etablissement-proprietaire",
+    "26:F26.20-menu-du-compte-panneau-proprietaire",
+    "03:E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+    "04:E4.1-a-faire-fiches-a-anonymiser",
+    "05:E5.11-tableau-de-bord-stock-a-surveiller"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "REF-6-menu-proprietaire-panneau-de-montreuil",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "REF-11-menu-proprietaire-espace-du-cabinet",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "15:R15.2-a-faire-borne-au-role",
+    "26b:F26.22-R13.2-accueil-chef-de-mission",
+    "26b:F26.22-R15.2-a-faire-borne-au-role",
+    "03:E3.5-menu-du-cabinet-version-des-regles"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "REF-12-menu-membre-chef-de-mission-espace-du-cabinet",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.7-journal-des-dossiers-periode-vide",
+    "26b:F26.22-R16.7-journal-des-dossiers-membre",
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    "16:N16.3-journal-dossiers-vu-sv-sarah-v",
+    "16:R16.7-journal-des-dossiers-proprietaire"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+   "page": "REF-12-menu-membre-chef-de-mission-espace-du-cabinet",
+   "index": 25,
+   "libelle": "Journal des dossiers",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Entrée de menu reliée par relier.py",
+   "page": "REF-14-menu-proprietaire-administration-du-cabinet",
+   "index": 26,
+   "libelle": "Contrôles",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

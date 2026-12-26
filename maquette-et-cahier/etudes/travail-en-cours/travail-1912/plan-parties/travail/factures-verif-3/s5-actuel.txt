@@ -1,0 +1,17 @@
+## 5. Droits
+
+Clés du référentiel des autorisations d'établissement ; « vente » = `facture.create` et `facture.emettre`. P : propriétaire ; A : administrateur de la portée ; R : responsable ; V : vendeur ; O : observateur.
+
+| Geste | P | A | R | V | O |
+|---|---|---|---|---|---|
+| Voir la liste, une fiche, le PDF, imprimer un bon de livraison | oui | oui | oui | les siennes, ou toutes avec `facture.view_toutes` | si coché (précoché) |
+| Créer, émettre, « Émettre la sélection », modèles répétés et leur modification, suppression d'un brouillon | avec « Je vends moi-même ici » | si les autorisations de vente sont cochées (jamais précochées) | oui | oui (précoché) | si cochées |
+| Prix fixé ou remise d'un modèle, émission d'un brouillon à prix fixé | avec la case vente | `vente.remises_et_prix` (précochée) et la vente cochée (`prix-et-tva.md`:70) | oui | si coché | si coché |
+| Transformer un ticket en facture, régulariser, « Annuler et refaire » | avec la case vente | vente et `avoir.creer` | oui | vente et `avoir.creer` | vente et `avoir.creer` |
+| Noter ou annuler une preuve, un bordereau, un visa | oui | si `facture.justifier` | oui | oui (précoché) | si coché |
+| Rembourser la détaxe, encaisser | avec la case vente | si `paiement.creer` | oui | les siennes (précoché) | si coché |
+| Envoyer, relancer | oui | si `facture.envoyer` | oui | oui (précoché) | si coché |
+| Relancer, redéposer, retransmettre une transmission | oui | case « suivre la plateforme agréée » | non | non | non |
+
+Dans l'établissement de son cabinet, facturent le propriétaire avec « Je facture moi-même ici » et le membre à qui il coche « Facturer » (`cabinets.md`:25) ; ni ticket, modèle répété, transformation, vendeur, détaxe, bon de livraison ni réservation non honorée (`cabinets.md`:100) : leurs routes rendent 404. « À émettre » y réunit les brouillons saisis à la main (`documents-de-vente.md`:121).
+

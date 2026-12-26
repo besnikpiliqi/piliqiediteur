@@ -1,0 +1,43 @@
+Rémunérations · correction de l'accès
+Annotation de maquette · ne se code pas
+Correction proposée · 084 « Rémunérations » ouverte par un compte qui n'est ni le propriétaire ni l'administrateur de tous les établissements qui ont « Paie » : la ligne du menu disparaît et l'adresse répond « Page introuvable. ». Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « Rémunérations » ne s'ouvre qu'au propriétaire et à l'administrateur de tous les établissements qui ont « Paie » ; un compte « Paie » lit seulement la paie des établissements de sa portée ailleurs que dans « Rémunérations » (F18.12 ; comptes-et-equipe.md l. 66 ; comptes-et-equipe.md l. 72).
+F18.12 · la page s'ouvrait à tout compte qui voit la paie.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+1
+SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Page introuvable.
+Cette page n'existe pas ou n'est pas dans votre périmètre.

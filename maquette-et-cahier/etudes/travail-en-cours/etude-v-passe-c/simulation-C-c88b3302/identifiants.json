@@ -1,0 +1,45 @@
+{
+ "sorte": "identifiants",
+ "commit": "c88b3302",
+ "erreurs": [],
+ "nombre": 0,
+ "couvertes_par_exception": [
+  {
+   "page": "images-module-1d/images-module-04-E4.2-creer-client-siren-inexistant.html",
+   "ecran": "l y est établi, et son SIREN l’identifie. SIREN * 123456789 9 chiffres, sans espace. Ou un SIRET à la place.",
+   "attendu": "un SIREN dont la clé de Luhn est juste",
+   "source": "catalogue.md l. 20 (clé de Luhn du SIREN, et du SIRET) ; demonstration.md l. 33 et l. 35 (chaque numéro avec sa clé juste)",
+   "genre": "clé SIREN",
+   "numero": "123456789",
+   "exception": "X04"
+  },
+  {
+   "page": "images-module-1d/images-module-04-E4.2-creer-client-siren-inexistant.html",
+   "ecran": "l y est établi, et son SIREN l’identifie. SIREN * 123456789 9 chiffres, sans espace. Ou un SIRET à la place.",
+   "attendu": "un SIREN fictif, commençant par 00",
+   "source": "numeros-fictifs.json, « regle » (les SIREN commencent par 00 et n’existent pas au répertoire) ; demonstration.md l. 34",
+   "genre": "SIREN réel possible",
+   "numero": "123456789",
+   "exception": "X04"
+  },
+  {
+   "page": "images-module-1d/images-remises-p1-p2-A-etablissements.html",
+   "ecran": "-France · Martinique FDF 00778899500020 Fort-de-France Martinique vérifié Ouvert Gérer Affichage de 1 à 2",
+   "attendu": "Fort-de-France · Martinique",
+   "source": "registre.json (nom du registre : données fixes, m01.js)",
+   "genre": "graphie",
+   "nom": "Fort-de-France · Martinique",
+   "exception": "X08"
+  },
+  {
+   "page": "images-module-20/N20.3-enregistrer-un-compte-iban-invalide.html",
+   "ecran": "SAS Écrivez-le exactement comme sur le RIB. IBAN FR76 9999 9001 0104 1200 0567 869 Cet IBAN n’est pas valide : vérifiez ses caractèr",
+   "attendu": "un IBAN dont la clé est juste",
+   "source": "catalogue.md l. 101 (IBAN : reste de la division par 97 égal à 1) ; demonstration.md l. 35",
+   "genre": "clé IBAN",
+   "numero": "FR76 9999 9001 0104 1200 0567 869",
+   "exception": "X05"
+  }
+ ],
+ "notes": []
+}

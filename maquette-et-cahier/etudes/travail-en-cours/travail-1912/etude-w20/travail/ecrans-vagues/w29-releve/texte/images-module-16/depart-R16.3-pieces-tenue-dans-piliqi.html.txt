@@ -1,0 +1,140 @@
+Tel qu'il est · D172
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 01/02/2027 CD PR IB
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+À traiter 5
+Comptabilisées 0
+Rejetées 0
+Toutes 5
+14 factures de novembre déjà comptabilisées automatiquement (plateforme agréée, ventes Piliqi)
+Caisse de l'établissement Z-11-5-NTE · 30/11 · Caisse certifiée (Z transmis) 2 264,60 €
+Place de marché en ligne (Irlande) PDM-COM-11-2027-TM · 30/11 · Déposée par le client Autoliquidation 412,80 €
+Caisse de l'établissement Z-11-4-NTE · 28/11 · Caisse certifiée (Z transmis) 3 822,70 €
+Garage du Port GP-27-3310 · 25/11 · Déposée par le client TVA non récupérable 426,00 €
+Régie Pub Ouest RPO-2027-1187 · 22/11 · Facture électronique 576,00 €
+Toutes les pièces
+Caisse de l'établissement Z-11-5-NTE
+Caisse certifiée (Z transmis) · envoyée par Caisse Pro Solutions le 01/12/2027 · Z-05-novembre-2027.json
+TROC MULTIMÉDIA Nantes · Talensac · Rapport Z n° 5 · 29 et 30/11
+Ventes d'accessoires HT
+230,00
+Ventes de jeux vidéo et consoles neufs HT
+180,00
+Commissions de dépôt-vente HT
+80,00
+TVA 20 % sur 490,00
+98,00
+Ventes de consoles et jeux d'occasion (régime de la marge) (régime de la marge) TTC
+229,90
+dont TVA sur marge
+13,32
+Ventes de téléphones d'occasion (régime de la marge) (régime de la marge) TTC
+603,80
+dont TVA sur marge
+37,30
+Ventes d'ordinateurs et tablettes d'occasion (régime de la marge) (régime de la marge) TTC
+618,90
+dont TVA sur marge
+33,15
+Ventes des déposants TTC
+320,00
+dont à reverser aux déposants
+224,00
+TOTAL ENCAISSÉ
+2 264,60
+dont espèces
+271,75
+dont carte bancaire
+1 992,85
+Données transmises par la caisse certifiée : rien à lire ni à ressaisir. Le e-reporting de ces ventes est parti par la plateforme agréée.
+[CHAMP pc38]
+Écriture proposée · journal des ventes
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+271,75 €
+511500
+Cartes bancaires à encaisser
+1 992,85 €
+707500
+Ventes d'accessoires
+230,00 €
+707800
+Ventes de jeux vidéo et consoles neufs
+180,00 €
+706800
+Commissions de dépôt-vente
+80,00 €
+445712
+TVA collectée (20 %)
+98,00 €
+707410
+Ventes de consoles et jeux d'occasion (régime de la marge)
+216,58 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+566,50 €
+707420
+Ventes d'ordinateurs et tablettes d'occasion (régime de la marge)
+585,75 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+83,77 €
+467500
+Déposants : sommes à reverser (dépôt-vente)
+224,00 €
+Équilibrée et conforme au total du Z (2 264,60 €)
+Ventes ventilées par nature et par taux (20 %) ; occasions au régime de la marge : 83,77 € de TVA sur une marge de 418,83 € HT (445713) ; part des déposants à leur reverser (467500).
+Valider l'écriture

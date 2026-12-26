@@ -1,0 +1,102 @@
+Paie · le dépôt remplace le précédent
+Annotation de maquette · ne se code pas
+Nouvel écran · N18.1 : un dépôt du même mois remplace le précédent, qui reste lisible, après la confirmation.
+Ajout · « Ce dépôt remplace celui du 26/11 par Sarah V. » : le précédent reste lisible, marqué « Remplacé le JJ/MM/AAAA par [nom] » (D1 ; missions-du-cabinet.md l. 21).
+Données fixes · dépôt de remplacement le 02/12/2027 par Claire D., signataire : état illustratif.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD IB
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Signataire Chef de mission arrête les comptes et clôture l'exercice · fige les mois, valide les travaux d'inventaire et produit le FEC
+Salariés 2 au journal de paie de novembre
+Brut de novembre 4 300,00 € repris du journal de paie
+Net du mois 3 281,00 € repris du journal de paie
+Charges patronales 817,00 € au dépôt du journal
+DSN de novembre · échéance le 15/12/2027
+État À déposer avant le 15/12/2027
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Noter le dépôt de la DSN Déposer les pièces de paie
+Déposer les pièces de paie de novembre
+Troc Multimédia · établissement de Nantes
+Établissement employeur
+[CHAMP Troc Multimédia · SIRET 00667931000018]
+Mois
+[CHAMP Novembre 2027]
+Bulletins de paie (PDF)
+[CHAMP bulletins-2027-11.pdf]
+Un fichier par salarié ou un seul fichier
+Journal de paie (PDF)
+[CHAMP journal-de-paie-2027-11.pdf]
+Fichier de la DSN
+[CHAMP dsn-2027-11.xml]
+Compte rendu de la DSN
+[CHAMP ]
+Joint quand la DSN est déposée
+Importer les lignes depuis le tableur du journal de paie : les colonnes se font correspondre une seule fois pour la société.
+Salarié Brut Cotisations salariales Prélèvement à la source Net versé
+Hugo B. Vendeur · CDI
+2 200,00 €
+484,00 €
+40,00 €
+1 676,00 €
+Lucie D. Technicienne · CDI
+2 100,00 €
+462,00 €
+33,00 €
+1 605,00 €
+Cotisations patronales du mois (€)
+[CHAMP 817,00]
+Effectif 2 · brut 4 300,00 € · cotisations salariales 946,00 € · cotisations patronales 817,00 € · prélèvement à la source 73,00 € · net 3 281,00 €
+Ce dépôt remplace celui du 26/11 par Sarah V.
+PILIQI ne calcule aucun bulletin et n'en remet aucun : la paie se fait dans le logiciel du cabinet, la remise aux salariés reste à l'employeur.
+Annuler Déposer en remplaçant le précédent

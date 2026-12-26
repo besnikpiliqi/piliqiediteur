@@ -1,0 +1,389 @@
+{
+ "partie": "societe/fichier-des-ecritures",
+ "ecrans": [
+  {
+   "code": "N11.12",
+   "galerie": "N11.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html",
+     "titre": "Description de la comptabilité (PDF) · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-administrateur.html",
+     "titre": "Fichier des écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-controle-echoue.html",
+     "titre": "Fichier des écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-exercice-clos.html",
+     "titre": "Fichier des écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-exercice-en-cours.html",
+     "titre": "Fichier des écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-tenue-hors-de-piliqi.html",
+     "titre": "Fichier des écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fec-tenue-par-mon-cabinet.html",
+     "titre": "Fichier des écritures",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-fichier-fec-ou-ecritures-telecharge-apercu-son-d.html",
+     "titre": "Aperçu du fichier · FEC de 2027 · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-production-nouveau-fec-confirmation-avec-double-apres.html",
+     "titre": "FEC produit à nouveau · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.12-production-nouveau-fec-confirmation-avec-double.html",
+     "titre": "Produire à nouveau le FEC · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Fichier des écritures",
+     "Fichier",
+     "Contrôles avant la remise",
+     "Premières lignes",
+     "Produire à nouveau le FEC",
+     "Productions de ce FEC",
+     "Description du FEC",
+     "Écritures de l’exercice en cours",
+     "Écritures de gestion (format du FEC)",
+     "FEC remis par votre cabinet"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Contrôle",
+       "Résultat"
+      ],
+      "exemple": [
+       "Chaque écriture est équilibrée (3975 écritures)",
+       "Contrôlé"
+      ]
+     },
+     {
+      "colonnes": [
+       "JournalCode",
+       "JournalLib",
+       "EcritureNum",
+       "EcritureDate",
+       "CompteNum",
+       "CompteLib",
+       "CompAuxNum",
+       "CompAuxLib",
+       "PieceRef",
+       "PieceDate",
+       "EcritureLib",
+       "Debit",
+       "Credit",
+       "EcritureLet",
+       "DateLet",
+       "ValidDate",
+       "Montantdevise",
+       "Idevise"
+      ],
+      "exemple": [
+       "AN",
+       "À-nouveaux",
+       "000001",
+       "20270101",
+       "2183",
+       "Matériel de bureau et matériel informatique",
+       "–",
+       "–",
+       "Bilan d’ouverture",
+       "20270101",
+       "Bilan d’ouverture · repris du FEC de l’exercice 2026",
+       "20500,00",
+       "0,00",
+       "–",
+       "–",
+       "20270101",
+       "–",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "Produit le",
+       "Par",
+       "Fichier",
+       "Empreinte",
+       "Contrôle"
+      ],
+      "exemple": [
+       "15/04/2028",
+       "S. Haddad · propriétaire",
+       "005569900FEC20271231.txt",
+       "b577607bddedc775…",
+       "Contrôlé"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "FichierProduitNom005569900FEC20271231.txtFormat18 champs, tabulationProduit le15/04/2028 · S. HaddadLignes13773 lignes · 3975 écrituresEmpre",
+     "Contrôles avant la remiseContrôleRésultatChaque écriture est équilibrée (3975 écritures)ContrôléLes numéros se suivent par journal (24 journ",
+     "Premières lignesJournalCodeJournalLibEcritureNumEcritureDateCompteNumCompteLibCompAuxNumCompAuxLibPieceRefPieceDateEcritureLibDebitCreditEcr",
+     "Produire à nouveau le FECiLe propriétaire et l’expert-comptable de la société, déclaré ou cabinet lié, ont les mêmes droits sur le FEC de la",
+     "Productions de ce FECProduit leParFichierEmpreinteContrôle15/04/2028S. Haddad · propriétaire005569900FEC20271231.txtb577607bddedc775…Contrôl",
+     "Description du FECLes champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », versio",
+     "Fichier des écrituresCette page n’est pas ouverte à votre compte.",
+     "Contrôles avant la remiseContrôle échouéContrôleRésultatChaque écriture est équilibrée (3975 écritures)ContrôléLes numéros se suivent par jo",
+     "FichierAucun fichier produit : la production s’est arrêtée au contrôle des numéros.",
+     "Écritures de l’exercice en coursOuvertExtraction12690 lignes · 3666 écritures validéesAu03/12/2027Nom du fichierecritures-exercice-en-cours.",
+     "Écritures de gestion (format du FEC)Tenue hors de PILIQINom du fichierecritures-de-gestion-2028.txtContenuÉcritures générées depuis les docu",
+     "FEC remis par votre cabinetTenue par mon cabinetRemis le08/02/2029 · Cabinet Martin & AssociésNom005569900FEC20281231.txtEmpreinte (SHA-256)",
+     "FichierProduitNom005569900FEC20271231.txtFormat18 champs, tabulationProduit le12/05/2028 · S. HaddadLignes13773 lignes · 3975 écrituresEmpre"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Comptabilité tenue par PILIQI · description",
+     "intitules": [
+      "Comptabilité tenue par PILIQI · description",
+      "1. Plan de comptes",
+      "2. Journaux",
+      "3. Écritures générées",
+      "4. Numérotation",
+      "5. Validation",
+      "6. Périodes",
+      "7. Clôture et à-nouveaux",
+      "8. Contenu du FEC",
+      "9. Conservation"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du fichier · FEC de l’exercice 2027",
+     "intitules": [
+      "Aperçu du fichier · FEC de l’exercice 2027"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Produire à nouveau le FEC",
+     "intitules": [
+      "Produire à nouveau le FEC"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation-fec"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Produire à nouveau le FEC",
+     "sorte": "affiche",
+     "cible": "N11.12 · Fichier des écritures",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "Télécharger la description (PDF)",
+     "sorte": "affiche",
+     "cible": "N11.12 · Description de la comptabilité (PDF) · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "Télécharger le FEC",
+     "sorte": "affiche",
+     "cible": "N11.12 · Aperçu du fichier · FEC de 2027 · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.12-fec-exercice-clos.html"
+    },
+    {
+     "libelle": "Télécharger les écritures",
+     "sorte": "affiche",
+     "cible": "N11.12 · Aperçu du fichier · FEC de 2027 · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.12-fec-exercice-en-cours.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-11/N11.12-fec-controle-echoue.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N11.12 · Fichier des écritures",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.12-production-nouveau-fec-confirmation-avec-double.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N11.12 · Fichier des écritures",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.12-apercu-pdf-description-comptabilite-description.html"
+    },
+    {
+     "libelle": "Produire à nouveau le FEC",
+     "sorte": "affiche",
+     "cible": "N11.12 · FEC produit à nouveau · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-11/N11.12-production-nouveau-fec-confirmation-avec-double.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.17",
+   "galerie": "N11.17",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.17-page-fichier-ecritures-menu-entrepreneur-individ.html",
+     "titre": "Fichier des écritures · EI au BNC · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Fichier des écritures",
+     "Écritures de l’exercice en cours",
+     "Premières lignes",
+     "Description du FEC"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "JournalCode",
+       "JournalLib",
+       "EcritureNum",
+       "EcritureDate",
+       "CompteNum",
+       "CompteLib",
+       "CompAuxNum",
+       "CompAuxLib",
+       "PieceRef",
+       "PieceDate",
+       "EcritureLib",
+       "Debit",
+       "Credit",
+       "EcritureLet",
+       "DateLet",
+       "ValidDate",
+       "Montantdevise",
+       "Idevise"
+      ],
+      "exemple": [
+       "AN",
+       "À-nouveaux",
+       "000001",
+       "20270101",
+       "2183",
+       "Matériel de bureau et matériel informatique",
+       "–",
+       "–",
+       "Bilan d’ouverture",
+       "20270101",
+       "Bilan d’ouverture · repris du FEC de l’exercice 2026",
+       "600,00",
+       "0,00",
+       "–",
+       "–",
+       "20270101",
+       "–",
+       "–"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Écritures de l’exercice en coursOuvertExtraction412 lignes · 138 écritures validéesAu03/12/2027Nom du fichierecritures-exercice-en-cours.txt",
+     "Premières lignesJournalCodeJournalLibEcritureNumEcritureDateCompteNumCompteLibCompAuxNumCompAuxLibPieceRefPieceDateEcritureLibDebitCreditEcr",
+     "Description du FECLes champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », versio"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger la description (PDF)",
+     "sorte": "affiche",
+     "cible": "N11.12 · Description de la comptabilité (PDF) · PILIQI",
+     "partie_cible": "societe/fichier-des-ecritures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-11/N11.17-page-fichier-ecritures-menu-entrepreneur-individ.html"
+    },
+    {
+     "libelle": "Télécharger les écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.17-page-fichier-ecritures-menu-entrepreneur-individ.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,43 @@
+Impôts et taxes · dépôt noté · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Impôts et taxes » après « Enregistrer le dépôt », vu par Jean P., expert-comptable déclaré : la liasse fiscale 2027 passe à « Faite » (cabinets.md l. 83).
+Note · le dépôt du 12/05/2028 suit le modèle de J. Masson ; les autres lignes restent celles du 03/12/2027 : incohérence de date gardée, à redessiner avec une page datée après le dépôt (cabinets.md l. 16).
+Changé · « Ces échéances sont celles que le cabinet lié remet à la société » devient « Ces échéances sont celles de la société ; vous les lisez et notez les dépôts que vous faites hors de PILIQI », et la CA3 du 4e trimestre « préparée par le cabinet en janvier …, télétransmise après votre accord » devient « déposée par vous hors de PILIQI, à noter » (et la liasse « Télétransmise par le cabinet » devient « À déposer par vous hors de PILIQI » là où elle n'est pas encore déposée) : la société n'a pas de cabinet lié, l'expert-comptable déclaré note ce qu'il dépose hors de PILIQI (cabinets.md l. 16 ; cabinets.md l. 83).
+Ajout · « Déposée le 12/05/2028 par Jean P. · accusé en pièce jointe » et le bandeau « Dépôt noté » : l'expert-comptable déclaré note les dépôts de la société (cabinets.md l. 83).
+Ajout · le menu de l'expert-comptable déclaré, « Impôts et taxes » allumée (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Note · la fenêtre « Noter un dépôt » garde son ancien menu, à reprendre avec les autres pages de Jean P.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Impôts et taxes
+Les impôts de la société, leurs échéances et leur estimation.
+Dépôt noté : liasse fiscale 2027.
+Impôt sur les sociétés 2027
+Estimation de Jean P., expert-comptable déclaré, du 02/12/2027 1 133 €
+Acomptes déjà versés 1 830 €
+En clair Estimation de Jean P., expert-comptable déclaré, du 02/12/2027 : impôt 1 133 €, acomptes versés 1 830 €, solde estimé −697 € au 15/05/2028.
+Échéances fiscales
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+15 déc. Acompte d'impôt sur les sociétés n°4 Planifié
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+19 janv. 2028 TVA du 4e trimestre (CA3) Estimation à date · déposée par vous hors de PILIQI, à noter 1 463 € Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Déposée le 12/05/2028 par Jean P. · accusé en pièce jointe Faite
+Ces échéances sont celles de la société ; vous les lisez et notez les dépôts que vous faites hors de PILIQI.
+Noter un dépôt

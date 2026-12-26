@@ -1,0 +1,84 @@
+Alerte vérifiée après appel · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Alerte « Vérifié après appel » : la facture quitte la carte « Comptes bancaires à vérifier » de l'« À faire » ; l'administrateur, qui ne confirme pas le compte, garde le seul groupe « À confirmer » (tableau-de-bord.md l. 44 ; facture-electronique.md l. 51).
+Ajout · le geste porte son jeton et s'inscrit au journal d'audit de la société ; aucune règle ne demande de confirmation ni de message (demandes-repetees.md l. 29).
+Ajout · « Seul le propriétaire le confirme. » à la place de « Confirmer » : un compte de fournisseur ne se confirme ni ne se refuse que par le propriétaire (tableau-de-bord.md l. 44 ; catalogue.md l. 105).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Données personnelles
+Intégrations
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+MOBILE EXPRESS
+LF
+Bonjour L. Fontaine
+Administrateur
+Déconnexion
+À faire
+Urgent
+Facture de PILIQI K7Q2XD9M4PTH8WRC-000010 · 270,00 € dus depuis le 15/11/2027.
+Seul le propriétaire peut régler.
+Urgent
+Abonnement · Votre société sera suspendue le 15/12/2027 faute de paiement.
+À faire
+Achats à vérifier · 4 factures semblent saisies deux fois
+Même fournisseur, même numéro de facture, même montant.
+Voir la liste
+À faire
+Comptes bancaires à vérifier · 1 compte à confirmer
+PILIQI compare, il ne paie pas : la société paie depuis sa banque.
+À confirmer
+Distrimobile France · compte •••• 7868 à confirmer Saisi par T. Girard le 03/12/2027 à 10:05 · titulaire DISTRIMOBILE FRANCE SAS · l'ancien compte •••• 8945 reste celui du fournisseur
+Seul le propriétaire le confirme.
+Urgent
+Données personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027
+Une personne a demandé ses données : la société répond, PILIQI suit l'échéance. Échue depuis 4 jours.
+Ouvrir
+Pour information
+Violation de données signalée par PILIQI le 02/12/2027 · avis non lu
+Vous devrez peut-être la notifier à la CNIL dans les 72 heures.
+Lire l'avis
+À faire
+Exercice 2016 clos depuis dix ans · ses documents peuvent s'effacer
+Rien ne s'efface sans votre accord ; un exercice gardé se repropose chaque année.
+Voir
+Pour information
+Nouveau sous-traitant de PILIQI à partir du 02/01/2028 · [nom du prestataire], envoi des e-mails
+Annoncé 30 jours avant : vous pouvez vous y opposer et résilier sans frais.
+Lire l'annonce
+Urgent Charges
+1 charge renvoyée par votre comptable : corrigez ou remplacez sa pièce, elle repassera « à valider ».
+Corriger
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+À faire
+Banque · 2 versements de Stripe à affecter.
+Affecter
+À faire
+Paiement en ligne · Compte de paiement en ligne de Mobile Express · Vincennes : les notifications n'arrivent plus depuis le 01/12.
+Ouvrir
+Pour information
+Paiement en ligne · Notification de Stripe gardée sans rien enregistrer : Mobile Express · Créteil · Soleil est fermé.
+Voir

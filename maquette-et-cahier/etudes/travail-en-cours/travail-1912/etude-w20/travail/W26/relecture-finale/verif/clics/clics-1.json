@@ -1,0 +1,680 @@
+[
+ {
+  "code": "M1",
+  "depart": "13:R13.1-accueil-proprietaire | r11 ",
+  "role_depart": "r11",
+  "element": "0427 Atelier Morel",
+  "info": {
+   "tag": "A",
+   "href": "../16/R16.1-synthese-tenue-par-mon-cabinet.html",
+   "cls": "ni essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:R16.1-synthese-tenue-par-mon-cabinet | r12 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "16:R16.1-synthese-tenue-par-mon-cabinet (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "M1",
+  "depart": "13:R13.1-accueil-proprietaire | r11 ",
+  "role_depart": "r11",
+  "element": "0702 Maison Ferrand",
+  "info": {
+   "tag": "A",
+   "href": "N13.2-dossier-sans-signataire-proprietaire.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.2-dossier-sans-signataire-proprietaire | r11 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "13:N13.2-dossier-sans-signataire-proprietaire",
+  "erreurs_js": []
+ },
+ {
+  "code": "M1",
+  "depart": "13:R13.1-accueil-proprietaire | r11 ",
+  "role_depart": "r11",
+  "element": "0633 Lebrun Mobile",
+  "info": {
+   "tag": "A",
+   "href": "../17/N17.1-cloture-etape-5-revision-sans-objet.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "17:N17.1-cloture-etape-5-revision-sans-objet | r11 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "Contrôles"
+  ],
+  "attendu": "reste à dessiner (aucun accueil de 0633)",
+  "erreurs_js": []
+ },
+ {
+  "code": "M1",
+  "depart": "16:R16.1-synthese-tenue-dans-piliqi | r12 Inès B. Membre du cabinet",
+  "role_depart": "r11",
+  "element": "0641 Mobile Express",
+  "info": {
+   "tag": "A",
+   "href": "N16.1-dossier-mobile-express-vu-ib-ines-b.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:N16.1-dossier-mobile-express-vu-ib-ines-b | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "erreurs_js": []
+ },
+ {
+  "code": "M1",
+  "depart": "16:R16.1-synthese-tenue-hors-de-piliqi | r12 ",
+  "role_depart": "r11",
+  "element": "0655 Troc Multimédia",
+  "info": {
+   "tag": "A",
+   "href": "N16.1-dossier-troc-multimedia-vu-pr-paul-r.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:N16.1-dossier-troc-multimedia-vu-pr-paul-r | r12 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "16:N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "erreurs_js": []
+ },
+ {
+  "code": "M3",
+  "depart": "14:E14.2-tva-credit-a-verifier | r5 ",
+  "role_depart": "r11",
+  "element": "Impôts et taxes",
+  "info": {
+   "tag": "A",
+   "href": "../17/N17.10-impots-et-taxes-expert-comptable-declare.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "17:N17.10-impots-et-taxes-expert-comptable-declare | r5 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare",
+  "erreurs_js": []
+ },
+ {
+  "code": "M3",
+  "depart": "17:N17.10-impots-et-taxes-expert-comptable-declare | r5 ",
+  "role_depart": "r11",
+  "element": "TVA",
+  "info": {
+   "tag": "A",
+   "href": "F17.4-E14.2-tva-credit-a-verifier.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "17:F17.4-E14.2-tva-credit-a-verifier | r5 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "14:E14.2-tva-credit-a-verifier",
+  "erreurs_js": []
+ },
+ {
+  "code": "M3",
+  "depart": "2:P10-profil-expert-comptable | r5 S. Marchetti Expert-comptable · SAS Maison Ferrand",
+  "role_depart": "r11",
+  "element": "Impôts et taxes",
+  "info": {
+   "tag": "A",
+   "href": "../17/N17.10-impots-et-taxes-expert-comptable-declare.html",
+   "cls": "ni essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "17:N17.10-impots-et-taxes-expert-comptable-declare | r5 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "M3",
+  "depart": "11:C11.1-fec-de-l-expert-comptable-declare | r5 C. Martin Expert-comptable déclaré · SAS Mobile Express",
+  "role_depart": "r11",
+  "element": "Impôts et taxes",
+  "info": {
+   "tag": "A",
+   "href": "../17/N17.10-impots-et-taxes-expert-comptable-declare.html",
+   "cls": "ni essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "17:N17.10-impots-et-taxes-expert-comptable-declare | r5 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "M3",
+  "depart": "14:E14.2-tva-credit-a-verifier | r5 ",
+  "role_depart": "r11",
+  "element": "Charges",
+  "info": {
+   "tag": "A",
+   "href": "E14.1-charges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "14:E14.1-charges-expert-comptable | r5 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "Charges de Jean P., état de départ",
+  "erreurs_js": []
+ },
+ {
+  "code": "M4",
+  "depart": "14:R14.1-societe-suspendue | r12 ",
+  "role_depart": "r11",
+  "element": "TVA",
+  "info": {
+   "tag": "A",
+   "href": "../17/R17.1-tva-sans-signataire.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "17:R17.1-tva-sans-signataire | r12 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "TVA"
+  ],
+  "attendu": "17:R17.1-tva-sans-signataire",
+  "erreurs_js": []
+ },
+ {
+  "code": "M4",
+  "depart": "16:R16.3-pieces-sans-signataire | r12 ",
+  "role_depart": "r11",
+  "element": "TVA",
+  "info": {
+   "tag": "A",
+   "href": "../17/R17.1-tva-sans-signataire.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "17:R17.1-tva-sans-signataire | r12 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "TVA"
+  ],
+  "attendu": "17:R17.1-tva-sans-signataire",
+  "erreurs_js": []
+ },
+ {
+  "code": "Q4",
+  "depart": "16:N16.1-dossier-mobile-express-vu-ib-ines-b | r12 Inès B. Membre du cabinet",
+  "role_depart": "r11",
+  "element": "Conseil et IS",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre essai-hors",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "aucun changement (sans lien)",
+  "erreurs_js": []
+ },
+ {
+  "code": "Q5",
+  "depart": "16:R16.1-synthese-tenue-dans-piliqi | r12 Inès B. Membre du cabinet",
+  "role_depart": "r11",
+  "element": "Conseil et IS",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre essai-hors",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "aucun changement (sans lien)",
+  "erreurs_js": []
+ },
+ {
+  "code": "Q6",
+  "depart": "16:R16.1-synthese-lien-insuffisant | r11 ",
+  "role_depart": "r11",
+  "element": "Paie et DSN",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre essai-hors",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "aucun changement (sans lien)",
+  "erreurs_js": []
+ },
+ {
+  "code": "Q6",
+  "depart": "16:R16.5-ecritures-copie-au-rattachement | r11 ",
+  "role_depart": "r11",
+  "element": "Juridique",
+  "info": {
+   "tag": "A",
+   "href": "../18/R18.3-juridique-associe-unique-dirigeant.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "18:R18.3-juridique-associe-unique-dirigeant | r11 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "0655 Troc Multimédia",
+   "Juridique"
+  ],
+  "attendu": "18:R18.3-juridique-associe-unique-dirigeant",
+  "erreurs_js": []
+ },
+ {
+  "code": "Q6",
+  "depart": "16:R16.1-synthese-lien-termine | r11 ",
+  "role_depart": "r11",
+  "element": "Conseil et IS",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre essai-hors",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "aucun changement (sans lien)",
+  "erreurs_js": []
+ },
+ {
+  "code": "B4",
+  "depart": "17:F17.4-E14.2-noter-une-ca3 | r5 ",
+  "role_depart": "r11",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../18/N18.4-expert-comptable-variables-du-mois.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "erreurs_js": []
+ },
+ {
+  "code": "B4",
+  "depart": "17:N17.4-modification-credit-tva-depart-expert-comptable | r5 ",
+  "role_depart": "r11",
+  "element": "Impôts et taxes",
+  "info": {
+   "tag": "A",
+   "href": "N17.10-impots-et-taxes-expert-comptable-declare.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare",
+  "erreurs_js": []
+ },
+ {
+  "code": "B6",
+  "depart": "14:N14.2-tva-ca3-notee-vue-expert-comptable-declare | r5 ",
+  "role_depart": "r11",
+  "element": "Charges",
+  "info": {
+   "tag": "A",
+   "href": "E14.1-charges-expert-comptable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "14:E14.1-charges-expert-comptable | r5 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Jean P. · expert-comptable déclaré (Cabinet Voisin)",
+  "actif": [],
+  "attendu": "Charges de Jean P. (page non figée)",
+  "erreurs_js": []
+ },
+ {
+  "code": "B8",
+  "depart": "2:X1-inscription-close-menu-du-compte |  J. Lambert Inscription close · SARL Garage Lambert",
+  "role_depart": "r11",
+  "element": "Votre profil",
+  "info": {
+   "tag": "A",
+   "href": "P3-profil-inscription-close.html",
+   "cls": "bouton bouton--secondaire bouton--large",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "2:P3-profil-inscription-close |  J. Lambert Inscription close · SARL Garage Lambert",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour J. Lambert Inscription close · SARL Garage Lambert",
+  "actif": [],
+  "attendu": "2:P3-profil-inscription-close",
+  "erreurs_js": []
+ },
+ {
+  "code": "B8",
+  "depart": "2:X1-inscription-close-menu-du-compte |  J. Lambert Inscription close · SARL Garage Lambert",
+  "role_depart": "r11",
+  "element": "Télécharger mes données",
+  "info": {
+   "tag": "A",
+   "href": "X1-inscription-close-telecharger-mes-donnees.html",
+   "cls": "bouton bouton--principal bouton--large",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "2:X1-inscription-close-telecharger-mes-donnees |  J. Lambert Inscription close · SARL Garage Lambert",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour J. Lambert Inscription close · SARL Garage Lambert",
+  "actif": [],
+  "attendu": "2:X1-inscription-close-telecharger-mes-donnees",
+  "erreurs_js": []
+ },
+ {
+  "code": "B11",
+  "depart": "14:R14.1-fenetre-encaissements-carte-troc-nantes | r12 Inès B. Membre du cabinet",
+  "role_depart": "r11",
+  "element": "Poser une question",
+  "info": {
+   "tag": "A",
+   "href": "R14.1-fenetre-poser-une-question.html",
+   "cls": "fi-btn gray sm essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Ventes et achats"
+  ],
+  "attendu": "14:R14.1-fenetre-poser-une-question (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "B11",
+  "depart": "14:R14.1-fenetre-reglement-du-deposant | r12 Inès B. Membre du cabinet",
+  "role_depart": "r11",
+  "element": "Poser une question",
+  "info": {
+   "tag": "A",
+   "href": "R14.1-fenetre-poser-une-question.html",
+   "cls": "fi-btn gray sm essai-b",
+   "titre": null
+  },
+  "clic": "clic impossible : locator.click: Timeout 4000ms exceeded.",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Ventes et achats"
+  ],
+  "attendu": "14:R14.1-fenetre-poser-une-question (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "B11",
+  "depart": "17:N17.12-charge-validee-collaboratrice | r12 Inès B. Membre du cabinet",
+  "role_depart": "r11",
+  "element": "Corriger #2",
+  "info": {
+   "tag": "A",
+   "href": "../14/R14.2-fenetre-corriger-une-charge.html",
+   "cls": "fi-btn gray sm essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "14:R14.2-fenetre-corriger-une-charge | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Charges"
+  ],
+  "attendu": "14:R14.2-fenetre-corriger-une-charge (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "entete-admin",
+  "depart": "10:N10.6-ventes-portee-limitee | r4 ",
+  "role_depart": "r11",
+  "element": "",
+  "info": {
+   "tag": "A",
+   "href": "../26/F26.20-menu-du-compte-panneau-administrateur.html",
+   "cls": "who essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour A. Morel · administrateur d’une sélection d’établissements",
+  "actif": [],
+  "attendu": "26:F26.20-menu-du-compte-panneau-administrateur (Autre exemple)",
+  "erreurs_js": []
+ },
+ {
+  "code": "M2",
+  "depart": "13:N13.4-comptabilite-sans-signataire | r12 ",
+  "role_depart": "r11",
+  "element": "Charges",
+  "info": {
+   "tag": "A",
+   "href": "../14/R14.2-charges-sans-signataire.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "14:R14.2-charges-sans-signataire | r12 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "0702 Maison Ferrand",
+   "Charges"
+  ],
+  "attendu": "14:R14.2-charges-sans-signataire",
+  "erreurs_js": []
+ },
+ {
+  "code": "M2",
+  "depart": "14:R14.1-cabinet-non-verifie | r11 ",
+  "role_depart": "r11",
+  "element": "Échanges",
+  "info": {
+   "tag": "A",
+   "href": "../15/R15.1-echanges-proprietaire-en-lecture.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "15:R15.1-echanges-proprietaire-en-lecture | r11 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "0702 Maison Ferrand",
+   "Échanges"
+  ],
+  "attendu": "15:R15.1-echanges-proprietaire-en-lecture",
+  "erreurs_js": []
+ },
+ {
+  "code": "M7",
+  "depart": "18:R18.1-onglets-sans-mission-juridique-0633-claire-d | r11 ",
+  "role_depart": "r11",
+  "element": "Paie et DSN",
+  "info": {
+   "tag": "A",
+   "href": "R18.1-onglets-lettre-de-mission-sans-paie.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "18:R18.1-onglets-lettre-de-mission-sans-paie | r11 ",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "Paie et DSN"
+  ],
+  "attendu": "page Paie et DSN de 0633 de Claire D.",
+  "erreurs_js": []
+ },
+ {
+  "code": "M7",
+  "depart": "18:R18.1-onglets-lien-termine-paie-0731-claire-d | r11 ",
+  "role_depart": "r11",
+  "element": "Conseil et IS",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre essai-hors",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r11",
+  "autre_exemple": "",
+  "actif": [
+   "0731 Café Rivoli",
+   "Paie et DSN"
+  ],
+  "attendu": "aucun changement (sans lien, Q6)",
+  "erreurs_js": []
+ },
+ {
+  "code": "E",
+  "depart": "13:N13.4-comptabilite-tenue-par-le-cabinet-controles | r12 Inès B. Membre du cabinet",
+  "role_depart": "r11",
+  "element": "Banque",
+  "info": {
+   "tag": "A",
+   "href": "N13.4-comptabilite-tenue-par-le-cabinet-banque.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.4-comptabilite-tenue-par-le-cabinet-banque | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Banque",
+   "À traiter16"
+  ],
+  "attendu": "13:N13.4-comptabilite-tenue-par-le-cabinet-banque",
+  "erreurs_js": []
+ },
+ {
+  "code": "E",
+  "depart": "16:F16.17-controles-ecart-du-rapprochement | r12 Inès B. Membre du cabinet",
+  "role_depart": "r11",
+  "element": "Banque",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html",
+   "cls": "filtre essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.4-comptabilite-tenue-par-le-cabinet-banque | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Banque",
+   "À traiter16"
+  ],
+  "attendu": "banque de 0633 vue par Inès B.",
+  "erreurs_js": []
+ },
+ {
+  "code": "Q2",
+  "depart": "13:R13.1-accueil-proprietaire | r11 ",
+  "role_depart": "r11",
+  "element": "Ouvrir",
+  "info": {
+   "tag": "A",
+   "href": "../18/R18.2-paie-et-dsn-dsn-a-deposer.html",
+   "cls": "bouton bouton--secondaire essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "18:R18.2-paie-et-dsn-dsn-a-deposer | r12 Sarah V. Membre du cabinet",
+  "role_arrivee": "r11",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "0427 Atelier Morel",
+   "Paie et DSN"
+  ],
+  "attendu": "première ligne « Ouvrir » de l'« À faire »",
+  "erreurs_js": []
+ }
+]

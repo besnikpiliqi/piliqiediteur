@@ -1,0 +1,6 @@
+déplacée : E7.9-tableau-de-bord-de-la-societe-a-faire #49 -> #48 « 10 »
+déplacée : E7.9-tableau-de-bord-de-la-societe-a-faire #50 -> #49 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : E7.9-tableau-de-bord-de-la-societe-a-faire #51 -> #50 « 10 »
+déplacée : E7.9-tableau-de-bord-de-la-societe-a-faire #52 -> #51 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) »
+déplacée : E7.9-tableau-de-bord-de-la-societe-a-faire #53 -> #52 « 6 »
+règle retirée (clé disparue de l'inventaire) : contenu|créer ma démonstration|demcree (a_dessiner)

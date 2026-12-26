@@ -1,0 +1,393 @@
+[
+ {
+  "num": "1",
+  "lot": "L14",
+  "element": "Case « Gérer les fournisseurs de la société » dans la fenêtre « Modifier la portée et les autorisations de société » d'un administrateur, sur 101 « Comptes et rôles » (espace de la société).",
+  "regle": "catalogue.md:89 ; catalogue.md:102 ; comptes-et-equipe.md:37 ; comptes-et-equipe.md:95 ; ecrans.md:92",
+  "deja_dessine": [],
+  "decision": "à dessiner",
+  "raison": "La règle nomme la case (catalogue.md:89) et la fenêtre (comptes-et-equipe.md:95). Aucune image ne montre cette fenêtre : la case n'apparaît que dans des notes de bande des pages « Fournisseurs » (images-module-04/N4.1-fournisseurs-de-la-societe-administrateur.html et N4.2) et la fiche du compte (images-module-1d/images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons.html) ne liste que quatre autorisations de société. Écran 101 de la maquette unique : page à part images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html, lot W13a."
+ },
+ {
+  "num": "2a",
+  "lot": "L21",
+  "element": "Ligne « Débours » (référence de la pièce, montant, sans TVA ni remise) et sa rangée dans les totaux, dans 067 « Créer Facture ».",
+  "regle": "prix-et-tva.md:141 ; prix-et-tva.md:80 ; documents-de-vente.md:71 ; documents-de-vente.md:132",
+  "deja_dessine": [],
+  "decision": "à dessiner",
+  "raison": "Aucun formulaire de vente ne montre de bouton ni de ligne de débours : le mot n'apparaît que dans la clôture (E6.7) et des bulles de la franchise (N3.5). La ligne hors TVA de la taxe de séjour (images-module-1d/images-module-08-E8.3-facture-sejour.html) donne seulement l'aspect à reprendre. Écran 067 de la maquette unique : page à part images-module-1d/images-module-06-E6.15-creer-facture-debours.html, lot W13a, avec l'exemple de la règle (main-d'œuvre 120,00 € TTC à 20 %, débours 29,76 €, total 149,76 €)."
+ },
+ {
+  "num": "2b",
+  "lot": "L21",
+  "element": "Ligne « Débours » dans 066 « Créer Devis ».",
+  "regle": "prix-et-tva.md:141 ; documents-de-vente.md:69 ; documents-de-vente.md:71",
+  "deja_dessine": [],
+  "decision": "la règle manque (question à l'éditeur)",
+  "raison": "prix-et-tva.md:141 ne permet les débours que sur « toute facture », refacturés « sur justificatif » : la pièce n'existe pas encore au moment du devis. Mais documents-de-vente.md:69 et :71 donnent une rangée de débours à « Tous » les documents, devis compris. Question QW13-1 (option a : pas de débours sur un devis ; ils s'ajoutent à la facture, avec leur pièce)."
+ },
+ {
+  "num": "2c",
+  "lot": "L21",
+  "element": "Ligne exonérée avec son motif (case et liste des motifs déclarés) dans 067 « Créer Facture » et 066 « Créer Devis ».",
+  "regle": "prix-et-tva.md:131 ; prix-et-tva.md:132 ; prix-et-tva.md:135 ; documents-de-vente.md:69 ; documents-de-vente.md:87",
+  "deja_dessine": [
+   "images-module-03/N3.4-motifs-d-exoneration.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "N3.4 montre seulement le motif déclaré par la société dans ses paramètres fiscaux. Aucune ligne de vente ne montre la case ni la liste du motif ; F7.1 et F7.2 ne montrent que les natures du document entier. 066 et 067 ont le même éditeur de lignes, donc une seule page suffit : images-module-1d/images-module-06-E6.15-creer-facture-ligne-exoneree.html, lot W13a, pour SAS Lebrun Mobile, la seule société des images qui a déclaré un motif."
+ },
+ {
+  "num": "3",
+  "lot": "L28",
+  "element": "« Livre des recettes » et « Registre des achats » parmi les types de « Télécharger les documents » (014, 053, 108).",
+  "regle": "emails-audit-fichiers.md:57 ; emails-audit-fichiers.md:63 ; comptabilite.md:78",
+  "deja_dessine": [
+   "images-module-11/N11.13-livre-des-recettes.html",
+   "images-module-11/N11.13-registre-des-achats.html",
+   "images-module-11/N11.13-livre-sans-recette.html",
+   "images-module-11/N11.13-registre-non-demande.html"
+  ],
+  "decision": "ne se dessine pas (aucune règle)",
+  "raison": "La liste des types du téléchargement est fermée (emails-audit-fichiers.md:57) et ne les compte pas. Les deux livres se produisent par période, en PDF et en tableur (:63), et PILIQI « les montre par période dans sa comptabilité » (comptabilite.md:78), ce que dessinent déjà les pages N11.13. Aucune règle n'en fait un type du téléchargement. Remarque : la ligne :63 est rangée dans la section du téléchargement ; l'éditeur peut la déplacer pour lever le doute, mais rien n'est à dessiner."
+ },
+ {
+  "num": "4",
+  "lot": "L30",
+  "element": "Deux taux, sur place et à emporter, sur la fiche d'un produit d'un établissement « Restauration » (E5.2) et à sa création depuis la ligne d'achat (E5.5-creer-produit).",
+  "regle": "catalogue.md:43 ; prix-et-tva.md:59",
+  "deja_dessine": [
+   "images-module-05/N5.1-article-fabrique-restauration.html",
+   "images-module-05/N5.1-menu-sans-composant.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "Les deux champs « Taux sur place » et « Taux à emporter », proposés par PILIQI, et la case « Je confirme ces deux taux » sont dessinés sur la fiche d'un article d'un établissement « Restauration » (N5.1). La fiche d'un produit et sa création depuis l'achat prennent les mêmes champs (catalogue.md:43 : « chaque produit et chaque article fabriqué »). Le barème et le seuil de la fiche prennent le plus haut des deux taux (prix-et-tva.md:59) : c'est une règle de calcul, sans élément d'écran nouveau."
+ },
+ {
+  "num": "5",
+  "lot": "L32",
+  "element": "Sous-traitance de travaux de construction en autoliquidation dans « Créer Facture » et « Créer Devis » d'un établissement « Chantiers ».",
+  "regle": "territoires-et-ventes-hors-de-france.md:48 ; prix-et-tva.md:130 ; documents-de-vente.md:90 ; hebergement-chantiers-location.md:86",
+  "deja_dessine": [
+   "images-module-08/N8.5-situation-en-autoliquidation.html",
+   "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+   "images-module-1d/images-module-08-E8.2-devis-chantier.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "La sous-traitance est une valeur de plus du champ « Nature de l'opération » (territoires-et-ventes-hors-de-france.md:48), dont la liste est dessinée (F7.1). Le document en autoliquidation (HT seul, « TVA 0,00 € · autoliquidation », mention de l'art. 242 nonies A, sans mention de certification) est dessiné par N8.5, et le formulaire « Chantiers » par E8.2. Ni geste, ni champ, ni type de ligne ne manque : le libellé de la valeur, la condition « client assujetti entrepreneur principal », l'aide du taux de 10 % (hebergement-chantiers-location.md:86) et l'absence de taux viennent des règles."
+ },
+ {
+  "num": "6",
+  "lot": "L48",
+  "element": "Page publique d'activation du client invité par un cabinet (lien de l'invitation), avec ses états : lien plus valable, adresse déjà prise, cabinet suspendu.",
+  "regle": "cabinets.md:44 ; cabinets.md:45 ; cabinets.md:47 ; cabinets.md:48 ; cabinets.md:49 ; cabinets.md:50 ; cabinets.md:51 ; cabinets.md:52 ; cabinets.md:32 ; comptes-et-equipe.md:30 ; comptes-et-equipe.md:20 ; connexion-et-securite.md:27 ; abonnements.md:33 ; abonnements-formules.md:19 ; abonnements-formules.md:33 ; abonnements-formules.md:53 ; ecrans.md:40",
+  "deja_dessine": [
+   "images-module-24/N24.11-societe-invitee-par-son-cabinet.html",
+   "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html",
+   "images-module-13/R13.3-inviter-sur-piliqi.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "Aucune page de l'invité n'existe. R13.3 est le côté du cabinet ; N24.11 et E24.1 montrent seulement les blocs « Votre formule » et « Votre abonnement commence », à reprendre. Cinq écrans nouveaux, lot W13c : images-module-13/N13.5-invitation-du-cabinet.html, N13.5-invitation-du-cabinet-votre-abonnement-commence.html, N13.5-invitation-du-cabinet-lien-plus-valable.html (une seule page pour expiré, déjà servi, retiré ou inconnu : connexion-et-securite.md:27), N13.5-invitation-du-cabinet-adresse-deja-utilisee.html et N13.5-invitation-du-cabinet-cabinet-suspendu.html. Le refus Sirene à l'acceptation (cabinets.md:47) et le registre injoignable (:51) sont des alertes de l'étape d'acceptation, à l'aspect déjà dessiné ; leurs textes sont la question QW13-5."
+ },
+ {
+  "num": "7a",
+  "lot": "L55",
+  "element": "Modèles d'écritures du cabinet, et les autres « méthodes du cabinet » sans contenu (règles d'affectation, réglage des cycles de révision, modèles de lettres de mission).",
+  "regle": "equipe-du-cabinet.md:52",
+  "deja_dessine": [],
+  "decision": "la règle manque (question à l'éditeur)",
+  "raison": "equipe-du-cabinet.md:52 nomme ces méthodes sans dire ce qu'elles sont, ce qu'elles font ni où elles servent. Aucune page des méthodes du cabinet n'existe : aucune image ne contient « Méthodes du cabinet » ni « modèle d'écriture ». Les cycles ne sont dessinés qu'en révision (images-module-17/N17.1-cloture-etape-4-revision-visee.html), pas leur réglage. Question QW13-2 (option a : ces quatre méthodes ne se dessinent ni ne se codent tant que l'éditeur ne les a pas définies)."
+ },
+ {
+  "num": "7b",
+  "lot": "L55",
+  "element": "Abonnements d'écritures (écritures répétées) et import d'écritures.",
+  "regle": null,
+  "deja_dessine": [],
+  "decision": "ne se dessine pas (aucune règle)",
+  "raison": "Aucune règle ne parle d'écritures répétées, d'abonnements d'écritures ni d'import d'écritures (recherche dans tout .claude/rules)."
+ },
+ {
+  "num": "7c",
+  "lot": "L55",
+  "element": "Plan standard du cabinet : liste des comptes de PILIQI et désignation datée du compte des propositions (méthode « plans standards »).",
+  "regle": "production-comptable-du-cabinet.md:18 ; production-comptable-du-cabinet.md:19 ; equipe-du-cabinet.md:52",
+  "deja_dessine": [],
+  "decision": "à dessiner",
+  "raison": "C'est la seule méthode du cabinet que les règles définissent (production-comptable-du-cabinet.md:19 : liste datée des comptes de PILIQI gardée entière, subdivisions, compte des propositions désigné dans une table datée, en ajout seul). Aucune page ne la règle : les comptes à six chiffres ne paraissent que dans les dossiers. Écran nouveau images-module-16/N16.7-plan-standard-du-cabinet.html, lot W13d, vu par Claire D., propriétaire."
+ },
+ {
+  "num": "8a",
+  "lot": "L61",
+  "element": "Immobilisations dans le dossier du cabinet (client non lié, « Tenue par mon cabinet »).",
+  "regle": "comptabilite-cloture-banque-et-tresorerie.md:33",
+  "deja_dessine": [],
+  "decision": "ne se dessine pas (aucune règle)",
+  "raison": "Aucune règle ne demande de fiches d'immobilisation dans un dossier ; comptabilite-cloture-banque-et-tresorerie.md:33 les réserve à un exercice « Tenue dans PILIQI » (« dans tout autre exercice, aucune fiche ne naît »). Ailleurs, l'amortissement se saisit en écriture d'inventaire, à l'aspect déjà dessiné."
+ },
+ {
+  "num": "8b",
+  "lot": "L61",
+  "element": "Aperçu de l'écriture des dotations aux amortissements (6811 contre 28…, journal IN).",
+  "regle": "comptabilite-cloture-banque-et-tresorerie.md:33 ; production-comptable-du-cabinet.md:17",
+  "deja_dessine": [
+   "images-module-11/N11.9-travaux-d-inventaire.html",
+   "images-module-11/N11.9-valider-le-stock.html",
+   "images-module-11/N11.9-valider-une-charge-constatee-d-avance.html",
+   "images-module-11/N11.8-immobilisations.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "La ligne « Dotations aux amortissements de 2027 … 11 162,42 € … Valider » est dessinée (N11.9-travaux-d-inventaire). La fenêtre « Valider le travail » qui montre l'écriture proposée (pièce, date, journal IN, comptes, débit, crédit) est dessinée pour le stock et la charge constatée d'avance. Les dotations n'en diffèrent que par les comptes (6811 au débit 11 162,42 € ; 28154 3 780,00 €, 28183 3 232,42 €, 28184 4 150,00 € au crédit, d'après N11.8). Le dossier d'un cabinet suit le même code (production-comptable-du-cabinet.md:17)."
+ },
+ {
+  "num": "9a",
+  "lot": "L64",
+  "element": "Aperçu des écritures de clôture et des à-nouveaux avant de clôturer.",
+  "regle": "comptabilite-cloture-banque-et-tresorerie.md:29",
+  "deja_dessine": [],
+  "decision": "ne se dessine pas (aucune règle)",
+  "raison": "comptabilite-cloture-banque-et-tresorerie.md:29 dit que la clôture génère les à-nouveaux et que l'exercice suivant montre des soldes d'ouverture « provisoires » : aucun aperçu avant la clôture n'est demandé, ni dans ce fichier, ni dans production-comptable-du-cabinet.md."
+ },
+ {
+  "num": "9b",
+  "lot": "L64",
+  "element": "Écriture d'affectation et de distribution proposée par PILIQI, la décision des associés pour pièce, à saisir dans la comptabilité.",
+  "regle": "missions-du-cabinet.md:42 ; missions-du-cabinet.md:37 ; comptabilite-cloture-banque-et-tresorerie.md:29 ; comptabilite.md:27 ; comptabilite.md:60 ; comptabilite.md:65",
+  "deja_dessine": [
+   "images-module-18/R18.3-juridique-fenetre-distribution.html",
+   "images-module-18/R18.3-juridique-distribution.html",
+   "images-module-11/N11.9-valider-le-stock.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "La fenêtre « Noter une distribution » dit seulement « PILIQI propose l'écriture d'affectation et de distribution, la décision pour pièce ; elle ne s'enregistre jamais seule. ». Aucune image ne montre où se lit cette proposition ni le geste qui la saisit : il manque un geste. La fenêtre d'une écriture proposée a son aspect dans N11.9-valider-le-stock. Page nouvelle images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html, lot W13d (120 au débit 64 300,00 € ; 1061 3 215,00 €, 1068 41 085,00 €, 457 12 000,00 € et 8 000,00 € au crédit ; journal OD ; l'écriture naît au brouillard)."
+ },
+ {
+  "num": "10a",
+  "lot": "L66",
+  "element": "Comptes d'origine case par case de la liasse, et téléchargement en tableur, dans le dossier du cabinet.",
+  "regle": "comptabilite-cloture-banque-et-tresorerie.md:21 ; production-comptable-du-cabinet.md:17",
+  "deja_dessine": [
+   "images-module-11/N11.11-liasse-preparee.html",
+   "images-module-17/N17.2-liasse-preparee.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "Le tableau « Tableau · Case · Comptes · Montant · État », avec les cases à saisir, et les boutons « Télécharger (PDF) » et « Télécharger (tableur) » sont dessinés dans N11.11-liasse-preparee. La comptabilité d'un dossier suit le même code et les mêmes règles que celle de la société (production-comptable-du-cabinet.md:17) : la liasse du dossier montre ce même tableau sous le résumé par imprimé de N17.2. Rien de nouveau à dessiner. Remarque pour le code : N17.2 seul ne montre ni les cases ni le tableur, c'est N11.11 qui fait foi pour eux."
+ },
+ {
+  "num": "10b",
+  "lot": "L66",
+  "element": "Contrôles de la liasse.",
+  "regle": null,
+  "deja_dessine": [],
+  "decision": "ne se dessine pas (aucune règle)",
+  "raison": "Aucune règle ne définit de contrôle de la liasse. La page « Contrôles » (comptabilite-cloture-banque-et-tresorerie.md:47) porte sur les soldes de la comptabilité, sans contrôle propre à la liasse."
+ },
+ {
+  "num": "11",
+  "lot": "L67",
+  "element": "Fenêtre « Composer » de la plaquette et son aperçu paginé.",
+  "regle": "production-comptable-du-cabinet.md:37",
+  "deja_dessine": [
+   "images-module-17/N17.3-livrables-composer-et-attestation.html"
+  ],
+  "decision": "la règle manque (question à l'éditeur)",
+  "raison": "La plaquette n'est que nommée parmi les livrables remis (production-comptable-du-cabinet.md:37). Aucune règle ne dit ce qu'elle contient, qui la compose ni ce qu'est le « Modèle du cabinet » que N17.3 montre déjà avec « Composer ». Question QW13-3 (option a : une plaquette en un seul PDF produit par PILIQI, sans composition ; « Composer » et « Modèle du cabinet » de N17.3 ne se codent pas)."
+ },
+ {
+  "num": "12",
+  "lot": "L09",
+  "element": "Page X1 « Inscription close » : titre daté et gestes « Télécharger mes données », « Votre profil » et « Déconnexion ».",
+  "regle": "inscription-et-verification.md:50",
+  "deja_dessine": [
+   "images-module-2/X1-inscription-close.html",
+   "images-module-1d/images-module-2-P3-profil-inscription-close.html",
+   "images-module-1d/images-module-2b-P16-profil-telecharger-mes-donnees.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "X1 montre « Cette inscription est close », « Inscrire la société de nouveau », « Me déconnecter » et une cloche avec un badge « 1 ». La règle S151 demande une seule page « Inscription close le JJ/MM/AAAA » avec « Télécharger mes données », « Votre profil » et « Déconnexion ». Correction exacte, sur une page à part (comme P3) : titre « Inscription close le 05/12/2027 » ; « Inscrire la société de nouveau » et « Me déconnecter » retirés ; boutons « Télécharger mes données », « Votre profil » et « Déconnexion » ; cloche, badge et bouton du menu latéral retirés. Page images-module-1d/images-module-2-X1-inscription-close.html, lot W13b."
+ },
+ {
+  "num": "13",
+  "lot": "partie 23",
+  "element": "Fenêtre « Couper le compte » du compte Stripe propre d'un établissement (N23.12).",
+  "regle": "integrations-et-paiement-en-ligne.md:28 ; integrations-et-paiement-en-ligne.md:23",
+  "deja_dessine": [
+   "images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html",
+   "images-module-23/N23.8-fenetre-double-authentification.html",
+   "images-module-23/N23.12-compte-d-un-etablissement.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "La fenêtre a son aspect dans N23.8-fenetre-couper-le-compte-de-la-societe (titre, phrase des liens fermés, lecture pendant quinze mois puis débranchement, Annuler et Couper), et la double authentification dans N23.8-fenetre-double-authentification. Pour le compte d'un établissement, seul le texte change : « couper le compte d'un établissement [ferme] ses seuls liens » (integrations-et-paiement-en-ligne.md:28). Rien de nouveau."
+ },
+ {
+  "num": "14",
+  "lot": "partie 23",
+  "element": "Compte Stripe de la société à l'état « Coupé » (N23.8 après « Couper »).",
+  "regle": "integrations-et-paiement-en-ligne.md:27 ; integrations-et-paiement-en-ligne.md:28 ; integrations-et-paiement-en-ligne.md:23 ; integrations-et-paiement-en-ligne.md:24",
+  "deja_dessine": [
+   "images-module-23/N23.8-compte-de-la-societe-branche.html",
+   "images-module-23/N23.8-compte-de-la-societe-non-branche.html",
+   "images-module-23/N23.1-compte-coupe.html",
+   "images-module-23/N23.5-integrations-proprietaire.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "La carte du compte de la société (N23.8), la pastille et la phrase d'un compte coupé (« … se lisent encore jusqu'au … ; PILIQI débranche ensuite le compte chez Stripe », N23.1-compte-coupe ; « Coupé » dans N23.5) et le bouton « Connecter votre compte Stripe » (N23.8-compte-de-la-societe-non-branche) sont tous dessinés. L'état coupé du compte de la société n'en est que l'assemblage, avec les textes de la règle. Rien de nouveau."
+ },
+ {
+  "num": "15",
+  "lot": "partie 23",
+  "element": "Compte propre d'un établissement aux états « En erreur » et « Coupé » dans « Intégrations » (modèle N23.12).",
+  "regle": "integrations-et-paiement-en-ligne.md:27 ; integrations-et-paiement-en-ligne.md:28 ; integrations-et-paiement-en-ligne.md:67",
+  "deja_dessine": [
+   "images-module-23/N23.12-compte-d-un-etablissement.html",
+   "images-module-23/N23.1-compte-en-erreur.html",
+   "images-module-23/N23.1-compte-coupe.html",
+   "images-module-23/N23.5-integrations-proprietaire.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "N23.5 montre déjà Vincennes « En erreur » et Créteil · Soleil « Coupé » dans « Intégrations ». La carte d'un compte propre est N23.12. Les phrases de ces deux états sont dessinées dans N23.1-compte-en-erreur et N23.1-compte-coupe. Rien de nouveau. Remarque : Créteil · Soleil est fermé, son compte est coupé par la fermeture (integrations-et-paiement-en-ligne.md:28) et ne se reconnecte pas."
+ },
+ {
+  "num": "16",
+  "lot": "partie 23",
+  "element": "Fenêtre d'affectation d'un versement du compte Stripe de la société dans « Banque ».",
+  "regle": "integrations-et-paiement-en-ligne.md:66 ; integrations-et-paiement-en-ligne.md:68 ; comptabilite-cloture-banque-et-tresorerie.md:37",
+  "deja_dessine": [
+   "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+   "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+   "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+   "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "La fenêtre « Affecter une opération » contre un versement (parts 5118, frais de Stripe ou 4711, reste 0,00 €) est dessinée par E23.7. Le versement du compte de la société, avec ses paiements établissement par établissement et son bouton « Affecter », est dessiné par N23.10. La fenêtre pour ce versement n'en diffère que par ses montants (comptabilite-cloture-banque-et-tresorerie.md:37 : même proposition pour le compte de la société). Rien de nouveau."
+ },
+ {
+  "num": "17",
+  "lot": "partie 23",
+  "element": "Fiche d'une facture après « Retirer le lien ».",
+  "regle": "integrations-et-paiement-en-ligne.md:35 ; integrations-et-paiement-en-ligne.md:36 ; integrations-et-paiement-en-ligne.md:39",
+  "deja_dessine": [
+   "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html",
+   "images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "Rien de nouveau. « Retiré » est une valeur du champ « État du lien », déjà dessiné (integrations-et-paiement-en-ligne.md:36). Le bouton « Lien de paiement » qui reparaît une fois le lien fermé est dessiné sur E23.1-fiche-facture-contestation. L'expiration des passages ouverts (:39) se passe chez Stripe et ne se voit pas sur la fiche."
+ },
+ {
+  "num": "18",
+  "lot": "partie 23",
+  "element": "Fiche d'une facture avec un trop-perçu d'un paiement en ligne (rembourser ou garder en crédit).",
+  "regle": "integrations-et-paiement-en-ligne.md:43 ; paiements-et-avoirs.md:20 ; paiements-et-avoirs.md:62",
+  "deja_dessine": [
+   "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html",
+   "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "Nouveau : aucune fiche ne montre un paiement reçu plus grand que son montant imputé, ni l'excédent gardé au crédit du client, ni son « Rembourser ». Le trop-perçu n'apparaît que dans l'« À faire » (E23.9). Page à part images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html, lot W13f. La note du remboursement d'un trop-perçu se heurte à « sans avoir : Émettez d'abord l'avoir » (integrations-et-paiement-en-ligne.md:47) et à « liée à son avoir » (paiements-et-avoirs.md:63) : question QW13-4."
+ },
+ {
+  "num": "19",
+  "lot": "partie 23",
+  "element": "Fiche d'une facture après la contre-passation faite à la main d'un paiement en ligne (compte débranché).",
+  "regle": "integrations-et-paiement-en-ligne.md:46",
+  "deja_dessine": [
+   "images-module-23/N23.13-contre-passer-un-paiement-en-ligne.html",
+   "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+   "images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "Rien de nouveau. Après le geste, la fiche montre la ligne « Contre-passation … Paiement en ligne … motif : Paiement en ligne contesté », la facture de nouveau due et « Lien de paiement », comme E23.1-fiche-facture-contestation. « Contre-passer » disparaît, car un paiement en ligne n'a qu'une contre-passation (integrations-et-paiement-en-ligne.md:46). L'auteur va au journal d'audit, pas sur la fiche."
+ },
+ {
+  "num": "20",
+  "lot": "partie 23",
+  "element": "Banque après l'affectation d'un versement de Stripe.",
+  "regle": "comptabilite-cloture-banque-et-tresorerie.md:37 ; integrations-et-paiement-en-ligne.md:66",
+  "deja_dessine": [
+   "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
+   "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html"
+  ],
+  "decision": "déjà dessiné",
+  "raison": "Rien de nouveau : la ligne « Affectée … Contre-passer l'affectation » est dessinée dans E23.7-banque-versements-du-prestataire (espace de la société) et dans R23.2-banque-versement-du-prestataire-affecte (dossier du cabinet)."
+ },
+ {
+  "num": "21",
+  "lot": "partie 23",
+  "element": "Onglets « Notifications » et « Versements » (avec « Compte ») de N23.8, N23.11 et N23.12.",
+  "regle": null,
+  "deja_dessine": [
+   "images-module-23/N23.8-compte-de-la-societe-branche.html",
+   "images-module-23/N23.8-compte-de-la-societe-non-branche.html",
+   "images-module-23/N23.8-compte-de-la-societe-poste-reconnu.html",
+   "images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html",
+   "images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html",
+   "images-module-23/N23.8-fenetre-double-authentification.html",
+   "images-module-23/N23.11-compte-stripe-refuse.html",
+   "images-module-23/N23.11-connexion-n-a-pas-abouti.html",
+   "images-module-23/N23.12-compte-d-un-etablissement.html"
+  ],
+  "decision": "ne se dessine pas (aucune règle)",
+  "raison": "Aucune règle ne demande d'écran des notifications ni des versements sur la page d'un compte. « Intégrations » montre l'état des comptes et les paiements pas encore versés (integrations-et-paiement-en-ligne.md:67). Les versements se lisent et s'affectent dans « Banque » (:66 et :68). Les notifications ne se gardent que réduites dans le journal des interfaces, qui n'est pas un écran d'une société (emails-audit-fichiers.md:46). Ces onglets ne se codent pas. Ils se retirent des neuf pages de la galerie 23 qui les portent encore (lots W13e et W13f, façon claude), avec la ligne « Dernière notification reçue » de trois d'entre elles, qu'aucune règle ne demande non plus. Les pages retirées par W7 (N23.1-versements, N23.2, N23.6, etc.) ne se touchent pas."
+ },
+ {
+  "num": "22",
+  "lot": "partie 23",
+  "element": "Destination du lien « En savoir plus sur ces traceurs » de la page publique du lien de paiement (N23.3).",
+  "regle": "integrations-et-paiement-en-ligne.md:19 ; integrations-et-paiement-en-ligne.md:21 ; donnees-personnelles.md:39 ; ecrans.md:41 ; ecrans.md:44",
+  "deja_dessine": [
+   "images-module-23/N23.3-page-publique-a-payer.html",
+   "images-module-2b/N12-cookies-et-traceurs.html",
+   "images-module-2b/N10-politique-de-confidentialite.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "Le lien mène à la mention d'information, que donnees-personnelles.md:39 place dans la politique de confidentialité (N10), comme le dit la bande de N23.3. Il ne mène donc pas à N12. Aucune des deux pages n'est juste aujourd'hui. N10 ne nomme pas Stripe : il manque Stripe comme destinataire (integrations-et-paiement-en-ligne.md:21) et la mention sur ses traceurs (finalité, données lues, noms et durées, destinataire, responsables conjoints, droits). N12 ne liste aucun traceur de Stripe, alors que ecrans.md:41 l'exige, et dit qu'« aucune de ses pages ne charge de contenu d'un autre site ». Deux corrections à part, lot W13b : images-module-1d/images-module-2b-N10-politique-de-confidentialite.html, avec la section « traceurs-de-stripe » où mène le lien, et images-module-1d/images-module-2b-N12-cookies-et-traceurs.html."
+ },
+ {
+  "num": "23",
+  "lot": "trouvé en passant",
+  "element": "Premières étapes d'une société invitée par son cabinet (N24.11) : « Votre société attend le code de son courrier recommandé », les étapes du courrier, le bloc « Votre formule » et son « Comptes 1 sur 3 compris ».",
+  "regle": "cabinets.md:50 ; comptes-et-equipe.md:30 ; inscription-et-verification.md:38 ; cabinets.md:52 ; abonnements-formules.md:28 ; abonnements-formules.md:42 ; abonnements-formules.md:19",
+  "deja_dessine": [
+   "images-module-24/N24.11-societe-invitee-par-son-cabinet.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "Faux : la société invitée naît validée, sans courrier, dès que la personne accepte l'invitation (cabinets.md:50 ; comptes-et-equipe.md:30). Le courrier ne sert qu'aux sociétés qui s'inscrivent elles-mêmes (inscription-et-verification.md:38). Elle choisit sa formule sur la page de l'invitation, avant d'accepter, et l'acceptation commence l'abonnement (cabinets.md:52 ; abonnements-formules.md:28 ; écrans N13.5 du lot W13c). abonnements-formules.md:42 place encore ce choix « aux premières étapes », changeable « jusqu'à la validation » : contradiction soumise à l'éditeur (QW13-6), option a appliquée, comme pour QW13-4. Le bandeau, les étapes « Courrier recommandé envoyé » et « Saisir le code du courrier » et tout le bloc « Votre formule » (« jusqu'à la validation », « Rien n'est facturé avant la validation », « Enregistrer ») feraient coder un état qui n'existe pas. « Comptes 1 sur 3 compris » est faux aussi : les comptes compris s'ajoutent à celui du propriétaire (abonnements-formules.md:19), et l'équipe est encore « À faire » ; il part avec le bloc. La page N24.11-premieres-etapes-votre-formule, société ordinaire, est juste. Correction à sa place, façon claude, lot W13g, après la fin de W13c, qui recopie ce bloc."
+ },
+ {
+  "num": "24",
+  "lot": "trouvé en passant",
+  "element": "Fenêtre « Inviter sur PILIQI » du cabinet (R13.3, R24.1) : pas de mot de passe redemandé ; activités « Vente de produits de boulangerie » et « Restauration sur place ».",
+  "regle": "cabinets.md:44 ; cabinets.md:48 ; activites-et-limites.md:27 ; activites-et-limites.md:28 ; activites-et-limites.md:30",
+  "deja_dessine": [
+   "images-module-13/R13.3-inviter-sur-piliqi.html",
+   "images-module-1d/images-module-13-R13.3-inviter-sur-piliqi.html",
+   "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html",
+   "images-module-1d/images-module-24-R24.1-inviter-sur-piliqi-qui-paie.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "Le propriétaire du cabinet invite « en redonnant son mot de passe » (cabinets.md:44) ; la bande de R13.3 dit à tort que la fenêtre « perd le mot de passe ». Le client, lui, choisit le sien en acceptant (cabinets.md:48). Les activités se cochent parmi les six cases de PILIQI (activites-et-limites.md:27), dont « Revente d'articles » (activites-et-limites.md:28) et « Restauration » (activites-et-limites.md:30). Les deux sources R13.3-inviter-sur-piliqi et R24.1-inviter-sur-piliqi-qui-paie se corrigent à leur place, façon claude ; leurs copies de images-module-1d, identiques octet pour octet, se recopient d'elles. Lot W13g. R13.3-inviter-limite-du-jour, état refusé qui ne montre que le message et l'adresse, ne change pas."
+ },
+ {
+  "num": "25",
+  "lot": "trouvé en passant",
+  "element": "Fiche d'une facture dont le paiement en ligne est en attente : passage « Depuis sa banque ».",
+  "regle": "integrations-et-paiement-en-ligne.md:40 ; integrations-et-paiement-en-ligne.md:41",
+  "deja_dessine": [
+   "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "La page de Stripe ne propose que la carte bancaire, jamais le paiement depuis la banque (integrations-et-paiement-en-ligne.md:40). Le passage du 02/12/2027 devient « Carte » et reste « En attente de confirmation », état que la règle garde (integrations-et-paiement-en-ligne.md:41). La page à part de images-module-1d se corrige à sa place, lot W13g ; sa page d'origine, écran de la maquette unique, ne change pas."
+ },
+ {
+  "num": "26",
+  "lot": "trouvé en passant",
+  "element": "« À faire » du propriétaire dans le panneau d'un établissement : « Compte de paiement en ligne … : à reconnecter. » et « Reconnecter ».",
+  "regle": "integrations-et-paiement-en-ligne.md:23 ; integrations-et-paiement-en-ligne.md:27 ; tableau-de-bord.md:17 ; tableau-de-bord.md:58",
+  "deja_dessine": [
+   "images-module-1d/images-module-23-E23.9-a-faire-etablissement-proprietaire.html",
+   "images-module-1d/images-module-23-E23.9-a-faire-societe.html"
+  ],
+  "decision": "à dessiner",
+  "raison": "Le propriétaire reconnecte le compte Stripe dans « Intégrations » de l'espace de la société seulement (integrations-et-paiement-en-ligne.md:23), et une entrée de l'« À faire » porte le bouton du geste (tableau-de-bord.md:17) : « Reconnecter » ne peut pas être dans le panneau d'un établissement. L'entrée « à reconnecter » va à l'« À faire » du propriétaire, avec sa phrase (integrations-et-paiement-en-ligne.md:27 ; tableau-de-bord.md:58), déjà dessinée dans l'espace de la société (images-module-23-E23.9-a-faire-societe.html, « Ouvrir »). Rien ne la remplace dans l'établissement : elle se retire, et les compteurs passent à « Tout » 12 et « En attente » 7. Page à part corrigée à sa place, lot W13g ; sa page d'origine ne change pas."
+ }
+]

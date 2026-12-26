@@ -1,0 +1,7354 @@
+{
+ "commit": "dossier de travail",
+ "genere_le": "2026-12-20",
+ "jour_des_images": "03/12/2027",
+ "societes": {
+  "0427": {
+   "cle": "0427",
+   "siren": "001122332",
+   "raison_m01": "ATELIER MOREL",
+   "forme": "SAS",
+   "code_activite": "43.32A",
+   "siege": "ZA des Grands Champs, lot 12, 69800 Saint-Priest",
+   "representant": "J. Morel",
+   "capital_euros": 20000,
+   "regime_tva": "reel_normal",
+   "rythme_ca3": "mensuel",
+   "validee_le": "02/01/2027",
+   "creee_le": "31/12/2026",
+   "type": "entreprise",
+   "numero_tva": "FR41001122332",
+   "sources": [
+    "m01.js l. 52",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "donnees-fixes-des-images.md l. 118",
+    "donnees-fixes-des-images.md l. 118",
+    "donnees-fixes-des-images.md l. 132"
+   ],
+   "nom": "SAS Atelier Morel",
+   "president": "J. Morel",
+   "mandat": "RUM PLQ-AM-000401, signé le 04/01/2027, IBAN ••••4482"
+  },
+  "0512": {
+   "cle": "0512",
+   "siren": "002233443",
+   "raison_m01": "HOTEL DES TILLEULS",
+   "forme": "SARL",
+   "code_activite": "55.10Z",
+   "siege": "3 place des Tilleuls, 21200 Beaune",
+   "representant": "S. Renaud",
+   "capital_euros": 50000,
+   "regime_tva": "reel_normal",
+   "rythme_ca3": "mensuel",
+   "validee_le": "06/02/2027",
+   "creee_le": "04/02/2027",
+   "type": "entreprise",
+   "numero_tva": "FR66002233443",
+   "sources": [
+    "m01.js l. 56",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence des dossiers, données fixes l. 66)"
+   ],
+   "nom": "SARL Hôtel des Tilleuls"
+  },
+  "0388": {
+   "cle": "0388",
+   "siren": "003344553",
+   "raison_m01": "DR A. K.",
+   "forme": "EI",
+   "code_activite": "86.21Z",
+   "siege": "Cabinet médical, 14 rue Pasteur, 81000 Albi",
+   "representant": "Dr A. K.",
+   "capital_euros": null,
+   "regime_tva": "activite_exoneree",
+   "rythme_ca3": null,
+   "validee_le": "17/01/2027",
+   "creee_le": "15/01/2027",
+   "type": "entreprise",
+   "numero_tva": null,
+   "sources": [
+    "m01.js l. 60",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence des dossiers, données fixes l. 66)"
+   ],
+   "nom": "Dr A. K."
+  },
+  "0633": {
+   "cle": "0633",
+   "siren": "004459954",
+   "raison_m01": "LEBRUN MOBILE",
+   "forme": "SAS",
+   "code_activite": "47.42Z",
+   "siege": "48 cours Gambetta, 69003 Lyon",
+   "representant": "N. Lebrun",
+   "capital_euros": 15000,
+   "regime_tva": "reel_normal",
+   "rythme_ca3": "trimestriel",
+   "validee_le": "12/01/2027",
+   "creee_le": "10/01/2027",
+   "type": "entreprise",
+   "numero_tva": "FR82004459954",
+   "sources": [
+    "m01.js l. 64",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "donnees-fixes-des-images.md l. 113",
+    "donnees-fixes-des-images.md l. 113"
+   ],
+   "nom": "SAS Lebrun Mobile"
+  },
+  "0641": {
+   "cle": "0641",
+   "siren": "005569900",
+   "raison_m01": "MOBILE EXPRESS",
+   "forme": "SAS",
+   "code_activite": "47.42Z",
+   "siege": "112 rue Oberkampf, 75011 Paris",
+   "representant": "S. Haddad",
+   "capital_euros": 30000,
+   "regime_tva": "reel_normal",
+   "rythme_ca3": "mensuel",
+   "validee_le": "08/01/2027",
+   "creee_le": "06/01/2027",
+   "type": "entreprise",
+   "numero_tva": "FR07005569900",
+   "sources": [
+    "m01.js l. 68",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "donnees-fixes-des-images.md l. 111",
+    "donnees-fixes-des-images.md l. 111",
+    "donnees-fixes-des-images.md l. 112",
+    "donnees-fixes-des-images.md l. 132"
+   ],
+   "nom": "SAS Mobile Express",
+   "tenue": "Tenue dans PILIQI",
+   "premieres_ventes": "20/03/2027",
+   "mandat": "RUM PLQ-ME-000417, signé le 08/01/2027, IBAN ••••1234"
+  },
+  "0655": {
+   "cle": "0655",
+   "siren": "006679310",
+   "raison_m01": "TROC MULTIMEDIA",
+   "forme": "SARL",
+   "code_activite": "47.79Z",
+   "siege": "7 rue Talensac, 44000 Nantes",
+   "representant": "J. Masson",
+   "capital_euros": 8000,
+   "regime_tva": "reel_normal",
+   "rythme_ca3": "trimestriel",
+   "validee_le": "03/02/2027",
+   "creee_le": "01/02/2027",
+   "type": "entreprise",
+   "numero_tva": "FR70006679310",
+   "sources": [
+    "m01.js l. 72",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "donnees-fixes-des-images.md l. 108",
+    "donnees-fixes-des-images.md l. 86"
+   ],
+   "nom": "SARL Troc Multimédia",
+   "expert_comptable_declare": "Jean P. (Cabinet Voisin), déclaré le 15/02/2027"
+  },
+  "0702": {
+   "cle": "0702",
+   "siren": "007788995",
+   "raison_m01": "MAISON FERRAND",
+   "forme": "SAS",
+   "code_activite": "47.29Z",
+   "siege": "102 cours Lafayette, 69003 Lyon",
+   "representant": "C. Ferrand",
+   "capital_euros": 50000,
+   "regime_tva": "reel_normal",
+   "rythme_ca3": "mensuel",
+   "validee_le": "06/01/2027",
+   "creee_le": "04/01/2027",
+   "type": "entreprise",
+   "numero_tva": "FR85007788995",
+   "sources": [
+    "m01.js l. 76",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "donnees-fixes-des-images.md l. 83"
+   ],
+   "nom": "SAS Maison Ferrand"
+  },
+  "BOU": {
+   "cle": "BOU",
+   "siren": "008899007",
+   "raison_m01": "L. MARCHAND, BOULANGERE",
+   "forme": "EI",
+   "code_activite": "10.71C",
+   "siege": "5 rue des Fours, 37000 Tours",
+   "representant": "L. Marchand",
+   "capital_euros": null,
+   "regime_tva": "franchise_en_base",
+   "rythme_ca3": null,
+   "validee_le": "17/05/2027",
+   "creee_le": "15/05/2027",
+   "type": "entreprise",
+   "numero_tva": null,
+   "sources": [
+    "m01.js l. 80",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "m01.js l. 81 (« L. MARCHAND, BOULANGERE »)"
+   ],
+   "nom": "L. Marchand, boulangère"
+  },
+  "CAB": {
+   "cle": "CAB",
+   "siren": "009900119",
+   "raison_m01": "CABINET EXEMPLE",
+   "forme": "SAS",
+   "code_activite": "69.20Z",
+   "siege": "18 rue de la République, 69002 Lyon",
+   "representant": "Claire D.",
+   "capital_euros": 40000,
+   "regime_tva": null,
+   "rythme_ca3": null,
+   "validee_le": "28/12/2026",
+   "creee_le": "26/12/2026",
+   "type": "cabinet",
+   "numero_tva": "FR36009900119",
+   "sources": [
+    "m01.js l. 84",
+    "m01.js l. 50 (validée « age » jours avant le 03/12/2027)",
+    "donnees-fixes-des-images.md l. 114",
+    "donnees-fixes-des-images.md l. 114",
+    "donnees-fixes-des-images.md l. 132"
+   ],
+   "nom": "Cabinet Exemple",
+   "president": "Claire D.",
+   "numero_ordre": "14-0042871",
+   "numero_tva_df": "FR36009900119",
+   "mandat": "RUM PLQ-CE-000398, signé le 04/01/2027, IBAN ••••7310"
+  },
+  "SAS Librairie Vasseur": {
+   "cle": "SAS Librairie Vasseur",
+   "nom": "SAS Librairie Vasseur",
+   "sources": [
+    "donnees-fixes-des-images.md l. 68"
+   ],
+   "hors_base": true
+  },
+  "SAS Ferme du Val": {
+   "cle": "SAS Ferme du Val",
+   "nom": "SAS Ferme du Val",
+   "sources": [
+    "donnees-fixes-des-images.md l. 69"
+   ],
+   "hors_base": true
+  },
+  "SAS Domaine des Cèdres": {
+   "cle": "SAS Domaine des Cèdres",
+   "nom": "SAS Domaine des Cèdres",
+   "sources": [
+    "donnees-fixes-des-images.md l. 70"
+   ],
+   "hors_base": true
+  },
+  "EI Atelier Lemoine": {
+   "cle": "EI Atelier Lemoine",
+   "nom": "EI Atelier Lemoine",
+   "sources": [
+    "donnees-fixes-des-images.md l. 67"
+   ],
+   "hors_base": true
+  },
+  "SAS Brasserie du Quai": {
+   "cle": "SAS Brasserie du Quai",
+   "nom": "SAS Brasserie du Quai",
+   "sources": [
+    "donnees-fixes-des-images.md l. 84"
+   ],
+   "hors_base": true
+  }
+ },
+ "etablissements": {
+  "ATM": {
+   "code": "ATM",
+   "societe": "0427",
+   "nom": "Atelier Morel · Grands Champs",
+   "siret": "00112233200016",
+   "territoire": "métropole",
+   "activites": [
+    "Chantiers"
+   ],
+   "etat": "ouvert",
+   "adresse": "ZA des Grands Champs, lot 12, 69800 Saint-Priest",
+   "principal": true,
+   "email": "contact@atelier-morel.example",
+   "telephone": "04 65 71 00 01",
+   "sources": [
+    "m01.js l. 93",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "HTL": {
+   "code": "HTL",
+   "societe": "0512",
+   "nom": "Hôtel des Tilleuls",
+   "siret": "00223344300015",
+   "territoire": "métropole",
+   "activites": [
+    "Hébergement",
+    "Restauration"
+   ],
+   "etat": "ouvert",
+   "adresse": "3 place des Tilleuls, 21200 Beaune",
+   "principal": true,
+   "email": "accueil@hotel-des-tilleuls.example",
+   "telephone": "03 53 01 00 02",
+   "sources": [
+    "m01.js l. 94",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "DRK": {
+   "code": "DRK",
+   "societe": "0388",
+   "nom": "Cabinet médical du Dr A. K.",
+   "siret": "00334455300015",
+   "territoire": "métropole",
+   "activites": [],
+   "etat": "ouvert",
+   "adresse": "Cabinet médical, 14 rue Pasteur, 81000 Albi",
+   "principal": true,
+   "email": "secretariat@cabinet-ak.example",
+   "telephone": "05 36 49 00 03",
+   "sources": [
+    "m01.js l. 95",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "LYN": {
+   "code": "LYN",
+   "societe": "0633",
+   "nom": "Lyon 3e · Guillotière",
+   "siret": "00445995400014",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles"
+   ],
+   "etat": "ouvert",
+   "adresse": "48 cours Gambetta, 69003 Lyon",
+   "principal": true,
+   "email": "gambetta@lebrun-mobile.example",
+   "telephone": "04 65 71 00 04",
+   "sources": [
+    "m01.js l. 96",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "PAR": {
+   "code": "PAR",
+   "societe": "0641",
+   "nom": "Paris 11e · Oberkampf",
+   "siret": "00556990000011",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles"
+   ],
+   "etat": "ouvert",
+   "adresse": "112 rue Oberkampf, 75011 Paris",
+   "principal": true,
+   "email": "oberkampf@mobile-express.example",
+   "telephone": "01 99 00 00 05",
+   "sources": [
+    "m01.js l. 97",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "MTR": {
+   "code": "MTR",
+   "societe": "0641",
+   "nom": "Montreuil · Croix-de-Chavaux",
+   "siret": "00556990000029",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles",
+    "Objets d’occasion"
+   ],
+   "etat": "ouvert",
+   "adresse": "4 place de la Croix-de-Chavaux, 93100 Montreuil",
+   "principal": false,
+   "email": "montreuil@mobile-express.example",
+   "telephone": "01 99 00 00 06",
+   "sources": [
+    "m01.js l. 98",
+    "numeros-fictifs.json (répertoire Sirene simulé)",
+    "donnees-fixes-des-images.md l. 13",
+    "donnees-fixes-des-images.md l. 127"
+   ],
+   "livre_de_police_ouvert_le": "08/01/2027",
+   "siret_luhn": true
+  },
+  "VIN": {
+   "code": "VIN",
+   "societe": "0641",
+   "nom": "Vincennes · Château",
+   "siret": "00556990000037",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles",
+    "Objets d’occasion"
+   ],
+   "etat": "ouvert",
+   "adresse": "18 avenue du Château, 94300 Vincennes",
+   "principal": false,
+   "email": "vincennes@mobile-express.example",
+   "telephone": "01 99 00 00 07",
+   "sources": [
+    "m01.js l. 99",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "NTE": {
+   "code": "NTE",
+   "societe": "0655",
+   "nom": "Nantes · Talensac",
+   "siret": "00667931000018",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles",
+    "Objets d’occasion"
+   ],
+   "etat": "ouvert",
+   "adresse": "7 rue Talensac, 44000 Nantes",
+   "principal": true,
+   "email": "talensac@troc-multimedia.example",
+   "telephone": "02 61 91 00 08",
+   "sources": [
+    "m01.js l. 100",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "LYO": {
+   "code": "LYO",
+   "societe": "0702",
+   "nom": "Lyon · Les Halles",
+   "siret": "00778899500012",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles"
+   ],
+   "etat": "ouvert",
+   "adresse": "102 cours Lafayette, 69003 Lyon",
+   "principal": true,
+   "email": "halles@maison-ferrand.example",
+   "telephone": "04 65 71 00 09",
+   "sources": [
+    "m01.js l. 101",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "FDF": {
+   "code": "FDF",
+   "societe": "0702",
+   "nom": "Fort-de-France · Martinique",
+   "siret": "00778899500020",
+   "territoire": "Martinique",
+   "activites": [
+    "Revente d’articles"
+   ],
+   "etat": "ouvert",
+   "adresse": "12 rue Victor Hugo, 97200 Fort-de-France",
+   "principal": false,
+   "email": "fortdefrance@maison-ferrand.example",
+   "telephone": "05 36 49 00 10",
+   "sources": [
+    "m01.js l. 102",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "MAR": {
+   "code": "MAR",
+   "societe": "0702",
+   "nom": "Marigot · Boutique et location de voitures",
+   "siret": "00778899500046",
+   "territoire": "Saint-Martin",
+   "activites": [
+    "Revente d’articles",
+    "Location"
+   ],
+   "etat": "ouvert",
+   "adresse": "8 rue de la République, 97150 Marigot",
+   "principal": false,
+   "email": "marigot@maison-ferrand.example",
+   "telephone": "05 36 49 00 11",
+   "sources": [
+    "m01.js l. 103",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "GUS": {
+   "code": "GUS",
+   "societe": "0702",
+   "nom": "Gustavia · Hôtel",
+   "siret": "00778899500061",
+   "territoire": "Saint-Barthélemy",
+   "activites": [
+    "Hébergement"
+   ],
+   "etat": "fermé temporairement",
+   "adresse": "12 rue du Roi Oscar II, 97133 Gustavia",
+   "principal": false,
+   "email": "gustavia@maison-ferrand.example",
+   "telephone": "05 36 49 00 12",
+   "sources": [
+    "m01.js l. 104",
+    "numeros-fictifs.json (répertoire Sirene simulé)",
+    "m01.js l. 454 (fin : instant(40))"
+   ],
+   "ferme_le": "24/10/2027",
+   "siret_luhn": true
+  },
+  "SPM": {
+   "code": "SPM",
+   "societe": "0702",
+   "nom": "Saint-Pierre · Gîte",
+   "siret": "00778899500079",
+   "territoire": "Saint-Pierre-et-Miquelon",
+   "activites": [
+    "Hébergement"
+   ],
+   "etat": "ouvert",
+   "adresse": "4 rue du Docteur Dunan, 97500 Saint-Pierre",
+   "principal": false,
+   "email": "saintpierre@maison-ferrand.example",
+   "telephone": "05 36 49 00 13",
+   "sources": [
+    "m01.js l. 105",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "BOU": {
+   "code": "BOU",
+   "societe": "BOU",
+   "nom": "Boulangerie Marchand",
+   "siret": "00889900700010",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles"
+   ],
+   "etat": "ouvert",
+   "adresse": "5 rue des Fours, 37000 Tours",
+   "principal": true,
+   "email": "boulangerie@marchand.example",
+   "telephone": "02 61 91 00 14",
+   "sources": [
+    "m01.js l. 106",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "CAB": {
+   "code": "CAB",
+   "societe": "CAB",
+   "nom": "Cabinet Exemple · Lyon 2e",
+   "siret": "00990011900018",
+   "territoire": "métropole",
+   "activites": [],
+   "etat": "ouvert",
+   "adresse": "18 rue de la République, 69002 Lyon",
+   "principal": true,
+   "email": "contact@cabinet-exemple.example",
+   "telephone": "04 65 71 00 15",
+   "sources": [
+    "m01.js l. 107",
+    "numeros-fictifs.json (répertoire Sirene simulé)"
+   ],
+   "siret_luhn": true
+  },
+  "VGO": {
+   "code": "VGO",
+   "societe": "0641",
+   "nom": "Vannes · Hôtel du Golfe",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles",
+    "Hébergement"
+   ],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 21",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "RRN": {
+   "code": "RRN",
+   "societe": "0641",
+   "nom": "Rennes · Rénovation",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles",
+    "Chantiers"
+   ],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 22",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "LOR": {
+   "code": "LOR",
+   "societe": "0641",
+   "nom": "Lorient · Location",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles",
+    "Location"
+   ],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 23",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "LYP": {
+   "code": "LYP",
+   "societe": "0641",
+   "nom": "Lyon · Presqu’île",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles",
+    "Restauration"
+   ],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 24",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "NCO": {
+   "code": "NCO",
+   "societe": "0641",
+   "nom": "Nantes · Commerce",
+   "territoire": "métropole",
+   "activites": [
+    "Revente d’articles"
+   ],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 25",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "SDE": {
+   "code": "SDE",
+   "societe": "0641",
+   "nom": "Saint-Denis · Centre",
+   "territoire": "La Réunion",
+   "activites": [],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 26",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "MAR@exemple": {
+   "code": "MAR",
+   "societe": "0641",
+   "nom": "Marigot · Rue de la République",
+   "territoire": "Saint-Martin",
+   "activites": [],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 27",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "CAY": {
+   "code": "CAY",
+   "societe": "0641",
+   "nom": "Cayenne · Centre",
+   "territoire": "Guyane",
+   "activites": [],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 28",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "AJA": {
+   "code": "AJA",
+   "societe": "0641",
+   "nom": "Ajaccio · Cours Napoléon",
+   "territoire": "Corse",
+   "activites": [],
+   "etat": "ouvert",
+   "exemple": true,
+   "responsable_montre": "H. Perrin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 29",
+    "donnees-fixes-des-images.md l. 17"
+   ]
+  },
+  "LY7": {
+   "code": "LY7",
+   "societe": "CAB",
+   "nom": "Cabinet Exemple · Lyon 7e",
+   "siret": "00990011926328",
+   "territoire": "métropole",
+   "activites": [],
+   "etat": "ouvert",
+   "exemple": true,
+   "sources": [
+    "donnees-fixes-des-images.md l. 35"
+   ],
+   "siret_luhn": true
+  }
+ },
+ "personnes": {
+  "J. Morel": {
+   "nom": "J. Morel",
+   "initiales": "JM",
+   "cle": "jmorel",
+   "roles": [
+    {
+     "societe": "0427",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 117"
+   ]
+  },
+  "S. Renaud": {
+   "nom": "S. Renaud",
+   "initiales": "SR",
+   "cle": "srenaud",
+   "roles": [
+    {
+     "societe": "0512",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 118"
+   ]
+  },
+  "Dr A. K.": {
+   "nom": "Dr A. K.",
+   "initiales": "AK",
+   "cle": "drak",
+   "roles": [
+    {
+     "societe": "0388",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 119"
+   ]
+  },
+  "N. Lebrun": {
+   "nom": "N. Lebrun",
+   "initiales": "NL",
+   "cle": "nlebrun",
+   "roles": [
+    {
+     "societe": "0633",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 120"
+   ]
+  },
+  "Y. Bernard": {
+   "nom": "Y. Bernard",
+   "initiales": "YB",
+   "cle": "ybernard",
+   "roles": [
+    {
+     "societe": "0633",
+     "role": "Responsable de l’établissement",
+     "portee": "LYN",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 121"
+   ]
+  },
+  "S. Petit": {
+   "nom": "S. Petit",
+   "initiales": "SP",
+   "cle": "spetit",
+   "roles": [
+    {
+     "societe": "0633",
+     "role": "Vendeur",
+     "portee": "LYN",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 122"
+   ]
+  },
+  "S. Haddad": {
+   "nom": "S. Haddad",
+   "initiales": "SH",
+   "cle": "shaddad",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 123"
+   ]
+  },
+  "L. Fontaine": {
+   "nom": "L. Fontaine",
+   "initiales": "LF",
+   "cle": "lfontaine",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Administrateur",
+     "portee": "tous les établissements",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 124",
+    "donnees-fixes-des-images.md l. 45"
+   ],
+   "cases_donnees_fixes": [
+    "« Documents : télécharger les documents par période (ZIP ou CSV) », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) »"
+   ]
+  },
+  "H. Perrin": {
+   "nom": "H. Perrin",
+   "initiales": "HP",
+   "cle": "hperrin",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Responsable de l’établissement",
+     "portee": "MTR",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 125",
+    "donnees-fixes-des-images.md l. 41"
+   ],
+   "cases_donnees_fixes": [
+    "« Documents : télécharger les documents par période (ZIP ou CSV) », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) »"
+   ]
+  },
+  "T. Girard": {
+   "nom": "T. Girard",
+   "initiales": "TG",
+   "cle": "tgirard",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Vendeur",
+     "portee": "VIN",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [
+    "livre_police.inscrire"
+   ],
+   "sources": [
+    "m01.js l. 126",
+    "donnees-fixes-des-images.md l. 42"
+   ],
+   "cases_donnees_fixes": [
+    "« Avoirs : voir »"
+   ]
+  },
+  "K. Benali": {
+   "nom": "K. Benali",
+   "initiales": "KB",
+   "cle": "kbenali",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Responsable de l’établissement",
+     "portee": "PAR",
+     "statut": "actif",
+     "nomme_par": "lfontaine",
+     "avant": "vendeur"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 127"
+   ]
+  },
+  "A. Morin": {
+   "nom": "A. Morin",
+   "initiales": "AM",
+   "cle": "amorin",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Vendeur",
+     "portee": "PAR",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 128"
+   ]
+  },
+  "R. Diallo": {
+   "nom": "R. Diallo",
+   "initiales": "RD",
+   "cle": "rdiallo",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Vendeur",
+     "portee": "MTR",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 129",
+    "donnees-fixes-des-images.md l. 43"
+   ],
+   "cases_donnees_fixes": [
+    "« Avoirs : voir »"
+   ]
+  },
+  "E. Caron": {
+   "nom": "E. Caron",
+   "initiales": "EC",
+   "cle": "ecaron",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Observateur",
+     "portee": "VIN",
+     "statut": "suspendu"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 130"
+   ]
+  },
+  "B. Lemaire": {
+   "nom": "B. Lemaire",
+   "initiales": "BL",
+   "cle": "blemaire",
+   "roles": [
+    {
+     "societe": "0641",
+     "role": "Vendeur",
+     "portee": "PAR",
+     "statut": "retire"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 131"
+   ]
+  },
+  "J. Masson": {
+   "nom": "J. Masson",
+   "initiales": "JM",
+   "cle": "jmasson",
+   "roles": [
+    {
+     "societe": "0655",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 132"
+   ]
+  },
+  "C. Guérin": {
+   "nom": "C. Guérin",
+   "initiales": "CG",
+   "cle": "cguerin",
+   "roles": [
+    {
+     "societe": "0655",
+     "role": "Vendeur",
+     "portee": "NTE",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 133"
+   ]
+  },
+  "L. Robin": {
+   "nom": "L. Robin",
+   "initiales": "LR",
+   "cle": "lrobin",
+   "roles": [
+    {
+     "societe": "0655",
+     "role": "Observateur",
+     "portee": "NTE",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 134",
+    "donnees-fixes-des-images.md l. 44"
+   ],
+   "cases_donnees_fixes": [
+    "« Avoirs : voir », « Paiements : voir », « Clôture de caisse : voir celles de toute l’équipe », « Caisse sécurisée : consulter le registre et exporter le journal des événements »"
+   ]
+  },
+  "C. Ferrand": {
+   "nom": "C. Ferrand",
+   "initiales": "CF",
+   "cle": "cferrand",
+   "roles": [
+    {
+     "societe": "0702",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 135"
+   ]
+  },
+  "L. Ferrand": {
+   "nom": "L. Ferrand",
+   "initiales": "LF",
+   "cle": "lferrand",
+   "roles": [
+    {
+     "societe": "0702",
+     "role": "Administrateur",
+     "portee": "sélection : FDF",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 136"
+   ]
+  },
+  "M. Joseph": {
+   "nom": "M. Joseph",
+   "initiales": "MJ",
+   "cle": "mjoseph",
+   "roles": [
+    {
+     "societe": "0702",
+     "role": "Responsable de l’établissement",
+     "portee": "LYO",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [
+    "documents.telecharger"
+   ],
+   "sources": [
+    "m01.js l. 137",
+    "donnees-fixes-des-images.md l. 46"
+   ],
+   "cases_donnees_fixes": [
+    "« Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) »"
+   ]
+  },
+  "P. Lucien": {
+   "nom": "P. Lucien",
+   "initiales": "PL",
+   "cle": "plucien",
+   "roles": [
+    {
+     "societe": "0702",
+     "role": "Responsable de l’établissement",
+     "portee": "FDF",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 138"
+   ]
+  },
+  "J. Marie-Rose": {
+   "nom": "J. Marie-Rose",
+   "initiales": "JR",
+   "cle": "jmarierose",
+   "roles": [
+    {
+     "societe": "0702",
+     "role": "Vendeur",
+     "portee": "FDF",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 139"
+   ]
+  },
+  "D. Roux": {
+   "nom": "D. Roux",
+   "initiales": "DR",
+   "cle": "droux",
+   "roles": [
+    {
+     "societe": "0702",
+     "role": "Vendeur",
+     "portee": "LYO",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 140"
+   ]
+  },
+  "A. Vidal": {
+   "nom": "A. Vidal",
+   "initiales": "AV",
+   "cle": "avidal",
+   "roles": [
+    {
+     "societe": "0702",
+     "role": "Observateur",
+     "portee": "LYO",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 141"
+   ]
+  },
+  "L. Marchand": {
+   "nom": "L. Marchand",
+   "initiales": "LM",
+   "cle": "lmarchand",
+   "roles": [
+    {
+     "societe": "BOU",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 142"
+   ]
+  },
+  "Claire D.": {
+   "nom": "Claire D.",
+   "initiales": "CD",
+   "cle": "claire",
+   "roles": [
+    {
+     "societe": "CAB",
+     "role": "Propriétaire",
+     "portee": "",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 143",
+    "donnees-fixes-des-images.md l. 47"
+   ],
+   "cases_donnees_fixes": [
+    "« Je vends moi-même ici » à Cabinet Exemple · Lyon 2e : elle y émet les factures d'honoraires du cabinet (N17.5)"
+   ]
+  },
+  "Paul R.": {
+   "nom": "Paul R.",
+   "initiales": "PR",
+   "cle": "paul",
+   "roles": [
+    {
+     "societe": "CAB",
+     "role": "Membre du cabinet",
+     "portee": "CAB",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 144"
+   ]
+  },
+  "Inès B.": {
+   "nom": "Inès B.",
+   "initiales": "IB",
+   "cle": "ines",
+   "roles": [
+    {
+     "societe": "CAB",
+     "role": "Membre du cabinet",
+     "portee": "CAB",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 145"
+   ]
+  },
+  "Sarah V.": {
+   "nom": "Sarah V.",
+   "initiales": "SV",
+   "cle": "sarah",
+   "roles": [
+    {
+     "societe": "CAB",
+     "role": "Membre du cabinet",
+     "portee": "CAB",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 146"
+   ]
+  },
+  "Marc L.": {
+   "nom": "Marc L.",
+   "initiales": "ML",
+   "cle": "marc",
+   "roles": [
+    {
+     "societe": "CAB",
+     "role": "Membre du cabinet",
+     "portee": "CAB",
+     "statut": "actif"
+    }
+   ],
+   "cases_en_plus": [],
+   "sources": [
+    "m01.js l. 147"
+   ]
+  },
+  "A. Bernard": {
+   "nom": "A. Bernard",
+   "initiales": "AB",
+   "roles": [
+    {
+     "societe": "SAS Mobile Express",
+     "role": "Administrateur de tous les établissements"
+    }
+   ],
+   "cases_en_plus": [
+    "« Gérer les fournisseurs de la société »"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 55"
+   ],
+   "hors_base": true
+  },
+  "A. Morel": {
+   "nom": "A. Morel",
+   "initiales": "AM",
+   "roles": [
+    {
+     "societe": "SAS Mobile Express",
+     "role": "Administrateur d'une sélection : Montreuil · Croix-de-Chavaux, Vincennes · Château"
+    }
+   ],
+   "cases_en_plus": [
+    "« Gérer les fournisseurs de la société », « Charges : ajouter », « Paie », « Documents : télécharger les documents par période (ZIP ou CSV) »"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 56"
+   ],
+   "hors_base": true
+  },
+  "C. Lemoine": {
+   "nom": "C. Lemoine",
+   "initiales": "CL",
+   "roles": [
+    {
+     "societe": "SAS Mobile Express",
+     "role": "Administrateur d'une sélection : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux"
+    }
+   ],
+   "cases_en_plus": [
+    "« Paie », « Charges : ajouter », « Plateforme agréée : suivre », « Documents : télécharger les documents par période (ZIP ou CSV) »"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 57"
+   ],
+   "hors_base": true
+  },
+  "Jean P.": {
+   "nom": "Jean P.",
+   "initiales": "JP",
+   "roles": [
+    {
+     "societe": "SARL Troc Multimédia",
+     "role": "Expert-comptable de la société (déclaré), qui tient la comptabilité"
+    }
+   ],
+   "cases_en_plus": [
+    "tous les partages et le téléchargement des documents par période"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 58"
+   ],
+   "hors_base": true
+  },
+  "S. Marchetti": {
+   "nom": "S. Marchetti",
+   "initiales": "SM",
+   "roles": [
+    {
+     "societe": "SAS Maison Ferrand",
+     "role": "Expert-comptable de la société (déclaré)"
+    }
+   ],
+   "cases_en_plus": [
+    "ses partages"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 59"
+   ],
+   "hors_base": true
+  },
+  "C. Morel": {
+   "nom": "C. Morel",
+   "initiales": "CM",
+   "roles": [
+    {
+     "societe": "SAS Mobile Express",
+     "role": "Observateur de Montreuil · Croix-de-Chavaux"
+    }
+   ],
+   "cases_en_plus": [
+    "modèle de l'observateur"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 60"
+   ],
+   "hors_base": true
+  },
+  "R. Lambert": {
+   "nom": "R. Lambert",
+   "initiales": "RL",
+   "roles": [
+    {
+     "societe": "SAS Atelier Morel",
+     "role": "Administrateur de tous les établissements"
+    }
+   ],
+   "cases_en_plus": [
+    "celles de ses images"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 62"
+   ],
+   "hors_base": true
+  },
+  "A. Roux": {
+   "nom": "A. Roux",
+   "initiales": "AR",
+   "roles": [
+    {
+     "societe": "SAS Atelier Morel",
+     "role": "Administrateur de tous les établissements"
+    }
+   ],
+   "cases_en_plus": [
+    "celles de ses images"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 63"
+   ],
+   "hors_base": true
+  },
+  "N. Bernard": {
+   "nom": "N. Bernard",
+   "initiales": "NB",
+   "roles": [
+    {
+     "societe": "SAS Atelier Morel",
+     "role": "Administrateur de tous les établissements, sans « Paie »"
+    }
+   ],
+   "cases_en_plus": [
+    "celles de ses images"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 64"
+   ],
+   "hors_base": true
+  },
+  "C. Perrin": {
+   "nom": "C. Perrin",
+   "initiales": "CP",
+   "roles": [
+    {
+     "societe": "SARL Troc Multimédia",
+     "role": "Administrateur de tous les établissements"
+    }
+   ],
+   "cases_en_plus": [
+    "« Paie », « Paramètres de la société », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) », « Documents : télécharger les documents par période (ZIP ou CSV) »"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 65"
+   ],
+   "hors_base": true
+  },
+  "L. Garnier": {
+   "nom": "L. Garnier",
+   "initiales": "LG",
+   "roles": [
+    {
+     "societe": "Cabinet Exemple",
+     "role": "Membres du cabinet, avec les rôles de dossier de `images-module-13/R13.4-equipes-des-dossiers` (Paul R. : chef de mission, et signataire du dossier 0641 ; Sarah V. : gestionnaire de paie des dossiers 0427, 0641, 0655 et 0702)"
+    }
+   ],
+   "cases_en_plus": [
+    "autorisations d'établissement du cabinet : aucune"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 66"
+   ],
+   "hors_base": true
+  },
+  "R. Lemoine": {
+   "nom": "R. Lemoine",
+   "initiales": "RL",
+   "roles": [
+    {
+     "societe": "EI Atelier Lemoine",
+     "role": "Propriétaire"
+    }
+   ],
+   "cases_en_plus": [
+    "— (propriétaire)"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 67"
+   ],
+   "hors_base": true
+  },
+  "B. Lacroix": {
+   "nom": "B. Lacroix",
+   "initiales": "BL",
+   "roles": [
+    {
+     "societe": "SAS Librairie Vasseur",
+     "role": "Administrateur"
+    }
+   ],
+   "cases_en_plus": [
+    "celles de ses images"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 68"
+   ],
+   "hors_base": true
+  },
+  "M. Brunet": {
+   "nom": "M. Brunet",
+   "initiales": "MB",
+   "roles": [
+    {
+     "societe": "SAS Ferme du Val",
+     "role": "Propriétaire"
+    }
+   ],
+   "cases_en_plus": [
+    "— (propriétaire)"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 69"
+   ],
+   "hors_base": true
+  },
+  "S. Carpentier": {
+   "nom": "S. Carpentier",
+   "initiales": "SC",
+   "roles": [
+    {
+     "societe": "SAS Domaine des Cèdres",
+     "role": "Propriétaire"
+    }
+   ],
+   "cases_en_plus": [
+    "— (propriétaire)"
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 70"
+   ],
+   "hors_base": true
+  },
+  "C. Martin": {
+   "nom": "C. Martin",
+   "initiales": "CM",
+   "roles": [
+    {
+     "societe": "SAS Mobile Express",
+     "role": "Expert-comptable de la société (déclaré)"
+    }
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 85"
+   ],
+   "hors_base": true
+  },
+  "É. Garnier": {
+   "nom": "É. Garnier",
+   "initiales": "ÉG",
+   "roles": [
+    {
+     "societe": "SAS Brasserie du Quai",
+     "role": "Propriétaire (avant la transmission)"
+    }
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 84"
+   ],
+   "hors_base": true
+  },
+  "C. Marchand": {
+   "nom": "C. Marchand",
+   "initiales": "CM",
+   "roles": [
+    {
+     "societe": "SAS Brasserie du Quai",
+     "role": "Propriétaire (après la transmission, état illustratif)"
+    }
+   ],
+   "sources": [
+    "donnees-fixes-des-images.md l. 84"
+   ],
+   "hors_base": true
+  }
+ },
+ "dossiers": {
+  "0427": {
+   "code": "0427",
+   "nom": "SAS Atelier Morel",
+   "etat_du_lien": "Dossier lié",
+   "signataire": "Claire D.",
+   "chef_de_mission": "Paul R.",
+   "autres_roles": [
+    {
+     "role": "Collaboratrice comptable",
+     "nom": "Inès B."
+    },
+    {
+     "role": "Assistante",
+     "nom": "Sarah V."
+    },
+    {
+     "role": "Gestionnaire de paie",
+     "nom": "Sarah V."
+    },
+    {
+     "role": "Juriste",
+     "nom": "Marc L."
+    }
+   ],
+   "societe": "0427",
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)",
+    "donnees-fixes-des-images.md l. 81",
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "paie": true,
+   "lettre_de_mission_paie": true,
+   "honoraires_mensuels": {
+    "ht_euros": 890,
+    "ttc_euros": 1068,
+    "facture_de_novembre": "FAC-CAB-2027-000289"
+   },
+   "dsn_montant_pages": "13 463"
+  },
+  "0512": {
+   "code": "0512",
+   "nom": "SARL Hôtel des Tilleuls",
+   "etat_du_lien": "Dossier lié",
+   "signataire": "Claire D.",
+   "chef_de_mission": "Paul R.",
+   "autres_roles": [
+    {
+     "role": "Collaboratrice comptable",
+     "nom": "Inès B."
+    },
+    {
+     "role": "Juriste",
+     "nom": "Marc L."
+    }
+   ],
+   "societe": "0512",
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)"
+   ]
+  },
+  "0388": {
+   "code": "0388",
+   "nom": "Dr A. K., médecin",
+   "etat_du_lien": "Demande de lien reçue",
+   "signataire": "Claire D.",
+   "chef_de_mission": "Paul R.",
+   "autres_roles": [],
+   "societe": "0388",
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)",
+    "donnees-fixes-des-images.md l. 168"
+   ],
+   "honoraires_mensuels": {
+    "ht_euros": 220,
+    "ttc_euros": null,
+    "facture_de_novembre": null
+   },
+   "paie": false,
+   "lettre_de_mission_paie": false
+  },
+  "0633": {
+   "code": "0633",
+   "nom": "SAS Lebrun Mobile",
+   "etat_du_lien": "Dossier lié",
+   "signataire": "Claire D.",
+   "chef_de_mission": "Paul R.",
+   "autres_roles": [
+    {
+     "role": "Collaboratrice comptable",
+     "nom": "Inès B."
+    },
+    {
+     "role": "Juriste",
+     "nom": "Marc L."
+    }
+   ],
+   "societe": "0633",
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)",
+    "donnees-fixes-des-images.md l. 81",
+    "donnees-fixes-des-images.md l. 120",
+    "donnees-fixes-des-images.md l. 123"
+   ],
+   "paie": false,
+   "lettre_de_mission_paie": false,
+   "honoraires_mensuels": {
+    "ht_euros": 780,
+    "ttc_euros": 936,
+    "facture_de_novembre": "FAC-CAB-2027-000290"
+   },
+   "ecriture_paie": "PA-11 au brouillard, saisie par Inès B. le 01/12/2027 à 10:15 (la lettre ne prévoit pas la paie)",
+   "dsn_montant_pages": "2 733"
+  },
+  "0641": {
+   "code": "0641",
+   "nom": "SAS Mobile Express",
+   "etat_du_lien": "Dossier lié",
+   "signataire": "Paul R.",
+   "chef_de_mission": "Claire D.",
+   "autres_roles": [
+    {
+     "role": "Collaboratrice comptable",
+     "nom": "Inès B."
+    },
+    {
+     "role": "Gestionnaire de paie",
+     "nom": "Sarah V."
+    },
+    {
+     "role": "Juriste",
+     "nom": "Marc L."
+    }
+   ],
+   "societe": "0641",
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)",
+    "donnees-fixes-des-images.md l. 81",
+    "donnees-fixes-des-images.md l. 137",
+    "donnees-fixes-des-images.md l. 135",
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "paie": true,
+   "lettre_de_mission_paie": true,
+   "dsn_novembre": {
+    "etat": "À déposer avant le 15/12 · PILIQI ne paie rien"
+   },
+   "tenue": "Tenue dans PILIQI",
+   "honoraires_mensuels": {
+    "ht_euros": 1100,
+    "ttc_euros": 1320,
+    "facture_de_novembre": "FAC-CAB-2027-000293"
+   },
+   "honoraires_complementaires_novembre": {
+    "ht_euros": 450,
+    "ttc_euros": 540,
+    "facture": "FAC-CAB-2027-000294"
+   },
+   "dsn_montant_pages": "8 710"
+  },
+  "0655": {
+   "code": "0655",
+   "nom": "SARL Troc Multimédia",
+   "etat_du_lien": "Dossier lié",
+   "signataire": "Claire D.",
+   "chef_de_mission": "Paul R.",
+   "autres_roles": [
+    {
+     "role": "Collaboratrice comptable",
+     "nom": "Inès B."
+    },
+    {
+     "role": "Gestionnaire de paie",
+     "nom": "Sarah V."
+    }
+   ],
+   "societe": "0655",
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)",
+    "donnees-fixes-des-images.md l. 81",
+    "donnees-fixes-des-images.md l. 137",
+    "donnees-fixes-des-images.md l. 107",
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "paie": true,
+   "lettre_de_mission_paie": true,
+   "mission_paie": "Paie et DSN (2 salariés)",
+   "salaries": 2,
+   "dsn_novembre": {
+    "etat": "À déposer avant le 15/12 · PILIQI ne paie rien",
+    "montant_cotisations_euros": 1836
+   },
+   "honoraires_mensuels": {
+    "ht_euros": 650,
+    "ttc_euros": 780,
+    "facture_de_novembre": "FAC-CAB-2027-000291"
+   },
+   "dsn_montant_pages": "1 836"
+  },
+  "0702": {
+   "code": "0702",
+   "nom": "SAS Maison Ferrand",
+   "etat_du_lien": "Dossier lié",
+   "signataire": null,
+   "chef_de_mission": "Paul R.",
+   "autres_roles": [
+    {
+     "role": "Collaboratrice comptable",
+     "nom": "Inès B."
+    },
+    {
+     "role": "Gestionnaire de paie",
+     "nom": "Sarah V."
+    },
+    {
+     "role": "Juriste",
+     "nom": "Marc L."
+    }
+   ],
+   "societe": "0702",
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)",
+    "donnees-fixes-des-images.md l. 81",
+    "donnees-fixes-des-images.md l. 123",
+    "donnees-fixes-des-images.md l. 102",
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "paie": true,
+   "lettre_de_mission_paie": true,
+   "missions": [
+    "tenue de la comptabilité des cinq établissements",
+    "TVA mensuelle",
+    "déclarations OSS trimestrielles (hors de PILIQI)",
+    "comptes annuels et liasse",
+    "juridique annuel",
+    "paie de ses 6 salariés"
+   ],
+   "salaries": 6,
+   "tenue": "Tenue par mon cabinet",
+   "dsn_novembre": "ne se note pas (sans signataire)",
+   "honoraires_mensuels": {
+    "ht_euros": 780,
+    "ttc_euros": 936,
+    "facture_de_novembre": "FAC-CAB-2027-000292"
+   },
+   "dsn_montant_pages": "5 575"
+  },
+  "0719": {
+   "code": "0719",
+   "nom": "SARL Boulangerie des Quais",
+   "etat_du_lien": "Invitation envoyée",
+   "signataire": "Claire D.",
+   "chef_de_mission": null,
+   "autres_roles": [],
+   "societe": null,
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)"
+   ]
+  },
+  "0731": {
+   "code": "0731",
+   "nom": "SARL Café Rivoli",
+   "etat_du_lien": "Lien terminé",
+   "signataire": "Claire D.",
+   "chef_de_mission": "Paul R.",
+   "autres_roles": [
+    {
+     "role": "Collaboratrice comptable",
+     "nom": "Inès B."
+    }
+   ],
+   "societe": null,
+   "sources": [
+    "images-module-13/R13.4-equipes-des-dossiers.html (page de référence, donnees-fixes-des-images.md l. 66)"
+   ]
+  }
+ },
+ "clients": {
+  "SAS Nettoyage Pro Est": {
+   "nom": "SAS Nettoyage Pro Est",
+   "cliente_de": "SAS Mobile Express",
+   "adresse": "34 rue du Commerce, 93100 Montreuil",
+   "siren": "003046893",
+   "sources": [
+    "donnees-fixes-des-images.md l. 117"
+   ]
+  },
+  "Les Cayes Marine SARL": {
+   "nom": "Les Cayes Marine SARL",
+   "cliente_de": "Marigot · Rue de la République (MAR, exemple de SAS Mobile Express)",
+   "siren": "006284517",
+   "adresse": "8 rue de la Liberté, 97150 Marigot",
+   "email": "compta@lescayesmarine.example",
+   "telephone": "0590 87 41 26",
+   "depuis": "13/01/2027",
+   "sources": [
+    "donnees-fixes-des-images.md l. 133"
+   ]
+  },
+  "SAS Atelier Morel": {
+   "nom": "SAS Atelier Morel",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "vu_dans": "FAC-CAB-2027-000018"
+  },
+  "SAS Lebrun Mobile": {
+   "nom": "SAS Lebrun Mobile",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "vu_dans": "FAC-CAB-2027-000290"
+  },
+  "SARL Troc Multimédia": {
+   "nom": "SARL Troc Multimédia",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "vu_dans": "FAC-CAB-2027-000291"
+  },
+  "SAS Maison Ferrand": {
+   "nom": "SAS Maison Ferrand",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "vu_dans": "FAC-CAB-2027-000292"
+  },
+  "SAS Mobile Express": {
+   "nom": "SAS Mobile Express",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "vu_dans": "FAC-CAB-2027-000293"
+  },
+  "Sunrise Trading Ltd": {
+   "nom": "Sunrise Trading Ltd",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000262"
+  },
+  "Parts Lyon BV": {
+   "nom": "Parts Lyon BV",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000366"
+  },
+  "Pacific Gadgets Pty": {
+   "nom": "Pacific Gadgets Pty",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000370"
+  },
+  "Opérateur Mobile Exemple": {
+   "nom": "Opérateur Mobile Exemple",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000385"
+  },
+  "Éco-organisme (bonus réparation)": {
+   "nom": "Éco-organisme (bonus réparation)",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000386"
+  },
+  "Handyteile Berlin GmbH": {
+   "nom": "Handyteile Berlin GmbH",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000398"
+  },
+  "Marion Lefèvre": {
+   "nom": "Marion Lefèvre",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000410"
+  },
+  "Atelier Mobile Bruxelles SRL": {
+   "nom": "Atelier Mobile Bruxelles SRL",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000413"
+  },
+  "Camille Roux": {
+   "nom": "Camille Roux",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000414"
+  },
+  "Julien Leroy": {
+   "nom": "Julien Leroy",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "vu_dans": "FAC-MTR-2027-000415"
+  },
+  "Place de marché en ligne": {
+   "nom": "Place de marché en ligne",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "vu_dans": "DEV-MTR-2027-000070"
+  },
+  "Alex Martin": {
+   "nom": "Alex Martin",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "vu_dans": "DEV-MTR-2027-000071"
+  },
+  "Eden Faure": {
+   "nom": "Eden Faure",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "vu_dans": "DEV-MTR-2027-000080"
+  },
+  "M. Yann Kerjean": {
+   "nom": "M. Yann Kerjean",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "FAC-LOR-2027-000171"
+  },
+  "Atelier Menuiserie Le Gall": {
+   "nom": "Atelier Menuiserie Le Gall",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "FAC-LOR-2027-000198"
+  },
+  "M. Kerven": {
+   "nom": "M. Kerven",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "DEV-RRN-2026-000040"
+  },
+  "SARL Bati Ouest": {
+   "nom": "SARL Bati Ouest",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "DEV-RRN-2026-000058"
+  },
+  "Mme Dubreuil": {
+   "nom": "Mme Dubreuil",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "DEV-RRN-2026-000064"
+  },
+  "M. et Mme Guéguen": {
+   "nom": "M. et Mme Guéguen",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "DEV-RRN-2026-000071"
+  },
+  "SCI Les Mouettes": {
+   "nom": "SCI Les Mouettes",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "DEV-RRN-2027-000049"
+  },
+  "M. Hamon": {
+   "nom": "M. Hamon",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "DEV-RRN-2027-000052"
+  },
+  "SARL Constructions Armor": {
+   "nom": "SARL Constructions Armor",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "DEV-RRN-2027-000055"
+  },
+  "M. et Mme Le Bihan": {
+   "nom": "M. et Mme Le Bihan",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "vu_dans": "DEV-RRN-2027-000058"
+  },
+  "Karibu Parts SAS": {
+   "nom": "Karibu Parts SAS",
+   "sources": [
+    "donnees-fixes-des-images.md l. 133"
+   ],
+   "vu_dans": "FAC-MAR-2027-000031"
+  },
+  "Crèche Les Lutins": {
+   "nom": "Crèche Les Lutins",
+   "sources": [
+    "donnees-fixes-des-images.md l. 122"
+   ],
+   "vu_dans": "FAC-ATM-2027-000214"
+  },
+  "Traiteur Bellecour": {
+   "nom": "Traiteur Bellecour",
+   "sources": [
+    "donnees-fixes-des-images.md l. 102"
+   ],
+   "vu_dans": "FAC-LYO-2027-000812"
+  }
+ },
+ "fournisseurs": {
+  "Menuiserie Fabre": {
+   "nom": "Menuiserie Fabre",
+   "sources": [
+    "donnees-fixes-des-images.md l. 100"
+   ]
+  },
+  "Quincaillerie Martel": {
+   "nom": "Quincaillerie Martel",
+   "sources": [
+    "donnees-fixes-des-images.md l. 101"
+   ]
+  },
+  "Scierie Durand": {
+   "nom": "Scierie Durand",
+   "sources": [
+    "donnees-fixes-des-images.md l. 121"
+   ]
+  },
+  "Énergie Locale": {
+   "nom": "Énergie Locale",
+   "sources": [
+    "donnees-fixes-des-images.md l. 121"
+   ]
+  },
+  "Télécom Pro": {
+   "nom": "Télécom Pro",
+   "sources": [
+    "donnees-fixes-des-images.md l. 121"
+   ]
+  },
+  "Fournitures du Rhône": {
+   "nom": "Fournitures du Rhône",
+   "sources": [
+    "donnees-fixes-des-images.md l. 121"
+   ]
+  },
+  "Transports Rapides du Rhône": {
+   "nom": "Transports Rapides du Rhône",
+   "sources": [
+    "donnees-fixes-des-images.md l. 123"
+   ]
+  },
+  "Froid Pro Lyon": {
+   "nom": "Froid Pro Lyon",
+   "sources": [
+    "donnees-fixes-des-images.md l. 123"
+   ]
+  },
+  "Restaurant L’Établi": {
+   "nom": "Restaurant L’Établi",
+   "sources": [
+    "donnees-fixes-des-images.md l. 123"
+   ]
+  },
+  "Station du Pont": {
+   "nom": "Station du Pont",
+   "sources": [
+    "donnees-fixes-des-images.md l. 123"
+   ]
+  },
+  "Domaine des Terres Dorées": {
+   "nom": "Domaine des Terres Dorées",
+   "sources": [
+    "donnees-fixes-des-images.md l. 102"
+   ]
+  },
+  "Emballages du Rhône": {
+   "nom": "Emballages du Rhône",
+   "sources": [
+    "donnees-fixes-des-images.md l. 123"
+   ]
+  },
+  "Accessoires Pro Distribution": {
+   "nom": "Accessoires Pro Distribution",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ]
+  },
+  "Reconditionneur Atlantique": {
+   "nom": "Reconditionneur Atlantique",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ]
+  },
+  "Mobilteile Großhandel GmbH": {
+   "nom": "Mobilteile Großhandel GmbH",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ]
+  },
+  "Distrimobile France": {
+   "nom": "Distrimobile France",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ]
+  }
+ },
+ "produits": {
+  "ECO-BT": {
+   "reference": "ECO-BT",
+   "sources": [
+    "pages concordantes (21)"
+   ],
+   "nom": "Écouteurs Bluetooth"
+  },
+  "BAT-EXT10": {
+   "reference": "BAT-EXT10",
+   "sources": [
+    "pages concordantes (19)"
+   ],
+   "nom": "Batterie externe 10 000 mAh",
+   "code_barres": "2712018223781"
+  },
+  "SMS-A15": {
+   "reference": "SMS-A15",
+   "sources": [
+    "pages concordantes (39)"
+   ],
+   "nom": "Smartphone Galaxy A15 128 Go"
+  },
+  "SD-128": {
+   "reference": "SD-128",
+   "sources": [
+    "pages concordantes (24)"
+   ],
+   "nom": "Carte microSD 128 Go",
+   "code_barres": "2714165906104"
+  },
+  "SMS-RN13": {
+   "reference": "SMS-RN13",
+   "sources": [
+    "pages concordantes (24)"
+   ],
+   "nom": "Smartphone Redmi Note 13"
+  },
+  "SUP-VOIT": {
+   "reference": "SUP-VOIT",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "nom": "Support voiture magnétique",
+   "code_barres": "2714233016582"
+  },
+  "CAB-USBC1": {
+   "reference": "CAB-USBC1",
+   "sources": [
+    "pages concordantes (48)"
+   ],
+   "nom": "Câble USB-C 1 m",
+   "code_barres": "2713831339468"
+  },
+  "COQ-IP15": {
+   "reference": "COQ-IP15",
+   "sources": [
+    "pages concordantes (39)"
+   ],
+   "nom": "Coque silicone iPhone 15"
+  },
+  "ECR-A15": {
+   "reference": "ECR-A15",
+   "sources": [
+    "pages concordantes (35)"
+   ],
+   "nom": "Écran de remplacement Galaxy A15"
+  },
+  "FILM-A15": {
+   "reference": "FILM-A15",
+   "sources": [
+    "pages concordantes (13)"
+   ],
+   "nom": "Film de protection écran"
+  },
+  "GO-27": {
+   "reference": "GO-27",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "nom": "Gros œuvre · avoir de la situation n° 1"
+  },
+  "VTR-IP15": {
+   "reference": "VTR-IP15",
+   "sources": [
+    "pages concordantes (5)"
+   ],
+   "nom": "Verre trempé iPhone 15"
+  },
+  "CHG-USBC20": {
+   "reference": "CHG-USBC20",
+   "sources": [
+    "pages concordantes (6)"
+   ],
+   "nom": "Chargeur USB-C 20 W",
+   "code_barres": "2711952099049"
+  },
+  "MTR-086": {
+   "reference": "MTR-086",
+   "sources": [
+    "pages concordantes (3)"
+   ],
+   "nom": "Smartphone Samsung Galaxy S23 · 128 Go · noir",
+   "code_barres": "354123087654325"
+  },
+  "CCU-IP15": {
+   "reference": "CCU-IP15",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "nom": "Coque cuir iPhone 15"
+  },
+  "SDB-27": {
+   "reference": "SDB-27",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "nom": "Salle de bains · situation n° 1 à 60 %"
+  },
+  "CUI-27": {
+   "reference": "CUI-27",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "nom": "Cuisine · situation n° 1 à 60 %"
+  },
+  "PEI-27": {
+   "reference": "PEI-27",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "nom": "Peinture des pièces · situation n° 1 à 60 %"
+  },
+  "EXT-26": {
+   "reference": "EXT-26",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "nom": "Extension de la maison"
+  },
+  "NUIT-GOLFE": {
+   "reference": "NUIT-GOLFE",
+   "sources": [
+    "pages concordantes (3)"
+   ],
+   "nom": "Nuitée · Hôtel du Golfe"
+  }
+ },
+ "documents": {
+  "FAC-CAB-2027-000018": {
+   "num": "FAC-CAB-2027-000018",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/01/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/02/2027",
+   "etat": "Payée",
+   "paye_le": "26/02/2027"
+  },
+  "FAC-CAB-2027-000044": {
+   "num": "FAC-CAB-2027-000044",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/02/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/03/2027",
+   "etat": "Payée",
+   "paye_le": "26/03/2027"
+  },
+  "FAC-CAB-2027-000071": {
+   "num": "FAC-CAB-2027-000071",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/03/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/04/2027",
+   "etat": "Payée",
+   "paye_le": "26/04/2027"
+  },
+  "FAC-CAB-2027-000098": {
+   "num": "FAC-CAB-2027-000098",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/04/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/05/2027",
+   "etat": "Payée",
+   "paye_le": "26/05/2027"
+  },
+  "FAC-CAB-2027-000127": {
+   "num": "FAC-CAB-2027-000127",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/05/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/06/2027",
+   "etat": "Payée",
+   "paye_le": "26/06/2027"
+  },
+  "FAC-CAB-2027-000156": {
+   "num": "FAC-CAB-2027-000156",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/06/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/07/2027",
+   "etat": "Payée",
+   "paye_le": "26/07/2027"
+  },
+  "FAC-CAB-2027-000183": {
+   "num": "FAC-CAB-2027-000183",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/07/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/08/2027",
+   "etat": "Payée",
+   "paye_le": "26/08/2027"
+  },
+  "FAC-CAB-2027-000209": {
+   "num": "FAC-CAB-2027-000209",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/08/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/09/2027",
+   "etat": "Payée",
+   "paye_le": "26/09/2027"
+  },
+  "FAC-CAB-2027-000236": {
+   "num": "FAC-CAB-2027-000236",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/09/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/10/2027",
+   "etat": "Payée",
+   "paye_le": "26/10/2027"
+  },
+  "FAC-CAB-2027-000262": {
+   "num": "FAC-CAB-2027-000262",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/10/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/11/2027",
+   "etat": "Payée",
+   "paye_le": "26/11/2027"
+  },
+  "FAC-CAB-2027-000289": {
+   "num": "FAC-CAB-2027-000289",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/11/2027",
+   "client": "SAS Atelier Morel",
+   "dossier": "0427",
+   "ht": 89000,
+   "tva": 17800,
+   "ttc": 106800,
+   "echeance": "25/12/2027",
+   "etat": "Restant due"
+  },
+  "FAC-CAB-2027-000290": {
+   "num": "FAC-CAB-2027-000290",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/11/2027",
+   "client": "SAS Lebrun Mobile",
+   "dossier": "0633",
+   "ht": 78000,
+   "tva": 15600,
+   "ttc": 93600
+  },
+  "FAC-CAB-2027-000291": {
+   "num": "FAC-CAB-2027-000291",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/11/2027",
+   "client": "SARL Troc Multimédia",
+   "dossier": "0655",
+   "ht": 65000,
+   "tva": 13000,
+   "ttc": 78000
+  },
+  "FAC-CAB-2027-000292": {
+   "num": "FAC-CAB-2027-000292",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/11/2027",
+   "client": "SAS Maison Ferrand",
+   "dossier": "0702",
+   "ht": 78000,
+   "tva": 15600,
+   "ttc": 93600
+  },
+  "FAC-CAB-2027-000293": {
+   "num": "FAC-CAB-2027-000293",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "18/11/2027",
+   "client": "SAS Mobile Express",
+   "dossier": "0641",
+   "ht": 110000,
+   "tva": 22000,
+   "ttc": 132000
+  },
+  "FAC-CAB-2027-000294": {
+   "num": "FAC-CAB-2027-000294",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 120"
+   ],
+   "date": "19/11/2027",
+   "client": "SAS Mobile Express",
+   "adresse": "Montreuil · Croix-de-Chavaux",
+   "dossier": "0641",
+   "ht": 45000,
+   "tva": 9000,
+   "ttc": 54000,
+   "echeance": "19/12/2027",
+   "mode": "virement"
+  },
+  "FAC-MTR-2027-000262": {
+   "num": "FAC-MTR-2027-000262",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "pages concordantes (4)"
+   ],
+   "date": "06/07/2027",
+   "client": "Sunrise Trading Ltd",
+   "texte_source": "000262 du 06/07/2027, Sunrise Trading Ltd, export sans preuve de sortie",
+   "ttc": 60000
+  },
+  "FAC-MTR-2027-000366": {
+   "num": "FAC-MTR-2027-000366",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "18/08/2027",
+   "client": "Parts Lyon BV",
+   "texte_source": "000366 du 18/08/2027, Parts Lyon BV, livraison intracommunautaire"
+  },
+  "FAC-MTR-2027-000370": {
+   "num": "FAC-MTR-2027-000370",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "pages concordantes (1)"
+   ],
+   "date": "29/08/2027",
+   "client": "Pacific Gadgets Pty",
+   "texte_source": "000370 du 29/08/2027, Pacific Gadgets Pty, export",
+   "ttc": 60000
+  },
+  "FAC-MTR-2027-000384": {
+   "num": "FAC-MTR-2027-000384",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "08/09/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 118440,
+   "etat": "Restant due",
+   "echeance": "23/10/2027",
+   "texte_source": "000384 du 08/09/2027, SAS Nettoyage Pro Est, 1 184,40 €, échue le 23/10/2027 (45 jours, comme 000394), chèque n° 0482915 rejeté le 02/12/2027, restant due, relance 1 du 02/12/2027 à 14:30 refusée (adresse inconnue)"
+  },
+  "FAC-MTR-2027-000385": {
+   "num": "FAC-MTR-2027-000385",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "15/09/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 84200,
+   "texte_source": "000385 du 15/09/2027, Opérateur Mobile Exemple, 842,00 €"
+  },
+  "FAC-MTR-2027-000386": {
+   "num": "FAC-MTR-2027-000386",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "27/09/2027",
+   "client": "Éco-organisme (bonus réparation)",
+   "ttc": 31260,
+   "texte_source": "000386 du 27/09/2027, Éco-organisme (bonus réparation), 312,60 €"
+  },
+  "FAC-MTR-2027-000387": {
+   "num": "FAC-MTR-2027-000387",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "01/10/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 203470,
+   "etat": "Payée",
+   "texte_source": "000387 du 01/10/2027, SAS Nettoyage Pro Est, 2 034,70 €, payée"
+  },
+  "FAC-MTR-2027-000388": {
+   "num": "FAC-MTR-2027-000388",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "06/10/2027",
+   "client": "Éco-organisme (bonus réparation)",
+   "ttc": 15640,
+   "echeance": "05/12/2027",
+   "texte_source": "000388 du 06/10/2027, Éco-organisme (bonus réparation), 156,40 €, échéance le 05/12/2027"
+  },
+  "FAC-MTR-2027-000389": {
+   "num": "FAC-MTR-2027-000389",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "18/10/2027",
+   "client": "Éco-organisme (bonus réparation)",
+   "etat": "Payée",
+   "texte_source": "000389 du 18/10/2027, Éco-organisme (bonus réparation), payée"
+  },
+  "FAC-MTR-2027-000390": {
+   "num": "FAC-MTR-2027-000390",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "19/10/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 267270,
+   "etat": "Payée",
+   "texte_source": "000390 du 19/10/2027, SAS Nettoyage Pro Est, 2 672,70 €, payée"
+  },
+  "FAC-MTR-2027-000391": {
+   "num": "FAC-MTR-2027-000391",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "23/10/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 135320,
+   "etat": "En retard",
+   "texte_source": "000391 du 23/10/2027, Opérateur Mobile Exemple, 1 353,20 €, en retard depuis le 22/11/2027"
+  },
+  "FAC-MTR-2027-000392": {
+   "num": "FAC-MTR-2027-000392",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "26/10/2027",
+   "client": "Éco-organisme (bonus réparation)",
+   "ttc": 24466,
+   "texte_source": "000392 du 26/10/2027, Éco-organisme (bonus réparation), 244,66 €"
+  },
+  "FAC-MTR-2027-000393": {
+   "num": "FAC-MTR-2027-000393",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "06/11/2027",
+   "client": "Éco-organisme (bonus réparation)",
+   "ttc": 229410,
+   "texte_source": "000393 du 06/11/2027, Éco-organisme (bonus réparation), 2 294,10 €"
+  },
+  "FAC-MTR-2027-000394": {
+   "num": "FAC-MTR-2027-000394",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "19/11/2027",
+   "heure": "11:23",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 29510,
+   "lie_a": [
+    "DEV-MTR-2027-000068"
+   ],
+   "etat": "Partiellement payée",
+   "texte_source": "000394 du 19/11/2027 à 11:23, SAS Nettoyage Pro Est, 295,10 €, devis d’origine DEV-MTR-2027-000068, acompte RAC-MTR-2027-000008 du 12/11/2027 (100,00 €) déduit, partiellement payée"
+  },
+  "FAC-MTR-2027-000395": {
+   "num": "FAC-MTR-2027-000395",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "pages concordantes (3)"
+   ],
+   "date": "22/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ht": 131067,
+   "etat": "Refusée par le client",
+   "texte_source": "000395 du 22/11/2027, Opérateur Mobile Exemple, 1 572,80 € (1 310,67 € HT), refusée par le client",
+   "ttc": 157280
+  },
+  "FAC-MTR-2027-000396": {
+   "num": "FAC-MTR-2027-000396",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "pages concordantes (3)"
+   ],
+   "date": "24/11/2027",
+   "client": "Éco-organisme (bonus réparation)",
+   "ht": 160758,
+   "texte_source": "000396 du 24/11/2027, Éco-organisme (bonus réparation), 1 929,10 € (1 607,58 € HT)",
+   "ttc": 192910
+  },
+  "FAC-MTR-2027-000397": {
+   "num": "FAC-MTR-2027-000397",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "27/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 15751,
+   "etat": "Payée",
+   "texte_source": "000397 du 27/11/2027, Opérateur Mobile Exemple, 157,51 €, payée par chèque le 30/11/2027"
+  },
+  "FAC-MTR-2027-000398": {
+   "num": "FAC-MTR-2027-000398",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "pages concordantes (12)"
+   ],
+   "date": "29/11/2027",
+   "client": "Handyteile Berlin GmbH",
+   "texte_source": "000398 du 29/11/2027, Handyteile Berlin GmbH, livraison intracommunautaire",
+   "ttc": 60000
+  },
+  "FAC-MTR-2027-000399": {
+   "num": "FAC-MTR-2027-000399",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "pages concordantes (4)"
+   ],
+   "date": "30/11/2027",
+   "heure": "10:40",
+   "client": "Sunrise Trading Ltd",
+   "etat": "Payée",
+   "texte_source": "000399 du 30/11/2027 à 10:40, Sunrise Trading Ltd, export, payée",
+   "ttc": 60000
+  },
+  "FAC-MTR-2027-000400": {
+   "num": "FAC-MTR-2027-000400",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "texte_source": "000400 à 000407, non montrées, du 30/11 au 01/12/2027"
+  },
+  "FAC-MTR-2027-000408": {
+   "num": "FAC-MTR-2027-000408",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "01/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "etat": "Envoyée",
+   "texte_source": "000408 du 01/12/2027, SAS Nettoyage Pro Est, envoyée le 01/12/2027 à 17:48"
+  },
+  "FAC-MTR-2027-000409": {
+   "num": "FAC-MTR-2027-000409",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date_approchee": "au plus tard le 02/12/2027 (paiement refusé par l’API le 03/12/2027 à 08:12)",
+   "etat": "Refusé",
+   "texte_source": "000409, au plus tard le 02/12/2027 (paiement refusé par l’API le 03/12/2027 à 08:12)"
+  },
+  "FAC-MTR-2027-000410": {
+   "num": "FAC-MTR-2027-000410",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "pages concordantes (1)"
+   ],
+   "date": "02/12/2027",
+   "heure": "14:12",
+   "client": "Marion Lefèvre",
+   "lie_a": [
+    "DEV-MTR-2027-000081"
+   ],
+   "texte_source": "000410 du 02/12/2027 à 14:12, Marion Lefèvre, devis DEV-MTR-2027-000081",
+   "ttc": 5400
+  },
+  "FAC-MTR-2027-000411": {
+   "num": "FAC-MTR-2027-000411",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date_approchee": "entre le 02/12/2027 à 14:12 et le 03/12/2027 à 09:07",
+   "etat": "Soldée",
+   "ttc": 4590,
+   "texte_source": "000411, entre le 02/12/2027 à 14:12 et le 03/12/2027 à 09:07, soldée, 45,90 €"
+  },
+  "FAC-MTR-2027-000412": {
+   "num": "FAC-MTR-2027-000412",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "03/12/2027",
+   "heure": "09:07",
+   "texte_source": "000412 du 03/12/2027 à 09:07, émise par l’API"
+  },
+  "FAC-MTR-2027-000413": {
+   "num": "FAC-MTR-2027-000413",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "donnees-fixes-des-images.md l. 136"
+   ],
+   "date": "03/12/2027",
+   "heure": "09:14",
+   "client": "Atelier Mobile Bruxelles SRL",
+   "texte_source": "000413 du 03/12/2027 à 09:14, Atelier Mobile Bruxelles SRL",
+   "ttc": 147600,
+   "etat": "À encaisser"
+  },
+  "FAC-MTR-2027-000414": {
+   "num": "FAC-MTR-2027-000414",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "03/12/2027",
+   "client": "Camille Roux",
+   "lie_a": [
+    "DEV-MTR-2027-000079"
+   ],
+   "texte_source": "000414 du 03/12/2027 entre 09:14 et 14:12, Camille Roux, devis DEV-MTR-2027-000079"
+  },
+  "FAC-MTR-2027-000415": {
+   "num": "FAC-MTR-2027-000415",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "03/12/2027",
+   "heure": "14:12",
+   "client": "Julien Leroy",
+   "ttc": 6900,
+   "lie_a": [
+    "DEV-MTR-2027-000077"
+   ],
+   "echeance": "02/01/2028",
+   "texte_source": "000415 du 03/12/2027 à 14:12, Julien Leroy, 69,00 €, devis DEV-MTR-2027-000077 signé hors de l’établissement, échéance le 02/01/2028"
+  },
+  "FAC-MTR-2027-000416": {
+   "num": "FAC-MTR-2027-000416",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "03/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "texte_source": "000416 du 03/12/2027, émise au plus tard à 14:12, SAS Nettoyage Pro Est, envoi du 03/12/2027 à 14:12 en attente de 15:00 (plafond d’envois de l’heure atteint)"
+  },
+  "FAC-MTR-2027-000417": {
+   "num": "FAC-MTR-2027-000417",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "03/12/2027",
+   "ttc": 58900,
+   "texte_source": "000417 du 03/12/2027 après 14:12, 589,00 €, réglée en partie par la reprise d’un objet du livre de police (230,00 €, E12.1-nouveau-rachat-reprise)"
+  },
+  "FAC-MTR-2027-000418": {
+   "num": "FAC-MTR-2027-000418",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124"
+   ],
+   "date": "03/12/2027",
+   "lie_a": [
+    "TK-MTR-2027-008192"
+   ],
+   "texte_source": "000418 du 03/12/2027 après 14:12, facture du ticket TK-MTR-2027-008192 du 03/12/2027 à 09:07, transformé. Rien après 000418. Aucune facture de Montreuil n’est datée entre le 23/10 et le 19/11/2027 hors 000392 et 000393"
+  },
+  "RAC-MTR-2027-000008": {
+   "num": "RAC-MTR-2027-000008",
+   "type": "reçu d’acompte",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "12/11/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 10000,
+   "devis": "DEV-MTR-2027-000068"
+  },
+  "RAC-MTR-2027-000009": {
+   "num": "RAC-MTR-2027-000009",
+   "type": "reçu d’acompte",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "28/11/2027",
+   "client": "Camille Roux",
+   "ttc": 30000,
+   "devis": "DEV-MTR-2027-000076"
+  },
+  "RAC-MTR-2027-000010": {
+   "num": "RAC-MTR-2027-000010",
+   "type": "reçu d’acompte",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "03/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 30000,
+   "devis": "DEV-MTR-2027-000083"
+  },
+  "DEV-MTR-2027-000068": {
+   "num": "DEV-MTR-2027-000068",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date_approchee": "au plus tard le 14/10/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "etat": "Transformé en facture",
+   "lie_a": [
+    "FAC-MTR-2027-000394"
+   ],
+   "texte_source": "000068, au plus tard le 14/10/2027, SAS Nettoyage Pro Est, accepté avec l’acompte RAC-MTR-2027-000008 du 12/11/2027, transformé en FAC-MTR-2027-000394 le 19/11/2027"
+  },
+  "DEV-MTR-2027-000069": {
+   "num": "DEV-MTR-2027-000069",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "14/10/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 22390,
+   "etat": "Transformé en facture",
+   "texte_source": "000069 du 14/10/2027, SAS Nettoyage Pro Est, 223,90 €, transformé en facture"
+  },
+  "DEV-MTR-2027-000070": {
+   "num": "DEV-MTR-2027-000070",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "24/10/2027",
+   "client": "Place de marché en ligne",
+   "ttc": 24880,
+   "etat": "Refusé",
+   "texte_source": "000070 du 24/10/2027, Place de marché en ligne, 248,80 €, refusé"
+  },
+  "DEV-MTR-2027-000071": {
+   "num": "DEV-MTR-2027-000071",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125",
+    "pages concordantes (1)"
+   ],
+   "date": "02/11/2027",
+   "client": "Alex Martin",
+   "etat": "Envoyé",
+   "texte_source": "000071 du 02/11/2027, Alex Martin, envoyé, valide jusqu’au 02/12/2027",
+   "ttc": 19900
+  },
+  "DEV-MTR-2027-000072": {
+   "num": "DEV-MTR-2027-000072",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "07/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 20590,
+   "etat": "Envoyé",
+   "texte_source": "000072 du 07/11/2027, Opérateur Mobile Exemple, 205,90 €, envoyé, expire le 07/12/2027"
+  },
+  "DEV-MTR-2027-000073": {
+   "num": "DEV-MTR-2027-000073",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "21/11/2027",
+   "client": "Éco-organisme (bonus réparation)",
+   "ttc": 5980,
+   "etat": "Accepté",
+   "texte_source": "000073 du 21/11/2027, Éco-organisme (bonus réparation), 59,80 €, accepté, à transformer en facture"
+  },
+  "DEV-MTR-2027-000074": {
+   "num": "DEV-MTR-2027-000074",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125",
+    "donnees-fixes-des-images.md l. 119"
+   ],
+   "date": "23/11/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 48880,
+   "etat": "Remplacé",
+   "texte_source": "000074 du 23/11/2027, SAS Nettoyage Pro Est, 488,80 €, remplacé par 000082",
+   "remplace_par": "DEV-MTR-2027-000082"
+  },
+  "DEV-MTR-2027-000075": {
+   "num": "DEV-MTR-2027-000075",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "23/11/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "etat": "Envoyé",
+   "texte_source": "000075 du 23/11/2027, SAS Nettoyage Pro Est, envoyé par son lien, valable jusqu’au 23/12/2027"
+  },
+  "DEV-MTR-2027-000076": {
+   "num": "DEV-MTR-2027-000076",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date_approchee": "au plus tard le 28/11/2027",
+   "client": "Camille Roux",
+   "ttc": 124900,
+   "texte_source": "000076, au plus tard le 28/11/2027, Camille Roux, 1 249,00 €, acompte RAC-MTR-2027-000009 de 300,00 € reçu le 28/11/2027"
+  },
+  "DEV-MTR-2027-000077": {
+   "num": "DEV-MTR-2027-000077",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125",
+    "pages concordantes (1)"
+   ],
+   "date": "29/11/2027",
+   "client": "Julien Leroy",
+   "etat": "Accepté",
+   "texte_source": "000077 du 29/11/2027, Julien Leroy, signé hors de l’établissement, accepté le 01/12/2027",
+   "ttc": 6900
+  },
+  "DEV-MTR-2027-000078": {
+   "num": "DEV-MTR-2027-000078",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "29/11/2027",
+   "texte_source": "000078 du 29/11/2027, non montré"
+  },
+  "DEV-MTR-2027-000079": {
+   "num": "DEV-MTR-2027-000079",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125",
+    "pages concordantes (5)"
+   ],
+   "date": "29/11/2027",
+   "client": "Camille Roux",
+   "etat": "Rétracté",
+   "lie_a": [
+    "FAC-MTR-2027-000414"
+   ],
+   "texte_source": "000079 du 29/11/2027, Camille Roux, accepté en ligne (ACC-MTR-2027-000005), transformé en FAC-MTR-2027-000414, rétracté le 03/12/2027",
+   "ttc": 13290
+  },
+  "DEV-MTR-2027-000080": {
+   "num": "DEV-MTR-2027-000080",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "30/11/2027",
+   "client": "Eden Faure",
+   "ttc": 157300,
+   "texte_source": "000080 du 30/11/2027, Eden Faure, 1 573,00 €"
+  },
+  "DEV-MTR-2027-000081": {
+   "num": "DEV-MTR-2027-000081",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "01/12/2027",
+   "client": "Marion Lefèvre",
+   "etat": "Accepté",
+   "texte_source": "000081 du 01/12/2027, Marion Lefèvre, accepté le 01/12/2027"
+  },
+  "DEV-MTR-2027-000082": {
+   "num": "DEV-MTR-2027-000082",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125",
+    "donnees-fixes-des-images.md l. 119"
+   ],
+   "date": "02/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 48880,
+   "texte_source": "000082 du 02/12/2027, SAS Nettoyage Pro Est, 488,80 €, nouvelle version de 000074 (ligne 119, inchangée)",
+   "etat": "Envoyé",
+   "remplace": "DEV-MTR-2027-000074"
+  },
+  "DEV-MTR-2027-000083": {
+   "num": "DEV-MTR-2027-000083",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 125"
+   ],
+   "date": "03/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 180000,
+   "texte_source": "000083 du 03/12/2027, SAS Nettoyage Pro Est, 1 800,00 €, 300,00 € d’acompte reçus"
+  },
+  "AV-MTR-2027-000033": {
+   "num": "AV-MTR-2027-000033",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131",
+    "pages concordantes (6)"
+   ],
+   "date": "20/10/2027",
+   "lie_a": [
+    "TK-MTR-2027-007556"
+   ],
+   "ttc": 19900,
+   "texte_source": "000033 du 20/10/2027, TK-MTR-2027-007556, 199,00 €",
+   "client": "Client comptoir"
+  },
+  "AV-MTR-2027-000034": {
+   "num": "AV-MTR-2027-000034",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131"
+   ],
+   "date": "21/10/2027",
+   "lie_a": [
+    "TK-MTR-2027-007583"
+   ],
+   "ttc": 1290,
+   "texte_source": "000034 du 21/10/2027, TK-MTR-2027-007583, 12,90 €"
+  },
+  "AV-MTR-2027-000035": {
+   "num": "AV-MTR-2027-000035",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131"
+   ],
+   "date": "27/10/2027",
+   "lie_a": [
+    "TK-MTR-2027-007628"
+   ],
+   "ttc": 19900,
+   "texte_source": "000035 du 27/10/2027, TK-MTR-2027-007628, 199,00 €"
+  },
+  "AV-MTR-2027-000036": {
+   "num": "AV-MTR-2027-000036",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131"
+   ],
+   "date": "25/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 11804,
+   "etat": "Remboursé",
+   "texte_source": "000036 du 25/11/2027, Opérateur Mobile Exemple, 118,04 €, remboursé par virement le 26/11/2027"
+  },
+  "AV-MTR-2027-000037": {
+   "num": "AV-MTR-2027-000037",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131"
+   ],
+   "date": "01/12/2027",
+   "lie_a": [
+    "FAC-MTR-2027-000407",
+    "FAC-MTR-2027-000262"
+   ],
+   "texte_source": "000037 du 01/12/2027, avec la facture FAC-MTR-2027-000407, régularisation de FAC-MTR-2027-000262 (N7.7 montre ainsi 000407, que la ligne 124 disait non montrée)"
+  },
+  "AV-MTR-2027-000038": {
+   "num": "AV-MTR-2027-000038",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131"
+   ],
+   "date": "02/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 5900,
+   "lie_a": [
+    "FAC-MTR-2027-000408"
+   ],
+   "texte_source": "000038 du 02/12/2027, SAS Nettoyage Pro Est, 59,00 €, sur FAC-MTR-2027-000408"
+  },
+  "AV-MTR-2027-000039": {
+   "num": "AV-MTR-2027-000039",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131"
+   ],
+   "date": "03/12/2027",
+   "client": "Camille Roux",
+   "lie_a": [
+    "FAC-MTR-2027-000414"
+   ],
+   "ttc": 13290,
+   "texte_source": "000039 du 03/12/2027, Camille Roux, rétractation, sur FAC-MTR-2027-000414, 132,90 €"
+  },
+  "AV-MTR-2027-000040": {
+   "num": "AV-MTR-2027-000040",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131",
+    "pages concordantes (1)"
+   ],
+   "date": "03/12/2027",
+   "lie_a": [
+    "FAC-MTR-2027-000394"
+   ],
+   "texte_source": "000040 du 03/12/2027, avoir interne qui annule FAC-MTR-2027-000394 (C9.1)",
+   "ttc": 29510,
+   "client": "SAS Nettoyage Pro Est"
+  },
+  "AV-MTR-2027-000041": {
+   "num": "AV-MTR-2027-000041",
+   "type": "avoir",
+   "sources": [
+    "donnees-fixes-des-images.md l. 131"
+   ],
+   "date": "03/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 17706,
+   "lie_a": [
+    "FAC-MTR-2027-000394"
+   ],
+   "texte_source": "000041 du 03/12/2027, SAS Nettoyage Pro Est, 177,06 €, sur FAC-MTR-2027-000394 (E23.8) : C9.1 et E23.8 sont deux suites de la même facture, montrées chacune seule. Rien après 000041. Les listes d’avoirs (E6.4, F6.12, E26"
+  },
+  "FAC-LOR-2027-000171": {
+   "num": "FAC-LOR-2027-000171",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "client": "M. Yann Kerjean",
+   "ttc": 90000,
+   "echeance": "15/10/2027",
+   "texte_source": "000171, M. Yann Kerjean (contrat CTR-LOR-2027-000012, échafaudage roulant), loyer d’octobre et de novembre, 900,00 €, échu le 15/10/2027"
+  },
+  "FAC-LOR-2027-000187": {
+   "num": "FAC-LOR-2027-000187",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "01/11/2027",
+   "client": "M. Yann Kerjean",
+   "ttc": 12000,
+   "echeance": "16/11/2027",
+   "texte_source": "000187 du 01/11/2027, M. Yann Kerjean, frais de nettoyage, 120,00 €, échéance le 16/11/2027"
+  },
+  "FAC-LOR-2027-000198": {
+   "num": "FAC-LOR-2027-000198",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "01/11/2027",
+   "client": "Atelier Menuiserie Le Gall",
+   "ttc": 48000,
+   "echeance": "01/11/2027",
+   "texte_source": "000198 du 01/11/2027, Atelier Menuiserie Le Gall, loyer de novembre, 480,00 €, échu le 01/11/2027"
+  },
+  "FAC-LOR-2027-000199": {
+   "num": "FAC-LOR-2027-000199",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date_approchee": "entre le 01/11 et le 22/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 135320,
+   "etat": "En retard",
+   "echeance": "22/11/2027",
+   "texte_source": "000199, entre le 01/11 et le 22/11/2027, Opérateur Mobile Exemple, 1 353,20 €, échue le 22/11/2027, en retard"
+  },
+  "DEV-RRN-2027-000049": {
+   "num": "DEV-RRN-2027-000049",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "client": "SCI Les Mouettes",
+   "facture_ttc": 3700000,
+   "texte_source": "000049, SCI Les Mouettes, 37 000,00 € facturés, chantier réceptionné le 20/05/2027"
+  },
+  "DEV-RRN-2027-000052": {
+   "num": "DEV-RRN-2027-000052",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "client": "M. Hamon",
+   "etat": "Accepté",
+   "facture_ttc": 1800000,
+   "texte_source": "000052, M. Hamon, accepté le 08/03/2027, 18 000,00 € facturés",
+   "accepte_le": "08/03/2027"
+  },
+  "DEV-RRN-2027-000055": {
+   "num": "DEV-RRN-2027-000055",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "client": "SARL Constructions Armor",
+   "etat": "Accepté",
+   "texte_source": "000055, SARL Constructions Armor, chantier de la ZA de l’Exemple à Bruz, en autoliquidation (N8.5), accepté entre le 08/03 et le 12/07/2027, montant du devis montré par aucune page"
+  },
+  "DEV-RRN-2027-000058": {
+   "num": "DEV-RRN-2027-000058",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "client": "M. et Mme Le Bihan",
+   "etat": "Accepté",
+   "facture_ttc": 1200000,
+   "texte_source": "000058, M. et Mme Le Bihan, accepté le 12/07/2027, 12 000,00 € facturés à 60 %",
+   "accepte_le": "12/07/2027"
+  },
+  "DEV-RRN-2027-000070": {
+   "num": "DEV-RRN-2027-000070",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "14/10/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 22390,
+   "texte_source": "000070 du 14/10/2027, SAS Nettoyage Pro Est, 223,90 €"
+  },
+  "DEV-RRN-2027-000074": {
+   "num": "DEV-RRN-2027-000074",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "23/11/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 48880,
+   "texte_source": "000074 du 23/11/2027, SAS Nettoyage Pro Est, 488,80 €"
+  },
+  "FAC-PAR-2027-000211": {
+   "num": "FAC-PAR-2027-000211",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date_approchee": "avant le 02/11/2027 (client de N21.3)",
+   "texte_source": "000211, avant le 02/11/2027 (client de N21.3)"
+  },
+  "FAC-PAR-2027-000301": {
+   "num": "FAC-PAR-2027-000301",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "02/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 300000,
+   "texte_source": "000301 du 02/11/2027, Opérateur Mobile Exemple, 3 000,00 €"
+  },
+  "FAC-PAR-2027-000304": {
+   "num": "FAC-PAR-2027-000304",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "05/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 17272,
+   "texte_source": "000304 du 05/11/2027, Opérateur Mobile Exemple, 172,72 €"
+  },
+  "FAC-PAR-2027-000308": {
+   "num": "FAC-PAR-2027-000308",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "10/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 26359,
+   "etat": "Payée",
+   "texte_source": "000308 du 10/11/2027, Opérateur Mobile Exemple, 263,59 €, payée par virement le 20/11/2027 (CA-VIR-PAR 000188, PAI-PAR-2027-000308)"
+  },
+  "FAC-PAR-2027-000310": {
+   "num": "FAC-PAR-2027-000310",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "12/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 36124,
+   "texte_source": "000310 du 12/11/2027, Opérateur Mobile Exemple, 361,24 €"
+  },
+  "FAC-PAR-2027-000318": {
+   "num": "FAC-PAR-2027-000318",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "19/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 8610,
+   "texte_source": "000318 du 19/11/2027, Opérateur Mobile Exemple, 86,10 €"
+  },
+  "FAC-PAR-2027-000319": {
+   "num": "FAC-PAR-2027-000319",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "19/11/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 33028,
+   "texte_source": "000319 du 19/11/2027, SAS Nettoyage Pro Est, 330,28 €"
+  },
+  "FAC-PAR-2027-000320": {
+   "num": "FAC-PAR-2027-000320",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "22/11/2027",
+   "client": "Opérateur Mobile Exemple",
+   "ttc": 32126,
+   "texte_source": "000320 du 22/11/2027, Opérateur Mobile Exemple, 321,26 €"
+  },
+  "FAC-PAR-2027-000321": {
+   "num": "FAC-PAR-2027-000321",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126",
+    "donnees-fixes-des-images.md l. 128"
+   ],
+   "date": "23/11/2027",
+   "client": "Place de marché en ligne",
+   "ttc": 212350,
+   "etat": "Payée",
+   "texte_source": "000321 du 23/11/2027, Place de marché en ligne, 2 123,50 €, payée en espèces le 25/11/2027",
+   "paye_le": "24/11/2027",
+   "mode": "virement",
+   "remplace": [
+    {
+     "champ": "paiement",
+     "avant": "payée en espèces le 25/11/2027 (donnees-fixes-des-images.md l. 126)",
+     "par": "donnees-fixes-des-images.md l. 128"
+    }
+   ]
+  },
+  "FAC-PAR-2027-000332": {
+   "num": "FAC-PAR-2027-000332",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "02/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 18552,
+   "texte_source": "000332 du 02/12/2027, SAS Nettoyage Pro Est, 185,52 €"
+  },
+  "FAC-PAR-2027-000333": {
+   "num": "FAC-PAR-2027-000333",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "date": "02/12/2027",
+   "client": "SAS Nettoyage Pro Est",
+   "ttc": 118040,
+   "texte_source": "000333 du 02/12/2027, SAS Nettoyage Pro Est, 1 180,40 €"
+  },
+  "FAC-LYN-2027-000118": {
+   "num": "FAC-LYN-2027-000118",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "ttc": 89000,
+   "texte_source": "000118, réglée par virement le 02/11/2027, 890,00 €",
+   "paye_le": "02/11/2027"
+  },
+  "FAC-LYN-2027-000121": {
+   "num": "FAC-LYN-2027-000121",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "etat": "Payée",
+   "ttc": 38000,
+   "texte_source": "000121, payée en ligne le 05/11/2027, 380,00 €, paiement contre-passé le 07/11/2027 (contestation)",
+   "paye_le": "05/11/2027"
+  },
+  "FAC-LYN-2027-000124": {
+   "num": "FAC-LYN-2027-000124",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "etat": "Payée",
+   "ttc": 21500,
+   "texte_source": "000124, payée en ligne le 06/11/2027, 215,00 €",
+   "paye_le": "06/11/2027"
+  },
+  "FAC-LYN-2027-000400": {
+   "num": "FAC-LYN-2027-000400",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126",
+    "donnees-fixes-des-images.md l. 98"
+   ],
+   "date": "24/11/2027",
+   "ttc": 32900,
+   "texte_source": "000400 du 24/11/2027, vente sur place de marché en ligne (régime de la marge), 329,00 €",
+   "client": "Place de marché en ligne"
+  },
+  "ACH-MTR-2027-000084": {
+   "num": "ACH-MTR-2027-000084",
+   "type": "facture d’achat",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "texte_source": "000084, facture d’achat d’un rachat du livre de police (E12.1-mention-correction)"
+  },
+  "ACH-MTR-2027-000085": {
+   "num": "ACH-MTR-2027-000085",
+   "type": "facture d’achat",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "fournisseur": "Accessoires Pro Distribution",
+   "ttc": 375558,
+   "texte_source": "000085, Accessoires Pro Distribution, 3 755,58 €, réglée le 02/11/2027"
+  },
+  "ACH-MTR-2027-000089": {
+   "num": "ACH-MTR-2027-000089",
+   "type": "facture d’achat",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126",
+    "pages concordantes (12)"
+   ],
+   "fournisseur": "Reconditionneur Atlantique",
+   "ttc": 214397,
+   "texte_source": "000089, Reconditionneur Atlantique, F63759, 2 143,97 €, du 22/11/2027",
+   "date": "22/11/2027"
+  },
+  "ACH-MTR-2027-000090": {
+   "num": "ACH-MTR-2027-000090",
+   "type": "facture d’achat",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126",
+    "pages concordantes (1)"
+   ],
+   "fournisseur": "Mobilteile Großhandel GmbH",
+   "ttc": 38556,
+   "texte_source": "000090, Mobilteile Großhandel GmbH, GM-DE-78110, 385,56 €, du 10/11/2027 (TVA allemande à régulariser)",
+   "date": "10/11/2027"
+  },
+  "ACH-MTR-2027-000094": {
+   "num": "ACH-MTR-2027-000094",
+   "type": "facture d’achat",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126"
+   ],
+   "fournisseur": "Distrimobile France",
+   "texte_source": "000094, Distrimobile France, facture reçue par la plateforme et validée (N9.4)"
+  },
+  "ACH-MTR-2027-000095": {
+   "num": "ACH-MTR-2027-000095",
+   "type": "facture d’achat",
+   "sources": [
+    "donnees-fixes-des-images.md l. 126",
+    "pages concordantes (3)"
+   ],
+   "ttc": 32000,
+   "texte_source": "000095, facture d’achat créée par l’inscription au livre de police de l’objet IMEI 354123087654325, 320,00 €, entré en stock le 03/12/2027",
+   "date": "03/12/2027"
+  },
+  "FAC-MAR-2027-000024": {
+   "num": "FAC-MAR-2027-000024",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 133"
+   ],
+   "date": "01/10/2027",
+   "client": "Les Cayes Marine SARL",
+   "ttc": 203470,
+   "etat": "Payée",
+   "etablissement": "MAR (exemple)"
+  },
+  "DEV-MAR-2027-000009": {
+   "num": "DEV-MAR-2027-000009",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 133"
+   ],
+   "date": "14/10/2027",
+   "client": "Les Cayes Marine SARL",
+   "ttc": 22390,
+   "etat": "Transformé en facture",
+   "etablissement": "MAR (exemple)"
+  },
+  "FAC-MAR-2027-000027": {
+   "num": "FAC-MAR-2027-000027",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 133"
+   ],
+   "date": "19/10/2027",
+   "client": "Les Cayes Marine SARL",
+   "ttc": 267270,
+   "etat": "Payée",
+   "etablissement": "MAR (exemple)"
+  },
+  "FAC-MAR-2027-000033": {
+   "num": "FAC-MAR-2027-000033",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 133"
+   ],
+   "date": "19/11/2027",
+   "client": "Les Cayes Marine SARL",
+   "ttc": 29510,
+   "etat": "Partiellement payée",
+   "etablissement": "MAR (exemple)"
+  },
+  "DEV-MAR-2027-000013": {
+   "num": "DEV-MAR-2027-000013",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 133"
+   ],
+   "date": "23/11/2027",
+   "client": "Les Cayes Marine SARL",
+   "ttc": 48880,
+   "etat": "Envoyé",
+   "etablissement": "MAR (exemple)"
+  },
+  "FAC-MAR-2027-000031": {
+   "num": "FAC-MAR-2027-000031",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 133",
+    "pages concordantes (1)"
+   ],
+   "date": "12/11/2027",
+   "client": "Karibu Parts SAS",
+   "etablissement": "MAR (exemple)",
+   "ttc": 60000
+  },
+  "FAC-ATM-2027-000214": {
+   "num": "FAC-ATM-2027-000214",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 122"
+   ],
+   "date": "02/12/2027",
+   "client": "Crèche Les Lutins",
+   "ht": 415000,
+   "ttc": 498000
+  },
+  "FAC-LYN-2027-000399": {
+   "num": "FAC-LYN-2027-000399",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 98"
+   ],
+   "date": "24/11/2027"
+  },
+  "FAC-LYO-2027-000812": {
+   "num": "FAC-LYO-2027-000812",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 102"
+   ],
+   "date": "29/11/2027",
+   "client": "Traiteur Bellecour",
+   "ht": 105500,
+   "tva": 21100,
+   "ttc": 126600
+  },
+  "Z-NTE-2027-000276": {
+   "num": "Z-NTE-2027-000276",
+   "type": "ticket Z",
+   "sources": [
+    "donnees-fixes-des-images.md l. 105"
+   ],
+   "date": "21/11/2027",
+   "ttc": 346880
+  },
+  "Z-LYN-2027-000313": {
+   "num": "Z-LYN-2027-000313",
+   "type": "ticket Z",
+   "sources": [
+    "donnees-fixes-des-images.md l. 105"
+   ],
+   "date": "21/11/2027",
+   "ttc": 943400
+  },
+  "CLE-MTR-2027-000001": {
+   "num": "CLE-MTR-2027-000001",
+   "type": "clôture de l’exercice",
+   "sources": [
+    "donnees-fixes-des-images.md l. 112"
+   ],
+   "periode": "du 20/03/2027 au 31/12/2027"
+  },
+  "CLM-MTR-2027-000009": {
+   "num": "CLM-MTR-2027-000009",
+   "type": "clôture du mois",
+   "sources": [
+    "donnees-fixes-des-images.md l. 112"
+   ],
+   "periode": "novembre 2027",
+   "ttc": 4085010
+  },
+  "TK-MTR-2027-008192": {
+   "num": "TK-MTR-2027-008192",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 124",
+    "pages concordantes (11)"
+   ],
+   "date": "03/12/2027",
+   "ttc": 3980,
+   "client": "Client comptoir"
+  },
+  "Z-MTR-2027-000258": {
+   "num": "Z-MTR-2027-000258",
+   "type": "ticket Z",
+   "sources": [
+    "donnees-fixes-des-images.md l. 150",
+    "pages concordantes (4)"
+   ],
+   "date": "02/12/2027",
+   "ttc": 265771
+  },
+  "TK-VGO-2027-004698": {
+   "num": "TK-VGO-2027-004698",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167"
+   ],
+   "date": "25/10/2027"
+  },
+  "TK-VGO-2027-005120": {
+   "num": "TK-VGO-2027-005120",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167"
+   ],
+   "date": "26/11/2027"
+  },
+  "TK-VGO-2027-005198": {
+   "num": "TK-VGO-2027-005198",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 29700,
+   "client": "Mme Claire Lemoine"
+  },
+  "FAC-RRN-2027-000131": {
+   "num": "FAC-RRN-2027-000131",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
+   ],
+   "date": "15/09/2027",
+   "ttc": 1200000,
+   "client": "M. et Mme Le Bihan"
+  },
+  "TK-MTR-2027-008124": {
+   "num": "TK-MTR-2027-008124",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 168",
+    "donnees-fixes-des-images.md l. 155"
+   ],
+   "date": "29/11/2027",
+   "ttc": 21890,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008139": {
+   "num": "TK-MTR-2027-008139",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 168"
+   ],
+   "date": "30/11/2027"
+  },
+  "FAC-PAR-2027-000303": {
+   "num": "FAC-PAR-2027-000303",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 175"
+   ],
+   "date": "03/11/2027"
+  },
+  "TK-MTR-2027-008191": {
+   "num": "TK-MTR-2027-008191",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 194"
+   ],
+   "date": "03/12/2027"
+  },
+  "TK-MTR-2027-008188": {
+   "num": "TK-MTR-2027-008188",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 194"
+   ],
+   "date": "02/12/2027"
+  },
+  "FAC-MTR-2027-000402": {
+   "num": "FAC-MTR-2027-000402",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 206",
+    "pages concordantes (1)"
+   ],
+   "date": "01/12/2027",
+   "ttc": 6029,
+   "client": "J. Peeters · Belgique"
+  },
+  "ACH-MTR-2027-000091": {
+   "num": "ACH-MTR-2027-000091",
+   "type": "facture d’achat",
+   "sources": [
+    "donnees-fixes-des-images.md l. 153"
+   ],
+   "date": "05/11/2027",
+   "ttc": 208732,
+   "fournisseur": "Shenzhen Accessoires Ltd",
+   "etat": "Validée"
+  },
+  "AVF-MTR-2027-000008": {
+   "num": "AVF-MTR-2027-000008",
+   "type": "avoir fournisseur",
+   "sources": [
+    "donnees-fixes-des-images.md l. 154"
+   ],
+   "date": "26/10/2027",
+   "ttc": 1034,
+   "fournisseur": "Distrimobile France"
+  },
+  "DEV-RRN-2027-000050": {
+   "num": "DEV-RRN-2027-000050",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 157"
+   ],
+   "client": "M. Kerven",
+   "accepte_le": "22/03/2027",
+   "ttc": 1500000
+  },
+  "DEV-RRN-2027-000051": {
+   "num": "DEV-RRN-2027-000051",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 157"
+   ],
+   "client": "Mme Dubreuil",
+   "accepte_le": "24/03/2027",
+   "ttc": 960000
+  },
+  "DEV-RRN-2027-000053": {
+   "num": "DEV-RRN-2027-000053",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 157"
+   ],
+   "client": "SARL Bati Ouest",
+   "accepte_le": "25/03/2027",
+   "ttc": 1400000
+  },
+  "DEV-RRN-2027-000054": {
+   "num": "DEV-RRN-2027-000054",
+   "type": "devis",
+   "sources": [
+    "donnees-fixes-des-images.md l. 157"
+   ],
+   "client": "M. et Mme Guéguen",
+   "accepte_le": "29/03/2027",
+   "ttc": 2480000
+  },
+  "FAC-RRN-2027-000041": {
+   "num": "FAC-RRN-2027-000041",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 157"
+   ],
+   "client": "Mme Dubreuil"
+  },
+  "FAC-RRN-2027-000047": {
+   "num": "FAC-RRN-2027-000047",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 157"
+   ],
+   "client": "SARL Bati Ouest"
+  },
+  "FAC-RRN-2027-000044": {
+   "num": "FAC-RRN-2027-000044",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 157",
+    "pages concordantes (1)"
+   ],
+   "client": "M. et Mme Guéguen",
+   "date": "03/05/2027",
+   "ttc": 2480000
+  },
+  "TK-VGO-2027-004736": {
+   "num": "TK-VGO-2027-004736",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "client": "Client comptoir",
+   "ttc": 690
+  },
+  "TK-VGO-2027-004737": {
+   "num": "TK-VGO-2027-004737",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "client": "Client comptoir",
+   "ttc": 3980
+  },
+  "TK-VGO-2027-004738": {
+   "num": "TK-VGO-2027-004738",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "client": "Client comptoir",
+   "ttc": 5980
+  },
+  "TK-VGO-2027-004739": {
+   "num": "TK-VGO-2027-004739",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "client": "Client comptoir",
+   "ttc": 3980
+  },
+  "TK-VGO-2027-004740": {
+   "num": "TK-VGO-2027-004740",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "client": "Client comptoir",
+   "ttc": 9960
+  },
+  "TK-VGO-2027-004741": {
+   "num": "TK-VGO-2027-004741",
+   "type": "ticket",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167",
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "client": "Client comptoir",
+   "ttc": 8960
+  },
+  "FAC-RRN-2027-000124": {
+   "num": "FAC-RRN-2027-000124",
+   "type": "facture",
+   "sources": [
+    "donnees-fixes-des-images.md l. 167"
+   ],
+   "date": "14/09/2027",
+   "client": "SCI Les Lilas",
+   "ttc": 456000
+  },
+  "ACH-LOR-2027-000087": {
+   "num": "ACH-LOR-2027-000087",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 58549,
+   "client": "Accessoires Pro Distribution"
+  },
+  "ACH-LYO-2027-000084": {
+   "num": "ACH-LYO-2027-000084",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 39382,
+   "client": "Domaine des Coteaux"
+  },
+  "ACH-MTR-2027-000079": {
+   "num": "ACH-MTR-2027-000079",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/10/2027",
+   "ttc": 141120,
+   "client": "Distrimobile France"
+  },
+  "ACH-MTR-2027-000086": {
+   "num": "ACH-MTR-2027-000086",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (12)"
+   ],
+   "date": "18/10/2027",
+   "ttc": 37036
+  },
+  "ACH-MTR-2027-000087": {
+   "num": "ACH-MTR-2027-000087",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (26)",
+    "pages concordantes (27)",
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 58549,
+   "client": "Accessoires Pro Distribution"
+  },
+  "ACH-MTR-2027-000088": {
+   "num": "ACH-MTR-2027-000088",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (15)",
+    "pages concordantes (28)"
+   ],
+   "date": "13/11/2027",
+   "ttc": 111194
+  },
+  "ACH-MTR-2027-000092": {
+   "num": "ACH-MTR-2027-000092",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (1)",
+    "pages concordantes (3)"
+   ],
+   "date": "01/12/2027",
+   "ttc": 214397
+  },
+  "ACH-MTR-2027-000093": {
+   "num": "ACH-MTR-2027-000093",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "20/11/2027",
+   "ttc": 71982
+  },
+  "ACH-NTE-2027-000082": {
+   "num": "ACH-NTE-2027-000082",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 83161,
+   "client": "Accessoires Pro Distribution"
+  },
+  "ACH-PAR-2027-000085": {
+   "num": "ACH-PAR-2027-000085",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 46401,
+   "client": "Accessoires Pro Distribution"
+  },
+  "ACH-RRN-2027-000087": {
+   "num": "ACH-RRN-2027-000087",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 58549,
+   "client": "Accessoires Pro Distribution"
+  },
+  "ACH-VGO-2027-000087": {
+   "num": "ACH-VGO-2027-000087",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 58549,
+   "client": "Accessoires Pro Distribution"
+  },
+  "ACH-VIN-2027-000083": {
+   "num": "ACH-VIN-2027-000083",
+   "type": "facture d’achat",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 29382,
+   "client": "Accessoires Pro Distribution"
+  },
+  "AV-RRN-2027-000007": {
+   "num": "AV-RRN-2027-000007",
+   "type": "avoir",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "03/12/2027",
+   "ttc": 400000,
+   "client": "Mme Kerloc’h"
+  },
+  "FAC-ATM-2027-000176": {
+   "num": "FAC-ATM-2027-000176",
+   "type": "facture",
+   "sources": [
+    "pages concordantes (3)"
+   ],
+   "ttc": 357600,
+   "client": "Studio Nord"
+  },
+  "FAC-ATM-2027-000191": {
+   "num": "FAC-ATM-2027-000191",
+   "type": "facture",
+   "sources": [
+    "pages concordantes (3)"
+   ],
+   "ttc": 421200,
+   "client": "SCI Les Marronniers"
+  },
+  "FAC-ATM-2027-000192": {
+   "num": "FAC-ATM-2027-000192",
+   "type": "facture",
+   "sources": [
+    "pages concordantes (3)"
+   ],
+   "ttc": 721800,
+   "client": "Brasserie du Port"
+  },
+  "FAC-ATM-2027-000193": {
+   "num": "FAC-ATM-2027-000193",
+   "type": "facture",
+   "sources": [
+    "pages concordantes (3)"
+   ],
+   "ttc": 294000,
+   "client": "Cabinet dentaire Roussel"
+  },
+  "FAC-LYO-2027-000389": {
+   "num": "FAC-LYO-2027-000389",
+   "type": "facture",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 5640,
+   "client": "Épicerie Bourbon (Saint-Denis, La Réunion)"
+  },
+  "FAC-LYP-2027-000042": {
+   "num": "FAC-LYP-2027-000042",
+   "type": "facture",
+   "sources": [
+    "pages concordantes (3)"
+   ],
+   "date": "21/09/2027",
+   "ttc": 48000
+  },
+  "FAC-VGO-2027-000253": {
+   "num": "FAC-VGO-2027-000253",
+   "type": "facture",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/12/2027",
+   "ttc": 33000,
+   "client": "M. Mickaël Corre"
+  },
+  "FAC-VIN-2027-000058": {
+   "num": "FAC-VIN-2027-000058",
+   "type": "facture",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "20/11/2027",
+   "ttc": 31800,
+   "client": "SAS Nettoyage Pro Est"
+  },
+  "TK-LOR-2027-007736": {
+   "num": "TK-LOR-2027-007736",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 690,
+   "client": "Client comptoir"
+  },
+  "TK-LOR-2027-007737": {
+   "num": "TK-LOR-2027-007737",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3980,
+   "client": "Client comptoir"
+  },
+  "TK-LOR-2027-007738": {
+   "num": "TK-LOR-2027-007738",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 5980,
+   "client": "Client comptoir"
+  },
+  "TK-LOR-2027-007739": {
+   "num": "TK-LOR-2027-007739",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3980,
+   "client": "Client comptoir"
+  },
+  "TK-LOR-2027-007740": {
+   "num": "TK-LOR-2027-007740",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 9960,
+   "client": "Client comptoir"
+  },
+  "TK-LOR-2027-007741": {
+   "num": "TK-LOR-2027-007741",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 8960,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007309": {
+   "num": "TK-LYO-2027-007309",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 4870,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007310": {
+   "num": "TK-LYO-2027-007310",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 2080,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007311": {
+   "num": "TK-LYO-2027-007311",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 2180,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007312": {
+   "num": "TK-LYO-2027-007312",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3491,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007313": {
+   "num": "TK-LYO-2027-007313",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 5060,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007314": {
+   "num": "TK-LYO-2027-007314",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 8280,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007315": {
+   "num": "TK-LYO-2027-007315",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 5860,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007316": {
+   "num": "TK-LYO-2027-007316",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3285,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007317": {
+   "num": "TK-LYO-2027-007317",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 11390,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007318": {
+   "num": "TK-LYO-2027-007318",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 5630,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007319": {
+   "num": "TK-LYO-2027-007319",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 7870,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007320": {
+   "num": "TK-LYO-2027-007320",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 1600,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007321": {
+   "num": "TK-LYO-2027-007321",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3370,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007322": {
+   "num": "TK-LYO-2027-007322",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 7160,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007323": {
+   "num": "TK-LYO-2027-007323",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 6582,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007324": {
+   "num": "TK-LYO-2027-007324",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 8860,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007325": {
+   "num": "TK-LYO-2027-007325",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 16780,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007326": {
+   "num": "TK-LYO-2027-007326",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 8475,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007327": {
+   "num": "TK-LYO-2027-007327",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 17430,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007328": {
+   "num": "TK-LYO-2027-007328",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 7770,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007329": {
+   "num": "TK-LYO-2027-007329",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 1890,
+   "client": "Client comptoir"
+  },
+  "TK-LYO-2027-007330": {
+   "num": "TK-LYO-2027-007330",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 4951,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-006610": {
+   "num": "TK-MTR-2027-006610",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "10/06/2027",
+   "ttc": 120000,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007736": {
+   "num": "TK-MTR-2027-007736",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 690,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007737": {
+   "num": "TK-MTR-2027-007737",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3980,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007738": {
+   "num": "TK-MTR-2027-007738",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 5980,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007739": {
+   "num": "TK-MTR-2027-007739",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3980,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007740": {
+   "num": "TK-MTR-2027-007740",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 9960,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007741": {
+   "num": "TK-MTR-2027-007741",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 8960,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007742": {
+   "num": "TK-MTR-2027-007742",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 48780,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007743": {
+   "num": "TK-MTR-2027-007743",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 2980,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007744": {
+   "num": "TK-MTR-2027-007744",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 49780,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007745": {
+   "num": "TK-MTR-2027-007745",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 8960,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007746": {
+   "num": "TK-MTR-2027-007746",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 48380,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007747": {
+   "num": "TK-MTR-2027-007747",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (14)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 45800,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007748": {
+   "num": "TK-MTR-2027-007748",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 690,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007749": {
+   "num": "TK-MTR-2027-007749",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 8890,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007750": {
+   "num": "TK-MTR-2027-007750",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 8890,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007751": {
+   "num": "TK-MTR-2027-007751",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 2580,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007752": {
+   "num": "TK-MTR-2027-007752",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 690,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007753": {
+   "num": "TK-MTR-2027-007753",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 8890,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007754": {
+   "num": "TK-MTR-2027-007754",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 20400,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007755": {
+   "num": "TK-MTR-2027-007755",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 20400,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007756": {
+   "num": "TK-MTR-2027-007756",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 5980,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-007757": {
+   "num": "TK-MTR-2027-007757",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 690,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008098": {
+   "num": "TK-MTR-2027-008098",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "26/11/2027"
+  },
+  "TK-MTR-2027-008105": {
+   "num": "TK-MTR-2027-008105",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "27/11/2027"
+  },
+  "TK-MTR-2027-008106": {
+   "num": "TK-MTR-2027-008106",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "27/11/2027"
+  },
+  "TK-MTR-2027-008107": {
+   "num": "TK-MTR-2027-008107",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "27/11/2027"
+  },
+  "TK-MTR-2027-008108": {
+   "num": "TK-MTR-2027-008108",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "27/11/2027"
+  },
+  "TK-MTR-2027-008133": {
+   "num": "TK-MTR-2027-008133",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027"
+  },
+  "TK-MTR-2027-008134": {
+   "num": "TK-MTR-2027-008134",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027"
+  },
+  "TK-MTR-2027-008135": {
+   "num": "TK-MTR-2027-008135",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027"
+  },
+  "TK-MTR-2027-008136": {
+   "num": "TK-MTR-2027-008136",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 5990
+  },
+  "TK-MTR-2027-008137": {
+   "num": "TK-MTR-2027-008137",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027"
+  },
+  "TK-MTR-2027-008138": {
+   "num": "TK-MTR-2027-008138",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 4990,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008140": {
+   "num": "TK-MTR-2027-008140",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027"
+  },
+  "TK-MTR-2027-008162": {
+   "num": "TK-MTR-2027-008162",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/12/2027"
+  },
+  "TK-MTR-2027-008163": {
+   "num": "TK-MTR-2027-008163",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "ttc": 4490,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008164": {
+   "num": "TK-MTR-2027-008164",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "ttc": 3990,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008165": {
+   "num": "TK-MTR-2027-008165",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "ttc": 3490,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008166": {
+   "num": "TK-MTR-2027-008166",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "ttc": 2990,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008167": {
+   "num": "TK-MTR-2027-008167",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "ttc": 2490,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008168": {
+   "num": "TK-MTR-2027-008168",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "ttc": 1990,
+   "client": "Client comptoir"
+  },
+  "TK-MTR-2027-008173": {
+   "num": "TK-MTR-2027-008173",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "02/12/2027"
+  },
+  "TK-MTR-2027-008184": {
+   "num": "TK-MTR-2027-008184",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "02/12/2027"
+  },
+  "TK-NTE-2027-007751": {
+   "num": "TK-NTE-2027-007751",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 25800,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007752": {
+   "num": "TK-NTE-2027-007752",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 4980,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007753": {
+   "num": "TK-NTE-2027-007753",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 39780,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007754": {
+   "num": "TK-NTE-2027-007754",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 18000,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007755": {
+   "num": "TK-NTE-2027-007755",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 1500,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007756": {
+   "num": "TK-NTE-2027-007756",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 21890,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007757": {
+   "num": "TK-NTE-2027-007757",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3980,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007758": {
+   "num": "TK-NTE-2027-007758",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 1680,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007759": {
+   "num": "TK-NTE-2027-007759",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 24000,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007760": {
+   "num": "TK-NTE-2027-007760",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 261,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007761": {
+   "num": "TK-NTE-2027-007761",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 19890,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007762": {
+   "num": "TK-NTE-2027-007762",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 690,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007763": {
+   "num": "TK-NTE-2027-007763",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 28790,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007764": {
+   "num": "TK-NTE-2027-007764",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 2990,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007765": {
+   "num": "TK-NTE-2027-007765",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 63600,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007766": {
+   "num": "TK-NTE-2027-007766",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 10960,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007767": {
+   "num": "TK-NTE-2027-007767",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 39780,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007768": {
+   "num": "TK-NTE-2027-007768",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 4980,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007769": {
+   "num": "TK-NTE-2027-007769",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 15960,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007770": {
+   "num": "TK-NTE-2027-007770",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 10960,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-007771": {
+   "num": "TK-NTE-2027-007771",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 39780,
+   "client": "Client comptoir"
+  },
+  "TK-NTE-2027-008041": {
+   "num": "TK-NTE-2027-008041",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "ttc": 18900
+  },
+  "TK-PAR-2027-008929": {
+   "num": "TK-PAR-2027-008929",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 7980,
+   "client": "Client comptoir"
+  },
+  "TK-PAR-2027-008930": {
+   "num": "TK-PAR-2027-008930",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 6900,
+   "client": "Client comptoir"
+  },
+  "TK-PAR-2027-008931": {
+   "num": "TK-PAR-2027-008931",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 690,
+   "client": "Client comptoir"
+  },
+  "TK-PAR-2027-008932": {
+   "num": "TK-PAR-2027-008932",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 20400,
+   "client": "Client comptoir"
+  },
+  "TK-PAR-2027-008933": {
+   "num": "TK-PAR-2027-008933",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 10890,
+   "client": "Client comptoir"
+  },
+  "TK-PAR-2027-008934": {
+   "num": "TK-PAR-2027-008934",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 9141,
+   "client": "Client comptoir"
+  },
+  "TK-PAR-2027-008935": {
+   "num": "TK-PAR-2027-008935",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 5480,
+   "client": "Client comptoir"
+  },
+  "TK-PAR-2027-009431": {
+   "num": "TK-PAR-2027-009431",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 8990
+  },
+  "TK-RRN-2027-007736": {
+   "num": "TK-RRN-2027-007736",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 690,
+   "client": "Client comptoir"
+  },
+  "TK-RRN-2027-007737": {
+   "num": "TK-RRN-2027-007737",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3980,
+   "client": "Client comptoir"
+  },
+  "TK-RRN-2027-007738": {
+   "num": "TK-RRN-2027-007738",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 5980,
+   "client": "Client comptoir"
+  },
+  "TK-RRN-2027-007739": {
+   "num": "TK-RRN-2027-007739",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 3980,
+   "client": "Client comptoir"
+  },
+  "TK-RRN-2027-007740": {
+   "num": "TK-RRN-2027-007740",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 9960,
+   "client": "Client comptoir"
+  },
+  "TK-RRN-2027-007741": {
+   "num": "TK-RRN-2027-007741",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 8960,
+   "client": "Client comptoir"
+  },
+  "TK-VIN-2027-004802": {
+   "num": "TK-VIN-2027-004802",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 12900
+  },
+  "TK-VIN-2027-004871": {
+   "num": "TK-VIN-2027-004871",
+   "type": "ticket",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "03/12/2027",
+   "ttc": 2741,
+   "client": "Client comptoir"
+  },
+  "Z-LOR-2027-000253": {
+   "num": "Z-LOR-2027-000253",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "27/11/2027",
+   "ttc": 240430
+  },
+  "Z-LOR-2027-000254": {
+   "num": "Z-LOR-2027-000254",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "28/11/2027",
+   "ttc": 0
+  },
+  "Z-LOR-2027-000255": {
+   "num": "Z-LOR-2027-000255",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "29/11/2027",
+   "ttc": 143071
+  },
+  "Z-LOR-2027-000256": {
+   "num": "Z-LOR-2027-000256",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 197601
+  },
+  "Z-LOR-2027-000257": {
+   "num": "Z-LOR-2027-000257",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/12/2027",
+   "ttc": 297792
+  },
+  "Z-LOR-2027-000258": {
+   "num": "Z-LOR-2027-000258",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "02/12/2027",
+   "ttc": 265771
+  },
+  "Z-LYP-2027-000253": {
+   "num": "Z-LYP-2027-000253",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "27/11/2027",
+   "ttc": 240430
+  },
+  "Z-LYP-2027-000254": {
+   "num": "Z-LYP-2027-000254",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "28/11/2027",
+   "ttc": 0
+  },
+  "Z-LYP-2027-000255": {
+   "num": "Z-LYP-2027-000255",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "29/11/2027",
+   "ttc": 143071
+  },
+  "Z-LYP-2027-000256": {
+   "num": "Z-LYP-2027-000256",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 197601
+  },
+  "Z-LYP-2027-000257": {
+   "num": "Z-LYP-2027-000257",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/12/2027",
+   "ttc": 297792
+  },
+  "Z-LYP-2027-000258": {
+   "num": "Z-LYP-2027-000258",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "02/12/2027",
+   "ttc": 265771
+  },
+  "Z-MTR-2027-000227": {
+   "num": "Z-MTR-2027-000227",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (7)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 238230
+  },
+  "Z-MTR-2027-000253": {
+   "num": "Z-MTR-2027-000253",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (4)"
+   ],
+   "date": "27/11/2027",
+   "ttc": 240430
+  },
+  "Z-MTR-2027-000254": {
+   "num": "Z-MTR-2027-000254",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (4)"
+   ],
+   "date": "28/11/2027",
+   "ttc": 0
+  },
+  "Z-MTR-2027-000255": {
+   "num": "Z-MTR-2027-000255",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (4)"
+   ],
+   "date": "29/11/2027",
+   "ttc": 143071
+  },
+  "Z-MTR-2027-000256": {
+   "num": "Z-MTR-2027-000256",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (4)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 197601
+  },
+  "Z-MTR-2027-000257": {
+   "num": "Z-MTR-2027-000257",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (4)"
+   ],
+   "date": "01/12/2027",
+   "ttc": 297792
+  },
+  "Z-NTE-2027-000256": {
+   "num": "Z-NTE-2027-000256",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "01/11/2027",
+   "ttc": 191241
+  },
+  "Z-NTE-2027-000257": {
+   "num": "Z-NTE-2027-000257",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/11/2027",
+   "ttc": 189010
+  },
+  "Z-PAR-2027-000258": {
+   "num": "Z-PAR-2027-000258",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (2)"
+   ],
+   "date": "02/12/2027"
+  },
+  "Z-VGO-2027-000253": {
+   "num": "Z-VGO-2027-000253",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "27/11/2027",
+   "ttc": 240430
+  },
+  "Z-VGO-2027-000254": {
+   "num": "Z-VGO-2027-000254",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "28/11/2027",
+   "ttc": 0
+  },
+  "Z-VGO-2027-000255": {
+   "num": "Z-VGO-2027-000255",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "29/11/2027",
+   "ttc": 143071
+  },
+  "Z-VGO-2027-000256": {
+   "num": "Z-VGO-2027-000256",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "30/11/2027",
+   "ttc": 197601
+  },
+  "Z-VGO-2027-000257": {
+   "num": "Z-VGO-2027-000257",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/12/2027",
+   "ttc": 297792
+  },
+  "Z-VGO-2027-000258": {
+   "num": "Z-VGO-2027-000258",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "02/12/2027",
+   "ttc": 265771
+  },
+  "Z-VIN-2027-000257": {
+   "num": "Z-VIN-2027-000257",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "01/12/2027"
+  },
+  "Z-VIN-2027-000258": {
+   "num": "Z-VIN-2027-000258",
+   "type": "ticket Z",
+   "sources": [
+    "pages concordantes (1)"
+   ],
+   "date": "02/12/2027"
+  }
+ },
+ "series": {
+  "FAC-CAB-2027": {
+   "dernier": 294,
+   "source": "donnees-fixes-des-images.md l. 120",
+   "regle": "aucune facture de 2027 après 000294 ; aucun numéro « CE-… »"
+  },
+  "FAC-MTR-2027": {
+   "dernier": 418,
+   "source": "donnees-fixes-des-images.md l. 124"
+  },
+  "DEV-MTR-2027": {
+   "dernier": 83,
+   "source": "donnees-fixes-des-images.md l. 125"
+  },
+  "AV-MTR-2027": {
+   "dernier": 41,
+   "source": "donnees-fixes-des-images.md l. 131"
+  },
+  "RAC-MTR-2027": {
+   "dernier": 10,
+   "source": "donnees-fixes-des-images.md l. 125"
+  },
+  "Z-NTE-2027": {
+   "premier_jour": "19/02/2027",
+   "source": "donnees-fixes-des-images.md l. 105"
+  },
+  "Z-LYN-2027": {
+   "premier_jour": "13/01/2027",
+   "source": "donnees-fixes-des-images.md l. 105"
+  },
+  "Z-PAR-2027": {
+   "regle_numero": "rang du jour dans l’année moins 78",
+   "decalage": 78,
+   "premier_jour": "20/03/2027",
+   "source": "donnees-fixes-des-images.md l. 112"
+  },
+  "Z-MTR-2027": {
+   "regle_numero": "rang du jour dans l’année moins 78",
+   "decalage": 78,
+   "premier_jour": "20/03/2027",
+   "source": "donnees-fixes-des-images.md l. 112"
+  },
+  "Z-VIN-2027": {
+   "regle_numero": "rang du jour dans l’année moins 78",
+   "decalage": 78,
+   "premier_jour": "20/03/2027",
+   "source": "donnees-fixes-des-images.md l. 112"
+  },
+  "CLM-MTR-2027": {
+   "premier": 1,
+   "dernier": 10,
+   "regle_numero": "000001 = mars … 000010 = décembre",
+   "source": "donnees-fixes-des-images.md l. 112"
+  }
+ },
+ "numeros_interdits": [
+  {
+   "motif": "(?<![A-Z0-9-])(FAC|AV|TK|DEV|RAC|RP|RR|IND|ACC|CTR)-([A-Z0-9]{2,4})-(\\d{4})-(\\d{1,5}|\\d{7,})(?![\\d-])",
+   "attendu": "numéro sur six chiffres (« TK-MTR-2027-000123 »)",
+   "source": "documents-de-vente.md l. 33"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])T-([A-Z]{3})-(\\d{4})-(\\d+)(?![\\d-])",
+   "attendu": "préfixe « TK » des tickets, numéro sur six chiffres",
+   "source": "documents-de-vente.md l. 29 et l. 33"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])Z-([A-Z0-9]{2,4})-(\\d{4})-(\\d{1,5}|\\d{7,})(?![\\d-])",
+   "attendu": "ticket Z numéroté dans l’année sur six chiffres",
+   "source": "donnees-fixes-des-images.md l. 105"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])F20\\d\\d-0\\d{3}(?![\\d-])",
+   "attendu": "série « FAC-ATM-2027-… » sur six chiffres, jamais « F2027-0NNN »",
+   "source": "donnees-fixes-des-images.md l. 122"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])FAC-LYS-",
+   "attendu": "factures d’honoraires numérotées « FAC-CAB-2027-… », jamais « FAC-LYS-… »",
+   "source": "donnees-fixes-des-images.md l. 88"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])CE-\\d",
+   "attendu": "aucun numéro « CE-… » n’existe",
+   "source": "donnees-fixes-des-images.md l. 120"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])FA-2027-0912(?![\\d-])",
+   "attendu": "« FA-2027-0912 » n’existe pas",
+   "source": "donnees-fixes-des-images.md l. 100"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])DEV\\-RRN\\-2026\\-000040(?![\\d-])",
+   "attendu": "DEV-RRN-2027-000050",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])DEV\\-RRN\\-2026\\-000064(?![\\d-])",
+   "attendu": "DEV-RRN-2027-000051",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])DEV\\-RRN\\-2026\\-000058(?![\\d-])",
+   "attendu": "DEV-RRN-2027-000053",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])DEV\\-RRN\\-2026\\-000071(?![\\d-])",
+   "attendu": "DEV-RRN-2027-000054",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])FAC\\-RRN\\-2026\\-000163(?![\\d-])",
+   "attendu": "FAC-RRN-2027-000041",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])FAC\\-RRN\\-2026\\-000177(?![\\d-])",
+   "attendu": "FAC-RRN-2027-000047",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])FAC\\-RRN\\-2026\\-000188(?![\\d-])",
+   "attendu": "FAC-RRN-2027-000044",
+   "source": "donnees-fixes-des-images.md l. 157",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])TK\\-VGO\\-2027\\-007736(?![\\d-])",
+   "attendu": "TK-VGO-2027-004736",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])TK\\-VGO\\-2027\\-007737(?![\\d-])",
+   "attendu": "TK-VGO-2027-004737",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])TK\\-VGO\\-2027\\-007738(?![\\d-])",
+   "attendu": "TK-VGO-2027-004738",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])TK\\-VGO\\-2027\\-007739(?![\\d-])",
+   "attendu": "TK-VGO-2027-004739",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])TK\\-VGO\\-2027\\-007740(?![\\d-])",
+   "attendu": "TK-VGO-2027-004740",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "genre": "numéro remplacé"
+  },
+  {
+   "motif": "(?<![A-Z0-9-])TK\\-VGO\\-2027\\-007741(?![\\d-])",
+   "attendu": "TK-VGO-2027-004741",
+   "source": "donnees-fixes-des-images.md l. 167",
+   "genre": "numéro remplacé"
+  }
+ ],
+ "selecteurs": {
+  "ATELIER COLIN": {
+   "avatars": {
+    "AT": 1
+   }
+  },
+  "ATELIER LEMOINE": {
+   "avatars": {
+    "AT": 11
+   }
+  },
+  "ATELIER MOREL": {
+   "avatars": {
+    "AT": 97
+   }
+  },
+  "ATELIER REY": {
+   "avatars": {
+    "AT": 1
+   }
+  },
+  "Ajaccio · Cours Napoléon": {
+   "avatars": {
+    "AJ": 1
+   }
+  },
+  "BOULANGERIE DES QUAIS": {
+   "avatars": {
+    "BQ": 4
+   }
+  },
+  "BRASSERIE DU QUAI": {
+   "avatars": {
+    "BR": 9
+   }
+  },
+  "Cabinet Exemple": {
+   "avatars": {
+    "CA": 400
+   }
+  },
+  "Cabinet Exemple · Lyon 2e": {
+   "avatars": {
+    "CA": 4
+   }
+  },
+  "Cayenne · Centre": {
+   "avatars": {
+    "CA": 3
+   }
+  },
+  "DOMAINE DES CÈDRES": {
+   "avatars": {
+    "DO": 1
+   }
+  },
+  "FERME DU VAL": {
+   "avatars": {
+    "FE": 1
+   }
+  },
+  "Fort-de-France · Martinique": {
+   "avatars": {
+    "FD": 2
+   }
+  },
+  "GARAGE LAMBERT": {
+   "avatars": {
+    "GA": 2
+   }
+  },
+  "HOTEL DES TILLEULS": {
+   "avatars": {
+    "HT": 3,
+    "HO": 2
+   },
+   "conflit": "réglé par donnees-fixes-des-images.md l. 156"
+  },
+  "HÔTEL DES TILLEULS": {
+   "avatars": {
+    "HO": 7
+   }
+  },
+  "LEBRUN MOBILE": {
+   "avatars": {
+    "LE": 97
+   }
+  },
+  "LIBRAIRIE VASSEUR": {
+   "avatars": {
+    "LI": 3
+   }
+  },
+  "LOGISTIQUE RIVAGE": {
+   "avatars": {
+    "LR": 2
+   }
+  },
+  "Lorient · Location": {
+   "avatars": {
+    "LO": 26
+   }
+  },
+  "Lyon 3e · Guillotière": {
+   "avatars": {
+    "LY": 2
+   }
+  },
+  "Lyon · Les Halles": {
+   "avatars": {
+    "LY": 31
+   }
+  },
+  "Lyon · Presqu’île": {
+   "avatars": {
+    "LY": 13
+   }
+  },
+  "MAISON FERRAND": {
+   "avatars": {
+    "MA": 61
+   }
+  },
+  "MOBILE EXPRESS": {
+   "avatars": {
+    "MO": 586
+   }
+  },
+  "Marigot · Rue de la République": {
+   "avatars": {
+    "MA": 8
+   }
+  },
+  "Montreuil · Croix-de-Chavaux": {
+   "avatars": {
+    "MT": 764
+   }
+  },
+  "Nantes · Commerce": {
+   "avatars": {
+    "NC": 3
+   }
+  },
+  "Nantes · Talensac": {
+   "avatars": {
+    "NT": 5
+   }
+  },
+  "Opérateur A": {
+   "avatars": {
+    "OA": 139
+   }
+  },
+  "Opérateur B": {
+   "avatars": {
+    "OB": 10
+   }
+  },
+  "Paris 11e · Oberkampf": {
+   "avatars": {
+    "PA": 21
+   }
+  },
+  "Rennes · Rénovation": {
+   "avatars": {
+    "RR": 54
+   }
+  },
+  "STUDIO MARCHAL": {
+   "avatars": {
+    "ST": 2
+   }
+  },
+  "Saint-Denis · Centre": {
+   "avatars": {
+    "SD": 1
+   }
+  },
+  "TROC MULTIMÉDIA": {
+   "avatars": {
+    "TR": 113
+   }
+  },
+  "Vannes · Hôtel du Golfe": {
+   "avatars": {
+    "VG": 60
+   }
+  },
+  "Vincennes · Château": {
+   "avatars": {
+    "VI": 10
+   }
+  }
+ },
+ "avatars": {
+  "source": "donnees-fixes-des-images.md l. 156",
+  "societes": {
+   "ATELIER COLIN": "AT",
+   "ATELIER LEMOINE": "AT",
+   "ATELIER MOREL": "AT",
+   "ATELIER REY": "AT",
+   "BRASSERIE DU QUAI": "BR",
+   "Cabinet Exemple": "CA",
+   "DOMAINE DES CÈDRES": "DO",
+   "FERME DU VAL": "FE",
+   "GARAGE LAMBERT": "GA",
+   "HOTEL DES TILLEULS": "HO",
+   "LEBRUN MOBILE": "LE",
+   "LIBRAIRIE VASSEUR": "LI",
+   "MAISON FERRAND": "MA",
+   "MOBILE EXPRESS": "MO",
+   "TROC MULTIMÉDIA": "TR"
+  },
+  "etablissements": {
+   "Ajaccio · Cours Napoléon": "AJ",
+   "Cabinet Exemple · Lyon 2e": "CA",
+   "Cayenne · Centre": "CA",
+   "Fort-de-France · Martinique": "FD",
+   "Lorient · Location": "LO",
+   "Lyon 3e · Guillotière": "LY",
+   "Lyon · Les Halles": "LY",
+   "Lyon · Presqu’île": "LY",
+   "Marigot (l’un ou l’autre)": "MA",
+   "Montreuil · Croix-de-Chavaux": "MT",
+   "Nantes · Commerce": "NC",
+   "Nantes · Talensac": "NT",
+   "Paris 11e · Oberkampf": "PA",
+   "Rennes · Rénovation": "RR",
+   "Saint-Denis · Centre": "SD",
+   "Vannes · Hôtel du Golfe": "VG",
+   "Vincennes · Château": "VI"
+  },
+  "regle_societe": "deux premières lettres de la raison sociale sans sa forme, en capitales",
+  "regle_etablissement": "deux premières lettres du code de l’établissement"
+ },
+ "etats": {
+  "source": "etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160",
+  "mots": {
+   "Abandonné": {
+    "couleur": "rouge",
+    "sens": "abandonné en cours de route"
+   },
+   "Accepté": {
+    "couleur": "vert",
+    "sens": "accepté par le client"
+   },
+   "Acceptée": {
+    "couleur": "vert",
+    "sens": "acceptée"
+   },
+   "Actif": {
+    "couleur": "vert",
+    "sens": "en service"
+   },
+   "Active": {
+    "couleur": "vert",
+    "sens": "en service"
+   },
+   "Affectée": {
+    "couleur": "vert",
+    "sens": "rattachée à son document"
+   },
+   "Annoncée": {
+    "couleur": "bleu",
+    "sens": "annoncée, pas encore faite"
+   },
+   "Annulé": {
+    "couleur": "neutre",
+    "sens": "annulé, ne compte plus"
+   },
+   "Archivée": {
+    "couleur": "neutre",
+    "sens": "rangée, ne sert plus"
+   },
+   "Attestation attendue": {
+    "couleur": "orange",
+    "sens": "une attestation reste à recevoir"
+   },
+   "Attribuée à l’établissement": {
+    "couleur": "vert",
+    "sens": "rattachée à son établissement : fait, comme « Affectée »"
+   },
+   "Avoir": {
+    "couleur": "neutre",
+    "sens": "corrigée par un avoir"
+   },
+   "Brouillon": {
+    "couleur": "neutre",
+    "sens": "pas encore émis ni validé : rien ne compte encore (documents-de-vente.md l. 25)"
+   },
+   "Cachée à la société": {
+    "couleur": "orange",
+    "sens": "pas montrée à la société"
+   },
+   "Caution": {
+    "couleur": "neutre",
+    "sens": "la caution bancaire remplace la retenue : rien à encaisser"
+   },
+   "Chèque impayé": {
+    "couleur": "rouge",
+    "sens": "chèque revenu impayé"
+   },
+   "Clos": {
+    "couleur": "neutre",
+    "sens": "fini et fermé"
+   },
+   "Close": {
+    "couleur": "neutre",
+    "sens": "finie et fermée"
+   },
+   "Confirmée": {
+    "couleur": "vert",
+    "sens": "confirmée"
+   },
+   "Consignée": {
+    "couleur": "bleu",
+    "sens": "consignée chez un tiers jusqu’à l’échéance"
+   },
+   "Contesté": {
+    "couleur": "rouge",
+    "sens": "contesté"
+   },
+   "Contestée": {
+    "couleur": "orange",
+    "sens": "contestée, à régler"
+   },
+   "Courrier envoyé": {
+    "couleur": "bleu",
+    "sens": "courrier parti, réponse à venir"
+   },
+   "Dans le barème": {
+    "couleur": "vert",
+    "sens": "prix dans le barème"
+   },
+   "Demandée": {
+    "couleur": "bleu",
+    "sens": "demandée, réponse à venir"
+   },
+   "Due": {
+    "couleur": "orange",
+    "sens": "à payer"
+   },
+   "Dédouanement à compléter": {
+    "couleur": "orange",
+    "sens": "dédouanement à compléter"
+   },
+   "Départ passé": {
+    "couleur": "orange",
+    "sens": "le séjour reste à facturer"
+   },
+   "Déposée": {
+    "couleur": "vert",
+    "sens": "déposée auprès de l’administration ou de la plateforme : fait (comptabilite.md l. 80, facture-electronique.md l. 108 et l. 114)",
+    "nouveau": "À valider",
+    "parties_nouveau": [
+     "10",
+     "20"
+    ]
+   },
+   "Dépôt à rendre": {
+    "couleur": "orange",
+    "sens": "le dépôt de garantie reste à rendre"
+   },
+   "Désactivé": {
+    "couleur": "rouge",
+    "sens": "coupé, comme « Révoqué » et « Désactivée »"
+   },
+   "Désactivée": {
+    "couleur": "rouge",
+    "sens": "coupée"
+   },
+   "En attente de 15:": {
+    "couleur": "orange",
+    "sens": "en attente d’une heure donnée"
+   },
+   "En attente de code": {
+    "couleur": "orange",
+    "sens": "en attente du code"
+   },
+   "En attente de confirmation": {
+    "couleur": "orange",
+    "sens": "en attente d’une confirmation"
+   },
+   "En cours": {
+    "couleur": "bleu",
+    "sens": "commencé, pas fini, rien à faire tout de suite"
+   },
+   "En cours de traitement": {
+    "couleur": "bleu",
+    "sens": "en cours de traitement"
+   },
+   "En dépôt": {
+    "couleur": "bleu",
+    "sens": "objet en dépôt-vente"
+   },
+   "En litige": {
+    "couleur": "orange",
+    "sens": "en litige, à régler"
+   },
+   "En préparation": {
+    "couleur": "bleu",
+    "sens": "en cours de préparation, comme « En cours »"
+   },
+   "En retard": {
+    "couleur": "rouge",
+    "sens": "échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64)"
+   },
+   "En stock": {
+    "couleur": "vert",
+    "sens": "en stock, prêt à la vente, comme « Actif »"
+   },
+   "En vigueur": {
+    "couleur": "vert",
+    "sens": "valable aujourd’hui"
+   },
+   "En échec": {
+    "couleur": "rouge",
+    "sens": "l’envoi ou l’appel a échoué"
+   },
+   "Encaissé": {
+    "couleur": "vert",
+    "sens": "encaissé"
+   },
+   "Envoyé": {
+    "couleur": "bleu",
+    "sens": "parti, la réponse du destinataire reste à venir"
+   },
+   "Envoyé · code valable 30 jours": {
+    "couleur": "bleu",
+    "sens": "code envoyé, réponse à venir"
+   },
+   "Envoyée": {
+    "couleur": "bleu",
+    "sens": "partie, réponse à venir"
+   },
+   "Expire": {
+    "couleur": "orange",
+    "sens": "expire bientôt"
+   },
+   "Expiré": {
+    "couleur": "neutre",
+    "sens": "n’est plus valable"
+   },
+   "Expirée": {
+    "couleur": "neutre",
+    "sens": "n’est plus valable, comme « Expiré »"
+   },
+   "Extournée": {
+    "couleur": "neutre",
+    "sens": "annulée par une écriture inverse"
+   },
+   "Facture à recevoir": {
+    "couleur": "orange",
+    "sens": "facture du fournisseur attendue"
+   },
+   "Faite": {
+    "couleur": "vert",
+    "sens": "faite"
+   },
+   "Faite en partie": {
+    "couleur": "orange",
+    "sens": "faite en partie"
+   },
+   "Fermée par le propriétaire": {
+    "couleur": "neutre",
+    "sens": "fermée"
+   },
+   "Finit dans 30 jours": {
+    "couleur": "orange",
+    "sens": "finit bientôt"
+   },
+   "Hors barème, confirmé": {
+    "couleur": "orange",
+    "sens": "hors barème, à surveiller"
+   },
+   "Importée": {
+    "couleur": "vert",
+    "sens": "entrée dans PILIQI : fait"
+   },
+   "Importée en charge": {
+    "couleur": "vert",
+    "sens": "entrée en charge"
+   },
+   "Indisponible": {
+    "couleur": "orange",
+    "sens": "indisponible"
+   },
+   "Inscrite": {
+    "couleur": "vert",
+    "sens": "inscrite"
+   },
+   "Invité": {
+    "couleur": "bleu",
+    "sens": "invitation partie, réponse à venir"
+   },
+   "Lu": {
+    "couleur": "vert",
+    "sens": "lu"
+   },
+   "Marquée · dans « Recettes »": {
+    "couleur": "vert",
+    "sens": "marquée"
+   },
+   "Non lu": {
+    "couleur": "orange",
+    "sens": "pas encore lu"
+   },
+   "Non transmise": {
+    "couleur": "orange",
+    "sens": "pas transmise, à reprendre"
+   },
+   "Non valide": {
+    "couleur": "rouge",
+    "sens": "refusée au contrôle"
+   },
+   "Nouveau": {
+    "couleur": "orange",
+    "sens": "déposé, pas encore utilisé par le comptable : à traiter, comme « Non lu »"
+   },
+   "Nouvel essai à 04/12 06:50 (essai 7 sur": {
+    "couleur": "orange",
+    "sens": "nouvel essai prévu"
+   },
+   "Nouvel essai à 07:50 (essai 6 sur": {
+    "couleur": "orange",
+    "sens": "nouvel essai prévu"
+   },
+   "Néant · déposée": {
+    "couleur": "vert",
+    "sens": "déclaration d’une période sans opération, déposée : fait (guichet-unique-oss.md l. 63, lot W19b)"
+   },
+   "Opposition": {
+    "couleur": "rouge",
+    "sens": "le paiement est bloqué par une opposition"
+   },
+   "Opposition en cours": {
+    "couleur": "orange",
+    "sens": "opposition à traiter"
+   },
+   "Ouvert": {
+    "couleur": "bleu",
+    "sens": "pas encore clos"
+   },
+   "Ouverte": {
+    "couleur": "bleu",
+    "sens": "pas encore close"
+   },
+   "Partiellement payée": {
+    "couleur": "orange",
+    "sens": "payée en partie"
+   },
+   "Pas encore due": {
+    "couleur": "neutre",
+    "sens": "échéance pas encore arrivée"
+   },
+   "Pas encore transmise": {
+    "couleur": "bleu",
+    "sens": "pas encore partie à la plateforme agréée : se transmet d’elle-même, rien à faire (facture-electronique.md l. 107, QW18-1)"
+   },
+   "Pas encore transmise · échéance le 10/": {
+    "couleur": "bleu",
+    "sens": "pas encore partie, avec son échéance : se transmet d’elle-même, rien à faire (facture-electronique.md l. 107, QW18-1)"
+   },
+   "Payée": {
+    "couleur": "vert",
+    "sens": "payée"
+   },
+   "Pièce manquante": {
+    "couleur": "orange",
+    "sens": "une pièce reste à déposer"
+   },
+   "Prix à fixer": {
+    "couleur": "orange",
+    "sens": "prix à fixer"
+   },
+   "Prolongée": {
+    "couleur": "orange",
+    "sens": "délai prolongé"
+   },
+   "Proposée pour le Morbihan": {
+    "couleur": "orange",
+    "sens": "proposée, à confirmer"
+   },
+   "Prélèvement prévu": {
+    "couleur": "bleu",
+    "sens": "prélèvement à venir"
+   },
+   "Préparée": {
+    "couleur": "bleu",
+    "sens": "prête, la validation ou le dépôt reste à venir"
+   },
+   "Question du comptable": {
+    "couleur": "orange",
+    "sens": "question à laquelle répondre"
+   },
+   "Rectifiée": {
+    "couleur": "vert",
+    "sens": "rectifiée"
+   },
+   "Refusé": {
+    "couleur": "rouge",
+    "sens": "refusé"
+   },
+   "Refusé : adresse inconnue": {
+    "couleur": "rouge",
+    "sens": "refusé"
+   },
+   "Refusée": {
+    "couleur": "rouge",
+    "sens": "refusée : un refus, comme « Refusé »"
+   },
+   "Rejetée": {
+    "couleur": "rouge",
+    "sens": "rejetée par l’administration ou la plateforme (declaration-de-tva.md, facture-electronique.md l. 114)"
+   },
+   "Relance automatique": {
+    "couleur": "orange",
+    "sens": "nouvel envoi prévu par PILIQI, comme « Nouvel essai à … »"
+   },
+   "Remis au serveur du destinataire": {
+    "couleur": "vert",
+    "sens": "remis"
+   },
+   "Remplacé": {
+    "couleur": "neutre",
+    "sens": "remplacé par un autre"
+   },
+   "Rendu le 02/": {
+    "couleur": "neutre",
+    "sens": "rendu"
+   },
+   "Renvoyée": {
+    "couleur": "orange",
+    "sens": "renvoyée pour être refaite"
+   },
+   "Retiré": {
+    "couleur": "neutre",
+    "sens": "retiré : n’a plus d’accès, rien à faire"
+   },
+   "Retirée": {
+    "couleur": "neutre",
+    "sens": "retirée"
+   },
+   "Reçu": {
+    "couleur": "vert",
+    "sens": "reçu (somme ou objet)"
+   },
+   "Reçue": {
+    "couleur": "bleu",
+    "sens": "arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnelles.md l. 22)"
+   },
+   "Réceptionné": {
+    "couleur": "vert",
+    "sens": "travaux reçus"
+   },
+   "Réglé le 02/": {
+    "couleur": "vert",
+    "sens": "réglé"
+   },
+   "Réservé": {
+    "couleur": "bleu",
+    "sens": "mis de côté pour un client : la vente reste à venir"
+   },
+   "Résiliée": {
+    "couleur": "neutre",
+    "sens": "résiliée, finie"
+   },
+   "Rétracté": {
+    "couleur": "rouge",
+    "sens": "le client s’est rétracté"
+   },
+   "Réussi": {
+    "couleur": "vert",
+    "sens": "réussi"
+   },
+   "Révoqué": {
+    "couleur": "rouge",
+    "sens": "coupé"
+   },
+   "Sans objet": {
+    "couleur": "neutre",
+    "sens": "ne s’applique pas"
+   },
+   "Signé": {
+    "couleur": "vert",
+    "sens": "signé"
+   },
+   "Signée": {
+    "couleur": "vert",
+    "sens": "signée"
+   },
+   "Sociétés prévenues": {
+    "couleur": "bleu",
+    "sens": "prévenues, suite à venir"
+   },
+   "Soldé": {
+    "couleur": "neutre",
+    "sens": "payé en entier, fini"
+   },
+   "Suspendu": {
+    "couleur": "orange",
+    "sens": "arrêté pour un temps"
+   },
+   "Suspendu avec la société": {
+    "couleur": "orange",
+    "sens": "arrêté avec la société"
+   },
+   "Suspendue par l’éditeur": {
+    "couleur": "rouge",
+    "sens": "arrêtée par l’éditeur"
+   },
+   "Terminée": {
+    "couleur": "neutre",
+    "sens": "finie, rien à faire"
+   },
+   "Traitée par la société": {
+    "couleur": "vert",
+    "sens": "traitée"
+   },
+   "Transformé": {
+    "couleur": "bleu",
+    "sens": "devenu un autre document"
+   },
+   "Transformé en facture": {
+    "couleur": "bleu",
+    "sens": "devenu une facture"
+   },
+   "Transmis": {
+    "couleur": "vert",
+    "sens": "transmis"
+   },
+   "Transmise": {
+    "couleur": "vert",
+    "sens": "transmise : fait de notre côté"
+   },
+   "TVA à vérifier": {
+    "couleur": "orange",
+    "sens": "TVA à vérifier"
+   },
+   "TVA étrangère à régulariser": {
+    "couleur": "orange",
+    "sens": "TVA à régulariser"
+   },
+   "Utilisé": {
+    "couleur": "vert",
+    "sens": "déposé et utilisé par le comptable : fait"
+   },
+   "Valide": {
+    "couleur": "vert",
+    "sens": "valable"
+   },
+   "Validé": {
+    "couleur": "vert",
+    "sens": "validé"
+   },
+   "Validé par Paul R.": {
+    "couleur": "vert",
+    "sens": "validé"
+   },
+   "Validée": {
+    "couleur": "vert",
+    "sens": "validée : fait"
+   },
+   "Validée par Paul R.": {
+    "couleur": "vert",
+    "sens": "validée"
+   },
+   "Vendu": {
+    "couleur": "neutre",
+    "sens": "vendu, fini, rien à faire, comme « Soldé »"
+   },
+   "Vendu, à régler": {
+    "couleur": "orange",
+    "sens": "vendu, à régler au déposant"
+   },
+   "Vérifié par le comptable": {
+    "couleur": "vert",
+    "sens": "vérifié"
+   },
+   "À affecter": {
+    "couleur": "orange",
+    "sens": "reste à affecter"
+   },
+   "À classer": {
+    "couleur": "orange",
+    "sens": "reste à classer"
+   },
+   "À faire": {
+    "couleur": "orange",
+    "sens": "reste à faire"
+   },
+   "À l’échéance": {
+    "couleur": "orange",
+    "sens": "payé à l’échéance"
+   },
+   "À marquer": {
+    "couleur": "orange",
+    "sens": "à marquer"
+   },
+   "À revoir": {
+    "couleur": "orange",
+    "sens": "à revoir"
+   },
+   "À saisir": {
+    "couleur": "orange",
+    "sens": "à saisir"
+   },
+   "À traiter": {
+    "couleur": "orange",
+    "sens": "à traiter"
+   },
+   "À transmettre": {
+    "couleur": "orange",
+    "sens": "à transmettre"
+   },
+   "À transmettre avant le 10/": {
+    "couleur": "orange",
+    "sens": "à transmettre"
+   },
+   "À valider": {
+    "couleur": "orange",
+    "sens": "à valider"
+   },
+   "À venir": {
+    "couleur": "bleu",
+    "sens": "prévu, pas encore commencé"
+   },
+   "À vérifier par votre comptable": {
+    "couleur": "bleu",
+    "sens": "chez le comptable, réponse à venir"
+   },
+   "À émettre": {
+    "couleur": "orange",
+    "sens": "à émettre"
+   },
+   "Échue": {
+    "couleur": "orange",
+    "sens": "l’échéance est arrivée : reste à encaisser (« Retenue de garantie échue : à encaisser. », tableau-de-bord.md l. 39)",
+    "nouveau": "Expirée",
+    "parties_nouveau": [
+     "25"
+    ]
+   },
+   "Émis": {
+    "couleur": "neutre",
+    "sens": "émis"
+   }
+  }
+ },
+ "conflits_regles": [
+  {
+   "id": "R01",
+   "sujet": "Représentant légal de Cabinet Exemple",
+   "montre": [
+    {
+     "ou": "m01.js l. 85",
+     "valeur": "representant: null"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 114",
+     "valeur": "présidente Claire D."
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R02",
+   "sujet": "Activités de Montreuil · Croix-de-Chavaux (MTR)",
+   "montre": [
+    {
+     "ou": "m01.js l. 98",
+     "valeur": "Revente d’articles"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 13",
+     "valeur": "Revente d’articles et Objets d’occasion"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R03",
+   "sujet": "Code MAR porté par deux établissements",
+   "montre": [
+    {
+     "ou": "m01.js l. 103",
+     "valeur": "Marigot · Boutique et location de voitures (SAS Maison Ferrand, Saint-Martin)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 27",
+     "valeur": "Marigot · Rue de la République (établissement d’exemple de SAS Mobile Express, Saint-Martin)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 133",
+     "valeur": "FAC-MAR-2027-… et DEV-MAR-2027-… de Les Cayes Marine SARL, cliente de « Marigot · Rue de la République (MAR) »"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 152"
+  },
+  {
+   "id": "R04",
+   "sujet": "Cases cochées de H. Perrin",
+   "montre": [
+    {
+     "ou": "m01.js l. 125",
+     "valeur": "aucune case en plus (l. 125)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 41",
+     "valeur": "en plus : « Documents : télécharger les documents par période (ZIP ou CSV) », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) »"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R05",
+   "sujet": "Cases cochées de T. Girard",
+   "montre": [
+    {
+     "ou": "m01.js l. 126",
+     "valeur": "« Livre de police : inscrire un rachat » (l. 126)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 42",
+     "valeur": "en plus : « Avoirs : voir »"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R06",
+   "sujet": "Cases cochées de R. Diallo",
+   "montre": [
+    {
+     "ou": "m01.js l. 129",
+     "valeur": "modèle du vendeur seul (l. 129)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 43",
+     "valeur": "en plus : « Avoirs : voir »"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R07",
+   "sujet": "Cases cochées de L. Robin",
+   "montre": [
+    {
+     "ou": "m01.js l. 134",
+     "valeur": "modèle de l'observateur seul (l. 134)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 44",
+     "valeur": "en plus : « Avoirs : voir », « Paiements : voir », « Clôture de caisse : voir celles de toute l’équipe », « Caisse sécurisée : consulter le registre et exporter le journal des événements »"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R08",
+   "sujet": "Cases cochées de L. Fontaine",
+   "montre": [
+    {
+     "ou": "m01.js l. 124",
+     "valeur": "« Établissements », « Responsables », « Paramètres de la société », « Accès » (l. 38-40 et 124)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 45",
+     "valeur": "en plus : « Documents : télécharger les documents par période (ZIP ou CSV) », « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) »"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R09",
+   "sujet": "Cases cochées de M. Joseph",
+   "montre": [
+    {
+     "ou": "m01.js l. 137",
+     "valeur": "« Documents : télécharger les documents par période (ZIP ou CSV) » (l. 137)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 46",
+     "valeur": "en plus : « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) »"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R10",
+   "sujet": "Cases cochées de Claire D.",
+   "montre": [
+    {
+     "ou": "m01.js l. 143",
+     "valeur": "« Je vends moi-même ici » non cochée à Cabinet Exemple · Lyon 2e (l. 107 et l. 143)"
+    },
+    {
+     "ou": "donnees-fixes-des-images.md l. 47",
+     "valeur": "en plus : « Je vends moi-même ici » à Cabinet Exemple · Lyon 2e : elle y émet les factures d'honoraires du cabinet (N17.5)"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 151"
+  },
+  {
+   "id": "R11",
+   "sujet": "Date et montant TTC de ACH-MTR-2027-000091 (conflits C11 et C12 du plan T)",
+   "montre": [],
+   "regle": "donnees-fixes-des-images.md l. 153"
+  },
+  {
+   "id": "R12",
+   "sujet": "Date de AVF-MTR-2027-000008 (conflit C13 du plan T)",
+   "montre": [],
+   "regle": "donnees-fixes-des-images.md l. 154"
+  },
+  {
+   "id": "R13",
+   "sujet": "Client de TK-MTR-2027-008124 (conflit C14 du plan T)",
+   "montre": [],
+   "regle": "donnees-fixes-des-images.md l. 155"
+  },
+  {
+   "id": "R14",
+   "sujet": "Tickets de Vannes du 01/11/2027 et date de FAC-RRN-2027-000124 (ordre des séries)",
+   "montre": [],
+   "regle": "donnees-fixes-des-images.md l. 167"
+  },
+  {
+   "id": "R15",
+   "sujet": "Avatar du sélecteur de HOTEL DES TILLEULS (HT/HO)",
+   "montre": [
+    {
+     "ou": "HOTEL DES TILLEULS : images-module-24/N24.6-facture-de-l-annee.html, images-module-24/N24.6-facture-factures-au-dela.html, images-module-24/N24.6-facture-hausse-en-cours-d-annee.html",
+     "valeur": "« HT » (3 pages)"
+    },
+    {
+     "ou": "HOTEL DES TILLEULS : images-module-1d/images-module-18-E18.4-associes-et-dividendes-distribution-et-2777.html, images-module-24/N24.12-a-faire-nombre-de-factures.html",
+     "valeur": "« HO » (2 pages)"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 156"
+  },
+  {
+   "id": "R16",
+   "sujet": "Graphie des raisons sociales",
+   "montre": [
+    {
+     "ou": "m01.js l. 51-88 (répertoire, capitales sans accent)",
+     "valeur": "0512 « HOTEL DES TILLEULS »; 0655 « TROC MULTIMEDIA »; BOU « L. MARCHAND, BOULANGERE »"
+    },
+    {
+     "ou": "données fixes et R13.4",
+     "valeur": "0512 « SARL Hôtel des Tilleuls »; 0655 « SARL Troc Multimédia »; BOU « L. Marchand, boulangère »"
+    }
+   ],
+   "regle": "donnees-fixes-des-images.md l. 159"
+  }
+ ],
+ "jours_illustratifs": [
+  {
+   "page": "N8\\.4\\-chantier\\-retenue\\-echue(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "N8\\.4\\-chantier\\-solde(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "N8\\.4\\-chantier\\-noter\\-une\\-opposition\\-apres\\-l\\-echeance(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "N8\\.6\\-retenues\\-a\\-encaisser(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "N8\\.6\\-retenues\\-a\\-encaisser\\-lecture\\-seule(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "N8\\.6\\-retenues\\-a\\-encaisser\\-echues(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "N8\\.6\\-encaisser\\-la\\-retenue(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "N8\\.6\\-encaisser\\-la\\-retenue\\-consignataire(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "E8\\.4\\-fiche\\-facture\\-retenue\\-echue(\\.html$|$)",
+   "jour": "16/05/2028",
+   "source": "donnees-fixes-des-images.md l. 158"
+  },
+  {
+   "page": "N17\\.10\\-impots\\-et\\-taxes\\-depot\\-note(\\.html$|$)",
+   "jour": "12/05/2028",
+   "source": "donnees-fixes-des-images.md l. 161"
+  },
+  {
+   "page": "images\\-module\\-17\\-E17\\.1\\-declarations\\-liasse\\-deposee\\-et\\-comptes\\-au\\-greffe(\\.html$|$)",
+   "jour": "20/07/2028",
+   "source": "donnees-fixes-des-images.md l. 161"
+  },
+  {
+   "page": "N17\\.3\\-remettre\\-au\\-client(\\.html$|$)",
+   "jour": "04/05/2028",
+   "source": "donnees-fixes-des-images.md l. 161"
+  },
+  {
+   "page": "R17\\.3\\-declaration\\-2035\\-deposee\\-et\\-notee(\\.html$|$)",
+   "jour": "29/04/2028",
+   "source": "donnees-fixes-des-images.md l. 161"
+  },
+  {
+   "page": "EM24\\.5\\-email\\-mise\\-en\\-demeure\\-resolution(\\.html$|$)",
+   "jour": "15/02/2028",
+   "source": "donnees-fixes-des-images.md l. 162"
+  },
+  {
+   "page": "V3\\-verification\\-valide(\\.html$|$)",
+   "jour": "06/12/2027",
+   "source": "donnees-fixes-des-images.md l. 162"
+  },
+  {
+   "page": "VS1\\-verification\\-administrateur\\-valide(\\.html$|$)",
+   "jour": "06/12/2027",
+   "source": "donnees-fixes-des-images.md l. 162"
+  },
+  {
+   "page": "E24\\.1\\-verification\\-validee\\-abonnement\\-",
+   "jour": "06/12/2027",
+   "source": "donnees-fixes-des-images.md l. 162"
+  },
+  {
+   "page": "EM25\\.7\\-email\\-",
+   "jour": "10/12/2027",
+   "source": "donnees-fixes-des-images.md l. 162"
+  },
+  {
+   "page": "EM25\\.9\\-email\\-la\\-suspension\\-est\\-levee(\\.html$|$)",
+   "jour": "15/12/2027",
+   "source": "donnees-fixes-des-images.md l. 162"
+  },
+  {
+   "page": "N21\\.2\\-noter\\-une\\-demande\\-reception\\-le\\-31\\-janvier\\-2028(\\.html$|$)",
+   "jour": "31/01/2028",
+   "source": "donnees-fixes-des-images.md l. 162"
+  },
+  {
+   "page": "N23\\.10\\-banque\\-versement\\-du\\-compte\\-de\\-la\\-societe(\\.html$|$)",
+   "jour": "06/12/2027",
+   "source": "donnees-fixes-des-images.md l. 170"
+  },
+  {
+   "page": "N24\\.11\\-societe\\-invitee\\-par\\-son\\-cabinet(\\.html$|$)",
+   "jour": "06/12/2027",
+   "source": "donnees-fixes-des-images.md l. 200"
+  },
+  {
+   "page": "N7\\.15\\-declaration\\-oss\\-prete(\\.html$|$)",
+   "jour": "10/01/2028",
+   "source": "donnees-fixes-des-images.md l. 206"
+  },
+  {
+   "page": "N7\\.15\\-declaration\\-oss\\-noter\\-le\\-depot(\\.html$|$)",
+   "jour": "24/01/2028",
+   "source": "donnees-fixes-des-images.md l. 206"
+  },
+  {
+   "page": "N7\\.15\\-declaration\\-oss\\-deposee(\\.html$|$)",
+   "jour": "24/01/2028",
+   "source": "donnees-fixes-des-images.md l. 206"
+  },
+  {
+   "page": "N7\\.15\\-declaration\\-oss\\-noter\\-le\\-paiement(\\.html$|$)",
+   "jour": "25/01/2028",
+   "source": "donnees-fixes-des-images.md l. 206"
+  },
+  {
+   "page": "N7\\.15\\-declaration\\-oss\\-en\\-retard(\\.html$|$)",
+   "jour": "03/02/2028",
+   "source": "donnees-fixes-des-images.md l. 206"
+  },
+  {
+   "page": "R17\\.1\\-tva\\-",
+   "jour": "31/12/2027",
+   "source": "donnees-fixes-des-images.md l. 163"
+  },
+  {
+   "page": "E17\\.1\\-declarations\\-",
+   "jour": "31/12/2027",
+   "source": "donnees-fixes-des-images.md l. 163"
+  },
+  {
+   "page": "R18\\.2\\-paie\\-et\\-dsn\\-dsn\\-deposee(\\.html$|$)",
+   "jour": "31/12/2027",
+   "source": "donnees-fixes-des-images.md l. 163"
+  },
+  {
+   "page": "R18\\.2\\-paie\\-et\\-dsn\\-dsn\\-rejetee(\\.html$|$)",
+   "jour": "31/12/2027",
+   "source": "donnees-fixes-des-images.md l. 163"
+  },
+  {
+   "page": "images\\-module\\-18\\-E18\\.1\\-paie\\-dsn\\-deposee\\-et\\-historique(\\.html$|$)",
+   "jour": "31/12/2027",
+   "source": "donnees-fixes-des-images.md l. 163"
+  },
+  {
+   "page": "VS3\\-verification\\-propriete\\-transmise(\\.html$|$)",
+   "jour": "09/12/2027",
+   "source": "donnees-fixes-des-images.md l. 84"
+  }
+ ],
+ "observations_pages": {
+  "FAC-CAB-2027-000293": 44,
+  "ACH-MTR-2027-000088": 34,
+  "AVF-MTR-2027-000008": 13,
+  "ACH-MTR-2027-000089": 21,
+  "ACH-MTR-2027-000087": 27,
+  "ACH-MTR-2027-000086": 12,
+  "TK-MTR-2027-008192": 38,
+  "TK-MTR-2027-008191": 23,
+  "TK-MTR-2027-008188": 14,
+  "TK-MTR-2027-008184": 7,
+  "TK-MTR-2027-008173": 7,
+  "TK-MTR-2027-008162": 6,
+  "TK-MTR-2027-008140": 6,
+  "TK-MTR-2027-008137": 6,
+  "TK-MTR-2027-008135": 6,
+  "TK-MTR-2027-008134": 6,
+  "TK-MTR-2027-008133": 6,
+  "TK-MTR-2027-008108": 6,
+  "TK-MTR-2027-008107": 6,
+  "TK-MTR-2027-008106": 6,
+  "TK-MTR-2027-008105": 6,
+  "TK-MTR-2027-008098": 1,
+  "AVF-MTR-2027-000009": 12,
+  "Z-MTR-2027-000258": 16,
+  "Z-MTR-2027-000257": 5,
+  "Z-MTR-2027-000256": 7,
+  "Z-MTR-2027-000255": 7,
+  "Z-MTR-2027-000254": 8,
+  "Z-MTR-2027-000253": 7,
+  "AV-MTR-2027-000035": 3,
+  "AV-MTR-2027-000034": 3,
+  "AV-MTR-2027-000033": 9,
+  "TK-MTR-2027-008190": 9,
+  "TK-MTR-2027-008189": 9,
+  "TK-MTR-2027-008187": 8,
+  "TK-MTR-2027-008186": 3,
+  "TK-MTR-2027-008185": 2,
+  "RP-MTR-2027-000001": 28,
+  "FAC-MTR-2027-000394": 65,
+  "TK-MTR-2027-008141": 1,
+  "FAC-PAR-2027-000303": 1,
+  "CLE-MTR-2027-000001": 5,
+  "CLM-MTR-2027-000009": 6,
+  "CLM-MTR-2027-000008": 3,
+  "CLM-MTR-2027-000007": 3,
+  "CLM-MTR-2027-000006": 3,
+  "CLM-MTR-2027-000005": 2,
+  "CLM-MTR-2027-000004": 1,
+  "CLM-MTR-2027-000010": 1,
+  "Z-MTR-2027-000252": 4,
+  "DEV-MTR-2027-000077": 1,
+  "DEV-MTR-2027-000080": 1,
+  "DEV-MTR-2027-000071": 1,
+  "DEV-MTR-2027-000074": 16,
+  "AV-MTR-2027-000039": 5,
+  "FAC-MTR-2027-000399": 6,
+  "DEV-MTR-2027-000082": 5,
+  "DEV-MTR-2027-000073": 6,
+  "DEV-MTR-2027-000072": 10,
+  "DEV-MTR-2027-000070": 5,
+  "DEV-MTR-2027-000069": 5,
+  "DEV-MTR-2027-000079": 35,
+  "DEV-MTR-2027-000075": 1,
+  "FAC-MTR-2027-000402": 1,
+  "FAC-MTR-2027-000384": 9,
+  "AV-MTR-2027-000038": 6,
+  "FAC-MTR-2027-000408": 4,
+  "FAC-MTR-2027-000416": 1,
+  "FAC-MTR-2027-000391": 26,
+  "FAC-MTR-2027-000398": 13,
+  "FAC-MTR-2027-000370": 2,
+  "FAC-MAR-2027-000031": 1,
+  "FAC-MTR-2027-000366": 1,
+  "TK-MTR-2027-008124": 11,
+  "FAC-MTR-2027-000262": 5,
+  "TK-MTR-2027-008138": 1,
+  "TK-MTR-2027-006610": 2,
+  "FAC-LOR-2027-000171": 10,
+  "FAC-LOR-2027-000187": 9,
+  "CTR-LOR-2027-000012": 13,
+  "AV-RRN-2027-000007": 1,
+  "FAC-VGO-2027-000241": 1,
+  "FAC-VGO-2027-000244": 1,
+  "TK-VGO-2027-005120": 1,
+  "TK-VGO-2027-005187": 1,
+  "FAC-VGO-2027-000249": 1,
+  "FAC-VGO-2027-000243": 1,
+  "FAC-VGO-2027-000212": 1,
+  "FAC-VGO-2027-000216": 1,
+  "TK-VGO-2027-004698": 1,
+  "FAC-VGO-2027-000224": 1,
+  "FAC-VGO-2027-000230": 1,
+  "DEV-RRN-2027-000058": 3,
+  "DEV-RRN-2027-000054": 4,
+  "DEV-RRN-2027-000051": 3,
+  "DEV-RRN-2027-000049": 4,
+  "DEV-RRN-2027-000052": 4,
+  "DEV-RRN-2027-000053": 4,
+  "DEV-RRN-2027-000050": 4,
+  "FAC-RRN-2027-000131": 9,
+  "FAC-RRN-2027-000044": 6,
+  "FAC-RRN-2027-000047": 5,
+  "FAC-RRN-2027-000041": 2,
+  "FAC-RRN-2027-000108": 2,
+  "CTR-LOR-2027-000014": 3,
+  "CTR-LOR-2027-000013": 2,
+  "CTR-LOR-2027-000011": 5,
+  "FAC-LOR-2027-000198": 4,
+  "FAC-CAB-2027-000294": 3,
+  "AV-MTR-2027-000040": 1,
+  "FAC-MTR-2027-000395": 6,
+  "FAC-MTR-2027-000385": 3,
+  "FAC-MTR-2027-000386": 3,
+  "FAC-LYP-2027-000042": 3,
+  "FAC-RRN-2027-000124": 3,
+  "FAC-MTR-2027-000393": 3,
+  "FAC-VIN-2027-000058": 10,
+  "FAC-PAR-2027-000321": 4,
+  "AV-MTR-2027-000036": 6,
+  "TK-MTR-2027-008136": 6,
+  "TK-PAR-2027-009431": 4,
+  "TK-VIN-2027-004802": 6,
+  "FAC-MTR-2027-000396": 5,
+  "FAC-PAR-2027-000301": 8,
+  "FAC-VIN-2027-000243": 3,
+  "PAI-VIN-2027-000236": 3,
+  "FAC-PAR-2027-000304": 3,
+  "FAC-PAR-2027-000308": 3,
+  "FAC-PAR-2027-000310": 3,
+  "FAC-PAR-2027-000318": 2,
+  "PAI-PAR-2027-000308": 2,
+  "FAC-PAR-2027-000320": 2,
+  "FAC-VIN-2027-000257": 2,
+  "ACH-PAR-2027-000085": 7,
+  "ACH-VIN-2027-000083": 7,
+  "TK-MTR-2027-007736": 14,
+  "TK-MTR-2027-007737": 14,
+  "TK-MTR-2027-007738": 14,
+  "TK-MTR-2027-007739": 14,
+  "TK-MTR-2027-007740": 14,
+  "TK-MTR-2027-007741": 14,
+  "TK-MTR-2027-007742": 14,
+  "TK-MTR-2027-007743": 14,
+  "TK-MTR-2027-007744": 14,
+  "TK-MTR-2027-007745": 14,
+  "TK-MTR-2027-007746": 14,
+  "TK-MTR-2027-007747": 14,
+  "TK-PAR-2027-008929": 7,
+  "TK-PAR-2027-008930": 7,
+  "TK-PAR-2027-008931": 7,
+  "TK-PAR-2027-008932": 7,
+  "TK-PAR-2027-008933": 7,
+  "TK-PAR-2027-008934": 7,
+  "TK-PAR-2027-008935": 7,
+  "FAC-ATL-2027-000041": 2,
+  "FAC-ATL-2027-000042": 2,
+  "FAC-ATL-2027-000043": 2,
+  "AV-ATL-2027-000004": 2,
+  "FAC-ATL-2027-000044": 2,
+  "FAC-ATL-2027-000045": 2,
+  "Z-MTR-2027-000227": 7,
+  "TK-MTR-2027-007748": 7,
+  "TK-MTR-2027-007749": 7,
+  "TK-MTR-2027-007750": 7,
+  "TK-MTR-2027-007751": 7,
+  "TK-MTR-2027-007752": 7,
+  "TK-MTR-2027-007753": 7,
+  "TK-MTR-2027-007754": 7,
+  "TK-MTR-2027-007755": 7,
+  "TK-MTR-2027-007756": 7,
+  "TK-MTR-2027-007757": 7,
+  "FAC-VIN-2027-000267": 1,
+  "ACH-VIN-2027-000101": 13,
+  "ACH-PAR-2027-000089": 1,
+  "ACH-MTR-2027-000085": 1,
+  "Z-MTR-2027-000248": 1,
+  "Z-MTR-2027-000249": 1,
+  "Z-MTR-2027-000250": 1,
+  "Z-MTR-2027-000251": 1,
+  "FAC-MTR-2027-000397": 10,
+  "FAC-VIN-2027-000245": 1,
+  "FAC-PAR-2027-000319": 2,
+  "FAC-VIN-2027-000262": 2,
+  "FAC-PAR-2027-000332": 1,
+  "ACH-MTR-2027-000098": 12,
+  "ACH-PAR-2027-000098": 12,
+  "ACH-MTR-2027-000097": 12,
+  "AV-MTR-2027-000014": 14,
+  "AV-VIN-2027-000007": 14,
+  "AV-PAR-2027-000021": 14,
+  "ACH-MTR-2027-000095": 3,
+  "FAC-CAB-2027-000291": 6,
+  "TK-NTE-2027-008041": 1,
+  "FAC-CAB-2027-000289": 6,
+  "FAC-CAB-2027-000262": 6,
+  "FAC-CAB-2027-000236": 6,
+  "FAC-CAB-2027-000209": 6,
+  "FAC-CAB-2027-000183": 6,
+  "FAC-MTR-2027-000413": 1,
+  "ACH-MTR-2027-000093": 1,
+  "ACH-MTR-2027-000092": 3,
+  "ACH-MTR-2027-000091": 1,
+  "ACH-MTR-2027-000090": 1,
+  "AVF-MTR-2027-000010": 1,
+  "RAC-MTR-2027-000009": 2,
+  "TK-VIN-2027-004871": 1,
+  "FAC-PAR-2027-000333": 1,
+  "Z-PAR-2027-000258": 2,
+  "Z-VIN-2027-000258": 1,
+  "Z-VIN-2027-000257": 1,
+  "RAC-MTR-2027-000008": 1,
+  "TK-MTR-2027-008168": 1,
+  "TK-MTR-2027-008167": 1,
+  "TK-MTR-2027-008166": 1,
+  "TK-MTR-2027-008165": 1,
+  "TK-MTR-2027-008164": 1,
+  "TK-MTR-2027-008163": 1,
+  "FAC-MTR-2027-000410": 1,
+  "FAC-MTR-2027-000415": 6,
+  "ACH-RRN-2027-000087": 1,
+  "TK-RRN-2027-007736": 1,
+  "TK-RRN-2027-007737": 1,
+  "TK-RRN-2027-007738": 1,
+  "TK-RRN-2027-007739": 1,
+  "TK-RRN-2027-007740": 1,
+  "TK-RRN-2027-007741": 1,
+  "ACH-VGO-2027-000087": 1,
+  "TK-VGO-2027-004736": 1,
+  "TK-VGO-2027-004737": 1,
+  "TK-VGO-2027-004738": 1,
+  "TK-VGO-2027-004739": 1,
+  "TK-VGO-2027-004740": 1,
+  "TK-VGO-2027-004741": 1,
+  "ACH-LOR-2027-000087": 1,
+  "TK-LOR-2027-007736": 1,
+  "TK-LOR-2027-007737": 1,
+  "TK-LOR-2027-007738": 1,
+  "TK-LOR-2027-007739": 1,
+  "TK-LOR-2027-007740": 1,
+  "TK-LOR-2027-007741": 1,
+  "ACC-RRN-2027-000019": 1,
+  "RP-RRN-2027-000118": 1,
+  "RP-RRN-2027-000051": 1,
+  "FAC-VGO-2027-000253": 2,
+  "TK-VGO-2027-005198": 1,
+  "Z-VGO-2027-000258": 1,
+  "Z-VGO-2027-000257": 1,
+  "Z-VGO-2027-000256": 1,
+  "Z-VGO-2027-000255": 1,
+  "Z-VGO-2027-000254": 1,
+  "Z-VGO-2027-000253": 1,
+  "Z-LOR-2027-000258": 1,
+  "Z-LOR-2027-000257": 1,
+  "Z-LOR-2027-000256": 1,
+  "Z-LOR-2027-000255": 1,
+  "Z-LOR-2027-000254": 1,
+  "Z-LOR-2027-000253": 1,
+  "Z-LYP-2027-000258": 1,
+  "Z-LYP-2027-000257": 1,
+  "Z-LYP-2027-000256": 1,
+  "Z-LYP-2027-000255": 1,
+  "Z-LYP-2027-000254": 1,
+  "Z-LYP-2027-000253": 1,
+  "FAC-MTR-2027-000392": 1,
+  "FAC-MTR-2027-000390": 1,
+  "FAC-MTR-2027-000389": 1,
+  "FAC-MTR-2027-000388": 6,
+  "FAC-MTR-2027-000387": 1,
+  "ACH-LYO-2027-000084": 1,
+  "FAC-LYO-2027-000389": 1,
+  "TK-LYO-2027-007309": 1,
+  "TK-LYO-2027-007310": 1,
+  "TK-LYO-2027-007311": 1,
+  "TK-LYO-2027-007312": 1,
+  "TK-LYO-2027-007313": 1,
+  "TK-LYO-2027-007314": 1,
+  "TK-LYO-2027-007315": 1,
+  "TK-LYO-2027-007316": 1,
+  "TK-LYO-2027-007317": 1,
+  "TK-LYO-2027-007318": 1,
+  "TK-LYO-2027-007319": 1,
+  "TK-LYO-2027-007320": 1,
+  "TK-LYO-2027-007321": 1,
+  "TK-LYO-2027-007322": 1,
+  "TK-LYO-2027-007323": 1,
+  "TK-LYO-2027-007324": 1,
+  "TK-LYO-2027-007325": 1,
+  "TK-LYO-2027-007326": 1,
+  "TK-LYO-2027-007327": 1,
+  "TK-LYO-2027-007328": 1,
+  "TK-LYO-2027-007329": 1,
+  "TK-LYO-2027-007330": 1,
+  "ACH-NTE-2027-000082": 2,
+  "TK-NTE-2027-007751": 2,
+  "TK-NTE-2027-007752": 2,
+  "TK-NTE-2027-007753": 2,
+  "TK-NTE-2027-007754": 2,
+  "TK-NTE-2027-007755": 2,
+  "TK-NTE-2027-007756": 2,
+  "TK-NTE-2027-007757": 2,
+  "TK-NTE-2027-007758": 2,
+  "TK-NTE-2027-007759": 2,
+  "TK-NTE-2027-007760": 2,
+  "TK-NTE-2027-007761": 2,
+  "TK-NTE-2027-007762": 2,
+  "TK-NTE-2027-007763": 2,
+  "Z-NTE-2027-000256": 2,
+  "TK-NTE-2027-007764": 2,
+  "TK-NTE-2027-007765": 2,
+  "TK-NTE-2027-007766": 2,
+  "TK-NTE-2027-007767": 2,
+  "TK-NTE-2027-007768": 2,
+  "TK-NTE-2027-007769": 2,
+  "TK-NTE-2027-007770": 2,
+  "TK-NTE-2027-007771": 2,
+  "Z-NTE-2027-000257": 2,
+  "FAC-ATM-2027-000176": 3,
+  "FAC-ATM-2027-000191": 3,
+  "FAC-ATM-2027-000192": 3,
+  "FAC-ATM-2027-000193": 3,
+  "ACH-MTR-2027-000079": 1,
+  "RP-MTR-2027-000002": 7,
+  "AV-MTR-2027-000041": 1,
+  "FAC-PAR-2027-000211": 1,
+  "TK-MTR-2027-008183": 1,
+  "TK-MTR-2027-008182": 1,
+  "TK-MTR-2027-008181": 1,
+  "TK-MTR-2027-008180": 1,
+  "TK-MTR-2027-008179": 1,
+  "TK-MTR-2027-008178": 1,
+  "TK-MTR-2027-008177": 1,
+  "TK-MTR-2027-008176": 1,
+  "TK-MTR-2027-008175": 1,
+  "TK-MTR-2027-008174": 1,
+  "TK-MTR-2027-008172": 1,
+  "TK-MTR-2027-008171": 1
+ }
+}

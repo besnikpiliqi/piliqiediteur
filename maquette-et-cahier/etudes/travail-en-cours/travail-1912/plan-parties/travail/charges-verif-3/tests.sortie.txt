@@ -1,0 +1,4 @@
+éléments de tests avant 118 absents mot pour mot après 2
+ - verrou du lien contre fin du lien, retrait d'une case, d'un établissement ou d'un rôle, dans les deux ordres (`charges.donnees-4.md`)
+ - annexe `charges.ecrans.md`, « Tests du serveur »
+lignes de droits avant 9 après 9 manquantes []

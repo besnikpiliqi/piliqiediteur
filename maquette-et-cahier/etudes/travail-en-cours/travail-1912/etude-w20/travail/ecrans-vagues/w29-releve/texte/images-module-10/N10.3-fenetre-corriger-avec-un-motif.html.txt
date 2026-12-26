@@ -1,0 +1,56 @@
+TVA
+Annotation de maquette · ne se code pas
+Nouveau · N10.3 · Corriger le prorata définitif avec un motif obligatoire : une société tenue à l'option de L. 223-15 ou aux secteurs distincts, que PILIQI ne gère pas, ou qui retire une opération exclue du calcul, corrige ici (93 % devient 94 %).
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+TVA
+SAS Mobile Express · CA3 mensuelle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable.
+Prorata définitif de 2027
+Ventes ouvrant droit à déduction 1 258 340,00 €
+Toutes les ventes 1 367 000,00 €
+Prorata, arrondi par excès au centième 93 %
+État À confirmer
+Confirmer le prorata définitif Corriger avec un motif Télécharger le détail
+Corriger le prorata définitif
+Prorata définitif de 2027
+Prorata corrigé, en pourcentage
+[CHAMP 94]
+Motif
+[CHAMP Secteur distinct : un ancien local loué nu est exclu du calcul (L. 223-14).]
+Le prorata corrigé remplace le calculé ; les régularisations se recalculent depuis lui.
+Code de votre application d'authentification
+[CHAMP 227 901]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Enregistrer la correction

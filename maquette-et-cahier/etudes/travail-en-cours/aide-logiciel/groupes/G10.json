@@ -1,0 +1,62 @@
+[
+ {
+  "partie": "etablissement/caisse",
+  "titre": "Caisse",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "etablissement/factures",
+  "titre": "Factures",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "etablissement/services",
+  "titre": "Services",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "etablissement/clients",
+  "titre": "Clients",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "etablissement/taxe-de-sejour",
+  "titre": "Taxe de séjour",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "etablissement/factures-d-achat",
+  "titre": "Factures d’achat",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "etablissement/livre-de-police",
+  "titre": "Livre de police",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "societe/tva",
+  "titre": "TVA",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "societe/fournisseurs",
+  "titre": "Fournisseurs",
+  "boutons": [],
+  "questions": []
+ },
+ {
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "titre": "Livres du micro-entrepreneur",
+  "boutons": [],
+  "questions": []
+ }
+]

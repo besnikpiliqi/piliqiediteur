@@ -1,0 +1,129 @@
+Facture reçue HPE-2027-6218
+Annotation de maquette · ne se code pas
+Exemple · La taxe de séjour est portée par la pièce hors base et hors TVA : le net à payer est 111,90 € (110,00 € TTC plus 1,90 €), la TVA reste de 10,00 €.
+Exemple · La pièce nomme la personne logée, comme la règle l'exige pour une facture d'hébergement qui peut loger des tiers (« Charges et TVA »).
+Proposition de Claude · Le geste « Importer en charge » n'est écrit dans aucune règle (la règle dit seulement qu'une facture de frais reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5) : il range la facture en charge « à valider » de la société, avec ses montants, sans rien créer d'autre.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+HPE-2027-6218
+Reçues
+Facture reçue · HPE-2027-6218
+Importer en charge Refuser Contester
+Document
+Hôtel du Parc des Expositions SAS au capital de 300 000 € · RCS Paris 17 boulevard Ney, 75018 Paris SIREN 005 483 573 · SIRET 005 483 573 95829 N° de TVA FR16005483573
+FACTURE
+N° HPE-2027-6218 Date d'émission : 23/11/2027 Séjour du 22/11/2027 au 23/11/2027, une nuitée
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Prestation de services
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+NUIT
+Nuitée, chambre double, 22/11/2027 (S. Haddad, dirigeante de SAS Mobile Express)
+1
+100,00
+—
+10 %
+100,00 €
+Taux
+Base HT
+TVA
+TTC
+10 %
+100,00 €
+10,00 €
+110,00 €
+Total HT 100,00 €
+Total TVA 10,00 €
+Taxe de séjour, 1 personne, 1 nuit (hors base et hors TVA) 1,90 €
+Net à payer 111,90 €
+Échéance : 23/11/2027 · Règlement : Carte bancaire le 23/11/2027
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Hôtel du Parc des Expositions
+SIREN du fournisseur 005 483 573
+Numéro HPE-2027-6218
+Date 23/11/2027
+Reçue le 23/11/2027
+Nature Services
+Adresse de réception 005569900_00556990067341
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Nuitée, chambre double, 22/11/2027 (S. Haddad, dirigeante de SAS Mobile Express)
+100,00 €
+10 %
+10,00 €
+110,00 €
+Taxe de séjour, 1 personne, 1 nuit
+—
+hors TVA
+—
+1,90 €
+Total
+100,00 €
+10,00 €
+111,90 €
+Historique des statuts
+Date
+Statut
+Détail
+23/11/2027
+Déposée par le fournisseur
+statut 200
+23/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

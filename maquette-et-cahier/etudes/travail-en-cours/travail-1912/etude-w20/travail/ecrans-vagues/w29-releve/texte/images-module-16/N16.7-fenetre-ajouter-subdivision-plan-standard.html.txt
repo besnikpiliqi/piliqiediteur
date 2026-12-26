@@ -1,0 +1,110 @@
+Ajouter une subdivision · Claire D. · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 20/12/2026 · l'entrée de menu « Plan standard » devient « Méthodes du cabinet », le titre de la page aussi, et la barre d'onglets compte les six onglets (Plan standard, Modèle de la plaquette, Modèles d'écritures, Règles d'affectation, Cycles de révision, Lettres de mission) ; la phrase sur la comptabilité d'une société dit qu'elle suit son propre plan (methodes-du-cabinet.md l. 17 ; equipe-du-cabinet.md l. 52).
+Nouvel écran · fenêtre « Ajouter une subdivision », ouverte depuis le plan standard du cabinet, vue par Claire D., propriétaire : une subdivision a son compte parent de PILIQI et son intitulé ; le compte de PILIQI se garde entier (production-comptable-du-cabinet.md l. 19 ; comptabilite.md l. 65).
+Ajout · aucun geste de retrait : un compte de PILIQI ne se retire jamais du plan (production-comptable-du-cabinet.md l. 19).
+Données fixes · le compte 6226, le numéro 622610 et l'intitulé sont inventés ; les autres comptes de la liste sont ceux de l'extrait du plan.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Les dossiers que votre cabinet tient suivent ce plan. Il part de la liste datée des comptes de PILIQI, gardée entière, et de vos subdivisions. Pour chaque compte de PILIQI, vous pouvez désigner l'une de vos subdivisions comme compte des propositions : une proposition prend ce compte, sinon celui de PILIQI.
+Un compte de PILIQI ne se retire jamais de ce plan. Une désignation s'ajoute, datée ; elle ne change aucune écriture enregistrée. La comptabilité d'une société tenue dans PILIQI suit son propre plan : la liste de PILIQI et ses subdivisions.
+[CHAMP ]
+Ajouter une subdivision
+Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026
+Compte de PILIQI Intitulé Vos subdivisions Compte des propositions Depuis le Gestes
+401
+Fournisseurs
+401000, 401100
+401000
+01/01/2027
+Désigner un autre compte
+411
+Clients
+411000
+411000
+01/01/2027
+Désigner un autre compte
+512
+Banques
+512000
+512000
+01/01/2027
+Désigner un autre compte
+5118
+Paiements en ligne, à encaisser
+511800
+511800
+01/01/2027
+Désigner un autre compte
+6037
+Variation des stocks de marchandises
+—
+— (compte de PILIQI)
+—
+Désigner un compte
+6226
+Honoraires
+622600
+622600
+01/01/2027
+Désigner un autre compte
+44566
+TVA sur autres biens et services
+445660
+445660
+01/01/2027
+Désigner un autre compte
+Ajouter une subdivision
+Plan standard · Cabinet Exemple
+Compte de PILIQI
+6226 · Honoraires
+401 · Fournisseurs
+411 · Clients
+512 · Banques
+5118 · Paiements en ligne, à encaisser
+6037 · Variation des stocks de marchandises
+44566 · TVA sur autres biens et services
+Numéro de la subdivision
+[CHAMP 622610]
+Le numéro commence par celui du compte de PILIQI : 6226.
+Intitulé
+[CHAMP Honoraires d'avocats]
+La subdivision s'ajoute au plan standard, sous son compte de PILIQI, qui reste entier ; elle ne change aucune écriture enregistrée.
+Annuler Ajouter la subdivision

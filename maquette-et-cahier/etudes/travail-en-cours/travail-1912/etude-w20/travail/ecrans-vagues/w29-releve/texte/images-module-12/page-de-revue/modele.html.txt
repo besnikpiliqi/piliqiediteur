@@ -1,0 +1,89 @@
+Partie 12 à valider
+Partie 12 à valider
+Livre de police et objets d'occasion : rachats, vendeur mineur, numéro d'ordre et étiquette, consultations et présentation du livre, objets achetés pour leur matière, dépôt-vente, globalisation de la marge, ventes sur la marge. %%NB_ECRANS%% écrans dessinés , %%TOTAL%% points à qui répondre Oui ou Non, et 5 questions (Q12.1 et Q12.2 ; C12.1, C12.7 et C12.8 qui vont contre une de vos règles). Aucun écran existant n'est redessiné : il garde son aspect, et seuls les blocs encadrés en pointillés s'y ajoutent ou s'y corrigent.
+0 points répondus sur %%TOTAL%%
+0 oui
+0 non
+0 questions sur 5
+%%BANDE%%
+Oui Non Sans réponse Touchez un carré pour aller à son point.
+%%NAV%%
+Ouverture…
+À gauche, l'image ; à droite, la règle Un point numéroté dit si l'image elle-même vous va : ses textes, leur place, son aspect. La question à côté choisit la règle pour tout PILIQI. Répondez une seule fois : touchez « Non » là où l'image ne va pas, puis, à la fin, « Oui à tout le reste ».
+Quatre marques Ajout une fonction s'ajoute à un écran existant, dans les blocs en pointillés · Correction proposée une erreur de l'écran existant · Nouvel écran · Contradiction une page qui va contre une de vos règles et n'existe que si vous l'acceptez
+Les questions à côté des images Chaque écran qu'une question change la montre avec son choix a, celui qui est dessiné. Votre choix vaut partout où la question apparaît. Si vous choisissez b ou c, l'écran le dit et sera redessiné : ses points n'attendent alors plus de réponse.
+Vos réponses s'enregistrent dans cette page dès que vous touchez un bouton ; je les relis ici. Dans l'annotation en haut des images, les décisions D1 à D15 de l'étude sont, dans le cahier 4, les entrées R104 à R118. Le bon de rachat suit votre décision du 12/12/2026 : il n'imprime jamais le numéro d'une pièce d'identité, qui reste au seul livre de police. Les questions C12.1, C12.7 et C12.8 ont leurs pages dans le groupe « Contradictions » ; sans votre réponse, votre règle reste en place. Les autres écarts de l'étude, entre vos règles et les cahiers 1, 2 et 5 (cabinet hors du livre, aucune pièce complétée après coup, taux du bien neuf, dépôt au nom de l'établissement, onglet « Stock et occasions » du cabinet), se corrigent d'après vos règles, qui priment sur les cahiers. Le dépôt-vente se montre sur Troc Multimédia, la seule société de la maquette qui en a. Quelques ajouts ne se voient qu'à 1 280 px : à 390 px, une colonne ajoutée sort du cadre de son tableau (livre du vendeur autorisé, registre des objets) et l'entrée de menu entourée est derrière le bouton ≡ (F12.7, F12.14). Les images de l'écran actuel, avant les ajouts, sont dans le dossier de la maquette (images-module-12, « Images de départ »). Les numéros de SIREN, de SIRET et d'IMEI sont fictifs et passent leur clé de contrôle ; les montants sont justes au centime. Touchez une image pour la voir en grand.
+Les 5 questions
+Le choix « a » est celui que je recommande ; c'est lui qui est dessiné. Sans réponse, le travail continue avec lui.
+%%QUESTIONS%%
+%%GROUPES%%
+Résumé de vos réponses
+Le même texte que je lis : vous pouvez aussi le copier dans la conversation.
+Oui à tout le reste (points sans réponse de toute la page)
+Copier le résumé
+PILIQI · maquette, partie 12 · images clair à 1 280 et à 390 px. Les images en sombre sont dans le dossier de la maquette.
+Fermer
+%%PLAN%%
+(function () {
+'use strict';
+var PLAN = JSON.parse(document.getElementById('plan').textContent);
+var CLE_LOCALE = 'piliqi-revue-partie-12';
+var etat = { rep: {}, q: {}, rq: {} };
+var db = null;
+var mode = 'attente';
+var enAttente = {};
+var chaines = {};
+var numeroDe = {};
+var ecranDe = {};
+var tousLesPoints = [];
+PLAN.groupes.forEach(function (g) {
+g.ecrans.forEach(function (ec) {
+ec.pts.forEach(function (pid, i) {
+numeroDe[pid] = ec.nums[i];
+ecranDe[pid] = ec.id;
+tousLesPoints.push(pid);
+});
+});
+});
+var boutonsOn = Array.prototype.slice.call(document.querySelectorAll('.on'));
+var boutonsChoix = Array.prototype.slice.call(document.querySelectorAll('.choix__bouton'));
+var cases = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-case]'), function (c) { cases[c.getAttribute('data-case')] = c; });
+var qcases = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-qcase]'), function (c) { qcases[c.getAttribute('data-qcase')] = c; });
+var lignes = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-point]'), function (l) { lignes[l.getAttribute('data-point')] = l; });
+var etatsEcran = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-etat]'), function (s) { etatsEcran[s.getAttribute('data-etat')] = s; });
+var zones = Array.prototype.slice.call(document.querySelectorAll('textarea[data-remarque]'));
+function lireLocal() {
+try {
+var brut = localStorage.getItem(CLE_LOCALE);
+if (!brut) return null;
+var v = JSON.parse(brut);
+return v && typeof v === 'object' ? v : null;
+} catch (err) { return null; }
+}
+function ecrireLocal() {
+try { localStorage.setItem(CLE_LOCALE, JSON.stringify(etat)); } catch (err) { /* stockage indisponible : la page marche sans lui */ }
+}
+function statut(e, texte) {
+var s = document.getElementById('statut');
+s.setAttribute('data-etat', e);
+document.getElementById('statut-texte').textContent = texte;
+s.title = texte;
+}
+var ecranParId = {};
+PLAN.groupes.forEach(function (g) { g.ecrans.forEach(function (ec) { ecranParId[ec.id] = ec; }); });
+function changees(ec) {
+return (ec.q || []).filter(function (q) { return etat.q[q] && etat.q[q] !== 'a'; });
+}
+function aRedessiner(pid) {
+return changees(ecranParId[ecranDe[pid]]).length > 0;
+}
+function plages(nums) {
+nums = nums.slice().sort(function (a, b) { return a - b; });
+var out = [];
+for (var i = 0; i 0);
+var s = etatsEcran[ec.id];
+if (s && ch.length && faits

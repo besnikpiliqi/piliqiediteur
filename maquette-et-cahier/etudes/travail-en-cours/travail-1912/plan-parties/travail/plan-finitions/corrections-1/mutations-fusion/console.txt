@@ -1,0 +1,30 @@
+départ : code de sortie 1, 3 conflit(s) ou défaut(s) de forme
+	CONFLIT	etablissement/tableau-de-bord : etats_preuve_facture_a_suivre_idx sur etats_preuve_facture : fiche de etats_preuve_facture absente chez etablissement/factures
+	CONFLIT	etablissement/tableau-de-bord : preparations_modele_repete_a_revoir_idx sur preparations_modele_repete : fiche de preparations_modele_repete absente chez etablissement/factures
+	CONFLIT	garde_auteur_de_l_etablissement : etablissement/factures l’appelle avec « () RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path = pg_catalog, public, », fixé « () RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path = pg_catalog, public, » par commun/tables-de-la-base
+trouvé	signature du propriétaire différente de celle fixée au registre (retirer_le_contexte)	code de sortie 1	1 nouveau(x)
+		CONFLIT	retirer_le_contexte : signature fixée au registre différente de celle du propriétaire : registre « () RETURNS void LANGUAGE plpgsql VOLATILE SECURITY INVOKER : RESET de chacun des huit régl », commun/tables-de-la-base « (p_tout boolean) RETURNS void LANGUAGE plpgsql VOLATILE SECURITY INVOKER : RESET de chacun » (la partie reprend celle du registre, ou Claude corrige le registre à la main)
+trouvé	registre changé à la main sans la partie propriétaire (forme_compacte)	code de sortie 1	1 nouveau(x)
+		CONFLIT	forme_compacte : signature fixée au registre différente de celle du propriétaire : registre « (p_texte text) RETURNS text LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE : upper(regexp_rep », commun/tables-de-la-base « (texte text) RETURNS text LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE : upper(regexp_repla » (la partie reprend celle du registre, ou Claude corrige le registre à la main)
+trouvé	preneur avec une autre signature qu’un nom fixé (sans_casse_ni_accents chez charges)	code de sortie 1	1 nouveau(x)
+		CONFLIT	sans_casse_ni_accents : societe/charges l’appelle avec « (p_texte text) RETURNS text », fixé « (texte text) RETURNS text LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE : NFD, retrait des d » par commun/tables-de-la-base
+trouvé	deux preneurs, deux signatures, aucune fixée (EnregistrerJeton hors du registre)	code de sortie 1	1 nouveau(x)
+		CONFLIT	EnregistrerJeton : 2 signatures différentes (paramètres différents), sans signature fixée par commun/demandes-repetees : commun/tables-de-la-base, etablissement/factures « (?string $jeton, string $action, string $classe, User $auteur, array $parametres » ; societe/charges « (string $jeton, string $action, string $classe, User $auteur, array $parametres, »
+trouvé	table nouvelle proposée par une partie non propriétaire	code de sortie 1	2 nouveau(x)
+		CONFLIT	societe/charges : tables_inventees_essai : extrait absent de tables-de-la-base.md:33 (« Établissement »)
+		CONFLIT	societe/charges : tables_inventees_essai refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/produits) : gardée « demandée » à sa partie
+trouvé	niveau d’une table changé par son propriétaire (modeles_repetes)	code de sortie 1	1 nouveau(x)
+		CONFLIT	etablissement/factures : modeles_repetes proposée au niveau « Société », au découpage « Établissement »
+trouvé	en-tête du .noms.tsv faux	code de sortie 1	1 nouveau(x)
+		FORME	societe/charges : en-tête du .noms.tsv « # nom | sorte | sig | partie | lot | etat | source » au lieu de « # nom | sorte | signature | partie | lot | etat | source »
+trouvé	nom sans lot dans un .noms.tsv	code de sortie 1	1 nouveau(x)
+		FORME	societe/charges : GenererLesEcritures sans lot : refusé au registre
+trouvé	signature « nom à confirmer »	code de sortie 1	2 nouveau(x)
+		CONFLIT	GenererLesEcritures : 2 signatures différentes (paramètres différents), sans signature fixée par societe/ecritures : etablissement/factures, registre « (document ou événement d'origine, désigné par son établissement, sa sorte et son » ; societe/charges « nom à confirmer »
+		FORME	societe/charges : GenererLesEcritures : signature « nom à confirmer »
+trouvé	deux lots pour un nom (GenererLesEcritures chez un preneur)	code de sortie 1	1 nouveau(x)
+		CONFLIT	GenererLesEcritures : 2 lots : etablissement/factures L37 ; societe/charges L38 ; registre L37
+trouvé	index demandé absent de la fiche du propriétaire (factures)	code de sortie 1	1 nouveau(x)
+		CONFLIT	etablissement/tableau-de-bord : factures_essai_inexistant_idx (etablissement_id,montant_essai) sur factures, demandé à etablissement/factures (tableau-de-bord.md:144) : absent de la fiche
+trouvé	--ecrire avec conflit : rien d’écrit	code de sortie 1	0 fichier(s) changé(s)
+fin (copie remise à l’état du plan) : 12 sur 12 comme attendu

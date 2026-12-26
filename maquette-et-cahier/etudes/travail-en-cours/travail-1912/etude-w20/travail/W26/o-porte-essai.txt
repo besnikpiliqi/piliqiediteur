@@ -1,0 +1,98 @@
+Porte W26a : 0 barres changées (0 onglets) sur 302 attendues ; 184 lignes de bande fausses restantes ; 53 pages nouvelles attendues
+PROBLÈME : images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html : barre du cabinet sans « Juridique », « Conseil et IS »
+PROBLÈME : images-module-03/F3.15-dossier-fiche-echeance-vers-le.html : barre du cabinet sans « Juridique », « Conseil et IS »
+PROBLÈME : images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-assistant-brouillard.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-double-authentification.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-exercice-clos.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-lien-insuffisant.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-remise-du-fec.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-sans-signataire.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-tenue-dans-piliqi.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/N14.2-etat-du-stock-cabinet.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/N14.4-tva-sur-la-marge-cabinet.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/N14.5-guichet-unique-oss-cabinet.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-avant-votre-lien.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-cabinet-non-verifie.html : barre du cabinet sans « Juridique », « Conseil et IS »
+PROBLÈME : images-module-14/R14.1-export.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-cloture-de-caisse.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-encaissements.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-facture-d-achat.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-facture.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-paiement-du-rachat.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-piece-en-question.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-poser-une-question-apres.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-poser-une-question-cloture.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-poser-une-question-plusieurs.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-poser-une-question-texte-manquant.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-poser-une-question.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-rachat.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-ticket.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-fenetre-ventes-au-comptoir.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-huit-cases-fermees.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-journal-achats.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-journal-clotures.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-14/R14.1-journal-encaissements.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-journal-ventes.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-mois-par-mois-exercice.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-mois-par-mois.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-mois-sans-piece.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-piece-et-questions.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-role-assistante.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-14/R14.1-societe-suspendue.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-suivi-des-pieces.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.1-ticket-ouvert.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-14/R14.1-zip-du-mois.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-apercu-piece-charge.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-charges-assistante.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-14/R14.2-charges-collaboratrice.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-charges-sans-signataire.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-ajouter-une-charge-apres.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-ajouter-une-charge-assistante-apres.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-ajouter-une-charge-assistante.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-ajouter-une-charge-sans-signataire-apres.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-ajouter-une-charge-sans-signataire.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-ajouter-une-charge.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-charges-d-une-case.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-corriger-une-charge-apres.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-corriger-une-charge.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-supprimer-une-charge-apres.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-fenetre-supprimer-une-charge.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-renvoyer-une-charge.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-14/R14.2-role-sans-acces.html : barre du cabinet sans « Paie et DSN », « Conseil et IS »
+PROBLÈME : images-module-14/R14.3-stock-et-occasions-retire.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-15/R15.1-echanges-consultation.html : barre du cabinet sans « Paie et DSN », « Juridique », « Conseil et IS »
+PROBLÈME : images-module-15/R15.1-echanges-gestionnaire-de-paie.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-15/R15.1-echanges-membre-retire.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-15/R15.1-echanges-proprietaire-en-lecture.html : barre du cabinet sans « Juridique », « Conseil et IS »
+PROBLÈME : images-module-15/R15.1-echanges-sans-paie.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-16/F16.16-comptabilite-assistant.html : barre du cabinet sans « Juridique »
+PROBLÈME : images-module-16/F16.16-comptabilite-sans-signataire.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-16/F16.16-comptabilite-tenue-dans-piliqi.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-16/F16.17-banque-etat-de-rapprochement.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-16/F16.17-controles-ecart-du-rapprochement.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html : barre du cabinet sans « Paie et DSN », « Juridique »
+PROBLÈME : images-module-16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html : barre du cabinet sans « Paie et DSN », « Juridique »
+… 1379 problèmes de plus ; par sorte :
+     302  barre pas encore changée
+     238  barre du cabinet sans « Paie et DSN », « Juridique »
+     175  la bande dit encore un onglet caché ou retiré : Changé · Barre des ong
+      73  la page visée 18:R18.1-onglets-role-sans-acces-paie-0427-paul-r n’exis
+      73  la page visée 18:R18.1-onglets-role-sans-acces-juridique-0427-paul-r n
+      53  page nouvelle absente
+      46  la page visée 18:R18.1-onglets-role-sans-acces-paie-0427-ines-b n’exis
+      46  la page visée 18:R18.1-onglets-role-sans-acces-juridique-0427-ines-b n
+      39  bande pas encore corrigée
+      37  la page visée 18:R18.1-onglets-role-sans-acces-paie-0633-ines-b n’exis
+      37  la page visée 18:R18.1-onglets-role-sans-acces-juridique-0633-ines-b n
+      31  la page visée 18:R18.1-onglets-role-sans-acces-paie-0655-ines-b n’exis
+      31  la page visée 18:R18.1-onglets-role-sans-acces-juridique-0655-ines-b n
+      30  barre du cabinet sans « Juridique »
+      24  la page visée 18:R18.1-onglets-role-sans-acces-juridique-0427-sarah-v 
+1459 problèmes, 0 avertissement

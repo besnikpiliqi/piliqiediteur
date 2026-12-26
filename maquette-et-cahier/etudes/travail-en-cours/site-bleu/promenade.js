@@ -1,0 +1,7 @@
+// node promenade.js : ouvre chaque page de vitrine/, suit chaque lien interne par un vrai clic d'adresse, relève les erreurs du navigateur
+const {chromium}=require('playwright'),http=require('http'),fs=require('fs'),path=require('path');
+const T={'.html':'text/html','.webp':'image/webp','.svg':'image/svg+xml','.woff2':'font/woff2'};
+const s=http.createServer((q,r)=>{const f=path.join(__dirname,'vitrine',decodeURIComponent(q.url.split(/[?#]/)[0])||'index.html'); fs.readFile(f.endsWith('/')?f+'index.html':f,(e,d)=>{if(e){r.writeHead(404);return r.end()} r.writeHead(200,{'content-type':T[path.extname(f)]||'text/html'}); r.end(d)})}).listen(8765,async()=>{
+const b=await chromium.launch(),q=await b.newPage(); let mal=[]; q.on('response',r=>{if(r.status()>=400)mal.push(r.url())}); q.on('pageerror',e=>mal.push(e.message)); q.on('request',r=>{if(!r.url().startsWith('http://localhost:8765')&&!r.url().startsWith('data:'))mal.push('dehors '+r.url())});
+const vus=new Set(),file=['index.html']; while(file.length){const p=file.shift(); if(vus.has(p)) continue; vus.add(p); await q.goto('http://localhost:8765/'+p); await q.evaluate(()=>{document.querySelectorAll('img').forEach(i=>i.loading='eager')}); await q.waitForLoadState('networkidle'); for(const h of await q.$$eval('a[href]',a=>a.map(x=>x.href))) if(h.startsWith('http://localhost:8765/')&&!/\/[AC]\d/.test(h)) file.push(h.slice(22).split('#')[0]||'index.html')}
+console.log(vus.size,'pages ouvertes,',mal.length,'erreurs',mal.slice(0,5)); await b.close(); s.close()});

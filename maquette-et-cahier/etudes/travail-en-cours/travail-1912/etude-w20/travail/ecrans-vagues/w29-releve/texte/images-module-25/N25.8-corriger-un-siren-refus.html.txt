@@ -1,0 +1,68 @@
+Corriger un SIREN : refus
+Annotation de maquette · ne se code pas
+Nouvel écran · Procédure « Corriger un SIREN » de l'éditeur, cas refusé par un contrôle.
+Ajout · procédure « Corriger un SIREN » : sa règle en une phrase, la société visée par son uuid, ses champs propres, la justification (20 caractères au moins), la pièce chiffrée, « Ce qui va changer » et « Ce que verra la société » avant de valider (administration-de-l-editeur.md l. 59).
+Ajout · geste à deux : « Préparer » ne change rien ; un autre opérateur approuve depuis sa propre session dans les 24 heures (administration-de-l-editeur.md l. 30 ; administration-de-l-editeur.md l. 31).
+Ajout · refus : « Aucun examen n'a conclu à une erreur pour ce SIREN : examinez-le d'abord. », en alerte claire, en français, sans nommer aucune commande ni option (ecrans.md l. 24).
+F25.2 · le texte du code nommait une commande de l'éditeur ou employait l'ancien mot pour « établissement » ; l'écran dit le texte réécrit ci-dessus.
+D9 · chaque procédure passe par son action et ses contrôles ; aucune commande n'est nommée (administration-de-l-editeur.md l. 59).
+D9 · cette procédure touche deux sociétés : la société visée lit son seul résultat, jamais le nom ni le numéro de l'autre (administration-de-l-editeur.md l. 60).
+Données fixes · société et établissement de la maquette ; justification, pièce et dates inventées.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Corriger un SIREN
+Procédure de l'éditeur · à deux opérateurs
+La règle. Une erreur de SIREN d'une société validée se corrige par régularisation : chaque établissement reçoit son nouveau SIRET, aucun document émis ne change.
+Société visée
+Société SAS Mobile Express
+SIREN 005 569 900
+Identifiant 3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459
+Aucun examen n'a conclu à une erreur pour ce SIREN : examinez-le d'abord.
+Ce que vous saisissez
+Nouveau SIRET de chaque établissement
+MTR : 004 118 220 00013 · VIN : 004 118 220 00021 · PAR : 004 118 220 00039…
+N° de TVA
+Le nouveau n° de TVA de la société
+Justification
+Courrier recommandé revenu « non distribué » (avis du 02/12/2027) ; dossier de l'éditeur 2027-114.
+Vingt caractères au moins ; elle reste au journal de l'éditeur, jamais à la société.
+Pièce avis-de-retour-2027-114.pdf · PDF, 1,2 Mo · chiffrée, jamais téléchargée
+Ce qui va changer
+Avant
+SIREN 005 569 900.
+Après
+SIREN corrigé ; avoir de régularisation et facture rectificative émis par la société si la situation l'exige.
+Ce que verra la société
+Journal d'audit « Votre SIREN a été corrigé par l'éditeur. »
+Bandeau ou « À faire » Bandeau d'information
+E-mail E-mail au propriétaire (EM25.10) ; rien de l'autre inscription
+Autres refus de cette procédure
+Le serveur refuse, en alerte claire, sans nommer aucune commande.
+Chaque établissement ouvert ou fermé temporairement reçoit un nouveau SIRET, et un seul : il en manque ou il y en a de trop.
+Le nouveau SIRET de l'établissement Cayenne · Centre est dans un autre territoire que le sien : un autre territoire passe par un nouvel établissement.
+Les établissements de la société ont changé pendant la procédure : rien n'est corrigé, préparez-la de nouveau.
+Le n° de TVA de la société ([n° de TVA]) n'est pas celui que formait son SIREN : donnez le nouveau, ou confirmez qu'il reste celui de l'assujetti unique dont elle est membre. Rien n'est corrigé.
+Donnez le nouveau n° de TVA, ou confirmez que l'ancien reste celui de l'assujetti unique : pas les deux.
+L'établissement Lyon · Les Halles ne peut pas numéroter sous ce SIREN : une autre inscription de ce SIREN a déjà émis des documents sous son code. Rien n'est corrigé.
+Des factures ont été émises depuis l'examen du SIREN : examinez-le de nouveau. Rien n'est corrigé.
+Ce geste se prépare ici ; un autre opérateur l'approuve depuis sa propre session, dans les 24 heures, sinon il échoit.
+Préparer Annuler

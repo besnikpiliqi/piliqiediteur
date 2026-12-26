@@ -1,0 +1,92 @@
+{
+ "partie": "site-public/cookies-et-traceurs",
+ "ecrans": [
+  {
+   "code": "N12",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N12-cookies-et-traceurs.html",
+     "titre": "Cookies et traceurs",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Cookies et traceurs",
+     "Les témoins de PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Ce que Stripe en fait et vos droits : la politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N12-cookies-et-traceurs.html"
+    }
+   ]
+  }
+ ]
+}

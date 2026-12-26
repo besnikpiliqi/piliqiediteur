@@ -1,0 +1,69 @@
+Juridique · 0633 · Claire D. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Juridique · 0633 · Claire D. · mission non prévue : l'onglet « Juridique » du dossier 0633 Lebrun Mobile, ouvert par Claire D., propriétaire du cabinet, signataire : la lettre de mission ne prévoit pas le juridique, rien du client ne se lit (missions-du-cabinet.md l. 15).
+Ajout · « La lettre de mission de ce dossier ne prévoit pas le juridique. » : l'onglet reste pour le dire, sans rien lire du client (missions-du-cabinet.md l. 15).
+Ajout · la lettre de mission de 0633 ne prévoit pas le juridique, selon QW26a-1 (décision de Claude, option recommandée) : les pages qui le supposaient sont corrigées (portefeuille juridique R18.4, « À faire » du cabinet) (missions-du-cabinet.md l. 15).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d'audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Lié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+La lettre de mission de ce dossier ne prévoit pas le juridique.
+L'onglet reste pour le dire : rien du client ne se lit ici. Une nouvelle version de la lettre de mission, signée des deux côtés, l'ouvre.
+Votre rôle dans ce dossier : Signataire signe pour le cabinet ; lit la paie et le juridique du dossier
+Ce que le cabinet ne lit pas
+Rien du client ne se lit tant que ce qui manque ne l'est pas : ni montant, ni pièce, ni ligne d'un salarié.

@@ -1,0 +1,50 @@
+Ouverture : réquisition cachée à la société
+Annotation de maquette · ne se code pas
+Nouvel écran · Ouverture pour réquisition : l'export limité, ses empreintes, « Cachée à la société jusqu'au 03/12/2028 ».
+Ajout · « Cachée à la société jusqu'au JJ/MM/AAAA » seulement sur l'interdiction expresse et écrite de l'autorité, déposée en pièce ; à la fin, le propriétaire est prévenu et lit l'ouverture (administration-de-l-editeur.md l. 43).
+Q25.4, recommandation appliquée (a) · une réquisition ne se cache que sur interdiction expresse, jusqu'à sa date ou un an, puis l'éditeur redemande (administration-de-l-editeur.md l. 43).
+Données fixes · autorité, références et empreintes inventées.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures 2
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Réquisition
+Procédure de l'éditeur
+Cachée à la société
+Réquisition · SAS Garage Delmas
+Origine Réquisition d'une autorité
+Pièce requisition-2027-031.pdf
+Interdiction d'informer Écrite par l'autorité, déposée en pièce
+Cachée jusqu'au 03/12/2028 (un an à défaut de date)
+Administrateur prévenu Un mois avant la fin
+Export remis à l'autorité
+Un export limité à ce que l'autorité désigne, jamais une navigation ; PDF et CSV, avec leur empreinte.
+Fichier
+Champs choisis
+Période
+Empreinte
+export-2027-031.pdf
+Factures émises : numéro, date, total
+01/2026 à 11/2027
+9f2c…d41a
+export-2027-031.csv
+Mêmes champs
+01/2026 à 11/2027
+b07e…3c9f

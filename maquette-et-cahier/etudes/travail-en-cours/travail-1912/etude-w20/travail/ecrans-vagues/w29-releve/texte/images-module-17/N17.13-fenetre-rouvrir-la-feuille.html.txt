@@ -1,0 +1,125 @@
+Rouvrir la feuille · vide · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Rouvrir la feuille · vide : Fenêtre « Rouvrir la feuille Trésorerie » ouverte par « Rouvrir » : le motif, exigé, est vide. (methodes-du-cabinet.md l. 52 et l. 53).
+Ajout · le motif écrit, exigé, et le texte « Les visas restent à l'historique sans plus compter ; la révision perd son visa de niveau 3. » ; le chef de mission ou le signataire rouvre une feuille visée, aux mêmes effets que « À revoir » (methodes-du-cabinet.md l. 53).
+Ajout · rien ne se rouvre après la signature de l'attestation de l'exercice : « L'attestation est signée : la révision de 2027 ne se rouvre plus. » ; « Rouvrir la feuille » porte son jeton et s'inscrit à l'historique du dossier (methodes-du-cabinet.md l. 53).
+Données fixes · le motif et les dates sont inventés.
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Contrôles › Révision 2027 › Trésorerie
+Feuille maîtresse · Trésorerie
+Version du 03/12/2027, visée par Inès B. (niveau 1) et Paul R. (niveau 2).
+Cycle Trésorerie · comptes 5
+Exercice 2027 (en cours)
+Seuil de signification 4 500,00 € · fixé le 28/11/2027 par Paul R.
+Réglage suivi Réglage de PILIQI du 20/12/2026
+État Visée niveau 2
+Lignes du cycle
+Un compte des classes 1 à 5 est « À justifier » quand son solde dépasse le seuil de signification de 4 500,00 € ; la justification, des pièces jointes et des renvois la rendent « Justifiée ».
+Compte Intitulé Solde 2027 Solde 2026 Variation % État Justification
+512000
+Banque Exemple · compte courant
+142 318,40 €
+96 870,15 €
++45 448,25 €
++46,9 %
+Justifiée
+Solde conforme au relevé de novembre ; rapprochement arrêté au 30/11/2027, écart nul.
+511200
+Chèques à encaisser
+6 450,00 €
+3 120,00 €
++3 330,00 €
++106,7 %
+Justifiée
+Chèques remis en banque en novembre, crédités début décembre.
+512200
+Banque Exemple · épargne
+12 400,00 €
+12 400,00 €
+0,00 €
+0,0 %
+Justifiée
+Virement vers l'épargne confirmé par le client le 02/12/2027.
+530000
+Caisse
+2 120,00 €
+1 980,00 €
++140,00 €
++7,1 %
+Sous le seuil
+—
+Contrôles du cycle
+Écart du rapprochement bancaire 0,00 € au 30/11/2027 · calculé le 03/12/2027 à 09:12 Conforme
+Opérations bancaires à affecter 9 opérations du relevé de novembre pas encore comptabilisées · calculé le 03/12/2027 à 09:12
+Explication : Opérations de novembre en attente des factures des fournisseurs ; elles s'affectent avant la clôture. Expliquée
+Solde de caisse créditeur Aucune caisse créditrice · calculé le 03/12/2027 à 09:12 Conforme
+Diligences du programme
+Rapprocher chaque compte bancaire avec le dernier relevé Faite par Inès B. le 02/12/2027. Faite
+Obtenir les confirmations de solde des banques Faite par Inès B. le 03/12/2027. Faite
+Contrôler la caisse au 31/12 Sans objet : caisse sous le seuil de signification. Sans objet
+Points en suspens
+Virement de 12 400,00 € du compte épargne à confirmer Question close le 02/12/2027, après la réponse du client. Clos Voir la question
+Conclusion
+Les comptes de trésorerie sont rapprochés au 30/11/2027 ; les soldes supérieurs au seuil de signification sont justifiés et le point en suspens est clos.
+Visas et versions
+Niveau 1 · collaborateur comptable Inès B., 03/12/2027
+Niveau 2 · chef de mission Paul R., 03/12/2027
+Version du 03/12/2027 Garde chaque ligne, les contrôles, les diligences, la conclusion, le seuil et le réglage suivi. Voir cette version
+Rouvrir
+Rouvrir la feuille Trésorerie
+Exercice 2027
+Les visas restent à l'historique sans plus compter ; la révision perd son visa de niveau 3.
+Motif (exigé)
+Texte gardé avec le visa rouvert, 2 000 caractères au plus · 0 / 2 000
+Annuler Rouvrir la feuille

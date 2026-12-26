@@ -1,0 +1,100 @@
+
+PILIQI · Cabinets d’expertise comptable
+Aller au contenu
+Cabinets d’expertise comptableSe connecter
+PPILIQICe que fait PILIQIPour votre activitéFacture électroniqueCaisse sécuriséeAbonnements
+Inscrire ma sociétéEssayer la démonstrationMenuCe que fait PILIQIPour votre activitéFacture électroniqueCaisse sécuriséeAbonnementsCabinets d’expertise comptableSe connecter
+Inscrire ma société
+Cabinets d’expertise comptable
+Travaillez avec vos clients sans entrer dans leurs établissements.
+Votre cabinet, vérifié au tableau de l’Ordre avant tout lien avec un client, a son espace : vos dossiers, liés à PILIQI ou non, leur production, votre équipe, vos invitations ; la double authentification y est obligatoire pour tous.
+Essayer la démonstrationInscrire ma société
+Texte à jour au 03/12/2027.
+Votre comptableL’accueil de l’espace du cabinet : priorités, échéances, activité récente.
+Vos clients
+Les pièces de vos clients liés
+Inviter un client
+Invitez un client par son SIREN : vous choisissez les établissements qu’il gérera dans PILIQI et leurs activités ; il n’a plus qu’à choisir son mot de passe.
+Lire, questionner
+Vous lisez les pièces de vos clients liés selon les cases qu’ils cochent, sans jamais entrer dans leurs établissements ; chaque pièce est « À traiter », « Question » ou « Traitée », et votre question arrive au client dans PILIQI.
+La lettre de mission
+Avec un client sur PILIQI, la lettre de mission se signe dans PILIQI : votre signataire d’abord, puis le propriétaire de la société cliente, chacun avec la double authentification ; la lettre signée se range dans l’espace de votre client.
+Votre production
+Le dossier, de l’écriture au livrable
+Production et CA3
+Votre production se fait dans le dossier (écritures, rapprochements, révision, livrables, FEC), que votre client lit en lecture seule ; sa CA3 se télétransmet après son accord, au titre du mandat de votre signataire.
+Chaque dossier a ses échéances fiscales et juridiques, datées par le calendrier fiscal ; celles d’un client lié se remettent à sa société, qui les lit dans « Impôts et taxes ».
+Les rôles d’un cabinet
+Les rôles d’un vrai cabinet, dossier par dossier : signataire, chef de mission, collaborateur, assistant, consultation, paie, juridique ; le signataire, dont la qualité est vérifiée, signe seul pour le cabinet la lettre de mission et les attestations.
+Dans chaque dossier
+Dans chaque dossier aussi : la vigilance anti-blanchiment, que votre client ne voit jamais, la paie et la DSN, et le juridique (actes, formalités, approbation des comptes).
+Les variables de paie du mois se demandent et se reçoivent dans un échange marqué « Paie », que seuls lisent, au cabinet, le gestionnaire de paie et le signataire du dossier, et qui ne porte jamais un motif médical.
+Vos honoraires
+Vos honoraires se facturent dans votre propre établissement, avec le moteur de vente de PILIQI ; la fiche du client naît de la lettre de mission.
+Votre comptableSynthèse d’un dossier : chiffres, avancement, équipe, contrôles.
+Franchement
+Ce que PILIQI ne fait pas pour vous
+PILIQI ne calcule aucun bulletin de paie et ne dépose ni la liasse ni les comptes au greffe : vous les déposez par votre voie, puis notez le dépôt, qui se remet à votre client ; l’estimation de l’impôt sur les sociétés reste votre travail.
+Votre comptablePaie et DSN d’un dossier : aucune paie ce mois, la DSN reste due.
+Ce que votre client voit, ce qu’il décide
+Il garde la main
+Votre expert-comptable lit les pièces que vous lui ouvrez, case par case, sans jamais entrer dans vos établissements ; vous pouvez mettre fin au lien quand vous voulez.
+Ce que votre client voit et décide
+ Essayer la démonstrationInscrire ma société
+Essayez PILIQI sans inscription.
+ Essayer la démonstrationInscrire ma société
+PPILIQI
+Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway.
+Ce site ne charge rien d'un autre site et ne mesure pas votre visite ; il n'a pas de bandeau de cookies, car il ne pose que des témoins exemptés de consentement, listés dans « Cookies et traceurs ».
+Fondé sur les lois en vigueur, suivies à leur date.
+Pages du site
+Sécurité et données
+Avec votre comptable
+Commencer
+Aide et contact
+Démonstration
+État du service
+Pages légales
+Mentions légales
+Politique de confidentialité
+Conditions générales
+Cookies et traceurs
+Texte à jour au 03/12/2027.
+Annotation de maquette · ne se code pas
+Idée 91 · Contenu · cabinets.md · comptes-et-equipe.md
+Idée 92 · Contenu · cabinets.md
+Idée 93 · Contenu · cabinets.md
+Idée 94 · Contenu · cabinets.md · charges-et-tva.md
+Idée 95 · Contenu · cabinets.md
+Idée 96 · Contenu · cabinets.md
+Idée 97 · Contenu · cabinets.md
+Idée 32 · Contenu · cabinets.md
+Idée 90 · Forme · le lien « Cabinets d’expertise comptable » est une entrée à part, en haut de chaque page ; la page suit la journée du cabinet (son espace, les pièces de ses clients, sa production) puis « Ce que votre client voit, ce qu’il décide » ; images 110 et 170
+Dessin · La phrase de l’idée 91 sert d’introduction et d’illustration de « Votre espace » : l’idée n’a pas de titre propre.
+Dessin · Les captures numérotées de la maquette unique (modeles/ecrans/) portent encore l’ancien mot de vocabulaire et d’anciens bandeaux : elles ne sont pas utilisées. Chaque écran est montré par la capture de son image de module (fichiers .webp existants, clair, sombre et 390 px), rognée à l’affichage de sa bande d’annotation ; aucun fichier n’est refait ni retouché, et la capture s’ouvre en entier d’un clic.
+Écran · 110 « Bonjour Claire » (idée 90) : ../images-module-13/R13.1-accueil-proprietaire · accueil du cabinet du module 13, sans le bandeau « Écran proposé » de la capture du modèle 110
+Écran · 170 « Troc Multimédia · Synthèse » (idée 90) : ../images-module-16/R16.1-synthese-tenue-dans-piliqi · synthèse du dossier du module 16
+Idée 157 · Forme · pied commun : « Fondé sur les lois en vigueur, suivies à leur date. »
+Idée 189 · Forme · dans « Le dossier, de l’écriture au livrable », l’idée 186 après l’idée 94 et l’idée 187 après l’idée 96 ; une section nouvelle, « Ce que PILIQI ne fait pas pour vous », avant « Il garde la main », avec l’idée 188 et l’écran « Paie et DSN » ; dans « Il garde la main », après l’idée 32, le lien « Ce que votre client voit et décide » vers SP13-avec-votre-comptable.html ; la page passe de cinq à six sections · affichage seul
+Idée 186 · Contenu · production-comptable-du-cabinet.md l. 30, 32 · après l’idée 94
+Idée 187 · Contenu · missions-du-cabinet.md l. 23 ; echanges-cabinet-client.md l. 21 · après l’idée 96
+Idée 188 · Contenu · missions-du-cabinet.md l. 19, 43 ; production-comptable-du-cabinet.md l. 38 · section « Ce que PILIQI ne fait pas pour vous »
+Écran · Paie et DSN · aucune paie ce mois (module 18, R18.2) (idée 189) : ../images-module-18/R18.2-paie-et-dsn-aucune-paie
+Idée 206 · Question, option a, appliquée sans réponse · la page « Avec votre comptable » existe (SP13-avec-votre-comptable.html), reliée depuis l’accueil, « Ce que fait PILIQI », la page des cabinets et le pied de chaque page · affichage seul
+Idée 190 · Forme · pied commun de la page : le lien « Avec votre comptable » à côté de « Sécurité et données » (idée 206, option a) ; le menu du haut garde ses cinq entrées et le lien des cabinets (idée 1) · affichage seul
+Idée 214 · Forme · trois couleurs pour les trois espaces (indigo pour l’établissement, émeraude pour la société, bleu ciel pour le comptable) : pastilles, ronds du fil, halo des cartes ; le vert de PILIQI pour les boutons et les liens, le reste en gris · affichage seul
+Idée 215 · Question, option a, appliquée sans réponse · Inter seule, servie par PILIQI depuis polices/ (un fichier de 47 Ko), la même que dans le logiciel · règle relue : ecrans.md l. 55
+Idée 216 · Forme · titres grands et serrés, texte de 16 px, tailles qui suivent la largeur de l’écran, typographie française (espaces insécables) · affichage seul
+Idée 217 · Forme · grille de 1 280 px au plus, marges de 16 à 32 px, sections alternées fond blanc et gris très pâle, passages à 1 220, 1 024, 760 et 640 px, aucun défilement de côté · affichage seul
+Idée 218 · Forme · en-tête fixe : ligne fine (« Cabinets d’expertise comptable », « Se connecter »), logo, cinq entrées, deux boutons ; sous 1 220 px, un bouton « Menu » sans script · affichage seul
+Idée 229 · Forme · pied sur fond gris pâle en trois colonnes : logo, hébergement et loi ; pages du site ; pages légales ; dessous, la date du texte · affichage seul
+Idée 235 · Contenu · la ligne « Ce site ne charge rien d’un autre site… » dans le pied, sous la ligne de l’hébergement, avec le lien « Cookies et traceurs » · règles relues : ecrans.md l. 55 ; ecrans.md l. 44
+Idée 230 · Forme · mouvement rare, en CSS seul, coupé si l’appareil demande moins d’animations · affichage seul
+Idée 231 · Forme · le site suit le thème de l’appareil, sans bouton et sans rien garder dans le navigateur · règles relues : ecrans.md l. 64 ; ecrans.md l. 44
+Idée 232 · Forme · budget de vitesse : HTML et CSS sous 100 Ko compressés, aucun cadriciel, aucune requête vers un autre site, Inter seule, images en WebP de 150 Ko au plus, chargées tard sous le premier écran ; mesuré par verification-aspect.json · règle relue : developpement.md l. 35
+Idée 233 · Forme · niveau AA : lien « Aller au contenu », contour de focus de 3 px, cibles de 44 px, texte de remplacement de chaque capture, un seul titre principal ; contraste mesuré dans les deux modes · règles relues : ecrans.md l. 63 ; ecrans.md l. 65
+Plan U · erreur du contrôle « dates » (J09) de etude-u/site-public-erreurs.md, corrigée selon donnees-fixes-des-images.md (jour des images : 03/12/2027) : le pied de page dit « Texte à jour au 03/12/2027 » au lieu de « Texte à jour au 14/12/2026 » (ou « 15/12/2026 »), comme « État au 03/12/2027 » de la page de l’état du service ; affichage seul
+Idée 221 · Forme · captures recadrées sans bande d’annotation et sans marque « Ajout », en WebP clair et sombre avec srcset, largeur et hauteur écrites ; seule l’image du haut se charge tout de suite ; recadrages : recadrages.json · affichage seul
+Idée 234 · Question, option a, appliquée sans réponse · les images viennent de la démonstration publique à la mise en production ; ici, ce sont les captures de la maquette, recadrées · règle relue : demonstration.md l. 21
+Idée 223 · Forme · chaque image et chaque carte porte la pastille de son espace (« Établissement », « Société », « Votre comptable »), avec le point de sa couleur · affichage seul
+Idée 306 · Contenu · carte « La lettre de mission », section « Les pièces de vos clients liés » · règle relue : equipe-du-cabinet.md l. 63

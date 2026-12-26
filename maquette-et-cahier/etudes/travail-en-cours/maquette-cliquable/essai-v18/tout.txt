@@ -1,0 +1,327 @@
+contour dashed span.fi-in.p01-aj-select	1b	0	E1.1-journal-d-audit-periode-et-export
+contour dashed span.fi-in.p01-aj-select	1b	1	E1.1-journal-d-audit-menu-d-export
+contour dashed span.fi-in.p01-aj-select	1b	2	E1.1-journal-d-audit-export-en-preparation
+contour dashed span	1c	33	images-module-17-F17.22-F15.7-098-administrateur
+contour dashed span	1c	35	images-module-18-F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	1c	35	images-module-18-F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	1c	35	images-module-18-F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	1c	35	images-module-18-F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	1c	35	images-module-18-F18.9-F17.22-F15.7-098-administrateur
+étiquette « Retiré » th.rf-tri.ajout-col	2c	0	PR1-postes-reconnus-administrateur
+étiquette « Retiré » span.ajout.fi-badge.gray	2c	0	PR1-postes-reconnus-administrateur
+étiquette « Retiré » th.rf-tri.ajout-col	2c	1	PR1-postes-reconnus-bulle
+étiquette « Retiré » span.ajout.fi-badge.gray	2c	1	PR1-postes-reconnus-bulle
+étiquette « Retiré » th.rf-tri.ajout-col	2c	2	PR1-postes-reconnus-proprietaire
+étiquette « Retiré » span.ajout.fi-badge.gray	2c	2	PR1-postes-reconnus-proprietaire
+étiquette « Retiré » th.rf-tri.ajout-col	2c	3	PR1-postes-reconnus-responsable
+étiquette « Retiré » span.ajout.fi-badge.gray	2c	3	PR1-postes-reconnus-responsable
+contour dashed div.fi-ta.corrige	2c	5	PR2-postes-reconnus-telephone-v2
+étiquette « Retiré » th.rf-tri	2c	5	PR2-postes-reconnus-telephone-v2
+étiquette « Retiré » th.rf-tri	2c	6	PR3-reconnaitre
+étiquette « Retiré » span.fi-badge.gray	2c	6	PR3-reconnaitre
+étiquette « Retiré » th.rf-tri	2c	7	PR3-reconnaitre-bulle
+étiquette « Retiré » span.fi-badge.gray	2c	7	PR3-reconnaitre-bulle
+étiquette « Retiré » th.rf-tri	2c	8	PR3-reconnaitre-refus-deja-pris
+étiquette « Retiré » span.fi-badge.gray	2c	8	PR3-reconnaitre-refus-deja-pris
+étiquette « Retiré » th.rf-tri	2c	9	PR3-reconnaitre-refus-long
+étiquette « Retiré » span.fi-badge.gray	2c	9	PR3-reconnaitre-refus-long
+étiquette « Retiré » th.rf-tri	2c	10	PR3-reconnaitre-refus-vide
+étiquette « Retiré » span.fi-badge.gray	2c	10	PR3-reconnaitre-refus-vide
+étiquette « Retiré » th.rf-tri	2c	11	PR4-retirer
+étiquette « Retiré » span.fi-badge.gray	2c	11	PR4-retirer
+étiquette « Retiré » th.rf-tri	2c	12	PR4-retirer-ce-navigateur
+étiquette « Retiré » span.fi-badge.gray	2c	12	PR4-retirer-ce-navigateur
+étiquette « Retiré » th.rf-tri	2c	13	PR4-retirer-deja-retire
+étiquette « Retiré » span.fi-badge.gray	2c	13	PR4-retirer-deja-retire
+étiquette « Retiré » span.fi-badge.gray	2c	13	PR4-retirer-deja-retire
+étiquette « Retiré » th.rf-tri	2c	14	PR5-lecture-seule-cede
+étiquette « Retiré » span.fi-badge.gray	2c	14	PR5-lecture-seule-cede
+étiquette « Retiré » th.rf-tri	2c	15	PR5-lecture-seule-suspendu
+étiquette « Retiré » span.fi-badge.gray	2c	15	PR5-lecture-seule-suspendu
+étiquette « Retiré » th.rf-tri	2c	16	PR6-postes-reconnus-etablissement-cabinet
+étiquette « Retiré » th.rf-tri	2c	41	N2c-reconnaitre-ce-navigateur-etablissement-cabinet
+étiquette « Retiré » th.rf-tri	2c	42	N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres
+étiquette « Retiré » th.rf-tri	2c	43	N2c-retirer-poste-etablissement-cabinet-fenetre
+étiquette « Retiré » th.rf-tri	2c	44	N2c-retirer-poste-etablissement-cabinet-fenetre-apres
+étiquette « Retiré » span.fi-badge.gray	2c	44	N2c-retirer-poste-etablissement-cabinet-fenetre-apres
+étiquette « Nouveau » span	05	5	N5.2-inventaire-saisie
+étiquette « Nouveau » span	05	6	N5.2-inventaire-validation
+étiquette « Nouveau » span	05	7	N5.2-apres-premiere-vente
+étiquette « Retiré » span.fi-badge.gray	09	85	E9.10-comptes-autorisations-facture-electronique
+étiquette « Retiré » span.cab13-etat	13	51	E13.2-ajouter-une-personne
+étiquette « Retiré » span.cab13-etat	13	52	N13.2-reintegration-personne-retiree-expert-comptable
+étiquette « Retiré » span.cab13-etat	13	54	N13.2-reactivation-personne-expert-comptable-declare-c
+étiquette « Retiré » span.cab13-etat	13	55	N13.2-reactivation-personne-expert-comptable-declare-c-apres
+étiquette « Retiré » span.cab13-etat	13	56	N13.2-suspension-personne-expert-comptable-declare-con
+étiquette « Retiré » span.cab13-etat	13	57	N13.2-suspension-personne-expert-comptable-declare-con-apres
+étiquette « Retiré » span.cab13-etat	13	58	N13.2-fenetre-corriger-adresse-personne-invitee-expert
+étiquette « Retiré » span.cab13-etat	13	59	N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres
+étiquette « Retiré » span.cab13-etat	13	60	N13.2-nouveau-lien-envoye-personne-expert-comptable-de
+étiquette « Retiré » span.cab13-etat	13	61	N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres
+étiquette « Retiré » span.cab13-etat	13	62	N13.2-retrait-personne-expert-comptable-declare-confir
+étiquette « Retiré » span.cab13-etat	13	63	N13.2-retrait-personne-expert-comptable-declare-confir-apres
+étiquette « Retiré » span.cab13-etat	13	63	N13.2-retrait-personne-expert-comptable-declare-confir-apres
+étiquette « Retiré » span.cab13-etat	13	66	E13.2-cabinet-comptable-expert-comptable-declare
+étiquette « Retiré » span.cab13-etat	13	71	E13.2-inviter-votre-expert-comptable
+contour dashed span	16	71	E16.1-comptabilite-apres-retrait-de-la-declaration
+contour dashed span	16	71	E16.1-comptabilite-apres-retrait-de-la-declaration
+contour dashed span	16	71	E16.1-comptabilite-apres-retrait-de-la-declaration
+étiquette « Nouveau » span.chip.warn.s	16	91	N16.1-justificatifs-expert-comptable-declare
+étiquette « Nouveau » span.chip.warn.s	16	91	N16.1-justificatifs-expert-comptable-declare
+étiquette « Nouveau » span.chip.warn.s	16	92	N16.1-fichier-depot-societe-telecharge-piece-jointe-ju
+étiquette « Nouveau » span.chip.warn.s	16	92	N16.1-fichier-depot-societe-telecharge-piece-jointe-ju
+contour dashed span	17	83	F17.2-F17.3-F17.4-081-tva-du-mois
+contour dashed span	17	83	F17.2-F17.3-F17.4-081-tva-du-mois
+contour dashed span	17	83	F17.2-F17.3-F17.4-081-tva-du-mois
+contour dashed span	17	83	F17.2-F17.3-F17.4-081-tva-du-mois
+contour dashed span	17	83	F17.2-F17.3-F17.4-081-tva-du-mois
+contour dashed span	17	84	F17.4-E14.2-noter-une-ca3
+contour dashed span	17	89	F17.4-E14.2-tva-credit-a-verifier
+contour dashed span	17	90	F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles
+contour dashed span	17	91	F17.7-F16.17-controles-ecart-du-rapprochement
+contour dashed span	17	92	F17.12-N13.4-comptabilite-assistant-brouillard
+contour dashed span	17	93	F17.12-N13.4-comptabilite-double-authentification
+contour dashed span	17	94	F17.12-N13.4-comptabilite-remise-du-fec
+contour dashed span	17	95	F17.12-N13.4-comptabilite-sans-signataire
+contour dashed span	17	96	F17.12-N13.4-comptabilite-tenue-dans-piliqi
+contour dashed span	17	97	F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures
+contour dashed span	17	98	F17.12-E14.1-charges-expert-comptable
+contour dashed span	17	99	F17.12-F14.10-tva-du-mois-votre-tableau-de-bord
+contour dashed span	17	100	F17.12-F14.9-types-de-charge-montres-au-comptable
+contour dashed span	17	103	F17.12-F16.16-comptabilite-assistant
+contour dashed span	17	104	F17.12-F16.16-comptabilite-sans-signataire
+contour dashed span	17	105	F17.12-F16.16-comptabilite-tenue-dans-piliqi
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	120	F17.12-F17.13-097-mission-et-honoraires-factures
+contour dashed span	17	121	F17.20-R16.1-synthese-client-non-lie
+contour dashed span	17	122	F17.20-094-declarations
+contour dashed span	17	123	F17.20-083-impots-et-taxes
+contour dashed span	17	124	F17.20-083-impots-et-taxes-troc-multimedia
+contour dashed span	17	124	F17.20-083-impots-et-taxes-troc-multimedia
+contour dashed span	17	124	F17.20-083-impots-et-taxes-troc-multimedia
+contour dashed span	17	125	F17.22-E15.1-088-vue-d-ensemble
+contour dashed span	17	126	F17.22-E15.1-088-cabinet-non-verifie
+contour dashed span	17	127	F17.22-F15.7-088-administrateur
+contour dashed span	17	128	F17.22-F15.7-098-administrateur
+contour dashed span	17	129	F17.22-F15.6-098-poser-une-question
+contour dashed span	17	134	F17.10-F17.22-097-mission-et-honoraires-equipe
+contour dashed span	17	134	F17.10-F17.22-097-mission-et-honoraires-equipe
+contour dashed span	17	134	F17.10-F17.22-097-mission-et-honoraires-equipe
+contour dashed button.ni.on	17	161	N17.4-mon-temps-saisie-et-semaine
+contour dashed button.ni.on	17	162	N17.4-retrait-saisie-temps-confirmation
+contour dashed button.ni.on	17	163	N17.4-correction-saisie-temps-ligne-semaine-edition
+contour dashed button.ni.on	17	164	N17.4-mon-temps-duree-refusee
+contour dashed button.ni.on	17	166	N17.4-mon-temps-corrigee-retiree-facturee
+contour dashed button.ni.on	17	167	N17.5-honoraires-a-facturer-liste
+contour dashed button.ni.on	17	168	N17.5-honoraires-facturer-apres-emission-cinq-factures
+contour dashed button.ni.on	17	169	N17.5-honoraires-emettre-une-facture
+contour dashed button.ni.on	17	170	N17.5-honoraires-mettre-de-cote
+contour dashed button.ni.on	17	171	N17.5-honoraires-lecture-sans-droit-de-vendre
+contour dashed button.ni.on	17	192	N17.9-controles-de-la-comptabilite-proprietaire
+contour dashed button.ni.on	17	193	N17.9-controles-de-la-comptabilite-expert-comptable-declare
+contour dashed span	17	194	N17.10-impots-et-taxes-noter-un-depot-proprietaire
+contour dashed span	17	194	N17.10-impots-et-taxes-noter-un-depot-proprietaire
+contour dashed span	17	195	N17.10-noter-un-depot-fenetre-proprietaire
+contour dashed span	17	195	N17.10-noter-un-depot-fenetre-proprietaire
+contour dashed button.ni.on	17	196	N17.10-impots-et-taxes-expert-comptable-declare
+contour dashed span	17	196	N17.10-impots-et-taxes-expert-comptable-declare
+contour dashed span	17	196	N17.10-impots-et-taxes-expert-comptable-declare
+contour dashed span	17	197	N17.10-noter-un-depot-fenetre-expert-comptable-declare
+contour dashed span	17	197	N17.10-noter-un-depot-fenetre-expert-comptable-declare
+contour dashed span	17	198	N17.10-impots-et-taxes-depot-note
+contour dashed span	17	198	N17.10-impots-et-taxes-depot-note
+contour dashed span	18	62	F18.2-R16.2-fiche-chef-de-mission
+contour dashed span	18	68	F18.2-R15.2-a-faire-du-cabinet
+contour dashed span	18	68	F18.2-R15.2-a-faire-du-cabinet
+contour dashed span	18	68	F18.2-R15.2-a-faire-du-cabinet
+contour dashed span	18	69	F18.2-R15.2-a-faire-filtre-par-dossier
+contour dashed span	18	70	F18.2-R15.2-a-traiter-retire
+contour dashed span	18	71	F18.14-F17.20-094-declarations
+contour dashed span	18	71	F18.14-F17.20-094-declarations
+contour dashed span	18	72	F18.14-E17.1-declarations-accord-donne-et-prelevement-prevu
+contour dashed span	18	73	F18.14-E17.1-declarations-depot-qui-remplace-et-rectificative
+contour dashed span	18	74	F18.14-E17.1-declarations-en-attente-de-votre-accord
+contour dashed span	18	75	F18.14-E17.1-declarations-rejetee-par-la-dgfip
+contour dashed span	18	76	F18.14-E17.1-declarations-teletransmise-par-le-partenaire-edi
+contour dashed span	18	77	F18.9-R16.1-synthese-tenue-par-mon-cabinet
+contour dashed span	18	77	F18.9-R16.1-synthese-tenue-par-mon-cabinet
+contour dashed span	18	77	F18.9-R16.1-synthese-tenue-par-mon-cabinet
+contour dashed span	18	77	F18.9-R16.1-synthese-tenue-par-mon-cabinet
+contour dashed span	18	78	F18.9-F17.22-E15.1-088-vue-d-ensemble
+contour dashed span	18	78	F18.9-F17.22-E15.1-088-vue-d-ensemble
+contour dashed span	18	78	F18.9-F17.22-E15.1-088-vue-d-ensemble
+contour dashed span	18	78	F18.9-F17.22-E15.1-088-vue-d-ensemble
+contour dashed span	18	79	F18.9-F17.22-E15.1-088-cabinet-non-verifie
+contour dashed span	18	79	F18.9-F17.22-E15.1-088-cabinet-non-verifie
+contour dashed span	18	79	F18.9-F17.22-E15.1-088-cabinet-non-verifie
+contour dashed span	18	79	F18.9-F17.22-E15.1-088-cabinet-non-verifie
+contour dashed span	18	80	F18.9-F17.22-F15.6-098-poser-une-question
+contour dashed span	18	80	F18.9-F17.22-F15.6-098-poser-une-question
+contour dashed span	18	80	F18.9-F17.22-F15.6-098-poser-une-question
+contour dashed span	18	80	F18.9-F17.22-F15.6-098-poser-une-question
+contour dashed span	18	80	F18.9-F17.22-F15.6-098-poser-une-question
+contour dashed span	18	81	F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	18	81	F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	18	81	F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	18	81	F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	18	81	F18.9-F17.22-F15.7-098-administrateur
+contour dashed span	18	85	F18.9-E15.7-075-mon-cabinet
+contour dashed span	18	86	F18.8-F17.20-083-impots-et-taxes
+contour dashed span	18	86	F18.8-F17.20-083-impots-et-taxes
+contour dashed span	18	86	F18.8-F17.20-083-impots-et-taxes
+contour dashed span	18	87	F18.8-F17.20-083-impots-et-taxes-troc-multimedia
+contour dashed span	18	87	F18.8-F17.20-083-impots-et-taxes-troc-multimedia
+contour dashed span	18	87	F18.8-F17.20-083-impots-et-taxes-troc-multimedia
+contour dashed button.ni.on	18	88	F18.8-N17.10-impots-et-taxes-expert-comptable-declare
+contour dashed span	18	88	F18.8-N17.10-impots-et-taxes-expert-comptable-declare
+contour dashed span	18	88	F18.8-N17.10-impots-et-taxes-expert-comptable-declare
+contour dashed span	18	89	F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet
+étiquette « Ajout » span.etiq-aj	19	5	E19.2-fiche-produit-mouvements
+étiquette « Ajout » span.etiq-aj	19	7	E19.2-fiche-produit-sans-valeur
+étiquette « Nouveau » span	19	13	E19.4-inventaire-saisie
+étiquette « Nouveau » span	19	14	E19.4-apres-premiere-vente
+contour dashed th.p21-col	21	1	E21.2-101-comptes-colonne-paie
+étiquette « Ajout » span.p21-tag	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+étiquette « Retiré » span.fi-badge.gray	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+contour dashed td.p21-col	21	1	E21.2-101-comptes-colonne-paie
+contour dashed th.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+étiquette « Ajout » span.p21-tag	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+étiquette « Retiré » span.fi-badge.gray	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+contour dashed td.p21-col	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+étiquette « Retiré » span.fi-badge.gray	21	4	N21.3-comptes-societe-vu-c-lemoine-administrateur-tous
+étiquette « Retiré » span.fi-badge.gray	21	104	N9.10-fenetre-creer-administrateur
+étiquette « Retiré » span.fi-badge.gray	21	105	N9.10-fenetre-creer-administrateur-apres
+contour dashed tr.p23-aj	23	0	E23.1-fiche-facture-contestation
+pseudo ::before "Ajout" td	23	0	E23.1-fiche-facture-contestation
+contour dashed tr.p23-aj	23	0	E23.1-fiche-facture-contestation
+pseudo ::before "Ajout" td	23	0	E23.1-fiche-facture-contestation
+contour dashed tr.p23-aj	23	6	E23.1-fiche-facture-paiement-en-ligne-recu
+pseudo ::before "Ajout" td	23	6	E23.1-fiche-facture-paiement-en-ligne-recu
+contour dashed tr.p23-aj	23	7	E23.1-fiche-facture-remboursement-a-noter
+pseudo ::before "Ajout" td	23	7	E23.1-fiche-facture-remboursement-a-noter
+contour dashed tr.p23-aj	23	8	E23.1-fiche-facture-trop-percu
+pseudo ::before "Ajout" td	23	8	E23.1-fiche-facture-trop-percu
+contour dashed tr.p23-aj	23	14	E23.1-message-envoye-recu-paiement-en-ligne
+pseudo ::before "Ajout" td	23	14	E23.1-message-envoye-recu-paiement-en-ligne
+contour dashed tr.p23-aj	23	21	E23.7-affecter-versement-du-prestataire-attente
+pseudo ::before "Ajout" td	23	21	E23.7-affecter-versement-du-prestataire-attente
+contour dashed tr.p23-aj	23	21	E23.7-affecter-versement-du-prestataire-attente
+pseudo ::before "Ajout" td	23	21	E23.7-affecter-versement-du-prestataire-attente
+contour dashed tr.p23-aj	23	22	E23.7-affecter-versement-du-prestataire-charge
+pseudo ::before "Ajout" td	23	22	E23.7-affecter-versement-du-prestataire-charge
+contour dashed tr.p23-aj	23	22	E23.7-affecter-versement-du-prestataire-charge
+pseudo ::before "Ajout" td	23	22	E23.7-affecter-versement-du-prestataire-charge
+contour dashed tr.p23-aj	23	24	E23.7-banque-versements-du-prestataire
+pseudo ::before "Ajout" td	23	24	E23.7-banque-versements-du-prestataire
+contour dashed tr.p23-aj	23	24	E23.7-banque-versements-du-prestataire
+pseudo ::before "Ajout" td	23	24	E23.7-banque-versements-du-prestataire
+contour dashed tr.p23-aj	23	34	E23.11-journal-d-audit-paiement-en-ligne
+pseudo ::before "Ajout" td	23	34	E23.11-journal-d-audit-paiement-en-ligne
+contour dashed tr.p23-aj	23	34	E23.11-journal-d-audit-paiement-en-ligne
+pseudo ::before "Ajout" td	23	34	E23.11-journal-d-audit-paiement-en-ligne
+contour dashed tr.p23-aj	23	34	E23.11-journal-d-audit-paiement-en-ligne
+pseudo ::before "Ajout" td	23	34	E23.11-journal-d-audit-paiement-en-ligne
+contour dashed tr.p23-aj	23	34	E23.11-journal-d-audit-paiement-en-ligne
+pseudo ::before "Ajout" td	23	34	E23.11-journal-d-audit-paiement-en-ligne
+contour dashed tr.p23-aj	23	34	E23.11-journal-d-audit-paiement-en-ligne
+pseudo ::before "Ajout" td	23	34	E23.11-journal-d-audit-paiement-en-ligne
+contour dashed tr.lx-clic.p23-aj	23	36	F23.1-paiements-liste-filtre-paiement-en-ligne
+pseudo ::before "Ajout" td	23	36	F23.1-paiements-liste-filtre-paiement-en-ligne
+contour dashed tr.lx-clic.p23-aj	23	36	F23.1-paiements-liste-filtre-paiement-en-ligne
+pseudo ::before "Ajout" td	23	36	F23.1-paiements-liste-filtre-paiement-en-ligne
+contour dashed tr.p23-aj	23	59	N23.10-banque-versement-du-compte-de-la-societe
+pseudo ::before "Ajout" td	23	59	N23.10-banque-versement-du-compte-de-la-societe
+contour dashed tr.p23-aj	23	59	N23.10-banque-versement-du-compte-de-la-societe
+pseudo ::before "Ajout" td	23	59	N23.10-banque-versement-du-compte-de-la-societe
+contour dashed tr.p23-aj	23	59	N23.10-banque-versement-du-compte-de-la-societe
+pseudo ::before "Ajout" td	23	59	N23.10-banque-versement-du-compte-de-la-societe
+contour dashed tr.p23-aj	23	67	N23.13-contre-passer-un-paiement-en-ligne
+pseudo ::before "Ajout" td	23	67	N23.13-contre-passer-un-paiement-en-ligne
+contour dashed tr.p23-aj	23	68	N23.13-contre-passer-un-paiement-en-ligne-fenetre
+pseudo ::before "Ajout" td	23	68	N23.13-contre-passer-un-paiement-en-ligne-fenetre
+contour dashed tr.p24-ligne-aj	24	21	E24.7-a-attribuer-facture-de-piliqi
+contour dashed tr.p24-ligne-aj	24	24	E24.7-importer-en-charge-facture-de-piliqi
+contour dashed tr.p24-ligne-aj	24	30	E24.11-journal-d-audit-abonnement
+contour dashed tr.p24-ligne-aj	24	30	E24.11-journal-d-audit-abonnement
+contour dashed tr.p24-ligne-aj	24	30	E24.11-journal-d-audit-abonnement
+contour dashed tr.p23-aj	24	30	E24.11-journal-d-audit-abonnement
+pseudo ::before "Ajout" td	24	30	E24.11-journal-d-audit-abonnement
+contour dashed tr.p24-ligne-aj	24	30	E24.11-journal-d-audit-abonnement
+contour dashed tr.p23-aj	24	30	E24.11-journal-d-audit-abonnement
+pseudo ::before "Ajout" td	24	30	E24.11-journal-d-audit-abonnement
+contour dashed tr.p23-aj	24	30	E24.11-journal-d-audit-abonnement
+pseudo ::before "Ajout" td	24	30	E24.11-journal-d-audit-abonnement
+contour dashed tr.p23-aj	24	30	E24.11-journal-d-audit-abonnement
+pseudo ::before "Ajout" td	24	30	E24.11-journal-d-audit-abonnement
+contour dashed li.p24-ligne-aj	24	37	R24.2-accueil-du-cabinet-menu-et-a-faire
+contour dashed li.p24-ligne-aj	24	38	N24.2-fenetre-changer-moyen-paiement-cabinet-exemple
+contour dashed span.fi-in.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	0	E25.1-journal-d-audit-actes-de-l-editeur
+contour dashed tr.p24-ligne-aj	25	1	E25.1-journal-d-audit-intervention-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	1	E25.1-journal-d-audit-intervention-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	1	E25.1-journal-d-audit-intervention-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	1	E25.1-journal-d-audit-intervention-de-l-editeur
+contour dashed tr.p24-ligne-aj	25	1	E25.1-journal-d-audit-intervention-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	1	E25.1-journal-d-audit-intervention-de-l-editeur
+contour dashed tr.p24-ligne-aj	25	1	E25.1-journal-d-audit-intervention-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	1	E25.1-journal-d-audit-intervention-de-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	12	F25.7-journal-d-audit-filtre-origine-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	12	F25.7-journal-d-audit-filtre-origine-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	12	F25.7-journal-d-audit-filtre-origine-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	12	F25.7-journal-d-audit-filtre-origine-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	12	F25.7-journal-d-audit-filtre-origine-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	12	F25.7-journal-d-audit-filtre-origine-l-editeur
+contour dashed tr.rf-clic.p24-ligne-aj	25	12	F25.7-journal-d-audit-filtre-origine-l-editeur
+contour dashed div.tab13__ligne.p24-ligne-aj	25	19	R25.1-journal-du-cabinet-actes-de-l-editeur
+contour dashed div.tab13__ligne.p24-ligne-aj	25	19	R25.1-journal-du-cabinet-actes-de-l-editeur
+contour dashed div.tab13__ligne.p24-ligne-aj	25	19	R25.1-journal-du-cabinet-actes-de-l-editeur
+contour dashed div.tab13__ligne.p24-ligne-aj	25	19	R25.1-journal-du-cabinet-actes-de-l-editeur
+contour dashed li.p24-ligne-aj	25	20	R25.2-menu-du-cabinet-assistance-de-piliqi
+contour dashed li.p24-ligne-aj	25	20	R25.2-menu-du-cabinet-assistance-de-piliqi
+contour dashed li.p24-ligne-aj	25	20	R25.2-menu-du-cabinet-assistance-de-piliqi
+étiquette « Retiré » dt	26	21	E26.5-liste-postes-telephone
+étiquette « Retiré » dt	26	21	E26.5-liste-postes-telephone
+étiquette « Retiré » dt	26	21	E26.5-liste-postes-telephone
+contour dashed span.fi-in.p24-ligne-aj	26	26	E26.6-journal-d-audit-heure-repetee
+contour dashed tr.rf-clic.p24-ligne-aj	26	26	E26.6-journal-d-audit-heure-repetee
+contour dashed tr.rf-clic.p24-ligne-aj	26	26	E26.6-journal-d-audit-heure-repetee
+étiquette « Retiré » th.rf-tri	26	73	N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd
+contour dashed li.p24-ligne-aj	26	94	N26.1-revue-annuelle-vigilance-dossier-cabinet
+contour dashed li.p24-ligne-aj	26	94	N26.1-revue-annuelle-vigilance-dossier-cabinet
+contour dashed li.p24-ligne-aj	26	94	N26.1-revue-annuelle-vigilance-dossier-cabinet
+contour dashed li.p24-ligne-aj	26	98	R26.2-carte-de-notification-cabinet-une-carte
+contour dashed li.p24-ligne-aj	26	98	R26.2-carte-de-notification-cabinet-une-carte
+contour dashed li.p24-ligne-aj	26	98	R26.2-carte-de-notification-cabinet-une-carte
+# fin 3563 pages

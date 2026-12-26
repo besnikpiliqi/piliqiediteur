@@ -1,0 +1,492 @@
+{
+ "id": "corriger-une-charge",
+ "titre": "Corriger une charge ou saisir un avoir",
+ "page": "Charges",
+ "partie": "societe/charges",
+ "moment": "fil",
+ "fonction": "Charges",
+ "seul": "Vous corrigez, vous saisissez les avoirs et vous validez.",
+ "avec": "Vous saisissez et complétez. Votre comptable valide, renvoie et corrige les charges validées.",
+ "but": "Quand une charge est fausse, qu’elle vous est renvoyée, ou que le fournisseur vous rembourse. Vous gagnez aussi du temps en reprenant une charge qui revient chaque mois.",
+ "avant": [
+  "La facture à corriger, ou la note d’avoir du fournisseur (le papier qui annule tout ou partie d’une facture)",
+  "Les bons montants, hors taxes et TVA"
+ ],
+ "etapes": [
+  "Ouvrez « Charges », puis cliquez sur la case du mois et du type, ou choisissez le mois dans la liste.",
+  "Charge « Renvoyée au client » : lisez le mot du comptable, puis complétez-la ou remplacez-la.",
+  "Charge « Validée » : ouvrez son menu « ⋯ ».",
+  "Choisissez « Corriger avec un motif », « Ajouter un avoir » ou « Reprendre ce mois-ci »."
+ ],
+ "groupes": [
+  {
+   "t": "Une charge renvoyée par votre comptable",
+   "champs": [
+    {
+     "c": "Mot du comptable",
+     "libre": true,
+     "q": "Lisez-le en entier : il dit ce qui ne va pas et ce qu’il attend de vous.",
+     "o": "Sur la ligne « Renvoyée au client », dans la liste du mois.",
+     "e": "La facture est au nom d’un particulier.",
+     "a": "Ne la laissez pas attendre : sa TVA n’est pas déduite tant qu’elle n’est pas validée."
+    },
+    {
+     "c": "Écrire les chiffres",
+     "libre": true,
+     "q": "Si les montants manquent ou sont faux, cliquez dessus, recopiez la facture, puis « Enregistrer les chiffres ».",
+     "o": "Sur la ligne de la charge.",
+     "e": "HT 70,00 et TVA 14,00",
+     "a": "La charge reste « à valider » : le comptable les contrôle."
+    },
+    {
+     "c": "Supprimer",
+     "libre": true,
+     "q": "Si la facture elle-même est mauvaise, supprimez la charge. Saisissez ensuite la bonne avec « Ajouter une charge ».",
+     "o": "L’icône au bout de la ligne.",
+     "e": "Facture à refaire au nom de la société",
+     "a": "Une charge validée ne se supprime jamais. Elle se corrige."
+    }
+   ]
+  },
+  {
+   "t": "Corriger une charge déjà validée",
+   "champs": [
+    {
+     "c": "Motif",
+     "q": "Dites en une phrase pourquoi vous corrigez. Il est obligatoire.",
+     "o": "Ce que vous avez constaté sur la facture.",
+     "e": "Montant saisi faux : la facture dit 3 600,00 €.",
+     "a": "« Erreur » tout seul ne vous dira rien dans six mois."
+    },
+    {
+     "c": "Type de charge",
+     "libre": true,
+     "q": "Le bon type de dépense. Il donne le numéro de compte.",
+     "o": "Ce que dit la facture.",
+     "e": "Loyer",
+     "a": ""
+    },
+    {
+     "c": "Fournisseur",
+     "libre": true,
+     "q": "Le nom de l’entreprise de la facture.",
+     "o": "En haut de la facture.",
+     "e": "Foncière de l’Est",
+     "a": ""
+    },
+    {
+     "c": "N° de la pièce",
+     "libre": true,
+     "q": "Le numéro de la facture.",
+     "o": "À côté de « Facture n° ».",
+     "e": "LOY-11-MTR",
+     "a": ""
+    },
+    {
+     "c": "Date de la pièce",
+     "libre": true,
+     "q": "La date écrite sur la facture.",
+     "o": "En haut de la facture.",
+     "e": "01/11/2027",
+     "a": "Ne mettez pas la date du jour."
+    },
+    {
+     "c": "Mois de TVA",
+     "libre": true,
+     "q": "Laissez le mois de la charge corrigée, que PILIQI propose.",
+     "o": "La liste du mois.",
+     "e": "Novembre 2027",
+     "a": "Si ce mois est déjà déclaré, la correction compte dans le mois en cours."
+    },
+    {
+     "c": "Établissement concerné",
+     "libre": true,
+     "q": "L’établissement qui profite de la dépense, ou « Toute la société ».",
+     "o": "L’adresse sur la facture ou le contrat.",
+     "e": "Montreuil · Croix-de-Chavaux",
+     "a": ""
+    },
+    {
+     "c": "Taux",
+     "q": "Le taux de TVA de la ligne, un par ligne.",
+     "o": "Le tableau de TVA de la facture.",
+     "e": "20 %",
+     "a": "Une facture sans TVA : « 0 % ou sans TVA »."
+    },
+    {
+     "c": "HT",
+     "q": "Le bon montant hors taxes, en entier. Ce n’est pas la différence avec l’ancien.",
+     "o": "« Total HT » de la facture.",
+     "e": "3 000,00",
+     "a": "La différence seule fausserait la charge."
+    },
+    {
+     "c": "TVA",
+     "q": "La TVA écrite sur la facture.",
+     "o": "« Total TVA ».",
+     "e": "600,00",
+     "a": ""
+    },
+    {
+     "c": "TTC",
+     "q": "Vérifiez qu’il est égal au total de la facture.",
+     "o": "« Net à payer ».",
+     "e": "3 600,00",
+     "a": "Différent ? Un taux ou un montant est faux."
+    },
+    {
+     "c": "TVA déductible proposée",
+     "libre": true,
+     "q": "La part de TVA récupérée. Lisez la phrase dessous, qui l’explique.",
+     "o": "PILIQI la calcule.",
+     "e": "600,00",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "L’avoir d’un fournisseur",
+   "champs": [
+    {
+     "c": "La note d’avoir",
+     "libre": true,
+     "q": "Déposez le document d’avoir, comme une facture. Il reste rattaché à la charge d’origine.",
+     "o": "Envoyée par le fournisseur.",
+     "e": "Note AV-11-MTR",
+     "a": "Ne modifiez pas la charge d’origine et ne tapez pas un montant négatif à sa place."
+    },
+    {
+     "c": "La date de la note",
+     "libre": true,
+     "q": "La date écrite sur l’avoir. Elle décide du mois.",
+     "o": "En haut de la note.",
+     "e": "02/12/2027",
+     "a": "Mois déjà déclaré : l’avoir compte dans le mois en cours."
+    },
+    {
+     "c": "Les montants de la note",
+     "libre": true,
+     "q": "Recopiez ceux de l’avoir : la note prime. « Nette de taxe » veut dire sans TVA.",
+     "o": "En bas de la note.",
+     "e": "60,00 € TTC, dont 10,00 € de TVA",
+     "a": "Un avoir ne rend jamais plus que ce qui reste de la charge."
+    }
+   ]
+  },
+  {
+   "t": "Reprendre une charge qui revient",
+   "champs": [
+    {
+     "c": "Mois de la nouvelle charge",
+     "q": "Choisissez le mois de la nouvelle charge. PILIQI reprend le type, le fournisseur, l’établissement et les lignes.",
+     "o": "Le mois de la facture attendue.",
+     "e": "Décembre 2027",
+     "a": "La copie n’a ni pièce ni numéro : ajoutez ceux de la facture du mois, et vérifiez les montants."
+    }
+   ]
+  },
+  {
+   "t": "Ajouter vos types de charge",
+   "champs": [
+    {
+     "c": "Nom du type",
+     "q": "Un nom parlant pour vous. Il ne doit pas déjà exister dans la société.",
+     "o": "Vos dépenses habituelles.",
+     "e": "Nettoyage des vitrines",
+     "a": ""
+    },
+    {
+     "c": "Type de PILIQI qu’il précise",
+     "q": "Le type de PILIQI le plus proche. Le vôtre reprend son numéro de compte et sa TVA.",
+     "o": "La liste affichée.",
+     "e": "Entretien et réparations",
+     "a": "Compte, nature et marque « Achat » ne se changent pas. Choisissez bien."
+    },
+    {
+     "c": "Supprimer ou archiver un type",
+     "libre": true,
+     "q": "Un type jamais utilisé se supprime. Un type qui sert déjà s’archive.",
+     "o": "« Supprimer un type », en haut de la page.",
+     "e": "Maintenance des caisses : archivé",
+     "a": ""
+    },
+    {
+     "c": "Types habituels",
+     "libre": true,
+     "q": "Cochez les types qui doivent garder leur ligne dans le tableau, même sans dépense dans l’année.",
+     "o": "Le bouton « Types de charge ».",
+     "e": "Loyer et Électricité, cochés par défaut",
+     "a": "Une case cochée ne crée aucune charge."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Que faire selon le cas ?",
+   "tete": [
+    "Votre situation",
+    "Le geste"
+   ],
+   "lignes": [
+    [
+     "Charge pas encore validée et mal saisie",
+     "Complétez-la, ou supprimez-la et recommencez"
+    ],
+    [
+     "Charge validée avec une erreur",
+     "« Corriger avec un motif »"
+    ],
+    [
+     "Pièce illisible d’une charge validée",
+     "« Corriger avec un motif », avec une pièce lisible"
+    ],
+    [
+     "Le fournisseur vous rembourse ou vous fait un geste",
+     "« Ajouter un avoir »"
+    ],
+    [
+     "La même dépense revient ce mois-ci",
+     "« Reprendre ce mois-ci »"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Un avoir de 60 € sur la facture d’électricité",
+   "champs": [
+    [
+     "Charge d’origine",
+     "Électricité, 246,00 € TTC"
+    ],
+    [
+     "N° de la note",
+     "AV-11-MTR"
+    ],
+    [
+     "Date de la note",
+     "02/12/2027"
+    ],
+    [
+     "Montant TTC",
+     "60,00"
+    ]
+   ],
+   "ecriture": [
+    [
+     "401",
+     "Fournisseur Énergie Locale",
+     "60,00",
+     ""
+    ],
+    [
+     "6061",
+     "Électricité",
+     "",
+     "50,00"
+    ],
+    [
+     "44566",
+     "TVA à récupérer",
+     "",
+     "10,00"
+    ]
+   ],
+   "note": "PILIQI passe cette écriture, inverse d’une charge, quand l’avoir est validé. Le débit (colonne de gauche) réduit votre dette."
+  },
+  {
+   "t": "Un loyer saisi 3 480 € au lieu de 3 600 €",
+   "champs": [
+    [
+     "Motif",
+     "Montant saisi faux : la facture dit 3 600,00 €."
+    ],
+    [
+     "HT",
+     "3 000,00"
+    ],
+    [
+     "TVA",
+     "600,00"
+    ]
+   ],
+   "ecriture": [
+    [
+     "401",
+     "Extourne : fournisseur",
+     "3 480,00",
+     ""
+    ],
+    [
+     "6132",
+     "Extourne : loyer",
+     "",
+     "2 900,00"
+    ],
+    [
+     "44566",
+     "Extourne : TVA",
+     "",
+     "580,00"
+    ],
+    [
+     "6132",
+     "Charge nouvelle : loyer",
+     "3 000,00",
+     ""
+    ],
+    [
+     "44566",
+     "Charge nouvelle : TVA",
+     "600,00",
+     ""
+    ],
+    [
+     "401",
+     "Charge nouvelle : fournisseur",
+     "",
+     "3 600,00"
+    ]
+   ],
+   "note": "L’extourne est l’écriture inverse, qui annule la première. PILIQI passe ces deux écritures : vous n’avez rien à saisir."
+  }
+ ],
+ "hors": [
+  [
+   "Établissement",
+   "filtre de la page"
+  ],
+  [
+   "Matières premières et fournitures",
+   "case « habituel »"
+  ],
+  [
+   "Impôts et taxes",
+   "case « habituel »"
+  ],
+  [
+   "Loyer",
+   "case « habituel »"
+  ],
+  [
+   "Électricité",
+   "case « habituel »"
+  ],
+  [
+   "Gaz",
+   "case « habituel »"
+  ],
+  [
+   "Eau",
+   "case « habituel »"
+  ],
+  [
+   "Téléphone et internet",
+   "case « habituel »"
+  ],
+  [
+   "Assurances",
+   "case « habituel »"
+  ],
+  [
+   "Honoraires",
+   "case « habituel »"
+  ],
+  [
+   "Entretien et réparations",
+   "case « habituel »"
+  ],
+  [
+   "Fournitures",
+   "case « habituel »"
+  ],
+  [
+   "Carburant",
+   "case « habituel »"
+  ],
+  [
+   "Location d’un véhicule de tourisme",
+   "case « habituel »"
+  ],
+  [
+   "Entretien d’un véhicule de tourisme",
+   "case « habituel »"
+  ],
+  [
+   "Hébergement",
+   "case « habituel »"
+  ],
+  [
+   "Repas et réceptions",
+   "case « habituel »"
+  ],
+  [
+   "Cadeaux",
+   "case « habituel »"
+  ],
+  [
+   "Transport de personnes",
+   "case « habituel »"
+  ],
+  [
+   "Frais bancaires",
+   "case « habituel »"
+  ],
+  [
+   "Publicité",
+   "case « habituel »"
+  ],
+  [
+   "Transport de marchandises",
+   "case « habituel »"
+  ],
+  [
+   "Sous-traitance",
+   "case « habituel »"
+  ],
+  [
+   "Location de matériel",
+   "case « habituel »"
+  ],
+  [
+   "Formation",
+   "case « habituel »"
+  ],
+  [
+   "Abonnements et logiciels",
+   "case « habituel »"
+  ],
+  [
+   "Autres",
+   "case « habituel »"
+  ]
+ ],
+ "suite": [
+  "La charge d’origine reste visible, avec la mention de sa correction.",
+  "La TVA du mois se recalcule dès que la correction ou l’avoir est validé.",
+  "Une charge renvoyée que vous complétez redevient « À valider »."
+ ],
+ "regles": [
+  "CHT16",
+  "CHT26",
+  "CHT30",
+  "CHT31",
+  "CHT32",
+  "CHT40",
+  "CHT45",
+  "CHT46",
+  "CHT47",
+  "CPT46",
+  "CPT49"
+ ],
+ "ecrans": [
+  "E1049",
+  "464",
+  "492",
+  "493",
+  "505",
+  "508",
+  "510"
+ ]
+}

@@ -1,0 +1,42 @@
+[
+ {
+  "code": "SOI-ANNULER",
+  "depart": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+  "attendu": "la page elle-même (décision d’avant le lot)",
+  "etapes": [
+   "clic ok : A « Annuler » href=E4.13-101-comptes-portee-et-autorisations-de-societe.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": true,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "SOI-ACTION",
+  "depart": "2c:PR3-reconnaitre-refus-vide",
+  "attendu": "la page de refus elle-même",
+  "etapes": [
+   "clic ok : A « Reconnaître » href=PR3-reconnaitre-refus-vide.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r8",
+  "role_apres": "r8",
+  "autre_exemple": "Ã‰cran dessinÃ© pour M. Joseph Responsable de l’établissement Lyon · Les Halles",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": true,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ }
+]

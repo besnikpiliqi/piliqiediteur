@@ -1,0 +1,103 @@
+Déclarations
+Annotation de maquette · ne se code pas
+Ajout · E3.12 · Pour une société dont l'exercice ouvert en 2026 se clôt en 2027, le texte « En clair » dit les quatre dates à la place de « le régime simplifié n'existe plus ».
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Mon cabinet · Cabinet Exemple
+Déclarations
+Ce que le cabinet déclare pour vous, et quand. Rien ne part sans votre accord pour la TVA.
+TVA du 4e trimestre · 4e trimestre 2027
+Période en cours
+Le cabinet préparera la déclaration début janvier, à partir de la comptabilité d'octobre à décembre. Estimation à date : 5 616,34 €.
+Ouvrir ma page TVA
+Impôt sur les sociétés 2027
+Date
+Paiement
+Montant
+15/03/2027
+1er acompte
+1 680,00 €
+Payé
+15/06/2027
+2e acompte
+1 680,00 €
+Payé
+15/09/2027
+3e acompte
+1 680,00 €
+Payé
+15/12/2027
+4e acompte
+1 680,00 €
+À payer
+15/05/2028
+Solde de l'impôt 2027
+—
+Calculé à la clôture
+En clair Avant le 15 décembre, le cabinet estime votre impôt 2027 pour vous dire si le 4e acompte est nécessaire. Taux : 15 % jusqu'à 42 500 € de bénéfice, 25 % au-delà.
+En clair Pour une société restée au régime simplifié jusqu'à la clôture de son exercice ouvert en 2026 : dernière CA12E dans les 3 mois de la clôture, première CA3 au titre du premier mois ou trimestre qui suit, acompte de juillet 2027 seulement si la TVA exigible de l'exercice précédent dépasse 1 000 €, aucun acompte en décembre 2027.
+Vos déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+3e trimestre 2027
+103 264 €
+21 700 €
+12 803 €
+8 896 €
+Déposée
+2e trimestre 2027
+95 057 €
+20 279 €
+12 282 €
+7 997 €
+Déposée
+1er trimestre 2027
+89 152 €
+18 774 €
+12 120 €
+6 654 €
+Déposée
+Autres échéances
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+10 déc. Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 2 733 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à confirmer avec le cabinet) 0 € Planifié
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 640 € Dans 12 jours
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI Planifié
+30 juin 2028 Approbation des comptes 2027 Dans les 6 mois de la clôture Planifié
+En clair Depuis le 1er janvier 2027, le régime simplifié de TVA (CA12) n'existe plus : avec un chiffre d'affaires d'au plus 1 M€, votre CA3 est trimestrielle.

@@ -1,0 +1,205 @@
+Aperçu du PDF · livre des recettes · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF du livre des recettes : le livre des recettes de novembre 2027 d'EI Atelier Lemoine, lu dans une fenêtre au-dessus de la page « Livre des recettes » (emails-audit-fichiers.md l. 63).
+Ajout · chronologique, les ventes au détail et services à des particuliers de moins de 76 € regroupés par jour ; les règlements en espèces distingués des autres ; la référence de chaque pièce ; les ventes distinguées des services (emails-audit-fichiers.md l. 64).
+Ajout · chaque remboursement noté en négatif, à sa date, avec son mode, les espèces distinguées (emails-audit-fichiers.md l. 65).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+Livre des recettes
+Télécharger (PDF) Télécharger (tableur)
+Période
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 30/11/2027]
+Établissement
+Atelier Lemoine · Lyon 3e
+Livre des recettes
+i
+Le livre suit les recettes perçues, distingue les espèces, les ventes et les services, et se totalise à la fin de chaque trimestre et de l'année ; un remboursement noté entre en négatif, à sa date.
+Date
+Pièce
+Client
+Nature
+Vente ou service
+Mode
+Montant
+Dont espèces
+02/11/2027
+FAC-ATL-2027-000041
+Mme Aubry
+Réparation d'écran
+Service
+Carte
+89,00 €
+–
+02/11/2027
+Ventes de moins de 76 €
+7 tickets du jour
+Accessoires
+Vente
+Divers
+214,50 €
+96,50 €
+05/11/2027
+FAC-ATL-2027-000042
+Garage du Parc
+Remplacement de batterie, 3 appareils
+Service
+Virement
+252,00 €
+–
+09/11/2027
+FAC-ATL-2027-000043
+M. Bensaïd
+Réparation d'un connecteur
+Service
+Espèces
+65,00 €
+65,00 €
+12/11/2027
+AV-ATL-2027-000004
+Mme Aubry
+Remboursement · avoir
+Service
+Espèces
+– 24,00 €
+– 24,00 €
+16/11/2027
+Ventes de moins de 76 €
+5 tickets du jour
+Accessoires
+Vente
+Divers
+143,80 €
+41,80 €
+19/11/2027
+FAC-ATL-2027-000044
+Café des Sports
+Diagnostic et réparation
+Service
+Chèque
+156,00 €
+–
+26/11/2027
+FAC-ATL-2027-000045
+Mme Vidal
+Remplacement d'écran
+Service
+Carte
+139,00 €
+–
+Total de la période
+1 035,30 €
+179,30 €
+Dont ventes
+358,30 €
+Dont services
+677,00 €
+Les ventes de moins de 76 € d'un même jour se totalisent sur une ligne ; un remboursement noté réduit les recettes à sa date, avec son mode.
+Aperçu du PDF · Livre des recettes
+EI Atelier Lemoine · novembre 2027
+EI Atelier Lemoine SIREN 008 123 465
+Atelier Lemoine · Lyon 3e
+Novembre 2027 Du 01/11/2027 au 30/11/2027
+Livre des recettes
+Micro-entrepreneur · recettes perçues, espèces distinguées, ventes et services distingués · remboursements notés en négatif, à leur date
+Date
+Pièce
+Client
+Nature
+Vente ou service
+Mode
+Montant
+Dont espèces
+02/11/2027
+FAC-ATL-2027-000041
+Mme Aubry
+Réparation d'écran
+Service
+Carte
+89,00 €
+–
+02/11/2027
+Ventes de moins de 76 €
+7 tickets du jour
+Accessoires
+Vente
+Divers
+214,50 €
+96,50 €
+05/11/2027
+FAC-ATL-2027-000042
+Garage du Parc
+Remplacement de batterie, 3 appareils
+Service
+Virement
+252,00 €
+–
+09/11/2027
+FAC-ATL-2027-000043
+M. Bensaïd
+Réparation d'un connecteur
+Service
+Espèces
+65,00 €
+65,00 €
+12/11/2027
+AV-ATL-2027-000004
+Mme Aubry
+Remboursement · avoir
+Service
+Espèces
+– 24,00 €
+– 24,00 €
+16/11/2027
+Ventes de moins de 76 €
+5 tickets du jour
+Accessoires
+Vente
+Divers
+143,80 €
+41,80 €
+19/11/2027
+FAC-ATL-2027-000044
+Café des Sports
+Diagnostic et réparation
+Service
+Chèque
+156,00 €
+–
+26/11/2027
+FAC-ATL-2027-000045
+Mme Vidal
+Remplacement d'écran
+Service
+Carte
+139,00 €
+–
+Total de la période
+1 035,30 €
+179,30 €
+Dont ventes
+358,30 €
+Dont services
+677,00 €
+Les ventes de moins de 76 € d'un même jour se totalisent sur une ligne ; un remboursement noté réduit les recettes à sa date, avec son mode. Page 1 sur 1.
+Fermer

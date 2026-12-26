@@ -1,0 +1,12 @@
+partie 07 construite : 173 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/07/sortie
+  décisions : 3797 mécaniques, 1441 par règle, 538 par élément, 0 encore à décider
+  Éléments cliquables : 5776 (629 affichage, 3880 hors, 1063 page, 195 page (autre exemple), 9 sans_effet).
+  liens entre parties : 3880 (dont 3880 entrées de menu reliées) ; écrans à dessiner : 0 (0 boutons) ; « au plus proche » : 245
+partie 07 · pages construites : 173 (index compris : 174)
+  éléments cliquables contrôlés : 5776 ; décisions : 3797 mécaniques, 1441 par règle, 538 par élément, 0 à décider
+  marques : affichage 629, lien 1063, lien-exemple 195, lien-partie 3880, sans-effet 9
+  entrées de menu reliées à une autre partie : 3880
+  atteignables depuis index.html : 174 / 174
+  atteignables depuis « Commencer » par les seuls liens des pages : 52 / 173
+
+RÉSULTAT : OK

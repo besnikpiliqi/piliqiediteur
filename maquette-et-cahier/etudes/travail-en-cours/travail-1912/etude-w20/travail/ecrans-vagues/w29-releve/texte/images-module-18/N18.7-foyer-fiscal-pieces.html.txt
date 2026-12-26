@@ -1,0 +1,54 @@
+Foyer fiscal · pièces
+Annotation de maquette · ne se code pas
+Nouvel écran · Pièces du dossier du foyer fiscal, vues par Inès B., membre de l'équipe du dossier.
+Ajout · « Accès réservé à l'équipe de ce dossier et au propriétaire du cabinet ; chaque consultation est inscrite au journal d'audit. » (D7 ; missions-du-cabinet.md l. 46).
+Ajout · il ne tient que des pièces, des notes et des échéances : PILIQI n'y calcule ni l'impôt sur le revenu ni l'impôt sur la fortune immobilière, n'y fait aucun inventaire du patrimoine et ne télétransmet aucune déclaration (D7 ; Q18.5, recommandation appliquée (a) ; missions-du-cabinet.md l. 47).
+Ajout · les documents que la société remet au dirigeant (bulletins, IFU, relevés de dividendes) s'y déposent comme pièces : rien ne s'y lit de la société (D7 ; missions-du-cabinet.md l. 47).
+Données fixes · pièces illustratives : aucun montant du foyer n'est lu ni calculé.
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Foyer fiscal
+FF
+Foyer fiscal de J. Masson
+Dirigeant de Troc Multimédia · sans SIREN · dossier tenu à part des dossiers par SIREN
+CD IB
+Fiche
+Pièces
+Notes
+Échéances
+Équipe
+Accès réservé à l'équipe de ce dossier et au propriétaire du cabinet ; chaque consultation est inscrite au journal d'audit.
+Rien de la société ne s'y lit : ni sa comptabilité, ni sa paie, ni ses clients.
+Pièces
+Avis d'impôt sur le revenu 2026 reçu le 03/09/2027 · déposé par Inès B. Ouvrir
+Déclaration de revenus 2026, déposée hors de PILIQI déposée le 02/06/2027 · récépissé en pièce Ouvrir
+IFU 2026 remis par Troc Multimédia remis par la société au dirigeant · déposé comme pièce par Claire D. le 15/02/2027 Ouvrir
+Déposer une pièce

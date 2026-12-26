@@ -1,0 +1,109 @@
+7 [-recommandée), 14/12/2026.-]{+recommandée).+}
+33 [-`societe-et-etablissements.md`-]{+`activites-et-limites.md`+} | [-111-]{+28+} | [-119).-]{+44).+}
+47 [-53-]{+25+}
+83 [-68).-]{+41).+}
+85 [-68).-]{+41).+}
+86 [-111-]{+88+} | [-118).-]{+95).+}
+90 [-(QM37, option a)-]{++} | [-(QM38, option a)-]{++} | [-rachat (QM42, option a).-]{+rachat.+}
+96 [-haut (QM41, option a).-]{+haut.+}
+97 [-retrait ; QM40, option a)-]{+retrait)+}
+100 [-(QM45, option a)-]{++} | [-8 688,00-]{+9 532,20+} | [-30 888,00-]{+31 732,20+} | [-payer.-]{+payer (détail : l. 121).+}
+101 [-AC-ATM (QM46, option a).-]{+AC-ATM.+}
+102 [-» (QM51, option a),-]{+»,+}
+104 [-(QM50, option a)-]{++}
+105 [-(QM44, option a ; un-]{+(un+}
+109 [-2027-304, 305, 306, 312, 313, 314, 315, 320 et 321-]{+2027-322 à 2027-330+} | [-2027-306-]{+2027-329+}
+110 [-(QM49, option a)-]{++}
+111 [-(QM61, option a)-]{++}
+112 [-€ (QM60, option a).-]{+€.+}
+113 [-(QM61, option a)-]{++}
+114 [-48),-]{+20),+}
+115 [-29/12/2026 (QM62, option a).-]{+29/12/2026.+}
+116 [-comptés (QM63, option a).-]{+comptés.+}
+120 [-(QM48, option a ; QM70 et QM71, option a)-]{++}
+121 [-(ces montants remplacent ceux de la ligne 100)-]{++}
+123 [-(QM72, option a)-]{++}
+124 [-(QM64 et QM74, option a)-]{++}
+125 [-(QM64, option a)-]{++}
+126 [-(QM64 et QM74, option a).-]{+:+} | [-DEV-RRN-2026 (dates d’acceptation ;-]{+DEV-RRN-2027 (devis des quatre chantiers :+} | [-: 000040, M. Kerven, accepté le 07/01/2026, 15 000,00 € ; 000058, SARL Bati Ouest, 20/01/2026, 14 000,00 € ; 000064, Mme Dubreuil, 11/02/2026, 9 600,00 € ; 000071, M. et Mme Guéguen, 02/03/2026, 24 800,00 €. DEV-RRN-2027-]{++} | [--]{+000050, M. Kerven, accepté le 22/03/2027, 15 000,00 € ; 000051, Mme Dubreuil, accepté le 24/03/2027, 9 600,00 € ;+} | [--]{+; 000053, SARL Bati Ouest, accepté le 25/03/2027, 14 000,00 € ; 000054, M. et Mme Guéguen, accepté le 29/03/2027, 24 800,00 €+} | [-en espèces-]{+par virement+} | [-25/11/2027-]{+24/11/2027+}
+128 [-« payée en espèces le 25/11/2027 » de la ligne 126 ne vaut plus,-]{++} | [-payant-]{+paie+}
+129 [-(QM76, option a)-]{++}
+130 [-0512 (QM77, option a).-]{+0512.+}
+131 [-(QM78, option a)-]{++}
+133 [-(QM79, option a)-]{++}
+134 [-115 (QM80, option a).-]{+115.+}
+135 [-Q16.1 (QM81 et QM82, option a).-]{+Q16.1.+}
+136 [-encaisser (QM83, option a).-]{+encaisser.+}
+137 [-revoir (QM84, option a).-]{+revoir.+}
+138 [-illustratifs (QM84, option a).-]{+illustratifs.+}
+141 [-DSN (QM85, option a).-]{+DSN.+}
+145 [-Ces numéros remplacent, pour ces neuf rachats, ceux de la ligne 109 (QM87, option a).-]{++}
+146 [-seuil (QM86, option a).-]{+seuil.+}
+147 [-illustratifs (QM90, option a),-]{+illustratifs,+}
+149 [-(QM91, option a)-]{++} | [-: le plan U les fixe et les ajoute (QM88 et QM91, option a).-]{+(l. 171).+}
+150 [-Croix-de-Chavaux (QM88, option a),-]{+Croix-de-Chavaux,+} | [-restent au plan U (QM88).-]{+: l. 171.+}
+151 [-Étude U, conflits-]{+Conflits+}
+152 [-Étude U, conflit-]{+Conflit+} | [--]{+du registre+}
+153 [-Étude U, conflits-]{+Conflits+} | [--]{+du registre+}
+154 [-Étude U, conflit-]{+Conflit+} | [--]{+du registre+}
+155 [-Étude U, conflit-]{+Conflit+} | [--]{+du registre+}
+156 [-(QM92, décision-]{+(décision+} | [-étude U,-]{++} | [-C15)-]{+C15 du registre)+}
+157 [-(QM93, décision-]{+(décision+} | [-étude U,-]{++} | [-C16)-]{+C16 du registre)+} | [-2026 de la-]{+2027 (devis et montants :+} | [-126 deviennent de 2027 ; cette ligne remplace, pour eux, les numéros et les dates de la l. 126 (montants inchangés)-]{+126)+}
+158 [-(QM93, décision-]{+(décision+}
+159 [-Étude U, conflit-]{+Conflit+} | [--]{+du registre+}
+160 [-(QM94, décision-]{+(décision+} | [-de l’étude U-]{++} | [-64)-]{+65)+}
+161 [-(étude U)-]{++}
+162 [-(étude U)-]{++}
+163 [-(étude U)-]{++}
+164 [-(étude U)-]{++}
+166 [-(étude U)-]{++}
+167 [-Étude U, numéros-]{+Numéros+} | [-FAC-MTR-2027-000262 du 06/07/2027 à 10:40-]{+FAC-MTR-2027-000370+} | [-124 ; FAC-MTR-2027-000385 est d’Opérateur Mobile Exemple)-]{+191)+}
+168 [-Étude U, dossier-]{+Dossier+} | [-(QM97 et QM98, décision-]{+(décision+}
+169 [--]{+Sans+} | [-retirée (étude U, point U16 ; `api-et-webhooks.md` l. 21-]{+(`api-et-webhooks.md`+} | [-`outillage.md` l. 30, décision de l’éditeur du 15/12/2026)-]{+`outillage.md`)+} | [-plus l’API-]{+d’API+} | [-ses-]{+de+} | [-ses-]{+de+} | [-les pages qui n’existaient que-]{+aucune page n’existe+} | [-sont retirées-]{++}
+170 [-(étude U, point U17 ; QP1 à QP3, décisions-]{+(décisions+} | [-recommandées, et QM99-]{+recommandées+} | [-72-]{+68+} | [-`abonnements.md`-]{+`abonnements-formules.md`+} | [-34)-]{+26)+} | [-branché-]{+connecté+} | [-branché-]{+connecté+} | [-Mobile Express-]{+Créteil+} | [-Lyon-]{+Soleil+}
+171 [-(étude U, QM96, décision-]{+(décision+} | [-ce que-]{+aucune ligne ne s’ajoute aux listes de caisse ; la période,+} | [-l. 149-]{+tuiles, l’onglet, le pied et le total de chacune suivent les seules lignes qu’elle montre (`ecrans.md` ; pages et valeurs : `images-module-1d/LISEZMOI-ECH-K1.md`, `LISEZMOI-ECH-K2.md` et `LISEZMOI-ECH-K3.md`). Cela vaut pour les listes des clôtures, des ventes, des paiements et des relevés de caisse, le registre de la caisse sécurisée, « Clôtures » et « Clôtures automatiques » des pages E8.9, le total du jour de F23.1-cloture-du-jour-paiement-en-ligne (paiement en ligne de 177,06 €) et le contenu du Z-MTR-2027-000258 sur sa fiche, avec AV-MTR-2027-000037 (l. 131+} | [-150 renvoient au plan U n’est pas fait par le plan U, qui ne fixe aucun chiffre nouveau de caisse. Un plan à part, après le plan U et avant tout autre lot des caisses de SAS Mobile Express, le fixe par script depuis le 20/03/2027, avec une ligne de ces données fixes : les-]{+150). Les+} | [-qui manquent à-]{+absentes de+} | [-liste et-]{+liste,+} | [-149) ; le contenu du Z du 02/12/2027 de Montreuil · Croix-de-Chavaux, les listes des clôtures (pieds, « Total TTC », « Clôtures automatiques »),-]{+149),+} | [-l’exercice et-]{+l’exercice,+} | [--]{+et l’e-reporting+} | [-N6.5, l’e-reporting et les avoirs aux professionnels dans les Z, AV-MTR-2027-000037 compris-]{+N6.5+} | [-131 et l.-]{++} | [-; le total du jour de F23.1-cloture-du-jour-paiement-en-ligne, avec son paiement en ligne de 177,06 € ; « Clôtures 54 » et « Clôtures automatiques 11 » des pages E8.9 ; les seize listes de caisse plus courtes que leur compteur (E6.2, F6.12, E6.6, F6.8, F6.14, N6.10, E8.9-releves-location et les pages à part de E6.8). Jusque-là, ces chiffres et ces listes-]{++} | [-montrent.-]{+montrent : aucune valeur n’est fixée au-delà.+}
+172 [-le 15/12/2026 (étude U)-]{++} | [-`demandes-repetees.md`). Les renvois des lignes d’avant-]{+`demandes-repetees.md`) ; une règle citée ici+} | [-lisent ainsi : `cabinets.md` l. 48 (l. 114), l. 53 (l. 47), l. 68 (l. 83 et l. 85), l. 111 et l. 118 (l. 86) sont `cabinets.md` l. 20, l. 25, l. 40, l. 83 et l. 90 ; `societe-et-etablissements.md` l. 111 et l. 119 (l. 33) sont `activites-et-limites.md` l. 21 et l. 29 ; `paiements-et-avoirs.md` l. 26 (l. 128) et `societe-et-etablissements.md` l. 95 et l. 96 ne changent pas.-]{+cherche dans le fichier nommé ou dans sa suite.+}
+173 [-Numéros-]{+Un renvoi à une règle se lit par la phrase citée ou par son sujet, dans le fichier nommé : les numéros+} | [-(15/12/2026) : après l’écriture-]{+ne suivent pas les changements+} | [-l. 151 à 172, des lignes ont été ajoutées aux règles, sans en réécrire aucune (commits `7ce99960` et `72d0745e`) ; dans les l. 151 à 172, `abonnements.md` l. 34 se lit l. 35, `ecrans.md` l. 64 se lit l. 65 et `integrations-et-paiement-en-ligne.md` l. 72 se lit l. 73 ; les autres numéros cités ne changent pas. Le plan U et ses lots citent les nouveaux numéros.-]{+règles.+}
+174 [-(QM100, décision-]{+(décision+} | [-recommandée ; étude U, « Douteux »)-]{+recommandée)+} | [-Dans-]{+Sur N23.5,+} | [-l. 170 et sur N23.5,-]{+ligne+} | [-se lit-]{+désigne+} | [-» :-]{+», qui a+} | [-est-]{+(l. 170),+} | [-Ces pages se corrigent dans leurs lots U (plan U, W273 à W277) ; les-]{+Les+}
+175 [-recommandée, 14/12/2026, QL1).-]{+recommandée).+}
+176 [-recommandée, 14/12/2026, QL1).-]{+recommandée).+}
+177 [-recommandée, 14/12/2026, QL2).-]{+recommandée).+}
+178 [-recommandée, 14/12/2026, QL3).-]{+recommandée).+}
+179 [-recommandée, 14/12/2026, QL3).-]{+recommandée).+}
+180 [-recommandée, 14/12/2026, QL4).-]{+recommandée).+}
+181 [-recommandée, 14/12/2026, QL5).-]{+recommandée).+}
+182 [-recommandée, 14/12/2026, QL6).-]{+recommandée).+}
+183 [-recommandée, 14/12/2026, QL6).-]{+recommandée).+}
+184 [-recommandée, 14/12/2026, QL7).-]{+recommandée).+}
+185 [-recommandée, 14/12/2026, QL8).-]{+recommandée).+}
+186 [-recommandée, 14/12/2026, QL9).-]{+recommandée).+}
+187 [-recommandée, 14/12/2026, QL10).-]{+recommandée).+}
+188 [-recommandée, 14/12/2026, QL3, QL4 et QL8).-]{+recommandée).+}
+189 [-recommandée, 14/12/2026, QL6).-]{+recommandée).+}
+190 [-(étude V, P22 ; précise-]{+(voir aussi+} | [-66 sans la réécrire)-]{+66)+}
+191 [-(étude V, QM103, décision-]{+(décision+} | [-recommandée ; remplace, pour `images-module-07/N7.4-preuves-export-en-retard`, la mention de FAC-MTR-2027-000262 de la l. 167)-]{+recommandée)+} | [-la page-]{+`images-module-07/N7.4-preuves-export-en-retard`+} | [--]{+: ceux+} | [-inchangés-]{++}
+192 [-(étude V, P13 ; précise-]{+(voir aussi+}
+193 [-(étude V, P13 ; précise-]{+(voir aussi+}
+194 [-(étude V, P17)-]{++}
+195 [-(étude W, lots W7 et W8, décisions-]{+(décisions+} | [-l'éditeur du 19/12/2026,-]{+l'éditeur,+} | [-; QM210 à QM216-]{++} | [-précise-]{+voir aussi+} | [-ligne « Paiement en ligne avec Stripe » sans la réécrire)-]{+l. 170)+} | [-aucun-]{+chaque+} | [-n’est plus « branché » : chacun-]{++}
+196 [-(étude W, lot W8, S257 ; QM210-]{+(S257+}
+197 [-(étude W, lot W8, décision-]{+(décision+} | [-l’éditeur du 19/12/2026,-]{+l’éditeur,+} | [-; QM217 à QM220-]{++} | [-précise-]{+voir aussi+} | [-comptes sans la réécrire)-]{+comptes)+} | [-(QM217)-]{++}
+198 [-(étude W, lot W8, S067 ; QM217-]{+(S067+}
+199 [-(étude W, lot W8 ; précise-]{+(complète+} | [-» sans le réécrire)-]{+»)+}
+200 [-(étude W13, 20/12/2026 ; `cabinets.md`-]{+(`cabinets.md`+}
+201 [-(étude W14, 20/12/2026 ; `cabinets.md`-]{+(`cabinets.md`+}
+202 [-(étude W15, 20/12/2026 ; `societe-et-etablissements.md`-]{+(`societe-et-etablissements.md`+}
+203 [-(étude W16, 20/12/2026 ; `documents-de-vente.md`-]{+(`documents-de-vente.md`+}
+204 [-(étude W17, 20/12/2026 ; `paiements-et-avoirs.md`-]{+(`paiements-et-avoirs.md`+}
+205 [-(étude W18, 20/12/2026 ; `integrations-et-paiement-en-ligne.md`-]{+(`integrations-et-paiement-en-ligne.md`+}
+206 [-(étude W19, 20/12/2026 ; `guichet-unique-oss.md`-]{+(`guichet-unique-oss.md`+}
+232 [-La-]{+Le report se dit sur la ligne du tableau ; aucune+} | [-: 0,00 €-]{++} | [-de l’ancienne page n’existe plus :-]{+sous+} | [-report se dit sur la ligne du-]{++}
+248 [-ajoutés par ce lot (tous les-]{+fixés ici (les+} | [-restent-]{+sont+} | [-d’avant)-]{+qu’elles montrent)+}
+262 [-La-]{+Le report se dit sur la ligne du tableau ; aucune+} | [-: 0,00 €-]{++} | [-de l’ancienne page n’existe plus :-]{+sous+} | [-report se dit sur la ligne du-]{++}
+290 [-Précision de la section W24a : le modèle a un total sous-]{+Sous+} | [-clôtures-]{+clôtures, comme le modèle+} | [-; W24a ne l’avait pas, W24a2 l’a ajouté («-]{+: «+} | [-»).-]{+».+}
+294 [-ajoutés par ce lot (tous les-]{+fixés ici (les+} | [-restent-]{+sont+} | [-d’avant)-]{+qu’elles montrent)+}
+301 [-ce lot n’ajoute-]{+ces pages n’ont+}
+304 [-complétée-]{++}
+335 [-seize-]{+dix-neuf+} | [--]{+(12 à Montreuil, 7 à Paris)+}
+fin ['## W24o, correction', '', "- Dans la section W24o ci-dessus, « puis seize ventes » se lit « puis dix-neuf ventes » (12 à Montreuil, 7 à Paris) : les 25 lignes de documents sont 3 factures d'achat, 3 charges et 19 ventes."]
+--- ['## W24k · Accueil du cabinet : le tableau des dossiers et les cartes du propriétaire', '', '- `images-module-13/R13.1-accueil-proprietaire-etapes-depliees` : sous « Inviter vos clients », la ligne « 6 dossiers liés » reprend le nombre du filtre « Liés » de la liste des dossiers de la même page (6) ; aucune autre donnée nouvelle. Les étapes « Créer vos membres et déclarer vos experts-comptables » et « Composer l’équipe de chaque dossier » restent sans ligne de détail, la page n’ayant pas de chiffre pour elles.', '- Dossier 0388 (Dr A. K., médecin) : « Fin d’exercice » est « Décembre » sur `images-module-13/R13.1-accueil-cabinet-non-actif` (et sa copie) ; sur les pages 1, 3, 9, 13 et 15 de l’accueil du cabinet (et leurs copies), le dossier est « Demande reçue » et « Fin d’exercice » y est « — ». Pour 0719 (Boulangerie des Quais) et 0731 (Café Rivoli), « Fin d’exercice » et « Lié depuis » restent « — » : aucune page ne donne ces valeurs.', '']

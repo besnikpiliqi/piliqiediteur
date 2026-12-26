@@ -1,0 +1,31 @@
+Console de l'API : lister les factures
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.10 · la console de la démonstration publique : lister les factures, réponse 200.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · console de l'API dans la démonstration publique : un jeton fictif, une requête (méthode, adresse), des exemples à un clic, la réponse en JSON avec ses en-têtes (api-et-webhooks.md l. 55 ; api-et-webhooks.md l. 39).
+Ajout · « Essayer » et « Réinitialiser » : aucun appel à un serveur, rien d'enregistré ; la réponse est fixe (api-et-webhooks.md l. 55).
+Q22.6, recommandation appliquée (a) · la description OpenAPI est publique, l'essai se montre dans la démonstration publique, sur des données fictives, sans aucun appel à un serveur (api-et-webhooks.md l. 55).
+Données fixes · les réponses, les uuid et la signature sont fictifs et visiblement faux ; la démonstration porte « Démonstration — sans valeur » (demonstration.md) ; le bandeau et la mise en page de la console sont écrits par Claude, à relire.
+P PILIQI
+Déjà inscrit ? Se connecter
+Démonstration · données fictives, réponses fixes : rien n'est envoyé à un serveur ni enregistré, et la page se remet comme avant.
+Console de l'API
+Essayez l'API v1 sur les données fictives de la démonstration. Le jeton ci-dessous est faux.
+Jeton fictif
+pq1_3f9c8e41-7a52-4d06-b1e9-0c5d2a7f8b34_EXEMPLE_FICTIF_NE_PAS_UTILISER_0123456789ab
+Exemples
+Lister les factures Lire une facture Créer un client Noter un paiement en espèces Simuler un webhook
+Requête
+GET https://piliqi.example/api/v1/etablissements/3b9d17c2-84a6-4e0f-b5d3-72c1f06a98e4/factures?limite=2
+Essayer Réinitialiser
+Réponse
+200 OK
+Content-Type: application/json
+X-RateLimit-Limit: 60 {
+"donnees" : [
+{ "uuid" : "0b52e9c1-6d47-4a30-9f18-d2c4e7a05b36" , "numero" : "FAC-MTR-2027-000412" , "statut" : "emise" , "total_ttc_centimes" : 18900 },
+{ "uuid" : "9e71c2b6-3d08-4a5f-b4e7-61c0d8f2a319" , "numero" : "FAC-MTR-2027-000411" , "statut" : "soldee" , "total_ttc_centimes" : 4590 }
+],
+"curseur_suivant" : "eyJwIjoyfQ"
+}
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

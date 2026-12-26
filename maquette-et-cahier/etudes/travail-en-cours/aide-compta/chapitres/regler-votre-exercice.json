@@ -1,0 +1,258 @@
+{
+ "id": "regler-votre-exercice",
+ "titre": "Régler votre exercice",
+ "page": "Paramètres fiscaux",
+ "partie": "societe/parametres-fiscaux",
+ "moment": "depart",
+ "fonction": "",
+ "seul": "Vous, propriétaire ou administrateur autorisé, réglez la date et le régime des bénéfices.",
+ "avec": "Vous enregistrez vous-même. Votre comptable est prévenu et vous conseille, sans pouvoir saisir.",
+ "but": "L’exercice est votre année comptable. Réglez son mois de fin avant la première vente : ensuite il est verrouillé.",
+ "avant": [
+  "Vos statuts, pour la date de fin de l’exercice (la clôture)",
+  "Entreprise individuelle : votre régime d’imposition des bénéfices",
+  "Votre application d’authentification"
+ ],
+ "etapes": [
+  "Ouvrez « Paramètres fiscaux ».",
+  "Choisissez le « Mois de fin d’exercice », puis « Enregistrer ».",
+  "Confirmez la date de fin avec « Confirmer la date ».",
+  "Entreprise individuelle : « Ajouter un régime », puis « Enregistrer »."
+ ],
+ "groupes": [
+  {
+   "t": "L’exercice",
+   "champs": [
+    {
+     "c": "Mois de fin d’exercice",
+     "q": "Le mois où finit votre année comptable. Décembre par défaut.",
+     "o": "Vos statuts.",
+     "e": "Décembre",
+     "a": "Verrouillé dès la première vente. Ensuite, seul l’éditeur le change, sur procès-verbal (décision écrite)."
+    },
+    {
+     "c": "Fin de l’exercice en cours",
+     "libre": true,
+     "q": "La date exacte de fin de l’exercice que vous vivez. « Confirmer la date » l’enregistre.",
+     "o": "La ligne sous le mois de fin.",
+     "e": "31/12/2027",
+     "a": "Premier exercice : saisissez-la avant la première vente."
+    },
+    {
+     "c": "Votre exercice en cours finit le",
+     "q": "La date de fin : le dernier jour du mois de fin choisi.",
+     "o": "Vos statuts.",
+     "e": "31/12/2027",
+     "a": "Un premier exercice très long affiche un avertissement : vérifiez vos statuts."
+    }
+   ]
+  },
+  {
+   "t": "Le régime des bénéfices (entreprise individuelle seulement)",
+   "champs": [
+    {
+     "c": "Régime d’imposition des bénéfices",
+     "libre": true,
+     "q": "La façon dont vos bénéfices paient l’impôt sur le revenu. Une société n’a pas ce réglage.",
+     "o": "Votre dossier fiscal ou votre comptable.",
+     "e": "Micro-BIC",
+     "a": "La franchise de TVA et le régime micro sont deux choses différentes."
+    },
+    {
+     "c": "Micro-BIC",
+     "q": "Commerçant ou artisan : vous déclarez vos recettes, sans bilan.",
+     "o": "",
+     "e": "Non cochée",
+     "a": "L’exercice est l’année civile. Pas de clôture ni de FEC à faire."
+    },
+    {
+     "c": "Micro-BNC",
+     "q": "Profession libérale : vous déclarez vos recettes, sans bilan.",
+     "o": "",
+     "e": "Non cochée",
+     "a": "L’exercice est l’année civile."
+    },
+    {
+     "c": "Réel simplifié (BIC)",
+     "q": "Commerçant ou artisan : comptabilité d’engagement (notée dès la facture) et liasse fiscale simplifiée.",
+     "o": "La liasse est la déclaration annuelle des résultats.",
+     "e": "Cochée pour Atelier Lemoine",
+     "a": ""
+    },
+    {
+     "c": "Réel normal (BIC)",
+     "q": "Commerçant ou artisan : comptabilité complète et liasse fiscale détaillée.",
+     "o": "",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Déclaration contrôlée (BNC)",
+     "q": "Profession libérale au réel : comptabilité des recettes et des dépenses.",
+     "o": "",
+     "e": "Non cochée",
+     "a": "L’exercice est l’année civile."
+    },
+    {
+     "c": "Plafond du micro dépassé",
+     "q": "La raison d’un régime réel quand vos recettes ont dépassé le plafond deux ans de suite.",
+     "o": "La ligne « À faire » de PILIQI.",
+     "e": "Cochée",
+     "a": ""
+    },
+    {
+     "c": "Option pour le régime réel",
+     "q": "La raison quand vous choisissez le réel de vous-même.",
+     "o": "",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Prend effet le",
+     "q": "Un 1er janvier, ou le jour du début d’activité.",
+     "o": "La phrase sous le champ.",
+     "e": "01/01/2028",
+     "a": "Il s’enregistre même après coup, au 1er janvier de l’année en cours ou de la précédente."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "libre": true,
+     "q": "Le code à 6 chiffres qui prouve que c’est bien vous.",
+     "o": "Votre application d’authentification, sur votre téléphone.",
+     "e": "482 913",
+     "a": "Il est demandé même sur un appareil de confiance."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Les plafonds du régime micro, de 2026 à 2028",
+   "tete": [
+    "Activité",
+    "Plafond par an"
+   ],
+   "lignes": [
+    [
+     "Micro-BIC, toutes les ventes",
+     "203 100 €"
+    ],
+    [
+     "Micro-BIC, les services",
+     "83 600 €"
+    ],
+    [
+     "Micro-BIC, meublés de tourisme non classés",
+     "15 000 €"
+    ],
+    [
+     "Micro-BNC",
+     "83 600 €"
+    ]
+   ]
+  },
+  {
+   "t": "Quand on quitte le micro",
+   "tete": [
+    "Situation",
+    "Ce qui se passe"
+   ],
+   "lignes": [
+    [
+     "Un plafond est dépassé",
+     "PILIQI prévient dans « À faire », sans rien changer"
+    ],
+    [
+     "Deux années de suite au-delà",
+     "Le réel s’applique au 1er janvier suivant : enregistrez-le"
+    ],
+    [
+     "Année de début et année suivante",
+     "Elles restent au micro"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Mobile Express finit son exercice en décembre",
+   "champs": [
+    [
+     "Mois de fin d’exercice",
+     "Décembre"
+    ],
+    [
+     "Votre exercice en cours finit le",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [],
+   "note": "Aucune écriture : un réglage ne passe rien en comptabilité."
+  },
+  {
+   "t": "Une entreprise individuelle passe au réel en 2028",
+   "champs": [
+    [
+     "Régime d’imposition des bénéfices",
+     "Réel simplifié (BIC)"
+    ],
+    [
+     "Pourquoi ce changement ?",
+     "Plafond du micro dépassé"
+    ],
+    [
+     "Prend effet le",
+     "01/01/2028"
+    ]
+   ],
+   "ecriture": [],
+   "note": "Préparez ensuite le bilan d’ouverture : voir « Reprendre votre comptabilité d’avant »."
+  }
+ ],
+ "hors": [
+  [
+   "Régime de TVA",
+   "expliqué dans « Régler votre TVA »"
+  ],
+  [
+   "Rythme de la CA3",
+   "expliqué dans « Régler votre TVA »"
+  ],
+  [
+   "Option pour les débits",
+   "expliqué dans « Régler votre TVA »"
+  ],
+  [
+   "La société est membre",
+   "expliqué dans « Régler votre TVA »"
+  ]
+ ],
+ "suite": [
+  "Un régime futur s’affiche « À venir ».",
+  "Exercice ouvert en 2026 et clos en 2027 : PILIQI vous donne les dates à retenir pour la TVA.",
+  "Au réel avec « Comptabilité », choisissez la tenue du premier exercice."
+ ],
+ "regles": [
+  "CAC91",
+  "CAC93",
+  "CAC94",
+  "CAC95",
+  "SOC76",
+  "RMR12",
+  "RMR13",
+  "RMR17",
+  "RMR19",
+  "RMR20",
+  "RMR23",
+  "RMR25",
+  "RMR26",
+  "TEX74",
+  "TEX90",
+  "TEX96"
+ ],
+ "ecrans": [
+  "279",
+  "356",
+  "338"
+ ]
+}

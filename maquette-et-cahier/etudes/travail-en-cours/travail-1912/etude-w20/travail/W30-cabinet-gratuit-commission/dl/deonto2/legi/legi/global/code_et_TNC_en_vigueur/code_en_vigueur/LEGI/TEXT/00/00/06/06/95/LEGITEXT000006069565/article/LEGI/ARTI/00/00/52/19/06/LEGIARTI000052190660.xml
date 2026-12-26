@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052190660</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/19/06/LEGIARTI000052190660.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L312-19</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226222">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226220">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226214">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226164">Section 5 : Formation du contrat de crédit</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-01" etat="MODIFIE" fin="2017-02-23" id="LEGIARTI000032226160" num="L312-19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2017-02-23" etat="ABROGE_DIFF" fin="2026-11-20" id="LEGIARTI000034072770" num="L312-19" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052190660" num="L312-19" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.<br/>
+<br/>
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>I.-L'emprunteur peut se rétracter sans motifs d'un contrat de crédit dans un délai de quatorze jours calendaires.<br/>
+<br/>
+II.-Le délai de rétractation mentionné au I court à compter du jour où :<br/>
+<br/>
+1° L'offre de contrat de crédit comprenant les informations prévues à l'article L. 312-28 est acceptée ;<br/>
+<br/>
+2° L'emprunteur reçoit les conditions contractuelles et les informations prévues à l'article L. 312-28, si leur date de réception est postérieure à celle mentionnée au 1° du présent article.<br/>
+<br/>
+III.-Si l'emprunteur n'a pas reçu l'offre de contrat de crédit ni les informations prévues à l'article L. 312-28, le délai de rétractation expire en tout état de cause douze mois et quatorze jours après la conclusion du contrat de crédit.<br/>
+<br/>
+Par dérogation à l'alinéa précédent, le délai de rétractation n'expire pas si l'emprunteur n'a pas été informé de son droit de rétractation par le prêteur.<br/>
+<br/>
+IV.-Le délai mentionné au I est réputé avoir été respecté si l'emprunteur envoie au prêteur sa rétractation avant l'expiration de ce délai.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032209352" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Ordonnance n°2016-301 du 14 mars 2016 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000052184230" datesignatexte="2025-09-03" id="LEGIARTI000052185349" naturetexte="ORDONNANCE" nortexte="ECOT2515537R" num="25" numtexte="2025-880" sens="cible" typelien="MODIFIE">Ordonnance n°2025-880 du 3 septembre 2025 - art. 25</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000022422783" naturetexte="CODE" nortexte="" num="L311-12" numtexte="" sens="source" typelien="CONCORDANCE">Code de la consommation - art. L311-12, alinéa 1, 1ère phrase (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052190664" naturetexte="CODE" nortexte="" num="L312-20" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-20 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032226155" naturetexte="CODE" nortexte="" num="L312-21" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-21 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052190687" naturetexte="CODE" nortexte="" num="L312-28" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-28 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032226086" naturetexte="CODE" nortexte="" num="L312-47" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-47 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032226076" naturetexte="CODE" nortexte="" num="L312-52" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-52 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052190742" naturetexte="CODE" nortexte="" num="L351-3" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L351-3 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,610 @@
+{
+ "partie": "22",
+ "entrees": [
+  {
+   "page": "F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 3,
+   "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "C21b.2-menu-de-l-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 : écran dessiné (E340, W20j)",
+   "w20": "W20j",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 24,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 62,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 64,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 63,
+   "libelle": "Ouvrir le fichier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 65,
+   "libelle": "Imprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E341, W20j)",
+   "w20": "W20j",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 30,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 63,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 62,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 64,
+   "libelle": "Clore le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 23,
+   "libelle": "Lyon 3e · Guillotière Clos le 03/12/2027",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 21,
+   "libelle": "Livre de police",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#31)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 34,
+   "libelle": "Registre des traitements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#33)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 36,
+   "libelle": "Violations signalées",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#34)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 37,
+   "libelle": "Sous-traitants de PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#35)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 38,
+   "libelle": "Contrat de sous-traitance",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 24,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E341, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 30,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 24,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 24,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E341, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 30,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F21b.2-F15.7-089-administrateur-bande",
+   "index": 11,
+   "libelle": "Établissements",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F21b.2-F15.7-090-administrateur-bande",
+   "index": 11,
+   "libelle": "Établissements",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "F22.2-P1-profil-vos-donnees-phrase",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "F22.2-P16-telecharger-mes-donnees-phrase",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 4,
+   "libelle": "TR TROC MULTIMÉDIA SIREN 006 679 310",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.2-F15.7-089-administrateur-bande",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.2-F15.7-090-administrateur-bande",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.2-F15.7-089-administrateur-bande",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.2-F15.7-089-administrateur-bande",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.2-F15.7-090-administrateur-bande",
+   "index": 4,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.2-F15.7-089-administrateur-bande",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.2-F15.7-090-administrateur-bande",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "Décision de ce bouton",
+   "page": "F22.2-P1-profil-vos-donnees-phrase",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "Décision de ce bouton",
+   "page": "F22.2-P1-profil-vos-donnees-phrase",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "Décision de ce bouton",
+   "page": "F22.2-P16-telecharger-mes-donnees-phrase",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "Décision de ce bouton",
+   "page": "F22.2-P16-telecharger-mes-donnees-phrase",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "21:N21.3-comptes-troc-multimedia-vu-j-masson",
+   "candidats_hors": [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    "09:E9.10-comptes-autorisations-facture-electronique",
+    "21:E21.2-101-comptes-colonne-paie",
+    "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+    "21:N21.1-comptes-lebrun-mobile-vu-n-lebrun"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux",
+   "index": 8,
+   "libelle": "Comptes",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

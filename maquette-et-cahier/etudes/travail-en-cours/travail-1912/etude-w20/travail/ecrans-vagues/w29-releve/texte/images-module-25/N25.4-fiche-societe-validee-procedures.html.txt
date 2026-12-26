@@ -1,0 +1,56 @@
+Fiche d'une société : Validée · Procédures
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche d'une société vue par l'éditeur, état « Validée », onglet « Procédures ».
+Ajout · fiche d'une société lue par son uuid : identité, état et, selon l'onglet, établissements, comptes, vérification, abonnement, procédures et ouvertures ; jamais une donnée d'activité (administration-de-l-editeur.md l. 85 ; administration-de-l-editeur.md l. 44).
+Q25.9, recommandation appliquée (a) · la fiche ne montre que l'identité, les établissements, les comptes, la vérification, l'abonnement, les procédures et les ouvertures, jamais un montant, un nombre de documents, un client ni un produit (administration-de-l-editeur.md l. 44).
+Données fixes · société et établissements de la maquette ; SIRET, dates, uuid et noms de comptes inventés.
+Changé · Siège de SAS Mobile Express : « 12 rue des Lilas, 93100 Montreuil » devient « 112 rue Oberkampf, 75011 Paris », celui de la base (maquette/demo/fictif/m01.js l. 69 ; maquette/demo/fictif/m01.js l. 70 ; donnees-fixes-des-images.md l. 116).
+Données fixes · SAS Mobile Express prend, dans l'espace de l'éditeur, l'identité de la base : siège 112 rue Oberkampf, 75011 Paris ; représentant légal S. Haddad ; validée le 08/01/2027 ; quatre établissements (donnees-fixes-des-images.md l. 116 ; QM63, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+SAS Mobile Express
+Fiche d'une société, vue par l'éditeur · 3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459
+SAS Mobile Express
+SIREN 005 569 900 · Entreprise · 112 rue Oberkampf, 75011 Paris
+Validée
+Préparer une suspension Envoyer un courrier Ouvrir un accès
+Identité et état
+Établissements
+Comptes
+Vérification
+Abonnement
+Procédures
+Ouvertures
+Procédures
+Le journal de l'éditeur pour cette société ; chaque ligne s'ouvre par son uuid.
+Instant (heure de Paris)
+Action
+Opérateurs
+Résultat
+03/12/2027 09:30
+Courrier envoyé
+Opérateur B
+Fait
+02/12/2027 15:02
+Accès de l'éditeur fermé
+Opérateur A
+Fait

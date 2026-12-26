@@ -1,0 +1,51 @@
+Révision vue par la société · lien terminé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Révision vue par la société · lien terminé : Le lien avec le cabinet a pris fin : la page de la révision ne s'ouvre plus et répond « Page introuvable. » (methodes-du-cabinet.md l. 55).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, tout s'y fait au clavier et à la souris ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · à la fin du lien, « Mon cabinet » quitte le menu et la révision du cabinet ne se lit plus (methodes-du-cabinet.md l. 55).
+Données fixes · la société et le cabinet sont inventés.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Règles fiscales 2027.4 Veille et mises à jour
+Page introuvable.
+Cette page n'existe pas ou n'est plus accessible.

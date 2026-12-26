@@ -1,0 +1,159 @@
+
+ Germany VAT Rules - VAT e-Commerce - One Stop Shop - European Commission
+ Skip to main content
+en
+Select your languageClose
+bgбългарски
+esespañol
+csčeština
+dadansk
+deDeutsch
+eteesti
+elελληνικά
+enEnglish
+frfrançais
+gaGaeilge
+hrhrvatski
+ititaliano
+lvlatviešu
+ltlietuvių
+humagyar
+mtMalti
+nlNederlands
+plpolski
+ptportuguês
+roromână
+skslovenčina
+slslovenščina
+fisuomi
+svsvenska
+SearchSearch
+VAT e-Commerce - One Stop Shop
+MenuClose
+MenuBackPrevious itemsNext items
+Home
+News & Reports
+EU legislation
+The One Stop Shop 
+Register to OSS
+Declare and pay in OSS
+Record Keeping and Audits in OSS
+Leaving OSS
+See all
+VAT rates
+Guides
+Contact by Country
+National VAT rules
+Member State Access 
+European Commission
+…
+VAT e-Commerce - One Stop Shop
+National VAT rules
+Germany VAT Rules
+Germany VAT Rules
+ Page contents
+Page contents
+Exemptions
+E-learning activities: 
+The services by private schools or other institutions for general education or vocational training that are directly related to school and educational purposes, if the institution is certified according to the German constitutional law or if the responsible German state authority certified the institution, are exempt.
+Furthermore, the services made by non-employed (i.e. independent) teachers that are directly related to school and educational purposes rendered at universities or other public schools for general education or vocational training or at private schools and other institutions for general education or vocational training if the institution is certified by German constitutional law or the responsible German state authority, are also exempt.
+Additionally, the VAT exemption is provided for educational and scientific lectures and courses by public institutions, academies, adult education centers or other non-profit institutions or professional associations.
+Reference to the above may be found in section 4 N° 21 and N° 22 of the German VAT Act.
+Gambling activities: 
+In Germany, activities that are subject to the German Race Betting and Lottery Act (in particular horse racing, lotteries and sport bets) are VAT exempt. The VAT exemption also applies where the lottery or bets are arranged online.
+Reference to the above may be found in section 4 number 9 of the German VAT Act. However, gambling / betting is strictly regulated in Germany and the right to provide such services under the Race Betting and Lottery Act is granted on a case by case basis.
+In case the VAT exemption does not apply, the VAT is due on the full amount paid by the gambler.
+General: 
+There are no further exemptions in the German VAT legislation which might be applicable to telecommunications, broadcasting and electronic services provided to non-VAT taxable persons.
+Invoicing
+Invoicing: 
+No
+Invoicing comment: 
+see Section 14 para 2 N° 2 sent 1 of the German VAT Act.
+Payments and reimbursements
+As a Member State of consumption, do you require an additional claim before making a reimbursement?: 
+No
+Reimbursement threshold as Member State of consumption: 
+N/A
+Release from payment of insignificant amounts of VAT: 
+Germany has not implemented rules under its domestic legislation whereby taxable persons are released from the payment of the VAT where the amount due is insignificant. However according to guidance published by the tax authorities amounts under EUR 1 will neither be collected nor refunded. Reference to the above may be found in BMF circular dated March, 22, 2001 (BMF IV A 4-S 0512-2/01).
+Penalties for non compliance
+Failure to register and late registration: 
+There are no penalties or sanctions for not registering an entity or for a delayed registration as the MOSS is optional for entrepreneurs. However, the entrepreneur would have to register in all Member States of consumption.
+Incomplete and incorrect VAT returns: 
+Only applicable in cases where Germany is the Member State of consumption:
+Incomplete or incorrect tax returns can cause interest (0.5% per month on the "arising" VAT).
+Reference to the above may be found in section 233a, 235, 238 (interest) of the German Fiscal Code. Premedidated incomplete or non-filing result in criminal proceedings (tax evasion). Reference to the above may be found in section 369, 370, 371 and 398a (criminal proceedings) of the German Fiscal Code.
+Non-compliance with invoicing and accounting obligations: 
+Only applicable in cases where Germany is the Member State of consumption:
+If the taxpayer issues an invoice which shows a higher VAT amount than actually arises, the taxpayer is liable to pay the respective VAT to the Tax Authorities. Furthermore, the recipient of an incorrect invoice is not entitled to claim the respective input VAT from the incorrect invoice as far as it exceeds the correct VAT.
+The tax authorities can take enforcement measures, if the taxpayer does not comply with its accounting obligations.
+Monetary fine of up to EUR 5.000 arise in case of non-compliance with archiving requirements.
+Reference to the above may be found in Section 14c and 26a of the German VAT Act.
+Non-payment and late payment of VAT: 
+Only applicable in cases where Germany is the Member State of consumption:
+Late-payment penalties are 1% per month of the outstanding amount.
+Reference to the above may be found in section 240 of the German Fiscal Code.
+Non-submission and late submission of VAT returns: 
+Only applicable in cases where Germany is the Member State of consumption:
+The tax authorities can apply enforcement measures, if the taxpayer does not comply with its obligations. In cases of non-submission of a VAT return a coercive fine which can amount up to EUR 25,000 can be charged after previous warning.
+Late or non-filing penalties are maximum 10% of the assessed VAT amount or EUR 25,000 (at the discretion of the tax authorities).
+Reference to the above may be found in section 152 (late filing penalty) and 328/329 (coercive fine) of the German Fiscal Code.
+Furthermore, late or non-filing can result in interest payable (0.5% per month on the "arising" VAT).
+Reference to the above may be found in section 233a, 235, 238 (interest) of the German Fiscal Code. Premedidated late or non-filing can result in criminal proceedings (tax evasion). Reference to the above may be found in section 369, 370, 371 and 398a (criminal proceedings) of the German Fiscal Code.
+Registration process
+VAT Registration Process: 
+The MOSS registration must be filed electronically and the MOSS return must be filed via the platform https://www.elsteronline.de/bportal/Oeffentlich.tax.
+Specific information has been published by the German Federal Tax Office on its homepage:
+(http://www.bzst.de/DE/Steuern_International/Mini_One_Stop_Shop/FAQ/faq_M...).
+Appointment of a VAT Agent: 
+The appointment of a VAT agent who is empowered to take all actions related to administrative compliance such as filing MOSS returns on behalf of taxable person is possible in Germany.However, the appointment of a fiscal representative who is granted separate duties and rights under the German VAT Act is neither required nor possible.
+Time of supply – chargeability
+Deferment and Cash Accounting Scheme: 
+In Germany, the VAT on telecommunications, broadcasting and electronic services provided to non-VAT taxable persons, where reported under the MOSS, arises at the end of the relevant MOSS reporting period in which the supply takes place (i.e. at the end of the calendar quarter).
+No Cash-accounting scheme is available for services reported under the MOSS.
+Reference to the above may be found in the German VAT Act Section 13 para 1 N° 1 lit. e in connection with section 16 para 1b.
+Continuous supplies: 
+In Germany, continuous supplies of services are taxable in accordance with the general principles laid down in Directive 2006/112/EC.
+Reference to the above may be found in the German VAT Act Section 13 para 1 N° 1 lit. a. and Section 13b para 3.
+Other rules
+Additional obligations deemed necessary for collecting VAT and preventing evasion (anti-avoidance measures): 
+Germany has not implemented any rules or anti-avoidance measures that may directly impact telecommunications, broadcasting and electronic services provided to non-VAT taxable persons.
+Bad Debt relief: 
+Bad debt relief is available in Germany. In case of total or partial non-payment, the taxable amount can be adjusted where:
+the parties agree on a price adjustment
+the supply will be withdrawn
+the claim will become uncollectible (bad debts) - generally, if according to an objective assessment of the situation it is more likely than not that the customer will not pay or if the customer denies the claim.
+Reference to the above may be found in Section 17 para 1 and para 2 No. 1 to 3 of the German VAT Act.
+Re-valuation of services at open market value: 
+Germany has not implemented Art 80. VAT Directive 2006/112/EC. Instead, in Germany, based on a derogation according to Art 394 VAT Directive 2006/112/EC, the taxable amount of a supply of telecommunications, broadcasting and electronic services provided to non-VAT taxable persons may be deemed to be the cost price where the supply is made by a corporation or association of individuals to their shareholders, members or persons closely connected to these parties or by an individual enterprise to persons closely connected or by a taxable person to its employees or relatives of its employees and the cost price is higher than the agreed consideration.
+Revaluation does not apply if the agreed consideration corresponds at least to the usual market value of the supply. In such a case, the agreed consideration would represent the taxable basis of the supply. In the event, however, that the market value exceeds the agreed consideration and the cost price exceeds the consideration as well, the market value would represent the taxable basis of the supply. The taxable basis of the supply cannot exceed the usual market value.
+Reference to the above may be found in the German VAT Act Section 10 para 5.
+Use and Enjoyment: 
+In Germany there is a use and enjoyment rule applicable to the provision of:
+Telecommunications services and
+Broadcasting services
+for supplies by a non- EU resident to non-VAT taxable persons who are not resident in Germany. These services are taxable in Germany when they are used or enjoyed in Germany. The rule is not applicable for electronic services.
+Reference to the above may be found in Section 3a para 6 N° 3 and para 5 N° 1 and N° 2 German VAT Act.
+VAT Treatment of vouchers: 
+There are no specific rules for vouchers in Germany.
+In case the voucher clearly specifies the product that can be purchased (i.e. single purpose voucher), the provision of the voucher is treated as an advance payment. In case the use of the voucher is not clearly specified (multi-purpose voucher), the provision of the voucher is outside the scope of VAT.
+Following the CJEU case Lebara Ltd. (C-520/10), the German Ministry of Finance has issued the Decree dated September 24, 2012 regarding the supply of prepaid telephone cards: If the cards include all required information in order to use the telecommunication service and cannot be used for any other supplies, the provision of the card qualifies as a supply of telecommunication services. The supply is taxable at the time of supply of the card to the customer. In cases where the use is not clearly specified or a telecommunication credit card can also be used for other supplies of services than telecommunications services, the VAT becomes chargeable at the time of the actual supply.
+The actual supplier (e.g. telecommunication company) will be liable for the VAT. The taxable base is determined on the value of the services rendered.
+VAT e-Commerce - One Stop Shop
+This site is managed by:
+Directorate-General for Taxation and Customs Union
+Follow the European Commission
+Mastodon
+LinkedIn
+Bluesky
+Facebook
+Youtube
+Other
+Contact us
+Report an IT vulnerability
+Languages on our websites
+Cookies
+Privacy policy
+Legal notice
+Accessibility

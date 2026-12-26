@@ -1,0 +1,359 @@
+Écrire les chiffres d'une charge · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Écrire les chiffres d'une charge : fenêtre ouverte par « Écrire les chiffres » sur la charge de carburant de la Station du Canal, déposée par H. Perrin (charges-et-tva.md l. 56).
+Ajout · une charge déposée par le client est « à valider » ou « pièce sans chiffres » ; les chiffres s'écrivent avant la validation, une ligne par taux : taux, HT, TVA, TTC, comme dans « Ajouter une charge » (charges-et-tva.md l. 44 ; charges-et-tva.md l. 56).
+Données fixes · Station du Canal, ticket SC-0091877 du 27/11/2027, 70,00 € HT, 14,00 € de TVA, 84,00 € TTC, comme la ligne de la liste du mois.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Charges de l'établissement
+Charges validées en 2027
+34 700,00 €
+Hors taxes · 32 charges validées
+TVA récupérée
+6 940,00 €
+Sur les charges validées
+dont une ligne mixte : TVA déductible fixée par la société
+À valider par le cabinet
+1
+Déposées par la société
+Renvoyées par le cabinet
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Télécharger
+Ajouter une charge
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Téléphone et internet
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Assurances
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Honoraires
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Entretien et réparations
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Fournitures
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Carburant
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Hébergement
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Cadeaux
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Transport de personnes
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Frais bancaires
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Publicité
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+Foncière de l'Est N° LOY-11-MTR Plateforme agréée
+3 480,00 €
+580,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 06/11/2027
+Énergie Locale N° EL-11-MTR Plateforme agréée
+Ligne mixte · TVA déductible fixée par la société
+246,00 €
+—
+! À valider
+Carburant Pièce du 27/11/2027
+Station du Canal N° SC-0091877 Saisie du client · H. Perrin
+84,00 €
+11,20 € sur 14,00 €
+Écrire les chiffres
+Total du mois
+3 810,00 €
+632,20 €
+La TVA du mois
+Les seules charges que vous voyez, sans les ventes ni les achats, que vous ne voyez pas.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA déductible
+621,00 €
+charges validées 621,00 €
+TVA déductible des charges à valider
+11,20 €
+elle ne compte qu'en estimation tant qu'elles ne sont pas validées
+Écrire les chiffres
+Carburant · Station du Canal · pièce du 27/11/2027
+Type
+Carburant
+Fournisseur
+Station du Canal
+N° de la pièce
+SC-0091877
+Date de la pièce
+27/11/2027
+Une ligne par taux
+Taux *
+20 %
+10 %
+8,5 %
+5,5 %
+2,1 %
+0 % ou sans TVA
+HT [CHAMP 70,00] €
+TVA [CHAMP 14,00] €
+TTC [CHAMP 84,00] €
+Les chiffres s'écrivent comme sur la pièce. La charge reste « à valider » : le comptable les contrôle avant de la valider.
+Annuler Enregistrer les chiffres

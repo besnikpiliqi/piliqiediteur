@@ -1,0 +1,5 @@
+déplacée : N26.5-carte-de-notification-societe-une-carte #53 -> #52 « Fermer la notification »
+déplacée : E26.2-menu-du-compte-societe-informations-legales #59 -> #58 « Informations légales »
+déplacée : E26.2-menu-du-compte-societe-ouvert #59 -> #58 « Informations légales »
+déplacée : N26.5-carte-de-notification-societe-une-carte #52 -> #51 « Voir »
+règle retirée (clé disparue de l'inventaire) : contenu|créer ma démonstration|demcree (page)

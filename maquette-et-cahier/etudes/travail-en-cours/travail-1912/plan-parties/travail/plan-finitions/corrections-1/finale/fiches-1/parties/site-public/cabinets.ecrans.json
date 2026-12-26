@@ -1,0 +1,47 @@
+{
+ "partie": "site-public/cabinets",
+ "ecrans": [
+  {
+   "code": "SP6",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP6-cabinets.html",
+     "titre": "PILIQI · Cabinets d’expertise comptable",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Travaillez avec vos clients sans entrer dans leurs établissements.",
+     "Les pièces de vos clients liés",
+     "Inviter un client",
+     "Lire, questionner",
+     "La lettre de mission",
+     "Le dossier, de l’écriture au livrable",
+     "Production et CA3",
+     "Les rôles d’un cabinet",
+     "Dans chaque dossier",
+     "Vos honoraires",
+     "Ce que PILIQI ne fait pas pour vous",
+     "Il garde la main",
+     "Essayez PILIQI sans inscription."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Inviter un clientInvitez un client par son SIREN : vous choisissez les établissements qu’il gérera dans PILIQI et leurs activités ; il n’a p",
+     "Production et CA3Votre production se fait dans le dossier (écritures, rapprochements, révision, livrables, FEC), que votre client lit en lec",
+     "Les rôles d’un cabinetLes rôles d’un vrai cabinet, dossier par dossier : signataire, chef de mission, collaborateur, assistant, consultation",
+     "Dans chaque dossierDans chaque dossier aussi : la vigilance anti-blanchiment, que votre client ne voit jamais, la paie et la DSN, et le juri",
+     "Vos honorairesVos honoraires se facturent dans votre propre établissement, avec le moteur de vente de PILIQI ; la fiche du client naît de la",
+     "PILIQI ne calcule aucun bulletin de paie et ne dépose ni la liasse ni les comptes au greffe : vous les déposez par votre voie, puis notez le",
+     "Votre expert-comptable lit les pièces que vous lui ouvrez, case par case, sans jamais entrer dans vos établissements ; vous pouvez mettre fi"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

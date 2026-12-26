@@ -1,0 +1,93 @@
+W13g : 8 pages ; 0 problèmes ; 19 avertissements ; base f6f8bcbb ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 23, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W13)
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 544 : `/>` · code non lu dans « les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses… · images-module-13/R13.3-inviter-sur-piliqi.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 550 : `…` · code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmis… · images-module-13/R13.3-inviter-sur-piliqi.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 550 : `champ__oeil` · code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmis… · images-module-13/R13.3-inviter-sur-piliqi.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 551 : `.champ__rangee` · code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. » · images-module-13/R13.3-inviter-sur-piliqi.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 551 : `.champ__oeil` · code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. » · images-module-13/R13.3-inviter-sur-piliqi.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 544 : `/>` · code non lu dans « les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses… · images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 550 : `…` · code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmis… · images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 550 : `champ__oeil` · code non lu dans « Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmis… · images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 551 : `.champ__rangee` · code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. » · images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 551 : `.champ__oeil` · code non lu dans « Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. » · images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html
+  à relire capture : 6 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html (W13g-2) : [light 1280] texte coupé ? SMALL:335>210 | B:201>192 | fi-ta:874>872 / [light 390] texte coupé ? fi-ta:312>310 / [light 390] élément hors de l'écran : pg-t | THEAD | TR / [dark 1280] texte coupé ? SM…
+  à relire capture : 4 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-23-E23.9-a-faire-etablissement-proprietaire.html (W13g-3) : [light 1280] texte coupé ? B:201>192 / [light 390] élément hors de l'écran : db-pill gris | n / [dark 1280] texte coupé ? B:201>192 / [dark 390] élément hors de l'écran : db-pill gris | n
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 580 : « Ouvrir » · rôle du texte non lu dans « Elle est déjà dessinée dans l'« À faire » de l'espace de la société, avec la phrase de la r… · images-module-1d/images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 621 : Après W13g-4. Le chapeau, le sommaire et les nombres ne changent pas : le lot n'a aucune page nouvelle. · ligne de galerie non lue · images-module-24/index.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 624 : Les images de la carte gardent leurs noms : elles se recapturent avec la page. · ligne de galerie non lue · images-module-24/index.html
+  à relire données fixes : 1 ligne(s) « États illustratifs du lot W13 » ajoutée(s) à la fin
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W13) : maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (2313), maquette-et-cahier/maquette/ (1)
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-24/N24.11-societe-invitee-par-son-cabinet.html · sélecteur avatar · sélecteur : BOULANGERIE DES QUAIS / avatar BQ
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : personnes · images-module-24/N24.11-societe-invitee-par-son-cabinet.html · initiales · PR · Propriétaire
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 542 : copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie. [source : la page de même nom, sans « images-module-1d/ »] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 543 : Compte : Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages. [compte, scène ou données : la porte ne les vérifie pas] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 544 : les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par … [mêmes changements deux sources écrit syntaxe R24 1 ferme balises vides] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 546 : `<span>Vente de produits de boulangerie</span>` → `<span>Revente d’articles</span>` (case cochée, comme avant) [cochée comme] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 547 : `<span>Restauration sur place</span>` → `<span>Restauration</span>` (case non cochée, comme avant). [non cochée comme] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 548 : Nouveau champ, juste après celui de l'adresse e-mail (après son aide « L’invitation lui est envoyée ; la création du co… [l'adresse e-mail pied] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 550 : Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`… [l'icône l'œil recopier] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 551 : Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. [règles déjà CSS deux pages] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 552 : Rien d'autre ne change : SIREN, établissements, adresse e-mail, « Annuler », « Envoyer l’invitation », et sur R24.1 la … [SIREN établissements adresse e-mail R24 1 phrase l'abonnement client] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 559 : Ces deux pages ne changent pas : `images-module-13/R13.3-inviter-limite-du-jour.html` : un état refusé, qui ne montre q… [pages hors plan : vérifié avec les pages hors plan] · R13.3-inviter-sur-piliqi.html
+  hors porte l. 542 : copie pour les deux pages de `images-module-1d/`, chacune recopiée de sa source finie. [source : la page de même nom, sans « images-module-1d/ »] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 543 : Compte : Claire D., propriétaire du cabinet (sa qualité « Signataire » s'affiche sous son nom), comme les pages. [compte, scène ou données : la porte ne les vérifie pas] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 544 : les mêmes changements sur les deux sources, chacun écrit dans la syntaxe de sa page (R24.1 ferme ses balises vides par … [mêmes changements deux sources écrit syntaxe R24 1 ferme balises vides] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 546 : `<span>Vente de produits de boulangerie</span>` → `<span>Revente d’articles</span>` (case cochée, comme avant) [cochée comme] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 547 : `<span>Restauration sur place</span>` → `<span>Restauration</span>` (case non cochée, comme avant). [non cochée comme] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 548 : Nouveau champ, juste après celui de l'adresse e-mail (après son aide « L’invitation lui est envoyée ; la création du co… [l'adresse e-mail pied] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 550 : Le `…` est l'icône de l'œil du bouton `champ__oeil` de `images-module-1d/images-module-2-T8-transmission-proposer.html`… [l'icône l'œil recopier] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 551 : Les règles `.champ__rangee` et `.champ__oeil` sont déjà dans la CSS des deux pages. [règles déjà CSS deux pages] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 552 : Rien d'autre ne change : SIREN, établissements, adresse e-mail, « Annuler », « Envoyer l’invitation », et sur R24.1 la … [SIREN établissements adresse e-mail R24 1 phrase l'abonnement client] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 559 : Ces deux pages ne changent pas : `images-module-13/R13.3-inviter-limite-du-jour.html` : un état refusé, qui ne montre q… [pages hors plan : vérifié avec les pages hors plan] · R24.1-inviter-sur-piliqi-qui-paie.html
+  hors porte l. 567 : Compte : H. Perrin, responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page. [compte, scène ou données : la porte ne les vérifie pas] · images-module-23-E23.1-fiche-facture-paiement-en-attente.html
+  hors porte l. 568 : dans « Passages à la page de Stripe », la rangée du 02/12/2027 à 14:05 change : `<td>Depuis sa banque</td>` → `<td>Cart… [02 12 2027 14 05] · images-module-23-E23.1-fiche-facture-paiement-en-attente.html
+  hors porte l. 568 : L'état « En attente de confirmation » et le reste de la page ne changent pas. [L'état] · images-module-23-E23.1-fiche-facture-paiement-en-attente.html
+  hors porte l. 576 : Compte : S. Haddad, propriétaire de SAS Mobile Express, dans l'établissement Montreuil · Croix-de-Chavaux, comme la pag… [compte, scène ou données : la porte ne les vérifie pas] · images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+  hors porte l. 578 : Partie « À faire », bloc des entrées du paiement en ligne (`<div class="ajout ajout--sans-marge" data-etiquette="Ajout"… [Partie entrées paiement dernière entier] · images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+  hors porte l. 578 : C'est celle du groupe « Paiement en ligne », avec la phrase « Compte de paiement en ligne de Mobile Express · Montreuil… [phrase] · images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+  hors porte l. 578 : Les trois autres entrées du bloc restent. [trois autres entrées] · images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+  hors porte l. 579 : « Urgent » (2) et « Pour information » (3) ne changent pas. [2 3] · images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+  hors porte l. 580 : Rien ne remplace cette entrée dans l'établissement. [remplace l'établissement] · images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+  hors porte l. 580 : Elle est déjà dessinée dans l'« À faire » de l'espace de la société, avec la phrase de la règle et « Ouvrir » (`images-… [Elle déjà dessinée l'espace société phrase règle] · images-module-23-E23.9-a-faire-etablissement-proprietaire.html
+  hors porte l. 588 : Seulement après la fin de W13c (voir l'ordre de travail du lot). [précision de la façon] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 589 : Compte : le propriétaire de SAS Boulangerie des Quais (SIREN 004 981 270), invitée par Cabinet Exemple, comme la page. [compte, scène ou données : la porte ne les vérifie pas] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 590 : Données : invitation envoyée le 03/12/2027 à 09:41 et acceptée le 06/12/2027, comme sur les écrans N13.5 de W13c. [compte, scène ou données : la porte ne les vérifie pas] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 592 : Bandeau `<div class="bandeau bandeau--gris">`, qui reste gris : [Bandeau gris] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 593 : icône : le chemin `M12 6v6h4.5m4.5 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z` (une horloge) → `M9 12.75 11.25 15 15 9.75M21 12a9… [chemin horloge coche cercle] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 597 : 1re étape (faite) : [intitulé de sous-lignes] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 599 : son détail « Boulangerie des Quais · 2 établissements, invitée par Cabinet Exemple, le 03/12/2027 à 09:41 » → « Boulang… [détail] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 600 : 2e étape (faite) : [intitulé de sous-lignes] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 602 : son détail « Au représentant légal, à l’adresse officielle du siège, le 03/12/2027 » → « Sans courrier : l’invitation d… [détail] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 603 : 3e étape : retire en entier l'étape `<li class="etape-demarrage etape-demarrage--en-cours">`, c'est-à-dire « Saisir le … [entier c'est-à-dire détail] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 605 : Bloc « Votre formule » : retire-le en entier, avec le `<div class="ajout ajout--sans-marge" data-etiquette="Nouvel écra… [entier l'entoure] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 606 : formules, cases, paiement, factures et établissements ; [sous-ligne d’un élément retiré, sans texte entre « »] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 608 : prix, conditions et notes ; [sous-ligne d’un élément retiré, sans texte entre « »] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 610 : `<title>` : inchangé. [inchangé] · N24.11-societe-invitee-par-son-cabinet.html
+  hors porte l. 504 (ligne du lot) : Façons de ce lot (les sections communes ne les ont pas toutes) :
+  hors porte l. 505 (ligne du lot) : - **claude** (sources R13.3 et R24.1, N24.11) : comme dans « Façons ».
+  hors porte l. 506 (ligne du lot) : - **part** (E23.1 et E23.9 de `images-module-1d/`) : ces pages sont déjà les pages à part de deux écrans de la maquette unique. Elles se corrigent à …
+  hors porte l. 507 (ligne du lot) : - chaque `<li>` de leur bande reste identique, octet pour octet, à sa place ;
+  hors porte l. 508 (ligne du lot) : - les lignes données s'ajoutent à la fin ;
+  hors porte l. 509 (ligne du lot) : - leur page d'origine, `images-module-23/E23.1-fiche-facture-paiement-en-attente.html` ou `images-module-23/E23.9-a-faire-etablissement-proprietaire.…
+  hors porte l. 510 (ligne du lot) : - **copie** (les deux pages R de `images-module-1d/`) : chacune est aujourd'hui identique, octet pour octet, à sa source (`cmp`, 20/12/2026). Elle ne…
+  hors porte l. 511 (ligne du lot) : 1. Avant de toucher la source, vérifie avec `cmp` que la copie lui est encore identique. Sinon, ne touche ni à la source ni à la copie, et dis-le.
+  hors porte l. 512 (ligne du lot) : 2. Une fois la source finie, recopie-la sur la copie (`cp`).
+  hors porte l. 513 (ligne du lot) : 3. Vérifie de nouveau avec `cmp`.
+  hors porte l. 514 (ligne du lot) : 4. Capture les quatre images de la copie.
+  hors porte l. 516 (ligne du lot) : Ordre de travail du lot (à la place de celui des sections communes) :
+  hors porte l. 517 (ligne du lot) : 1. W13g-1 : la source R13.3, puis sa copie ; la source R24.1, puis sa copie.
+  hors porte l. 518 (ligne du lot) : 2. W13g-2 et W13g-3 : E23.1 et E23.9.
+  hors porte l. 519 (ligne du lot) : 3. W13g-4 : N24.11, seulement une fois W13c fini, car W13c-1 recopie le bloc « Votre formule » de cette page.
+  hors porte l. 520 (ligne du lot) : - Avant de la toucher, vérifie que `images-module-13/N13.5-invitation-du-cabinet.html` existe avec ses quatre images, et que `images-module-1d/LISEZM…
+  hors porte l. 521 (ligne du lot) : - Sinon, laisse N24.11 et la galerie 24 telles quelles, finis le reste du lot et dis-le.
+  hors porte l. 522 (ligne du lot) : 4. W13g-5 : la galerie 24, après N24.11.
+  hors porte l. 523 (ligne du lot) : 5. Captures, un appel par dossier, depuis EC :
+  hors porte l. 524 (ligne du lot) : - `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-13 R13.3-inviter-sur-piliqi`
+  hors porte l. 525 (ligne du lot) : - `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-24 R24.1-inviter-sur-piliqi-qui-paie N24.11-societ…
+  hors porte l. 526 (ligne du lot) : - `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W13g images-module-1d images-module-13-R13.3-inviter-sur-piliqi image…
+  hors porte l. 527 (ligne du lot) : - Une alerte « contraste » sur une source ou sur sa copie se corrige sur la source. Recopie ensuite la source sur la copie, puis recapture les deux.
+  hors porte l. 528 (ligne du lot) : 6. LISEZMOI : `images-module-1d/LISEZMOI-ECH-W13g.md`, huit lignes. Dans la colonne « Façon » : claude, copie, part ou galerie.
+  hors porte l. 529 (ligne du lot) : 7. Vérifications de la section « Porte », avec, en plus :
+  hors porte l. 530 (ligne du lot) : - chaque copie identique à sa source (`cmp`) ;
+  hors porte l. 531 (ligne du lot) : - les deux pages d'origine de `images-module-23/` inchangées (`git diff --quiet` sur chacune) ;
+  hors porte l. 532 (ligne du lot) : - pour une page « part », les lignes d'avant toutes là, dans leur ordre.

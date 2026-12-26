@@ -1,0 +1,152 @@
+Rattacher des frais : facture de frais déjà rattachée : la pièce se télécharge
+Annotation de maquette · ne se code pas
+Correction proposée · Ligne « Pièce du fournisseur » de la fiche d'une facture d'achat, avec la fenêtre « Rattacher des frais » : le nom du fichier n'était qu'un texte, la pièce se télécharge. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · la valeur « facture-754.pdf » de la ligne « Pièce du fournisseur » devient le nom du fichier suivi du bouton « Télécharger » : une pièce reçue se télécharge toujours en pièce jointe, et la copie nettoyée sert au téléchargement de tous les jours (emails-audit-fichiers.md l. 99 ; achats-et-stock.md l. 29).
+Écran touché · image que Claude a dessinée à la partie 5 (N5.5) : la fiche d'une facture d'achat, avec la fenêtre « Rattacher des frais » ; seule la ligne de la pièce change.
+F20b.3 · la pièce est montrée par son seul nom, sans geste pour l'ouvrir ; E20.2 (partie 20) dessine le bloc complet de la pièce d'un achat (fichiers dans leur ordre, historique, ajout d'une page), qui n'est pas redessiné ici.
+Données fixes · facture-754.pdf, celle de la partie 5, sans changement.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000089
+Facture d'achat ACH-MTR-2027-000089
+Créer un avoir fournisseur
+Facture d'achat
+Numéro
+ACH-MTR-2027-000089
+Statut
+Validée
+Source
+Saisie manuelle
+Fournisseur
+Reconditionneur Atlantique
+N° de facture du fournisseur
+F63759
+Date de la facture du fournisseur
+22/11/2027
+Validée le
+24/11/2027
+Pièce du fournisseur
+facture-754.pdf Télécharger
+Saisie par
+H. Perrin
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Actions
+SMS-A15
+Smartphone Galaxy A15 128 Go
+7
+99,50 €
+20 %
+696,50 €
+Retourner ce produit
+SMS-RN13
+Smartphone Redmi Note 13
+10
+93,51 €
+20 %
+935,10 €
+Retourner ce produit
+SUP-VOIT
+Support voiture magnétique
+17
+9,12 €
+20 %
+155,04 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 786,64 €
+357,33 €
+Totaux
+Total HT
+1 786,64 €
+Total TVA
+357,33 €
+Total TTC
+2 143,97 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+2 143,97 €
+Rattacher une facture de frais
+Transport, transit : le coût d'entrée des lignes de l'achat augmente
+ACH-MTR-2027-000089 · Reconditionneur Atlantique Facture n° F63759 du 22/11/2027 · 2 143,97 € TTC
+Cette facture de frais est déjà rattachée à un achat de l'établissement.
+Fournisseur (transporteur, transitaire)
+[CHAMP Transports du Val]
+N° de la facture de frais
+[CHAMP TV-27-3318]
+Date de la facture
+[CHAMP 25/11/2027]
+Total HT (€)
+[CHAMP 42,00]
+Taux
+Base HT
+TVA
+20 %
+42,00 €
+8,40 €
+La facture du transporteur
+PDF ou photo de la facture de frais.
+Répartition des frais entre les lignes
+i
+Le HT des frais se partage entre les lignes de l'achat selon leur valeur, au centime : il entre dans leur coût d'entrée.
+Ligne
+Valeur HT
+Part des frais
+Smartphone Galaxy A15 128 Go SMS-A15
+696,50 €
+16,37 €
+Smartphone Redmi Note 13 SMS-RN13
+935,10 €
+21,99 €
+Support voiture magnétique SUP-VOIT
+155,04 €
+3,64 €
+Une facture de transport rattachée à aucun achat se dépose dans les charges.
+Annuler Rattacher

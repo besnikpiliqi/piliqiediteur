@@ -1,0 +1,37 @@
+Vérification de la société · administrateur · pièces déposées
+Annotation de maquette · ne se code pas
+Ajout · la page V8 du module 2, vue par un administrateur de la société (« pièces déposées ») : la chronologie et l'état restent ; les gestes disparaissent ; une ligne grise le dit.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+A20 · « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent ; la chronologie et les états restent. Une ligne grise s'ajoute (cadre bleu). L'en-tête montre un compte administrateur de la même société.
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces) restent au propriétaire seul.
+Le bandeau vert « Pièce déposée : l'éditeur est prévenu. » de V8 est le message qui suit le geste du propriétaire : il n'est pas montré à l'administrateur.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Retiré · « Cabinet comptable » : désigner, déclarer, régler et mettre fin au lien n'est qu'au propriétaire (ecrans.md l. 103 ; cabinets.md l. 83).
+Données fixes · l'en-tête « AM A. Morel Administrateur · Librairie Vasseur » devient « BL B. Lacroix Administrateur · SAS Librairie Vasseur » (avatar et infobulle compris) : A. Morel est administrateur d'une sélection d'établissements de SAS Mobile Express, et un compte n'appartient qu'à une société ; la société prend la forme juridique qu'elle porte sur ses autres pages (donnees-fixes-des-images.md l. 56 et l. 68 ; comptes-et-equipe.md l. 16 ; nouveau-piliqi.md l. 34).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+BL B. Lacroix Administrateur · SAS Librairie Vasseur
+LV LIBRAIRIE VASSEUR SIREN 009 214 891
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Vérification de la société
+Librairie Vasseur · SIREN 009 214 891
+Pièces déposées
+Seul le propriétaire mène la vérification.
+Où en est votre dossier
+Nouveau courrier envoyé 15/11/2027
+Pièce déposée 03/12/2027 · extrait Kbis
+L'éditeur traite votre cas Il vous écrit : seul le code d'un courrier valide la société
+Saisie du code Elle valide la société
+Le courrier n'arrive pas ?
+Un nouveau courrier recommandé Déjà demandé Le nouveau courrier est parti le 15/11/2027 : aucun autre ne peut être demandé.
+Des pièces pour l'éditeur Après le nouveau courrier L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.

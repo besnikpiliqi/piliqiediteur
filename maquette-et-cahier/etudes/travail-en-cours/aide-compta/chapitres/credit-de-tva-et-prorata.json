@@ -1,0 +1,357 @@
+{
+ "id": "credit-de-tva-et-prorata",
+ "titre": "Crédit de TVA et prorata",
+ "page": "TVA",
+ "partie": "societe/credit-de-tva-et-prorata",
+ "moment": "cas",
+ "fonction": "TVA en temps réel",
+ "seul": "Vous demandez le remboursement sur impots.gouv.fr, notez la réponse et suivez le prorata.",
+ "avec": "Le comptable qui voit votre TVA peut indiquer ou confirmer le crédit de départ. Le prorata revient à qui valide les charges.",
+ "but": "Vous avez plus de TVA à récupérer que de TVA due. Ou votre société est mixte : ventes avec et sans TVA.",
+ "avant": [
+  "La CA3 (déclaration de TVA) qui porte le crédit",
+  "La réponse des impôts, si vous en avez une",
+  "Pour le prorata : vos ventes prévues de l’année"
+ ],
+ "etapes": [
+  "Demandez le remboursement sur impots.gouv.fr, en ligne 26 de votre déclaration.",
+  "Notez la CA3 : la demande apparaît dans PILIQI.",
+  "Ouvrez-la depuis la ligne 26 de la page « TVA ».",
+  "À la réponse des impôts, touchez « Noter la décision ».",
+  "Société mixte : saisissez le prévisionnel, puis confirmez le prorata après l’année."
+ ],
+ "groupes": [
+  {
+   "t": "La réponse des impôts (fenêtre « Noter la décision »)",
+   "champs": [
+    {
+     "c": "Date de la décision",
+     "q": "La date de la réponse des impôts.",
+     "o": "Leur courrier ou message.",
+     "e": "12/11/2027",
+     "a": ""
+    },
+    {
+     "c": "Pièce de l’administration",
+     "q": "Joignez leur réponse. Elle est facultative.",
+     "o": "Votre espace professionnel.",
+     "e": "decision-remboursement-TVA-sept-2027.pdf",
+     "a": ""
+    },
+    {
+     "c": "Versée",
+     "q": "La part que les impôts versent sur le compte de la société.",
+     "o": "La réponse reçue.",
+     "e": "1 200,00",
+     "a": ""
+    },
+    {
+     "c": "Imputée sur une dette fiscale",
+     "q": "La part qu’ils utilisent pour payer une autre dette fiscale. Elle est accordée, sans être versée.",
+     "o": "La réponse reçue.",
+     "e": "200,00",
+     "a": ""
+    },
+    {
+     "c": "Refusée en la forme",
+     "q": "La part refusée pour un défaut de la demande, seuil non atteint compris. Elle redevient un crédit.",
+     "o": "La réponse reçue.",
+     "e": "400,00",
+     "a": ""
+    },
+    {
+     "c": "Refusée au fond",
+     "q": "La part refusée sur le fond. Elle ne revient pas.",
+     "o": "La réponse reçue.",
+     "e": "0,00",
+     "a": "Les quatre parts font ensemble le montant demandé."
+    },
+    {
+     "c": "Période qui reprend la part refusée en la forme",
+     "q": "La déclaration qui remettra cette part en ligne 22.",
+     "o": "Une période pas encore déclarée, ou déjà notée avec cette part.",
+     "e": "novembre 2027",
+     "a": "Une CA3 déjà déposée ne change jamais."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "libre": true,
+     "q": "Le code à 6 chiffres affiché sur votre téléphone. Il confirme l’enregistrement.",
+     "o": "Votre application d’authentification.",
+     "e": "482 913",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Le crédit de départ (« Modifier »)",
+   "champs": [
+    {
+     "c": "Déclaration",
+     "q": "La déclaration de TVA dont vous reprenez le crédit.",
+     "o": "Vos déclarations sur impots.gouv.fr.",
+     "e": "Septembre 2027",
+     "a": "La période doit être terminée."
+    },
+    {
+     "c": "Solde de la déclaration (€)",
+     "q": "Un crédit s’écrit avec un signe moins. Sans crédit, 0,00.",
+     "o": "La ligne « Crédit de TVA à reporter ».",
+     "e": "-2 106,00",
+     "a": "Faites vérifier ce montant par votre comptable. Une erreur fausse la suite."
+    }
+   ]
+  },
+  {
+   "t": "Le prorata : avant et pendant l’année",
+   "champs": [
+    {
+     "c": "Ventes prévues ouvrant droit à déduction",
+     "q": "Vos ventes hors taxes prévues cette année, avec TVA ou donnant droit à la déduire.",
+     "o": "Votre prévision. PILIQI propose vos ventes de l’année en cours.",
+     "e": "600 000,00",
+     "a": ""
+    },
+    {
+     "c": "Toutes les ventes prévues",
+     "q": "Toutes vos ventes hors taxes prévues, avec et sans TVA.",
+     "o": "Votre prévision.",
+     "e": "1 000 000,00",
+     "a": "C’est le total : il contient la somme du champ précédent."
+    },
+    {
+     "c": "Le dire non représentatif",
+     "libre": true,
+     "q": "Le prorata de l’an dernier ne ressemble plus à votre activité ? PILIQI applique alors le prévisionnel.",
+     "o": "",
+     "e": "",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Le prorata : après l’année",
+   "champs": [
+    {
+     "c": "Confirmer le prorata définitif",
+     "libre": true,
+     "q": "Vérifiez le prorata calculé, puis confirmez. Les régularisations partent sur la déclaration en cours.",
+     "o": "La carte du prorata.",
+     "e": "93 %",
+     "a": "Au plus tard sur la déclaration déposée avant le 25 avril."
+    },
+    {
+     "c": "Prorata corrigé, en pourcentage",
+     "q": "Seulement si le calcul ne reflète pas la réalité : écrivez le bon pourcentage.",
+     "o": "Le détail du calcul, ou votre comptable.",
+     "e": "94",
+     "a": ""
+    },
+    {
+     "c": "Motif",
+     "q": "Expliquez pourquoi vous corrigez.",
+     "o": "",
+     "e": "Un ancien local loué nu est exclu du calcul.",
+     "a": "La correction demande aussi le code à 6 chiffres."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Demander un remboursement : le minimum",
+   "tete": [
+    "Déclaration",
+    "Montant minimum"
+   ],
+   "lignes": [
+    [
+     "Un mois de janvier à novembre, ou un des trois premiers trimestres",
+     "760 €"
+    ],
+    [
+     "Décembre ou quatrième trimestre",
+     "150 €"
+    ]
+   ]
+  },
+  {
+   "t": "Ce que devient le crédit",
+   "tete": [
+    "Votre choix",
+    "Effet"
+   ],
+   "lignes": [
+    [
+     "Le garder (ligne 27)",
+     "Il diminue la TVA de la déclaration suivante."
+    ],
+    [
+     "Le demander (ligne 26)",
+     "Il ne se reporte plus. Sa demande passe par le formulaire n° 3519."
+    ],
+    [
+     "Quitter un régime avec TVA",
+     "Vous pouvez demander tout le crédit, avec le formulaire n° 3519."
+    ]
+   ]
+  },
+  {
+   "t": "Le prorata, pas à pas",
+   "tete": [
+    "Moment",
+    "Ce qu’il faut faire"
+   ],
+   "lignes": [
+    [
+     "Êtes-vous mixte ?",
+     "Oui si une partie de vos ventes est sans TVA et ne permet pas de la récupérer. Sinon, rien à faire."
+    ],
+    [
+     "Pendant l’année",
+     "Un achat « mixte » ne récupère que la part du prorata de l’an dernier."
+    ],
+    [
+     "Première année",
+     "Saisissez le prévisionnel avant de valider un achat mixte."
+    ],
+    [
+     "L’année finie",
+     "PILIQI calcule le prorata définitif. Confirmez-le ou corrigez-le."
+    ],
+    [
+     "Les écarts",
+     "Un écart en plus va en ligne 21, un écart en moins en ligne 15."
+    ],
+    [
+     "Le matériel",
+     "Une régularisation est à faire chaque année, jusqu’à 5 ans (20 pour un immeuble). PILIQI ne la calcule pas."
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "3 906 € de crédit en septembre, dont 1 800 € demandés",
+   "champs": [
+    [
+     "Crédit de TVA (ligne 25)",
+     "3 906"
+    ],
+    [
+     "Remboursement demandé (ligne 26)",
+     "1 800"
+    ],
+    [
+     "Crédit à reporter (ligne 27)",
+     "2 106"
+    ]
+   ],
+   "ecriture": [
+    [
+     "44571",
+     "TVA collectée",
+     "27 255,00",
+     ""
+    ],
+    [
+     "44583",
+     "Remboursement de TVA demandé",
+     "1 800,00",
+     ""
+    ],
+    [
+     "44567",
+     "Crédit de TVA à reporter",
+     "2 106,00",
+     ""
+    ],
+    [
+     "44566",
+     "TVA à récupérer",
+     "",
+     "31 161,00"
+    ]
+   ],
+   "note": "PILIQI passe l’écriture seul quand la CA3 est notée. Le débit est la colonne de gauche."
+  },
+  {
+   "t": "La réponse : une partie versée, une partie refusée",
+   "champs": [
+    [
+     "Date de la décision",
+     "12/11/2027"
+    ],
+    [
+     "Versée",
+     "1 200,00"
+    ],
+    [
+     "Imputée sur une dette fiscale",
+     "200,00"
+    ],
+    [
+     "Refusée en la forme",
+     "400,00"
+    ],
+    [
+     "Refusée au fond",
+     "0,00"
+    ],
+    [
+     "Période qui reprend la part refusée en la forme",
+     "novembre 2027"
+    ]
+   ],
+   "note": "1 200 + 200 + 400 + 0 = 1 800 € demandés. Les 400 € reviennent en ligne 22 de novembre."
+  },
+  {
+   "t": "Un prorata prévisionnel de 60 %",
+   "champs": [
+    [
+     "Ventes prévues ouvrant droit à déduction",
+     "600 000,00"
+    ],
+    [
+     "Toutes les ventes prévues",
+     "1 000 000,00"
+    ]
+   ],
+   "note": "Un ordinateur qui sert aux deux activités porte 200 € de TVA : vous en déduisez 120 €."
+  }
+ ],
+ "suite": [
+  "La décision notée reste lisible dans l’historique, même après une annulation de la demande.",
+  "Si la ligne 26 change (nouvelle note), l’ancienne demande est annulée et une nouvelle naît.",
+  "Le prorata d’une année sans aucune vente se garde, sans régularisation."
+ ],
+ "regles": [
+  "PRR13",
+  "PRR14",
+  "PRR15",
+  "PRR16",
+  "PRR17",
+  "PRR18",
+  "PRR22",
+  "PRR24",
+  "PRR25",
+  "PRR26",
+  "PRR32",
+  "PRR33",
+  "PRR34",
+  "PRR35",
+  "PRR37",
+  "PRR38",
+  "PRR42",
+  "PRR43",
+  "CPT52",
+  "CPT58",
+  "DTV52"
+ ],
+ "ecrans": [
+  "633",
+  "643",
+  "644",
+  "642"
+ ]
+}

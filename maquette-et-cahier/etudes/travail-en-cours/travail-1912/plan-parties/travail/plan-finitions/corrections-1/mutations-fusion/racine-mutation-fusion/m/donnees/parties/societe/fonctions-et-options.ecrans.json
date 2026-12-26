@@ -1,0 +1,602 @@
+{
+ "partie": "societe/fonctions-et-options",
+ "ecrans": [
+  {
+   "code": "EM24.13",
+   "galerie": "EM24.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.13-email-nombre-de-factures-proche.html",
+     "titre": "E-mail : 16 factures sur 20",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Prendre plus de factures",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer votre formule et vos options : plus de factures à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/EM24.13-email-nombre-de-factures-proche.html"
+    },
+    {
+     "libelle": "Voir mon abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : le nombre de factures est proche",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/EM24.13-email-nombre-de-factures-proche.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.14",
+   "galerie": "EM24.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.14-email-premiere-facture-au-dela.html",
+     "titre": "E-mail : première facture au-delà",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir mon abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : au-delà du nombre de factures",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/EM24.14-email-premiere-facture-au-dela.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.15",
+   "galerie": "EM24.15",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.15-email-formule-ou-options-changees.html",
+     "titre": "E-mail : votre abonnement change",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir mon abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : une baisse à venir",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/EM24.15-email-formule-ou-options-changees.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.1",
+   "galerie": "N24.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-formule-propre.html",
+     "titre": "Abonnement : formule propre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres.html",
+     "titre": "Abonnement du cabinet : options changées · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html",
+     "titre": "Changer la formule du cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Votre formule propre",
+     "Ce mois-ci",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "exemple": [
+       "Formule propre Étendue · avec Logistique Rivage · Lyon · Vai",
+       "31 jours sur 31",
+       "190,00 €",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementFormule propre à votre société, partie de l’Étendue · chaque mois · elle garde les fonctions de l’Étendue.Actif320,00 €HT pa",
+     "Votre formule propreÉcrite pour votre société seule à la suite de votre devis ; aucune autre société ne la voit.Formule de baseÉtendue · cha",
+     "Ce mois-ciJanvier 2028 · Montant prévu au 05/01/2028 : la facture du 01/02/2028 le fixe.LigneJours ou nombreHT prévuTauxFormule propre Étend",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureR4M8TC2VQ6ZJ3HNB-000019 · 39",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début14/03/2027, à la validation de la sociétéC",
+     "Votre abonnementFormule Étendue · chaque mois · tout de l’Essentielle, plus la TVA en temps réel, les charges, les chiffres clés et la tréso",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxFormule Étendue · a",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Prochaine facture01/01/2028Montant prévu105,",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début28/12/2026, à la validation de la sociétéC",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Prochaine facture01/01/2028Montant prévu103,"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer votre formule et vos options",
+     "intitules": [
+      "Changer votre formule et vos options",
+      "Vos options"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Simple 13 € HTTout ce qu’a chaque formule : vendre, encaisser, acheter et stocker, facture électroni",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Essentielle 25 € HT2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptatio",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Étendue 45 € HT · votre formule3 comptes compris. Ajoute la TVA en temps réel, les charges, les chif",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Complète 79 € HT3 comptes compris. Ajoute la comptabilité générale et le paiement par lien.Votre com",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "affiche",
+     "cible": "N24.1 · Changer la formule du cabinet · PILIQI",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres.html"
+    },
+    {
+     "libelle": "Changer votre formule et vos options",
+     "sorte": "affiche",
+     "cible": "N24.10 · Changer votre formule et vos options : formule propre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "mène à",
+     "cible": "N24.2 · Changer le moyen de paiement du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.1 · Factures de PILIQI du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres.html"
+    },
+    {
+     "libelle": "Enregistrer le changement",
+     "sorte": "affiche",
+     "cible": "N24.1 · Abonnement du cabinet : options changées · PILIQI",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : un cabinet",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : un cabinet",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.10",
+   "galerie": "N24.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-votre-formule-fenetre.html",
+     "titre": "Changer votre formule et vos options : fenêtre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+     "titre": "Changer votre formule et vos options : formule propre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html",
+     "titre": "Changer votre formule et vos options : refus depuis un poste reconnu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+     "titre": "Changer votre formule et vos options : sous la Complète",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Ce mois-ci",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat",
+     "Votre formule propre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "exemple": [
+       "Formule Complète · avec Mobile Express · Paris 11e · Oberkam",
+       "31 jours sur 31",
+       "79,00 €",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementFormule Complète · chaque mois · tout de l’Étendue, plus la comptabilité générale, votre comptable et le paiement par lien.A",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxFormule Complète · ",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureK7Q2XD9M4PTH8WRC-000012 · 30",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début08/01/2027, à la validation de la sociétéC",
+     "Votre abonnementFormule propre à votre société, partie de l’Étendue · chaque mois · elle garde les fonctions de l’Étendue.Actif320,00 €HT pa",
+     "Votre formule propreÉcrite pour votre société seule à la suite de votre devis ; aucune autre société ne la voit.Formule de baseÉtendue · cha",
+     "Ce mois-ciJanvier 2028 · Montant prévu au 05/01/2028 : la facture du 01/02/2028 le fixe.LigneJours ou nombreHT prévuTauxFormule propre Étend",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureR4M8TC2VQ6ZJ3HNB-000019 · 39",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début14/03/2027, à la validation de la sociétéC"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer votre formule et vos options",
+     "intitules": [
+      "Changer votre formule et vos options",
+      "Vos options",
+      "Les quatre formules"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Simple 13 € HTTout ce qu’a chaque formule : vendre, encaisser, acheter et stocker, facture électroni",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Essentielle 25 € HT2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptatio",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Étendue 45 € HT3 comptes compris. Ajoute la TVA en temps réel, les charges, les chiffres clés et la ",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Complète 79 € HT · votre formule3 comptes compris. Ajoute la comptabilité générale et le paiement pa",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      },
+      {
+       "libelle": "Complète 79 € HT3 comptes compris. Ajoute la comptabilité générale et le paiement par lien.Votre com",
+       "type": "radio",
+       "nom": "formule"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Changer votre formule et vos options",
+     "sorte": "affiche",
+     "cible": "N24.10 · Changer votre formule et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Passer à l’année : 15 % de moins",
+     "sorte": "mène à",
+     "cible": "N24.13 · Passer à l’année : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.4 · Résilier l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N24.1 · Abonnement : formule propre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N24.1 · Abonnement : formule propre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Demander un devis",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Enregistrer le changement",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Enregistrer le changement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : une baisse à venir",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : actif",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.14",
+   "galerie": "N24.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html",
+     "titre": "Changer votre formule : prendre la Complète",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "BOULANGERIE DES QUAIS",
+     "Bonjour E. Collin",
+     "À faire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "En attenteAbonnement · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète.Avec la Complète, l’invitation de Ca"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer votre formule et vos options",
+     "intitules": [
+      "Changer votre formule et vos options",
+      "Vos options"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Simple 13 € HTTout ce qu’a chaque formule : vendre, encaisser, acheter et stocker, facture électroni",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Essentielle 25 € HT2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptatio",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Étendue 45 € HT · votre formule3 comptes compris. Ajoute la TVA en temps réel, les charges, les chif",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Complète 79 € HT3 comptes compris. Ajoute la comptabilité générale et le paiement par lien.Votre com",
+       "type": "radio",
+       "nom": "formule"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  }
+ ]
+}

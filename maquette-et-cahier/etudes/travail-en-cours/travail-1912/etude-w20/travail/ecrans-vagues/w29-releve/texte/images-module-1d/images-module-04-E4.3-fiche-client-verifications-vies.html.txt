@@ -1,0 +1,102 @@
+Fiche d'un client
+Annotation de maquette · ne se code pas
+Correction proposée · E4.3 · Dans les vérifications VIES d'Atelier Mobile Bruxelles SRL, la colonne « Document » cite des numéros de la série FAC-MTR-2027 de Montreuil qui ne vont pas avec les dates (donnees-fixes-des-images.md l. 124). Aujourd'hui : « FAC-MTR-2027-000401 », « FAC-MTR-2027-000312 ». Proposé : « FAC-MTR-2027-000413 », « Aucun ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · E4.3 · L'onglet « VIES » de la fiche d'un client de l'Union : les colonnes « État », « Demandeur » et « Document », les puces « Indisponible » et « Non communiqué », et le bouton « Vérifier sur VIES » ouvert à qui émet une facture.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+D3 · toute consultation se garde comme preuve avec son n° de consultation, le n° de TVA envoyé comme demandeur et le document qu'elle a justifié.
+Données fixes · Vérifications VIES d'Atelier Mobile Bruxelles SRL : ligne du 03/12/2027 à 09:14, « FAC-MTR-2027-000401 » devient « FAC-MTR-2027-000413 » (facture émise après 000412 du 03/12/2027 à 09:07) ; ligne du 14/09/2027 à 10:41, faite à la création du client (« Client depuis le 14/09/2027 »), « FAC-MTR-2027-000312 » devient « Aucun » (une facture du 14/09/2027 n'a pas de numéro libre entre 000384 du 08/09 et 000385 du 15/09) (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 124).
+Données fixes · Ligne du 14/09/2027 à 10:41 : « Sans n° de TVA » devient « FR07005569900 » (Mobile Express a son n° de TVA, envoyé comme demandeur sur les trois autres lignes ; une consultation sans demandeur n'a pas de n° de consultation) ; la phrase « selon la consultation WAPIAAAAW0SEMIS du 14/09/2027 à 10:41 » devient « selon la consultation WAPIAAAAZ3nK8vQe du 03/12/2027 à 09:14 », la dernière consultation valide du tableau ; le n° de consultation de la ligne du 14/09/2027 reste celui d'exemple, qu'aucune ligne des données fixes ne fixe (territoires-et-ventes-hors-de-france.md l. 52 ; donnees-fixes-des-images.md l. 111).
+Données fixes · La facture FAC-MTR-2027-000413 du 03/12/2027, que cite la ligne VIES de 09:14, se compte sur la fiche : « Facturé en 2027 0,00 € · 0 facture émise » devient « 1 476,00 € · 1 facture émise » ; « À encaisser 0,00 € · Tout est réglé » devient « 1 476,00 € · 1 facture ouverte » ; « Dernier achat — · Aucune facture pour l'instant » devient « 03/12/2027 · Aujourd'hui » ; l'onglet « Documents 0 » devient « Documents 1 » (donnees-fixes-des-images.md l. 124 ; territoires-et-ventes-hors-de-france.md l. 51 ; donnees-fixes-des-images.md l. 136 (QM83, option a)).
+Ajout · La ligne d'avant de U35 (plan S), « Ligne du 14/09/2027 à 10:41 : « Sans n° de TVA » devient « FR07005569900 » », cite à tort donnees-fixes-des-images.md l. 111 pour le n° de TVA FR07005569900 : ce n° vient du SIREN 005 569 900 de m01.js l. 69 (clé 07, calculée), et donnees-fixes-des-images.md l. 142 l'écrit maintenant. La ligne d'avant n'est pas réécrite (m01.js l. 69 ; donnees-fixes-des-images.md l. 111 ; donnees-fixes-des-images.md l. 142 ; consignes-dessin-s.md l. 20 et l. 21 (la bande d'avant ne se réécrit jamais)).
+Changé · Compteur de l'onglet : « Documents 1 VIES 1 Vérifications VIES » → « Documents 1 VIES 4 Vérifications VIES » : l'onglet compte les quatre consultations de son tableau (affichage seul, aucune règle ne change) (territoires-et-ventes-hors-de-france.md l. 52 ; donnees-fixes-des-images.md l. 142).
+Ajout · la ligne d'avant de V22 (plan T) cite consignes-dessin-s.md , qui n'est pas une règle : le n° FR07005569900 vient de m01.js l. 69 et de donnees-fixes-des-images.md l. 142 ; la ligne d'avant n'est pas réécrite (m01.js l. 69 ; donnees-fixes-des-images.md l. 142).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Ajout · les deux lignes « Ajout » d'avant sont justes : U35 est l'identifiant de la ligne du plan S (lot S3) et V22 celui de la ligne du plan T (lot T3) qui la reprend ; aucune ne se réécrit (etude-s/plan.json (lot S3, U35) ; etude-t/plan.json (lot T3, V22)).
+Changé · couleur de l'onglet « VIES » (bouton « .cx-tabs button.on ») au contraste AA, en sombre : texte et trait du bas en --p600 (#4F46E5) → --p400 (#818CF8) ; en clair il ne change pas (3,20 → 6,75 ; ecrans.md l. 64 et l. 65).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+AM
+Clients
+Afficher
+Atelier Mobile Bruxelles SRL
+Professionnel TVA BE0412345678 Bruxelles · BE Client depuis le 14/09/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Facturé en 2027 1 476,00 € 1 facture émise
+À encaisser 1 476,00 € 1 facture ouverte
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat 03/12/2027 Aujourd'hui
+Synthèse
+Fiche
+Documents 1
+VIES 4
+Vérifications VIES
+Vérifier sur VIES
+Le service de la Commission européenne qui dit si un n° de TVA de l'Union est valide. Chaque vérification est conservée comme preuve.
+Le n° BE0412345678 est valide sur VIES selon la consultation WAPIAAAAZ3nK8vQe du 03/12/2027 à 09:14.
+Date
+N° de TVA
+État
+Demandeur
+N° de consultation
+Document
+03/12/2027 à 09:14
+BE0412345678
+Valide
+FR07005569900
+WAPIAAAAZ3nK8vQe
+FAC-MTR-2027-000413
+02/12/2027 à 16:02
+BE0412345678
+Non valide
+FR07005569900
+WAPIAAAAZ3nK9rTd
+Aucun
+01/12/2027 à 11:30
+BE0412345678
+Indisponible
+FR07005569900
+Non communiqué
+Aucun
+14/09/2027 à 10:41
+BE0412345678
+Valide
+FR07005569900
+WAPIAAAAW0SEMIS
+Aucun

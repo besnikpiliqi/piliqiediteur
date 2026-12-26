@@ -1,0 +1,12 @@
+partie 20 construite : 81 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/20/sortie
+  décisions : 2003 mécaniques, 0 par règle, 2051 par élément, 0 encore à décider
+  Éléments cliquables : 4054 (893 affichage, 1971 hors, 1092 page, 70 page (autre exemple), 28 sans_effet).
+  liens entre parties : 1971 (dont 1971 entrées de menu reliées) ; écrans à dessiner : 0 (0 boutons) ; « au plus proche » : 135
+partie 20 · pages construites : 81 (index compris : 82)
+  éléments cliquables contrôlés : 4054 ; décisions : 2003 mécaniques, 0 par règle, 2051 par élément, 0 à décider
+  marques : affichage 893, lien 1092, lien-exemple 70, lien-partie 1971, sans-effet 28
+  entrées de menu reliées à une autre partie : 1971
+  atteignables depuis index.html : 82 / 82
+  atteignables depuis « Commencer » par les seuls liens des pages : 11 / 81
+
+RÉSULTAT : OK

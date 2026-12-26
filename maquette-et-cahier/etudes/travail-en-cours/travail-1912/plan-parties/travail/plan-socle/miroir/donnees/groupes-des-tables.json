@@ -1,0 +1,199 @@
+[
+ {
+  "groupe": "socle",
+  "titre": "Socle : société, établissements, comptes, équipe, réglages fiscaux, versions des règles",
+  "parties": [
+   "societe/identite",
+   "societe/etablissements",
+   "societe/comptes",
+   "etablissement/equipe-de-l-etablissement",
+   "etablissement/postes-reconnus",
+   "societe/parametres-fiscaux",
+   "commun/veille-et-mises-a-jour"
+  ],
+  "tables": 15
+ },
+ {
+  "groupe": "acces-et-communs",
+  "titre": "Accès, inscription, vérification de la société, cloche, journal d'audit, demandes répétées",
+  "parties": [
+   "acces/connexion",
+   "acces/inscription",
+   "societe/verification",
+   "commun/cloche",
+   "commun/emails-audit-et-fichiers",
+   "commun/demandes-repetees"
+  ],
+  "tables": 16
+ },
+ {
+  "groupe": "ventes",
+  "titre": "Ventes autour des factures : avoirs, devis et leur lien, relances, panier de caisse",
+  "parties": [
+   "etablissement/avoirs",
+   "etablissement/devis",
+   "etablissement/lien-du-devis",
+   "etablissement/relances",
+   "etablissement/caisse"
+  ],
+  "tables": 10
+ },
+ {
+  "groupe": "encaissements",
+  "titre": "Encaissements : paiements, caisses personnelles, paiement en ligne, intégrations",
+  "parties": [
+   "etablissement/paiements",
+   "etablissement/les-caisses",
+   "etablissement/lien-de-paiement",
+   "etablissement/paiement-en-ligne",
+   "societe/integrations"
+  ],
+  "tables": 17
+ },
+ {
+  "groupe": "caisse-securisee",
+  "titre": "Caisse sécurisée, clôtures, facture électronique, téléchargements",
+  "parties": [
+   "etablissement/caisse-securisee",
+   "etablissement/clotures-de-caisse",
+   "societe/facture-electronique",
+   "etablissement/telecharger-les-documents"
+  ],
+  "tables": 11
+ },
+ {
+  "groupe": "catalogue",
+  "titre": "Catalogue et contacts : clients, produits et stock, services, fournisseurs",
+  "parties": [
+   "etablissement/clients",
+   "etablissement/produits",
+   "etablissement/services",
+   "societe/fournisseurs"
+  ],
+  "tables": 17
+ },
+ {
+  "groupe": "achats-et-occasion",
+  "titre": "Achats, inventaire d'ouverture, livre de police, dépôts-vente",
+  "parties": [
+   "etablissement/factures-d-achat",
+   "etablissement/avoirs-fournisseur",
+   "etablissement/inventaire-d-ouverture",
+   "etablissement/livre-de-police",
+   "societe/stock-et-occasions"
+  ],
+  "tables": 25
+ },
+ {
+  "groupe": "comptabilite-societe",
+  "titre": "Comptabilité et TVA de la société",
+  "parties": [
+   "societe/ecritures",
+   "societe/grand-livre-et-balance",
+   "societe/banque",
+   "societe/immobilisations",
+   "societe/impots-et-taxes",
+   "societe/lettrage",
+   "societe/declaration-ca3",
+   "societe/credit-de-tva-et-prorata",
+   "societe/tableau-de-bord"
+  ],
+  "tables": 12
+ },
+ {
+  "groupe": "societe-personnes",
+  "titre": "Rémunérations, associés et dividendes, données personnelles, sous-traitants",
+  "parties": [
+   "societe/remunerations",
+   "societe/associes-et-dividendes",
+   "societe/donnees-personnelles",
+   "site-public/sous-traitance"
+  ],
+  "tables": 13
+ },
+ {
+  "groupe": "abonnements",
+  "titre": "Abonnements, fonctions et options, factures de l'éditeur, tarifs",
+  "parties": [
+   "societe/abonnement",
+   "societe/fonctions-et-options",
+   "editeur/abonnements",
+   "editeur/societes"
+  ],
+  "tables": 15
+ },
+ {
+  "groupe": "editeur",
+  "titre": "Espace de l'éditeur",
+  "parties": [
+   "editeur/a-traiter",
+   "editeur/attestations",
+   "editeur/connexion",
+   "editeur/journal-de-l-editeur",
+   "editeur/journaux-du-systeme",
+   "editeur/maintenances",
+   "editeur/operateurs",
+   "editeur/ouvertures",
+   "editeur/recuperations",
+   "editeur/violations-et-demandes"
+  ],
+  "tables": 17
+ },
+ {
+  "groupe": "lien-du-cabinet",
+  "titre": "Lien du cabinet et de ses clients, dossiers, équipe",
+  "parties": [
+   "societe/cabinet-comptable",
+   "cabinet/verification",
+   "cabinet/identification-du-client",
+   "cabinet/inviter-le-client",
+   "cabinet/membres-et-equipes",
+   "cabinet/dossiers",
+   "cabinet/fiche"
+  ],
+  "tables": 16
+ },
+ {
+  "groupe": "echanges",
+  "titre": "Échanges entre le cabinet et ses clients",
+  "parties": [
+   "cabinet/echanges"
+  ],
+  "tables": 13
+ },
+ {
+  "groupe": "production-saisie",
+  "titre": "Production du cabinet : pièces, ventes et achats, écritures, comptes, méthodes",
+  "parties": [
+   "cabinet/pieces",
+   "cabinet/ventes-et-achats",
+   "cabinet/ecritures",
+   "cabinet/comptes",
+   "cabinet/methodes-du-cabinet"
+  ],
+  "tables": 19
+ },
+ {
+  "groupe": "production-revision",
+  "titre": "Production du cabinet : banque, contrôles et révision, échéancier",
+  "parties": [
+   "cabinet/banque",
+   "cabinet/controles",
+   "cabinet/echeancier"
+  ],
+  "tables": 15
+ },
+ {
+  "groupe": "missions",
+  "titre": "Missions du cabinet : lettre de mission, honoraires, temps, conseil et IS, foyer fiscal, juridique",
+  "parties": [
+   "cabinet/mission",
+   "cabinet/honoraires-a-facturer",
+   "cabinet/mon-temps",
+   "cabinet/conseil-et-is",
+   "cabinet/foyer-fiscal",
+   "cabinet/juridique"
+  ],
+  "tables": 20
+ }
+]

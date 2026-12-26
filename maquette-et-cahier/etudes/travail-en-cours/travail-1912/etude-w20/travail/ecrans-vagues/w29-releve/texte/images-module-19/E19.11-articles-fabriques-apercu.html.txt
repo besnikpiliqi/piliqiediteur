@@ -1,0 +1,127 @@
+Importer des articles fabriqués · aperçu
+Annotation de maquette · ne se code pas
+Correction proposée · Fenêtre d'import de la partie 4, aperçu d'un fichier d'articles fabriqués. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · la nature « Articles fabriqués » : ils s'importent comme les services, par qui a « Articles fabriqués : créer et modifier », un menu à prix unique excepté (catalogue.md l. 76).
+Changé · rien d'autre : les colonnes (numéro, nom, catégorie, prix TTC, contrôle), les trois états et les boutons sont ceux de l'aperçu des services.
+Retiré · rien.
+Q19.6, recommandation appliquée (a) · les articles fabriqués s'importent comme les services ; aucun import ne crée de produit suivi en stock.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Nouveau service N
+Services 6 6 proposés à la caisse
+Retirés de la caisse 0 Plus proposés à la vente
+Prix fixé à la vente 1 Saisi par un vendeur autorisé
+À la caisse
+Tous
+Proposés
+Retirés
+Prix
+Tous
+Prix de référence fixé
+Fixé à la vente
+[CHAMP ] /
+Colonnes
+Service ↑
+Proposé à la caisse ↕
+Prix de référence TTC ↕
+TVA % ↕
+Actions
+Diagnostic
+Oui
+25,00 €
+20 %
+Frais de port
+Frais de livraison ou accessoires
+Oui
+6,90 €
+20 %
+Pose de verre trempé
+Oui
+5,00 €
+20 %
+Remplacement d'écran
+Oui
+Non fixé
+20 %
+Remplacement de batterie
+Oui
+69,00 €
+20 %
+Transfert de données
+Oui
+19,90 €
+20 %
+Affichage de 1 à 6 sur 6 résultats
+Par page
+10
+25
+50
+100
+Importer des articles fabriqués
+Montreuil · Croix-de-Chavaux
+1 Fichier
+2 Aperçu
+3 Résultat
+4 lignes lues 2 prêtes 1 à vérifier 1 refusées
+N°
+Article fabriqué
+Catégorie
+Prix TTC
+Contrôle
+1
+Pack protection iPhone 16
+Packs
+34,90 €
+Prête
+2
+Pack chargeur voiture
+Packs
+24,90 €
+Prête
+3
+Pack protection iPhone 15
+Packs
+34,90 €
+À vérifier Doublon possible : ce nom existe déjà
+4
+Pack écran
+Packs
+12,5
+Refusée Prix : deux décimales au plus, avec une virgule
+Les lignes refusées sont écartées avec leur raison, les lignes à vérifier restent à cocher : rien n'est créé avant « Importer ».
+Annuler Importer 2 articles fabriqués

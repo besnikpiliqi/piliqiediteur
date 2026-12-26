@@ -1,0 +1,9 @@
+Mot de passe oublié · mot de passe enregistré (v2)
+Annotation de maquette · ne se code pas
+Correction proposée · La phrase « Le propriétaire est prévenu du changement » est retirée quand le propriétaire renouvelle lui-même son mot de passe.
+E6 · le propriétaire qui renouvelle lui-même son mot de passe n'est pas « prévenu » (C11) : la phrase est retirée.
+P PILIQI
+Votre mot de passe est enregistré : vous pouvez vous connecter.
+Toutes vos sessions ouvertes ont été fermées.
+Me connecter
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

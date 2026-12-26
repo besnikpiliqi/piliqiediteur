@@ -1,0 +1,64 @@
+Foyer fiscal · IFU 2026 · aperçu d'une pièce
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu d'une pièce du foyer fiscal, vu par J. Masson, propriétaire de SARL Troc Multimédia : la fenêtre de lecture qui s'ouvre depuis « Ouvrir » de « Ma déclaration de revenus » (option a de Q18.4, non appliquée) ; le même écran existe côté cabinet (N18.7) (missions-du-cabinet.md l. 47).
+Ajout · l'IFU 2026 remis par la société au dirigeant se dépose comme pièce ; l'avis d'impôt sur le revenu déposé par le cabinet se liste comme autre pièce ; PILIQI n'y calcule aucun impôt (missions-du-cabinet.md l. 47).
+Ajout · le dossier du foyer est une donnée du cabinet, chaque consultation inscrite à son journal d'audit (missions-du-cabinet.md l. 46).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ma déclaration de revenus
+Règles fiscales 2027.4 Veille et mises à jour
+Question ouverte : ne s'applique pas ; la décision de l'éditeur du 07/12/2026 s'applique en attendant
+L'option a est dessinée ici seulement, pour la juger. Aucune autre page de la partie 18 ne la montre.
+Ma déclaration de revenus
+Visible par vous seul : ni les comptes « Paie » ni les autres comptes de la société ne la lisent.
+Ma déclaration de revenus 2027
+Échéance à confirmer au calendrier fiscal 2028
+Tenu par Cabinet Exemple, dossier du foyer fiscal
+IFU 2026 remis par Troc Multimédia remis par la société au dirigeant
+Ouvrir
+Avis d'impôt sur le revenu 2026 déposé par le cabinet
+Ouvrir
+PILIQI ne calcule pas l'impôt sur le revenu et ne télétransmet aucune déclaration de revenus.
+IFU 2026
+Foyer fiscal de J. Masson · remis par SARL Troc Multimédia
+SARL Troc Multimédia Société qui a payé les revenus
+Imprimé fiscal unique 2026 J. Masson
+Imprimé fiscal unique · revenus payés en 2026
+Fichier remis : ifu-2026-masson.pdf
+Bénéficiaire
+J. Masson, associé unique et gérant
+Payeur
+SARL Troc Multimédia
+Année des revenus
+2026
+Dividendes payés en 2026
+néant
+Pièce remise par la société au dirigeant, rangée par Cabinet Exemple dans le dossier du foyer fiscal. PILIQI ne lit, ne calcule ni ne contrôle rien de ce document.
+Autres pièces du dossier
+Avis d'impôt sur le revenu 2026 déposé par le cabinet
+Fermer Télécharger

@@ -1,0 +1,328 @@
+Charges · types de charge montrés au comptable · correction
+Annotation de maquette · ne se code pas
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Correction proposée · Page « F14.9-types-de-charge-montres-au-comptable » de la partie 14, corrigée : ce que la règle citée exige. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « CE-2027-11-0655 » devient « FAC-CAB-2027-000291 » : la facture d'honoraires est une facture ordinaire de l'établissement de facturation du cabinet, dans sa série « FAC », jamais numérotée par dossier (F17.12 ; D5 ; cabinets.md l. 56).
+F17.12 · la numérotation par dossier « CE-AAAA-MM-NNNN » n'est pas celle d'une facture de l'établissement : le numéro est celui de sa série.
+Données fixes · le numéro FAC-CAB-2027-000291 est fictif, dans la série FAC de 2027 de Cabinet Exemple · Lyon 2e (code CAB).
+Retiré · l'entrée « Factures reçues » du menu de Jean P., expert-comptable déclaré : il n'a pas d'entrée « Factures reçues », les factures électroniques reçues que la société lui partage se lisent dans « Ventes et achats » et, quand il tient la comptabilité, dans « Pièces » (ecrans.md l. 97 ; facture-electronique.md l. 37).
+Changé · « Paie » → « Rémunérations » : sous le partage « paie », l'expert-comptable déclaré ouvre « Rémunérations » (cabinets.md l. 107).
+Changé · « Juridique » → « Associés et dividendes » : sous le partage « juridique », l'expert-comptable déclaré ouvre « Associés et dividendes » (cabinets.md l. 107).
+Données fixes · FAC-LYS-… passe à FAC-CAB-… : la facture d'honoraires de Cabinet Exemple est une facture ordinaire de son établissement de facturation, Cabinet Exemple · Lyon 2e, code CAB, et le code de l'établissement entre dans le numéro (documents-de-vente.md l. 33 ; societe-et-etablissements.md l. 95 ; production-comptable-du-cabinet.md l. 28 ; donnees-fixes-des-images.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · la ligne « Véhicule de tourisme (achat, location, entretien) » de la grille → deux lignes, « Location d'un véhicule de tourisme » (6135), sans rien de saisi, et « Entretien d'un véhicule de tourisme » (6155), qui garde la charge à valider de novembre, pièce du 25/11/2027 ; l'achat d'un véhicule se saisit sur une ligne cochée « Immobilisation » (charges-et-tva.md l. 32).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Charges
+Charges validées en 2027
+46 943,84 €
+Hors taxes · 92 charges validées
+TVA récupérée
+8 717,50 €
+Sur les charges validées
+À valider par le cabinet
+3
+Déposées par la société
+Renvoyées par le cabinet
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Nantes · Talensac
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Location d'un véhicule de tourisme
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Entretien d'un véhicule de tourisme
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Autres
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI Talensac N° LOY-11 Plateforme agréée
+Nantes · Talensac
+2 520,00 €
+420,00 €
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° FAC-CAB-2027-000291 Plateforme agréée
+Toute la société
+780,00 €
+130,00 €
+! À valider
+Entretien d'un véhicule de tourisme Pièce du 25/11/2027
+Garage du Port N° GP-27-3310 Saisie du client · J. Masson
+Toute la société
+426,00 €
+0,00 € sur 71,00 €
+Écrire les chiffres
+! À valider
+Publicité Pièce du 22/11/2027
+Régie Pub Ouest N° RPO-2027-1187 Plateforme agréée
+Toute la société
+576,00 €
+96,00 €
+Écrire les chiffres
+! À valider
+Autres Pièce du 30/11/2027
+Place de marché en ligne (Irlande) N° PDM-COM-11-2027-TM · établi hors de France Saisie du client · J. Masson
+Toute la société
+412,80 €
+82,56 €
+Écrire les chiffres
+Total du mois
+4 714,80 €
+728,56 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+1 277,11 €
+ventes nettes des avoirs
+TVA déductible
+1 426,00 €
+achats 876,00 € + charges validées 550,00 €
+TVA du mois (réelle)
+-148,89 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+-244,89 €
+avec 178,56 € de TVA de charges à valider
+TVA du trimestre après le report du crédit : 4e trimestre 2027
+TVA collectée
+TVA déductible
+TVA du trimestre
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+5 298,00 €
+3 387,59 €
+1 910,41 €
+600,00 €
+1 310,41 €
+0,00 €
+Estimation, avec les charges à valider
+5 380,56 €
+3 566,15 €
+1 814,41 €
+600,00 €
+1 214,41 €
+0,00 €
+TVA du trimestre 1 910,41 € − crédit reporté 600,00 € = 1 310,41 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.

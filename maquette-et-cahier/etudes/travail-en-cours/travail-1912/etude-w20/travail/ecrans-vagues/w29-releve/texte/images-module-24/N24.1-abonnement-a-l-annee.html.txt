@@ -1,0 +1,84 @@
+Abonnement : payé à l'année
+Annotation de maquette · ne se code pas
+Nouvel écran · page « Abonnement » de SARL Hôtel des Tilleuls, payée à l'année, le 03/12/2027, après la hausse à 40 factures du jour ; état “rempli”
+Ajout · nouvel écran : page « Abonnement » de SARL Hôtel des Tilleuls, payée à l'année, le 03/12/2027, après la hausse à 40 factures du jour ; état « rempli » (abonnements-formules.md l. 39, l. 40, l. 41 ; l. 54, l. 57, l. 60, l. 61 ; QM166, QM168)
+Ajout · la page de départ prise après son changement du lot AB1 ; tout ce qui est de Mobile Express devient Hôtel des Tilleuls (abonnements-formules.md l. 39)
+Ajout · le tableau « Votre année » remplace « Ce mois-ci » : la formule pour l'année payée, et la ligne de la hausse du 03/12/2027 (abonnements-formules.md l. 54, l. 55 ; l. 41)
+Ajout · « Passer à l'année : 15 % de moins » devient « Revenir au paiement chaque mois » (ouvre N24.13-revenir-au-mois-fenetre) (abonnements-formules.md l. 40)
+Ajout · ligne de bande seule : « Q24.1 close le 19/12/2026 : formules, prix et options sont ceux de la page des quatre formules acceptée par l'éditeur ; le prestataire d'encaissement et la plateforme restent des exemples (Q24.4, Q24.5). » ; l'ancienne ligne Q24.1 reste telle quelle au-dessus (abonnements-formules.md l. 46)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls
+HO HÔTEL DES TILLEULS SIREN 002 233 443
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Intégrations
+Abonnement
+SARL Hôtel des Tilleuls
+Abonnement
+Factures de PILIQI
+Votre abonnement
+Formule Complète · à l'année, jusqu'au 05/02/2028
+Actif
+70,55 € HT par mois, payés à l'année : 846,60 € HT pour douze mois, 15 % de moins compris ; la Complète, avec 1 établissement, 3 comptes et 20 factures compris ; votre option : 20 factures en plus.
+Vos factures ce mois-ci : 4 sur 40 au 03/12/2027
+Changer votre formule et vos options Revenir au paiement chaque mois
+Votre année
+Du 06/02/2027 au 05/02/2028 · état au 03/12/2027.
+Ligne
+Période
+Jours ou nombre
+HT
+Taux
+Formule Complète · avec Hôtel des Tilleuls HTL · Métropole (siège)
+du 06/02/2027 au 05/02/2028
+12 mois
+805,80 €
+20 %
+Factures en plus 40 par mois, dont 20 comprises
+du 03/12/2027 au 05/02/2028
+65 jours sur 365
+7,27 €
+20 %
+Total HT
+813,07 €
+TVA
+162,61 €
+Total TTC
+975,68 €
+Factures au-delà : chaque mois, 0,30 € HT la facture, sans remise, sur une facture du 1er du mois suivant.
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••6620
+Référence unique du mandat (RUM) PLQ-HT-000402
+Signé le 06/02/2027 sur la page de Prestataire d'encaissement (fictif)
+Changer
+Prochaine facture
+L'année se paie d'avance : sa facture part le premier jour de l'année payée et se prélève à son échéance.
+Année payée facture T4W8HN2Q6ZKD9R3V-000001 du 06/02/2027 · 966,96 € TTC · payée le 20/02/2027
+Hausse du 03/12/2027 facture T4W8HN2Q6ZKD9R3V-000004 · 8,72 € TTC · prélèvement prévu le 17/12/2027
+Prochaine année 06/02/2028
+Montant prévu 846,60 € HT, 1 015,92 € TTC
+Prélèvement prévu 20/02/2028
+Voir les factures de PILIQI
+Votre contrat
+Payé à l'année : la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé.
+Début 06/02/2027, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé
+Résilier l'abonnement

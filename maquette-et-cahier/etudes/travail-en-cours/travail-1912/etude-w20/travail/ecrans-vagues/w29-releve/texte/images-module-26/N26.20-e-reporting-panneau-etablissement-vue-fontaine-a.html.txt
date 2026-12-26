@@ -1,0 +1,128 @@
+E-reporting · administrateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · E-reporting · administrateur : l'écran « E-reporting » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux (comptes-et-equipe.md l. 37 à l. 39 ; ecrans.md l. 101).
+Ajout · l'établissement est celui de la session, Montreuil · Croix-de-Chavaux : la liste ne montre que ses lignes, jamais celles d'un autre établissement (isolation-et-lectures.md l. 28).
+Ajout · l'écran n'a aucun bouton d'écriture : les totaux préparés se lisent, sans transmission (ecrans.md l. 101).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+Les totaux journaliers des ventes aux particuliers, préparés chaque nuit pour la plateforme agréée. Ils ne sont pas encore transmis : la transmission s'ouvrira avec la plateforme, à l'étape 2.
+Journées préparées 51 Aperçus, pas encore transmis
+Ce mois-ci 4 696,35 € de base HT · 939,28 € de TVA
+TVA déclarée 15 545,43 € sur 77 723,42 € de base HT
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Journée ↓
+Numéro ↕
+Base HT déclarée ↕
+TVA déclarée ↕
+Statut
+Actions
+02/12/2027
+ER-MTR-2027-0051
+2 214,74 €
+442,97 €
+Aperçu, non transmis
+01/12/2027
+ER-MTR-2027-0050
+2 481,61 €
+496,31 €
+Aperçu, non transmis
+30/11/2027
+ER-MTR-2027-0049
+1 646,67 €
+329,34 €
+Aperçu, non transmis
+29/11/2027
+ER-MTR-2027-0048
+1 192,26 €
+238,45 €
+Aperçu, non transmis
+27/11/2027
+ER-MTR-2027-0047
+2 003,59 €
+400,71 €
+Aperçu, non transmis
+26/11/2027
+ER-MTR-2027-0046
+2 004,33 €
+400,88 €
+Aperçu, non transmis
+25/11/2027
+ER-MTR-2027-0045
+1 657,50 €
+331,52 €
+Aperçu, non transmis
+24/11/2027
+ER-MTR-2027-0044
+55,50 €
+11,10 €
+Aperçu, non transmis
+23/11/2027
+ER-MTR-2027-0043
+1 479,66 €
+295,94 €
+Aperçu, non transmis
+22/11/2027
+ER-MTR-2027-0042
+492,99 €
+98,61 €
+Aperçu, non transmis
+20/11/2027
+ER-MTR-2027-0041
+1 691,99 €
+338,43 €
+Aperçu, non transmis
+19/11/2027
+ER-MTR-2027-0040
+1 402,57 €
+280,56 €
+Aperçu, non transmis
+Affichage de 1 à 25 sur 51 résultats Base HT : 77 723,42 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

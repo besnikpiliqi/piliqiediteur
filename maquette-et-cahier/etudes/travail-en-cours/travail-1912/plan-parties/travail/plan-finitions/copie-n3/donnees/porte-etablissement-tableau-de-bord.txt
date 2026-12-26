@@ -1,0 +1,73 @@
+etablissement/tableau-de-bord : 68 problème(s) ; 1 avis ; règles au commit : non noté ; taille assemblée : 35823 (cible 34500, limite 40000)
+annexes : tableau-de-bord.donnees-2.md 27575, tableau-de-bord.donnees.md 24322, tableau-de-bord.ecrans-2.md 19485, tableau-de-bord.ecrans.md 25807
+citations : abregee 45, id 178, plage 20, sans_ligne 16
+problèmes par contrôle : C04 1, C06 2, C10 1, C11 4, C14 2, C15 2, C16 2, C18 21, C19 3, C21 3, C22 2, C23 3, C26 22
+PROBLÈME	[C10] commit des règles non noté (ligne « Règles au commit : `<sha>`. » sous le titre)
+PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant entre accents graves (`fichier.md:N`) au lieu de fichier.md:N : tableau-de-bord.md:13, tableau-de-bord.md:13, tableau-de-bord.md:14, tableau-de-bord.md:15, tableau-de-bord.md:16, tableau-de-bord.md:18, tableau-de-bord.md:18, tableau-de-bord.md:37, tableau-de-bord.md:43, tableau-de-bord.md:44, tableau-de-bord.md:56, tableau-de-bord.md:92 … (+166)
+PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans son fichier (:N) au lieu de fichier.md:N : tableau-de-bord.md:15, tableau-de-bord.md:138, tableau-de-bord.md:139, tableau-de-bord.md:141, tableau-de-bord.md:142, tableau-de-bord.md:143, tableau-de-bord.md:144, tableau-de-bord.md:152, tableau-de-bord.donnees-2.md:7, tableau-de-bord.donnees-2.md:7, tableau-de-bord.donnees-2.md:7, tableau-de-bord.donnees-2.md:7 … (+33)
+PROBLÈME	[C11] 20 citation(s) de forme refusée, plage (N–M) au lieu de deux identifiants fichier.md:N à fichier.md:M : tableau-de-bord.md:5, tableau-de-bord.md:24, tableau-de-bord.md:56, tableau-de-bord.md:150, tableau-de-bord.donnees-2.md:7, tableau-de-bord.donnees-2.md:11, tableau-de-bord.donnees-2.md:21, tableau-de-bord.donnees-2.md:34, tableau-de-bord.donnees.md:3, tableau-de-bord.donnees.md:14, tableau-de-bord.donnees.md:16, tableau-de-bord.donnees.md:37 … (+8)
+PROBLÈME	[C11] 16 citation(s) de forme refusée, fichier de thème nommé sans ligne (renvoi qui ne mènera plus nulle part) : tableau-de-bord.md:44, tableau-de-bord.md:108, tableau-de-bord.md:129, tableau-de-bord.md:145, tableau-de-bord.donnees-2.md:24, tableau-de-bord.donnees-2.md:94, tableau-de-bord.donnees.md:3, tableau-de-bord.donnees.md:3, tableau-de-bord.donnees.md:82, tableau-de-bord.ecrans-2.md:351, tableau-de-bord.ecrans.md:3, tableau-de-bord.ecrans.md:14 … (+4)
+PROBLÈME	[C18] section 8 : ligne « Lot de la partie : Lxx » absente (« Lot de la partie : aucun » pour une partie à qui le découpage ne donne aucun lot)
+PROBLÈME	[C18] section 8 : sous-section « ### Noms pris et leur lot » absente
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : CaissesOuvertes (lot présumé L24, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : DernieresVentes (lot présumé L21, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : FacturesAEncaisser (lot présumé L22, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : GardeDesFonctions (lot présumé L90, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : LignesDesAchatsValides (lot présumé L17, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : LireLesTotauxDesVentes (lot présumé L21, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : PreferencesDuTableauDeBord (lot présumé L29, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : PreuvesEtVisasASuivre (lot présumé L21, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : StockASurveiller (lot présumé L17, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_a_encaisser (lot présumé L22, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_achats_jour (lot présumé L17, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_avoirs_ouverts (lot présumé L23, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_clients_jour (lot présumé L21, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_encaissements_jour (lot présumé L22, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_produits_jour (lot présumé L21, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_stock_jour (lot présumé L17, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_ventes_jour (lot présumé L21, registre)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : totaux_ventes_taux_jour (lot présumé L21, registre)
+PROBLÈME	[C18] 4 nom(s) pris d’un lot plus tardif que L29 (ordre de cahier/5 § 3.1) sans « arrive avec Lxx ; d'ici là … » : AnonymiserLesFiches (L80, registre), FichesAAnonymiser (L80, registre), QuestionsDesPieces (L49, registre), TvaDeLaPeriode (L35, registre)
+PROBLÈME	[C14] tableau-de-bord.donnees.md : titre « Tables d'autres parties écrites » au lieu de « Tables écrites »
+PROBLÈME	[C14] tableau-de-bord.donnees.md : tableau « Tables écrites » de colonnes « Table | Action de la partie qui la tient | Geste » au lieu de « Table | Partie propriétaire | Action appelée | Étapes »
+PROBLÈME	[C15] tableau-de-bord.donnees.md : preferences_tableau_de_bord : aucune action appelée nommée
+PROBLÈME	[C15] tableau-de-bord.donnees.md : clients : aucune action appelée nommée
+PROBLÈME	[C19] tableau-de-bord.donnees.md : tableau de droits hors de la forme geste × rôle (première colonne « Compte »)
+PROBLÈME	[C19] tableau-de-bord.ecrans.md : tableau des droits « Gestes » : colonne(s) hors de la liste fermée des rôles (P, A, R, V, O, M, SG, CM, CC, AST, CO, GP, JU, EC, OP, AE, VI) : P+, P−, AT, AS, C
+PROBLÈME	[C19] 4 variante(s) de rôle du type P+ ou P− : la condition va dans la cellule
+PROBLÈME	[C21] section 9 : 17 point(s) sans « Recommandation : » : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17
+PROBLÈME	[C21] section 9 : 17 point(s) sans « Option (a), appliquée en attendant » : 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17
+PROBLÈME	[C21] section 9 : 6 point(s) sans règle citée fichier.md:N : 8, 10, 11, 14, 16, 17
+PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles (comptes-et-equipe.md:33 : le propriétaire a d'office les autorisations de vente dans chaque établissement de sa société, sans case), écrit 10 fois : tableau-de-bord.md:32, tableau-de-bord.md:99, tableau-de-bord.md:115, tableau-de-bord.donnees.md:10, tableau-de-bord.donnees.md:28, tableau-de-bord.donnees.md:87, tableau-de-bord.ecrans-2.md:331, tableau-de-bord.ecrans.md:57, tableau-de-bord.ecrans.md:115, tableau-de-bord.ecrans.md:117
+PROBLÈME	[C22] « Je facture moi-même ici », retiré des règles (comptes-et-equipe.md:34 : dans un établissement d'un cabinet, le propriétaire a d'office « Facturer », sans case), écrit 1 fois : tableau-de-bord.donnees.md:35
+PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'é) : la partie en parle (2 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
+PROBLÈME	[C23] décision annoncée W30 (Ce que dépose le cabinet lié chez son client compte dans la place de la société cliente, mais ne s'y refuse jamais faute de place, et la place propre du cabinet) : la partie en parle (1 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
+PROBLÈME	[C23] décision annoncée W30 (Le cabinet d'expertise comptable est gratuit : aucun abonnement, aucune facture de PILIQI ; abonnements-formules.md:27 et abonnements.md:32 lui donnent encore u) : la partie en parle (3 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_ventes_jour : colonnes lues sans accents graves (« HT et TTC nets des avoirs, nombres de tickets, de factures e »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_ventes_taux_jour : colonnes lues sans accents graves (« base et TVA nettes par taux, territoire et nature »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_encaissements_jour : colonnes lues sans accents graves (« encaissé, contre-passé, crédit d'avoir utilisé, remboursé, d »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_produits_jour, totaux_clients_jour : colonnes lues sans accents graves (« quantité, HT, coût de sortie par produit ; HT net par client »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_achats_jour : colonnes lues sans accents graves (« HT des achats validés et des avoirs fournisseur, TVA déducti »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_stock_jour : colonnes lues sans accents graves (« valeur à la fin du jour ; une ligne par jour qui a un mouvem »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_a_encaisser : colonnes lues sans accents graves (« nombre, restant dû, dont contre-passé, par vendeur, jour d'é »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : totaux_avoirs_ouverts : colonnes lues sans accents graves (« nombre et montant restant »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : factures_achat, lignes_achat : colonnes lues sans accents graves (« jour, produit, quantité, coût unitaire net en centimes ; nom »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : fournisseurs : colonnes lues sans accents graves (« identifiant et seul nom, archivés compris, des fournisseurs  »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : fiches_stock : colonnes lues sans accents graves (« brouillons, dons sans attestation, dernier inventaire comple »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : clients : colonnes lues sans accents graves (« nom ; dernière activité, nombre de documents (factures et de »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : preuves_operation, bordereaux_detaxe, visas_detaxe : colonnes lues sans accents graves (« état et échéance de preuve, bordereau et date limite du visa »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : transmissions_pdp : colonnes lues sans accents graves (« factures reçues à traiter seulement : direction reçue, statu »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : remboursements_signales, paiements_en_ligne : colonnes lues sans accents graves (« remboursements à noter ou en échec (colonne de l'échec deman »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : questions_pieces : colonnes lues sans accents graves (« questions des pièces que le compte voit : nombre, date atten »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : demandes_personnes : colonnes lues sans accents graves (« demandes notées depuis une fiche de l'établissement »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : etablissements : colonnes lues sans accents graves (« nom, territoire (calendrier, TVA), activités cochées, état »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : societes : colonnes lues sans accents graves (« état (lecture seule, suspendue), type »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : regimes_tva_societe : colonnes lues sans accents graves (« régime au jour, choisi ou non »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : fonctions_societe : colonnes lues sans accents graves (« par la seule garde commune »)
+PROBLÈME	[C26] tableau-de-bord.donnees.md : affectations, autorisations_affectations : colonnes lues sans accents graves (« rôle, « Je vends moi-même ici », cases »)
+PROBLÈME	[C16] garde GardeDesFonctions sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde GardeDesFonctions sans test de concurrence qui la nomme
+PROBLÈME	[C04] 35823 caractères assemblés, cible 34500 (36000 moins une marge de 1500)
+PROBLÈME	[C06] table reprises_totaux sans sa fiche (titre « ### reprises_totaux »)
+PROBLÈME	[C06] table reprises_totaux_societe sans sa fiche (titre « ### reprises_totaux_societe »)
+AVIS	[C03] paths du fichier remplacés par ceux du découpage

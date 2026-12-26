@@ -1,0 +1,98 @@
+Fiche d'une écriture · validée et lettrée
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche de l'écriture AC 000118 du dossier 0427 Atelier Morel, vue par Inès B., collaboratrice comptable : pièce, lignes, auteur, dates, lettrage, extourne.
+Ajout · cet écran n'existe pas : la fiche d'une écriture se lit depuis « Écritures » ; journal, numéro, date, date d'origine, pièce ouvrable si le lecteur la voit, lignes, auteur, dates de saisie et de validation, lettrage de chaque ligne.
+Ajout · « Extourner » (pour les rôles qui valident) puis « Saisir la correction » : une écriture validée ne se modifie jamais (PCG, art. 1031-3) ; l'extourne est une écriture liée.
+Ajout · l'écriture est désignée par son uuid, jamais par son numéro interne ; le numéro affiché est celui du journal (equipe-du-cabinet.md l. 45).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Q16.6, recommandation appliquée (a) · les brouillards du dossier sont marqués « en cours » pour la société : la fiche garde l'historique de chaque modification.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Journaux du dossier 0427, ceux de la règle (mêmes règles que la société ; propositions bâties par ses règles de génération, qui donnent son journal à chaque écriture) : « AC » → « AC-ATM » (« AC 000118 » → « AC-ATM 000118 »), « BQ » → « BQ01 » (« BQ 000431 » → « BQ01 000431 », le paiement de la ligne lettrée) ; « OD » et « AN » restent. Les comptes de six chiffres restent : plan standard du cabinet (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25 ; comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 91).
+Changé · Fiche de l'écriture : « AC-ATM 000118 » devient « CH 000049 » (fil d'Ariane, titre et « Journal et numéro ») ; « Facture Quincaillerie Martel QM-5631 » devient « Charge Quincaillerie Martel QM-5631 » ; « Date de l'écriture 10/11/2027 » devient « Date de l'écriture 09/11/2027 » (la date de sa pièce ; « Date d'origine 09/11/2027 » reste) ; « Pièce Facture électronique QM-5631 du 09/11/2027 » devient « Pièce QM-5631 du 09/11/2027 · déposée par le client » (comme R16.3) ; « 602000 Achats d'approvisionnements » devient « 606300 Fournitures d'entretien et de petit équipement » ; « Saisie le 10/11/2027 à 09:42 par Inès B., Cabinet Exemple · Brouillard proposé depuis la facture reçue » devient « Proposée par PILIQI depuis la charge » (une écriture générée naît validée, jamais au brouillard) ; « Validée le 10/11/2027 à 10:05 par Inès B., Cabinet Exemple · Rôle : collaboratrice comptable » devient « Validée le 10/11/2027 à 10:05 par Paul R., Cabinet Exemple · Rôle : chef de mission » ; « (partiel) du 29/11/2027 · Paiement BQ01 000431 de 100,00 € · il reste 123,80 € à lettrer » devient « (total) du 25/11/2027 · Paiement BQ01 000431 de 223,80 € », le règlement du 25/11/2027 que montre la comptabilité de la société (E16.1) ; les lignes de cette bande qui donnent « AC 000118 » ou « AC-ATM 000118 » ne valent plus (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 ; QM46, option a ; comptabilite.md l. 25 ; production-comptable-du-cabinet.md l. 23 ; donnees-fixes-des-images.md l. 121).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Écritures › CH 000049
+Écriture CH 000049 · Charge Quincaillerie Martel QM-5631
+Journal et numéro CH 000049
+Date de l'écriture 09/11/2027
+Date d'origine 09/11/2027
+État Validée
+Pièce QM-5631 du 09/11/2027 · déposée par le client · Quincaillerie Martel Ouvrir la pièce
+Lignes
+Compte Libellé du compte Débit Crédit
+606300
+Fournitures d'entretien et de petit équipement
+186,50 €
+–
+445660
+TVA déductible
+37,30 €
+–
+401000
+Fournisseurs Quincaillerie Martel
+–
+223,80 €
+Totaux
+223,80 €
+223,80 €
+Équilibrée : débit et crédit de 223,80 €.
+Auteur et dates
+Proposée par PILIQI depuis la charge
+Validée le 10/11/2027 à 10:05 par Paul R., Cabinet Exemple Rôle : chef de mission
+Lettrage de la ligne 401000 · code gh (total) du 25/11/2027 Paiement BQ01 000431 de 223,80 €
+Extourne
+Cette écriture n'est pas extournée.
+Extourner Saisir la correction
+« Extourner » crée une écriture inverse liée à celle-ci, jamais un effacement ; « Saisir la correction » ouvre la saisie d'une nouvelle écriture.

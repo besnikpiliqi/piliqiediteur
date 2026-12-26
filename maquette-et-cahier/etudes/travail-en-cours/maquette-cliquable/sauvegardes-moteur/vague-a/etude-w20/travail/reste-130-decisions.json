@@ -1,0 +1,1010 @@
+[
+ {
+  "partie": "10",
+  "page": "N10.1-confirmation-supprimer-charge-charge-valider-cha",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-confirmation-supprimer-charge-charge-valider-cha-apres",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-fenetre-piece-charge-apercu-piece-detail-charge",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou-apres",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge-apres",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.11-trajet-dans-les-charges",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.11-trajet-dans-les-charges-refus-carte-grise",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.11-trajet-dans-les-charges-sans-trajet",
+  "index": 30,
+  "libelle": "Ajouter un type",
+  "decision": "hors",
+  "raison": "« Ajouter un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-confirmation-supprimer-charge-charge-valider-cha",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-confirmation-supprimer-charge-charge-valider-cha-apres",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-fenetre-piece-charge-apercu-piece-detail-charge",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou-apres",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge-apres",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.11-trajet-dans-les-charges",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.11-trajet-dans-les-charges-refus-carte-grise",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "10",
+  "page": "N10.11-trajet-dans-les-charges-sans-trajet",
+  "index": 31,
+  "libelle": "Supprimer un type",
+  "decision": "hors",
+  "raison": "« Supprimer un type » ouvre la fenêtre déjà dessinée en partie 9 pour la même société (E9.7)",
+  "cible_hors": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 37,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 42,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 48,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 58,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 64,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 37,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 42,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 48,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 58,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 64,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-fermet",
+  "index": 37,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-fermet",
+  "index": 42,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-fermet",
+  "index": 56,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 37,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 42,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 48,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 54,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 60,
+  "libelle": "Changer de SIRET",
+  "decision": "hors",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.2)",
+  "cible_hors": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 43,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 49,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 59,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+  "index": 65,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 43,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 49,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 59,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+  "index": 65,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-fermet",
+  "index": 43,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-fermet",
+  "index": 57,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 43,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 49,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 55,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "24",
+  "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+  "index": 61,
+  "libelle": "Indiquer comme principal",
+  "decision": "hors",
+  "raison": "« Indiquer comme principal » ouvre l’écran déjà dessiné pour C. Ferrand, même compte (N1.1)",
+  "cible_hors": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "partie": "1b",
+  "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+  "index": 28,
+  "libelle": "Changer de SIRET",
+  "decision": "page",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné de la même partie, même compte (N1.2)",
+  "cible": "N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "1b",
+  "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+  "index": 28,
+  "libelle": "Changer de SIRET",
+  "decision": "page",
+  "raison": "« Changer de SIRET » ouvre l’écran déjà dessiné de la même partie, même compte (N1.2)",
+  "cible": "N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "partie": "1",
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "index": 40,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "index": 46,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "index": 52,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+  "index": 40,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+  "index": 46,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+  "index": 52,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+  "index": 40,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+  "index": 45,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+  "index": 51,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-suspendre-compte-etablissement-confirmation",
+  "index": 40,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-suspendre-compte-etablissement-confirmation",
+  "index": 46,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-suspendre-compte-etablissement-confirmation",
+  "index": 52,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+  "index": 40,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+  "index": 50,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-retirer-compte-societe-confirmation",
+  "index": 40,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-retirer-compte-societe-confirmation",
+  "index": 46,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-retirer-compte-societe-confirmation",
+  "index": 52,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-retirer-compte-societe-confirmation-apres",
+  "index": 40,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-retirer-compte-societe-confirmation-apres",
+  "index": 47,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "1",
+  "page": "N1-reactiver-compte-suspendu-confirmation",
+  "index": 41,
+  "libelle": "Redonner l’accès",
+  "decision": "hors",
+  "raison": "« Redonner l’accès » ouvre la fenêtre déjà dessinée pour la Maison Ferrand, même côté société (N1.3)",
+  "cible_hors": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "partie": "11",
+  "page": "N11.9-travail-inventaire-repris-sans-objet-faire-avant",
+  "index": 30,
+  "libelle": "Sans objet",
+  "decision": "page",
+  "raison": "« Sans objet » ouvre la fenêtre du motif déjà dessinée, même compte (N11.9)",
+  "cible": "N11.9-sans-objet-avec-motif"
+ },
+ {
+  "partie": "11",
+  "page": "N11.9-travail-inventaire-repris-sans-objet-faire-avant",
+  "index": 33,
+  "libelle": "Sans objet",
+  "decision": "page",
+  "raison": "« Sans objet » ouvre la fenêtre du motif déjà dessinée, même compte (N11.9)",
+  "cible": "N11.9-sans-objet-avec-motif"
+ },
+ {
+  "partie": "06",
+  "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+  "index": 34,
+  "libelle": "Vérifier la signature",
+  "decision": "page",
+  "raison": "« Vérifier la signature » mène à la fiche du mois qui montre la signature intacte, même compte (N6.5)",
+  "cible": "N6.5-fiche-d-un-mois-signature-intacte"
+ },
+ {
+  "partie": "18",
+  "page": "E18.1-apercu-compte-rendu-dsn-societe",
+  "index": 33,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’un autre mois de l’historique, derrière la fenêtre : la même fenêtre d’aperçu du compte rendu (autre exemple)",
+  "cible": "E18.1-apercu-compte-rendu-dsn-societe"
+ },
+ {
+  "partie": "18",
+  "page": "E18.1-apercu-compte-rendu-dsn-societe",
+  "index": 34,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’un autre mois de l’historique, derrière la fenêtre : la même fenêtre d’aperçu du compte rendu (autre exemple)",
+  "cible": "E18.1-apercu-compte-rendu-dsn-societe"
+ },
+ {
+  "partie": "18",
+  "page": "E18.1-apercu-compte-rendu-dsn-societe",
+  "index": 35,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’un autre mois de l’historique, derrière la fenêtre : la même fenêtre d’aperçu du compte rendu (autre exemple)",
+  "cible": "E18.1-apercu-compte-rendu-dsn-societe"
+ },
+ {
+  "partie": "06",
+  "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+  "index": 4,
+  "libelle": "LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.15-a-emettre",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.15-a-emettre-vide",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.13-modeles-repetes",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.13-modeles-repetes-vide",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.14-modele-repete",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.14-modele-repete-nouveau",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.15-a-emettre-refus-prix-fixe",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.13-modeles-repetes-vendeur",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "06",
+  "page": "N6.14-modele-repete-refus-prix",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "08",
+  "page": "N8.7-liste-emettre-brouillons-factures-etablissement",
+  "index": 4,
+  "libelle": "LO Lorient · Location MOBILE EXPRESS · LOR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "08",
+  "page": "N8.7-liste-emettre-brouillons-factures-etablissement-apres",
+  "index": 4,
+  "libelle": "LO Lorient · Location MOBILE EXPRESS · LOR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "08",
+  "page": "N8.8-apercu-pdf-contrat-location",
+  "index": 4,
+  "libelle": "LO Lorient · Location MOBILE EXPRESS · LOR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "08",
+  "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+  "index": 4,
+  "libelle": "VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "08",
+  "page": "N8.11-apercu-pdf-note-provisoire-sejour",
+  "index": 4,
+  "libelle": "VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.11-produits-groupes-par-modele",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.12-fiche-modele",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.12-fiche-modele-detacher",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.12-fiche-modele-vide",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.13-saisie-en-grille-achat",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.13-saisie-en-grille-achat-vide",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "19",
+  "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+  "index": 4,
+  "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "26",
+  "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+  "index": 20,
+  "libelle": "Coordonnées",
+  "decision": "hors_menu",
+  "raison": "entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté"
+ },
+ {
+  "partie": "18",
+  "page": "E18.2-apercu-document-juridique-depose-societe",
+  "index": 33,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’un autre document juridique, derrière la fenêtre : la même fenêtre d’aperçu (autre exemple)",
+  "cible": "E18.2-apercu-document-juridique-depose-societe"
+ },
+ {
+  "partie": "18",
+  "page": "E18.2-apercu-document-juridique-depose-societe",
+  "index": 34,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’un autre document juridique, derrière la fenêtre : la même fenêtre d’aperçu (autre exemple)",
+  "cible": "E18.2-apercu-document-juridique-depose-societe"
+ },
+ {
+  "partie": "18",
+  "page": "E18.2-apercu-document-juridique-depose-societe",
+  "index": 35,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’un récépissé de formalité, derrière la fenêtre : la fenêtre d’aperçu d’un document juridique (autre exemple)",
+  "cible": "E18.2-apercu-document-juridique-depose-societe"
+ },
+ {
+  "partie": "18",
+  "page": "N18.2-fenetre-noter-formalite-cote-societe",
+  "index": 53,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’un document juridique, derrière la fenêtre : sa fenêtre d’aperçu",
+  "cible": "E18.2-apercu-document-juridique-depose-societe"
+ },
+ {
+  "partie": "18",
+  "page": "N18.2-fenetre-noter-formalite-cote-societe",
+  "index": 54,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’un document juridique, derrière la fenêtre : sa fenêtre d’aperçu",
+  "cible": "E18.2-apercu-document-juridique-depose-societe"
+ },
+ {
+  "partie": "18",
+  "page": "N18.2-fenetre-noter-formalite-cote-societe",
+  "index": 55,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » du récépissé d’une formalité, derrière la fenêtre : la fenêtre d’aperçu d’un document juridique (autre exemple)",
+  "cible": "E18.2-apercu-document-juridique-depose-societe"
+ },
+ {
+  "partie": "18",
+  "page": "Q18.4-apercu-piece-foyer-fiscal-societe",
+  "index": 29,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’une autre pièce du foyer fiscal, derrière la fenêtre : la même fenêtre d’aperçu (autre exemple)",
+  "cible": "Q18.4-apercu-piece-foyer-fiscal-societe"
+ },
+ {
+  "partie": "18",
+  "page": "Q18.4-apercu-piece-foyer-fiscal-societe",
+  "index": 30,
+  "libelle": "Ouvrir",
+  "decision": "page",
+  "raison": "« Ouvrir » d’une autre pièce du foyer fiscal, derrière la fenêtre : la même fenêtre d’aperçu (autre exemple)",
+  "cible": "Q18.4-apercu-piece-foyer-fiscal-societe"
+ }
+]

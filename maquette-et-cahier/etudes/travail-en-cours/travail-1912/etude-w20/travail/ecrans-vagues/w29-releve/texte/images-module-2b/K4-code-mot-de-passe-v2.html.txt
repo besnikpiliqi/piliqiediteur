@@ -1,0 +1,49 @@
+Le code du courrier · mot de passe de l'inscription (v2)
+Annotation de maquette · ne se code pas
+Ajout · Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+E4 · les règles du mot de passe à deux voies sous « Confirmation du mot de passe » (M32).
+Par cohérence, cette page porte aussi les deux cases, l'information PC0b et l'anti-robot de la saisie (c'est la même page que K1).
+Q6 , choix par défaut a : règles à deux voies.
+Q7 , choix par défaut a : anti-robot.
+P PILIQI
+Déjà inscrit ? Se connecter
+Saisir le code du courrier
+Saisissez le SIREN et le code imprimés sur le courrier recommandé. La personne qui saisit ce code devient propriétaire de l'inscription de la société.
+Le courrier recommandé Le code, au format XXXX-XXXX-XXXX, est imprimé sous le QR code du courrier, qui ouvre cette page avec le SIREN déjà rempli.
+SIREN
+[CHAMP 006 371 298]
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP K7QM-4D9X-2WPA]
+Votre compte
+Si vous avez inscrit la société, saisissez l'adresse e-mail et le mot de passe de votre inscription : vos comptes restent. Sinon, choisissez votre adresse e-mail et votre mot de passe : vous devenez propriétaire, et les comptes créés avant vous sont retirés de la société ; votre adresse ne servira à vous connecter qu'une fois confirmée par le lien qui lui sera envoyé.
+Adresse e-mail
+[CHAMP [adresse masquée]]
+Mot de passe
+[CHAMP ••••••••••]
+Ce n'est pas le mot de passe de l'inscription faite avec cette adresse : saisissez-le, ou choisissez une autre adresse.
+Confirmation du mot de passe (si vous le choisissez maintenant)
+[CHAMP ]
+Si vous choisissez votre compte maintenant
+Choisissez l'une des deux voies
+i
+La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n'est interrogé.
+Voie courte
+Au moins 8 caractères
+Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux
+ou
+Voie longue
+Au moins 15 caractères
+Aucune autre règle de composition
+Pas un seul caractère répété
+Pas une suite de chiffres
+Pas un mot de passe courant
+Jusqu'à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.
+Ce que vous acceptez
+[CASE] J'accepte les conditions générales d'utilisation de PILIQI. Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées.
+[CASE] Je déclare agir pour cette entreprise. Seule la saisie du code du courrier recommandé en fait la preuve.
+Vos données. L'éditeur de PILIQI, [dénomination de l'éditeur] , est responsable de leur traitement. Il utilise votre adresse e-mail et votre mot de passe (gardé haché) pour créer votre compte de propriétaire et vous connecter. Il garde la preuve de la saisie du code et de votre acceptation des conditions. Ses bases : le contrat et son intérêt légitime. Durées, droits et réclamation à la CNIL : voir la politique de confidentialité .
+Vérification anti-robot faite Calculée par votre navigateur, en quelques secondes. Rien n'est envoyé à un site extérieur.
+Faite
+Valider
+Vous n'avez plus le courrier ? Me connecter pour demander un nouveau courrier
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

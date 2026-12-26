@@ -1,0 +1,128 @@
+{
+ "lot": "W25c",
+ "ecrans": [
+  {
+   "id": "W25c-1",
+   "ecran": "Page « Régime de TVA » de la société Cabinet Exemple, dans son administration, vue par Claire D. : même écran que celui de la société Lebrun (N3.1), avec les données de Cabinet Exemple (société d'expertise comptable à l'IS, prestations de services) ; aucun régime encore choisi, le choix à faire ; son bouton d'enregistrement mène à la page -apres (régime enregistré, l'étape cochée).",
+   "page_nouvelle": "R13.1-regime-de-tva-societe-du-cabinet",
+   "dossier": "images-module-13",
+   "depart": {
+    "page": "R13.1-accueil-proprietaire-etapes-depliees",
+    "chemin": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html",
+    "compte": "Claire D., propriétaire du cabinet (espace du cabinet)",
+    "libelle": "Choisir le régime de TVA",
+    "menu": "contenu"
+   },
+   "raison": "tva-exigible-et-regimes.md (régimes de TVA, choix avant toute opération réelle) ; ecrans.md (passage de la propriétaire du cabinet à l'administration de sa société)",
+   "modeles_vus_par_un_autre_compte": [
+    "03:N3.1-regime-de-tva",
+    "26:N25.2-administration-societe-cabinet-vue-proprietaire",
+    "roles:REF-14-menu-proprietaire-administration-du-cabinet"
+   ],
+   "autres_boutons": [
+    "R13.1-accueil-cabinet-non-actif #35 et #36, R13.1-accueil-sans-dossier #35 (même libellé)"
+   ]
+  },
+  {
+   "id": "W25c-2",
+   "ecran": "Page « Votre TVA avant PILIQI : avez-vous un crédit de TVA ? » (crédit de TVA de départ) de la société Cabinet Exemple, dans son administration, vue par Claire D. : même écran que N3.5 de la société Lebrun, rempli d'un exemple ; son bouton principal mène à la page -apres (réponse enregistrée).",
+   "page_nouvelle": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+   "dossier": "images-module-13",
+   "depart": {
+    "page": "R13.1-accueil-proprietaire-etapes-depliees",
+    "chemin": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html",
+    "compte": "Claire D., propriétaire du cabinet (espace du cabinet)",
+    "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+    "menu": "contenu"
+   },
+   "raison": "declaration-de-tva.md l. 19 ; prorata-et-credit-de-tva.md (crédit de TVA de départ)",
+   "modeles_vus_par_un_autre_compte": [
+    "03:N3.5-saisie-ou-modification-credit-tva-depart-societe",
+    "03:N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+    "26:N25.2-administration-societe-cabinet-vue-proprietaire"
+   ],
+   "autres_boutons": [
+    "« Répondre » de R13.1-accueil-cabinet-non-actif #38"
+   ]
+  },
+  {
+   "id": "W25c-3",
+   "ecran": "Page « Établissements » de l'administration de la société Cabinet Exemple, vue par Claire D. : la liste de ses établissements (au moins Lyon 2e, où il facture ses honoraires), comme la page des établissements d'une société.",
+   "page_nouvelle": "R13.5-etablissements-societe-du-cabinet",
+   "dossier": "images-module-13",
+   "depart": {
+    "page": "R13.5-identite-du-cabinet",
+    "chemin": "images-module-13/R13.5-identite-du-cabinet.html",
+    "compte": "Claire D., propriétaire du cabinet (espace du cabinet)",
+    "libelle": "Gérer dans l’administration",
+    "menu": "contenu"
+   },
+   "raison": "societe-et-etablissements.md (établissements, SIRET) ; cabinets.md (le cabinet a au moins un établissement, où il facture ses honoraires)",
+   "modeles_vus_par_un_autre_compte": [
+    "25:N25.4-fiche-societe-validee-etablissements",
+    "1b:N1.1-etablissements-indiquer-comme-principal",
+    "26:N25.2-administration-societe-cabinet-vue-proprietaire"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25c-4",
+   "ecran": "Page « Mon temps » de Claire D. dans l'espace du cabinet : même écran que celui d'Inès B. (N17.4), avec ses dossiers et sa semaine.",
+   "page_nouvelle": "R17.1-mon-temps-proprietaire-du-cabinet",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "R17.1-tva-noter-le-depot",
+    "chemin": "images-module-17/R17.1-tva-noter-le-depot.html",
+    "compte": "Claire D., propriétaire du cabinet (espace du cabinet)",
+    "libelle": "Mon temps",
+    "menu": "menu"
+   },
+   "raison": "missions-du-cabinet.md ou production-comptable-du-cabinet.md (temps passé, honoraires) : lire la règle de « Mon temps »",
+   "modeles_vus_par_un_autre_compte": [
+    "17:N17.4-mon-temps-saisie-et-semaine"
+   ],
+   "autres_boutons": [
+    "« Mon temps » du menu de R17.1-tva-dossier-non-lie et N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de"
+   ]
+  },
+  {
+   "id": "W25c-5",
+   "ecran": "Page « Identification du client (vigilance) » du dossier 0719 SARL Boulangerie des Quais, étape 1 de la mise en place, vue par Claire D. : identification du client et de son bénéficiaire effectif, niveau de risque à choisir sans valeur précochée (« Faible », « Moyen », « Élevé ») avec la vigilance qui en suit montrée à côté, décision d'accepter la mission ; remplie d'un exemple ; son bouton d'enregistrement mène à -apres (étape 1 faite, « 1 sur 6 étapes faites »).",
+   "page_nouvelle": "R9.4-identification-du-client-vigilance",
+   "dossier": "images-module-09",
+   "depart": {
+    "page": "F9.4-dossier-du-cabinet-date-de-l-obligation",
+    "chemin": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+    "compte": "Claire D., propriétaire du cabinet (espace du cabinet)",
+    "libelle": "Vérifier l’identité",
+    "menu": "contenu"
+   },
+   "raison": "equipe-du-cabinet.md l. 30 et lignes voisines (vigilance anti-blanchiment, conservation)",
+   "modeles_vus_par_un_autre_compte": [
+    "18:N18.2-revue-annuelle-vigilance-dossier",
+    "18:N18.2-revue-annuelle-vigilance-dossier-apres"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25c-6",
+   "ecran": "Page « Bilan d'ouverture » du dossier 0719 SARL Boulangerie des Quais, vue par Claire D. dans l'espace du cabinet : la société tenait sa comptabilité ailleurs, son premier exercice dans PILIQI s'ouvre par un bilan d'ouverture égal au bilan de clôture précédent, importé d'un FEC ou d'une balance, ou saisi, contrôlé équilibré, puis validé par le cabinet qui tient la comptabilité ; montrée avec une balance importée prête à valider ; son bouton « Valider » mène à -apres (écriture d'à-nouveaux au journal AN, étape 3 faite).",
+   "page_nouvelle": "R9.4-bilan-d-ouverture-du-dossier",
+   "dossier": "images-module-09",
+   "depart": {
+    "page": "F9.4-dossier-du-cabinet-date-de-l-obligation",
+    "chemin": "images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+    "compte": "Claire D., propriétaire du cabinet (espace du cabinet)",
+    "libelle": "Passer les écritures de création",
+    "menu": "contenu"
+   },
+   "raison": "comptabilite-cloture-banque-et-tresorerie.md l. 24 à 28 (bilan d'ouverture)",
+   "modeles_vus_par_un_autre_compte": [
+    "11:N11.14-bilan-d-ouverture-apercu",
+    "11:N11.14-bilan-d-ouverture-valider",
+    "11:N11.14-bilan-d-ouverture-valide"
+   ],
+   "autres_boutons": []
+  }
+ ]
+}

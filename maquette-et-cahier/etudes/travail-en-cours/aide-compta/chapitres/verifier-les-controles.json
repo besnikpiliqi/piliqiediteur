@@ -1,0 +1,179 @@
+{
+ "id": "verifier-les-controles",
+ "titre": "Passer les contrôles",
+ "page": "Contrôles",
+ "partie": "societe/controles",
+ "moment": "mois",
+ "fonction": "Comptabilité",
+ "seul": "Vous lancez les contrôles et vous réparez ce qu’ils signalent.",
+ "avec": "Qui tient la comptabilité répare : vous en « Tenue dans PILIQI », votre comptable en tenue par lui.",
+ "but": "PILIQI compare vos soldes et signale ce qui cloche. Regardez chaque mois, et toujours avant de clôturer l’exercice.",
+ "avant": [
+  "Le relevé de banque du mois, importé",
+  "Les charges du mois, validées"
+ ],
+ "etapes": [
+  "Ouvrez « Contrôles » et choisissez l’exercice.",
+  "Touchez « Relancer les contrôles ».",
+  "Sur chaque point à régler, touchez « Corriger » quand le bouton est là.",
+  "Relancez les contrôles pour vérifier."
+ ],
+ "groupes": [
+  {
+   "t": "La page",
+   "champs": [
+    {
+     "c": "Exercice",
+     "q": "L’année comptable à contrôler.",
+     "o": "La liste en haut de la page.",
+     "e": "Exercice 2027 (en cours)",
+     "a": ""
+    },
+    {
+     "c": "Relancer les contrôles",
+     "libre": true,
+     "q": "Refait tous les calculs et note la date. PILIQI les refait aussi seul, à l’ouverture après un changement.",
+     "o": "",
+     "e": "Contrôles calculés le 03/12/2027 à 08:40",
+     "a": "Ils ne se calculent pas à chaque écriture saisie : relancez pour voir le résultat à jour."
+    },
+    {
+     "c": "Corriger",
+     "libre": true,
+     "q": "Ce bouton vous mène là où réparer : la banque ou les charges.",
+     "o": "",
+     "e": "",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Les huit contrôles",
+   "tete": [
+    "Contrôle",
+    "Ce qu’il vérifie",
+    "Comment réparer"
+   ],
+   "lignes": [
+    [
+     "Pièces reçues non comptabilisées",
+     "Des charges attendent encore leur validation.",
+     "Dans « Charges », validez-les, ou demandez à qui les valide."
+    ],
+    [
+     "Factures en double",
+     "Deux pièces du même fournisseur : même numéro, ou même mois et même montant TTC.",
+     "Comparez les deux, puis corrigez celle de trop. Voir « Corriger une charge ou saisir un avoir »."
+    ],
+    [
+     "Rapprochement bancaire",
+     "Chaque ligne du relevé est classée et le solde de la banque tombe juste.",
+     "Dans « Banque », classez les opérations restantes."
+    ],
+    [
+     "Compte d’attente 4711",
+     "Des opérations de banque mises de côté, sans compte.",
+     "Dans « Banque », donnez à chacune son compte."
+    ],
+    [
+     "Créances échues depuis plus de 30 jours",
+     "Des clients n’ont pas payé, 30 jours après la date prévue.",
+     "Relancez ces clients."
+    ],
+    [
+     "Écritures en brouillard",
+     "Des écritures saisies, pas encore validées.",
+     "Dans « Écritures », validez-les ou supprimez-les."
+    ],
+    [
+     "Balance équilibrée",
+     "Le total des débits (gauche) égale celui des crédits (droite).",
+     "Normalement rien : PILIQI refuse de valider une écriture déséquilibrée."
+    ],
+    [
+     "Chiffre d’affaires déclaré et comptabilisé",
+     "Vos CA3 déposées disent les mêmes ventes que la comptabilité.",
+     "Comparez la page « TVA » et la comptabilité, puis corrigez la CA3 notée ou l’écriture fausse."
+    ]
+   ]
+  },
+  {
+   "t": "Les trois résultats",
+   "tete": [
+    "Résultat",
+    "Ce que ça veut dire"
+   ],
+   "lignes": [
+    [
+     "Satisfaisants",
+     "Rien à faire."
+    ],
+    [
+     "À surveiller",
+     "À régler quand vous pouvez, avant la clôture de préférence."
+    ],
+    [
+     "Anomalies",
+     "À réparer. Le compte 4711, tant qu’il n’est pas à zéro, empêche de clôturer."
+    ]
+   ]
+  },
+  {
+   "t": "À la clôture",
+   "tete": [
+    "Cas",
+    "Effet"
+   ],
+   "lignes": [
+    [
+     "Compte 4711 pas soldé (pas à zéro)",
+     "La clôture est refusée."
+    ],
+    [
+     "Mois pas figé, ou écriture en brouillard",
+     "La première étape de la clôture reste à faire."
+    ],
+    [
+     "Banque sans état de rapprochement justifié",
+     "Une confirmation écrite vous est demandée."
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Une opération bancaire attend son compte",
+   "champs": [
+    [
+     "Exercice",
+     "Exercice 2027 (en cours)"
+    ],
+    [
+     "Compte d’attente 4711",
+     "Bloque la clôture"
+    ]
+   ],
+   "note": "Ouvrez « Banque », donnez à l’opération son compte, puis relancez les contrôles."
+  }
+ ],
+ "suite": [
+  "Le résultat reste affiché avec sa date et la date des soldes.",
+  "La page ne fait pas la révision de votre cabinet : elle reste chez lui."
+ ],
+ "regles": [
+  "CCB47",
+  "CCB40",
+  "CCB42",
+  "CCB46",
+  "CPT27",
+  "CPT29",
+  "CPT19",
+  "ISS67",
+  "TDB43"
+ ],
+ "ecrans": [
+  "868"
+ ]
+}

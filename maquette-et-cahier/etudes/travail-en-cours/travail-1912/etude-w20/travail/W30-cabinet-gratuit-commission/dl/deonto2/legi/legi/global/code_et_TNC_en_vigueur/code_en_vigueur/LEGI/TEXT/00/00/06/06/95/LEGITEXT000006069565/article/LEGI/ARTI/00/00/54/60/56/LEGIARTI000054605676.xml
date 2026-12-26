@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000054605676</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/54/60/56/LEGIARTI000054605676.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>D312-6-1</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807108">Partie réglementaire nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807390">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807392">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807398">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2026-11-20" id="LEGISCTA000032807416">Section 3 : Explications à fournir à l'emprunteur et évaluation de sa solvabilité</TITRE_TM>
+<TITRE_TM debut="2026-11-20" fin="2999-01-01" id="LEGISCTA000053516342">Section 3 : Explications à fournir à l'emprunteur, évaluation de sa solvabilité et services de conseil</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000054605676" num="D312-6-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>Conformément au I de l'article 12 du décret n° 2026-719 du 1er août 2026, ces dispositions, dans leur rédaction issue dudit décret, entrent en vigueur le 20 novembre 2026.</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Les procédures relatives à l'évaluation de la solvabilité mentionnée à l'article L. 312-16 sont documentées et conservées par le prêteur.</p>
+<p align="left">Les informations sur lesquelles repose l'évaluation de la solvabilité mentionnée à l'article L. 312-16 sont documentées et conservées par le prêteur tout au long de la durée du crédit et dans le respect des dispositions du règlement général sur la protection des données.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000054596127" datesignatexte="2026-08-01" id="LEGIARTI000054597315" naturetexte="DECRET" nortexte="ECOT2617101D" num="2" numtexte="2026-719" sens="cible" typelien="CREE">Décret n°2026-719 du 1er août 2026 - art. 2</LIEN>
+</LIENS>
+</ARTICLE>

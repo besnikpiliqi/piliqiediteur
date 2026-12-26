@@ -1,0 +1,162 @@
+Stock et occasions
+Annotation de maquette · ne se code pas
+Q12.2 , recommandation appliquée (a) : le livre entier, avec les identités, est vu par le propriétaire, les administrateurs de leur portée et le responsable ; le vendeur autorisé voit les lignes sans les identités, sauf celles qu'il a inscrites le jour même ; tout compte qui a la case peut présenter le livre ; jamais l'observateur, jamais le cabinet.
+Ajout · E12.2 · Le livre de police vu depuis l'espace de la société par le propriétaire (077) : seuls les établissements qui ont coché « Objets d'occasion » sont proposés ; en tête, la déclaration préalable de la société avec son récépissé et son historique, écrite une seule fois ; les gestes d'une ligne (mention, bon, étiquette) restent dans l'établissement du rachat, vers lequel un bouton mène.
+Ajout · E12.2 · le propriétaire et les administrateurs de la portée lisent le livre avec les identités ; le responsable le lit dans son établissement, jamais ici.
+D5 · R108 · livre tenu dans PILIQI : empreintes chaînées ; consultations journalisées (un an), lues par le propriétaire, les administrateurs de tous les établissements et le responsable ; « Présenter le livre » avec la chaîne vérifiée, par tout compte qui a la case d'inscription (Q12.2, recommandation appliquée (a)).
+D6 · R109 · déménagement : au changement de SIRET d'un établissement qui a un livre ouvert, l'« À faire » de la société demande la déclaration de R. 321-2 ; « Déclaration faite le … » se note avec son récépissé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 18
+Livre de police
+TVA sur marge
+Déclaration préalable de la société
+Récépissé
+n° PP-2027-01173 du 03/01/2027, Préfecture de police de Paris
+Voir le récépissé
+Changer
+Historique
+Aucun ancien récépissé
+Voir l'historique
+Cette déclaration est celle de la société : elle se saisit une seule fois, avant le premier livre, et vaut pour tous ses établissements qui tiennent un livre.
+Paris 11e · Oberkampf 6 lignes
+Montreuil · Croix-de-Chavaux 9 lignes
+Vincennes · Château 6 lignes
+Livre de police · Paris 11e · Oberkampf
+Tenu dans PILIQI
+depuis le 05/01/2027 · ouvert par S. Haddad
+Déclaration préalable
+récépissé n° PP-2027-01173 du 03/01/2027, Préfecture de police de Paris
+Voir le récépissé
+Changer
+Ancien livre papier
+clos le 04/01/2027, conservé jusqu'au 04/01/2032 · Au siège, archives
+Modifier
+D'où viennent ces informations ?
+Tenu dans PILIQI : PILIQI l'écrit seul quand le propriétaire ou un administrateur de toute la société ouvre le livre de cet établissement (« Ouvrir un livre »). Cette date ne change plus : les rachats d'avant sont dans l'ancien livre papier.
+Déclaration préalable : avant le premier rachat, la société déclare son activité de revendeur d'objets mobiliers à la préfecture de son établissement principal (à Paris, la préfecture de police), en ligne ou par le formulaire cerfa n° 11733*02. La préfecture lui remet un récépissé : son numéro, sa date et la préfecture se saisissent une seule fois pour toute la société, à l'ouverture de son premier livre. Le récépissé lui-même (PDF ou photo) se joint aussi : on le garde, on le revoit et on l'imprime quand il faut le montrer. Si la préfecture remet un nouveau récépissé, on le saisit par « Changer » ; l'ancien, avec son fichier, reste dans l'historique.
+Ancien livre papier : si l'établissement tenait un livre papier avant PILIQI, on indique à l'ouverture le jour de sa clôture (sa dernière ligne) et l'endroit où il est rangé. Il se garde cinq ans après sa clôture et se présente aux autorités comme celui-ci.
+Seuls le propriétaire et les administrateurs de toute la société saisissent ces informations ; chaque saisie est inscrite au journal d'audit. Le responsable, les vendeurs et le cabinet les lisent.
+Nouveau rachat
+Présenter le livre
+Clore
+Ouvrir dans l'établissement
+Vendeurs de cet établissement qui inscrivent un rachat :
+[CASE] A. Morin
+[CASE] B. Lemaire
+Le responsable de l'établissement inscrit toujours les rachats de son établissement.
+Tous 6
+Particuliers 6
+Professionnels 0
+À contrôler 0
+Pièce manquante 0
+Bon manquant 0
+Hors service 0
+Sans numéro 0
+[CHAMP ]
+Les rachats · 6 lignes
+N° d'ordre
+Date
+Objet
+Prix
+Paiement et bon
+Vendeur
+Pièce d'identité ou facture
+Contrôle
+Fiche
+PAR-046
+26/11 13:47
+Smartphone iPad 9e génération · 64 Go · violet IMEI 352609732867744 · Bon état (rayures légères)
+150,00 €
+Espèces
+Bon signé
+COLLET Hana Particulier 93 rue de la Roquette, 75011 Paris
+Permis de conduire n° NUDSRC57A · 23/01/2019 · Préfecture de police de Paris
+Contrôlé
+PAR-045
+21/11 11:25
+Smartphone iPhone 14 · 128 Go · vert IMEI 352086140016901 · État correct (traces d'usure)
+320,00 €
+Virement
+Bon signé
+PICARD Alice Particulier 93 rue de Fontenay, 94300 Vincennes
+Passeport n° GKD9YMSL1 · 15/06/2022 · Préfecture de police de Paris
+Contrôlé
+PAR-044
+06/11 11:55
+Smartphone iPhone SE (2022) · 64 Go · noir IMEI 353329117025755 · Très bon état
+130,00 €
+Virement
+Bon signé
+MOREAU Jules Particulier 53 avenue de Paris, 94300 Vincennes
+Carte nationale d'identité n° 1SU3LX9E2 · 21/05/2025 · Préfecture de police de Paris
+Contrôlé
+PAR-043
+27/10 15:53
+Smartphone Galaxy A54 · 128 Go · blanc IMEI 353912114629834 · Bon état (rayures légères)
+120,00 €
+Espèces
+Bon signé
+DUMONT Clara Particulier 32 rue du Midi, 94300 Vincennes
+Carte nationale d'identité n° 6WRJBFMH8 · 05/03/2018 · Préfecture de police de Paris
+Contrôlé
+PAR-042
+17/10 12:31
+Smartphone iPhone 11 · 64 Go · noir IMEI 352086141415185 · Très bon état
+160,00 €
+Espèces
+Bon signé
+BOUCHER Clara Particulier 95 avenue Parmentier, 75011 Paris
+Passeport n° B6N6E0PMY · 23/04/2026 · Préfecture de police de Paris
+Contrôlé
+PAR-041
+07/10 15:50
+Smartphone iPhone SE (2022) · 64 Go · rouge IMEI 353912117183201 · Bon état (rayures légères)
+120,00 €
+Virement
+Bon signé
+DAVID Amine Particulier 94 avenue de Paris, 94300 Vincennes
+Passeport n° PL5RZVPFE · 18/03/2021 · Préfecture de police de Paris
+Contrôlé
+En clair Chaque ligne est inscrite au moment du rachat et ne se modifie plus : une correction s'ajoute en mention datée. Le numéro d'ordre est reporté sur l'objet. Le cabinet rapproche chaque mois le livre du registre des objets et des achats comptabilisés.
+Qui fait quoi, selon la loi
+La société déclare l'activité à la préfecture de son établissement principal avant le premier rachat, puis ouvre un livre par établissement ouvert au public.
+L'établissement inscrit chaque rachat le jour même, au moment où il a lieu : identité, qualité (particulier ou professionnel) et domicile du vendeur, nature, numéro, date et autorité de sa pièce d'identité, description et état de l'objet avec son IMEI ou son numéro de série (un appareil hors service, acheté en l'état, peut ne pas en avoir de lisible : il s'ajoute plus tard en mention datée), prix et mode de règlement. Le numéro d'ordre est reporté sur l'objet.
+Le cabinet contrôle le livre et demande les corrections ; il n'y écrit jamais : il n'a pas vu le vendeur ni sa pièce.
+Un professionnel qui vend à l'établissement le fait avec sa facture : on la lie à la facture d'achat déjà saisie, ou on la joint. Elle remplace la pièce d'identité et le bon de rachat ; sa TVA dit si l'objet se revend sur la marge ou en TVA normale.
+Le bon de rachat reprend la ligne (vendeur, pièce d'identité, objets, prix et mode de règlement) ; le vendeur y certifie être propriétaire des objets et le signe. Sa photo ou son PDF est joint à la ligne : c'est la preuve de l'achat à un particulier. S'il manque, il se joint plus tard en mention datée.
+Une ligne ne se modifie pas : tenu dans un logiciel, le livre garantit l'intégrité des données ; une correction s'ajoute en mention datée.
+Les autorités (police, gendarmerie) peuvent demander le livre à tout moment. Tenu dans un logiciel, chaque ligne est conservée dix ans après son inscription (un livre papier : cinq ans après sa clôture).
+Ne pas tenir le livre est puni de six mois d'emprisonnement et de 30 000 € d'amende (art. 321-7 du code pénal).

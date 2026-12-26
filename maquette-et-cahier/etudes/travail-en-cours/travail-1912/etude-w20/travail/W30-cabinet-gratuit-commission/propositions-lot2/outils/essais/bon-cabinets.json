@@ -1,0 +1,102 @@
+[
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 17,
+  "avant": "- Le cabinet hors des établissements de son client : voir `cabinet-hors-des-etablissements.md`, où ce fichier s'est partagé le 15/12/2026 pour rester sous 40 000 caractères.",
+  "apres": "- Le cabinet hors des établissements de son client : voir `cabinet-hors-des-etablissements.md` ; seulement ses clients liés, invitation d'un client, fin d'un lien et départ d'un cabinet : voir `cabinets-suite.md`.",
+  "raison": "renvoi vers le fichier nouveau (règle des fichiers sous 40 000 caractères, « renvoi seulement s'il y a la place »)",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 24,
+  "avant": "  - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), sans aucune activité, et y facture ses honoraires comme le font les experts-comptables, avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique par sa plateforme agréée), sans caisse ni rien de ce que lui retire « Ce que voit un cabinet », ci-dessous (décision de l'éditeur, précisée par Claude, option recommandée).",
+  "apres": "  - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), sans aucune activité, et y facture ses honoraires à ses seuls clients liés comme le font les experts-comptables, avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique par sa plateforme agréée), sans caisse ni rien de ce que lui retire « Ce que voit un cabinet », ci-dessous (décision de l'éditeur, précisée par Claude, option recommandée).",
+  "raison": "décision de l'éditeur (honoraires aux seuls clients liés) ; B2 ; C2",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 26,
+  "avant": "    - La fiche client de son établissement se crée depuis la lettre de mission du dossier, avec l'identité du client (dénomination, SIREN, adresse) lue dans le dossier et, pour un client lié, dans son identité légale, ou se tape pour un client qui n'est pas sur PILIQI. Dans un établissement du cabinet, « Nouveau client » propose d'abord « Depuis un dossier », la saisie à la main restant possible (décision de Claude, option recommandée).",
+  "apres": "    - La fiche client de son établissement ne naît que du dossier d'un client lié (décision de l'éditeur), avec l'identité du client (dénomination, SIREN, adresse) lue dans son identité légale ; « Nouveau client » n'y propose que « Depuis un dossier », sans saisie à la main ni import (voir `cabinets-suite.md`) (décision de Claude, option recommandée, QW30-10).",
+  "raison": "décision de l'éditeur (option A : aucune fiche hors des clients liés) ; QW30-10 (option a) ; A1 ; C3 ; N3",
+  "questions": [
+   "QW30-10"
+  ]
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 31,
+  "avant": "  - Un cabinet validé crée et travaille ses dossiers non liés avant sa vérification ; tant qu'il n'est pas validé, contrôlé 69.20Y ou 69.20Z, vérifié à l'Ordre et actif, il n'invite, ne lie ni ne lit aucun client, et son propriétaire peut seulement mettre fin à ses liens et retirer ses invitations et demandes de lien encore ouvertes. Suspendu ou fermé, il suit aussi les règles de la suspension et de la fermeture d'une société.",
+  "apres": "  - Un cabinet validé n'a, avant sa première vérification, ni dossier ni client lié ; tant qu'il n'est pas validé, contrôlé 69.20Y ou 69.20Z, vérifié à l'Ordre et actif, il n'invite, ne lie ni ne lit aucun client, et son propriétaire peut seulement mettre fin à ses liens et retirer ses invitations et demandes de lien encore ouvertes. Suspendu ou fermé, il suit aussi les règles de la suspension et de la fermeture d'une société.",
+  "raison": "décision de l'éditeur (option A) ; A3 ; PO6 (« voulu par la décision »)",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 34,
+  "avant": "  - Sa révocation, ou sa radiation de l'Ordre constatée par l'éditeur, met fin à tous ses liens, clients et cabinet prévenus ; sa suspension ou sa résiliation suspend seulement l'accès.",
+  "apres": "  - Sa révocation, ou sa radiation de l'Ordre constatée par l'éditeur, met fin à tous ses liens, clients et cabinet prévenus ; sa suspension suspend seulement l'accès ; son départ met fin à tous ses liens (voir `cabinets-suite.md`) (décision de Claude, option recommandée).",
+  "raison": "K5 ; E4 (option a appliquée en attendant la réponse)",
+  "questions": [
+   "E4"
+  ]
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 35,
+  "avant": "    - Un lien est actif de sa naissance (acceptation d'une invitation ou d'une demande, rattachement d'une déclaration, ajout de « Votre comptable » par une société dont l'invitation est « En attente ») à sa fin ; un cabinet est actif quand il n'est ni suspendu, ni résilié, ni révoqué, ni clos, ni effacé, le seul fait qu'aucun de ses établissements n'est ouvert ne le rendant jamais inactif (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable ») ; une lecture ou un geste du cabinet chez son client exige un lien actif et un cabinet actif, et un signataire valable du dossier pour ceux que les règles en font dépendre (voir « Équipe et dossiers du cabinet », « Signataire » et « Sans signataire valable ») ; d'un cabinet qui n'est pas actif ou pas vérifié, envers ses clients, son propriétaire ne fait plus que mettre fin à ses liens et retirer ses invitations et demandes de lien encore ouvertes (ci-dessus, « Un cabinet validé crée et travaille ») (décision de Claude, option recommandée).",
+  "apres": "    - Un lien est actif de sa naissance (acceptation d'une invitation ou d'une demande, rattachement d'une déclaration, ajout de « Votre comptable » par une société dont l'invitation est « En attente ») à sa fin ; un cabinet est actif quand il n'est ni suspendu, ni résilié, ni révoqué, ni clos, ni effacé, le seul fait qu'aucun de ses établissements n'est ouvert ne le rendant jamais inactif (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable ») ; une lecture ou un geste du cabinet chez son client exige un lien actif et un cabinet actif, et un signataire valable du dossier pour ceux que les règles en font dépendre (voir « Équipe et dossiers du cabinet », « Signataire » et « Sans signataire valable ») ; d'un cabinet qui n'est pas actif ou pas vérifié, envers ses clients, son propriétaire ne fait plus que mettre fin à ses liens et retirer ses invitations et demandes de lien encore ouvertes (ci-dessus, « Un cabinet validé ») (décision de Claude, option recommandée).",
+  "raison": "A4 ; lien avec cb31",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 39,
+  "avant": "  - L'espace du cabinet est un panneau à lui, distinct de l'espace d'administration d'une société et du panneau d'un établissement, le sien compris : ses dossiers, liés ou non, avec leur production et, pour un client lié, ses pièces dans « Ventes et achats » ; un tableau de bord qui réunit ses clients liés dans la limite de ce que chacun autorise ; son équipe ; ses invitations et ses liens. Il n'ouvre jamais un établissement d'un client.",
+  "apres": "  - L'espace du cabinet est un panneau à lui, distinct de l'espace d'administration d'une société et du panneau d'un établissement, le sien compris : ses dossiers, liés ou au lien terminé, avec leur production et, pour un client lié, ses pièces dans « Ventes et achats » ; un tableau de bord qui réunit ses clients liés dans la limite de ce que chacun autorise ; son équipe ; ses invitations et ses liens. Il n'ouvre jamais un établissement d'un client.",
+  "raison": "décision de l'éditeur (option A) ; A5 ; N4",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 43,
+  "avant": "  - Du côté du cabinet, seul son propriétaire voit les invitations et les demandes, invite, demande, accepte, refuse, retire une invitation ou une demande et met fin à un lien.",
+  "apres": "  - Du côté du cabinet, seul son propriétaire voit les invitations et les demandes, invite, demande, accepte, refuse, retire une invitation ou une demande et met fin à un lien, que le signataire finit aussi par le refus de la mission (voir `cabinets-suite.md`) (décision de Claude, option recommandée).",
+  "raison": "K2 (option a)",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 44,
+  "avant": "  - Il invite depuis le dossier du client, uniquement par son SIREN et l'adresse e-mail à laquelle part le lien, en redonnant son mot de passe ; l'e-mail nomme le cabinet qui invite, et la personne qui reçoit le lien accepte ou refuse. Un cabinet a au plus une invitation ouverte par SIREN, sans aucune unicité dans tout le logiciel.",
+  "apres": "  - Il invite par « Inviter un client », uniquement par son SIREN, l'adresse e-mail à laquelle part le lien et l'établissement de facturation de son futur dossier (décision de l'éditeur, précisée par Claude, option recommandée), en redonnant son mot de passe ; l'e-mail nomme le cabinet qui invite, et la personne qui reçoit le lien accepte ou refuse. Un cabinet a au plus une invitation ouverte par SIREN, sans aucune unicité dans tout le logiciel.",
+  "raison": "décision de l'éditeur (aucun dossier avant le lien) ; A6 ; N2 ; K3 ; K4 ; PO2 a",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 51,
+  "avant": "    - Les données légales de la société (dénomination, forme juridique, capital, immatriculation, adresse du siège, représentant légal, n° de TVA calculé depuis le SIREN) sont lues au registre national des entreprises (INPI) au moment de l'acceptation ou, quand il ne connaît pas l'entreprise, au répertoire Sirene, un registre injoignable faisant seulement réessayer plus tard (« Le registre des entreprises ne répond pas : rien n’a été créé. Réessayez plus tard. », décision de Claude, option recommandée). L'e-mail et le téléphone que le cabinet a saisis dans son dossier ne remplissent que ce que ces registres ne donnent pas ; la personne les voit à l'activation, et le propriétaire les corrige ensuite dans sa société, où il complète ce qui manque encore.",
+  "apres": "    - Les données légales de la société (dénomination, forme juridique, capital, immatriculation, adresse du siège, représentant légal, n° de TVA calculé depuis le SIREN) sont lues au registre national des entreprises (INPI) au moment de l'acceptation ou, quand il ne connaît pas l'entreprise, au répertoire Sirene, un registre injoignable faisant seulement réessayer plus tard (« Le registre des entreprises ne répond pas : rien n’a été créé. Réessayez plus tard. », décision de Claude, option recommandée). L'adresse de l'invitation ne remplit que l'adresse e-mail ; la personne la voit à l'activation, et le propriétaire la corrige ensuite dans sa société, où il complète ce qui manque encore (décision de l'éditeur, précisée par Claude, option recommandée).",
+  "raison": "décision de l'éditeur (aucun dossier avant le lien) ; A7 ; K3 ; PO7 a",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 71,
+  "avant": "    - Aucun geste de PILIQI ne lie un accès, une remise, une copie ni la fin d'un lien au paiement des honoraires : une facture d'honoraires impayée se relance comme toute facture, dans l'établissement du cabinet ; la rétention de ses travaux faute de paiement, que le cabinet ne peut envisager qu'après en avoir informé le président du conseil régional de l'ordre (décret n° 2012-432, art. 168), se règle hors de PILIQI (décision de Claude).",
+  "apres": "    - Aucun geste de PILIQI ne lie un accès, une remise, une copie ni la fin d'un lien au paiement des honoraires : une facture d'honoraires impayée se relance comme toute facture, dans l'établissement du cabinet, même après la fin du lien (décision de Claude, option recommandée) ; la rétention de ses travaux faute de paiement, que le cabinet ne peut envisager qu'après en avoir informé le président du conseil régional de l'ordre (décret n° 2012-432, art. 168), se règle hors de PILIQI (décision de Claude).",
+  "raison": "A10 ; option a de Claude sur la fin du lien (factures déjà émises corrigeables, payables et relançables), écrite « option recommandée »",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 101,
+  "avant": "  - Il garde : clients, factures d'honoraires et provisions sur honoraires, avoirs, paiements (espèces notées depuis la facture, sous leurs plafonds, dans « Hors des caisses »), relances, débours, services, « Factures d'achat » réduite aux factures reçues, notes de frais et indemnités kilométriques, caisse sécurisée (« Registre sécurisé ») et « Clôtures » faites d'elles-mêmes, e-reporting, facture électronique, paiement en ligne, « Équipe de l'établissement », « Réglages des factures » (les paramètres « Factures et devis » de tout établissement, sans ce qui touche aux devis), « Télécharger les documents » (factures, avoirs, paiements, clôtures, factures reçues) et « Données personnelles » ; la loi lui garde le registre et les clôtures dès qu'il note le paiement d'un particulier (CGI, art. 286, I, 3° bis) et les espèces, qu'il ne peut refuser (code pénal, R. 642-3).",
+  "apres": "  - Il garde : clients liés, factures d'honoraires et provisions sur honoraires, avoirs, paiements (espèces notées depuis la facture, sous leurs plafonds, dans « Hors des caisses »), relances, débours, services, « Factures d'achat » réduite aux factures reçues, notes de frais et indemnités kilométriques, caisse sécurisée (« Registre sécurisé ») et « Clôtures » faites d'elles-mêmes, e-reporting, facture électronique, paiement en ligne, « Équipe de l'établissement », « Réglages des factures » (les paramètres « Factures et devis » de tout établissement, sans ce qui touche aux devis), « Télécharger les documents » (factures, avoirs, paiements, clôtures, factures reçues) et « Données personnelles » ; la loi lui garde le registre et les clôtures dès qu'il note le paiement d'un particulier (CGI, art. 286, I, 3° bis) et les espèces, qu'il ne peut refuser (code pénal, R. 642-3).",
+  "raison": "B3 (part du lot 2) ; C2 ; C18 a",
+  "questions": []
+ }
+]

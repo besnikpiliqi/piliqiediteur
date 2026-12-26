@@ -1,0 +1,143 @@
+Télécharger les documents
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements
+[CASE cochee] Charges (pièces)
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissement : Montreuil · Croix-de-Chavaux (MTR)
+Documents trouvés : 448
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Montreuil · Croix-de-Chavaux
+ACH-MTR-2027-000087
+01/11/2027
+Accessoires Pro Distribution
+585,49 €
+[CASE]
+Charge
+Pièce manquante
+Montreuil · Croix-de-Chavaux
+LOY-11-MTR
+01/11/2027
+Foncière de l'Est
+3 480,00 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007736
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007737
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007738
+01/11/2027
+Client comptoir
+59,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007739
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007740
+01/11/2027
+Client comptoir
+99,60 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007741
+01/11/2027
+Client comptoir
+89,60 €
+Page précédente
+Page 1 sur 18
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.

@@ -1,0 +1,78 @@
+{
+ "partie": "editeur/journaux-du-systeme",
+ "ecrans": [
+  {
+   "code": "N25.13",
+   "galerie": "N25.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.13-journaux-liste.html",
+     "titre": "Journaux du système",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.13-journaux-tout-lu.html",
+     "titre": "Journaux du système",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.13-journaux-operateur-simple.html",
+     "titre": "Journaux du système : refusé à un opérateur simple",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journaux du système",
+     "Tableau de bord"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "",
+       "Source",
+       "Gravité",
+       "Résumé",
+       "Instant",
+       "Effacement",
+       ""
+      ],
+      "exemple": [
+       "Erreur",
+       "Vérification de la nuit",
+       "Erreur",
+       "Écart de la vérification de la nuit : un établissement de te",
+       "03/12/2027 03:11",
+       "S’efface le 03/12/2028",
+       "Marquer comme lu"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Marquer comme lu",
+     "sorte": "affiche",
+     "cible": "N25.13 · Journaux du système",
+     "partie_cible": "editeur/journaux-et-statistiques",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.13-journaux-liste.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.13-journaux-liste.html"
+    }
+   ]
+  }
+ ]
+}

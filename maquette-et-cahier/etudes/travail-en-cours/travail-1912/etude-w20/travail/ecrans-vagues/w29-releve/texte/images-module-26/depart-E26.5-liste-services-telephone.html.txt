@@ -1,0 +1,88 @@
+Écran
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Nouveau service N
+Services 6 6 proposés à la caisse
+Retirés de la caisse 0 Plus proposés à la vente
+Prix fixé à la vente 1 Saisi par un vendeur autorisé
+À la caisse
+Tous
+Proposés
+Retirés
+Prix
+Tous
+Prix de référence fixé
+Fixé à la vente
+[CHAMP ] /
+Colonnes
+Service ↑
+Proposé à la caisse ↕
+Prix de référence TTC ↕
+TVA % ↕
+Actions
+Diagnostic
+Oui
+25,00 €
+20 %
+Frais de port
+Frais de livraison ou accessoires
+Oui
+6,90 €
+20 %
+Pose de verre trempé
+Oui
+5,00 €
+20 %
+Remplacement d'écran
+Oui
+Non fixé
+20 %
+Remplacement de batterie
+Oui
+69,00 €
+20 %
+Transfert de données
+Oui
+19,90 €
+20 %
+Affichage de 1 à 6 sur 6 résultats
+Par page
+10
+25
+50
+100

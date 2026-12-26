@@ -1,0 +1,268 @@
+Télécharger les documents · état du stock
+Annotation de maquette · ne se code pas
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · Page « Télécharger les documents » de la société (108), lue par son expert-comptable déclaré.
+Changé · l'écran est celui de l'espace de la société, lu par l'expert-comptable déclaré : barre du haut « Jean P. · Expert-comptable déclaré · Cabinet Voisin » et menu de l'expert-comptable (N14.3) ; la page ne change pas.
+Ajout · type « État du stock à une date » avec la date et l'origine (Toutes, Rachat, Dépôt-vente) : le stock se lit sans case, comme côté cabinet (R14.4), sans nom de vendeur ni de déposant (D1).
+Note · la page reste celle de la société ; elle ne propose que les établissements de la déclaration de l'expert-comptable (D2).
+Correction proposée · le menu de Jean P., expert-comptable déclaré, suit les règles citées ci-dessous : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Retiré · l'entrée « Factures reçues » du menu de Jean P., expert-comptable déclaré : il n'a pas d'entrée « Factures reçues », les factures électroniques reçues que la société lui partage se lisent dans « Ventes et achats » et, quand il tient la comptabilité, dans « Pièces » (ecrans.md l. 97 ; facture-electronique.md l. 37).
+Changé · « Paie » → « Rémunérations » : sous le partage « paie », l'expert-comptable déclaré ouvre « Rémunérations » (cabinets.md l. 107).
+Changé · « Juridique » → « Associés et dividendes » : sous le partage « juridique », l'expert-comptable déclaré ouvre « Associés et dividendes » (cabinets.md l. 107).
+Changé · Numéro de ticket Z sur six chiffres, comme tous les numéros de documents : « Z-NTE-2027-0256 » devient « Z-NTE-2027-000256 », « Z-NTE-2027-0257 » devient « Z-NTE-2027-000257 » (seule la forme change ; les lignes de bande qui l'écrivent sur quatre chiffres ne valent plus) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; caisse-et-clotures.md l. 47 ; donnees-fixes-des-images.md l. 105).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Télécharger les documents
+Période et documents
+Du [CHAMP 01/11/2027]
+Au [CHAMP 30/11/2027]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements
+[CASE cochee] Charges (pièces)
+[CASE cochee] État du stock à une date
+À la date du [CHAMP 03/12/2027]
+Origine
+[CHAMP ] Toutes
+[CHAMP ] Rachat
+[CHAMP ] Dépôt-vente
+La valeur du stock à la date choisie, par établissement, sans nom de vendeur ni de déposant.
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissements
+[CASE cochee] Toute la société (charges sans établissement)
+[CASE cochee] Nantes · Talensac (NTE)
+Documents trouvés : 388
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Nantes · Talensac
+ACH-NTE-2027-000082
+01/11/2027
+Accessoires Pro Distribution
+831,61 €
+[CASE]
+Charge
+Pièce manquante
+Nantes · Talensac
+LOY-11
+01/11/2027
+SCI Talensac
+2 520,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007751
+01/11/2027
+Client comptoir
+258,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007752
+01/11/2027
+Client comptoir
+49,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007753
+01/11/2027
+Client comptoir
+397,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007754
+01/11/2027
+Client comptoir
+180,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007755
+01/11/2027
+Client comptoir
+15,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007756
+01/11/2027
+Client comptoir
+218,90 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007757
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007758
+01/11/2027
+Client comptoir
+16,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007759
+01/11/2027
+Client comptoir
+240,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007760
+01/11/2027
+Client comptoir
+2,61 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007761
+01/11/2027
+Client comptoir
+198,90 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007762
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007763
+01/11/2027
+Client comptoir
+287,90 €
+[CASE]
+Clôture du jour
+Nantes · Talensac
+Z-NTE-2027-000256
+01/11/2027
+—
+1 912,41 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007764
+02/11/2027
+Client comptoir
+29,90 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007765
+02/11/2027
+Client comptoir
+636,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007766
+02/11/2027
+Client comptoir
+109,60 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007767
+02/11/2027
+Client comptoir
+397,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007768
+02/11/2027
+Client comptoir
+49,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007769
+02/11/2027
+Client comptoir
+159,60 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007770
+02/11/2027
+Client comptoir
+109,60 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007771
+02/11/2027
+Client comptoir
+397,80 €
+[CASE]
+Clôture du jour
+Nantes · Talensac
+Z-NTE-2027-000257
+02/11/2027
+—
+1 890,10 €
+Page précédente
+Page 1 sur 16
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.

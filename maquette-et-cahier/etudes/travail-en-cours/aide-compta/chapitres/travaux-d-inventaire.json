@@ -1,0 +1,579 @@
+{
+ "id": "travaux-d-inventaire",
+ "titre": "Faire les travaux d’inventaire",
+ "page": "Clôture de l’exercice",
+ "partie": "societe/cloture-de-l-exercice",
+ "moment": "an",
+ "fonction": "Comptabilité",
+ "seul": "Vous vérifiez les montants proposés et vous ajoutez ce que PILIQI ne calcule pas.",
+ "avec": "En « Tenue par mon expert-comptable », votre comptable fait tout. Sinon, vous ou lui.",
+ "but": "Après le dernier jour de l’exercice (votre année comptable), avant la clôture. Vous mettez les comptes à jour : stock restant, usure du matériel, factures à cheval sur deux années.",
+ "avant": [
+  "Le comptage de votre stock au dernier jour",
+  "Les factures de cette année pas encore reçues, ou pas encore faites",
+  "Les dépenses payées cette année qui servent l’année suivante, par exemple une assurance",
+  "La liste de vos clients qui risquent de ne pas payer",
+  "Société à l’impôt sur les sociétés : la page « Estimer l’impôt »"
+ ],
+ "etapes": [
+  "La page « Travaux d’inventaire » est l’étape 3 de « Clôture de l’exercice ».",
+  "Lisez la liste : chaque travail est « À faire », « Validé » ou « Sans objet » (vous n’en avez pas).",
+  "« Valider » ouvre un montant proposé par PILIQI : vérifiez-le, corrigez-le si besoin.",
+  "Pour les autres travaux, « Ajouter un travail », ou « Sans objet » si vous n’êtes pas concerné.",
+  "Société à l’impôt sur les sociétés : refaites « Estimer l’impôt ». Puis, en dernier, « Valider » sur la ligne « Impôt sur les sociétés » : PILIQI écrit l’impôt (695 et 444).",
+  "Quand tout est réglé, « Passer à la clôture ».",
+  "Au premier jour de l’année suivante, annulez les écritures à cheval (408, 418, 486, 487) avec « Extourner »."
+ ],
+ "groupes": [
+  {
+   "t": "La liste des travaux",
+   "champs": [
+    {
+     "c": "Valider",
+     "libre": true,
+     "q": "Ouvre l’écriture (la ligne de comptabilité) d’un travail proposé. Elle est datée du dernier jour de l’exercice.",
+     "o": "Sur la ligne du travail « À faire ».",
+     "e": "Stock de marchandises · Vincennes",
+     "a": "Le stock et l’amortissement proposés se valident ou se corrigent. Ils ne sont jamais « Sans objet »."
+    },
+    {
+     "c": "Sans objet",
+     "libre": true,
+     "q": "Dites que ce travail ne vous concerne pas. Il faut écrire un motif.",
+     "o": "Sur la ligne d’un travail que PILIQI ne calcule pas.",
+     "e": "Aucun produit encaissé ne couvre 2028",
+     "a": "Ne le choisissez pas juste pour aller plus vite. Vérifiez d’abord vos factures."
+    },
+    {
+     "c": "Reprendre",
+     "libre": true,
+     "q": "Remet « À faire » un travail marqué « Sans objet ».",
+     "o": "Sur la ligne du travail.",
+     "e": "",
+     "a": "Ce n’est plus possible après « Arrêter les comptes »."
+    }
+   ]
+  },
+  {
+   "t": "Le stock de marchandises (ce qui reste à vendre)",
+   "champs": [
+    {
+     "c": "Montant compté",
+     "q": "La valeur du stock restant au dernier jour. PILIQI propose celle de votre état du stock. Corrigez-la si votre comptage dit autre chose.",
+     "o": "Votre comptage, et la page de l’état du stock de l’établissement.",
+     "e": "45 570,00 €",
+     "a": "N’écrivez pas la différence avec l’an passé. Écrivez la valeur totale du stock."
+    }
+   ]
+  },
+  {
+   "t": "L’amortissement (l’usure du matériel)",
+   "champs": [
+    {
+     "c": "Crédit du compte",
+     "q": "La part du prix du matériel comptée cette année, par compte. PILIQI la calcule. Corrigez une ligne seulement si elle est fausse.",
+     "o": "Le tableau des immobilisations (le matériel gardé plusieurs années).",
+     "e": "3 780,00 sur le compte 28154",
+     "a": "PILIQI calcule seulement l’amortissement linéaire (la même part chaque année). Tout autre calcul se saisit à la main."
+    }
+   ]
+  },
+  {
+   "t": "Marquer un travail « Sans objet »",
+   "champs": [
+    {
+     "c": "Motif",
+     "q": "Expliquez en une phrase pourquoi vous n’avez rien à noter.",
+     "o": "Vos factures de l’année.",
+     "e": "Aucune charge payée en 2027 ne couvre une période après le 31/12/2027.",
+     "a": "Le motif est obligatoire."
+    }
+   ]
+  },
+  {
+   "t": "« Ajouter un travail » : ce que PILIQI ne calcule pas",
+   "champs": [
+    {
+     "c": "Travail",
+     "q": "Un nom clair pour vous y retrouver.",
+     "o": "",
+     "e": "Charge constatée d’avance · assurance",
+     "a": ""
+    },
+    {
+     "c": "Date de l’écriture",
+     "q": "Le dernier jour de l’exercice.",
+     "o": "PILIQI l’affiche en haut de la page, après « terminé le ».",
+     "e": "31/12/2027",
+     "a": "Ne mettez pas la date du jour."
+    },
+    {
+     "c": "Compte",
+     "libre": true,
+     "q": "Le numéro du compte (la case de rangement) de chaque ligne.",
+     "o": "Le tableau « Qui fait quoi ? » et les exemples, plus bas.",
+     "e": "486",
+     "a": "Il faut au moins deux lignes."
+    },
+    {
+     "c": "Libellé",
+     "libre": true,
+     "q": "Ce que dit la ligne : quoi, et de quelle facture.",
+     "o": "La facture concernée.",
+     "e": "Assurance du local · facture du 01/10/2027",
+     "a": ""
+    },
+    {
+     "c": "Débit",
+     "libre": true,
+     "q": "La colonne de gauche. Écrivez le montant sur la ligne qui le reçoit.",
+     "o": "Votre calcul.",
+     "e": "900,00",
+     "a": "Une ligne a un débit ou un crédit, jamais les deux."
+    },
+    {
+     "c": "Crédit",
+     "libre": true,
+     "q": "La colonne de droite. Le total des crédits égale le total des débits.",
+     "o": "Votre calcul.",
+     "e": "900,00",
+     "a": "Totaux différents au centime près : l’écriture ne peut pas se valider."
+    }
+   ]
+  },
+  {
+   "t": "L’année suivante : annuler les écritures à cheval",
+   "champs": [
+    {
+     "c": "Extourner",
+     "q": "Crée l’écriture inverse dans la nouvelle année. Faites-le pour chaque écriture 408, 418, 486 et 487. Sinon la dépense ou la vente compte deux fois.",
+     "o": "Dans « Écritures », sur l’écriture du journal « IN ».",
+     "e": "Date de l’extourne : 01/01/2028",
+     "a": "Janvier est figé ? Prenez le premier jour du premier mois ouvert. N’extournez pas le stock, l’amortissement, la dépréciation ni l’impôt.",
+     "libre": true
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Qui fait quoi ?",
+   "tete": [
+    "Travail",
+    "En clair",
+    "PILIQI propose",
+    "Comptes"
+   ],
+   "lignes": [
+    [
+     "Stock de marchandises",
+     "Ce qui reste à vendre",
+     "Oui",
+     "37 et 6037"
+    ],
+    [
+     "Dotations aux amortissements",
+     "L’usure du matériel de l’année",
+     "Oui",
+     "6811 et 28…"
+    ],
+    [
+     "Charges constatées d’avance",
+     "Payé cette année pour l’année suivante",
+     "Non",
+     "486"
+    ],
+    [
+     "Produits constatés d’avance",
+     "Facturé ou reçu pour l’année suivante",
+     "Non",
+     "487"
+    ],
+    [
+     "Facture non parvenue",
+     "Service reçu, facture pas encore arrivée",
+     "Non",
+     "408, 44586"
+    ],
+    [
+     "Facture à établir",
+     "Service rendu, facture pas encore faite",
+     "Non",
+     "418, 44587"
+    ],
+    [
+     "Dépréciation des stocks",
+     "Stock abîmé ou qui a perdu de la valeur",
+     "Non",
+     "6817 et 397"
+    ],
+    [
+     "Créance douteuse",
+     "Client qui risque de ne pas payer",
+     "Non",
+     "416 contre 411, puis 6817 et 491"
+    ],
+    [
+     "Provision",
+     "Un risque probable, par exemple un procès",
+     "Non",
+     "6815 et 15"
+    ],
+    [
+     "Congés gagnés et pas encore pris",
+     "Dus aux salariés au dernier jour",
+     "Non",
+     "Demandez à qui fait la paie"
+    ],
+    [
+     "Stock de matières premières",
+     "Ingrédients ou matières qui restent",
+     "Non",
+     "31 et 6031"
+    ],
+    [
+     "Autres approvisionnements",
+     "Autres fournitures stockées qui restent",
+     "Non",
+     "32 et 6032"
+    ],
+    [
+     "Impôt sur les sociétés de l’année",
+     "L’impôt sur le bénéfice, en dernier, par « Valider » sur sa ligne",
+     "Oui",
+     "695 et 444"
+    ],
+    [
+     "Entreprise individuelle : solde du compte 108",
+     "Vos retraits et vos apports de l’année, passés au capital par « Saisir une écriture »",
+     "Non",
+     "108 et 101"
+    ]
+   ]
+  },
+  {
+   "t": "Faut-il l’annuler l’année suivante ?",
+   "tete": [
+    "Écriture de fin d’année",
+    "Extourne au premier jour"
+   ],
+   "lignes": [
+    [
+     "Facture non parvenue (408), facture à établir (418)",
+     "Oui"
+    ],
+    [
+     "Charge ou produit constaté d’avance (486, 487)",
+     "Oui"
+    ],
+    [
+     "Stock (37, 31, 32)",
+     "Non : la clôture suivante annule le stock du début"
+    ],
+    [
+     "Amortissement, dépréciation, provision",
+     "Non : revoyez dépréciations et provisions à la clôture suivante, et reprenez celles qui n’ont plus lieu d’être"
+    ],
+    [
+     "Impôt sur les sociétés (695)",
+     "Non"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Le stock d’un établissement : 43 200 € au début, 45 570 € à la fin",
+   "champs": [
+    [
+     "Montant compté",
+     "45 570,00 €"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6037",
+     "Variation des stocks : stock du début",
+     "43 200,00",
+     ""
+    ],
+    [
+     "37",
+     "Stock du début annulé",
+     "",
+     "43 200,00"
+    ],
+    [
+     "37",
+     "Stock de la fin",
+     "45 570,00",
+     ""
+    ],
+    [
+     "6037",
+     "Variation des stocks : stock de la fin",
+     "",
+     "45 570,00"
+    ]
+   ],
+   "note": "Le stock a monté de 2 370 €. PILIQI prépare cette écriture : vous la validez."
+  },
+  {
+   "t": "Une assurance de 1 200 € payée pour douze mois à partir du 01/10/2027",
+   "champs": [
+    [
+     "Travail",
+     "Charge constatée d’avance · assurance"
+    ],
+    [
+     "Date de l’écriture",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "486",
+     "Charge constatée d’avance",
+     "900,00",
+     ""
+    ],
+    [
+     "616",
+     "Assurances",
+     "",
+     "900,00"
+    ]
+   ],
+   "note": "Neuf mois sur douze concernent 2028 : ils sortent des dépenses de 2027. Extournez au 01/01/2028 : ils comptent alors en 2028."
+  },
+  {
+   "t": "Les honoraires de décembre, facture pas encore reçue (1 320 € TTC)",
+   "champs": [
+    [
+     "Travail",
+     "Facture non parvenue · honoraires de décembre"
+    ],
+    [
+     "Date de l’écriture",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6226",
+     "Honoraires",
+     "1 100,00",
+     ""
+    ],
+    [
+     "44586",
+     "TVA sur facture non reçue",
+     "220,00",
+     ""
+    ],
+    [
+     "408",
+     "Fournisseur, facture non parvenue",
+     "",
+     "1 320,00"
+    ]
+   ],
+   "note": "La dépense compte en 2027, même si la facture arrive en 2028."
+  },
+  {
+   "t": "Le 1er janvier 2028 : ces honoraires s’annulent",
+   "champs": [
+    [
+     "Extourner",
+     "L’écriture des honoraires de décembre"
+    ],
+    [
+     "Date de l’extourne",
+     "01/01/2028"
+    ]
+   ],
+   "ecriture": [
+    [
+     "408",
+     "Fournisseur, facture non parvenue",
+     "1 320,00",
+     ""
+    ],
+    [
+     "6226",
+     "Honoraires",
+     "",
+     "1 100,00"
+    ],
+    [
+     "44586",
+     "TVA sur facture non reçue",
+     "",
+     "220,00"
+    ]
+   ],
+   "note": "La facture arrive en janvier : saisissez-la dans « Charges ». Les 1 100 € s’annulent alors en 2028 : la dépense reste en 2027."
+  },
+  {
+   "t": "Une maintenance faite en décembre, pas encore facturée (2 880 € TTC)",
+   "champs": [
+    [
+     "Travail",
+     "Facture à établir · maintenance de décembre"
+    ],
+    [
+     "Date de l’écriture",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "418",
+     "Client, facture à établir",
+     "2 880,00",
+     ""
+    ],
+    [
+     "706",
+     "Prestation de services",
+     "",
+     "2 400,00"
+    ],
+    [
+     "44587",
+     "TVA sur facture à établir",
+     "",
+     "480,00"
+    ]
+   ],
+   "note": "La vente compte en 2027, même si la facture part en 2028. Extournez au 01/01/2028, avant d’émettre la facture."
+  },
+  {
+   "t": "Un stock démodé qui a perdu 1 200 € de valeur",
+   "champs": [
+    [
+     "Travail",
+     "Dépréciation du stock de Vincennes"
+    ],
+    [
+     "Date de l’écriture",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6817",
+     "Dépréciation du stock de Vincennes",
+     "1 200,00",
+     ""
+    ],
+    [
+     "397",
+     "Dépréciation du stock de Vincennes",
+     "",
+     "1 200,00"
+    ]
+   ],
+   "note": "PILIQI ne calcule pas cette perte : vous l’estimez d’après votre comptage."
+  },
+  {
+   "t": "Les amortissements de l’année",
+   "champs": [
+    [
+     "Crédit du compte",
+     "3 780,00 · 3 232,42 · 4 150,00"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6811",
+     "Dotations aux amortissements",
+     "11 162,42",
+     ""
+    ],
+    [
+     "28154",
+     "Amortissements du matériel industriel",
+     "",
+     "3 780,00"
+    ],
+    [
+     "28183",
+     "Amortissements du matériel de bureau et informatique",
+     "",
+     "3 232,42"
+    ],
+    [
+     "28184",
+     "Amortissements du mobilier",
+     "",
+     "4 150,00"
+    ]
+   ],
+   "note": "PILIQI prépare cette écriture depuis vos immobilisations."
+  },
+  {
+   "t": "L’impôt sur les sociétés de l’année : 37 887 €",
+   "champs": [
+    [
+     "Où",
+     "« Travaux d’inventaire », ligne « Impôt sur les sociétés », « Valider »"
+    ],
+    [
+     "Journal",
+     "IN · Inventaire"
+    ],
+    [
+     "Date",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "695",
+     "Impôt sur les bénéfices 2027",
+     "37 887,00",
+     ""
+    ],
+    [
+     "444",
+     "Impôt dû à l’État",
+     "",
+     "37 887,00"
+    ]
+   ],
+   "note": "Les acomptes, 11 400 €, sont déjà au débit de 444. Il reste 26 487 € à payer. Rien à écrire sans bénéfice fiscal, ni pour une entreprise individuelle."
+  }
+ ],
+ "suite": [
+  "Chaque travail est « Validé » ou « Sans objet ».",
+  "Choisissez « Passer à la clôture », puis continuez avec « Clôturer l’exercice ».",
+  "Une écriture d’inventaire se saisit même si le mois de décembre est figé (fermé).",
+  "Un doute sur une provision, un client douteux ou les congés ? Demandez à un expert-comptable avant de valider."
+ ],
+ "regles": [
+  "CCB30",
+  "CCB31",
+  "CCB32",
+  "CCB33",
+  "CPT19",
+  "CPT17",
+  "CPT30",
+  "CPT31",
+  "CPT33",
+  "CPT34",
+  "CHT32",
+  "CPT40",
+  "CPT25",
+  "CCB53",
+  "MIS44",
+  "CCB66"
+ ],
+ "ecrans": [
+  "863",
+  "864",
+  "865",
+  "866",
+  "867"
+ ]
+}

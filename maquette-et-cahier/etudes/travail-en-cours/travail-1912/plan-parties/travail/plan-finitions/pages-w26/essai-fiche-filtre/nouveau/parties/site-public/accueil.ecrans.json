@@ -1,0 +1,45 @@
+{
+ "partie": "site-public/accueil",
+ "ecrans": [
+  {
+   "code": "SP1",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP1-accueil.html",
+     "titre": "PILIQI · Accueil",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vendre, facturer, encaisser et tenir ses comptes, dans chacun de ses établissements.",
+     "Ce que vous faites avec PILIQI",
+     "PILIQI s’ouvre à votre métier",
+     "Vos factures électroniques, reçues pour vous",
+     "Ma caisse, sécurisée dans chaque établissement",
+     "Chaque établissement chez lui",
+     "Il lit ce que vous lui ouvrez",
+     "Vos données, vos documents, votre départ",
+     "Votre SIREN",
+     "Où sont vos données",
+     "Dix ans de conservation",
+     "Partir avec tout",
+     "La loi à sa date",
+     "Je sais ce que je paie",
+     "Voyez PILIQI à l’œuvre, sans inscription."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "VendreDevis, factures, acomptes, avoirs et relances. EncaisserLa caisse, plusieurs modes de paiement, le ticket transformé en facture. Achet",
+     "Revente d’articlesPrix de vente, achats et stock. Objets d’occasionLivre de police et TVA sur la marge. Restauration« Sur place » ou « À emp",
+     "Établissement Facture électronique Vos factures électroniques, reçues pour vous Depuis le 1er septembre 2026, toute entreprise qui a un étab"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

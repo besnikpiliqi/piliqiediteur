@@ -1,0 +1,74 @@
+Réglages de la caisse
+Annotation de maquette · ne se code pas
+Nouveau · N6.4 · Une demande qui retire les espèces des moyens acceptés est refusée : l'alerte de la règle ; les autres moyens, ici les chèques-vacances, se retirent.
+R57 · plafond des espèces (D1 de l'étude) : au-delà de 1 000 € TTC, une vente ne se paie pas en espèces, même en partie, paiements et acomptes additionnés ; 10 000 € pour un client déclaré sans domicile fiscal en France qui n'achète pas pour son activité professionnelle ; refus, jamais un simple avertissement ; les espèces ne se retirent jamais des moyens acceptés.
+Q6.4 , recommandation appliquée (a) : un comptage facultatif à la fermeture d'une caisse, un fond de caisse dans les réglages, un écart gardé sans rien changer aux ventes.
+Q6.7 , recommandation appliquée (a) : un ticket de 80 mm imprimé par le navigateur, en plus du PDF A4, qui reste le document archivé et envoyé.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Réglages de la caisse
+Réglages de la caisse
+Les espèces ne se retirent pas : elles ont cours légal.
+Moyens de paiement acceptés
+Espèces
+i
+Les espèces ont cours légal : elles ne se refusent pas, sauf billets abîmés, plus de cinquante pièces ou faux suspecté.
+Toujours acceptées [CASE cochee grisee]
+Carte bancaire Encaissée par le terminal de l'établissement [CASE cochee]
+Chèque Remis à l'établissement [CASE cochee]
+Virement Crédité sur le compte de la société [CASE cochee]
+Titres-restaurant Avertissement au-delà du plafond journalier, le dimanche et un jour férié [CASE cochee]
+Chèques-vacances Ni plafond journalier ni jour exclu [CASE]
+Affichez dans votre établissement les moyens de paiement que vous n'acceptez pas.
+Titres-restaurant
+i
+Le plafond, les jours exclus et cette aide sont des paramètres datés : une loi publiée au Journal officiel les change à sa date, sans toucher aux ventes passées.
+Plafond journalier 25,00 €
+En vigueur le 03/12/2027
+Jours exclus Dimanches et jours fériés du lieu
+Les titres-restaurant ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non. Vous en répondez.
+Ticket imprimé
+[CHAMP rg-80] Ticket de caisse (80 mm) Imprimé par le navigateur, sur l'imprimante de ticket du poste ; le PDF A4 reste le document archivé.
+[CHAMP rg-a4] Page A4 Une page A4 en portrait.
+Fond de caisse
+Fond de caisse (€)
+[CHAMP 150,00]
+Espèces laissées dans le tiroir chaque matin.
+Proposer le comptage à la fermeture d'une caisse Facultatif : un écart se garde sans rien changer aux ventes. [CASE cochee]
+Enregistrer Annuler

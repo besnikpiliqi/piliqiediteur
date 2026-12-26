@@ -1,0 +1,61 @@
+Nouveaux codes de secours · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · profil de S. Marchetti, expert-comptable de SAS Maison Ferrand : fenêtre « Nouveaux codes de secours », étape 1 : mot de passe actuel et code de l'application ou code de secours (connexion-et-securite.md l. 33 et l. 36).
+Ajout · dix nouveaux codes remplaceront les anciens, qui ne vaudront plus ; générer de nouveaux codes demande toujours le mot de passe actuel et un code (connexion-et-securite.md l. 36 et l. 37).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SM S. Marchetti Expert-comptable · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+La double authentification est en service. Vos codes de secours sont en service.
+Votre profil
+Expert-comptable de la société · SAS Maison Ferrand
+Votre compte
+SM
+S. Marchetti
+Expert-comptable
+Votre identifiant de connexion 58 204 917
+Dernière connexion 01/12/2027 à 09:12
+Votre nom
+Nom
+[CHAMP S. Marchetti]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail professionnelle
+Adresse e-mail professionnelle
+[CHAMP [adresse masquée]]
+Le propriétaire de la société vous envoie à cette adresse un nouveau lien quand il vous redonne l'accès ; elle ne sert pas à vous connecter. Une nouvelle adresse vaut une fois confirmée par le lien qui lui est envoyé.
+Enregistrer
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres.
+Changer le mot de passe
+Double authentification
+Double authentification : en service Application d'authentification réglée le 03/12/2027. Codes de secours : 10 sur 10 disponibles.
+En service
+Générer de nouveaux codes Changer d'application Désactiver
+Vos données
+Télécharger mes données Un fichier JSON et un PDF des données de votre compte : identité, adresses, connexions, appareils de confiance, acceptations des conditions.
+Télécharger mes données
+Nouveaux codes de secours
+Étape 1 sur 2 · confirmez votre identité
+Dix nouveaux codes remplaceront les anciens, qui ne vaudront plus.
+Mot de passe actuel
+[CHAMP ••••••••••]
+Code de votre application ou code de secours
+[CHAMP 482 915]
+Annuler Générer de nouveaux codes

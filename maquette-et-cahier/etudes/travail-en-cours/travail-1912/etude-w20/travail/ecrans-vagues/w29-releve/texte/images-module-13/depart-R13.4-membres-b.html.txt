@@ -1,0 +1,147 @@
+Membres et équipes · membres · tel qu'il est (équipes des dossiers)
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Équipe et droits
+Vous pouvez modifier les droits en cliquant sur une case. Les écrans et les boutons s'adaptent aussitôt.
+Droits par personne
+Personne
+Production comptable
+Télétransmission (EDI)
+Signature des missions
+Paie et DSN
+Juridique
+Inviter un client
+Publier un conseil
+Gérer l'équipe
+CD Claire D. Expert-comptable associée
+Modifier
+Autorisé
+Autorisé
+Modifier
+Modifier
+Autorisé
+Autorisé
+Autorisé
+PR Paul R. Chef de mission
+Modifier
+Autorisé
+—
+Consulter
+Consulter
+Autorisé
+Autorisé
+—
+IB Inès B. Collaboratrice comptable
+Modifier
+—
+—
+—
+—
+—
+—
+—
+SV Sarah V. Gestionnaire de paie
+—
+—
+—
+Modifier
+—
+—
+—
+—
+ML Marc L. Juriste
+—
+—
+—
+—
+Modifier
+—
+—
+—
+Affectation des dossiers
+Dossier
+Expert-comptable signataire
+Chef de mission
+Comptable au quotidien
+Gestionnaire de paie
+Juriste
+Accès au dossier
+0427 SAS Atelier Morel
+CD Claire D.
+PR Paul R.
+IB Inès B.
+SV Sarah V.
+ML Marc L.
+—
+0512 SARL Hôtel des Tilleuls
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+ML Marc L.
+—
+0388 Dr A. K., médecin
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+—
+—
+0633 SAS Lebrun Mobile
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+ML Marc L.
+—
+0641 SAS Mobile Express
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+ML Marc L.
+—
+0655 SARL Troc Multimédia
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+—
+—
+0702 SAS Maison Ferrand
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+ML Marc L.
+—
+En clair Le client voit dans « Mon cabinet » les personnes affectées à son dossier et leur rôle. Il ne voit jamais les droits internes ni le temps passé par personne.

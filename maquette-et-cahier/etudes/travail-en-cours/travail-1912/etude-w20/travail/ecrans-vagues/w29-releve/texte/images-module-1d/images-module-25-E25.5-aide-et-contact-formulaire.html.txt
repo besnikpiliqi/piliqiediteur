@@ -1,0 +1,43 @@
+Aide et contact : le formulaire de demande
+Annotation de maquette · ne se code pas
+Correction proposée · E25.5 · Le demandeur du formulaire est S. Haddad, représentant légal de SAS Mobile Express dans la base, et non « J. Aubry » : « Votre nom » passe de « J. Aubry » à « S. Haddad » et « Votre adresse e-mail » de « [adresse masquée] » à « [adresse masquée] ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · Le formulaire de la demande de récupération ou de transfert, sur sa propre page de la maquette unique « Aide et contact ».
+Ajout · nom, adresse e-mail, SIREN, nature, compte désigné pour un transfert (un administrateur par son nom, ou « Créer un compte pour moi »), pièces ; « Envoyer la demande » (administration-de-l-editeur.md l. 46).
+Ajout · la réponse : « Votre demande est reçue. L'éditeur l'examine sous dix jours. », la même que le SIREN soit inscrit ou non ; puis un refus avec son motif, ou « Votre demande est recevable : si une société de ce SIREN utilise PILIQI, un courrier recommandé part à son représentant légal, au siège inscrit au registre. » (administration-de-l-editeur.md l. 46).
+Q25.8, recommandation appliquée (a) · compte désigné : un administrateur actif ou un compte nouveau par invitation (administration-de-l-editeur.md l. 49).
+Données fixes · demandeur inventé ; texte de la réponse suit la règle.
+Changé · « Votre nom » : « J. Aubry » devient « S. Haddad », représentant légal de SAS Mobile Express dans la base, et « Votre adresse e-mail » : « [adresse masquée] » devient « [adresse masquée] » (l'adresse d'un demandeur qui n'a plus accès à son compte, distincte de celle de son compte de propriétaire) ; la ligne de bande qui dit « demandeur inventé » ne vaut plus pour ce nom (maquette/demo/fictif/m01.js l. 70 ; donnees-fixes-des-images.md l. 116).
+Données fixes · SAS Mobile Express prend, dans l'espace de l'éditeur, l'identité de la base : siège 112 rue Oberkampf, 75011 Paris ; représentant légal S. Haddad ; validée le 08/01/2027 ; quatre établissements (donnees-fixes-des-images.md l. 116 ; QM63, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI
+Déjà inscrit ? Se connecter
+Demander la récupération ou le transfert
+Votre nom
+S. Haddad
+Votre adresse e-mail
+[adresse masquée]
+SIREN de la société
+005 569 900
+Nature de la demande
+Je n'ai plus accès au compte du propriétaire
+Compte désigné (transfert)
+Un administrateur, ou « Créer un compte pour moi »
+Pour un transfert : le propriétaire sera un administrateur actif de la société, ou un compte nouveau créé par invitation.
+Pièces
+Extrait Kbis ou avis de situation de moins de trois mois · pièce d'identité · mandat si vous n'êtes pas le représentant légal
+Chiffrées, effacées 30 jours après la décision.
+Envoyer la demande
+Votre demande est reçue. L'éditeur l'examine sous dix jours.
+Cette réponse est la même, que le SIREN soit inscrit ou non.
+1
+Vous faites la demande Avec un extrait Kbis de moins de trois mois et une pièce d'identité.
+2
+L'éditeur envoie un courrier recommandé Au représentant légal, au siège.
+3
+Le code du courrier se saisit sur sa page
+4
+Les administrateurs de la société sont prévenus Ils ont sept jours pour s'opposer.
+5
+L'éditeur termine, et vous écrit À votre nouvelle adresse.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

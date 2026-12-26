@@ -1,0 +1,296 @@
+abonnements	abonnements	societe/abonnement	L90	entree
+actions_traitees	acces-et-communs	commun/demandes-repetees	L08	3.2
+actions_traitees_editeur	acces-et-communs	commun/demandes-repetees	L84	entree
+actions_traitees_societe	acces-et-communs	commun/demandes-repetees		
+adresses_ip_editeur	editeur	editeur/connexion		
+adresses_reception_pdp	caisse-securisee	societe/facture-electronique	L38	3.2
+affectations	socle	etablissement/equipe-de-l-etablissement	L04	3.2
+alertes_editeur	editeur	editeur/a-traiter		
+annuites_amortissement	exercice-et-tva	societe/immobilisations		
+appareils_de_confiance	acces-et-communs	acces/connexion		
+archives_fiscales	caisse-securisee	etablissement/caisse-securisee	L26	3.2
+associes	societe-personnes	societe/associes-et-dividendes		
+attestations	missions	cabinet/conseil-et-is		
+attestations_assurance	activites	etablissement/attestations-d-assurance		
+attestations_assurance_etablissements	activites	etablissement/attestations-d-assurance		
+attestations_editeur	editeur	editeur/attestations	L84	entree
+autorisations_affectations	socle	etablissement/equipe-de-l-etablissement	L04	3.2
+autorisations_cabinet	lien-du-cabinet	societe/cabinet-comptable	L49	3.2
+autorisations_societe	socle	societe/comptes	L04	3.2
+avoirs	ventes	etablissement/avoirs	L23	3.2
+avoirs_fournisseur	achats-et-occasion	etablissement/avoirs-fournisseur	L18	3.2
+baremes_kilometriques	charges	societe/charges		
+beneficiaires_effectifs	lien-du-cabinet	cabinet/identification-du-client		
+bilans_ouverture	exercice-et-tva	societe/tenue-de-l-exercice		
+bordereaux_detaxe	factures	etablissement/factures	L21	3.2
+cabinets	lien-du-cabinet	cabinet/verification	L46	3.2
+cache	technique	commun/outillage	L01	3.2
+cache_locks	technique	commun/outillage	L01	3.2
+calendrier_fiscal	exercice-et-tva	societe/impots-et-taxes		
+cases_formulaires	missions	cabinet/conseil-et-is	L60	3.2
+categories_produits	catalogue	etablissement/produits	L78	entree
+changements_fin_exercice	editeur	editeur/a-traiter	L26	3.2
+chantiers	activites	etablissement/chantiers	L31	entree
+charges	charges	societe/charges	L34	3.2
+cles_securite_editeur	editeur	editeur/connexion	L84	entree
+clients	catalogue	etablissement/clients	L13	3.2
+clotures_caisse	caisse-securisee	etablissement/clotures-de-caisse	L21	3.2
+clotures_caisse_personnelles	encaissements	etablissement/les-caisses	L24	3.2
+clotures_caisse_personnelles_paiements	encaissements	etablissement/les-caisses	L42	3.2<clotures_caisse_personnelles_rachats
+clotures_periodes	caisse-securisee	etablissement/clotures-de-caisse	L26	3.2
+codes_confirmation	acces-et-communs	societe/verification	L09	3.2
+codes_de_secours	acces-et-communs	acces/connexion	L07	3.2
+codes_du_site	socle	commun/veille-et-mises-a-jour		
+commandes_fournisseur	achats-et-occasion	etablissement/commandes-aux-fournisseurs	L93	entree
+commissions_mois	abonnements	editeur/abonnements	L83	texte
+commissions_paiement_en_ligne	encaissements	etablissement/lien-de-paiement	L83	texte
+comptes	comptabilite-societe	societe/tenue-de-l-exercice	L31	entree
+comptes_annuels	exercice-et-tva	societe/cloture-de-l-exercice		
+comptes_bancaires_societe	comptabilite-societe	societe/banque	L103	3.2
+comptes_paiement_en_ligne	encaissements	societe/integrations	L82	texte
+comptes_paiement_impots	exercice-et-tva	societe/tva		
+connexions_pdp	caisse-securisee	societe/facture-electronique	L38	3.2
+connexions_stripe_en_cours	encaissements	societe/integrations		
+consultations_livre	achats-et-occasion	etablissement/livre-de-police		
+consultations_vies	catalogue	etablissement/clients	L13	3.2
+contrats_depot	achats-et-occasion	etablissement/livre-de-police		
+contrats_location	activites	etablissement/contrats-de-location		
+controles_revision	production-revision	cabinet/controles		
+credits_de_tva	exercice-et-tva	societe/credit-de-tva-et-prorata	L35	3.2
+cycles_revision	production-saisie	cabinet/methodes-du-cabinet		
+decisions_associes	societe-personnes	societe/associes-et-dividendes		
+declarations_fiscales	exercice-et-tva	societe/declaration-ca3		
+declarations_prealables	achats-et-occasion	societe/stock-et-occasions	L42	entree
+demandes_documents	echanges	cabinet/echanges	L52	3.2
+demandes_inscription	acces-et-communs	acces/inscription	L09	3.2
+demandes_personnes	societe-personnes	societe/donnees-personnelles	L80	entree
+demandes_recuperation	editeur	editeur/recuperations	L84	entree
+designations_comptes	comptabilite-societe	societe/tenue-de-l-exercice		
+devis	ventes	etablissement/devis	L25	3.2
+distributions	societe-personnes	societe/associes-et-dividendes		
+documentation_comptable	comptabilite-societe	societe/tenue-de-l-exercice		
+documents_remis	echanges	cabinet/echanges	L67	3.2
+dossiers_cabinet	lien-du-cabinet	cabinet/dossiers	L48	3.2
+dsn_societe	societe-personnes	societe/remunerations		
+ecarts_sirene	acces-et-communs	societe/verification	L09	3.2
+echanges_interfaces	acces-et-communs	societe/verification	L09	3.2
+echeances	exercice-et-tva	societe/impots-et-taxes		
+echeances_foyer	production-revision	cabinet/foyer-fiscal		
+ecritures	comptabilite-societe	societe/ecritures		
+engagements_clients	catalogue	etablissement/clients		
+enregistrements_fiscaux	caisse-securisee	etablissement/caisse-securisee	L20	3.2
+envois_documents	ventes	etablissement/relances	L27	3.2
+equipes_dossier	lien-du-cabinet	cabinet/membres-et-equipes	L48	3.2
+estimations_is	exercice-et-tva	societe/impots-et-taxes		
+etablissements	socle	societe/etablissements	L03	3.2
+etablissements_cabinet	lien-du-cabinet	societe/cabinet-comptable	L49	3.2
+etablissements_facturation_dossier	missions	cabinet/mission		
+etats_preuve_facture	factures	etablissement/factures		
+evenements_transmission_pdp	caisse-securisee	societe/facture-electronique	L39	3.2
+exercices	exercice-et-tva	societe/tenue-de-l-exercice		
+exports_personnes	societe-personnes	societe/donnees-personnelles	L80	entree
+factures	factures	etablissement/factures	L21	3.2
+factures_achat	achats-et-occasion	etablissement/factures-d-achat	L17	3.2
+factures_editeur	abonnements	editeur/abonnements	L83	texte
+failed_jobs	technique	commun/outillage	L01	3.2
+fec_generes	comptabilite-societe	societe/fichier-des-ecritures		
+feuilles_travail	production-revision	cabinet/controles		
+fiches_stock	catalogue	etablissement/produits	L78	entree
+fichiers_en_controle	achats-et-occasion	etablissement/factures-d-achat	L79	entree
+fichiers_en_controle_societe	charges	societe/charges	L79	entree
+fils_messages	echanges	cabinet/echanges	L52	3.2
+fonctions_societe	abonnements	societe/fonctions-et-options	L90	texte
+formalites	societe-personnes	societe/associes-et-dividendes		
+formulaires_fiscaux	missions	cabinet/conseil-et-is	L60	3.2
+fournisseurs	catalogue	societe/fournisseurs	L14	3.2
+foyers_fiscaux	missions	cabinet/foyer-fiscal		
+gestes_a_deux	editeur	editeur/a-traiter	L84	entree
+hebergements	activites	etablissement/taxe-de-sejour		
+honoraires_a_facturer	missions	cabinet/honoraires-a-facturer	L69	entree
+honoraires_dossier	missions	cabinet/mission	L69	entree
+immobilisations	exercice-et-tva	societe/immobilisations		
+imports_ecritures	comptabilite-societe	societe/ecritures		
+imports_fichiers	achats-et-occasion	etablissement/inventaire-d-ouverture	L78	entree
+imports_fournisseurs	catalogue	societe/fournisseurs	L78	entree
+inscriptions_oss	exercice-et-tva	societe/guichet-unique-oss		
+inventaires_ouverture	achats-et-occasion	etablissement/inventaire-d-ouverture	L19	3.2
+invitations_cabinet	lien-du-cabinet	cabinet/inviter-le-client	L48	3.2
+jobs	technique	commun/outillage	L01	3.2
+journal_audit	acces-et-communs	commun/emails-audit-et-fichiers	L05	3.2
+journal_editeur	editeur	editeur/journal-de-l-editeur	L84	entree
+journaux	comptabilite-societe	societe/tenue-de-l-exercice		
+journaux_systeme	editeur	editeur/journaux-du-systeme	L91	3.2
+lectures_fils	echanges	cabinet/echanges	L52	3.2
+lectures_ouverture	editeur	editeur/ouvertures	L84	entree
+lettrages	comptabilite-societe	societe/lettrage	L102	entree
+lettres_mission	missions	cabinet/mission	L69	entree
+liens_cabinet	lien-du-cabinet	societe/cabinet-comptable	L48	3.2
+liens_des_devis	ventes	etablissement/lien-du-devis	L25	3.2
+liens_paiement	encaissements	etablissement/lien-de-paiement	L82	texte
+lignes_a_lettrer	comptabilite-societe	societe/lettrage	L102	entree
+lignes_achat	achats-et-occasion	etablissement/factures-d-achat	L17	3.2
+lignes_avoir	ventes	etablissement/avoirs	L23	3.2
+lignes_avoir_fournisseur	achats-et-occasion	etablissement/avoirs-fournisseur	L18	3.2
+lignes_cloture	caisse-securisee	etablissement/clotures-de-caisse		
+lignes_commande	achats-et-occasion	etablissement/commandes-aux-fournisseurs		
+lignes_de_charge	charges	societe/charges	L34	3.2
+lignes_devis	ventes	etablissement/devis	L25	3.2
+lignes_distribution	societe-personnes	societe/associes-et-dividendes		
+lignes_ecriture	comptabilite-societe	societe/ecritures		
+lignes_facture	factures	etablissement/factures	L21	3.2
+lignes_facture_editeur	abonnements	editeur/abonnements	L83	texte
+lignes_fiche_stock	catalogue	etablissement/produits	L78	entree
+lignes_import_fichier	achats-et-occasion	etablissement/inventaire-d-ouverture	L78	entree
+lignes_import_fournisseurs	catalogue	societe/fournisseurs	L78	entree
+lignes_inventaire_ouverture	achats-et-occasion	etablissement/inventaire-d-ouverture	L19	3.2
+lignes_lettrage	comptabilite-societe	societe/lettrage		
+lignes_modele_repete	factures	etablissement/factures		
+lignes_paie_mois	societe-personnes	societe/remunerations		
+lignes_recu_paiement	encaissements	etablissement/paiements	L22	3.2
+lignes_sejour	activites	etablissement/sejours-en-cours		
+livres_police	achats-et-occasion	etablissement/livre-de-police	L42	entree
+maintenances	editeur	editeur/maintenances		
+membres_foyer	missions	cabinet/foyer-fiscal		
+mentions_rachat	achats-et-occasion	etablissement/livre-de-police	L42	entree
+messages	echanges	cabinet/echanges	L52	3.2
+migrations	technique	commun/outillage	L01	entree
+missions_dossier	missions	cabinet/mission	L69	entree
+modeles_attestation_editeur	editeur	editeur/attestations	L84	entree
+modeles_de_mentions	activites	etablissement/chantiers		
+modeles_ecriture	production-saisie	cabinet/methodes-du-cabinet		
+modeles_lettre_mission	production-saisie	cabinet/methodes-du-cabinet		
+modeles_repetes	factures	etablissement/factures		
+mouvements_stock	catalogue	etablissement/produits	L17	3.2
+moyens_paiement_abonnement	abonnements	societe/abonnement	L83	texte
+notifications	acces-et-communs	commun/cloche	L08	3.2
+objets_rachetes	achats-et-occasion	etablissement/livre-de-police	L42	entree
+operateurs_editeur	editeur	editeur/operateurs	L84	entree
+operations_bancaires	comptabilite-societe	societe/banque	L103	3.2
+operations_juridiques	missions	cabinet/juridique		
+ouvertures_editeur	editeur	editeur/ouvertures	L84	entree
+paiement_allocations	encaissements	etablissement/paiements	L22	3.2
+paiements	encaissements	etablissement/paiements	L22	3.2
+paiements_en_ligne	encaissements	etablissement/paiement-en-ligne	L82	texte
+paiements_factures_editeur	abonnements	editeur/abonnements	L83	texte
+paiements_oss	exercice-et-tva	societe/guichet-unique-oss		
+paiements_sous_mandat	missions	cabinet/mission		
+paniers_caisse	ventes	etablissement/caisse	L24	3.2
+pcg_comptes	comptabilite-societe	societe/grand-livre-et-balance	L54	3.2
+periodes_activite	socle	societe/etablissements	L11	3.2
+periodes_comptables	comptabilite-societe	societe/ecritures		
+periodes_taxe_sejour	activites	etablissement/taxe-de-sejour		
+pieces_de_charge	charges	societe/charges	L34	3.2
+pieces_demande_recuperation	editeur	editeur/recuperations	L84	entree
+pieces_deposees	echanges	cabinet/echanges	L56	3.2
+pieces_dossier	production-saisie	cabinet/pieces		
+pieces_fiche_stock	catalogue	etablissement/produits	L78	entree
+pieces_fournisseur	achats-et-occasion	etablissement/factures-d-achat	L17	3.2
+pieces_internes	comptabilite-societe	societe/ecritures		
+pieces_jointes_fournisseurs	catalogue	societe/fournisseurs	L79	entree
+pieces_paie	societe-personnes	societe/remunerations		
+pieces_rachat	achats-et-occasion	etablissement/livre-de-police	L42	entree
+pieces_verification	acces-et-communs	societe/verification	L09	3.2
+place_documents	abonnements	societe/abonnement	L83	texte
+plaquettes	missions	cabinet/conseil-et-is		
+points_en_suspens	production-revision	cabinet/controles		
+postes_reconnus	socle	etablissement/postes-reconnus	L07	3.2
+preparations_modele_repete	factures	etablissement/factures		
+presentations_livre	achats-et-occasion	etablissement/livre-de-police	L42	entree
+preuves_operation	factures	etablissement/factures	L21	3.2
+prix_de_vente	catalogue	etablissement/produits		
+produits	catalogue	etablissement/produits	L17	3.2
+prorata_deduction	exercice-et-tva	societe/credit-de-tva-et-prorata	L35	texte
+qualites_membres_cabinet	lien-du-cabinet	cabinet/membres-et-equipes		
+questions_dossier	echanges	cabinet/echanges	L52	3.2
+questions_pieces	production-saisie	cabinet/ventes-et-achats	L49	3.2
+rachats	achats-et-occasion	etablissement/livre-de-police	L42	entree
+rapprochements_bancaires	comptabilite-societe	societe/banque		
+recuperations_propriete	editeur	editeur/recuperations	L84	entree
+recus_paiement	encaissements	etablissement/paiements	L22	3.2
+referentiel_autorisations_etablissement	socle	etablissement/equipe-de-l-etablissement	L49	3.2<referentiel_autorisations_cabinet
+regimes_tva_societe	socle	societe/parametres-fiscaux	L10	3.2
+reglages_abonnement	abonnements	societe/fonctions-et-options	L90	texte
+reglages_cabinet	production-saisie	cabinet/methodes-du-cabinet		
+reglages_dates	encaissements	etablissement/reglages-de-la-caisse		
+reglages_missions_societe	societe-personnes	societe/associes-et-dividendes		
+regles_affectation	production-saisie	cabinet/methodes-du-cabinet		
+relances_factures_editeur	abonnements	editeur/abonnements	L83	texte
+relations_dossier	lien-du-cabinet	cabinet/identification-du-client		
+releves_bancaires	comptabilite-societe	societe/banque		
+releves_marge_globale	exercice-et-tva	societe/tva		
+remboursements_commissions	abonnements	editeur/abonnements	L83	texte
+remboursements_credit_tva	exercice-et-tva	societe/credit-de-tva-et-prorata	L35	3.2
+remboursements_signales	encaissements	etablissement/paiement-en-ligne	L82	texte
+repartitions_encaissements	exercice-et-tva	societe/tva		
+reprises_totaux	factures	etablissement/tableau-de-bord		
+reprises_totaux_societe	factures	etablissement/tableau-de-bord		
+revisions_cycle	production-revision	cabinet/controles		
+rib_fournisseurs	catalogue	societe/fournisseurs	L79	entree
+sejours	activites	etablissement/sejours-en-cours		
+sequences_documents	factures	etablissement/factures	L21	3.2
+series_factures_editeur	abonnements	editeur/abonnements	L83	texte
+services	catalogue	etablissement/services	L15	3.2
+sessions	technique	acces/connexion	L01	3.2
+sessions_editeur	editeur	editeur/connexion	L84	entree
+sirets_etablissements	socle	societe/etablissements	L11	3.2
+societes	socle	societe/identite	L03	3.2
+soldes_comptes_jour	comptabilite-societe	societe/ecritures	L102	entree
+sous_traitants_ulterieurs	societe-personnes	site-public/sous-traitance	L80	entree
+suivis_pieces_cabinet	production-saisie	cabinet/ventes-et-achats	L49	3.2
+suspensions_societe	abonnements	editeur/societes	L84	entree
+tarifs_abonnement	abonnements	editeur/abonnements	L90	3.2
+tarifs_propres	abonnements	editeur/societes	L83	texte
+tarifs_taxe_sejour	activites	etablissement/taxe-de-sejour	L31	entree
+taux_factures_achat	achats-et-occasion	etablissement/factures-d-achat	L17	3.2
+taux_tva_territoires	socle	societe/parametres-fiscaux	L16	3.2
+taxe_de_sejour_du_site	activites	etablissement/taxe-de-sejour		
+telechargements_documents	caisse-securisee	etablissement/telecharger-les-documents	L28	3.2
+temps_passes	missions	cabinet/mon-temps	L69	entree
+tetes_journal_audit	acces-et-communs	commun/emails-audit-et-fichiers	L05	3.2
+tetes_journal_editeur	editeur	editeur/journal-de-l-editeur	L84	entree
+tetes_registre_fiscal	caisse-securisee	etablissement/caisse-securisee	L20	3.2
+tickets_bordereau_detaxe	factures	etablissement/factures		
+tiers	comptabilite-societe	societe/tenue-de-l-exercice		
+totaux_a_encaisser	encaissements	etablissement/paiements	L91	texte
+totaux_a_payer	achats-et-occasion	etablissement/factures-d-achat	L91	texte
+totaux_achats_jour	achats-et-occasion	etablissement/factures-d-achat	L91	texte
+totaux_ajustements_stock_jour	catalogue	etablissement/produits	L78	entree
+totaux_avoirs_ouverts	ventes	etablissement/avoirs	L91	texte
+totaux_clients_jour	factures	etablissement/factures	L91	texte
+totaux_depots_jour	achats-et-occasion	etablissement/livre-de-police	L91	texte
+totaux_encaissements_jour	encaissements	etablissement/paiements	L91	texte
+totaux_factures_jour	abonnements	societe/fonctions-et-options	L83	texte
+totaux_micro_jour	exercice-et-tva	societe/tenue-de-l-exercice		
+totaux_paie_mois	societe-personnes	societe/remunerations		
+totaux_pieces_jour	achats-et-occasion	etablissement/factures-d-achat		
+totaux_produits_jour	factures	etablissement/factures	L91	texte
+totaux_stock_jour	catalogue	etablissement/produits	L91	texte
+totaux_temps_jour	missions	cabinet/mon-temps		
+totaux_ventes_jour	factures	etablissement/factures	L91	texte
+totaux_ventes_taux_jour	factures	etablissement/factures	L91	texte
+totaux_ventes_union_mois	exercice-et-tva	societe/tva		
+traces_audit	acces-et-communs	commun/emails-audit-et-fichiers	L05	3.2
+traces_evenements	caisse-securisee	etablissement/caisse-securisee	L20	3.2
+trajets	charges	societe/charges	L100	entree
+transmissions_edi	production-revision	cabinet/echeancier		
+transmissions_pdp	caisse-securisee	societe/facture-electronique	L39	3.2
+transmissions_propriete	socle	societe/comptes	L12	3.2
+travaux_conseil	missions	cabinet/conseil-et-is		
+travaux_inventaire	exercice-et-tva	societe/cloture-de-l-exercice		
+tva_collectee_des_cadeaux	charges	societe/charges		
+types_de_charge_de_la_societe	charges	societe/charges	L34	3.2
+types_de_charge_piliqi	charges	societe/charges		
+unites_produits	catalogue	etablissement/produits	L78	entree
+users	socle	societe/comptes	L04	3.2
+valeurs_declaration	exercice-et-tva	societe/declaration-ca3		
+variables_paie	echanges	cabinet/echanges		
+vehicules_personnels	charges	societe/charges		
+verifications_societe	acces-et-communs	societe/verification	L09	3.2
+versements_prestataire	encaissements	etablissement/paiement-en-ligne	L82	texte
+versions_des_regles	socle	commun/veille-et-mises-a-jour	L06	3.2
+vigilances_lcbft	lien-du-cabinet	cabinet/identification-du-client	L69	entree
+violations_editeur	editeur	editeur/violations-et-demandes	L84	entree
+violations_signalees	societe-personnes	societe/donnees-personnelles	L80	entree
+visas_revision	production-revision	cabinet/controles		
+controles_societe				
+verifications_documents				

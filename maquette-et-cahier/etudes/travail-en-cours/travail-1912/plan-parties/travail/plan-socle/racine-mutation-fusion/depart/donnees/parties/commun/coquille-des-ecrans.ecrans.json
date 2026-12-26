@@ -1,0 +1,2293 @@
+{
+ "partie": "commun/coquille-des-ecrans",
+ "ecrans": [
+  {
+   "code": "N23.7",
+   "galerie": "N23.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.7-page-introuvable.html",
+     "titre": "Page introuvable",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Page introuvable."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/N23.7-page-introuvable.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.1",
+   "galerie": "N26.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.1-erreur-du-serveur-cabinet.html",
+     "titre": "Erreur du serveur : cabinet",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.1-erreur-du-serveur-editeur.html",
+     "titre": "Erreur du serveur : editeur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.1-erreur-du-serveur-etab.html",
+     "titre": "Erreur du serveur : etab",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.1-erreur-du-serveur-hors-session.html",
+     "titre": "Erreur du serveur : hors session",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.1-erreur-du-serveur-societe.html",
+     "titre": "Erreur du serveur : societe",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Une erreur est survenue"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Une erreur est survenueVotre dernier geste n’a peut-être pas été enregistré. Rechargez la page pour le vérifier.Référence : R4T8N2KWRevenir "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-etab.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "E21.5 · Aide et contact : exercer mes droits",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-hors-session.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-hors-session.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-hors-session.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-hors-session.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-hors-session.html"
+    },
+    {
+     "libelle": "Revenir au tableau de bord",
+     "sorte": "mène à",
+     "cible": "F26.21 · Espace de l’éditeur : « Déconnexion »",
+     "partie_cible": "commun/ecrans-et-gestes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-editeur.html"
+    },
+    {
+     "libelle": "Revenir au tableau de bord",
+     "sorte": "mène à",
+     "cible": "E26.1 · Menu du compte du panneau d’un établissement : fermé",
+     "partie_cible": "commun/ecrans-et-gestes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-etab.html"
+    },
+    {
+     "libelle": "Revenir au tableau de bord",
+     "sorte": "mène à",
+     "cible": "F26.17 · Tableau de bord de la société : carte « Ma démonstration » retirée",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-societe.html"
+    },
+    {
+     "libelle": "Revenir à la page de connexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-erreur-du-serveur-hors-session.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.3",
+   "galerie": "N26.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.3-trop-de-demandes-cabinet.html",
+     "titre": "Trop de demandes : cabinet",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.3-trop-de-demandes-etab.html",
+     "titre": "Trop de demandes : etab",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.3-trop-de-demandes-societe.html",
+     "titre": "Trop de demandes : societe",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients",
+     "Tableau de bord",
+     "Bonjour H. Perrin",
+     "Aujourd’hui",
+     "Chiffre d’affaires",
+     "À faire",
+     "Dernières ventes",
+     "Factures à encaisser",
+     "Stock à surveiller",
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Cabinet comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "Ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes et achats HT par moisChiffre d’affaires HT par anMarge brute H",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté",
+       "Valeur du stock au coût moyen"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Aires"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les huit sont faites8 sur 8Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients9 dossiersTous9Liés6Non liés1Invitations envoyées1Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociét",
+     "Chiffre d’affairesCette semaine depuis lundi7 585,03 € HT 9 102,05 € TTC · 70 factures↓-12 % (en baisse de 12 %) vs semaine dernière, mêmes ",
+     "À faireTout9Urgent1En attente5Pour information3UrgentFactures1 facture en retard de paiementVoirEn attenteFactures2 brouillons de facture à ",
+     "Dernières ventesToutes les facturesTK-MTR-2027-008192Client comptoir · Aujourd’hui à 09:07 · R. Diallo39,80 €PayéeTK-MTR-2027-008191Client c",
+     "Factures à encaisser7 727,32 €restant dû 7 factures, dont 1 en retard (1 353,20 €) En retard 1 353,20 €À échoir 6 374,12 €FAC-MTR-2027-00039",
+     "Stock à surveillerProduits en stock basCarte microSD 128 GoSD-1281seuil 3",
+     "Chiffre d’affaires HT par moisBarresLignesAiresLes ventes HT émises, moins les avoirs émis, mois par mois.0 €74 367 €148 735 €Janv. · CA HT "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-societe.html"
+    },
+    {
+     "libelle": "En attente23",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "En savoir plus : aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "En savoir plus : le chiffre d’affaires",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-societe.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Pour information15",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-societe.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Tout47",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Urgent9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ajouter un moyen de paiement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : un cabinet",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Annuler la nomination",
+     "sorte": "mène à",
+     "cible": "N26.2 · Nomination annulée · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-societe.html"
+    },
+    {
+     "libelle": "Cabinet comptable : Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Cabinet comptable · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-societe.html"
+    },
+    {
+     "libelle": "Caisse",
+     "sorte": "mène à",
+     "cible": "N26.2 · Caisse : 15 minutes avant la maintenance",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Carte microSD 128 Go",
+     "sorte": "mène à",
+     "cible": "E5.2 · Carte microSD 128 Go",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-societe.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000391",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Facture d’achat",
+     "sorte": "mène à",
+     "cible": "E4.11 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Fermer l’accès",
+     "sorte": "mène à",
+     "cible": "R25.2 · Menu du cabinet : Assistance de PILIQI et opposition",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "mène à",
+     "cible": "N26.2 · Nomination gardée · S. Haddad · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-societe.html"
+    },
+    {
+     "libelle": "Je m’oppose",
+     "sorte": "mène à",
+     "cible": "E25.4 · Plus de code : les étapes de la récupération",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Les caisses",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · trimestrielle, marge et ventes dans l’Union",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N26.1 · Revue annuelle de la vigilance · dossier 0427 · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Produits en stock bas",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-008192",
+     "sorte": "mène à",
+     "cible": "E6.3 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Toutes les factures",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Devis » sur téléphone, en cartes",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures d’achat » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Avoirs » sur téléphone, en cartes",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-societe.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Déclarer la qualité d’un membre",
+     "partie_cible": "cabinet/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    },
+    {
+     "libelle": "Voir les factures à encaisser",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-etab.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "F3.15 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.3-trop-de-demandes-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.4",
+   "galerie": "N26.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.4-connexion-cabinet-perdue.html",
+     "titre": "Connexion perdue : cabinet",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.4-connexion-etablissement-perdue.html",
+     "titre": "Connexion perdue : etablissement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.4-connexion-etablissement-revenue.html",
+     "titre": "Connexion revenue : etablissement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.4-connexion-societe-perdue.html",
+     "titre": "Connexion perdue : societe",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients",
+     "Tableau de bord",
+     "Bonjour H. Perrin",
+     "Aujourd’hui",
+     "Chiffre d’affaires",
+     "À faire",
+     "Dernières ventes",
+     "Factures à encaisser",
+     "Stock à surveiller",
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Cabinet comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "Ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes et achats HT par moisChiffre d’affaires HT par anMarge brute H",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté",
+       "Valeur du stock au coût moyen"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Aires"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les huit sont faites8 sur 8Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients9 dossiersTous9Liés6Non liés1Invitations envoyées1Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociét",
+     "Chiffre d’affairesCette semaine depuis lundi7 585,03 € HT 9 102,05 € TTC · 70 factures↓-12 % (en baisse de 12 %) vs semaine dernière, mêmes ",
+     "À faireTout9Urgent1En attente5Pour information3UrgentFactures1 facture en retard de paiementVoirEn attenteFactures2 brouillons de facture à ",
+     "Dernières ventesToutes les facturesTK-MTR-2027-008192Client comptoir · Aujourd’hui à 09:07 · R. Diallo39,80 €PayéeTK-MTR-2027-008191Client c",
+     "Factures à encaisser7 727,32 €restant dû 7 factures, dont 1 en retard (1 353,20 €) En retard 1 353,20 €À échoir 6 374,12 €FAC-MTR-2027-00039",
+     "Stock à surveillerProduits en stock basCarte microSD 128 GoSD-1281seuil 3",
+     "Chiffre d’affaires HT par moisBarresLignesAiresLes ventes HT émises, moins les avoirs émis, mois par mois.0 €74 367 €148 735 €Janv. · CA HT "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-societe-perdue.html"
+    },
+    {
+     "libelle": "En attente23",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "En savoir plus : aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "En savoir plus : le chiffre d’affaires",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-societe-perdue.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Pour information15",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-societe-perdue.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Tout47",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Urgent9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Facture d’achat",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Annuler la nomination",
+     "sorte": "mène à",
+     "cible": "N26.2 · Nomination annulée · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-societe-perdue.html"
+    },
+    {
+     "libelle": "Cabinet comptable : Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Cabinet comptable · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-societe-perdue.html"
+    },
+    {
+     "libelle": "Caisse",
+     "sorte": "mène à",
+     "cible": "N26.2 · Caisse : 15 minutes avant la maintenance",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Carte microSD 128 Go",
+     "sorte": "mène à",
+     "cible": "E5.2 · Carte microSD 128 Go",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-societe-perdue.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000391",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Facture d’achat",
+     "sorte": "mène à",
+     "cible": "E4.11 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-revenue.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "mène à",
+     "cible": "N26.2 · Nomination gardée · S. Haddad · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-societe-perdue.html"
+    },
+    {
+     "libelle": "Les caisses",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-revenue.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-revenue.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · trimestrielle, marge et ventes dans l’Union",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N26.1 · Revue annuelle de la vigilance · dossier 0427 · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Produits en stock bas",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-008192",
+     "sorte": "mène à",
+     "cible": "E6.3 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Toutes les factures",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Devis » sur téléphone, en cartes",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures d’achat » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Avoirs » sur téléphone, en cartes",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-societe-perdue.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Déclarer la qualité d’un membre",
+     "partie_cible": "cabinet/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    },
+    {
+     "libelle": "Voir les factures à encaisser",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-etablissement-perdue.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "F3.15 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.4-connexion-cabinet-perdue.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.6",
+   "galerie": "N26.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.6-impression-fiche-d-une-facture.html",
+     "titre": "Impression d’une fiche : une facture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.6-impression-liste-des-factures.html",
+     "titre": "Impression d’une liste : les factures",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture FAC-MTR-2027-000391",
+     "Lignes",
+     "TVA par taux",
+     "Totaux et règlement",
+     "Factures"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Qté",
+       "PU HT",
+       "TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "SMS-A15",
+       "Smartphone Galaxy A15 128 Go",
+       "6",
+       "165,83 €",
+       "20 %",
+       "995,00 €",
+       "199,00 €",
+       "1 194,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "20 %",
+       "1 127,67 €",
+       "225,53 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro",
+       "Client",
+       "Statut",
+       "TTC",
+       "Reste dû",
+       "Échéance"
+      ],
+      "exemple": [
+       "Brouillon",
+       "SAS Nettoyage Pro Est",
+       "Brouillon",
+       "45,70 €",
+       "—",
+       "—"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "FAC-MTR-2027-000391"
+     ],
+     [
+      "Statut",
+      "En retard"
+     ],
+     [
+      "Client",
+      "Opérateur Mobile Exemple"
+     ],
+     [
+      "Émise le",
+      "23/10/2027 à 11:46"
+     ],
+     [
+      "Échéance",
+      "22/11/2027"
+     ],
+     [
+      "Créée par",
+      "R. Diallo"
+     ],
+     [
+      "Nature de l’opération",
+      "Vente en France"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "REF-1",
+   "galerie": "R1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-1-menu-proprietaire-espace-de-la-societe.html",
+     "titre": "Menu de référence · S. Haddad, propriétaire",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · S. Haddad, propriétaire",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de S. Haddad, propriétaire de SAS Mobile Express, dans l’administration de la socié"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-1-menu-proprietaire-espace-de-la-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-10",
+   "galerie": "R2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-10-menu-observateur-panneau-de-nantes.html",
+     "titre": "Menu de référence · L. Robin, observateur de Nantes",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · L. Robin, observateur de Nantes",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de L. Robin, observateur de Nantes · Talensac (TROC MULTIMÉDIA), avec « Avoirs », «"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-10-menu-observateur-panneau-de-nantes.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-11",
+   "galerie": "R3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-11-menu-proprietaire-espace-du-cabinet.html",
+     "titre": "Menu de référence · Claire D., propriétaire du cabinet",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · Claire D., propriétaire du cabinet",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de Claire D., propriétaire de Cabinet Exemple, dans l’espace du cabinet : ses pages"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "REF-12",
+   "galerie": "R3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-12-menu-membre-chef-de-mission-espace-du-cabinet.html",
+     "titre": "Menu de référence · Paul R., chef de mission",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · Paul R., chef de mission",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de Paul R., chef de mission de 7 dossiers et signataire de 1 (0641) : le menu d’un "
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "REF-13",
+   "galerie": "R3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+     "titre": "REF-13 · menu de Claire D., propriétaire, dans le panneau de Cabinet Exemple · Lyon 2e",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "REF-13 · menu de Claire D., propriétaire, dans le panneau de Cabinet Exemple · Lyon 2e",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de Claire D., propriétaire de Cabinet Exemple, dans le panneau de Cabinet Exemple ·"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-14",
+   "galerie": "R3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-14-menu-proprietaire-administration-du-cabinet.html",
+     "titre": "Menu de référence · Claire D., administration du cabinet",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "REF-14 · menu de Claire D., propriétaire, dans l’administration de la société du cabinet",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de Claire D., propriétaire de Cabinet Exemple, dans l’administration de la société "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-14-menu-proprietaire-administration-du-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-2",
+   "galerie": "R1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-2-menu-proprietaire-espace-client-propose.html",
+     "titre": "Menu de référence · J. Morel, propriétaire",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · J. Morel, propriétaire",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de J. Morel, propriétaire de SAS Atelier Morel, dans l’espace client proposé (pages"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-2-menu-proprietaire-espace-client-propose.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-3",
+   "galerie": "R1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-3-menu-administratrice-de-tous-les-etablissements.html",
+     "titre": "Menu de référence · L. Fontaine, administratrice de tous les établissements",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · L. Fontaine, administratrice de tous les établissements",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de L. Fontaine, administratrice de tous les établissements de SAS Mobile Express, d"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "REF-4",
+   "galerie": "R1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-4-menu-administrateur-d-une-selection.html",
+     "titre": "Menu de l’administrateur d’une sélection d’établissements",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Fournisseurs"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Fournisseur↕",
+       "SIREN↕",
+       "N° de TVA↕",
+       "Créée dans↕",
+       "Achats de l’année↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Distrimobile FranceParisFR",
+       "009 307 554SIRET 009 307 554 87459",
+       "FR60009307554",
+       "La société",
+       "370,36 €Dernière facture 18/10/2027",
+       "VoirModifierArchiver"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Pays ou territoire",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "France métropolitaine",
+       "Guadeloupe",
+       "Martinique",
+       "Guyane",
+       "La Réunion",
+       "Mayotte",
+       "Saint-Martin",
+       "Saint-Barthélemy",
+       "Saint-Pierre-et-Miquelon",
+       "Monaco"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Achats de l’année4 211,76 €Somme de vos établissements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Achats de l’année↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Actifs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Créée dans↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Fournisseurs7Non archivés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Fournisseur↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Gestes de Accessoires Pro Distribution",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Gestes de Caisse Pro Solutions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Gestes de Distrimobile France",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Gestes de Imprimerie Rapide",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Gestes de Mobilteile Großhandel GmbH",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Gestes de Reconditionneur Atlantique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Gestes de Télécom Pro",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "N° de TVA↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "SIREN↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Tous",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.2 · Fiche d’un fournisseur · vue d’un administrateur d’une sélection",
+     "partie_cible": "societe/fournisseurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1d/REF-4-menu-administrateur-d-une-selection.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-5",
+   "galerie": "R1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-5-menu-expert-comptable-declare.html",
+     "titre": "Menu de référence · Jean P., expert-comptable déclaré",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · Jean P., expert-comptable déclaré",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de Jean P., expert-comptable déclaré qui tient la comptabilité, avec tous les parta"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "REF-6",
+   "galerie": "R2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-6-menu-proprietaire-panneau-de-montreuil.html",
+     "titre": "Menu de référence · S. Haddad, propriétaire, à Montreuil",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · S. Haddad, propriétaire, à Montreuil",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. S. Had"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-6-menu-proprietaire-panneau-de-montreuil.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-7",
+   "galerie": "R2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-7-menu-administratrice-panneau-de-montreuil.html",
+     "titre": "Menu de référence · L. Fontaine, administratrice, à Montreuil",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · L. Fontaine, administratrice, à Montreuil",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de L. Fontaine, administratrice de tous les établissements, dans le panneau de Mont"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-7-menu-administratrice-panneau-de-montreuil.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-8",
+   "galerie": "R2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html",
+     "titre": "Menu de référence · H. Perrin, responsable de Montreuil",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · H. Perrin, responsable de Montreuil",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de H. Perrin, responsable de Montreuil · Croix-de-Chavaux, avec les cases « Documen"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html"
+    }
+   ]
+  },
+  {
+   "code": "REF-9",
+   "galerie": "R2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/REF-9-menu-vendeur-panneau-de-montreuil.html",
+     "titre": "Menu de référence · R. Diallo, vendeur de Montreuil",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Menu de référence · R. Diallo, vendeur de Montreuil",
+     "À quoi sert cette page"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À quoi sert cette pageCette page dessine le menu complet de R. Diallo, vendeur de Montreuil · Croix-de-Chavaux : le modèle du vendeur, avec "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/REF-9-menu-vendeur-panneau-de-montreuil.html"
+    }
+   ]
+  }
+ ]
+}

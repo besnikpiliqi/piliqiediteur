@@ -1,0 +1,56 @@
+
+Menu de référence · Claire D., administration du cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · REF-14 · page de référence du menu de Claire D., propriétaire de Cabinet Exemple, dans l’administration de la société du cabinet, qu’elle seule ouvre : le menu complet de ce compte, pied compris.
+Convention · nouveau-piliqi.md l. 34 : le menu complet de chaque sorte de compte, pied « Règles fiscales … Veille et mises à jour » compris, se dessine sur une page de référence par sorte de compte ; le code donne ce menu à tout écran de ce compte.
+Règle · ecrans.md l. 100 : « Espace de la société d'un cabinet d'expertise comptable : il ne s'ouvre qu'à son propriétaire, aucun membre du cabinet n'y entrant ; son menu est celui du propriétaire d'une société, sans « Cabinet comptable » ni « Mon cabinet », et sans « Vérification », « Identité », « Journal d'audit », « Données personnelles », « API et webhooks », « Abonnement » ni « Assistance de PILIQI », qui ne sont que dans l'espace du cabinet ; « Comptes » n'y liste que les membres du cabinet, sans autre geste que « Transmettre la propriété », leurs comptes se gérant dans « Membres et équipes » (voir « Comptes et équipe », « Équipe et dossiers du cabinet ») (décision de Claude, option recommandée, 14/12/2026). »
+Règle · inscription-et-verification.md l. 63 : « « Cabinet d'expertise comptable » : la même chose, plus l'espace du cabinet ; code d'activité 69.20Y (NAF 2025) ou 69.20Z (NAF rév. 2) contrôlé avant tout courrier (voir « Cabinets d'expertise comptable »). »
+Règle · equipe-du-cabinet.md l. 15 : « Équipe du cabinet (décision du 07/12/2026) : un cabinet n'a ni administrateur, ni responsable, ni vendeur, ni observateur ; il a son propriétaire et les membres du cabinet que celui-ci crée. Chacun travaille dans l'espace du cabinet selon ses rôles, comme dans un vrai cabinet d'expertise comptable, et, dans les établissements du cabinet, avec les autorisations d'établissement que le propriétaire lui y coche, jamais précochées. »
+Règle · comptes-et-equipe.md l. 97 : « Transmission de la propriété : le propriétaire la transmet depuis l'espace de sa société, tant que son inscription n'est pas close, et en redonnant son mot de passe, à un administrateur actif (dans un cabinet d'expertise comptable, à un membre du cabinet actif, aux mêmes conditions), sans preuve de qualité de représentant, qui a choisi son propre mot de passe et renseigné lui-même son adresse e-mail, différente de l'adresse de connexion de tout propriétaire. La personne à qui la propriété est proposée peut la refuser : rien ne change, le propriétaire en est prévenu et la proposition tombe (décision du 09/12/2026). »
+Absent · « Cabinet comptable » (et « Mon cabinet »), « Vérification », « Identité », « Journal d’audit », « Données personnelles », « API et webhooks », « Abonnement » et « Assistance de PILIQI » : retirés du menu de REF-1, ils ne sont que dans l’espace du cabinet (REF-11) (ecrans.md l. 100).
+Absent · le groupe « Avec votre cabinet » (proposé), avec ses 13 entrées et sa note : il s’adresse à une société cliente d’un cabinet, et un cabinet n’est jamais le client d’un autre cabinet (cabinets.md l. 68).
+Données fixes · Cabinet Exemple (SIREN 009 900 119), propriétaire Claire D. (donnees-fixes-des-images.md ; m01.js l. 107 et l. 143).
+Changé · le groupe « Finances » devient : Banque, Trésorerie, Impôts et taxes, Rémunérations, Associés et dividendes. « Trésorerie » (comptabilite.md l. 103), « Impôts et taxes » (comptabilite.md l. 104) et « Associés et dividendes » (missions-du-cabinet.md l. 33) s’ajoutent : le propriétaire voit les finances de la société (comptes-et-equipe.md l. 65), comme dans REF-1.
+Ajouté · entrée « Achats et dépenses » après « Recettes » : l’écran réunit les factures d’achat et avoirs fournisseur des établissements du cabinet et les charges que la personne voit ; l’entrée ne se montre qu’à qui voit l’une de ces deux parts (isolation-espace-de-la-societe.md l. 72 ; QM15, option a).
+Retiré · l’entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l’écran la nomme encore (texte d’une page de référence d’un menu), elle s’ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Ajout · à la fin de la bande, une ligne dit que l’éditeur ne retient pas l’API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d’avant disent de l’API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l’écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d’avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+PPILIQIAdministration de la société
+RechercherCtrl K
+1
+CDClaire D.Propriétaire · Cabinet Exemple
+CACabinet ExempleSIREN 009 900 119
+Tableau de bord
+Comptes
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l’exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l’exercice
+Fichier des écritures
+Intégrations
+Règles fiscales 2027.4Veille et mises à jour
+REF-14 · menu de Claire D., propriétaire, dans l’administration de la société du cabinet
+À quoi sert cette page
+Cette page dessine le menu complet de Claire D., propriétaire de Cabinet Exemple, dans l’administration de la société du cabinet, du « Tableau de bord » à « Intégrations », avec le pied « Règles fiscales 2027.4 · Veille et mises à jour ». Cette administration ne s’ouvre qu’à Claire D. : aucun membre du cabinet n’y entre. Son menu est celui du propriétaire d’une société (REF-1), sans les entrées qui ne sont que dans l’espace du cabinet (REF-11) : « Cabinet comptable », « Vérification », « Identité », « Journal d’audit », « Données personnelles », « Abonnement » et « Assistance de PILIQI ». Il n’a pas non plus le groupe « Avec votre cabinet », qui s’adresse à une société cliente d’un cabinet. « Comptes » n’y liste que les membres du cabinet, sans autre geste que « Transmettre la propriété ».

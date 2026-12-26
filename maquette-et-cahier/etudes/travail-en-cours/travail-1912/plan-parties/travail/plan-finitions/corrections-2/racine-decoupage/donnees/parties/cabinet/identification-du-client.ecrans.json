@@ -1,0 +1,1559 @@
+{
+ "partie": "cabinet/identification-du-client",
+ "ecrans": [
+  {
+   "code": "N13.1",
+   "galerie": "R13.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html",
+     "titre": "Accueil · après la date de fin de la relation · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html",
+     "titre": "Accueil · noter la date de fin de la relation · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les huit sont faites8 sur 8Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients9 dossiersTous9Liés6Non liés1Invitations envoyées1Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociét"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter la date de fin de la relation",
+     "intitules": [
+      "Noter la date de fin de la relation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de fin de la relation",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "En attente22",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "affiche",
+     "cible": "N13.1 · Accueil · après la date de fin de la relation · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N26.22 · Revue de la vigilance · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Pour information13",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Tout43",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Urgent8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/nouveau-dossier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N26.22 · Revue de la vigilance · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N16.10 · Refuser la demande de lien · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "E3.13 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R13.1 · Accueil du cabinet · propriétaire",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R13.1 · Accueil du cabinet · propriétaire",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.2",
+   "galerie": "F18.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html",
+     "titre": "Revue de vigilance enregistrée · accueil · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.2-revue-annuelle-vigilance-dossier.html",
+     "titre": "Revue de la vigilance · dossier 0427 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les huit sont faites8 sur 8Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients9 dossiersTous9Liés6Non liés1Invitations envoyées1Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociét"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Revue de la vigilance",
+     "intitules": [
+      "Revue de la vigilance"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Identité légale du client",
+       "type": "text"
+      },
+      {
+       "libelle": "Bénéficiaire effectif",
+       "type": "text"
+      },
+      {
+       "libelle": "Niveau de risque",
+       "type": "select",
+       "choix": [
+        "Faible",
+        "Moyen",
+        "Élevé"
+       ]
+      },
+      {
+       "libelle": "Personne politiquement exposée ou pays listéGarder la mission demande alors l’accord du responsable ",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Décision",
+       "type": "select",
+       "choix": [
+        "Garder la mission",
+        "Mettre fin à la mission"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "En attente22",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N18.2 · Revue de la vigilance · dossier 0427 · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier.html"
+    },
+    {
+     "libelle": "Pour information14",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Tout44",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Urgent8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · lien terminé",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/nouveau-dossier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · trimestrielle, marge et ventes dans l’Union",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N16.10 · Refuser la demande de lien · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "E3.13 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F18.2 · Accueil du cabinet · propriétaire · correction",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier.html"
+    },
+    {
+     "libelle": "Enregistrer la revue",
+     "sorte": "affiche",
+     "cible": "N18.2 · Revue de vigilance enregistrée · accueil · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F18.2 · Accueil du cabinet · propriétaire · correction",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier.html"
+    },
+    {
+     "libelle": "Reprendre l’identité légale",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-revue-annuelle-vigilance-dossier.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.1",
+   "galerie": "R26.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html",
+     "titre": "Revue annuelle de la vigilance · dossier 0427 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les huit sont faites8 sur 8Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients9 dossiersTous9Liés6Non liés1Invitations envoyées1Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociét"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Revue de la vigilance",
+     "intitules": [
+      "Revue de la vigilance",
+      "Décision"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Garder la mission",
+       "type": "radio",
+       "nom": "rv"
+      },
+      {
+       "libelle": "Ne pas garder la mission",
+       "type": "radio",
+       "nom": "rv"
+      }
+     ],
+     "termes": [
+      [
+       "Dossier",
+       "0427 SAS Atelier Morel"
+      ],
+      [
+       "Signataire",
+       "Claire D."
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "En attente23",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N26.1 · Revue annuelle de la vigilance · dossier 0427 · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Pour information15",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Tout47",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Urgent9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ajouter un moyen de paiement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : un cabinet",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Fermer l’accès",
+     "sorte": "mène à",
+     "cible": "R25.2 · Menu du cabinet : Assistance de PILIQI et opposition",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Je m’oppose",
+     "sorte": "mène à",
+     "cible": "E25.4 · Plus de code : les étapes de la récupération",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "societe/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/nouveau-dossier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · trimestrielle, marge et ventes dans l’Union",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "societe/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Déclarer la qualité d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "F3.15 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Enregistrer la revue",
+     "sorte": "affiche",
+     "cible": "N26.22 · Revue de la vigilance enregistrée · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R26.1 · Menu du compte du cabinet : informations légales",
+     "partie_cible": "commun/menu-du-compte",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R26.1 · Menu du compte du cabinet : informations légales",
+     "partie_cible": "commun/menu-du-compte",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.22",
+   "galerie": "N26.22",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html",
+     "titre": "Date de fin de relation notée · PILIQI",
+     "etat": "sans original (dossier 26b)"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/N26.22-noter-date-fin-relation-avec-client.html",
+     "titre": "Noter la date de fin de relation · PILIQI",
+     "etat": "sans original (dossier 26b)"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/N26.22-revue-annuelle-vigilance-dossier-apres.html",
+     "titre": "Revue de la vigilance enregistrée · PILIQI",
+     "etat": "sans original (dossier 26b)"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/N26.22-revue-annuelle-vigilance-dossier.html",
+     "titre": "Revue de la vigilance · PILIQI",
+     "etat": "sans original (dossier 26b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les huit sont faites8 sur 8Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients9 dossiersTous9Liés6Non liés1Invitations envoyées1Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociét"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter la date de fin de la relation",
+     "intitules": [
+      "Noter la date de fin de la relation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de fin de la relation",
+       "type": "text",
+       "nom": "fin-relation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Revue de la vigilance",
+     "intitules": [
+      "Revue de la vigilance",
+      "Décision"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Garder la mission",
+       "type": "radio",
+       "nom": "rv"
+      },
+      {
+       "libelle": "Ne pas garder la mission",
+       "type": "radio",
+       "nom": "rv"
+      }
+     ],
+     "termes": [
+      [
+       "Dossier",
+       "0427 SAS Atelier Morel"
+      ],
+      [
+       "Signataire",
+       "Claire D."
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "En attente22",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "affiche",
+     "cible": "N26.22 · Date de fin de relation notée · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N26.22 · Revue de la vigilance · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Pour information13",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Tout43",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Urgent8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/nouveau-dossier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "F16.10 · Échanges du dossier · non relié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.4 · Juridique du portefeuille · vu par la propriétaire",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · lien terminé",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "F26.22 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "E3.13 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F26.22 · Accueil du cabinet · propriétaire",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client.html"
+    },
+    {
+     "libelle": "Enregistrer la revue",
+     "sorte": "affiche",
+     "cible": "N26.22 · Revue de la vigilance enregistrée · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26b/N26.22-revue-annuelle-vigilance-dossier.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F26.22 · Accueil du cabinet · propriétaire",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-26b/N26.22-noter-date-fin-relation-avec-client.html"
+    }
+   ]
+  },
+  {
+   "code": "R9.4",
+   "galerie": "R9.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/R9.4-identification-du-client-vigilance-apres.html",
+     "titre": "Identification enregistrée · mise en place du dossier 0719 · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/R9.4-identification-du-client-vigilance.html",
+     "titre": "Identification du client · vigilance du dossier 0719 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Boulangerie des Quais",
+     "Mise en place du dossier",
+     "Étapes",
+     "Paramétré automatiquement",
+     "Prochaines obligations"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Mandat de télétransmission (EDI) sur impots.gouv",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Accès à l’espace professionnel (avis de CFE, compte fiscal)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Mandat SEPA pour les honoraires",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Étapes1Identification du client (vigilance LCB-FT)Pièce d’identité du dirigeant, bénéficiaires effectifs, niveau de risque : à faire avant d",
+     "Paramétré automatiquementFaitPlan comptablePlan comptable général (règlement ANC 2014-03 modifié, dont le règlement ANC 2022-06)JournauxAcha",
+     "Prochaines obligations15/12/2027CFE 2027 (solde)Avis dans l’espace professionnel · prélèvement à l’échéance19/01/2028TVA de décembre 2027 (C"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Identification du client",
+     "intitules": [
+      "Identification du client"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Identité légale du client",
+       "type": "text"
+      },
+      {
+       "libelle": "Bénéficiaire effectif",
+       "type": "text"
+      },
+      {
+       "libelle": "Niveau de risque",
+       "type": "select",
+       "choix": [
+        "Faible",
+        "Moyen",
+        "Élevé"
+       ]
+      },
+      {
+       "libelle": "Personne politiquement exposée ou pays listéAccepter la mission demande alors l’accord du responsabl",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Décision",
+       "type": "select",
+       "choix": [
+        "Accepter la mission",
+        "Refuser la mission"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  }
+ ]
+}

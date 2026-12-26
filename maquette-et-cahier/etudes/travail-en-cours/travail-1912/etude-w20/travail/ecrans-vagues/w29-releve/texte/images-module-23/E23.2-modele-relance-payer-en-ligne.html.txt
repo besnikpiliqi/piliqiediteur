@@ -1,0 +1,79 @@
+E-mail : relance avec « Payer en ligne »
+Annotation de maquette · ne se code pas
+Ajout · Aperçu de l'e-mail de relance quand un lien de paiement est ouvert ou se crée avec l'envoi : un bloc « Payer en ligne » après le montant.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · bloc « Payer en ligne » : le restant dû, le lien « Payer 129,00 € en ligne », « Vous payez Mobile Express · Montreuil · Croix-de-Chavaux sur la page sécurisée de Prestataire de paiement (fictif). Aucuns frais ne s'ajoutent. » (integrations-et-paiement-en-ligne.md l. 31 ; integrations-et-paiement-en-ligne.md l. 21).
+Ajout · le bloc ne se montre que si la case « Joindre le lien de paiement en ligne » de la fenêtre d'envoi est cochée : sans lien, l'e-mail reste tel que dessiné en N7.3.
+Écran touché · pied « Cet e-mail est envoyé par PILIQI pour Mobile Express. Il ne contient aucun pixel ni lien de suivi… » : il reste vrai ; le lien de paiement n'est pas un lien de suivi, PILIQI ne compte ni ses ouvertures ni ses clics (integrations-et-paiement-en-ligne.md l. 34 ; emails-audit-fichiers.md l. 24).
+Q23.5, recommandation appliquée (a) · le lien part avec l'e-mail de la facture ou de sa relance, par qui peut l'envoyer (integrations-et-paiement-en-ligne.md l. 31).
+Données fixes · les deux aperçus gardent leurs données : FAC-MTR-2027-000394 (295,10 €) pour l'envoi, FAC-MTR-2027-000391 de Camille Roux (129,00 €) pour la relance, telles que dessinées en N7.3 ; l'adresse du lien est inventée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Relances
+[CASE cochee] Relancer automatiquement les factures impayées
+Un e-mail part au client, avec la facture, chaque jour de palier après l'échéance, tant qu'il reste à payer.
+[CASE] Relancer aussi les particuliers
+Sans pénalités ni indemnité forfaitaire : elles ne valent qu'entre professionnels.
+Paliers
+[CHAMP 7] jours
+[CHAMP 15] jours
+[CHAMP 30] jours
+Ajouter
+Jours après l'échéance.
+Enregistrer
+Aperçu de la relance
+Relance 1 · client particulier
+Aperçu : le texte est celui du modèle, rien n'est envoyé.
+De
+Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)
+À
+[adresse masquée]
+Objet
+Relance : facture FAC-MTR-2027-000391 de Mobile Express
+Bonjour Camille Roux,
+La facture n° FAC-MTR-2027-000391 du 22/10/2027, d'un montant de 129,00 € TTC, échue le 22/11/2027, reste à régler : restant dû 129,00 € .
+Merci de régler cette facture ; si c'est déjà fait, ne tenez pas compte de ce message.
+Payer en ligne
+Restant dû : 129,00 €. Vous payez Mobile Express · Montreuil · Croix-de-Chavaux sur la page sécurisée de Prestataire de paiement (fictif). Aucuns frais ne s'ajoutent.
+Payer 129,00 € en ligne
+https://piliqi.example/payer/b6d1e9a2-… · lien personnel, valable un an.
+FAC-MTR-2027-000391.pdf · 70 Ko
+Mobile Express · Montreuil · Croix-de-Chavaux
+4 place de la Croix-de-Chavaux, 93100 Montreuil
+SIRET 005 569 900 67341 · [adresse masquée]
+Cet e-mail est envoyé par PILIQI pour Mobile Express. Il ne contient aucun pixel ni lien de suivi. Vos données ne servent qu'à cet envoi : voir la politique de confidentialité.
+Fermer

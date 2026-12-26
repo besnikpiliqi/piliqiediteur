@@ -1,0 +1,17 @@
+Make part 24 (« Abonnement » of the PILIQI mock-up, a French invoicing SaaS; all visible text in French) clickable with the existing engine, and measure the work. Time yourself (`date -u` at start and end).
+
+## Read first
+- `/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/LISEZMOI.md` (how the engine works, the fixed link policy, the `decisions.json` format), then `RAPPORT.md` and `MESURES.md` in the same folder.
+- Part 23 was done with this engine: `moteur/parties/23/decisions.json` and `moteur/essai-23/` show how decisions are written (key rules with `*`, per-element entries, `proposition` for « Fermer »). Reuse that style.
+- The drawn pages (read-only): `/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-24/` (gallery `index.html`; `depart-*` ignored) and their corrected copies `images-module-1d/images-module-24-*.html`, which replace the originals. The galleries and the « Annotation de maquette » band of each page say what each state shows.
+
+## Do
+1. `python3 -I inventaire.py 24` (from `moteur/`), then fill `moteur/parties/24/decisions.json` for every « à décider » element, following the fixed policy of `LISEZMOI.md` exactly: a link only to the page that shows the result for the SAME account; « Fermer »/« Annuler »/« Retour » back to the page under the window (closest drawn state if needed, recorded « au plus proche »); a result drawn in another part: « hors » with its target page when you can find it (search the other `images-module-*` galleries), « à dessiner » only when no page anywhere shows it. Do not guess a target: when two pages could fit, pick the one whose state matches the data on the page (same company, same invoice, same date) and say why in `raison`.
+2. `python3 -I construire.py 24`, `python3 -I verifier.py 24` until « RÉSULTAT : OK » with 0 « à décider ».
+3. Playwright (`require('playwright')`, `chromium.launch()`), 3 pages at 390 and 1280 px, deviceScaleFactor 1: same look as the original, no horizontal scroll; click through one real flow: premières étapes « Votre formule » → validation → page « Abonnement » → « Changer votre formule et vos options » → back.
+4. Write `moteur/parties/24/RAPPORT.md` (French): start/end time and duration; elements mechanical vs decided by you (by key rule / per element); marks (links, hors, à dessiner, display, no effect); the list of « Écran à dessiner » (page, button, what screen it would need); contradictions you saw between pages; the verifier result; what in the engine or its policy slowed you down or was unclear.
+
+## Limits
+Write only in `moteur/parties/24/` (and nowhere else; if the engine has a bug, describe it in your report instead of changing the engine). Never modify the maquette, the rules, `CLAUDE.md`, `.claude/`, any git repository; never commit or push. `python3 -I` for Python. Send nothing about PILIQI, its editor or the project to any website.
+
+Final message (French, short): duration, counts, number of screens to draw, verifier result, path of the part's `index.html`.

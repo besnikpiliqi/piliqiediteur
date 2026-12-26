@@ -1,0 +1,300 @@
+## C8.2 | Créer Facture
+pages: C8.2-facture-moins-de-1000-euros.html, C8.2-facture-travaux-d-urgence.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text) ; Service(text) ; Quantité*(number) ; PU HT(number) ; PU TTC*(number) ; TVA %(number) ; Remise %(number) ; Client et immeuble(input) ; Nature des travaux(input) ; Travaux d’urgence(checkbox)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Créer ; Créer & Ajouter un autre ; M. Hamon ; Mme Dubreuil ; Annuler ; Factures
+## C9.1 | Facture FAC-MTR-2027-000394 / Facture FAC-MTR-2027-000395
+pages: C9.1-annuler-et-refaire-fenetre.html, C9.1-facture-refusee-annuler-et-refaire.html, C9.1-facture-rejetee-annuler-et-refaire.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TAB ["Quand", "État", "Détail"]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Partiellement payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "118,04 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "177,06 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["État de la transmission", "Rejetée"] ; ["Référence de dépôt", "SPDP-20271119-000394"] ; ["Motif en clair", "Le code de routage du client n’est pas à
+FEN Annuler et refaire la facture
+BOUTONS (sans libellé) ; Annuler et refaire ; Encaisser ; Envoyer par e-mail ; Télécharger le PDF ; Avoir ; Contre-passer ; Encaisser ; Envoyer par e-mail ; Factures ; Télécharger le PDF ; Annuler ; Fermer ; Annuler et refaire
+## E12.6 | L’occasion dans les autres écrans
+pages: E12.6-facture-dix-mille.html, E12.6-facture-reprise-deja-utilisee.html, E12.6-facture-reprise.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text) ; Produit(text) ; Quantite*(number) ; PU HT(number) ; PU TTC*(number) ; TVA %(number) ; Remise %(number)
+TERMES ["Numéro", "FAC-MTR-2027-000388"] ; ["Statut", "Envoyée"] ; ["Client", "Éco-organisme (bonus réparation)"] ; ["Émise le", "06/10/2027 à 11:11"] ; ["Échéance", "05/12/2027"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "130,33 €"] ; ["Total TVA", "26,07 €"] ; ["Total TTC", "156,40 €"] ; ["Payé", "0,00 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "156,40 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+FEN Encaisser
+BOUTONS (sans libellé) ; Ajouter un mode de paiement ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Client comptoir ; Déplacer ; En savoir plus : TVA % ; Encaisser ; Proposer la détaxe ; Retour d’un ticket ; Supprimer ; Abandonner la vente ; Nouveau client ; Créer ; Encaisser ; EncaisserRestant dû : 156,40 €. Un encai ; Sélectionnez une option ; Annuler ; Avoir ; Créer ; Créer & Ajouter un autre ; Envoyer par e-mail ; Factures ; Ajouter le lot ; Ajouter le lot ; En savoir plus : le lot d’occasion ; Factures d’achat ; Annuler ; Créer ; ACH-MTR-2027-000095 ; Fixer le prix de vente ; Produits ; Voir la ligne du livre MTR-086 ; En attente7 ; En savoir plus : aujourd’hui ; En savoir plus : le chiffre d’affaires ; Pour information3 ; Tout11 ; Urgent1 ; Voir les chiffres ; Déconnexion ; Voir
+## E21.4 | Créer Facture : soins sans fiche nominative
+pages: E21.4-creer-facture-soins-sans-fiche-nominative.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Adresse de livraisonReprise de la fiche du cl(text) ; Votre référence (n° de commande)Facultatif : (text) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Créer & Ajouter un autre ; Vente sans fiche nominative ; Annuler ; Créer ; Factures
+## E23.1 | Facture · message envoyé / Facture · trop-perçu d’un paiement en ligne / Fiche d’une facture : fenêtre « Nouveau lien » / Fiche d’une facture : lien créé / Fiche d’une facture : lien refusé sous sept jours / Fiche d’une facture : message envoyé, payer la facture en ligne / Fiche d’une facture : paiement en ligne contesté / Fiche d’une facture : paiement en ligne en attente / Fiche d’une facture : payée en ligne / Fiche d’une facture : remboursement à noter / Fiche d’une facture payée en ligne : reçu envoyé de lui-même / Lien de paiement refusé : compte non branché / Lien de paiement refusé : facture soldée
+pages: images-module-23-E23.1-fiche-facture-trop-percu.html, images-module-23-E23.1-message-envoye-payer-en-ligne.html, images-module-23-E23.1-message-envoye-recu-de-paiement.html, images-module-23-E23.1-message-envoye-recu-paiement-en-ligne.html, E23.1-fiche-facture-contestation.html, E23.1-fiche-facture-fenetre-lien-cree.html, E23.1-fiche-facture-fenetre-nouveau-lien.html, E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html, E23.1-fiche-facture-paiement-en-attente.html, E23.1-fiche-facture-paiement-en-ligne-recu.html, E23.1-fiche-facture-remboursement-a-noter.html, E23.1-lien-de-paiement-refus-compte-non-branche.html, E23.1-lien-de-paiement-refus-rien-a-payer.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TAB ["Date et heure", "Montant", "Moyen", "État"]
+TAB ["Date et heure", "Nature", "Destinataire", "État", ""]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "295,10 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "0,00 €"] ; ["Trop-perçu, au crédit du client", "118,04 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+FEN Message envoyé ; Lien de paiement
+BOUTONS (sans libellé) ; Encaisser ; Envoyer par e-mail ; Lien de paiement ; Nouveau lien ; Télécharger le PDF ; Voir le message envoyé ; Avoir ; Contre-passer ; Encaisser ; Envoyer par e-mail ; Factures ; Noter le remboursement ; Retirer le lien ; Télécharger le PDF ; Voir le message envoyé ; Annuler ; Copier le lien ; Créer un nouveau lien ; Fermer ; Créer le lien ; Envoyer par e-mail
+## E23.2 | E-mail : envoi d’une facture avec « Payer en ligne »
+pages: E23.2-modele-envoi-payer-en-ligne.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Partiellement payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "118,04 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "177,06 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+FEN Aperçu de l’e-mail
+BOUTONS (sans libellé) ; Avoir ; Contre-passer ; Encaisser ; Envoyer par e-mail ; Factures ; Télécharger le PDF ; Fermer ; Payer 295,10 € en ligne
+## E23.3 | Envoyer par e-mail : joindre le lien de paiement / Relancer : joindre le lien de paiement
+pages: E23.3-facture-envoyer-par-e-mail-lien.html, E23.3-facture-relancer-lien.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Partiellement payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "118,04 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "177,06 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+FEN Envoyer par e-mail ; Relancer
+BOUTONS (sans libellé) ; Envoyer par e-mail ; Envoyer par e-mailLe document part par e ; Relancer ; RelancerLe client reçoit par e-mail, ave ; Avoir ; Contre-passer ; Encaisser ; Factures ; Télécharger le PDF
+## E26.5 | « Factures » sur téléphone, en cartes
+pages: E26.5-liste-factures-telephone.html
+CHAMPS Statut(select) ; Période(select) ; Vendeur(select) ; /(search) ; Par page(select)
+TERMES ["Client", "SAS Nettoyage Pro Est"] ; ["Statut", "Brouillon"] ; ["TTC", "45,70 €"] ; ["Reste dû", "—"] ; ["Échéance", "—"] ; ["Créée par", "R. Diallo"] ; ["À faire", "À émettre"]
+CARTES BrouillonFactureClientSAS Nettoyage Pro EstStatutBrouillonTTC45,70 €Reste dû—Éch
+BOUTONS (sans libellé) ; 1 ; Client ↕ ; Colonnes ; Créée par ↕ ; En retard0,00 €Aucune facture échue ; Factures2 ; Numéro ↕ ; Reste dû ↕ ; Statut ↕ ; TTC ↕ ; Tickets6 ; Tout8 ; Ventes82 factures · 6 tickets ; À encaisser0,00 €Aucune facture ouverte ; À émettre22 brouillons pas encore émis ; Échéance ↕ ; Suivant ; Modèles répétés ; Nouvelle factureN ; Voir TK-MTR-2027-008192 ; Voir le brouillon
+## E4.10 | Créer Facture · VIES indisponible / Créer Facture · adresse du client manquante / Créer Facture · adresse du client, livraison, référence / Créer Facture · client entité publique / Créer Facture · n° de TVA refusé par VIES
+pages: E4.10-creer-facture-adresse-et-reference.html, E4.10-creer-facture-adresse-manquante.html, E4.10-creer-facture-entite-publique.html, E4.10-creer-facture-vies-indisponible.html, E4.10-creer-facture-vies-non-valide.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Adresse de livraisonReprise de la fiche du cl(text) ; Votre référence (n° de commande)Facultatif : (text) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text) ; N° d’engagement, de bon de commande ou référe(text) ; Code service(text)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Commune de Val-des-Roches ; Créer ; Créer & Ajouter un autre ; SAS Nettoyage Pro Est ; Annuler ; Créer ; Factures
+## E4.4 | Créer Facture
+pages: E4.4-creation-rapide-d-un-client.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text)
+FEN Nouveau client
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Créer ; Créer & Ajouter un autre ; Sélectionnez une option ; Annuler ; Créer ; Factures ; Annuler ; Créer ; Fermer ; i
+## E6.15 | Créer Facture · débours / Créer Facture · ligne exonérée
+pages: images-module-06-E6.15-creer-facture-debours.html, images-module-06-E6.15-creer-facture-ligne-exoneree.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text) ; Service(text) ; Quantité*(number) ; PU HT(number) ; PU TTC*(number) ; TVA %(number) ; Remise %(number) ; Référence de la pièce*(text) ; Montant*(text) ; Remise sur le total%€Répartie sur les lignes (input) ; Remise sur le total Répartie sur les lignes d(select) ; Produit(text) ; Exonérée(checkbox) ; TVA %(text) ; Motif d’exonération* Imprimée sur la facture (select) ; Remise sur le total%€Répartie sur les lignes (input) ; Remise sur le total Répartie sur les lignes a(select)
+BOUTONS (sans libellé) ; Ajouter un débours ; Ajouter un produit ; Ajouter un service ; Chercher un client ; M. Paul Girard ; SAS Nettoyage Pro Est ; Annuler ; Factures
+## E6.2 | Factures
+pages: E6.2-factures-lecture-seule.html, E6.2-factures-liste-vide.html, E6.2-factures-nature-et-recherche.html, E6.2-factures-puces-transforme-et-cheque-impaye.html
+TAB ["Numéro↕", "Client↕", "Statut↕", "TTC↕", "Reste dû↕", "Échéance↕", "Créée par↕", "À faire", "Actions"]
+CHAMPS Statut(select) ; Période(select) ; Vendeur(select) ; /(search) ; Par page(select) ; Nature(select)
+CARTES Aucun reçu d’acompte ne correspond à ces filtres. Changez la nature ou la périod
+BOUTONS (sans libellé) ; 1 ; Client↕ ; Colonnes ; Créée par↕ ; En retard0,00 €Aucune facture échue ; En retard1 353,20 €1 facture échue ; Factures2 ; Numéro↕ ; Reste dû↕ ; Statut↕ ; TTC↕ ; Tickets4 ; Tout6 ; Ventes62 factures · 4 tickets ; À encaisser0,00 €Aucune facture ouverte ; À encaisser7 727,32 €7 factures ouvertes ; À émettre22 brouillons pas encore émis ; Échéance↕ ; Suivant ; Nouvelle factureN ; Voir TK-MTR-2027-008192
+## E6.3 | Encaisser / Facture / Ticket
+pages: E6.3-encaisser-refus-especes.html, E6.3-encaisser-titres-restaurant-et-date.html, E6.3-fiche-facture-acomptes-deduits.html, E6.3-fiche-garantie-legale.html, E6.3-fiche-ticket-transformer-et-reimprimer.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TAB ["Acompte", "Date", "TTC", "TVA à 20 %"]
+TERMES ["Numéro", "FAC-MTR-2027-000391"] ; ["Statut", "En retard"] ; ["Client", "Opérateur Mobile Exemple"] ; ["Émise le", "23/10/2027 à 11:46"] ; ["Échéance", "22/11/2027"] ; ["Créée par", "R. Diallo"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "1 127,67 €"] ; ["Total TVA", "225,53 €"] ; ["Total TTC", "1 353,20 €"] ; ["Payé", "0,00 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "1 353,20 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+FEN Encaisser
+BOUTONS (sans libellé) ; Encaisser ; Envoyer par e-mail ; Transformer en facture ; Télécharger le PDF ; Envoyer par e-mail ; Factures ; Relancer ; Télécharger le PDF ; Annuler ; Encaisser ; Fermer ; Encaisser
+## E6.9 | Créer Facture
+pages: E6.9-facture-acomptes-a-deduire.html, E6.9-facture-reference-et-adresses.html, E6.9-facture-remise-sur-le-total.html
+TAB ["Acompte", "Date", "TTC"]
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text) ; Votre référence (n° de commande)Imprimée sur (input) ; Adresse de livraison Facultative : elle n’est(textarea) ; Adresse de facturation* Reprise de la fiche d(textarea) ; Remise sur le total%€Répartie sur les lignes (input) ; Remise sur le total Répartie sur les lignes a(select)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Créer ; Créer & Ajouter un autre ; Sélectionnez une option ; Annuler ; Factures
+## E7.6 | Factures
+pages: E7.6-facture-encaisser-intervention-urgente.html, E7.6-facture-encaisser-refuse-sept-jours.html, E7.6-facture-envoyer-par-e-mail-premier-envoi.html, E7.6-facture-envoyer-prefere-le-papier.html, E7.6-fiche-facture-devis-signe-hors-etablissement.html, E7.6-fiche-facture-envois.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TAB ["Date et heure", "Nature", "Destinataire", "État", ""]
+TERMES ["Numéro", "FAC-MTR-2027-000415"] ; ["Statut", "Émise"] ; ["Client", "Marion Lefèvre"] ; ["Émise le", "02/12/2027 à 14:12"] ; ["Échéance", "01/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "DEV-MTR-2027-000073 · accepté le 01/12/ ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "45,00 €"] ; ["Total TVA", "9,00 €"] ; ["Total TTC", "54,00 €"] ; ["Payé", "0,00 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "54,00 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+FEN Encaisser ; Envoyer par e-mail
+BOUTONS (sans libellé) ; Encaisser ; EncaisserCe devis a été signé hors de l’ ; EncaisserRestant dû : 54,00 €. Un encais ; Envoyer par e-mail ; Envoyer par e-mailLe document part par e ; Envoyer par e-mailLe document part par e ; Imprimer un bon de livraison ; Télécharger le PDF ; Voir le message envoyé ; Avoir ; Contre-passer ; Factures ; Télécharger le PDF
+## E7.8 | Créer Facture
+pages: E7.8-creer-facture-livraison-enlevee-par-le-client.html
+CHAMPS Nature de l’opération* Mention : « Exonératio(select) ; Date de la livraison ou de la prestation*Impr(text) ; Premier jour de la prestationSeulement pour u(text) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Adresse(text) ; Complément d’adresse(text) ; Code postal(text) ; Ville(text) ; Pays*Code du pays à deux lettres : DE, US, GP(text) ; Expédié par l’établissement ou pour son compt(radio) ; Enlevé par le client ou son transporteur(radio) ; Scanner ou taper une référence(text)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Atelier Mobile Bruxelles SRL ; Chercher un client ; Créer & Ajouter un autre ; Annuler ; Créer ; Factures
+## E8.3 | Créer Facture
+pages: E8.3-facture-certification-manquante.html, E8.3-facture-chantier-situation.html, E8.3-facture-meuble.html, E8.3-facture-reservation-non-honoree.html, E8.3-facture-restauration.html, E8.3-facture-sans-attestation.html, E8.3-facture-sejour.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text) ; Service(text) ; Quantité*(number) ; PU HT(number) ; PU TTC*(number) ; TVA %(number) ; Remise %(number) ; Adresse du chantier(input) ; Travaux dans un logement(checkbox) ; Retenue de garantie Au plus 5 % du TTC de cha(select) ; Devis certifiéUn devis certifié porte la ment(input) ; Situation(input) ; Ligne calculée(text) ; Montant(text) ; Hébergement(select) ; Personnes(input) ; Arrivée(input) ; Départ(input) ; Exonérés et non assujettis(input) ; Numéro de déclaration du meubléIl s’imprime s(input) ; Nature de l’opération* Le prix de la prestati(select) ; Mode de la facture Chaque ligne garde le mode(select) ; Produit(text)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Créer ; Créer & Ajouter un autre ; M. et Mme Le Bihan ; Mme Sophie Le Goff ; Restaurant d’entreprise Les Quatre Vents ; Créer ; Créer & Ajouter un autre ; Ajouter une nuitée ; Annuler ; Factures
+## E8.4 | Fiche d’un ticket / Fiche d’une facture
+pages: E8.4-fiche-facture-chantier.html, E8.4-fiche-facture-retenue-echue.html, E8.4-fiche-facture-sejour-signale.html, E8.4-fiche-facture-sejour.html, E8.4-fiche-ticket-sejour.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Ligne", "Avancement cumulé", "TTC de la situation"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TERMES ["Numéro", "FAC-RRN-2027-000131"] ; ["Statut", "Payée hors retenue"] ; ["Client", "M. et Mme Le Bihan"] ; ["Émise le", "15/09/2027 à 09:30"] ; ["Échéance", "15/10/2027"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "DEV-RRN-2027-000058"] ; ["Nature de l’opération", "Facture de situation"] ; ["Total HT", "10 909,09 €"] ; ["Total TVA", "1 090,91 €"] ; ["Total TTC", "12 000,00 €"] ; ["Payé", "11 400,00 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "600,00 €"] ; ["Chantier", "M. et Mme Le Bihan · 8 rue de l’Exemple, 35000 ; ["Devis du chantier", "DEV-RRN-2027-000058"] ; ["Situation", "n° 1"] ; ["Certification", "Certification du client portée sur le dev ; ["Attestation d’assurance", "Mutuelle du Bâtiment de l’Ouest ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef ; ["Taxe de séjour (hors TVA)", "5,94 €"] ; ["Hébergement", "Hôtel du Golfe"] ; ["Arrivée", "29/11/2027"] ; ["Départ", "02/12/2027"] ; ["Nuits", "3"] ; ["Personnes", "2"] ; ["Exonérés et non assujettis", "Aucun"] ; ["Taxe de séjour", "5,94 € · communale 5,40 €, départemental
+BOUTONS (sans libellé) ; Encaisser ; Envoyer par e-mail ; Signaler un départ sans paiement ; Télécharger le PDF ; Avoir ; Contre-passer ; Encaisser la retenue ; Factures
+## E9.3 | Facture FAC-MTR-2027-000391 / Facture FAC-MTR-2027-000393 / Facture FAC-MTR-2027-000394 / Facture FAC-MTR-2027-000395 / Facture FAC-MTR-2027-000396 / Factures
+pages: E9.3-fiche-facture-deposee.html, E9.3-fiche-facture-non-transmise-incident.html, E9.3-fiche-facture-refusee-erreur-de-routage.html, E9.3-fiche-facture-refusee-par-la-conversion.html, E9.3-fiche-facture-refusee-par-le-client.html, E9.3-fiche-facture-rejetee.html, E9.3-liste-des-factures-transmission.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Quand", "État", "Détail"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TAB ["Numéro↕", "Client↕", "Statut↕", "Transmission↕", "TTC↕", "Reste dû↕", "Échéance↕", "Créée par↕", "À faire", "Actions"]
+CHAMPS Statut(select) ; Période(select) ; Vendeur(select) ; /(search) ; Par page(select)
+TERMES ["Numéro", "FAC-MTR-2027-000393"] ; ["Statut", "Envoyée"] ; ["Client", "Éco-organisme (bonus réparation)"] ; ["Émise le", "06/11/2027 à 11:37"] ; ["Échéance", "05/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "1 911,75 €"] ; ["Total TVA", "382,35 €"] ; ["Total TTC", "2 294,10 €"] ; ["Payé", "0,00 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "2 294,10 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["État de la transmission", "Déposée"] ; ["Référence de dépôt", "SPDP-20271106-000393"] ; ["Motif en clair", "Incident technique"]
+BOUTONS (sans libellé) ; Annuler et refaire ; Client↕ ; Colonnes ; Créée par↕ ; En retard1 353,20 €1 facture échue ; Encaisser ; Envoyer par e-mail ; Factures ; Factures12 ; Numéro↕ ; Redéposer ; Relancer ; Relancer la transmission ; Reste dû↕ ; Retransmettre ; Statut↕ ; TTC↕ ; Tickets860 ; Tout872 ; Transmission↕ ; Télécharger le PDF ; Ventes87212 factures · 860 tickets ; Voir FAC-MTR-2027-000396 ; À encaisser7 727,32 €7 factures ouvertes ; À émettre22 brouillons pas encore émis ; Échéance↕ ; Avoir ; Contre-passer ; Nouvelle factureN ; Voir le brouillon
+## E9.5 | Créer Facture
+pages: E9.5-creer-facture-e-reporting.html, E9.5-creer-facture-entite-publique-par-la-plateforme.html, E9.5-creer-facture-entite-publique.html, E9.5-creer-facture-plateforme-agreee.html, E9.5-creer-facture-societe-non-connectee.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text) ; Produit(text) ; Quantité*(number) ; PU HT(number) ; PU TTC*(number) ; TVA %(number) ; Remise %(number)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Association Les Amis du Quartier ; Chercher un client ; Créer ; Créer & Ajouter un autre ; Mairie de Montreuil ; SAS Nettoyage Pro Est ; Annuler ; Factures
+## F12.9 | Factures
+pages: F12.9-facture-pdf.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text) ; Produit(text) ; Quantite*(number) ; PU HT(number) ; PU TTC*(number) ; TVA %(number) ; Remise %(number)
+FEN Aperçu du PDF · facture
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Déplacer ; En savoir plus : TVA % ; Supprimer ; Sélectionnez une option ; Annuler ; Créer ; Créer ; Créer & Ajouter un autre ; Factures ; Fermer ; Télécharger le PDF
+## F6.10 | Ticket
+pages: F6.10-fiche-ticket-sans-bouton-avoir.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TERMES ["Numéro", "TK-MTR-2027-008192"] ; ["Statut", "Payée"] ; ["Client", "Client comptoir"] ; ["Émise le", "03/12/2027 à 09:07"] ; ["Créée par", "R. Diallo"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "33,17 €"] ; ["Total TVA", "6,63 €"] ; ["Total TTC", "39,80 €"] ; ["Payé", "39,80 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "0,00 €"]
+BOUTONS (sans libellé) ; Télécharger le PDF
+## F6.12 | Factures
+pages: F6.12-factures-sans-encadre-propose.html
+TAB ["Numéro↕", "Client↕", "Statut↕", "TTC↕", "Reste dû↕", "Échéance↕", "Créée par↕", "À faire", "Actions"]
+CHAMPS Statut(select) ; Période(select) ; Vendeur(select) ; /(search) ; Par page(select)
+BOUTONS (sans libellé) ; 1 ; Client↕ ; Colonnes ; Créée par↕ ; En retard0,00 €Aucune facture échue ; Factures2 ; Numéro↕ ; Reste dû↕ ; Statut↕ ; TTC↕ ; Tickets6 ; Tout8 ; Ventes82 factures · 6 tickets ; À encaisser0,00 €Aucune facture ouverte ; À émettre22 brouillons pas encore émis ; Échéance↕ ; Suivant ; Nouvelle factureN ; Voir TK-MTR-2027-008192
+## F6.16 | Facture
+pages: F6.16-fiche-facture-numero-du-recu.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Partiellement payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "118,04 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "177,06 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+BOUTONS (sans libellé) ; Encaisser ; Envoyer par e-mail ; Télécharger le PDF ; Avoir ; Factures
+## F6.7 | Créer Facture
+pages: F6.7-facture-phrase-sur-l-acompte.html
+CHAMPS Nature de l’opération* TVA française, quel qu(select) ; Date de la livraison ou de la prestationImpri(date) ; Premier jour de la prestationSeulement pour u(date) ; Conditions de paiement(textarea) ; Notes(textarea) ; Scanner ou taper une référence(text)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Sélectionnez une option ; Annuler ; Factures
+## F7.1 | Créer Facture
+pages: F7.1-creer-facture-natures-et-mentions.html
+CHAMPS Nature de l’opération* Mention : « Exonératio(select) ; Date de la livraison ou de la prestation*Impr(text) ; Premier jour de la prestationSeulement pour u(text) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Adresse(text) ; Complément d’adresse(text) ; Code postal(text) ; Ville(text) ; Pays*Code du pays à deux lettres : DE, US, GP(text) ; Expédié par l’établissement ou pour son compt(radio) ; Enlevé par le client ou son transporteur(radio) ; Scanner ou taper une référence(text)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Atelier Mobile Bruxelles SRL ; Chercher un client ; Créer & Ajouter un autre ; Annuler ; Créer ; Factures
+## F7.2 | Créer Facture
+pages: F7.2-creer-facture-pays-ou-territoire.html
+CHAMPS Nature de l’opération* Mention : « Exonératio(select) ; Date de la livraison ou de la prestation*Impr(text) ; Premier jour de la prestationSeulement pour u(text) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Adresse(text) ; Complément d’adresse(text) ; Code postal(text) ; Ville(text) ; Pays ou territoire* Le territoire ou le pays (select) ; Expédié par l’établissement ou pour son compt(radio) ; Enlevé par le client ou son transporteur(radio) ; Scanner ou taper une référence(text)
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Atelier Mobile Bruxelles SRL ; Chercher un client ; Créer & Ajouter un autre ; Annuler ; Créer ; Factures
+## F7.7 | Facture
+pages: F7.7-fiche-facture-nature-de-l-operation.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TERMES ["Numéro", "FAC-MTR-2027-000399"] ; ["Statut", "Payée"] ; ["Client", "Sunrise Trading Ltd · Royaume-Uni"] ; ["Émise le", "30/11/2027 à 10:40"] ; ["Échéance", "—"] ; ["Créée par", "H. Perrin"] ; ["Nature de l’opération", "Export vers un territoire tiers e ; ["Total HT", "600,00 €"] ; ["Total TVA", "0,00 €"] ; ["Total TTC", "600,00 €"]
+BOUTONS Envoyer par e-mail ; Télécharger le PDF ; Avoir ; Factures
+## F9.1 | Facture FAC-MTR-2027-000393
+pages: F9.1-circuit-reglementaire-de-la-facture.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Circuit réglementaire", "Quand"]
+TERMES ["Numéro", "FAC-MTR-2027-000393"] ; ["Statut", "Envoyée"] ; ["Client", "Éco-organisme (bonus réparation)"] ; ["Émise le", "06/11/2027 à 11:37"] ; ["Échéance", "05/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "1 911,75 €"] ; ["Total TVA", "382,35 €"] ; ["Total TTC", "2 294,10 €"] ; ["Payé", "0,00 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "2 294,10 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+BOUTONS (sans libellé) ; Encaisser ; Envoyer par e-mail ; Télécharger le PDF ; Avoir ; Factures
+## N23.1 | Fiche de la facture · lien de paiement retiré · PILIQI
+pages: N23.1-fiche-facture-avec-lien-retire-section-paiement.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TAB ["Date et heure", "Montant", "Moyen", "État"]
+TAB ["Date et heure", "Nature", "Destinataire", "État", ""]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Partiellement payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "118,04 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "177,06 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+BOUTONS (sans libellé) ; Encaisser ; Envoyer par e-mail ; Lien de paiement ; Nouveau lien ; Télécharger le PDF ; Voir le message envoyé ; Avoir ; Contre-passer ; Factures
+## N23.13 | Fenêtre « Contre-passer le paiement » d’un paiement en ligne / Fiche de facture payée en ligne : contre-passer / Fiche de la facture · paiement en ligne contre-passé · PILIQI
+pages: N23.13-contre-passer-un-paiement-en-ligne-fenetre.html, N23.13-contre-passer-un-paiement-en-ligne.html, N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TAB ["Date et heure", "Montant", "Moyen", "État"]
+TAB ["Date et heure", "Nature", "Destinataire", "État", ""]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "295,10 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "0,00 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+CARTES Le compte Stripe de l’établissement n’est plus connecté à PILIQI : une contestat
+FEN Contre-passer le paiement
+BOUTONS (sans libellé) ; Contre-passer ; Envoyer par e-mail ; Télécharger le PDF ; Voir le message envoyé ; Avoir ; Contre-passer ; Envoyer par e-mail ; Factures ; Télécharger le PDF ; Voir le message envoyé ; Annuler ; Contre-passer ; Fermer
+## N23.3 | Fiche de la facture · après la relance · PILIQI
+pages: N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Date et heure", "Nature", "Destinataire", "État", ""]
+TERMES ["Numéro", "FAC-MTR-2027-000391"] ; ["Statut", "En retard"] ; ["Client", "Opérateur Mobile Exemple"] ; ["Émise le", "23/10/2027 à 11:46"] ; ["Échéance", "22/11/2027"] ; ["Créée par", "R. Diallo"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "1 127,67 €"] ; ["Total TVA", "225,53 €"] ; ["Total TTC", "1 353,20 €"] ; ["Payé", "0,00 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "1 353,20 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+BOUTONS (sans libellé) ; Accepter ; En savoir plus sur ces traceurs ; Encaisser ; Envoyer par e-mail ; Payer 177,06 € sur la page de Stripe ; Politique de confidentialité de Stripe ; Refuser ; Relancer ; Retour à la page de paiement ; Réglages des témoins de Stripe ; Télécharger le PDF ; Aide ; Avoir ; Conditions générales d’utilisation ; Factures ; Mentions légales ; Payer 177,06 € ; Politique de confidentialité ; Voir le message envoyé
+## N26.20 | Factures · L. Fontaine · PILIQI
+pages: N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+TAB ["Numéro↕", "Client↕", "Statut↕", "TTC↕", "Reste dû↕", "Échéance↕", "Créée par↕", "À faire", "Actions"]
+CHAMPS Statut(select) ; Période(select) ; Vendeur(select) ; Nature(select) ; /(search) ; Par page(select)
+BOUTONS (sans libellé) ; 1 ; Client↕ ; Colonnes ; Créée par↕ ; En retard1 353,20 €1 facture échue ; Factures12 ; Numéro↕ ; Reste dû↕ ; Statut↕ ; Suivant ; TTC↕ ; Tickets860 ; Tout872 ; Ventes87212 factures · 860 tickets ; Voir TK-MTR-2027-008192 ; Voir le brouillon ; À encaisser7 727,32 €7 factures ouvertes ; À émettre22 brouillons pas encore émis ; Échéance↕
+## N26.5 | Modèles de factures répétées · H. Perrin · PILIQI
+pages: N26.5-modeles-factures-repetees.html
+TAB ["Client", "Lignes du modèle", "Rythme", "Prochaine date", "Fin", "Période proposée", "État", "Auteur"]
+BOUTONS (sans libellé) ; Actifs2 ; Arrêtés0 ; Suspendus1 ; Tous3
+## N6.1 | Transformer en facture
+pages: N6.1-transformer-en-facture-adresse-manquante.html, N6.1-transformer-en-facture-client-professionnel.html, N6.1-transformer-en-facture-deja-transformee.html, N6.1-transformer-en-facture-detaxe.html, N6.1-transformer-en-facture-repris-par-un-avoir.html, N6.1-transformer-en-facture-ticket-du.html, N6.1-transformer-en-facture.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TERMES ["Numéro", "TK-MTR-2027-008192"] ; ["Statut", "Payée"] ; ["Client", "Client comptoir"] ; ["Émise le", "03/12/2027 à 09:07"] ; ["Créée par", "R. Diallo"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "33,17 €"] ; ["Total TVA", "6,63 €"] ; ["Total TTC", "39,80 €"] ; ["Payé", "39,80 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "0,00 €"]
+FEN Transformer en facture
+BOUTONS (sans libellé) ; Factures ; Télécharger le PDF ; Annuler ; Fermer ; Transformer en facture ; Transformer en facture ; Nouveau client
+## N6.13 | Modèles répétés
+pages: N6.13-modeles-repetes-vendeur.html, N6.13-modeles-repetes-vide.html, N6.13-modeles-repetes.html
+TAB ["Client", "Modèle", "Montant TTC", "État"]
+CARTES Aucun modèle répété
+BOUTONS (sans libellé) ; Nouveau modèle ; Nouveau modèle ; À émettre (1)
+## N6.14 | Arrêter un modèle répété · PILIQI / Modèle répété / Modèle répété arrêté · PILIQI / Modèle répété suspendu · PILIQI
+pages: N6.14-modele-repete-arreter-apres.html, N6.14-modele-repete-arreter.html, N6.14-modele-repete-nouveau.html, N6.14-modele-repete-refus-prix.html, N6.14-modele-repete-suspendu.html, N6.14-modele-repete.html
+TAB ["Facture", "Période", "État"]
+CHAMPS Client *(select) ; Service ou produit *(select) ; Rythme(select) ; Jour du mois(select) ; Première date(text) ; Fin(select) ; Prix TTC de la ligne(text)
+CARTES ModèleArrêtéClientSAS Nettoyage Pro EstLigneEntretien de la flotte de téléphones ; Factures préparéesFacturePériodeÉtatFAC-PAR-2027-000303du 03/11/2027 au 02/12/20 ; ModèleActifClientSAS Nettoyage Pro EstLigneEntretien de la flotte de téléphones  ; Factures préparéesFacturePériodeÉtatFAC-PAR-2027-000303du 03/11/2027 au 02/12/20 ; ModèleClient *Choisir un clientSAS Nettoyage Pro EstSARL Café OberkampfLe client ; ModèleClient *SAS Nettoyage Pro EstService ou produit *Entretien de la flotte de ; ModèleSuspenduClientSAS Nettoyage Pro EstLigneEntretien de la flotte de téléphon ; Factures préparéesFacturePériodeÉtatFAC-PAR-2027-000303du 03/11/2027 au 02/12/20
+FEN Arrêter ce modèle répété ?
+BOUTONS (sans libellé) ; Arrêter ; Reprendre ; Suspendre ; Modèles répétés ; Modèles répétés ; Annuler ; Fermer
+## N6.15 | À émettre
+pages: N6.15-a-emettre-refus-prix-fixe.html, N6.15-a-emettre-vide.html, N6.15-a-emettre.html
+TAB ["", "Client", "Période", "Montant TTC", "Préparation"]
+CHAMPS Choisir ce brouillon(checkbox)
+CARTES ClientPériodeMontant TTCPréparationSAS Nettoyage Pro EstÀ émettre par un compte  ; Aucun brouillon à émettre ; ClientPériodeMontant TTCPréparationSAS Nettoyage Pro Estdu 03/12/2027 au 02/01/2
+BOUTONS (sans libellé) ; Émettre la sélection
+## N7.12 | Imprimer un bon de livraison
+pages: N7.12-imprimer-un-bon-de-livraison-refus-quantite.html, N7.12-imprimer-un-bon-de-livraison-sans-bien.html, N7.12-imprimer-un-bon-de-livraison.html
+CHAMPS Quantité(text) ; Quantité(text)
+CARTES Document d’origineFacture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est · 19/11/20 ; Biens à livrerCâble USB-C 1 mCAB-USBC1 · sur la facture : 10QuantitéCoque silico ; Ce document ne porte aucun bien : pas de bon de livraison. ; Biens à livrerCâble USB-C 1 mCAB-USBC1 · sur la facture : 10QuantitéCoque silico
+BOUTONS (sans libellé) ; Imprimer ; Imprimer ; FAC-MTR-2027-000394 ; Factures
+## N7.13 | Bon de livraison
+pages: N7.13-bon-de-livraison-imprime.html
+TAB ["Référence", "Article", "Quantité"]
+TERMES ["Client", "SAS Nettoyage Pro Est"] ; ["Adresse de livraison", "34 rue du Commerce, 93100 Montreui ; ["Document d’origine", "Facture FAC-MTR-2027-000394 du 19/11
+BOUTONS 
+## N7.14 | Créer Facture · vente à distance au taux de la Belgique / Créer Facture · vente à distance refusée / Facture · vente à distance au taux de la Belgique
+pages: N7.14-creer-facture-vente-a-distance-refusee.html, N7.14-creer-facture-vente-a-distance-taux-du-pays.html, N7.14-fiche-facture-vente-a-distance-taux-du-pays.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+CHAMPS Nature de l’opération* Des biens expédiés par(select) ; Date de la livraison ou de la prestation*Impr(text) ; Premier jour de la prestationSeulement pour u(text) ; Conditions de paiementUn acompte reçu avant l(textarea) ; Notes(textarea) ; Adresse(text) ; Complément d’adresse(text) ; Code postal(text) ; Ville(text) ; Pays ou territoire* Le territoire ou le pays (select) ; Expédié par l’établissement ou pour son compt(radio) ; Enlevé par le client ou son transporteur(radio) ; Scanner ou taper une référence(text) ; Produit(text) ; Quantité*(number) ; PU HT(number) ; PU TTC*(number) ; TVA %(select) ; Remise %(number)
+TERMES ["Numéro", "FAC-MTR-2027-000402"] ; ["Statut", "Payée"] ; ["Client", "J. Peeters · Belgique"] ; ["Émise le", "01/12/2027 à 15:12"] ; ["Échéance", "—"] ; ["Créée par", "H. Perrin"] ; ["Nature de l’opération", "Vente à distance dans l’Union"] ; ["Total HT", "49,83 €"] ; ["Total TVA", "10,46 €"] ; ["Total TTC", "60,29 €"]
+BOUTONS (sans libellé) ; Ajouter un produit ; Ajouter un service ; Chercher un client ; Créer ; Créer & Ajouter un autre ; Envoyer par e-mail ; J. Peeters ; Télécharger le PDF ; Annuler ; Avoir ; Créer ; Factures
+## N7.3 | Aperçu de l’e-mail
+pages: N7.3-modele-envoi-d-une-facture.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Partiellement payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "118,04 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "177,06 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["Statut de transmission", "Pas encore transmise : la platef
+FEN Aperçu de l’e-mail
+BOUTONS (sans libellé) ; Accepter ; Devis ; Refuser ; Retirer le lien de réponse ; Télécharger le PDF ; Fermer ; Lire le devis et répondre ; Avoir ; Contre-passer ; Factures ; Fermer
+## N7.4 | Facture
+pages: N7.4-annuler-la-preuve-sans-motif.html, N7.4-annuler-la-preuve.html, N7.4-modele-de-declaration-de-l-acquereur.html, N7.4-noter-une-preuve-date-future.html, N7.4-noter-une-preuve-deja-notee.html, N7.4-noter-une-preuve-export.html, N7.4-noter-une-preuve.html, N7.4-preuves-etablie-par-le-client.html, N7.4-preuves-export-a-fournir.html, N7.4-preuves-export-en-retard.html, N7.4-preuves-export-prouve.html, N7.4-preuves-intracommunautaire-incomplete.html, N7.4-preuves-intracommunautaire-prouvee.html, N7.4-preuves-lecture-seule.html, N7.4-preuves-preuve-annulee.html, N7.4-preuves-saint-martin.html, N7.4-preuves-sans-autorisation.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Type", "Référence", "Date", "Établie par", "Notée par", "Pièce", "Actions"]
+TERMES ["Numéro", "FAC-MTR-2027-000398"] ; ["Statut", "Payée"] ; ["Client", "Handyteile Berlin GmbH · DE812345676"] ; ["Émise le", "29/11/2027 à 14:05"] ; ["Échéance", "—"] ; ["Créée par", "H. Perrin"] ; ["Nature de l’opération", "Livraison intracommunautaire à un ; ["N° de TVA du client", "DE812345676"] ; ["Total HT", "600,00 €"] ; ["Total TVA", "0,00 €"] ; ["Total TTC", "600,00 €"]
+FEN Annuler la preuve ; Modèle de déclaration de l’acquéreur ; Noter une preuve
+BOUTONS Annuler ; Envoyer par e-mail ; Noter une preuve ; Télécharger le PDF ; Télécharger le modèle de déclaration ; Avoir ; Factures ; Télécharger le PDF ; Annuler ; Annuler la preuve ; Fermer ; Noter ; Télécharger (PDF)
+## N7.5 | Factures · vu par un observateur · PILIQI
+pages: N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+TAB ["Numéro↕", "Client↕", "Statut↕", "TTC↕", "Reste dû↕", "Échéance↕", "Créée par↕", "À faire", "Actions"]
+CHAMPS Statut(select) ; Période(select) ; Vendeur(select) ; /(search) ; Par page(select)
+BOUTONS (sans libellé) ; 1 ; Client↕ ; Colonnes ; Créée par↕ ; En retard1 353,20 €1 facture échue ; Numéro↕ ; Reste dû↕ ; Statut↕ ; Suivant ; TTC↕ ; Tout872 ; Ventes87212 factures · 860 tickets ; Voir TK-MTR-2027-008192 ; À encaisser7 727,32 €7 factures ouvertes ; À émettre22 brouillons pas encore émis ; Échéance↕
+## N7.6 | Fiche d’un ticket · annulation du bordereau notée · PILIQI / Ticket
+pages: N7.6-detaxe-aucun-bordereau.html, N7.6-detaxe-avoir-emis.html, N7.6-detaxe-bordereau-deja-note.html, N7.6-detaxe-bordereau-note.html, N7.6-detaxe-bordereau-sous-le-seuil.html, N7.6-detaxe-noter-l-annulation.html, N7.6-detaxe-noter-le-bordereau.html, N7.6-detaxe-noter-le-visa.html, N7.6-detaxe-rembourser-la-detaxe.html, N7.6-detaxe-sans-visa-dans-le-delai.html, N7.6-detaxe-societe-suspendue.html, N7.6-detaxe-visa-hors-delai.html, N7.6-detaxe-visa-note.html, N7.6-fiche-ticket-annulation-bordereau-notee.html
+TAB ["Article", "Quantité", "PU TTC", "TVA", "Total TTC"]
+TERMES ["Numéro", "TK-MTR-2027-008124"] ; ["Statut", "Payé"] ; ["Client", "Client comptoir"] ; ["Date", "29/11/2027 à 15:12"] ; ["Vendeur", "R. Diallo"] ; ["Règlement", "Carte bancaire · 218,90 €"] ; ["Total HT", "182,42 €"] ; ["Total TVA", "36,48 €"] ; ["Total TTC", "218,90 €"] ; ["Bordereau", "PABLO-2027-1182"] ; ["Tickets couverts", "TK-MTR-2027-008124, TK-MTR-2027-008139 ; ["Total TTC (figé)", "447,90 €"] ; ["Visa à obtenir au plus tard le", "29/02/2028"] ; ["Noté par", "R. Diallo, 02/12/2027"] ; ["Visa noté le", "03/12/2027, par R. Diallo"] ; ["Vente", "Exportation exonérée (CIBS L. 213-12, 2°)"] ; ["Annulation notée le", "03/12/2027 par H. Perrin"] ; ["Nouveau bordereau", "PABLO-2027-1195"]
+FEN Noter le bordereau ; Noter l’annulation du bordereau ; Noter le visa ; Rembourser la détaxe
+BOUTONS Noter le bordereau ; Noter le visa ; Noter l’annulation ; Rembourser la détaxe ; Télécharger le PDF ; Avoir ; Factures ; Télécharger le PDF ; Annuler ; Fermer ; Noter ; Noter l’annulation ; Rembourser ; i
+## N7.7 | Facture
+pages: N7.7-regulariser-la-vente-preuve-notee.html, N7.7-regulariser-la-vente-tva-en-plus.html, N7.7-regulariser-la-vente.html, N7.7-vente-deja-regularisee.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TERMES ["Numéro", "FAC-MTR-2027-000262"] ; ["Statut", "Payée"] ; ["Client", "Sunrise Trading Ltd · Royaume-Uni"] ; ["Émise le", "06/07/2027"] ; ["Échéance", "—"] ; ["Créée par", "H. Perrin"] ; ["Nature de l’opération", "Export vers un territoire tiers e ; ["Total HT", "600,00 €"] ; ["Total TVA", "0,00 €"] ; ["Total TTC", "600,00 €"]
+FEN Régulariser la vente
+BOUTONS Envoyer par e-mail ; Régulariser la vente ; Télécharger le PDF ; Avoir ; Factures ; Télécharger le PDF ; Annuler ; Fermer ; Émettre l’avoir et la facture
+## N9.7 | Facture FAC-MTR-2027-000391 / Facture FAC-MTR-2027-000394
+pages: N9.7-redeposer-code-de-routage-vide.html, N9.7-redeposer-la-facture-rejetee.html, N9.7-retransmettre-la-facture-refusee.html
+TAB ["Référence", "Article", "Quantité", "PU HT", "PU TTC", "Remise", "Taux TVA", "Total HT", "TVA", "Total TTC"]
+TAB ["Taux", "Base HT", "TVA"]
+TAB ["Nature", "Reçu le", "Mode", "Montant imputé", "Référence", "N° du reçu", "Actions"]
+TAB ["Quand", "État", "Détail"]
+TERMES ["Numéro", "FAC-MTR-2027-000394"] ; ["Statut", "Partiellement payée"] ; ["Client", "SAS Nettoyage Pro Est"] ; ["Émise le", "19/11/2027 à 11:23"] ; ["Échéance", "03/01/2028"] ; ["Créée par", "H. Perrin"] ; ["Devis d’origine", "—"] ; ["Nature de l’opération", "Vente en France"] ; ["Total HT", "245,92 €"] ; ["Total TVA", "49,18 €"] ; ["Total TTC", "295,10 €"] ; ["Payé", "118,04 €"] ; ["Crédité par avoir", "0,00 €"] ; ["Restant dû", "177,06 €"] ; ["Circuit réglementaire", "Facture électronique, par la plat ; ["État de la transmission", "Refusée par la conversion"] ; ["Motif en clair", "Rapport de validation en erreur : le cod ; ["Référence de dépôt", "SPDP-20271023-000391"]
+FEN Redéposer la facture ; Retransmettre la facture
+BOUTONS (sans libellé) ; Redéposer ; Retransmettre ; Avoir ; Contre-passer ; Encaisser ; Envoyer par e-mail ; Factures ; Relancer ; Télécharger le PDF ; Annuler ; Fermer ; Redéposer sous le même numéro ; Retransmettre ; Redéposer sous le même numéro

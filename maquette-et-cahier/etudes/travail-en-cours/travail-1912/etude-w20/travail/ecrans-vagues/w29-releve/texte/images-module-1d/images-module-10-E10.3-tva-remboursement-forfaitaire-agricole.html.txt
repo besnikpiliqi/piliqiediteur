@@ -1,0 +1,49 @@
+TVA
+Annotation de maquette · ne se code pas
+Ajout · E10.3 · Au remboursement forfaitaire agricole (exploitant sous 46 000 € de recettes, sans TVA facturée), la page TVA ne montre aucune TVA : elle liste les encaissements des livraisons de biens à des assujettis de tous les établissements, base de la compensation forfaitaire que l'exploitant demande lui-même ; l'exemple est une autre société que Mobile Express.
+Correction proposée · E10.3 · l'en-tête de cette société d'exemple se dessine selon les données fixes ; la ligne qui suit s'applique, sauf si vous dites non.
+Données fixes · « CM C. Marchand Propriétaire · SAS Ferme du Val » devient « MB M. Brunet Propriétaire · SAS Ferme du Val », avatar et infobulle compris : C. Marchand est aussi montré propriétaire d'une autre société (SAS Brasserie du Quai), et un compte n'appartient qu'à une société (donnees-fixes-des-images.md l. 69 ; comptes-et-equipe.md l. 16 ; nouveau-piliqi.md l. 34).
+Changé · avatar du sélecteur « FD » → « FE » (FERME DU VAL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+MB M. Brunet Propriétaire · SAS Ferme du Val
+FE FERME DU VAL SIREN 003 728 474
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+TVA
+Remboursement forfaitaire agricole : vos ventes ne portent pas de TVA.
+Encaissements de livraisons de biens à des assujettis
+Encaissé le
+Client assujetti
+Facture
+Montant encaissé
+18/11/2027
+Coopérative du Val
+F-2027-0412
+84,00 €
+10/11/2027
+Boulangerie Lenoir SARL
+F-2027-0409
+32,50 €
+29/10/2027
+Coopérative du Val
+F-2027-0401
+61,00 €
+14/10/2027
+Restaurant Chez Marthe
+F-2027-0398
+19,80 €
+Total de la période 197,30 €
+PILIQI liste ces encaissements ; la compensation forfaitaire, vous la demandez vous-même au service des impôts.

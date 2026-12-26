@@ -1,0 +1,57 @@
+Inviter sur PILIQI · limite atteinte
+Annotation de maquette · ne se code pas
+Modernisé · les messages des limites de l'invitation, écrits dans la règle (cabinets.md l. 70 et l. 71).
+Ajout · « Vous avez envoyé 50 invitations et demandes aujourd'hui : la suivante pourra partir demain. » ; les autres messages sont : « Ce SIREN a refusé votre invitation le JJ/MM/AAAA : vous pourrez l'inviter de nouveau à partir du JJ/MM/AAAA. », « Invitation non activée. » (sans raison), « Ce SIREN ne peut pas être invité par votre cabinet. » (texte de la maquette actuelle). (règle : cabinets.md l. 70 à 72).
+Changé · le bouton « Envoyer l'invitation » est refusé, non masqué : la limite est un état du jour.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+SARL Boulangerie des Quais
+Dossier 0719 · SIREN 004 981 270
+Invitation envoyée Inviter sur PILIQI
+Le dossier
+État
+Invitation envoyée
+SIREN
+004 981 270
+Établissement de facturation
+Cabinet Exemple · Lyon (siège)
+Activité
+Boulangerie-pâtisserie · 4 salariés
+Équipe du dossier
+Composer l'équipe
+CD Claire D. Signataire
+Inviter sur PILIQI
+SARL Boulangerie des Quais · dossier 0719
+Vous avez envoyé 50 invitations et demandes aujourd'hui : la suivante pourra partir demain.
+Adresse e-mail de la personne invitée
+[CHAMP [adresse masquée]]
+Fermer Envoyer l'invitation

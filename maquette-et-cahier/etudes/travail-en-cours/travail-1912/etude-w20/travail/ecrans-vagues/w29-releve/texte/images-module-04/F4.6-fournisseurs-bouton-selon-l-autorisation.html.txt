@@ -1,0 +1,143 @@
+Fournisseurs
+Annotation de maquette · ne se code pas
+Correction proposée · F4.6 · Aujourd'hui : un observateur, qui n'a que « Fournisseurs : voir », reçoit le bouton « Nouveau fournisseur » (les pages 017 et 056). Proposé : le bouton n'est montré qu'avec « Fournisseurs : modifier » ; sans elle, la page ne propose aucune création.
+Correction proposée · ce qui est faux sur l'écran existant, et non manquant ; l'aspect de l'écran ne change pas, seuls le texte, le bouton ou la donnée en cause changent. Elle attend l'accord de l'éditeur.
+Source · ecrans.md : un bouton suit la garde de son geste ; décision de l'éditeur du 10/12/2026 : « modifier » crée et modifie, et coche « voir ».
+Changé · fournisseur Cabinet Exemple : « 00289883118175 » → « 00990011900018 » ; « FR67002898831 » → « FR36009900119 » (SIRET de Cabinet Exemple · Lyon 2e, son établissement qui facture, et n° de TVA de la société) (société CAB (m01.js l. 84 et l. 85, SIREN 009 900 119) et établissement CAB (m01.js l. 107, SIRET 00990011900018) ; donnees-fixes-des-images.md l. 114).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · ligne du fournisseur Cabinet Exemple (SIRET 009 900 119 00018) : ville « Vincennes » → « Lyon » (donnees-fixes-des-images.md l. 114 (siège 69002 Lyon)).
+Changé · couleur de la pastille de tri « Fournisseur » à 390 px (.lx-t thead th button.on) au contraste AA en sombre : texte et cadre --p600 (#4F46E5) → --p400 (#818CF8) ; le clair ne change pas (2,82 → 5,95 ; ecrans.md l. 64 et l. 65).
+P PILIQI Établissement
+Rechercher Ctrl K
+LR L. Robin Observateur · établissement Nantes · Talensac
+NT Nantes · Talensac TROC MULTIMÉDIA · NTE
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Équipe de l'établissement
+Fournisseurs
+Nouveau fournisseur N
+Fournisseurs 12 4 064,52 € d'achats en 2027
+Hors de France 0 Tous en France
+Archivés 0 Plus proposés sur un nouvel achat
+Pays
+Tous
+France
+Hors de France
+[CHAMP ] /
+Colonnes
+Fournisseur ↑
+SIRET ↕
+N° TVA ↕
+E-mail ↕
+Achats en 2027 ↕
+Dernière facture ↕
+Actions
+Accessoires Pro Distribution
+Montreuil FR
+00982620703370
+FR42009826207
+[adresse masquée]
+831,61 €
+01/11/2027
+Assurance Commerce Plus
+Montreuil FR
+00670937202257
+FR46006709372
+[adresse masquée]
+0,00 €
+Aucune
+Cabinet Exemple
+Lyon FR
+00990011900018
+FR36009900119
+[adresse masquée]
+0,00 €
+Aucune
+Caisse Pro Solutions
+Paris FR
+00774025145657
+FR32007740251
+[adresse masquée]
+0,00 €
+Aucune
+Énergie Locale
+Lyon FR
+00690464339850
+FR76006904643
+[adresse masquée]
+217,32 €
+22/11/2027
+Game Distribution France
+Paris FR
+00714241733480
+FR60007142417
+[adresse masquée]
+2 420,56 €
+18/10/2027
+Garage du Port
+Lyon FR
+00396371708985
+FR30003963717
+[adresse masquée]
+0,00 €
+Aucune
+Menuiserie Ouest Agencement
+Paris FR
+00943755923837
+FR38009437559
+[adresse masquée]
+0,00 €
+Aucune
+Place de marché en ligne (Irlande)
+Vincennes FR
+00296223131917
+FR50002962231
+[adresse masquée]
+0,00 €
+Aucune
+Régie Pub Ouest
+Montreuil FR
+00066987962207
+FR03000669879
+[adresse masquée]
+0,00 €
+Aucune
+SCI Talensac
+Vincennes FR
+00920190624253
+FR15009201906
+[adresse masquée]
+595,03 €
+13/11/2027
+Télécom Pro
+Lyon FR
+00364416894145
+FR34003644168
+[adresse masquée]
+0,00 €
+Aucune
+Affichage de 1 à 12 sur 12 résultats
+Par page
+10
+25
+50
+100

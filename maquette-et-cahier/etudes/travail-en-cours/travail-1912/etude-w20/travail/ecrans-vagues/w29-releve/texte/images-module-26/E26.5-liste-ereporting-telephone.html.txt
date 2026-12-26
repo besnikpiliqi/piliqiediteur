@@ -1,0 +1,144 @@
+« E-reporting » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « E-reporting » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « E-reporting » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Journée, Numéro, Base HT déclarée, TVA déclarée, Statut, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau : Journée, Numéro, Base HT déclarée, TVA déclarée (ecrans.md l. 36).
+Écran touché · Les 8 premières lignes sur 25 sont dessinées ; les suivantes ont la même forme.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+Les totaux journaliers des ventes aux particuliers, préparés chaque nuit pour la plateforme agréée. Ils ne sont pas encore transmis : la transmission s'ouvrira avec la plateforme, à l'étape 2.
+Journées préparées 51 Aperçus, pas encore transmis
+Ce mois-ci 4 696,35 € de base HT · 939,28 € de TVA
+TVA déclarée 15 545,43 € sur 77 723,42 € de base HT
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Trier par
+Journée ↓
+Numéro ↕
+Base HT déclarée ↕
+TVA déclarée ↕
+02/12/2027
+Numéro
+ER-MTR-2027-0051
+Base HT déclarée
+2 214,74 €
+TVA déclarée
+442,97 €
+Statut
+Aperçu, non transmis
+01/12/2027
+Numéro
+ER-MTR-2027-0050
+Base HT déclarée
+2 481,61 €
+TVA déclarée
+496,31 €
+Statut
+Aperçu, non transmis
+30/11/2027
+Numéro
+ER-MTR-2027-0049
+Base HT déclarée
+1 646,67 €
+TVA déclarée
+329,34 €
+Statut
+Aperçu, non transmis
+29/11/2027
+Numéro
+ER-MTR-2027-0048
+Base HT déclarée
+1 192,26 €
+TVA déclarée
+238,45 €
+Statut
+Aperçu, non transmis
+27/11/2027
+Numéro
+ER-MTR-2027-0047
+Base HT déclarée
+2 003,59 €
+TVA déclarée
+400,71 €
+Statut
+Aperçu, non transmis
+26/11/2027
+Numéro
+ER-MTR-2027-0046
+Base HT déclarée
+2 004,33 €
+TVA déclarée
+400,88 €
+Statut
+Aperçu, non transmis
+25/11/2027
+Numéro
+ER-MTR-2027-0045
+Base HT déclarée
+1 657,50 €
+TVA déclarée
+331,52 €
+Statut
+Aperçu, non transmis
+24/11/2027
+Numéro
+ER-MTR-2027-0044
+Base HT déclarée
+55,50 €
+TVA déclarée
+11,10 €
+Statut
+Aperçu, non transmis
+Affichage de 1 à 25 sur 51 résultats Base HT : 77 723,42 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

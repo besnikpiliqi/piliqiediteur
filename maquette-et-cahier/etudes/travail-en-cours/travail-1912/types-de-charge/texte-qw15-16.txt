@@ -1,0 +1,13 @@
+QW15-16 · Texte à ajouter
+
+Fichier : .claude/rules/facture-electronique.md
+Ligne : 45, la puce « - « Importer en charge », sur une facture reçue de frais ou de matières premières (matières premières : décision de Claude du 13/12/2026), crée dans « Charges » une charge « à valider » […] ; le comptable confirme ou corrige la charge comme toute charge. »
+Où : à la fin de la ligne, après « comme toute charge. », dans la même puce ; le texte commence par une espace.
+Pourquoi cette ligne et non charges-et-tva.md l. 31 : c'est la puce qui définit le geste, et charges-et-tva.md n'a plus la place des deux textes (QW15-17 y prend l'essentiel de ce qui reste sous 40 000 caractères).
+
+Texte exact (entre les deux lignes de tirets, sans elles) :
+----------
+ Ce geste, comme celui de « À attribuer », ouvre une fenêtre qui demande le type de la charge, sans lequel elle ne se crée pas, prérempli : « Abonnements et logiciels » pour une facture de PILIQI ; sinon le type de la dernière charge validée du même fournisseur (même fiche, à défaut même SIREN), cherchée parmi les seules charges que la personne voit, jamais un type archivé ; sinon rien, la personne choisissant, pour une facture de matières premières ou d'approvisionnements, « Matières premières et fournitures » ou « Autres approvisionnements », ou un type de la société qui les précise. Il en va de même quand une charge naît d'un justificatif déposé (voir « Comptabilité de la société », page « Pièces ») : aucune de ces charges n'existe sans type, et qui la valide le corrige au besoin (décision de Claude, option recommandée, 20/12/2026, QW15-16, question posée à l'éditeur).
+----------
+
+Tailles (LC_ALL=C.UTF-8 wc -m), mesurées sur une copie du fichier : facture-electronique.md 34 715 aujourd'hui, 35 599 après l'ajout (884 caractères), sous 40 000.

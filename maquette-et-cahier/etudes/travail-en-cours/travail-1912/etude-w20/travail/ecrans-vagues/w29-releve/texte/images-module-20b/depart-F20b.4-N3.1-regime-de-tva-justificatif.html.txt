@@ -1,0 +1,99 @@
+Régime de TVA
+Annotation de maquette · ne se code pas
+Nouveau · N3.1 · La fenêtre « Régime de TVA » depuis « Changer » : cinq cartes, le rythme de la CA3 au réel normal, la date d'effet, le motif du changement, la pièce.
+D1 · la date d'effet suit la loi de chaque réglage ; aucune date ne touche un document émis ni une période déclarée.
+Q3.2 · la confirmation de l'enregistrement est la fenêtre « Confirmez avec la double authentification » du module 2 (mot de passe si le compte n'a pas la double authentification).
+Q3.3 , choix par défaut a : la lettre du service des impôts se joint en pièce facultative.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Paramètres fiscaux de la société
+Régime de TVA *
+— Choisir —
+Réel normal, déclaration mensuelle (CA3)
+Réel normal, déclaration trimestrielle (CA3)
+Franchise en base de TVA
+Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d'affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l'année précédente et 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n'existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l'e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.
+[CASE] Option pour les débits
+Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d'après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises.
+Mois de fin d'exercice *
+Janvier
+Février
+Mars
+Avril
+Mai
+Juin
+Juillet
+Août
+Septembre
+Octobre
+Novembre
+Décembre
+Verrouillé depuis la première vente de l'un de vos établissements.
+[CASE] La société est membre d'un assujetti unique (groupe TVA, art. 256 C du CGI)
+PILIQI ne gère pas encore les sociétés membres d'un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n'est possible.
+Enregistrer
+Régime de TVA
+SAS Lebrun Mobile · SIREN 004 459 954
+Régime de TVA
+[CHAMP reg-reel] Réel normal Vous facturez la TVA et la déclarez chaque mois ou chaque trimestre.
+i
+Chaque vente porte sa TVA, que PILIQI déclare à votre rythme (formulaire CA3) ; vous récupérez la TVA de vos achats. Le rythme se choisit juste dessous.
+[CHAMP reg-franchise] Franchise en base Vous ne facturez pas de TVA, sous des plafonds de ventes.
+i
+Aucune TVA sur vos ventes, tant que vos ventes de l'année dernière et de cette année restent sous les plafonds. Vos documents portent la mention « TVA non applicable, article L. 233-3 du CIBS ».
+[CHAMP reg-simplifie] Régime simplifié agricole Exploitant agricole : une déclaration par an et des acomptes.
+i
+Réservé aux exploitants agricoles : une déclaration de TVA par an, avec deux acomptes dans l'année.
+[CHAMP reg-forfaitaire] Remboursement forfaitaire agricole Exploitant agricole sous 46 000 € de recettes : pas de TVA sur vos ventes.
+i
+Vous ne facturez pas de TVA ; l'État vous rembourse un forfait sur vos achats. Réservé aux exploitants dont les recettes restent sous 46 000 €.
+[CHAMP reg-exonere] Activité exonérée Toutes vos ventes sont exonérées : aucune TVA, chaque ligne avec son motif.
+i
+Pour une société dont toutes les opérations sont exonérées de TVA par la loi (santé, enseignement, assurance…). Chaque vente porte le motif de son exonération.
+Rythme de la CA3
+i
+Trimestriel tant que votre chiffre d'affaires ne dépasse pas 1 000 000 € l'année dernière et 1 100 000 € cette année ; mensuel au-delà, ou sur option. Sans démarche, le service des impôts applique le trimestriel.
+[CHAMP ry-m] Mensuel
+[CHAMP ry-t] Trimestriel
+Date d'effet
+[CHAMP 04/12/2027]
+Au plus tôt le 04/12/2027 : le lendemain de votre dernière vente.
+Pourquoi ce changement ?
+[CHAMP pq-premier] Premier choix
+[CHAMP pq-option] J'ai opté pour payer la TVA
+[CHAMP pq-plafond] J'ai dépassé un plafond de la franchise
+[CHAMP pq-administration] Date fixée par le service des impôts
+Pièce
+Lettre ou accusé du service des impôts Facultatif · PDF, JPG ou PNG · gardée dix ans, lisible dans l'historique
+Choisir un fichier
+Annuler Enregistrer

@@ -1,0 +1,5 @@
+M1	V01 à V14 : zéro faute sur la base de l'essai
+M2	V09 refuse notifications avec un id texte
+M3	V09 refuse un id uuid hors de notifications
+M4	V09 refuse notifications avec un id bigint
+M5	ALTER TABLE notifications

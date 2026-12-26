@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/pour-votre-activite",
+ "ecrans": [
+  {
+   "code": "SP5",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP5-pour-votre-activite.html",
+     "titre": "PILIQI · Pour votre activité",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,90 @@
+Juridique · décision des associés déposée
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19). La ligne « Affectation du résultat 2026 » du modèle a sa place dans le tableau (le bénéfice 2026 de 58 640,00 €, que la page portait dans la ligne de l'approbation) ; « Résultat 2027 provisoire » du modèle n'est pas repris : le cabinet n'a ni chiffre clé ni résultat de son client (cabinet-hors-des-etablissements.md l. 22) ; la ligne « Siège » est reprise, avec l'adresse du dossier telle que la donne la maquette (m01.js l. 54).
+Modernisé · 223 sur le dossier 0427 Atelier Morel : la décision signée des associés est déposée en PDF avec sa date, sa forme et l'affectation.
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+D3 · les décisions des associés se déposent signées ; PILIQI ne les fait pas signer et ne tient aucun registre.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0427, vue par Marc L., juriste : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Juridique » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Juriste tient la vie sociale : décisions, distributions, formalités
+Vie sociale
+Événement
+Date
+État
+Approbation des comptes 2026 Procès-verbal d'assemblée déposé par Marc L. le 25/06/2027
+24/06/2027
+Approuvés
+Ouvrir la décision
+Affectation du résultat 2026 Bénéfice 2026 de 58 640,00 € affecté en autres réserves
+24/06/2027
+Fait
+Dépôt des comptes 2026 au greffe Formalité notée avec son récépissé
+15/07/2027
+Fait
+Ouvrir le récépissé
+Approbation des comptes 2027 Six mois après la clôture
+Avant le 30/06/2028
+À programmer
+Programmer l'approbation des comptes 2027 Déposer une décision signée Noter une distribution Noter une formalité
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Associés et réglages juridiques
+Forme SAS au capital de 20 000 €
+Dirigeant J. Morel, président
+Associés J. Morel (85 %) et A. Morel (15 %)
+SIREN 001 122 332
+Siège ZA des Grands Champs, lot 12, 69800 Saint-Priest
+Clôture 31 décembre
+[CASE] Associé unique
+[CASE] L'associé unique est le seul dirigeant (président ou gérant)
+[CASE] La consultation écrite ou l'acte signé de tous les associés est prévu par les statuts
+Délai d'approbation des statuts (autre SAS)
+[CHAMP ]
+Sans saisie : « six mois, à vérifier dans vos statuts »

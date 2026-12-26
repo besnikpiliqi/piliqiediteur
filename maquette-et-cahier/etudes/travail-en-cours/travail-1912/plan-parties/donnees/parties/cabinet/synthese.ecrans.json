@@ -1,0 +1,939 @@
+{
+ "partie": "cabinet/synthese",
+ "ecrans": [
+  {
+   "code": "N13.2",
+   "galerie": "Dossier sans signataire · membre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-N13.2-dossier-sans-signataire-membre.html",
+     "titre": "Dossier sans signataire · membre"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-N13.2-dossier-sans-signataire-proprietaire.html",
+     "titre": "Dossier sans signataire · propriétaire"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-N13.2-geste-refuse-par-le-role.html",
+     "titre": "Geste refusé par le rôle"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-0702-maison-ferrand-vue-sv-sarah-v.html",
+     "titre": "Dossier 0702 · gestionnaire de paie · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Maison Ferrand",
+     "Le dossier",
+     "Équipe du dossier",
+     "SAS Lebrun Mobile"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "État",
+      "Lié"
+     ],
+     [
+      "SIREN",
+      "007 788 995"
+     ],
+     [
+      "Établissement de facturation",
+      "Cabinet Exemple · Lyon 2e (siège)"
+     ],
+     [
+      "Activité",
+      "Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · "
+     ],
+     [
+      "Mon rôle",
+      "Gestionnaire de paie"
+     ]
+    ],
+    "cartes": [
+     "Le dossierÉtatLiéSIREN007 788 995Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéÉpicerie fine et cave, location de voi",
+     "Équipe du dossier?—SignatairePRPaul R.Chef de missionIBInès B.Collaboratrice comptableMLMarc L.JuristeSVSarah V.Gestionnaire de paie",
+     "Équipe du dossierComposer l’équipe?—SignatairePRPaul R.Chef de missionIBInès B.Collaboratrice comptableMLMarc L.JuristeSVSarah V.Gestionnair",
+     "Le dossierÉtatLiéSIREN004 459 954Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéBoutique de téléphonie : neuf, occasio",
+     "Équipe du dossierCDClaire D.SignatairePRPaul R.Chef de missionIBInès B.Collaboratrice comptableMLMarc L.Juriste",
+     "Le dossierÉtatLiéMon rôleGestionnaire de paieSIREN007 788 995Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéÉpicerie f"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-N13.2-dossier-sans-signataire-proprietaire.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.1",
+   "galerie": "Dossier 0731 Café Rivoli · Inès B. · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html",
+     "titre": "Dossier 0731 Café Rivoli · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+     "titre": "Dossier 0702 Maison Ferrand · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-dossier-mobile-express-vu-ib-ines-b.html",
+     "titre": "Dossier 0641 Mobile Express · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-dossier-troc-multimedia-vu-pr-paul-r.html",
+     "titre": "Dossier 0655 Troc Multimédia · Paul R. · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Café Rivoli",
+     "Tenue de l’exercice",
+     "Équipe du dossier",
+     "Mission 2027",
+     "Activité sur le dossier",
+     "SAS Maison Ferrand",
+     "Avancement de novembre",
+     "Prochaines échéances",
+     "SAS Mobile Express",
+     "Contrôles en continu",
+     "SARL Troc Multimédia"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0731SARL Café RivoliCafé-restaurant · 5 salariésCDPRIB",
+     "Tenue de l’exerciceExercice 2027 (du 01/01/2027 au 31/12/2027)Tenue par mon expert-comptable · Lien terminé le 30/11/2027 · dernier mois fig",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "Tenue de l’exerciceExercice 2027 (du 01/01/2027 au 31/12/2027)Tenue par mon expert-comptable · Ouvert · dernier mois figé : octobreExercice ",
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "Tenue de l’exerciceExercice 2027 (du 01/01/2027 au 31/12/2027)Tenue hors de PILIQI · La société tient cet exercice hors de PILIQI.Exercice 2",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "Tenue de l’exerciceExercice 2027 (du 01/01/2027 au 31/12/2027)Tenue dans PILIQI · Ouvert · dernier mois figé : octobreExercice 2026Tenue dan"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Tout voir",
+     "sorte": "mène à",
+     "cible": "E3.13 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-mobile-express-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Voir tous les contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-mobile-express-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-troc-multimedia-vu-pr-paul-r.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.1-dossier-troc-multimedia-vu-pr-paul-r.html"
+    }
+   ]
+  },
+  {
+   "code": "Q16.2",
+   "galerie": "Synthèse du dossier · tuiles et chiffre d’affaires par mois",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html",
+     "titre": "Synthèse du dossier · tuiles et chiffre d’affaires par mois"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Chiffre d’affaires par mois · exercice 2027"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Chiffre d’affaires 2027724 530,00 €selon la comptabilité au 03/12/2027Résultat provisoire73 652,91 €selon la comptabilité au 03/12/2027Tréso"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.1",
+   "galerie": "Synthèse · tenue par mon cabinet",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html",
+     "titre": "Synthèse · tenue par mon cabinet"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html",
+     "titre": "Synthèse · tenue par mon cabinet · correction"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html",
+     "titre": "Synthèse · tenue dans PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.1-synthese-a-faire-de-la-comptabilite.html",
+     "titre": "Synthèse · à faire de la comptabilité"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.1-synthese-lien-insuffisant.html",
+     "titre": "Synthèse · lien insuffisant"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.1-synthese-sans-signataire.html",
+     "titre": "Synthèse · sans signataire"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.1-synthese-societe-suspendue.html",
+     "titre": "Synthèse · société suspendue"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+     "titre": "Synthèse · tenue dans PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html",
+     "titre": "Synthèse · tenue hors de PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Tenue de l’exercice",
+     "Avancement de novembre",
+     "Prochaines échéances",
+     "Équipe du dossier",
+     "Contrôles en continu",
+     "Mission 2027",
+     "Activité sur le dossier",
+     "SARL Troc Multimédia",
+     "À faire de la comptabilitéiCes trois entrées se lisent à trois dates différentes ; elles sont dessinées ensemble pour êt",
+     "SARL Hôtel des Tilleuls",
+     "SAS Maison Ferrand",
+     "SAS Lebrun Mobile",
+     "SAS Mobile Express"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Tenue de l’exerciceExercice 2027 (du 01/01/2027 au 31/12/2027)Tenue par mon expert-comptable · Ouvert · dernier mois figé : octobreExercice ",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "Tenue de l’exerciceExercice 2027 (du 01/01/2027 au 31/12/2027)Tenue dans PILIQI · Ouvert · dernier mois figé : octobreExercice 2026Tenue dan",
+     "À faire de la comptabilitéiCes trois entrées se lisent à trois dates différentes ; elles sont dessinées ensemble pour être relues.Le mois de",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "Tenue de l’exerciceExercice 2027 (du 01/01/2027 au 31/12/2027)Tenue hors de PILIQI · La société tient cet exercice hors de PILIQI.Exercice 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "F26.2 · Fiche du chef de mission : code d’activité d’Atelier Morel",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · préparée",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Tout voir",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · chef de mission",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Voir tous les contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue dans PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Tout voir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-a-faire-de-la-comptabilite.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-a-faire-de-la-comptabilite.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-a-faire-de-la-comptabilite.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-lien-insuffisant.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-lien-insuffisant.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-lien-insuffisant.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-lien-insuffisant.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-lien-insuffisant.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "F16.16 · Comptabilité du dossier · sans signataire",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-sans-signataire.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-societe-suspendue.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-societe-suspendue.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-societe-suspendue.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-societe-suspendue.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Juridique · 0633 · Claire D. · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-societe-suspendue.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.16 · Lettre de mission · préparée · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-societe-suspendue.html"
+    },
+    {
+     "libelle": "Tout voir",
+     "sorte": "mène à",
+     "cible": "E3.13 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-societe-suspendue.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Voir tous les contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "Q16.1 · Tenue hors de PILIQI d’un client lié",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · lien sans tous les établissements",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Paie et DSN · 0633 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Voir tous les contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.1-synthese-tenue-hors-de-piliqi.html"
+    }
+   ]
+  }
+ ]
+}

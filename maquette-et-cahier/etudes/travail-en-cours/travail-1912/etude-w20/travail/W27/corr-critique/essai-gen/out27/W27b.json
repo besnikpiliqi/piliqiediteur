@@ -1,0 +1,373 @@
+{
+ "lot": "W27b",
+ "objet": "Validation et premières étapes : le prix de la caisse au comptoir sans case avant la validation, la case par établissement à la validation (Brasserie du Quai) et sur la page de l'invitation d'un cabinet (Boulangerie des Quais), la fenêtre d'activation et l'e-mail de la validation.",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27b/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [
+  {
+   "id": "W27b-1",
+   "ecran": "Fenêtre « Activer la caisse au comptoir », ouverte depuis « Votre abonnement commence » (copie vivante 1d de E24.1 propriétaire, les deux cases cochées) : « Brasserie du Quai · BRA » et « Le Petit Quai · PQU », chacune 20,00 € HT par mois ; « Votre abonnement passe de 99,00 € HT à 139,00 € HT par mois (166,80 € TTC). » ; « Pour décembre, du 06/12/2027 au 31/12/2027 (26 jours sur 31) : 2 × 16,77 € = 33,54 € HT, sur votre première facture du 01/01/2028 : 116,57 € HT, TVA 23,31 €, 139,88 € TTC. » ; « La caisse s'active aussitôt ; vous la désactivez quand vous voulez, à la fin du jour. » ; code de double authentification à six chiffres ; « Annuler » et « Activer les 2 caisses ».",
+   "page_nouvelle": "N24.15-activer-la-caisse-a-la-validation",
+   "dossier": "images-module-24",
+   "who": "É. Garnier, propriétaire de SAS Brasserie du Quai",
+   "depart": {
+    "page": "images-module-24-E24.1-verification-validee-abonnement-proprietaire",
+    "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html",
+    "compte": "É. Garnier, propriétaire de SAS Brasserie du Quai",
+    "libelle": "Activer la caisse",
+    "menu": "contenu"
+   },
+   "raison": "caisse-et-clotures.md l. 126 (case non cochée par établissement à la validation, « Activer la caisse ») et l. 128 (le propriétaire seul, gardes d'une option) ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; demandes-repetees.md l. 14 (jeton de l'activation)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:N24.10-changer-votre-formule-fenetre (code de double authentification)",
+    "24:N24.13-passer-a-l-annee-fenetre (montants de la fenêtre)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Activer les 2 caisses",
+     "cible": "24:N24.15-activer-la-caisse-a-la-validation-apres"
+    },
+    {
+     "libelle": "Annuler",
+     "cible": "1d:images-module-24-E24.1-verification-validee-abonnement-proprietaire"
+    }
+   ],
+   "contenu_exige": [
+    "Activer la caisse au comptoir",
+    "99,00 € HT",
+    "139,00 € HT",
+    "166,80 €",
+    "16,77 €",
+    "33,54 €",
+    "116,57 € HT",
+    "23,31 €",
+    "139,88 €",
+    "Activer les 2 caisses"
+   ],
+   "contenu_interdit": []
+  },
+  {
+   "id": "W27b-2",
+   "ecran": "« Votre abonnement commence » après l'activation : alerte verte « Caisses au comptoir activées : Brasserie du Quai, Le Petit Quai. » ; le bloc « Caisses au comptoir » montre « Caisse active depuis le 06/12/2027 » pour les deux ; montant 139,00 € HT par mois (166,80 € TTC) ; première facture du 01/01/2028 : 116,57 € HT (Complète 66,26 €, Le Petit Quai 16,77 €, deux caisses 16,77 € chacune), TVA 23,31 €, 139,88 € TTC ; le menu de l'espace de la société montre désormais « Les caisses ».",
+   "page_nouvelle": "N24.15-activer-la-caisse-a-la-validation-apres",
+   "dossier": "images-module-24",
+   "who": "É. Garnier, propriétaire de SAS Brasserie du Quai",
+   "depart": {
+    "page": "images-module-24-E24.1-verification-validee-abonnement-proprietaire",
+    "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html",
+    "compte": "É. Garnier, propriétaire de SAS Brasserie du Quai",
+    "libelle": "Activer les 2 caisses",
+    "menu": "contenu"
+   },
+   "raison": "caisse-et-clotures.md l. 126 (case non cochée par établissement à la validation, « Activer la caisse ») et l. 128 (le propriétaire seul, gardes d'une option) ; caisse-et-clotures.md l. 129 (l'activation prend effet aussitôt)",
+   "modeles_vus_par_un_autre_compte": [
+    "1d:images-module-24-E24.1-verification-validee-abonnement-proprietaire"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Caisse active depuis le 06/12/2027",
+    "139,00 € HT",
+    "166,80 €",
+    "116,57 € HT",
+    "23,31 €",
+    "139,88 €",
+    "66,26 €",
+    "16,77 €",
+    "Les caisses"
+   ],
+   "contenu_interdit": []
+  },
+  {
+   "id": "W27b-3",
+   "ecran": "E-mail au propriétaire de SAS Brasserie du Quai à la validation (06/12/2027) : « Votre société est validée » ; formule Complète, 99,00 € HT par mois (118,80 € TTC), première facture le 01/01/2028 de 83,03 € HT ; « Vos établissements vendent-ils au comptoir ? Chaque caisse au comptoir coûte 20,00 € HT par mois. Choisissez dans votre espace : Votre abonnement commence. » ; bouton « Ouvrir mon espace » ; aucune case dans l'e-mail.",
+   "page_nouvelle": "EM24.17-email-votre-societe-est-validee",
+   "dossier": "images-module-24",
+   "who": "É. Garnier, propriétaire de SAS Brasserie du Quai",
+   "depart": {
+    "page": "images-module-24-E24.1-verification-validee-abonnement-proprietaire",
+    "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html",
+    "compte": "É. Garnier, propriétaire de SAS Brasserie du Quai",
+    "libelle": "(e-mail envoyé à la validation)",
+    "menu": "contenu"
+   },
+   "raison": "caisse-et-clotures.md l. 126 (case non cochée par établissement à la validation, « Activer la caisse ») et l. 128 (le propriétaire seul, gardes d'une option) ; emails-audit-fichiers.md (e-mails de PILIQI)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:EM24.15-email-formule-ou-options-changees (forme d’un e-mail d’abonnement)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Votre société est validée",
+    "99,00 € HT",
+    "118,80 €",
+    "83,03 € HT",
+    "20,00 € HT par mois",
+    "Ouvrir mon espace"
+   ],
+   "contenu_interdit": [
+    "139,00"
+   ]
+  }
+ ],
+ "pages_a_corriger": [
+  {
+   "id": "W27b-C1",
+   "page": "N24.11-premieres-etapes-votre-formule",
+   "chemin": "images-module-24/N24.11-premieres-etapes-votre-formule.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Bloc « Votre formule », sous les options, sans case : « Vous choisirez à la validation les établissements qui ont une caisse au comptoir : 20,00 € HT par mois chacune. » ; « Votre abonnement dès la validation : 99,00 € HT (118,80 € TTC) par mois » devient « …par mois, sans caisse au comptoir ». Montants inchangés : aucune caisse n'est encore choisie. Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "abonnements-formules.md l. 55 (rangée « Caisses au comptoir » de « Changer votre formule et vos options » ; premières étapes et « Vérification » : le prix seul) ; caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Vous choisirez à la validation les établissements qui ont une caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27b-C2",
+   "page": "images-module-24-E24.8-premieres-etapes-rien-n-est-facture",
+   "chemin": "images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Page vivante : la copie 1d, déjà aux formules (l'original au prix fictif de 49,00 € HT est figé). Sous « Ensuite, … », sans case : « Vous choisirez à la validation les établissements qui ont une caisse au comptoir : 20,00 € HT par mois chacune. » Rien d'autre ne change. Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "abonnements-formules.md l. 55 (rangée « Caisses au comptoir » de « Changer votre formule et vos options » ; premières étapes et « Vérification » : le prix seul) ; caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Vous choisirez à la validation les établissements qui ont une caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27b-C3",
+   "page": "images-module-24-E24.1-verification-validee-abonnement-proprietaire",
+   "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html",
+   "who": "EG É. Garnier Propriétaire · SAS Brasserie du",
+   "ce_qui_change": "Page vivante : la copie 1d (l'original de images-module-24, encore au prix fictif de 49,00 € HT, est figé). Sous « Votre abonnement commence », bloc « Caisses au comptoir » : « Vos établissements vendent-ils au comptoir ? Chaque caisse au comptoir coûte 20,00 € HT par mois, au jour près. Sans elle, l'établissement facture et garde son registre sécurisé et ses clôtures. », une case NON cochée par établissement ouvert : « Brasserie du Quai · BRA », « Le Petit Quai · PQU », chacune avec « 20,00 € HT par mois », puis « Activer la caisse » (bouton secondaire, sans effet tant qu'aucune case n'est cochée) et « Plus tard : votre « À faire » vous le rappellera. ». Le montant reste 99,00 € HT par mois (118,80 € TTC) et la première facture 83,03 € HT (99,64 € TTC) : rien n'est coché. Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 126 (case non cochée par établissement à la validation, « Activer la caisse ») et l. 128 (le propriétaire seul, gardes d'une option) ; caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "24:N24.10-changer-votre-formule-fenetre (cases et prix d’une option)",
+   "figees": [
+    "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Vos établissements vendent-ils au comptoir ?"
+    },
+    {
+     "texte": "Activer la caisse"
+    },
+    {
+     "texte": "Brasserie du Quai · BRA"
+    },
+    {
+     "texte": "Le Petit Quai · PQU"
+    }
+   ]
+  },
+  {
+   "id": "W27b-C4",
+   "page": "images-module-24-E24.1-verification-validee-abonnement-administrateur",
+   "chemin": "images-module-1c/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "who": "administrateur de SAS Brasserie du Quai",
+   "ce_qui_change": "Le même bloc « Caisses au comptoir », lu par l'administrateur : les deux établissements avec « Sans caisse » et « 20,00 € HT par mois », sans case ni bouton, et « Seul le propriétaire active la caisse. ». Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 128 (un administrateur lit la proposition sans case) ; caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.1-verification-validee-abonnement-administrateur.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Seul le propriétaire active la caisse."
+    },
+    {
+     "texte": "Sans caisse"
+    }
+   ]
+  },
+  {
+   "id": "W27b-C5",
+   "page": "images-module-24-E24.1-verification-validee-abonnement-administrateur",
+   "chemin": "images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html",
+   "who": "administrateur de SAS Brasserie du Quai",
+   "ce_qui_change": "Le même bloc « Caisses au comptoir », lu par l'administrateur : les deux établissements avec « Sans caisse » et « 20,00 € HT par mois », sans case ni bouton, et « Seul le propriétaire active la caisse. ». Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 128 (un administrateur lit la proposition sans case) ; caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.1-verification-validee-abonnement-administrateur.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Seul le propriétaire active la caisse."
+    },
+    {
+     "texte": "Sans caisse"
+    }
+   ]
+  },
+  {
+   "id": "W27b-C6",
+   "page": "N13.5-invitation-du-cabinet",
+   "chemin": "images-module-13/N13.5-invitation-du-cabinet.html",
+   "who": "propriétaire de SARL Boulangerie des Quais (page de l’invitation de son cabinet)",
+   "ce_qui_change": "La page de l'invitation, qui valide la société sans courrier, propose aussi les caisses : une case « Activer la caisse » par établissement de l'invitation (Lyon 2e, Villeurbanne), non cochée, « 20,00 € HT par mois chacune » ; « Votre abonnement commence » montre leurs lignes. Page de l'invitation (non encore acceptée) : sous la formule, une case non cochée par établissement de SARL Boulangerie des Quais (« Lyon 2e », « Villeurbanne »), chacune « 20,00 € HT par mois », et « Les caisses cochées s'activent quand vous acceptez l'invitation. ». Les montants restent ceux de la formule seule tant que rien n'est coché (99,00 € HT par mois, 118,80 € TTC).",
+   "raison": "caisse-et-clotures.md l. 126 (case non cochée par établissement à la validation, « Activer la caisse ») et l. 128 (le propriétaire seul, gardes d'une option) ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Les caisses cochées s'activent quand vous acceptez l'invitation."
+    }
+   ]
+  },
+  {
+   "id": "W27b-C7",
+   "page": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+   "chemin": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html",
+   "who": "propriétaire de SARL Boulangerie des Quais (page de l’invitation de son cabinet)",
+   "ce_qui_change": "La page de l'invitation, qui valide la société sans courrier, propose aussi les caisses : une case « Activer la caisse » par établissement de l'invitation (Lyon 2e, Villeurbanne), non cochée, « 20,00 € HT par mois chacune » ; « Votre abonnement commence » montre leurs lignes. « Votre abonnement commence » après l'acceptation, la Complète prise avec les deux caisses cochées sur l'invitation : 99,00 → 139,00 € HT par mois, 118,80 → 166,80 € TTC ; première facture (06/12 au 31/12, 26 jours sur 31) 83,03 → 116,57 € HT, 99,64 → 139,88 € TTC, avec les lignes « Caisse au comptoir · Lyon 2e » et « Caisse au comptoir · Villeurbanne », 16,77 € chacune.",
+   "raison": "caisse-et-clotures.md l. 126 (case non cochée par établissement à la validation, « Activer la caisse ») et l. 128 (le propriétaire seul, gardes d'une option) ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "99,00"
+    },
+    {
+     "texte": "118,80"
+    },
+    {
+     "texte": "83,03"
+    },
+    {
+     "texte": "99,64"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "139,00"
+    },
+    {
+     "texte": "166,80"
+    },
+    {
+     "texte": "116,57"
+    },
+    {
+     "texte": "139,88"
+    },
+    {
+     "texte": "Caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27b-C8",
+   "page": "N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete",
+   "chemin": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html",
+   "who": "propriétaire de SARL Boulangerie des Quais (page de l’invitation de son cabinet)",
+   "ce_qui_change": "Mêmes lignes de caisse que la page avec la Complète. Même page, l'Étendue gardée, avec les deux caisses : 65,00 → 105,00 € HT par mois, 78,00 → 126,00 € TTC ; première facture (26 jours sur 31) 37,74 + 16,77 + 16,77 + 16,77 = 88,05 € HT au lieu de 54,51, TVA 17,61 € au lieu de 10,90, 105,66 € TTC au lieu de 65,41.",
+   "raison": "caisse-et-clotures.md l. 126 (case non cochée par établissement à la validation, « Activer la caisse ») et l. 128 (le propriétaire seul, gardes d'une option) ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "65,00"
+    },
+    {
+     "texte": "78,00"
+    },
+    {
+     "texte": "54,51"
+    },
+    {
+     "texte": "65,41"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "105,00"
+    },
+    {
+     "texte": "126,00"
+    },
+    {
+     "texte": "88,05"
+    },
+    {
+     "texte": "105,66"
+    },
+    {
+     "texte": "Caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27b-C9",
+   "page": "N24.14-changer-votre-formule-prendre-la-complete",
+   "chemin": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html",
+   "who": "Rechercher Ctrl K 1 EC E. Collin Propriétaire · SARL Boulangerie des Quais",
+   "ce_qui_change": "« Vos options » : nouvelle ligne « Caisses au comptoir : 2 (Lyon 2e, Villeurbanne) », chacune avec sa case ; le texte de la Simple « vendre, encaisser… » reste. Les deux caisses de SARL Boulangerie des Quais, actives, sont dans la rangée « Caisses au comptoir », chacune avec son interrupteur. « Dès aujourd'hui : 139,00 € HT par mois (166,80 € TTC), au lieu de 105,00 € HT ».",
+   "raison": "abonnements-formules.md l. 55 (rangée « Caisses au comptoir » de « Changer votre formule et vos options » ; premières étapes et « Vérification » : le prix seul)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "99,00"
+    },
+    {
+     "texte": "118,80"
+    },
+    {
+     "texte": "65,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "139,00"
+    },
+    {
+     "texte": "166,80"
+    },
+    {
+     "texte": "105,00"
+    },
+    {
+     "texte": "Caisses au comptoir"
+    }
+   ]
+  }
+ ]
+}

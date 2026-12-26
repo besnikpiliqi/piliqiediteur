@@ -1,0 +1,57 @@
+Coordonnées · S. Haddad · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Coordonnées » du panneau de Montreuil · Croix-de-Chavaux, vue par S. Haddad, propriétaire : les coordonnées de l'établissement imprimées sur ses documents et ses e-mails, avec leur bouton « Enregistrer » (societe-et-etablissements.md l. 96).
+Ajout · même écran que pour le responsable de Montreuil : le nom, l'adresse et le SIRET se lisent sans se changer, l'adresse e-mail, le téléphone et les références des fournisseurs se règlent ici, paramètres locaux de l'établissement (societe-et-etablissements.md l. 96).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Coordonnées
+L'établissement
+Nom
+Montreuil · Croix-de-Chavaux
+SIRET
+00556990000029
+Adresse
+4 place de la Croix-de-Chavaux, 93100 Montreuil
+Le nom, l'adresse et le SIRET de l'établissement se gèrent dans l'administration de la société.
+Coordonnées
+Imprimées sur les devis, factures et avoirs de l'établissement, et dans ses e-mails aux clients.
+Adresse e-mail [CHAMP [adresse masquée]]
+Téléphone [CHAMP 01 69 46 45 44]
+Références que vos fournisseurs vous donnent
+CLI-2473
+[CHAMP ]
+Votre numéro de client chez chacun : PILIQI s'en sert pour reconnaître les factures électroniques qu'ils vous envoient.
+Enregistrer

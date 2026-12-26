@@ -1,0 +1,64 @@
+Nouveau service
+Annotation de maquette · ne se code pas
+Ajout · E8.6 · Sur « Nouveau service » d'un établissement « Chantiers », la case « Travaux soumis à l'assurance décennale », cochée d'office ; elle se recopie sur chaque ligne qui vend le service et fait joindre l'attestation d'assurance aux devis et aux factures.
+D6 · cahier 4, R79 · attestation d'assurance décennale : la société dépose ses attestations, chaque établissement « Chantiers » désigne celles qui le couvrent ; tout devis et toute facture de travaux soumis à l'assurance décennale joint l'attestation en vigueur ; sans elle, ni émission ni envoi.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Créer
+Nouveau service
+[CHAMP ]
+Nom * [CHAMP Rénovation de salle de bains]
+[CASE cochee] Proposé à la caisse
+Éteint, le service n'est plus proposé aux ventes ; il reste sur ses anciens documents.
+[CASE] Frais de livraison ou accessoires : port, emballage, assurance
+Facturés avec des biens, ils suivent leur taux de TVA ; seuls, le taux choisi ici.
+[CASE] Lieu fixé par la loi : le lieu d'exécution, et non le siège du client
+Pour les prestations liées à un immeuble, la restauration, les manifestations ou le transport de personnes.
+[CASE cochee] Travaux soumis à l'assurance décennale
+Cochée d'office dans un établissement « Chantiers » : la ligne qui vend ce service joint l'attestation d'assurance décennale en vigueur aux devis et aux factures.
+Prix de référence TTC [CHAMP ] € Vide : le prix est fixé à chaque vente, par un membre autorisé.
+TVA % du prix de référence
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+Créer
+Annuler

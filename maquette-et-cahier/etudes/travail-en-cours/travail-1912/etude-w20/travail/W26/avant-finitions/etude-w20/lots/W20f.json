@@ -1,0 +1,1542 @@
+{
+ "lot": "W20f",
+ "ecrans": [
+  {
+   "id": "E008",
+   "ecran": "Portefeuille du cabinet (entrée de menu)",
+   "page_nouvelle": "N16.1-portefeuille-cabinet-entree-menu",
+   "dossier": "images-module-16",
+   "nb_boutons": 40,
+   "parties": {
+    "16": 40
+   },
+   "depart": {
+    "page": "R16.1-synthese-tenue-par-mon-cabinet",
+    "chemin": "images-module-16/R16.1-synthese-tenue-par-mon-cabinet.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Portefeuille",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "décision d’avant le lot W15 gardée (l’inventaire en a changé la décision mécanique) : aucune page d'aucune partie ne montre l'écran « Portefeuille » du cabinet",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:N13.6-portefeuille-proprietaire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Portefeuille · propriétaire"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.1-synthese-tenue-dans-piliqi",
+     "libelle": "Portefeuille",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.1-synthese-tenue-hors-de-piliqi",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.1-synthese-sans-signataire",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.1-synthese-a-faire-de-la-comptabilite",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.2-fiche-chef-de-mission",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.2-fiche-collaboratrice",
+     "libelle": "Portefeuille",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-par-mon-cabinet",
+     "libelle": "Portefeuille",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-assistante",
+     "libelle": "Portefeuille",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-sans-signataire",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-dans-piliqi",
+     "libelle": "Portefeuille",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Portefeuille",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E016",
+   "ecran": "Dossier Mobile Express vu par IB Inès B.",
+   "page_nouvelle": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "dossier": "images-module-16",
+   "nb_boutons": 23,
+   "parties": {
+    "16": 23
+   },
+   "depart": {
+    "page": "R16.1-synthese-tenue-dans-piliqi",
+    "chemin": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "0641 Mobile Express",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : le dossier Mobile Express n'est dessiné pour aucune page de ce compte (autres comptes seulement)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Question ouverte · tenue hors de PILIQI d’un client lié"
+    },
+    {
+     "page": "16:R16.1-synthese-tenue-hors-de-piliqi",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Synthèse · tenue hors de PILIQI"
+    },
+    {
+     "page": "14:N14.4-lien-sans-tous-les-etablissements",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "TVA · lien sans tous les établissements"
+    },
+    {
+     "page": "14:R14.1-journal-clotures",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Ventes et achats · clôtures de caisse"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.2-fiche-collaboratrice",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-par-mon-cabinet",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-dans-piliqi",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-balance",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-clients",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-fournisseurs",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-grand-livre",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-grand-livre-sans-mouvement",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-controles-ecart-du-rapprochement",
+     "libelle": "0641 Mobile Express",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E017",
+   "ecran": "Dossier Maison Ferrand vu par IB Inès B.",
+   "page_nouvelle": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "dossier": "images-module-16",
+   "nb_boutons": 23,
+   "parties": {
+    "16": 23
+   },
+   "depart": {
+    "page": "R16.1-synthese-tenue-dans-piliqi",
+    "chemin": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "0702 Maison Ferrand",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : le dossier Maison Ferrand n'est dessiné pour aucune page de ce compte (autres comptes seulement)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "16:F16.16-comptabilite-sans-signataire",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Comptabilité du dossier · sans signataire, corrigée"
+    },
+    {
+     "page": "16:R16.1-synthese-sans-signataire",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Synthèse · sans signataire"
+    },
+    {
+     "page": "16:R16.3-pieces-sans-signataire",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Pièces · sans signataire"
+    },
+    {
+     "page": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossier d’un client lié · fiche, réglages fiscaux de la société"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.2-fiche-collaboratrice",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-par-mon-cabinet",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-dans-piliqi",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-balance",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-clients",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-fournisseurs",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-grand-livre",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-grand-livre-sans-mouvement",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-controles-ecart-du-rapprochement",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E018",
+   "ecran": "Journal des dossiers vu par IB Inès B.",
+   "page_nouvelle": "N16.1-journal-dossiers-vu-ib-ines-b",
+   "dossier": "images-module-16",
+   "nb_boutons": 23,
+   "parties": {
+    "16": 23
+   },
+   "depart": {
+    "page": "R16.1-synthese-tenue-dans-piliqi",
+    "chemin": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Journal des dossiers",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "journal dessiné pour un autre compte seulement (règle 7 : entrée de menu = même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "16:R16.7-journal-des-dossiers-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Journal des dossiers · membre"
+    },
+    {
+     "page": "16:R16.7-journal-des-dossiers-periode-vide",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Journal des dossiers · période vide"
+    },
+    {
+     "page": "16:R16.7-journal-des-dossiers-proprietaire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Journal des dossiers · propriétaire"
+    },
+    {
+     "page": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "F26.22 · Journal des dossiers lu par Paul R."
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.2-fiche-collaboratrice",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-par-mon-cabinet",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-dans-piliqi",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-balance",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-clients",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-fournisseurs",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-grand-livre",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-grand-livre-sans-mouvement",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-controles-ecart-du-rapprochement",
+     "libelle": "Journal des dossiers",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E022",
+   "ecran": "Dossier Café Rivoli vu par IB Inès B.",
+   "page_nouvelle": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "dossier": "images-module-16",
+   "nb_boutons": 21,
+   "parties": {
+    "16": 21
+   },
+   "depart": {
+    "page": "R16.1-synthese-tenue-dans-piliqi",
+    "chemin": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "0731 Café Rivoli",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : le dossier Café Rivoli n'est dessiné pour aucune page de ce compte (autres comptes seulement)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "16:R16.1-synthese-lien-termine",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Synthèse · lien terminé"
+    },
+    {
+     "page": "13:N13.4-comptabilite-lien-termine",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Comptabilité du dossier · lien terminé"
+    },
+    {
+     "page": "13:R13.3-dossier-lien-termine",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossier · lien terminé"
+    },
+    {
+     "page": "15:R15.1-echanges-lien-termine",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Échanges du dossier · lien terminé"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.2-fiche-collaboratrice",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-par-mon-cabinet",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-tenue-dans-piliqi",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-balance",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-clients",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-fournisseurs",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-grand-livre",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.6-comptes-grand-livre-sans-mouvement",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.2-saisie-ecriture-desequilibree",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E038",
+   "ecran": "Fenêtre « Affecter une opération » côté cabinet",
+   "page_nouvelle": "N16.4-fenetre-affecter-operation-cote-cabinet",
+   "dossier": "images-module-16",
+   "nb_boutons": 15,
+   "parties": {
+    "16": 15
+   },
+   "depart": {
+    "page": "R16.4-banque-tenue-par-mon-cabinet",
+    "chemin": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Affecter",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "dessinée seulement côté société (F16.12) : un lien de contenu ne passe pas du cabinet à la société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Affecter",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E045",
+   "ecran": "Dossier Troc Multimédia vu par PR Paul R.",
+   "page_nouvelle": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+   "dossier": "images-module-16",
+   "nb_boutons": 13,
+   "parties": {
+    "16": 13
+   },
+   "depart": {
+    "page": "R16.1-synthese-tenue-par-mon-cabinet",
+    "chemin": "images-module-16/R16.1-synthese-tenue-par-mon-cabinet.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "0655 Troc Multimédia",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : le dossier Troc Multimédia n'est dessiné pour aucune page de ce compte (autres comptes seulement)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "16:R16.1-synthese-tenue-dans-piliqi",
+     "compte": "IB Inès B. Membre du cabinet",
+     "titre": "Synthèse · tenue dans PILIQI"
+    },
+    {
+     "page": "16:R16.2-fiche-collaboratrice",
+     "compte": "IB Inès B. Membre du cabinet",
+     "titre": "Fiche · collaboratrice comptable"
+    },
+    {
+     "page": "16:R16.3-pieces-tenue-dans-piliqi",
+     "compte": "IB Inès B. Membre du cabinet",
+     "titre": "Pièces · tenue dans PILIQI"
+    },
+    {
+     "page": "16:R16.4-banque-tenue-dans-piliqi",
+     "compte": "IB Inès B. Membre du cabinet",
+     "titre": "Banque · tenue dans PILIQI"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.1-synthese-tenue-hors-de-piliqi",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.1-synthese-sans-signataire",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.1-synthese-a-faire-de-la-comptabilite",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.2-fiche-chef-de-mission",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-sans-signataire",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.5-ecritures-brouillards",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.5-ecritures-validees-et-extourne",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.7-journal-des-dossiers-membre",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.7-journal-des-dossiers-periode-vide",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.6-fiche-ecriture-brouillard",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "Q16.1-tenue-hors-de-piliqi-d-un-client-lie",
+     "libelle": "0655 Troc Multimédia",
+     "compte": "PR Paul R. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E046",
+   "ecran": "Banque après validation d’une proposition d’affectation (ligne passée en « Affectées »)",
+   "page_nouvelle": "N16.4-banque-apres-validation-proposition-affectation",
+   "dossier": "images-module-16",
+   "nb_boutons": 13,
+   "parties": {
+    "16": 13
+   },
+   "depart": {
+    "page": "R16.4-banque-tenue-par-mon-cabinet",
+    "chemin": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Valider",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la liste après la validation",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E084",
+   "ecran": "Fenêtre « Désigner un compte » du plan standard",
+   "page_nouvelle": "N16.7-fenetre-designer-compte-plan-standard",
+   "dossier": "images-module-16",
+   "nb_boutons": 7,
+   "parties": {
+    "16": 7
+   },
+   "depart": {
+    "page": "N16.7-plan-standard-du-cabinet",
+    "chemin": "images-module-16/N16.7-plan-standard-du-cabinet.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Désigner un autre compte",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cette fenêtre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "N16.7-plan-standard-du-cabinet",
+     "libelle": "Désigner un autre compte",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.7-plan-standard-du-cabinet",
+     "libelle": "Désigner un autre compte",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.7-plan-standard-du-cabinet",
+     "libelle": "Désigner un autre compte",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.7-plan-standard-du-cabinet",
+     "libelle": "Désigner un compte",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.7-plan-standard-du-cabinet",
+     "libelle": "Désigner un autre compte",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.7-plan-standard-du-cabinet",
+     "libelle": "Désigner un autre compte",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E100",
+   "ecran": "Frais importés en charge depuis une pièce (côté cabinet)",
+   "page_nouvelle": "N16.3-frais-importes-charge-depuis-piece-cote-cabinet",
+   "dossier": "images-module-16",
+   "nb_boutons": 6,
+   "parties": {
+    "16": 6
+   },
+   "depart": {
+    "page": "R16.3-pieces-tenue-dans-piliqi",
+    "chemin": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Importer en charge",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "dessiné seulement côté société (partie 9) : un lien de contenu ne passe pas du cabinet à la société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "N16.1-pieces-expert-comptable-declare",
+     "libelle": "Importer en charge",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "16",
+     "page": "N16.1-pieces-acces-incomplets",
+     "libelle": "Importer en charge",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "16",
+     "page": "N16.1-joindre-a-une-ecriture",
+     "libelle": "Importer en charge",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "16",
+     "page": "N16.1-joindre-a-une-operation-bancaire",
+     "libelle": "Importer en charge",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "16",
+     "page": "N16.1-classer-sans-ecriture",
+     "libelle": "Importer en charge",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E101",
+   "ecran": "Fenêtre « Figer novembre » du dossier (côté cabinet)",
+   "page_nouvelle": "N16.5-fenetre-figer-novembre-dossier-cote-cabinet",
+   "dossier": "images-module-16",
+   "nb_boutons": 6,
+   "parties": {
+    "16": 6
+   },
+   "depart": {
+    "page": "R16.5-ecritures-brouillards",
+    "chemin": "images-module-16/R16.5-ecritures-brouillards.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Figer novembre",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "dessinée seulement côté société (partie 11) : un lien de contenu ne passe pas du cabinet à la société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "F16.16-comptabilite-tenue-dans-piliqi",
+     "libelle": "Figer novembre",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.2-saisie-ecriture-desequilibree",
+     "libelle": "Figer novembre",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.2-saisie-ecriture-sans-piece",
+     "libelle": "Figer novembre",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.2-saisie-ecriture-mois-fige",
+     "libelle": "Figer novembre",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.2-saisie-ecriture-prete",
+     "libelle": "Figer novembre",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E135",
+   "ecran": "Demande de lien du Dr A. K. refusée",
+   "page_nouvelle": "N16.1-demande-lien-dr-k-refusee",
+   "dossier": "images-module-16",
+   "nb_boutons": 4,
+   "parties": {
+    "16": 2,
+    "18": 2
+   },
+   "depart": {
+    "page": "R16.1-synthese-client-non-lie",
+    "chemin": "images-module-16/R16.1-synthese-client-non-lie.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Refuser",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le dossier après refus de la demande",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.4-recettes-et-depenses",
+     "libelle": "Refuser",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "F18.2-R13.1-accueil-proprietaire",
+     "libelle": "Refuser",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "18",
+     "page": "F18.2-R15.2-a-faire-du-cabinet",
+     "libelle": "Refuser",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E136",
+   "ecran": "Liste après validation en lot des propositions prêtes",
+   "page_nouvelle": "N16.3-liste-apres-validation-lot-propositions-pretes",
+   "dossier": "images-module-16",
+   "nb_boutons": 4,
+   "parties": {
+    "16": 4
+   },
+   "depart": {
+    "page": "R16.3-pieces-tenue-par-mon-cabinet",
+    "chemin": "images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Valider les 12 propositions prêtes",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la liste une fois les propositions validées",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Valider les 4 propositions prêtes",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-dans-piliqi",
+     "libelle": "Valider les 3 propositions prêtes",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "F16.17-banque-etat-de-rapprochement",
+     "libelle": "Valider les 11 propositions prêtes",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E137",
+   "ecran": "Fichier d'un dépôt de la société téléchargé en pièce jointe (justificatifs)",
+   "page_nouvelle": "N16.1-fichier-depot-societe-telecharge-piece-jointe-ju",
+   "dossier": "images-module-16",
+   "nb_boutons": 4,
+   "parties": {
+    "16": 4
+   },
+   "depart": {
+    "page": "N16.1-justificatifs-expert-comptable-declare",
+    "chemin": "images-module-16/N16.1-justificatifs-expert-comptable-declare.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Télécharger",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "chaque fichier se télécharge en pièce jointe, jamais affiché dans une page de PILIQI (annotation de N16.1) : le téléchargement n'est pas un écran ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "N16.1-justificatifs-expert-comptable-declare",
+     "libelle": "Télécharger",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "16",
+     "page": "N16.1-justificatifs-expert-comptable-declare",
+     "libelle": "Télécharger",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "16",
+     "page": "N16.1-justificatifs-expert-comptable-declare",
+     "libelle": "Télécharger",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E138",
+   "ecran": "Fenêtre d’édition « Centralisateur mensuel » (même modèle que celle du livre-journal)",
+   "page_nouvelle": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+   "dossier": "images-module-16",
+   "nb_boutons": 4,
+   "parties": {
+    "16": 4
+   },
+   "depart": {
+    "page": "N16.5-editions-du-dossier",
+    "chemin": "images-module-16/N16.5-editions-du-dossier.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "PDF",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "seule l’édition du livre-journal a sa fenêtre dessinée",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "N16.5-editions-du-dossier",
+     "libelle": "Tableur",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.5-edition-livre-journal",
+     "libelle": "PDF",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.5-edition-livre-journal",
+     "libelle": "Tableur",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E139",
+   "ecran": "Fenêtre d’édition « Grand livre » (même modèle que celle du livre-journal)",
+   "page_nouvelle": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+   "dossier": "images-module-16",
+   "nb_boutons": 4,
+   "parties": {
+    "16": 4
+   },
+   "depart": {
+    "page": "N16.5-editions-du-dossier",
+    "chemin": "images-module-16/N16.5-editions-du-dossier.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "PDF",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "seule l’édition du livre-journal a sa fenêtre dessinée",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "N16.5-editions-du-dossier",
+     "libelle": "Tableur",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.5-edition-livre-journal",
+     "libelle": "PDF",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.5-edition-livre-journal",
+     "libelle": "Tableur",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E140",
+   "ecran": "Fenêtre d’édition « Balance » (même modèle que celle du livre-journal)",
+   "page_nouvelle": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+   "dossier": "images-module-16",
+   "nb_boutons": 4,
+   "parties": {
+    "16": 4
+   },
+   "depart": {
+    "page": "N16.5-editions-du-dossier",
+    "chemin": "images-module-16/N16.5-editions-du-dossier.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "PDF",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "seule l’édition du livre-journal a sa fenêtre dessinée",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "N16.5-editions-du-dossier",
+     "libelle": "Tableur",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.5-edition-livre-journal",
+     "libelle": "PDF",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.5-edition-livre-journal",
+     "libelle": "Tableur",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E141",
+   "ecran": "Fenêtre d’édition « Balance âgée » (même modèle que celle du livre-journal)",
+   "page_nouvelle": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+   "dossier": "images-module-16",
+   "nb_boutons": 4,
+   "parties": {
+    "16": 4
+   },
+   "depart": {
+    "page": "N16.5-editions-du-dossier",
+    "chemin": "images-module-16/N16.5-editions-du-dossier.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "PDF",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "seule l’édition du livre-journal a sa fenêtre dessinée",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "N16.5-editions-du-dossier",
+     "libelle": "Tableur",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.5-edition-livre-journal",
+     "libelle": "PDF",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "N16.5-edition-livre-journal",
+     "libelle": "Tableur",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E170",
+   "ecran": "Pièce rejetée avec son motif (onglet « Rejetées »)",
+   "page_nouvelle": "N16.3-piece-rejetee-avec-son-motif-onglet-rejetees",
+   "dossier": "images-module-16",
+   "nb_boutons": 3,
+   "parties": {
+    "16": 3
+   },
+   "depart": {
+    "page": "R16.3-pieces-tenue-par-mon-cabinet",
+    "chemin": "images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Rejeter",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le rejet d’une pièce",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-assistante",
+     "libelle": "Rejeter",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "16",
+     "page": "R16.3-pieces-sans-signataire",
+     "libelle": "Rejeter",
+     "compte": "PR Paul R. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E202",
+   "ecran": "Journal des dossiers vu par SV Sarah V.",
+   "page_nouvelle": "N16.3-journal-dossiers-vu-sv-sarah-v",
+   "dossier": "images-module-16",
+   "nb_boutons": 2,
+   "parties": {
+    "16": 2
+   },
+   "depart": {
+    "page": "R16.3-pieces-assistante",
+    "chemin": "images-module-16/R16.3-pieces-assistante.html",
+    "compte": "SV Sarah V. Membre du cabinet",
+    "libelle": "Journal des dossiers",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "journal dessiné pour un autre compte seulement (règle 7 : entrée de menu = même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "16:R16.7-journal-des-dossiers-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Journal des dossiers · membre"
+    },
+    {
+     "page": "16:R16.7-journal-des-dossiers-periode-vide",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Journal des dossiers · période vide"
+    },
+    {
+     "page": "16:R16.7-journal-des-dossiers-proprietaire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Journal des dossiers · propriétaire"
+    },
+    {
+     "page": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "F26.22 · Journal des dossiers lu par Paul R."
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "F16.16-comptabilite-assistant",
+     "libelle": "Journal des dossiers",
+     "compte": "SV Sarah V. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E203",
+   "ecran": "Opération classée en attente (compte 4711) côté cabinet",
+   "page_nouvelle": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+   "dossier": "images-module-16",
+   "nb_boutons": 2,
+   "parties": {
+    "16": 2
+   },
+   "depart": {
+    "page": "R16.4-banque-tenue-par-mon-cabinet",
+    "chemin": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Classer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce classement côté cabinet",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "16",
+     "page": "R16.4-banque-tenue-par-mon-cabinet",
+     "libelle": "Classer",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E287",
+   "ecran": "Choix de l'écriture à laquelle joindre la pièce, côté cabinet (la fenêtre est dessinée côté société, N16.1-joindre-a-une-ecriture)",
+   "page_nouvelle": "N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin",
+   "dossier": "images-module-16",
+   "nb_boutons": 1,
+   "parties": {
+    "16": 1
+   },
+   "depart": {
+    "page": "R16.3-pieces-tenue-dans-piliqi",
+    "chemin": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Joindre à une écriture",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "dessinée seulement côté société (N16.1, expert-comptable déclaré) : un lien de contenu ne passe pas du cabinet à la société ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E288",
+   "ecran": "Choix de l'opération bancaire à laquelle joindre la pièce, côté cabinet (la fenêtre est dessinée côté société, N16.1-joindre-a-une-operation-bancaire)",
+   "page_nouvelle": "N16.3-choix-operation-bancaire-laquelle-joindre-piece",
+   "dossier": "images-module-16",
+   "nb_boutons": 1,
+   "parties": {
+    "16": 1
+   },
+   "depart": {
+    "page": "R16.3-pieces-tenue-dans-piliqi",
+    "chemin": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Joindre à une opération bancaire",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "dessinée seulement côté société (N16.1, expert-comptable déclaré) : un lien de contenu ne passe pas du cabinet à la société ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E289",
+   "ecran": "Pièce classée sans écriture, motif demandé, côté cabinet (la fenêtre est dessinée côté société, N16.1-classer-sans-ecriture)",
+   "page_nouvelle": "N16.3-piece-classee-sans-ecriture-motif-demande-cote-c",
+   "dossier": "images-module-16",
+   "nb_boutons": 1,
+   "parties": {
+    "16": 1
+   },
+   "depart": {
+    "page": "R16.3-pieces-tenue-dans-piliqi",
+    "chemin": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Classer sans écriture",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "dessinée seulement côté société (N16.1, expert-comptable déclaré) : un lien de contenu ne passe pas du cabinet à la société ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E290",
+   "ecran": "Pièces de l'expert-comptable déclaré après la jointure de la pièce Lambert Avocats à une écriture (pièce classée, écriture validable)",
+   "page_nouvelle": "N16.1-pieces-expert-comptable-declare-apres-jointure-p",
+   "dossier": "images-module-16",
+   "nb_boutons": 1,
+   "parties": {
+    "16": 1
+   },
+   "depart": {
+    "page": "N16.1-joindre-a-une-ecriture",
+    "chemin": "images-module-16/N16.1-joindre-a-une-ecriture.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Joindre la pièce",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la liste une fois la pièce jointe ; l'annotation de N16.1 dit le résultat : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E291",
+   "ecran": "Pièces de l'expert-comptable déclaré après la jointure de la pièce Lambert Avocats à une opération bancaire",
+   "page_nouvelle": "N16.1-pieces-expert-comptable-declare-apres-jointure-p-2",
+   "dossier": "images-module-16",
+   "nb_boutons": 1,
+   "parties": {
+    "16": 1
+   },
+   "depart": {
+    "page": "N16.1-joindre-a-une-operation-bancaire",
+    "chemin": "images-module-16/N16.1-joindre-a-une-operation-bancaire.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Joindre la pièce",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la liste une fois la pièce jointe ; l'annotation de N16.1 dit le résultat : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E292",
+   "ecran": "Pièces de l'expert-comptable déclaré après le classement sans écriture de la pièce Lambert Avocats (motif enregistré)",
+   "page_nouvelle": "N16.1-pieces-expert-comptable-declare-apres-classement",
+   "dossier": "images-module-16",
+   "nb_boutons": 1,
+   "parties": {
+    "16": 1
+   },
+   "depart": {
+    "page": "N16.1-classer-sans-ecriture",
+    "chemin": "images-module-16/N16.1-classer-sans-ecriture.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Classer sans écriture",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la liste une fois la pièce classée ; l'annotation de N16.1 dit le résultat : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E294",
+   "ecran": "Fichier PDF du livre-journal de novembre (téléchargement)",
+   "page_nouvelle": "N16.5-fichier-pdf-livre-journal-novembre-telechargemen",
+   "dossier": "images-module-16",
+   "nb_boutons": 1,
+   "parties": {
+    "16": 1
+   },
+   "depart": {
+    "page": "N16.5-edition-livre-journal",
+    "chemin": "images-module-16/N16.5-edition-livre-journal.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Télécharger le PDF",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "un fichier téléchargé n’est dessiné par aucune page",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E295",
+   "ecran": "Fenêtre « Ajouter une subdivision » du plan standard",
+   "page_nouvelle": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+   "dossier": "images-module-16",
+   "nb_boutons": 1,
+   "parties": {
+    "16": 1
+   },
+   "depart": {
+    "page": "N16.7-plan-standard-du-cabinet",
+    "chemin": "images-module-16/N16.7-plan-standard-du-cabinet.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Ajouter une subdivision",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cette fenêtre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+ "lot": "W28d",
+ "objet": "Honoraires du cabinet selon l'art. 24 de l'ordonnance n° 45-2138 : travail en plus distinct de l'honoraire lié à un résultat ; « Ajouter des honoraires », mises de côté, préciser et émettre, rentabilité ; « autorisé à facturer ».",
+ "apres_le_lot": "W26 (aucune page commune)",
+ "ecrans": [
+  {
+   "id": "W28d-1",
+   "ecran": "Fenêtre « Ajouter des honoraires » ouverte sur la liste : dossier 0427 Atelier Morel, mission « Présentation des comptes » de la lettre en vigueur, période décembre 2027 ; nature « Travail en plus, convenu par écrit » choisie ; libellé « Attestation de chiffre d'affaires pour la banque », 250,00 € HT, TVA 20 % 50,00 €, 300,00 € TTC ; « Accord écrit du client » : date 02/12/2027 et pièce jointe ; l'autre nature, « Honoraire lié à un résultat », est grisée pour cette mission, avec sa raison : « Pas sur une mission de tenue, de révision ou d'attestation des comptes, ni sur ce qui sert à l'impôt ou aux cotisations du client (ordonnance n° 45-2138, art. 24). » ; « Annuler » et « Ajouter ».",
+   "page_nouvelle": "NC16-honoraires-ajouter-des-honoraires-fenetre",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "N17.5-honoraires-a-facturer-liste",
+    "chemin": "images-module-17/N17.5-honoraires-a-facturer-liste.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Ajouter des honoraires",
+    "menu": "contenu"
+   },
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modeles_vus_par_un_autre_compte": [
+    "17:N17.5-honoraires-mettre-de-cote"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Annuler",
+     "cible": "depart"
+    },
+    {
+     "libelle": "Ajouter",
+     "cible": "affichage"
+    }
+   ],
+   "contenu_exige": [
+    "Travail en plus",
+    "Honoraire lié à un résultat",
+    "art. 24",
+    "Accord écrit",
+    "250,00 €"
+   ],
+   "contenu_interdit": [
+    "Honoraires complémentaires"
+   ]
+  },
+  {
+   "id": "W28d-2",
+   "ecran": "Onglet « Mises de côté » de « Honoraires à facturer » : la ligne 0641 Mobile Express, novembre 2027, temps passé 6,5 h à 92,00 € (598,00 € HT), mise de côté par Claire D. le 03/12/2027 avec son motif ; « Remettre à facturer » ; rien ne s'efface.",
+   "page_nouvelle": "NC17-honoraires-mises-de-cote",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "N17.5-honoraires-mettre-de-cote",
+    "chemin": "images-module-17/N17.5-honoraires-mettre-de-cote.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Mettre de côté, puis l’onglet « Mises de côté »",
+    "menu": "contenu"
+   },
+   "raison": "production-comptable-du-cabinet.md l. 28",
+   "modeles_vus_par_un_autre_compte": [
+    "17:N17.5-honoraires-a-facturer-liste"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Mises de côté",
+    "Remettre à facturer",
+    "598,01 €",
+    "Mobile Express",
+    "Total 1 240,00 €"
+   ],
+   "contenu_interdit": [
+    "Honoraires complémentaires"
+   ]
+  },
+  {
+   "id": "W28d-3",
+   "ecran": "Fenêtre « Préciser et émettre » sur la ligne « À préciser » 0641 Mobile Express, novembre 2027 : les saisies de temps de la période (personne, date, durée, tâche), 6,5 h au total, heures facturées confirmées 6,5 h au taux de la lettre de mission 92,00 € : 598,00 € HT, TVA 20 % 119,60 €, 717,60 € TTC ; libellé ; « Émettre la facture », par un compte autorisé à facturer dans Cabinet Exemple · Lyon 2e.",
+   "page_nouvelle": "NC18-honoraires-preciser-et-emettre-fenetre",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "N17.5-honoraires-a-facturer-liste",
+    "chemin": "images-module-17/N17.5-honoraires-a-facturer-liste.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Préciser et émettre (ligne « À préciser » de Mobile Express)",
+    "menu": "contenu"
+   },
+   "raison": "production-comptable-du-cabinet.md l. 28",
+   "modeles_vus_par_un_autre_compte": [
+    "17:N17.5-honoraires-emettre-une-facture"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Annuler",
+     "cible": "depart"
+    }
+   ],
+   "contenu_exige": [
+    "598,00 €",
+    "119,60 €",
+    "717,60 €",
+    "6,5 h"
+   ],
+   "contenu_interdit": [
+    "Honoraires complémentaires"
+   ]
+  },
+  {
+   "id": "W28d-4",
+   "ecran": "Onglet « Rentabilité » de « Honoraires à facturer », vu par Claire D. : un choix « Dossier » (« Tous les dossiers » ou un dossier), ici « 0427 Atelier Morel », et « Exercice 2027 » ; une ligne par mission ou forfait de la lettre de mission : « Forfait commun · Présentation des comptes annuels, Paie et DSN, Juridique annuel », 9 790,00 € HT facturés (11 factures de 890,00 € HT, avoirs déduits : aucun), 118,4 h saisies (81,5 h + 25,9 h + 11 h, comme R17.4), rentabilité 82,69 € HT par heure, calculée à la lecture ; sans taux horaire, salaire ni détail par membre ; une phrase dit que le propriétaire lit tout le cabinet, le signataire et le chef de mission leurs dossiers.",
+   "page_nouvelle": "NC19-honoraires-rentabilite-du-cabinet",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "N17.5-honoraires-a-facturer-liste",
+    "chemin": "images-module-17/N17.5-honoraires-a-facturer-liste.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Onglet « Rentabilité »",
+    "menu": "contenu"
+   },
+   "raison": "equipe-du-cabinet.md l. 43 et l. 46 ; production-comptable-du-cabinet.md l. 28",
+   "modeles_vus_par_un_autre_compte": [
+    "17:R17.4-mission-chef-de-mission"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Rentabilité",
+    "9 790,00 €",
+    "118,4 h",
+    "82,69 € HT par heure",
+    "Atelier Morel"
+   ],
+   "contenu_interdit": [
+    "Honoraires complémentaires",
+    "taux horaire",
+    "Salaire",
+    "Inès B."
+   ]
+  }
+ ],
+ "pages_a_corriger": [
+  {
+   "id": "W28d-L-liste",
+   "page": "N17.5-honoraires-a-facturer-liste",
+   "chemin": "images-module-17/N17.5-honoraires-a-facturer-liste.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "La ligne du dossier 0427 Atelier Morel de novembre 2027 (450,00 € HT) se dit « Travail en plus · attestation de présentation » : un honoraire complémentaire, au sens de la loi, est lié à un résultat ; celui-ci est un travail en plus, convenu par écrit. La phrase sous le titre perd sa citation de règle ; « autorisé à y vendre » devient « autorisé à y facturer ». Au-dessus de la liste : le bouton « Ajouter des honoraires » (il ouvre NC16) et les onglets « À émettre », « Mises de côté » (NC17) et « Rentabilité » (NC19) ; sur la ligne « À préciser » de 0641 Mobile Express, « Émettre » devient « Préciser et émettre » (il ouvre NC18).",
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires · attestation de présentation"
+    },
+    {
+     "texte": "production-comptable-du-cabinet.md"
+    },
+    {
+     "texte": "autorisé à y vendre"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus · attestation de présentation"
+    },
+    {
+     "texte": "autorisé à y facturer"
+    },
+    {
+     "texte": "Ajouter des honoraires"
+    },
+    {
+     "texte": "Préciser et émettre"
+    },
+    {
+     "texte": "Mises de côté"
+    },
+    {
+     "texte": "Rentabilité"
+    }
+   ],
+   "figees": [
+    "images-module-1d/depart-images-module-17-N17.5-honoraires-a-facturer-liste.html"
+   ]
+  },
+  {
+   "id": "W28d-L-emettre",
+   "page": "N17.5-honoraires-emettre-une-facture",
+   "chemin": "images-module-17/N17.5-honoraires-emettre-une-facture.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "La ligne du dossier 0427 Atelier Morel de novembre 2027 (450,00 € HT) se dit « Travail en plus · attestation de présentation » : un honoraire complémentaire, au sens de la loi, est lié à un résultat ; celui-ci est un travail en plus, convenu par écrit. Au-dessus de la liste : le bouton « Ajouter des honoraires » (il ouvre NC16) et les onglets « À émettre », « Mises de côté » (NC17) et « Rentabilité » (NC19) ; sur la ligne « À préciser » de 0641 Mobile Express, « Émettre » devient « Préciser et émettre » (il ouvre NC18). (au fond de la fenêtre)",
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires · attestation de présentation"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus · attestation de présentation"
+    },
+    {
+     "texte": "Ajouter des honoraires"
+    },
+    {
+     "texte": "Préciser et émettre"
+    },
+    {
+     "texte": "Mises de côté"
+    },
+    {
+     "texte": "Rentabilité"
+    }
+   ],
+   "figees": [
+    "images-module-1d/depart-images-module-17-N17.5-honoraires-emettre-une-facture.html"
+   ]
+  },
+  {
+   "id": "W28d-L-lecture",
+   "page": "N17.5-honoraires-lecture-sans-droit-de-vendre",
+   "chemin": "images-module-17/N17.5-honoraires-lecture-sans-droit-de-vendre.html",
+   "who": "PR Paul R. Membre du cabinet · Cabinet Exemple",
+   "ce_qui_change": "La ligne du dossier 0427 Atelier Morel de novembre 2027 (450,00 € HT) se dit « Travail en plus · attestation de présentation » : un honoraire complémentaire, au sens de la loi, est lié à un résultat ; celui-ci est un travail en plus, convenu par écrit. Le message du bas devient « Vous n'êtes pas autorisé à facturer dans Cabinet Exemple · Lyon 2e : le propriétaire du cabinet vous le coche dans « Équipe de l'établissement ». ». Paul R., chef de mission, saisit et lit les honoraires de ses dossiers : au-dessus de la liste, le bouton « Ajouter des honoraires » et les onglets « À émettre », « Mises de côté » et « Rentabilité » ; aucune ligne n'a « Émettre », « Préciser et émettre » ni « Mettre de côté ».",
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires · attestation de présentation"
+    },
+    {
+     "texte": "Votre rôle ne permet pas d'émettre une facture dans l'établissement de facturation."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus · attestation de présentation"
+    },
+    {
+     "texte": "Vous n'êtes pas autorisé à facturer dans Cabinet Exemple · Lyon 2e"
+    },
+    {
+     "texte": "Ajouter des honoraires"
+    },
+    {
+     "texte": "Mises de côté"
+    },
+    {
+     "texte": "Rentabilité"
+    }
+   ],
+   "figees": [
+    "images-module-1d/depart-images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre.html"
+   ]
+  },
+  {
+   "id": "W28d-L1d-liste",
+   "page": "images-module-17-N17.5-honoraires-a-facturer-liste",
+   "chemin": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "La ligne du dossier 0427 Atelier Morel de novembre 2027 (450,00 € HT) se dit « Travail en plus · attestation de présentation » : un honoraire complémentaire, au sens de la loi, est lié à un résultat ; celui-ci est un travail en plus, convenu par écrit. La phrase sous le titre perd sa citation de règle ; « autorisé à y vendre » devient « autorisé à y facturer ». Au-dessus de la liste : le bouton « Ajouter des honoraires » (il ouvre NC16) et les onglets « À émettre », « Mises de côté » (NC17) et « Rentabilité » (NC19) ; sur la ligne « À préciser » de 0641 Mobile Express, « Émettre » devient « Préciser et émettre » (il ouvre NC18).",
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires · attestation de présentation"
+    },
+    {
+     "texte": "production-comptable-du-cabinet.md"
+    },
+    {
+     "texte": "autorisé à y vendre"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus · attestation de présentation"
+    },
+    {
+     "texte": "autorisé à y facturer"
+    },
+    {
+     "texte": "Ajouter des honoraires"
+    },
+    {
+     "texte": "Préciser et émettre"
+    },
+    {
+     "texte": "Mises de côté"
+    },
+    {
+     "texte": "Rentabilité"
+    }
+   ],
+   "figees": [
+    "images-module-1d/depart-images-module-17-N17.5-honoraires-a-facturer-liste.html"
+   ]
+  },
+  {
+   "id": "W28d-L1d-emettre",
+   "page": "images-module-17-N17.5-honoraires-emettre-une-facture",
+   "chemin": "images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "La ligne du dossier 0427 Atelier Morel de novembre 2027 (450,00 € HT) se dit « Travail en plus · attestation de présentation » : un honoraire complémentaire, au sens de la loi, est lié à un résultat ; celui-ci est un travail en plus, convenu par écrit. Au-dessus de la liste : le bouton « Ajouter des honoraires » (il ouvre NC16) et les onglets « À émettre », « Mises de côté » (NC17) et « Rentabilité » (NC19) ; sur la ligne « À préciser » de 0641 Mobile Express, « Émettre » devient « Préciser et émettre » (il ouvre NC18). (au fond de la fenêtre)",
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires · attestation de présentation"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus · attestation de présentation"
+    },
+    {
+     "texte": "Ajouter des honoraires"
+    },
+    {
+     "texte": "Préciser et émettre"
+    },
+    {
+     "texte": "Mises de côté"
+    },
+    {
+     "texte": "Rentabilité"
+    }
+   ],
+   "figees": [
+    "images-module-1d/depart-images-module-17-N17.5-honoraires-emettre-une-facture.html"
+   ]
+  },
+  {
+   "id": "W28d-L1d-lecture",
+   "page": "images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre",
+   "chemin": "images-module-1d/images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre.html",
+   "who": "PR Paul R. Membre du cabinet · Cabinet Exemple",
+   "ce_qui_change": "La ligne du dossier 0427 Atelier Morel de novembre 2027 (450,00 € HT) se dit « Travail en plus · attestation de présentation » : un honoraire complémentaire, au sens de la loi, est lié à un résultat ; celui-ci est un travail en plus, convenu par écrit. Le message du bas devient « Vous n'êtes pas autorisé à facturer dans Cabinet Exemple · Lyon 2e : le propriétaire du cabinet vous le coche dans « Équipe de l'établissement ». ». Paul R., chef de mission, saisit et lit les honoraires de ses dossiers : au-dessus de la liste, le bouton « Ajouter des honoraires » et les onglets « À émettre », « Mises de côté » et « Rentabilité » ; aucune ligne n'a « Émettre », « Préciser et émettre » ni « Mettre de côté ».",
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires · attestation de présentation"
+    },
+    {
+     "texte": "Votre rôle ne permet pas d'émettre une facture dans l'établissement de facturation."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus · attestation de présentation"
+    },
+    {
+     "texte": "Vous n'êtes pas autorisé à facturer dans Cabinet Exemple · Lyon 2e"
+    },
+    {
+     "texte": "Ajouter des honoraires"
+    },
+    {
+     "texte": "Mises de côté"
+    },
+    {
+     "texte": "Rentabilité"
+    }
+   ],
+   "figees": [
+    "images-module-1d/depart-images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre.html"
+   ]
+  },
+  {
+   "id": "W28d-L-cote",
+   "page": "N17.5-honoraires-mettre-de-cote",
+   "chemin": "images-module-17/N17.5-honoraires-mettre-de-cote.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "La ligne du dossier 0427 Atelier Morel de novembre 2027 (450,00 € HT) se dit « Travail en plus · attestation de présentation » : un honoraire complémentaire, au sens de la loi, est lié à un résultat ; celui-ci est un travail en plus, convenu par écrit. Au-dessus de la liste : le bouton « Ajouter des honoraires » (il ouvre NC16) et les onglets « À émettre », « Mises de côté » (NC17) et « Rentabilité » (NC19) ; sur la ligne « À préciser » de 0641 Mobile Express, « Émettre » devient « Préciser et émettre » (il ouvre NC18). (au fond de la fenêtre)",
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires · attestation de présentation"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus · attestation de présentation"
+    },
+    {
+     "texte": "Ajouter des honoraires"
+    },
+    {
+     "texte": "Préciser et émettre"
+    },
+    {
+     "texte": "Mises de côté"
+    },
+    {
+     "texte": "Rentabilité"
+    }
+   ],
+   "figees": []
+  },
+  {
+   "id": "W28d-L-apres",
+   "page": "N17.5-honoraires-facturer-apres-emission-cinq-factures",
+   "chemin": "images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "La ligne du dossier 0427 Atelier Morel de novembre 2027 (450,00 € HT) se dit « Travail en plus · attestation de présentation » : un honoraire complémentaire, au sens de la loi, est lié à un résultat ; celui-ci est un travail en plus, convenu par écrit. La phrase sous le titre perd sa citation de règle ; « autorisé à y vendre » devient « autorisé à y facturer ». Au-dessus de la liste : le bouton « Ajouter des honoraires » (il ouvre NC16) et les onglets « À émettre », « Mises de côté » (NC17) et « Rentabilité » (NC19) ; sur la ligne « À préciser » de 0641 Mobile Express, « Émettre » devient « Préciser et émettre » (il ouvre NC18).",
+   "raison": "production-comptable-du-cabinet.md l. 28 ; equipe-du-cabinet.md l. 67",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires · attestation de présentation"
+    },
+    {
+     "texte": "production-comptable-du-cabinet.md"
+    },
+    {
+     "texte": "autorisé à y vendre"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus · attestation de présentation"
+    },
+    {
+     "texte": "autorisé à y facturer"
+    },
+    {
+     "texte": "Ajouter des honoraires"
+    },
+    {
+     "texte": "Préciser et émettre"
+    },
+    {
+     "texte": "Mises de côté"
+    },
+    {
+     "texte": "Rentabilité"
+    }
+   ],
+   "figees": []
+  },
+  {
+   "id": "W28d-X1",
+   "page": "X9.4-facture-recue-honoraires",
+   "chemin": "images-module-09-exemples/X9.4-facture-recue-honoraires.html",
+   "who": "Mobile Express (facture reçue de Cabinet Exemple)",
+   "ce_qui_change": "Sur la facture FAC-CAB-2027-000294 de Cabinet Exemple à SAS Mobile Express et ce qui la reprend, « Honoraires complémentaires » devient « Travail en plus » (« Travail en plus de novembre 2027 », « Travail en plus, novembre 2027 : tenue de la comptabilité de Montreuil · Croix-de-Chavaux ») : sur une mission de tenue, la loi interdit l'honoraire lié à un résultat ; montants inchangés (450,00 € HT, 90,00 € de TVA, 540,00 € TTC).",
+   "raison": "production-comptable-du-cabinet.md l. 28",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus"
+    }
+   ],
+   "figees": [
+    "images-module-1d/depart-images-module-09-exemples-X9.4-facture-recue-honoraires.html"
+   ]
+  },
+  {
+   "id": "W28d-X1d",
+   "page": "images-module-09-exemples-X9.4-facture-recue-honoraires",
+   "chemin": "images-module-1d/images-module-09-exemples-X9.4-facture-recue-honoraires.html",
+   "who": "Mobile Express (facture reçue de Cabinet Exemple)",
+   "ce_qui_change": "Sur la facture FAC-CAB-2027-000294 de Cabinet Exemple à SAS Mobile Express et ce qui la reprend, « Honoraires complémentaires » devient « Travail en plus » (« Travail en plus de novembre 2027 », « Travail en plus, novembre 2027 : tenue de la comptabilité de Montreuil · Croix-de-Chavaux ») : sur une mission de tenue, la loi interdit l'honoraire lié à un résultat ; montants inchangés (450,00 € HT, 90,00 € de TVA, 540,00 € TTC).",
+   "raison": "production-comptable-du-cabinet.md l. 28",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus"
+    }
+   ],
+   "figees": [
+    "images-module-1d/depart-images-module-09-exemples-X9.4-facture-recue-honoraires.html"
+   ]
+  },
+  {
+   "id": "W28d-X2",
+   "page": "X9.4-charge-honoraires",
+   "chemin": "images-module-09-exemples/X9.4-charge-honoraires.html",
+   "who": "Mobile Express (facture reçue de Cabinet Exemple)",
+   "ce_qui_change": "Sur la facture FAC-CAB-2027-000294 de Cabinet Exemple à SAS Mobile Express et ce qui la reprend, « Honoraires complémentaires » devient « Travail en plus » (« Travail en plus de novembre 2027 », « Travail en plus, novembre 2027 : tenue de la comptabilité de Montreuil · Croix-de-Chavaux ») : sur une mission de tenue, la loi interdit l'honoraire lié à un résultat ; montants inchangés (450,00 € HT, 90,00 € de TVA, 540,00 € TTC).",
+   "raison": "production-comptable-du-cabinet.md l. 28",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Honoraires complémentaires"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Travail en plus"
+    }
+   ],
+   "figees": []
+  }
+ ],
+ "copies_avant": "travail/W28/avant/<lot>/",
+ "regles": "Numéros de ligne : ceux de W/travail/W28/archi/regles-apres-w28/<fichier> (règles au commit e1a783f2, puis les quatre corrections W27 qui restent, puis W28) ; pour un fichier absent de ce dossier, W/travail/W27/archi/regles-apres/<fichier>, sinon /home/user/piliqiediteur/.claude/rules/<fichier>.",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante (elle a alors sa propre entrée) ; sinon elle est figée et ne se touche pas (champ « figees »)."
+}

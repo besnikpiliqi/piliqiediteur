@@ -1,0 +1,396 @@
+136 parties, 41 fichiers communs ; 4168 lignes de règles, 3565 écrans ; 216 problème(s)
+sous-puce achats-et-stock.md:22 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:37 dans etablissement/inventaire-d-ouverture, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:42 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:48 dans etablissement/avoirs-fournisseur, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:54 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:60 dans etablissement/produits, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:61 dans commun/stock-des-ventes, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:66 dans commun/vitesse-et-tables-de-totaux, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:67 dans commun/stock-des-ventes, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:72 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:74 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:82 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:89 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:94 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:95 dans societe/stock-et-occasions, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce achats-et-stock.md:113 dans etablissement/commandes-aux-fournisseurs, sa ligne mère achats-et-stock.md:21 dans etablissement/factures-d-achat
+sous-puce caisse-et-clotures.md:17 dans etablissement/caisse-securisee, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:19 dans commun/encaissements, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:23 dans etablissement/reglages-de-la-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:28 dans etablissement/les-caisses, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:35 dans commun/journee-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:37 dans commun/journee-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:49 dans etablissement/clotures-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:63 dans etablissement/clotures-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:68 dans etablissement/clotures-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:75 dans etablissement/clotures-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:80 dans etablissement/clotures-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:83 dans etablissement/les-caisses, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:86 dans etablissement/caisse-securisee, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:90 dans etablissement/clotures-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:97 dans commun/documents-de-vente, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:107 dans etablissement/clotures-de-caisse, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:111 dans commun/conservation, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce caisse-et-clotures.md:113 dans etablissement/caisse-securisee, sa ligne mère caisse-et-clotures.md:16 dans etablissement/caisse
+sous-puce catalogue.md:29 dans commun/encaissements, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:37 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:43 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:44 dans etablissement/taxe-de-sejour, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:45 dans etablissement/services, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:46 dans etablissement/services, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:47 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:49 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:50 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:51 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:52 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:53 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:54 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:55 dans etablissement/services, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:60 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:66 dans etablissement/relances, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:69 dans commun/ecrans-et-gestes, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:70 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:72 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:74 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:81 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:82 dans etablissement/produits, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:83 dans commun/calcul-des-ventes, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce catalogue.md:84 dans societe/fournisseurs, sa ligne mère catalogue.md:18 dans etablissement/clients
+sous-puce comptes-et-equipe.md:19 dans acces/inscription, sa ligne mère comptes-et-equipe.md:16 dans societe/comptes
+sous-puce comptes-et-equipe.md:49 dans etablissement/equipe-de-l-etablissement, sa ligne mère comptes-et-equipe.md:16 dans societe/comptes
+sous-puce comptes-et-equipe.md:53 dans etablissement/equipe-de-l-etablissement, sa ligne mère comptes-et-equipe.md:16 dans societe/comptes
+sous-puce comptes-et-equipe.md:70 dans societe/remunerations, sa ligne mère comptes-et-equipe.md:16 dans societe/comptes
+sous-puce comptes-et-equipe.md:72 dans etablissement/equipe-de-l-etablissement, sa ligne mère comptes-et-equipe.md:16 dans societe/comptes
+sous-puce comptes-et-equipe.md:92 dans commun/documents-de-vente, sa ligne mère comptes-et-equipe.md:16 dans societe/comptes
+sous-puce comptes-et-equipe.md:93 dans etablissement/caisse, sa ligne mère comptes-et-equipe.md:16 dans societe/comptes
+sous-puce comptes-et-equipe.md:94 dans commun/emails-audit-et-fichiers, sa ligne mère comptes-et-equipe.md:16 dans societe/comptes
+sous-puce connexion-et-securite.md:75 dans etablissement/postes-reconnus, sa ligne mère connexion-et-securite.md:68 dans acces/connexion
+sous-puce connexion-et-securite.md:76 dans etablissement/postes-reconnus, sa ligne mère connexion-et-securite.md:68 dans acces/connexion
+sous-puce declaration-de-tva.md:26 dans societe/declaration-ca3, sa ligne mère declaration-de-tva.md:12 dans societe/tva
+sous-puce devis.md:37 dans commun/lien-du-devis, sa ligne mère devis.md:16 dans etablissement/devis
+sous-puce documents-de-vente.md:25 dans etablissement/factures, sa ligne mère documents-de-vente.md:16 dans commun/documents-de-vente
+sous-puce documents-de-vente.md:44 dans etablissement/factures, sa ligne mère documents-de-vente.md:16 dans commun/documents-de-vente
+sous-puce documents-de-vente.md:115 dans etablissement/devis, sa ligne mère documents-de-vente.md:16 dans commun/documents-de-vente
+sous-puce documents-de-vente.md:116 dans etablissement/factures, sa ligne mère documents-de-vente.md:16 dans commun/documents-de-vente
+sous-puce documents-de-vente.md:122 dans etablissement/factures, sa ligne mère documents-de-vente.md:16 dans commun/documents-de-vente
+sous-puce documents-de-vente.md:129 dans etablissement/chantiers, sa ligne mère documents-de-vente.md:16 dans commun/documents-de-vente
+sous-puce documents-de-vente.md:130 dans etablissement/factures, sa ligne mère documents-de-vente.md:16 dans commun/documents-de-vente
+sous-puce emails-audit-fichiers.md:18 dans etablissement/relances, sa ligne mère emails-audit-fichiers.md:14 dans commun/emails-audit-et-fichiers
+sous-puce emails-audit-fichiers.md:19 dans etablissement/relances, sa ligne mère emails-audit-fichiers.md:14 dans commun/emails-audit-et-fichiers
+sous-puce emails-audit-fichiers.md:20 dans etablissement/produits, sa ligne mère emails-audit-fichiers.md:14 dans commun/emails-audit-et-fichiers
+sous-puce emails-audit-fichiers.md:28 dans etablissement/devis, sa ligne mère emails-audit-fichiers.md:14 dans commun/emails-audit-et-fichiers
+sous-puce emails-audit-fichiers.md:81 dans societe/tva, sa ligne mère emails-audit-fichiers.md:77 dans commun/emails-audit-et-fichiers
+sous-puce hebergement-chantiers-location.md:24 dans commun/hebergement, sa ligne mère hebergement-chantiers-location.md:23 dans etablissement/taxe-de-sejour
+sous-puce hebergement-chantiers-location.md:50 dans commun/hebergement, sa ligne mère hebergement-chantiers-location.md:23 dans etablissement/taxe-de-sejour
+sous-puce hebergement-chantiers-location.md:53 dans etablissement/sejours-en-cours, sa ligne mère hebergement-chantiers-location.md:23 dans etablissement/taxe-de-sejour
+sous-puce hebergement-chantiers-location.md:68 dans commun/chantiers, sa ligne mère hebergement-chantiers-location.md:65 dans etablissement/chantiers
+sous-puce hebergement-chantiers-location.md:74 dans commun/chantiers, sa ligne mère hebergement-chantiers-location.md:65 dans etablissement/chantiers
+sous-puce hebergement-chantiers-location.md:80 dans commun/chantiers, sa ligne mère hebergement-chantiers-location.md:65 dans etablissement/chantiers
+sous-puce hebergement-chantiers-location.md:91 dans commun/chantiers, sa ligne mère hebergement-chantiers-location.md:65 dans etablissement/chantiers
+sous-puce inscription-et-verification.md:19 dans acces/inscription, sa ligne mère inscription-et-verification.md:18 dans societe/verification
+sous-puce inscription-et-verification.md:20 dans acces/inscription, sa ligne mère inscription-et-verification.md:18 dans societe/verification
+sous-puce inscription-et-verification.md:23 dans acces/inscription, sa ligne mère inscription-et-verification.md:18 dans societe/verification
+sous-puce inscription-et-verification.md:47 dans acces/inscription, sa ligne mère inscription-et-verification.md:18 dans societe/verification
+sous-puce inscription-et-verification.md:74 dans etablissement/la-societe, sa ligne mère inscription-et-verification.md:64 dans acces/inscription
+sous-puce integrations-et-paiement-en-ligne.md:48 dans societe/banque, sa ligne mère integrations-et-paiement-en-ligne.md:44 dans commun/lien-de-paiement
+sous-puce livre-de-police-et-occasion.md:15 dans commun/livre-de-police, sa ligne mère livre-de-police-et-occasion.md:14 dans etablissement/livre-de-police
+sous-puce livre-de-police-et-occasion.md:55 dans commun/tva-sur-la-marge, sa ligne mère livre-de-police-et-occasion.md:14 dans etablissement/livre-de-police
+sous-puce livre-de-police-et-occasion.md:56 dans commun/tva-sur-la-marge, sa ligne mère livre-de-police-et-occasion.md:14 dans etablissement/livre-de-police
+sous-puce livre-de-police-et-occasion.md:71 dans commun/tva-sur-la-marge, sa ligne mère livre-de-police-et-occasion.md:14 dans etablissement/livre-de-police
+sous-puce livre-de-police-et-occasion.md:77 dans commun/livre-de-police, sa ligne mère livre-de-police-et-occasion.md:14 dans etablissement/livre-de-police
+sous-puce livre-de-police-et-occasion.md:78 dans commun/livre-de-police, sa ligne mère livre-de-police-et-occasion.md:14 dans etablissement/livre-de-police
+sous-puce outillage.md:76 dans societe/donnees-personnelles, sa ligne mère outillage.md:23 dans commun/outillage
+sous-puce outillage.md:77 dans commun/documents-de-vente, sa ligne mère outillage.md:23 dans commun/outillage
+sous-puce paiements-et-avoirs.md:15 dans commun/encaissements, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:25 dans commun/encaissements, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:30 dans commun/encaissements, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:32 dans commun/lien-de-paiement, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:41 dans commun/encaissements, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:49 dans commun/encaissements, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:58 dans etablissement/avoirs, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:68 dans etablissement/avoirs, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:73 dans etablissement/relances, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:77 dans etablissement/retenues-a-encaisser, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce paiements-et-avoirs.md:81 dans etablissement/contrats-de-location, sa ligne mère paiements-et-avoirs.md:14 dans etablissement/paiements
+sous-puce prix-et-tva-des-achats.md:24 dans etablissement/avoirs-fournisseur, sa ligne mère prix-et-tva-des-achats.md:14 dans etablissement/factures-d-achat
+sous-puce prix-et-tva.md:24 dans etablissement/prix-de-vente, sa ligne mère prix-et-tva.md:22 dans commun/calcul-des-ventes
+sous-puce prix-et-tva.md:123 dans etablissement/chantiers, sa ligne mère prix-et-tva.md:22 dans commun/calcul-des-ventes
+sous-puce prix-et-tva.md:144 dans commun/calculs, sa ligne mère prix-et-tva.md:22 dans commun/calcul-des-ventes
+sous-puce societe-et-etablissements.md:56 dans societe/parametres-fiscaux, sa ligne mère societe-et-etablissements.md:36 dans societe/etablissements
+sous-puce societe-et-etablissements.md:57 dans societe/parametres-fiscaux, sa ligne mère societe-et-etablissements.md:36 dans societe/etablissements
+sous-puce societe-et-etablissements.md:62 dans societe/parametres-fiscaux, sa ligne mère societe-et-etablissements.md:36 dans societe/etablissements
+sous-puce societe-et-etablissements.md:63 dans societe/parametres-fiscaux, sa ligne mère societe-et-etablissements.md:36 dans societe/etablissements
+sous-puce societe-et-etablissements.md:64 dans societe/identite, sa ligne mère societe-et-etablissements.md:36 dans societe/etablissements
+sous-puce societe-et-etablissements.md:68 dans societe/parametres-fiscaux, sa ligne mère societe-et-etablissements.md:64 dans societe/identite
+sous-puce societe-et-etablissements.md:77 dans societe/parametres-fiscaux, sa ligne mère societe-et-etablissements.md:64 dans societe/identite
+sous-puce societe-et-etablissements.md:91 dans societe/parametres-fiscaux, sa ligne mère societe-et-etablissements.md:64 dans societe/identite
+sous-puce societe-et-etablissements.md:92 dans societe/parametres-fiscaux, sa ligne mère societe-et-etablissements.md:64 dans societe/identite
+sous-puce societe-et-etablissements.md:99 dans societe/identite, sa ligne mère societe-et-etablissements.md:36 dans societe/etablissements
+écran en-cours/images-module-22/E22.1-075-tableau-de-bord-menu-api-et-webhooks.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.2-menu-d-un-etablissement-api-et-webhooks.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.3-profil-aucun-jeton.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.3-profil-vos-jetons-de-l-api.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.4-profil-deconnecter-tous-revoquer-les-jetons.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.5-profil-telecharger-mes-donnees-jetons.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.6-102-journal-d-audit-jetons-et-api.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.7-fiche-d-une-facture-d-achat-saisie-par-l-api.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.8-101-comptes-retirer-un-compte-jetons.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.8-101-comptes-suspendre-un-compte-jetons.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/EM22.1-email-jeton-qui-expire-14-jours.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/EM22.1-email-jeton-qui-expire-3-jours.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/EM22.2-email-webhook-desactive.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/EM22.3-email-alerte-un-jeton-a-ete-cree.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/EM22.4-email-jeton-revoque.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-19/N19.4-transfert-sortie.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-19/N19.9-entree-transfert-produit-inconnu.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-19/N19.9-entree-transfert-territoire-non-coche.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-19/N19.9-entree-transfert-validee.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-19/N19.9-entree-transfert.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.1-api-et-webhooks-aucun-jeton.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.1-api-et-webhooks-conditions.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.1-api-et-webhooks-jetons.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.1-api-et-webhooks-poste-reconnu.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.1-api-et-webhooks-societe-suspendue.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.1-api-et-webhooks-vue-de-l-administrateur.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.1-api-et-webhooks-webhooks.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.10-console-creer-un-client.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.10-console-limite-atteinte.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.10-console-lister-les-factures.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.10-console-paiement-en-especes-refuse.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.10-console-simuler-un-webhook.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.2-api-et-webhooks-etablissement-aucun-jeton.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.2-api-et-webhooks-etablissement-jetons.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.2-api-et-webhooks-etablissement-responsable.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.2-api-et-webhooks-etablissement-webhooks.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.3-creer-un-jeton-aucune-case.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.3-creer-un-jeton-cases-grisees.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.3-creer-un-jeton-premier-jeton.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.3-creer-un-jeton-proprietaire-sans-vente.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.3-creer-un-jeton-refus-du-nom.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.4-jeton-perdu.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.4-votre-jeton-fermer-sans-copier.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.4-votre-jeton.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.5-fiche-d-un-jeton-actif.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.5-fiche-d-un-jeton-expire.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.5-fiche-d-un-jeton-pres-d-expirer.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.5-fiche-d-un-jeton-revoque.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.5-fiche-d-un-jeton-societe-suspendue.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.5-jeton-introuvable.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.6-revoquer-tous-les-jetons-rempli.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.6-revoquer-tous-les-jetons.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.6-revoquer-un-jeton.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.7-adresse-avec-identifiant.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.7-adresse-reseau-interne.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.7-adresse-sans-https.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.7-ajouter-une-adresse.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.7-changer-le-secret.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.7-le-secret-de-l-adresse.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.7-nouveau-secret.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.7-secret-non-copie.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.8-fiche-d-une-adresse-active.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.8-fiche-d-une-adresse-desactivee-410.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.8-fiche-d-une-adresse-desactivee.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.8-fiche-d-une-adresse-en-echec.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.9-documentation-de-l-api-v1-erreurs-et-webhooks.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/N22.9-documentation-de-l-api-v1.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.1-compte-poste-reconnu.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.1-compte-societe-suspendue.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.1-versements.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.2-notifications-vide.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.2-notifications.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.6-fenetre-brancher-le-compte.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.6-fenetre-changer-le-secret.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.6-fenetre-couper-le-compte.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-23/N23.6-fenetre-double-authentification.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran en-cours/images-module-22/R22.1-page-api-et-webhooks-du-cabinet.html : ancienne partie « aucune (retirée) » dans aucun vient_de
+écran # contrôle : ancienne partie « lignes = 3563 (dont 83 retirées de la galerie, non comptées) ; copies et versions rattachées = 1077 » dans aucun vient_de
+écran # écrans comptés : ancienne partie « codes distincts = 869 » dans aucun vient_de
+ancienne partie sans suite : aucune (retirée)
+ancienne partie sans suite : codes distincts = 869
+ancienne partie sans suite : lignes = 3563 (dont 83 retirées de la galerie, non comptées) ; copies et versions rattachées = 1077
+
+Partie	lignes	écrans	taille des règles
+acces/connexion	56	53	20209
+acces/inscription	32	37	8174
+acces/profil	8	50	2363
+cabinet/accueil	2	30	795
+cabinet/banque	0	25	0
+cabinet/bilan-d-ouverture	0	2	0
+cabinet/comptes	2	20	665
+cabinet/conseil-et-is	4	19	3470
+cabinet/controles	18	57	6399
+cabinet/declaration	0	5	0
+cabinet/dossiers	0	16	0
+cabinet/echanges	15	79	9123
+cabinet/echeancier	4	22	2746
+cabinet/ecritures	0	32	0
+cabinet/fiche	0	18	0
+cabinet/foyer-fiscal	2	12	1026
+cabinet/honoraires-a-facturer	3	5	1696
+cabinet/identification-du-client	0	11	0
+cabinet/identite-du-cabinet	0	5	0
+cabinet/inviter-le-client	0	3	0
+cabinet/journal-d-audit	0	3	0
+cabinet/journal-des-dossiers	0	5	0
+cabinet/juridique	7	29	2669
+cabinet/membres-et-equipes	3	23	1405
+cabinet/methodes-du-cabinet	4	42	938
+cabinet/mission	3	26	2370
+cabinet/mon-temps	0	7	0
+cabinet/nouveau-dossier	0	2	0
+cabinet/paie-et-dsn	8	34	2850
+cabinet/pieces	0	23	0
+cabinet/recettes-et-depenses	1	1	721
+cabinet/synthese	1	27	207
+cabinet/ventes-et-achats	0	42	0
+cabinet/verification	2	24	522
+commun/a-faire	54	0	18665
+commun/banque-et-rapprochement	13	0	5571
+commun/cabinet-hors-des-etablissements	30	0	16323
+commun/cabinets-et-liens	81	0	33021
+commun/calcul-des-ventes	108	0	30885
+commun/calculs	13	0	2863
+commun/chantiers	19	0	4722
+commun/cloche	0	14	0
+commun/cloture-et-comptes-annuels	21	0	9384
+commun/comptabilite-du-dossier	17	0	7468
+commun/conservation	56	0	14794
+commun/controles-comptables	1	0	836
+commun/coquille-des-ecrans	0	29	0
+commun/demandes-repetees	25	0	20163
+commun/developpement-et-securite	23	0	4903
+commun/documents-de-vente	117	0	27323
+commun/dossiers-du-cabinet	19	0	8119
+commun/ecrans-et-gestes	92	0	34933
+commun/ecritures-comptables	47	0	17906
+commun/emails-audit-et-fichiers	63	0	20600
+commun/encaissements	34	0	11647
+commun/equipe-du-cabinet	44	0	16032
+commun/facture-electronique	110	0	34646
+commun/fichier-des-ecritures	7	0	2409
+commun/hebergement	15	0	6059
+commun/isolation	78	0	26741
+commun/isolation-cabinets	67	0	27660
+commun/isolation-espace-de-la-societe	53	0	24421
+commun/journee-de-caisse	14	0	3510
+commun/juridique-du-dossier	5	0	2018
+commun/lien-de-paiement	43	0	22299
+commun/lien-du-devis	16	0	4762
+commun/livre-de-police	21	0	9456
+commun/menu-du-compte	0	16	0
+commun/methodes-du-cabinet	29	0	12184
+commun/organisation	78	0	24945
+commun/outillage	139	0	24717
+commun/paie-du-dossier	8	0	2812
+commun/plan-de-comptes-et-editions	7	0	3578
+commun/recherche	0	12	0
+commun/stock-des-ventes	10	0	2788
+commun/tva-sur-la-marge	41	0	11486
+commun/veille-et-mises-a-jour	0	11	0
+commun/ventes-hors-de-france	103	0	32869
+commun/versions-des-regles-fiscales	6	0	2503
+commun/vitesse-et-tables-de-totaux	87	0	34147
+editeur/a-traiter	14	50	5662
+editeur/abonnements	2	4	1212
+editeur/attestations	1	4	234
+editeur/journal-de-l-editeur	6	5	2214
+editeur/journaux-du-systeme	0	3	0
+editeur/maintenances	6	14	1951
+editeur/operateurs	12	23	6594
+editeur/ouvertures	8	20	2853
+editeur/recuperations	9	29	3410
+editeur/societes	10	36	2515
+editeur/statistiques	5	3	1015
+editeur/tableau-de-bord	5	3	3045
+editeur/violations-et-demandes	6	8	2542
+etablissement/attestations-d-assurance	0	2	0
+etablissement/avoirs	15	28	4710
+etablissement/avoirs-fournisseur	8	16	2202
+etablissement/caisse	12	71	2537
+etablissement/caisse-securisee	14	24	6554
+etablissement/chantiers	22	28	5876
+etablissement/clients	29	56	11667
+etablissement/clotures-de-caisse	45	29	10270
+etablissement/commandes-aux-fournisseurs	1	15	1443
+etablissement/contrats-de-location	25	23	4903
+etablissement/devis	48	46	12237
+etablissement/e-reporting	0	11	0
+etablissement/equipe-de-l-etablissement	11	19	2607
+etablissement/factures	31	159	9569
+etablissement/factures-d-achat	53	134	19296
+etablissement/factures-et-devis	0	10	0
+etablissement/inventaire-d-ouverture	5	25	1750
+etablissement/la-societe	1	10	191
+etablissement/les-caisses	4	18	1171
+etablissement/lien-de-paiement	2	15	400
+etablissement/lien-du-devis	0	20	0
+etablissement/livre-de-police	49	41	14894
+etablissement/paiement-en-ligne	4	17	1513
+etablissement/paiements	11	28	3489
+etablissement/postes-reconnus	4	23	1824
+etablissement/prix-de-vente	17	5	5542
+etablissement/produits	34	108	12129
+etablissement/reglages-de-la-caisse	5	3	1356
+etablissement/relances	9	16	1463
+etablissement/retenues-a-encaisser	4	6	847
+etablissement/sejours-en-cours	7	12	1177
+etablissement/services	7	15	1953
+etablissement/tableau-de-bord	25	41	6536
+etablissement/taxe-de-sejour	19	25	5544
+etablissement/telecharger-les-documents	25	31	8513
+site-public/abonnements	1	0	206
+site-public/aide-et-contact	0	2	0
+site-public/conditions-generales	1	4	544
+site-public/cookies-et-traceurs	0	1	0
+site-public/demonstration	26	0	4970
+site-public/mentions-legales	2	1	304
+site-public/politique-de-confidentialite	1	2	196
+site-public/presentation	5	0	2575
+site-public/sous-traitance	3	3	2422
+societe/abonnement	73	79	30106
+societe/achats-et-depenses	0	4	0
+societe/assistance	0	14	0
+societe/associes-et-dividendes	7	19	4512
+societe/banque	3	44	1114
+societe/bonjour	0	3	0
+societe/cabinet-comptable	2	41	2102
+societe/charges	89	150	28220
+societe/cloture-de-l-exercice	3	28	566
+societe/comptabilite	1	9	517
+societe/comptes	64	41	20045
+societe/controles	0	2	0
+societe/credit-de-tva-et-prorata	38	24	11606
+societe/declaration-ca3	52	19	21928
+societe/donnees-personnelles	43	64	14682
+societe/ecritures	1	36	891
+societe/etablissements	93	57	25357
+societe/facture-electronique	2	39	604
+societe/fichier-des-ecritures	2	17	541
+societe/formules-et-fonctions	34	11	21677
+societe/fournisseurs	25	61	6936
+societe/grand-livre-et-balance	0	23	0
+societe/guichet-unique-oss	82	16	26327
+societe/identite	12	18	3413
+societe/immobilisations	1	11	967
+societe/integrations	13	18	12505
+societe/journal-d-audit	2	23	591
+societe/le-dossier-vu-par-le-cabinet	0	4	0
+societe/livres-du-micro-entrepreneur	23	7	9308
+societe/parametres-fiscaux	80	88	32450
+societe/recettes	0	5	0
+societe/remunerations	2	21	692
+societe/stock-et-occasions	25	53	10876
+societe/tableau-de-bord	0	69	0
+societe/tenue-de-l-exercice	13	24	7021
+societe/tresorerie	7	19	2836
+societe/tva	58	59	15489
+societe/ventes	0	6	0
+societe/verification	36	28	9758
+societe/vue-d-ensemble	0	10	0

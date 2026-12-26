@@ -1,0 +1,973 @@
+[
+ {
+  "code": "ECH-JP",
+  "depart": "14:E14.2-tva-credit-a-verifier",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Échanges » href=../15/N15.1-echanges-expert-comptable.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "15:N15.1-echanges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH-JP",
+  "depart": "03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Échanges » href=../15/N15.1-echanges-expert-comptable.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "15:N15.1-echanges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH-JP",
+  "depart": "14:E14.1-charges-expert-comptable",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Échanges » href=../15/N15.1-echanges-expert-comptable.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "15:N15.1-echanges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH-JP",
+  "depart": "18:N18.4-expert-comptable-variables-du-mois",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Échanges » href=../15/N15.1-echanges-expert-comptable.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "15:N15.1-echanges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH-JP",
+  "depart": "16:N16.1-justificatifs-expert-comptable-declare",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Échanges » href=../15/N15.1-echanges-expert-comptable.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "15:N15.1-echanges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH-JP",
+  "depart": "19:N19.1-comptages-et-casses-expert-comptable",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Échanges » href=../15/N15.1-echanges-expert-comptable.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "15:N15.1-echanges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH-JP",
+  "depart": "17:F17.12-E14.1-charges-expert-comptable",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Échanges » href=../15/N15.1-echanges-expert-comptable.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "15:N15.1-echanges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH-JP",
+  "depart": "15:N15.1-echanges-sans-echange",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Échanges » href=N15.1-echanges-expert-comptable.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "15:N15.1-echanges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ECH-JP-apres-voile",
+  "depart": "14:E14.2-noter-une-ca3",
+  "attendu": "15:N15.1-echanges-expert-comptable",
+  "etapes": [
+   "voile cliqué en 6,42 (DIV.ov) ; fenêtre ouverte après : true",
+   "clic impossible : A « Échanges » href=../15/N15.1-echanges-expert-comptable.html essai=lien-partie : locator.click: Timeout 4000ms exceeded."
+  ],
+  "clic_abouti": false,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": true,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "attendu": "F21b.4 (ou reste)",
+  "etapes": [
+   "clic ok : A « Registre des objets 18 » href=F21b.4-stock-et-occasions-phrase-du-cabinet.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "22:F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "attendu": "reste, ou F21b.3 depuis F21b.4",
+  "etapes": [
+   "clic ok : BUTTON « Livre de police » href=null essai=affichage"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "attendu": "12:E12.5-globalisation (Autre exemple)",
+  "etapes": [
+   "clic ok : A « TVA sur marge » href=../12/E12.5-globalisation.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.5-globalisation",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "attendu": "F21b.4 (ou reste)",
+  "etapes": [
+   "clic ok : A « Registre des objets 18 » href=F21b.4-stock-et-occasions-phrase-du-cabinet.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "22:F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "attendu": "reste, ou F21b.3 depuis F21b.4",
+  "etapes": [
+   "clic ok : BUTTON « Livre de police » href=null essai=affichage"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "attendu": "12:E12.5-globalisation (Autre exemple)",
+  "etapes": [
+   "clic ok : A « TVA sur marge » href=../12/E12.5-globalisation.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.5-globalisation",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "attendu": "F21b.4 (ou reste)",
+  "etapes": [
+   "clic ok : BUTTON « Registre des objets 18 » href=null essai=affichage"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "attendu": "reste, ou F21b.3 depuis F21b.4",
+  "etapes": [
+   "clic ok : A « Livre de police » href=F21b.3-livre-de-police-phrase-du-cabinet.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET",
+  "depart": "22:F21b.4-stock-et-occasions-phrase-du-cabinet",
+  "attendu": "12:E12.5-globalisation (Autre exemple)",
+  "etapes": [
+   "clic ok : A « TVA sur marge » href=../12/E12.5-globalisation.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.5-globalisation",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": false,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "12:E12.5-globalisation, ou bulle « hors » (206)",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : A « TVA sur marge » href=../12/E12.5-globalisation.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.5-globalisation",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "reste sur la page, fenêtre fermée",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : BUTTON « Livre de police » href=null essai=affichage"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "21:N21.1-cloture-livre-police-etablissement",
+  "attendu": "12:E12.5-globalisation, ou bulle « hors » (206)",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : A « TVA sur marge » href=../12/E12.5-globalisation.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.5-globalisation",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "21:N21.1-cloture-livre-police-etablissement",
+  "attendu": "reste sur la page, fenêtre fermée",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : BUTTON « Livre de police » href=null essai=affichage"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "22:N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "attendu": "12:E12.5-globalisation, ou bulle « hors » (206)",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : A « TVA sur marge » href=../12/E12.5-globalisation.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.5-globalisation",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "22:N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "attendu": "reste sur la page, fenêtre fermée",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : BUTTON « Livre de police » href=null essai=affichage"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "22:N21b.3-cloture-livre-police-etablissement-confirmation",
+  "attendu": "12:E12.5-globalisation, ou bulle « hors » (206)",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : A « TVA sur marge » href=../12/E12.5-globalisation.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.5-globalisation",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "22:N21b.3-cloture-livre-police-etablissement-confirmation",
+  "attendu": "reste sur la page, fenêtre fermée",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : BUTTON « Livre de police » href=null essai=affichage"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "12:E12.5-globalisation, ou bulle « hors » (206)",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : BUTTON « TVA sur marge » href=null essai=hors"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r11",
+  "role_apres": "r11",
+  "autre_exemple": "",
+  "bulle": "Cet Ã©cran nâ€™est pas encore reliÃ© dans la maquette.",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "ONGLET-apres-voile",
+  "depart": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "reste sur la page, fenêtre fermée",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false",
+   "clic ok : BUTTON « Livre de police » href=null essai=affichage"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r11",
+  "role_apres": "r11",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "12:E12.2-livre-societe",
+  "etapes": [
+   "clic ok : A «  » href=../12/E12.2-livre-societe.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.2-livre-societe",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "12:E12.2-livre-societe",
+  "etapes": [
+   "clic ok : A « Annuler » href=../12/E12.2-livre-societe.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.2-livre-societe",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "12:E12.2-livre-societe",
+  "etapes": [
+   "clic ok : A « Enregistrer » href=../12/E12.2-livre-societe.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.2-livre-societe",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "21:F21.1-206 (la page elle-même)",
+  "etapes": [
+   "clic ok : A « Annuler » href=F21.1-206-livre-de-police-completer-la-piece-d-identite.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r11",
+  "role_apres": "r11",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": true,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "22:N21b.3-cloture-livre-police-etablissement-confirmation",
+  "attendu": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "etapes": [
+   "clic ok : A « Annuler » href=F21b.3-livre-de-police-phrase-du-cabinet.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "22:N21b.3-cloture-livre-police-etablissement-confirmation",
+  "attendu": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "etapes": [
+   "clic ok : A « Clore le livre » href=N21b.3-cloture-livre-police-etablissement-confirmation-apres.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "07:E7.2-devis-retirer-le-lien-confirmation",
+  "attendu": "07:E7.2-fiche-devis-envoye-envois",
+  "etapes": [
+   "clic ok : A « Annuler » href=E7.2-fiche-devis-envoye-envois.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "07:E7.2-fiche-devis-envoye-envois",
+  "chemin": "/page.html",
+  "role_avant": "r8",
+  "role_apres": "r8",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "attendu": "14:E14.1-charges-expert-comptable",
+  "etapes": [
+   "clic ok : A « Annuler » href=E14.1-charges-expert-comptable.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "14:E14.1-charges-expert-comptable",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "attendu": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+  "etapes": [
+   "clic ok : A « Ajouter la charge » href=E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "12:E12.1-fiche-rachat",
+  "attendu": "12:E12.1-bon-de-rachat",
+  "etapes": [
+   "clic ok : A « Imprimer le bon de rachat » href=E12.1-bon-de-rachat.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "12:E12.1-bon-de-rachat",
+  "chemin": "/page.html",
+  "role_avant": "r8",
+  "role_apres": "r8",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": true,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "12:E12.6-facture-reprise",
+  "attendu": "06:F6.16-fiche-facture-numero-du-recu",
+  "etapes": [
+   "clic ok : A « Encaisser » href=../06/F6.16-fiche-facture-numero-du-recu.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "06:F6.16-fiche-facture-numero-du-recu",
+  "chemin": "/page.html",
+  "role_avant": "r8",
+  "role_apres": "r8",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "23:E23.3-facture-relancer-lien",
+  "attendu": "23:N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+  "etapes": [
+   "clic ok : A « Relancer » href=N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "23:N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+  "chemin": "/page.html",
+  "role_avant": "r8",
+  "role_apres": "r8",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "2c:PR4-retirer",
+  "attendu": "2c:PR1-postes-reconnus-responsable",
+  "etapes": [
+   "clic ok : A « Confirmer » href=PR1-postes-reconnus-responsable.html essai=lien-exemple"
+  ],
+  "clic_abouti": true,
+  "arrivee": "2c:PR1-postes-reconnus-responsable",
+  "chemin": "/page.html",
+  "role_avant": "r8",
+  "role_apres": "r8",
+  "autre_exemple": "Ã‰cran dessinÃ© pour M. Joseph Responsable de l’établissement Lyon · Les Halles",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+  "attendu": "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+  "etapes": [
+   "clic ok : A « Enregistrer » href=N4.13-fiche-administrateur-apres-enregistrement-sa-por.html essai=lien"
+  ],
+  "clic_abouti": true,
+  "arrivee": "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "20:F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+  "attendu": "10:E10.1-charges-entete-et-tva-du-mois",
+  "etapes": [
+   "clic ok : A « Annuler » href=../10/E10.1-charges-entete-et-tva-du-mois.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "10:E10.1-charges-entete-et-tva-du-mois",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-LIEN",
+  "depart": "26:N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "attendu": "10:E10.2-charges-etablissement-ferme",
+  "etapes": [
+   "clic ok : A « Charges de l’établissementLyon · Les Halles » href=../10/E10.2-charges-etablissement-ferme.html essai=lien-partie"
+  ],
+  "clic_abouti": true,
+  "arrivee": "10:E10.2-charges-etablissement-ferme",
+  "chemin": "/page.html",
+  "role_avant": "r8",
+  "role_apres": "r8",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-SEUL",
+  "depart": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "fenêtre fermée, même adresse",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r1",
+  "role_apres": "r1",
+  "autre_exemple": "Ã‰cran dessinÃ© pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-SEUL",
+  "depart": "21:F21.1-206-livre-de-police-completer-la-piece-d-identite",
+  "attendu": "fenêtre fermée, même adresse",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r11",
+  "role_apres": "r11",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-SEUL",
+  "depart": "07:E7.2-devis-retirer-le-lien-confirmation",
+  "attendu": "fenêtre fermée, même adresse",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r8",
+  "role_apres": "r8",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ },
+ {
+  "code": "VOILE-SEUL",
+  "depart": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+  "attendu": "fenêtre fermée, même adresse",
+  "etapes": [
+   "voile cliqué en 6,42 (le voile) ; fenêtre ouverte après : false"
+  ],
+  "clic_abouti": true,
+  "arrivee": "MÊME ADRESSE",
+  "chemin": "/page.html",
+  "role_avant": "r5",
+  "role_apres": "r5",
+  "autre_exemple": "",
+  "bulle": "",
+  "fenetre_avant": true,
+  "fenetre_apres": false,
+  "documents_charges": [],
+  "http_4xx_5xx": [],
+  "erreurs_js": []
+ }
+]

@@ -1,0 +1,114 @@
+E-reporting
+Annotation de maquette · ne se code pas
+Correction proposée · E9.1 · La pastille « Déposée » passe du bleu au vert, sa couleur dans tout PILIQI (déposée auprès de l'administration ou de la plateforme : fait). Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (etude-u/etats-et-couleurs.md (QM94) ; ecrans.md l. 65 ; donnees-fixes-des-images.md l. 160).
+Ajout · E9.1 · L'écran « E-reporting » de Montreuil (012) : la colonne « Statut » dit « Déposée » (la journée est à la plateforme) puis « Transmise » (sa période est acceptée) au lieu de « Aperçu, non transmis » ; les pastilles « Transactions » et « Paiements » ; le bandeau « étape 2 » de la maquette est remplacé (S144 de CONTRADICTIONS.md). Un établissement ne montre que ses journées : jamais la période, un total du SIREN, un rejet ni son motif.
+D1 · cahier 4, R82 · e-reporting : chaque journée close se dépose à la plateforme avec le régime de TVA daté de la société ; les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime (réel normal mensuel : transactions par décade, paiements par mois) ; une journée close après la transmission de sa période fait rectifier toute la période ; la période, son total, son échéance, son état et le motif d'un rejet ne se lisent que dans l'espace de la société.
+Changé · pastille « Déposée », en bleu → en vert, sa couleur dans tout PILIQI (déposée auprès de l'administration ou de la plateforme : fait (comptabilite.md l. 80, facture-electronique.md l. 108 et l. 114)) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+Chaque journée close se dépose à la plateforme agréée. Elle devient « Transmise » quand sa période est acceptée ; la période, son total et son échéance se lisent dans l'espace de la société.
+Journées préparées 51 Déposées ou transmises
+Ce mois-ci 4 696,35 € de base HT · 939,28 € de TVA
+TVA déclarée 15 545,43 € sur 77 723,42 € de base HT
+Transactions Paiements
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Journée ↓
+Numéro ↕
+Base HT déclarée ↕
+TVA déclarée ↕
+Statut
+Actions
+02/12/2027
+ER-MTR-2027-0051
+2 214,74 €
+442,97 €
+Déposée
+01/12/2027
+ER-MTR-2027-0050
+2 481,61 €
+496,31 €
+Déposée
+30/11/2027
+ER-MTR-2027-0049
+1 646,67 €
+329,34 €
+Déposée
+29/11/2027
+ER-MTR-2027-0048
+1 192,26 €
+238,45 €
+Déposée
+27/11/2027
+ER-MTR-2027-0047
+2 003,59 €
+400,71 €
+Déposée
+26/11/2027
+ER-MTR-2027-0046
+2 004,33 €
+400,88 €
+Déposée
+25/11/2027
+ER-MTR-2027-0045
+1 657,50 €
+331,52 €
+Déposée
+24/11/2027
+ER-MTR-2027-0044
+55,50 €
+11,10 €
+Déposée
+Affichage de 1 à 8 sur 51 résultats Base HT : 77 723,42 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

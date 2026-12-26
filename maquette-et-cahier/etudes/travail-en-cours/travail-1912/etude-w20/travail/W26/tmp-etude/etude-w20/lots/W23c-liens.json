@@ -1,0 +1,47 @@
+[
+ {
+  "page": "R14.2-fenetre-charges-d-une-case",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-charges-d-une-case",
+  "libelle": "Ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-fenetre-charges-d-une-case",
+  "libelle": "FE-27-4410.xml",
+  "cible": "10:N10.1-fenetre-piece-charge-apercu-piece-detail-charge"
+ },
+ {
+  "page": "R14.2-fenetre-charges-d-une-case",
+  "libelle": "Valider",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-charges-d-une-case",
+  "libelle": "Écrire les chiffres",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-charges-d-une-case",
+  "libelle": "Renvoyer au client",
+  "cible": "14:R14.2-renvoyer-une-charge"
+ },
+ {
+  "page": "R14.2-fenetre-charges-d-une-case",
+  "libelle": "Supprimer",
+  "cible": "10:N10.1-confirmation-supprimer-charge-charge-valider-cha"
+ },
+ {
+  "page": "N10.1-fenetre-charges-d-une-case",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-fenetre-charges-d-une-case",
+  "libelle": "Ajouter une charge",
+  "cible": "10:E10.2-ajouter-une-charge-etablissement"
+ }
+]

@@ -1,0 +1,10 @@
+### N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | Coordonnées | L’établissement | Nom Montreuil · Croix-de-Chavaux | SIRET 00556990000029 | Adresse 4 place de la Croix-de-Chavaux, 93100 Montreuil | Le nom, l’adresse et le SIRET de l’établissement se gèrent dans l’administration de la société. | Coordonnées | Imprimées sur les devis, factures et avoirs de l’établissement, et dans ses e-mails aux clients. | Adresse e-mail | Téléphone | Références que vos fournisseurs vous donnent CLI-2473 {Ajouter, puis Entrée} | Votre numéro de client chez chacun : PILIQI s’en sert pour reconnaître les factures électroniques qu’ils vous envoient. | [Enregistrer]
+### N26.20-coordonnees-panneau-etablissement-vue-fontaine-a
+[ Rechercher Ctrl K ] [ 1 ] [ LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux ]
+### N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e
+[ Rechercher Ctrl K ] [ PL P. Lucien Responsable de l’établissement Fort-de-France · Martinique ] | Maintenance prévue le 05/12/2027 de 02:00 à 04:00 (heure de Paris), soit le 04/12/2027 de 21:00 à 23:00 (heure de la Martinique) : PILIQI sera indisponible. | Établissement | Nom, SIRET et adresse sont ceux du répertoire Sirene : ils se lisent ici sans se changer. | Nom | Fort-de-France · Martinique | SIRET | 007 788 995 00073 | Adresse | 12 rue Victor Schœlcher | Code postal et commune | 97200 Fort-de-France | Territoire | Martinique | Contact imprimé sur les documents | Ces coordonnées figurent en tête des factures, des devis et des avoirs de l’établissement.
+### N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e-apres
+Coordonnées enregistrées.
+### N26.8-ecran-coordonnees-menu-mj-m-joseph-responsable-e
+[ Rechercher Ctrl K ] [ MJ M. Joseph Responsable de l’établissement Lyon · Les Halles ] | Nom Lyon · Les Halles | SIRET 00778899500012 | Adresse 102 cours Lafayette, 69003 Lyon | Références que vos fournisseurs vous donnent {Ajouter, puis Entrée}

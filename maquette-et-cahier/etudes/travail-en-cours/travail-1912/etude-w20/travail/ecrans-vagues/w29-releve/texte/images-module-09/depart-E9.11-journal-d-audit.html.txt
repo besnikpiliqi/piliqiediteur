@@ -1,0 +1,117 @@
+Journal d'audit
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Journal d'audit
+9 entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Établissement
+Tous
+La société (hors établissement)
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Origine
+Tous
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Établissement
+Auteur
+Actions
+03/12/2027 09:12
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 08:58
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+13/01/2027 12:00
+Accès
+Compte créé
+La société (hors établissement)
+S. Haddad
+Afficher
+15/01/2027 12:00
+Accès
+Compte créé
+Vincennes · Château
+S. Haddad
+Afficher
+14/01/2027 12:00
+Accès
+Compte créé
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Paris 11e · Oberkampf
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Vincennes · Château
+S. Haddad
+Afficher
+09/01/2027 10:30
+Accès
+Première connexion
+La société (hors établissement)
+S. Haddad
+Afficher
+Affichage de 1 à 9 sur 9 résultats
+par page
+25

@@ -1,0 +1,199 @@
+== abonnements-formules.md:23 (5)
+   · ations, clôture, comptes annuels et liasse fiscale, FEC) et la tenue de chaque exercice, « Tenue dans PILIQI », ou « Tenue par mon cabinet » avec «
+   · s et liasse fiscale, FEC) et la tenue de chaque exercice, « Tenue dans PILIQI », ou « Tenue par mon cabinet » avec « Votre comptable » ; sans elle, chaque ex
+   · et la tenue de chaque exercice, « Tenue dans PILIQI », ou « Tenue par mon cabinet » avec « Votre comptable » ; sans elle, chaque exercice est « Tenue hors de PIL
+   · avec « Votre comptable » ; sans elle, chaque exercice est « Tenue hors de PILIQI par mon expert-comptable », les écritures générées se font toujours e
+== abonnements-formules.md:44 (1)
+   · e lisent et se téléchargent ; l'exercice en cours devient « Tenue hors de PILIQI par mon expert-comptable » le jour où le retrait prend effet ; sans «
+== abonnements-formules.md:46 (1)
+   · ter », hors celles des exercices clos ; un exercice passé « Tenue hors de PILIQI » par le retrait le reste jusqu'à sa clôture (décision de Claude, opt
+== cabinet-hors-des-etablissements.md:40 (3)
+   · - En « Tenue dans PILIQI », les écritures que le cabinet passe sont celles de la société, dans sa compta
+   · itures que le cabinet passe sont celles de la société, dans sa comptabilité (`comptabilite.md`), jamais une production du cabinet ; la production comptable
+   · u cabinet est la comptabilité de ses dossiers : exercices « Tenue par mon cabinet » de ses clients liés, gardés en lecture seule quand le dossier est au lien ter
+== cabinet-hors-des-etablissements.md:44 (2)
+   · - La comptabilité de la société en « Tenue dans PILIQI », son FEC et l'export comptable de l'étape 5 sont au propriétaire du client, à
+   · au cabinet lié, aux conditions de `comptabilite.md` ; en « Tenue par mon cabinet », le cabinet lié produit ses écritures et son FEC dans son dossier, FEC qui es
+== cabinets.md:16 (1)
+   · du cabinet de l'expert-comptable déclaré dans PILIQI : la « Tenue par mon cabinet », quand le client a « Comptabilité », l'équipe et les rôles du dossier, sa pro
+== cabinets.md:60 (1)
+   · comptes, les réglages de la société ou de l'établissement, la tenue de la caisse et de ses clôtures (seule leur lecture s'accorde), ni les alertes
+== cabinets.md:69 (1)
+   · et garde ses propres travaux ; la société garde ses pièces, sa comptabilité tenue dans PILIQI, les livrables remis et les CA3 déposées pour elle (voir « Éq
+== cabinets.md:92 (1)
+   · la copie s'inscrit au journal d'audit des deux sociétés, et la tenue de l'exercice en cours reste au choix du propriétaire (`comptabilite.md`).
+== cabinets.md:93 (2)
+   · - La copie d'un exercice « Tenue dans PILIQI » est une archive en lecture seule du dossier, datée « Copie du JJ/MM/AAAA : la
+   · iture ; un exercice que le propriétaire confie ensuite en « Tenue par mon cabinet » part des à-nouveaux du dernier exercice clos (décision de Claude, option reco
+== charges-et-tva.md:38 (1)
+   · de régularisation ; sa validation crée, dans un exercice « Tenue dans PILIQI » seulement, la fiche d'immobilisation de la comptabilité (voir `comptabilite-c
+== comptabilite-cloture-banque-et-tresorerie.md:20 (1)
+   · - En « Tenue par mon cabinet », les comptes annuels et la liasse que le cabinet remet deviennent ceux de la
+== comptabilite-cloture-banque-et-tresorerie.md:24 (2)
+   · an d'ouverture (décision de Claude) : le premier exercice « Tenue dans PILIQI » d'une société qui tenait sa comptabilité ailleurs s'ouvre par un bilan d'ouve
+   · ier exercice « Tenue dans PILIQI » d'une société qui tenait sa comptabilité ailleurs s'ouvre par un bilan d'ouverture égal au bilan de clôture précédent (C
+== comptabilite-cloture-banque-et-tresorerie.md:25 (1)
+   · - importé d'un FEC de l'exercice précédent (soldes des classes 1 à 5, par compte et par compte auxiliaire) ou d'
+== comptabilite-cloture-banque-et-tresorerie.md:33 (1)
+   · cochée « Immobilisation » validée crée, dans un exercice « Tenue dans PILIQI » seulement, une fiche d'immobilisation (compte, libellé, base HT et TVA non dé
+== comptabilite-cloture-banque-et-tresorerie.md:55 (1)
+   · isse à l'entité les subdivisions dont elle a besoin) : en « Tenue dans PILIQI », la liste datée des comptes de PILIQI (voir « Comptabilité de la société », «
+== comptabilite-cloture-banque-et-tresorerie.md:59 (1)
+   · ns (le compte d'attente `4711`, par exemple), comme dans le plan standard d'un cabinet (voir « Production comptable du cabinet »).
+== comptabilite.md:13 (3)
+   · la fonction : sans « Comptabilité », chaque exercice est « Tenue hors de PILIQI » (ci-dessous, « Tenue hors de PILIQI par mon expert-comptable ») : l
+   · chaque exercice est « Tenue hors de PILIQI » (ci-dessous, « Tenue hors de PILIQI par mon expert-comptable ») : les écritures générées se font toujours
+   · À faire » de la comptabilité n'existent pas (ci-dessous, « Tenue hors de PILIQI par mon expert-comptable ») (décision de Claude, option recommandée).
+== comptabilite.md:14 (1)
+   · ssier de ce client, où il produit aussi les écritures et le FEC de son dossier (`cabinets.md`) ; chaque export s'inscrit au journal d'audit de la société.
+== comptabilite.md:15 (4)
+   · - Tenue de chaque exercice : avec « Comptabilité », le propriétaire choisit, depuis l'espace de s
+   · », le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice ; dans un cabinet d'expertise comptable, qui n'a ni cabinet
+   · t lié ni expert-comptable déclaré, il la tient seul, sans « Tenue par mon cabinet », la troisième tenue s'y appelant « Tenue hors de PILIQI » (décision de Claude
+   · Tenue par mon cabinet », la troisième tenue s'y appelant « Tenue hors de PILIQI » (décision de Claude, option recommandée) :
+== comptabilite.md:16 (1)
+   · - « Tenue dans PILIQI », par défaut ;
+== comptabilite.md:17 (1)
+   · - « Tenue par mon cabinet », seulement avec « Votre comptable » et quand le lien ouvre au cabinet tous le
+== comptabilite.md:18 (2)
+   · - « Tenue hors de PILIQI par mon expert-comptable » : PILIQI ne produit aucun FEC de cet exerc
+   · l d'un FEC, pour cet expert-comptable. Dans tout exercice « Tenue hors de PILIQI », avec comme sans « Comptabilité », personne ne tient la comptabilit
+== comptabilite.md:19 (1)
+   · - Tiennent la comptabilité d'un exercice « Tenue dans PILIQI » (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, fair
+== comptabilite.md:20 (1)
+   · and la déclaration ou le lien lui ouvre ce que demande la « Tenue par mon cabinet » : tous les établissements, présents et futurs, les cases des factures, des pa
+== comptabilite.md:38 (3)
+   · - Les écritures générées s'enregistrent quelle que soit la tenue de l'exercice, et aussi au régime micro d'une entreprise individuelle : en « Te
+   · aussi au régime micro d'une entreprise individuelle : en « Tenue par mon cabinet » et « Tenue hors de PILIQI », ce sont les écritures de gestion de la société,
+   · entreprise individuelle : en « Tenue par mon cabinet » et « Tenue hors de PILIQI », ce sont les écritures de gestion de la société, que lit l'export «
+== comptabilite.md:39 (2)
+   · ue (OSS) déposée qui a un écart, un pays négatif ou, hors « Tenue hors de PILIQI », un total déclaré différent du préparé, affectation bancaire et fic
+   · comptes de la société »), celui d'un dossier du cabinet le plan standard de son cabinet (voir « Production comptable du cabinet ») :
+== comptabilite.md:52 (2)
+   · plète des ventes faites hors de PILIQI ; dans un exercice « Tenue hors de PILIQI », où personne ne tient la comptabilité (ci-dessus, « Tenue hors de P
+   · ILIQI », où personne ne tient la comptabilité (ci-dessus, « Tenue hors de PILIQI par mon expert-comptable »), cette écriture au brouillard ne naît pas
+== comptabilite.md:76 (2)
+   · -là ; la page liste chaque FEC produit de l'exercice ; en « Tenue par mon cabinet », le FEC remis par le cabinet se garde de même (décision de Claude, option rec
+   · EC produit de l'exercice ; en « Tenue par mon cabinet », le FEC remis par le cabinet se garde de même (décision de Claude, option recommandée).
+== conservation-et-effacements.md:18 (1)
+   · ires importés, états de rapprochement arrêtés, lettrages et FEC remis par le cabinet) se garde de même dix ans, à compter de la clôture de l'exercice
+== declaration-de-tva.md:28 (1)
+   · ligne 26, ligne 27, TVA nette due, date de dépôt, accusé) : sa comptabilité en tire l'écriture de liquidation, et la copie lui reste à la fin du lien ; ce
+== demandes-repetees.md:20 (2)
+   · s'inscrivent au journal d'audit de la société : le choix de la tenue d'un exercice et sa reprise, la création d'une écriture saisie au brouillard, s
+   · tâche qui fige un mois par l'unicité du mois figé ; dans la comptabilité d'un dossier du cabinet, les mêmes gestes portent de même leur jeton et s'inscrivent au jour
+== emails-audit-fichiers.md:60 (1)
+   · é ne passent par ce téléchargement : ils se produisent dans sa comptabilité (voir « Comptabilité de la société ») (décision de Claude).
+== equipe-du-cabinet.md:72 (1)
+   · on, livrables, FEC, téléchargements et export compris ; ses mois se figent encore d'eux-mêmes et l'exercice inachevé se termine hors de PILIQI ; s'y ref
+== guichet-unique-oss.md:29 (1)
+   · re saisie de qui tient la comptabilité ; dans un exercice « Tenue hors de PILIQI », la liste le dit seulement (décision de Claude, option recommandée)
+== guichet-unique-oss.md:82 (1)
+   · tient la comptabilité, qui la complète ; dans un exercice « Tenue hors de PILIQI », ce brouillard ne naît pas : l'écriture du dépôt se génère d'après
+== isolation-cabinets.md:20 (1)
+   · s autorisations qu'il accorde au cabinet, dont les dates et la tenue de chaque exercice qu'il lui confie ;
+== isolation-cabinets.md:30 (3)
+   · - dans le dossier d'un client lié, sa comptabilité tenue dans PILIQI, que les rôles du dossier lisent et tiennent aux conditions d
+   · ude, option recommandée) ; dans la révision d'un exercice « Tenue dans PILIQI » de ce client, pour les rôles comptables du dossier, les soldes de sa comptabi
+   · client, pour les rôles comptables du dossier, les soldes de sa comptabilité par compte, lus par le lien actif dans `soldes_comptes_jour` et copiés dans la
+== isolation-cabinets.md:31 (3)
+   · - en « Tenue par mon cabinet », pour les rôles comptables du dossier, les pièces de « Ventes et achats » que
+   · les pièces de « Ventes et achats » que le lien ouvre, d'où se bâtissent les propositions d'écritures du dossier, jamais les écritures de la société (décision de Claude,
+   · s » que le lien ouvre, d'où se bâtissent les propositions d'écritures du dossier, jamais les écritures de la société (décision de Claude, option recommandée) ;
+== isolation-cabinets.md:33 (1)
+   · 'espace du cabinet (accueil, liste des dossiers, dossier et sa comptabilité), pour le propriétaire et les membres de l'équipe du dossier, le seul état de l
+== isolation-cabinets.md:36 (1)
+   · entrées de l'« À faire » de la comptabilité d'un client lié dont le cabinet tient la comptabilité (nature, exercice, période), sans aucun montant, lues par le lien actif (décisi
+== isolation-cabinets.md:52 (2)
+   · r ce seul dossier (vue miroir) : exercices, écritures de la comptabilité du dossier (brouillards marqués « en cours » ; comptabilité du dossier : décision de Claud
+   · comptabilité du dossier (brouillards marqués « en cours » ; comptabilité du dossier : décision de Claude), banque et lettrage, déclarations en préparation et leur
+== isolation-cabinets.md:68 (1)
+   · - à la remise du FEC d'un exercice « Tenue par mon cabinet », le fichier, son empreinte, sa description, l'exercice, le nom de son auteur
+== isolation-et-lectures.md:34 (2)
+   · - sa comptabilité : exercices et leur tenue, journaux, écritures et leurs lignes, mois figés, let
+   · ternes, états de rapprochement arrêtés, lignes à lettrer et FEC remis par le cabinet (décision de Claude) ; une écriture vise son établissement par (
+== isolation-et-lectures.md:49 (1)
+   · - Les tables de la comptabilité d'un dossier (exercices, journaux, comptes, tiers, pièces, propositions, écritures et leurs
+== lois-a-relire.md:121 (1)
+   · r exercice clos » ; `production-comptable-du-cabinet.md`, « FEC d'un dossier : il suit ». Aussi L65.
+== lois-a-relire.md:150 (1)
+   · e » ; `production-comptable-du-cabinet.md`, « Chacun de ses mois se fige ». Aussi le lot de la comptabilité de la société, pour chaque « PCG, art. » de
+== methodes-du-cabinet.md:21 (4)
+   · écritures et les règles d'affectation ne valent que dans la comptabilité d'un dossier (exercice « Tenue par mon cabinet »), jamais dans celle d'une société, en « Ten
+   · ne valent que dans la comptabilité d'un dossier (exercice « Tenue par mon cabinet »), jamais dans celle d'une société, en « Tenue dans PILIQI » comme ailleurs ;
+   · e par mon cabinet »), jamais dans celle d'une société, en « Tenue dans PILIQI » comme ailleurs ; la révision vaut pour chaque exercice dont le cabinet tient
+   · QI » comme ailleurs ; la révision vaut pour chaque exercice dont le cabinet tient la comptabilité dans PILIQI, celle de son dossier ou celle de la société ; aucune méthode n'exi
+== methodes-du-cabinet.md:23 (1)
+   · ») et de deux à cinquante lignes, chacune avec un compte du plan standard du cabinet, son sens, un libellé facultatif et son montant : fixe, en centimes,
+== methodes-du-cabinet.md:27 (1)
+   · ré à l'opération sans son signe. Proposition : un compte du plan standard, jamais un compte de tiers dans une règle du cabinet, et un libellé facultatif,
+== methodes-du-cabinet.md:30 (1)
+   · - « Valider », seule ou dans « Valider les [n] propositions prêtes », par un rôle qui valide, crée l'écriture validée au journal du compte bancair
+== methodes-du-cabinet.md:43 (2)
+   · l'ouverture de la page, écritures validées seules, dans les soldes du dossier ou, en « Tenue dans PILIQI », dans ceux de la société par le lien actif (décisi
+   · itures validées seules, dans les soldes du dossier ou, en « Tenue dans PILIQI », dans ceux de la société par le lien actif (décision de Claude, d'après la pr
+== missions-du-cabinet.md:15 (1)
+   · au signataire, « Conseil et IS » aux rôles qui tiennent la comptabilité du dossier ; à un autre rôle, la page dit seulement « Cette page n'est pas ouverte à votre
+== organisation-du-travail.md:47 (1)
+   · ier des notes, sans liste, et le travail en cours de chaque copie de travail `lot/<nom>`, non commité compris, sur `claude/sauvegarde-<nom>` (« [skip ci] »)
+== production-comptable-du-cabinet.md:15 (1)
+   · - Comptabilité d'un dossier du cabinet (suite de « Le cabinet hors des établissements de son client », voir
+== production-comptable-du-cabinet.md:16 (5)
+   · - Le cabinet tient dans le dossier la comptabilité d'un exercice « Tenue par mon cabinet » d'un client lié ; en «
+   · binet tient dans le dossier la comptabilité d'un exercice « Tenue par mon cabinet » d'un client lié ; en « Tenue dans PILIQI », il tient la comptabilité de la so
+   · n exercice « Tenue par mon cabinet » d'un client lié ; en « Tenue dans PILIQI », il tient la comptabilité de la société, sans copie de travail dans le dossie
+   · dans PILIQI », il tient la comptabilité de la société, sans copie de travail dans le dossier (voir « Comptabilité de la société ») ; la copie du rattachemen
+== production-comptable-du-cabinet.md:18 (1)
+   · - Son plan de comptes est le plan standard du cabinet, que son propriétaire règle (voir « Équipe et dossiers du cabinet »)
+== production-comptable-du-cabinet.md:19 (3)
+   · - Le plan standard d'un cabinet part de la liste datée des comptes de PILIQI, qu'il garde entière
+   · ui de PILIQI ; un compte de PILIQI ne se retire jamais d'un plan standard, ce que la base garantit ; dans un dossier, « la liste en vigueur » est le plan
+   · garantit ; dans un dossier, « la liste en vigueur » est le plan du dossier (décision de Claude, option recommandée).
+== production-comptable-du-cabinet.md:20 (1)
+   · - Chacun de ses mois se fige pour toujours, comme ceux de la société, d'un geste du chef de mission ou de lu
+== production-comptable-du-cabinet.md:23 (2)
+   · - « Tenue par mon cabinet », avec « Comptabilité » et « Votre comptable » chez le client, « Comptabilité
+   · ptable » chez le client, « Comptabilité » retirée finissant la tenue le jour où le retrait prend effet (décision de Claude, option recommandée) :
+== production-comptable-du-cabinet.md:24 (2)
+   · QI que le lien ouvre donne, dans « Pièces » du dossier, une proposition d'écriture bâtie depuis le document lui-même par les règles de génération de la comptabili
+   · ule ou par lot d'un journal et d'un mois (« Valider les [n] propositions prêtes ») ; le cabinet répond ainsi de chaque écriture du FEC qu'il remet.
+== production-comptable-du-cabinet.md:25 (2)
+   · - Le FEC de l'exercice passe, avant sa remise, les contrôles du FEC de la société ; sa copie dans la s
+   · ce, le nom de son auteur et la date, et la société le lit « FEC de l'exercice [AAAA] remis par [cabinet] le JJ/MM/AAAA » (décision de Claude).
+== production-comptable-du-cabinet.md:26 (1)
+   · - FEC d'un dossier : il suit le tableau de l'article A. 47 A-1 du LPF qui convient au client : les
+== production-comptable-du-cabinet.md:27 (2)
+   · artage de la banque du client lié ou, sans ce partage, d'un relevé importé dans le dossier, seul cas où un dossier importe un relevé, qui ne compte pas dans la place du c
+   · artage, d'un relevé importé dans le dossier, seul cas où un dossier importe un relevé, qui ne compte pas dans la place du client (voir « Place des document
+== production-comptable-du-cabinet.md:38 (2)
+   · - En « Tenue par mon cabinet », les comptes annuels et la liasse remis deviennent ceux de la société, comme
+   · e remis deviennent ceux de la société, comme son FEC ; en « Tenue dans PILIQI », les comptes annuels sont ceux de la société, et l'attestation du cabinet cit
+== prorata-et-credit-de-tva.md:44 (1)
+   · - Quand la comptabilité du cabinet lié a la déclaration d'avant l'arrivée, PILIQI compare le crédit de départ à sa
+== regime-micro-et-reel.md:12 (1)
+   · argements, fichiers reçus »), qu'il montre par période dans sa comptabilité, ni clôture, ni inventaire, ni comptes annuels, ni liasse, ni FEC, dont la loi
+== regime-micro-et-reel.md:26 (1)
+   · À venir » ; dès son enregistrement, avec « Comptabilité », la tenue du premier exercice se choisit et son bilan d'ouverture se prépare en brouillon
+== regime-micro-et-reel.md:28 (2)
+   · c « Comptabilité », la comptabilité générale de la société, la tenue de chaque exercice au choix du propriétaire (voir « Comptabilité de la société
+   · oix du propriétaire (voir « Comptabilité de la société », « Tenue de chaque exercice »), le premier exercice s'ouvrant à la date d'effet par un bilan d'ouv
+== regime-micro-et-reel.md:29 (1)
+   · - sans « Comptabilité », chaque exercice est « Tenue hors de PILIQI » (voir « Comptabilité de la société », « Tenue sans la fonction ») ;
+== regime-micro-et-reel.md:31 (1)
+   · égime réel, déclaration contrôlée (BNC), dans un exercice « Tenue dans PILIQI » (décision de Claude, option recommandée) : PILIQI édite aussi, depuis les écr
+== tableau-de-bord.md:47 (1)
+   · même le JJ/MM. » et, le lendemain de la fin d'un exercice « Tenue dans PILIQI », « L'exercice s'est terminé le JJ/MM/AAAA : sa clôture est à faire. » ; le pr
+== tables-de-la-base-suite.md:16 (1)
+   · du lien, le figement de ses mois, qui se fait de lui-même, la tenue de son montant à régler (ci-dessous), sa reliaison à un nouveau lien, le rattac
+== vitesse-et-tables-de-totaux.md:42 (1)
+   · nes, sommés par compte sur l'exercice et le précédent dans `soldes_comptes_dossier_jour` ou, par le lien actif, dans `soldes_comptes_jour`, sur (dossier ou établi
+== vitesse-et-tables-de-totaux.md:68 (1)
+   · - Comptabilité de la société et comptabilité d'un dossier du cabinet (décision de Claude) : aucune lecture ne parcourt les écritures ;
+== vitesse-et-tables-de-totaux.md:70 (2)
+   · - `soldes_comptes_dossier_jour` (établissement de facturation du dossier, dossier visé par (societe_id, d
+   · iaire, jour) : de même pour un dossier ; le changement de l'établissement de facturation du dossier y déplace ses lignes dans sa transaction ;
+== CLAUDE.md:56 (3)
+   · | Production comptable du cabinet : comptabilité d'un dossier, mois figés, propositions de la « Tenue par mon cabinet », FEC d'un dossier, re
+   · comptabilité d'un dossier, mois figés, propositions de la « Tenue par mon cabinet », FEC d'un dossier, recettes et dépenses d'un BNC, honoraires du cabinet, éché
+   · , mois figés, propositions de la « Tenue par mon cabinet », FEC d'un dossier, recettes et dépenses d'un BNC, honoraires du cabinet, échéances d'un dossier,
+77

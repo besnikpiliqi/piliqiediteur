@@ -1,0 +1,27 @@
+[
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Enregistrer",
+  "cible": "17:N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Déclaration",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+  "libelle": "Solde de la déclaration (€)",
+  "cible": "affichage"
+ }
+]

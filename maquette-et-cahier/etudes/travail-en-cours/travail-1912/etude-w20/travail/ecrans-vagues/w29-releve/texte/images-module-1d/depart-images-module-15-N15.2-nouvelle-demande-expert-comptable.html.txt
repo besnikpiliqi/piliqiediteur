@@ -1,0 +1,86 @@
+Nouvelle demande · expert-comptable
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre « Nouvelle demande au client » ouverte par l'expert-comptable déclaré : la même que celle du cabinet.
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cette page est la page « Échanges » de son espace, dessinée avec les mêmes cartes et les mêmes gestes que R15.1 (Q15.1, recommandation appliquée (a) ; cabinets.md).
+N15.2 · Ajout · la cible ne propose que ce que la déclaration ouvre (pièce déposée, point de révision), jamais une opération bancaire ni une écriture de la comptabilité qu'il tient dans la société (M15.12).
+Note · pas de case « Concerne la paie » : l'échange « Paie » appartient aux comptes du cabinet qui lisent la paie.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Comptabilité
+Banque
+Factures reçues
+Justificatifs
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Échanges avec Troc Multimédia
+SARL Troc Multimédia
+En attente du client 2 2 demandes
+En retard 1 Écart de caisse du 12/11
+Réponse reçue 1 à traiter
+Non lus 1 fil non lu
+Demandes et questions
+Nouvelle demande
+Document Demandée avant le 10/12/2027
+JP Jean P. · 02/12/2027 à 14:30
+Contrat de dépôt n° 32 signé
+Le contrat de dépôt du 09/11 est resté sans papier signé.
+Relancer Annuler la demande
+Question Demandée En retard avant le 01/12/2027
+JP Jean P. · 24/11/2027 à 10:15
+Écart de caisse du 12/11
+La clôture du 12/11 montre un écart de 18,00 € : à quoi correspond-il ?
+Relancée 1 fois, le 03/12/2027 à 09:10.
+Déjà relancé aujourd'hui : prochaine relance possible demain. Annuler la demande
+Question sur une pièce Répondue
+Rachat n° RB-NTE-2027-0415
+Nantes · Talensac · 05/11/2027 · 98,00 €
+Le bon n° 0415 est resté sans papier signé. Pouvez-vous le retrouver ?
+JP Jean P. · 03/12/2027 à 09:40
+JM J. Masson · 03/12/2027 à 11:25
+Bon retrouvé, il est ajouté à la pièce.
+Voir la pièce
+Fils
+Nouveau fil
+JM Clôture de novembre J. Masson : Les tickets Z sont à jour. 02/12
+1
+JP Contrat de dépôt n° 32 Jean P. : Merci de le retrouver avant le 10/12. 02/12
+Fil ouvert
+Clore le fil
+Fil Ouvert
+Clôture de novembre
+JP
+Jean P. Expert-comptable 30/11/2027 à 16:00
+Pouvez-vous confirmer que les caisses de novembre sont toutes clôturées ?
+JM
+J. Masson Société 02/12/2027 à 08:50
+Les tickets Z sont à jour pour les deux caisses.
+Écrire un message…
+Joindre des fichiers
+Envoyer
+Nouvelle demande au client
+Troc Multimédia · à votre déclaration
+Type
+Document Question
+Cible (facultative)
+[CHAMP Clôture de caisse du 12/11/2027 · point de révision]
+Une pièce déposée ou un point de révision de votre déclaration : la liste ne montre que ce que la société vous ouvre.
+Objet
+[CHAMP Relevé de caisse du 12/11]
+L'objet nomme la demande dans les listes du client.
+Texte
+L'écart de 18,00 € du 12/11 est sans explication sur la clôture.
+Réponse attendue avant le
+10/12/2027
+Par défaut dans sept jours, au calendrier du siège du client ; au plus tôt demain.
+[CASE] Plusieurs pièces Une ligne par pièce manquante : chaque ligne devient sa propre demande.
+Annuler Envoyer

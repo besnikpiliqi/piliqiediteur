@@ -1,0 +1,29 @@
+{
+ "partie": "2b",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "P6-profil-codes-de-secours-autre-compte",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "le profil du responsable avec la double authentification en service : même écran dessiné pour C. Ferrand (autre compte d’exemple)"
+  },
+  {
+   "page": "P8-profil-2fa-desactiver-v2",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "la page sous la fenêtre : le profil du responsable avec la double authentification en service, même écran dessiné pour C. Ferrand (autre compte d’exemple)"
+  },
+  {
+   "page": "P8-profil-2fa-desactiver-v2",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "la page sous la fenêtre : le profil du responsable avec la double authentification en service, même écran dessiné pour C. Ferrand (autre compte d’exemple)"
+  }
+ ]
+}

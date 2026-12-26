@@ -1,0 +1,853 @@
+{
+ "lot": "W20j",
+ "ecrans": [
+  {
+   "id": "E007",
+   "ecran": "Chiffres détaillés d’un graphique du tableau de bord",
+   "page_nouvelle": "N9.8-chiffres-detailles-graphique-tableau-bord",
+   "dossier": "images-module-24",
+   "nb_boutons": 43,
+   "parties": {
+    "09": 9,
+    "19": 3,
+    "20": 9,
+    "23": 7,
+    "24": 15
+   },
+   "depart": {
+    "page": "E9.8-a-faire-de-la-societe",
+    "chemin": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Voir les chiffres",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat (même écran qu’en parties 23 et 24)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-de-la-societe",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-de-la-societe",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-de-la-societe-non-connectee",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-de-la-societe-non-connectee",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-de-la-societe-non-connectee",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-nomination-deja-decidee",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-nomination-deja-decidee",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-nomination-deja-decidee",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "19",
+     "page": "E19.5-a-faire-comptable-don",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "19",
+     "page": "E19.5-a-faire-comptable-don",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "19",
+     "page": "E19.5-a-faire-comptable-don",
+     "libelle": "Voir les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E013",
+   "ecran": "Annulation de la nomination d’un administrateur",
+   "page_nouvelle": "N5.9-annulation-nomination-administrateur",
+   "dossier": "images-module-24",
+   "nb_boutons": 28,
+   "parties": {
+    "05": 3,
+    "07": 1,
+    "09": 1,
+    "11": 4,
+    "12": 1,
+    "19": 1,
+    "20": 2,
+    "21": 1,
+    "23": 2,
+    "24": 8,
+    "25": 4
+   },
+   "depart": {
+    "page": "N5.9-carte-achats-a-verifier",
+    "chemin": "images-module-05/N5.9-carte-achats-a-verifier.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Annuler la nomination",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat (même décision qu’en parties 23, 24 et 11)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "05",
+     "page": "N5.9-achats-a-verifier-liste",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "05",
+     "page": "N5.9-achats-a-verifier-cest-verifie",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "07",
+     "page": "E7.9-tableau-de-bord-de-la-societe-a-faire",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-de-la-societe-non-connectee",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "E11.5-accueil-de-la-societe",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "E11.5-accueil-de-la-societe-fin-d-annee",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "F11.5-valeur-negative-des-graphiques",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "F11.6-achats-ht-du-mois",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "12",
+     "page": "E12.6-a-faire-demenagement",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "19",
+     "page": "E19.5-a-faire-comptable-don",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "N20.4-aucun-compte-a-verifier",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E014",
+   "ecran": "Nomination d’un administrateur gardée",
+   "page_nouvelle": "N5.9-nomination-administrateur-gardee",
+   "dossier": "images-module-24",
+   "nb_boutons": 28,
+   "parties": {
+    "05": 3,
+    "07": 1,
+    "09": 1,
+    "11": 4,
+    "12": 1,
+    "19": 1,
+    "20": 2,
+    "21": 1,
+    "23": 2,
+    "24": 8,
+    "25": 4
+   },
+   "depart": {
+    "page": "N5.9-carte-achats-a-verifier",
+    "chemin": "images-module-05/N5.9-carte-achats-a-verifier.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Garder",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat (même décision qu’en parties 23, 24 et 11)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "05",
+     "page": "N5.9-achats-a-verifier-liste",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "05",
+     "page": "N5.9-achats-a-verifier-cest-verifie",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "07",
+     "page": "E7.9-tableau-de-bord-de-la-societe-a-faire",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "09",
+     "page": "E9.8-a-faire-de-la-societe-non-connectee",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "E11.5-accueil-de-la-societe",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "E11.5-accueil-de-la-societe-fin-d-annee",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "F11.5-valeur-negative-des-graphiques",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "F11.6-achats-ht-du-mois",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "12",
+     "page": "E12.6-a-faire-demenagement",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "19",
+     "page": "E19.5-a-faire-comptable-don",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "N20.4-aucun-compte-a-verifier",
+     "libelle": "Garder",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E030",
+   "ecran": "Confirmation « vérifié après appel » d’une alerte",
+   "page_nouvelle": "N24-confirmation-verifie-apres-appel-alerte",
+   "dossier": "images-module-24",
+   "nb_boutons": 18,
+   "parties": {
+    "1c": 2,
+    "23": 2,
+    "24": 9,
+    "25": 5
+   },
+   "depart": {
+    "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+    "chemin": "images-module-1c/images-module-24-E24.6-a-faire-vue-de-l-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · SAS Mobile Express",
+    "libelle": "Vérifié après appel",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "repris de la partie 24 : aucune page dessinée ne montre ce résultat (même décision qu'en partie 23)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "1c",
+     "page": "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur",
+     "libelle": "Vérifié après appel",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "23",
+     "page": "E23.9-a-faire-societe",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "23",
+     "page": "E23.10-menu-societe-integrations",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "24",
+     "page": "E24.4-menu-societe-abonnement",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "24",
+     "page": "E24.6-a-faire-changement-de-prix",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "24",
+     "page": "E24.6-a-faire-moyen-de-paiement",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "24",
+     "page": "E24.6-a-faire-retard-et-suspension",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "24",
+     "page": "E24.6-a-faire-vue-de-l-administrateur",
+     "libelle": "Vérifié après appel",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "24",
+     "page": "N24.8-changement-de-prix",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "24",
+     "page": "N24.8-prelevement-rejete",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "24",
+     "page": "N24.8-sans-moyen",
+     "libelle": "Vérifié après appel",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E104",
+   "ecran": "Retrait d'une invitation envoyée par le cabinet (confirmation)",
+   "page_nouvelle": "N24.1-retrait-invitation-envoyee-cabinet-confirmation",
+   "dossier": "images-module-24",
+   "nb_boutons": 6,
+   "parties": {
+    "24": 6
+   },
+   "depart": {
+    "page": "R24.1-dossiers-invitations-envoyees-qui-paie",
+    "chemin": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "24",
+     "page": "R24.1-dossiers-invitations-envoyees-qui-paie",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "24",
+     "page": "R24.1-dossiers-invitations-envoyees-qui-paie",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "24",
+     "page": "N24.14-dossiers-invitation-en-attente",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "24",
+     "page": "N24.14-dossiers-invitation-en-attente",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "24",
+     "page": "N24.14-dossiers-invitation-en-attente",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E146",
+   "ecran": "Aperçu du PDF d'une version des conditions générales",
+   "page_nouvelle": "N24.9-apercu-pdf-version-conditions-generales",
+   "dossier": "images-module-24",
+   "nb_boutons": 4,
+   "parties": {
+    "24": 4
+   },
+   "depart": {
+    "page": "E24.9-conditions-generales-abonnement",
+    "chemin": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html",
+    "compte": "",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'aperçu d'un PDF des conditions générales",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "24",
+     "page": "E24.9-conditions-generales-abonnement",
+     "libelle": "PDF",
+     "compte": ""
+    },
+    {
+     "partie": "24",
+     "page": "E24.9-conditions-generales-abonnement",
+     "libelle": "PDF",
+     "compte": ""
+    },
+    {
+     "partie": "24",
+     "page": "E24.9-conditions-generales-abonnement",
+     "libelle": "PDF",
+     "compte": ""
+    }
+   ]
+  },
+  {
+   "id": "E176",
+   "ecran": "Fenêtre « Changer le moyen de paiement » de Cabinet Exemple",
+   "page_nouvelle": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+   "dossier": "images-module-24",
+   "nb_boutons": 3,
+   "parties": {
+    "24": 3
+   },
+   "depart": {
+    "page": "R24.2-accueil-du-cabinet-menu-et-a-faire",
+    "chemin": "images-module-1d/images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Ajouter un moyen de paiement",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "les fenêtres N24.3 ne sont dessinées que pour S. Haddad (SAS Mobile Express)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "24",
+     "page": "N24.1-abonnement-cabinet",
+     "libelle": "Changer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "24",
+     "page": "N24.1-abonnement-cabinet-espace-du-cabinet",
+     "libelle": "Changer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E217",
+   "ecran": "Fenêtre « Changer votre formule et vos options » de Cabinet Exemple",
+   "page_nouvelle": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "dossier": "images-module-24",
+   "nb_boutons": 2,
+   "parties": {
+    "24": 2
+   },
+   "depart": {
+    "page": "N24.1-abonnement-cabinet",
+    "chemin": "images-module-1d/images-module-24-N24.1-abonnement-cabinet.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Changer votre formule et vos options",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "les fenêtres N24.10 ne sont dessinées que pour S. Haddad, l'Hôtel des Tilleuls et Logistique Rivage",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "24",
+     "page": "N24.1-abonnement-cabinet-espace-du-cabinet",
+     "libelle": "Changer votre formule et vos options",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E218",
+   "ecran": "Fenêtre « Passer à l’année » de Cabinet Exemple",
+   "page_nouvelle": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "dossier": "images-module-24",
+   "nb_boutons": 2,
+   "parties": {
+    "24": 2
+   },
+   "depart": {
+    "page": "N24.1-abonnement-cabinet",
+    "chemin": "images-module-1d/images-module-24-N24.1-abonnement-cabinet.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Passer à l’année : 15 % de moins",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre N24.13 n'est dessinée que pour S. Haddad",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "24",
+     "page": "N24.1-abonnement-cabinet-espace-du-cabinet",
+     "libelle": "Passer à l’année : 15 % de moins",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E219",
+   "ecran": "Onglet « Factures de PILIQI » de Cabinet Exemple",
+   "page_nouvelle": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+   "dossier": "images-module-24",
+   "nb_boutons": 2,
+   "parties": {
+    "24": 2
+   },
+   "depart": {
+    "page": "N24.1-abonnement-cabinet",
+    "chemin": "images-module-1d/images-module-24-N24.1-abonnement-cabinet.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Voir les factures de PILIQI",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "l'onglet sans fenêtre n'est dessiné que pour S. Haddad et la Brasserie du Quai (vide) ; les pages N24.6 de l'Hôtel des Tilleuls ont un PDF ouvert",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "24",
+     "page": "N24.1-abonnement-cabinet-espace-du-cabinet",
+     "libelle": "Voir les factures de PILIQI",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E220",
+   "ecran": "Fenêtre « Résilier l’abonnement » de Cabinet Exemple",
+   "page_nouvelle": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "dossier": "images-module-24",
+   "nb_boutons": 2,
+   "parties": {
+    "24": 2
+   },
+   "depart": {
+    "page": "N24.1-abonnement-cabinet",
+    "chemin": "images-module-1d/images-module-24-N24.1-abonnement-cabinet.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Résilier l’abonnement",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "les fenêtres N24.4 ne sont dessinées que pour S. Haddad et l'Hôtel des Tilleuls",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "24",
+     "page": "N24.1-abonnement-cabinet-espace-du-cabinet",
+     "libelle": "Résilier l’abonnement",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E347",
+   "ecran": "Liste des établissements de la Maison Ferrand avec le nouvel établissement créé (société validée : compté dès aujourd'hui)",
+   "page_nouvelle": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+   "dossier": "images-module-24",
+   "nb_boutons": 1,
+   "parties": {
+    "24": 1
+   },
+   "depart": {
+    "page": "E24.5-creation-derniere-etape-apres-la-validation",
+    "chemin": "images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Créer l’établissement",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E348",
+   "ecran": "Liste des établissements de la Maison Ferrand avec le nouvel établissement créé (société à valider : rien n'est facturé)",
+   "page_nouvelle": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+   "dossier": "images-module-24",
+   "nb_boutons": 1,
+   "parties": {
+    "24": 1
+   },
+   "depart": {
+    "page": "E24.5-creation-derniere-etape-avant-la-validation",
+    "chemin": "images-module-1d/images-module-24-E24.5-creation-derniere-etape-avant-la-validation.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Créer l’établissement",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E349",
+   "ecran": "Liste des établissements de la Maison Ferrand après la fermeture de Marigot (Fermés 2)",
+   "page_nouvelle": "N24.5-liste-etablissements-maison-ferrand-apres-fermet",
+   "dossier": "images-module-24",
+   "nb_boutons": 1,
+   "parties": {
+    "24": 1
+   },
+   "depart": {
+    "page": "E24.5-fermer-un-etablissement-fenetre",
+    "chemin": "images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Fermer l’établissement",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E350",
+   "ecran": "Liste des établissements de la Maison Ferrand après la réouverture de Gustavia (Ouverts 5)",
+   "page_nouvelle": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+   "dossier": "images-module-24",
+   "nb_boutons": 1,
+   "parties": {
+    "24": 1
+   },
+   "depart": {
+    "page": "E24.5-rouvrir-un-etablissement-fenetre",
+    "chemin": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Rouvrir l’établissement",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E351",
+   "ecran": "« À faire » après le refus, sans l'entrée, avec « Invitation de Cabinet Exemple refusée. »",
+   "page_nouvelle": "N24.14-faire-apres-refus-sans-entree-avec-invitation-ca",
+   "dossier": "images-module-24",
+   "nb_boutons": 1,
+   "parties": {
+    "24": 1
+   },
+   "depart": {
+    "page": "N24.14-refuser-l-invitation-fenetre",
+    "chemin": "images-module-24/N24.14-refuser-l-invitation-fenetre.html",
+    "compte": "EC E. Collin Propriétaire · SARL Boulangerie des Quais",
+    "libelle": "Refuser l’invitation",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page dessinée ne montre ce résultat ; texte écrit dans cabinets.md (QW14-3) : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E352",
+   "ecran": "« Mon cabinet » de SARL Boulangerie des Quais avec le lien né de l’invitation de Cabinet Exemple",
+   "page_nouvelle": "N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne",
+   "dossier": "images-module-24",
+   "nb_boutons": 1,
+   "parties": {
+    "24": 1
+   },
+   "depart": {
+    "page": "N24.14-changer-votre-formule-prendre-la-complete",
+    "chemin": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html",
+    "compte": "EC E. Collin Propriétaire · SARL Boulangerie des Quais",
+    "libelle": "Enregistrer le changement",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page dessinée ne montre ce résultat ; règle écrite dans cabinets.md (QW14-2) : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E415",
+   "ecran": "Reconnaître ce navigateur, établissement d'un cabinet (fenêtre)",
+   "page_nouvelle": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "dossier": "images-module-2c",
+   "nb_boutons": 1,
+   "parties": {
+    "2c": 1
+   },
+   "depart": {
+    "page": "PR6-postes-reconnus-etablissement-cabinet",
+    "chemin": "images-module-1d/images-module-2c-PR6-postes-reconnus-etablissement-cabinet.html",
+    "compte": "CD Claire D. Propriétaire · Cabinet Exemple",
+    "libelle": "Reconnaître ce navigateur",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre « Reconnaître ce navigateur » n'est dessinée que côté société (PR3) ; un lien de contenu ne passe pas du cabinet à la société [manque pour la maquette seulement]",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E416",
+   "ecran": "Retirer un poste, établissement d'un cabinet (fenêtre)",
+   "page_nouvelle": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "dossier": "images-module-2c",
+   "nb_boutons": 1,
+   "parties": {
+    "2c": 1
+   },
+   "depart": {
+    "page": "PR6-postes-reconnus-etablissement-cabinet",
+    "chemin": "images-module-1d/images-module-2c-PR6-postes-reconnus-etablissement-cabinet.html",
+    "compte": "CD Claire D. Propriétaire · Cabinet Exemple",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre « Retirer un poste » n'est dessinée que côté société (PR4) ; un lien de contenu ne passe pas du cabinet à la société [manque pour la maquette seulement]",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E339",
+   "ecran": "Onglet « Contrôles » du dossier vu par le cabinet, lecture seule, vue de l'administrateur",
+   "page_nouvelle": "N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul",
+   "dossier": "images-module-22",
+   "nb_boutons": 1,
+   "parties": {
+    "22": 1
+   },
+   "depart": {
+    "page": "F21b.2-F15.7-098-administrateur-bande",
+    "chemin": "images-module-1d/images-module-22-F21b.2-F15.7-098-administrateur-bande.html",
+    "compte": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+    "libelle": "Voir tous les contrôles",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le miroir « à l'identique » n'a pas son onglet « Contrôles » dessiné ; seul l'écran du cabinet (17:R17.2-controles) existe, et un lien de contenu ne passe pas du cabinet à la société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E340",
+   "ecran": "Aperçu du récépissé de déclaration préalable (PDF ou photo joint)",
+   "page_nouvelle": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "dossier": "images-module-22",
+   "nb_boutons": 1,
+   "parties": {
+    "22": 1
+   },
+   "depart": {
+    "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+    "chemin": "images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html",
+    "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+    "libelle": "Voir le récépissé",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre ce fichier ouvert ; la règle dit qu'il se joint, se revoit et s'imprime (livre-de-police-et-occasion.md l. 16)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E341",
+   "ecran": "Clôture du livre de police d'un établissement (confirmation)",
+   "page_nouvelle": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "dossier": "images-module-22",
+   "nb_boutons": 1,
+   "parties": {
+    "22": 1
+   },
+   "depart": {
+    "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+    "chemin": "images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html",
+    "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+    "libelle": "Clore",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la clôture d'un livre ; la règle la cite (ouverture, clôture au journal d'audit, livre clos lisible : livre-de-police-et-occasion.md l. 19 et l. 23)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

@@ -1,0 +1,406 @@
+{
+ "partie": "commun/aide-du-logiciel",
+ "ecrans": [
+  {
+   "code": "N26.23",
+   "galerie": "Aide · espace comptable",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-N26.23-aide-comptable.html",
+     "titre": "Aide · espace comptable"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-N26.23-aide-comptable-guide.html",
+     "titre": "Aide · espace comptable · faire la comptabilité pas à pas"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Aide et contact",
+     "Votre compte",
+     "Faire sa comptabilité pas à pas",
+     "Avant de commencer",
+     "Au fil des jours",
+     "Chaque mois",
+     "Les impôts et la paie",
+     "En fin d’année",
+     "Selon votre activité",
+     "À garder sous la main",
+     "Vous ne trouvez pas ?"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Que voulez-vous faire ?",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Effacer la recherche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Importer la banque et classer chaque ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Traiter les pièces du mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Déclarer votre TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Clôturer l’exercice",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Comment mettre en place la double authentification ?",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Faire sa comptabilité pas à pas Le guide que lit aussi votre client : quoi faire à chaque moment de l’année, et quoi écr",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Connexion et mot de passe 7 réponses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Votre profil 18 réponses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "← Toutes les pages",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "1 Choisir qui tient la comptabilité Vous, votre comptable ou un autre logiciel",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "2 Régler votre TVA Régime, rythme des déclarations, options",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "3 Régler votre exercice Sa date de fin et le régime de vos bénéfices",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "4 Ajouter votre compte bancaire Celui de la société, jamais le vôtre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "5 Reprendre votre comptabilité d’avant Le bilan d’ouverture, si la société existait déjà",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "6 Ajouter un fournisseur Son nom, son SIREN et son compte bancaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "7 Ajouter une charge Loyer, électricité, assurance, honoraires…",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "8 Noter un frais ou un trajet Ce que vous avez payé avec votre propre argent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "9 Corriger une charge ou saisir un avoir Une erreur, ou un remboursement du fournisseur",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "10 Enregistrer du matériel Ce que vous gardez plusieurs années",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "11 Importer la banque et classer chaque ligne D’où vient l’argent, où il part",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "12 Vérifier que la banque tombe juste Le rapprochement bancaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "13 Traiter les pièces du mois Factures reçues et écarts de caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "14 Saisir une écriture Ce que PILIQI ne passe pas de lui-même",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "15 Lettrer un compte Relier un paiement à sa facture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "16 Lire vos comptes Grand livre, balance et plan de comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "17 Déclarer votre TVA Où recopier chaque montant, puis noter le dépôt",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "18 Passer les contrôles Ce que PILIQI vérifie, et comment réparer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "19 Estimer l’impôt sur les sociétés Acomptes et solde de l’année",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "20 Noter une échéance ou un dépôt CFE, liasse, impôt déjà payé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "21 Enregistrer la paie Bulletins, cotisations et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "22 Faire les travaux d’inventaire Stock, amortissements, factures à cheval sur deux années",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "23 Clôturer l’exercice Comptes annuels, liasse et clôture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "24 Approuver les comptes et verser un dividende La décision des associés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "25 Télécharger le fichier des écritures Le FEC, demandé en cas de contrôle",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "26 Vous êtes micro-entrepreneur Livre des recettes et registre des achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "27 Vous êtes en profession libérale Recettes, dépenses et déclaration 2035",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "28 Crédit de TVA et prorata Vous récupérez plus de TVA que vous n’en devez",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "29 Ventes à distance dans l’Union La déclaration du guichet unique (OSS)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "30 Les mots de la comptabilité Débit, crédit, brouillard, lettrage… en clair",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "31 Quelle écriture pour quelle opération Apport, emprunt, impôt payé, frais de banque…",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "← Faire sa comptabilité pas à pas",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Toutes les pages",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.23-aide-comptable.html"
+    }
+   ]
+  }
+ ]
+}

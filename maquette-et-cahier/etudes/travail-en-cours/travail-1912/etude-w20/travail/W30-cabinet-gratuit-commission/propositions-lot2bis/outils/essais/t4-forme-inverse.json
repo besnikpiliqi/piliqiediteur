@@ -1,0 +1,10 @@
+[
+ {
+  "fichier": ".claude/rules/methodes-du-cabinet.md",
+  "ligne": 21,
+  "avant": "  - Les modèles d'écritures et les règles d'affectation ne valent que dans la comptabilité d'un dossier (client non lié, ou exercice « Tenue par mon cabinet »), jamais dans celle d'une société, en « Tenue dans PILIQI » comme ailleurs ; la révision vaut pour chaque exercice dont le cabinet tient la comptabilité dans PILIQI, celle de son dossier ou celle de la société ; aucune méthode n'existe pour l'expert-comptable déclaré (décision de Claude, option recommandée, d'après la pratique des cabinets et PCG, art. 1121-1).",
+  "apres": "  - Les modèles d'écritures et les règles d'affectation ne valent que dans la comptabilité d'un dossier (exercice « Tenue par mon cabinet »), jamais dans celle d'une société, en « Tenue dans PILIQI » comme ailleurs ; la révision vaut pour chaque exercice dont le cabinet tient la comptabilité dans PILIQI, celle de son dossier ou celle de la société ; aucune méthode n'existe pour l'expert-comptable déclaré (décision de Claude, option recommandée, d'après la pratique des cabinets et PCG, art. 1121-1). (« une phrase absente de ce fichier » dans `cabinets.md`)",
+  "raison": "essai",
+  "questions": []
+ }
+]

@@ -1,0 +1,44 @@
+Banque
+Annotation de maquette · ne se code pas
+Q10.2 , recommandation appliquée (a) : la société importe ses relevés (CAMT.053, OFX, CFONB 120 ou CSV) ; aucun service extérieur ne synchronise la banque ; le partage « banque en lecture seule » ouvre ces relevés au cabinet (règle : comptabilite.md ).
+Ajout · E10.7 · Banque partagée, mais aucun relevé importé par la société : pas de solde ni d'opération, et la page le dit.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Mon cabinet · Cabinet Exemple
+Banque
+Votre compte professionnel, synchronisé chaque jour.
+Compte courant professionnel · Banque Exemple FR76 •••• •••• •••• 06411
+Aucun relevé importé —
+Partagé avec le cabinet · lecture seule
+Opérations
+La société partage sa banque, mais n'a importé aucun relevé : il n'y a pas encore d'opération à lire.

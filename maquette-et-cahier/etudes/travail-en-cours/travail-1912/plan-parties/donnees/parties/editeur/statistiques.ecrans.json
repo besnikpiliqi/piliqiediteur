@@ -1,0 +1,86 @@
+{
+ "partie": "editeur/statistiques",
+ "ecrans": [
+  {
+   "code": "N25.18",
+   "galerie": "Statistiques",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.18-statistiques-jour.html",
+     "titre": "Statistiques"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.18-statistiques-refus-operateur.html",
+     "titre": "Statistiques : refusé à un opérateur simple"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.18-statistiques-territoires.html",
+     "titre": "Statistiques"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Statistiques",
+     "Tickets par jour",
+     "Factures par jour",
+     "Fonctions prises",
+     "Place et commissions",
+     "Tableau de bord",
+     "Établissements par territoire et par activité",
+     "Comptes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Fonction",
+       "Sociétés"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "TVA en temps réel",
+       "118"
+      ]
+     },
+     {
+      "colonnes": [
+       "Territoire",
+       "Établissements",
+       "Restauration",
+       "Hébergement",
+       "Objets d’occasion"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "Métropole, Corse comprise",
+       "168",
+       "17",
+       "moins de 10",
+       "moins de 10"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Tickets par jour14 derniers jours · nombres de la table des totaux de ventes par jour, tous établissements.20/1122/1124/1126/1128/1130/1102/",
+     "Factures par jour20/1122/1124/1126/1128/1130/1102/12",
+     "Fonctions prisesAu 03/12/2027 · entreprises qui ont pris chacune des huit fonctions.FonctionSociétésTVA en temps réel118Charges156Chiffres c",
+     "Place et commissionsPlace utilisée par toutes les sociétés : 146,3 GoCommissions de novembre 2027, toutes les sociétés : 82 paiements, 16,40",
+     "Établissements par territoire et par activitéUn nombre inférieur à 10 s’affiche « moins de 10 » ; aucun nombre ne se montre ni ne se garde p",
+     "Comptes1 031Comptes actifsmoins de 10Cabinets231Établissements"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.18-statistiques-jour.html"
+    }
+   ]
+  }
+ ]
+}

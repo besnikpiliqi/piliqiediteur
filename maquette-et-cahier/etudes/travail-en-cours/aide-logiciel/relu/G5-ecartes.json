@@ -1,0 +1,19 @@
+{
+ "societe/abonnement": {
+  "Quitter PILIQI": "geste d’un cabinet d’expertise comptable",
+  "Annuler le départ": "geste d’un cabinet d’expertise comptable",
+  "Accepter et continuer": "expliqué par la question ajoutée plus-nouvelles-conditions-generales"
+ },
+ "societe/fonctions-et-options": {
+  "Enregistrer le changement (avec l’invitation du cabinet)": "expliqué par la question ajoutée plus-invitation-de-mon-cabinet",
+  "Refuser l’invitation": "expliqué par la question ajoutée plus-invitation-de-mon-cabinet"
+ },
+ "societe/etablissements": {
+  "Enregistrer": "expliqué par la question ajoutée plus-modifier-fiche-etablissement",
+  "Sauvegarder les modifications": "expliqué par la question ajoutée plus-modifier-fiche-etablissement"
+ },
+ "societe/comptes": {
+  "Accepter la propriété": "expliqué par la question ajoutée plus-on-me-propose-la-propriete",
+  "Refuser la proposition": "expliqué par la question ajoutée plus-on-me-propose-la-propriete"
+ }
+}

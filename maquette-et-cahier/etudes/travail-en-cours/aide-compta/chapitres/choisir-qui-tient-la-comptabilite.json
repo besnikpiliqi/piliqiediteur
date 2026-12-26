@@ -1,0 +1,196 @@
+{
+ "id": "choisir-qui-tient-la-comptabilite",
+ "titre": "Choisir qui tient la comptabilité",
+ "page": "Tenue de l’exercice",
+ "partie": "societe/tenue-de-l-exercice",
+ "moment": "depart",
+ "fonction": "Comptabilité",
+ "seul": "Vous gardez « Tenue dans PILIQI » et vous faites tout vous-même.",
+ "avec": "Vous choisissez la tenue. En « Tenue par mon expert-comptable », lui seul saisit et clôture.",
+ "but": "Pour chaque exercice (votre année comptable), vous dites qui tient les comptes. Sans rien faire, c’est « Tenue dans PILIQI ».",
+ "avant": [
+  "La fonction « Comptabilité » dans votre abonnement",
+  "Votre application d’authentification, pour le code à 6 chiffres",
+  "Pour confier la tenue : un comptable lié à la société, ou déclaré, avec ses accès ouverts"
+ ],
+ "etapes": [
+  "Ouvrez « Tenue de l’exercice » dans le menu de la société.",
+  "Sur la carte de l’exercice voulu, choisissez « Changer la tenue ».",
+  "Cochez une tenue, saisissez le code, puis « Choisir cette tenue »."
+ ],
+ "groupes": [
+  {
+   "t": "Les trois tenues",
+   "champs": [
+    {
+     "c": "Tenue dans PILIQI",
+     "q": "Les écritures (les lignes de vos comptes) se font et se saisissent dans PILIQI. La clôture s’y fait aussi.",
+     "o": "La fenêtre « Changer la tenue ». C’est le choix par défaut.",
+     "e": "Cochée si vous faites vos comptes vous-même",
+     "a": "Un comptable lié ou déclaré, avec ses accès, peut aussi saisir, valider et clôturer."
+    },
+    {
+     "c": "Tenue par mon expert-comptable",
+     "q": "Votre comptable saisit, valide et clôture seul cet exercice. Vous lisez tout à tout moment.",
+     "o": "Il faut un cabinet lié ou un expert-comptable déclaré, avec tous les accès demandés.",
+     "e": "Cochée si vous confiez tout à votre comptable",
+     "a": "S’il manque un accès, la fenêtre dit lequel. Ouvrez-le avant de choisir."
+    },
+    {
+     "c": "Tenue hors de PILIQI",
+     "q": "Vos comptes se tiennent ailleurs. PILIQI n’y saisit rien, ne clôture rien et ne produit aucun FEC.",
+     "o": "Vos écritures de ventes et d’achats se font quand même et s’exportent au format du FEC.",
+     "e": "Cochée si votre comptable tient tout chez lui",
+     "a": "Les « À faire » de la comptabilité disparaissent, sauf ceux de la banque."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "q": "Le code à 6 chiffres qui prouve que c’est bien vous.",
+     "o": "Votre application d’authentification, sur votre téléphone.",
+     "e": "482 913",
+     "a": "Saisissez le code affiché en ce moment."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Qui fait quoi ?",
+   "tete": [
+    "Tenue",
+    "Qui saisit et clôture",
+    "Le FEC (fichier demandé en cas de contrôle)"
+   ],
+   "lignes": [
+    [
+     "Tenue dans PILIQI",
+     "Vous, et votre comptable lié ou déclaré ; votre administrateur coché « Tenir la comptabilité » saisit, sans clôturer",
+     "Produit dans PILIQI"
+    ],
+    [
+     "Tenue par mon expert-comptable",
+     "Votre comptable seul",
+     "Produit par ce comptable"
+    ],
+    [
+     "Tenue hors de PILIQI",
+     "Personne dans PILIQI",
+     "Aucun : un export au format du FEC"
+    ]
+   ]
+  },
+  {
+   "t": "Les accès que demande « Tenue par mon expert-comptable »",
+   "tete": [
+    "Accès",
+    "Ce qu’il faut"
+   ],
+   "lignes": [
+    [
+     "Établissements",
+     "Tous, présents et futurs"
+    ],
+    [
+     "Factures, paiements, avoirs",
+     "Ouverts"
+    ],
+    [
+     "Clôtures de caisse",
+     "Ouvertes"
+    ],
+    [
+     "Factures d’achat et avoirs fournisseur",
+     "Ouverts"
+    ],
+    [
+     "Charges",
+     "Ouvertes"
+    ],
+    [
+     "Banque",
+     "Partagée en lecture seule"
+    ]
+   ]
+  },
+  {
+   "t": "Cas particuliers",
+   "tete": [
+    "Situation",
+    "Ce qui se passe"
+   ],
+   "lignes": [
+    [
+     "Votre comptable est votre salarié",
+     "Un compte d’administrateur de tous les établissements, avec « Tenir la comptabilité » coché dans « Comptes »"
+    ],
+    [
+     "Le lien avec le comptable finit",
+     "L’exercice ouvert revient en « Tenue dans PILIQI », sans toucher aux écritures"
+    ],
+    [
+     "Un exercice déjà clos",
+     "Il garde sa tenue"
+    ],
+    [
+     "Abonnement sans « Comptabilité »",
+     "Chaque exercice est « Tenue hors de PILIQI »"
+    ],
+    [
+     "Entreprise individuelle au régime micro",
+     "Pas de comptabilité à tenir : un livre des recettes et, parfois, un registre des achats"
+    ]
+   ]
+  },
+  {
+   "t": "Quand un expert-comptable est préférable",
+   "tete": [
+    "Votre cas",
+    "Pourquoi"
+   ],
+   "lignes": [
+    [
+     "Première clôture",
+     "Les choix de cette année suivent toutes les autres"
+    ],
+    [
+     "Régime réel normal",
+     "La liasse part seulement par un partenaire EDI"
+    ],
+    [
+     "Salariés, emprunts, ventes à l’étranger, biens d’occasion",
+     "Les règles sont nombreuses et une erreur coûte cher"
+    ],
+    [
+     "Un doute qui revient chaque mois",
+     "Un rendez-vous évite des mois à refaire"
+    ]
+   ]
+  }
+ ],
+ "suite": [
+  "La carte de l’exercice montre sa tenue, depuis quand et qui l’a choisie.",
+  "Chaque mois se fige (ne change plus) d’un geste, ou au plus tard à la fin du mois suivant.",
+  "« Télécharger la description (PDF) » explique comment PILIQI tient vos comptes : gardez-la."
+ ],
+ "regles": [
+  "CPT12",
+  "CPT13",
+  "CPT15",
+  "CPT16",
+  "CPT17",
+  "CPT18",
+  "CPT19",
+  "CPT20",
+  "CPT77",
+  "RMR12",
+  "CCB22",
+  "CEQ109",
+  "CEQ110"
+ ],
+ "ecrans": [
+  "687",
+  "693",
+  "694",
+  "688"
+ ]
+}

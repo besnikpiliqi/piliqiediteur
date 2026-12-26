@@ -1,0 +1,1127 @@
+{
+ "partie": "etablissement/caisse-securisee",
+ "ecrans": [
+  {
+   "code": "E25.9",
+   "galerie": "E25.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/E25.9-attestation-version-majeure-et-signataire.html",
+     "titre": "Attestation de l’éditeur : version majeure et signataire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Attestation de la caisse sécurisée",
+     "Attestation individuelle de l’éditeur",
+     "Attestations de cet établissement",
+     "Volet 2 · signature du représentant légal",
+     "Ce que dit la loi"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Version majeure",
+       "Date d’acquisition",
+       "Établie le",
+       ""
+      ],
+      "exemple": [
+       "2 (versions 2.x)",
+       "–",
+       "À venir",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "att-mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Attestation individuelle de l’éditeurÉtablissementMontreuil · Croix-de-ChavauxSIRET005 569 900 67341Version de PILIQI1.4.0Établie le15/01/20",
+     "Attestations de cet établissementVersion majeureDate d’acquisitionÉtablie le2 (versions 2.x)–À venir1 (versions 1.x)12/03/202715/01/2027Télé",
+     "Volet 2 · signature du représentant légalSignataireS. Haddad, représentant légalÉtatÀ signerVotre mot de passeIl est redemandé pour signer.S",
+     "Ce que dit la loiL’obligation de la caisse sécurisée est celle de l’art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve p"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.9-attestation-version-majeure-et-signataire.html"
+    },
+    {
+     "libelle": "Télécharger l’attestation (PDF)",
+     "sorte": "affiche",
+     "cible": "N25.9 · Aperçu du PDF · attestation individuelle de l’éditeur · PILIQI",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-25/E25.9-attestation-version-majeure-et-signataire.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "mène à",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.9-attestation-version-majeure-et-signataire.html"
+    },
+    {
+     "libelle": "Signer le volet 2",
+     "sorte": "mène à",
+     "cible": "N6.7 · Attestation de la caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.9-attestation-version-majeure-et-signataire.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "E26.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.5-liste-registre-telephone.html",
+     "titre": "« Caisse sécurisée » sur téléphone, en cartes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse sécurisée"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Chaîne",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Tickets",
+       "Factures",
+       "Avoirs",
+       "Paiements",
+       "Clôtures",
+       "Événements"
+      ]
+     },
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Code de l’événement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "AVOIR_EMIS",
+       "CLOTURE_JOURNEE",
+       "FACTURE_EMISE",
+       "OUVERTURE_REGISTRE",
+       "PAIEMENT",
+       "TICKET_EMIS"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Séquence",
+      "864"
+     ],
+     [
+      "Type ou code",
+      "PAIEMENT"
+     ],
+     [
+      "Horodatage",
+      "03/12/2027 à 09:07:35"
+     ],
+     [
+      "Opérateur",
+      "R. Diallo"
+     ],
+     [
+      "Document",
+      "TK-MTR-2027-008192"
+     ],
+     [
+      "Signature",
+      "a4e78b67b3fd…"
+     ]
+    ],
+    "cartes": [
+     "PaiementsSéquence864Type ou codePAIEMENTHorodatage03/12/2027 à 09:07:35OpérateurR. DialloDocumentTK-MTR-2027-008192Signaturea4e78b67b3fd…Aff"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-registre-telephone.html"
+    },
+    {
+     "libelle": "Exporter le journal (CSV)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-registre-telephone.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-registre-telephone.html"
+    },
+    {
+     "libelle": "Vérifier l’intégrité",
+     "sorte": "mène à",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-registre-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.8",
+   "galerie": "E6.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/E6.8-registre-attestation-et-archives.html",
+     "titre": "Caisse sécurisée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.8-registre-chaine-rompue.html",
+     "titre": "Caisse sécurisée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.8-registre-nouveaux-evenements.html",
+     "titre": "Caisse sécurisée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.8-registre-export-xlsx.html",
+     "titre": "Caisse sécurisée · export XLSX",
+     "etat": "sans original (dossier 1d)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.8-registre-fiche-d-une-ligne.html",
+     "titre": "Caisse sécurisée · fiche d’une ligne",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse sécurisée"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Chaîne",
+       "Séquence",
+       "Type ou code",
+       "Horodatage",
+       "Opérateur",
+       "Document",
+       "Signature",
+       "Actions"
+      ],
+      "exemple": [
+       "Paiements",
+       "864",
+       "PAIEMENT",
+       "03/12/2027 à 09:07:35",
+       "R. Diallo",
+       "TK-MTR-2027-008192",
+       "a4e78b67b3fd…",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Chaîne",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Tickets",
+       "Factures",
+       "Avoirs",
+       "Paiements",
+       "Clôtures",
+       "Événements"
+      ]
+     },
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Code de l’événement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "AVOIR_EMIS",
+       "CLOTURE_JOURNEE",
+       "FACTURE_EMISE",
+       "OUVERTURE_REGISTRE",
+       "PAIEMENT",
+       "TICKET_EMIS",
+       "TICKET_REMIS",
+       "TICKET_REIMPRIME",
+       "REGLAGES_CAISSE",
+       "NON_RESIDENT_DECLARE",
+       "VOLET_2_SIGNE"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Paiements · n° 8 603",
+     "intitules": [
+      "Paiements · n° 8 603"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.8-registre-attestation-et-archives.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "E6.8 · Caisse sécurisée · fiche d’une ligne",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/E6.8-registre-attestation-et-archives.html"
+    },
+    {
+     "libelle": "Exporter le journal (CSV)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.8-registre-attestation-et-archives.html"
+    },
+    {
+     "libelle": "Exporter le journal (XLSX)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/images-module-06-E6.8-registre-export-xlsx.html"
+    },
+    {
+     "libelle": "Vérifier l’intégrité",
+     "sorte": "affiche",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/E6.8-registre-attestation-et-archives.html"
+    },
+    {
+     "libelle": "Archives",
+     "sorte": "mène à",
+     "cible": "N6.6 · Archives de la caisse",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/E6.8-registre-attestation-et-archives.html"
+    },
+    {
+     "libelle": "Attestation",
+     "sorte": "mène à",
+     "cible": "N6.7 · Attestation de la caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/E6.8-registre-attestation-et-archives.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1d/images-module-06-E6.8-registre-fiche-d-une-ligne.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-008192",
+     "sorte": "mène à",
+     "cible": "E6.3 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-1d/images-module-06-E6.8-registre-fiche-d-une-ligne.html"
+    }
+   ]
+  },
+  {
+   "code": "EM25.11",
+   "galerie": "EM25.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.11-email-ip-nouvelle.html",
+     "titre": "E-mail : connexion depuis une adresse IP nouvelle",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.11-email-rupture-de-chaine.html",
+     "titre": "E-mail : rupture de la chaîne du journal",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.11-email-ticket-z-non-signe.html",
+     "titre": "E-mail : ticket Z non signé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir l’espace de l’éditeur",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/EM25.11-email-ip-nouvelle.html"
+    }
+   ]
+  },
+  {
+   "code": "F25.10",
+   "galerie": "F25.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/F25.10-attestation-version-majeure.html",
+     "titre": "Attestation : version majeure, pas version du logiciel",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Attestation de la caisse sécurisée",
+     "Attestation individuelle de l’éditeur",
+     "Volet 2 · signature du représentant légal",
+     "Ce que dit la loi"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "att-mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Attestation individuelle de l’éditeurÉtablissementMontreuil · Croix-de-ChavauxSIRET005 569 900 00029Version majeure1 (versions 1.x), mise en",
+     "Volet 2 · signature du représentant légalSignataireS. Haddad, représentant légalÉtatÀ signerVotre mot de passeIl est redemandé pour signer.S",
+     "Ce que dit la loiL’obligation de la caisse sécurisée est celle de l’art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve p"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/F25.10-attestation-version-majeure.html"
+    },
+    {
+     "libelle": "Télécharger l’attestation (PDF)",
+     "sorte": "affiche",
+     "cible": "N25.9 · Aperçu du PDF · attestation individuelle de l’éditeur · PILIQI",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-25/F25.10-attestation-version-majeure.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "mène à",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.10-attestation-version-majeure.html"
+    },
+    {
+     "libelle": "Signer le volet 2",
+     "sorte": "mène à",
+     "cible": "N6.7 · Attestation de la caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/F25.10-attestation-version-majeure.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.9",
+   "galerie": "E25.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.9-pdf-attestation-individuelle-editeur-version-maj.html",
+     "titre": "Aperçu du PDF · attestation individuelle de l’éditeur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Attestation de la caisse sécurisée",
+     "Attestation individuelle de l’éditeur",
+     "Attestations de cet établissement",
+     "Volet 2 · signature du représentant légal",
+     "Ce que dit la loi"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Version majeure",
+       "Date d’acquisition",
+       "Établie le",
+       ""
+      ],
+      "exemple": [
+       "2 (versions 2.x)",
+       "–",
+       "À venir",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "att-mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Attestation individuelle de l’éditeurÉtablissementMontreuil · Croix-de-ChavauxSIRET005 569 900 00029Version de PILIQI1.4.0Établie le15/01/20",
+     "Attestations de cet établissementVersion majeureDate d’acquisitionÉtablie le2 (versions 2.x)–À venir1 (versions 1.x)12/03/202715/01/2027Télé",
+     "Volet 2 · signature du représentant légalSignataireS. Haddad, représentant légalÉtatÀ signerVotre mot de passeIl est redemandé pour signer.S",
+     "Ce que dit la loiL’obligation de la caisse sécurisée est celle de l’art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve p"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Attestation individuelle de l’éditeur",
+     "intitules": [
+      "Aperçu du PDF · Attestation individuelle de l’éditeur",
+      "Attestation individuelle de l’éditeur"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Établissement"
+       ],
+       "exemple": [
+        "Établissement",
+        "Montreuil · Croix-de-Chavaux"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.9-pdf-attestation-individuelle-editeur-version-maj.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "mène à",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.9-pdf-attestation-individuelle-editeur-version-maj.html"
+    },
+    {
+     "libelle": "Signer le volet 2",
+     "sorte": "mène à",
+     "cible": "N6.7 · Attestation de la caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.9-pdf-attestation-individuelle-editeur-version-maj.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E25.9 · Attestation de l’éditeur : version majeure et signataire",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-25/N25.9-pdf-attestation-individuelle-editeur-version-maj.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "N26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-caisse-securisee-panneau-etablissement-vue-fonta.html",
+     "titre": "Caisse sécurisée · L. Fontaine · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-caisse-securisee-panneau-etablissement-vue-s-had.html",
+     "titre": "Caisse sécurisée · S. Haddad · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse sécurisée"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Chaîne",
+       "Séquence",
+       "Type ou code",
+       "Horodatage",
+       "Opérateur",
+       "Document",
+       "Signature",
+       "Actions"
+      ],
+      "exemple": [
+       "Événements",
+       "311",
+       "TICKET_REIMPRIME",
+       "03/12/2027 à 09:12:40",
+       "H. Perrin",
+       "TK-MTR-2027-008192",
+       "1c9ab3f670…",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Chaîne",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Tickets",
+       "Factures",
+       "Avoirs",
+       "Paiements",
+       "Clôtures",
+       "Événements"
+      ]
+     },
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Code de l’événement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "AVOIR_EMIS",
+       "CLOTURE_JOURNEE",
+       "FACTURE_EMISE",
+       "OUVERTURE_REGISTRE",
+       "PAIEMENT",
+       "TICKET_EMIS"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-caisse-securisee-panneau-etablissement-vue-fonta.html"
+    },
+    {
+     "libelle": "Exporter le journal (CSV)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-caisse-securisee-panneau-etablissement-vue-fonta.html"
+    },
+    {
+     "libelle": "Vérifier l’intégrité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-caisse-securisee-panneau-etablissement-vue-fonta.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "F6.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha.html",
+     "titre": "Caisse sécurisée vue par S. Haddad · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Caisse sécurisée"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Chaîne",
+       "Séquence",
+       "Type ou code",
+       "Horodatage",
+       "Opérateur",
+       "Document",
+       "Signature",
+       "Actions"
+      ],
+      "exemple": [
+       "Paiements",
+       "864",
+       "PAIEMENT",
+       "03/12/2027 à 09:07:35",
+       "R. Diallo",
+       "TK-MTR-2027-008192",
+       "a4e78b67b3fd…",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Chaîne",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Tickets",
+       "Factures",
+       "Avoirs",
+       "Paiements",
+       "Clôtures",
+       "Événements"
+      ]
+     },
+     {
+      "libelle": "Du",
+      "type": "date"
+     },
+     {
+      "libelle": "Au",
+      "type": "date"
+     },
+     {
+      "libelle": "Code de l’événement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "AVOIR_EMIS",
+       "CLOTURE_JOURNEE",
+       "FACTURE_EMISE",
+       "OUVERTURE_REGISTRE",
+       "PAIEMENT",
+       "TICKET_EMIS",
+       "TICKET_REMIS",
+       "TICKET_REIMPRIME",
+       "REGLAGES_CAISSE",
+       "NON_RESIDENT_DECLARE",
+       "VOLET_2_SIGNE"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "E6.8 · Caisse sécurisée · fiche d’une ligne",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha.html"
+    },
+    {
+     "libelle": "Exporter le journal (CSV)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.6",
+   "galerie": "N6.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.6-archives-de-la-caisse.html",
+     "titre": "Archives de la caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.6-archives-echec.html",
+     "titre": "Archives de la caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.6-archives-vide.html",
+     "titre": "Archives de la caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.6-fichier-archive-signee-exercice-clos.html",
+     "titre": "Archive signée de l’exercice CLE-MTR-2027-000001 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Archives de la caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Exercice",
+       "Période",
+       "Archive signée",
+       "Produite le",
+       "Conservée jusqu’au",
+       "Vérification"
+      ],
+      "exemple": [
+       "CLE-MTR-2027-000001",
+       "20/03/2027 au 31/12/2027",
+       "18,4 Mo",
+       "01/01/2028 à 00:00",
+       "31/12/2037",
+       "Intègre"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "La première archive se produit à la clôture de votre premier exercice."
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Archive signée · CLE-MTR-2027-000001",
+     "intitules": [
+      "Archive signée · CLE-MTR-2027-000001",
+      "Archive",
+      "Ce que le fichier contient",
+      "Empreinte et signature"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "N6.6 · Archive signée de l’exercice CLE-MTR-2027-000001 · PILIQI",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.6-archives-de-la-caisse.html"
+    },
+    {
+     "libelle": "Vérifier l’archive",
+     "sorte": "affiche",
+     "cible": "N6.6 · Archives de la caisse",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-06/N6.6-archives-de-la-caisse.html"
+    },
+    {
+     "libelle": "Restituer au format de l’administration",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/N6.6-archives-de-la-caisse.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "mène à",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.6-archives-de-la-caisse.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N6.6 · Archives de la caisse",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.6-fichier-archive-signee-exercice-clos.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.7",
+   "galerie": "N6.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.7-attestation-a-signer.html",
+     "titre": "Attestation de la caisse sécurisée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.7-attestation-signee-a-la-main.html",
+     "titre": "Attestation de la caisse sécurisée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.7-attestation-signee.html",
+     "titre": "Attestation de la caisse sécurisée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.7-pdf-attestation-editeur-etablissement.html",
+     "titre": "PDF de l’attestation de l’éditeur · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.7-pdf-volet-2-signe-attestation.html",
+     "titre": "PDF du volet 2 signé de l’attestation · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Attestation de la caisse sécurisée",
+     "Attestation individuelle de l’éditeur",
+     "Volet 2 · signature du représentant légal",
+     "Ce que dit la loi"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "att-mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Attestation individuelle de l’éditeurÉtablissementMontreuil · Croix-de-ChavauxSIRET005 569 900 00029Version de PILIQI1.4.0Établie le15/01/20",
+     "Volet 2 · signature du représentant légalSignataireS. Haddad, représentant légalÉtatÀ signerVotre mot de passeIl est redemandé pour signer.S",
+     "Ce que dit la loiL’obligation de la caisse sécurisée est celle de l’art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve p",
+     "Volet 2 · signature du représentant légalModeSignature à la mainÉtatÀ déposerDéposer le volet 2 signéFichier PDF ou image du volet 2, signé ",
+     "Volet 2 · signature du représentant légalSignataireS. Haddad, représentant légalSigné le15/01/2027 à 10:42ÉtatSignéTélécharger le volet 2 si"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Attestation de la caisse sécurisée",
+     "intitules": [
+      "Attestation de la caisse sécurisée",
+      "Établissement",
+      "Volet 1 · attestation de l’éditeur",
+      "Volet 2 · signature du représentant légal de la société"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Volet 2 signé · attestation de la caisse sécurisée",
+     "intitules": [
+      "Volet 2 signé · attestation de la caisse sécurisée",
+      "Établissement",
+      "Volet 2 · signature du représentant légal de la société"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.7-attestation-a-signer.html"
+    },
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.7-attestation-signee-a-la-main.html"
+    },
+    {
+     "libelle": "Signer le volet 2",
+     "sorte": "affiche",
+     "cible": "N6.7 · Attestation de la caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.7-attestation-a-signer.html"
+    },
+    {
+     "libelle": "Télécharger le volet 2 signé",
+     "sorte": "affiche",
+     "cible": "N6.7 · PDF du volet 2 signé de l’attestation · PILIQI",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.7-attestation-signee.html"
+    },
+    {
+     "libelle": "Télécharger l’attestation (PDF)",
+     "sorte": "affiche",
+     "cible": "N6.7 · PDF de l’attestation de l’éditeur · PILIQI",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.7-attestation-a-signer.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "mène à",
+     "cible": "E6.8 · Caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-06/N6.7-attestation-a-signer.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N6.7 · Attestation de la caisse sécurisée",
+     "partie_cible": "etablissement/caisse-securisee",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.7-pdf-attestation-editeur-etablissement.html"
+    }
+   ]
+  }
+ ]
+}

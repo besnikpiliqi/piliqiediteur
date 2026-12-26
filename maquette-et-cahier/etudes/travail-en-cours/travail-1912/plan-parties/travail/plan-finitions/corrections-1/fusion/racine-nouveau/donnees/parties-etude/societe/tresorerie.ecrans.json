@@ -1,0 +1,219 @@
+{
+ "partie": "societe/tresorerie",
+ "ecrans": [
+  {
+   "code": "E10.4",
+   "galerie": "E10.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/E10.4-tresorerie-sans-releve.html",
+     "titre": "Trésorerie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/E10.4-tresorerie.html",
+     "titre": "Trésorerie",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Trésorerie",
+     "À encaisser et à payer",
+     "Les échéances que PILIQI connaît"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À encaisser et à payerClients professionnels à encaisser9 624,00 €Fournisseurs à payer17 566,80 €TVA de novembre (estimation)10 922,73 €",
+     "Les échéances que PILIQI connaît15déc.CFE 2027 (solde)Échéance notée par la société · avis-cfe-2027.pdf2 940 €Notée20déc.TVA de novembre (CA"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/E10.4-tresorerie-sans-releve.html"
+    },
+    {
+     "libelle": "Aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/E10.4-tresorerie-sans-releve.html"
+    },
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/E10.4-tresorerie-sans-releve.html"
+    },
+    {
+     "libelle": "Semaines à venir",
+     "sorte": "mène à",
+     "cible": "N10.7 · Trésorerie, semaines à venir (avec relevé)",
+     "partie_cible": "societe/tresorerie",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/E10.4-tresorerie-sans-releve.html"
+    }
+   ]
+  },
+  {
+   "code": "F10.3",
+   "galerie": "F10.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/F10.3-tresorerie-estimation-unique.html",
+     "titre": "Trésorerie",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Trésorerie",
+     "À encaisser et à payer",
+     "Les grosses sorties à venir"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À encaisser et à payerClients professionnels à encaisser9 624,00 €Fournisseurs à payer17 566,80 €TVA de novembre (estimation)11 242,73 €Sala",
+     "Les grosses sorties à venir10déc.Remboursement des bonus réparation de novembreDemande déposée sur la plateforme de l’éco-organismeDans 7 jo"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/F10.3-tresorerie-estimation-unique.html"
+    }
+   ]
+  },
+  {
+   "code": "N10.7",
+   "galerie": "N10.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/N10.7-tresorerie-semaines-a-venir-refus-compte.html",
+     "titre": "Trésorerie, semaines à venir (compte sans accès)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve.html",
+     "titre": "Trésorerie, semaines à venir (sans relevé)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.7-tresorerie-semaines-a-venir.html",
+     "titre": "Trésorerie, semaines à venir (avec relevé)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Trésorerie",
+     "Semaines à venir",
+     "Semaine 1",
+     "Semaine 2",
+     "Semaine 3",
+     "Semaine 4",
+     "Semaine 5",
+     "Semaine 6",
+     "Semaine 7",
+     "Semaine 8",
+     "Semaine 9",
+     "Semaine 10",
+     "Semaine 11",
+     "Semaine 12",
+     "Semaine 13"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Cette page n’est pas ouverte à votre compte.",
+     "Semaines à venirImportez un relevé pour voir les semaines à venir.Importer un relevé",
+     "Semaine 1du 29/11 au 05/12/2027Entréesdont 1 353,20 € en retard2 310,00 €Sortiesdont 1 160,40 € en retard4 212,60 €Solde en fin de semaine19",
+     "Semaine 2du 06/12 au 12/12/2027Entrées3 450,00 €Sorties6 480,00 €Solde en fin de semaine196 841,53 €",
+     "Semaine 3du 13/12 au 19/12/2027Entrées1 980,00 €Sortiesdont achats 3 914,20 € et acompte d’impôt sur les sociétés 2 850,00 €6 764,20 €Solde ",
+     "Semaine 4du 20/12 au 26/12/2027Entrées0,00 €Sortiesdont TVA de novembre (CA3 préparée par le cabinet) 17 018,00 €17 018,00 €Solde en fin de ",
+     "Semaine 5du 27/12/2027 au 02/01/2028Entrées1 953,00 €Sorties2 960,00 €Solde en fin de semaine174 032,33 €",
+     "Semaine 6du 03/01 au 09/01/2028Entrées0,00 €Sorties0,00 €Solde en fin de semaine174 032,33 €",
+     "Semaine 7du 10/01 au 16/01/2028Entrées0,00 €Sorties0,00 €Solde en fin de semaine174 032,33 €",
+     "Semaine 8du 17/01 au 23/01/2028Entrées0,00 €Sorties0,00 €Solde en fin de semaine174 032,33 €",
+     "Semaine 9du 24/01 au 30/01/2028Entrées0,00 €Sorties0,00 €Solde en fin de semaine174 032,33 €",
+     "Semaine 10du 31/01 au 06/02/2028Entrées0,00 €Sorties0,00 €Solde en fin de semaine174 032,33 €",
+     "Semaine 11du 07/02 au 13/02/2028Entrées0,00 €Sorties0,00 €Solde en fin de semaine174 032,33 €",
+     "Semaine 12du 14/02 au 20/02/2028Entrées0,00 €Sorties0,00 €Solde en fin de semaine174 032,33 €",
+     "Semaine 13du 21/02 au 27/02/2028Entrées0,00 €Sorties0,00 €Solde en fin de semaine174 032,33 €"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/N10.7-tresorerie-semaines-a-venir-refus-compte.html"
+    },
+    {
+     "libelle": "Aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/N10.7-tresorerie-semaines-a-venir-refus-compte.html"
+    },
+    {
+     "libelle": "Semaines à venir",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/N10.7-tresorerie-semaines-a-venir-refus-compte.html"
+    },
+    {
+     "libelle": "Aujourd’hui",
+     "sorte": "mène à",
+     "cible": "E10.4 · Trésorerie",
+     "partie_cible": "societe/tresorerie",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve.html"
+    },
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/N10.7-tresorerie-semaines-a-venir-sans-releve.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,96 @@
+Changer votre formule et vos options : plus de factures à l'année
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre « Changer votre formule et vos options » de SARL Hôtel des Tilleuls, payée à l'année : de 20 à 40 factures par mois ; état “hausse en cours d'année”
+Ajout · nouvel écran : fenêtre « Changer votre formule et vos options » de SARL Hôtel des Tilleuls, payée à l'année : de 20 à 40 factures par mois ; état « hausse en cours d'année » (abonnements-formules.md l. 41 ; l. 54, l. 57 ; QM168, QM176)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls
+HO HÔTEL DES TILLEULS SIREN 002 233 443
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Intégrations
+Abonnement
+SARL Hôtel des Tilleuls
+Abonnement
+Factures de PILIQI
+Votre abonnement
+Formule Complète · à l'année, jusqu'au 05/02/2028
+Actif
+67,15 € HT par mois, payés à l'année : 805,80 € HT pour douze mois, 15 % de moins compris ; la Complète, avec 1 établissement, 3 comptes et 20 factures compris ; aucune option.
+Vos factures ce mois-ci : 4 sur 20 au 03/12/2027
+Changer votre formule et vos options Revenir au paiement chaque mois
+Votre année
+Du 06/02/2027 au 05/02/2028 · état au 03/12/2027.
+Ligne
+Période
+Jours ou nombre
+HT
+Taux
+Formule Complète · avec Hôtel des Tilleuls HTL · Métropole (siège)
+du 06/02/2027 au 05/02/2028
+12 mois
+805,80 €
+20 %
+Total HT
+805,80 €
+TVA
+161,16 €
+Total TTC
+966,96 €
+Factures au-delà : chaque mois, 0,30 € HT la facture, sans remise, sur une facture du 1er du mois suivant.
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••6620
+Référence unique du mandat (RUM) PLQ-HT-000402
+Signé le 06/02/2027 sur la page de Prestataire d'encaissement (fictif)
+Changer
+Prochaine facture
+L'année se paie d'avance : sa facture part le premier jour de l'année payée et se prélève à son échéance.
+Année payée facture T4W8HN2Q6ZKD9R3V-000001 du 06/02/2027 · 966,96 € TTC · payée le 20/02/2027
+Prochaine année 06/02/2028
+Montant prévu 805,80 € HT, 966,96 € TTC
+Prélèvement prévu 20/02/2028
+Voir les factures de PILIQI
+Votre contrat
+Payé à l'année : la résiliation prend effet à la fin de l'année payée, le 05/02/2028 ; rien n'est remboursé.
+Début 06/02/2027, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé
+Résilier l'abonnement
+Changer votre formule et vos options
+SARL Hôtel des Tilleuls
+Chaque formule a tout ce qu'a celle d'en dessous. Une hausse prend effet le jour même.
+[CHAMP ] Simple 13 € HT Tout ce qu'a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements. 1 compte compris.
+[CHAMP ] Essentielle 25 € HT 2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptation et signature en ligne.
+[CHAMP ] Étendue 45 € HT 3 comptes compris. Ajoute la TVA en temps réel, les charges, les chiffres clés et la trésorerie. Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous
+[CHAMP ] Complète 79 € HT · votre formule 3 comptes compris. Ajoute la comptabilité générale et le paiement par lien. Votre comptable · Votre déclaration de TVA déposée par votre cabinet, après votre accord
+Vos options
+Établissements
+1, dont 1 compris : ils suivent vos établissements ouverts
+Comptes
+3, dont 3 compris : ils suivent votre équipe
+Factures par mois
+40 (aujourd'hui 20)
+Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis.
+Aujourd'hui : 7,27 € HT (8,72 € TTC), pour les 65 jours qui restent de votre année payée, 15 % de moins compris. La facture part aujourd'hui et se prélève le 17/12/2027.
+Dès le 06/02/2028, votre année coûte 846,60 € HT.
+Code de votre application d'authentification
+[CHAMP 482 917]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Enregistrer le changement

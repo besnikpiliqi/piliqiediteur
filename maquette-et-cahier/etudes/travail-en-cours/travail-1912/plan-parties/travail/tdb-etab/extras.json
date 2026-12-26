@@ -1,0 +1,178 @@
+{
+"C21b.1": {
+"n° d’un document de la liste": 5
+},
+"E11.1": {
+"n° d’un document de la liste": 19,
+"nom d’un produit de la liste": 4,
+"BarresLignes": 1
+},
+"E11.2": {
+"Caisse": 1,
+"Nouvelle facture": 1,
+"Nouveau devis": 1,
+"Reprendre": 1,
+"Relancer": 1,
+"Facturer": 1,
+"Toutes les factures": 1,
+"n° d’un document de la liste": 6
+},
+"E12.6": {
+"Nouveau devis": 1,
+"Facture d’achat": 1,
+"Les caisses": 1,
+"Toutes les factures": 1,
+"n° d’un document de la liste": 9,
+"Voir les factures à encaisser": 1,
+"Produits en stock bas": 1,
+"nom d’un produit de la liste": 1,
+"BarresLignes": 1
+},
+"E15.6": {
+"n° d’un document de la liste": 5,
+"nom d’un produit de la liste": 1
+},
+"E19.5": {
+"n° d’un document de la liste": 15,
+"Urgent N (filtre)": 2,
+"En attente N (filtre)": 2,
+"Tout N (filtre)": 1
+},
+"E22.9": {
+"Nouveau devis": 1,
+"Facture d’achat": 1,
+"n° d’un document de la liste": 7,
+"Voir les factures à encaisser": 1,
+"Produits en stock bas": 1,
+"nom d’un produit de la liste": 1,
+"BarresLignes": 1,
+"Ouvrir le jeton": 1,
+"Ouvrir la demande": 1
+},
+"E23.9": {
+"Nouveau devis": 2,
+"Tout N (filtre)": 1,
+"En attente N (filtre)": 1,
+"Facturer": 2,
+"Noter": 2,
+"Reconnecter": 1,
+"n° d’un document de la liste": 10,
+"Produits en stock bas": 2,
+"nom d’un produit de la liste": 2,
+"Voir les avoirs": 2,
+"BarresLignes": 1
+},
+"E3.8": {
+"n° d’un document de la liste": 5
+},
+"E4.1": {
+"n° d’un document de la liste": 5
+},
+"E5.11": {
+"Facture d’achat": 1,
+"n° d’un document de la liste": 5,
+"Produits en stock bas": 1
+},
+"E7.9": {
+"Nouveau devis": 2,
+"n° d’un document de la liste": 14,
+"Tout N (filtre)": 1,
+"En attente N (filtre)": 1
+},
+"E8.10": {
+"Caisse": 3,
+"Tout N (filtre)": 2,
+"En attente N (filtre)": 2,
+"n° d’un document de la liste": 20,
+"Urgent N (filtre)": 1
+},
+"E9.8": {
+"n° d’un document de la liste": 5,
+"nom d’un produit de la liste": 1
+},
+"F11.1": {
+"Nouvelle facture": 3,
+"Nouveau devis": 3,
+"Facture d’achat": 2,
+"Les caisses": 2,
+"n° d’un document de la liste": 20,
+"Voir les factures à encaisser": 2,
+"Produits en stock bas": 2,
+"nom d’un produit de la liste": 4,
+"Tout N (filtre)": 1,
+"En attente N (filtre)": 1,
+"Pour information N (filtre)": 1
+},
+"F11.10": {
+"n° d’un document de la liste": 5
+},
+"F11.2": {
+"n° d’un document de la liste": 11,
+"Tout N (filtre)": 1,
+"En attente N (filtre)": 1,
+"Pour information N (filtre)": 1,
+"Reprendre": 1,
+"Relancer": 1
+},
+"F11.3": {
+"n° d’un document de la liste": 5
+},
+"F12.14": {
+"Caisse": 1,
+"Nouvelle facture": 1,
+"Nouveau devis": 1,
+"Facture d’achat": 1,
+"Les caisses": 1,
+"Toutes les factures": 1,
+"n° d’un document de la liste": 9,
+"Voir les factures à encaisser": 1,
+"Produits en stock bas": 1,
+"nom d’un produit de la liste": 4,
+"Voir → factures": 2,
+"Voir → devis": 2,
+"Voir → achats": 2,
+"Voir → stock": 1,
+"Voir → avoirs": 1,
+"Voir → caisses": 1
+},
+"N15.5": {},
+"N26.1": {},
+"N4.6": {
+"n° d’un document de la liste": 10,
+"case d’une fiche": 4
+},
+"N6.15": {
+"Caisse": 1,
+"Nouvelle facture": 1,
+"Nouveau devis": 1,
+"Facture d’achat": 1,
+"Les caisses": 1,
+"Émettre": 1,
+"Facturer": 1,
+"Valider": 1,
+"n° d’un document de la liste": 7,
+"Voir les factures à encaisser": 1,
+"Produits en stock bas": 1,
+"nom d’un produit de la liste": 1,
+"Voir les avoirs": 1,
+"Voir → factures": 1,
+"Voir → devis": 1,
+"Voir → achats": 1,
+"Voir → stock": 1,
+"Voir → avoirs": 1,
+"Voir → caisses": 1
+},
+"N7.5": {
+"Les caisses": 2,
+"n° d’un document de la liste": 12,
+"Produits en stock bas": 2,
+"nom d’un produit de la liste": 2,
+"filtre de la page (Tout, Preuves à fournir, Déclarations, Bordereaux, À régulariser)": 10,
+"ligne d’un document ou d’un bordereau": 7
+},
+"N9.8": {
+"Facture d’achat": 1,
+"n° d’un document de la liste": 5,
+"Voir les retenues": 1
+}
+}

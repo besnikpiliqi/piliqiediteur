@@ -1,0 +1,73 @@
+Cabinet comptable · déclarer un autre expert-comptable
+Annotation de maquette · ne se code pas
+Ajout · écran 103 derrière la fenêtre qui s'ouvre quand le client déclare un autre expert-comptable alors qu'un cabinet est lié.
+Ajout · même confirmation : le lien avec le cabinet actuel prend fin dès maintenant, ce que chacun garde, code de double authentification (cabinets.md l. 68 et l. 92).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Cabinet comptable
+Votre cabinet : Cabinet Exemple
+SIREN 009900119 · Lyon · inscrit à l'Ordre sous le n° 14-0042871
+Lié depuis le 08/01/2027.
+Ont accès à votre société : Claire D., Paul R., Inès B., Sarah V., Marc L.
+Établissements que voit votre cabinet *
+[CHAMP tous] Tous les établissements, présents et futurs
+[CHAMP selection] Seulement les établissements cochés ci-dessous
+Consulter
+[CASE cochee] Factures : voir toutes celles de l'établissement
+[CASE cochee] Paiements : voir
+[CASE cochee] Avoirs : voir
+[CASE cochee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee] Factures d'achat : voir
+[CASE cochee] Avoirs fournisseur : voir
+[CASE cochee] Charges : voir, ajouter, saisir et valider
+Téléchargement des documents par période
+[CASE] Documents : télécharger les documents par période (ZIP ou CSV)
+Jamais accordé par défaut : vous seul le cochez. Votre cabinet n'y reçoit que les documents que ses autres autorisations lui laissent voir.
+Votre cabinet ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.
+Enregistrer
+Mettre fin au lien
+Déclarer votre expert-comptable
+Votre expert-comptable n'a pas encore d'espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée un compte pour chaque personne que vous nommez, qui choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.
+Déclarer un autre expert-comptable
+Désigner votre cabinet
+Cherchez un cabinet d'expertise comptable vérifié par son SIREN ou par son nom.
+[CHAMP ]
+Votre expert-comptable n'est pas encore sur PILIQI ?
+L'inviter à créer son espace
+Déclarer un autre expert-comptable
+Cabinet comptable · Cabinet Voisin (SIREN 007479900)
+Déclarer un autre expert-comptable met fin dès maintenant au lien avec Cabinet Exemple. Votre cabinet actuel perd tout accès aussitôt. Il garde ses propres travaux ; vous gardez vos pièces, votre comptabilité tenue dans PILIQI, les livrables qu'il vous a remis et les déclarations de TVA déposées pour vous.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.
+Annuler Déclarer

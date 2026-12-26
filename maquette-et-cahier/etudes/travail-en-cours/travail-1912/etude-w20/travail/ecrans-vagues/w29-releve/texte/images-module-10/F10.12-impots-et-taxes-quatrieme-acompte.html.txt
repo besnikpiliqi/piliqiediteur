@@ -1,0 +1,59 @@
+Impôts et taxes
+Annotation de maquette · ne se code pas
+Q10.3 , recommandation appliquée (a) : « Trésorerie » ne montre que ce que PILIQI tient (solde de la banque, espèces des caisses, factures à encaisser, TVA estimée, échéances connues) et « Impôts et taxes » que les échéances notées par la société ou remises par le cabinet lié ; l'impôt sur les sociétés et la CFE passent aux missions du cabinet (règle : comptabilite.md ).
+Correction proposée · F10.12 · Selon l'étude, la page « Impôts et taxes » donne au quatrième acompte d'impôt sur les sociétés un montant sur sa carte d'estimation et un autre dans les échéances. Dans la maquette telle qu'elle est dessinée, les deux montants valent 2 850 € ; l'écart de l'étude (800 € et 3 470 €) n'est pas reproduit, mais la carte d'estimation reste une seconde source du même acompte. Aujourd'hui : la carte « Impôt sur les sociétés 2027 » (estimation, acomptes versés, 4e acompte) et la liste des échéances disent chacune l'acompte n°4, sans qu'aucune règle ne dise laquelle fait foi. Proposé : la carte d'estimation quitte la page (Q10.3 a) ; le quatrième acompte n'a plus qu'un seul montant, celui de l'échéance remise par le cabinet lié.
+Changé · menu : l'entrée « Impôts et taxes », celle de la page ouverte, s'ajoute sous le titre « Finances » et se marque ouverte (nouveau-piliqi.md l. 34 ; comptabilite.md l. 104).
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Retiré · le montant « 2 940 € » de l'échéance « CFE 2027 (solde) » (« Un avis par commune d'implantation · prélèvement à l'échéance ») : une échéance ne porte un montant que d'une déclaration préparée, copiée ou notée, ou d'un calcul d'acompte d'impôt sur les sociétés que le cabinet a remis ; PILIQI n'estime pas la CFE. La ligne garde son intitulé, sa date, son texte et son état, sans montant, comme « TVA de décembre (CA3) · Planifié ». (production-comptable-du-cabinet.md l. 31 ; comptabilite.md l. 104).
+Changé · Côté société, l'estimation est celle du cabinet : « Estimation au 30/11 » devient « Estimation de Cabinet Exemple du 30/11/2027 » (37 887 €) ; « En clair » : « Taux réduit de 15 % jusqu'à 42 500 € de bénéfice pour les PME qui remplissent les conditions, 25 % au-delà. Le cabinet affine l'estimation avant chaque acompte. » devient « Estimation de Cabinet Exemple du 30/11/2027 : impôt 37 887 €, acomptes versés 8 550 €, solde estimé 26 487 € au 15/05/2028. » (37 887 − 8 550 − 2 850 du 4e acompte = 26 487) (missions-du-cabinet.md l. 43 ; missions-du-cabinet.md l. 45 ; donnees-fixes-des-images.md l. 111).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Finances
+Impôts et taxes
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Impôts et taxes
+Les impôts de la société, leurs échéances et leur estimation.
+Impôt sur les sociétés 2027
+Estimation de Cabinet Exemple du 30/11/2027 37 887 €
+Bénéfice fiscal estimé 168 549 €
+Acomptes déjà versés 8 550 €
+4e acompte du 15/12 2 850 €
+En clair Estimation de Cabinet Exemple du 30/11/2027 : impôt 37 887 €, acomptes versés 8 550 €, solde estimé 26 487 € au 15/05/2028.
+Échéances fiscales
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 2 850 € Dans 12 jours
+15 déc. CFE 2027 (solde) Un avis par commune d'implantation · prélèvement à l'échéance Dans 12 jours
+20 déc. TVA de novembre (CA3) Estimation à date · préparée par le cabinet, télétransmise après votre accord 16 309 € Dans 17 jours
+19 janv. 2028 TVA de décembre (CA3) Préparée par le cabinet Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI Planifié
+CFE : un avis par commune
+La cotisation foncière des entreprises est due dans chaque commune où la société a un établissement. Les avis sont dans votre espace professionnel des impôts.

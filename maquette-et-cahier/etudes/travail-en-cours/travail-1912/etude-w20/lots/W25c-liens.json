@@ -1,0 +1,357 @@
+[
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Enregistrer",
+  "cible": "13:R13.1-regime-de-tva-societe-du-cabinet-apres"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Réel normal",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Franchise en base",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Régime simplifié agricole",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Remboursement forfaitaire agricole",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Activité exonérée",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Mensuel",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Trimestriel",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Date d’effet",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Premier choix",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "J’ai opté pour payer la TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "J’ai dépassé un plafond de la franchise",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Date fixée par le service des impôts",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Choisir un fichier",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "Code de votre application d’authentification",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet",
+  "libelle": "À propos du rythme de la CA3",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet-apres",
+  "libelle": "Enregistrer",
+  "cible": "13:R13.1-regime-de-tva-societe-du-cabinet-apres"
+ },
+ {
+  "page": "R13.1-regime-de-tva-societe-du-cabinet-apres",
+  "libelle": "Régime de TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+  "libelle": "Enregistrer",
+  "cible": "13:R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres"
+ },
+ {
+  "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+  "libelle": "Saisir",
+  "cible": "13:R13.1-credit-de-tva-de-depart-societe-du-cabinet"
+ },
+ {
+  "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+  "libelle": "Déclaration",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet",
+  "libelle": "Solde de la déclaration (€)",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.1-credit-de-tva-de-depart-societe-du-cabinet-apres",
+  "libelle": "Modifier mon crédit de TVA",
+  "cible": "13:R13.1-credit-de-tva-de-depart-societe-du-cabinet"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Gérer",
+  "cible": "1b:E1.3-fiche-etablissement-exploitation-du-fonds"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Créer un établissement",
+  "cible": "1:A-creation-etape-1"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Rechercher un établissement",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Tout",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Ouverts",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Fermés",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Métropole",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Autres gestes : Cabinet Exemple · Lyon 2e",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Autres gestes : Cabinet Exemple · Lyon 7e",
+  "cible": "affichage"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Changer de SIRET",
+  "cible": "1b:N1.2-etablissements-changer-de-siret"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Indiquer comme principal",
+  "cible": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Fermer l’établissement",
+  "cible": "24:E24.5-fermer-un-etablissement-fenetre"
+ },
+ {
+  "page": "R13.5-etablissements-societe-du-cabinet",
+  "libelle": "Céder l’établissement",
+  "cible": "19:E19.9-ceder-etablissement"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+  "libelle": "Ajouter le temps",
+  "cible": "17:R17.1-mon-temps-proprietaire-du-cabinet-apres"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+  "libelle": "Corriger",
+  "cible": "17:N17.4-correction-saisie-temps-ligne-semaine-edition"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+  "libelle": "Retirer",
+  "cible": "17:N17.4-retrait-saisie-temps-confirmation"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+  "libelle": "Dossier",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+  "libelle": "Date",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+  "libelle": "Durée",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+  "libelle": "Note",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+  "libelle": "Ajouter le temps",
+  "cible": "17:R17.1-mon-temps-proprietaire-du-cabinet-apres"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+  "libelle": "Corriger",
+  "cible": "17:N17.4-correction-saisie-temps-ligne-semaine-edition"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+  "libelle": "Retirer",
+  "cible": "17:N17.4-retrait-saisie-temps-confirmation"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+  "libelle": "Dossier",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+  "libelle": "Date",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+  "libelle": "Durée",
+  "cible": "affichage"
+ },
+ {
+  "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+  "libelle": "Note",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Enregistrer l’identification",
+  "cible": "09:R9.4-identification-du-client-vigilance-apres"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Choisir un fichier",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Identité légale du client",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Bénéficiaire effectif",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Niveau de risque",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Personne politiquement exposée ou pays listé",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance",
+  "libelle": "Décision",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-identification-du-client-vigilance-apres",
+  "libelle": "Envoyer pour signature",
+  "cible": "17:N17.6-lettre-de-mission-envoyer-au-client-et-versions"
+ },
+ {
+  "page": "R9.4-bilan-d-ouverture-du-dossier",
+  "libelle": "Valider le bilan d’ouverture",
+  "cible": "09:R9.4-bilan-d-ouverture-du-dossier-apres"
+ },
+ {
+  "page": "R9.4-bilan-d-ouverture-du-dossier",
+  "libelle": "Recommencer",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-bilan-d-ouverture-du-dossier",
+  "libelle": "FEC de l’exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-bilan-d-ouverture-du-dossier",
+  "libelle": "Balance (CSV)",
+  "cible": "affichage"
+ },
+ {
+  "page": "R9.4-bilan-d-ouverture-du-dossier",
+  "libelle": "Saisie",
+  "cible": "affichage"
+ }
+]

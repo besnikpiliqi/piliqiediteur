@@ -1,0 +1,731 @@
+{
+ "partie": "commun/recherche",
+ "ecrans": [
+  {
+   "code": "E26.11",
+   "galerie": "E26.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.11-palette-aucun-resultat.html",
+     "titre": "Palette Ctrl K : aucun résultat",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/E26.11-palette-ouverte.html",
+     "titre": "Palette Ctrl K : ouverte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/E26.11-palette-saisie.html",
+     "titre": "Palette Ctrl K : saisie",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "Bonjour H. Perrin",
+     "Aujourd’hui",
+     "Chiffre d’affaires",
+     "À faire",
+     "Dernières ventes",
+     "Factures à encaisser",
+     "Stock à surveiller"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affairesCette semaine depuis lundi7 585,03 € HT 9 102,05 € TTC · 70 factures↓-12 % (en baisse de 12 %) vs semaine dernière, mêmes ",
+     "À faireTout9Urgent1En attente5Pour information3UrgentFactures1 facture en retard de paiementVoirEn attenteFactures2 brouillons de facture à ",
+     "Dernières ventesToutes les facturesTK-MTR-2027-008192Client comptoir · Aujourd’hui à 09:07 · R. Diallo39,80 €PayéeTK-MTR-2027-008191Client c",
+     "Factures à encaisser7 727,32 €restant dû 7 factures, dont 1 en retard (1 353,20 €) En retard 1 353,20 €À échoir 6 374,12 €FAC-MTR-2027-00039",
+     "Stock à surveillerProduits en stock basCarte microSD 128 GoSD-1281seuil 3"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rechercher, aller à…",
+     "intitules": [
+      "Rechercher, aller à…"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Un écran…",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "En attente5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "En savoir plus : aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "En savoir plus : le chiffre d’affaires",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Pour information3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Rechercher, aller à…Aucun résultat",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Rechercher, aller à…FacturesVentes · Montreuil · Croix-de-ChavauxFactures d’achatAchats · Montreuil · Croix-de-ChavauxFa",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-saisie.html"
+    },
+    {
+     "libelle": "Rechercher, aller à…Tableau de bordMontreuil · Croix-de-ChavauxCharges de l’établissementMontreuil · Croix-de-ChavauxLa ",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-ouverte.html"
+    },
+    {
+     "libelle": "Tout9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Urgent1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Caisse",
+     "sorte": "mène à",
+     "cible": "N26.2 · Caisse : 15 minutes avant la maintenance",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Carte microSD 128 Go",
+     "sorte": "mène à",
+     "cible": "E5.2 · Carte microSD 128 Go",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000391",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Facture d’achat",
+     "sorte": "mène à",
+     "cible": "E4.11 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Les caisses",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Produits en stock bas",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-008192",
+     "sorte": "mène à",
+     "cible": "E6.3 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Toutes les factures",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Devis » sur téléphone, en cartes",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures d’achat » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Avoirs » sur téléphone, en cartes",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/les-caisses",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    },
+    {
+     "libelle": "Voir les factures à encaisser",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.11-palette-aucun-resultat.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.2",
+   "galerie": "F26.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html",
+     "titre": "Palette Ctrl K · propriétaire du cabinet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet.html",
+     "titre": "Palette Ctrl K · membre du cabinet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable.html",
+     "titre": "Palette Ctrl K · P. Lucien, responsable · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet.html",
+     "titre": "Palette Ctrl K · Paul R., membre du cabinet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+     "titre": "Palette Ctrl K · S. Haddad, propriétaire · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Maison Ferrand",
+     "Fiche du dossier",
+     "Identité",
+     "Fiscalité",
+     "Mission et équipe",
+     "Social",
+     "Lien avec le client",
+     "Dossier permanent",
+     "Prochaines obligations",
+     "SARL Troc Multimédia",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec «",
+     "Comptabilité",
+     "Banques",
+     "Tableau de bord",
+     "SAS Atelier Morel",
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Cabinet comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "Ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes et achats HT par moisChiffre d’affaires HT par anMarge brute H",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté",
+       "Valeur du stock au coût moyen"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Aires"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "IdentitéDénominationSAS Maison FerrandFormeSAS au capital de 50 000 €SIREN007 788 995Activité47.27H · Commerce de détail spécialisé d’autres",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance vers le 24 du moisiLa date exacte change selon les mois : vérifiez-la",
+     "Mission et équipeTenue de la comptabilité des 5 établissements et TVA mensuelleDéclarations OSS trimestriellesComptes annuels et liasseJurid",
+     "SocialEffectif6 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 04/01/2027FacturesPiècesBanquePaieJuridiqueDésignation par le client, actif depuis le 04/01/2027 · demand",
+     "Dossier permanent7/7Statuts à jourExtrait Kbis de moins de trois moisPièce d’identité du dirigeant et bénéficiaires effectifsLettre de missi",
+     "Prochaines obligations15déc.DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien5 575 €Dans 12 jours15déc.A",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 trimestrielle · échéance le 19 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleL",
+     "Mission et équipeTenue de la comptabilité et TVALivre de police et registre des dépôts contrôlés chaque moisComptes annuels et liassePaie et",
+     "SocialEffectif2 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 01/02/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent6/6Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "Prochaines obligations15déc.0427 DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien13 463 €Dans 12 jours1",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue dans PI",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésPartagés par la société (banque en lecture seule)De",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance le 21 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleLiass",
+     "Mission et équipePrésentation des comptes annuelsPaie et DSN (7 salariés)Juridique annuelHonoraires890 € HT par mois (comptabilité, paie, ju",
+     "SocialEffectif7 salariésPaiePièces de paie et DSN : lues par le gestionnaire de paie et le signataireDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 11/01/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent5/5Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue par mon",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésImportés par le cabinet · « Importer un relevé » (N",
+     "Chiffre d’affaires HT par moisBarresLignesAiresLes ventes HT émises, moins les avoirs émis, mois par mois.0 €74 367 €148 735 €Janv. · CA HT "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rechercher, aller à…",
+     "intitules": [
+      "Rechercher, aller à…"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Un écran…",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "N26.20",
+   "galerie": "N26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate.html",
+     "titre": "Palette Ctrl K · L. Fontaine, administrateur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "Bonjour L. Fontaine",
+     "Aujourd’hui",
+     "Chiffre d’affaires",
+     "À faire",
+     "Dernières ventes",
+     "Factures à encaisser",
+     "Stock à surveiller",
+     "Chiffre d’affaires HT par mois"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affairesCette semaine depuis lundi7 585,03 € HT 9 102,05 € TTC · 70 factures↓-12 % (en baisse de 12 %) vs semaine dernière, mêmes ",
+     "À faireTout9Urgent1En attente5Pour information3UrgentFactures1 facture en retard de paiementVoirEn attenteFactures2 brouillons de facture à ",
+     "Dernières ventesToutes les facturesTK-MTR-2027-008192Client comptoir · Aujourd’hui à 09:07 · R. Diallo39,80 €PayéeTK-MTR-2027-008191Client c",
+     "Factures à encaisser7 727,32 €restant dû 7 factures, dont 1 en retard (1 353,20 €) En retard 1 353,20 €À échoir 6 374,12 €FAC-MTR-2027-00039",
+     "Stock à surveillerProduits en stock basCarte microSD 128 GoSD-1281seuil 3",
+     "Chiffre d’affaires HT par moisBarresLignes Les ventes HT émises, moins les avoirs émis, mois par mois, dans cet établissement. Sur 12 mois :"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rechercher, aller à…",
+     "intitules": [
+      "Rechercher, aller à…"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Un écran…",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "N26.21",
+   "galerie": "N26.21",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur.html",
+     "titre": "Palette Ctrl K · opérateur de l’éditeur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "À traiter",
+     "Alertes",
+     "Aujourd’hui"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À traiterOuvrir « À traiter »2Codes saisiscourriers recommandés1Pièces à examinerdépôts de pièces1Oppositionsse terminent dans 24 heures3Ges",
+     "AlertesChaque alerte nomme la société ; le lien passe par son uuid.Ticket Z non signéSARL Atelier Nord · 3f6b36bb-1b31-43da… · journée du 02",
+     "Aujourd’huiOuvrir les statistiques1 482Ticketshier, 02/12/2027214Factureshiermoins de 10Avoirshier41Sociétés validéesdont 3 cabinetsDes comp"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rechercher, aller à…",
+     "intitules": [
+      "Rechercher, aller à…"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Un écran…",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "N26.8",
+   "galerie": "E26.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable.html",
+     "titre": "Palette Ctrl K · responsable de Lyon · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc.html",
+     "titre": "Palette Ctrl K · vendeur de Vincennes · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MAISON FERRAND"
+     ],
+     [
+      "SIREN",
+      "007 788 995"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type d’activité",
+      "Épicerie fine et cave"
+     ],
+     [
+      "Immatriculation",
+      "RCS Lyon"
+     ],
+     [
+      "N° de TVA",
+      "FR85007788995"
+     ],
+     [
+      "Siège",
+      "102 cours Lafayette, 69003 Lyon"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ],
+     [
+      "Type de société",
+      "Entreprise"
+     ],
+     [
+      "Code d’activité de l’établissement",
+      "47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres "
+     ],
+     [
+      "Activités cochées",
+      "Revente d’articles"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Rechercher, aller à…",
+     "intitules": [
+      "Rechercher, aller à…"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Un écran…",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  }
+ ]
+}

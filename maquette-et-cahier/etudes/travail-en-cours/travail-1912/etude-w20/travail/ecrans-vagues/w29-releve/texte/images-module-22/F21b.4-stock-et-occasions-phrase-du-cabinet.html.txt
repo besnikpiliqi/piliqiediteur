@@ -1,0 +1,123 @@
+Stock et occasions : la phrase sur le cabinet
+Annotation de maquette · ne se code pas
+Changé · l'onglet « Livre de police » n'a plus de nombre : ce nombre compte les rachats sans pièce d'identité, et le livre de Lebrun Mobile n'en a plus aucun, le rachat 2027-147 ayant sa pièce (carte nationale d'identité n° K4TR8N2PX, 09/05/2022, préfecture du Rhône), comme sur les pages du livre corrigées ; l'onglet s'écrit sans nombre, comme sur F21.1-198 et F21.1-202 (livre-de-police-et-occasion.md l. 34).
+Correction proposée · Maquette actuelle (écran unique, « Stock et occasions » de la société, vu par N. Lebrun) : la phrase « Le cabinet contrôle ces registres chaque mois. » contredit la règle.
+Changé · « Le cabinet contrôle ces registres chaque mois. » (app-fin3.js, ligne 583) devient « Le cabinet ne voit pas ces registres : il lit chaque rachat sous « Factures d'achat », avec son bon de rachat signé. » (cabinets.md l. 21).
+F21b.4 · le cabinet ne voit ni la page du livre, ni le registre des objets : il lit un rachat comme une pièce du journal des achats.
+Données fixes · l'écran vient de la maquette actuelle ; le texte corrigé est écrit par Claude d'après la règle citée, à relire ; le tableau est abrégé à 7 lignes sur 46 pour que l'image à 390 px tienne dans la hauteur permise, il n'est pas changé pour le reste.
+Correction · Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Ajouté · entrée « Stock et occasions », ouverte, hors de « Mon cabinet », à la place que lui donne le menu de référence (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a ; nouveau-piliqi.md l. 34).
+Changé · colonne « Statut » : « En stock », écrit sans pastille (3 lignes) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page) ; la précision « depuis N jours » reste à côté de la pastille (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « Statut » : « Vendu », écrit sans pastille (4 lignes) → le même mot dans sa pastille grise (`fi-badge gray`, ou la classe neutre de la page) ; « le JJ/MM » et la précision restent à côté de la pastille (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Stock et occasions
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police et TVA sur marge. Le cabinet ne voit pas ces registres : il lit chaque rachat sous « Factures d'achat », avec son bon de rachat signé.
+Registre des objets 18
+Livre de police
+TVA sur marge
+En stock
+18
+5 900 € au prix d'achat
+Vendus en novembre (marge)
+23
+Marge HT : 1 957 €
+TVA sur marge de novembre
+391,34 €
+Marge TTC × 20/120
+En stock depuis plus de 90 jours
+1
+Dépréciation à étudier
+Registre des objets
+Tous 46
+En stock 18
+Vendus 26
+Objet
+Origine
+Acheté
+Régime
+Statut
+Prix de vente
+TVA sur marge
+Galaxy A53 · 128 Go · bleu Grade B IMEI 354670111679272
+Particulier · livre de police n° 2027-146
+19/11 110,00 €
+TVA sur marge
+Vendu le 30/11 Dans l'établissement
+179,00 €
+11,50 €
+iPhone XR · 64 Go · rouge Grade C IMEI 353912115816703
+Particulier · livre de police n° 2027-150
+30/11 90,00 €
+TVA sur marge
+En stock depuis 3 jours
+—
+—
+Galaxy A52s · 128 Go · noir Grade B IMEI 353912114465593
+Particulier · livre de police n° 2027-138
+30/10 95,00 €
+TVA sur marge
+Vendu le 29/11 Dans l'établissement
+169,00 €
+12,33 €
+Galaxy S22 · 128 Go · vert Grade A IMEI 354670110607464
+Particulier · livre de police n° 2027-149
+29/11 260,00 €
+TVA sur marge
+En stock depuis 4 jours
+—
+—
+Pixel 7 · 128 Go · obsidienne Grade A IMEI 352086140178610
+Particulier · livre de police n° 2027-144
+12/11 230,00 €
+TVA sur marge
+Vendu le 28/11 En ligne
+349,00 €
+19,83 €
+Xiaomi 12 · 256 Go · gris Grade B IMEI 359094144285772
+Particulier · livre de police n° 2027-136
+26/10 160,00 €
+TVA sur marge
+Vendu le 27/11 Dans l'établissement
+249,00 €
+14,83 €
+iPad (9e génération) · 64 Go · Wi-Fi Grade B IMEI 354670115645634
+Particulier · livre de police n° 2027-148
+27/11 170,00 €
+TVA sur marge
+En stock depuis 6 jours
+—
+—
+En clair Chaque téléphone ou objet d'occasion a sa ligne, du rachat à la vente, avec son numéro IMEI ou de série. À la vente, la caisse calcule la TVA sur la marge de l'objet et la transmet dans le Z.

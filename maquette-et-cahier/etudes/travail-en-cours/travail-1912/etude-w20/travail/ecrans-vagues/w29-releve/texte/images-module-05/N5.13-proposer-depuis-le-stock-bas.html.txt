@@ -1,0 +1,85 @@
+Proposer depuis le stock bas
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre “Proposer depuis le stock bas” de la commande à Caisse Pro Solutions ; état “rempli”
+Ajout · nouvel écran : fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions ; état « rempli » ; à 390 px : une ligne par produit (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140))
+Changé · fond : la page de départ prise comme N5.12-nouvelle-commande la montre (titre “Nouvelle commande”, Caisse Pro Solutions choisi, sans les champs ni les lignes de la facture d'achat) (achats-et-stock.md l. 117 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « SD-128 » ; « Ventes des 28 jours 26 » ; « Seuil 3 » ; « Stock 1 » ; « Commandé 0 » ; « Proposé 28 » ; « Ajouter à la commande » (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Commandes
+Créer
+Nouvelle commande
+Commande au fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Proposer depuis le stock bas
+Produits commandés
+Produit
+Quantité
+PU HT indicatif
+Retirer
+Aucune ligne pour le moment.
+Ajouter un produit
+Choisir
+SD-128 · Carte microSD 128 Go
+Enregistrer le brouillon
+Envoyer la commande
+Annuler
+Proposer depuis le stock bas
+Commande à Caisse Pro Solutions
+Produits suivis en stock de ce fournisseur, ni archivés ni d'occasion Proposé = ventes des 28 jours du 05/11 au 02/12/2027, plus le seuil, moins le stock et ce qui est déjà commandé sans être reçu.
+[CASE cochee] SD-128 · Carte microSD 128 Go Ventes des 28 jours 26 · Seuil 3 · Stock 1 · Commandé 0 · Proposé 28
+Annuler Ajouter à la commande

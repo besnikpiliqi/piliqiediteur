@@ -1,0 +1,76 @@
+Nouveau paiement · mode « Paiement en ligne » choisi
+Annotation de maquette · ne se code pas
+Ajout · E6.11 · « Nouveau paiement » avec le mode « Paiement en ligne », choisi par H. Perrin pour SAS Nettoyage Pro Est : rien ne s'y saisit ni ne s'y enregistre ; « Montrer le lien et le QR code » ouvre la fenêtre du lien de la facture choisie, la même que « Lien de paiement » de sa fiche (paiements-et-avoirs.md l. 16 ; integrations-et-paiement-en-ligne.md l. 34).
+Ajout · le lien paie tout le restant dû de la facture choisie, sans montant saisi ; « Paiement en ligne » se choisit seul, une part d'un autre mode s'enregistrant avant ou après (integrations-et-paiement-en-ligne.md l. 34, QW17-3 ; integrations-et-paiement-en-ligne.md l. 49).
+Ajout · le mode s'offre dans la Complète, compte Stripe connecté, à qui peut créer le lien ; il ne se choisit pas à la caisse, où la carte se paie au terminal de l'établissement (integrations-et-paiement-en-ligne.md l. 34, QW17-6 ; paiements-et-avoirs.md l. 16, QW17-1).
+Données fixes · FAC-MTR-2027-000394 (295,10 € TTC, payée 118,04 € par virement le 27/11/2027, restant dû 177,06 €) et son lien ouvert le 19/11/2027, comme images-module-23-E23.1-fiche-facture-fenetre-lien-cree ; compte Stripe connecté le 15/11/2027.
+Repris · l'en-tête, le menu, la page « Nouveau paiement » et ses cadres « Ajout » de images-module-06-E6.11-paiement-titres-restaurant-et-bulle, avec les corrections que dit sa bande.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Créer
+Nouveau paiement
+Encaisser un acompte
+Paiement
+Client *
+Choisir
+Place de marché en ligne
+SAS Nettoyage Pro Est
+Opérateur Mobile Exemple
+Éco-organisme (bonus réparation)
+Atelier Mobile Bruxelles SRL
+Mode de paiement *
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Titres-restaurant
+Chèques-vacances
+Paiement en ligne
+Le client paie par carte, sur la page de Stripe, en scannant le QR code du lien avec son téléphone ou depuis l'e-mail qui le lui envoie. Rien ne s'enregistre ici : PILIQI enregistre le paiement dès que Stripe le confirme. Une part payée dans un autre mode s'enregistre avant ou après : le lien propose ce qui reste dû.
+Facture à payer en ligne
+Choisissez la facture : le lien paie tout son restant dû, sans montant à saisir.
+Facture
+Échéance
+Reste dû
+[CHAMP ]
+FAC-MTR-2027-000394
+03/01/2028
+177,06 €
+Montrer le lien et le QR code
+Annuler

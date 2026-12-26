@@ -1,0 +1,69 @@
+Don validé, attestation jointe · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Don validé, attestation jointe : la fiche du don CAS-MTR-2027-0003 après « Joindre l'attestation » : la puce « Attestation attendue » devient « Attestation jointe » et le bouton disparaît (achats-et-stock.md l. 80).
+Ajout · le don attend l'attestation du bénéficiaire ; une attestation annuelle peut couvrir plusieurs fiches ; PILIQI ne reverse rien de lui-même (achats-et-stock.md l. 80).
+Ajout · chaque pièce jointe s'inscrit au journal d'audit de la société (achats-et-stock.md l. 81).
+Données fixes · le nom du fichier de l'attestation est un exemple ; le reste est celui de la fiche d'avant.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Comptages et casses
+Don
+Don
+Validée le 20/11/2027 par H. Perrin
+L'attestation du bénéficiaire est jointe : Association Solidarité 93, don n° CAS-MTR-2027-0003.
+Fiche de casse
+Numéro CAS-MTR-2027-0003
+Motif Don
+Date 20/11/2027
+Bénéficiaire Association Solidarité 93
+Type Association ou fondation reconnue d'utilité publique
+Attestation attestation-solidarite-93-2027.pdf
+État Attestation jointe
+Lignes
+Produit
+Quantité sortie
+En stock
+Coût moyen
+Valeur HT
+Coque silicone iPhone 15 COQ-IP15
+6
+31
+8,6200 €
+51,72 €
+Aucune TVA à reverser : don à une association reconnue d'utilité publique.
+Valeur au coût de revient, pour votre réduction d'impôt : 51,72 €

@@ -1,0 +1,729 @@
+{
+ "partie": "17",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+   "index": 25,
+   "libelle": "Honoraires à facturer",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R17.2-revision-cycles-et-visas",
+   "index": 39,
+   "libelle": "Viser au niveau 2",
+   "cible": "R17.2-revision-cycles-et-visas",
+   "raison": "le visa posé réécrit la même page de révision (état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "R17.3-declaration-2035-noter-le-depot",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "R17.3-declaration-2035-preparee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "R17.3-declaration-2035-noter-le-depot",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "R17.3-declaration-2035-preparee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "R17.5-echeancier-chef-de-mission",
+   "index": 37,
+   "libelle": "Vingt jours précédents",
+   "cible": "R17.5-echeancier-etats-et-natures",
+   "raison": "décale la fenêtre de l'échéancier : la fenêtre précédente est dessinée pour le même compte (états et natures) ; c'est l'état le plus proche, les fenêtres de vingt jours exactes ne sont pas toutes dessinées"
+  },
+  {
+   "page": "R17.5-echeancier-chef-de-mission",
+   "index": 38,
+   "libelle": "Vingt jours suivants",
+   "cible": "R17.5-echeancier-dates-2028-a-confirmer",
+   "raison": "décale la fenêtre de l'échéancier : la fenêtre suivante est dessinée pour le même compte (dates 2028 à confirmer) ; c'est l'état le plus proche, les fenêtres de vingt jours exactes ne sont pas toutes dessinées"
+  },
+  {
+   "page": "R17.5-echeancier-dates-2028-a-confirmer",
+   "index": 32,
+   "libelle": "Vingt jours précédents",
+   "cible": "R17.5-echeancier-chef-de-mission",
+   "raison": "décale la fenêtre de l'échéancier : la fenêtre précédente est dessinée pour le même compte (fenêtre du 01/12) ; c'est l'état le plus proche, les fenêtres de vingt jours exactes ne sont pas toutes dessinées"
+  },
+  {
+   "page": "R17.5-echeancier-etats-et-natures",
+   "index": 33,
+   "libelle": "Vingt jours suivants",
+   "cible": "R17.5-echeancier-chef-de-mission",
+   "raison": "décale la fenêtre de l'échéancier : la fenêtre suivante est dessinée pour le même compte (fenêtre du 01/12) ; c'est l'état le plus proche, les fenêtres de vingt jours exactes ne sont pas toutes dessinées"
+  },
+  {
+   "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "index": 19,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "index": 21,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "index": 19,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-credit-tva-depart-champ-edition",
+   "index": 19,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-credit-tva-depart-champ-edition",
+   "index": 21,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-credit-tva-depart-champ-edition-apres",
+   "index": 19,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 18,
+   "libelle": "Valider les 3 charges",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "les charges validées réécrivent la même page (état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 170,
+   "libelle": "Valider",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 172,
+   "libelle": "Valider",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 174,
+   "libelle": "Valider",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "index": 8,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "index": 18,
+   "libelle": "Valider les 3 charges",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "les charges validées réécrivent la même page (état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+   "index": 8,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+   "index": 18,
+   "libelle": "Valider les 3 charges",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "les charges validées réécrivent la même page (état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+   "index": 168,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+   "index": 169,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+   "index": 8,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres",
+   "index": 8,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-suppression-charge-confirmation",
+   "index": 8,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-suppression-charge-confirmation-apres",
+   "index": 8,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-apercu-piece-charge",
+   "index": 8,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F17.12-R14.2-charges-collaboratrice",
+   "index": 55,
+   "libelle": "Valider",
+   "cible": "F17.12-R14.2-charges-collaboratrice",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-R14.2-charges-collaboratrice",
+   "index": 62,
+   "libelle": "Valider",
+   "cible": "F17.12-R14.2-charges-collaboratrice",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 42,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 44,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 46,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 48,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 50,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 52,
+   "libelle": "Modifier",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 57,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 59,
+   "libelle": "Modifier",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 42,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 44,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 46,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 48,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 50,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 52,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 57,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 59,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F17.12-R14.2-renvoyer-une-charge",
+   "index": 55,
+   "libelle": "Valider",
+   "cible": "F17.12-R14.2-renvoyer-une-charge",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-R14.2-renvoyer-une-charge",
+   "index": 62,
+   "libelle": "Valider",
+   "cible": "F17.12-R14.2-renvoyer-une-charge",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.22-F15.6-098-poser-une-question",
+   "index": 67,
+   "libelle": "Fermer",
+   "cible": "F17.22-F15.7-098-administrateur",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "F17.22-F15.6-098-poser-une-question",
+   "index": 68,
+   "libelle": "Annuler",
+   "cible": "F17.22-F15.7-098-administrateur",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "index": 39,
+   "libelle": "Valider",
+   "cible": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "index": 40,
+   "libelle": "Valider",
+   "cible": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.1-cloture-etape-4-revision-visee",
+   "index": 44,
+   "libelle": "Viser au niveau 3",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "le visa posé réécrit la même page de révision (état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.1-cloture-etape-6-cloture-definitive",
+   "index": 46,
+   "libelle": "Fermer",
+   "cible": "N17.1-cloture-etape-5-comptes-arretes",
+   "raison": "la fenêtre se ferme sur l'étape 6 sans fenêtre, non dessinée : l'étape d'où l'on vient est l'état le plus proche (même dossier et même compte)"
+  },
+  {
+   "page": "N17.1-cloture-etape-6-cloture-definitive",
+   "index": 47,
+   "libelle": "Annuler",
+   "cible": "N17.1-cloture-etape-5-comptes-arretes",
+   "raison": "la fenêtre se ferme sur l'étape 6 sans fenêtre, non dessinée : l'étape d'où l'on vient est l'état le plus proche (même dossier et même compte)"
+  },
+  {
+   "page": "N17.2-noter-le-depot-de-la-liasse",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "N17.2-liasse-preparee",
+   "raison": "la liasse sous la fenêtre, avant le dépôt, est dessinée à l'état « préparée » (page d'où l'on vient)"
+  },
+  {
+   "page": "N17.2-noter-le-depot-de-la-liasse",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "N17.2-liasse-preparee",
+   "raison": "la liasse sous la fenêtre, avant le dépôt, est dessinée à l'état « préparée » (page d'où l'on vient)"
+  },
+  {
+   "page": "N17.3-fenetre-composer-la-plaquette",
+   "index": 22,
+   "libelle": "0719 Boulangerie des Quais",
+   "cible": "R17.1-tva-dossier-non-lie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.3-remettre-au-client",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "N17.3-livrables-composer-et-attestation",
+   "raison": "les livrables sous la fenêtre sont dessinés à l'état « composer » (page d'où l'on vient)"
+  },
+  {
+   "page": "N17.3-remettre-au-client",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N17.3-livrables-composer-et-attestation",
+   "raison": "les livrables sous la fenêtre sont dessinés à l'état « composer » (page d'où l'on vient)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 26,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 30,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 32,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 34,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 36,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 26,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 27,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 30,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 32,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 33,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 34,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 35,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 36,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 37,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.5-honoraires-facturer-apres-emission-cinq-factures",
+   "index": 23,
+   "libelle": "0719 Boulangerie des Quais",
+   "cible": "R17.1-tva-dossier-non-lie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.5-honoraires-emettre-une-facture",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la liste des honoraires sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N17.5-honoraires-emettre-une-facture",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la liste des honoraires sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N17.5-honoraires-emettre-une-facture",
+   "index": 43,
+   "libelle": "Émettre la facture",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la ligne traitée quitte la liste : retour à la liste des honoraires à facturer, même compte (au plus proche)"
+  },
+  {
+   "page": "N17.5-honoraires-mettre-de-cote",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la liste des honoraires sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N17.5-honoraires-mettre-de-cote",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la liste des honoraires sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N17.5-honoraires-mettre-de-cote",
+   "index": 43,
+   "libelle": "Mettre de côté",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la ligne traitée quitte la liste : retour à la liste des honoraires à facturer, même compte (au plus proche)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-signer-pour-le-cabinet",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "N17.6-lettre-de-mission-modele-et-rubriques",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-signer-pour-le-cabinet",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "N17.6-lettre-de-mission-modele-et-rubriques",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-deposer-hors-de-piliqi",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "la mission du client non lié avant le dépôt n'est pas dessinée ; l'état dessiné le plus proche, sans le dépôt fait, est la synthèse du même dossier et du même compte"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-deposer-hors-de-piliqi",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "la mission du client non lié avant le dépôt n'est pas dessinée ; l'état dessiné le plus proche, sans le dépôt fait, est la synthèse du même dossier et du même compte"
+  },
+  {
+   "page": "N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 46,
+   "libelle": "Fermer",
+   "cible": "F17.12-F17.13-097-mission-et-honoraires-factures",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 47,
+   "libelle": "Fermer",
+   "cible": "F17.12-F17.13-097-mission-et-honoraires-factures",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-reglages-fiscaux-comptes-de-paiement-des-impots",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "raison": "« Retirer » le compte courant •••• 7305 : même fenêtre que pour le compte •••• 1190, autres données (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N17.8-ajouter-un-compte-de-paiement-des-impots",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "raison": "« Retirer » le compte courant •••• 7305 : même fenêtre que pour le compte •••• 1190, autres données (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-compte-et-montant",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E17.1-tva-de-la-societe-rejetee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-paiement-partiel",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E17.1-tva-de-la-societe-rejetee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-sans-compte",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E17.1-tva-de-la-societe-rejetee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-accord-sur-une-rectificative-a-la-baisse",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E17.1-tva-de-la-societe-rejetee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "raison": "« Retirer » le compte courant •••• 7305 : même fenêtre que pour le compte •••• 1190, autres données"
+  },
+  {
+   "page": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "index": 31,
+   "libelle": "Fermer",
+   "cible": "N17.8-reglages-fiscaux-comptes-de-paiement-des-impots",
+   "raison": "« Fermer » : la page des réglages sous la fenêtre (avec ses boutons « Modifier », cachés derrière la fenêtre)"
+  },
+  {
+   "page": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "index": 32,
+   "libelle": "Annuler",
+   "cible": "N17.8-reglages-fiscaux-comptes-de-paiement-des-impots",
+   "raison": "« Annuler » : la page des réglages sous la fenêtre (avec ses boutons « Modifier », cachés derrière la fenêtre)"
+  },
+  {
+   "page": "N17.8-compte-de-paiement-retire",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "raison": "« Retirer » le compte courant •••• 7305, le seul qui reste : la fenêtre « Retirer un compte de paiement des impôts », dessinée pour le compte •••• 1190 (autres données)"
+  },
+  {
+   "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+   "index": 19,
+   "libelle": "Fermer",
+   "cible": "N17.10-impots-et-taxes-expert-comptable-declare",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N17.10-impots-et-taxes-expert-comptable-declare",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "Q17.7-arreter-les-comptes-option-a",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "la page sous la fenêtre n'est pas dessinée ; les contrôles de la comptabilité du même propriétaire (où l'on arrête les comptes) en sont le plus proche"
+  },
+  {
+   "page": "Q17.7-arreter-les-comptes-option-a",
+   "index": 43,
+   "libelle": "Annuler",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "la page sous la fenêtre n'est pas dessinée ; les contrôles de la comptabilité du même propriétaire (où l'on arrête les comptes) en sont le plus proche"
+  }
+ ]
+}

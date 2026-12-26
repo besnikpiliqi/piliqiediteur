@@ -1,0 +1,69 @@
+Ajouter un trajet
+Annotation de maquette · ne se code pas
+Nouvel écran · “Ajouter un trajet” de N. Roux ; état “vide”
+Ajout · nouvel écran : « Ajouter un trajet » de N. Roux ; état « vide » ; à 390 px : une colonne (charges-et-tva.md l. 50 à l. 54 ; outillage.md l. 61)
+Changé · en-tête et menu de N. Roux, vendeur de Montreuil · Croix-de-Chavaux, ceux de images-module-10/N10.4-mes-notes-de-frais.html (donnees-fixes-des-images.md l. 189) (donnees-fixes-des-images.md l. 156)
+Changé · « Déposer une note de frais » → « Ajouter un trajet » ; Retiré · les champs de la note de frais (charges-et-tva.md l. 50 et l. 52)
+Ajout · textes de cet état : « Ajouter un trajet » ; « Kilomètres déjà indemnisés cette année hors de PILIQI » (charges-et-tva.md l. 50 à l. 54 ; outillage.md l. 61)
+P PILIQI Établissement
+Rechercher Ctrl K
+NR N. Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Mes notes de frais
+Montreuil · Croix-de-Chavaux
+Ajouter un trajet
+Mes notes
+Date
+Objet
+Montant TTC
+Pièce
+État
+02/12/2027
+Repas avec un client, Lyon
+48,60 €
+ticket-restaurant-0212.pdf
+À valider
+28/11/2027
+Billet de train Paris-Lyon
+La date du voyage ne figure pas sur la pièce.
+86,00 €
+billet-train-2811.pdf
+Renvoyée Remplacer la pièce
+25/11/2027
+Parking de la gare de Lyon
+14,50 €
+parking-2511.jpg
+À valider
+12/11/2027
+Taxi aéroport
+52,00 €
+taxi-1211.pdf
+À valider
+Ajouter un trajet
+Montreuil · Croix-de-Chavaux
+Véhicule
+Peugeot 208 · 5 CV · GE-418-KT
+Date du trajet
+[CHAMP ]
+Kilomètres
+[CHAMP ]
+Départ
+[CHAMP ]
+Arrivée
+[CHAMP ]
+Motif
+[CHAMP ]
+[CASE] Aller et retour
+Kilomètres déjà indemnisés cette année hors de PILIQI
+[CHAMP ]
+Avant votre premier trajet de 2027 pour ce véhicule : saisis une seule fois, ils ne changent plus ensuite.
+Le montant se calcule une seule fois, à la validation, au dernier barème publié à la date du trajet ; la carte grise du véhicule est exigée pour valider.
+Annuler Déposer le trajet

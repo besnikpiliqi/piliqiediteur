@@ -1,0 +1,475 @@
+{
+ "partie": "commun/fichiers-recus-et-place",
+ "ecrans": [
+  {
+   "code": "C23",
+   "galerie": "Dépôt d’une pièce refusé, place pleine · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html",
+     "titre": "Dépôt d’une pièce refusé, place pleine · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture d’achat ACH-LY2-2028-000004",
+     "Facture d’achat",
+     "Produits reçus",
+     "TVA par taux",
+     "Totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Produit",
+       "Quantité",
+       "PU HT",
+       "TVA",
+       "Total HT",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "EMB-SAC",
+       "Sacs kraft, carton de 1 000",
+       "7",
+       "99,50 €",
+       "20 %",
+       "696,50 €",
+       "Retourner ce produit"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Base HT",
+       "TVA"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "20 %",
+       "1 786,64 €",
+       "357,33 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "ACH-LY2-2028-000004"
+     ],
+     [
+      "Statut",
+      "Validée"
+     ],
+     [
+      "Source",
+      "Saisie manuelle"
+     ],
+     [
+      "Fournisseur",
+      "Emballages du Rhône"
+     ],
+     [
+      "N° du bon de livraison",
+      "BL-2201"
+     ],
+     [
+      "Date du bon de livraison",
+      "07/01/2028"
+     ],
+     [
+      "Validée le",
+      "07/01/2028"
+     ],
+     [
+      "Pièce du fournisseur",
+      "Manquante"
+     ],
+     [
+      "Saisie par",
+      "E. Collin"
+     ],
+     [
+      "Total HT",
+      "1 786,64 €"
+     ],
+     [
+      "Total TVA",
+      "357,33 €"
+     ],
+     [
+      "Total TTC",
+      "2 143,97 €"
+     ],
+     [
+      "Escompte déduit sur la facture",
+      "—"
+     ],
+     [
+      "Total après avoirs fournisseur",
+      "2 143,97 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Joindre la facture",
+     "intitules": [
+      "Joindre la facture"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "N° de la facture du fournisseur",
+       "type": "text",
+       "nom": "j-num"
+      },
+      {
+       "libelle": "Date de la facture du fournisseur",
+       "type": "text",
+       "nom": "j-date"
+      },
+      {
+       "libelle": "Échéance",
+       "type": "text",
+       "nom": "j-ech"
+      },
+      {
+       "libelle": "Total HT de la facture",
+       "type": "text",
+       "nom": "j-ht"
+      },
+      {
+       "libelle": "Total TVA de la facture",
+       "type": "text",
+       "nom": "j-tva"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Factures d’achat",
+     "sorte": "mène à",
+     "cible": "E5.4 · Factures d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html"
+    },
+    {
+     "libelle": "Joindre la facture",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000092",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html"
+    },
+    {
+     "libelle": "Créer un avoir fournisseur",
+     "sorte": "mène à",
+     "cible": "F5.8 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html"
+    },
+    {
+     "libelle": "Retourner ce produit",
+     "sorte": "mène à",
+     "cible": "F5.8 · Facture d’achat ACH-MTR-2027-000088",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000092",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E5.6 · Facture d’achat ACH-MTR-2027-000092",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html"
+    }
+   ]
+  },
+  {
+   "code": "C23b",
+   "galerie": "Dépôt d’une pièce refusé, place pleine · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-C23b-depot-refuse-place-pleine-espace-de-la-societe.html",
+     "titre": "Dépôt d’une pièce refusé, place pleine · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Charges",
+     "Charges de janvier 2028"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "État",
+       "Type et date",
+       "Fournisseur et n°",
+       "Établissement",
+       "TTC",
+       "TVA déductible",
+       "Gestes"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Aucune charge en janvier 2028."
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Année 2028",
+       "Année 2027"
+      ]
+     },
+     {
+      "libelle": "Vue",
+      "type": "select",
+      "choix": [
+       "Toutes les charges",
+       "À valider"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Toute la société et tous les établissements",
+       "Boulangerie des Quais · Lyon 2e",
+       "Boulangerie des Quais · Villeurbanne"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Charges validées en 2028",
+      "0,00 €"
+     ],
+     [
+      "TVA récupérée",
+      "0,00 €"
+     ],
+     [
+      "À valider",
+      "0"
+     ]
+    ],
+    "cartes": [
+     "Charges validées en 20280,00 €Hors taxes · aucune charge validéeTVA récupérée0,00 €Sur les charges validéesÀ valider0aucune charge"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter une charge",
+     "intitules": [
+      "Ajouter une charge"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Glissez-déposez vos fichiers ou Parcourir",
+       "type": "file",
+       "nom": "piece"
+      },
+      {
+       "libelle": "Type de charge*Matières premières et fournituresAutres approvisionnementsLoyerÉlectricitéGazEauTélép",
+       "type": "select",
+       "nom": "ty",
+       "choix": [
+        "Matières premières et fournitures",
+        "Autres approvisionnements",
+        "Loyer",
+        "Électricité",
+        "Gaz",
+        "Eau",
+        "Téléphone et internet",
+        "Assurances",
+        "Honoraires",
+        "Entretien et réparations",
+        "Fournitures",
+        "Carburant"
+       ],
+       "obligatoire": true
+      },
+      {
+       "libelle": "FournisseurTexte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de ",
+       "type": "text",
+       "nom": "four"
+      },
+      {
+       "libelle": "N° de la pièceFacultatif pour un ticket.",
+       "type": "text",
+       "nom": "num"
+      },
+      {
+       "libelle": "Date de la pièce*",
+       "type": "text",
+       "nom": "dt",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Date de paiement",
+       "type": "text",
+       "nom": "dp"
+      },
+      {
+       "libelle": "Mois de TVA proposéCalculé par défaut depuis les dates ; il se confirme à la validation.",
+       "type": "text",
+       "nom": "mtva"
+      },
+      {
+       "libelle": "Établissement concerné",
+       "type": "select",
+       "nom": "mg",
+       "choix": [
+        "Toute la société",
+        "Boulangerie des Quais · Lyon 2e",
+        "Boulangerie des Quais · Villeurbanne"
+       ]
+      },
+      {
+       "libelle": "Autoliquidation Autoliquidation : la ligne se saisit HT ; sa TVA est due en entier et se déduit selo",
+       "type": "select",
+       "choix": [
+        "Aucune",
+        "Service d’un prestataire établi hors de France",
+        "Bien expédié d’un autre pays de l’Union",
+        "Bien ou service situé en France, fournisseur non é",
+        "Sous-traitance de travaux (la pièce porte « Autoli"
+       ]
+      },
+      {
+       "libelle": "Fournisseur qui a opté pour les débits",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Véhicule utilitaire (100 %)",
+       "type": "checkbox",
+       "nom": "util"
+      },
+      {
+       "libelle": "Taux*",
+       "type": "select",
+       "choix": [
+        "20 %",
+        "13 %",
+        "10 %",
+        "8,5 %",
+        "5,5 %",
+        "2,1 %",
+        "1,75 %",
+        "1,05 %",
+        "0,9 %",
+        "0 % ou sans TVA"
+       ]
+      },
+      {
+       "libelle": "HT",
+       "type": "text"
+      },
+      {
+       "libelle": "TVA",
+       "type": "text"
+      },
+      {
+       "libelle": "TTC",
+       "type": "text"
+      },
+      {
+       "libelle": "TVA déductible proposée80 % de la TVA : gazole d’un véhicule de tourisme.",
+       "type": "text"
+      },
+      {
+       "libelle": "Nature de la ligne",
+       "type": "select",
+       "choix": [
+        "Toute la TVA de la ligne",
+        "Véhicule de tourisme (0 %)",
+        "Véhicule utilitaire (100 %)",
+        "Carburant · gazole ou essence (80 %)",
+        "Carburant · GPL ou gaz naturel (50 %)",
+        "Carburant · carburéacteur (0 %)",
+        "Carburant · électricité de recharge (100 %)",
+        "Logement fourni (0 %)",
+        "Transport de personnes (0 %)",
+        "Cadeau",
+        "Mixte (prorata de la société)"
+       ]
+      },
+      {
+       "libelle": "Note",
+       "type": "textarea",
+       "nom": "note"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "F10.5 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-C23b-depot-refuse-place-pleine-espace-de-la-societe.html"
+    },
+    {
+     "libelle": "Ajouter « Stockage »",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : place pleine · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-C23b-depot-refuse-place-pleine-espace-de-la-societe.html"
+    },
+    {
+     "libelle": "Ajouter un autre taux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-C23b-depot-refuse-place-pleine-espace-de-la-societe.html"
+    },
+    {
+     "libelle": "Enregistrer (à valider)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-C23b-depot-refuse-place-pleine-espace-de-la-societe.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "F10.5 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-C23b-depot-refuse-place-pleine-espace-de-la-societe.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+Abonnements de PILIQI | Un forfait à 13 € HT par mois, huit fonctions à ajouter une à une, et jamais plus de 79 € HT par mois.
+<style>
+@property --euros{syntax:"<integer>";inherits:true;initial-value:0}
+@property --centimes{syntax:"<integer>";inherits:true;initial-value:0}
+@property --an-euros{syntax:"<integer>";inherits:true;initial-value:0}
+@property --an-centimes{syntax:"<integer>";inherits:true;initial-value:0}
+.calc{--tva:0;--cha:0;--dev:0;--com:0;--cpt:0;--chi:0;--tre:0;--sto:0;--etab:0;--membres:0;--fact:0;--part:100;
+--fonct:calc(13 + var(--tva) + var(--cha) + var(--dev) + var(--com) + var(--cpt) + var(--chi) + var(--tre) + var(--sto));
+--brut:calc((min(79,var(--fonct)) + var(--etab) + var(--membres) + var(--fact)) * var(--part));--tout:round(var(--brut),1);
+--euros:calc(round(down,var(--tout) / 100,1));--centimes:calc(var(--tout) - 100 * round(down,var(--tout) / 100,1));
+--an:round(var(--brut) * 12,1);--an-euros:calc(round(down,var(--an) / 100,1));--an-centimes:calc(var(--an) - 100 * round(down,var(--an) / 100,1));
+position:relative;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);background:var(--surface);color:var(--texte);border-radius:28px;box-shadow:var(--grande-ombre),0 0 0 1px rgb(30 27 75/.1);margin-top:clamp(34px,4.4vw,54px)}
+.calc:has(#f-tva:checked){--tva:8;--cha:8}.calc:has(#f-cha:checked){--cha:8}.calc:has(#f-dev:checked){--dev:8}.calc:has(#f-com:checked){--com:15;--cha:8}.calc:has(#f-cpt:checked){--cpt:15}.calc:has(#f-chi:checked){--chi:5}.calc:has(#f-tre:checked){--tre:5}.calc:has(#f-sto:checked){--sto:5}.calc:has(#p-an:checked){--part:85}
+.calc:has(#o-e [value="1"]:checked){--etab:20}.calc:has(#o-e [value="2"]:checked){--etab:40}.calc:has(#o-e [value="3"]:checked){--etab:60}.calc:has(#o-e [value="4"]:checked){--etab:80}.calc:has(#o-e [value="5"]:checked){--etab:100}
+.calc:has(#o-c [value="1"]:checked){--membres:5}.calc:has(#o-c [value="2"]:checked){--membres:10}.calc:has(#o-c [value="3"]:checked){--membres:15}.calc:has(#o-c [value="5"]:checked){--membres:25}.calc:has(#o-c [value="10"]:checked){--membres:50}
+.calc:has(#o-f [value="50"]:checked){--fact:2.5}.calc:has(#o-f [value="150"]:checked){--fact:7.5}.calc:has(#o-f [value="450"]:checked){--fact:22.5}.calc:has(#o-f [value="950"]:checked){--fact:47.5}.calc:has(#o-f [value="1950"]:checked){--fact:97.5}
+.choix{padding:clamp(22px,3vw,42px)}.choix h2{font-size:clamp(23px,2.2vw,28px);letter-spacing:-.015em}.choix fieldset{border:0;padding:0;margin:0;min-width:0}.choix legend{padding:0;color:var(--encre);font:740 20px/1.2 var(--titre);margin-bottom:13px}.choix>*+fieldset{margin-top:28px}
+.base{display:flex;justify-content:space-between;align-items:center;gap:18px;background:var(--bleu);color:#fff;border-radius:18px;padding:18px 20px}.base h2{color:#fff}.base p{font-size:15.5px;margin-top:4px;color:#eef0ff}.base strong{font:800 clamp(34px,3.6vw,46px)/1 var(--titre);letter-spacing:-.03em;white-space:nowrap}
+.cocher{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.cocher label{position:relative;display:grid;grid-template-columns:24px minmax(0,1fr) auto;gap:2px 12px;grid-template-rows:auto 1fr;align-items:start;cursor:pointer;border-radius:16px;padding:14px 15px;box-shadow:inset 0 0 0 1.5px var(--bord);transition:background .15s,box-shadow .15s;color:var(--encre);font-weight:660;line-height:1.3}
+.cocher label:hover{box-shadow:inset 0 0 0 1.5px var(--bleu-clair)}.cocher label span{grid-column:2/4;font-weight:430;font-size:14.5px;line-height:1.42;color:var(--texte)}.cocher em{font-style:normal;white-space:nowrap}
+.cocher input{appearance:none;margin:0;width:24px;height:24px;border-radius:8px;box-shadow:inset 0 0 0 2px #8583ae;grid-row:1/3;display:grid;place-items:center;cursor:pointer}
+.cocher label:has(input:checked),.calc:has(#f-tva:checked,#f-com:checked) .cocher .l-cha{background:var(--pale-2);box-shadow:inset 0 0 0 2px var(--bleu-clair)}
+.cocher input:checked,.calc:has(#f-tva:checked,#f-com:checked) #f-cha{background:var(--bleu) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M5.5 12.5l4.500 4.500 9-10' fill='none' stroke='%23fff' stroke-width='3.200' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/19px no-repeat;box-shadow:none}
+.cocher input:focus-visible,.choix select:focus-visible{outline:3px solid var(--soleil);outline-offset:2px}
+.cocher .avec{display:none;color:var(--lien);font-weight:600}.calc:has(#f-tva:checked,#f-com:checked) .avec{display:block}
+.regler{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}.regler label{display:grid;gap:7px;font-size:15px;font-weight:600;color:var(--encre);line-height:1.3;align-content:space-between}
+.choix select{width:100%;min-height:48px;border-radius:13px;border:0;box-shadow:inset 0 0 0 1.5px #8583ae;background:var(--surface);color:var(--encre);font:600 16px "PILIQI Inter","PILIQI repli",sans-serif;padding:0 12px}
+.rythme{display:inline-flex;gap:4px;padding:5px;border-radius:16px;background:var(--pale-2)}.rythme label{position:relative;cursor:pointer;padding:11px 18px;border-radius:12px;font-weight:650;color:var(--encre);font-size:15.5px;line-height:1.2}.rythme label:has(:checked){background:var(--bleu);color:#fff}.rythme label:has(:focus-visible){outline:3px solid var(--soleil);outline-offset:2px}
+.addition{background:var(--nuit);color:#d7d9fb;border-radius:0 28px 28px 0;padding:clamp(22px,3vw,42px);display:flex;flex-direction:column}.addition>div{position:sticky;top:104px}
+.addition h2{color:#fff;font-size:clamp(23px,2.2vw,28px);letter-spacing:-.015em;margin-bottom:16px}.addition li{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid #3a3685;font-size:15.5px}.addition li em{font-style:normal;color:#fff;font-weight:620;white-space:nowrap;font-variant-numeric:tabular-nums}.addition li{display:none}.addition li.toujours{display:flex}
+.calc:has(#f-tva:checked) .a-tva,.calc:has(#f-tva:checked,#f-com:checked,#f-cha:checked) .a-cha,.calc:has(#f-dev:checked) .a-dev,.calc:has(#f-com:checked) .a-com,.calc:has(#f-cpt:checked) .a-cpt,.calc:has(#f-chi:checked) .a-chi,.calc:has(#f-tre:checked) .a-tre,.calc:has(#f-sto:checked) .a-sto,.calc:has(#f-tva:checked):has(#f-dev:checked):has(#f-com:checked):has(#f-cpt:checked):has(#f-chi:checked):has(#f-tre:checked):has(#f-sto:checked) .a-pla,.calc:not(:has(#o-e [value="0"]:checked)) .a-e,.calc:not(:has(#o-c [value="0"]:checked)) .a-c,.calc:not(:has(#o-f [value="0"]:checked)) .a-f,.calc:has(#p-an:checked) .a-an{display:flex}
+.addition .a-pla{color:var(--soleil)}.addition .a-pla em{color:var(--soleil)}
+.a-e em::before{counter-reset:x var(--etab);content:counter(x) ",00 €"}.a-c em::before{counter-reset:x var(--membres);content:counter(x) ",00 €"}.a-f em::before{counter-reset:x round(down,var(--fact),1) y calc(100 * (var(--fact) - round(down,var(--fact),1)));content:counter(x) "," counter(y,decimal-leading-zero) " €"}
+.somme{margin-top:22px;color:#fff}.somme output{display:block;font:800 clamp(46px,5.6vw,72px)/.95 var(--titre);letter-spacing:-.04em;white-space:nowrap}.montant::before{counter-reset:e var(--euros) c var(--centimes);content:counter(e) "," counter(c,decimal-leading-zero) " €"}
+.annee::before{counter-reset:e var(--an-euros) c var(--an-centimes);content:counter(e) "," counter(c,decimal-leading-zero) " €"}
+.somme p{margin-top:9px;color:#d7d9fb;font-size:15.5px}.si-an{display:none}.calc:has(#p-an:checked) .si-an{display:block}.calc:has(#p-an:checked) .si-mois{display:none}
+.addition .bouton{margin-top:22px;width:100%}.plancher{display:none}
+.inclus{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:34px 30px;margin-top:44px}.inclus li{display:grid;gap:7px;align-content:start;font-size:16px}.inclus h3{font-size:20px}.inclus svg{width:46px;height:46px;padding:11px;border-radius:14px;background:var(--pale-2);color:var(--lien);margin-bottom:6px}
+.inclus li{position:relative}.bulle-i{display:inline-block;vertical-align:middle}.bulle-i summary{list-style:none;cursor:pointer;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--bleu);color:#fff;font:700 15px/1 var(--titre);margin-left:5px}.bulle-i summary::-webkit-details-marker{display:none}.bulle-i p{position:absolute;z-index:5;left:0;right:0;top:98px;background:var(--nuit);color:#fff;border-radius:16px;padding:15px 17px;font:500 15px/1.45 "PILIQI Inter","PILIQI repli",sans-serif;letter-spacing:0;box-shadow:var(--grande-ombre)}
+.fonctions-b{background:var(--bleu);color:#eef0ff}.fonctions-b h2{color:#fff}.huit{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:44px}.huit article{border-radius:24px;padding:26px 24px;background:var(--feuille);color:var(--feuille-texte);display:flex;flex-direction:column;gap:9px;font-size:16px}.huit svg{width:52px;height:52px;padding:12px;border-radius:15px;background:#e0e7ff;color:#4338ca;margin-bottom:6px}.huit .cout{font:800 32px/1 var(--titre);letter-spacing:-.025em;color:#15133b;margin-top:auto;padding-top:16px}.huit .cout small{font:560 15px "PILIQI Inter","PILIQI repli",sans-serif;letter-spacing:0}.huit h3{font-size:22px;color:#15133b}.huit a{color:#4338ca}
+.exemples{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:44px;align-items:end}.exemples .feuille{display:flex;flex-direction:column}.exemples h3{font-size:21px;color:#15133b}.exemples p{margin:6px 0 10px}.exemples .total{border-top:3px solid #4f46e5;margin-top:4px;padding-top:15px;display:flex;justify-content:space-between;align-items:baseline;color:#15133b;font-weight:640}.exemples .total b{font:800 34px/1 var(--titre);letter-spacing:-.03em}
+.regles-prix{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:46px}.regles-prix li{background:#2a2766;border-radius:22px;padding:26px 24px;font-size:16px;display:grid;gap:9px;align-content:start}.regles-prix svg{width:38px;height:38px;color:var(--soleil);margin-bottom:8px}
+.haut.prix-haut{padding-bottom:44px}.entree{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:18px 60px;align-items:end}.entree p{font-size:clamp(17px,1.5vw,19.5px);color:#fff;text-wrap:pretty;padding-bottom:8px}
+.jauge{margin-top:28px;font-size:14.5px;font-weight:560}.jauge i{display:block;height:14px;border-radius:7px;background:#3a3685;overflow:hidden;margin-bottom:8px}.jauge i::before{content:"";display:block;height:100%;border-radius:7px;background:var(--soleil);width:calc(min(79,var(--fonct)) / 79 * 100%);transition:width .25s}.jauge span{display:flex;justify-content:space-between}.addition .coches{margin-top:28px;font-size:15.5px}.addition .coches li{display:flex;border:0;padding:0;justify-content:flex-start;color:#fff;font-weight:500}.addition .coches svg{color:var(--soleil)}
+@media (max-width:1000px){.entree{grid-template-columns:minmax(0,1fr)}.calc{grid-template-columns:minmax(0,1fr)}.addition{border-radius:0 0 28px 28px}.addition>div{position:static}.inclus,.regles-prix{grid-template-columns:repeat(2,minmax(0,1fr))}.huit{grid-template-columns:repeat(2,minmax(0,1fr))}.exemples{grid-template-columns:minmax(0,1fr)}
+.plancher{display:flex;justify-content:space-between;align-items:center;position:sticky;bottom:0;z-index:6;background:var(--nuit);color:#fff;padding:12px clamp(22px,3vw,42px);font-weight:620;margin-inline:0;border-radius:14px 14px 0 0;order:2}.plancher b{font:800 27px/1 var(--titre);letter-spacing:-.025em}.calc .addition{order:3}.addition{border-top:1px solid #3a3685}}
+@media (max-width:620px){.cocher,.regler,.inclus,.regles-prix{grid-template-columns:minmax(0,1fr)}.huit{grid-template-columns:minmax(0,1fr)}.calc{margin-inline:-6px}.inclus{gap:26px}.inclus li{grid-template-columns:46px minmax(0,1fr);column-gap:15px}.inclus svg{grid-row:1/3}.inclus p{grid-column:2}.rythme{display:flex}.bulle-i p{top:38px}.rythme label{flex:1;text-align:center;padding:11px 8px}}
+</style>
+<section class="haut page debord prix-haut"><div class="cadre">
+<div class="entree"><h1>13 € par mois, et vous ajoutez ce qui vous sert</h1>
+<p>Le forfait suffit pour vendre, encaisser, acheter et facturer. Chaque fonction s’ajoute à son prix, et l’ensemble ne dépasse jamais 79 € HT par mois.</p></div>
+<div class="calc" id="calcul">
+<div class="choix">
+<div class="base"><div><h2>Le forfait</h2><p>1 établissement, 1 compte en plus du vôtre, 50 factures par mois</p></div><strong>13 €</strong></div>
+<fieldset><legend>Les fonctions que vous ajoutez</legend><div class="cocher">
+<label><input type="checkbox" id="f-tva">TVA en temps réel <em>8 €</em><span>La TVA de chaque mois et la déclaration (CA3) préparée.</span></label>
+<label class="l-cha"><input type="checkbox" id="f-cha">Charges <em>8 €</em><span>Vos frais, leur pièce et leur TVA déductible.</span><span class="avec">Prise avec « TVA en temps réel » ou « Comptabilité ».</span></label>
+<label><input type="checkbox" id="f-com">Comptabilité <em>15 €</em><span>Des écritures à la liasse fiscale.</span></label>
+<label><input type="checkbox" id="f-cpt">Votre comptable <em>15 €</em><span>Il travaille avec vous, sur ce que vous lui ouvrez.</span></label>
+<label><input type="checkbox" id="f-dev">Devis en ligne <em>8 €</em><span>Votre client l’accepte et le signe par un lien.</span></label>
+<label><input type="checkbox" id="f-chi">Chiffres clés <em>5 €</em><span>Graphiques, bénéfice et meilleurs produits.</span></label>
+<label><input type="checkbox" id="f-tre">Trésorerie <em>5 €</em><span>Banque, espèces et semaines à venir.</span></label>
+<label><input type="checkbox" id="f-sto">Stockage <em>5 €</em><span>Vos pièces déposées, sans limite de place.</span></label>
+</div></fieldset>
+<fieldset><legend>En plus, hors du plafond</legend><div class="regler">
+<label for="o-e">Autres établissements, 20 € chacun<select id="o-e"><option value="0" selected>Aucun</option><option value="1">1 de plus</option><option value="2">2 de plus</option><option value="3">3 de plus</option><option value="4">4 de plus</option><option value="5">5 de plus</option></select></label>
+<label for="o-c">Autres comptes, 5 € chacun<select id="o-c"><option value="0" selected>Aucun</option><option value="1">1 de plus</option><option value="2">2 de plus</option><option value="3">3 de plus</option><option value="5">5 de plus</option><option value="10">10 de plus</option></select></label>
+<label for="o-f">Factures par mois<select id="o-f"><option value="0" selected>50, comprises</option><option value="50">100 factures</option><option value="150">200 factures</option><option value="450">500 factures</option><option value="950">1 000 factures</option><option value="1950">2 000 factures</option></select></label>
+</div></fieldset>
+<fieldset><legend>Vous payez</legend><div class="rythme"><label><input class="cache" type="radio" name="rythme" id="p-mois" checked>Chaque mois</label><label><input class="cache" type="radio" name="rythme" id="p-an">À l’année, 15 % de moins</label></div></fieldset>
+</div>
+<div class="plancher"><span>Votre prix HT par mois</span><b class="montant"></b></div>
+<div class="addition"><div><h2>Votre abonnement</h2>
+<ul><li class="toujours"><span>Forfait</span><em>13,00 €</em></li><li class="a-tva"><span>TVA en temps réel</span><em>8,00 €</em></li><li class="a-cha"><span>Charges</span><em>8,00 €</em></li><li class="a-com"><span>Comptabilité</span><em>15,00 €</em></li><li class="a-cpt"><span>Votre comptable</span><em>15,00 €</em></li><li class="a-dev"><span>Devis en ligne</span><em>8,00 €</em></li><li class="a-chi"><span>Chiffres clés</span><em>5,00 €</em></li><li class="a-tre"><span>Trésorerie</span><em>5,00 €</em></li><li class="a-sto"><span>Stockage</span><em>5,00 €</em></li><li class="a-pla"><span>Plafond de 79 € atteint</span><em>−3,00 €</em></li><li class="a-e"><span>Autres établissements</span><em></em></li><li class="a-c"><span>Autres comptes</span><em></em></li><li class="a-f"><span>Factures en plus</span><em></em></li><li class="a-an"><span>À l’année</span><em>−15 %</em></li></ul>
+<div class="somme"><output class="montant" for="calcul" aria-label="Prix hors taxes par mois"></output><p class="si-mois">hors taxes, par mois. Vous changez quand vous voulez.</p><p class="si-an">hors taxes, par mois, soit <span class="annee"></span> payés d’avance pour douze mois.</p></div>
+<a class="bouton b-blanc" href="../images-module-2/A2-inscription-siren.html">Inscrire ma société</a>
+<div class="jauge"><i></i><span><span>Forfait et fonctions</span><span>79 € au plus</span></span></div>
+<ul class="coches"><li>[[i:oui]]14 jours gratuits, sans carte bancaire</li><li>[[i:oui]]Vous payez pour un mois ou une année, puis le courrier qui valide votre société part</li><li>[[i:oui]]Chaque mois, sans engagement</li><li>[[i:oui]]Un paiement réussi par un lien : 0,20 € TTC, en plus des frais de Stripe</li></ul></div></div>
+</div></div></section>
+
+<section class="bande" id="forfait"><div class="cadre">
+<div class="titre-section"><h2>Ce que comprend déjà le forfait</h2><p>Tout ce qui suit est à vous dès 13 € HT par mois.</p></div>
+<ul class="inclus">
+<li>[[i:facture]]<h3>Vendre</h3><p>Devis, factures, acomptes, avoirs, relances, factures répétées, remise de fidélité, bons de commande et de livraison.</p></li>
+<li>[[i:caisse]]<h3>Encaisser</h3><p>La caisse de l’établissement, celle de chaque vendeur, et la caisse sécurisée avec son ticket Z.</p></li>
+<li>[[i:lien]]<h3>Paiement par lien <details class="bulle-i"><summary aria-label="Ce que coûte un paiement par lien">i</summary><p>Chaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en plus des frais de Stripe.</p></details></h3><p>Votre client règle sa facture par carte, à distance. L’argent va sur votre compte Stripe.</p></li>
+<li>[[i:carton]]<h3>Acheter et stocker</h3><p>Commandes, factures d’achat, réceptions, inventaire et casse. Le stock suit chaque vente.</p></li>
+<li>[[i:eclair]]<h3>Facture électronique</h3><p>Reçues et émises par une plateforme agréée. L’e-reporting part de lui-même.</p></li>
+<li>[[i:equipe]]<h3>Votre équipe</h3><p>Chacun son compte, et des droits que vous cochez un par un.</p></li>
+<li>[[i:boutique]]<h3>Votre activité</h3><p>Restauration, hébergement, chantiers, location ou objets d’occasion.</p></li>
+<li>[[i:dossier]]<h3>Garder</h3><p>Vos documents par période, vos fiches de paie, vos associés et leurs dividendes, et 1 Go de place pour les pièces que vous déposez.</p></li>
+</ul></div></section>
+
+<section class="bande fonctions-b" id="fonctions"><div class="cadre">
+<div class="titre-section"><h2>Huit fonctions, une à une</h2><p>Vous les ajoutez le jour où vous en avez besoin. Les prix sont hors taxes, par mois, pour toute la société et tous ses établissements.</p></div>
+<div class="huit">
+<article>[[i:percent]]<h3>TVA en temps réel</h3><p>La TVA de chaque mois, le crédit reporté et les lignes de la déclaration (CA3) préparées. « Charges » vient avec elle, à son prix.</p><p class="cout">8 € <small>par mois</small></p></article>
+<article>[[i:facture]]<h3>Charges</h3><p>Vos frais avec leur pièce et leur TVA déductible, les notes de frais, les indemnités kilométriques.</p><p class="cout">8 € <small>par mois</small></p></article>
+<article>[[i:signature]]<h3>Devis en ligne</h3><p>Le devis part par e-mail ; votre client l’accepte et le signe par un lien.</p><p class="cout">8 € <small>par mois</small></p></article>
+<article>[[i:graphe]]<h3>Chiffres clés</h3><p>Graphiques, bénéfice et meilleurs produits, comparés à l’année d’avant.</p><p class="cout">5 € <small>par mois</small></p></article>
+<article>[[i:banque]]<h3>Trésorerie</h3><p>Banque, espèces, factures à encaisser et semaines à venir.</p><p class="cout">5 € <small>par mois</small></p></article>
+<article>[[i:livre]]<h3>Comptabilité</h3><p>Écritures, rapprochement bancaire, calcul de l’impôt sur les sociétés, clôture, comptes annuels, liasse fiscale et fichier des écritures comptables (FEC). « Charges » vient avec elle, à son prix.</p><p class="cout">15 € <small>par mois</small></p></article>
+<article>[[i:bulle]]<h3>Votre comptable</h3><p>Il travaille avec vous, sur ce que vous lui ouvrez, et pose ses questions sur la pièce. <a href="SP13-avec-votre-comptable.html">Avec votre comptable</a></p><p class="cout">15 € <small>par mois</small></p></article>
+<article>[[i:nuage]]<h3>Stockage</h3><p>Vos pièces déposées, sans limite de place. 1 Go est déjà compris ; les documents que PILIQI fait ne comptent pas.</p><p class="cout">5 € <small>par mois</small></p></article>
+</div></div></section>
+
+<section class="bande" id="exemples"><div class="cadre">
+<div class="titre-section"><h2>Trois sociétés, trois prix</h2><p>Des exemples, hors taxes, payés chaque mois.</p></div>
+<div class="exemples">
+<div class="feuille"><h3>Une boutique</h3><p>Elle vend, encaisse et tient son stock.</p><div class="rang"><b>Forfait</b><em>13,00 €</em></div><div class="total"><span>Par mois</span><b>13,00 €</b></div></div>
+<div class="feuille"><h3>Un restaurant</h3><p>Il a deux membres dans son équipe et déclare sa TVA.</p><div class="rang"><b>Forfait</b><em>13,00 €</em></div><div class="rang"><b>TVA en temps réel</b><em>8,00 €</em></div><div class="rang"><b>Charges</b><em>8,00 €</em></div><div class="rang"><b>1 compte de plus</b><em>5,00 €</em></div><div class="total"><span>Par mois</span><b>34,00 €</b></div></div>
+<div class="feuille"><h3>Trois établissements</h3><p>La société travaille avec son comptable.</p><div class="rang"><b>Forfait</b><em>13,00 €</em></div><div class="rang"><b>TVA en temps réel et Charges</b><em>16,00 €</em></div><div class="rang"><b>Comptabilité</b><em>15,00 €</em></div><div class="rang"><b>Votre comptable</b><em>15,00 €</em></div><div class="rang"><b>2 établissements de plus</b><em>40,00 €</em></div><div class="rang"><b>100 factures par mois</b><em>2,50 €</em></div><div class="total"><span>Par mois</span><b>101,50 €</b></div></div>
+</div></div></section>
+
+<section class="bande nuit" id="payer"><div class="cadre">
+<h2>Vous gardez la main sur ce que vous payez</h2>
+<ul class="regles-prix">
+<li>[[i:calendrier]]<h3>Votre mois commence plus tard</h3>Le mois ou l’année que vous payez commence le jour où vous saisissez le code du courrier.</li>
+<li>[[i:plus]]<h3>Ajouter, retirer</h3>Une fonction ajoutée s’ouvre le jour même. Retirée, elle s’arrête le 1er du mois suivant, ou à la fin de l’année payée. Rien ne s’efface.</li>
+<li>[[i:bouclier]]<h3>Douze mois sans hausse</h3>Vos prix ne montent pas pendant vos douze premiers mois. Ensuite, tout changement s’annonce trois mois avant.</li>
+<li>[[i:sortie]]<h3>Partir</h3>Vous résiliez en ligne, sans frais ni préavis. Une année payée d’avance reste ouverte jusqu’à sa fin et ne se rembourse pas.</li>
+</ul></div></section>
+
+<section class="bande" id="questions"><div class="cadre">
+<h2>Ce qu’on nous demande sur les prix</h2>
+<div class="questions">
+<details open><summary>Que se passe-t-il si je dépasse mon nombre de factures ?</summary><div><p>Rien ne s’arrête. Chaque facture au-delà coûte 0,10 € HT, comptée à la fin du mois. PILIQI vous prévient à 80 %, puis quand le nombre est atteint.</p><p>Vous pouvez aussi en prendre plus d’avance, autant que vous voulez : 50 factures de plus par mois coûtent 2,50 € HT.</p></div></details>
+<details><summary>Quelles factures comptent ?</summary><div><p>Chaque facture que vous émettez et chaque facture reçue par la plateforme agréée. Les tickets, les devis, les factures d’acompte et les avoirs ne comptent jamais.</p></div></details>
+<details><summary>Qui compte comme un compte ?</summary><div><p>Chaque compte que vous ouvrez, une seule fois, même s’il a accès à plusieurs établissements. Une personne qui a deux comptes compte deux fois. Votre compte de propriétaire et votre expert-comptable ne comptent pas. Si vous déclarez un cabinet qui n’est pas encore dans PILIQI, chaque membre que votre comptable ajoute compte. Un compte suspendu compte jusqu’à son retrait.</p></div></details>
+<details><summary>Et si je n’ai pas « Devis en ligne » ?</summary><div><p>Vous faites quand même vos devis : vous les imprimez ou les remettez en main propre, vous notez l’accord du client, puis vous les transformez en facture.</p></div></details>
+<details><summary>Je suis micro-entrepreneur : que me faut-il ?</summary><div><p>Le forfait tient déjà votre livre des recettes et, quand la loi vous le demande, votre registre des achats. « Comptabilité » ne vous est pas proposée : au régime micro, la loi vous en dispense. En franchise en base, « TVA en temps réel » non plus : vos ventes sont sans TVA. Si un achat ou un service vous oblige à en déclarer, vous le faites vous-même, hors de PILIQI.</p></div></details>
+<details><summary>Que deviennent mes documents si je pars ?</summary><div><p>Ils se gardent dix ans. PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, et vous pouvez toujours les consulter.</p></div></details>
+</div>
+<p class="note" style="margin-top:26px">Tous les prix sont hors taxes ; la TVA s’ajoute sur la facture. Ils sont repris dans les <a href="../images-module-2b/N11-conditions-generales.html">conditions générales</a>. Texte à jour au 03/12/2027.</p>
+</div></section>
+[[appel:Commencez par 14 jours gratuits|Sans carte bancaire et sans engagement. Dès votre inscription, la démonstration du logiciel vous montre en détail comment il fonctionne, et vous préparez votre espace.]]

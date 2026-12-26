@@ -1,0 +1,400 @@
+Comptabilité du dossier · tenue par le cabinet · comptes · tel qu'il est
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 08/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Balance
+Grand livre
+Clients
+Fournisseurs
+Balance générale au 03/12/2027
+Compte
+Intitulé
+Total débit
+Total crédit
+Solde débiteur
+Solde créditeur
+Classe 1 · Capitaux
+101300
+Capital souscrit, appelé, versé
+0,00 €
+15 000,00 €
+15 000,00 €
+106100
+Réserve légale
+0,00 €
+1 500,00 €
+1 500,00 €
+106800
+Autres réserves
+0,00 €
+74 000,00 €
+74 000,00 €
+120000
+Résultat de l'exercice précédent
+37 160,00 €
+37 160,00 €
+164000
+Emprunts auprès des établissements de crédit
+4 086,94 €
+24 000,00 €
+19 913,06 €
+Classe 2 · Immobilisations
+207000
+Fonds commercial
+45 000,00 €
+0,00 €
+45 000,00 €
+213500
+Installations générales, agencements
+36 000,00 €
+0,00 €
+36 000,00 €
+215500
+Outillage industriel (atelier de réparation)
+11 600,00 €
+0,00 €
+11 600,00 €
+218300
+Matériel de bureau et informatique
+6 200,00 €
+0,00 €
+6 200,00 €
+275000
+Dépôts et cautionnements versés
+4 400,00 €
+0,00 €
+4 400,00 €
+281350
+Amortissements des agencements
+0,00 €
+12 600,00 €
+12 600,00 €
+281550
+Amortissements de l'outillage
+0,00 €
+3 360,00 €
+3 360,00 €
+281830
+Amortissements du matériel de bureau
+0,00 €
+3 720,00 €
+3 720,00 €
+Classe 3 · Stocks et en-cours
+370000
+Stocks de marchandises
+52 300,00 €
+0,00 €
+52 300,00 €
+Classe 4 · Tiers
+401000
+Fournisseurs
+291 635,96 €
+311 633,96 €
+19 998,00 €
+404000
+Fournisseurs d'immobilisations
+3 840,00 €
+3 840,00 €
+411000
+Clients
+47 461,60 €
+38 188,00 €
+9 273,60 €
+421000
+Personnel, rémunérations dues
+53 716,74 €
+53 716,74 €
+428200
+Dettes provisionnées pour congés payés
+0,00 €
+2 800,00 €
+2 800,00 €
+431000
+Urssaf
+21 934,00 €
+23 892,40 €
+1 958,40 €
+437100
+Retraite complémentaire et prévoyance
+7 416,00 €
+8 081,60 €
+665,60 €
+438200
+Charges sociales sur congés payés
+0,00 €
+1 180,00 €
+1 180,00 €
+442100
+Prélèvement à la source
+1 276,60 €
+1 385,26 €
+108,66 €
+444000
+État, impôt sur les sociétés
+6 720,00 €
+1 680,00 €
+5 040,00 €
+445201
+TVA due sur acquisitions intracommunautaires
+1 578,00 €
+1 764,00 €
+186,00 €
+445202
+TVA due sur services intracommunautaires (autoliquidation)
+559,86 €
+625,63 €
+65,77 €
+445203
+TVA due sur importations (autoliquidation)
+1 120,00 €
+1 992,00 €
+872,00 €
+445510
+TVA à décaisser
+26 667,47 €
+26 667,47 €
+445620
+TVA déductible sur immobilisations
+640,00 €
+640,00 €
+445660
+TVA déductible sur autres biens et services
+41 822,43 €
+33 867,06 €
+7 955,37 €
+445662
+TVA déductible sur acquisitions intracommunautaires
+1 764,00 €
+1 578,00 €
+186,00 €
+445663
+TVA déductible sur importations
+1 992,00 €
+1 120,00 €
+872,00 €
+445712
+TVA collectée (20 %)
+53 940,00 €
+65 015,60 €
+11 075,60 €
+445713
+TVA collectée sur la marge (biens d'occasion)
+3 554,67 €
+4 281,95 €
+727,28 €
+455100
+Associés, comptes courants
+0,00 €
+14 000,00 €
+14 000,00 €
+467300
+Éco-organisme : bonus réparation à recevoir
+5 225,00 €
+4 375,00 €
+850,00 €
+Classe 5 · Financier
+511500
+Cartes bancaires à encaisser
+384 229,00 €
+375 687,72 €
+8 541,28 €
+512000
+Banque
+468 491,00 €
+440 824,01 €
+27 666,99 €
+530000
+Caisse
+34 436,00 €
+33 253,28 €
+1 182,72 €
+Classe 6 · Charges
+602200
+Fournitures consommables
+1 200,00 €
+0,00 €
+1 200,00 €
+606100
+Énergie (électricité, gaz)
+2 540,00 €
+0,00 €
+2 540,00 €
+607300
+Achats de téléphones neufs
+131 740,00 €
+0,00 €
+131 740,00 €
+607400
+Achats de téléphones d'occasion (régime de la marge)
+51 055,00 €
+0,00 €
+51 055,00 €
+607500
+Achats de pièces détachées
+31 520,00 €
+0,00 €
+31 520,00 €
+607600
+Achats d'accessoires
+17 130,00 €
+0,00 €
+17 130,00 €
+613200
+Loyers immobiliers
+25 300,00 €
+0,00 €
+25 300,00 €
+616100
+Assurance multirisque
+1 815,00 €
+0,00 €
+1 815,00 €
+622600
+Honoraires
+8 580,00 €
+0,00 €
+8 580,00 €
+622800
+Commissions de la place de marché
+3 128,16 €
+0,00 €
+3 128,16 €
+623000
+Publicité
+3 500,00 €
+0,00 €
+3 500,00 €
+624100
+Transports sur achats et dédouanement
+900,00 €
+0,00 €
+900,00 €
+626000
+Télécommunications
+935,00 €
+0,00 €
+935,00 €
+627000
+Services bancaires
+220,00 €
+0,00 €
+220,00 €
+627800
+Commissions sur cartes bancaires
+2 162,24 €
+0,00 €
+2 162,24 €
+628100
+Abonnements (caisse certifiée, outils de diagnostic)
+1 419,00 €
+0,00 €
+1 419,00 €
+641100
+Salaires
+70 400,00 €
+0,00 €
+70 400,00 €
+645100
+Cotisations Urssaf
+10 700,80 €
+0,00 €
+10 700,80 €
+645300
+Cotisations de retraite complémentaire
+2 675,20 €
+0,00 €
+2 675,20 €
+661100
+Intérêts des emprunts
+731,06 €
+0,00 €
+731,06 €
+Classe 7 · Produits
+706400
+Réparations (main-d'œuvre et pièces)
+0,00 €
+83 458,00 €
+83 458,00 €
+706500
+Commissions des opérateurs (autofacturation)
+0,00 €
+11 310,00 €
+11 310,00 €
+706600
+Services (transfert de données, configuration)
+0,00 €
+10 030,00 €
+10 030,00 €
+707300
+Ventes de téléphones neufs
+0,00 €
+164 810,00 €
+164 810,00 €
+707400
+Ventes de téléphones d'occasion (régime de la marge)
+0,00 €
+75 911,05 €
+75 911,05 €
+707500
+Ventes d'accessoires
+0,00 €
+48 620,00 €
+48 620,00 €
+707600
+Ventes de pièces détachées
+0,00 €
+6 850,00 €
+6 850,00 €
+Total
+2 024 418,73 €
+2 024 418,73 €
+Balance équilibrée

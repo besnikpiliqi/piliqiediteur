@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000053310565</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/53/31/05/LEGIARTI000053310565.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L222-16-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-06-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227021">Livre II : FORMATION ET ÉXECUTION DES CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226893">Titre II : RÈGLES DE FORMATION ET D'EXÉCUTION DE CERTAINS CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2026-06-19" id="LEGISCTA000032226813">Chapitre II : Dispositions particulières aux contrats conclus à distance portant sur des services financiers</TITRE_TM>
+<TITRE_TM debut="2026-06-19" fin="2999-01-01" id="LEGISCTA000053310526">Chapitre II : Contrats conclus à distance portant sur des services financiers</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-02-23" fin="2999-01-01" id="LEGISCTA000034071501">Section 5 : Dispositions particulières</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000053310565" num="L222-16-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 19 juin 2026.</p>
+<p>Conformément au II de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, les contrats en cours au 19 juin 2026 restent régis par les dispositions pertinentes du code des assurances, du code de la consommation, du code monétaire et financier, du code de la mutualité et du code de la sécurité sociale dans leur rédaction antérieure à l'entrée en vigueur de l'ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Lorsqu'il conclut des contrats de services financiers à distance, le professionnel ne conçoit, n'organise ni n'exploite ses interfaces en ligne soit de façon à tromper ou à manipuler les consommateurs destinataires du service soit de toute autre façon propre à altérer ou à entraver substantiellement leur capacité à prendre des décisions libres et éclairées. En particulier, le professionnel :</p>
+<p align="left">- lorsqu'il demande aux consommateurs destinataires de son service de prendre une décision, ne présente pas les différents choix offerts d'une manière qui conduirait à influencer cette décision ;</p>
+<p align="left">- ne demande pas de façon répétée aux consommateurs destinataires du service de faire un choix qui a déjà été fait, notamment en faisant apparaître une fenêtre contextuelle de nature à perturber leur choix ;</p>
+<p align="left">- ne rend pas la procédure de désinscription d'un service plus complexe que la procédure d'inscription à celui-ci.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000053298845" datesignatexte="2026-01-05" id="LEGIARTI000053300010" naturetexte="ORDONNANCE" nortexte="ECOT2529576R" num="15" numtexte="2026-2" sens="cible" typelien="CREE">Ordonnance n°2026-2 du 5 janvier 2026 - art. 15</LIEN>
+</LIENS>
+</ARTICLE>

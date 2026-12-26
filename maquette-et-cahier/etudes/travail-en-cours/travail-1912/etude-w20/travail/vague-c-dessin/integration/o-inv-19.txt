@@ -1,0 +1,4 @@
+partie 19 : 113 pages (0 retirées écartées), 5253 éléments dont 0 notes ignorées
+  décidés mécaniquement : 3550 (68 %) ; à décider : 1703 (32 %) en 218 gestes distincts
+  par règle : {"5": 618, "3": 2726, "7": 187, "6": 13, "4": 6}
+  9.1 s

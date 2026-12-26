@@ -1,0 +1,45 @@
+Prendre la demande du propriétaire
+Annotation de maquette · ne se code pas
+Nouvel écran · Formulaire : prendre la demande du propriétaire.
+Ajout · une demande du propriétaire, prise par un opérateur dans les sept jours, sinon échue (administration-de-l-editeur.md l. 39).
+D3 · l'éditeur ne lit les données métier d'une société que par une ouverture ; la liste « Jamais lus » s'applique (administration-de-l-editeur.md l. 41).
+Données fixes · société de la maquette ; motifs et références inventés.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures 2
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Prendre la demande du propriétaire
+Ouverture de l'éditeur
+Prendre la demande
+Société
+SAS Mobile Express · 005 569 900
+Origine
+Demande du propriétaire
+Portée
+Espace de la société (comptabilité, charges, TVA, équipe, réglages)
+Motif
+Aide sur la TVA du mois (demande du 03/12/2027 à 08:55).
+Lecture seule, dans un cadre rouge, 24 heures au plus, sans prolongation ; chaque page lue s'inscrit. Jamais lus : mots de passe, secrets, IBAN entier, pièces d'identité, salariés, foyers fiscaux, messages avec le cabinet.
+Ce que verra la société
+Journal d'audit « Accès de l'éditeur ouvert » : origine, motif, début
+Bandeau ou « À faire » Pour le propriétaire seul : « L'éditeur consulte votre société en lecture seule jusqu'à 18 h. » et « Fermer l'accès »
+E-mail EM25.1 au propriétaire : origine, motif, début, jusqu'à 18 h au plus
+Une demande du propriétaire se prend seule : « Prendre la demande » ouvre l'accès pour 24 heures au plus.
+Prendre la demande

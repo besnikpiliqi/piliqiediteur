@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/etudes/controles/registre.py", line 1061, in <module>
+    main()
+    ~~~~^^
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/etudes/controles/registre.py", line 864, in main
+    D = dossiers(S)
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/etudes/controles/registre.py", line 394, in dossiers
+    eq, rel = equipes_r134()
+              ~~~~~~~~~~~~^^
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/etudes/controles/registre.py", line 370, in equipes_r134
+    t = t[t.index('Dossier Signataire Chef de mission Autres rôles') + len('Dossier Signataire Chef de mission Autres rôles'):]
+          ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: substring not found
+
+real	0m0.145s
+user	0m0.109s
+sys	0m0.028s

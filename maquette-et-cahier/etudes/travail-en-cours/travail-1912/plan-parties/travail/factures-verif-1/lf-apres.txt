@@ -1,0 +1,41 @@
+### lignes_facture
+
+- Niveau : établissement. Partie propriétaire : etablissement/factures. Migration existante `2026_10_03_100004_create_lignes_facture_table.php`, à changer (cahier/2). Rang 167 (après `factures`, `produits`, `services`).
+- Rôle : les lignes d'un document, chacune calculée une seule fois, à l'émission de son document (`documents-de-vente.md:121`, `prix-et-tva.md`, `tva-sur-la-marge.md`), et figée alors ; dans un brouillon, elle ne garde que la saisie.
+
+| Colonnes | Type | Null / défaut | Contrôle nommé | Sens et règle | Saisie |
+|---|---|---|---|---|---|
+| facture_id | bigint | non nul | FK `(etablissement_id, facture_id) → factures` | document | action seule |
+| ordre | integer | non nul | `lignes_facture_ordre_positif` ; unique `(etablissement_id, facture_id, ordre)` | ordre du document (cumuls, centime d'ajustement) | action seule |
+| nature | text | non nul | `lignes_facture_nature_connue` (bien, service, debours, taxe_sejour), `lignes_facture_origine`, `lignes_facture_service_est_un_service` | — | calculé (bouton « Ajouter un produit / un service », débours) |
+| produit_id, service_id | bigint | nul | FK composées | fiche vendue | formulaire (relu) |
+| reference, description | text | — | `lignes_facture_textes_longueur` (≤ 60, 1..255) | copiées de la fiche | calculé |
+| quantite | integer | non nul | `lignes_facture_quantite_au_moins_1` | entière (`activites-et-limites.md`) | formulaire |
+| unite_nom, unite_code | text | nul | `lignes_facture_unite_code_lisible` (liste UN/ECE) | unité de la fiche | calculé |
+| prix_unitaire_ttc | bigint | 0 | `lignes_facture_montants_positifs` | PU TTC (fiche, ou saisi avec l'autorisation) | formulaire |
+| prix_unitaire_ht_millioniemes | bigint | 0 | idem | PU HT enregistré à six décimales | calculé |
+| taux_tva, taux_tva_du_prix | smallint | 0 | `lignes_facture_taux_bornes` | taux de la ligne ; taux compris dans le prix | formulaire (liste datée) |
+| territoire_tva, pays_tva | text | non nul / nul | `lignes_facture_territoire_connu` (+ union_europeenne), `lignes_facture_pays_forme`, `lignes_facture_pays_de_l_union` | où l'opération est située | calculé |
+| motif_exoneration (≤ 40), mention_exoneration (≤ 255) | text | nul | `lignes_facture_exoneration_motivee` (TVA nulle) | motif déclaré et sa mention figée ; `soins_therapeutiques` pour les soins (proposé) | formulaire (motif) |
+| regime_tva | text | 'normal' | `lignes_facture_regime_connu` (normal, marge), `lignes_facture_marge_d_un_objet` (quantité 1, prix d'achat, base) | — | calculé |
+| remise_pourcentage, remise, part_remise_totale, remise_fidelite | smallint, bigint, bigint, boolean | nul, 0, 0, false | `lignes_facture_remise_pourcentage_bornes` | remise de la ligne, part de la remise sur le total | formulaire (%) / calculé |
+| eco_contribution, copie_privee | bigint | 0 | `lignes_facture_ttc_sous_les_contributions` | copiées de la fiche × quantité | calculé |
+| montant_ttc, montant_tva, montant_ht | bigint | vides dans un brouillon | `lignes_facture_ttc_de_la_ligne` (= ht + tva + hors marge), `lignes_facture_montants_ensemble` (ces trois montants et `chiffre_affaires_ht` tous vides ou tous remplis, essayé) | montants écrits par `CalculerVente` à l'émission | calculé |
+| prix_achat_objet, base_marge, part_hors_marge | bigint | nul, nul, 0 | `lignes_facture_marge_d_un_objet` (base vide permise dans un brouillon) | ligne sur la marge | calculé |
+| chiffre_affaires_ht | bigint | vide dans un brouillon | `lignes_facture_chiffre_affaires` (= ht + hors marge) ; `lignes_facture_hors_vente` (0 pour débours et taxe de séjour) | totaux et marge brute | calculé |
+| cout_sortie | bigint | nul | positif | coût de sortie d'un article suivi (stock) | calculé |
+| mode_restauration | text | nul | `lignes_facture_mode_restauration_connu` | mode de la ligne | calculé |
+| travaux_logement, travaux_decennale, operation_metier | boolean | false | — | copiées de la fiche | calculé |
+| reparation_entretien, cession_bien_investissement, tva_sur_prix_total | boolean | false | — | cases de la ligne | formulaire |
+| reference_piece_debours | text | nul | `lignes_facture_debours_avec_piece` | pièce du débours | formulaire |
+
+- Clés : PK ; uniques `(etablissement_id, id)`, `(etablissement_id, uuid)`, `(etablissement_id, facture_id, ordre)` ; FK établissement, facture, produit, service (composées).
+- Déclencheur : `lignes_facture_document_emis` (BEFORE INSERT OR UPDATE OR DELETE) : aucune ligne ajoutée, changée ni supprimée sur un document émis (essayé) ; `factures_garde_emission` refuse l'émission d'un document dont une ligne n'est pas calculée (essayé).
+- Colonne proposée pour les factures de situation (section 9, point 6) : `avancement_cumule`.
+- Index : `lignes_facture_produit_idx (etablissement_id, produit_id)` et `lignes_facture_service_idx` (partiels) : clés et garde « une fiche vendue ne se supprime pas » ; `lignes_facture_societe_etablissement_idx` ; les lignes d'un document se lisent par l'unique `(etablissement_id, facture_id, ordre)` (fiche, PDF, bon de livraison).
+- RLS : lecture, ajout, modification, suppression (celle d'un brouillon, le déclencheur refusant le reste). Droits : `SELECT, INSERT, UPDATE, DELETE`. Lectures permises hors de l'établissement actif : celles de `factures` qui montrent les pièces, requête ordinaire dans l'espace de la société (`isolation-espace-de-la-societe.md:41`), fonction `lignes_facture_ventes_et_achats_du_cabinet` et politique `lignes_facture_lecture_cabinet_lie` pour un cabinet lié (`isolation-cabinets.md:23`, `:31`) ; la TVA sur la marge et l'e-reporting de l'espace de la société se lisent dans `totaux_ventes_taux_jour`, jamais ici (`isolation-espace-de-la-societe.md:44`, `:47`).
+- Ce qui se fige : tout, à l'émission de son document. Conservation : dix ans.
+- Modèle : `LigneFacture`, `BelongsToEtablissement`, `$fillable` : `produit_id`, `service_id`, `quantite`, `prix_unitaire_ttc`, `taux_tva`, `remise_pourcentage`, `motif_exoneration`, `reparation_entretien`, `cession_bien_investissement`, `tva_sur_prix_total`, `reference_piece_debours` ; chaque montant vient de l'action `CalculerVente`, jamais du formulaire ; `prix_unitaire_ttc` et `remise_pourcentage` ne s'acceptent qu'avec l'autorisation « accorder des remises et fixer le prix d'un service ».
+- `app:verifier-isolation` (essayées) : requêtes communes, et `SELECT l.id FROM lignes_facture l JOIN factures f ON f.id = l.facture_id WHERE f.etablissement_id <> l.etablissement_id OR f.societe_id <> l.societe_id;` (de même par `produit_id` et `service_id`).
+- Tests : ligne d'un brouillon sans montants acceptée, avec une partie de ses montants refusée, émission d'une ligne non calculée refusée, calcul dans la transaction de l'émission accepté (essayés) ; débours sans pièce ; service d'un autre établissement ; TTC ≠ HT + TVA ; ligne sur la marge à quantité 2 (essayés) ; remise sous l'éco-contribution ; exonération sans motif ; TVA non nulle avec motif ; ligne changée, ajoutée ou supprimée après émission (essayés) ; calcul : chaque exemple chiffré de `prix-et-tva.md` et `tva-sur-la-marge.md` en test de l'action ; concurrence : deux ajouts de ligne au même brouillon (ordres distincts, l'unique refusant un doublon).
+

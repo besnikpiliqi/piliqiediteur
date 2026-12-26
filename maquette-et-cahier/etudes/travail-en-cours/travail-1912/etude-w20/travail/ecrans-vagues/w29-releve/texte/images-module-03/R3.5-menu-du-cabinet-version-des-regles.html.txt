@@ -1,0 +1,246 @@
+Tableau de bord du cabinet
+Annotation de maquette · ne se code pas
+Changé · la ligne « 0633 Programmer l'approbation des comptes 2027 » est retirée : la lettre de mission de 0633 ne prévoit pas le juridique, selon QW26a-1 (décision de Claude, option recommandée) ; les compteurs « À faire » (la tuile et la carte), « Tout », « Pour information », « Tous les dossiers » et « Lebrun Mobile » baissent d'un, et les nombres de l'« À faire » que disent les autres lignes de cette bande sont ceux d'après ce retrait ; l'échéance « 0633 Approbation des comptes 2027 » reste à l'échéancier (missions-du-cabinet.md l. 15 ; production-comptable-du-cabinet.md l. 31).
+Corrigé le 21/12/2026 · correction de E3.5 : le fond montre l'accueil d'aujourd'hui ; E3.5 reste l'écran d'origine. Le menu de l'espace du cabinet, avec « Règles fiscales 2027.4 » en bas, est celui de E3.5, sans changement ; derrière lui, le fond est l'accueil du propriétaire tel que le montre la page R13.1-accueil-proprietaire refaite en W24k, sans « Bonjour Claire D. » ni « Déconnexion » hors du menu du compte (nouveau-piliqi.md l. 19 ; cabinets.md l. 40 ; ecrans.md l. 74 et l. 79). Les lignes suivantes sont celles de la bande de E3.5, avec leurs règles ; celles qui décrivent son ancien fond (étape « Créer vos collaborateurs », colonne « Statut », carte « Ma démonstration ») gardent leur règle, mais ne se voient plus sur cette page.
+Ajout · E3.5 · En bas du menu de l'espace du cabinet : « Règles fiscales 2027.4 » avec le lien vers « Veille et mises à jour ».
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+Changé · menu de l'espace du cabinet : l'ancien menu (Tableau de bord, Collaborateurs, Identité, Clients, Nouveau client, groupe « Proposé · cahier des charges », À traiter, Collaborateurs et droits) est remplacé par le menu entier de Claire D., propriétaire du cabinet (page de référence REF-11 : Accueil, Dossiers, Portefeuille, Juridique, Échéancier, Messagerie, les neuf dossiers et « Nouveau dossier », Membres et équipes, Identité du cabinet, Vérification, Télécharger les documents, Honoraires à facturer, Mon temps, Journal d'audit, Données personnelles, Abonnement, API et webhooks, Assistance de PILIQI, groupe « Cabinet », pied « Règles fiscales 2027.4 ») ; l'entrée « Accueil » est marquée ; « Juridique » suit « Portefeuille » (ecrans.md l. 98 ; nouveau-piliqi.md l. 34 ; missions-du-cabinet.md l. 50) ; « À traiter » n'y est plus : le tableau de bord est le seul endroit où se rassemble ce qui reste à faire (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · l'en-tête du compte dit « Claire D. » et « Propriétaire du cabinet », comme ses données fixes (ecrans.md l. 98 ; nouveau-piliqi.md l. 34) ; « SIREN 009900119 » s'écrit « 009 900 119 ».
+Changé · l'étape de l'accueil « Créer vos collaborateurs · 5 collaborateurs » devient « Créer vos membres et déclarer vos experts-comptables · 5 membres », comme la liste d'étapes de la règle ; la démonstration (« Ouvrir ma démonstration ») ne change pas (cabinets.md l. 58).
+Données fixes · Cabinet Exemple (validé le 28/12/2026, code d'activité 69.20Z contrôlé le 28/12/2026, inscription à l'Ordre vérifiée le 29/12/2026) : « Validé le 14/12/2026 » devient « Validé le 28/12/2026 », « Vérifiée le 15/12/2026 » devient « Vérifiée le 29/12/2026 », et le code 69.20Y devient 69.20Z (étape, « Contrôlé : », phrase du bandeau) ; la page ne montre aucune date de contrôle ; les anciennes dates ne valent plus (donnees-fixes-des-images.md l. 114 ; maquette/demo/fictif/m01.js l. 85 et l. 86 ; cabinets.md l. 59 ; nouveau-piliqi.md l. 34).
+Changé · le contrôle du code d'activité 69.20Z de Cabinet Exemple est daté du 26/12/2026, jour de son inscription, avant tout courrier ; la page ne montre aucune date de ce contrôle, donc rien ne change à l'écran ; les lignes de cette bande qui le datent du 28/12/2026 ne valent plus (cabinets.md l. 48 ; inscription-et-verification.md l. 63 ; donnees-fixes-des-images.md l. 114).
+Changé · tableau des dossiers, colonne « Lié depuis » : SAS Lebrun Mobile (0633) « 08/01/2027 » devient « 10/01/2027 », jour de la création de la société ; SAS Mobile Express (0641) « 05/01/2027 » devient « 06/01/2027 », jour de sa création ; Maison Ferrand (0702) reste au 04/01/2027, jour de sa création ; les anciennes dates ne valent plus (QM61, option a ; donnees-fixes-des-images.md l. 111 ; donnees-fixes-des-images.md l. 113).
+Changé · colonne « Statut » : « Validée », écrit sans pastille (6 lignes) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Ajout · l'éditeur ne retient pas l'API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d'avant disent de l'API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l'écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d'avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · la carte « Ma démonstration » et son geste « Créer ma démonstration » : la démonstration propre à une société ou à un cabinet n'existe plus, celle de PILIQI est sa maquette publique (demonstration.md l. 17 et l. 18).
+Retiré · l'étape « Ouvrir ma démonstration » : elle n'est pas dans la liste des étapes du cabinet, et la démonstration propre à un cabinet n'existe plus (cabinets.md l. 30 ; demonstration.md l. 18).
+Corrigé le 21/12/2026 · le tableau des dossiers du propriétaire s'appelle « Vos clients » : c'est le bloc qui montre, pour chaque dossier, les factures à encaisser et les charges à valider ; un membre garde « Mes dossiers », borné aux dossiers où il a un rôle (cabinets.md l. 40 ; QW24-3, option a).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d'audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif Nouveau dossier
+À faire 43 8 urgentes
+Pièces à traiter 50 Reçues des clients et de la plateforme
+Opérations à affecter 67 À rapprocher ou à catégoriser
+Échéances des 20 jours 24 70 380 € pour vos dossiers
+Vos étapes : les huit sont faites 8 sur 8 Afficher
+Votre société
+Ouvrir l'administration de la société
+2 à faire dans l'administration de Cabinet Exemple, dont 1 urgente
+À faire
+i
+Calculé à l'affichage à partir de l'état des dossiers : une action faite disparaît de la liste.
+Chaque ligne d'échange mène à l'onglet « Échanges » du dossier, déjà filtré.
+43
+Tout 43
+Urgent 8
+En attente 22
+Pour information 13
+Tous les dossiers 43 Atelier Morel 9 Hôtel des Tilleuls 5 Dr A. K. 2 Lebrun Mobile 5 Mobile Express 5 Troc Multimédia 6 Maison Ferrand 7 Boulangerie des Quais 1 Café Rivoli 1
+0427 1 réponse reçue · Atelier Morel Question sur la facture Martel · J. Morel a répondu le 02/12/2027 à 17:42 Ouvrir les échanges
+0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges
+0427 1 demande en retard · Atelier Morel Relevé de novembre du compte Crédit Mutuel · avant le 01/12/2027 Ouvrir les échanges
+0633 2 demandes en retard · Lebrun Mobile Relevé de novembre · bonus réparation de novembre · avant le 30/11/2027 Ouvrir les échanges
+0427 Déposer la DSN de novembre (échéance 15/12) Gestionnaire de paie et signataire du dossier Ouvrir
+0388 Inviter le Dr A. K. à relier son espace PILIQI (relevés manquants) Sans liaison, rien n'arrive au cabinet Ouvrir
+0655 Crédit de TVA de départ à vérifier Ouvrir
+0702 Le dossier Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. Composer l'équipe du dossier Composer l'équipe
+0427 1 dépôt nouveau · Atelier Morel Facture Menuiserie Fabre · déposée par J. Morel le 29/11/2027 Ouvrir les échanges
+0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges
+0702 1 fil non lu · Maison Ferrand TVA du dîner de dégustation Ouvrir les échanges
+0633 Pour information · Régime de TVA : réel normal, mensuel, à partir du 01/04/2027, enregistré par N. Lebrun le 02/12/2027 Lebrun Mobile · message de PILIQI dans le fil du dossier
+0427 8 pièces à traiter · Atelier Morel Ouvrir
+0512 9 pièces à traiter · Hôtel des Tilleuls Ouvrir
+0633 5 pièces à traiter · Lebrun Mobile Ouvrir
+0641 13 pièces à traiter · Mobile Express Ouvrir
+0655 5 pièces à traiter · Troc Multimédia Ouvrir
+0702 10 pièces à traiter · Maison Ferrand Ouvrir
+0427 10 opérations bancaires à affecter · Atelier Morel Ouvrir
+0633 16 opérations bancaires à affecter · Lebrun Mobile Ouvrir
+0641 22 opérations bancaires à affecter · Mobile Express Ouvrir
+0655 6 opérations bancaires à affecter · Troc Multimédia Ouvrir
+0702 13 opérations bancaires à affecter · Maison Ferrand Ouvrir
+0633 2 charges à valider · Lebrun Mobile Déposées par la société Ouvrir
+0641 4 charges à valider · Mobile Express Déposées par la société Ouvrir
+0655 3 charges à valider · Troc Multimédia Déposées par la société Ouvrir
+0702 5 charges à valider · Maison Ferrand Déposées par la société Ouvrir
+Demande de lien reçue de Dr A. K., médecin SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+L'invitation à Boulangerie des Quais expire dans 2 jours SIREN 004 981 270 · envoyée le 28/11/2027 · expire le 05/12/2027 Ouvrir
+Invitation non activée : Garage Dubois SIREN 003 506 474 · envoyée le 18/11/2027 Ouvrir
+La qualité déclarée par Sarah V. attend la vérification de l'éditeur Stagiaire · déclarée le 02/12/2027 Voir la fiche
+0427 Préparer la TVA de novembre (échéance vers le 21/12) Ouvrir
+0512 Préparer la TVA de novembre (échéance vers le 17/12) Ouvrir
+0641 Préparer la TVA de novembre (échéance vers le 19/12) Ouvrir
+0702 Préparer la TVA de novembre (échéance vers le 24/12) Ouvrir
+0512 Proposer le partage de la banque (relevé de novembre manquant) Ouvrir
+0427 Programmer l'approbation des comptes 2027 Ouvrir
+0512 Programmer l'approbation des comptes 2027 Ouvrir
+0641 Programmer l'approbation des comptes 2027 Ouvrir
+0655 Programmer l'approbation des comptes 2027 Ouvrir
+0702 Programmer l'approbation des comptes 2027 Ouvrir
+Le lien avec Café Rivoli (SIREN 009 663 345 ) a pris fin le 30/11/2027 à l'initiative du client. Le dossier reste dans vos dossiers, en lecture. Notez la date de fin de la relation avec ce client : la conservation de la vigilance en part. Noter la date
+0655 Comptabilité tenue dans PILIQI : inventaire de fin d'exercice Exercice 2027 · décembre Ouvrir
+Mes signatures
+2 lettres de mission à signer 0512 · 0633 Ouvrir
+1 clôture définitive à faire 0655 · exercice 2027 · après l'arrêté des comptes Ouvrir
+1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir
+Échéances à venir
+Échéancier
+10 déc. 0633 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+10 déc. 0641 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. 0427 DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+Activité récente
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 0427 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 0427 02/12 à 15:05
+SV Sarah V. a préparé la DSN de novembre (prête à déposer) 0427 01/12 à 10:15
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0512 16/11 à 10:20
+IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20
+Vos clients
+9 dossiers
+Tous 9
+Liés 6
+Non liés 1
+Invitations envoyées 1
+Liens terminés 1
+Établissement de facturation : tous
+[CHAMP ]
+Dossier
+SIREN
+État de la société
+Fin d'exercice
+Établissements
+Factures à encaisser
+Charges
+Lié depuis
+Mon rôle
+0427 SAS Atelier Morel
+001 122 332
+Active
+Décembre
+1
+—
+5 charges à valider
+11/01/2027
+Signataire
+Ouvrir
+0512 SARL Hôtel des Tilleuls
+002 233 443
+Active
+Décembre
+1
+—
+2 charges à valider
+15/03/2027
+Signataire
+Ouvrir
+0388 Dr A. K., médecin
+003 344 553
+Demande reçue Demande de lien reçue le 01/12/2027
+—
+Aucun
+—
+—
+—
+Signataire
+Ouvrir
+0633 SAS Lebrun Mobile
+004 459 954
+Active
+Décembre
+1
+11 · 8 041,13 € dont 3 013,45 € en retard
+2 charges à valider
+10/01/2027
+Signataire
+Ouvrir
+0641 SAS Mobile Express
+005 569 900
+Active
+Décembre
+3
+23 · 22 324,35 € dont 1 353,20 € en retard
+5 charges à valider
+06/01/2027
+Chef de mission
+Ouvrir
+0655 SARL Troc Multimédia
+006 679 310
+Active
+Décembre
+1
+6 · 4 826,20 € dont 3 215,30 € en retard
+3 charges à valider Crédit de TVA de départ à vérifier
+01/02/2027
+Signataire
+Ouvrir
+0702 SAS Maison Ferrand
+007 788 995
+Active
+Décembre
+5
+20 · 3 814,39 € dont 245,55 € en retard
+5 charges à valider
+04/01/2027
+Propriétaire
+Ouvrir
+0719 SARL Boulangerie des Quais
+004 981 270
+Invitation envoyée Invitation envoyée le 28/11/2027 · expire le 05/12/2027
+—
+—
+—
+—
+—
+Signataire
+Ouvrir
+0731 SARL Café Rivoli
+009 663 345
+Lien terminé Lien terminé le 30/11/2027 à l'initiative du client
+—
+—
+—
+—
+—
+Signataire
+Ouvrir

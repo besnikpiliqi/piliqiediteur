@@ -1,0 +1,407 @@
+</style>
+</head>
+<body data-sp="soc">
+<aside class="annotation" aria-label="Annotation de maquette">
+<p class="annotation__titre">
+<svg/>Annotation de maquette · ne se code pas</p>
+<ul class="annotation__liste">
+<li>
+<b class="marque marque--ajout">Ajout</b> · 097 « Mission et honoraires » après la signature de la lettre 2028 par J. Morel, propriétaire : l’écran se garde tel quel, ce qui change est en liseré.</li>
+<li>
+<b>Ajout</b> · après la signature : « Signée le 03/12/2027 par J. Morel, gérant » et « Télécharger la lettre signée » ; « Lire et signer » disparaît (D4 ; IL17.2).</li>
+<li>
+<b>D4</b> · les deux signatures levées : la télétransmission et l’attestation s’ouvrent.</li>
+</ul>
+</aside>
+<div id="app">
+<header class="top">
+<button aria-label="Ouvrir le menu" class="ib ham" data-a="nav">
+<svg/>
+</button>
+<div class="brand">
+<span aria-hidden="true" class="logo">P</span>
+<span class="bn">PILIQI</span>
+<span class="bctx">Espace client (proposé)</span>
+</div>
+<button class="srch" data-a="palette">
+<svg/>
+<span>Rechercher</span>
+<kbd>Ctrl K</kbd>
+</button>
+<span class="sp">
+</span>
+<button aria-label="Notifications" class="ib bell" data-a="notifs">
+<svg/>
+<span class="badge">2</span>
+</button>
+<button aria-label="Menu du compte" class="who" data-a="umenu">
+<span class="av av-soc" title="J. Morel · Propriétaire · SAS Atelier Morel">JM</span>
+<span class="who-t">
+<b>J. Morel</b>
+<small>Propriétaire · SAS Atelier Morel</small>
+</span>
+<svg/>
+</button>
+</header>
+<div class="shell">
+<nav aria-label="Menu principal" class="side" id="side">
+<button class="ni" data-a="go" data-r='{"v":"acc"}'>
+<svg/>
+<span class="nl">Tableau de bord</span>
+</button>
+<div class="ng">La société</div>
+<button class="ni" data-a="go" data-r='{"v":"soc","t":"roles"}'>
+<svg/>
+<span class="nl">Comptes</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"soc","t":"etabs"}'>
+<svg/>
+<span class="nl">Établissements</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"soc","t":"audit"}'>
+<svg/>
+<span class="nl">Journal d’audit</span>
+</button>
+<div class="ng">Finances</div>
+<button class="ni" data-a="go" data-r='{"v":"fin","t":"charges"}'>
+<svg/>
+<span class="nl">Charges</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"fin","t":"tva"}'>
+<svg/>
+<span class="nl">TVA</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"fin","t":"treso"}'>
+<svg/>
+<span class="nl">Trésorerie</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"fin","t":"impots"}'>
+<svg/>
+<span class="nl">Impôts et taxes</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"fin","t":"remu"}'>
+<svg/>
+<span class="nl">Rémunérations</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"fin","t":"assoc"}'>
+<svg/>
+<span class="nl">Associés et dividendes</span>
+</button>
+<div class="ng">Activité</div>
+<button class="ni" data-a="go" data-r='{"v":"ventes"}'>
+<svg/>
+<span class="nl">Ventes</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"achats"}'>
+<svg/>
+<span class="nl">Achats et dépenses</span>
+</button>
+<div class="ng mc-h">
+<svg/> Mon cabinet</div>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"over"}'>
+<svg/>
+<span class="nl">Vue d’ensemble</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"todo"}'>
+<svg/>
+<span class="nl">À faire</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"msg"}'>
+<svg/>
+<span class="nl">Messages</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"docs"}'>
+<svg/>
+<span class="nl">Documents</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"banque"}'>
+<svg/>
+<span class="nl">Banque</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"compta"}'>
+<svg/>
+<span class="nl">Comptabilité</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"decl"}'>
+<svg/>
+<span class="nl">Déclarations</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"paie"}'>
+<svg/>
+<span class="nl">Paie</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"jur"}'>
+<svg/>
+<span class="nl">Juridique</span>
+</button>
+<button class="ni on" data-a="go" data-r='{"v":"mc","t":"mission"}'>
+<svg/>
+<span class="nl">Mission et honoraires</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mir"}'>
+<svg/>
+<span class="nl">Le dossier vu par le cabinet</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"mc","t":"liaison"}'>
+<svg/>
+<span class="nl">Liaison et partage</span>
+</button>
+<div class="ng">La société</div>
+<button class="ni" data-a="go" data-r='{"v":"soc","t":"id"}'>
+<svg/>
+<span class="nl">Identité et paramètres fiscaux</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"soc","t":"roles"}'>
+<svg/>
+<span class="nl">Comptes et rôles</span>
+</button>
+<button class="ni" data-a="go" data-r='{"v":"soc","t":"audit"}'>
+<svg/>
+<span class="nl">Journal d’audit</span>
+</button>
+<div class="sfoot">
+<b>Propriétaire</b>
+<br/>« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.</div>
+</nav>
+<div class="scrim" data-a="navclose">
+</div>
+<main class="main" id="main">
+<div class="eyebrow">
+<svg/> Mon cabinet · Cabinet Exemple</div>
+<header class="ph">
+<div class="pht">
+<h1>Mission et honoraires</h1>
+<p class="sub">Ce que le cabinet fait pour vous, ce qu’il attend de vous, et ce que cela coûte.</p>
+</div>
+</header>
+<div class="grid g2">
+<div class="col">
+<section class="card">
+<div class="ch">
+<h3>Votre lettre de mission</h3>
+</div>
+<ul class="ticks">
+<li>Présentation des comptes annuels</li>
+<li>Paie et DSN (7 bulletins)</li>
+<li>Juridique annuel</li>
+</ul>
+<ul class="kv">
+<li>
+<span>Honoraires</span>
+<span>890 € HT par mois (comptabilité, paie, juridique)</span>
+</li>
+<li>
+<span>Lettre 2027</span>
+<span>Signée le 12/01/2027</span>
+</li>
+</ul>
+<div class="ajout" data-etiquette="Ajout">
+<p>Votre cabinet télétransmet vos CA3 par [partenaire EDI], après votre accord pour chacune, avec le télérèglement que vous choisissez.</p>
+</div>
+</section>
+<section class="card">
+<div class="ch">
+<h3>Lettre de mission 2028</h3>
+</div>
+<ul class="sig">
+<li class="ok">
+<svg/>
+<span>Cabinet Exemple (Claire D.)</span>
+<small>Signée 02/12 à 16:20</small>
+</li>
+<div class="ajout" data-etiquette="Ajout">
+<li class="ok">
+<svg/>
+<span>J. Morel, gérant de SAS Atelier Morel</span>
+<small>Signée le 03/12/2027 à 10:41</small>
+</li>
+</div>
+</ul>
+<div class="ajout" data-etiquette="Ajout">
+<p>Signée le 03/12/2027 par J. Morel, gérant, au nom de SAS Atelier Morel.</p>
+</div>
+<div class="acts">
+<button class="b p s" data-a="go" data-r='{"v":"mc","t":"todo"}' type="button">
+<svg/>Lire et signer</button>
+</div>
+</section>
+</div>
+<section class="card">
+<div class="ch">
+<h3>Qui fait quoi</h3>
+</div>
+<div class="who-g">
+<div>
+<h4>
+<svg/> Le cabinet</h4>
+<ul class="ticks">
+<li>Comptabilité et rapprochement bancaire</li>
+<li>TVA mensuelle (CA3), déposée après votre accord</li>
+<li>Bulletins de paie et DSN</li>
+<li>Comptes annuels, liasse fiscale, impôt sur les sociétés</li>
+<li>Approbation des comptes et dépôt au greffe</li>
+</ul>
+</div>
+<div>
+<h4>
+<svg/> Vous</h4>
+<ul class="ticks">
+<li>Émettre vos factures dans Piliqi (envoyées par la plateforme agréée)</li>
+<li>Déposer ou photographier les justificatifs papier</li>
+<li>Envoyer les variables de paie avant le 20 du mois</li>
+<li>Répondre aux demandes du cabinet dans « À faire »</li>
+<li>Donner votre accord sur chaque déclaration de TVA</li>
+</ul>
+</div>
+</div>
+</section>
+</div>
+<div class="grid g2">
+<div class="ajout" data-etiquette="Ajout">
+<section class="card" style="margin:0">
+<div class="ch">
+<h3>Temps passé sur votre dossier</h3>
+</div>
+<ul class="kv">
+<li>
+<span>Total 2027</span>
+<b>118,4 h sur 142 h budgétées</b>
+</li>
+<li>
+<span>Présentation des comptes annuels</span>
+<b>81,5 h</b>
+</li>
+<li>
+<span>Paie et DSN</span>
+<b>25,9 h</b>
+</li>
+<li>
+<span>Juridique annuel</span>
+<b>11 h</b>
+</li>
+</ul>
+<p class="muted small">Par mois : janv. 9,2 h · févr. 10,4 h · mars 11,8 h · avr. 10,1 h · mai 10,9 h · juin 11,4 h · juil. 9,6 h · août 8,8 h · sept. 10,5 h · oct. 12,3 h · nov. 13,4 h. Le cabinet ne vous montre que les totaux par mission et par mois, jamais le détail par membre.</p>
+</section>
+</div>
+<section class="card">
+<div class="ch">
+<h3>Votre équipe</h3>
+</div>
+<ul class="team-l" data-equipe-du-dossier="0427">
+<li data-membre="claire">
+<span class="av av-cab" title="Claire D. · Expert-comptable associée">CD</span>
+<span>
+<b>Claire D.</b>
+<small>Expert-comptable signataire · propriétaire du cabinet</small>
+<span class="ajout" data-etiquette="Ajout">
+<small>Inscrite au tableau de l’Ordre de Lyon, n° 14-0042871</small>
+</span>
+</span>
+</li>
+<li data-membre="k1">
+<span class="av av-cab" title="Paul R. · Chef de mission">PR</span>
+<span>
+<b>Paul R.</b>
+<small>Chef de mission</small>
+</span>
+</li>
+<li data-membre="k2">
+<span class="av av-cab" title="Inès B. · Collaboratrice comptable">IB</span>
+<span>
+<b>Inès B.</b>
+<small>Comptable au quotidien</small>
+</span>
+</li>
+<li data-membre="k3">
+<span class="av av-cab" title="Sarah V. · Gestionnaire de paie">SV</span>
+<span>
+<b>Sarah V.</b>
+<small>Gestionnaire de paie</small>
+</span>
+</li>
+<li data-membre="k4">
+<span class="av av-cab" title="Marc L. · Juriste">ML</span>
+<span>
+<b>Marc L.</b>
+<small>Juriste</small>
+</span>
+</li>
+</ul>
+</section>
+<section class="card">
+<div class="ch">
+<h3>Vos factures d’honoraires</h3>
+</div>
+<div class="tw compact">
+<table class="t">
+<thead>
+<tr>
+<th class="">Facture</th>
+<th class="">Mois</th>
+<th class="num">Montant TTC</th>
+<th class="">
+</th>
+</tr>
+</thead>
+<tbody>
+<tr class="">
+<td class="" data-l="Facture">
+<span class="mono">CE-2027-11-0427</span>
+</td>
+<td class="" data-l="Mois">novembre</td>
+<td class="num" data-l="Montant TTC">1 068,00 €</td>
+<td class="" data-l="">
+<span class="chip ok s">Prélevée le 25</span>
+</td>
+</tr>
+<tr class="">
+<td class="" data-l="Facture">
+<span class="mono">CE-2027-10-0427</span>
+</td>
+<td class="" data-l="Mois">octobre</td>
+<td class="num" data-l="Montant TTC">1 068,00 €</td>
+<td class="" data-l="">
+<span class="chip ok s">Prélevée le 25</span>
+</td>
+</tr>
+<tr class="">
+<td class="" data-l="Facture">
+<span class="mono">CE-2027-09-0427</span>
+</td>
+<td class="" data-l="Mois">septembre</td>
+<td class="num" data-l="Montant TTC">1 068,00 €</td>
+<td class="" data-l="">
+<span class="chip ok s">Prélevée le 25</span>
+</td>
+</tr>
+<tr class="">
+<td class="" data-l="Facture">
+<span class="mono">CE-2027-08-0427</span>
+</td>
+<td class="" data-l="Mois">août</td>
+<td class="num" data-l="Montant TTC">1 068,00 €</td>
+<td class="" data-l="">
+<span class="chip ok s">Prélevée le 25</span>
+</td>
+</tr>
+<tr class="">
+<td class="" data-l="Facture">
+<span class="mono">CE-2027-07-0427</span>
+</td>
+<td class="" data-l="Mois">juillet</td>
+<td class="num" data-l="Montant TTC">1 068,00 €</td>
+<td class="" data-l="">
+<span class="chip ok s">Prélevée le 25</span>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</div>
+</main>
+</div>
+</div>
+</body>
+</html>
+

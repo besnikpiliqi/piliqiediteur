@@ -1,0 +1,11 @@
+Mot de passe oublié
+P PILIQI
+Mot de passe oublié
+Le propriétaire reçoit un lien pour choisir un nouveau mot de passe.
+Adresse e-mail de connexion
+[CHAMP [adresse masquée]]
+Celle de votre compte de propriétaire, confirmée par un lien.
+Envoyer le lien
+Vous n'êtes pas le propriétaire ? Vous n'avez pas d'adresse de connexion : demandez à votre responsable, ou au propriétaire, de vous redonner l'accès. Personne ne redonne l'accès du propriétaire : s'il n'a plus son adresse, il s'adresse à l'éditeur.
+Retour à la connexion
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

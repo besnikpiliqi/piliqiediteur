@@ -1,0 +1,54 @@
+{
+ "regle": "Une exception ne couvre qu'une erreur qu'une ligne de règle ou des données fixes justifie, citée ; jamais pour faire baisser un compte. Chaque entrée vise une sorte, un motif de page et un motif du texte à l'écran (re.search) : seule l'erreur qui répond aux trois est couverte.",
+ "exceptions": [
+  {
+   "id": "X01",
+   "sorte": "personnes",
+   "page": "^images-module-2c?/T3-transmission-acceptee\\.html$|^images-remises-p1-p2/T3-transmission-acceptee\\.html$|VS3-verification-propriete-transmise",
+   "ecran": "^L\\. Fontaine · Propriétaire · SAS Mobile Express$",
+   "source": "donnees-fixes-des-images.md l. 84 : « T3-transmission-acceptee et VS3-verification-propriete-transmise […] montrent l'état après une transmission de la propriété : L. Fontaine, propriétaire de SAS Mobile Express […] par transmission depuis le 09/12/2027 »"
+  },
+  {
+   "id": "X02",
+   "sorte": "dates",
+   "page": "^images-module-18/N18\\.5-",
+   "ecran": "13/12/2027",
+   "source": "donnees-fixes-des-images.md l. 86 : « N18.5 : état illustratif du 13/12/2027 »"
+  },
+  {
+   "id": "X03",
+   "sorte": "dates",
+   "page": "E16\\.1-comptabilite-apres-retrait-de-la-declaration|N15\\.4-anciens-echanges",
+   "ecran": "31/12/2027",
+   "source": "donnees-fixes-des-images.md l. 86 : « dans l'état d'après (E16.1-comptabilite-apres-retrait-de-la-declaration, N15.4-anciens-echanges), le propriétaire a retiré la déclaration le 31/12/2027 »"
+  },
+  {
+   "id": "X04",
+   "sorte": "identifiants",
+   "page": "^images-module-04/E4\\.2-creer-client-siren-inexistant\\.html$",
+   "ecran": "SIREN \\* 123456789 9 chiffres, sans espace\\. Ou un SIRET à la place\\.",
+   "source": "catalogue.md l. 20 : la clé du SIREN se vérifie, refus « Ce SIREN n'existe pas : vérifiez ses 9 chiffres. » ; l'écran montre ce refus sous le numéro saisi"
+  },
+  {
+   "id": "X05",
+   "sorte": "identifiants",
+   "page": "^images-module-20/N20\\.3-enregistrer-un-compte-iban-invalide\\.html$",
+   "ecran": "IBAN FR76 9999 9001 0104 1200 0567 869 Cet IBAN n’est pas valide",
+   "source": "catalogue.md l. 101 : « Le compte est un IBAN à la clé contrôlée (reste de la division par 97 égal à 1) » ; l'écran montre le refus d'un IBAN à la clé fausse"
+  },
+  {
+   "id": "X06",
+   "sorte": "personnes",
+   "page": "^images-module-17/R17\\.1-tva-sans-chef-de-mission\\.html$",
+   "ecran": "^0427 : CD IB SV ML$",
+   "source": "donnees-fixes-des-images.md l. 166 : « R17.1-tva-sans-chef-de-mission montre l’onglet « TVA » du dossier 0427 dans un état illustratif sans chef de mission […] ; sa pile d’avatars y est « CD IB SV ML » » (declaration-de-tva.md l. 37)"
+  },
+  {
+   "id": "X07",
+   "sorte": "etablissements",
+   "page": "^images-module-08/E8\\.8-creation-code-68-20-logements\\.html$",
+   "ecran": "Vannes · Locations du Golfe",
+   "source": "donnees-fixes-des-images.md l. 17 : « Les images d'une activité ou d'un territoire que la base n'a pas pour SAS Mobile Express montrent un établissement d'exemple de cette société, comme le fait la maquette unique (E8.1 à E8.11 […]) » ; E8.8, écran de la maquette unique gardé tel quel, crée l'établissement d'exemple « Vannes · Locations du Golfe » (LGM), qui n'est montré que là"
+  }
+ ]
+}

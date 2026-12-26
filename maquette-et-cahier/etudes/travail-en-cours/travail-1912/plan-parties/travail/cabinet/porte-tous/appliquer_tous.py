@@ -1,0 +1,179 @@
+"""Applique le découpage par bouton (decoupage/*.json) aux lignes de règles et aux écrans.
+
+Sorties :
+- donnees/parties.json : la liste des parties et des fichiers communs, fusionnée ;
+- donnees/regles-par-partie.tsv : chaque ligne de règle et sa nouvelle partie ;
+- donnees/ecrans-par-partie.tsv : chaque écran et sa nouvelle partie ;
+- donnees/porte-decoupage.txt : le contrôle (0 problème attendu).
+"""
+import csv
+import glob
+import json
+import os
+import re
+import sys
+from collections import Counter, defaultdict
+
+P = '/tmp/claude-0/s/776445562285/scratchpad/plan-parties'
+H = '/tmp/claude-0/s/776445562285/scratchpad/historique/parties'
+problemes = []
+
+
+def pb(msg):
+    problemes.append(msg)
+
+
+groupes = {}
+for f in sorted(glob.glob(f'{P}/decoupage/*.json')):
+    groupes[os.path.basename(f)[:-5]] = json.load(open(f, encoding='utf-8'))
+
+parties = {}
+for g, d in groupes.items():
+    for p in d.get('parties', []):
+        if p['id'] in parties:
+            pb(f"partie en double : {p['id']} ({parties[p['id']]['_groupe']} et {g})")
+        if not re.fullmatch(r'(acces|etablissement|societe|cabinet|editeur|site-public|commun)/[a-z0-9-]+', p['id']):
+            pb(f"identifiant mal formé : {p['id']}")
+        p['_groupe'] = g
+        parties[p['id']] = p
+    for c in d.get('communs_proposes', []):
+        cid = c['id'] if c['id'].startswith('commun/') else 'commun/' + c['id'].split(':')[-1]
+        if cid in parties and parties[cid].get('_commun'):
+            pb(f'commun proposé en double : {cid}')
+        parties[cid] = {'id': cid, 'titre': c.get('sujet', ''), 'espace': 'commun', 'vient_de': c.get('vient_de', []),
+                        'paths': c.get('paths', []), '_groupe': g, '_commun': True}
+
+# ancienne partie -> nouvelles parties
+anc = defaultdict(set)
+for pid, p in parties.items():
+    for v in p.get('vient_de', []):
+        anc[v.replace('commun/', 'commun:') if v.startswith('commun/') and not v.startswith('commun:') else v].add(pid)
+        anc[v].add(pid)
+
+reaff_r, reaff_e = {}, {}
+for g, d in groupes.items():
+    for r in d.get('regles', []):
+        if r['id'] in reaff_r and reaff_r[r['id']] != r['partie']:
+            pb(f"ligne réaffectée deux fois : {r['id']} → {reaff_r[r['id']]} et {r['partie']}")
+        reaff_r[r['id']] = r['partie']
+    for e in d.get('ecrans', []):
+        if e['chemin'] in reaff_e and reaff_e[e['chemin']] != e['partie']:
+            pb(f"écran réaffecté deux fois : {e['chemin']} → {reaff_e[e['chemin']]} et {e['partie']}")
+        reaff_e[e['chemin']] = e['partie']
+
+for pid in set(reaff_r.values()) | set(reaff_e.values()):
+    if pid not in parties:
+        pb(f'réaffectation vers une partie inconnue : {pid}')
+
+
+def nouvelle(ancienne, explicite, quoi):
+    if explicite:
+        return explicite
+    cibles = anc.get(ancienne, set())
+    if len(cibles) == 1:
+        return next(iter(cibles))
+    if not cibles:
+        pb(f'{quoi} : ancienne partie « {ancienne} » dans aucun vient_de')
+    else:
+        pb(f'{quoi} : ancienne partie « {ancienne} » coupée en {sorted(cibles)} sans réaffectation')
+    return ''
+
+
+# règles
+lignes = list(csv.DictReader(open(f'{P}/donnees/lignes-regles.tsv', encoding='utf-8'), delimiter='\t'))
+ids = {l['id'] for l in lignes}
+for i in reaff_r:
+    if i not in ids:
+        pb(f'réaffectation d’une ligne inconnue : {i}')
+sortie_r = []
+for l in lignes:
+    if l['partie_etude'] == 'en-tête' and l['id'] not in reaff_r:
+        sortie_r.append([l['id'], 'en-tête', l['texte']])
+        continue
+    n = nouvelle(l['partie_etude'], reaff_r.get(l['id']), f"ligne {l['id']}")
+    sortie_r.append([l['id'], n, l['texte']])
+# une sous-puce reste dans la partie de sa ligne mère
+_src = {}
+
+
+def _lignes_fichier(fichier):
+    if fichier not in _src:
+        _src[fichier] = open(f'/home/user/piliqiediteur/.claude/rules/{fichier}', encoding='utf-8').read().split('\n')
+    return _src[fichier]
+
+
+_partie = {r[0]: r[1] for r in sortie_r}
+for i, pid in _partie.items():
+    fichier, n = i.rsplit(':', 1)
+    src = _lignes_fichier(fichier)
+    n = int(n)
+    if n > len(src):
+        pb(f'ligne {i} absente du fichier actuel')
+        continue
+    ligne = src[n - 1]
+    ind = len(ligne) - len(ligne.lstrip(' '))
+    if ind == 0 or not ligne.lstrip().startswith(('- ', '* ')):
+        continue
+    for k in range(n - 2, -1, -1):
+        if src[k].strip() and len(src[k]) - len(src[k].lstrip(' ')) < ind:
+            mere = f'{fichier}:{k + 1}'
+            if _partie.get(mere) != pid:
+                pb(f'sous-puce {i} dans {pid}, sa ligne mère {mere} dans {_partie.get(mere, "aucune partie")}')
+            break
+
+with open(f'{P}/travail/cabinet/porte-tous/regles-par-partie.tsv', 'w', encoding='utf-8', newline='') as f:
+    w = csv.writer(f, delimiter='\t', lineterminator='\n')
+    w.writerow(['id', 'partie', 'texte'])
+    w.writerows(sortie_r)
+
+# écrans
+ecr = list(csv.DictReader(open(f'{H}/ecrans-par-partie.tsv', encoding='utf-8'), delimiter='\t'))
+chemins = {e['chemin'] for e in ecr}
+for c in reaff_e:
+    if c not in chemins:
+        pb(f'réaffectation d’un écran inconnu : {c}')
+sortie_e = []
+for e in ecr:
+    n = nouvelle(e['partie proposée'], reaff_e.get(e['chemin']), f"écran {e['chemin']}")
+    sortie_e.append([e['chemin'], e['code'], n, e['titre'], e['écran de la galerie'], e['état']])
+with open(f'{P}/travail/cabinet/porte-tous/ecrans-par-partie.tsv', 'w', encoding='utf-8', newline='') as f:
+    w = csv.writer(f, delimiter='\t', lineterminator='\n')
+    w.writerow(['chemin', 'code', 'partie', 'titre', 'ecran_galerie', 'etat'])
+    w.writerows(sortie_e)
+
+# anciennes parties absentes
+anciennes = {l['partie_etude'] for l in lignes if l['partie_etude'] not in ('en-tête', '')} | {e['partie proposée'] for e in ecr}
+for a in sorted(anciennes):
+    if a not in anc:
+        pb(f'ancienne partie sans suite : {a}')
+
+# bilan par partie
+nr = Counter(r[1] for r in sortie_r)
+ne = Counter(e[2] for e in sortie_e)
+taille = Counter()
+for r in sortie_r:
+    taille[r[1]] += len(r[2]) + 1
+for pid, p in parties.items():
+    p['_lignes'] = nr.get(pid, 0)
+    p['_ecrans'] = ne.get(pid, 0)
+    p['_taille_regles'] = taille.get(pid, 0)
+    if not p.get('_commun') and not p['_lignes'] and not p['_ecrans']:
+        pb(f'partie vide (ni règle ni écran) : {pid}')
+
+json.dump({'parties': parties,
+           'autres_espaces': {g: d.get('parties_d_autres_espaces', []) for g, d in groupes.items()},
+           'remarques': {g: d.get('remarques', []) for g, d in groupes.items()}},
+          open(f'{P}/travail/cabinet/porte-tous/parties.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
+
+with open(f'{P}/travail/cabinet/porte-tous/porte-decoupage.txt', 'w', encoding='utf-8') as f:
+    f.write(f"{len([p for p in parties.values() if not p.get('_commun')])} parties, "
+            f"{len([p for p in parties.values() if p.get('_commun')])} fichiers communs ; "
+            f"{len(sortie_r)} lignes de règles, {len(sortie_e)} écrans ; {len(problemes)} problème(s)\n")
+    for m in problemes:
+        f.write(m + '\n')
+    f.write('\nPartie\tlignes\técrans\ttaille des règles\n')
+    for pid in sorted(parties):
+        p = parties[pid]
+        f.write(f"{pid}\t{p['_lignes']}\t{p['_ecrans']}\t{p['_taille_regles']}\n")
+print(open(f'{P}/travail/cabinet/porte-tous/porte-decoupage.txt', encoding='utf-8').read()[:3000])
+sys.exit(1 if problemes else 0)

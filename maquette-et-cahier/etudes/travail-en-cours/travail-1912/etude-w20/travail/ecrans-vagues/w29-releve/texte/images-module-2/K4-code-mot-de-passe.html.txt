@@ -1,0 +1,22 @@
+Mot de passe de l'inscription
+P PILIQI
+Déjà inscrit ? Se connecter
+Saisir le code du courrier
+Saisissez le SIREN et le code imprimés sur le courrier recommandé. La personne qui saisit ce code devient propriétaire de l'inscription de la société.
+Le courrier recommandé Le code, au format XXXX-XXXX-XXXX, est imprimé sous le QR code du courrier, qui ouvre cette page avec le SIREN déjà rempli.
+SIREN
+[CHAMP 006 371 298]
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP K7QM-4D9X-2WPA]
+Votre compte
+Si vous avez inscrit la société, saisissez l'adresse e-mail et le mot de passe de votre inscription : vos comptes restent. Sinon, choisissez votre adresse e-mail et votre mot de passe : vous devenez propriétaire, et les comptes créés avant vous sont retirés de la société ; votre adresse ne servira à vous connecter qu'une fois confirmée par le lien qui lui sera envoyé.
+Adresse e-mail
+[CHAMP [adresse masquée]]
+Mot de passe
+[CHAMP ••••••••••]
+Ce n'est pas le mot de passe de l'inscription faite avec cette adresse : saisissez-le, ou choisissez une autre adresse.
+Confirmation du mot de passe (si vous le choisissez maintenant)
+[CHAMP ]
+Valider
+Vous n'avez plus le courrier ? Me connecter pour demander un nouveau courrier
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

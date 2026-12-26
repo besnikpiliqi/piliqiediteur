@@ -1,0 +1,43 @@
+const { chromium } = require('playwright');
+const path = require('path');
+const S = '/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/11/sortie/';
+(async () => {
+  const b = await chromium.launch();
+  const res = [];
+  const ok = (c, m) => { res.push((c ? 'OK   ' : 'ÉCHEC ') + m); };
+  for (const w of [1280, 390]) {
+    const ctx = await b.newContext({ viewport: { width: w, height: 900 }, deviceScaleFactor: 1 });
+    const page = await ctx.newPage();
+    const errs = []; page.on('pageerror', e => errs.push(String(e)));
+    const nom = () => path.basename(page.url()).replace('.html', '');
+    const ouvrirMenu = async () => { if (w < 900) { await page.locator('button.ham, [data-a=nav]').first().click(); await page.waitForTimeout(80); } };
+    const noscroll = async (m) => ok(!(await page.evaluate(() => document.documentElement.scrollWidth > innerWidth)), w + ' · pas de défilement horizontal (' + m + ')');
+    await page.goto('file://' + S + 'index.html');
+    await page.locator('a:has-text("Commencer")').first().click();
+    ok(nom() === 'E11.5-accueil-de-la-societe-fin-d-annee', w + ' · Commencer → ' + nom());
+    await noscroll('accueil fin d’année');
+    await page.locator('a:has-text("Clôturer")').first().click();
+    ok(nom() === 'N11.9-travaux-d-inventaire', w + ' · « Clôturer » → ' + nom());
+    await page.locator('a:has-text("Valider")').first().click();
+    ok(nom() === 'N11.9-valider-le-stock', w + ' · « Valider » (stock) → ' + nom());
+    await noscroll('fenêtre Valider');
+    await page.locator('[role=dialog] a:has-text("Annuler"), [role=dialog] [aria-label="Fermer"], [role=dialog] a:has-text("Fermer")').first().click();
+    ok(nom() === 'N11.9-travaux-d-inventaire', w + ' · fermer la fenêtre → ' + nom());
+    await page.locator('a:has-text("Passer à la clôture")').first().click();
+    ok(nom() === 'N11.10-cloture-etapes', w + ' · « Passer à la clôture » → ' + nom());
+    await ouvrirMenu();
+    await page.locator('nav.side a:has-text("Grand livre")').first().click();
+    ok(nom() === 'N11.4-grand-livre', w + ' · menu « Grand livre » → ' + nom());
+    await page.locator('a:has-text("Télécharger (PDF)")').first().click();
+    ok(nom() === 'N11.4-grand-livre-telecharger', w + ' · « Télécharger (PDF) » → ' + nom());
+    await page.locator('[role=dialog] [aria-label="Fermer"], [role=dialog] a:has-text("Fermer")').first().click();
+    ok(nom() === 'N11.4-grand-livre', w + ' · « Fermer » → ' + nom());
+    await ouvrirMenu();
+    await page.locator('nav.side a:has-text("Tableau de bord")').first().click();
+    ok(nom() === 'E11.5-accueil-de-la-societe', w + ' · menu « Tableau de bord » → ' + nom());
+    ok(errs.length === 0, w + ' · aucune erreur de script ' + errs.join('|'));
+    await ctx.close();
+  }
+  await b.close();
+  console.log(res.join('\n'));
+})();

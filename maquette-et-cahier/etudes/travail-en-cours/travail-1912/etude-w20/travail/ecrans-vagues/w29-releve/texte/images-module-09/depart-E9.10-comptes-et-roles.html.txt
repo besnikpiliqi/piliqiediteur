@@ -1,0 +1,123 @@
+Comptes et rôles
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Comptes
+SAS Mobile Express · 9 comptes
+Créer un administrateur N
+Rôle
+Tous
+Propriétaire
+Vendeur
+Observateur
+Responsable
+Administrateur
+Statut
+Tous
+Actif
+Suspendu
+Retiré
+[CASE] Mot de passe encore l'identifiant
+[CHAMP ] /
+Nom
+Identifiant
+Rôle
+Établissements
+Statut
+À surveiller
+Actions
+S. Haddad
+48207913
+Propriétaire
+Tous les établissements
+Actif
+—
+Fiche
+A. Morin
+31872064
+Vendeur
+Paris 11e · Oberkampf
+Actif
+Mot de passe : l'identifiant Jamais connecté
+Fiche
+B. Lemaire
+19573640
+Vendeur
+Paris 11e · Oberkampf
+Retiré
+—
+Fiche
+E. Caron
+62905318
+Observateur
+Vincennes · Château
+Suspendu
+—
+Fiche
+H. Perrin
+26581430
+Responsable
+Montreuil · Croix-de-Chavaux
+Actif
+—
+Fiche
+K. Benali
+57360928
+Responsable
+Paris 11e · Oberkampf
+Actif
+—
+Fiche
+L. Fontaine
+73019482
+Administrateur
+Tous les établissements
+Actif
+—
+Fiche
+R. Diallo
+84126537
+Vendeur
+Montreuil · Croix-de-Chavaux
+Actif
+—
+Fiche
+T. Girard
+90437215
+Vendeur
+Vincennes · Château
+Actif
+—
+Fiche
+Affichage de 1 à 9 sur 9 résultats
+par page
+25

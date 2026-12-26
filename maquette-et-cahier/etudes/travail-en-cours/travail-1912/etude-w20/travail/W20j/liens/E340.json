@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "libelle": "Ouvrir le fichier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "libelle": "Imprimer",
+  "cible": "affichage"
+ }
+]

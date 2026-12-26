@@ -1,0 +1,2298 @@
+{
+ "partie": "08",
+ "entrees": [
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "index": 36,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "index": 37,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "index": 38,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "index": 39,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-etat-a-etablir",
+   "index": 34,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-etat-etabli",
+   "index": 33,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 36,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 37,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 38,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 39,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 36,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 37,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 38,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 39,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-lecture-seule",
+   "index": 36,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-lecture-seule",
+   "index": 37,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-lecture-seule",
+   "index": 38,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 : écran dessiné (E027, W20o)",
+   "w20": "W20o",
+   "page": "N8.1-taxe-de-sejour-lecture-seule",
+   "index": 39,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 40,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 41,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 35,
+   "libelle": "Noter le reversement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.7-contrats-de-location",
+   "index": 32,
+   "libelle": "À émettre (1)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.7-contrats-de-location-depot-a-rendre",
+   "index": 32,
+   "libelle": "À émettre (1)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.7-contrats-de-location-vide",
+   "index": 32,
+   "libelle": "À émettre (1)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.8-contrat-de-location",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.8-contrat-de-location-depot-a-rendre",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-recevoir-un-depot",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-recevoir-un-depot-au-dela-du-prix",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-recevoir-un-depot-caisse-fermee",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-rendre-le-depot",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-rendre-le-depot-au-dela-du-reste",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-garder-une-part-facture-due",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-garder-une-part-dommage",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-garder-une-part-au-dela-du-reste",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "C8.1-garder-une-part-remise-en-etat",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 : écran dessiné (E035, W20o)",
+   "w20": "W20o",
+   "page": "C8.1-garder-une-part-perte-ou-destruction",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-contrats-de-location",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "index": 32,
+   "libelle": "Contrats de location",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "index": 33,
+   "libelle": "Émettre la sélection (1)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-contrats-de-location",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N8.7-liste-emettre-brouillons-factures-etablissement-apres",
+   "index": 32,
+   "libelle": "Contrats de location",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-attestations-d-assurance",
+   "index": 20,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-attestations-d-assurance",
+   "index": 23,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-attestations-d-assurance",
+   "index": 26,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-attestations-d-assurance",
+   "index": 29,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-attestations-d-assurance-expiree",
+   "index": 20,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-deposer-une-attestation",
+   "index": 20,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-deposer-une-attestation",
+   "index": 23,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-deposer-une-attestation",
+   "index": 26,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-deposer-une-attestation-fichier-refuse",
+   "index": 20,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-deposer-une-attestation-fichier-refuse",
+   "index": 23,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-deposer-une-attestation-fichier-refuse",
+   "index": 26,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-etablissements-couverts",
+   "index": 20,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-etablissements-couverts",
+   "index": 23,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-etablissements-couverts",
+   "index": 26,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 : écran dessiné (E036, W20o)",
+   "w20": "W20o",
+   "page": "N8.10-attestation-de-l-etablissement",
+   "index": 34,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "index": 32,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-attestations-d-assurance",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "index": 33,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.8-contrat-de-location",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.8-contrat-de-location-depot-a-rendre",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.8-contrat-de-location-lecture-seule",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-recevoir-un-depot",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-recevoir-un-depot-au-dela-du-prix",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-recevoir-un-depot-caisse-fermee",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-rendre-le-depot",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-rendre-le-depot-au-dela-du-reste",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-rendre-le-depot-lecture-seule",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-garder-une-part-facture-due",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-garder-une-part-dommage",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "N8.9-garder-une-part-au-dela-du-reste",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "C8.1-garder-une-part-remise-en-etat",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 : écran dessiné (E039, W20o)",
+   "w20": "W20o",
+   "page": "C8.1-garder-une-part-perte-ou-destruction",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.8-apercu-pdf-contrat-location",
+   "index": 39,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.8-apercu-pdf-contrat-location",
+   "index": 40,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-contrats-de-location",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N8.8-apercu-pdf-contrat-location",
+   "index": 32,
+   "libelle": "Contrats de location",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.9-rendre-le-depot",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N8.8-apercu-pdf-contrat-location",
+   "index": 36,
+   "libelle": "Rendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 : écran dessiné (E073, W20o)",
+   "w20": "W20o",
+   "page": "N8.5-nouvelle-situation",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 : écran dessiné (E073, W20o)",
+   "w20": "W20o",
+   "page": "N8.5-nouvelle-situation-refus-avancement",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 : écran dessiné (E073, W20o)",
+   "w20": "W20o",
+   "page": "N8.5-nouvelle-situation-refus-plus-de-100",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 : écran dessiné (E073, W20o)",
+   "w20": "W20o",
+   "page": "N8.5-nouvelle-situation-aucune-ligne-avancee",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 : écran dessiné (E073, W20o)",
+   "w20": "W20o",
+   "page": "N8.5-facture-de-solde",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 : écran dessiné (E073, W20o)",
+   "w20": "W20o",
+   "page": "N8.5-situation-en-autoliquidation",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 : écran dessiné (E073, W20o)",
+   "w20": "W20o",
+   "page": "N8.5-nouvelle-situation-sans-attestation",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 : écran dessiné (E073, W20o)",
+   "w20": "W20o",
+   "page": "N8.5-nouvelle-situation-certification-manquante",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-nouvelle-situation",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "index": 38,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-nouvelle-situation",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "index": 39,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.3-chantiers",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "index": 34,
+   "libelle": "Chantiers",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.4-chantier",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "index": 37,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 : écran dessiné (E074, W20o)",
+   "w20": "W20o",
+   "page": "N8.11-sejour-en-cours",
+   "index": 37,
+   "libelle": "Imprimer la note provisoire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 : écran dessiné (E074, W20o)",
+   "w20": "W20o",
+   "page": "N8.11-ajouter-a-la-note",
+   "index": 37,
+   "libelle": "Imprimer la note provisoire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 : écran dessiné (E074, W20o)",
+   "w20": "W20o",
+   "page": "N8.11-annuler-une-ligne",
+   "index": 37,
+   "libelle": "Imprimer la note provisoire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 : écran dessiné (E074, W20o)",
+   "w20": "W20o",
+   "page": "N8.11-annuler-une-ligne-sans-motif",
+   "index": 37,
+   "libelle": "Imprimer la note provisoire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 : écran dessiné (E074, W20o)",
+   "w20": "W20o",
+   "page": "N8.11-facturer-le-sejour",
+   "index": 37,
+   "libelle": "Imprimer la note provisoire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 : écran dessiné (E074, W20o)",
+   "w20": "W20o",
+   "page": "N8.11-facturer-le-sejour-en-facture",
+   "index": 37,
+   "libelle": "Imprimer la note provisoire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 : écran dessiné (E074, W20o)",
+   "w20": "W20o",
+   "page": "N8.11-sejour-depart-passe",
+   "index": 37,
+   "libelle": "Imprimer la note provisoire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 : écran dessiné (E074, W20o)",
+   "w20": "W20o",
+   "page": "N8.11-sejour-facture",
+   "index": 35,
+   "libelle": "Imprimer la note",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "index": 38,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "index": 39,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E082, W20o)",
+   "w20": "W20o",
+   "page": "E8.1-caisse-restauration-sur-place",
+   "index": 33,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E082, W20o)",
+   "w20": "W20o",
+   "page": "E8.1-caisse-restauration-a-emporter",
+   "index": 33,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E082, W20o)",
+   "w20": "W20o",
+   "page": "E8.1-caisse-restauration-tables",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E082, W20o)",
+   "w20": "W20o",
+   "page": "E8.1-caisse-hebergement-nuitee",
+   "index": 35,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E082, W20o)",
+   "w20": "W20o",
+   "page": "E8.1-caisse-hebergement-mettre-sur-la-chambre",
+   "index": 35,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-4",
+   "raison": "W29 : l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E8.8-creation-limites-connues",
+   "index": 23,
+   "libelle": "Continuer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-4",
+   "raison": "W29 : l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E8.8-creation-premier-hebergement",
+   "index": 23,
+   "libelle": "Continuer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-4",
+   "raison": "W29 : l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E8.8-creation-code-68-20-logements",
+   "index": 23,
+   "libelle": "Continuer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-4",
+   "raison": "W29 : l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F8.2-creation-code-55-restauration",
+   "index": 23,
+   "libelle": "Continuer"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-hebergements",
+   "index": 34,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-hebergement",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-taxes-additionnelles",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-reglages",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-lecture-seule",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C8.7-hebergements-prestations",
+   "index": 33,
+   "libelle": "Exporter",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.6-retenues-a-encaisser",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.6-retenues-a-encaisser-echues",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.6-retenues-a-encaisser-vide",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.6-encaisser-la-retenue",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.6-encaisser-la-retenue-consignataire",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.6-retenues-a-encaisser-lecture-seule",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.3-chantiers",
+   "index": 36,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.3-chantiers-receptionnes",
+   "index": 36,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.3-chantiers-vide",
+   "index": 36,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.3-chantiers-sans-attestation",
+   "index": 36,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.3-chantiers-lecture-seule",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.7-contrats-de-location",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.7-contrats-de-location-depot-a-rendre",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.7-contrats-de-location-vide",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.7-contrats-de-location-lecture-seule",
+   "index": 33,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.11-sejours-en-cours",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.11-sejours-en-cours-vide",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.11-ouvrir-un-sejour",
+   "index": 35,
+   "libelle": "Exporter la liste",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-etat-a-etablir",
+   "index": 35,
+   "libelle": "Télécharger (tableur)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N8.1-taxe-de-sejour-etat-etabli",
+   "index": 34,
+   "libelle": "Télécharger (tableur)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "W20 suite : écran dessiné (E039, W20o)",
+   "w20": "suite",
+   "page": "N8.8-apercu-pdf-contrat-location",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "raison": "W20 suite : écran dessiné (E035, W20o)",
+   "w20": "suite",
+   "page": "N8.8-apercu-pdf-contrat-location",
+   "index": 38,
+   "libelle": "Ouvrir la liste « À émettre »",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 suite : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "suite",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 33,
+   "libelle": "Exporter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 suite : écran dessiné (E027, W20o)",
+   "w20": "suite",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 36,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 suite : écran dessiné (E027, W20o)",
+   "w20": "suite",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 37,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 suite : écran dessiné (E027, W20o)",
+   "w20": "suite",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 38,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "W20 suite : écran dessiné (E027, W20o)",
+   "w20": "suite",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 39,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "raison": "W20 suite : écran dessiné (E073, W20o)",
+   "w20": "suite",
+   "page": "N8.5-apercu-avant-emission-situation-travaux-ou-factu",
+   "index": 35,
+   "libelle": "Aperçu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "W20 suite : écran dessiné (E074, W20o)",
+   "w20": "suite",
+   "page": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "index": 37,
+   "libelle": "Imprimer la note provisoire",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 manuel : « Voir » une attestation ouvre la fenêtre d'aperçu du PDF, qui est cette page (même compte) ; même choix que pour « Voir » sur les autres pages de la liste des attestations",
+   "w20": "manuel",
+   "page": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "index": 20,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 manuel : « Voir » une attestation ouvre la fenêtre d'aperçu du PDF, qui est cette page (même compte) ; même choix que pour « Voir » sur les autres pages de la liste des attestations",
+   "w20": "manuel",
+   "page": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "index": 23,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 manuel : « Voir » une attestation ouvre la fenêtre d'aperçu du PDF, qui est cette page (même compte) ; même choix que pour « Voir » sur les autres pages de la liste des attestations",
+   "w20": "manuel",
+   "page": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "index": 26,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "raison": "W20 manuel : « Voir » une attestation ouvre la fenêtre d'aperçu du PDF, qui est cette page (même compte) ; même choix que pour « Voir » sur les autres pages de la liste des attestations",
+   "w20": "manuel",
+   "page": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "index": 29,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N8.7-liste-emettre-brouillons-factures-etablissement",
+   "index": 4,
+   "libelle": "LO Lorient · Location MOBILE EXPRESS · LOR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N8.7-liste-emettre-brouillons-factures-etablissement-apres",
+   "index": 4,
+   "libelle": "LO Lorient · Location MOBILE EXPRESS · LOR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N8.8-apercu-pdf-contrat-location",
+   "index": 4,
+   "libelle": "LO Lorient · Location MOBILE EXPRESS · LOR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "index": 4,
+   "libelle": "VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "index": 4,
+   "libelle": "VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "C8.2-fiche-client-attestation-annuelle",
+   "index": 52,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N8.10-attestations-d-assurance",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N8.10-apercu-pdf-attestation-assurance-deposee",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N8.10-attestations-d-assurance-aucune",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N8.10-attestations-d-assurance-expiree",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N8.10-deposer-une-attestation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N8.10-deposer-une-attestation-fichier-refuse",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N8.10-etablissements-couverts",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E8.7-identite-attestations",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E8.8-creation-limites-connues",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E8.8-creation-premier-hebergement",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E8.8-creation-code-68-20-logements",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F8.1-identite-assurance-professionnelle",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F8.2-creation-code-55-restauration",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-contrats-de-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 32,
+   "libelle": "Contrats de location",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 34,
+   "libelle": "Envoyer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-noter-la-signature-sur-papier",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 35,
+   "libelle": "Noter la signature sur papier",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 36,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 37,
+   "libelle": "Aperçu",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 38,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 39,
+   "libelle": "Envoyer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.7-contrats-de-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-noter-la-signature-sur-papier",
+   "index": 32,
+   "libelle": "Contrats de location",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-apercu-pdf-contrat-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-noter-la-signature-sur-papier",
+   "index": 33,
+   "libelle": "Contrat (PDF)",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-envoyer-le-lien",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-noter-la-signature-sur-papier",
+   "index": 34,
+   "libelle": "Envoyer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-noter-la-signature-sur-papier",
+   "index": 35,
+   "libelle": "Noter la signature sur papier",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-noter-la-signature-sur-papier",
+   "index": 36,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-noter-la-signature-sur-papier",
+   "index": 37,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-de-location",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.8-contrat-noter-la-signature-sur-papier",
+   "index": 38,
+   "libelle": "Noter la signature",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-sejours-en-cours",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 33,
+   "libelle": "Séjours en cours",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-facturer-le-sejour",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 34,
+   "libelle": "Facturer le séjour",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 35,
+   "libelle": "Modifier le séjour",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-ajouter-a-la-note",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 36,
+   "libelle": "Ajouter",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-annuler-une-ligne",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 37,
+   "libelle": "Annuler une ligne",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-apercu-pdf-note-provisoire-sejour",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 38,
+   "libelle": "Imprimer la note provisoire",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 39,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 40,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-sejour-en-cours",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 41,
+   "libelle": "Enregistrer le séjour",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 32,
+   "libelle": "Autres gestes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 33,
+   "libelle": "Exporter",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-taxe-de-sejour-etat-etabli",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 34,
+   "libelle": "Établir l’état",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 35,
+   "libelle": "Noter le reversement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 36,
+   "libelle": "Télécharger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 37,
+   "libelle": "Télécharger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 38,
+   "libelle": "Télécharger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-apercu-pdf-etat-taxe-sejour",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 39,
+   "libelle": "Télécharger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 40,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 41,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-taxe-de-sejour-etats-et-reversements",
+   "raison": "Bouton de la page nouvelle",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 42,
+   "libelle": "Noter le reversement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 33,
+   "libelle": "",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:N6.13-modeles-repetes",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 34,
+   "libelle": "Modèles répétés",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 35,
+   "libelle": "Facturer la réservation non honorée",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E8.3-facture-sejour",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 36,
+   "libelle": "Nouvelle facture N",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 37,
+   "libelle": "Numéro ↕",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 38,
+   "libelle": "Client ↕",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 39,
+   "libelle": "Statut ↕",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 40,
+   "libelle": "TTC ↕",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 41,
+   "libelle": "Reste dû ↕",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 42,
+   "libelle": "Échéance ↕",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 43,
+   "libelle": "Créée par ↕",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-puces-transforme-et-cheque-impaye",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 44,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-puces-transforme-et-cheque-impaye",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 45,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E8.4-fiche-facture-sejour",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E8.3-facturer-la-reservation-non-honoree",
+   "index": 46,
+   "libelle": "Émettre la facture",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.8-contrat-envoyer-le-lien",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "N8.8-nouveau-contrat",
+   "index": 33,
+   "libelle": "Enregistrer le brouillon",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.11-modifier-le-sejour",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "N8.11-sejour-depart-passe",
+   "index": 35,
+   "libelle": "Ajouter",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N8.1-noter-le-reversement-interet-de-retard",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "N8.1-taxe-de-sejour-noter-le-reversement-en-retard",
+   "index": 42,
+   "libelle": "Noter le reversement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E8.3-facturer-la-reservation-non-honoree",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "E8.4-fiche-facture-sejour",
+   "index": 34,
+   "libelle": "Factures",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E8.10-tableau-de-bord-location",
+   "page": "N8.8-contrat-envoyer-le-lien",
+   "index": 4,
+   "libelle": "LO Lorient · Location MOBILE EXPRESS · LOR",
+   "w20": "v25",
+   "w16": "nouveau",
+   "raison": "Comme la même entrée de la page de dessous"
+  },
+  {
+   "decision": "page",
+   "cible": "E8.10-tableau-de-bord-location",
+   "page": "N8.8-contrat-noter-la-signature-sur-papier",
+   "index": 4,
+   "libelle": "LO Lorient · Location MOBILE EXPRESS · LOR",
+   "w20": "v25",
+   "w16": "nouveau",
+   "raison": "Comme la même entrée de la page de dessous"
+  },
+  {
+   "decision": "page",
+   "cible": "E8.10-tableau-de-bord-hebergement",
+   "page": "N8.11-modifier-le-sejour",
+   "index": 4,
+   "libelle": "VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO",
+   "w20": "v25",
+   "w16": "nouveau",
+   "raison": "Comme la même entrée de la page de dessous"
+  },
+  {
+   "decision": "page",
+   "cible": "E8.10-tableau-de-bord-hebergement",
+   "page": "N8.1-noter-le-reversement-interet-de-retard",
+   "index": 4,
+   "libelle": "VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO",
+   "w20": "v25",
+   "w16": "nouveau",
+   "raison": "Comme la même entrée de la page de dessous"
+  }
+ ]
+}

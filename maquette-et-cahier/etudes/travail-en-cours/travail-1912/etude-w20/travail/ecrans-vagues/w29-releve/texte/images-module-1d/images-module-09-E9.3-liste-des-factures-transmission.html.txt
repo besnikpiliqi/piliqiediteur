@@ -1,0 +1,209 @@
+Factures
+Annotation de maquette · ne se code pas
+Correction proposée · E9.3 · La pastille « Déposée » passe du bleu au vert, sa couleur dans tout PILIQI (déposée auprès de l'administration ou de la plateforme : fait). Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (etude-u/etats-et-couleurs.md (QM94) ; ecrans.md l. 65 ; donnees-fixes-des-images.md l. 160).
+Ajout · E9.3 · La liste des factures de Montreuil reçoit une colonne « Transmission » : « Déposée », « Approuvée », « Rejetée », « Refusée par le client », « Non transmise » ; chaque ligne mène à la fiche de sa facture, où se lisent le motif et l'historique ; un brouillon n'a pas d'état.
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+Changé · pastille « Déposée », en bleu → en vert, sa couleur dans tout PILIQI (déposée auprès de l'administration ou de la plateforme : fait (comptabilite.md l. 80, facture-electronique.md l. 108 et l. 114)) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · la tuile « Ventes » (toutes les ventes) ne se marque plus choisie : aria-pressed passe à false, la classe « on » part (l'onglet « Factures » filtre la liste : la tuile « Ventes 872 » ne se marque plus choisie ; « Affichage de 1 à 12 sur 12 résultats » et le total comptent les lignes de l'onglet) (ecrans.md l. 106 ; option légère du 19/12/2026)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Nouvelle facture N
+Ventes 872 12 factures · 860 tickets
+À émettre 2 2 brouillons pas encore émis
+À encaisser 7 727,32 € 7 factures ouvertes
+En retard 1 353,20 € 1 facture échue
+Tout 872
+Factures 12
+Tickets 860
+Statut
+Toutes
+Brouillon
+Émise
+Envoyée
+Partiellement payée
+Payée
+En retard
+À encaisser
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Vendeur
+Tous
+H. Perrin
+R. Diallo
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Client ↕
+Statut ↕
+Transmission ↕
+TTC ↕
+Reste dû ↕
+Échéance ↕
+Créée par ↕
+À faire
+Actions
+Brouillon
+Facture
+SAS Nettoyage Pro Est
+Brouillon
+—
+45,70 €
+—
+—
+R. Diallo
+À émettre
+Brouillon
+Facture
+Place de marché en ligne
+Brouillon
+—
+507,80 €
+—
+—
+H. Perrin
+À émettre
+FAC-MTR-2027-000396
+Facture 24/11/2027
+Éco-organisme (bonus réparation)
+Envoyée
+Non transmise
+1 929,10 €
+1 929,10 €
+23/01/2028 dans 51 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000395
+Facture 22/11/2027
+Opérateur Mobile Exemple
+Envoyée
+Refusée par le client
+1 572,80 €
+1 572,80 €
+22/12/2027 dans 19 j
+R. Diallo
+À encaisser
+FAC-MTR-2027-000394
+Facture 19/11/2027
+SAS Nettoyage Pro Est
+Partiellement payée
+Rejetée
+295,10 €
+177,06 €
+03/01/2028 dans 31 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000393
+Facture 06/11/2027
+Éco-organisme (bonus réparation)
+Envoyée
+Déposée
+2 294,10 €
+2 294,10 €
+05/01/2028 dans 33 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000392
+Facture 26/10/2027
+Éco-organisme (bonus réparation)
+Envoyée
+Approuvée
+244,66 €
+244,66 €
+25/12/2027 dans 22 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000391
+Facture 23/10/2027
+Opérateur Mobile Exemple
+En retard
+Refusée par le client
+1 353,20 €
+1 353,20 €
+22/11/2027 depuis 11 j
+R. Diallo
+En retard
+FAC-MTR-2027-000390
+Facture 19/10/2027
+SAS Nettoyage Pro Est
+Payée
+Approuvée
+2 672,70 €
+0,00 €
+03/12/2027
+H. Perrin
+FAC-MTR-2027-000389
+Facture 18/10/2027
+Éco-organisme (bonus réparation)
+Payée
+Approuvée
+172,20 €
+0,00 €
+17/12/2027
+H. Perrin
+FAC-MTR-2027-000388
+Facture 06/10/2027
+Éco-organisme (bonus réparation)
+Envoyée
+Approuvée
+156,40 €
+156,40 €
+05/12/2027 dans 2 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000387
+Facture 01/10/2027
+SAS Nettoyage Pro Est
+Payée
+Approuvée
+2 034,70 €
+0,00 €
+15/11/2027
+H. Perrin
+Affichage de 1 à 12 sur 12 résultats Total TTC : 13 278,46 €
+Par page
+10
+25
+50
+100

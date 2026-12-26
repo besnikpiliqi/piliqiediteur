@@ -1,0 +1,173 @@
+{
+ "partie": "2c",
+ "entrees": [
+  {
+   "decision": "page",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "raison": "W20 : écran dessiné (E415, W20j)",
+   "w20": "W20j",
+   "page": "PR6-postes-reconnus-etablissement-cabinet",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "PR6-postes-reconnus-etablissement-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "index": 32,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "PR6-postes-reconnus-etablissement-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "index": 30,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20j",
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "index": 31,
+   "libelle": "Reconnaître",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "index": 28,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "index": 28,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "index": 29,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "raison": "W20 : écran dessiné (E416, W20j)",
+   "w20": "W20j",
+   "page": "PR6-postes-reconnus-etablissement-cabinet",
+   "index": 28,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "PR6-postes-reconnus-etablissement-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "index": 32,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "PR6-postes-reconnus-etablissement-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "index": 30,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20j",
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "index": 31,
+   "libelle": "Confirmer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre-apres",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "index": 28,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre-apres",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "w16": "nouveau"
+  }
+ ]
+}

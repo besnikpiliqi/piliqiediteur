@@ -1,0 +1,117 @@
+{'boutons': 2377, 'boutons_refuses': 40, 'liens': 1728, 'liens_introuvables': 381, 'depart': 3908, 'modele': 206, 'reste_a_dessiner': 76, 'cible_absente': 2, 'proche': 785, 'menu_autre_compte': 254, 'autre_cote': 53, 'doublons': 980, 'reparees': 2029, 'regles_corrigees': 15}
+806 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-preparer.txt
+téléchargements : 88 boutons dans 8 parties
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-telechargements.txt
+03 : 47 entrées W20 (éléments 350 -> 352)
+04 : 175 entrées W20 (éléments 408 -> 426)
+05 : 266 entrées W20 (éléments 1265 -> 1265)
+06 : 273 entrées W20 (éléments 393 -> 393)
+07 : 168 entrées W20 (éléments 492 -> 492)
+08 : 136 entrées W20 (éléments 1113 -> 1113)
+09 : 823 entrées W20 (éléments 1337 -> 1337)
+09-exemples : 59 entrées W20 (éléments 88 -> 88)
+1 : 157 entrées W20 (éléments 264 -> 264)
+10 : 416 entrées W20 (éléments 2158 -> 2158)
+11 : 590 entrées W20 (éléments 1233 -> 1233)
+12 : 93 entrées W20 (éléments 871 -> 871)
+13 : 852 entrées W20 (éléments 1783 -> 1857)
+14 : 8 entrées W20 (éléments 111 -> 111)
+15 : 99 entrées W20 (éléments 464 -> 465)
+16 : 687 entrées W20 (éléments 956 -> 956)
+17 : 352 entrées W20 (éléments 768 -> 768)
+18 : 618 entrées W20 (éléments 2166 -> 2170)
+19 : 204 entrées W20 (éléments 1733 -> 1733)
+1b : 87 entrées W20 (éléments 197 -> 197)
+1c : 16 entrées W20 (éléments 169 -> 169)
+2 : 56 entrées W20 (éléments 245 -> 245)
+20 : 628 entrées W20 (éléments 2305 -> 2305)
+20b : 1185 entrées W20 (éléments 4122 -> 4122)
+21 : 92 entrées W20 (éléments 175 -> 176)
+22 : 12 entrées W20 (éléments 34 -> 34)
+23 : 66 entrées W20 (éléments 393 -> 393)
+24 : 268 entrées W20 (éléments 985 -> 988)
+25 : 46 entrées W20 (éléments 208 -> 209)
+26 : 1245 entrées W20 (éléments 2011 -> 2020)
+26b : 348 entrées W20 (éléments 688 -> 693)
+2b : 112 entrées W20 (éléments 327 -> 327)
+2c : 16 entrées W20 (éléments 77 -> 77)
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-appliquer.txt
+appliquer ok
+parties : 03 04 05 06 07 08 09-exemples 09 1 10 11 12 13 14 15 16 17 18 19 1b 1c 2 20 20b 21 22 23 24 25 26 26b 2b 2c 
+03 : 
+04 : 
+05 : 
+06 : 
+07 : 
+08 : RÉSULTAT : OK
+09-exemples : 
+09 : RÉSULTAT : OK
+1 : RÉSULTAT : OK
+10 : RÉSULTAT : OK
+11 : 
+12 : 
+13 : 
+14 : RÉSULTAT : OK
+15 : RÉSULTAT : OK
+16 : 
+17 : 
+18 : RÉSULTAT : OK
+19 : RÉSULTAT : OK
+1b : RÉSULTAT : OK
+1c : 
+2 : 
+20 : 
+20b : RÉSULTAT : OK
+21 : 
+22 : 
+23 : RÉSULTAT : OK
+24 : 
+25 : 
+26 : 
+26b : RÉSULTAT : OK
+2b : RÉSULTAT : OK
+2c : RÉSULTAT : OK
+relier code 0
+{'relies': 35696, 'relies_meme_sorte': 12054, 'relies_meme_cote': 2720, 'hors_menu': 53888, 'sans_page_du_meme_compte': 435, 'exclus': 2886, 'seulement_dans_la_partie': 97, 'contenu_hors': 25768, 'contenu_relies': 16820, 'contenu_meme_sorte': 3087, 'contenu_meme_cote': 3612, 'contenu_sans_cible': 1118, 'contenu_refuses': 1131}
+refaire-tout code 0
+      1 03 RÉSULTAT : OK
+      1 04 RÉSULTAT : OK
+      1 05 RÉSULTAT : OK
+      1 06 RÉSULTAT : OK
+      1 07 RÉSULTAT : OK
+      1 08 RÉSULTAT : OK
+      1 09 RÉSULTAT : OK
+      1 09-exemples RÉSULTAT : OK
+      1 1 RÉSULTAT : OK
+      1 10 RÉSULTAT : OK
+      1 11 RÉSULTAT : OK
+      1 12 RÉSULTAT : OK
+      1 13 RÉSULTAT : OK
+      1 14 RÉSULTAT : OK
+      1 15 RÉSULTAT : OK
+      1 16 RÉSULTAT : OK
+      1 17 RÉSULTAT : OK
+      1 18 RÉSULTAT : OK
+      1 19 RÉSULTAT : OK
+      1 1b RÉSULTAT : OK
+      1 1c RÉSULTAT : OK
+      1 2 RÉSULTAT : OK
+      1 20 RÉSULTAT : OK
+      1 20b RÉSULTAT : OK
+      1 21 RÉSULTAT : OK
+      1 22 RÉSULTAT : OK
+      1 23 RÉSULTAT : OK
+      1 24 RÉSULTAT : OK
+      1 25 RÉSULTAT : OK
+      1 26 RÉSULTAT : OK
+      1 26b RÉSULTAT : OK
+      1 26c RÉSULTAT : OK
+      1 2b RÉSULTAT : OK
+      1 2c RÉSULTAT : OK
+      1 2d RÉSULTAT : OK
+      1 roles RÉSULTAT : OK
+assembler code 0
+/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/publie-tout : 36 parties, 3437 pages, 171 fichiers, 72.8 Mo
+serveur 200
+fin
+fin 0

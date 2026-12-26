@@ -1,0 +1,193 @@
+{
+ "partie": "cabinet/declaration",
+ "ecrans": [
+  {
+   "code": "N17.3",
+   "galerie": "N17.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.3-livrables-client-non-lie.html",
+     "titre": "Livrables · client non lié",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dr A. K., médecin",
+     "Livrables de l’exercice 2027",
+     "Dossier non lié"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388Dr A. K., médecinMédecin généraliste, secteur 1 · sans salariéCDPR",
+     "Dossier non liéCe client n’a pas d’espace lié : les livrables se téléchargent, ils ne se remettent pas dans PILIQI.Déclaration 2035 des reve"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "R17.3",
+   "galerie": "R17.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/R17.3-declaration-2035-a-preparer.html",
+     "titre": "Déclaration 2035 · à préparer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.3-declaration-2035-deposee-et-notee.html",
+     "titre": "Déclaration 2035 · déposée et notée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.3-declaration-2035-noter-le-depot.html",
+     "titre": "Déclaration 2035 · noter le dépôt",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.3-declaration-2035-preparee.html",
+     "titre": "Déclaration 2035 · préparée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dr A. K., médecin",
+     "Déclaration 2035 des revenus 2027",
+     "Rubriques de la 2035 et de ses annexes"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388Dr A. K., médecinMédecin généraliste, secteur 1 · sans salariéCDPR",
+     "Déclaration 2035 des revenus 2027ÉtatLes dépenses de l’exercice ne sont pas toutes classées : 4 restent à classerÀ préparerÉchéance : date l",
+     "Rubriques de la 2035 et de ses annexesRecettes encaisséesCase 1 de la 2035 · honoraires et tiers payant des relevés classés112 840,00 €Dépen",
+     "Déclaration 2035 des revenus 2027ÉtatDéposée le 29/04/2028 par le cabinet, hors de PILIQI · accusé de dépôt en pièce jointeDéposée le 29/04/",
+     "Déclaration 2035 des revenus 2027ÉtatPréparée le 30/03/2028PréparéeÉchéance : date légale : deuxième jour ouvré après le 1er avril, prorogée",
+     "Déclaration 2035 des revenus 2027ÉtatPréparée le 30/03/2028 par Paul R., depuis « Recettes et dépenses » classé et validéPréparéeÉchéance : "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter le dépôt",
+     "intitules": [
+      "Noter le dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nature",
+       "type": "text"
+      },
+      {
+       "libelle": "Date du dépôt",
+       "type": "text"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "affiche",
+     "cible": "R17.3 · Déclaration 2035 · noter le dépôt",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-noter-le-depot.html"
+    },
+    {
+     "libelle": "Préparer la 2035",
+     "sorte": "affiche",
+     "cible": "R17.3 · Déclaration 2035 · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Télécharger (PDF et tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · dossier BNC",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R17.3 · Déclaration 2035 · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-noter-le-depot.html"
+    },
+    {
+     "libelle": "Enregistrer le dépôt",
+     "sorte": "affiche",
+     "cible": "R17.3 · Déclaration 2035 · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-noter-le-depot.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R17.3 · Déclaration 2035 · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-noter-le-depot.html"
+    }
+   ]
+  }
+ ]
+}

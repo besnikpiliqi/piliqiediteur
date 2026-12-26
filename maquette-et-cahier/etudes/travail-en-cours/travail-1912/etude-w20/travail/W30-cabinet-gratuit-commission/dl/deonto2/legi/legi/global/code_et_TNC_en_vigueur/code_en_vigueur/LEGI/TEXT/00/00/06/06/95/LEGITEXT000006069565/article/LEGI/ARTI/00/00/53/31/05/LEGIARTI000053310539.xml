@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000053310539</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/53/31/05/LEGIARTI000053310539.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L222-5-2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-06-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227021">Livre II : FORMATION ET ÉXECUTION DES CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226893">Titre II : RÈGLES DE FORMATION ET D'EXÉCUTION DE CERTAINS CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2026-06-19" id="LEGISCTA000032226813">Chapitre II : Dispositions particulières aux contrats conclus à distance portant sur des services financiers</TITRE_TM>
+<TITRE_TM debut="2026-06-19" fin="2999-01-01" id="LEGISCTA000053310526">Chapitre II : Contrats conclus à distance portant sur des services financiers</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226801">Section 2 : Obligation d'information précontractuelle</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000053310539" num="L222-5-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 19 juin 2026.</p>
+<p>Conformément au II de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, les contrats en cours au 19 juin 2026 restent régis par les dispositions pertinentes du code des assurances, du code de la consommation, du code monétaire et financier, du code de la mutualité et du code de la sécurité sociale dans leur rédaction antérieure à l'entrée en vigueur de l'ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsqu'un professionnel ou tout intermédiaire agissant pour son compte contacte un consommateur par tout moyen de communication par téléphonie vocale en vue de conclure un contrat, sont indiqués sans équivoque au début de la conversation le but commercial de l'appel, le nom du professionnel, ainsi que l'identité et la nature du lien qu'entretient avec lui la personne appelante. Lorsque l'appel est enregistré ou pourrait l'être, le consommateur en est également informé.</p>
+<p>Si le consommateur y consent expressément, le professionnel peut ne lui communiquer que les seules informations mentionnées aux 1° à 5° du I de l'article L. 222-5. Pour les contrats de crédit immobilier mentionnés à l'article L. 313-1, les informations mentionnées au 2° du I du présent article comprennent au moins celles figurant aux sections 3 à 6 de la fiche d'information standardisée européenne mentionnée à l'article L. 313-7.</p>
+<p>Dans le cas prévu à l'alinéa précédent, le professionnel indique au consommateur que les autres informations mentionnées à l'article L. 222-5, dont il lui précise la nature, peuvent lui être communiquées à sa demande. Il lui fournit ces autres informations sur papier ou tout autre support durable immédiatement après la conclusion du contrat.</p>
+<p>La charge de la preuve du respect des exigences en matière d'information prévues par le présent article incombe au professionnel.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000053298845" datesignatexte="2026-01-05" id="LEGIARTI000053299996" naturetexte="ORDONNANCE" nortexte="ECOT2529576R" num="8" numtexte="2026-2" sens="cible" typelien="CREE">Ordonnance n°2026-2 du 5 janvier 2026 - art. 8</LIEN>
+</LIENS>
+</ARTICLE>

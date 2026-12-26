@@ -1,0 +1,225 @@
+{
+ "partie": "2c",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 4,
+ "ecrans": [
+  {
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "PR1-postes-reconnus-bulle",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "PR1-postes-reconnus-proprietaire",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "PR5-lecture-seule-cede",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "PR5-lecture-seule-suspendu",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "PR3-reconnaitre",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-bulle",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-bulle",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-deja-pris",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-deja-pris",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-long",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-long",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-vide",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR3-reconnaitre-refus-vide",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer",
+   "index": 37,
+   "libelle": "Confirmer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "« Confirmer » le retrait : la liste des postes ; la ligne retirée n'est pas dessinée sous cette forme, la liste de M. Joseph est l'écran le plus proche"
+  },
+  {
+   "page": "PR4-retirer",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer-ce-navigateur",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer-ce-navigateur",
+   "index": 37,
+   "libelle": "Confirmer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "« Confirmer » le retrait : la liste des postes ; la ligne retirée n'est pas dessinée sous cette forme, la liste de M. Joseph est l'écran le plus proche"
+  },
+  {
+   "page": "PR4-retirer-ce-navigateur",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer-deja-retire",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Fermer la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "PR4-retirer-deja-retire",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "PR1-postes-reconnus-responsable",
+   "raison": "Annuler la fenêtre : la liste des postes reconnus de M. Joseph, sans fenêtre (même compte ; la liste dessinée montre « Caisse 1 » reconnu)"
+  },
+  {
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N2c-retirer-poste-etablissement-cabinet-fenetre-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N2c-retirer-poste-etablissement-cabinet-fenetre-apres",
+   "index": 27,
+   "libelle": "Reconnaître ce navigateur",
+   "cible": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  }
+ ]
+}

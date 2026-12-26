@@ -1,0 +1,855 @@
+===  images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: page à part existante de images-module-1d/, corrigée à sa place ; sa page d’origine (images-module-07/E7.4-factures-et-devis-validite-et-conditions.html) ne change pas ; quatre images recapturées
+ -- 0 TEXTE: Ajout · avant « Enregistrer », le bloc « Logo » : « Aucun logo », le bouton « Déposer un logo » et l’aide « PNG ou JPEG, 1 Mo au plus. Il s’imprime en tête de vos factures, devis et avoirs en PDF, à gauche du nom de l’établissement. »
+     REGLES: documents-de-vente.md l. 62 ; emails-audit-fichiers.md l. 86 ; donnees-fixes-des-images.md l. 181 (le logo se dépose à 17:50, après l’heure de cette image)
+     BANDE: Ajout · avant « Enregistrer », le bloc « Logo » : « Aucun logo », le bouton « Déposer un logo » et l’aide « PNG ou JPEG, 1 Mo au plus. Il s’imprime en tête de vos factures, devis et avoirs en PDF, à gauche du nom de l’établissement. » (documents-de-vente.md l. 62 ; emails-audit-fichiers.md l. 86 ; donnees-fixes-des-images.md l. 181 (le logo se dépose à 17:50, après l’heure de cette image))
+===  images-module-1d/images-module-07-E7.6-fiche-facture-envois.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: page à part existante de images-module-1d/, corrigée à sa place ; sa page d’origine (images-module-07/E7.6-fiche-facture-envois.html) ne change pas ; quatre images recapturées
+ -- 0 TEXTE: Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail »
+     REGLES: documents-de-vente.md l. 129 ; donnees-fixes-des-images.md l. 184
+     BANDE: Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail » (documents-de-vente.md l. 129 ; donnees-fixes-des-images.md l. 184)
+===  images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: page à part existante de images-module-1d/, corrigée à sa place ; sa page d’origine (images-module-07/E7.2-fiche-devis-accepte-envois.html) ne change pas ; quatre images recapturées
+ -- 0 TEXTE: Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128)
+     REGLES: documents-de-vente.md l. 129
+     BANDE: Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux produits, ECO-BT et SD-128) (documents-de-vente.md l. 129)
+===  images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: page à part existante de images-module-1d/, corrigée à sa place ; sa page d’origine (images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html) ne change pas ; quatre images recapturées ; page sœur de images-module-1d/images-module-07-E7.6-fiche-facture-envois.html, tranchée page par page (soeurs_tranchees.py) : même facture FAC-MTR-2027-000394 que la page du plan (CAB-USBC1, COQ-IP15 : des biens), fenêtre « Envoyer par e-mail » par-dessus
+ -- 0 TEXTE: Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail »
+     REGLES: documents-de-vente.md l. 129 ; donnees-fixes-des-images.md l. 184
+     BANDE: Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail » (documents-de-vente.md l. 129 ; donnees-fixes-des-images.md l. 184)
+===  images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation.html | part | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: page à part existante de images-module-1d/, corrigée à sa place ; sa page d’origine (images-module-07/E7.2-fiche-devis-accepte-retractation.html) ne change pas ; quatre images recapturées ; page sœur de images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html, tranchée page par page (soeurs_tranchees.py) : devis accepté, délai de rétractation en cours : la règle n’attend pas la fin du délai
+ -- 0 TEXTE: Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté DEV-MTR-2027-000079 porte deux produits, ECR-A15 et FILM-A15, et un service, que le bon n’imprime pas)
+     REGLES: documents-de-vente.md l. 129
+     BANDE: Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté DEV-MTR-2027-000079 porte deux produits, ECR-A15 et FILM-A15, et un service, que le bon n’imprime pas) (documents-de-vente.md l. 129)
+===  images-module-05/N5.13-proposer-depuis-le-stock-bas-vide.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.5-totaux-par-taux.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fenêtre “Proposer depuis le stock bas” de la commande à Caisse Pro Solutions ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions ; état « vide » ; à 390 px : une ligne par produit
+     REGLES: achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140)
+     BANDE: Ajout · nouvel écran : fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions ; état « vide » ; à 390 px : une ligne par produit (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140))
+ -- 1 TEXTE: Changé · fond : la page de départ prise comme N5.12-nouvelle-commande la montre (titre “Nouvelle commande”, Caisse Pro Solutions choisi, sans les champs ni les lignes de la facture d’achat)
+     REGLES: achats-et-stock.md l. 117 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Changé · fond : la page de départ prise comme N5.12-nouvelle-commande la montre (titre “Nouvelle commande”, Caisse Pro Solutions choisi, sans les champs ni les lignes de la facture d’achat) (achats-et-stock.md l. 117 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 2 TEXTE: Ajout · textes de cet état : « Aucun produit de ce fournisseur n’est sous son seuil. »
+     REGLES: achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140)
+     BANDE: Ajout · textes de cet état : « Aucun produit de ce fournisseur n’est sous son seuil. » (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140))
+===  images-module-05/N5.13-proposer-depuis-le-stock-bas.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.5-totaux-par-taux.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fenêtre “Proposer depuis le stock bas” de la commande à Caisse Pro Solutions ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions ; état « rempli » ; à 390 px : une ligne par produit
+     REGLES: achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140)
+     BANDE: Ajout · nouvel écran : fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions ; état « rempli » ; à 390 px : une ligne par produit (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140))
+ -- 1 TEXTE: Changé · fond : la page de départ prise comme N5.12-nouvelle-commande la montre (titre “Nouvelle commande”, Caisse Pro Solutions choisi, sans les champs ni les lignes de la facture d’achat)
+     REGLES: achats-et-stock.md l. 117 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Changé · fond : la page de départ prise comme N5.12-nouvelle-commande la montre (titre “Nouvelle commande”, Caisse Pro Solutions choisi, sans les champs ni les lignes de la facture d’achat) (achats-et-stock.md l. 117 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 2 TEXTE: Ajout · textes de cet état : « SD-128 » ; « Ventes des 28 jours 26 » ; « Seuil 3 » ; « Stock 1 » ; « Commandé 0 » ; « Proposé 28 » ; « Ajouter à la commande »
+     REGLES: achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140)
+     BANDE: Ajout · textes de cet état : « SD-128 » ; « Ventes des 28 jours 26 » ; « Seuil 3 » ; « Stock 1 » ; « Commandé 0 » ; « Proposé 28 » ; « Ajouter à la commande » (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140))
+===  images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.5-totaux-par-taux.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fenêtre “Proposer depuis le stock bas” de la commande à Caisse Pro Solutions ; état “refus” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions ; état « refus », la société dans la Simple ou l’Essentielle ; à 390 px : une ligne par produit
+     REGLES: achats-et-stock.md l. 117 ; abonnements-formules.md l. 24, l. 36 et l. 42 (QM140, QM181)
+     BANDE: Ajout · nouvel écran : fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions ; état « refus », la société dans la Simple ou l’Essentielle ; à 390 px : une ligne par produit (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24, l. 36 et l. 42 (QM140, QM181))
+ -- 1 TEXTE: Changé · fond : la page de départ prise comme N5.12-nouvelle-commande la montre (titre “Nouvelle commande”, Caisse Pro Solutions choisi, sans les champs ni les lignes de la facture d’achat)
+     REGLES: achats-et-stock.md l. 117 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Changé · fond : la page de départ prise comme N5.12-nouvelle-commande la montre (titre “Nouvelle commande”, Caisse Pro Solutions choisi, sans les champs ni les lignes de la facture d’achat) (achats-et-stock.md l. 117 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 2 TEXTE: Changé · sans fenêtre : la nouvelle commande de N5.12 seule, sans le lien “Proposer depuis le stock bas”, qu’aucune phrase ne remplace : la Simple et l’Essentielle n’ont pas les quantités proposées depuis le stock bas (QM140, QM181)
+     REGLES: abonnements-formules.md l. 24, l. 36 et l. 42 ; données fixes proposées W6
+     BANDE: Changé · sans fenêtre : la nouvelle commande de N5.12 seule, sans le lien “Proposer depuis le stock bas”, qu’aucune phrase ne remplace : la Simple et l’Essentielle n’ont pas les quantités proposées depuis le stock bas (QM140, QM181) (abonnements-formules.md l. 24, l. 36 et l. 42 ; données fixes proposées W6)
+ -- 3 TEXTE: Ajout · textes de cet état : « Nouvelle commande » ; « Caisse Pro Solutions »
+     REGLES: achats-et-stock.md l. 117 ; abonnements-formules.md l. 24, l. 36 et l. 42 (QM140, QM181)
+     BANDE: Ajout · textes de cet état : « Nouvelle commande » ; « Caisse Pro Solutions » (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24, l. 36 et l. 42 (QM140, QM181))
+===  images-module-05/N5.14-commande-brouillon.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.6-fiche-achat.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état « vide » ; à 390 px : une colonne
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · nouvel écran : fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état « vide » ; à 390 px : une colonne (achats-et-stock.md l. 117)
+ -- 1 TEXTE: Changé · « ACH-MTR-2027-000088 » → « BC-MTR-2027-000001 », dans le titre et le fil
+     REGLES: achats-et-stock.md l. 117 ; donnees-fixes-des-images.md l. 180
+     BANDE: Changé · « ACH-MTR-2027-000088 » → « BC-MTR-2027-000001 », dans le titre et le fil (achats-et-stock.md l. 117 ; donnees-fixes-des-images.md l. 180)
+ -- 2 TEXTE: Retiré · les blocs de la facture d’achat (Mobilteile Großhandel GmbH, nature, monnaie, TVA, pièce, avoirs fournisseur, paiements) et ses boutons, dont « Créer un avoir fournisseur »
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · les blocs de la facture d’achat (Mobilteile Großhandel GmbH, nature, monnaie, TVA, pièce, avoirs fournisseur, paiements) et ses boutons, dont « Créer un avoir fournisseur » (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 3 TEXTE: Ajout · textes de cet état : « Brouillon » ; « Envoyer la commande »
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · textes de cet état : « Brouillon » ; « Envoyer la commande » (achats-et-stock.md l. 117)
+ -- 4 TEXTE: Ajout · pastilles : « Brouillon » en neutre
+     REGLES: ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a)
+     BANDE: Ajout · pastilles : « Brouillon » en neutre (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a))
+===  images-module-05/N5.14-commande.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.6-fiche-achat.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état « rempli » ; à 390 px : une colonne
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · nouvel écran : fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état « rempli » ; à 390 px : une colonne (achats-et-stock.md l. 117)
+ -- 1 TEXTE: Changé · « ACH-MTR-2027-000088 » → « BC-MTR-2027-000001 », dans le titre et le fil
+     REGLES: achats-et-stock.md l. 117 ; donnees-fixes-des-images.md l. 180
+     BANDE: Changé · « ACH-MTR-2027-000088 » → « BC-MTR-2027-000001 », dans le titre et le fil (achats-et-stock.md l. 117 ; donnees-fixes-des-images.md l. 180)
+ -- 2 TEXTE: Retiré · les blocs de la facture d’achat (Mobilteile Großhandel GmbH, nature, monnaie, TVA, pièce, avoirs fournisseur, paiements) et ses boutons, dont « Créer un avoir fournisseur »
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · les blocs de la facture d’achat (Mobilteile Großhandel GmbH, nature, monnaie, TVA, pièce, avoirs fournisseur, paiements) et ses boutons, dont « Créer un avoir fournisseur » (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 3 TEXTE: Ajout · textes de cet état : « BC-MTR-2027-000001 » ; « Envoyée » ; « Envoyée le 03/12/2027 à 16:05 » ; « factures@caisseprosolut.example » ; « Télécharger le PDF » ; « Annuler la commande » ; « Reçu 0 sur 28 »
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · textes de cet état : « BC-MTR-2027-000001 » ; « Envoyée » ; « Envoyée le 03/12/2027 à 16:05 » ; « factures@caisseprosolut.example » ; « Télécharger le PDF » ; « Annuler la commande » ; « Reçu 0 sur 28 » (achats-et-stock.md l. 117)
+ -- 4 TEXTE: Ajout · pastilles : « Envoyée » en bleu
+     REGLES: ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a)
+     BANDE: Ajout · pastilles : « Envoyée » en bleu (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a))
+===  images-module-05/N5.14-commande-refus-annuler.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.6-fiche-achat.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état “refus” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état « refus » ; à 390 px : une colonne
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · nouvel écran : fiche de la commande BC-MTR-2027-000001, son envoi et son PDF ; état « refus » ; à 390 px : une colonne (achats-et-stock.md l. 117)
+ -- 1 TEXTE: Changé · « ACH-MTR-2027-000088 » → « BC-MTR-2027-000001 », dans le titre et le fil
+     REGLES: achats-et-stock.md l. 117 ; donnees-fixes-des-images.md l. 180
+     BANDE: Changé · « ACH-MTR-2027-000088 » → « BC-MTR-2027-000001 », dans le titre et le fil (achats-et-stock.md l. 117 ; donnees-fixes-des-images.md l. 180)
+ -- 2 TEXTE: Retiré · les blocs de la facture d’achat (Mobilteile Großhandel GmbH, nature, monnaie, TVA, pièce, avoirs fournisseur, paiements) et ses boutons, dont « Créer un avoir fournisseur »
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · les blocs de la facture d’achat (Mobilteile Großhandel GmbH, nature, monnaie, TVA, pièce, avoirs fournisseur, paiements) et ses boutons, dont « Créer un avoir fournisseur » (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 3 TEXTE: Ajout · textes de cet état : « Une commande reçue en partie ne s’annule plus. »
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · textes de cet état : « Une commande reçue en partie ne s’annule plus. » (achats-et-stock.md l. 117)
+===  images-module-05/N5.15-reprendre-une-commande-vide.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.5-totaux-par-taux.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · “Reprendre une commande” dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : « Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état « vide » ; à 390 px : une ligne par produit
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · nouvel écran : « Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état « vide » ; à 390 px : une ligne par produit (achats-et-stock.md l. 117)
+ -- 1 TEXTE: Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture n’a encore aucune ligne ; la fenêtre « Reprendre une commande » s’ouvre par-dessus le formulaire tel que le lot W1 le change
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; achats-et-stock.md l. 117
+     BANDE: Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture n’a encore aucune ligne ; la fenêtre « Reprendre une commande » s’ouvre par-dessus le formulaire tel que le lot W1 le change (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; achats-et-stock.md l. 117)
+ -- 2 TEXTE: Changé · « Fournisseur * » : Caisse Pro Solutions choisi
+     REGLES: donnees-fixes-des-images.md l. 180
+     BANDE: Changé · « Fournisseur * » : Caisse Pro Solutions choisi (donnees-fixes-des-images.md l. 180)
+ -- 3 TEXTE: Ajout · textes de cet état : « Aucune commande envoyée de ce fournisseur. »
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · textes de cet état : « Aucune commande envoyée de ce fournisseur. » (achats-et-stock.md l. 117)
+===  images-module-05/N5.15-reprendre-une-commande.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.5-totaux-par-taux.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · “Reprendre une commande” dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : « Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état « rempli » ; à 390 px : une ligne par produit
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · nouvel écran : « Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état « rempli » ; à 390 px : une ligne par produit (achats-et-stock.md l. 117)
+ -- 1 TEXTE: Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture n’a encore aucune ligne ; la fenêtre « Reprendre une commande » s’ouvre par-dessus le formulaire tel que le lot W1 le change
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; achats-et-stock.md l. 117
+     BANDE: Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture n’a encore aucune ligne ; la fenêtre « Reprendre une commande » s’ouvre par-dessus le formulaire tel que le lot W1 le change (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; achats-et-stock.md l. 117)
+ -- 2 TEXTE: Changé · « Fournisseur * » : Caisse Pro Solutions choisi
+     REGLES: donnees-fixes-des-images.md l. 180
+     BANDE: Changé · « Fournisseur * » : Caisse Pro Solutions choisi (donnees-fixes-des-images.md l. 180)
+ -- 3 TEXTE: Ajout · textes de cet état : « Reprendre une commande » ; « BC-MTR-2027-000001 » ; « N° du bon de commande » ; « SD-128 » ; « 28 »
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · textes de cet état : « Reprendre une commande » ; « BC-MTR-2027-000001 » ; « N° du bon de commande » ; « SD-128 » ; « 28 » (achats-et-stock.md l. 117)
+===  images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-05-E5.5-totaux-par-taux.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · “Reprendre une commande” dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état “refus” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : « Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état « refus » ; à 390 px : une ligne par produit
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · nouvel écran : « Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée ; état « refus » ; à 390 px : une ligne par produit (achats-et-stock.md l. 117)
+ -- 1 TEXTE: Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture n’a encore aucune ligne ; la fenêtre « Reprendre une commande » s’ouvre par-dessus le formulaire tel que le lot W1 le change
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; achats-et-stock.md l. 117
+     BANDE: Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d’achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture n’a encore aucune ligne ; la fenêtre « Reprendre une commande » s’ouvre par-dessus le formulaire tel que le lot W1 le change (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; achats-et-stock.md l. 117)
+ -- 2 TEXTE: Changé · « Fournisseur * » : Caisse Pro Solutions choisi
+     REGLES: donnees-fixes-des-images.md l. 180
+     BANDE: Changé · « Fournisseur * » : Caisse Pro Solutions choisi (donnees-fixes-des-images.md l. 180)
+ -- 3 TEXTE: Ajout · textes de cet état : « Plus que la quantité commandée (28) : vérifiez la livraison. »
+     REGLES: achats-et-stock.md l. 117
+     BANDE: Ajout · textes de cet état : « Plus que la quantité commandée (28) : vérifiez la livraison. » (achats-et-stock.md l. 117)
+===  images-module-06/N6.13-modeles-repetes-vide.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.7-contrats-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · liste “Modèles répétés” de Paris 11e · Oberkampf, ouverte depuis “Factures” ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures » ; état « vide » ; à 390 px : chaque modèle en carte
+     REGLES: documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64
+     BANDE: Ajout · nouvel écran : liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures » ; état « vide » ; à 390 px : chaque modèle en carte (documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64)
+ -- 1 TEXTE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+     REGLES: donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Changé · « Contrats de location » (titre) → « Modèles répétés » ; « Nouveau contrat » → « Nouveau modèle »
+     REGLES: documents-de-vente.md l. 115 et l. 120
+     BANDE: Changé · « Contrats de location » (titre) → « Modèles répétés » ; « Nouveau contrat » → « Nouveau modèle » (documents-de-vente.md l. 115 et l. 120)
+ -- 3 TEXTE: Retiré · « Exporter la liste », les filtres des contrats, les contrats CTR-LOR-2027-000011 à 000014 de Lorient · Location et le brouillon de Mme Anne Le Roux
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · « Exporter la liste », les filtres des contrats, les contrats CTR-LOR-2027-000011 à 000014 de Lorient · Location et le brouillon de Mme Anne Le Roux (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 4 TEXTE: Retiré · « À émettre (1) » : aucun brouillon préparé à montrer
+     REGLES: documents-de-vente.md l. 117 et l. 120
+     BANDE: Retiré · « À émettre (1) » : aucun brouillon préparé à montrer (documents-de-vente.md l. 117 et l. 120)
+ -- 5 TEXTE: Ajout · textes de cet état : « Modèles répétés » ; « Aucun modèle répété » ; « Nouveau modèle »
+     REGLES: documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64
+     BANDE: Ajout · textes de cet état : « Modèles répétés » ; « Aucun modèle répété » ; « Nouveau modèle » (documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64)
+===  images-module-06/N6.13-modeles-repetes.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.7-contrats-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · liste “Modèles répétés” de Paris 11e · Oberkampf, ouverte depuis “Factures” ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures » ; état « rempli » ; à 390 px : chaque modèle en carte
+     REGLES: documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64
+     BANDE: Ajout · nouvel écran : liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures » ; état « rempli » ; à 390 px : chaque modèle en carte (documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64)
+ -- 1 TEXTE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+     REGLES: donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Changé · « Contrats de location » (titre) → « Modèles répétés » ; « Nouveau contrat » → « Nouveau modèle »
+     REGLES: documents-de-vente.md l. 115 et l. 120
+     BANDE: Changé · « Contrats de location » (titre) → « Modèles répétés » ; « Nouveau contrat » → « Nouveau modèle » (documents-de-vente.md l. 115 et l. 120)
+ -- 3 TEXTE: Retiré · « Exporter la liste », les filtres des contrats, les contrats CTR-LOR-2027-000011 à 000014 de Lorient · Location et le brouillon de Mme Anne Le Roux
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · « Exporter la liste », les filtres des contrats, les contrats CTR-LOR-2027-000011 à 000014 de Lorient · Location et le brouillon de Mme Anne Le Roux (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 4 TEXTE: Ajout · textes de cet état : « SAS Nettoyage Pro Est » ; « Actif » ; « Mensuel, le 3 » ; « Prochaine date 03/01/2028 » ; « 94,80 € » ; « SARL Café Oberkampf » ; « À revoir : le client est archivé » ; « À émettre (1) » ; « Affichage de 1 à 2 sur 2 »
+     REGLES: documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64
+     BANDE: Ajout · textes de cet état : « SAS Nettoyage Pro Est » ; « Actif » ; « Mensuel, le 3 » ; « Prochaine date 03/01/2028 » ; « 94,80 € » ; « SARL Café Oberkampf » ; « À revoir : le client est archivé » ; « À émettre (1) » ; « Affichage de 1 à 2 sur 2 » (documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64)
+ -- 5 TEXTE: Ajout · pastilles : « Actif » en vert ; « À revoir » en orange
+     REGLES: ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a)
+     BANDE: Ajout · pastilles : « Actif » en vert ; « À revoir » en orange (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a))
+===  images-module-06/N6.13-modeles-repetes-vendeur.html | nouveau | A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; m01.js l. 128 ; donnees-fixes-des-images.md l. 176)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.7-contrats-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · liste “Modèles répétés” de Paris 11e · Oberkampf, ouverte depuis “Factures” ; état “refus” ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures » ; état « refus » ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; m01.js l. 128 ; donnees-fixes-des-images.md l. 176) ; à 390 px : chaque modèle en carte
+     REGLES: documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64
+     BANDE: Ajout · nouvel écran : liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures » ; état « refus » ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; m01.js l. 128 ; donnees-fixes-des-images.md l. 176) ; à 390 px : chaque modèle en carte (documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64)
+ -- 1 TEXTE: Changé · en-tête et menu de A. Morin, vendeur de Paris 11e · Oberkampf : avatar « AM », « Vendeur de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf » (m01.js l. 128 ; donnees-fixes-des-images.md l. 156) (seulement dans cet état)
+     REGLES: ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête et menu de A. Morin, vendeur de Paris 11e · Oberkampf : avatar « AM », « Vendeur de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf » (m01.js l. 128 ; donnees-fixes-des-images.md l. 156) (seulement dans cet état) (ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Changé · « Contrats de location » (titre) → « Modèles répétés » ; « Nouveau contrat » → « Nouveau modèle »
+     REGLES: documents-de-vente.md l. 115 et l. 120
+     BANDE: Changé · « Contrats de location » (titre) → « Modèles répétés » ; « Nouveau contrat » → « Nouveau modèle » (documents-de-vente.md l. 115 et l. 120)
+ -- 3 TEXTE: Retiré · « Exporter la liste », les filtres des contrats, les contrats CTR-LOR-2027-000011 à 000014 de Lorient · Location et le brouillon de Mme Anne Le Roux
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · « Exporter la liste », les filtres des contrats, les contrats CTR-LOR-2027-000011 à 000014 de Lorient · Location et le brouillon de Mme Anne Le Roux (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 4 TEXTE: Retiré · « À émettre (1) » : aucun brouillon préparé à montrer
+     REGLES: documents-de-vente.md l. 117 et l. 120
+     BANDE: Retiré · « À émettre (1) » : aucun brouillon préparé à montrer (documents-de-vente.md l. 117 et l. 120)
+ -- 5 TEXTE: Ajout · textes de cet état : « Aucun modèle répété »
+     REGLES: documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64
+     BANDE: Ajout · textes de cet état : « Aucun modèle répété » (documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64)
+===  images-module-06/N6.14-modele-repete-nouveau.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.8-contrat-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · création et fiche du modèle répété de SAS Nettoyage Pro Est ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « vide » ; à 390 px : formulaire en une colonne
+     REGLES: documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « vide » ; à 390 px : formulaire en une colonne (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+     REGLES: donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 3 TEXTE: Ajout · textes de cet état : « Nouveau modèle » ; « Client * » ; « Le client comptoir ne peut pas avoir de modèle répété. »
+     REGLES: documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « Nouveau modèle » ; « Client * » ; « Le client comptoir ne peut pas avoir de modèle répété. » (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+===  images-module-06/N6.14-modele-repete.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.8-contrat-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · création et fiche du modèle répété de SAS Nettoyage Pro Est ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « rempli » ; à 390 px : formulaire en une colonne
+     REGLES: documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « rempli » ; à 390 px : formulaire en une colonne (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+     REGLES: donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 3 TEXTE: Ajout · textes de cet état : « SAS Nettoyage Pro Est » ; « Actif » ; « Entretien de la flotte de téléphones (forfait mensuel) » ; « 94,80 € » ; « Mensuel » ; « Le 3 » ; « À échoir » ; « Depuis le 03/11/2027 » ; « Sans fin » ; « FAC-PAR-2027-000303 » ; « du 03/11/2027 au 02/12/2027 » ; « Suspendre » ; « Arrêter »
+     REGLES: documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « SAS Nettoyage Pro Est » ; « Actif » ; « Entretien de la flotte de téléphones (forfait mensuel) » ; « 94,80 € » ; « Mensuel » ; « Le 3 » ; « À échoir » ; « Depuis le 03/11/2027 » ; « Sans fin » ; « FAC-PAR-2027-000303 » ; « du 03/11/2027 au 02/12/2027 » ; « Suspendre » ; « Arrêter » (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+ -- 4 TEXTE: Ajout · pastilles : « Actif » en vert
+     REGLES: ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a)
+     BANDE: Ajout · pastilles : « Actif » en vert (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94, option a))
+===  images-module-06/N6.14-modele-repete-refus-prix.html | nouveau | A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.8-contrat-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · création et fiche du modèle répété de SAS Nettoyage Pro Est ; état “refus” ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « refus » ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176) ; à 390 px : formulaire en une colonne
+     REGLES: documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « refus » ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176) ; à 390 px : formulaire en une colonne (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Changé · en-tête et menu de A. Morin, vendeur de Paris 11e · Oberkampf : avatar « AM », « Vendeur de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf » (m01.js l. 128 ; donnees-fixes-des-images.md l. 156) (seulement dans cet état)
+     REGLES: ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête et menu de A. Morin, vendeur de Paris 11e · Oberkampf : avatar « AM », « Vendeur de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf » (m01.js l. 128 ; donnees-fixes-des-images.md l. 156) (seulement dans cet état) (ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 3 TEXTE: Ajout · textes de cet état : « Seul un compte autorisé à accorder des remises peut fixer ce prix. »
+     REGLES: documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « Seul un compte autorisé à accorder des remises peut fixer ce prix. » (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+===  images-module-06/N6.15-a-emettre-vide.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.7-contrats-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · liste “À émettre” des brouillons préparés par les modèles de Paris 11e ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : liste « À émettre » des brouillons préparés par les modèles de Paris 11e ; état « vide » ; à 390 px : cartes, bouton en bas
+     REGLES: documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : liste « À émettre » des brouillons préparés par les modèles de Paris 11e ; état « vide » ; à 390 px : cartes, bouton en bas (documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+     REGLES: donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Changé · « Contrats de location » (titre) → « À émettre »
+     REGLES: documents-de-vente.md l. 120
+     BANDE: Changé · « Contrats de location » (titre) → « À émettre » (documents-de-vente.md l. 120)
+ -- 3 TEXTE: Retiré · « Nouveau contrat », « Exporter la liste », les filtres et les contrats CTR-LOR-2027-000011 à 000014 et le brouillon de Mme Anne Le Roux
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · « Nouveau contrat », « Exporter la liste », les filtres et les contrats CTR-LOR-2027-000011 à 000014 et le brouillon de Mme Anne Le Roux (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 4 TEXTE: Ajout · textes de cet état : « Aucun brouillon à émettre »
+     REGLES: documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « Aucun brouillon à émettre » (documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34)
+===  images-module-06/N6.15-a-emettre.html | nouveau | K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.7-contrats-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · liste “À émettre” des brouillons préparés par les modèles de Paris 11e ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : liste « À émettre » des brouillons préparés par les modèles de Paris 11e ; état « rempli » ; à 390 px : cartes, bouton en bas
+     REGLES: documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : liste « À émettre » des brouillons préparés par les modèles de Paris 11e ; état « rempli » ; à 390 px : cartes, bouton en bas (documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html
+     REGLES: donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d’un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Changé · « Contrats de location » (titre) → « À émettre »
+     REGLES: documents-de-vente.md l. 120
+     BANDE: Changé · « Contrats de location » (titre) → « À émettre » (documents-de-vente.md l. 120)
+ -- 3 TEXTE: Retiré · « Nouveau contrat », « Exporter la liste », les filtres et les contrats CTR-LOR-2027-000011 à 000014 et le brouillon de Mme Anne Le Roux
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · « Nouveau contrat », « Exporter la liste », les filtres et les contrats CTR-LOR-2027-000011 à 000014 et le brouillon de Mme Anne Le Roux (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 4 TEXTE: Ajout · textes de cet état : « SAS Nettoyage Pro Est » ; « du 03/12/2027 au 02/01/2028 » ; « 94,80 € » ; « Préparé le 03/12/2027 » ; « Émettre la sélection »
+     REGLES: documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « SAS Nettoyage Pro Est » ; « du 03/12/2027 au 02/01/2028 » ; « 94,80 € » ; « Préparé le 03/12/2027 » ; « Émettre la sélection » (documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34)
+===  images-module-06/N6.15-a-emettre-refus-prix-fixe.html | nouveau | A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176)
+ facon_texte: nouvel écran à créer depuis images-module-08/N8.7-contrats-de-location.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · liste “À émettre” des brouillons préparés par les modèles de Paris 11e ; état “refus” ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : liste « À émettre » des brouillons préparés par les modèles de Paris 11e ; état « refus » ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176) ; à 390 px : cartes, bouton en bas
+     REGLES: documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : liste « À émettre » des brouillons préparés par les modèles de Paris 11e ; état « refus » ; vu par A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176) ; à 390 px : cartes, bouton en bas (documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Changé · en-tête et menu de A. Morin, vendeur de Paris 11e · Oberkampf : avatar « AM », « Vendeur de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf » (m01.js l. 128 ; donnees-fixes-des-images.md l. 156) (seulement dans cet état)
+     REGLES: ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156
+     BANDE: Changé · en-tête et menu de A. Morin, vendeur de Paris 11e · Oberkampf : avatar « AM », « Vendeur de l’établissement », sélecteur « PA » « Paris 11e · Oberkampf » (m01.js l. 128 ; donnees-fixes-des-images.md l. 156) (seulement dans cet état) (ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156)
+ -- 2 TEXTE: Changé · « Contrats de location » (titre) → « À émettre »
+     REGLES: documents-de-vente.md l. 120
+     BANDE: Changé · « Contrats de location » (titre) → « À émettre » (documents-de-vente.md l. 120)
+ -- 3 TEXTE: Retiré · « Nouveau contrat », « Exporter la liste », les filtres et les contrats CTR-LOR-2027-000011 à 000014 et le brouillon de Mme Anne Le Roux
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran)
+     BANDE: Retiré · « Nouveau contrat », « Exporter la liste », les filtres et les contrats CTR-LOR-2027-000011 à 000014 et le brouillon de Mme Anne Le Roux (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+ -- 4 TEXTE: Ajout · textes de cet état : « À émettre par un compte autorisé à accorder des remises »
+     REGLES: documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « À émettre par un compte autorisé à accorder des remises » (documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34)
+===  images-module-07/N7.10-logo-vide.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W2) ; première ligne de bande « Nouvel écran · fenêtre “Logo” des paramètres “Factures et devis” de Montreuil ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « vide » ; à 390 px : la fenêtre prend tout l’écran
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « vide » ; à 390 px : la fenêtre prend tout l’écran (documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Ajout · la fenêtre s’ouvre par-dessus « Factures et devis » telle que le lot W2 la change
+     REGLES: documents-de-vente.md l. 62
+     BANDE: Ajout · la fenêtre s’ouvre par-dessus « Factures et devis » telle que le lot W2 la change (documents-de-vente.md l. 62)
+ -- 2 TEXTE: Ajout · textes de cet état : « Aucun logo » ; « Déposer un logo » ; « PNG ou JPEG, 1 Mo au plus »
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « Aucun logo » ; « Déposer un logo » ; « PNG ou JPEG, 1 Mo au plus » (documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34)
+===  images-module-07/N7.10-logo.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W2) ; première ligne de bande « Nouvel écran · fenêtre “Logo” des paramètres “Factures et devis” de Montreuil ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « rempli » ; à 390 px : la fenêtre prend tout l’écran
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « rempli » ; à 390 px : la fenêtre prend tout l’écran (documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Ajout · la fenêtre s’ouvre par-dessus « Factures et devis » telle que le lot W2 la change
+     REGLES: documents-de-vente.md l. 62
+     BANDE: Ajout · la fenêtre s’ouvre par-dessus « Factures et devis » telle que le lot W2 la change (documents-de-vente.md l. 62)
+ -- 2 TEXTE: Ajout · textes de cet état : « logo-mobile-express.png » ; « 600 × 180 px » ; « 24 Ko » ; « Remplacer » ; « Retirer » ; « Vaut pour les documents émis à partir de maintenant. »
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « logo-mobile-express.png » ; « 600 × 180 px » ; « 24 Ko » ; « Remplacer » ; « Retirer » ; « Vaut pour les documents émis à partir de maintenant. » (documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34)
+===  images-module-07/N7.10-logo-refus-svg.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W2) ; première ligne de bande « Nouvel écran · fenêtre “Logo” des paramètres “Factures et devis” de Montreuil ; état “refus” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « refus » ; à 390 px : la fenêtre prend tout l’écran
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34
+     BANDE: Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « refus » ; à 390 px : la fenêtre prend tout l’écran (documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34)
+ -- 1 TEXTE: Ajout · la fenêtre s’ouvre par-dessus « Factures et devis » telle que le lot W2 la change
+     REGLES: documents-de-vente.md l. 62
+     BANDE: Ajout · la fenêtre s’ouvre par-dessus « Factures et devis » telle que le lot W2 la change (documents-de-vente.md l. 62)
+ -- 2 TEXTE: Ajout · textes de cet état : « logo-mobile-express.svg » ; « Ce fichier n’est pas un PNG ou un JPEG : il n’a pas été envoyé. »
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34
+     BANDE: Ajout · textes de cet état : « logo-mobile-express.svg » ; « Ce fichier n’est pas un PNG ou un JPEG : il n’a pas été envoyé. » (documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34)
+===  images-module-07/N7.11-apercu-du-pdf-avec-le-logo-sans-logo.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-26/N26.6-impression-fiche-d-une-facture.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · aperçu d’un document d’exemple avec le logo de Montreuil ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : aperçu d’un document d’exemple avec le logo de Montreuil ; état « vide » ; à 390 px : aperçu réduit
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39
+     BANDE: Ajout · nouvel écran : aperçu d’un document d’exemple avec le logo de Montreuil ; état « vide » ; à 390 px : aperçu réduit (documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39)
+ -- 1 TEXTE: Retiré · la facture de la page de départ : « FAC-MTR-2027-000391 », « Opérateur Mobile Exemple », ses lignes, ses totaux et « Imprimé le 03/12/2027 à 09:12 » ; l’aperçu montre un document d’exemple sans numéro, marqué “Exemple”
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; documents-de-vente.md l. 62
+     BANDE: Retiré · la facture de la page de départ : « FAC-MTR-2027-000391 », « Opérateur Mobile Exemple », ses lignes, ses totaux et « Imprimé le 03/12/2027 à 09:12 » ; l’aperçu montre un document d’exemple sans numéro, marqué “Exemple” (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; documents-de-vente.md l. 62)
+ -- 2 TEXTE: Ajout · textes de cet état : « Exemple » ; « Montreuil · Croix-de-Chavaux »
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39
+     BANDE: Ajout · textes de cet état : « Exemple » ; « Montreuil · Croix-de-Chavaux » (documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39)
+===  images-module-07/N7.11-apercu-du-pdf-avec-le-logo.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-26/N26.6-impression-fiche-d-une-facture.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · aperçu d’un document d’exemple avec le logo de Montreuil ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : aperçu d’un document d’exemple avec le logo de Montreuil ; état « rempli » ; à 390 px : aperçu réduit
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39
+     BANDE: Ajout · nouvel écran : aperçu d’un document d’exemple avec le logo de Montreuil ; état « rempli » ; à 390 px : aperçu réduit (documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39)
+ -- 1 TEXTE: Retiré · la facture de la page de départ : « FAC-MTR-2027-000391 », « Opérateur Mobile Exemple », ses lignes, ses totaux et « Imprimé le 03/12/2027 à 09:12 » ; l’aperçu montre un document d’exemple sans numéro, marqué “Exemple”
+     REGLES: nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; documents-de-vente.md l. 62
+     BANDE: Retiré · la facture de la page de départ : « FAC-MTR-2027-000391 », « Opérateur Mobile Exemple », ses lignes, ses totaux et « Imprimé le 03/12/2027 à 09:12 » ; l’aperçu montre un document d’exemple sans numéro, marqué “Exemple” (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran) ; documents-de-vente.md l. 62)
+ -- 2 TEXTE: Ajout · textes de cet état : « Exemple » ; « logo-mobile-express.png » ; « Montreuil · Croix-de-Chavaux »
+     REGLES: documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39
+     BANDE: Ajout · textes de cet état : « Exemple » ; « logo-mobile-express.png » ; « Montreuil · Croix-de-Chavaux » (documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39)
+===  images-module-07/N7.12-imprimer-un-bon-de-livraison-sans-bien.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-19/N19.8-etiquettes-de-prix.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fenêtre “Imprimer un bon de livraison” de FAC-MTR-2027-000394 ; état “vide” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « vide » ; à 390 px : liste
+     REGLES: documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)
+     BANDE: Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « vide » ; à 390 px : liste (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+ -- 1 TEXTE: Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l’aperçu des étiquettes
+     REGLES: documents-de-vente.md l. 129
+     BANDE: Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l’aperçu des étiquettes (documents-de-vente.md l. 129)
+ -- 2 TEXTE: Ajout · textes de cet état : « Ce document ne porte aucun bien : pas de bon de livraison. »
+     REGLES: documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)
+     BANDE: Ajout · textes de cet état : « Ce document ne porte aucun bien : pas de bon de livraison. » (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+===  images-module-07/N7.12-imprimer-un-bon-de-livraison.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-19/N19.8-etiquettes-de-prix.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fenêtre “Imprimer un bon de livraison” de FAC-MTR-2027-000394 ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « rempli » ; à 390 px : liste
+     REGLES: documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)
+     BANDE: Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « rempli » ; à 390 px : liste (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+ -- 1 TEXTE: Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l’aperçu des étiquettes
+     REGLES: documents-de-vente.md l. 129
+     BANDE: Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l’aperçu des étiquettes (documents-de-vente.md l. 129)
+ -- 2 TEXTE: Ajout · textes de cet état : « FAC-MTR-2027-000394 » ; « Câble USB-C 1 m » ; « 10 » ; « Coque silicone iPhone 15 » ; « 8 » ; « Imprimer »
+     REGLES: documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)
+     BANDE: Ajout · textes de cet état : « FAC-MTR-2027-000394 » ; « Câble USB-C 1 m » ; « 10 » ; « Coque silicone iPhone 15 » ; « 8 » ; « Imprimer » (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+===  images-module-07/N7.12-imprimer-un-bon-de-livraison-refus-quantite.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-19/N19.8-etiquettes-de-prix.html (recopiée, puis changée comme dit ; la page de départ ne change pas, prise après son changement du lot W1) ; première ligne de bande « Nouvel écran · fenêtre “Imprimer un bon de livraison” de FAC-MTR-2027-000394 ; état “refus” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « refus » ; à 390 px : liste
+     REGLES: documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)
+     BANDE: Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « refus » ; à 390 px : liste (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+ -- 1 TEXTE: Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l’aperçu des étiquettes
+     REGLES: documents-de-vente.md l. 129
+     BANDE: Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l’aperçu des étiquettes (documents-de-vente.md l. 129)
+ -- 2 TEXTE: Ajout · textes de cet état : « Au plus 10, la quantité de la facture »
+     REGLES: documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)
+     BANDE: Ajout · textes de cet état : « Au plus 10, la quantité de la facture » (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+===  images-module-07/N7.13-bon-de-livraison-imprime.html | nouveau | H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)
+ facon_texte: nouvel écran à créer depuis images-module-26/N26.6-impression-fiche-d-une-facture.html (recopiée, puis changée comme dit ; la page de départ ne change pas) ; première ligne de bande « Nouvel écran · bon de livraison imprimé (aperçu du navigateur) ; état “rempli” », puis une ligne par changement, chacune avec sa règle ; quatre images (clair et sombre, 1 280 et 390 px)
+ -- 0 TEXTE: Ajout · nouvel écran : bon de livraison imprimé (aperçu du navigateur) ; état « rempli » ; à 390 px : aperçu réduit
+     REGLES: documents-de-vente.md l. 129 et l. 19
+     BANDE: Ajout · nouvel écran : bon de livraison imprimé (aperçu du navigateur) ; état « rempli » ; à 390 px : aperçu réduit (documents-de-vente.md l. 129 et l. 19)
+ -- 1 TEXTE: Changé · « Facture FAC-MTR-2027-000391 » → « Bon de livraison » ; Retiré · le reste de la facture FAC-MTR-2027-000391 (« Opérateur Mobile Exemple », statut, échéance, prix, TVA, totaux, règlement) : le bon de FAC-MTR-2027-000394 ne porte que les biens et leurs quantités
+     REGLES: documents-de-vente.md l. 129 ; donnees-fixes-des-images.md l. 184
+     BANDE: Changé · « Facture FAC-MTR-2027-000391 » → « Bon de livraison » ; Retiré · le reste de la facture FAC-MTR-2027-000391 (« Opérateur Mobile Exemple », statut, échéance, prix, TVA, totaux, règlement) : le bon de FAC-MTR-2027-000394 ne porte que les biens et leurs quantités (documents-de-vente.md l. 129 ; donnees-fixes-des-images.md l. 184)
+ -- 2 TEXTE: Ajout · textes de cet état : « Bon de livraison » ; « SAS Nettoyage Pro Est » ; « 34 rue du Commerce, 93100 Montreuil » ; « Facture FAC-MTR-2027-000394 du 19/11/2027 » ; « Câble USB-C 1 m » ; « Coque silicone iPhone 15 » ; « Reçu le » ; « Nom » ; « Signature »
+     REGLES: documents-de-vente.md l. 129 et l. 19
+     BANDE: Ajout · textes de cet état : « Bon de livraison » ; « SAS Nettoyage Pro Est » ; « 34 rue du Commerce, 93100 Montreuil » ; « Facture FAC-MTR-2027-000394 du 19/11/2027 » ; « Câble USB-C 1 m » ; « Coque silicone iPhone 15 » ; « Reçu le » ; « Nom » ; « Signature » (documents-de-vente.md l. 129 et l. 19)
+
+{
+ "page": "images-module-05/N5.13-proposer-depuis-le-stock-bas-vide.html",
+ "depart": "images-module-1d/images-module-05-E5.5-totaux-par-taux.html",
+ "ce_qui_se_montre": "fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions",
+ "etat": "vide",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une ligne par produit",
+ "regles": "achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140)",
+ "donnees": "donnees-fixes-des-images.md l. 180 et l. 188",
+ "textes": [
+  "Aucun produit de ce fournisseur n’est sous son seuil."
+ ]
+}
+{
+ "page": "images-module-05/N5.13-proposer-depuis-le-stock-bas.html",
+ "depart": "images-module-1d/images-module-05-E5.5-totaux-par-taux.html",
+ "ce_qui_se_montre": "fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions",
+ "etat": "rempli",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une ligne par produit",
+ "regles": "achats-et-stock.md l. 117 ; abonnements-formules.md l. 24 et l. 36 (QM140)",
+ "donnees": "donnees-fixes-des-images.md l. 180 et l. 188",
+ "textes": [
+  "SD-128",
+  "Ventes des 28 jours 26",
+  "Seuil 3",
+  "Stock 1",
+  "Commandé 0",
+  "Proposé 28",
+  "Ajouter à la commande"
+ ]
+}
+{
+ "page": "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html",
+ "depart": "images-module-1d/images-module-05-E5.5-totaux-par-taux.html",
+ "ce_qui_se_montre": "fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions",
+ "etat": "refus (Simple ou Essentielle)",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une ligne par produit",
+ "regles": "achats-et-stock.md l. 117 ; abonnements-formules.md l. 24, l. 36 et l. 42 (QM140, QM181)",
+ "donnees": "donnees-fixes-des-images.md l. 180 et l. 188",
+ "textes": [
+  "Nouvelle commande",
+  "Caisse Pro Solutions"
+ ]
+}
+{
+ "page": "images-module-05/N5.14-commande-brouillon.html",
+ "depart": "images-module-1d/images-module-05-E5.6-fiche-achat.html",
+ "ce_qui_se_montre": "fiche de la commande BC-MTR-2027-000001, son envoi et son PDF",
+ "etat": "vide",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une colonne",
+ "regles": "achats-et-stock.md l. 117",
+ "donnees": "donnees-fixes-des-images.md l. 180",
+ "textes": [
+  "Brouillon",
+  "Envoyer la commande"
+ ]
+}
+{
+ "page": "images-module-05/N5.14-commande.html",
+ "depart": "images-module-1d/images-module-05-E5.6-fiche-achat.html",
+ "ce_qui_se_montre": "fiche de la commande BC-MTR-2027-000001, son envoi et son PDF",
+ "etat": "rempli",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une colonne",
+ "regles": "achats-et-stock.md l. 117",
+ "donnees": "donnees-fixes-des-images.md l. 180",
+ "textes": [
+  "BC-MTR-2027-000001",
+  "Envoyée",
+  "Envoyée le 03/12/2027 à 16:05",
+  "factures@caisseprosolut.example",
+  "Télécharger le PDF",
+  "Annuler la commande",
+  "Reçu 0 sur 28"
+ ]
+}
+{
+ "page": "images-module-05/N5.14-commande-refus-annuler.html",
+ "depart": "images-module-1d/images-module-05-E5.6-fiche-achat.html",
+ "ce_qui_se_montre": "fiche de la commande BC-MTR-2027-000001, son envoi et son PDF",
+ "etat": "refus",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une colonne",
+ "regles": "achats-et-stock.md l. 117",
+ "donnees": "donnees-fixes-des-images.md l. 180",
+ "textes": [
+  "Une commande reçue en partie ne s’annule plus."
+ ]
+}
+{
+ "page": "images-module-05/N5.15-reprendre-une-commande-vide.html",
+ "depart": "images-module-1d/images-module-05-E5.5-totaux-par-taux.html",
+ "ce_qui_se_montre": "« Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée",
+ "etat": "vide",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une ligne par produit",
+ "regles": "achats-et-stock.md l. 117",
+ "donnees": "donnees-fixes-des-images.md l. 180",
+ "textes": [
+  "Aucune commande envoyée de ce fournisseur."
+ ]
+}
+{
+ "page": "images-module-05/N5.15-reprendre-une-commande.html",
+ "depart": "images-module-1d/images-module-05-E5.5-totaux-par-taux.html",
+ "ce_qui_se_montre": "« Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée",
+ "etat": "rempli",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une ligne par produit",
+ "regles": "achats-et-stock.md l. 117",
+ "donnees": "donnees-fixes-des-images.md l. 180",
+ "textes": [
+  "Reprendre une commande",
+  "BC-MTR-2027-000001",
+  "N° du bon de commande",
+  "SD-128",
+  "28"
+ ]
+}
+{
+ "page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html",
+ "depart": "images-module-1d/images-module-05-E5.5-totaux-par-taux.html",
+ "ce_qui_se_montre": "« Reprendre une commande » dans une nouvelle facture d’achat de Caisse Pro Solutions, pas encore enregistrée",
+ "etat": "refus",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "une ligne par produit",
+ "regles": "achats-et-stock.md l. 117",
+ "donnees": "donnees-fixes-des-images.md l. 180",
+ "textes": [
+  "Plus que la quantité commandée (28) : vérifiez la livraison."
+ ]
+}
+{
+ "page": "images-module-06/N6.13-modeles-repetes-vide.html",
+ "depart": "images-module-08/N8.7-contrats-de-location.html",
+ "ce_qui_se_montre": "liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures »",
+ "etat": "vide",
+ "compte": "K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "chaque modèle en carte",
+ "regles": "documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64",
+ "donnees": "donnees-fixes-des-images.md l. 175 et l. 176",
+ "textes": [
+  "Modèles répétés",
+  "Aucun modèle répété",
+  "Nouveau modèle"
+ ]
+}
+{
+ "page": "images-module-06/N6.13-modeles-repetes.html",
+ "depart": "images-module-08/N8.7-contrats-de-location.html",
+ "ce_qui_se_montre": "liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures »",
+ "etat": "rempli",
+ "compte": "K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "chaque modèle en carte",
+ "regles": "documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64",
+ "donnees": "donnees-fixes-des-images.md l. 175 et l. 176",
+ "textes": [
+  "SAS Nettoyage Pro Est",
+  "Actif",
+  "Mensuel, le 3",
+  "Prochaine date 03/01/2028",
+  "94,80 €",
+  "SARL Café Oberkampf",
+  "À revoir : le client est archivé",
+  "À émettre (1)",
+  "Affichage de 1 à 2 sur 2"
+ ]
+}
+{
+ "page": "images-module-06/N6.13-modeles-repetes-vendeur.html",
+ "depart": "images-module-08/N8.7-contrats-de-location.html",
+ "ce_qui_se_montre": "liste « Modèles répétés » de Paris 11e · Oberkampf, ouverte depuis « Factures »",
+ "etat": "refus",
+ "compte": "A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; m01.js l. 128 ; donnees-fixes-des-images.md l. 176)",
+ "lot": "W2",
+ "telephone": "chaque modèle en carte",
+ "regles": "documents-de-vente.md l. 115 à l. 120 ; tableau-de-bord.md l. 22 ; hebergement-chantiers-location.md l. 114 ; outillage.md l. 64",
+ "donnees": "donnees-fixes-des-images.md l. 175 et l. 176",
+ "textes": [
+  "Aucun modèle répété"
+ ]
+}
+{
+ "page": "images-module-06/N6.14-modele-repete-nouveau.html",
+ "depart": "images-module-08/N8.8-contrat-de-location.html",
+ "ce_qui_se_montre": "création et fiche du modèle répété de SAS Nettoyage Pro Est",
+ "etat": "vide",
+ "compte": "K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "formulaire en une colonne",
+ "regles": "documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 175",
+ "textes": [
+  "Nouveau modèle",
+  "Client *",
+  "Le client comptoir ne peut pas avoir de modèle répété."
+ ]
+}
+{
+ "page": "images-module-06/N6.14-modele-repete.html",
+ "depart": "images-module-08/N8.8-contrat-de-location.html",
+ "ce_qui_se_montre": "création et fiche du modèle répété de SAS Nettoyage Pro Est",
+ "etat": "rempli",
+ "compte": "K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "formulaire en une colonne",
+ "regles": "documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 175",
+ "textes": [
+  "SAS Nettoyage Pro Est",
+  "Actif",
+  "Entretien de la flotte de téléphones (forfait mensuel)",
+  "94,80 €",
+  "Mensuel",
+  "Le 3",
+  "À échoir",
+  "Depuis le 03/11/2027",
+  "Sans fin",
+  "FAC-PAR-2027-000303",
+  "du 03/11/2027 au 02/12/2027",
+  "Suspendre",
+  "Arrêter"
+ ]
+}
+{
+ "page": "images-module-06/N6.14-modele-repete-refus-prix.html",
+ "depart": "images-module-08/N8.8-contrat-de-location.html",
+ "ce_qui_se_montre": "création et fiche du modèle répété de SAS Nettoyage Pro Est",
+ "etat": "refus",
+ "compte": "A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176)",
+ "lot": "W2",
+ "telephone": "formulaire en une colonne",
+ "regles": "documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 175",
+ "textes": [
+  "Seul un compte autorisé à accorder des remises peut fixer ce prix."
+ ]
+}
+{
+ "page": "images-module-06/N6.15-a-emettre-vide.html",
+ "depart": "images-module-08/N8.7-contrats-de-location.html",
+ "ce_qui_se_montre": "liste « À émettre » des brouillons préparés par les modèles de Paris 11e",
+ "etat": "vide",
+ "compte": "K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "cartes, bouton en bas",
+ "regles": "documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 175",
+ "textes": [
+  "Aucun brouillon à émettre"
+ ]
+}
+{
+ "page": "images-module-06/N6.15-a-emettre.html",
+ "depart": "images-module-08/N8.7-contrats-de-location.html",
+ "ce_qui_se_montre": "liste « À émettre » des brouillons préparés par les modèles de Paris 11e",
+ "etat": "rempli",
+ "compte": "K. Benali · Responsable de l’établissement · Paris 11e · Oberkampf (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "cartes, bouton en bas",
+ "regles": "documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 175",
+ "textes": [
+  "SAS Nettoyage Pro Est",
+  "du 03/12/2027 au 02/01/2028",
+  "94,80 €",
+  "Préparé le 03/12/2027",
+  "Émettre la sélection"
+ ]
+}
+{
+ "page": "images-module-06/N6.15-a-emettre-refus-prix-fixe.html",
+ "depart": "images-module-08/N8.7-contrats-de-location.html",
+ "ce_qui_se_montre": "liste « À émettre » des brouillons préparés par les modèles de Paris 11e",
+ "etat": "refus",
+ "compte": "A. Morin · Vendeur · Paris 11e · Oberkampf (SAS Mobile Express ; donnees-fixes-des-images.md l. 176)",
+ "lot": "W2",
+ "telephone": "cartes, bouton en bas",
+ "regles": "documents-de-vente.md l. 120 et l. 25 ; tableau-de-bord.md l. 20 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 175",
+ "textes": [
+  "À émettre par un compte autorisé à accorder des remises"
+ ]
+}
+{
+ "page": "images-module-07/N7.10-logo-vide.html",
+ "depart": "images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html",
+ "ce_qui_se_montre": "fenêtre « Logo » des paramètres « Factures et devis » de Montreuil",
+ "etat": "vide",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "la fenêtre prend tout l’écran",
+ "regles": "documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 181",
+ "textes": [
+  "Aucun logo",
+  "Déposer un logo",
+  "PNG ou JPEG, 1 Mo au plus"
+ ]
+}
+{
+ "page": "images-module-07/N7.10-logo.html",
+ "depart": "images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html",
+ "ce_qui_se_montre": "fenêtre « Logo » des paramètres « Factures et devis » de Montreuil",
+ "etat": "rempli",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "la fenêtre prend tout l’écran",
+ "regles": "documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 181",
+ "textes": [
+  "logo-mobile-express.png",
+  "600 × 180 px",
+  "24 Ko",
+  "Remplacer",
+  "Retirer",
+  "Vaut pour les documents émis à partir de maintenant."
+ ]
+}
+{
+ "page": "images-module-07/N7.10-logo-refus-svg.html",
+ "depart": "images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html",
+ "ce_qui_se_montre": "fenêtre « Logo » des paramètres « Factures et devis » de Montreuil",
+ "etat": "refus",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "la fenêtre prend tout l’écran",
+ "regles": "documents-de-vente.md l. 61 et l. 62 ; emails-audit-fichiers.md l. 86 ; demandes-repetees.md l. 34",
+ "donnees": "donnees-fixes-des-images.md l. 181",
+ "textes": [
+  "logo-mobile-express.svg",
+  "Ce fichier n’est pas un PNG ou un JPEG : il n’a pas été envoyé."
+ ]
+}
+{
+ "page": "images-module-07/N7.11-apercu-du-pdf-avec-le-logo-sans-logo.html",
+ "depart": "images-module-26/N26.6-impression-fiche-d-une-facture.html",
+ "ce_qui_se_montre": "aperçu d’un document d’exemple avec le logo de Montreuil",
+ "etat": "vide",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "aperçu réduit",
+ "regles": "documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39",
+ "donnees": "donnees-fixes-des-images.md l. 181",
+ "textes": [
+  "Exemple",
+  "Montreuil · Croix-de-Chavaux"
+ ]
+}
+{
+ "page": "images-module-07/N7.11-apercu-du-pdf-avec-le-logo.html",
+ "depart": "images-module-26/N26.6-impression-fiche-d-une-facture.html",
+ "ce_qui_se_montre": "aperçu d’un document d’exemple avec le logo de Montreuil",
+ "etat": "rempli",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "aperçu réduit",
+ "regles": "documents-de-vente.md l. 61 et l. 62 ; devis.md l. 39",
+ "donnees": "donnees-fixes-des-images.md l. 181",
+ "textes": [
+  "Exemple",
+  "logo-mobile-express.png",
+  "Montreuil · Croix-de-Chavaux"
+ ]
+}
+{
+ "page": "images-module-07/N7.12-imprimer-un-bon-de-livraison-sans-bien.html",
+ "depart": "images-module-19/N19.8-etiquettes-de-prix.html",
+ "ce_qui_se_montre": "fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394",
+ "etat": "vide",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "liste",
+ "regles": "documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)",
+ "donnees": "donnees-fixes-des-images.md l. 184",
+ "textes": [
+  "Ce document ne porte aucun bien : pas de bon de livraison."
+ ]
+}
+{
+ "page": "images-module-07/N7.12-imprimer-un-bon-de-livraison.html",
+ "depart": "images-module-19/N19.8-etiquettes-de-prix.html",
+ "ce_qui_se_montre": "fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394",
+ "etat": "rempli",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "liste",
+ "regles": "documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)",
+ "donnees": "donnees-fixes-des-images.md l. 184",
+ "textes": [
+  "FAC-MTR-2027-000394",
+  "Câble USB-C 1 m",
+  "10",
+  "Coque silicone iPhone 15",
+  "8",
+  "Imprimer"
+ ]
+}
+{
+ "page": "images-module-07/N7.12-imprimer-un-bon-de-livraison-refus-quantite.html",
+ "depart": "images-module-19/N19.8-etiquettes-de-prix.html",
+ "ce_qui_se_montre": "fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394",
+ "etat": "refus",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "liste",
+ "regles": "documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur)",
+ "donnees": "donnees-fixes-des-images.md l. 184",
+ "textes": [
+  "Au plus 10, la quantité de la facture"
+ ]
+}
+{
+ "page": "images-module-07/N7.13-bon-de-livraison-imprime.html",
+ "depart": "images-module-26/N26.6-impression-fiche-d-une-facture.html",
+ "ce_qui_se_montre": "bon de livraison imprimé (aperçu du navigateur)",
+ "etat": "rempli",
+ "compte": "H. Perrin · Responsable de l’établissement · Montreuil · Croix-de-Chavaux (SAS Mobile Express)",
+ "lot": "W2",
+ "telephone": "aperçu réduit",
+ "regles": "documents-de-vente.md l. 129 et l. 19",
+ "donnees": "donnees-fixes-des-images.md l. 184",
+ "textes": [
+  "Bon de livraison",
+  "SAS Nettoyage Pro Est",
+  "34 rue du Commerce, 93100 Montreuil",
+  "Facture FAC-MTR-2027-000394 du 19/11/2027",
+  "Câble USB-C 1 m",
+  "Coque silicone iPhone 15",
+  "Reçu le",
+  "Nom",
+  "Signature"
+ ]
+}

@@ -1,0 +1,52 @@
+Refus : activités, administrateur d'une sélection
+Annotation de maquette · ne se code pas
+Données fixes · SIREN 007 788 995 de Maison Ferrand : l'ancien numéro avait une clé fausse (demonstration.md l. 34) (F1.4).
+Données fixes · les SIRET du même SIREN suivent (00778899500020) : chacun passe la clé de Luhn, comme les SIRET de Maison Ferrand du module 1 (images-module-1/LISEZMOI.md l. 29 à 35) (F1.4).
+Retiré · rien : tout l'écran d'origine est gardé.
+Correction proposée · menu de L. Ferrand, administrateur d'une sélection (Fort-de-France) : elle s'applique, sauf si vous dites non. L'écran remis, C5, reste tel qu'il est ; seules les règles s'y appliquent (ecrans.md l. 17).
+Retiré · l'entrée « Charges » du menu : elle ne s'ouvre qu'à l'administrateur coché « Charges : ajouter », case que L. Ferrand, administrateur d'une sélection, n'a pas (isolation-espace-de-la-societe.md l. 50 ; ecrans.md l. 90).
+Note · « Retiré · rien » ci-dessus décrit l'écran remis, que cette page à part ne change que par la ligne « Charges » du menu : ses cases d'établissement sont celles du modèle du vendeur, « Documents : télécharger » et « Paramètres » (m01.js l. 136 et l. 385 à 387), sans « Charges : ajouter ».
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+LF L. Ferrand Administrateur, une partie des établissements (Fort-de-France)
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Télécharger les documents
+Établissements
+Fort-de-France · Martinique
+Fort-de-France · Martinique
+Ouvert
+[CHAMP FDF]
+Répertoire Sirene
+SIRET
+00778899500020
+Établissement au répertoire Sirene
+vérifié
+Territoire
+Martinique
+Lu au répertoire Sirene, à la commune de l'établissement, il fixe le taux de TVA proposé et l'heure de l'établissement, et ne change plus.
+NIC de l'établissement [CHAMP 00020] Les 5 derniers chiffres du SIRET, après le SIREN : il se corrige tant que votre société n'est pas validée, contrôlé au répertoire Sirene.
+Adresse [CHAMP 12 rue Victor Hugo]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 97200]
+Ville [CHAMP Fort-de-France]
+Pays * [CHAMP FR]
+Établissement
+Nom de l'établissement * [CHAMP Fort-de-France · Martinique]
+Code de l'établissement [CHAMP FDF] Il figure déjà dans les numéros des documents de l'établissement : il ne change plus.
+Adresse e-mail de l'établissement [CHAMP [adresse masquée]]
+Activités de l'établissement
+Elles ouvrent ce que la loi demande en plus ; le code d'activité du répertoire Sirene les propose.
+Votre compte n'a pas l'autorisation « Accès à tous les établissements de la société ».
+[CASE cochee grisee] Revente d'articles Produits suivis en stock, achats de marchandises, fournisseurs, stock, inventaire.
+[CASE grisee] Objets d'occasion Livre de police, rachats, dépôt-vente, TVA sur la marge. Demande aussi « Revente d'articles ».
+[CASE grisee] Restauration « Sur place » ou « À emporter » sur chaque vente, deux taux par article.
+[CASE grisee] Hébergement Nuitées, taxe de séjour, son état et son reversement.
+[CASE grisee] Chantiers Factures de situation, retenue de garantie, autoliquidation de la sous-traitance.
+[CASE grisee] Location Contrats de location à durée, dépôts de garantie reçus, rendus ou gardés.

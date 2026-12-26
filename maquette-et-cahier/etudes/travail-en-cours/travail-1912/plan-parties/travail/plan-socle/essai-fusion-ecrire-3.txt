@@ -1,0 +1,77 @@
+ACTION	colonne demandée : factures · preparation_modele_repete_id bigint NULL, clé (etablissement à etablissement/factures (de etablissement/factures)
+ACTION	colonne demandée : factures · chantier_id bigint NULL, clé (etablissement_id, chantier_id) à etablissement/factures (de etablissement/factures)
+ACTION	colonne demandée : factures · numero_situation smallint NULL CHECK > 0 ; CHECK (numero_sit à etablissement/factures (de etablissement/factures)
+ACTION	colonne demandée : lignes_facture · avancement_cumule integer NULL CHECK BETWEEN 0 AND 10000 (po à etablissement/factures (de etablissement/factures)
+ACTION	colonne demandée : questions_pieces · etablissement_id bigint NOT NULL, copié du suivi de la pièce à cabinet/ventes-et-achats (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : clients · anonymisation_refusee_le timestamptz, écrite par le refus de à etablissement/clients (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : remboursements_signales · echec_le timestamptz, date de l'échec signalé par le prestat à etablissement/paiement-en-ligne (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : devis · uuid uuid NOT NULL DEFAULT uuidv7(), unique (etablissement_i à etablissement/devis (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : rachats · nature text NOT NULL DEFAULT 'rachat' CHECK IN ('rachat', 'd à etablissement/livre-de-police (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : devis · retractation_recue_le date (date de réception, écrite par «  à etablissement/devis (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : users · dirigeant_non_salarie boolean NOT NULL DEFAULT false à societe/comptes (de societe/charges)
+ACTION	table proposée : baremes_kilometriques → societe/charges (Site) ; par societe/charges ; demandée par —
+ACTION	table proposée : lignes_modele_repete → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table proposée : modeles_repetes → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table proposée : pieces_bordereau_detaxe → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table proposée : pieces_preuve_operation → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table proposée : preparations_modele_repete → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par etablissement/tableau-de-bord
+ACTION	table proposée : regularisations_detaxe → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table proposée : reprises_totaux → etablissement/tableau-de-bord (Établissement) ; par etablissement/tableau-de-bord ; demandée par —
+ACTION	table proposée : reprises_totaux_societe → etablissement/tableau-de-bord (Société) ; par etablissement/tableau-de-bord ; demandée par —
+ACTION	table proposée : tva_collectee_des_cadeaux → societe/charges (Société) ; par societe/charges ; demandée par —
+ACTION	table proposée : types_de_charge_piliqi → societe/charges (Site) ; par societe/charges ; demandée par —
+ACTION	index demandé : produits_stock_a_surveiller_idx sur produits à etablissement/produits (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/produits)
+ACTION	index demandé : devis_a_suivre_idx sur devis à etablissement/devis (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/devis)
+ACTION	index demandé : clotures_caisse_personnelles_derniere_idx sur clotures_caisse_personnelles à etablissement/les-caisses (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/les-caisses)
+ACTION	index demandé : paiements_vendeur_idx sur paiements à etablissement/paiements (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/paiements)
+ACTION	index demandé : factures_achat_validees_idx sur factures_achat à etablissement/factures-d-achat (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/factures-d-achat)
+ACTION	index demandé : lignes_achat_facture_idx sur lignes_achat à etablissement/factures-d-achat (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/factures-d-achat)
+ACTION	index demandé : factures_achat_brouillons_idx sur factures_achat à etablissement/factures-d-achat (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/factures-d-achat)
+ACTION	index demandé : totaux_a_encaisser_ouverts_idx sur totaux_a_encaisser à etablissement/paiements (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/paiements)
+ACTION	index demandé : totaux_avoirs_ouverts_restants_idx sur totaux_avoirs_ouverts à etablissement/avoirs (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/avoirs)
+ACTION	index demandé : demandes_personnes_ouvertes_etablissement_idx sur demandes_personnes à societe/donnees-personnelles (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (societe/donnees-personnelles)
+ACTION	index demandé : clients_anonymisation_refusee_idx sur clients à etablissement/clients (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/clients)
+ACTION	index demandé : devis_client_en_cours_idx sur devis à etablissement/devis (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/devis)
+ACTION	index demandé : devis_client_idx sur devis à etablissement/devis (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/devis)
+ACTION	index demandé : periodes_taxe_sejour_a_suivre_idx sur periodes_taxe_sejour à etablissement/taxe-de-sejour (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/taxe-de-sejour)
+ACTION	index demandé : depots_garantie_a_rendre_idx sur depots_garantie à etablissement/contrats-de-location (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/contrats-de-location)
+ACTION	index demandé : preparations_modele_repete_a_revoir_idx sur preparations_modele_repete à etablissement/factures (de etablissement/tableau-de-bord) : table proposée, sans fiche chez etablissement/factures : l’index entre dans sa fiche
+ACTION	index demandé : contrats_depot_a_echeance_idx sur contrats_depot à etablissement/livre-de-police (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/livre-de-police)
+ACTION	index demandé : etats_preuve_facture_a_suivre_idx sur etats_preuve_facture à etablissement/factures (de etablissement/tableau-de-bord) : table proposée, sans fiche chez etablissement/factures : l’index entre dans sa fiche
+ACTION	index demandé : transmissions_pdp_a_suivre_idx sur transmissions_pdp à societe/facture-electronique (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (societe/facture-electronique)
+ACTION	index demandé : unicité (etablissement_id,jour,vendeur_id,mode) sur totaux_encaissements_jour à etablissement/paiements (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/paiements)
+ACTION	index demandé : unicité (etablissement_id,jour,societe_id,fournisseur_id) sur totaux_achats_jour à etablissement/factures-d-achat (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/factures-d-achat)
+ACTION	index demandé : unicité (etablissement_id,jour) sur totaux_stock_jour à etablissement/produits (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/produits)
+ACTION	index demandé : unicité (etablissement_id,vendeur_id,jour_echeance,nature) sur totaux_a_encaisser à etablissement/paiements (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/paiements)
+ACTION	index demandé : unicité (etablissement_id,avoir ou client) sur totaux_avoirs_ouverts à etablissement/avoirs (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/avoirs)
+ACTION	index demandé : unicité (societe_id,user_id,ecran) sur preferences_tableau_de_bord à societe/tableau-de-bord (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (societe/tableau-de-bord)
+AVIS	societe/charges : baremes_kilometriques au niveau « Site » pour une partie de l’espace societe (societe/charges) : niveau ou propriétaire à revoir
+AVIS	etablissement/tableau-de-bord : reprises_totaux_societe au niveau « Société » pour une partie de l’espace etablissement (etablissement/tableau-de-bord) : niveau ou propriétaire à revoir
+AVIS	societe/charges : types_de_charge_piliqi au niveau « Site » pour une partie de l’espace societe (societe/charges) : niveau ou propriétaire à revoir
+AVIS	etablissement/tableau-de-bord : produits_stock_a_surveiller_idx sur produits : propriétaire pas encore écrit (etablissement/produits)
+AVIS	etablissement/tableau-de-bord : devis_a_suivre_idx sur devis : propriétaire pas encore écrit (etablissement/devis)
+AVIS	etablissement/tableau-de-bord : clotures_caisse_personnelles_derniere_idx sur clotures_caisse_personnelles : propriétaire pas encore écrit (etablissement/les-caisses)
+AVIS	etablissement/tableau-de-bord : paiements_vendeur_idx sur paiements : propriétaire pas encore écrit (etablissement/paiements)
+AVIS	etablissement/tableau-de-bord : factures_achat_validees_idx sur factures_achat : propriétaire pas encore écrit (etablissement/factures-d-achat)
+AVIS	etablissement/tableau-de-bord : lignes_achat_facture_idx sur lignes_achat : propriétaire pas encore écrit (etablissement/factures-d-achat)
+AVIS	etablissement/tableau-de-bord : factures_achat_brouillons_idx sur factures_achat : propriétaire pas encore écrit (etablissement/factures-d-achat)
+AVIS	etablissement/tableau-de-bord : totaux_a_encaisser_ouverts_idx sur totaux_a_encaisser : propriétaire pas encore écrit (etablissement/paiements)
+AVIS	etablissement/tableau-de-bord : totaux_avoirs_ouverts_restants_idx sur totaux_avoirs_ouverts : propriétaire pas encore écrit (etablissement/avoirs)
+AVIS	etablissement/tableau-de-bord : demandes_personnes_ouvertes_etablissement_idx sur demandes_personnes : propriétaire pas encore écrit (societe/donnees-personnelles)
+AVIS	etablissement/tableau-de-bord : clients_anonymisation_refusee_idx sur clients : propriétaire pas encore écrit (etablissement/clients)
+AVIS	etablissement/tableau-de-bord : devis_client_en_cours_idx sur devis : propriétaire pas encore écrit (etablissement/devis)
+AVIS	etablissement/tableau-de-bord : devis_client_idx sur devis : propriétaire pas encore écrit (etablissement/devis)
+AVIS	etablissement/tableau-de-bord : periodes_taxe_sejour_a_suivre_idx sur periodes_taxe_sejour : propriétaire pas encore écrit (etablissement/taxe-de-sejour)
+AVIS	etablissement/tableau-de-bord : depots_garantie_a_rendre_idx sur depots_garantie : propriétaire pas encore écrit (etablissement/contrats-de-location)
+AVIS	etablissement/tableau-de-bord : preparations_modele_repete_a_revoir_idx sur preparations_modele_repete : table proposée, sans fiche chez etablissement/factures : l’index entre dans sa fiche
+AVIS	etablissement/tableau-de-bord : contrats_depot_a_echeance_idx sur contrats_depot : propriétaire pas encore écrit (etablissement/livre-de-police)
+AVIS	etablissement/tableau-de-bord : etats_preuve_facture_a_suivre_idx sur etats_preuve_facture : table proposée, sans fiche chez etablissement/factures : l’index entre dans sa fiche
+AVIS	etablissement/tableau-de-bord : transmissions_pdp_a_suivre_idx sur transmissions_pdp : propriétaire pas encore écrit (societe/facture-electronique)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,jour,vendeur_id,mode) sur totaux_encaissements_jour : propriétaire pas encore écrit (etablissement/paiements)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,jour,societe_id,fournisseur_id) sur totaux_achats_jour : propriétaire pas encore écrit (etablissement/factures-d-achat)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,jour) sur totaux_stock_jour : propriétaire pas encore écrit (etablissement/produits)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,vendeur_id,jour_echeance,nature) sur totaux_a_encaisser : propriétaire pas encore écrit (etablissement/paiements)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,avoir ou client) sur totaux_avoirs_ouverts : propriétaire pas encore écrit (etablissement/avoirs)
+AVIS	etablissement/tableau-de-bord : unicité (societe_id,user_id,ecran) sur preferences_tableau_de_bord : propriétaire pas encore écrit (societe/tableau-de-bord)
+4 partie(s) lue(s) ; 47 action(s), 0 défaut(s) de forme, 28 avis, 0 conflit(s)
+0 fichier(s) écrit(s) : registres déjà à jour

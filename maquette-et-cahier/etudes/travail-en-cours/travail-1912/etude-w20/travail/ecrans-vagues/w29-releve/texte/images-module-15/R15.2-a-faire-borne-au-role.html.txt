@@ -1,0 +1,88 @@
+À faire du cabinet · chef de mission
+Annotation de maquette · ne se code pas
+Modernisé · l'« À faire » de Paul R., chef de mission : ses dossiers seulement, sans l'échange « Paie ».
+F15.4 · Changé · 216 et 218 montraient tout dossier lié à tout membre ; ici seuls les dossiers de l'équipe de Paul R. figurent (le propriétaire, lui, les voit tous).
+D2 · Ajout · aucune ligne « Paie » : ni la demande « Absence de M. Perrin », ni la DSN, ni leur nombre.
+Changé · les lignes réservées au propriétaire (invitations, demandes de lien, qualité d'un membre, avis de fin de lien) ne sont pas offertes ; « Composer l'équipe » devient « Demandez au propriétaire du cabinet de désigner un signataire ».
+Changé · le chef de mission lit les charges à valider (equipe-du-cabinet.md) : elles y sont ; un assistant ne les verrait pas.
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Données fixes · 0655 Troc Multimédia entre dans l'« À faire » de Paul R., chef de mission : 9 pièces à traiter, 15 opérations à affecter, 3 charges à valider et le crédit de TVA de départ à vérifier, soit l'écart entre l'accueil du propriétaire et celui de Paul R. ; les nombres du haut de page passent à 29 actions, 50 pièces et 67 opérations (F26.22).
+Changé · « Préparer la TVA de novembre (échéance JJ/12) » devient « (échéance vers le JJ/12) » sur les 4 lignes de TVA : la société saisit, si elle le veut, son jour habituel de dépôt, et l'écran dit « vers le JJ », comme F3.15 (declaration-de-tva.md l. 34).
+Ajouté · dans l'« À faire », la ligne « 0633 Pour information · Régime de TVA : réel normal, mensuel, à partir du 01/04/2027, enregistré par N. Lebrun le 02/12/2027 » (« Lebrun Mobile · message de PILIQI dans le fil du dossier »), sans bouton, après la ligne « 0702 1 fil non lu · Maison Ferrand » : Paul R., chef de mission de 0633, prépare la TVA de ce dossier ; l'entrée « Pour information » est celle de R15.2-a-faire-du-cabinet (cabinets.md l. 90 ; declaration-de-tva.md l. 27 ; nouveau-piliqi.md l. 34 ; equipe-du-cabinet.md l. 25).
+Changé · les compteurs suivent la nouvelle ligne : « À faire » 30 (la tuile, la carte, « Tout » et « Tous les dossiers »), « Pour information » 6 et « Lebrun Mobile » 5 (cabinets.md l. 90 ; declaration-de-tva.md l. 27 ; nouveau-piliqi.md l. 34 ; equipe-du-cabinet.md l. 25).
+Changé · la ligne « … les nombres du haut de page passent à 29 actions, 50 pièces et 67 opérations (F26.22) » ne vaut plus pour les actions : la tuile dit désormais 30 actions, les pièces (50) et les opérations (67) ne changent pas (cabinets.md l. 90 ; equipe-du-cabinet.md l. 25).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire 30 5 urgentes
+Pièces à traiter 50 De vos dossiers
+Opérations à affecter 67 À rapprocher ou à catégoriser
+À faire
+i
+Calculé à l'affichage à partir de l'état des dossiers : une action faite disparaît de la liste.
+Chaque ligne d'échange mène à l'onglet « Échanges » du dossier, déjà filtré.
+30
+Tout 30
+Urgent 5
+En attente 19
+Pour information 6
+Tous les dossiers 30 Atelier Morel 7 Hôtel des Tilleuls 4 Lebrun Mobile 5 Mobile Express 4 Troc Multimédia 4 Maison Ferrand 6
+0427 1 réponse reçue · Atelier Morel Question sur la facture Martel · J. Morel a répondu le 02/12/2027 à 17:42 Ouvrir les échanges
+0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges
+0427 1 demande en retard · Atelier Morel Relevé de novembre du compte Crédit Mutuel · avant le 01/12/2027 Ouvrir les échanges
+0633 2 demandes en retard · Lebrun Mobile Relevé de novembre · bonus réparation de novembre · avant le 30/11/2027 Ouvrir les échanges
+0702 Le dossier Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. Demandez au propriétaire du cabinet de désigner un signataire Ouvrir le dossier
+0427 1 dépôt nouveau · Atelier Morel Facture Menuiserie Fabre · déposée par J. Morel le 29/11/2027 Ouvrir les échanges
+0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges
+0702 1 fil non lu · Maison Ferrand TVA du dîner de dégustation Ouvrir les échanges
+0633 Pour information · Régime de TVA : réel normal, mensuel, à partir du 01/04/2027, enregistré par N. Lebrun le 02/12/2027 Lebrun Mobile · message de PILIQI dans le fil du dossier
+0427 8 pièces à traiter · Atelier Morel Ouvrir
+0512 9 pièces à traiter · Hôtel des Tilleuls Ouvrir
+0633 5 pièces à traiter · Lebrun Mobile Ouvrir
+0641 13 pièces à traiter · Mobile Express Ouvrir
+0655 9 pièces à traiter · Troc Multimédia Ouvrir
+0702 10 pièces à traiter · Maison Ferrand Ouvrir
+0427 10 opérations bancaires à affecter · Atelier Morel Ouvrir
+0633 16 opérations bancaires à affecter · Lebrun Mobile Ouvrir
+0641 22 opérations bancaires à affecter · Mobile Express Ouvrir
+0655 15 opérations bancaires à affecter · Troc Multimédia Ouvrir
+0702 13 opérations bancaires à affecter · Maison Ferrand Ouvrir
+0633 2 charges à valider · Lebrun Mobile Déposées par la société Ouvrir
+0641 4 charges à valider · Mobile Express Déposées par la société Ouvrir
+0655 3 charges à valider · Troc Multimédia Déposées par la société Ouvrir
+0702 5 charges à valider · Maison Ferrand Déposées par la société Ouvrir
+0427 Préparer la TVA de novembre (échéance vers le 21/12) Ouvrir
+0512 Préparer la TVA de novembre (échéance vers le 17/12) Ouvrir
+0641 Préparer la TVA de novembre (échéance vers le 19/12) Ouvrir
+0702 Préparer la TVA de novembre (échéance vers le 24/12) Ouvrir
+0655 Crédit de TVA de départ à vérifier Ouvrir
+0512 Proposer le partage de la banque (relevé de novembre manquant) Ouvrir

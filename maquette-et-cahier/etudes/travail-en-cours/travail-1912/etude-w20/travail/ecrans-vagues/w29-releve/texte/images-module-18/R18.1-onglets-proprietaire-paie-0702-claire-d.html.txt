@@ -1,0 +1,82 @@
+Paie et DSN · 0702 · Claire D. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Paie et DSN · 0702 · Claire D. · totaux et DSN : la paie du dossier 0702 Maison Ferrand lue par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : les totaux de novembre et l'état de la DSN seulement, sans pièce, sans ligne d'un salarié et sans geste (missions-du-cabinet.md l. 15).
+Ajout · « Totaux du mois et état des DSN seulement » : le propriétaire du cabinet sans rôle de gestionnaire de paie ni de signataire ne lit de la paie que les totaux du mois et l'état des DSN, jamais une pièce ni une ligne d'un salarié (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 47).
+Ajout · « Ce dossier n'a pas de signataire » : sans signataire valable, rien ne se dépose ni ne se note (equipe-du-cabinet.md l. 27 et l. 31).
+Ajout · Effectif, brut, net et charges patronales de novembre, DSN à déposer avant le 15/12/2027 : les chiffres que la maquette donne au dossier 0702 (missions-du-cabinet.md l. 15 ; donnees-fixes-des-images.md l. 140).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Espace relié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Ce dossier n'a pas de signataire : rien ne se dépose, ne se note ni ne se remet.
+Seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles.
+Votre rôle dans ce dossier : Propriétaire du cabinet lit
+Paie de novembre 2027
+Salariés
+6
+au journal de paie de novembre
+Brut de novembre
+12 900,00 €
+repris du journal de paie
+Net du mois
+9 776,00 €
+repris du journal de paie
+Charges patronales
+2 451,00 €
+au dépôt du journal
+DSN de novembre · Lyon · Les Halles
+Pièces de paie déposées
+2 À déposer avant le 15/12
+3 Déposée (notée)
+État À déposer avant le 15/12/2027
+Totaux du mois et état des DSN seulement
+Le propriétaire du cabinet, sans rôle de gestionnaire de paie ni de signataire, ne lit de la paie que les totaux du mois et l'état des DSN : jamais une pièce ni une ligne d'un salarié.

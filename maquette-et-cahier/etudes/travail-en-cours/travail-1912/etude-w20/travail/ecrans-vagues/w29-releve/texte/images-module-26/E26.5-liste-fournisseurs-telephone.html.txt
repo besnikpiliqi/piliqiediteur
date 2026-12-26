@@ -1,0 +1,165 @@
+« Fournisseurs » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « Fournisseurs » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Fournisseurs » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Fournisseur, SIRET, N° TVA, E-mail, Achats en 2027, Dernière facture, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau : Fournisseur, SIRET, N° TVA, E-mail, Achats en 2027, Dernière facture (ecrans.md l. 36).
+Écran touché · Les 8 premières lignes sur 19 sont dessinées ; les suivantes ont la même forme.
+Données fixes · 38 numéros de SIRET ou de TVA de la maquette vivante, dont la clé de contrôle n'est pas bonne, sont remplacés par des numéros qui commencent par 00 et la passent (demonstration.md l. 35) ; la liste est dans LISEZMOI.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Fournisseurs
+Nouveau fournisseur N
+Fournisseurs 19 4 211,76 € d'achats en 2027
+Hors de France 1 Leurs factures n'ont pas de TVA française
+Archivés 0 Plus proposés sur un nouvel achat
+Pays
+Tous
+France
+Hors de France
+[CHAMP ] /
+Colonnes
+Trier par
+Fournisseur ↑
+SIRET ↕
+N° TVA ↕
+E-mail ↕
+Achats en 2027 ↕
+Dernière facture ↕
+Accessoires Pro Distribution
+Montreuil FR
+SIRET
+00763003143594
+N° TVA
+FR45007630031
+E-mail
+[adresse masquée]
+Achats en 2027
+585,49 €
+Dernière facture
+01/11/2027
+Assurance Commerce Plus
+Vincennes FR
+SIRET
+00847043795396
+N° TVA
+FR39008470437
+E-mail
+[adresse masquée]
+Achats en 2027
+0,00 €
+Dernière facture
+Aucune
+Cabinet Exemple
+Lyon FR
+SIRET
+00808555768411
+N° TVA
+FR87008085557
+E-mail
+[adresse masquée]
+Achats en 2027
+0,00 €
+Dernière facture
+Aucune
+Caisse Pro Solutions
+Montreuil FR
+SIRET
+00297328721610
+N° TVA
+FR44002973287
+E-mail
+[adresse masquée]
+Achats en 2027
+0,00 €
+Dernière facture
+Aucune
+Clim Service
+Montreuil FR
+SIRET
+00957382581719
+N° TVA
+FR78009573825
+E-mail
+[adresse masquée]
+Achats en 2027
+0,00 €
+Dernière facture
+Aucune
+Distrimobile France
+Paris FR
+SIRET
+00386528459202
+N° TVA
+FR96003865284
+E-mail
+[adresse masquée]
+Achats en 2027
+370,36 €
+Dernière facture
+18/10/2027
+Énergie Locale
+Lyon FR
+SIRET
+00074549710015
+N° TVA
+FR71000745497
+E-mail
+[adresse masquée]
+Achats en 2027
+0,00 €
+Dernière facture
+Aucune
+Fleurs et Coffrets
+Montreuil FR
+SIRET
+00814404038709
+N° TVA
+FR63008144040
+E-mail
+[adresse masquée]
+Achats en 2027
+0,00 €
+Dernière facture
+Aucune
+Affichage de 1 à 19 sur 19 résultats
+Par page
+10
+25
+50
+100

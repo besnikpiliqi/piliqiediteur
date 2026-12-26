@@ -1,0 +1,264 @@
+{
+ "partie": "etablissement/lien-de-paiement",
+ "ecrans": [
+  {
+   "code": "N23.3",
+   "galerie": "Traceurs de Stripe · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+     "titre": "Traceurs de Stripe · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-du-prestataire.html",
+     "titre": "Page de paiement de Stripe (fictive)"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-a-payer.html",
+     "titre": "Lien de paiement : à payer"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-en-attente.html",
+     "titre": "Lien de paiement : paiement en attente"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-expiree.html",
+     "titre": "Lien de paiement : lien expiré"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-indisponible.html",
+     "titre": "Lien de paiement : paiement indisponible"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-introuvable.html",
+     "titre": "Lien de paiement : lien introuvable"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-payee.html",
+     "titre": "Lien de paiement : facture payée"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-reglee-autrement.html",
+     "titre": "Lien de paiement : facture réglée autrement"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-sept-jours.html",
+     "titre": "Lien de paiement : devis signé hors de l’établissement"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-traceurs-acceptes.html",
+     "titre": "Lien de paiement : traceurs acceptés"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-traceurs-refuses.html",
+     "titre": "Lien de paiement : traceurs refusés"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les traceurs de Stripe sur cette page",
+     "À quoi ils servent",
+     "Ce qu’ils lisent",
+     "Les traceurs, leur nom et leur durée",
+     "Qui en est responsable",
+     "Vos droits",
+     "Votre facture",
+     "Traceurs de Stripe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Les traceurs de Stripe sur cette pageCette page vous mène à la page de paiement de Stripe, qui reçoit votre paiement. Stripe propose d’y dép",
+     "À quoi ils serventÀ la lutte contre la fraude au paiement par carte, et à la sécurité du paiement. Stripe déclare n’en faire que cela.",
+     "Ce qu’ils lisentVotre appareil, votre navigateur, votre activité sur la page et votre adresse IP.",
+     "Les traceurs, leur nom et leur durée__stripe_midun an__stripe_sid30 minutesm, de m.stripe.comdeux ansStockage de session de m.stripe.network",
+     "Qui en est responsableL’éditeur de PILIQI, qui sert cette page, et Stripe, conjointement. Les traceurs ne se posent que si vous cliquez sur ",
+     "Vos droitsVous pouvez demander l’accès à vos données, leur rectification ou leur effacement, vous opposer à leur traitement ou en demander l",
+     "Retour à la page de paiement",
+     "STStripeVous payez Mobile Express · Montreuil · Croix-de-ChavauxFacture FAC-MTR-2027-000394177,06 €Carte bancaireApple PayGoogle PayNuméro d",
+     "Votre facture",
+     "Facturen° FAC-MTR-2027-000394 du 19/11/2027À régler avant le03/01/2028Total295,10 €Reste à payer177,06 €",
+     "Traceurs de StripeStripe, qui reçoit votre paiement, propose de déposer sur cet appareil des traceurs contre la fraude à la carte.AccepterRe",
+     "Payer 177,06 € sur la page de StripeVous payez Mobile Express · Montreuil · Croix-de-Chavaux sur la page sécurisée de Stripe. PILIQI, son lo",
+     "Facturen° FAC-MTR-2027-000394 du 19/11/2027À régler avant le03/01/2028Total295,10 €Reste à payer0,00 €",
+     "Facturen° FAC-MTR-2027-000415 du 03/12/2027À régler avant le02/01/2028Total69,00 €Reste à payer69,00 €",
+     "Traceurs de StripeVous avez accepté les traceurs de Stripe pour cette visite.",
+     "Traceurs de StripeVous avez refusé les traceurs de Stripe : rien de Stripe ne se charge sur cette page."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité de Stripe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html"
+    },
+    {
+     "libelle": "Réglages des témoins de Stripe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html"
+    },
+    {
+     "libelle": "Retour à la page de paiement",
+     "sorte": "mène à",
+     "cible": "N23.3 · Lien de paiement : à payer",
+     "partie_cible": "etablissement/lien-de-paiement",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html"
+    },
+    {
+     "libelle": "Payer 177,06 €",
+     "sorte": "mène à",
+     "cible": "N23.4 · Retour de Stripe : paiement réussi",
+     "partie_cible": "etablissement/lien-de-paiement",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-page-du-prestataire.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "N23.3 · Lien de paiement : traceurs acceptés",
+     "partie_cible": "etablissement/lien-de-paiement",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-page-publique-a-payer.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N23.3 · Lien de paiement : traceurs refusés",
+     "partie_cible": "etablissement/lien-de-paiement",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-page-publique-a-payer.html"
+    },
+    {
+     "libelle": "En savoir plus sur ces traceurs",
+     "sorte": "mène à",
+     "cible": "N23.3 · Traceurs de Stripe · PILIQI",
+     "partie_cible": "etablissement/lien-de-paiement",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-page-publique-a-payer.html"
+    },
+    {
+     "libelle": "Payer 177,06 € sur la page de Stripe",
+     "sorte": "mène à",
+     "cible": "N23.3 · Page de paiement de Stripe (fictive)",
+     "partie_cible": "etablissement/lien-de-paiement",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.3-page-publique-a-payer.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.4",
+   "galerie": "Retour de Stripe : paiement en attente",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-en-attente.html",
+     "titre": "Retour de Stripe : paiement en attente"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-refuse.html",
+     "titre": "Retour de Stripe : paiement non fait"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-reussi.html",
+     "titre": "Retour de Stripe : paiement réussi"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre facture"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre facture",
+     "Revenir à la facture"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.4-retour-en-attente.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.4-retour-en-attente.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.4-retour-en-attente.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.4-retour-en-attente.html"
+    },
+    {
+     "libelle": "Revenir à la facture",
+     "sorte": "mène à",
+     "cible": "N23.3 · Lien de paiement : à payer",
+     "partie_cible": "etablissement/lien-de-paiement",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.4-retour-refuse.html"
+    }
+   ]
+  }
+ ]
+}

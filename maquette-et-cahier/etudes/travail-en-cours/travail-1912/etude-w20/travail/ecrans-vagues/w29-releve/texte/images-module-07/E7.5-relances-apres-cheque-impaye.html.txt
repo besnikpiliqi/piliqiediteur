@@ -1,0 +1,58 @@
+Relances
+Annotation de maquette · ne se code pas
+Ajout · E7.5 · Le texte d'une relance de facture dont un chèque a été contre-passé pour le motif « Chèque impayé » : il lit le restant dû et le motif de la contre-passation.
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Relances
+[CASE cochee] Relancer automatiquement les factures impayées
+Un e-mail part au client, avec la facture, chaque jour de palier après l'échéance, tant qu'il reste à payer.
+[CASE] Relancer aussi les particuliers
+Sans pénalités ni indemnité forfaitaire : elles ne valent qu'entre professionnels.
+Paliers
+[CHAMP 7] jours
+[CHAMP 15] jours
+[CHAMP 30] jours
+Ajouter
+Jours après l'échéance.
+Texte de chaque relance
+Relance 1 · 7 jours après l'échéance Bonjour, la facture n° [numéro] du [date], d'un montant de [montant] TTC, échue le [échéance], reste à régler : restant dû [restant]. Merci de la régler ; si c'est déjà fait, ne tenez pas compte de ce message.
+Aperçu
+Les relances 2 et 3 se règlent de la même façon.
+Après un chèque rejeté Bonjour, votre chèque n° [numéro] a été rejeté le [date] : le montant reste dû. Restant dû : [restant]. Merci de régler par un autre moyen. Ce texte remplace celui du palier tant que le motif « Chèque impayé » est le dernier événement de la facture.
+Aperçu
+Enregistrer

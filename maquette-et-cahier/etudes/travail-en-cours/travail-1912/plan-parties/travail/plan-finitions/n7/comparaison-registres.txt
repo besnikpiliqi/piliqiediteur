@@ -1,0 +1,12 @@
+outil précédent, passe 3 : 87 noms ; outil nouveau, passe 1 : 87 noms ; registre réel : 87 noms
+mêmes noms, même ordre (précédent passe 3 / nouveau passe 1) : True
+mêmes colonnes 1 à 6 (sorte, signature, partie, lot, état) : True
+mêmes sources, prises comme ensemble : True
+noms dont seul l'ordre des sources change : 2
+  sans_casse_ni_accents
+    précédent : tables-de-la-base.md:191 ; cahier/2/0-reglages-et-fonctions-de-la-base.md ; societe/charges ; commun/tables-de-la-base
+    nouveau   : tables-de-la-base.md:191 ; cahier/2/0-reglages-et-fonctions-de-la-base.md ; commun/tables-de-la-base ; societe/charges
+  forme_compacte
+    précédent : charges-et-tva.md:42 ; societe/charges ; commun/tables-de-la-base
+    nouveau   : charges-et-tva.md:42 ; commun/tables-de-la-base ; societe/charges
+Le registre réel n'est pas la référence de cet essai : il a été fusionné avec les cinq parties (factures et tableau de bord compris) et ses sources ont été complétées à la main ; seules ses colonnes 1 à 6 sont comparées : mêmes pour les 87 noms.

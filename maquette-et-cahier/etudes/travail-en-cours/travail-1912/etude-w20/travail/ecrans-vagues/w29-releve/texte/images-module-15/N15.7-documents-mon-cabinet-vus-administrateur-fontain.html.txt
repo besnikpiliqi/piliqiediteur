@@ -1,0 +1,51 @@
+Documents de Mon cabinet · administrateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Documents de Mon cabinet : l'entrée « Documents » du groupe « Mon cabinet » ouverte par L. Fontaine, administrateur de tous les établissements de SAS Mobile Express, en lecture (comptes-et-equipe.md l. 66 ; ecrans.md l. 105).
+Ajout · l'administrateur de tous les établissements lit ce que voit le propriétaire, sans rien écrire : ni « Ajouter une charge » ni « Retirer » ne lui sont offerts (comptes-et-equipe.md l. 66).
+Ajout · aucun bulletin de paie, ni échange « Paie » : ce compte n'a pas l'autorisation « Paie » (comptes-et-equipe.md l. 66 ; echanges-cabinet-client.md l. 21).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mon cabinet · Cabinet Exemple
+Documents
+Ce que vous envoyez au cabinet, et ce qu'il vous renvoie : déclarations, bulletins, procès-verbaux, comptes annuels.
+Vos dépôts
+30/11 tickets-de-la-semaine.pdf Tickets du 24 au 30/11 Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+29/11 facture-casque-audio.pdf Boutique en ligne · 129,90 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+Documents du cabinet
+TVA d'octobre 2027 (CA3) · accusé de réception de la DGFiP Déclaration · 16/11/2027
+Ouvrir
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) Juridique · 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 Juridique · 24/06/2027
+Ouvrir
+Liasse fiscale 2026 (2065 et annexes) · accusé EDI Déclaration · 30/04/2027
+Ouvrir
+Comptes annuels 2026 et attestation de l'expert-comptable Comptes · 21/04/2027
+Ouvrir
+Lettre de mission 2027 (signée) Mission · 12/01/2027
+Ouvrir

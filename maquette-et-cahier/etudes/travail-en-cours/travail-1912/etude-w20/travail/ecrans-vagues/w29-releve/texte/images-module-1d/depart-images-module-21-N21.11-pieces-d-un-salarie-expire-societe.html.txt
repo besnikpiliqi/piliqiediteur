@@ -1,0 +1,100 @@
+Pièces d'un salarié : expiré (société)
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.11 · Rémunérations de Troc Multimédia, vu par J. Masson, propriétaire : fenêtre « Pièces d'un salarié », état « expiré ».
+Ajout · Le ZIP s'est effacé au septième jour : on le prépare de nouveau. (donnees-personnelles.md l. 60 ; donnees-personnelles.md l. 59).
+D7 · la recherche d'un salarié ne lit que son nom, jamais un numéro de sécurité sociale (donnees-personnelles.md l. 45).
+Données fixes · Lucie D. et Sofia K. sont des salariés inventés pour l'image ; le ZIP est valable jusqu'au 10/12/2027, sept jours après le 03/12/2027 ; le texte « Aucun salarié de ce nom dans les pièces déposées. » est écrit par Claude, à relire.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Rémunérations
+2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabinet.
+Salaires bruts de novembre
+4 300 €
+Cotisations patronales
+817 €
+Net versé aux salariés
+3 281 €
+Prélèvement à la source
+73 €
+Reversé avec la DSN
+Ce que coûte la paie
+Salaires bruts 4 300,00 €
++ Cotisations patronales 817,00 €
+= Coût total pour la société 5 117,00 €
+Déclarations sociales
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise le journal de paie.
+Pièces de paie de novembre
+Déposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet : le journal de paie, les bulletins PDF et le fichier de la DSN.
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+Hugo B. Vendeur · CDI
+2 200,00 €
+484,00 €
+40,00 €
+1 676,00 €
+Lucie D. Technicienne · CDI
+2 100,00 €
+462,00 €
+33,00 €
+1 605,00 €
+Total
+4 300,00 €
+946,00 €
+73,00 €
+3 281,00 €
+Les montants sont repris du journal de paie : PILIQI ne calcule aucun bulletin.
+DSN de novembre
+À déposer avant le 15/12/2027
+Cotisations patronales, salariales et prélèvement à la source 1 836,00 €
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Noter le dépôt de la DSN
+Pièces d'un salarié
+Pour répondre à la demande d'un salarié, ou pour la lui remettre, préparez le ZIP de ses bulletins : un nom, des mois, et les établissements employeurs que votre compte lit.
+Les fichiers de la DSN et les bulletins contiennent le numéro de sécurité sociale des salariés : PILIQI ne le lit jamais.
+Préparer les pièces d'un salarié
+Pièces d'un salarié
+Bulletins, journal de paie et DSN qui le nomment · déposés par le cabinet
+Salarié
+Lucie D. · choisi parmi les salariés des pièces déposées
+Un nom suffit : PILIQI ne cherche ni n'affiche aucun numéro de sécurité sociale.
+Mois
+De janvier 2027 à novembre 2027
+Établissements employeurs
+Tous vos établissements employeurs
+Seuls ceux que votre compte lit.
+Les fichiers de la DSN et les bulletins contiennent le numéro de sécurité sociale des salariés : PILIQI ne le lit jamais.
+Expiré · ce ZIP s'est effacé au septième jour. Préparez-le de nouveau si besoin.
+Fermer Préparer de nouveau

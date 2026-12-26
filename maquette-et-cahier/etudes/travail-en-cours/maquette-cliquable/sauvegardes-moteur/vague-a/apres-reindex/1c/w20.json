@@ -1,0 +1,220 @@
+{
+ "partie": "1c",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 28,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 32,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 36,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 40,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 44,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 48,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 52,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-04-N4.2-fiche-fournisseur-administrateur",
+   "index": 14,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+   "raison": "W20 : écran dessiné (E005, W20a)",
+   "w20": "W20a",
+   "page": "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 14,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.12-apercu-pdf-description-comptabilite-description",
+   "raison": "W20 : écran dessiné (E023, W20d)",
+   "w20": "W20d",
+   "page": "images-module-11-N11.1-lecture-seule",
+   "index": 23,
+   "libelle": "Télécharger la description (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.7-fichier-liste-operations-banque-societe-telechar",
+   "raison": "W20 : écran dessiné (E070, W20d)",
+   "w20": "W20d",
+   "page": "images-module-11-N11.7-banque-lecture-seule",
+   "index": 23,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.2-apercu-pdf-livre-journal-societe",
+   "raison": "W20 : écran dessiné (E040, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.2-lecture-seule",
+   "index": 22,
+   "libelle": "Télécharger le livre-journal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.8-apercu-pdf-tableau-immobilisations-amortissement",
+   "raison": "W20 : écran dessiné (E093, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.8-immobilisations-administrateur",
+   "index": 22,
+   "libelle": "Télécharger le tableau des immobilisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:N11.11-apercu-pdf-comptes-annuels-arretes",
+   "raison": "W20 : écran dessiné (E160, W20e)",
+   "w20": "W20e",
+   "page": "images-module-11-N11.11-lecture-seule",
+   "index": 22,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+   "index": 30,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 36,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2:P10-profil-expert-comptable (#22)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2-P10-profil-expert-comptable",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-mettre-service-double-authentification-e",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2:P10-profil-expert-comptable (#23)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2-P10-profil-expert-comptable",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2b:P10-profil-expert-comptable-v2 (#22)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-mettre-service-double-authentification-e",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2b:P10-profil-expert-comptable-v2 (#23)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2b:P10-profil-expert-comptable-v2 (#24)",
+   "w20": "W25-jumeau",
+   "page": "images-module-2b-P10-profil-expert-comptable-v2",
+   "index": 24,
+   "libelle": "Télécharger mes données",
+   "w16": "nouveau"
+  }
+ ]
+}

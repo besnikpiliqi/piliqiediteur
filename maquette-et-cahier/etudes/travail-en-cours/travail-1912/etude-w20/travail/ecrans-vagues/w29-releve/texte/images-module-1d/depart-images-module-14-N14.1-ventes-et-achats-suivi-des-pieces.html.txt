@@ -1,0 +1,76 @@
+Ventes et achats · suivi des pièces
+Annotation de maquette · ne se code pas
+Nouvel écran · Suivi des pièces de l'espace de l'expert-comptable déclaré (même suivi que R14.1-suivi-des-pieces).
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Q14.3, recommandation appliquée (a) · au rattachement, le suivi et les questions continuent tels quels ; un nouveau lien ou une nouvelle déclaration, hors rattachement, part de pièces toutes « À traiter », sauf celles des exercices clos à sa naissance, qui se lisent « Traitée », avec « Avant votre lien » (cabinets.md, ligne 36).
+Règle · une question reste « Question » même après la réponse, avec « réponse reçue » (cabinets.md, ligne 30).
+F14.7 · les encaissements sont dans le suivi.
+D1 · paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », avec leur papier.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · suivi des pièces de novembre 2027
+Journaux
+Mois par mois
+Suivi des pièces
+Suivi des pièces · novembre 2027
+Pièce
+Nature
+Nom sur la pièce
+Montant
+Papier
+Suivi
+RB-NTE-2027-0412
+Rachat
+Léa Dupuy
+210,00 €
+Papier lu
+Traitée
+RB-NTE-2027-0415
+Rachat
+Anaïs Bonnet
+98,00 €
+Papier manquant
+À traiter
+F-2027-0988
+Facture d'achat
+Distrib. Électro Ouest
+2 208,00 €
+Pièce seule
+Question · réponse reçue
+RB-NTE-2027-0412
+Paiement du rachat
+Léa Dupuy
+210,00 €
+Papier lu
+À traiter
+DV-NTE-2027-0031
+Règlement du déposant
+Étienne Gaillard
+360,00 €
+Papier lu
+À traiter
+T-NTE-2027-2041
+Encaissement
+Ventes au comptoir
+189,00 €
+Pièce seule
+Traitée
+Poser une question
+Remettre à traiter
+Marquer traitées

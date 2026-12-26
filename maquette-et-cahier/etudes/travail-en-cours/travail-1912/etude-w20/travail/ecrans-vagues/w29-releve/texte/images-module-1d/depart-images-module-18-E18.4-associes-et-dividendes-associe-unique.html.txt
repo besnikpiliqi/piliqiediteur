@@ -1,0 +1,63 @@
+Associés et dividendes · associé unique et dirigeant
+Annotation de maquette · ne se code pas
+Ajout · 085 « Associés et dividendes » de Troc Multimédia, vu par J. Masson, associé unique et gérant : le dépôt des comptes vaut approbation et l'avertissement du travailleur indépendant s'ajoute.
+Ajout · « Associé unique » et « seul dirigeant » cochés : « Dépôt des comptes signés avant le 30/06/2028 : il vaut approbation » (F18.16 ; D3 ; missions-du-cabinet.md l. 32).
+Ajout · « Pour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital… » : un avertissement, sans calcul (D4 ; missions-du-cabinet.md l. 41).
+Ajout · « Mise en paiement avant le JJ/MM/AAAA (neuf mois après la clôture). » (D4 ; missions-du-cabinet.md l. 37).
+Données fixes · mise en paiement avant le 30/09/2028 : neuf mois après la clôture du 31/12/2027.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SARL au capital de 8 000 €
+Associés J. Masson (100 %)
+Dirigeant J. Masson, gérant
+Comptes courants d'associés 9 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 22 900 € affecté en réserves
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Réglages juridiques
+Associé unique Oui
+L'associé unique est le seul dirigeant Oui
+Délai d'approbation des statuts (autre SAS) non saisi · « six mois, à vérifier dans vos statuts »
+Consultation écrite ou acte signé prévu par les statuts Non
+Seuls le propriétaire et, sous le partage « juridique », le cabinet écrivent ces réglages.
+Modifier les réglages
+Distribution
+Pour J. Masson
+Pour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+Dépôt des comptes signés avant le 30/06/2028 : il vaut approbation.
+Mise en paiement avant le 30/09/2028 (neuf mois après la clôture).
+PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux : la société les déclare sur la 2777 et les paie au plus tard le 15 du mois qui suit le paiement.
+Noter une distribution

@@ -1,0 +1,10 @@
+{
+ "F21.1-077-livre-de-police-completer-la-piece-d-identite": [
+  "[light 1280] contraste : 3.77 « D’où viennent ces informations ? » SUMMARY ; 3.77 « Nouveau rachat » b p ; 4.39 « 24 » n ; 4.39 « 0 » n",
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[light 390] contraste : 3.77 « D’où viennent ces informations ? » SUMMARY ; 3.77 « Nouveau rachat » b p ; 4.39 « 24 » n ; 4.39 « 0 » n",
+  "[dark 1280] contraste : 1.05 « Lyon 3e · Guillotière » B ; 2.41 « 24 lignes » SMALL",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] contraste : 1.05 « Lyon 3e · Guillotière » B ; 2.41 « 24 lignes » SMALL"
+ ]
+}

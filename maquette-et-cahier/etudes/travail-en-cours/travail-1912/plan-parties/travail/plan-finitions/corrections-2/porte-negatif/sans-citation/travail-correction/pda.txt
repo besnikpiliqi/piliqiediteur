@@ -1,0 +1,62 @@
+OK autre | Mes véhicules (dans « Votre profil ») -> societe/charges
+OK autre | Postes reconnus (lien du profil) -> etablissement/postes-reconnus
+OK autre | Saisir le code du courrier (K1 à K6) -> societe/verification
+?? autre | Lien d’invitation d’un cabinet (/invitation-cabinet/{jeton}) -> societe/cabinet-comptable
+       target buttons: ['Cabinet comptable', 'Liaison et partage (sous-menu « Mon cabinet »)', 'Invitation de votre cabinet (`/invitation-cabinet/{jeton}`)', 'Refuser l’invitation (carte de l’« À faire »)']
+?? autre | Mes établissements (menu du compte) -> etablissement/tableau-de-bord
+       target buttons: ['Tableau de bord']
+OK autre | Administration de la société (menu du compte) -> societe/tableau-de-bord
+OK autre | Espace du cabinet (menu du compte) -> cabinet/accueil
+OK autre | Aide et contact (menu du compte connecté) -> site-public/aide-et-contact
+OK autre | Assistance de PILIQI (demande d’ouverture par le propriétaire) -> societe/assistance
+OK autre | Cadre rouge d’une ouverture : Identité -> societe/identite
+OK autre | Cadre rouge d’une ouverture : Paramètres fiscaux -> societe/parametres-fiscaux
+OK autre | Cadre rouge d’une ouverture : Charges -> societe/charges
+OK autre | Cadre rouge d’une ouverture : TVA -> societe/tva
+?? autre | Cadre rouge d’une ouverture : Comptabilité -> societe/comptabilite
+       target buttons: ['Comptabilité (sous-menu « Mon cabinet »)', 'Comptabilité (menu de l’expert-comptable déclaré)']
+OK cabin | Charges (onglet du dossier, espace du cabinet ; et onglet « Charges » du miroir, espace de la société) -> societe/charges
+OK cabin | TVA (onglet du dossier, espace du cabinet ; et onglet « TVA » du miroir, espace de la société) -> societe/tva
+OK cabin | Comptabilité (onglet du dossier en « Tenue dans PILIQI », espace du cabinet), et ses sous-onglets -> societe/ecritures
+OK cabin | Télécharger les documents (menu de l’espace du cabinet) -> etablissement/telecharger-les-documents
+OK cabin | Données personnelles (menu de l’espace du cabinet) -> societe/donnees-personnelles
+OK cabin | Abonnement (menu de l’espace du cabinet) -> societe/abonnement
+OK cabin | Assistance de PILIQI (menu de l’espace du cabinet) -> societe/assistance
+OK cabin | Veille et mises à jour (menu de l’espace du cabinet, et le lien « Règles fiscales 2027.4 » au pied du menu) -> commun/veille-et-mises-a-jour
+OK cabin | Ouvrir l’administration de la société (bloc « Votre société » de l’accueil) -> societe/tableau-de-bord
+OK cabin | Fichier des écritures (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI », espace du cabinet) -> societe/fichier-des-ecritures
+OK cabin | Changer le moyen de paiement (« À faire » de l'accueil du cabinet) -> societe/abonnement
+?? cabin | Opposition (« À faire » de l'accueil du cabinet) -> societe/journal-d-audit
+       target buttons: ['Journal d’audit', 'Opposition à une récupération ou à un transfert (e-mail, « À faire », ']
+OK cabin | État du stock à une date, comptages et casses (depuis « Ventes et achats » du dossier) -> societe/stock-et-occasions
+OK etabl | Charges de l’établissement -> societe/charges
+OK etabl | Mes notes de frais -> societe/charges
+OK etabl | Fournisseurs -> societe/fournisseurs
+OK etabl | Coordonnées -> societe/etablissements
+OK etabl | Données personnelles -> societe/donnees-personnelles
+OK etabl | Stock et occasions · Registres et occasions (espace de la société) : récépissé de la déclaration préalable, li -> societe/stock-et-occasions
+OK etabl | Identité · Attestations d’assurance (espace de la société) -> societe/identite
+?? socie | Le dossier vu par le cabinet (sous-menu « Mon cabinet ») -> cabinet/synthese
+       target buttons: ['Synthèse', 'Dossiers du menu (numéro et nom de chaque dossier)', 'Synthèse (onglet du miroir, espace de la société)']
+?? socie | Poser une question sur cet écran (miroir « Le dossier vu par le cabinet ») -> cabinet/echanges
+       target buttons: ['Messagerie', 'Échanges', 'Messages (sous-menu « Mon cabinet », espace de la société)', 'Documents (sous-menu « Mon cabinet », espace de la société)', '« À faire » de « Mon cabinet » et « Mon expert-comptable » (espace de ', 'Échanges (menu de l’expert-comptable déclaré)', 'Justificatifs (menu de l’expert-comptable déclaré)', 'Échanges (onglet du miroir, espace de la société)']
+OK socie | Contrôles (menu de la société) et Contrôles (menu de l’expert-comptable déclaré) -> cabinet/controles
+OK socie | Messages (sous-menu « Mon cabinet ») -> cabinet/echanges
+OK socie | Documents (sous-menu « Mon cabinet ») -> cabinet/echanges
+OK socie | « À faire » de « Mon cabinet » (page 089, cartes « Répondre » du tableau de bord) et « Mon expert-comptable » -> cabinet/echanges
+OK socie | Échanges (menu de l’expert-comptable déclaré) -> cabinet/echanges
+OK socie | Justificatifs (menu de l’expert-comptable déclaré) -> cabinet/echanges
+OK socie | Paie (sous-menu « Mon cabinet ») -> cabinet/paie-et-dsn
+OK socie | Juridique (sous-menu « Mon cabinet ») -> cabinet/juridique
+OK socie | Mission et honoraires (sous-menu « Mon cabinet ») -> cabinet/mission
+OK socie | Déclarations (sous-menu « Mon cabinet ») -> cabinet/echeancier
+OK socie | Ventes et achats (menu de l’expert-comptable déclaré) -> cabinet/ventes-et-achats
+OK socie | Pièces (menu de l’expert-comptable déclaré) -> cabinet/pieces
+OK socie | Ma déclaration de revenus -> cabinet/foyer-fiscal
+OK socie | Les caisses (espace de la société) -> etablissement/les-caisses
+OK socie | Télécharger les documents (espace de la société et menu de l’expert-comptable déclaré) -> etablissement/telecharger-les-documents
+OK socie | Paiement en ligne (panneau de l’établissement, page non ouverte) -> etablissement/paiement-en-ligne
+OK socie | Aide et contact (menu du compte) -> site-public/aide-et-contact
+OK socie | Règles fiscales [version] · Veille et mises à jour (pied du menu) -> commun/veille-et-mises-a-jour
+?? socie | Dossier du menu (espace du cabinet) : dossier sans signataire, geste refusé par le rôle, gestionnaire de paie -> cabinet/synthese
+       target buttons: ['Synthèse', 'Dossiers du menu (numéro et nom de chaque dossier)', 'Synthèse (onglet du miroir, espace de la société)']

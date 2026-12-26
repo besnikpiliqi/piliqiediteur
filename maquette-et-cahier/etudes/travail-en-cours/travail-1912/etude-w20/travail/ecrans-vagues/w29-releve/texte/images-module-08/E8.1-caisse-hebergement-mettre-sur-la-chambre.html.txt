@@ -1,0 +1,82 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E8.1 · La fenêtre « Mettre sur la chambre » d'une vente du bar ou du restaurant : le séjour en cours à choisir et le total ajouté à sa note ; rien ne s'encaisse, rien ne s'émet.
+Q8.3 , recommandation appliquée (a) : un séjour en cours, sans valeur fiscale, ouvert à l'arrivée ; « Mettre sur la chambre » y ajoute une consommation, une ligne ajoutée ne s'efface jamais, elle s'annule par une ligne tracée inscrite au journal des événements ; « Imprimer la note provisoire » ; « Facturer le séjour » émet un seul ticket ou une seule facture ; le ticket Z compte à part les séjours en cours et leur total provisoire (règle : hebergement-chantiers-location.md , « Séjour en cours » ; caisse-et-clotures.md , « Contenu d'une clôture »).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Dîner · Sur place] DINER-1
+Quantité * [CHAMP 1]
+PU HT [CHAMP 52.73]
+PU TTC * [CHAMP 58.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 52,73 € · TVA 5,27 € · Total TTC 58,00 €
+Règlement
+Total à payer 58,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 58,00] €
+Ajouter un mode de paiement
+Encaisser
+Mettre sur la chambre
+Séjours en cours
+Séjour en cours
+Mme Sophie Le Goff · Chambre 12 · départ prévu le 04/12/2027
+M. Pierre Rouault · Chambre 7 · départ prévu le 05/12/2027
+M. et Mme Cadoret · Chambre 3 · départ prévu le 02/12/2027
+Lignes de la vente Dîner · Sur place, 58,00 €
+Total ajouté à la note 58,00 €
+Les lignes s'ajoutent à la note du séjour avec leur origine ; rien ne s'encaisse ni ne s'émet : un séjour en cours est sans valeur fiscale. Tout se règle au départ.
+Annuler Mettre sur la chambre

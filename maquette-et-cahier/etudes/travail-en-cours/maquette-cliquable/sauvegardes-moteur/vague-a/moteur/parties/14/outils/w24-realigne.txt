@@ -1,0 +1,7 @@
+règle retirée (clé disparue de l’inventaire) : contenu|ajouter une charge| (hors)
+règle retirée (clé disparue de l’inventaire) : contenu|modifier| (hors)
+règle retirée (clé disparue de l’inventaire) : contenu|pièce| (affichage)
+règle retirée (clé disparue de l’inventaire) : contenu|supprimer| (page)
+règle retirée (clé disparue de l’inventaire) : contenu|supprimer| (page)
+règle retirée (clé disparue de l’inventaire) : contenu|supprimer| (page)
+règle retirée (clé disparue de l’inventaire) : contenu|supprimer| (page)

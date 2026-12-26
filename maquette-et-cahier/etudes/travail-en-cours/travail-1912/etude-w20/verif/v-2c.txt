@@ -1,0 +1,8 @@
+partie 2c · pages construites : 45 (index compris : 46)
+  éléments cliquables contrôlés : 1492 ; décisions : 1353 mécaniques, 62 par règle, 77 par élément, 0 à décider
+  marques : affichage 192, hors 218, lien 73, lien-exemple 15, lien-partie 992, sans-effet 2
+  entrées de menu reliées à une autre partie : 992
+  atteignables depuis index.html : 46 / 46
+  atteignables depuis « Commencer » par les seuls liens des pages : 6 / 45
+
+RÉSULTAT : OK

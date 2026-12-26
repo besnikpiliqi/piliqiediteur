@@ -1,0 +1,1558 @@
+[
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/decisions.json",
+  "raison": "compte de la page changé",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "raison": "W20 : écran dessiné (E232, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 10,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/decisions.json",
+  "raison": "compte de la page changé",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "raison": "W20 : écran dessiné (E233, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 11,
+   "libelle": "Paiements",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/decisions.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+   "raison": "W20 : écran dessiné (E234, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 12,
+   "libelle": "Les caisses",
+   "w16": "nouveau"
+  },
+  "contexte": "Les caisses"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/decisions.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "raison": "W20 : écran dessiné (E235, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 13,
+   "libelle": "Clôtures de caisse",
+   "w16": "nouveau"
+  },
+  "contexte": "Clôtures de caisse"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/decisions.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "raison": "W20 : écran dessiné (E236, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 15,
+   "libelle": "Caisse sécurisée",
+   "w16": "nouveau"
+  },
+  "contexte": "Caisse sécurisée"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/decisions.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "raison": "W20 : écran dessiné (E237, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 28,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  "contexte": "Prix de vente"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/decisions.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "raison": "W20 : écran dessiné (E238, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 29,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  "contexte": "Relances"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/09/decisions.json",
+  "raison": "élément disparu",
+  "partie": "09",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "1:B-equipe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+   "index": 38,
+   "libelle": "Équipe",
+   "w16": "nouveau"
+  },
+  "contexte": "Votre vente Je vends moi-même ici i Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne vendez pas ici Équi"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/09/decisions.json",
+  "raison": "élément disparu",
+  "partie": "09",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "1:B-equipe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+   "index": 38,
+   "libelle": "Équipe",
+   "w16": "nouveau"
+  },
+  "contexte": "Votre vente Je vends moi-même ici i Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne vendez pas ici Équi"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "A-creation-etape-3",
+   "index": 27,
+   "libelle": "Modifier",
+   "decision": "page",
+   "cible": "A-creation-etape-1",
+   "raison": "Modifier l'établissement choisi : retour à l'étape 1, Répertoire Sirene"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "A-creation-etape-3",
+   "index": 30,
+   "libelle": "Retour",
+   "decision": "page",
+   "cible": "A-creation",
+   "raison": "Retour : l'étape précédente de la création"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "A-creation-etape-3",
+   "index": 31,
+   "libelle": "Continuer",
+   "decision": "page",
+   "cible": "A-creation-etape-4",
+   "raison": "« Continuer » : l'étape suivante du parcours de création"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "élément disparu",
+  "partie": "1",
+  "entree": {
+   "page": "A-creation-etape-4",
+   "index": 29,
+   "libelle": "Modifier",
+   "decision": "page",
+   "cible": "A-creation-etape-3",
+   "raison": "Modifier « Votre vente » : étape 3"
+  },
+  "contexte": "Votre vente Modifier Je vends moi-même ici : cochée"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "élément disparu",
+  "partie": "1",
+  "entree": {
+   "page": "A-modification",
+   "index": 37,
+   "libelle": "Équipe",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement de Lyon · Les Halles"
+  },
+  "contexte": "Votre vente Je vends moi-même ici i Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne vendez pas ici Équi"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "élément disparu",
+  "partie": "1",
+  "entree": {
+   "page": "C3-refus-activite-utilisee",
+   "index": 37,
+   "libelle": "Équipe",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement de Lyon · Les Halles"
+  },
+  "contexte": "Votre vente Je vends moi-même ici i Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne vendez pas ici Équi"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "élément disparu",
+  "partie": "1",
+  "entree": {
+   "page": "A-modification-decocher-revente",
+   "index": 37,
+   "libelle": "Équipe",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement de Lyon · Les Halles"
+  },
+  "contexte": "Votre vente Je vends moi-même ici i Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne vendez pas ici Équi"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "élément disparu",
+  "partie": "1",
+  "entree": {
+   "page": "A-modification-decocher-occasion",
+   "index": 38,
+   "libelle": "Équipe",
+   "decision": "page",
+   "cible": "B-equipe",
+   "raison": "« Équipe » : l'équipe de l'établissement, dessinée (sans fenêtre) pour Lyon · Les Halles, même écran avec d'autres données",
+   "au_plus_proche": true
+  },
+  "contexte": "Votre vente Je vends moi-même ici i Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne vendez pas ici Équi"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "B-cocher-je-vends",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "B-cocher-je-vends",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "B-cocher-je-vends",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "B-cocher-je-vends",
+   "index": 57,
+   "libelle": "Cocher",
+   "decision": "page",
+   "cible": "C2-refus-mot-de-passe",
+   "raison": "« Cocher » avec un mot de passe : le seul résultat dessiné est le refus « mauvais mot de passe » ; la case cochée n'est pas dessinée"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 39,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 44,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 50,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C2-refus-mot-de-passe",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche",
+   "au_plus_proche": true
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C2-refus-mot-de-passe",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de D. Roux : sa fenêtre, vendeur 17 sur 51"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C2-refus-mot-de-passe",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "decision": "page",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'A. Vidal : sa fenêtre, observateur 8 sur 51"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C2-refus-mot-de-passe",
+   "index": 57,
+   "libelle": "Cocher",
+   "decision": "page",
+   "cible": "C2-refus-mot-de-passe",
+   "raison": "« Cocher » de nouveau : le même refus « mauvais mot de passe »"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "élément disparu",
+  "partie": "1",
+  "entree": {
+   "page": "B-equipe",
+   "index": 32,
+   "libelle": "",
+   "decision": "page",
+   "cible": "B-cocher-je-vends",
+   "raison": "l'interrupteur « Je vends moi-même ici » (décoché) ouvre la fenêtre « Cocher » avec le mot de passe, dessinée"
+  },
+  "contexte": "Je vends moi-même ici i Cochée, elle vous donne ici les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "B-cocher-je-vends",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "B-cocher-je-vends",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "B-cocher-je-vends",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 41,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 47,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C1-refus-caisse-ouverte",
+   "index": 53,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C2-refus-mot-de-passe",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C2-refus-mot-de-passe",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "page": "C2-refus-mot-de-passe",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "decision": "hors",
+   "raison": "« Redonner l'accès » : la page qui montre la confirmation est dessinée en partie 1b",
+   "cible_hors": "1b:N1.3-equipe-redonner-l-acces",
+   "lot": "W16",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 43,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 49,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 55,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 42,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 48,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 54,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 46,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 52,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 31,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-creation-etape-3",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "L3-lien-confirmation",
+   "raison": "étape 6 : la confirmation",
+   "page": "L2-lien-vente",
+   "index": 3,
+   "libelle": "Continuer"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "L2-lien-vente-mot-de-passe",
+   "raison": "le mot de passe est refusé : le refus reste affiché",
+   "page": "L2-lien-vente-mot-de-passe",
+   "index": 3,
+   "libelle": "Continuer"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "L1-lien-etablissements",
+   "raison": "étape précédente : les établissements",
+   "page": "L2-lien-vente",
+   "index": 2,
+   "libelle": "Retour"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "L1-lien-etablissements",
+   "raison": "étape précédente : les établissements",
+   "page": "L2-lien-vente-mot-de-passe",
+   "index": 2,
+   "libelle": "Retour"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "raison": "élément disparu",
+  "partie": "2",
+  "entree": {
+   "decision": "page",
+   "cible": "L2-lien-vente",
+   "raison": "modifier la vente : l’étape 5",
+   "page": "L3-lien-confirmation",
+   "index": 3,
+   "libelle": "Modifier"
+  },
+  "contexte": "Votre vente Brasserie du Quai « Je vends moi-même ici » cochée ; décochée à la Cave du Quai Modifier"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "raison": "élément disparu",
+  "partie": "2",
+  "entree": {
+   "decision": "page",
+   "cible": "L2-lien-vente",
+   "raison": "modifier la vente : l’étape 5",
+   "page": "L3-lien-case-non-cochee",
+   "index": 3,
+   "libelle": "Modifier"
+  },
+  "contexte": "Votre vente Brasserie du Quai « Je vends moi-même ici » cochée ; décochée à la Cave du Quai Modifier"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2/decisions.json",
+  "raison": "élément disparu",
+  "partie": "2",
+  "entree": {
+   "decision": "page",
+   "cible": "L2-lien-vente",
+   "raison": "modifier la vente : l’étape 5",
+   "page": "L3-lien-trop-de-courriers",
+   "index": 3,
+   "libelle": "Modifier"
+  },
+  "contexte": "Votre vente Brasserie du Quai « Je vends moi-même ici » cochée ; décochée à la Cave du Quai Modifier"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/2b/decisions.json",
+  "raison": "élément disparu",
+  "partie": "2b",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "2:L2-lien-vente",
+   "raison": "modifier la vente : étape 5, dessinée en partie 2",
+   "page": "L3-lien-adresse-introuvable",
+   "index": 3,
+   "libelle": "Modifier"
+  },
+  "contexte": "Votre vente Brasserie du Quai « Je vends moi-même ici » cochée ; décochée à la Cave du Quai Modifier"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/w20.json",
+  "raison": "compte de la page changé",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "raison": "W20 : écran dessiné (E232, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 10,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/w20.json",
+  "raison": "compte de la page changé",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "raison": "W20 : écran dessiné (E233, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 11,
+   "libelle": "Paiements",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/w20.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+   "raison": "W20 : écran dessiné (E234, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 12,
+   "libelle": "Les caisses",
+   "w16": "nouveau"
+  },
+  "contexte": "Les caisses"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/w20.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "raison": "W20 : écran dessiné (E235, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 13,
+   "libelle": "Clôtures de caisse",
+   "w16": "nouveau"
+  },
+  "contexte": "Clôtures de caisse"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/w20.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "raison": "W20 : écran dessiné (E236, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 15,
+   "libelle": "Caisse sécurisée",
+   "w16": "nouveau"
+  },
+  "contexte": "Caisse sécurisée"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/w20.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "raison": "W20 : écran dessiné (E237, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 28,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  },
+  "contexte": "Prix de vente"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/06/w20.json",
+  "raison": "élément disparu",
+  "partie": "06",
+  "entree": {
+   "decision": "page",
+   "cible": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "raison": "W20 : écran dessiné (E238, W20k)",
+   "w20": "W20k",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 29,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  "contexte": "Relances"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/09/w20.json",
+  "raison": "élément disparu",
+  "partie": "09",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "1:B-equipe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+   "index": 38,
+   "libelle": "Équipe",
+   "w16": "nouveau"
+  },
+  "contexte": "Votre vente Je vends moi-même ici i Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne vendez pas ici Équi"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/09/w20.json",
+  "raison": "élément disparu",
+  "partie": "09",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": "1:B-equipe",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+   "index": 38,
+   "libelle": "Équipe",
+   "w16": "nouveau"
+  },
+  "contexte": "Votre vente Je vends moi-même ici i Elle se coche et se décoche dans « Équipe de l’établissement », en redonnant votre mot de passe. Vous ne vendez pas ici Équi"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 43,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 49,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 55,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 42,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 48,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 54,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 41,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 47,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 53,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 46,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 52,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "B-cocher-je-vends",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "C1-refus-caisse-ouverte",
+   "index": 31,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "C2-refus-mot-de-passe",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/1/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "A-creation-etape-3",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  }
+ }
+]

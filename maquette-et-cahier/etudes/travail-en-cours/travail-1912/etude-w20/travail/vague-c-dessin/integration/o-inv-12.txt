@@ -1,0 +1,4 @@
+partie 12 : 87 pages (0 retirées écartées), 5076 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2711 (53 %) ; à décider : 2365 (47 %) en 180 gestes distincts
+  par règle : {"5": 544, "3": 1839, "7": 135, "6": 167, "4": 22, "2": 4}
+  11.8 s

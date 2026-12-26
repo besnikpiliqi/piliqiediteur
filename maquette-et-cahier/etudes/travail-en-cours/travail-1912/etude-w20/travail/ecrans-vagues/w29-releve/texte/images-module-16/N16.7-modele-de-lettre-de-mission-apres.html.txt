@@ -1,0 +1,152 @@
+Méthodes · modèle de lettre enregistré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Méthodes · modèle de lettre enregistré : « Version du 03/12/2027 enregistrée. Les lettres déjà préparées ou signées ne changent pas. » (methodes-du-cabinet.md l. 57 à 59 ; equipe-du-cabinet.md l. 52).
+Ajout · le nom du modèle (100 caractères au plus) et les textes communs : droits et obligations, renvoi au code de déontologie et aux normes de l'Ordre, étendue du mandat, durée et renouvellement, conditions des honoraires, conditions générales (methodes-du-cabinet.md l. 57).
+Ajout · un bloc par type de mission, avec sa case : ce qu'elle comprend, les pièces et délais, la répartition des tâches ligne par ligne (« Cabinet » ou « Client ») ; la présentation des comptes y ajoute les huit rubriques de NP 2300, A4, la paie les clauses de l'article 28 du RGPD (methodes-du-cabinet.md l. 57 et l. 58).
+Ajout · l'encadré, en lecture, de ce que PILIQI remplit : identité et inscription du cabinet, mention du tableau, client, signataire, partenaire EDI, case de l'article 163 ; chaque autre rubrique reste vide (methodes-du-cabinet.md l. 59).
+Données fixes · les textes du cabinet, leurs formules et les délais sont inventés : PILIQI n'écrit aucune clause (methodes-du-cabinet.md l. 59).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Méthodes du cabinet › Lettres de mission › Présentation et paie
+Version du 03/12/2027 enregistrée. Les lettres déjà préparées ou signées ne changent pas.
+Modèle
+Nom
+[CHAMP Présentation et paie]
+100 caractères au plus.
+Textes communs
+Droits et obligations de chacun
+113 caractères
+Le client remet ses pièces avant le 10 du mois suivant ; le cabinet répond à ses demandes sous cinq jours ouvrés.
+Renvoi au code de déontologie et aux normes de l'Ordre
+110 caractères
+Le cabinet exerce sa mission dans le respect du code de déontologie et des normes professionnelles de l'Ordre.
+Étendue du mandat
+124 caractères
+Le mandat comprend les missions cochées ci-dessous et rien d'autre ; toute mission supplémentaire fait l'objet d'un avenant.
+Durée et renouvellement
+113 caractères
+La lettre vaut pour un an et se renouvelle par tacite reconduction, sauf dénonciation avec préavis de trois mois.
+Conditions des honoraires
+101 caractères
+Les honoraires sont fixés dans la lettre, au forfait mensuel ; un budget de temps en donne la mesure.
+Conditions générales
+95 caractères
+Les conditions générales du cabinet, dans leur version du 01/12/2027, font partie de la lettre.
+Types de mission
+Cocher un type de mission montre ou cache son bloc.
+[CASE] Tenue de la comptabilité
+[CASE cochee] Présentation des comptes annuels
+Ce qu'elle comprend
+99 caractères
+Établissement des comptes annuels à partir de la comptabilité, bilan, compte de résultat et annexe.
+Pièces à fournir et délais
+88 caractères
+Relevés bancaires, factures et inventaire de fin d'exercice, au plus tard le 31 janvier.
+Répartition des tâches
+Tâche Cabinet ou client Gestes
+Établir les comptes annuels
+Qui
+Cabinet
+Client
+Retirer
+Tenir et classer les pièces justificatives
+Qui
+Cabinet
+Client
+Retirer
+Ajouter une tâche
+Rubriques de la mission de présentation
+Nature et objectif de la mission : ni audit ni examen limité
+126 caractères
+Mission de présentation des comptes annuels : ni un audit ni un examen limité ; aucune assurance n'est donnée sur les comptes.
+Responsabilités de chacun
+93 caractères
+Le cabinet répond de ses diligences ; le client répond de ses comptes et de ses informations.
+Renvoi au code de déontologie et à la norme
+107 caractères
+La mission suit le code de déontologie et la norme professionnelle applicable à la mission de présentation.
+La mission ne vise pas à déceler les erreurs, actes illégaux ou autres irrégularités
+101 caractères
+La mission n'a pas pour objet de déceler les erreurs, les actes illégaux ou les autres irrégularités.
+Limites des diligences
+170 caractères
+Les diligences ne comprennent ni le contrôle de la réalité et de l'exhaustivité des opérations, ni celui des inventaires physiques, ni l'appréciation du contrôle interne.
+Responsabilité de l'entité sur les informations fournies
+103 caractères
+L'entité répond de la fiabilité, de l'exhaustivité et de l'exactitude des informations qu'elle fournit.
+Référentiel comptable
+23 caractères
+Plan comptable général.
+Conclusion par une attestation
+99 caractères
+La mission se conclut par une attestation sur la cohérence et la vraisemblance des comptes annuels.
+[CASE] Déclarations fiscales
+[CASE cochee] Paie et DSN
+Ce qu'elle comprend
+72 caractères
+Bulletins de paie, déclarations sociales (DSN) et registre du personnel.
+Pièces à fournir et délais
+38 caractères
+Variables de paie avant le 20 du mois.
+Répartition des tâches
+Tâche Cabinet ou client Gestes
+Établir les bulletins et la DSN
+Qui
+Cabinet
+Client
+Retirer
+Envoyer les variables de paie
+Qui
+Cabinet
+Client
+Retirer
+Ajouter une tâche
+Clauses de l'article 28 du RGPD
+175 caractères
+Le cabinet traite les données de paie sur instruction du client, garantit leur confidentialité et leur sécurité, et ne recourt à un sous-traitant ultérieur qu'avec son accord.
+[CASE] Juridique
+[CASE] Conseil
+Ce que PILIQI remplit dans la lettre
+l'identité du cabinet, son inscription et la mention du tableau de l'Ordre
+le client et le signataire
+le partenaire EDI
+la case de l'article 163
+Il donne chaque autre rubrique vide, avec son titre, et ne livre aucun texte.
+Enregistrer le modèle

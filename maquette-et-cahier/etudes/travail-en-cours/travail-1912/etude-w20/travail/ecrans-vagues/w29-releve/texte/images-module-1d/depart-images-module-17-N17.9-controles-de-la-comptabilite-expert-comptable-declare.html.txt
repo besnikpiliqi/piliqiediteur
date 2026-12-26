@@ -1,0 +1,57 @@
+Contrôles de la comptabilité · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · Même page « Contrôles » vue par Jean P., expert-comptable déclaré (Cabinet Voisin) de Troc Multimédia, avec le menu de N14.3 ; mêmes données, mêmes gestes que pour le propriétaire.
+Ajout · l'entrée « Contrôles » au menu de l'expert-comptable déclaré, qui tient la comptabilité quand sa déclaration lui ouvre ce que demande la « Tenue par mon cabinet » (comptabilite.md l. 19).
+Q17.3, recommandation appliquée (a) · l'expert-comptable déclaré lit et corrige les mêmes contrôles que le cabinet lié.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Contrôles
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Contrôles
+Les contrôles de la comptabilité de la société, calculés sur ses soldes, sans cycles ni visas.
+Exercice 2027 (en cours)
+Relancer les contrôles
+Calculés Contrôles calculés le 03/12/2027 à 08:40, sur les soldes au 03/12/2027.
+Satisfaisants
+5
+À surveiller
+2
+Anomalies
+1
+Achats et fournisseurs
+Pièces reçues non comptabilisées
+3 charges à valider
+Corriger
+Factures en double
+Aucune
+Trésorerie
+Rapprochement bancaire au 30/11 Ne bloque pas : confirmation écrite à la clôture
+6 opérations à affecter · écart du rapprochement : 0,00 €
+Corriger
+Compte d'attente 4711 Bloque la clôture
+1 opération bancaire attend encore son compte : « Le compte 4711 n'est pas soldé : 1 opération à classer avant la clôture. »
+Corriger
+Ventes et écritures
+Créances échues depuis plus de 30 jours
+Aucune
+Écritures en brouillard
+Aucune
+Balance équilibrée
+Débits et crédits égaux
+État : TVA et IS
+Chiffre d'affaires déclaré et comptabilisé
+CA3 déposées = chiffre d'affaires comptabilisé (écart 0 €)

@@ -1,0 +1,404 @@
+{
+ "partie": "site-public/politique-de-confidentialite",
+ "ecrans": [
+  {
+   "code": "N10",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N10-politique-de-confidentialite.html",
+     "titre": "Politique de confidentialité",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Politique de confidentialité",
+     "Qui est responsable",
+     "Vos données, leurs usages, leurs bases et leurs durées",
+     "Vos droits",
+     "La sécurité de votre compte",
+     "Les comptes ouverts par la société"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ce que PILIQI fait pour votre compte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "D’où viennent les données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Les deux rôles de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Paiement par un lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "affiche",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Qui reçoit les données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Responsable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Sécurité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Voir le tableau des données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Vos données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Vos droits",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "La politique de confidentialité de Stripe",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Les réglages des témoins de Stripe",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "mène à",
+     "cible": "P16 · Télécharger mes données",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N10-politique-de-confidentialite.html"
+    }
+   ]
+  },
+  {
+   "code": "E21.6",
+   "galerie": "E21.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html",
+     "titre": "Politique de confidentialité : données personnelles",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Politique de confidentialité",
+     "Qui est responsable",
+     "Les données que nous traitons pour les entreprises",
+     "Vos données, leurs usages, leurs bases et leurs durées",
+     "Vos droits",
+     "La sécurité de votre compte",
+     "Les comptes ouverts par la société"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ce que PILIQI fait pour votre compte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "D’où viennent les données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Les deux rôles de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "affiche",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Qui reçoit les données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Responsable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Sécurité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Voir le tableau des données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Vos données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Vos droits",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "E21.5 · Aide et contact : exercer mes droits",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Les sous-traitants de PILIQI",
+     "sorte": "mène à",
+     "cible": "N21.10 · Page publique : sous-traitants de PILIQI",
+     "partie_cible": "site-public/sous-traitance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Lire le contrat de sous-traitance",
+     "sorte": "mène à",
+     "cible": "N21.10 · Page publique : contrat de sous-traitance",
+     "partie_cible": "site-public/sous-traitance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.6-n10-politique-de-confidentialite-donnees-personnelles.html"
+    }
+   ]
+  }
+ ]
+}

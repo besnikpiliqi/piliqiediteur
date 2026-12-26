@@ -1,0 +1,150 @@
+Menu de l'administrateur d'une sélection d'établissements
+Annotation de maquette · ne se code pas
+Nouvel écran · C21b.2 · menu de l'espace de la société vu par A. Morel, administrateur d'une sélection d'établissements (Montreuil · Croix-de-Chavaux et Vincennes · Château), avec les autorisations « Gérer les fournisseurs de la société », « Charges : ajouter », « Paie », « Documents : télécharger » et « Tableau de bord : voir les graphiques » : ce qu'il ouvre. Page de référence REF-4 du menu de ce compte.
+Ajout · ouvert : « Tableau de bord » ; « Établissements », pour lire la liste et le tableau de bord des établissements de sa portée (isolation-et-lectures.md l. 53 et l. 54) ; « Fournisseurs », avec « Gérer les fournisseurs de la société » ; « Charges », avec « Charges : ajouter » ; « Rémunérations », avec « Paie », pour ses seuls établissements employeurs (comptes-et-equipe.md l. 66 ; comptes-et-equipe.md l. 72).
+Retiré · fermé : « Cabinet comptable » (« Mon cabinet » et « Mon expert-comptable »), « TVA » et les finances, « Paramètres fiscaux » : règle comptes-et-equipe.md l. 65 ; fermés aussi « Journal d'audit », réservé au propriétaire (comptes-et-equipe.md l. 91), et « Données personnelles » et « API et webhooks » de la société, réservés au propriétaire et à l'administrateur de tous les établissements (donnees-personnelles.md l. 20 ; api-et-webhooks.md l. 22).
+Données fixes · « Comptes », « Vérification », « Les caisses », « Ventes », « Recettes » et « Télécharger les documents » sont ouverts (règles citées plus bas) ; « Identité » est fermé (ecrans.md l. 91) ; le compte est A. Morel ; l'emplacement de « Rémunérations » après « Charges » est un choix de Claude.
+Données fixes · A. Morel est un compte illustratif des images (administrateur de SAS Mobile Express, comme en N10.6) ; l'état (sélection, autorisations cochées) est un exemple.
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, A. Morel, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+Ajout · « Comptes » : la liste et le tableau de bord des établissements et des membres, limités à la portée de la personne (isolation-et-lectures.md l. 54).
+Ajout · « Vérification » : la page s'ouvre en lecture à tout administrateur (inscription-et-verification.md l. 39).
+Ajout · « Les caisses » : la page réunit, pour le propriétaire et chaque administrateur, les relevés et les caisses encore ouvertes de chaque établissement de sa portée (caisse-et-clotures.md l. 84).
+Ajout · « Ventes » et « Recettes » : les écrans résument les documents des établissements de la portée de la personne (isolation-espace-de-la-societe.md l. 39).
+Ajout · « Télécharger les documents » : l'autorisation n'appartient d'office qu'au propriétaire, qui la coche compte par compte (emails-audit-fichiers.md l. 70) ; case « Documents : télécharger » cochée par le propriétaire pour A. Morel (donnée fixe de cette page).
+Ajout · pied « Règles fiscales 2027.4 · Veille et mises à jour » : la version des règles fiscales s'affiche en bas du menu, avec un lien vers « Veille et mises à jour » (ecrans.md l. 88) ; page de référence : le menu complet.
+Changé · C. Lemoine → A. Morel : le compte montré est l'administrateur de la sélection Montreuil · Croix-de-Chavaux et Vincennes · Château, qui choisit l'accès de chacun à une sélection d'établissements (comptes-et-equipe.md l. 37) ; C. Lemoine n'a pas « Gérer les fournisseurs de la société » et sa sélection est Paris 11e et Montreuil.
+Données fixes · A. Morel est dans la section « Comptes que la base n'a pas » : administrateur de la sélection Montreuil · Croix-de-Chavaux et Vincennes · Château, avec « Gérer les fournisseurs de la société », « Charges : ajouter », « Paie » et « Documents : télécharger les documents par période (ZIP ou CSV) » cochées par le propriétaire (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Retiré · « Identité » n'est pas dans ce menu : « Identité » et « Paramètres fiscaux » ne se montrent qu'à l'administrateur de tous les établissements qui a « Paramètres de la société », jamais à un administrateur d'une sélection (ecrans.md l. 91).
+Ajouté · entrée « Achats et dépenses » après « Recettes » : l'écran réunit les factures d'achat et avoirs fournisseur des établissements de la portée (avec « Gérer les fournisseurs de la société ») et les charges que la personne voit ; l'entrée ne se montre qu'à qui voit l'une de ces deux parts (isolation-espace-de-la-societe.md l. 72 ; QM15, option a).
+Ajouté · entrée « Stock et occasions » après « Fournisseurs » : le livre de police de chaque établissement « Objets d'occasion » de la portée se lit dans l'espace de la société (Montreuil · Croix-de-Chavaux), jamais par le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · la raison de « Établissements » dans la ligne « Ajout · ouvert » ci-dessus : A. Morel n'a pas la case « Gérer les établissements » que suppose comptes-et-equipe.md l. 45 ; il lit la liste des établissements de sa portée (isolation-et-lectures.md l. 53 et l. 54).
+Ajout · à la fin de la bande, une ligne dit que l'éditeur ne retient pas l'API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d'avant disent de l'API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l'écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d'avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Morel Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Stock et occasions
+Charges
+Rémunérations
+Télécharger les documents
+Règles fiscales 2027.4 Veille et mises à jour
+Fournisseurs
+Exporter Nouveau fournisseur
+Fournisseurs 7 Non archivés
+Achats de l'année 4 211,76 € Somme de vos établissements
+Archivés 2 Plus proposés dans vos établissements
+Actifs
+Archivés
+Tous
+Sans compte bancaire
+Compte à confirmer
+Pays ou territoire
+Tous
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+[CHAMP ] /
+Fournisseur ↕
+SIREN ↕
+N° de TVA ↕
+Créée dans ↕
+Achats de l'année ↕
+Actions
+Distrimobile France
+Paris FR
+009 307 554
+SIRET 009 307 554 87459
+FR60009307554
+La société
+370,36 €
+Dernière facture 18/10/2027
+Voir
+Modifier
+Archiver
+Accessoires Pro Distribution
+Montreuil FR
+003 357 225
+SIRET 003 357 225 58426
+FR80003357225
+Montreuil · Croix-de-Chavaux
+585,49 €
+Dernière facture 01/11/2027
+Voir
+Modifier
+Archiver
+Mobilteile Großhandel GmbH
+Munich DE
+Sans SIREN
+DE812345674
+La société
+1 111,94 €
+Dernière facture 13/11/2027
+Voir
+Modifier
+Archiver
+Reconditionneur Atlantique
+Lyon FR
+007 731 730
+SIRET 007 731 730 67499
+FR77007731730
+Vincennes · Château
+2 143,97 €
+Dernière facture 22/11/2027
+Voir
+Modifier
+Archiver
+Télécom Pro
+Paris FR
+004 296 331
+SIRET 004 296 331 70247
+FR33004296331
+Paris 11e · Oberkampf
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Caisse Pro Solutions
+Montreuil FR
+008 450 264
+SIRET 008 450 264 61564
+FR48008450264
+Montreuil · Croix-de-Chavaux
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Imprimerie Rapide
+Paris FR
+004 407 870
+SIRET 004 407 870 86162
+FR00004407870
+La société
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Affichage de 1 à 7 sur 7 résultats
+Par page
+25

@@ -1,0 +1,228 @@
+{
+ "sorte": "caisses",
+ "commit": null,
+ "erreurs": [
+  {
+   "page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+   "ecran": "Ventes 872 12 factures 860 tickets",
+   "attendu": "au moins 8192 tickets (TK-MTR-2027-008192 est montré)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-lecture-seule.html",
+   "ecran": "Ventes 872 12 factures 860 tickets",
+   "attendu": "au moins 8192 tickets (TK-MTR-2027-008192 est montré)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html",
+   "ecran": "Ventes 872 12 factures 860 tickets",
+   "attendu": "au moins 8192 tickets (TK-MTR-2027-008192 est montré)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html",
+   "ecran": "Ventes 872 12 factures 860 tickets",
+   "attendu": "au moins 8192 tickets (TK-MTR-2027-008192 est montré)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html",
+   "ecran": "Tickets 860 TICKET_EMIS",
+   "attendu": "séquence au moins 8192",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html",
+   "ecran": "Clôtures 54 CLOTURE_JOURNEE",
+   "attendu": "séquence au moins 258",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 47",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html",
+   "ecran": "Tickets 860 TICKET_EMIS",
+   "attendu": "séquence au moins 8192",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html",
+   "ecran": "Clôtures 54 CLOTURE_JOURNEE",
+   "attendu": "séquence au moins 258",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 47",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-hebergement.html",
+   "ecran": "Clôtures 54",
+   "attendu": "au moins 258 (le Z n° 258 est montré)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 47",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-location.html",
+   "ecran": "Clôtures 54",
+   "attendu": "au moins 258 (le Z n° 258 est montré)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 47",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-restauration.html",
+   "ecran": "Clôtures 54",
+   "attendu": "au moins 258 (le Z n° 258 est montré)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 47",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.5-liste-factures-telephone.html",
+   "ecran": "Ventes 872 12 factures 860 tickets",
+   "attendu": "au moins 8192 tickets (TK-MTR-2027-008192 est montré)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.5-liste-registre-telephone.html",
+   "ecran": "Tickets Séquence860 Type ou codeTICKET_EMIS",
+   "attendu": "séquence au moins 8192",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.5-liste-registre-telephone.html",
+   "ecran": "Clôtures Séquence54 Type ou codeCLOTURE_JOURNEE",
+   "attendu": "séquence au moins 258",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 47",
+   "regle": "compteur"
+  },
+  {
+   "page": "images-module-06/F6.1-clotures-chaque-jour.html",
+   "ecran": "Total TTC : 11 446,65 €",
+   "attendu": "Total TTC : 403 881,23 € (réel du Z n° 258, images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 49 et l. 68",
+   "regle": "grand-total"
+  },
+  {
+   "page": "images-module-06/F6.12-clotures-sans-encadre-propose.html",
+   "ecran": "Total TTC : 105 993,81 €",
+   "attendu": "Total TTC : 403 881,23 € (réel du Z n° 258, images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 49 et l. 68",
+   "regle": "grand-total"
+  },
+  {
+   "page": "images-module-06/F6.15-cloturer-la-journee-confirmation.html",
+   "ecran": "Total TTC : 105 993,81 €",
+   "attendu": "Total TTC : 403 881,23 € (réel du Z n° 258, images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 49 et l. 68",
+   "regle": "grand-total"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.7-clotures-onglets-et-archives.html",
+   "ecran": "Total TTC : 105 993,81 €",
+   "attendu": "Total TTC : 403 881,23 € (réel du Z n° 258, images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 49 et l. 68",
+   "regle": "grand-total"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-hebergement.html",
+   "ecran": "Total TTC : 105 993,81 €",
+   "attendu": "Total TTC : 403 881,23 € (réel du Z n° 258, images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 49 et l. 68",
+   "regle": "grand-total"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-location.html",
+   "ecran": "Total TTC : 105 993,81 €",
+   "attendu": "Total TTC : 403 881,23 € (réel du Z n° 258, images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 49 et l. 68",
+   "regle": "grand-total"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-clotures-restauration.html",
+   "ecran": "Total TTC : 105 993,81 €",
+   "attendu": "Total TTC : 403 881,23 € (réel du Z n° 258, images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 49 et l. 68",
+   "regle": "grand-total"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.5-liste-clotures-telephone.html",
+   "ecran": "Total TTC : 105 993,81 €",
+   "attendu": "Total TTC : 403 881,23 € (réel du Z n° 258, images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 49 et l. 68",
+   "regle": "grand-total"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html",
+   "ecran": "Total de la journée 2 657,71 €",
+   "attendu": "net des particuliers 1 640,00 € + professionnels 600,00 € − leurs avoirs 0,00 € + marge 100,00 € + acomptes 100,00 € = 2 440,00 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 51 à l. 55",
+   "regle": "contenu"
+  },
+  {
+   "page": "images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html",
+   "ecran": "Total de la journée 2 657,71 €",
+   "attendu": "net des particuliers 1 640,00 € + professionnels 600,00 € − leurs avoirs 0,00 € + marge 100,00 € + acomptes 100,00 € = 2 440,00 €",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 51 à l. 55",
+   "regle": "contenu"
+  },
+  {
+   "page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+   "ecran": "TK-MTR-2027-008187 le 2027-12-02 17:29 après TK-MTR-2027-008168 le 2027-12-02 18:52",
+   "attendu": "numéros dans l’ordre des dates et heures",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; documents-de-vente.md l. 27",
+   "regle": "suite"
+  },
+  {
+   "page": "images-module-09/F9.3-categories-de-l-e-reporting.html",
+   "ecran": "e-reporting du 02/12/2027 : 2 857,71 € TTC",
+   "attendu": "2 657,71 € TTC comme les autres pages (4 sur 7)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 51 et l. 81",
+   "regle": "e-reporting"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.7-fiche-cloture-documents-et-ereporting.html",
+   "ecran": "e-reporting du 02/12/2027 : 1 640,00 € TTC",
+   "attendu": "2 657,71 € TTC comme les autres pages (4 sur 7)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 51 et l. 81",
+   "regle": "e-reporting"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.2-fiche-d-une-journee-marge-et-non-soumis.html",
+   "ecran": "e-reporting du 02/12/2027 : 2 857,71 € TTC",
+   "attendu": "2 657,71 € TTC comme les autres pages (4 sur 7)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur) ; caisse-et-clotures.md l. 51 et l. 81",
+   "regle": "e-reporting"
+  },
+  {
+   "page": "images-module-11/N11.4-grand-livre-administrateur.html",
+   "ecran": "Règlement de Loyer Montreuil Croix-de-Chavaux de novembre – 4 560,00",
+   "attendu": "le montant d’une charge montrée : 2 160,00 € (images-module-09-exemples/X9.1-charge-loyer.html) ; 3 480,00 € (images-module-04/F4.12-charges-aide-du-fournisseur.html) ; 3 480,00 € (images-module-10/C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur)",
+   "regle": "512"
+  },
+  {
+   "page": "images-module-11/N11.4-grand-livre-administrateur.html",
+   "ecran": "Règlement de Loyer Vincennes Château de novembre – 3 720,00",
+   "attendu": "le montant d’une charge montrée : 3 960,00 € (images-module-04/F4.12-charges-aide-du-fournisseur.html) ; 3 960,00 € (images-module-1d/images-module-04-E4.12-charges-fournisseur-de-la-societe.html) ; 3 960,00 € (images-module-1d/images-module-09-E9.7-charges-a-valider-d-une-facture-recue.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur)",
+   "regle": "512"
+  },
+  {
+   "page": "images-module-11/N11.4-grand-livre-administrateur.html",
+   "ecran": "Règlement de Assurance multirisque de novembre – 760,00",
+   "attendu": "le montant d’une charge montrée : 410,00 € (images-module-04/F4.12-charges-aide-du-fournisseur.html) ; 410,00 € (images-module-1d/images-module-04-E4.12-charges-fournisseur-de-la-societe.html) ; 410,00 € (images-module-20/F20.2-E4.12-charges-fournisseur-de-la-societe-pieces.html)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur)",
+   "regle": "512"
+  }
+ ],
+ "nombre": 31,
+ "couvertes_par_exception": [],
+ "notes": [
+  "2 fiches de Z lues, 65 lignes de listes des Z, 12 tickets datés, 29 montants d’e-reporting lus, 103 charges lues, 5 règlements de novembre au 512"
+ ]
+}

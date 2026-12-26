@@ -1,0 +1,50 @@
+# motif (expression rationnelle sur le chemin)	partie	raison
+images-module-05/N5\.1[1-5]-	etablissement/commandes-aux-fournisseurs	commandes aux fournisseurs (achats-et-stock.md)
+images-module-2/N2-ecran-justificatifs	societe/expert-comptable-declare	justificatifs de l’expert-comptable déclaré
+images-module-2/N2-	acces/profil	profil : mot de passe et double authentification d’un expert-comptable ou d’un membre
+images-module-07/N7\.1-	etablissement/devis	lien public du devis : réponse du client et rétractation (devis.md)
+images-module-07/N7\.11-apercu-du-pdf-avec-le-logo	etablissement/reglages-factures-et-devis	logo de l’établissement (documents-de-vente.md 63)
+images-module-07/N7\.13-bon-de-livraison	etablissement/factures	bon de livraison (documents-de-vente.md 130)
+images-module-10/N10\.9-	societe/charges	véhicules et indemnités kilométriques (charges-et-tva.md 50)
+images-module-13/EM13\.1-	societe/mon-cabinet	invitation à créer l’espace du cabinet
+images-module-13/N13\.5-	societe/mon-cabinet	invitation du cabinet reçue par la société
+images-module-13/Q13\.4-	acces/connexion	rappel du secret professionnel (connexion-et-securite.md 35)
+images-module-17/R17\.3-declaration-2035	cabinet/conseil-et-is	déclaration 2035 (missions-du-cabinet.md 48)
+images-module-1d/NC1-	societe/comptes	menu du compte, administration du cabinet
+images-module-1d/NC2-	societe/comptes	comptes, administration du cabinet
+images-module-1d/NC3-	etablissement/factures-d-achat	factures d’achat reçues du cabinet
+images-module-1d/REF-	commun/ecrans-et-gestes	menus de référence
+images-module-21/EM21\.	societe/donnees-personnelles	e-mails des données personnelles
+images-module-23/EM23\.	etablissement/paiement-en-ligne	e-mails du paiement en ligne
+images-module-23/N23\.4-retour	etablissement/paiement-en-ligne	retour de Stripe
+images-module-24/EM24\.1[345]-	societe/formules-et-fonctions	factures comptées et changement de formule
+images-module-24/EM24\.	societe/abonnement	e-mails de l’abonnement
+images-module-25/E25\.4-plus-de-code	editeur/recuperations	récupération de l’accès du propriétaire
+images-module-25/E25\.6-code-du-courrier-recuperation	editeur/recuperations	récupération de l’accès du propriétaire
+images-module-25/F25\.1-plus-de-code	editeur/recuperations	récupération de l’accès du propriétaire
+images-module-25/EM25-courrier	editeur/recuperations	courriers de la récupération et du transfert
+images-module-25/EM25\.[123]-	editeur/ouvertures	accès de l’éditeur aux données
+images-module-25/EM25\.[4-6]-	editeur/recuperations	récupération et transfert forcé
+images-module-25/EM25\.(8|9)-	editeur/societes	mise en demeure et suspension par l’éditeur
+images-module-25/EM25\.12-	editeur/operateurs	compte d’opérateur
+images-module-26/N26\.6-impression	commun/ecrans-et-gestes	impression d’une fiche ou d’une liste
+images-module-22/F22\.2-P16-telecharger-mes-donnees	acces/profil	télécharger mes données, depuis le profil
+images-module-24/E24\.9-conditions-changent	societe/abonnement	changement de prix
+images-module-24/N24\.9-	societe/abonnement	retour du prestataire de paiement de l’abonnement
+images-module-25/EM25\.10-	editeur/societes	SIREN corrigé, SIRET libéré, révocation
+images-module-25/EM25\.11-	etablissement/caisse-securisee	alertes du journal de la caisse
+images-module-25/EM25\.7-	editeur/recuperations	accès rendu, propriété changée
+images-module-2b/EM02-	acces/inscription	accusé de réception de l’inscription
+images-module-2b/EM03b?-	acces/profil	changement d’adresse
+images-module-2b/EM05-	acces/connexion	lien de l’expert-comptable
+images-module-2b/EM06[bc]?-	societe/transmission-de-la-propriete	transmission de la propriété
+images-module-2b/EM09-	acces/connexion	accès redonné
+images-module-2b/EM10[a-z]?-	acces/connexion	alertes de sécurité
+images-module-2b/EM11-	societe/donnees-personnelles	violation de données
+images-module-2b/N2b-fenetre-ajouter-vehicule	societe/charges	véhicule des indemnités kilométriques
+images-module-2b/N2b-fenetre-telecharger-mes-donnees	acces/profil	télécharger mes données
+images-module-2b/N2b-resultat-geste-confirme-code	acces/profil	double authentification
+images-module-2b/N8-courrier-recommande-recuperation	editeur/recuperations	courrier de la récupération
+images-module-2b/N8-courrier-recommande\.html	societe/verification	courrier recommandé de la vérification
+images-module-26/N26\.21-profil-operateur	acces/profil	profil d’un opérateur de l’éditeur
+images-module-2/X1-inscription-close\.html	acces/inscription	inscription close

@@ -1,0 +1,3085 @@
+{
+ "partie": "12",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E12.6-a-faire-demenagement",
+   "index": 22,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E12.6-a-faire-demenagement",
+   "index": 23,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-livre",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-livre-vendeur-autorise",
+   "index": 18,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-fiche-rachat",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-mention-correction",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-etiquette",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-fin-inscription",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-consultations",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-presenter-le-livre",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-demenagement",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-metaux",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "C12.1-nouveau-rachat-personne-morale",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "C12.1-ligne-du-livre",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-achat",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-reprise",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-don",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-mineur",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-matiere",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-etat-neuf",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-bon-de-rachat",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-bon-de-rachat-mineur",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-livre-societe",
+   "index": 23,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-livre-societe",
+   "index": 29,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-ouvrir-un-livre",
+   "index": 27,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-avant-recepisse",
+   "index": 27,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "C12.8-fiche-d-un-rachat",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.1-controle-du-cabinet",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.1-fiche-controle",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.2-piece-manquante",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.3-copie-de-la-piece",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.3-fiche-et-bon",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.4-imei",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.5-plafond-du-lot",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.6-partage-du-prix",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.6-lot-heterogene",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.7-vendeur-autorise",
+   "index": 18,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.8-conservation",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-livre",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 85,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-livre",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 86,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 87,
+   "libelle": "Imprimer le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-nouveau-rachat-achat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 36,
+   "libelle": "Nouveau rachat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 48,
+   "libelle": "MTR-085",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 50,
+   "libelle": "Fiche du rachat n° MTR-085",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 51,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 52,
+   "libelle": "MTR-084",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 54,
+   "libelle": "Fiche du rachat n° MTR-084",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 55,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 56,
+   "libelle": "MTR-083",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 58,
+   "libelle": "Fiche du rachat n° MTR-083",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 59,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 60,
+   "libelle": "MTR-082",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 62,
+   "libelle": "Fiche du rachat n° MTR-082",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 63,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 64,
+   "libelle": "MTR-081",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 66,
+   "libelle": "Fiche du rachat n° MTR-081",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 67,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 68,
+   "libelle": "MTR-080",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 70,
+   "libelle": "Fiche du rachat n° MTR-080",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 71,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 72,
+   "libelle": "MTR-079",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 74,
+   "libelle": "Fiche du rachat n° MTR-079",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 75,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 76,
+   "libelle": "MTR-078",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 78,
+   "libelle": "Fiche du rachat n° MTR-078",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 79,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 80,
+   "libelle": "MTR-077",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 82,
+   "libelle": "Fiche du rachat n° MTR-077",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 83,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-depot",
+   "index": 38,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-depot-estimation",
+   "index": 38,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-livre-societe",
+   "index": 35,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-ouvrir-un-livre",
+   "index": 33,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-avant-recepisse",
+   "index": 33,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W29 : la fenêtre se ferme sur place et montre le livre de police dessous (règle 4)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 126,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W29 : la fenêtre se ferme sur place et montre le livre de police dessous (règle 4)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 127,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 128,
+   "libelle": "Clore le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-nouveau-depot",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 36,
+   "libelle": "Nouveau rachat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "E12.6-caisse-reprise",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "E12.6-caisse-reprise-deja-utilisee",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "E12.6-caisse-prix-total",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "E12.6-caisse-detaxe",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "F12.9-caisse",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.2-historique-recepisses-declaration-prealable",
+   "raison": "W20 : écran dessiné (E277, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-livre-societe",
+   "index": 25,
+   "libelle": "Voir l’historique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.2-livre-societe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 64,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.2-livre-societe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 66,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 23,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 29,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 65,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-nouveau-rachat-achat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 33,
+   "libelle": "Nouveau rachat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-mis-atelier",
+   "raison": "W20 : écran dessiné (E278, W20n)",
+   "w20": "W20n",
+   "page": "E12.3-registre-des-objets",
+   "index": 32,
+   "libelle": "Mettre en atelier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-reserve",
+   "raison": "W20 : écran dessiné (E279, W20n)",
+   "w20": "W20n",
+   "page": "E12.3-registre-des-objets",
+   "index": 33,
+   "libelle": "Réserver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-remis-vente",
+   "raison": "W20 : écran dessiné (E280, W20n)",
+   "w20": "W20n",
+   "page": "E12.3-registre-des-objets",
+   "index": 34,
+   "libelle": "Remettre en vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.3-fenetre-modifier-credit-tva-depart",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:E10.3-tva-lignes-de-la-ca3 (#27)",
+   "w20": "W25-jumeau",
+   "page": "E12.6-limites-occasion",
+   "index": 20,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-1",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 08:E8.8-creation-limites-connues (#21)",
+   "w20": "W25-jumeau",
+   "page": "E12.6-limites-occasion",
+   "index": 23,
+   "libelle": "Retour",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-depot-vente",
+   "index": 21,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-depot-vente-echeance",
+   "index": 21,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-depot-vente-vide",
+   "index": 21,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "F12.12-depot-vente",
+   "index": 21,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-4",
+   "raison": "W29 : l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.6-limites-occasion",
+   "index": 24,
+   "libelle": "Continuer"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.1-nouveau-depot",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N12.1-cloture-livre-police-etablissement-apres",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.1-nouveau-depot-estimation",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.6-a-faire-depots",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.6-a-faire-depots",
+   "index": 32,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 suite : écran dessiné (E010, W20n)",
+   "w20": "suite",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 suite : écran dessiné (E115, W20n)",
+   "w20": "suite",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 38,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.2-historique-recepisses-declaration-prealable",
+   "raison": "W20 suite : écran dessiné (E277, W20n)",
+   "w20": "suite",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 25,
+   "libelle": "Voir l’historique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 suite : écran dessiné (E115, W20n)",
+   "w20": "suite",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 35,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-mis-atelier",
+   "raison": "W20 suite : écran dessiné (E278, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-remis-vente",
+   "index": 32,
+   "libelle": "Mettre en atelier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-reserve",
+   "raison": "W20 suite : écran dessiné (E279, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-remis-vente",
+   "index": 33,
+   "libelle": "Réserver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-remis-vente",
+   "raison": "W20 suite : écran dessiné (E280, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-remis-vente",
+   "index": 34,
+   "libelle": "Remettre en vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-mis-atelier",
+   "raison": "W20 suite : écran dessiné (E278, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-reserve",
+   "index": 32,
+   "libelle": "Mettre en atelier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-remis-vente",
+   "raison": "W20 suite : écran dessiné (E280, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-reserve",
+   "index": 33,
+   "libelle": "Remettre en vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-reserve",
+   "raison": "W20 suite : écran dessiné (E279, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-mis-atelier",
+   "index": 32,
+   "libelle": "Réserver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-remis-vente",
+   "raison": "W20 suite : écran dessiné (E280, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-mis-atelier",
+   "index": 33,
+   "libelle": "Remettre en vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.2-livre-societe",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.2-ouvrir-un-livre",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.2-avant-recepisse",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.3-registre-des-objets",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N12.3-registre-objets-objet-remis-vente",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N12.3-registre-objets-objet-reserve",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N12.3-registre-objets-objet-mis-atelier",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "21:N21.3-comptes-troc-multimedia-vu-j-masson",
+   "candidats_hors": [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    "09:E9.10-comptes-autorisations-facture-electronique",
+    "21:E21.2-101-comptes-colonne-paie",
+    "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+    "21:N21.1-comptes-lebrun-mobile-vu-n-lebrun"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-depot-vente",
+   "index": 8,
+   "libelle": "Comptes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "21:N21.3-comptes-troc-multimedia-vu-j-masson",
+   "candidats_hors": [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    "09:E9.10-comptes-autorisations-facture-electronique",
+    "21:E21.2-101-comptes-colonne-paie",
+    "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+    "21:N21.1-comptes-lebrun-mobile-vu-n-lebrun"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-depot-vente-echeance",
+   "index": 8,
+   "libelle": "Comptes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "21:N21.3-comptes-troc-multimedia-vu-j-masson",
+   "candidats_hors": [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    "09:E9.10-comptes-autorisations-facture-electronique",
+    "21:E21.2-101-comptes-colonne-paie",
+    "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+    "21:N21.1-comptes-lebrun-mobile-vu-n-lebrun"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-depot-vente-vide",
+   "index": 8,
+   "libelle": "Comptes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+   "candidats_hors": [
+    "06:E6.13-caisses-de-la-societe-ecarts-du-jour",
+    "06:E6.13-caisses-de-la-societe-z-manquant",
+    "06:F6.13-caisses-de-la-societe-heure"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant",
+   "index": 13,
+   "libelle": "Les caisses",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.12-telecharger-pieces-originales",
+   "candidats_hors": [
+    "09:E9.13-telecharger-les-documents-societe",
+    "11:E11.4-telecharger-les-documents-de-la-societe",
+    "11:F11.9-dates-jj-mm-aaaa",
+    "11:N11.1-telecharger-documents-societe-micro-entrepreneur",
+    "11:N11.11-page-telecharger-documents-societe-entrepreneur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant",
+   "index": 17,
+   "libelle": "Télécharger les documents",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "candidats_hors": [
+    "26:N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+    "26:E26.11-palette-ouverte",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+    "26:N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+    "26:E26.11-palette-aucun-resultat"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.5-carte-de-notification-societe-une-carte",
+   "candidats_hors": [
+    "26:N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+    "26:N26.5-carte-de-notification-etablissement-une-carte",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant",
+   "index": 2,
+   "libelle": "Notifications",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:E26.2-menu-du-compte-societe-informations-legales",
+   "candidats_hors": [
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "26:N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "2:X1-inscription-close-menu-du-compte",
+    "26:E26.1-menu-du-compte-etablissement-ouvert",
+    "26:F26.20-menu-du-compte-panneau-administrateur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant",
+   "index": 3,
+   "libelle": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant",
+   "index": 48,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant",
+   "index": 49,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+   "candidats_hors": [
+    "06:E6.13-caisses-de-la-societe-ecarts-du-jour",
+    "06:E6.13-caisses-de-la-societe-z-manquant",
+    "06:F6.13-caisses-de-la-societe-heure"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 13,
+   "libelle": "Les caisses",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.12-telecharger-pieces-originales",
+   "candidats_hors": [
+    "09:E9.13-telecharger-les-documents-societe",
+    "11:E11.4-telecharger-les-documents-de-la-societe",
+    "11:F11.9-dates-jj-mm-aaaa",
+    "11:N11.1-telecharger-documents-societe-micro-entrepreneur",
+    "11:N11.11-page-telecharger-documents-societe-entrepreneur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 17,
+   "libelle": "Télécharger les documents",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "candidats_hors": [
+    "26:N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+    "26:E26.11-palette-ouverte",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+    "26:N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+    "26:E26.11-palette-aucun-resultat"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.5-carte-de-notification-societe-une-carte",
+   "candidats_hors": [
+    "26:N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+    "26:N26.5-carte-de-notification-etablissement-une-carte",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 2,
+   "libelle": "Notifications",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:E26.2-menu-du-compte-societe-informations-legales",
+   "candidats_hors": [
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "26:N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "2:X1-inscription-close-menu-du-compte",
+    "26:E26.1-menu-du-compte-etablissement-ouvert",
+    "26:F26.20-menu-du-compte-panneau-administrateur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 3,
+   "libelle": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 48,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 49,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-prolonger",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+   "candidats_hors": [
+    "06:E6.13-caisses-de-la-societe-ecarts-du-jour",
+    "06:E6.13-caisses-de-la-societe-z-manquant",
+    "06:F6.13-caisses-de-la-societe-heure"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-prolonger",
+   "index": 13,
+   "libelle": "Les caisses",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.12-telecharger-pieces-originales",
+   "candidats_hors": [
+    "09:E9.13-telecharger-les-documents-societe",
+    "11:E11.4-telecharger-les-documents-de-la-societe",
+    "11:F11.9-dates-jj-mm-aaaa",
+    "11:N11.1-telecharger-documents-societe-micro-entrepreneur",
+    "11:N11.11-page-telecharger-documents-societe-entrepreneur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-prolonger",
+   "index": 17,
+   "libelle": "Télécharger les documents",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "candidats_hors": [
+    "26:N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+    "26:E26.11-palette-ouverte",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+    "26:N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+    "26:E26.11-palette-aucun-resultat"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-prolonger",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.5-carte-de-notification-societe-une-carte",
+   "candidats_hors": [
+    "26:N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+    "26:N26.5-carte-de-notification-etablissement-une-carte",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-prolonger",
+   "index": 2,
+   "libelle": "Notifications",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:E26.2-menu-du-compte-societe-informations-legales",
+   "candidats_hors": [
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "26:N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "2:X1-inscription-close-menu-du-compte",
+    "26:E26.1-menu-du-compte-etablissement-ouvert",
+    "26:F26.20-menu-du-compte-panneau-administrateur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-prolonger",
+   "index": 3,
+   "libelle": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-prolonger",
+   "index": 48,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-prolonger",
+   "index": 49,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-rendre-lobjet",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+   "candidats_hors": [
+    "06:E6.13-caisses-de-la-societe-ecarts-du-jour",
+    "06:E6.13-caisses-de-la-societe-z-manquant",
+    "06:F6.13-caisses-de-la-societe-heure"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-rendre-lobjet",
+   "index": 13,
+   "libelle": "Les caisses",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.12-telecharger-pieces-originales",
+   "candidats_hors": [
+    "09:E9.13-telecharger-les-documents-societe",
+    "11:E11.4-telecharger-les-documents-de-la-societe",
+    "11:F11.9-dates-jj-mm-aaaa",
+    "11:N11.1-telecharger-documents-societe-micro-entrepreneur",
+    "11:N11.11-page-telecharger-documents-societe-entrepreneur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-rendre-lobjet",
+   "index": 17,
+   "libelle": "Télécharger les documents",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "candidats_hors": [
+    "26:N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+    "26:E26.11-palette-ouverte",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+    "26:N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+    "26:E26.11-palette-aucun-resultat"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-rendre-lobjet",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.5-carte-de-notification-societe-une-carte",
+   "candidats_hors": [
+    "26:N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+    "26:N26.5-carte-de-notification-etablissement-une-carte",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-rendre-lobjet",
+   "index": 2,
+   "libelle": "Notifications",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:E26.2-menu-du-compte-societe-informations-legales",
+   "candidats_hors": [
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "26:N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "2:X1-inscription-close-menu-du-compte",
+    "26:E26.1-menu-du-compte-etablissement-ouvert",
+    "26:F26.20-menu-du-compte-panneau-administrateur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-rendre-lobjet",
+   "index": 3,
+   "libelle": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-rendre-lobjet",
+   "index": 48,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-rendre-lobjet",
+   "index": 49,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-contrat-de-depot",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+   "candidats_hors": [
+    "06:E6.13-caisses-de-la-societe-ecarts-du-jour",
+    "06:E6.13-caisses-de-la-societe-z-manquant",
+    "06:F6.13-caisses-de-la-societe-heure"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-contrat-de-depot",
+   "index": 13,
+   "libelle": "Les caisses",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.12-telecharger-pieces-originales",
+   "candidats_hors": [
+    "09:E9.13-telecharger-les-documents-societe",
+    "11:E11.4-telecharger-les-documents-de-la-societe",
+    "11:F11.9-dates-jj-mm-aaaa",
+    "11:N11.1-telecharger-documents-societe-micro-entrepreneur",
+    "11:N11.11-page-telecharger-documents-societe-entrepreneur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-contrat-de-depot",
+   "index": 17,
+   "libelle": "Télécharger les documents",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "candidats_hors": [
+    "26:N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+    "26:E26.11-palette-ouverte",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+    "26:N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+    "26:E26.11-palette-aucun-resultat"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-contrat-de-depot",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.5-carte-de-notification-societe-une-carte",
+   "candidats_hors": [
+    "26:N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+    "26:N26.5-carte-de-notification-etablissement-une-carte",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-contrat-de-depot",
+   "index": 2,
+   "libelle": "Notifications",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:E26.2-menu-du-compte-societe-informations-legales",
+   "candidats_hors": [
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "26:N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "2:X1-inscription-close-menu-du-compte",
+    "26:E26.1-menu-du-compte-etablissement-ouvert",
+    "26:F26.20-menu-du-compte-panneau-administrateur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-contrat-de-depot",
+   "index": 3,
+   "libelle": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-contrat-de-depot",
+   "index": 48,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-contrat-de-depot",
+   "index": 49,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-restitution",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+   "candidats_hors": [
+    "06:E6.13-caisses-de-la-societe-ecarts-du-jour",
+    "06:E6.13-caisses-de-la-societe-z-manquant",
+    "06:F6.13-caisses-de-la-societe-heure"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-restitution",
+   "index": 13,
+   "libelle": "Les caisses",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.12-telecharger-pieces-originales",
+   "candidats_hors": [
+    "09:E9.13-telecharger-les-documents-societe",
+    "11:E11.4-telecharger-les-documents-de-la-societe",
+    "11:F11.9-dates-jj-mm-aaaa",
+    "11:N11.1-telecharger-documents-societe-micro-entrepreneur",
+    "11:N11.11-page-telecharger-documents-societe-entrepreneur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-restitution",
+   "index": 17,
+   "libelle": "Télécharger les documents",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "candidats_hors": [
+    "26:N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+    "26:E26.11-palette-ouverte",
+    "26:N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+    "26:N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+    "26:E26.11-palette-aucun-resultat"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-restitution",
+   "index": 1,
+   "libelle": "Rechercher Ctrl K",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.5-carte-de-notification-societe-une-carte",
+   "candidats_hors": [
+    "26:N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+    "26:N26.5-carte-de-notification-etablissement-une-carte",
+    "26:R26.2-carte-de-notification-cabinet-une-carte",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+    "26:N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-restitution",
+   "index": 2,
+   "libelle": "Notifications",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:E26.2-menu-du-compte-societe-informations-legales",
+   "candidats_hors": [
+    "26:E26.2-menu-du-compte-societe-ouvert",
+    "26:N26.21-menu-compte-ouvert-vu-operateur-editeur",
+    "2:X1-inscription-close-menu-du-compte",
+    "26:E26.1-menu-du-compte-etablissement-ouvert",
+    "26:F26.20-menu-du-compte-panneau-administrateur"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-restitution",
+   "index": 3,
+   "libelle": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-restitution",
+   "index": 48,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente",
+   "raison": "Décision de ce bouton",
+   "page": "E12.4-restitution",
+   "index": 49,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.5-tva-sur-marge",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.5-globalisation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.5-releve-decembre",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.5-releve-janvier",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.5-reglage-globalisation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.5-reglage-globalisation-fenetre",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement-apres",
+   "raison": "Décision de ce bouton",
+   "page": "E12.6-a-faire-depots",
+   "index": 24,
+   "libelle": "Livre de police",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.6-a-faire-demenagement",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-du-proprietaire",
+   "candidats_hors": [
+    "23:E23.9-a-faire-etablissement-proprietaire",
+    "26:F26.20-menu-du-compte-panneau-proprietaire",
+    "03:E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+    "04:E4.1-a-faire-fiches-a-anonymiser",
+    "05:E5.11-tableau-de-bord-stock-a-surveiller"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.6-a-faire-demenagement",
+   "index": 40,
+   "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €)",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E12.6-limites-occasion",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "C12.7-releve-decembre",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "C12.7-releve-janvier",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F12.10-registre",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F12.10-tva-sur-marge",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F12.11-registre",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "21:N21.3-comptes-troc-multimedia-vu-j-masson",
+   "candidats_hors": [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    "09:E9.10-comptes-autorisations-facture-electronique",
+    "21:E21.2-101-comptes-colonne-paie",
+    "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+    "21:N21.1-comptes-lebrun-mobile-vu-n-lebrun"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F12.12-depot-vente",
+   "index": 8,
+   "libelle": "Comptes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F12.14-menu-societe",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "La décision de ce bouton",
+   "decision": "hors",
+   "cible_hors": "09-exemples:N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "page": "E12.6-a-faire-demenagement",
+   "index": 36,
+   "libelle": "Cabinet Exemple",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 31,
+   "libelle": "",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-livre",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 32,
+   "libelle": "Livre",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 33,
+   "libelle": "Dépôts 3",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 34,
+   "libelle": "Tous 6",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente-echeance",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 35,
+   "libelle": "Arrivés à échéance 1",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 36,
+   "libelle": "Vendus, à régler 1",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-fenetre-contre-passer-le-reglement",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 39,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 40,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 41,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 42,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-regler-le-deposant",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 44,
+   "libelle": "Régler le déposant",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-restitution",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 45,
+   "libelle": "Imprimer la restitution",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 46,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-depots-de-l-etablissement",
+   "index": 47,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 31,
+   "libelle": "",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-livre",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 32,
+   "libelle": "Livre",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 33,
+   "libelle": "Dépôts 3",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 34,
+   "libelle": "Tous 6",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente-echeance",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 35,
+   "libelle": "Arrivés à échéance 1",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 36,
+   "libelle": "Vendus, à régler 1",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 39,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 40,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 41,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 42,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-regler-le-deposant",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 44,
+   "libelle": "Régler le déposant",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-restitution",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 45,
+   "libelle": "Imprimer la restitution",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 46,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 47,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depots-de-l-etablissement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 48,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depots-de-l-etablissement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 49,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depots-de-l-etablissement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-contre-passer-le-reglement",
+   "index": 50,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page de dessous",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 31,
+   "libelle": "",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-livre",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 32,
+   "libelle": "Livre",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 33,
+   "libelle": "Dépôts 3",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 34,
+   "libelle": "Tous 6",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depot-vente-echeance",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 35,
+   "libelle": "Arrivés à échéance 1",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 36,
+   "libelle": "Vendus, à régler 1",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-fenetre-contre-passer-le-reglement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 39,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 40,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 41,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 42,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-regler-le-deposant",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 44,
+   "libelle": "Régler le déposant",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-restitution",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 45,
+   "libelle": "Imprimer la restitution",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-prolonger",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 46,
+   "libelle": "Prolonger",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-rendre-lobjet",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 47,
+   "libelle": "Rendre l’objet",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depots-de-l-etablissement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 48,
+   "libelle": "Fermer",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depots-de-l-etablissement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 49,
+   "libelle": "Annuler",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depots-de-l-etablissement",
+   "raison": "Bouton de la page nouvelle",
+   "page": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "index": 50,
+   "libelle": "Appliquer le contrat",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.4-depots-de-l-etablissement",
+   "raison": "Ce bouton mène la page nouvelle",
+   "page": "E12.6-a-faire-depots",
+   "index": 46,
+   "libelle": "Voir",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-depots-de-l-etablissement",
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "page": "E12.4-depot-vente",
+   "index": 27,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "page": "E12.4-regler-le-deposant",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "page": "E12.4-regler-le-deposant",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "decision": "page",
+   "cible": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "page": "E12.4-regler-le-deposant",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "decision": "page",
+   "cible": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "page": "E12.4-prolonger",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "page": "E12.4-prolonger",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "decision": "page",
+   "cible": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "page": "E12.4-prolonger",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "page": "E12.4-rendre-lobjet",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "decision": "page",
+   "cible": "E12.4-fenetre-contre-passer-le-reglement",
+   "page": "E12.4-rendre-lobjet",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "page": "E12.4-rendre-lobjet",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "page": "E12.4-contrat-de-depot",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "page": "E12.4-contrat-de-depot",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-fenetre-contre-passer-le-reglement",
+   "decision": "page",
+   "cible": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "page": "E12.4-contrat-de-depot",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-depots-de-l-etablissement",
+   "decision": "page",
+   "cible": "E12.4-contrat-de-depot",
+   "page": "E12.4-restitution",
+   "index": 37,
+   "libelle": "Imprimer le contrat de dépôt",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-depots-de-l-etablissement",
+   "decision": "page",
+   "cible": "E12.4-fenetre-contre-passer-le-reglement",
+   "page": "E12.4-restitution",
+   "index": 38,
+   "libelle": "Contre-passer le règlement",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "Comme le même bouton de la page E12.4-depots-de-l-etablissement",
+   "decision": "page",
+   "cible": "E12.4-fenetre-l-objet-revient-a-l-etablissement",
+   "page": "E12.4-restitution",
+   "index": 43,
+   "libelle": "L’objet revient à l’établissement",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

@@ -1,0 +1,786 @@
+{
+ "partie": "etablissement/e-reporting",
+ "ecrans": [
+  {
+   "code": "E26.5",
+   "galerie": "« E-reporting » sur téléphone, en cartes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html",
+     "titre": "« E-reporting » sur téléphone, en cartes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "E-reporting"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Numéro",
+      "ER-MTR-2027-000051"
+     ],
+     [
+      "Base HT déclarée",
+      "2 214,74 €"
+     ],
+     [
+      "TVA déclarée",
+      "442,97 €"
+     ],
+     [
+      "Statut",
+      "Déposée"
+     ]
+    ],
+    "cartes": [
+     "02/12/2027NuméroER-MTR-2027-000051Base HT déclarée2 214,74 €TVA déclarée442,97 €StatutDéposée01/12/2027NuméroER-MTR-2027-000050Base HT décla"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "Journées préparées 51 Déposées ou transmises",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "Ce mois-ci 4 696,35 € de base HT · 939,28 € de TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "Journée ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "Base HT déclarée ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "TVA déclarée ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "Voir l’aperçu du 02/12/2027",
+     "sorte": "mène à",
+     "cible": "E9.2 · E-reporting du 02/12/2027",
+     "partie_cible": "etablissement/e-reporting",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-ereporting-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.1",
+   "galerie": "E-reporting",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.1-e-reporting-lyon.html",
+     "titre": "E-reporting"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.1-e-reporting-montreuil.html",
+     "titre": "E-reporting"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.1-e-reporting-montreuil-journees-transmises.html",
+     "titre": "E-reporting"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.1-e-reporting-paiements.html",
+     "titre": "E-reporting"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "E-reporting"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Journée↓",
+       "Numéro↕",
+       "Base HT déclarée↕",
+       "TVA déclarée↕",
+       "Statut",
+       "Actions"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "02/12/2027",
+       "ER-LYO-2027-000054",
+       "1 953,98 €",
+       "316,86 €",
+       "Déposée",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Journée",
+       "Encaissé TTC des services",
+       "dont TVA",
+       "Statut"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "02/12/2027",
+       "561,60 €",
+       "93,60 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "Journées préparées 54 Déposées ou transmises",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "Ce mois-ci 4 004,09 € de base HT · 603,23 € de TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "Journée ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "Base HT déclarée ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "TVA déclarée ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "Voir l’aperçu du 02/12/2027",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-lyon.html"
+    },
+    {
+     "libelle": "Voir l’aperçu du 02/12/2027",
+     "sorte": "mène à",
+     "cible": "E9.2 · E-reporting du 02/12/2027",
+     "partie_cible": "etablissement/e-reporting",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.1-e-reporting-montreuil.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.2",
+   "galerie": "E-reporting du 02/12/2027",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.2-fiche-d-une-journee.html",
+     "titre": "E-reporting du 02/12/2027"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.2-fiche-d-une-journee-marge-et-non-soumis.html",
+     "titre": "E-reporting du 02/12/2027"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "E-reporting du 02/12/2027",
+     "Journée",
+     "Aperçu de l’e-reporting",
+     "Totaux journaliers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Catégorie",
+       "Taux",
+       "Base HT",
+       "TVA",
+       "Motif"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "02/12/2027",
+       "TLB1",
+       "20 %",
+       "1 966,48 €",
+       "393,33 €",
+       "—"
+      ]
+     },
+     {
+      "colonnes": [
+       "Catégorie",
+       "Ce qu’elle déclare",
+       "Aujourd’hui"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "TLB1",
+       "Livraisons de biens soumises à la TVA",
+       "1 ligne"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Journée",
+      "02/12/2027"
+     ],
+     [
+      "Numéro",
+      "ER-MTR-2027-000051"
+     ],
+     [
+      "Statut",
+      "Déposée"
+     ],
+     [
+      "Référence de dépôt",
+      "SPDP-20271202-MTR-0051"
+     ],
+     [
+      "Déposée",
+      "03/12/2027 à 00:05"
+     ],
+     [
+      "Total déclaré",
+      "2 214,74 € HT · 442,97 € de TVA"
+     ],
+     [
+      "Contrôle",
+      "Égal aux ventes aux particuliers de la clôture Z-MTR-2027-000258, moins leurs av"
+     ],
+     [
+      "Encaissements des prestations de services",
+      "561,60 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.2-fiche-d-une-journee.html"
+    },
+    {
+     "libelle": "E-reporting",
+     "sorte": "mène à",
+     "cible": "E9.1 · E-reporting",
+     "partie_cible": "etablissement/e-reporting",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.2-fiche-d-une-journee.html"
+    }
+   ]
+  },
+  {
+   "code": "F9.2",
+   "galerie": "E-reporting du 02/12/2027",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/F9.2-encaissements-de-services-par-taux.html",
+     "titre": "E-reporting du 02/12/2027"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "E-reporting du 02/12/2027",
+     "Journée",
+     "Aperçu de l’e-reporting",
+     "Totaux journaliers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Catégorie",
+       "Taux",
+       "Base HT",
+       "TVA",
+       "Motif"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "02/12/2027",
+       "TLB1",
+       "20 %",
+       "1 966,48 €",
+       "393,33 €",
+       "—"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Encaissé TTC",
+       "dont TVA"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "20 %",
+       "561,60 €",
+       "93,60 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Journée",
+      "02/12/2027"
+     ],
+     [
+      "Numéro",
+      "ER-MTR-2027-000051"
+     ],
+     [
+      "Statut",
+      "Déposée"
+     ],
+     [
+      "Total déclaré",
+      "2 214,74 € HT · 442,97 € de TVA"
+     ],
+     [
+      "Contrôle",
+      "Égal aux ventes aux particuliers de la clôture Z-MTR-2027-000258, moins leurs av"
+     ],
+     [
+      "Encaissements des prestations de services",
+      "TauxEncaissé TTCdont TVA20 %561,60 €93,60 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.2-encaissements-de-services-par-taux.html"
+    },
+    {
+     "libelle": "E-reporting",
+     "sorte": "mène à",
+     "cible": "E9.1 · E-reporting",
+     "partie_cible": "etablissement/e-reporting",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.2-encaissements-de-services-par-taux.html"
+    }
+   ]
+  },
+  {
+   "code": "F9.3",
+   "galerie": "E-reporting du 02/12/2027",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/F9.3-categories-de-l-e-reporting.html",
+     "titre": "E-reporting du 02/12/2027"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "E-reporting du 02/12/2027",
+     "Journée",
+     "Aperçu de l’e-reporting",
+     "Totaux journaliers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Catégorie",
+       "Taux",
+       "Base HT",
+       "TVA",
+       "Motif"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "02/12/2027",
+       "TLB1",
+       "20 %",
+       "1 966,48 €",
+       "393,33 €",
+       "—"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Journée",
+      "02/12/2027"
+     ],
+     [
+      "Numéro",
+      "ER-MTR-2027-000051"
+     ],
+     [
+      "Statut",
+      "Déposée"
+     ],
+     [
+      "Total déclaré",
+      "2 406,41 € HT · 451,30 € de TVA"
+     ],
+     [
+      "Contrôle",
+      "Égal aux ventes aux particuliers et aux professionnels non assujettis de la clôt"
+     ],
+     [
+      "Encaissements des prestations de services",
+      "561,60 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.3-categories-de-l-e-reporting.html"
+    },
+    {
+     "libelle": "E-reporting",
+     "sorte": "mène à",
+     "cible": "E9.1 · E-reporting",
+     "partie_cible": "etablissement/e-reporting",
+     "zone": "page",
+     "premiere_page": "images-module-09/F9.3-categories-de-l-e-reporting.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "E-reporting · administrateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html",
+     "titre": "E-reporting · administrateur · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p.html",
+     "titre": "E-reporting · propriétaire · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "E-reporting"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Journée↓",
+       "Numéro↕",
+       "Base HT déclarée↕",
+       "TVA déclarée↕",
+       "Statut",
+       "Actions"
+      ],
+      "lignes": 12,
+      "exemple": [
+       "02/12/2027",
+       "ER-MTR-2027-000051",
+       "2 214,74 €",
+       "442,97 €",
+       "Déposée",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "Journées préparées 51 Déposées ou transmises",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "Ce mois-ci 4 696,35 € de base HT · 939,28 € de TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "Journée ↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "Base HT déclarée ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "TVA déclarée ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "Voir l’aperçu du 02/12/2027",
+     "sorte": "mène à",
+     "cible": "E9.2 · E-reporting du 02/12/2027",
+     "partie_cible": "etablissement/e-reporting",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-e-reporting-panneau-etablissement-vue-fontaine-a.html"
+    }
+   ]
+  }
+ ]
+}

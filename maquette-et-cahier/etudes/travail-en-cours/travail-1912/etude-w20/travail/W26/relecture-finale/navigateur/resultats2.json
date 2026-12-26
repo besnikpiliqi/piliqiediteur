@@ -1,0 +1,405 @@
+[
+ {
+  "g": "impots",
+  "nn": "14",
+  "page": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "zone": "menu",
+  "libelle": "Impôts et taxes",
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "TVA",
+   "h1": "TVA",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-65",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "erreur_clic": "TimeoutError: page.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-relecture=\"1\"]')\u001b[22m\n\u001b[",
+  "hash1": "#p-14-65",
+  "arrivee": "14:N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "TVA",
+   "h1": "TVA",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 14:N14.2-tva-ca3-notee-vue-expert-comptable-declare au lieu de 17:N17.10-impots-et-taxes-expert-comptable-declare ; aucune navigation"
+ },
+ {
+  "g": "impots",
+  "nn": "03",
+  "page": "N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare",
+  "zone": "menu",
+  "libelle": "Impôts et taxes",
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "Veille et mises à jour",
+   "side": "Règles fiscales 2027.4Veille et mises à jour",
+   "h1": "Veille et mises à jour",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-03-107",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-17-201",
+  "arrivee": "17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Impôts et taxes",
+   "h1": "Impôts et taxes",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare au lieu de 17:N17.10-impots-et-taxes-expert-comptable-declare"
+ },
+ {
+  "g": "C4",
+  "nn": "14",
+  "page": "E14.1-menu-du-compte-expert-comptable-declare",
+  "zone": "menu",
+  "libelle": "Pièces",
+  "regle": "meme-compte",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Charges",
+   "h1": "Charges",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-61",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../16/N16.1-pieces-expert-comptable-declare-apres-jointure-p.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-16-94",
+  "arrivee": "16:N16.1-pieces-expert-comptable-declare-apres-jointure-p",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Pièces",
+   "h1": "Pièces",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "C3",
+  "nn": "14",
+  "page": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "zone": "menu",
+  "libelle": "Contrôles",
+  "regle": "meme-compte",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "TVA",
+   "h1": "TVA",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-65",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.9-controles-de-la-comptabilite-expert-comptable-declare.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "erreur_clic": "TimeoutError: page.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('[data-relecture=\"1\"]')\u001b[22m\n\u001b[",
+  "hash1": "#p-14-65",
+  "arrivee": "14:N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "TVA",
+   "h1": "TVA",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : aucune navigation"
+ },
+ {
+  "g": "QW26a-1",
+  "nn": "18",
+  "page": "R18.4-juridique-portefeuille-signataire",
+  "zone": "contenu",
+  "libelle": "Ouvrir",
+  "contexte": "0633 SAS Lebrun Mobile",
+  "regle": "meme-compte",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Juridique",
+   "h1": "Juridique",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-18-61",
+  "element": {
+   "n": 6,
+   "tag": "A",
+   "href": "R18.3-juridique-comptes-approuves.html",
+   "essai": "lien-exemple",
+   "cls": "bouton bouton--secondaire essai-exemple"
+  },
+  "hash1": "#p-18-51",
+  "arrivee": "18:R18.3-juridique-comptes-approuves",
+  "cible": {
+   "who": "Marc L.Membre du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : autre compte : Marc L.Membre du cabinet"
+ },
+ {
+  "g": "QW26a-1",
+  "nn": "18",
+  "page": "R18.1-onglets-sans-mission-juridique-0633-claire-d",
+  "zone": "contenu",
+  "libelle": "Synthèse",
+  "regle": "onglet",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-18-19",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../16/R16.1-synthese-societe-suspendue.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-16-12",
+  "arrivee": "16:R16.1-synthese-societe-suspendue",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "QW26a-1",
+  "nn": "18",
+  "page": "R18.1-onglets-sans-mission-juridique-0633-claire-d",
+  "zone": "contenu",
+  "libelle": "Paie et DSN",
+  "regle": "onglet",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-18-19",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "R18.1-onglets-lettre-de-mission-sans-paie.html",
+   "essai": "lien",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-18",
+  "arrivee": "18:R18.1-onglets-lettre-de-mission-sans-paie",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Paie et DSN",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "16",
+  "page": "R16.1-synthese-lien-termine",
+  "zone": "contenu",
+  "libelle": "Conseil et IS",
+  "regle": "onglet",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0731",
+   "fil": "Dossiers › Dossier 0731",
+   "side": "0731 Café Rivoli",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-11",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-conseil-et-is-dossier-non-lie.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-13",
+  "arrivee": "18:R18.1-conseil-et-is-dossier-non-lie",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Conseil et IS",
+   "dossier": "0719",
+   "fil": "Dossiers › Dossier 0719",
+   "side": "0719 Boulangerie des Quais",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : dossier 0719 au lieu de 0731"
+ },
+ {
+  "g": "W26a",
+  "nn": "17",
+  "page": "R17.1-tva-a-preparer",
+  "zone": "menu",
+  "libelle": "0731 Café Rivoli",
+  "regle": "synthese",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-17-0",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "R17.1-tva-lien-termine.html",
+   "essai": "lien",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-17-22",
+  "arrivee": "17:R17.1-tva-lien-termine",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0731",
+   "fil": "Dossiers › Dossier 0731",
+   "side": "0731 Café Rivoli",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « TVA » au lieu de « Synthèse »"
+ },
+ {
+  "g": "W26a",
+  "nn": "16",
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "zone": "contenu",
+  "libelle": "Conseil et IS",
+  "regle": "onglet",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-7",
+  "element": {
+   "n": 1,
+   "tag": "BUTTON",
+   "href": "",
+   "essai": "affichage",
+   "cls": "filtre"
+  },
+  "hash1": "#p-16-7",
+  "arrivee": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Conseil et IS",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : aucune navigation"
+ }
+]

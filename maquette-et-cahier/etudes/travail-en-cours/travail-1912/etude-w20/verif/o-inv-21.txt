@@ -1,0 +1,4 @@
+partie 21 : 106 pages (0 retirées écartées), 3876 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2743 (71 %) ; à décider : 1133 (29 %) en 158 gestes distincts
+  par règle : {"5": 457, "3": 2019, "7": 136, "4": 52, "6": 29, "2": 50}
+  5.1 s

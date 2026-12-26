@@ -1,0 +1,46 @@
+W14b : 5 pages ; 0 problèmes ; 8 avertissements ; base 317abf30 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 26, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W14)
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html (W14b-1) : [light 1280] texte coupé ? SMALL:228>210 / [dark 1280] texte coupé ? SMALL:228>210
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-24/N24.14-refuser-l-invitation-fenetre.html (W14b-2) : [light 1280] texte coupé ? SMALL:228>210 / [dark 1280] texte coupé ? SMALL:228>210
+  à relire capture : 2 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html (W14b-3) : [light 1280] texte coupé ? SMALL:228>210 / [dark 1280] texte coupé ? SMALL:228>210
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W14) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/etudes/ (2969), maquette-et-cahier/maquette/ (1)
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html · sélecteur avatar · sélecteur : BOULANGERIE DES QUAIS / avatar BQ
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html · sélecteur avatar · sélecteur : BOULANGERIE DES QUAIS / avatar BQ
+  à relire accord des données d’exemple, ne bloque pas : erreur sur une page du lot : identifiants · images-module-24/N24.14-refuser-l-invitation-fenetre.html · sélecteur avatar · sélecteur : BOULANGERIE DES QUAIS / avatar BQ
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 23 → 26
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 148 : Ajoute `.marque` si elles manquent. [précision de la façon] · N24.14-a-faire-cabinet-attend-votre-lien.html
+  hors porte l. 149 : Compte : E. Collin, propriétaire de SARL Boulangerie des Quais, dans l'espace de la société (tableau de bord). [compte, scène ou données : la porte ne les vérifie pas] · N24.14-a-faire-cabinet-attend-votre-lien.html
+  hors porte l. 150 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N24.14-a-faire-cabinet-attend-votre-lien.html
+  hors porte l. 156 : Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Messag… [neuf entrées] · N24.14-a-faire-cabinet-attend-votre-lien.html
+  hors porte l. 156 : Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent. [autres entrées menu comprises] · N24.14-a-faire-cabinet-attend-votre-lien.html
+  hors porte l. 174 : Ajoute `.marque` si elles manquent. [précision de la façon] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 175 : Compte : E. Collin, propriétaire, comme W14b-1. [compte, scène ou données : la porte ne les vérifie pas] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 176 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 182 : Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Messag… [neuf entrées] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 182 : Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent. [autres entrées menu comprises] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 188 : Fenêtre, juste après la zone principale, comme celle de `images-module-24/E24.5-fermer-un-etablissement-fenetre.html` :… [zone principale comme] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 188 : elle reprend la tête, le corps et le pied de la fenêtre de E24.5, avec ces seuls contenus, dans cet ordre : [elle reprend tête corps pied E24 5 seuls contenus cet ordre] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 193 : chaque rangée s'écrit comme celles de N13.5, la première ainsi : `<li><span>Cabinet</span> <b>Cabinet Exemple · SIREN <… [chaque s'écrit comme celles N13 5 première ainsi] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 194 : texte de l'alerte : « Refusée, l’invitation prend fin et aucun lien n’en naît. Votre formule et votre abonnement ne cha… [l'alerte recopiée E24 5 icône sans cadre l'entoure E24 5] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 195 : début de l'alerte, dont le cadre d'ajout de E24.5 se retire avec sa balise de fin : `<div class="ajout ajout--sans-marg… [début l'alerte cadre E24 5 balise fin] · N24.14-refuser-l-invitation-fenetre.html
+  hors porte l. 210 : Ajoute `.marque` si elles manquent. [précision de la façon] · N24.14-changer-votre-formule-prendre-la-complete.html
+  hors porte l. 211 : Compte : E. Collin, propriétaire, comme W14b-1. [compte, scène ou données : la porte ne les vérifie pas] · N24.14-changer-votre-formule-prendre-la-complete.html
+  hors porte l. 212 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N24.14-changer-votre-formule-prendre-la-complete.html
+  hors porte l. 218 : Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Messag… [neuf entrées] · N24.14-changer-votre-formule-prendre-la-complete.html
+  hors porte l. 218 : Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent. [autres entrées menu comprises] · N24.14-changer-votre-formule-prendre-la-complete.html
+  hors porte l. 224 : Fenêtre : recopie de `images-module-24/N24.10-changer-votre-formule-sous-la-complete.html` sa fenêtre « Changer votre f… [voile icônes compris zone principale comme] · N24.14-changer-votre-formule-prendre-la-complete.html
+  hors porte l. 233 : premier paragraphe de l'alerte, qui garde sa classe et son icône : « Ce jour-là, votre lien avec Cabinet Exemple prend … [premier l'alerte garde classe icône] · N24.14-changer-votre-formule-prendre-la-complete.html
+  hors porte l. 252 : Ajoute `.marque` si elles manquent. [précision de la façon] · N24.14-dossiers-invitation-en-attente.html
+  hors porte l. 253 : Compte : Claire D., propriétaire du cabinet, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · N24.14-dossiers-invitation-en-attente.html
+  hors porte l. 254 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N24.14-dossiers-invitation-en-attente.html
+  hors porte l. 255 : sa pastille « Invitation envoyée » et son rôle « Signataire » restent. [pastille rôle] · N24.14-dossiers-invitation-en-attente.html
+  hors porte l. 256 : la phrase qui suit, « Vous en envoyez au plus 50 par jour, invitations et demandes comprises. », reste. [phrase suit] · N24.14-dossiers-invitation-en-attente.html
+  hors porte l. 260 : le bouton « Retirer » reste, à sa droite. [droite] · N24.14-dossiers-invitation-en-attente.html
+  hors porte l. 135 (ligne du lot) : Données fixes communes :
+  hors porte l. 136 (ligne du lot) : - société : SARL Boulangerie des Quais, SIREN 004 981 270 ; établissements « Boulangerie des Quais · Lyon 2e » (compris) et « Boulangerie des Quais ·…
+  hors porte l. 137 (ligne du lot) : - invitée par Cabinet Exemple (SIREN 009 900 119, Lyon, inscrit à l'Ordre sous le n° 14-0042871, vérifié) ; validée le 06/12/2027, à l'acceptation, a…
+  hors porte l. 138 (ligne du lot) : - propriétaire (inventé, compte que la base n'a pas) : E. Collin, initiales EC ;
+  hors porte l. 139 (ligne du lot) : - page « Dossiers » du cabinet (W14b-4) : comme sa page de départ, au 03/12/2027, l'invitation envoyée le 28/11/2027.
+  hors porte l. 140 (ligne du lot) : - Pages W14b-1 à W14b-3 : même tableau de bord, partie « À faire », changé de la même façon ; W14b-2 et W14b-3 y ajoutent chacune une fenêtre.
+  hors porte l. 141 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W14b images-module-24 N24.14-a-faire-cabinet-at…
+  hors porte l. 142 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W14b.md`, cinq lignes (les quatre pages et la galerie).

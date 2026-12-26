@@ -1,0 +1,102 @@
+Mon temps · corriger une saisie · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Mon temps · corriger une saisie : fenêtre de correction d'une ligne de la semaine : la durée passe de 1 h 15 à 1 h 45, l'ancienne valeur est gardée (equipe-du-cabinet.md l. 43).
+Ajout · chacun corrige ses seules saisies de temps, en ajout seul : la correction garde l'ancienne valeur (equipe-du-cabinet.md l. 43).
+Ajout · un temps repris dans une facture d'honoraires émise ne se corrige ni ne se retire (equipe-du-cabinet.md l. 43).
+Ajout · la correction porte son jeton de demande répétée et s'inscrit au journal d'audit du cabinet (demandes-repetees.md l. 26).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Mon temps
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Mon temps
+Chacun saisit son temps passé, que le signataire et le chef de mission lisent pour leur dossier (equipe-du-cabinet.md l. 43).
+Saisir un temps
+Dossier
+0427 Atelier Morel
+Mission
+Comptabilité
+Date
+[CHAMP 03/12/2027]
+Durée
+[CHAMP 1 h 45]
+Par exemple 1 h 45 ou 1,75 : la durée se contrôle ici, sans attendre le serveur.
+Note (facultatif)
+[CHAMP Questions au client]
+Ajouter le temps
+Ma semaine · 29/11 au 03/12/2027
+Date Dossier Mission Durée Note
+lun. 29/11
+Atelier Morel
+Comptabilité
+2 h 30
+Saisie des factures de novembre
+Corriger Retirer
+lun. 29/11
+Hôtel des Tilleuls
+Comptabilité
+1 h 15
+Rapprochement
+Corriger Retirer
+mar. 30/11
+Atelier Morel
+Paie et DSN
+0 h 45
+Bulletin de novembre
+Corriger Retirer
+mer. 01/12
+Atelier Morel
+Comptabilité
+3 h 00
+Révision des cycles clients et fournisseurs
+Corriger Retirer
+jeu. 02/12
+Lebrun Mobile
+Comptabilité
+1 h 30
+Lettrage
+Corriger Retirer
+ven. 03/12
+Atelier Morel
+Comptabilité
+1 h 45
+Questions au client
+Corriger Retirer
+Total : 10 h 45
+Corriger la saisie de temps
+Hôtel des Tilleuls · lun. 29/11/2027
+Dossier
+[CHAMP 0512 Hôtel des Tilleuls]
+Mission
+[CHAMP Comptabilité]
+Date
+[CHAMP 29/11/2027]
+Durée
+[CHAMP 1 h 45]
+Par exemple 1 h 45 ou 1,75 : la durée se contrôle ici, sans attendre le serveur.
+Note (facultatif)
+[CHAMP Rapprochement]
+La correction garde l'ancienne valeur : la saisie se lira « Corrigée le 02/12/2027 · avant : 1 h 15 ». Une saisie reprise dans une facture d'honoraires émise ne se corrige pas.
+Annuler Enregistrer la correction

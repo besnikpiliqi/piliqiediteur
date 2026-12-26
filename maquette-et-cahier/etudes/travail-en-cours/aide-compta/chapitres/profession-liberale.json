@@ -1,0 +1,345 @@
+{
+ "id": "profession-liberale",
+ "titre": "Vous êtes en profession libérale",
+ "page": "Recettes",
+ "partie": "societe/recettes",
+ "moment": "cas",
+ "fonction": "Comptabilité",
+ "seul": "Vous suivez vos recettes et vos dépenses. PILIQI prépare la 2035 et vous la déposez. La première fois, faites-la relire par un expert-comptable.",
+ "avec": "Votre comptable classe vos opérations et prépare la 2035 dans son espace.",
+ "but": "Pour le régime « déclaration contrôlée » (le réel des bénéfices non commerciaux, BNC). Au micro-BNC, lisez plutôt « Vous êtes micro-entrepreneur ».",
+ "avant": [
+  "Vos factures d’honoraires et leurs paiements",
+  "Vos dépenses et leurs justificatifs",
+  "Vos relevés de banque",
+  "Le matériel acheté, avec sa date et son prix"
+ ],
+ "etapes": [
+  "Vérifiez dans « Paramètres fiscaux » le régime « Déclaration contrôlée (BNC) ». Voir « Régler votre exercice ».",
+  "L’année va du 1er janvier au 31 décembre.",
+  "Toute l’année : facturez, notez les paiements, saisissez vos « Charges » et importez la banque.",
+  "Dans « Recettes », marquez les sommes reçues sans facture de PILIQI. Puis classez la même ligne dans « Banque » : la marque seule n’écrit rien en comptabilité.",
+  "Sortez votre livre-journal (la liste datée de l’argent reçu et dépensé) et votre registre du matériel.",
+  "Après le 31 décembre, validez l’amortissement (l’usure) du matériel. Factures à cheval et dépenses d’avance : « Sans objet », car seul l’argent reçu ou payé compte.",
+  "« Clôture de l’exercice », « Voir les comptes annuels », puis « Préparer la 2035 » (votre déclaration de résultat). Complétez les cases à saisir, puis « Enregistrer les cases ».",
+  "Déposez-la dans votre espace professionnel des impôts, ou par un partenaire. Puis, sur la même page, « Noter le dépôt »."
+ ],
+ "groupes": [
+  {
+   "t": "Les recettes arrivées par la banque, sans facture de PILIQI",
+   "champs": [
+    {
+     "c": "Marquer comme recette",
+     "libre": true,
+     "q": "Pour un virement reçu sans document fait dans PILIQI. Aucune facture ni écriture n’est créée.",
+     "o": "La carte « Recettes arrivées par la banque », dans « Recettes ».",
+     "e": "VIR SEPA Place de marché en ligne · versement · 2 318,40 €",
+     "a": "Ne marquez pas un apport personnel ni un emprunt. Classez ensuite la ligne dans « Banque », sur « Compte » 706 : sinon elle manque au livre-journal."
+    },
+    {
+     "c": "Origine de la recette",
+     "q": "D’où vient l’argent : « Plateforme de réservation » ou « Autre recette ».",
+     "o": "Le libellé de la banque.",
+     "e": "Autre recette",
+     "a": "Une plateforme verse souvent la somme moins sa commission. Demandez son relevé : la recette entière et la commission comptent à part."
+    }
+   ]
+  },
+  {
+   "t": "Le livre-journal des recettes et des dépenses",
+   "champs": [
+    {
+     "c": "Du",
+     "q": "Le premier jour de la période.",
+     "o": "Page « Écritures », bouton « Livre-journal des recettes et des dépenses ».",
+     "e": "01/11/2027",
+     "a": ""
+    },
+    {
+     "c": "Au",
+     "q": "Le dernier jour de la période.",
+     "o": "",
+     "e": "30/11/2027",
+     "a": "Seules les écritures validées y figurent : validez vos brouillards avant."
+    },
+    {
+     "c": "Télécharger (PDF)",
+     "libre": true,
+     "q": "Le livre prêt à garder. « Télécharger (tableur) » le donne en tableau.",
+     "o": "En haut de la page.",
+     "e": "Livre-journal de novembre 2027",
+     "a": "Vérifiez les colonnes « Recettes » et « Dépenses » : le livre-journal des écritures comptables n’est pas celui-ci."
+    }
+   ]
+  },
+  {
+   "t": "Le matériel gardé plusieurs années",
+   "champs": [
+    {
+     "c": "Registre des immobilisations et des amortissements",
+     "libre": true,
+     "q": "La liste de votre matériel, avec l’usure comptée chaque année. PILIQI la tire de vos fiches d’immobilisation.",
+     "o": "Voir « Enregistrer du matériel ».",
+     "e": "Ordinateur iMac · 1 899,00 € · 3 ans",
+     "a": "Une immobilisation oubliée manque au registre."
+    }
+   ]
+  },
+  {
+   "t": "Les cases de la 2035 que PILIQI ne sait pas remplir",
+   "champs": [
+    {
+     "c": "Déficits reportables",
+     "libre": true,
+     "q": "Les pertes des années d’avant qui n’ont pas encore servi à baisser un bénéfice.",
+     "o": "La 2035 de l’année précédente.",
+     "e": "0,00",
+     "a": "Vide si vous n’avez jamais eu de perte."
+    },
+    {
+     "c": "Réintégrations",
+     "libre": true,
+     "q": "Les dépenses payées par votre activité mais que les impôts n’acceptent pas, comme une amende ou une part personnelle.",
+     "o": "Vos dépenses de l’année, une par une.",
+     "e": "180,00",
+     "a": "Cette somme s’ajoute au bénéfice."
+    },
+    {
+     "c": "Plus-values",
+     "libre": true,
+     "q": "Le gain fait en vendant un bien de votre activité, comme un appareil ou une voiture.",
+     "o": "Prix de vente, moins la valeur restante du bien dans le registre des immobilisations.",
+     "e": "0,00",
+     "a": "Une vente de bien se calcule à part : demandez un avis."
+    },
+    {
+     "c": "Voiture au barème kilométrique",
+     "libre": true,
+     "q": "Vos kilomètres professionnels de l’année, multipliés par le barème des impôts.",
+     "o": "Votre carnet de trajets et le barème publié chaque année.",
+     "e": "2 480,00",
+     "a": "Le barème remplace vos frais réels de voiture pour toute l’année : jamais les deux."
+    }
+   ]
+  },
+  {
+   "t": "Noter le dépôt de la 2035, après l’avoir envoyée",
+   "champs": [
+    {
+     "c": "Nature",
+     "libre": true,
+     "q": "La déclaration déposée. PILIQI l’écrit pour vous.",
+     "o": "La fenêtre « Noter le dépôt ».",
+     "e": "Déclaration 2035 · revenus 2027",
+     "a": ""
+    },
+    {
+     "c": "Date du dépôt",
+     "libre": true,
+     "q": "Le jour de l’envoi réel aux impôts.",
+     "o": "L’accusé de réception.",
+     "e": "29/04/2028",
+     "a": ""
+    },
+    {
+     "c": "Accusé de dépôt",
+     "libre": true,
+     "q": "Joignez la preuve du dépôt.",
+     "o": "L’espace des impôts, ou votre partenaire.",
+     "e": "2035-2027.pdf",
+     "a": ""
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "libre": true,
+     "q": "Le code à 6 chiffres qui confirme l’enregistrement.",
+     "o": "Votre téléphone.",
+     "e": "6 chiffres",
+     "a": "Une fois le dépôt noté, la 2035 ne se prépare plus."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Quand compte une recette ou une dépense ?",
+   "tete": [
+    "Situation",
+    "Dans le livre-journal"
+   ],
+   "lignes": [
+    [
+     "Facture faite en décembre, payée en janvier",
+     "Une recette de janvier"
+    ],
+    [
+     "Dépense payée en décembre",
+     "Une dépense de décembre"
+    ],
+    [
+     "Plusieurs petites recettes en espèces, moins de 76 € chacune",
+     "Une seule ligne par jour"
+    ],
+    [
+     "Argent retiré pour vous",
+     "Compte 108 : ni un salaire, ni une dépense"
+    ],
+    [
+     "Vos propres cotisations sociales",
+     "Compte 646 : une dépense, le jour du paiement"
+    ],
+    [
+     "Vous avez choisi de compter ce qui est facturé (option)",
+     "Les règles changent : voyez un expert-comptable"
+    ]
+   ]
+  },
+  {
+   "t": "Ce que PILIQI tient pour vous",
+   "tete": [
+    "Document",
+    "D’où il vient"
+   ],
+   "lignes": [
+    [
+     "Livre-journal",
+     "Les mouvements de banque et de caisse des écritures validées"
+    ],
+    [
+     "Registre des immobilisations",
+     "Vos fiches d’immobilisation"
+    ],
+    [
+     "Grand livre et balance",
+     "Toutes vos écritures"
+    ],
+    [
+     "2035",
+     "PILIQI la prépare depuis vos écritures validées. Vous complétez quatre cases et vous la déposez."
+    ],
+    [
+     "Sans la fonction « Comptabilité »",
+     "Pas de livre-journal dans PILIQI : la liste « Recettes » ne le remplace pas"
+    ]
+   ]
+  },
+  {
+   "t": "La date de dépôt de la 2035",
+   "tete": [
+    "Déclaration",
+    "Quand"
+   ],
+   "lignes": [
+    [
+     "Résultats non commerciaux (BNC)",
+     "Le deuxième jour ouvré après le 1er mai, à la date du calendrier publié"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Le livre-journal de novembre 2027 d’EI Studio Marchal",
+   "champs": [
+    [
+     "Du",
+     "01/11/2027"
+    ],
+    [
+     "Au",
+     "30/11/2027"
+    ]
+   ],
+   "note": "Il montre 1 770,00 € de recettes et 158,39 € de dépenses, avec le client ou le fournisseur et le mode de paiement."
+  },
+  {
+   "t": "Un remboursement de l’Assurance maladie de 1 184,60 €",
+   "champs": [
+    [
+     "Origine de la recette",
+     "Assurance maladie"
+    ],
+    [
+     "Puis, dans « Banque »",
+     "Compte 706"
+    ]
+   ],
+   "note": "Validez le brouillard dans « Écritures » : la somme figure alors au livre-journal.",
+   "ecriture": [
+    [
+     "512",
+     "Banque",
+     "1 184,60",
+     ""
+    ],
+    [
+     "706",
+     "Prestations de services",
+     "",
+     "1 184,60"
+    ]
+   ]
+  },
+  {
+   "t": "La 2035 des revenus 2027 d’EI Studio Marchal",
+   "champs": [
+    [
+     "Recettes encaissées",
+     "18 500,00 €"
+    ],
+    [
+     "Fournitures administratives",
+     "1 112,40 €"
+    ],
+    [
+     "Primes d’assurance",
+     "480,00 €"
+    ],
+    [
+     "Logiciels et redevances",
+     "719,88 €"
+    ],
+    [
+     "Amortissements",
+     "833,00 €"
+    ],
+    [
+     "Total des dépenses",
+     "3 145,28 €"
+    ],
+    [
+     "Bénéfice",
+     "15 354,72 €"
+    ]
+   ],
+   "note": "18 500,00 € reçus, moins 3 145,28 € de dépenses et d’usure du matériel : le bénéfice est de 15 354,72 €."
+  }
+ ],
+ "suite": [
+  "La recette marquée passe de « À marquer » à « Marquée · dans « Recettes » ».",
+  "La liste « Recettes » ne remplace pas votre livre-journal.",
+  "Après le dépôt de la 2035, l’échéance passe « faite »."
+ ],
+ "regles": [
+  "RMR13",
+  "RMR31",
+  "CCB23",
+  "CCB36",
+  "PRO27",
+  "PRO34",
+  "PRO39",
+  "SOC76",
+  "ISS39",
+  "CCB33",
+  "CPT27",
+  "CCB30",
+  "CCB62",
+  "CCB22"
+ ],
+ "ecrans": [
+  "585",
+  "724",
+  "812",
+  "670"
+ ]
+}

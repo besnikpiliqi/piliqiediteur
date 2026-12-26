@@ -1,0 +1,126 @@
+Menu de l'administrateur d'une sélection d'établissements
+Annotation de maquette · ne se code pas
+Nouvel écran · C21b.2 · menu de l'espace de la société vu par C. Lemoine, administrateur d'une sélection d'établissements (Montreuil · Croix-de-Chavaux et Vincennes · Château), avec les autorisations « Gérer les fournisseurs de la société », « Charges : ajouter » et « Paie » : ce qu'il ouvre.
+Ajout · ouvert : « Tableau de bord » ; « Établissements », pour modifier le nom de ceux de sa portée (comptes-et-equipe.md l. 45) ; « Fournisseurs », avec « Gérer les fournisseurs de la société » ; « Charges », avec « Charges : ajouter » ; « Rémunérations », avec « Paie », pour ses seuls établissements employeurs (comptes-et-equipe.md l. 66 ; comptes-et-equipe.md l. 72).
+Retiré · fermé : « Cabinet comptable » (« Mon cabinet » et « Mon expert-comptable »), « TVA » et les finances, « Paramètres fiscaux » : règle comptes-et-equipe.md l. 65 ; fermés aussi « Journal d'audit », réservé au propriétaire (comptes-et-equipe.md l. 91), et « Données personnelles » et « API et webhooks » de la société, réservés au propriétaire et à l'administrateur de tous les établissements (donnees-personnelles.md l. 20 ; api-et-webhooks.md l. 22).
+Données fixes · les règles installées ne nomment pas « Comptes », « Vérification », « Identité », « Les caisses » ni « Télécharger les documents » pour ce compte : ces entrées ne sont ni dessinées ni déclarées fermées, à trancher par l'éditeur ; l'emplacement de « Rémunérations » après « Charges » est un choix de Claude.
+Données fixes · C. Lemoine est un compte illustratif inventé en partie 21 ; l'état (sélection, autorisations cochées) est un exemple ; le menu de l'établissement est celui de N22.2, où ce compte gère ses jetons.
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CL C. Lemoine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Établissements
+Fournisseurs
+Charges
+Rémunérations
+Fournisseurs
+Exporter Nouveau fournisseur
+Fournisseurs 7 Non archivés
+Achats de l'année 4 211,76 € Somme de vos établissements
+Archivés 2 Plus proposés dans vos établissements
+Actifs
+Archivés
+Tous
+Sans compte bancaire
+Compte à confirmer
+Pays ou territoire
+Tous
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+[CHAMP ] /
+Fournisseur ↕
+SIREN ↕
+N° de TVA ↕
+Créée dans ↕
+Achats de l'année ↕
+Actions
+Distrimobile France
+Paris FR
+009 307 554
+SIRET 009 307 554 87459
+FR60009307554
+La société
+370,36 €
+Dernière facture 18/10/2027
+Voir
+Modifier
+Archiver
+Accessoires Pro Distribution
+Montreuil FR
+003 357 225
+SIRET 003 357 225 58426
+FR80003357225
+Montreuil · Croix-de-Chavaux
+585,49 €
+Dernière facture 01/11/2027
+Voir
+Modifier
+Archiver
+Mobilteile Großhandel GmbH
+Munich DE
+Sans SIREN
+DE812345674
+La société
+1 111,94 €
+Dernière facture 13/11/2027
+Voir
+Modifier
+Archiver
+Reconditionneur Atlantique
+Lyon FR
+007 731 730
+SIRET 007 731 730 67499
+FR77007731730
+Vincennes · Château
+2 143,97 €
+Dernière facture 22/11/2027
+Voir
+Modifier
+Archiver
+Télécom Pro
+Paris FR
+004 296 331
+SIRET 004 296 331 70247
+FR33004296331
+Paris 11e · Oberkampf
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Caisse Pro Solutions
+Montreuil FR
+008 450 264
+SIRET 008 450 264 61564
+FR48008450264
+Montreuil · Croix-de-Chavaux
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Imprimerie Rapide
+Paris FR
+004 407 870
+SIRET 004 407 870 86162
+FR00004407870
+La société
+0,00 €
+Aucune facture
+Voir
+Modifier
+Archiver
+Affichage de 1 à 7 sur 7 résultats
+Par page
+25

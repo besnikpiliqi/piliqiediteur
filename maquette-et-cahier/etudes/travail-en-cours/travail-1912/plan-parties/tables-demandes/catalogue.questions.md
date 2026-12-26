@@ -1,0 +1,28 @@
+- reglages_dates : le barème du prix de vente n'a aucune table à lui dans la liste fermée ; prix_de_vente garde l'historique des prix de chaque produit (catalogue.md:54), et les paliers du barème sont demandés à reglages_dates (prix-et-tva.md:38).
+- categories_produits : les modèles de déclinaisons n'ont aucune table dans la liste fermée ; ils y sont une sorte à part, avec la même unicité de nom et le même archivage (catalogue.md:52).
+- produits, services : les composants d'un menu ou d'une formule n'ont aucune table dans la liste fermée ; ils sont en colonnes de listes de même longueur (nom, prix à la carte, taux), un composant ne visant aucun produit (catalogue.md:43,44).
+- produits : achats-et-stock.md:112 laisse le suivi du stock modifiable, quand tout produit acheté naît suivi (achats-et-stock.md:22) ; suivi_stock se change, mais jamais avec un stock autre que 0.
+- produits : la marge HT dépend du régime de TVA de la société ; deux colonnes calculées la gardent, avec et sans TVA, chacune avec son index ; dans un établissement « Restauration », elle prend le taux à emporter.
+- produits : l'unicité de la référence ignore la casse et aussi les accents, comme la recherche (« É12 » et « E12 » sont la même référence), quand catalogue.md:70 ne parle que de la casse.
+- mouvements_stock : une vente ou un avoir qui porte plusieurs lignes d'un même produit fait un seul mouvement pour lui, à leur quantité totale (achats-et-stock.md:61).
+- mouvements_stock : la date d'un retour au fournisseur date son mouvement (achats-et-stock.md:50), quand chaque mouvement garde la quantité et la valeur après lui (achats-et-stock.md:60) ; un retour daté avant le dernier mouvement du produit prend l'instant de ce dernier mouvement, et aucune quantité ni valeur gardée sur un mouvement ne change ; totaux_stock_jour se corrige à partir du jour de ce mouvement.
+- mouvements_stock : le nom du produit se recopie sur chaque mouvement, l'état du stock d'un cabinet montrant « nom du produit ce jour-là » (isolation-cabinets.md:26) ; un changement de nom sans mouvement ne se voit qu'au mouvement suivant.
+- fiches_stock : isolation-cabinets.md:26 cite des fiches de transfert, quand achats-et-stock.md:75 n'a que le comptage et la casse et achats-et-stock.md:115 aucun transfert ; aucune colonne de transfert n'existe.
+- fiches_stock : une attestation annuelle qui couvre plusieurs dons se joint à chaque fiche ; le même fichier s'y dépose plusieurs fois (achats-et-stock.md:80).
+- lignes_fiche_stock : « Compter à 0 » suit la règle de la note au-delà de 10 % ou de 50 €, comme toute quantité comptée (achats-et-stock.md:77).
+- clients : à encaisser, crédit et dernier achat se gardent sur la fiche pour se trier par un index ; le client comptoir n'y a rien, chaque ticket verrouillerait sinon sa ligne (vitesse-et-tables-de-totaux.md:16).
+- clients : une entité publique suit la limite de 60 jours, 45 fin de mois, de tout professionnel ; au-delà de 30 jours, l'écran avertit (catalogue.md:25).
+- clients : à l'anonymisation d'un entrepreneur individuel, son SIRET et son n° de TVA restent avec son SIREN, qu'ils contiennent (catalogue.md:33,34).
+- engagements_clients : l'annulation d'un engagement noté par erreur est une ligne de plus, avec son motif, l'engagement étant en ajout seul (catalogue.md:30).
+- consultations_vies : une consultation sert à toutes les factures du même n° le même jour ; la facture la vise, jamais l'inverse (territoires-et-ventes-hors-de-france.md:51).
+- pieces_fiche_stock : la mention de certification signée sur papier est un fichier reçu (emails-audit-fichiers.md:83) sans autre table ; elle s'y range avec son devis ou sa facture.
+- pieces_fiche_stock, pieces_jointes_fournisseurs : un fichier retiré garde son compte et son instant de retrait ; un RIB remplacé reste sur la fiche jusqu'à son retrait (catalogue.md:102).
+- fournisseurs : « Achats de l'année » et « Dernière facture » ne se gardent pas sur la fiche, car leur somme dépend des établissements que lit la personne et de l'année ; leur tri additionne totaux_achats_jour, sans index de tri (catalogue.md:89,94).
+- fournisseurs : « Créée dans » se trie établissement par établissement, dans l'ordre de leurs noms, sur l'index de l'établissement de création (catalogue.md:94).
+- rib_fournisseurs : la case de l'appel au fournisseur n'a pas de colonne ; sans elle rien ne s'enregistre, et le journal d'audit la garde (catalogue.md:105).
+- imports_fournisseurs : un fichier déposé puis abandonné se dépose de nouveau ; seul un fichier appliqué ou en cours d'application se refuse (catalogue.md:78).
+- fournisseurs : le nom de l'auteur se recopie sur la fiche à sa création et à sa dernière modification, l'espace de la société le montrant figé (isolation-et-lectures.md:65).
+- services : le nom d'un service est unique dans l'établissement, sans casse ni accents, comme celui d'une catégorie ; aucune règle ne le dit.
+- produits : un objet d'occasion ne s'archive jamais, son livre de police le suivant jusqu'à sa sortie ; aucune règle ne le dit.
+- rib_fournisseurs : un seul compte « À confirmer » par fournisseur ; un autre ne s'enregistre qu'une fois le premier confirmé ou refusé par le propriétaire (catalogue.md:105).
+- clients : l'adresse de facturation est un seul champ de 500 caractères, comme sur la facture et le devis qui la recopient.

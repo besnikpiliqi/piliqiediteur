@@ -1,0 +1,1276 @@
+[
+{
+"partie": "13",
+"page": "R13.1-accueil-cabinet-non-actif",
+"index": 35,
+"libelle": "Choisir le régime de TVA",
+"decision": "a_dessiner",
+"ecran": "Écran « Régime de TVA » de l’administration de la société de Cabinet Exemple, vu par Claire D., propriétaire (espace de la société du cabinet) : le choix du régime (réel normal ou franchise en base) avant toute opération réelle, avec le menu de la société d’un cabinet.",
+"raison": "« Choisir le régime de TVA » ouvre l’administration de la société du cabinet (passage permis à la propriétaire, ecrans.md l. 103) ; son écran « Régime de TVA » n’est dessiné pour aucun compte du cabinet (seule la société Lebrun, N3.1, l’a)."
+},
+{
+"partie": "13",
+"page": "R13.1-accueil-cabinet-non-actif",
+"index": 36,
+"libelle": "Choisir le régime de TVA",
+"decision": "a_dessiner",
+"ecran": "Écran « Régime de TVA » de l’administration de la société de Cabinet Exemple, vu par Claire D., propriétaire (espace de la société du cabinet) : le choix du régime (réel normal ou franchise en base) avant toute opération réelle, avec le menu de la société d’un cabinet.",
+"raison": "« Choisir le régime de TVA » ouvre l’administration de la société du cabinet (passage permis à la propriétaire, ecrans.md l. 103) ; son écran « Régime de TVA » n’est dessiné pour aucun compte du cabinet (seule la société Lebrun, N3.1, l’a)."
+},
+{
+"partie": "13",
+"page": "R13.1-accueil-cabinet-non-actif",
+"index": 37,
+"libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+"decision": "a_dessiner",
+"ecran": "Écran « Votre TVA avant PILIQI » de l’administration de la société de Cabinet Exemple, vu par Claire D., propriétaire : la question « Avez-vous un crédit de TVA ? », la saisie du montant (négatif, ou 0 €) et le bouton « Répondre », avec le menu de la société d’un cabinet.",
+"raison": "« Votre TVA avant PILIQI » mène à l’écran du crédit de TVA de départ de l’administration de la société du cabinet, qu’aucune page ne montre pour la propriétaire du cabinet (declaration-de-tva.md l. 19)."
+},
+{
+"partie": "13",
+"page": "R13.1-accueil-cabinet-non-actif",
+"index": 38,
+"libelle": "Répondre",
+"decision": "a_dessiner",
+"ecran": "Écran « Votre TVA avant PILIQI » de l’administration de la société de Cabinet Exemple, vu par Claire D., propriétaire : la question « Avez-vous un crédit de TVA ? », la saisie du montant (négatif, ou 0 €) et le bouton « Répondre », avec le menu de la société d’un cabinet.",
+"raison": "« Répondre » à la question « avez-vous un crédit de TVA ? » se fait dans l’administration de la société du cabinet : cet écran n’est dessiné pour aucun compte du cabinet."
+},
+{
+"partie": "13",
+"page": "R13.1-accueil-proprietaire-etapes-depliees",
+"index": 36,
+"libelle": "Choisir le régime de TVA",
+"decision": "a_dessiner",
+"ecran": "Écran « Régime de TVA » de l’administration de la société de Cabinet Exemple, vu par Claire D., propriétaire (espace de la société du cabinet) : le choix du régime (réel normal ou franchise en base) avant toute opération réelle, avec le menu de la société d’un cabinet.",
+"raison": "« Choisir le régime de TVA » ouvre l’administration de la société du cabinet (passage permis à la propriétaire, ecrans.md l. 103) ; son écran « Régime de TVA » n’est dessiné pour aucun compte du cabinet (seule la société Lebrun, N3.1, l’a)."
+},
+{
+"partie": "13",
+"page": "R13.1-accueil-proprietaire-etapes-depliees",
+"index": 37,
+"libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+"decision": "a_dessiner",
+"ecran": "Écran « Votre TVA avant PILIQI » de l’administration de la société de Cabinet Exemple, vu par Claire D., propriétaire : la question « Avez-vous un crédit de TVA ? », la saisie du montant (négatif, ou 0 €) et le bouton « Répondre », avec le menu de la société d’un cabinet.",
+"raison": "« Votre TVA avant PILIQI » mène à l’écran du crédit de TVA de départ de l’administration de la société du cabinet, qu’aucune page ne montre pour la propriétaire du cabinet (declaration-de-tva.md l. 19)."
+},
+{
+"partie": "13",
+"page": "R13.1-accueil-sans-dossier",
+"index": 35,
+"libelle": "Choisir le régime de TVA",
+"decision": "a_dessiner",
+"ecran": "Écran « Régime de TVA » de l’administration de la société de Cabinet Exemple, vu par Claire D., propriétaire (espace de la société du cabinet) : le choix du régime (réel normal ou franchise en base) avant toute opération réelle, avec le menu de la société d’un cabinet.",
+"raison": "« Choisir le régime de TVA » ouvre l’administration de la société du cabinet (passage permis à la propriétaire, ecrans.md l. 103) ; son écran « Régime de TVA » n’est dessiné pour aucun compte du cabinet (seule la société Lebrun, N3.1, l’a)."
+},
+{
+"partie": "13",
+"page": "R13.1-accueil-sans-dossier",
+"index": 36,
+"libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+"decision": "a_dessiner",
+"ecran": "Écran « Votre TVA avant PILIQI » de l’administration de la société de Cabinet Exemple, vu par Claire D., propriétaire : la question « Avez-vous un crédit de TVA ? », la saisie du montant (négatif, ou 0 €) et le bouton « Répondre », avec le menu de la société d’un cabinet.",
+"raison": "« Votre TVA avant PILIQI » mène à l’écran du crédit de TVA de départ de l’administration de la société du cabinet, qu’aucune page ne montre pour la propriétaire du cabinet (declaration-de-tva.md l. 19)."
+},
+{
+"partie": "13",
+"page": "N13.3-page-accueil-vue-ib-ines-b",
+"index": 4,
+"libelle": "CA Cabinet Exemple SIREN 009 900 119",
+"decision": "affichage",
+"raison": "Le bloc « Cabinet Exemple · SIREN » en haut du menu ramène à l’accueil, qui est cette page même (« Accueil » est l’entrée active) : aucun changement d’écran."
+},
+{
+"partie": "13",
+"page": "R13.5-identite-du-cabinet",
+"index": 30,
+"libelle": "Gérer dans l’administration",
+"decision": "a_dessiner",
+"ecran": "Page « Établissements » de l’administration de la société de Cabinet Exemple, vue par Claire D., propriétaire : les établissements du cabinet (un SIRET chacun) avec leur état, et le geste d’en créer un, avec le menu de la société d’un cabinet.",
+"raison": "« Gérer dans l’administration » ouvre la page « Établissements » de l’administration de la société du cabinet (passage permis, ecrans.md l. 103) ; seule le tableau de bord N25.2 de cette administration est dessiné, pas cette page."
+},
+{
+"partie": "13",
+"page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+"index": 55,
+"libelle": "Affecter",
+"decision": "hors",
+"cible_hors": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+"au_plus_proche": false,
+"raison": "« Affecter » sur une opération à affecter ouvre la fenêtre « Affecter une opération » du même compte (Inès B.), dessinée en partie 16 ; la page proposée par le moteur (F16.12) est celle d’un propriétaire de société."
+},
+{
+"partie": "13",
+"page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+"index": 57,
+"libelle": "Affecter",
+"decision": "hors",
+"cible_hors": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+"au_plus_proche": false,
+"raison": "« Affecter » sur une opération à affecter ouvre la fenêtre « Affecter une opération » du même compte (Inès B.), dessinée en partie 16 ; la page proposée par le moteur (F16.12) est celle d’un propriétaire de société."
+},
+{
+"partie": "14",
+"page": "R14.1-avant-votre-lien",
+"index": 44,
+"libelle": "Traitées 3",
+"decision": "affichage",
+"raison": "« Traitées 3 » est l’onglet d’état du suivi des pièces : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "R14.1-avant-votre-lien",
+"index": 52,
+"libelle": "TK-HTL-2026-009001",
+"decision": "page",
+"cible": "R14.1-fenetre-encaissements",
+"au_plus_proche": false,
+"raison": "Le numéro d’une carte « Encaissement » ouvre la fenêtre des encaissements du jour, en lecture (comme pour le ticket TK-NTE de la page jumelle du suivi) ; même compte, cabinet-hors-des-etablissements.md l. 20 et l. 26."
+},
+{
+"partie": "14",
+"page": "R14.1-avant-votre-lien",
+"index": 53,
+"libelle": "F-2026-0302",
+"decision": "page",
+"cible": "R14.1-fenetre-facture-d-achat",
+"au_plus_proche": false,
+"raison": "Le numéro d’une carte « Facture d’achat » du suivi ouvre la fenêtre de la facture d’achat, en lecture, avec « Marquer traitée » et « Poser une question » ; même compte."
+},
+{
+"partie": "14",
+"page": "R14.1-avant-votre-lien",
+"index": 54,
+"libelle": "F-2026-0301",
+"decision": "page",
+"cible": "R14.1-fenetre-facture-d-achat",
+"au_plus_proche": false,
+"raison": "Le numéro d’une carte « Facture d’achat » du suivi ouvre la fenêtre de la facture d’achat, en lecture, avec « Marquer traitée » et « Poser une question » ; même compte."
+},
+{
+"partie": "14",
+"page": "R14.1-journal-clotures",
+"index": 57,
+"libelle": "TK-PAR-2027-008972",
+"decision": "page",
+"cible": "R14.1-ticket-ouvert",
+"au_plus_proche": false,
+"raison": "Le numéro d’un ticket de la liste d’une clôture ouvre le ticket en lecture (lignes, mode de paiement, PDF) : même page que pour TK-PAR-2027-008971 de la même liste ; même compte (Claire D.)."
+},
+{
+"partie": "14",
+"page": "R14.1-journal-clotures",
+"index": 58,
+"libelle": "TK-PAR-2027-008973",
+"decision": "page",
+"cible": "R14.1-ticket-ouvert",
+"au_plus_proche": false,
+"raison": "Le numéro d’un ticket de la liste d’une clôture ouvre le ticket en lecture (lignes, mode de paiement, PDF) : même page que pour TK-PAR-2027-008971 de la même liste ; même compte (Claire D.)."
+},
+{
+"partie": "14",
+"page": "R14.1-journal-clotures",
+"index": 59,
+"libelle": "TK-PAR-2027-008974",
+"decision": "page",
+"cible": "R14.1-ticket-ouvert",
+"au_plus_proche": false,
+"raison": "Le numéro d’un ticket de la liste d’une clôture ouvre le ticket en lecture (lignes, mode de paiement, PDF) : même page que pour TK-PAR-2027-008971 de la même liste ; même compte (Claire D.)."
+},
+{
+"partie": "14",
+"page": "R14.1-mois-par-mois",
+"index": 48,
+"libelle": "Espèces 9 862,30 €",
+"decision": "page",
+"cible": "R14.1-journal-encaissements",
+"au_plus_proche": false,
+"raison": "La tuile d’un mode de paiement du « Mois par mois » mène au journal « Encaissements », qui se filtre par mode (Espèces, Carte bancaire, Virement, Chèque) ; la fenêtre dessinée ne montre que la carte bancaire ; cabinet-hors-des-etablissements.md l. 26 ; même compte."
+},
+{
+"partie": "14",
+"page": "R14.1-mois-par-mois",
+"index": 49,
+"libelle": "Virement 7 231,20 €",
+"decision": "page",
+"cible": "R14.1-journal-encaissements",
+"au_plus_proche": false,
+"raison": "La tuile d’un mode de paiement du « Mois par mois » mène au journal « Encaissements », qui se filtre par mode (Espèces, Carte bancaire, Virement, Chèque) ; la fenêtre dessinée ne montre que la carte bancaire ; cabinet-hors-des-etablissements.md l. 26 ; même compte."
+},
+{
+"partie": "14",
+"page": "R14.1-mois-par-mois",
+"index": 50,
+"libelle": "Chèque 1 612,00 €",
+"decision": "page",
+"cible": "R14.1-journal-encaissements",
+"au_plus_proche": false,
+"raison": "La tuile d’un mode de paiement du « Mois par mois » mène au journal « Encaissements », qui se filtre par mode (Espèces, Carte bancaire, Virement, Chèque) ; la fenêtre dessinée ne montre que la carte bancaire ; cabinet-hors-des-etablissements.md l. 26 ; même compte."
+},
+{
+"partie": "14",
+"page": "R14.1-mois-sans-piece",
+"index": 44,
+"libelle": "Traitées 0",
+"decision": "affichage",
+"raison": "« Traitées 0 » est l’onglet d’état du suivi des pièces : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "R14.1-role-assistante",
+"index": 39,
+"libelle": "Traitées 0",
+"decision": "affichage",
+"raison": "« Traitées 0 » est l’onglet d’état du suivi des pièces : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "R14.1-role-assistante",
+"index": 49,
+"libelle": "F-2027-0413",
+"decision": "page",
+"au_plus_proche": true,
+"raison": "Le numéro d’une carte « Charge » du suivi ouvre la pièce de la charge, lue en lecture ; l’assistante lit encore la pièce d’une charge (charges-et-tva.md l. 20) ; l’écran n’est dessiné que pour l’expert-comptable déclaré (même côté : cabinet), au plus proche. (Claude : la lecture de la pièce d’une charge dessinée côté cabinet, W25a)",
+"cible": "R14.2-apercu-piece-charge"
+},
+{
+"partie": "14",
+"page": "R14.1-role-assistante",
+"index": 51,
+"libelle": "F-2027-0412",
+"decision": "page",
+"au_plus_proche": true,
+"raison": "Le numéro d’une carte « Charge » du suivi ouvre la pièce de la charge, lue en lecture ; l’assistante lit encore la pièce d’une charge (charges-et-tva.md l. 20) ; l’écran n’est dessiné que pour l’expert-comptable déclaré (même côté : cabinet), au plus proche. (Claude : la lecture de la pièce d’une charge dessinée côté cabinet, W25a)",
+"cible": "R14.2-apercu-piece-charge"
+},
+{
+"partie": "14",
+"page": "R14.1-role-assistante",
+"index": 53,
+"libelle": "F-2027-0398",
+"decision": "page",
+"au_plus_proche": true,
+"raison": "Le numéro d’une carte « Charge » du suivi ouvre la pièce de la charge, lue en lecture ; l’assistante lit encore la pièce d’une charge (charges-et-tva.md l. 20) ; l’écran n’est dessiné que pour l’expert-comptable déclaré (même côté : cabinet), au plus proche. (Claude : la lecture de la pièce d’une charge dessinée côté cabinet, W25a)",
+"cible": "R14.2-apercu-piece-charge"
+},
+{
+"partie": "14",
+"page": "R14.1-suivi-des-pieces",
+"index": 44,
+"libelle": "Traitées 2",
+"decision": "affichage",
+"raison": "« Traitées 2 » est l’onglet d’état du suivi des pièces : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "R14.1-suivi-des-pieces",
+"index": 73,
+"libelle": "RB-NTE-2027-0412",
+"decision": "a_dessiner",
+"ecran": "Fenêtre « Paiement du rachat » RB-NTE-2027-0412 ouverte depuis le suivi des pièces, en lecture seule : montant 210,00 €, mode (espèces), date, référence, caisse CA-ESP-NTE et sa clôture, l’état « À traiter » avec « Marquer traitée » et « Poser une question » (cabinet-hors-des-etablissements.md l. 20).",
+"raison": "La carte « Paiement du rachat » RB-NTE-2027-0412 s’ouvre comme une pièce d’achat (cabinet-hors-des-etablissements.md l. 20) ; la fenêtre « Rachat » ne montre pas le paiement et aucune page ne montre cette fenêtre."
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-plusieurs",
+"index": 44,
+"libelle": "Traitées 2",
+"decision": "affichage",
+"raison": "« Traitées 2 » est l’onglet d’état du suivi des pièces derrière la fenêtre : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-plusieurs",
+"index": 73,
+"libelle": "RB-NTE-2027-0412",
+"decision": "a_dessiner",
+"ecran": "Fenêtre « Paiement du rachat » RB-NTE-2027-0412 ouverte depuis le suivi des pièces, en lecture seule : montant 210,00 €, mode (espèces), date, référence, caisse CA-ESP-NTE et sa clôture, l’état « À traiter » avec « Marquer traitée » et « Poser une question » (cabinet-hors-des-etablissements.md l. 20).",
+"raison": "La carte « Paiement du rachat » RB-NTE-2027-0412 du suivi derrière la fenêtre s’ouvre comme une pièce d’achat (cabinet-hors-des-etablissements.md l. 20) ; aucune page ne montre ce paiement."
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question",
+"index": 44,
+"libelle": "Traitées 2",
+"decision": "affichage",
+"raison": "« Traitées 2 » est l’onglet d’état du suivi des pièces derrière la fenêtre : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question",
+"index": 73,
+"libelle": "RB-NTE-2027-0412",
+"decision": "a_dessiner",
+"ecran": "Fenêtre « Paiement du rachat » RB-NTE-2027-0412 ouverte depuis le suivi des pièces, en lecture seule : montant 210,00 €, mode (espèces), date, référence, caisse CA-ESP-NTE et sa clôture, l’état « À traiter » avec « Marquer traitée » et « Poser une question » (cabinet-hors-des-etablissements.md l. 20).",
+"raison": "La carte « Paiement du rachat » RB-NTE-2027-0412 du suivi derrière la fenêtre s’ouvre comme une pièce d’achat (cabinet-hors-des-etablissements.md l. 20) ; aucune page ne montre ce paiement."
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-texte-manquant",
+"index": 44,
+"libelle": "Traitées 2",
+"decision": "affichage",
+"raison": "« Traitées 2 » est l’onglet d’état du suivi des pièces derrière la fenêtre : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-texte-manquant",
+"index": 73,
+"libelle": "RB-NTE-2027-0412",
+"decision": "a_dessiner",
+"ecran": "Fenêtre « Paiement du rachat » RB-NTE-2027-0412 ouverte depuis le suivi des pièces, en lecture seule : montant 210,00 €, mode (espèces), date, référence, caisse CA-ESP-NTE et sa clôture, l’état « À traiter » avec « Marquer traitée » et « Poser une question » (cabinet-hors-des-etablissements.md l. 20).",
+"raison": "La carte « Paiement du rachat » RB-NTE-2027-0412 du suivi derrière la fenêtre s’ouvre comme une pièce d’achat (cabinet-hors-des-etablissements.md l. 20) ; aucune page ne montre ce paiement."
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-apres",
+"index": 44,
+"libelle": "Traitées 2",
+"decision": "affichage",
+"raison": "« Traitées 2 » est l’onglet d’état du suivi des pièces derrière la fenêtre : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "R14.1-fenetre-poser-une-question-apres",
+"index": 72,
+"libelle": "RB-NTE-2027-0412",
+"decision": "a_dessiner",
+"ecran": "Fenêtre « Paiement du rachat » RB-NTE-2027-0412 ouverte depuis le suivi des pièces, en lecture seule : montant 210,00 €, mode (espèces), date, référence, caisse CA-ESP-NTE et sa clôture, l’état « À traiter » avec « Marquer traitée » et « Poser une question » (cabinet-hors-des-etablissements.md l. 20).",
+"raison": "La carte « Paiement du rachat » RB-NTE-2027-0412 du suivi derrière la fenêtre s’ouvre comme une pièce d’achat (cabinet-hors-des-etablissements.md l. 20) ; aucune page ne montre ce paiement."
+},
+{
+"partie": "14",
+"page": "R14.2-fenetre-charges-d-une-case",
+"index": 203,
+"libelle": "FE-27-4410.xml",
+"decision": "page",
+"au_plus_proche": true,
+"raison": "« FE-27-4410.xml » dans la fenêtre d’une case de charges ouvre la pièce de la charge (même geste que « Voir la pièce » des charges) ; l’écran est dessiné pour l’expert-comptable déclaré (même côté : cabinet), au plus proche ; la page du moteur (10:N10.1…) est celle d’une société. (Claude : la lecture de la pièce d’une charge dessinée côté cabinet, W25a)",
+"cible": "R14.2-apercu-piece-charge"
+},
+{
+"partie": "14",
+"page": "R14.2-fenetre-charges-d-une-case",
+"index": 207,
+"libelle": "Supprimer",
+"decision": "hors",
+"cible_hors": "17:N17.12-suppression-charge-confirmation",
+"au_plus_proche": true,
+"raison": "« Supprimer » une charge « à valider » ouvre la confirmation de suppression (charges-et-tva.md l. 46), dessinée pour l’expert-comptable déclaré (même côté : cabinet), au plus proche ; la page du moteur (10:N10.1…) est celle d’une société."
+},
+{
+"partie": "14",
+"page": "E14.1-menu-du-compte-expert-comptable-declare",
+"index": 12,
+"libelle": "Factures reçues",
+"decision": "laisser",
+"raison": "L’expert-comptable déclaré n’a pas d’entrée « Factures reçues » (ecrans.md l. 99) : le menu de cette page garde l’ancien libellé que N14.1 a retiré ; il faut corriger le menu, non relier l’entrée."
+},
+{
+"partie": "14",
+"page": "E14.1-menu-du-compte-expert-comptable-declare",
+"index": 13,
+"libelle": "Paie",
+"decision": "hors",
+"cible_hors": "18:N18.5-expert-comptable-remunerations",
+"au_plus_proche": false,
+"raison": "« Paie » est l’ancien nom de l’entrée que l’expert-comptable déclaré ouvre « Rémunérations » (cabinets.md l. 84) : page « Rémunérations » du même compte (Jean P.)."
+},
+{
+"partie": "14",
+"page": "E14.1-menu-du-compte-expert-comptable-declare",
+"index": 14,
+"libelle": "Juridique",
+"decision": "hors",
+"cible_hors": "18:N18.6-expert-comptable-associes-et-reglages",
+"au_plus_proche": false,
+"raison": "« Juridique » est l’ancien nom de l’entrée que l’expert-comptable déclaré ouvre « Associés et dividendes » (cabinets.md l. 84) : page « Associés et dividendes » du même compte (Jean P.)."
+},
+{
+"partie": "14",
+"page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+"index": 12,
+"libelle": "Factures reçues",
+"decision": "laisser",
+"raison": "L’expert-comptable déclaré n’a pas d’entrée « Factures reçues » (ecrans.md l. 99) : le menu de cette page garde l’ancien libellé que N14.1 a retiré ; il faut corriger le menu, non relier l’entrée."
+},
+{
+"partie": "14",
+"page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+"index": 13,
+"libelle": "Paie",
+"decision": "hors",
+"cible_hors": "18:N18.5-expert-comptable-remunerations",
+"au_plus_proche": false,
+"raison": "« Paie » est l’ancien nom de l’entrée que l’expert-comptable déclaré ouvre « Rémunérations » (cabinets.md l. 84) : page « Rémunérations » du même compte (Jean P.)."
+},
+{
+"partie": "14",
+"page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+"index": 14,
+"libelle": "Juridique",
+"decision": "hors",
+"cible_hors": "18:N18.6-expert-comptable-associes-et-reglages",
+"au_plus_proche": false,
+"raison": "« Juridique » est l’ancien nom de l’entrée que l’expert-comptable déclaré ouvre « Associés et dividendes » (cabinets.md l. 84) : page « Associés et dividendes » du même compte (Jean P.)."
+},
+{
+"partie": "14",
+"page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+"index": 12,
+"libelle": "Factures reçues",
+"decision": "laisser",
+"raison": "L’expert-comptable déclaré n’a pas d’entrée « Factures reçues » (ecrans.md l. 99) : le menu de cette page garde l’ancien libellé que N14.1 a retiré ; il faut corriger le menu, non relier l’entrée."
+},
+{
+"partie": "14",
+"page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+"index": 13,
+"libelle": "Paie",
+"decision": "hors",
+"cible_hors": "18:N18.5-expert-comptable-remunerations",
+"au_plus_proche": false,
+"raison": "« Paie » est l’ancien nom de l’entrée que l’expert-comptable déclaré ouvre « Rémunérations » (cabinets.md l. 84) : page « Rémunérations » du même compte (Jean P.)."
+},
+{
+"partie": "14",
+"page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+"index": 14,
+"libelle": "Juridique",
+"decision": "hors",
+"cible_hors": "18:N18.6-expert-comptable-associes-et-reglages",
+"au_plus_proche": false,
+"raison": "« Juridique » est l’ancien nom de l’entrée que l’expert-comptable déclaré ouvre « Associés et dividendes » (cabinets.md l. 84) : page « Associés et dividendes » du même compte (Jean P.)."
+},
+{
+"partie": "14",
+"page": "E14.2-noter-une-ca3",
+"index": 24,
+"libelle": "Noter la CA3",
+"decision": "a_dessiner",
+"ecran": "Page « TVA » de la société lue par l’expert-comptable déclaré (Jean P., Cabinet Voisin) après « Noter la CA3 » : la CA3 notée avec sa date de dépôt, le montant payé et le crédit à reporter, « CA3 notée par Jean P., expert-comptable déclaré », avec son menu (declaration-de-tva.md l. 52).",
+"raison": "« Noter la CA3 » enregistre la CA3 déposée ; l’état d’après (CA3 notée par l’expert-comptable déclaré) n’est dessiné que pour le propriétaire de la société (E17.1, côté société), jamais pour Jean P. ; un lien du cabinet vers la société est interdit."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-journaux",
+"index": 27,
+"libelle": "RB-NTE-2027-0412",
+"decision": "page",
+"cible": "N14.1-ventes-et-achats-piece-ouverte",
+"au_plus_proche": false,
+"raison": "Le numéro d’un rachat du journal « Achats » ouvre la fenêtre du rachat avec son bon et le fil des questions : page du même compte (Jean P.), cabinet-hors-des-etablissements.md l. 20."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-journaux",
+"index": 28,
+"libelle": "F-2027-0988",
+"decision": "page",
+"cible": "R14.1-fenetre-piece-en-question",
+"au_plus_proche": true,
+"raison": "Le numéro de F-2027-0988 ouvre la fenêtre de la facture d’achat qui porte une question au client ; dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-journaux",
+"index": 29,
+"libelle": "RB-NTE-2027-0413",
+"decision": "page",
+"cible": "N14.1-ventes-et-achats-piece-ouverte",
+"au_plus_proche": false,
+"raison": "Le numéro d’un rachat du journal « Achats » ouvre la fenêtre du rachat avec son bon et le fil des questions : page du même compte (Jean P.)."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-journaux",
+"index": 30,
+"libelle": "RB-NTE-2027-0415",
+"decision": "page",
+"cible": "N14.1-ventes-et-achats-piece-ouverte",
+"au_plus_proche": false,
+"raison": "RB-NTE-2027-0415 est le rachat que cette page du même compte (Jean P.) montre ouvert, avec le bon et le fil des questions."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-journaux",
+"index": 31,
+"libelle": "DV-NTE-2027-0031",
+"decision": "page",
+"cible": "R14.1-fenetre-facture-d-achat",
+"au_plus_proche": true,
+"raison": "Le numéro d’une facture du dépôt-vente ouvre la fenêtre de la facture d’achat (contrat de dépôt lu avec la pièce, cabinet-hors-des-etablissements.md l. 20) ; même cible que sur le journal « Achats » d’Inès B. (cabinet, au plus proche)."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-journaux",
+"index": 32,
+"libelle": "DV-NTE-2027-0032",
+"decision": "page",
+"cible": "R14.1-fenetre-facture-d-achat",
+"au_plus_proche": true,
+"raison": "Le numéro d’une facture du dépôt-vente ouvre la fenêtre de la facture d’achat (contrat de dépôt lu avec la pièce, cabinet-hors-des-etablissements.md l. 20) ; même cible que sur le journal « Achats » d’Inès B. (cabinet, au plus proche)."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-journaux",
+"index": 33,
+"libelle": "AV-2027-0044",
+"decision": "page",
+"cible": "R14.1-fenetre-facture-d-achat",
+"au_plus_proche": true,
+"raison": "Le numéro d’un avoir fournisseur ouvre la fenêtre de la pièce d’achat ; même cible que sur le journal « Achats » d’Inès B. (cabinet, au plus proche)."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-journaux",
+"index": 34,
+"libelle": "F-2027-1011",
+"decision": "page",
+"cible": "R14.1-fenetre-facture-d-achat-piece-manquante",
+"au_plus_proche": true,
+"raison": "Le numéro de F-2027-1011 ouvre la fenêtre de la facture d’achat sans fichier (« Pièce jointe manquante ») ; dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-suivi-des-pieces",
+"index": 22,
+"libelle": "Traitées 2",
+"decision": "affichage",
+"raison": "« Traitées 2 » est l’onglet d’état du suivi des pièces : il filtre la liste sans changer d’écran."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-suivi-des-pieces",
+"index": 34,
+"libelle": "TK-NTE-2027-008041",
+"decision": "page",
+"cible": "R14.1-fenetre-encaissements",
+"au_plus_proche": true,
+"raison": "Le numéro d’une carte « Encaissement » ouvre la fenêtre des encaissements, en lecture ; dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-suivi-des-pieces",
+"index": 37,
+"libelle": "DV-NTE-2027-0031",
+"decision": "page",
+"cible": "R14.1-fenetre-facture-d-achat",
+"au_plus_proche": true,
+"raison": "Le numéro d’une facture du dépôt-vente ouvre la fenêtre de la facture d’achat ; dessinée pour Inès B. (cabinet, au plus proche)."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-suivi-des-pieces",
+"index": 40,
+"libelle": "RB-NTE-2027-0415",
+"decision": "page",
+"cible": "N14.1-ventes-et-achats-piece-ouverte",
+"au_plus_proche": false,
+"raison": "RB-NTE-2027-0415 est le rachat que la page « pièce ouverte » du même compte (Jean P.) montre, avec le bon et le fil des questions."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-suivi-des-pieces",
+"index": 43,
+"libelle": "F-2027-0988",
+"decision": "page",
+"cible": "R14.1-fenetre-piece-en-question",
+"au_plus_proche": true,
+"raison": "Le numéro de F-2027-0988 (réponse reçue le 02/12) ouvre la fenêtre de la pièce en question ; dessinée pour Inès B. (cabinet, au plus proche)."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-suivi-des-pieces",
+"index": 45,
+"libelle": "RB-NTE-2027-0412",
+"decision": "page",
+"cible": "N14.1-ventes-et-achats-piece-ouverte",
+"au_plus_proche": false,
+"raison": "Le numéro d’un rachat ouvre la fenêtre du rachat avec son bon et le fil des questions : page du même compte (Jean P.)."
+},
+{
+"partie": "14",
+"page": "N14.1-ventes-et-achats-suivi-des-pieces",
+"index": 48,
+"libelle": "RB-NTE-2027-0412",
+"decision": "a_dessiner",
+"ecran": "Fenêtre « Paiement du rachat » RB-NTE-2027-0412 ouverte depuis le suivi des pièces, en lecture seule : montant 210,00 €, mode (espèces), date, référence, caisse CA-ESP-NTE et sa clôture, l’état « À traiter » avec « Marquer traitée » et « Poser une question » (cabinet-hors-des-etablissements.md l. 20).",
+"raison": "La carte « Paiement du rachat » RB-NTE-2027-0412 s’ouvre comme une pièce d’achat (cabinet-hors-des-etablissements.md l. 20) ; aucune page ne montre ce paiement (la fenêtre « Rachat » ne le montre pas)."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 26,
+"libelle": "Fiche",
+"decision": "affichage",
+"raison": "Onglet de la vue miroir « Le dossier vu par le cabinet », lue par l’administrateur : un onglet de la même page, comme sur la page jumelle de R. Lambert (F15.7-098-administrateur) ; comptes-et-equipe.md l. 66."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 27,
+"libelle": "Pièces",
+"decision": "affichage",
+"raison": "Onglet de la vue miroir « Le dossier vu par le cabinet », lue par l’administrateur : un onglet de la même page, comme sur la page jumelle de R. Lambert (F15.7-098-administrateur) ; comptes-et-equipe.md l. 66."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 28,
+"libelle": "Charges",
+"decision": "affichage",
+"raison": "Onglet de la vue miroir « Le dossier vu par le cabinet », lue par l’administrateur : un onglet de la même page, comme sur la page jumelle de R. Lambert (F15.7-098-administrateur) ; comptes-et-equipe.md l. 66."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 29,
+"libelle": "Banque",
+"decision": "affichage",
+"raison": "Onglet de la vue miroir « Le dossier vu par le cabinet », lue par l’administrateur : un onglet de la même page, comme sur la page jumelle de R. Lambert (F15.7-098-administrateur) ; comptes-et-equipe.md l. 66."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 30,
+"libelle": "Écritures",
+"decision": "affichage",
+"raison": "Onglet de la vue miroir « Le dossier vu par le cabinet », lue par l’administrateur : un onglet de la même page, comme sur la page jumelle de R. Lambert (F15.7-098-administrateur) ; comptes-et-equipe.md l. 66."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 31,
+"libelle": "Comptes",
+"decision": "affichage",
+"raison": "Onglet de la vue miroir « Le dossier vu par le cabinet », lue par l’administrateur : un onglet de la même page, comme sur la page jumelle de R. Lambert (F15.7-098-administrateur) ; comptes-et-equipe.md l. 66."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 32,
+"libelle": "TVA",
+"decision": "affichage",
+"raison": "Onglet de la vue miroir « Le dossier vu par le cabinet », lue par l’administrateur : un onglet de la même page, comme sur la page jumelle de R. Lambert (F15.7-098-administrateur) ; comptes-et-equipe.md l. 66."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 33,
+"libelle": "Contrôles",
+"decision": "hors",
+"cible_hors": "17:N17.17-revision-vue-par-la-societe",
+"au_plus_proche": true,
+"raison": "L’onglet « Contrôles » de la vue miroir montre la révision lue par la société (méthodes-du-cabinet.md l. 55) : page dessinée pour le propriétaire d’une autre société, même côté, au plus proche."
+},
+{
+"partie": "15",
+"page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+"index": 34,
+"libelle": "Juridique",
+"decision": "affichage",
+"raison": "Onglet de la vue miroir « Le dossier vu par le cabinet », lue par l’administrateur : un onglet de la même page, comme sur la page jumelle de R. Lambert (F15.7-098-administrateur) ; comptes-et-equipe.md l. 66."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-apres",
+"index": 45,
+"libelle": "Descendre",
+"decision": "affichage",
+"raison": "« Descendre » change l’ordre des règles dans la liste (même geste que sur « Règles du dossier ») : affichage seul."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-apres",
+"index": 50,
+"libelle": "Désactiver",
+"decision": "affichage",
+"raison": "« Désactiver » sur la liste des règles du dossier : même geste que sur la page « Règles du dossier » (geste d’affichage de la liste)."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+"index": 43,
+"libelle": "Valider les 4 propositions prêtes",
+"decision": "page",
+"cible": "N16.3-liste-apres-validation-lot-propositions-pretes",
+"au_plus_proche": true,
+"raison": "« Valider les 4 propositions prêtes » valide le lot (methodes-du-cabinet.md l. 30) ; même cible que le même bouton de la banque d’Inès B. (R16.4), au plus proche ; la page montrée est celle des pièces, la banque après lot n’est pas dessinée."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+"index": 52,
+"libelle": "Valider",
+"decision": "page",
+"cible": "N16.4-banque-apres-validation-proposition-affectation",
+"au_plus_proche": true,
+"raison": "« Valider » une proposition d’affectation passe l’opération en « Affectées » : page de la banque après validation, dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+"index": 54,
+"libelle": "Valider",
+"decision": "page",
+"cible": "N16.4-banque-apres-validation-proposition-affectation",
+"au_plus_proche": true,
+"raison": "« Valider » une proposition d’affectation passe l’opération en « Affectées » : page de la banque après validation, dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+"index": 62,
+"libelle": "Classer",
+"decision": "page",
+"cible": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+"au_plus_proche": true,
+"raison": "« Classer » sort une opération du compte d’attente 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40) : page dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+"index": 63,
+"libelle": "Classer",
+"decision": "page",
+"cible": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+"au_plus_proche": true,
+"raison": "« Classer » sort une opération du compte d’attente 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40) : page dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+"index": 64,
+"libelle": "Ouvrir",
+"decision": "page",
+"cible": "F16.17-banque-etat-de-rapprochement",
+"au_plus_proche": true,
+"raison": "« Ouvrir » un état arrêté mène à l’état de rapprochement de la banque du dossier, dessiné pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+"index": 65,
+"libelle": "Ouvrir",
+"decision": "page",
+"cible": "F16.17-banque-etat-de-rapprochement",
+"au_plus_proche": true,
+"raison": "« Ouvrir » un état arrêté mène à l’état de rapprochement de la banque du dossier, dessiné pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-banque-regle-du-dossier-creee",
+"index": 43,
+"libelle": "Valider les 4 propositions prêtes",
+"decision": "page",
+"cible": "N16.3-liste-apres-validation-lot-propositions-pretes",
+"au_plus_proche": true,
+"raison": "« Valider les 4 propositions prêtes » valide le lot (methodes-du-cabinet.md l. 30) ; même cible que le même bouton de la banque d’Inès B. (R16.4), au plus proche ; la page montrée est celle des pièces, la banque après lot n’est pas dessinée."
+},
+{
+"partie": "16",
+"page": "N16.12-banque-regle-du-dossier-creee",
+"index": 52,
+"libelle": "Valider",
+"decision": "page",
+"cible": "N16.4-banque-apres-validation-proposition-affectation",
+"au_plus_proche": true,
+"raison": "« Valider » une proposition d’affectation passe l’opération en « Affectées » : page de la banque après validation, dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-banque-regle-du-dossier-creee",
+"index": 54,
+"libelle": "Valider",
+"decision": "page",
+"cible": "N16.4-banque-apres-validation-proposition-affectation",
+"au_plus_proche": true,
+"raison": "« Valider » une proposition d’affectation passe l’opération en « Affectées » : page de la banque après validation, dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-banque-regle-du-dossier-creee",
+"index": 62,
+"libelle": "Classer",
+"decision": "page",
+"cible": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+"au_plus_proche": true,
+"raison": "« Classer » sort une opération du compte d’attente 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40) : page dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-banque-regle-du-dossier-creee",
+"index": 63,
+"libelle": "Classer",
+"decision": "page",
+"cible": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+"au_plus_proche": true,
+"raison": "« Classer » sort une opération du compte d’attente 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40) : page dessinée pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-banque-regle-du-dossier-creee",
+"index": 64,
+"libelle": "Ouvrir",
+"decision": "page",
+"cible": "F16.17-banque-etat-de-rapprochement",
+"au_plus_proche": true,
+"raison": "« Ouvrir » un état arrêté mène à l’état de rapprochement de la banque du dossier, dessiné pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.12-banque-regle-du-dossier-creee",
+"index": 65,
+"libelle": "Ouvrir",
+"decision": "page",
+"cible": "F16.17-banque-etat-de-rapprochement",
+"au_plus_proche": true,
+"raison": "« Ouvrir » un état arrêté mène à l’état de rapprochement de la banque du dossier, dessiné pour Inès B. (même côté : cabinet), au plus proche."
+},
+{
+"partie": "16",
+"page": "N16.7-plan-standard-du-cabinet",
+"index": 35,
+"libelle": "Ajouter une subdivision",
+"decision": "page",
+"cible": "N16.7-fenetre-ajouter-subdivision-plan-standard",
+"au_plus_proche": false,
+"raison": "« Ajouter une subdivision » ouvre la fenêtre du même nom du plan standard du cabinet (même compte)."
+},
+{
+"partie": "16",
+"page": "N16.7-plan-standard-du-cabinet",
+"index": 40,
+"libelle": "Désigner un compte",
+"decision": "page",
+"cible": "N16.7-fenetre-designer-compte-plan-standard",
+"au_plus_proche": false,
+"raison": "« Désigner un compte » ouvre la même fenêtre que « Désigner un autre compte » des autres lignes du plan standard (même compte)."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-seuils-de-revision",
+"index": 58,
+"libelle": "Désactiver",
+"decision": "page",
+"cible": "N16.7-cycles-de-revision-apres",
+"au_plus_proche": false,
+"raison": "« Désactiver » le dernier cycle de la liste : même résultat que pour les autres cycles (cycle désactivé avec « Réactiver »), methodes-du-cabinet.md l. 33 à 36 ; même compte."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-seuils-de-revision-refus",
+"index": 58,
+"libelle": "Désactiver",
+"decision": "page",
+"cible": "N16.7-cycles-de-revision-apres",
+"au_plus_proche": false,
+"raison": "« Désactiver » le dernier cycle de la liste : même résultat que pour les autres cycles (cycle désactivé avec « Réactiver »), methodes-du-cabinet.md l. 33 à 36 ; même compte."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-cycle-de-revision",
+"index": 13,
+"libelle": "Portefeuille",
+"decision": "hors",
+"cible_hors": "13:N13.6-portefeuille-proprietaire",
+"au_plus_proche": false,
+"raison": "L’entrée « Portefeuille » du menu de Claire D. mène à son portefeuille, comme sur les autres pages de ce compte (N16.7-cycles-de-revision)."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-cycle-de-revision",
+"index": 58,
+"libelle": "Désactiver",
+"decision": "page",
+"cible": "N16.7-cycles-de-revision-apres",
+"au_plus_proche": false,
+"raison": "« Désactiver » le dernier cycle de la liste : même résultat que pour les autres cycles (cycle désactivé avec « Réactiver »), methodes-du-cabinet.md l. 33 à 36 ; même compte."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-cycle-de-revision-apres",
+"index": 58,
+"libelle": "Désactiver",
+"decision": "page",
+"cible": "N16.7-cycles-de-revision-apres",
+"au_plus_proche": false,
+"raison": "« Désactiver » le dernier cycle de la liste : même résultat que pour les autres cycles (cycle désactivé avec « Réactiver »), methodes-du-cabinet.md l. 33 à 36 ; même compte."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-cycle-de-revision-refus-racine",
+"index": 13,
+"libelle": "Portefeuille",
+"decision": "hors",
+"cible_hors": "13:N13.6-portefeuille-proprietaire",
+"au_plus_proche": false,
+"raison": "L’entrée « Portefeuille » du menu de Claire D. mène à son portefeuille, comme sur les autres pages de ce compte (N16.7-cycles-de-revision)."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-cycle-de-revision-refus-racine",
+"index": 58,
+"libelle": "Désactiver",
+"decision": "page",
+"cible": "N16.7-cycles-de-revision-apres",
+"au_plus_proche": false,
+"raison": "« Désactiver » le dernier cycle de la liste : même résultat que pour les autres cycles (cycle désactivé avec « Réactiver »), methodes-du-cabinet.md l. 33 à 36 ; même compte."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-cycle-de-revision-refus-version",
+"index": 13,
+"libelle": "Portefeuille",
+"decision": "hors",
+"cible_hors": "13:N13.6-portefeuille-proprietaire",
+"au_plus_proche": false,
+"raison": "L’entrée « Portefeuille » du menu de Claire D. mène à son portefeuille, comme sur les autres pages de ce compte (N16.7-cycles-de-revision)."
+},
+{
+"partie": "16",
+"page": "N16.7-fenetre-cycle-de-revision-refus-version",
+"index": 58,
+"libelle": "Désactiver",
+"decision": "page",
+"cible": "N16.7-cycles-de-revision-apres",
+"au_plus_proche": false,
+"raison": "« Désactiver » le dernier cycle de la liste : même résultat que pour les autres cycles (cycle désactivé avec « Réactiver »), methodes-du-cabinet.md l. 33 à 36 ; même compte."
+},
+{
+"partie": "16",
+"page": "N16.7-cycles-de-revision-avec-caisse",
+"index": 58,
+"libelle": "Désactiver",
+"decision": "page",
+"cible": "N16.7-cycles-de-revision-apres",
+"au_plus_proche": false,
+"raison": "« Désactiver » le dernier cycle de la liste : même résultat que pour les autres cycles (cycle désactivé avec « Réactiver »), methodes-du-cabinet.md l. 33 à 36 ; même compte."
+},
+{
+"partie": "17",
+"page": "R17.1-tva-accord-donne",
+"index": 41,
+"libelle": "Télétransmettre",
+"decision": "page",
+"cible": "R17.1-tva-teletransmise",
+"au_plus_proche": false,
+"raison": "« Télétransmettre » (chef de mission, après l’accord du client, declaration-de-tva.md l. 27) mène à l’état « CA3 télétransmise et accusée » du même compte (Paul R.)."
+},
+{
+"partie": "17",
+"page": "R17.1-tva-dossier-non-lie",
+"index": 26,
+"libelle": "Mon temps",
+"decision": "a_dessiner",
+"ecran": "Page « Mon temps » vue par Claire D., propriétaire du cabinet : sa saisie du temps passé par dossier et sa semaine, même écran que « Mon temps · saisie et semaine » d’Inès B. (N17.4), avec le menu du propriétaire du cabinet (equipe-du-cabinet.md l. 43).",
+"raison": "L’entrée « Mon temps » du menu de la propriétaire du cabinet n’a pas d’écran à son nom : « Mon temps » n’est dessiné que pour Inès B. (membre du cabinet), et une entrée de menu ne mène qu’à un compte de la même sorte."
+},
+{
+"partie": "17",
+"page": "R17.1-tva-noter-le-depot",
+"index": 26,
+"libelle": "Mon temps",
+"decision": "a_dessiner",
+"ecran": "Page « Mon temps » vue par Claire D., propriétaire du cabinet : sa saisie du temps passé par dossier et sa semaine, même écran que « Mon temps · saisie et semaine » d’Inès B. (N17.4), avec le menu du propriétaire du cabinet (equipe-du-cabinet.md l. 43).",
+"raison": "L’entrée « Mon temps » du menu de la propriétaire du cabinet n’a pas d’écran à son nom : « Mon temps » n’est dessiné que pour Inès B. (membre du cabinet), et une entrée de menu ne mène qu’à un compte de la même sorte."
+},
+{
+"partie": "17",
+"page": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+"index": 26,
+"libelle": "Mon temps",
+"decision": "a_dessiner",
+"ecran": "Page « Mon temps » vue par Claire D., propriétaire du cabinet : sa saisie du temps passé par dossier et sa semaine, même écran que « Mon temps · saisie et semaine » d’Inès B. (N17.4), avec le menu du propriétaire du cabinet (equipe-du-cabinet.md l. 43).",
+"raison": "L’entrée « Mon temps » du menu de la propriétaire du cabinet n’a pas d’écran à son nom : « Mon temps » n’est dessiné que pour Inès B. (membre du cabinet), et une entrée de menu ne mène qu’à un compte de la même sorte."
+},
+{
+"partie": "17",
+"page": "E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare",
+"index": 19,
+"libelle": "Modifier",
+"decision": "page",
+"cible": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+"au_plus_proche": true,
+"raison": "« Modifier » dans le tableau du crédit de TVA de départ ouvre la même saisie que « Modifier » de l’en-tête (page voisine, J. Morel, même côté : société, au plus proche)."
+},
+{
+"partie": "17",
+"page": "F17.4-E14.2-noter-une-ca3",
+"index": 21,
+"libelle": "Modifier",
+"decision": "page",
+"cible": "N17.4-modification-credit-tva-depart-expert-comptable",
+"au_plus_proche": false,
+"raison": "« Modifier » sur la ligne du crédit de départ ouvre la fenêtre « modifier le crédit de départ » de l’expert-comptable déclaré, avec motif obligatoire (prorata-et-credit-de-tva.md l. 43) ; même compte (Jean P.)."
+},
+{
+"partie": "17",
+"page": "F17.4-E14.2-noter-une-ca3",
+"index": 24,
+"libelle": "Noter la CA3",
+"decision": "a_dessiner",
+"ecran": "Page « TVA » de la société lue par l’expert-comptable déclaré (Jean P., Cabinet Voisin) après « Noter la CA3 » : la CA3 notée avec sa date de dépôt, le montant payé et le crédit à reporter, « CA3 notée par Jean P., expert-comptable déclaré », avec son menu (declaration-de-tva.md l. 52).",
+"raison": "« Noter la CA3 » enregistre la CA3 déposée ; l’état d’après n’est dessiné que pour le propriétaire de la société (E17.1) : un lien d’un compte de cabinet vers un compte de société est interdit."
+},
+{
+"partie": "17",
+"page": "F17.4-E14.2-tva-credit-a-verifier",
+"index": 21,
+"libelle": "Modifier",
+"decision": "page",
+"cible": "N17.4-modification-credit-tva-depart-expert-comptable",
+"au_plus_proche": false,
+"raison": "« Modifier » sur la ligne du crédit de départ ouvre la fenêtre « modifier le crédit de départ » de l’expert-comptable déclaré, avec motif obligatoire (prorata-et-credit-de-tva.md l. 43) ; même compte (Jean P.)."
+},
+{
+"partie": "17",
+"page": "N17.3-fenetre-composer-la-plaquette",
+"index": 49,
+"libelle": "Page suivante",
+"decision": "affichage",
+"raison": "« Page suivante » feuillette l’aperçu de la plaquette dans la fenêtre : affichage seul, comme « Page précédente »."
+},
+{
+"partie": "17",
+"page": "N17.3-fenetre-composer-la-plaquette",
+"index": 51,
+"libelle": "Enregistrer la composition",
+"decision": "page",
+"cible": "N17.3-livrables-composer-et-attestation",
+"au_plus_proche": false,
+"raison": "« Enregistrer la composition » enregistre la plaquette : la page des livrables montre alors « Composée · projet » (production-comptable-du-cabinet.md l. 37) ; même compte."
+},
+{
+"partie": "17",
+"page": "N17.3-livrables-client-non-lie",
+"index": 36,
+"libelle": "Télécharger",
+"decision": "affichage",
+"raison": "« Télécharger » un livrable d’un dossier non lié : téléchargement d’un fichier (bulle « Fichier téléchargé »), aucun écran de PILIQI ; production-comptable-du-cabinet.md l. 36."
+},
+{
+"partie": "17",
+"page": "N17.3-livrables-client-non-lie",
+"index": 37,
+"libelle": "Télécharger",
+"decision": "affichage",
+"raison": "« Télécharger » un livrable d’un dossier non lié : téléchargement d’un fichier (bulle « Fichier téléchargé »), aucun écran de PILIQI ; production-comptable-du-cabinet.md l. 36."
+},
+{
+"partie": "17",
+"page": "N17.9-controles-de-la-comptabilite-expert-comptable-declare",
+"index": 20,
+"libelle": "Corriger",
+"decision": "hors",
+"cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+"au_plus_proche": true,
+"raison": "Le rapprochement et le compte d’attente se corrigent dans « Banque » : même cible que « Corriger » des contrôles d’Inès B. ; page d’un compte du même côté (cabinet), au plus proche ; la page du moteur (11:N11.7…) est celle d’une société."
+},
+{
+"partie": "17",
+"page": "N17.9-controles-de-la-comptabilite-expert-comptable-declare",
+"index": 21,
+"libelle": "Corriger",
+"decision": "hors",
+"cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+"au_plus_proche": true,
+"raison": "Le rapprochement et le compte d’attente se corrigent dans « Banque » : même cible que « Corriger » des contrôles d’Inès B. ; page d’un compte du même côté (cabinet), au plus proche ; la page du moteur (11:N11.7…) est celle d’une société."
+},
+{
+"partie": "20",
+"page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+"index": 53,
+"libelle": "Catégoriser l’opération",
+"decision": "hors",
+"cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+"au_plus_proche": true,
+"raison": "Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+},
+{
+"partie": "20",
+"page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+"index": 54,
+"libelle": "Rapprocher la banque",
+"decision": "hors",
+"cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+"au_plus_proche": true,
+"raison": "Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+},
+{
+"partie": "20",
+"page": "N20.1-fil-comptable-clos",
+"index": 53,
+"libelle": "Catégoriser l’opération",
+"decision": "hors",
+"cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+"au_plus_proche": true,
+"raison": "Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+},
+{
+"partie": "20",
+"page": "N20.1-fil-comptable-clos",
+"index": 54,
+"libelle": "Rapprocher la banque",
+"decision": "hors",
+"cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+"au_plus_proche": true,
+"raison": "Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+},
+{
+"partie": "20",
+"page": "N20.1-relance-envoyee-demande-comptable",
+"index": 52,
+"libelle": "Catégoriser l’opération",
+"decision": "hors",
+"cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+"au_plus_proche": true,
+"raison": "Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+},
+{
+"partie": "20",
+"page": "N20.1-relance-envoyee-demande-comptable",
+"index": 53,
+"libelle": "Rapprocher la banque",
+"decision": "hors",
+"cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+"au_plus_proche": true,
+"raison": "Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+},
+{
+"partie": "23",
+"page": "E23.1-lien-de-paiement-refus-devis",
+"index": 36,
+"libelle": "Renvoyer par e-mail",
+"decision": "hors",
+"cible_hors": "07:E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+"au_plus_proche": false,
+"raison": "« Renvoyer par e-mail » un devis ouvre la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie), dessinée pour le même compte (H. Perrin)."
+},
+{
+"partie": "23",
+"page": "E23.9-a-faire-etablissement-proprietaire",
+"index": 4,
+"libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+"decision": "affichage",
+"raison": "Le bloc de l’établissement en haut du menu ramène au tableau de bord, ici la page « À faire de l’établissement » elle-même (entrée « Tableau de bord » active) : aucun changement d’écran."
+},
+{
+"partie": "23",
+"page": "E23.9-a-faire-etablissement-responsable",
+"index": 4,
+"libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+"decision": "affichage",
+"raison": "Le bloc de l’établissement en haut du menu ramène au tableau de bord, ici la page « À faire de l’établissement » elle-même (entrée « Tableau de bord » active) : aucun changement d’écran."
+},
+{
+"partie": "23",
+"page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+"index": 50,
+"libelle": "Préparer le ZIP du mois",
+"decision": "hors",
+"cible_hors": "14:R14.1-zip-du-mois",
+"au_plus_proche": true,
+"raison": "« Préparer le ZIP du mois » ouvre la fenêtre de préparation du ZIP (F14.4) ; dessinée pour Paul R. (même côté : cabinet), au plus proche, comme sur les autres journaux."
+},
+{
+"partie": "23",
+"page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+"index": 51,
+"libelle": "Exporter",
+"decision": "hors",
+"cible_hors": "14:R14.1-export",
+"au_plus_proche": true,
+"raison": "« Exporter » ouvre la fenêtre d’export du journal (CSV ou XLSX) ; dessinée pour Paul R. (même côté : cabinet), au plus proche, comme sur les autres journaux."
+},
+{
+"partie": "23",
+"page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+"index": 57,
+"libelle": "TK-PAR-2027-008972",
+"decision": "hors",
+"cible_hors": "14:R14.1-ticket-ouvert",
+"au_plus_proche": false,
+"raison": "Le numéro d’un ticket de la liste d’une clôture ouvre le ticket en lecture ; même cible que TK-PAR-2027-008971 de la même liste (page jumelle de la partie 14, même compte)."
+},
+{
+"partie": "23",
+"page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+"index": 58,
+"libelle": "TK-PAR-2027-008973",
+"decision": "hors",
+"cible_hors": "14:R14.1-ticket-ouvert",
+"au_plus_proche": false,
+"raison": "Le numéro d’un ticket de la liste d’une clôture ouvre le ticket en lecture ; même cible que TK-PAR-2027-008971 de la même liste (page jumelle de la partie 14, même compte)."
+},
+{
+"partie": "23",
+"page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+"index": 59,
+"libelle": "TK-PAR-2027-008974",
+"decision": "hors",
+"cible_hors": "14:R14.1-ticket-ouvert",
+"au_plus_proche": false,
+"raison": "Le numéro d’un ticket de la liste d’une clôture ouvre le ticket en lecture ; même cible que TK-PAR-2027-008971 de la même liste (page jumelle de la partie 14, même compte)."
+},
+{
+"partie": "23",
+"page": "R23.2-banque-versement-du-prestataire-a-affecter",
+"index": 40,
+"libelle": "Valider les 5 propositions prêtes",
+"decision": "hors",
+"cible_hors": "16:N16.3-liste-apres-validation-lot-propositions-pretes",
+"au_plus_proche": false,
+"raison": "« Valider les 5 propositions prêtes » valide le lot (methodes-du-cabinet.md l. 30) ; même cible que le même bouton de la banque d’Inès B. (R16.4), même compte ; la page montrée est celle des pièces."
+},
+{
+"partie": "23",
+"page": "R23.2-banque-versement-du-prestataire-a-affecter",
+"index": 47,
+"libelle": "Voir la pièce",
+"decision": "hors",
+"cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+"au_plus_proche": false,
+"raison": "« Voir la pièce » d’une opération dont la pièce est reçue mène aux pièces du dossier, comme sur la banque d’Inès B. (R16.4) ; même compte."
+},
+{
+"partie": "23",
+"page": "R23.2-banque-versement-du-prestataire-a-affecter",
+"index": 48,
+"libelle": "Demander au client",
+"decision": "hors",
+"cible_hors": "15:N15.2-nouvelle-demande",
+"au_plus_proche": true,
+"raison": "« Demander au client » ouvre la fenêtre « Nouvelle demande au client » (partie 15), dessinée pour Claire D. (même côté : cabinet), au plus proche ; même cible que sur la banque d’Inès B."
+},
+{
+"partie": "23",
+"page": "R23.2-banque-versement-du-prestataire-a-affecter",
+"index": 55,
+"libelle": "Voir la pièce",
+"decision": "hors",
+"cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+"au_plus_proche": false,
+"raison": "« Voir la pièce » d’une opération dont la pièce est reçue mène aux pièces du dossier, comme sur la banque d’Inès B. (R16.4) ; même compte."
+},
+{
+"partie": "23",
+"page": "R23.2-banque-versement-du-prestataire-a-affecter",
+"index": 56,
+"libelle": "Voir la pièce",
+"decision": "hors",
+"cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+"au_plus_proche": false,
+"raison": "« Voir la pièce » d’une opération dont la pièce est reçue mène aux pièces du dossier, comme sur la banque d’Inès B. (R16.4) ; même compte."
+},
+{
+"partie": "23",
+"page": "R23.2-banque-versement-du-prestataire-a-affecter",
+"index": 57,
+"libelle": "Voir la pièce",
+"decision": "hors",
+"cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+"au_plus_proche": false,
+"raison": "« Voir la pièce » d’une opération dont la pièce est reçue mène aux pièces du dossier, comme sur la banque d’Inès B. (R16.4) ; même compte."
+}
+]

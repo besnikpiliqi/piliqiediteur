@@ -1,0 +1,576 @@
+@@ etablissement
+## etablissement/tableau-de-bord
+Que montre le tableau de bord de mon établissement ?
+Que veut dire « À faire » ?
+Pourquoi une ligne d’« À faire » ne s’en va-t-elle pas ?
+Comment ranger, ajouter ou retirer les graphiques ?
+Le chiffre d’affaires affiché est-il HT ou TTC ?
+Que faire des fiches de clients à anonymiser ?
+## etablissement/caisse
+= vendre-caisse
+= vendre-sans-fiche
+Comment ajouter un article à la vente avec une douchette ?
+Comment vendre un service à la caisse ?
+Un article existe en plusieurs couleurs ou tailles : comment choisir ?
+= remise
+Comment marche la remise de fidélité ?
+= deux-modes
+= especes-maximum
+= titres-restaurant
+Comment mettre une vente en attente et la reprendre ?
+Comment ouvrir une table et imprimer l’addition ?
+Comment mettre une vente sur la chambre d’un client ?
+Comment retirer un article ou abandonner la vente en cours ?
+= erreur-ticket
+= facture-apres-ticket
+Comment retrouver un ticket et le renvoyer par e-mail ?
+Le client doit-il toujours recevoir un ticket ?
+Comment vendre à une entreprise depuis la caisse ?
+Pourquoi le bouton « Encaisser » reste-t-il gris ?
+= internet-coupe
+= materiel
+Puis-je utiliser PILIQI sur un téléphone ou une tablette ?
+## etablissement/les-caisses
+À quoi servent « Ma caisse » et « Les caisses » ?
+Comment ouvrir ma caisse ?
+Comment fermer ma caisse et compter mes espèces ?
+= ecart-especes
+Un vendeur est parti sans fermer sa caisse : que faire ?
+Que contient le relevé de caisse ?
+Comment changer le fond de caisse ?
+## etablissement/clotures-de-caisse
+= cloturer-journee
+= cloture-oubliee
+= retrouver-ticket-z
+Qu’y a-t-il dans un ticket Z ?
+Je dois encore vendre après la clôture du jour : que faire ?
+À quoi servent les clôtures du mois et de l’exercice ?
+Puis-je annuler ou refaire une clôture ?
+Comment vérifier qu’une clôture n’a pas changé ?
+Pourquoi une vente manque-t-elle au ticket Z d’hier ?
+## etablissement/caisse-securisee
+À quoi sert la page « Caisse sécurisée » ?
+= attestation-caisse
+Comment signer le volet 2 de l’attestation ?
+Comment vérifier que mes données de caisse sont intactes ?
+À quoi sert l’archive de la caisse ?
+= controle-fiscal
+## etablissement/reglages-de-la-caisse
+Que règle-t-on dans « Réglages de la caisse » ?
+Comment retirer un mode de paiement de la caisse ?
+Comment choisir le format de mes tickets ?
+Comment régler la remise de fidélité ?
+## etablissement/clients
+Comment créer la fiche d’un client ?
+Quelles informations faut-il pour un client professionnel ?
+Client particulier ou professionnel : quelle différence ?
+Comment vérifier le n° de TVA d’un client européen ?
+Comment importer mes clients depuis un fichier ?
+Comment modifier ou archiver la fiche d’un client ?
+Puis-je supprimer un client ?
+J’ai deux fiches pour le même client : que faire ?
+J’ai changé l’adresse d’un client : ses anciennes factures changent-elles ?
+Comment donner un délai de paiement à un client ?
+Comment noter l’engagement d’un client professionnel ?
+Un client veut la copie de ses données : comment faire ?
+= client-efface
+Un client ne veut plus être relancé ni contacté : que faire ?
+## etablissement/devis
+= faire-devis
+= devis-accepte
+= sans-devis-en-ligne
+Comment noter que mon client a accepté ou refusé un devis ?
+= devis-en-facture
+= demander-acompte
+Comment modifier un devis déjà envoyé ?
+Combien de temps un devis est-il valable ?
+Comment rappeler un devis resté sans réponse ?
+Mon client se rétracte : que faire ?
+Comment copier un devis pour un autre client ?
+Comment retirer le lien d’un devis ?
+Que voit mon client quand il ouvre le lien du devis ?
+Pourquoi mon devis n’a-t-il pas de numéro ?
+## etablissement/factures
+= faire-facture
+Quelle différence entre un brouillon et une facture émise ?
+= envoyer-facture
+= numero-facture
+= corriger-facture
+= supprimer-facture
+Comment annuler une facture et la refaire ?
+= mentions-obligatoires
+= facture-repetee
+Comment arrêter ou suspendre une facture répétée ?
+Comment émettre plusieurs factures d’un coup ?
+Comment faire une facture d’acompte puis la facture finale ?
+= bon-de-livraison
+Puis-je antidater une facture ?
+Que veulent dire les états d’une facture ?
+= relancer
+= facture-rejetee
+= facturer-mairie
+= client-etranger
+Comment prouver qu’une vente est bien partie à l’étranger ?
+Comment faire une détaxe à un touriste ?
+Comment vendre un article et facturer sa livraison ou ses frais de port ?
+Comment ajouter une éco-contribution ou un débours sur une facture ?
+Pourquoi ne puis-je pas émettre ma facture ?
+## etablissement/avoirs
+À quoi sert un avoir ?
+Comment faire un avoir sur une partie d’une facture ?
+= article-rapporte
+= avoir-rembourse
+= avoir-en-credit
+Comment noter le remboursement d’un avoir ?
+Puis-je annuler un avoir ?
+L’article rendu revient-il en stock ?
+## etablissement/paiements
+= enregistrer-paiement
+Comment enregistrer un paiement partiel ?
+Un client règle plusieurs factures d’un seul virement : comment faire ?
+Un client a payé trop : que faire ?
+Comment encaisser l’acompte d’un devis ?
+= corriger-paiement
+= cheque-impaye
+Où trouver le reçu d’un paiement ?
+Quelle date mettre à un paiement reçu ?
+## etablissement/paiement-en-ligne
+À quoi sert « Paiement en ligne » ?
+= payer-par-lien
+Comment remplacer ou retirer un lien de paiement ?
+= cout-lien
+= argent-du-lien
+= paiement-conteste
+Mon client dit que le lien ne marche plus : pourquoi ?
+Comment rembourser un client qui a payé par le lien ?
+## etablissement/relances
+Comment mettre en route les relances automatiques ?
+Que disent les relances, et puis-je changer leur texte ?
+Quand les relances partent-elles ?
+Comment ne pas relancer un client ?
+Un e-mail n’est pas arrivé à mon client : comment le savoir ?
+Les pénalités de retard et les 40 € s’ajoutent-ils tout seuls ?
+## etablissement/factures-et-devis
+Que règle-t-on dans « Factures et devis » ?
+= ajouter-logo
+= aspect-factures
+Comment changer mon délai de paiement habituel ?
+Comment régler la durée de validité de mes devis ?
+## etablissement/e-reporting
+À quoi sert la page « E-reporting » ?
+= ventes-particuliers
+Une transmission est en erreur : que dois-je faire ?
+## etablissement/produits
+= produits-automatiques
+Comment retrouver un produit et voir son stock ?
+Comment créer un article que je fabrique ?
+= changer-prix
+Que veut dire « Prix à revoir » ?
+= stock-vide
+= compter-stock
+Comment corriger le stock d’un seul produit ?
+= article-casse
+Comment noter un don de marchandises ?
+J’ai pris un article pour moi : comment le sortir du stock ?
+Comment créer une catégorie ou une unité de vente ?
+= grouper-modeles
+= retirer-produit
+Comment imprimer une étiquette ou utiliser un code-barres ?
+Comment être prévenu quand le stock est bas ?
+D’où vient le coût d’achat d’un produit ?
+Où voir toutes les entrées et sorties d’un produit ?
+## etablissement/services
+= ajouter-service
+Comment choisir la TVA d’un service ?
+Comment importer mes services ou mes plats depuis un fichier ?
+Sur place ou à emporter : comment régler un plat ?
+Comment changer le prix d’un service ou ne plus le vendre ?
+## etablissement/prix-de-vente
+= prix-de-vente
+Comment régler les paliers de mon barème ?
+= mots-cles
+Comment arrondir mes prix (par exemple à ,99) ?
+Comment essayer mon barème avant de l’enregistrer ?
+J’ai changé mon barème : mes prix changent-ils tout de suite ?
+PILIQI m’avertit d’une vente à perte : pourquoi ?
+## etablissement/factures-d-achat
+= facture-achat
+La marchandise est là, mais pas la facture : que faire ?
+Quelle différence entre un achat en brouillon et un achat validé ?
+= corriger-achat
+Comment joindre la facture du fournisseur en photo ou en PDF ?
+= factures-recues
+Comment refuser ou contester une facture reçue ?
+Comment ajouter les frais de transport au coût de mes produits ?
+Comment acheter dans un autre pays d’Europe ou hors d’Europe ?
+= payer-achat
+Comment retirer un paiement noté par erreur sur un achat ?
+Mon comptable me demande une pièce sur un achat : où répondre ?
+Mon fournisseur est en franchise de TVA : que saisir ?
+Pourquoi ne puis-je pas valider ma facture d’achat ?
+## etablissement/avoirs-fournisseur
+= avoir-fournisseur
+Je rends de la marchandise à mon fournisseur : comment faire ?
+Le fournisseur n’a pas encore envoyé son avoir : que faire ?
+Que devient le montant de l’avoir du fournisseur ?
+## etablissement/commandes-aux-fournisseurs
+= commander
+Comment transformer une commande en facture d’achat ?
+Je n’ai reçu qu’une partie de ma commande : que faire ?
+Comment annuler une commande ?
+## etablissement/inventaire-d-ouverture
+À quoi sert l’inventaire d’ouverture ?
+Comment saisir le stock que j’ai déjà ?
+Comment importer mon stock depuis un fichier ?
+J’ai fait une erreur dans mon inventaire validé : que faire ?
+## etablissement/livre-de-police
+À quoi sert le livre de police, et qui doit le tenir ?
+= acheter-particulier
+Quelle pièce d’identité demander au vendeur ?
+Comment payer un particulier à qui j’achète un objet ?
+= depot-vente
+L’objet déposé est vendu : comment régler le déposant ?
+Comment rendre un objet au déposant ou prolonger le dépôt ?
+Je me suis trompé dans le livre de police : comment corriger ?
+La police veut voir mon livre : comment le présenter ?
+Comment ajouter le bon signé ou une photo à une ligne ?
+Où enregistrer le récépissé de ma déclaration de revendeur ?
+J’avais un livre en papier : que faire ?
+= tva-occasion
+## etablissement/sejours-en-cours
+Comment ouvrir un séjour ?
+Comment ajouter un repas ou un service à la note d’un client ?
+Comment facturer un séjour ?
+Le client part plus tôt ou reste plus longtemps : que faire ?
+Un client est parti sans payer : que faire ?
+Comment corriger une ligne de la note ?
+## etablissement/taxe-de-sejour
+= taxe-de-sejour
+Où trouver et saisir le tarif de ma commune ?
+Qui ne paie pas la taxe de séjour ?
+Comment ajouter un hébergement ?
+Comment reverser la taxe de séjour à ma commune ?
+## etablissement/chantiers
+Comment ouvrir un chantier ?
+= chantier-situations
+Comment ajouter des travaux non prévus (avenant) ?
+Quel taux de TVA pour des travaux chez un particulier ?
+Que doit signer mon client pour le taux réduit ?
+Comment marche la retenue de garantie ?
+Comment noter la réception du chantier et les réserves ?
+Comment faire la facture de fin de chantier ?
+Je suis sous-traitant : comment facturer sans TVA ?
+## etablissement/retenues-a-encaisser
+À quoi sert « Retenues à encaisser » ?
+Quand puis-je réclamer une retenue de garantie ?
+Mon client s’oppose à payer la retenue : que faire ?
+## etablissement/attestations-d-assurance
+À quoi sert « Attestations d’assurance » ?
+Mon attestation d’assurance est expirée : que se passe-t-il ?
+## etablissement/contrats-de-location
+= contrat-location
+Comment encaisser puis rendre un dépôt de garantie ?
+L’objet loué revient abîmé : comment garder une partie du dépôt ?
+Comment facturer les loyers ?
+Comment finir un contrat de location ?
+Comment faire signer un contrat de location ?
+## etablissement/equipe-de-l-etablissement
+Comment ajouter un vendeur ?
+Comment changer ce que peut faire un compte ?
+Un vendeur a oublié son mot de passe : que faire ?
+Comment suspendre un compte ou le retirer ?
+Comment nommer un responsable ?
+Un bouton manque à un vendeur : pourquoi ?
+Que voit un vendeur dans PILIQI ?
+## etablissement/postes-reconnus
+À quoi sert un poste reconnu ?
+Comment reconnaître un ordinateur ou une tablette ?
+Comment retirer un poste perdu ou volé ?
+Pourquoi PILIQI refuse-t-il la connexion sur ce poste ?
+## etablissement/telecharger-les-documents
+= telecharger-documents
+Sous quels formats puis-je télécharger mes documents ?
+Mon fichier est en préparation : où le retrouver ?
+Comment donner mes documents à mon comptable s’il n’est pas dans PILIQI ?
+## etablissement/la-societe
+Pourquoi ne puis-je pas changer le régime de TVA ici ?
+Comment changer l’adresse, le téléphone ou l’e-mail imprimés sur mes documents ?
+@@ tous
+## acces/profil
+Comment changer mon nom ?
+= changer-email
+Comment changer mon mot de passe ?
+= double-authentification
+Que sont les codes de secours ?
+= telephone-perdu
+Comment changer de téléphone pour mes codes ?
+Qu’est-ce qu’un appareil de confiance ?
+Comment fermer ma session sur un autre appareil ?
+Comment passer en thème sombre ?
+Comment aller plus vite avec la recherche Ctrl K ?
+À quoi sert la cloche ?
+Que veut dire « Cette page n’est pas ouverte à votre compte » ?
+PILIQI affiche une erreur : mon geste est-il enregistré ?
+Ma connexion a coupé pendant que je saisissais : que faire ?
+Comment écrire à l’éditeur de PILIQI ?
+## acces/connexion
+= mot-de-passe
+Je suis vendeur et j’ai oublié mon mot de passe : que faire ?
+Pourquoi PILIQI me demande-t-il un code ?
+Pourquoi ai-je été déconnecté ?
+@@ societe
+## societe/tableau-de-bord
+Que montre le tableau de bord de la société ?
+Par où commencer quand ma société vient d’être inscrite ?
+Que veut dire une ligne d’« À faire » dans l’espace de la société ?
+Comment aller dans un établissement, puis revenir à la société ?
+Comment ranger mes graphiques ?
+PILIQI me signale un achat saisi deux fois : que faire ?
+## acces/inscription
+= essai-gratuit
+= essai-vendre
+= essai-fin
+Que puis-je préparer pendant mes quatorze jours gratuits ?
+Comment quitter PILIQI pendant l’essai ?
+## societe/verification
+Pourquoi PILIQI vérifie-t-il ma société par courrier ?
+= courrier-depart
+= courrier-code
+= courrier-absent
+Mon adresse a changé depuis l’inscription : que faire ?
+Que puis-je faire avant d’avoir le code ?
+Mon code est refusé : que faire ?
+## societe/abonnement
+Comment m’abonner ?
+= payer-annee
+= changer-moyen-paiement
+= paiement-abonnement-refuse
+= factures-piliqi
+Comment est calculée ma facture de PILIQI ?
+= depasser-factures
+= factures-comptees
+= comptes-comptes
+Comment prendre plus de factures par mois ?
+= place-pleine
+= resilier
+J’ai résilié : puis-je revenir ?
+Que veut dire « lecture seule » ?
+Comment annuler une résiliation ou un changement à venir ?
+## societe/fonctions-et-options
+= changer-fonctions
+À quoi sert chaque fonction ?
+Quelles fonctions me faut-il ?
+Une fonction est grisée : pourquoi ?
+Que se passe-t-il quand je retire une fonction ?
+Qu’est-ce que le plafond du prix ?
+= micro-entrepreneur
+## societe/identite
+Que faut-il remplir dans « Identité » ?
+Comment changer l’adresse du siège ou la forme de ma société ?
+Où indiquer mon médiateur de la consommation ?
+Où déposer mon assurance professionnelle ou décennale ?
+## societe/etablissements
+= ajouter-etablissement
+= choisir-activites
+J’ai coché une mauvaise activité : comment la retirer ?
+Mon établissement déménage : que faire du SIRET ?
+À quoi sert l’établissement principal ?
+= fermer-etablissement
+Comment rouvrir un établissement fermé ?
+Je vends un de mes établissements : comment faire ?
+Les établissements partagent-ils leurs clients et leur stock ?
+= outre-mer
+## societe/comptes
+Quels types de comptes puis-je créer ?
+Comment créer un administrateur ?
+Comment créer un responsable ou un vendeur ?
+= choisir-autorisations
+Un compte peut-il travailler dans plusieurs établissements ?
+= salarie-part
+Comment remettre un compte suspendu ou retiré ?
+Comment changer le rôle d’un compte ?
+= transmettre-societe
+Pourquoi indiquer un dirigeant non salarié ?
+Comment redonner l’accès à quelqu’un qui a perdu son mot de passe ?
+## societe/fournisseurs
+Comment créer un fournisseur ?
+Comment ajouter ou changer le compte bancaire d’un fournisseur ?
+Pourquoi faut-il confirmer un compte bancaire ?
+Le compte bancaire d’une facture est différent : que faire ?
+Comment importer mes fournisseurs ?
+Comment archiver un fournisseur ?
+Comment ranger les documents d’un fournisseur ?
+## societe/ventes
+À quoi sert la page « Ventes » de la société ?
+Pourquoi ne puis-je pas vendre depuis l’espace de la société ?
+## societe/achats-et-depenses
+À quoi sert la page « Achats et dépenses » ?
+## societe/stock-et-occasions
+Où voir le stock de tous mes établissements ?
+Comment mettre un objet en atelier ou le réserver ?
+Comment ouvrir un livre de police ?
+Où déclarer mon activité de revendeur d’objets d’occasion ?
+Comment clore un livre de police ?
+## societe/charges
+= ajouter-charge
+Une charge ou une facture d’achat : quelle différence ?
+Comment joindre la pièce d’une charge ?
+Que veut dire « à valider » pour une charge ?
+Comment corriger une charge validée ?
+Comment supprimer une charge ?
+Ma charge revient chaque mois : comment aller plus vite ?
+Comment saisir une note de frais ?
+= noter-trajet
+= tva-non-deductible
+Comment créer mes propres types de charges ?
+Comment enregistrer l’avoir d’un fournisseur sur une charge ?
+Comment partager une charge entre plusieurs établissements ?
+Une facture de charge arrive par voie électronique : comment la prendre ?
+Restaurants, cadeaux, carburant : quelle TVA puis-je récupérer ?
+Mon comptable m’a renvoyé une charge : que faire ?
+## societe/tva
+= tva-a-payer
+= declarer-tva
+Pourquoi le montant de la TVA bouge-t-il encore ?
+Ventes, services : quand la TVA est-elle due ?
+Que veut dire « Crédit de TVA » ?
+= credit-de-tva
+Comment noter une CA3 déposée sur impots.gouv.fr ?
+Je n’ai pas « TVA en temps réel » : que vois-je ?
+Où voir le détail de la TVA de chaque établissement ?
+## societe/declaration-ca3
+Comment donner mon accord sur la déclaration de TVA de mon comptable ?
+Je ne comprends pas un montant : comment poser une question à mon comptable ?
+Un montant a changé après mon accord : que se passe-t-il ?
+Comment ajouter le compte qui paie la TVA ?
+Où trouver chaque case de ma CA3 ?
+## societe/credit-de-tva-et-prorata
+Comment demander le remboursement de mon crédit de TVA ?
+Comment noter la réponse des impôts sur mon remboursement ?
+Qu’est-ce que le prorata de TVA, et suis-je concerné ?
+Comment confirmer mon prorata en fin d’année ?
+## societe/guichet-unique-oss
+Je vends à des particuliers en Europe : quelle TVA ?
+Que se passe-t-il au-delà de 10 000 € de ventes en Europe ?
+Comment noter mon inscription au guichet unique ?
+Comment déclarer et payer la TVA du guichet unique ?
+## societe/parametres-fiscaux
+= regime-tva
+= franchise-tva
+Je dépasse le plafond de la franchise : que faire ?
+Mensuelle ou trimestrielle : comment choisir le rythme de ma TVA ?
+Qu’est-ce que l’option pour les débits ?
+Je suis exonéré de TVA (santé, formation…) : où l’indiquer ?
+Comment changer la fin de mon exercice ?
+Comment indiquer mon régime d’impôt (micro ou réel) ?
+Je me suis trompé dans un réglage fiscal : comment l’annuler ?
+Qu’est-ce que la globalisation de la TVA sur la marge ?
+Mon établissement est à Saint-Martin : comment régler la TGCA ?
+## societe/facture-electronique
+= recevoir-obligatoire
+= emettre-quand
+= activer-electronique
+Comment attribuer une facture reçue à un établissement ?
+Comment envoyer les factures faites avant la connexion ?
+Que faire des périodes d’e-reporting en retard ?
+À quoi sert un code de routage ?
+Comment arrêter la connexion à la plateforme agréée ?
+Mon accord avec la plateforme arrive à sa fin : que faire ?
+## societe/integrations
+= connecter-stripe
+PILIQI me montre un compte Stripe qui n’est pas le mien : que faire ?
+Comment couper ou reconnecter mon compte Stripe ?
+À quoi servent les intégrations ?
+## societe/cabinet-comptable
+= lier-comptable
+= comptable-hors-piliqi
+= voit-comptable
+Mon comptable m’a envoyé une invitation : comment l’accepter ?
+Comment déclarer un expert-comptable qui n’est pas inscrit comme cabinet ?
+Comment ajouter les collaborateurs de mon comptable ?
+Comment changer ce que je partage avec mon comptable ?
+= question-comptable
+= fin-du-lien
+## societe/tenue-de-l-exercice
+= sans-comptable
+Qui tient ma comptabilité : PILIQI, mon comptable ou ailleurs ?
+Comment reprendre ma comptabilité d’un autre logiciel ?
+Mon bilan d’ouverture n’est pas équilibré : que faire ?
+Comment changer qui tient l’exercice en cours ?
+## societe/ecritures
+D’où viennent mes écritures comptables ?
+Comment saisir une écriture à la main ?
+Brouillard ou écriture validée : quelle différence ?
+Comment corriger une écriture validée ?
+Que veut dire « figer » un mois ?
+## societe/grand-livre-et-balance
+À quoi servent le grand livre et la balance ?
+Comment ouvrir un compte de plus dans mon plan de comptes ?
+Comment archiver ou renommer un compte ?
+## societe/lettrage
+Qu’est-ce que le lettrage ?
+Comment lettrer un paiement avec sa facture ?
+Je me suis trompé de lettrage : comment le défaire ?
+## societe/banque
+= releve-banque
+Comment dire à quoi correspond une opération de la banque ?
+Je ne sais pas à quoi correspond une opération : que faire ?
+Qu’est-ce que le rapprochement bancaire ?
+Je me suis trompé d’affectation : comment la défaire ?
+Comment partager ma banque avec mon comptable ?
+## societe/tresorerie
+Que montre la page « Trésorerie » ?
+Pourquoi ma trésorerie prévue change-t-elle ?
+## societe/recettes
+À quoi sert la page « Recettes » ?
+Comment noter une recette sans document de PILIQI ?
+## societe/livres-du-micro-entrepreneur
+Quels livres dois-je tenir en micro-entreprise ?
+Où trouver mon livre des recettes et mon registre des achats ?
+Je sors du régime micro : que se passe-t-il ?
+Que déclarer à l’Urssaf : où trouver mon chiffre d’affaires ?
+## societe/immobilisations
+Qu’est-ce qu’une immobilisation ?
+Comment enregistrer du matériel et son amortissement ?
+Je vends ou je jette un matériel : comment le noter ?
+## societe/impots-et-taxes
+Où voir les dates de mes impôts et taxes ?
+Comment noter un impôt déjà déclaré ou payé ?
+Comment ajouter une échéance qui manque ?
+## societe/controles
+À quoi sert la page « Contrôles » ?
+Un contrôle est en rouge : que faire ?
+## societe/cloture-de-l-exercice
+Comment clôturer mon exercice ?
+Que sont les travaux d’inventaire de fin d’année ?
+Comment obtenir mon bilan et mon compte de résultat ?
+Comment préparer ma liasse fiscale ?
+Pourquoi la clôture est-elle refusée ?
+Puis-je rouvrir un exercice clôturé ?
+## societe/fichier-des-ecritures
+= telecharger-fec
+Le FEC est-il gardé dans PILIQI ?
+## societe/associes-et-dividendes
+Comment enregistrer mes associés ?
+Comment noter l’approbation des comptes ?
+Comment enregistrer des dividendes ?
+## societe/remunerations
+À quoi sert la page « Rémunérations » ?
+Comment déposer les fiches de paie du mois ?
+PILIQI fait-il mes fiches de paie ?
+Un salarié veut ses fiches de paie : comment les lui donner ?
+## societe/journal-d-audit
+À quoi sert le journal d’audit ?
+Comment savoir qui a fait un geste ?
+## societe/donnees-personnelles
+Que dois-je faire pour les données de mes clients (RGPD) ?
+Une personne demande ses données : comment répondre ?
+Combien de temps ai-je pour répondre à une demande ?
+= duree-conservation
+Que faire des données d’un exercice de plus de dix ans ?
+= droits-donnees
+= partir
+= documents-apres-depart
+## societe/assistance
+Comment demander de l’aide à PILIQI ?
+Comment ouvrir mon espace à l’assistance, puis le refermer ?

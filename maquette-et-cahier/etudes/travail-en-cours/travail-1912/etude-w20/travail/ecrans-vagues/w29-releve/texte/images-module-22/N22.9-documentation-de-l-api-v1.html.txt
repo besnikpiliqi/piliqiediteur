@@ -1,0 +1,68 @@
+Documentation de l'API v1
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.9 · la page publique de la documentation : présentation, jeton, ressources, listes et limites.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · page publique « Documentation de l'API v1 » au site public de PILIQI, sans connexion ni témoin : présentation, jeton et cases, ressources, listes, limites, écritures (api-et-webhooks.md l. 55).
+Ajout · « La caisse ne passe pas par l'API » et « L'API n'est pas une plateforme agréée » en tête (api-et-webhooks.md l. 32 ; api-et-webhooks.md l. 32).
+Ajout · lien « Télécharger la description OpenAPI (openapi.json) » : la description est publique, sans donnée d'une société (api-et-webhooks.md l. 55).
+Q22.6, recommandation appliquée (a) · la description OpenAPI est publique, l'essai se montre dans la démonstration publique, sur des données fictives, sans aucun appel à un serveur (api-et-webhooks.md l. 55).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+D2 · la caisse ne passe pas par l'API : ni ticket, ni espèces, ni clôture ; l'outil qui enregistre lui-même des paiements de particuliers a sa propre attestation (api-et-webhooks.md l. 32 ; api-et-webhooks.md l. 34).
+D3 · une facture ou un achat de l'API suit les règles de l'écran ; l'API ne remplace jamais la plateforme agréée (api-et-webhooks.md l. 32 ; api-et-webhooks.md l. 32).
+Données fixes · adresse de l'API piliqi.example, uuid et jeton inventés, visiblement faux ; style de la page publique N10 du module 2b.
+P PILIQI
+Déjà inscrit ? Se connecter
+Documentation de l'API v1
+Version 1 Version du 01/09/2027
+Présentation
+Jeton et cases
+Ressources
+Listes, limites et écritures
+Erreurs
+Webhooks
+Versions
+Présentation
+L'API v1 de PILIQI lit et écrit, au nom d'un compte de votre société, ce que l'écran montre et permet à ce compte. Elle répond en JSON, en français pour les messages, avec les instants en UTC (ISO 8601) et les montants en centimes entiers. Chaque ligne se désigne par son uuid .
+La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat. PILIQI ne couvre que ce qui est enregistré dans PILIQI et n'écrit jamais qu'un outil est « dispensé » ni « conforme ».
+L'API n'est pas une plateforme agréée. Elle ne reçoit jamais à votre place la facture d'un fournisseur : un achat saisi par l'API se lit « Saisie par l'API », distinct de « Reçue par la plateforme agréée ».
+GET https://piliqi.example/api/v1/etablissements/{uuid}/factures
+Jeton et cases
+Un jeton se crée dans PILIQI, page « API et webhooks », par le propriétaire ou par un administrateur. Il a la forme pq1_<uuid public>_<secret> , agit au nom du compte qui l'a créé, dans une seule portée (la société ou un établissement), avec les seules cases cochées à sa création. Il se montre une seule fois ; il expire au bout de 30, 90, 180 ou 365 jours.
+# Chaque appel porte le jeton dans l'en-tête Authorization
+GET https://piliqi.example/api/v1/etablissements/3b9d17c2-84a6-4e0f-b5d3-72c1f06a98e4/clients
+Authorization: Bearer pq1_3f9c8e41-7a52-4d06-b1e9-0c5d2a7f8b34_EXEMPLE_FICTIF_NE_PAS_UTILISER_0123456789ab
+Un jeton n'a jamais plus que son compte : ses droits se relisent à chaque appel. Un jeton de la société agit dans un établissement de sa portée à la fois, désigné dans l'adresse par son uuid.
+Ressources
+Ressource
+Lire
+Écrire
+Clients, produits et services, fournisseurs
+Oui
+Créer et modifier (un fournisseur sans son compte bancaire ; un produit non suivi en stock)
+Devis
+Oui
+Créer et envoyer
+Factures et avoirs
+Oui
+Créer, émettre et envoyer ; un document émis ne change jamais
+Paiements
+Oui
+Noter le paiement d'une facture, jamais en espèces, ni « Paiement en ligne », ni « Reprise »
+Factures d'achat et avoirs fournisseur
+Oui
+Saisir et valider ; origine « Saisie par l'API »
+Téléchargements des documents
+Oui
+Préparer un téléchargement par période
+Tickets, clôtures de caisse, charges, stock, établissements
+Oui
+Jamais
+Chaque ressource rend la liste fermée des champs que son écran montre à ce compte, sans id ni colonne secrète. Jamais : un ticket, une vente à la caisse, des espèces, le livre de police, la paie, la comptabilité, la TVA, les comptes, les jetons et les adresses, le compte bancaire d'un fournisseur.
+Listes, limites et écritures
+Les listes se parcourent par curseur opaque : 25 lignes par défaut, 100 au plus ; les filtres et les tris portent sur des colonnes indexées, dont « modifié depuis ». La limite est de 60 appels par minute par jeton, 120 pour tous les jetons d'un établissement et 300 pour ceux de la société ; au-delà, la réponse est 429 avec Retry-After .
+GET https://piliqi.example/api/v1/etablissements/{uuid}/factures?limite=25&modifie_depuis=2027-12-01T00:00:00Z
+POST https://piliqi.example/api/v1/etablissements/{uuid}/clients
+Idempotency-Key: 6f1c2a90-3d54-4b7e-8a21-c05e9d7b1f43
+Chaque écriture porte l'en-tête Idempotency-Key , un uuid : le même avec le même contenu rend la même réponse sans refaire le geste.
+Télécharger la description OpenAPI
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

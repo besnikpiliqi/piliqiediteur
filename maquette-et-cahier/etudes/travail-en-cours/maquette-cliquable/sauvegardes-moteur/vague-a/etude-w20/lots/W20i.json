@@ -1,0 +1,895 @@
+{
+ "lot": "W20i",
+ "ecrans": [
+  {
+   "id": "E020",
+   "ecran": "Aperçu de la pièce d’une charge",
+   "page_nouvelle": "N17.12-apercu-piece-charge",
+   "dossier": "images-module-17",
+   "nb_boutons": 22,
+   "parties": {
+    "17": 22
+   },
+   "depart": {
+    "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+    "chemin": "images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Voir la pièce : facture-garage-du-port.pdf",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'aperçu de la pièce",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+     "libelle": "Voir la pièce : RPO-2027-1187.xml",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+     "libelle": "Voir la pièce : marketplace-commissions-novembre-2027.pdf",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Voir la pièce : facture-garage-du-port.pdf",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Voir la pièce : RPO-2027-1187.xml",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Voir la pièce : marketplace-commissions-novembre-2027.pdf",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Pièce",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Pièce",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Pièce",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Pièce",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Pièce",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Pièce",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E033",
+   "ecran": "Saisie ou modification du crédit de TVA de la société par son propriétaire (champ en édition)",
+   "page_nouvelle": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+   "dossier": "images-module-17",
+   "nb_boutons": 16,
+   "parties": {
+    "17": 16
+   },
+   "depart": {
+    "page": "E17.1-tva-de-la-societe-en-attente-de-votre-accord",
+    "chemin": "images-module-1d/images-module-17-E17.1-tva-de-la-societe-en-attente-de-votre-accord.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Indiquer mon crédit de TVA",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la saisie du crédit de TVA côté société (seul le côté expert-comptable déclaré est dessiné, F17.4)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "E17.1-tva-de-la-societe-en-attente-de-votre-accord",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "17",
+     "page": "E17.1-tva-de-la-societe-rejetee",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "17",
+     "page": "E17.1-tva-de-la-societe-rejetee",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "17",
+     "page": "E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare",
+     "libelle": "Modifier",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "17",
+     "page": "E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare",
+     "libelle": "Modifier",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "17",
+     "page": "F17.2-F17.3-F17.4-081-tva-du-mois",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "17",
+     "page": "F17.2-F17.3-F17.4-081-tva-du-mois",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "17",
+     "page": "N17.8-accord-sur-la-ca3-compte-et-montant",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "17",
+     "page": "N17.8-accord-sur-la-ca3-compte-et-montant",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "17",
+     "page": "N17.8-accord-sur-la-ca3-paiement-partiel",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "17",
+     "page": "N17.8-accord-sur-la-ca3-paiement-partiel",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    }
+   ]
+  },
+  {
+   "id": "E042",
+   "ecran": "Correction d’une charge validée (formulaire d’une charge en édition)",
+   "page_nouvelle": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "dossier": "images-module-17",
+   "nb_boutons": 14,
+   "parties": {
+    "17": 14
+   },
+   "depart": {
+    "page": "F17.12-E14.1-charges-expert-comptable",
+    "chemin": "images-module-1d/images-module-17-F17.12-E14.1-charges-expert-comptable.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Corriger",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de la partie ne montre le formulaire d'une charge à corriger",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.12-E14.1-charges-expert-comptable",
+     "libelle": "Corriger",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-renvoyer-une-charge",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-renvoyer-une-charge",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-renvoyer-une-charge",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-renvoyer-une-charge",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E060",
+   "ecran": "Suppression d’une charge (confirmation)",
+   "page_nouvelle": "N17.12-suppression-charge-confirmation",
+   "dossier": "images-module-17",
+   "nb_boutons": 10,
+   "parties": {
+    "17": 10
+   },
+   "depart": {
+    "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+    "chemin": "images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Supprimer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la confirmation de suppression",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+     "libelle": "Supprimer",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+     "libelle": "Supprimer",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Supprimer",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Supprimer",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Supprimer",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Supprimer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Supprimer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-renvoyer-une-charge",
+     "libelle": "Supprimer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-renvoyer-une-charge",
+     "libelle": "Supprimer",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E071",
+   "ecran": "Correction d’une saisie de temps (ligne de la semaine en édition)",
+   "page_nouvelle": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "dossier": "images-module-17",
+   "nb_boutons": 9,
+   "parties": {
+    "17": 9
+   },
+   "depart": {
+    "page": "N17.4-mon-temps-saisie-et-semaine",
+    "chemin": "images-module-17/N17.4-mon-temps-saisie-et-semaine.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Corriger",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la saisie d'une ligne de temps en correction",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-saisie-et-semaine",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-saisie-et-semaine",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-saisie-et-semaine",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-saisie-et-semaine",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+     "libelle": "Corriger",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E072",
+   "ecran": "Retrait d’une saisie de temps (confirmation)",
+   "page_nouvelle": "N17.4-retrait-saisie-temps-confirmation",
+   "dossier": "images-module-17",
+   "nb_boutons": 9,
+   "parties": {
+    "17": 9
+   },
+   "depart": {
+    "page": "N17.4-mon-temps-saisie-et-semaine",
+    "chemin": "images-module-17/N17.4-mon-temps-saisie-et-semaine.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le retrait d'une saisie",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-saisie-et-semaine",
+     "libelle": "Retirer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-saisie-et-semaine",
+     "libelle": "Retirer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-saisie-et-semaine",
+     "libelle": "Retirer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-saisie-et-semaine",
+     "libelle": "Retirer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+     "libelle": "Retirer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+     "libelle": "Retirer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+     "libelle": "Retirer",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+     "libelle": "Retirer",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E102",
+   "ecran": "Saisie des chiffres d’une pièce déposée sans chiffres (formulaire)",
+   "page_nouvelle": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+   "dossier": "images-module-17",
+   "nb_boutons": 6,
+   "parties": {
+    "17": 6
+   },
+   "depart": {
+    "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+    "chemin": "images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Écrire les chiffres",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la saisie des chiffres d'une pièce sans chiffres",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+     "libelle": "Écrire les chiffres",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+     "libelle": "Écrire les chiffres",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Écrire les chiffres",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Écrire les chiffres",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F14.9-types-de-charge-montres-au-comptable",
+     "libelle": "Écrire les chiffres",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E119",
+   "ecran": "Saisie d’une écriture (formulaire de nouvelle écriture)",
+   "page_nouvelle": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+   "dossier": "images-module-17",
+   "nb_boutons": 5,
+   "parties": {
+    "17": 5
+   },
+   "depart": {
+    "page": "F17.12-N13.4-comptabilite-double-authentification",
+    "chemin": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Saisir une écriture",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page de la partie ne montre le formulaire d'une écriture",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.12-N13.4-comptabilite-remise-du-fec",
+     "libelle": "Nouvelle écriture",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-N13.4-comptabilite-tenue-dans-piliqi",
+     "libelle": "Saisir une écriture",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+     "libelle": "Nouvelle écriture",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F16.16-comptabilite-tenue-dans-piliqi",
+     "libelle": "Saisir une écriture",
+     "compte": "PR Paul R. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E142",
+   "ecran": "Modification d’une charge (formulaire en édition)",
+   "page_nouvelle": "N17.12-modification-charge-formulaire-edition",
+   "dossier": "images-module-17",
+   "nb_boutons": 4,
+   "parties": {
+    "17": 4
+   },
+   "depart": {
+    "page": "F17.12-R14.2-charges-collaboratrice",
+    "chemin": "images-module-17/F17.12-R14.2-charges-collaboratrice.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Modifier",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de la partie ne montre le formulaire d'une charge en modification",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-charges-collaboratrice",
+     "libelle": "Modifier",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-renvoyer-une-charge",
+     "libelle": "Modifier",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-R14.2-renvoyer-une-charge",
+     "libelle": "Modifier",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E171",
+   "ecran": "Mois de novembre figé (confirmation, état « figé »)",
+   "page_nouvelle": "N17.12-mois-novembre-fige-confirmation-etat-fige",
+   "dossier": "images-module-17",
+   "nb_boutons": 3,
+   "parties": {
+    "17": 3
+   },
+   "depart": {
+    "page": "F17.12-N13.4-comptabilite-double-authentification",
+    "chemin": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Figer novembre",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre le résultat du gel d'un mois",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.12-N13.4-comptabilite-tenue-dans-piliqi",
+     "libelle": "Figer novembre",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.12-F16.16-comptabilite-tenue-dans-piliqi",
+     "libelle": "Figer novembre",
+     "compte": "PR Paul R. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E205",
+   "ecran": "Correction du crédit de TVA de départ (champ en édition)",
+   "page_nouvelle": "N17.4-correction-credit-tva-depart-champ-edition",
+   "dossier": "images-module-17",
+   "nb_boutons": 2,
+   "parties": {
+    "17": 2
+   },
+   "depart": {
+    "page": "F17.4-E14.2-noter-une-ca3",
+    "chemin": "images-module-1d/images-module-17-F17.4-E14.2-noter-une-ca3.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Corriger",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la correction du crédit de départ",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.4-E14.2-tva-credit-a-verifier",
+     "libelle": "Corriger",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E206",
+   "ecran": "Modification du crédit de TVA de départ par l’expert-comptable déclaré (champ en édition)",
+   "page_nouvelle": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "dossier": "images-module-17",
+   "nb_boutons": 2,
+   "parties": {
+    "17": 2
+   },
+   "depart": {
+    "page": "F17.4-E14.2-noter-une-ca3",
+    "chemin": "images-module-1d/images-module-17-F17.4-E14.2-noter-une-ca3.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Modifier",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la modification du crédit de départ (le crédit à confirmer est dessiné, F17.4)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "17",
+     "page": "F17.4-E14.2-tva-credit-a-verifier",
+     "libelle": "Modifier",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E300",
+   "ecran": "TVA d’un dossier non lié après la note du dépôt de la CA3 (état « déposée et notée »)",
+   "page_nouvelle": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+   "dossier": "images-module-17",
+   "nb_boutons": 1,
+   "parties": {
+    "17": 1
+   },
+   "depart": {
+    "page": "R17.1-tva-noter-le-depot",
+    "chemin": "images-module-17/R17.1-tva-noter-le-depot.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Enregistrer la note",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la CA3 notée d'un dossier non lié",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E302",
+   "ecran": "FEC produit pour le dossier (téléchargement et état « FEC produit »)",
+   "page_nouvelle": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+   "dossier": "images-module-17",
+   "nb_boutons": 1,
+   "parties": {
+    "17": 1
+   },
+   "depart": {
+    "page": "F17.12-N13.4-comptabilite-double-authentification",
+    "chemin": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Produire le FEC",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre le FEC produit après la double authentification",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E303",
+   "ecran": "FEC produit et remis à la société (état « FEC remis »)",
+   "page_nouvelle": "N17.12-fec-produit-remis-societe-etat-fec-remis",
+   "dossier": "images-module-17",
+   "nb_boutons": 1,
+   "parties": {
+    "17": 1
+   },
+   "depart": {
+    "page": "F17.12-N13.4-comptabilite-remise-du-fec",
+    "chemin": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Produire et remettre le FEC",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page de ce compte ne montre le FEC remis",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E304",
+   "ecran": "Honoraires à facturer après l’émission des cinq factures prêtes (liste mise à jour)",
+   "page_nouvelle": "N17.5-honoraires-facturer-apres-emission-cinq-factures",
+   "dossier": "images-module-17",
+   "nb_boutons": 1,
+   "parties": {
+    "17": 1
+   },
+   "depart": {
+    "page": "N17.5-honoraires-a-facturer-liste",
+    "chemin": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Émettre les 5 factures prêtes",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la liste après une émission en lot",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E305",
+   "ecran": "Lecture du PDF de la lettre de mission (version 2)",
+   "page_nouvelle": "N17.7-lecture-pdf-lettre-mission-version-2",
+   "dossier": "images-module-17",
+   "nb_boutons": 1,
+   "parties": {
+    "17": 1
+   },
+   "depart": {
+    "page": "N17.7-lettre-de-mission-signature-du-client",
+    "chemin": "images-module-17/N17.7-lettre-de-mission-signature-du-client.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Lire la lettre (PDF, version 2)",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "fichier téléchargé par ce geste : le téléchargement n'est pas un écran",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E306",
+   "ecran": "Comptes arrêtés après l’enregistrement de l’arrêté par le propriétaire (Q17.7 option a)",
+   "page_nouvelle": "N17.7-comptes-arretes-apres-enregistrement-arrete-prop",
+   "dossier": "images-module-17",
+   "nb_boutons": 1,
+   "parties": {
+    "17": 1
+   },
+   "depart": {
+    "page": "Q17.7-arreter-les-comptes-option-a",
+    "chemin": "images-module-17/Q17.7-arreter-les-comptes-option-a.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Enregistrer l’arrêté",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "écran de résultat non dessiné : l'option a est une question ouverte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E200",
+   "ecran": "TVA après « Confirmer le crédit » : bandeau « à vérifier » retiré, crédit marqué vérifié",
+   "page_nouvelle": "N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti",
+   "dossier": "images-module-14",
+   "nb_boutons": 2,
+   "parties": {
+    "14": 2
+   },
+   "depart": {
+    "page": "E14.2-noter-une-ca3",
+    "chemin": "images-module-1d/images-module-14-E14.2-noter-une-ca3.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Confirmer le crédit",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la TVA après la confirmation du crédit de départ (charges-et-tva.md l. 112)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "14",
+     "page": "E14.2-tva-credit-a-verifier",
+     "libelle": "Confirmer le crédit",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E201",
+   "ecran": "Fenêtre pour corriger le crédit de TVA de départ avec un motif obligatoire",
+   "page_nouvelle": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "dossier": "images-module-14",
+   "nb_boutons": 2,
+   "parties": {
+    "14": 2
+   },
+   "depart": {
+    "page": "E14.2-noter-une-ca3",
+    "chemin": "images-module-1d/images-module-14-E14.2-noter-une-ca3.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "Corriger",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre cette fenêtre (charges-et-tva.md l. 112)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "14",
+     "page": "E14.2-tva-credit-a-verifier",
+     "libelle": "Corriger",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  }
+ ]
+}

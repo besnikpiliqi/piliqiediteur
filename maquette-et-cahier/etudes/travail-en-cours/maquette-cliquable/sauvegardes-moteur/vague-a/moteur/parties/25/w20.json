@@ -1,0 +1,5159 @@
+{
+ "partie": "25",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E25.2-societe-mise-en-demeure",
+   "index": 42,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E25.2-societe-suspension-levee",
+   "index": 41,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E25.7-etablissement-bandeau-suspendu",
+   "index": 41,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E25.8-a-faire-actes-de-l-editeur-proprietaire",
+   "index": 46,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E25.2-societe-mise-en-demeure",
+   "index": 43,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E25.2-societe-suspension-levee",
+   "index": 42,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E25.7-etablissement-bandeau-suspendu",
+   "index": 42,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E25.8-a-faire-actes-de-l-editeur-proprietaire",
+   "index": 47,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "E25.2-societe-mise-en-demeure",
+   "index": 36,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "E25.2-societe-suspension-levee",
+   "index": 35,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "E25.7-etablissement-bandeau-suspendu",
+   "index": 35,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 36,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24-confirmation-verifie-apres-appel-alerte",
+   "raison": "W20 : écran dessiné (E030, W20j)",
+   "w20": "W20j",
+   "page": "E25.8-a-faire-actes-de-l-editeur-proprietaire",
+   "index": 40,
+   "libelle": "Vérifié après appel",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E25.9-attestation-version-majeure-et-signataire",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "index": 37,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E25.9-attestation-version-majeure-et-signataire",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "index": 38,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.8-registre-attestation-et-archives",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "index": 32,
+   "libelle": "Caisse sécurisée",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:N6.7-attestation-signee",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "index": 36,
+   "libelle": "Signer le volet 2",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E25.9-attestation-version-majeure-et-signataire",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20o",
+   "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E25.9-attestation-version-majeure-et-signataire",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20o",
+   "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "index": 34,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "raison": "W20 : écran dessiné (E178, W20o)",
+   "w20": "W20o",
+   "page": "N25.9-recuperation-recue",
+   "index": 19,
+   "libelle": "Ouvrir dans la page",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "raison": "W20 : écran dessiné (E178, W20o)",
+   "w20": "W20o",
+   "page": "N25.9-recuperation-recue",
+   "index": 20,
+   "libelle": "Ouvrir dans la page",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "raison": "W20 : écran dessiné (E178, W20o)",
+   "w20": "W20o",
+   "page": "N25.9-recuperation-recue",
+   "index": 21,
+   "libelle": "Ouvrir dans la page",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperation-recue",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "index": 24,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperation-recue",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "index": 25,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperation-refusee",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "index": 23,
+   "libelle": "Refuser",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin",
+   "raison": "W20 : écran dessiné (E353, W20o)",
+   "w20": "W20o",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 14,
+   "libelle": "Assistance de PILIQI",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin",
+   "index": 32,
+   "libelle": "Fermer l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie",
+   "raison": "W20 : écran dessiné (E354, W20o)",
+   "w20": "W20o",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 40,
+   "libelle": "Fermer l’accès",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de",
+   "raison": "W20 : écran dessiné (E355, W20o)",
+   "w20": "W20o",
+   "page": "N25.14-adresses-ip",
+   "index": 22,
+   "libelle": "Ajouter une adresse",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de",
+   "index": 19,
+   "libelle": "Préparer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.14-adresses-ip",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de",
+   "index": 20,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.14-adresses-ip",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de-apres",
+   "index": 19,
+   "libelle": "Retirer ma préparation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "raison": "W20 : écran dessiné (E356, W20o)",
+   "w20": "W20o",
+   "page": "N25.15-attestations-liste",
+   "index": 19,
+   "libelle": "Ouvrir le PDF du modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "index": 24,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20o",
+   "page": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "index": 25,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-redonner-une-copie",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "index": 21,
+   "libelle": "Redonner une copie",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-redonner-une-copie",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "index": 22,
+   "libelle": "Redonner une copie",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-redonner-une-copie",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "index": 23,
+   "libelle": "Redonner une copie",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.1-accueil-proprietaire-etapes-depliees",
+   "raison": "W20 : écran dessiné (E902, W20r)",
+   "w20": "W20r",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 32,
+   "libelle": "Afficher",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-operateur",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-operateur",
+   "index": 9,
+   "libelle": "Récupérations 1",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-operateur",
+   "index": 10,
+   "libelle": "Ouvertures 1",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-operateur",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-operateur",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-operateur",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-operateur",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-rien-a-traiter",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-rien-a-traiter",
+   "index": 9,
+   "libelle": "Récupérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-rien-a-traiter",
+   "index": 10,
+   "libelle": "Ouvertures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-rien-a-traiter",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-rien-a-traiter",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-rien-a-traiter",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.2-tableau-de-bord-rien-a-traiter",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 9,
+   "libelle": "Récupérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 10,
+   "libelle": "Ouvertures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-approuve",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-approuve",
+   "index": 9,
+   "libelle": "Récupérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-approuve",
+   "index": 10,
+   "libelle": "Ouvertures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-approuve",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-approuve",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-approuve",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-approuve",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-en-attente",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-en-attente",
+   "index": 9,
+   "libelle": "Récupérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-en-attente",
+   "index": 10,
+   "libelle": "Ouvertures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-en-attente",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-en-attente",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-en-attente",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-en-attente",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-refuse",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-refuse",
+   "index": 9,
+   "libelle": "Récupérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-refuse",
+   "index": 10,
+   "libelle": "Ouvertures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-refuse",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-refuse",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-refuse",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-refuse",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-situation-changee",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-situation-changee",
+   "index": 9,
+   "libelle": "Récupérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-situation-changee",
+   "index": 10,
+   "libelle": "Ouvertures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-situation-changee",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-situation-changee",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-situation-changee",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.7-geste-situation-changee",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.13-journaux-operateur-simple",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.13-journaux-operateur-simple",
+   "index": 9,
+   "libelle": "Récupérations 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.13-journaux-operateur-simple",
+   "index": 10,
+   "libelle": "Ouvertures 2",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.13-journaux-operateur-simple",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.13-journaux-operateur-simple",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.13-journaux-operateur-simple",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.13-journaux-operateur-simple",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.18-statistiques-refus-operateur",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.18-statistiques-refus-operateur",
+   "index": 9,
+   "libelle": "Récupérations 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.18-statistiques-refus-operateur",
+   "index": 10,
+   "libelle": "Ouvertures 2",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.18-statistiques-refus-operateur",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.18-statistiques-refus-operateur",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.18-statistiques-refus-operateur",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.18-statistiques-refus-operateur",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.3-societes-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.3-societes-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 7,
+   "libelle": "Sociétés",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-recuperations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.9-recuperations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 9,
+   "libelle": "Récupérations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouvertures-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.11-ouvertures-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 10,
+   "libelle": "Ouvertures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.16-vue-du-mois)",
+   "w20": "W25-meme-partie",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 11,
+   "libelle": "Abonnements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-attestations-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.15-attestations-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 12,
+   "libelle": "Attestations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.17-violations-registre",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.17-violations-registre)",
+   "w20": "W25-meme-partie",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 13,
+   "libelle": "Violations et demandes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.12-journal-liste",
+   "raison": "W25 : cible proposée dans la même partie (25:N25.12-journal-liste)",
+   "w20": "W25-meme-partie",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 14,
+   "libelle": "Journal de l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-charges",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 7,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-tva",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 8,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-parametres-fiscaux",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-identite",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 11,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouverte-cadre-rouge",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 9,
+   "libelle": "Équipe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 12,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 13,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 14,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 15,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 16,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 17,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 18,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 19,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 20,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 21,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 22,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 23,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 24,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 25,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 26,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 27,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 28,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 29,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 30,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 31,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 32,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 33,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 34,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 35,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 36,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 37,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 38,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 39,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 40,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 41,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 42,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 43,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 44,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 45,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 46,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 47,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 48,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 49,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 50,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 51,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 52,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 53,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 54,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 55,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 56,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 57,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 58,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 59,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 60,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 61,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 62,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 63,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 64,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 65,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 66,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 67,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 68,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 69,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 70,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 71,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 72,
+   "libelle": "↩",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 73,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 74,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 75,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 76,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 77,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 78,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 79,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 80,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 81,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 82,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 83,
+   "libelle": "!",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 84,
+   "libelle": "!",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 85,
+   "libelle": "!",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 86,
+   "libelle": "!",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 87,
+   "libelle": "◦",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 88,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 89,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 90,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 91,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 92,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 93,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 94,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 95,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 96,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 97,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 98,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 99,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 100,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 101,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 102,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 103,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 104,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 105,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 106,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 107,
+   "libelle": "✓",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 108,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 109,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 110,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 111,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 112,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 113,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 114,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 115,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 116,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 117,
+   "libelle": "✓ 3",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-charges",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-tva",
+   "index": 7,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-tva",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-tva",
+   "index": 8,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-parametres-fiscaux",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-tva",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-identite",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-tva",
+   "index": 11,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouverte-cadre-rouge",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-tva",
+   "index": 9,
+   "libelle": "Équipe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-charges",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-parametres-fiscaux",
+   "index": 7,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-tva",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-parametres-fiscaux",
+   "index": 8,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-parametres-fiscaux",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-parametres-fiscaux",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-identite",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-parametres-fiscaux",
+   "index": 11,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouverte-cadre-rouge",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-parametres-fiscaux",
+   "index": 9,
+   "libelle": "Équipe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-charges",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-identite",
+   "index": 7,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-tva",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-identite",
+   "index": 8,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-parametres-fiscaux",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-identite",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-cadre-rouge-identite",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-identite",
+   "index": 11,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.11-ouverte-cadre-rouge",
+   "raison": "W20 : lien du lot",
+   "w20": "W25f",
+   "page": "N25.11-cadre-rouge-identite",
+   "index": 9,
+   "libelle": "Équipe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.1-journal-d-audit-actes-de-l-editeur",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.1-journal-d-audit-actes-de-l-editeur",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.1-journal-d-audit-actes-de-l-editeur",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.1-journal-d-audit-actes-de-l-editeur",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.1-journal-d-audit-intervention-de-l-editeur",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.1-journal-d-audit-intervention-de-l-editeur",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.1-journal-d-audit-intervention-de-l-editeur",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.1-journal-d-audit-intervention-de-l-editeur",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-mise-en-demeure",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-mise-en-demeure",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-mise-en-demeure",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-mise-en-demeure",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-suspendue-par-l-editeur-motif-proprietaire",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-suspendue-par-l-editeur-motif-proprietaire",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-suspendue-par-l-editeur-motif-proprietaire",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-suspendue-par-l-editeur-motif-proprietaire",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-suspension-levee",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-suspension-levee",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-suspension-levee",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.2-societe-suspension-levee",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.3-societe-revoquee",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.3-societe-revoquee",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.3-societe-revoquee",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.3-societe-revoquee",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.7-etablissement-bandeau-suspendu",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.7-etablissement-bandeau-suspendu",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.7-etablissement-bandeau-suspendu",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.7-etablissement-bandeau-suspendu",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.7-etablissements-suspendu-par-l-editeur",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.7-etablissements-suspendu-par-l-editeur",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.7-etablissements-suspendu-par-l-editeur",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.7-etablissements-suspendu-par-l-editeur",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "F25.7-journal-d-audit-filtre-origine-l-editeur",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "F25.7-journal-d-audit-filtre-origine-l-editeur",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "F25.7-journal-d-audit-filtre-origine-l-editeur",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "F25.7-journal-d-audit-filtre-origine-l-editeur",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 8,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 12,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.8-a-faire-actes-de-l-editeur-administrateur",
+   "index": 13,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.8-a-faire-actes-de-l-editeur-proprietaire",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.8-a-faire-actes-de-l-editeur-proprietaire",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.8-a-faire-actes-de-l-editeur-proprietaire",
+   "index": 13,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "E25.8-a-faire-actes-de-l-editeur-proprietaire",
+   "index": 14,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "raison": "W20 : écran dessiné (E177, W20o)",
+   "w20": "W20o",
+   "page": "E25.9-attestation-version-majeure-et-signataire",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "raison": "W20 : écran dessiné (E177, W20o)",
+   "w20": "W20o",
+   "page": "E25.9-attestation-version-majeure-et-signataire",
+   "index": 34,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "raison": "W20 : écran dessiné (E177, W20o)",
+   "w20": "W20o",
+   "page": "F25.10-attestation-version-majeure",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N25.2-administration-societe-cabinet-vue-proprietaire",
+   "raison": "W20 : écran dessiné (E055, W20b)",
+   "w20": "W20b",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 33,
+   "libelle": "Ouvrir l’administration de la société",
+   "w16": "nouveau",
+   "w24": "réaligné"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#89), accueil du cabinet en fond : charges à valider du dossier 0427 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 94,
+   "libelle": "5 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#90), accueil du cabinet en fond : dossier 0427 : sa synthèse, partie 16 (dessinée pour un autre compte du cabinet)",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 95,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#91), accueil du cabinet en fond : charges à valider du dossier 0512 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 96,
+   "libelle": "2 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-lien-insuffisant",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#92), accueil du cabinet en fond : dossier 0512 : sa synthèse, partie 16 (dessinée pour un autre compte du cabinet)",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 97,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossier-equipe-proposee",
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#93), accueil du cabinet en fond : dossier 0388 (Dr A. K., demande de lien reçue) : sa fiche, même dossier",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 98,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#94), accueil du cabinet en fond : charges à valider du dossier 0633 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 99,
+   "libelle": "2 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-mettre-fin-au-lien",
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#95), accueil du cabinet en fond : dossier 0633 (Lebrun Mobile) : sa fiche vue par la propriétaire, dessinée avec la fenêtre « Mettre fin au lien » (aucune page sans fenêtre)",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 100,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#96), accueil du cabinet en fond : charges à valider du dossier 0641 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 101,
+   "libelle": "5 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-hors-de-piliqi",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#97), accueil du cabinet en fond : dossier 0641 : sa synthèse, partie 16 (dessinée pour un autre compte du cabinet)",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 102,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-collaboratrice",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#98), accueil du cabinet en fond : charges à valider du dossier 0655 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 103,
+   "libelle": "3 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#99), accueil du cabinet en fond : crédit de TVA de départ à vérifier : écran de TVA (vue de l’expert-comptable déclaré), partie 14",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 104,
+   "libelle": "Crédit de TVA de départ à vérifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.1-synthese-tenue-dans-piliqi",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#100), accueil du cabinet en fond : dossier 0655 : sa synthèse, partie 16 (dessinée pour un autre compte du cabinet)",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 105,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-signataire",
+   "candidats_hors": [],
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#101), accueil du cabinet en fond : charges à valider du dossier 0702 : écran « Charges » du dossier, partie 14",
+   "w20": "W24-fond",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 106,
+   "libelle": "5 charges à valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-administrateur",
+   "index": 8,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-administrateur",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-administrateur",
+   "index": 12,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-administrateur",
+   "index": 13,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-aucune",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-aucune",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-aucune",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-aucune",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-demandee",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-demandee",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-demandee",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-demandee",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-echue",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-echue",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-echue",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-echue",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-en-cours",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-en-cours",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-en-cours",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-en-cours",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-fermee",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-fermee",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-fermee",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-fermee",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-incident",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-incident",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-incident",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-incident",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-pages-lues",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-pages-lues",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-pages-lues",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-pages-lues",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-requisition-revelee",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-requisition-revelee",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-requisition-revelee",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.19-assistance-requisition-revelee",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-arretee-par-un-autre-compte",
+   "index": 8,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-arretee-par-un-autre-compte",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-arretee-par-un-autre-compte",
+   "index": 12,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-arretee-par-un-autre-compte",
+   "index": 13,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.20-opposition-opposee-vue-proprietaire-cabinet-clai",
+   "raison": "W20 : écran dessiné (E357, W20o)",
+   "w20": "W20o",
+   "page": "N25.20-opposition-cabinet",
+   "index": 29,
+   "libelle": "Je m’oppose",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-en-cours",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-en-cours",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-en-cours",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-en-cours",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-en-cours-administrateur",
+   "index": 8,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-en-cours-administrateur",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-en-cours-administrateur",
+   "index": 12,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-en-cours-administrateur",
+   "index": 13,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-opposee",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-opposee",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-opposee",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-opposee",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-terminee",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-terminee",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-terminee",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-terminee",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-transfert-en-cours",
+   "index": 9,
+   "libelle": "Identité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-transfert-en-cours",
+   "index": 11,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-transfert-en-cours",
+   "index": 14,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu dont la page est dessinée pour un autre compte (relier.py)",
+   "w20": "reparation",
+   "page": "N25.20-opposition-transfert-en-cours",
+   "index": 15,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20o",
+   "page": "N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie",
+   "index": 31,
+   "libelle": "Pages lues",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20o",
+   "page": "N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin",
+   "index": 31,
+   "libelle": "Pages lues",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : La carte de la société lue, en tête du menu, ne mène à aucune page : l’espace lu ne montre que la comptabilité, les charges, la TVA, l’équipe et les réglages, jamais un tableau de bord ni un accueil (administration-de-l-editeur.md l. 42).",
+   "w20": "W25-agents",
+   "page": "N25.11-ouverte-cadre-rouge",
+   "index": 5,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : La carte de la société lue, en tête du menu, ne mène à aucune page : l’espace lu ne montre que la comptabilité, les charges, la TVA, l’équipe et les réglages, jamais un tableau de bord ni un accueil (administration-de-l-editeur.md l. 42).",
+   "w20": "W25-agents",
+   "page": "N25.11-page-interdite",
+   "index": 5,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : page « Charges » de la société lue dans le cadre rouge (administration-de-l-editeur.md l. 42, lot W25f)",
+   "w20": "W25-manuel",
+   "page": "N25.11-ouverte-cadre-rouge",
+   "index": 7,
+   "libelle": "Charges",
+   "w16": "nouveau",
+   "cible": "N25.11-cadre-rouge-charges"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : page « TVA » de la société lue dans le cadre rouge (lot W25f)",
+   "w20": "W25-manuel",
+   "page": "N25.11-ouverte-cadre-rouge",
+   "index": 8,
+   "libelle": "TVA",
+   "w16": "nouveau",
+   "cible": "N25.11-cadre-rouge-tva"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : page « Paramètres fiscaux » de la société lue dans le cadre rouge (lot W25f)",
+   "w20": "W25-manuel",
+   "page": "N25.11-ouverte-cadre-rouge",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau",
+   "cible": "N25.11-cadre-rouge-parametres-fiscaux"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : page « Identité » de la société lue dans le cadre rouge (lot W25f)",
+   "w20": "W25-manuel",
+   "page": "N25.11-ouverte-cadre-rouge",
+   "index": 11,
+   "libelle": "Identité",
+   "w16": "nouveau",
+   "cible": "N25.11-cadre-rouge-identite"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : la carte de la société lue, en tête du menu du cadre rouge, ne mène à aucune page : l’espace lu ne montre jamais un accueil (administration-de-l-editeur.md l. 42)",
+   "w20": "W25-manuel",
+   "page": "N25.11-cadre-rouge-identite",
+   "index": 5,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : la carte de la société lue, en tête du menu du cadre rouge, ne mène à aucune page : l’espace lu ne montre jamais un accueil (administration-de-l-editeur.md l. 42)",
+   "w20": "W25-manuel",
+   "page": "N25.11-cadre-rouge-parametres-fiscaux",
+   "index": 5,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : la carte de la société lue, en tête du menu du cadre rouge, ne mène à aucune page : l’espace lu ne montre jamais un accueil (administration-de-l-editeur.md l. 42)",
+   "w20": "W25-manuel",
+   "page": "N25.11-cadre-rouge-tva",
+   "index": 5,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W25 : la carte de la société lue, en tête du menu du cadre rouge, ne mène à aucune page : l’espace lu ne montre jamais un accueil (administration-de-l-editeur.md l. 42)",
+   "w20": "W25-manuel",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 5,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : page « Charges » de la société lue dans le cadre rouge (administration-de-l-editeur.md l. 42, lot W25f)",
+   "w20": "W25-manuel",
+   "page": "N25.11-page-interdite",
+   "index": 7,
+   "libelle": "Charges",
+   "w16": "nouveau",
+   "cible": "N25.11-cadre-rouge-charges"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : page « TVA » de la société lue dans le cadre rouge (lot W25f)",
+   "w20": "W25-manuel",
+   "page": "N25.11-page-interdite",
+   "index": 8,
+   "libelle": "TVA",
+   "w16": "nouveau",
+   "cible": "N25.11-cadre-rouge-tva"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : page « Paramètres fiscaux » de la société lue dans le cadre rouge (lot W25f)",
+   "w20": "W25-manuel",
+   "page": "N25.11-page-interdite",
+   "index": 10,
+   "libelle": "Paramètres fiscaux",
+   "w16": "nouveau",
+   "cible": "N25.11-cadre-rouge-parametres-fiscaux"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : page « Identité » de la société lue dans le cadre rouge (lot W25f)",
+   "w20": "W25-manuel",
+   "page": "N25.11-page-interdite",
+   "index": 11,
+   "libelle": "Identité",
+   "w16": "nouveau",
+   "cible": "N25.11-cadre-rouge-identite"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : téléchargement du PDF de la facture de PILIQI : un geste d’affichage, l’opérateur reste dans l’espace de l’éditeur",
+   "w20": "W25-manuel",
+   "page": "N25.16-facture-de-piliqi",
+   "index": 21,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "raison": "W20 suite : écran dessiné (E178, W20o)",
+   "w20": "suite",
+   "page": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "index": 19,
+   "libelle": "Ouvrir dans la page",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "raison": "W20 suite : écran dessiné (E178, W20o)",
+   "w20": "suite",
+   "page": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "index": 20,
+   "libelle": "Ouvrir dans la page",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "raison": "W20 suite : écran dessiné (E178, W20o)",
+   "w20": "suite",
+   "page": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "index": 21,
+   "libelle": "Ouvrir dans la page",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "raison": "W20 suite : écran dessiné (E356, W20o)",
+   "w20": "suite",
+   "page": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "index": 19,
+   "libelle": "Ouvrir le PDF du modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.15-attestations-liste",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.18-statistiques-territoires",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.15-redonner-une-copie",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-liberer-le-siret-d-un-etablissement",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.5-fiche-compte-proprietaire",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-validee-etablissements",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-geste-en-attente",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-transmettre-une-demande-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.3-societes-liste",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-envoyer-un-courrier",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-etat-suspendue",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-clore-une-inscription",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.3-societes-vide",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-transfert-compte-nouveau",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-etat-levee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-prendre-la-demande",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-liste-des-procedures",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-revoquee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.5-fiche-compte-administrateur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-clore-une-inscription-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-geste-refus-premier",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.2-tableau-de-bord-operateur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-examiner-les-pieces-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.21-fiche-abonnement-sans-formule-propre",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-second-facteur-perdu",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.17-demandes-liste",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-ordre-des-experts-comptables-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-etat-pages-lues",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.3-societes-aucun-resultat",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-geste-situation-changee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-ordre-des-experts-comptables",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.3-societes-trop-court",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-revoquer-une-societe",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-validee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-validee-verification",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-suspension-etablissement",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperations-liste",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-operateurs-liste",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.17-violations-registre",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-desactiver-dernier-administrateur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.16-facture-de-piliqi",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-attente",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-close-propriete-transmise",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-liberer-un-siret-saisi-par-erreur-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.21-ecrire-formule-propre",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-desactiver",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.18-statistiques-refus-operateur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-inviter",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-revoquer-une-societe-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-suspension-sans-preavis",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de-apres",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-resiliee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-envoyer-un-courrier-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.2-tableau-de-bord-administrateur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-recue",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-opposition-en-cours",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.16-vue-du-mois",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.12-journal-chaine-rompue",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-suspension-societe",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-corriger-un-siren-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-etat-refermee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-examiner-un-siren",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-courrier-envoye",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-arretee-par-une-opposition",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-decision-refusee-proprietaire-change",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.2-tableau-de-bord-rien-a-traiter",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.13-journaux-liste",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.17-demande-transmettre",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-examiner-les-pieces",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-validee-abonnement",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-suspendue-impaye",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.15-signer-le-modele",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-examiner-un-siren-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.21-geste-formule-propre-refus-meme-operateur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.15-pdf-modele-attestation-editeur-version-majeure-1",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-changer-la-fin-d-exercice",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-suspendue-editeur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.6-modele-brouillon",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-etat-demandee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-controler-le-code-d-activite",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-ouvrir-un-acces-requisition",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-suspension-refus-procedure-en-cours",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-validee-ouvertures",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.12-journal-ligne",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-mise-en-demeure",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.18-statistiques-jour",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-charger-un-referentiel-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-geste-expire",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-annuler-une-cession",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.6-modele-en-attente",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-geste-premier-operateur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.16-avoir-de-piliqi",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-abandonnee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-decidee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-etat-mise-en-demeure-envoyee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-retirer-un-ticket-z-non-signe",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-controler-le-code-d-activite-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.12-journal-ligne-connexion",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-annuler-une-cession-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.17-violation-fiche",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-transfert-compte-existant",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-ouvrir-un-acces-incident",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-requisition-cachee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-retirer-un-ticket-z-non-signe-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-corriger-le-territoire-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-a-decider",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.6-modele-refuse-par-un-controle",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.13-journaux-operateur-simple",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-revue",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-liberer-le-siret-d-un-etablissement-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.12-journal-liste",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.16-virement-recu",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-transmettre-une-demande",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.21-fiche-abonnement-formule-propre-en-vigueur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-geste-refuse",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-liberer-un-siret-saisi-par-erreur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-adresses-ip",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-etat-prete-a-suspendre",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-changer-la-fin-d-exercice-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-trop-de-gestes-graves",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-close",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.14-changer-le-role",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.9-recuperation-refusee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.17-demande-refus",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.12-journal-aucun-resultat",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-ouvertures-liste",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-geste-approuve",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-validee-procedures",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.6-modele-fait",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.17-violation-noter",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.4-fiche-societe-validee-comptes",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.10-suspension-levee",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-etat-ouverte",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.11-etat-expiree",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-charger-un-referentiel",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-corriger-un-siren",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.8-corriger-le-territoire",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.13-journaux-tout-lu",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N25.1-connexion-formulaire",
+   "raison": "W20 manuel : « Déconnexion » de l’opérateur : la page de connexion de l’opérateur",
+   "w20": "manuel",
+   "page": "N25.7-geste-un-seul-operateur",
+   "index": 5,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : equipe-du-cabinet.md : fiche d’un membre, comme « Voir la fiche » #72 de R3.5 (même carte)",
+   "w20": "W25-agents",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 72,
+   "libelle": "Voir la fiche",
+   "w16": "nouveau",
+   "cible_hors": "13:N13.1-fiche-d-un-membre",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : equipe-du-cabinet.md, vigilance et sa conservation : fenêtre « Noter la date de fin de la relation » de Café Rivoli, même compte (Claire D.)",
+   "w20": "W25-agents",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 83,
+   "libelle": "Noter la date",
+   "w16": "nouveau",
+   "cible_hors": "13:N13.1-fenetre-noter-date-fin-relation-avec-client-dont"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : cabinets.md, vigilance anti-blanchiment : la carte « 1 vigilance à revoir » ouvre la revue de la vigilance du dossier 0427, déjà dessinée pour Claire D. ; même lien que la même carte des pages R26.x (#88)",
+   "w20": "W25-agents",
+   "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+   "index": 87,
+   "libelle": "Ouvrir",
+   "w16": "nouveau",
+   "cible_hors": "26:N26.1-revue-annuelle-vigilance-dossier-cabinet"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : filtre de mois : geste d’affichage, comme « Janv. » à « Nov. » de la même page",
+   "w20": "W25-agents",
+   "page": "N25.11-cadre-rouge-charges",
+   "index": 129,
+   "libelle": "Déc.",
+   "w16": "nouveau"
+  }
+ ]
+}

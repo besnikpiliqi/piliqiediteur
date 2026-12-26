@@ -1,0 +1,68 @@
+{
+ "partie": "societe/controles",
+ "ecrans": [
+  {
+   "code": "N17.9",
+   "galerie": "Contrôles de la comptabilité · propriétaire",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.9-controles-de-la-comptabilite-proprietaire.html",
+     "titre": "Contrôles de la comptabilité · propriétaire"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Contrôles",
+     "Achats et fournisseurs",
+     "Trésorerie",
+     "Ventes et écritures",
+     "État : TVA et IS"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Exercice",
+      "type": "select",
+      "choix": [
+       "Exercice 2027 (en cours)"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Achats et fournisseursPièces reçues non comptabilisées3 charges à validerCorrigerFactures en doubleAucune",
+     "TrésorerieRapprochement bancaire au 30/11 Ne bloque pas : confirmation écrite à la clôture6 opérations à affecter · écart du rapprochement :",
+     "Ventes et écrituresCréances échues depuis plus de 30 joursAucuneÉcritures en brouillardAucuneBalance équilibréeDébits et crédits égaux",
+     "État : TVA et ISChiffre d’affaires déclaré et comptabiliséCA3 déposées = chiffre d’affaires comptabilisé (écart 0 €)"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Relancer les contrôles",
+     "sorte": "affiche",
+     "cible": "N17.9 · Contrôles de la comptabilité · propriétaire",
+     "partie_cible": "societe/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.9-controles-de-la-comptabilite-proprietaire.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E10.1 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.9-controles-de-la-comptabilite-proprietaire.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "N11.7 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.9-controles-de-la-comptabilite-proprietaire.html"
+    }
+   ]
+  }
+ ]
+}

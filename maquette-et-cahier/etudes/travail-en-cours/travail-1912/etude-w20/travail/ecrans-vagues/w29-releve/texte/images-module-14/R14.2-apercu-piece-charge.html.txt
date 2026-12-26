@@ -1,0 +1,404 @@
+La pièce d'une charge · collaboratrice comptable · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · La pièce d'une charge, vue par Inès B., collaboratrice comptable : la facture du fournisseur FE-27-4410 de la charge « Transport de marchandises » de novembre 2027, lue dans une fenêtre de lecture au-dessus de « Charges » du dossier 0633, avec les chiffres de la charge à côté (charges-et-tva.md l. 20 et l. 29).
+Ajout · Le cabinet lié voit les charges et leur pièce ; la pièce d'une facture de PILIQI qui nomme des établissements qu'il ne voit pas ne se lit pas (charges-et-tva.md l. 20 et l. 29).
+Ajout · La pièce vient d'une plateforme agréée : sa facture porte le fournisseur, le n° et la date, le taux et le montant de la TVA, le total TTC (charges-et-tva.md l. 29).
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaboratrice comptable marque les pièces, valide les charges
+Charges validées en 2027
+51 699,40 €
+Hors taxes · 116 charges validées
+TVA récupérée
+9 500,43 €
+Sur les charges validées
+À valider
+2
+Déposées, à vous de valider
+Renvoyées à la société
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Lyon 3e · Guillotière
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv. J
+Févr. F
+Mars M
+Avr. A
+Mai M
+Juin J
+Juil. J
+Août A
+Sept. S
+Oct. O
+Nov. N
+Déc. D
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Fournitures
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Transport de marchandises
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Autres
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI du Commerce N° SCI-LOY-11-2027 Plateforme agréée
+2 760,00 €
+460,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Électricité Pièce du 05/11/2027
+Énergie Locale N° EL-2027-130522 Plateforme agréée
+288,00 €
+48,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Téléphone et internet Pièce du 20/11/2027
+Télécom Pro N° TP-11-2027-LM Plateforme agréée
+102,00 €
+17,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Assurances Pièce du 01/11/2027
+Assurance Commerce Plus N° ACP-2027-11 Plateforme agréée
+165,00 €
+0,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° CE-2027-11-0633 Plateforme agréée
+936,00 €
+156,00 €
+Corriger
+! À valider
+Transport de marchandises Pièce du 14/11/2027
+Fret Express (transitaire) N° FE-27-4410 Plateforme agréée
+222,00 €
+37,00 €
+Valider
+✓ Validée Validée par le cabinet
+Abonnements et logiciels Pièce du 01/11/2027
+Caisse Pro Solutions N° CPS-2711 Plateforme agréée
+154,80 €
+25,80 €
+Corriger
+! À valider
+Autres Pièce du 30/11/2027
+Place de marché en ligne (Irlande) N° PDM-COM-11-2027 · établi hors de France Saisie du client · N. Lebrun
+311,04 €
+62,21 €
+Valider
+Total du mois
+4 938,84 €
+806,01 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+5 879,28 €
+ventes nettes des avoirs
+TVA déductible
+4 614,80 €
+achats 3 908,00 € + charges validées 706,80 €
+TVA du mois (réelle)
+1 264,48 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+1 227,48 €
+avec 99,21 € de TVA de charges à valider
+TVA du trimestre après le report du crédit : 4e trimestre 2027
+TVA collectée
+TVA déductible
+TVA du trimestre
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+13 646,17 €
+9 430,69 €
+4 215,48 €
+0,00 €
+4 215,48 €
+0,00 €
+Estimation, avec les charges à valider
+13 708,38 €
+9 529,90 €
+4 178,48 €
+0,00 €
+4 178,48 €
+0,00 €
+TVA du trimestre 4 215,48 € − crédit reporté 0,00 € (non déclaré).
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.
+La pièce
+Pièce 1 sur 1 · FE-27-4410.xml
+Fret Express
+Transitaire · transport de marchandises
+Facture N° FE-27-4410
+du 14/11/2027
+Facturé à
+SAS Lebrun Mobile · SIREN 004 459 954
+Désignation
+HT
+TVA 20 %
+TTC
+Transport de marchandises, tournée de novembre 2027
+185,00 €
+37,00 €
+222,00 €
+Total TTC
+222,00 €
+Pièce reçue par une plateforme agréée.
+La charge
+Type
+Transport de marchandises
+Fournisseur
+Fret Express (transitaire)
+N° de la pièce
+FE-27-4410
+Date de la pièce
+14/11/2027
+Établissement
+Toute la société
+Mois de TVA
+Novembre 2027 · à confirmer au paiement
+Origine
+Plateforme agréée
+HT
+185,00 €
+TVA
+37,00 € (20 %)
+TTC
+222,00 €
+TVA déductible
+37,00 € · toute la TVA d'un transport de marchandises
+Fermer

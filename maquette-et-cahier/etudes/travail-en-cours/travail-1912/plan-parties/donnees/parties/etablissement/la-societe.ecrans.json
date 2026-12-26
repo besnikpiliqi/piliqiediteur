@@ -1,0 +1,557 @@
+{
+ "partie": "etablissement/la-societe",
+ "ecrans": [
+  {
+   "code": "E26.8",
+   "galerie": "« La société » de Lyon · Les Halles",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.8-la-societe-lyon.html",
+     "titre": "« La société » de Lyon · Les Halles"
+    },
+    {
+     "chemin": "en-cours/images-module-26/E26.8-la-societe-vincennes.html",
+     "titre": "« La société » de Vincennes · Château"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MAISON FERRAND"
+     ],
+     [
+      "SIREN",
+      "007 788 995"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type d’activité",
+      "Épicerie fine et cave"
+     ],
+     [
+      "Immatriculation",
+      "RCS Lyon"
+     ],
+     [
+      "N° de TVA",
+      "FR85007788995"
+     ],
+     [
+      "Siège",
+      "102 cours Lafayette, 69003 Lyon"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ],
+     [
+      "Type de société",
+      "Entreprise"
+     ],
+     [
+      "Code d’activité de l’établissement",
+      "47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres "
+     ],
+     [
+      "Activités cochées",
+      "Revente d’articles"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.8-la-societe-lyon.html"
+    }
+   ]
+  },
+  {
+   "code": "E3.3",
+   "galerie": "La société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.3-la-societe-depuis-debits-type-et-activite.html",
+     "titre": "La société"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-03-E3.3-la-societe-guyane-sans-regime.html",
+     "titre": "La société"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-03-E3.3-la-societe-saint-martin-tgca.html",
+     "titre": "La société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MOBILE EXPRESS"
+     ],
+     [
+      "SIREN",
+      "005 569 900"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type d’activité",
+      "Vente au détail et réparation de téléphones"
+     ],
+     [
+      "Immatriculation",
+      "RCS Paris"
+     ],
+     [
+      "N° de TVA",
+      "FR07005569900"
+     ],
+     [
+      "Siège",
+      "112 rue Oberkampf, 75011 Paris"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ],
+     [
+      "Option pour les débits",
+      "Option depuis le 01/07/2027 : la mention « Option pour le paiement de la taxe d’"
+     ],
+     [
+      "Type de société",
+      "Entreprise"
+     ],
+     [
+      "Code d’activité de l’établissement",
+      "95.10Y · Réparation et entretien d’ordinateurs et d’équipements de communication"
+     ],
+     [
+      "Activités cochées",
+      "Revente d’articles · Objets d’occasion"
+     ],
+     [
+      "Numéro d’identification TGCA",
+      "97 000 0123 456"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.3-la-societe-depuis-debits-type-et-activite.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.6",
+   "galerie": "La société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.6-la-societe-lecture-seule-et-administrateur-autorise.html",
+     "titre": "La société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MOBILE EXPRESS"
+     ],
+     [
+      "SIREN",
+      "005 569 900"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type d’activité",
+      "Vente au détail et réparation de téléphones"
+     ],
+     [
+      "Immatriculation",
+      "RCS Paris"
+     ],
+     [
+      "N° de TVA",
+      "FR07005569900"
+     ],
+     [
+      "Siège",
+      "112 rue Oberkampf, 75011 Paris"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.6-la-societe-lecture-seule-et-administrateur-autorise.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.7",
+   "galerie": "La société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.7-la-societe-type-de-societe.html",
+     "titre": "La société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MOBILE EXPRESS"
+     ],
+     [
+      "SIREN",
+      "005 569 900"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type de société",
+      "Entreprise"
+     ],
+     [
+      "Immatriculation",
+      "RCS Paris"
+     ],
+     [
+      "N° de TVA",
+      "FR07005569900"
+     ],
+     [
+      "Siège",
+      "112 rue Oberkampf, 75011 Paris"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.7-la-societe-type-de-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.8",
+   "galerie": "La société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-03-F3.8-la-societe-regime-hors-territoire-de-la-tva.html",
+     "titre": "La société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MOBILE EXPRESS"
+     ],
+     [
+      "SIREN",
+      "005 569 900"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type d’activité",
+      "Vente au détail et réparation de téléphones"
+     ],
+     [
+      "Immatriculation",
+      "RCS Paris"
+     ],
+     [
+      "N° de TVA",
+      "FR07005569900"
+     ],
+     [
+      "Siège",
+      "112 rue Oberkampf, 75011 Paris"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-03-F3.8-la-societe-regime-hors-territoire-de-la-tva.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "La société · propriétaire · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-societe-panneau-etablissement-vue-s-haddad-propr.html",
+     "titre": "La société · propriétaire · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MOBILE EXPRESS"
+     ],
+     [
+      "SIREN",
+      "005 569 900"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type d’activité",
+      "Vente au détail et réparation de téléphones"
+     ],
+     [
+      "Immatriculation",
+      "RCS Paris"
+     ],
+     [
+      "N° de TVA",
+      "FR07005569900"
+     ],
+     [
+      "Siège",
+      "112 rue Oberkampf, 75011 Paris"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ],
+     [
+      "Option pour les débits",
+      "Option depuis le 01/07/2027 : la mention « Option pour le paiement de la taxe d’"
+     ],
+     [
+      "Type de société",
+      "Entreprise"
+     ],
+     [
+      "Code d’activité de l’établissement",
+      "95.10Y · Réparation et entretien d’ordinateurs et d’équipements de communication"
+     ],
+     [
+      "Activités cochées",
+      "Revente d’articles · Objets d’occasion"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-societe-panneau-etablissement-vue-s-haddad-propr.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.6",
+   "galerie": "La société · Ajaccio · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.6-societe-etablissement-corse-ajaccio.html",
+     "titre": "La société · Ajaccio · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MOBILE EXPRESS"
+     ],
+     [
+      "SIREN",
+      "005 569 900"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type d’activité",
+      "Vente au détail et réparation de téléphones"
+     ],
+     [
+      "Immatriculation",
+      "RCS Paris"
+     ],
+     [
+      "N° de TVA",
+      "FR07005569900"
+     ],
+     [
+      "Siège",
+      "112 rue Oberkampf, 75011 Paris"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ],
+     [
+      "Option pour les débits",
+      "Option depuis le 01/07/2027 : la mention « Option pour le paiement de la taxe d’"
+     ],
+     [
+      "Type de société",
+      "Entreprise"
+     ],
+     [
+      "Code d’activité de l’établissement",
+      "95.10Y · Réparation et entretien d’ordinateurs et d’équipements de communication"
+     ],
+     [
+      "Activités cochées",
+      "Revente d’articles · Objets d’occasion"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/N3.6-societe-etablissement-corse-ajaccio.html"
+    }
+   ]
+  }
+ ]
+}

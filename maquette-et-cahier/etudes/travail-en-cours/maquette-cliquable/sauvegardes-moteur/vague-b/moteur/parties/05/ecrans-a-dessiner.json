@@ -1,0 +1,2283 @@
+{
+ "partie": "05",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N5.1-article-fabrique-restauration",
+   "index": 37,
+   "libelle": "Enregistrer",
+   "cible": "E5.1-liste-produits",
+   "raison": "article enregistré : la liste des produits"
+  },
+  {
+   "page": "N5.1-menu-sans-composant",
+   "index": 37,
+   "libelle": "Enregistrer",
+   "cible": "E5.1-liste-produits",
+   "raison": "article enregistré : la liste des produits"
+  },
+  {
+   "page": "N5.2-inventaire-saisie",
+   "index": 37,
+   "libelle": "Supprimer le brouillon",
+   "cible": "E5.8-liste-inventaires",
+   "raison": "brouillon supprimé : la liste des inventaires (dessinée pour Montreuil)"
+  },
+  {
+   "page": "N5.2-inventaire-validation",
+   "index": 37,
+   "libelle": "Supprimer le brouillon",
+   "cible": "E5.8-liste-inventaires",
+   "raison": "brouillon supprimé : la liste des inventaires (dessinée pour Montreuil)"
+  },
+  {
+   "page": "N5.2-inventaire-validation",
+   "index": 40,
+   "libelle": "Valider l’inventaire",
+   "cible": "E5.8-fiche-inventaire",
+   "raison": "inventaire validé : sa fiche « Validé » dessinée pour Montreuil (autre établissement du même responsable)"
+  },
+  {
+   "page": "N5.3-avoir-recherche",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "F5.10-bouton-nouvel-avoir-fournisseur",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.3-avoir-recherche",
+   "index": 44,
+   "libelle": "Annuler",
+   "cible": "F5.10-bouton-nouvel-avoir-fournisseur",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.3-aucune-facture",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "F5.10-bouton-nouvel-avoir-fournisseur",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.3-aucune-facture",
+   "index": 44,
+   "libelle": "Annuler",
+   "cible": "F5.10-bouton-nouvel-avoir-fournisseur",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.3-avoir-avec-retour",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "F5.10-bouton-nouvel-avoir-fournisseur",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.3-avoir-avec-retour",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "F5.10-bouton-nouvel-avoir-fournisseur",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.3-avoir-avec-retour",
+   "index": 46,
+   "libelle": "Émettre l’avoir",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "avoir émis sans note du fournisseur : sa fiche « Note d’avoir à recevoir » (autre avoir dessiné)"
+  },
+  {
+   "page": "N5.3-avoir-sans-retour",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "F5.10-bouton-nouvel-avoir-fournisseur",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.3-avoir-sans-retour",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "F5.10-bouton-nouvel-avoir-fournisseur",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.3-avoir-sans-retour",
+   "index": 46,
+   "libelle": "Émettre l’avoir",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "avoir émis sans note du fournisseur : sa fiche « Note d’avoir à recevoir » (autre avoir dessiné)"
+  },
+  {
+   "page": "N5.4-douane",
+   "index": 33,
+   "libelle": "Nouvelle facture d’achat N",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "N5.4-douane",
+   "index": 45,
+   "libelle": "Voir le brouillon",
+   "cible": "E5.5-totaux-par-taux",
+   "raison": "brouillon d’achat : la saisie d’une facture avec ses totaux (aucun brouillon n’est dessiné)"
+  },
+  {
+   "page": "N5.4-douane",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.4-douane",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.4-douane",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.4-douane",
+   "index": 51,
+   "libelle": "Annuler",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.4-douane-avoir-deja",
+   "index": 33,
+   "libelle": "Nouvelle facture d’achat N",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "N5.4-douane-avoir-deja",
+   "index": 45,
+   "libelle": "Voir le brouillon",
+   "cible": "E5.5-totaux-par-taux",
+   "raison": "brouillon d’achat : la saisie d’une facture avec ses totaux (aucun brouillon n’est dessiné)"
+  },
+  {
+   "page": "N5.4-douane-avoir-deja",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.4-douane-avoir-deja",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.4-douane-avoir-deja",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.4-douane-avoir-deja",
+   "index": 51,
+   "libelle": "Annuler",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.4-douane-lecture-seule",
+   "index": 33,
+   "libelle": "Nouvelle facture d’achat N",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "N5.4-douane-lecture-seule",
+   "index": 45,
+   "libelle": "Voir le brouillon",
+   "cible": "E5.5-totaux-par-taux",
+   "raison": "brouillon d’achat : la saisie d’une facture avec ses totaux (aucun brouillon n’est dessiné)"
+  },
+  {
+   "page": "N5.4-douane-lecture-seule",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.4-douane-lecture-seule",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.4-douane-lecture-seule",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.4-douane-lecture-seule",
+   "index": 51,
+   "libelle": "Fermer",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.5-frais",
+   "index": 34,
+   "libelle": "Créer un avoir fournisseur",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "N5.5-frais",
+   "index": 35,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "N5.5-frais",
+   "index": 36,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "N5.5-frais",
+   "index": 37,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "N5.5-frais",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E5.6-fiche-achat-frais",
+   "raison": "fiche de l’achat sous la fenêtre « Rattacher une facture de frais » (fond à 0,68)"
+  },
+  {
+   "page": "N5.5-frais",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E5.6-fiche-achat-frais",
+   "raison": "fiche de l’achat sous la fenêtre « Rattacher une facture de frais » (fond à 0,68)"
+  },
+  {
+   "page": "N5.5-frais-deja-rattachee",
+   "index": 34,
+   "libelle": "Créer un avoir fournisseur",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "N5.5-frais-deja-rattachee",
+   "index": 35,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "N5.5-frais-deja-rattachee",
+   "index": 36,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "N5.5-frais-deja-rattachee",
+   "index": 37,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "N5.5-frais-deja-rattachee",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E5.6-fiche-achat-frais",
+   "raison": "fiche de l’achat sous la fenêtre « Rattacher une facture de frais » (fond à 0,68)"
+  },
+  {
+   "page": "N5.5-frais-deja-rattachee",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E5.6-fiche-achat-frais",
+   "raison": "fiche de l’achat sous la fenêtre « Rattacher une facture de frais » (fond à 0,68)"
+  },
+  {
+   "page": "N5.6-regulariser-choix",
+   "index": 33,
+   "libelle": "Nouvelle facture d’achat N",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "N5.6-regulariser-choix",
+   "index": 45,
+   "libelle": "Voir le brouillon",
+   "cible": "E5.5-totaux-par-taux",
+   "raison": "brouillon d’achat : la saisie d’une facture avec ses totaux (aucun brouillon n’est dessiné)"
+  },
+  {
+   "page": "N5.6-regulariser-choix",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.6-regulariser-choix",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.6-regulariser-choix",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.6-regulariser-choix",
+   "index": 51,
+   "libelle": "Annuler",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.6-regulariser-choix",
+   "index": 52,
+   "libelle": "Noter la régularisation",
+   "cible": "E5.4-liste-achats",
+   "raison": "après la note, l’achat sort de la liste des factures d’achat"
+  },
+  {
+   "page": "N5.6-regulariser-autre-motif",
+   "index": 33,
+   "libelle": "Nouvelle facture d’achat N",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "N5.6-regulariser-autre-motif",
+   "index": 45,
+   "libelle": "Voir le brouillon",
+   "cible": "E5.5-totaux-par-taux",
+   "raison": "brouillon d’achat : la saisie d’une facture avec ses totaux (aucun brouillon n’est dessiné)"
+  },
+  {
+   "page": "N5.6-regulariser-autre-motif",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.6-regulariser-autre-motif",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.6-regulariser-autre-motif",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.6-regulariser-autre-motif",
+   "index": 51,
+   "libelle": "Annuler",
+   "cible": "F5.18-brouillon-chez-un-grossiste",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-davoir",
+   "index": 34,
+   "libelle": "ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.7-note-davoir",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-davoir",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-davoir",
+   "index": 37,
+   "libelle": "Enregistrer la note",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "note enregistrée : la fiche de l’avoir fournisseur (dessinée avant la note)"
+  },
+  {
+   "page": "N5.7-note-ecart",
+   "index": 34,
+   "libelle": "ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.7-note-ecart",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-ecart",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-ecart",
+   "index": 37,
+   "libelle": "Enregistrer la note",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "note enregistrée : la fiche de l’avoir fournisseur (dessinée avant la note)"
+  },
+  {
+   "page": "N5.7-note-numero-deja-note",
+   "index": 34,
+   "libelle": "ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.7-note-numero-deja-note",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-numero-deja-note",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-mois-declare",
+   "index": 34,
+   "libelle": "ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.7-note-mois-declare",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-mois-declare",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-mois-declare",
+   "index": 37,
+   "libelle": "Enregistrer la note",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "note enregistrée : la fiche de l’avoir fournisseur (dessinée avant la note)"
+  },
+  {
+   "page": "N5.7-note-nette-de-taxe",
+   "index": 34,
+   "libelle": "ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.7-note-nette-de-taxe",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-nette-de-taxe",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.7-note-nette-de-taxe",
+   "index": 37,
+   "libelle": "Enregistrer la note",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "note enregistrée : la fiche de l’avoir fournisseur (dessinée avant la note)"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 33,
+   "libelle": "Nouveau produit N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Câble USB-C 1 m : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Câble USB-C 1 m : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Chargeur USB-C 20 W : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Chargeur USB-C 20 W : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Coque silicone iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Coque silicone iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Écouteurs Bluetooth : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Écouteurs Bluetooth : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Galaxy A15 128 Go : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Galaxy A15 128 Go : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Redmi Note 13 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Redmi Note 13 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Support voiture magnétique : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Support voiture magnétique : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Verre trempé iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Verre trempé iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 63,
+   "libelle": "Fermer",
+   "cible": "F5.1-liste-nouvel-article-fabrique",
+   "raison": "liste des produits sous la fenêtre « État du stock à une date » (fond presque identique, 0,98)"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 64,
+   "libelle": "Annuler",
+   "cible": "F5.1-liste-nouvel-article-fabrique",
+   "raison": "liste des produits sous la fenêtre « État du stock à une date » (fond presque identique, 0,98)"
+  },
+  {
+   "page": "N5.8-etat-du-stock",
+   "index": 65,
+   "libelle": "Télécharger",
+   "cible": "E5.12-pdf-etat-du-stock",
+   "raison": "le téléchargement de l'état du stock a pour contenu le PDF dont l'aperçu est dessiné (autre établissement ou état de la société : mêmes colonnes, autres chiffres)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 33,
+   "libelle": "Nouveau produit N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Câble USB-C 1 m : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Câble USB-C 1 m : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Chargeur USB-C 20 W : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Chargeur USB-C 20 W : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Coque silicone iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Coque silicone iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Écouteurs Bluetooth : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Écouteurs Bluetooth : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Galaxy A15 128 Go : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Galaxy A15 128 Go : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Redmi Note 13 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Redmi Note 13 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Support voiture magnétique : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Support voiture magnétique : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Verre trempé iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Verre trempé iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 63,
+   "libelle": "Fermer",
+   "cible": "F5.1-liste-nouvel-article-fabrique",
+   "raison": "liste des produits sous la fenêtre « État du stock à une date » (fond presque identique, 0,98)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-aucun-stock",
+   "index": 64,
+   "libelle": "Annuler",
+   "cible": "F5.1-liste-nouvel-article-fabrique",
+   "raison": "liste des produits sous la fenêtre « État du stock à une date » (fond presque identique, 0,98)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 33,
+   "libelle": "Nouveau produit N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Câble USB-C 1 m : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Câble USB-C 1 m : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Chargeur USB-C 20 W : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Chargeur USB-C 20 W : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Coque silicone iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Coque silicone iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Écouteurs Bluetooth : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Écouteurs Bluetooth : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Galaxy A15 128 Go : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Galaxy A15 128 Go : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Redmi Note 13 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Redmi Note 13 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Support voiture magnétique : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Support voiture magnétique : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Verre trempé iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Verre trempé iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 63,
+   "libelle": "Fermer",
+   "cible": "F5.1-liste-nouvel-article-fabrique",
+   "raison": "liste des produits sous la fenêtre « État du stock à une date » (fond presque identique, 0,98)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-date-a-venir",
+   "index": 64,
+   "libelle": "Annuler",
+   "cible": "F5.1-liste-nouvel-article-fabrique",
+   "raison": "liste des produits sous la fenêtre « État du stock à une date » (fond presque identique, 0,98)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-societe",
+   "index": 34,
+   "libelle": "Fermer",
+   "cible": "E5.14-stock-et-occasions-valeur-du-stock",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-societe",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "E5.14-stock-et-occasions-valeur-du-stock",
+   "raison": "page sous la fenêtre, proposée par l’inventaire (même fond)"
+  },
+  {
+   "page": "N5.8-etat-du-stock-societe",
+   "index": 36,
+   "libelle": "Télécharger",
+   "cible": "E5.12-pdf-etat-du-stock",
+   "raison": "le téléchargement de l'état du stock a pour contenu le PDF dont l'aperçu est dessiné (autre établissement ou état de la société : mêmes colonnes, autres chiffres)"
+  },
+  {
+   "page": "N5.9-achats-a-verifier-liste",
+   "index": 52,
+   "libelle": "Ouvrir",
+   "cible": "E5.6-fiche-achat",
+   "raison": "ouvre la facture d’achat de son établissement (Vincennes ou Paris) : fiche d’une facture d’achat dessinée pour Montreuil (H. Perrin), même écran, autres données"
+  },
+  {
+   "page": "N5.9-achats-a-verifier-liste",
+   "index": 55,
+   "libelle": "Ouvrir",
+   "cible": "E5.6-fiche-achat",
+   "raison": "ouvre la facture d’achat de son établissement (Vincennes ou Paris) : fiche d’une facture d’achat dessinée pour Montreuil (H. Perrin), même écran, autres données"
+  },
+  {
+   "page": "N5.9-achats-a-verifier-cest-verifie",
+   "index": 52,
+   "libelle": "C’est vérifié",
+   "cible": "N5.9-carte-achats-a-verifier",
+   "raison": "paire vérifiée : la carte de l’« À faire » (sans cette paire)"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 37,
+   "libelle": "Nouveau produit N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 49,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 50,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 51,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Câble USB-C 1 m : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 52,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Câble USB-C 1 m : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 55,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Chargeur USB-C 20 W : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 56,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Chargeur USB-C 20 W : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 57,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Coque silicone iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 58,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Coque silicone iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 59,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Écouteurs Bluetooth : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 60,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Écouteurs Bluetooth : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 61,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Galaxy A15 128 Go : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 62,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Galaxy A15 128 Go : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 63,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Redmi Note 13 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 64,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Redmi Note 13 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 65,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Support voiture magnétique : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 66,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Support voiture magnétique : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 67,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Verre trempé iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 68,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Verre trempé iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 69,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits",
+   "index": 70,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 37,
+   "libelle": "Nouveau produit N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 47,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 48,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 49,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Câble USB-C 1 m : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 50,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Câble USB-C 1 m : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 53,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Chargeur USB-C 20 W : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 54,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Chargeur USB-C 20 W : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 55,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Coque silicone iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 56,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Coque silicone iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 57,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Écouteurs Bluetooth : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 58,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Écouteurs Bluetooth : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 59,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Galaxy A15 128 Go : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 60,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Galaxy A15 128 Go : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 61,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Redmi Note 13 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 62,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Redmi Note 13 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 63,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Support voiture magnétique : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 64,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Support voiture magnétique : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 65,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Verre trempé iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-menu-ouvert",
+   "index": 66,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Verre trempé iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-archives",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits-archives",
+   "index": 37,
+   "libelle": "Nouveau produit N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits-archives",
+   "index": 49,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-archives",
+   "index": 50,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-archives",
+   "index": 51,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-archives",
+   "index": 52,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-vide",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits-vide",
+   "index": 37,
+   "libelle": "Nouveau produit N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits-vide",
+   "index": 43,
+   "libelle": "Nouvel article fabriqué",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 27,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 28,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Câble USB-C 1 m : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 30,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Chargeur USB-C 20 W : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 31,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Coque silicone iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 32,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Écouteurs Bluetooth : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 33,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Smartphone Galaxy A15 128 Go : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 34,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Smartphone Redmi Note 13 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 35,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Support voiture magnétique : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 36,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Verre trempé iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-sans-valeur",
+   "index": 37,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-sans-valeur",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Câble USB-C 1 m : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Câble USB-C 1 m : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Chargeur USB-C 20 W : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Chargeur USB-C 20 W : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Coque silicone iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Coque silicone iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Écouteurs Bluetooth : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Écouteurs Bluetooth : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Galaxy A15 128 Go : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Galaxy A15 128 Go : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Redmi Note 13 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Redmi Note 13 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Support voiture magnétique : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Support voiture magnétique : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Verre trempé iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "E5.1-liste-produits-lecture-seule",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Verre trempé iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "N5.2-rattacher-fiche-produit-modele-declinaisons",
+   "index": 35,
+   "libelle": "Rattacher à un modèle",
+   "cible": "N5.2-rattacher-fiche-produit-modele-declinaisons-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E5.2-fiche-produit-achats",
+   "index": 34,
+   "libelle": "Modifier",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Support voiture magnétique : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "E5.4-liste-achats",
+   "index": 34,
+   "libelle": "Nouvelle facture d’achat N",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "E5.4-liste-achats",
+   "index": 50,
+   "libelle": "Voir le brouillon",
+   "cible": "E5.5-totaux-par-taux",
+   "raison": "brouillon d’achat : la saisie d’une facture avec ses totaux (aucun brouillon n’est dessiné)"
+  },
+  {
+   "page": "E5.4-liste-achats",
+   "index": 57,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.4-liste-achats",
+   "index": 58,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.4-liste-achats-vide",
+   "index": 34,
+   "libelle": "Nouvelle facture d’achat N",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "E5.4-liste-achats-vide",
+   "index": 40,
+   "libelle": "Nouvelle facture d’achat",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "E5.4-liste-achats-lecture-seule",
+   "index": 45,
+   "libelle": "Voir le brouillon",
+   "cible": "E5.5-totaux-par-taux",
+   "raison": "brouillon d’achat : la saisie d’une facture avec ses totaux (aucun brouillon n’est dessiné)"
+  },
+  {
+   "page": "E5.4-liste-achats-lecture-seule",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.4-liste-achats-lecture-seule",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "cible": "N5.15-reprendre-une-commande",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N5.5-reprise-commande-fournisseur-dans-saisie-facture-apres",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "cible": "N5.15-reprendre-une-commande",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E5.5-importation-usd",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.5-doublon-averti",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.5-totaux-par-taux",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.5-totaux-tva-a-verifier",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat-frais",
+   "raison": "écart confirmé : la fiche de l’achat porte la puce « TVA à vérifier » (fiche d’ACH-MTR-2027-000089)"
+  },
+  {
+   "page": "E5.5-creer-produit",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.5-creer-produit",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E5.5-code-barres",
+   "raison": "saisie de la facture d’achat sous la fenêtre « Créer un produit » (fond à 0,85)"
+  },
+  {
+   "page": "E5.5-creer-produit",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E5.5-code-barres",
+   "raison": "saisie de la facture d’achat sous la fenêtre « Créer un produit » (fond à 0,85)"
+  },
+  {
+   "page": "E5.5-creer-produit",
+   "index": 43,
+   "libelle": "Créer le produit",
+   "cible": "E5.5-code-barres",
+   "raison": "produit créé : la saisie de la facture avec la ligne du produit"
+  },
+  {
+   "page": "E5.5-creer-produit-prix-impose",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.5-creer-produit-prix-impose",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E5.5-code-barres",
+   "raison": "saisie de la facture d’achat sous la fenêtre « Créer un produit » (fond à 0,85)"
+  },
+  {
+   "page": "E5.5-creer-produit-prix-impose",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E5.5-code-barres",
+   "raison": "saisie de la facture d’achat sous la fenêtre « Créer un produit » (fond à 0,85)"
+  },
+  {
+   "page": "E5.5-creer-produit-prix-impose",
+   "index": 43,
+   "libelle": "Créer le produit",
+   "cible": "E5.5-code-barres",
+   "raison": "produit créé : la saisie de la facture avec la ligne du produit"
+  },
+  {
+   "page": "E5.5-code-barres",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.5-escompte-franchise",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.5-tva-a-la-main",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.5-facture-a-recevoir",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat-a-recevoir",
+   "raison": "facture à recevoir créée : sa fiche « facture à recevoir » (autre achat dessiné)"
+  },
+  {
+   "page": "E5.6-fiche-achat",
+   "index": 34,
+   "libelle": "Rattacher des frais",
+   "cible": "N5.5-frais",
+   "raison": "la fenêtre « Rattacher une facture de frais »"
+  },
+  {
+   "page": "E5.6-fiche-achat-frais",
+   "index": 36,
+   "libelle": "Créer un avoir fournisseur",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-fiche-achat-frais",
+   "index": 38,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-fiche-achat-frais",
+   "index": 39,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-fiche-achat-frais",
+   "index": 40,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-fiche-achat-a-recevoir",
+   "index": 35,
+   "libelle": "Créer un avoir fournisseur",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-fiche-achat-a-recevoir",
+   "index": 36,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-fiche-achat-a-recevoir",
+   "index": 37,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-fiche-achat-a-recevoir",
+   "index": 38,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-joindre-la-facture",
+   "index": 35,
+   "libelle": "Créer un avoir fournisseur",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-joindre-la-facture",
+   "index": 36,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-joindre-la-facture",
+   "index": 37,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-joindre-la-facture",
+   "index": 38,
+   "libelle": "Retourner ce produit",
+   "cible": "F5.8-avoir-numero-facultatif",
+   "raison": "avoir sur cet achat : la fenêtre de l’avoir dessinée sur la fiche d’ACH-MTR-2027-000088 (même écran, autre facture)"
+  },
+  {
+   "page": "E5.6-joindre-la-facture",
+   "index": 41,
+   "libelle": "Joindre la facture",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture jointe : la fiche de l’achat avec sa pièce"
+  },
+  {
+   "page": "E5.7-fiche-avoir-a-recevoir",
+   "index": 35,
+   "libelle": "ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 34,
+   "libelle": "Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 35,
+   "libelle": "Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 36,
+   "libelle": "Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 37,
+   "libelle": "Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 38,
+   "libelle": "Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 39,
+   "libelle": "Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 40,
+   "libelle": "Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 41,
+   "libelle": "Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.8-fiche-inventaire",
+   "index": 42,
+   "libelle": "Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "produit lié : sa fiche (dessinée pour Carte microSD 128 Go)"
+  },
+  {
+   "page": "E5.11-tableau-de-bord-stock-a-surveiller",
+   "index": 36,
+   "libelle": "Facture d’achat",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "E5.11-tableau-de-bord-stock-a-surveiller",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "E5.4-liste-achats",
+   "raison": "liste des factures d’achat : le filtre n’est pas dessiné, la liste l’est"
+  },
+  {
+   "page": "E5.11-tableau-de-bord-stock-a-surveiller",
+   "index": 50,
+   "libelle": "Voir",
+   "cible": "E5.4-liste-achats",
+   "raison": "liste des factures d’achat : le filtre n’est pas dessiné, la liste l’est"
+  },
+  {
+   "page": "E5.11-tableau-de-bord-stock-a-surveiller",
+   "index": 51,
+   "libelle": "Voir",
+   "cible": "E5.1-liste-produits",
+   "raison": "liste des produits : le filtre « stock bas » n’est pas dessiné, la liste l’est"
+  },
+  {
+   "page": "E5.11-tableau-de-bord-stock-a-surveiller",
+   "index": 63,
+   "libelle": "Produits en stock bas",
+   "cible": "E5.1-liste-produits",
+   "raison": "liste des produits : le filtre « stock bas » n’est pas dessiné, la liste l’est"
+  },
+  {
+   "page": "E5.12-telecharger-etat-du-stock",
+   "index": 33,
+   "libelle": "Télécharger l’état du stock",
+   "cible": "E5.12-pdf-etat-du-stock",
+   "raison": "« Télécharger l'état du stock » au format PDF : l'aperçu du PDF de l'état du stock à une date choisie (30/11/2027), même compte et même établissement ; la page de départ montre la date du jour et le format CSV"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 43,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Batterie externe 10 000 mAh : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 44,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Batterie externe 10 000 mAh : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 45,
+   "libelle": "Voir Câble USB-C 1 m",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Câble USB-C 1 m : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 46,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Câble USB-C 1 m : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 49,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Chargeur USB-C 20 W : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 50,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Chargeur USB-C 20 W : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 51,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Coque silicone iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 52,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Coque silicone iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 53,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Écouteurs Bluetooth : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 54,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Écouteurs Bluetooth : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 55,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Galaxy A15 128 Go : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 56,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Galaxy A15 128 Go : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 57,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Smartphone Redmi Note 13 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 58,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Smartphone Redmi Note 13 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 59,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Support voiture magnétique : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 60,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Support voiture magnétique : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 61,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E5.2-fiche-produit-mouvements",
+   "raison": "fiche du produit Verre trempé iPhone 15 : fiche dessinée pour Carte microSD 128 Go, même écran, autres données"
+  },
+  {
+   "page": "F5.1-liste-nouvel-article-fabrique",
+   "index": 62,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E5.3-modification-produit",
+   "raison": "modification du produit Verre trempé iPhone 15 : écran dessiné pour Carte microSD 128 Go, mêmes champs, autres données"
+  },
+  {
+   "page": "F5.7-tva-par-taux",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "F5.8-avoir-numero-facultatif",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche de l’achat sous la fenêtre de l’avoir (fond à 0,71)"
+  },
+  {
+   "page": "F5.8-avoir-numero-facultatif",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche de l’achat sous la fenêtre de l’avoir (fond à 0,71)"
+  },
+  {
+   "page": "F5.8-avoir-numero-facultatif",
+   "index": 42,
+   "libelle": "Émettre l’avoir",
+   "cible": "E5.7-fiche-avoir-a-recevoir",
+   "raison": "avoir émis sans note du fournisseur : sa fiche « Note d’avoir à recevoir » (autre avoir dessiné)"
+  },
+  {
+   "page": "F5.11-inventaire-bouton-actif",
+   "index": 33,
+   "libelle": "Nouvel inventaire d’ouverture",
+   "cible": "N5.2-inventaire-saisie",
+   "raison": "la saisie d’un nouvel inventaire d’ouverture"
+  },
+  {
+   "page": "F5.17-escompte-cout-d-entree",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "E5.6-fiche-achat",
+   "raison": "facture créée : sa fiche dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "F5.18-brouillon-chez-un-grossiste",
+   "index": 33,
+   "libelle": "Nouvelle facture d’achat N",
+   "cible": "E5.5-acquisition-ue",
+   "raison": "nouvelle facture d’achat : le formulaire de saisie (dessiné avec la nature « acquisition » choisie)"
+  },
+  {
+   "page": "F5.18-brouillon-chez-un-grossiste",
+   "index": 45,
+   "libelle": "Voir le brouillon",
+   "cible": "E5.5-totaux-par-taux",
+   "raison": "brouillon d’achat : la saisie d’une facture avec ses totaux (aucun brouillon n’est dessiné)"
+  },
+  {
+   "page": "F5.18-brouillon-chez-un-grossiste",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "F5.18-brouillon-chez-un-grossiste",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "cible": "E5.6-fiche-achat",
+   "raison": "fiche d’une facture d’achat : dessinée pour ACH-MTR-2027-000088, même écran, autres données"
+  },
+  {
+   "page": "F5.20-liste-vide-des-produits",
+   "index": 33,
+   "libelle": "Nouveau produit N",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "F5.20-liste-vide-des-produits",
+   "index": 38,
+   "libelle": "Nouvel article fabriqué",
+   "cible": "N5.1-article-fabrique",
+   "raison": "création d’un article fabriqué : la page « Nouvel article fabriqué » (dessinée avec un exemple saisi)"
+  },
+  {
+   "page": "N5.12-nouvelle-commande",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N5.12-nouvelle-commande-refus-sans-fournisseur",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N5.12-nouvelle-commande-vide",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N5.13-proposer-depuis-le-stock-bas",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N5.13-proposer-depuis-le-stock-bas-vide",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N5.14-commande",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N5.14-commande-brouillon",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N5.14-commande-refus-annuler",
+   "index": 33,
+   "libelle": "Commandes",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  }
+ ]
+}

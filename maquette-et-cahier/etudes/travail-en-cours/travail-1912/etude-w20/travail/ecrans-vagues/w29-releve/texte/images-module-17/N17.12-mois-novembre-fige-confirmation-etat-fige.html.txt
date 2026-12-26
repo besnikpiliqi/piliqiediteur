@@ -1,0 +1,102 @@
+Écritures · novembre figé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Écritures · novembre figé : la page des écritures après le geste « Figer novembre » : novembre passe à « Figé », décembre devient le mois ouvert, le bouton disparaît (comptabilite.md l. 33).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, l'en-tête, le menu et la page se cliquent et tout s'y fait au clavier ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · chaque mois se fige d'un geste de qui tient la comptabilité, ici le chef de mission ; un mois figé ne reçoit plus aucune écriture, hors les écritures d'inventaire de son exercice (comptabilite.md l. 33 ; comptabilite.md l. 21).
+Ajout · le geste est tracé au journal du dossier et porte son jeton de demande répétée (production-comptable-du-cabinet.md l. 17).
+Changé · Barre des onglets du dossier 0633, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Comptabilité · TVA · Stock et occasions · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Novembre 2027 est figé
+Le mois ne reçoit plus aucune écriture, hors celles d'inventaire de l'exercice. Le geste est tracé au journal du dossier.
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Stock et occasions
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Chef de mission Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Écritures
+Écritures
+Saisir une écriture
+Grand livre
+Balance
+Lettrage
+Affecter une opération
+Immobilisations
+Travaux d'inventaire
+Clôture de l'exercice
+Comptes annuels et liasse
+Fichier des écritures
+Exercice Exercice 2027 · du 01/01/2027 au 31/12/2027
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Figé Déc. Ouvert
+Tous les journaux
+VT-LYN · Ventes
+AC-LYN · Achats
+CA-ESP-LYN, CA-CB-LYN… · Caisse par mode
+CH · Charges
+BQ01 · Banque
+TV · TVA
+OD · Opérations diverses
+IN · Inventaire
+AN · À-nouveaux
+Toutes 143
+Brouillards 1
+Validées 141
+Extournées 1
+[CHAMP ]
+Saisir une écriture Télécharger le livre-journal Produire le FEC
+143 écritures · 2 024 418,73 € au débit. Cliquez sur une écriture pour voir ses lignes.
+30/11 BQ01 Salaires de novembre (virements) REL-11 · relevé bancaire · Inès B., Cabinet Exemple Validée 4 883,34 €
+30/11 OD Paie de novembre 2027 · journal de paie du prestataire (3 salariés) PA-11 · paie · Inès B., Cabinet Exemple Brouillard 7 616,00 €
+25/11 BQ01 Prélèvement honoraires Cabinet Exemple REL-11 · relevé bancaire · Inès B., Cabinet Exemple Validée 936,00 €
+24/11 VT-LYN Facture FAC-LYN-2027-000400 · vente sur place de marché en ligne (téléphone d'occasion, régime de la marge) FAC-LYN-2027-000400 · comptabilisée · Générée par PILIQI Validée 329,00 €
+21/11 CA-ESP-LYN Clôture du jour du 21/11/2027 · Lyon 3e · Guillotière ticket Z-LYN-2027-000313 · Générée par PILIQI Validée 9 434,00 €
+20/11 OD Extourne de l'écriture du 19/11 · erreur de compte OD-11-04 · extourne · Paul R., Cabinet Exemple Extournée 2 480,00 €
+18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) FAC-CAB-2027-000290 · charge validée par Inès B., Cabinet Exemple · Générée par PILIQI Validée 936,00 €
+6226 Honoraires 780,00 €
+44566 TVA sur autres biens et services 156,00 €
+401 Fournisseurs · Cabinet Exemple 936,00 €
+Afficher 131 de plus

@@ -1,0 +1,311 @@
+{
+ "partie": "site-public/sous-traitance",
+ "ecrans": [
+  {
+   "code": "N21.10",
+   "galerie": "Contrat de sous-traitance",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html",
+     "titre": "Contrat de sous-traitance"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.10-sous-traitants-de-piliqi-page-publique.html",
+     "titre": "Sous-traitants de PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce.html",
+     "titre": "Sous-traitants de PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Contrat de sous-traitance",
+     "Objet et durée",
+     "Instructions et confidentialité",
+     "Sous-traitants ultérieurs",
+     "Aide",
+     "Fin du contrat",
+     "Audits",
+     "Dans cette page",
+     "Pages légales",
+     "Sous-traitants de PILIQI",
+     "La liste",
+     "Changements annoncés",
+     "Ce qui n’est pas un sous-traitant"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Sous-traitant",
+       "Service",
+       "Lieu des données",
+       "Depuis le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Scaleway SAS (Paris)",
+       "Hébergement des données et de leurs sauvegardes",
+       "France · région de Paris (fr-par)",
+       "[date de mise en production]"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aller au contenu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Ce que fait PILIQI",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Pour votre activité",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Facture électronique",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Abonnements",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Cabinets",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Menu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Cabinets d’expertise comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "liste publiée",
+     "sorte": "mène à",
+     "cible": "N21.10 · Sous-traitants de PILIQI",
+     "partie_cible": "site-public/sous-traitance",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Objet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Instructions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Sous-traitants",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Fin du contrat",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Audits",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Conditions générales",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "« Cookies et traceurs »",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Sécurité et données",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Avec votre comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Commencer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "La liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-sous-traitants-de-piliqi-page-publique.html"
+    },
+    {
+     "libelle": "Changements annoncés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-sous-traitants-de-piliqi-page-publique.html"
+    },
+    {
+     "libelle": "Ce qui n’est pas un sous-traitant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.10-sous-traitants-de-piliqi-page-publique.html"
+    }
+   ]
+  }
+ ]
+}

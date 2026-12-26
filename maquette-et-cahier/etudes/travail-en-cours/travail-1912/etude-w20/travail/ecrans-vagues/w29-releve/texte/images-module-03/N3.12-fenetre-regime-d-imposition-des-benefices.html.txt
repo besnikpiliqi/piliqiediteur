@@ -1,0 +1,76 @@
+Ajouter un régime d'imposition des bénéfices
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre “Ajouter un régime d'imposition des bénéfices” des paramètres fiscaux d'une entreprise individuelle ; état “réel simplifié choisi”
+Ajout · nouvel écran : la fenêtre ouverte par « Ajouter un régime » sur les paramètres fiscaux d'EI Atelier Lemoine (page à part E3.1, prise après son changement du lot W8) : les cinq régimes, la raison d'un régime réel, la date d'effet ; seuls le propriétaire et l'administrateur qui peut modifier les réglages fiscaux l'ouvrent ; à 390 px : la fenêtre prend tout l'écran (societe-et-etablissements.md, « Régime d'imposition des bénéfices » ; comptabilite.md, « Régime réel, date d'effet »)
+Ajout · choix « Réel simplifié (BIC) » coché ; raison « Plafond du micro dépassé » cochée, « Option pour le régime réel » ; « Prend effet le » 01/01/2028 ; l'aide « Un régime réel prend effet un 1er janvier, ou le jour du début d'activité ; il s'enregistre même passé, au 1er janvier de l'année en cours ou de la précédente. » ; boutons « Annuler » et « Enregistrer » (societe-et-etablissements.md, « Régime d'imposition des bénéfices » ; comptabilite.md, « Régime réel, date d'effet »)
+Ajout · textes de cet état : « Ajouter un régime d'imposition des bénéfices » ; « Micro-BIC » ; « Micro-BNC » ; « Réel simplifié (BIC) » ; « Réel normal (BIC) » ; « Déclaration contrôlée (BNC) » ; « Plafond du micro dépassé » ; « Option pour le régime réel » ; « Prend effet le » ; « Enregistrer » (societe-et-etablissements.md, « Régime d'imposition des bénéfices » ; comptabilite.md, « Régime réel, date d'effet »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+Paramètres fiscaux de la société
+Régime de TVA *
+Réel normal, déclaration mensuelle (CA3)
+Réel normal, déclaration trimestrielle (CA3)
+Franchise en base de TVA
+Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d'affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l'année précédente et 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n'existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l'e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.
+Depuis le 01/01/2027
+Changer
+Rythme de la CA3
+Mensuel
+Trimestriel
+Depuis le 01/01/2027
+Changer le rythme
+[CASE] Option pour les débits
+Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d'après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises.
+Option depuis le 01/07/2027 · l'option se change par une fenêtre datée
+Mois de fin d'exercice *
+Décembre
+L'exercice d'une entreprise individuelle au régime micro est l'année civile.
+Fin de l'exercice en cours : 31/12/2027
+i
+Seul un changement légal de la date de clôture, sur procès-verbal, le modifie, par la procédure de l'éditeur.
+Confirmer la date
+[CASE] La société est membre d'un assujetti unique (groupe TVA, art. 256 C du CGI)
+PILIQI ne gère pas encore les sociétés membres d'un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n'est possible.
+Aucune entrée enregistrée · la date d'entrée se saisit dans une fenêtre
+Motifs d'exonération
+Franchise en base
+Historique des réglages
+Régime d'imposition des bénéfices
+Micro-BIC · depuis le 01/01/2025 · enregistré par R. Lemoine le 06/01/2025
+Réel simplifié (BIC) · Plafond du micro dépassé · à partir du 01/01/2028 · enregistré par R. Lemoine le 03/12/2027 À venir
+Ajouter un régime
+Le régime micro ouvre le livre des recettes et le registre des achats. Un régime réel prend effet un 1er janvier.
+Enregistrer
+Ajouter un régime d'imposition des bénéfices
+EI Atelier Lemoine · SIREN 008 123 465
+Régime d'imposition des bénéfices
+[CHAMP rg-mbic] Micro-BIC Commerçant ou artisan : vous déclarez vos recettes, sans bilan.
+[CHAMP rg-mbnc] Micro-BNC Profession libérale : vous déclarez vos recettes, sans bilan.
+[CHAMP rg-rsbic] Réel simplifié (BIC) Commerçant ou artisan : comptabilité d'engagement et liasse simplifiée.
+[CHAMP rg-rnbic] Réel normal (BIC) Commerçant ou artisan : comptabilité complète et liasse détaillée.
+[CHAMP rg-dcbnc] Déclaration contrôlée (BNC) Profession libérale : comptabilité des recettes et des dépenses.
+Pourquoi ce changement ?
+[CHAMP pq-plafond] Plafond du micro dépassé
+[CHAMP pq-option] Option pour le régime réel
+Prend effet le
+[CHAMP 01/01/2028]
+Un régime réel prend effet un 1er janvier, ou le jour du début d'activité ; il s'enregistre même passé, au 1er janvier de l'année en cours ou de la précédente.
+Annuler Enregistrer

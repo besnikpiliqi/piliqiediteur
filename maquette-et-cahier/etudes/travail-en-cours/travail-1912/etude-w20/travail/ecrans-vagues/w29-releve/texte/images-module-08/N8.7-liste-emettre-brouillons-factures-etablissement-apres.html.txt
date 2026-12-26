@@ -1,0 +1,45 @@
+Loyer émis · à émettre · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · À émettre · après l'émission : le loyer de décembre est émis (FAC-LOR-2027-000200) et la liste se vide (documents-de-vente.md l. 121 ; hebergement-chantiers-location.md l. 115).
+Ajout · bandeau de réussite et liste vide : l'émission numérote la facture, calculée une seule fois (documents-de-vente.md l. 25 et l. 121).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LO Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Contrats de location
+À émettre
+À émettre
+La facture FAC-LOR-2027-000200 est émise : Atelier Menuiserie Le Gall · Loyer de décembre 2027 · 480,00 € TTC.
+Aucun brouillon de facture à émettre.

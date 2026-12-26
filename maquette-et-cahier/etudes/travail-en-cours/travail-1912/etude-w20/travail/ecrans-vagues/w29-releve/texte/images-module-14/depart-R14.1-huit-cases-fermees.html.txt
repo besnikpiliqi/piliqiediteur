@@ -1,0 +1,304 @@
+Tel qu'il est · C145
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 08/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Journaux
+Mois par mois
+Suivi des pièces
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+Octobre 2027
+Novembre 2027
+Décembre 2027 en cours
+Ventes 32
+Achats 3
+Avoirs 2
+Encaissements 70
+Clôtures de caisse 26
+Ventes · novembre 2027
+Factures du mois (ZIP)
+Exporter (CSV)
+Date
+Pièce
+Libellé
+Nom sur la pièce
+HT
+TVA
+TTC
+01/11/2027
+Z-LYN-2027-0234
+15 tickets au comptoir
+Ventes au comptoir
+1 439,34 €
+287,90 €
+1 727,24 €
+02/11/2027
+FAC-LYN-2027-000392
+Facture
+Éco-organisme (bonus réparation)
+1 598,17 €
+319,63 €
+1 917,80 €
+03/11/2027
+Z-LYN-2027-0236
+21 tickets au comptoir
+Ventes au comptoir
+1 522,40 €
+304,51 €
+1 826,91 €
+04/11/2027
+Z-LYN-2027-0237
+16 tickets au comptoir
+Ventes au comptoir
+1 190,33 €
+238,12 €
+1 428,45 €
+05/11/2027
+Z-LYN-2027-0238
+11 tickets au comptoir
+Ventes au comptoir
+1 678,76 €
+335,74 €
+2 014,50 €
+06/11/2027
+Z-LYN-2027-0239
+17 tickets au comptoir
+Ventes au comptoir
+1 517,41 €
+303,50 €
+1 820,91 €
+08/11/2027
+Z-LYN-2027-0240
+9 tickets au comptoir
+Ventes au comptoir
+1 530,74 €
+306,16 €
+1 836,90 €
+09/11/2027
+Z-LYN-2027-0241
+4 tickets au comptoir
+Ventes au comptoir
+986,67 €
+197,33 €
+1 184,00 €
+10/11/2027
+FAC-LYN-2027-000393
+Facture
+Opérateur Mobile Exemple
+280,25 €
+56,05 €
+336,30 €
+10/11/2027
+Z-LYN-2027-0242
+23 tickets au comptoir
+Ventes au comptoir
+1 138,83 €
+227,80 €
+1 366,63 €
+11/11/2027
+Z-LYN-2027-0243
+26 tickets au comptoir
+Ventes au comptoir
+1 433,57 €
+286,77 €
+1 720,34 €
+12/11/2027
+Z-LYN-2027-0244
+31 tickets au comptoir
+Ventes au comptoir
+1 495,49 €
+299,15 €
+1 794,64 €
+13/11/2027
+Z-LYN-2027-0245
+12 tickets au comptoir
+Ventes au comptoir
+1 497,00 €
+299,40 €
+1 796,40 €
+15/11/2027
+FAC-LYN-2027-000394
+Facture
+Place de marché en ligne
+1 243,75 €
+248,75 €
+1 492,50 €
+15/11/2027
+Z-LYN-2027-0246
+1 ticket au comptoir
+Ventes au comptoir
+196,58 €
+39,32 €
+235,90 €
+16/11/2027
+FAC-LYN-2027-000395
+Facture
+Éco-organisme (bonus réparation)
+2 079,16 €
+415,84 €
+2 495,00 €
+17/11/2027
+FAC-LYN-2027-000396
+Facture
+Éco-organisme (bonus réparation)
+88,67 €
+17,73 €
+106,40 €
+17/11/2027
+Z-LYN-2027-0248
+6 tickets au comptoir
+Ventes au comptoir
+534,59 €
+106,91 €
+641,50 €
+18/11/2027
+Z-LYN-2027-0249
+9 tickets au comptoir
+Ventes au comptoir
+1 760,08 €
+352,02 €
+2 112,10 €
+19/11/2027
+Z-LYN-2027-0250
+11 tickets au comptoir
+Ventes au comptoir
+1 107,50 €
+221,50 €
+1 329,00 €
+20/11/2027
+Z-LYN-2027-0251
+8 tickets au comptoir
+Ventes au comptoir
+1 745,91 €
+349,19 €
+2 095,10 €
+22/11/2027
+FAC-LYN-2027-000397
+Facture
+Place de marché en ligne
+249,16 €
+49,84 €
+299,00 €
+22/11/2027
+Z-LYN-2027-0252
+19 tickets au comptoir
+Ventes au comptoir
+908,83 €
+181,80 €
+1 090,63 €
+23/11/2027
+FAC-LYN-2027-000398
+Facture
+Opérateur Mobile Exemple
+663,50 €
+132,70 €
+796,20 €
+23/11/2027
+Z-LYN-2027-0253
+3 tickets au comptoir
+Ventes au comptoir
+867,17 €
+173,43 €
+1 040,60 €
+24/11/2027
+FAC-LYN-2027-000399
+Facture
+Cabinet infirmier des Lilas
+48,75 €
+9,75 €
+58,50 €
+24/11/2027
+Z-LYN-2027-0254
+23 tickets au comptoir
+Ventes au comptoir
+1 265,33 €
+253,11 €
+1 518,44 €
+25/11/2027
+Z-LYN-2027-0255
+16 tickets au comptoir
+Ventes au comptoir
+1 437,91 €
+287,61 €
+1 725,52 €
+26/11/2027
+Z-LYN-2027-0256
+10 tickets au comptoir
+Ventes au comptoir
+1 483,84 €
+296,77 €
+1 780,61 €
+27/11/2027
+Z-LYN-2027-0257
+6 tickets au comptoir
+Ventes au comptoir
+1 340,92 €
+268,18 €
+1 609,10 €
+29/11/2027
+Z-LYN-2027-0258
+26 tickets au comptoir
+Ventes au comptoir
+1 439,68 €
+287,92 €
+1 727,60 €
+30/11/2027
+Z-LYN-2027-0259
+16 tickets au comptoir
+Ventes au comptoir
+1 561,99 €
+312,42 €
+1 874,41 €
+Total · 32 lignes
+37 332,28 €
+7 466,85 €
+44 799,13 €
+TVA collectée par taux 20 % base 37 332,28 € · TVA 7 466,85 €

@@ -1,0 +1,10 @@
+### Mots à remplacer : trois contradictions
+
+Les ajouts ci-dessus suffisent à appliquer le lot, chacun disant l'exception à la fin de sa puce. Trois puces gardent pourtant des mots que la loi ou le lot démentent ; l'éditeur peut préférer les remplacer (la puce reste une seule puce) :
+
+- `declaration-de-tva.md` l. 63 : « E3 reste vide ; » → « E3, la base des ventes à distance du guichet unique (voir « Guichet unique OSS ») ; » (notice n° 50449#29 : E3 « Ventes à distance taxables dans un autre État membre au profit des personnes non assujetties ») ; l'ajout de la partie (b) devient alors inutile pour E3 et garde E2 et F8.
+- `activites-et-limites.md` l. 54 : « guichet unique OSS des ventes à distance dans l'Union (voir « Territoires et ventes hors de France ») ; » → « régime hors Union et régime de l'importation (IOSS) du guichet unique, immatriculation dans un autre pays de l'Union, et vente à distance d'une société sortie du guichet, même après la dénonciation de son option (voir « Guichet unique OSS ») ; » ; l'ajout de la partie (b) devient alors inutile.
+- `territoires-et-ventes-hors-de-france.md` l. 73 : « au-delà, la TVA est celle du pays de destination, déclarée par le guichet unique (OSS), qu'un lot ajouté après l'étape 14 codera. » → « au-delà, la TVA est celle du pays de destination, déclarée par le guichet unique (OSS) (voir « Guichet unique OSS ») ; le refus ne vaut que pour une société qui n'y est pas inscrite. » ; l'ajout de la partie (b) devient alors inutile.
+
+Hors des règles, un texte de la maquette ne vaut plus après ce lot, ce que disent les lignes de bande de W19c : la ligne « Retiré » de QM47 dans la bande de `images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html` et de `images-module-03/E3.13-echeancier-sans-jour-de-depot.html` (« PILIQI ne tient pas le guichet unique OSS »). `donnees-fixes-des-images.md` l. 123 (« les déclarations OSS trimestrielles (déposées hors de PILIQI) ») reste vrai : préparées dans PILIQI, elles se déposent sur impots.gouv.fr ; `donnees-fixes-w19.md` le complète sans le changer.
+

@@ -1,0 +1,63 @@
+{
+ "partie": "site-public/avec-votre-comptable",
+ "ecrans": [
+  {
+   "code": "SP13",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP13-avec-votre-comptable.html",
+     "titre": "PILIQI · Avec votre comptable",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre expert-comptable travaille dans PILIQI, avec vous.",
+     "Le lier, et choisir ce qu’il voit",
+     "Vous le désignez",
+     "Vous choisissez ce qu’il voit",
+     "Ce qu’il lit, ce qu’il ne voit pas",
+     "Ce qu’il lit",
+     "Ce qu’il ne voit jamais",
+     "Votre comptabilité, en temps réel",
+     "La même pour vous deux",
+     "Avec un cabinet lié",
+     "Vos charges, validées par lui",
+     "Sur la page qu’il ouvre aussi",
+     "Votre TVA, jusqu’à la déclaration",
+     "En temps réel",
+     "Le crédit de TVA en arrivant",
+     "La déclaration (CA3)",
+     "La question posée sur la pièce",
+     "Vos échanges, gardés et tracés",
+     "Messages, demandes et dépôts",
+     "Identité, réglages et exports",
+     "La fin du lien",
+     "Essayez PILIQI sans inscription."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vous le désignezVous désignez vous-même un cabinet vérifié, cherché par son SIREN ou son nom, et le lien naît quand il accepte ; un expert-c",
+     "Vous choisissez ce qu’il voitVous choisissez ce qu’il voit : huit cases, vos établissements, tous ou quelques-uns, et vos partages (banque e",
+     "Ce qu’il litIl lit vos pièces mois par mois, avec les fichiers reçus de vos fournisseurs, le stock de chaque établissement ouvert à toute da",
+     "Ce qu’il ne voit jamaisIl ne voit jamais vos fiches de clients, de fournisseurs ou de produits, vos devis, vos graphiques ni votre journal d",
+     "La même pour vous deuxVotre comptabilité tenue dans PILIQI s’écrit en temps réel : chaque facture, achat validé, paiement ou clôture du jour",
+     "Avec un cabinet liéAvec votre cabinet lié, « Mon cabinet » vous montre, sur les mêmes écrans que les siens et en lecture seule, ce qu’il pro",
+     "Sur la page qu’il ouvre aussiVos charges, de toute la société comme de chaque établissement, se voient dès leur dépôt sur la page que votre ",
+     "En temps réelVotre TVA se calcule en temps réel, mois par mois, à chaque affichage, depuis vos ventes, vos achats et vos charges : une estim",
+     "Le crédit de TVA en arrivantLe crédit de TVA que vous aviez en arrivant reste « à vérifier par votre comptable » jusqu’à ce qu’il le confirm",
+     "La déclaration (CA3)Avec votre cabinet lié, votre déclaration de TVA (CA3) se prépare et se valide dans son dossier ; vous donnez votre acco",
+     "Votre comptable pose sa question sur la pièce elle-même ; vous la lisez et y répondez sur la fiche de cette pièce, par un texte ou des pièce",
+     "Messages, demandes et dépôtsVos messages, ses demandes de documents, chacune avec sa date attendue, et vos dépôts se font sur « Mon cabinet ",
+     "Identité, réglages et exportsVotre identité légale et vos réglages fiscaux, il les lit, et chaque changement que vous y faites lui est signa",
+     "Vous mettez fin au lien quand vous voulez : l’accès s’arrête aussitôt, et vous gardez vos pièces, votre comptabilité tenue dans PILIQI, les "
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

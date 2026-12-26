@@ -1,0 +1,27 @@
+- membres_foyer : la règle ne donne au foyer que des pièces, des notes, des échéances et « sa propre équipe » ; choix : la table porte cette équipe, sur le modèle d'equipes_dossier ; les personnes du ménage que montre l'écran ne se gardent nulle part (missions-du-cabinet.md:46,47).
+- chronologies_controle : aucune règle ne décrit un contrôle fiscal ou social d'un client ; choix : une liste d'événements datés en ajout seul, sans pièce ; la table peut s'enlever si la partie « Conseil et IS » n'en veut pas.
+- correspondances_liasse_cabinet : aucune règle ne donne au cabinet un rangement propre des cases de la liasse ; choix : une méthode du cabinet, réglée par son propriétaire, versionnée, sans clé vers le référentiel du site (methodes-du-cabinet.md:16-20 ; outillage.md:54).
+- cases_formulaires : le code d'une case porte son formulaire ; un compte va à la case de sa plus longue racine, comme pour les cycles de révision (comptabilite-cloture-banque-et-tresorerie.md:21).
+- formulaires_fiscaux, cases_formulaires : une notice relue en cours d'année donne de nouvelles lignes, à sa date de lecture ; la dernière lue vaut, l'ancienne reste (outillage.md:55).
+- lettres_mission : trois versions au plus vivent ensemble pour un lien : une en préparation, une qui attend le client, une en vigueur ; un nouveau lien demande une nouvelle lettre, l'ancienne restant lisible (equipe-du-cabinet.md:61,68,69).
+- lettres_mission : « Envoyer au client » vient de l'écran accepté ; la lettre signée du cabinet ne se lit et ne se signe par le client qu'après cet envoi (equipe-du-cabinet.md:69).
+- lettres_mission : l'identité du cabinet et celle du client se copient à la signature du cabinet, pour que le client signe ce que le signataire a signé (equipe-du-cabinet.md:28,67,68).
+- lettres_mission : un seul budget de temps, pour un exercice et toutes les missions, comme le lit l'« À faire » (tableau-de-bord.md:50).
+- lettres_mission, missions_dossier : une rubrique vide empêche la signature du cabinet, comme le dit l'écran accepté ; les règles écrivent seulement qu'elle « se signale avant la signature » (equipe-du-cabinet.md:67 ; methodes-du-cabinet.md:60).
+- lettres_mission : la durée en mois et le budget de temps peuvent rester vides à la signature, le texte de la durée étant exigé (methodes-du-cabinet.md:60).
+- lettres_mission : un brouillon se change sur place jusqu'à la signature du cabinet ; seule une version signée devient « Remplacée », alors qu'un écran montre un brouillon remplacé (methodes-du-cabinet.md:60 ; equipe-du-cabinet.md:68).
+- missions_dossier : les tâches tiennent en deux textes, celles du cabinet et celles du client, une par ligne ; la rentabilité réunit une même mission d'une version à l'autre par son type (methodes-du-cabinet.md:57 ; equipe-du-cabinet.md:46).
+- honoraires_dossier : un seul honoraire de chaque nature par mission, ou pour toutes les missions, pour que l'unicité par lettre, mission, nature et période tienne (demandes-repetees.md:26).
+- honoraires_dossier, honoraires_a_facturer : un honoraire lié à un résultat ne va que sur une mission juridique ou de conseil, seule lecture sûre de l'interdiction (production-comptable-du-cabinet.md:28).
+- honoraires_a_facturer : l'unicité par période vaut pour le forfait, la provision et le temps passé ; deux travaux en plus d'un même jour restent permis, protégés par leur jeton (demandes-repetees.md:26).
+- honoraires_a_facturer : une ligne « Émise » le reste quand sa facture est annulée par un avoir ; la facture refaite la reprend (production-comptable-du-cabinet.md:28).
+- honoraires_a_facturer, temps_passes : les temps se rattachent à la ligne à l'émission seulement ; un temps corrigé entre « Préciser » et l'émission fait refuser l'émission jusqu'à une nouvelle confirmation des heures (equipe-du-cabinet.md:43).
+- etablissements_facturation_dossier : une ligne naît avec la fiche client, jamais avant ; l'établissement choisi sans fiche encore est sur le dossier (equipe-du-cabinet.md:63,64).
+- paiements_sous_mandat : ajout seul, la règle ne donnant ni correction ni retrait ; aucun total ne les additionne (missions-du-cabinet.md:17).
+- operations_juridiques : porte la date et la forme prévues de « Programmer l'approbation », sans état : la décision déposée et l'alerte du délai passé se lisent dans la société (missions-du-cabinet.md:34,35).
+- attestations : une attestation signée mais pas remise se remplace par une nouvelle ; un document signé ne change plus (equipe-du-cabinet.md:28).
+- attestations : une attestation particulière porte aussi un exercice, que demande sa copie dans documents_remis (production-comptable-du-cabinet.md:37).
+- attestations : seule une attestation particulière peut être un PDF déposé par le cabinet, compté dans la place du client (place-des-documents.md:13).
+- plaquettes : l'exercice se désigne par sa date de clôture, les comptes par leur uuid et l'empreinte de leur PDF, sans clé ; le lien est sur la ligne (isolation-cabinets.md:30 ; production-comptable-du-cabinet.md:38).
+- attestations, plaquettes : la première ouverture par le client se lit dans documents_remis, sans copie dans le cabinet (isolation-cabinets.md:69).
+- travaux_conseil : une note se corrige tant que le dossier est lié ; ce que le client a reçu est la pièce jointe de l'échange, qui ne change pas (missions-du-cabinet.md:18,48).

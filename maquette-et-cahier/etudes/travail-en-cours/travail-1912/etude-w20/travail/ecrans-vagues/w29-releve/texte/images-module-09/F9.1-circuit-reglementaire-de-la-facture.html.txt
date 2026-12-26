@@ -1,0 +1,157 @@
+Facture FAC-MTR-2027-000393
+Annotation de maquette · ne se code pas
+Correction proposée · F9.1 · Sur la fiche d'une facture émise, le « Circuit réglementaire » dit aujourd'hui seulement deux valeurs ; la proposition en donne cinq, lues du statut figé du client et de l'établissement : facture électronique par la plateforme agréée, e-reporting des ventes aux particuliers, e-reporting des opérations internationales, « À déposer sur Chorus Pro » (selon Q9.2) et « Remise en PDF : hors du dispositif ». Aujourd'hui : deux valeurs seulement, « Facture électronique, par la plateforme agréée » pour un client professionnel et « E-reporting des ventes aux particuliers » sinon : un professionnel non assujetti, une entité publique, un client hors de France ou à Monaco, une facture toute exonérée et un établissement hors des territoires de la TVA reçoivent un circuit faux. Proposé : cinq valeurs, celles du tableau ci-dessous.
+D6 · cahier 4, R87 · codes : catégories de l'e-reporting TLB1, TPS1, TNT1 et TMA1 ; motifs d'exonération en clair ; types de facture 380, 381, 384, 386 et 503 ; une table du site relie chaque nature à son code.
+Q9.2 , recommandation appliquée (a) : une facture à un client public part par SUPER PDP vers Chorus Pro, avec le code du service et le numéro d'engagement, dès que le bac à sable de SUPER PDP le confirme ; d'ici là, elle reste hors plateforme, avec un message qui dit de la déposer sur Chorus Pro (règle : facture-electronique.md ).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000393
+Facture FAC-MTR-2027-000393
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000393
+Statut
+Envoyée
+Client
+Éco-organisme (bonus réparation)
+Émise le
+06/11/2027 à 11:37
+Échéance
+05/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+COQ-IP15
+Coque silicone iPhone 15
+4
+16,58 €
+19,90 €
+—
+20 %
+66,33 €
+13,27 €
+79,60 €
+SMS-A15
+Smartphone Galaxy A15 128 Go
+9
+165,83 €
+199,00 €
+—
+20 %
+1 492,50 €
+298,50 €
+1 791,00 €
+CHG-USBC20
+Chargeur USB-C 20 W
+5
+20,75 €
+24,90 €
+—
+20 %
+103,75 €
+20,75 €
+124,50 €
+BAT-EXT10
+Batterie externe 10 000 mAh
+10
+24,92 €
+29,90 €
+—
+20 %
+249,17 €
+49,83 €
+299,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 911,75 €
+382,35 €
+Totaux et règlement
+Total HT
+1 911,75 €
+Total TVA
+382,35 €
+Total TTC
+2 294,10 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+2 294,10 €
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Les cinq circuits réglementaires, selon le client et l'établissement
+Circuit réglementaire
+Quand
+Facture électronique, par la plateforme agréée
+Client professionnel assujetti à la TVA, établi en France.
+E-reporting des ventes aux particuliers
+Client particulier, ou professionnel non assujetti à la TVA : la vente entre dans l'e-reporting du jour.
+E-reporting des opérations internationales
+Client établi hors de France ou à Monaco.
+À déposer sur Chorus Pro
+Client entité publique, tant que la plateforme ne l'y envoie pas (Q9.2).
+Remise en PDF : hors du dispositif
+Facture dont toutes les lignes sont exonérées par un motif des articles 261 à 261 E du CGI, ou établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon.
+Le circuit se lit du statut figé du client et de l'établissement de la facture ; il ne change plus une fois la facture émise.

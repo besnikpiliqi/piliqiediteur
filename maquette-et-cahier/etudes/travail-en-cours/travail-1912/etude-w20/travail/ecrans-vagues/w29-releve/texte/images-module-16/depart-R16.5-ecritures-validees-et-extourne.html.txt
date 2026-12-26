@@ -1,0 +1,587 @@
+Tel qu'il est · D116
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 11/01/2027 CD PR IB SV ML
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Écritures
+[CHAMP 0427]
+Journal
+Tous les journaux
+Ventes
+Achats
+Banque
+Paie
+Opérations diverses
+À-nouveaux
+Mois
+Toute l'année 2027
+janvier
+février
+mars
+avril
+mai
+juin
+juillet
+août
+septembre
+octobre
+novembre
+décembre
+Rechercher [CHAMP ]
+Filtrer
+Nouvelle écriture
+117 écritures · 4 348 431,41 € au débit. Cliquez sur une écriture pour voir ses lignes.
+30/11 PA Paie de novembre 2027 · 7 bulletins PA-11 · Comptabilisée 30 607,00 €
+Compte
+Intitulé
+Débit
+Crédit
+641100
+Salaires
+22 970,00 €
+645100
+Cotisations Urssaf
+5 956,86 €
+645300
+Cotisations de retraite complémentaire
+1 680,14 €
+421000
+Personnel, rémunérations dues
+17 144,23 €
+431000
+Urssaf
+9 473,24 €
+437100
+Retraite complémentaire et prévoyance
+3 187,16 €
+442100
+Prélèvement à la source
+802,37 €
+29/11 BQ Chèque n°0004471 · Menuiserie Fabre MF-0412 CHQ-0004471 · Comptabilisée 1 260,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Menuiserie Fabre lettré AW
+1 260,00 €
+512000
+Banque
+1 260,00 €
+29/11 BQ Salaires de novembre (virements) REL-11 · Comptabilisée 17 144,23 €
+Compte
+Intitulé
+Débit
+Crédit
+421000
+Personnel, rémunérations dues
+17 144,23 €
+512000
+Banque
+17 144,23 €
+29/11 VT Crèche Les Lutins · Mobilier enfants sur mesure F2027-0208 · Facture émise dans Piliqi par la société 4 980,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Crèche Les Lutins
+4 980,00 €
+701000
+Ventes de produits finis (mobilier)
+4 150,00 €
+445710
+TVA collectée (20 %)
+830,00 €
+26/11 AC Menuiserie Fabre · Façonnage de panneaux MF-0412 · Pièce déposée par le client 1 260,00 €
+Compte
+Intitulé
+Débit
+Crédit
+604000
+Prestations incorporées (façonnage)
+1 050,00 €
+445660
+TVA déductible sur autres biens et services
+210,00 €
+401000
+Fournisseurs · Menuiserie Fabre lettré AW
+1 260,00 €
+25/11 BQ Prélèvement honoraires Cabinet Exemple REL-11 · Comptabilisée 1 068,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Cabinet Exemple lettré AV
+1 068,00 €
+512000
+Banque
+1 068,00 €
+25/11 BQ Règlement Quincaillerie Martel QM-5631 REL-11 · Comptabilisée 223,80 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Quincaillerie Martel
+223,80 €
+512000
+Banque
+223,80 €
+25/11 VT Agence Lumen · Rayonnages d'archives F2027-0207 · Facture émise dans Piliqi par la société 6 336,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Agence Lumen
+6 336,00 €
+701000
+Ventes de produits finis (mobilier)
+5 280,00 €
+445710
+TVA collectée (20 %)
+1 056,00 €
+22/11 BQ Règlement Boulangerie Vasseur F2027-0188 REL-11 · Comptabilisée 1 650,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+1 650,00 €
+411000
+Clients · Boulangerie Vasseur lettré AU
+1 650,00 €
+22/11 BQ TVA d'octobre (CA3) REL-11 · Comptabilisée 7 318,00 €
+Compte
+Intitulé
+Débit
+Crédit
+445510
+TVA à décaisser
+7 318,00 €
+512000
+Banque
+7 318,00 €
+19/11 BQ Règlement Optique Martin F2027-0190 REL-11 · Comptabilisée 17 160,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+17 160,00 €
+411000
+Clients · Optique Martin lettré AT
+17 160,00 €
+19/11 BQ Règlement Quincaillerie Martel QM-5510 REL-11 · Comptabilisée 372,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Quincaillerie Martel lettré AS
+372,00 €
+512000
+Banque
+372,00 €
+19/11 VT Pharmacie des Halles · Agencement de l'officine, situation n°1 F2027-0206 · Facture émise dans Piliqi par la société 13 560,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Pharmacie des Halles
+13 560,00 €
+704000
+Travaux (agencement, pose)
+11 300,00 €
+445710
+TVA collectée (20 %)
+2 260,00 €
+18/11 AC Cabinet Exemple · Honoraires de novembre (forfait mensuel) CE-2027-11-0427 · Facture électronique reçue (plateforme agréée) 1 068,00 €
+Compte
+Intitulé
+Débit
+Crédit
+622600
+Honoraires
+890,00 €
+445660
+TVA déductible sur autres biens et services
+178,00 €
+401000
+Fournisseurs · Cabinet Exemple lettré AV
+1 068,00 €
+16/11 VT Cabinet dentaire Roussel · Agencement de la salle d'attente F2027-0205 · Facture émise dans Piliqi par la société 9 180,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Cabinet dentaire Roussel
+9 180,00 €
+704000
+Travaux (agencement, pose)
+7 650,00 €
+445710
+TVA collectée (20 %)
+1 530,00 €
+15/11 BQ Règlement Librairie du Parvis F2027-0187 REL-11 · Comptabilisée 11 340,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+11 340,00 €
+411000
+Clients · Librairie du Parvis lettré AR
+11 340,00 €
+15/11 BQ Règlement Panneaux Rhône Bois PRB-8841 REL-11 · Comptabilisée 2 712,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Panneaux Rhône Bois lettré AQ
+2 712,00 €
+512000
+Banque
+2 712,00 €
+15/11 BQ Prélèvement Loc'Utilitaires REL-11 · Comptabilisée 768,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Loc'Utilitaires lettré AP
+768,00 €
+512000
+Banque
+768,00 €
+15/11 BQ Échéance du prêt « matériel » REL-11 · Comptabilisée 1 100,00 €
+Compte
+Intitulé
+Débit
+Crédit
+164000
+Emprunts auprès des établissements de crédit
+1 046,04 €
+661100
+Intérêts des emprunts
+53,96 €
+512000
+Banque
+1 100,00 €
+15/11 BQ Échéance du prêt « nouvel atelier » REL-11 · Comptabilisée 1 439,61 €
+Compte
+Intitulé
+Débit
+Crédit
+164000
+Emprunts auprès des établissements de crédit
+857,40 €
+661100
+Intérêts des emprunts
+582,21 €
+512000
+Banque
+1 439,61 €
+15/11 BQ Prélèvement à la source d'octobre (DSN) REL-11 · Comptabilisée 802,37 €
+Compte
+Intitulé
+Débit
+Crédit
+442100
+Prélèvement à la source
+802,37 €
+512000
+Banque
+802,37 €
+15/11 BQ Retraite complémentaire et prévoyance d'octobre (DSN) REL-11 · Comptabilisée 3 209,60 €
+Compte
+Intitulé
+Débit
+Crédit
+437100
+Retraite complémentaire et prévoyance
+3 209,60 €
+512000
+Banque
+3 209,60 €
+15/11 BQ Cotisations Urssaf d'octobre (DSN) REL-11 · Comptabilisée 9 539,20 €
+Compte
+Intitulé
+Débit
+Crédit
+431000
+Urssaf
+9 539,20 €
+512000
+Banque
+9 539,20 €
+15/11 AC Loc'Utilitaires · Crédit-bail du fourgon, novembre LU-2711 · Facture électronique reçue (plateforme agréée) 768,00 €
+Compte
+Intitulé
+Débit
+Crédit
+612200
+Crédit-bail mobilier
+640,00 €
+445660
+TVA déductible sur autres biens et services
+128,00 €
+401000
+Fournisseurs · Loc'Utilitaires lettré AP
+768,00 €
+12/11 BQ Règlement Maintenance Machines Bois REL-11 · Comptabilisée 3 768,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Maintenance Machines Bois lettré AO
+3 768,00 €
+512000
+Banque
+3 768,00 €
+12/11 BQ Règlement Agence Lumen F2027-0189 REL-11 · Comptabilisée 14 880,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+14 880,00 €
+411000
+Clients · Agence Lumen lettré AN
+14 880,00 €
+12/11 VT Boulangerie Vasseur · Comptoir de vente sur mesure F2027-0204 · Facture émise dans Piliqi par la société 17 040,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Boulangerie Vasseur
+17 040,00 €
+701000
+Ventes de produits finis (mobilier)
+14 200,00 €
+445710
+TVA collectée (20 %)
+2 840,00 €
+10/11 BQ Règlement Agence Lumen F2027-0186 REL-11 · Comptabilisée 16 320,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+16 320,00 €
+411000
+Clients · Agence Lumen lettré AM
+16 320,00 €
+10/11 AC Panneaux Rhône Bois · Panneaux MDF et stratifiés PRB-8907 · Facture électronique reçue (plateforme agréée) 5 844,00 €
+Compte
+Intitulé
+Débit
+Crédit
+601000
+Achats de matières premières (bois, panneaux)
+4 870,00 €
+445660
+TVA déductible sur autres biens et services
+974,00 €
+401000
+Fournisseurs · Panneaux Rhône Bois
+5 844,00 €
+08/11 BQ Règlement Garage Moderne F2027-0185 REL-11 · Comptabilisée 9 600,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+9 600,00 €
+411000
+Clients · Garage Moderne lettré AL
+9 600,00 €
+08/11 AC Bâtir Ouest · Construction du nouvel atelier, situation n°8 BO-SIT8 · Facture électronique reçue (plateforme agréée) 22 200,00 €
+Compte
+Intitulé
+Débit
+Crédit
+231300
+Constructions et agencements en cours
+18 500,00 €
+445620
+TVA déductible sur immobilisations
+3 700,00 €
+404000
+Fournisseurs d'immobilisations · Bâtir Ouest
+22 200,00 €
+08/11 VT SCI Les Marronniers · Remplacement des portes palières F2027-0203 · Facture émise dans Piliqi par la société 8 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · SCI Les Marronniers
+8 220,00 €
+704000
+Travaux (agencement, pose)
+6 850,00 €
+445710
+TVA collectée (20 %)
+1 370,00 €
+05/11 BQ Règlement Colles & Vernis Pro CVP-3255 REL-11 · Comptabilisée 1 716,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Colles & Vernis Pro lettré AK
+1 716,00 €
+512000
+Banque
+1 716,00 €
+05/11 BQ Règlement Scierie Durand SD-27-1102 REL-11 · Comptabilisée 4 776,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Scierie Durand lettré AJ
+4 776,00 €
+512000
+Banque
+4 776,00 €
+05/11 BQ Assurance flotte et atelier, novembre REL-11 · Comptabilisée 412,00 €
+Compte
+Intitulé
+Débit
+Crédit
+616000
+Primes d'assurance
+412,00 €
+512000
+Banque
+412,00 €
+05/11 AC Colles & Vernis Pro · Colles et vernis CVP-3310 · Facture électronique reçue (plateforme agréée) 583,80 €
+Compte
+Intitulé
+Débit
+Crédit
+602200
+Fournitures consommables
+486,50 €
+445660
+TVA déductible sur autres biens et services
+97,30 €
+401000
+Fournisseurs · Colles & Vernis Pro
+583,80 €
+05/11 VT Hôtel des Tilleuls · Habillage bois de la salle du restaurant, situation n°1 (30 %) F2027-0202 · Facture émise dans Piliqi par la société 11 520,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Hôtel des Tilleuls
+11 520,00 €
+704000
+Travaux (agencement, pose)
+9 600,00 €
+445710
+TVA collectée (20 %)
+1 920,00 €
+04/11 AC Scierie Durand · Chêne massif 27 mm SD-27-1184 · Facture électronique reçue (plateforme agréée) 3 744,00 €
+Compte
+Intitulé
+Débit
+Crédit
+601000
+Achats de matières premières (bois, panneaux)
+3 120,00 €
+445660
+TVA déductible sur autres biens et services
+624,00 €
+401000
+Fournisseurs · Scierie Durand
+3 744,00 €
+03/11 BQ Règlement Pharmacie des Halles F2027-0194 REL-11 · Comptabilisée 480,00 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+480,00 €
+411000
+Clients · Pharmacie des Halles lettré AH
+480,00 €
+03/11 VT Agence Lumen · Mobilier salle de réunion (solde) F2027-0201 · Facture émise dans Piliqi par la société 14 880,00 €
+Compte
+Intitulé
+Débit
+Crédit
+411000
+Clients · Agence Lumen
+14 880,00 €
+701000
+Ventes de produits finis (mobilier)
+12 400,00 €
+445710
+TVA collectée (20 %)
+2 480,00 €
+Afficher 40 de plus

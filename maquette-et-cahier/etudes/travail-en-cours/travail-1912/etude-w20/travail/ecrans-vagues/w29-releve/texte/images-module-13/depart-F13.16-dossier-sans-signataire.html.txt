@@ -1,0 +1,73 @@
+Liaison et partage · dossier sans signataire · tel qu'il est
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Liaison et partage
+Vous décidez de ce que le cabinet voit. Chaque changement s'applique immédiatement.
+Espace relié au Cabinet Exemple depuis le 11/01/2027
+Dossier n° 0427 · expert-comptable : Claire D. · chef de mission : Paul R.
+Ce que vous partagez
+[CASE cochee] Compte bancaire, en lecture seule
+Compte bancaire, en lecture seule
+Les opérations de votre compte professionnel, chaque jour. Aucun paiement possible.
+Partagé
+[CASE cochee] Justificatifs déposés
+Justificatifs déposés
+Les photos et PDF que vous déposez : tickets, factures papier, notes de frais.
+Partagé
+[CASE cochee] Factures électroniques
+Factures électroniques
+Vos factures reçues et émises par la plateforme agréée.
+Partagé
+[CASE cochee] Paie
+Paie
+Les variables du mois et les documents du personnel.
+Partagé
+[CASE cochee] Juridique
+Juridique
+Registres, procès-verbaux et statuts.
+Partagé
+Ce que le cabinet peut faire
+Voir ce que vous partagez, et rien d'autre.
+Vous envoyer des demandes, des messages et des documents.
+Préparer vos déclarations : la TVA n'est déposée qu'après votre accord.
+Faire un paiement ou un virement.
+Modifier vos factures émises.
+Historique
+Espace relié le 11/01/2027. Aucun changement depuis.

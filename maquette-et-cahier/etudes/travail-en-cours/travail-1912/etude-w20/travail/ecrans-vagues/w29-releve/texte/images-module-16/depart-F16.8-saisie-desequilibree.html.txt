@@ -1,0 +1,179 @@
+Écritures
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Q11.3 , recommandation appliquée (a) : aucun plan de comptes personnalisable : les comptes du plan comptable général en vigueur, les subdivisions de PILIQI et les comptes auxiliaires des clients et des fournisseurs.
+Nouveau · N11.3 · Une ligne au débit sans contrepartie : l'écart apparaît en rouge, le message de la règle dit ce qu'il manque et de quel côté, « Valider » est refusé.
+D1 · cahier 4, R94 · écritures : une écriture enregistrée n'est jamais modifiée ni supprimée, numérotée sans trou par journal et par exercice ; une écriture saisie naît au brouillard, validée elle ne change plus et se corrige par une extourne ; chaque mois se fige d'un geste ou de lui-même au plus tard le dernier jour du mois qui le suit ; une opération d'un mois figé prend le premier jour du mois ouvert.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Écritures
+Saisir une écriture Figer novembre Télécharger le livre-journal
+Mois de l'exercice 2027
+Janv. Figé
+Févr. Figé
+Mars Figé
+Avr. Figé
+Mai Figé
+Juin Figé
+Juil. Figé
+Août Figé
+Sept. Figé
+Oct. Figé
+Nov. Ouvert
+Déc. Ouvert
+Écritures
+Tous les journaux VT-MTR CA-ESP-MTR CH BQ01 OD
+Toutes Brouillards Validées Extournées Établissement : Toute la société · Mois : Novembre 2027
+Numéro
+Date
+Pièce
+Libellé
+Débit
+Crédit
+État
+BQ01 000477
+03/12/2027
+REL-BQ01-20271203
+Opérations bancaires du 25/11/2027 au 01/12/2027 · remises de cartes, de chèques, de virements et d'espèces Banque 1
+33 391,70
+33 391,70
+Validée
+Compte
+Intitulé
+Débit
+Crédit
+Lettre
+512
+Banque
+33 391,70
+–
+–
+5112
+Chèques à encaisser
+–
+4 382,81
+–
+5115
+Cartes bancaires à encaisser
+–
+18 178,38
+–
+5116
+Virements et prélèvements à encaisser
+–
+6 260,84
+–
+530
+Caisse
+–
+4 569,67
+–
+Total de l'écriture
+33 391,70
+33 391,70
+CH 000084
+03/12/2027
+CHG-2027-00084
+Télécommunications de décembre · Télécom Entreprises Charges
+432,00
+432,00
+Validée
+BQ01 000476
+03/12/2027
+VIR-00083
+Règlement de Honoraires du cabinet comptable de décembre Banque 1
+1 320,00
+1 320,00
+Validée
+BQ01 000475
+03/12/2027
+VIR-00082
+Règlement de Assurance multirisque de décembre Banque 1
+760,00
+760,00
+Validée
+BQ01 000474
+03/12/2027
+VIR-00081
+Règlement de Loyer Vincennes · Château de décembre Banque 1
+3 720,00
+3 720,00
+Validée
+BQ01 000473
+03/12/2027
+VIR-00080
+Règlement de Loyer Montreuil · Croix-de-Chavaux de décembre Banque 1
+4 560,00
+4 560,00
+Validée
+BQ01 000472
+03/12/2027
+VIR-00079
+Règlement de Loyer Paris 11e · Oberkampf de décembre Banque 1
+5 040,00
+5 040,00
+Validée
+AC-VIN 000101
+03/12/2027
+ACH-VIN-2027-000101
+Facture d'achat ACH-VIN-2027-000101 · Accessoires Pro Distribution (ACC-24460) Achats · Vincennes · Château · Vincennes · Château
+3 408,29
+3 408,29
+Validée
+Lignes 1 à 8 sur 411 · le livre-journal du mois se télécharge en PDF, centralisé par journal.
+Saisir une écriture
+Opération diverse
+Journal
+OD · Opérations diverses
+IN · Inventaire
+BQ01 · Banque 1
+Jamais un journal de documents.
+Date
+[CHAMP 03/12/2027]
+Une date dans un mois ouvert.
+Pièce
+[CHAMP RGL-2027-008]
+Référence de la pièce justificative.
+Compte
+Auxiliaire
+Libellé
+Débit
+Crédit
+[CHAMP 658]
+[CHAMP ]
+[CHAMP Écart de caisse de Montreuil du 27/11]
+[CHAMP 12,40]
+[CHAMP ]
+[CHAMP 530]
+[CHAMP ]
+[CHAMP Écart de caisse de Montreuil du 27/11]
+[CHAMP ]
+[CHAMP ]
+Total des débits 12,40 € Total des crédits 0,00 € Écart 12,40 €
+L'écriture n'est pas équilibrée : il manque 12,40 € au crédit.
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Enregistrer au brouillard Valider

@@ -1,0 +1,80 @@
+Comptabilité du dossier · tenue par le cabinet · contrôles
+Annotation de maquette · ne se code pas
+Changé · les compteurs comptent les contrôles que la page montre : « Satisfaisants 5 · À surveiller 2 · Anomalies 0 », au lieu de « 8 · 3 · 0 » pour sept lignes (cinq satisfaisantes, deux à surveiller) (comptabilite-cloture-banque-et-tresorerie.md l. 47).
+Changé · La ligne du livre de police devient « Rachats à des particuliers · Chaque rachat a son bon de rachat signé » : un rachat sans pièce d'identité est refusé et le cabinet ne voit ni le livre ni la pièce (livre-de-police-et-occasion.md l. 34).
+Modernisé · écran 152 « Contrôles » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l'espace du cabinet.
+Changé · les trois compteurs (« Satisfaisants », « À surveiller », « Anomalies »), la note « En clair », les contrôles regroupés et « Corriger » sont gardés ; « Corriger » ne s'affiche qu'aux rôles qui écrivent.
+Note · l'image montre trois des cinq groupes (Ventes et clients, Immobilisations se lisent sur la page, comme à l'écran 152).
+Retiré · le bandeau « Écran proposé par le cahier des charges » (démonstration).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · « Compte d'attente 471 » → « Compte d'attente 4711 », le numéro de ce compte dans les autres dossiers de Cabinet Exemple (R16.1, R16.4, R17.2, N17.1) (production-comptable-du-cabinet.md l. 18 ; nouveau-piliqi.md l. 34 ; donnees-fixes-des-images.md l. 91).
+Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « 08/01/2027 » devient « 10/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Stock et occasions · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable
+Satisfaisants 5
+À surveiller 2
+Anomalies 0
+En clair · PILIQI relance ces contrôles à chaque nouvelle écriture : une anomalie corrigée disparaît aussitôt, sans attendre la clôture.
+Achats et fournisseurs
+Pièces reçues non comptabilisées 5 pièces en attente de validation Corriger
+Factures en double Aucun doublon détecté
+Fournisseurs en solde débiteur Aucun fournisseur débiteur
+Trésorerie
+Rapprochement bancaire au 30/11 13 opérations à traiter · écart 22 218,19 € Corriger
+Compte d'attente 4711 Soldé
+Stock et occasions
+Rachats à des particuliers Chaque rachat a son bon de rachat signé
+Rachats payés en espèces Aucun rachat payé en espèces au-delà de 1 000 €

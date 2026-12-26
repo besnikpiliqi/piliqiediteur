@@ -1,0 +1,93 @@
+Pièces · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · « Pièces » de l'espace de la société, vue par Jean P., expert-comptable déclaré par Troc Multimédia (Cabinet Voisin), exercice 2027 en « Tenue dans PILIQI ».
+Ajout · cet écran n'existe pas : la page « Pièces » entre dans le menu de l'expert-comptable déclaré quand ses partages lui ouvrent les justificatifs déposés ou les factures électroniques reçues (cabinets.md l. 105 ; M16.32).
+Ajout · mêmes listes, mêmes gestes et même proposition que R16.3 : « Importer en charge » si sa déclaration accorde « Charges », « Joindre à une écriture » si elle lui ouvre la comptabilité, « Classer sans écriture » (motif écrit), « Poser une question » ; la proposition porte les comptes de la société (6226, 44566, 401 et l'auxiliaire) et le journal CH.
+Ajout · « 41 documents de PILIQI comptabilisés d'eux-mêmes ce mois » avec le lien « Ventes et achats » et « 2 pièces d'octobre sans écriture » en fin de mois (Q16.3 a) ; le menu garde ses autres pages.
+Q16.3, recommandation appliquée (a) · seules les pièces qui attendent un geste s'y lisent ; aucune pièce ne devient une facture d'achat.
+D1 · joindre une pièce à une écriture saisie : sa pièce est celle de D1.
+Parité · le cabinet lié et l'expert-comptable déclaré ont les mêmes droits ; la page du cabinet est R16.3 (« Tenue dans PILIQI »).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Pièces
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Pièces
+Troc Multimédia · les pièces qui attendent un geste, comme dans le dossier d'un cabinet lié
+Exercice
+Exercice 2027
+Exercice 2026
+Mois
+novembre 2027
+octobre 2027
+À traiter · 4
+Classées · 6
+Toutes · 10
+Pièces du mois
+41 documents de PILIQI comptabilisés d'eux-mêmes ce mois · ils ont leur écriture générée
+Ventes et achats
+2 pièces d'octobre sans écriture · fin de mois : elles attendent encore un geste
+Pièces à traiter
+Pièce
+Montant
+Note
+Lambert Avocats FA-2027-088
+29/11 · Facture électronique reçue
+1 200,00 €
+Charge possible
+Énergie Nantes EN-1127
+03/11 · Justificatif déposé par la société
+375,00 €
+Assurance Atlantique AT-4410
+27/11 · Justificatif déposé par la société
+642,00 €
+Journal de paie novembre
+30/11 · Pièce de paie déposée
+—
+Paie
+Pièce sélectionnée
+Lambert Avocats · FACTURE n° FA-2027-088
+29/11/2027 · échéance 29/12/2027 · SARL Troc Multimédia
+Honoraires juridiques : conseil sur le contrat de dépôt-vente 1 000,00 €
+TVA 20 % 200,00 €
+Total TTC 1 200,00 €
+Proposition d'écriture · journal CH (charges)
+Compte
+Libellé du compte
+Débit
+Crédit
+6226
+Honoraires
+1 000,00 €
+–
+44566
+TVA déductible sur autres biens et services
+200,00 €
+–
+401
+Fournisseurs · Lambert Avocats
+–
+1 200,00 €
+Totaux
+1 200,00 €
+1 200,00 €
+Équilibrée : débit et crédit de 1 200,00 €.
+Importer en charge
+Joindre à une écriture
+Joindre à une opération bancaire
+Classer sans écriture
+Poser une question
+« Classer sans écriture » demande un motif écrit.

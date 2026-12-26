@@ -1,0 +1,2064 @@
+#### abonnements-formules.md (50 lignes non vides)
+13 H # Abonnements · formules
+15 P Décisions de l'éditeur sur les quatre formules, leurs fonctions, leurs options, le forfait
+17 H ## Décisions de l'éditeur
+19 0 Les quatre formules, prix HT par mois pour la société, chacune avec 1 établissement et 20 factures par mois compris
+20 0 Dans chaque formule : tout ce que la page des formules range « dans chaque formule » (vendre, relances comprises, d
+21 0 L'Essentielle ajoute les devis en ligne : « Envoyer par e-mail » et le lien du devis, son acceptation et sa signatu
+22 0 L'Étendue ajoute la TVA en temps réel (TVA de chaque mois, crédit de TVA, CA3 déposée par la société hors de PILIQI
+23 0 La Complète ajoute la comptabilité générale (écritures, lettrage, rapprochement bancaire, grand livre, balance, imm
+24 0 Fonctions nées de l'étude des logiciels : les semaines à venir de la « Trésorerie », les quantités proposées depuis
+25 0 « Lien ouvert le … » ne se fait dans aucune formule : la page du lien d'un devis ne relève pas l'ouverture du lien 
+26 0 L'API n'est dans aucune formule, l'éditeur ne la retenant pas ; le paiement d'une facture par un lien avec Stripe, 
+27 0 Un cabinet d'expertise comptable choisit l'une des quatre formules ; l'espace du cabinet est dans chaque formule, s
+28 0 Le cabinet lié et l'expert-comptable déclaré ne sont que dans la Complète ; dans la Complète, la formule ne change 
+29 0 La suspension et la résiliation ne sont pas une baisse : le lien ou la déclaration qui dure continue en lecture (vo
+30 0 Menus : le menu de l'espace de la société et celui d'un établissement ne montrent que les entrées des fonctions de 
+31 0 Chaque route, chaque action et chaque tâche d'une fonction lit la formule de la société en vigueur ce jour-là, dans
+32 0 Sur l'écran de choix, la formule active est la formule proposée : la moins chère, parmi celle choisie et celles du 
+33 0 Options, au même prix dans chaque formule : chaque établissement ouvert en plus de celui compris, 20 € HT par mois 
+34 0 Devis au-delà de 490 factures en plus par mois (plus de 510 factures par mois) : « Demander un devis » ouvre « Écri
+35 0 Forfait : la formule, les établissements, les comptes et le nombre de factures choisis se paient chaque mois, ou à 
+36 0 Établissements du forfait : les établissements ouverts ; en ouvrir ou en rouvrir un l'ajoute le jour même, sans rie
+37 0 Comptes du forfait : chaque compte de la société, hors celui du propriétaire, qui ne compte jamais (administrateur,
+38 0 Un compte suspendu compte, tant qu'il n'est pas retiré ; un compte d'administrateur, de responsable, de vendeur ou 
+39 0 Factures comptées, pour toute la société, par mois civil, quel que soit le territoire : chaque facture émise (série
+40 0 Le compte s'écrit dans la transaction qui émet ou enregistre la facture, sous le verrou de sa série pour une factur
+41 0 À 80 % du nombre de factures du mois, ou, à l'année, du nombre de l'année, à ce nombre et à la première facture au-
+42 0 Le propriétaire choisit aux premières étapes la formule, le paiement et le nombre de factures, la Simple, « Chaque 
+43 0 Changer la formule, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), et annuler une ba
+44 0 Baisser n'efface rien : ce que la nouvelle formule n'a pas se lit, se télécharge et s'exporte, sans geste nouveau ;
+45 0 La fin du lien ou de la déclaration par une baisse se fait dans la transaction de la tâche qui applique la baisse, 
+46 0 Revenir à la Complète ne fait revivre ni lien, ni déclaration, ni tenue : un nouveau lien naît d'une invitation, d'
+47 0 Pendant les douze mois qui suivent sa validation, la société garde, pour chaque formule et chaque option, les prix 
+48 0 Paiement chaque mois ou à l'année : à l'année, 15 % de moins sur chaque ligne du forfait, 12 mois payés d'avance et
+49 0 Passer à l'année prend effet le 1er du mois suivant ; revenir au mois, à la fin de l'année payée ; l'année se renou
+50 0 Une hausse en cours d'année se facture le jour même : prix d'un an de ce qui est ajouté, moins 15 %, × jours qui re
+51 0 À l'année, l'abonnement paie pour l'année le plus grand nombre de comptes en plus et d'établissements en plus attei
+52 0 À l'année, rien n'est remboursé quand la société baisse, résilie, ferme un établissement, retire un compte ou est s
+53 0 Les conditions générales, acceptées avant la validation et avant tout paiement, disent dans leur partie « Abonnemen
+#### abonnements.md (85 lignes non vides)
+13 H # Abonnements
+15 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+17 H ## Décisions de l'éditeur
+19 0 Accord de l'éditeur : le prestataire d'encaissement et la plateforme agréée des factures de l'éditeur se soumettent
+20 0 Étape 12 de la feuille de route : une société non validée n'est jamais facturée ; chaque mois, un établissement en 
+22 0 Abonnement :
+23   1 Chaque société a un abonnement, une seule ligne en cours, de sa validation à sa 
+24   1 Formule (décision de Claude) : chaque formule, parmi celles que l'éditeur a acce
+26   1 Jour compté (décision de Claude, option recommandée ; suspension et révocation :
+32   1 Chaque société paie son propre abonnement : un cabinet paie ses établissements ;
+33   1 L'abonnement commence à la validation, après l'écran « Votre abonnement commence
+34   1 Avant la validation, la page « Vérification » dit : « Rien n'est facturé avant l
+35   1 Qui voit quoi (décision de Claude) :
+39   1 L'« À faire » de l'espace de la société dit au propriétaire et à l'administrateu
+41 0 Factures de PILIQI :
+42   1 L'éditeur émet les factures de PILIQI en son nom (décision de Claude, option rec
+45   1 Une ligne par prix : la formule, avec chaque établissement compris du mois nommé
+46   1 Un mois où la formule a changé a une ligne par formule, chacune avec ses jours (
+47   1 Numéro : une série par société, son code de seize caractères tiré au hasard à la
+48   1 Mentions : celles de l'article 242 nonies A de l'annexe II au CGI (dont le SIREN
+49   1 Échéance de toute facture de PILIQI : le 15 du mois de son émission, ou le quato
+50   1 Une facture émise ne change jamais ; une erreur se corrige par un avoir de PILIQ
+51   1 TVA : la ligne de chaque établissement en plus prend le territoire de cet établi
+52   1 Exigibilité : l'éditeur ne prend pas l'option pour les débits ; sa TVA est exigi
+53   1 Transmission : chaque facture et chaque avoir de PILIQI se déposent sur la plate
+54   1 Réception par la société : sa facture de PILIQI arrive dans « À attribuer », où 
+55   1 Conservation : les factures et avoirs de PILIQI, leurs paiements, leurs relances
+57 0 Paiement :
+58   1 L'éditeur encaisse ses propres factures, comme créancier, chez Stripe, son prest
+59   1 PILIQI ne garde ni IBAN entier ni numéro de carte : seulement la nature du moyen
+60   1 La facture, envoyée par e-mail le jour de son émission, vaut notification préala
+61   1 Le paiement s'enregistre à la notification signée de sa réussite, à la date où l
+62   1 Après un rejet, aucun nouveau prélèvement SEPA ne part d'office : la société règ
+63   1 Un mandat révoqué ou caduc, une carte expirée laissent la société sans moyen de 
+64   1 Ajouter, changer ou retirer le moyen de paiement, régler une facture due, change
+65   1 Une notification du prestataire d'encaissement s'enregistre une seule fois, l'id
+67 0 Impayé :
+68   1 Une facture non payée à son échéance est en retard : relance le lendemain, puis 
+69   1 Les pénalités et l'indemnité forfaitaire s'impriment, jamais ajoutées d'office ;
+70   1 La suspension pour impayé a les effets de toute suspension (voir « Société et ét
+71   1 La mise en demeure et le bandeau de la lecture seule d'une société suspendue pou
+72   1 Après trois mois de suspension pour impayé, l'éditeur peut résoudre le contrat, 
+73   1 Sans faute de la société, l'éditeur ne met fin à un abonnement qu'avec un préavi
+74   1 Ni un impayé, ni une suspension, ni le nombre de factures choisi, ni une baisse 
+75   1 Les e-mails de l'abonnement vont aux comptes de la société, jamais à ses clients
+77 0 Résiliation, réactivation et prix :
+78   1 La société résilie à tout moment, en ligne, sans frais ni préavis : le propriéta
+79   1 Ni le droit de rétractation ni les règles de la reconduction tacite ne s'imposen
+80   1 Réception après la résiliation : PILIQI continue de recevoir, en lecture seule, 
+81   1 Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une
+82   1 Changement de prix : une nouvelle formule datée, annoncée au propriétaire par e-
+83   1 L'export et le départ ne dépendent jamais du paiement : un reste dû se dit sur l
+85 0 Gestes de l'éditeur sur l'abonnement : l'avoir de PILIQI, la suspension par l'éditeur, la mise en demeure qui la pr
+87 H ## Lectures permises hors portée
+89 P Ces lectures font partie des seules lectures permises hors de l'établissement ou de la soc
+91 0 La tâche de facturation du mois lit les abonnements en cours (société, formule, état) ; puis, une société à la fois
+92 0 La tâche de facturation du mois lit aussi, une société à la fois, le compte des factures de chacun de ses établisse
+93 0 La réception des notifications du prestataire d'encaissement, à l'adresse de l'éditeur, vérifie la signature avant 
+94 0 La tâche des relances et de la suspension pour impayé lit les factures de PILIQI dues par leur échéance (identifian
+95 0 La page publique des abonnements ne lit que les formules publiques, en vigueur et à venir, jamais une formule propr
+96 0 La page « Abonnement » et « Factures de PILIQI » d'une société, et le PDF d'une facture ou d'un avoir, ne lisent qu
+97 0 Les quatre formules, leurs fonctions, leurs options, le forfait, les établissements, les comptes et les factures du
+#### achats-et-stock.md (112 lignes non vides)
+14 H # Achats et stock
+16 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+18 H ## Décisions de l'éditeur
+20 0 Rachat à un particulier payé en espèces (livre de police) : l'argent sort de la caisse ouverte de la personne qui i
+21 0 Achats et stock : seul un établissement qui a coché « Revente d'articles » a des produits suivis en stock, des acha
+22   1 Un produit suivi en stock y naît seulement de la validation d'une facture d'acha
+23   1 Seules les marchandises revendues s'enregistrent en facture d'achat. Les frais d
+25   1 Une facture d'achat ou un avoir fournisseur saisi à la main porte la pièce du fo
+34   1 Le fournisseur d'un achat est un fournisseur de la société, sauf pour la facture
+35   1 Créer une facture d'achat exige aussi « Factures d'achat : voir » ; la facture q
+37   1 Un inventaire d'ouverture se saisit et se valide jusqu'à la première vente d'un 
+42   1 Un produit se modifie ensuite dans « Produits », sauf son fournisseur et ses don
+43   1 Une facture d'achat et un inventaire d'ouverture n'ont qu'une ligne par produit 
+48   1 Un avoir fournisseur se crée à la main, depuis le menu « Avoirs fournisseur » ou
+54   1 Coût d'entrée et coût moyen (décision de Claude) :
+60   1 Un retour au fournisseur sort au coût de la ligne d'achat retournée, ou au coût 
+61   1 Le grand livre du stock est en ajout seul et le stock d'un produit en est la som
+66   1 La vérification d'intégrité de chaque nuit rapproche le stock, le coût moyen et 
+67   1 Une vente d'un produit suivi en stock au-delà de son stock disponible est refusé
+72   1 Un ajustement du stock à la main (casse, perte, comptage) passe toujours par un 
+74   1 Comptage, casse et don (décision de Claude) :
+82   1 État du stock à une date (décision de Claude) :
+89   1 Cession d'un établissement (décision de Claude ; voir « Société et établissement
+94   1 Limites (décision de Claude ; lots et dates limites : décision de Claude, option
+95   1 Isolation du stock avancé (décision de Claude) : une fiche de stock, un import e
+96   1 Un achat auprès d'un fournisseur établi à Monaco suit la TVA française, sans aut
+97   1 Achats hors de France (décision de Claude) :
+104   1 Une facture d'achat porte le numéro de la séquence de l'établissement, donné à s
+109   1 Une facture d'achat fige à sa validation l'identité de son fournisseur (nom, SIR
+112   1 Une facture d'achat reçue automatiquement ne se modifie jamais ; un produit qui 
+113   1 Commande au fournisseur : dans un établissement « Revente d'articles », qui peut
+114 0 Livre de police et objets d'occasion (déclaration préalable, rachats, dépôt-vente, produit d'occasion) : voir « Liv
+115 0 Transfert entre établissements (décision de Claude, option recommandée) : aucun transfert de marchandises entre éta
+#### activites-et-limites.md (59 lignes non vides)
+12 H # Activités et limites connues
+14 P Suite de « Société et établissements » (`societe-et-etablissements.md`), partagé le 15/12/
+16 H ## Décisions de l'éditeur
+18 0 Activités de l'établissement : six cases, proposées d'après le code d'activité de l'établissement, qui ouvrent ce q
+19   1 Elles se cochent à la création de l'établissement, puis par le propriétaire ou u
+27   1 Les six cases :
+34   1 Ce qu'a tout établissement, sans case (décision de Claude, option recommandée) :
+43   1 Les autorisations d'établissement se rangent en deux familles, « articles » et «
+44   1 Un établissement qui n'a pas coché « Revente d'articles » n'a ni produits suivis
+46 0 Limites connues, dites à l'inscription ou à la création de l'établissement, d'après son code d'activité, ses activi
+47   1 feuilles de soins électroniques et tiers payant (santé, pharmacie) : dans le log
+48   1 taximètre : le taxi garde son taximètre et son imprimante, et enregistre ses cou
+49   1 tabac, jeux d'argent, presse, timbres et titres de transport vendus à un prix fi
+50   1 livres : leur prix est fixé par l'éditeur ou l'importateur, et le détaillant les
+51   1 fiche individuelle de police des clients étrangers d'un établissement « Hébergem
+52   1 planning des chambres et réservations d'un établissement « Hébergement » : hors 
+53   1 location de logements (code d'activité 68.20) : la création d'un établissement d
+54   1 octroi de mer en Guyane et à Mayotte ; du guichet unique OSS, codé au lot L45 (v
+55   1 à Saint-Martin, à Saint-Barthélemy et à Saint-Pierre-et-Miquelon : la vente d'un
+56   1 devis réglementés de certains métiers (déménagement, services à la personne, loc
+57   1 signature électronique qualifiée d'un devis ; exceptions à l'interdiction de tou
+58   1 document administratif électronique (DAE) des produits soumis à accise (alcools,
+59   1 dépôt de l'état récapitulatif des ventes dans l'Union, que PILIQI prépare sans l
+60   1 location d'un moyen de transport de plus de trente jours, quatre-vingt-dix pour 
+61   1 dans un établissement « Objets d'occasion », dits à la case et dans l'aide du li
+62   1 TVA des services achetés à l'étranger par une société qui ne fait que des opérat
+63   1 vente au poids, au volume ou à la longueur : les quantités restent entières, le 
+#### administration-de-l-editeur.md (91 lignes non vides)
+12 H # Administration de l'éditeur
+14 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+16 H ## Décisions de l'éditeur
+18 0 Étape 13 de la feuille de route, citée mot pour mot : « Administration de l'éditeur (comptes distincts de ceux des 
+20 0 Opérateurs (décision de Claude) :
+21   1 Chaque personne qui agit pour l'éditeur a son compte d'opérateur, à elle seule, 
+22   1 Deux rôles : « Opérateur » (chercher, lire une fiche, préparer et approuver un g
+23   1 Un compte naît d'une invitation valable 24 heures : la personne choisit son mot 
+24   1 Connexion : identifiant, mot de passe et code de l'application d'authentificatio
+25   1 Une clé de sécurité (FIDO2) s'exige de chaque opérateur à la mise en production,
+26   1 Session fermée après 15 minutes sans geste et 8 heures après la connexion ; doub
+27   1 Revue de chaque compte par l'administrateur de l'éditeur chaque trimestre, un co
+28   1 Un opérateur qui perd son second facteur n'a aucun code de secours : une nouvell
+29   1 Une commande du serveur invite les deux premiers opérateurs, tant qu'il y a moin
+30 0 Gestes à deux personnes (décision de Claude) : révocation d'une société, correction d'un SIREN, libération d'un SIR
+31   1 Un seul opérateur suffit pour noter un virement reçu et pour faire partir un cou
+32   1 Une formule propre à une société (voir « Abonnements · formules ») porte l'ident
+33   1 Un opérateur prépare (justification de 20 caractères au moins, pièce, aperçu de 
+34   1 L'éditeur a toujours deux personnes : la seconde, associé, expert-comptable ou c
+35   1 Chaque geste de l'éditeur, préparation, approbation et refus compris, porte son 
+36 0 Journal de l'éditeur (décision de Claude) : c'est le journal que nomment « Données personnelles », « Paiements et a
+37   1 Chaque acte de l'éditeur s'y inscrit, en ajout seul, chaîné (HMAC-SHA256), une c
+38   1 Dix ans pour les actes sur une société, une personne ou un référentiel ; un an p
+39   1 Chaque acte sur une société s'inscrit aussi à son journal d'audit, auteur « L'éd
+40 0 Ouverture : l'accès de l'éditeur aux données d'une société (décision de Claude) :
+41   1 L'éditeur ne lit les données métier d'une société que par une ouverture : à la d
+42   1 Elle vise l'espace de la société, qui ne montre que les pages de la société (com
+43   1 Jamais lus : empreintes de mot de passe, secrets de double authentification, jet
+44   1 Le propriétaire voit dans « Assistance de PILIQI » chaque ouverture, son origine
+45   1 Une réquisition ne se cache au propriétaire que sur l'interdiction expresse et é
+46   1 Hors d'une ouverture, rien de l'activité d'une société ne se lit, hors ses factu
+47 0 Récupération de l'accès du propriétaire et transfert forcé de la propriété (décision de Claude) :
+48   1 La demande se fait depuis « Aide et contact », avec un extrait Kbis (ou un avis 
+49   1 Le courrier recommandé part comme celui de la vérification (voir « Inscription e
+50   1 Dès le code saisi, le propriétaire et chaque administrateur de tous les établiss
+51   1 Après sept jours, deux opérateurs décident. La récupération change l'adresse de 
+53   1 Une seule procédure en cours par société. Une transmission de la propriété faite
+54 0 Suspension par l'éditeur (décision de Claude) :
+55   1 D'une société ou d'un seul établissement, par deux opérateurs, pour un motif d'u
+56   1 Une mise en demeure de huit jours la précède, par e-mail et « À faire », avec le
+57   1 Un établissement suspendu par l'éditeur est en lecture seule, le reste de la soc
+58   1 Seul l'éditeur la lève, par deux opérateurs, notifiée de même ; ni une réouvertu
+59   1 La suspension pour impayé se distingue : motif l'impayé, levée d'elle-même au pa
+60 0 Ce que voient le cabinet lié et l'expert-comptable déclaré : l'état « Suspendue » de la société, jamais le motif d'
+61 0 Procédures à l'écran (décision de Claude) :
+62   1 Chaque procédure se fait par l'action qui la porte, avec ses contrôles ; l'écran
+63   1 Une révocation, une libération de SIRET ou une correction de SIREN ne disent à a
+64   1 Le retrait d'un ticket Z non signé garde au journal des événements le numéro, la
+65   1 L'éditeur tient le registre de ses violations : faits, données et personnes touc
+66   1 Transmettre une demande d'une personne : l'écran ne montre que la société désign
+67 0 Attestation de l'éditeur : par établissement et par version majeure, au nom du représentant légal de l'éditeur, qui
+68 0 Statistiques et journaux du système (décision de Claude) :
+69   1 Aucune table du site ne les garde : la page des statistiques compte, pour les se
+70   1 Les journaux du système ne portent aucune donnée personnelle et s'effacent un an
+71   1 Les statistiques et les journaux du système ne se lisent que par l'administrateu
+72 0 Sécurité de l'espace (décision de Claude) : un sous-domaine propre, une adresse de l'éditeur ouverte sur le domaine
+73   1 Sa politique de contenu est celle de « Écrans », sans aucune source de plus ; `'
+74 0 L'espace de l'éditeur n'entre jamais dans la démonstration publique (voir « Démonstration publique : la maquette »)
+75 0 NIS 2 ne s'applique pas tant que l'éditeur reste une petite entreprise (moins de 50 personnes, chiffre d'affaires o
+76 0 Maintenance (décision de Claude, option recommandée) :
+77   1 Un administrateur de l'éditeur annonce chaque maintenance planifiée dans son esp
+78   1 Chaque annonce ou annulation porte son jeton unique et s'inscrit au journal de l
+79   1 Pendant les 48 heures qui précèdent, un bandeau d'information le dit dans les tr
+80   1 Pendant la maintenance, toute page des trois espaces, des pages de connexion et 
+81   1 Une intervention urgente (faille, panne) se fait sans délai ni plage, avec la mê
+83 H ## Lectures permises hors portée
+85 P Ces lectures font partie des seules lectures permises hors de l'établissement ou de la soc
+87 0 La recherche des sociétés, et l'examen exceptionnel d'un SIREN, lisent `societes`, `sirets_etablissements` et `user
+88 0 La fiche d'une société, de ses établissements et de ses comptes se lit par l'uuid de la société, avec les seuls cha
+89 0 Chaque procédure travaille dans le contexte de la seule société, et du seul établissement, qu'elle désigne par uuid
+90 0 Une ouverture lit, en lecture seule et le temps de l'ouverture, le seul espace de la société ou le seul établisseme
+91 0 La file « À traiter », le tableau de bord et les alertes de l'éditeur, comme ses e-mails, ne lisent que les codes s
+92 0 Le journal de l'éditeur, les journaux du système, les opérateurs, les gestes à deux, les demandes de récupération e
+93 0 La page des statistiques lit les seuls nombres de « Statistiques et journaux du système », jamais par société.
+94 0 Les tâches de la nuit de l'éditeur (chaînes du journal, terme des ouvertures, des codes, des oppositions et des ges
+95 0 La page d'opposition et ses e-mails ne lisent que la procédure en cours de la société du compte connecté, par uuid,
+96 0 La demande de récupération ne lit, à sa réception, aucune société : elle se range et reçoit la même réponse, dans l
+97 0 De l'abonnement d'une société, la fiche montre sa formule, son paiement (chaque mois ou à l'année, jusqu'au …), ses
+98 0 Dans la procédure d'une violation qui touche une clé de la plateforme Stripe ou le secret de ses notifications, la 
+#### api-et-webhooks.md (15 lignes non vides)
+14 H # API et webhooks
+16 0 L'API publique, ses webhooks et OAuth 2.0 ne se font pas : aucune route `/api`, aucun jeton, aucune adresse de webh
+#### cabinet-hors-des-etablissements.md (41 lignes non vides)
+9 H # Le cabinet hors des établissements de son client
+11 P Suite de « Cabinets d'expertise comptable » (`cabinets.md`), partagé le 15/12/2026 pour re
+13 H ## Décisions de l'éditeur
+15 0 Le cabinet hors des établissements de son client : aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouv
+16   1 Les huit cases, clés d'un référentiel fermé : « Factures : voir toutes celles de
+17   1 Ils ne voient ni les fiches des clients, des fournisseurs, des produits ou des s
+18   1 Ils voient dans leur espace tous les documents de leur client que les cases ouvr
+19   1 Un rachat au livre de police est une pièce du journal des achats, « Rachat à un 
+21   1 Ils ne saisissent rien dans un établissement (ni vente, ni achat, ni fournisseur
+22   1 Ni le cabinet lié ni l'expert-comptable déclaré ne voient les chiffres clés ni l
+23   1 « Ventes et achats » du dossier a trois vues (« Journaux », « Mois par mois », «
+36   1 Répond à une question du cabinet lié ou de l'expert-comptable déclaré, par un te
+37   1 L'expert-comptable déclaré par une société suit la même règle : il garde ses com
+38   1 Le client règle aussi, à part des huit cases, les partages de son dossier avec s
+39   1 La production du cabinet (dossiers, exercices, écritures, rapprochements, révisi
+41   1 Messagerie et autres échanges entre le comptable et la société : voir `echanges-
+42   1 Comptabilité des dossiers du cabinet : voir `production-comptable-du-cabinet.md`
+43   1 Paie et DSN, approbation des comptes et décisions des associés, dividendes, esti
+44   1 La comptabilité de la société en « Tenue dans PILIQI », son FEC et l'export comp
+#### cabinets.md (95 lignes non vides)
+9 H # Cabinets d'expertise comptable
+11 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+13 H ## Décisions de l'éditeur
+15 0 Dans la Complète du client (voir `abonnements-formules.md`), l'expert-comptable de la société, cabinet lié ou exper
+16   1 N'existent qu'avec un cabinet lié, faute d'espace du cabinet de l'expert-comptab
+17 0 Le cabinet hors des établissements de son client : voir `cabinet-hors-des-etablissements.md`, où ce fichier s'est p
+18 0 Cabinets d'expertise comptable : un cabinet est une société PILIQI de type « Cabinet d'expertise comptable », chois
+19   1 Un cabinet s'inscrit et se valide comme toute société qui s'inscrit elle-même (S
+20   1 Son code d'activité au répertoire Sirene doit être 69.20Y (NAF 2025, que le répe
+21   1 Son inscription au tableau de l'Ordre des experts-comptables est vérifiée par l'
+24   1 Établissement et honoraires : comme toute société, un cabinet naît avec au moins
+30   1 Après l'inscription, le propriétaire du cabinet arrive dans l'espace du cabinet,
+31   1 Un cabinet validé crée et travaille ses dossiers non liés avant sa vérification 
+32   1 Tant qu'il est suspendu, aucun client n'accepte son invitation ni sa demande de 
+33   1 Une correction de son SIREN par la procédure de l'éditeur remet à faire le contr
+34   1 Sa révocation, ou sa radiation de l'Ordre constatée par l'éditeur, met fin à tou
+36   1 Un compte d'un cabinet appartient au cabinet, seule exception à « un compte n'ap
+37   1 Un expert-comptable accède à un client par le lien de son cabinet ou, tant que s
+38   1 Un cabinet ne lit d'une société inscrite que ce qu'un client lié autorise, et un
+39   1 L'espace du cabinet est un panneau à lui, distinct de l'espace d'administration 
+41   1 Un client est une société PILIQI de type « Entreprise » ; il ne voit et ne lie q
+43   1 Du côté du cabinet, seul son propriétaire voit les invitations et les demandes, 
+44   1 Il invite depuis le dossier du client, uniquement par son SIREN et l'adresse e-m
+45   1 Une invitation ou une demande sans réponse expire 7 × 24 heures après son envoi,
+47   1 (a) Entreprise pas encore inscrite : PILIQI contrôle au répertoire Sirene, à l'i
+53   1 (b) Société déjà inscrite : quand le SIREN invité est déjà pris, l'invitation de
+55   1 Le propriétaire d'une société inscrite, dans la Complète et non résiliée, peut a
+56   1 Un rattachement ne valide jamais une société qui attend son code : le courrier r
+57   1 Le lien et les demandes d'une société non validée prennent fin quand son inscrip
+58   1 Le téléchargement des documents par période ne lui est jamais accordé par défaut
+59   1 Du côté du client, seul son propriétaire désigne, déclare, accepte, règle (cases
+60   1 Le propriétaire du client coche et décoche à son gré chacune des huit cases ; il
+61   1 La base n'accepte pour un cabinet ou pour l'expert-comptable déclaré d'une socié
+62   1 Le propriétaire du client choisit aussi les établissements que voit son cabinet 
+64   1 Pour un cabinet comme pour l'expert-comptable déclaré, « Factures : voir toutes 
+65   1 Ces autorisations valent pour tout le cabinet ; ses membres ne les exercent que 
+66   1 Chaque action d'un compte du cabinet ou d'un expert-comptable de la société chez
+67   1 Chaque réglage fiscal commun que le client enregistre se signale par un message 
+68   1 Le propriétaire du client ou celui du cabinet met fin au lien quand il veut : l'
+73   1 Une société dont l'expert-comptable n'a pas encore d'espace l'invite par e-mail 
+74   1 Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans 
+75   1 Le SIREN déclaré doit exister, être actif au répertoire Sirene et avoir le code 
+76   1 Le SIREN d'un cabinet déjà vérifié dans PILIQI ne se déclare pas : la société le
+77   1 Déclarer remplace, après une confirmation qui le nomme, le cabinet lié ou l'expe
+78   1 Pour chaque personne, le propriétaire crée, par son nom et son adresse e-mail pr
+79   1 Ce compte n'a jamais son identifiant pour mot de passe, ne change jamais de rôle
+85   1 PILIQI ne présente jamais une personne déclarée comme inscrite au tableau de l'O
+86   1 PILIQI envoie à cette adresse un lien valable 7 jours, où la personne choisit so
+87   1 Tant que la déclaration attend son cabinet, le propriétaire seul suspend (ce qui
+88   1 La déclaration naît avec sa première personne et prend fin quand le propriétaire
+89   1 Le jour où un cabinet de ce SIREN est inscrit et vérifié dans PILIQI (validé, co
+90   1 L'expert-comptable entre désormais par l'espace de son cabinet, dont le propriét
+91   1 Le propriétaire de la société qui désigne ce cabinet ou accepte sa demande de ra
+92   1 À ce rattachement, le dossier du client dans le cabinet reçoit une copie de tout
+94   1 Jusque-là, le cabinet n'apprend rien des sociétés qui ont déclaré son SIREN, et 
+95   1 La déclaration prend fin aussi, ses comptes retirés, quand le propriétaire la re
+96   1 Au plus 50 invitations et demandes de lien par cabinet sur les 24 heures glissan
+97   1 L'abonnement d'un cabinet suit sa formule, comme celui de toute société : ses ét
+98 0 Équipe du cabinet (membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance) et doss
+#### caisse-et-clotures.md (117 lignes non vides)
+10 H # Caisse et clôtures
+12 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+14 H ## Décisions de l'éditeur
+16 0 Caisse et clôtures : une seule caisse par établissement.
+17   1 Tout établissement, cabinet d'expertise comptable compris, a la caisse sécurisée
+18   1 Le propriétaire qui a coché « Je vends moi-même ici » dans un établissement y a 
+19   1 Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout
+23   1 Réglages de la caisse (décision de Claude) :
+27   1 Vente en attente (décision de Claude, option recommandée) : « Mettre en attente 
+28   1 Comptage de la caisse (décision de Claude, option recommandée) : à la fermeture 
+29   1 Pas de vente hors ligne (décision de Claude, option recommandée) : sans connexio
+30   1 Pas de pourboire dans PILIQI : la caisse encaisse le montant de la vente ; un po
+31   1 Tables d'un établissement « Restauration » (décision de Claude, option recommand
+35   1 Calendrier :
+37   1 Clôture du jour :
+49   1 Contenu d'une clôture :
+63   1 Clôtures du mois et de l'exercice :
+68   1 Grands totaux perpétuels de l'établissement, en centimes, depuis sa première ven
+75   1 Ticket Z :
+80   1 Fiche d'une clôture :
+83   1 Menus :
+86   1 Journal des événements :
+90   1 Exercice :
+97   1 Documents :
+107   1 Fermeture, réouverture, résiliation :
+111   1 Conservation et effacements : voir « Conservation et effacements » (`conservatio
+112   1 Mode d'entraînement de la caisse : aucun. La démonstration publique est une page
+113   1 Attestation :
+119 0 Paiement noté hors de la caisse (décision de Claude, option recommandée) : un paiement de facture noté depuis sa fi
+120 0 Registre signé (décision de Claude, option recommandée) : il tient six suites, chacune numérotée sans trou et chaîn
+#### catalogue.md (103 lignes non vides)
+12 H # Clients, produits, fournisseurs
+14 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+16 H ## Décisions de l'éditeur
+18 0 Clients, produits, fournisseurs : un client professionnel établi en France a un SIREN (9 chiffres, ou son SIRET de 
+19   1 Fiche d'un client (décision de Claude) :
+29   1 Le mode de paiement préféré d'un client est présélectionné à l'encaissement.
+30   1 Dans un établissement de Saint-Martin, la fiche d'un client professionnel garde 
+31   1 Une fiche ne se supprime pas : elle s'archive, n'est plus proposée, reste lisibl
+37   1 Article fabriqué ou préparé par l'entreprise (pain, plat, meuble, panier de légu
+43   1 Dans un établissement qui a coché « Restauration », chaque produit et chaque art
+44   1 Dans un établissement qui a coché « Hébergement », une formule à prix unique (ch
+45   1 Dans un établissement qui a coché « Chantiers », la fiche d'un service porte la 
+46   1 Dans un établissement qui a coché « Chantiers », la fiche d'un service porte aus
+47   1 La fiche d'un produit et d'un article fabriqué porte « Éco-contribution DEEE (TT
+49   1 La fiche d'un produit suivi en stock porte aussi les cases « Denrée alimentaire 
+50   1 La fiche d'un produit et d'un article fabriqué, objet d'occasion compris, porte 
+51   1 Chaque taille et chaque couleur d'un même modèle est une fiche de produit à part
+52   1 Déclinaisons (le regroupement par modèle qu'attendait la partie 19, dont les écr
+53   1 La fiche d'un produit porte, facultatives, sa quantité nette et son unité de mes
+54   1 La fiche d'un produit a un onglet « Prix » : chaque prix de vente, avec sa date,
+55   1 Fiche d'un service (décision de Claude) :
+60   1 PILIQI ne vend ni carte cadeau ni bon d'achat, pas même comme un produit ordinai
+61   1 Le client comptoir :
+66   1 Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'ét
+69   1 Les recherches ignorent la casse et les accents (« creme » trouve « Crème »).
+70   1 Une référence produit est unique dans l'établissement sans tenir compte de la ca
+72   1 Un produit se cherche aussi par son code-barres scanné.
+74   1 Quand la liste des produits montre une marge HT, celle d'un objet d'occasion au 
+75   1 Toute l'équipe qui en a le droit crée un client depuis la vente, dans une fenêtr
+76   1 Import (décision de Claude, option recommandée) : les clients et les services s'
+80   1 Une fiche de client ne se copie jamais d'un établissement à un autre : le client
+81   1 Catégories et unités (décision de Claude) : chaque établissement a ses catégorie
+82   1 Étiquettes de prix (décision de Claude, option recommandée) : pour les produits 
+83   1 Remise de fidélité : dans les formules qui l'ont (voir « Abonnements · formules 
+84   1 Fournisseurs : un fournisseur facture la société, qui fait livrer l'achat à l'un
+#### charges-et-tva.md (92 lignes non vides)
+6 H # Charges et TVA
+8 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+10 H ## Décisions de l'éditeur
+12 0 Charges et TVA : dans toute société de l'Étendue ou de la Complète (voir « Abonnements · formules »), cabinet d'exp
+13   1 Données et droits
+23   1 Page des charges
+28   1 Fenêtre « Ajouter une charge »
+43   1 Circuit d'une charge
+50   1 Indemnités kilométriques : un compte de la société qui se déplace pour elle avec
+55   1 « À faire »
+60   1 Propositions, que le comptable corrige toujours
+81   1 Société mixte (prorata de déduction), report du crédit de TVA et crédit de TVA d
+82   1 Message de la TVA, page « TVA » et déclaration de TVA (CA3) : voir « Déclaration
+83   1 Tableau de bord et page des charges
+88   1 Téléchargement de l'état des charges
+94 0 Les charges, leur tableau, leurs exports, les notes de frais, les indemnités kilométriques et « Importer en charge 
+95 0 Assurances (décision de Claude, option recommandée) : une prime d'assurance se propose sans TVA, les opérations d'a
+#### comptabilite-cloture-banque-et-tresorerie.md (58 lignes non vides)
+6 H # Comptabilité de la société : clôture, banque et trésorerie
+8 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+10 H ## Décisions de l'éditeur
+12 0 Comptes annuels (décision de Claude) :
+13   1 À la clôture, PILIQI propose la catégorie de la société pour ses comptes annuels
+14   1 Il prépare, en PDF et en tableur, le bilan et le compte de résultat du modèle qu
+15   1 « Arrêter les comptes », par qui tient la comptabilité, les fige : ils ne change
+16   1 Les comptes annuels et la liasse préparés dans l'espace de la société, par le pr
+17   1 L'« À faire » du propriétaire rappelle le dépôt des comptes au greffe et la conf
+21 0 Liasse fiscale (décision de Claude) : elle se prépare après l'arrêté des comptes, depuis la balance de clôture, par
+22   1 PILIQI ne la transmet jamais à l'administration ; la page le dit : au régime sim
+24 0 Bilan d'ouverture (décision de Claude) : le premier exercice « Tenue dans PILIQI » d'une société qui tenait sa comp
+25   1 importé d'un FEC de l'exercice précédent (soldes des classes 1 à 5, par compte e
+26   1 validé par qui tient la comptabilité, il donne l'écriture d'à-nouveaux au journa
+27   1 les comptes de tiers repris gardent leurs comptes auxiliaires, pour le lettrage 
+28   1 une société dont le premier exercice depuis sa création est tenu dans PILIQI n'e
+29 0 Clôture et à-nouveaux : la clôture d'un exercice génère, au journal `AN` de l'exercice suivant, à son premier jour,
+30 0 Travaux d'inventaire (décision de Claude) : à la clôture, PILIQI propose, pour chaque établissement qui a coché « R
+31   1 L'écriture du stock, au journal `IN`, datée du dernier jour de l'exercice, annul
+32   1 Les matières premières et les autres approvisionnements, entrés en charges des t
+33 0 Immobilisations et inventaire : une ligne de charge cochée « Immobilisation » validée crée, dans un exercice « Tenu
+34 0 Banque (décision de Claude, option recommandée) :
+35   1 La banque de la société entre dans PILIQI par l'import de ses relevés, sans aucu
+36   1 PILIQI propose chaque rapprochement sans rien créer : une opération contre une f
+39   1 Le partage « banque en lecture seule » ouvre ces relevés au cabinet lié et à l'e
+40   1 Compte d'attente : une opération bancaire ne va en `4711` que par « Mettre en at
+41   1 Rapprochement et lettrage, que la loi ne nomme pas, se tiennent comme moyens de 
+47 0 Contrôles de la comptabilité de la société (décision de Claude, option recommandée) : la comptabilité de la société
+48 0 Trésorerie, impôts et taxes (décision de Claude, option recommandée) :
+49   1 La page « Trésorerie », pour qui voit les finances de la société (voir « Comptes
+50   1 Son onglet « Semaines à venir », dans les formules qui l'ont (voir « Abonnements
+51   1 La page « Impôts et taxes » ne montre que les échéances notées par la société ou
+54 0 Trésorerie et CA3 (décision de Claude, option recommandée) : l'échéance « TVA de [mois] (CA3) », ou « TVA du [n]e t
+55 0 Plan de comptes de la société (PCG, art. 1121-1, qui laisse à l'entité les subdivisions dont elle a besoin) : en « 
+56   1 Une subdivision a un numéro de chiffres seulement, douze au plus, qui prolonge c
+57   1 Elle s'ouvre sur la page « Plan de comptes », que le bouton « Plan de comptes » 
+58   1 Une subdivision sans écriture se supprime ; une subdivision qui porte une écritu
+59   1 Pour chaque compte de PILIQI, qui tient la comptabilité peut désigner une de ses
+60   1 Un bilan d'ouverture importé (ci-dessus, « Bilan d'ouverture ») ouvre à sa valid
+61   1 Les subdivisions et les désignations sont des tables de la société (`BelongsToSo
+#### comptabilite.md (76 lignes non vides)
+6 H # Comptabilité de la société
+8 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+10 H ## Décisions de l'éditeur
+12 0 Dans la Complète (voir « Abonnements · formules »), PILIQI tient toute la comptabilité générale de la société, même
+13   1 Dans les autres formules, chaque exercice est « Tenue hors de PILIQI » (ci-desso
+14 0 Le FEC de la société se produit et se télécharge par le propriétaire ou par l'expert-comptable de la société, décla
+15 0 Dans la Complète, le propriétaire choisit, depuis l'espace de sa société, la tenue de chaque exercice (décision de 
+16   1 « Tenue dans PILIQI », par défaut ;
+17   1 « Tenue par mon cabinet », seulement quand le lien ouvre au cabinet tous les éta
+18   1 « Tenue hors de PILIQI par mon expert-comptable » : PILIQI ne produit aucun FEC 
+19 0 Tiennent la comptabilité d'un exercice « Tenue dans PILIQI » (saisir, valider, extourner, lettrer, affecter la banq
+20   1 L'expert-comptable de la société, déclaré ou cabinet lié, n'ouvre la comptabilit
+21   1 Dans le cabinet lié, depuis le dossier de ce client, ces gestes suivent les rôle
+22   1 Rien de la comptabilité de la société (écriture, solde, total) ne se montre dans
+23   1 La page « Pièces » de la comptabilité ne montre, à qui la tient, que les pièces 
+24 0 Écritures (décision de Claude) :
+25   1 Chaque écriture s'enregistre une seule fois, en ajout seul, identifiée, numéroté
+26   1 Une écriture générée naît validée, dans la transaction du document ou de l'événe
+27   1 Une écriture saisie (opérations diverses, inventaire, à-nouveaux, opération de b
+28   1 Pièce et validation d'une écriture saisie (PCG, art. 1031-1, 1031-3, 1032-1 et 1
+32   1 Numérotation continue par journal et par exercice, dans l'ordre de validation, s
+33   1 Chaque mois de l'exercice se fige d'un geste de qui tient la comptabilité, ou de
+34   1 Une opération dont le mois est figé (document validé tard, brouillard validé apr
+35   1 Le livre-journal et le grand livre s'éditent en PDF, chaque journal centralisé p
+36   1 Le grand livre montre, pour chaque compte, son solde d'ouverture de la période (
+37   1 Une règle de génération qui change ne touche aucune écriture enregistrée ; elle 
+38   1 Les écritures générées s'enregistrent quelle que soit la tenue de l'exercice, et
+39 0 Écritures générées (décision de Claude) : une par facture, avoir, paiement, contre-passation, utilisation d'un créd
+40   1 facture : `411` du client (un compte auxiliaire par client) au débit du TTC ; au
+42   1 avoir : les comptes de la vente qu'il corrige, en sens inverse ; un geste commer
+43   1 paiement : le compte de son mode (`530` espèces de l'établissement, `5112` chèqu
+44   1 clôture du jour, au journal de caisse de l'établissement : pour les tickets du j
+45   1 acompte reçu avant la facture : `4191` ; dépôt de garantie reçu : `1651`, rendu 
+46   1 facture d'achat : `607` au débit du HT, `44566` de la TVA déductible, `401` du f
+49   1 charge validée : le compte de son type (table datée des types de charge), la TVA
+50   1 indemnités kilométriques validées : `6251` au débit, sans TVA déductible faute d
+51   1 fiche de stock validée qui a une TVA à reverser (voir « Achats et stock », « Com
+52   1 déclaration de TVA notée ou copiée : son écriture de liquidation au journal `TV`
+53   1 paiement d'une facture d'achat ou règlement d'un déposant en espèces : `401` (co
+54   1 paiement du mode « Reprise » : `401` au débit (le compte des rachats et dépôts d
+55   1 facture finale qui impute un acompte : `4191` au débit, `411` du client au crédi
+56   1 remboursement d'une détaxe au visa noté : la TVA de la vente détaxée, `44571…` d
+57   1 TVA collectée d'un cadeau déjà déduit (voir « Charges et TVA », « Cadeaux ») : l
+58   1 régularisation du prorata : `44566` au débit et le compte de la charge au crédit
+59   1 écart de comptage d'une caisse : pas d'écriture générée ; l'écart gardé entre da
+60   1 journaux : par établissement, `VT` (ventes), `AC` (achats) et caisse par mode (`
+61 0 Remboursement noté d'un avoir (voir « Paiements et avoirs, demandes répétées », « Retours et remboursements ») (déc
+62   1 son écriture, à sa date : `411` du client (ou du client comptoir) au débit ; au 
+63   1 un remboursement contre-passé donne l'écriture inverse, liée à la première, jama
+64   1 la liste « Remboursements à rapprocher » montre chaque remboursement hors espèce
+65 0 Comptes de PILIQI, liste datée en vigueur depuis le 12/12/2026 (décision de Claude) : le plan comptable général en 
+66   1 TVA : `445711` métropole continentale, `445712` Corse, `445713` Guadeloupe, Mart
+67   1 Trésorerie : `530` caisse, un seul compte pour tous les établissements, chaque é
+68   1 Tiers : `4216` notes de frais ; `4471` taxe de séjour ; `4671` débours ; `4672` 
+69   1 Charges : `6097` remises obtenues sur achats de marchandises.
+70   1 Les comptes du PCG gardent leurs intitulés en vigueur : `658` « Pénalités et aut
+71 0 FEC de la société (décision de Claude) :
+72   1 Un FEC par exercice clos tenu dans PILIQI, aux dix-huit champs de l'article A. 4
+73   1 Les à-nouveaux en premiers numéros, puis toutes les écritures validées, générées
+74   1 Pour un exercice ouvert, la même extraction s'appelle « Écritures de l'exercice 
+75   1 Avant sa remise, PILIQI contrôle chaque écriture équilibrée, les numéros continu
+76   1 Sa description (champs, journaux, codes, valeurs convenues) se joint en PDF ; ch
+77 0 Documentation (décision de Claude) : « Comptabilité tenue par PILIQI · description » (plan de comptes, journaux, sc
+78 0 Régime micro et régime réel d'une entreprise individuelle (livres du micro-entrepreneur, exercice, cumuls et plafon
+79 0 Comptes annuels, liasse fiscale, bilan d'ouverture, clôture et à-nouveaux, travaux d'inventaire, immobilisations, b
+#### comptes-et-equipe.md (105 lignes non vides)
+10 H # Comptes et équipe
+12 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+14 H ## Décisions de l'éditeur
+16 0 Comptes et équipe : un compte appartient pour toujours à une seule société et n'en change jamais.
+17   1 Les comptes d'un cabinet d'expertise comptable appartiennent au cabinet et ne li
+18   1 Une personne qui rejoint une autre société y reçoit un nouveau compte ; son anci
+19   1 Inscription d'une société : par un lien envoyé à l'adresse de son propriétaire, 
+32   1 Propriétaire : une société a un seul propriétaire, même quand elle a plusieurs a
+37   1 Administrateurs : seul le propriétaire les crée et les gère ; il choisit l'accès
+48   1 Expert-comptable de la société : seul le propriétaire le déclare et crée, suspen
+49   1 Responsables : un établissement peut en avoir plusieurs, et une même personne pe
+53   1 Vendeurs et observateurs : seuls le propriétaire et un responsable de l'établiss
+56   1 « Tableau de bord : voir les graphiques », autorisation de la famille « commune 
+57   1 « Charges : ajouter », autorisation de la famille « commune » : jamais précochée
+59   1 « Charges : déposer mes notes de frais », autorisation d'établissement de la fam
+60   1 « Articles fabriqués : créer et modifier », autorisation d'établissement de la f
+61   1 « Clients : exporter la liste », autorisation d'établissement de la famille « co
+62   1 « Livre de police : inscrire un rachat », autorisation d'établissement du référe
+63   1 « Achats : saisir la TVA à la main », autorisation d'établissement de la famille
+64   1 Finances, TVA de la société et « Mon cabinet » s'ouvrent au propriétaire et à l'
+70   1 Paie : côté société, elle se lit par le propriétaire et par les comptes à qui il
+72   1 Compte de membre : un compte de responsable, de vendeur ou d'observateur ne vaut
+76   1 Changement de rôle : il garde le compte, son identifiant et son historique ; seu
+86   1 Suspension et retrait : la suspension ou le retrait d'un compte ferme aussitôt t
+89   1 Une demande de création répétée après une réponse perdue ne crée jamais un secon
+90   1 Les comptes d'un établissement cédé ou fermé définitivement sont gardés.
+91   1 L'historique garde le nom de chaque personne tel qu'il était au moment de chaque
+92   1 Ventes : chaque vente enregistre l'établissement où elle est faite, avec son SIR
+93   1 Caisse : un compte autorisé à vendre n'encaisse que dans un établissement à la f
+94   1 Un e-mail demandé par une personne ne part que si, au moment de l'envoi, elle a 
+95   1 « Rôle et autorisations » et « Modifier la portée et les autorisations de sociét
+96   1 Gestes réservés au propriétaire : connecter la plateforme agréée, céder un établ
+102   1 Transmission de la propriété : le propriétaire la transmet depuis l'espace de sa
+#### connexion-et-securite.md (79 lignes non vides)
+9 H # Connexion et sécurité des comptes
+11 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+13 H ## Décisions de l'éditeur
+15 0 Identifiant de connexion : chaque compte, propriétaire compris, a un identifiant de 8 chiffres tiré au hasard par P
+16   1 Il ne se montre qu'à la personne, au propriétaire, au responsable de son établis
+17   1 Un administrateur ne demande à voir que l'identifiant d'un compte de membre d'un
+18   1 La recherche d'un compte par son identifiant ne le trouve que pour qui lit cet i
+19   1 Il se lit dans le profil et ne se modifie pas.
+20 0 Connexion :
+21   1 Le propriétaire se connecte avec son adresse e-mail ou son identifiant ; tous le
+22   1 L'adresse e-mail du propriétaire est son adresse de connexion : aucun autre prop
+23   1 L'adresse e-mail de tout autre compte est facultative, n'est renseignée que par 
+24   1 Exception voulue, l'expert-comptable de la société : son adresse professionnelle
+25   1 Une adresse e-mail s'enregistre et se compare en minuscules, sans espaces autour
+26   1 Les essais de connexion manqués font attendre, jamais bloquer pour de bon, et re
+27   1 Une seule réponse, qui ne révèle rien, pour toute erreur de connexion (identifia
+29   1 À chaque connexion, la personne voit la date de sa connexion précédente.
+30   1 « Rester connecté » ne vaut que pour le compte du propriétaire, sur un appareil 
+31   1 Durée d'une session : sur un poste reconnu, elle prend fin après 12 heures d'ina
+33   1 Double authentification : par une application d'authentification, codes à six ch
+47   1 « Ne plus demander le code sur cet appareil pendant 30 jours » (case non cochée)
+48   1 Alertes de sécurité : un e-mail part à la personne, à son adresse si elle en a u
+53 0 Profil : chacun change lui-même son nom, son adresse e-mail et son mot de passe dans son profil, en donnant son mot
+54   1 La nouvelle adresse de connexion du propriétaire, comme la nouvelle adresse d'un
+56   1 Personne ne change le nom ni l'adresse d'un autre compte, hors l'adresse d'un ex
+57   1 Le profil montre en lecture les postes reconnus qui concernent le compte et renv
+58   1 « Vos appareils et connexions », dans le profil : les appareils où le compte est
+59   1 « Télécharger mes données », dans le profil : chacun télécharge les données de s
+61 0 Liens d'un compte envoyés par e-mail (inscription, confirmation d'une nouvelle adresse, transmission de la propriét
+62 0 Mot de passe choisi par la personne une fois son compte créé : au moins 8 caractères, dont trois au moins des quatr
+63   1 Au moins 64 caractères sont acceptés, sans troncature ; chaque écran de mot de p
+64   1 Les mots de passe se hachent avec argon2id, jamais bcrypt ; un mot de passe comp
+65   1 Un mot de passe courant est refusé, sans tenir compte des majuscules, d'après un
+66   1 Deux écarts à l'ASVS 5.0.0, niveau 2, s'écrivent, justifiés, dans le rapport de 
+68 0 Premier mot de passe : un compte créé par la société a pour premier mot de passe son identifiant, remis en main pro
+69   1 Exception voulue, un compte d'expert-comptable de la société n'a jamais son iden
+70   1 Pour tout compte, l'identifiant ne sert de mot de passe qu'à une seule connexion
+71   1 Tant que le mot de passe d'un compte est encore son identifiant, la liste de l'é
+73   1 Le propriétaire est prévenu de la première connexion de chaque compte.
+74   1 Tant que le mot de passe d'un compte est son identifiant, il n'ouvre ce compte q
+75   1 Témoin d'un poste reconnu (décision de Claude) : exempté de consentement, il ne 
+76   1 Postes reconnus : le propriétaire, un responsable de l'établissement et un admin
+80 0 Accès perdu : il se redonne par le propriétaire pour tout compte, par un responsable de l'établissement pour un ven
+81   1 La personne présente tape elle-même son nouveau mot de passe sur l'écran de qui 
+82   1 Chaque renouvellement ferme toutes les sessions du compte, s'inscrit au journal 
+83   1 Personne ne redonne l'accès du propriétaire : il le retrouve par « Mot de passe 
+84 0 Mots de passe peut-être compromis (décision de Claude, procédure « Violation de données » de `developpement.md`) : 
+#### conservation-et-effacements.md (49 lignes non vides)
+8 H # Conservation et effacements
+10 P Suite de « Caisse et clôtures » (`caisse-et-clotures.md`), partagée le 19/12/2026 pour res
+12 H ## Décisions de l'éditeur
+14 0 Caisse et clôtures, suite :
+15   1 Conservation et effacements :
+#### declaration-de-tva.md (71 lignes non vides)
+6 H # Déclaration de TVA
+8 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+10 H ## Décisions de l'éditeur
+12 0 Déclaration de TVA de la société (partie de « Charges et TVA ») :
+13   1 Message de la TVA
+21   1 Page « TVA »
+26   1 Déclaration de TVA (CA3)
+74 0 Ventes faites hors de PILIQI après l'arrivée (décision de Claude, option recommandée) : pour une période où la soci
+#### demandes-repetees.md (34 lignes non vides)
+8 H # Demandes répétées
+10 P Suite de « Paiements et avoirs, demandes répétées » (`paiements-et-avoirs.md`), partagé le
+12 H ## Décisions de l'éditeur
+14 0 Demandes répétées : chaque émission, vente à la caisse, émission de devis, transformation d'un ticket en facture, p
+15   1 Le visa et le remboursement de la détaxe, le prorata prévisionnel et la CA3 noté
+16   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande : la répons
+17   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, l'établiss
+18   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, l'attribut
+19   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+20   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+21   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+22   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande : la mise e
+23   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+24   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+25   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, les gestes
+26   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+27   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+28   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+29   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+30   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+31   1 Paiement en ligne (voir « Intégrations et paiement en ligne ») : portent aussi c
+32   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+33   1 Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscr
+34   1 Les gestes de l'éditeur, et ceux d'une société sur une procédure de l'éditeur, p
+35   1 Une demande répétée après une réponse perdue renvoie le résultat déjà enregistré
+36   1 Le même jeton avec une demande différente est refusé.
+37   1 Les autres gestes sont protégés par leur état ou une contrainte d'unicité.
+#### demonstration.md (34 lignes non vides)
+6 H # Démonstration publique : la maquette
+8 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+10 H ## Façon de travailler
+12 0 Montrer PILIQI qui tourne : seulement à la demande de l'éditeur.
+13 0 La maquette de travail (branche `claude/sauvegarde-maquette-cahier`, publiée à un lien privé) n'est montrée qu'à l'
+15 H ## Décisions de l'éditeur
+17 0 La démonstration de PILIQI est sa maquette, pour toujours, sans base dans le navigateur : des écrans où l'on clique
+18   1 elle remplace le site de démonstration (copies, bases modèles, lien de chaque so
+19   1 le premier lot du code supprime ce site : son code, ses commandes et ses tâches,
+20 0 Elle est ouverte à tout visiteur, sans inscription, sans compte et sans formulaire : un simple lien y mène, depuis 
+21 0 Elle ne montre que ce que PILIQI fait en production :
+22   1 elle se construit depuis la version de la maquette que réalise entièrement le co
+23   1 la maquette de travail, plus avancée, reste privée ; avant la mise en production
+24   1 elle n'a ni les annotations de travail (menus « Proposé · cahier des charges », 
+25   1 elle garde ce qui n'existe que pour la démonstration, que PILIQI ne reproduit pa
+26 0 Ce qu'elle montre suit les règles de PILIQI : chaque compte du sélecteur n'y voit que ce que son rôle voit dans le 
+27 0 Tout se passe dans le navigateur du visiteur :
+28   1 après le chargement de la page, rien ne part vers un serveur : ni saisie, ni e-m
+29   1 elle n'écrit rien dans le navigateur, ni témoin, ni stockage, ni base : son état
+30   1 aucune mesure d'audience, aucun traceur, aucune ressource d'un autre site : poli
+31 0 Elle est servie comme un fichier statique, sur son propre domaine, jamais celui du site réel ni l'un de ses sous-do
+32 0 Données :
+33   1 sociétés, personnes, clients et fournisseurs entièrement fictifs, aux formats ré
+34   1 aucun numéro n'appartient à une vraie entreprise ni à un vrai compte : chaque SI
+38   1 ses données sont fixes et datées, au calendrier de chaque établissement fictif ;
+39 0 Chaque document qu'elle produit (PDF, Factur-X, export, archive) porte « Démonstration — sans valeur » ; aucune clé
+#### developpement.md (47 lignes non vides)
+12 H # Développement
+14 P Décisions de l'éditeur sur l'écriture du code : elles s'appliquent à tout le code ; une no
+16 H ## Développement : toujours repartir de zéro
+18 0 Le logiciel est encore en développement et aucune donnée réelle n'existe : on ne garde aucune trace d'un état antér
+19 0 Chaque table est définie par UNE seule migration de création qui contient directement son schéma final. Pour change
+20 0 Il n'y a qu'une version du logiciel ; avant la mise en production, elle ne tourne que sur le poste de l'éditeur. Sa
+21 0 Aucun code, cast, règle de validation, commentaire ou test qui n'existe que pour gérer des données enregistrées ava
+22 0 À chaque modification ou ajout, si le code touché peut être réduit ou rendu plus lisible, on le réécrit proprement,
+23 0 Seulement une fois le logiciel en production, on écrira le code de façon à ne rien casser ni entrer en conflit avec
+25 H ## Détail des points 6 et 7 du protocole de rigueur
+27 P Ces règles ont la priorité du protocole de rigueur.
+29 0 Semis : le premier lot du code retire tout le semis (`database/seeders/`, `SemisComplet`, ses tests du groupe `semi
+30 0 La vérification de l'isolation de toute la base (`php artisan app:verifier-isolation`), par Laravel et par SQL, res
+31   1 « Prévenir l'éditeur » veut dire : une alerte dans l'espace de l'éditeur, aux op
+32 0 Types : un type se donne par le PHPDoc de la méthode, de la propriété ou de la constante (`@param`, `@return`, form
+34 H ## Vitesse
+36 0 Vitesse, tables de totaux et index : voir « Vitesse et tables de totaux » (`vitesse-et-tables-de-totaux.md`).
+38 H ## Sécurité
+40 0 Principes de sécurité, que suivent chaque lot et chaque relecture de sécurité :
+41   1 aucune clé, aucun secret, aucun mot de passe ni aucun jeton dans le code ou dans
+42   1 aucun mot de passe, jeton, secret, donnée bancaire sensible ni information perso
+43   1 le cache respecte toujours la société et l'établissement de ses données, et une 
+44   1 aucun fichier ne s'ouvre au seul fait de connaître son chemin ;
+46   1 l'absence de doublon ne repose jamais sur le seul PHP, ni l'intégrité des donnée
+47   1 l'éditeur n'accède aux données métier d'une société que par un moyen explicite e
+49   1 les documents soumis à une obligation légale de conservation se traitent à part 
+50 0 Versions des règles fiscales (décision de Claude) : une version (numéro, date de mise en ligne, date d'effet, texte
+51   1 Une valeur se lit au jour de l'opération, dans la liste telle qu'elle est connue
+52   1 Une version entre par une livraison du code : ses lignes, gardées dans le dépôt 
+53   1 Trente jours avant sa date d'effet, ou dès sa mise en ligne si elle est plus pro
+54   1 Un changement qui rétroagit ne recalcule rien : les documents émis avant sa mise
+55 0 Seuils datés (décision de Claude) : les seuils et montants fixés par les textes (plafonds de la franchise, plafonds
+56 0 Violation de données (décision de Claude ; RGPD, art. 33 et 34) : une procédure de l'éditeur, écrite et testée avan
+57   1 Quand elle touche une clé de la plateforme Stripe ou le secret de ses notificati
+#### devis.md (70 lignes non vides)
+10 H # Devis
+12 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+14 H ## Décisions de l'éditeur
+16 0 Devis (partie de « Documents de vente ») :
+17   1 Devis, états :
+32   1 Devis à un particulier (décision de Claude) :
+37   1 Réponse du client à un devis envoyé :
+52   1 Réponse notée par l'établissement (décision de Claude) :
+57   1 Devis de dépannage, réparation ou entretien à domicile (arrêté du 24 janvier 201
+64   1 Devis signé hors de l'établissement (décision de Claude) :
+69   1 Transformation d'un devis accepté :
+73 0 Dans la Simple, un devis s'émet par « Émettre » seulement (remis en main propre, imprimé ou envoyé hors de PILIQI) 
+#### documents-de-vente.md (141 lignes non vides)
+10 H # Documents de vente
+12 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+14 H ## Décisions de l'éditeur
+16 0 Documents de vente : une facture émise ne change plus jamais et se corrige par un avoir.
+17   1 Le client (nom, adresse, identifiants) et son type sont figés à l'émission.
+22   1 Échéance = date d'émission + délai du client, sinon délai de l'établissement (30
+25   1 Une facture brouillon n'a pas de numéro : elle est numérotée à son émission. Un 
+27   1 Numérotation (décision de Claude) :
+39   1 Date de la livraison ou de la prestation :
+44   1 Facture à un professionnel :
+52   1 Identité imprimée :
+60   1 PDF d'une facture, d'un ticket, d'un avoir ou d'un devis :
+74   1 Ligne vendue sur la marge (voir « Prix et TVA des ventes ») :
+78   1 Mentions de TVA :
+97   1 Saint-Martin :
+102   1 Émission et règlements :
+108   1 Acomptes :
+115   1 Devis : états, envoi, réponse du client, devis à un particulier, de dépannage, s
+116   1 Factures répétées : un modèle répété prépare, à chaque date prévue, le brouillon
+122   1 Transformer un ticket en facture (décision de Claude) :
+129   1 Documents d'un chantier (situations, retenue de garantie, mention de certificati
+130   1 Bon de livraison : depuis une facture émise ou un devis accepté qui porte des bi
+131   1 Autres lignes et notes :
+138   1 Une ligne par produit :
+#### donnees-personnelles.md (58 lignes non vides)
+10 H # Données personnelles
+12 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+14 H ## Décisions de l'éditeur
+16 0 Demandes des personnes (décision de Claude, option recommandée) :
+17   1 La société répond des données de son activité ; PILIQI l'aide, sans jamais répon
+18   1 Une demande (accès, rectification, effacement, limitation, opposition, portabili
+19   1 La demande est de la société et se désigne par son uuid ; un uuid inconnu ou d'a
+20   1 « Données personnelles » de l'espace de la société s'ouvre au propriétaire et à 
+21   1 L'échéance est la réception plus un mois, au même quantième, ou au dernier jour 
+22   1 États : « Reçue », « Prolongée », « Faite », « Faite en partie », « Refusée » ; 
+23   1 L'« À faire » de l'espace de la société montre chaque demande ouverte ; à huit j
+24   1 La réponse est un PDF daté (fait, gardé, pourquoi, jusqu'à quand) que la société
+25   1 PILIQI ne demande ni ne garde aucune copie d'une pièce d'identité : en cas de do
+26   1 La demande et sa réponse s'effacent cinq ans après la réponse (C. civ., art. 222
+27 0 Ce que fait chaque droit (décision de Claude) :
+28   1 accès et portabilité : l'export d'une personne réunit, pour les établissements c
+29   1 rectification : la fiche se corrige ; un document émis ne change jamais : une er
+30   1 effacement et opposition : la fiche s'anonymise (voir « Clients, produits, fourn
+31   1 une anonymisation refusée pour une facture due, un devis envoyé sans réponse ou 
+32   1 limitation : la fiche prend « Utilisation limitée », son motif choisi dans une l
+33   1 les autres personnes (salarié, voyageur, locataire, signataire d'un devis, desti
+34   1 chaque geste porte son jeton, relit sa fiche dans sa portée avant d'écrire et s'
+35 0 Société suspendue, résiliée ou révoquée (décision de Claude) : la lecture seule de « Société et établissements » s'
+36 0 Demande reçue par l'éditeur (décision de Claude) : pour les données dont il est responsable (comptes, connexion, vé
+37 0 Contrat de sous-traitance (décision de Claude) : annexe des conditions générales, acceptée avec elles par le propri
+38   1 PILIQI n'a aucun sous-traitant ultérieur hors de l'Union européenne, et un servi
+39   1 Stripe, prestataire du paiement d'une facture par un lien, est, comme la platefo
+40 0 Registres (décision de Claude) : l'éditeur tient le registre de ses traitements et celui des traitements qu'il fait
+41 0 Violation, du côté de la société (décision de Claude) : PILIQI prévient chaque société touchée dans les 24 heures d
+42   1 L'avis part aussi à chaque société qui a un compte Stripe connecté quand la viol
+43 0 Données protégées (décision de Claude) :
+44   1 le numéro de sécurité sociale des salariés n'est que dans les fichiers de paie d
+45   1 PILIQI ne garde aucune copie d'une pièce d'identité, hors les pièces de la vérif
+46   1 PILIQI ne reçoit jamais l'identité d'un patient : une vente exonérée pour des so
+47   1 aucun service de PILIQI ne s'adresse à un mineur ; les données d'un mineur ne so
+48 0 Au bout des dix ans (décision de Claude, option recommandée) : chaque nuit, une tâche filtrée par société met dans 
+49 0 Départ (décision de Claude) : la société résiliée lit « Résiliée · conservation légale » ; l'export complet livré (
+50   1 « Effacer maintenant » attend la fin de la réception des factures qui suit la ré
+51   1 Un compte ne se supprime jamais : à l'effacement de sa société, il se vide comme
+52 0 L'éditeur désigne un délégué à la protection des données, interne ou externe, nommé dans la politique de confidenti
+54 H ## Lectures permises hors portée
+56 P Ces lectures font partie des seules lectures permises hors de l'établissement ou de la soc
+58 0 Dans l'espace de la société, pour le propriétaire et l'administrateur de tous les établissements : les demandes de 
+59 0 L'export d'une personne, préparé par une tâche filtrée par la société et par les uuid des fiches choisies, établiss
+60 0 Pour le gestionnaire de paie et le signataire d'un dossier, et pour l'expert-comptable déclaré sous le partage « pa
+61 0 La fonction unique des effacements : une tâche qui travaille une portée à la fois (établissement, société ou cabine
+62 0 L'avis d'une violation, écrit dans l'« À faire » et envoyé au propriétaire de chaque société touchée, une société à
+63 0 Pour l'éditeur, la seule société que désigne le SIREN ou la dénomination exacte donnés par une personne (dénominati
+64 0 Pour le registre prérempli de la société, les activités cochées de ses établissements et les partages de son lien o
+#### echanges-cabinet-client.md (26 lignes non vides)
+9 H # Échanges entre le comptable et la société
+11 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+13 H ## Décisions de l'éditeur
+15 0 Échanges entre la société et son expert-comptable, cabinet lié ou expert-comptable déclaré (suite de « Le cabinet h
+16   1 Messagerie : un fil par sujet, rattaché au dossier ; un compte du cabinet ne lit
+17   1 Les échanges sont les questions sur les pièces (« Ventes et achats »), les quest
+18   1 Chaque nouvel échange du comptable prévient par la cloche chaque compte de la so
+19   1 Du côté du cabinet, tout membre de l'équipe du dossier écrit des messages, crée,
+21   1 Un fil, une demande ou une question du dossier qui touche la paie porte la marqu
+22   1 L'expert-comptable déclaré lit et écrit les échanges « Paie » seulement sous le 
+23   1 L'expert-comptable déclaré a les mêmes échanges que le cabinet lié (fils de mess
+25   1 L'« À faire » de l'accueil du cabinet rassemble aussi les échanges des dossiers 
+26   1 Dans le panneau d'un établissement, tout compte qui voit une pièce lit, sur la f
+27   1 Les échanges (questions, demandes, fils, messages, réponses, pièces jointes et d
+28   1 Un dépôt se retire, « Retirer », tant que le comptable n'en a rien fait (ni comp
+29   1 À la fin du lien, une tâche de PILIQI, lancée dans la transaction de la fin, rem
+#### ecrans.md (101 lignes non vides)
+9 H # Écrans
+11 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+13 H ## Façon de travailler
+15 0 Images des écrans : pas de maquette. Claude propose une image de chaque écran, conçu de la façon la plus performant
+16   1 Exception : les 229 écrans de la maquette du nouveau PILIQI, la maquette unique 
+17   1 Acceptation : tout écran dessiné et passé à l'éditeur est accepté, sauf ceux qu'
+18   1 Écrans nouveaux : tout écran qui n'est pas déjà dans la maquette se dessine très
+19   1 Ce qui n'est que de la démonstration dans la maquette ne se reproduit pas dans P
+20   1 Le code des écrans ne commence que quand l'éditeur le dit, et suit le plan noté 
+22 H ## Décisions de l'éditeur
+24 0 Écrans : une erreur métier s'affiche partout en alerte claire, en français, qui dit pourquoi le geste est refusé, j
+25   1 Le champ en cours de frappe n'est jamais réécrit ; les champs voisins se calcule
+26   1 Un geste d'écran qui ne change que l'affichage de données déjà présentes dans la
+27   1 Un geste qui change une préférence retenue en base sans changer ce que la page c
+28   1 Seuls les gestes qui demandent des données que la page n'a pas attendent le serv
+29   1 Afficher un écran ou proposer un geste n'écrit jamais : les gardes lisent la bas
+30   1 Hors de la caisse, quand la connexion se perd, un bandeau dit « Connexion perdue
+31   1 Après l'enregistrement d'un formulaire de création ou de modification ouvert en 
+32   1 Pendant l'envoi d'un geste qui écrit, hors un geste qui change une préférence (c
+33   1 Une liste se lit par pages de la base (25 lignes par défaut, 50 au plus), triée,
+34   1 Les quantités de produits s'affichent et se saisissent entières (« 2 », jamais «
+35   1 Tout numéro de document affiché ouvre sa fiche d'un clic pour qui peut le voir ;
+36   1 Sur un téléphone, les listes de l'établissement s'affichent en cartes (une carte
+37   1 Une liste d'une fiche s'affiche en un seul tableau, au modèle D : les titres une
+38   1 Une fenêtre de sélection en plein écran (« Ajouter des produits », « Chercher un
+39   1 Une fenêtre qui porte un formulaire de gestes (« Rôle et autorisations ») s'ouvr
+40   1 Chaque page publique (inscription, connexion, mot de passe oublié, code du courr
+45   1 Toute fenêtre de tous les écrans se mène au clavier par une seule fonction : à l
+46   1 Un écran relit la fiche qu'il montre, par son uuid et dans la portée de la sessi
+47   1 Un choix entre options (ronds ou cases) s'écrit en lignes : le rond ou la case (
+48   1 Une notification de la cloche arrivée pendant qu'une page est ouverte s'y montre
+55   1 Aucune page ne charge rien d'un autre site (la police Inter est servie par PILIQ
+56   1 Aucun formulaire ne part vers un autre site, et aucune page n'élargit `form-acti
+62   1 Aucun écran n'utilise une classe de style absente de la feuille de Filament ou d
+63   1 Le gris des écrans est le gris « Gray » de la maquette, avec le même contrôle du
+64   1 Chaque écran, chaque fenêtre, chaque menu déroulant ouvert, chaque carte et chaq
+65   1 Tout se fait au clavier ; les montants s'alignent à droite, en chiffres de large
+68   1 Une longue explication sous un champ devient une bulle « i », qui s'ouvre au tou
+69   1 Ctrl K ouvre une palette des écrans permis au compte, sans appel au serveur ; el
+70   1 Le menu et la palette d'un établissement ne montrent les écrans d'une activité (
+71   1 Un écran de l'espace courant que le compte n'a pas ouvre une page en français : 
+74   1 Menu du compte des trois espaces : il garde ses entrées et leur ordre, et ne per
+80   1 Un bouton suit la garde de son geste, jamais le rôle : la fonction d'un écran, a
+81   1 Une erreur du code d'un écran affiche « Écran indisponible » seul, sans le texte
+88   1 Langue : tout ce que PILIQI montre ou envoie est en français (écrans, menus, bul
+89   1 Un message bref (toast) ne s'affiche qu'à la session qui l'a fait naître : un ch
+90   1 La version des règles fiscales s'affiche en bas du menu, dans l'espace du cabine
+92   1 Le menu de l'espace de la société ne montre à un administrateur que les entrées 
+100   1 Dans l'espace du cabinet, le menu est le même pour chaque membre, sans les pages
+101   1 Le menu et la palette d'un établissement qui n'a pas coché « Revente d'articles 
+102   1 Espace de la société d'un cabinet d'expertise comptable : il ne s'ouvre qu'à son
+104   1 Une page sans entrée de menu ouverte d'une ligne de l'« À faire » du tableau de 
+105   1 Espace de la société d'une société liée : « Cabinet comptable », où le propriéta
+106 0 Compteurs d'une liste (décision de Claude, option recommandée) : les tuiles au-dessus d'une liste suivent sa périod
+#### emails-audit-fichiers.md (115 lignes non vides)
+8 H # E-mails, journal d'audit, téléchargements, fichiers reçus
+10 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+12 H ## Décisions de l'éditeur
+14 0 E-mails : au plus 60 e-mails par heure et par compte et 200 par heure et par établissement, une relance par jour et
+15   1 Comptent dans les plafonds les e-mails qu'un compte fait partir vers un client o
+16   1 Au plafond, l'envoi est refusé sans rien envoyer : « Plafond de 60 e-mails par h
+17   1 Un e-mail fait depuis l'espace de la société compte dans le plafond du compte et
+18   1 Les relances partent dans l'ordre, chacune pas avant son délai, en respectant l'
+19   1 Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'ét
+20   1 Les alertes de stock bas ou négatif vont au propriétaire de la société, aux resp
+22   1 Un envoi d'e-mail raté repart aussitôt, puis 30 secondes et 2 minutes plus tard 
+23   1 Le PDF d'une facture d'un établissement de Saint-Martin envoyé par e-mail porte 
+24   1 Un ticket ne part par e-mail qu'à la demande du client, à l'adresse qu'il donne 
+25   1 Envoi d'une facture ou d'un avoir au client : son accord est tacite (CGI, art. 2
+26   1 Chaque envoi d'un document garde le destinataire, l'objet, le message, l'instant
+27   1 Aucun pixel, aucun lien de pistage, aucune mesure d'ouverture : l'état d'un envo
+28   1 « Rappeler au client », à la main, sur un devis envoyé sans réponse, à partir du
+29   1 « M'envoyer une copie », case de chaque fenêtre « Envoyer par e-mail », met en c
+30   1 Aucun envoi groupé : chaque document s'envoie de sa fiche.
+31   1 Un envoi par e-mail ne remplace jamais la transmission par la plateforme agréée 
+32   1 Les e-mails du cabinet suivent les mêmes plafonds : au plus 60 e-mails par heure
+34   1 L'adresse de collecte d'un dossier et la réception des e-mails viennent dans un 
+35   1 Les e-mails se vérifient aussi sur une vraie boîte de test (Mailtrap), qui prouv
+36   1 Ces envois réels se font de temps en temps, pas à chaque fois, pour ne pas perdr
+38 0 Journal d'audit : les opérations importantes (factures, paiements, autorisations, liens avec un cabinet, procédures
+39   1 Il est en ajout seul, chaîné par établissement et par société et protégé contre 
+41   1 Le journal d'audit inscrit aussi les écritures comptables, le livre de police, l
+43   1 Chaque connexion d'un compte, réussie ou non, s'inscrit aussi au journal d'audit
+44   1 Le journal d'audit du cabinet entier se consulte par le propriétaire du cabinet.
+45   1 Les échanges de chaque interface extérieure (date, contenu envoyé, réponse) vont
+48   1 S'inscrivent aussi au journal d'audit de la société la connexion à la plateforme
+49   1 S'inscrivent aussi au journal d'audit de la société chaque geste de l'abonnement
+50   1 S'inscrivent aussi au journal d'audit de la société chaque acte de l'éditeur sur
+51   1 Chaque catégorie se conserve selon l'obligation légale qui la concerne, sans don
+52   1 L'adresse IP et le navigateur, du journal d'audit comme du journal des événement
+53   1 L'adresse IP des actions sensibles du cabinet (validation, clôture, télétransmis
+55 0 Téléchargement des documents par période : dans chaque établissement, dans l'espace de la société (établissements d
+56   1 Le calendrier propose aussi le raccourci « Exercice en cours », borné par la dat
+57   1 Les types sont : ventes, avoirs des clients, factures d'achat et avoirs fourniss
+63   1 Pour une entreprise individuelle au régime micro, pour les jours où elle y est, 
+66   1 Les charges se choisissent par leur mois de TVA, validées seulement par défaut o
+69   1 Les pièces des charges vont, telles qu'enregistrées, dans le dossier « Charges »
+70   1 La liste de ses téléchargements se relit d'elle-même tant que l'un d'eux est en 
+71   1 Le bouton du ZIP du mois de l'écran « Ventes et achats » passe par la même prépa
+72   1 L'autorisation « télécharger les documents par période » n'appartient d'office q
+73   1 Chacun ne reçoit que les documents qu'il peut voir ; chaque téléchargement s'ins
+75   1 Les originaux des pièces reçues entrent dans le téléchargement, pour que la soci
+77 0 Exports : les éditions et les listes s'exportent en CSV et en XLSX, avec le même outil que l'état des charges.
+78   1 Tout CSV et tout tableur fait précéder d'une apostrophe un texte qui commence co
+79   1 Chaque export s'inscrit au journal d'audit de la société dont il sort les donnée
+81   1 Le téléchargement de l'état de la TGCA (PDF ou Excel, « document de travail », n
+83 0 Fichiers reçus : toute pièce reçue, d'où qu'elle vienne, est contrôlée avant d'être enregistrée : pièce du fourniss
+84   1 Sont aussi des fichiers reçus, contrôlés de même, l'attestation d'assurance de l
+85   1 Sont aussi des pièces du livre de police, contrôlées de même, le récépissé d'une
+86   1 Sont aussi des fichiers reçus, contrôlés de même, le compte rendu du partenaire 
+87   1 Sont aussi des fichiers reçus, contrôlés de même, les pièces d'une fiche de stoc
+88   1 Est aussi un fichier reçu, contrôlé de même, le logo d'un établissement : PNG ou
+89   1 Est aussi un fichier reçu, contrôlé de même, la carte grise d'un véhicule, pièce
+90   1 Type lu dans son contenu (PDF, JPEG ou PNG), nom réécrit avec l'extension de ce 
+93   1 Un HEIC (photo d'iPhone) s'accepte et se convertit en JPEG à la réception, par u
+94   1 Un PDF qui contient du JavaScript, un lancement de programme, une action automat
+95   1 Le fichier reçu se garde tel quel, octet pour octet, avec son empreinte SHA-256 
+99   1 Pièces jointes d'un échange entre le comptable et la société (message, réponse, 
+101   1 Tout fichier reçu qu'aucune règle ne borne autrement pèse au plus 10 Mo, dix fic
+102   1 Un fichier envoyé attend ses contrôles hors de toute pièce, lisible par personne
+103   1 Chaque fichier passe un antivirus (ClamAV sur le serveur, une implémentation fac
+104   1 Une pièce reçue se télécharge toujours en pièce jointe, jamais affichée dans une
+105   1 La lecture des pièces par reconnaissance de texte (OCR) n'existe qu'une fois son
+106   1 Chaque refus s'inscrit au journal d'audit.
+108 0 Durées de conservation de l'inscription, de la vérification et de la connexion (décision de Claude ; RGPD, art. 5, 
+109   1 Demande d'inscription non suivie (adresse, données saisies, empreinte du mot de 
+110   1 Inscription close sans validation (compte, adresse, empreinte du mot de passe, a
+111   1 Société validée : preuves de la vérification (courrier, avis de réception, code 
+112   1 Empreinte d'un code du courrier, lien envoyé par e-mail : jusqu'à son usage, son
+113   1 Pièces déposées pour la vérification de la société : jusqu'à la décision de l'éd
+114   1 Pièces d'une demande de récupération ou de transfert forcé (extrait, pièce d'ide
+115   1 Réponses brutes de l'INSEE, de l'INPI et de La Poste : 1 an ; les données retenu
+116   1 Adresse IP et navigateur, du journal des connexions de chaque compte compris : 1
+117   1 Secret de la double authentification : tant qu'elle est en service ; codes de se
+118   1 Poste reconnu : son témoin, 13 mois après la dernière connexion sur ce poste, re
+119   1 Appareil déjà vu d'un compte (témoin `postes_connus`) : 1 an.
+120   1 Preuve de la vérification d'un cabinet au tableau de l'Ordre (copie de la page d
+121   1 Preuve de la vérification de la qualité d'un membre d'un cabinet (copie de la pa
+122   1 Compte retiré : empreinte du mot de passe, secret et codes de secours de la doub
+123   1 Une tâche planifiée quotidienne efface ou anonymise ce qui a atteint sa durée ; 
+#### equipe-du-cabinet.md (74 lignes non vides)
+9 H # Équipe et dossiers du cabinet
+11 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+13 H ## Décisions de l'éditeur
+15 0 Équipe du cabinet : un cabinet n'a ni administrateur, ni responsable, ni vendeur, ni observateur ; il a son proprié
+16   1 Le propriétaire seul crée, suspend, réactive, retire et réintègre les comptes de
+17   1 La double authentification est obligatoire pour tout compte d'un cabinet (voir «
+18   1 Qualité d'un membre du cabinet ou du propriétaire : expert-comptable inscrit au 
+24   1 Responsable du dispositif anti-blanchiment, seul rôle donné au niveau du cabinet
+25   1 Rôles d'un dossier : signataire, chef de mission, collaborateur comptable, assis
+26   1 Signataire : un seul par dossier, responsable de la mission ; c'est un membre du
+33   1 Sans signataire valable, un dossier n'accepte que la collecte des pièces, la sai
+35   1 Les autres rôles d'un dossier :
+42   1 Dans toutes les règles : « rôles qui lisent les pièces » et « rôles comptables »
+43   1 Le téléchargement des documents par période que le client accorde se fait par le
+47   1 Un membre du cabinet ne voit que les dossiers où il a un rôle, et dans chacun ce
+49   1 La vigilance anti-blanchiment d'un dossier ne se lit que par son signataire, le 
+52   1 Le propriétaire règle seul les méthodes du cabinet (plans standards, modèle de l
+54   1 Chaque geste sur un rôle ou une qualité s'inscrit au journal d'audit du cabinet 
+55   1 Un avis, jamais un refus, prévient le propriétaire sur la page de l'équipe quand
+56   1 Un membre du cabinet suspendu garde ses rôles, sans accès ; un membre retiré les
+58   1 La propriété d'un cabinet se transmet comme celle d'une société, à un membre du 
+59 0 Dossiers du cabinet : un cabinet tient ses dossiers par SIREN, liés ou non, et, à part, le foyer fiscal d'un dirige
+60   1 Créer un dossier ne lit jamais les sociétés inscrites : le dossier naît non lié 
+61   1 Un dossier est non lié, en invitation, lié ou au lien terminé. L'acceptation d'u
+63   1 Chaque dossier porte un établissement de facturation du cabinet, choisi par le p
+66   1 La lettre de mission d'un nouveau dossier porte, l'une ou l'autre exigée avant s
+67   1 Lettre de mission (décision de Claude) : au modèle du cabinet, elle porte l'iden
+71   1 Un dossier, une invitation, une demande, un membre, une qualité, une ligne de l'
+72   1 À la fin d'un lien, le dossier et son équipe restent au cabinet, sans plus aucun
+73   1 PILIQI est le sous-traitant de chaque société, cabinet compris. La société clien
+74   1 Dossiers, équipes, rôles et leur historique se gardent dix ans, sans purge, même
+#### facture-electronique.md (121 lignes non vides)
+8 H # Facture électronique (SUPER PDP)
+10 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+12 H ## Décisions de l'éditeur
+14 0 Facture électronique (SUPER PDP) : toute société, cabinet d'expertise comptable compris, émet et reçoit par SUPER P
+15   1 Toute société qui a au moins un établissement dans un territoire de la TVA (la m
+16   1 Une société dont aucun établissement n'est dans un territoire de la TVA (seuleme
+17   1 Émission obligatoire (décision de Claude) : une société qui a un établissement d
+21   1 Connexion et accord formel (décision de Claude) :
+28   1 Le cabinet peut recevoir, pour ses dossiers non liés, les factures d'une ou de p
+29   1 Attribution d'une facture reçue :
+37   1 Écran des factures reçues : elles se lisent dans l'onglet « Reçues » de la page 
+38   1 Import d'une facture reçue :
+52   1 Encaissement des services :
+64   1 Acomptes : une facture d'acompte se transmet comme toute facture ; l'acompte d'u
+66   1 Les factures aux professionnels non assujettis restent hors plateforme, avec un 
+70   1 Émission (décision de Claude) : PILIQI envoie la facture en données (en_invoice)
+71   1 E-reporting des opérations internationales entre professionnels (`b2bint_invoice
+74   1 Le crédit d'avoir compte dans le montant déjà payé (« dont X € imputés de l'avoi
+75   1 Une vente à 0 % se transmet avec la catégorie de son motif :
+85   1 Codes de la facture électronique (décision de Claude) :
+91   1 Hors du dispositif :
+96   1 Une ligne d'article fabriqué ou préparé par l'entreprise compte comme une livrai
+97   1 Une ligne sur la marge se transmet sans TVA, avec la mention « Régime particulie
+99   1 Le code de date d'exigibilité de la TVA n'est envoyé que pour une société qui a 
+100   1 Les ventes aux particuliers sont déclarées par clôture journalière ayant des opé
+110   1 Une facture se redépose sous le même numéro seulement après une erreur trouvée a
+111   1 Une transmission interrompue par une panne se reprend d'elle-même, sous la même 
+112   1 Cycle de vie (décision de Claude) :
+117   1 Isolation : chaque geste de la plateforme (attribuer, refuser, contester, retran
+118   1 Page « Facture électronique » de l'espace de la société (décision de Claude, opt
+124 0 « Importer en charge » est dans l'Étendue et la Complète (voir « Abonnements · formules ») ; dans la Simple et l'Es
+#### guichet-unique-oss.md (90 lignes non vides)
+8 H # Guichet unique OSS
+10 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+12 H ## Décisions de l'éditeur
+14 0 Champ du guichet unique, régime de l'Union (CIBS L. 216-21 et L. 216-24 ; ancien CGI, art. 298 sexdecies G ; direct
+15   1 Y vont, pour une société inscrite, les lignes d'un établissement de la métropole
+16   1 N'y vont jamais : une vente d'un établissement de la Guadeloupe, de la Martiniqu
+17   1 PILIQI ne tient ni le régime hors Union ni le régime de l'importation (IOSS), ni
+19 0 Inscription notée (décision de Claude, option recommandée) :
+20   1 La société s'inscrit sur impots.gouv.fr, jamais par PILIQI. Le propriétaire note
+21   1 La date d'effet est le premier jour du trimestre civil qui suit la demande, ou l
+22   1 L'inscription vaut renonciation à la qualité de petit vendeur à distance (CIBS L
+23   1 De sa date d'effet, la vente à distance n'est plus refusée pour le seuil ; le cu
+24   1 Les documents émis à la TVA française avec une ligne du champ datée depuis la da
+25   1 Une note faite par erreur s'annule, avec son motif, tant qu'aucune ligne n'a été
+27 0 Fin de l'inscription (décision de Claude, option recommandée) :
+28   1 Le propriétaire note de même la fin : « Sortie demandée », déclarée sur impots.g
+29   1 Après la fin, une ligne du champ est refusée : « La société n'est plus inscrite 
+30   1 Une exclusion pour manquements répétés porte la date jusqu'à laquelle la société
+31   1 La déclaration du dernier trimestre inscrit reste due et se prépare comme les au
+33 0 Taux de TVA des pays de l'Union (décision de Claude, option recommandée) :
+34   1 Ils sont un référentiel du site (voir « Outillage », « Référentiels du site ») :
+35   1 Une ligne du champ propose la liste des taux du pays du client en vigueur à la d
+36   1 Un pays sans taux en vigueur connu à cette date refuse la vente : « Les taux de 
+38 0 Prix d'une ligne au taux du pays du client (décision de Claude, option recommandée) :
+39   1 Elle garde le prix hors taxe de la vente en France : le PU HT d'un article, calc
+40   1 Exemple : Écouteurs Bluetooth à 39,90 € TTC en France, PU HT 33,25 € ; vendus en
+41   1 Les frais de livraison suivent le taux des biens (voir « Prix et TVA des ventes 
+43 0 Pays du client (décision de Claude, option recommandée) :
+44   1 Pour un bien : le pays de l'adresse de livraison (« Pays ou territoire »), le tr
+45   1 Pour un service : le pays où réside le particulier, lu sur sa fiche, que l'établ
+46   1 Le pays s'imprime avec l'adresse sur la facture ; ticket et facture suivent les 
+48 0 Trimestre d'une ligne (décision de Claude, option recommandée) :
+49   1 Une ligne entre dans le trimestre où sa TVA devient exigible : un bien, à sa liv
+50   1 Une ligne dont la TVA devient exigible dans un trimestre dont la déclaration est
+52 0 Avoir d'une ligne du guichet (décision de Claude, option recommandée) :
+53   1 Il garde le pays et le taux de la ligne qu'il corrige.
+54   1 Émis dans le trimestre de sa ligne, il s'en déduit ; émis dans un trimestre suiv
+55   1 Une correction se fait dans les trois ans qui suivent la date limite du trimestr
+57 0 Déclaration du guichet unique (décision de Claude, option recommandée) :
+58   1 PILIQI la prépare pour chaque trimestre civil d'inscription, sur la page « Guich
+59   1 Date limite : le dernier jour du mois qui suit le trimestre, 30 avril, 31 juille
+60   1 Lignes : une par pays, type (« Biens » ou « Services ») et taux, avec la base ho
+61   1 Corrections : une par trimestre corrigé et par pays, du montant de TVA, positif 
+62   1 Totaux : par pays, la TVA du portail plus ses corrections, qui peut être négativ
+63   1 Un trimestre sans ligne ni correction a sa déclaration « néant », due comme les 
+64   1 « Télécharger (CSV) » et « Télécharger (XLSX) » donnent les lignes, les correcti
+65   1 Avant son dépôt noté, la déclaration se relit à chaque ouverture ; une fois noté
+67 0 Dépôt et paiement notés (décision de Claude, option recommandée) :
+68   1 Le dépôt se note : sa date, le numéro de référence unique de la déclaration, l'a
+69   1 Les notent le propriétaire, l'expert-comptable déclaré qui voit la TVA de la soc
+70   1 États : « En cours » (trimestre pas fini), « À déposer », « Déposée · reste à pa
+71   1 PILIQI ne paie rien, ne lit aucun compte et ne calcule ni pénalité ni intérêt (v
+73 0 Retard (décision de Claude, option recommandée) :
+74   1 Dès le lendemain de la date limite sans dépôt noté, l'« À faire » de l'espace de
+75   1 La page rappelle que le service des impôts relance le 10e jour, que les pays du 
+77 0 Registre (décision de Claude, option recommandée) :
+78   1 Chaque trimestre a son registre, téléchargeable (CSV et XLSX) par qui voit la TV
+79   1 Il se lit dans les documents des établissements, se garde dix ans comme eux (voi
+81 0 Comptes (un seul compte : décision de l'éditeur ; décision de Claude) :
+82   1 La TVA d'une ligne du guichet se crédite au compte `44575` « TVA due au guichet 
+83   1 La TVA des achats se déduit toujours sur la CA3 ; rien ne se déduit au guichet (
+85 0 Lectures (décision de Claude, option recommandée) :
+86   1 La page « Guichet unique (OSS) », ses déclarations et ses registres ont les lect
+87   1 Dans un établissement, une vente refusée faute d'inscription dit, sans montant n
+88   1 Le cabinet lié qui voit la TVA de la société lit la déclaration du guichet dans 
+90 0 Formule (décision de Claude, option recommandée) : l'inscription, la vente au taux du pays du client, la déclaratio
+92 0 Société suspendue, résiliée ou révoquée (décision de Claude, option recommandée) : comme la CA3, la déclaration du 
+94 0 CA3 et e-reporting (décision de Claude, option recommandée) :
+95   1 Sur la CA3, la base des ventes à distance du guichet va en ligne E3, celle des s
+96   1 Les ventes du guichet entrent dans l'e-reporting des ventes aux particuliers (an
+98 H ## Lois à relire avant le lot
+100 0 **S291** · Directive 2006/112/CE, art. 6 : liste des territoires exclus ; statut de l'Irlande du Nord (XI) pour les
+101 0 **S292** · Règlement d'exécution (UE) n° 282/2011, art. 57 quinquies (date d'effet anticipée), sur EUR-Lex ; CIBS L
+102 0 **S293** · Règlement 282/2011, art. 57 octies et 58 (sortie et exclusion, quarantaine de deux ans), sur EUR-Lex ; c
+103 0 **S294** · TEDB : la Commission la donne-t-elle pour source officielle des taux du guichet ? Lire sa page et le gui
+104 0 **S296** · Règlement 282/2011, art. 24 ter à 24 septies : preuves du lieu de résidence d'un particulier pour un ser
+105 0 **S297** · CIBS L. 214-8 et règles d'exigibilité des biens (acompte) ; directive (UE) 2025/516, art. 66 et 167 bis 
+106 0 **S299** · Portail du guichet sur impots.gouv.fr : arrondi de la TVA qu'il calcule (centime, demi-centime) ; date l
+107 0 **S300** · Fiche focus de la déclaration au guichet (mise à jour du 06/11/2025) : attestation de dépôt, numéro de r
+108 0 **S302** · Règlement 282/2011, art. 63 quater, et ann. IV au CGI, art. 41 quinquies A, ou leur article du CIBS : co
+109 0 **S303** · Plan comptable général (règlement ANC n° 2014-03) : compte de la TVA due à un autre État membre, et comp
+110 0 **S307** · Notice de la CA3 de 2027 : lignes E2, E3 et F8 ; spécifications externes de l'e-reporting : catégorie d'
+111 0 **CIBS L. 216-30, 2°** · Son renvoi à « l'article L. 211-140 » (vente à distance de biens importés) semble viser L.
+#### hebergement-chantiers-location.md (112 lignes non vides)
+17 H # Hébergement, chantiers et location
+19 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+21 H ## Décisions de l'éditeur
+23 0 Hébergement (établissement « Hébergement ») :
+24   1 Taxe de séjour au réel (établissement « Hébergement », sauf à Saint-Martin, à Sa
+36   1 Taxe de séjour au forfait (mêmes établissements) : rien sur la facture ; c'est u
+37   1 Hébergements (décision de Claude) :
+43   1 État de la taxe de séjour et reversement (décision de Claude) :
+50   1 Documents d'un hébergement :
+53   1 Séjour en cours (décision de Claude, option recommandée) :
+60 0 Réservation non honorée (établissement « Hébergement » ou « Restauration », décision de Claude) : la somme que gard
+61   1 « Facturer la réservation non honorée », depuis un devis, un acompte ou sans eux
+62   1 Ses acomptes s'y déduisent comme sur toute facture finale ; un acompte en trop d
+63   1 Elle ne porte aucune ligne « Taxe de séjour », et aucun séjour n'entre à l'état.
+64   1 PILIQI ne reçoit pas d'arrhes (voir « Documents de vente », « Acomptes ») : l'ai
+65 0 Chantiers (établissement « Chantiers ») :
+66   1 Un chantier réunit un client, une adresse et un devis accepté ; ses factures s'y
+67   1 Une facture de situation est numérotée comme toute facture, calculée comme le di
+68   1 Un avoir sur une situation imprime, pour chaque ligne qu'il corrige, l'avancemen
+69   1 Sa retenue de garantie s'imprime avec son taux, son montant et « payable un an a
+70   1 La mention par laquelle le client certifie les conditions du taux intermédiaire 
+71   1 Les mentions d'assurance professionnelle y sont obligatoires (voir « Documents d
+72   1 Une facture de situation facture l'avancement depuis la précédente, ligne par li
+73   1 La TVA et le HT de chaque ligne de situation se calculent ensuite depuis ce TTC,
+74   1 Un avoir sur une situation dit, pour chaque ligne qu'il corrige, l'avancement cu
+75   1 La retenue de garantie est au plus 5 % du TTC de chaque situation : ce TTC × son
+76   1 Elle ne change ni le TTC, ni la TVA, ni le HT de la facture, seulement son net à
+77   1 Les acomptes d'un chantier s'imputent sur ses situations dans leur ordre : chacu
+78   1 Exemple : un devis de 20 000,00 € TTC à 10 % ; situation n° 1 à 60 % : 12 000,00
+79   1 Facture électronique d'une situation : type 380, cadre B1, S1 ou M1 selon ses li
+80   1 Mention de certification (décision de Claude) :
+91   1 Attestation d'assurance décennale (décision de Claude) :
+96   1 Avenant, réception et opposition (décision de Claude) :
+101 0 Location (établissement « Location ») :
+102   1 Dépôts de garantie (établissement « Location ») : reçus et rendus, ni vente ni p
+107   1 Le reçu d'indemnité d'un dépôt de garantie gardé pour un dommage (voir « Dépôts 
+108   1 Dépôt, empreinte et moyen de transport (décision de Claude) :
+112   1 Contrat de location (décision de Claude, option recommandée) :
+#### inscription-et-verification.md (73 lignes non vides)
+12 H # Inscription et vérification de la société
+14 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+16 H ## Décisions de l'éditeur
+18 0 Vérification de la société : un SIREN n'appartient qu'à une seule société dans tout PILIQI, parmi les sociétés dont
+19   1 Une société s'inscrit avec son SIREN, son type d'activité et l'adresse e-mail et
+20   1 Refus à l'inscription, d'après la catégorie juridique lue au répertoire Sirene, 
+23   1 PILIQI garde la date de création de l'entreprise lue au répertoire Sirene, relue
+24   1 Courrier recommandé :
+36   1 Validation :
+42   1 Propriétaire :
+47   1 Clôture de l'inscription :
+51   1 Avant la validation, aucune opération commerciale réelle (ticket, facture, avoir
+52   1 Contrôle de chaque établissement :
+59   1 La même procédure postale sert à récupérer le compte du propriétaire et à libére
+60   1 Une société effacée ou révoquée garde sa ligne, son SIREN, ses SIRET et ses code
+61   1 Chaque fournisseur externe (INSEE, INPI, envoi recommandé, annuaire de l'Ordre d
+64 0 Type d'activité de la société : à l'inscription, un menu sans valeur par défaut fait choisir le type d'activité de 
+65   1 Les types, dans cet ordre :
+68   1 Le choix se confirme sur la page du lien d'inscription, où il peut encore change
+69   1 Une inscription faite avec un mauvais type se clôt faute de code ou par la procé
+70   1 Une société invitée par un cabinet est du type « Entreprise », jamais « Cabinet 
+71   1 Un cabinet d'expertise comptable a ses établissements, créés à l'inscription com
+72   1 Factures et mentions, caisse sécurisée, clôtures, e-reporting et archivage valen
+73   1 Le type ne se lit que pour la société courante ou celle de l'établissement coura
+74   1 La page « La société » d'un établissement montre le libellé du type et, à part, 
+76 0 Code d'activité :
+77   1 PILIQI lit et garde le code d'activité de la société et de chaque établissement 
+78   1 Il ne bloque que le cabinet d'expertise comptable (69.20Y ou 69.20Z exigé). Aill
+#### integrations-et-paiement-en-ligne.md (63 lignes non vides)
+10 H # Intégrations et paiement en ligne
+12 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+14 H ## Décisions de l'éditeur
+16 0 Prestataire accepté : Stripe, pour le seul paiement d'une facture émise par un lien envoyé par e-mail ou montré sur
+17   1 Moyens (décision de Claude, option recommandée) : la page de Stripe ne propose q
+18 0 Hors des services de paiement (décision de Claude) : l'argent va du client au compte Stripe qui sert à l'établissem
+19   1 Stripe.js se charge sur la seule page publique du lien de paiement, comme le dem
+20   1 PILIQI n'envoie au prestataire que le numéro de la facture, le montant, la devis
+21   1 Le prestataire, choisi par la société sous son propre contrat, est un destinatai
+22   1 Les écrans nomment le prestataire partout où l'argent est en jeu ; PILIQI ne s'y
+23 0 Le compte Stripe (décision de Claude, option recommandée) : la société a un compte Stripe, à son nom et sous son co
+24   1 Connexion (Stripe Connect ; un seul bouton, PILIQI ne créant aucun compte) : par
+25   1 À la connexion, PILIQI lit chez Stripe le nom légal du titulaire (`company.name`
+26   1 PILIQI ne garde d'un compte connecté que son identifiant chez Stripe (`acct_…`),
+27   1 États, chacun lu chez Stripe : « à confirmer », au retour de Stripe, en attente 
+28   1 « Couper le compte » (propriétaire, double authentification) ferme ses liens ouv
+29   1 Le paiement s'enregistre dans l'établissement de la facture ; PILIQI n'envoie à 
+30   1 Une notification est protégée par l'identifiant de son événement, unique pour so
+31   1 Connexion, confirmation, abandon, coupure, débranchement chez Stripe (par la soc
+32 0 Le lien de paiement (décision de Claude) :
+33   1 Sur une facture émise dont le restant dû est positif, facture d'acompte comprise
+34   1 Le créent et le retirent les comptes autorisés à encaisser dans l'établissement,
+35   1 Un lien ouvert par facture ; « Nouveau lien » retire le précédent ; adresse `/pa
+36   1 Il vaut un an et se ferme « Payé » ou « Réglée autrement » dès que la facture es
+37   1 Sa page ne montre que le nom et l'adresse de l'établissement, le numéro, la date
+38 0 Le passage et la confirmation (décision de Claude) :
+39   1 Au passage, PILIQI relit la facture dans son établissement, fixe le montant au r
+40   1 La page de Stripe ne propose que la carte bancaire (Apple Pay et Google Pay comp
+41   1 Le paiement s'enregistre quand le prestataire confirme que la somme est à la dis
+42   1 Une notification se reçoit à la seule adresse de la plateforme (`/stripe/notific
+43   1 Un paiement confirmé au-delà du restant dû s'enregistre en entier : il solde ce 
+44 0 Après le paiement (décision de Claude) :
+45   1 Une contestation s'enregistre à toute date par la contre-passation que fait PILI
+46   1 Sur une ligne « Paiement en ligne », « Contre-passer » ne se montre pas : sa con
+47   1 Un remboursement signalé par le prestataire n'enregistre rien : il prépare, sur 
+48   1 Le versement du prestataire à la banque se garde avec ce qu'il porte (référence,
+49   1 Le lien ne propose jamais que le restant dû : ni frais de paiement, ni pénalité,
+50   1 Les e-mails de ce fichier vont à des comptes de la société, jamais aux clients :
+51 0 Société suspendue, résiliée ou révoquée (décision de Claude, option recommandée) : le lien n'accepte plus aucun pai
+52   1 Dans un établissement fermé, et après les clôtures finales d'une société résilié
+53   1 Pendant la suspension, « Couper le compte » reste permis (décision de Claude, op
+54 0 Cabinet lié et expert-comptable déclaré (décision de Claude) : ils ne branchent, ne coupent ni ne voient aucun comp
+55 0 Les connecteurs d'outils comptables, la lecture automatique des pièces et l'API publique ne se font pas ; les autre
+57 H ## Lectures permises hors portée
+59 P Ces lectures font partie des seules lectures permises hors de l'établissement ou de la soc
+61 0 La page publique d'un lien de paiement, avant toute portée : la ligne du lien que désigne l'uuid public qu'il porte
+62 0 La réception des notifications de Stripe, à la seule adresse de la plateforme : la signature vérifiée par le secret
+63 0 Le passage à la page du prestataire : la facture du lien et son restant dû, relus dans l'établissement du lien (déc
+64 0 Les tâches planifiées (liens qui expirent, connexions en cours et comptes « à confirmer » expirés, état des comptes
+65 0 Pour l'éditeur, dans sa procédure d'une violation de données qui touche une clé de la plateforme Stripe ou le secre
+66 0 Dans l'espace de la société, à « Banque », pour qui y affecte une opération : les versements du prestataire à affec
+67 0 À la page « Intégrations » de l'espace de la société, pour le propriétaire et l'administrateur qui a accès à tous l
+68 0 Dans l'espace de la société, à « Banque », un versement du compte de la société, avec ses paiements établissement p
+69 0 La connexion d'un compte Stripe, au retour de Stripe : d'abord la connexion en cours que désigne l'uuid public du `
+#### isolation-cabinets.md (80 lignes non vides)
+11 H # Isolation : lectures permises aux cabinets et entre cabinets et sociétés
+13 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+15 H ## Décisions de l'éditeur
+17 0 Lectures permises hors de l'établissement ou de la société courants (suite de « Isolation des sociétés et des établ
+18   1 Espace d'un cabinet d'expertise comptable vérifié et actif, pour son propriétair
+41   1 Pour le propriétaire d'un cabinet :
+45   1 Pour le propriétaire d'une société :
+49   1 Les invitations et demandes de lien sont une table du cabinet (`BelongsToSociete
+50   1 « Mon cabinet » d'une société liée, tant que le lien est actif, pour son proprié
+61   1 Liens entre cabinets et sociétés :
+82   1 Panneau d'un établissement d'une société liée à un cabinet ou qui a déclaré son 
+#### isolation-espace-de-la-societe.md (70 lignes non vides)
+15 H # Isolation, suite : lectures permises dans l'espace de la société
+17 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+19 H ## Décisions de l'éditeur
+21 0 Lectures permises hors de l'établissement ou de la société courants (suite de « Isolation des sociétés et des établ
+22   1 Société :
+56   1 Téléchargement des documents par période :
+60   1 Chiffres clés et graphiques du tableau de bord, en montants agrégés lus par des 
+63   1 Charges de la société (voir « Charges et TVA »), lues par sa société et limitées
+68   1 Déclarations du crédit de TVA de la société (voir « Prorata et crédit de TVA », 
+71   1 Espace d'un cabinet d'expertise comptable et cabinet lié, que des lignes ci-dess
+72   1 Dans l'espace de la société, l'écran « Achats et dépenses » ne réunit que ce que
+73   1 Dans l'espace de la société, pour qui y voit la banque (voir plus haut), une opé
+#### isolation-et-lectures.md (92 lignes non vides)
+15 H # Isolation des sociétés et des établissements, lectures permises hors portée
+17 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+19 H ## Produit
+21 0 Chaque société est strictement isolée des autres, et dans une société chaque établissement est strictement isolé (`
+22 0 Aucun identifiant interne (`id`) d'une ligne ne sort vers un écran, une adresse, un geste, un fichier ou un message
+23   1 La référence d'une page d'erreur du serveur est tirée au hasard pour cette erreu
+24 0 Une donnée d'un établissement qui dit quelque chose des autres établissements de la société (être l'établissement p
+25 0 Une référence vers une ligne qu'un compte ne voit pas ne lui sort jamais, pas même dans une valeur composée (une co
+26   1 Une fiche absente et une fiche hors de la portée du compte rendent la même page 
+27   1 Un numéro de document tapé ou lu à la douchette (bon d'avoir, ticket à transform
+28   1 Une notification appartient à un compte et à l'espace où elle se lit : celle d'u
+29   1 La palette (Ctrl K) ne liste que les écrans que permettent les gardes de la sess
+30 0 Les données propres à une société utilisent `BelongsToSociete` + `SocieteScope` :
+31   1 journal d'audit, vérifications, identifiants de connexion ;
+32   1 ses déclarations du crédit de TVA, ses transmissions de la propriété ;
+33   1 ses charges et leurs pièces, leurs avoirs fournisseur et ses types de charge, se
+34   1 sa comptabilité : exercices et leur tenue, journaux, écritures et leurs lignes, 
+35   1 du côté d'un client : son lien avec un cabinet ou la déclaration de son expert-c
+36   1 du côté d'un cabinet : sa vérification à l'Ordre, ses invitations, la qualité de
+37   1 les téléchargements des documents par période qu'elle sert ;
+38   1 ses fournisseurs, proposés dans chacun de ses établissements, chaque fiche garda
+39   1 ses attestations d'assurance, et les établissements que chacune couvre, liés par
+40   1 ses réglages de la globalisation de la marge et ses relevés de la marge globale 
+41   1 sa paie (pièces, dépôts et leurs totaux, montants des salariés, DSN), ses associ
+42   1 son abonnement, ses suspensions, les références de ses moyens de paiement de l'a
+43   1 à l'étape 2, sa connexion et ses factures reçues SUPER PDP.
+44 0 Les tables d'un lien entre un cabinet et son client sont de la société cliente (`BelongsToSociete` sur son `societe
+45   1 Une déclaration de l'expert-comptable d'une société est une ligne de ces mêmes t
+46   1 Une ligne qui cite deux sociétés les tient par le lien. Dans toute table, `socie
+47   1 Une ligne qui peut viser des pièces de plusieurs natures porte une colonne par n
+48 0 Dans un cabinet, chaque dossier est isolé : toute requête sur les données d'un dossier (production, équipe, vigilan
+49   1 Les tables de la comptabilité d'un dossier (exercices, journaux, comptes, tiers,
+50 0 Les comptes d'un cabinet appartiennent au cabinet et ne lisent d'un client, depuis l'espace du cabinet, que ce que 
+51   1 Tout geste d'un compte du cabinet ou de l'expert-comptable déclaré qui lit ou éc
+52 0 L'identité légale et les réglages fiscaux communs n'existent qu'une fois, sur la société.
+53 0 Les référentiels du site (codes d'activité, barème de la taxe de séjour, taxes additionnelles des départements, mod
+54   1 Le calendrier fiscal des déclarations est aussi un référentiel du site : la date
+55   1 Le barème kilométrique est aussi un référentiel du site : celui qu'applique un t
+56   1 Les maintenances que l'éditeur annonce sont une table du site, qui n'est pas un 
+57 0 Seules lectures permises hors de l'établissement ou de la société courants, chacune explicite, filtrée, limitée aux
+58   1 Espace d'administration, pour le propriétaire et, dans sa portée, un administrat
+67   1 Caisses : les caisses encore ouvertes d'un compte autorisé à vendre dans les aut
+68   1 Avant qu'aucune société ne soit ouverte :
+75   1 Devis, avant qu'aucun établissement ne soit ouvert : le lien de réponse à un dev
+76   1 Espace de la société (« Société », téléchargement des documents par période, chi
+77   1 Données personnelles (demandes des personnes, recherche et export d'une personne
+78   1 Paiement en ligne (page publique d'un lien, notifications d'un prestataire, conn
+79   1 Abonnements (tâche de facturation du mois, notifications du prestataire d'encais
+80   1 Espace d'un cabinet d'expertise comptable, pour son propriétaire, pour chaque so
+81   1 Éditeur (examen exceptionnel d'un SIREN, recherche et fiche d'une société, procé
+82   1 Pour un même SIREN :
+87 H ## Unicités voulues dans tout le logiciel (détail du point 2 du protocole de rigueur)
+89 P Ces règles ont la priorité du protocole de rigueur.
+91 0 Les unicités voulues dans tout le logiciel (SIREN, SIRET réservé, identifiant de connexion, adresse e-mail de conne
+92   1 Le refus d'inscrire un SIREN déjà pris, qui ne dit rien d'autre.
+93   1 À l'invitation d'un cabinet d'expertise comptable, le fait que le SIREN invité e
+94   1 À cette même invitation, quand ce SIREN est celui d'une société inscrite comme c
+95   1 À la déclaration de l'expert-comptable d'une société, le seul fait que le SIREN 
+96 0 Le contrôle d'une de ces unicités lit tout le logiciel, sur la seule colonne de l'unicité, et n'en tire qu'un refus
+97 0 Aucune règle d'unicité ne porte, hors de la société qui le déclare, sur le SIREN qu'une société déclare pour son ex
+98 0 Un lien secret, un témoin ou un jeton qui désigne une ligne d'une société ou d'un établissement (réponse à un devis
+#### livre-de-police-et-occasion.md (85 lignes non vides)
+8 H # Livre de police et objets d'occasion
+10 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+12 H ## Décisions de l'éditeur
+14 0 Livre de police et objets d'occasion, dans un établissement qui a coché « Objets d'occasion », qui exige « Revente 
+15   1 Le livre :
+25   1 Les clés : la facture, sa ligne de lot, le rachat, ses objets, leurs mentions, l
+28   1 Le rachat :
+43   1 Une ligne inscrite ne se modifie ni ne s'efface, ce que la base refuse, hors l'e
+45   1 L'identité du vendeur (nom, prénoms, domicile, nature, numéro, date et autorité 
+50   1 Les espèces : un rachat ou un lot dont le prix total (pour un professionnel, le 
+55   1 La facture d'un particulier : son rachat crée sa facture d'achat, validée, « Cré
+56   1 Le lot d'un professionnel :
+61   1 Le partage du prix d'un lot : il se fait entre ses objets, à l'inscription, en c
+66   1 Le régime de revente :
+71   1 Le produit d'occasion :
+77   1 Le registre des objets est une vue des produits d'occasion, de leurs lignes du l
+78   1 Le dépôt-vente, avec la partie 7 de la base de données :
+88   1 L'ordre de construction : le livre de police, les objets d'occasion et leur vent
+#### lois-a-relire.md (129 lignes non vides)
+10 H ## Lois à relire avant leur lot
+12 0 Règle commune (décision de Claude) : chaque élément ci-dessous est une affirmation de loi qu'aucune source officiel
+13 0 Sources officielles : Légifrance (codes, lois, décrets, arrêtés, Journal officiel), le BOFiP, impots.gouv.fr et les
+14 0 Jamais une règle écrite depuis un site privé, la presse, une source secondaire ou l'extrait d'un moteur de recherch
+15 0 Une loi à venir déjà publiée s'applique d'elle-même à sa date (protocole, point 9) : le lot qui la lit la code en p
+16 0 Lots : ceux du plan de construction (`cahier/5-plan-de-construction.md`), chaque élément rangé sous le premier lot 
+17 0 Un élément se retire de ce fichier dans le commit du dernier lot qu'il nomme, la règle visée citant alors la source
+19 H ### L02 · Calendrier et instants
+21 0 **S288** · Directive 2000/84/CE, art. 2, 3 et 6 (EUR-Lex), et décret n° 2017-292 du 06/03/2017 (Légifrance) : dates
+23 H ### L05 · Journal d'audit
+25 0 **S171** · CNIL, délibération n° 2021-122, § 8 (Légifrance ou cnil.fr) : journaux du système effacés un an après le
+27 H ### L10 · Paramètres fiscaux et régime de TVA
+29 0 **S014** (source non officielle) · CIBS, parties législative et réglementaire, dans leur version au 01/01/2027, et 
+30 0 **S010** · Article du CIBS qui reprend l'art. 297 du CGI (L. 213-152 selon la règle) et BOI-TVA-GEO-10-10, § 10 et 
+31 0 **S017** · BOI-TVA-CHAMP-20-60-10, BOI-TVA-GEO-10-10 et les articles des taux du CIBS : un taux de 0 % existe-t-il 
+32 0 **S033** · Code général des impôts de Saint-Martin, art. 251 à 254, 253, II, 4°, 257 et 264, et formulaire 46460 (s
+33 0 **S072** · Loi n° 2025-127 du 14/02/2025, art. 38 (JO), et CGI, art. 287, dans sa version au 01/01/2027, ou l'artic
+34 0 **S153** · BOI-TVA-DECLA-40-20 et BOI-TVA-DECLA-40-30 : plafonds de la franchise des avocats, des auteurs et des ar
+35 0 **S154** · BOI-TVA-DECLA-40-10-10, § 290 et 295, et CIBS, L. 233-13 : l'année du début se compte-t-elle sur 365 jou
+36 0 **S168** · CGI, art. 293 F, ou l'article du CIBS qui le reprend : durée de l'option d'une entreprise en franchise p
+37 0 **S172** · CGI, art. 256 C et ses articles de l'annexe II, ou l'article du CIBS qui le reprend (L. 234-2 selon la r
+38 0 **S067** · CGI, art. 50-0 (1, 3, 4 et 5), 102 ter (1 et 5), 96, 96 B, 99, 93 A, 155, 302 septies A bis (III et VI),
+40 H ### L14 · Fournisseurs de la société
+42 0 **S287** · Règlement (UE) n° 260/2012, art. 5 quater, ajouté par le règlement (UE) 2024/886 (EUR-Lex) : vérificatio
+44 H ### L16 · Calcul des ventes
+46 0 **S019** · CIBS, L. 213-158 et les autres articles des taux de la Corse, et BOI-TVA-GEO-10-10 : à emporter en Corse
+47 0 **S028** · Code de la propriété intellectuelle, L. 311-4, R. 311-9 et R. 311-10, et décision n° 23 de la commission
+48 0 **S036** · CGI, art. 262, I, 2°, d, et CIBS, L. 213-12, 2°, et L. 213-15 : détaxe au-delà de 100 € TTC, tickets sur
+49 0 **S278** · Code de la consommation, L. 112-1-1 : prix de référence d'une réduction, le plus bas des 30 derniers jou
+50 0 **S280** · Loi n° 81-766 du 10/08/1981, art. 1 : prix d'un livre entre 95 % et 100 % du prix fixé par l'éditeur. Rè
+52 H ### L17 · Factures d'achat, produits et grand livre du stock
+54 0 **S015** · Articles du CIBS de l'acquisition intracommunautaire (L. 214-3, 2°, selon la règle) et de l'autoliquidat
+55 0 **S037** · CGI, ann. II, art. 207, VI, CGI, art. 273 septies D, et BOI-TVA-DED-60-30, § 20 à 70, ou les articles du
+56 0 **S279** · Code de la consommation, L. 112-1, et arrêté du 16/11/1999 : prix à l'unité de mesure, dont l'obligation
+58 H ### L19 · Inventaire d'ouverture et prix de vente
+60 0 **S022** (source non officielle) · Code de commerce, L. 442-5 (Légifrance), lois n° 2023-221 du 30/03/2023 et n° 20
+62 H ### L20 · Registre signé et journal des événements
+64 0 **S073** (source non officielle) · CIBS, L. 216-40, et CGI, art. 1770 duodecies, dans leur version au 01/01/2027, l
+66 H ### L21 · Factures et clôture du jour
+68 0 **S026** · Code de la consommation, L. 211-2, L. 217-3, D. 211-6 et D. 211-7 : mention de la garantie légale de con
+69 0 **S027** · Arrêté n° 83-50/A du 03/10/1983, version en vigueur : note due au client, son seuil de 25 € TTC et ses m
+70 0 **S030** · Code de la commande publique, D. 2192-2, R. 2192-10 et R. 2192-11 : mentions d'une facture à une entité 
+72 H ### L22 · Paiements et crédit
+74 0 **S023** (source non officielle) · Code monétaire et financier, L. 112-6 et D. 112-3 (Légifrance), et règlement (UE
+75 0 **S025** · Code de la consommation, L. 214-1 à L. 214-4 : le paiement d'un particulier reçu avant tout devis, sans 
+76 0 **S074** (source non officielle) · Code du travail, R. 3262-8 et R. 3262-10, et la loi sur les titres-restaurant ad
+78 H ### L24 · Caisse au comptoir
+80 0 **S075** · Règlement (CE) n° 974/98, art. 11 (EUR-Lex), et code pénal, R. 642-3 : la limite de cinquante pièces vie
+82 H ### L25 · Devis
+84 0 **S029** · Code de la consommation, L. 221-1, L. 221-3, L. 221-9, L. 221-10, dont l'exception de l'intervention urg
+85 0 **S032** · Code civil, art. 1359, et décret n° 80-533 : preuve par écrit d'un accord de plus de 1 500 €. Règle : `d
+87 H ### L28 · Téléchargement des documents par période
+89 0 **S286** · BOI-CF-COM-10-10-30, § 260 : ce paragraphe, qui traite du droit de communication de l'administration, fo
+90 0 **S161** (source non officielle) · Code de commerce, L. 123-28 et D. 123-205-1, que citent les règles, quand la pag
+91 0 **S067** · BOI-BNC-DECLA-20-30 (bofip.impots.gouv.fr) : livre des recettes du micro-BNC d'un professionnel tenu au 
+93 H ### L29 · Tableau de bord de l'établissement
+95 0 **S086** · CGI, art. 1727 et 1728 : intérêt de retard de 0,20 % par mois et majoration de 10 %. Règles : `tableau-d
+96 0 **S281** · Code de commerce, L. 123-12 : inventaire au moins une fois tous les douze mois. Règle : `tableau-de-bord
+98 H ### L31 · Hébergement et taxe de séjour
+100 0 **S024** (source non officielle) · Code général des collectivités territoriales, L. 2333-26 à L. 2333-47 (dont L. 2
+101 0 **S034** · Codes fiscaux de Saint-Barthélemy et de Saint-Pierre-et-Miquelon (sites des collectivités) : taxe de séj
+103 H ### L32 · Chantiers
+105 0 **S020** · BOI-TVA-LIQ-30-20-90-40, § 170 : travaux d'urgence, mention du prestataire au taux de 10 % seulement, ou
+106 0 **S031** · Code des assurances, L. 243-2 et A. 243-3 : attestation d'assurance décennale jointe au devis et à la fa
+108 H ### L34 · Charges
+110 0 **S077** · CGI, ann. IV, art. 28-00 A (Légifrance), et BOI-TVA-DED-30-30-50, § 90 et 100 : plafond de 73 € TTC des 
+111 0 **S085** · CGI, ann. II, art. 207 (cinq et vingt ans), 208, I (délai de deux ans), 242-0 E et 242-0 G ; CIBS, L. 22
+112 0 **S289** · CGI, ann. IV, art. 6 B, et BOI-BAREME-000001 : barème kilométrique de l'année et majoration de 20 % des 
+114 H ### L35 · TVA de la société
+116 0 **S061** · CGI, art. 287, et ses articles de l'annexe II, ou leurs articles du CIBS (Légifrance, impots.gouv.fr) : 
+117 0 **S092** · Notice de la CA3 (formulaire n° 3310-CA3, notice n° 50449, millésime 2027, impots.gouv.fr) et CGI, art. 
+119 H ### L37 · Écritures de la société et export comptable
+121 0 **S083** · LPF, A. 47 A-1, dont VI et XII (Légifrance), et BOI-CF-IOR-60-40-20, § 410 : séparateur des champs, coda
+123 H ### L38 · Connexion SUPER PDP et annuaire
+125 0 **S080** (source non officielle) · CGI, art. 1737, III et IV bis, et 1788 D, décret n° 2022-1299 et les dates de la
+127 H ### L42 · Livre de police et rachats
+129 0 **S087** · Code pénal, R. 321-1 à R. 321-12, R. 633-1, R. 633-2 et R. 635-4 : déclaration d'un déménagement, inscri
+130 0 **S162** · Code de commerce, L. 834-1 et L. 834-6 (avant le 01/07/2025, CGI, art. 537), et CGI, ann. IV, art. 56 J 
+132 H ### L43 · Objets d'occasion et TVA sur la marge
+134 0 **S088** · BOI-TVA-SECT-90-20-20 : globalisation de la marge, prix d'achat d'un objet d'un lot hétérogène réputé ég
+136 H ### L45 · Guichet unique OSS
+138 0 **S035** · CIBS, L. 232-16 (ancien CGI, art. 258 A) : seuil de 10 000 € HT des ventes à distance dans l'Union et de
+140 H ### L46 · Inscription et vérification du cabinet
+142 0 **S232** · Décret n° 2012-432, art. 147, 148, 151, 151-2, 151-3, 154, 4°, 163 et 168 ; arrêté qui agrée la norme pr
+144 H ### L47 · Équipe du cabinet
+146 0 **S228** (source non officielle) · Code monétaire et financier, L. 561-12 (Légifrance), et règlement (UE) 2024/1624
+148 H ### L54 · Plan comptable, tiers et journaux (M02)
+150 0 **S082** · Règlement ANC n° 2014-03 (plan comptable général) à jour (anc.gouv.fr, Légifrance) : chaque article cité
+152 H ### L68 · Approbation et dépôt au greffe (M16)
+154 0 **S229** · Code de commerce, L. 223-26, L. 223-27, L. 223-31, L. 225-100, L. 227-1 et L. 227-9 : délai d'approbatio
+155 0 **S230** · Code de commerce, R. 221-3 (procès-verbaux d'une SNC ; R. 223-24 pour une SARL, R. 225-106 pour une SA) 
+157 H ### L71 · Social et paie (M19)
+159 0 **S220** · Code de la sécurité sociale, R. 133-14 et R. 243-6 (Légifrance), et net-entreprises.fr : la DSN se dépos
+161 H ### L72 · Juridique des sociétés (M20)
+163 0 **S223** · CGI, art. 117 quater, 242 ter et 1671 C, et ann. III, art. 49 D : IFU au plus tard le 15 février ; le dé
+164 0 **S224** (source non officielle) · Code de la sécurité sociale, L. 131-6 et L. 136-3 (Légifrance), et notice des re
+166 H ### L80 · Données personnelles et conservation
+168 0 **S170** · RGPD (règlement (UE) 2016/679), art. 5, 12, 14, 15, 17 à 21, 28, 30, 33, 37 et 87, et décision d'exécuti
+170 H ### L82 · Intégrations externes
+172 0 **S268** · Code de commerce, L. 441-9, I, et L. 441-10 : un paiement est-il réalisé quand les fonds sont à la dispo
+173 0 **S282** · Code monétaire et financier, L. 314-1, III, 7°, et L. 521-2, et directive (UE) 2015/2366, art. 3, j : PI
+174 0 **S283** · Code monétaire et financier, L. 112-12, et directive (UE) 2015/2366, art. 62, § 4 : aucun frais pour l'u
+175 0 **S284** · Code monétaire et financier, L. 133-24, et CNIL, délibération n° 2018-303, art. 4.2 : contestation sous 
+176 0 **S257** · Conditions de Stripe Connect, un contrat et non une loi, dont la seule source est Stripe (stripe.com, co
+178 H ### L83 · Abonnements
+180 0 **S156** · CGI, art. 259, 1°, 294 et 296, ou leurs articles du CIBS, et BOI-TVA-GEO-20-40 dans sa dernière version 
+181 0 **S158** · CGI, art. 289, I, 1, a et c, ou leurs articles du CIBS, et BOI-TVA-DECLA-30-20-10-10, § 120 : une factur
+182 0 **S159** · CGI, ann. II, art. 242 nonies A, ou l'article qui le reprend au 01/01/2027, et code de commerce, L. 441-
+183 0 **S169** · Code civil, art. 1119, 1127-1 à 1127-3, 1165, 1171, 1211, 1219, 1220, 1224 à 1226 et 1229 ; code de comm
+185 H ### L84 · Administration de l'éditeur
+187 0 **S167** · Directive (UE) 2022/2555 (NIS 2), art. 2 et 3 (EUR-Lex), et loi relative à la résilience des infrastruct
+189 H ### L88 · Mise en ligne et démonstration publique
+191 0 **S276** (source non officielle) · Loi n° 2004-575 du 21/06/2004, art. 1-1 et 19, dans leur version en vigueur (l'a
+193 H ### Comptabilité de la société (lot à créer au plan)
+195 0 **S089** · Code de commerce, D. 123-200, version en vigueur : seuils de la catégorie de la société pour ses comptes
+196 0 **S067** · Code de commerce, L. 123-12, L. 123-19, L. 123-25 à L. 123-28, R. 123-203, R. 123-204 et R. 123-208 (Lég
+198 H ### Méthodes du cabinet (lots L47, L55, L57, L63 et L69)
+200 0 **W22-1** (source non officielle) · Arrêté du 30/05/2024 portant agrément de la norme professionnelle de management
+201 0 **W22-2** · Décret n° 2012-432, art. 150 (rédaction du décret n° 2022-1732) et 151, sur Légifrance, et arrêté qui a
+202 0 **W22-3** · CGI, art. 271, II, 1, a, relu avec le CIBS : déduction de la TVA subordonnée à la facture. Règle : `met
+#### methodes-du-cabinet.md (58 lignes non vides)
+9 H # Méthodes du cabinet
+11 P Suite de « Équipe et dossiers du cabinet » (`equipe-du-cabinet.md`), mise à part le 20/12/
+13 H ## Décisions de l'éditeur
+15 0 Règles communes des méthodes :
+16   1 Les méthodes du cabinet (modèles d'écritures, règles d'affectation, réglage des 
+17   1 Seul le propriétaire du cabinet les crée, les change, les désactive et les réact
+18   1 Chaque changement d'une méthode crée une version datée, en ajout seul, la précéd
+19   1 Une méthode changée, désactivée ou réactivée ne touche ni une écriture enregistr
+20   1 Chaque geste sur une méthode (créer, changer, désactiver, réactiver, changer l'o
+21   1 Les modèles d'écritures et les règles d'affectation ne valent que dans la compta
+22 0 Modèles d'écritures :
+23   1 Un modèle porte un nom (100 caractères au plus), un libellé d'écriture (100 au p
+24   1 Dans « Écritures » d'un dossier, « Depuis un modèle », pour les rôles qui saisis
+25   1 Un modèle ne crée d'écriture qu'à son application, une date à la fois : aucune é
+26 0 Règles d'affectation :
+27   1 Une règle porte un nom (100 caractères au plus), son rang, ses conditions, toute
+28   1 Une règle ne propose jamais de TVA : une opération qui en porte une déductible p
+29   1 Une règle ne crée rien : dans « Banque » d'un dossier, pour une opération à affe
+30   1 « Valider », seule ou dans « Valider les [n] propositions prêtes », par un rôle 
+31   1 Règles du dossier : le chef de mission et le signataire d'un dossier règlent cel
+32 0 Réglage des cycles de révision :
+33   1 Le réglage du cabinet part de celui de PILIQI, référentiel daté du site, ses rac
+34   1 Un cycle porte un nom (60 caractères au plus), son rang, ses racines (numéros de
+35   1 Chaque contrôle de PILIQI (voir `comptabilite-cloture-banque-et-tresorerie.md`, 
+36   1 Le propriétaire règle aussi, datés, en ajout seul : le pourcentage de la revue a
+37   1 La révision d'un exercice suit la version du réglage en vigueur tant qu'aucun cy
+38 0 Seuil de signification d'un exercice :
+39   1 Facultatif, il se fixe par le chef de mission ou le signataire, dans « Contrôles
+40   1 Il ne change plus dès qu'une feuille de l'exercice est visée au niveau 2 : « Le 
+41 0 Feuille maîtresse d'un cycle :
+42   1 Chaque cycle d'un exercice révisé a sa feuille maîtresse, page du dossier ouvert
+43   1 Tant qu'un visa ne la fige pas, ses soldes se lisent à l'ouverture de la page, é
+44   1 État d'une ligne : un compte des classes 1 à 5 est « À justifier » quand son sol
+45   1 La revue analytique de l'exercice réunit les lignes des classes 6 et 7 de toutes
+46   1 Un contrôle du cycle en anomalie s'explique par écrit sur la feuille ; une dilig
+47   1 Une feuille sans aucune ligne est « Sans objet » et ne se vise pas (décision de 
+48 0 Visas de la révision :
+49   1 Niveau 1, par le collaborateur comptable, quand aucune ligne n'est « À justifier
+50   1 Un niveau se vise par le titulaire de son rôle dans le dossier ; sans titulaire,
+51   1 Chaque visa porte son jeton unique et s'inscrit au journal d'audit du cabinet et
+52   1 Une feuille visée dont un solde lu diffère de sa dernière version, ou dont un co
+53   1 Le chef de mission ou le signataire rouvre une feuille visée avec un motif écrit
+54   1 Quand la lettre de mission signée du dossier prévoit la présentation des comptes
+55   1 Dans la vue miroir de « Mon cabinet », le client lié lit de la révision ses feui
+56 0 Modèles de lettres de mission :
+57   1 Le cabinet a un ou plusieurs modèles, chacun avec un nom (100 caractères au plus
+58   1 Pour la présentation des comptes, le modèle porte aussi, chacune en rubrique, le
+59   1 PILIQI ne remplit que ce que le dossier sait (identité du cabinet, son inscripti
+60   1 « Préparer la lettre », par le chef de mission ou le signataire, fait choisir un
+61   1 Une nouvelle version d'une lettre part de la précédente ; « Repartir du modèle »
+#### missions-du-cabinet.md (47 lignes non vides)
+9 H # Autres missions du cabinet
+11 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+13 H ## Décisions de l'éditeur
+15 0 Missions d'un dossier (décision de Claude) : les onglets « Paie et DSN », « Juridique » et « Conseil et IS » d'un d
+16   1 Une mission juridique ou de conseil, dans une lettre qui ne prévoit auprès du mê
+17   1 PILIQI ne paie aucune dette du client : un paiement de cotisations ou d'impôt qu
+18 0 Où vivent la paie et la vie sociale (décision de Claude, option recommandée) : les faits de la société (pièces de p
+19 0 Paie (décision de Claude, option recommandée) : PILIQI ne calcule aucun bulletin et n'en remet aucun à un salarié ;
+20   1 Pour chaque mois et chaque établissement employeur, un établissement de la socié
+21   1 Déposent : le propriétaire, l'expert-comptable déclaré sous le partage « paie » 
+22   1 L'écriture de paie se saisit au brouillard depuis le journal de paie, sa pièce, 
+23   1 Les variables du mois se demandent et se reçoivent par un échange « Paie » (voir
+24   1 Côté société, la paie se lit comme le dit « Comptes et équipe » ; l'expert-compt
+25   1 Les pièces de paie se gardent dix ans, le double des bulletins jamais moins de c
+26   1 PILIQI ne lit, n'extrait, n'affiche ni ne cherche jamais le numéro de sécurité s
+27 0 DSN (décision de Claude) : la DSN d'un mois est due le 5 du mois suivant pour un employeur d'au moins cinquante sal
+28   1 Chaque DSN d'un mois et d'un établissement employeur est « à déposer », « déposé
+29   1 Un dépôt fait hors de PILIQI se note avec sa date et son compte rendu par le pro
+30   1 Les organismes prélèvent les cotisations et le prélèvement à la source sur le co
+31   1 Le canal par lequel une DSN partirait de PILIQI attend l'éditeur : tant qu'il n'
+32 0 Approbation des comptes et décisions des associés (décision de Claude) : le délai d'approbation est de six mois apr
+33   1 Sur la société se tiennent ses associés (nom, titres, pourcentage) et ses réglag
+34   1 PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal (
+35   1 Le délai passé sans décision déposée ni, pour l'associé unique dirigeant, dépôt 
+36   1 Les formalités (dépôt des comptes, bénéficiaires effectifs, modifications) se fo
+37 0 Dividendes (décision de Claude) : l'affectation du résultat, notée avec la décision, propose d'abord la dotation à 
+38   1 États : « décidée », « payée le JJ/MM » pour chaque associé, « 2777 déposée le J
+39   1 Chaque paiement à une personne physique domiciliée en France fait rappeler, dans
+40   1 PILIQI ne calcule ni le prélèvement ni les prélèvements sociaux : il note les mo
+41   1 Pour un dirigeant travailleur indépendant (gérant majoritaire de SARL, associé d
+42   1 L'écriture d'affectation et de distribution se saisit dans la comptabilité, la d
+43 0 Impôt sur les sociétés (décision de Claude) : l'estimation de l'impôt et de ses acomptes est un travail du comptabl
+44   1 Les acomptes sont ceux que le cabinet a calculés sur le dernier exercice clos, l
+45   1 Le chef de mission ou le signataire remet l'estimation ; une estimation remise n
+46 0 Foyer fiscal d'un dirigeant (décision de Claude ; ce que tient son dossier : décision de Claude, option recommandée
+47   1 Il ne tient que des pièces, des notes et des échéances (déclaration de revenus, 
+48 0 Conseil, missions particulières et déclarations complémentaires (décision de Claude, option recommandée) : « Consei
+49 0 Lecture d'« Associés et dividendes » (décision de Claude, option recommandée) : la page « Associés et dividendes » 
+50 0 Le menu de l'espace du cabinet a, après « Portefeuille », une entrée « Juridique », la même pour chaque membre : sa
+#### nouveau-piliqi.md (38 lignes non vides)
+6 H # Le nouveau PILIQI : la maquette et le cahier
+8 P Décisions de l'éditeur sur la conception de PILIQI : ce fichier se lit en entier avant tou
+10 H ## La maquette, le cahier et le code
+12 0 Le nouveau PILIQI : ses écrans se conçoivent d'abord dans la maquette, puis se codent d'après elle, pour toujours :
+13 0 La maquette ne sert qu'aux écrans :
+14   1 elle montre les écrans de tout PILIQI, de A à Z, avec des données fictives fixes
+15   1 sa base dans le navigateur s'arrête : elle ne s'étend plus et reste telle qu'ell
+16   1 les règles s'écrivent une seule fois, dans `.claude/rules/` de la branche du cod
+17   1 le travail du plan comptable sur la base de la maquette (branche `claude/sauvega
+18 0 La maquette se complète avant le code : pour chaque partie de PILIQI, une étude de ce qui manque pour qu'elle soit 
+19   1 Exception, l'espace du cabinet : ses écrans, la partie comptable, se modernisent
+20   1 Un défaut trouvé sur un écran existant (mention fausse, contradiction avec une r
+21   1 Pour la comptabilité, celle de chaque société (étape 5) comme la production comp
+22   1 L'étude note aussi, dans le dossier `cahier/9-site-public/`, ce que le site publ
+23   1 Avant et après : sur chaque page de revue, tout écran qui touche un écran exista
+24   1 Une question à l'éditeur née de l'étude se pose avec les images qu'elle change, 
+25   1 Organisation (décision de Claude) : les parties sont les 26 de `maquette-et-cahi
+26 0 Chaque lot du code relit, à son début, l'étude de sa partie et les lois en vigueur à cette date (décision de Claude
+27 0 Le site public de PILIQI (accueil, ce que fait PILIQI et pour qui, abonnements, sécurité et conformité, aide, Menti
+28 0 La maquette est aussi la démonstration publique de PILIQI (`demonstration.md`).
+29 0 La maquette et le cahier des charges se travaillent dans le dossier `maquette-et-cahier/` de la branche `claude/sau
+30 0 Documents de travail du code (décision de Claude) : la base de données du cahier (`cahier/2-base-de-donnees/`, un f
+31 0 Relevé des lots : avant « commence à créer le code », un relevé des lots (`cahier/5-plan-de-construction.md`, parti
+32 0 Le plan de construction part du code existant de PILIQI, là où il s'est arrêté, jamais d'un projet vide : ce qui es
+33 0 Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code ». Le code suit alors le plan, 
+34 0 Ordre de priorité (décision de Claude) : le protocole de rigueur prime sur tout (semis supprimé, une seule migratio
+35 0 Menus des images de la maquette (décision de Claude, option recommandée) : le menu complet de chaque sorte de compt
+36 0 Zéro erreur : le zéro erreur vaut pour le code, pas pour la maquette ; le code se prévoit pour le vrai logiciel et 
+37 0 Site public : il n'a ni droits ni rôles à montrer, seulement des textes, les formules d'abonnement et la présentati
+38 0 Site public, la loi : la présentation dit que PILIQI est fondé sur les lois et les règles en vigueur et qu'il les s
+39 0 Site public, tout PILIQI : le site présente tout ce que les sociétés font dans PILIQI, chaque fonction reliée aux a
+40 0 Site public, aspect et comparaison : le site est très moderne, rapide et beau ; Claude étudie les sites et les logi
+41 0 Fonctions écartées : ne se font pas et ne se reproposent pas les fonctions QL12 à QL15 et QL17 à QL26 de l'étude de
+#### organisation-du-travail.md (49 lignes non vides)
+7 H # Organisation du travail
+9 P Décisions de l'éditeur sur la façon de mener le projet : ce fichier se lit en entier au dé
+11 H ## Détail des points 3, 8 et 9 du protocole de rigueur
+13 P Ces règles ont la priorité du protocole de rigueur.
+15 0 Avant le commit, seuls Pint (`vendor/bin/pint --dirty --format agent`) et Larastan (`vendor/bin/phpstan analyse --n
+16 0 Chaque lot relit la CI de la tête poussée (toutes ses courses) à son début et avant son commit ; rouge à cause du c
+17 0 Avant la mise en production, l'échec de la tâche « Audit des dépendances » ne se répare pas et ne bloque rien : le 
+18 0 Psalm au niveau 1, la couverture et les tests de mutation passent une seule fois, à l'étape 15.
+19 0 Quand un geste demande une action sur le poste de l'éditeur (`git pull`, une commande), Claude demande la sortie de
+20 0 Modèles des agents (paramètres `model` et `effort` de chaque agent) : planification et architecture de chaque nouve
+21 0 Le plan couvre tout, de la façon la plus performante, assez précis pour que Sonnet le code sans erreur, et strict s
+22 0 Démonstrations (montrer PILIQI qui tourne) : seulement à la demande de l'éditeur.
+23 0 Ultracode et l'outil Workflow : désactivés.
+25 H ## Lots
+27 0 Claude fait mieux que ce qui lui est demandé, parfaitement, et dit à l'éditeur quand il se trompe, en droit comme e
+28 0 Un ordre d'arrêt de l'éditeur tient jusqu'à son ordre de reprise : aucun lot, aucun agent ni aucune course ne se re
+29 0 Le travail d'une autre session s'annule par `git revert`, jamais par une poussée forcée.
+30 0 Avant de dire qu'une fonctionnalité est finie, Claude répond à ces douze questions, que posent aussi les relectures
+31 0 Une explication ne remplace jamais un test : Claude cherche le chemin testable (concurrence sous PostgreSQL, appel 
+32 0 Un défaut se corrige à sa source, pour toujours et partout où il existe (tous les calculs, toutes les pages, tous l
+33 0 Un lot fait le moins de commits possible : en général un commit pour son travail, puis celui de la correction des r
+34 0 Les archives d'audits externes que remet l'éditeur se lisent en entier ; chaque constat se vérifie sur le code, et 
+35 0 Après chaque lot, un agent neuf relit à froid la note de reprise, pour y trouver ce qui manque ou ce qui est faux.
+37 H ## Décisions de l'éditeur
+39 0 Règles légales et réglementaires : chaque point reçoit une décision de Claude, que PILIQI applique sans attendre.
+40   1 La décision s'écrit dans l'onglet « À faire vérifier par un professionnel » du d
+41   1 Aucun code, écran, mention ni règle n'attend l'avis d'un expert-comptable ou d'u
+42   1 Une réponse d'un professionnel écrite dans cet onglet, même après la mise en pro
+44 H ## Notes de pilotage, reprise et sauvegardes
+46 0 Les notes de pilotage (reprise, cahiers des lots, installation de la machine) sont sur la branche `claude/pilotage-
+47 0 Rien ne reste seulement sur la machine : à la fin de chaque tour, après chaque cahier, chaque étape d'un lot et cha
+48 0 La note de reprise dit l'état actuel : pour chaque lot en cours, sa branche de sauvegarde et son étape, les lots en
+50 H ## Règles rangées par partie
+52 0 Avant le premier lot du code, chaque partie précise du logiciel, espace par espace (dans l'espace du cabinet : Doss
+54 H ## Fichiers sans historique
+56 0 Chaque fichier (règles, `CLAUDE.md`, feuille de route, note de reprise, notes, études et documents de travail) dit 
+57 0 Marques : une règle sans marque se tient comme une décision de l'éditeur. Une décision de Claude porte « (décision 
+59 H ## Questions et comptes rendus
+61 0 Une question à l'éditeur ne bloque jamais le travail : Claude la pose dans son message, sans fenêtre qui attend la 
+62 0 L'éditeur n'est jamais obligé de répondre : chaque question porte la recommandation de Claude, l'option a ; sans ré
+63 0 Une question à l'éditeur n'emploie aucune formulation ambiguë : elle nomme la situation exacte qu'elle vise (un com
+64 0 Chaque compte rendu d'un lot poussé, et chaque message qui annonce un changement que l'éditeur peut essayer, se ter
+65   1 Tant que le code n'a pas commencé, un changement de la maquette, republié au mêm
+#### outillage.md (77 lignes non vides)
+17 H # Outillage
+19 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+21 H ## Décisions de l'éditeur
+23 0 Outillage : aucun paquet inutilisé.
+24   1 Ajout de paquets :
+30   1 Aucun outil Node (Vite, Tailwind) tant qu'aucun thème d'écran personnalisé n'exi
+31   1 Tests : PHPUnit pour les tests Feature et Unit, Pest seulement pour les tests en
+32   1 Chaque lot écrit d'abord ses tests, d'après les règles et l'étude du lot, leurs 
+33   1 Licence propriétaire.
+34   1 Extensions PHP gd, openssl, pdo_pgsql, sodium (signatures Ed25519 des journaux c
+35   1 Programmes du système : qpdf, qui lit les PDF reçus (son absence se dit d'entrée
+36   1 Poste de l'éditeur sous Windows (XAMPP) : aucun code ni aucune commande n'y exig
+38   1 Domaines réservés : en production, le site réel refuse les adresses sur un domai
+39   1 PHP 8.5 et PostgreSQL 18 en production, en développement et pour les tests, aucu
+40   1 Collation : la base PostgreSQL est en UTF8 avec la collation déterministe C.UTF-
+41   1 Instants et jours :
+45   1 Heure des territoires :
+49   1 Codes d'activité : une table du site (référentiel, sans société) tient, versionn
+53   1 Référentiels du site (décision de Claude) : comme la table des codes d'activité,
+61   1 Heure répétée : le journal des événements et le journal d'audit ajoutent « (heur
+63   1 Planificateur : il suit l'heure de Paris, sans tâche quotidienne entre 2 h et 3 
+64   1 Le contenu signé garde ses dates avec le décalage de leur calendrier et son horo
+65   1 Tests sans hasard ni heure réelle :
+68   1 Horloge des serveurs : chaque serveur qui écrit au registre fiscal est à l'heure
+69   1 Paquets : au premier lot du code (L01), chaque paquet passe à sa dernière versio
+70   1 Une CI rouge ne se répare que si elle vient du code de PILIQI : la faille d'un p
+71   1 Dependabot est arrêté (`open-pull-requests-limit: 0`). À la mise en production, 
+72   1 La CI tourne une seule fois par envoi (`push`, jamais `pull_request`).
+73   1 Avant la mise en production : hébergement en France, chez Scaleway (Scaleway SAS
+74   1 Le site public le dit pour rassurer les sociétés : « Vos données et leurs sauveg
+75   1 Aucune action manuelle à retenir pour la production : tout ce qui doit être fait
+76   1 Réversibilité : à la demande de départ d'une société ou d'un cabinet, PILIQI liv
+77   1 Les mentions des factures citent les articles du CIBS depuis le 01/01/2027 (ordo
+78 0 Reprise après une panne et état du service (décision de Claude, option recommandée) : une heure de données perdues 
+79   1 Pas de page de l'état du service pour l'instant, ni de serveur à part pour elle.
+80   1 Ni lien « État du service » au pied du site public, ni écriture d'un incident da
+#### paiements-et-avoirs.md (88 lignes non vides)
+8 H # Paiements et avoirs, demandes répétées
+10 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+12 H ## Décisions de l'éditeur
+14 0 Paiements et avoirs : le montant d'un paiement est égal au total imputé sur les factures, ou sur le reçu d'un acomp
+15   1 Modes de règlement :
+25   1 Espèces (décision de Claude) :
+30   1 Qui encaisse :
+32   1 Paiement en ligne (étape 11) :
+41   1 Acompte :
+49   1 Crédit d'avoir :
+52   1 Correction d'un paiement :
+58   1 Retours et remboursements :
+68   1 Bon d'avoir :
+73   1 Facture en retard :
+77   1 Retenue de garantie (établissement « Chantiers ») :
+81   1 Dépôts de garantie (établissement « Location » ; part gardée pour une facture : 
+91 0 Demandes répétées : leurs règles et la liste des gestes qui portent un jeton unique sont dans `demandes-repetees.md
+#### prix-et-tva-des-achats.md (24 lignes non vides)
+8 H # Prix et TVA des achats
+10 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+12 H ## Décisions de l'éditeur
+14 0 Achats
+15   1 Un achat garde les montants qu'écrit la facture du fournisseur, seule TVA factur
+16   1 PILIQI propose le HT de chaque ligne (quantité × PU HT, remise déduite, arrondi 
+17   1 Un achat importé d'une facture électronique prend ses totaux de la facture, sans
+18   1 PILIQI accepte ces montants sans rien demander jusqu'à 0,02 € d'écart par ligne 
+19   1 Au-delà, une confirmation, inscrite au journal d'audit, marque le document « TVA
+20   1 La TVA du taux se répartit sur ses lignes par cumul, l'écart avec le calcul de P
+21   1 « Escompte déduit sur la facture » : un escompte que la facture du fournisseur a
+22   1 Échéance et paiement d'un achat : une facture d'achat porte, facultative, la dat
+23   1 En franchise en base, au remboursement forfaitaire agricole et en activité exoné
+24   1 Un avoir fournisseur garde de même les montants de la note d'avoir du fournisseu
+26   1 Une TVA autoliquidée que PILIQI ne sait pas calculer se saisit à la main, avec l
+27   1 Une facture d'un fournisseur d'un autre État membre de l'Union qui porte la TVA 
+#### prix-et-tva.md (142 lignes non vides)
+11 H # Prix et TVA des ventes
+13 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+15 H ## Façon de travailler
+17 0 Lois fiscales : tout code de fiscalité, de finances ou de TVA suit les lois en vigueur, cherchées sur Internet (Lég
+18   1 Une loi à venir déjà publiée s'applique d'elle-même à sa date (table datée).
+20 H ## Décisions de l'éditeur
+22 0 Prix et TVA des ventes : seul le prix de vente TTC est un prix arrondi ; il s'arrondit quand la facture d'achat ou 
+23   1 Le prix TTC d'un article fabriqué ou préparé par l'entreprise se saisit sur sa f
+24   1 Arrondi du prix de vente
+39   1 Taux de TVA
+67   1 Remises et prix dérogatoires
+74   1 Calcul d'une vente
+93   1 PU HT enregistré
+97   1 PU HT affiché
+105   1 Retours et avoirs
+112   1 Acomptes
+123   1 Factures de situation, retenue de garantie et acomptes d'un chantier : voir « Hé
+124   1 Biens et services
+129   1 Ventes exonérées et franchise
+140   1 Sommes hors vente
+143   1 TVA sur la marge (biens d'occasion) : voir « TVA sur la marge » (`tva-sur-la-mar
+144   1 Sommes enregistrées
+#### production-comptable-du-cabinet.md (36 lignes non vides)
+9 H # Production comptable du cabinet
+11 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+13 H ## Décisions de l'éditeur
+15 0 Comptabilité d'un dossier du cabinet (suite de « Le cabinet hors des établissements de son client », voir « Cabinet
+16   1 Le cabinet tient dans le dossier la comptabilité d'un client non lié et, pour un
+17   1 Cette comptabilité suit le même code et les mêmes règles que celle de la société
+18   1 Son plan de comptes est le plan standard du cabinet, que son propriétaire règle 
+20   1 Chacun de ses mois se fige pour toujours, comme ceux de la société, d'un geste d
+21   1 Le nom d'un compte auxiliaire du dossier (`CompAuxLib`) est celui qu'écrit sa de
+22   1 Elle se garde dix ans à compter de la clôture de l'exercice qu'elle concerne (éc
+23 0 « Tenue par mon cabinet » (décision de Claude, option recommandée) :
+24   1 Chaque document de PILIQI que le lien ouvre donne, dans « Pièces » du dossier, u
+25   1 Le FEC de l'exercice passe, avant sa remise, les contrôles du FEC de la société 
+26 0 FEC d'un dossier : il suit le tableau de l'article A. 47 A-1 du LPF qui convient au client : les dix-huit champs po
+27 0 « Recettes et dépenses » d'un dossier au régime de la déclaration contrôlée est un outil du cabinet pour préparer l
+28 0 Honoraires du cabinet (décision de Claude, option recommandée) : la page « Honoraires à facturer » de l'espace du c
+29   1 La facture d'honoraires est une facture ordinaire de cet établissement (voir « C
+30   1 Un cabinet qui prélève ses honoraires le fait hors de PILIQI, par sa banque : PI
+31 0 Échéances d'un dossier (décision de Claude) : chaque dossier a ses échéances fiscales et juridiques, nées à la créa
+32   1 Chacune est « à faire », « faite » (liée à la déclaration acceptée, copiée ou no
+33   1 Passée sans dépôt, elle entre dans l'« À faire » du chef de mission du dossier, 
+34   1 Règles légales : liasse et déclaration de résultat de l'impôt sur les sociétés d
+35 0 Livrables de fin d'exercice (décision de Claude) :
+36   1 Ordre : les comptes arrêtés (voir `comptabilite-cloture-banque-et-tresorerie.md`
+37   1 « Remettre au client », par le chef de mission ou le signataire, copie dans la s
+38   1 En « Tenue par mon cabinet », les comptes annuels et la liasse remis deviennent 
+39   1 PILIQI ne dépose ni la liasse, ni la déclaration de résultats, ni les comptes au
+#### prorata-et-credit-de-tva.md (46 lignes non vides)
+6 H # Prorata et crédit de TVA
+8 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+10 H ## Décisions de l'éditeur
+12 0 Société mixte : prorata de déduction (bases dont la TVA est devenue exigible, arrondi par excès et prévisionnel de 
+13   1 Est mixte une société au réel normal ou au régime simplifié agricole qui a décla
+14   1 Chaque ligne de ses charges dit à quelles ventes elle sert : aux ventes taxées (
+15   1 Le prorata d'une année civile est le rapport de deux sommes en centimes, sur les
+16   1 Le prorata est le rapport de ses deux sommes, arrondi par excès au centième (dir
+17   1 En cours d'année, une ligne prend le prorata de l'année précédente ; sans lui (p
+18   1 L'année finie, le prorata définitif se calcule ; qui valide les charges le confi
+19   1 L'option de L. 223-15 et les secteurs distincts de L. 223-16 et suivants ne sont
+20   1 Le prorata, le prévisionnel, la marque « mixte » et la TVA déductible d'une lign
+21   1 Le prorata, son prévisionnel, ses confirmations et ses régularisations sont des 
+22   1 Chaque immobilisation d'une société mixte, ligne de charge cochée « Immobilisati
+23 0 Report du crédit de TVA
+24   1 Au réel normal, le crédit de TVA se reporte.
+25   1 Pour chaque période (le mois, ou le trimestre civil au trimestriel, ses trois mo
+26   1 Le crédit reporté d'une période (ligne 22 de sa CA3) est la ligne 27 de la CA3 d
+27   1 La réelle et l'estimation ont chacune leur chaîne, en centimes, sans jamais reca
+28   1 L'estimation d'une période se montre dès qu'elle change son résultat, par ses ch
+29   1 La chaîne part de la période de l'arrivée de la société dans PILIQI (le jour de 
+30   1 Au trimestriel, le résultat d'un trimestre compte toujours ses trois mois (ceux 
+31   1 Le report du crédit ne se montre que sur une TVA qui compte toute la société (to
+32   1 Une demande de remboursement (ligne 26) sort son montant de la chaîne du report,
+33   1 La part d'un remboursement refusée pour irrecevabilité de la demande en la forme
+34   1 Seuil d'une demande, au réel normal (CGI, ann. II, art. 242-0 C ; notice 3310-CA
+35   1 Au choix d'un régime sans TVA, la fenêtre du choix dit, sans montant, que le cré
+36 0 Crédit de TVA de départ
+37   1 La société indique le crédit de TVA de l'une de ses déclarations déposées, pour 
+38   1 Un solde positif est refusé : « Une TVA à payer de votre déclaration a été payée
+39   1 La déclaration la plus récente de la cadence du régime en vigueur à sa période s
+40   1 Une société à l'exercice décalé (voir « TVA exigible et régimes de TVA », « Fin 
+41   1 Tant qu'aucune n'est indiquée, la TVA est une estimation sans crédit déclaré, et
+42   1 L'indiquent et le changent le propriétaire et le comptable qui voit la TVA de la
+43   1 Le comptable le confirme ou le corrige avec un motif obligatoire, et ce qu'il sa
+44   1 Quand la comptabilité du cabinet lié a la déclaration d'avant l'arrivée, PILIQI 
+45   1 Saisi par le propriétaire, il est « à vérifier par votre comptable » quand la so
+46   1 Chaque geste porte son jeton de demande répétée et s'inscrit au journal d'audit 
+47   1 Une société suspendue, résiliée, révoquée ou close ne fait plus que les consulte
+48   1 Une société membre d'un assujetti unique n'en a pas, le représentant du groupe d
+49   1 La période de l'arrivée, commencée avant PILIQI : la page TVA estime la seule pa
+#### regime-micro-et-reel.md (32 lignes non vides)
+6 H # Régime micro et régime réel
+8 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+10 H ## Décisions de l'éditeur
+12 0 Régime micro et régime réel d'une entreprise individuelle : tant qu'une entreprise individuelle est au régime micro
+13 0 Régime micro, exercice : l'exercice d'une entreprise individuelle au régime micro ou à la déclaration contrôlée est
+14 0 Régime micro, cumuls du plafond (décision de Claude, option recommandée) : au régime micro, PILIQI tient pour la so
+15   1 au micro-BIC, sur chaque document émis, à sa date, avoirs déduits (créances acqu
+16   1 au micro-BNC, un cumul : la base HT, dans la répartition des encaissements, de c
+17 0 Régime micro, plafonds, dans la liste datée des seuils (voir `developpement.md`, « Seuils datés ») : pour 2026 à 20
+18   1 une année dépasse quand un de ses cumuls excède son plafond, un cumul égal resta
+19   1 l'année du début d'activité se ramène à l'année : elle dépasse quand cumul × 365
+20 0 Régime micro, alertes : PILIQI ne change jamais le régime de lui-même et ne bloque rien, aucune vente ni aucun docu
+21   1 au premier dépassement d'une année, l'année d'avant restée dessous : « Le plafon
+22   1 au premier dépassement d'une année, l'année d'avant l'ayant dépassé : « [année −
+23   1 le 1er janvier de N, N-2 et N-1 ayant dépassé : « [N-2] et [N-1] ont dépassé le 
+24   1 l'aide dit que PILIQI ne voit pas les ventes faites hors de PILIQI, ni, au micro
+25 0 Régime réel, date d'effet (décision de Claude, option recommandée) : le régime réel prend effet un 1er janvier (BOI
+26 0 Régime réel, avant la date d'effet (décision de Claude, option recommandée) : PILIQI montre les livres du micro-ent
+27 0 Régime réel, ce qui se tient dès cette date (décision de Claude, option recommandée) :
+28   1 dans la Complète, la comptabilité générale de la société, la tenue de chaque exe
+29   1 dans les autres formules, chaque exercice est « Tenue hors de PILIQI » (voir « C
+30   1 les livres du micro-entrepreneur s'arrêtent la veille ; une date d'effet passée 
+31 0 Régime réel, déclaration contrôlée (BNC), dans un exercice « Tenue dans PILIQI » (décision de Claude, option recomm
+32 0 Retour au micro (décision de Claude, option recommandée) : le régime micro revient le 1er janvier qui suit une anné
+33   1 au 1er janvier, quand les ventes que PILIQI voit de l'année finie restent sous l
+34   1 le retour s'enregistre au 1er janvier, même passé ; le dernier exercice au réel 
+35   1 un exercice déjà ouvert pour l'année du retour garde ses écritures validées, lis
+#### societe-et-etablissements.md (104 lignes non vides)
+12 H # Société et établissements
+14 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+16 H ## Décisions de l'éditeur
+18 0 Société ou établissement suspendu, fermé, résilié ou révoqué : lecture seule (consultation et téléchargements), plu
+19   1 Clôtures, statuts, e-reporting des établissements et preuves d'exonération (preu
+20   1 Une société suspendue, résiliée ou révoquée met tous ses établissements en lectu
+21   1 Dans une société suspendue, résiliée ou révoquée, fermer un établissement reste 
+22   1 La société ferme elle-même un établissement et le rouvre elle-même (propriétaire
+25   1 La carte d'un établissement fermé dit « Fermé le JJ/MM/AAAA », le jour de la fin
+26   1 Seul le propriétaire cède un établissement (nom de l'établissement retapé, compa
+28   1 Une société et un établissement ne se suppriment jamais. Un SIRET réservé par un
+30 0 Établissements, toutes les entreprises de France :
+31   1 PILIQI parle d'établissements, jamais de magasins, partout : un établissement es
+32   1 Toute société, quel que soit son métier, fait tout dans ses établissements (vend
+33   1 Les deux types de société et les six activités d'un établissement couvrent toute
+34   1 Toute vente se fait dans un établissement : aucune facture ne s'émet depuis l'es
+36 0 Société et établissements : chaque société (un SIREN, un seul compte PILIQI) s'inscrit avec son seul propriétaire e
+37   1 Premier établissement :
+42   1 Création des autres établissements :
+49   1 Territoires :
+54   1 L'abonnement (étape 12) compte les établissements de toute société, cabinet d'ex
+56   1 Une société membre d'un assujetti unique (groupe TVA, art. L. 234-2 du CIBS) le 
+57   1 Régime de TVA obligatoire :
+62   1 Numéro d'identification TGCA : il est exigé avant la première vente d'un établis
+63   1 Rythme de la CA3 (voir « TVA exigible et régimes de TVA », « Rythme de la CA3 »)
+64   1 Identité et réglages communs :
+95   1 Établissements :
+99   1 SIREN : il ne change jamais.
+105   1 Un changement de SIRET (déménagement) se fait par la société, contrôlé au répert
+107   1 Une activité reprise par une autre société s'ouvre dans le compte de celle-ci, q
+110 0 Activités de l'établissement et limites connues : voir `activites-et-limites.md`, où ce fichier s'est partagé le 15
+#### tableau-de-bord.md (87 lignes non vides)
+7 H # Vendeurs et tableau de bord
+9 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+11 H ## Décisions de l'éditeur
+13 0 Vendeurs : les ventes sont faites par les responsables et les vendeurs, par un administrateur ou un observateur seu
+14   1 Un vendeur ne voit et n'encaisse que ses factures, sauf autorisation « voir cell
+15   1 Le relevé de caisse de chaque compte qui vend (« Fermer ma caisse ») sépare le T
+16   1 Le tableau de bord dit le rôle de la personne après « Bonjour », puis réunit, ca
+25   1 Le tableau de bord d'un établissement garde ses quatre chiffres clés et ses dix-
+32   1 Le tableau de bord est le seul endroit où se rassemble ce qui reste à faire, et 
+33   1 Le propriétaire y a les ventes et les encaissements de l'équipe à surveiller et,
+34   1 Les factures à encaisser y figurent avec leur nombre, leur restant dû, celles en
+37   1 Dans un établissement « Hébergement », « Chantiers » ou « Location », l'« À fair
+42   1 Dans l'espace d'administration, le propriétaire et chaque administrateur voient 
+43   1 Dans l'« À faire » de l'espace de la société, la carte « Achats à vérifier » mon
+44   1 Dans l'« À faire » de l'espace de la société, pour le propriétaire et l'administ
+45   1 Dans l'« À faire » de l'espace de la société, le propriétaire lit « Indiquez le 
+46   1 Dans l'« À faire » de l'espace de la société, au réel normal, qui y voit la TVA 
+47   1 Comptabilité de la société, dans l'« À faire » de son espace, jamais dans un éta
+50   1 Production du cabinet, dans l'« À faire » (décision de Claude) : au tableau de b
+51   1 Autres missions, dans l'« À faire » (décision de Claude) : chaque entrée s'arrêt
+54   1 Données personnelles, dans l'« À faire » (décision de Claude ; voir « Données pe
+58   1 L'« À faire » reçoit aussi les entrées du paiement d'une facture par un lien Str
+59   1 Abonnement, dans l'« À faire » de l'espace de la société, jamais dans un établis
+60   1 Éditeur, dans l'« À faire » de l'espace de la société, jamais dans un établissem
+61   1 Facture électronique (décision de Claude) :
+65   1 Le tableau de bord montre aussi, à qui voit les avoirs de l'établissement, les a
+68 0 Graphiques du tableau de bord : modèle « G1 + chiffres de G2 ».
+69   1 En tête des graphiques, quatre chiffres clés du mois en cours :
+74   1 Puis les filtres :
+79   1 Puis les cartes, deux colonnes sur grand écran, chacune avec son type, « Monter 
+81   1 Le dix-neuvième, « Écart des prix d'achat », n'existe que pour les établissement
+84   1 Les graphiques se montrent au propriétaire (espace de la société et panneau de c
+85   1 Le graphique de la TVA, comme son chiffre clé, ne se montre qu'au propriétaire e
+86   1 Les montants sont ceux des documents émis ou validés, en centimes, chaque opérat
+87   1 À l'ouverture, le navigateur reçoit en une seule lecture les totaux de tout ce q
+88   1 Les graphiques affichés, leur ordre, leur type et les filtres se retiennent en b
+89   1 Rapports exportables : aucun ; « Voir les chiffres » de chaque graphique se lit 
+90 0 Accueil de l'espace d'un cabinet d'expertise comptable : un bloc « Votre société », pour le propriétaire seul, dit 
+91   1 Dans un cabinet d'expertise comptable, les entrées de l'« À faire » de l'abonnem
+#### territoires-et-ventes-hors-de-france.md (114 lignes non vides)
+9 H # Territoires et ventes hors de France
+11 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+13 H ## Décisions de l'éditeur
+15 0 Territoires
+16   1 Territoires de la TVA : la métropole, Corse comprise, la Guadeloupe, la Martiniq
+17   1 Guyane et Mayotte : la TVA n'y existe pas ; un établissement de ces territoires 
+18   1 Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon : leurs établissement
+46 0 Ventes hors de France : les natures qui portent sur des biens ne se proposent et ne s'acceptent que dans un établis
+47   1 Natures d'opération
+69   1 Vente à distance dans l'Union (seuil apprécié sur deux années, comme l'impose la
+78   1 Un client établi hors de France reçoit ses devis, factures et avoirs en euros, s
+79   1 Documents de vente, page du lien d'un devis et e-mails aux clients sont en franç
+80   1 Preuves d'export et de livraison
+99   1 Détaxe
+114   1 État récapitulatif des ventes dans l'Union (décision de Claude) :
+#### tva-exigible-et-regimes.md (89 lignes non vides)
+8 H # TVA exigible et régimes de TVA
+10 P Décisions de l'éditeur : elles s'appliquent à tout le code ; une nouvelle décision de ce t
+12 H ## Décisions de l'éditeur
+14 0 TVA d'une période
+15   1 `TvaDeLaPeriode` est la seule fonction qui donne la TVA d'une période à tous les
+16   1 Elle additionne en centimes, dans le code, les montants enregistrés, chacun dans
+23   1 Un encaissement compte au mois de sa date de réception, pas de sa saisie (voir «
+24   1 Retard (décision de Claude, comme pour la correction d'une charge, voir « Charge
+30   1 Pour les ventes d'un établissement de PILIQI, la CA3 reprend la répartition des 
+31   1 Hors des territoires de la TVA : les territoires de la TVA sont la métropole, Co
+32   1 Réelle : TVA collectée des ventes nettes des avoirs (la TVA sur la marge telle q
+33   1 Estimée : avec aussi les charges à valider.
+34   1 Aucune TVA ne s'affiche en franchise en base, au remboursement forfaitaire agric
+36 0 Répartition des encaissements : une seule, gardée à chaque événement, pour la TVA exigible, sa base HT, la CA3, la 
+37   1 La TVA exigible d'un encaissement se calcule une fois, à son enregistrement, et 
+38   1 Parts d'un document, dans cet ordre : chaque taux de services au régime général,
+41   1 Après chaque événement (paiement, contre-passation, avoir, utilisation d'un créd
+45   1 Chaque événement garde, par part et par taux, la différence entre ce cumul et ce
+46   1 Seule la TVA des parts de services devient exigible ainsi ; celle des biens et d
+47   1 Avoir sur un document de services : la TVA déjà exigible diminue quand la contre
+48   1 Crédit resté au client : R est la part de l'avoir qui n'a pas pu s'imputer sur c
+52   1 Exemples, en euros :
+59 0 Régime de TVA daté
+60   1 Le régime de TVA, le rythme de la CA3 et l'option pour les débits s'enregistrent
+62   1 Le régime de TVA n'est exigé que pour vendre dans un établissement d'un territoi
+63   1 Page « TVA et TGCA » : quand la société a un établissement à Saint-Martin, la pa
+64   1 Régimes sans TVA (voir « Société et établissements ») : en franchise en base, au
+65   1 Au remboursement forfaitaire agricole, la page TVA ne montre que la liste des en
+66   1 Le choix du remboursement forfaitaire agricole et son aide préviennent que la ve
+67   1 Régime simplifié agricole : la TVA se calcule comme au réel, mois par mois, par 
+68   1 L'option pour les débits vaut pour tous les services de la société, de tous ses 
+69   1 Dates d'effet (décision de Claude) : chaque réglage daté prend la date que la lo
+73   1 Corriger une saisie (décision de Claude) : un réglage daté saisi par erreur s'an
+74   1 Confirmation (décision de Claude, option recommandée) : enregistrer un réglage f
+75   1 Pièce (décision de Claude, option recommandée) : un réglage daté peut porter une
+77 0 Rythme de la CA3
+78   1 Au réel normal, il se choisit dans les réglages fiscaux de la société, sans vale
+79   1 PILIQI compte ces seuils en HT, sur les ventes des seuls établissements de la so
+81   1 Le passage au mensuel est d'office, dès le mois du dépassement : la première CA3
+82   1 Quand les ventes que PILIQI voit franchissent un seuil, l'« À faire » le dit aus
+83   1 L'option pour le mensuel prend effet le premier jour du trimestre civil qui suit
+84   1 Une société au mensuel dont le chiffre d'affaires de l'année précédente n'excède
+86 0 Fin du régime simplifié
+87   1 PILIQI n'offre pas le régime simplifié d'imposition à la TVA, supprimé au 01/01/
+88   1 La dernière CA12 couvre 2026, du 01/01/2026, ou du jour de la création de la soc
+89   1 Exercice civil : la dernière CA12, celle de 2026, se dépose au plus tard le 04/0
+90   1 Exercice ouvert en 2026 et clos entre janvier et novembre 2027 : PILIQI enregist
+95   1 Jusqu'à cette clôture, la page TVA montre la TVA de chaque mois à titre d'inform
+96   1 PILIQI demande la date de clôture de l'exercice à toute société dont l'exercice 
+#### tva-sur-la-marge.md (42 lignes non vides)
+11 H # TVA sur la marge
+13 P Suite de « Prix et TVA des ventes » (`prix-et-tva.md`), partagée le 19/12/2026 pour rester
+15 H ## Décisions de l'éditeur
+17 0 Prix et TVA des ventes, suite :
+18   1 TVA sur la marge (biens d'occasion)
+#### vitesse-et-tables-de-totaux.md (93 lignes non vides)
+8 H # Vitesse et tables de totaux
+10 P Suite de « Développement » (`developpement.md`), partagée le 19/12/2026 pour rester sous 4
+12 H ## Vitesse
+14 0 Chaque geste de PILIQI est très rapide : aucun écran ne lit plus que ce qu'il montre.
+15   1 Aucune lecture ne charge toutes les lignes d'une table ni toute l'histoire d'une
+16   1 Graphiques, chiffres clés et résumés lisent des tables de totaux, jamais tous le
+17   1 Les clôtures (ticket Z, clôtures du mois et de l'exercice) gardent leurs propres
+18   1 Chaque table de totaux est une table d'établissement (`BelongsToEtablissement`, 
+19   1 La vérification d'intégrité de chaque nuit compare chaque total à ses documents 
+20   1 Le plan de chaque module dit les index de ses listes et de ses recherches, et se
+21   1 Tables de totaux des ventes, des achats et du stock (décision de Claude), écrite
+36   1 Tables de totaux et comptes de l'espace du cabinet (décision de Claude) :
+43   1 Échanges entre le comptable et la société (décision de Claude) : aucune table de
+49   1 « Ventes et achats » du comptable, dans le dossier comme dans l'espace de la soc
+55   1 Stock avancé : comptage, casse, import et cession (décision de Claude, option re
+61   1 Pièces et fournisseurs (décision de Claude) : aucune table de totaux, et aucune 
+68   1 Comptabilité de la société et comptabilité d'un dossier du cabinet (décision de 
+74   1 Paie et vie sociale de la société (décision de Claude) : `totaux_paie_mois` n'es
+77   1 Données personnelles (décision de Claude) : aucune table de totaux ; les effacem
+82   1 Paiement en ligne (voir « Intégrations et paiement en ligne ») (décision de Clau
+89   1 Abonnements (décision de Claude ; voir « Abonnements ») : aucune table de totaux
+94   1 Un graphique ou un chiffre clé ne lit que ses sources, pour la seule période aff
+95   1 Le registre des objets, la TVA sur la marge et le dépôt-vente lisent `totaux_sto
+96   1 Espace de l'éditeur (décision de Claude ; voir « Administration de l'éditeur ») 
+#### laravel-boost/laravel-boost.md (86 lignes non vides)
+5 H # Consignes de Laravel Boost
+7 P Laravel Boost a écrit le bloc ci-dessous, retouché à la main le 09/10/2026 : ni « Frontend
+9 P <laravel-boost-guidelines>
+10 P === foundation rules ===
+12 H # Laravel Boost Guidelines
+14 H ## Foundational Context
+16 P This application is a Laravel application running on PHP 8.5. Always use the APIs that mat
+18 P Before relying on a package's API, confirm its installed version:
+19 0 PHP packages: run `composer show --direct` to list direct dependencies with versions, or `composer show <vendor/pac
+21 H ## Skills Activation
+23 P This project has domain-specific skills available in `**/skills/**`. You MUST activate the
+25 H ## Conventions
+27 0 You must follow all existing code conventions used in this application. When creating or editing a file, check sibl
+28 0 Use descriptive names for variables and methods. For example, `isRegisteredForDiscounts`, not `discount()`.
+29 0 Check for existing components to reuse before writing a new one.
+31 H ## Verification Scripts
+33 0 Do not create verification scripts or tinker when tests cover that functionality and prove they work. Unit and feat
+35 H ## Application Structure & Architecture
+37 0 Stick to existing directory structure; don't create new base folders without approval.
+38 0 Do not change the application's dependencies without approval.
+40 H ## Documentation Files
+42 0 You must only create documentation files if explicitly requested by the user.
+44 P === boost rules ===
+46 H # Laravel Boost
+48 H ## Project Rules
+50 0 This project contains committed, area-grouped rules in `.ai/rules` when that directory exists, including path-scope
+52 H ## Artisan
+54 0 Run Artisan commands directly via the command line (e.g., `php artisan route:list`). Use `php artisan list` to disc
+55 0 Inspect routes with `php artisan route:list`. Filter with: `--method=GET`, `--name=users`, `--path=api`, `--except-
+56 0 Read configuration values using dot notation: `php artisan config:show app.name`, `php artisan config:show database
+58 H ## Tinker
+60 0 Execute PHP in app context for debugging and testing code. Do not create models without user approval, prefer tests
+61 0 Always use single quotes to prevent shell expansion: `php artisan tinker --execute 'Your::code();'`
+62   1 Double quotes for PHP strings inside: `php artisan tinker --execute 'User::where
+64 P === php rules ===
+66 H # PHP
+68 0 Always use curly braces for control structures, even for single-line bodies.
+69 0 Use PHP 8 constructor property promotion: `public function __construct(public GitHub $github) { }`. Do not leave em
+70 0 Use explicit return type declarations and type hints for all method parameters: `function isAccessible(User $user, 
+71 0 Use TitleCase for Enum keys: `FavoritePerson`, `BestLake`, `Monthly`.
+72 0 Prefer PHPDoc blocks over inline comments. Only add inline comments for exceptionally complex logic.
+73 0 Use array shape type definitions in PHPDoc blocks.
+75 P === deployments rules ===
+77 H # Deployment
+79 0 Laravel can be deployed using [Laravel Cloud](https://cloud.laravel.com/), which is the fastest way to deploy and s
+80 0 Activate the `deploying-to-cloud` skill whenever deploying to Laravel Cloud, configuring Cloud environments or reso
+82 P === tests rules ===
+84 H # Test Enforcement
+86 0 Add or update tests for behavior and logic changes when a test provides meaningful regression coverage.
+87 0 Pure copy, styling, and layout-only changes do not require new or updated tests.
+88 0 When test coverage applies, run the affected tests and ensure they pass.
+89 0 Test the changed behavior and its important failure modes, but do not add tests beyond them.
+90 0 Read the `testing-best-practices` skill before writing tests.
+92 P === laravel/core rules ===
+94 H # Do Things the Laravel Way
+96 0 Use `php artisan make:` commands to create new files (i.e. migrations, controllers, models, etc.). You can list ava
+97 0 If you're creating a generic PHP class, use `php artisan make:class`.
+98 0 Pass `--no-interaction` to all Artisan commands to ensure they work without user input. You should also pass the co
+100 H ### Model Creation
+102 0 When creating new models, create useful factories and seeders for them too. Ask the user if they need any other thi
+104 H ## APIs & Eloquent Resources
+106 0 For APIs, default to using Eloquent API Resources and API versioning unless existing API routes do not, then you sh
+108 H ## URL Generation
+110 0 When generating links to other pages, prefer named routes and the `route()` function.
+112 H ## Testing
+114 0 When creating models for tests, use the factories for the models. Check if the factory has custom states that can b
+115 0 Faker: Use methods such as `$this->faker->word()` or `fake()->randomDigit()`. Follow existing conventions whether t
+116 0 When creating tests, make use of `php artisan make:test [options] {name}` to create a feature test, and pass `--uni
+118 P === pint/core rules ===
+120 H # Laravel Pint Code Formatter
+122 0 If you have modified any PHP files, you must run `vendor/bin/pint --dirty --format agent` before finalizing changes
+123 0 Do not run `vendor/bin/pint --test --format agent`, simply run `vendor/bin/pint --format agent` to fix any formatti
+125 P === phpunit/core rules ===
+127 H # PHPUnit
+129 0 This project uses PHPUnit. Create tests with `php artisan make:test --phpunit {name}`.
+130 0 Do not include the test suite directory in `{name}`. Use `SomeFeatureTest`, not `Feature/SomeFeatureTest`.
+131 0 Read the `testing-best-practices` skill for guidance on coverage, naming, structure, dependency isolation, and revi
+133 H ## Running Tests
+135 0 Run the narrowest set of tests that covers the change. Pass a file path or `--filter=testName` to `php artisan test
+136 0 Rerun a test after each change to it.
+137 0 Run `vendor/bin/phpunit` to call the test runner directly. It accepts the same file path and `--filter=testName` ar
+139 P </laravel-boost-guidelines>

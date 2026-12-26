@@ -1,0 +1,594 @@
+{
+ "lot": "W29b",
+ "objet": "Page du lien d'inscription (étapes 4 et 5) : la frise passe de 6 à 5 étapes ; la confirmation n'a plus le bloc « Votre vente » ; l'index du module 2 suit (fiches L2 retirées, étapes renumérotées, légende de la transmission acceptée).",
+ "vague": "A",
+ "apres_le_lot": "W26 (commit de la maquette 9e5a6807) ; règles de W29 au commit 84734c3d. Chaque page se dessine une seule fois, avec tous les changements qui la touchent (travail/ecrans-vagues/vague-a.md).",
+ "copies_avant": "travail/W29-proprietaire-vend/avant/W29b/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante (elle a alors sa propre entrée, « variante à corriger ») ; sinon elle est figée et ne se touche pas (champ « figees » et « exclus »). Une copie « depart-… » ne se touche jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Aucune mention « Je vends moi-même ici » ne reste sur la page, ni dans son texte, ni dans sa bande, ni dans un attribut (bulle, aria-label, title).",
+  "La bande reçoit une nouvelle ligne « Changé » qui cite une des règles de la raison de l'entrée ; ligne proposée dans ligne_changee_proposee (elle ne cite jamais la case par son nom).",
+  "menu_cible est le menu attendu après le dessin, entrée par entrée (« #… » : titre de groupe) ; le pied « Règles fiscales … » n'y est pas compté.",
+  "Les textes de doit_disparaitre et doit_apparaitre se lisent dans le texte visible de la page (bande, scripts et styles ôtés) ; html_doit_contenir dans le HTML entier (bulle).",
+  "Chaque page changée se recapture : quatre images webp (clair et sombre, 1280 et 390), plus récentes que la page ; une page index n'a ni bande ni image.",
+  "Ne jamais écrire « magasin » ; aucune citation de règle ni de question hors de la bande."
+ ],
+ "nombres": {
+  "pages_vivantes": 13,
+  "variantes_a_corriger": 0,
+  "entrees": 13,
+  "variantes_figees": 0
+ },
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "W29b-C1",
+   "page": "L1-lien-aucun-etablissement",
+   "chemin": "images-module-2/L1-lien-aucun-etablissement.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 4 sur 6 » devient « Étape 4 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5 ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 4 sur 6"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C2",
+   "page": "L1-lien-avertissement",
+   "chemin": "images-module-2/L1-lien-avertissement.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 4 sur 6 » devient « Étape 4 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5 ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 4 sur 6"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C3",
+   "page": "L1-lien-code-refuse",
+   "chemin": "images-module-2/L1-lien-code-refuse.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 4 sur 6 » devient « Étape 4 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5 ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 4 sur 6"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C4",
+   "page": "L1-lien-diffusion-partielle",
+   "chemin": "images-module-2/L1-lien-diffusion-partielle.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 4 sur 6 » devient « Étape 4 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5 ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 4 sur 6"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C5",
+   "page": "L1-lien-etablissements",
+   "chemin": "images-module-2/L1-lien-etablissements.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 4 sur 6 » devient « Étape 4 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5 ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 4 sur 6"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C6",
+   "page": "L1-lien-nic-refuse",
+   "chemin": "images-module-2/L1-lien-nic-refuse.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 4 sur 6 » devient « Étape 4 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5 ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 4 sur 6"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C7",
+   "page": "L3-lien-case-non-cochee",
+   "chemin": "images-module-2/L3-lien-case-non-cochee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 6 sur 6 » devient « Étape 5 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire Établissements 5 Confirmation Étape 5 sur 5 ».",
+    "Confirmation : ôter le bloc « Votre vente » du récapitulatif (titre, « « Je vends moi-même ici » cochée ; décochée à la … » et son « Modifier ») ; les autres blocs gardent leur « Modifier ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 6 sur 6"
+    },
+    {
+     "texte": "« Je vends moi-même ici » cochée"
+    },
+    {
+     "texte": "décochée à la Cave du Quai"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire Établissements 5 Confirmation Étape 5 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C8",
+   "page": "L3-lien-confirmation",
+   "chemin": "images-module-2/L3-lien-confirmation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 6 sur 6 » devient « Étape 5 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire Établissements 5 Confirmation Étape 5 sur 5 ».",
+    "Confirmation : ôter le bloc « Votre vente » du récapitulatif (titre, « « Je vends moi-même ici » cochée ; décochée à la … » et son « Modifier ») ; les autres blocs gardent leur « Modifier ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 6 sur 6"
+    },
+    {
+     "texte": "« Je vends moi-même ici » cochée"
+    },
+    {
+     "texte": "décochée à la Cave du Quai"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire Établissements 5 Confirmation Étape 5 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C9",
+   "page": "L3-lien-trop-de-courriers",
+   "chemin": "images-module-2/L3-lien-trop-de-courriers.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 6 sur 6 » devient « Étape 5 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire Établissements 5 Confirmation Étape 5 sur 5 ».",
+    "Confirmation : ôter le bloc « Votre vente » du récapitulatif (titre, « « Je vends moi-même ici » cochée ; décochée à la … » et son « Modifier ») ; les autres blocs gardent leur « Modifier ».",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 6 sur 6"
+    },
+    {
+     "texte": "« Je vends moi-même ici » cochée"
+    },
+    {
+     "texte": "décochée à la Cave du Quai"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire Établissements 5 Confirmation Étape 5 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": true
+  },
+  {
+   "id": "W29b-C10",
+   "page": "index",
+   "chemin": "images-module-2/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "aucun (index du module)",
+   "ce_qui_change": [
+    "Ôter du sommaire et de la galerie les fiches L2-lien-vente et L2-lien-vente-mot-de-passe, avec leurs liens et leurs quatre images.",
+    "« Le lien · étape 6, … » devient « Le lien · étape 5, … » pour les trois fiches de la confirmation (la confirmation, la case « définitif » non cochée, trop de courriers), au sommaire et dans la galerie.",
+    "Légende de T3 : « … l'espace du nouveau propriétaire et ce qu'il lui reste à faire : signer les attestations à la main. »"
+   ],
+   "raison": "comptes-et-equipe.md l. 31, l. 33 et l. 103 ; questions.md Q10 et Q26",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Le lien · étape 5, « Je vends moi-même ici »"
+    },
+    {
+     "texte": "Le lien · étape 5, mot de passe incorrect"
+    },
+    {
+     "texte": "Le lien · étape 6"
+    },
+    {
+     "texte": "cocher « Je vends moi-même ici » là où il vend"
+    },
+    {
+     "texte": "Pour chaque établissement choisi, la case « Je vends moi-même ici » (cochée au siège, décochée à la Cave)"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Le lien · étape 5, la confirmation"
+    },
+    {
+     "texte": "ce qu'il lui reste à faire : signer les attestations à la main"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "alt",
+     "valeur": "Le lien · étape 5, « Je vends moi-même ici », mode clair, 1280 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Le lien · étape 5, « Je vends moi-même ici », mode sombre, 1280 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Le lien · étape 5, « Je vends moi-même ici », mode clair, 390 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Le lien · étape 5, « Je vends moi-même ici », mode sombre, 390 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29b-C11",
+   "page": "L1-lien-avertissement-v2",
+   "chemin": "images-module-2b/L1-lien-avertissement-v2.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 4 sur 6 » devient « Étape 4 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5 »."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 4 sur 6"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29b-C12",
+   "page": "L1-lien-diffusion-partielle-v2",
+   "chemin": "images-module-2b/L1-lien-diffusion-partielle-v2.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 4 sur 6 » devient « Étape 4 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5 »."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 4 sur 6"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire 4 Établissements 5 Confirmation Étape 4 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29b-C13",
+   "page": "L3-lien-adresse-introuvable",
+   "chemin": "images-module-2b/L3-lien-adresse-introuvable.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "aucun compte connecté (page publique)",
+   "ce_qui_change": [
+    "Frise de l'inscription : ôter l'étape « Votre vente » ; « Confirmation » devient l'étape 5 ; « Étape 6 sur 6 » devient « Étape 5 sur 5 ». Les étapes faites restent sans numéro, comme aujourd'hui ; la frise attendue se lit « Activité Entreprise Propriétaire Établissements 5 Confirmation Étape 5 sur 5 ».",
+    "Confirmation : ôter le bloc « Votre vente » du récapitulatif (titre, « « Je vends moi-même ici » cochée ; décochée à la … » et son « Modifier ») ; les autres blocs gardent leur « Modifier »."
+   ],
+   "raison": "comptes-et-equipe.md l. 31 et l. 33 (la société naît avec les établissements choisis sur la page du lien ; le propriétaire vend d'office, sans case ni geste : plus d'étape de vente)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    },
+    {
+     "texte": "Étape 6 sur 6"
+    },
+    {
+     "texte": "« Je vends moi-même ici » cochée"
+    },
+    {
+     "texte": "décochée à la Cave du Quai"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Activité Entreprise Propriétaire Établissements 5 Confirmation Étape 5 sur 5"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la frise passe de 6 à 5 étapes : l'étape de la vente s'ôte, le propriétaire vendant d'office dans chaque établissement choisi (comptes-et-equipe.md l. 31 et l. 33)."
+   ],
+   "bande_a_creer": false
+  }
+ ],
+ "pages_a_retirer": [
+  {
+   "chemin": "images-module-2/L2-lien-vente.html",
+   "images": [
+    "images-module-2/L2-lien-vente-clair-1280.webp",
+    "images-module-2/L2-lien-vente-clair-390.webp",
+    "images-module-2/L2-lien-vente-sombre-1280.webp",
+    "images-module-2/L2-lien-vente-sombre-390.webp"
+   ],
+   "raison": "étape « Votre vente » de la page du lien d'inscription, qui disparaît (comptes-et-equipe.md l. 31 et l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-module-2/L2-lien-vente-mot-de-passe.html",
+   "images": [
+    "images-module-2/L2-lien-vente-mot-de-passe-clair-1280.webp",
+    "images-module-2/L2-lien-vente-mot-de-passe-clair-390.webp",
+    "images-module-2/L2-lien-vente-mot-de-passe-sombre-1280.webp",
+    "images-module-2/L2-lien-vente-mot-de-passe-sombre-390.webp"
+   ],
+   "raison": "étape « Votre vente » de la page du lien d'inscription, qui disparaît (comptes-et-equipe.md l. 31 et l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  }
+ ],
+ "boutons_otes": [
+  {
+   "partie": "2",
+   "page": "L3-lien-case-non-cochee",
+   "libelle": "Modifier",
+   "index_avant": 3,
+   "raison": "« Modifier » du bloc « Votre vente » de la confirmation, qui s'ôte avec le bloc (questions.md Q10)"
+  },
+  {
+   "partie": "2",
+   "page": "L3-lien-confirmation",
+   "libelle": "Modifier",
+   "index_avant": 3,
+   "raison": "« Modifier » du bloc « Votre vente » de la confirmation, qui s'ôte avec le bloc (questions.md Q10)"
+  },
+  {
+   "partie": "2",
+   "page": "L3-lien-trop-de-courriers",
+   "libelle": "Modifier",
+   "index_avant": 3,
+   "raison": "« Modifier » du bloc « Votre vente » de la confirmation, qui s'ôte avec le bloc (questions.md Q10)"
+  },
+  {
+   "partie": "2b",
+   "page": "L3-lien-adresse-introuvable",
+   "libelle": "Modifier",
+   "index_avant": 3,
+   "raison": "« Modifier » du bloc « Votre vente » de la confirmation, qui s'ôte avec le bloc (questions.md Q10)"
+  }
+ ],
+ "liens": "lots/W29-liens.json (cibles des liens qui menaient aux pages retirées)",
+ "exclus": []
+}

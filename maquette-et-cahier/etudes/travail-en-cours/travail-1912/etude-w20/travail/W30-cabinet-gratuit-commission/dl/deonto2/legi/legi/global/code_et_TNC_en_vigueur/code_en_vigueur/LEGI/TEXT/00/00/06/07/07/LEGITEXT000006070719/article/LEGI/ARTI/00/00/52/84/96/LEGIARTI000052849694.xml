@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052849694</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/84/96/LEGIARTI000052849694.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>311-3-1</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2029-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-09-01" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-23" fin="2999-01-01" id="LEGISCTA000006117598">Livre III : Des crimes et délits contre les biens</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006136042">Titre Ier : Des appropriations frauduleuses</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006149833">Chapitre Ier : Du vol</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006165324">Section 1 : Du vol simple et des vols aggravés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2022-01-26" etat="ABROGE_DIFF" fin="2029-01-01" id="LEGIARTI000045070197" num="311-3-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2029-01-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052849694" num="311-3-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 57 de l'ordonnance n° 2025-1091 du 19 novembre 2025, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2029.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Lorsque le vol prévu à l'article 311-3 porte sur une chose dont la valeur est inférieure ou égale à 300 euros et qu'il apparaît au moment de la constatation de l'infraction que cette chose a été restituée à la victime ou que celle-ci a été indemnisée de son préjudice, l'action pénale peut être éteinte, y compris en cas de récidive, dans les conditions prévues aux articles L. 4223-1 à L. 4223-23 du code de procédure pénale, par le versement d'une amende forfaitaire d'un montant de 300 euros. Le montant de l'amende forfaitaire minorée est de 250 euros et le montant de l'amende forfaitaire majorée est de 600 euros.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000052650320" datesignatexte="2025-11-19" id="LEGIARTI000052660009" naturetexte="ORDONNANCE" nortexte="JUSD2530057R" num="31" numtexte="2025-1091" sens="cible" typelien="MODIFIE">Ordonnance n°2025-1091 du 19 novembre 2025 - art. 31</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006418130" naturetexte="CODE" nortexte="" num="311-3" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 311-3</LIEN>
+<LIEN cidtexte="LEGITEXT000006071154" datesignatexte="2999-01-01" id="LEGIARTI000033429595" naturetexte="CODE" nortexte="" num="495-17" numtexte="" sens="source" typelien="CITATION">Code de procédure pénale - art. 495-17</LIEN>
+</LIENS>
+</ARTICLE>

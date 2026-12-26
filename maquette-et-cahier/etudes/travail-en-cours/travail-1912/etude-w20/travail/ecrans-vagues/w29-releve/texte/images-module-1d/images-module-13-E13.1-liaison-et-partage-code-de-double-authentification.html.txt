@@ -1,0 +1,110 @@
+Liaison et partage · code de double authentification
+Annotation de maquette · ne se code pas
+Ajout · écran 099 derrière une fenêtre nouvelle : le code de double authentification avant chaque changement de partage.
+Ajout · fenêtre « Confirmer le changement » : elle dit ce que le changement coupe et demande le code de la double authentification, même sur un appareil de confiance (connexion-et-securite.md ; cabinets.md l. 83).
+Retiré · rien : l'écran 099 derrière la fenêtre est inchangé.
+Correction proposée · en-tête et menu de l'espace de la société selon les pages de référence : l'écran ne change pas, seuls son en-tête et son menu. Elle s'applique, sauf si vous dites non.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Correction proposée · Changé · le partage « Juridique » ne parle plus de registres ni de procès-verbaux, que PILIQI ne tient pas : il ouvre « Associés et dividendes » (« Associés et dividendes : associés, décisions déposées, distributions. ») (missions-du-cabinet.md l. 34 ; cabinets.md l. 39 ; cabinets.md l. 107). Elle s'applique, sauf si vous dites non.
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Liaison et partage
+Vous décidez de ce que le cabinet voit. Chaque changement s'applique immédiatement.
+Espace relié au Cabinet Exemple depuis le 11/01/2027
+Dossier n° 0427 · expert-comptable : Claire D. · chef de mission : Paul R.
+Ce que vous partagez
+[CASE cochee] Compte bancaire, en lecture seule
+Compte bancaire, en lecture seule
+Les opérations de votre compte professionnel, chaque jour. Aucun paiement possible.
+Partagé
+[CASE cochee] Justificatifs déposés
+Justificatifs déposés
+Les photos et PDF que vous déposez : tickets, factures papier, notes de frais.
+Partagé
+[CASE cochee] Factures électroniques
+Factures électroniques
+Vos factures reçues et émises par la plateforme agréée.
+Partagé
+[CASE cochee] Paie
+Paie
+Les variables du mois et les documents du personnel.
+Partagé
+[CASE cochee] Juridique
+Juridique
+Associés et dividendes : associés, décisions déposées, distributions.
+Partagé
+Ce que le cabinet peut faire
+Voir ce que vous partagez, et rien d'autre.
+Vous envoyer des demandes, des messages et des documents.
+Préparer vos déclarations : la TVA n'est déposée qu'après votre accord.
+Faire un paiement ou un virement.
+Modifier vos factures émises.
+Historique
+Espace relié le 11/01/2027. Aucun changement depuis.
+Confirmer le changement
+Liaison et partage · Cabinet Exemple
+Vous coupez le partage « Paie » : le cabinet ne verra plus les variables du mois ni les documents du personnel.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Confirmer

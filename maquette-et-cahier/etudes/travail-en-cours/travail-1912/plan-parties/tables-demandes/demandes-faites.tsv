@@ -1,0 +1,155 @@
+demandé par	table	demande	sort	note
+socle	actions_traitees_societe	référence du compte créé, ou dont l'accès est redonné, pour rendre le même résultat à une demande répétée	déjà là	resultat_uuid
+production-revision	attestations	exercice_clos_le (jour), sans clé vers exercices ; dossier_id non vide ; signee_le	déjà là	
+socle	autorisations_cabinet	sorte liste(cabinet, partage) ; autorisation texte(1,60) ; clé (sorte, autorisation) → referentiel_autorisations_etablissement (espace, cle)	déjà là	
+activites	avoirs	periode_taxe_sejour_id | → periodes_taxe_sejour | oui	déjà là	
+catalogue	avoirs	aucune colonne sur la fiche du client : l’émission, l’avoir et le paiement tiennent clients.a_encaisser, solde_crediteur, dernier_achat_le et derniere_activite_le dans leur transaction, jamais pour le client comptoir	déjà là	clients.derniere_activite_le, dernier_achat_le
+catalogue	avoirs	client_nom | texte(1,200)	faite	
+encaissements	bordereaux_detaxe	rien pour le remboursement au voyageur	sans objet	aucune colonne ; paiements le porte
+missions	calendrier_fiscal	declaration : ajouter declaration_revenus et ifi	faite	
+socle	calendrier_fiscal	périodes et échéances de l'e-reporting par régime	déjà là	
+exercice-et-tva	cases_formulaires	case_code de 40 caractères au plus ; cases de la CA3, de la CA12A et des modèles de comptes annuels, avec celles de la liasse, par millésime	déjà là	
+exercice-et-tva	changements_fin_exercice	exercice_id → exercices	déjà là	
+caisse-securisee	charges	déclencheur `charges_20_facture_recue` : refuse de valider une charge dont la facture reçue (transmissions_pdp.charge_id) est « refusee » ou « en_litige »	déjà là	charges_20_facture_recue
+echanges	charges	celui qui donne suite à un dépôt marque `pieces_deposees.utilisee_le` dans sa transaction	faite	écrit au sens de pieces_deposees.utilisee_le
+production-saisie	chronologies_controle	enlever piece_dossier_id	sans objet	la table n'est pas dans la liste fermée ; aucune fiche ne vise une chronologie de contrôle
+encaissements	clotures_caisse	totaux du jour par sorte de paiement : encaissements par mode, contre-passations déduites ; crédit d’avoir utilisé ; remboursements par mode ; détaxe ; dépôts reçus, rendus et gardés ; règlements de déposants	déjà là	les totaux par sorte et par mode sont dans lignes_cloture, somme gardée par clotures_caisse
+achats-et-occasion	clotures_caisse_personnelles	rachats_especes | centimes(-99999999999999,99999999999999)	faite	
+achats-et-occasion	clotures_caisse_personnelles_paiements	retirer rachat_id, son unicité et sa place dans `clotures_caisse_personnelles_paiements_une_piece`	faite	
+socle	codes_de_secours	aucun secret de la double authentification	déjà là	aucune colonne de double authentification
+catalogue	contrats_depot	unicité (etablissement_id, id), une ligne par dépôt	déjà là	unicité que pose le programme
+encaissements	contrats_location	rien pour les dépôts de garantie reçus, rendus ou gardés	déjà là	depot_detenu seul, tenu par chaque geste
+activites	devis	attestation_assurance_id | → attestations_assurance | oui	déjà là	
+activites	devis	texte et référence de la mention copiés à l’émission, un couple par taux (10 % et 5,5 %)	déjà là	
+catalogue	devis	client_nom | texte(1,200)	faite	
+exercice-et-tva	ecritures	clé (societe_id, exercice_id) → exercices (societe_id, id), sans dossier_id	déjà là	
+exercice-et-tva	ecritures	écriture de liquidation, écriture du dépôt au guichet unique et écriture d’une décision sur un remboursement : document d’origine désigné par sa sorte et l’uuid de declarations_fiscales ou de remboursements_credit_tva	déjà là	par clé vers la déclaration ou la demande, tables de la même société
+exercice-et-tva	ecritures	une écriture au brouillard du journal « AN » se rattache à bilans_ouverture.ecriture_id et porte les soldes repris	déjà là	
+societe-personnes	ecritures	decision_associes_id | → decisions_associes | oui ; piece_paie_id | → pieces_paie | oui, parmi les pièces d’une écriture (une seule remplie)	déjà là	
+achats-et-occasion	enregistrements_fiscaux	retirer rachat_id, son unicité `enregistrements_fiscaux_rachat_une_fois` et sa place dans `enregistrements_fiscaux_ligne_de_sa_suite`	déjà là	
+activites	envois_documents	contrat_location_id | → contrats_location | oui	déjà là	
+encaissements	envois_documents	lien_paiement_id | → liens_paiement | oui, en plus de facture_id, hors du compte de envois_documents_un_document	déjà là	
+socle	equipes_dossier	l'équipe de l'expert-comptable déclaré : un rôle du dossier (sans signataire), gestionnaire de paie et juriste par membre, sur la déclaration (table du lien, société cliente) ; un comptable et un seul par déclaration ; aucun membre au rôle signataire	sans objet	décision 6 : les rôles de dossier de ces comptes sont sur users
+activites	etablissements	taxe_sejour_mode | liste(reel, forfait, sans) | oui ; taxe_sejour_perception | liste(mensuelle, trimestrielle, annuelle) | oui ; taxe_sejour_jour_reversement | petit(1,31) | oui ; taxe_sejour_beneficiaire | texte(1,150) | oui	faite	
+encaissements	etablissements	moyens_refuses | liste de texte | non (parmi carte_bancaire, cheque, virement, titres_restaurant, cheques_vacances)	faite	
+encaissements	etablissements	ticket_format | liste(ticket, a4) | non | ticket ; comptage_propose | booléen | non | true	faite	
+encaissements	etablissements	ni bareme_actif, ni bareme_paliers, ni bareme_arrondi	faite	
+ventes	etablissements	validite_devis_jours | petit(1,365) | non | 30	faite	
+socle	exercices	date de clôture de l'exercice ouvert en 2026, saisie par la société	déjà là	fin et fin_confirmee_le
+activites	factures	periode_taxe_sejour_id | → periodes_taxe_sejour | oui	déjà là	
+activites	factures	attestation_assurance_id | → attestations_assurance | oui	déjà là	
+activites	factures	texte et référence de la mention copiés à l’émission, un couple par taux (10 % et 5,5 %)	déjà là	
+activites	factures	garantie de la situation copiée du chantier à l’émission : forme, taux, montant de la retenue, banque et référence de la caution, ou consignataire	déjà là	
+catalogue	factures	aucune colonne sur la fiche du client : l’émission, l’avoir et le paiement tiennent clients.a_encaisser, solde_crediteur, dernier_achat_le et derniere_activite_le dans leur transaction, jamais pour le client comptoir	déjà là	clients.a_encaisser, solde_crediteur
+catalogue	factures	client_nom | texte(1,200)	faite	
+exercice-et-tva	factures	index (etablissement_id, date_operation_debut) où statut = 'emise' AND date_operation_debut <> date_emission	faite	
+lien-du-cabinet	factures	déclencheur : `provision_repartie_le` et `provision_gardee` ne s'écrivent que dans la transaction de la ligne de repartitions_provisions, égales à `notee_le` et `part_gardee`	faite	
+caisse-securisee	factures_achat	déclencheur `factures_achat_20_facture_recue` : refuse de valider un brouillon dont la facture reçue (transmissions_pdp.facture_achat_id, nature « recue ») est « refusee » ou « en_litige », et de changer les totaux par taux qu’il en a pris	déjà là	factures_achat_20_facture_recue_conforme
+catalogue	factures_achat	frais_de_facture_achat_id | → factures_achat | oui	déjà là	
+charges	fichiers_en_controle	enlever « Figé : quand etat <> 'en_controle' » et garder ces colonnes par un déclencheur `_20_fini_une_seule_fois`	faite	
+charges	fichiers_en_controle	facture_achat_id et avoir_fournisseur_id hors de « Figé : toujours », modifiables, un déclencheur ne permettant que de les vider	faite	
+achats-et-occasion	fichiers_en_controle_societe	declaration_prealable_id | → declarations_prealables | oui, compté avec charge_id et fournisseur_id dans le document visé	déjà là	
+catalogue	fichiers_en_controle_societe	nature liste(rib, attestation, conditions_generales, catalogue, autre) à la place de role et libelle	déjà là	
+comptabilite-societe	fichiers_en_controle_societe	destinations « releve_bancaire » (compte_bancaire_id | → comptes_bancaires_societe | oui, et son usage), « import_ecritures » (exercice_id | → exercices | oui) et « piece_ecriture » (ecriture_id | → ecritures | oui, un brouillard) ; aucune ne compte dans la place	faite	
+echanges	fichiers_en_controle_societe	destination « échange » et cibles message_id, demande_id, question_id, question_piece_id et etablissement_id, une cible au plus, vides pour un dépôt hors d'une demande	déjà là	
+production-revision	foyers_fiscaux	dossier_id modifiable, dossier de rattachement ; aucune colonne ni table de notes et d’échéances	déjà là	les échéances et les notes sont dans echeances_foyer
+production-saisie	foyers_fiscaux	dossier_id modifiable, dossier de rattachement ; aucune colonne de pièce	déjà là	
+socle	hebergements	aucun numéro d'enregistrement d'hébergeur	déjà là	aucune colonne ; `etablissements` le porte
+production-saisie	honoraires_a_facturer	piece_dossier_id | → pieces_dossier | oui, clé (societe_id, dossier_id, piece_dossier_id) → pieces_dossier (societe_id, dossier_id, id), exigée pour un travail en plus ou un honoraire complémentaire	déjà là	
+exercice-et-tva	imports_ecritures	fichier d’un bilan d’ouverture (FEC ou balance), gardé dix ans	déjà là	
+lien-du-cabinet	invitations_cabinet	politique propre dans tables_sql.py, ou deux fonctions de la base : lire, envoyer, retirer et répondre où `client_societe_id` est la société active, colonnes nommées seulement	faite	fonctions de donnees/fonctions-de-la-base.md
+missions	lettres_mission	fonctions de la base : lire une lettre envoyée, en vigueur ou remplacée, et la signer, où client_societe_id est la société active et son lien actif ; la signature écrit les seules colonnes signee_client_le, signee_par_client_id, signee_par_client_nom et signee_par_client_qualite, et remplacee_le de la version précédente	faite	fonctions de donnees/fonctions-de-la-base.md ; colonnes de la signature hors de « modifier »
+production-revision	lettres_mission	signature des deux côtés (signee_cabinet_le, signee_client_le) et lettre remplacée lisibles sur la ligne	déjà là	
+production-saisie	lettres_mission	modele_id → modeles_lettre_mission, version suivie, au lieu de modele texte(60) ; clé (societe_id, modele_id) → modeles_lettre_mission (societe_id, id)	déjà là	
+abonnements	liens_cabinet	nombre de membres ouverts : petit(0,999), 0 au départ, remis à 0 à la fin ; jamais sous celui des membres non retirés	déjà là	
+socle	liens_cabinet	nombre de membres ouverts pour la déclaration (entier, 0 au départ, vide pour un lien de cabinet), comptable de la déclaration (→ users), demande d'un compte de plus en attente (une à la fois, qui, quand)	déjà là	
+acces-et-communs	liens_des_devis	aucune colonne pour le jeton du formulaire de réponse et de rétractation	déjà là	
+activites	liens_des_devis	contrat_location_id | → contrats_location | oui ; devis_id peut être vide, une contrainte exigeant exactement l’un des deux	déjà là	
+catalogue	lignes_achat	pour un produit nouveau, en colonnes et non en json : nom, code_barres, taille, couleur, modele_id et categorie_id | → categories_produits, unite_id | → unites_produits, prix_vente_ttc, taux_tva_vente, denree_alimentaire, prix_impose	déjà là	
+activites	lignes_avoir	les cinq mêmes montants que lignes_facture	déjà là	
+exercice-et-tva	lignes_de_charge	immobilisation | booléen, immeuble | booléen, duree_mois, mise_en_service_le	déjà là	
+catalogue	lignes_devis	les mêmes colonnes que lignes_facture	faite	
+activites	lignes_facture	montants de la ligne « Taxe de séjour », en centimes, un par taxe : part_communale, departementale, idf_grands_projets, idf_mobilites, lignes_nouvelles	déjà là	
+catalogue	lignes_facture	lieu_taxation (les sept valeurs de services), service_electronique, prestation_immaterielle, à la place de categorie_service ; operation_metier | booléen | non | false	faite	
+exercice-et-tva	lignes_facture	cession_investissement | booléen | non | false	faite	
+missions	lignes_facture	honoraire_a_facturer_id | → honoraires_a_facturer | oui, clé (societe_id, honoraire_a_facturer_id) → honoraires_a_facturer (societe_id, id) ; seulement sur une ligne « service » d'un cabinet ; un déclencheur refuse une ligne d'un autre dossier que celui de la fiche client, et la reprise d'un même honoraire dans deux factures que n'annule aucun avoir	faite	
+catalogue	lignes_inventaire_ouverture	pour un produit nouveau, en colonnes et non en json : nom, code_barres (IMEI ou n° de série d’un objet), taille, couleur, modele_id | → categories_produits, prix_vente_ttc, taux_tva, seuil_alerte ; sans suivi_stock	déjà là	
+catalogue	mentions_rachat	natures « correction » (nouveau coût d’un objet) et « restitution » (objet rendu au déposant), avec l’objet visé	déjà là	
+comptabilite-societe	modeles_ecriture	chaque version est une ligne en ajout seul, avec son uuid	déjà là	
+echanges	operations_bancaires	celui qui donne suite à un dépôt marque `pieces_deposees.utilisee_le` dans sa transaction	déjà là	operations_bancaires_90_depot_utilise
+encaissements	operations_bancaires	aucune colonne vers un remboursement ni vers un versement de Stripe	déjà là	aucune colonne
+exercice-et-tva	operations_bancaires	affectation à un paiement noté : paiement_oss_id | → paiements_oss | oui ; une seule affectation en cours par paiement, défaite avant une note d’un autre montant ou d’un autre trimestre	déjà là	
+ventes	paiement_allocations	répartition de chaque événement (paiement, contre-passation, avoir, emploi d’un crédit) par part et par taux : TTC, TVA et base	déjà là	repartitions_encaissements
+achats-et-occasion	paiements	sorte « paiement_rachat », client vide, rachat_id exigé, modes « especes », « cheque » et « virement », contre-passation permise : `paiements_client_connu` : `(client_id IS NULL) = (sorte IN ('reglement_deposant', 'paiement_rachat'))` ; `paiements_rachat_lie` : `(rachat_id IS NOT NULL) = (sorte IN ('reglement_deposant', 'paiement_rachat') OR mode = 'reprise')` ; `paiements_mode_de_la_sorte` : `WHEN 'paiement_rachat' THEN mode IN ('especes', 'cheque', 'virement')`	faite	
+achats-et-occasion	paiements	déclencheur `paiements_20_plafond_du_rachat` étendu : refuse un paiement au-delà du prix du rachat, reprise employée comprise, des espèces dès que le total du lot, suites comprises, le TTC de la facture du professionnel ou la somme due au déposant dépasse 1 000,00 €, et des espèces ou l'emploi d'une reprise pour un achat pour la matière	faite	
+catalogue	paiements	aucune colonne sur la fiche du client : l’émission, l’avoir et le paiement tiennent clients.a_encaisser, solde_crediteur, dernier_achat_le et derniere_activite_le dans leur transaction, jamais pour le client comptoir	déjà là	clients.a_encaisser, solde_crediteur
+production-saisie	paiements	le paiement d’un rachat est une ligne de paiements, comme le règlement d’un déposant	faite	
+production-saisie	paiements_sous_mandat	piece_dossier_id | → pieces_dossier | non, clé (societe_id, dossier_id, piece_dossier_id) → pieces_dossier (societe_id, dossier_id, id), au lieu de piece_chemin et piece_empreinte	déjà là	
+exercice-et-tva	periodes_comptables	clé (societe_id, exercice_id) → exercices (societe_id, id), sans dossier_id	déjà là	
+caisse-securisee	pieces_de_charge	transmission_pdp_id | → transmissions_pdp | oui	déjà là	pieces_de_charge.transmission_pdp_id
+echanges	pieces_dossier	piece_deposee_id : enlever la clé vers pieces_deposees ; viser le dépôt par le lien et son uuid	déjà là	
+lien-du-cabinet	pieces_dossier	lien_id des pièces de la vigilance, modifiable, clé (societe_id, dossier_id, lien_id) → relations_dossier (societe_id, dossier_id, lien_id)	déjà là	
+socle	pieces_fiche_stock	nature « logo », fiche_stock_id vide pour elle ; une seule pièce « logo » non retirée par établissement	déjà là	
+echanges	pieces_internes	celui qui donne suite à un dépôt marque `pieces_deposees.utilisee_le` dans sa transaction	faite	écrit au sens de pieces_deposees.utilisee_le
+echanges	place_documents	un envoi compté ajoute la taille des lignes de pieces_deposees et de documents_remis où `compte_dans_la_place`	faite	fonctions de donnees/fonctions-de-la-base.md
+exercice-et-tva	plaquettes	exercice et comptes annuels désignés par le lien et leur uuid, sans clé ; empreinte de comptes_annuels.pdf_empreinte recopiée	déjà là	
+echanges	points_en_suspens	question_id : enlever la clé vers questions_dossier ; garder lien_id, client_societe_id et l'uuid de la question	déjà là	
+exercice-et-tva	points_en_suspens	exercice désigné par le lien et l’uuid de exercices, sans clé ; de même reporte_vers_exercice_id	déjà là	l'exercice se lit sur la feuille maîtresse
+acces-et-communs	postes_reconnus	enlever « Figé : quand retire_le IS NOT NULL » (le déclencheur _20_ gardant ces colonnes), ou enlever « supprimer » et laisser la fonction des effacements supprimer	faite	
+echanges	questions_pieces	enlever piece_deposee_id : la pièce jointe vise la question par `pieces_deposees.question_piece_id`	déjà là	
+echanges	questions_pieces	clé (societe_id, lien_id, cabinet_id) → liens_cabinet (societe_id, id, cabinet_id) au lieu de (cabinet_id, lien_id) → liens_cabinet (cabinet_id, id) ; `Auteurs : posee_par` ; statut close_lien_termine ; relancee_le	déjà là	
+encaissements	rachats	date et référence du règlement, avec le mode et le prix que la ligne porte déjà	refusée	décision 1 : un paiement de rachat, avec son mode, sa date et sa référence, est une ligne de paiements (paiements-et-avoirs.md:24 ; livre-de-police-et-occasion.md:54)
+encaissements	rachats	rien pour le règlement d’un déposant ni pour l’emploi d’une reprise	déjà là	aucune colonne
+acces-et-communs	recuperations_propriete	son effacement supprime d'abord ses lignes de codes_confirmation, qui la visent par une clé ; ni courrier_envoye_le ni code_saisi_le recopiés ; si une contrainte les exige, les écrire dans la transaction qui les pose dans codes_confirmation	déjà là	aucune des deux colonnes ; la conservation supprime les codes
+socle	recuperations_propriete	unicité (societe_id, id)	déjà là	
+lien-du-cabinet	recus_paiement	déclencheur : `provision_repartie_le` et `provision_gardee` ne s'écrivent que dans la transaction de la ligne de repartitions_provisions, égales à `notee_le` et `part_gardee`	faite	
+missions	recus_paiement	honoraire_a_facturer_id | → honoraires_a_facturer | oui, clé (societe_id, honoraire_a_facturer_id) → honoraires_a_facturer (societe_id, id), seulement avec lettre_mission_id	faite	
+ventes	recus_paiement	TVA par taux du reçu d’acompte, part sur la marge à part	déjà là	repartitions_encaissements : une ligne par part et par taux du reçu (recu_paiement_id), la marge à part
+lien-du-cabinet	reglages_cabinet	délai de la revue de vigilance par niveau de risque (faible, moyen, élevé), en mois, daté, en ajout seul, vide permis ; à partir du 10/07/2027, 12 mois au plus pour « Élevé », 60 pour les deux autres	déjà là	
+catalogue	reglages_dates	clés bareme_automatique, bareme_arrondi (sans, prix en 9, euro, multiple de 5 €), bareme_palier et bareme_au_dela, avec borne | centimes(1,99999999999) | oui, remplie pour un palier seul, et enregistrement | uuid | non, commun aux lignes d’un même enregistrement	déjà là	forme de reglages_dates : une ligne « bareme » et une ligne « bareme_palier » par palier
+comptabilite-societe	regles_affectation	chaque version est une ligne en ajout seul, avec son uuid	déjà là	
+caisse-securisee	repartitions_encaissements	paiement_allocation_id | → paiement_allocations | oui, avec le TTC et la TVA de chaque taux	déjà là	
+exercice-et-tva	reprises_totaux	total : ajouter totaux_micro_jour et totaux_ventes_union_mois à la liste	faite	
+exercice-et-tva	revisions_cycle	exercice désigné par le lien et l’uuid de exercices, sans clé	déjà là	désigné par sa date de clôture
+achats-et-occasion	sequences_documents	séries « ach », « avf », « inv » et « res »	faite	
+achats-et-occasion	sequences_documents	série « occ », sans année ; contrôle `sequences_documents_annee_de_la_serie` : `(serie IN ('produit', 'occ')) = (annee IS NULL)`	faite	
+catalogue	sequences_documents	séries « cmp » et « cas »	faite	
+acces-et-communs	sessions	appareil texte(1,100) ; poste_reconnu_uuid uuid, vide hors d'un poste reconnu	déjà là	
+socle	sessions	numéro des sessions du compte, copié de users.numero_des_sessions à la connexion	déjà là	
+abonnements	societes	territoire du siège gardé avec ses dates, sur elle ou dans une table datée du socle	faite	le territoire du siège se garde daté dans regimes_tva_societe (territoire_siege), une seule fois ; son déclencheur laisse la date du répertoire
+exercice-et-tva	societes	jour_depot_ca3 | petit(1,31) | oui	faite	
+echanges	suivis_pieces_cabinet	clé (societe_id, lien_id, cabinet_id) → liens_cabinet (societe_id, id, cabinet_id) au lieu de (cabinet_id, lien_id) → liens_cabinet (cabinet_id, id) ; unicité (societe_id, id)	déjà là	clé posée par la ligne « Auteurs »
+socle	suspensions_societe	le début et la levée d'une suspension posent etablissements.statut et suspendu_le ensemble ; sur un établissement fermé, suspendu_le seul	déjà là	
+exercice-et-tva	totaux_achats_jour	nature « marge » : valeur d’achat des objets exportés ou vendus « TVA sur le prix total », à part, au jour de leur vente, avoirs déduits	faite	
+exercice-et-tva	transmissions_edi	CA3 désignée par le lien et l’uuid de declarations_fiscales, sans clé de la base ; compte rendu de chaque transmission, rejet compris	déjà là	
+missions	transmissions_edi	le déclencheur refuse aussi une lettre dont partenaire_edi est vide	faite	
+achats-et-occasion	transmissions_pdp	unicité `transmissions_pdp_une_par_achat_recu` : (etablissement_id, facture_achat_id) où `nature = 'recue'` ; la facture d'un transporteur désigne son propre achat, que frais_de_facture_achat_id rattache aux marchandises	déjà là	
+catalogue	transmissions_pdp	pour une facture reçue : rib_fournisseur_id | grand | oui (compte en cours comparé), par une clé (societe_id, rib_fournisseur_id) → rib_fournisseurs (societe_id, id), compte_recu_fin | texte(4) | oui, compte_recu_different | booléen, compte_verifie_le et compte_verifie_par_id ; index partiel (societe_id, etablissement_id) des seuls comptes différents non vérifiés	déjà là	
+charges	transmissions_pdp	charge_id se vide quand sa charge, non validée, se supprime	faite	
+ventes	transmissions_pdp	type du document (380, 381, 384, 386, 503) lu et non copié	déjà là	
+editeur	transmissions_propriete	expire_le : « 24 heures après son envoi ; sept jours pour le compte nouveau d'un transfert forcé » (recuperation_id rempli), et `_20_destinataire` qui admet ce compte, né administrateur par l'invitation	faite	
+exercice-et-tva	tva_collectee_des_cadeaux	prorata_id → prorata_deduction, pour la régularisation d’une ligne mixte ; période de la déclaration en cours	déjà là	
+abonnements	users	dates de chaque retrait et de chaque réintégration d’un compte, gardées, pas seulement la dernière	faite	
+editeur	users	password et lien_mot_de_passe_expire_le, sens seulement : le compte nouveau d'un transfert forcé naît aussi sans mot de passe, avec un lien de sept jours	faite	
+lien-du-cabinet	users	role_dossier liste(chef_de_mission, collaborateur_comptable, assistant, consultation), vide permis ; gestionnaire_paie et juriste, booléens à false ; tous trois modifiables, seulement où `role_societe = 'expert_comptable'`	faite	
+lien-du-cabinet	users	unique partiel (societe_id, lien_id) où `role_dossier = 'chef_de_mission'` et le compte n'est pas retiré	faite	
+lien-du-cabinet	users	déclencheur : refuse d'ouvrir un compte de membre au-delà de `liens_cabinet.membres_ouverts`, relu sous le verrou de la déclaration, le comptable (`liens_cabinet.comptable_id`) non compté	faite	
+missions	valeurs_declaration	case_code écrit comme dans cases_formulaires : code du formulaire, tiret, case	faite	
+exercice-et-tva	versions_des_regles	taux de l’impôt sur les sociétés et plafond du taux réduit, seuils des catégories de comptes annuels, datés	faite	
+exercice-et-tva	versions_des_regles	nature « motif » : la valeur dit si le motif ouvre droit à déduction	faite	
+décision 1	paiements, clotures_caisse_personnelles, clotures_caisse_personnelles_paiements, enregistrements_fiscaux	paiement d’un rachat, ligne de `paiements`	faite	sorte `paiement_rachat`, avec son mode, sa date et sa référence ; `rachats` garde le seul mode convenu
+décision 2	sequences_documents	séries des achats, avoirs, inventaires, réservations, occasions, comptages, casses	faite	`produit` et `occ` sans année
+décision 3	fichiers_en_controle, fichiers_en_controle_societe, pieces_deposees	destinations, déclaration préalable, effacement d’une ligne finie	faite	le fait accompli se garde par des déclencheurs, qui laissent supprimer la ligne et vider sa cible
+décision 4	transmissions_pdp	facture reçue refusée ou en litige, charge supprimée	faite	`charge_id`, `facture_achat_id` et `avoir_fournisseur_id` se vident avec le brouillon
+décision 5	versions_des_regles	droit à déduction de chaque motif, taux et seuils	faite	`droit_a_deduction`
+décision 6	users, liens_cabinet, societes, regimes_tva_societe	rôles de dossier, retraits et réintégrations, membres ouverts, territoire du siège, jour de la CA3	faite	le territoire du siège est déjà daté dans `regimes_tva_societe` : aucun second exemplaire (societe-et-etablissements.md:93)
+décision 7	ecritures, periodes_comptables	clé (societe_id, exercice_id)	faite	la clé composée vers `exercices` ne cite aucun dossier
+décision 8	etablissements	colonnes `bareme_*` enlevées ; moyens refusés, format du ticket, comptage, validité des devis	faite	
+décision 9	echeances_foyer, foyers_fiscaux	échéances et notes d’un foyer fiscal seulement	faite	
+décision 10	alertes_editeur, adresses_ip_editeur, gestes_a_deux	deux fiches de l’éditeur	faite	société et établissement par leur clé, montrés par leur uuid (tables-de-la-base.md:31)
+décision 11	gestes_a_deux, violations_editeur	clôture d’une violation à deux opérateurs	faite	action `cloture_violation` ; administration-de-l-editeur.md:30 ne la nomme pas
+décision 12	violations_editeur, violations_signalees	aucune liste de sociétés au registre	faite	
+décision 13	ouvertures_editeur, lectures_ouverture, recuperations_propriete	option « Lecture : société où `condition` »	faite	une récupération se cache jusqu’à la saisie du code du courrier (administration-de-l-editeur.md:49,50)
+décision 14	evenements_transmission_pdp	table en ajout seul qu’une fonction de geste modifie	faite	`ajouter` et colonnes figées, l’établissement seul suivant l’attribution ; `clotures_caisse` et `lignes_cloture` se retirent par leur fonction d’effacement (conservation-et-effacements.md:50)
+décision 15	—	choix d’un groupe qu’aucune règle ne contredit	déjà là	gardés
+décision 16	—	aucune table ni colonne de plus	faite	deux tables, celles du point 10

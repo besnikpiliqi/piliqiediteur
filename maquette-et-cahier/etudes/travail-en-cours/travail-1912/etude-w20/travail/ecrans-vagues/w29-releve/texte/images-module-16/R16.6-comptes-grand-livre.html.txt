@@ -1,0 +1,148 @@
+Comptes · grand livre
+Annotation de maquette · ne se code pas
+Modernisé · Grand livre du compte 164000 du dossier 0427 Atelier Morel, vu par Inès B., collaboratrice comptable.
+Ajout · le grand livre avec son solde d'ouverture, le solde courant de chaque ligne et le solde au 03/12/2027 ; 50 lignes par page sur l'index (compte, date), l'ouverture lue dans les soldes (M07).
+Ajout · le choix du compte et de la période ; « Éditions » pour le PDF et le tableur (N16.5).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Journaux du dossier 0427, ceux de la règle (mêmes règles que la société ; propositions bâties par ses règles de génération, qui donnent son journal à chaque écriture) : « BQ » → « BQ01 » (les onze lignes du compte) ; « OD » et « AN » restent. Les comptes de six chiffres restent : plan standard du cabinet (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25 ; comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 91).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Balance
+Grand livre
+Clients
+Fournisseurs
+Lettrage
+Éditions
+Exercice 2027 Du 01/01/2027 au 03/12/2027
+Grand livre · 164000 Emprunts auprès des établissements de crédit
+Compte : 164000 Emprunts auprès des établissements de crédit
+[CHAMP ]
+Solde d'ouverture au 01/01/2027 231 200,00 € créditeur
+Date Journal Libellé Débit Crédit Solde créditeur
+01/01/2027
+AN
+Ouverture de l'exercice 2027 à-nouveaux
+–
+231 200,00
+231 200,00
+05/01/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+229 570,00
+05/02/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+227 940,00
+05/03/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+226 310,00
+05/04/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+224 680,00
+05/05/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+223 050,00
+05/06/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+221 420,00
+05/07/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+219 790,00
+05/08/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+218 160,00
+05/09/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+216 530,00
+05/10/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 630,00
+–
+214 900,00
+05/11/2027
+BQ01
+Échéance de l'emprunt · capital prélèvement SEPA
+1 847,20
+–
+213 052,80
+Solde au 03/12/2027 213 052,80 € créditeur
+11 lignes · 50 par page

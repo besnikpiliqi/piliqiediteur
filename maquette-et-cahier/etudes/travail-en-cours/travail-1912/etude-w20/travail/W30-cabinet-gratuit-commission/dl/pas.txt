@@ -1,0 +1,611 @@
+
+Table de concordance TVA CGI ↔ CIBS · Passerelle TVA
+Aller au contenu
+ Passerelle TVADu CGI au CIBS · Perspectives Avocats
+ Accueil
+ Lexique
+ Table des articles
+ Fiches pratiques
+ Factures et annexes
+ Sources
+ Contact
+ Passerelle TVA · recodification au 1er janvier 2027
+ Mis à jour le 6 novembre 2026 · textes relus sur Légifrance et EUR-Lex
+ La TVA quitte le CGI le 1er janvier 2027. Où sont passées les règles ?
+ Les articles 256 à 298 du code général des impôts sont repris dans le Livre II du code des impositions sur les biens et services (CIBS). Les règles restent en principe les mêmes, mais les numéros changent, beaucoup de mots aussi, et quelques rédactions méritent attention.
+ Pourquoi ce site
+ Cinquante ans de textes et de jurisprudence changent de code, après une préparation d'un an à peine. Nous mettons à disposition, en libre accès, un lieu pour s'y retrouver, enrichi au fil des questions reçues. En savoir plus
+ Soumettre ma situation Contactez-nous
+ Je cherche un article (CGI, annexe ou CIBS)
+ Chercher dans la table
+ Mettre à jour une mention de facture ou de contrat Factures et annexes : ce qui change →
+ Lexique
+Le mot que vous connaissez, celui du CIBS, et les définitions absentes du glossaire officiel.
+Ouvrir →
+ Table des articles
+La table de concordance officielle, dans les deux sens, avec la jurisprudence codifiée.
+Ouvrir →
+ Fiches pratiques
+Soixante-dix fiches, cas pratiques, ce qui ne devrait pas changer, zones d'incertitude.
+Lire →
+ Factures et annexes
+Ce qui passe dans le CIBS, ce qui reste dans les annexes, les mentions à mettre à jour.
+Voir →
+ Le fond ne change pas, en principe.Les ordonnances du 17 décembre 2025 et du 27 juillet 2026 recodifient « à droit constant », avec des ajustements, jurisprudence codifiée et rapprochements avec la directive.
+ Les anciennes références restent lisibles.Un renvoi au CGI dans une facture ou un contrat s'entend du CIBS, pour les actes qui produisent des effets jusqu'au 30 juin 2028.
+ La doctrine reste opposable.Les commentaires du BOFiP et les rescrits pris sous le CGI valent pour le CIBS, jusqu'à ce que l'administration les réécrive.
+ 987
+lignes de la table officielle pour le CGI et ses annexes
+ 334
+articles du CIBS sans équivalent dans le CGI
+ 149
+lignes de la table qui citent une décision codifiée
+ Points d'attention pour les associations et l'économie sociale et solidaire
+ À vérifier Non lucratif pour l'impôt sur les sociétés, exonéré de TVA ? Plus automatiquement
+ À vérifier Services culturels aux membres, réservés aux organismes publics ou « assimilés »
+ À vérifier Rémunération des dirigeants, seuils renvoyés à un décret
+ À vérifier Dons de biens aux organismes caritatifs, autorisation administrative
+ À vérifier Franchise en base, mention « art. 293 B » sans base légale
+ À surveiller Services « éducatifs » aux membres, le mot a disparu
+ À surveiller Manifestations de soutien, condition de non-distorsion de concurrence
+ À surveiller Associations intermédiaires, exonération recentrée sur l'aide sociale
+ Avertissement. Les informations de ce site sont générales et données à titre indicatif. Elles reflètent notre lecture des textes à la date de mise à jour, alors que le CIBS n'a encore pas fait l'objet de commentaires administratifs ou de décisions de justice. Les fiches ne constituent pas une règle de droit ou une consultation juridique, car la solution applicable dépend toujours des faits, des documents et de la situation propre à chaque organisation. Elles ne remplacent pas l'analyse menée par un conseil ou par vos équipes et ne doivent pas servir, seules, de fondement à une décision, à une déclaration ou à une position vis-à-vis de l'administration. Seuls les textes publiés sur Légifrance et EUR-Lex font foi.
+ Lexique
+ Ancien mot, nouveau mot
+ Le mot que vous connaissez, celui du CIBS, où il est défini et ce qui change. Le tableau inclut les définitions absentes du glossaire officiel et les notions employées sans être définies.
+ Filtrer le lexique
+ Nature du changement
+ Toutes
+ Thème
+ TousNotions généralesAssociations et économie sociale et solidaireInternational
+ Correspondance des notions entre le CGI et le CIBS
+ Dans le CGIDans le CIBSOù c'est définiNatureÀ savoir
+ Le lexique recense aussi les notions définies par le CIBS mais absentes du glossaire BOFiP (BOI-ANNX-000514 du 7 octobre 2026, environ 140 entrées), et celles que le CIBS emploie sans les définir. Filtrez par « Nature » pour les isoler.
+ Table de concordance officielle
+ Retrouver un article
+ Données reprises de la table de concordance publiée sur Légifrance pour l'ordonnance n° 2025-1247 (version tenant compte de l'ordonnance n° 2026-671). Chaque ligne est un fragment d'article : un même article du CGI peut aller vers plusieurs articles du CIBS, ou ne pas être repris.
+ Sens de lecture
+ CGI → CIBS
+ CIBS → CGI
+ Par article du CGI
+ Article ou mot
+ Texte d'origine
+ Tous
+ CGI
+ CGI, annexe II
+ CGI, annexe III
+ CGI, annexe IV
+ Autres lois
+ Article nouveau du CIBS
+ Devenir
+ Tous
+ Repris au Livre II du CIBS
+ Déplacé ailleurs (LPF, CIBS livre I, CGI)
+ Déclassé (relève du décret)
+ Redondant
+ Obsolète
+ Doctrinal
+ Reclassé
+ Chapitre du CIBS
+ Tous
+ Options
+ Articles répartis entre plusieurs articles
+ Avec jurisprudence codifiée
+ 193 articles d'origine · 40 affichés
+ CGI, art. 256
+réparti entre 23 articles du CIBS 2 autres devenirs 5 avec jurisprudence
+L. 211-4 (Légifrance)L. 211-10 (Légifrance)L. 211-33 (Légifrance)L. 211-139 (Légifrance)L. 211-140 (Légifrance)L. 211-34 (Légifrance)L. 211-13 (Légifrance)L. 211-117 (Légifrance)L. 211-116 (Légifrance)L. 211-115 (Légifrance)L. 211-119 (Légifrance)L. 211-121 (Légifrance)L. 211-44 (Légifrance)L. 211-122 (Légifrance)L. 211-123 (Légifrance)L. 211-120 (Légifrance)RedondantL. 211-47 (Légifrance)DoctrinalL. 211-101 (Légifrance)L. 211-151 (Légifrance)L. 211-152 (Légifrance)L. 211-150 (Légifrance)L. 211-55 (Légifrance)L. 211-36 (Légifrance)
+ Détail des 25 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 256, IL. 211-4 (Légifrance)
+256, I, à titre onéreuxL. 211-10 (Légifrance)CJUE, 7e ch., 9 février 2023, n° C-713/21, Finanzamt X, CJUE, 3e ch., 1er juillet 2021, n° C-521/19, Tribunal …CJUE, 7e ch., 9 février 2023, n° C-713/21, Finanzamt X, CJUE, 3e ch., 1er juillet 2021, n° C-521/19, Tribunal Económico Administrativo Regional de Galicia, point 33
+256, II, 1°L. 211-33 (Légifrance)CJUE, 3e ch., 29 mars 2007, n° C-111/05, Aktiebolaget NN / Skatteverket, points 27 à 39
+256, II bis, 1°L. 211-139 (Légifrance)
+256, II bis, 2°L. 211-140 (Légifrance)
+256, II, 2°L. 211-34 (Légifrance)
+256, II, 3°, aL. 211-13 (Légifrance)CJUE, 8e ch., 11 juillet 2024, n° C-182/23, Dyrektor Krajowej Informacji Skarbowej / J.S., points 29 à 33
+256, III, a, admissionL. 211-117 (Légifrance)
+256, III, a, séjour pour PSL. 211-116 (Légifrance)
+256, III, bL. 211-115 (Légifrance)
+256, III bis 1, 1°L. 211-119 (Légifrance)
+256, III bis, 1, al. 1 et 4L. 211-121 (Légifrance)
+256, III, al. 1 et 2.L. 211-44 (Légifrance)
+256, III bis, 2 et 3L. 211-122 (Légifrance)
+256, III bis, 5L. 211-123 (Légifrance)
+256, III bis, 1, I, 2° à 3°L. 211-120 (Légifrance)
+256, IV, travaux immobiliersRedondant
+256, IV, 1°L. 211-47 (Légifrance)
+256, IV, 2°, al. 1 à 3 et 5 à 6Doctrinal
+256, V, 1°L. 211-101 (Légifrance)CJUE, 4e ch., 4 mai 2017, n° C-274/15, Commission / Luxembourg, points 85 à 88, CJUE, 8e ch., 19 décembre 2019…CJUE, 4e ch., 4 mai 2017, n° C-274/15, Commission / Luxembourg, points 85 à 88, CJUE, 8e ch., 19 décembre 2019, n° C-707/18, Amărăşti Land Investment, point 38, CJUE, 7e ch., 4 juillet 2024, n° C-179/23, Credidam, points 52 et 53
+256, 2° du V, exceptionL. 211-151 (Légifrance)
+256, 2° du V, exceptionL. 211-152 (Légifrance)
+256, V, 2, principeL. 211-150 (Légifrance)
+256, 2, c, faible valeurL. 211-55 (Légifrance)
+256, 3°, c et dL. 211-36 (Légifrance)CJUE, 1re ch., 4 octobre 2017, n° C-164/16, Commissioners for Her Majesty's Revenue and Customs / Mercedes-Ben…CJUE, 1re ch., 4 octobre 2017, n° C-164/16, Commissioners for Her Majesty's Revenue and Customs / Mercedes-Benz Financial Services UK Ltd, points 34 et suivants
+CGI, art. 256 A
+réparti entre 3 articles du CIBS 2 avec jurisprudence
+L. 211-23 (Légifrance)L. 211-22 (Légifrance)L. 211-17 (Légifrance)
+ Détail des 3 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 256 A, al. 1L. 211-23 (Légifrance)
+256 A, al. 2 à 4L. 211-22 (Légifrance)CJUE, 3e ch., 21 décembre 2023, C-288/22, TP / Administration de l’enregistrement, des domaines et de la TVA, point 52
+256 A, al. 5L. 211-17 (Légifrance)CJUE, 3e ch., 15 avril 2021, n° C-846/19, EQ / Administration de l'Enregistrement, des Domaines et de la TVA, …CJUE, 3e ch., 15 avril 2021, n° C-846/19, EQ / Administration de l'Enregistrement, des Domaines et de la TVA, point 47, CJUE, 10e ch., 13 juillet 2023, n° C-344/22, Gemeinde A / Finanzamt, point 27, CJUE, 5e ch., 12 mai 2016, n° C-520/14, Gemeente Borsele / Staatssecretaris van Financiën et Staatssecretaris van Financiën / Gemeente Borsele, Troisième alinéa : CJUE, 8e ch., 11 juillet 2024, n° C-182/23, Dyrektor Krajowej Informacji Skarbowej / J.S., points 35 et 36
+CGI, art. 256 B
+réparti entre 2 articles du CIBS 1 avec jurisprudence
+L. 213-124 (Légifrance)L. 211-18 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 256 B, dernier alinéaL. 213-124 (Légifrance)
+256 B, al. 1L. 211-18 (Légifrance)1° : CJUE, 4e ch., 29 octobre 2015, n° C-174/14, Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Sa…1° : CJUE, 4e ch., 29 octobre 2015, n° C-174/14, Saudaçor – Sociedade Gestora de Recursos e Equipamentos da Saúde dos Açores SA / Fazenda Pública, 2° : CJUE, 3e ch., 16 juillet 2009, n° C-554/07, Commission / Irlande, point 49, 3° : CJCE, G.C., 16 septembre 2008, n° C-288/07, Commissioners of Her Majesty's Revenue & Customs / Isle of Wight Council e.a., point 79
+CGI, art. 256 bis
+réparti entre 18 articles du CIBS 3 avec jurisprudence
+L. 211-5 (Légifrance)L. 244-4 (Légifrance)L. 241-6 (Légifrance)L. 243-6 (Légifrance)L. 233-20 (Légifrance)L. 211-52 (Légifrance)L. 245-20 (Légifrance)L. 232-5 (Légifrance)L. 252-10 (Légifrance)L. 232-7 (Légifrance)L. 211-121 (Légifrance)L. 232-4 (Légifrance)L. 211-53 (Légifrance)L. 211-117 (Légifrance)L. 211-115 (Légifrance)L. 211-129 (Légifrance)L. 244-7 (Légifrance)L. 211-101 (Légifrance)
+ Détail des 19 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 256 bis, I, 1°L. 211-5 (Légifrance)
+256 bis, I, 1° bis, forces arméesL. 244-4 (Légifrance)
+256 bis, I, 1° bis, régle généraleL. 241-6 (Légifrance)3° : CJCE, 5e ch., 8 mars 2001, n° C-185/89, Velker International Oil Company
+256 bis, I, 1° bis, régle particulièreL. 243-6 (Légifrance)
+256 bis, I, 1°, franchiseL. 233-20 (Légifrance)
+256 bis, I, sauf 1° et 3°L. 211-52 (Légifrance)CJUE, 3e ch., 18 novembre 2010, n° C-84/09, X, point 28
+256 bis, I, 1° bis, covidL. 245-20 (Légifrance)
+256 bis, I, 2, dernier alinéaL. 232-5 (Légifrance)
+256 bis, I, 2° bisL. 252-10 (Légifrance)Al. 1 : CJCE, 5e ch., 8 mars 2001, n° C-185/89, Velker International Oil Company, CJUE, 1re ch., 11 mars 2015,…Al. 1 : CJCE, 5e ch., 8 mars 2001, n° C-185/89, Velker International Oil Company, CJUE, 1re ch., 11 mars 2015, n° C-526/13, Dernier alinéa : CJUE, 1re ch., 11 mars 2015, n° C-526/13
+256 bis, I, 2°, al. 1L. 232-7 (Légifrance)
+256 bis, I, 4°L. 211-121 (Légifrance)
+256 bis, I, 2, a, b et cL. 232-4 (Légifrance)
+256 bis, II, 2°L. 211-53 (Légifrance)
+256 bis, II, 2°, a, admissionL. 211-117 (Légifrance)
+256 bis, II, 2°, a, séjour pour PSL. 211-117 (Légifrance)
+256 bis, II, 2°, bL. 211-115 (Légifrance)
+256 bis, II, 3°L. 211-129 (Légifrance)
+256 bis, II, 4°L. 244-7 (Légifrance)
+256 bis, IIIL. 211-101 (Légifrance)
+CGI, art. 256 C
+réparti entre 15 articles du CIBS 2 autres devenirs 3 avec jurisprudence
+L. 234-19 (Légifrance)L. 234-2 (Légifrance)L. 234-13 (Légifrance)L. 234-5 (Légifrance)L. 234-6 (Légifrance)L. 234-7 (Légifrance)L. 234-10 (Légifrance)DéclasséL. 234-9 (Légifrance)L. 234-8 (Légifrance)L. 234-23 (Légifrance)L. 234-26 (Légifrance)RedondantL. 234-12 (Légifrance)L. 234-25 (Légifrance)L. 234-18 (Légifrance)L. 234-16 (Légifrance)
+ Détail des 18 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 256 C, 3, al. 3, ph. 2L. 234-19 (Légifrance)
+256 C, IL. 234-2 (Légifrance)1° : CJUE, 1re ch., 1 décembre 2022, n° C-141/20, point 79, 2° : CJUE, 1re ch., 1 décembre 2022, n° C-141/20, points 64 et 68
+256 C, I, établissements stables non situés en France,L. 234-13 (Légifrance)CJUE, 3e ch., 11 mars 2021, n° C-812/19, Danske Bank
+256 C, II, 1L. 234-5 (Légifrance)
+256 C, II, 2L. 234-6 (Légifrance)
+256 C, II, 3L. 234-7 (Légifrance)
+256 C, II, 4 et III, 3, sauf al. 3, et 4L. 234-10 (Légifrance)
+256 C, deuxième à dernier alinéas du 1 et 4 du II, second alinéa du 2, 3 à l’exception du troisième alinéa, et 4 à 6 du IIIDéclassé
+256 C, III, 1, ph. 1L. 234-9 (Légifrance)
+256 C, III, 1, ph. 2L. 234-8 (Légifrance)
+256 C, III, 2, al. 1, ph. 1L. 234-23 (Légifrance)
+256 C, III, 2, al. 1, ph. 2L. 234-26 (Légifrance)
+256 C, III, 2, al. 2Déclassé
+256 C, III, 2, al. 2Redondant
+256 C, III, 3, al. 3, ph. 1L. 234-12 (Légifrance)CJUE, 11 juillet 2024, n° C-184/23, Finanzamt T II, points 38 à 42, CJUE, 1re ch., 1 décembre 2022, n° C-269/20
+256 C, III, 5L. 234-25 (Légifrance)
+256 C, III, 6, pour partieL. 234-18 (Légifrance)
+256 C , III, 7L. 234-16 (Légifrance)
+CGI, art. 256 ter
+réparti entre 4 articles du CIBS
+L. 211-105 (Légifrance)L. 211-106 (Légifrance)L. 211-103 (Légifrance)L. 211-104 (Légifrance)
+ Détail des 4 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 256 ter, 1L. 211-105 (Légifrance)
+256 ter, 2L. 211-106 (Légifrance)
+256 ter, 3, aL. 211-103 (Légifrance)
+256 ter, 3, bL. 211-104 (Légifrance)
+CGI, art. 256-0
+1 article du CIBS
+L. 211-7 (Légifrance)
+ Détail des 1 ligneFragment de l'article d'origineDevientJurisprudence codifiée
+ 256-0L. 211-7 (Légifrance)
+CGI, art. 257
+réparti entre 20 articles du CIBS 2 autres devenirs 7 avec jurisprudence
+L. 231-3 (Légifrance)L. 231-4 (Légifrance)L. 231-7 (Légifrance)L. 231-12 (Légifrance)L. 231-8 (Légifrance)L. 231-40 (Légifrance)L. 231-41 (Légifrance)L. 221-25 (Légifrance)L. 221-26 (Légifrance)L. 221-23 (Légifrance)L. 221-27 (Légifrance)L. 221-28 (Légifrance)L. 211-45 (Légifrance)L. 211-46 (Légifrance)L. 221-21 (Légifrance)L. 221-22 (Légifrance)L. 211-50 (Légifrance)L. 211-51 (Légifrance)ReclasséRedondantL. 241-4 (Légifrance)L. 241-7 (Légifrance)
+ Détail des 23 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 257, I, 1L. 231-3 (Légifrance)
+257, I, 1L. 231-4 (Légifrance)
+257, I, 2, 1°L. 231-7 (Légifrance)CJUE, 3e ch., 30 septembre 2021, n° C-299/20, Icade Promotion SAS, points 50 et 51
+257, I, 2, 2°, anciennetéL. 231-12 (Légifrance)
+257, I, 2, 2°, définitionL. 231-8 (Légifrance)
+257, I, 3, 1°L. 231-40 (Légifrance)
+257, I, 3, 2°L. 231-41 (Légifrance)
+257, II, 1, 1°, sauf exclusionL. 221-25 (Légifrance)
+257, II, 1, 1°, exclusionL. 221-26 (Légifrance)
+257, II, 1, 1°, deux dernières phrasesL. 221-23 (Légifrance)1° : cf. CJCE, 27 avril 1999, n° C-48/97, Kuwait Petroleum (GB) Ltd / Commissioners of Customs & Excise, point…1° : cf. CJCE, 27 avril 1999, n° C-48/97, Kuwait Petroleum (GB) Ltd / Commissioners of Customs & Excise, point 22, 2° : CJUE, 7e ch., 5 octobre 2023, n° C-505/22, Deco Proteste - Editores Lda / Autoridade Tributária e Aduaneira
+257, II, 1, 1°, faible valeurL. 221-27 (Légifrance)
+257, II, 1, 1°, échantillonsL. 221-28 (Légifrance)CJUE, 3e ch., 30 septembre 2010, n° C-581/08, EMI Group Ltd / The Commissioners for Her Majesty's Revenue and Customs
+257, II, 1, 1°, sauf dons et 4°L. 211-45 (Légifrance)1° : CJCE, 27 avril 1999, n° C-48/97, Kuwait Petroleum (GB) Ltd / Commissioners of Customs & Excise, points 21…1° : CJCE, 27 avril 1999, n° C-48/97, Kuwait Petroleum (GB) Ltd / Commissioners of Customs & Excise, points 21 à 23, 2° : CJUE, 10e ch., 16 juin 2016, n° C-229/15, Minister Finansów / Jan Mateusiak, points 25 à 27, CJUE, 1re ch., 30 mars 2006, n° C-184/04, Uudenkaupungin kaupunki, point 34, CJUE, 4e ch., 12 février 2009, n° C-515/07, Vereniging Noordelijke Land- en Tuinbouw Organisatie / Staatssecretaris van Financiën, point 39
+257, II, 1, 1°, sauf dons et 4°, biens incorporésL. 211-46 (Légifrance)CJUE, 5e ch., 17 mai 2001, n° C-322/99 et C-323/99, Finanzamt Burgdorf / Hans-Georg Fischer et Finanzamt Düsseldorf-Mettmann / Klaus Brandenstein
+257, II, 1, 2°L. 221-21 (Légifrance)
+257, II, 1, 3°L. 221-22 (Légifrance)
+257, II, 2, 1°L. 211-50 (Légifrance)
+257, II, 2, 2°L. 211-51 (Légifrance)Al. 2 : CJUE, 1re ch., 20 janvier 2021, n° C-288/19, QM / Finanzamt Saarbrücken, point 34
+257, II, 3Reclassé
+257, II, 3, les LASMRedondant
+257, IIIRedondant
+257, III, sauf régularisationL. 241-4 (Légifrance)
+257, III, 2°, régularisationL. 241-7 (Légifrance)CJUE, 3e ch., 30 septembre 2021, n° C-299/20, Icade Promotion SAS, points 50 et 51
+CGI, art. 257 bis
+réparti entre 2 articles du CIBS 1 avec jurisprudence
+L. 211-108 (Légifrance)L. 234-14 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 257 bis, 1 et 3L. 211-108 (Légifrance)Al. 2 : CJUE, ord., 9e ch., 16 janvier 2023, n° C-729/21, W. sp. z o.o. / Dyrektor Izby Administracji Skarbowej w Łodzi, point 36
+257 bis, al. 2L. 234-14 (Légifrance)
+CGI, art. 257 ter
+réparti entre 4 articles du CIBS 1 avec jurisprudence
+L. 211-2 (Légifrance)L. 211-14 (Légifrance)L. 211-15 (Légifrance)L. 253-4 (Légifrance)
+ Détail des 4 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 257 ter, I, al. 1L. 211-2 (Légifrance)
+257 ter, I, al. 2L. 211-14 (Légifrance)CE, 23 juillet 2024, n° 488974
+257 ter, IIL. 211-15 (Légifrance)
+257 ter, IIIL. 253-4 (Légifrance)
+CGI, art. 258
+réparti entre 9 articles du CIBS 1 autre devenir 1 avec jurisprudence
+L. 211-66 (Légifrance)L. 211-67 (Légifrance)L. 211-65 (Légifrance)L. 211-136 (Légifrance)RedondantL. 251-20 (Légifrance)L. 251-19 (Légifrance)L. 211-143 (Légifrance)L. 252-11 (Légifrance)L. 211-126 (Légifrance)
+ Détail des 10 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 258, I, aL. 211-66 (Légifrance)
+258, I, b, I, bL. 211-67 (Légifrance)
+258, I , cL. 211-65 (Légifrance)
+258, I, dL. 211-136 (Légifrance)
+258, IIRedondant
+258, III, bL. 251-20 (Légifrance)
+258, III,aL. 251-19 (Légifrance)
+258, IV, al. 1 et V, 2°L. 211-143 (Légifrance)
+258, IV, dL. 252-11 (Légifrance)CJCE, 3e ch., 14 février 1985, n° 168/84, point 21, CJUE, 3e ch., 21 avril 2016, n° C-33/16, points 23 et 46
+258, VL. 211-126 (Légifrance)
+CGI, art. 258 A
+réparti entre 2 articles du CIBS 1 avec jurisprudence
+L. 211-142 (Légifrance)L. 252-11 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 258 A, I, 1°, a1 et 2°, al. 1L. 211-142 (Légifrance)
+258 A, IIL. 252-11 (Légifrance)CJCE, 3e ch., 14 février 1985, n° 168/84, point 21, CJUE, 3e ch., 21 avril 2016, n° C-33/16, points 23 et 46
+CGI, art. 258 C
+réparti entre 3 articles du CIBS
+L. 211-68 (Légifrance)L. 216-9 (Légifrance)L. 214-15 (Légifrance)
+ Détail des 3 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 258 C, I, IL. 211-68 (Légifrance)
+258 C, II, al. 1L. 216-9 (Légifrance)
+258 C, II, al. 2, II, al. 2L. 214-15 (Légifrance)
+CGI, art. 258 D
+réparti entre 2 articles du CIBS
+L. 216-11 (Légifrance)L. 216-12 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 258 D, I, 1° à 4°L. 216-11 (Légifrance)
+258 D, IIL. 216-12 (Légifrance)
+CGI, art. 259
+réparti entre 2 articles du CIBS
+L. 211-92 (Légifrance)L. 211-93 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 259, 1°L. 211-92 (Légifrance)
+259, 2°L. 211-93 (Légifrance)
+CGI, art. 259 A
+réparti entre 17 articles du CIBS 1 avec jurisprudence
+L. 211-81 (Légifrance)L. 211-82 (Légifrance)L. 211-89 (Légifrance)L. 211-76 (Légifrance)L. 211-38 (Légifrance)L. 211-37 (Légifrance)L. 211-75 (Légifrance)L. 211-85 (Légifrance)L. 211-77 (Légifrance)L. 211-90 (Légifrance)L. 211-100 (Légifrance)L. 253-5 (Légifrance)L. 211-83 (Légifrance)L. 211-88 (Légifrance)L. 211-137 (Légifrance)L. 211-135 (Légifrance)L. 211-87 (Légifrance)
+ Détail des 17 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 259 A, 1°, aL. 211-81 (Légifrance)
+259 A, 1°, b, hors bateauxL. 211-82 (Légifrance)
+259 A, 2°L. 211-89 (Légifrance)
+259 A, 3°, al. 1 et 4°, transport de biensL. 211-76 (Légifrance)
+259 A, 3°, al. 2L. 211-38 (Légifrance)
+259 A, 3°, al. 2 et 3L. 211-37 (Légifrance)CJUE, 3e ch., 27 septembre 2007, n° C-409/04, The Queen, à la demande de Teleos plc et autres / Commissioners of Customs & Excise, points 30 et suivants
+259 A, 4° le transport de personnesL. 211-75 (Légifrance)
+259 A, 5° bL. 211-85 (Légifrance)
+259 A, 6° aL. 211-77 (Légifrance)
+259 A, 6°, bL. 211-90 (Légifrance)
+259 A, 7°L. 211-100 (Légifrance)
+259 A, 8°L. 253-5 (Légifrance)
+259 A, 1°, c, bateauxL. 211-83 (Légifrance)
+259 A, 5° bis, hors droit d’accèsL. 211-88 (Légifrance)
+259 A, 5°, c, al. 1L. 211-137 (Légifrance)
+259 A, 5°, c, al. 2 à 4L. 211-135 (Légifrance)
+259 A, 5° a, et 5° bis, droit d’accèsL. 211-87 (Légifrance)
+CGI, art. 259 B
+réparti entre 3 articles du CIBS
+L. 211-97 (Légifrance)L. 211-98 (Légifrance)L. 251-21 (Légifrance)
+ Détail des 3 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 259 B, 2°L. 211-97 (Légifrance)
+259 B, sauf 10° à 12°L. 211-98 (Légifrance)
+259 B, 13°L. 251-21 (Légifrance)
+CGI, art. 259 C
+réparti entre 4 articles du CIBS
+L. 211-94 (Légifrance)L. 211-83 (Légifrance)L. 211-82 (Légifrance)L. 211-98 (Légifrance)
+ Détail des 4 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 259 CL. 211-94 (Légifrance)
+259 C, 1° et 2°, bateauxL. 211-83 (Légifrance)
+259 C, 2°, hors bateauxL. 211-82 (Légifrance)
+259 C, 3°L. 211-98 (Légifrance)
+CGI, art. 259 D
+réparti entre 5 articles du CIBS
+L. 211-146 (Légifrance)L. 232-16 (Légifrance)L. 232-15 (Légifrance)L. 232-18 (Légifrance)L. 232-17 (Légifrance)
+ Détail des 5 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 259 D, I, 1L. 211-146 (Légifrance)
+259 D, I, 2 et II, 1L. 232-16 (Légifrance)
+259 D, I, 2 et II, 1, opérationsL. 232-15 (Légifrance)
+259 D, I, 2 et 3 et II, territorialitéL. 232-18 (Légifrance)
+259 D, I, 3 et II, 2L. 232-17 (Légifrance)
+CGI, art. 259-0
+réparti entre 3 articles du CIBS
+L. 232-11 (Légifrance)L. 211-72 (Légifrance)L. 211-74 (Légifrance)
+ Détail des 3 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 259-0, exclusionL. 232-11 (Légifrance)
+259-0, PMNAL. 211-72 (Légifrance)
+259-0, 1°, particuliersL. 211-74 (Légifrance)
+CGI, art. 260
+réparti entre 3 articles du CIBS
+L. 231-28 (Légifrance)L. 231-15 (Légifrance)L. 231-30 (Légifrance)
+ Détail des 3 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 260, 2°, bL. 231-28 (Légifrance)
+260, 5° bisL. 231-15 (Légifrance)
+260, 6°L. 231-30 (Légifrance)
+CGI, art. 260 A
+réparti entre 3 articles du CIBS
+L. 211-109 (Légifrance)L. 213-124 (Légifrance)L. 211-110 (Légifrance)
+ Détail des 3 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 260 A, al. 1 à 6L. 211-109 (Légifrance)
+260 A, al. 2L. 213-124 (Légifrance)
+260 A, al. 7L. 211-110 (Légifrance)
+CGI, art. 260 B
+réparti entre 2 articles du CIBS
+L. 213-134 (Légifrance)L. 234-15 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 260 BL. 213-134 (Légifrance)
+260 B, al. 4L. 234-15 (Légifrance)
+CGI, art. 260 C
+1 article du CIBS
+L. 213-135 (Légifrance)
+ Détail des 1 ligneFragment de l'article d'origineDevientJurisprudence codifiée
+ 260 CL. 213-135 (Légifrance)
+CGI, art. 260 CA
+1 article du CIBS
+L. 232-6 (Légifrance)
+ Détail des 1 ligneFragment de l'article d'origineDevientJurisprudence codifiée
+ 260 CAL. 232-6 (Légifrance)
+CGI, art. 260 D
+réparti entre 2 articles du CIBS
+L. 231-21 (Légifrance)L. 213-260 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 260 D, exonérationL. 231-21 (Légifrance)
+260 D, taux dérogatoireL. 213-260 (Légifrance)
+CGI, art. 261
+réparti entre 41 articles du CIBS 1 autre devenir 8 avec jurisprudence
+ObsolèteL. 213-143 (Légifrance)L. 213-171 (Légifrance)L. 213-164 (Légifrance)L. 213-79 (Légifrance)L. 213-80 (Légifrance)L. 213-100 (Légifrance)L. 213-96 (Légifrance)L. 213-98 (Légifrance)L. 213-99 (Légifrance)L. 213-101 (Légifrance)L. 213-91 (Légifrance)L. 213-94 (Légifrance)L. 213-93 (Légifrance)L. 213-87 (Légifrance)L. 213-88 (Légifrance)L. 213-89 (Légifrance)L. 213-111 (Légifrance)L. 213-112 (Légifrance)L. 213-119 (Légifrance)L. 213-120 (Légifrance)L. 213-224 (Légifrance)L. 213-121 (Légifrance)L. 213-122 (Légifrance)L. 231-16 (Légifrance)L. 231-17 (Légifrance)L. 213-107 (Légifrance)L. 213-109 (Légifrance)L. 213-113 (Légifrance)L. 213-106 (Légifrance)L. 213-116 (Légifrance)L. 213-115 (Légifrance)L. 213-104 (Légifrance)L. 213-86 (Légifrance)L. 213-85 (Légifrance)L. 213-105 (Légifrance)L. 213-117 (Légifrance)L. 213-110 (Légifrance)L. 245-26 (Légifrance)L. 213-127 (Légifrance)L. 213-82 (Légifrance)L. 213-81 (Légifrance)
+ Détail des 44 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 261, 1°, gObsolète
+261, 1, 4°L. 213-143 (Légifrance)
+261, 2, 3°L. 213-171 (Légifrance)
+261, 2, 4°L. 213-164 (Légifrance)
+261, 3, 1°, a, al. 1 et 2, biens affectés à une activité exonéréeL. 213-79 (Légifrance)CJUE, 9e ch., 9 mars 2023, n° C-42/22, Generali Seguros, réponse à la deuxième question
+261, 3, 1°, a, al. 1 et 2, exclusionsL. 213-80 (Légifrance)CJCE, 3e ch., 8 décembre 2005, n° C-280/04, Jyske Finans, point 25, CJUE, 3e ch., 19 juillet 2012, n° C-160/11, Bawaria Motors
+261, 3. 1°, a, al. 3Obsolète
+261, 4, 1°L. 213-100 (Légifrance)CJUE, 1e ch., 26 février 2015, C-144/13, VDP Dental Laboratory e.a., notamment le point 57
+261, 4, 1° ter, les travaux de biologie médicaleL. 213-96 (Légifrance)
+261, 4, 1°, sauf les travaux de biologie médicale et les prothèses dentairesL. 213-98 (Légifrance)
+261, 4, 1° bis et 1° terL. 213-96 (Légifrance)CJUE, 8e ch., 7 avril 2022, n° C-228/20, CJCE, 6 novembre 2003, n° C-45/01, Dornier, CJCE, 11 janvier 2001, n° C-79/99, Commission / France
+261, 4, 2°L. 213-99 (Légifrance)
+261, 4., 3°.L. 213-101 (Légifrance)
+261, 4, 4°, b.L. 213-91 (Légifrance)CJUE, 3e ch., 21 octobre 2021, n° C-373/19, Dubrovin & Tröger – Aquatics
+261, 4., 4° a., al 1L. 213-94 (Légifrance)
+261, 4., 4°a., al 1 et 5.L. 213-93 (Légifrance)
+261, 4, 4°, a., al. 2L. 213-87 (Légifrance)
+261, 4, 4° a, al. 3L. 213-88 (Légifrance)
+261, 4, 4° a, al. 4L. 213-89 (Légifrance)
+261, 4., 8° bisL. 213-111 (Légifrance)
+261, 4., 8° terL. 213-112 (Légifrance)
+261, 4, 9°, définitionL. 213-119 (Légifrance)
+261, 4, 9°, exonérationL. 213-120 (Légifrance)
+261, 4, 10°L. 213-224 (Légifrance)
+261, 4, 11°, champL. 213-121 (Légifrance)CJUE, 3e ch., 21 avril 2015, n° C-114/14, Kc / Skatteverket, CJUE, 3e ch., 23 avril 2009, n° C-357/07, TNT Post UK Ltd, points 28 à 40
+261, 4, 11°, exclusionsL. 213-122 (Légifrance)CJUE, 23 avril 2009, n° C-357/07, TNT Post UK Ltd, points 41 à 49
+261, 5, 1°L. 231-16 (Légifrance)
+261, 5, 2°L. 231-17 (Légifrance)
+261, 7, 1 terL. 213-107 (Légifrance)
+261, 7, 1° bisL. 213-109 (Légifrance)
+261, 7, 1° quaterL. 213-113 (Légifrance)
+261, 7, 1°, a, aide socialeL. 213-106 (Légifrance)
+261, 7, 1°, a, cultureL. 213-116 (Légifrance)
+261, 7, 1°, a, sportL. 213-115 (Légifrance)
+261, 7, 1° b, al. 1L. 213-104 (Légifrance)
+261, 7, 1°, a, al. 1 et 6L. 213-86 (Légifrance)
+261, 7, 1°, a, al. 2 à 4L. 213-85 (Légifrance)
+261, 7, 1°, b, al. 2 à 5L. 213-105 (Légifrance)
+261, 7, 1°, a, culture, al. 3 à 5L. 213-117 (Légifrance)
+261, 7, 3°L. 213-110 (Légifrance)
+261, 8, livraisons et prestationsL. 245-26 (Légifrance)
+261, 7, 1°, cL. 213-127 (Légifrance)
+261, 7, 1° d, al. 1 à 11L. 213-82 (Légifrance)
+261, 7, 1°, d, al. 12 et 13L. 213-81 (Légifrance)CJUE, 3e ch., 10 décembre 2020, n° C-488/18, CJCE, 5e ch., 20 mars 2002, n° C-174/00, Kennemer Golf
+CGI, art. 261 A
+2 autres devenirs
+ObsolèteRedondant
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 261 AObsolète
+261 ARedondant
+CGI, art. 261 B
+réparti entre 2 articles du CIBS 2 avec jurisprudence
+L. 213-126 (Légifrance)L. 213-125 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 261 B, al. 1, définitionL. 213-126 (Légifrance)CJUE, 4e ch., 4 mai 2017, n° C-274/15, Commission / Luxembourg, point 82, 1° : CJUE, 3e ch., 20 novembre 2019,…CJUE, 4e ch., 4 mai 2017, n° C-274/15, Commission / Luxembourg, point 82, 1° : CJUE, 3e ch., 20 novembre 2019, n° C-400/18, Infohos, 2° : CJUE, 3e ch., 21 septembre 2017, n° C-616/15, Commission / Allemagne, point 44, CJUE, 3e ch., 21 septembre 2017, n° C-605/15, Aviva Towarzystwo Ubezpieczeń na Życie SA, point 25, CJUE, 3e ch., 21 septembre 2017, n° C-326/15, DNB Banka AS, point 30
+261 B, al. 1, l’exonérationL. 213-125 (Légifrance)2° : CJUE, 20 novembre 2003, n° C-8/01, Assurandor
+CGI, art. 261 C
+réparti entre 8 articles du CIBS 1 autre devenir 6 avec jurisprudence
+L. 213-137 (Légifrance)L. 213-139 (Légifrance)L. 213-142 (Légifrance)L. 213-144 (Légifrance)ObsolèteL. 213-129 (Légifrance)L. 213-123 (Légifrance)L. 213-140 (Légifrance)L. 213-141 (Légifrance)
+ Détail des 9 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 261 C, 1°, aL. 213-137 (Légifrance)
+261 C, 1°, a et b, gestionL. 213-139 (Légifrance)CJUE, 5e ch., 19 avril 2007, n° C-455/05, Velvet & Steel Immobilien
+261 C, 1°, eL. 213-142 (Légifrance)CJUE, 3e ch., 12 juin 2014, n° C-461/12, Granton Advertising, points 27 à 28, CJCE, 13 décembre 2001, n° C-235…CJUE, 3e ch., 12 juin 2014, n° C-461/12, Granton Advertising, points 27 à 28, CJCE, 13 décembre 2001, n° C-235/00, CSC Financial Services, points 29 et 30, dernier alinéa : CJUE, 5 juillet 2012, n° C-259/11, DTZ Zadelhoff
+261 C, 1°, fL. 213-144 (Légifrance)CJUE, 3e ch., 7 mars 2013, n° C-424/11, Wheels Common Investment Fund Trustees, CJUE, 3e ch., 9 décembre 2015, n° C-595/13, Fiscale Eenheid X
+261 C, 1°, gObsolète
+261 C, 2°L. 213-129 (Légifrance)CJUE, 3e ch., 8 juillet 2021, n° C-695/19, Finanzamt Österreich, points 40 à 47, CJCE, 6e ch., 25 février 1999…CJUE, 3e ch., 8 juillet 2021, n° C-695/19, Finanzamt Österreich, points 40 à 47, CJCE, 6e ch., 25 février 1999, n° C-349/96, CPP, CJUE, 3e ch., 8 octobre 2020, n° C-235/19, Q-GmbH, points 35 et 36
+261 C, 3°L. 213-123 (Légifrance)
+261 C, 1°, cL. 213-140 (Légifrance)CJUE, 5e ch., 22 octobre 2015, n° C-264/14, Hedqvist, point 40, CJUE, 3e ch., 12 juin 2014, n° C-461/12, Grant…CJUE, 5e ch., 22 octobre 2015, n° C-264/14, Hedqvist, point 40, CJUE, 3e ch., 12 juin 2014, n° C-461/12, Granton Advertising, CJUE, 5e ch., 26 mai 2016, n° C-607/14, Bookit, CJUE, 5e ch., 25 juillet 2018, n° C-5/17, DPAS, CJUE, 3e ch., 3 octobre 2019, n° C-42/18, Cardpoint
+261 C, 1°, dL. 213-141 (Légifrance)CJUE, 5e ch., 22 octobre 2015, n° C-264/14, Hedqvist
+CGI, art. 261 D
+réparti entre 9 articles du CIBS
+L. 231-30 (Légifrance)L. 231-28 (Légifrance)L. 231-29 (Légifrance)L. 213-147 (Légifrance)L. 231-24 (Légifrance)L. 231-22 (Légifrance)L. 231-23 (Légifrance)L. 231-25 (Légifrance)L. 231-21 (Légifrance)
+ Détail des 9 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 261 D, 1° et 1° bisL. 231-30 (Légifrance)
+261 D, 1° bis et 2°, première partieL. 231-28 (Légifrance)
+261 D, 2°, deuxième partieL. 231-29 (Légifrance)
+261 D, 3°L. 213-147 (Légifrance)
+261 D, 4°, b bisL. 231-24 (Légifrance)
+261 D, 4°, b, critèresL. 231-22 (Légifrance)
+261 D, 4°, b, al. 1L. 231-23 (Légifrance)
+261 D, 1° bis et 4°, c, logement-foyerL. 231-25 (Légifrance)
+261 D, 1° bis et 4°, al. 1 et cL. 231-21 (Légifrance)
+CGI, art. 261 E
+réparti entre 2 articles du CIBS 1 avec jurisprudence
+L. 213-145 (Légifrance)L. 213-58 (Légifrance)
+ Détail des 2 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 261 E, 1°L. 213-145 (Légifrance)
+261 E, 2°L. 213-58 (Légifrance)CJUE, 3e ch., 24 octobre 2013, n° C-440/12, Metropol Spielstätten Unternehmergesellschaft, points 34 à 44, CJU…CJUE, 3e ch., 24 octobre 2013, n° C-440/12, Metropol Spielstätten Unternehmergesellschaft, points 34 à 44, CJUE, 3e ch., 19 juillet 2012, n° C-377/11, International Bingo Technology, CJUE, 5e ch., 17 septembre 2002, n° C-498/99, Town & County Factors, CJUE, 6e ch., 5 mai 1994, n° C-38/93, Glawe
+CGI, art. 262
+réparti entre 19 articles du CIBS 7 avec jurisprudence
+L. 213-200 (Légifrance)L. 213-16 (Légifrance)L. 213-12 (Légifrance)L. 213-14 (Légifrance)L. 213-15 (Légifrance)L. 213-23 (Légifrance)L. 213-17 (Légifrance)L. 241-2 (Légifrance)L. 241-9 (Légifrance)L. 241-10 (Légifrance)L. 241-3 (Légifrance)L. 241-11 (Légifrance)L. 213-198 (Légifrance)L. 213-197 (Légifrance)L. 213-199 (Légifrance)L. 213-204 (Légifrance)L. 213-202 (Légifrance)L. 254-8 (Légifrance)L. 213-27 (Légifrance)
+ Détail des 21 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 262, 10°L. 213-200 (Légifrance)
+262, I, 1°, servicesL. 213-16 (Légifrance)CJUE, 3e ch., 29 juin 2017, n° C-288/16, L.Č.
+262, I, 1° et 2°, al. 1, principeL. 213-12 (Légifrance)
+262, I, 2°, al. 1, limitationL. 213-14 (Légifrance)
+262, I, 2°, al. 2, a. à dL. 213-15 (Légifrance)CJUE, 4e ch., 28 février 2018, n° C-307/16, Pieńkowski
+262, II, 1°, applicationL. 213-23 (Légifrance)
+262, II, 1°, principeL. 213-17 (Légifrance)
+262, II, 2°, définitionL. 241-2 (Légifrance)1° : CJUE, 3e ch., 13 mars 2019, n° C-291/18, point 21, 2° : Dernier alinéa : CJUE, 3e ch., 21 juillet 2011, n° C-116/10
+262, II, 2° à 7°, communL. 241-9 (Légifrance)2° : CJUE, 3e ch., 18 juillet 2007, n° C-97/06, CJUE, 3e ch., 15 septembre 2011, n° C-33/11
+262, II, 2° à 7°, propre aux enginsL. 241-10 (Légifrance)Al 1 : CJCE, 5e ch., 8 mars 2001, n° C-185/89, Velker International Oil Company, CJUE, 1re ch., 11 mars 2015, …Al 1 : CJCE, 5e ch., 8 mars 2001, n° C-185/89, Velker International Oil Company, CJUE, 1re ch., 11 mars 2015, n° C-526/13, Dernier alinéa : CJUE, 1re ch., 11 mars 2015, n° C-526/13
+262, II, 4°, définitionL. 241-3 (Légifrance)CJCE, 4 octobre 2001, n° C-326/99, Stichting Goed Wonen
+262, II, 7°L. 241-11 (Légifrance)CE, 19 juillet 2024, n° 488052 CE, 12 janvier 2018, n° 384395 CE, 26 juillet 2018, n° 401216
+262, II, 8°L. 213-198 (Légifrance)
+262, II, 8°, pour la partie intérieure, personnesL. 213-197 (Légifrance)
+262, II, 9°L. 213-199 (Légifrance)
+262, II, 11° bisL. 213-204 (Légifrance)
+262, II, 11° bis, personnesL. 213-198 (Légifrance)
+262, II, 11° marchandisesL. 213-202 (Légifrance)
+262, II, 11°, personnesL. 213-197 (Légifrance)
+262, II, 12°L. 254-8 (Légifrance)
+262, II, 14°L. 213-27 (Légifrance)
+CGI, art. 262 bis
+1 article du CIBS
+L. 253-9 (Légifrance)
+ Détail des 1 ligneFragment de l'article d'origineDevientJurisprudence codifiée
+ 262 bisL. 253-9 (Légifrance)
+CGI, art. 262 ter
+réparti entre 12 articles du CIBS 1 avec jurisprudence
+L. 232-7 (Légifrance)L. 211-132 (Légifrance)L. 211-133 (Légifrance)L. 252-10 (Légifrance)L. 213-13 (Légifrance)L. 213-12 (Légifrance)L. 216-8 (Légifrance)L. 233-20 (Légifrance)L. 244-9 (Légifrance)L. 243-10 (Légifrance)L. 213-29 (Légifrance)L. 213-32 (Légifrance)
+ Détail des 12 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 262 terL. 232-7 (Légifrance)
+262 ter, 1° bis, al. 1 et 3L. 211-132 (Légifrance)
+262 ter, 1° bis, al. 2L. 211-133 (Légifrance)
+262 ter, I, 1°, dernier alinéaL. 252-10 (Légifrance)Al. 1 : CJCE, 5e ch., 8 mars 2001, n° C-185/89, Velker International Oil Company, CJUE, 1re ch., 11 mars 2015,…Al. 1 : CJCE, 5e ch., 8 mars 2001, n° C-185/89, Velker International Oil Company, CJUE, 1re ch., 11 mars 2015, n° C-526/13, Dernier alinéa : CJUE, 1re ch., 11 mars 2015, n° C-526/13
+262 ter, I, 1°, al. 1L. 213-13 (Légifrance)
+262 ter, I, 1°, al. 1, 2° et 3°L. 213-12 (Légifrance)
+262 ter, I, 1°, al. 2 et 3L. 216-8 (Légifrance)
+262 ter, I, 1°, al. 4, franchiseL. 233-20 (Légifrance)
+262 ter, II, forces arméesL. 244-9 (Légifrance)
+262 ter, II, relations diploL. 243-10 (Légifrance)
+262 ter, II, 3°L. 213-29 (Légifrance)
+262 ter, IIIL. 213-32 (Légifrance)
+CGI, art. 262-00 bis
+réparti entre 12 articles du CIBS 1 autre devenir 1 avec jurisprudence
+L. 243-4 (Légifrance)L. 243-5 (Légifrance)L. 243-2 (Légifrance)L. 243-3 (Légifrance)L. 244-3 (Légifrance)L. 244-2 (Légifrance)L. 245-15 (Légifrance)L. 245-14 (Légifrance)L. 245-27 (Légifrance)L. 243-9 (Légifrance)L. 244-8 (Légifrance)RedondantL. 243-21 (Légifrance)
+ Détail des 14 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 262-00 bis, 1° à 3°, compétenceL. 243-4 (Légifrance)
+262-00 bis, 1° à 3° et 5°, biens et services éligiblesL. 243-5 (Légifrance)
+262-00 bis, entités 1° à 3° et 5°, éligiblesL. 243-2 (Légifrance)
+262-00 bis, 2°, entités éligiblesL. 243-3 (Légifrance)
+262-00 bis, 4°, biens et services éligiblesL. 244-3 (Légifrance)
+262-00 bis, 4°, entités éligiblesL. 244-2 (Légifrance)1° : CJUE, 1re ch., 1 décembre 2022, n° C-141/20, point 79
+262-00 bis, 6°, biens et services éligiblesL. 245-15 (Légifrance)
+262-00 bis, 6°, entités éligiblesL. 245-14 (Légifrance)
+262-00 bis, 6°, livraisons et prestationsL. 245-27 (Légifrance)
+262-00 bis, I, al. 1, relations diploL. 243-9 (Légifrance)
+262-00 bis, I, al. 1, forces armées et III, seuilL. 244-8 (Légifrance)
+262-00 bis, IIRedondant
+262-00 bis, III, remboursementL. 243-21 (Légifrance)
+262-00 bis, III, seuilL. 243-9 (Légifrance)
+CGI, art. 262-0 bis
+réparti entre 2 articles du CIBS 2 autres devenirs
+DéclasséL. 215-40 (Légifrance)L. 218-5 (Légifrance)CGI, art. 1788 F
+ Détail des 4 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 262-0 bis, deuxième à dernier alinéas du I et IIDéclassé
+262-0 bis, I, II et IVL. 215-40 (Légifrance)
+262-0 bis, III et III bis, procéduresL. 218-5 (Légifrance)
+262-0 bis, III et III bis, sanctionsCGI, art. 1788 F
+CGI, art. 263
+réparti entre 3 articles du CIBS
+L. 213-17 (Légifrance)L. 213-24 (Légifrance)L. 253-11 (Légifrance)
+ Détail des 3 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 263,L. 213-17 (Légifrance)
+263, al. 1L. 213-24 (Légifrance)
+263, al. 2L. 253-11 (Légifrance)
+CGI, art. 266
+réparti entre 6 articles du CIBS 2 autres devenirs 1 avec jurisprudence
+L. 213-77 (Légifrance)L. 213-56 (Légifrance)L. 213-57 (Légifrance)RedondantL. 253-8 (Légifrance)DoctrinalL. 213-59 (Légifrance)L. 213-63 (Légifrance)
+ Détail des 16 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 266, 1 bisL. 213-77 (Légifrance)
+266, 1, aL. 213-56 (Légifrance)
+266, 1, a bisL. 213-57 (Légifrance)
+266, 1, bRedondant
+266, 1, b terRedondant
+266, 1, eL. 253-8 (Légifrance)
+266, 1, fRedondant
+266, 1, f bisRedondant
+266, 2, bRedondant
+266, 2, a et 6Doctrinal
+266, 2, a et 6Redondant
+266, 5Redondant
+266, 1, c, biensL. 213-59 (Légifrance)
+266, 1, c, servicesL. 213-63 (Légifrance)Al. 2 : CJCE, 5e ch., 8 mars 2001, n° C-415/98, Bakcsi
+266, 1. dRedondant
+266, 1. d.Redondant
+CGI, art. 267
+réparti entre 7 articles du CIBS 3 avec jurisprudence
+L. 213-66 (Légifrance)L. 213-68 (Légifrance)L. 213-71 (Légifrance)L. 213-74 (Légifrance)L. 213-73 (Légifrance)L. 214-17 (Légifrance)L. 216-15 (Légifrance)
+ Détail des 7 lignesFragment de l'article d'origineDevientJurisprudence codifiée
+ 267, I, 1°L. 213-66 (Légifrance)CJUE, 3e ch., 5 décembre 2013, n° C-618/11, C-637/11 et C-659/11, TVI, points 37 et 39
+267, I, 2°L. 213-68 (Légifrance)CJUE, 5e ch., 8 décembre 2016, n° C-208/15, Stock ’94 Szolgáltató Zrt
+267, II, 1°L. 213-71 (Légifrance)
+267, II, 2, dérogationL. 213-74 (Légifrance)
+267, II, 2, principeL. 213-73 (Légifrance)CJUE, 3e ch., 20 mai 2010, n° C-228/09, SGS Belgium e.a., point 40, CJUE, 3e ch., 28 juillet 2011, n° C-106/10…CJUE, 3e ch., 20 mai 2010, n° C-228/09, SGS Belgium e.a., point 40, CJUE, 3e ch., 28 juillet 2011, n° C-106/10, Lidl & Companhia, CJUE, 3e ch., 5 décembre 2013, n° C-618/11, TVI
+267, IIIL. 214-17 (Légifrance)
+267, III, constatationL. 216-15 (Légifrance)
+ Afficher plus de résultats
+ Que signifient « redondant », « déclassé », « doctrinal » ?
+ Ces libellés figurent dans la table officielle. Notre lecture :
+ Déclassé : la disposition relève du pouvoir réglementaire. Elle a vocation à être reprise par décret dans la partie réglementaire du CIBS.
+ Redondant : la disposition n'est pas reprise car une autre règle du CIBS couvre déjà son contenu.
+ Obsolète : la disposition n'a plus d'objet et n'est pas reprise.
+ Doctrinal : pour un article du CGI, contenu jugé interprétatif et non repris dans la loi ; pour un article nouveau, doctrine administrative inscrite dans la loi.
+ Reclassé : contenu déplacé ; se reporter à la table officielle pour la destination.
+ Articles nouveaux : la table les classe en définition, jurisprudence, transposition, panneau indicateur (article de renvoi), base de déclassement (renvoi au décret), explicitation, doctrinal.
+ Fiches pratiques
+ Fiches pratiques
+ Trois formats : les cas pratiques (une situation, un raisonnement en trois temps, une réponse), les fiches courtes ce qui ne devrait pas changer, et les zones d'incertitude, avec ce qu'il faut faire en attendant.
+ Rechercher une fiche
+ Thème
+ Format
+ Degré de certitude
+ Inchangé Le texte est clair et reprend la règle antérieure.
+ Probable Lecture cohérente avec la jurisprudence, mais ni l'administration ni le juge ne l'ont confirmée.
+ Incertain Rédaction ambiguë, notion non définie ou texte d'application manquant.
+ Aucune doctrine ni décision ne porte encore sur le CIBS, et « inchangé » signifie donc que le texte ne laisse pas de place au doute, pas qu'il a été commenté.
+ Point d'attention, associations et organismes sans but lucratifLe régime de l'impôt sur les sociétés ne change pas, la règle des « 4P » et les positions sectorielles publiées au BOFiP conservent leur valeur, et l'administration s'est engagée à ce que ses commentaires restent opposables. En TVA, le CIBS reprend le test des « 4P » mais n'en fait plus une cause générale d'exonération, l'opération devant aussi relever d'une liste, aide sociale, sport ou culture aux membres, intérêts collectifs, manifestations de soutien. Une activité peut donc rester non lucrative pour l'impôt sur les sociétés et, à la lettre du code, devenir taxable à la TVA. Le mécénat n'est pas concerné. Lire la fiche
+ À lire avant d'utiliser une ficheChaque fiche illustre une lecture possible du texte à partir d'une situation simplifiée. Un détail de fait peut changer la réponse, et la fiche aide à repérer les questions à poser sans les trancher pour un cas réel. Soumettre ma situation
+Ce qui part dans le CIBS, ce qui reste dans les annexes
+D'où viennent ces informations
+ Contact
+ Soumettre une situation ou nous contacter
+ Deux usages distincts. Soumettre une situation sert à enrichir les fiches du site à partir de cas réels, rendus anonymes. Prendre contact sert à nous écrire pour toute autre raison.
+ Que souhaitez-vous faire ?
+ Soumettre ma situation
+ Prendre contact
+ Décrivez une situation concrète, sans nom de personne ni pièce confidentielle. Nous ferons une analyse et si elle éclaire un point du passage au CIBS, nous pourrons en tirer une fiche, sous une forme simplifiée et anonyme.
+ Pour toute question sur le site, une erreur à signaler, une demande de rendez-vous ou un autre sujet. Une prise de contact ne crée pas de relation de conseil tant qu'une mission n'a pas été acceptée.
+ Prénom
+ Nom
+ Organisation (facultatif)
+ Fonction (facultatif)
+ Adresse e-mail
+ Votre situation
+ Ne pas remplir ce champ
+ J'accepte que les faits de ma situation servent, simplifiés et sans mention de mon nom ni de mon organisation, à rédiger une fiche du site. Je reconnais et accepte qu'une situation très particulière peut rester reconnaissable et je peux retirer cet accord à tout moment (politique de confidentialité).
+ Envoyer
+ Vos données servent uniquement à traiter votre demande. Pour en savoir plus et exercer vos droits, consultez la politique de confidentialité.
+Pourquoi ce site
+Mentions légales
+Politique de confidentialité
+Pourquoi ce siteMentions légalesPolitique de confidentialitéContact
+Passerelle TVA, édité par Perspectives Avocats, à jour au 6 novembre 2026. Information générale, sans valeur de règle de droit ni de consultation, chaque situation appelant une analyse propre.

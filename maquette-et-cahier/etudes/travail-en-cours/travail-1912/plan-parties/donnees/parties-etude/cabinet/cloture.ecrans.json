@@ -1,0 +1,1874 @@
+{
+ "partie": "cabinet/cloture",
+ "ecrans": [
+  {
+   "code": "F17.12",
+   "galerie": "F17.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-double-authentification.html",
+     "titre": "Produire le FEC · double authentification · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html",
+     "titre": "Remise du FEC à la société · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures",
+     "Remise du FEC à la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic",
+     "ÉcrituresJournal : tous les journauxMois : toute l’année 2027Nouvelle écriture143 écritures · 2 024 418,73 € au débit. Cliquez sur une écrit",
+     "Remise du FEC à la sociétéLe FEC que vous remettez devient celui de la société. Il se remet au nom du chef de mission ou du signataire, avec"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Produire le FEC",
+     "intitules": [
+      "Produire le FEC"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Remettre le FEC à la société",
+     "intitules": [
+      "Remettre le FEC à la société"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "AC-LYN · Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "AN · À-nouveaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Affecter une opération",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Afficher 131 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "BQ01 · Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Brouillards1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "CA-ESP-LYN, CA-CB-LYN… · Caisse par mode",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "CH · Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Clôture de l’exercice",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Comptes annuels et liasse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Extournées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "IN · Inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Immobilisations",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "OD · Opérations diverses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Produire et remettre le FEC",
+     "sorte": "affiche",
+     "cible": "F17.12 · Remise du FEC à la société · correction",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "affiche",
+     "cible": "F17.12 · Produire le FEC · double authentification · correction",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Stock et occasions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "TV · TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Tous les journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Toutes143",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Travaux d’inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Télécharger le livre-journal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "VT-LYN · Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Validées141",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · novembre figé · PILIQI",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · saisir une écriture · PILIQI",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · saisir une écriture · PILIQI",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Produire et remettre le FEC",
+     "sorte": "affiche",
+     "cible": "N17.12 · Écritures · FEC remis à la société · PILIQI",
+     "partie_cible": "cabinet/cloture",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "F17.12 · Comptabilité du dossier · tenue dans PILIQI · correction",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "F17.12 · Comptabilité du dossier · tenue dans PILIQI · correction",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · extraction produite · PILIQI",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.4",
+   "galerie": "N13.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-double-authentification.html",
+     "titre": "Produire le FEC · double authentification",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-remise-du-fec.html",
+     "titre": "Remise du FEC à la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures",
+     "Remise du FEC à la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresÉcrituresSaisir une écritureGrand livreBalanceLettrageAffecter une opérationImmobilisationsTravaux d’inventaireClôture de l’exercic",
+     "ÉcrituresJournal : tous les journauxMois : toute l’année 2027Nouvelle écriture143 écritures · 2 024 418,73 € au débit. Cliquez sur une écrit",
+     "Remise du FEC à la sociétéLe FEC que vous remettez devient celui de la société. Il se remet au nom du chef de mission ou du signataire, avec"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Produire le FEC",
+     "intitules": [
+      "Produire le FEC"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Remettre le FEC à la société",
+     "intitules": [
+      "Remettre le FEC à la société"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "AC-LYN · Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "AN · À-nouveaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Affecter une opération",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Afficher 131 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "BQ01 · Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Brouillards1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "CA-ESP-LYN, CA-CB-LYN… · Caisse par mode",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "CH · Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Clôture de l’exercice",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Comptes annuels et liasse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Extournées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "IN · Inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Immobilisations",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "OD · Opérations diverses",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Produire et remettre le FEC",
+     "sorte": "affiche",
+     "cible": "N13.4 · Remise du FEC à la société",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "affiche",
+     "cible": "N13.4 · Produire le FEC · double authentification",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Saisir une écriture",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Stock et occasions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "TV · TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Tous les journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Toutes143",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Travaux d’inventaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "VT-LYN · Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Validées141",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Figer novembre",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Produire et remettre le FEC",
+     "sorte": "affiche",
+     "cible": "N13.4 · Produire le FEC · double authentification",
+     "partie_cible": "cabinet/cloture",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/N13.4-comptabilite-remise-du-fec.html"
+    },
+    {
+     "libelle": "Produire le FEC",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue dans PILIQI",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue dans PILIQI",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.4-comptabilite-double-authentification.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.1",
+   "galerie": "N17.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-etape-1-controles-bloquants.html",
+     "titre": "Clôture · étape 1, contrôles bloquants",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-etape-2-rapprochements-et-lettrages.html",
+     "titre": "Clôture · étape 2, rapprochements et lettrages",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html",
+     "titre": "Clôture · étape 3, inventaire et extournes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-etape-4-revision-visee.html",
+     "titre": "Clôture · étape 5, révision visée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-etape-5-comptes-arretes.html",
+     "titre": "Clôture · étape 4, comptes arrêtés",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-etape-5-revision-sans-objet.html",
+     "titre": "Clôture · révision sans objet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-etape-6-cloture-definitive.html",
+     "titre": "Clôture · étape 6, clôture définitive",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-exercice-clos.html",
+     "titre": "Clôture · exercice clos",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-lien-termine.html",
+     "titre": "Clôture · lien terminé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-role-refuse.html",
+     "titre": "Clôture · rôle refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-sans-signataire.html",
+     "titre": "Clôture · dossier sans signataire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-cloture-societe-suspendue.html",
+     "titre": "Clôture · société suspendue",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Clôture de l’exercice 2027",
+     "Les six étapes",
+     "1 · Contrôles bloquants",
+     "2 · Rapprochements et lettrages au dernier jour",
+     "Confirmation écrite",
+     "3 · Travaux d’inventaire et extournes",
+     "5 · Révision visée",
+     "4 · Comptes arrêtés",
+     "SAS Lebrun Mobile",
+     "6 · Clôture définitive",
+     "Exercice 2026 clos",
+     "SARL Café Rivoli",
+     "Clôture impossible",
+     "Les six étapes en lecture",
+     "SAS Maison Ferrand",
+     "SARL Hôtel des Tilleuls"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Je clôture sans état de rapprochement justifié pour le compte 530000",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Les six étapes1Contrôles bloquantsRefusée2Rapprochements et lettrages3Inventaire et extournes4Comptes arrêtés5Révision visée6Clôture définit",
+     "1 · Contrôles bloquantsCompte d’attente 4711 Bloque la clôtureLe compte 4711 n’est pas soldé : 2 opérations à classer avant la clôture.Anoma",
+     "Les six étapes1Contrôles bloquantsFait2Rapprochements et lettragesEn cours3Inventaire et extournes4Comptes arrêtés5Révision visée6Clôture dé",
+     "2 · Rapprochements et lettrages au dernier jourBanque principale · 512000État de rapprochement au 31/12/2027 justifié : écart 0,00 €.Justifi",
+     "Confirmation écriteJe clôture sans état de rapprochement justifié pour le compte 530000Cette confirmation écrite est gardée au journal d’aud",
+     "Les six étapes1Contrôles bloquantsFait2Rapprochements et lettragesFait3Inventaire et extournesEn cours4Comptes arrêtés5Révision visée6Clôtur",
+     "3 · Travaux d’inventaire et extournesStock de marchandises · écriture IN 2027-12-31Stock final 18 420,00 € contre stock initial 15 260,00 € ",
+     "Les six étapes1Contrôles bloquantsFait2Rapprochements et lettragesFait3Inventaire et extournesFait4Comptes arrêtésFait5Révision viséeEn cour",
+     "5 · Révision viséeLa clôture attend la révision visée au niveau 3 : la lettre de mission signée de ce dossier prévoit la présentation des co",
+     "Les six étapes1Contrôles bloquantsFait2Rapprochements et lettragesFait3Inventaire et extournesFait4Comptes arrêtésEn cours5Révision visée6Cl",
+     "4 · Comptes arrêtésLes comptes arrêtés se figent : ils ne changent plus, une correction passant par l’exercice suivant (comptabilite.md l. 7",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Les six étapes1Contrôles bloquantsFait2Rapprochements et lettragesFait3Inventaire et extournesFait4Comptes arrêtésFait5Révision viséeSans ob",
+     "5 · Révision viséeSans objet : la lettre de mission signée de ce dossier ne prévoit pas la présentation des comptes ; la clôture n’attend pa",
+     "Les six étapes1Contrôles bloquantsFait2Rapprochements et lettragesFait3Inventaire et extournesFait4Comptes arrêtésFait5Révision viséeFait6Cl",
+     "6 · Clôture définitiveLe signataire clôture seul l’exercice 2027, avec la double authentification redemandée (equipe-du-cabinet.md l. 28).Ré",
+     "Exercice 2026 closComptes arrêtésLe 18/02/2027 par Claire D.FaitClôture définitiveLe 20/02/2027 par Claire D., avec la double authentificati",
+     "0731SARL Café RivoliCafé-restaurant · 5 salariésCDPRIB",
+     "Les six étapes1Contrôles bloquantsEn cours2Rapprochements et lettrages3Inventaire et extournes4Comptes arrêtés5Révision visée6Clôture défini",
+     "Clôture impossibleLe lien avec Café Rivoli a pris fin : l’exercice se lit, il ne se clôture plus dans PILIQI.",
+     "Les six étapes en lectureChaque étape se lit ; aucun geste de clôture n’est offert.",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "Clôture impossibleCe dossier n’a pas de signataire valable : la clôture, le FEC et l’attestation attendent qu’un signataire soit désigné.",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "Clôture impossiblePILIQI ne clôture plus d’exercice dans ce dossier tant que la société est suspendue."
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Clôturer l’exercice 2027",
+     "intitules": [
+      "Clôturer l’exercice 2027"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Arrêter les comptes",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · étape 6, clôture définitive",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-5-comptes-arretes.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-lien-termine.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-lien-termine.html"
+    },
+    {
+     "libelle": "Clôturer l’exercice 2027",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · étape 6, clôture définitive",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-6-cloture-definitive.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-lien-termine.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-lien-termine.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Relancer les contrôles",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-lien-termine.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-cloture-lien-termine.html"
+    },
+    {
+     "libelle": "Étape précédente",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-2-rapprochements-et-lettrages.html"
+    },
+    {
+     "libelle": "Étape suivante",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · étape 2, rapprochements et lettrages",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "F17.12 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-role-refuse.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · dossier non lié",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-lien-termine.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · le lien est terminé",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-lien-termine.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-role-refuse.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "Q16.2 · Question ouverte · tuiles et graphique de la synthèse",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-role-refuse.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · case fermée",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Viser au niveau 3",
+     "sorte": "mène à",
+     "cible": "N17.15 · Viser la révision · niveau 3 · PILIQI",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-4-revision-visee.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-1-controles-bloquants.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "F17.12 · Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-cloture-role-refuse.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · étape 4, comptes arrêtés",
+     "partie_cible": "cabinet/cloture",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-6-cloture-definitive.html"
+    },
+    {
+     "libelle": "Clôturer l’exercice",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · exercice clos",
+     "partie_cible": "cabinet/cloture",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-6-cloture-definitive.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.1 · Clôture · étape 4, comptes arrêtés",
+     "partie_cible": "cabinet/cloture",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.1-cloture-etape-6-cloture-definitive.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.12",
+   "galerie": "N17.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html",
+     "titre": "Écritures · FEC remis à la société · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Écritures",
+     "Remise du FEC à la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Libellé, pièce, compte",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ÉcrituresJournal : tous les journauxMois : toute l’année 2027Nouvelle écriture143 écritures · 2 024 418,73 € au débit. Cliquez sur une écrit",
+     "Remise du FEC à la sociétéLe FEC que vous remettez devient celui de la société. Il se remet au nom du chef de mission ou du signataire, avec"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher 40 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Produire et remettre un nouveau FEC",
+     "sorte": "affiche",
+     "cible": "F17.12 · Remise du FEC à la société · correction",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    },
+    {
+     "libelle": "Nouvelle écriture",
+     "sorte": "mène à",
+     "cible": "N17.12 · Écritures · saisir une écriture · PILIQI",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.15",
+   "galerie": "N17.15",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html",
+     "titre": "Clôture · révision visée · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Clôture de l’exercice 2027",
+     "Les six étapes",
+     "5 · Révision visée"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Les six étapes1Contrôles bloquantsFait2Rapprochements et lettragesFait3Inventaire et extournesFait4Comptes arrêtésFait5Révision viséeFait6Cl",
+     "5 · Révision viséeLa clôture attend la révision visée au niveau 3 : la lettre de mission signée de ce dossier prévoit la présentation des co"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Étape précédente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Étape suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · case fermée",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html"
+    }
+   ]
+  }
+ ]
+}

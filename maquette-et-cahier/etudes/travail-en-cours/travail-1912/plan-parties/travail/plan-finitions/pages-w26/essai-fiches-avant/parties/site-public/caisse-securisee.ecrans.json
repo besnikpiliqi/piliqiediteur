@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/caisse-securisee",
+ "ecrans": [
+  {
+   "code": "SP4",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP4-caisse-securisee.html",
+     "titre": "PILIQI · Caisse sécurisée",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

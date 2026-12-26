@@ -1,0 +1,115 @@
+Factures d'achat · onglet « Reçues »
+Annotation de maquette · ne se code pas
+Nouveau · N9.4 · Une facture refusée (statut 210) : lecture seule, le refus est définitif et le fournisseur doit émettre un avoir ; ni « Refuser » ni « Contester » ne sont offerts.
+Cycle de vie · un refus de facture reçue (statut 210) porte un motif de la liste officielle et ne se reprend pas ; une contestation (statut 207, « En litige ») se reprend (règle : facture-electronique.md ).
+Décision du 12/12/2026 · les factures reçues se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (règle : facture-electronique.md ).
+Q9.4 , recommandation appliquée (a) : « Refuser » (statut 210, motif obligatoire) et « Contester » (statut 207, en litige) ; les autres statuts facultatifs ne s'envoient pas (règle : facture-electronique.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+FLA-2027-77120
+Facture reçue · FLA-2027-77120
+Facture refusée : le refus est définitif. Le fournisseur doit émettre un avoir.
+Document
+Fournitures Lacombe
+SARL · 41 rue Voltaire, 93100 Montreuil
+SIREN 008 169 039 · SIRET 008 169 039 00016
+N° de TVA FR79008169039
+Facture n° FLA-2027-77120
+Date : 12/11/2027
+Échéance : 12/12/2027
+Nature : Livraisons de biens
+Facturé à
+SAS Mobile Express
+SIREN 005 569 900 · N° de TVA FR07005569900
+Établissement Montreuil · Croix-de-Chavaux, 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Désignation
+Qté
+PU HT
+TVA
+Total HT
+Ramettes de papier A4 80 g
+8
+4,99 €
+20 %
+39,92 €
+Cartouches d'encre noire
+2
+17,50 €
+20 %
+35,00 €
+Total HT 74,92 €
+TVA 20 % sur 74,92 € 14,98 €
+Net à payer 89,90 €
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Fournitures Lacombe
+SIREN du fournisseur 008 169 039
+Numéro FLA-2027-77120
+Date 12/11/2027
+Reçue le 13/11/2027
+Adresse de réception 005569900_00556990067341
+Genre Frais : jamais de produit ni d'entrée en stock.
+État Refusée
+Lignes et totaux par taux
+Ligne
+HT
+TVA
+Ramettes de papier A4 80 g × 8
+39,92 €
+20 %
+Cartouches d'encre noire × 2
+35,00 €
+20 %
+Total
+74,92 €
+TVA 14,98 € · TTC 89,90 €
+Historique des statuts
+Date
+Statut
+Détail
+13/11/2027
+Déposée par le fournisseur
+statut 200
+13/11/2027
+Attribuée à l'établissement
+adresse de réception exacte
+13/11/2027
+Refusée
+statut 210 · DOUBLON, Facture en doublon (déjà émise / reçue) · « Déjà reçue le 12/11/2027. »

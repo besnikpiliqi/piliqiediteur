@@ -1,0 +1,2049 @@
+Pager usage is off.
+=== contrôle de la portée : lignes vues de factures (E1 seul attendu : 250 300)
+ factures_vues 
+---------------
+        250300
+(1 row)
+
+=== contrôle de la portée : aucune ligne de E2 ni de S2
+ hors_e1 | hors_s1 | reprises_hors_s1 | fins_hors_s1 
+---------+---------+------------------+--------------
+       0 |       0 |                0 |            0
+(1 row)
+
+### B01 Aujourd hui : ventes du jour de toute l equipe (totaux_ventes_jour, unicité)
+                                                                                                             QUERY PLAN                                                                                                              
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=8
+   ->  Index Scan using totaux_ventes_jour_cle_unique on totaux_ventes_jour (actual rows=8.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour = '2026-12-22'::date))
+         Index Searches: 1
+         Buffers: shared hit=8
+ Planning:
+   Buffers: shared hit=58
+ Planning Time: 0.166 ms
+ Execution Time: 0.044 ms
+(10 rows)
+
+### B02 Aujourd hui : ventes du jour d un vendeur (« Mes ventes »)
+                                                                                                                     QUERY PLAN                                                                                                                     
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using totaux_ventes_jour_vendeur_idx on totaux_ventes_jour (actual rows=1.00 loops=1)
+   Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (vendeur_id = 3) AND (jour = '2026-12-22'::date))
+   Index Searches: 1
+   Buffers: shared hit=4
+ Planning Time: 0.043 ms
+ Execution Time: 0.019 ms
+(6 rows)
+
+### B03 Aujourd hui : encaissé et remboursé par mode, dépôts (totaux_encaissements_jour)
+                                                                                                                QUERY PLAN                                                                                                                 
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ GroupAggregate (actual rows=3.00 loops=1)
+   Group Key: mode
+   Buffers: shared hit=13
+   ->  Sort (actual rows=24.00 loops=1)
+         Sort Key: mode
+         Sort Method: quicksort  Memory: 26kB
+         Buffers: shared hit=13
+         ->  Index Scan using totaux_encaissements_jour_cle_unique on totaux_encaissements_jour (actual rows=24.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour = '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=13
+ Planning:
+   Buffers: shared hit=55
+ Planning Time: 0.196 ms
+ Execution Time: 0.057 ms
+(15 rows)
+
+### B04 Aujourd hui : encaissé d un vendeur
+                                                                                                                     QUERY PLAN                                                                                                                     
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using totaux_encaissements_jour_cle_unique on totaux_encaissements_jour (actual rows=3.00 loops=1)
+   Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour = '2026-12-22'::date) AND (vendeur_id = 3))
+   Index Searches: 1
+   Buffers: shared hit=4
+ Planning:
+   Buffers: shared hit=3
+ Planning Time: 0.039 ms
+ Execution Time: 0.012 ms
+(8 rows)
+
+### B05 État des caisses : dernier relevé de chaque vendeur affecté (LATERAL LIMIT 1), puis vente ou encaissement après lui
+                                                                                                                  QUERY PLAN                                                                                                                  
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Result (actual rows=8.00 loops=1)
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   Buffers: shared hit=66 read=480 written=350
+   ->  Nested Loop Left Join (actual rows=8.00 loops=1)
+         Buffers: shared hit=28
+         ->  Index Scan using affectations_unique on affectations a (actual rows=8.00 loops=1)
+               Index Cond: ((societe_id = 1) AND (etablissement_id = 1))
+               Filter: vend
+               Index Searches: 1
+               Buffers: shared hit=3
+         ->  Limit (actual rows=1.00 loops=8)
+               Buffers: shared hit=25
+               ->  Index Only Scan using clotures_caisse_personnelles_derniere_idx on clotures_caisse_personnelles c (actual rows=1.00 loops=8)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (vendeur_id = a.user_id))
+                     Heap Fetches: 0
+                     Index Searches: 8
+                     Buffers: shared hit=25
+   SubPlan 1
+     ->  Index Only Scan using factures_vendeur_idx on factures f (actual rows=0.88 loops=8)
+           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = a.user_id))
+           Filter: (date_emission > COALESCE(c.jusqu_au, '-infinity'::timestamp with time zone))
+           Rows Removed by Filter: 3944
+           Heap Fetches: 0
+           Index Searches: 8
+           Buffers: shared hit=12 read=349 written=219
+   SubPlan 2
+     ->  Index Only Scan using paiements_vendeur_idx on paiements p (actual rows=0.88 loops=8)
+           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = a.user_id))
+           Filter: (created_at > COALESCE(c.jusqu_au, '-infinity'::timestamp with time zone))
+           Rows Removed by Filter: 1875
+           Heap Fetches: 0
+           Index Searches: 8
+           Buffers: shared hit=26 read=131 written=131
+ Planning:
+   Buffers: shared hit=122
+ Planning Time: 0.373 ms
+ Execution Time: 5.435 ms
+(37 rows)
+
+### B05b (à éviter) dernier relevé par DISTINCT ON : relit tout l historique
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Unique (actual rows=8.00 loops=1)
+   Buffers: shared hit=80 read=8 written=8
+   ->  Index Only Scan using clotures_caisse_personnelles_derniere_idx on clotures_caisse_personnelles (actual rows=9945.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=80 read=8 written=8
+ Planning Time: 0.063 ms
+ Execution Time: 0.880 ms
+(9 rows)
+
+### B05c Caisse fermée (vendeur 8, relevé après toutes ses ventes), forme de B05 : la condition de date reste un filtre, l EXISTS relit tout l historique du vendeur
+                                                                                                                  QUERY PLAN                                                                                                                  
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Result (actual rows=1.00 loops=1)
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   Buffers: shared hit=484
+   ->  Nested Loop Left Join (actual rows=1.00 loops=1)
+         Buffers: shared hit=8
+         ->  Index Only Scan using affectations_unique on affectations a (actual rows=1.00 loops=1)
+               Index Cond: ((societe_id = 1) AND (etablissement_id = 1) AND (user_id = 8))
+               Heap Fetches: 1
+               Index Searches: 1
+               Buffers: shared hit=4
+         ->  Limit (actual rows=1.00 loops=1)
+               Buffers: shared hit=4
+               ->  Index Only Scan using clotures_caisse_personnelles_derniere_idx on clotures_caisse_personnelles c (actual rows=1.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (vendeur_id = a.user_id))
+                     Heap Fetches: 0
+                     Index Searches: 1
+                     Buffers: shared hit=4
+   SubPlan 1
+     ->  Index Only Scan using factures_vendeur_idx on factures f (actual rows=0.00 loops=1)
+           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 8))
+           Filter: (date_emission > COALESCE(c.jusqu_au, '-infinity'::timestamp with time zone))
+           Rows Removed by Filter: 31287
+           Heap Fetches: 0
+           Index Searches: 1
+           Buffers: shared hit=340
+   SubPlan 2
+     ->  Index Only Scan using paiements_vendeur_idx on paiements p (actual rows=0.00 loops=1)
+           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 8))
+           Filter: (created_at > COALESCE(c.jusqu_au, '-infinity'::timestamp with time zone))
+           Rows Removed by Filter: 15000
+           Heap Fetches: 0
+           Index Searches: 1
+           Buffers: shared hit=136
+ Planning Time: 0.199 ms
+ Execution Time: 2.661 ms
+(35 rows)
+
+### B05d Caisse fermée, forme retenue : date comparée sans coalesce, cas sans relevé à part
+                                                                                                                            QUERY PLAN                                                                                                                             
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Result (actual rows=8.00 loops=1)
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   Buffers: shared hit=78
+   ->  Nested Loop Left Join (actual rows=8.00 loops=1)
+         Buffers: shared hit=28
+         ->  Index Scan using affectations_unique on affectations a (actual rows=8.00 loops=1)
+               Index Cond: ((societe_id = 1) AND (etablissement_id = 1))
+               Filter: vend
+               Index Searches: 1
+               Buffers: shared hit=3
+         ->  Limit (actual rows=1.00 loops=8)
+               Buffers: shared hit=25
+               ->  Index Only Scan using clotures_caisse_personnelles_derniere_idx on clotures_caisse_personnelles c (actual rows=1.00 loops=8)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (vendeur_id = a.user_id))
+                     Heap Fetches: 0
+                     Index Searches: 8
+                     Buffers: shared hit=25
+   SubPlan 1
+     ->  Index Only Scan using factures_vendeur_idx on factures f (never executed)
+           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = a.user_id) AND (date_emission IS NOT NULL))
+           Heap Fetches: 0
+           Index Searches: 0
+   SubPlan 3
+     ->  Index Only Scan using factures_vendeur_idx on factures f_1 (actual rows=0.88 loops=8)
+           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = a.user_id) AND (date_emission > c.jusqu_au))
+           Heap Fetches: 0
+           Index Searches: 8
+           Buffers: shared hit=25
+   SubPlan 4
+     ->  Index Only Scan using paiements_vendeur_idx on paiements p (never executed)
+           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = a.user_id))
+           Heap Fetches: 0
+           Index Searches: 0
+   SubPlan 6
+     ->  Index Only Scan using paiements_vendeur_idx on paiements p_1 (actual rows=0.88 loops=8)
+           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = a.user_id) AND (created_at > c.jusqu_au))
+           Heap Fetches: 0
+           Index Searches: 8
+           Buffers: shared hit=25
+ Planning:
+   Buffers: shared hit=6
+ Planning Time: 0.354 ms
+ Execution Time: 0.183 ms
+(43 rows)
+
+### B06 CA de la semaine, du mois, de l année et leurs écarts, d une lecture (année précédente comprise)
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=437
+   ->  Bitmap Heap Scan on totaux_ventes_jour (actual rows=5768.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2025-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=384
+         Buffers: shared hit=437
+         ->  Bitmap Index Scan on totaux_ventes_jour_cle_unique (actual rows=5768.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2025-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=53
+ Planning:
+   Buffers: shared hit=6
+ Planning Time: 0.074 ms
+ Execution Time: 1.351 ms
+(14 rows)
+
+### B07 « Mes ventes » d un vendeur : semaine, mois, année (totaux_ventes_jour_vendeur_idx)
+                                                                                                                                            QUERY PLAN                                                                                                                                            
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=391
+   ->  Bitmap Heap Scan on totaux_ventes_jour (actual rows=721.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (vendeur_id = 3) AND (jour >= '2025-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=383
+         Buffers: shared hit=391
+         ->  Bitmap Index Scan on totaux_ventes_jour_vendeur_idx (actual rows=721.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (vendeur_id = 3) AND (jour >= '2025-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=8
+ Planning Time: 0.059 ms
+ Execution Time: 0.340 ms
+(12 rows)
+
+### B08 Dernières ventes (six) : documents émis seulement (date_emission IS NOT NULL sur factures_liste_idx)
+                                                                                                             QUERY PLAN                                                                                                              
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=6.00 loops=1)
+   Buffers: shared hit=1 read=3 written=3
+   ->  Index Scan using factures_liste_idx on factures (actual rows=6.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_emission IS NOT NULL))
+         Index Searches: 1
+         Buffers: shared hit=1 read=3 written=3
+ Planning:
+   Buffers: shared hit=26
+ Planning Time: 0.126 ms
+ Execution Time: 0.048 ms
+(10 rows)
+
+### B08b (à éviter) dernières ventes filtrées par numero IS NOT NULL : parcourt d abord les brouillons
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=6.00 loops=1)
+   Buffers: shared hit=10 read=1 written=1
+   ->  Index Scan using factures_liste_idx on factures (actual rows=6.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Filter: (numero IS NOT NULL)
+         Rows Removed by Filter: 300
+         Index Searches: 1
+         Buffers: shared hit=10 read=1 written=1
+ Planning Time: 0.068 ms
+ Execution Time: 0.055 ms
+(10 rows)
+
+### B09 Dernières ventes d un vendeur (factures_vendeur_idx)
+                                                                                                                       QUERY PLAN                                                                                                                       
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=6.00 loops=1)
+   Buffers: shared hit=5
+   ->  Index Scan using factures_vendeur_idx on factures (actual rows=6.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 3) AND (date_emission IS NOT NULL))
+         Index Searches: 1
+         Buffers: shared hit=5
+ Planning Time: 0.067 ms
+ Execution Time: 0.019 ms
+(8 rows)
+
+### B10 Factures à encaisser : nombre, restant dû, en retard, contre-passé (totaux_a_encaisser par son unicité : relit les lignes soldées)
+                                                                                                                QUERY PLAN                                                                                                                
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=626
+   ->  Bitmap Heap Scan on totaux_a_encaisser (actual rows=11616.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature = 'facture'::text))
+         Heap Blocks: exact=495
+         Buffers: shared hit=626
+         ->  Bitmap Index Scan on totaux_a_encaisser_cle_unique (actual rows=11616.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature = 'facture'::text))
+               Index Searches: 1
+               Buffers: shared hit=131
+ Planning:
+   Buffers: shared hit=39
+ Planning Time: 0.086 ms
+ Execution Time: 2.302 ms
+(14 rows)
+
+SET
+CREATE INDEX
+SET
+### B10b Factures à encaisser par l index partiel proposé (lignes non soldées seulement)
+                                                                                                             QUERY PLAN                                                                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=1 read=8
+   ->  Index Only Scan using totaux_a_encaisser_ouverts_idx on totaux_a_encaisser (actual rows=677.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature = 'facture'::text))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=1 read=8
+ Planning:
+   Buffers: shared hit=36 read=1
+ Planning Time: 0.106 ms
+ Execution Time: 0.113 ms
+(11 rows)
+
+### B11 Factures à encaisser d un vendeur (index partiel proposé, vendeur en INCLUDE)
+                                                                                                             QUERY PLAN                                                                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=9
+   ->  Index Only Scan using totaux_a_encaisser_ouverts_idx on totaux_a_encaisser (actual rows=83.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature = 'facture'::text))
+         Filter: (vendeur_id = 3)
+         Rows Removed by Filter: 594
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=9
+ Planning Time: 0.051 ms
+ Execution Time: 0.062 ms
+(11 rows)
+
+### B12 Lignes des factures à encaisser (cinq premières par échéance, factures_a_encaisser_idx)
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=5.00 loops=1)
+   Buffers: shared hit=5 read=2
+   ->  Index Scan using factures_a_encaisser_idx on factures (actual rows=5.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Index Searches: 1
+         Buffers: shared hit=5 read=2
+ Planning:
+   Buffers: shared hit=9
+ Planning Time: 0.147 ms
+ Execution Time: 0.033 ms
+(10 rows)
+
+### B13 Lignes des factures à encaisser d un vendeur (factures_a_encaisser_idx, filtre sur cree_par)
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=5.00 loops=1)
+   Buffers: shared hit=36
+   ->  Index Scan using factures_a_encaisser_idx on factures (actual rows=5.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Filter: (cree_par = 3)
+         Rows Removed by Filter: 29
+         Index Searches: 1
+         Buffers: shared hit=36
+ Planning Time: 0.082 ms
+ Execution Time: 0.049 ms
+(10 rows)
+
+### B13b Factures à encaisser d un compte sans facture ouverte (14) par factures_a_encaisser_idx : relit toutes les factures ouvertes
+                                                                                                          QUERY PLAN                                                                                                           
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=0.00 loops=1)
+   Buffers: shared hit=2 read=1
+   ->  Sort (actual rows=0.00 loops=1)
+         Sort Key: date_echeance, id
+         Sort Method: quicksort  Memory: 25kB
+         Buffers: shared hit=2 read=1
+         ->  Index Scan using factures_vendeur_idx on factures (actual rows=0.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 14))
+               Filter: ((numero IS NOT NULL) AND (restant_du > 0))
+               Index Searches: 1
+               Buffers: shared hit=2 read=1
+ Planning Time: 0.079 ms
+ Execution Time: 0.023 ms
+(13 rows)
+
+SET
+CREATE INDEX
+SET
+### B13c Même lecture par l index proposé factures_a_encaisser_vendeur_idx
+                                                                                                       QUERY PLAN                                                                                                        
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=0.00 loops=1)
+   Buffers: shared read=2
+   ->  Index Scan using factures_a_encaisser_vendeur_idx on factures (actual rows=0.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 14))
+         Index Searches: 1
+         Buffers: shared read=2
+ Planning:
+   Buffers: shared hit=26 read=1
+ Planning Time: 0.277 ms
+ Execution Time: 0.033 ms
+(10 rows)
+
+### B13d Lignes à encaisser du vendeur 3 par l index proposé
+                                                                                                       QUERY PLAN                                                                                                       
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=5.00 loops=1)
+   Buffers: shared hit=6 read=1
+   ->  Index Scan using factures_a_encaisser_vendeur_idx on factures (actual rows=5.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 3))
+         Index Searches: 1
+         Buffers: shared hit=6 read=1
+ Planning Time: 0.104 ms
+ Execution Time: 0.027 ms
+(8 rows)
+
+### B14 Retenues à encaisser, part échue (E5, établissement « Chantiers »)
+SET
+SET
+                                                                                                             QUERY PLAN                                                                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=2 read=4
+   ->  Index Only Scan using totaux_a_encaisser_ouverts_idx on totaux_a_encaisser (actual rows=333.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 5) AND (nature = 'retenue'::text))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=2 read=4
+ Planning Time: 0.054 ms
+ Execution Time: 0.072 ms
+(9 rows)
+
+SET
+SET
+### B15 Stock à surveiller : valeur du stock (dernière ligne au plus tard ce jour)
+                                                                                                              QUERY PLAN                                                                                                              
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=1.00 loops=1)
+   Buffers: shared hit=3
+   ->  Index Scan Backward using totaux_stock_jour_cle_unique on totaux_stock_jour (actual rows=1.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour <= '2026-12-22'::date))
+         Index Searches: 1
+         Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=32
+ Planning Time: 0.097 ms
+ Execution Time: 0.020 ms
+(10 rows)
+
+### B16 Stock à surveiller : sous le seuil et en rupture, comptés (produits_stock_a_surveiller_idx ; la requête répète le prédicat)
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=2
+   ->  Index Only Scan using produits_stock_a_surveiller_idx on produits (actual rows=218.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=2
+ Planning:
+   Buffers: shared hit=47
+ Planning Time: 0.114 ms
+ Execution Time: 0.033 ms
+(11 rows)
+
+### B16b (à éviter) en rupture sans répéter le prédicat : l index partiel ne sert pas
+                                                                                                      QUERY PLAN                                                                                                       
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=453
+   ->  Bitmap Heap Scan on produits (actual rows=18.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND suivi_stock)
+         Filter: ((deleted_at IS NULL) AND (stock_quantite < 0))
+         Rows Removed by Filter: 18182
+         Heap Blocks: exact=432
+         Buffers: shared hit=453
+         ->  Bitmap Index Scan on produits_inventaire_idx (actual rows=18200.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+               Index Searches: 1
+               Buffers: shared hit=21
+ Planning Time: 0.038 ms
+ Execution Time: 1.886 ms
+(14 rows)
+
+### B17 Stock à surveiller : liste (cinq produits les plus bas)
+                                                                                                QUERY PLAN                                                                                                 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=5.00 loops=1)
+   Buffers: shared hit=20
+   ->  Incremental Sort (actual rows=5.00 loops=1)
+         Sort Key: stock_quantite, id
+         Presorted Key: stock_quantite
+         Full-sort Groups: 1  Sort Method: top-N heapsort  Average Memory: 25kB  Peak Memory: 25kB
+         Buffers: shared hit=20
+         ->  Index Scan using produits_stock_a_surveiller_idx on produits (actual rows=19.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+               Index Searches: 1
+               Buffers: shared hit=20
+ Planning:
+   Buffers: shared hit=14
+ Planning Time: 0.109 ms
+ Execution Time: 0.042 ms
+(15 rows)
+
+### B18 Avoirs non utilisés : nombre et montant (unicité : relit les bons soldés)
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=206
+   ->  Index Scan using totaux_avoirs_ouverts_client_unique on totaux_avoirs_ouverts (actual rows=6000.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Index Searches: 1
+         Buffers: shared hit=206
+ Planning:
+   Buffers: shared hit=34
+ Planning Time: 0.086 ms
+ Execution Time: 0.647 ms
+(10 rows)
+
+SET
+CREATE INDEX
+SET
+### B18b Avoirs non utilisés par l index partiel proposé
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=1 read=2
+   ->  Index Only Scan using totaux_avoirs_ouverts_restants_idx on totaux_avoirs_ouverts (actual rows=200.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=1 read=2
+ Planning:
+   Buffers: shared hit=22 read=1
+ Planning Time: 0.123 ms
+ Execution Time: 0.042 ms
+(11 rows)
+
+### B19 En-tête : établissement, société, régime de TVA au jour
+                                                      QUERY PLAN                                                       
+-----------------------------------------------------------------------------------------------------------------------
+ Nested Loop (actual rows=1.00 loops=1)
+   Buffers: shared hit=9
+   InitPlan 1
+     ->  Limit (actual rows=1.00 loops=1)
+           Buffers: shared hit=3
+           ->  Result (actual rows=1.00 loops=1)
+                 One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+                 Buffers: shared hit=3
+                 ->  Index Scan using regimes_tva_societe_date_idx on regimes_tva_societe r (actual rows=1.00 loops=1)
+                       Index Cond: ((societe_id = 1) AND (date_effet <= '2026-12-22'::date))
+                       Index Searches: 1
+                       Buffers: shared hit=3
+   ->  Index Scan using etablissements_pkey on etablissements e (actual rows=1.00 loops=1)
+         Index Cond: (id = 1)
+         Index Searches: 1
+         Buffers: shared hit=3
+   ->  Index Scan using societes_pkey on societes s (actual rows=1.00 loops=1)
+         Index Cond: (id = e.societe_id)
+         Index Searches: 1
+         Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=116
+ Planning Time: 0.302 ms
+ Execution Time: 0.031 ms
+(24 rows)
+
+### B20 Préférences du compte pour cet écran (unicité societe_id, user_id, ecran)
+                                                     QUERY PLAN                                                      
+---------------------------------------------------------------------------------------------------------------------
+ Result (actual rows=1.00 loops=1)
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   Buffers: shared hit=4
+   ->  Index Scan using preferences_tableau_de_bord_unique on preferences_tableau_de_bord (actual rows=1.00 loops=1)
+         Index Cond: ((societe_id = 1) AND (user_id = 13) AND (ecran = 'etablissement'::text))
+         Index Searches: 1
+         Buffers: shared hit=4
+ Planning:
+   Buffers: shared hit=30
+ Planning Time: 0.071 ms
+ Execution Time: 0.016 ms
+(11 rows)
+
+### B21 (à éviter) Fin de l exercice en cours et précédent par les deux dernières lignes : après un changement légal, les deux décrivent le même exercice
+ debut_exercice | fin_exercice |      origine       
+----------------+--------------+--------------------
+ 2026-07-01     | 2027-03-31   | changement_legal
+ 2026-07-01     | 2027-06-30   | proposee_confirmee
+(2 rows)
+
+### B21b Exercice en cours et précédent : la ligne la plus récente de chacun des deux derniers exercices (DISTINCT ON debut_exercice)
+ debut_exercice | fin_exercice |      origine       
+----------------+--------------+--------------------
+ 2026-07-01     | 2027-03-31   | changement_legal
+ 2025-07-01     | 2026-06-30   | proposee_confirmee
+(2 rows)
+
+                                                    QUERY PLAN                                                     
+-------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=2.00 loops=1)
+   Buffers: shared hit=3
+   ->  Unique (actual rows=2.00 loops=1)
+         Buffers: shared hit=3
+         ->  Result (actual rows=3.00 loops=1)
+               One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+               Buffers: shared hit=3
+               ->  Index Scan using fins_exercice_lecture_idx on fins_exercice (actual rows=3.00 loops=1)
+                     Index Cond: (societe_id = 1)
+                     Index Searches: 1
+                     Buffers: shared hit=3
+ Planning Time: 0.020 ms
+ Execution Time: 0.010 ms
+(13 rows)
+
+### B22 Message de 30 jours et « Contrôle échoué » : dernière reprise de chaque table de la page (table proposée reprises_totaux)
+                                                                                                              QUERY PLAN                                                                                                              
+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Left Join (actual rows=5.00 loops=1)
+   Buffers: shared hit=15
+   ->  Function Scan on unnest t (actual rows=5.00 loops=1)
+   ->  Limit (actual rows=1.00 loops=5)
+         Buffers: shared hit=15
+         ->  Index Scan using reprises_totaux_lecture_idx on reprises_totaux (actual rows=1.00 loops=5)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (table_totaux = t.nom))
+               Index Searches: 5
+               Buffers: shared hit=15
+ Planning:
+   Buffers: shared hit=33
+ Planning Time: 0.144 ms
+ Execution Time: 0.054 ms
+(13 rows)
+
+### B22c Message de 30 jours : écarts refaits des 30 derniers jours de chaque table de la page, par le même index (somme par unité, date la plus récente)
+                                                                                                                                          QUERY PLAN                                                                                                                                          
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ GroupAggregate (actual rows=5.00 loops=1)
+   Group Key: t.nom, reprises_totaux.unite
+   Buffers: shared hit=18
+   ->  Sort (actual rows=8.00 loops=1)
+         Sort Key: t.nom, reprises_totaux.unite
+         Sort Method: quicksort  Memory: 25kB
+         Buffers: shared hit=18
+         ->  Hash Join (actual rows=8.00 loops=1)
+               Hash Cond: (reprises_totaux.table_totaux = t.nom)
+               Buffers: shared hit=18
+               ->  Bitmap Heap Scan on reprises_totaux (actual rows=8.00 loops=1)
+                     Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (created_at >= '2026-11-21 23:00:00+00'::timestamp with time zone))
+                     Filter: (issue = 'refaite'::text)
+                     Heap Blocks: exact=2
+                     Buffers: shared hit=18
+                     ->  Bitmap Index Scan on reprises_totaux_lecture_idx (actual rows=8.00 loops=1)
+                           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (created_at >= '2026-11-21 23:00:00+00'::timestamp with time zone))
+                           Index Searches: 5
+                           Buffers: shared hit=16
+               ->  Hash (actual rows=5.00 loops=1)
+                     Buckets: 1024  Batches: 1  Memory Usage: 9kB
+                     ->  Function Scan on unnest t (actual rows=5.00 loops=1)
+ Planning:
+   Buffers: shared hit=29
+ Planning Time: 0.130 ms
+ Execution Time: 0.086 ms
+(26 rows)
+
+### B22b Page de la société (« Abonnement », lettrage) : dernière reprise de chaque table de la société (table proposée reprises_totaux_societe)
+                                                          QUERY PLAN                                                          
+------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Left Join (actual rows=3.00 loops=1)
+   Buffers: shared hit=9
+   ->  Function Scan on unnest t (actual rows=3.00 loops=1)
+   ->  Limit (actual rows=1.00 loops=3)
+         Buffers: shared hit=9
+         ->  Result (actual rows=1.00 loops=3)
+               One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+               Buffers: shared hit=9
+               ->  Index Scan using reprises_totaux_societe_lecture_idx on reprises_totaux_societe (actual rows=1.00 loops=3)
+                     Index Cond: ((societe_id = 1) AND (table_totaux = t.nom))
+                     Index Searches: 3
+                     Buffers: shared hit=9
+ Planning:
+   Buffers: shared hit=15
+ Planning Time: 0.077 ms
+ Execution Time: 0.062 ms
+(16 rows)
+
+         nom          |  issue  |  unite   |  ecart  |       created_at       
+----------------------+---------+----------+---------+------------------------
+ place_documents      | refaite | octets   | 2400000 | 2026-12-10 02:31:00+00
+ totaux_factures_jour | refaite | nombre   |       2 | 2026-12-10 02:32:00+00
+ lignes_a_lettrer     | echec   | centimes |         | 2026-12-21 02:33:00+00
+(3 rows)
+
+### G01 Ouverture des graphiques : ventes par mois sur toutes les périodes du menu et l année précédente (depuis le 1er janvier 2024 : année précédente comparée à la sienne, tableau-de-bord.md:75)
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual rows=252.00 loops=1)
+   Group Key: date_trunc('month'::text, (jour)::timestamp with time zone), EXTRACT(isodow FROM jour)
+   Batches: 1  Memory Usage: 369kB
+   Buffers: shared hit=657
+   ->  Bitmap Heap Scan on totaux_ventes_jour (actual rows=8696.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=578
+         Buffers: shared hit=657
+         ->  Bitmap Index Scan on totaux_ventes_jour_cle_unique (actual rows=8696.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=79
+ Planning:
+   Buffers: shared hit=36
+ Planning Time: 0.119 ms
+ Execution Time: 4.601 ms
+(16 rows)
+
+### G02 Par taux
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual rows=288.00 loops=1)
+   Group Key: date_trunc('month'::text, (jour)::timestamp with time zone), taux_tva, nature
+   Batches: 1  Memory Usage: 145kB
+   Buffers: shared hit=595
+   ->  Bitmap Heap Scan on totaux_ventes_taux_jour (actual rows=8696.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=558
+         Buffers: shared hit=595
+         ->  Bitmap Index Scan on totaux_ventes_taux_jour_nature_idx (actual rows=8696.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 3
+               Buffers: shared hit=37
+ Planning:
+   Buffers: shared hit=56
+ Planning Time: 0.141 ms
+ Execution Time: 3.277 ms
+(16 rows)
+
+### G03 Encaissements par mode, remboursements à part
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual rows=108.00 loops=1)
+   Group Key: date_trunc('month'::text, (jour)::timestamp with time zone), mode
+   Batches: 1  Memory Usage: 169kB
+   Buffers: shared hit=1633
+   ->  Bitmap Heap Scan on totaux_encaissements_jour (actual rows=26088.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=1321
+         Buffers: shared hit=1633
+         ->  Bitmap Index Scan on totaux_encaissements_jour_cle_unique (actual rows=26088.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=312
+ Planning Time: 0.071 ms
+ Execution Time: 9.273 ms
+(14 rows)
+
+### G04 Achats et meilleurs fournisseurs
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual rows=1231.00 loops=1)
+   Group Key: date_trunc('month'::text, (jour)::timestamp with time zone), fournisseur_id
+   Batches: 1  Memory Usage: 465kB
+   Buffers: shared hit=633
+   ->  Bitmap Heap Scan on totaux_achats_jour (actual rows=10870.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=495
+         Buffers: shared hit=633
+         ->  Bitmap Index Scan on totaux_achats_jour_cle_unique (actual rows=10870.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=138
+ Planning:
+   Buffers: shared hit=36
+ Planning Time: 0.116 ms
+ Execution Time: 3.876 ms
+(16 rows)
+
+### G05 Meilleurs produits (par mois et produit, pour chaque période du menu)
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual rows=106843.00 loops=1)
+   Group Key: date_trunc('month'::text, (jour)::timestamp with time zone), produit_id
+   Batches: 1  Memory Usage: 38929kB
+   Buffers: shared hit=3424
+   ->  Bitmap Heap Scan on totaux_produits_jour (actual rows=108700.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=2471
+         Buffers: shared hit=3424
+         ->  Bitmap Index Scan on totaux_produits_jour_cle_unique (actual rows=108700.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=953
+ Planning:
+   Buffers: shared hit=46
+ Planning Time: 0.137 ms
+ Execution Time: 95.244 ms
+(16 rows)
+
+### G06 Meilleurs clients
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual rows=32610.00 loops=1)
+   Group Key: date_trunc('month'::text, (jour)::timestamp with time zone), client_id
+   Batches: 1  Memory Usage: 7185kB
+   Buffers: shared hit=1799
+   ->  Bitmap Heap Scan on totaux_clients_jour (actual rows=32610.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=1525
+         Buffers: shared hit=1799
+         ->  Bitmap Index Scan on totaux_clients_jour_cle_unique (actual rows=32610.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=274
+ Planning:
+   Buffers: shared hit=40
+ Planning Time: 0.232 ms
+ Execution Time: 20.264 ms
+(16 rows)
+
+### G07 Valeur du stock : dernière ligne avant la période, puis lignes de la période
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Append (actual rows=932.00 loops=1)
+   Buffers: shared hit=40
+   ->  Limit (actual rows=1.00 loops=1)
+         Buffers: shared hit=3
+         ->  Index Scan Backward using totaux_stock_jour_cle_unique on totaux_stock_jour (actual rows=1.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour < '2024-01-01'::date))
+               Index Searches: 1
+               Buffers: shared hit=3
+   ->  Bitmap Heap Scan on totaux_stock_jour totaux_stock_jour_1 (actual rows=931.00 loops=1)
+         Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+         Heap Blocks: exact=32
+         Buffers: shared hit=37
+         ->  Bitmap Index Scan on totaux_stock_jour_cle_unique (actual rows=931.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+               Index Searches: 1
+               Buffers: shared hit=5
+ Planning Time: 0.213 ms
+ Execution Time: 0.201 ms
+(18 rows)
+
+### G08 Factures à encaisser par ancienneté (index partiel proposé)
+                                                                                                             QUERY PLAN                                                                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual rows=5.00 loops=1)
+   Group Key: width_bucket(('2026-12-22'::date - jour_echeance), '{0,30,60,90}'::integer[])
+   Batches: 1  Memory Usage: 32kB
+   Buffers: shared hit=9
+   ->  Index Only Scan using totaux_a_encaisser_ouverts_idx on totaux_a_encaisser (actual rows=677.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature = 'facture'::text))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=9
+ Planning:
+   Buffers: shared hit=3
+ Planning Time: 0.091 ms
+ Execution Time: 0.167 ms
+(13 rows)
+
+### G09 Écart des prix d achat sur 12 mois : achats validés de la période puis leurs lignes
+                                                                                                                                                                                               QUERY PLAN                                                                                                                                                                                                
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Gather (actual rows=63696.00 loops=1)
+   Workers Planned: 2
+   Workers Launched: 2
+   Buffers: shared hit=5501
+   ->  Hash Join (actual rows=21232.00 loops=3)
+         Hash Cond: (l.facture_achat_id = f.id)
+         Buffers: shared hit=5501
+         ->  Parallel Bitmap Heap Scan on lignes_achat l (actual rows=80000.00 loops=3)
+               Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (produit_id IS NOT NULL))
+               Heap Blocks: exact=1218
+               Buffers: shared hit=4919
+               Worker 0:  Heap Blocks: exact=828
+               Worker 1:  Heap Blocks: exact=1543
+               ->  Bitmap Index Scan on lignes_achat_facture_idx (actual rows=240000.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (produit_id IS NOT NULL))
+                     Index Searches: 1
+                     Buffers: shared hit=1330
+         ->  Hash (actual rows=7962.00 loops=3)
+               Buckets: 8192  Batches: 1  Memory Usage: 562kB
+               Buffers: shared hit=582
+               ->  Bitmap Heap Scan on factures_achat f (actual rows=7962.00 loops=3)
+                     Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_validation >= '2025-11-30 23:00:00+00'::timestamp with time zone) AND (date_validation < '2026-12-22 23:00:00+00'::timestamp with time zone) AND (statut = 'validee'::text))
+                     Heap Blocks: exact=146
+                     Buffers: shared hit=582
+                     ->  Bitmap Index Scan on factures_achat_validees_idx (actual rows=7962.00 loops=3)
+                           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_validation >= '2025-11-30 23:00:00+00'::timestamp with time zone) AND (date_validation < '2026-12-22 23:00:00+00'::timestamp with time zone))
+                           Index Searches: 3
+                           Buffers: shared hit=104
+ Planning:
+   Buffers: shared hit=105
+ Planning Time: 0.355 ms
+ Execution Time: 39.352 ms
+(32 rows)
+
+### G05b Meilleurs produits : dix premiers de chaque période du menu et de sa comparaison (tableau-de-bord.md:75), calculés par la base
+                                                                                                                                                                           QUERY PLAN                                                                                                                                                                            
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Subquery Scan on x (actual rows=100.00 loops=1)
+   Buffers: shared hit=10550, temp read=486 written=1093
+   ->  WindowAgg (actual rows=100.00 loops=1)
+         Window: w1 AS (PARTITION BY "*VALUES*".column1 ORDER BY (sum(t.ht)), t.produit_id ROWS UNBOUNDED PRECEDING)
+         Run Condition: (row_number() OVER w1 <= 10)
+         Storage: Memory  Maximum Storage: 17kB
+         Buffers: shared hit=10550, temp read=486 written=1093
+         ->  Sort (actual rows=193934.00 loops=1)
+               Sort Key: "*VALUES*".column1, (sum(t.ht)) DESC, t.produit_id
+               Sort Method: quicksort  Memory: 16750kB
+               Buffers: shared hit=10550, temp read=486 written=1093
+               ->  HashAggregate (actual rows=193934.00 loops=1)
+                     Group Key: "*VALUES*".column1, t.produit_id
+                     Batches: 5  Memory Usage: 53297kB  Disk Usage: 5896kB
+                     Buffers: shared hit=10547, temp read=486 written=1093
+                     ->  Nested Loop (actual rows=325300.00 loops=1)
+                           Buffers: shared hit=10547
+                           ->  Values Scan on "*VALUES*" (actual rows=10.00 loops=1)
+                           ->  Index Scan using totaux_produits_jour_cle_unique on totaux_produits_jour t (actual rows=32530.00 loops=10)
+                                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= "*VALUES*".column2) AND (jour <= "*VALUES*".column3) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+                                 Index Searches: 10
+                                 Buffers: shared hit=10547
+ Planning:
+   Buffers: shared hit=8
+ Planning Time: 0.330 ms
+ Execution Time: 468.291 ms
+(26 rows)
+
+### G05c Meilleurs produits : une seule lecture découpée en tranches disjointes aux bornes des périodes, puis dix premiers par période
+                                                                                                                                                                                                                                                               QUERY PLAN                                                                                                                                                                                                                                                               
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Subquery Scan on x (actual rows=100.00 loops=1)
+   Buffers: shared hit=3424, temp read=1478 written=2592
+   ->  WindowAgg (actual rows=100.00 loops=1)
+         Window: w1 AS (PARTITION BY "*VALUES*".column1 ORDER BY (sum((sum(totaux_produits_jour.ht)))), totaux_produits_jour.produit_id ROWS UNBOUNDED PRECEDING)
+         Run Condition: (row_number() OVER w1 <= 10)
+         Storage: Memory  Maximum Storage: 17kB
+         Buffers: shared hit=3424, temp read=1478 written=2592
+         ->  Sort (actual rows=193934.00 loops=1)
+               Sort Key: "*VALUES*".column1, (sum((sum(totaux_produits_jour.ht)))) DESC, totaux_produits_jour.produit_id
+               Sort Method: quicksort  Memory: 16750kB
+               Buffers: shared hit=3424, temp read=1478 written=2592
+               ->  HashAggregate (actual rows=193934.00 loops=1)
+                     Group Key: "*VALUES*".column1, totaux_produits_jour.produit_id
+                     Batches: 5  Memory Usage: 65585kB  Disk Usage: 11976kB
+                     Buffers: shared hit=3424, temp read=1478 written=2592
+                     ->  Hash Join (actual rows=316405.00 loops=1)
+                           Hash Cond: ((CASE WHEN (totaux_produits_jour.jour < '2024-07-01'::date) THEN 1 WHEN (totaux_produits_jour.jour < '2024-12-23'::date) THEN 2 WHEN (totaux_produits_jour.jour < '2025-01-01'::date) THEN 3 WHEN (totaux_produits_jour.jour < '2025-07-01'::date) THEN 4 WHEN (totaux_produits_jour.jour < '2025-12-23'::date) THEN 5 WHEN (totaux_produits_jour.jour < '2026-01-01'::date) THEN 6 WHEN (totaux_produits_jour.jour < '2026-07-01'::date) THEN 7 ELSE 8 END) = (unnest("*VALUES*".column2)))
+                           Buffers: shared hit=3424
+                           ->  HashAggregate (actual rows=105727.00 loops=1)
+                                 Group Key: totaux_produits_jour.produit_id, CASE WHEN (totaux_produits_jour.jour < '2024-07-01'::date) THEN 1 WHEN (totaux_produits_jour.jour < '2024-12-23'::date) THEN 2 WHEN (totaux_produits_jour.jour < '2025-01-01'::date) THEN 3 WHEN (totaux_produits_jour.jour < '2025-07-01'::date) THEN 4 WHEN (totaux_produits_jour.jour < '2025-12-23'::date) THEN 5 WHEN (totaux_produits_jour.jour < '2026-01-01'::date) THEN 6 WHEN (totaux_produits_jour.jour < '2026-07-01'::date) THEN 7 ELSE 8 END
+                                 Batches: 1  Memory Usage: 36881kB
+                                 Buffers: shared hit=3424
+                                 ->  Bitmap Heap Scan on totaux_produits_jour (actual rows=108700.00 loops=1)
+                                       Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+                                       Heap Blocks: exact=2471
+                                       Buffers: shared hit=3424
+                                       ->  Bitmap Index Scan on totaux_produits_jour_cle_unique (actual rows=108700.00 loops=1)
+                                             Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (jour >= '2024-01-01'::date) AND (jour <= '2026-12-22'::date))
+                                             Index Searches: 1
+                                             Buffers: shared hit=953
+                           ->  Hash (actual rows=24.00 loops=1)
+                                 Buckets: 1024  Batches: 1  Memory Usage: 10kB
+                                 ->  ProjectSet (actual rows=24.00 loops=1)
+                                       ->  Values Scan on "*VALUES*" (actual rows=10.00 loops=1)
+ Planning:
+   Buffers: shared hit=9
+ Planning Time: 0.364 ms
+ Execution Time: 702.172 ms
+(38 rows)
+
+### G09b Écart des prix d achat : les achats validés de la période, puis leurs seules lignes par la clé (facture_achat_id = ANY)
+                                                                                                                                                                                          QUERY PLAN                                                                                                                                                                                           
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using lignes_achat_facture_idx on lignes_achat l (actual rows=63696.00 loops=1)
+   Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (facture_achat_id = ANY ((InitPlan 1).col1)) AND (produit_id IS NOT NULL))
+   Index Searches: 1
+   Buffers: shared hit=64089
+   InitPlan 1
+     ->  Bitmap Heap Scan on factures_achat f (actual rows=7962.00 loops=1)
+           Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_validation >= '2025-11-30 23:00:00+00'::timestamp with time zone) AND (date_validation < '2026-12-22 23:00:00+00'::timestamp with time zone) AND (statut = 'validee'::text))
+           Heap Blocks: exact=146
+           Buffers: shared hit=178
+           ->  Bitmap Index Scan on factures_achat_validees_idx (actual rows=7962.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_validation >= '2025-11-30 23:00:00+00'::timestamp with time zone) AND (date_validation < '2026-12-22 23:00:00+00'::timestamp with time zone))
+                 Index Searches: 1
+                 Buffers: shared hit=32
+ Planning Time: 0.205 ms
+ Execution Time: 13.281 ms
+(15 rows)
+
+### G09c Écart des prix d achat d un mois (le mois choisi) par la même forme
+                                                                                                                                                                                          QUERY PLAN                                                                                                                                                                                           
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using lignes_achat_facture_idx on lignes_achat l (actual rows=3280.00 loops=1)
+   Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (facture_achat_id = ANY ((InitPlan 1).col1)) AND (produit_id IS NOT NULL))
+   Index Searches: 1
+   Buffers: shared hit=3306
+   InitPlan 1
+     ->  Bitmap Heap Scan on factures_achat f (actual rows=410.00 loops=1)
+           Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_validation >= '2026-11-30 23:00:00+00'::timestamp with time zone) AND (date_validation < '2026-12-22 23:00:00+00'::timestamp with time zone) AND (statut = 'validee'::text))
+           Heap Blocks: exact=9
+           Buffers: shared hit=12
+           ->  Bitmap Index Scan on factures_achat_validees_idx (actual rows=410.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_validation >= '2026-11-30 23:00:00+00'::timestamp with time zone) AND (date_validation < '2026-12-22 23:00:00+00'::timestamp with time zone))
+                 Index Searches: 1
+                 Buffers: shared hit=3
+ Planning Time: 0.182 ms
+ Execution Time: 0.718 ms
+(15 rows)
+
+### B11c Index de totaux_a_encaisser avec le vendeur dans la clé (saut de PostgreSQL 18 pour l établissement entier)
+SET
+DROP INDEX
+CREATE INDEX
+SET
+                                                                                                                       QUERY PLAN                                                                                                                        
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=1 read=3
+   ->  Index Only Scan using totaux_a_encaisser_ouverts_idx on totaux_a_encaisser (actual rows=83.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature = 'facture'::text) AND (vendeur_id = 3))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=1 read=3
+ Planning:
+   Buffers: shared hit=37 read=1
+ Planning Time: 0.155 ms
+ Execution Time: 0.054 ms
+(11 rows)
+
+### B10c Établissement entier, même index
+                                                                                                             QUERY PLAN                                                                                                             
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=4 read=4
+   ->  Index Only Scan using totaux_a_encaisser_ouverts_idx on totaux_a_encaisser (actual rows=677.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature = 'facture'::text))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=4 read=4
+ Planning Time: 0.049 ms
+ Execution Time: 0.094 ms
+(9 rows)
+
+### F01 À faire : factures en retard de paiement (index partiel proposé de totaux_a_encaisser)
+                                                                                                                                 QUERY PLAN                                                                                                                                  
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=8
+   ->  Index Only Scan using totaux_a_encaisser_ouverts_idx on totaux_a_encaisser (actual rows=429.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (nature = 'facture'::text) AND (jour_echeance < '2026-12-22'::date))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=8
+ Planning Time: 0.045 ms
+ Execution Time: 0.064 ms
+(9 rows)
+
+### F02 À faire : brouillons de facture de l établissement (factures_brouillons_idx), compte et les deux plus récents
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=5
+   ->  Index Only Scan using factures_brouillons_vendeur_idx on factures (actual rows=300.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=5
+ Planning Time: 0.132 ms
+ Execution Time: 0.051 ms
+(9 rows)
+
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=2.00 loops=1)
+   Buffers: shared hit=3
+   ->  Index Scan using factures_brouillons_idx on factures (actual rows=2.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Index Searches: 1
+         Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=3
+ Planning Time: 0.098 ms
+ Execution Time: 0.018 ms
+(10 rows)
+
+### F03 À faire : brouillons de facture d un vendeur (factures_brouillons_vendeur_idx)
+                                                                                                       QUERY PLAN                                                                                                       
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=3
+   ->  Index Only Scan using factures_brouillons_vendeur_idx on factures (actual rows=38.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 3))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=3
+ Planning Time: 0.070 ms
+ Execution Time: 0.017 ms
+(9 rows)
+
+### F04 À faire : devis brouillons, envoyés à 7 jours de leur fin, acceptés (devis_a_suivre_idx proposé)
+                                                                                                                                                                                                                                                      QUERY PLAN                                                                                                                                                                                                                                                       
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ HashAggregate (actual rows=2.00 loops=1)
+   Group Key: statut
+   Batches: 1  Memory Usage: 32kB
+   Buffers: shared hit=7
+   ->  Bitmap Heap Scan on devis (actual rows=50.00 loops=1)
+         Recheck Cond: (((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = ANY ('{brouillon,accepte}'::text[]))) OR ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = 'envoye'::text) AND (date_validite <= '2026-12-29'::date)))
+         Filter: ((deleted_at IS NULL) AND (etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])))
+         Heap Blocks: exact=5
+         Buffers: shared hit=7
+         ->  BitmapOr (actual rows=0.00 loops=1)
+               Buffers: shared hit=2
+               ->  Bitmap Index Scan on devis_a_suivre_idx (actual rows=50.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = ANY ('{brouillon,accepte}'::text[])))
+                     Index Searches: 1
+                     Buffers: shared hit=1
+               ->  Bitmap Index Scan on devis_a_suivre_idx (actual rows=0.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = 'envoye'::text) AND (date_validite <= '2026-12-29'::date))
+                     Index Searches: 1
+                     Buffers: shared hit=1
+ Planning:
+   Buffers: shared hit=40
+ Planning Time: 0.159 ms
+ Execution Time: 0.110 ms
+(23 rows)
+
+### F05 À faire : brouillons de facture d achat (factures_achat_brouillons_idx proposé) et achats sans pièce (cahier/2)
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=2
+   ->  Index Only Scan using factures_achat_brouillons_idx on factures_achat (actual rows=20.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=2
+ Planning Time: 0.046 ms
+ Execution Time: 0.017 ms
+(9 rows)
+
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=2
+   ->  Index Only Scan using factures_achat_sans_piece_idx on factures_achat (actual rows=14.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=2
+ Planning:
+   Buffers: shared hit=9
+ Planning Time: 0.048 ms
+ Execution Time: 0.016 ms
+(11 rows)
+
+### F06 À faire : fiches de stock en brouillon, dons sans attestation, dernier inventaire complet, première entrée en stock
+                                                                                                            QUERY PLAN                                                                                                            
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Result (actual rows=1.00 loops=1)
+   Buffers: shared hit=10
+   InitPlan 1
+     ->  Aggregate (actual rows=1.00 loops=1)
+           Buffers: shared hit=2
+           ->  Index Only Scan using fiches_stock_brouillons_idx on fiches_stock (actual rows=10.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                 Heap Fetches: 0
+                 Index Searches: 1
+                 Buffers: shared hit=2
+   InitPlan 2
+     ->  Aggregate (actual rows=1.00 loops=1)
+           Buffers: shared hit=2
+           ->  Index Only Scan using fiches_stock_dons_idx on fiches_stock fiches_stock_1 (actual rows=4.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                 Heap Fetches: 0
+                 Index Searches: 1
+                 Buffers: shared hit=2
+   InitPlan 3
+     ->  Limit (actual rows=1.00 loops=1)
+           Buffers: shared hit=3
+           ->  Index Only Scan using fiches_stock_inventaire_idx on fiches_stock fiches_stock_2 (actual rows=1.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (complet = true))
+                 Heap Fetches: 0
+                 Index Searches: 1
+                 Buffers: shared hit=3
+   InitPlan 4
+     ->  Limit (actual rows=1.00 loops=1)
+           Buffers: shared hit=3
+           ->  Index Only Scan using totaux_stock_jour_cle_unique on totaux_stock_jour (actual rows=1.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                 Heap Fetches: 0
+                 Index Searches: 1
+                 Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=66
+ Planning Time: 0.262 ms
+ Execution Time: 0.110 ms
+(38 rows)
+
+### F07 À faire : modèle répété, taxe de séjour, attestation, dépôt de garantie, dépôt-vente, opposition : aucune table (non essayé)
+### F08 À faire : questions du comptable du panneau (index de vitesse-et-tables-de-totaux.md:45, lien en deuxième colonne)
+                                                      QUERY PLAN                                                      
+----------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=3
+   ->  Result (actual rows=15.00 loops=1)
+         One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+         Buffers: shared hit=3
+         ->  Index Only Scan using questions_pieces_etablissement_idx on questions_pieces (actual rows=15.00 loops=1)
+               Index Cond: ((societe_id = 1) AND (etablissement_id = 1) AND (statut = 'posee'::text))
+               Heap Fetches: 0
+               Index Searches: 1
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=12
+ Planning Time: 0.048 ms
+ Execution Time: 0.021 ms
+(14 rows)
+
+SET
+DROP INDEX
+SET
+### F08b Même lecture avec le seul index de vitesse-et-tables-de-totaux.md:45 (lien_id au milieu)
+                                                 QUERY PLAN                                                  
+-------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=9
+   ->  Result (actual rows=15.00 loops=1)
+         One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+         Buffers: shared hit=9
+         ->  Index Scan using questions_pieces_ouvertes_idx on questions_pieces (actual rows=15.00 loops=1)
+               Index Cond: ((societe_id = 1) AND (etablissement_id = 1) AND (statut = 'posee'::text))
+               Index Searches: 4
+               Buffers: shared hit=9
+ Planning:
+   Buffers: shared hit=5
+ Planning Time: 0.054 ms
+ Execution Time: 0.042 ms
+(13 rows)
+
+### F09 À faire et N7.5 : preuves à fournir ou incomplètes, à régulariser (etats_preuve_facture proposée)
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ GroupAggregate (actual rows=2.00 loops=1)
+   Group Key: etat
+   Buffers: shared hit=2
+   ->  Index Only Scan using etats_preuve_facture_a_suivre_idx on etats_preuve_facture (actual rows=169.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=2
+ Planning:
+   Buffers: shared hit=37
+ Planning Time: 0.121 ms
+ Execution Time: 0.039 ms
+(12 rows)
+
+### F10 À faire et N7.5 : bordereaux dont le visa approche (bordereaux_detaxe_a_viser_idx, sans visa ni annulation)
+                                                                                                                                                    QUERY PLAN                                                                                                                                                     
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Merge Anti Join (actual rows=118.00 loops=1)
+   Merge Cond: (b.id = a.bordereau_detaxe_id)
+   Buffers: shared hit=32
+   ->  Merge Anti Join (actual rows=124.00 loops=1)
+         Merge Cond: (b.id = v.bordereau_detaxe_id)
+         Buffers: shared hit=28
+         ->  Sort (actual rows=124.00 loops=1)
+               Sort Key: b.id
+               Sort Method: quicksort  Memory: 31kB
+               Buffers: shared hit=5
+               ->  Index Scan using bordereaux_detaxe_a_viser_idx on bordereaux_detaxe b (actual rows=124.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (visa_au_plus_tard_le >= '2026-12-22'::date) AND (visa_au_plus_tard_le <= '2027-01-21'::date))
+                     Index Searches: 1
+                     Buffers: shared hit=5
+         ->  Index Only Scan using visas_detaxe_unique on visas_detaxe v (actual rows=5253.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+               Heap Fetches: 0
+               Index Searches: 1
+               Buffers: shared hit=23
+   ->  Index Only Scan using annulations_bordereau_detaxe_unique on annulations_bordereau_detaxe a (actual rows=279.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=4
+ Planning:
+   Buffers: shared hit=106
+ Planning Time: 0.318 ms
+ Execution Time: 0.497 ms
+(28 rows)
+
+### F11 À faire : factures émises rejetées, refusées ou non transmises (factures.etat_transmission, factures_tri_transmission_idx)
+                                                                                                                                  QUERY PLAN                                                                                                                                   
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ GroupAggregate (actual rows=3.00 loops=1)
+   Group Key: etat_transmission
+   Buffers: shared hit=1 read=3
+   ->  Index Only Scan using factures_tri_transmission_idx on factures (actual rows=17.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (etat_transmission = ANY ('{rejetee,refusee,non_transmise}'::text[])))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=1 read=3
+ Planning:
+   Buffers: shared hit=13
+ Planning Time: 0.113 ms
+ Execution Time: 0.041 ms
+(12 rows)
+
+### F12 À faire : paiement par lien : contestations, remboursements à noter ou en échec, trop-perçus
+                                                                                                            QUERY PLAN                                                                                                            
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Result (actual rows=1.00 loops=1)
+   Buffers: shared hit=11 read=3
+   InitPlan 1
+     ->  Aggregate (actual rows=1.00 loops=1)
+           Buffers: shared hit=2
+           ->  Index Only Scan using paiements_en_ligne_contestes_idx on paiements_en_ligne (actual rows=4.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                 Heap Fetches: 0
+                 Index Searches: 1
+                 Buffers: shared hit=2
+   InitPlan 2
+     ->  Aggregate (actual rows=1.00 loops=1)
+           Buffers: shared hit=2
+           ->  Index Only Scan using remboursements_signales_a_noter_idx on remboursements_signales (actual rows=5.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                 Heap Fetches: 0
+                 Index Searches: 1
+                 Buffers: shared hit=2
+   InitPlan 3
+     ->  Aggregate (actual rows=1.00 loops=1)
+           Buffers: shared hit=6
+           ->  Index Scan using remboursements_signales_a_noter_idx on remboursements_signales remboursements_signales_1 (actual rows=2.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                 Filter: (echec_le IS NOT NULL)
+                 Rows Removed by Filter: 3
+                 Index Searches: 1
+                 Buffers: shared hit=6
+   InitPlan 4
+     ->  Aggregate (actual rows=1.00 loops=1)
+           Buffers: shared hit=1 read=3
+           ->  Index Only Scan using factures_tri_restant_du_idx on factures (actual rows=5.00 loops=1)
+                 Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (restant_du < 0))
+                 Heap Fetches: 0
+                 Index Searches: 1
+                 Buffers: shared hit=1 read=3
+ Planning:
+   Buffers: shared hit=59
+ Planning Time: 0.243 ms
+ Execution Time: 0.070 ms
+(39 rows)
+
+### F13 À faire du responsable : demandes ouvertes notées depuis une fiche de l établissement (demandes_personnes_etablissement_idx)
+                                              QUERY PLAN                                               
+-------------------------------------------------------------------------------------------------------
+ Result (actual rows=2.00 loops=1)
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   Buffers: shared hit=42
+   ->  Bitmap Heap Scan on demandes_personnes (actual rows=2.00 loops=1)
+         Recheck Cond: ((societe_id = 1) AND (etablissement_id = 1))
+         Filter: (etat = ANY ('{transmise,recue,prolongee}'::text[]))
+         Rows Removed by Filter: 1598
+         Heap Blocks: exact=39
+         Buffers: shared hit=42
+         ->  Bitmap Index Scan on demandes_personnes_etablissement_idx (actual rows=1600.00 loops=1)
+               Index Cond: ((societe_id = 1) AND (etablissement_id = 1))
+               Index Searches: 1
+               Buffers: shared hit=3
+ Planning:
+   Buffers: shared hit=40
+ Planning Time: 0.099 ms
+ Execution Time: 0.240 ms
+(17 rows)
+
+SET
+CREATE INDEX
+SET
+### F13b Même lecture par l index partiel proposé (demandes ouvertes, établissement en clé)
+                                                          QUERY PLAN                                                          
+------------------------------------------------------------------------------------------------------------------------------
+ Result (actual rows=2.00 loops=1)
+   One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+   Buffers: shared hit=1 read=2
+   ->  Bitmap Heap Scan on demandes_personnes (actual rows=2.00 loops=1)
+         Recheck Cond: ((societe_id = 1) AND (etablissement_id = 1) AND (etat = ANY ('{transmise,recue,prolongee}'::text[])))
+         Heap Blocks: exact=1
+         Buffers: shared hit=1 read=2
+         ->  Bitmap Index Scan on demandes_personnes_ouvertes_etablissement_idx (actual rows=2.00 loops=1)
+               Index Cond: ((societe_id = 1) AND (etablissement_id = 1))
+               Index Searches: 1
+               Buffers: shared read=2
+ Planning:
+   Buffers: shared hit=23 read=1
+ Planning Time: 0.121 ms
+ Execution Time: 0.024 ms
+(15 rows)
+
+### F14 À faire et N4.6 : fiches de particuliers à anonymiser (inactives depuis 3 ans), compte et page de 50
+                                                                                                                                     QUERY PLAN                                                                                                                                      
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=117
+   ->  Index Only Scan using clients_a_anonymiser_idx on clients (actual rows=29981.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (derniere_activite_le < '2023-12-21 23:00:00+00'::timestamp with time zone))
+         Heap Fetches: 0
+         Index Searches: 1
+         Buffers: shared hit=117
+ Planning:
+   Buffers: shared hit=44
+ Planning Time: 0.115 ms
+ Execution Time: 1.874 ms
+(11 rows)
+
+                                                                                                                                           QUERY PLAN                                                                                                                                            
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=50.00 loops=1)
+   Buffers: shared hit=160 read=15
+   ->  Result (actual rows=50.00 loops=1)
+         Buffers: shared hit=160 read=15
+         ->  Incremental Sort (actual rows=50.00 loops=1)
+               Sort Key: c.derniere_activite_le, c.id
+               Presorted Key: c.derniere_activite_le
+               Full-sort Groups: 2  Sort Method: quicksort  Average Memory: 27kB  Peak Memory: 27kB
+               Buffers: shared hit=6
+               ->  Index Scan using clients_a_anonymiser_idx on clients c (actual rows=51.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (derniere_activite_le < '2023-12-21 23:00:00+00'::timestamp with time zone))
+                     Index Searches: 1
+                     Buffers: shared hit=6
+         SubPlan 1
+           ->  Aggregate (actual rows=1.00 loops=50)
+                 Buffers: shared hit=154 read=15
+                 ->  Index Only Scan using factures_client_idx on factures f (actual rows=83.98 loops=50)
+                       Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+                       Heap Fetches: 0
+                       Index Searches: 50
+                       Buffers: shared hit=154 read=15
+ Planning:
+   Buffers: shared hit=9
+ Planning Time: 0.142 ms
+ Execution Time: 0.602 ms
+(25 rows)
+
+### F15 À faire : anonymisation devenue possible (colonne proposée anonymisation_refusee_le), sans facture due
+                                                                                                                      QUERY PLAN                                                                                                                       
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Anti Join (actual rows=6.00 loops=1)
+   Join Filter: (d.client_id = c.id)
+   Rows Removed by Join Filter: 420
+   Buffers: shared hit=61
+   ->  Nested Loop Anti Join (actual rows=6.00 loops=1)
+         Buffers: shared hit=25
+         ->  Index Scan using clients_anonymisation_refusee_idx on clients c (actual rows=6.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+               Index Searches: 1
+               Buffers: shared hit=7
+         ->  Index Scan using factures_client_idx on factures f (actual rows=0.00 loops=6)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+               Filter: ((restant_du > 0) OR (statut = 'brouillon'::text))
+               Index Searches: 6
+               Buffers: shared hit=18
+   ->  Index Scan using devis_a_suivre_idx on devis d (actual rows=70.00 loops=6)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = ANY ('{brouillon,envoye}'::text[])))
+         Index Searches: 6
+         Buffers: shared hit=36
+ Planning:
+   Buffers: shared hit=15
+ Planning Time: 0.291 ms
+ Execution Time: 0.104 ms
+(23 rows)
+
+### F16 À faire : régime de TVA à choisir (aucune ligne de la société)
+                                                     QUERY PLAN                                                     
+--------------------------------------------------------------------------------------------------------------------
+ Result (actual rows=1.00 loops=1)
+   Buffers: shared hit=3
+   InitPlan 1
+     ->  Result (actual rows=1.00 loops=1)
+           One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+           Buffers: shared hit=3
+           ->  Index Only Scan using regimes_tva_societe_date_idx on regimes_tva_societe (actual rows=1.00 loops=1)
+                 Index Cond: (societe_id = 1)
+                 Heap Fetches: 0
+                 Index Searches: 1
+                 Buffers: shared hit=3
+ Planning Time: 0.041 ms
+ Execution Time: 0.019 ms
+(13 rows)
+
+### N15.5 Questions de votre comptable : liste des questions ouvertes du panneau (seul l index de vitesse-et-tables-de-totaux.md:45)
+                                                    QUERY PLAN                                                     
+-------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=15.00 loops=1)
+   Buffers: shared hit=9
+   ->  Sort (actual rows=15.00 loops=1)
+         Sort Key: echeance, id
+         Sort Method: quicksort  Memory: 26kB
+         Buffers: shared hit=9
+         ->  Result (actual rows=15.00 loops=1)
+               One-Time Filter: ((NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint = 1)
+               Buffers: shared hit=9
+               ->  Index Scan using questions_pieces_ouvertes_idx on questions_pieces (actual rows=15.00 loops=1)
+                     Index Cond: ((societe_id = 1) AND (etablissement_id = 1) AND (statut = 'posee'::text))
+                     Index Searches: 4
+                     Buffers: shared hit=9
+ Planning:
+   Buffers: shared hit=12
+ Planning Time: 0.079 ms
+ Execution Time: 0.034 ms
+(17 rows)
+
+RESET
+SELECT 20
+UPDATE 45
+UPDATE 20
+INSERT 0 100
+ANALYZE
+ANALYZE
+ANALYZE
+SET
+SET
+SET
+=== F15 : fiches refusées et leurs factures
+ fiches_refusees | leurs_factures 
+-----------------+----------------
+              26 |           1680
+(1 row)
+
+### F15c Anonymisation devenue possible, sans index par client (forme de F15, fiches qui ont beaucoup de factures payées)
+                                                                                                                                    QUERY PLAN                                                                                                                                     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Anti Join (actual rows=16.00 loops=1)
+   Join Filter: (d.client_id = c.id)
+   Rows Removed by Join Filter: 1725
+   Buffers: shared hit=1781
+   ->  Nested Loop Anti Join (actual rows=26.00 loops=1)
+         Buffers: shared hit=1774
+         ->  Bitmap Heap Scan on clients c (actual rows=26.00 loops=1)
+               Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (anonymisation_refusee_le IS NOT NULL) AND (anonymise_le IS NULL))
+               Heap Blocks: exact=7
+               Buffers: shared hit=8
+               ->  Bitmap Index Scan on clients_anonymisation_refusee_idx (actual rows=26.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                     Index Searches: 1
+                     Buffers: shared hit=1
+         ->  Index Scan using factures_client_idx on factures f (actual rows=0.00 loops=26)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+               Filter: ((restant_du > 0) OR (statut = 'brouillon'::text))
+               Rows Removed by Filter: 65
+               Index Searches: 26
+               Buffers: shared hit=1766
+   ->  Materialize (actual rows=66.73 loops=26)
+         Storage: Memory  Maximum Storage: 19kB
+         Buffers: shared hit=7
+         ->  Index Scan using devis_a_suivre_idx on devis d (actual rows=80.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (statut = ANY ('{brouillon,envoye}'::text[])))
+               Index Searches: 1
+               Buffers: shared hit=7
+ Planning:
+   Buffers: shared hit=69
+ Planning Time: 0.442 ms
+ Execution Time: 1.375 ms
+(31 rows)
+
+SET
+CREATE INDEX
+CREATE INDEX
+RESET
+ANALYZE
+ANALYZE
+SET
+### F15b Anonymisation devenue possible, par les index proposés devis_client_en_cours_idx et factures_client_ouvertes_idx
+                                                                                                                                       QUERY PLAN                                                                                                                                        
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Merge Anti Join (actual rows=16.00 loops=1)
+   Merge Cond: (c.id = d.client_id)
+   Buffers: shared hit=17 read=7
+   ->  Merge Anti Join (actual rows=26.00 loops=1)
+         Merge Cond: (c.id = f.client_id)
+         Buffers: shared hit=9 read=5
+         ->  Sort (actual rows=26.00 loops=1)
+               Sort Key: c.id
+               Sort Method: quicksort  Memory: 26kB
+               Buffers: shared hit=8
+               ->  Bitmap Heap Scan on clients c (actual rows=26.00 loops=1)
+                     Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (anonymisation_refusee_le IS NOT NULL) AND (anonymise_le IS NULL))
+                     Heap Blocks: exact=7
+                     Buffers: shared hit=8
+                     ->  Bitmap Index Scan on clients_anonymisation_refusee_idx (actual rows=26.00 loops=1)
+                           Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                           Index Searches: 1
+                           Buffers: shared hit=1
+         ->  Index Only Scan using factures_client_ouvertes_idx on factures f (actual rows=1307.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+               Heap Fetches: 0
+               Index Searches: 1
+               Buffers: shared hit=1 read=5
+   ->  Index Only Scan using devis_client_en_cours_idx on devis d (actual rows=80.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+         Heap Fetches: 20
+         Index Searches: 1
+         Buffers: shared hit=8 read=2
+ Planning:
+   Buffers: shared hit=101 read=2
+ Planning Time: 0.698 ms
+ Execution Time: 0.188 ms
+(32 rows)
+
+### F15d Anonymisation devenue possible : facture ouverte et devis en cours cherchés pour chaque fiche (LATERAL LIMIT 1, mêmes index)
+                                                                                                                                    QUERY PLAN                                                                                                                                     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Left Join (actual rows=16.00 loops=1)
+   Filter: ((true) IS NULL)
+   Rows Removed by Filter: 10
+   Buffers: shared hit=123
+   ->  Nested Loop Left Join (actual rows=26.00 loops=1)
+         Filter: ((true) IS NULL)
+         Buffers: shared hit=60
+         ->  Bitmap Heap Scan on clients c (actual rows=26.00 loops=1)
+               Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (anonymisation_refusee_le IS NOT NULL) AND (anonymise_le IS NULL))
+               Heap Blocks: exact=7
+               Buffers: shared hit=8
+               ->  Bitmap Index Scan on clients_anonymisation_refusee_idx (actual rows=26.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                     Index Searches: 1
+                     Buffers: shared hit=1
+         ->  Limit (actual rows=0.00 loops=26)
+               Buffers: shared hit=52
+               ->  Index Only Scan using factures_client_ouvertes_idx on factures f (actual rows=0.00 loops=26)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+                     Heap Fetches: 0
+                     Index Searches: 26
+                     Buffers: shared hit=52
+   ->  Limit (actual rows=0.38 loops=26)
+         Buffers: shared hit=63
+         ->  Index Only Scan using devis_client_en_cours_idx on devis d (actual rows=0.38 loops=26)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+               Heap Fetches: 10
+               Index Searches: 26
+               Buffers: shared hit=63
+ Planning Time: 0.234 ms
+ Execution Time: 0.162 ms
+(31 rows)
+
+### F10b Bordereaux dont le visa approche : visa et annulation cherchés pour chaque bordereau de la fenêtre (LATERAL LIMIT 1)
+                                                                                                                                                 QUERY PLAN                                                                                                                                                  
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Left Join (actual rows=118.00 loops=1)
+   Filter: ((true) IS NULL)
+   Rows Removed by Filter: 6
+   Buffers: shared hit=502
+   ->  Nested Loop Left Join (actual rows=124.00 loops=1)
+         Filter: ((true) IS NULL)
+         Buffers: shared hit=253
+         ->  Index Scan using bordereaux_detaxe_a_viser_idx on bordereaux_detaxe b (actual rows=124.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (visa_au_plus_tard_le >= '2026-12-22'::date) AND (visa_au_plus_tard_le <= '2027-01-21'::date))
+               Index Searches: 1
+               Buffers: shared hit=5
+         ->  Limit (actual rows=0.00 loops=124)
+               Buffers: shared hit=248
+               ->  Index Only Scan using visas_detaxe_unique on visas_detaxe v (actual rows=0.00 loops=124)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (bordereau_detaxe_id = b.id))
+                     Heap Fetches: 0
+                     Index Searches: 124
+                     Buffers: shared hit=248
+   ->  Limit (actual rows=0.05 loops=124)
+         Buffers: shared hit=249
+         ->  Index Only Scan using annulations_bordereau_detaxe_unique on annulations_bordereau_detaxe a (actual rows=0.05 loops=124)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (bordereau_detaxe_id = b.id))
+               Heap Fetches: 0
+               Index Searches: 124
+               Buffers: shared hit=249
+ Planning Time: 0.126 ms
+ Execution Time: 0.321 ms
+(27 rows)
+
+=== F10 : bordereaux de E1 dans la fenêtre, annulations de la table
+ dans_la_fenetre | annulations_vues_de_e1 
+-----------------+------------------------
+             124 |                    300
+(1 row)
+
+RESET
+=== F10 : annulations de toute la base (deux établissements)
+ annulations_de_la_base 
+------------------------
+                   1800
+(1 row)
+
+RESET
+SET
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE TABLE
+CREATE INDEX
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+CREATE TABLE
+CREATE INDEX
+RESET
+INSERT 0 192
+INSERT 0 8
+INSERT 0 16
+INSERT 0 24000
+INSERT 0 48000
+INSERT 0 40000
+INSERT 0 40000
+INSERT 0 144000
+INSERT 0 40000
+ANALYZE
+ANALYZE
+ANALYZE
+ANALYZE
+ANALYZE
+ANALYZE
+ANALYZE
+DO
+SET
+SET
+SET
+=== portée des tables proposées : lignes vues (E1 seul) et lignes de la base
+ designations_vues | contrats_vus | depots_ouverts_vus | preparations_vues | contrats_depot_vus 
+-------------------+--------------+--------------------+-------------------+--------------------
+                 8 |        20000 |                520 |             72000 |              20000
+(1 row)
+
+### T1 À faire : état de la taxe de séjour à établir, reversement en retard (periodes_taxe_sejour_a_suivre_idx proposé)
+                                                                                                          QUERY PLAN                                                                                                          
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Index Scan using periodes_taxe_sejour_a_suivre_idx on periodes_taxe_sejour (actual rows=2.00 loops=1)
+   Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (fin < '2026-12-22'::date))
+   Index Searches: 1
+   Buffers: shared hit=2
+ Planning:
+   Buffers: shared hit=50
+ Planning Time: 0.171 ms
+ Execution Time: 0.024 ms
+(8 rows)
+
+### T2 À faire : attestation d assurance de l établissement qui finit dans les 30 jours (désignations de l établissement, attestation par sa clé)
+                                                                                                QUERY PLAN                                                                                                 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Aggregate (actual rows=1.00 loops=1)
+   Buffers: shared hit=27
+   ->  Nested Loop (actual rows=8.00 loops=1)
+         Buffers: shared hit=27
+         ->  Index Scan using attestations_assurance_etablissements_unique on attestations_assurance_etablissements d (actual rows=8.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+               Filter: (societe_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint)
+               Index Searches: 1
+               Buffers: shared hit=3
+         ->  Index Scan using attestations_assurance_pkey on attestations_assurance a (actual rows=1.00 loops=8)
+               Index Cond: (id = d.attestation_assurance_id)
+               Filter: (societe_id = (NULLIF(current_setting('piliqi.societe_id'::text, true), ''::text))::bigint)
+               Index Searches: 8
+               Buffers: shared hit=24
+ Planning:
+   Buffers: shared hit=48
+ Planning Time: 0.202 ms
+ Execution Time: 0.039 ms
+(18 rows)
+
+### T3 (à éviter) dépôts de garantie à rendre par les dépôts ouverts (depots_garantie_ouverts_idx), jointure aux contrats
+                                                                                                QUERY PLAN                                                                                                 
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Sort (actual rows=19.00 loops=1)
+   Sort Key: c.clos_le
+   Sort Method: quicksort  Memory: 25kB
+   Buffers: shared hit=346
+   ->  Merge Join (actual rows=19.00 loops=1)
+         Merge Cond: (d.contrat_location_id = c.id)
+         Buffers: shared hit=346
+         ->  Index Only Scan using depots_garantie_ouverts_idx on depots_garantie d (actual rows=20.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+               Heap Fetches: 20
+               Index Searches: 1
+               Buffers: shared hit=22
+         ->  Index Scan using contrats_location_etablissement_id_unique on contrats_location c (actual rows=19499.00 loops=1)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+               Filter: ((clos_le IS NOT NULL) AND (clos_le <= '2026-12-22'::date))
+               Rows Removed by Filter: 501
+               Index Searches: 1
+               Buffers: shared hit=324
+ Planning:
+   Buffers: shared hit=27
+ Planning Time: 0.201 ms
+ Execution Time: 2.307 ms
+(22 rows)
+
+SET
+DROP INDEX
+SET
+### T3b À faire : dépôts de garantie à rendre par la date de clôture copiée (depots_garantie_a_rendre_idx proposé), contrat de chacun par sa clé (LATERAL LIMIT 1)
+                                                                                                                   QUERY PLAN                                                                                                                    
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop (actual rows=19.00 loops=1)
+   Buffers: shared hit=77
+   ->  Index Scan using depots_garantie_a_rendre_idx on depots_garantie d (actual rows=19.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (contrat_clos_le <= '2026-12-22'::date))
+         Index Searches: 1
+         Buffers: shared hit=20
+   ->  Limit (actual rows=1.00 loops=19)
+         Buffers: shared hit=57
+         ->  Index Scan using contrats_location_pkey on contrats_location c (actual rows=1.00 loops=19)
+               Index Cond: (id = d.contrat_location_id)
+               Filter: ((etablissement_id = 1) AND (etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])))
+               Index Searches: 19
+               Buffers: shared hit=57
+ Planning:
+   Buffers: shared hit=15
+ Planning Time: 0.153 ms
+ Execution Time: 0.118 ms
+(17 rows)
+
+### T4 À faire : modèles répétés à revoir (preparations_modele_repete_a_revoir_idx proposé)
+                                                                                                                 QUERY PLAN                                                                                                                  
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=50.00 loops=1)
+   Buffers: shared hit=51
+   ->  Index Scan using preparations_modele_repete_a_revoir_idx on preparations_modele_repete (actual rows=50.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_prevue <= '2026-12-22'::date))
+         Index Searches: 1
+         Buffers: shared hit=51
+ Planning:
+   Buffers: shared hit=15
+ Planning Time: 0.070 ms
+ Execution Time: 0.070 ms
+(10 rows)
+
+### T5 À faire : dépôts-vente arrivés à échéance (contrats_depot_a_echeance_idx proposé)
+                                                                                                                QUERY PLAN                                                                                                                
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=50.00 loops=1)
+   Buffers: shared hit=43
+   ->  Index Scan using contrats_depot_a_echeance_idx on contrats_depot (actual rows=50.00 loops=1)
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (date_fin <= '2026-12-22'::date))
+         Index Searches: 1
+         Buffers: shared hit=43
+ Planning:
+   Buffers: shared hit=12
+ Planning Time: 0.053 ms
+ Execution Time: 0.055 ms
+(10 rows)
+
+RESET
+SET
+CREATE INDEX
+RESET
+ANALYZE
+SET
+SET
+SET
+### F14b N4.6 : page de 50 fiches à anonymiser avec le nombre de leurs documents, factures par factures_client_idx et devis par devis_client_idx
+                                                                                                                                           QUERY PLAN                                                                                                                                            
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit (actual rows=50.00 loops=1)
+   Buffers: shared hit=550 read=5
+   ->  Result (actual rows=50.00 loops=1)
+         Buffers: shared hit=550 read=5
+         ->  Incremental Sort (actual rows=50.00 loops=1)
+               Sort Key: c.derniere_activite_le, c.id
+               Presorted Key: c.derniere_activite_le
+               Full-sort Groups: 2  Sort Method: quicksort  Average Memory: 27kB  Peak Memory: 27kB
+               Buffers: shared hit=37
+               ->  Index Scan using clients_a_anonymiser_idx on clients c (actual rows=51.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (derniere_activite_le < '2023-12-21 23:00:00+00'::timestamp with time zone))
+                     Index Searches: 1
+                     Buffers: shared hit=37
+         SubPlan 1
+           ->  Aggregate (actual rows=1.00 loops=50)
+                 Buffers: shared hit=399
+                 ->  Index Only Scan using factures_client_idx on factures f (actual rows=83.98 loops=50)
+                       Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+                       Heap Fetches: 230
+                       Index Searches: 50
+                       Buffers: shared hit=399
+         SubPlan 2
+           ->  Aggregate (actual rows=1.00 loops=50)
+                 Buffers: shared hit=114 read=5
+                 ->  Index Only Scan using devis_client_idx on devis d (actual rows=11.60 loops=50)
+                       Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+                       Heap Fetches: 81
+                       Index Searches: 50
+                       Buffers: shared hit=114 read=5
+ Planning:
+   Buffers: shared hit=28 read=1
+ Planning Time: 0.340 ms
+ Execution Time: 0.844 ms
+(33 rows)
+
+### F15d bis Anonymisation devenue possible, devis_client_idx présent : index choisi pour les devis en cours
+                                                                                                                                    QUERY PLAN                                                                                                                                     
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Nested Loop Left Join (actual rows=16.00 loops=1)
+   Filter: ((true) IS NULL)
+   Rows Removed by Filter: 10
+   Buffers: shared hit=123
+   ->  Nested Loop Left Join (actual rows=26.00 loops=1)
+         Filter: ((true) IS NULL)
+         Buffers: shared hit=60
+         ->  Bitmap Heap Scan on clients c (actual rows=26.00 loops=1)
+               Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (anonymisation_refusee_le IS NOT NULL) AND (anonymise_le IS NULL))
+               Heap Blocks: exact=7
+               Buffers: shared hit=8
+               ->  Bitmap Index Scan on clients_anonymisation_refusee_idx (actual rows=26.00 loops=1)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+                     Index Searches: 1
+                     Buffers: shared hit=1
+         ->  Limit (actual rows=0.00 loops=26)
+               Buffers: shared hit=52
+               ->  Index Only Scan using factures_client_ouvertes_idx on factures f (actual rows=0.00 loops=26)
+                     Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+                     Heap Fetches: 0
+                     Index Searches: 26
+                     Buffers: shared hit=52
+   ->  Limit (actual rows=0.38 loops=26)
+         Buffers: shared hit=63
+         ->  Index Only Scan using devis_client_en_cours_idx on devis d (actual rows=0.38 loops=26)
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (client_id = c.id))
+               Heap Fetches: 10
+               Index Searches: 26
+               Buffers: shared hit=63
+ Planning:
+   Buffers: shared hit=3
+ Planning Time: 0.296 ms
+ Execution Time: 0.134 ms
+(33 rows)
+
+RESET
+=== refus attendu : reprise « refaite » sans écart
+ERROR:  new row for relation "reprises_totaux" violates check constraint "reprises_totaux_ecart_d_une_reprise"
+DETAIL:  Failing row contains (901, 1, 1, totaux_ventes_jour, 2026-12-21, refaite, centimes, null, 2026-12-24 05:23:10.367244+00).
+=== refus attendu : écart nul
+ERROR:  new row for relation "reprises_totaux" violates check constraint "reprises_totaux_ecart_d_une_reprise"
+DETAIL:  Failing row contains (902, 1, 1, totaux_ventes_jour, 2026-12-21, refaite, centimes, 0, 2026-12-24 05:23:10.367439+00).
+=== refus attendu : établissement d une autre société
+ERROR:  insert or update on table "reprises_totaux" violates foreign key constraint "reprises_totaux_etablissement_fk"
+DETAIL:  Key (societe_id, etablissement_id)=(1, 3) is not present in table "etablissements".
+=== refus attendu : nom de table hors forme
+ERROR:  new row for relation "reprises_totaux" violates check constraint "reprises_totaux_table_ecrite"
+DETAIL:  Failing row contains (904, 1, 1, factures, 2026-12-21, refaite, centimes, 10, 2026-12-24 05:23:10.367842+00).
+=== refus attendu : reprise changée (ajout seul)
+ERROR:  reprises_totaux : ajout seul
+CONTEXT:  PL/pgSQL function ajout_seul() line 1 at RAISE
+=== refus attendu : fin d exercice hors du dernier jour d un mois
+ERROR:  new row for relation "fins_exercice" violates check constraint "fins_exercice_dernier_jour_du_mois"
+DETAIL:  Failing row contains (12008, 2, 2027-01-01, 2027-12-30, saisie, 2026-12-24 05:23:10.36814+00).
+=== refus attendu : fin d exercice effacée (ajout seul)
+ERROR:  fins_exercice : ajout seul
+CONTEXT:  PL/pgSQL function ajout_seul() line 1 at RAISE
+=== refus attendu : état de preuve inconnu
+ERROR:  new row for relation "etats_preuve_facture" violates check constraint "etats_preuve_facture_etat_connu"
+DETAIL:  Failing row contains (2941, 1, 1, 1, perdue, 2027-01-01).
+=== refus attendu : état de preuve d une facture d un autre établissement
+ERROR:  insert or update on table "etats_preuve_facture" violates foreign key constraint "etats_preuve_facture_facture_fk"
+DETAIL:  Key (etablissement_id, facture_id)=(1, 2) is not present in table "factures".
+=== accepté attendu : reprise refaite avec son écart
+INSERT 0 1
+=== refus attendu : dépôt de garantie rendu et gardé au-delà du reçu
+ERROR:  new row for relation "depots_garantie" violates check constraint "depots_garantie_montants"
+DETAIL:  Failing row contains (40001, 01a2a680-d3a1-7492-ade9-84bca17acad2, 1, 1, 1, 50000, 45000, 10000, 2026-12-24 05:23:10.369184+00, null).
+=== refus attendu : dépôt soldé sans date de solde
+ERROR:  new row for relation "depots_garantie" violates check constraint "depots_garantie_solde"
+DETAIL:  Failing row contains (40002, 01a2a680-d3a1-76e9-ba50-1cf16c8601f1, 1, 1, 1, 50000, 50000, 0, null, null).
+=== refus attendu : dépôt sur le contrat d un autre établissement
+ERROR:  insert or update on table "depots_garantie" violates foreign key constraint "depots_garantie_contrat_fk"
+DETAIL:  Key (etablissement_id, contrat_location_id)=(1, 20001) is not present in table "contrats_location".
+=== refus attendu : contrat de dépôt avec un montant et un pourcentage dus
+ERROR:  new row for relation "contrats_depot" violates check constraint "contrats_depot_somme_due"
+DETAIL:  Failing row contains (40001, 01a2a680-d3a2-7cfc-8eb5-479649159e7c, 1, 1, 999999, 999999, 10000, null, 7000, 70.00, 2027-03-01, rendre, null).
+=== refus attendu : modèle à revoir sans raison
+ERROR:  new row for relation "preparations_modele_repete" violates check constraint "preparations_modele_repete_raison"
+DETAIL:  Failing row contains (144001, 1, 1, 99999, 2027-01-01, a_revoir, null, null).
+=== refus attendu : attestation qui finit avant de commencer
+ERROR:  new row for relation "attestations_assurance" violates check constraint "attestations_assurance_validite"
+DETAIL:  Failing row contains (24009, 01a2a680-d3a3-7124-9268-4d1b4de8af45, 1, Assureur, C-X, 2027-01-16, 2027-01-15, gros oeuvre, France, x.pdf).
+=== refus attendu : attestation d une autre société désignée pour E1
+INSERT 0 1
+ERROR:  insert or update on table "attestations_assurance_etablissements" violates foreign key constraint "attestations_assurance_etablissements_attestation_fk"
+DETAIL:  Key (societe_id, attestation_assurance_id)=(1, 24010) is not present in table "attestations_assurance".
+=== refus attendu : période de taxe de séjour d un établissement d une autre société
+ERROR:  insert or update on table "periodes_taxe_sejour" violates foreign key constraint "periodes_taxe_sejour_etablissement_fk"
+DETAIL:  Key (societe_id, etablissement_id)=(1, 3) is not present in table "etablissements".
+=== refus attendu : reprise d une table par jour sans jour
+ERROR:  new row for relation "reprises_totaux" violates check constraint "reprises_totaux_jour_selon_la_table"
+DETAIL:  Failing row contains (906, 1, 1, totaux_ventes_jour, null, refaite, centimes, 10, 2026-12-24 05:23:10.3716+00).
+=== refus attendu : unité inconnue d une table d établissement (octets)
+ERROR:  new row for relation "reprises_totaux" violates check constraint "reprises_totaux_unite_connue"
+DETAIL:  Failing row contains (907, 1, 1, totaux_ventes_jour, 2026-12-21, refaite, octets, 10, 2026-12-24 05:23:10.371704+00).
+=== accepté attendu : reprise sans jour des avoirs ouverts ; compte des factures en nombre
+INSERT 0 1
+INSERT 0 1
+=== refus attendu : table d établissement dans la trace de la société
+ERROR:  new row for relation "reprises_totaux_societe" violates check constraint "reprises_totaux_societe_table_de_la_societe"
+DETAIL:  Failing row contains (15007, 1, null, totaux_ventes_jour, 2026-12-21, refaite, centimes, 10, 2026-12-24 05:23:10.372054+00).
+=== refus attendu : place des documents en centimes
+ERROR:  new row for relation "reprises_totaux_societe" violates check constraint "reprises_totaux_societe_unite_de_la_table"
+DETAIL:  Failing row contains (15008, 1, null, place_documents, null, refaite, centimes, 10, 2026-12-24 05:23:10.372175+00).
+=== refus attendu : place des documents avec un jour
+ERROR:  new row for relation "reprises_totaux_societe" violates check constraint "reprises_totaux_societe_jour_selon_la_table"
+DETAIL:  Failing row contains (15009, 1, null, place_documents, 2026-12-21, refaite, octets, 10, 2026-12-24 05:23:10.37227+00).
+=== refus attendu : compte des factures sans jour
+ERROR:  new row for relation "reprises_totaux_societe" violates check constraint "reprises_totaux_societe_jour_selon_la_table"
+DETAIL:  Failing row contains (15010, 1, null, totaux_factures_jour, null, refaite, nombre, 1, 2026-12-24 05:23:10.372365+00).
+=== refus attendu : dossier sur une autre table que les lignes à lettrer
+ERROR:  new row for relation "reprises_totaux_societe" violates check constraint "reprises_totaux_societe_dossier_des_lignes_a_lettrer"
+DETAIL:  Failing row contains (15011, 3, 1, totaux_temps_jour, 2026-12-21, refaite, minutes, 5, 2026-12-24 05:23:10.372459+00).
+=== refus attendu : dossier d un autre cabinet
+ERROR:  insert or update on table "reprises_totaux_societe" violates foreign key constraint "reprises_totaux_societe_dossier_fk"
+DETAIL:  Key (societe_id, dossier_id)=(3, 3) is not present in table "dossiers".
+=== refus attendu : écart nul dans la trace de la société
+ERROR:  new row for relation "reprises_totaux_societe" violates check constraint "reprises_totaux_societe_ecart_d_une_reprise"
+DETAIL:  Failing row contains (15013, 1, null, place_documents, null, refaite, octets, 0, 2026-12-24 05:23:10.372867+00).
+=== refus attendu : reprise de la société effacée (ajout seul)
+ERROR:  reprises_totaux_societe : ajout seul
+CONTEXT:  PL/pgSQL function ajout_seul() line 1 at RAISE
+=== accepté attendu : place des documents refaite en octets ; lignes à lettrer d un dossier du cabinet
+INSERT 0 1
+INSERT 0 1
+=== refus attendu : changement légal qui allonge l exercice en cours
+ERROR:  fins_exercice : un changement légal ne fait que raccourcir l'exercice en cours
+CONTEXT:  PL/pgSQL function fins_exercice_raccourci_seulement() line 5 at RAISE
+=== refus attendu : seconde fin saisie pour un même exercice
+ERROR:  fins_exercice : la fin d'un exercice ne change que par un changement légal
+CONTEXT:  PL/pgSQL function fins_exercice_raccourci_seulement() line 8 at RAISE
+=== refus attendu : exercice qui finit avant de commencer
+ERROR:  new row for relation "fins_exercice" violates check constraint "fins_exercice_debut_avant_la_fin"
+DETAIL:  Failing row contains (12011, 2, 2027-01-01, 2026-12-31, saisie, 2026-12-24 05:23:10.37363+00).
+=== accepté attendu : changement légal qui raccourcit encore l exercice en cours
+INSERT 0 1
+ debut_exercice | fin_exercice |      origine       
+----------------+--------------+--------------------
+ 2026-07-01     | 2027-01-31   | changement_legal
+ 2025-07-01     | 2026-06-30   | proposee_confirmee
+(2 rows)
+
+=== fin de l essai

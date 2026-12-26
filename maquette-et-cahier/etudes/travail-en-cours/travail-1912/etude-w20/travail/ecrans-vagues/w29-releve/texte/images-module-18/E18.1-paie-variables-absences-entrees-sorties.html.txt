@@ -1,0 +1,164 @@
+Paie · absences, entrées et sorties
+Annotation de maquette · ne se code pas
+Ajout · 095 « Paie » de « Mon cabinet », vu par J. Morel, propriétaire d'Atelier Morel : l'écran se garde tel quel, les ajouts sont en liseré ; les passages que la règle rend faux sont sur la page de correction E18.1-paie-correction.
+Ajout · sous le tableau des variables : la nature de chaque absence (congés payés, maladie, accident du travail, autre) avec ses dates, sans motif ; l'entrée et la sortie d'un salarié ; l'envoi se fait par l'échange « Paie » (F18.23 ; D1 ; missions-du-cabinet.md l. 23).
+Ajout · « N'indiquez jamais le motif médical d'une absence ni ne joignez de certificat. » (F18.23 ; D1 ; missions-du-cabinet.md l. 23).
+Ajout · « Entrée de [nom] le JJ/MM : la déclaration préalable à l'embauche se fait avant l'embauche. » et « Sortie de [nom] le JJ/MM : la fin du contrat se déclare dans les cinq jours ouvrés. » (F18.23 ; D1 ; missions-du-cabinet.md l. 23).
+Données fixes · les salariés gardent ici les noms de l'écran actuel (K. Diallo, N. Faure) ; H. Lambert est une entrée illustrative.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Paie
+7 salariés · bulletins, DSN et charges sociales gérés par Sarah V.
+Décembre 2027 : vos variables
+[CHAMP 0427]
+Salarié
+Prime (€)
+Heures sup.
+Absences (jours)
+J. Morel Président (assimilé salarié)
+[CHAMP ]
+[CHAMP ]
+[CHAMP ]
+L. Garnier Chef d'atelier · CDI
+[CHAMP 500,00]
+[CHAMP ]
+[CHAMP ]
+T. Bernard Menuisier · CDI
+[CHAMP 300,00]
+[CHAMP 6]
+[CHAMP ]
+K. Diallo Menuisier · CDI
+[CHAMP 300,00]
+[CHAMP ]
+[CHAMP 1]
+M. Petit Menuisière poseuse · CDI
+[CHAMP 300,00]
+[CHAMP ]
+[CHAMP ]
+N. Faure Poseur · CDI
+[CHAMP 300,00]
+[CHAMP 4]
+[CHAMP ]
+C. Roux Assistante · CDI 80 %
+[CHAMP 300,00]
+[CHAMP ]
+[CHAMP ]
+Message pour Sarah V. Prime de fin d'année pour l'équipe. Atelier fermé du 24 au 31 décembre (congés payés).
+Envoyer les variables de décembre
+Avant le 20/12 · bulletins le 23/12 · virements le 29/12
+Absences, entrées et sorties
+Salarié
+Nature de l'absence
+Dates
+K. Diallo
+Congés payés
+20/12/2027 · 1 jour
+La nature de l'absence se choisit parmi : congés payés, maladie, accident du travail, autre. Aucun champ ne reçoit le motif.
+Avant d'envoyer
+N'indiquez jamais le motif médical d'une absence ni ne joignez de certificat.
+Salarié
+Entrée ou sortie
+Date
+Contrat
+H. Lambert
+Entrée
+03/01/2028
+CDI
+N. Faure
+Sortie
+31/12/2027
+Démission
+Entrée
+Entrée de H. Lambert le 03/01/2028 : la déclaration préalable à l'embauche se fait avant l'embauche.
+Sortie
+Sortie de N. Faure le 31/12/2027 : la fin du contrat se déclare dans les cinq jours ouvrés.
+Envoyer les variables de décembre par l'échange « Paie »
+Novembre 2027
+Bulletins 7 bulletins publiés le 26/11
+Net versé le 29/11 17 144,23 €
+DSN de novembre Prête · dépôt avant le 15/12
+Charges sociales prélevées le 15/12 13 462,77 €
+En clair Le 15 décembre, l'Urssaf, la caisse de retraite et la DGFiP (prélèvement à la source) prélèvent les montants déclarés dans la DSN de novembre.
+Bulletins de novembre 2027
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+J. Morel Président (assimilé salarié)
+6 000,00 €
+1 290,00 €
+478,33 €
+4 231,67 €
+L. Garnier Chef d'atelier · CDI
+3 650,00 €
+803,00 €
+150,50 €
+2 696,50 €
+T. Bernard Menuisier · CDI
+2 900,00 €
+638,00 €
+56,27 €
+2 205,73 €
+K. Diallo Menuisier · CDI
+2 430,00 €
+534,60 €
+0,00 €
+1 895,40 €
+M. Petit Menuisière poseuse · CDI
+2 900,00 €
+638,00 €
+75,03 €
+2 186,97 €
+N. Faure Poseur · CDI
+2 750,00 €
+605,00 €
+42,24 €
+2 102,76 €
+C. Roux Assistante · CDI 80 %
+2 340,00 €
+514,80 €
+0,00 €
+1 825,20 €
+Total
+22 970,00 €
+5 023,40 €
+802,37 €
+17 144,23 €

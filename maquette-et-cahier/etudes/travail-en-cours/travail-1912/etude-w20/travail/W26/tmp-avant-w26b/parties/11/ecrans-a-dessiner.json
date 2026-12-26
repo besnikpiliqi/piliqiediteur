@@ -1,0 +1,1450 @@
+{
+ "partie": "11",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N11.12-production-nouveau-fec-confirmation-avec-double",
+   "index": 26,
+   "libelle": "Télécharger le FEC",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.12-production-nouveau-fec-confirmation-avec-double-apres",
+   "index": 26,
+   "libelle": "Télécharger le FEC",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.12-production-nouveau-fec-confirmation-avec-double-apres",
+   "index": 28,
+   "libelle": "Produire à nouveau le FEC",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.12-apercu-pdf-description-comptabilite-description",
+   "index": 26,
+   "libelle": "Télécharger le FEC",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.12-apercu-pdf-description-comptabilite-description",
+   "index": 28,
+   "libelle": "Produire à nouveau le FEC",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.12-fichier-fec-ou-ecritures-telecharge-apercu-son-d",
+   "index": 26,
+   "libelle": "Télécharger le FEC",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.12-fichier-fec-ou-ecritures-telecharge-apercu-son-d",
+   "index": 28,
+   "libelle": "Produire à nouveau le FEC",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-grand-livre",
+   "index": 26,
+   "libelle": "Télécharger (PDF)",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 15,
+   "libelle": "Tenue de l’exercice",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 16,
+   "libelle": "Écritures",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 21,
+   "libelle": "Clôture de l’exercice",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 22,
+   "libelle": "Fichier des écritures",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 27,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 29,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 30,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 32,
+   "libelle": "Changer l’intitulé",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision",
+   "index": 33,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 15,
+   "libelle": "Tenue de l’exercice",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 16,
+   "libelle": "Écritures",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 21,
+   "libelle": "Clôture de l’exercice",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 22,
+   "libelle": "Fichier des écritures",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 25,
+   "libelle": "Ouvrir une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 26,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 27,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 28,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 29,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 30,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 31,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 32,
+   "libelle": "Changer l’intitulé",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-designer-une-subdivision-apres",
+   "index": 33,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 15,
+   "libelle": "Tenue de l’exercice",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 16,
+   "libelle": "Écritures",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 21,
+   "libelle": "Clôture de l’exercice",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 22,
+   "libelle": "Fichier des écritures",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 25,
+   "libelle": "Ouvrir une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 26,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 27,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 28,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 29,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 30,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 31,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision",
+   "index": 33,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 15,
+   "libelle": "Tenue de l’exercice",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 16,
+   "libelle": "Écritures",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 21,
+   "libelle": "Clôture de l’exercice",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 22,
+   "libelle": "Fichier des écritures",
+   "cible": "N11.12-fec-exercice-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 25,
+   "libelle": "Ouvrir une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 26,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 27,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 28,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 29,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 30,
+   "libelle": "Archiver",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 31,
+   "libelle": "Changer l’intitulé",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 32,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 33,
+   "libelle": "Désigner une subdivision",
+   "cible": "N11.4-fenetre-designer-une-subdivision",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 34,
+   "libelle": "Changer l’intitulé",
+   "cible": "N11.4-plan-de-comptes-de-la-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-fenetre-ouvrir-une-subdivision-apres",
+   "index": 35,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.4-grand-livre-telecharger",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N11.4-grand-livre",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.4-grand-livre-telecharger",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "N11.4-grand-livre",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.1-reprendre-l-exercice",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N11.1-lien-termine",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.1-reprendre-l-exercice",
+   "index": 30,
+   "libelle": "Annuler",
+   "cible": "N11.1-lien-termine",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.13-apercu-pdf-livre-recettes-micro-entrepreneur",
+   "index": 19,
+   "libelle": "Télécharger (PDF)",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.13-apercu-pdf-registre-achats-micro-entrepreneur",
+   "index": 19,
+   "libelle": "Télécharger (PDF)",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare",
+   "index": 22,
+   "libelle": "Télécharger le FEC",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare-apres",
+   "index": 22,
+   "libelle": "Télécharger le FEC",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare-apres",
+   "index": 24,
+   "libelle": "Produire à nouveau le FEC",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+   "index": 22,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : « Affecter » une opération « À affecter » à la facture que PILIQI propose : la fenêtre « Affecter une opération » dessinée pour le côté cabinet (le propriétaire de la société a la sienne, de l’autre côté) (comptabilite-cloture-banque-et-tresorerie.md l. 36)"
+  },
+  {
+   "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+   "index": 27,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : « Affecter » une opération à classer (compte d’attente 4711) : la fenêtre « Affecter une opération » du côté cabinet, qui affecte ou sort du 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40)"
+  },
+  {
+   "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+   "index": 30,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : « Affecter » une opération à classer (compte d’attente 4711) : la fenêtre « Affecter une opération » du côté cabinet, qui affecte ou sort du 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40)"
+  },
+  {
+   "page": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+   "index": 31,
+   "libelle": "Affecter",
+   "cible": "16:N16.4-fenetre-affecter-operation-cote-cabinet",
+   "raison": "W25 : « Affecter » une opération à classer (compte d’attente 4711) : la fenêtre « Affecter une opération » du côté cabinet, qui affecte ou sort du 4711 (comptabilite-cloture-banque-et-tresorerie.md l. 40)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "index": 11,
+   "libelle": "Comptabilité",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "index": 21,
+   "libelle": "Télécharger",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+   "index": 11,
+   "libelle": "Comptabilité",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+   "index": 21,
+   "libelle": "Télécharger",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+   "index": 22,
+   "libelle": "Affecter",
+   "cible": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "raison": "W25 : « Affecter » d’un autre remboursement après l’affectation : la fenêtre d’affectation (exemple dessiné pour une ligne)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+   "index": 27,
+   "libelle": "Affecter",
+   "cible": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "raison": "W25 : « Affecter » d’un autre remboursement après l’affectation : la fenêtre d’affectation (exemple dessiné pour une ligne)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+   "index": 30,
+   "libelle": "Affecter",
+   "cible": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "raison": "W25 : « Affecter » d’un autre remboursement après l’affectation : la fenêtre d’affectation (exemple dessiné pour une ligne)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+   "index": 31,
+   "libelle": "Affecter",
+   "cible": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+   "index": 33,
+   "libelle": "Affecter",
+   "cible": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-affecter-un-remboursement-expert-comptable-apres",
+   "index": 34,
+   "libelle": "Affecter",
+   "cible": "N11.1-fenetre-affecter-un-remboursement-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable",
+   "index": 11,
+   "libelle": "Comptabilité",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable",
+   "index": 21,
+   "libelle": "Télécharger",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable-apres",
+   "index": 11,
+   "libelle": "Comptabilité",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable-apres",
+   "index": 21,
+   "libelle": "Télécharger",
+   "cible": "C11.1-fec-de-l-expert-comptable-declare",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 25,
+   "libelle": "FAC-PAR-2027-000301",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 26,
+   "libelle": "FAC-VIN-2027-000243",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 27,
+   "libelle": "PAI-VIN-2027-000236",
+   "cible": "14:R14.1-fenetre-encaissements",
+   "raison": "W25 : le numéro d’un paiement, dans la colonne « Pièce » du grand livre, ouvre ses encaissements ; côté cabinet, la fenêtre « Encaissements » du journal des encaissements (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 28,
+   "libelle": "FAC-PAR-2027-000304",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 29,
+   "libelle": "FAC-PAR-2027-000308",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 30,
+   "libelle": "FAC-PAR-2027-000310",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 31,
+   "libelle": "FAC-PAR-2027-000318",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 32,
+   "libelle": "PAI-PAR-2027-000308",
+   "cible": "14:R14.1-fenetre-encaissements",
+   "raison": "W25 : le numéro d’un paiement, dans la colonne « Pièce » du grand livre, ouvre ses encaissements ; côté cabinet, la fenêtre « Encaissements » du journal des encaissements (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 33,
+   "libelle": "FAC-PAR-2027-000320",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+   "index": 34,
+   "libelle": "FAC-VIN-2027-000257",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 25,
+   "libelle": "FAC-PAR-2027-000301",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 26,
+   "libelle": "FAC-VIN-2027-000243",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 27,
+   "libelle": "PAI-VIN-2027-000236",
+   "cible": "14:R14.1-fenetre-encaissements",
+   "raison": "W25 : le numéro d’un paiement, dans la colonne « Pièce » du grand livre, ouvre ses encaissements ; côté cabinet, la fenêtre « Encaissements » du journal des encaissements (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 28,
+   "libelle": "FAC-PAR-2027-000304",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 29,
+   "libelle": "FAC-PAR-2027-000308",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 30,
+   "libelle": "FAC-PAR-2027-000310",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 31,
+   "libelle": "FAC-PAR-2027-000318",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 32,
+   "libelle": "PAI-PAR-2027-000308",
+   "cible": "14:R14.1-fenetre-encaissements",
+   "raison": "W25 : le numéro d’un paiement, dans la colonne « Pièce » du grand livre, ouvre ses encaissements ; côté cabinet, la fenêtre « Encaissements » du journal des encaissements (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 33,
+   "libelle": "FAC-PAR-2027-000320",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "index": 34,
+   "libelle": "FAC-VIN-2027-000257",
+   "cible": "14:R14.1-fenetre-facture",
+   "raison": "W25 : le numéro d’une facture, dans la colonne « Pièce » du grand livre, ouvre la facture ; côté cabinet, la fenêtre « Facture » du journal des ventes (cabinet-hors-des-etablissements.md l. 23), même écran pour l’expert-comptable déclaré (qui a les mêmes droits que le cabinet lié)"
+  },
+  {
+   "page": "N11.2-confirmation-suppression-brouillard",
+   "index": 29,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.2-confirmation-suppression-brouillard",
+   "index": 33,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.2-confirmation-suppression-brouillard",
+   "index": 37,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.2-confirmation-suppression-brouillard-apres",
+   "index": 29,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.2-confirmation-suppression-brouillard-apres",
+   "index": 33,
+   "libelle": "Supprimer",
+   "cible": "N11.2-brouillards-a-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.2-figer-un-mois",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.2-figer-un-mois",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "N11.2-ecritures",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.2-extourner",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.2-extourner",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "N11.2-ecritures",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-vide",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-vide",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "N11.2-ecritures",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-equilibree",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-equilibree",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "N11.2-ecritures",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-non-equilibree",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-non-equilibree",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "N11.2-ecritures",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-compte-hors-plan",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-compte-hors-plan",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "N11.2-ecritures",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-mois-fige",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-mois-fige",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "N11.2-ecritures",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-validee",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.3-saisie-validee",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "N11.2-ecritures",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres",
+   "index": 25,
+   "libelle": "Télécharger (PDF)",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres",
+   "index": 27,
+   "libelle": "XLSX",
+   "cible": "N11.4-grand-livre-telecharger",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.7-banque-operations-a-affecter",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-banque-operations-a-affecter",
+   "index": 47,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-fichier-liste-operations-banque-societe-telechar",
+   "index": 27,
+   "libelle": "Télécharger",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.7-affecter-une-operation",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-affecter-une-operation",
+   "index": 47,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-affecter-une-operation",
+   "index": 48,
+   "libelle": "Fermer",
+   "cible": "N11.7-banque-operations-a-affecter",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.7-affecter-une-operation",
+   "index": 50,
+   "libelle": "Annuler",
+   "cible": "N11.7-banque-operations-a-affecter",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.7-affecter-parts-differentes",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-affecter-parts-differentes",
+   "index": 47,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-affecter-parts-differentes",
+   "index": 48,
+   "libelle": "Fermer",
+   "cible": "N11.7-banque-operations-a-affecter",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.7-affecter-parts-differentes",
+   "index": 50,
+   "libelle": "Annuler",
+   "cible": "N11.7-banque-operations-a-affecter",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.7-affecter-a-classer",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-affecter-a-classer",
+   "index": 47,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-contre-passer-l-affectation",
+   "index": 45,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-contre-passer-l-affectation",
+   "index": 47,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » sur une autre ligne de la carte « Remboursements à rapprocher » : la même fenêtre, dessinée pour AV-MTR-2027-000014 (même compte, autres données)"
+  },
+  {
+   "page": "N11.7-contre-passer-l-affectation",
+   "index": 48,
+   "libelle": "Fermer",
+   "cible": "N11.7-banque-operations-a-affecter",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.7-contre-passer-l-affectation",
+   "index": 49,
+   "libelle": "Annuler",
+   "cible": "N11.7-banque-operations-a-affecter",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.7-remboursements-a-rapprocher",
+   "index": 32,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » le remboursement AV-VIN-2027-000007 : même fenêtre, dessinée pour AV-MTR-2027-000014 (autres données) (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N11.7-remboursements-a-rapprocher",
+   "index": 34,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » le remboursement AV-PAR-2027-000021 : même fenêtre, dessinée pour AV-MTR-2027-000014 (autres données) (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N11.7-affecter-un-remboursement",
+   "index": 32,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » un autre remboursement : même fenêtre, autres données (le remboursement AV-VIN-2027-000007)"
+  },
+  {
+   "page": "N11.7-affecter-un-remboursement",
+   "index": 34,
+   "libelle": "Affecter",
+   "cible": "N11.7-affecter-un-remboursement",
+   "raison": "« Affecter » un autre remboursement : même fenêtre, autres données (le remboursement AV-PAR-2027-000021)"
+  },
+  {
+   "page": "N11.7-affecter-un-remboursement",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N11.7-remboursements-a-rapprocher",
+   "raison": "« Fermer » : la liste des remboursements sous la fenêtre (le total y dit encore le compte 4674, la fenêtre 4684 : voir le rapport)"
+  },
+  {
+   "page": "N11.7-affecter-un-remboursement",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "N11.7-remboursements-a-rapprocher",
+   "raison": "« Annuler » : la liste des remboursements sous la fenêtre (le total y dit encore le compte 4674, la fenêtre 4684 : voir le rapport)"
+  },
+  {
+   "page": "N11.7-liste-remboursements-rapprocher-apres-affectatio",
+   "index": 27,
+   "libelle": "Télécharger",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.8-apercu-pdf-plan-amortissement-immobilisation",
+   "index": 27,
+   "libelle": "Télécharger le plan",
+   "cible": "N11.8-immobilisation-fiche",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.9-valider-le-stock",
+   "index": 34,
+   "libelle": "Valider",
+   "cible": "N11.9-tout-valide",
+   "raison": "travail validé : liste des travaux (l'état « tous validés » est le plus proche)"
+  },
+  {
+   "page": "N11.9-sans-objet-avec-motif",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N11.9-travaux-d-inventaire",
+   "raison": "« Fermer » : la liste des travaux sous la fenêtre (la ligne des charges constatées d'avance y est encore l'ancienne : voir le rapport)"
+  },
+  {
+   "page": "N11.9-sans-objet-avec-motif",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "N11.9-travaux-d-inventaire",
+   "raison": "« Annuler » : la liste des travaux sous la fenêtre (la ligne des charges constatées d'avance y est encore l'ancienne : voir le rapport)"
+  },
+  {
+   "page": "N11.9-liste-travaux-inventaire-apres-marquer-sans-obje",
+   "index": 29,
+   "libelle": "Reprendre",
+   "cible": "E11.2-tableau-de-bord-d-un-vendeur",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.9-liste-travaux-inventaire-apres-marquer-sans-obje",
+   "index": 31,
+   "libelle": "Reprendre",
+   "cible": "E11.2-tableau-de-bord-d-un-vendeur",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.9-liste-travaux-inventaire-apres-marquer-sans-obje",
+   "index": 32,
+   "libelle": "Reprendre",
+   "cible": "E11.2-tableau-de-bord-d-un-vendeur",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.9-liste-travaux-inventaire-apres-marquer-sans-obje",
+   "index": 33,
+   "libelle": "Reprendre",
+   "cible": "E11.2-tableau-de-bord-d-un-vendeur",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.9-travail-inventaire-repris-sans-objet-faire-avant",
+   "index": 34,
+   "libelle": "Reprendre",
+   "cible": "E11.2-tableau-de-bord-d-un-vendeur",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.9-travail-inventaire-repris-sans-objet-faire-avant",
+   "index": 35,
+   "libelle": "Reprendre",
+   "cible": "E11.2-tableau-de-bord-d-un-vendeur",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.9-valider-les-dotations",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "N11.9-travaux-d-inventaire",
+   "raison": "« Fermer » : la liste des travaux sous la fenêtre (la ligne des charges constatées d'avance y est encore l'ancienne : voir le rapport)"
+  },
+  {
+   "page": "N11.9-valider-les-dotations",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "N11.9-travaux-d-inventaire",
+   "raison": "« Annuler » : la liste des travaux sous la fenêtre (la ligne des charges constatées d'avance y est encore l'ancienne : voir le rapport)"
+  },
+  {
+   "page": "N11.9-valider-les-dotations",
+   "index": 37,
+   "libelle": "Valider",
+   "cible": "N11.9-tout-valide",
+   "raison": "« Valider » les dotations : écran le plus proche, la liste des travaux validés (comme « Valider » du stock) ; la liste exacte, avec le stock de Vincennes encore « À faire », n'est pas dessinée"
+  },
+  {
+   "page": "N11.10-cloturer-l-exercice",
+   "index": 26,
+   "libelle": "Fermer",
+   "cible": "N11.10-cloture-etapes",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.10-cloturer-l-exercice",
+   "index": 27,
+   "libelle": "Annuler",
+   "cible": "N11.10-cloture-etapes",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.11-arreter-les-comptes",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N11.11-comptes-annuels",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.11-arreter-les-comptes",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N11.11-comptes-annuels",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.11-apercu-pdf-comptes-annuels-arretes",
+   "index": 27,
+   "libelle": "Télécharger (PDF)",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.11-apercu-pdf-liasse-fiscale-preparee",
+   "index": 26,
+   "libelle": "Télécharger (PDF)",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.14-bilan-d-ouverture-valider",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N11.14-bilan-d-ouverture-apercu",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.14-bilan-d-ouverture-valider",
+   "index": 28,
+   "libelle": "Annuler",
+   "cible": "N11.14-bilan-d-ouverture-apercu",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "N11.16-page-tableau-bord-menu-entrepreneur-individuel-b",
+   "index": 15,
+   "libelle": "Tenue de l’exercice",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-tableau-bord-menu-entrepreneur-individuel-b",
+   "index": 16,
+   "libelle": "Écritures",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-tableau-bord-menu-entrepreneur-individuel-b",
+   "index": 17,
+   "libelle": "Grand livre",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-tableau-bord-menu-entrepreneur-individuel-b",
+   "index": 18,
+   "libelle": "Balance",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-tableau-bord-menu-entrepreneur-individuel-b",
+   "index": 19,
+   "libelle": "Lettrage",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-tableau-bord-menu-entrepreneur-individuel-b",
+   "index": 20,
+   "libelle": "Immobilisations",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-tableau-bord-menu-entrepreneur-individuel-b",
+   "index": 21,
+   "libelle": "Clôture de l’exercice",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-tableau-bord-menu-entrepreneur-individuel-b",
+   "index": 22,
+   "libelle": "Fichier des écritures",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 15,
+   "libelle": "Tenue de l’exercice",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 16,
+   "libelle": "Écritures",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 17,
+   "libelle": "Grand livre",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 18,
+   "libelle": "Balance",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 19,
+   "libelle": "Lettrage",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 20,
+   "libelle": "Immobilisations",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 21,
+   "libelle": "Clôture de l’exercice",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 22,
+   "libelle": "Fichier des écritures",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "index": 25,
+   "libelle": "Télécharger (PDF)",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+   "index": 15,
+   "libelle": "Tenue de l’exercice",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+   "index": 16,
+   "libelle": "Écritures",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+   "index": 17,
+   "libelle": "Grand livre",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+   "index": 18,
+   "libelle": "Balance",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+   "index": 19,
+   "libelle": "Lettrage",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+   "index": 20,
+   "libelle": "Immobilisations",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+   "index": 21,
+   "libelle": "Clôture de l’exercice",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "index": 15,
+   "libelle": "Tenue de l’exercice",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "index": 16,
+   "libelle": "Écritures",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "index": 17,
+   "libelle": "Grand livre",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "index": 18,
+   "libelle": "Balance",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "index": 19,
+   "libelle": "Lettrage",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "index": 21,
+   "libelle": "Clôture de l’exercice",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "index": 22,
+   "libelle": "Fichier des écritures",
+   "cible": "N11.17-registre-des-immobilisations-et-des-amortissements",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "index": 25,
+   "libelle": "Télécharger (PDF)",
+   "cible": "E11.3-telecharger-les-documents-lyon",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "C11.5-exercice-en-cours-a-l-arrivee",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N11.1-tenue-dans-piliqi",
+   "raison": "Fermer : la page sous la fenêtre (état dessiné le plus proche)"
+  },
+  {
+   "page": "C11.5-exercice-en-cours-a-l-arrivee",
+   "index": 28,
+   "libelle": "Annuler",
+   "cible": "N11.1-tenue-dans-piliqi",
+   "raison": "Annuler : la page sous la fenêtre (état dessiné le plus proche)"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+Violations signalées : un avis lu
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.7 · l'onglet « Violations signalées » de la page « Données personnelles ».
+Ajout · avis marqué lu : le lecteur et l'instant de la lecture (donnees-personnelles.md l. 41).
+Données fixes · personnes, adresses e-mail (.example), canaux, dates et échéances inventés, ancrés au vendredi 03/12/2027 ; SAS Mobile Express et ses trois établissements viennent de la maquette.
+D6 · PILIQI prévient chaque société touchée, une société à la fois : l'avis ne nomme ni ne compte jamais une autre société (donnees-personnelles.md l. 62).
+Données fixes · la nature, les étapes, les chiffres et le contact de l'avis sont inventés pour l'image ; le contact de l'éditeur reste entre crochets.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Données personnelles
+SAS Mobile Express
+Noter une demande
+Demandes
+Registre des traitements
+Conservation
+Violations signalées
+Sous-traitants de PILIQI
+Contrat de sous-traitance
+Avis du 02/12/2027
+Nature Accès non autorisé à des sauvegardes
+Catégories de personnes Clients, fournisseurs et salariés de votre société
+Nombre approximatif Environ 1 200 personnes et 3 400 enregistrements de votre société
+Conséquences probables Accès à des données chiffrées ; risque faible à ce jour
+Étapes
+02/12/2027 · 09:40 PILIQI apprend la violation : accès non autorisé à une sauvegarde chiffrée de l'hébergeur.
+02/12/2027 · 16:15 Mesures : accès fermé, clés changées, enquête en cours.
+03/12/2027 · 08:30 Complément : l'accès a duré 38 minutes ; aucune donnée lue en clair constatée à ce jour.
+Mesures prises et contact
+Clés de chiffrement renouvelées, accès fermés, sauvegardes vérifiées. Point de contact : [contact de l'éditeur pour les violations] .
+Vous devrez peut-être la notifier à la CNIL dans les 72 heures. La notification est à faire par la société elle-même, qui décide.
+Lecture
+Lu par S. Haddad le 03/12/2027 à 10:21 · inscrit au journal d'audit.

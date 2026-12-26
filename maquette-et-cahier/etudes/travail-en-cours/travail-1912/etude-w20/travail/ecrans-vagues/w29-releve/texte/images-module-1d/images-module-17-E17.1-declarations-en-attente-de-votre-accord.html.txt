@@ -1,0 +1,199 @@
+Déclarations · CA3 en attente de votre accord
+Annotation de maquette · ne se code pas
+Ajout · 094 « Déclarations » de « Mon cabinet », vu par J. Morel, propriétaire d'Atelier Morel : l'écran se garde tel quel, les ajouts sont en liseré.
+Ajout · dans la carte de la TVA, la date et l'auteur de chaque étape, « En attente de votre accord » et « Donner mon accord », qui ouvre la fenêtre de N17.8 ; « Poser une question » (propriétaire seul, avec la double authentification ; declaration-de-tva.md l. 36).
+Ajout · dans « Vos déclarations de TVA 2027 », une colonne « Déposée le JJ/MM » et la mention « Déclarations remises par Cabinet Exemple » (M17.39 ; IL17.4) ; « Notée par [nom], expert-comptable déclaré jusqu'au JJ/MM/AAAA » quand une CA3 a été notée par lui (page « TVA » de la société, voir E17.1 de la page TVA).
+D2 · le propriétaire choisit, dans son accord, le compte et le montant du télérèglement.
+Correction proposée · en-tête et menu de l'espace de la société selon les pages de référence : l'écran ne change pas, seuls son en-tête et son menu. Elle s'applique, sauf si vous dites non.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Retiré · le montant « 1 846 € » de l'échéance « CFE 2027 (solde) » (« Avis dans l'espace professionnel · prélèvement à l'échéance ») : une échéance ne porte un montant que d'une déclaration préparée, copiée ou notée, ou d'un calcul d'acompte d'impôt sur les sociétés que le cabinet a remis ; PILIQI n'estime pas la CFE. La ligne garde son intitulé, sa date, son texte et son état, sans montant, comme « TVA de décembre (CA3) · Planifié » (production-comptable-du-cabinet.md l. 31 ; comptabilite.md l. 104).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Déclarations
+Ce que le cabinet déclare pour vous, et quand. Rien ne part sans votre accord pour la TVA.
+TVA de novembre · novembre 2027
+1 À préparer
+2 Préparée
+3 Envoyée au client
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+En attente de votre accord. Envoyée le 13/12/2027 à 11:20 par Paul R., chef de mission.
+Préparée le 10/12/2027 par Inès B.
+Envoyée au client le 13/12/2027 à 11:20 par Paul R.
+Échéance vers le 21 décembre 2027
+Donner mon accord
+Poser une question
+Ouvrir ma page TVA
+Impôt sur les sociétés 2027
+Date
+Paiement
+Montant
+15/03/2027
+1er acompte
+3 470,00 €
+Payé
+15/06/2027
+2e acompte
+3 470,00 €
+Payé
+15/09/2027
+3e acompte
+3 470,00 €
+Payé
+15/12/2027
+4e acompte
+3 470,00 €
+À payer
+15/05/2028
+Solde de l'impôt 2027
+—
+Calculé à la clôture
+En clair Avant le 15 décembre, le cabinet estime votre impôt 2027 pour vous dire si le 4e acompte est nécessaire. Taux : 15 % jusqu'à 42 500 € de bénéfice, 25 % au-delà.
+Vos déclarations de TVA 2027
+Période
+Déposée le
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+octobre 2027
+19/11
+71 500 €
+14 300 €
+6 982 €
+7 318 €
+Déposée
+septembre 2027
+19/10
+76 800 €
+15 360 €
+10 865 €
+4 495 €
+Déposée
+août 2027
+20/09
+28 400 €
+5 680 €
+3 068 €
+2 612 €
+Déposée
+juillet 2027
+19/08
+63 200 €
+12 640 €
+8 745 €
+3 895 €
+Déposée
+juin 2027
+20/07
+81 600 €
+16 320 €
+11 349 €
+4 971 €
+Déposée
+mai 2027
+18/06
+74 300 €
+14 860 €
+11 899 €
+2 961 €
+Déposée
+avril 2027
+19/05
+68 900 €
+13 780 €
+11 646 €
+2 134 €
+Déposée
+mars 2027
+20/04
+72 400 €
+14 480 €
+12 688 €
+1 792 €
+Déposée
+février 2027
+19/03
+61 800 €
+12 360 €
+10 291 €
+2 069 €
+Déposée
+janvier 2027
+20/02
+54 200 €
+10 840 €
+4 615 €
+6 225 €
+Déposée
+Déclarations remises par Cabinet Exemple (jamais par un autre cabinet que celui qui les a déposées).
+Autres échéances
+15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+17 janv. 2028 DSN de décembre Déposée par le cabinet (le 15 tombe un samedi) Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI Planifié
+15 mai 2028 Solde de l'impôt sur les sociétés 2027 Relevé de solde préparé par le cabinet Planifié
+30 juin 2028 Approbation des comptes 2027 Dans les 6 mois de la clôture Planifié
+En clair Depuis le 1er janvier 2027, le régime simplifié de TVA (CA12) n'existe plus : votre TVA est déclarée chaque mois (CA3).

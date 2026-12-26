@@ -1,0 +1,104 @@
+Abonnement : une baisse à venir
+Annotation de maquette · ne se code pas
+Nouvel écran · page « Abonnement » de SAS Mobile Express le 03/12/2027, après une baisse de 200 à 150 factures par mois enregistrée ce jour ; état “baisse à venir”
+Ajout · nouvel écran : page « Abonnement » de SAS Mobile Express le 03/12/2027, après une baisse de 200 à 150 factures par mois enregistrée ce jour ; état « baisse à venir » (abonnements-formules.md l. 34, l. 35 ; l. 56 ; QM162)
+Ajout · bandeau d'information sous l'en-tête ; le mois en cours garde 200 factures (abonnements-formules.md l. 34 ; QM162)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Intégrations
+Abonnement
+SAS Mobile Express
+Abonnement
+Factures de PILIQI
+Le 01/01/2028, vos factures en plus passent de 180 à 130 : votre abonnement passera à 235,00 € HT (275,70 € TTC) par mois.
+Annuler ce changement
+Votre abonnement
+Formule Complète · chaque mois · tout de l'Étendue, plus la comptabilité générale, votre comptable et le paiement par lien.
+Actif
+245,00 € HT par mois : la Complète, 79,00 € HT, avec 1 établissement, 3 comptes et 20 factures compris ; vos options : 4 établissements, 10 comptes et 180 factures en plus.
+Un établissement en plus se compte au jour près, les jours où il est ouvert.
+Vos factures ce mois-ci : 23 sur 200 au 03/12/2027
+Changer votre formule et vos options Passer à l'année : 15 % de moins
+Ce mois-ci
+Décembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.
+Ligne
+Jours ou nombre
+HT prévu
+Taux
+Formule Complète · avec Mobile Express · Paris 11e · Oberkampf PAR · Métropole (siège)
+31 jours sur 31
+79,00 €
+20 %
+Établissement en plus · Mobile Express · Montreuil · Croix-de-Chavaux MTR · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus · Mobile Express · Vincennes · Château VIN · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus · Mobile Express · Créteil · Soleil CRS · Métropole
+0 jour · fermé le 30/11/2027
+—
+20 %
+Établissement en plus · Mobile Express · Saint-Denis · Centre SDE · La Réunion
+31 jours sur 31
+20,00 €
+8,5 %
+Établissement en plus · Mobile Express · Cayenne · Centre CAY · Guyane
+31 jours sur 31
+20,00 €
+Sans TVA
+Comptes en plus 13 comptes, dont 3 compris
+10 × 5,00 €
+50,00 €
+20 %
+Factures en plus 200 par mois, dont 20 comprises
+18 × 2,00 €
+36,00 €
+20 %
+Total HT prévu
+245,00 €
+TVA
+42,70 €
+Total TTC prévu
+287,70 €
+TVA : 41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 € (Saint-Denis) ; Cayenne, sans TVA.
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••1234
+Référence unique du mandat (RUM) PLQ-ME-000417
+Signé le 08/01/2027 sur la page de Prestataire d'encaissement (fictif)
+Changer
+Prochaine facture
+Elle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.
+Dernière facture K7Q2XD9M4PTH8WRC-000012 · 308,12 € TTC · prélèvement prévu le 15/12/2027 · facture de novembre : 261,20 € HT, dont 14 factures au-delà, 4,20 € HT
+Prochaine facture 01/01/2028
+Montant prévu 287,70 € TTC
+Prélèvement prévu 15/01/2028
+Voir les factures de PILIQI
+Votre contrat
+Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.
+Début 08/01/2027, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé
+Résilier l'abonnement

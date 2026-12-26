@@ -1,0 +1,355 @@
+Charges de l'établissement : lecture d'une pièce en plusieurs fichiers
+Annotation de maquette · ne se code pas
+Ajout · La fenêtre de lecture d'une pièce de charge (A.chview) montre la liste des fichiers de la pièce, avec « Télécharger ». Seul ce qui est encadré est nouveau ; la liste des charges derrière est celle de la partie 10.
+Changé · la fenêtre de lecture, qui n'avait que « Fermer », montre les fichiers de la pièce dans leur ordre, chacun avec son type, sa taille, son auteur et « Télécharger » : la pièce s'ouvre (F20.3 ; charges-et-tva.md l. 30 ; emails-audit-fichiers.md l. 99).
+Ajout · « Télécharger l'original » pour le propriétaire seulement (emails-audit-fichiers.md l. 91).
+F20.3 · la lecture d'une pièce de charge n'avait que « Fermer » : la pièce ne s'ouvrait pas.
+D2 · une pièce de charge compte jusqu'à dix fichiers dans leur ordre ; la photo d'iPhone se garde avec sa copie (charges-et-tva.md l. 30).
+Données fixes · charge du 02/12/2027, Restaurant Le Comptoir, 48,60 € ; fichiers et empreinte inventés.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Charges de l'établissement
+Charges validées en 2027
+34 700,00 €
+Hors taxes · 32 charges validées
+TVA récupérée
+6 940,00 €
+Sur les charges validées
+dont une ligne mixte : TVA déductible fixée par la société
+À valider par le cabinet
+1
+Déposées par la société
+Renvoyées par le cabinet
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Télécharger
+Ajouter une charge
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Téléphone et internet
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Assurances
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Honoraires
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Entretien et réparations
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Fournitures
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Carburant
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Hébergement
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Cadeaux
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Transport de personnes
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Frais bancaires
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Publicité
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+Foncière de l'Est N° LOY-11-MTR Plateforme agréée
+3 480,00 €
+580,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 06/11/2027
+Énergie Locale N° EL-11-MTR Plateforme agréée
+Ligne mixte · TVA déductible fixée par la société
+246,00 €
+—
+! À valider
+Carburant Pièce du 27/11/2027
+Station du Canal N° SC-0091877 Saisie du client · H. Perrin
+84,00 €
+11,20 € sur 14,00 €
+Écrire les chiffres
+Total du mois
+3 810,00 €
+632,20 €
+La TVA du mois
+Les seules charges que vous voyez, sans les ventes ni les achats, que vous ne voyez pas.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA déductible
+621,00 €
+charges validées 621,00 €
+TVA déductible des charges à valider
+11,20 €
+elle ne compte qu'en estimation tant qu'elles ne sont pas validées
+Pièce de la charge
+Restaurant Le Comptoir · 02/12/2027 · Montreuil · Croix-de-Chavaux
+Charge Restaurant Le Comptoir · 02/12/2027
+Montant 48,60 € TTC
+État Validée · TVA de décembre 2027
+Reçue par H. Perrin · 02/12/2027 à 12:41
+1 · ticket-restaurant-0212.pdf
+Accepté
+PDF · 188 Ko · reçu le 02/12/2027 à 12:41 par H. Perrin · empreinte de l'original 5c1e…77d0
+Télécharger
+2 · IMG_2057.jpg
+Accepté
+Copie nettoyée de IMG_2057.HEIC (photo d'iPhone, 2,9 Mo, gardée telle quelle) · reçu le 02/12/2027 à 12:42 par H. Perrin
+Télécharger
+« Télécharger l'original » ne se montre qu'au propriétaire de la société : il rend le fichier tel qu'il est arrivé, octet pour octet.
+Fermer

@@ -1,0 +1,603 @@
+Tel qu'il est · C187
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 04/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Journaux
+Mois par mois
+Suivi des pièces
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+Octobre 2027
+Novembre 2027
+Décembre 2027 en cours
+Tous les établissements
+Lyon
+Fort-de-France
+Ventes 65
+Achats 6
+Avoirs 5
+Encaissements 147
+Clôtures de caisse 52
+Ventes · novembre 2027
+Factures du mois (ZIP)
+Exporter (CSV)
+Date
+Pièce
+Établissement
+Libellé
+Nom sur la pièce
+HT
+TVA
+TTC
+01/11/2027
+Z-FDF-2027-0237
+Fort-de-France
+11 tickets au comptoir
+Ventes au comptoir
+593,30 €
+36,53 €
+629,83 €
+01/11/2027
+FAC-LYO-2027-000389
+Lyon
+Facture
+Épicerie Bourbon (Saint-Denis, La Réunion)
+53,12 €
+3,28 €
+56,40 €
+01/11/2027
+Z-LYO-2027-0250
+Lyon
+26 tickets au comptoir
+Ventes au comptoir
+1 403,97 €
+217,47 €
+1 621,44 €
+02/11/2027
+Z-FDF-2027-0238
+Fort-de-France
+10 tickets au comptoir
+Ventes au comptoir
+524,71 €
+32,16 €
+556,87 €
+02/11/2027
+Z-LYO-2027-0251
+Lyon
+27 tickets au comptoir
+Ventes au comptoir
+1 359,45 €
+206,49 €
+1 565,94 €
+03/11/2027
+FAC-FDF-2027-000422
+Fort-de-France
+Facture
+Épicerie Bourbon (Saint-Denis, La Réunion)
+617,41 €
+50,99 €
+668,40 €
+03/11/2027
+Z-LYO-2027-0252
+Lyon
+30 tickets au comptoir
+Ventes au comptoir
+1 422,49 €
+193,92 €
+1 616,41 €
+04/11/2027
+Z-FDF-2027-0240
+Fort-de-France
+9 tickets au comptoir
+Ventes au comptoir
+479,76 €
+32,76 €
+512,52 €
+04/11/2027
+Z-LYO-2027-0253
+Lyon
+23 tickets au comptoir
+Ventes au comptoir
+1 472,78 €
+220,19 €
+1 692,97 €
+05/11/2027
+Z-FDF-2027-0241
+Fort-de-France
+6 tickets au comptoir
+Ventes au comptoir
+576,04 €
+41,03 €
+617,07 €
+05/11/2027
+Z-LYO-2027-0254
+Lyon
+22 tickets au comptoir
+Ventes au comptoir
+1 327,70 €
+201,05 €
+1 528,75 €
+06/11/2027
+Z-FDF-2027-0242
+Fort-de-France
+10 tickets au comptoir
+Ventes au comptoir
+508,04 €
+35,77 €
+543,81 €
+06/11/2027
+FAC-LYO-2027-000390
+Lyon
+Facture
+Épicerie Bourbon (Saint-Denis, La Réunion)
+44,68 €
+2,82 €
+47,50 €
+06/11/2027
+Z-LYO-2027-0255
+Lyon
+22 tickets au comptoir
+Ventes au comptoir
+1 427,00 €
+236,71 €
+1 663,71 €
+08/11/2027
+Z-FDF-2027-0243
+Fort-de-France
+8 tickets au comptoir
+Ventes au comptoir
+555,36 €
+36,30 €
+591,66 €
+08/11/2027
+FAC-LYO-2027-000391
+Lyon
+Facture
+Hôtel-restaurant Le Belvédère
+88,83 €
+5,25 €
+94,08 €
+08/11/2027
+Z-LYO-2027-0256
+Lyon
+20 tickets au comptoir
+Ventes au comptoir
+1 246,75 €
+201,08 €
+1 447,83 €
+09/11/2027
+Z-FDF-2027-0244
+Fort-de-France
+12 tickets au comptoir
+Ventes au comptoir
+535,03 €
+32,93 €
+567,96 €
+09/11/2027
+FAC-LYO-2027-000392
+Lyon
+Facture
+Épicerie Bourbon (Saint-Denis, La Réunion)
+329,17 €
+65,83 €
+395,00 €
+09/11/2027
+Z-LYO-2027-0257
+Lyon
+24 tickets au comptoir
+Ventes au comptoir
+1 099,23 €
+131,45 €
+1 230,68 €
+10/11/2027
+Z-FDF-2027-0245
+Fort-de-France
+19 tickets au comptoir
+Ventes au comptoir
+574,78 €
+27,27 €
+602,05 €
+10/11/2027
+Z-LYO-2027-0258
+Lyon
+27 tickets au comptoir
+Ventes au comptoir
+1 483,03 €
+235,11 €
+1 718,14 €
+11/11/2027
+Z-FDF-2027-0246
+Fort-de-France
+11 tickets au comptoir
+Ventes au comptoir
+597,16 €
+38,19 €
+635,35 €
+11/11/2027
+Z-LYO-2027-0259
+Lyon
+21 tickets au comptoir
+Ventes au comptoir
+1 370,22 €
+211,25 €
+1 581,47 €
+12/11/2027
+FAC-FDF-2027-000423
+Fort-de-France
+Facture
+Brasserie des Terreaux
+324,42 €
+27,58 €
+352,00 €
+12/11/2027
+Z-FDF-2027-0247
+Fort-de-France
+3 tickets au comptoir
+Ventes au comptoir
+241,06 €
+17,75 €
+258,81 €
+12/11/2027
+Z-LYO-2027-0260
+Lyon
+26 tickets au comptoir
+Ventes au comptoir
+1 456,08 €
+241,04 €
+1 697,12 €
+13/11/2027
+Z-FDF-2027-0248
+Fort-de-France
+7 tickets au comptoir
+Ventes au comptoir
+440,09 €
+29,24 €
+469,33 €
+13/11/2027
+Z-LYO-2027-0261
+Lyon
+33 tickets au comptoir
+Ventes au comptoir
+1 373,49 €
+196,50 €
+1 569,99 €
+15/11/2027
+FAC-FDF-2027-000424
+Fort-de-France
+Facture
+Brasserie des Terreaux
+93,44 €
+1,96 €
+95,40 €
+15/11/2027
+Z-FDF-2027-0249
+Fort-de-France
+12 tickets au comptoir
+Ventes au comptoir
+483,07 €
+27,74 €
+510,81 €
+15/11/2027
+Z-LYO-2027-0262
+Lyon
+20 tickets au comptoir
+Ventes au comptoir
+1 329,90 €
+210,30 €
+1 540,20 €
+16/11/2027
+FAC-FDF-2027-000425
+Fort-de-France
+Facture
+Hôtel-restaurant Le Belvédère
+180,64 €
+12,23 €
+192,87 €
+16/11/2027
+Z-FDF-2027-0250
+Fort-de-France
+6 tickets au comptoir
+Ventes au comptoir
+404,26 €
+29,59 €
+433,85 €
+16/11/2027
+Z-LYO-2027-0263
+Lyon
+21 tickets au comptoir
+Ventes au comptoir
+1 399,13 €
+223,40 €
+1 622,53 €
+17/11/2027
+FAC-FDF-2027-000426
+Fort-de-France
+Facture
+Brasserie des Terreaux
+100,58 €
+2,11 €
+102,69 €
+17/11/2027
+Z-FDF-2027-0251
+Fort-de-France
+10 tickets au comptoir
+Ventes au comptoir
+389,40 €
+22,16 €
+411,56 €
+17/11/2027
+Z-LYO-2027-0264
+Lyon
+24 tickets au comptoir
+Ventes au comptoir
+1 433,36 €
+213,44 €
+1 646,80 €
+18/11/2027
+Z-FDF-2027-0252
+Fort-de-France
+8 tickets au comptoir
+Ventes au comptoir
+534,83 €
+39,68 €
+574,51 €
+18/11/2027
+Z-LYO-2027-0265
+Lyon
+24 tickets au comptoir
+Ventes au comptoir
+1 378,28 €
+213,81 €
+1 592,09 €
+19/11/2027
+FAC-FDF-2027-000427
+Fort-de-France
+Facture
+Hôtel-restaurant Le Belvédère
+195,03 €
+12,72 €
+207,75 €
+19/11/2027
+Z-FDF-2027-0253
+Fort-de-France
+8 tickets au comptoir
+Ventes au comptoir
+382,54 €
+22,59 €
+405,13 €
+19/11/2027
+Z-LYO-2027-0266
+Lyon
+38 tickets au comptoir
+Ventes au comptoir
+1 444,13 €
+181,34 €
+1 625,47 €
+20/11/2027
+Z-FDF-2027-0254
+Fort-de-France
+7 tickets au comptoir
+Ventes au comptoir
+526,45 €
+34,45 €
+560,90 €
+20/11/2027
+Z-LYO-2027-0267
+Lyon
+30 tickets au comptoir
+Ventes au comptoir
+1 450,64 €
+212,17 €
+1 662,81 €
+22/11/2027
+Z-FDF-2027-0255
+Fort-de-France
+9 tickets au comptoir
+Ventes au comptoir
+673,29 €
+45,43 €
+718,72 €
+22/11/2027
+Z-LYO-2027-0268
+Lyon
+26 tickets au comptoir
+Ventes au comptoir
+1 344,83 €
+204,57 €
+1 549,40 €
+23/11/2027
+Z-FDF-2027-0256
+Fort-de-France
+7 tickets au comptoir
+Ventes au comptoir
+551,32 €
+39,94 €
+591,26 €
+23/11/2027
+FAC-LYO-2027-000393
+Lyon
+Facture
+Hôtel-restaurant Le Belvédère
+169,87 €
+21,23 €
+191,10 €
+23/11/2027
+Z-LYO-2027-0269
+Lyon
+23 tickets au comptoir
+Ventes au comptoir
+1 216,91 €
+179,19 €
+1 396,10 €
+24/11/2027
+Z-FDF-2027-0257
+Fort-de-France
+10 tickets au comptoir
+Ventes au comptoir
+442,95 €
+24,01 €
+466,96 €
+24/11/2027
+Z-LYO-2027-0270
+Lyon
+28 tickets au comptoir
+Ventes au comptoir
+1 411,55 €
+208,54 €
+1 620,09 €
+25/11/2027
+Z-FDF-2027-0258
+Fort-de-France
+10 tickets au comptoir
+Ventes au comptoir
+509,96 €
+28,83 €
+538,79 €
+25/11/2027
+FAC-LYO-2027-000394
+Lyon
+Facture
+Brasserie des Terreaux
+128,92 €
+8,18 €
+137,10 €
+25/11/2027
+Z-LYO-2027-0271
+Lyon
+28 tickets au comptoir
+Ventes au comptoir
+1 330,22 €
+198,78 €
+1 529,00 €
+26/11/2027
+FAC-FDF-2027-000428
+Fort-de-France
+Facture
+Épicerie Bourbon (Saint-Denis, La Réunion)
+185,18 €
+4,42 €
+189,60 €
+26/11/2027
+Z-FDF-2027-0259
+Fort-de-France
+5 tickets au comptoir
+Ventes au comptoir
+354,32 €
+22,03 €
+376,35 €
+26/11/2027
+FAC-LYO-2027-000395
+Lyon
+Facture
+Épicerie Bourbon (Saint-Denis, La Réunion)
+65,85 €
+4,71 €
+70,56 €
+26/11/2027
+Z-LYO-2027-0272
+Lyon
+30 tickets au comptoir
+Ventes au comptoir
+1 314,11 €
+184,35 €
+1 498,46 €
+27/11/2027
+Z-FDF-2027-0260
+Fort-de-France
+11 tickets au comptoir
+Ventes au comptoir
+558,70 €
+34,81 €
+593,51 €
+27/11/2027
+Z-LYO-2027-0273
+Lyon
+31 tickets au comptoir
+Ventes au comptoir
+1 370,32 €
+167,75 €
+1 538,07 €
+29/11/2027
+Z-FDF-2027-0261
+Fort-de-France
+8 tickets au comptoir
+Ventes au comptoir
+680,82 €
+50,23 €
+731,05 €
+29/11/2027
+Z-LYO-2027-0274
+Lyon
+30 tickets au comptoir
+Ventes au comptoir
+1 430,36 €
+180,93 €
+1 611,29 €
+30/11/2027
+FAC-FDF-2027-000429
+Fort-de-France
+Facture
+Épicerie Bourbon (Saint-Denis, La Réunion)
+404,22 €
+31,61 €
+435,83 €
+30/11/2027
+Z-LYO-2027-0275
+Lyon
+28 tickets au comptoir
+Ventes au comptoir
+1 503,45 €
+233,39 €
+1 736,84 €
+Total · 65 lignes
+50 897,98 €
+6 340,56 €
+57 238,54 €
+TVA collectée par taux 20 % base 23 431,10 € · TVA 4 685,84 € 8,5 % base 9 779,47 € · TVA 832,03 € 5,5 % base 13 248,72 € · TVA 729,68 € 2,1 % base 4 438,69 € · TVA 93,01 €

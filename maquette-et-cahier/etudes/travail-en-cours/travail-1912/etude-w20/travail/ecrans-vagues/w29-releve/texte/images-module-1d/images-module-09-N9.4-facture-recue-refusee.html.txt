@@ -1,0 +1,121 @@
+Factures d'achat · onglet « Reçues »
+Annotation de maquette · ne se code pas
+Nouveau · N9.4 · Une facture refusée (statut 210) : lecture seule, le refus est définitif et le fournisseur doit émettre un avoir ; ni « Refuser » ni « Contester » ne sont offerts.
+Cycle de vie · un refus de facture reçue (statut 210) porte un motif de la liste officielle et ne se reprend pas ; une contestation (statut 207, « En litige ») se reprend (règle : facture-electronique.md ).
+Décision du 12/12/2026 · les factures reçues se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (règle : facture-electronique.md ).
+Q9.4 , recommandation appliquée (a) : « Refuser » (statut 210, motif obligatoire) et « Contester » (statut 207, en litige) ; les autres statuts facultatifs ne s'envoient pas (règle : facture-electronique.md ).
+Retiré · « Caisse » : S. Haddad n'a pas coché « Je vends moi-même ici » à Montreuil · Croix-de-Chavaux, il n'y ouvre pas la caisse (comptes-et-equipe.md l. 34).
+Retiré · « Charges de l'établissement » : cette entrée ne se montre qu'au responsable coché « Charges : ajouter », le propriétaire voyant ces charges à la page « Charges » de l'espace de la société (ecrans.md l. 96).
+Changé · Adresse de réception de Montreuil · Croix-de-Chavaux : « 005569900_00556990067341 » devient « 005569900_00556990000029 », le SIREN et le SIRET de la base (maquette/demo/fictif/m01.js l. 98 ; nouveau-piliqi.md l. 34).
+Changé · colonne « Statut » : « Attribuée à l'établissement », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « Statut » : « Déposée », écrit sans pastille (1 ligne) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page), le mot seul dans la pastille (« par le fournisseur » reste à côté, en texte), car la pastille porte le mot du tableau des états (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « Statut » : « Refusée », écrit sans pastille (1 ligne) → le même mot dans sa pastille rouge (`fi-badge danger`, ou la classe rouge de la page) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+FLA-2027-77120
+Facture reçue · FLA-2027-77120
+Facture refusée : le refus est définitif. Le fournisseur doit émettre un avoir.
+Document
+Fournitures Lacombe
+SARL · 41 rue Voltaire, 93100 Montreuil
+SIREN 008 169 039 · SIRET 008 169 039 00016
+N° de TVA FR79008169039
+Facture n° FLA-2027-77120
+Date : 12/11/2027
+Échéance : 12/12/2027
+Nature : Livraisons de biens
+Facturé à
+SAS Mobile Express
+SIREN 005 569 900 · N° de TVA FR07005569900
+Établissement Montreuil · Croix-de-Chavaux, 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Désignation
+Qté
+PU HT
+TVA
+Total HT
+Ramettes de papier A4 80 g
+8
+4,99 €
+20 %
+39,92 €
+Cartouches d'encre noire
+2
+17,50 €
+20 %
+35,00 €
+Total HT 74,92 €
+TVA 20 % sur 74,92 € 14,98 €
+Net à payer 89,90 €
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Fournitures Lacombe
+SIREN du fournisseur 008 169 039
+Numéro FLA-2027-77120
+Date 12/11/2027
+Reçue le 13/11/2027
+Adresse de réception 005569900_00556990000029
+Genre Frais : jamais de produit ni d'entrée en stock.
+État Refusée
+Lignes et totaux par taux
+Ligne
+HT
+TVA
+Ramettes de papier A4 80 g × 8
+39,92 €
+20 %
+Cartouches d'encre noire × 2
+35,00 €
+20 %
+Total
+74,92 €
+TVA 14,98 € · TTC 89,90 €
+Historique des statuts
+Date
+Statut
+Détail
+13/11/2027
+Déposée par le fournisseur
+statut 200
+13/11/2027
+Attribuée à l'établissement
+adresse de réception exacte
+13/11/2027
+Refusée
+statut 210 · DOUBLON, Facture en doublon (déjà émise / reçue) · « Déjà reçue le 12/11/2027. »

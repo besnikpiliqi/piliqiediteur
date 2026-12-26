@@ -1,0 +1,14 @@
+écrans avant 41 après 41 manquants set() nouveaux set()
+mots disparus F14.9 ['31', 'l', 'non', 'suivi']
+DIFF N10.9
+  avant: ('6', 'A3×2, L9×4') 7
+  après: ('6', 'A3×2, L9×4 ; « Remplacer » de la carte du véhicule, hors du relevé des boutons : E12 (`charges-et-tva') 7
+gestes avant 43 après 43 manquants set() nouveaux set()
+geste A2 mots disparus ['ouvert', 'point']
+geste O10 mots disparus ['des', 'données', "l'action"]
+geste O11 mots disparus ['bouton', 'dessin', 'du', 'désactivé', 'l', "n'est", 'pas', 'suivi']
+geste L3 mots disparus ['lien', "n'est", 'pas', 'suivi', 'vers']
+geste L5 mots disparus ['12', 'ouvert', 'point']
+geste E2 mots disparus ['commun', 'ecritures-comptables']
+geste E4 mots disparus ['commun', 'ecritures-comptables']
+geste H1 mots disparus ['11', 'ouvert', 'point']

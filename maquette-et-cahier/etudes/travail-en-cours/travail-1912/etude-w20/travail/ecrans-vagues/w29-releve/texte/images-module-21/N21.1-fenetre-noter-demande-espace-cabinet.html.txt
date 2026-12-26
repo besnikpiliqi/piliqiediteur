@@ -1,0 +1,83 @@
+Noter une demande · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Noter une demande · espace du cabinet : fenêtre « Noter une demande » ouverte depuis « Données personnelles » du cabinet : personne, adresse, droits demandés, date de réception et canal, avec l'échéance au mois suivant (donnees-personnelles.md l. 18, l. 20 et l. 21).
+Ajout · la demande se note par le propriétaire du cabinet, pour les données du cabinet : personne, natures, date de réception, canal (donnees-personnelles.md l. 18 et l. 20).
+Ajout · l'échéance est la réception plus un mois, au même quantième ; une prolongation de deux mois au plus se note avant l'échéance, avec son motif (donnees-personnelles.md l. 21).
+Ajout · PILIQI ne demande aucune copie d'une pièce d'identité (donnees-personnelles.md l. 25).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Données personnelles
+Cabinet Exemple · données du cabinet
+Noter une demande
+Demandes
+Registre des traitements
+Conservation
+Violations signalées
+Sous-traitants de PILIQI
+Contrat de sous-traitance
+Toutes
+Ouvertes
+Faites
+Refusées
+Personne
+Demande
+Reçue le
+Échéance
+État
+Hélène Garnier
+E-mail
+Accès
+25/11/2027
+25/12/2027
+Dans 22 jours
+Reçue
+Noter une demande
+Une personne demande ses données : notez-la ici, PILIQI suit l'échéance.
+Nom de la personne
+Léa Fabre
+Adresse e-mail ou postale
+[adresse masquée]
+PILIQI ne demande aucune copie d'une pièce d'identité : en cas de doute, posez vos questions à la personne.
+Ce qu'elle demande
+[CASE cochee] Accès
+[CASE] Rectification
+[CASE] Effacement
+[CASE] Limitation
+[CASE] Opposition
+[CASE cochee] Portabilité
+Reçue le
+02/12/2027
+Le jour où la société a reçu la demande.
+Par quel canal
+E-mail Courrier Au comptoir Transmise par PILIQI
+À répondre au plus tard le 02/01/2028. Une prolongation de deux mois au plus se note avant cette date, avec son motif.
+Annuler Noter la demande

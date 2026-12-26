@@ -1,0 +1,27 @@
+[
+ {
+  "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+  "libelle": "Prélèvement SEPA",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+  "libelle": "Carte",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+  "libelle": "Continuer sur la page de Prestataire d’encaissement (fictif)",
+  "cible": "24:N24.9-moyen-enregistre"
+ }
+]

@@ -1,0 +1,41 @@
+03 RÉSULTAT : OK
+04 RÉSULTAT : OK
+05 RÉSULTAT : OK
+06 RÉSULTAT : OK
+07 RÉSULTAT : OK
+08 RÉSULTAT : OK
+09 RÉSULTAT : OK
+09-exemples RÉSULTAT : OK
+11 RÉSULTAT : OK
+12 RÉSULTAT : OK
+13 RÉSULTAT : OK
+14 RÉSULTAT : OK
+15 RÉSULTAT : OK
+16 RÉSULTAT : OK
+17 RÉSULTAT : OK
+18 RÉSULTAT : OK
+19 RÉSULTAT : OK
+1c RÉSULTAT : OK
+2 RÉSULTAT : OK
+2b RÉSULTAT : OK
+20 RÉSULTAT : OK
+20b RÉSULTAT : OK
+21 RÉSULTAT : OK
+22 RÉSULTAT : OK
+23 RÉSULTAT : OK
+24 RÉSULTAT : OK
+25 RÉSULTAT : OK
+26 RÉSULTAT : OK
+26b RÉSULTAT : OK
+10 RÉSULTAT : OK
+1 RÉSULTAT : OK
+1b RÉSULTAT : OK
+2c RÉSULTAT : OK
+2d RÉSULTAT : OK
+26c RÉSULTAT : OK
+roles RÉSULTAT : OK
+   + ('N2c-reconnaitre-ce-navigateur-etablissement-cabinet', 0, 'Ouvrir le menu')
+   + ('N2c-reconnaitre-ce-navigateur-etablissement-cabinet', 1, 'Rechercher Ctrl K')
+   + ('N2c-reconnaitre-ce-navigateur-etablissement-cabinet', 2, '1')
+roles : absente de la sauvegarde, non comparée
+INSTABLE : 33 parties

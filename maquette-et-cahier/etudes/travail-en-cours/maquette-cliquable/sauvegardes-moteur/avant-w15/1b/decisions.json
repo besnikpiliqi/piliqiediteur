@@ -1,0 +1,448 @@
+{
+ "partie": "1b",
+ "commencer": "E1.1-journal-d-audit-periode-et-export",
+ "regles": [
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|établissements",
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "liste des établissements de SAS Mobile Express : dessinée en partie 09 (même compte S. Haddad)"
+  },
+  {
+   "cle": "menu|CL C. Lemoine Administrateur · SAS Mobile Express|établissements",
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "liste des établissements de SAS Mobile Express : dessinée en partie 09 (compte de S. Haddad ; aucune page pour C. Lemoine)"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|identité",
+   "decision": "page",
+   "cible": "E1.2-identite-societe-en-liquidation",
+   "raison": "Identité de la société de S. Haddad : l'état de départ de la page de la partie (case « Société en liquidation » décochée)"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|journal d’audit",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-periode-et-export",
+   "raison": "Journal d'audit de S. Haddad : l'état de départ (période et export, menu fermé)"
+  },
+  {
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|identité",
+   "decision": "hors",
+   "cible_hors": "07:E7.9-identite-de-la-societe-mediateur",
+   "raison": "Identité de la société : aucune page de C. Ferrand dans la partie ; écran dessiné en partie 07 pour S. Haddad"
+  },
+  {
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|journal d’audit",
+   "decision": "hors",
+   "cible_hors": "09:E9.11-journal-d-audit-facture-electronique",
+   "raison": "Journal d'audit : aucune page de C. Ferrand dans la partie ; écran dessiné en partie 09 pour S. Haddad (le journal de la partie 1b est celui de S. Haddad)"
+  },
+  {
+   "cle": "contenu|changer de siret|etabsiret",
+   "decision": "a_dessiner",
+   "ecran": "Changer le SIRET d'un établissement (déménagement), contrôlé au répertoire Sirene",
+   "raison": "aucune page d'aucune partie ne montre ce geste (même écran à dessiner qu'en partie 1)"
+  },
+  {
+   "cle": "contenu|ne plus l’indiquer comme établissement principal|etabprinc",
+   "decision": "a_dessiner",
+   "ecran": "Ne plus indiquer l'établissement comme principal (confirmation)",
+   "raison": "aucune page ne montre ce geste ni son résultat"
+  },
+  {
+   "cle": "contenu|fermer l’établissement|etabferme",
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "raison": "fenêtre « Fermer un établissement » de la Maison Ferrand, partie 24"
+  },
+  {
+   "cle": "contenu|céder l’établissement|etabcede",
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (autre société d'exemple)"
+  },
+  {
+   "cle": "contenu|annuler|go",
+   "decision": "hors",
+   "cible_hors": "1:A-etablissements",
+   "raison": "Annuler la modification de la fiche : la liste des établissements, dessinée en partie 1 (même compte)"
+  },
+  {
+   "cle": "contenu|enregistrer|",
+   "decision": "page",
+   "cible": "E1.2-identite-societe-en-liquidation",
+   "raison": "Enregistrer la case « Société en liquidation » : on reste sur l'Identité (message de confirmation non dessiné)"
+  }
+ ],
+ "elements": [
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 28,
+   "libelle": "CSV",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export CSV de la période : « En préparation », fichier préparé en file, lien de sept jours"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 29,
+   "libelle": "XLSX",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export XLSX de la période : « En préparation »"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 35,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:E9.3-fiche-facture-rejetee",
+   "raison": "ligne « Facture rejetée redéposée » (Montreuil, L. Fontaine) : la fiche de la facture rejetée, partie 09 (l'« Afficher » est au bout de sa ligne)"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.6-e-reporting-detail-de-la-periode",
+   "raison": "ligne « Période d'e-reporting rectifiée » : le détail de la période d'e-reporting, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-periode-et-export",
+   "raison": "ligne « Connexion depuis « Qui regarde » (09:12) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 43,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-periode-et-export",
+   "raison": "ligne « Connexion depuis « Qui regarde » (08:58) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 44,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-periode-et-export",
+   "raison": "ligne « Connexion · Ordinateur · Windows (08:15) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 45,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-en-litige",
+   "raison": "ligne « Facture reçue contestée » : la fiche de la facture reçue en litige, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 51,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-refusee",
+   "raison": "ligne « Facture reçue refusée » : la fiche de la facture reçue refusée, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 28,
+   "libelle": "CSV",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export CSV de la période : « En préparation », fichier préparé en file, lien de sept jours"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 29,
+   "libelle": "XLSX",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export XLSX de la période : « En préparation »"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 35,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:E9.3-fiche-facture-rejetee",
+   "raison": "ligne « Facture rejetée redéposée » (Montreuil, L. Fontaine) : la fiche de la facture rejetée, partie 09 (l'« Afficher » est au bout de sa ligne)"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.6-e-reporting-detail-de-la-periode",
+   "raison": "ligne « Période d'e-reporting rectifiée » : le détail de la période d'e-reporting, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-menu-d-export",
+   "raison": "ligne « Connexion depuis « Qui regarde » (09:12) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 43,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-menu-d-export",
+   "raison": "ligne « Connexion depuis « Qui regarde » (08:58) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 44,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-menu-d-export",
+   "raison": "ligne « Connexion · Ordinateur · Windows (08:15) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 45,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-en-litige",
+   "raison": "ligne « Facture reçue contestée » : la fiche de la facture reçue en litige, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 51,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-refusee",
+   "raison": "ligne « Facture reçue refusée » : la fiche de la facture reçue refusée, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 28,
+   "libelle": "CSV",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export déjà en préparation : on reste sur cet état"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 29,
+   "libelle": "XLSX",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export déjà en préparation : on reste sur cet état"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 35,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:E9.3-fiche-facture-rejetee",
+   "raison": "ligne « Facture rejetée redéposée » (Montreuil, L. Fontaine) : la fiche de la facture rejetée, partie 09 (l'« Afficher » est au bout de sa ligne)"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.6-e-reporting-detail-de-la-periode",
+   "raison": "ligne « Période d'e-reporting rectifiée » : le détail de la période d'e-reporting, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "ligne « Connexion depuis « Qui regarde » (09:12) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 43,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "ligne « Connexion depuis « Qui regarde » (08:58) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 44,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "ligne « Connexion · Ordinateur · Windows (08:15) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 45,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-en-litige",
+   "raison": "ligne « Facture reçue contestée » : la fiche de la facture reçue en litige, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 51,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-refusee",
+   "raison": "ligne « Facture reçue refusée » : la fiche de la facture reçue refusée, partie 09"
+  },
+  {
+   "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "index": 32,
+   "libelle": "Enregistrer les activités",
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "Enregistrer les activités : on reste sur la fiche (message de confirmation non dessiné)"
+  },
+  {
+   "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "index": 33,
+   "libelle": "Sauvegarder les modifications",
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "Sauvegarder les modifications de la fiche : on reste sur la fiche (message non dessiné)"
+  },
+  {
+   "page": "F1.4-a-modification",
+   "index": 32,
+   "libelle": "Enregistrer les activités",
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "Enregistrer les activités : on reste sur la fiche (message de confirmation non dessiné)"
+  },
+  {
+   "page": "F1.4-a-modification",
+   "index": 33,
+   "libelle": "Sauvegarder les modifications",
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "Sauvegarder les modifications de la fiche : on reste sur la fiche (message non dessiné)"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 33,
+   "libelle": "Retour d’un ticket",
+   "decision": "hors",
+   "cible_hors": "06:E6.10-avoir-motif-en-liste",
+   "raison": "« Retour d'un ticket » ouvre un nouvel avoir : écran dessiné en partie 06"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 34,
+   "libelle": "Client comptoir",
+   "decision": "affichage",
+   "raison": "liste de choix du client : change l'affichage de la caisse"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 35,
+   "libelle": "Nouveau client",
+   "decision": "hors",
+   "cible_hors": "04:E4.2-creer-client-particulier",
+   "raison": "création d'un client depuis la caisse : écran dessiné en partie 04"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 36,
+   "libelle": "Chercher un client",
+   "decision": "affichage",
+   "raison": "champ de recherche d'un client : change l'affichage"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 37,
+   "libelle": "Ajouter un produit",
+   "decision": "affichage",
+   "raison": "ajoute une ligne de saisie à la caisse : affichage"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 38,
+   "libelle": "Ajouter un service",
+   "decision": "affichage",
+   "raison": "ajoute une ligne de saisie à la caisse : affichage"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 39,
+   "libelle": "Ajouter un mode de paiement",
+   "decision": "affichage",
+   "raison": "ajoute une ligne de règlement : affichage"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 41,
+   "libelle": "Fermer",
+   "decision": "hors",
+   "cible_hors": "05:E5.10-caisse-contributions-et-avertissements",
+   "raison": "fermer l'aperçu du ticket : la caisse, dessinée sous la fenêtre en partie 05 (aucune page de la partie ne la montre sans fenêtre)"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 42,
+   "libelle": "Fermer",
+   "decision": "hors",
+   "cible_hors": "05:E5.10-caisse-contributions-et-avertissements",
+   "raison": "fermer l'aperçu du ticket : la caisse, partie 05"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 43,
+   "libelle": "Imprimer",
+   "decision": "affichage",
+   "raison": "impression du ticket par le navigateur : aucun écran de PILIQI"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 3,
+   "libelle": "Afficher le mot de passe",
+   "decision": "affichage",
+   "raison": "œil du champ : affichage"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 4,
+   "libelle": "Afficher le mot de passe",
+   "decision": "affichage",
+   "raison": "œil du champ : affichage"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 6,
+   "libelle": "politique de confidentialité",
+   "decision": "hors",
+   "cible_hors": "21:E21.6-n10-politique-de-confidentialite-donnees-personnelles",
+   "raison": "lien vers la politique de confidentialité, dessinée en partie 21"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 7,
+   "libelle": "Choisir mon mot de passe",
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-de-lyon",
+   "raison": "mot de passe choisi : le tableau de bord de Lyon de M. Joseph, partie 11 (même compte)"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 8,
+   "libelle": "Me déconnecter",
+   "decision": "hors",
+   "cible_hors": "2:C1-connexion",
+   "raison": "déconnexion : la page de connexion, partie 2"
+  },
+  {
+   "page": "F1.1-menu-espace-client-administrateur",
+   "index": 19,
+   "libelle": "Préparer les pièces d’un salarié",
+   "decision": "hors",
+   "cible_hors": "21:E21.3-084-remunerations-pieces-d-un-salarie-fenetre",
+   "raison": "fenêtre « Pièces d'un salarié », dessinée en partie 21 pour une autre société d'exemple"
+  }
+ ]
+}

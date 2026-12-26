@@ -1,0 +1,76 @@
+Attestations d'assurance
+Annotation de maquette · ne se code pas
+Nouveau · N8.10 · La fenêtre « Déposer une attestation » : assureur, numéro du contrat, période, activités couvertes, couverture géographique, le PDF et les établissements « Chantiers » qu'elle couvre ; une attestation déposée ne se modifie plus, la suivante la remplace.
+D6 · cahier 4, R79 · attestation d'assurance décennale : la société dépose ses attestations, chaque établissement « Chantiers » désigne celles qui le couvrent ; tout devis et toute facture de travaux soumis à l'assurance décennale joint l'attestation en vigueur ; sans elle, ni émission ni envoi.
+Changé · pastille « Expirée », en rouge → en neutre, sa couleur dans tout PILIQI (n'est plus valable, comme « Expiré ») (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Identité
+Attestations d'assurance
+Attestations d'assurance
+Déposer une attestation
+Assureur
+Période
+Activités couvertes et couverture
+Établissements couverts
+État
+Mutuelle du Bâtiment de l'Ouest Contrat DEC-2027-48120
+01/01/2027 au 31/12/2027
+Plomberie, électricité, carrelage, peinture, plâtrerie, maçonnerie France métropolitaine
+Rennes · Rénovation
+Finit dans 30 jours
+Voir
+Établissements couverts
+Assurances Générales de l'Armor Contrat DEC-2027-77013
+01/03/2027 au 29/02/2028
+Couverture, étanchéité, zinguerie France métropolitaine
+Rennes · Rénovation
+Brest · Rénovation
+En vigueur
+Voir
+Établissements couverts
+Mutuelle du Bâtiment de l'Ouest Contrat DEC-2026-31877
+01/01/2026 au 31/12/2026
+Plomberie, électricité, carrelage, peinture, plâtrerie, maçonnerie France métropolitaine
+Rennes · Rénovation
+Expirée
+Voir
+Établissements couverts
+Déposer une attestation
+Assurance décennale
+Assureur
+[CHAMP Mutuelle du Bâtiment de l'Ouest]
+Numéro du contrat
+[CHAMP DEC-2028-51209]
+Début de la période
+[CHAMP 01/01/2028]
+Fin de la période
+[CHAMP 31/12/2028]
+Activités couvertes
+[CHAMP Plomberie, électricité, carrelage, peinture, plâtrerie, maçonnerie]
+Couverture géographique
+[CHAMP France métropolitaine]
+Attestation (PDF)
+attestation-DEC-2028-51209.pdf
+Établissements couverts
+[CASE cochee] Rennes · Rénovation
+[CASE] Brest · Rénovation
+Une attestation ne se modifie jamais : la suivante la remplace. Le PDF se garde tel quel, avec son empreinte.
+Annuler Déposer l'attestation

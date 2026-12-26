@@ -1,0 +1,76 @@
+Vos données restent en France, et elles restent à vous
+Elles se gardent dix ans, et vous partez avec tout le jour où vous le voulez.
+France, région de Paris
+ Vos données
+Chez Scaleway, chiffrées en transit et au repos.
+copie chiffrée
+ Leurs sauvegardes
+Dans un autre centre de données, chez Scaleway aussi.
+Si une panne arrive
+1 heurede données perdues, au plus.
+4 heurespour reprendre, au plus.
+Chaque trimestrela restauration des sauvegardes se teste.
+AES-256au repos, et TLS 1.2 au moins en transit.
+Qui entre, et comment vous le savez
+Chaque établissement est isolé
+Une équipe ne voit que son établissement : ses clients, ses ventes, son stock. Rien des autres. Vous, propriétaire, vous les voyez tous.
+Votre code
+407193
+La double authentification est obligatoire pour le propriétaire, les administrateurs, tous les comptes d’un cabinet et l’expert-comptable que vous déclarez.
+Vos appareils
+Ordinateur, Montreuil
+Connecté maintenant
+Celui-ci
+Téléphone
+Hier à 18:42
+Déconnecter les autres
+Un code pour ce qui compte
+Il se redemande toujours pour l’accord sur une déclaration de TVA, le lien avec un cabinet ou une signature.
+Un e-mail vous prévient
+Appareil jamais vu, mot de passe changé, double authentification désactivée. Un compte retiré est déconnecté aussitôt, partout.
+Un journal qui ne se réécrit pas
+Les opérations importantes s’y inscrivent, enchaînées l’une à l’autre. Seul le propriétaire le consulte. Chaque nuit, PILIQI vérifie chaque total et chaque stock, afin que rien ne soit cassé.
+PILIQI veille, même quand vous dormez
+Tout est relu pendant la nuit, afin que rien ne soit cassé le matin.
+ Vos totaux
+Chaque nuit, vos totaux sont comparés à vos factures et à vos écritures.
+ Votre stock
+Chaque nuit, la quantité et le coût de chaque produit sont comparés à ses entrées et à ses sorties.
+ Votre établissement
+Chaque nuit, PILIQI s’assure qu’il reste bien isolé des autres.
+ Vos fichiers
+Chaque fichier passe à l’antivirus quand il arrive, et encore quand vous le téléchargez.
+Dix ans, même si vous partez au bout de trois
+Documents, registres et journaux se gardent sans aucune purge. Une société résiliée garde la consultation et les téléchargements.
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+Vous êtes abonné
+Vous ne l’êtes plus, vos documents sont toujours là
+Les données de vos clients
+Un client demande à voir, corriger ou effacer ses données ? Vous notez sa demande, PILIQI vous aide à y répondre, et ne répond jamais à votre place.
+Le contrat de sous-traitance s’accepte avec les conditions générales. La liste des sous-traitants est publique ; tout ajout s’annonce trente jours avant, et vous pouvez vous y opposer et résilier sans frais.
+Demande d’accès
+Dans 21 jours
+Reçue le
+24/11/2027
+À répondre avant le
+24/12/2027
+Préparer l’export de la personne
+Le jour où vous partez
+Sans frais ni préavis. PILIQI vous livre tout dans les 30 jours.
+ L’export complet de vos données
+ Les archives signées de la caisse de chaque établissement
+ Une attestation : ce qui est effacé, ce qui est gardé, et jusqu’à quand
+Les textes en entier
+Mentions légales Politique de confidentialité Conditions générales Cookies et traceurs 
+Commencez par 14 jours gratuits
+Sans carte bancaire et sans engagement : vous découvrez PILIQI de l’intérieur et vous préparez votre espace.
+Inscrire ma société

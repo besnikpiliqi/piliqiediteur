@@ -1,0 +1,80 @@
+Proposer depuis le stock bas
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre “Proposer depuis le stock bas” de la commande à Caisse Pro Solutions ; état “refus”
+Ajout · nouvel écran : fenêtre « Proposer depuis le stock bas » de la commande à Caisse Pro Solutions ; état « refus », la société dans la Simple ou l'Essentielle ; à 390 px : une ligne par produit (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24, l. 36 et l. 42 (QM140, QM181))
+Changé · fond : la page de départ prise comme N5.12-nouvelle-commande la montre (titre “Nouvelle commande”, Caisse Pro Solutions choisi, sans les champs ni les lignes de la facture d'achat) (achats-et-stock.md l. 117 ; nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Changé · sans fenêtre : la nouvelle commande de N5.12 seule, sans le lien “Proposer depuis le stock bas”, qu'aucune phrase ne remplace : la Simple et l'Essentielle n'ont pas les quantités proposées depuis le stock bas (QM140, QM181) (abonnements-formules.md l. 24, l. 36 et l. 42 ; données fixes proposées W6)
+Ajout · textes de cet état : « Nouvelle commande » ; « Caisse Pro Solutions » (achats-et-stock.md l. 117 ; abonnements-formules.md l. 24, l. 36 et l. 42 (QM140, QM181))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Commandes
+Créer
+Nouvelle commande
+Commande au fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Produits commandés
+Produit
+Quantité
+PU HT indicatif
+Retirer
+Aucune ligne pour le moment.
+Ajouter un produit
+Choisir
+SD-128 · Carte microSD 128 Go
+Enregistrer le brouillon
+Envoyer la commande
+Annuler

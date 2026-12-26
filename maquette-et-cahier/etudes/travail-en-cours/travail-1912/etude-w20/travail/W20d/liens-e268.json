@@ -1,0 +1,12 @@
+[
+ {
+  "page": "N11.17-page-tenue-exercice-menu-entrepreneur-individuel",
+  "libelle": "Changer la tenue",
+  "cible": "11:N11.1-changer-la-tenue"
+ },
+ {
+  "page": "N11.17-page-tenue-exercice-menu-entrepreneur-individuel",
+  "libelle": "Télécharger la description (PDF)",
+  "cible": "11:N11.12-apercu-pdf-description-comptabilite-description"
+ }
+]

@@ -1,0 +1,77 @@
+Fiche d'un client
+Annotation de maquette · ne se code pas
+Ajout · E4.3 · La fiche d'un particulier anonymisée : « Client anonymisé », nom, adresses, téléphone, e-mail et notes effacés ; ses documents restent.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+D6 · seule la fiche s'anonymise ; les documents émis gardent l'identité figée dix ans.
+Q4.6 , choix par défaut a : l'anonymisation est proposée, la société confirme ; « Données personnelles » ouvre la fenêtre N4.5.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+CR
+Clients
+Afficher
+Client anonymisé
+Particulier Montreuil Client depuis le 06/11/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Anonymisée le 03/12/2027 par H. Perrin : nom, adresses, téléphone, e-mail et notes effacés.
+Facturé en 2027 0,00 € 0 facture émise
+À encaisser 0,00 € Tout est réglé
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat — Aucune facture pour l'instant
+Synthèse
+Fiche
+Documents 0
+À encaisser
+Rien à encaisser : toutes ses factures sont réglées.
+Activité récente
+Aucune opération : ses factures, devis, avoirs et paiements apparaîtront ici.
+Coordonnées
+E-mail
+—
+Téléphone
+—
+Adresse
+—
+Pays
+FR
+Paiement
+Délai de paiement
+Délai par défaut de l'établissement (30 jours)
+Mode de paiement préféré
+Carte bancaire

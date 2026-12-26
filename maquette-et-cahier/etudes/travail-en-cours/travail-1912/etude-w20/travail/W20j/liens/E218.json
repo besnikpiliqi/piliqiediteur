@@ -1,0 +1,22 @@
+[
+ {
+  "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+  "libelle": "Passer à l’année",
+  "cible": "24:N24.1-fenetre-passer-annee-cabinet-exemple-apres"
+ },
+ {
+  "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+  "libelle": "Code de votre application d’authentification",
+  "cible": "affichage"
+ }
+]

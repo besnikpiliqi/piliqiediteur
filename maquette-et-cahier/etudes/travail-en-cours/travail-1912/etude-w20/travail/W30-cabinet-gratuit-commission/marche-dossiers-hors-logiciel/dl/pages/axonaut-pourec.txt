@@ -1,0 +1,275 @@
+Logiciel expert-comptable : les données de vos clients TPE
+Aller au contenu
+Indépendants et TPE
+PME et franchises
+Connexion
+Pour qui
+Votre métier
+Bâtiment & artisanatPlombier, électricien, peintre, couvreur
+Commerce & e-commerceCommerce, e-commerce, négoce, grossiste
+Conseil & coachingConsultant, coach, avocat, formateur
+Agences & créatifsCommunication, voyage, événementiel
+Informatique & ESNESN, développeur, éditeur de logiciels
+Architectes & étudesBureau d’études, maître d’œuvre, géomètre
+Services B2BNettoyage, maintenance, sécurité, transport
+Assistantes administrativesAssistante et secrétaire indépendante
+Experts-comptablesPortail Comptable, données de vos clients
+Garages & autoGarage, carrosserie, véhicules d’occasion
+RestaurationRestaurant, traiteur, boulanger, pâtissier
+ImmobilierSCI, mandataire, agence immobilière, promoteur
+Votre entreprise
+SoloMicro-entreprise, freelance
+De 2 à 5 personnesTâches partagées, droits par utilisateur
+De 6 à 10 personnesCongés, absences, notes de frais
+Plus de 10 personnesOffre PME, sur devis
+Votre métier n’est pas dans la liste ? Tous les métiers →
+Fonctionnalités
+Inclus dans l’abonnement
+Devis & facturesDevis, factures, situations, relances
+CRM clientFichier client, opportunités, agenda, portail
+Gestion commercialeOpportunités, catalogue, tarifs, commandes
+Compte pro & banqueIBAN français, cartes, synchronisation bancaire
+Comptabilité & trésorerieTVA, exports pour le comptable, prévisionnel
+Pilotage & suiviChiffre d’affaires, encours, marges, KPI
+Dépenses & achatsSaisie assistée par IA, notes de frais
+Projets & temps passéTâches, temps facturé, rentabilité
+Ressources humainesPremiers salariés : congés, absences, frais
+Ticketing & SAVDemandes clients suivies, aucune oubliée
+Gestion de stockStock à jour, livraisons, inventaire
+AutomatisationRelances, workflows, e-commerce, API et vos outils
+Facturation électroniquePlateforme agréée, émission et réception
+Application mobileiPhone et Android, incluse dans l’abonnement
+IAServeur MCP, ChatGPT, Claude, Mistral
+Facture électronique 2026-2027
+Plateforme agréée : réception et émission de vos factures électroniques, incluses dans l’abonnement, sans surcoût. L’e-reporting est à venir.
+Comment ça marche
+Toutes les fonctionnalités →
+Tarifs
+Ressources
+Découvrir et se faire aider
+Commencer avec AxonautLe tout-en-un, et l’aide pour bien démarrer
+IntégrationsBanque, paiement, e-commerce, Zapier, Make et IA
+ComparateurAxonaut face à Pennylane, Sellsy, Sage, Odoo…
+Modèles & documentsModèles gratuits de facture, devis, CGV…
+Guides & dossiersPremiers clients, trésorerie, embauche, TVA
+SimulateursFacture électronique, TVA, marge, échéances
+Cas clientsComment nos clients utilisent Axonaut
+BlogGuides pratiques : devis, factures, TVA, trésorerie
+Centre d’aideGuides pas à pas pour configurer Axonaut
+Participer à une démo
+Découvrez Axonaut avec notre équipe et posez vos questions.
+Choisir un créneau
+Toutes les ressources →
+Participer à une démo
+Connexion
+Essai gratuit
+Participer à une démo
+Essai gratuit
+Ouvrir le menu
+Accueil
+Pour qui
+Experts-comptables
+Le logiciel des experts-comptables et de leurs clients TPE
+Axonaut est le logiciel de gestion de vos clients TPE. Ils y font leurs factures et y photographient leurs tickets, et le Portail Comptable vous ouvre ces données gratuitement. Les pièces arrivent au fil de l’année, et la clôture comme le FEC restent dans votre logiciel de production.
+Créer votre accès au Portail Comptable
+Essayer gratuitement
+Le Portail Comptable est gratuit pour les cabinets.
+Leurs justificatifs en PDF
+Leurs écritures envoyées à votre logiciel
+Leurs factures électroniques, reçues et émises
+Ce qui ralentit la production d’un cabinet comptable
+Le conseil attend souvent la fin de la collecte. Entre les pièces à réclamer et les ventes à ressaisir, une partie de l’année passe à courir après les données.
+Réclamer les pièces
+Les justificatifs arrivent par e-mail ou en photo, parfois en fin d’année. Il faut relancer le client avant de pouvoir avancer.
+Ressaisir les ventes
+Un journal de ventes tenu sur un tableur se retape à la main. Une erreur de TVA ne se voit qu’au moment de la déclaration.
+Équiper des clients TPE
+Vos clients vous demandent quel outil prendre pour leurs devis et leurs factures. Votre conseil décide de la qualité de leurs dossiers.
+Ce que vos clients font dans Axonaut, et ce que vous récupérez
+Vos clients travaillent dans Axonaut pendant l’année. Vous retrouvez leurs données dans le Portail Comptable quand vous le voulez.
+Des pièces qui arrivent avec la dépense
+Votre client photographie son ticket, et la lecture automatique remplit le montant et la TVA. Le justificatif reste attaché à la dépense. Vous le téléchargez en PDF depuis le portail, dès que la dépense est saisie.
+Justificatifs téléchargeables en PDF
+Factures, reçus et relevés bancaires réunis
+Notes de frais et indemnités kilométriques comprises
+Découvrir les dépenses et achats
+La TVA et les journaux préparés
+Votre client facture et rapproche sa banque au fil de l’activité. Vous lisez ses ventes et ses achats en temps réel, TVA comprise, avec les codes comptables et les taux de taxes que vous avez définis pour le dossier.
+Journaux tenus au fil de l’activité
+TVA à payer estimée en continu
+Codes comptables définis par le cabinet
+Découvrir la comptabilité et la trésorerie
+Des clients mieux équipés
+Vos clients font des devis et des factures conformes, et suivent leur trésorerie au jour le jour. Vous les conseillez sur des chiffres à jour, plutôt que sur ceux de l’exercice précédent. Ils testent tous les modules pendant 15 jours avant de s’abonner.
+Factures prêtes pour la facture électronique
+Rapprochement bancaire automatique
+Essai gratuit de 15 jours
+Découvrir les devis et factures
+Et plus encore
+Le CRM, les projets et le Compte Pro de vos clients reposent sur les mêmes données. Toutes les fonctionnalités sont comprises dans leur abonnement.
+Voir toutes les fonctionnalités
+Devis & factures
+CRM client
+Dépenses & achats
+Comptabilité & trésorerie
+Facturation électronique
+Compte pro & banque
+Gestion de stock
+Projets & temps passé
+IA
+Mettre en pause les animations
+Devis & factures
+Devis, factures, situations, relances
+Dans ce module
+FacturesFactures conformes, acomptes, avoirs
+DevisSignés en ligne, transformés en facture
+Facture de situationFacturer à l’avancement, chantier ou mission
+Relances des impayésDe l’échéance au recouvrement
+Facturation récurrenteAbonnements et contrats facturés automatiquement
+Signature & paiement en ligneDevis signés en ligne, factures payées par carte
+Voir la page Devis & factures
+CRM client
+Fichier client, opportunités, agenda, portail
+Dans ce module
+Suivi clientFichier client, fiche client, historique
+Agenda & prise de RDVAgenda partagé, rendez-vous en ligne
+FormulairesContact, demande de devis, inscriptions
+Portail clientDevis, factures et projets en ligne
+Voir la page CRM client
+Dépenses & achats
+Saisie assistée par IA, notes de frais
+Dans ce module
+Factures fournisseurs (OCR)Lecture automatique, échéances, export comptable
+Voir la page Dépenses & achats
+Comptabilité & trésorerie
+TVA, exports pour le comptable, prévisionnel
+Dans ce module
+TrésorerieSolde à jour, encaissements à venir
+Voir la page Comptabilité & trésorerie
+Facturation électronique
+Plateforme agréée, émission et réception
+Dans ce module
+Plateforme agréée (PA)Émission et réception sans intermédiaire
+Voir la page Facturation électronique
+Compte pro & banque
+IBAN français, cartes, synchronisation bancaire
+Dans ce module
+Rapprochement bancaireLes transactions reliées à leur facture
+Cartes, virements & prélèvementsPaiements SEPA reliés à vos factures
+Voir la page Compte pro & banque
+Gestion de stock
+Stock à jour, livraisons, inventaire
+Dans ce module
+Bon de livraisonDepuis la commande, livraisons partielles
+InventaireStock à jour, export d’inventaire
+Voir la page Gestion de stock
+Projets & temps passé
+Tâches, temps facturé, rentabilité
+Dans ce module
+Suivi de chantierDevis, situations et achats par chantier
+Voir la page Projets & temps passé
+IA
+Serveur MCP, ChatGPT, Claude, Mistral
+Dans ce module
+Serveur MCPVotre assistant IA connecté à Axonaut
+Voir la page IA
+Des exports au format de votre logiciel de production
+Dans le portail, le bouton Exporter de la partie Ventes sort les recettes d’un client, seules ou avec leurs justificatifs. Les achats ont le même bouton. Les exports manuels règlent le format, CSV ou TXT, et les colonnes de votre logiciel.
+Vous pouvez aussi connecter votre logiciel de production. ACD, Agiris, Cegid Loop, Cegid Quadra, Pennylane, MyUnisoft, Fulll, Horus, Sage Génération Experts, Inqom, Tiime et Winbooks récupèrent alors d’eux-mêmes les écritures et leurs justificatifs.
+Exports de ventes, de paiements, d’achats et de banque
+Plan comptable importé une fois
+Comptes clients et fournisseurs par défaut
+Le Portail Comptable, l’annuaire et le programme partenaires
+Votre accès, votre visibilité auprès des entreprises et vos recommandations passent par ces pages.
+Portail ComptableCréez l’accès de votre cabinet. Vos clients vous y invitent, ou vous les invitez.
+Annuaire des experts-comptablesLes entreprises y cherchent, par code postal, un cabinet qui utilise Axonaut.
+Programme partenairesVous recommandez Axonaut à vos clients ? Les cabinets ont un programme qui leur est dédié.
+Facture électroniqueAxonaut est une plateforme agréée. La réception et l’émission sont incluses, l’e-reporting est à venir.
+Trois réflexes pour démarrer avec le Portail Comptable
+À faire dès la création de l’accès du cabinet.
+Astuce 1
+Invitez vos clients depuis le portail
+Le bouton Inviter un client envoie un e-mail à votre client. Il rejoint Axonaut et partage ses pièces comptables avec vous. Un client déjà équipé vous invite de son côté.
+Vous n’avez plus à réclamer les pièces.
+Astuce 2
+Importez votre plan comptable
+Dans Comptes comptables, Plan comptable, téléchargez le fichier d’exemple, remplissez-le, puis utilisez le bouton Importer le plan comptable.
+Les écritures sortent avec vos comptes.
+Astuce 3
+Connectez votre logiciel de production
+Dans Connexion au logiciel comptable (API), sélectionnez votre logiciel de production. Les écritures et leurs justificatifs y remontent automatiquement.
+Plus de fichier à importer à la main.
+Créer votre accès
+Axonaut pour la gestion de votre cabinet
+Votre cabinet peut aussi tourner sur Axonaut. Vos lettres de mission se signent électroniquement, et vos honoraires deviennent des factures récurrentes, prélevées si vous reliez GoCardless ou Stripe. Un dossier client se suit comme un projet, avec sa rentabilité. Découvrir la facturation récurrente
+Voir aussi
+Pour quiBâtiment & artisanatPlombier, électricien, peintre, couvreur
+Pour quiCommerce & e-commerceCommerce, e-commerce, négoce, grossiste
+FonctionnalitéComptabilité & trésorerieTVA, exports pour le comptable, prévisionnel
+AxonautAnnuaire des experts-comptablesTrouvez un cabinet d’expertise comptable qui utilise Axonaut et son Portail Comptable, par code postal.
+AxonautPartenairesIntégrateurs, formateurs, affiliés, cabinets : les programmes partenaires d’Axonaut pour recommander, déployer et former au logiciel.
+ArticleLettre de mission d’expert-comptable : contenu et modèlesLa lettre de mission est le contrat écrit entre l’expert-comptable et son client : obligation, mentions à prévoir, conseils et modèles Word gratuits.
+ArticleLogiciels pour cabinet comptable : 22 outils à connaîtreLogiciels pour cabinet comptable : production, collecte, paie, RH et gestion du cabinet. Notre sélection de 22 outils, leurs usages et les tarifs des éditeurs.
+ArticleExport comptable : comment le réaliser simplement ?Export comptable : export manuel ou automatique, formats, plan comptable, FEC et bonnes pratiques pour transmettre des données sans ressaisie.
+Vos questions sur Axonaut pour les experts-comptables
+Une autre question ? Notre équipe répond par écrit, en français, depuis le centre d’aide.
+Le cabinet paie-t-il son accès au Portail Comptable ?
+Non. L’accès au Portail Comptable est gratuit pour le cabinet. Votre client paie son abonnement Axonaut et vous ouvre ses données depuis son compte.
+Comment inviter un client à rejoindre Axonaut ?
+Depuis le Portail Comptable, avec le bouton Inviter un client. Votre client reçoit un e-mail pour rejoindre Axonaut et partager ses pièces comptables avec vous. Un client déjà équipé vous invite depuis la clé à molette, rubrique Comptable.
+Quels exports comptables le cabinet peut-il paramétrer ?
+Les exports Ventes, Paiements, Achats et Banques. Pour chacun, vous choisissez le format CSV ou TXT, puis votre logiciel dans la liste ou vos propres colonnes. Les comptes clients et fournisseurs par défaut se règlent au même moment.
+Le cabinet peut-il facturer ses honoraires avec Axonaut ?
+Oui. Vos lettres de mission se signent électroniquement, et vos honoraires partent en facturation récurrente. Ils sont prélevés si vous reliez GoCardless ou Stripe. Le temps passé sur un dossier se suit comme un projet, avec sa rentabilité.
+La facturation récurrente
+Les clients du cabinet reçoivent-ils leurs factures électroniques dans Axonaut ?
+Oui. Axonaut est une plateforme agréée, et la réception comme l’émission sont incluses dans l’abonnement. L’e-reporting est à venir. Une facture fournisseur que votre client refuse reste visible dans le portail, avec le badge Rejetée, le motif et la date.
+La facture électronique
+Expert-comptable : ouvrez votre accès au Portail Comptable
+Votre accès est gratuit. Invitez vos clients, puis récupérez leurs pièces et leurs exports au moment qui vous convient.
+Créer votre accès au Portail Comptable
+Essayer gratuitement
+15 joursd’essai gratuit, avec toutes les fonctionnalités
+189 000utilisateurs font déjà confiance à Axonaut
+Votre allié pour une gestion simplifiée
+15 jours d’essai gratuit
+Essai gratuit
+Télécharger dansl’App Store
+Disponible surGoogle Play
+Produit
+Tarifs
+Fonctionnalités
+Facturation électronique
+Plateforme agréée (PA)
+Intégrations
+Comparateur
+Essai gratuit
+Pour qui
+Indépendants et TPE
+PME et franchises
+Bâtiment & artisanat
+Freelances
+Agences & créatifs
+Ressources
+Blog
+Centre d’aide
+Modèles & documents
+Guides & dossiers
+Webinaires
+Cas clients
+Glossaire
+Nouveautés
+Axonaut
+À propos
+Presse
+Partenaires
+Parrainage
+Recrutement
+Contact
+© 2026 Axonaut | 2460 L’Occitane, 31670 Labège
+CGV
+Mentions légales
+Politique de confidentialité
+Vous êtes :
+Indépendant ou TPEmoins de 10 salariésSession de questions-réponses
+PME10 salariés et plusRendez-vous découverte de 30 min

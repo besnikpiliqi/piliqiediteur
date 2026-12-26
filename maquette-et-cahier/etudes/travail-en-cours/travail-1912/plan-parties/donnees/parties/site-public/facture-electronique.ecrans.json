@@ -1,0 +1,63 @@
+{
+ "partie": "site-public/facture-electronique",
+ "ecrans": [
+  {
+   "code": "SP3",
+   "galerie": "Facture électronique",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP3-facture-electronique.html",
+     "titre": "Facture électronique"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vos factures électroniques, reçues et émises pour vous",
+     "Suis-je concerné ?",
+     "Vos établissements",
+     "Deux dates, et PILIQI est prêt pour les deux",
+     "Recevoir",
+     "Émettre",
+     "Ce que PILIQI fait à votre place",
+     "L’e-reporting part de lui-même",
+     "Aucune facture ne se perd",
+     "Une panne ne double rien",
+     "La facture reçue devient un achat",
+     "Ce qui reste à votre main",
+     "Trois mots à connaître",
+     "Commencez par 14 jours gratuits"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Oui, au moins un",
+      "type": "radio",
+      "nom": "c"
+     },
+     {
+      "libelle": "Non, seulement ailleurs",
+      "type": "radio",
+      "nom": "c"
+     }
+    ],
+    "termes": [
+     [
+      "Plateforme agréée",
+      "Le service, agréé par l’administration, par lequel passent l’émission et la réce"
+     ],
+     [
+      "Factur-X",
+      "Le format du fichier de facture que PILIQI envoie à la plateforme agréée."
+     ],
+     [
+      "E-reporting",
+      "La déclaration à l’administration de ce qui n’est pas une facture électronique :"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

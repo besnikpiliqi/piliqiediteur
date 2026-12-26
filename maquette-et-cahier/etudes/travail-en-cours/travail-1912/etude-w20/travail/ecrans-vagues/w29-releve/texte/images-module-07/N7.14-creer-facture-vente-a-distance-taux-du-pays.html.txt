@@ -1,0 +1,142 @@
+Créer Facture · vente à distance au taux de la Belgique
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.14 · « Créer Facture » d'une vente à distance dans l'Union, la société inscrite au guichet unique : nature « Vente à distance dans l'Union », biens expédiés par l'établissement à un particulier de Belgique ; chaque ligne propose les taux de la Belgique en vigueur à la date de l'opération, son taux normal, 21 %, choisi d'office, que l'établissement change ; la ligne garde le taux choisi (guichet-unique-oss.md l. 15, l. 35 et l. 44).
+Ajout · le prix hors taxe de la vente en France se garde : Écouteurs Bluetooth, 39,90 € TTC en France, PU HT 33,25 €, PU TTC 40,23 € à 21 % ; Coque silicone iPhone 15, 19,90 € TTC en France, PU HT 16,58 €, PU TTC 20,06 € ; la ligne se calcule ensuite comme toute ligne (guichet-unique-oss.md l. 39 et l. 40, QW19-5).
+Ajout · les taux de chaque pays viennent d'un référentiel du site, lu dans la base TEDB de la Commission européenne ; un pays sans taux en vigueur connu à cette date refuse la vente : « Les taux de TVA de [pays] à cette date ne sont pas encore dans PILIQI : écrivez à l'éditeur. » (guichet-unique-oss.md l. 34 et l. 36, QW19-1).
+Ajout · l'établissement ne voit que ses lignes, leur taux et leur pays, jamais un cumul, une déclaration ni l'inscription (guichet-unique-oss.md l. 86).
+Données fixes · vue le 01/12/2027 par H. Perrin, à Montreuil · Croix-de-Chavaux ; client J. Peeters, particulier, Rue de la Station 14, 4000 Liège (Belgique), inventé ; taux de la Belgique de la base TEDB, relus le 20/12/2026 : 21 %, 12 %, 6 % et 0 %.
+Repris · la page « Créer Facture » de F7.2-creer-facture-pays-ou-territoire, ses champs de livraison et ses boutons ; la forme d'une ligne, de images-module-08/E8.3-facture-meuble.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+J. Peeters
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+Livraison intracommunautaire à un professionnel
+Vente à distance dans l'Union
+Prestation à un professionnel de l'UE (autoliquidation)
+Prestation à un professionnel hors UE
+Des biens expédiés par l'établissement ou pour son compte à un particulier d'un autre pays de l'Union. La société est inscrite au guichet unique (OSS) : la TVA est celle du pays du client.
+Date de la livraison ou de la prestation * [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Livraison
+Où partent les biens : la destination décide de l'exonération.
+Adresse [CHAMP Rue de la Station 14]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 4000]
+Ville [CHAMP Liège]
+Pays ou territoire *
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Royaume-Uni (GB)
+Le territoire ou le pays où partent les biens.
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Royaume-Uni (GB)
+Transport *
+[CHAMP etablissement] Expédié par l'établissement ou pour son compte
+[CHAMP acquereur] Enlevé par le client ou son transporteur
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Écouteurs Bluetooth] ECO-BT
+Quantité * [CHAMP 1]
+PU HT [CHAMP 33.25]
+PU TTC * [CHAMP 40.23]
+TVA %
+21 %
+12 %
+6 %
+0 %
+Taux de la Belgique
+Remise % [CHAMP 0]
+Produit
+Produit [CHAMP Coque silicone iPhone 15] COQ-IP15
+Quantité * [CHAMP 1]
+PU HT [CHAMP 16.58]
+PU TTC * [CHAMP 20.06]
+TVA %
+21 %
+12 %
+6 %
+0 %
+Taux de la Belgique
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 49,83 € · TVA 10,46 € · Total TTC 60,29 €
+Créer
+Créer & Ajouter un autre
+Annuler

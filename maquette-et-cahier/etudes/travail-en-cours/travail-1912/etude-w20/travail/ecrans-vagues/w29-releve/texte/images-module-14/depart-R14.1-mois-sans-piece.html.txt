@@ -1,0 +1,805 @@
+Tel qu'il est · C159
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 05/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Journaux
+Mois par mois
+Suivi des pièces
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+Octobre 2027
+Novembre 2027
+Décembre 2027 en cours
+Tous les établissements
+Paris 11e
+Montreuil
+Vincennes
+Ventes 90
+Achats 9
+Avoirs 2
+Encaissements 218
+Clôtures de caisse 78
+Ventes · novembre 2027
+Factures du mois (ZIP)
+Exporter (CSV)
+Date
+Pièce
+Établissement
+Libellé
+Nom sur la pièce
+HT
+TVA
+TTC
+01/11/2027
+Z-MTR-2027-0231
+Montreuil
+12 tickets au comptoir
+Ventes au comptoir
+1 985,25 €
+397,05 €
+2 382,30 €
+01/11/2027
+Z-PAR-2027-0227
+Paris 11e
+30 tickets au comptoir
+Ventes au comptoir
+2 568,57 €
+513,76 €
+3 082,33 €
+01/11/2027
+Z-VIN-2027-0251
+Vincennes
+10 tickets au comptoir
+Ventes au comptoir
+1 284,09 €
+256,82 €
+1 540,91 €
+02/11/2027
+Z-MTR-2027-0232
+Montreuil
+17 tickets au comptoir
+Ventes au comptoir
+1 331,92 €
+266,38 €
+1 598,30 €
+02/11/2027
+Z-PAR-2027-0228
+Paris 11e
+15 tickets au comptoir
+Ventes au comptoir
+2 290,76 €
+458,14 €
+2 748,90 €
+02/11/2027
+Z-VIN-2027-0252
+Vincennes
+18 tickets au comptoir
+Ventes au comptoir
+1 326,08 €
+265,23 €
+1 591,31 €
+03/11/2027
+Z-MTR-2027-0233
+Montreuil
+24 tickets au comptoir
+Ventes au comptoir
+1 979,35 €
+395,87 €
+2 375,22 €
+03/11/2027
+FAC-PAR-2027-000418
+Paris 11e
+Facture
+SAS Nettoyage Pro Est
+1 200,50 €
+240,10 €
+1 440,60 €
+03/11/2027
+Z-PAR-2027-0229
+Paris 11e
+14 tickets au comptoir
+Ventes au comptoir
+1 161,17 €
+232,23 €
+1 393,40 €
+03/11/2027
+FAC-VIN-2027-000394
+Vincennes
+Facture
+SAS Nettoyage Pro Est
+350,25 €
+70,05 €
+420,30 €
+03/11/2027
+Z-VIN-2027-0253
+Vincennes
+17 tickets au comptoir
+Ventes au comptoir
+1 040,43 €
+208,10 €
+1 248,53 €
+04/11/2027
+Z-MTR-2027-0234
+Montreuil
+14 tickets au comptoir
+Ventes au comptoir
+1 676,42 €
+335,28 €
+2 011,70 €
+04/11/2027
+Z-PAR-2027-0230
+Paris 11e
+29 tickets au comptoir
+Ventes au comptoir
+2 563,73 €
+512,78 €
+3 076,51 €
+04/11/2027
+Z-VIN-2027-0254
+Vincennes
+16 tickets au comptoir
+Ventes au comptoir
+1 467,60 €
+293,51 €
+1 761,11 €
+05/11/2027
+Z-MTR-2027-0235
+Montreuil
+10 tickets au comptoir
+Ventes au comptoir
+1 474,18 €
+294,84 €
+1 769,02 €
+05/11/2027
+Z-PAR-2027-0231
+Paris 11e
+20 tickets au comptoir
+Ventes au comptoir
+2 504,64 €
+500,96 €
+3 005,60 €
+05/11/2027
+Z-VIN-2027-0255
+Vincennes
+21 tickets au comptoir
+Ventes au comptoir
+1 265,04 €
+253,01 €
+1 518,05 €
+06/11/2027
+FAC-MTR-2027-000393
+Montreuil
+Facture
+Éco-organisme (bonus réparation)
+1 911,75 €
+382,35 €
+2 294,10 €
+06/11/2027
+Z-PAR-2027-0232
+Paris 11e
+18 tickets au comptoir
+Ventes au comptoir
+2 209,41 €
+441,89 €
+2 651,30 €
+06/11/2027
+Z-VIN-2027-0256
+Vincennes
+16 tickets au comptoir
+Ventes au comptoir
+1 258,32 €
+251,68 €
+1 510,00 €
+08/11/2027
+Z-MTR-2027-0237
+Montreuil
+18 tickets au comptoir
+Ventes au comptoir
+1 260,89 €
+252,22 €
+1 513,11 €
+08/11/2027
+Z-PAR-2027-0233
+Paris 11e
+34 tickets au comptoir
+Ventes au comptoir
+2 358,85 €
+471,77 €
+2 830,62 €
+08/11/2027
+Z-VIN-2027-0257
+Vincennes
+15 tickets au comptoir
+Ventes au comptoir
+990,50 €
+198,11 €
+1 188,61 €
+09/11/2027
+Z-MTR-2027-0238
+Montreuil
+24 tickets au comptoir
+Ventes au comptoir
+1 652,50 €
+330,53 €
+1 983,03 €
+09/11/2027
+FAC-PAR-2027-000419
+Paris 11e
+Facture
+SAS Nettoyage Pro Est
+336,08 €
+67,22 €
+403,30 €
+09/11/2027
+Z-PAR-2027-0234
+Paris 11e
+26 tickets au comptoir
+Ventes au comptoir
+2 062,16 €
+412,45 €
+2 474,61 €
+09/11/2027
+Z-VIN-2027-0258
+Vincennes
+13 tickets au comptoir
+Ventes au comptoir
+1 415,33 €
+283,08 €
+1 698,41 €
+10/11/2027
+Z-MTR-2027-0239
+Montreuil
+19 tickets au comptoir
+Ventes au comptoir
+1 719,85 €
+343,97 €
+2 063,82 €
+10/11/2027
+Z-PAR-2027-0235
+Paris 11e
+23 tickets au comptoir
+Ventes au comptoir
+2 505,24 €
+501,07 €
+3 006,31 €
+10/11/2027
+Z-VIN-2027-0259
+Vincennes
+17 tickets au comptoir
+Ventes au comptoir
+1 225,31 €
+245,10 €
+1 470,41 €
+11/11/2027
+Z-MTR-2027-0240
+Montreuil
+21 tickets au comptoir
+Ventes au comptoir
+1 706,50 €
+341,32 €
+2 047,82 €
+11/11/2027
+FAC-PAR-2027-000420
+Paris 11e
+Facture
+Éco-organisme (bonus réparation)
+820,83 €
+164,17 €
+985,00 €
+11/11/2027
+Z-PAR-2027-0236
+Paris 11e
+18 tickets au comptoir
+Ventes au comptoir
+1 499,10 €
+299,83 €
+1 798,93 €
+11/11/2027
+FAC-VIN-2027-000395
+Vincennes
+Facture
+SAS Nettoyage Pro Est
+119,58 €
+23,92 €
+143,50 €
+11/11/2027
+Z-VIN-2027-0260
+Vincennes
+8 tickets au comptoir
+Ventes au comptoir
+1 090,82 €
+218,18 €
+1 309,00 €
+12/11/2027
+Z-MTR-2027-0241
+Montreuil
+12 tickets au comptoir
+Ventes au comptoir
+1 739,98 €
+348,03 €
+2 088,01 €
+12/11/2027
+Z-PAR-2027-0237
+Paris 11e
+23 tickets au comptoir
+Ventes au comptoir
+2 394,98 €
+479,02 €
+2 874,00 €
+12/11/2027
+Z-VIN-2027-0261
+Vincennes
+20 tickets au comptoir
+Ventes au comptoir
+1 596,34 €
+319,28 €
+1 915,62 €
+13/11/2027
+Z-MTR-2027-0242
+Montreuil
+12 tickets au comptoir
+Ventes au comptoir
+1 767,25 €
+353,45 €
+2 120,70 €
+13/11/2027
+FAC-PAR-2027-000421
+Paris 11e
+Facture
+SAS Nettoyage Pro Est
+796,17 €
+159,23 €
+955,40 €
+13/11/2027
+Z-PAR-2027-0238
+Paris 11e
+20 tickets au comptoir
+Ventes au comptoir
+1 622,76 €
+324,56 €
+1 947,32 €
+13/11/2027
+Z-VIN-2027-0262
+Vincennes
+6 tickets au comptoir
+Ventes au comptoir
+970,43 €
+194,08 €
+1 164,51 €
+15/11/2027
+Z-MTR-2027-0243
+Montreuil
+18 tickets au comptoir
+Ventes au comptoir
+1 526,23 €
+305,27 €
+1 831,50 €
+15/11/2027
+FAC-PAR-2027-000422
+Paris 11e
+Facture
+SAS Nettoyage Pro Est
+472,83 €
+94,57 €
+567,40 €
+15/11/2027
+Z-PAR-2027-0239
+Paris 11e
+21 tickets au comptoir
+Ventes au comptoir
+1 913,08 €
+382,64 €
+2 295,72 €
+15/11/2027
+Z-VIN-2027-0263
+Vincennes
+17 tickets au comptoir
+Ventes au comptoir
+1 406,85 €
+281,38 €
+1 688,23 €
+16/11/2027
+Z-MTR-2027-0244
+Montreuil
+22 tickets au comptoir
+Ventes au comptoir
+1 569,00 €
+313,82 €
+1 882,82 €
+16/11/2027
+Z-PAR-2027-0240
+Paris 11e
+20 tickets au comptoir
+Ventes au comptoir
+2 475,22 €
+495,09 €
+2 970,31 €
+16/11/2027
+Z-VIN-2027-0264
+Vincennes
+13 tickets au comptoir
+Ventes au comptoir
+1 324,33 €
+264,87 €
+1 589,20 €
+17/11/2027
+Z-MTR-2027-0245
+Montreuil
+16 tickets au comptoir
+Ventes au comptoir
+1 707,66 €
+341,54 €
+2 049,20 €
+17/11/2027
+Z-PAR-2027-0241
+Paris 11e
+31 tickets au comptoir
+Ventes au comptoir
+2 393,33 €
+478,72 €
+2 872,05 €
+17/11/2027
+FAC-VIN-2027-000396
+Vincennes
+Facture
+SAS Nettoyage Pro Est
+1 290,67 €
+258,13 €
+1 548,80 €
+18/11/2027
+Z-MTR-2027-0246
+Montreuil
+20 tickets au comptoir
+Ventes au comptoir
+1 515,91 €
+303,19 €
+1 819,10 €
+18/11/2027
+Z-PAR-2027-0242
+Paris 11e
+30 tickets au comptoir
+Ventes au comptoir
+2 350,58 €
+470,14 €
+2 820,72 €
+18/11/2027
+Z-VIN-2027-0266
+Vincennes
+6 tickets au comptoir
+Ventes au comptoir
+1 303,17 €
+260,63 €
+1 563,80 €
+19/11/2027
+FAC-MTR-2027-000394
+Montreuil
+Facture
+SAS Nettoyage Pro Est
+245,92 €
+49,18 €
+295,10 €
+19/11/2027
+Z-MTR-2027-0247
+Montreuil
+24 tickets au comptoir
+Ventes au comptoir
+1 402,57 €
+280,56 €
+1 683,13 €
+19/11/2027
+Z-PAR-2027-0243
+Paris 11e
+24 tickets au comptoir
+Ventes au comptoir
+2 725,74 €
+545,16 €
+3 270,90 €
+19/11/2027
+Z-VIN-2027-0267
+Vincennes
+19 tickets au comptoir
+Ventes au comptoir
+1 159,36 €
+231,89 €
+1 391,25 €
+20/11/2027
+Z-MTR-2027-0248
+Montreuil
+30 tickets au comptoir
+Ventes au comptoir
+1 691,99 €
+338,43 €
+2 030,42 €
+20/11/2027
+Z-PAR-2027-0244
+Paris 11e
+15 tickets au comptoir
+Ventes au comptoir
+2 093,75 €
+418,77 €
+2 512,52 €
+20/11/2027
+FAC-VIN-2027-000397
+Vincennes
+Facture
+Éco-organisme (bonus réparation)
+414,50 €
+82,90 €
+497,40 €
+20/11/2027
+Z-VIN-2027-0268
+Vincennes
+17 tickets au comptoir
+Ventes au comptoir
+1 022,94 €
+204,58 €
+1 227,52 €
+22/11/2027
+FAC-MTR-2027-000395
+Montreuil
+Facture
+Opérateur Mobile Exemple
+1 310,67 €
+262,13 €
+1 572,80 €
+22/11/2027
+Z-MTR-2027-0249
+Montreuil
+5 tickets au comptoir
+Ventes au comptoir
+492,99 €
+98,61 €
+591,60 €
+22/11/2027
+Z-PAR-2027-0245
+Paris 11e
+28 tickets au comptoir
+Ventes au comptoir
+2 413,49 €
+482,72 €
+2 896,21 €
+22/11/2027
+Z-VIN-2027-0269
+Vincennes
+9 tickets au comptoir
+Ventes au comptoir
+1 160,50 €
+232,10 €
+1 392,60 €
+23/11/2027
+Z-MTR-2027-0250
+Montreuil
+23 tickets au comptoir
+Ventes au comptoir
+1 479,66 €
+295,94 €
+1 775,60 €
+23/11/2027
+Z-PAR-2027-0246
+Paris 11e
+26 tickets au comptoir
+Ventes au comptoir
+2 681,92 €
+536,39 €
+3 218,31 €
+23/11/2027
+Z-VIN-2027-0270
+Vincennes
+7 tickets au comptoir
+Ventes au comptoir
+1 516,83 €
+303,38 €
+1 820,21 €
+24/11/2027
+FAC-MTR-2027-000396
+Montreuil
+Facture
+Éco-organisme (bonus réparation)
+1 607,58 €
+321,52 €
+1 929,10 €
+24/11/2027
+Z-MTR-2027-0251
+Montreuil
+2 tickets au comptoir
+Ventes au comptoir
+55,50 €
+11,10 €
+66,60 €
+24/11/2027
+Z-PAR-2027-0247
+Paris 11e
+21 tickets au comptoir
+Ventes au comptoir
+2 421,48 €
+484,32 €
+2 905,80 €
+24/11/2027
+Z-VIN-2027-0271
+Vincennes
+19 tickets au comptoir
+Ventes au comptoir
+1 289,58 €
+257,93 €
+1 547,51 €
+25/11/2027
+Z-MTR-2027-0252
+Montreuil
+16 tickets au comptoir
+Ventes au comptoir
+1 657,50 €
+331,52 €
+1 989,02 €
+25/11/2027
+Z-PAR-2027-0248
+Paris 11e
+21 tickets au comptoir
+Ventes au comptoir
+2 293,51 €
+458,70 €
+2 752,21 €
+25/11/2027
+FAC-VIN-2027-000398
+Vincennes
+Facture
+SAS Nettoyage Pro Est
+1 055,30 €
+211,07 €
+1 266,37 €
+26/11/2027
+Z-MTR-2027-0253
+Montreuil
+10 tickets au comptoir
+Ventes au comptoir
+2 004,33 €
+400,88 €
+2 405,21 €
+26/11/2027
+FAC-PAR-2027-000423
+Paris 11e
+Facture
+SAS Nettoyage Pro Est
+1 067,08 €
+213,42 €
+1 280,50 €
+26/11/2027
+Z-PAR-2027-0249
+Paris 11e
+18 tickets au comptoir
+Ventes au comptoir
+1 188,58 €
+237,73 €
+1 426,31 €
+26/11/2027
+Z-VIN-2027-0273
+Vincennes
+16 tickets au comptoir
+Ventes au comptoir
+1 337,40 €
+267,53 €
+1 604,93 €
+27/11/2027
+Z-MTR-2027-0254
+Montreuil
+18 tickets au comptoir
+Ventes au comptoir
+2 003,59 €
+400,71 €
+2 404,30 €
+27/11/2027
+Z-PAR-2027-0250
+Paris 11e
+26 tickets au comptoir
+Ventes au comptoir
+2 504,07 €
+500,83 €
+3 004,90 €
+27/11/2027
+Z-VIN-2027-0274
+Vincennes
+15 tickets au comptoir
+Ventes au comptoir
+1 226,18 €
+245,23 €
+1 471,41 €
+29/11/2027
+Z-MTR-2027-0255
+Montreuil
+4 tickets au comptoir
+Ventes au comptoir
+1 192,26 €
+238,45 €
+1 430,71 €
+29/11/2027
+Z-PAR-2027-0251
+Paris 11e
+31 tickets au comptoir
+Ventes au comptoir
+2 625,65 €
+525,19 €
+3 150,84 €
+29/11/2027
+Z-VIN-2027-0275
+Vincennes
+18 tickets au comptoir
+Ventes au comptoir
+1 191,81 €
+238,40 €
+1 430,21 €
+30/11/2027
+Z-MTR-2027-0256
+Montreuil
+21 tickets au comptoir
+Ventes au comptoir
+1 646,67 €
+329,34 €
+1 976,01 €
+30/11/2027
+Z-PAR-2027-0252
+Paris 11e
+24 tickets au comptoir
+Ventes au comptoir
+2 183,93 €
+436,80 €
+2 620,73 €
+30/11/2027
+Z-VIN-2027-0276
+Vincennes
+15 tickets au comptoir
+Ventes au comptoir
+1 259,22 €
+251,88 €
+1 511,10 €
+Total · 90 lignes
+139 373,82 €
+27 875,90 €
+167 249,72 €
+TVA collectée par taux 20 % base 139 373,82 € · TVA 27 875,90 €

@@ -1,0 +1,10 @@
+[
+ {
+  "fichier": ".claude/rules/lois-a-relire.md",
+  "ligne": 3,
+  "avant": "  - \"app/**\"",
+  "apres": "  - \"app/**\" ajout",
+  "raison": "essai",
+  "questions": []
+ }
+]

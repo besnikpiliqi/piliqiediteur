@@ -1,0 +1,125 @@
+Facture reçue LOY-2027-12-0418
+Annotation de maquette · ne se code pas
+Exemple · Le loyer est une facture de frais : elle ne crée ni produit ni stock, elle se consulte, se refuse, se conteste ou s'importe en charge (règle « Facture électronique (SUPER PDP) »).
+Exemple · 1 800,00 € HT à 20 % font 360,00 € de TVA et 2 160,00 € TTC : le bailleur facture la TVA parce qu'il a opté pour elle, la pièce le dit (« Bail commercial soumis à la TVA sur option du bailleur »).
+Exemple · La pièce porte les mentions d'une facture de fournisseur : son identité, son SIREN et son SIRET, le SIREN de la société cliente, la nature « services », l'échéance, les pénalités de retard et l'indemnité de 40 €.
+Proposition de Claude · Le geste « Importer en charge » n'est écrit dans aucune règle (la règle dit seulement qu'une facture de frais reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5) : il range la facture en charge « à valider » de la société, avec ses montants, sans rien créer d'autre.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+LOY-2027-12-0418
+Reçues
+Facture reçue · LOY-2027-12-0418
+Importer en charge Refuser Contester
+Document
+Foncière de l'Est SA au capital de 2 400 000 € · RCS Bobigny 4 avenue du Maréchal-Juin, 93100 Montreuil SIREN 003 008 182 · SIRET 003 008 182 72472 N° de TVA FR66003008182
+FACTURE
+N° LOY-2027-12-0418 Date d'émission : 25/11/2027 Loyer du 01/12/2027 au 31/12/2027
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Prestation de services
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+LOY
+Loyer du local commercial, place de la Croix-de-Chavaux, décembre 2027
+1
+1 800,00
+—
+20 %
+1 800,00 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+1 800,00 €
+360,00 €
+2 160,00 €
+Total HT 1 800,00 €
+Total TVA 360,00 €
+Net à payer 2 160,00 €
+Échéance : 05/12/2027 · Règlement : Prélèvement le 05/12/2027
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Bail commercial soumis à la TVA sur option du bailleur (CGI, art. 260, 2°).
+Télécharger
+Données de la facture
+Fournisseur Foncière de l'Est
+SIREN du fournisseur 003 008 182
+Numéro LOY-2027-12-0418
+Date 25/11/2027
+Reçue le 25/11/2027
+Nature Services
+Adresse de réception 005569900_00556990067341
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Loyer du local commercial, place de la Croix-de-Chavaux, décembre 2027
+1 800,00 €
+20 %
+360,00 €
+2 160,00 €
+Total
+1 800,00 €
+360,00 €
+2 160,00 €
+Historique des statuts
+Date
+Statut
+Détail
+25/11/2027
+Déposée par le fournisseur
+statut 200
+25/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

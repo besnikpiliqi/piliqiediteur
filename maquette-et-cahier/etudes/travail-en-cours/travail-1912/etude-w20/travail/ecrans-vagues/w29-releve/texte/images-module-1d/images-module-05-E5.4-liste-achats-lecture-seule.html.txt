@@ -1,0 +1,139 @@
+Factures d'achat
+Annotation de maquette · ne se code pas
+Correction proposée · E5.4 · Dans la liste « Factures d'achat », la source « Récupérée par API » s'écrit « Reçue par la plateforme agréée » (l'éditeur ne retient pas l'API publique), dans le filtre « Source » et sur la ligne ACH-MTR-2027-000087. Aujourd'hui : « Récupérée automatiquement (API) » ; « Récupérée par API ». Proposé : « Reçue par la plateforme agréée » ; « Reçue par la plateforme agréée ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; facture-electronique.md l. 39 (import d'une facture reçue) ; donnees-fixes-des-images.md l. 169 ; nouveau-piliqi.md l. 35 (zéro erreur : données d'exemple d'un écran de la maquette unique)).
+Ajout · E5.4 · Une société suspendue : la liste se consulte et se télécharge, aucune facture ne se crée ; le bandeau dit pourquoi.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : nature de l'achat, monnaie, TVA étrangère, facture à recevoir.
+Source · societe-et-etablissements.md : société suspendue, résiliée ou révoquée : lecture seule, avec un bandeau qui dit pourquoi et que ses documents se conservent dix ans.
+Changé · « Toutes Saisie manuelle Récupérée automatiquement (API) Créée par le livre de police » → « Toutes Saisie manuelle Reçue par la plateforme agréée Créée par le livre de police » (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; facture-electronique.md l. 39 (import d'une facture reçue) ; comme F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee ; donnees-fixes-des-images.md l. 169).
+Changé · « ACH-MTR-2027-000087 Récupérée par API » → « ACH-MTR-2027-000087 Reçue par la plateforme agréée » (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; facture-electronique.md l. 39 (import d'une facture reçue) ; comme F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Ajout · bouton « Commandes » à droite du titre « Factures d'achat », au-dessus du bandeau de la lecture seule ; il ouvre la liste des commandes, en consultation (QM149 : pas de colonne des échéances, voir les questions) (achats-et-stock.md l. 117 ; societe-et-etablissements.md l. 18 (consultation et téléchargements) ; abonnements-formules.md l. 36 (le bon de commande est dans chaque formule))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Commandes
+Votre société est suspendue : vous consultez et téléchargez vos documents, rien ne s'écrit. Ils se conservent dix ans.
+Factures d'achat 5 4 211,76 € validés
+À valider 1 276,91 € en brouillon
+Pièce manquante 1 La facture du fournisseur est à joindre
+Ce mois-ci 0,00 € 0 facture
+Statut
+Tous
+Brouillon
+Validée
+Pièce du fournisseur manquante
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Source
+Toutes
+Saisie manuelle
+Reçue par la plateforme agréée
+Créée par le livre de police
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Fournisseur ↕
+N° fournisseur ↕
+Statut ↕
+TTC ↕
+Date facture ↕
+Actions
+Brouillon
+SCI Oberkampf
+F24282
+Brouillon
+276,91 €
+29/11/2027
+ACH-MTR-2027-000089
+Reconditionneur Atlantique
+F63759
+Validée
+2 143,97 €
+22/11/2027
+ACH-MTR-2027-000088
+Mobilteile Großhandel GmbH
+F93283
+Validée Pièce manquante
+1 111,94 €
+13/11/2027
+ACH-MTR-2027-000087
+Reçue par la plateforme agréée
+Accessoires Pro Distribution
+EI-92276
+Validée
+585,49 €
+01/11/2027
+ACH-MTR-2027-000086
+Distrimobile France
+F38467
+Validée
+370,36 €
+18/10/2027
+Affichage de 1 à 5 sur 5 résultats Total TTC : 4 488,67 €
+Par page
+10
+25
+50
+100

@@ -1,0 +1,84 @@
+Échanges du dossier · consultation
+Annotation de maquette · ne se code pas
+Modernisé · onglet « Échanges » vu par un membre en consultation (exemple : Marc L. sur Hôtel des Tilleuls) : il lit, il n'écrit pas.
+F15.1 · Retiré · le bandeau « Écran proposé » (règle ecrans.md, l. 19) ; aucun autre élément de 122 n'est retiré.
+Q15.6, recommandation appliquée (a) · la consultation lit les échanges du dossier : « Nouvelle demande », « Nouveau fil », « Relancer », « Annuler », « Redemander », « Clore » et la zone d'écriture ne sont pas offerts ; seul « Voir les pièces » reste.
+Ajout · la phrase « Votre rôle dans ce dossier ne permet pas d'écrire au client. » remplace la zone d'écriture (equipe-du-cabinet.md : un geste que le rôle n'ouvre pas n'est pas offert).
+Note · Marc L. est juriste sur ce dossier dans les autres pages ; il est mis en consultation ici pour montrer ce rôle.
+Changé · Barre du dossier 0512 vue en consultation : « Contrôles Juridique Conseil et IS Mission » → « Contrôles Mission » : la consultation ne lit ni le juridique (juriste et signataire) ni le conseil (rôles qui tiennent la comptabilité) (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 ; donnees-fixes-des-images.md l. 130 (QM77, option a)).
+Changé · pastille « Reçue », en vert → en bleu, sa couleur dans tout PILIQI (arrivée, pas encore traitée (echanges-cabinet-client.md l. 17, donnees-personnelles.md l. 22)) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0512, vue par Marc L., en consultation : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN », « Juridique » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0512
+0512
+SARL Hôtel des Tilleuls
+Hôtel 3 étoiles (24 chambres) et restaurant · 14 salariés
+CD PR IB ML
+Espace relié depuis le 15/03/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Consultation lit seulement
+En attente du client 2 1 demande, 1 question
+En retard 0 après la date attendue
+Réponse reçue 1 à traiter par l'équipe
+Non lus 0 fils et dépôts
+Demandes au client
+Question Demandée avant le 08/12/2027
+IB Inès B. · 01/12/2027 à 10:10
+Z de caisse du 22 au 30 novembre
+Plusieurs Z de caisse manquent à la fin du mois.
+Justificatif bancaire Reçue avant le 02/12/2027
+IB Inès B. · 25/11/2027 à 09:00
+Relevé du compte restaurant de novembre
+HT Responsable de l'hôtel · 02/12/2027 à 11:12
+Le relevé de novembre est joint.
+releve-restaurant-novembre.pdf 188 Ko
+Voir les pièces
+Fils
+IB Acompte d'impôt sur les sociétés Inès B. : Le n° 4 est à payer avant le 15/12. 29/11
+Fil ouvert
+HT
+Responsable de l'hôtel 29/11/2027 à 10:02
+Peut-on payer l'acompte en deux fois ?
+IB
+Inès B. 29/11/2027 à 11:00
+Le n° 4 est à payer avant le 15/12 : un seul paiement.
+Votre rôle dans ce dossier ne permet pas d'écrire au client.

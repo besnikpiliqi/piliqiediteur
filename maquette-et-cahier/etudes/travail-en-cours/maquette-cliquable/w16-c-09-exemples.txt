@@ -1,0 +1,4 @@
+partie 09-exemples construite : 24 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/09-exemples/sortie
+  décisions : 780 mécaniques, 1845 par règle, 11 par élément, 0 encore à décider
+  Éléments cliquables : 2636 (37 a_dessiner, 178 affichage, 2325 hors, 84 page, 12 page (autre exemple)).
+  liens entre parties : 2325 (dont 138 entrées de menu reliées) ; écrans à dessiner : 5 (37 boutons) ; « au plus proche » : 12

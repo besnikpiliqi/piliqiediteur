@@ -1,0 +1,127 @@
+Stock et occasions
+Annotation de maquette · ne se code pas
+Correction proposée · F12.11 · Le registre des objets (076) de Mobile Express : chaque objet du Reconditionneur Atlantique reçu depuis le 21/11/2027 est inscrit au livre de police de son établissement, à la suite des numéros existants (VIN-035 et VIN-036), au prix d'achat de sa facture ; les téléphones neufs de Distrimobile France ne sont plus au registre, puisque ce ne sont pas des objets d'occasion ; les comptes (en stock 15, 2 830 € au prix d'achat) n'en comptent que les objets du livre. Le tableau est abrégé aux achats depuis le 21/11/2027 pour que les numéros du livre se suivent sans trou. Aujourd'hui : des objets « Reconditionneur Atlantique » sont sur la marge sans numéro du livre, et des téléphones neufs de Distrimobile France (grade « Neuf », TVA normale) sont rangés dans le registre. Proposé : tout objet sur la marge a son numéro du livre de police ; les téléphones neufs sont hors du registre (un produit né d'une facture d'achat de produits neufs n'y entre jamais).
+D8 · R111 · bien rénové ou transformé : la case de la fiche de l'objet le passe au régime général ; « Neuf, jamais utilisé » fait dire que ce n'est pas un bien d'occasion.
+D10 · R113 · lot d'un professionnel sans TVA : son motif (« Régime de la marge du fournisseur » ou « Fournisseur non redevable de la TVA ») et la mention de la marge exigée ; sinon le lot n'ouvre pas la marge.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Ajouté · entrée « Stock et occasions », ouverte, hors de « Mon cabinet », à la place que lui donne le menu de référence (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a ; nouveau-piliqi.md l. 34).
+Changé · colonne « Statut » : « En stock », écrit sans pastille (2 lignes) → le même mot dans sa pastille verte (`fi-badge success`, ou la classe verte de la page), le mot seul dans la pastille (la date ou la durée reste à côté, en texte) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « Statut » : « Vendu », écrit sans pastille (2 lignes) → le même mot dans sa pastille grise (`fi-badge gray`, ou la classe neutre de la page), le mot seul dans la pastille (la date ou la durée reste à côté, en texte) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · style de la page : ajout de « @media (min-width:768px){td[data-l="Statut"]{white-space:nowrap}} » : « Vendu le 27/11 » et les autres états de la colonne « Statut » tiennent sur une ligne à 1 280 px ; la capture à 1 280 px le vérifie (ecrans.md l. 36 et l. 64).
+Changé · couleur de la pastille grise « Vendu » (chip gray s) au contraste AA : var(--tx3) #6B7280 → var(--g700) #374151 en clair, sur son fond var(--g100) #F3F4F6 (4,39 → 9,37) ; en sombre var(--g400) #9CA3AF, la valeur de var(--tx3) jusque-là (6,12, sans changement) ; l'état garde sa couleur grise et son mot « Vendu » (ecrans.md l. 64 et l. 65).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Stock et occasions
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 37
+Livre de police
+TVA sur marge
+En stock
+15
+2 830 € au prix d'achat
+Vendus en novembre (marge)
+21
+Marge HT : 2 172 €
+TVA sur marge de novembre
+434,47 €
+Marge TTC × 20/120
+En stock depuis plus de 90 jours
+1
+Dépréciation à étudier
+Registre des objets
+Tous 37
+En stock 15
+Vendus 21
+Objet
+Origine
+Acheté
+Établissement
+Régime
+Statut
+Prix de vente
+TVA sur marge
+Pixel 7 · 128 Go · bleu Grade A IMEI 352609734667787
+Particulier livre de police n°
+VIN-034
+16/11 170,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 27/11 Dans l'établissement
+292,90 €
+20,48 €
+iPhone 13 · 128 Go · graphite Grade A IMEI 354670116386691
+Professionnel · Reconditionneur Atlantique livre de police n°
+VIN-035
+21/11 310,00 €
+Vincennes · Château
+TVA sur marge
+Vendu le 29/11 Dans l'établissement
+470,90 €
+26,82 €
+Galaxy A54 · 128 Go · noir Grade B IMEI 353912113045412
+Professionnel · Reconditionneur Atlantique livre de police n°
+VIN-036
+26/11 120,00 €
+Vincennes · Château
+TVA sur marge
+En stock depuis 7 jours Dans l'établissement
+—
+—
+iPad 9e génération · 64 Go · violet Grade B IMEI 352609732867744
+Particulier livre de police n°
+PAR-046
+26/11 150,00 €
+Paris 11e · Oberkampf
+TVA sur marge
+En stock depuis 7 jours Dans l'établissement
+—
+—
+En clair Chaque téléphone ou objet d'occasion a sa ligne, du rachat à la vente, avec son numéro IMEI ou de série. À la vente, la caisse calcule la TVA sur la marge de l'objet et la transmet dans le Z.
+Retirés du registre · 3 téléphones neufs de Vincennes
+Produit
+IMEI
+Origine
+Régime
+Galaxy S24 · 256 Go · neuf
+354670119140921
+Facture d'achat Distrimobile France
+TVA normale, hors livre de police et hors registre
+iPhone 15 · 128 Go · neuf
+864751044405523
+Facture d'achat Distrimobile France
+TVA normale, hors livre de police et hors registre
+Pixel 8 · 128 Go · neuf
+353329118735675
+Facture d'achat Distrimobile France
+TVA normale, hors livre de police et hors registre
+Un produit né d'une facture d'achat de produits neufs est un produit ordinaire : il se vend au régime général, avec son stock, et n'entre jamais au registre des objets.

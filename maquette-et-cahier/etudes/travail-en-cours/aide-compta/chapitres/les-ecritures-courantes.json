@@ -1,0 +1,888 @@
+{
+ "id": "les-ecritures-courantes",
+ "titre": "Quelle écriture pour quelle opération",
+ "page": "Écritures",
+ "partie": "societe/ecritures",
+ "moment": "main",
+ "fonction": "Comptabilité",
+ "seul": "PILIQI passe beaucoup d’écritures seul. Vous saisissez ou validez les autres.",
+ "avec": "En « Tenue par mon expert-comptable », lui seul saisit et valide.",
+ "but": "Pour retrouver l’écriture d’une opération courante. Le débit (colonne de gauche) et le crédit (colonne de droite) doivent toujours être égaux.",
+ "avant": [
+  "La pièce qui prouve l’opération",
+  "Ne saisissez jamais à la main ce que PILIQI passe déjà : la somme compterait deux fois"
+ ],
+ "groupes": [],
+ "exemples": [
+  {
+   "t": "L’associé prête 5 000 € à la société (compte courant)",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Pièce",
+     "Opération bancaire"
+    ]
+   ],
+   "ecriture": [
+    [
+     "512",
+     "Banque",
+     "5 000,00",
+     ""
+    ],
+    [
+     "4551",
+     "Associé, compte courant",
+     "",
+     "5 000,00"
+    ]
+   ],
+   "note": "Quand : l’argent arrive. Pas automatique : classez la ligne sur « Compte » 4551, puis validez le brouillard (brouillon)."
+  },
+  {
+   "t": "Les associés versent 10 000 € de capital",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Pièce",
+     "Les statuts et le relevé"
+    ]
+   ],
+   "ecriture": [
+    [
+     "512",
+     "Banque",
+     "10 000,00",
+     ""
+    ],
+    [
+     "101",
+     "Capital",
+     "",
+     "10 000,00"
+    ]
+   ],
+   "note": "Quand : l’argent arrive sur le compte de la société. Pas automatique : « Compte » 101, puis validez."
+  },
+  {
+   "t": "La banque vous prête 20 000 €",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Pièce",
+     "Le contrat de prêt"
+    ]
+   ],
+   "ecriture": [
+    [
+     "512",
+     "Banque",
+     "20 000,00",
+     ""
+    ],
+    [
+     "164",
+     "Emprunt",
+     "",
+     "20 000,00"
+    ]
+   ],
+   "note": "Quand : les fonds arrivent. Pas automatique : « Compte » 164, puis validez."
+  },
+  {
+   "t": "Une échéance de prêt : 500 € de capital et 60 € d’intérêts",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Pièce",
+     "Le tableau de remboursement de la banque"
+    ]
+   ],
+   "ecriture": [
+    [
+     "164",
+     "Capital remboursé",
+     "500,00",
+     ""
+    ],
+    [
+     "661",
+     "Intérêts",
+     "60,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "560,00"
+    ]
+   ],
+   "note": "Quand : à chaque prélèvement. Classez la ligne en deux parts : « Compte » 164 et « Compte » 661, puis validez."
+  },
+  {
+   "t": "La banque prélève 12 € de frais, sans facture",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Pièce",
+     "Opération bancaire"
+    ]
+   ],
+   "ecriture": [
+    [
+     "627",
+     "Frais bancaires",
+     "12,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "12,00"
+    ]
+   ],
+   "note": "Quand : la ligne est sur le relevé ; classez-la sur « Compte » 627. Avec une facture, saisissez une charge : PILIQI écrit seul."
+  },
+  {
+   "t": "Vous déposez 400 € d’espèces à la banque",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Pièce",
+     "Opération bancaire"
+    ]
+   ],
+   "ecriture": [
+    [
+     "512",
+     "Banque",
+     "400,00",
+     ""
+    ],
+    [
+     "530",
+     "Caisse",
+     "",
+     "400,00"
+    ]
+   ],
+   "note": "Quand : le dépôt apparaît sur le relevé. Classez la ligne sur « Compte » 530, puis validez le brouillard."
+  },
+  {
+   "t": "Vous remettez 450 € de chèques à la banque",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Vers",
+     "Compte 5112"
+    ]
+   ],
+   "ecriture": [
+    [
+     "512",
+     "Banque",
+     "450,00",
+     ""
+    ],
+    [
+     "5112",
+     "Chèques à encaisser",
+     "",
+     "450,00"
+    ]
+   ],
+   "note": "Quand : la remise paraît sur le relevé. Les chèques sont déjà notés comme reçus : ne les classez pas en vente."
+  },
+  {
+   "t": "Vous payez la TVA du mois",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Vers",
+     "Déclaration de TVA"
+    ]
+   ],
+   "ecriture": [
+    [
+     "44551",
+     "TVA à payer",
+     "7 805,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "7 805,00"
+    ]
+   ],
+   "note": "Quand : le prélèvement des impôts passe. Classez seulement la ligne : la TVA due est déjà écrite depuis la déclaration notée."
+  },
+  {
+   "t": "Vous payez un acompte d’impôt sur les sociétés de 2 850 €",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Vers",
+     "Compte 444"
+    ]
+   ],
+   "ecriture": [
+    [
+     "444",
+     "Impôt sur les bénéfices, avance",
+     "2 850,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "2 850,00"
+    ]
+   ],
+   "note": "Quand : le paiement passe. Le solde de mai se classe aussi sur 444, jamais sur 695."
+  },
+  {
+   "t": "L’impôt sur les sociétés de l’année : 37 887 €",
+   "champs": [
+    [
+     "Journal",
+     "IN · Inventaire"
+    ],
+    [
+     "Date",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "695",
+     "Impôt sur les bénéfices",
+     "37 887,00",
+     ""
+    ],
+    [
+     "444",
+     "Impôt dû à l’État",
+     "",
+     "37 887,00"
+    ]
+   ],
+   "note": "Quand : à la clôture, en dernier, avant « Arrêter les comptes ». PILIQI la propose dans « Travaux d’inventaire » : vous la validez."
+  },
+  {
+   "t": "L’avis de CFE : 2 940 €",
+   "champs": [
+    [
+     "Journal",
+     "CH · Charges"
+    ],
+    [
+     "Type de charge",
+     "Impôts et taxes"
+    ]
+   ],
+   "ecriture": [
+    [
+     "635",
+     "Impôts et taxes",
+     "2 940,00",
+     ""
+    ],
+    [
+     "401",
+     "Service des impôts",
+     "",
+     "2 940,00"
+    ]
+   ],
+   "note": "Quand : l’avis arrive. Saisissez une charge, sans TVA : PILIQI passe l’écriture."
+  },
+  {
+   "t": "La paie de novembre (2 salariés)",
+   "champs": [
+    [
+     "Journal",
+     "OD · Opérations diverses"
+    ],
+    [
+     "Pièce",
+     "Le journal de paie"
+    ]
+   ],
+   "ecriture": [
+    [
+     "641",
+     "Salaires bruts",
+     "4 300,00",
+     ""
+    ],
+    [
+     "645",
+     "Cotisations de l’employeur",
+     "817,00",
+     ""
+    ],
+    [
+     "421",
+     "Net à payer aux salariés",
+     "",
+     "3 281,00"
+    ],
+    [
+     "431",
+     "Dû à l’Urssaf",
+     "",
+     "1 315,80"
+    ],
+    [
+     "437",
+     "Dû à la retraite et à la prévoyance",
+     "",
+     "447,20"
+    ],
+    [
+     "4421",
+     "Impôt prélevé à la source",
+     "",
+     "73,00"
+    ]
+   ],
+   "note": "Quand : à la fin du mois, à saisir d’après le journal de paie. PILIQI ne la passe pas."
+  },
+  {
+   "t": "Vous virez les salaires nets : 3 281 €",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Vers",
+     "Compte 421"
+    ]
+   ],
+   "ecriture": [
+    [
+     "421",
+     "Net payé aux salariés",
+     "3 281,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "3 281,00"
+    ]
+   ],
+   "note": "Quand : le virement passe. Classez la ligne sur « Compte » 421, jamais sur 641 : le salaire compterait deux fois."
+  },
+  {
+   "t": "Les organismes prélèvent les cotisations et l’impôt des salariés : 1 836 €",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Vers",
+     "Compte 431, 437 et 4421"
+    ]
+   ],
+   "ecriture": [
+    [
+     "431",
+     "Urssaf",
+     "1 315,80",
+     ""
+    ],
+    [
+     "437",
+     "Retraite et prévoyance",
+     "447,20",
+     ""
+    ],
+    [
+     "4421",
+     "Impôt prélevé à la source",
+     "73,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "1 836,00"
+    ]
+   ],
+   "note": "Quand : les prélèvements passent, souvent en trois lignes. Classez chaque ligne sur son compte."
+  },
+  {
+   "t": "Vous achetez une imprimante 1 548 € TTC",
+   "champs": [
+    [
+     "Journal",
+     "CH · Charges"
+    ],
+    [
+     "Case de la charge",
+     "« Immobilisation » cochée"
+    ]
+   ],
+   "ecriture": [
+    [
+     "2183",
+     "Matériel informatique",
+     "1 290,00",
+     ""
+    ],
+    [
+     "44562",
+     "TVA à récupérer sur le matériel",
+     "258,00",
+     ""
+    ],
+    [
+     "404",
+     "Fournisseur du matériel",
+     "",
+     "1 548,00"
+    ]
+   ],
+   "note": "Quand : la charge est validée. PILIQI passe l’écriture : ne la saisissez pas."
+  },
+  {
+   "t": "L’amortissement de l’année d’un serveur",
+   "champs": [
+    [
+     "Journal",
+     "IN · Inventaire"
+    ],
+    [
+     "Date",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6811",
+     "Perte de valeur de l’année",
+     "1 300,00",
+     ""
+    ],
+    [
+     "28183",
+     "Valeur déjà perdue du matériel",
+     "",
+     "1 300,00"
+    ]
+   ],
+   "note": "Quand : à la clôture. L’amortissement est la perte de valeur d’un bien : PILIQI le propose, vous validez."
+  },
+  {
+   "t": "Le stock de marchandises en fin d’année",
+   "champs": [
+    [
+     "Journal",
+     "IN · Inventaire"
+    ],
+    [
+     "Date",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6037",
+     "Ancien stock retiré",
+     "51 200,00",
+     ""
+    ],
+    [
+     "37",
+     "Ancien stock retiré",
+     "",
+     "51 200,00"
+    ],
+    [
+     "37",
+     "Stock compté à la fin",
+     "52 900,00",
+     ""
+    ],
+    [
+     "6037",
+     "Stock compté à la fin",
+     "",
+     "52 900,00"
+    ]
+   ],
+   "note": "Quand : à la clôture, après le comptage. PILIQI la propose si vous revendez des articles ; vous la validez. Elle ne s’extourne jamais."
+  },
+  {
+   "t": "La facture des honoraires de décembre n’est pas arrivée",
+   "champs": [
+    [
+     "Journal",
+     "IN · Inventaire"
+    ],
+    [
+     "Date",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6226",
+     "Honoraires de décembre",
+     "1 100,00",
+     ""
+    ],
+    [
+     "44586",
+     "TVA sur la facture attendue",
+     "220,00",
+     ""
+    ],
+    [
+     "408",
+     "Facture à recevoir",
+     "",
+     "1 320,00"
+    ]
+   ],
+   "note": "Quand : à la clôture, pour une dépense de l’année sans facture. À saisir vous-même, puis à extourner au 01/01/2028."
+  },
+  {
+   "t": "Un logiciel payé en décembre sert l’an prochain",
+   "champs": [
+    [
+     "Journal",
+     "IN · Inventaire"
+    ],
+    [
+     "Date",
+     "31/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "486",
+     "Charge payée d’avance",
+     "1 336,00",
+     ""
+    ],
+    [
+     "6511",
+     "Abonnements et logiciels",
+     "",
+     "1 336,00"
+    ]
+   ],
+   "note": "Quand : à la clôture, pour la part de l’an prochain (charge constatée d’avance). À saisir vous-même, puis à extourner au 01/01/2028."
+  },
+  {
+   "t": "Les associés partagent un bénéfice de 18 000 € (capital de 10 000 €)",
+   "champs": [
+    [
+     "Journal",
+     "OD · Opérations diverses"
+    ],
+    [
+     "Pièce",
+     "La décision des associés"
+    ]
+   ],
+   "ecriture": [
+    [
+     "120",
+     "Bénéfice partagé",
+     "18 000,00",
+     ""
+    ],
+    [
+     "1061",
+     "Réserve légale (5 % du bénéfice)",
+     "",
+     "900,00"
+    ],
+    [
+     "1068",
+     "Autres réserves",
+     "",
+     "7 100,00"
+    ],
+    [
+     "457",
+     "Dividendes à payer",
+     "",
+     "10 000,00"
+    ]
+   ],
+   "note": "Quand : à la date de la décision. La réserve légale est obligatoire jusqu’à 10 % du capital. « Saisir au brouillard » dans « Associés et dividendes », puis validez."
+  },
+  {
+   "t": "Vous versez un dividende de 10 000 €, dont 2 000 € retenus (chiffres d’exemple)",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Première part",
+     "Compte 457 : 10 000,00"
+    ],
+    [
+     "Deuxième part",
+     "Compte 4423 : − 2 000,00"
+    ]
+   ],
+   "ecriture": [
+    [
+     "457",
+     "Dividendes à payer",
+     "10 000,00",
+     ""
+    ],
+    [
+     "4423",
+     "Retenues dues à l’État",
+     "",
+     "2 000,00"
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "8 000,00"
+    ]
+   ],
+   "note": "Quand : le virement de 8 000 € passe. Classez cette ligne, sans rien saisir en plus. Les vraies retenues sont celles de votre 2777, payée ensuite sur 4423."
+  },
+  {
+   "t": "Entreprise individuelle : vous retirez 800 € pour vous",
+   "champs": [
+    [
+     "Journal",
+     "BQ01 · Banque"
+    ],
+    [
+     "Vers",
+     "Compte 108"
+    ]
+   ],
+   "ecriture": [
+    [
+     "108",
+     "Compte de l’exploitant",
+     "800,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "",
+     "800,00"
+    ]
+   ],
+   "note": "Ce n’est ni un salaire (641) ni un prêt d’associé (4551). Si vous apportez de l’argent, c’est l’inverse."
+  },
+  {
+   "t": "Le 1er janvier : annuler une écriture à cheval",
+   "champs": [
+    [
+     "Geste",
+     "« Extourner » l’écriture 408 de décembre"
+    ],
+    [
+     "Date de l’extourne",
+     "01/01/2028"
+    ]
+   ],
+   "ecriture": [
+    [
+     "408",
+     "Facture à recevoir",
+     "1 320,00",
+     ""
+    ],
+    [
+     "6226",
+     "Honoraires",
+     "",
+     "1 100,00"
+    ],
+    [
+     "44586",
+     "TVA sur la facture attendue",
+     "",
+     "220,00"
+    ]
+   ],
+   "note": "Même geste pour 418, 486 et 487. Sans lui, la dépense ou la vente compte deux fois."
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Ce que PILIQI écrit de lui-même",
+   "tete": [
+    "Opération",
+    "Vous faites"
+   ],
+   "lignes": [
+    [
+     "Vente, avoir, encaissement d’une facture client",
+     "Rien à saisir"
+    ],
+    [
+     "Clôture du jour de la caisse",
+     "Rien à saisir"
+    ],
+    [
+     "Facture d’achat validée",
+     "Rien à saisir"
+    ],
+    [
+     "Charge validée",
+     "Rien à saisir"
+    ],
+    [
+     "Déclaration de TVA notée",
+     "Rien, sauf un brouillard à compléter s’il apparaît"
+    ],
+    [
+     "Ligne de banque reliée à un document",
+     "Classer la ligne dans « Banque »"
+    ]
+   ]
+  },
+  {
+   "t": "Quel « Compte » pour une ligne de banque sans document ?",
+   "tete": [
+    "La ligne du relevé",
+    "Compte"
+   ],
+   "lignes": [
+    [
+     "Salaires nets versés",
+     "421"
+    ],
+    [
+     "Urssaf (salariés)",
+     "431"
+    ],
+    [
+     "Retraite, prévoyance (salariés)",
+     "437"
+    ],
+    [
+     "Impôt des salariés, prélevé à la source",
+     "4421"
+    ],
+    [
+     "Acompte ou solde d’impôt sur les sociétés",
+     "444"
+    ],
+    [
+     "Remise de chèques déjà notés comme reçus",
+     "5112"
+    ],
+    [
+     "Virement d’un client déjà noté avec « Encaisser »",
+     "5116"
+    ],
+    [
+     "Titres-restaurant ou chèques-vacances remboursés",
+     "5117"
+    ],
+    [
+     "Dépôt d’espèces de la caisse",
+     "530"
+    ],
+    [
+     "Argent prêté par un associé, ou rendu",
+     "4551"
+    ],
+    [
+     "Prêt de la banque : capital · intérêts",
+     "164 · 661"
+    ],
+    [
+     "Frais de banque sans facture",
+     "627"
+    ],
+    [
+     "Entreprise individuelle : votre retrait ou votre apport",
+     "108"
+    ],
+    [
+     "Entreprise individuelle : vos propres cotisations sociales",
+     "646"
+    ]
+   ]
+  }
+ ],
+ "hors": [],
+ "suite": [
+  "Pour une écriture à la main, voir « Saisir une écriture ».",
+  "Une opération de banque se classe dans « Banque » : ne la saisissez pas en plus.",
+  "Un doute sur un compte ? Demandez à un comptable avant de valider."
+ ],
+ "regles": [
+  "CPT17",
+  "CPT26",
+  "CPT27",
+  "CPT39",
+  "CPT43",
+  "CPT46",
+  "CPT49",
+  "CPT52",
+  "CPT65",
+  "CCB30",
+  "CCB31",
+  "CCB33",
+  "CCB36",
+  "CCB40",
+  "MIS42",
+  "IPL48",
+  "CHT32",
+  "CHT38",
+  "MIS37",
+  "CCB38",
+  "CCB53",
+  "MIS44",
+  "CPT80"
+ ],
+ "ecrans": []
+}

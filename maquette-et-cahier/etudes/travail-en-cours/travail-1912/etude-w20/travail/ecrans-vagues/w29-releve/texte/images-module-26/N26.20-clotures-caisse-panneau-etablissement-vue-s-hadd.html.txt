@@ -1,0 +1,120 @@
+Clôtures de caisse · S. Haddad · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Clôtures de caisse » du panneau de l'établissement, vue par S. Haddad, propriétaire : la liste de l'établissement de la session, avec les gestes que ce compte a (ecrans.md l. 73).
+Ajout · même écran que pour le responsable de l'établissement : le menu de S. Haddad est celui de l'établissement de la session, et la liste en est lue sans rien montrer d'un autre établissement (ecrans.md l. 73).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Archives
+Clôturer la journée
+Journées Mois Exercices
+Aujourd'hui Ouverte Clôture automatique planifiée à minuit
+Clôtures 54 Dernière : 02/12/2027
+Ce mois-ci 5 635,63 € 2 journées clôturées
+Clôtures automatiques 11 Faites à minuit, sans personne
+Clôturée
+Toutes
+Par une personne
+Automatiquement
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Journée ↓
+Ventes ↕
+Avoirs ↕
+Total TTC ↕
+Encaissé ↕
+Clôturée par ↕
+Actions
+Z-MTR-2027-0258
+02/12/2027
+23 tickets
+0
+2 657,71 €
+2 657,71 €
+Automatique, à minuit
+Z-MTR-2027-0257
+01/12/2027
+20 tickets
+0
+2 977,92 €
+2 977,92 €
+H. Perrin
+Z-MTR-2027-0256
+30/11/2027
+21 tickets
+0
+1 976,01 €
+1 976,01 €
+H. Perrin
+Z-MTR-2027-0255
+29/11/2027
+4 tickets
+0
+1 430,71 €
+1 430,71 €
+Automatique, à minuit
+Z-MTR-2027-0254
+27/11/2027
+18 tickets
+0
+2 404,30 €
+2 522,34 €
+H. Perrin
+Z-MTR-2027-0253
+26/11/2027
+10 tickets
+0
+2 405,21 €
+2 577,41 €
+H. Perrin
+Affichage de 1 à 6 sur 6 résultats Total TTC : 105 993,81 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

@@ -1,0 +1,834 @@
+{
+ "partie": "09-exemples",
+ "entrees": [
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.1-charge-loyer",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.2-charge-electricite",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.3-charge-telephone",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.4-charge-honoraires",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.5-charge-gazole",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.6-charge-hotel",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.7-charge-fournitures",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.8-charge-sous-traitance",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.10-charge-cadeaux",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:E13.2-fin-du-lien",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 28,
+   "libelle": "Mettre fin au lien",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:E13.2-declarer-un-autre-expert-comptable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 29,
+   "libelle": "Déclarer un autre expert-comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.6-comptabilite-tenue-dans-piliqi",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 20,
+   "libelle": "Comptabilité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable",
+   "candidats_hors": [
+    "03:E3.5-menu-de-la-societe-version-des-regles",
+    "03:E3.8-a-faire-franchise-documents-et-versions",
+    "03:E3.8-a-faire-regimes-et-exercice",
+    "03:N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+    "05:N5.9-carte-achats-a-verifier"
+   ],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.1-charge-loyer",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.2-charge-electricite",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.3-charge-telephone",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.4-charge-honoraires",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.5-charge-gazole",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.6-charge-hotel",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.7-charge-fournitures",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.8-charge-sous-traitance",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.10-charge-cadeaux",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.6-comptabilite-tenue-dans-piliqi",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "index": 20,
+   "libelle": "Comptabilité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.2-089-a-faire",
+   "candidats_hors": [
+    "15:E15.7-075-mon-cabinet",
+    "18:F18.9-E15.7-075-mon-cabinet",
+    "24:E24.2-societe-suspendue-par-l-editeur",
+    "24:E24.2-societe-suspendue-pour-impaye-proprietaire",
+    "24:E24.3-societe-resiliee-factures-et-reactivation"
+   ],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "raison": "W20 : écran dessiné (E251, W20o)",
+   "w20": "W20o",
+   "page": "X9.8-facture-recue-sous-traitance",
+   "index": 4,
+   "libelle": "RR Rennes · Rénovation MOBILE EXPRESS · RRN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 32,
+   "libelle": "Nouvelle facture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+   "candidats_hors": [
+    "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 33,
+   "libelle": "Nouveau devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "X9.0-factures-recues-exemples",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 34,
+   "libelle": "Facture d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 44,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 45,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+   "candidats_hors": [
+    "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 46,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+   "candidats_hors": [
+    "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 47,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "X9.0-factures-recues-exemples",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 48,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "X9.0-factures-recues-exemples",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 49,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "candidats_hors": [
+    "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 50,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 54,
+   "libelle": "TK-RRN-2027-008192",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 55,
+   "libelle": "TK-RRN-2027-008191",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 56,
+   "libelle": "TK-RRN-2027-008190",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 57,
+   "libelle": "TK-RRN-2027-008189",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 58,
+   "libelle": "TK-RRN-2027-008188",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 59,
+   "libelle": "TK-RRN-2027-008187",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 61,
+   "libelle": "FAC-RRN-2027-000391",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 62,
+   "libelle": "Voir les factures à encaisser",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "candidats_hors": [
+    "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 63,
+   "libelle": "Produits en stock bas",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "candidats_hors": [
+    "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 64,
+   "libelle": "Carte microSD 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.1-charge-loyer",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.2-charge-electricite",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.3-charge-telephone",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.4-charge-honoraires",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.5-charge-gazole",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.6-charge-hotel",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.7-charge-fournitures",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.8-charge-sous-traitance",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.10-charge-cadeaux",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "raison": "W20 suite : écran dessiné (E251, W20o)",
+   "w20": "suite",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 4,
+   "libelle": "RR Rennes · Rénovation MOBILE EXPRESS · RRN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:N8.10-attestation-de-l-etablissement",
+   "raison": "W20 manuel : carte « L'attestation d'assurance de l'établissement finit le 31/12 » : l'attestation de l'établissement, comme la carte équivalente de E8.10-tableau-de-bord-chantiers ; même côté société (propriétaire au lieu du responsable, même établissement Rennes)",
+   "w20": "manuel",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 43,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:N8.6-retenues-a-encaisser",
+   "raison": "W20 manuel : carte « Retenues à encaisser » : la liste des retenues à encaisser de l'établissement ; même côté société (propriétaire au lieu du responsable)",
+   "w20": "manuel",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 60,
+   "libelle": "Voir les retenues",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "W20 manuel : « Déconnexion » : la page de connexion de PILIQI",
+   "w20": "manuel",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 35,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.1-charge-loyer",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.10-charge-cadeaux",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.2-charge-electricite",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.3-charge-telephone",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.4-charge-honoraires",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-fenetre-piece-charge-apercu-piece-detail-charge (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.5-charge-gazole",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.6-charge-hotel",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.7-charge-fournitures",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.8-charge-sous-traitance",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « L’inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour le propriétaire de SARL Troc Multimédia, du même côté que S. Haddad (cabinets.md l. 73).",
+   "w20": "W25-agents",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "w16": "nouveau",
+   "cible_hors": "13:E13.2-inviter-votre-expert-comptable",
+   "au_plus_proche": true
+  }
+ ]
+}

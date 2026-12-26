@@ -1,0 +1,91 @@
+Tel qu'il est · D121
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 11/01/2027 CD PR IB SV ML
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Lettre de mission
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Honoraires 890 € HT par mois (comptabilité, paie, juridique)
+Lettre 2027 Signée le 12/01/2027
+Lettre de mission 2028
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+Le client En attente
+En clair Nouveauté 2028 : pilotage de la facturation électronique et du e-reporting, obligatoires pour les PME depuis le 1er septembre 2027. Honoraires inchangés.
+Temps passé en 2027
+118,5 h sur 142 h budgétées
+IB Inès B. 68,7 h
+SV Sarah V. 20,1 h
+PR Paul R. 19 h
+CD Claire D. 5,9 h
+ML Marc L. 4,7 h
+Interne au cabinet : le client ne voit pas le temps passé.
+Honoraires facturés
+11 factures de 890 € HT, prélevées le 25 du mois : 9 790 € HT depuis janvier.
+Facture
+Mois
+Montant HT
+CE-2027-11-0427
+novembre
+890,00 €
+Payée
+CE-2027-10-0427
+octobre
+890,00 €
+Payée
+CE-2027-09-0427
+septembre
+890,00 €
+Payée
+CE-2027-08-0427
+août
+890,00 €
+Payée

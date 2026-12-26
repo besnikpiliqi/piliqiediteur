@@ -1,0 +1,325 @@
+{
+ "lot": "W22",
+ "ecrans": [
+  {
+   "id": "W22-1",
+   "ecran": "Onglet « Modèles d'écritures » des méthodes du cabinet : le tableau des modèles, leurs gestes, états vide, rempli et après « Désactiver ».",
+   "page_nouvelle": "N16.7-modeles-d-ecritures",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-plan-standard-du-cabinet",
+    "chemin": "images-module-16/N16.7-plan-standard-du-cabinet.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Modèles d'écritures",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 17, l. 22, l. 23 et l. 25 ; equipe-du-cabinet.md l. 52",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-2",
+   "ecran": "Fenêtre « Modèle d'écriture » : nom, libellé, journal, lignes (compte, sens, libellé, montant fixe, à saisir ou équilibre), totaux des montants fixes, refus.",
+   "page_nouvelle": "N16.7-fenetre-modele-d-ecriture",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-modeles-d-ecritures",
+    "chemin": "images-module-16/N16.7-modeles-d-ecritures.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Nouveau modèle",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 20 et l. 23",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-3",
+   "ecran": "Onglet « Règles d'affectation » : règles du cabinet rangées, gestes de rang, bloc en lecture des règles des dossiers.",
+   "page_nouvelle": "N16.7-regles-d-affectation",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-plan-standard-du-cabinet",
+    "chemin": "images-module-16/N16.7-plan-standard-du-cabinet.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Règles d'affectation",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 27 à 31",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-4",
+   "ecran": "Fenêtre « Règle d'affectation du cabinet » : conditions, compte proposé sans compte de tiers, refus.",
+   "page_nouvelle": "N16.7-fenetre-regle-d-affectation",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-regles-d-affectation",
+    "chemin": "images-module-16/N16.7-regles-d-affectation.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Nouvelle règle",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 20, l. 27 et l. 28",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-5",
+   "ecran": "Onglet « Cycles de révision » : seuils du cabinet et tableau des cycles, états de départ, avec un cycle Caisse, après « Désactiver ».",
+   "page_nouvelle": "N16.7-cycles-de-revision",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-plan-standard-du-cabinet",
+    "chemin": "images-module-16/N16.7-plan-standard-du-cabinet.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Cycles de révision",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 33 à 36",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-6",
+   "ecran": "Fenêtre « Cycle de révision » : nom, racines, programme de travail, contrôles de PILIQI rangés dans le cycle, refus.",
+   "page_nouvelle": "N16.7-fenetre-cycle-de-revision",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-cycles-de-revision",
+    "chemin": "images-module-16/N16.7-cycles-de-revision.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Nouveau cycle",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 34 et l. 35",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-7",
+   "ecran": "Fenêtre « Seuils de la révision » : pourcentage de la revue analytique et bases du seuil de signification.",
+   "page_nouvelle": "N16.7-fenetre-seuils-de-revision",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-cycles-de-revision",
+    "chemin": "images-module-16/N16.7-cycles-de-revision.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Changer les seuils",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 36",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-8",
+   "ecran": "Onglet « Lettres de mission » : tableau des modèles de lettres, états vide, rempli et après « Désactiver ».",
+   "page_nouvelle": "N16.7-modeles-de-lettres-de-mission",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-plan-standard-du-cabinet",
+    "chemin": "images-module-16/N16.7-plan-standard-du-cabinet.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Lettres de mission",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 57 à 59",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-9",
+   "ecran": "Page « Modèle de lettre de mission » : nom, textes communs, bloc par type de mission avec sa case, ce que PILIQI remplit.",
+   "page_nouvelle": "N16.7-modele-de-lettre-de-mission",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.7-modeles-de-lettres-de-mission",
+    "chemin": "images-module-16/N16.7-modeles-de-lettres-de-mission.html",
+    "compte": "propriétaire du cabinet (Claire D.)",
+    "libelle": "Nouveau modèle",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 57 à 59",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-10",
+   "ecran": "Fenêtre « Écriture depuis un modèle » dans « Écritures » d'un dossier : modèle, date, journal, libellé, montants à saisir, ligne d'équilibre.",
+   "page_nouvelle": "N16.11-fenetre-ecriture-depuis-un-modele",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "R16.5-ecritures-brouillards",
+    "chemin": "images-module-16/R16.5-ecritures-brouillards.html",
+    "compte": "assistante (Sarah V.)",
+    "libelle": "Depuis un modèle",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 24",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-11",
+   "ecran": "Page « Règles du dossier » dans « Banque » : règles du dossier, règles du cabinet en lecture, vue du chef de mission et de la collaboratrice.",
+   "page_nouvelle": "N16.12-regles-du-dossier",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "R16.4-banque-tenue-par-mon-cabinet",
+    "chemin": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html",
+    "compte": "chef de mission (Paul R.)",
+    "libelle": "Règles de ce dossier",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 29 et l. 31",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-12",
+   "ecran": "Fenêtre « Règle du dossier » : conditions, compte proposé avec compte de tiers permis, préremplie depuis une opération.",
+   "page_nouvelle": "N16.12-fenetre-regle-du-dossier",
+   "dossier": "images-module-16",
+   "depart": {
+    "page": "N16.12-regles-du-dossier",
+    "chemin": "images-module-16/N16.12-regles-du-dossier.html",
+    "compte": "chef de mission (Paul R.)",
+    "libelle": "Nouvelle règle",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 27, l. 28 et l. 31",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-13",
+   "ecran": "Feuille maîtresse d'un cycle de révision : lignes, contrôles, diligences, points en suspens, conclusion, visas, dans ses états.",
+   "page_nouvelle": "N17.13-feuille-maitresse-d-un-cycle",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "R17.2-revision-cycles-et-visas",
+    "chemin": "images-module-17/R17.2-revision-cycles-et-visas.html",
+    "compte": "chef de mission (Paul R.)",
+    "libelle": "Ouvrir la feuille",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 42 à 47",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-14",
+   "ecran": "Fenêtre « Justifier une ligne » de la feuille maîtresse.",
+   "page_nouvelle": "N17.13-fenetre-justifier-une-ligne",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "N17.13-feuille-maitresse-d-un-cycle",
+    "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle.html",
+    "compte": "chef de mission (Paul R.)",
+    "libelle": "Justifier",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 44 et l. 46",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-15",
+   "ecran": "Fenêtre « Viser la feuille » aux niveaux 1 et 2.",
+   "page_nouvelle": "N17.13-fenetre-viser-la-feuille",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "N17.13-feuille-maitresse-d-un-cycle-prete",
+    "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-prete.html",
+    "compte": "collaboratrice comptable (Inès B.)",
+    "libelle": "Viser au niveau 1",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 49 à 51",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-16",
+   "ecran": "Fenêtre « Rouvrir la feuille » avec motif.",
+   "page_nouvelle": "N17.13-fenetre-rouvrir-la-feuille",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+    "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2.html",
+    "compte": "chef de mission (Paul R.)",
+    "libelle": "Rouvrir",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 52 et l. 53",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-17",
+   "ecran": "Fenêtre « Seuil de signification » de l'exercice : bases, proposition, montant retenu, motif.",
+   "page_nouvelle": "N17.14-fenetre-seuil-de-signification",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "R17.2-revision-cycles-et-visas",
+    "chemin": "images-module-17/R17.2-revision-cycles-et-visas.html",
+    "compte": "chef de mission (Paul R.)",
+    "libelle": "Fixer le seuil",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 39 et l. 40",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-18",
+   "ecran": "Fenêtre « Viser la révision au niveau 3 » : feuilles et visas de niveau 2, note de synthèse.",
+   "page_nouvelle": "N17.15-fenetre-viser-la-revision-niveau-3",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "N17.1-cloture-etape-4-revision-visee",
+    "chemin": "images-module-17/N17.1-cloture-etape-4-revision-visee.html",
+    "compte": "signataire (Claire D.)",
+    "libelle": "Viser au niveau 3",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 49 et l. 54 ; equipe-du-cabinet.md l. 28",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-19",
+   "ecran": "Fenêtre « Préparer la lettre de mission » : modèle actif, missions, nouvelle version.",
+   "page_nouvelle": "N17.16-fenetre-preparer-la-lettre-de-mission",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "N17.6-lettre-de-mission-modele-et-rubriques",
+    "chemin": "images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html",
+    "compte": "signataire (Claire D.)",
+    "libelle": "Repartir du modèle",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 60 et l. 61",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W22-20",
+   "ecran": "Révision de l'exercice 2027 lue par la société dans « Mon cabinet » : feuilles, soldes, variations, états, visas, questions ; jamais les notes internes.",
+   "page_nouvelle": "N17.17-revision-vue-par-la-societe",
+   "dossier": "images-module-17",
+   "depart": {
+    "page": "F17.22-F15.6-098-poser-une-question",
+    "chemin": "images-module-17/F17.22-F15.6-098-poser-une-question.html",
+    "compte": "propriétaire de la société (J. Morel)",
+    "libelle": "Contrôles",
+    "menu": "contenu"
+   },
+   "raison": "methodes-du-cabinet.md l. 55",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+« À faire » : 16 factures sur 20
+Annotation de maquette · ne se code pas
+Nouvel écran · « À faire » de SARL Hôtel des Tilleuls le 24/11/2027 : 16 factures sur 20 ; état “alerte à 80 %”
+Ajout · nouvel écran : « À faire » de SARL Hôtel des Tilleuls le 24/11/2027 : 16 factures sur 20 ; état « alerte à 80 % » (abonnements-formules.md l. 33 ; QM172)
+Ajout · une seule carte par seuil et par mois, pour le propriétaire et les comptes qui lisent l'abonnement (abonnements-formules.md l. 33)
+Ajout · bouton « Prendre plus de factures » (abonnements-formules.md l. 33 ; QM172)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls
+HO HOTEL DES TILLEULS SIREN 002 233 443
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+HOTEL DES TILLEULS
+SR
+Bonjour S. Renaud
+Propriétaire de HOTEL DES TILLEULS
+Déconnexion
+À faire
+Pour information
+Abonnement · 16 factures sur les 20 de votre forfait ce mois-ci.
+Au-delà, 0,30 € HT la facture.
+Voir mon abonnement Prendre plus de factures

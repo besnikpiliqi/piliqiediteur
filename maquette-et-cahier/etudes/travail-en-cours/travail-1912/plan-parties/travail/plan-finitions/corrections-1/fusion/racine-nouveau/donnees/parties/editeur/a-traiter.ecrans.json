@@ -1,0 +1,706 @@
+{
+ "partie": "editeur/a-traiter",
+ "ecrans": [
+  {
+   "code": "N25.21",
+   "galerie": "N25.21",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.21-geste-formule-propre-en-attente.html",
+     "titre": "Geste à deux : formule propre, en attente, vu par le second opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html",
+     "titre": "Geste à deux : formule propre, refus pour l’opérateur qui l’a préparé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Écrire une formule propre",
+     "Le geste",
+     "Ce que l’opérateur a saisi",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Le gesteActionÉcrire une formule propre à une sociétéSociétéSAS Logistique Rivage · 7d2e51a8-4c39…Préparé parOpérateur APréparé le03/12/2027",
+     "Ce que l’opérateur a saisiFormule de baseÉtendue · chaque moisNombre de factures par mois du devis800Prix mensuel HT de la formule190,00 €Ét",
+     "Ce qui va changerAvantFormule Étendue publique : au plus 490 factures en plus par mois (510 par mois) ; chaque facture au-delà, 0,30 € HT.Ap"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Approuver",
+     "sorte": "mène à",
+     "cible": "N25.7 · Geste à deux : approuvé et fait",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-geste-formule-propre-en-attente.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-geste-formule-propre-en-attente.html"
+    },
+    {
+     "libelle": "Retirer ma préparation",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.7",
+   "galerie": "N25.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.7-a-traiter-gestes-a-approuver.html",
+     "titre": "À traiter : gestes à approuver",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-approuve.html",
+     "titre": "Geste à deux : approuvé et fait",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-en-attente.html",
+     "titre": "Geste à deux : en attente, vu par le second opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-expire.html",
+     "titre": "Geste à deux : expiré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-premier-operateur.html",
+     "titre": "Geste à deux : vu par l’opérateur qui l’a préparé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-refus-premier.html",
+     "titre": "Geste à deux : refus du serveur au premier opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-refuse.html",
+     "titre": "Geste à deux : refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-situation-changee.html",
+     "titre": "Geste à deux : refusé par le contrôle",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-un-seul-operateur.html",
+     "titre": "Geste à deux : un seul opérateur actif",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "À traiter",
+     "Révoquer une société",
+     "Le geste",
+     "Ce que l’opérateur a saisi",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Geste",
+       "Société",
+       "Préparé par",
+       "Il y a",
+       "Expire à",
+       ""
+      ],
+      "exemple": [
+       "Révoquer une société",
+       "SARL Delta Services",
+       "Opérateur A",
+       "il y a 35 min",
+       "04/12/2027 09:30",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Le gesteActionRévoquer une société qui a pris le SIREN d’un autreSociétéSARL Delta Services · 3f6b9388-1b34…Préparé parOpérateur APréparé le",
+     "Ce que l’opérateur a saisiSociété à révoquerSARL Delta Services · SIREN 008 250 771Code de révocationSaisi le 18/11/2027 · valable 30 joursJ",
+     "Ce qui va changerAvantSociété validée.AprèsSociété révoquée : lecture seule, documents gardés pendant leur durée légale ; « Réactiver » ne s"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Approuver",
+     "sorte": "affiche",
+     "cible": "N25.7 · Geste à deux : approuvé et fait",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.7-geste-en-attente.html"
+    },
+    {
+     "libelle": "Codes saisis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Demandes transmises",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Gestes à approuver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Ouvertures demandées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N25.7 · Geste à deux : en attente, vu par le second opérateur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "affiche",
+     "cible": "N25.7 · Geste à deux : refusé",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.7-geste-en-attente.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Retirer ma préparation",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.7-geste-premier-operateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.8",
+   "galerie": "N25.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liste-des-procedures.html",
+     "titre": "Les procédures de l’éditeur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-annuler-une-cession-refus.html",
+     "titre": "Annuler une cession : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-annuler-une-cession.html",
+     "titre": "Annuler une cession",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-changer-la-fin-d-exercice-refus.html",
+     "titre": "Changer légalement la fin de l’exercice : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-changer-la-fin-d-exercice.html",
+     "titre": "Changer légalement la fin de l’exercice",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-charger-un-referentiel-refus.html",
+     "titre": "Charger un référentiel du site : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-charger-un-referentiel.html",
+     "titre": "Charger un référentiel du site",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-clore-une-inscription-refus.html",
+     "titre": "Clore une inscription : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-clore-une-inscription.html",
+     "titre": "Clore une inscription",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-controler-le-code-d-activite-refus.html",
+     "titre": "Contrôler le type et le code d’activité : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-controler-le-code-d-activite.html",
+     "titre": "Contrôler le type et le code d’activité",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-corriger-le-territoire-refus.html",
+     "titre": "Corriger le territoire d’un établissement sans document : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-corriger-le-territoire.html",
+     "titre": "Corriger le territoire d’un établissement sans document",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-corriger-un-siren-refus.html",
+     "titre": "Corriger un SIREN : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-corriger-un-siren.html",
+     "titre": "Corriger un SIREN",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-envoyer-un-courrier-refus.html",
+     "titre": "Envoyer un nouveau courrier : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-envoyer-un-courrier.html",
+     "titre": "Envoyer un nouveau courrier",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-examiner-les-pieces-refus.html",
+     "titre": "Examiner les pièces déposées : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-examiner-les-pieces.html",
+     "titre": "Examiner les pièces déposées",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-examiner-un-siren-refus.html",
+     "titre": "Examiner un SIREN : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-examiner-un-siren.html",
+     "titre": "Examiner un SIREN",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liberer-le-siret-d-un-etablissement-refus.html",
+     "titre": "Libérer le SIRET d’un établissement fermé pour cessation : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liberer-le-siret-d-un-etablissement.html",
+     "titre": "Libérer le SIRET d’un établissement fermé pour cessation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liberer-un-siret-saisi-par-erreur-refus.html",
+     "titre": "Libérer un SIRET saisi par erreur : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liberer-un-siret-saisi-par-erreur.html",
+     "titre": "Libérer un SIRET saisi par erreur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-ordre-des-experts-comptables-refus.html",
+     "titre": "Vérifier l’inscription d’un cabinet à l’Ordre : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-ordre-des-experts-comptables.html",
+     "titre": "Vérifier l’inscription d’un cabinet à l’Ordre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-retirer-un-ticket-z-non-signe-refus.html",
+     "titre": "Retirer un ticket Z non signé : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-retirer-un-ticket-z-non-signe.html",
+     "titre": "Retirer un ticket Z non signé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-revoquer-une-societe-refus.html",
+     "titre": "Révoquer une société qui a pris le SIREN d’un autre : refus",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.8-revoquer-une-societe.html",
+     "titre": "Révoquer une société qui a pris le SIREN d’un autre",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Procédures",
+     "Annuler une cession",
+     "Société visée",
+     "Ce que vous saisissez",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société",
+     "Autres refus de cette procédure",
+     "Changer légalement la fin de l’exercice",
+     "Charger un référentiel du site",
+     "Clore une inscription",
+     "Contrôler le type et le code d’activité",
+     "Corriger le territoire d’un établissement sans document",
+     "Corriger un SIREN",
+     "Envoyer un nouveau courrier",
+     "Examiner les pièces déposées",
+     "Examiner un SIREN",
+     "Libérer le SIRET d’un établissement fermé pour cessation",
+     "Libérer un SIRET saisi par erreur",
+     "Vérifier l’inscription d’un cabinet à l’Ordre",
+     "Retirer un ticket Z non signé",
+     "Révoquer une société qui a pris le SIREN d’un autre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Procédure",
+       "Opérateurs",
+       "Sociétés touchées",
+       ""
+      ],
+      "exemple": [
+       "Clore une inscription",
+       "Un opérateur",
+       "Une société",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Société viséeSociétéSAS Mobile ExpressSIREN005 569 900Identifiant3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459ÉtablissementLyon · Les Halles (LYO)",
+     "Ce que vous saisissezÉtablissementLyon · Les Halles (LYO)JustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; do",
+     "Ce qui va changerAvantÉtablissement cédé le 20/11/2027 ; stock sorti.AprèsCession annulée.",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Une opération a suivi la cession dans cet ét",
+     "Société viséeSociétéSAS Mobile ExpressSIREN005 569 900Identifiant3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459",
+     "Ce que vous saisissezNouvelle fin d’exercice30/06/2028Date de la décision15/11/2027OrganeAssemblée générale extraordinaireExpert-comptable c",
+     "Ce qui va changerAvantFin d’exercice : 31/12.AprèsFin d’exercice : 30/06/2028 ; l’exercice en cours devient plus long.",
+     "Ce que vous saisissezFichiernomenclature-naf-2025.csvSourceFichier de l’INSEEDate de lecture03/12/2027JustificationCourrier recommandé reven",
+     "Ce qui va changerAvantRéférentiel du 15/06/2027.AprèsRéférentiel du 03/12/2027 ; les lignes déjà utilisées gardent leur valeur.",
+     "Société viséeSociétéSARL Atelier NordSIREN004 118 220Identifiant3f6b36bb-1b31-43da-a9e6-5c0a1d8638bd",
+     "Ce que vous saisissezMotifType d’activité choisi par erreurListe fermée : « Refusée » ou « Type d’activité choisi par erreur ».Justification",
+     "Ce qui va changerAvantInscription en attente de son code ; SIREN gardé.AprèsInscription close ; SIREN libéré ; adresse du propriétaire plus ",
+     "Société viséeSociétéCabinet ExempleSIREN009 900 119Identifiant3f6af8dd-1b2f-43d8-a9e4-5c0a1d83068b",
+     "Ce que vous saisissezDécisionCode 69.20Y conformeJustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; dossier de",
+     "Ce qui va changerAvantCode d’activité non contrôlé.AprèsCode d’activité contrôlé.",
+     "Société viséeSociétéSAS Mobile ExpressSIREN005 569 900Identifiant3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459ÉtablissementCayenne · Centre (CAY)",
+     "Ce que vous saisissezÉtablissementCayenne · Centre (CAY)Territoire corrigéGuyaneJustificationCourrier recommandé revenu « non distribué » (a",
+     "Ce qui va changerAvantTerritoire : Martinique.AprèsTerritoire : Guyane ; taux, heure et département de l’établissement suivent.",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Le répertoire Sirene situe l’établissement d",
+     "Ce que vous saisissezNouveau SIRET de chaque établissementMTR : 004 118 220 00013 · VIN : 004 118 220 00021 · PAR : 004 118 220 00039…N° de ",
+     "Ce qui va changerAvantSIREN 005 569 900.AprèsSIREN corrigé ; avoir de régularisation et facture rectificative émis par la société si la situ",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Chaque établissement ouvert ou fermé tempora",
+     "Ce que vous saisissezObjetVérification de la sociétéVérification, récupération, libération d’un SIRET, révocation ou examen d’un SIREN.SIREN",
+     "Ce qui va changerAvantPremier courrier envoyé le 28/11/2027 ; code valable 30 jours.AprèsNouveau code ; le premier code ne vaut plus.",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Le répertoire Sirene ne répond pas : le cour",
+     "Ce que vous saisissezDécisionEnvoyer un courrier à l’adresse du siège de l’extraitMotifExtrait de moins de trois mois, pièce lisibleJustific",
+     "Ce qui va changerAvantPièces déposées, en attente de décision.AprèsCourrier recommandé envoyé avec un nouveau code ; pièces effacées au plus",
+     "Ce que vous saisissezSIREN correct004 118 220DécisionErreurJustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; ",
+     "Ce qui va changerAvantSIREN contesté.AprèsExamen conclu à une erreur : la correction (procédure suivante) devient possible.",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Le code d’examen n’a pas été saisi depuis mo",
+     "Ce que vous saisissezÉtablissementCayenne · Centre (CAY)JustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; dos",
+     "Ce qui va changerAvantSIRET réservé à l’historique de l’établissement fermé.AprèsSIRET libéré ; la société peut le donner à un nouvel établi",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Cet établissement n’est pas fermé pour cessa",
+     "Ce que vous saisissezSIRET à libérer005 569 900 00045JustificationCourrier recommandé revenu « non distribué » (avis du 02/12/2027) ; dossie",
+     "Ce qui va changerAvantSIRET réservé par un établissement de la société.AprèsSIRET libéré ; l’établissement reçoit un autre SIRET par la soci",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Ce SIRET n’est réservé par aucun établisseme",
+     "Ce que vous saisissezVoieAnnuaire de l’OrdreDécisionInscription vérifiéeMotifInscrit au tableau de l’Ordre le 12/01/2026JustificationCourrie",
+     "Ce qui va changerAvantInscription du cabinet non vérifiée.AprèsInscription vérifiée le 03/12/2027 ; revérification dans un an.",
+     "Société viséeSociétéSARL Atelier NordSIREN004 118 220Identifiant3f6b36bb-1b31-43da-a9e6-5c0a1d8638bdÉtablissementSiège (SIE)",
+     "Ce que vous saisissezÉtablissementSiège (SIE)Numéro du ticket ZZ-SIE-2027-000118JustificationCourrier recommandé revenu « non distribué » (a",
+     "Ce qui va changerAvantTicket Z du 02/12/2027, non signé.AprèsTicket Z retiré ; le vrai ticket Z se refait par la clôture de la journée ; son",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Ce ticket Z est signé par la clôture de sa j",
+     "Société viséeSociétéSARL Delta ServicesSIREN008 250 771Identifiant3f6b9388-1b34-43dd-a9e9-5c0a1d8b0408",
+     "Ce que vous saisissezSociété à révoquerSARL Delta Services · SIREN 008 250 771Code de révocationSaisi le 18/11/2027 · valable 30 joursJustif",
+     "Ce qui va changerAvantSociété validée.AprèsSociété révoquée : lecture seule, documents gardés pendant leur durée légale ; « Réactiver » ne s",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Cette société est déjà révoquée.Cette inscri"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.8 · Clore une inscription",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.10 · Suspendre une société : formulaire",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.9 · Récupérations et transferts : liste",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.11 · Ouvrir un accès : incident",
+     "partie_cible": "editeur/ouvertures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.16 · Émettre un avoir de PILIQI",
+     "partie_cible": "editeur/abonnements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-annuler-une-cession-refus.html"
+    },
+    {
+     "libelle": "Préparer",
+     "sorte": "mène à",
+     "cible": "N25.6 · Modèle d’une procédure : en attente d’un second opérateur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-revoquer-une-societe-refus.html"
+    }
+   ]
+  },
+  {
+   "code": "EM25.10",
+   "galerie": "EM25.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.10-email-inscription-close.html",
+     "titre": "E-mail : votre inscription est close",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.10-email-siren-corrige.html",
+     "titre": "E-mail : votre SIREN a été corrigé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.10-email-siret-libere.html",
+     "titre": "E-mail : le SIRET d’un établissement a été libéré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.10-email-societe-revoquee.html",
+     "titre": "E-mail : votre société est révoquée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N25.6",
+   "galerie": "N25.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.6-modele-brouillon.html",
+     "titre": "Modèle d’une procédure : brouillon",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.6-modele-en-attente.html",
+     "titre": "Modèle d’une procédure : en attente d’un second opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.6-modele-fait.html",
+     "titre": "Modèle d’une procédure : fait",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.6-modele-refuse-par-un-controle.html",
+     "titre": "Modèle d’une procédure : refusé par un contrôle",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Révoquer une société",
+     "Société visée",
+     "Ce que vous saisissez",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société",
+     "Autres refus de cette procédure"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Société viséeSociétéSARL Delta ServicesSIREN008 250 771Identifiant3f6b9388-1b34-43dd-a9e9-5c0a1d8b0408",
+     "Ce que vous saisissezSociété à révoquerSARL Delta Services · SIREN 008 250 771Code de révocationSaisi le 18/11/2027 · valable 30 joursJustif",
+     "Ce qui va changerAvantSociété validée.AprèsSociété révoquée : lecture seule, documents gardés pendant leur durée légale ; « Réactiver » ne s",
+     "Autres refus de cette procédureLe serveur refuse, en alerte claire, sans nommer aucune commande.Cette société est déjà révoquée.Cette inscri"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Préparer",
+     "sorte": "affiche",
+     "cible": "N25.6 · Modèle d’une procédure : en attente d’un second opérateur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.6-modele-brouillon.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.6-modele-brouillon.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.6-modele-brouillon.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+Entrée de transfert · territoire non confirmé
+Annotation de maquette · ne se code pas
+Nouvel écran · Case du territoire non cochée : la fiche ne se valide pas.
+Ajout · le message « Un envoi entre deux territoires est une expédition, pas un transfert. » et « Valider l'entrée » grisé (achats-et-stock.md l. 91).
+Q19.2, recommandation appliquée (a) · deux documents, chacun dans son établissement, sans lien en base ; aucun écran ne nomme l'autre établissement.
+Données fixes · deux produits de Montreuil ; coût et TVA déduite de l'unité recopiés du bon : 4 × 5,4800 € + 6 × 12,8700 € = 99,14 € ; TVA déduite 4,38 € + 15,44 € = 19,82 € (une ligne, un arrondi).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Comptages et casses
+Reçu d'un autre établissement de la société
+Reçu d'un autre établissement de la société
+Brouillon · créé le 03/12/2027 par H. Perrin
+Un envoi entre deux territoires est une expédition, pas un transfert.
+Entrée de transfert
+Numéro [CHAMP Donné à la validation]
+Référence du bon [CHAMP BT-2027-0004] Celle du bon imprimé, en texte libre.
+Date [CHAMP 03/12/2027]
+[CASE] L'établissement qui a envoyé est dans le même territoire que celui-ci
+Ajouter à la fiche
+Code-barres ou référence
+[CHAMP ]
+Ajouter un produit
+Lignes
+Produit
+Quantité
+Coût unitaire HT
+TVA déduite par unité
+Valeur HT
+TVA déduite
+Câble USB-C 1 m CAB-USBC1
+− 4 +
+5,4800 €
+1,0960 €
+21,92 €
+4,38 €
+Chargeur USB-C 20 W CHG-USBC20
+− 6 +
+12,8700 €
+2,5740 €
+77,22 €
+15,44 €
+Total HT : 99,14 € · TVA déduite : 19,82 €
+Enregistrer le brouillon Valider l'entrée Supprimer le brouillon

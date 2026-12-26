@@ -1,0 +1,125 @@
+Changer votre formule et vos options : fenêtre
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre « Changer votre formule et vos options » de SAS Mobile Express, baisse de 200 à 150 factures par mois ; état “rempli”
+Ajout · nouvel écran : fenêtre « Changer votre formule et vos options » de SAS Mobile Express, baisse de 200 à 150 factures par mois ; état « rempli » (abonnements-formules.md l. 21, l. 26, l. 27, l. 34, l. 35 ; abonnements.md l. 73 ; QM162, QM178)
+Ajout · jeton unique du geste, journal d'audit et e-mail EM24.15 aux comptes qui lisent l'abonnement (abonnements-formules.md l. 34 ; demandes-repetees.md ; QM178)
+Ajout · ce que chaque formule ajoute se lit comme sur SP8, la ligne de la déclaration de TVA vraie de chaque formule : dans l'Étendue, « Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous » ; dans la Complète, au groupe « Votre comptable », « Votre déclaration de TVA déposée par votre cabinet, après votre accord » (abonnements-formules.md l. 24, l. 25, l. 42 ; QM175, QM181)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Intégrations
+Abonnement
+SAS Mobile Express
+Abonnement
+Factures de PILIQI
+Votre abonnement
+Formule Complète · chaque mois · tout de l'Étendue, plus la comptabilité générale, votre comptable et le paiement par lien.
+Actif
+245,00 € HT par mois : la Complète, 79,00 € HT, avec 1 établissement, 3 comptes et 20 factures compris ; vos options : 4 établissements, 10 comptes et 180 factures en plus.
+Un établissement en plus se compte au jour près, les jours où il est ouvert.
+Vos factures ce mois-ci : 23 sur 200 au 03/12/2027
+Changer votre formule et vos options Passer à l'année : 15 % de moins
+Ce mois-ci
+Décembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.
+Ligne
+Jours ou nombre
+HT prévu
+Taux
+Formule Complète · avec Mobile Express · Paris 11e · Oberkampf PAR · Métropole (siège)
+31 jours sur 31
+79,00 €
+20 %
+Établissement en plus · Mobile Express · Montreuil · Croix-de-Chavaux MTR · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus · Mobile Express · Vincennes · Château VIN · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus · Mobile Express · Créteil · Soleil CRS · Métropole
+0 jour · fermé le 30/11/2027
+—
+20 %
+Établissement en plus · Mobile Express · Saint-Denis · Centre SDE · La Réunion
+31 jours sur 31
+20,00 €
+8,5 %
+Établissement en plus · Mobile Express · Cayenne · Centre CAY · Guyane
+31 jours sur 31
+20,00 €
+Sans TVA
+Comptes en plus 13 comptes, dont 3 compris
+10 × 5,00 €
+50,00 €
+20 %
+Factures en plus 200 par mois, dont 20 comprises
+18 × 2,00 €
+36,00 €
+20 %
+Total HT prévu
+245,00 €
+TVA
+42,70 €
+Total TTC prévu
+287,70 €
+TVA : 41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 € (Saint-Denis) ; Cayenne, sans TVA.
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••1234
+Référence unique du mandat (RUM) PLQ-ME-000417
+Signé le 08/01/2027 sur la page de Prestataire d'encaissement (fictif)
+Changer
+Prochaine facture
+Elle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.
+Dernière facture K7Q2XD9M4PTH8WRC-000012 · 308,12 € TTC · prélèvement prévu le 15/12/2027 · facture de novembre : 261,20 € HT, dont 14 factures au-delà, 4,20 € HT
+Prochaine facture 01/01/2028
+Montant prévu 287,70 € TTC
+Prélèvement prévu 15/01/2028
+Voir les factures de PILIQI
+Votre contrat
+Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.
+Début 08/01/2027, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé
+Résilier l'abonnement
+Changer votre formule et vos options
+SAS Mobile Express
+Chaque formule a tout ce qu'a celle d'en dessous. Une hausse prend effet le jour même.
+[CHAMP ] Simple 13 € HT Tout ce qu'a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements. 1 compte compris.
+[CHAMP ] Essentielle 25 € HT 2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptation et signature en ligne.
+[CHAMP ] Étendue 45 € HT 3 comptes compris. Ajoute la TVA en temps réel, les charges, les chiffres clés et la trésorerie. Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous
+[CHAMP ] Complète 79 € HT · votre formule 3 comptes compris. Ajoute la comptabilité générale et le paiement par lien. Votre comptable · Votre déclaration de TVA déposée par votre cabinet, après votre accord
+Vos options
+Établissements
+5, dont 1 compris : ils suivent vos établissements ouverts
+Comptes
+13, dont 3 compris : ils suivent votre équipe
+Factures par mois
+150 (aujourd'hui 200)
+Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis.
+Dès le 01/01/2028 : 235,00 € HT par mois (275,70 € TTC), au lieu de 245,00 € HT.
+Une baisse prend effet le 1er du mois suivant ; vous pouvez l'annuler jusque-là.
+Code de votre application d'authentification
+[CHAMP 482 917]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Enregistrer le changement

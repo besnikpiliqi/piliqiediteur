@@ -1,0 +1,52 @@
+Factures et devis
+Annotation de maquette · ne se code pas
+Correction proposée · F7.9 · Un délai de 50 jours avec la case « Fin de mois » dépasse 45 jours : l'enregistrement est refusé avec la phrase de la loi. Aujourd'hui : aucun contrôle de la case. Proposé : le refus au-delà de 45 jours fin de mois, au-delà de 60 jours sans la case.
+R64 · devis à un particulier (D2) : date ou délai d'exécution, validité (30 jours proposés), médiateur de la consommation, clause « Les sommes versées d'avance sont des acomptes ».
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures et devis
+Paiement
+Délai de paiement par défaut * [CHAMP 50] jours Entre professionnels, le délai de paiement ne dépasse pas 60 jours après la facture, ou 45 jours fin de mois (article L. 441-10 du code de commerce). L'échéance d'une facture est sa date d'émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi limite le délai à 60 jours après la date de la facture, ou 45 jours fin de mois.
+[CASE cochee] Fin de mois
+Cochée, l'échéance est le dernier jour du mois où tombe la date d'émission plus le délai, et le délai ne dépasse pas 45 jours.
+Devis
+[CASE] Dépannage, réparation ou entretien à domicile
+Le devis porte alors le lieu de l'intervention et, signé chez le client, le droit de rétractation (arrêté du 24 janvier 2017).
+Prix du devis [CHAMP ] € TTC Vide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d'établir le devis.
+Enregistrer

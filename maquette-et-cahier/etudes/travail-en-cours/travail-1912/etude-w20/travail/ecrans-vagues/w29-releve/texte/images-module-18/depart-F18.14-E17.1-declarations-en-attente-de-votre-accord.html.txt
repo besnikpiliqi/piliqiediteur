@@ -1,0 +1,174 @@
+Déclarations · CA3 en attente de votre accord
+Annotation de maquette · ne se code pas
+Ajout · 094 « Déclarations » de « Mon cabinet », vu par J. Morel, propriétaire d'Atelier Morel : l'écran se garde tel quel, les ajouts sont en liseré.
+Ajout · dans la carte de la TVA, la date et l'auteur de chaque étape, « En attente de votre accord » et « Donner mon accord », qui ouvre la fenêtre de N17.8 ; « Poser une question » (propriétaire seul, avec la double authentification ; declaration-de-tva.md l. 36).
+Ajout · dans « Vos déclarations de TVA 2027 », une colonne « Déposée le JJ/MM » et la mention « Déclarations remises par Cabinet Exemple » (M17.39 ; IL17.4) ; « Notée par [nom], expert-comptable déclaré jusqu'au JJ/MM/AAAA » quand une CA3 a été notée par lui (page « TVA » de la société, voir E17.1 de la page TVA).
+D2 · le propriétaire choisit, dans son accord, le compte et le montant du télérèglement.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Déclarations
+Ce que le cabinet déclare pour vous, et quand. Rien ne part sans votre accord pour la TVA.
+TVA de novembre · novembre 2027
+1 À préparer
+2 Préparée
+3 Envoyée au client
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+En attente de votre accord. Envoyée le 13/12/2027 à 11:20 par Paul R., chef de mission.
+Préparée le 10/12/2027 par Inès B.
+Envoyée au client le 13/12/2027 à 11:20 par Paul R.
+Échéance vers le 21 décembre 2027
+Donner mon accord
+Poser une question
+Ouvrir ma page TVA
+Impôt sur les sociétés 2027
+Date
+Paiement
+Montant
+15/03/2027
+1er acompte
+3 470,00 €
+Payé
+15/06/2027
+2e acompte
+3 470,00 €
+Payé
+15/09/2027
+3e acompte
+3 470,00 €
+Payé
+15/12/2027
+4e acompte
+3 470,00 €
+À payer
+15/05/2028
+Solde de l'impôt 2027
+—
+Calculé à la clôture
+En clair Avant le 15 décembre, le cabinet estime votre impôt 2027 pour vous dire si le 4e acompte est nécessaire. Taux : 15 % jusqu'à 42 500 € de bénéfice, 25 % au-delà.
+Vos déclarations de TVA 2027
+Période
+Déposée le
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+octobre 2027
+19/11
+71 500 €
+14 300 €
+6 982 €
+7 318 €
+Déposée
+septembre 2027
+19/10
+76 800 €
+15 360 €
+10 865 €
+4 495 €
+Déposée
+août 2027
+20/09
+28 400 €
+5 680 €
+3 068 €
+2 612 €
+Déposée
+juillet 2027
+19/08
+63 200 €
+12 640 €
+8 745 €
+3 895 €
+Déposée
+juin 2027
+20/07
+81 600 €
+16 320 €
+11 349 €
+4 971 €
+Déposée
+mai 2027
+18/06
+74 300 €
+14 860 €
+11 899 €
+2 961 €
+Déposée
+avril 2027
+19/05
+68 900 €
+13 780 €
+11 646 €
+2 134 €
+Déposée
+mars 2027
+20/04
+72 400 €
+14 480 €
+12 688 €
+1 792 €
+Déposée
+février 2027
+19/03
+61 800 €
+12 360 €
+10 291 €
+2 069 €
+Déposée
+janvier 2027
+20/02
+54 200 €
+10 840 €
+4 615 €
+6 225 €
+Déposée
+Déclarations remises par Cabinet Exemple (jamais par un autre cabinet que celui qui les a déposées).
+Autres échéances
+15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 1 846 € Dans 12 jours
+17 janv. 2028 DSN de décembre Déposée par le cabinet (le 15 tombe un samedi) Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI Planifié
+15 mai 2028 Solde de l'impôt sur les sociétés 2027 Relevé de solde préparé par le cabinet Planifié
+30 juin 2028 Approbation des comptes 2027 Dans les 6 mois de la clôture Planifié
+En clair Depuis le 1er janvier 2027, le régime simplifié de TVA (CA12) n'existe plus : votre TVA est déclarée chaque mois (CA3).

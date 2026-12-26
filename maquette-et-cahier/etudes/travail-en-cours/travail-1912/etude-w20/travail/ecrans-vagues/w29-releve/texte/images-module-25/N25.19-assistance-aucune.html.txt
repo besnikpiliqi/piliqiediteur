@@ -1,0 +1,49 @@
+Assistance de PILIQI : aucun accès
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Assistance de PILIQI » du propriétaire : demander un accès de l'éditeur, lire la liste des accès.
+Ajout · entrée « Assistance de PILIQI » au menu de la société, au propriétaire seul (administration-de-l-editeur.md l. 42).
+Ajout · « Permettre à l'éditeur de consulter votre société en lecture seule, pour 24 heures au plus. », portée « Toute la société » ou un établissement, motif, double authentification, « Ouvrir l'accès » (administration-de-l-editeur.md l. 42).
+D3 · une ouverture est une lecture seule de 24 heures au plus, sans prolongation (administration-de-l-editeur.md l. 40).
+Données fixes · société et dates de la maquette.
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Assistance de PILIQI
+Intégrations
+Assistance de PILIQI
+SAS Mobile Express · propriétaire seul
+Permettre à l'éditeur de consulter votre société
+Permettre à l'éditeur de consulter votre société en lecture seule, pour 24 heures au plus.
+Portée
+Toute la société
+Ou un seul établissement.
+Motif
+Aide sur la TVA du mois
+L'éditeur ne lit que ce que vous lisez dans ces pages, sans rien écrire. Il ne lit jamais les mots de passe, les pièces d'identité, les salariés ni vos messages avec le cabinet.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Ouvrir l'accès
+Accès de l'éditeur
+Aucun accès de l'éditeur pour le moment. Chaque accès, son origine et les pages lues s'inscrivent ici.

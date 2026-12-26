@@ -1,0 +1,112 @@
+Taxe de séjour
+Annotation de maquette · ne se code pas
+Nouveau · N8.1 · Un meublé de tourisme ajouté sans numéro de déclaration : l'avertissement de la règle, sans refus ; la carte portera la puce « Numéro manquant », le ticket, la facture et l'état signaleront le défaut.
+D3 · cahier 4, R76 · meublé de tourisme et chambre d'hôtes : le numéro de déclaration du meublé s'imprime sur le document et sur l'état, son absence avertit sans refuser ; la nuitée porte la taxe de séjour comme toute nuitée.
+Q8.7 , recommandation appliquée (a) : les tarifs de la taxe de séjour du catalogue de la DGFiP sont proposés puis confirmés un à un, ou saisis à la main ; un tarif confirmé se copie dans les réglages et se fige (règle : hebergement-chantiers-location.md , « Taxe de séjour au réel »).
+Changé · avatar du sélecteur « VH » → « VG » (Vannes · Hôtel du Golfe : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Taxe de séjour
+Exporter
+Collectée en décembre 2027 16,98 € Période en cours
+À reverser 139,61 € Prochaine date : 10/12/2027
+Dernier reversement 701,34 € Noté le 08/10/2027
+Hébergements Tarifs Taxes additionnelles États et reversements Réglages
+Hôtel du Golfe
+Actif
+Nature Hôtel de tourisme
+Catégorie 3 étoiles
+Adresse 14 quai de l'Exemple, 56000 Vannes
+Prestations offertes à tout client Petit-déjeuner, Nettoyage régulier des locaux, Linge de maison, Réception de la clientèle
+Ce que donne la nuitée Taux de l'hébergement
+Meublé Les Remparts
+Actif
+Nature Meublé de tourisme
+Catégorie Non classé
+Adresse 6 rue de l'Exemple, 56000 Vannes
+Numéro de déclaration M5600417
+Prestations offertes à tout client Petit-déjeuner, Nettoyage régulier des locaux, Linge de maison
+Ce que donne la nuitée Taux de l'hébergement
+Chambre d'hôtes La Vigie
+Actif
+Nature Chambre d'hôtes
+Catégorie Non classé
+Adresse 3 impasse de l'Exemple, 56000 Vannes
+Prestations offertes à tout client Petit-déjeuner, Nettoyage régulier des locaux, Linge de maison
+Ce que donne la nuitée Taux de l'hébergement
+Une résidence principale ne se loue en meublé de tourisme que cent vingt jours par an, ou moins, jusqu'à quatre-vingt-dix, si la commune l'a décidé (code du tourisme, L. 324-1-1, IV) : PILIQI ne suit pas ces jours.
+Ajouter un hébergement
+Hôtel du Golfe · Vannes
+Ce meublé n'a pas de numéro de déclaration : la loi l'exige sur toute offre (code du tourisme, L. 324-2).
+Libellé
+[CHAMP Meublé Les Goélands]
+Nature
+Palace
+Hôtel de tourisme
+Résidence de tourisme
+Meublé de tourisme
+Village de vacances
+Chambre d'hôtes
+Emplacement dans une aire de camping-cars ou un parc de stationnement touristique
+Camping
+Port de plaisance
+Auberge collective
+Les dix natures de l'article R. 2333-44 du code général des collectivités territoriales.
+Catégorie
+Non classé
+En attente de classement
+1 étoile
+2 étoiles
+3 étoiles
+4 étoiles
+5 étoiles
+Étoiles, « non classé » ou « en attente de classement » : le tarif suit la nature et la catégorie.
+Adresse de l'hébergement
+[CHAMP 21 rue de l'Exemple, 56000 Vannes]
+Numéro de déclaration facultatif
+[CHAMP ]
+Ce meublé n'a pas de numéro de déclaration : la loi l'exige sur toute offre (code du tourisme, L. 324-2).
+Prestations offertes à tout client, qu'il les prenne ou non
+[CASE cochee] Petit-déjeuner
+[CASE cochee] Nettoyage régulier des locaux
+[CASE cochee] Linge de maison
+[CASE] Réception de la clientèle
+Au moins trois des quatre prestations : la nuitée est au taux de l'hébergement du territoire.
+Un hébergement qui porte un séjour ne change plus de nature, de catégorie ni de prestations : un nouvel hébergement le remplace.
+Annuler Ajouter

@@ -1,0 +1,112 @@
+Pièces · sans signataire
+Annotation de maquette · ne se code pas
+Modernisé · Pièces du dossier 0702 Maison Ferrand, qui n'a pas de signataire, vues par Paul R., chef de mission (186).
+Ajout · bannière « Ce dossier n'a pas de signataire » ; « Valider » et « Valider les propositions prêtes » sous cadenas : aucune validation sans signataire (M16.35) ; la saisie en brouillard et les questions restent possibles.
+Ajout · filtre « Établissement » : Maison Ferrand a deux établissements ouverts.
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · Avatars de l'équipe du dossier 0702 : « PR IB ML » → « PR IB ML SV » : Sarah V. est la gestionnaire de paie du dossier, dont la lettre de mission prévoit la paie (QM72, option a ; R13.4, N18.2-cabinet-dossier-sans-signataire) (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 et l. 81 ; equipe-du-cabinet.md l. 25).
+Données fixes · Pièces du dossier 0702 : la page montre les pièces de SAS Atelier Morel ; elles deviennent celles de SAS Maison Ferrand : « Scierie Durand AV-27-0091 » → « Transports Rapides du Rhône AV-TRR-27-0091 » (liste et pièce choisie) ; « Télécom Pro TP-11-2027 » → « Télécom Pro TP-11-2027-MF » ; « Outillage Pro Lyon OPL-77812 » → « Froid Pro Lyon FPL-2027-4410 » ; « Scierie Durand SD-27-1184 04/11 · Déposée par le client 3 744,00 € » → « Domaine des Terres Dorées DTD-2027-118 16/11 · Déposée par le client 3 600,00 € » (doublon de la facture d'achat validée) ; « Quincaillerie Martel QM-5631 » → « Emballages du Rhône ER-27-5631 » ; « Énergie Locale EL-2027-118843 » → « Énergie Locale EL-2027-118871 » ; « Client SAS Atelier Morel » → « Client SAS Maison Ferrand » ; « Avoir : planches de chêne retournées (défaut de séchage) » → « Avoir : livraison du 12/11/2027 facturée deux fois » ; « 401000 Fournisseurs Scierie Durand » → « 401000 Fournisseurs Transports Rapides du Rhône » ; « 601000 Achats de matières premières » → « 624100 Transports sur achats » ; « Écriture proposée · journal des achats » → « Écriture proposée · journal des charges (CH) » (une pièce devient une charge) (donnees-fixes-des-images.md l. 102 ; donnees-fixes-des-images.md l. 123 ; comptabilite.md l. 22).
+Changé · Barre des onglets du dossier 0702, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » dit que la lettre de mission ne le prévoit pas. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · « 12 propositions prêtes · journal des achats et journal des ventes, novembre 2027 » → « 12 propositions prêtes · journal des ventes, novembre 2027 » : un lot de propositions est celui d'un journal et d'un mois (production-comptable-du-cabinet.md l. 23).
+Ajout · La ligne d'avant « Ajout · filtre « Établissement » : Maison Ferrand a deux établissements ouverts » ne vaut plus : la page n'a pas ce filtre, et Maison Ferrand ouvre cinq établissements à son cabinet (cabinets.md l. 83 ; donnees-fixes-des-images.md l. 123).
+Données fixes · En-tête de 0702 : « Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés » → « Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés » (donnees-fixes-des-images.md l. 123 ; m01.js l. 101 à l. 105).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Lié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Ce dossier n'a pas de signataire
+Seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles : ni validation, ni clôture, ni FEC.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+À traiter 8
+Comptabilisées 0
+Rejetées 0
+Toutes 8
+Mois : novembre 2027
+[CHAMP ]
+12 propositions prêtes · journal des ventes, novembre 2027 Valider les 12 propositions prêtes
+Pièces
+Transports Rapides du Rhône AV-TRR-27-0091 30/11 · Facture électronique −312,00 € Avoir
+Télécom Pro TP-11-2027-MF 28/11 · Facture électronique 95,99 €
+Froid Pro Lyon FPL-2027-4410 24/11 · Facture électronique 7 776,00 € Immobilisation
+Restaurant L'Établi NE-2311-118 23/11 · Photo (application mobile) 104,00 € Commentaire
+Station du Pont T-221127-0457 21/11 · Photo (application mobile) 126,00 € Lecture 88 %
+Domaine des Terres Dorées DTD-2027-118 16/11 · Déposée par le client 3 600,00 € Doublon
+Emballages du Rhône ER-27-5631 09/11 · Déposée par le client 223,80 €
+Énergie Locale EL-2027-118871 03/11 · Facture électronique 375,00 €
+Pièce sélectionnée
+Transports Rapides du Rhône · AVOIR n° AV-TRR-27-0091
+Date 30/11/2027 · échéance 04/12/2027
+Client SAS Maison Ferrand
+Désignation Avoir : livraison du 12/11/2027 facturée deux fois
+Total HT −260,00 €
+TVA 20 % −52,00 €
+Total TTC −312,00 €
+Données structurées reçues de la plateforme agréée : rien à lire ni à ressaisir.
+Écriture proposée · journal des charges (CH)
+Compte Libellé du compte Débit Crédit
+401000
+Fournisseurs Transports Rapides du Rhône
+312,00 €
+–
+624100
+Transports sur achats
+–
+260,00 €
+445660
+TVA déductible sur biens et services
+–
+52,00 €
+Totaux
+312,00 €
+312,00 €
+Équilibrée : débit et crédit de 312,00 €, conforme au total du document.
+Valider l'écriture · sans signataire Rejeter Poser une question Rapprocher aussi l'opération bancaire

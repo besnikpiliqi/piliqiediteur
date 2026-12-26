@@ -1,0 +1,121 @@
+Ventes
+Annotation de maquette · ne se code pas
+Nouveau · N10.6 · Écran « Ventes » de l'espace de la société, qui n'existait pas : il résume les factures, tickets et avoirs des établissements de la portée de la personne (numéro, date, établissement, client tel qu'il est écrit sur le document, total TTC, reste dû, état), chaque numéro menant au document dans son établissement ; aucune facture ne s'émet ici.
+Règle · isolation-et-lectures.md · dans l'espace de la société, les écrans « Ventes » et « Recettes » résument les documents des établissements de la portée de la personne (numéro, date, établissement, client tel qu'il est écrit sur le document, montants, état), chacun seulement dans un établissement où elle voit ces documents, chaque ligne menant au document dans son établissement ; dans « Recettes », pour qui voit la banque seulement, les recettes arrivées par la banque sans document de PILIQI.
+Règle · societe-et-etablissements.md · aucune facture ne s'émet depuis l'espace de la société ; les recettes arrivées par la banque sans document de PILIQI (Assurance maladie, plateformes de réservation) restent dans « Recettes ».
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Données fixes · Facture de Place de marché en ligne (2 123,50 €) de Paris 11e : « FAC-PAR-2027-000212 » → « FAC-PAR-2027-000321 » (facture du 23/11/2027 ; 000212 précède FAC-PAR-2027-000301 du 02/11/2027) (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 126).
+Changé · Numéros sur six chiffres : « AV-MTR-2027-00003 » devient « AV-MTR-2027-000036 » (avoir du 25/11/2027, QM78) ; « TK-MTR-2027-00819 » devient « TK-MTR-2027-008136 » ; « TK-VIN-2027-00402 » devient « TK-VIN-2027-004802 » (tickets du 30/11/2027, entre les numéros de leurs séries montrés ailleurs) (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 131 (QM78, option a)).
+Changé · Numéro sur six chiffres : « TK-PAR-2027-00431 » devient « TK-PAR-2027-009431 » (ticket du 30/11/2027 de Paris 11e · Oberkampf, après TK-PAR-2027-008935 du 01/11/2027) (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33).
+Changé · Liste « Documents » remise dans l'ordre des dates, de la plus récente à la plus ancienne, comme les tickets du 30/11 en tête : la ligne de l'avoir AV-MTR-2027-000036 du 25/11/2027 monte au-dessus de celle de FAC-MTR-2027-000396 du 24/11/2027 ; celle de FAC-PAR-2027-000321 du 23/11/2027 passe au-dessus de celle de FAC-MTR-2027-000395 du 22/11/2027 ; chaque ligne garde ses chiffres (affichage seul, aucune règle ne change ; aucun ordre n'est fixé pour « Ventes ») (isolation-espace-de-la-societe.md l. 40).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ventes
+Les documents de vos établissements, en lecture : chaque numéro ouvre le document dans son établissement. Aucune facture ne s'émet depuis l'espace de la société.
+Documents
+Tout Factures Tickets Avoirs
+Numéro
+Date
+Établissement
+Client
+Total TTC
+Reste dû
+État
+TK-MTR-2027-008136
+Ouvrir dans Montreuil
+30/11/2027
+Montreuil · Croix-de-Chavaux
+—
+59,90 €
+—
+Encaissé
+TK-VIN-2027-004802
+Ouvrir dans Vincennes
+30/11/2027
+Vincennes · Château
+—
+129,00 €
+—
+Encaissé
+TK-PAR-2027-009431
+Ouvrir dans Paris 11e
+30/11/2027
+Paris 11e · Oberkampf
+—
+89,90 €
+—
+Encaissé
+AV-MTR-2027-000036
+Ouvrir dans Montreuil
+25/11/2027
+Montreuil · Croix-de-Chavaux
+Opérateur Mobile Exemple
+− 118,04 €
+—
+Émis
+FAC-MTR-2027-000396
+Ouvrir dans Montreuil
+24/11/2027
+Montreuil · Croix-de-Chavaux
+Éco-organisme (bonus réparation)
+1 929,10 €
+1 929,10 €
+Envoyée
+FAC-PAR-2027-000321
+Ouvrir dans Paris 11e
+23/11/2027
+Paris 11e · Oberkampf
+Place de marché en ligne
+2 123,50 €
+—
+Payée
+FAC-MTR-2027-000395
+Ouvrir dans Montreuil
+22/11/2027
+Montreuil · Croix-de-Chavaux
+Opérateur Mobile Exemple
+1 572,80 €
+1 572,80 €
+Envoyée
+FAC-VIN-2027-000058
+Ouvrir dans Vincennes
+20/11/2027
+Vincennes · Château
+SAS Nettoyage Pro Est
+318,00 €
+—
+Payée

@@ -1,0 +1,3196 @@
+[
+ {
+  "id": "montre-tableau-bord-etablissement",
+  "ou": "etablissement",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Que montre le tableau de bord de mon établissement ?"
+ },
+ {
+  "id": "veut-dire",
+  "ou": "etablissement",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Que veut dire « À faire » ?"
+ },
+ {
+  "id": "pourquoi-ligne-ne-sen-va",
+  "ou": "etablissement",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Pourquoi une ligne d’« À faire » ne s’en va-t-elle pas ?"
+ },
+ {
+  "id": "ranger-ajouter-retirer-graphiques",
+  "ou": "etablissement",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Comment ranger, ajouter ou retirer les graphiques ?"
+ },
+ {
+  "id": "voir-detail-graphique",
+  "ou": "etablissement",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Comment voir le détail d’un mois, comparer les années ou les vendeurs ?"
+ },
+ {
+  "id": "chiffre-daffaires-affiche-ht-ttc",
+  "ou": "etablissement",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Le chiffre d’affaires affiché est-il HT ou TTC ?"
+ },
+ {
+  "id": "fiches-clients-anonymiser",
+  "ou": "etablissement",
+  "partie": "etablissement/tableau-de-bord",
+  "q": "Que faire des fiches de clients à anonymiser ?"
+ },
+ {
+  "id": "vendre-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment faire une vente à la caisse ?",
+  "reprise": true
+ },
+ {
+  "id": "vendre-sans-fiche",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Puis-je vendre sans créer de fiche client ?",
+  "reprise": true
+ },
+ {
+  "id": "ajouter-article-vente-avec-douchette",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment ajouter un article à la vente avec une douchette ?"
+ },
+ {
+  "id": "vendre-service-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment vendre un service à la caisse ?"
+ },
+ {
+  "id": "article-existe-plusieurs-couleurs-tailles",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Un article existe en plusieurs couleurs ou tailles : comment choisir ?"
+ },
+ {
+  "id": "remise",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment faire une remise ?",
+  "reprise": true
+ },
+ {
+  "id": "marche-remise-fidelite",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment marche la remise de fidélité ?"
+ },
+ {
+  "id": "deux-modes",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Mon client veut payer en deux modes : est-ce possible ?",
+  "reprise": true
+ },
+ {
+  "id": "especes-maximum",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Jusqu’à combien un client peut-il payer en espèces ?",
+  "reprise": true
+ },
+ {
+  "id": "titres-restaurant",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment accepter les titres-restaurant et les chèques-vacances ?",
+  "reprise": true
+ },
+ {
+  "id": "mettre-vente-attente-reprendre",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment mettre une vente en attente et la reprendre ?"
+ },
+ {
+  "id": "ouvrir-table-imprimer-laddition",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment ouvrir une table et imprimer l’addition ?"
+ },
+ {
+  "id": "mettre-vente-chambre-dun-client",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment mettre une vente sur la chambre d’un client ?"
+ },
+ {
+  "id": "retirer-article-abandonner-vente-cours",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment retirer un article ou abandonner la vente en cours ?"
+ },
+ {
+  "id": "erreur-ticket",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Je me suis trompé sur un ticket : comment le corriger ?",
+  "reprise": true
+ },
+ {
+  "id": "facture-apres-ticket",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Mon client veut une facture après son ticket : comment faire ?",
+  "reprise": true
+ },
+ {
+  "id": "retrouver-ticket-renvoyer-par-e",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment retrouver un ticket et le renvoyer par e-mail ?"
+ },
+ {
+  "id": "client-doit-toujours-recevoir-ticket",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Le client doit-il toujours recevoir un ticket ?"
+ },
+ {
+  "id": "vendre-entreprise-depuis-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Comment vendre à une entreprise depuis la caisse ?"
+ },
+ {
+  "id": "pourquoi-bouton-encaisser-reste-gris",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Pourquoi le bouton « Encaisser » reste-t-il gris ?"
+ },
+ {
+  "id": "internet-coupe",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Et si internet coupe ?",
+  "reprise": true
+ },
+ {
+  "id": "materiel",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Quel matériel faut-il pour la caisse ?",
+  "reprise": true
+ },
+ {
+  "id": "utiliser-piliqi-telephone-tablette",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Puis-je utiliser PILIQI sur un téléphone ou une tablette ?"
+ },
+ {
+  "id": "servent-caisse-caisses",
+  "ou": "etablissement",
+  "partie": "etablissement/les-caisses",
+  "q": "À quoi servent « Ma caisse » et « Les caisses » ?"
+ },
+ {
+  "id": "ouvrir-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/les-caisses",
+  "q": "Comment ouvrir ma caisse ?"
+ },
+ {
+  "id": "fermer-caisse-compter-especes",
+  "ou": "etablissement",
+  "partie": "etablissement/les-caisses",
+  "q": "Comment fermer ma caisse et compter mes espèces ?"
+ },
+ {
+  "id": "ecart-especes",
+  "ou": "etablissement",
+  "partie": "etablissement/les-caisses",
+  "q": "Mes espèces ne tombent pas juste : que faire ?",
+  "reprise": true
+ },
+ {
+  "id": "vendeur-parti-sans-fermer-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/les-caisses",
+  "q": "Un vendeur est parti sans fermer sa caisse : que faire ?"
+ },
+ {
+  "id": "contient-releve-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/les-caisses",
+  "q": "Que contient le relevé de caisse ?"
+ },
+ {
+  "id": "changer-fond-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/les-caisses",
+  "q": "Comment changer le fond de caisse ?"
+ },
+ {
+  "id": "cloturer-journee",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Comment clôturer ma journée de caisse ?",
+  "reprise": true
+ },
+ {
+  "id": "cloture-oubliee",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "J’ai oublié de clôturer hier : que se passe-t-il ?",
+  "reprise": true
+ },
+ {
+  "id": "retrouver-ticket-z",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Où retrouver un ancien ticket Z ?",
+  "reprise": true
+ },
+ {
+  "id": "quy-ticket-z",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Qu’y a-t-il dans un ticket Z ?"
+ },
+ {
+  "id": "encore-vendre-apres-cloture-jour",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Je dois encore vendre après la clôture du jour : que faire ?"
+ },
+ {
+  "id": "servent-clotures-mois-lexercice",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "À quoi servent les clôtures du mois et de l’exercice ?"
+ },
+ {
+  "id": "annuler-refaire-cloture",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Puis-je annuler ou refaire une clôture ?"
+ },
+ {
+  "id": "verifier-quune-cloture-na-pas",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Comment vérifier qu’une clôture n’a pas changé ?"
+ },
+ {
+  "id": "pourquoi-vente-manque-elle-ticket",
+  "ou": "etablissement",
+  "partie": "etablissement/clotures-de-caisse",
+  "q": "Pourquoi une vente manque-t-elle au ticket Z d’hier ?"
+ },
+ {
+  "id": "page-caisse-securisee",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse-securisee",
+  "q": "À quoi sert la page « Caisse sécurisée » ?"
+ },
+ {
+  "id": "attestation-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse-securisee",
+  "q": "Qu’est-ce qui prouve ma caisse sécurisée ?",
+  "reprise": true
+ },
+ {
+  "id": "signer-volet-2-lattestation",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse-securisee",
+  "q": "Comment signer le volet 2 de l’attestation ?"
+ },
+ {
+  "id": "verifier-donnees-caisse-sont-intactes",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse-securisee",
+  "q": "Comment vérifier que mes données de caisse sont intactes ?"
+ },
+ {
+  "id": "larchive-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse-securisee",
+  "q": "À quoi sert l’archive de la caisse ?"
+ },
+ {
+  "id": "controle-fiscal",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse-securisee",
+  "q": "Que montrer en cas de contrôle ?",
+  "reprise": true
+ },
+ {
+  "id": "regle-on-reglages-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/reglages-de-la-caisse",
+  "q": "Que règle-t-on dans « Réglages de la caisse » ?"
+ },
+ {
+  "id": "retirer-mode-paiement-caisse",
+  "ou": "etablissement",
+  "partie": "etablissement/reglages-de-la-caisse",
+  "q": "Comment retirer un mode de paiement de la caisse ?"
+ },
+ {
+  "id": "choisir-format-tickets",
+  "ou": "etablissement",
+  "partie": "etablissement/reglages-de-la-caisse",
+  "q": "Comment choisir le format de mes tickets ?"
+ },
+ {
+  "id": "regler-remise-fidelite",
+  "ou": "etablissement",
+  "partie": "etablissement/reglages-de-la-caisse",
+  "q": "Comment régler la remise de fidélité ?"
+ },
+ {
+  "id": "creer-fiche-dun-client",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Comment créer la fiche d’un client ?"
+ },
+ {
+  "id": "quelles-informations-client-professionnel",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Quelles informations faut-il pour un client professionnel ?"
+ },
+ {
+  "id": "client-particulier-professionnel-quelle-difference",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Client particulier ou professionnel : quelle différence ?"
+ },
+ {
+  "id": "verifier-tva-dun-client-europeen",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Comment vérifier le n° de TVA d’un client européen ?"
+ },
+ {
+  "id": "importer-clients-depuis-fichier",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Comment importer mes clients depuis un fichier ?"
+ },
+ {
+  "id": "modifier-archiver-fiche-dun-client",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Comment modifier ou archiver la fiche d’un client ?"
+ },
+ {
+  "id": "supprimer-client",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Puis-je supprimer un client ?"
+ },
+ {
+  "id": "jai-deux-fiches-meme-client",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "J’ai deux fiches pour le même client : que faire ?"
+ },
+ {
+  "id": "jai-change-ladresse-dun-client",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "J’ai changé l’adresse d’un client : ses anciennes factures changent-elles ?"
+ },
+ {
+  "id": "donner-delai-paiement-client",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Comment donner un délai de paiement à un client ?"
+ },
+ {
+  "id": "noter-lengagement-dun-client-professionnel",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Comment noter l’engagement d’un client professionnel ?"
+ },
+ {
+  "id": "client-veut-copie-donnees",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Un client veut la copie de ses données : comment faire ?"
+ },
+ {
+  "id": "client-efface",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Un client me demande d’effacer ses données : que faire ?",
+  "reprise": true
+ },
+ {
+  "id": "client-ne-veut-plus-etre",
+  "ou": "etablissement",
+  "partie": "etablissement/clients",
+  "q": "Un client ne veut plus être relancé ni contacté : que faire ?"
+ },
+ {
+  "id": "faire-devis",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment faire un devis ?",
+  "reprise": true
+ },
+ {
+  "id": "devis-accepte",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment mon client accepte-t-il un devis en ligne ?",
+  "reprise": true
+ },
+ {
+  "id": "sans-devis-en-ligne",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Et si je n’ai pas « Devis en ligne » ?",
+  "reprise": true
+ },
+ {
+  "id": "noter-client-accepte-refuse-devis",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment noter que mon client a accepté ou refusé un devis ?"
+ },
+ {
+  "id": "devis-en-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment transformer un devis en facture ?",
+  "reprise": true
+ },
+ {
+  "id": "demander-acompte",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment demander un acompte ?",
+  "reprise": true
+ },
+ {
+  "id": "modifier-devis-deja-envoye",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment modifier un devis déjà envoyé ?"
+ },
+ {
+  "id": "combien-temps-devis-valable",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Combien de temps un devis est-il valable ?"
+ },
+ {
+  "id": "rappeler-devis-reste-sans-reponse",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment rappeler un devis resté sans réponse ?"
+ },
+ {
+  "id": "client-retracte",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Mon client se rétracte : que faire ?"
+ },
+ {
+  "id": "copier-devis-autre-client",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment copier un devis pour un autre client ?"
+ },
+ {
+  "id": "retirer-lien-dun-devis",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Comment retirer le lien d’un devis ?"
+ },
+ {
+  "id": "voit-client-quand-ouvre-lien",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Que voit mon client quand il ouvre le lien du devis ?"
+ },
+ {
+  "id": "pourquoi-devis-na-pas-numero",
+  "ou": "etablissement",
+  "partie": "etablissement/devis",
+  "q": "Pourquoi mon devis n’a-t-il pas de numéro ?"
+ },
+ {
+  "id": "faire-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment faire une facture ?",
+  "reprise": true
+ },
+ {
+  "id": "quelle-difference-entre-brouillon-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Quelle différence entre un brouillon et une facture émise ?"
+ },
+ {
+  "id": "envoyer-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment envoyer une facture à mon client ?",
+  "reprise": true
+ },
+ {
+  "id": "numero-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Puis-je choisir le numéro de mes factures ?",
+  "reprise": true
+ },
+ {
+  "id": "corriger-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment corriger une facture émise ?",
+  "reprise": true
+ },
+ {
+  "id": "supprimer-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Puis-je supprimer une facture ?",
+  "reprise": true
+ },
+ {
+  "id": "annuler-facture-refaire",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment annuler une facture et la refaire ?"
+ },
+ {
+  "id": "mentions-obligatoires",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Les mentions obligatoires sont-elles déjà sur mes factures ?",
+  "reprise": true
+ },
+ {
+  "id": "facture-repetee",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment facturer le même client chaque mois ?",
+  "reprise": true
+ },
+ {
+  "id": "arreter-suspendre-facture-repetee",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment arrêter ou suspendre une facture répétée ?"
+ },
+ {
+  "id": "emettre-plusieurs-factures-dun-coup",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment émettre plusieurs factures d’un coup ?"
+ },
+ {
+  "id": "facture-dacompte-facture-finale",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment faire une facture d’acompte puis la facture finale ?"
+ },
+ {
+  "id": "bon-de-livraison",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment imprimer un bon de livraison ?",
+  "reprise": true
+ },
+ {
+  "id": "antidater-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Puis-je antidater une facture ?"
+ },
+ {
+  "id": "veulent-dire-etats-dune-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Que veulent dire les états d’une facture ?"
+ },
+ {
+  "id": "relancer",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment relancer un client qui n’a pas payé ?",
+  "reprise": true
+ },
+ {
+  "id": "facture-rejetee",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Ma facture électronique est rejetée ou refusée : que faire ?",
+  "reprise": true
+ },
+ {
+  "id": "facturer-mairie",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment facturer une mairie ou une administration ?",
+  "reprise": true
+ },
+ {
+  "id": "client-etranger",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Je vends à un client hors de France : comment faire ?",
+  "reprise": true
+ },
+ {
+  "id": "prouver-quune-vente-bien-partie",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment prouver qu’une vente est bien partie à l’étranger ?"
+ },
+ {
+  "id": "detaxe-touriste",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment faire une détaxe à un touriste ?"
+ },
+ {
+  "id": "vendre-article-facturer-livraison-frais",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment vendre un article et facturer sa livraison ou ses frais de port ?"
+ },
+ {
+  "id": "ajouter-eco-contribution-debours-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Comment ajouter une éco-contribution ou un débours sur une facture ?"
+ },
+ {
+  "id": "pourquoi-ne-pas-emettre-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures",
+  "q": "Pourquoi ne puis-je pas émettre ma facture ?"
+ },
+ {
+  "id": "avoir",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs",
+  "q": "À quoi sert un avoir ?"
+ },
+ {
+  "id": "avoir-partie-dune-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs",
+  "q": "Comment faire un avoir sur une partie d’une facture ?"
+ },
+ {
+  "id": "article-rapporte",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs",
+  "q": "Un client rapporte un article : que faire ?",
+  "reprise": true
+ },
+ {
+  "id": "avoir-rembourse",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs",
+  "q": "Un avoir rembourse-t-il mon client tout seul ?",
+  "reprise": true
+ },
+ {
+  "id": "avoir-en-credit",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs",
+  "q": "Que devient un avoir laissé en crédit ?",
+  "reprise": true
+ },
+ {
+  "id": "payer-avec-un-avoir",
+  "ou": "etablissement",
+  "partie": "etablissement/caisse",
+  "q": "Mon client veut payer avec son avoir : comment faire ?"
+ },
+ {
+  "id": "noter-remboursement-dun-avoir",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs",
+  "q": "Comment noter le remboursement d’un avoir ?"
+ },
+ {
+  "id": "annuler-avoir",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs",
+  "q": "Puis-je annuler un avoir ?"
+ },
+ {
+  "id": "larticle-rendu-revient-stock",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs",
+  "q": "L’article rendu revient-il en stock ?"
+ },
+ {
+  "id": "enregistrer-paiement",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Comment enregistrer un paiement reçu ?",
+  "reprise": true
+ },
+ {
+  "id": "enregistrer-paiement-partiel",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Comment enregistrer un paiement partiel ?"
+ },
+ {
+  "id": "client-regle-plusieurs-factures-dun",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Un client règle plusieurs factures d’un seul virement : comment faire ?"
+ },
+ {
+  "id": "client-paye-trop",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Un client a payé trop : que faire ?"
+ },
+ {
+  "id": "encaisser-lacompte-dun-devis",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Comment encaisser l’acompte d’un devis ?"
+ },
+ {
+  "id": "corriger-paiement",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Je me suis trompé en saisissant un paiement : comment corriger ?",
+  "reprise": true
+ },
+ {
+  "id": "cheque-impaye",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Un chèque revient impayé : que faire ?",
+  "reprise": true
+ },
+ {
+  "id": "trouver-recu-dun-paiement",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Où trouver le reçu d’un paiement ?"
+ },
+ {
+  "id": "quelle-date-mettre-paiement-recu",
+  "ou": "etablissement",
+  "partie": "etablissement/paiements",
+  "q": "Quelle date mettre à un paiement reçu ?"
+ },
+ {
+  "id": "paiement-ligne",
+  "ou": "etablissement",
+  "partie": "etablissement/paiement-en-ligne",
+  "q": "À quoi sert « Paiement en ligne » ?"
+ },
+ {
+  "id": "payer-par-lien",
+  "ou": "etablissement",
+  "partie": "etablissement/paiement-en-ligne",
+  "q": "Comment faire payer une facture par un lien ?",
+  "reprise": true
+ },
+ {
+  "id": "remplacer-retirer-lien-paiement",
+  "ou": "etablissement",
+  "partie": "etablissement/paiement-en-ligne",
+  "q": "Comment remplacer ou retirer un lien de paiement ?"
+ },
+ {
+  "id": "cout-lien",
+  "ou": "etablissement",
+  "partie": "etablissement/paiement-en-ligne",
+  "q": "Que coûte un paiement par un lien ?",
+  "reprise": true
+ },
+ {
+  "id": "argent-du-lien",
+  "ou": "etablissement",
+  "partie": "etablissement/paiement-en-ligne",
+  "q": "Quand l’argent d’un paiement par lien arrive-t-il sur mon compte ?",
+  "reprise": true
+ },
+ {
+  "id": "paiement-conteste",
+  "ou": "etablissement",
+  "partie": "etablissement/paiement-en-ligne",
+  "q": "Mon client conteste son paiement par carte : que faire ?",
+  "reprise": true
+ },
+ {
+  "id": "client-dit-lien-ne-marche",
+  "ou": "etablissement",
+  "partie": "etablissement/paiement-en-ligne",
+  "q": "Mon client dit que le lien ne marche plus : pourquoi ?"
+ },
+ {
+  "id": "rembourser-client-paye-par-lien",
+  "ou": "etablissement",
+  "partie": "etablissement/paiement-en-ligne",
+  "q": "Comment rembourser un client qui a payé par le lien ?"
+ },
+ {
+  "id": "mettre-route-relances-automatiques",
+  "ou": "etablissement",
+  "partie": "etablissement/relances",
+  "q": "Comment mettre en route les relances automatiques ?"
+ },
+ {
+  "id": "disent-relances-changer-leur-texte",
+  "ou": "etablissement",
+  "partie": "etablissement/relances",
+  "q": "Que disent les relances, et puis-je changer leur texte ?"
+ },
+ {
+  "id": "quand-relances-partent-elles",
+  "ou": "etablissement",
+  "partie": "etablissement/relances",
+  "q": "Quand les relances partent-elles ?"
+ },
+ {
+  "id": "ne-pas-relancer-client",
+  "ou": "etablissement",
+  "partie": "etablissement/relances",
+  "q": "Comment ne pas relancer un client ?"
+ },
+ {
+  "id": "e-mail-nest-pas-arrive",
+  "ou": "etablissement",
+  "partie": "etablissement/relances",
+  "q": "Un e-mail n’est pas arrivé à mon client : comment le savoir ?"
+ },
+ {
+  "id": "penalites-retard-40-sajoutent-ils",
+  "ou": "etablissement",
+  "partie": "etablissement/relances",
+  "q": "Les pénalités de retard et les 40 € s’ajoutent-ils tout seuls ?"
+ },
+ {
+  "id": "regle-on-factures-devis",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-et-devis",
+  "q": "Que règle-t-on dans « Factures et devis » ?"
+ },
+ {
+  "id": "ajouter-logo",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-et-devis",
+  "q": "Comment ajouter le logo de mon établissement ?",
+  "reprise": true
+ },
+ {
+  "id": "aspect-factures",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-et-devis",
+  "q": "Puis-je changer l’aspect de mes factures ?",
+  "reprise": true
+ },
+ {
+  "id": "changer-delai-paiement-habituel",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-et-devis",
+  "q": "Comment changer mon délai de paiement habituel ?"
+ },
+ {
+  "id": "regler-duree-validite-devis",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-et-devis",
+  "q": "Comment régler la durée de validité de mes devis ?"
+ },
+ {
+  "id": "page-e-reporting",
+  "ou": "etablissement",
+  "partie": "etablissement/e-reporting",
+  "q": "À quoi sert la page « E-reporting » ?"
+ },
+ {
+  "id": "ventes-particuliers",
+  "ou": "etablissement",
+  "partie": "etablissement/e-reporting",
+  "q": "Mes ventes aux particuliers sont-elles aussi déclarées ?",
+  "reprise": true
+ },
+ {
+  "id": "transmission-erreur",
+  "ou": "etablissement",
+  "partie": "etablissement/e-reporting",
+  "q": "Une transmission est en erreur : que dois-je faire ?"
+ },
+ {
+  "id": "produits-automatiques",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Faut-il créer mes produits un par un ?",
+  "reprise": true
+ },
+ {
+  "id": "retrouver-produit-voir-stock",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment retrouver un produit et voir son stock ?"
+ },
+ {
+  "id": "creer-article-fabrique",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment créer un article que je fabrique ?"
+ },
+ {
+  "id": "changer-prix",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Puis-je changer un prix moi-même ?",
+  "reprise": true
+ },
+ {
+  "id": "veut-dire-prix-revoir",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Que veut dire « Prix à revoir » ?"
+ },
+ {
+  "id": "stock-vide",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Puis-je vendre un article qui n’est plus en stock ?",
+  "reprise": true
+ },
+ {
+  "id": "compter-stock",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment compter mon stock ?",
+  "reprise": true
+ },
+ {
+  "id": "corriger-stock-dun-seul-produit",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment corriger le stock d’un seul produit ?"
+ },
+ {
+  "id": "article-casse",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Un article est cassé, perdu ou volé : comment le sortir du stock ?",
+  "reprise": true
+ },
+ {
+  "id": "noter-don-marchandises",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment noter un don de marchandises ?"
+ },
+ {
+  "id": "jai-pris-article-moi-sortir",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "J’ai pris un article pour moi : comment le sortir du stock ?"
+ },
+ {
+  "id": "creer-categorie-unite-vente",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment créer une catégorie ou une unité de vente ?"
+ },
+ {
+  "id": "grouper-modeles",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment grouper des produits par modèle ?",
+  "reprise": true
+ },
+ {
+  "id": "retirer-produit",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment ne plus vendre un produit ?",
+  "reprise": true
+ },
+ {
+  "id": "imprimer-etiquette-utiliser-code-barres",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment imprimer une étiquette ou utiliser un code-barres ?"
+ },
+ {
+  "id": "etre-prevenu-quand-stock-bas",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Comment être prévenu quand le stock est bas ?"
+ },
+ {
+  "id": "dou-vient-cout-dachat-dun",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "D’où vient le coût d’achat d’un produit ?"
+ },
+ {
+  "id": "voir-toutes-entrees-sorties-dun",
+  "ou": "etablissement",
+  "partie": "etablissement/produits",
+  "q": "Où voir toutes les entrées et sorties d’un produit ?"
+ },
+ {
+  "id": "ajouter-service",
+  "ou": "etablissement",
+  "partie": "etablissement/services",
+  "q": "Comment ajouter un service ou une prestation ?",
+  "reprise": true
+ },
+ {
+  "id": "choisir-tva-dun-service",
+  "ou": "etablissement",
+  "partie": "etablissement/services",
+  "q": "Comment choisir la TVA d’un service ?"
+ },
+ {
+  "id": "importer-services-plats-depuis-fichier",
+  "ou": "etablissement",
+  "partie": "etablissement/services",
+  "q": "Comment importer mes services ou mes plats depuis un fichier ?"
+ },
+ {
+  "id": "place-emporter-regler-plat",
+  "ou": "etablissement",
+  "partie": "etablissement/services",
+  "q": "Sur place ou à emporter : comment régler un plat ?"
+ },
+ {
+  "id": "changer-prix-dun-service-ne",
+  "ou": "etablissement",
+  "partie": "etablissement/services",
+  "q": "Comment changer le prix d’un service ou ne plus le vendre ?"
+ },
+ {
+  "id": "prix-de-vente",
+  "ou": "etablissement",
+  "partie": "etablissement/prix-de-vente",
+  "q": "Comment PILIQI fait-il mes prix de vente ?",
+  "reprise": true
+ },
+ {
+  "id": "regler-paliers-bareme",
+  "ou": "etablissement",
+  "partie": "etablissement/prix-de-vente",
+  "q": "Comment régler les paliers de mon barème ?"
+ },
+ {
+  "id": "mots-cles",
+  "ou": "etablissement",
+  "partie": "etablissement/prix-de-vente",
+  "q": "À quoi servent les mots-clés du barème ?",
+  "reprise": true
+ },
+ {
+  "id": "arrondir-prix-par-exemple-99",
+  "ou": "etablissement",
+  "partie": "etablissement/prix-de-vente",
+  "q": "Comment arrondir mes prix (par exemple à ,99) ?"
+ },
+ {
+  "id": "essayer-bareme-avant-lenregistrer",
+  "ou": "etablissement",
+  "partie": "etablissement/prix-de-vente",
+  "q": "Comment essayer mon barème avant de l’enregistrer ?"
+ },
+ {
+  "id": "jai-change-bareme-prix-changent",
+  "ou": "etablissement",
+  "partie": "etablissement/prix-de-vente",
+  "q": "J’ai changé mon barème : mes prix changent-ils tout de suite ?"
+ },
+ {
+  "id": "piliqi-mavertit-dune-vente-perte",
+  "ou": "etablissement",
+  "partie": "etablissement/prix-de-vente",
+  "q": "PILIQI m’avertit d’une vente à perte : pourquoi ?"
+ },
+ {
+  "id": "facture-achat",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment enregistrer une facture d’achat ?",
+  "reprise": true
+ },
+ {
+  "id": "marchandise-mais-pas-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "La marchandise est là, mais pas la facture : que faire ?"
+ },
+ {
+  "id": "quelle-difference-entre-achat-brouillon",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Quelle différence entre un achat en brouillon et un achat validé ?"
+ },
+ {
+  "id": "corriger-achat",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "J’ai validé une facture d’achat avec une erreur : que faire ?",
+  "reprise": true
+ },
+ {
+  "id": "joindre-facture-fournisseur-photo-pdf",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment joindre la facture du fournisseur en photo ou en PDF ?"
+ },
+ {
+  "id": "factures-recues",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Où arrivent les factures de mes fournisseurs ?",
+  "reprise": true
+ },
+ {
+  "id": "refuser-contester-facture-recue",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment refuser ou contester une facture reçue ?"
+ },
+ {
+  "id": "ajouter-frais-transport-cout-produits",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment ajouter les frais de transport au coût de mes produits ?"
+ },
+ {
+  "id": "acheter-autre-pays-deurope-hors",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment acheter dans un autre pays d’Europe ou hors d’Europe ?"
+ },
+ {
+  "id": "payer-achat",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment noter le paiement d’un achat ?",
+  "reprise": true
+ },
+ {
+  "id": "retirer-paiement-note-par-erreur",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Comment retirer un paiement noté par erreur sur un achat ?"
+ },
+ {
+  "id": "comptable-demande-piece-achat-repondre",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Mon comptable me demande une pièce sur un achat : où répondre ?"
+ },
+ {
+  "id": "fournisseur-franchise-tva-saisir",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Mon fournisseur est en franchise de TVA : que saisir ?"
+ },
+ {
+  "id": "pourquoi-ne-pas-valider-facture",
+  "ou": "etablissement",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Pourquoi ne puis-je pas valider ma facture d’achat ?"
+ },
+ {
+  "id": "avoir-fournisseur",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs-fournisseur",
+  "q": "Mon fournisseur me fait un avoir : où le saisir ?",
+  "reprise": true
+ },
+ {
+  "id": "rends-marchandise-fournisseur",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs-fournisseur",
+  "q": "Je rends de la marchandise à mon fournisseur : comment faire ?"
+ },
+ {
+  "id": "fournisseur-na-pas-encore-envoye",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs-fournisseur",
+  "q": "Le fournisseur n’a pas encore envoyé son avoir : que faire ?"
+ },
+ {
+  "id": "devient-montant-lavoir-fournisseur",
+  "ou": "etablissement",
+  "partie": "etablissement/avoirs-fournisseur",
+  "q": "Que devient le montant de l’avoir du fournisseur ?"
+ },
+ {
+  "id": "commander",
+  "ou": "etablissement",
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "q": "Comment commander à un fournisseur ?",
+  "reprise": true
+ },
+ {
+  "id": "transformer-commande-facture-dachat",
+  "ou": "etablissement",
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "q": "Comment transformer une commande en facture d’achat ?"
+ },
+ {
+  "id": "nai-recu-quune-partie-commande",
+  "ou": "etablissement",
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "q": "Je n’ai reçu qu’une partie de ma commande : que faire ?"
+ },
+ {
+  "id": "annuler-commande",
+  "ou": "etablissement",
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "q": "Comment annuler une commande ?"
+ },
+ {
+  "id": "linventaire-douverture",
+  "ou": "etablissement",
+  "partie": "etablissement/inventaire-d-ouverture",
+  "q": "À quoi sert l’inventaire d’ouverture ?"
+ },
+ {
+  "id": "saisir-stock-jai-deja",
+  "ou": "etablissement",
+  "partie": "etablissement/inventaire-d-ouverture",
+  "q": "Comment saisir le stock que j’ai déjà ?"
+ },
+ {
+  "id": "importer-stock-depuis-fichier",
+  "ou": "etablissement",
+  "partie": "etablissement/inventaire-d-ouverture",
+  "q": "Comment importer mon stock depuis un fichier ?"
+ },
+ {
+  "id": "jai-fait-erreur-inventaire-valide",
+  "ou": "etablissement",
+  "partie": "etablissement/inventaire-d-ouverture",
+  "q": "J’ai fait une erreur dans mon inventaire validé : que faire ?"
+ },
+ {
+  "id": "livre-police-doit-tenir",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "À quoi sert le livre de police, et qui doit le tenir ?"
+ },
+ {
+  "id": "acheter-particulier",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment acheter un objet d’occasion à un particulier ?",
+  "reprise": true
+ },
+ {
+  "id": "quelle-piece-didentite-demander-vendeur",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Quelle pièce d’identité demander au vendeur ?"
+ },
+ {
+  "id": "payer-particulier-jachete-objet",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment payer un particulier à qui j’achète un objet ?"
+ },
+ {
+  "id": "depot-vente",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment prendre un objet en dépôt-vente ?",
+  "reprise": true
+ },
+ {
+  "id": "lobjet-depose-vendu-regler-deposant",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "L’objet déposé est vendu : comment régler le déposant ?"
+ },
+ {
+  "id": "rendre-objet-deposant-prolonger-depot",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment rendre un objet au déposant ou prolonger le dépôt ?"
+ },
+ {
+  "id": "suis-trompe-livre-police-corriger",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Je me suis trompé dans le livre de police : comment corriger ?"
+ },
+ {
+  "id": "police-veut-voir-livre-presenter",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "La police veut voir mon livre : comment le présenter ?"
+ },
+ {
+  "id": "ajouter-bon-signe-photo-ligne",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment ajouter le bon signé ou une photo à une ligne ?"
+ },
+ {
+  "id": "enregistrer-recepisse-declaration-revendeur",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Où enregistrer le récépissé de ma déclaration de revendeur ?"
+ },
+ {
+  "id": "javais-livre-papier",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "J’avais un livre en papier : que faire ?"
+ },
+ {
+  "id": "tva-occasion",
+  "ou": "etablissement",
+  "partie": "etablissement/livre-de-police",
+  "q": "Comment se calcule la TVA d’un objet d’occasion ?",
+  "reprise": true
+ },
+ {
+  "id": "ouvrir-sejour",
+  "ou": "etablissement",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Comment ouvrir un séjour ?"
+ },
+ {
+  "id": "ajouter-repas-service-note-dun",
+  "ou": "etablissement",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Comment ajouter un repas ou un service à la note d’un client ?"
+ },
+ {
+  "id": "facturer-sejour",
+  "ou": "etablissement",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Comment facturer un séjour ?"
+ },
+ {
+  "id": "client-part-plus-tot-reste",
+  "ou": "etablissement",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Le client part plus tôt ou reste plus longtemps : que faire ?"
+ },
+ {
+  "id": "client-parti-sans-payer",
+  "ou": "etablissement",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Un client est parti sans payer : que faire ?"
+ },
+ {
+  "id": "corriger-ligne-note",
+  "ou": "etablissement",
+  "partie": "etablissement/sejours-en-cours",
+  "q": "Comment corriger une ligne de la note ?"
+ },
+ {
+  "id": "taxe-de-sejour",
+  "ou": "etablissement",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Comment gérer la taxe de séjour ?",
+  "reprise": true
+ },
+ {
+  "id": "trouver-saisir-tarif-commune",
+  "ou": "etablissement",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Où trouver et saisir le tarif de ma commune ?"
+ },
+ {
+  "id": "ne-paie-pas-taxe-sejour",
+  "ou": "etablissement",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Qui ne paie pas la taxe de séjour ?"
+ },
+ {
+  "id": "ajouter-hebergement",
+  "ou": "etablissement",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Comment ajouter un hébergement ?"
+ },
+ {
+  "id": "reverser-taxe-sejour-commune",
+  "ou": "etablissement",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Comment reverser la taxe de séjour à ma commune ?"
+ },
+ {
+  "id": "ouvrir-chantier",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Comment ouvrir un chantier ?"
+ },
+ {
+  "id": "chantier-situations",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Comment facturer un chantier au fur et à mesure ?",
+  "reprise": true
+ },
+ {
+  "id": "ajouter-travaux-non-prevus-avenant",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Comment ajouter des travaux non prévus (avenant) ?"
+ },
+ {
+  "id": "quel-taux-tva-travaux-chez",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Quel taux de TVA pour des travaux chez un particulier ?"
+ },
+ {
+  "id": "doit-signer-client-taux-reduit",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Que doit signer mon client pour le taux réduit ?"
+ },
+ {
+  "id": "marche-retenue-garantie",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Comment marche la retenue de garantie ?"
+ },
+ {
+  "id": "noter-reception-chantier-reserves",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Comment noter la réception du chantier et les réserves ?"
+ },
+ {
+  "id": "facture-fin-chantier",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Comment faire la facture de fin de chantier ?"
+ },
+ {
+  "id": "suis-sous-traitant-facturer-sans",
+  "ou": "etablissement",
+  "partie": "etablissement/chantiers",
+  "q": "Je suis sous-traitant : comment facturer sans TVA ?"
+ },
+ {
+  "id": "retenues-encaisser",
+  "ou": "etablissement",
+  "partie": "etablissement/retenues-a-encaisser",
+  "q": "À quoi sert « Retenues à encaisser » ?"
+ },
+ {
+  "id": "quand-reclamer-retenue-garantie",
+  "ou": "etablissement",
+  "partie": "etablissement/retenues-a-encaisser",
+  "q": "Quand puis-je réclamer une retenue de garantie ?"
+ },
+ {
+  "id": "client-soppose-payer-retenue",
+  "ou": "etablissement",
+  "partie": "etablissement/retenues-a-encaisser",
+  "q": "Mon client s’oppose à payer la retenue : que faire ?"
+ },
+ {
+  "id": "attestations-dassurance",
+  "ou": "etablissement",
+  "partie": "etablissement/attestations-d-assurance",
+  "q": "À quoi sert « Attestations d’assurance » ?"
+ },
+ {
+  "id": "attestation-dassurance-expiree-passe",
+  "ou": "etablissement",
+  "partie": "etablissement/attestations-d-assurance",
+  "q": "Mon attestation d’assurance est expirée : que se passe-t-il ?"
+ },
+ {
+  "id": "contrat-location",
+  "ou": "etablissement",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment faire un contrat de location ?",
+  "reprise": true
+ },
+ {
+  "id": "encaisser-rendre-depot-garantie",
+  "ou": "etablissement",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment encaisser puis rendre un dépôt de garantie ?"
+ },
+ {
+  "id": "lobjet-loue-revient-abime-garder",
+  "ou": "etablissement",
+  "partie": "etablissement/contrats-de-location",
+  "q": "L’objet loué revient abîmé : comment garder une partie du dépôt ?"
+ },
+ {
+  "id": "facturer-loyers",
+  "ou": "etablissement",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment facturer les loyers ?"
+ },
+ {
+  "id": "finir-contrat-location",
+  "ou": "etablissement",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment finir un contrat de location ?"
+ },
+ {
+  "id": "signer-contrat-location",
+  "ou": "etablissement",
+  "partie": "etablissement/contrats-de-location",
+  "q": "Comment faire signer un contrat de location ?"
+ },
+ {
+  "id": "ajouter-vendeur",
+  "ou": "etablissement",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Comment ajouter un vendeur ?"
+ },
+ {
+  "id": "changer-peut-compte",
+  "ou": "etablissement",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Comment changer ce que peut faire un compte ?"
+ },
+ {
+  "id": "vendeur-oublie-mot-passe",
+  "ou": "etablissement",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Un vendeur a oublié son mot de passe : que faire ?"
+ },
+ {
+  "id": "suspendre-compte-retirer",
+  "ou": "etablissement",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Comment suspendre un compte ou le retirer ?"
+ },
+ {
+  "id": "nommer-responsable",
+  "ou": "etablissement",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Comment nommer un responsable ?"
+ },
+ {
+  "id": "bouton-manque-vendeur-pourquoi",
+  "ou": "etablissement",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Un bouton manque à un vendeur : pourquoi ?"
+ },
+ {
+  "id": "voit-vendeur-piliqi",
+  "ou": "etablissement",
+  "partie": "etablissement/equipe-de-l-etablissement",
+  "q": "Que voit un vendeur dans PILIQI ?"
+ },
+ {
+  "id": "poste-reconnu",
+  "ou": "etablissement",
+  "partie": "etablissement/postes-reconnus",
+  "q": "À quoi sert un poste reconnu ?"
+ },
+ {
+  "id": "reconnaitre-ordinateur-tablette",
+  "ou": "etablissement",
+  "partie": "etablissement/postes-reconnus",
+  "q": "Comment reconnaître un ordinateur ou une tablette ?"
+ },
+ {
+  "id": "retirer-poste-perdu-vole",
+  "ou": "etablissement",
+  "partie": "etablissement/postes-reconnus",
+  "q": "Comment retirer un poste perdu ou volé ?"
+ },
+ {
+  "id": "pourquoi-piliqi-refuse-connexion-poste",
+  "ou": "etablissement",
+  "partie": "etablissement/postes-reconnus",
+  "q": "Pourquoi PILIQI refuse-t-il la connexion sur ce poste ?"
+ },
+ {
+  "id": "telecharger-documents",
+  "ou": "etablissement",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Comment télécharger mes documents d’une période ?",
+  "reprise": true
+ },
+ {
+  "id": "sous-quels-formats-telecharger-documents",
+  "ou": "etablissement",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Sous quels formats puis-je télécharger mes documents ?"
+ },
+ {
+  "id": "fichier-preparation-retrouver",
+  "ou": "etablissement",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Mon fichier est en préparation : où le retrouver ?"
+ },
+ {
+  "id": "donner-documents-comptable-sil-nest",
+  "ou": "etablissement",
+  "partie": "etablissement/telecharger-les-documents",
+  "q": "Comment donner mes documents à mon comptable s’il n’est pas dans PILIQI ?"
+ },
+ {
+  "id": "pourquoi-ne-pas-changer-regime",
+  "ou": "etablissement",
+  "partie": "etablissement/la-societe",
+  "q": "Pourquoi ne puis-je pas changer le régime de TVA ici ?"
+ },
+ {
+  "id": "changer-ladresse-telephone-mail-imprimes",
+  "ou": "etablissement",
+  "partie": "etablissement/la-societe",
+  "q": "Comment changer l’adresse, le téléphone ou l’e-mail imprimés sur mes documents ?"
+ },
+ {
+  "id": "changer-nom",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment changer mon nom ?"
+ },
+ {
+  "id": "changer-email",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment changer mon adresse e-mail de connexion ?",
+  "reprise": true
+ },
+ {
+  "id": "changer-mot-passe",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment changer mon mot de passe ?"
+ },
+ {
+  "id": "double-authentification",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment mettre en place la double authentification ?",
+  "reprise": true
+ },
+ {
+  "id": "sont-codes-secours",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Que sont les codes de secours ?"
+ },
+ {
+  "id": "telephone-perdu",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "J’ai perdu le téléphone qui me donne mes codes",
+  "reprise": true
+ },
+ {
+  "id": "changer-telephone-codes",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment changer de téléphone pour mes codes ?"
+ },
+ {
+  "id": "quest-quun-appareil-confiance",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Qu’est-ce qu’un appareil de confiance ?"
+ },
+ {
+  "id": "fermer-session-autre-appareil",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment fermer ma session sur un autre appareil ?"
+ },
+ {
+  "id": "passer-theme-sombre",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment passer en thème sombre ?"
+ },
+ {
+  "id": "aller-plus-vite-avec-recherche",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment aller plus vite avec la recherche Ctrl K ?"
+ },
+ {
+  "id": "cloche",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "À quoi sert la cloche ?"
+ },
+ {
+  "id": "veut-dire-cette-page-nest",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Que veut dire « Cette page n’est pas ouverte à votre compte » ?"
+ },
+ {
+  "id": "piliqi-affiche-erreur-geste-enregistre",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "PILIQI affiche une erreur : mon geste est-il enregistré ?"
+ },
+ {
+  "id": "connexion-coupe-pendant-saisissais",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Ma connexion a coupé pendant que je saisissais : que faire ?"
+ },
+ {
+  "id": "ecrire-lediteur-piliqi",
+  "ou": "tous",
+  "partie": "acces/profil",
+  "q": "Comment écrire à l’éditeur de PILIQI ?"
+ },
+ {
+  "id": "mot-de-passe",
+  "ou": "tous",
+  "partie": "acces/connexion",
+  "q": "J’ai oublié mon mot de passe : que faire ?",
+  "reprise": true
+ },
+ {
+  "id": "suis-vendeur-jai-oublie-mot",
+  "ou": "tous",
+  "partie": "acces/connexion",
+  "q": "Je suis vendeur et j’ai oublié mon mot de passe : que faire ?"
+ },
+ {
+  "id": "pourquoi-piliqi-demande-code",
+  "ou": "tous",
+  "partie": "acces/connexion",
+  "q": "Pourquoi PILIQI me demande-t-il un code ?"
+ },
+ {
+  "id": "pourquoi-ai-ete-deconnecte",
+  "ou": "tous",
+  "partie": "acces/connexion",
+  "q": "Pourquoi ai-je été déconnecté ?"
+ },
+ {
+  "id": "montre-tableau-bord-societe",
+  "ou": "societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "Que montre le tableau de bord de la société ?"
+ },
+ {
+  "id": "par-commencer-quand-societe-vient",
+  "ou": "societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "Par où commencer quand ma société vient d’être inscrite ?"
+ },
+ {
+  "id": "veut-dire-ligne-lespace-societe",
+  "ou": "societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "Que veut dire une ligne d’« À faire » dans l’espace de la société ?"
+ },
+ {
+  "id": "aller-etablissement-revenir-societe",
+  "ou": "societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "Comment aller dans un établissement, puis revenir à la société ?"
+ },
+ {
+  "id": "ranger-graphiques",
+  "ou": "societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "Comment ranger mes graphiques ?"
+ },
+ {
+  "id": "piliqi-signale-achat-saisi-deux",
+  "ou": "societe",
+  "partie": "societe/tableau-de-bord",
+  "q": "PILIQI me signale un achat saisi deux fois : que faire ?"
+ },
+ {
+  "id": "essai-gratuit",
+  "ou": "societe",
+  "partie": "acces/inscription",
+  "q": "Comment marche l’essai gratuit ?",
+  "reprise": true
+ },
+ {
+  "id": "essai-vendre",
+  "ou": "societe",
+  "partie": "acces/inscription",
+  "q": "Puis-je vendre et facturer pendant l’essai ?",
+  "reprise": true
+ },
+ {
+  "id": "essai-fin",
+  "ou": "societe",
+  "partie": "acces/inscription",
+  "q": "Que se passe-t-il à la fin des 14 jours ?",
+  "reprise": true
+ },
+ {
+  "id": "preparer-pendant-quatorze-jours-gratuits",
+  "ou": "societe",
+  "partie": "acces/inscription",
+  "q": "Que puis-je préparer pendant mes quatorze jours gratuits ?"
+ },
+ {
+  "id": "quitter-piliqi-pendant-lessai",
+  "ou": "societe",
+  "partie": "acces/inscription",
+  "q": "Comment quitter PILIQI pendant l’essai ?"
+ },
+ {
+  "id": "pourquoi-piliqi-verifie-societe-par",
+  "ou": "societe",
+  "partie": "societe/verification",
+  "q": "Pourquoi PILIQI vérifie-t-il ma société par courrier ?"
+ },
+ {
+  "id": "courrier-depart",
+  "ou": "societe",
+  "partie": "societe/verification",
+  "q": "Quand le courrier recommandé part-il, et à quelle adresse ?",
+  "reprise": true
+ },
+ {
+  "id": "courrier-code",
+  "ou": "societe",
+  "partie": "societe/verification",
+  "q": "Où saisir le code du courrier ?",
+  "reprise": true
+ },
+ {
+  "id": "courrier-absent",
+  "ou": "societe",
+  "partie": "societe/verification",
+  "q": "Le courrier n’arrive pas",
+  "reprise": true
+ },
+ {
+  "id": "adresse-change-depuis-linscription",
+  "ou": "societe",
+  "partie": "societe/verification",
+  "q": "Mon adresse a changé depuis l’inscription : que faire ?"
+ },
+ {
+  "id": "avant-davoir-code",
+  "ou": "societe",
+  "partie": "societe/verification",
+  "q": "Que puis-je faire avant d’avoir le code ?"
+ },
+ {
+  "id": "code-refuse",
+  "ou": "societe",
+  "partie": "societe/verification",
+  "q": "Mon code est refusé : que faire ?"
+ },
+ {
+  "id": "mabonner",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Comment m’abonner ?"
+ },
+ {
+  "id": "payer-annee",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Puis-je payer à l’année ?",
+  "reprise": true
+ },
+ {
+  "id": "changer-moyen-paiement",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Comment changer ma carte ou mon prélèvement ?",
+  "reprise": true
+ },
+ {
+  "id": "paiement-abonnement-refuse",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Le paiement de mon abonnement est refusé : que se passe-t-il ?",
+  "reprise": true
+ },
+ {
+  "id": "factures-piliqi",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Où trouver les factures de PILIQI ?",
+  "reprise": true
+ },
+ {
+  "id": "calculee-facture-piliqi",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Comment est calculée ma facture de PILIQI ?"
+ },
+ {
+  "id": "depasser-factures",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Que se passe-t-il si je dépasse mon nombre de factures ?",
+  "reprise": true
+ },
+ {
+  "id": "factures-comptees",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Quelles factures comptent ?",
+  "reprise": true
+ },
+ {
+  "id": "comptes-comptes",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Qui compte comme un compte ?",
+  "reprise": true
+ },
+ {
+  "id": "prendre-plus-factures-par-mois",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Comment prendre plus de factures par mois ?"
+ },
+ {
+  "id": "place-pleine",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Que se passe-t-il quand la place de mes documents est pleine ?",
+  "reprise": true
+ },
+ {
+  "id": "resilier",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Comment résilier mon abonnement ?",
+  "reprise": true
+ },
+ {
+  "id": "jai-resilie-revenir",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "J’ai résilié : puis-je revenir ?"
+ },
+ {
+  "id": "veut-dire-lecture-seule",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Que veut dire « lecture seule » ?"
+ },
+ {
+  "id": "annuler-resiliation-changement-venir",
+  "ou": "societe",
+  "partie": "societe/abonnement",
+  "q": "Comment annuler une résiliation ou un changement à venir ?"
+ },
+ {
+  "id": "changer-fonctions",
+  "ou": "societe",
+  "partie": "societe/fonctions-et-options",
+  "q": "Comment ajouter ou retirer une fonction ?",
+  "reprise": true
+ },
+ {
+  "id": "chaque-fonction",
+  "ou": "societe",
+  "partie": "societe/fonctions-et-options",
+  "q": "À quoi sert chaque fonction ?"
+ },
+ {
+  "id": "quelles-fonctions",
+  "ou": "societe",
+  "partie": "societe/fonctions-et-options",
+  "q": "Quelles fonctions me faut-il ?"
+ },
+ {
+  "id": "fonction-grisee-pourquoi",
+  "ou": "societe",
+  "partie": "societe/fonctions-et-options",
+  "q": "Une fonction est grisée : pourquoi ?"
+ },
+ {
+  "id": "passe-quand-retire-fonction",
+  "ou": "societe",
+  "partie": "societe/fonctions-et-options",
+  "q": "Que se passe-t-il quand je retire une fonction ?"
+ },
+ {
+  "id": "quest-plafond-prix",
+  "ou": "societe",
+  "partie": "societe/fonctions-et-options",
+  "q": "Qu’est-ce que le plafond du prix ?"
+ },
+ {
+  "id": "micro-entrepreneur",
+  "ou": "societe",
+  "partie": "societe/fonctions-et-options",
+  "q": "Je suis micro-entrepreneur : que me faut-il ?",
+  "reprise": true
+ },
+ {
+  "id": "remplir-identite",
+  "ou": "societe",
+  "partie": "societe/identite",
+  "q": "Que faut-il remplir dans « Identité » ?"
+ },
+ {
+  "id": "changer-ladresse-siege-forme-societe",
+  "ou": "societe",
+  "partie": "societe/identite",
+  "q": "Comment changer l’adresse du siège ou la forme de ma société ?"
+ },
+ {
+  "id": "indiquer-mediateur-consommation",
+  "ou": "societe",
+  "partie": "societe/identite",
+  "q": "Où indiquer mon médiateur de la consommation ?"
+ },
+ {
+  "id": "deposer-assurance-professionnelle-decennale",
+  "ou": "societe",
+  "partie": "societe/identite",
+  "q": "Où déposer mon assurance professionnelle ou décennale ?"
+ },
+ {
+  "id": "ajouter-etablissement",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "Comment ajouter un établissement ?",
+  "reprise": true
+ },
+ {
+  "id": "choisir-activites",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "Où choisir ce que vend mon établissement (ses activités) ?",
+  "reprise": true
+ },
+ {
+  "id": "jai-coche-mauvaise-activite-retirer",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "J’ai coché une mauvaise activité : comment la retirer ?"
+ },
+ {
+  "id": "etablissement-demenage-siret",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "Mon établissement déménage : que faire du SIRET ?"
+ },
+ {
+  "id": "letablissement-principal",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "À quoi sert l’établissement principal ?"
+ },
+ {
+  "id": "fermer-etablissement",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "Comment fermer un établissement ?",
+  "reprise": true
+ },
+ {
+  "id": "rouvrir-etablissement-ferme",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "Comment rouvrir un établissement fermé ?"
+ },
+ {
+  "id": "vends-etablissements",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "Je vends un de mes établissements : comment faire ?"
+ },
+ {
+  "id": "etablissements-partagent-ils-leurs-clients",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "Les établissements partagent-ils leurs clients et leur stock ?"
+ },
+ {
+  "id": "outre-mer",
+  "ou": "societe",
+  "partie": "societe/etablissements",
+  "q": "Mon établissement est outre-mer : quelle TVA s’applique ?",
+  "reprise": true
+ },
+ {
+  "id": "quels-types-comptes-creer",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Quels types de comptes puis-je créer ?"
+ },
+ {
+  "id": "creer-administrateur",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Comment créer un administrateur ?"
+ },
+ {
+  "id": "creer-responsable-vendeur",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Comment créer un responsable ou un vendeur ?"
+ },
+ {
+  "id": "choisir-autorisations",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Comment choisir ce qu’un compte peut faire ?",
+  "reprise": true
+ },
+ {
+  "id": "comptable-salarie",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Mon comptable est mon salarié : comment lui donner la comptabilité ?"
+ },
+ {
+  "id": "compte-peut-travailler-plusieurs-etablissements",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Un compte peut-il travailler dans plusieurs établissements ?"
+ },
+ {
+  "id": "salarie-part",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Un salarié s’en va : que faire de son compte ?",
+  "reprise": true
+ },
+ {
+  "id": "remettre-compte-suspendu-retire",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Comment remettre un compte suspendu ou retiré ?"
+ },
+ {
+  "id": "changer-role-dun-compte",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Comment changer le rôle d’un compte ?"
+ },
+ {
+  "id": "transmettre-societe",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Je cède ma société : comment transmettre l’accès ?",
+  "reprise": true
+ },
+ {
+  "id": "pourquoi-indiquer-dirigeant-non-salarie",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Pourquoi indiquer un dirigeant non salarié ?"
+ },
+ {
+  "id": "redonner-lacces-quelquun-perdu-mot",
+  "ou": "societe",
+  "partie": "societe/comptes",
+  "q": "Comment redonner l’accès à quelqu’un qui a perdu son mot de passe ?"
+ },
+ {
+  "id": "creer-fournisseur",
+  "ou": "societe",
+  "partie": "societe/fournisseurs",
+  "q": "Comment créer un fournisseur ?"
+ },
+ {
+  "id": "ajouter-changer-compte-bancaire-dun",
+  "ou": "societe",
+  "partie": "societe/fournisseurs",
+  "q": "Comment ajouter ou changer le compte bancaire d’un fournisseur ?"
+ },
+ {
+  "id": "pourquoi-confirmer-compte-bancaire",
+  "ou": "societe",
+  "partie": "societe/fournisseurs",
+  "q": "Pourquoi faut-il confirmer un compte bancaire ?"
+ },
+ {
+  "id": "compte-bancaire-dune-facture-different",
+  "ou": "societe",
+  "partie": "societe/fournisseurs",
+  "q": "Le compte bancaire d’une facture est différent : que faire ?"
+ },
+ {
+  "id": "importer-fournisseurs",
+  "ou": "societe",
+  "partie": "societe/fournisseurs",
+  "q": "Comment importer mes fournisseurs ?"
+ },
+ {
+  "id": "archiver-fournisseur",
+  "ou": "societe",
+  "partie": "societe/fournisseurs",
+  "q": "Comment archiver un fournisseur ?"
+ },
+ {
+  "id": "ranger-documents-dun-fournisseur",
+  "ou": "societe",
+  "partie": "societe/fournisseurs",
+  "q": "Comment ranger les documents d’un fournisseur ?"
+ },
+ {
+  "id": "page-ventes-societe",
+  "ou": "societe",
+  "partie": "societe/ventes",
+  "q": "À quoi sert la page « Ventes » de la société ?"
+ },
+ {
+  "id": "pourquoi-ne-pas-vendre-depuis",
+  "ou": "societe",
+  "partie": "societe/ventes",
+  "q": "Pourquoi ne puis-je pas vendre depuis l’espace de la société ?"
+ },
+ {
+  "id": "page-achats-depenses",
+  "ou": "societe",
+  "partie": "societe/achats-et-depenses",
+  "q": "À quoi sert la page « Achats et dépenses » ?"
+ },
+ {
+  "id": "voir-stock-tous-etablissements",
+  "ou": "societe",
+  "partie": "societe/stock-et-occasions",
+  "q": "Où voir le stock de tous mes établissements ?"
+ },
+ {
+  "id": "mettre-objet-atelier-reserver",
+  "ou": "societe",
+  "partie": "societe/stock-et-occasions",
+  "q": "Comment mettre un objet en atelier ou le réserver ?"
+ },
+ {
+  "id": "ouvrir-livre-police",
+  "ou": "societe",
+  "partie": "societe/stock-et-occasions",
+  "q": "Comment ouvrir un livre de police ?"
+ },
+ {
+  "id": "declarer-activite-revendeur-dobjets-doccasion",
+  "ou": "societe",
+  "partie": "societe/stock-et-occasions",
+  "q": "Où déclarer mon activité de revendeur d’objets d’occasion ?"
+ },
+ {
+  "id": "clore-livre-police",
+  "ou": "societe",
+  "partie": "societe/stock-et-occasions",
+  "q": "Comment clore un livre de police ?"
+ },
+ {
+  "id": "ajouter-charge",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment ajouter une charge (loyer, téléphone, assurance…) ?",
+  "reprise": true
+ },
+ {
+  "id": "charge-facture-dachat-quelle-difference",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Une charge ou une facture d’achat : quelle différence ?"
+ },
+ {
+  "id": "joindre-piece-dune-charge",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment joindre la pièce d’une charge ?"
+ },
+ {
+  "id": "veut-dire-valider-charge",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Que veut dire « à valider » pour une charge ?"
+ },
+ {
+  "id": "corriger-charge-validee",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment corriger une charge validée ?"
+ },
+ {
+  "id": "supprimer-charge",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment supprimer une charge ?"
+ },
+ {
+  "id": "charge-revient-chaque-mois-aller",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Ma charge revient chaque mois : comment aller plus vite ?"
+ },
+ {
+  "id": "saisir-note-frais",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment saisir une note de frais ?"
+ },
+ {
+  "id": "noter-trajet",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment noter un trajet en voiture ?",
+  "reprise": true
+ },
+ {
+  "id": "tva-non-deductible",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Pourquoi la TVA d’une charge n’est-elle pas toujours déductible ?",
+  "reprise": true
+ },
+ {
+  "id": "creer-propres-types-charges",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment créer mes propres types de charges ?"
+ },
+ {
+  "id": "enregistrer-lavoir-dun-fournisseur-charge",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment enregistrer l’avoir d’un fournisseur sur une charge ?"
+ },
+ {
+  "id": "partager-charge-entre-plusieurs-etablissements",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Comment partager une charge entre plusieurs établissements ?"
+ },
+ {
+  "id": "facture-charge-arrive-par-voie",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Une facture de charge arrive par voie électronique : comment la prendre ?"
+ },
+ {
+  "id": "restaurants-cadeaux-carburant-quelle-tva",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Restaurants, cadeaux, carburant : quelle TVA puis-je récupérer ?"
+ },
+ {
+  "id": "comptable-renvoye-charge",
+  "ou": "societe",
+  "partie": "societe/charges",
+  "q": "Mon comptable m’a renvoyé une charge : que faire ?"
+ },
+ {
+  "id": "tva-a-payer",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "D’où vient le montant « TVA à payer » ?",
+  "reprise": true
+ },
+ {
+  "id": "declarer-tva",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "Comment déclarer ma TVA ?",
+  "reprise": true
+ },
+ {
+  "id": "pourquoi-montant-tva-bouge-encore",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "Pourquoi le montant de la TVA bouge-t-il encore ?"
+ },
+ {
+  "id": "ventes-services-quand-tva-elle",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "Ventes, services : quand la TVA est-elle due ?"
+ },
+ {
+  "id": "veut-dire-credit-tva",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "Que veut dire « Crédit de TVA » ?"
+ },
+ {
+  "id": "credit-de-tva",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "J’arrive avec un crédit de TVA : où l’indiquer ?",
+  "reprise": true
+ },
+ {
+  "id": "noter-ca3-deposee-impots-gouv",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "Comment noter une CA3 déposée sur impots.gouv.fr ?"
+ },
+ {
+  "id": "nai-pas-tva-temps-reel",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "Je n’ai pas « TVA en temps réel » : que vois-je ?"
+ },
+ {
+  "id": "voir-detail-tva-chaque-etablissement",
+  "ou": "societe",
+  "partie": "societe/tva",
+  "q": "Où voir le détail de la TVA de chaque établissement ?"
+ },
+ {
+  "id": "donner-accord-declaration-tva-comptable",
+  "ou": "societe",
+  "partie": "societe/declaration-ca3",
+  "q": "Comment donner mon accord sur la déclaration de TVA de mon comptable ?"
+ },
+ {
+  "id": "ne-comprends-pas-montant-poser",
+  "ou": "societe",
+  "partie": "societe/declaration-ca3",
+  "q": "Je ne comprends pas un montant : comment poser une question à mon comptable ?"
+ },
+ {
+  "id": "montant-change-apres-accord-passe",
+  "ou": "societe",
+  "partie": "societe/declaration-ca3",
+  "q": "Un montant a changé après mon accord : que se passe-t-il ?"
+ },
+ {
+  "id": "ajouter-compte-paie-tva",
+  "ou": "societe",
+  "partie": "societe/declaration-ca3",
+  "q": "Comment ajouter le compte qui paie la TVA ?"
+ },
+ {
+  "id": "trouver-chaque-case-ca3",
+  "ou": "societe",
+  "partie": "societe/declaration-ca3",
+  "q": "Où trouver chaque case de ma CA3 ?"
+ },
+ {
+  "id": "demander-remboursement-credit-tva",
+  "ou": "societe",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Comment demander le remboursement de mon crédit de TVA ?"
+ },
+ {
+  "id": "noter-reponse-impots-remboursement",
+  "ou": "societe",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Comment noter la réponse des impôts sur mon remboursement ?"
+ },
+ {
+  "id": "quest-prorata-tva-suis-concerne",
+  "ou": "societe",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Qu’est-ce que le prorata de TVA, et suis-je concerné ?"
+ },
+ {
+  "id": "confirmer-prorata-fin-dannee",
+  "ou": "societe",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Comment confirmer mon prorata en fin d’année ?"
+ },
+ {
+  "id": "vends-particuliers-europe-quelle-tva",
+  "ou": "societe",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Je vends à des particuliers en Europe : quelle TVA ?"
+ },
+ {
+  "id": "passe-dela-10-000-ventes",
+  "ou": "societe",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Que se passe-t-il au-delà de 10 000 € de ventes en Europe ?"
+ },
+ {
+  "id": "noter-inscription-guichet-unique",
+  "ou": "societe",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Comment noter mon inscription au guichet unique ?"
+ },
+ {
+  "id": "declarer-payer-tva-guichet-unique",
+  "ou": "societe",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Comment déclarer et payer la TVA du guichet unique ?"
+ },
+ {
+  "id": "regime-tva",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Où choisir mon régime de TVA ?",
+  "reprise": true
+ },
+ {
+  "id": "franchise-tva",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Je suis en franchise de TVA : que change PILIQI ?",
+  "reprise": true
+ },
+ {
+  "id": "depasse-plafond-franchise",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Je dépasse le plafond de la franchise : que faire ?"
+ },
+ {
+  "id": "mensuelle-trimestrielle-choisir-rythme-tva",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Mensuelle ou trimestrielle : comment choisir le rythme de ma TVA ?"
+ },
+ {
+  "id": "quest-loption-debits",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Qu’est-ce que l’option pour les débits ?"
+ },
+ {
+  "id": "suis-exonere-tva-sante-formation",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Je suis exonéré de TVA (santé, formation…) : où l’indiquer ?"
+ },
+ {
+  "id": "changer-fin-exercice",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Comment changer la fin de mon exercice ?"
+ },
+ {
+  "id": "indiquer-regime-dimpot-micro-reel",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Comment indiquer mon régime d’impôt (micro ou réel) ?"
+ },
+ {
+  "id": "suis-trompe-reglage-fiscal-lannuler",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Je me suis trompé dans un réglage fiscal : comment l’annuler ?"
+ },
+ {
+  "id": "quest-globalisation-tva-marge",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Qu’est-ce que la globalisation de la TVA sur la marge ?"
+ },
+ {
+  "id": "etablissement-saint-martin-regler-tgca",
+  "ou": "societe",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Mon établissement est à Saint-Martin : comment régler la TGCA ?"
+ },
+ {
+  "id": "recevoir-obligatoire",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "Dois-je recevoir des factures électroniques ?",
+  "reprise": true
+ },
+ {
+  "id": "emettre-quand",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "À partir de quand dois-je envoyer mes factures en électronique ?",
+  "reprise": true
+ },
+ {
+  "id": "activer-electronique",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "Comment mettre en route la facture électronique ?",
+  "reprise": true
+ },
+ {
+  "id": "attribuer-facture-recue-etablissement",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "Comment attribuer une facture reçue à un établissement ?"
+ },
+ {
+  "id": "envoyer-factures-faites-avant-connexion",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "Comment envoyer les factures faites avant la connexion ?"
+ },
+ {
+  "id": "periodes-reporting-retard",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "Que faire des périodes d’e-reporting en retard ?"
+ },
+ {
+  "id": "code-routage",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "À quoi sert un code de routage ?"
+ },
+ {
+  "id": "arreter-connexion-plateforme-agreee",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "Comment arrêter la connexion à la plateforme agréée ?"
+ },
+ {
+  "id": "accord-avec-plateforme-arrive-fin",
+  "ou": "societe",
+  "partie": "societe/facture-electronique",
+  "q": "Mon accord avec la plateforme arrive à sa fin : que faire ?"
+ },
+ {
+  "id": "connecter-stripe",
+  "ou": "societe",
+  "partie": "societe/integrations",
+  "q": "Comment connecter mon compte Stripe ?",
+  "reprise": true
+ },
+ {
+  "id": "piliqi-montre-compte-stripe-nest",
+  "ou": "societe",
+  "partie": "societe/integrations",
+  "q": "PILIQI me montre un compte Stripe qui n’est pas le mien : que faire ?"
+ },
+ {
+  "id": "couper-reconnecter-compte-stripe",
+  "ou": "societe",
+  "partie": "societe/integrations",
+  "q": "Comment couper ou reconnecter mon compte Stripe ?"
+ },
+ {
+  "id": "servent-integrations",
+  "ou": "societe",
+  "partie": "societe/integrations",
+  "q": "À quoi servent les intégrations ?"
+ },
+ {
+  "id": "lier-comptable",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment lier mon expert-comptable ?",
+  "reprise": true
+ },
+ {
+  "id": "comptable-hors-piliqi",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Mon comptable n’est pas dans PILIQI : est-ce un problème ?",
+  "reprise": true
+ },
+ {
+  "id": "voit-comptable",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Que voit mon comptable ?",
+  "reprise": true
+ },
+ {
+  "id": "comptable-envoye-invitation-laccepter",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Mon comptable m’a envoyé une invitation : comment l’accepter ?"
+ },
+ {
+  "id": "declarer-expert-comptable-nest-pas",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment déclarer un expert-comptable qui n’est pas inscrit comme cabinet ?"
+ },
+ {
+  "id": "ajouter-collaborateurs-comptable",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment ajouter les collaborateurs de mon comptable ?"
+ },
+ {
+  "id": "changer-partage-avec-comptable",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment changer ce que je partage avec mon comptable ?"
+ },
+ {
+  "id": "question-comptable",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Mon comptable m’a posé une question : où répondre ?",
+  "reprise": true
+ },
+ {
+  "id": "fin-du-lien",
+  "ou": "societe",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment arrêter avec mon comptable ?",
+  "reprise": true
+ },
+ {
+  "id": "sans-comptable",
+  "ou": "societe",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Puis-je tenir ma comptabilité sans comptable ?",
+  "reprise": true
+ },
+ {
+  "id": "tient-comptabilite-piliqi-comptable-ailleurs",
+  "ou": "societe",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Qui tient ma comptabilité : PILIQI, mon comptable ou ailleurs ?"
+ },
+ {
+  "id": "ecart-de-comptage-ecriture",
+  "ou": "societe",
+  "partie": "societe/pieces",
+  "q": "Il manque des espèces dans une caisse : quelle écriture faire ?"
+ },
+ {
+  "id": "reprendre-comptabilite-dun-autre-logiciel",
+  "ou": "societe",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Comment reprendre ma comptabilité d’un autre logiciel ?"
+ },
+ {
+  "id": "bilan-douverture-nest-pas-equilibre",
+  "ou": "societe",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Mon bilan d’ouverture n’est pas équilibré : que faire ?"
+ },
+ {
+  "id": "changer-tient-lexercice-cours",
+  "ou": "societe",
+  "partie": "societe/tenue-de-l-exercice",
+  "q": "Comment changer qui tient l’exercice en cours ?"
+ },
+ {
+  "id": "traiter-pieces",
+  "ou": "societe",
+  "partie": "societe/pieces",
+  "q": "À quoi sert la page « Pièces » ?"
+ },
+ {
+  "id": "dou-viennent-ecritures-comptables",
+  "ou": "societe",
+  "partie": "societe/ecritures",
+  "q": "D’où viennent mes écritures comptables ?"
+ },
+ {
+  "id": "saisir-ecriture-main",
+  "ou": "societe",
+  "partie": "societe/ecritures",
+  "q": "Comment saisir une écriture à la main ?"
+ },
+ {
+  "id": "creer-modele-ecriture",
+  "ou": "societe",
+  "partie": "societe/ecritures",
+  "q": "Comment créer un modèle pour une écriture qui revient ?"
+ },
+ {
+  "id": "brouillard-ecriture-validee-quelle-difference",
+  "ou": "societe",
+  "partie": "societe/ecritures",
+  "q": "Brouillard ou écriture validée : quelle différence ?"
+ },
+ {
+  "id": "utiliser-modele-ecriture",
+  "ou": "societe",
+  "partie": "societe/ecritures",
+  "q": "Comment faire une écriture depuis un modèle ?"
+ },
+ {
+  "id": "corriger-ecriture-validee",
+  "ou": "societe",
+  "partie": "societe/ecritures",
+  "q": "Comment corriger une écriture validée ?"
+ },
+ {
+  "id": "veut-dire-figer-mois",
+  "ou": "societe",
+  "partie": "societe/ecritures",
+  "q": "Que veut dire « figer » un mois ?"
+ },
+ {
+  "id": "servent-grand-livre-balance",
+  "ou": "societe",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "À quoi servent le grand livre et la balance ?"
+ },
+ {
+  "id": "editions-balance-agee",
+  "ou": "societe",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "Où trouver le livre-journal, le centralisateur et la balance âgée ?"
+ },
+ {
+  "id": "banque-detail-des-comptes",
+  "ou": "societe",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "Ma banque veut le détail de mes comptes : que lui donner ?"
+ },
+ {
+  "id": "ouvrir-compte-plus-plan-comptes",
+  "ou": "societe",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "Comment ouvrir un compte de plus dans mon plan de comptes ?"
+ },
+ {
+  "id": "archiver-renommer-compte",
+  "ou": "societe",
+  "partie": "societe/grand-livre-et-balance",
+  "q": "Comment archiver ou renommer un compte ?"
+ },
+ {
+  "id": "quest-lettrage",
+  "ou": "societe",
+  "partie": "societe/lettrage",
+  "q": "Qu’est-ce que le lettrage ?"
+ },
+ {
+  "id": "lettrer-paiement-avec-facture",
+  "ou": "societe",
+  "partie": "societe/lettrage",
+  "q": "Comment lettrer un paiement avec sa facture ?"
+ },
+ {
+  "id": "suis-trompe-lettrage-defaire",
+  "ou": "societe",
+  "partie": "societe/lettrage",
+  "q": "Je me suis trompé de lettrage : comment le défaire ?"
+ },
+ {
+  "id": "releve-banque",
+  "ou": "societe",
+  "partie": "societe/banque",
+  "q": "Comment importer un relevé de banque ?",
+  "reprise": true
+ },
+ {
+  "id": "dire-correspond-operation-banque",
+  "ou": "societe",
+  "partie": "societe/banque",
+  "q": "Comment dire à quoi correspond une opération de la banque ?"
+ },
+ {
+  "id": "regle-de-banque",
+  "ou": "societe",
+  "partie": "societe/banque",
+  "q": "Comment classer tout seul les frais de banque ou l’Urssaf ?"
+ },
+ {
+  "id": "ne-sais-pas-correspond-operation",
+  "ou": "societe",
+  "partie": "societe/banque",
+  "q": "Je ne sais pas à quoi correspond une opération : que faire ?"
+ },
+ {
+  "id": "valider-proposition-regle",
+  "ou": "societe",
+  "partie": "societe/banque",
+  "q": "PILIQI propose un compte pour une opération : que faire ?"
+ },
+ {
+  "id": "quest-rapprochement-bancaire",
+  "ou": "societe",
+  "partie": "societe/banque",
+  "q": "Qu’est-ce que le rapprochement bancaire ?"
+ },
+ {
+  "id": "suis-trompe-daffectation-defaire",
+  "ou": "societe",
+  "partie": "societe/banque",
+  "q": "Je me suis trompé d’affectation : comment la défaire ?"
+ },
+ {
+  "id": "partager-banque-avec-comptable",
+  "ou": "societe",
+  "partie": "societe/banque",
+  "q": "Comment partager ma banque avec mon comptable ?"
+ },
+ {
+  "id": "montre-page-tresorerie",
+  "ou": "societe",
+  "partie": "societe/tresorerie",
+  "q": "Que montre la page « Trésorerie » ?"
+ },
+ {
+  "id": "pourquoi-tresorerie-prevue-change-elle",
+  "ou": "societe",
+  "partie": "societe/tresorerie",
+  "q": "Pourquoi ma trésorerie prévue change-t-elle ?"
+ },
+ {
+  "id": "page-recettes",
+  "ou": "societe",
+  "partie": "societe/recettes",
+  "q": "À quoi sert la page « Recettes » ?"
+ },
+ {
+  "id": "noter-recette-sans-document-piliqi",
+  "ou": "societe",
+  "partie": "societe/recettes",
+  "q": "Comment noter une recette sans document de PILIQI ?"
+ },
+ {
+  "id": "quels-livres-tenir-micro-entreprise",
+  "ou": "societe",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "Quels livres dois-je tenir en micro-entreprise ?"
+ },
+ {
+  "id": "trouver-livre-recettes-registre-achats",
+  "ou": "societe",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "Où trouver mon livre des recettes et mon registre des achats ?"
+ },
+ {
+  "id": "sors-regime-micro-passe",
+  "ou": "societe",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "Je sors du régime micro : que se passe-t-il ?"
+ },
+ {
+  "id": "declarer-lurssaf-trouver-chiffre-daffaires",
+  "ou": "societe",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "Que déclarer à l’Urssaf : où trouver mon chiffre d’affaires ?"
+ },
+ {
+  "id": "quest-quune-immobilisation",
+  "ou": "societe",
+  "partie": "societe/immobilisations",
+  "q": "Qu’est-ce qu’une immobilisation ?"
+ },
+ {
+  "id": "enregistrer-materiel-amortissement",
+  "ou": "societe",
+  "partie": "societe/immobilisations",
+  "q": "Comment enregistrer du matériel et son amortissement ?"
+ },
+ {
+  "id": "vends-jette-materiel-noter",
+  "ou": "societe",
+  "partie": "societe/immobilisations",
+  "q": "Je vends ou je jette un matériel : comment le noter ?"
+ },
+ {
+  "id": "voir-dates-impots-taxes",
+  "ou": "societe",
+  "partie": "societe/impots-et-taxes",
+  "q": "Où voir les dates de mes impôts et taxes ?"
+ },
+ {
+  "id": "calculer-impot-societes",
+  "ou": "societe",
+  "partie": "societe/impots-et-taxes",
+  "q": "Comment calculer mon impôt sur les sociétés ?"
+ },
+ {
+  "id": "noter-impot-deja-declare-paye",
+  "ou": "societe",
+  "partie": "societe/impots-et-taxes",
+  "q": "Comment noter un impôt déjà déclaré ou payé ?"
+ },
+ {
+  "id": "ajouter-echeance-manque",
+  "ou": "societe",
+  "partie": "societe/impots-et-taxes",
+  "q": "Comment ajouter une échéance qui manque ?"
+ },
+ {
+  "id": "page-controles",
+  "ou": "societe",
+  "partie": "societe/controles",
+  "q": "À quoi sert la page « Contrôles » ?"
+ },
+ {
+  "id": "controle-rouge",
+  "ou": "societe",
+  "partie": "societe/controles",
+  "q": "Un contrôle est en rouge : que faire ?"
+ },
+ {
+  "id": "cloturer-exercice",
+  "ou": "societe",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Comment clôturer mon exercice ?"
+ },
+ {
+  "id": "sont-travaux-dinventaire-fin-dannee",
+  "ou": "societe",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Que sont les travaux d’inventaire de fin d’année ?"
+ },
+ {
+  "id": "obtenir-bilan-compte-resultat",
+  "ou": "societe",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Comment obtenir mon bilan et mon compte de résultat ?"
+ },
+ {
+  "id": "preparer-liasse-fiscale",
+  "ou": "societe",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Comment préparer ma liasse fiscale ?"
+ },
+ {
+  "id": "preparer-2035",
+  "ou": "societe",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Comment préparer ma déclaration 2035 ?"
+ },
+ {
+  "id": "pourquoi-cloture-elle-refusee",
+  "ou": "societe",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Pourquoi la clôture est-elle refusée ?"
+ },
+ {
+  "id": "rouvrir-exercice-cloture",
+  "ou": "societe",
+  "partie": "societe/cloture-de-l-exercice",
+  "q": "Puis-je rouvrir un exercice clôturé ?"
+ },
+ {
+  "id": "telecharger-fec",
+  "ou": "societe",
+  "partie": "societe/fichier-des-ecritures",
+  "q": "Comment télécharger le fichier des écritures (FEC) ?",
+  "reprise": true
+ },
+ {
+  "id": "fec-garde-piliqi",
+  "ou": "societe",
+  "partie": "societe/fichier-des-ecritures",
+  "q": "Le FEC est-il gardé dans PILIQI ?"
+ },
+ {
+  "id": "enregistrer-associes",
+  "ou": "societe",
+  "partie": "societe/associes-et-dividendes",
+  "q": "Comment enregistrer mes associés ?"
+ },
+ {
+  "id": "noter-lapprobation-comptes",
+  "ou": "societe",
+  "partie": "societe/associes-et-dividendes",
+  "q": "Comment noter l’approbation des comptes ?"
+ },
+ {
+  "id": "enregistrer-dividendes",
+  "ou": "societe",
+  "partie": "societe/associes-et-dividendes",
+  "q": "Comment enregistrer des dividendes ?"
+ },
+ {
+  "id": "page-remunerations",
+  "ou": "societe",
+  "partie": "societe/remunerations",
+  "q": "À quoi sert la page « Rémunérations » ?"
+ },
+ {
+  "id": "deposer-fiches-paie-mois",
+  "ou": "societe",
+  "partie": "societe/remunerations",
+  "q": "Comment déposer les fiches de paie du mois ?"
+ },
+ {
+  "id": "piliqi-fait-fiches-paie",
+  "ou": "societe",
+  "partie": "societe/remunerations",
+  "q": "PILIQI fait-il mes fiches de paie ?"
+ },
+ {
+  "id": "salarie-veut-fiches-paie-lui",
+  "ou": "societe",
+  "partie": "societe/remunerations",
+  "q": "Un salarié veut ses fiches de paie : comment les lui donner ?"
+ },
+ {
+  "id": "journal-daudit",
+  "ou": "societe",
+  "partie": "societe/journal-d-audit",
+  "q": "À quoi sert le journal d’audit ?"
+ },
+ {
+  "id": "savoir-fait-geste",
+  "ou": "societe",
+  "partie": "societe/journal-d-audit",
+  "q": "Comment savoir qui a fait un geste ?"
+ },
+ {
+  "id": "donnees-clients-rgpd",
+  "ou": "societe",
+  "partie": "societe/donnees-personnelles",
+  "q": "Que dois-je faire pour les données de mes clients (RGPD) ?"
+ },
+ {
+  "id": "personne-demande-donnees-repondre",
+  "ou": "societe",
+  "partie": "societe/donnees-personnelles",
+  "q": "Une personne demande ses données : comment répondre ?"
+ },
+ {
+  "id": "combien-temps-ai-repondre-demande",
+  "ou": "societe",
+  "partie": "societe/donnees-personnelles",
+  "q": "Combien de temps ai-je pour répondre à une demande ?"
+ },
+ {
+  "id": "duree-conservation",
+  "ou": "societe",
+  "partie": "societe/donnees-personnelles",
+  "q": "Combien de temps mes documents sont-ils gardés ?",
+  "reprise": true
+ },
+ {
+  "id": "donnees-dun-exercice-plus-dix",
+  "ou": "societe",
+  "partie": "societe/donnees-personnelles",
+  "q": "Que faire des données d’un exercice de plus de dix ans ?"
+ },
+ {
+  "id": "droits-donnees",
+  "ou": "societe",
+  "partie": "societe/donnees-personnelles",
+  "q": "Comment exercer mes droits sur mes données ?",
+  "reprise": true
+ },
+ {
+  "id": "partir",
+  "ou": "societe",
+  "partie": "societe/donnees-personnelles",
+  "q": "Et si je pars ?",
+  "reprise": true
+ },
+ {
+  "id": "documents-apres-depart",
+  "ou": "societe",
+  "partie": "societe/donnees-personnelles",
+  "q": "Que deviennent mes documents si je pars ?",
+  "reprise": true
+ },
+ {
+  "id": "demander-laide-piliqi",
+  "ou": "societe",
+  "partie": "societe/assistance",
+  "q": "Comment demander de l’aide à PILIQI ?"
+ },
+ {
+  "id": "ouvrir-espace-lassistance-refermer",
+  "ou": "societe",
+  "partie": "societe/assistance",
+  "q": "Comment ouvrir mon espace à l’assistance, puis le refermer ?"
+ }
+]

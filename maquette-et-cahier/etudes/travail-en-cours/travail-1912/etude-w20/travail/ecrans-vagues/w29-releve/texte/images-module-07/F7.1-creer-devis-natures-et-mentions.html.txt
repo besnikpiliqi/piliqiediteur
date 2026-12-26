@@ -1,0 +1,73 @@
+Créer Devis
+Annotation de maquette · ne se code pas
+Correction proposée · F7.1 · Les natures et leurs mentions suivent le code actuel : « Export vers un territoire tiers », « Livraison vers un autre territoire français », « Prestation à un professionnel établi dans un territoire tiers », et la nature manquante « Vente à distance dans l'Union » ; les mentions citent le CIBS. Aujourd'hui : la liste offre « Export hors UE expédié par l'établissement », « Livraison vers un DOM » (Guyane et Mayotte comprises, dans un seul sens) et « Prestation à un professionnel hors UE », et la mention de l'export est « Exonération de TVA, article 262 I du CGI ». Proposé : les libellés de la liste ci-dessous, et pour l'export la mention « Exonération de TVA, art. L. 213-12, 2° et L. 213-14 du CIBS ».
+R67 · devis signé hors de l'établissement (D5) : aucun paiement avant la fin du septième jour qui suit la signature, sauf intervention urgente demandée par le client.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+Créer
+Créer Devis
+[CHAMP devis]
+Devis
+Client *
+Camille Roux
+Valide jusqu'au [CHAMP ]
+Nature de l'opération *
+Vente en France
+Export vers un territoire tiers expédié par l'établissement
+Livraison vers un autre territoire français
+Vente à distance dans l'Union
+Mention : « Exonération de TVA, art. L. 213-12, 2° et L. 213-14 du CIBS ». Des biens expédiés par l'établissement hors de l'Union européenne, avec une adresse de livraison complète ; la preuve d'export (MRN ou CN23) est à conserver.
+Vente en France
+Export vers un territoire tiers expédié par l'établissement
+Livraison vers un autre territoire français
+Vente à distance dans l'Union
+Date prévue de la livraison ou de la prestation [CHAMP ] Facultative : imprimée sur le devis, la facture tirée du devis la reprend. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €
+Créer
+Créer & Ajouter un autre
+Annuler

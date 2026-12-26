@@ -1,0 +1,34 @@
+# cahier/2 au commit 9e5a6807 : 272 fichiers de table, 32 hors de tables-de-la-base.md:44 (clé primaire sur la seule colonne id, en bigint), 0 sans clé primaire écrite
+table	partie	niveau	ecart
+autorisations_affectations	etablissement/equipe-de-l-etablissement	Dérivée	clé primaire (affectation_id, autorisation) ; sans colonne id
+autorisations_cabinet	societe/cabinet-comptable	Lien (société cliente)	clé primaire (lien_id, autorisation) ; sans colonne id
+autorisations_societe	societe/comptes	Société	clé primaire (user_id, autorisation) ; sans colonne id
+cache	technique (commun/outillage)	Technique	clé primaire (key) ; sans colonne id
+cache_locks	technique (commun/outillage)	Technique	clé primaire (key) ; sans colonne id
+cases_formulaires	cabinet/conseil-et-is	Site (globale)	clé primaire (millesime, formulaire, case_code) ; sans colonne id
+clotures_caisse_personnelles_factures	etablissement/les-caisses	Établissement	clé primaire (facture_id) ; sans colonne id
+clotures_caisse_personnelles_paiements	etablissement/les-caisses	Établissement	clé primaire (paiement_id) ; sans colonne id
+clotures_caisse_personnelles_rachats	etablissement/les-caisses	Établissement	clé primaire (rachat_id) ; sans colonne id
+conventions_collectives	retirée	Site (globale)	clé primaire (idcc) ; sans colonne id
+correspondances_liasse	cabinet/conseil-et-is	Site (globale)	clé primaire (millesime, formulaire, case_code) ; sans colonne id
+etablissements_cabinet	societe/cabinet-comptable	Lien (société cliente)	clé primaire (lien_id, etablissement_id) ; sans colonne id
+formulaires_fiscaux	cabinet/conseil-et-is	Site (globale)	clé primaire (millesime, code) ; sans colonne id
+job_batches	technique (commun/outillage)	Technique	id varchar(255)
+modeles_attestation_editeur	editeur/attestations	Site (globale)	clé primaire (version_majeure) ; sans colonne id
+notifications	commun/cloche	Société	id uuid
+parametres_paie	retirée	Site (globale)	clé primaire (code, date_effet) ; sans colonne id
+partages_dossier	societe/cabinet-comptable	Lien (société cliente)	clé primaire (lien_id, partage) ; sans colonne id
+password_reset_tokens	technique (acces/connexion)	Technique	clé primaire (email) ; sans colonne id
+pcg_comptes	societe/grand-livre-et-balance	Site (globale)	clé primaire (millesime, numero) ; sans colonne id
+referentiel_autorisations_cabinet	societe/cabinet-comptable	Site (globale)	clé primaire (cle) ; sans colonne id
+referentiel_autorisations_etablissement	etablissement/equipe-de-l-etablissement	Site (globale)	clé primaire (cle) ; sans colonne id
+referentiel_autorisations_societe	societe/comptes	Site (globale)	clé primaire (cle) ; sans colonne id
+referentiel_partages_dossier	societe/cabinet-comptable	Site (globale)	clé primaire (cle) ; sans colonne id
+sessions	technique (acces/connexion)	Technique	id varchar(255)
+sessions_editeur	editeur/connexion	Technique	id varchar(255)
+sous_traitants_ulterieurs	site-public/sous-traitance	Site (globale)	clé primaire (nom, service, debut) ; sans colonne id
+taux_tva_territoires	societe/parametres-fiscaux	Site (globale)	clé primaire (territoire, taux, debut) ; sans colonne id
+tetes_journal_editeur	editeur/journal-de-l-editeur	Site (globale)	clé primaire (nature) ; sans colonne id
+traces_audit	commun/emails-audit-et-fichiers	Société	clé primaire (entree_audit_id) ; sans colonne id
+traces_evenements	etablissement/caisse-securisee	Établissement	clé primaire (enregistrement_fiscal_id) ; sans colonne id
+versions_des_regles	commun/veille-et-mises-a-jour	Site (globale)	clé primaire (version) ; sans colonne id

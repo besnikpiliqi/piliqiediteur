@@ -1,0 +1,14 @@
+W14a : 2 pages ; 0 problèmes ; 1 avertissements ; base 317abf30 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 23, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W14)
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W14) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/etudes/ (2969), maquette-et-cahier/maquette/ (1)
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 103 : Ajoute `.marque` si elles manquent. [précision de la façon] · N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html
+  hors porte l. 104 : Compte : la personne invitée, pas encore connectée, qui a choisi l'Étendue à l'étape 1. [compte, scène ou données : la porte ne les vérifie pas] · N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html
+  hors porte l. 105 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html
+  hors porte l. 107 : la phrase d'avant, « En acceptant aujourd’hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, … [phrase] · N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html
+  hors porte l. 113 : « Établissement en plus · Boulangerie des Quais · Villeurbanne », « Établissements comptés dès ce jour », « Comptes com… [valeurs] · N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html
+  hors porte l. 115 : Boutons : « Accepter l’invitation » (principal), « Retour » et « Refuser l’invitation » (secondaires) restent. [principal secondaires] · N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html
+  hors porte l. 93 (ligne du lot) : Données fixes communes (de `images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html`, sauf mention) :
+  hors porte l. 94 (ligne du lot) : - cabinet qui invite : Cabinet Exemple ; entreprise invitée : SARL Boulangerie des Quais, SIREN 004 981 270, ses deux établissements « Boulangerie de…
+  hors porte l. 95 (ligne du lot) : - acceptation le 06/12/2027 ; formule choisie à l'étape 1 : l'Étendue, 45 € HT par mois, payée chaque mois, sans compte ni facture en plus.
+  hors porte l. 96 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W14a images-module-13 N13.5-invitation-du-cabin…
+  hors porte l. 97 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W14a.md`, deux lignes (la page et la galerie).

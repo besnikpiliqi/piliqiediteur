@@ -1,0 +1,23 @@
+ACTION	source ajoutée : piliqi_migrations ← commun/tables-de-la-base
+ACTION	source ajoutée : piliqi_app ← commun/tables-de-la-base
+ACTION	source ajoutée : piliqi_controle ← commun/tables-de-la-base
+ACTION	source ajoutée : ReglesDIsolation ← commun/tables-de-la-base
+ACTION	source ajoutée : poser_le_contexte ← commun/tables-de-la-base
+ACTION	source ajoutée : retirer_le_contexte ← commun/tables-de-la-base
+ACTION	source ajoutée : ContexteDeLaBase::dansLaTransaction ← commun/tables-de-la-base
+ACTION	source ajoutée : sans_casse_ni_accents ← commun/tables-de-la-base
+ACTION	source ajoutée : forme_compacte ← commun/tables-de-la-base
+ACTION	source ajoutée : garde_ajout_seul ← commun/tables-de-la-base
+ACTION	source ajoutée : garde_colonnes_figees ← commun/tables-de-la-base
+ACTION	source ajoutée : fuseau_du_territoire ← commun/tables-de-la-base
+ACTION	source ajoutée : jour_de_l_etablissement ← commun/tables-de-la-base
+ACTION	source ajoutée : garde_auteur_de_l_etablissement ← commun/tables-de-la-base
+ACTION	source ajoutée : verrouiller_proprietaire_de_la_societe ← commun/tables-de-la-base
+ACTION	source ajoutée : garde_auteur_avec_expert_comptable ← commun/tables-de-la-base
+ACTION	colonne demandée : users · dirigeant_non_salarie boolean NOT NULL DEFAULT false à societe/comptes (de societe/charges)
+AVIS	societe/charges : baremes_kilometriques proposée alors qu’elle est déjà au découpage
+AVIS	societe/charges : tva_collectee_des_cadeaux proposée alors qu’elle est déjà au découpage
+AVIS	societe/charges : types_de_charge_piliqi proposée alors qu’elle est déjà au découpage
+3 partie(s) lue(s) ; 17 action(s), 0 défaut(s) de forme, 3 avis, 0 conflit(s)
+ÉCRIT	donnees/noms-partages.tsv
+1 fichier(s) écrit(s) : donnees/noms-partages.tsv

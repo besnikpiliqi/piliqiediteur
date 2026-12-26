@@ -1,0 +1,45 @@
+connect-compta
+connect‑comptaPOWERED BY CHIFT
+L’annuaire
+ComprendreLe baromètreBlogÀ proposRéférencer votre solutionÊtes-vous prêt ?Ressources
+9 septembre 2026
+Ce qui se cache derrière les chiffres #11
+Une entreprise sur quatre, et un cabinet qui redessine la Bretagne
+Observatoire du raccordement à la facturation électronique · 8 septembre 2026
+Une semaine après l'entrée en vigueur de l'obligation de réception, 4 233 112 entreprises françaises peuvent recevoir une facture électronique. Elles étaient 3 782 447 le 31 août. Le taux passe de 22,15 % à 24,79 % : une entreprise active sur quatre, contre une sur quatre et demie il y a sept jours.
+Mais le total est le chiffre le moins intéressant de la semaine. Ce qui se passe en dessous l'est beaucoup plus.
+Le réseau s'élargit par les deux bouts en même temps
+Les grandes entreprises passent de 48,8 % à 66,3 % de raccordement en sept jours, soit 17,5 points. Elles repassent devant les ETI, à 64,8 %, ce qui n'était plus arrivé depuis juillet. Deux grandes entreprises sur trois sont désormais joignables.
+Simultanément, et c'est le mouvement inverse, les entrepreneurs individuels représentent 46,9 % des nouvelles venues de la semaine alors qu'ils ne pèsent que 36,1 % du réseau existant. Autrement dit, les nouvelles arrivées sont nettement plus petites que le parc déjà raccordé.
+Les deux extrémités du tissu économique bougent donc en même temps, pour des raisons opposées. En haut, des groupes qui raccordent leurs filiales par lots, ce qui fait basculer plusieurs dizaines d'unités légales d'un coup. En bas, des indépendants qui s'inscrivent un par un, poussés par leur cabinet ou par leur outil de facturation.
+Le milieu, lui, avance lentement. Les sociétés commerciales gagnent 3,3 points, à 40,5 %. Les associations restent à 1,9 %.
+Un cabinet a redessiné la carte de la Bretagne
+Le département qui progresse le plus cette semaine est les Côtes-d'Armor, de 22,4 % à 30,9 %, soit 8,6 points en sept jours. Suivent la Meuse à +6,3 points, l'Ille-et-Vilaine à +5,9, le Loir-et-Cher et le Morbihan à +5,4.
+Ce n'est pas un mouvement de fond breton. C'est un acteur.
+Nexcer est passé de 3 182 entreprises raccordées à 44 897 en une semaine. Et sa concentration géographique est frappante : il représente 73 % des nouveaux raccordements des Côtes-d'Armor, 52 % de ceux du Morbihan, 51 % de ceux d'Ille-et-Vilaine, contre 9,1 % à l'échelle nationale.
+C'est le troisième épisode du même genre que nous mesurons cet été, après FITECO dans l'Orne et la Sarthe fin août, et Le Village Connecté début septembre. Le schéma ne varie pas : un cabinet ou un réseau raccorde son portefeuille entier en quelques jours, et la carte départementale s'en trouve modifiée. Une entreprise bretonne n'a pas décidé de se raccorder cette semaine ; son cabinet l'a fait pour elle.
+Un second acteur a fait de même sans marquage géographique : OneUp est passé de 4 949 à 63 764, soit douze fois plus, mais réparti sur toute la France.
+À l'autre bout, l'outre-mer décroche. La Guadeloupe gagne 1,7 point, la Guyane 0,6, Mayotte 0,4, quand la métropole avance de 2,6 en moyenne.
+Un écart de un à quatre entre secteurs
+La moyenne nationale de 24,79 % masque des situations sans commune mesure.
+En tête, la finance et l'assurance à 41,8 %, qui gagnent encore 3,7 points cette semaine, le meilleur score de tous les secteurs. Suivent les activités spécialisées et scientifiques à 31,8 %, la construction à 30,5 %, l'industrie manufacturière à 29,8 %, la santé à 29,7 %.
+En bas, les arts, spectacles et loisirs à 10,5 %, soit quatre fois moins que la finance. Les transports et l'entreposage sont à 14,7 %, les autres activités de services à 15,0 %, l'enseignement à 19,4 %.
+L'écart ne s'explique pas seulement par la taille des entreprises. Les transports comptent beaucoup de structures moyennes, bien équipées par ailleurs. Ce qui distingue les secteurs en tête, c'est plutôt la densité de leur relation avec un cabinet comptable, et l'existence d'un logiciel métier qui a intégré le raccordement à sa mise à jour.
+Le réseau pèse de plus en plus lourd économiquement
+Les entreprises raccordées dont les comptes sont publics cumulent 3 510 milliards d'euros de chiffre d'affaires, contre 2 909 milliards il y a une semaine.
+La répartition de cette valeur mérite d'être regardée. Les grandes entreprises représentent 0,6 % des entreprises raccordées et 38,2 % du chiffre d'affaires du réseau. Les ETI, 1,5 % des entreprises et 38,7 % de la valeur. Autrement dit, 2,1 % des raccordés portent 77 % de la valeur économique.
+Et cette concentration s'est accentuée cette semaine, mécaniquement, du fait de l'arrivée des grandes entreprises : leur part de la valeur passe de 36,4 % à 38,2 %, celle des PME recule de 24,1 % à 22,4 %.
+En volume, le réseau est un réseau de petites entreprises. En valeur, c'est déjà l'essentiel de l'économie française.
+Une fois raccordée, une entreprise ne bouge plus
+Voici une mesure que seul un relevé complet permet : sur les 3 782 447 entreprises déjà raccordées au 31 août, 13 958 ont changé de plateforme en une semaine, soit 0,37 %. Moins de quatre pour mille.
+Le raccordement, une fois fait, est donc très stable. Pour les plateformes, cela signifie que la croissance se joue désormais sur les entreprises qui ne sont pas encore équipées, et presque plus sur celles du voisin.
+Dans l'autre sens, 6 063 entreprises ne sont plus joignables alors qu'elles l'étaient le 31 août. C'est peu, 0,16 % du parc, et une partie de ces disparitions relève probablement de corrections d'inscriptions faites dans l'urgence de la fin août plutôt que de véritables retraits.
+Un réseau qui a trois mois
+Un dernier chiffre remet le reste en perspective. Parmi les entreprises dont nous connaissons la date d'inscription, 95 % se sont raccordées depuis juin 2026.
+Le réseau Peppol français existait avant, mais il était résiduel. Presque tout ce que nous mesurons aujourd'hui a été construit en un trimestre, et l'essentiel en trois semaines autour de l'échéance. C'est une infrastructure neuve, dont la solidité en usage réel reste à observer.
+Ce que le réseau ne dit pas encore
+Le raccordement mesure une capacité à recevoir, pas un usage. Rien dans nos données n'indique combien de factures circulent réellement, ni si les entreprises raccordées savent qu'elles le sont : dans bien des cas, la démarche a été faite par leur cabinet.
+Ne pas être raccordé n'exempte de rien : cela empêche seulement vos fournisseurs de vous facturer par le circuit prévu.
+Prochaine échéance : le 1ᵉʳ septembre 2027, l'obligation d'émettre s'étendra aux PME, aux TPE et aux micro-entreprises. Émettre est plus contraignant que recevoir, et le nombre d'entreprises concernées sera bien supérieur. Il reste onze mois et trois semaines.
+connect‑comptaPOWERED BY CHIFTMentions légales et confidentialité
+© 2026 connect‑compta by Chift · annuaire de la réforme facturation électronique

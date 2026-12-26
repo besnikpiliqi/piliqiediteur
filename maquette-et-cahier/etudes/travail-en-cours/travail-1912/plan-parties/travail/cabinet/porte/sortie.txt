@@ -1,0 +1,32 @@
+32 parties, 4 fichiers communs ; 4168 lignes de règles, 3565 écrans ; 6398 problème(s)
+réaffectation vers une partie inconnue : societe/ecritures
+réaffectation vers une partie inconnue : societe/charges
+réaffectation vers une partie inconnue : societe/tva
+ligne abonnements-formules.md:19 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:20 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:21 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:22 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:23 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:24 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:25 : ancienne partie « etablissement/devis » dans aucun vient_de
+ligne abonnements-formules.md:26 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:27 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:28 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:29 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:30 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:31 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:32 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:33 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:34 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:35 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:36 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:37 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:38 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:39 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:40 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:41 : ancienne partie « societe/abonnement » dans aucun vient_de
+ligne abonnements-formules.md:42 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:43 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:44 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-formules.md:45 : ancienne partie « societe/formules-et-fonctions » dans aucun vient_de
+ligne abonnements-

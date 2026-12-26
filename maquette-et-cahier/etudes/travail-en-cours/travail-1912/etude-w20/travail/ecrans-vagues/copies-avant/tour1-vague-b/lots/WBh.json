@@ -1,0 +1,1097 @@
+{
+ "lot": "WBh",
+ "objet": "Espace de l'éditeur : « Factures de PILIQI », onglet « Commissions », « À traiter », forfait propre, statistiques.",
+ "vague": "B",
+ "apres_le_lot": "vague A commitée (maquette 28b7ae5c) ; règles 348f0bf0",
+ "copies_avant": "travail/vague-b-dessin/avant/WBh/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante, sinon elle est figée et ne se touche pas ; les pages depart-* ne se touchent jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Chaque page se dessine une seule fois, avec tous les changements qui la touchent : W29, W27i, la carte et W30 lot 1.",
+  "Aucun « Paiement par lien » vendu à la carte ni à 20 € ; sa bulle « i », là où la règle la met, dit « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. ».",
+  "Jamais « neuf fonctions » ni une formule (Simple, Essentielle, Étendue, Complète) : le forfait et huit fonctions.",
+  "Dans un menu du propriétaire, « Caisse » en tête du groupe « Ventes » ; jamais « Je vends moi-même ici » ni « Je facture moi-même ici ».",
+  "Chaque montant vient d'un cas de travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json (champ « calcul » de l'entrée), jamais d'un calcul à la main.",
+  "Aucune marque de travail, aucune citation de règle hors de la bande, tableaux qui tiennent à 1 280 px, jamais le mot « magasin » ; captures avec cap-lot.sh."
+ ],
+ "nombres": {
+  "pages_vivantes": 12,
+  "variantes_a_corriger": 0,
+  "entrees": 12,
+  "variantes_figees": 0,
+  "ecrans_nouveaux": 5,
+  "pages_a_retirer": 0
+ },
+ "calculs": "travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "WBh-C1",
+   "page": "N25.16-avoir-de-piliqi",
+   "chemin": "images-module-25/N25.16-avoir-de-piliqi.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Fiche et factures d'une société vues par l'éditeur",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre », qui peut aussi changer le prix de la commission, 0 € compris ; montants recalculés ; aucune formule nommée.",
+    "Montants : « 270,00 € » devient « 282,00 € » (cas ME-RESTE) ; « 294,00 € » devient « 306,00 € » (cas ME-OCT)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 150",
+    "texte": "Lignes : forfait, une ligne par fonction à son prix, ligne « Plafond de 79 € » en déduction quand il joue, comptes au-delà de 1 ; hausse en cours de mois ou d’année au prorata ; tous les montants à recalculer.",
+    "texte_de_la_carte": "Lignes : forfait, une ligne par fonction à son prix, ligne « Plafond de 79 € » en déduction quand il joue, comptes au-delà de 1 ; hausse en cours de mois ou d’année au prorata ; tous les montants à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements.md l. 45 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-RESTE",
+    "ME-OCT"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00 €"
+    },
+    {
+     "texte": "294,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "282,00 €"
+    },
+    {
+     "texte": "306,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fiche et factures d'une société vues par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C2",
+   "page": "N25.16-facture-de-piliqi",
+   "chemin": "images-module-25/N25.16-facture-de-piliqi.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Fiche et factures d'une société vues par l'éditeur",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre », qui peut aussi changer le prix de la commission, 0 € compris ; montants recalculés ; aucune formule nommée.",
+    "Montants : « 270,00 € » devient « 282,00 € » (cas ME-RESTE) ; « 294,00 € » devient « 306,00 € » (cas ME-OCT)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 151",
+    "texte": "Lignes : forfait, une ligne par fonction à son prix, ligne « Plafond de 79 € » en déduction quand il joue, comptes au-delà de 1 ; hausse en cours de mois ou d’année au prorata ; tous les montants à recalculer.",
+    "texte_de_la_carte": "Lignes : forfait, une ligne par fonction à son prix, ligne « Plafond de 79 € » en déduction quand il joue, comptes au-delà de 1 ; hausse en cours de mois ou d’année au prorata ; tous les montants à recalculer.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements.md l. 45 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-RESTE",
+    "ME-OCT"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00 €"
+    },
+    {
+     "texte": "294,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "282,00 €"
+    },
+    {
+     "texte": "306,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fiche et factures d'une société vues par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C3",
+   "page": "N25.16-virement-recu",
+   "chemin": "images-module-25/N25.16-virement-recu.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Fiche et factures d'une société vues par l'éditeur",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre », qui peut aussi changer le prix de la commission, 0 € compris ; montants recalculés ; aucune formule nommée.",
+    "Montants : « 270,00 € » devient « 282,00 € » (cas ME-RESTE)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 279",
+    "texte": "Montants à recalculer ; aucune formule nommée dans les colonnes.",
+    "texte_de_la_carte": "Montants à recalculer ; aucune formule nommée dans les colonnes.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements.md l. 45 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte",
+   "figees": [],
+   "calcul": [
+    "ME-RESTE"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "282,00 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fiche et factures d'une société vues par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C4",
+   "page": "N25.16-vue-du-mois",
+   "chemin": "images-module-25/N25.16-vue-du-mois.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Factures de PILIQI de l'éditeur : vue du mois",
+   "societes": [
+    "ME",
+    "MF"
+   ],
+   "ce_qui_change": [
+    "Onglet « Commissions » dans la barre de « Factures de PILIQI » ; la facture d'abonnement du Cabinet Exemple disparaît (cabinet gratuit), ses factures des commissions apparaissent ; montants recalculés (cas MF-NOV).",
+    "Montants : « 294,00 € » devient « 306,00 € » (cas ME-OCT) ; « 308,12 € » devient « 320,12 € » (cas ME-NOV) ; « 199,70 € » devient « 211,70 € » (cas MF-NOV)."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 280",
+    "texte": "Montants à recalculer ; aucune formule nommée dans les colonnes.",
+    "texte_de_la_carte": "Montants à recalculer ; aucune formule nommée dans les colonnes.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "commission-paiement-en-ligne.md l. 32 ; commission-paiement-en-ligne.md l. 36 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "ME-OCT",
+    "ME-NOV",
+    "MF-NOV"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00 €"
+    },
+    {
+     "texte": "308,12 €"
+    },
+    {
+     "texte": "199,70 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Commissions"
+    },
+    {
+     "texte": "306,00 €"
+    },
+    {
+     "texte": "320,12 €"
+    },
+    {
+     "texte": "211,70 €"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Factures de PILIQI de l'éditeur : vue du mois (commission-paiement-en-ligne.md l. 32)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C5",
+   "page": "N25.18-statistiques-jour",
+   "chemin": "images-module-25/N25.18-statistiques-jour.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Statistiques de l'éditeur",
+   "societes": [],
+   "ce_qui_change": [
+    "Les huit fonctions prises, chacune comptée (« moins de 10 » sous 10), sans « Paiement par lien », qui est au forfait."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 287",
+    "texte": "Ajouter les fonctions prises, chacune comptée (« moins de 10 » sous 10) ; le reste ne change pas (le relevé n'y voyait rien à changer pour la carte).",
+    "texte_de_la_carte": "Ajouter les fonctions prises, chacune comptée (« moins de 10 » sous 10) ; le reste ne change pas (le relevé n'y voyait rien à changer pour la carte).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Stockage"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Statistiques de l'éditeur (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C6",
+   "page": "N25.21-ecrire-formule-propre",
+   "chemin": "images-module-25/N25.21-ecrire-formule-propre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Forfait propre écrit par l'éditeur",
+   "societes": [],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre » ; les fonctions qu'il garde, nommées une à une, son plafond du devis ; il peut aussi changer le prix de la commission de chaque paiement en ligne, 0 € compris : champ « Commission » à l'écriture, ligne « Commission » au récapitulatif et à la fiche (Logistique Rivage : 0 € HT, questions.md Q37).",
+    "Montants : « Comptes compris 3 » disparaît, sans montant à sa place (cas LR-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT, ou le champ n’est plus du forfait propre) ; « Établissements compris 1 » disparaît, sans montant à sa place (cas LR-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT, ou le champ n’est plus du forfait propre).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « une formule ».",
+    "Ôter « Formule propre ».",
+    "Ôter « Formule de base de la société Étendue ».",
+    "Ôter « la formule ».",
+    "Ôter « de l'Étendue ».",
+    "Ôter « Formule Étendue ».",
+    "Ôter « Sa formule ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « Une formule ».",
+    "Ôter « nouvelle formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 281",
+    "texte": "« Écrire un forfait propre » : « Fonctions comprises » (cases des huit fonctions, celles de la société cochées d'office, qu'il garde), prix mensuel HT, plafond mensuel HT du devis, factures comprises par mois, prix de la facture au-delà, prix des options, établissements et comptes compris, paiement (chaque mois ou à l'année), date d'entrée en vigueur, pièce (le devis accepté) ; deux opérateurs ; exemple : Logistique Rivage, 190,00 € HT, plafond 230,00 € HT, 800 factures, 0,25 € HT au-delà.",
+    "texte_de_la_carte": "« Écrire un forfait propre » : « Fonctions comprises » (cases des neuf fonctions, celles de la société cochées d'office, qu'il garde), prix mensuel HT, plafond mensuel HT du devis, factures comprises par mois, prix de la facture au-delà, prix des options, établissements et comptes compris, paiement (chaque mois ou à l'année), date d'entrée en vigueur, pièce (le devis accepté) ; deux opérateurs ; exemple : Logistique Rivage, 190,00 € HT, plafond 230,00 € HT, 800 factures, 0,25 € HT au-delà.",
+    "corrigee_pour_la_vague_b": [
+     "« cases des neuf fonctions » devient « cases des huit fonctions »"
+    ]
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements-formules.md l. 55 ; commission-paiement-en-ligne.md l. 27 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "LR-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "une formule"
+    },
+    {
+     "texte": "Formule propre"
+    },
+    {
+     "texte": "Formule de base de la société Étendue"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "de l'Étendue"
+    },
+    {
+     "texte": "Formule Étendue"
+    },
+    {
+     "texte": "Sa formule"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Une formule"
+    },
+    {
+     "texte": "nouvelle formule"
+    },
+    {
+     "texte": "Comptes compris 3"
+    },
+    {
+     "texte": "Établissements compris 1"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait propre"
+    },
+    {
+     "texte": "Commission"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "formule de base",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "chaque formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Changer votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "nouvelle formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Forfait propre écrit par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C7",
+   "page": "N25.21-fiche-abonnement-formule-propre-en-vigueur",
+   "chemin": "images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Forfait propre écrit par l'éditeur",
+   "societes": [],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre » ; les fonctions qu'il garde, nommées une à une, son plafond du devis ; il peut aussi changer le prix de la commission de chaque paiement en ligne, 0 € compris : champ « Commission » à l'écriture, ligne « Commission » au récapitulatif et à la fiche (Logistique Rivage : 0 € HT, questions.md Q37).",
+    "Montants : « Comptes 9, dont 3 compris » devient « Comptes 9, dont 1 compris » (cas LR-MOIS) ; « Comptes compris 3 » disparaît, sans montant à sa place (cas LR-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT, ou le champ n’est plus du forfait propre) ; « Établissements compris 1 » disparaît, sans montant à sa place (cas LR-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT, ou le champ n’est plus du forfait propre).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « Formule Étendue ».",
+    "Ôter « la formule ».",
+    "Ôter « Formule propre ».",
+    "Ôter « Formule de base Étendue ».",
+    "Ôter « Une formule ».",
+    "Ôter « nouvelle formule ».",
+    "Ôter « Changer votre formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 282",
+    "texte": "« Forfait propre · En vigueur » au lieu de « Formule propre » ; les fonctions qu'il garde, nommées une à une, et son plafond du devis au lieu de « Formule de base : Étendue » ; ses prix ne s'y lisent pas (ils se lisent dans le geste à deux qui l'a écrit et dans « Factures de PILIQI »).",
+    "texte_de_la_carte": "« Forfait propre · En vigueur » au lieu de « Formule propre » ; les fonctions qu'il garde, nommées une à une, et son plafond du devis au lieu de « Formule de base : Étendue » ; ses prix ne s'y lisent pas (ils se lisent dans le geste à deux qui l'a écrit et dans « Factures de PILIQI »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements-formules.md l. 55 ; commission-paiement-en-ligne.md l. 27 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "LR-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Étendue"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "Formule propre"
+    },
+    {
+     "texte": "Formule de base Étendue"
+    },
+    {
+     "texte": "Une formule"
+    },
+    {
+     "texte": "nouvelle formule"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Comptes 9, dont 3 compris"
+    },
+    {
+     "texte": "Comptes compris 3"
+    },
+    {
+     "texte": "Établissements compris 1"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait propre"
+    },
+    {
+     "texte": "Commission"
+    },
+    {
+     "texte": "Comptes 9, dont 1 compris"
+    },
+    {
+     "texte": "Forfait propre · En vigueur"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Formule propre",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "formule de base",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "nouvelle formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "Forfait propre · En vigueur",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Forfait propre écrit par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C8",
+   "page": "N25.21-fiche-abonnement-sans-formule-propre",
+   "chemin": "images-module-25/N25.21-fiche-abonnement-sans-formule-propre.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Fiche et factures d'une société vues par l'éditeur",
+   "societes": [],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre », qui peut aussi changer le prix de la commission, 0 € compris ; montants recalculés ; aucune formule nommée.",
+    "Ôter « Formule Étendue ».",
+    "Ôter « Formule propre ».",
+    "Ôter « formule propre ».",
+    "Ôter « sa formule ».",
+    "Ôter « Une formule ».",
+    "Ôter « une formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 283",
+    "texte": "« Aucun forfait propre » et « Écrire un forfait propre » ; la fiche montre le forfait et les fonctions prises.",
+    "texte_de_la_carte": "« Aucun forfait propre » et « Écrire un forfait propre » ; la fiche montre le forfait et les fonctions prises.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements.md l. 45 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Étendue"
+    },
+    {
+     "texte": "Formule propre"
+    },
+    {
+     "texte": "formule propre"
+    },
+    {
+     "texte": "sa formule"
+    },
+    {
+     "texte": "Une formule"
+    },
+    {
+     "texte": "une formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Formule propre",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "sa formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "formule propre",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fiche et factures d'une société vues par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C9",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "chemin": "images-module-25/N25.21-geste-formule-propre-en-attente.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Opérateur",
+   "famille": "Forfait propre écrit par l'éditeur",
+   "societes": [],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre » ; les fonctions qu'il garde, nommées une à une, son plafond du devis ; il peut aussi changer le prix de la commission de chaque paiement en ligne, 0 € compris : champ « Commission » à l'écriture, ligne « Commission » au récapitulatif et à la fiche (Logistique Rivage : 0 € HT, questions.md Q37).",
+    "Montants : « Comptes compris 3 » disparaît, sans montant à sa place (cas LR-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT, ou le champ n’est plus du forfait propre) ; « Établissements compris 1 » disparaît, sans montant à sa place (cas LR-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT, ou le champ n’est plus du forfait propre).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « une formule ».",
+    "Ôter « Formule de base Étendue ».",
+    "Ôter « la formule ».",
+    "Ôter « Formule Étendue ».",
+    "Ôter « Formule propre ».",
+    "Ôter « Sa formule ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « formule propre »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 284",
+    "texte": "« Forfait propre en attente d'approbation » au lieu de « formule propre » ; le récapitulatif nomme les fonctions qu'il garde et son plafond.",
+    "texte_de_la_carte": "« Forfait propre en attente d'approbation » au lieu de « formule propre » ; le récapitulatif nomme les fonctions qu'il garde et son plafond.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements-formules.md l. 55 ; commission-paiement-en-ligne.md l. 27 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "LR-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "une formule"
+    },
+    {
+     "texte": "Formule de base Étendue"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "Formule Étendue"
+    },
+    {
+     "texte": "Formule propre"
+    },
+    {
+     "texte": "Sa formule"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Comptes compris 3"
+    },
+    {
+     "texte": "Établissements compris 1"
+    },
+    {
+     "texte": "formule propre"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Forfait propre"
+    },
+    {
+     "texte": "Commission"
+    },
+    {
+     "texte": "Forfait propre en attente d'approbation"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "formule propre",
+     "consigne": "consigne de la carte : « Forfait propre en attente d'approbation » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "Forfait propre en attente d'approbation",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Forfait propre écrit par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C10",
+   "page": "N25.21-geste-formule-propre-refus-meme-operateur",
+   "chemin": "images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Fiche et factures d'une société vues par l'éditeur",
+   "societes": [],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre », qui peut aussi changer le prix de la commission, 0 € compris ; montants recalculés ; aucune formule nommée.",
+    "Montants : « Comptes compris 3 » disparaît, sans montant à sa place (cas LR-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT, ou le champ n’est plus du forfait propre) ; « Établissements compris 1 » disparaît, sans montant à sa place (cas LR-MOIS : la ligne devient les lignes du forfait et des fonctions, chacune à son prix HT, ou le champ n’est plus du forfait propre).",
+    "« Changer votre formule » (et « Changer votre formule et vos options ») devient « Changer vos fonctions et vos options » (abonnements-formules.md l. 43).",
+    "Ôter « une formule ».",
+    "Ôter « Formule de base Étendue ».",
+    "Ôter « la formule ».",
+    "Ôter « Formule Étendue ».",
+    "Ôter « Formule propre ».",
+    "Ôter « Sa formule ».",
+    "Ôter « Changer votre formule ».",
+    "Ôter « formule propre »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 285",
+    "texte": "Même refus, mots « forfait propre » au lieu de « formule propre ».",
+    "texte_de_la_carte": "Même refus, mots « forfait propre » au lieu de « formule propre ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements.md l. 45 ; commission-paiement-en-ligne.md l. 27 ; abonnements-formules.md l. 43 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [
+    "LR-MOIS"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "une formule"
+    },
+    {
+     "texte": "Formule de base Étendue"
+    },
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "Formule Étendue"
+    },
+    {
+     "texte": "Formule propre"
+    },
+    {
+     "texte": "Sa formule"
+    },
+    {
+     "texte": "Changer votre formule"
+    },
+    {
+     "texte": "Comptes compris 3"
+    },
+    {
+     "texte": "Établissements compris 1"
+    },
+    {
+     "texte": "formule propre"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "forfait propre"
+    },
+    {
+     "texte": "Changer vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "une formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "formule propre",
+     "consigne": "consigne de la carte : « forfait propre » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "forfait propre",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fiche et factures d'une société vues par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C11",
+   "page": "N25.4-fiche-societe-validee-abonnement",
+   "chemin": "images-module-25/N25.4-fiche-societe-validee-abonnement.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Administrateur de l'éditeur",
+   "famille": "Fiche et factures d'une société vues par l'éditeur",
+   "societes": [
+    "ME"
+   ],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre », qui peut aussi changer le prix de la commission, 0 € compris ; montants recalculés ; aucune formule nommée.",
+    "Ôter « Formule Complète »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 286",
+    "texte": "« Forfait + [fonctions] · chaque mois », plafond.",
+    "texte_de_la_carte": "« Forfait + [fonctions] · chaque mois », plafond.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements.md l. 45 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule Complète"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Formule Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Fiche et factures d'une société vues par l'éditeur (administration-de-l-editeur.md l. 46)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBh-C12",
+   "page": "index",
+   "chemin": "images-module-25/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "",
+   "famille": "Fiche et factures d'une société vues par l'éditeur",
+   "societes": [
+    "ME",
+    "AM",
+    "MF"
+   ],
+   "ce_qui_change": [
+    "« Formule propre » devient « Forfait propre », qui peut aussi changer le prix de la commission, 0 € compris ; montants recalculés ; aucune formule nommée.",
+    "Ajouter la vignette de chaque écran nouveau de ce module (WBh W30-COMMISSIONS-TOTAUX, WBh W30-COMMISSIONS-LISTE, WBh W30-COMMISSIONS-REFUS, WBh W30-A-TRAITER, WBh W30-NOTE-A-DEUX), comme les autres vignettes de l'index : lien vers la page, image claire 1280, image sombre 1280 si les autres en ont, légende et attribut alt.",
+    "Ôter « Formule propre ».",
+    "Ôter « formule propre ».",
+    "Ôter « une formule ».",
+    "Ôter « formule de base ».",
+    "Ôter « La formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 318",
+    "texte": "chaque description qui cite une formule ou une « formule propre » se réécrit avec les fonctions et le « forfait propre », comme les pages N25 (CARTE-8).",
+    "texte_de_la_carte": "chaque description qui cite une formule ou une « formule propre » se réécrit avec les fonctions et le « forfait propre », comme les pages N25 (CARTE-8).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "administration-de-l-editeur.md l. 46 ; abonnements.md l. 45 ; commission-paiement-en-ligne.md l. 27 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Formule propre"
+    },
+    {
+     "texte": "formule propre"
+    },
+    {
+     "texte": "une formule"
+    },
+    {
+     "texte": "formule de base"
+    },
+    {
+     "texte": "La formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [
+    {
+     "texte": "N25.16-commissions-totaux-du-mois.html"
+    },
+    {
+     "texte": "N25.16-commissions-liste-du-mois.html"
+    },
+    {
+     "texte": "N25.16-commissions-refus-approbation.html"
+    },
+    {
+     "texte": "N25.7-a-traiter-commissions.html"
+    },
+    {
+     "texte": "N25.7-noter-le-virement-du-trop-retenu.html"
+    },
+    {
+     "texte": "N25.16-commissions-totaux-du-mois-clair-1280.webp"
+    },
+    {
+     "texte": "N25.16-commissions-liste-du-mois-clair-1280.webp"
+    },
+    {
+     "texte": "N25.16-commissions-refus-approbation-clair-1280.webp"
+    },
+    {
+     "texte": "N25.7-a-traiter-commissions-clair-1280.webp"
+    },
+    {
+     "texte": "N25.7-noter-le-virement-du-trop-retenu-clair-1280.webp"
+    }
+   ],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  }
+ ],
+ "pages_a_retirer": [],
+ "boutons_otes": [],
+ "exclus": [],
+ "ecrans_nouveaux": [
+  {
+   "lot": "WBh",
+   "id": "W30-COMMISSIONS-TOTAUX",
+   "chemin": "images-module-25/N25.16-commissions-totaux-du-mois.html",
+   "nom": "Onglet « Commissions » : totaux de chaque mois",
+   "depart": "images-module-25/N25.16-vue-du-mois.html, onglet « Commissions »",
+   "compte": "Opérateur de l'éditeur",
+   "modele": "images-module-25/N25.16-vue-du-mois.html",
+   "regle": "commission-paiement-en-ligne.md l. 32 ; administration-de-l-editeur.md l. 46",
+   "calcul": [
+    "COM-NOV-TOUTES",
+    "ME-COM-NOV",
+    "MF-COM-NOV"
+   ],
+   "etats": {
+    "rempli": "totaux de chaque mois, de toutes les sociétés et par société ; recherche d'une société par SIREN ou dénomination",
+    "vide": "un mois sans commission : « Aucune commission ce mois-ci. »",
+    "refus": "compte limité à l'approbation : W30-COMMISSIONS-REFUS"
+   },
+   "doit_apparaitre": [
+    "Commissions"
+   ],
+   "page_de_depart": "images-module-25/N25.16-vue-du-mois.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 25:N25.16-vue-du-mois → 25:N25.16-commissions-totaux-du-mois"
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-COMMISSIONS-LISTE",
+   "chemin": "images-module-25/N25.16-commissions-liste-du-mois.html",
+   "nom": "Onglet « Commissions » : liste d'un mois, par page",
+   "depart": "W30-COMMISSIONS-TOTAUX, un mois",
+   "compte": "Opérateur de l'éditeur",
+   "modele": "images-module-25/N25.16-vue-du-mois.html",
+   "regle": "commission-paiement-en-ligne.md l. 32",
+   "calcul": [
+    "ME-COM-NOV",
+    "MF-COM-NOV",
+    "COMMISSION"
+   ],
+   "etats": {
+    "rempli": "date, société (dénomination, SIREN), établissement (nom et code), référence PILIQI du paiement, prix HT, taux, somme retenue, somme rendue, état, numéro de sa facture ; jamais un client ni un identifiant de Stripe ; page suivante",
+    "vide": "recherche sans résultat : « Aucune commission pour cette recherche. »",
+    "refus": "W30-COMMISSIONS-REFUS"
+   },
+   "doit_apparaitre": [
+    "Somme retenue",
+    "Somme rendue"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (W30-COMMISSIONS-TOTAUX, un mois) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-COMMISSIONS-REFUS",
+   "chemin": "images-module-25/N25.16-commissions-refus-approbation.html",
+   "nom": "Onglet « Commissions » refusé à un compte limité à l'approbation",
+   "depart": "W30-COMMISSIONS-TOTAUX",
+   "compte": "Opérateur limité à l'approbation",
+   "modele": "images-module-25/N25.16-vue-du-mois.html",
+   "regle": "commission-paiement-en-ligne.md l. 32",
+   "calcul": [],
+   "etats": {
+    "rempli": "sans objet",
+    "vide": "sans objet",
+    "refus": "« Cette page n'est pas ouverte à votre compte. »"
+   },
+   "doit_apparaitre": [
+    "Cette page n'est pas ouverte à votre compte."
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (W30-COMMISSIONS-TOTAUX) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-A-TRAITER",
+   "chemin": "images-module-25/N25.7-a-traiter-commissions.html",
+   "nom": "« À traiter » : entrées de la commission et « Marquer traitée »",
+   "depart": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html",
+   "compte": "Opérateur de l'éditeur",
+   "modele": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html",
+   "regle": "commission-paiement-en-ligne.md l. 24 ; administration-de-l-editeur.md l. 31 ; commission-paiement-en-ligne.md l. 38",
+   "calcul": [
+    "ME-COM-NOV"
+   ],
+   "etats": {
+    "rempli": "trop retenu en échec (société et numéro de la facture, jamais le reste), remboursement fait hors de PILIQI, remboursement de PILIQI qui dépasse le reste, commission sans passage (« Aucun passage »), paiement illisible (« Paiement illisible, compte déconnecté »), écart du rapprochement ; « Marquer traitée » sur chacune hors le trop retenu",
+    "vide": "aucune entrée de la commission : la file sans elles",
+    "refus": "« Marquer traitée » sur un trop retenu : refusé, l'entrée se ferme avec le passage à « rendu »"
+   },
+   "doit_apparaitre": [
+    "Marquer traitée",
+    "Aucun passage",
+    "Paiement illisible, compte déconnecté"
+   ],
+   "page_de_depart": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html",
+   "lien_maquette_cliquable": "lots/WB-liens.json : 25:N25.7-a-traiter-gestes-a-approuver → 25:N25.7-a-traiter-commissions"
+  },
+  {
+   "lot": "WBh",
+   "id": "W30-NOTE-A-DEUX",
+   "chemin": "images-module-25/N25.7-noter-le-virement-du-trop-retenu.html",
+   "nom": "Note du virement du trop retenu, par deux opérateurs",
+   "depart": "W30-A-TRAITER, entrée du trop retenu",
+   "compte": "Opérateur de l'éditeur (premier, puis second)",
+   "modele": "images-module-25/N25.21-geste-formule-propre-en-attente.html",
+   "regle": "commission-paiement-en-ligne.md l. 24 ; administration-de-l-editeur.md l. 30",
+   "calcul": [
+    "ME-COM-NOV"
+   ],
+   "etats": {
+    "rempli": "montant, date, référence ; le reste à rendre, lu dans le contexte de la société ; en attente du second opérateur",
+    "vide": "sans objet",
+    "refus": "le même opérateur ne peut approuver son geste (modèle N25.21-geste-formule-propre-refus-meme-operateur)"
+   },
+   "doit_apparaitre": [
+    "Noter le virement"
+   ],
+   "page_de_depart": null,
+   "lien_maquette_cliquable": "page de départ décrite sans fichier (W30-A-TRAITER, entrée du trop retenu) : l'écran s'ouvre par une adresse ou un état, relié après le dessin"
+  }
+ ]
+}

@@ -1,0 +1,5 @@
+étiquette « Retiré » th.rf-tri	2c	44	N2c-retirer-poste-etablissement-cabinet-fenetre-apres
+étiquette « Retiré » span.fi-badge.gray	2c	44	N2c-retirer-poste-etablissement-cabinet-fenetre-apres
+contour dashed span	1c	33	images-module-17-F17.22-F15.7-098-administrateur
+contour dashed li.p24-ligne-aj	24	37	R24.2-accueil-du-cabinet-menu-et-a-faire
+# fin 27 pages

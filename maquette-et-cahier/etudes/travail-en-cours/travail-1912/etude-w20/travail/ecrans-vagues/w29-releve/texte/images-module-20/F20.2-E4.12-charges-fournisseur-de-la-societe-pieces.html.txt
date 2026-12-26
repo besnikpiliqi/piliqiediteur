@@ -1,0 +1,522 @@
+Ajouter une charge à un fournisseur de la société : pièce en plusieurs fichiers
+Annotation de maquette · ne se code pas
+Correction proposée · Zone de la pièce d'une charge depuis la fiche d'un fournisseur (E4.12, partie 4) : elle prend plusieurs fichiers et une photo d'iPhone. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · le libellé « La pièce (PDF, JPEG ou PNG) » devient « La pièce (PDF, JPEG, PNG ou photo d'iPhone) » : un HEIC s'accepte (emails-audit-fichiers.md l. 89 ; charges-et-tva.md l. 30).
+Changé · la zone « Glissez-déposez vos fichiers ou Parcourir » prend plusieurs fichiers, ajoute « 10 Mo au plus par fichier, dix fichiers au plus. » et accepte le HEIC : la pièce d'une charge compte jusqu'à dix fichiers dans leur ordre (charges-et-tva.md l. 30).
+Changé · « Elle remplace la pièce d'avant. » devient « Avant la validation, un fichier retiré ou remplacé reste gardé, marqué comme tel. » : le fichier retiré ou remplacé se garde dix ans avec sa marque, sauf si la charge est supprimée avant sa validation, ses fichiers s'effaçant alors avec elle (charges-et-tva.md l. 30 ; caisse-et-clotures.md l. 115).
+F20.2 · la zone n'acceptait que .pdf, .jpg, .jpeg et .png ; F20.7 : elle n'avait pas « multiple » alors qu'elle dit « vos fichiers » ; même défaut dans les autres écrans « Ajouter une charge » de la partie 10 (liste dans LISEZMOI.md).
+D2 · la photo d'iPhone se garde telle quelle avec sa copie en JPEG (emails-audit-fichiers.md l. 91).
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · Numéro de la facture d'honoraires de novembre de SAS Mobile Express : « CE-2027-11-0641 » → « FAC-CAB-2027-000293 », partout sur la page (ici, la charge « Pièce du 18/11/2027 », seule occurrence) : la facture de Cabinet Exemple · Lyon 2e prend le numéro suivant de sa série « FAC » ; montants inchangés (1 320,00 € TTC, 220,00 € de TVA).(documents-de-vente.md l. 27, l. 28 et l. 33 ; production-comptable-du-cabinet.md l. 28 ; donnees-fixes-des-images.md l. 88 (QM48, option a) ; donnees-fixes-des-images.md l. 120).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · le type « Véhicule de tourisme (achat, location, entretien) » de la liste de PILIQI → deux types, « Location d'un véhicule de tourisme » (6135) et « Entretien d'un véhicule de tourisme » (6155) ; l'achat d'un véhicule se saisit sur une ligne cochée « Immobilisation » (charges-et-tva.md l. 32).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Charges
+Charges validées en 2027
+156 855,23 €
+Hors taxes · 164 charges validées
+TVA récupérée
+28 740,80 €
+Sur les charges validées
+À valider par le cabinet
+5
+dont 1 pièce sans chiffres
+Renvoyées par le cabinet
+1
+En attente d'une correction
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Supprimer un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+Électricité
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Entretien et réparations
+✓
+·
+✓
+·
+✓
+·
+✓
+·
+✓
+·
+·
+·
+Fournitures
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+↩
+·
+Carburant
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Hébergement
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Cadeaux
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Transport de personnes
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+◦
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Abonnements et logiciels
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+Foncière de l'Est N° LOY-11-MTR Plateforme agréée
+Montreuil · Croix-de-Chavaux
+3 480,00 €
+580,00 €
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI Oberkampf N° LOY-11-PAR Plateforme agréée
+Paris 11e · Oberkampf
+5 040,00 €
+840,00 €
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI du Château N° LOY-11-VIN Plateforme agréée
+Vincennes · Château
+3 960,00 €
+660,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 06/11/2027
+Énergie Locale N° EL-11-MTR Plateforme agréée
+Montreuil · Croix-de-Chavaux
+246,00 €
+41,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 06/11/2027
+Énergie Locale N° EL-11-PAR Plateforme agréée
+Paris 11e · Oberkampf
+312,00 €
+52,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 06/11/2027
+Énergie Locale N° EL-11-VIN Plateforme agréée
+Vincennes · Château
+216,00 €
+36,00 €
+✓ Validée Validée par le cabinet
+Téléphone et internet Pièce du 20/11/2027
+Télécom Pro N° TP-11-2027-ME Plateforme agréée
+Toute la société
+226,80 €
+37,80 €
+✓ Validée Validée par le cabinet
+Assurances Pièce du 05/11/2027
+Assurance Commerce Plus N° ACP-2027-11-ME Saisie du client
+Toute la société
+410,00 €
+0,00 €
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° FAC-CAB-2027-000293 Plateforme agréée
+Toute la société
+1 320,00 €
+220,00 €
+↩ Renvoyée au client Mot du comptable : La facture est au nom d'un particulier et non de SAS Mobile Express : demandez au vendeur une facture au nom de la société (avec son numéro SIREN), puis déposez-la ici. Sans elle, la TVA ne peut pas être récupérée.
+Fournitures Pièce du 23/11/2027
+Boutique en ligne N° BL-77120 Saisie du client · L. Fontaine
+Vincennes · Château
+129,90 €
+21,65 €
+Écrire les chiffres
+! À valider
+Carburant Pièce du 27/11/2027
+Station du Canal N° SC-0091877 Saisie du client · H. Perrin
+Montreuil · Croix-de-Chavaux
+84,00 €
+11,20 € sur 14,00 €
+Écrire les chiffres
+! À valider
+Hébergement Pièce du 25/11/2027
+Hôtel du Parc des Expositions N° HPE-27-5531 Saisie du client · S. Haddad
+Toute la société
+300,00 €
+0,00 € sur 27,27 €
+Écrire les chiffres
+! À valider
+Repas et réceptions Pièce du 22/11/2027
+Restaurant Le Comptoir N° T-88412 Saisie du client · L. Fontaine
+Paris 11e · Oberkampf
+95,00 €
+8,64 €
+Écrire les chiffres
+! À valider
+Cadeaux Pièce du 29/11/2027
+Fleurs et Coffrets N° FC-2027-1188 Saisie du client · S. Haddad
+Toute la société
+285,00 €
+0,00 € sur 47,50 €
+Écrire les chiffres
+◦ Pièce sans chiffres
+Transport de personnes Pièce du 30/11/2027
+Fournisseur non renseigné Sans n° de pièce Saisie du client · S. Haddad
+Vincennes · Château
+—
+—
+Écrire les chiffres
+Total du mois 14 charges chiffrées sur 15
+16 104,70 €
+2 508,29 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+16 619,37 €
+ventes nettes des avoirs
+TVA déductible
+5 356,80 €
+achats 2 890,00 € + charges validées 2 466,80 €
+TVA du mois (réelle)
+11 262,57 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+11 242,73 €
+avec 19,84 € de TVA de charges à valider
+TVA du mois après le report du crédit : Novembre 2027
+TVA collectée
+TVA déductible
+TVA du mois
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+16 619,37 €
+5 356,80 €
+11 262,57 €
+0,00 €
+11 262,57 €
+0,00 €
+Estimation, avec les charges à valider
+16 619,37 €
+5 376,64 €
+11 242,73 €
+0,00 €
+11 242,73 €
+0,00 €
+TVA du mois 11 262,57 € − crédit reporté 0,00 € = 11 262,57 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.
+Ajouter une charge
+[CHAMP soc]
+La pièce (PDF, JPEG, PNG ou photo d'iPhone)
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par fichier, dix fichiers au plus.
+Facultative pour l'enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Avant la validation, un fichier retiré ou remplacé reste gardé, marqué comme tel.
+Type de charge *
+Loyer
+Électricité
+Gaz
+Eau
+Téléphone et internet
+Assurances
+Honoraires
+Entretien et réparations
+Fournitures
+Carburant
+Location d'un véhicule de tourisme
+Entretien d'un véhicule de tourisme
+Hébergement
+Repas et réceptions
+Cadeaux
+Transport de personnes
+Frais bancaires
+Publicité
+Transport de marchandises
+Sous-traitance
+Location de matériel
+Formation
+Abonnements et logiciels
+Autres
+Réparations sous-traitées (écrans)
+Fournisseur [CHAMP ] Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n'est créée.
+Fournisseurs de la société
+Distrimobile France
+Reconditionneur Atlantique
+Noms déjà saisis dans vos charges
+Boutique en ligne
+N° de la pièce [CHAMP ] Facultatif pour un ticket.
+Date de la pièce * [CHAMP 2027-12-03]
+Date de paiement [CHAMP ]
+Mois de TVA proposé [CHAMP 2027-12] Calculé par défaut depuis les dates ; le comptable fixe le mois définitif.
+Établissement concerné
+Toute la société
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+[CASE] Fournisseur établi hors de France
+Autoliquidation : la ligne se saisit HT, sa TVA est à la fois due et déductible, sans effet sur la TVA à payer.
+[CASE] Véhicule utilitaire (100 %)
+Sinon véhicule de tourisme (80 % de la TVA déductible).
+Une ligne par taux
+Taux *
+20 %
+10 %
+8,5 %
+5,5 %
+2,1 %
+0 % ou sans TVA
+HT [CHAMP ]
+TVA [CHAMP ]
+TTC [CHAMP ]
+TVA déductible proposée [CHAMP ]
+Ajouter un autre taux
+[CHAMP 1] [CHAMP 0] [CHAMP 0641] [CHAMP 0]
+Note
+Enregistrer (à valider par le comptable)
+Annuler

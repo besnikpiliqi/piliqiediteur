@@ -1,0 +1,105 @@
+Membres et équipes · membres
+Annotation de maquette · ne se code pas
+Modernisé · les membres du cabinet : 210 « Collaborateurs » et 219 « Équipe et droits » fondus en « Membres et équipes » (onglet « Membres »).
+Changé · menu : « Collaborateurs » devient « Membres et équipes » ; « Collaborateurs et droits » (groupe « Cabinet ») disparaît : c'est la même page ; « Créer un collaborateur » devient « Nouveau membre » ; un collaborateur est un membre du cabinet (« collaborateur comptable » est un rôle du dossier).
+Changé · colonnes « Nom / Identifiant / Statut / Clients confiés / À surveiller » deviennent « Nom (identifiant dessous) / Qualité et état / Rôles / Double authentification / Statut » ; « Fiche » par ligne, recherche, filtres et pagination restent.
+F13.8 · Retiré · la colonne et le geste « Clients confiés » : règle equipe-du-cabinet.md l. 16 et l. 25 (équipe de chaque dossier, composée par le propriétaire) ; remplacés par les rôles de chaque membre par dossier et la fenêtre « Équipe du dossier » (N13.2).
+F13.7 · Retiré · dans « À surveiller », l'état « Mot de passe : l'identifiant » de L. Garnier : un membre créé a déjà choisi son mot de passe ; « Jamais connecté » devient « À mettre en service » (double authentification).
+F13.9 · Retiré · toute la matrice « Droits par personne » de 219 (Production comptable, Télétransmission (EDI), Signature des missions, Paie et DSN, Juridique, Inviter un client, Publier un conseil, Gérer l'équipe) : règle equipe-du-cabinet.md l. 25 et l. 33 à 40 (les droits suivent le rôle du dossier ; seul le propriétaire invite ; seul le signataire vérifié signe).
+F13.10 · Changé · les rôles prennent les noms de la règle : « Expert-comptable signataire » devient « Signataire », « Comptable au quotidien » devient « Collaborateur comptable », « Accès au dossier » devient « Consultation » ; s'ajoutent « Assistant » et « Responsable du dispositif ».
+Ajout · la qualité de chaque membre et son état de vérification (D1 : jamais vérifiée hors de l'annuaire de l'Ordre ; « En attente de l'éditeur » avant), n° et conseil régional. (règle : equipe-du-cabinet.md l. 19 à 22).
+Ajout · la double authentification de chaque membre (« À mettre en service », « En service »), sans jamais la désactiver ici. (règle : equipe-du-cabinet.md l. 17).
+Ajout · section « Responsable du dispositif anti-blanchiment » : « Le propriétaire, tant que personne n'est désigné », « Désigner » et « Remplacer ». (règle : equipe-du-cabinet.md l. 24).
+Données fixes · rôles recomptés d'après « Équipes des dossiers » corrigé : Claire D. est signataire de 7 dossiers (0427, 0512, 0388, 0633, 0655, 0719, 0731) et chef de mission de 1 (0641) ; Paul R. est chef de mission de 7 dossiers (0427, 0512, 0388, 0633, 0655, 0702, 0731) et signataire de 1 (0641) ; Inès B. est collaboratrice comptable de 7 dossiers (0427, 0512, 0633, 0641, 0655, 0702, 0731) (F26.22).
+Note · le n° 14-0051930 de Paul R. et les dates sont des exemples ; les identifiants sont ceux de la maquette actuelle.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · Sarah V. est gestionnaire de paie de 0427, 0641, 0655 et 0702, d'après « Équipes des dossiers » (donnees-fixes-des-images.md l. 66).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Membres et équipes
+Cabinet Exemple · SIREN 009 900 119
+Nouveau membre
+Membres 7
+Équipes des dossiers 9
+Tous 7
+Actifs 6
+Retirés 1
+[CHAMP ] /
+Nom Qualité et état Rôles Double authentification Statut
+CD Claire D. Propriétaire du cabinet
+Expert-comptable inscrit Vérifiée n° 14-0042871 · Auvergne-Rhône-Alpes
+Signataire 7 dossiers Chef de mission 1 dossier
+En service
+Actif
+Fiche
+PR Paul R. Identifiant 40718263
+Expert-comptable inscrit Vérifiée n° 14-0051930 · Auvergne-Rhône-Alpes
+Chef de mission 7 dossiers Signataire 1 dossier
+En service
+Actif
+Fiche
+IB Inès B. Identifiant 61937205
+Aucune
+Collaboratrice comptable 7 dossiers
+En service
+Actif
+Fiche
+SV Sarah V. Identifiant 25849031
+Stagiaire En attente de l'éditeur Déclarée le 02/12/2027
+Assistante 1 dossier Gestionnaire de paie 4 dossiers
+À mettre en service
+Actif
+Fiche
+ML Marc L. Identifiant 87160342
+Aucune
+Juriste 5 dossiers
+En service
+Actif
+Fiche
+LG L. Garnier Identifiant 28406157 · créé le 02/12/2027
+Aucune
+Sans rôle
+À mettre en service
+Actif
+Fiche
+RB R. Blanc Identifiant 93051746
+Aucune
+Aucun : rôles retirés avec le membre
+—
+Retiré
+Fiche
+Affichage de 1 à 7 sur 7 résultats · par page : 10
+Responsable du dispositif anti-blanchiment
+Désigner
+Le propriétaire, tant que personne n'est désigné
+Il suit la vigilance du cabinet à l'égard de ses clients. Le propriétaire le désigne parmi les membres actifs.

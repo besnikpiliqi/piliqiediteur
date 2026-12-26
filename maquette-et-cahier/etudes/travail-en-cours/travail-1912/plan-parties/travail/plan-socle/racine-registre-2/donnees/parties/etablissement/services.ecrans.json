@@ -1,0 +1,2178 @@
+{
+ "partie": "etablissement/services",
+ "ecrans": [
+  {
+   "code": "C8.2",
+   "galerie": "C8.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/C8.2-service-reparation-ou-entretien.html",
+     "titre": "Nouveau service",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouveau service"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom*",
+      "type": "text",
+      "nom": "nom",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Proposé à la caisse",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Frais de livraison ou accessoires : port, emballage, assurance",
+      "type": "checkbox",
+      "nom": "fa"
+     },
+     {
+      "libelle": "Lieu fixé par la loi : le lieu d’exécution, et non le siège du client",
+      "type": "checkbox",
+      "nom": "lieu"
+     },
+     {
+      "libelle": "Travaux soumis à l’assurance décennale",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Réparation ou entretien",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Prix de référence TTC€Vide : le prix est fixé à chaque vente, par un membre autorisé.",
+      "type": "text",
+      "nom": "pu"
+     },
+     {
+      "libelle": "TVA % du prix de référence",
+      "type": "select",
+      "nom": "t",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/C8.2-service-reparation-ou-entretien.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-service-reparation-ou-entretien.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-service-reparation-ou-entretien.html"
+    },
+    {
+     "libelle": "Services",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/C8.2-service-reparation-ou-entretien.html"
+    }
+   ]
+  },
+  {
+   "code": "E19.11",
+   "galerie": "E19.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/E19.11-articles-fabriques-apercu.html",
+     "titre": "Importer des articles fabriqués · aperçu",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Services"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Service↑",
+       "Proposé à la caisse↕",
+       "Prix de référence TTC↕",
+       "TVA %↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Diagnostic",
+       "Oui",
+       "25,00 €",
+       "20 %",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "À la caisse",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Proposés",
+       "Retirés"
+      ]
+     },
+     {
+      "libelle": "Prix",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Prix de référence fixé",
+       "Fixé à la vente"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Importer des articles fabriqués",
+     "intitules": [
+      "Importer des articles fabriqués"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "N°",
+        "Article fabriqué",
+        "Catégorie",
+        "Prix TTC",
+        "Contrôle"
+       ],
+       "exemple": [
+        "1",
+        "Pack protection iPhone 16",
+        "Packs",
+        "34,90 €",
+        "Prête"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Prix de référence TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Prix fixé à la vente1Saisi par un vendeur autorisé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Proposé à la caisse↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Retirés de la caisse0Plus proposés à la vente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Services66 proposés à la caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Service↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "TVA %↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Modifier Diagnostic",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Modifier Frais de port",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Modifier Remplacement de batterie",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Modifier Remplacement d’écran",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Modifier Transfert de données",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Nouveau serviceN",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E19.7 · Services · catégorie",
+     "partie_cible": "etablissement/services",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E19.7 · Services · catégorie",
+     "partie_cible": "etablissement/services",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    },
+    {
+     "libelle": "Importer 2 articles fabriqués",
+     "sorte": "mène à",
+     "cible": "N5.1 · Nouvel article fabriqué",
+     "partie_cible": "etablissement/produits",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.11-articles-fabriques-apercu.html"
+    }
+   ]
+  },
+  {
+   "code": "E19.7",
+   "galerie": "E19.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/E19.7-services.html",
+     "titre": "Services · catégorie",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Services"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Service↑",
+       "Proposé à la caisse↕",
+       "Prix de référence TTC↕",
+       "TVA %↕",
+       "Actions"
+      ],
+      "exemple": [
+       "DiagnosticÉlectroniqueRéparation",
+       "Oui",
+       "25,00 €",
+       "20 %",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Accessoires",
+       "Audio",
+       "Déplacement",
+       "Livraison",
+       "Packs",
+       "Protection",
+       "Réparation",
+       "Smartphones"
+      ]
+     },
+     {
+      "libelle": "À la caisse",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Proposés",
+       "Retirés"
+      ]
+     },
+     {
+      "libelle": "Prix",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Prix de référence fixé",
+       "Fixé à la vente"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Autres gestes de la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Importer des services",
+     "sorte": "affiche",
+     "cible": "N4.7 · Importer des services · aperçu",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Le modèle à télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Prix de référence TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Prix fixé à la vente1Saisi par un vendeur autorisé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Proposé à la caisse↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Retirés de la caisse0Plus proposés à la vente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Services66 proposés à la caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Service↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "TVA %↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Modifier Diagnostic",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Modifier Frais de port",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Modifier Remplacement de batterie",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Modifier Remplacement d’écran",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Modifier Transfert de données",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    },
+    {
+     "libelle": "Nouveau serviceN",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.7-services.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "E26.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.5-liste-services-telephone.html",
+     "titre": "« Services » sur téléphone, en cartes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Services"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "À la caisse",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Proposés",
+       "Retirés"
+      ]
+     },
+     {
+      "libelle": "Prix",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Prix de référence fixé",
+       "Fixé à la vente"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Proposé à la caisse",
+      "Oui"
+     ],
+     [
+      "Prix de référence TTC",
+      "25,00 €"
+     ],
+     [
+      "TVA %",
+      "20 %"
+     ]
+    ],
+    "cartes": [
+     "DiagnosticProposé à la caisseOuiPrix de référence TTC25,00 €TVA %20 %Frais de portFrais de livraison ou accessoiresProposé à la caisseOuiPri"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Prix de référence TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Prix fixé à la vente1Saisi par un vendeur autorisé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Proposé à la caisse ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Retirés de la caisse0Plus proposés à la vente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Service ↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Services66 proposés à la caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "TVA % ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Modifier Diagnostic",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Modifier Frais de port",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Modifier Pose de verre trempé",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Modifier Remplacement de batterie",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Modifier Remplacement d’écran",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Modifier Transfert de données",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    },
+    {
+     "libelle": "Nouveau serviceN",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-services-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E4.5",
+   "galerie": "E4.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/E4.5-services-exporter-importer-et-categories.html",
+     "titre": "Services",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Services"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Service↑",
+       "Proposé à la caisse↕",
+       "Prix de référence TTC↕",
+       "TVA %↕",
+       "Actions"
+      ],
+      "exemple": [
+       "DiagnosticÉlectronique",
+       "Oui",
+       "25,00 €",
+       "20 %",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "À la caisse",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Proposés",
+       "Retirés"
+      ]
+     },
+     {
+      "libelle": "Prix",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Prix de référence fixé",
+       "Fixé à la vente"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Autres gestes de la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Importer des services",
+     "sorte": "affiche",
+     "cible": "N4.7 · Importer des services · aperçu",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Le modèle à télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Prix de référence TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Prix fixé à la vente1Saisi par un vendeur autorisé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Proposé à la caisse↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Retirés de la caisse0Plus proposés à la vente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Services66 proposés à la caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Service↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "TVA %↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Modifier Diagnostic",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Modifier Frais de port",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Modifier Pose de verre trempé",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Modifier Remplacement de batterie",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Modifier Remplacement d’écran",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Modifier Transfert de données",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    },
+    {
+     "libelle": "Nouveau serviceN",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.5-services-exporter-importer-et-categories.html"
+    }
+   ]
+  },
+  {
+   "code": "E4.6",
+   "galerie": "E4.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/E4.6-nouveau-service-ou-taxe.html",
+     "titre": "Nouveau service",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/E4.6-nouveau-service-prix-en-lecture-seule.html",
+     "titre": "Nouveau service",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouveau service"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom*",
+      "type": "text",
+      "nom": "nom",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Proposé à la caisse",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Frais de livraison ou accessoires : port, emballage, assurance",
+      "type": "checkbox",
+      "nom": "fa"
+     },
+     {
+      "libelle": "Où ce service est-il taxé ?* Il décide du lieu de la prestation, donc de la TVA. « Travaux dans un l",
+      "type": "select",
+      "nom": "lieu",
+      "choix": [
+       "Règle générale : le siège du client",
+       "Le lieu d’exécution : immeuble, restauration, mani"
+      ]
+     },
+     {
+      "libelle": "Service électronique, de télécommunication ou de radiodiffusion",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Prestation immatérielle",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Prix de référence TTC€Vide : le prix est fixé à chaque vente, par un membre autorisé.",
+      "type": "text",
+      "nom": "pu"
+     },
+     {
+      "libelle": "TVA % du prix de référence",
+      "type": "select",
+      "nom": "t",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     },
+     {
+      "libelle": "UnitéL’unité de la quantité, imprimée sur la ligne : « l’heure », « le quart d’heure », « la pièce »",
+      "type": "text",
+      "nom": "unite"
+     },
+     {
+      "libelle": "Prix de référence TTC€Le prix de référence se règle avec « Accorder des remises et fixer le prix d’u",
+      "type": "text",
+      "nom": "pu"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/E4.6-nouveau-service-ou-taxe.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.6-nouveau-service-ou-taxe.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.6-nouveau-service-ou-taxe.html"
+    },
+    {
+     "libelle": "Services",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/E4.6-nouveau-service-ou-taxe.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.6",
+   "galerie": "E8.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/E8.6-service-location-moyen-de-transport.html",
+     "titre": "Nouveau service",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.6-service-nuitee.html",
+     "titre": "Nouveau service",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.6-service-travaux-decennale.html",
+     "titre": "Nouveau service",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouveau service"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom*",
+      "type": "text",
+      "nom": "nom",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Proposé à la caisse",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Frais de livraison ou accessoires : port, emballage, assurance",
+      "type": "checkbox",
+      "nom": "fa"
+     },
+     {
+      "libelle": "Lieu fixé par la loi : le lieu d’exécution, et non le siège du client",
+      "type": "checkbox",
+      "nom": "lieu"
+     },
+     {
+      "libelle": "Moyen de transport",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Prix de référence TTC€Vide : le prix est fixé à chaque vente, par un membre autorisé.",
+      "type": "text",
+      "nom": "pu"
+     },
+     {
+      "libelle": "TVA % du prix de référence",
+      "type": "select",
+      "nom": "t",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     },
+     {
+      "libelle": "Hébergement vendu La nuitée porte la taxe de séjour de cet hébergement et, pour un meublé de tourism",
+      "type": "select",
+      "choix": [
+       "Hôtel du Golfe",
+       "Meublé Les Remparts",
+       "Meublé Les Goélands",
+       "Chambre d’hôtes La Vigie"
+      ]
+     },
+     {
+      "libelle": "Travaux soumis à l’assurance décennale",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.6-service-location-moyen-de-transport.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.6-service-location-moyen-de-transport.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.6-service-location-moyen-de-transport.html"
+    },
+    {
+     "libelle": "Services",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.6-service-location-moyen-de-transport.html"
+    }
+   ]
+  },
+  {
+   "code": "F4.8",
+   "galerie": "F4.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/F4.8-services-bouton-selon-l-autorisation.html",
+     "titre": "Services",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Services"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Service↑",
+       "Proposé à la caisse↕",
+       "Prix de référence TTC↕",
+       "TVA %↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Diagnostic",
+       "Oui",
+       "25,00 €",
+       "20 %",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "À la caisse",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Proposés",
+       "Retirés"
+      ]
+     },
+     {
+      "libelle": "Prix",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Prix de référence fixé",
+       "Fixé à la vente"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Prix de référence TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Prix fixé à la vente1Saisi par un vendeur autorisé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Proposé à la caisse↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Retirés de la caisse0Plus proposés à la vente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Services66 proposés à la caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Service↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "TVA %↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Modifier Diagnostic",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Modifier Frais de port",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Modifier Pose de verre trempé",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Modifier Remplacement de batterie",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Modifier Remplacement d’écran",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Modifier Transfert de données",
+     "sorte": "mène à",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    },
+    {
+     "libelle": "Nouveau serviceN",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/F4.8-services-bouton-selon-l-autorisation.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "N26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html",
+     "titre": "Services · L. Fontaine · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-services-panneau-etablissement-vue-s-haddad-prop.html",
+     "titre": "Services · S. Haddad · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Services"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Service↑",
+       "Proposé à la caisse↕",
+       "Prix de référence TTC↕",
+       "TVA %↕",
+       "Actions"
+      ],
+      "exemple": [
+       "DiagnosticÉlectronique",
+       "Oui",
+       "25,00 €",
+       "20 %",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "À la caisse",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Proposés",
+       "Retirés"
+      ]
+     },
+     {
+      "libelle": "Prix",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Prix de référence fixé",
+       "Fixé à la vente"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Autres gestes de la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Importer des services",
+     "sorte": "affiche",
+     "cible": "N4.7 · Importer des services · aperçu",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Le modèle à télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Modifier Diagnostic",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Modifier Frais de port",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Modifier Pose de verre trempé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Modifier Remplacement de batterie",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Modifier Remplacement d’écran",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Modifier Transfert de données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Prix de référence TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Prix fixé à la vente1Saisi par un vendeur autorisé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Proposé à la caisse↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Retirés de la caisse0Plus proposés à la vente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Services66 proposés à la caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "Service↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    },
+    {
+     "libelle": "TVA %↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-services-panneau-etablissement-vue-fontaine-admi.html"
+    }
+   ]
+  },
+  {
+   "code": "N4.7",
+   "galerie": "N4.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/N4.7-importer-des-services-apercu.html",
+     "titre": "Importer des services · aperçu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.7-modification-service-formulaire-nouveau-service.html",
+     "titre": "Services · modifier un service · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Services",
+     "Modifier le service"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Service↑",
+       "Proposé à la caisse↕",
+       "Prix de référence TTC↕",
+       "TVA %↕",
+       "Actions"
+      ],
+      "exemple": [
+       "Diagnostic",
+       "Oui",
+       "25,00 €",
+       "20 %",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "À la caisse",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Proposés",
+       "Retirés"
+      ]
+     },
+     {
+      "libelle": "Prix",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Prix de référence fixé",
+       "Fixé à la vente"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     },
+     {
+      "libelle": "Nom*",
+      "type": "text",
+      "nom": "nom",
+      "obligatoire": true
+     },
+     {
+      "libelle": "Proposé à la caisse",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Frais de livraison ou accessoires : port, emballage, assurance",
+      "type": "checkbox",
+      "nom": "fa"
+     },
+     {
+      "libelle": "Où ce service est-il taxé ?* Il décide du lieu de la prestation, donc de la TVA. « Travaux dans un l",
+      "type": "select",
+      "nom": "lieu",
+      "choix": [
+       "Règle générale : le siège du client",
+       "Le lieu d’exécution : immeuble, restauration, mani"
+      ]
+     },
+     {
+      "libelle": "Service électronique, de télécommunication ou de radiodiffusion",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Prestation immatérielle",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Prix de référence TTC€Vide : le prix est fixé à chaque vente, par un membre autorisé.",
+      "type": "text",
+      "nom": "pu"
+     },
+     {
+      "libelle": "TVA % du prix de référence",
+      "type": "select",
+      "nom": "t",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     },
+     {
+      "libelle": "UnitéL’unité de la quantité, imprimée sur la ligne : « l’heure », « le quart d’heure », « la pièce »",
+      "type": "text",
+      "nom": "unite"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Importer des services",
+     "intitules": [
+      "Importer des services"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "N°",
+        "Service",
+        "Catégorie",
+        "Prix TTC",
+        "Contrôle"
+       ],
+       "exemple": [
+        "1",
+        "Remplacement de batterie",
+        "Réparation",
+        "49,00 €",
+        "Prête"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Modifier Diagnostic",
+     "sorte": "affiche",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Modifier Frais de port",
+     "sorte": "affiche",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Modifier Pose de verre trempé",
+     "sorte": "affiche",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Modifier Remplacement de batterie",
+     "sorte": "affiche",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Modifier Remplacement d’écran",
+     "sorte": "affiche",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Modifier Transfert de données",
+     "sorte": "affiche",
+     "cible": "N4.7 · Services · modifier un service · PILIQI",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Prix de référence TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Prix fixé à la vente1Saisi par un vendeur autorisé",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Proposé à la caisse↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Retirés de la caisse0Plus proposés à la vente",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Services66 proposés à la caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Service↑",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "TVA %↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-modification-service-formulaire-nouveau-service.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-modification-service-formulaire-nouveau-service.html"
+    },
+    {
+     "libelle": "Nouveau serviceN",
+     "sorte": "mène à",
+     "cible": "E4.6 · Nouveau service",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Services",
+     "sorte": "mène à",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-04/N4.7-modification-service-formulaire-nouveau-service.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F4.8 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F4.8 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    },
+    {
+     "libelle": "Importer 2 services",
+     "sorte": "affiche",
+     "cible": "E4.5 · Services",
+     "partie_cible": "etablissement/services",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-04/N4.7-importer-des-services-apercu.html"
+    }
+   ]
+  }
+ ]
+}

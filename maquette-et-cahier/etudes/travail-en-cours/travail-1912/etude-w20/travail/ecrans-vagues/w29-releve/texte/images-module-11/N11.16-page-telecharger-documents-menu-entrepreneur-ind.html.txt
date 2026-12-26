@@ -1,0 +1,123 @@
+Télécharger les documents · entrepreneur individuel au BNC · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Télécharger les documents : les documents de novembre 2027 d'EI Studio Marchal vus par A. Marchal, propriétaire : période, types, établissement, documents trouvés, format, et la carte « Comptabilité » (emails-audit-fichiers.md l. 55).
+Ajout · les types sont les ventes, les avoirs des clients, les factures d'achat et avoirs fournisseurs, les clôtures du jour, le relevé des encaissements et les charges et leurs pièces ; le FEC n'y passe pas (emails-audit-fichiers.md l. 57 ; emails-audit-fichiers.md l. 60).
+Ajout · le fichier des écritures et la description de la comptabilité se téléchargent depuis la carte « Comptabilité », l'exercice étant « Tenue dans PILIQI » (comptabilite.md l. 72).
+Ajout · l'autorisation « télécharger les documents par période » appartient d'office au propriétaire (emails-audit-fichiers.md l. 69).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements une ligne par remboursement, en négatif, avec son mode et « À rapprocher » ou « Rapproché »
+[CASE cochee] Charges (pièces)
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissements
+[CASE cochee] Toute la société (charges sans établissement)
+[CASE cochee] Studio Marchal (STU)
+Documents trouvés : 5
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Vente
+Studio Marchal
+FAC-STU-2027-000029
+03/11/2027
+Éditions du Phare
+1 200,00 €
+[CASE]
+Charge
+Studio Marchal
+CHG-2027-00012
+08/11/2027
+Imprimerie Lenoir
+86,40 €
+[CASE]
+Vente
+Studio Marchal
+FAC-STU-2027-000030
+15/11/2027
+Mme Caradec
+450,00 €
+[CASE]
+Clôture du jour (ticket Z)
+Studio Marchal
+TZ-STU-2027-000019
+20/11/2027
+Ventes en espèces
+120,00 €
+[CASE]
+Charge
+Studio Marchal
+CHG-2027-00013
+28/11/2027
+Adobe Systems
+71,99 €
+Page précédente
+Page 1 sur 1
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.
+Comptabilité
+Exercice du 01/01/2027 au 31/12/2027 · Tenue dans PILIQI
+Fichier des écritures
+Description de la comptabilité (PDF)
+Le FEC se produit pour un exercice clos ; il n'entre pas dans les documents de la période. Pour un exercice tenu hors de PILIQI, les écritures de gestion se téléchargent ici, au format du FEC, sans son nom légal.

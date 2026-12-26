@@ -1,0 +1,6165 @@
+{
+"C8.2": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "M. Hamon",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Mme Dubreuil",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/C8.2-facture-travaux-d-urgence.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-08/C8.2-facture-moins-de-1000-euros.html",
+"src": "json",
+"autre": ""
+}
+],
+"C9.1": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler et refaire",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "C9.1 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E9.3 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "C9.1 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "C9.1 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler et refaire",
+"zone": "fenêtre",
+"sorte": "mène à",
+"cible": "C9.1 · Avoir AV-MTR-2027-000040",
+"pc": "etablissement/avoirs",
+"page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+"src": "json",
+"autre": ""
+}
+],
+"E12.6": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Ajouter un mode de paiement",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Client comptoir",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Déplacer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "En savoir plus : TVA %",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E12.6 · L’occasion dans les autres écrans",
+"pc": "etablissement/caisse",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Proposer la détaxe",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E12.6 · L’occasion dans les autres écrans",
+"pc": "etablissement/caisse",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Retour d’un ticket",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N6.2 · Retrouver un ticket",
+"pc": "etablissement/caisse",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Supprimer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Abandonner la vente",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N12.6 · Caisse · vente abandonnée · PILIQI",
+"pc": "etablissement/caisse",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Nouveau client",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+"pc": "etablissement/clients",
+"page": "images-module-12/E12.6-caisse-detaxe.html",
+"src": "json",
+"autre": "etablissement/caisse"
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-12/E12.6-facture-dix-mille.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E12.6 · L’occasion dans les autres écrans",
+"pc": "etablissement/factures",
+"page": "images-module-12/E12.6-facture-reprise-deja-utilisee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "EncaisserRestant dû : 156,40 €. Un encaissement fait après l’émission donne un reçu de paiement en PDF, qui n’est pas un",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-facture-reprise-deja-utilisee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Sélectionnez une option",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-facture-dix-mille.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-12/E12.6-facture-dix-mille.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-12/E12.6-facture-reprise-deja-utilisee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-12/E12.6-facture-dix-mille.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.9 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-12/E12.6-facture-dix-mille.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-12/E12.6-facture-reprise-deja-utilisee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-12/E12.6-facture-dix-mille.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter le lot",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E12.6 · L’occasion dans les autres écrans",
+"pc": "etablissement/factures-d-achat",
+"page": "images-module-12/E12.6-facture-achat-lot-refus.html",
+"src": "json",
+"autre": "etablissement/factures-d-achat"
+},
+{
+"lib": "Ajouter le lot",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-facture-achat-lot.html",
+"src": "json",
+"autre": "etablissement/factures-d-achat"
+},
+{
+"lib": "En savoir plus : le lot d’occasion",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-facture-achat-lot-refus.html",
+"src": "json",
+"autre": "etablissement/factures-d-achat"
+},
+{
+"lib": "Factures d’achat",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E12.6 · L’occasion dans les autres écrans",
+"pc": "etablissement/factures-d-achat",
+"page": "images-module-12/E12.6-facture-achat-lot-refus.html",
+"src": "json",
+"autre": "etablissement/factures-d-achat"
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E5.4 · Factures d’achat",
+"pc": "etablissement/factures-d-achat",
+"page": "images-module-12/E12.6-facture-achat-lot-refus.html",
+"src": "json",
+"autre": "etablissement/factures-d-achat"
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+"pc": "etablissement/factures-d-achat",
+"page": "images-module-12/E12.6-facture-achat-lot-refus.html",
+"src": "json",
+"autre": "etablissement/factures-d-achat"
+},
+{
+"lib": "ACH-MTR-2027-000095",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E5.6 · Facture d’achat ACH-MTR-2027-000088",
+"pc": "etablissement/factures-d-achat",
+"page": "images-module-12/E12.6-fiche-objet-renove.html",
+"src": "json",
+"autre": "etablissement/produits"
+},
+{
+"lib": "Fixer le prix de vente",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E5.3 · Modifier Carte microSD 128 Go",
+"pc": "etablissement/produits",
+"page": "images-module-12/E12.6-fiche-objet-renove.html",
+"src": "json",
+"autre": "etablissement/produits"
+},
+{
+"lib": "Produits",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Produits",
+"pc": "etablissement/produits",
+"page": "images-module-12/E12.6-fiche-objet-renove.html",
+"src": "json",
+"autre": "etablissement/produits"
+},
+{
+"lib": "Voir la ligne du livre MTR-086",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "C12.1 · Livre de police",
+"pc": "etablissement/livre-de-police",
+"page": "images-module-12/E12.6-fiche-objet-renove.html",
+"src": "json",
+"autre": "etablissement/produits"
+},
+{
+"lib": "En attente7",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "En savoir plus : aujourd’hui",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "En savoir plus : le chiffre d’affaires",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "Pour information3",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "Tout11",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "Urgent1",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "Voir les chiffres",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "Déconnexion",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "C1 · Connexion",
+"pc": "acces/connexion",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "Voir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E12.4 · Stock et occasions",
+"pc": "societe/stock-et-occasions",
+"page": "images-module-12/E12.6-a-faire-depots.html",
+"src": "json",
+"autre": "commun/a-faire"
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-12/E12.6-facture-reprise-deja-utilisee.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-12/E12.6-facture-reprise-deja-utilisee.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"E21.4": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E21.4 · Créer Facture : soins sans fiche nominative",
+"pc": "etablissement/factures",
+"page": "images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Vente sans fiche nominative",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+"pc": "etablissement/factures",
+"page": "images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+"src": "json",
+"autre": ""
+}
+],
+"E23.1": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.1-fiche-facture-contestation.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Lien de paiement",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.1 · Fiche d’une facture : lien créé",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouveau lien",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.1 · Fiche d’une facture : fenêtre « Nouveau lien »",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le message envoyé",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.1 · Facture · message envoyé",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Noter le remboursement",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.8 · Rembourser : prérempli depuis la facture",
+"pc": "etablissement/avoirs",
+"page": "images-module-23/E23.1-fiche-facture-remboursement-a-noter.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Retirer le lien",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N23.1 · Fiche de la facture · lien de paiement retiré · PILIQI",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le message envoyé",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.2 · E-mail : envoi d’une facture avec « Payer en ligne »",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E23.1 · Fiche d’une facture : paiement en ligne en attente",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.1-fiche-facture-fenetre-nouveau-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Copier le lien",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/E23.1-fiche-facture-fenetre-lien-cree.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer un nouveau lien",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E23.1 · Fiche d’une facture : lien créé",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.1-fiche-facture-fenetre-nouveau-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E23.1 · Fiche d’une facture : paiement en ligne en attente",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer le lien",
+"zone": "fenêtre",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-23/E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "fenêtre",
+"sorte": "mène à",
+"cible": "E6.11 · Nouveau paiement · envoyer le lien de paiement par e-mail",
+"pc": "etablissement/paiements",
+"page": "images-module-23/E23.1-fiche-facture-fenetre-lien-cree.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Rembourser",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"E23.2": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "mène à",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Payer 295,10 € en ligne",
+"zone": "fenêtre",
+"sorte": "mène à",
+"cible": "N23.3 · Lien de paiement : à payer",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+"src": "json",
+"autre": ""
+}
+],
+"E23.3": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.Adresse e-m",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Relancer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.3 · Relancer : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.3-facture-relancer-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "RelancerLe client reçoit par e-mail, avec la facture, un rappel de ce qu’il reste à payer, les pénalités de retard et l’",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/E23.3-facture-relancer-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Aperçu",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Envoyer",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"E26.5": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "1",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Client ↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Colonnes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créée par ↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "En retard0,00 €Aucune facture échue",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures2",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Numéro ↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Reste dû ↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Statut ↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "TTC ↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tickets6",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tout8",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ventes82 factures · 6 tickets",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À encaisser0,00 €Aucune facture ouverte",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À émettre22 brouillons pas encore émis",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Échéance ↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Suivant",
+"zone": "contenu",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Modèles répétés",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N26.5 · Modèles de factures répétées · H. Perrin · PILIQI",
+"pc": "etablissement/factures",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouvelle factureN",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+"pc": "etablissement/factures",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir TK-MTR-2027-008192",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le brouillon",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+"pc": "etablissement/factures",
+"page": "images-module-26/E26.5-liste-factures-telephone.html",
+"src": "json",
+"autre": ""
+}
+],
+"E4.10": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Commune de Val-des-Roches",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.10-creer-facture-entite-publique.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "SAS Nettoyage Pro Est",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+"src": "json",
+"autre": ""
+}
+],
+"E4.4": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Sélectionnez une option",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+"pc": "etablissement/factures",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "i",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-04/E4.4-creation-rapide-d-un-client.html",
+"src": "json",
+"autre": ""
+}
+],
+"E6.15": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un débours",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "M. Paul Girard",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-ligne-exoneree.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "SAS Nettoyage Pro Est",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"E6.2": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "1",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Client↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Colonnes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créée par↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "En retard0,00 €Aucune facture échue",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "En retard1 353,20 €1 facture échue",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-liste-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures2",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Numéro↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Reste dû↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Statut↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "TTC↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tickets4",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tout6",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ventes62 factures · 4 tickets",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À encaisser0,00 €Aucune facture ouverte",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À encaisser7 727,32 €7 factures ouvertes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-liste-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À émettre22 brouillons pas encore émis",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Échéance↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Suivant",
+"zone": "contenu",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouvelle factureN",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.9 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.2-factures-liste-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir TK-MTR-2027-008192",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.2-factures-lecture-seule.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le brouillon",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/E6.2-factures-lecture-seule.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"E6.3": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-fiche-facture-acomptes-deduits.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Transformer en facture",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N6.1 · Transformer en facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-fiche-ticket-transformer-et-reimprimer.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-fiche-facture-acomptes-deduits.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Relancer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.3 · Relancer : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "F6.16 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "F6.16 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-encaisser-titres-restaurant-et-date.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "F6.16 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "fenêtre",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/E6.3-encaisser-refus-especes.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/E6.3-encaisser-titres-restaurant-et-date.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Réimprimer",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/E6.3-fiche-ticket-transformer-et-reimprimer.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"E6.9": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.9 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.9 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Sélectionnez une option",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/E6.9-facture-acomptes-a-deduire.html",
+"src": "json",
+"autre": ""
+}
+],
+"E7.6": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "EncaisserCe devis a été signé hors de l’établissement le 01/12 : la loi interdit de recevoir un paiement avant le 09/12 ",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.6-facture-encaisser-refuse-sept-jours.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "EncaisserRestant dû : 54,00 €. Un encaissement fait après l’émission donne un reçu de paiement en PDF, qui n’est pas une",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.Adresse e-m",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.Ce client a",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.6-facture-envoyer-prefere-le-papier.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Imprimer un bon de livraison",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le message envoyé",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.3 · Aperçu de l’e-mail",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.6-fiche-facture-envois.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N23.13 · Fiche de facture payée en ligne : contre-passer",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Aperçu",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Envoyer",
+"zone": "fenêtre",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"E7.8": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Atelier Mobile Bruxelles SRL",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.8 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+"pc": "etablissement/clients",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+"src": "json",
+"autre": ""
+}
+],
+"E8.3": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.3-facture-chantier-situation.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "M. et Mme Le Bihan",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Mme Sophie Le Goff",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-meuble.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Restaurant d’entreprise Les Quatre Vents",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-restauration.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter une nuitée",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N8.2 · Caisse",
+"pc": "etablissement/caisse",
+"page": "images-module-08/E8.3-facture-meuble.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.3-facture-certification-manquante.html",
+"src": "json",
+"autre": ""
+}
+],
+"E8.4": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-08/E8.4-fiche-facture-chantier.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.4-fiche-facture-chantier.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.4-fiche-facture-chantier.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Signaler un départ sans paiement",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E8.4 · Fiche d’une facture",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.4-fiche-facture-sejour.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.4-fiche-facture-chantier.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-08/E8.4-fiche-facture-chantier.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-08/E8.4-fiche-ticket-sejour.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser la retenue",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N8.6 · Retenues à encaisser",
+"pc": "etablissement/chantiers",
+"page": "images-module-08/E8.4-fiche-facture-retenue-echue.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-08/E8.4-fiche-facture-chantier.html",
+"src": "json",
+"autre": ""
+}
+],
+"E9.3": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-fiche-facture-deposee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler et refaire",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "C9.1 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-refusee-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Client↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Colonnes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créée par↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "En retard1 353,20 €1 facture échue",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-deposee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-deposee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E9.3 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-deposee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures12",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Numéro↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Redéposer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N9.7 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Relancer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.3 · Relancer : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Relancer la transmission",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E9.3 · Facture FAC-MTR-2027-000393",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-non-transmise-incident.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Reste dû↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Retransmettre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N9.7 · Facture FAC-MTR-2027-000391",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Statut↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "TTC↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tickets860",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tout872",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Transmission↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-fiche-facture-deposee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ventes87212 factures · 860 tickets",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir FAC-MTR-2027-000396",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E9.3 · Facture FAC-MTR-2027-000396",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À encaisser7 727,32 €7 factures ouvertes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À émettre22 brouillons pas encore émis",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Échéance↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-09/E9.3-fiche-facture-deposee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouvelle factureN",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E9.5 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le brouillon",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.3-liste-des-factures-transmission.html",
+"src": "json",
+"autre": ""
+}
+],
+"E9.5": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Association Les Amis du Quartier",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E9.5 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Mairie de Montreuil",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.5-creer-facture-entite-publique-par-la-plateforme.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "SAS Nettoyage Pro Est",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/E9.5-creer-facture-plateforme-agreee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E9.3 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E9.3 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/E9.5-creer-facture-e-reporting.html",
+"src": "json",
+"autre": ""
+}
+],
+"F12.9": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Déplacer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "En savoir plus : TVA %",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Supprimer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Sélectionnez une option",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.9 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E12.6 · L’occasion dans les autres écrans",
+"pc": "etablissement/factures",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-12/F12.9-facture-pdf.html",
+"src": "json",
+"autre": ""
+}
+],
+"F6.10": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"F6.12": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "1",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Client↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Colonnes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créée par↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "En retard0,00 €Aucune facture échue",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures2",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Numéro↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Reste dû↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Statut↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "TTC↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tickets6",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tout8",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ventes82 factures · 6 tickets",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À encaisser0,00 €Aucune facture ouverte",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À émettre22 brouillons pas encore émis",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Échéance↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Suivant",
+"zone": "contenu",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouvelle factureN",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.9 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir TK-MTR-2027-008192",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Modèles répétés",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Voir le brouillon",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/F6.12-factures-sans-encadre-propose.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"F6.16": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.16-fiche-facture-numero-du-recu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.16-fiche-facture-numero-du-recu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.16-fiche-facture-numero-du-recu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.16-fiche-facture-numero-du-recu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-06/F6.16-fiche-facture-numero-du-recu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.16-fiche-facture-numero-du-recu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/F6.16-fiche-facture-numero-du-recu.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"F6.7": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Sélectionnez une option",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"F7.1": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Atelier Mobile Bruxelles SRL",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F7.1 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+"pc": "etablissement/clients",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+"src": "json",
+"autre": ""
+}
+],
+"F7.2": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Atelier Mobile Bruxelles SRL",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F7.2 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+"pc": "etablissement/clients",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+"src": "json",
+"autre": ""
+}
+],
+"F7.7": [
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.7-fiche-facture-nature-de-l-operation.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.7-fiche-facture-nature-de-l-operation.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-07/F7.7-fiche-facture-nature-de-l-operation.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/F7.7-fiche-facture-nature-de-l-operation.html",
+"src": "json",
+"autre": ""
+}
+],
+"F9.1": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/F9.1-circuit-reglementaire-de-la-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-09/F9.1-circuit-reglementaire-de-la-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/F9.1-circuit-reglementaire-de-la-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/F9.1-circuit-reglementaire-de-la-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-09/F9.1-circuit-reglementaire-de-la-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E9.3 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/F9.1-circuit-reglementaire-de-la-facture.html",
+"src": "json",
+"autre": ""
+}
+],
+"N23.1": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Lien de paiement",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.1 · Fiche d’une facture : fenêtre « Nouveau lien »",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouveau lien",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.1 · Fiche d’une facture : fenêtre « Nouveau lien »",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le message envoyé",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.1 · Facture · message envoyé",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+"src": "json",
+"autre": ""
+}
+],
+"N23.13": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N23.13 · Fenêtre « Contre-passer le paiement » d’un paiement en ligne",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le message envoyé",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.1 · Facture · message envoyé",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le message envoyé",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.2 · E-mail : envoi d’une facture avec « Payer en ligne »",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N23.13 · Fiche de facture payée en ligne : contre-passer",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N23.13 · Fiche de la facture · paiement en ligne contre-passé · PILIQI",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N23.13 · Fiche de facture payée en ligne : contre-passer",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+"src": "json",
+"autre": ""
+}
+],
+"N23.3": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Accepter",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N23.3 · Lien de paiement : traceurs acceptés",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-page-publique-a-payer.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "En savoir plus sur ces traceurs",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N23.3 · Traceurs de Stripe · PILIQI",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-page-publique-a-payer.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.3 · Envoyer par e-mail : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Payer 177,06 € sur la page de Stripe",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N23.3 · Page de paiement de Stripe (fictive)",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-page-publique-a-payer.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Politique de confidentialité de Stripe",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Refuser",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N23.3 · Lien de paiement : traceurs refusés",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-page-publique-a-payer.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Relancer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E23.3 · Relancer : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Retour à la page de paiement",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N23.3 · Lien de paiement : à payer",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Réglages des témoins de Stripe",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Aide",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N13 · Aide et contact",
+"pc": "editeur/recuperations",
+"page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Conditions générales d’utilisation",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N11 · Conditions générales d’utilisation",
+"pc": "editeur/recuperations",
+"page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E9.3 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Mentions légales",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N9 · Mentions légales",
+"pc": "editeur/recuperations",
+"page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Payer 177,06 €",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N23.4 · Retour de Stripe : paiement réussi",
+"pc": "etablissement/paiement-en-ligne",
+"page": "images-module-23/N23.3-page-du-prestataire.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Politique de confidentialité",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N10 · Politique de confidentialité",
+"pc": "editeur/recuperations",
+"page": "images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+"src": "json",
+"autre": "etablissement/lien-de-paiement"
+},
+{
+"lib": "Voir le message envoyé",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.2 · E-mail : relance avec « Payer en ligne »",
+"pc": "etablissement/relances",
+"page": "images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+"src": "json",
+"autre": ""
+}
+],
+"N26.20": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "1",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Client↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Colonnes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créée par↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "En retard1 353,20 €1 facture échue",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures12",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Numéro↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Reste dû↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Statut↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Suivant",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "TTC↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tickets860",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tout872",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ventes87212 factures · 860 tickets",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir TK-MTR-2027-008192",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir le brouillon",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À encaisser7 727,32 €7 factures ouvertes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À émettre22 brouillons pas encore émis",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Échéance↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+"src": "json",
+"autre": ""
+}
+],
+"N26.5": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.5-modeles-factures-repetees.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Actifs2",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.5-modeles-factures-repetees.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Arrêtés0",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.5-modeles-factures-repetees.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Suspendus1",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.5-modeles-factures-repetees.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tous3",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-26/N26.5-modeles-factures-repetees.html",
+"src": "json",
+"autre": ""
+}
+],
+"N6.1": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E6.3 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E6.3 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Transformer en facture",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E6.3 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.1-transformer-en-facture-client-professionnel.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Transformer en facture",
+"zone": "fenêtre",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouveau client",
+"zone": "fenêtre",
+"sorte": "mène à",
+"cible": "E4.4 · Créer Facture",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"N6.13": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/N6.13-modeles-repetes-vendeur.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouveau modèle",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N6.13 · Modèles répétés",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.13-modeles-repetes-vendeur.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Nouveau modèle",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N6.14 · Modèle répété",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.13-modeles-repetes.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À émettre (1)",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N6.15 · À émettre",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.13-modeles-repetes.html",
+"src": "json",
+"autre": ""
+}
+],
+"N6.14": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/N6.14-modele-repete-arreter-apres.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Arrêter",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N6.14 · Modèle répété arrêté · PILIQI",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.14-modele-repete-arreter.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Reprendre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N6.14 · Modèle répété",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.14-modele-repete-suspendu.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Suspendre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N6.14 · Modèle répété",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.14-modele-repete-arreter.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Modèles répétés",
+"zone": "contenu",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-06/N6.14-modele-repete-arreter.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Modèles répétés",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N6.13 · Modèles répétés",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.14-modele-repete-arreter-apres.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N6.14 · Modèle répété",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.14-modele-repete-arreter.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N6.14 · Modèle répété",
+"pc": "etablissement/factures",
+"page": "images-module-06/N6.14-modele-repete-arreter.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer le modèle",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/N6.14-modele-repete-nouveau.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"N6.15": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-06/N6.15-a-emettre-refus-prix-fixe.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Émettre la sélection",
+"zone": "contenu",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-06/N6.15-a-emettre-refus-prix-fixe.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Modèles répétés",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-06/N6.15-a-emettre-refus-prix-fixe.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"N7.12": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.12-imprimer-un-bon-de-livraison-refus-quantite.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Imprimer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.12 · Imprimer un bon de livraison",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.12-imprimer-un-bon-de-livraison-refus-quantite.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Imprimer",
+"zone": "contenu",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.12-imprimer-un-bon-de-livraison-sans-bien.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "FAC-MTR-2027-000394",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E9.3 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.12-imprimer-un-bon-de-livraison-refus-quantite.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.12-imprimer-un-bon-de-livraison-sans-bien.html",
+"src": "json",
+"autre": ""
+}
+],
+"N7.13": [],
+"N7.14": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un produit",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ajouter un service",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Chercher un client",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.14 · Créer Facture · vente à distance refusée",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer & Ajouter un autre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.14 · Créer Facture · vente à distance refusée",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "J. Peeters",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+"pc": "etablissement/clients",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+"src": "json",
+"autre": ""
+}
+],
+"N7.3": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+"src": "json",
+"autre": "etablissement/devis"
+},
+{
+"lib": "Accepter",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F7.4 · Devis",
+"pc": "etablissement/devis",
+"page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+"src": "json",
+"autre": "etablissement/devis"
+},
+{
+"lib": "Devis",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E7.1 · Devis",
+"pc": "etablissement/devis",
+"page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+"src": "json",
+"autre": "etablissement/devis"
+},
+{
+"lib": "Refuser",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E7.2 · Devis",
+"pc": "etablissement/devis",
+"page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+"src": "json",
+"autre": "etablissement/devis"
+},
+{
+"lib": "Retirer le lien de réponse",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E7.2 · Devis",
+"pc": "etablissement/devis",
+"page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+"src": "json",
+"autre": "etablissement/devis"
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+"src": "json",
+"autre": "etablissement/devis"
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E7.2 · Devis",
+"pc": "etablissement/devis",
+"page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+"src": "json",
+"autre": "etablissement/devis"
+},
+{
+"lib": "Lire le devis et répondre",
+"zone": "fenêtre",
+"sorte": "mène à",
+"cible": "N7.1 · Votre devis",
+"pc": "etablissement/devis",
+"page": "images-module-07/N7.3-modele-envoi-d-un-devis.html",
+"src": "json",
+"autre": "etablissement/devis"
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-07/N7.3-modele-envoi-d-une-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "N23.13 · Fiche de facture payée en ligne : contre-passer",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.3-modele-envoi-d-une-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.3-modele-envoi-d-une-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.3-modele-envoi-d-une-facture.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/N7.3-modele-envoi-d-une-facture.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/N7.3-modele-envoi-d-une-facture.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"N7.4": [
+{
+"lib": "Annuler",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-preuves-etablie-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Noter une preuve",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-preuves-etablie-par-le-client.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le modèle de déclaration",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler la preuve",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Noter",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.4-noter-une-preuve-date-future.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger (PDF)",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.4-modele-de-declaration-de-l-acquereur.html",
+"src": "json",
+"autre": ""
+}
+],
+"N7.5": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "1",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Client↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Colonnes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Créée par↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "En retard1 353,20 €1 facture échue",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Numéro↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Reste dû↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Statut↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Suivant",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "TTC↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Tout872",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Ventes87212 factures · 860 tickets",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Voir TK-MTR-2027-008192",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.3 · Aperçu de l’e-mail",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À encaisser7 727,32 €7 factures ouvertes",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "À émettre22 brouillons pas encore émis",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Échéance↕",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Tickets",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "ajout",
+"autre": ""
+},
+{
+"lib": "Voir le brouillon",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"N7.6": [
+{
+"lib": "Noter le bordereau",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.6 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-aucun-bordereau.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Noter le visa",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.6 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-bordereau-note.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Noter l’annulation",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.6 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-avoir-emis.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Rembourser la détaxe",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.6 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-rembourser-la-detaxe.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-aucun-bordereau.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-07/N7.6-detaxe-aucun-bordereau.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-aucun-bordereau.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-bordereau-deja-note.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.6 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-bordereau-deja-note.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.6 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-bordereau-deja-note.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Noter",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.6 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-bordereau-deja-note.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Noter l’annulation",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.6 · Fiche d’un ticket · annulation du bordereau notée · PILIQI",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-noter-l-annulation.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Rembourser",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.6 · Ticket",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.6-detaxe-rembourser-la-detaxe.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "i",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-07/N7.6-detaxe-noter-le-visa.html",
+"src": "json",
+"autre": ""
+}
+],
+"N7.7": [
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.7-vente-deja-regularisee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Régulariser la vente",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N7.7 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.7-vente-deja-regularisee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.2 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.4 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Émettre l’avoir et la facture",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "N7.7 · Facture",
+"pc": "etablissement/factures",
+"page": "images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Noter une preuve",
+"zone": "contenu",
+"sorte": "",
+"cible": "",
+"pc": "",
+"page": "en-cours/images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+"src": "ajout",
+"autre": ""
+}
+],
+"N9.7": [
+{
+"lib": "(sans libellé)",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "",
+"pc": "",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Redéposer",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N9.7 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Retransmettre",
+"zone": "contenu",
+"sorte": "affiche",
+"cible": "N9.7 · Facture FAC-MTR-2027-000391",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-retransmettre-la-facture-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Avoir",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.10 · Nouvel avoir",
+"pc": "etablissement/avoirs",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Contre-passer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Contre-passer",
+"pc": "etablissement/paiements",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Encaisser",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E6.3 · Encaisser",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Envoyer par e-mail",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E7.6 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Factures",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E9.3 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Relancer",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "E23.3 · Relancer : joindre le lien de paiement",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-retransmettre-la-facture-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Télécharger le PDF",
+"zone": "contenu",
+"sorte": "mène à",
+"cible": "F12.9 · Factures",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Annuler",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E9.3 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Fermer",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E9.3 · Facture FAC-MTR-2027-000394",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Redéposer sous le même numéro",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E9.3 · Facture FAC-MTR-2027-000393",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-redeposer-la-facture-rejetee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Retransmettre",
+"zone": "fenêtre",
+"sorte": "affiche",
+"cible": "E9.3 · Facture FAC-MTR-2027-000393",
+"pc": "etablissement/factures",
+"page": "images-module-09/N9.7-retransmettre-la-facture-refusee.html",
+"src": "json",
+"autre": ""
+},
+{
+"lib": "Redéposer sous le même numéro",
+"zone": "fenêtre",
+"sorte": "hors",
+"cible": "",
+"pc": "",
+"page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+"src": "json",
+"autre": ""
+}
+]
+}

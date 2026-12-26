@@ -1,0 +1,158 @@
+Factures
+Annotation de maquette · ne se code pas
+Ajout · E7.6 · La fenêtre d'envoi existante, complétée de l'objet, de l'aperçu, de « M'envoyer une copie » ; au premier envoi d'une facture à ce client, l'e-mail porte la phrase sur le papier, que la fenêtre annonce.
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+Q7.5 , recommandation appliquée (a) : « M'envoyer une copie » : copie cachée à l'adresse de connexion du membre qui envoie, jamais au cabinet.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Partiellement payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+118,04 €
+Crédité par avoir
+0,00 €
+Restant dû
+177,06 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+REC-MTR-00665
+Contre-passer
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Envoyer par e-mail
+[CHAMP f669]
+Le document part par e-mail, PDF en pièce jointe ; s'il ne part pas, vous en serez prévenu.
+Adresse e-mail * [CHAMP [adresse masquée]]
+Objet [CHAMP Votre facture FAC-MTR-2027-000394 de Mobile Express]
+Message (facultatif) Ajouté au texte de l'e-mail, avant votre signature.
+Premier e-mail de facture à ce client : il lira « Vous recevez vos factures par e-mail. Si vous préférez les recevoir sur papier, dites-le à Mobile Express · Montreuil · Croix-de-Chavaux. »
+0 / 1 000
+[CASE cochee] M'envoyer une copie
+Aperçu
+Envoyer
+Annuler

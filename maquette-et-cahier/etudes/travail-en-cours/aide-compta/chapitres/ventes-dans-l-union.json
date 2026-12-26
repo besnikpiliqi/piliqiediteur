@@ -1,0 +1,382 @@
+{
+ "id": "ventes-dans-l-union",
+ "titre": "Ventes à distance dans l’Union",
+ "page": "TVA",
+ "partie": "societe/guichet-unique-oss",
+ "moment": "cas",
+ "fonction": "",
+ "seul": "Vous vous inscrivez sur impots.gouv.fr. PILIQI prépare la déclaration, que vous déposez puis notez.",
+ "avec": "Vous notez l’inscription. Le comptable qui voit votre TVA peut noter le dépôt et le paiement.",
+ "but": "Vous vendez à des particuliers d’autres pays de l’Union. Au-delà de 10 000 € HT, la TVA est celle de leur pays.",
+ "avant": [
+  "Votre espace professionnel sur impots.gouv.fr",
+  "La date de votre demande d’inscription",
+  "Après le dépôt : le numéro de référence unique et l’attestation"
+ ],
+ "etapes": [
+  "Ouvrez « TVA », puis « Ventes à distance dans l’Union ».",
+  "Inscrivez-vous sur impots.gouv.fr, puis touchez « Noter l’inscription ».",
+  "Chaque trimestre, ouvrez « Déclarations du guichet unique ».",
+  "Déposez sur impots.gouv.fr, puis « Noter le dépôt ».",
+  "Payez par virement, puis « Noter le paiement »."
+ ],
+ "groupes": [
+  {
+   "t": "Le seuil",
+   "champs": [
+    {
+     "c": "Le seuil de 10 000 € HT des ventes à distance est dépassé",
+     "q": "Cochez seulement si vos ventes faites hors de PILIQI vous font dépasser. PILIQI compte les siennes.",
+     "o": "Vos ventes ailleurs, sans la TVA.",
+     "e": "Non cochée",
+     "a": "Cochée et sans inscription : vente à distance refusée jusqu’à la fin de l’année qui suit le dépassement."
+    }
+   ]
+  },
+  {
+   "t": "Noter l’inscription au guichet unique",
+   "champs": [
+    {
+     "c": "Date de la demande",
+     "q": "Le jour où vous avez demandé l’inscription sur impots.gouv.fr.",
+     "o": "Votre espace professionnel.",
+     "e": "08/01/2027",
+     "a": ""
+    },
+    {
+     "c": "Date d’effet",
+     "q": "Choisissez la date proposée : premier jour du trimestre suivant, ou jour de votre première vente au guichet.",
+     "o": "La liste sous le champ.",
+     "e": "01/04/2027",
+     "a": "La date de première vente exige une demande faite au plus tard le 10 du mois suivant."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "libre": true,
+     "q": "Le code à 6 chiffres affiché sur votre téléphone. Il confirme l’enregistrement.",
+     "o": "Votre application d’authentification.",
+     "e": "482 913",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Arrêter ou annuler",
+   "champs": [
+    {
+     "c": "Motif",
+     "q": "« Sortie demandée » ou « Exclusion par l’administration », puis les dates de la demande et d’effet.",
+     "o": "La décision prise ou reçue.",
+     "e": "Sortie demandée",
+     "a": "Une sortie se demande au moins 15 jours avant la fin d’un trimestre."
+    },
+    {
+     "c": "Date d’effet",
+     "q": "Pour une fin : toujours le premier jour d’un trimestre.",
+     "o": "",
+     "e": "01/01/2028",
+     "a": ""
+    },
+    {
+     "c": "Motif (obligatoire)",
+     "q": "Pour annuler une inscription notée par erreur, dites pourquoi.",
+     "o": "",
+     "e": "Date de la demande saisie par erreur.",
+     "a": "Possible seulement si aucune vente n’a encore été taxée au guichet."
+    }
+   ]
+  },
+  {
+   "t": "Noter le dépôt de la déclaration",
+   "champs": [
+    {
+     "c": "Date du dépôt",
+     "q": "Le jour du dépôt sur impots.gouv.fr.",
+     "o": "L’attestation de dépôt.",
+     "e": "24/01/2028",
+     "a": ""
+    },
+    {
+     "c": "Numéro de référence unique",
+     "q": "Recopiez le numéro donné par le portail.",
+     "o": "L’attestation de dépôt.",
+     "e": "FR/FR07005569900/Q4.2027",
+     "a": ""
+    },
+    {
+     "c": "Total à payer déclaré",
+     "q": "Le montant de l’attestation. PILIQI propose le total préparé.",
+     "o": "L’attestation de dépôt.",
+     "e": "842,41",
+     "a": "S’il diffère du total préparé, l’écriture reste à compléter par vous ou votre comptable."
+    },
+    {
+     "c": "Attestation de dépôt (PDF)",
+     "libre": true,
+     "q": "Joignez le document du portail.",
+     "o": "Votre espace professionnel.",
+     "e": "attestation-depot-OSS-T4-2027.pdf",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Noter le paiement",
+   "champs": [
+    {
+     "c": "Date du paiement",
+     "q": "Le jour où vous avez fait le virement.",
+     "o": "Votre relevé de banque.",
+     "e": "25/01/2028",
+     "a": "Le paiement se note seulement après le dépôt."
+    },
+    {
+     "c": "Montant",
+     "q": "La somme virée.",
+     "o": "Votre relevé de banque.",
+     "e": "842,41",
+     "a": "Un paiement partiel laisse un reste à payer."
+    },
+    {
+     "c": "Référence du virement",
+     "q": "La référence du virement : le numéro de référence unique de la déclaration.",
+     "o": "L’attestation de dépôt.",
+     "e": "FR/FR07005569900/Q4.2027",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Deux pages à ne pas confondre",
+   "tete": [
+    "Page",
+    "Pour qui"
+   ],
+   "lignes": [
+    [
+     "Ventes dans l’Union",
+     "Vos clients professionnels d’autres pays de l’Union."
+    ],
+    [
+     "Ventes à distance dans l’Union",
+     "Vos clients particuliers d’autres pays de l’Union."
+    ]
+   ]
+  },
+  {
+   "t": "Le seuil, en pratique",
+   "tete": [
+    "Votre situation",
+    "Ce qui se passe"
+   ],
+   "lignes": [
+    [
+     "Sous 10 000 € HT, l’an dernier et cette année",
+     "La TVA française s’applique."
+    ],
+    [
+     "Dès 8 000 € cette année",
+     "PILIQI vous prévient."
+    ],
+    [
+     "Au-delà de 10 000 €",
+     "Sans inscription, la vente à distance est refusée."
+    ],
+    [
+     "Inscrit au guichet",
+     "Taux du pays du client, même sous le seuil."
+    ],
+    [
+     "Franchise en base",
+     "Pas d’inscription dans PILIQI : la vente au-delà du seuil reste refusée."
+    ]
+   ]
+  },
+  {
+   "t": "Les dates limites de dépôt",
+   "tete": [
+    "Trimestre",
+    "Déposez au plus tard le"
+   ],
+   "lignes": [
+    [
+     "1er trimestre",
+     "30 avril"
+    ],
+    [
+     "2e trimestre",
+     "31 juillet"
+    ],
+    [
+     "3e trimestre",
+     "31 octobre"
+    ],
+    [
+     "4e trimestre",
+     "31 janvier"
+    ]
+   ]
+  },
+  {
+   "t": "La durée de l’engagement",
+   "tete": [
+    "Question",
+    "Réponse"
+   ],
+   "lignes": [
+    [
+     "Combien de temps ?",
+     "L’année de la demande et les deux suivantes, puis par périodes de deux ans."
+    ],
+    [
+     "Pour arrêter l’option",
+     "Écrivez aux impôts au plus tard le 31 octobre de la dernière année. PILIQI ne note pas cet écrit."
+    ],
+    [
+     "Après la sortie",
+     "La déclaration du dernier trimestre reste à déposer."
+    ]
+   ]
+  },
+  {
+   "t": "Lire la déclaration",
+   "tete": [
+    "Partie",
+    "Ce que vous y voyez"
+   ],
+   "lignes": [
+    [
+     "Ventes du trimestre",
+     "Une ligne par pays, type et taux : base, TVA de vos documents, TVA du portail."
+    ],
+    [
+     "Corrections",
+     "Un avoir d’un trimestre passé, dans les trois ans."
+    ],
+    [
+     "Total à payer",
+     "La somme des pays dus. Un pays négatif vous rembourse après le dépôt."
+    ],
+    [
+     "Aucune vente",
+     "La déclaration « néant » se dépose quand même."
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Une inscription demandée le 8 janvier 2027",
+   "champs": [
+    [
+     "Date de la demande",
+     "08/01/2027"
+    ],
+    [
+     "Date d’effet",
+     "01/04/2027"
+    ]
+   ],
+   "note": "Le trimestre suivant la demande commence le 1er avril."
+  },
+  {
+   "t": "Le dépôt du 4e trimestre 2027",
+   "champs": [
+    [
+     "Date du dépôt",
+     "24/01/2028"
+    ],
+    [
+     "Numéro de référence unique",
+     "FR/FR07005569900/Q4.2027"
+    ],
+    [
+     "Total à payer déclaré",
+     "842,41"
+    ]
+   ],
+   "ecriture": [
+    [
+     "658",
+     "Écart d’arrondi (charge)",
+     "0,01",
+     ""
+    ],
+    [
+     "44575",
+     "TVA due au guichet unique",
+     "",
+     "0,01"
+    ]
+   ],
+   "note": "Le portail compte 1 centime de plus que vos documents : PILIQI passe l’écart seul."
+  },
+  {
+   "t": "Le virement qui suit",
+   "champs": [
+    [
+     "Date du paiement",
+     "25/01/2028"
+    ],
+    [
+     "Montant",
+     "842,41"
+    ],
+    [
+     "Référence du virement",
+     "FR/FR07005569900/Q4.2027"
+    ]
+   ],
+   "note": "La déclaration passe à « Payée ». Dans « Banque », affectez ensuite la ligne à ce paiement noté."
+  }
+ ],
+ "suite": [
+  "Une fois notée déposée, la déclaration se fige. Son registre se télécharge et se garde dix ans.",
+  "PILIQI ne transmet rien et ne paie rien.",
+  "Sans dépôt après la date limite, l’« À faire » le dit en rouge.",
+  "Sans suite aux rappels trois trimestres de suite, le guichet peut vous exclure deux ans."
+ ],
+ "regles": [
+  "GUO17",
+  "GUO20",
+  "GUO21",
+  "GUO22",
+  "GUO25",
+  "GUO28",
+  "GUO29",
+  "GUO31",
+  "GUO55",
+  "GUO59",
+  "GUO60",
+  "GUO61",
+  "GUO62",
+  "GUO63",
+  "GUO65",
+  "GUO68",
+  "GUO69",
+  "GUO70",
+  "GUO71",
+  "GUO74",
+  "GUO75",
+  "GUO78",
+  "GUO82",
+  "GUO86",
+  "GUO90",
+  "TER70",
+  "TER71",
+  "TER73",
+  "DTV25",
+  "CCB36"
+ ],
+ "ecrans": [
+  "659",
+  "665",
+  "666",
+  "667",
+  "655",
+  "657",
+  "658"
+ ]
+}

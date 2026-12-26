@@ -1,0 +1,78 @@
+Contrôles · assistante
+Annotation de maquette · ne se code pas
+Modernisé · Onglet « Contrôles » du dossier 0427, vu par Sarah V., assistante : lecture des contrôles, sans « Corriger ».
+Ajout · aucun « Corriger » ni « Ouvrir la clôture » ne lui est offert ; demandé quand même, le geste se refuse avec « Votre rôle dans ce dossier ne permet pas de [geste]. » (equipe-du-cabinet.md l. 45).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Forme des numéros de facture d'Atelier Morel · Grands Champs : « F2027-0176 » devient « FAC-ATM-2027-000176 » (chaque numéro à l'écran de cette page) (documents-de-vente.md l. 27, l. 28, l. 33 et l. 37).
+Changé · Rôle de Sarah V. dans 0427 : « Assistante saisit au brouillard, pose des questions » → « Assistante Gestionnaire de paie saisit au brouillard, pose des questions » ; barre du dossier : « Contrôles Paie et DSN Juridique Conseil et IS » → « Contrôles Paie et DSN Conseil et IS » (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 ; equipe-du-cabinet.md l. 45 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0427, vue par Sarah V., assistante et gestionnaire de paie : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » s'ouvrent ; « Juridique » dit seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Assistante Gestionnaire de paie saisit au brouillard, pose des questions
+Exercice 2027 (en cours) L'exercice précédent se lit tant qu'il n'est pas clos.
+Contrôles calculés le 03/12/2027 à 08:40, sur les soldes au 03/12/2027.
+Relancer les contrôles
+Satisfaisants 4
+À surveiller 3
+Anomalies 2
+Achats et fournisseurs
+Pièces reçues non comptabilisées 8 pièces en attente de validation Anomalie
+Factures en double Scierie Durand SD-27-1184 : déjà comptabilisée (même numéro, même montant) Anomalie
+Fournisseurs en solde débiteur Quincaillerie Martel : 223,80 € payés sans facture comptabilisée À surveiller
+Trésorerie
+Rapprochement bancaire au 30/11 Ne bloque pas : confirmation écrite à la clôture 9 opérations à affecter · écart du rapprochement : aucun état justifié à cette date À surveiller
+Compte d'attente 4711 Bloque la clôture 2 opérations bancaires d'octobre ou d'avant attendent encore leur compte Anomalie
+Ventes et clients
+Créances échues depuis plus de 30 jours Studio Nord FAC-ATM-2027-000176 : 3 576,00 € (42 j) À surveiller
+Immobilisations, personnel et écritures
+Achats de plus de 500 € HT passés en charges Aucun : la plaqueuse de chants est proposée en immobilisation Satisfaisant
+Cohérence charges sociales / salaires Taux moyen 33,24 % (stable sur 11 mois) Satisfaisant
+Écritures en brouillard 3 écritures en brouillard ; elles se valident avant la clôture À surveiller
+Balance équilibrée Débits et crédits égaux dans les trois paires Satisfaisant
+État : TVA et IS
+Chiffre d'affaires déclaré et comptabilisé Janvier à octobre : CA3 déposées = chiffre d'affaires comptabilisé (écart 0 €) Satisfaisant
+Votre rôle dans ce dossier ne permet pas de corriger les contrôles.

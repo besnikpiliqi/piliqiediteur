@@ -1,0 +1,50 @@
+Journal des dossiers · Inès B. · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Nouvel écran · Journal des dossiers lu par Inès B., collaboratrice comptable : l'historique des seuls dossiers où elle a un rôle (0427, 0512, 0633, 0641, 0655, 0702, 0731), selon ce que son rôle ouvre ; 12 actions sur la période, 50 lignes par page (equipe-du-cabinet.md l. 53).
+Ajout · aucune ligne du dossier 0388, où Inès B. n'a pas de rôle (equipe-du-cabinet.md l. 44 et l. 53).
+Ajout · aucune ligne de paie ni de DSN : son rôle de collaboratrice comptable ne les ouvre pas (equipe-du-cabinet.md l. 45).
+Ajout · la période (trois mois au plus par lecture), les filtres « Dossier », « Membre » et « Nature » (equipe-du-cabinet.md l. 53).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Journal des dossiers
+Chaque action de l'équipe sur vos dossiers, et chaque événement du lien, horodatés et conservés. Rien ne s'efface : une correction est une nouvelle ligne.
+Actions
+Du 03/09/2027 au 03/12/2027 Dossier : tous mes dossiers Membre : tous Nature : toutes
+Affichage de 1 à 12 sur 12 actions · 50 par page · trois mois au plus par lecture
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 Équipe 02/12 à 16:20 Ouvrir
+IB Inès B. a validé les 12 propositions d'écriture de novembre (ventes et achats) 0427 Écritures 02/12 à 15:40 Ouvrir
+IB Inès B. a affecté les opérations bancaires de novembre au fil de l'eau 0427 Banque 02/12 à 15:05 Ouvrir
+IB Inès B. a validé les écritures de clôture de caisse du 1er au 21 novembre 0512 Écritures 02/12 à 11:20 Ouvrir
+IB Inès B. a validé les écritures des clôtures de caisse du 1er au 21 novembre des 3 établissements 0641 Écritures 01/12 à 16:30 Ouvrir
+PR Paul R. a figé le mois d'octobre 0427 Figement 30/11 à 09:12 Ouvrir
+PR Paul R. a posé au client une question sur la facture « casque audio » (au nom d'un particulier) 0641 Pièces 29/11 à 10:05 Ouvrir
+PR Paul R. a lettré le compte 411000 : 3 lignes, lettrage total 0427 Lettrage 26/11 à 15:02 Ouvrir
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0702 Équipe 21/11 à 10:12 Ouvrir
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0512 Équipe 16/11 à 10:20 Ouvrir
+PR Paul R. a télétransmis la TVA d'octobre (7 318 €) : acceptée par la DGFiP 0427 Équipe 16/11 à 10:02 Ouvrir
+PR Paul R. a télétransmis la TVA du 3e trimestre : acceptée par la DGFiP 0633 Équipe 14/10 à 15:20 Ouvrir

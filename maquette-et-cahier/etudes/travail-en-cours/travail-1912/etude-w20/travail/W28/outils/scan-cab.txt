@@ -1,0 +1,791 @@
+===== en-cours/images-module-13/Q13.4-rappel-du-secret-professionnel.html | acces/connexion | L. Garnier Membre du cabinet | Secret professionnel et discrétion | hits=0
+===== en-cours/images-module-2/D5-2fa-obligatoire.html | acces/connexion | L. Garnier Membre du cabinet · Cabinet Delmas Expertise | Votre cabinet exige la double authentification | hits=0
+===== en-cours/images-module-2/N2-mise-service-double-authentification-membre-cabi-apres.html | acces/connexion | L. Garnier Membre du cabinet · Cabinet Exemple | Votre cabinet exige la double authentification | hits=0
+===== en-cours/images-module-2/N2-mise-service-double-authentification-membre-cabi.html | acces/connexion | L. Garnier Membre du cabinet · Cabinet Exemple | Votre cabinet exige la double authentification | hits=0
+===== en-cours/images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=6
+   - Accueil du cabinet · À faire  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 44 8 urgentes  /  Pièces à traiter 50 
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   -  Ouvrir  /  1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Échéances à venir /  Échéancier  /  10 d
+===== en-cours/images-module-03/E3.5-menu-du-cabinet-version-des-regles.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Cabinet Exemple | hits=2
+   - ode du courrier recommandé /  Validé le 28/12/2026. /  Faire contrôler votre code d’activité 69.20Z /  Contrôlé : 69.20Z. /  Faire vérifier votre inscription au tableau de l’O
+   - os clients /  Client /  SIREN /  Statut /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Ouvrir  /  LEBRUN MOBILE /  004459954 /  Validée  /  Décembre /  1
+===== en-cours/images-module-03/F3.15-a-traiter-echeance-vers-le.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=6
+   - Accueil du cabinet · À faire  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 44 8 urgentes  /  Pièces à traiter 50 
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   -  Ouvrir  /  1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Échéances à venir /  Échéancier  /  10 d
+===== en-cours/images-module-03/R3.5-menu-du-cabinet-version-des-regles.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - Tableau de bord du cabinet  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 44 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-13/N13.2-dossier-sans-role-page-introuvable.html | cabinet/accueil | L. Garnier Membre du cabinet | Page introuvable. | hits=0
+===== en-cours/images-module-13/N13.3-page-accueil-vue-ib-ines-b.html | cabinet/accueil | Inès B. Membre du cabinet | Accueil | hits=6
+   - laboratrice comptable · PILIQI  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 29 4 urgentes  /  Pièces à traiter 50 
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente de vos dossiers /  CD Claire D. a signé la lettre de mission 2028 et l’a
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Mes dossiers /  7 dossiers  /  Dossier /  
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-13/R13.1-accueil-cabinet-non-actif.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=6
+   -  du cabinet · pas encore actif  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet en attente Nouveau dossier  /  Votre cabinet n’est pas
+   - et en attente Nouveau dossier  /  Votre cabinet n’est pas encore actif /  Le code d’activité est en cours de contrôle. En attendant, vous créez et travaillez vos dossiers 
+   - code du courrier recommandé Validé le 28/12/2026. /  Faire contrôler votre code d’activité (69.20Y ou 69.20Z) En attente Code absent du répertoire Sirene : l’éditeur le 
+   - iété. Répondre  /  Vérification du cabinet /  Votre cabinet est validé ; son code d’activité est en cours de contrôle par l’éditeur (déposé le 02/12/2027) : il ne peut pas
+   -  travaille ses dossiers non liés. /  SIREN : 009 900 119  /  À faire /  2  /  Le code d’activité du cabinet est en cours de contrôle Déposé le 02/12/2027 · l’éditeur le contrô
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Non lié
+===== en-cours/images-module-13/R13.1-accueil-cabinet-suspendu.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=1
+   - Accueil du cabinet · suspendu  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet suspendu  /  Votre cabinet est suspendu /  L’accès à vos
+===== en-cours/images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=8
+   - net · étapes dépliées · PILIQI  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 44 8 urgentes  /  Pièc
+   - code du courrier recommandé Validé le 28/12/2026. /  Faire contrôler votre code d’activité (69.20Y ou 69.20Z) Contrôlé le 26/12/2026 au répertoire Sirene : 69.20Z. /  Fair
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-13/R13.1-accueil-proprietaire.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - ueil du cabinet · propriétaire  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 44 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-13/R13.1-accueil-sans-dossier.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=3
+   - eil du cabinet · aucun dossier  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 0 Rien à faire  /  Piè
+   - code du courrier recommandé Validé le 28/12/2026. /  Faire contrôler votre code d’activité (69.20Y ou 69.20Z) Contrôlé au répertoire Sirene : 69.20Z. /  Faire vérifier vot
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  Aucun dossier pour le moment.  / Créez le dossie
+===== en-cours/images-module-13/R13.2-accueil-assistante-paie.html | cabinet/accueil | Sarah V. Membre du cabinet | Accueil | hits=3
+   - ccueil du cabinet · assistante  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 5 4 prioritaires  /  Pièces à traiter 
+   - ire Ouvrir  /  0427 8 pièces à traiter Saisie au brouillard · assistante Ouvrir  /  Activité récente de vos dossiers /  CD Claire D. a signé la lettre de mission 2028 et l’a
+   - re rôle ne lit ni les charges, ni les opérations bancaires, ni les montants à encaisser : ces chiffres ne se montrent pas.
+===== en-cours/images-module-13/R13.2-accueil-chef-de-mission.html | cabinet/accueil | Paul R. Membre du cabinet | Accueil | hits=6
+   - l du cabinet · chef de mission  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 30 5 urgentes  /  Pièces à traiter 50 
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente de vos dossiers /  CD Claire D. a signé la lettre de mission 2028 et l’a
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Mes dossiers /  8 dossiers  /  Dossier /  
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-13/R13.2-accueil-membre-sans-role.html | cabinet/accueil | L. Garnier Membre du cabinet | Accueil | hits=2
+   -  du cabinet · membre sans rôle  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  Mes dossiers /  0 dossier  /  Dossier /  SIREN /  Ét
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  Vous n’avez aucun rôle dans un dossier.  / Vous 
+===== en-cours/images-module-15/R15.2-a-faire-borne-au-role.html | cabinet/accueil | Paul R. Membre du cabinet | Accueil | hits=3
+   - e du cabinet · chef de mission  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 30 5 urgentes  /  Pièces à traiter 50 
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+===== en-cours/images-module-15/R15.2-a-faire-du-cabinet.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=6
+   - ueil du cabinet · propriétaire  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 44 8 urgentes  /  Pièces à traiter 50 
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   -  Ouvrir  /  1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Échéances à venir /  Échéancier  /  10 d
+===== en-cours/images-module-15/R15.2-a-faire-filtre-par-dossier.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=2
+   - u cabinet · filtré par dossier  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire i Calculé à l’affichage à partir de 
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0427 8 pièces à tr
+===== en-cours/images-module-15/R15.2-a-faire-vide.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=1
+   - À faire du cabinet · vide  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 0 Rien à traiter  /  Pièces à traiter 
+===== en-cours/images-module-15/R15.2-a-traiter-retire.html | cabinet/accueil | Claire D. Propriétaire du cabinet | « À traiter » n’existe plus | hits=2
+   - on contenu  /  « À traiter » n’existe plus /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  Son contenu est dans l’« À faire » de l’accu
+   - aire », pour le gestionnaire de paie et le signataire.  /  « Réponse reçue : Z de caisse du 22 au 30 novembre » (0512) Ligne « 1 réponse reçue · Hôtel des Tilleuls », q
+===== en-cours/images-module-18/F18.2-R13.1-accueil-proprietaire.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - et · propriétaire · correction  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 44 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-18/F18.2-R13.2-accueil-assistante-paie.html | cabinet/accueil | Sarah V. Membre du cabinet | Accueil | hits=3
+   - inet · assistante · correction  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 5 4 prioritaires  /  Pièces à traiter 
+   - ire Ouvrir  /  0427 8 pièces à traiter Saisie au brouillard · assistante Ouvrir  /  Activité récente de vos dossiers /  CD Claire D. a signé la lettre de mission 2028 et l’a
+   - re rôle ne lit ni les charges, ni les opérations bancaires, ni les montants à encaisser : ces chiffres ne se montrent pas.
+===== en-cours/images-module-18/F18.2-R13.2-accueil-chef-de-mission.html | cabinet/accueil | Paul R. Membre du cabinet | Accueil | hits=6
+   - · chef de mission · correction  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 30 5 urgentes  /  Pièces à traiter 50 
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente de vos dossiers /  CD Claire D. a signé la lettre de mission 2028 et l’a
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Mes dossiers /  8 dossiers  /  Dossier /  
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-18/F18.2-R15.2-a-faire-du-cabinet.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=6
+   - et · propriétaire · correction  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire 44 8 urgentes  /  Pièces à traiter 50 
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   -  Ouvrir  /  1 vigilance à revoir 0427 · dossier à revoir une fois par an Ouvrir  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Échéances à venir /  Échéancier  /  10 d
+===== en-cours/images-module-18/F18.2-R15.2-a-faire-filtre-par-dossier.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=2
+   - iltré par dossier · correction  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  À faire i Calculé à l’affichage à partir de 
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0427 8 pièces à tr
+===== en-cours/images-module-18/F18.2-R15.2-a-traiter-retire.html | cabinet/accueil | Claire D. Propriétaire du cabinet | « À traiter » n’existe plus | hits=2
+   - correction  /  « À traiter » n’existe plus /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif  /  Son contenu est dans l’« À faire » de l’accu
+   - aire », pour le gestionnaire de paie et le signataire.  /  « Réponse reçue : Z de caisse du 22 au 30 novembre » (0512) Ligne « 1 réponse reçue · Hôtel des Tilleuls », q
+===== en-cours/images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - ueil du cabinet · propriétaire  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 44 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-21/R21.1-menu-du-cabinet-donnees-personnelles.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - net : « Données personnelles »  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 44 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - abinet : « Espace du cabinet »  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 44 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   -  « Abonnement » et « À faire »  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 45 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-25/R25.2-menu-du-cabinet-assistance-de-piliqi.html | cabinet/accueil | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - stance de PILIQI et opposition  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-13/N13.2-page-dossiers-vue-lg-garnier.html | cabinet/dossiers | L. Garnier Membre du cabinet | Dossiers | hits=0
+===== en-cours/images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html | cabinet/dossiers | Paul R. Membre du cabinet | Dossiers | hits=0
+===== en-cours/images-module-13/N13.2-page-dossiers-vue-sv-sarah-v.html | cabinet/dossiers | Sarah V. Membre du cabinet | Dossiers | hits=0
+===== en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-13/N13.6-portefeuille-proprietaire.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Portefeuille | hits=0
+===== en-cours/images-module-13/R13.3-dossiers-membre.html | cabinet/dossiers | Inès B. Membre du cabinet | Dossiers | hits=0
+===== en-cours/images-module-13/R13.3-dossiers-proprietaire.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-13/R13.3-dossiers-vide.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-16/N16.1-portefeuille-cabinet-entree-menu.html | cabinet/dossiers | Paul R. Membre du cabinet | Portefeuille | hits=0
+===== en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-24/N24.14-dossiers-invitation-en-attente.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html | cabinet/dossiers | Claire D. Propriétaire du cabinet | Dossiers | hits=0
+===== en-cours/images-module-03/E3.13-echeancier-sans-jour-de-depot.html | cabinet/echeancier | Claire D. Propriétaire du cabinet | Échéancier | hits=9
+   -  6  /  Fiscal 37  /  Juridique 6  /  Local 1  /  Ventes 3  /  Décembre 2027 /  10 déc. 0633 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la platefor
+   -  (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait  /  10 déc. 0633 Remboursement des bonus réparation de novembre Demande dépo
+   - emande déposée sur la plateforme de l’éco-organisme Dans 7 jours  /  10 déc. 0641 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la platefor
+   -  (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait  /  10 déc. 0641 Remboursement des bonus réparation de novembre Demande dépo
+   - emande déposée sur la plateforme de l’éco-organisme Dans 7 jours  /  10 déc. 0655 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la platefor
+   -  (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait  /  10 déc. 0655 Reversement aux déposants (objets vendus en novembre) Virem
+   - e) Virements préparés depuis le registre des dépôts Dans 7 jours  /  10 déc. 0702 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la platefor
+   -  (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait  /  15 déc. 0427 DSN de novembre et cotisations sociales Déposée par le cabi
+   - de décembre (CA3) Préparée par le cabinet Planifié  /  31 janv. 2028 0512 Taxe de séjour du 4e trimestre Reversement à la commune (selon sa délibération) Planifié  /  31 
+===== en-cours/images-module-03/F3.15-echeancier-vers-le.html | cabinet/echeancier | Claire D. Propriétaire du cabinet | Échéancier | hits=9
+   -  6  /  Fiscal 36  /  Juridique 6  /  Local 1  /  Ventes 3  /  Décembre 2027 /  10 déc. 0633 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la platefor
+   -  (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait  /  10 déc. 0633 Remboursement des bonus réparation de novembre Demande dépo
+   - emande déposée sur la plateforme de l’éco-organisme Dans 7 jours  /  10 déc. 0641 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la platefor
+   -  (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait  /  10 déc. 0641 Remboursement des bonus réparation de novembre Demande dépo
+   - emande déposée sur la plateforme de l’éco-organisme Dans 7 jours  /  10 déc. 0655 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la platefor
+   -  (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait  /  10 déc. 0655 Reversement aux déposants (objets vendus en novembre) Virem
+   - e) Virements préparés depuis le registre des dépôts Dans 7 jours  /  10 déc. 0702 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la platefor
+   -  (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait  /  15 déc. 0427 DSN de novembre et cotisations sociales Déposée par le cabi
+   - de décembre (CA3) Préparée par le cabinet Planifié  /  31 janv. 2028 0512 Taxe de séjour du 4e trimestre Reversement à la commune (selon sa délibération) Planifié  /  Mai
+===== en-cours/images-module-17/R17.5-echeancier-chef-de-mission.html | cabinet/echeancier | Paul R. Membre du cabinet | Échéancier | hits=0
+===== en-cours/images-module-17/R17.5-echeancier-dates-2028-a-confirmer.html | cabinet/echeancier | Paul R. Membre du cabinet | Échéancier | hits=0
+===== en-cours/images-module-17/R17.5-echeancier-etats-et-natures.html | cabinet/echeancier | Paul R. Membre du cabinet | Échéancier | hits=0
+===== en-cours/images-module-17/R17.5-echeancier-gestionnaire-de-paie.html | cabinet/echeancier | Sarah V. Membre du cabinet | Échéancier | hits=0
+===== en-cours/images-module-17/R17.5-echeancier-juriste.html | cabinet/echeancier | Marc L. Membre du cabinet | Échéancier | hits=0
+===== en-cours/images-module-17/N17.5-honoraires-a-facturer-liste.html | cabinet/honoraires-a-facturer | Claire D. Propriétaire du cabinet | Honoraires à facturer | hits=1
+   -  dans la série « FAC » de l’établissement ; l’émission d’un compte autorisé à y vendre, jamais seule.
+===== en-cours/images-module-17/N17.5-honoraires-emettre-une-facture.html | cabinet/honoraires-a-facturer | Claire D. Propriétaire du cabinet | Honoraires à facturer | hits=0
+===== en-cours/images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures.html | cabinet/honoraires-a-facturer | Claire D. Propriétaire du cabinet | Honoraires à facturer | hits=1
+   -  dans la série « FAC » de l’établissement ; l’émission d’un compte autorisé à y vendre, jamais seule.
+===== en-cours/images-module-17/N17.5-honoraires-lecture-sans-droit-de-vendre.html | cabinet/honoraires-a-facturer | Paul R. Membre du cabinet | Honoraires à facturer | hits=1
+   - Honoraires · lecture sans droit de vendre  /  Honoraires à facturer /  À émettre · 6 lignes /  Dossier Période Nature Montant H
+===== en-cours/images-module-17/N17.5-honoraires-mettre-de-cote.html | cabinet/honoraires-a-facturer | Claire D. Propriétaire du cabinet | Honoraires à facturer | hits=0
+===== en-cours/images-module-13/R13.3-inviter-limite-du-jour.html | cabinet/inviter-le-client | Claire D. Propriétaire du cabinet | SARL Boulangerie des Quais | hits=1
+   -  004 981 270  /  Établissement de facturation Cabinet Exemple · Lyon 2e (siège)  /  Activité Boulangerie-pâtisserie · 4 salariés  /  Équipe du dossier /  Composer l’équipe  /  C
+===== en-cours/images-module-13/R13.3-inviter-sur-piliqi.html | cabinet/inviter-le-client | Claire D. Propriétaire du cabinet | SARL Boulangerie des Quais | hits=6
+   -  004 981 270  /  Établissement de facturation Cabinet Exemple · Lyon 2e (siège)  /  Activité Boulangerie-pâtisserie · 4 salariés  /  Équipe du dossier /  Composer l’équipe  /  C
+   - n (répertoire Sirene) Boulangerie des Quais · Lyon 2e SIRET 004 981 270 00012 · activité principale 10.71H Boulangerie des Quais · Villeurbanne SIRET 004 981 270 00020
+   - rincipale 10.71H Boulangerie des Quais · Villeurbanne SIRET 004 981 270 00020 · activité principale 10.71H  /  Activités à cocher pour chaque établissement Revente d’art
+   - des Quais · Villeurbanne SIRET 004 981 270 00020 · activité principale 10.71H  /  Activités à cocher pour chaque établissement Revente d’articles Restauration  /  Adresse 
+   - 020 · activité principale 10.71H  /  Activités à cocher pour chaque établissement Revente d’articles Restauration  /  Adresse e-mail de la personne invitée L’invitation lu
+   - cipale 10.71H  /  Activités à cocher pour chaque établissement Revente d’articles Restauration  /  Adresse e-mail de la personne invitée L’invitation lui est envoyée ; la créat
+===== en-cours/images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html | cabinet/inviter-le-client | Claire D. Propriétaire du cabinet | SARL Boulangerie des Quais | hits=6
+   -  004 981 270  /  Établissement de facturation Cabinet Exemple · Lyon 2e (siège)  /  Activité Boulangerie-pâtisserie · 4 salariés  /  Équipe du dossier /  Composer l’équipe  /  C
+   - n (répertoire Sirene) Boulangerie des Quais · Lyon 2e SIRET 004 981 270 00012 · activité principale 10.71H Boulangerie des Quais · Villeurbanne SIRET 004 981 270 00020
+   - rincipale 10.71H Boulangerie des Quais · Villeurbanne SIRET 004 981 270 00020 · activité principale 10.71H  /  Activités à cocher pour chaque établissement Revente d’art
+   - des Quais · Villeurbanne SIRET 004 981 270 00020 · activité principale 10.71H  /  Activités à cocher pour chaque établissement Revente d’articles Restauration  /  Adresse 
+   - 020 · activité principale 10.71H  /  Activités à cocher pour chaque établissement Revente d’articles Restauration  /  Adresse e-mail de la personne invitée L’invitation lu
+   - cipale 10.71H  /  Activités à cocher pour chaque établissement Revente d’articles Restauration  /  Adresse e-mail de la personne invitée L’invitation lui est envoyée ; la créat
+===== en-cours/images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html | cabinet/journal-des-dossiers | Inès B. Membre du cabinet | Journal des dossiers | hits=2
+   - 7 Banque 02/12 à 15:05 Ouvrir  /  IB Inès B. a validé les écritures de clôture de caisse du 1er au 21 novembre 0512 Écritures 02/12 à 11:20 Ouvrir  /  IB Inès B. a validé
+   - itures 02/12 à 11:20 Ouvrir  /  IB Inès B. a validé les écritures des clôtures de caisse du 1er au 21 novembre des 3 établissements 0641 Écritures 01/12 à 16:30 Ouvrir 
+===== en-cours/images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html | cabinet/journal-des-dossiers | Sarah V. Membre du cabinet | Journal des dossiers | hits=0
+===== en-cours/images-module-16/R16.7-journal-des-dossiers-membre.html | cabinet/journal-des-dossiers | Paul R. Membre du cabinet | Journal des dossiers | hits=2
+   - 7 Banque 02/12 à 15:05 Ouvrir  /  IB Inès B. a validé les écritures de clôture de caisse du 1er au 21 novembre 0512 Écritures 02/12 à 11:20 Ouvrir  /  IB Inès B. a validé
+   - itures 02/12 à 11:20 Ouvrir  /  IB Inès B. a validé les écritures des clôtures de caisse du 1er au 21 novembre des 3 établissements 0641 Écritures 01/12 à 16:30 Ouvrir 
+===== en-cours/images-module-16/R16.7-journal-des-dossiers-periode-vide.html | cabinet/journal-des-dossiers | Paul R. Membre du cabinet | Journal des dossiers | hits=0
+===== en-cours/images-module-16/R16.7-journal-des-dossiers-proprietaire.html | cabinet/journal-des-dossiers | Claire D. Propriétaire du cabinet | Journal des dossiers | hits=2
+   - 7 Banque 02/12 à 15:05 Ouvrir  /  IB Inès B. a validé les écritures de clôture de caisse du 1er au 21 novembre 0512 Écritures 02/12 à 11:20 Ouvrir  /  IB Inès B. a validé
+   - itures 02/12 à 15:05 Ouvrir  /  IB Inès B. a validé les écritures des clôtures de caisse du 1er au 21 novembre des 3 établissements 0641 Écritures 01/12 à 16:30 Ouvrir 
+===== en-cours/images-module-13/N13.1-declarer-la-qualite.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Sarah V. | hits=0
+===== en-cours/images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre-apres.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Sarah V. | hits=0
+===== en-cours/images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Sarah V. | hits=0
+===== en-cours/images-module-13/N13.1-fiche-d-un-membre.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Paul R. | hits=0
+===== en-cours/images-module-13/N13.1-fiche-membre-qualite-radiee.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Paul R. | hits=0
+===== en-cours/images-module-13/N13.1-fiche-membre-retire.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | R. Blanc | hits=0
+===== en-cours/images-module-13/N13.1-fiche-membre-sans-role.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | L. Garnier | hits=0
+===== en-cours/images-module-13/N13.1-fiche-membre-suspendu.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Inès B. | hits=0
+===== en-cours/images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Membres et équipes | hits=1
+   - istant saisit au brouillard. Consultation lit. Chef de mission fige les mois et produit le FEC. Signataire arrête les comptes et clôture. /  Annuler Enregistrer l’équipe
+===== en-cours/images-module-13/N13.2-equipe-du-dossier-qualite-perdue.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Membres et équipes | hits=1
+   - istant saisit au brouillard. Consultation lit. Chef de mission fige les mois et produit le FEC. Signataire arrête les comptes et clôture. /  Annuler Enregistrer l’équipe
+===== en-cours/images-module-13/N13.2-equipe-du-dossier.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Membres et équipes | hits=1
+   - istant saisit au brouillard. Consultation lit. Chef de mission fige les mois et produit le FEC. Signataire arrête les comptes et clôture. /  Annuler Enregistrer l’équipe
+===== en-cours/images-module-13/N13.2-page-membres-equipes-vue-lg-garnier.html | cabinet/membres-et-equipes | L. Garnier Membre du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-13/N13.2-page-membres-equipes-vue-pr-paul-r.html | cabinet/membres-et-equipes | Paul R. Membre du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-13/N13.2-page-membres-equipes-vue-sv-sarah-v.html | cabinet/membres-et-equipes | Sarah V. Membre du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-13/N13.3-retirer-un-membre.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Paul R. | hits=0
+===== en-cours/images-module-13/R13.4-designer-responsable.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-13/R13.4-equipes-des-dossiers.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-13/R13.4-membres-avis-quinze-fois.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-13/R13.4-membres-vue-membre.html | cabinet/membres-et-equipes | Inès B. Membre du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-13/R13.4-membres.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-13/R13.4-nouveau-membre.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Membres et équipes | hits=0
+===== en-cours/images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Paul R. | hits=0
+===== en-cours/images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html | cabinet/membres-et-equipes | Claire D. Propriétaire du cabinet | Paul R. | hits=0
+===== en-cours/images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html | cabinet/mon-temps | Inès B. Membre du cabinet | Mon temps | hits=1
+   - er. 01/12 /  Atelier Morel /  Comptabilité /  3 h 00  /  Révision des cycles clients et fournisseurs /  Corriger Retirer  /  jeu. 02/12 /  Lebrun Mobile /  Comptabilité /  1 h 30  /  Lettrage
+===== en-cours/images-module-17/N17.4-mon-temps-corrigee-retiree-facturee.html | cabinet/mon-temps | Inès B. Membre du cabinet | Mon temps | hits=1
+   - er. 01/12 /  Atelier Morel /  Comptabilité /  3 h 00  /  Révision des cycles clients et fournisseurs /  Corriger Retirer  /  jeu. 02/12 /  Lebrun Mobile /  Comptabilité /  1 h 30  /  Lettrage
+===== en-cours/images-module-17/N17.4-mon-temps-duree-refusee.html | cabinet/mon-temps | Inès B. Membre du cabinet | Mon temps | hits=0
+===== en-cours/images-module-17/N17.4-mon-temps-saisie-et-semaine.html | cabinet/mon-temps | Inès B. Membre du cabinet | Mon temps | hits=1
+   - er. 01/12 /  Atelier Morel /  Comptabilité /  3 h 00  /  Révision des cycles clients et fournisseurs /  Corriger Retirer  /  jeu. 02/12 /  Lebrun Mobile /  Comptabilité /  1 h 30  /  Lettrage
+===== en-cours/images-module-17/N17.4-retrait-saisie-temps-confirmation.html | cabinet/mon-temps | Inès B. Membre du cabinet | Mon temps | hits=1
+   - er. 01/12 /  Atelier Morel /  Comptabilité /  3 h 00  /  Révision des cycles clients et fournisseurs /  Corriger Retirer  /  jeu. 02/12 /  Lebrun Mobile /  Comptabilité /  1 h 30  /  Lettrage
+===== en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet-apres.html | cabinet/mon-temps | Claire D. Propriétaire du cabinet | Mon temps | hits=0
+===== en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet.html | cabinet/mon-temps | Claire D. Propriétaire du cabinet | Mon temps | hits=0
+===== en-cours/images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html | cabinet/nouveau-dossier | Claire D. Propriétaire du cabinet | SARL Boulangerie des Quais | hits=1
+   - 2/2027  /  Facturation électronique : réception depuis le 01/09/2026, émission et e-reporting depuis le 01/09/2026 pour les grandes entreprises et les ETI, depuis le 01/09/2
+===== en-cours/images-module-13/R13.3-nouveau-dossier.html | cabinet/nouveau-dossier | Claire D. Propriétaire du cabinet | Dossiers | hits=1
+   - ation Telle que le client la fait figurer sur ses documents. /  Forme juridique  /  Activité (code NAF)  /  Siège  /  Date de création  /  Dirigeant  /  Qualité  /  Le type de dossi
+===== en-cours/images-module-2d/VC1-verification-cabinet-v2.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  liés. /  Votre cabinet invitera et liera ses clients une fois validé, son code d’activité contrôlé et son inscription au tableau de l’Ordre vérifiée.  /  Code d’activité 
+   - d’activité contrôlé et son inscription au tableau de l’Ordre vérifiée.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC2-bulle-inscription.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  4 sur 4  /  Fait Société validée Le 28/12/2026  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Fait Inscription au tableau de l’Ordre vérifiée 
+   - inet actif  /  Votre cabinet est vérifié : il invite et lie ses clients.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC2-verification-cabinet-69-20Y-attestation.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  4 sur 4  /  Fait Société validée Le 01/12/2027  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Fait Inscription au tableau de l’Ordre vérifiée 
+   - inet actif  /  Votre cabinet est vérifié : il invite et lie ses clients.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC2-verification-cabinet-verifiee.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  4 sur 4  /  Fait Société validée Le 28/12/2026  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Fait Inscription au tableau de l’Ordre vérifiée 
+   - inet actif  /  Votre cabinet est vérifié : il invite et lie ses clients.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC3-code-expire-bientot.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   - ille ses dossiers non liés. /  1 sur 4  /  En attente Société validée  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   - qu’au 05/12/2027, dans 2 jours  /  Saisie du code Elle valide la société  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC3-courrier-attente.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   - ille ses dossiers non liés. /  1 sur 4  /  En attente Société validée  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   - ficielle du siège. Remise contre signature au destinataire en personne. /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC3-courrier-epuise.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   - ille ses dossiers non liés. /  1 sur 4  /  En attente Société validée  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   - si Il vaut jusqu’au 15/12/2027  /  Saisie du code Elle valide la société  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC3-depot-de-pieces.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   - ille ses dossiers non liés. /  1 sur 4  /  En attente Société validée  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   - si Il vaut jusqu’au 15/12/2027  /  Saisie du code Elle valide la société  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC3-nouveau-courrier.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   - ille ses dossiers non liés. /  1 sur 4  /  En attente Société validée  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   - qu’au 05/12/2027, dans 2 jours  /  Saisie du code Elle valide la société  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC3-piece-deposee.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   - ille ses dossiers non liés. /  1 sur 4  /  En attente Société validée  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   - ’un courrier valide le cabinet  /  Saisie du code Elle valide le cabinet  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC4-attestation.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 01/12/2027  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Refusé Inscription au tableau de l’Ordre vérifié
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC4-declarer.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 01/12/2027  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC4-modifier.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 01/12/2027  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  En attente Inscription au tableau de l’Ordre vér
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC4-ordre-a-declarer.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 01/12/2027  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC4-ordre-a-reverifier.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=4
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   - ssiers non liés. /  2 sur 4  /  Fait Société validée Le 28/12/2026  /  À faire Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+   - re est contrôlé par l’éditeur. /  À faire  /  Votre SIREN a été corrigé : le code d’activité est à contrôler de nouveau.  /  Inscription au tableau de l’Ordre des experts-co
+===== en-cours/images-module-2d/VC4-ordre-en-attente.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 01/12/2027  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  En attente Inscription au tableau de l’Ordre vér
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC4-ordre-introuvable.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 01/12/2027  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Refusé Inscription au tableau de l’Ordre vérifié
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC4-ordre-radiee.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 28/12/2026  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Refusé Inscription au tableau de l’Ordre vérifié
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC5-code-en-attente.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=5
+   - Vérification du cabinet · code d’activité en attente  /  Vérification du cabinet /  Cabinet Exemple · SIREN 009 900 119  /  Pa
+   - abinet n’est pas encore validé /  Le courrier recommandé part une fois son code d’activité contrôlé. /  Où en est votre cabinet i Un cabinet invite et lie ses clients quan
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   - e ses dossiers non liés. /  0 sur 4  /  À faire Société validée  /  En attente Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC6-cabinet-resilie.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 28/12/2026  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Fait Inscription au tableau de l’Ordre vérifiée 
+   - n au tableau de l’Ordre vérifiée  /  Résilié Cabinet actif Le 02/12/2027  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC6-cabinet-revoque.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 28/12/2026  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Fait Inscription au tableau de l’Ordre vérifiée 
+   - n au tableau de l’Ordre vérifiée  /  Révoqué Cabinet actif Le 02/12/2027  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC6-cabinet-suspendu.html | cabinet/verification | Claire D. Propriétaire du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 28/12/2026  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Fait Inscription au tableau de l’Ordre vérifiée 
+   -  au tableau de l’Ordre vérifiée  /  Suspendu Cabinet actif Le 02/12/2027  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC7-membre-a-declarer.html | cabinet/verification | Paul R. Membre du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  3 sur 4  /  Fait Société validée Le 01/12/2027  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  À faire Inscription au tableau de l’Ordre vérifi
+   -  actif  /  En attendant, vous créez et travaillez vos dossiers non liés.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-2d/VC7-membre-verifiee.html | cabinet/verification | Paul R. Membre du cabinet | Vérification du cabinet | hits=3
+   - inet i Un cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l’Ordre est
+   -  dossiers non liés. /  4 sur 4  /  Fait Société validée Le 28/12/2026  /  Fait Code d’activité contrôlé (69.20Y ou 69.20Z)  /  Fait Inscription au tableau de l’Ordre vérifiée 
+   - inet actif  /  Votre cabinet est vérifié : il invite et lie ses clients.  /  Code d’activité i Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire do
+===== en-cours/images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c.html | commun/cloche | Inès B. Membre du cabinet |  | hits=7
+   - e · Inès B. · PILIQI  /  Dossiers › Dossier 0655 0655 SARL Troc Multimédia /  Achat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés  /  C
+   - n SARL Troc Multimédia  /  Forme SARL au capital de 8 000 €  /  SIREN 006 679 310  /  Activité 47.79H · Commerce de détail d’autres biens d’occasion  /  Siège 7 rue Talensac, 
+   - e de la marge Dépôt-vente  /  Mission et équipe /  Tenue de la comptabilité et TVA /  Livre de police et registre des dépôts contrôlés chaque mois /  Comptes annuels et liasse /  Paie e
+   - oir toutes celles de l’établissement Paiements : voir Avoirs : voir Clôtures de caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fourniss
+   - e caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fournisseur : voir Charges : voir, ajouter, saisir et valider Documents : télécharger les d
+   - nu par PILIQI  /  Journaux VT-NTE Ventes · AC-NTE Achats · CA-ESP-NTE, CA-CB-NTE… Caisse par mode · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inve
+   - isse par mode · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux  /  Banques /  Compte principal Banque Exemple · IBAN FR76 •••• •••
+===== en-cours/images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c.html | commun/cloche | Paul R. Membre du cabinet |  | hits=6
+   - otre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d’inventaire et produit le FEC  /  Fiche du dossier /  Identité, régimes, mission et dossier per
+   -  ce dossier : Chef de mission fige les mois, valide les travaux d’inventaire et produit le FEC  /  Fiche du dossier /  Identité, régimes, mission et dossier permanent, ten
+   - tion SAS Atelier Morel  /  Forme SAS au capital de 20 000 €  /  SIREN 001 122 332  /  Activité 43.32G · Travaux de menuiserie bois et PVC  /  Siège ZA des Grands Champs, lot 1
+   - oir toutes celles de l’établissement Paiements : voir Avoirs : voir Clôtures de caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fourniss
+   - e caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fournisseur : voir Charges : voir, ajouter, saisir et valider Documents : télécharger les d
+   - VT-ATM Ventes · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux  /  Banques /  Compte principal Banque Exemple · IBAN FR76 •••• •••
+===== en-cours/images-module-26/R26.2-carte-de-notification-cabinet-ouverture-de-session.html | commun/cloche | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - cabinet : ouverture de session  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-26/R26.2-carte-de-notification-cabinet-trois-cartes.html | commun/cloche | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - cloche, cabinet : trois cartes  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-26/R26.2-carte-de-notification-cabinet-une-carte.html | commun/cloche | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - la cloche, cabinet : une carte  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-1d/REF-11-menu-proprietaire-espace-du-cabinet.html | commun/coquille-des-ecrans | Claire D. Propriétaire du cabinet | Menu de référence · Claire D., propriétaire du cabinet | hits=0
+===== en-cours/images-module-1d/REF-12-menu-membre-chef-de-mission-espace-du-cabinet.html | commun/coquille-des-ecrans | Paul R. Membre du cabinet | Menu de référence · Paul R., chef de mission | hits=0
+===== en-cours/images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html | commun/coquille-des-ecrans | Claire D. Propriétaire · Cabinet Exemple | REF-13 · menu de Claire D., propriétaire, dans le panneau de Cabinet Exemple · Lyon 2e | hits=5
+   - l diffère de REF-6 (S. Haddad, propriétaire, à Montreuil) par quatre points : « Caisse » ouvre le groupe « Ventes », parce que Claire D. a coché « Je vends moi-même i
+   - e points : « Caisse » ouvre le groupe « Ventes », parce que Claire D. a coché « Je vends moi-même ici » dans cet établissement ; du groupe « Achats », il n’a que « Fact
+   - ite à son onglet « Reçues » ; il n’a pas de groupe « Occasions » ; il n’a pas « Prix de vente ». Comme REF-6, il n’a pas « Charges de l’établissement », qui ne se montre qu’
+   - qu’au responsable coché « Charges : ajouter ». L’établissement n’a coché aucune activité, « Revente d’articles » comprise. Le panneau d’un établissement n’a pas de pie
+   - sable coché « Charges : ajouter ». L’établissement n’a coché aucune activité, « Revente d’articles » comprise. Le panneau d’un établissement n’a pas de pied « Règles f
+===== en-cours/images-module-1d/REF-14-menu-proprietaire-administration-du-cabinet.html | commun/coquille-des-ecrans | Claire D. Propriétaire · Cabinet Exemple | REF-14 · menu de Claire D., propriétaire, dans l’administration de la société du cabinet | hits=0
+===== en-cours/images-module-1d/REF-5-menu-expert-comptable-declare.html | commun/coquille-des-ecrans | Jean P. Expert-comptable · Cabinet Voisin | Menu de référence · Jean P., expert-comptable déclaré | hits=1
+   -  et le téléchargement des documents. « La société » ouvre l’identité, le type d’activité et les réglages fiscaux, en lecture. Les factures reçues ne sont pas une entré
+===== en-cours/images-module-26/N26.1-erreur-du-serveur-cabinet.html | commun/coquille-des-ecrans | Claire D. Propriétaire du cabinet | Une erreur est survenue | hits=0
+===== en-cours/images-module-26/N26.3-trop-de-demandes-cabinet.html | commun/coquille-des-ecrans | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - ne minute avant de recommencer. /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-26/N26.4-connexion-cabinet-perdue.html | commun/coquille-des-ecrans | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - e n’est pas encore enregistré.  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html | commun/menu-du-compte | Jean P. Expert-comptable · Cabinet Voisin | Charges | hits=3
+   - · /  Honoraires /  ✓ /  ✓ /  ✓ /  ✓ /  ✓ /  ✓ /  ✓ /  ✓ /  ✓ /  ✓ /  ✓ /  · /  Véhicule de tourisme (achat, location, entretien) /  · /  · /  · /  · /  · /  · /  · /  · /  · /  · /  ! /  · /  Frais bancaires /  ✓ /  ✓ /  ✓ /  ✓ /  ✓
+   - ars /  Avr. /  Mai /  Juin /  Juil. /  Août /  Sept. /  Oct. /  Nov. /  Déc. /  État /  Type et date /  Fournisseur et n° /  Établissement /  TTC /  TVA déductible /  Gestes  /  ✓ Validée Validée par le ca
+   - iété /  780,00 €  /  130,00 € /  Corriger /  ! À valider  /  Véhicule de tourisme (achat, location, entretien) Pièce du 25/11/2027  /  Garage du Port N° GP-27-3310 Saisie du client
+===== en-cours/images-module-26/N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet.html | commun/menu-du-compte | Inès B. Membre du cabinet |  | hits=7
+   -  du cabinet · PILIQI  /  Dossiers › Dossier 0655 0655 SARL Troc Multimédia /  Achat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés  /  C
+   - n SARL Troc Multimédia  /  Forme SARL au capital de 8 000 €  /  SIREN 006 679 310  /  Activité 47.79H · Commerce de détail d’autres biens d’occasion  /  Siège 7 rue Talensac, 
+   - e de la marge Dépôt-vente  /  Mission et équipe /  Tenue de la comptabilité et TVA /  Livre de police et registre des dépôts contrôlés chaque mois /  Comptes annuels et liasse /  Paie e
+   - oir toutes celles de l’établissement Paiements : voir Avoirs : voir Clôtures de caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fourniss
+   - e caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fournisseur : voir Charges : voir, ajouter, saisir et valider Documents : télécharger les d
+   - nu par PILIQI  /  Journaux VT-NTE Ventes · AC-NTE Achats · CA-ESP-NTE, CA-CB-NTE… Caisse par mode · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inve
+   - isse par mode · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux  /  Banques /  Compte principal Banque Exemple · IBAN FR76 •••• •••
+===== en-cours/images-module-26/N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet.html | commun/menu-du-compte | Paul R. Membre du cabinet |  | hits=6
+   - otre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d’inventaire et produit le FEC  /  Fiche du dossier /  Identité, régimes, mission et dossier per
+   -  ce dossier : Chef de mission fige les mois, valide les travaux d’inventaire et produit le FEC  /  Fiche du dossier /  Identité, régimes, mission et dossier permanent, ten
+   - tion SAS Atelier Morel  /  Forme SAS au capital de 20 000 €  /  SIREN 001 122 332  /  Activité 43.32G · Travaux de menuiserie bois et PVC  /  Siège ZA des Grands Champs, lot 1
+   - oir toutes celles de l’établissement Paiements : voir Avoirs : voir Clôtures de caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fourniss
+   - e caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fournisseur : voir Charges : voir, ajouter, saisir et valider Documents : télécharger les d
+   - VT-ATM Ventes · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux  /  Banques /  Compte principal Banque Exemple · IBAN FR76 •••• •••
+===== en-cours/images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html | commun/menu-du-compte | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - cabinet : informations légales  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-26/R26.1-menu-du-compte-du-cabinet-ouvert.html | commun/menu-du-compte | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   -  du compte du cabinet : ouvert  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html | commun/recherche | Claire D. Propriétaire du cabinet | SAS Maison Ferrand | hits=7
+   - QI  /  Dossiers /  › Dossier 0702  /  0702 SAS Maison Ferrand /  Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés · IS · TVA mensuelle
+   - ion SAS Maison Ferrand  /  Forme SAS au capital de 50 000 €  /  SIREN 007 788 995  /  Activité 47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autre
+   -   /  SIREN 007 788 995  /  Activité 47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a.  /  Siège 102 cours Lafayett
+   - 47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres produits alimentaires n.c.a.  /  Siège 102 cours Lafayette, Lyon 3e  /  Dirigeant C. Ferran
+   - sements Lyon · Les Halles · Fort-de-France · Martinique · Marigot · Boutique et location de voitures · Gustavia · Hôtel (fermé le 24/10/2027) · Saint-Pierre · Gîte  /  Fi
+   -  par Claire D. /  7 autorisations accordées à votre cabinet Avoirs : voir /  Avoirs fournisseur : voir /  Charges : voir, ajouter, saisir et valider /  Clôtures de caisse : voir t
+   - irs fournisseur : voir /  Charges : voir, ajouter, saisir et valider /  Clôtures de caisse : voir toutes celles de l’établissement /  Factures : voir toutes celles de l’éta
+===== en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet.html | commun/recherche | Inès B. Membre du cabinet |  | hits=7
+   -  du cabinet · PILIQI  /  Dossiers › Dossier 0655 0655 SARL Troc Multimédia /  Achat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés  /  C
+   - n SARL Troc Multimédia  /  Forme SARL au capital de 8 000 €  /  SIREN 006 679 310  /  Activité 47.79H · Commerce de détail d’autres biens d’occasion  /  Siège 7 rue Talensac, 
+   - e de la marge Dépôt-vente  /  Mission et équipe /  Tenue de la comptabilité et TVA /  Livre de police et registre des dépôts contrôlés chaque mois /  Comptes annuels et liasse /  Paie e
+   - oir toutes celles de l’établissement Paiements : voir Avoirs : voir Clôtures de caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fourniss
+   - e caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fournisseur : voir Charges : voir, ajouter, saisir et valider Documents : télécharger les d
+   - nu par PILIQI  /  Journaux VT-NTE Ventes · AC-NTE Achats · CA-ESP-NTE, CA-CB-NTE… Caisse par mode · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inve
+   - isse par mode · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux  /  Banques /  Compte principal Banque Exemple · IBAN FR76 •••• •••
+===== en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet.html | commun/recherche | Paul R. Membre du cabinet |  | hits=6
+   - otre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d’inventaire et produit le FEC  /  Fiche du dossier /  Identité, régimes, mission et dossier per
+   -  ce dossier : Chef de mission fige les mois, valide les travaux d’inventaire et produit le FEC  /  Fiche du dossier /  Identité, régimes, mission et dossier permanent, ten
+   - tion SAS Atelier Morel  /  Forme SAS au capital de 20 000 €  /  SIREN 001 122 332  /  Activité 43.32G · Travaux de menuiserie bois et PVC  /  Siège ZA des Grands Champs, lot 1
+   - oir toutes celles de l’établissement Paiements : voir Avoirs : voir Clôtures de caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fourniss
+   - e caisse : voir toutes celles de l’établissement Factures d’achat : voir Avoirs fournisseur : voir Charges : voir, ajouter, saisir et valider Documents : télécharger les d
+   - VT-ATM Ventes · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux  /  Banques /  Compte principal Banque Exemple · IBAN FR76 •••• •••
+===== en-cours/images-module-03/E3.4-veille-du-cabinet-aucune-version-a-venir.html | commun/veille-et-mises-a-jour | Claire D. Propriétaire du cabinet | Veille et mises à jour | hits=4
+   - Réception des factures électroniques /  01/09/2026 /  Tous  /  Factures  /  Émission et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de polic
+   - et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal) /  En vigueur /  L
+   - omptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle /  E-reporting : contrôle des transmissions de novembre dans chaque dossier /  Échéancier 2028 g
+   - tion électronique : émission obligatoire pour les PME et les micro-entreprises /  E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger /  Nouveau con
+===== en-cours/images-module-03/E3.4-veille-du-cabinet-versions.html | commun/veille-et-mises-a-jour | Claire D. Propriétaire du cabinet | Veille et mises à jour | hits=4
+   - Réception des factures électroniques /  01/09/2026 /  Tous  /  Factures  /  Émission et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de polic
+   - et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal) /  En vigueur /  L
+   - omptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle /  E-reporting : contrôle des transmissions de novembre dans chaque dossier /  Échéancier 2028 g
+   - tion électronique : émission obligatoire pour les PME et les micro-entreprises /  E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger /  Nouveau con
+===== en-cours/images-module-03/F3.10-veille-du-cabinet-validation-par-l-editeur.html | commun/veille-et-mises-a-jour | Claire D. Propriétaire du cabinet | Veille et mises à jour | hits=4
+   - Réception des factures électroniques /  01/09/2026 /  Tous  /  Factures  /  Émission et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de polic
+   - et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal) /  En vigueur /  L
+   - omptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle /  E-reporting : contrôle des transmissions de novembre dans chaque dossier /  Échéancier 2028 g
+   - tion électronique : émission obligatoire pour les PME et les micro-entreprises /  E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger /  Nouveau con
+===== en-cours/images-module-03/F3.11-veille-du-cabinet-dossiers-concernes.html | commun/veille-et-mises-a-jour | Claire D. Propriétaire du cabinet | Veille et mises à jour | hits=4
+   - Réception des factures électroniques /  01/09/2026 /  Tous  /  Factures  /  Émission et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de polic
+   - et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal) /  En vigueur /  L
+   - omptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle /  E-reporting : contrôle des transmissions de novembre dans chaque dossier /  Échéancier 2028 g
+   - tion électronique : émission obligatoire pour les PME et les micro-entreprises /  E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger /  Nouveau con
+===== en-cours/images-module-03/F3.12-veille-du-cabinet-rien-ne-se-recalcule.html | commun/veille-et-mises-a-jour | Claire D. Propriétaire du cabinet | Veille et mises à jour | hits=4
+   - Réception des factures électroniques /  01/09/2026 /  Tous  /  Factures  /  Émission et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de polic
+   - et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal) /  En vigueur /  L
+   - omptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle /  E-reporting : contrôle des transmissions de novembre dans chaque dossier /  Échéancier 2028 g
+   - tion électronique : émission obligatoire pour les PME et les micro-entreprises /  E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger /  Nouveau con
+===== en-cours/images-module-03/F3.13-veille-du-cabinet-taux-des-dom.html | commun/veille-et-mises-a-jour | Claire D. Propriétaire du cabinet | Veille et mises à jour | hits=4
+   - Réception des factures électroniques /  01/09/2026 /  Tous  /  Factures  /  Émission et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de polic
+   - et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal) /  En vigueur /  L
+   - omptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle /  E-reporting : contrôle des transmissions de novembre dans chaque dossier /  Échéancier 2028 g
+   - tion électronique : émission obligatoire pour les PME et les micro-entreprises /  E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger /  Nouveau con
+===== en-cours/images-module-03/N3.4-documents-verifier-dossier-vue-cabinet.html | commun/veille-et-mises-a-jour | Claire D. Propriétaire du cabinet | Veille et mises à jour | hits=4
+   - Réception des factures électroniques /  01/09/2026 /  Tous  /  Factures  /  Émission et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de polic
+   - et e-reporting pour les PME et micro-entreprises /  01/09/2027 /  Tous  /  Commerce  /  Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal) /  En vigueur /  L
+   - omptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle /  E-reporting : contrôle des transmissions de novembre dans chaque dossier /  Échéancier 2028 g
+   - tion électronique : émission obligatoire pour les PME et les micro-entreprises /  E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger /  Nouveau con
+===== en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare.html | commun/veille-et-mises-a-jour | Jean P. Expert-comptable · Cabinet Voisin | Veille et mises à jour | hits=2
+   - r /  Taux normal /  20 % /  Ventes de biens et de services /  Taux intermédiaire /  10 % /  Restauration, hébergement /  Taux réduit /  5,5 % /  Alimentation /  Taux particulier /  2,1 % /  Médica
+   -  /  20 % /  Ventes de biens et de services /  Taux intermédiaire /  10 % /  Restauration, hébergement /  Taux réduit /  5,5 % /  Alimentation /  Taux particulier /  2,1 % /  Médicaments rembour
+===== en-cours/images-module-26/N26.2-maintenance-bandeau-cabinet.html | editeur/maintenances | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   - 00 : PILIQI sera indisponible.  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 47 9 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-25/N25.20-opposition-cabinet.html | editeur/recuperations | Claire D. Propriétaire du cabinet | S’opposer à une récupération de l’accès du propriétaire | hits=0
+===== en-cours/images-module-25/N25.20-opposition-opposee-vue-proprietaire-cabinet-clai.html | editeur/recuperations | Claire D. Propriétaire du cabinet | S’opposer à une récupération de l’accès du propriétaire | hits=0
+===== en-cours/images-module-14/E14.3-telechargement-expire.html | etablissement/telecharger-les-documents | Jean P. Expert-comptable · Cabinet Voisin | Télécharger les documents | hits=32
+   - sement : le jour d’émission d’une vente ou d’un avoir, la date de la facture du fournisseur d’un achat, la journée d’une clôture, le jour d’enregistrement d’un paiement. L
+   -  que la période touche, même en partie. /  Types de documents Ventes (factures et tickets) Avoirs des clients Factures d’achat Avoirs fournisseur Clôtures du jour (tick
+   - cuments Ventes (factures et tickets) Avoirs des clients Factures d’achat Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces)  /  État d
+   - ckets) Avoirs des clients Factures d’achat Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces)  /  État du stock à une date À la d
+   - s Factures d’achat Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces)  /  État du stock à une date À la date du Origine Toutes Ra
+   - lôtures du jour (tickets Z) Relevé des encaissements Charges (pièces)  /  État du stock à une date À la date du Origine Toutes Rachat Dépôt-vente  /  La valeur du stock 
+   -  stock à une date À la date du Origine Toutes Rachat Dépôt-vente  /  La valeur du stock à la date choisie, par établissement, sans nom de vendeur ni de déposant.  /  Ori
+   - ôt-vente  /  La valeur du stock à la date choisie, par établissement, sans nom de vendeur ni de déposant.  /  Origine des factures d’achat et des avoirs fournisseurs Toute
+   - ans nom de vendeur ni de déposant.  /  Origine des factures d’achat et des avoirs fournisseurs Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce d
+   - Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce du fournisseur manque  /  Charges Seulement les charges validées Toutes les charges, quel que so
+   - c /  2 520,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007751 /  01/11/2027 /  Client comptoir /  258,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007752 /  01/11/2027 /  Client com
+   - oir /  258,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007752 /  01/11/2027 /  Client comptoir /  49,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007753 /  01/11/2027 /  Client comp
+   - toir /  49,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007753 /  01/11/2027 /  Client comptoir /  397,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007754 /  01/11/2027 /  Client com
+   - oir /  397,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007754 /  01/11/2027 /  Client comptoir /  180,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007755 /  01/11/2027 /  Client com
+   - oir /  180,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007755 /  01/11/2027 /  Client comptoir /  15,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007756 /  01/11/2027 /  Client comp
+   - toir /  15,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007756 /  01/11/2027 /  Client comptoir /  218,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007757 /  01/11/2027 /  Client com
+   - oir /  218,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007757 /  01/11/2027 /  Client comptoir /  39,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007758 /  01/11/2027 /  Client comp
+   - toir /  39,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007758 /  01/11/2027 /  Client comptoir /  16,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007759 /  01/11/2027 /  Client comp
+   - toir /  16,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007759 /  01/11/2027 /  Client comptoir /  240,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007760 /  01/11/2027 /  Client com
+   - oir /  240,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007760 /  01/11/2027 /  Client comptoir /  2,61 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007761 /  01/11/2027 /  Client compt
+   - ptoir /  2,61 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007761 /  01/11/2027 /  Client comptoir /  198,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007762 /  01/11/2027 /  Client com
+   - oir /  198,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007762 /  01/11/2027 /  Client comptoir /  6,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007763 /  01/11/2027 /  Client compt
+   - ptoir /  6,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007763 /  01/11/2027 /  Client comptoir /  287,90 € /  Clôture du jour /  Nantes · Talensac /  Z-NTE-2027-0256 /  01/11/2027 /  — /  
+   - — /  1 912,41 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007764 /  02/11/2027 /  Client comptoir /  29,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007765 /  02/11/2027 /  Client comp
+   - toir /  29,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007765 /  02/11/2027 /  Client comptoir /  636,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007766 /  02/11/2027 /  Client com
+===== en-cours/images-module-14/E14.3-telecharger-etat-du-stock.html | etablissement/telecharger-les-documents | Jean P. Expert-comptable · Cabinet Voisin | Télécharger les documents | hits=32
+   - Télécharger les documents · état du stock  /  Télécharger les documents /  Période et documents /  Du Au  /  Ce mois /  Mois dernie
+   - sement : le jour d’émission d’une vente ou d’un avoir, la date de la facture du fournisseur d’un achat, la journée d’une clôture, le jour d’enregistrement d’un paiement. L
+   -  que la période touche, même en partie. /  Types de documents Ventes (factures et tickets) Avoirs des clients Factures d’achat Avoirs fournisseur Clôtures du jour (tick
+   - cuments Ventes (factures et tickets) Avoirs des clients Factures d’achat Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces)  /  État d
+   - ckets) Avoirs des clients Factures d’achat Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces)  /  État du stock à une date À la d
+   - s Factures d’achat Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces)  /  État du stock à une date À la date du Origine Toutes Ra
+   - lôtures du jour (tickets Z) Relevé des encaissements Charges (pièces)  /  État du stock à une date À la date du Origine Toutes Rachat Dépôt-vente  /  La valeur du stock 
+   -  stock à une date À la date du Origine Toutes Rachat Dépôt-vente  /  La valeur du stock à la date choisie, par établissement, sans nom de vendeur ni de déposant.  /  Ori
+   - ôt-vente  /  La valeur du stock à la date choisie, par établissement, sans nom de vendeur ni de déposant.  /  Origine des factures d’achat et des avoirs fournisseurs Toute
+   - ans nom de vendeur ni de déposant.  /  Origine des factures d’achat et des avoirs fournisseurs Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce d
+   - Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce du fournisseur manque  /  Charges Seulement les charges validées Toutes les charges, quel que so
+   - c /  2 520,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007751 /  01/11/2027 /  Client comptoir /  258,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007752 /  01/11/2027 /  Client com
+   - oir /  258,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007752 /  01/11/2027 /  Client comptoir /  49,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007753 /  01/11/2027 /  Client comp
+   - toir /  49,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007753 /  01/11/2027 /  Client comptoir /  397,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007754 /  01/11/2027 /  Client com
+   - oir /  397,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007754 /  01/11/2027 /  Client comptoir /  180,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007755 /  01/11/2027 /  Client com
+   - oir /  180,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007755 /  01/11/2027 /  Client comptoir /  15,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007756 /  01/11/2027 /  Client comp
+   - toir /  15,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007756 /  01/11/2027 /  Client comptoir /  218,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007757 /  01/11/2027 /  Client com
+   - oir /  218,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007757 /  01/11/2027 /  Client comptoir /  39,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007758 /  01/11/2027 /  Client comp
+   - toir /  39,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007758 /  01/11/2027 /  Client comptoir /  16,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007759 /  01/11/2027 /  Client comp
+   - toir /  16,80 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007759 /  01/11/2027 /  Client comptoir /  240,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007760 /  01/11/2027 /  Client com
+   - oir /  240,00 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007760 /  01/11/2027 /  Client comptoir /  2,61 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007761 /  01/11/2027 /  Client compt
+   - ptoir /  2,61 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007761 /  01/11/2027 /  Client comptoir /  198,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007762 /  01/11/2027 /  Client com
+   - oir /  198,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007762 /  01/11/2027 /  Client comptoir /  6,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007763 /  01/11/2027 /  Client compt
+   - ptoir /  6,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007763 /  01/11/2027 /  Client comptoir /  287,90 € /  Clôture du jour /  Nantes · Talensac /  Z-NTE-2027-0256 /  01/11/2027 /  — /  
+   - — /  1 912,41 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007764 /  02/11/2027 /  Client comptoir /  29,90 € /  Vente /  Nantes · Talensac /  TK-NTE-2027-007765 /  02/11/2027 /  Client comp
+===== en-cours/images-module-14/R14.4-aucun-dossier.html | etablissement/telecharger-les-documents | Sarah V. Membre du cabinet | Télécharger les documents | hits=7
+   - sement : le jour d’émission d’une vente ou d’un avoir, la date de la facture du fournisseur d’un achat, la journée d’une clôture, le jour d’enregistrement d’un paiement. L
+   -  que la période touche, même en partie. /  Types de documents Ventes (factures et tickets) Avoirs des clients Factures d’achat avec bons de rachat et contrats de dépôt,
+   - ures d’achat avec bons de rachat et contrats de dépôt, lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles d
+   - at et contrats de dépôt, lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles des mois que la période to
+   -  lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles des mois que la période touche  /  Origine des factu
+   - les des mois que la période touche  /  Origine des factures d’achat et des avoirs fournisseurs Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce d
+   - Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce du fournisseur manque Charges Seulement les charges validées Toutes les charges, quel que soit
+===== en-cours/images-module-14/R14.4-clients-du-membre.html | etablissement/telecharger-les-documents | Paul R. Membre du cabinet | Télécharger les documents | hits=26
+   - sement : le jour d’émission d’une vente ou d’un avoir, la date de la facture du fournisseur d’un achat, la journée d’une clôture, le jour d’enregistrement d’un paiement. L
+   -  que la période touche, même en partie. /  Types de documents Ventes (factures et tickets) Avoirs des clients Factures d’achat avec bons de rachat et contrats de dépôt,
+   - ures d’achat avec bons de rachat et contrats de dépôt, lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles d
+   - at et contrats de dépôt, lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles des mois que la période to
+   -  lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles des mois que la période touche  /  Origine des factu
+   - les des mois que la période touche  /  Origine des factures d’achat et des avoirs fournisseurs Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce d
+   - Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce du fournisseur manque Charges Seulement les charges validées Toutes les charges, quel que soit
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007736 /  01/11/2027 /  Client comptoir /  6,90 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007737 /  01/11/2027 /  C
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007737 /  01/11/2027 /  Client comptoir /  39,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007738 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007738 /  01/11/2027 /  Client comptoir /  59,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007739 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007739 /  01/11/2027 /  Client comptoir /  39,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007740 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007740 /  01/11/2027 /  Client comptoir /  99,60 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007741 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007741 /  01/11/2027 /  Client comptoir /  89,60 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007742 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007742 /  01/11/2027 /  Client comptoir /  487,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007743 /  01/11/2027 / 
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007743 /  01/11/2027 /  Client comptoir /  29,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007744 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007744 /  01/11/2027 /  Client comptoir /  497,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007745 /  01/11/2027 / 
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007745 /  01/11/2027 /  Client comptoir /  89,60 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007746 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007746 /  01/11/2027 /  Client comptoir /  483,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007747 /  01/11/2027 / 
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007747 /  01/11/2027 /  Client comptoir /  458,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008929 /  01/11/2027 /  Client
+   -  458,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008929 /  01/11/2027 /  Client comptoir /  79,80 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008930 /  01/11/2027 /  Client 
+   -  /  79,80 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008930 /  01/11/2027 /  Client comptoir /  69,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008931 /  01/11/2027 /  Client 
+   -  /  69,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008931 /  01/11/2027 /  Client comptoir /  6,90 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008932 /  01/11/2027 /  Client c
+   - r /  6,90 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008932 /  01/11/2027 /  Client comptoir /  204,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008933 /  01/11/2027 /  Client
+   -  204,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008933 /  01/11/2027 /  Client comptoir /  108,90 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008934 /  01/11/2027 /  Client
+   -  108,90 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008934 /  01/11/2027 /  Client comptoir /  91,41 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008935 /  01/11/2027 /  Client 
+===== en-cours/images-module-14/R14.4-telechargement-pret-et-expire.html | etablissement/telecharger-les-documents | Paul R. Membre du cabinet | Vos téléchargements | hits=1
+   - 03/12/2027  /  En préparation  /  Préparation en cours…  /  Troc Multimédia · état du stock au 30/11/2027 Demandé le 24/11/2027  /  Prêt Expire le 01/12/2027  /  Télécharger  / 
+===== en-cours/images-module-14/R14.4-telecharger-les-documents.html | etablissement/telecharger-les-documents | Claire D. Propriétaire du cabinet | Télécharger les documents | hits=30
+   - sement : le jour d’émission d’une vente ou d’un avoir, la date de la facture du fournisseur d’un achat, la journée d’une clôture, le jour d’enregistrement d’un paiement. L
+   -  que la période touche, même en partie. /  Types de documents Ventes (factures et tickets) Avoirs des clients Factures d’achat avec bons de rachat et contrats de dépôt,
+   - ures d’achat avec bons de rachat et contrats de dépôt, lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles d
+   - at et contrats de dépôt, lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles des mois que la période to
+   -  lus avec la pièce Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) celles des mois que la période touche  /  État du stock à u
+   -  encaissements Charges (pièces) celles des mois que la période touche  /  État du stock à une date La valeur du stock des objets d’occasion et des produits suivis, à l
+   - ) celles des mois que la période touche  /  État du stock à une date La valeur du stock des objets d’occasion et des produits suivis, à la date choisie, par établissem
+   - uche  /  État du stock à une date La valeur du stock des objets d’occasion et des produits suivis, à la date choisie, par établissement. À la date du Un jour, jamais dan
+   - Un jour, jamais dans le futur. Origine Toutes /  Rachat /  Dépôt-vente /  Sans nom de vendeur ni de déposant : le nom ne se lit qu’avec sa pièce, dans « Ventes et achats ». 
+   -  pièce, dans « Ventes et achats ».  /  Origine des factures d’achat et des avoirs fournisseurs Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce d
+   - Toutes Saisie manuelle Reçues automatiquement  /  Seulement ceux dont la pièce du fournisseur manque Charges Seulement les charges validées Toutes les charges, quel que soit
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007736 /  01/11/2027 /  Client comptoir /  6,90 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007737 /  01/11/2027 /  C
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007737 /  01/11/2027 /  Client comptoir /  39,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007738 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007738 /  01/11/2027 /  Client comptoir /  59,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007739 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007739 /  01/11/2027 /  Client comptoir /  39,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007740 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007740 /  01/11/2027 /  Client comptoir /  99,60 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007741 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007741 /  01/11/2027 /  Client comptoir /  89,60 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007742 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007742 /  01/11/2027 /  Client comptoir /  487,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007743 /  01/11/2027 / 
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007743 /  01/11/2027 /  Client comptoir /  29,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007744 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007744 /  01/11/2027 /  Client comptoir /  497,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007745 /  01/11/2027 / 
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007745 /  01/11/2027 /  Client comptoir /  89,60 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007746 /  01/11/2027 /  
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007746 /  01/11/2027 /  Client comptoir /  483,80 € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007747 /  01/11/2027 / 
+   -  € /  Vente /  Montreuil · Croix-de-Chavaux /  TK-MTR-2027-007747 /  01/11/2027 /  Client comptoir /  458,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008929 /  01/11/2027 /  Client
+   -  458,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008929 /  01/11/2027 /  Client comptoir /  79,80 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008930 /  01/11/2027 /  Client 
+   -  /  79,80 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008930 /  01/11/2027 /  Client comptoir /  69,00 € /  Vente /  Paris 11e · Oberkampf /  TK-PAR-2027-008931 /  01/11/2027 /  Client 
+===== en-cours/images-module-22/R22.1-menu-du-cabinet-api-et-webhooks.html | retirée | Claire D. Propriétaire du cabinet | Accueil | hits=7
+   -  cabinet : « API et webhooks »  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 44 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+===== en-cours/images-module-22/R22.1-page-api-et-webhooks-du-cabinet.html | retirée | Claire D. Propriétaire du cabinet | API et webhooks | hits=1
+   - binet Exemple · siège /  Claire D.  /  18/02/2028  /  02/12/2027 à 18:44  /  Actif  /  La caisse ne passe pas par l’API. Un logiciel qui enregistre lui-même les paiements de vo
+===== en-cours/images-module-24/N24.1-abonnement-cabinet-espace-du-cabinet.html | societe/abonnement | Claire D. Propriétaire du cabinet | Abonnement | hits=3
+   - 66,00 € /  TVA /  13,20 € /  Total TTC prévu /  79,20 € /  Moyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en ga
+   - oyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. /  Prélèvement SEPA IBAN •••
+   - mandat (RUM) PLQ-CE-000398  /  Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif)  /  Changer  /  Prochaine facture /  Elle part le 1er du mois, vaut noti
+===== en-cours/images-module-24/N24.1-abonnement-cabinet.html | societe/abonnement | Claire D. Propriétaire du cabinet | Abonnement | hits=3
+   - 6,00 € /  TVA /  17,20 € /  Total TTC prévu /  103,20 € /  Moyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en ga
+   - oyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. /  Prélèvement SEPA IBAN •••
+   - mandat (RUM) PLQ-CE-000398  /  Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif)  /  Changer  /  Prochaine facture /  Elle part le 1er du mois, vaut noti
+===== en-cours/images-module-24/N24.1-fenetre-passer-annee-cabinet-exemple-apres.html | societe/abonnement | Claire D. Propriétaire du cabinet | Abonnement | hits=3
+   - 6,00 € /  TVA /  17,20 € /  Total TTC prévu /  103,20 € /  Moyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en ga
+   - oyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. /  Prélèvement SEPA IBAN •••
+   - mandat (RUM) PLQ-CE-000398  /  Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif)  /  Changer  /  Prochaine facture /  Elle part le 1er du mois, vaut noti
+===== en-cours/images-module-24/N24.1-fenetre-passer-annee-cabinet-exemple.html | societe/abonnement | Claire D. Propriétaire du cabinet | Abonnement | hits=3
+   - 6,00 € /  TVA /  17,20 € /  Total TTC prévu /  103,20 € /  Moyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en ga
+   - oyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. /  Prélèvement SEPA IBAN •••
+   - mandat (RUM) PLQ-CE-000398  /  Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif)  /  Changer  /  Prochaine facture /  Elle part le 1er du mois, vaut noti
+===== en-cours/images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres.html | societe/abonnement | Claire D. Propriétaire du cabinet | Abonnement | hits=3
+   - 6,00 € /  TVA /  17,20 € /  Total TTC prévu /  103,20 € /  Moyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en ga
+   - oyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. /  Prélèvement SEPA IBAN •••
+   - mandat (RUM) PLQ-CE-000398  /  Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif)  /  Changer  /  Prochaine facture /  Elle part le 1er du mois, vaut noti
+===== en-cours/images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html | societe/abonnement | Claire D. Propriétaire du cabinet | Abonnement | hits=3
+   - 6,00 € /  TVA /  17,20 € /  Total TTC prévu /  103,20 € /  Moyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en ga
+   - oyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. /  Prélèvement SEPA IBAN •••
+   - mandat (RUM) PLQ-CE-000398  /  Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif)  /  Changer  /  Prochaine facture /  Elle part le 1er du mois, vaut noti
+===== en-cours/images-module-24/N24.1-onglet-factures-piliqi-cabinet-exemple.html | societe/abonnement | Claire D. Propriétaire du cabinet | Factures de PILIQI | hits=0
+===== en-cours/images-module-24/N24.2-fenetre-changer-moyen-paiement-cabinet-exemple.html | societe/abonnement | Claire D. Propriétaire du cabinet | Accueil | hits=10
+   - e paiement du cabinet · PILIQI  /  Accueil /  Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027 /  Cabinet actif Nouveau dossier  /  À faire 45 8 urgentes  /  Pièc
+   - 27 à 17:42 Ouvrir les échanges  /  0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges  /  0427 1 deman
+   - . Morel le 29/11/2027 Ouvrir les échanges  /  0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges  /  0702 1 fil non lu 
+   -  de la vigilance en part. Noter la date  /  0655 Comptabilité tenue dans PILIQI : inventaire de fin d’exercice Exercice 2027 · décembre Ouvrir  /  Mes signatures /  2 lettres d
+   - de) Avis dans l’espace professionnel · prélèvement à l’échéance Dans 12 jours  /  Activité récente /  CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour si
+   - : acceptée par la DGFiP 0512 16/11 à 10:20  /  IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20  /  Vos clients /  9 dossiers  /  Tous 9  /  L
+   - ossier /  SIREN /  État de la société /  Fin d’exercice /  Établissements /  Factures à encaisser /  Charges /  Lié depuis /  Mon rôle /  0427 SAS Atelier Morel  /  001 122 332  /  Active 
+   -  payer ? /  Prélèvement SEPA Vous signez un mandat sur la page de Prestataire d’encaissement (fictif). Chaque facture vous est envoyée le 1er et prélevée le 15. Carte V
+   - t prélevée le 15. Carte Votre carte s’enregistre sur la page de Prestataire d’encaissement (fictif) ; PILIQI n’en garde que les quatre derniers chiffres. Code de votr
+   - nt avec le code à 6 chiffres. /  Annuler Continuer sur la page de Prestataire d’encaissement (fictif)
+===== en-cours/images-module-25/N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie.html | societe/assistance | Claire D. Propriétaire du cabinet | Assistance de PILIQI | hits=0
+===== en-cours/images-module-25/N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin.html | societe/assistance | Claire D. Propriétaire du cabinet | Assistance de PILIQI | hits=0
+===== en-cours/images-module-21/N21.1-donnees-personnelles-cabinet.html | societe/donnees-personnelles | Claire D. Propriétaire du cabinet | Données personnelles | hits=0
+===== en-cours/images-module-21/N21.1-fenetre-noter-demande-espace-cabinet-apres.html | societe/donnees-personnelles | Claire D. Propriétaire du cabinet | Données personnelles | hits=0
+===== en-cours/images-module-21/N21.1-fenetre-noter-demande-espace-cabinet.html | societe/donnees-personnelles | Claire D. Propriétaire du cabinet | Données personnelles | hits=1
+   - 7 /  Le jour où la société a reçu la demande.  /  Par quel canal E-mail Courrier Au comptoir Transmise par PILIQI  /  À répondre au plus tard le 02/01/2028. Une prolongation 
+===== en-cours/images-module-22/C21b.3-donnees-personnelles-du-cabinet-conservation.html | societe/donnees-personnelles | Claire D. Propriétaire du cabinet | Données personnelles | hits=0
+===== en-cours/images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres.html | societe/formules-et-fonctions | Claire D. Propriétaire du cabinet | Abonnement | hits=3
+   - 8,00 € /  TVA /  17,60 € /  Total TTC prévu /  105,60 € /  Moyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en ga
+   - oyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. /  Prélèvement SEPA IBAN •••
+   - mandat (RUM) PLQ-CE-000398  /  Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif)  /  Changer  /  Prochaine facture /  Elle part le 1er du mois, vaut noti
+===== en-cours/images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html | societe/formules-et-fonctions | Claire D. Propriétaire du cabinet | Abonnement | hits=8
+   - 6,00 € /  TVA /  17,20 € /  Total TTC prévu /  103,20 € /  Moyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en ga
+   - oyen de paiement /  L’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références. /  Prélèvement SEPA IBAN •••
+   - mandat (RUM) PLQ-CE-000398  /  Signé le 04/01/2027 sur la page de Prestataire d’encaissement (fictif)  /  Changer  /  Prochaine facture /  Elle part le 1er du mois, vaut noti
+   -  hausse prend effet le jour même. /  Simple 13 € HT Tout ce qu’a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements.
+   - end effet le jour même. /  Simple 13 € HT Tout ce qu’a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements. 1 compte 
+   - me. /  Simple 13 € HT Tout ce qu’a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements. 1 compte compris. Essentiell
+   - lissements. 1 compte compris. Essentielle 25 € HT 2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptation et signature en ligne. Étendue 4
+   -  30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis. /  Dès aujourd’hui : 88,00 € HT par mois (105,60 € TTC), au lieu de 86,00 € HT. / 
+===== en-cours/images-module-13/N13.2-page-identite-cabinet-vue-lg-garnier.html | societe/identite | L. Garnier Membre du cabinet | Identité du cabinet | hits=3
+   - .  /  Identité légale /  SIREN Choisi à l’inscription, il ne change jamais. /  Type d’activité Choisi à l’inscription, il ne change jamais. /  Raison sociale  /  Forme juridique
+   - net. Seul le propriétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQ
+   - riétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQI, au répertoire 
+===== en-cours/images-module-13/N13.2-page-identite-cabinet-vue-sv-sarah-v.html | societe/identite | Sarah V. Membre du cabinet | Identité du cabinet | hits=3
+   - .  /  Identité légale /  SIREN Choisi à l’inscription, il ne change jamais. /  Type d’activité Choisi à l’inscription, il ne change jamais. /  Raison sociale  /  Forme juridique
+   - net. Seul le propriétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQ
+   - riétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQI, au répertoire 
+===== en-cours/images-module-13/N13.3-page-identite-cabinet-vue-ib-ines-b.html | societe/identite | Inès B. Membre du cabinet | Identité du cabinet | hits=3
+   - .  /  Identité légale /  SIREN Choisi à l’inscription, il ne change jamais. /  Type d’activité Choisi à l’inscription, il ne change jamais. /  Raison sociale  /  Forme juridique
+   - net. Seul le propriétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQ
+   - riétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQI, au répertoire 
+===== en-cours/images-module-13/R13.5-identite-du-cabinet-membre.html | societe/identite | Paul R. Membre du cabinet | Identité du cabinet | hits=3
+   - .  /  Identité légale /  SIREN Choisi à l’inscription, il ne change jamais. /  Type d’activité Choisi à l’inscription, il ne change jamais. /  Raison sociale  /  Forme juridique
+   - net. Seul le propriétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQ
+   - riétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQI, au répertoire 
+===== en-cours/images-module-13/R13.5-identite-du-cabinet.html | societe/identite | Claire D. Propriétaire du cabinet | Identité du cabinet | hits=3
+   - 9  /  Identité légale /  SIREN Choisi à l’inscription, il ne change jamais. /  Type d’activité Choisi à l’inscription, il ne change jamais. /  Raison sociale  /  Forme juridique
+   - net. Seul le propriétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQ
+   - riétaire le déclare. /  Voir la vérification du cabinet  /  Code d’activité /  Code d’activité 69.20Z NAF rév. 2  /  Contrôle Contrôlé le 26/12/2026 par PILIQI, au répertoire 
+===== en-cours/images-module-14/E14.4-identite-en-lecture-seule.html | societe/identite | Jean P. Expert-comptable · Cabinet Voisin | Identité de la société | hits=7
+   - st lue ici. /  Identité de la société /  Identité légale /  Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type
+   - tité de la société /  Identité légale /  Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type d’activité Entrep
+   - actures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type d’activité Entreprise /  Choisi à l’inscription, il ne change jamais.  /  Raison sociale Form
+   - rance professionnelle /  Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette me
+   - elle /  Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque 
+   - s et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionn
+   - i impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionnelle, notamment la garantie décennale des trava
+===== en-cours/images-module-1d/images-module-26b-F14.11b-identite-type-d-activite.html | societe/identite | Jean P. Expert-comptable · Cabinet Voisin | Identité de la société | hits=7
+   - st lue ici. /  Identité de la société /  Identité légale /  Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type
+   - tité de la société /  Identité légale /  Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type d’activité Entrep
+   - actures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type d’activité Entreprise /  Choisi à l’inscription, il ne change jamais.  /  Raison sociale Form
+   - rance professionnelle /  Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette me
+   - elle /  Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque 
+   - s et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionn
+   - i impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionnelle, notamment la garantie décennale des trava
+===== en-cours/images-module-26b/F14.11b-identite-type-d-activite.html | societe/identite | Jean P. Expert-comptable · Cabinet Voisin | Identité de la société | hits=7
+   - st lue ici. /  Identité de la société /  Identité légale /  Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type
+   - tité de la société /  Identité légale /  Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type d’activité Entrep
+   - actures, tickets et avoirs de tous vos établissements. /  SIREN 006679310 /  Type d’activité Entreprise /  Choisi à l’inscription, il ne change jamais.  /  Raison sociale Form
+   - rance professionnelle /  Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette me
+   - elle /  Facultative. Renseignée, elle s’imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque 
+   - s et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionn
+   - i impose cette mention, sur chaque devis et chaque facture, aux artisans dont l’activité exige une assurance professionnelle, notamment la garantie décennale des trava
+===== en-cours/images-module-13/R13.6-journal-d-audit-periode-vide.html | societe/journal-d-audit | Claire D. Propriétaire du cabinet | Journal d’audit | hits=0
+===== en-cours/images-module-13/R13.6-journal-d-audit.html | societe/journal-d-audit | Claire D. Propriétaire du cabinet | Journal d’audit | hits=1
+   - ficher  /  26/12/2026 09:58  /  Vérification  /  PILIQI, au répertoire Sirene /  Code d’activité du cabinet contrôlé  /  Cabinet Exemple · 69.20Z /  Afficher  /  Affichage de 1 à 16
+===== en-cours/images-module-25/R25.1-journal-du-cabinet-actes-de-l-editeur.html | societe/journal-d-audit | Claire D. Propriétaire du cabinet | Journal d’audit | hits=2
+   - ie Qui Quoi Sur quoi  /  03/12/2027 08:30 /  Accès de l’éditeur  /  L’éditeur /  Code d’activité du cabinet contrôlé /  Cabinet Exemple · 69.20Z /  01/12/2027 09:10 /  Accès de l’éd
+   - ficher  /  26/12/2026 09:58  /  Vérification  /  PILIQI, au répertoire Sirene /  Code d’activité du cabinet contrôlé  /  Cabinet Exemple · 69.20Z /  Afficher  /  Affichage de 1 à 16

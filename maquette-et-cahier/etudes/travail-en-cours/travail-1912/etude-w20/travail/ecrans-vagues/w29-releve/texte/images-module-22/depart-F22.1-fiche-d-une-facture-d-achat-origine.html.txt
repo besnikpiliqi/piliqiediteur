@@ -1,0 +1,107 @@
+Facture d'achat
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000087
+Facture d'achat ACH-MTR-2027-000087
+Créer un avoir fournisseur
+Facture d'achat
+Numéro
+ACH-MTR-2027-000087
+Statut
+Validée
+Source
+Récupérée automatiquement (API)
+Fournisseur
+Accessoires Pro Distribution
+N° de facture du fournisseur
+EI-92276
+Date de la facture du fournisseur
+01/11/2027
+Validée le
+03/11/2027
+Pièce du fournisseur
+Reçue avec la facture électronique
+Saisie par
+H. Perrin
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Actions
+CHG-USBC20
+Chargeur USB-C 20 W
+14
+12,87 €
+20 %
+180,18 €
+Retourner ce produit
+CAB-USBC1
+Câble USB-C 1 m
+11
+5,48 €
+20 %
+60,28 €
+Retourner ce produit
+ECO-BT
+Écouteurs Bluetooth
+12
+20,62 €
+20 %
+247,44 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+487,90 €
+97,59 €
+Totaux
+Total HT
+487,90 €
+Total TVA
+97,59 €
+Total TTC
+585,49 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+585,49 €

@@ -1,0 +1,65 @@
+Caisse · vente abandonnée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Caisse · après l'abandon d'une vente : le panier du restaurant est vidé (plus aucune ligne, total à payer 0,00 €, « Encaisser » éteint) et un bandeau dit que l'abandon est inscrit au journal des événements (caisse-et-clotures.md l. 87).
+Ajout · bandeau de réussite : « Vente abandonnée » ; l'abandon d'une vente s'inscrit au journal des événements, jamais un simple geste d'écran (caisse-et-clotures.md l. 87).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LY Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Vente abandonnée : le panier est vidé, rien n'est encaissé. L'abandon est inscrit au journal des événements.
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Mode de la vente
+Sur place
+À emporter
+Le mode de la vente s'applique à chacune de ses lignes et leur donne leur taux.
+Aucun article. Scannez un code-barres, ou cliquez sur « Ajouter un produit » ou « Ajouter un service ».
+Ajouter un produit
+Ajouter un service
+Règlement
+Total à payer 0,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser

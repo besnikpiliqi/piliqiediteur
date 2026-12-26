@@ -1,0 +1,4 @@
+partie 26b : 40 pages (0 retirées écartées), 2057 éléments dont 0 notes ignorées
+  décidés mécaniquement : 960 (47 %) ; à décider : 1097 (53 %) en 134 gestes distincts
+  par règle : {"5": 236, "3": 649, "4": 10, "2": 17, "7": 47, "6": 1}
+  1.3 s

@@ -1,0 +1,29 @@
+Dossiers · membre sans rôle · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Dossiers · membre sans rôle : la liste « Dossiers » de L. Garnier, vide : il n'a aucun rôle dans un dossier (equipe-du-cabinet.md l. 47 et l. 48).
+Ajout · « Vous n'avez aucun rôle dans un dossier. Vous ne voyez aucun dossier. Le propriétaire du cabinet vous en confie un en composant son équipe. » : un membre ne voit que les dossiers où il a un rôle (equipe-du-cabinet.md l. 47 et l. 48).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+LG L. Garnier Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers
+0 dossier dont vous faites partie de l'équipe.
+Mes dossiers
+0 dossier
+Vous n'avez aucun rôle dans un dossier.
+Vous ne voyez aucun dossier. Le propriétaire du cabinet vous en confie un en composant son équipe.

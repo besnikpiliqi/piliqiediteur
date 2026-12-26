@@ -1,0 +1,73 @@
+Rémunérations · vue par l'expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Rémunérations » (N18.5) vue par Jean P., expert-comptable déclaré par Troc Multimédia, sous le partage « paie ».
+Ajout · « Rémunérations » s'ouvre à l'expert-comptable déclaré sous le partage « paie », comme au propriétaire : tuiles, pièces par mois, DSN et leurs états (D1 ; cabinets.md l. 107).
+Ajout · « Déposer les pièces du mois » et « Noter le dépôt de la DSN » : ses dépôts disent « Déposé par Jean P., expert-comptable déclaré » (D1 ; missions-du-cabinet.md l. 21).
+Ajout · la ligne « Rémunérations » du menu de l'expert-comptable déclaré, qui n'avait que « Paie » (Q17.2 a de l'étude 17 ; cabinets.md l. 107).
+Parité · mêmes données et mêmes gestes que le cabinet lié sur la même société (cabinets.md l. 15).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Échanges
+Factures reçues
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Rémunérations
+2 salariés · paie confiée à un prestataire, comptabilisée chaque mois par le cabinet.
+Salaires bruts de novembre
+4 300 €
+Cotisations patronales
+817 €
+Net versé aux salariés
+3 281 €
+Prélèvement à la source
+73 €
+Reversé avec la DSN
+Ce que coûte la paie
+Salaires bruts 4 300,00 €
++ Cotisations patronales 817,00 €
+= Coût total pour la société 5 117,00 €
+Déclarations sociales
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours
+La DSN est déposée par votre prestataire de paie ; le cabinet contrôle et comptabilise le journal de paie.
+Pièces de paie de novembre
+Déposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet : le journal de paie, les bulletins PDF et le fichier de la DSN.
+Salarié
+Brut
+Cotisations salariales
+Prélèvement à la source
+Net versé
+Hugo B. Vendeur · CDI
+2 200,00 €
+484,00 €
+40,00 €
+1 676,00 €
+Lucie D. Technicienne · CDI
+2 100,00 €
+462,00 €
+33,00 €
+1 605,00 €
+Total
+4 300,00 €
+946,00 €
+73,00 €
+3 281,00 €
+Les montants sont repris du journal de paie : PILIQI ne calcule aucun bulletin.
+DSN de novembre
+À déposer avant le 15/12/2027
+Cotisations patronales, salariales et prélèvement à la source 1 836,00 €
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Noter le dépôt de la DSN
+Votre accès
+Sous le partage « paie » : vous lisez la paie des seuls établissements de votre déclaration (1 sur 1) et vous y déposez les pièces et notez les DSN, comme le cabinet lié. À la fin de la déclaration, ce que vous avez déposé ou noté reste à la société et cette page se ferme.

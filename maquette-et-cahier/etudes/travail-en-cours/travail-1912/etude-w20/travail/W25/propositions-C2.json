@@ -1,0 +1,804 @@
+[
+{
+"partie": "2",
+"page": "X1-inscription-close",
+"index": 0,
+"libelle": "JL J. Lambert Inscription close · SARL Garage Lambert",
+"decision": "a_dessiner",
+"ecran": "Menu du compte ouvert, vu par J. Lambert dont l’inscription est close : trois entrées seulement, « Télécharger mes données », « Votre profil » et « Déconnexion ».",
+"raison": "Le bouton d’en-tête ouvre le menu du compte ; aucune page ne montre ce menu pour ce compte (la page du menu d’un propriétaire de société en montre un autre, avec toutes ses entrées) : un compte d’une inscription close n’en a que trois (inscription-et-verification.md l. 50)."
+},
+{
+"partie": "2",
+"page": "X1-inscription-close",
+"index": 1,
+"libelle": "Télécharger mes données",
+"decision": "hors",
+"cible_hors": "2b:P16-profil-telecharger-mes-donnees",
+"au_plus_proche": true,
+"raison": "« Télécharger mes données » ouvre l’écran du téléchargement des données du compte ; la page P16 de la partie 2b le montre pour un propriétaire de société, du même côté (inscription-et-verification.md l. 50 ; connexion-et-securite.md l. 59)."
+},
+{
+"partie": "2",
+"page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+"index": 28,
+"libelle": "Terminer",
+"decision": "a_dessiner",
+"ecran": "Profil de S. Marchetti, expert-comptable déclaré de SAS Maison Ferrand, après « Terminer » : la double authentification est en service, les codes de secours sont gardés et la fenêtre des codes est fermée.",
+"raison": "« Terminer » clôt la mise en service (un lot de codes n’est en service qu’après « Terminer », connexion-et-securite.md l. 37) et rend le profil avec la double authentification en service ; aucune page de ce compte ni d’un compte du même côté ne montre cet état (la page P7 est celle d’un propriétaire de société, de l’autre côté)."
+},
+{
+"partie": "04",
+"page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+"index": 27,
+"libelle": "Comptes",
+"decision": "hors",
+"cible_hors": "21:E21.2-101-comptes-colonne-paie",
+"au_plus_proche": false,
+"raison": "Le fil d’Ariane « Comptes » de la fiche d’un administrateur revient à la liste des comptes du propriétaire S. Haddad, que montre la page E21.2-101 (même compte, liste « Comptes »)."
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 1,
+"libelle": "Cabinets d’expertise comptable",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP6 : SP6-cabinets.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 3,
+"libelle": "P PILIQI",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP1 : SP1-accueil.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 4,
+"libelle": "Ce que fait PILIQI",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP2 : SP2-ce-que-fait-piliqi.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 5,
+"libelle": "Pour votre activité",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP5 : SP5-pour-votre-activite.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 6,
+"libelle": "Facture électronique",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP3 : SP3-facture-electronique.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 7,
+"libelle": "Caisse sécurisée",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP4 : SP4-caisse-securisee.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 8,
+"libelle": "Abonnements",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP8 : SP8-abonnements.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 10,
+"libelle": "Essayer la démonstration",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP11 : SP11-demonstration.html) ; le lien ouvre la démonstration publique, que présente cette page"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 12,
+"libelle": "Ce que fait PILIQI",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP2 : SP2-ce-que-fait-piliqi.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 13,
+"libelle": "Pour votre activité",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP5 : SP5-pour-votre-activite.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 14,
+"libelle": "Facture électronique",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP3 : SP3-facture-electronique.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 15,
+"libelle": "Caisse sécurisée",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP4 : SP4-caisse-securisee.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 16,
+"libelle": "Abonnements",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP8 : SP8-abonnements.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 17,
+"libelle": "Cabinets d’expertise comptable",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP6 : SP6-cabinets.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 20,
+"libelle": "Aide",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP14 : SP14-aide.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 21,
+"libelle": "Écrire à l’éditeur",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP10 : SP10-aide-et-contact.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 22,
+"libelle": "Toute l’aide",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP14 : SP14-aide.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 23,
+"libelle": "P PILIQI",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP1 : SP1-accueil.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 25,
+"libelle": "Sécurité et données",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP7 : SP7-securite-et-donnees.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 26,
+"libelle": "Avec votre comptable",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP13 : SP13-avec-votre-comptable.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 27,
+"libelle": "Commencer",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP9 : SP9-commencer.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 28,
+"libelle": "Aide et contact",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP10 : SP10-aide-et-contact.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 29,
+"libelle": "Démonstration",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP11 : SP11-demonstration.html)"
+},
+{
+"partie": "06",
+"page": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+"index": 30,
+"libelle": "État du service",
+"decision": "sans_effet",
+"raison": "lien du site public, hors de la maquette cliquable (page SP12 : SP12-etat-du-service.html)"
+},
+{
+"partie": "06",
+"page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+"index": 4,
+"libelle": "LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN",
+"decision": "affichage",
+"raison": "La carte de l’établissement en tête du menu ouvre le tableau de bord de Lyon 3e, que la page montre déjà : même geste que l’entrée « Tableau de bord » (tableau-de-bord.md l. 16 et l. 25)."
+},
+{
+"partie": "06",
+"page": "N6.14-modele-repete",
+"index": 34,
+"libelle": "Suspendre",
+"decision": "a_dessiner",
+"ecran": "Fiche du modèle répété de SAS Nettoyage Pro Est après « Suspendre » : pastille « Suspendu » à la place de « Actif », « Reprendre » à la place de « Suspendre », aucun brouillon préparé à la prochaine date, « Arrêter » toujours proposé.",
+"raison": "Un modèle répété se suspend, reprend ou s’arrête et ne se supprime jamais (documents-de-vente.md l. 118) ; les pages N6.13 et N6.14 ne montrent que des modèles actifs ou « À revoir », jamais un modèle suspendu."
+},
+{
+"partie": "06",
+"page": "N6.14-modele-repete",
+"index": 35,
+"libelle": "Arrêter",
+"decision": "a_dessiner",
+"ecran": "Fenêtre de confirmation « Arrêter ce modèle répété ? » (il ne prépare plus aucun brouillon, il ne se supprime jamais), puis la fiche du modèle de SAS Nettoyage Pro Est à l’état « Arrêté », sans « Suspendre » ni « Arrêter ».",
+"raison": "Un modèle répété s’arrête et ne se supprime jamais (documents-de-vente.md l. 118) ; aucune page ne montre la confirmation de l’arrêt ni le modèle arrêté."
+},
+{
+"partie": "06",
+"page": "N6.16-remise-de-fidelite-proposee",
+"index": 36,
+"libelle": "Lucas Bernard",
+"decision": "affichage",
+"raison": "Le nom du client choisi est le bouton de la liste des clients de la caisse (liste déroulante avec « Chercher un client » et « Nouveau client », déjà dans la page) : il change seulement l’affichage."
+},
+{
+"partie": "06",
+"page": "N6.16-remise-de-fidelite-proposee",
+"index": 47,
+"libelle": "Appliquer 5 %",
+"decision": "a_dessiner",
+"ecran": "Caisse de Montreuil après « Appliquer 5 % » : la remise de fidélité −2,99 € s’inscrit au ticket de Lucas Bernard (ligne « Fidélité »), le total à payer passe à 56,81 € et le bandeau de proposition disparaît.",
+"raison": "« Appliquer 5 % » inscrit la remise de fidélité sur le total, marquée « Fidélité » (catalogue.md l. 83) ; aucune page de la caisse ne montre le ticket avec la remise appliquée (N6.16 montre la proposition, « sous le seuil » et le refus)."
+},
+{
+"partie": "06",
+"page": "N6.16-remise-de-fidelite-proposee-sous-le-seuil",
+"index": 36,
+"libelle": "Inès Garnier",
+"decision": "affichage",
+"raison": "Le nom du client choisi est le bouton de la liste des clients de la caisse (liste déroulante avec « Chercher un client » et « Nouveau client », déjà dans la page) : il change seulement l’affichage."
+},
+{
+"partie": "06",
+"page": "N6.16-remise-de-fidelite-proposee-vendeur",
+"index": 15,
+"libelle": "Lucas Bernard",
+"decision": "affichage",
+"raison": "Le nom du client choisi est le bouton de la liste des clients de la caisse (liste déroulante avec « Chercher un client » et « Nouveau client », déjà dans la page) : il change seulement l’affichage."
+},
+{
+"partie": "09",
+"page": "F9.4-dossier-du-cabinet-date-de-l-obligation",
+"index": 39,
+"libelle": "Vérifier l’identité",
+"decision": "a_dessiner",
+"ecran": "Fenêtre « Identification du client » du dossier 0719 (SARL Boulangerie des Quais), ouverte par « Vérifier l’identité » : pièce d’identité du dirigeant, bénéficiaire effectif, niveau de risque, décision d’accepter la mission, avant la lettre de mission.",
+"raison": "Étape 1 de « Mise en place du dossier » : le signataire tient l’identification du client et son niveau de risque avant la lettre de mission (equipe-du-cabinet.md l. 30) ; la seule page de vigilance de Claire D. (N18.2) est la revue annuelle du dossier 0427, un autre geste et un autre état."
+},
+{
+"partie": "09",
+"page": "F9.4-dossier-du-cabinet-date-de-l-obligation",
+"index": 42,
+"libelle": "Passer les écritures de création",
+"decision": "a_dessiner",
+"ecran": "Écritures de création du dossier 0719 proposées au cabinet (bilan d’ouverture : apport du capital, frais de constitution, compte courant du dirigeant), avec « Passer les écritures » et le résultat.",
+"raison": "Étape 3 « Bilan d’ouverture » de la mise en place : les écritures de création sont proposées au cabinet ; aucune page de Claire D. ni d’un compte du cabinet ne montre ce bilan d’ouverture d’un nouveau dossier."
+},
+{
+"partie": "09-exemples",
+"page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+"index": 30,
+"libelle": "L’inviter à créer son espace",
+"decision": "hors",
+"cible_hors": "13:E13.2-inviter-votre-expert-comptable",
+"au_plus_proche": true,
+"raison": "« L’inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour le propriétaire de SARL Troc Multimédia, du même côté que S. Haddad (cabinets.md l. 73)."
+},
+{
+"partie": "24",
+"page": "N24.10-changer-votre-formule-formule-propre",
+"index": 27,
+"libelle": "Demander un devis",
+"decision": "sans_effet",
+"raison": "« Demander un devis » ouvre « Écrire à l’éditeur » : la messagerie de l’appareil, avec le sujet « Devis pour plus de 510 factures par mois », sans écran de PILIQI (abonnements-formules.md l. 34 ; ecrans.md l. 76)."
+},
+{
+"partie": "25",
+"page": "N25.11-ouverte-cadre-rouge",
+"index": 5,
+"libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+"decision": "sans_effet",
+"raison": "La carte de la société lue, en tête du menu, ne mène à aucune page : l’espace lu ne montre que la comptabilité, les charges, la TVA, l’équipe et les réglages, jamais un tableau de bord ni un accueil (administration-de-l-editeur.md l. 42)."
+},
+{
+"partie": "25",
+"page": "N25.11-ouverte-cadre-rouge",
+"index": 7,
+"libelle": "Charges",
+"decision": "a_dessiner",
+"ecran": "Page « Charges » dans le cadre rouge, vue par l’Opérateur B : Charges de SAS Mobile Express lues en lecture seule sous le bandeau « Lecture seule de l’éditeur », sans aucun bouton d’écriture, ni e-mail, ni téléchargement.",
+"raison": "L’espace de la société que l’éditeur ouvre montre ses pages en lecture seule, dont « Charges » (administration-de-l-editeur.md l. 42) ; seules « Équipe » et « Comptabilité » (refusée) en sont dessinées, aucune page d’un compte de l’éditeur ne montre celle-ci."
+},
+{
+"partie": "25",
+"page": "N25.11-ouverte-cadre-rouge",
+"index": 8,
+"libelle": "TVA",
+"decision": "a_dessiner",
+"ecran": "Page « TVA » dans le cadre rouge, vue par l’Opérateur B : TVA de SAS Mobile Express lue en lecture seule sous le bandeau « Lecture seule de l’éditeur », sans aucun bouton d’écriture, ni e-mail, ni téléchargement.",
+"raison": "L’espace de la société que l’éditeur ouvre montre ses pages en lecture seule, dont « TVA » (administration-de-l-editeur.md l. 42) ; seules « Équipe » et « Comptabilité » (refusée) en sont dessinées, aucune page d’un compte de l’éditeur ne montre celle-ci."
+},
+{
+"partie": "25",
+"page": "N25.11-ouverte-cadre-rouge",
+"index": 10,
+"libelle": "Paramètres fiscaux",
+"decision": "a_dessiner",
+"ecran": "Page « Paramètres fiscaux » dans le cadre rouge, vue par l’Opérateur B : Paramètres fiscaux de SAS Mobile Express lus en lecture seule sous le bandeau « Lecture seule de l’éditeur », sans aucun bouton d’écriture, ni e-mail, ni téléchargement.",
+"raison": "L’espace de la société que l’éditeur ouvre montre ses pages en lecture seule, dont « Paramètres fiscaux » (administration-de-l-editeur.md l. 42) ; seules « Équipe » et « Comptabilité » (refusée) en sont dessinées, aucune page d’un compte de l’éditeur ne montre celle-ci."
+},
+{
+"partie": "25",
+"page": "N25.11-ouverte-cadre-rouge",
+"index": 11,
+"libelle": "Identité",
+"decision": "a_dessiner",
+"ecran": "Page « Identité » dans le cadre rouge, vue par l’Opérateur B : Identité de SAS Mobile Express lue en lecture seule sous le bandeau « Lecture seule de l’éditeur », sans aucun bouton d’écriture, ni e-mail, ni téléchargement.",
+"raison": "L’espace de la société que l’éditeur ouvre montre ses pages en lecture seule, dont « Identité » (administration-de-l-editeur.md l. 42) ; seules « Équipe » et « Comptabilité » (refusée) en sont dessinées, aucune page d’un compte de l’éditeur ne montre celle-ci."
+},
+{
+"partie": "25",
+"page": "N25.11-page-interdite",
+"index": 5,
+"libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+"decision": "sans_effet",
+"raison": "La carte de la société lue, en tête du menu, ne mène à aucune page : l’espace lu ne montre que la comptabilité, les charges, la TVA, l’équipe et les réglages, jamais un tableau de bord ni un accueil (administration-de-l-editeur.md l. 42)."
+},
+{
+"partie": "25",
+"page": "N25.11-page-interdite",
+"index": 7,
+"libelle": "Charges",
+"decision": "a_dessiner",
+"ecran": "Page « Charges » dans le cadre rouge, vue par l’Opérateur B : Charges de SAS Mobile Express lues en lecture seule sous le bandeau « Lecture seule de l’éditeur », sans aucun bouton d’écriture, ni e-mail, ni téléchargement.",
+"raison": "L’espace de la société que l’éditeur ouvre montre ses pages en lecture seule, dont « Charges » (administration-de-l-editeur.md l. 42) ; seules « Équipe » et « Comptabilité » (refusée) en sont dessinées, aucune page d’un compte de l’éditeur ne montre celle-ci."
+},
+{
+"partie": "25",
+"page": "N25.11-page-interdite",
+"index": 8,
+"libelle": "TVA",
+"decision": "a_dessiner",
+"ecran": "Page « TVA » dans le cadre rouge, vue par l’Opérateur B : TVA de SAS Mobile Express lue en lecture seule sous le bandeau « Lecture seule de l’éditeur », sans aucun bouton d’écriture, ni e-mail, ni téléchargement.",
+"raison": "L’espace de la société que l’éditeur ouvre montre ses pages en lecture seule, dont « TVA » (administration-de-l-editeur.md l. 42) ; seules « Équipe » et « Comptabilité » (refusée) en sont dessinées, aucune page d’un compte de l’éditeur ne montre celle-ci."
+},
+{
+"partie": "25",
+"page": "N25.11-page-interdite",
+"index": 10,
+"libelle": "Paramètres fiscaux",
+"decision": "a_dessiner",
+"ecran": "Page « Paramètres fiscaux » dans le cadre rouge, vue par l’Opérateur B : Paramètres fiscaux de SAS Mobile Express lus en lecture seule sous le bandeau « Lecture seule de l’éditeur », sans aucun bouton d’écriture, ni e-mail, ni téléchargement.",
+"raison": "L’espace de la société que l’éditeur ouvre montre ses pages en lecture seule, dont « Paramètres fiscaux » (administration-de-l-editeur.md l. 42) ; seules « Équipe » et « Comptabilité » (refusée) en sont dessinées, aucune page d’un compte de l’éditeur ne montre celle-ci."
+},
+{
+"partie": "25",
+"page": "N25.11-page-interdite",
+"index": 11,
+"libelle": "Identité",
+"decision": "a_dessiner",
+"ecran": "Page « Identité » dans le cadre rouge, vue par l’Opérateur B : Identité de SAS Mobile Express lue en lecture seule sous le bandeau « Lecture seule de l’éditeur », sans aucun bouton d’écriture, ni e-mail, ni téléchargement.",
+"raison": "L’espace de la société que l’éditeur ouvre montre ses pages en lecture seule, dont « Identité » (administration-de-l-editeur.md l. 42) ; seules « Équipe » et « Comptabilité » (refusée) en sont dessinées, aucune page d’un compte de l’éditeur ne montre celle-ci."
+},
+{
+"partie": "25",
+"page": "N25.16-facture-de-piliqi",
+"index": 21,
+"libelle": "Télécharger le PDF",
+"decision": "hors",
+"cible_hors": "24:N24.6-facture-de-piliqi-deux-territoires",
+"au_plus_proche": true,
+"raison": "« Télécharger le PDF » rend le PDF de la facture de PILIQI : la page N24.6 le montre pour une facture de la même société, SAS Mobile Express (même série K7Q2XD9M4PTH8WRC, facture du 01/12/2027), ouvert depuis « Télécharger le PDF » de « Factures de PILIQI » (abonnements.md l. 96)."
+},
+{
+"partie": "26",
+"page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+"index": 64,
+"libelle": "Vérification Cabinet Exemple",
+"decision": "hors",
+"cible_hors": "2c:VC2-verification-cabinet-verifiee",
+"au_plus_proche": false,
+"raison": "L’entrée « Vérification Cabinet Exemple » de la palette mène à la page « Vérification » du cabinet, vérifié, vue par Claire D. (même compte)."
+},
+{
+"partie": "26",
+"page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+"index": 39,
+"libelle": "Votre profil",
+"decision": "hors",
+"cible_hors": "2b:P10-profil-expert-comptable-v2",
+"au_plus_proche": true,
+"raison": "« Votre profil » ouvre le profil du compte (ecrans.md l. 75) ; aucune page n’en montre un pour un membre du cabinet : la page la plus proche du même côté est le profil de l’expert-comptable déclaré, compte lui aussi du côté du cabinet."
+},
+{
+"partie": "26",
+"page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+"index": 38,
+"libelle": "Votre profil",
+"decision": "hors",
+"cible_hors": "2b:P10-profil-expert-comptable-v2",
+"au_plus_proche": true,
+"raison": "« Votre profil » ouvre le profil du compte (ecrans.md l. 75) ; aucune page n’en montre un pour un membre du cabinet : la page la plus proche du même côté est le profil de l’expert-comptable déclaré, compte lui aussi du côté du cabinet."
+},
+{
+"partie": "26",
+"page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+"index": 44,
+"libelle": "Vérification Cabinet Exemple",
+"decision": "hors",
+"cible_hors": "2c:VC7-membre-verifiee",
+"au_plus_proche": true,
+"raison": "L’entrée « Vérification Cabinet Exemple » de la palette mène à la page « Vérification » du cabinet vue par un membre du cabinet (Paul R., même côté et même sorte de compte)."
+},
+{
+"partie": "26",
+"page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+"index": 49,
+"libelle": "Veille et mises à jour Cabinet · Cabinet Exemple",
+"decision": "hors",
+"cible_hors": "03:E3.4-veille-du-cabinet-versions",
+"au_plus_proche": true,
+"raison": "L’entrée « Veille et mises à jour » de la palette mène à la page « Veille et mises à jour » du cabinet ; la page E3.4 la montre pour Claire D., du même côté."
+},
+{
+"partie": "26",
+"page": "N26.21-menu-compte-ouvert-vu-operateur-editeur",
+"index": 24,
+"libelle": "Votre profil",
+"decision": "a_dessiner",
+"ecran": "Profil de l’Opérateur A dans l’espace de l’éditeur : son nom, son mot de passe, sa double authentification et ses appareils, sous l’en-tête et le menu de l’espace de l’éditeur.",
+"raison": "« Votre profil » ouvre le profil du compte (ecrans.md l. 75) ; aucune page ne montre un profil dans l’espace de l’éditeur (les pages N25.14 traitent des opérateurs vus par l’administrateur), et les profils dessinés portent le menu d’une société ou d’un établissement, qui n’est pas celui d’un compte de l’éditeur."
+},
+{
+"partie": "26",
+"page": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+"index": 111,
+"libelle": "Votre profil",
+"decision": "hors",
+"cible_hors": "2b:P10-profil-expert-comptable-v2",
+"au_plus_proche": true,
+"raison": "« Votre profil » ouvre le profil du compte (ecrans.md l. 75) ; aucune page n’en montre un pour la propriétaire d’un cabinet : la page la plus proche du même côté est le profil de l’expert-comptable déclaré, compte lui aussi du côté du cabinet."
+},
+{
+"partie": "26",
+"page": "R26.1-menu-du-compte-du-cabinet-ouvert",
+"index": 111,
+"libelle": "Votre profil",
+"decision": "hors",
+"cible_hors": "2b:P10-profil-expert-comptable-v2",
+"au_plus_proche": true,
+"raison": "« Votre profil » ouvre le profil du compte (ecrans.md l. 75) ; aucune page n’en montre un pour la propriétaire d’un cabinet : la page la plus proche du même côté est le profil de l’expert-comptable déclaré, compte lui aussi du côté du cabinet."
+},
+{
+"partie": "26b",
+"page": "F26.22-R14.1-mois-par-mois",
+"index": 48,
+"libelle": "Espèces 9 862,30 €",
+"decision": "hors",
+"cible_hors": "14:R14.1-journal-encaissements",
+"au_plus_proche": false,
+"raison": "La ligne de mode de paiement de « Mois par mois » ouvre le journal « Encaissements » du dossier, filtrable par mode (Espèces, Carte bancaire, Virement, Chèque) : la page R14.1-journal-encaissements, même compte (Inès B.)."
+},
+{
+"partie": "26b",
+"page": "F26.22-R14.1-mois-par-mois",
+"index": 49,
+"libelle": "Virement 7 231,20 €",
+"decision": "hors",
+"cible_hors": "14:R14.1-journal-encaissements",
+"au_plus_proche": false,
+"raison": "La ligne de mode de paiement de « Mois par mois » ouvre le journal « Encaissements » du dossier, filtrable par mode (Espèces, Carte bancaire, Virement, Chèque) : la page R14.1-journal-encaissements, même compte (Inès B.)."
+},
+{
+"partie": "26b",
+"page": "F26.22-R14.1-mois-par-mois",
+"index": 50,
+"libelle": "Chèque 1 612,00 €",
+"decision": "hors",
+"cible_hors": "14:R14.1-journal-encaissements",
+"au_plus_proche": false,
+"raison": "La ligne de mode de paiement de « Mois par mois » ouvre le journal « Encaissements » du dossier, filtrable par mode (Espèces, Carte bancaire, Virement, Chèque) : la page R14.1-journal-encaissements, même compte (Inès B.)."
+},
+{
+"partie": "roles",
+"page": "REF-2-menu-proprietaire-espace-client-propose",
+"index": 5,
+"libelle": "Comptes et rôles",
+"decision": "hors",
+"cible_hors": "21:N21.3-comptes-atelier-morel-vu-j-morel",
+"au_plus_proche": false,
+"raison": "« Comptes et rôles » ouvre la liste des comptes de SAS Atelier Morel, que montre la page « Comptes · vu par J. Morel » (même compte)."
+},
+{
+"partie": "roles",
+"page": "REF-2-menu-proprietaire-espace-client-propose",
+"index": 7,
+"libelle": "Identité et paramètres fiscaux",
+"decision": "hors",
+"cible_hors": "07:E7.9-identite-de-la-societe-mediateur",
+"au_plus_proche": true,
+"raison": "« Identité et paramètres fiscaux » ouvre l’identité de la société ; aucune page de J. Morel ne la montre, la page la plus proche est celle d’un autre propriétaire de société (comme les autres pages de J. Morel qui ont cette entrée)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 20,
+"libelle": "Nouveau fournisseur",
+"decision": "hors",
+"cible_hors": "04:N4.1-nouveau-fournisseur",
+"au_plus_proche": true,
+"raison": "« Nouveau fournisseur » ouvre la fenêtre de création d’un fournisseur de la société, dessinée pour le propriétaire (autre exemple), l’administrateur d’une sélection ayant « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 27,
+"libelle": "Sans compte bancaire",
+"decision": "hors",
+"cible_hors": "20:E20.7-fournisseurs-de-la-societe-filtres-compte",
+"au_plus_proche": true,
+"raison": "Le filtre ouvre la liste des fournisseurs de la société filtrée sur le compte bancaire, que montre la page E20.7 pour le propriétaire (autre exemple), comme « Archivés » ouvre la page des archivés."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 28,
+"libelle": "Compte à confirmer",
+"decision": "hors",
+"cible_hors": "20:E20.7-fournisseurs-de-la-societe-filtres-compte",
+"au_plus_proche": true,
+"raison": "Le filtre ouvre la liste des fournisseurs de la société filtrée sur le compte bancaire, que montre la page E20.7 pour le propriétaire (autre exemple), comme « Archivés » ouvre la page des archivés."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 35,
+"libelle": "Voir",
+"decision": "hors",
+"cible_hors": "04:N4.2-fiche-fournisseur-administrateur",
+"au_plus_proche": false,
+"raison": "« Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 36,
+"libelle": "Modifier",
+"decision": "hors",
+"cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+"au_plus_proche": true,
+"raison": "« Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 37,
+"libelle": "Archiver",
+"decision": "hors",
+"cible_hors": "04:N4.2-archiver-un-fournisseur",
+"au_plus_proche": true,
+"raison": "« Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 39,
+"libelle": "Voir",
+"decision": "hors",
+"cible_hors": "04:N4.2-fiche-fournisseur-administrateur",
+"au_plus_proche": false,
+"raison": "« Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 40,
+"libelle": "Modifier",
+"decision": "hors",
+"cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+"au_plus_proche": true,
+"raison": "« Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 41,
+"libelle": "Archiver",
+"decision": "hors",
+"cible_hors": "04:N4.2-archiver-un-fournisseur",
+"au_plus_proche": true,
+"raison": "« Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 43,
+"libelle": "Voir",
+"decision": "hors",
+"cible_hors": "04:N4.2-fiche-fournisseur-administrateur",
+"au_plus_proche": false,
+"raison": "« Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 44,
+"libelle": "Modifier",
+"decision": "hors",
+"cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+"au_plus_proche": true,
+"raison": "« Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 45,
+"libelle": "Archiver",
+"decision": "hors",
+"cible_hors": "04:N4.2-archiver-un-fournisseur",
+"au_plus_proche": true,
+"raison": "« Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 47,
+"libelle": "Voir",
+"decision": "hors",
+"cible_hors": "04:N4.2-fiche-fournisseur-administrateur",
+"au_plus_proche": false,
+"raison": "« Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 48,
+"libelle": "Modifier",
+"decision": "hors",
+"cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+"au_plus_proche": true,
+"raison": "« Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 49,
+"libelle": "Archiver",
+"decision": "hors",
+"cible_hors": "04:N4.2-archiver-un-fournisseur",
+"au_plus_proche": true,
+"raison": "« Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 51,
+"libelle": "Voir",
+"decision": "hors",
+"cible_hors": "04:N4.2-fiche-fournisseur-administrateur",
+"au_plus_proche": false,
+"raison": "« Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 52,
+"libelle": "Modifier",
+"decision": "hors",
+"cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+"au_plus_proche": true,
+"raison": "« Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 53,
+"libelle": "Archiver",
+"decision": "hors",
+"cible_hors": "04:N4.2-archiver-un-fournisseur",
+"au_plus_proche": true,
+"raison": "« Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 55,
+"libelle": "Voir",
+"decision": "hors",
+"cible_hors": "04:N4.2-fiche-fournisseur-administrateur",
+"au_plus_proche": false,
+"raison": "« Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 56,
+"libelle": "Modifier",
+"decision": "hors",
+"cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+"au_plus_proche": true,
+"raison": "« Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 57,
+"libelle": "Archiver",
+"decision": "hors",
+"cible_hors": "04:N4.2-archiver-un-fournisseur",
+"au_plus_proche": true,
+"raison": "« Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 59,
+"libelle": "Voir",
+"decision": "hors",
+"cible_hors": "04:N4.2-fiche-fournisseur-administrateur",
+"au_plus_proche": false,
+"raison": "« Voir » ouvre la fiche du fournisseur vue par l’administrateur d’une sélection : la page N4.2, même compte (A. Morel)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 60,
+"libelle": "Modifier",
+"decision": "hors",
+"cible_hors": "04:N4.1-modification-fournisseur-societe-formulaire-remp",
+"au_plus_proche": true,
+"raison": "« Modifier » ouvre la fenêtre de modification d’un fournisseur de la société, remplie avec sa fiche : la page N4.1 la montre pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-4-menu-administrateur-d-une-selection",
+"index": 61,
+"libelle": "Archiver",
+"decision": "hors",
+"cible_hors": "04:N4.2-archiver-un-fournisseur",
+"au_plus_proche": true,
+"raison": "« Archiver » ouvre la fenêtre « Archiver ce fournisseur », dessinée pour le propriétaire (autre exemple) ; l’administrateur d’une sélection la peut avec « Gérer les fournisseurs de la société » (catalogue.md l. 89)."
+},
+{
+"partie": "roles",
+"page": "REF-11-menu-proprietaire-espace-du-cabinet",
+"index": 20,
+"libelle": "Nouveau dossier",
+"decision": "hors",
+"cible_hors": "13:R13.3-nouveau-dossier",
+"au_plus_proche": false,
+"raison": "« Nouveau dossier » du menu de Claire D., propriétaire du cabinet, ouvre la page « Nouveau dossier » du cabinet : la page R13.3, même compte."
+}
+]

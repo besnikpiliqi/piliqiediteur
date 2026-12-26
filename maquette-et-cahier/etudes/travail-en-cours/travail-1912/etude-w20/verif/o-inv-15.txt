@@ -1,0 +1,4 @@
+partie 15 : 81 pages (0 retirées écartées), 3949 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2968 (75 %) ; à décider : 981 (25 %) en 119 gestes distincts
+  par règle : {"5": 379, "3": 2383, "7": 170, "4": 25, "2": 10, "6": 1}
+  3.8 s

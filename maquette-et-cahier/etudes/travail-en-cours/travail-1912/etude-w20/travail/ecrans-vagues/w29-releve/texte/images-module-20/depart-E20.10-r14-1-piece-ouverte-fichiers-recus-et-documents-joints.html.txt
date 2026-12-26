@@ -1,0 +1,77 @@
+Suivi des pièces · pièce et questions
+Annotation de maquette · ne se code pas
+Modernisé · Une pièce ouverte dans le suivi, avec son bon de rachat et le fil des questions (fenêtre nouvelle de l'écran 173).
+Règle · une question reste « Question » même après la réponse du client, avec la mention « Réponse reçue » ; seul le cabinet la marque traitée (cabinets.md, ligne 30).
+D1 · le bon de rachat est lu avec la pièce ; jamais le numéro de la pièce d'identité (cabinets.md, livre-de-police-et-occasion.md, « Lecture du livre ») ; le rachat se dit « Relevé au livre de police n° … ».
+Ajout · fil des questions et des réponses, boutons « Poser une question », « Marquer traitée » et « Remettre à traiter » ; la question reste « Question » après la réponse.
+D2 · les droits sont relus au clic : un rôle qui n'a pas « Marquer traitée » voit le bouton grisé.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD IB
+Espace relié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 4
+Rachat n° RB-NTE-2027-0415
+Troc Multimédia · novembre 2027 · lecture avec le bon de rachat
+Bon de rachat n° BR-2027-0415 05/11/2027 · SARL Troc Multimédia · Nantes · Talensac
+Console de salon d'occasion 98,00 €
+Vendeur : Anaïs Bonnet · pièce d'identité vérifiée
+Relu au livre de police n° 2027-0415 ; le numéro de la pièce d'identité n'est pas lu par votre cabinet.
+Journal
+AC-NTE
+Montant
+98,00 €
+Suivi
+Question Réponse reçue
+Questions et réponses
+IB Vous · 03/12 à 10:12 Le bon de rachat n° 0415 est resté sans papier signé. Pouvez-vous le retrouver ?
+TM Troc Multimédia · 03/12 à 15:40 · Réponse reçue Bon retrouvé, il est ajouté à la pièce.
+Votre question
+[CHAMP ]
+Le client la lit dans son espace ; elle ne s'efface pas.
+Remettre à traiter Poser une question Marquer traitée

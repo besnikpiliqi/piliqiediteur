@@ -1,0 +1,108 @@
+Preuves et visas à suivre
+Annotation de maquette · ne se code pas
+Nouveau · N7.5 · La page ouverte depuis l'« À faire » : quatre groupes avec leur compteur, « Preuves à fournir » (orange jusqu'au 30e jour, rouge ensuite), « Déclarations de l'acquéreur attendues » (rouge dès le 11), « Bordereaux en attente du visa » avec la date limite, « Ventes à régulariser » (150e jour) ; chaque ligne ouvre sa fiche.
+R71 · preuves d'exonération (D9) : liste fermée par nature, déclaration de l'acquéreur au plus tard le 10 du mois qui suit la livraison, état gardé à côté de la facture.
+R72 · détaxe (D10) : un bordereau couvre un ou plusieurs tickets, avertissement jusqu'à 100,00 € TTC, visa au plus tard à la fin du troisième mois qui suit le mois du premier ticket.
+Données fixes · Onglet « Preuves à fournir » : « FAC-MTR-2027-000385 Sunrise Trading Ltd 15/11/2027 Export Preuve de sortie 18 jours » → « FAC-MTR-2027-000399 Sunrise Trading Ltd 30/11/2027 Export Preuve de sortie 3 jours » (documents-de-vente.md l. 27 et l. 33 ; territoires-et-ventes-hors-de-france.md l. 85 et l. 97 ; donnees-fixes-des-images.md l. 124).
+Données fixes · « FAC-MTR-2027-000370 Pacific Gadgets Pty 29/10/2027 Export Preuve de sortie 35 jours » → « FAC-MTR-2027-000370 Pacific Gadgets Pty 29/08/2027 Export Preuve de sortie 96 jours » ; « FAC-MTR-2027-000366 Parts Lyon BV 18/10/2027 Livraison intracommunautaire Attendue avant le 10/11/2027 en retard depuis le 11/11 » → « FAC-MTR-2027-000366 Parts Lyon BV 18/08/2027 Livraison intracommunautaire Attendue avant le 10/09/2027 en retard depuis le 11/09 ». Un numéro inférieur à 000384 (du 08/09/2027) a une date d'avant le 08/09/2027 ; les compteurs ne changent pas (documents-de-vente.md l. 27 et l. 33 ; territoires-et-ventes-hors-de-france.md l. 85, l. 86 et l. 97 ; donnees-fixes-des-images.md l. 124).
+Données fixes · Ticket de détaxe du 29/11/2027 à 15:12 : « TK-MTR-2027-008171 » → « TK-MTR-2027-008124 », à chaque mention ; sa date ne change pas (documents-de-vente.md l. 27 ; documents-de-vente.md l. 35 ; donnees-fixes-des-images.md l. 146 (QM86, option a)).
+Données fixes · Second ticket du bordereau PABLO-2027-1182 : « TK-MTR-2027-008178 » → « TK-MTR-2027-008139 » (30/11/2027) ; sa date ne change pas (documents-de-vente.md l. 27 ; documents-de-vente.md l. 35 ; donnees-fixes-des-images.md l. 146 (QM86, option a)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Preuves et visas à suivre
+Les ventes exonérées et les bordereaux de détaxe de Montreuil · Croix-de-Chavaux qui attendent un élément.
+Tout Preuves à fournir Déclarations Bordereaux À régulariser
+Preuves à fournir
+2
+Document
+Client
+Date
+Nature
+Ce qui manque
+FAC-MTR-2027-000399
+Sunrise Trading Ltd
+30/11/2027
+Export
+Preuve de sortie 3 jours
+FAC-MTR-2027-000370
+Pacific Gadgets Pty
+29/08/2027
+Export
+Preuve de sortie 96 jours
+Déclarations de l'acquéreur attendues
+2
+Document
+Client
+Date
+Nature
+Ce qui manque
+FAC-MTR-2027-000398
+Handyteile Berlin GmbH
+29/11/2027
+Livraison intracommunautaire
+Avant le 10/12/2027 à venir
+FAC-MTR-2027-000366
+Parts Lyon BV
+18/08/2027
+Livraison intracommunautaire
+Attendue avant le 10/09/2027 en retard depuis le 11/09
+Bordereaux en attente du visa
+1
+Document
+Client
+Date
+Nature
+Ce qui manque
+PABLO-2027-1182 TK-MTR-2027-008124, TK-MTR-2027-008139
+Voyageur hors de l'Union
+29/11/2027
+Détaxe
+Visa avant le 29/02/2028 447,90 € TTC
+Ventes à régulariser
+1
+Document
+Client
+Date
+Nature
+Ce qui manque
+FAC-MTR-2027-000262
+Sunrise Trading Ltd
+06/07/2027
+Export
+Sans preuve de sortie 150e jour : aujourd'hui

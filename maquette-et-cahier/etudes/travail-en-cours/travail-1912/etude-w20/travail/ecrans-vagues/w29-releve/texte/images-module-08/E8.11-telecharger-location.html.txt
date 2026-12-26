@@ -1,0 +1,149 @@
+Télécharger les documents
+Annotation de maquette · ne se code pas
+Ajout · E8.11 · Sur « Télécharger les documents » d'un établissement « Location » : les contrats et les mouvements des dépôts de garantie s'ajoutent aux types de documents, par période.
+D8 · cahier 4, R81 · location : la part d'un versement qui dépasse les risques couverts n'est pas un dépôt, elle se reçoit comme un acompte du contrat ; une empreinte de carte n'est jamais un dépôt ; la location longue d'un moyen de transport à un client établi hors de France est refusée.
+Q8.4 , recommandation appliquée (a) : un contrat numéroté (série « CTR », par établissement et par année, à sa signature) et imprimé, signé sur papier ou accepté par le lien d'un devis, des loyers préparés en brouillon à chaque échéance et émis d'un geste par la liste « À émettre » (règle : hebergement-chantiers-location.md , « Contrat de location »).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LL Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements
+[CASE cochee] Charges (pièces)
+[CASE cochee] Contrats de location
+[CASE cochee] Mouvements des dépôts de garantie
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissement : Lorient · Location (LOR)
+Documents trouvés : 448
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Lorient · Location
+ACH-LOR-2027-000087
+01/11/2027
+Accessoires Pro Distribution
+585,49 €
+[CASE]
+Charge
+Pièce manquante
+Lorient · Location
+LOY-11-LOR
+01/11/2027
+Foncière de l'Est
+3 480,00 €
+[CASE]
+Vente
+Lorient · Location
+TK-LOR-2027-007736
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Lorient · Location
+TK-LOR-2027-007737
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Lorient · Location
+TK-LOR-2027-007738
+01/11/2027
+Client comptoir
+59,80 €
+[CASE]
+Vente
+Lorient · Location
+TK-LOR-2027-007739
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Lorient · Location
+TK-LOR-2027-007740
+01/11/2027
+Client comptoir
+99,60 €
+[CASE]
+Vente
+Lorient · Location
+TK-LOR-2027-007741
+01/11/2027
+Client comptoir
+89,60 €
+Page précédente
+Page 1 sur 18
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.

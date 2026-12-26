@@ -1,0 +1,4 @@
+partie 05 : 118 pages (0 retirées écartées), 4981 éléments dont 0 notes ignorées
+  décidés mécaniquement : 3724 (75 %) ; à décider : 1257 (25 %) en 161 gestes distincts
+  par règle : {"5": 689, "3": 2524, "7": 442, "4": 26, "6": 28, "2": 15}
+  8.7 s

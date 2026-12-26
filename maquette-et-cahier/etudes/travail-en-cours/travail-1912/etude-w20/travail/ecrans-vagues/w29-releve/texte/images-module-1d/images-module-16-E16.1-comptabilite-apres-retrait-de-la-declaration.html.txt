@@ -1,0 +1,266 @@
+Mon cabinet · Comptabilité · après le retrait de la déclaration
+Annotation de maquette · ne se code pas
+Ajout · 093 « Comptabilité » de « Mon cabinet » après le retrait de la déclaration de l'expert-comptable déclaré, vu par J. Masson (Troc Multimédia).
+Ajout · « Tenue jusqu'au 31/12/2027 par Jean P., expert-comptable déclaré » : la tenue passe au propriétaire (M16.32) ; le lien « Ouvrir ma comptabilité » reste.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Données fixes · le propriétaire retire la déclaration de Jean P. le 31/12/2027 ; la page montre l'état d'après : jusque-là, Jean P. agit pour la société, jusqu'au 13/12/2027 en état illustratif (N18.5) (cabinets.md l. 111 et l. 118 ; donnees-fixes-des-images.md l. 86 ; QM36, option a).
+Retiré · le groupe « Mon cabinet » du menu : après le retrait de la déclaration, la société n'a ni cabinet lié ni expert-comptable déclaré, et le groupe n'est qu'à une société liée (ecrans.md l. 103 ; cabinets.md l. 68 et l. 118 ; donnees-fixes-des-images.md l. 83 ; nouveau-piliqi.md l. 34). L'entrée de la page ouverte reste, marquée : « Tenue de l'exercice », du groupe « Comptabilité » de la page de référence REF-1, la tenue de l'exercice étant revenue au propriétaire (comptabilite.md l. 14 et l. 15 ; nouveau-piliqi.md l. 34).
+Changé · « Mon cabinet · Cabinet Exemple » devient « Comptabilité de la société », « Tenue par le cabinet, consultable par vous à tout moment » devient « Tenue dans PILIQI : depuis le retrait de la déclaration, vous la tenez vous-même », et « Dernières écritures du cabinet » devient « Dernières écritures » : la société n'a plus ni cabinet lié ni expert-comptable déclaré, la vue miroir de « Mon cabinet » n'existe qu'avec un cabinet lié, et le propriétaire tient la comptabilité « Tenue dans PILIQI » (cabinets.md l. 16 et l. 118 ; comptabilite.md l. 18). Les écritures d'honoraires de Cabinet Exemple restent, pièces d'achat de la société (QM32, option a).
+Changé · QM40, option a · la page montre l'état d'après le retrait du 31/12/2027, avec décembre, dont les écritures existent (une par clôture du jour, par facture d'achat, par paie) : tuiles « Chiffre d'affaires 2027 · 373 400 € · De janvier à décembre », « Résultat provisoire 12 776 € », « Trésorerie 9 536 € » (« Clients à encaisser 0 € » et « Fournisseurs à payer 5 256 € » valent encore au 31/12) ; graphique : barre « déc. » de 31 840 €, étiquette « 31,84 k€ » à la place de « 9,02 k€ » ; tableau : « décembre 31 840,00 € » ; « Compte de résultat simplifié au 31/12 » : chiffre d'affaires de janvier à décembre 373 400,48 €, achats consommés 250 170,00 €, services extérieurs 48 860,56 €, salaires et charges sociales 61 404,00 €, charges financières 190,00 €, résultat provisoire 12 775,92 € (comptabilite.md l. 25 ; comptabilite.md l. 38 ; comptabilite.md l. 43 ; cabinets.md l. 118 ; donnees-fixes-des-images.md l. 86 ; donnees-fixes-des-images.md l. 97 ; nouveau-piliqi.md l. 34).
+Changé · « Dernières écritures » : les dix dernières écritures sont celles de décembre 2027, de la plus récente à la plus ancienne (31/12 BQ01 salaires 3 280,99 ; 31/12 OD paie 5 117,00 ; 31/12, 30/12, 28/12 et 27/12 CA-ESP-NTE clôtures du jour 1 519,60, 1 344,00, 1 092,00 et 1 512,00 ; 29/12 BQ01 remise carte des clôtures du 27 et du 28/12 2 140,80 ; 28/12 AC-NTE rachat n° 2027-851 de 210,00 et, juste au-dessus, son paiement en espèces CA-ESP-NTE ; 15/12 BQ01 prélèvement à la source de novembre 73,01) ; elles ont les comptes et les journaux de la société : 401, 421, 431, 437, 4421, 512 Banques, 530 Caisse, 5115 Cartes à encaisser, 607, 6411, 6451, 6453, 707 et 44571120 ; journaux BQ01, OD, AC-NTE et CA-ESP-NTE ; la colonne du journal s'élargit pour les codes à suffixe (comptabilite.md l. 38 ; comptabilite.md l. 43 ; comptabilite.md l. 45 ; comptabilite.md l. 46 ; comptabilite.md l. 50 ; comptabilite.md l. 55 ; comptabilite.md l. 56 ; comptabilite.md l. 57 ; comptabilite.md l. 60 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; livre-de-police-et-occasion.md l. 54 ; caisse-et-clotures.md l. 27 et l. 41 ; donnees-fixes-des-images.md l. 90).
+Retiré · les écritures de novembre de la liste (clôture du 21/11, rachats n° 2027-824 à 826, honoraires de novembre, dépôt-vente) : la liste ne garde que les dix dernières écritures, toutes de décembre ; leurs comptes et leurs journaux passent donc par les seuls changements de décembre ci-dessus ; les autres changements du lot (clôture du 21/11, honoraires au journal « CH », dépôt-vente) ne se voient pas sur cette page.
+Données fixes · « Achats consommés · Bois, panneaux, quincaillerie, petit matériel. » devient « Achats consommés · Marchandises neuves et objets d'occasion revendus. » : SARL Troc Multimédia vend des biens d'occasion (47.79Z) (maquette/demo/fictif/m01.js l. 73 ; maquette/demo/fictif/m01.js l. 100 ; donnees-fixes-des-images.md l. 92 ; nouveau-piliqi.md l. 34).
+Données fixes · décembre 2027 de SARL Troc Multimédia : chiffre d'affaires de décembre 31 840,00 € HT, rachat n° 2027-851 du 28/12/2027 (console PlayStation 5, 210,00 €, payé en espèces), les autres chiffres de décembre ci-dessus ; un chiffre qui garde la valeur de novembre n'est pas un état du 31/12 (nouveau-piliqi.md l. 34 ; donnees-fixes-des-images.md l. 97).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Comptabilité
+Tenue de l'exercice
+Comptabilité de la société
+Comptabilité
+Tenue dans PILIQI : depuis le retrait de la déclaration, vous la tenez vous-même. Les chiffres se mettent à jour à chaque écriture.
+Tenue de l'exercice
+Exercice 2027 · Tenue jusqu'au 31/12/2027 par Jean P., expert-comptable déclaré
+Ouvrir ma comptabilité
+Chiffre d'affaires 2027
+373 400 €
+De janvier à décembre
+Résultat provisoire
+12 776 €
+Trésorerie
+9 536 €
+Banque et caisse
+Clients à encaisser
+0 €
+Fournisseurs à payer
+5 256 €
+Chiffre d'affaires par mois
+0
+10 k€
+20 k€
+30 k€
+40 k€
+janv. J
+févr. F
+mars M
+avr. A
+mai M
+juin J
+juil. J
+août A
+sept. S
+oct. O
+nov. N
+31,84 k€
+déc. D
+Voir le tableau
+Mois
+2027
+janvier
+30 717,50 €
+février
+27 926,83 €
+mars
+31 511,50 €
+avril
+31 277,67 €
+mai
+32 708,00 €
+juin
+34 328,33 €
+juillet
+36 028,83 €
+août
+33 201,83 €
+septembre
+39 355,83 €
+octobre
+35 488,67 €
+novembre
+9 015,49 €
+décembre
+31 840,00 €
+Compte de résultat simplifié au 31/12
+Chiffre d'affaires Vos ventes hors taxes de janvier à décembre.
+373 400,48 €
+− Achats consommés Marchandises neuves et objets d'occasion revendus.
+250 170,00 €
+− Services extérieurs Loyers, crédit-bail, honoraires, assurances, télécoms.
+48 860,56 €
+− Salaires et charges sociales
+61 404,00 €
+− Charges financières Intérêts des emprunts.
+190,00 €
+Résultat provisoire Avant amortissements, écritures d'inventaire et impôt sur les sociétés.
+12 775,92 €
+Clients en retard de paiement
+Aucun client en retard de paiement
+Dernières écritures
+31/12 BQ01 Salaires de décembre (virements) Comptabilisée 3 280,99 €
+Compte
+Intitulé
+Débit
+Crédit
+421
+Personnel - Rémunérations dues
+3 280,99 €
+512
+Banques
+3 280,99 €
+31/12 OD Paie de décembre 2027 · journal de paie du prestataire (2 salariés) Comptabilisée 5 117,00 €
+Compte
+Intitulé
+Débit
+Crédit
+6411
+Salaires, appointements
+4 300,00 €
+6451
+Cotisations à l'Urssaf
+653,60 €
+6453
+Cotisations aux caisses de retraites
+163,40 €
+421
+Personnel - Rémunérations dues
+3 280,99 €
+431
+Sécurité sociale
+1 315,80 €
+437
+Autres organismes sociaux
+447,20 €
+4421
+Prélèvements à la source (Impôt sur le revenu)
+73,01 €
+31/12 CA-ESP-NTE Clôture du jour du 31/12/2027 · Nantes · Talensac Clôture du jour · pièce : son ticket Z 1 519,60 €
+Compte
+Intitulé
+Débit
+Crédit
+530
+Caisse
+312,40 €
+5115
+Cartes à encaisser
+1 207,20 €
+707
+Ventes de marchandises
+1 266,33 €
+44571120
+TVA collectée, métropole continentale, taux 20 %
+253,27 €
+30/12 CA-ESP-NTE Clôture du jour du 30/12/2027 · Nantes · Talensac Clôture du jour · pièce : son ticket Z 1 344,00 €
+Compte
+Intitulé
+Débit
+Crédit
+530
+Caisse
+260,40 €
+5115
+Cartes à encaisser
+1 083,60 €
+707
+Ventes de marchandises
+1 120,00 €
+44571120
+TVA collectée, métropole continentale, taux 20 %
+224,00 €
+29/12 BQ01 Remise carte bancaire des clôtures du 27 et du 28/12 Comptabilisée 2 140,80 €
+Compte
+Intitulé
+Débit
+Crédit
+512
+Banques
+2 140,80 €
+5115
+Cartes à encaisser
+2 140,80 €
+28/12 CA-ESP-NTE Clôture du jour du 28/12/2027 · Nantes · Talensac Clôture du jour · pièce : son ticket Z 1 092,00 €
+Compte
+Intitulé
+Débit
+Crédit
+530
+Caisse
+216,00 €
+5115
+Cartes à encaisser
+876,00 €
+707
+Ventes de marchandises
+910,00 €
+44571120
+TVA collectée, métropole continentale, taux 20 %
+182,00 €
+28/12 CA-ESP-NTE Paiement du rachat n° 2027-851 en espèces · Console PlayStation 5 · 825 Go Comptabilisée 210,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · vendeur du rachat n° 2027-851
+210,00 €
+530
+Caisse
+210,00 €
+28/12 AC-NTE Rachat à un particulier · livre de police n° 2027-851 · Console PlayStation 5 · 825 Go Facture émise dans Piliqi par la société 210,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+210,00 €
+401
+Fournisseurs · vendeur du rachat n° 2027-851
+210,00 €
+27/12 CA-ESP-NTE Clôture du jour du 27/12/2027 · Nantes · Talensac Clôture du jour · pièce : son ticket Z 1 512,00 €
+Compte
+Intitulé
+Débit
+Crédit
+530
+Caisse
+247,20 €
+5115
+Cartes à encaisser
+1 264,80 €
+707
+Ventes de marchandises
+1 260,00 €
+44571120
+TVA collectée, métropole continentale, taux 20 %
+252,00 €
+15/12 BQ01 Prélèvement à la source de novembre (DSN) Comptabilisée 73,01 €
+Compte
+Intitulé
+Débit
+Crédit
+4421
+Prélèvements à la source (Impôt sur le revenu)
+73,01 €
+512
+Banques
+73,01 €

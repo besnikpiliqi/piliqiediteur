@@ -1,0 +1,13 @@
+4 pour le code ; 56 maquette seulement ; 436 sans marque
+
+[06] Résultat de la vérification de la signature d’une clôture du mois ou de l’exercice (3 boutons, ex. N6.5-fiche-d-un-mois)
+   aucune page ne montre le résultat de ce geste ; le message n’est défini par aucune règle : manque pour le code
+
+[06] Liste des modèles de factures répétées (5 boutons, ex. E6.2-factures-nature-et-recherche)
+   aucune page dessinée ne montre ce que fait ce bouton (pages de la partie retirées de la galerie) : manque pour le code
+
+[06] Détail d’une ligne du registre signé (« Afficher ») (15 boutons, ex. E6.8-registre-attestation-et-archives)
+   aucune page ne montre le détail d’un enregistrement du registre et aucune règle ne dit ce qu’il affiche : manque pour le code
+
+[19] Établissement indiqué comme principal (siège) de la SAS Mobile Express (12 boutons, ex. E19.9-ceder-etablissement)
+   [manque pour le code] aucune règle ni aucun écran ne dit comment le principal change ni ce qu’il change (même constat qu’en parties 9 et 24)

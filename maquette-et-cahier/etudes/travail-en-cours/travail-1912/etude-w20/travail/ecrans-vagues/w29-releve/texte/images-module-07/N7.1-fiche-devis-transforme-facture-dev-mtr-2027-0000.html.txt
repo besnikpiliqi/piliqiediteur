@@ -1,0 +1,135 @@
+Fiche d'un devis transformé en facture · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Devis · fiche d'un devis transformé en facture : la fiche de DEV-MTR-2027-000069 : état « Transformé en facture », numéro de la facture née du devis, envois et lignes (devis.md l. 70).
+Ajout · un devis accepté se transforme en facture une seule fois ; la facture reprend ses lignes et ses prix et porte « Établie d'après le devis n° … accepté le … » ; le devis reste, transformé et figé (devis.md l. 70).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+DEV-MTR-2027-000069
+Devis DEV-MTR-2027-000069
+Télécharger le PDF
+Devis transformé en facture. La facture FAC-MTR-2027-000381 reprend ses lignes et ses prix et porte « Établie d'après le devis n° DEV-MTR-2027-000069 accepté le 29/10/2027 ». Le devis reste, figé.
+Devis
+Numéro
+DEV-MTR-2027-000069
+Statut
+Transformé en facture
+Client
+SAS Nettoyage Pro Est
+Dernier envoi le
+14/10/2027
+Valide jusqu'au
+13/11/2027
+Accepté le
+29/10/2027 · SAS Nettoyage Pro Est · ACC-MTR-2027-000004
+Transformé en facture
+FAC-MTR-2027-000381
+Transformation en facture
+Faite le 29/10/2027 : un devis ne se transforme qu'une seule fois.
+Envois
+Date et heure
+Nature
+Destinataire
+État
+29/10/2027 à 16:12
+Confirmation d'acceptation
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+14/10/2027 à 10:30
+Envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+BAT-IP13
+Batterie de remplacement iPhone 13
+1
+99,17 €
+119,00 €
+—
+20 %
+99,17 €
+19,83 €
+119,00 €
+Service
+Pose et main d'œuvre
+1
+32,50 €
+39,00 €
+—
+20 %
+32,50 €
+6,50 €
+39,00 €
+CAB-USBC1
+Câble USB-C 1 m
+2
+10,75 €
+12,90 €
+—
+20 %
+21,50 €
+4,30 €
+25,80 €
+VERRE-IP13
+Verre trempé iPhone 13
+2
+16,71 €
+20,05 €
+—
+20 %
+33,42 €
+6,68 €
+40,10 €
+Totaux et règlement
+Total HT
+186,59 €
+Total TVA
+37,31 €
+Total TTC
+223,90 €

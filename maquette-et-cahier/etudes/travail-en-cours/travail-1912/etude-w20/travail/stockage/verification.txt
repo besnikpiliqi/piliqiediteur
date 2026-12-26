@@ -1,0 +1,119 @@
+Vérification des propositions finales : place des documents déposés et « Stockage »
+Dépôt : HEAD 369ce777a127695354e0ac2e6dcaa18061bed310 ; statut avant : propre
+Propositions de la carte (copie figée) : 99d7e365f2d85c6a0ab638a82b8d170870d6569eb6591bdf90c172fed0ff5f06 (attendue)
+Lignes de la carte périmées par des commits du dépôt postérieurs à sa construction (gardées telles qu'au dépôt) : [('administration-de-l-editeur.md', 32), ('comptabilite.md', 15)]
+Base « carte » rebâtie (dépôt + carte) comparée à la simulation de la carte : 19 fichier(s) différent(s) : ['CLAUDE.md', 'activites-et-limites.md', 'administration-de-l-editeur.md', 'cabinets.md', 'caisse-et-clotures.md', 'catalogue.md', 'comptabilite.md', 'comptes-et-equipe.md', 'connexion-et-securite.md', 'documents-de-vente.md', 'ecrans.md', 'equipe-du-cabinet.md', 'facture-electronique.md', 'inscription-et-verification.md', 'isolation-espace-de-la-societe.md', 'lois-a-relire.md', 'paiements-et-avoirs.md', 'production-comptable-du-cabinet.md', 'tableau-de-bord.md']
+  lignes visées dont le texte diffère dans la simulation : aucune
+  (écarts dus aux commits du dépôt postérieurs à la simulation : "369ce777 Lois à relire : ordonnance n° 45-2138 (art. 2 et 24) dans sa version d'aujourd'hui (lot W28) [skip ci]\n0e2d87f8 Espace du cabinet : seules les fonctions qui lui servent, jamais de caisse ; e-reporting par journée (décision de l'éditeur) [skip ci]")
+
+==============================================================================
+Version « tete » : propositions-finales.json
+==============================================================================
+Objets : 36 (en place 16, à la fin 20)
+  CLAUDE.md : 1 en place, 0 à la fin
+  abonnements-formules.md : 2 en place, 1 à la fin
+  abonnements.md : 4 en place, 1 à la fin
+  administration-de-l-editeur.md : 2 en place, 0 à la fin
+  conservation-et-effacements.md : 1 en place, 1 à la fin
+  emails-audit-fichiers.md : 0 en place, 1 à la fin
+  isolation-et-lectures.md : 1 en place, 0 à la fin
+  place-des-documents.md : 0 en place, 15 à la fin
+  tableau-de-bord.md : 1 en place, 0 à la fin
+  vitesse-et-tables-de-totaux.md : 4 en place, 1 à la fin
+Ligne existante et texte exactement « ancien » : oui, pour chaque objet en place
+Chaque fichier garde ses lignes existantes au même numéro : oui
+Tailles après application (caractères, len Python = wc -m en UTF-8) :
+  CLAUDE.md : 21947 -> 22143 (126 -> 126 lignes) 
+  abonnements-formules.md : 23422 -> 25022 (53 -> 54 lignes) sous 40 000
+  abonnements.md : 30095 -> 31096 (97 -> 98 lignes) sous 40 000
+  administration-de-l-editeur.md : 31091 -> 31293 (98 -> 98 lignes) sous 40 000
+  conservation-et-effacements.md : 12519 -> 13177 (52 -> 53 lignes) sous 40 000
+  emails-audit-fichiers.md : 33171 -> 33555 (123 -> 124 lignes) sous 40 000
+  isolation-et-lectures.md : 26852 -> 26907 (98 -> 98 lignes) sous 40 000
+  place-des-documents.md : 0 -> 19224 (0 -> 26 lignes) sous 40 000
+  tableau-de-bord.md : 26480 -> 26563 (91 -> 91 lignes) sous 40 000
+  vitesse-et-tables-de-totaux.md : 34263 -> 37352 (96 -> 97 lignes) sous 40 000
+Renvois des lignes proposées : 0 cassé(s)
+Renvois cassés dans tous les fichiers : 99 avant, 99 après ; de plus qu'avant : 0
+« Prendre « Stockage » » dans les règles après application : 0
+« Place des fichiers déposés » dans les règles après application : 0
+Fichier nouveau : /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/stockage/essai/tete/apres/.claude/rules/place-des-documents.md
+
+==============================================================================
+Version « carte » : propositions-finales-apres-carte.json
+==============================================================================
+Objets : 41 (en place 23, à la fin 18)
+  CLAUDE.md : 2 en place, 0 à la fin
+  abonnements-formules.md : 6 en place, 0 à la fin
+  abonnements.md : 3 en place, 1 à la fin
+  administration-de-l-editeur.md : 2 en place, 0 à la fin
+  conservation-et-effacements.md : 1 en place, 1 à la fin
+  emails-audit-fichiers.md : 1 en place, 0 à la fin
+  isolation-et-lectures.md : 1 en place, 0 à la fin
+  nouveau-piliqi.md : 1 en place, 0 à la fin
+  place-des-documents.md : 0 en place, 15 à la fin
+  tableau-de-bord.md : 1 en place, 0 à la fin
+  tables-de-la-base.md : 1 en place, 0 à la fin
+  vitesse-et-tables-de-totaux.md : 4 en place, 1 à la fin
+Ligne existante et texte exactement « ancien » : oui, pour chaque objet en place
+Chaque fichier garde ses lignes existantes au même numéro : oui
+Tailles après application (caractères, len Python = wc -m en UTF-8) :
+  CLAUDE.md : 22027 -> 22269 (126 -> 126 lignes) 
+  abonnements-formules.md : 31788 -> 32461 (57 -> 57 lignes) sous 40 000
+  abonnements.md : 31080 -> 32090 (97 -> 98 lignes) sous 40 000
+  administration-de-l-editeur.md : 31243 -> 31445 (98 -> 98 lignes) sous 40 000
+  conservation-et-effacements.md : 12519 -> 13181 (52 -> 53 lignes) sous 40 000
+  emails-audit-fichiers.md : 35519 -> 33557 (124 -> 124 lignes) sous 40 000
+  isolation-et-lectures.md : 26882 -> 26937 (98 -> 98 lignes) sous 40 000
+  nouveau-piliqi.md : 15847 -> 15848 (41 -> 41 lignes) sous 40 000
+  place-des-documents.md : 0 -> 19257 (0 -> 26 lignes) sous 40 000
+  tableau-de-bord.md : 26597 -> 26560 (91 -> 91 lignes) sous 40 000
+  tables-de-la-base.md : 36973 -> 37075 (225 -> 225 lignes) sous 40 000
+  vitesse-et-tables-de-totaux.md : 34656 -> 37497 (96 -> 97 lignes) sous 40 000
+Renvois des lignes proposées : 0 cassé(s)
+Renvois cassés dans tous les fichiers : 101 avant, 101 après ; de plus qu'avant : 0
+« Prendre « Stockage » » dans les règles après application : 0
+« Place des fichiers déposés » dans les règles après application : 0
+« fichiers déposés » (ancien nom de la carte) après application : 0
+  note : abonnements-formules.md:56 nomme « Stockage » 4 fois avant, 1 après (ligne réécrite ou renvoi : son contenu est dans place-des-documents.md)
+  note : emails-audit-fichiers.md:124 nomme « Stockage » 4 fois avant, 0 après (ligne réécrite ou renvoi : son contenu est dans place-des-documents.md)
+Fichier nouveau : /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/stockage/essai/carte/apres/.claude/rules/place-des-documents.md
+
+Reprise des 29 corrections [vérifiées] de la relecture (Y présent mot pour mot dans les deux versions, ou adaptée) :
+  G3a : adaptée : ordre écrit pour tout geste qui change la place, pas seulement l'effacement
+  G3b : adaptée : « un refus ne garde pas le résultat du jeton » contredisait demandes-repetees.md l. 35 : le refus s'enregistre sous son jeton et l'écran donne un jeton neuf
+  G3c : adaptée : trois fonctions ; « après la ligne de tête du journal d'audit que le geste écrit, s'il en écrit » (la vérification de la nuit n'en écrit pas)
+  G4a : adaptée : même contenu, liste refaite en points-virgules, avec le doublon (M2)
+  G4b : adaptée : même contenu, phrase à l'indicatif (« les objets d'un envoi s'écrivent dans le compartiment sans verrou, où ils restent … »)
+  G4c : reprise mot pour mot
+  G5a : reprise mot pour mot
+  G5b : reprise mot pour mot
+  G6a : reprise mot pour mot
+  G6b : reprise mot pour mot
+  G7a : reprise mot pour mot
+  G7b+I3c+I4b : adaptée : même contenu, avec « (voir « Charges et TVA ») », l'autoliquidation (G7, option a) et la portée « dans la place de la société »
+  I1 : reprise mot pour mot
+  I4a : reprise mot pour mot
+  I2 : reprise mot pour mot
+  I3a : reprise mot pour mot
+  I3b : adaptée : même contenu, écrit « avec les fichiers rangés dans ses tables : … celles que ses clients y mettent comprises »
+  I3d : reprise mot pour mot
+  I5 : adaptée : « « Stockage » est ajouté » (verbe de la carte) et la réévaluation dite seuil par seuil
+  V20 : reprise mot pour mot
+  V25 : reprise mot pour mot
+  I6a : reprise mot pour mot
+  I6b : adaptée : version carte : prix lu dans `tarifs_fonctions` ; version tête : prix daté avec ceux des options
+  M1 : adaptée : la carte laisse choisir les fonctions aux premières étapes (abonnements-formules.md l. 42) ; « Stockage » choisie avant prend effet à la validation, la place comprise s'appliquant jusque-là
+  I7 : adaptée : même contenu, « trois fonctions »
+  M3 : reprise mot pour mot
+  M4+F2 : reprise mot pour mot
+  F1 : reprise mot pour mot
+  F1b : reprise mot pour mot
+  objet-ligne41 (tete) : repris, renvoi vers « Place des documents déposés »
+  objet-ligne41 (carte) : repris, renvoi vers « Place des documents déposés »
+Les 18 tests manquants de la relecture dans la règle des tests (tete) : 18 sur 18
+Les 18 tests manquants de la relecture dans la règle des tests (carte) : 18 sur 18
+
+Dépôt inchangé par la vérification (empreinte des règles et de CLAUDE.md, git status) : oui
+
+RÉSULTAT : 0 erreur

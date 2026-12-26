@@ -1,0 +1,53 @@
+Impôts et taxes (083) · Troc Multimédia · correction
+Annotation de maquette · ne se code pas
+Correction proposée · « Impôts et taxes » de la société : l'estimation de l'impôt est le travail du comptable, jamais un calcul de PILIQI ; elle se lit comme la règle la dit, sans taux réduit d'office. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « Estimation au 30/11 » devient « Estimation de Cabinet Exemple du 02/12/2027 » : la société lit l'estimation que le chef de mission ou le signataire a remise, jamais un calcul de PILIQI (F18.8 ; D5 ; missions-du-cabinet.md l. 45).
+Changé · « Taux réduit de 15 % jusqu'à 42 500 € … Le cabinet affine l'estimation avant chaque acompte. » devient « Estimation de Cabinet Exemple du 02/12/2027 : impôt …, acomptes versés …, solde estimé … au 15/05/2028. » : le taux réduit ne s'applique que si les trois conditions sont cochées par le cabinet (F18.6 ; D5 ; missions-du-cabinet.md l. 43).
+F18.6 · le taux de 15 % ne vaut que si le cabinet a coché les trois conditions de l'art. 219, I, b du CGI.
+F18.8 · la société ne lit jamais une estimation que PILIQI calcule pour elle (missions-du-cabinet.md l. 43).
+Données fixes · Troc Multimédia a ici déclaré son expert-comptable ; le reste de la page parle encore « du cabinet », comme dans les parties 13 à 17 où 0655 est aussi un dossier lié : le point est à trancher (une société n'a qu'un cabinet à la fois, lié ou déclaré).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Impôts et taxes
+Les impôts de la société, leurs échéances et leur estimation.
+Impôt sur les sociétés 2027
+Estimation de Cabinet Exemple du 02/12/2027 1 133 €
+Bénéfice fiscal estimé 7 552 €
+Acomptes déjà versés 1 830 €
+4e acompte du 15/12 Dispense possible
+En clair Estimation de Cabinet Exemple du 02/12/2027 : impôt 1 133 €, acomptes versés 1 830 €, solde estimé −697 € au 15/05/2028.
+Échéances fiscales
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+15 déc. Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à confirmer avec le cabinet) 0 € Planifié
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 520 € Dans 12 jours
+19 janv. 2028 TVA du 4e trimestre (CA3) Estimation à date · préparée par le cabinet en janvier (octobre à décembre), télétransmise après votre accord 1 463 € Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Dépôt par le cabinet, hors de PILIQI, à noter · date légale 03/05/2028, à confirmer au calendrier fiscal 2028 Planifié

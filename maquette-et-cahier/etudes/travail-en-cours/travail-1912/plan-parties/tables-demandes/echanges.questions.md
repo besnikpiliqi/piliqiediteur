@@ -1,0 +1,12 @@
+- politique du niveau Lien : « Paie », partage « justificatifs déposés » et sélection d'établissements ne se disent pas dans la politique ; choix : la requête les filtre, et les déclencheurs refusent l'écriture (echanges-cabinet-client.md:21,22 ; isolation-cabinets.md:28).
+- fils_messages : un fil ouvert par PILIQI (réglage fiscal signalé) n'a pas d'auteur ; choix : `origine` à « piliqi », auteur vide (cabinets.md:67).
+- fils_messages : un fil n'a ni date attendue ni relance ; seules les demandes et les questions en ont (echanges-cabinet-client.md:17,18).
+- lectures_fils : le comptable suivant lit un fil clos d'un prédécesseur sans y écrire de lecture, un fil clos ne comptant jamais parmi les fils non lus (vitesse-et-tables-de-totaux.md:47).
+- demandes_documents : l'auteur d'une annulation et d'une marque « Paie » se lit au journal d'audit ; la ligne n'en garde que l'instant (demandes-repetees.md:25).
+- demandes_documents, questions_dossier : « Redemander » garde l'échéance de départ ; une nouvelle date demande une nouvelle demande (echanges-cabinet-client.md:17).
+- questions_dossier : une seule réponse par question ; une suite se pose dans une nouvelle question (echanges-cabinet-client.md:17).
+- pieces_deposees : le PDF que PILIQI fait des photos d'une seule pièce est une ligne de rang 0, qui ne compte pas dans la place (emails-audit-fichiers.md:99-101 ; place-des-documents.md:14).
+- pieces_deposees : la fin du lien ne fige pas les dépôts libres : le comptable suivant leur donne suite (echanges-cabinet-client.md:29).
+- documents_remis : la table ne sert qu'au cabinet lié, l'expert-comptable déclaré ne signant ni n'attestant rien ; elle n'est pas aux échanges relus après la fin du lien (cabinets.md:85 ; isolation-cabinets.md:69).
+- variables_paie : une ligne par variable, corrigée par un retrait et une ligne nouvelle ; une prime s'écrit en montant brut, des heures supplémentaires en minutes (missions-du-cabinet.md:23).
+- À TRANCHER · variables_paie : durée de conservation non dite ; choix : dix ans, comme les pièces de paie et les échanges (echanges-cabinet-client.md:27).

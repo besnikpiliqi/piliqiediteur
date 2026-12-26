@@ -1,0 +1,47 @@
+w20.json : déplacée : R18.1-conseil-et-is-estimation-remise #48 -> #47 « Modifier les notes »
+w20.json : retirée (élément disparu) : R18.1-onglets-societe-suspendue #41 « Modifier les notes » (page)
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #98 -> #105 « Fermer »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #100 -> #107 « Annuler »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #99 -> #106 « Reprendre l’identité légale »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #101 -> #108 « Enregistrer la revue »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #89 -> #92 « Ouvrir »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #90 -> #93 « Ouvrir »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #91 -> #95 « Ouvrir »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #92 -> #97 « Ouvrir »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #93 -> #100 « Ouvrir »
+w20.json : retirée (élément disparu) : N18.2-revue-annuelle-vigilance-dossier #94 « Ouvrir » (hors)
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #95 -> #102 « Ouvrir »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #96 -> #103 « Ouvrir »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier #97 -> #104 « Ouvrir »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier-apres #89 -> #102 « Ouvrir »
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier-apres #90 -> #103 « Ouvrir »
+w20.json : retirée (élément disparu) : N18.2-revue-annuelle-vigilance-dossier-apres #91 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N18.2-revue-annuelle-vigilance-dossier-apres #92 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N18.2-revue-annuelle-vigilance-dossier-apres #93 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N18.2-revue-annuelle-vigilance-dossier-apres #94 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N18.2-revue-annuelle-vigilance-dossier-apres #95 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N18.2-revue-annuelle-vigilance-dossier-apres #96 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : Q18.2-dsn-qui-depose-option-a #35 « Télétransmettre la DSN » (page)
+w20.json : retirée (élément disparu) : N18.2-dsn-teletransmise-piliqi-option-question-q18-2 #35 « Noter le dépôt de la DSN » (page)
+w20.json : déplacée : N18.2-revue-annuelle-vigilance-dossier-apres #88 -> #101 « Ouvrir »
+decisions.json : retirée (élément disparu) : R18.1-conseil-et-is-estimation-remise #45 « Enregistrer l’estimation » (page)
+decisions.json : retirée (élément disparu) : R18.1-conseil-et-is-estimation-remise #46 « Remettre au client » (page)
+decisions.json : retirée (élément disparu) : R18.1-onglets-societe-suspendue #39 « Enregistrer l’estimation » (page)
+decisions.json : déplacée : F18.2-R13.2-accueil-chef-de-mission #60 -> #63 « Ouvrir »
+decisions.json : déplacée : F18.2-R13.2-accueil-chef-de-mission #61 -> #64 « Ouvrir »
+decisions.json : déplacée : F18.2-R13.2-accueil-chef-de-mission #62 -> #73 « Ouvrir »
+decisions.json : déplacée : F18.2-R13.2-accueil-chef-de-mission #63 -> #74 « Ouvrir »
+decisions.json : retirée (élément disparu) : F18.2-R13.2-accueil-chef-de-mission #64 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F18.2-R13.2-accueil-chef-de-mission #65 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F18.2-R13.2-accueil-chef-de-mission #66 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F18.2-R13.2-accueil-chef-de-mission #67 « Ouvrir » (hors)
+decisions.json : déplacée : F18.2-R13.1-accueil-proprietaire #89 -> #102 « Ouvrir »
+decisions.json : déplacée : F18.2-R13.1-accueil-proprietaire #90 -> #103 « Ouvrir »
+decisions.json : déplacée : F18.2-R13.1-accueil-proprietaire #91 -> #104 « Ouvrir »
+decisions.json : retirée (élément disparu) : F18.2-R13.1-accueil-proprietaire #92 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F18.2-R13.1-accueil-proprietaire #93 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F18.2-R13.1-accueil-proprietaire #94 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F18.2-R13.1-accueil-proprietaire #95 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F18.2-R13.1-accueil-proprietaire #96 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : F18.2-R13.1-accueil-proprietaire #97 « Ouvrir » (page)
+decisions.json : retirée (élément disparu) : Q18.2-dsn-qui-depose-option-a #36 « Noter le dépôt de la DSN » (page)

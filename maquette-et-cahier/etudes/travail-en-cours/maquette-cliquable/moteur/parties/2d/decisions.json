@@ -1,0 +1,1668 @@
+{
+ "partie": "2d",
+ "commencer": "VC3-code-expire-bientot",
+ "regles": [
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|ca cabinet exemple siren",
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet",
+   "raison": "nom du cabinet en tête du menu : l'identité du cabinet, partie 13 (même choix qu'en partie 03)"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|portefeuille",
+   "decision": "hors",
+   "cible_hors": "16:R16.7-journal-des-dossiers-proprietaire",
+   "raison": "portefeuille du cabinet : dessiné en partie 16 (même choix qu'en partie 03)"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|assistance de piliqi",
+   "decision": "hors",
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.1-accueil-proprietaire"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|règles fiscales veille et mises à jour",
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "veille et mises à jour du cabinet, partie 03 (même compte)"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|ca cabinet exemple siren",
+   "decision": "hors",
+   "cible_hors": "13:R13.5-identite-du-cabinet-membre",
+   "raison": "nom du cabinet : identité du cabinet vue par un membre, partie 13"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|portefeuille",
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R16.7-journal-des-dossiers-membre"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|règles fiscales veille et mises à jour",
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-aucune-version-a-venir",
+   "raison": "veille et mises à jour du cabinet, partie 03"
+  },
+  {
+   "cle": "contenu|valider|",
+   "decision": "page",
+   "cible": "VC2-verification-cabinet-verifiee",
+   "raison": "saisie du code reçu par courrier : le cabinet est vérifié (même compte)"
+  },
+  {
+   "cle": "contenu|déclarer l’inscription|",
+   "decision": "page",
+   "cible": "VC4-declarer",
+   "raison": "« Déclarer l'inscription » : la fenêtre « Déclarer l'inscription à l'Ordre »"
+  },
+  {
+   "cle": "fenetre|déclarer|",
+   "decision": "page",
+   "cible": "VC4-ordre-en-attente",
+   "raison": "« Déclarer » : l'inscription est déclarée, en attente de l'éditeur"
+  },
+  {
+   "cle": "contenu|demander un nouveau courrier|",
+   "decision": "page",
+   "cible": "VC3-nouveau-courrier",
+   "raison": "« Demander un nouveau courrier » : sa fenêtre de confirmation"
+  },
+  {
+   "cle": "fenetre|envoyer un nouveau courrier|",
+   "decision": "page",
+   "cible": "VC3-courrier-epuise",
+   "raison": "nouveau courrier envoyé : l'état « courrier épuisé », où « Demander un nouveau courrier » dit « Déjà demandé »"
+  },
+  {
+   "cle": "contenu|déposer des pièces pour l’éditeur|",
+   "decision": "page",
+   "cible": "VC3-depot-de-pieces",
+   "raison": "« Déposer des pièces pour l'éditeur » : la fenêtre de dépôt"
+  },
+  {
+   "cle": "fenetre|déposer la pièce|",
+   "decision": "page",
+   "cible": "VC3-piece-deposee",
+   "raison": "pièce déposée : l'état « pièce déposée »"
+  },
+  {
+   "cle": "contenu|modifier|",
+   "decision": "page",
+   "cible": "VC4-modifier",
+   "raison": "« Modifier » la déclaration d'inscription : sa fenêtre"
+  },
+  {
+   "cle": "fenetre|enregistrer|",
+   "decision": "page",
+   "cible": "VC4-ordre-en-attente",
+   "raison": "déclaration modifiée : l'inscription reste en attente de l'éditeur"
+  },
+  {
+   "cle": "contenu|corriger|",
+   "decision": "page",
+   "cible": "VC4-modifier",
+   "raison": "« Corriger » la déclaration refusée : la fenêtre de modification (au plus proche : elle est dessinée pour l'état « en attente »)",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|déposer l’attestation|",
+   "decision": "page",
+   "cible": "VC4-attestation",
+   "raison": "« Déposer l'attestation » : sa fenêtre"
+  },
+  {
+   "cle": "fenetre|déposer l’attestation|",
+   "decision": "page",
+   "cible": "VC4-ordre-en-attente",
+   "raison": "attestation déposée : l'inscription est en attente de l'éditeur"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC1-verification-cabinet-v2",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC1-verification-cabinet-v2",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC1-verification-cabinet-v2",
+   "index": 26,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC1-verification-cabinet-v2",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC1-verification-cabinet-v2",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 26,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC2-verification-cabinet-69-20Y-attestation",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 26,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC2-verification-cabinet-verifiee",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC2-bulle-inscription",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC2-bulle-inscription",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC2-bulle-inscription",
+   "index": 26,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC2-bulle-inscription",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC2-bulle-inscription",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC3-courrier-attente",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-courrier-attente",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC3-courrier-attente",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-courrier-attente",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC3-courrier-epuise",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-courrier-epuise",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC3-courrier-epuise",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-courrier-epuise",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC3-code-expire-bientot",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-code-expire-bientot",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC3-code-expire-bientot",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-code-expire-bientot",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC3-nouveau-courrier",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-nouveau-courrier",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC3-nouveau-courrier",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-nouveau-courrier",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC3-depot-de-pieces",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-depot-de-pieces",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC3-depot-de-pieces",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-depot-de-pieces",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC3-piece-deposee",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-piece-deposee",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC3-piece-deposee",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC3-piece-deposee",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC4-declarer",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-declarer",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC4-declarer",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-declarer",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC4-ordre-a-declarer",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-a-declarer",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC4-ordre-a-declarer",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-a-declarer",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC4-ordre-a-reverifier",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC4-ordre-a-reverifier",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-a-reverifier",
+   "index": 26,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC4-ordre-a-reverifier",
+   "index": 30,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-a-reverifier",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC4-ordre-en-attente",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-en-attente",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC4-ordre-en-attente",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-en-attente",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC4-modifier",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-modifier",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC4-modifier",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-modifier",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC4-ordre-introuvable",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-introuvable",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC4-ordre-introuvable",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-introuvable",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC4-attestation",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-attestation",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC4-attestation",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-attestation",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC4-ordre-radiee",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC4-ordre-radiee",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-radiee",
+   "index": 25,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC4-ordre-radiee",
+   "index": 29,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC4-ordre-radiee",
+   "index": 31,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC5-code-en-attente",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC5-code-en-attente",
+   "index": 18,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC5-code-en-attente",
+   "index": 22,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC5-code-en-attente",
+   "index": 24,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC6-cabinet-suspendu",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC6-cabinet-suspendu",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC6-cabinet-suspendu",
+   "index": 25,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC6-cabinet-suspendu",
+   "index": 29,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC6-cabinet-suspendu",
+   "index": 31,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC6-cabinet-resilie",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC6-cabinet-resilie",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC6-cabinet-resilie",
+   "index": 25,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC6-cabinet-resilie",
+   "index": 29,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC6-cabinet-resilie",
+   "index": 31,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "VC6-cabinet-revoque",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC6-cabinet-revoque",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.4-mon-temps-corrigee-retiree-facturee",
+   "candidats_hors": [
+    "17:N17.4-mon-temps-duree-refusee",
+    "17:N17.4-mon-temps-saisie-et-semaine",
+    "17:N17.4-correction-saisie-temps-ligne-semaine-edition",
+    "17:N17.4-retrait-saisie-temps-confirmation"
+   ],
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC6-cabinet-revoque",
+   "index": 25,
+   "libelle": "Mon temps",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+    "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+    "24:N24.1-onglet-factures-piliqi-cabinet-exemple"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "24:N24.1-abonnement-cabinet-espace-du-cabinet",
+   "page": "VC6-cabinet-revoque",
+   "index": 29,
+   "libelle": "Abonnement",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "VC6-cabinet-revoque",
+   "index": 31,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "13:N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+    "26b:N16.10-refus-demande-lien-dr-k-apres",
+    "13:N13.2-page-dossiers-vue-lg-garnier",
+    "13:N13.2-page-dossiers-vue-sv-sarah-v",
+    "26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-membre",
+   "page": "VC7-membre-a-declarer",
+   "index": 6,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "13:N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+    "26b:N16.10-refus-demande-lien-dr-k-apres",
+    "13:N13.2-page-dossiers-vue-lg-garnier",
+    "13:N13.2-page-dossiers-vue-sv-sarah-v",
+    "26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "26b:F26.22-R13.3-dossiers-membre",
+   "page": "VC7-membre-verifiee",
+   "index": 6,
+   "libelle": "Dossiers",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "13:N13.3-page-0731-cafe-rivoli-vue-ib-ines-b",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "VC7-membre-verifiee",
+   "index": 18,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "téléchargement d’un fichier",
+   "page": "VC6-cabinet-resilie",
+   "index": 32,
+   "libelle": "Télécharger l’export complet",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "raison": "réactivation demandée pendant le départ",
+   "decision": "hors",
+   "cible_hors": "24:WC13-reactivation-refusee-depart-en-cours",
+   "page": "VC6-cabinet-resilie",
+   "index": 33,
+   "libelle": "Réactiver",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Vague C : geste sur place",
+   "page": "VC6-cabinet-resilie",
+   "index": 34,
+   "libelle": "Enregistrer mon choix",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "15:R15.2-a-faire-borne-au-role",
+    "26b:F26.22-R13.2-accueil-chef-de-mission",
+    "26b:F26.22-R15.2-a-faire-borne-au-role",
+    "03:E3.5-menu-du-cabinet-version-des-regles"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "VC7-membre-a-declarer",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.7-journal-des-dossiers-periode-vide",
+    "26b:F26.22-R16.7-journal-des-dossiers-membre",
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    "16:N16.3-journal-dossiers-vu-sv-sarah-v",
+    "16:R16.7-journal-des-dossiers-proprietaire"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+   "page": "VC7-membre-a-declarer",
+   "index": 17,
+   "libelle": "Journal des dossiers",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "15:R15.2-a-faire-borne-au-role",
+    "26b:F26.22-R13.2-accueil-chef-de-mission",
+    "26b:F26.22-R15.2-a-faire-borne-au-role",
+    "03:E3.5-menu-du-cabinet-version-des-regles"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R13.2-accueil-chef-de-mission",
+   "page": "VC7-membre-verifiee",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "16:R16.7-journal-des-dossiers-periode-vide",
+    "26b:F26.22-R16.7-journal-des-dossiers-membre",
+    "16:N16.1-journal-dossiers-vu-ib-ines-b",
+    "16:N16.3-journal-dossiers-vu-sv-sarah-v",
+    "16:R16.7-journal-des-dossiers-proprietaire"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "26b:F26.22-R16.7-journal-des-dossiers-membre",
+   "page": "VC7-membre-verifiee",
+   "index": 25,
+   "libelle": "Journal des dossiers",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

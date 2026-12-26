@@ -1,0 +1,62 @@
+Fiche du modèle · déclinaison détachée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · fiche du modèle « Coque cuir iPhone 15 » juste après « Détacher » : la déclinaison Bleu CCU-IP15-BLE n'y est plus, le modèle garde Noir et Marron, bandeau de réussite (catalogue.md l. 52).
+Ajout · une fiche se détache de son modèle sans rien changer de ses documents ni de son stock ; le modèle n'a plus que ses autres déclinaisons, et la fiche détachée reste un produit à part entière (catalogue.md l. 52).
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+CCU-IP15-BLE est détachée de ce modèle. La fiche, ses documents et son stock n'ont pas changé.
+Produits
+Coque cuir iPhone 15
+Coque cuir iPhone 15
+Modèle · 2 déclinaisons suivies en stock
+Archiver le modèle
+Modèle
+Nom
+Coque cuir iPhone 15
+Référence
+CCU-IP15
+Catégorie
+Protection
+Déclinaisons
+Chaque case est une fiche de produit à part : référence, code-barres, prix, stock et seuil restent les siens.
+Sans taille
+Noir 6
+CCU-IP15-NOI Seuil d'alerte 1
+Détacher
+Marron 4
+CCU-IP15-MAR Seuil d'alerte 1
+Détacher

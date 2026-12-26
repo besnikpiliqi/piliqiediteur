@@ -1,0 +1,44 @@
+{
+ "partie": "site-public/pour-votre-activite",
+ "ecrans": [
+  {
+   "code": "SP5",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP5-pour-votre-activite.html",
+     "titre": "PILIQI · Pour votre activité",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "PILIQI connaît votre métier, et vous dit ses limites.",
+     "Vendre mieux, sans rien oublier de la loi",
+     "Vendre dans l’Union",
+     "Du devis au chantier, situation par situation",
+     "Sur place ou à emporter, à chaque ticket son taux",
+     "Chaque séjour, sa taxe de séjour",
+     "Contrats à durée et dépôts de garantie",
+     "Le livre de police, tenu dans PILIQI",
+     "Chaque statut, sa règle",
+     "Soins, enseignement",
+     "Micro-entrepreneurs",
+     "Franchise en base",
+     "Agriculture",
+     "Associations",
+     "Chaque territoire, ses taux et son heure",
+     "Essayez PILIQI sur un établissement de votre métier."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Soins, enseignementSoins, enseignement : chaque ligne exonérée porte son motif et l’article de loi qui la fonde ; les frais avancés pour vot"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+Trop de saisies
+P PILIQI
+Déjà inscrit ? Se connecter
+Saisir le code du courrier
+Saisissez le SIREN et le code imprimés sur le courrier recommandé. La personne qui saisit ce code devient propriétaire de l'inscription de la société.
+Trop de saisies depuis cette adresse en une heure : réessayez plus tard. Vous pourrez réessayer à 10:47.
+SIREN
+[CHAMP 006 371 298]
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP ]
+Votre compte
+Si vous avez inscrit la société, saisissez l'adresse e-mail et le mot de passe de votre inscription : vos comptes restent. Sinon, choisissez votre adresse e-mail et votre mot de passe : vous devenez propriétaire, et les comptes créés avant vous sont retirés de la société ; votre adresse ne servira à vous connecter qu'une fois confirmée par le lien qui lui sera envoyé.
+Adresse e-mail
+[CHAMP [adresse masquée]]
+Mot de passe
+[CHAMP ••••••••••]
+Valider
+Vous n'avez plus le courrier ? Me connecter pour demander un nouveau courrier
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

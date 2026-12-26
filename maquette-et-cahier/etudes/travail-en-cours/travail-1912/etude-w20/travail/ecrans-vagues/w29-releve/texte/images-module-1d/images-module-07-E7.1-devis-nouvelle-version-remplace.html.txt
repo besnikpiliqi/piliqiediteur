@@ -1,0 +1,136 @@
+Devis
+Annotation de maquette · ne se code pas
+Correction proposée · E7.1 · La nouvelle version d'un devis envoyé prend un nouveau numéro de la série et remplace l'ancien, qui devient « Remplacé » : aujourd'hui la page écrit « par DEV-MTR-2027-000074-2 », un numéro qui n'est pas de la série et sans devis dans la liste. Proposé : « par DEV-MTR-2027-000082 », le numéro qui suit le dernier émis de la série (DEV-MTR-2027-000081 du 28/11/2027), et la nouvelle version dans la liste (documents-de-vente.md l. 35 ; devis.md l. 22 ; devis.md l. 27).
+C1 · décision de l'éditeur du 10/12/2026 : un devis émis ne se modifie plus : « Nouvelle version » fait un brouillon qui remplace l'ancien, et l'acceptation ne s'efface jamais (devis.md). Code civil, 1103 et 1193.
+Ajout · E7.1 · Un devis remplacé par une nouvelle version numérotée : « Remplacé », avec le numéro de la version qui le remplace ; l'ancien reste lisible et figé.
+R63 · numéroter et émettre un devis (D1 de l'étude) : le numéro DEV et la date d'émission se prennent à la première émission, par « Envoyer par e-mail » ou « Émettre », et se gardent ; le PDF d'un brouillon porte « Brouillon, sans valeur d'offre ».
+Q7.1 , recommandation appliquée (a) : une nouvelle version numérotée remplace l'ancienne et un devis émis ne se modifie plus (devis.md).
+Changé · « Remplacé par DEV-MTR-2027-000074-2 » devient « Remplacé par DEV-MTR-2027-000082 » (documents-de-vente.md l. 35 ; devis.md l. 22 ; devis.md l. 27).
+Ajout · une ligne s'ajoute en tête de la liste : « DEV-MTR-2027-000082 · Créé le 02/12/2027 · SAS Nettoyage Pro Est · Envoyé · 488,80 € · 01/01/2028 », avec, sous le statut, « Remplace DEV-MTR-2027-000074 » ; « encore 29 j » sous la validité, comme sur les autres devis envoyés (documents-de-vente.md l. 35 ; devis.md l. 22 ; devis.md l. 27).
+Changé · « Affichage de 1 à 6 sur 6 résultats » devient « Affichage de 1 à 7 sur 7 résultats » ; « Total TTC : 1 305,81 € » devient « Total TTC : 1 794,61 € » (1 305,81 + 488,80) ; la tuile « Devis » passe de 6 à 7 (la tuile « 2 devis attendent une réponse » reste juste : DEV-MTR-2027-000075 et DEV-MTR-2027-000082) (documents-de-vente.md l. 35 ; devis.md l. 22 ; devis.md l. 27).
+Données fixes · Montreuil, devis DEV-MTR-2027-000082 : émis le 02/12/2027, nouvelle version de DEV-MTR-2027-000074 pour SAS Nettoyage Pro Est, 488,80 € TTC, envoyée ; DEV-MTR-2027-000074 est « Remplacé » ; la ligne de bande ci-dessus ne dit plus « 000074-2 » (donnees-fixes-des-images.md l. 119 ; documents-de-vente.md l. 35 ; devis.md l. 22 ; devis.md l. 27).
+Données fixes · Devis de Montreuil dans l'ordre de leurs dates (table donnees-fixes-des-images.md l. 125) : « DEV-MTR-2027-000078 » (SAS Nettoyage Pro Est, créé le 14/10/2027, 223,90 €) devient « DEV-MTR-2027-000069 » ; « DEV-MTR-2027-000077 » (Place de marché en ligne, 24/10/2027) devient « DEV-MTR-2027-000070 » ; « DEV-MTR-2027-000075 » (Opérateur Mobile Exemple, 07/11/2027) devient « DEV-MTR-2027-000072 » ; « DEV-MTR-2027-000076 » (Éco-organisme (bonus réparation), 21/11/2027) devient « DEV-MTR-2027-000073 » ; les quatre remplacements se font ensemble, là où la page montre ces numéros ; la liste, triée par numéro, remet ses lignes dans l'ordre des numéros (documents-de-vente.md l. 27 et l. 33 ; documents-de-vente.md l. 31 ; devis.md l. 27).
+Données fixes · Bande : la ligne qui donne « DEV-MTR-2027-000081 du 28/11/2027 » comme dernier devis émis avant DEV-MTR-2027-000082 reste telle quelle, et elle ne vaut plus pour la date : DEV-MTR-2027-000081 est le devis de Marion Lefèvre du 01/12/2027, et DEV-MTR-2027-000082 du 02/12/2027 le suit bien. L'écran ne change pas pour ce point (documents-de-vente.md l. 27 et l. 33 ; devis.md l. 27 ; donnees-fixes-des-images.md l. 125).
+Changé · Affichage seul, aucune règle ne change : la ligne « Remplace DEV-MTR-2027-000074 » de DEV-MTR-2027-000082 et la ligne « par DEV-MTR-2027-000082 » de DEV-MTR-2027-000074 passent dans le cadre « Ajout » de leur statut, dont le trait pointillé les barrait.
+Changé · Colonne « Statut » : le mot « Remplacé », écrit sans pastille, prend la pastille grise (fi-badge gray), sa sous-ligne « par DEV-MTR-2027-000082 » restant dessous : chaque état a une couleur et un mot (affichage seul, aucune règle ne change) (ecrans.md l. 64 ; devis.md l. 22).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+Nouveau devis N
+Devis 7 2 devis attendent une réponse
+À envoyer 1 1 brouillon
+Expirent sous 7 jours 1 205,90 € à relancer
+À transformer en facture 1 59,80 € acceptés
+Statut
+Tous
+Brouillon
+Envoyé
+Accepté
+Refusé
+Expiré
+Transformé en facture
+Expirent dans les 7 jours
+À transformer en facture
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Client ↕
+Statut ↕
+TTC ↕
+Validité ↕
+À faire
+Actions
+DEV-MTR-2027-000082
+Créé le 02/12/2027
+SAS Nettoyage Pro Est
+Envoyé Remplace DEV-MTR-2027-000074
+488,80 €
+01/01/2028 encore 29 j
+DEV-MTR-2027-000074
+Créé le 23/11/2027
+SAS Nettoyage Pro Est
+Remplacé par DEV-MTR-2027-000082
+488,80 €
+23/12/2027 encore 20 j
+DEV-MTR-2027-000073
+Créé le 21/11/2027
+Éco-organisme (bonus réparation)
+Accepté
+59,80 €
+21/12/2027
+À transformer en facture
+DEV-MTR-2027-000072
+Créé le 07/11/2027
+Opérateur Mobile Exemple
+Envoyé
+205,90 €
+07/12/2027 encore 4 j
+Expire le 07/12/2027
+DEV-MTR-2027-000070
+Créé le 24/10/2027
+Place de marché en ligne
+Refusé
+248,80 €
+23/11/2027
+DEV-MTR-2027-000069
+Créé le 14/10/2027
+SAS Nettoyage Pro Est
+Transformé en facture
+223,90 €
+13/11/2027
+Brouillon
+Créé le 02/12/2027
+Place de marché en ligne
+Brouillon
+78,61 €
+01/01/2028
+À envoyer
+Affichage de 1 à 7 sur 7 résultats Total TTC : 1 794,61 €
+Par page
+10
+25
+50
+100

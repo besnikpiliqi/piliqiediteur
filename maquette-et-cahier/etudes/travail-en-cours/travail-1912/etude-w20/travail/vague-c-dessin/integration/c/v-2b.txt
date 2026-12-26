@@ -1,0 +1,16 @@
+partie 2b · pages construites : 116 (index compris : 117)
+  éléments cliquables contrôlés : 1763 ; décisions : 792 mécaniques, 556 par règle, 415 par élément, 0 à décider
+  marques : affichage 194, hors 2, lien 645, lien-exemple 15, lien-partie 816, manque 74, sans-effet 17
+  entrées de menu reliées à une autre partie : 816
+  atteignables depuis index.html : 117 / 117
+  atteignables depuis « Commencer » par les seuls liens des pages : 16 / 116
+
+ERREURS (8) :
+   N10-politique-de-confidentialite : href introuvable ../site-public/favicon.svg
+   N10-politique-de-confidentialite : href introuvable ../site-public/polices/red-hat-display-latin-wght-normal.woff2
+   N11-conditions-generales : href introuvable ../site-public/favicon.svg
+   N11-conditions-generales : href introuvable ../site-public/polices/red-hat-display-latin-wght-normal.woff2
+   N12-cookies-et-traceurs : href introuvable ../site-public/favicon.svg
+   N12-cookies-et-traceurs : href introuvable ../site-public/polices/red-hat-display-latin-wght-normal.woff2
+   N9-mentions-legales : href introuvable ../site-public/favicon.svg
+   N9-mentions-legales : href introuvable ../site-public/polices/red-hat-display-latin-wght-normal.woff2

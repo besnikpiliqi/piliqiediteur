@@ -1,0 +1,55 @@
+Juridique · 0633 · Inès B. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Juridique · 0633 · Inès B. · page refusée : l'onglet « Juridique » du dossier 0633 Lebrun Mobile, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).
+Ajout · « Cette page n'est pas ouverte à votre compte. » : à un rôle qui ne lit pas la mission, la page ne dit que cette phrase, sans rien lire du client (missions-du-cabinet.md l. 15 ; ecrans.md l. 71).
+Ajout · « Juridique » ne s'ouvre qu'au juriste et au signataire du dossier (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 et l. 41).
+Ajout · La ligne « Votre rôle dans ce dossier » (equipe-du-cabinet.md l. 48).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Cette page n'est pas ouverte à votre compte.

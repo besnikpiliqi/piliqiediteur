@@ -1,0 +1,3 @@
+etape1 ok
+reindex analyse 1
+reindex échec

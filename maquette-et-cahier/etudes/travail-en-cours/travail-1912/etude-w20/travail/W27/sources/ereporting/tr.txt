@@ -1,0 +1,168 @@
+                                                                                MAJ août 2026
+
+
+ Données de transaction (e-reporting de transaction) à transmettre à
+      l’administration en application de l’article 290 du CGI
+          E-reporting des opérations réalisées avec une personne non assujettie
+                              (Business to Consumer - BtoC)
+
+    Données de transaction des opérations avec une personne non assujettie à la TVA
+                            à transmettre à l’administration
+              (mentionnées à l’article 242 nonies M de l’annexe II au CGI)
+
+Données liées à la transmission de e-reporting
+
+SIREN du redevable du e-reporting (= numéro d'identification attribué à l'assujetti
+fournisseur du bien ou service en application du 1er alinéa de l'article R.123-221 du Code
+de Commerce)
+Période au titre de laquelle la transmission est effectuée ( pour les fréquences, se reporter
+à la page J’approfondis mes connaissances sur la réforme)
+Mention + Option pour le paiement de la taxe d’après les débits / si le redevable du e-
+reporting a opté
+
+
+Données de transaction avec une personne non assujettie, à transmettre de façon
+agrégée par jour
+Date du jour
+Pour chaque catégorie de transactions listée ci-dessous :
+     - livraisons de bien soumises à la TVA,
+     - prestations de services soumises à la TVA,
+     - livraisons de biens et prestations de services réalisées par des assujettis établis en
+     France et qui ne sont pas situées en France en application du 1° de l’article 258 A et
+     de l’article 259 B du CGI (opérations intracommunautaires),
+     - opérations donnant lieu à l’application des régimes prévus au e du 1 de l’article 266
+     et aux articles 268 et 297 A du CGI (TVA sur la marge),
+sont attendues les données suivantes, exprimées en euros :
+✔ la base d’imposition totale HT des opérations de la journée,
+✔ le montant de TVA correspondante,
+S’il y a plusieurs taux de TVA applicables à ces opérations, ces données doivent être
+transmises pour chaque taux de TVA.
+       E-reporting des opérations réalisées avec une personne assujettie à la TVA non établie en
+                                                 France
+                 (Business to Business – BtoB international dont intracommunautaire)
+
+                Référence au II de l’article 242 nonies M de                    Donnée de la facture
+Attendue à
+                l’annexe II (renvoi à l’article 41 septies D de
+compter de
+                              l’annexe IV au CGI)
+Données obligatoires présentes sur toutes les factures à transmettre à l’administration
+             Numéro d'identification mentionné au 1er alinéa de
+ 1/09/2026   l'article R.123-221 du Code de Commerce (SIREN) -
+             assujetti                                              Cela correspond au SIREN de l’entreprise
+                                                                    établie en France, qu’elle soit le fournisseur
+             Numéro d'identification mentionné au 1er alinéa de ou le client dans l’opération
+ 1/09/2026   l'article R.123-221 du Code de Commerce (SIREN) -
+             client
+                                                                    N° d’identification de la partie non établie
+             Identifiant défini à l’article 41 septies K.-2° de     en France (N° de TVA intracommunautaire
+ 1/09/2026
+             l’annexe IV au CGI                                     ou n° de registre étranger) – il peut s’agir du
+                                                                    fournisseur ou du client dans l’opération.
+ 1/09/2026   Pays (du lieu d'établissement du fournisseur)          Pays du fournisseur
+ 1/09/2026   Pays (du lieu d'établissement du destinataire)         Pays du client
+             Mention de la catégorie de l'opération : livraison de Catégorie de l’opération réalisée : vente de
+ 1/09/2026   biens (LB) / prestations de services (PS) / constituée biens ou prestation de services ou plusieurs
+             des deux catégories (LBPS)                             opérations distinctes sur la facture
+ 1/09/2026   Date d'émission de la facture                          Date de la facture
+                                                                    Numéro de la facture (fondé sur une
+ 1/09/2026   Numéro unique de la facture
+                                                                    séquence chronologique et continue)
+                                                                    Montant HT (mentionné distinctement) par
+ 1/09/2026 Total hors taxe par taux d'imposition
+                                                                    taux de TVA
+             Montant de la taxe correspondante par taux
+ 1/09/2026                                                          Montant de TVA par taux
+             d'imposition
+ 1/09/2026   Taux de TVA applicable (à différencier si multiples)   Taux de TVA
+ 1/09/2026   Somme totale à payer HT                                Montant HT total de la facture
+ 1/09/2026   Montant de la taxe à payer                             Montant de TVA total de la facture
+ 1/09/2026   Code / désignation devise de la facture                Devise de la facture
+             Dénomination précise du bien livré ou du service       Détail de l’opération - bien ou service
+ 1/09/2027
+             rendu                                                  rendu (ligne de facture)
+                                                                    Détail de l’opération – quantité (ligne de
+ 1/09/2027 Quantité de biens livrés ou de services rendus
+                                                                    facture)
+             Prix unitaire hors taxe de chaque bien livré ou        Détail de l’opération – prix unitaire HT
+ 1/09/2027
+             service rendu                                          (ligne de facture)
+Autres données obligatoires à transmettre à l’administration, présentes sur certaines factures
+uniquement (cela va dépendre de l’opération)
+           Numéro individuel d'identification prévu à l'article
+                                                                    N° de TVA intracommunautaire du
+ 1/09/2026 286 ter du CGI (n° TVA intracommunautaire ) -
+                                                                    fournisseur, quand il est établi en France
+           assujetti
+           Numéro individuel d'identification prévu à l'article
+                                                                    N° de TVA intracommunautaire du
+ 1/09/2026 286 ter du CGI (n° TVA intracommunautaire ) -
+                                                                    représentant fiscal le cas échéant
+           représentant fiscal de l'assujetti
+ 1/09/2026 Numéro individuel d'identification prévu à l'article     N° de TVA intracommunautaire du client,
+          286 ter du CGI (n° TVA intracommunautaire ) -
+                                                                   quand il est établi en France
+          client
+          Numéro de la facture rectifiée en cas d’émission         Numéro de la facture initiale rectifiée, le
+1/09/2026
+          d’une facture rectificative                              cas échéant
+          Option pour le paiement de la taxe d'après les           Mention en cas d’option à la TVA sur les
+1/09/2026
+          débits                                                   débits
+                                                                   Motif d’exonération de TVA par référence
+                                                                   au CGI ou à la directive 2006/112/CE du 28
+            En cas d’exonération, la référence à la disposition    novembre 2006 ou à toute autre mention
+1/09/2026
+            légale                                                 indiquant que l'opération bénéficie d'une
+                                                                   mesure d'exonération.
+                                                                   Vise aussi le régime de la franchise en base.
+1/09/2026 Mention + Autofacturation /                              Mention en cas d’autofacturation
+                                                                   Régimes particuliers de TVA dont régime
+                                                                   de la marge :
+                                                                + Régime particulier – Agences de
+          Référence à un régime particulier visé aux 15° et 16° voyage /, + Régime particulier – Biens
+1/09/2026
+          du I de l'article 242 nonies A de l'annexe II au CGI d'occasion /, + Régime particulier – Objets
+                                                                d'art /,
+                                                                + Régime particulier – Objets de collection
+                                                                et d'antiquité /
+                                                                   Mention en cas d’autoliquidation de TVA
+1/09/2026 Mention + Autoliquidation /
+                                                                   par l’acquéreur ou le preneur
+                                                                   Mention en cas d’appartenance à un
+1/09/2026 Mention + Membre d'un assujetti unique /
+                                                                   assujetti unique
+                                                                   Date (si elle est différente de la date
+            Date de la livraison de biens ou de la fin
+1/09/2026                                                          d’émission de la facture) à laquelle est
+            d’exécution de la prestation de services
+                                                                   réalisée la livraison de biens ou est achevée
+                                                                   la prestation de services
+            Date de l’acompte versé si elle est différente de la   Date de versement de l’acompte (si
+1/09/2026
+            date d’émission de la facture                          différente de la date de la facture)
+                                                                   Minoration du prix (rabais, remises,
+                                                                   ristournes ou escomptes, acquis et
+                                                                   chiffrables lors de l'opération et
+1/09/2027 Minoration de prix (rabais, remises, ristournes)
+                                                                   directement liés à cette opération) :
+                                                                   montant de la réduction, TVA
+                                                                   correspondante et taux applicable
+                                                                   Majoration du prix (ex : frais de transport) :
+1/09/2027 Majoration de prix (frais et charges)                    montant de la charge, TVA et taux
+                                                                   applicable
+            Adresse de livraison des biens, si différente de
+1/09/2027                                                          Adresse de livraison du bien
+            l'adresse du client
+                                                                   Date de la facture initiale rectifiée /
+            Date d’émission de la facture rectifiée en cas
+1/09/2027                                                          annulée (en cas de facture rectificative ou
+            d'émission de facture rectificative
+                                                                   d’avoir)
+                                                                   Mention en cas de possibilité d’escompte
+1/09/2027 Mention d'escompte
+                                                                   offert sur la facture
+            Eco-participation (art. L 541-10 du Code de
+1/09/2027                                                          Eco-participation (montant)
+            l’environnement)
+

@@ -1,0 +1,171 @@
+L'occasion dans les autres écrans
+Annotation de maquette · ne se code pas
+Ajout · E12.6 · Le tableau de bord de Troc Multimédia · Nantes · Talensac : deux lignes s'ajoutent à « À faire », celle d'un dépôt arrivé à échéance (rendre l'objet, prolonger ou appliquer le contrat) et celle d'un dépôt vendu dont la somme est à régler au déposant ; chacune mène à la page des dépôts.
+Ajout · E12.6 · les deux messages sont ceux de la règle du dépôt-vente, avec le numéro d'ordre du dépôt (2027-829 et 2027-830) et la somme due, calculée une fois à la vente (105,00 €).
+D13 · R116 · dépôt-vente : contrat ; l'objet entre au stock à la réception, à stock 1, au prix convenu ; à la vente, facture d'achat « Créée par le dépôt-vente » de la somme due ; « Régler le déposant », « Prolonger », « Rendre l'objet ».
+Correction proposée · l'entrée « Tableau de bord » de la page ouverte se marque ouverte dans le menu : l'entrée de la page ouverte est toujours au menu, marquée (nouveau-piliqi.md l. 34). Elle s'applique, sauf si vous dites non.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+NT Nantes · Talensac TROC MULTIMÉDIA · NTE
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Tableau de bord
+JM
+Vendredi 3 décembre 2027
+Bonjour J. Masson
+Propriétaire de TROC MULTIMÉDIA · Nantes · Talensac
+Nouveau devis
+Facture d'achat
+Déconnexion
+Aujourd'hui
+Ventes du jour 189,00 € TTC 157,50 € HT · 1 ticket, 0 facture
+Encaissé 189,00 € Carte bancaire 189,00 €
+Panier moyen 189,00 € TTC, sur 1 vente
+Caisses 1 caisse ouverte C. Guérin · fermée d'elle-même à la clôture de la journée
+Les caisses
+Chiffre d'affaires
+Cette semaine depuis lundi
+7 207,94 € HT
+8 649,55 € TTC · 72 factures
+↓ -3 % (en baisse de 3 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+4 194,59 € HT
+5 033,51 € TTC · 38 factures
+↓ -11 % (en baisse de 11 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+379 563,85 € HT
+455 476,62 € TTC · 3187 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 11
+Urgent 1
+En attente 7
+Pour information 3
+Urgent Factures
+3 factures en retard de paiement
+Voir
+En attente Dépôt-vente
+Dépôt n° 2027-829 arrivé à échéance : rendez l'objet, prolongez le dépôt ou appliquez le contrat.
+Voir
+En attente Dépôt-vente
+Dépôt n° 2027-830 vendu le 01/12 : 105,00 € à régler au déposant.
+Voir
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Voir
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Voir
+En attente Devis
+1 devis accepté à transformer en facture
+Voir
+En attente Achats
+1 facture d'achat à valider
+Voir
+En attente Achats
+1 pièce du fournisseur manquante
+Voir
+Pour information Stock
+1 produit en stock bas
+Voir
+Pour information Avoirs
+3 avoirs non utilisés : 82,70 € de crédit à rendre ou à déduire
+Voir
+Pour information Caisse
+1 caisse encore ouverte, fermée d'elle-même à la clôture de la journée
+Voir
+Dernières ventes
+Toutes les factures
+TK-NTE-2027-008139
+Client comptoir · Aujourd'hui à 09:02 · C. Guérin
+189,00 € Payée
+TK-NTE-2027-008138
+Client comptoir · Hier à 18:41 · C. Guérin
+397,80 € Payée
+TK-NTE-2027-008137
+Client comptoir · Hier à 18:02 · C. Guérin
+109,60 € Payée
+TK-NTE-2027-008136
+Client comptoir · Hier à 17:21 · C. Guérin
+636,00 € Payée
+TK-NTE-2027-008135
+Client comptoir · Hier à 16:42 · C. Guérin
+59,80 € Payée
+TK-NTE-2027-008134
+Client comptoir · Hier à 16:08 · C. Guérin
+397,80 € Payée
+Factures à encaisser
+4 826,20 € restant dû
+6 factures, dont 3 en retard (3 215,30 €)
+En retard 3 215,30 € À échoir 1 610,90 €
+FAC-NTE-2027-000401
+Place de marché en ligne · 29 jours de retard
+1 750,50 €
+FAC-NTE-2027-000406
+Place de marché en ligne · 19 jours de retard
+821,80 €
+FAC-NTE-2027-000409
+Place de marché en ligne · 5 jours de retard
+643,00 €
+Voir les factures à encaisser
+Stock à surveiller
+Produits en stock bas
+Jeu PS5 (occasion)
+JEU-PS5-OC
+0 seuil 3
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Les ventes HT émises, moins les avoirs émis, mois par mois, dans cet établissement.
+Sur 12 mois : 379 021,61 € HT Meilleurs mois : octobre 2027 et novembre 2027 (39 091,14 € chacun)
+0 €
+10 000 €
+20 000 €
+30 000 €
+40 000 €
+Janv. J
+Févr. F
+Mars M
+Avr. A
+Mai M
+Juin J
+Juil. J
+Août A
+Sept. S
+Oct. O
+39,09 k€
+Nov. N
+Déc. D
+Décembre 2027 : mois en cours, arrêté au 03/12/2027.
+Voir les chiffres

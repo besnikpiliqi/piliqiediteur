@@ -1,0 +1,1832 @@
+{
+ "partie": "07",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E7.9-tableau-de-bord-de-la-societe-a-faire",
+   "index": 29,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E7.9-tableau-de-bord-de-la-societe-a-faire",
+   "index": 30,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-refuse",
+   "raison": "W20 : écran dessiné (E090, W20l)",
+   "w20": "W20l",
+   "page": "E7.1-devis-colonne-envoi",
+   "index": 49,
+   "libelle": "Voir DEV-MTR-2027-000070",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-refuse",
+   "raison": "W20 : écran dessiné (E090, W20l)",
+   "w20": "W20l",
+   "page": "E7.1-devis-filtres-retracte-et-hors-etablissement",
+   "index": 48,
+   "libelle": "Voir DEV-MTR-2027-000070",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-refuse",
+   "raison": "W20 : écran dessiné (E090, W20l)",
+   "w20": "W20l",
+   "page": "E7.1-devis-etat-retracte",
+   "index": 49,
+   "libelle": "Voir DEV-MTR-2027-000070",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-refuse",
+   "raison": "W20 : écran dessiné (E090, W20l)",
+   "w20": "W20l",
+   "page": "E7.1-devis-nouvelle-version-remplace",
+   "index": 48,
+   "libelle": "Voir DEV-MTR-2027-000070",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-refuse",
+   "raison": "W20 : écran dessiné (E090, W20l)",
+   "w20": "W20l",
+   "page": "E7.2-devis-noter-le-refus",
+   "index": 40,
+   "libelle": "Noter le refus",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-refuse",
+   "raison": "W20 : écran dessiné (E090, W20l)",
+   "w20": "W20l",
+   "page": "F7.8-devis-tuile-a-relancer",
+   "index": 48,
+   "libelle": "Voir DEV-MTR-2027-000070",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.1-fiche-devis-refuse",
+   "index": 35,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20l",
+   "page": "N7.1-fiche-devis-refuse",
+   "index": 34,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.1-devis-colonne-envoi",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.1-fiche-devis-refuse",
+   "index": 33,
+   "libelle": "Devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-apercu-pdf-avoir",
+   "raison": "W20 : écran dessiné (E110, W20l)",
+   "w20": "W20l",
+   "page": "N7.2-envois",
+   "index": 37,
+   "libelle": "Voir le PDF envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-apercu-pdf-avoir",
+   "raison": "W20 : écran dessiné (E110, W20l)",
+   "w20": "W20l",
+   "page": "N7.2-envois-en-echec",
+   "index": 35,
+   "libelle": "Voir le PDF envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-apercu-pdf-avoir",
+   "raison": "W20 : écran dessiné (E110, W20l)",
+   "w20": "W20l",
+   "page": "N7.2-envois-lecture-seule",
+   "index": 37,
+   "libelle": "Voir le PDF envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-apercu-pdf-avoir",
+   "raison": "W20 : écran dessiné (E110, W20l)",
+   "w20": "W20l",
+   "page": "N7.3-modele-confirmation-d-acceptation",
+   "index": 37,
+   "libelle": "Voir le PDF envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-apercu-pdf-avoir",
+   "raison": "W20 : écran dessiné (E110, W20l)",
+   "w20": "W20l",
+   "page": "N7.3-modele-envoi-d-un-avoir",
+   "index": 37,
+   "libelle": "Voir le PDF envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-envois",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 40,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-envois",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 41,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-rappel-d-un-devis",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 32,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-confirmation-d-acceptation",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 33,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-envois",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 34,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "12:F12.9-facture-pdf",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 35,
+   "libelle": "Voir le PDF envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-envois",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 36,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "12:F12.9-facture-pdf",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 38,
+   "libelle": "Voir le PDF envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.1-devis-colonne-envoi",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 37,
+   "libelle": "Voir le PDF envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "raison": "W20 : écran dessiné (E111, W20l)",
+   "w20": "W20l",
+   "page": "E7.1-devis-colonne-envoi",
+   "index": 50,
+   "libelle": "Voir DEV-MTR-2027-000069",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "raison": "W20 : écran dessiné (E111, W20l)",
+   "w20": "W20l",
+   "page": "E7.1-devis-filtres-retracte-et-hors-etablissement",
+   "index": 49,
+   "libelle": "Voir DEV-MTR-2027-000069",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "raison": "W20 : écran dessiné (E111, W20l)",
+   "w20": "W20l",
+   "page": "E7.1-devis-etat-retracte",
+   "index": 50,
+   "libelle": "Voir DEV-MTR-2027-000069",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "raison": "W20 : écran dessiné (E111, W20l)",
+   "w20": "W20l",
+   "page": "E7.1-devis-nouvelle-version-remplace",
+   "index": 49,
+   "libelle": "Voir DEV-MTR-2027-000069",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "raison": "W20 : écran dessiné (E111, W20l)",
+   "w20": "W20l",
+   "page": "F7.8-devis-tuile-a-relancer",
+   "index": 49,
+   "libelle": "Voir DEV-MTR-2027-000069",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "index": 35,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "index": 36,
+   "libelle": "Voir le message envoyé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20l",
+   "page": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "index": 34,
+   "libelle": "Télécharger le PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.1-devis-colonne-envoi",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+   "index": 33,
+   "libelle": "Devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.6-fiche-ticket-annulation-bordereau-notee",
+   "raison": "W20 : écran dessiné (E240, W20l)",
+   "w20": "W20l",
+   "page": "N7.6-detaxe-noter-l-annulation",
+   "index": 37,
+   "libelle": "Noter l’annulation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.8-ventes-distance-fin-inscription-notee",
+   "raison": "W20 : écran dessiné (E241, W20l)",
+   "w20": "W20l",
+   "page": "N7.8-ventes-a-distance-noter-la-fin-de-l-inscription",
+   "index": 21,
+   "libelle": "Noter la fin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.15-guichet-unique-oss",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.8-ventes-distance-fin-inscription-notee",
+   "index": 17,
+   "libelle": "Déclarations du guichet unique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.15-declaration-guichet-unique-paiement-note",
+   "raison": "W20 : écran dessiné (E242, W20l)",
+   "w20": "W20l",
+   "page": "N7.15-declaration-oss-noter-le-paiement",
+   "index": 25,
+   "libelle": "Noter le paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.15-declaration-guichet-unique-paiement-note",
+   "index": 17,
+   "libelle": "attestation-depot-OSS-T4-2027.pdf",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.15-declaration-guichet-unique-paiement-note",
+   "index": 20,
+   "libelle": "Télécharger le registre (CSV)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.15-declaration-guichet-unique-paiement-note",
+   "index": 21,
+   "libelle": "Télécharger le registre (XLSX)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "raison": "W20 : écran dessiné (E243, W20l)",
+   "w20": "W20l",
+   "page": "F7.5-fiche-devis-sans-autorisation",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 8,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 34,
+   "libelle": "Toutes les factures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 11,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 26,
+   "libelle": "Factures et devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 28,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 35,
+   "libelle": "TK-MTR-2027-008192",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 36,
+   "libelle": "TK-MTR-2027-008191",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 37,
+   "libelle": "TK-MTR-2027-008190",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 38,
+   "libelle": "TK-MTR-2027-008189",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 39,
+   "libelle": "TK-MTR-2027-008188",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 40,
+   "libelle": "TK-MTR-2027-008187",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "candidats_hors": [
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ",
+    "03:E3.6-taux-saint-martin"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 41,
+   "libelle": "Produits en stock bas",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.6-taux-a-une-date",
+   "candidats_hors": [
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ",
+    "03:E3.6-taux-saint-martin"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 42,
+   "libelle": "Carte microSD 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "raison": "W20 : écran dessiné (E244, W20l)",
+   "w20": "W20l",
+   "page": "F7.5-fiche-devis-sans-autorisation",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 8,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 34,
+   "libelle": "Toutes les factures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 11,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 26,
+   "libelle": "Factures et devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 28,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 35,
+   "libelle": "TK-MTR-2027-008192",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 36,
+   "libelle": "TK-MTR-2027-008191",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 37,
+   "libelle": "TK-MTR-2027-008190",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 38,
+   "libelle": "TK-MTR-2027-008189",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 39,
+   "libelle": "TK-MTR-2027-008188",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 40,
+   "libelle": "TK-MTR-2027-008187",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 41,
+   "libelle": "Produits en stock bas",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "index": 42,
+   "libelle": "Carte microSD 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "raison": "W20 : écran dessiné (E245, W20l)",
+   "w20": "W20l",
+   "page": "F7.5-fiche-devis-sans-autorisation",
+   "index": 8,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 10,
+   "libelle": "Factures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 11,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 26,
+   "libelle": "Factures et devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 28,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 34,
+   "libelle": "Tous 11",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 35,
+   "libelle": "Particuliers 6",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 36,
+   "libelle": "Professionnels 5",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 37,
+   "libelle": "Colonnes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 38,
+   "libelle": "Client ↑",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 39,
+   "libelle": "À encaisser ↕",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 40,
+   "libelle": "Solde créditeur ↕",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 41,
+   "libelle": "Dernier achat ↕",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 42,
+   "libelle": "Alex Martin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 43,
+   "libelle": "Voir Alex Martin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-verifications-vies",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 44,
+   "libelle": "Atelier Mobile Bruxelles SRL",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-verifications-vies",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 46,
+   "libelle": "Voir Atelier Mobile Bruxelles SRL",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 49,
+   "libelle": "Voir Camille Roux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-professionnel",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 50,
+   "libelle": "Éco-organisme (bonus réparation)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-professionnel",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 52,
+   "libelle": "Voir Éco-organisme (bonus réparation)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 53,
+   "libelle": "Eden Faure",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 54,
+   "libelle": "Voir Eden Faure",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 55,
+   "libelle": "Lou Garnier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 57,
+   "libelle": "Voir Lou Garnier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 58,
+   "libelle": "Noa Petit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 59,
+   "libelle": "Voir Noa Petit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-professionnel",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 60,
+   "libelle": "Opérateur Mobile Exemple",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-professionnel",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 62,
+   "libelle": "Voir Opérateur Mobile Exemple",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-professionnel",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 63,
+   "libelle": "Place de marché en ligne",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-professionnel",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 65,
+   "libelle": "Voir Place de marché en ligne",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 66,
+   "libelle": "Sacha Bernard",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-particulier-menu",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 68,
+   "libelle": "Voir Sacha Bernard",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.3-fiche-client-professionnel",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20l",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 71,
+   "libelle": "Voir SAS Nettoyage Pro Est",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : écran dessiné (E246, W20l)",
+   "w20": "W20l",
+   "page": "F7.5-fiche-devis-sans-autorisation",
+   "index": 10,
+   "libelle": "Factures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 8,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 11,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 26,
+   "libelle": "Factures et devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 28,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : geste d’affichage",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 34,
+   "libelle": "Tout 872",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.4-factures-et-devis-validite-et-conditions",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 35,
+   "libelle": "Factures 12",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.6-detaxe-bordereau-note",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 36,
+   "libelle": "Tickets 860",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 47,
+   "libelle": "Voir TK-MTR-2027-008192",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 48,
+   "libelle": "Voir TK-MTR-2027-008191",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 49,
+   "libelle": "Voir TK-MTR-2027-008190",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 50,
+   "libelle": "Voir TK-MTR-2027-008189",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 51,
+   "libelle": "Voir TK-MTR-2027-008188",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 52,
+   "libelle": "Voir TK-MTR-2027-008187",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "raison": "W20 : écran dessiné (E247, W20l)",
+   "w20": "W20l",
+   "page": "F7.5-fiche-devis-sans-autorisation",
+   "index": 11,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 8,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 10,
+   "libelle": "Factures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 26,
+   "libelle": "Factures et devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 28,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.7-fiche-avoir-retractation",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 40,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.7-fiche-avoir-retractation",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 41,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.7-fiche-avoir-retractation",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20l",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 42,
+   "libelle": "Voir AV-MTR-2027-000033",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "raison": "W20 : écran dessiné (E248, W20l)",
+   "w20": "W20l",
+   "page": "F7.5-fiche-devis-sans-autorisation",
+   "index": 26,
+   "libelle": "Factures et devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "index": 8,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "index": 10,
+   "libelle": "Factures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "index": 11,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "index": 28,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : écran dessiné (E249, W20l)",
+   "w20": "W20l",
+   "page": "F7.5-fiche-devis-sans-autorisation",
+   "index": 28,
+   "libelle": "Relances",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 8,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 10,
+   "libelle": "Factures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 11,
+   "libelle": "Avoirs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 26,
+   "libelle": "Factures et devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.2-envois",
+   "raison": "W20 : lien du lot",
+   "w20": "W20l",
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 33,
+   "libelle": "Voir les relances parties",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.9-fiche-client-prefere-le-papier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "E7.3-fiche-client-cinq-salaries",
+   "index": 33,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.3-fiche-client-cinq-salaries",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "E7.9-fiche-client-prefere-le-papier",
+   "index": 33,
+   "libelle": "Clients",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-lien-devis-recapitulatif",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N7.10-logo",
+   "index": 34,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E7.2-devis-retirer-le-lien-confirmation",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N7.10-logo",
+   "index": 37,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-lien-devis-recapitulatif",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N7.10-logo-refus-svg",
+   "index": 34,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.10-logo-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N7.10-logo-refus-svg",
+   "index": 37,
+   "libelle": "Déposer un logo",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.1-lien-devis-recapitulatif",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N7.10-logo-vide",
+   "index": 34,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.10-logo",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N7.10-logo-vide",
+   "index": 37,
+   "libelle": "Déposer un logo",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.12-imprimer-un-bon-de-livraison-refus-quantite",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N7.12-imprimer-un-bon-de-livraison",
+   "index": 34,
+   "libelle": "Imprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.12-imprimer-un-bon-de-livraison",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N7.12-imprimer-un-bon-de-livraison-refus-quantite",
+   "index": 34,
+   "libelle": "Imprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 20:N20.1-joindre-un-document-libelle (#43)",
+   "w20": "W25-jumeau",
+   "page": "N7.10-logo",
+   "index": 36,
+   "libelle": "Remplacer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.3-fiche-facture-rejetee",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 09:C9.1-avoir-interne-non-transmis (#35)",
+   "w20": "W25-jumeau",
+   "page": "N7.12-imprimer-un-bon-de-livraison",
+   "index": 33,
+   "libelle": "FAC-MTR-2027-000394",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.3-fiche-facture-rejetee",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 09:C9.1-avoir-interne-non-transmis (#35)",
+   "w20": "W25-jumeau",
+   "page": "N7.12-imprimer-un-bon-de-livraison-refus-quantite",
+   "index": 33,
+   "libelle": "FAC-MTR-2027-000394",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.9-ventes-dans-l-union",
+   "index": 17,
+   "libelle": "Télécharger (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.9-ventes-dans-l-union-aucune-vente",
+   "index": 17,
+   "libelle": "Télécharger (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-prete",
+   "index": 18,
+   "libelle": "Télécharger (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-noter-le-depot",
+   "index": 18,
+   "libelle": "Télécharger (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-deposee",
+   "index": 19,
+   "libelle": "Télécharger (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-noter-le-paiement",
+   "index": 19,
+   "libelle": "Télécharger (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-en-retard",
+   "index": 18,
+   "libelle": "Télécharger (CSV)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.9-ventes-dans-l-union",
+   "index": 18,
+   "libelle": "Télécharger (XLSX)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.9-ventes-dans-l-union-aucune-vente",
+   "index": 18,
+   "libelle": "Télécharger (XLSX)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-prete",
+   "index": 19,
+   "libelle": "Télécharger (XLSX)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-noter-le-depot",
+   "index": 19,
+   "libelle": "Télécharger (XLSX)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-deposee",
+   "index": 20,
+   "libelle": "Télécharger (XLSX)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-noter-le-paiement",
+   "index": 20,
+   "libelle": "Télécharger (XLSX)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "page": "N7.15-declaration-oss-en-retard",
+   "index": 19,
+   "libelle": "Télécharger (XLSX)",
+   "decision": "affichage",
+   "raison": "W20 : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "telechargements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 suite : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "suite",
+   "page": "N7.15-declaration-guichet-unique-paiement-note",
+   "index": 18,
+   "libelle": "Télécharger (CSV)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 suite : téléchargement d’un fichier (bulle « Fichier téléchargé »)",
+   "w20": "suite",
+   "page": "N7.15-declaration-guichet-unique-paiement-note",
+   "index": 19,
+   "libelle": "Télécharger (XLSX)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "raison": "W20 suite : écran dessiné (E243, W20l)",
+   "w20": "suite",
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "raison": "W20 suite : écran dessiné (E243, W20l)",
+   "w20": "suite",
+   "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "raison": "W20 suite : écran dessiné (E243, W20l)",
+   "w20": "suite",
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "raison": "W20 suite : écran dessiné (E243, W20l)",
+   "w20": "suite",
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "raison": "W20 suite : écran dessiné (E243, W20l)",
+   "w20": "suite",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 45,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 48,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 51,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 56,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 61,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 64,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 67,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+   "index": 70,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  }
+ ]
+}

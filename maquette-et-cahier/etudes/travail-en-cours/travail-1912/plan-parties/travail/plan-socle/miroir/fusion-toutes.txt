@@ -1,0 +1,261 @@
+ACTION	nom ajouté : piliqi_migrations · rôle · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : piliqi_app · rôle · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : piliqi_controle · rôle · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : ReglesDIsolation · registre · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : poser_le_contexte · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : retirer_le_contexte · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : ContexteDeLaBase::dansLaTransaction · action · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : sans_casse_ni_accents · fonction de la base · commun/tables-de-la-base · L03 · conflit (de commun/tables-de-la-base)
+ACTION	nom ajouté : forme_compacte · fonction de la base · commun/tables-de-la-base · L03 · conflit (de commun/tables-de-la-base)
+ACTION	nom ajouté : garde_ajout_seul · fonction de la base · commun/tables-de-la-base · L03 · conflit (de commun/tables-de-la-base)
+ACTION	nom ajouté : garde_colonnes_figees · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : fuseau_du_territoire · fonction de la base · commun/tables-de-la-base · L03 · conflit (de commun/tables-de-la-base)
+ACTION	nom ajouté : jour_de_l_etablissement · fonction de la base · commun/tables-de-la-base · L03 · conflit (de commun/tables-de-la-base)
+ACTION	nom ajouté : garde_auteur_de_l_etablissement · fonction de la base · commun/tables-de-la-base · L04 · conflit (de commun/tables-de-la-base)
+ACTION	nom ajouté : verrouiller_proprietaire_de_la_societe · fonction de la base · commun/tables-de-la-base · L04 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : EnregistrerJeton · action · commun/demandes-repetees · L08 · conflit (de commun/tables-de-la-base)
+ACTION	nom ajouté : InscrireAuJournal · action · commun/emails-audit-et-fichiers · L05 · conflit (de commun/tables-de-la-base)
+ACTION	nom ajouté : EmettreFactureAction · action · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : CreerFactureAction · action · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : PrendreUnNumero · action · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : CalculerVente · action · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : ReporterReglement · action · etablissement/factures · L22 · fixé (de etablissement/factures)
+ACTION	nom ajouté : NoterTransmission · action · etablissement/factures · L39 · fixé (de etablissement/factures)
+ACTION	nom ajouté : AjouterAuxTotauxDesVentes · action · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : LireLesTotauxDesVentes · lecture · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	source ajoutée : LireLesTotauxDesVentes ← etablissement/tableau-de-bord
+ACTION	nom ajouté : totaux_ventes_jour · table de totaux · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	source ajoutée : totaux_ventes_jour ← etablissement/tableau-de-bord
+ACTION	nom ajouté : totaux_ventes_taux_jour · table de totaux · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	source ajoutée : totaux_ventes_taux_jour ← etablissement/tableau-de-bord
+ACTION	nom ajouté : totaux_produits_jour · table de totaux · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	source ajoutée : totaux_produits_jour ← etablissement/tableau-de-bord
+ACTION	nom ajouté : totaux_clients_jour · table de totaux · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	source ajoutée : totaux_clients_jour ← etablissement/tableau-de-bord
+ACTION	nom ajouté : DernieresVentes · lecture · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	source ajoutée : DernieresVentes ← etablissement/tableau-de-bord
+ACTION	nom ajouté : FacturesAEncaisser · lecture · etablissement/factures · L22 · fixé (de etablissement/factures)
+ACTION	source ajoutée : FacturesAEncaisser ← etablissement/tableau-de-bord
+ACTION	nom ajouté : PreuvesEtVisasASuivre · lecture · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	source ajoutée : PreuvesEtVisasASuivre ← etablissement/tableau-de-bord
+ACTION	nom mis en conflit : factures_chercher_par_nom
+ACTION	nom ajouté : FactureEmise · événement · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : factures_ventes_et_achats_du_cabinet · fonction de la base · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : factures_tenue_par_mon_cabinet · fonction de la base · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : lignes_facture_ventes_et_achats_du_cabinet · fonction de la base · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : factures_honoraires_de_la_mission · fonction de la base · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : statistiques_documents_par_jour · fonction de la base · etablissement/factures · L21 · fixé (de etablissement/factures)
+ACTION	nom ajouté : GardeDesFonctions · garde · societe/fonctions-et-options · L90 · conflit (de etablissement/factures)
+ACTION	nom ajouté : EnregistrerPaiementAction · action · etablissement/paiements · L22 · demandé (de etablissement/factures)
+ACTION	nom ajouté : EncaisserEnPlusieursModesAction · action · etablissement/paiements · L22 · demandé (de etablissement/factures)
+ACTION	nom ajouté : ContrePasserPaiementAction · action · etablissement/paiements · L22 · demandé (de etablissement/factures)
+ACTION	nom ajouté : TableDeTotaux · contrat · etablissement/tableau-de-bord · L91 · conflit (de etablissement/factures)
+ACTION	nom ajouté : EnvoyerDocumentAction · action · etablissement/relances · L27 · demandé (de etablissement/factures)
+ACTION	nom ajouté : Relancer · action · etablissement/relances · L27 · demandé (de etablissement/factures)
+ACTION	nom ajouté : CreerLien · action · etablissement/lien-de-paiement · L82 · demandé (de etablissement/factures)
+ACTION	nom ajouté : RetirerLien · action · etablissement/lien-de-paiement · L82 · demandé (de etablissement/factures)
+ACTION	nom ajouté : Transmettre · action · societe/facture-electronique · L39 · demandé (de etablissement/factures)
+ACTION	nom ajouté : Redeposer · action · societe/facture-electronique · L39 · demandé (de etablissement/factures)
+ACTION	nom ajouté : RelancerLaTransmissionAction · action · societe/facture-electronique · L39 · demandé (de etablissement/factures)
+ACTION	nom ajouté : InscrireEvenement · action · etablissement/caisse-securisee · L24 · demandé (de etablissement/factures)
+ACTION	nom ajouté : TvaDeLaPeriode · lecture · societe/tva · L35 · conflit (de etablissement/factures)
+ACTION	nom mis en conflit : RegistreDesTotaux
+ACTION	nom ajouté : EtatDesTotaux · lecture · etablissement/tableau-de-bord · L91 · fixé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : CompteursDesListes · composant · etablissement/tableau-de-bord · L92 · fixé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : SourceDeLAFaire · contrat · etablissement/tableau-de-bord · L29 · fixé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : totaux_encaissements_jour · table de totaux · etablissement/paiements · L22 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : totaux_a_encaisser · table de totaux · etablissement/paiements · L22 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : totaux_achats_jour · table de totaux · etablissement/factures-d-achat · L17 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : totaux_stock_jour · table de totaux · etablissement/produits · L17 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : totaux_avoirs_ouverts · table de totaux · etablissement/avoirs · L23 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : PreferencesDuTableauDeBord · action · societe/tableau-de-bord · L29 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : StockASurveiller · lecture · etablissement/produits · L17 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : CaissesOuvertes · lecture · etablissement/les-caisses · L24 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : LignesDesAchatsValides · lecture · etablissement/factures-d-achat · L17 · demandé (de etablissement/tableau-de-bord)
+ACTION	nom ajouté : ImporterEnChargeAction · action · societe/charges · L40 · fixé (de societe/charges)
+ACTION	nom ajouté : EnvoyerDesFichiersEnControleAction · action · societe/charges · L34 · fixé (de societe/charges)
+ACTION	nom ajouté : charges_a_valider_des_liens_du_cabinet · fonction de la base · societe/charges · L34 · fixé (de societe/charges)
+ACTION	colonne demandée : factures · preparation_modele_repete_id bigint NULL, clé (etablissement à etablissement/factures (de etablissement/factures)
+ACTION	colonne demandée : factures · chantier_id bigint NULL, clé (etablissement_id, chantier_id) à etablissement/factures (de etablissement/factures)
+ACTION	colonne demandée : factures · numero_situation smallint NULL CHECK > 0 ; CHECK (numero_sit à etablissement/factures (de etablissement/factures)
+ACTION	colonne demandée : lignes_facture · avancement_cumule integer NULL CHECK BETWEEN 0 AND 10000 (po à etablissement/factures (de etablissement/factures)
+ACTION	colonne demandée : questions_pieces · etablissement_id bigint NOT NULL, copié du suivi de la pièce à cabinet/ventes-et-achats (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : clients · anonymisation_refusee_le timestamptz, écrite par le refus de à etablissement/clients (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : remboursements_signales · echec_le timestamptz, date de l'échec signalé par le prestat à etablissement/paiement-en-ligne (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : devis · uuid uuid NOT NULL DEFAULT uuidv7(), unique (etablissement_i à etablissement/devis (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : rachats · nature text NOT NULL DEFAULT 'rachat' CHECK IN ('rachat', 'd à etablissement/livre-de-police (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : devis · retractation_recue_le date (date de réception, écrite par «  à etablissement/devis (de etablissement/tableau-de-bord)
+ACTION	colonne demandée : users · dirigeant_non_salarie boolean NOT NULL DEFAULT false à societe/comptes (de societe/charges)
+ACTION	table demandée : attestations_assurance → societe/identite (Société) ; par — ; demandée par etablissement/factures, etablissement/tableau-de-bord
+ACTION	table conflit : attestations_assurance_etablissements → societe/identite (Société) ; par — ; demandée par etablissement/factures, etablissement/tableau-de-bord
+ACTION	table proposée : baremes_kilometriques → societe/charges (Site) ; par societe/charges ; demandée par —
+ACTION	table demandée : chantiers → etablissement/chantiers (Établissement) ; par — ; demandée par etablissement/factures
+ACTION	table demandée : contrats_depot → etablissement/livre-de-police (Établissement) ; par — ; demandée par etablissement/tableau-de-bord
+ACTION	table demandée : contrats_location → etablissement/contrats-de-location (Établissement) ; par — ; demandée par etablissement/tableau-de-bord
+ACTION	table demandée : depots_garantie → etablissement/contrats-de-location (Établissement) ; par — ; demandée par etablissement/tableau-de-bord
+ACTION	table demandée : ecritures_de_la_societe → societe/ecritures (Société) ; par — ; demandée par societe/charges
+ACTION	table demandée : etats_preuve_facture → etablissement/factures (Établissement) ; par — ; demandée par etablissement/tableau-de-bord
+ACTION	table demandée : factures_recues → societe/facture-electronique (Société) ; par — ; demandée par societe/charges
+ACTION	table demandée : fins_exercice → etablissement/clotures-de-caisse (Société) ; par — ; demandée par etablissement/tableau-de-bord
+ACTION	table demandée : hebergements → etablissement/taxe-de-sejour (Établissement) ; par — ; demandée par etablissement/factures
+ACTION	table demandée : immobilisations_de_la_societe → societe/immobilisations (Société) ; par — ; demandée par societe/charges
+ACTION	table proposée : lignes_modele_repete → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table proposée : modeles_repetes → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table demandée : oppositions_retenue → etablissement/chantiers (Établissement) ; par — ; demandée par etablissement/tableau-de-bord
+ACTION	table demandée : periodes_taxe_sejour → etablissement/taxe-de-sejour (Établissement) ; par — ; demandée par etablissement/tableau-de-bord
+ACTION	table proposée : pieces_bordereau_detaxe → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table proposée : pieces_preuve_operation → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table proposée : preparations_modele_repete → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par etablissement/tableau-de-bord
+ACTION	table demandée : prorata_deduction → societe/credit-de-tva-et-prorata (Société) ; par — ; demandée par societe/charges
+ACTION	table proposée : regularisations_detaxe → etablissement/factures (Établissement) ; par etablissement/factures ; demandée par —
+ACTION	table demandée : remboursements_detaxe → etablissement/paiements (Établissement) ; par — ; demandée par etablissement/factures
+ACTION	table proposée : reprises_totaux → etablissement/tableau-de-bord (Établissement) ; par etablissement/tableau-de-bord ; demandée par —
+ACTION	table proposée : reprises_totaux_societe → etablissement/tableau-de-bord (Société) ; par etablissement/tableau-de-bord ; demandée par —
+ACTION	table demandée : reversements_taxe_sejour → etablissement/taxe-de-sejour (Établissement) ; par — ; demandée par etablissement/tableau-de-bord
+ACTION	table demandée : sejours → etablissement/sejours-en-cours (Établissement) ; par — ; demandée par etablissement/factures
+ACTION	table proposée : tva_collectee_des_cadeaux → societe/charges (Société) ; par societe/charges ; demandée par —
+ACTION	table proposée : types_de_charge_piliqi → societe/charges (Site) ; par societe/charges ; demandée par —
+ACTION	index demandé : produits_stock_a_surveiller_idx sur produits à etablissement/produits (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/produits)
+ACTION	index demandé : devis_a_suivre_idx sur devis à etablissement/devis (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/devis)
+ACTION	index demandé : clotures_caisse_personnelles_derniere_idx sur clotures_caisse_personnelles à etablissement/les-caisses (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/les-caisses)
+ACTION	index demandé : paiements_vendeur_idx sur paiements à etablissement/paiements (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/paiements)
+ACTION	index demandé : factures_achat_validees_idx sur factures_achat à etablissement/factures-d-achat (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/factures-d-achat)
+ACTION	index demandé : lignes_achat_facture_idx sur lignes_achat à etablissement/factures-d-achat (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/factures-d-achat)
+ACTION	index demandé : factures_achat_brouillons_idx sur factures_achat à etablissement/factures-d-achat (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/factures-d-achat)
+ACTION	index demandé : totaux_a_encaisser_ouverts_idx sur totaux_a_encaisser à etablissement/paiements (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/paiements)
+ACTION	index demandé : totaux_avoirs_ouverts_restants_idx sur totaux_avoirs_ouverts à etablissement/avoirs (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/avoirs)
+ACTION	index demandé : demandes_personnes_ouvertes_etablissement_idx sur demandes_personnes à societe/donnees-personnelles (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (societe/donnees-personnelles)
+ACTION	index demandé : clients_anonymisation_refusee_idx sur clients à etablissement/clients (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/clients)
+ACTION	index demandé : factures_client_ouvertes_idx sur factures à etablissement/factures (de etablissement/tableau-de-bord) : absent de la fiche
+ACTION	index demandé : devis_client_en_cours_idx sur devis à etablissement/devis (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/devis)
+ACTION	index demandé : devis_client_idx sur devis à etablissement/devis (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/devis)
+ACTION	index demandé : periodes_taxe_sejour_a_suivre_idx sur periodes_taxe_sejour à etablissement/taxe-de-sejour (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/taxe-de-sejour)
+ACTION	index demandé : depots_garantie_a_rendre_idx sur depots_garantie à etablissement/contrats-de-location (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/contrats-de-location)
+ACTION	index demandé : preparations_modele_repete_a_revoir_idx sur preparations_modele_repete à etablissement/factures (de etablissement/tableau-de-bord) : table proposée, sans fiche chez etablissement/factures : l’index entre dans sa fiche
+ACTION	index demandé : contrats_depot_a_echeance_idx sur contrats_depot à etablissement/livre-de-police (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/livre-de-police)
+ACTION	index demandé : etats_preuve_facture_a_suivre_idx sur etats_preuve_facture à etablissement/factures (de etablissement/tableau-de-bord) : table proposée, sans fiche chez etablissement/factures : l’index entre dans sa fiche
+ACTION	index demandé : transmissions_pdp_a_suivre_idx sur transmissions_pdp à societe/facture-electronique (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (societe/facture-electronique)
+ACTION	index demandé : unicité (etablissement_id,jour,territoire,taux,nature) sur totaux_ventes_taux_jour à etablissement/factures (de etablissement/tableau-de-bord) : différent : la fiche de etablissement/factures dit totaux_ventes_taux_jour_cle_unique (etablissement_id,jour,territoire,taux_tva,nature,pays,type_oss,trimestre_corrige)
+ACTION	index demandé : unicité (etablissement_id,jour,vendeur_id,mode) sur totaux_encaissements_jour à etablissement/paiements (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/paiements)
+ACTION	index demandé : unicité (etablissement_id,jour,societe_id,fournisseur_id) sur totaux_achats_jour à etablissement/factures-d-achat (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/factures-d-achat)
+ACTION	index demandé : unicité (etablissement_id,jour) sur totaux_stock_jour à etablissement/produits (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/produits)
+ACTION	index demandé : unicité (etablissement_id,vendeur_id,jour_echeance,nature) sur totaux_a_encaisser à etablissement/paiements (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/paiements)
+ACTION	index demandé : unicité (etablissement_id,avoir ou client) sur totaux_avoirs_ouverts à etablissement/avoirs (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (etablissement/avoirs)
+ACTION	index demandé : unicité (societe_id,user_id,ecran) sur preferences_tableau_de_bord à societe/tableau-de-bord (de etablissement/tableau-de-bord) : propriétaire pas encore écrit (societe/tableau-de-bord)
+FORME	registre : CompterFacture sans lot
+FORME	registre : RegistreAEncaisser sans lot
+FORME	registre : RegistreAEncaisser : signature « nom à confirmer »
+FORME	registre : CompterPiece sans lot
+FORME	registre : CompterPiece : signature « nom à confirmer »
+FORME	registre : factures_chercher_par_nom sans lot
+FORME	registre : factures_chercher_par_nom (fonction de la base) : signature sans ses paramètres « (…) » en tête : « recherche par nom de client, index trigramme »
+FORME	registre : lien_actif_du_cabinet_pour_les_charges sans lot
+FORME	registre : lien_actif_du_cabinet_pour_les_charges (fonction de la base) : signature sans ses paramètres « (…) » en tête : « rôle du compte, équipe du dossier, cabinet vérifié et actif »
+FORME	registre : compte_dans_la_place sans lot
+FORME	registre : compte_dans_la_place (fonction de la base) : signature sans ses paramètres « (…) » en tête : « ajout d'un envoi à la place des documents (oui ou non) »
+FORME	etablissement/factures : RembourserLaDetaxe sans lot : refusé au registre
+FORME	etablissement/factures : EmettreAvoirAction sans lot : refusé au registre
+FORME	etablissement/factures : ImputerAvoirSurSesFacturesAction sans lot : refusé au registre
+FORME	etablissement/factures : SortirDuStock sans lot : refusé au registre
+FORME	etablissement/factures : GenererEcriture sans lot : refusé au registre
+FORME	etablissement/factures : EnregistrerJeton sans lot : refusé au registre
+FORME	etablissement/factures : InscrireAuJournal sans lot : refusé au registre
+FORME	etablissement/factures : garde_ajout_seul sans lot : refusé au registre
+FORME	etablissement/factures : garde_auteur_de_l_etablissement sans lot : refusé au registre
+FORME	etablissement/factures : jour_de_l_etablissement sans lot : refusé au registre
+FORME	etablissement/factures : sans_casse_ni_accents sans lot : refusé au registre
+FORME	etablissement/factures : TvaDeLaPeriode : signature « nom à confirmer »
+FORME	etablissement/factures : fuseau_du_territoire sans lot : refusé au registre
+FORME	etablissement/tableau-de-bord : EtatDesTotaux (lecture) : signature sans ses paramètres « (…) » en tête
+FORME	etablissement/tableau-de-bord : TvaDeLaPeriode : signature « nom à confirmer »
+FORME	etablissement/tableau-de-bord : PreferencesDuTableauDeBord : signature « nom à confirmer »
+FORME	etablissement/tableau-de-bord : AnonymiserLesFiches sans lot : refusé au registre
+FORME	etablissement/tableau-de-bord : AnonymiserLesFiches : signature « nom à confirmer »
+FORME	etablissement/tableau-de-bord : FichesAAnonymiser sans lot : refusé au registre
+FORME	etablissement/tableau-de-bord : FichesAAnonymiser : signature « nom à confirmer »
+FORME	etablissement/tableau-de-bord : StockASurveiller : signature « nom à confirmer »
+FORME	etablissement/tableau-de-bord : CaissesOuvertes : signature « nom à confirmer »
+FORME	etablissement/tableau-de-bord : LignesDesAchatsValides : signature « nom à confirmer »
+FORME	etablissement/tableau-de-bord : QuestionsDesPieces sans lot : refusé au registre
+FORME	etablissement/tableau-de-bord : QuestionsDesPieces : signature « nom à confirmer »
+FORME	etablissement/tableau-de-bord : GardeDesFonctions : signature « nom à confirmer »
+FORME	societe/charges : en-tête du .noms.tsv « nom | sorte | signature | partie | lot | etat | source » au lieu de « # nom | sorte | signature | partie | lot | etat | source »
+FORME	societe/charges : retirer_de_la_place sans lot : refusé au registre
+FORME	societe/charges : ReglerLesTypesHabituelsAction sans lot : refusé au registre
+FORME	societe/charges : GenererLesEcritures sans lot : refusé au registre
+FORME	societe/charges : CreerUneImmobilisationAction sans lot : refusé au registre
+FORME	societe/charges : EnregistrerJeton sans lot : refusé au registre
+FORME	societe/charges : InscrireAuJournal sans lot : refusé au registre
+FORME	societe/charges : AvertirParLaCloche sans lot : refusé au registre
+FORME	societe/charges : sans_casse_ni_accents sans lot : refusé au registre
+FORME	societe/charges : forme_compacte sans lot : refusé au registre
+AVIS	noms voisins « generer ecriture » : GenererEcriture (à cabinet/ecritures ; etablissement/factures) ; GenererLesEcritures (à societe/ecritures ; societe/charges) : un seul nom pour une même chose, ou la différence dite en section 9
+AVIS	societe/charges : baremes_kilometriques au niveau « Site » pour une partie de l’espace societe (societe/charges) : niveau ou propriétaire à revoir
+AVIS	etablissement/tableau-de-bord : fins_exercice au niveau « Société » pour une partie de l’espace etablissement (etablissement/clotures-de-caisse) : niveau ou propriétaire à revoir
+AVIS	etablissement/tableau-de-bord : reprises_totaux_societe au niveau « Société » pour une partie de l’espace etablissement (etablissement/tableau-de-bord) : niveau ou propriétaire à revoir
+AVIS	societe/charges : types_de_charge_piliqi au niveau « Site » pour une partie de l’espace societe (societe/charges) : niveau ou propriétaire à revoir
+AVIS	etablissement/tableau-de-bord : produits_stock_a_surveiller_idx sur produits : propriétaire pas encore écrit (etablissement/produits)
+AVIS	etablissement/tableau-de-bord : devis_a_suivre_idx sur devis : propriétaire pas encore écrit (etablissement/devis)
+AVIS	etablissement/tableau-de-bord : clotures_caisse_personnelles_derniere_idx sur clotures_caisse_personnelles : propriétaire pas encore écrit (etablissement/les-caisses)
+AVIS	etablissement/tableau-de-bord : paiements_vendeur_idx sur paiements : propriétaire pas encore écrit (etablissement/paiements)
+AVIS	etablissement/tableau-de-bord : factures_achat_validees_idx sur factures_achat : propriétaire pas encore écrit (etablissement/factures-d-achat)
+AVIS	etablissement/tableau-de-bord : lignes_achat_facture_idx sur lignes_achat : propriétaire pas encore écrit (etablissement/factures-d-achat)
+AVIS	etablissement/tableau-de-bord : factures_achat_brouillons_idx sur factures_achat : propriétaire pas encore écrit (etablissement/factures-d-achat)
+AVIS	etablissement/tableau-de-bord : totaux_a_encaisser_ouverts_idx sur totaux_a_encaisser : propriétaire pas encore écrit (etablissement/paiements)
+AVIS	etablissement/tableau-de-bord : totaux_avoirs_ouverts_restants_idx sur totaux_avoirs_ouverts : propriétaire pas encore écrit (etablissement/avoirs)
+AVIS	etablissement/tableau-de-bord : demandes_personnes_ouvertes_etablissement_idx sur demandes_personnes : propriétaire pas encore écrit (societe/donnees-personnelles)
+AVIS	etablissement/tableau-de-bord : clients_anonymisation_refusee_idx sur clients : propriétaire pas encore écrit (etablissement/clients)
+AVIS	etablissement/tableau-de-bord : devis_client_en_cours_idx sur devis : propriétaire pas encore écrit (etablissement/devis)
+AVIS	etablissement/tableau-de-bord : devis_client_idx sur devis : propriétaire pas encore écrit (etablissement/devis)
+AVIS	etablissement/tableau-de-bord : periodes_taxe_sejour_a_suivre_idx sur periodes_taxe_sejour : propriétaire pas encore écrit (etablissement/taxe-de-sejour)
+AVIS	etablissement/tableau-de-bord : depots_garantie_a_rendre_idx sur depots_garantie : propriétaire pas encore écrit (etablissement/contrats-de-location)
+AVIS	etablissement/tableau-de-bord : preparations_modele_repete_a_revoir_idx sur preparations_modele_repete : table proposée, sans fiche chez etablissement/factures : l’index entre dans sa fiche
+AVIS	etablissement/tableau-de-bord : contrats_depot_a_echeance_idx sur contrats_depot : propriétaire pas encore écrit (etablissement/livre-de-police)
+AVIS	etablissement/tableau-de-bord : etats_preuve_facture_a_suivre_idx sur etats_preuve_facture : table proposée, sans fiche chez etablissement/factures : l’index entre dans sa fiche
+AVIS	etablissement/tableau-de-bord : transmissions_pdp_a_suivre_idx sur transmissions_pdp : propriétaire pas encore écrit (societe/facture-electronique)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,jour,vendeur_id,mode) sur totaux_encaissements_jour : propriétaire pas encore écrit (etablissement/paiements)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,jour,societe_id,fournisseur_id) sur totaux_achats_jour : propriétaire pas encore écrit (etablissement/factures-d-achat)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,jour) sur totaux_stock_jour : propriétaire pas encore écrit (etablissement/produits)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,vendeur_id,jour_echeance,nature) sur totaux_a_encaisser : propriétaire pas encore écrit (etablissement/paiements)
+AVIS	etablissement/tableau-de-bord : unicité (etablissement_id,avoir ou client) sur totaux_avoirs_ouverts : propriétaire pas encore écrit (etablissement/avoirs)
+AVIS	etablissement/tableau-de-bord : unicité (societe_id,user_id,ecran) sur preferences_tableau_de_bord : propriétaire pas encore écrit (societe/tableau-de-bord)
+CONFLIT	EnregistrerJeton : 3 signatures différentes (paramètres différents), sans signature fixée par commun/demandes-repetees : commun/tables-de-la-base « (?string $jeton, string $action, string $classe, User $auteur, array $parametres » ; etablissement/factures « (jeton, contenu de la demande) : inscrit le jeton dans actions_traitees, ou rend » ; societe/charges « (société, geste, jeton, contenu de la demande) : inscrit le jeton dans actions_t »
+CONFLIT	GardeDesFonctions : 2 signatures différentes (paramètres différents), sans signature fixée par societe/fonctions-et-options : etablissement/factures, societe/charges « (société, fonction, jour) : oui ou non, lu dans la transaction du geste ; seule  » ; etablissement/tableau-de-bord « nom à confirmer : garde commune des fonctions prises ce jour-là »
+CONFLIT	InscrireAuJournal : 3 signatures différentes (paramètres différents), sans signature fixée par commun/emails-audit-et-fichiers : commun/tables-de-la-base « (ActionAuditee $action, ?User $auteur, ?Etablissement $etablissement, ?array $an » ; etablissement/factures « (société, geste, détail) : ligne au journal d'audit de la société » ; societe/charges « (société, geste, détail) : ligne au journal d'audit de la société, catégorie, an »
+CONFLIT	RegistreDesTotaux : registre l’appelle avec « registre commun des tables de totaux (L91) », fixé « liste des classes TableDeTotaux, de leurs documents sources et de la requête qui recompte  » par etablissement/tableau-de-bord
+CONFLIT	TableDeTotaux : etablissement/factures l’appelle avec « contrat d'une table de totaux : écriture INSERT … ON CONFLICT … DO UPDATE dans la transact », fixé « contrat d'une table de totaux d'établissement (ou de la société, vitesse-et-tables-de-tota » par etablissement/tableau-de-bord
+CONFLIT	TvaDeLaPeriode : 3 signatures différentes (paramètres différents), sans signature fixée par societe/tva : etablissement/factures « nom à confirmer par societe/tva : TVA d'une période, qui lit aussi regularisatio » ; etablissement/tableau-de-bord « nom à confirmer : TVA collectée moins déductible d'une période, filtrable par ét » ; societe/charges « (société, établissement ou « Toute la société », mois) : TVA collectée, TVA dédu »
+CONFLIT	factures_chercher_par_nom : registre l’appelle avec « recherche par nom de client, index trigramme », fixé « (p_texte text) RETURNS SETOF bigint, SECURITY DEFINER, propriétaire piliqi_migrations : id » par etablissement/factures
+CONFLIT	forme_compacte : societe/charges l’appelle avec « (text) RETURNS text IMMUTABLE : lettres et chiffres seuls, en majuscules (upper(regexp_rep », fixé « (texte text) RETURNS text LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE : upper(regexp_repla » par commun/tables-de-la-base
+CONFLIT	fuseau_du_territoire : etablissement/factures l’appelle avec « (text) RETURNS text : fuseau horaire du territoire, lu par jour_de_l_etablissement », fixé « (p_territoire text) RETURNS text LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE : fuseau IANA » par commun/tables-de-la-base
+CONFLIT	garde_ajout_seul : etablissement/factures l’appelle avec « () RETURNS trigger : refuse UPDATE, DELETE et TRUNCATE sauf pour piliqi_migrations », fixé « () RETURNS trigger LANGUAGE plpgsql SECURITY INVOKER SET search_path = pg_catalog, public, » par commun/tables-de-la-base
+CONFLIT	garde_auteur_de_l_etablissement : etablissement/factures l’appelle avec « (colonne) RETURNS trigger : verrouille le compte de l'auteur FOR KEY SHARE, puis n'accepte », fixé « () RETURNS trigger LANGUAGE plpgsql SECURITY DEFINER SET search_path = pg_catalog, public, » par commun/tables-de-la-base
+CONFLIT	jour_de_l_etablissement : etablissement/factures l’appelle avec « (etablissement_id bigint) RETURNS date : jour au calendrier du territoire de l'établisseme », fixé « (p_etablissement bigint, p_instant timestamptz) RETURNS date LANGUAGE plpgsql STABLE SECUR » par commun/tables-de-la-base
+CONFLIT	sans_casse_ni_accents : etablissement/factures l’appelle avec « (text) RETURNS text IMMUTABLE : texte de recherche sans casse ni accents », fixé « (texte text) RETURNS text LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE : NFD, retrait des d » par commun/tables-de-la-base
+CONFLIT	sans_casse_ni_accents : societe/charges l’appelle avec « (text) RETURNS text IMMUTABLE : texte de recherche sans casse ni accents », fixé « (texte text) RETURNS text LANGUAGE sql IMMUTABLE STRICT PARALLEL SAFE : NFD, retrait des d » par commun/tables-de-la-base
+CONFLIT	etablissement/factures : attestations_assurance refusée, proposée par une partie qui n’en est pas propriétaire (societe/identite) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : attestations_assurance refusée, proposée par une partie qui n’en est pas propriétaire (societe/identite) : gardée « demandée » à sa partie
+CONFLIT	attestations_assurance_etablissements : 2 niveaux proposés : etablissement/factures « Société » ; etablissement/tableau-de-bord « Établissement »
+CONFLIT	etablissement/factures : attestations_assurance_etablissements refusée, proposée par une partie qui n’en est pas propriétaire (societe/identite) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : attestations_assurance_etablissements refusée, proposée par une partie qui n’en est pas propriétaire (societe/identite) : gardée « demandée » à sa partie
+CONFLIT	etablissement/factures : chantiers refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/chantiers) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : contrats_depot refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/livre-de-police) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : contrats_location refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/contrats-de-location) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : depots_garantie refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/contrats-de-location) : gardée « demandée » à sa partie
+CONFLIT	societe/charges : ecritures_de_la_societe refusée, proposée par une partie qui n’en est pas propriétaire (societe/ecritures) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : etats_preuve_facture refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/factures) : gardée « demandée » à sa partie
+CONFLIT	societe/charges : factures_recues refusée, proposée par une partie qui n’en est pas propriétaire (societe/facture-electronique) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : fins_exercice refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/clotures-de-caisse) : gardée « demandée » à sa partie
+CONFLIT	etablissement/factures : hebergements refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/taxe-de-sejour) : gardée « demandée » à sa partie
+CONFLIT	societe/charges : immobilisations_de_la_societe refusée, proposée par une partie qui n’en est pas propriétaire (societe/immobilisations) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : oppositions_retenue refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/chantiers) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : periodes_taxe_sejour refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/taxe-de-sejour) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : preparations_modele_repete refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/factures) : gardée « demandée » à sa partie
+CONFLIT	societe/charges : prorata_deduction refusée, proposée par une partie qui n’en est pas propriétaire (societe/credit-de-tva-et-prorata) : gardée « demandée » à sa partie
+CONFLIT	etablissement/factures : remboursements_detaxe refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/paiements) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : reprises_totaux_societe : clé vers une table inconnue « dossiers »
+CONFLIT	etablissement/tableau-de-bord : reversements_taxe_sejour refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/taxe-de-sejour) : gardée « demandée » à sa partie
+CONFLIT	etablissement/factures : sejours refusée, proposée par une partie qui n’en est pas propriétaire (etablissement/sejours-en-cours) : gardée « demandée » à sa partie
+CONFLIT	etablissement/tableau-de-bord : factures_client_ouvertes_idx (etablissement_id,client_id) sur factures, demandé à etablissement/factures (tableau-de-bord.donnees-2.md:50) : absent de la fiche
+CONFLIT	etablissement/tableau-de-bord : unicité (etablissement_id,jour,territoire,taux,nature) de totaux_ventes_taux_jour (tableau-de-bord.donnees.md, tableau « Tables d'autres parties lues », ligne totaux_ventes_taux_jour) : différent : la fiche de etablissement/factures dit totaux_ventes_taux_jour_cle_unique (etablissement_id,jour,territoire,taux_tva,nature,pays,type_oss,trimestre_corrige)
+4 partie(s) lue(s) ; 144 action(s), 47 défaut(s) de forme, 30 avis, 39 conflit(s) — rien écrit (sans --ecrire ni --ecrire-dans)

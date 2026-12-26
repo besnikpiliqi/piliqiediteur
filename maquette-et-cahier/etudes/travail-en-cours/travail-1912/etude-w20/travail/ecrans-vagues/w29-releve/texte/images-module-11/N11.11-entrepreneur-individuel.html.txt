@@ -1,0 +1,41 @@
+Comptes annuels et liasse
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.11 · Un entrepreneur individuel (fictif, Atelier Colin) : « Aucun dépôt au greffe pour un entrepreneur individuel. » ; PILIQI ne rappelle aucun dépôt. Les chiffres de la taille sont ceux de cette société fictive.
+Nouveau · N11.11 · entrepreneur individuel fictif (SIREN 005 123 468) : bilan 96 400,00 €, chiffre d'affaires net 188 000,00 €, 1 salarié.
+D6 · cahier 4, R99 · comptes annuels : PILIQI propose la catégorie (micro, petite, moyenne, grande) d'après le bilan et le chiffre d'affaires, aux seuils de l'article D. 123-200 ; le nombre de salariés se saisit ; bilan, compte de résultat et annexe en PDF et en tableur ; « Arrêter les comptes » les fige ; PILIQI ne dépose jamais à la place de la société.
+Changé · avatar du sélecteur « AC » → « AT » (ATELIER COLIN : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+PC P. Colin Propriétaire · EI Atelier Colin
+AT ATELIER COLIN SIREN 005 123 468
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Clôture de l'exercice
+Télécharger les documents
+Journal d'audit
+Comptes annuels et liasse
+Préparer la liasse Arrêter les comptes
+Taille de la société
+i
+La catégorie est proposée d'après le bilan et le chiffre d'affaires net de l'exercice et du précédent, aux seuils de l'article D. 123-200 du code de commerce ; le nombre moyen de salariés, que PILIQI ne connaît pas, se saisit.
+Total du bilan 96 400,00 €
+Chiffre d'affaires net 188 000,00 €
+Nombre moyen de salariés 1 · saisi
+Catégorie proposée Micro-entreprise
+Modèle Modèle micro-entreprise
+Dépôt des comptes au greffe
+Aucun dépôt au greffe pour un entrepreneur individuel.
+PILIQI ne dépose jamais les comptes à votre place.

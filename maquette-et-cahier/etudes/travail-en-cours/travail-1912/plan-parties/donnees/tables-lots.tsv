@@ -1,0 +1,296 @@
+table	lot	cles_ajoutees_par
+baremes_kilometriques	L100	
+cache	L01	
+cache_locks	L01	
+calendrier_fiscal	L35	
+codes_du_site	L09	
+demandes_inscription	L09	
+demandes_recuperation	L84	
+failed_jobs	L01	
+formulaires_fiscaux	L60	
+cases_formulaires	L60	
+jobs	L01	
+maintenances	L107	
+modeles_attestation_editeur	L84	
+modeles_de_mentions	L32	
+operateurs_editeur	L84	
+actions_traitees_editeur	L84	
+cles_securite_editeur	L84	
+journaux_systeme	L91	L84 : operateurs_editeur
+pcg_comptes	L54	
+pieces_demande_recuperation	L84	
+referentiel_autorisations_etablissement	L49	
+sessions	L01	
+sessions_editeur	L84	
+sous_traitants_ulterieurs	L80	
+tarifs_abonnement	L90	
+taux_tva_territoires	L16	
+taxe_de_sejour_du_site	L31	
+tetes_journal_editeur	L84	
+types_de_charge_piliqi	L34	
+versions_des_regles	L06	
+violations_editeur	L84	
+societes	L03	L04 : users
+etablissements	L03	
+alertes_editeur	L84	
+categories_produits	L78	
+commissions_mois	L83	
+comptes_paiement_en_ligne	L82	
+echanges_interfaces	L09	L82 : comptes_paiement_en_ligne
+gestes_a_deux	L84	
+adresses_ip_editeur	L84	
+hebergements	L31	
+journal_editeur	L84	
+periodes_taxe_sejour	L31	
+place_documents	L83	
+releves_marge_globale	L44	
+reprises_totaux	L91	
+reprises_totaux_societe	L91	
+sequences_documents	L21	
+series_factures_editeur	L83	
+services	L15	L78 : categories_produits ; L31 : hebergements
+sirets_etablissements	L11	
+tarifs_taxe_sejour	L31	
+tetes_journal_audit	L05	
+tetes_registre_fiscal	L20	
+totaux_a_payer	L17	
+totaux_ajustements_stock_jour	L78	
+totaux_depots_jour	L44	
+totaux_factures_jour	L83	
+totaux_micro_jour	L105	
+totaux_pieces_jour	L17	
+totaux_stock_jour	L17	
+totaux_ventes_taux_jour	L91	
+totaux_ventes_union_mois	L45	
+unites_produits	L78	
+verifications_societe	L09	
+users	L04	L48 : liens_cabinet
+liens_cabinet	L48	
+abonnements	L90	
+actions_traitees	L08	L48 : liens_cabinet
+actions_traitees_societe	L08	L48 : liens_cabinet
+affectations	L04	
+appareils_de_confiance	L07	
+associes	L72	
+attestations_assurance	L32	
+attestations_assurance_etablissements	L32	
+attestations_editeur	L84	
+autorisations_affectations	L04	L49 : referentiel_autorisations_etablissement
+autorisations_cabinet	L49	
+autorisations_societe	L04	L49 : referentiel_autorisations_etablissement
+bordereaux_detaxe	L21	
+cabinets	L46	
+clotures_caisse	L21	
+clotures_caisse_personnelles	L24	
+clotures_periodes	L26	
+archives_fiscales	L26	
+codes_de_secours	L07	
+comptes	L102	
+comptes_bancaires_societe	L103	
+comptes_paiement_impots	L35	
+connexions_pdp	L38	
+adresses_reception_pdp	L38	
+connexions_stripe_en_cours	L82	
+credits_de_tva	L35	L48 : liens_cabinet
+cycles_revision	L63	
+decisions_associes	L72	
+declarations_fiscales	L35	L48 : liens_cabinet
+declarations_prealables	L42	
+designations_comptes	L102	
+distributions	L72	
+dossiers_cabinet	L48	
+ecarts_sirene	L09	
+equipes_dossier	L48	
+etablissements_cabinet	L49	
+exercices	L102	
+changements_fin_exercice	L26	L102 : exercices ; L84 : gestes_a_deux
+comptes_annuels	L104	
+controles_societe	L104	
+documentation_comptable	L102	
+documents_remis	L67	
+echeances	L36	L102 : exercices ; L48 : liens_cabinet
+estimations_is	L104	
+fec_generes	L102	
+fiches_stock	L78	
+fils_messages	L52	
+fonctions_societe	L90	
+formalites	L72	
+fournisseurs	L14	
+commandes_fournisseur	L93	
+foyers_fiscaux	L48	
+imports_ecritures	L102	
+imports_fichiers	L78	
+clients	L13	L48 : dossiers_cabinet ; L78 : imports_fichiers
+consultations_vies	L13	
+contrats_location	L33	
+demandes_personnes	L80	
+engagements_clients	L13	
+etablissements_facturation_dossier	L69	
+exports_personnes	L80	
+imports_fournisseurs	L78	
+inscriptions_oss	L45	
+inventaires_ouverture	L19	L78 : imports_fichiers
+invitations_cabinet	L48	
+journal_audit	L05	L48 : dossiers_cabinet ; L48 : liens_cabinet
+journaux	L102	L103 : comptes_bancaires_societe
+lectures_fils	L52	
+lignes_cloture	L24	L26 : clotures_periodes
+lignes_distribution	L72	
+lignes_import_fichier	L78	
+lignes_import_fournisseurs	L78	
+livres_police	L42	
+membres_foyer	L48	
+messages	L52	
+modeles_ecriture	L102	
+modeles_lettre_mission	L69	
+lettres_mission	L48	L69 : modeles_lettre_mission
+attestations	L67	
+missions_dossier	L48	
+honoraires_dossier	L69	
+modeles_repetes	L98	
+moyens_paiement_abonnement	L83	
+notifications	L08	
+operations_juridiques	L72	
+ouvertures_editeur	L84	
+lectures_ouverture	L84	
+paiements_oss	L45	L48 : liens_cabinet
+paniers_caisse	L24	
+periodes_activite	L11	
+periodes_comptables	L102	
+pieces_internes	L102	
+pieces_jointes_fournisseurs	L79	
+pieces_verification	L09	
+plaquettes	L67	
+postes_reconnus	L07	
+preparations_modele_repete	L98	
+presentations_livre	L42	
+prorata_deduction	L35	L48 : liens_cabinet
+qualites_membres_cabinet	L47	
+recuperations_propriete	L84	
+codes_confirmation	L09	L84 : recuperations_propriete
+regimes_tva_societe	L10	
+reglages_abonnement	L90	
+reglages_cabinet	L55	
+reglages_dates	L22	
+reglages_missions_societe	L72	
+regles_affectation	L103	
+relations_dossier	L48	
+beneficiaires_effectifs	L48	
+releves_bancaires	L103	
+rapprochements_bancaires	L103	
+remboursements_credit_tva	L35	L48 : liens_cabinet
+revisions_cycle	L63	
+controles_revision	L63	
+feuilles_travail	L63	
+pieces_dossier	L56	L63 : feuilles_travail
+echeances_foyer	L60	
+honoraires_a_facturer	L69	
+paiements_sous_mandat	L69	
+points_en_suspens	L63	
+rib_fournisseurs	L79	
+tarifs_propres	L83	
+telechargements_documents	L28	L48 : liens_cabinet
+temps_passes	L69	
+tiers	L102	
+lettrages	L102	
+soldes_comptes_jour	L102	
+totaux_a_encaisser	L22	
+totaux_achats_jour	L17	
+totaux_clients_jour	L21	
+totaux_encaissements_jour	L22	
+totaux_paie_mois	L71	
+lignes_paie_mois	L71	
+pieces_paie	L71	
+dsn_societe	L71	
+totaux_temps_jour	L69	
+totaux_ventes_jour	L91	
+traces_audit	L05	
+transmissions_edi	L60	
+transmissions_propriete	L12	L84 : recuperations_propriete
+travaux_conseil	L73	
+types_de_charge_de_la_societe	L34	L48 : liens_cabinet
+charges	L34	L48 : liens_cabinet
+lignes_de_charge	L34	L102 : comptes
+tva_collectee_des_cadeaux	L34	L35 : prorata_deduction
+valeurs_declaration	L35	L104 : comptes_annuels
+vehicules_personnels	L100	
+trajets	L100	
+verifications_documents	L10	
+vigilances_lcbft	L48	
+violations_signalees	L80	L84 : violations_editeur
+visas_revision	L63	
+bilans_ouverture	L104	
+chantiers	L32	
+devis	L25	L32 : attestations_assurance ; L32 : chantiers
+factures	L21	L32 : attestations_assurance ; L32 : chantiers ; L33 : contrats_location ; L25 : devis ; L48 : lettres_mission ; L48 : liens_cabinet ; L31 : periodes_taxe_sejour ; L98 : preparations_modele_repete
+liens_paiement	L82	
+preuves_operation	L21	
+pieces_fiche_stock	L78	
+recus_paiement	L22	L33 : contrats_location ; L25 : devis ; L69 : honoraires_a_facturer ; L48 : lettres_mission
+avoirs	L23	L31 : periodes_taxe_sejour
+envois_documents	L27	L93 : commandes_fournisseur ; L33 : contrats_location ; L82 : liens_paiement
+etats_preuve_facture	L23	
+liens_des_devis	L25	L33 : contrats_location ; L27 : envois_documents
+lignes_recu_paiement	L22	
+sejours	L31	
+tickets_bordereau_detaxe	L21	
+totaux_avoirs_ouverts	L23	
+avoirs_fournisseur	L18	L23 : avoirs
+clotures_caisse_personnelles_paiements	L42	
+consultations_livre	L42	
+contrats_depot	L44	
+factures_achat	L17	L21 : factures ; L42 : rachats
+pieces_fournisseur	L17	L18 : avoirs_fournisseur
+taux_factures_achat	L17	L18 : avoirs_fournisseur
+transmissions_pdp	L39	L79 : rib_fournisseurs
+pieces_de_charge	L34	L48 : liens_cabinet ; L39 : transmissions_pdp
+evenements_transmission_pdp	L39	
+factures_editeur	L83	L84 : suspensions_societe
+paiements_factures_editeur	L83	
+relances_factures_editeur	L83	
+suspensions_societe	L84	
+commissions_paiement_en_ligne	L83	
+lignes_facture_editeur	L83	
+remboursements_commissions	L83	
+immobilisations	L104	
+annuites_amortissement	L104	
+lignes_a_lettrer	L102	
+lignes_avoir	L23	
+lignes_commande	L93	
+lignes_achat	L17	L78 : categories_produits ; L93 : lignes_commande ; L78 : unites_produits
+rachats	L42	
+objets_rachetes	L42	
+lignes_avoir_fournisseur	L18	L42 : objets_rachetes
+produits	L17	L78 : categories_produits ; L42 : objets_rachetes ; L78 : unites_produits
+lignes_devis	L25	
+lignes_facture	L21	L69 : honoraires_a_facturer ; L25 : lignes_devis ; L22 : recus_paiement
+lignes_fiche_stock	L78	
+lignes_inventaire_ouverture	L19	L78 : categories_produits ; L78 : unites_produits
+lignes_modele_repete	L98	
+lignes_sejour	L31	
+prix_de_vente	L19	
+totaux_produits_jour	L21	
+fichiers_en_controle	L79	
+lignes_ecriture	L102	
+lignes_lettrage	L102	
+mentions_rachat	L42	L78 : fiches_stock
+mouvements_stock	L17	L23 : avoirs ; L18 : avoirs_fournisseur ; L44 : contrats_depot ; L21 : factures ; L78 : fiches_stock ; L19 : inventaires_ouverture ; L42 : mentions_rachat ; L42 : objets_rachetes
+pieces_rachat	L42	
+paiement_allocations	L22	L23 : avoirs
+enregistrements_fiscaux	L20	L23 : avoirs ; L21 : clotures_caisse ; L26 : clotures_periodes ; L21 : factures ; L22 : paiement_allocations ; L22 : paiements
+traces_evenements	L20	
+paiements	L22	L23 : avoirs ; L33 : contrats_location ; L103 : operations_bancaires ; L42 : rachats
+repartitions_encaissements	L35	
+suivis_pieces_cabinet	L49	
+questions_pieces	L49	
+demandes_documents	L52	L103 : operations_bancaires
+variables_paie	L71	
+paiements_en_ligne	L82	
+remboursements_signales	L82	
+pieces_deposees	L56	
+ecritures	L102	L72 : decisions_associes ; L78 : fiches_stock ; L103 : operations_bancaires ; L56 : pieces_deposees ; L71 : pieces_paie
+operations_bancaires	L103	L56 : pieces_deposees
+questions_dossier	L52	L102 : ecritures ; L103 : operations_bancaires
+fichiers_en_controle_societe	L79	
+travaux_inventaire	L104	
+versements_prestataire	L82	

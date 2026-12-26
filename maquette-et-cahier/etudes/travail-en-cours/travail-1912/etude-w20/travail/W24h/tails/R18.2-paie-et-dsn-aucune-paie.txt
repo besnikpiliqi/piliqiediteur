@@ -1,0 +1,7 @@
+
+<p class="roles-ici13"><span>Votre rôle dans ce dossier :</span><span class="role13 role13--assist">Gestionnaire de paie</span><span>dépose les pièces de paie et note les DSN</span></p>
+<section class="carte">
+<div class="carte__tete"><h2 class="carte__titre"><svg/>Établissement de Vincennes · SIRET <span class="nombre-fixe">005 569 900 00037</span></h2></div>
+<p class="note17 note17--att">Aucune paie ce mois : la DSN reste due tant que le compte de l’employeur n’est pas radié.</p>
+<div class="ligne17"><span>DSN de novembre<small>DSN « néant » à déposer comme les autres</small></span><span class="ligne17__droite"><span class="pastille pastille--attention"><span class="pastille__point"></span>À déposer avant le 15/12/2027</span></span></div>
+<div class="barre17"><a class="bouton bouton--principal" href="#"><svg/>Noter le dépôt de la DSN</a></div></section>

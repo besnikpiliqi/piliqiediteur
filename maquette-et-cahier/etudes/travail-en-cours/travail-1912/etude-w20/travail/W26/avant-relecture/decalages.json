@@ -1,0 +1,6053 @@
+[
+ {
+  "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+  "chemin": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+  "parties": [
+   {
+    "partie": "03",
+    "total_avant": 52,
+    "insertions": [
+     {
+      "apres_index": 46,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F3.15-dossier-fiche-echeance-vers-le",
+  "chemin": "images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+  "parties": [
+   {
+    "partie": "03",
+    "total_avant": 53,
+    "insertions": [
+     {
+      "apres_index": 46,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "chemin": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 48,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-assistant-brouillard",
+  "chemin": "images-module-13/N13.4-comptabilite-assistant-brouillard.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-double-authentification",
+  "chemin": "images-module-13/N13.4-comptabilite-double-authentification.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 72,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-exercice-clos",
+  "chemin": "images-module-13/N13.4-comptabilite-exercice-clos.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 52,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-lien-insuffisant",
+  "chemin": "images-module-13/N13.4-comptabilite-lien-insuffisant.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-remise-du-fec",
+  "chemin": "images-module-13/N13.4-comptabilite-remise-du-fec.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 36,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-sans-signataire",
+  "chemin": "images-module-13/N13.4-comptabilite-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 67,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-tenue-dans-piliqi",
+  "chemin": "images-module-13/N13.4-comptabilite-tenue-dans-piliqi.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 69,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+  "chemin": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 59,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-comptes",
+  "chemin": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 53,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-controles",
+  "chemin": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+  "chemin": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+  "parties": [
+   {
+    "partie": "13",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 36,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N14.2-etat-du-stock-cabinet",
+  "chemin": "images-module-14/N14.2-etat-du-stock-cabinet.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N14.4-tva-sur-la-marge-cabinet",
+  "chemin": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N14.4-ventes-dans-l-union-et-e-reporting-cabinet",
+  "chemin": "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N14.5-guichet-unique-oss-cabinet",
+  "chemin": "images-module-14/N14.5-guichet-unique-oss-cabinet.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-avant-votre-lien",
+  "chemin": "images-module-14/R14.1-avant-votre-lien.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 55,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-cabinet-non-verifie",
+  "chemin": "images-module-14/R14.1-cabinet-non-verifie.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 50,
+    "insertions": [
+     {
+      "apres_index": 39,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-export",
+  "chemin": "images-module-14/R14.1-export.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 65,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-cloture-de-caisse",
+  "chemin": "images-module-14/R14.1-fenetre-cloture-de-caisse.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 66,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-encaissements",
+  "chemin": "images-module-14/R14.1-fenetre-encaissements.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 67,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-facture-d-achat-piece-manquante",
+  "chemin": "images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 61,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-facture-d-achat",
+  "chemin": "images-module-14/R14.1-fenetre-facture-d-achat.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 61,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-facture",
+  "chemin": "images-module-14/R14.1-fenetre-facture.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 66,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-paiement-du-rachat",
+  "chemin": "images-module-14/R14.1-fenetre-paiement-du-rachat.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 80,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-piece-en-question",
+  "chemin": "images-module-14/R14.1-fenetre-piece-en-question.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 61,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "chemin": "images-module-14/R14.1-fenetre-poser-une-question-apres.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 75,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-cloture",
+  "chemin": "images-module-14/R14.1-fenetre-poser-une-question-cloture.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 65,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-plusieurs",
+  "chemin": "images-module-14/R14.1-fenetre-poser-une-question-plusieurs.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 79,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question-texte-manquant",
+  "chemin": "images-module-14/R14.1-fenetre-poser-une-question-texte-manquant.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 79,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-poser-une-question",
+  "chemin": "images-module-14/R14.1-fenetre-poser-une-question.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 79,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-rachat",
+  "chemin": "images-module-14/R14.1-fenetre-rachat.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 61,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-ticket",
+  "chemin": "images-module-14/R14.1-fenetre-ticket.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 66,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-fenetre-ventes-au-comptoir",
+  "chemin": "images-module-14/R14.1-fenetre-ventes-au-comptoir.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 111,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-huit-cases-fermees",
+  "chemin": "images-module-14/R14.1-huit-cases-fermees.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-journal-achats",
+  "chemin": "images-module-14/R14.1-journal-achats.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 57,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-journal-clotures",
+  "chemin": "images-module-14/R14.1-journal-clotures.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 60,
+    "insertions": [
+     {
+      "apres_index": 37,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-journal-encaissements",
+  "chemin": "images-module-14/R14.1-journal-encaissements.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 63,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-journal-ventes",
+  "chemin": "images-module-14/R14.1-journal-ventes.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 62,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-mois-par-mois-exercice",
+  "chemin": "images-module-14/R14.1-mois-par-mois-exercice.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-mois-par-mois",
+  "chemin": "images-module-14/R14.1-mois-par-mois.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 56,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-mois-sans-piece",
+  "chemin": "images-module-14/R14.1-mois-sans-piece.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 52,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-piece-et-questions",
+  "chemin": "images-module-14/R14.1-piece-et-questions.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-role-assistante",
+  "chemin": "images-module-14/R14.1-role-assistante.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 55,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-societe-suspendue",
+  "chemin": "images-module-14/R14.1-societe-suspendue.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 62,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-suivi-des-pieces",
+  "chemin": "images-module-14/R14.1-suivi-des-pieces.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 76,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-ticket-ouvert",
+  "chemin": "images-module-14/R14.1-ticket-ouvert.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 48,
+    "insertions": [
+     {
+      "apres_index": 37,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.1-zip-du-mois",
+  "chemin": "images-module-14/R14.1-zip-du-mois.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 65,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-apercu-piece-charge",
+  "chemin": "images-module-14/R14.2-apercu-piece-charge.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 204,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-charges-assistante",
+  "chemin": "images-module-14/R14.2-charges-assistante.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 187,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "chemin": "images-module-14/R14.2-charges-collaboratrice.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 202,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-charges-sans-signataire",
+  "chemin": "images-module-14/R14.2-charges-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 192,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-apres",
+  "chemin": "images-module-14/R14.2-fenetre-ajouter-une-charge-apres.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 203,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante-apres",
+  "chemin": "images-module-14/R14.2-fenetre-ajouter-une-charge-assistante-apres.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 190,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-assistante",
+  "chemin": "images-module-14/R14.2-fenetre-ajouter-une-charge-assistante.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 192,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire-apres",
+  "chemin": "images-module-14/R14.2-fenetre-ajouter-une-charge-sans-signataire-apres.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 195,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+  "chemin": "images-module-14/R14.2-fenetre-ajouter-une-charge-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 197,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-ajouter-une-charge",
+  "chemin": "images-module-14/R14.2-fenetre-ajouter-une-charge.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 207,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-charges-d-une-case",
+  "chemin": "images-module-14/R14.2-fenetre-charges-d-une-case.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 210,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge-apres",
+  "chemin": "images-module-14/R14.2-fenetre-corriger-une-charge-apres.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 202,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "chemin": "images-module-14/R14.2-fenetre-corriger-une-charge.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 205,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-supprimer-une-charge-apres",
+  "chemin": "images-module-14/R14.2-fenetre-supprimer-une-charge-apres.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 197,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-fenetre-supprimer-une-charge",
+  "chemin": "images-module-14/R14.2-fenetre-supprimer-une-charge.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 205,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-renvoyer-une-charge",
+  "chemin": "images-module-14/R14.2-renvoyer-une-charge.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 205,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.2-role-sans-acces",
+  "chemin": "images-module-14/R14.2-role-sans-acces.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 36,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 1
+     },
+     {
+      "apres_index": 33,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R14.3-stock-et-occasions-retire",
+  "chemin": "images-module-14/R14.3-stock-et-occasions-retire.html",
+  "parties": [
+   {
+    "partie": "14",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R15.1-echanges-consultation",
+  "chemin": "images-module-15/R15.1-echanges-consultation.html",
+  "parties": [
+   {
+    "partie": "15",
+    "total_avant": 36,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 3
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R15.1-echanges-gestionnaire-de-paie",
+  "chemin": "images-module-15/R15.1-echanges-gestionnaire-de-paie.html",
+  "parties": [
+   {
+    "partie": "15",
+    "total_avant": 57,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R15.1-echanges-membre-retire",
+  "chemin": "images-module-15/R15.1-echanges-membre-retire.html",
+  "parties": [
+   {
+    "partie": "15",
+    "total_avant": 45,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R15.1-echanges-proprietaire-en-lecture",
+  "chemin": "images-module-15/R15.1-echanges-proprietaire-en-lecture.html",
+  "parties": [
+   {
+    "partie": "15",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 39,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R15.1-echanges-sans-paie",
+  "chemin": "images-module-15/R15.1-echanges-sans-paie.html",
+  "parties": [
+   {
+    "partie": "15",
+    "total_avant": 61,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F16.16-comptabilite-assistant",
+  "chemin": "images-module-16/F16.16-comptabilite-assistant.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F16.16-comptabilite-sans-signataire",
+  "chemin": "images-module-16/F16.16-comptabilite-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 65,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F16.16-comptabilite-tenue-dans-piliqi",
+  "chemin": "images-module-16/F16.16-comptabilite-tenue-dans-piliqi.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 67,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F16.17-banque-etat-de-rapprochement",
+  "chemin": "images-module-16/F16.17-banque-etat-de-rapprochement.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 59,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F16.17-controles-ecart-du-rapprochement",
+  "chemin": "images-module-16/F16.17-controles-ecart-du-rapprochement.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "chemin": "images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 37,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "chemin": "images-module-16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "chemin": "images-module-16/N16.1-dossier-mobile-express-vu-ib-ines-b.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.1-dossier-troc-multimedia-vu-pr-paul-r",
+  "chemin": "images-module-16/N16.1-dossier-troc-multimedia-vu-pr-paul-r.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele-apres",
+  "chemin": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 37,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele-mois-fige",
+  "chemin": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-mois-fige.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele-vide",
+  "chemin": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-vide.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele",
+  "chemin": "images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-banque-regle-du-dossier-creee",
+  "chemin": "images-module-16/N16.12-banque-regle-du-dossier-creee.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 66,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier-apres",
+  "chemin": "images-module-16/N16.12-fenetre-regle-du-dossier-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 51,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier-depuis-une-operation",
+  "chemin": "images-module-16/N16.12-fenetre-regle-du-dossier-depuis-une-operation.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 69,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier-refus-version",
+  "chemin": "images-module-16/N16.12-fenetre-regle-du-dossier-refus-version.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 50,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier",
+  "chemin": "images-module-16/N16.12-fenetre-regle-du-dossier.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-regles-du-dossier-refus",
+  "chemin": "images-module-16/N16.12-regles-du-dossier-refus.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-regles-du-dossier-vide",
+  "chemin": "images-module-16/N16.12-regles-du-dossier-vide.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-regles-du-dossier-vue-par-ines",
+  "chemin": "images-module-16/N16.12-regles-du-dossier-vue-par-ines.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.12-regles-du-dossier",
+  "chemin": "images-module-16/N16.12-regles-du-dossier.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.2-saisie-ecriture-desequilibree",
+  "chemin": "images-module-16/N16.2-saisie-ecriture-desequilibree.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.2-saisie-ecriture-mois-fige",
+  "chemin": "images-module-16/N16.2-saisie-ecriture-mois-fige.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.2-saisie-ecriture-prete",
+  "chemin": "images-module-16/N16.2-saisie-ecriture-prete.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.2-saisie-ecriture-sans-piece",
+  "chemin": "images-module-16/N16.2-saisie-ecriture-sans-piece.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-balance-agee-et-relance",
+  "chemin": "images-module-16/N16.3-balance-agee-et-relance.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 49,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres",
+  "chemin": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin",
+  "chemin": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 49,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-choix-operation-bancaire-laquelle-joindre-piece-apres",
+  "chemin": "images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-choix-operation-bancaire-laquelle-joindre-piece",
+  "chemin": "images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 49,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-frais-importes-charge-depuis-piece-cote-cabinet",
+  "chemin": "images-module-16/N16.3-frais-importes-charge-depuis-piece-cote-cabinet.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-lettrage-partiel",
+  "chemin": "images-module-16/N16.3-lettrage-partiel.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 51,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-lettrage-total",
+  "chemin": "images-module-16/N16.3-lettrage-total.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 51,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-liste-apres-validation-lot-propositions-pretes",
+  "chemin": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-piece-classee-sans-ecriture-motif-demande-cote-c-apres",
+  "chemin": "images-module-16/N16.3-piece-classee-sans-ecriture-motif-demande-cote-c-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-piece-classee-sans-ecriture-motif-demande-cote-c",
+  "chemin": "images-module-16/N16.3-piece-classee-sans-ecriture-motif-demande-cote-c.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 49,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.3-piece-rejetee-avec-son-motif-onglet-rejetees",
+  "chemin": "images-module-16/N16.3-piece-rejetee-avec-son-motif-onglet-rejetees.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.4-banque-apres-validation-proposition-affectation",
+  "chemin": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 62,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres-2",
+  "chemin": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet-apres-2.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 63,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.4-fenetre-affecter-operation-cote-cabinet-apres",
+  "chemin": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 62,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.4-fenetre-affecter-operation-cote-cabinet",
+  "chemin": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 68,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.4-operation-classee-attente-compte-4711-cote-cabin",
+  "chemin": "images-module-16/N16.4-operation-classee-attente-compte-4711-cote-cabin.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 61,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-edition-livre-journal",
+  "chemin": "images-module-16/N16.5-edition-livre-journal.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-editions-du-dossier",
+  "chemin": "images-module-16/N16.5-editions-du-dossier.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 54,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres",
+  "chemin": "images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 56,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-agee-meme-modele-que-cel",
+  "chemin": "images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres",
+  "chemin": "images-module-16/N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 56,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-edition-balance-meme-modele-que-celle-li",
+  "chemin": "images-module-16/N16.5-fenetre-edition-balance-meme-modele-que-celle-li.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres",
+  "chemin": "images-module-16/N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 56,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-edition-centralisateur-mensuel-meme-mode",
+  "chemin": "images-module-16/N16.5-fenetre-edition-centralisateur-mensuel-meme-mode.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres",
+  "chemin": "images-module-16/N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 56,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-edition-grand-livre-meme-modele-que-cell",
+  "chemin": "images-module-16/N16.5-fenetre-edition-grand-livre-meme-modele-que-cell.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-figer-novembre-dossier-cote-cabinet-apres",
+  "chemin": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet-apres.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fenetre-figer-novembre-dossier-cote-cabinet",
+  "chemin": "images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.5-fichier-pdf-livre-journal-novembre-telechargemen",
+  "chemin": "images-module-16/N16.5-fichier-pdf-livre-journal-novembre-telechargemen.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 56,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.6-fiche-ecriture-brouillard",
+  "chemin": "images-module-16/N16.6-fiche-ecriture-brouillard.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N16.6-fiche-ecriture-validee",
+  "chemin": "images-module-16/N16.6-fiche-ecriture-validee.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "Q16.2-tuiles-et-graphique-de-la-synthese",
+  "chemin": "images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.1-synthese-a-faire-de-la-comptabilite",
+  "chemin": "images-module-16/R16.1-synthese-a-faire-de-la-comptabilite.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.1-synthese-sans-signataire",
+  "chemin": "images-module-16/R16.1-synthese-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.1-synthese-tenue-dans-piliqi",
+  "chemin": "images-module-16/R16.1-synthese-tenue-dans-piliqi.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.1-synthese-tenue-par-mon-cabinet",
+  "chemin": "images-module-16/R16.1-synthese-tenue-par-mon-cabinet.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.2-fiche-chef-de-mission",
+  "chemin": "images-module-16/R16.2-fiche-chef-de-mission.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.2-fiche-collaboratrice",
+  "chemin": "images-module-16/R16.2-fiche-collaboratrice.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.3-pieces-assistante",
+  "chemin": "images-module-16/R16.3-pieces-assistante.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.3-pieces-sans-signataire",
+  "chemin": "images-module-16/R16.3-pieces-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.3-pieces-tenue-dans-piliqi",
+  "chemin": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.3-pieces-tenue-par-mon-cabinet",
+  "chemin": "images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.4-banque-tenue-dans-piliqi",
+  "chemin": "images-module-16/R16.4-banque-tenue-dans-piliqi.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 52,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.4-banque-tenue-par-mon-cabinet",
+  "chemin": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 65,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.5-ecritures-brouillards",
+  "chemin": "images-module-16/R16.5-ecritures-brouillards.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.5-ecritures-validees-et-extourne",
+  "chemin": "images-module-16/R16.5-ecritures-validees-et-extourne.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.6-comptes-balance",
+  "chemin": "images-module-16/R16.6-comptes-balance.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.6-comptes-clients",
+  "chemin": "images-module-16/R16.6-comptes-clients.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 45,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.6-comptes-fournisseurs",
+  "chemin": "images-module-16/R16.6-comptes-fournisseurs.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 45,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.6-comptes-grand-livre-sans-mouvement",
+  "chemin": "images-module-16/R16.6-comptes-grand-livre-sans-mouvement.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R16.6-comptes-grand-livre",
+  "chemin": "images-module-16/R16.6-comptes-grand-livre.html",
+  "parties": [
+   {
+    "partie": "16",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-F16.16-comptabilite-assistant",
+  "chemin": "images-module-17/F17.12-F16.16-comptabilite-assistant.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-F16.16-comptabilite-sans-signataire",
+  "chemin": "images-module-17/F17.12-F16.16-comptabilite-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 65,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-F16.16-comptabilite-tenue-dans-piliqi",
+  "chemin": "images-module-17/F17.12-F16.16-comptabilite-tenue-dans-piliqi.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 67,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-N13.4-comptabilite-assistant-brouillard",
+  "chemin": "images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-N13.4-comptabilite-double-authentification",
+  "chemin": "images-module-17/F17.12-N13.4-comptabilite-double-authentification.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 72,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-N13.4-comptabilite-remise-du-fec",
+  "chemin": "images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 36,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-N13.4-comptabilite-sans-signataire",
+  "chemin": "images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 67,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-N13.4-comptabilite-tenue-dans-piliqi",
+  "chemin": "images-module-17/F17.12-N13.4-comptabilite-tenue-dans-piliqi.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 69,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+  "chemin": "images-module-17/F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 36,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-R14.2-charges-collaboratrice",
+  "chemin": "images-module-17/F17.12-R14.2-charges-collaboratrice.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 202,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.12-R14.2-renvoyer-une-charge",
+  "chemin": "images-module-17/F17.12-R14.2-renvoyer-une-charge.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 205,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.7-F16.17-controles-ecart-du-rapprochement",
+  "chemin": "images-module-17/F17.7-F16.17-controles-ecart-du-rapprochement.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles",
+  "chemin": "images-module-17/F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+  "chemin": "images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.1-cloture-role-refuse",
+  "chemin": "images-module-17/N17.1-cloture-role-refuse.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.1-cloture-sans-signataire",
+  "chemin": "images-module-17/N17.1-cloture-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+  "chemin": "images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 71,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.12-fec-produit-remis-societe-etat-fec-remis",
+  "chemin": "images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 36,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.12-modification-charge-formulaire-edition-apres",
+  "chemin": "images-module-17/N17.12-modification-charge-formulaire-edition-apres.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 202,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.12-modification-charge-formulaire-edition",
+  "chemin": "images-module-17/N17.12-modification-charge-formulaire-edition.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 205,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.12-mois-novembre-fige-confirmation-etat-fige",
+  "chemin": "images-module-17/N17.12-mois-novembre-fige-confirmation-etat-fige.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 68,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres",
+  "chemin": "images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 69,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture",
+  "chemin": "images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 72,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-justifier-une-ligne-apres",
+  "chemin": "images-module-17/N17.13-fenetre-justifier-une-ligne-apres.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 54,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-justifier-une-ligne-refus",
+  "chemin": "images-module-17/N17.13-fenetre-justifier-une-ligne-refus.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+  "chemin": "images-module-17/N17.13-fenetre-justifier-une-ligne-remplie.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-justifier-une-ligne",
+  "chemin": "images-module-17/N17.13-fenetre-justifier-une-ligne.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 58,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+  "chemin": "images-module-17/N17.13-fenetre-rouvrir-la-feuille-apres.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 48,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-rouvrir-la-feuille-refus-attestation",
+  "chemin": "images-module-17/N17.13-fenetre-rouvrir-la-feuille-refus-attestation.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-rouvrir-la-feuille-remplie",
+  "chemin": "images-module-17/N17.13-fenetre-rouvrir-la-feuille-remplie.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-rouvrir-la-feuille",
+  "chemin": "images-module-17/N17.13-fenetre-rouvrir-la-feuille.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-viser-la-feuille-apres",
+  "chemin": "images-module-17/N17.13-fenetre-viser-la-feuille-apres.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-viser-la-feuille-niveau-2",
+  "chemin": "images-module-17/N17.13-fenetre-viser-la-feuille-niveau-2.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-viser-la-feuille-refus-version",
+  "chemin": "images-module-17/N17.13-fenetre-viser-la-feuille-refus-version.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 50,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-viser-la-feuille-sans-titulaire",
+  "chemin": "images-module-17/N17.13-fenetre-viser-la-feuille-sans-titulaire.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 51,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-fenetre-viser-la-feuille",
+  "chemin": "images-module-17/N17.13-fenetre-viser-la-feuille.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 50,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+  "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-a-revoir.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 48,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+  "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-exercice-clos.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle-prete",
+  "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-prete.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 47,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle-refus-role",
+  "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-refus-role.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 36,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+  "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-sans-objet.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+  "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+  "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "chemin": "images-module-17/N17.13-feuille-maitresse-d-un-cycle.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 55,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification-apres",
+  "chemin": "images-module-17/N17.14-fenetre-seuil-de-signification-apres.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 51,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification-autre-montant",
+  "chemin": "images-module-17/N17.14-fenetre-seuil-de-signification-autre-montant.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 54,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification-refus",
+  "chemin": "images-module-17/N17.14-fenetre-seuil-de-signification-refus.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 54,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification-sans-reglage",
+  "chemin": "images-module-17/N17.14-fenetre-seuil-de-signification-sans-reglage.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 54,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification",
+  "chemin": "images-module-17/N17.14-fenetre-seuil-de-signification.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 54,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.2-liasse-preparee",
+  "chemin": "images-module-17/N17.2-liasse-preparee.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N17.3-remettre-au-client",
+  "chemin": "images-module-17/N17.3-remettre-au-client.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-a-preparer",
+  "chemin": "images-module-17/R17.1-tva-a-preparer.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-accord-donne",
+  "chemin": "images-module-17/R17.1-tva-accord-donne.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-collaboratrice-prepare-sans-valider",
+  "chemin": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-envoyee-pour-accord",
+  "chemin": "images-module-17/R17.1-tva-envoyee-pour-accord.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-lettre-de-mission-non-signee",
+  "chemin": "images-module-17/R17.1-tva-lettre-de-mission-non-signee.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-lien-partiel",
+  "chemin": "images-module-17/R17.1-tva-lien-partiel.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-lien-termine",
+  "chemin": "images-module-17/R17.1-tva-lien-termine.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-preparee",
+  "chemin": "images-module-17/R17.1-tva-preparee.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-rectificative-a-la-baisse",
+  "chemin": "images-module-17/R17.1-tva-rectificative-a-la-baisse.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-rectificative-apres-la-date-limite",
+  "chemin": "images-module-17/R17.1-tva-rectificative-apres-la-date-limite.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-rejetee-apres-l-echeance",
+  "chemin": "images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-rejetee",
+  "chemin": "images-module-17/R17.1-tva-rejetee.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-relance-envoyee",
+  "chemin": "images-module-17/R17.1-tva-relance-envoyee.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-remplace-un-depot",
+  "chemin": "images-module-17/R17.1-tva-remplace-un-depot.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-sans-signataire",
+  "chemin": "images-module-17/R17.1-tva-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-societe-suspendue",
+  "chemin": "images-module-17/R17.1-tva-societe-suspendue.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.1-tva-teletransmise",
+  "chemin": "images-module-17/R17.1-tva-teletransmise.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.2-controles-assistante-lecture",
+  "chemin": "images-module-17/R17.2-controles-assistante-lecture.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 34,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.2-controles-collaboratrice-comptable",
+  "chemin": "images-module-17/R17.2-controles-collaboratrice-comptable.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.2-controles-exercice-clos",
+  "chemin": "images-module-17/R17.2-controles-exercice-clos.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.2-controles",
+  "chemin": "images-module-17/R17.2-controles.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 48,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.2-revision-cycles-et-visas",
+  "chemin": "images-module-17/R17.2-revision-cycles-et-visas.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 51,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.4-mission-chef-de-mission",
+  "chemin": "images-module-17/R17.4-mission-chef-de-mission.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.4-mission-collaboratrice-son-temps",
+  "chemin": "images-module-17/R17.4-mission-collaboratrice-son-temps.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.4-mission-lettre-non-signee",
+  "chemin": "images-module-17/R17.4-mission-lettre-non-signee.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 39,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R17.4-mission-temps-au-dela-du-budget",
+  "chemin": "images-module-17/R17.4-mission-temps-au-dela-du-budget.html",
+  "parties": [
+   {
+    "partie": "17",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F18.2-R16.2-fiche-chef-de-mission",
+  "chemin": "images-module-18/F18.2-R16.2-fiche-chef-de-mission.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F18.2-R16.2-fiche-collaboratrice",
+  "chemin": "images-module-18/F18.2-R16.2-fiche-collaboratrice.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+  "chemin": "images-module-18/F18.9-R16.1-synthese-tenue-par-mon-cabinet.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.1-cabinet-deposer-les-pieces-de-paie",
+  "chemin": "images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.1-cabinet-ecart-entre-le-brut-et-le-net",
+  "chemin": "images-module-18/N18.1-cabinet-ecart-entre-le-brut-et-le-net.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.1-notes-conseil-cours-modification-apres",
+  "chemin": "images-module-18/N18.1-notes-conseil-cours-modification-apres.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.1-notes-conseil-cours-modification",
+  "chemin": "images-module-18/N18.1-notes-conseil-cours-modification.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 45,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.2-apercu-compte-rendu-dsn-pdf",
+  "chemin": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 59,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.2-cabinet-dossier-sans-signataire",
+  "chemin": "images-module-18/N18.2-cabinet-dossier-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.2-cabinet-dsn-rejetee",
+  "chemin": "images-module-18/N18.2-cabinet-dsn-rejetee.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+  "chemin": "images-module-18/N18.2-cabinet-noter-le-depot-de-la-dsn.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.2-dsn-teletransmise-piliqi-option-question-q18-2",
+  "chemin": "images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 35,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.3-apercu-document-juridique-depose-recepisse-depot",
+  "chemin": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 45,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 1
+     },
+     {
+      "apres_index": 33,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.4-cabinet-demander-les-variables-du-mois",
+  "chemin": "images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N18.8-saisie-ecriture-de-paie",
+  "chemin": "images-module-18/N18.8-saisie-ecriture-de-paie.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "Q18.2-dsn-qui-depose-option-a",
+  "chemin": "images-module-18/Q18.2-dsn-qui-depose-option-a.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 35,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-conseil-et-is-dispense-du-4e-acompte",
+  "chemin": "images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-conseil-et-is-estimation-preparee",
+  "chemin": "images-module-18/R18.1-conseil-et-is-estimation-preparee.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice",
+  "chemin": "images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-conseil-et-is-taux-normal-conditions-non-cochees",
+  "chemin": "images-module-18/R18.1-conseil-et-is-taux-normal-conditions-non-cochees.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-onglets-dossier-sans-signataire",
+  "chemin": "images-module-18/R18.1-onglets-dossier-sans-signataire.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 36,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 1
+     },
+     {
+      "apres_index": 33,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-onglets-lettre-de-mission-sans-conseil",
+  "chemin": "images-module-18/R18.1-onglets-lettre-de-mission-sans-conseil.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+  "chemin": "images-module-18/R18.1-onglets-lettre-de-mission-sans-juridique.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 36,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 1
+     },
+     {
+      "apres_index": 33,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-onglets-partage-ferme-juridique",
+  "chemin": "images-module-18/R18.1-onglets-partage-ferme-juridique.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 34,
+    "insertions": [
+     {
+      "apres_index": 30,
+      "n": 1
+     },
+     {
+      "apres_index": 31,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.1-onglets-societe-suspendue",
+  "chemin": "images-module-18/R18.1-onglets-societe-suspendue.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.2-paie-et-dsn-aucune-paie",
+  "chemin": "images-module-18/R18.2-paie-et-dsn-aucune-paie.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 36,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.2-paie-et-dsn-depot-remplace",
+  "chemin": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 57,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+  "chemin": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 57,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.2-paie-et-dsn-dsn-rejetee",
+  "chemin": "images-module-18/R18.2-paie-et-dsn-dsn-rejetee.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 56,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.2-paie-et-dsn-etablissements-employeurs",
+  "chemin": "images-module-18/R18.2-paie-et-dsn-etablissements-employeurs.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.2-paie-et-dsn-proprietaire-sans-role",
+  "chemin": "images-module-18/R18.2-paie-et-dsn-proprietaire-sans-role.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 39,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.3-juridique-comptes-a-approuver",
+  "chemin": "images-module-18/R18.3-juridique-comptes-a-approuver.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 1
+     },
+     {
+      "apres_index": 33,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.3-juridique-comptes-approuves",
+  "chemin": "images-module-18/R18.3-juridique-comptes-approuves.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 31,
+      "n": 1
+     },
+     {
+      "apres_index": 32,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.3-juridique-delai-passe",
+  "chemin": "images-module-18/R18.3-juridique-delai-passe.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 36,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 1
+     },
+     {
+      "apres_index": 33,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.3-juridique-fenetre-formalite",
+  "chemin": "images-module-18/R18.3-juridique-fenetre-formalite.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 42,
+    "insertions": [
+     {
+      "apres_index": 31,
+      "n": 1
+     },
+     {
+      "apres_index": 32,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R18.3-juridique-fenetre-programmer",
+  "chemin": "images-module-18/R18.3-juridique-fenetre-programmer.html",
+  "parties": [
+   {
+    "partie": "18",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 1
+     },
+     {
+      "apres_index": 33,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "E19.13-etat-du-stock-cabinet",
+  "chemin": "images-module-19/E19.13-etat-du-stock-cabinet.html",
+  "parties": [
+   {
+    "partie": "19",
+    "total_avant": 46,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N19.1-comptages-et-casses-cabinet",
+  "chemin": "images-module-19/N19.1-comptages-et-casses-cabinet.html",
+  "parties": [
+   {
+    "partie": "19",
+    "total_avant": 50,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+  "chemin": "images-module-19/N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul.html",
+  "parties": [
+   {
+    "partie": "19",
+    "total_avant": 43,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints",
+  "chemin": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html",
+  "parties": [
+   {
+    "partie": "20",
+    "total_avant": 49,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+  "chemin": "images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+  "parties": [
+   {
+    "partie": "21",
+    "total_avant": 84,
+    "insertions": [
+     {
+      "apres_index": 40,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N21.11-pieces-d-un-salarie-expire-cabinet",
+  "chemin": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html",
+  "parties": [
+   {
+    "partie": "21",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N21.11-pieces-d-un-salarie-inconnu-cabinet",
+  "chemin": "images-module-21/N21.11-pieces-d-un-salarie-inconnu-cabinet.html",
+  "parties": [
+   {
+    "partie": "21",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N21.11-pieces-d-un-salarie-preparation-cabinet",
+  "chemin": "images-module-21/N21.11-pieces-d-un-salarie-preparation-cabinet.html",
+  "parties": [
+   {
+    "partie": "21",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N21.11-pieces-d-un-salarie-saisie-cabinet",
+  "chemin": "images-module-21/N21.11-pieces-d-un-salarie-saisie-cabinet.html",
+  "parties": [
+   {
+    "partie": "21",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+  "chemin": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html",
+  "parties": [
+   {
+    "partie": "21",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+  "chemin": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html",
+  "parties": [
+   {
+    "partie": "21",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+  "chemin": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+  "parties": [
+   {
+    "partie": "23",
+    "total_avant": 60,
+    "insertions": [
+     {
+      "apres_index": 37,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne",
+  "chemin": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+  "parties": [
+   {
+    "partie": "23",
+    "total_avant": 66,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+  "chemin": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html",
+  "parties": [
+   {
+    "partie": "23",
+    "total_avant": 65,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "R23.2-banque-versement-du-prestataire-affecte",
+  "chemin": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
+  "parties": [
+   {
+    "partie": "23",
+    "total_avant": 49,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.2-dossier-fiche-echeance-maison-ferrand",
+  "chemin": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 53,
+    "insertions": [
+     {
+      "apres_index": 46,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.2-dossier-fiche-fiscalite-maison-ferrand",
+  "chemin": "images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 52,
+    "insertions": [
+     {
+      "apres_index": 46,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.2-fiche-chef-de-mission-atelier-morel",
+  "chemin": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.2-fiche-collaboratrice-troc-multimedia",
+  "chemin": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+  "chemin": "images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 40,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+  "chemin": "images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+  "chemin": "images-module-26/N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+  "chemin": "images-module-26/N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 45,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "chemin": "images-module-26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 67,
+    "insertions": [
+     {
+      "apres_index": 46,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Juridique",
+     "Conseil et IS"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "chemin": "images-module-26/N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 51,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "chemin": "images-module-26/N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet.html",
+  "parties": [
+   {
+    "partie": "26",
+    "total_avant": 52,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F14.11a-F26.2-fiche-chef-de-mission-atelier-morel",
+  "chemin": "images-module-26b/F14.11a-F26.2-fiche-chef-de-mission-atelier-morel.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F14.11a-R16.1-synthese-tenue-par-mon-cabinet",
+  "chemin": "images-module-26b/F14.11a-R16.1-synthese-tenue-par-mon-cabinet.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F14.11a-R17.1-tva-preparee",
+  "chemin": "images-module-26b/F14.11a-R17.1-tva-preparee.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 44,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F14.11a-R18.2-paie-et-dsn-dsn-a-deposer",
+  "chemin": "images-module-26b/F14.11a-R18.2-paie-et-dsn-dsn-a-deposer.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 57,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+  "chemin": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 49,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F18.19-R18.2-paie-et-dsn-dsn-a-deposer",
+  "chemin": "images-module-26b/F18.19-R18.2-paie-et-dsn-dsn-a-deposer.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 57,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F18.19-saisie-ecriture-de-paie",
+  "chemin": "images-module-26b/F18.19-saisie-ecriture-de-paie.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 29,
+      "n": 1
+     }
+    ],
+    "libelles": [
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.22-F26.2-fiche-collaboratrice-troc-multimedia",
+  "chemin": "images-module-26b/F26.22-F26.2-fiche-collaboratrice-troc-multimedia.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 32,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.22-R14.1-mois-par-mois",
+  "chemin": "images-module-26b/F26.22-R14.1-mois-par-mois.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 56,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.22-R16.1-synthese-tenue-dans-piliqi",
+  "chemin": "images-module-26b/F26.22-R16.1-synthese-tenue-dans-piliqi.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 39,
+    "insertions": [
+     {
+      "apres_index": 33,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.22-R16.2-fiche-chef-de-mission",
+  "chemin": "images-module-26b/F26.22-R16.2-fiche-chef-de-mission.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 41,
+    "insertions": [
+     {
+      "apres_index": 35,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ },
+ {
+  "page": "F26.22-R17.1-tva-lien-termine",
+  "chemin": "images-module-26b/F26.22-R17.1-tva-lien-termine.html",
+  "parties": [
+   {
+    "partie": "26b",
+    "total_avant": 38,
+    "insertions": [
+     {
+      "apres_index": 34,
+      "n": 2
+     }
+    ],
+    "libelles": [
+     "Paie et DSN",
+     "Juridique"
+    ]
+   }
+  ]
+ }
+]

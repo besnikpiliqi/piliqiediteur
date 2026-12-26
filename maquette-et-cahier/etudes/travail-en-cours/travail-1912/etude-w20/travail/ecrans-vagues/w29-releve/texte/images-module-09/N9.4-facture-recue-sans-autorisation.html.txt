@@ -1,0 +1,112 @@
+Factures d'achat · onglet « Reçues »
+Annotation de maquette · ne se code pas
+Nouveau · N9.4 · Le responsable de l'établissement qui voit les achats mais n'a pas l'autorisation « Factures reçues : refuser ou contester » : « Refuser » et « Contester » ne lui sont pas offerts, seul le geste d'importer reste ; chaque bouton suit la garde de son geste.
+Décision du 12/12/2026 · les factures reçues se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (règle : facture-electronique.md ).
+Q9.4 , recommandation appliquée (a) : « Refuser » (statut 210, motif obligatoire) et « Contester » (statut 207, en litige) ; les autres statuts facultatifs ne s'envoient pas (règle : facture-electronique.md ).
+Changé · Adresse de réception de Montreuil · Croix-de-Chavaux : « 005569900_00556990067341 » devient « 005569900_00556990000029 », le SIREN et le SIRET de la base (maquette/demo/fictif/m01.js l. 98 ; nouveau-piliqi.md l. 34).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+APD-27-009731
+Facture reçue · APD-27-009731
+Importer en brouillon d'achat
+Document
+Accessoires Pro Distribution
+SARL · 7 allée des Artisans, 77185 Lognes
+SIREN 008 123 473 · SIRET 008 123 473 00012
+N° de TVA FR54008123473
+Facture n° APD-27-009731
+Date : 01/12/2027
+Échéance : 31/12/2027
+Nature : Livraisons de biens
+Facturé à
+SAS Mobile Express
+SIREN 005 569 900 · N° de TVA FR07005569900
+Établissement Montreuil · Croix-de-Chavaux, 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Désignation
+Qté
+PU HT
+TVA
+Total HT
+Coques silicone
+200
+3,00 €
+20 %
+600,00 €
+Verres trempés
+155
+2,00 €
+20 %
+310,00 €
+Total HT 910,00 €
+TVA 20 % sur 910,00 € 182,00 €
+Net à payer 1 092,00 €
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Accessoires Pro Distribution
+SIREN du fournisseur 008 123 473
+Numéro APD-27-009731
+Date 01/12/2027
+Reçue le 01/12/2027
+Adresse de réception 005569900_00556990000029
+Genre Marchandises : elle s'importe en brouillon de facture d'achat.
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+TVA
+Coques silicone × 200
+600,00 €
+20 %
+Verres trempés × 155
+310,00 €
+20 %
+Total
+910,00 €
+TVA 182,00 € · TTC 1 092,00 €
+Historique des statuts
+Date
+Statut
+Détail
+01/12/2027
+Déposée par le fournisseur
+statut 200
+01/12/2027
+Attribuée à l'établissement
+adresse de réception exacte

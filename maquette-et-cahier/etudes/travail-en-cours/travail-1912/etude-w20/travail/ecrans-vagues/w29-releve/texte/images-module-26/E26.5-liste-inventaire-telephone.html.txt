@@ -1,0 +1,60 @@
+« Inventaire d'ouverture » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Ajout · « Inventaire d'ouverture » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Inventaire d'ouverture » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Numéro, Statut, Produits, Valeur du stock HT, Saisi par, Validé le, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau (aucune colonne de cette liste ne se trie) (ecrans.md l. 36).
+Écran touché · Les 1 lignes de la liste sont dessinées.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+Nouvel inventaire d'ouverture
+L'inventaire d'ouverture de l'établissement est validé : le stock bouge désormais par les factures d'achat, les ventes et les avoirs.
+INV-MTR-2027-0001
+Statut
+Validé
+Produits
+10
+Valeur du stock HT
+5 147,73 €
+Saisi par
+H. Perrin
+Validé le
+12/01/2027
+Afficher
+Affichage de 1 à 1 sur 1 résultat

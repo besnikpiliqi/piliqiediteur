@@ -1,0 +1,57 @@
+import json
+W='/tmp/claude-0/s/776445562285/scratchpad/etude-w20/'
+EC='/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/'
+IB='Inès B., collaboratrice comptable'; PR='Paul R., chef de mission'; CD='Claire D., propriétaire du cabinet'; JP='Jean P., expert-comptable déclaré (Cabinet Voisin)'; SV='Sarah V., assistante'
+L=[]
+def add(i,page,titre,compte,sorte,quoi,regles): L.append((i,page,titre,compte,sorte,quoi,regles))
+add('E008','N16.1-portefeuille-cabinet-entree-menu','Portefeuille · Paul R.',PR,'menu','Portefeuille de Paul R. : les huit dossiers où il tient un rôle, chacun avec son rôle','ecrans.md l. 100 ; equipe-du-cabinet.md l. 44')
+add('E016','N16.1-dossier-mobile-express-vu-ib-ines-b','Dossier 0641 · Inès B.',IB,'menu','Synthèse du dossier 0641 Mobile Express (tenue hors de PILIQI) lue par la collaboratrice : ni honoraires, ni onglets paie et juridique','equipe-du-cabinet.md l. 41, 45')
+add('E017','N16.1-dossier-maison-ferrand-vu-ib-ines-b','Dossier 0702 · Inès B.',IB,'menu','Synthèse du dossier 0702 Maison Ferrand (sans signataire) lue par la collaboratrice','equipe-du-cabinet.md l. 33, 45')
+add('E018','N16.1-journal-dossiers-vu-ib-ines-b','Journal des dossiers · Inès B.',IB,'menu','Journal des dossiers limité aux dossiers où elle a un rôle, sans paie ni DSN','equipe-du-cabinet.md l. 44, 45, 53')
+add('E022','N16.1-dossier-cafe-rivoli-vu-ib-ines-b','Dossier 0731 · Inès B.',IB,'menu','Synthèse du dossier 0731 Café Rivoli (lien terminé), en lecture','equipe-du-cabinet.md l. 39, 45')
+add('E038','N16.4-fenetre-affecter-operation-cote-cabinet','Banque · affecter une opération',IB,'fenêtre','Fenêtre « Affecter une opération » : virement Agence Lumen, affecter ou mettre en attente avec motif','comptabilite-cloture-banque-et-tresorerie.md l. 36, 40 ; demandes-repetees.md l. 20')
+add('E038','N16.4-fenetre-affecter-operation-cote-cabinet-apres','Banque · opération affectée',IB,'après','Banque après « Affecter » : À traiter 9, Affectées 25, rapprochement mis à jour','comptabilite-cloture-banque-et-tresorerie.md l. 36, 42')
+add('E038','N16.4-fenetre-affecter-operation-cote-cabinet-apres-2','Banque · opération en attente',IB,'après','Banque après « Mettre en attente » : l’opération passe au compte 4711 avec son motif','comptabilite-cloture-banque-et-tresorerie.md l. 40')
+add('E045','N16.1-dossier-troc-multimedia-vu-pr-paul-r','Dossier 0655 · Paul R.',PR,'menu','Synthèse du dossier 0655 Troc Multimédia lue par le chef de mission','equipe-du-cabinet.md l. 41, 45')
+add('E046','N16.4-banque-apres-validation-proposition-affectation','Banque · proposition validée',IB,'après','Banque après « Valider » une proposition d’affectation : À traiter 9, Affectées 25, 3 propositions prêtes','comptabilite-cloture-banque-et-tresorerie.md l. 36 ; demandes-repetees.md l. 20')
+add('E084','N16.7-fenetre-designer-compte-plan-standard','Plan standard · désigner un compte',CD,'fenêtre','Fenêtre « Désigner un autre compte » du compte 401 : choix du compte des propositions','production-comptable-du-cabinet.md l. 19 ; comptabilite.md l. 65')
+add('E084','N16.7-fenetre-designer-compte-plan-standard-apres','Plan standard · compte désigné',CD,'après','Plan standard après la désignation : 401100 depuis le 03/12/2027','production-comptable-du-cabinet.md l. 19')
+add('E100','N16.3-frais-importes-charge-depuis-piece-cote-cabinet','Pièces · frais importés en charge',IB,'après','Pièces du dossier 0655 après « Importer en charge » : charge à valider, pièce classée','facture-electronique.md l. 45')
+add('E101','N16.5-fenetre-figer-novembre-dossier-cote-cabinet','Écritures · figer novembre',PR,'fenêtre','Fenêtre « Figer novembre » du dossier 0427, geste du chef de mission','comptabilite.md l. 21, 33, 34 ; demandes-repetees.md l. 20')
+add('E101','N16.5-fenetre-figer-novembre-dossier-cote-cabinet-apres','Écritures · novembre figé',PR,'après','Écritures après « Figer novembre » : mois figé, mois courant décembre','comptabilite.md l. 33')
+add('E135','N16.1-demande-lien-dr-k-refusee','Dossier 0388 · demande refusée',CD,'après','Synthèse du dossier 0388 après « Refuser » : demande refusée, nouvelle demande possible dans 7 × 24 heures','cabinets.md l. 43, 96')
+add('E136','N16.3-liste-apres-validation-lot-propositions-pretes','Pièces · lot de propositions validé',IB,'après','Pièces du dossier 0427 après « Valider les 12 propositions prêtes »','production-comptable-du-cabinet.md l. 24 ; demandes-repetees.md l. 20')
+add('E137','N16.1-fichier-depot-societe-telecharge-piece-jointe-ju','Justificatifs · fichier téléchargé',JP,'après','Justificatifs après « Télécharger » : le fichier part en pièce jointe, jamais affiché (au plus simple)','emails-audit-fichiers.md l. 104 ; cabinet-hors-des-etablissements.md l. 38')
+add('E138','N16.5-fenetre-edition-centralisateur-mensuel-meme-mode','Éditions · centralisateur mensuel',IB,'fenêtre','Fenêtre d’édition du centralisateur mensuel de novembre 2027','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E138','N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres','Éditions · PDF du centralisateur',IB,'aperçu','Aperçu du fichier PDF du centralisateur mensuel téléchargé','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E139','N16.5-fenetre-edition-grand-livre-meme-modele-que-cell','Éditions · grand livre',IB,'fenêtre','Fenêtre d’édition du grand livre (compte 164000, novembre 2027)','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E139','N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres','Éditions · PDF du grand livre',IB,'aperçu','Aperçu du fichier PDF du grand livre téléchargé','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E140','N16.5-fenetre-edition-balance-meme-modele-que-celle-li','Éditions · balance',IB,'fenêtre','Fenêtre d’édition de la balance (comptes 60 et 70, au 03/12/2027)','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E140','N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres','Éditions · PDF de la balance',IB,'aperçu','Aperçu du fichier PDF de la balance téléchargé','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E141','N16.5-fenetre-edition-balance-agee-meme-modele-que-cel','Éditions · balance âgée',IB,'fenêtre','Fenêtre d’édition de la balance âgée du compte 411000','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E141','N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres','Éditions · PDF de la balance âgée',IB,'aperçu','Aperçu du fichier PDF de la balance âgée téléchargé','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E170','N16.3-piece-rejetee-avec-son-motif-onglet-rejetees','Pièces · pièce rejetée',IB,'après','Pièces du dossier 0427 après « Rejeter » : onglet Rejetées, pièce et motif (au plus simple : aucune règle ne décrit un rejet)','production-comptable-du-cabinet.md l. 24 ; equipe-du-cabinet.md l. 45')
+add('E202','N16.3-journal-dossiers-vu-sv-sarah-v','Journal des dossiers · Sarah V.',SV,'menu','Journal des dossiers limité au seul dossier 0427 de Sarah V.','equipe-du-cabinet.md l. 44, 53')
+add('E203','N16.4-operation-classee-attente-compte-4711-cote-cabin','Banque · opération sortie du 4711',IB,'après','Banque après « Classer » une opération du compte d’attente 4711','comptabilite-cloture-banque-et-tresorerie.md l. 36, 40, 42')
+add('E287','N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin','Pièces · joindre à une écriture',IB,'fenêtre','Fenêtre « Joindre à une écriture » côté cabinet (dossier 0655)','comptabilite.md l. 23, 29, 30 ; demandes-repetees.md l. 20')
+add('E287','N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres','Pièces · pièce jointe à une écriture',IB,'après','Pièces du dossier 0655 après la jointure à une écriture','comptabilite.md l. 23, 30')
+add('E288','N16.3-choix-operation-bancaire-laquelle-joindre-piece','Pièces · joindre à une opération',IB,'fenêtre','Fenêtre « Joindre à une opération bancaire » côté cabinet (dossier 0655)','comptabilite-cloture-banque-et-tresorerie.md l. 36 ; comptabilite.md l. 23')
+add('E288','N16.3-choix-operation-bancaire-laquelle-joindre-piece-apres','Pièces · pièce jointe à une opération',IB,'après','Pièces du dossier 0655 après la jointure à une opération bancaire','comptabilite-cloture-banque-et-tresorerie.md l. 36')
+add('E289','N16.3-piece-classee-sans-ecriture-motif-demande-cote-c','Pièces · classer sans écriture',IB,'fenêtre','Fenêtre « Classer sans écriture » côté cabinet : motif écrit obligatoire','comptabilite.md l. 23 ; demandes-repetees.md l. 20')
+add('E289','N16.3-piece-classee-sans-ecriture-motif-demande-cote-c-apres','Pièces · pièce classée sans écriture',IB,'après','Pièces du dossier 0655 après le classement sans écriture, motif enregistré','comptabilite.md l. 23')
+add('E290','N16.1-pieces-expert-comptable-declare-apres-jointure-p','Pièces · après jointure à une écriture',JP,'après','Pièces de Troc Multimédia après la jointure à une écriture : écriture validable','comptabilite.md l. 23, 30')
+add('E291','N16.1-pieces-expert-comptable-declare-apres-jointure-p-2','Pièces · après jointure à une opération',JP,'après','Pièces de Troc Multimédia après la jointure à une opération bancaire','comptabilite-cloture-banque-et-tresorerie.md l. 36')
+add('E292','N16.1-pieces-expert-comptable-declare-apres-classement','Pièces · après classement sans écriture',JP,'après','Pièces de Troc Multimédia après le classement sans écriture, motif enregistré','comptabilite.md l. 23')
+add('E294','N16.5-fichier-pdf-livre-journal-novembre-telechargemen','Éditions · PDF du livre-journal',IB,'aperçu','Aperçu du fichier PDF du livre-journal de novembre 2027 téléchargé','comptabilite.md l. 34 ; emails-audit-fichiers.md l. 77')
+add('E295','N16.7-fenetre-ajouter-subdivision-plan-standard','Plan standard · ajouter une subdivision',CD,'fenêtre','Fenêtre « Ajouter une subdivision » : compte de PILIQI, numéro, intitulé','production-comptable-du-cabinet.md l. 19 ; comptabilite.md l. 65')
+add('E295','N16.7-fenetre-ajouter-subdivision-plan-standard-apres','Plan standard · subdivision ajoutée',CD,'après','Plan standard après l’ajout de 622610 sous 6226','production-comptable-du-cabinet.md l. 19')
+noms=open(W+'travail/W20f/noms.txt').read().split('\n')
+assert sorted(noms)==sorted(x[1] for x in L), set(noms)^set(x[1] for x in L)
+t=['# Lot W20f — espace du cabinet (29 écrans manquants)','',
+'Écrans que la maquette cliquable ne montrait pas (« Cet écran n’est pas encore dessiné »), tous dans `images-module-16` : entrées de menu et dossiers vus par chaque compte du cabinet, fenêtres et pages d’après de la banque, des pièces, du plan standard, de « Figer novembre » et des éditions, côté cabinet comme côté expert-comptable déclaré.','',
+'Trois écrans sont dessinés au plus simple faute de règle : E170 (pièce rejetée), E137 (fichier téléchargé) et les fichiers PDF des éditions (E294 et les quatre pages « -apres » des éditions).','',
+'| Id | Dossier | Page | Titre | Compte | Sorte | Ce qui se montre | Règles |','|---|---|---|---|---|---|---|---|']
+for i,p,ti,c,s,q,r in L:
+    t.append('| %s | images-module-16 | %s | %s | %s | %s | %s | %s |'%(i,p,ti,c,s,q,r))
+open(EC+'images-module-1d/LISEZMOI-ECH-W20f.md','w',encoding='utf-8').write('\n'.join(t)+'\n')
+print(len(L))

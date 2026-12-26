@@ -1,0 +1,92 @@
+Juridique · le délai d'approbation est passé
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19). Le dossier n'ayant pas de signataire valable, les quatre gestes du modèle y sont montrés refusés (cadenas) : rien ne se dépose, ne se note ni ne se remet (equipe-du-cabinet.md l. 27 et l. 31) ; la colonne de droite reprend la fiche juridique du modèle avec les valeurs de la fiche du dossier (F26.2-dossier-fiche-fiscalite-maison-ferrand) et de la maquette (m01.js l. 77-78), ses réglages montrés refusés pour la même raison.
+Modernisé · 224 sur le dossier 0702 Maison Ferrand, sans signataire : le délai d'approbation des comptes 2026 est passé sans décision déposée.
+Ajout · « Les comptes 2026 ne sont pas approuvés : le délai est passé. » : lu par le propriétaire et le juriste du dossier (D3 ; missions-du-cabinet.md l. 35).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+Données fixes · état illustratif : dans la maquette actuelle, 0702 a approuvé ses comptes 2026 le 24/06/2027 ; le dossier sans signataire est un état des parties 13 à 17.
+D3 · les décisions des associés se déposent signées ; PILIQI ne les fait pas signer et ne tient aucun registre.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · En-tête du dossier 0702 : l'onglet « Comptabilité » devient « Écritures » et « Comptes » ; « Tenue dans PILIQI Vous tenez la comptabilité de la société, dans son propre grand livre. » → « Tenue par mon cabinet Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société. », comme N13.4-comptabilite-sans-signataire et R16.1-synthese-sans-signataire (donnees-fixes-des-images.md l. 102 (QM51, option a) ; production-comptable-du-cabinet.md l. 16 ; comptabilite.md l. 16).
+Données fixes · Avatars de l'équipe du dossier 0702 : « PR IB ML » → « PR IB ML SV » : Sarah V. est la gestionnaire de paie du dossier, dont la lettre de mission prévoit la paie (QM72, option a ; R13.4, N18.2-cabinet-dossier-sans-signataire) (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 et l. 81 ; equipe-du-cabinet.md l. 25).
+Données fixes · En-tête de 0702 : « Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés » → « Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés » (donnees-fixes-des-images.md l. 123 ; maquette/demo/fictif/m01.js l. 101 à l. 105).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0702, vue par Marc L., juriste : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Juridique » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Lié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Ce dossier n'a pas de signataire : rien ne se dépose, ne se note ni ne se remet.
+Seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles.
+Votre rôle dans ce dossier : Juriste tient la vie sociale : décisions, distributions, formalités
+Vie sociale
+Les comptes 2026 ne sont pas approuvés : le délai est passé.
+Événement
+Date
+État
+Approbation des comptes 2026 Aucune décision déposée
+Avant le 30/06/2027
+Délai passé
+Approbation des comptes 2027 Six mois après la clôture
+Avant le 30/06/2028
+À programmer
+Programmer l'approbation des comptes 2027 Déposer une décision signée Noter une distribution Noter une formalité
+Aucune décision ne peut être déposée tant que le dossier n'a pas de signataire valable.
+Associés et réglages juridiques
+Forme SAS au capital de 50 000 €
+Dirigeant C. Ferrand, président
+Associés C. Ferrand (60 %) et L. Ferrand (40 %)
+SIREN 007 788 995
+Siège 102 cours Lafayette, 69003 Lyon
+Clôture 31 décembre
+[CASE grisee] Associé unique
+[CASE grisee] L'associé unique est le seul dirigeant (président ou gérant)
+[CASE grisee] La consultation écrite ou l'acte signé de tous les associés est prévu par les statuts
+Délai d'approbation des statuts (autre SAS)
+[CHAMP ]
+Sans saisie : « six mois, à vérifier dans vos statuts »
+Ces réglages ne se changent pas tant que le dossier n'a pas de signataire valable.

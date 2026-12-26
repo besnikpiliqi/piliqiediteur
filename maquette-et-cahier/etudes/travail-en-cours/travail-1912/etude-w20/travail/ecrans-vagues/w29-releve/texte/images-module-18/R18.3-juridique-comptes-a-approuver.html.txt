@@ -1,0 +1,102 @@
+Juridique · comptes 2027 à approuver
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19). « Résultat 2027 provisoire » du modèle n'est pas repris : le cabinet n'a ni chiffre clé ni résultat de son client (cabinet-hors-des-etablissements.md l. 22) ; la ligne « Siège » est reprise, avec l'adresse du dossier telle que la donne la maquette (m01.js l. 70).
+Modernisé · Onglet « Juridique » (226) du dossier 0641 Mobile Express, vu par Marc L., juriste ; 223, 224 et 227 ont la même fonction.
+Changé · « Approbation des comptes 2027 · Avant le 30/06/2028 · À programmer » garde sa ligne, dont le délai suit la forme de la société : six mois après la clôture pour une SARL, une société anonyme et une société à associé unique ; le délai des statuts pour une autre SAS, et sans saisie « six mois, à vérifier dans vos statuts » (D3 ; missions-du-cabinet.md l. 32 ; missions-du-cabinet.md l. 32).
+Changé · « Programmer l'approbation des comptes 2027 » ne propose la consultation écrite ou l'acte signé de tous les associés que si la société a coché qu'ils sont prévus par ses statuts (D3 ; missions-du-cabinet.md l. 32).
+Changé · la décision signée (procès-verbal, décision de l'associé unique, acte) se dépose en PDF avec sa date, sa forme et l'affectation du résultat : PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal (D3 ; missions-du-cabinet.md l. 34).
+Changé · la « Fiche juridique » devient la fiche des associés (nom, titres, pourcentage) et des réglages juridiques que le cabinet tient sur la société ; elle s'écrit sous le partage « juridique » (D3 ; missions-du-cabinet.md l. 33).
+Ajout · « Noter une formalité » : « Les formalités se font sur le guichet unique, hors de PILIQI. » ; la formalité se note avec son récépissé (D3 ; missions-du-cabinet.md l. 36).
+Ajout · la ligne « Votre rôle dans ce dossier » ; les gestes qui écrivent ne sont offerts qu'au juriste et au signataire, et rien ne se dépose dans un dossier sans signataire (F18.3 ; equipe-du-cabinet.md l. 40 ; equipe-du-cabinet.md l. 32).
+Retiré · « registres » : PILIQI ne tient aucun registre légal des sociétés clientes (D3 ; missions-du-cabinet.md l. 34).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+Données fixes · dividendes 2026 de 30 000,00 € : S. Haddad 21 000,00 €, L. Fontaine 9 000,00 € (70 % et 30 % des titres).
+D3 · les décisions des associés se déposent signées ; PILIQI ne les fait pas signer et ne tient aucun registre.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · « lié depuis le 05/01/2027 » devient « lié depuis le 06/01/2027 » : la société n'existe que le 06/01/2027, et le lien du dossier 0641 (SAS Mobile Express) naît le jour de sa création, comme ceux de 0702 et de 0655 (cabinets.md l. 79 ; donnees-fixes-des-images.md l. 111 ; m01.js l. 70 et l. 221 ; QM61, option a).
+Données fixes · En-tête du dossier 0641 : « 7 salariés PR CD IB ML Lié depuis le 06/01/2027 » → « 7 salariés PR CD IB ML SV Lié depuis le 06/01/2027 » (Sarah V. est la gestionnaire de paie de 0641 ; même pile que R18.2-paie-et-dsn-aucune-paie) (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0641, vue par Marc L., juriste : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Juridique » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Lié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Juriste tient la vie sociale : décisions, distributions, formalités
+Vie sociale
+Événement
+Date
+État
+Approbation des comptes 2026 · décisions des associés Décision signée déposée par Marc L.
+25/06/2027
+Fait
+Ouvrir la décision
+Affectation du résultat 2026 Bénéfice 2026 de 96 400,00 € : 66 400,00 € en réserves, 30 000,00 € de dividendes
+25/06/2027
+Fait
+Dépôt des comptes 2026 au greffe Formalité sur le guichet unique, notée avec son récépissé
+20/07/2027
+Fait
+Ouvrir le récépissé
+Approbation des comptes 2027 Six mois après la clôture : « six mois, à vérifier dans vos statuts »
+Avant le 30/06/2028
+À programmer
+Programmer l'approbation des comptes 2027 Déposer une décision signée Noter une distribution Noter une formalité
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Associés et réglages juridiques
+Forme SAS au capital de 30 000 €
+Dirigeant S. Haddad, président
+Associés S. Haddad (70 %) et L. Fontaine (30 %)
+SIREN 005 569 900
+Siège 112 rue Oberkampf, 75011 Paris
+Clôture 31 décembre
+[CASE] Associé unique
+[CASE] L'associé unique est le seul dirigeant (président ou gérant)
+[CASE] La consultation écrite ou l'acte signé de tous les associés est prévu par les statuts
+Délai d'approbation des statuts (autre SAS)
+[CHAMP ]
+Sans saisie : « six mois, à vérifier dans vos statuts »
+Enregistrer les réglages

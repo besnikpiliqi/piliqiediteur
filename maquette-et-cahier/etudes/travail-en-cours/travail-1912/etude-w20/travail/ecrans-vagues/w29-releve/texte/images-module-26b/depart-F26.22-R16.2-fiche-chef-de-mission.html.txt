@@ -1,0 +1,146 @@
+Fiche · chef de mission
+Annotation de maquette · ne se code pas
+Modernisé · Fiche du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vue par Paul R., chef de mission (112 et ses six jumeaux).
+Changé · « Lien avec le client » montre les huit cases telles que la société les a cochées, les établissements ouverts et les cinq partages, au lieu des puces Factures, Pièces, Banque, Paie, Juridique et « 5 autorisations accordées » (F16.5 ; cabinets.md l. 18 et cabinets.md l. 37) ; « Mettre fin au lien » suit R13.3 (code de double authentification).
+Changé · l'identité légale et les réglages fiscaux d'un client lié se lisent dans la société par le lien, avec « lu le 03/12/2027 » ; ceux d'un dossier non lié se saisissent (isolation-cabinets.md l. 20).
+Ajout · la carte « Comptabilité » (exercices, tenue, plan de comptes, journaux) et la carte « Banques » (compte, IBAN masqué sauf les quatre derniers chiffres, entrée des relevés, dernier relevé, relevé manquant) (M16.11, M16.15) ; le bouton « Gérer l'équipe » reste pour le propriétaire seul (N13.2).
+Ajout · bandeau de la tenue et ligne « Votre rôle dans ce dossier » (voir la synthèse).
+Retiré · dans « Dossier permanent », la ligne « Pièce d'identité du dirigeant et bénéficiaires effectifs » et son état : elle passe dans la vigilance du dossier, lue par le signataire, le responsable du dispositif et le propriétaire, jamais en vue miroir (F16.3, equipe-du-cabinet.md l. 24) ; le bandeau « Écran proposé par le cahier des charges » (F16.1).
+Changé · « Comptable au quotidien » devient « Collaboratrice comptable » (F16.4) ; honoraires et budget temps lus par le chef de mission (F16.2, equipe-du-cabinet.md l. 39).
+Données fixes · numéros et codes d'exemple corrigés (code d'activité).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Identité
+i
+Identité légale et réglages fiscaux communs d'un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ; ceux d'un dossier non lié se saisissent.
+Dénomination
+SAS Atelier Morel
+Forme
+SAS au capital de 20 000 €
+SIREN
+001 122 332
+Activité
+43.32G · Travaux de menuiserie bois et PVC
+Siège
+ZA des Grands Champs, lot 12
+Dirigeant
+J. Morel, président
+Associés
+J. Morel (85 %) et A. Morel (15 %)
+Fiscalité
+Régime
+Impôt sur les sociétés · BIC
+TVA
+CA3 mensuelle · échéance le 21 du mois
+Exercice
+01/01/2027 – 31/12/2027
+Déclaration annuelle
+Liasse 2065 et annexes
+Mission et équipe
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Honoraires
+890 € HT par mois (comptabilité, paie, juridique)
+Budget temps
+118,5 h passées sur 142 h prévues
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Assistante
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Social
+Effectif
+7 salariés
+Paie
+Bulletins et DSN faits par le cabinet
+DSN
+Mensuelle, le 15
+Lien avec le client
+Relié depuis le 11/01/2027 · Invitation du cabinet acceptée · demandé par Claire D. · accepté par le propriétaire de la société · lu le 03/12/2027
+Les huit cases que la société a cochées
+[CASE cochee grisee] Factures : voir toutes celles de l'établissement
+[CASE cochee grisee] Paiements : voir
+[CASE cochee grisee] Avoirs : voir
+[CASE cochee grisee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE grisee] Factures d'achat : voir
+[CASE grisee] Avoirs fournisseur : voir
+[CASE cochee grisee] Charges : voir, ajouter, saisir et valider
+[CASE grisee] Documents : télécharger les documents par période (ZIP ou CSV)
+Établissements ouverts : 1
+Les cinq partages
+Banque en lecture seule Justificatifs déposés Factures électroniques reçues Paie Juridique : non partagé
+Mettre fin au lien
+Comptabilité
+Exercice 2027 · du 01/01/2027 au 31/12/2027 Ouvert · dernier mois figé : octobre
+Exercice 2026 Clos le 20/02/2027
+Tenue Tenue par mon cabinet
+Plan de comptes Plan standard du cabinet (six chiffres), tenu par le cabinet
+Journaux VT Ventes · AC Achats · BQ Banque · OD Opérations diverses
+Banques
+Compte principal Banque Exemple · IBAN FR76 •••• •••• •••• 4471 8
+Entrée des relevés Importés par le cabinet · « Importer un relevé » (N16.4)
+Dernier relevé 30/11/2027
+Relevé manquant aucun
+Dossier permanent
+Statuts à jour
+Extrait Kbis de moins de trois mois
+Lettre de mission signée
+Mandat de télétransmission (EDI)
+Mandat SEPA et relevé d'identité bancaire
+5 pièces sur 5
+Prochaines obligations
+15 déc. 0427 DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 1 846 € Dans 12 jours
+21 déc. 0427 TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours

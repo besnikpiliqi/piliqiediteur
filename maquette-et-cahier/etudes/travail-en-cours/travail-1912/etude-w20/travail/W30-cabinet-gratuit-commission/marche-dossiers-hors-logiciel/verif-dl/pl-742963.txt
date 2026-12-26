@@ -1,0 +1,98 @@
+
+Donner accès aux fonctionnalités comptables | Centre d'aide Pennylane
+Passer au contenu principal
+Communauté
+Pennylane Academy
+Français
+Deutsch
+Español
+Français
+Rechercher
+⌘
+K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collections
+Collaboration client
+Donner accès aux fonctionnalités comptables
+Donner accès aux fonctionnalités comptables
+COMPTABILITÉ - Selon leur abonnement Pennylane, vos clients ont un accès plus ou moins étendu aux données comptables de leur dossier.
+Mis à jour cette semaine
+Copier pour LLM
+L'accès aux fonctionnalités comptables de Pennylane, telles que le plan comptable ou les déclarations de TVA, dépend du plan d'abonnement souscrit par votre client. Selon le plan, votre client pourra consulter ses données comptables, les gérer en toute autonomie, ou ne pas y avoir accès du tout. Voici un tour d'horizon pour vous aider à les orienter.
+Plans Collaboratif, Basique et Essentiel
+Ces plans ne donnent pas accès au module de comptabilité. Votre client ne peut ni consulter ses rapports comptables, ni saisir de données dans le module comptable.
+Plan Premium
+Ce plan donne à votre client un accès en lecture aux grands livres et aux balances comptables, en temps réel.
+✍️ Pour avoir accès aux rapports comptables et donc aux balances, l'abonnement Premium est nécessaire. Vos clients ne peuvent pas avoir une vue "simple" des données comptables sans abonnement adéquat.
+Plan Premium avec comptabilité internalisée
+ℹ️ La "comptabilité internalisée" désigne le fait que l'entreprise cliente tient elle-même sa comptabilité dans Pennylane.
+Si c'est votre cabinet qui tient la comptabilité du client, ce terme ne s'applique pas à votre situation, même si votre client paie en parallèle un abonnement payant côté entreprise (Starter, Basique, Essentiel ou Premium) pour accéder à des fonctionnalités de gestion (facturation, notes de frais, trésorerie, etc.).
+Dans ce cas, le plan Collaboratif (facturé au cabinet) et l'abonnement payant du client (facturé à l'entreprise) coexistent et répondent à des besoins différents : collaboration cabinet/client d'un côté, fonctionnalités de gestion autonome de l'autre.
+Ce plan permet à votre client de gérer sa comptabilité dans Pennylane en totale autonomie : saisie, révision, fiscalité (déclarations fiscales, dont TVA) et consultation du plan comptable et des données comptables en temps réel, depuis l'interface 
+Comptabilité
+.
+L'accès aux fonctionnalités comptables dépend de deux conditions : l'abonnement de l'entreprise et le rôle attribué à l'utilisateur.
+Pour accéder aux fonctionnalités comptables et télédéclarer la TVA, votre client doit utiliser un compte auquel le rôle 
+Comptable interne
+ a été attribué. Le rôle 
+Dirigeant
+ ne donne pas accès au module TVA ni aux autres fonctionnalités comptables.
+Le rôle Comptable interne peut apparaître sous l'intitulé « Comptable interne / Responsable finance ». Si votre client ne voit que les options « Dirigeant » ou « Responsable facturation » dans son interface, vérifiez que l'abonnement du dossier est bien un Premium avec comptabilité internalisée (et non un plan Premium).
+Le rôle 
+Comptable interne
+ est disponible uniquement avec un abonnement 
+Premium avec comptabilité internalisée
+ ou 
+Collaboratif internalisé
+. Si ce rôle n'apparaît pas dans l'onglet 
+Rôle Pennylane
+ de la gestion des utilisateurs, vérifiez l'abonnement de l'entreprise dans 
+Paramètres > Gestion d'abonnement
+. Le rôle n'est pas proposé avec Premium standard.
+Par exemple, l'imputation comptable ligne par ligne d'une facture fournisseur (répartition sur plusieurs comptes différents) fait partie de ces fonctionnalités réservées au rôle Comptable interne : un dirigeant n'y a pas accès.
+💡Avec la comptabilité internalisée, vous pouvez bloquer l'accès d'un utilisateur client à certains modules comptables, tels que 
+Dossier de travail
+ ou 
+Liasse fiscale
+, sans désactiver la comptabilité internalisée pour l'entreprise.
+Pour restreindre ces accès, allez dans les 
+Paramètres
+ du dossier > 
+Visibilité des pages
+, puis désactivez les modules de votre choix.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception
+Réaction neutre
+Smiley de réaction
+Articles connexes
+Gérer les droits utilisateurs des clients
+Créer un accès pour son expert-comptable
+Les abonnements Pennylane pour les entreprises
+Adapter les rôles utilisateurs à des cas spécifiques
+Utiliser Pennylane avec ou sans expert-comptable
+Sur cette page
+Plans Collaboratif, Basique et Essentiel
+Plan Premium
+Plan Premium avec comptabilité internalisée
+Centre d'aide Pennylane
+Communauté
+Academy

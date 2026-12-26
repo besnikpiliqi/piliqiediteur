@@ -1,0 +1,181 @@
+Importer des clients · étape 3, le résultat
+Annotation de maquette · ne se code pas
+Nouveau · N4.7 · Étape 3 : ce qui est créé, ignoré et refusé, avec le rapport à télécharger.
+Source · les fichiers reçus suivent emails-audit-fichiers.md ; l'import s'inscrit au journal d'audit.
+Q4.1 , choix par défaut a : un import CSV par établissement, avec un modèle à télécharger, un aperçu ligne par ligne et les lignes en erreur écartées avec leur raison ; les fournisseurs s'importent dans l'espace de la société.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clients Liste
+Clients
+Nouveau client N
+Clients 11 5 professionnels · 6 particuliers
+À encaisser 7 727,32 € 3 clients ont une facture ouverte
+En retard 1 353,20 € 1 facture échue · 1 client
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Tous 11
+Particuliers 6
+Professionnels 5
+Archivés
+Sans les archivés
+Avec les archivés
+Seulement les archivés
+[CHAMP ]
+Colonnes
+[CASE]
+Client ↑
+Contact
+À encaisser ↕
+Solde créditeur ↕
+Dernier achat ↕
+Actions
+[CASE]
+AM
+Alex Martin
+Particulier Montreuil
+Sans e-mail 06 79 80 73 74
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+AM
+Atelier Mobile Bruxelles SRL
+Professionnel BE0412345678 Bruxelles · BE
+[adresse masquée] +32 2 555 01 23
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+CR
+Camille Roux
+Particulier Montreuil
+[adresse masquée] 06 97 81 82 83
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+ÉO
+Éco-organisme (bonus réparation)
+Professionnel SIREN 007 114 739 Montreuil
+[adresse masquée] 01 48 17 12 11
+4 624,26 € 4 factures
+0,00 €
+24/11/2027 il y a 9 j
+⋯
+[CASE]
+EF
+Eden Faure
+Particulier Montreuil
+Sans e-mail 06 90 89 92 91
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+LG
+Lou Garnier
+Particulier Montreuil
+[adresse masquée] 06 20 33 34 86
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+NP
+Noa Petit
+Particulier Montreuil
+Sans e-mail 06 25 26 23 24
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+OM
+Opérateur Mobile Exemple
+Professionnel SIREN 000 997 361 Montreuil
+[adresse masquée] 01 59 50 47 48
+2 926,00 € dont 1 353,20 € en retard
+0,00 €
+22/11/2027 il y a 11 j
+⋯
+[CASE]
+PD
+Place de marché en ligne
+Professionnel SIREN 005 987 714 Montreuil
+[adresse masquée] 01 55 56 54 53
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+SB
+Sacha Bernard
+Particulier Montreuil
+[adresse masquée] 06 49 48 47 46
+—
+0,00 €
+Aucun achat
+⋯
+[CASE]
+NP
+SAS Nettoyage Pro Est
+Professionnel SIREN 003 046 893 Montreuil
+[adresse masquée] 01 46 55 62 61
+177,06 € 1 facture
+0,00 €
+19/11/2027 il y a 14 j
+⋯
+Affichage de 1 à 11 sur 11 résultats
+Par page
+10
+25
+50
+Importer des clients
+Montreuil · Croix-de-Chavaux
+1 Fichier
+2 Aperçu
+3 Résultat
+Import terminé : 3 fiches créées, 1 ligne à vérifier ignorée, 2 lignes refusées.
+Créées
+3 fiches
+Ignorées
+1 doublon possible, laissé de côté
+Refusées
+2 lignes, avec leur raison dans le rapport
+Fermer Télécharger le rapport

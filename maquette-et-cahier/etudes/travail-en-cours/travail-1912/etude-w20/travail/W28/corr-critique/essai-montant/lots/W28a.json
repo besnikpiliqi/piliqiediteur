@@ -1,0 +1,740 @@
+{
+ "lot": "W28a",
+ "objet": "Panneau des établissements de Cabinet Exemple : menu sans caisse, devis, produits ni postes reconnus ; tableau de bord des honoraires ; équipe et autorisations « Facturer » ; un membre autorisé ; téléchargements, clôtures et registre sécurisé d'un établissement du cabinet ; « Nouveau client » depuis un dossier et fiche d'un service.",
+ "apres_le_lot": "aucun (W27 est annulé : l'option « Caisse » est retirée et aucune page sans caisse n'est dessinée ; les modèles sont des pages existantes)",
+ "ecrans": [
+  {
+   "id": "W28a-1",
+   "ecran": "« Équipe de l'établissement » de Cabinet Exemple · Lyon 2e, vue par Claire D. : sa case « Je facture moi-même ici », cochée (mot de passe redemandé pour la changer, sans caisse personnelle) ; les membres du cabinet (Paul R., Inès B., Sarah V., Marc L., L. Garnier), chacun avec ses autorisations de l'établissement, aucune cochée, et « Autorisations » sur chaque ligne ; ni rôle d'établissement, ni identifiant de 8 chiffres, ni « Créer un compte » : une phrase dit que les membres se créent dans « Membres et équipes » de l'espace du cabinet.",
+   "page_nouvelle": "NC6-equipe-etablissement-du-cabinet",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+    "chemin": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Équipe de l'établissement",
+    "menu": "menu"
+   },
+   "raison": "cabinets.md l. 25 ; comptes-et-equipe.md l. 33 ; cabinets.md l. 100",
+   "modeles_vus_par_un_autre_compte": [
+    "1:B-equipe"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Autorisations",
+     "cible": "NC7-autorisations-facturer-d-un-membre-fenetre"
+    }
+   ],
+   "contenu_exige": [
+    "Je facture moi-même ici",
+    "Paul R.",
+    "Membres et équipes",
+    "Autorisations"
+   ],
+   "contenu_interdit": [
+    "Je vends moi-même ici",
+    "Créer un compte",
+    "Ouvrir ma caisse",
+    "Vendeurs"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ]
+  },
+  {
+   "id": "W28a-2",
+   "ecran": "Fenêtre « Autorisations de Paul R. · Cabinet Exemple · Lyon 2e » ouverte sur NC6 : seulement les autorisations qui ont un objet dans un établissement du cabinet, aucune précochée ; l'état dessiné est celui où Claire D. vient de cocher « Facturer » (créer et émettre une facture, enregistrer un encaissement) et « Clients » ; les autres (avoirs, relances, factures d'achat reçues, notes de frais, télécharger les documents) restent décochées ; ni autorisation de caisse, de ticket, de bon d'avoir, de vente sans stock, de devis, de produit, d'article fabriqué ni de poste reconnu ; « Annuler » et « Enregistrer ».",
+   "page_nouvelle": "NC7-autorisations-facturer-d-un-membre-fenetre",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "NC6-equipe-etablissement-du-cabinet",
+    "chemin": "images-module-1d/NC6-equipe-etablissement-du-cabinet.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Autorisations (ligne de Paul R.)",
+    "menu": "contenu",
+    "nouvelle": true
+   },
+   "raison": "cabinets.md l. 25 et l. 100 ; comptes-et-equipe.md l. 33",
+   "modeles_vus_par_un_autre_compte": [
+    "1:B-autorisations-vendeur"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Annuler",
+     "cible": "depart"
+    },
+    {
+     "libelle": "Enregistrer",
+     "cible": "NC22-menu-du-compte-paul-r-autorise-a-facturer"
+    }
+   ],
+   "contenu_exige": [
+    "Facturer",
+    "Paul R.",
+    "Enregistrer",
+    "Clients"
+   ],
+   "contenu_interdit": [
+    "Ouvrir ma caisse",
+    "Fond de caisse",
+    "Vendre sans stock",
+    "Articles fabriqués",
+    "Postes reconnus",
+    "Devis"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ]
+  },
+  {
+   "id": "W28a-3",
+   "ecran": "Menu du compte ouvert de Paul R., dans l'espace du cabinet, une fois ses autorisations enregistrées dans NC7 : « Mes établissements » apparaît, avec le seul établissement où il en a une, « Cabinet Exemple · Lyon 2e » ; le reste du menu comme sur le modèle.",
+   "page_nouvelle": "NC22-menu-du-compte-paul-r-autorise-a-facturer",
+   "dossier": "images-module-1d",
+   "who": "PR Paul R. Membre du cabinet · Cabinet Exemple",
+   "depart": {
+    "page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+    "chemin": "images-module-26/N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet.html",
+    "compte": "Paul R. (membre du cabinet, chef de mission)",
+    "libelle": "Bouton du compte de l'en-tête (état : autorisations enregistrées dans NC7)",
+    "menu": "menu"
+   },
+   "raison": "ecrans.md l. 103",
+   "modeles_vus_par_un_autre_compte": [
+    "26:N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Cabinet Exemple · Lyon 2e",
+     "cible": "NC5-menu-membre-autorise-a-facturer-panneau-du-cabinet"
+    }
+   ],
+   "contenu_exige": [
+    "Mes établissements",
+    "Cabinet Exemple · Lyon 2e"
+   ],
+   "contenu_interdit": [
+    "Cabinet Exemple · Lyon 7e",
+    "Administration de la société"
+   ]
+  },
+  {
+   "id": "W28a-4",
+   "ecran": "Panneau de Cabinet Exemple · Lyon 2e vu par Paul R. (tableau de bord, menu ouvert) : son menu ne montre que les entrées de ses autorisations (« Tableau de bord », « Clients », « Factures », « Paiements ») ; rôle « Membre du cabinet · Cabinet Exemple » ; ni « Équipe de l'établissement », ni « Coordonnées », ni aucune entrée de caisse, de devis, de produit ou de poste reconnu ; le tableau de bord est celui de N26.1 corrigé, sans les chiffres que ses autorisations ne montrent pas.",
+   "page_nouvelle": "NC5-menu-membre-autorise-a-facturer-panneau-du-cabinet",
+   "dossier": "images-module-1d",
+   "who": "PR Paul R. Membre du cabinet · Cabinet Exemple",
+   "depart": {
+    "page": "NC22-menu-du-compte-paul-r-autorise-a-facturer",
+    "chemin": "images-module-1d/NC22-menu-du-compte-paul-r-autorise-a-facturer.html",
+    "compte": "Paul R. (membre du cabinet, chef de mission)",
+    "libelle": "Mes établissements › Cabinet Exemple · Lyon 2e",
+    "menu": "menu",
+    "nouvelle": true
+   },
+   "raison": "cabinets.md l. 25 et l. 100 ; ecrans.md l. 103",
+   "modeles_vus_par_un_autre_compte": [
+    "26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses (après W28a-C4)",
+    "1d:REF-13-menu-proprietaire-panneau-du-cabinet"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Cabinet Exemple · Lyon 2e",
+    "Factures",
+    "Clients",
+    "Paiements"
+   ],
+   "contenu_interdit": [
+    "Les caisses",
+    "Devis",
+    "Produits",
+    "Postes reconnus",
+    "Réglages de la caisse",
+    "Équipe de l'établissement"
+   ]
+  },
+  {
+   "id": "W28a-5",
+   "ecran": "« Télécharger les documents » de Cabinet Exemple · Lyon 2e, vue par Claire D. : période, puis seulement les factures, les avoirs, le relevé des paiements, les clôtures et les factures d'achat reçues ; ni tickets, ni Z de caisse, ni état du stock, ni livre de police, ni dépôt-vente.",
+   "page_nouvelle": "NC15-telecharger-les-documents-etablissement-du-cabinet",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+    "chemin": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Télécharger les documents",
+    "menu": "menu"
+   },
+   "raison": "cabinets.md l. 101",
+   "modeles_vus_par_un_autre_compte": [
+    "11:E11.3-telecharger-les-documents-lyon"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Factures",
+    "Avoirs",
+    "Clôtures"
+   ],
+   "contenu_interdit": [
+    "Tickets",
+    "Livre de police",
+    "État du stock",
+    "Dépôt-vente"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ]
+  },
+  {
+   "id": "W28a-6",
+   "ecran": "« Clôtures » de Cabinet Exemple · Lyon 2e, vue par Claire D. : clôtures du jour faites d'elles-mêmes à minuit, du mois et de l'exercice, chacune avec ses totaux de factures, d'avoirs et de paiements par mode, les espèces notées depuis une facture dans « Hors des caisses » ; ni bouton « Clôturer la journée », ni fond de caisse, ni comptage, ni caisse personnelle.",
+   "page_nouvelle": "NC20-clotures-etablissement-du-cabinet",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+    "chemin": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Clôtures",
+    "menu": "menu"
+   },
+   "raison": "caisse-et-clotures.md l. 17, l. 38 et l. 119 ; cabinets.md l. 101",
+   "modeles_vus_par_un_autre_compte": [
+    "06:E6.7-clotures-onglets-et-archives"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Clôtures",
+    "minuit",
+    "Hors des caisses"
+   ],
+   "contenu_interdit": [
+    "Clôturer la journée",
+    "Fond de caisse",
+    "Ma caisse",
+    "Comptage"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ]
+  },
+  {
+   "id": "W28a-7",
+   "ecran": "« Registre sécurisé » de Cabinet Exemple · Lyon 2e, vue par Claire D. : registre signé, intégrité, journal des événements des factures, avoirs, paiements et clôtures, attestation de l'éditeur et archives ; aucun événement de caisse (ouverture, fond, comptage, ticket).",
+   "page_nouvelle": "NC21-registre-securise-etablissement-du-cabinet",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+    "chemin": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Registre sécurisé",
+    "menu": "menu"
+   },
+   "raison": "caisse-et-clotures.md l. 17 ; cabinets.md l. 101",
+   "modeles_vus_par_un_autre_compte": [
+    "06:E6.8-registre-attestation-et-archives"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Registre sécurisé",
+    "Attestation"
+   ],
+   "contenu_interdit": [
+    "Ouverture de caisse",
+    "Fond de caisse",
+    "Ma caisse"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ]
+  },
+  {
+   "id": "W28a-8",
+   "ecran": "« Nouveau client » de Cabinet Exemple · Lyon 2e, vu par Claire D. : d'abord le choix « Depuis un dossier », ouvert : la liste des dossiers du cabinet dont la lettre de mission en vigueur n'a pas encore de fiche client dans cet établissement, chacun avec son numéro, sa dénomination et son SIREN lus dans le dossier (un dossier des données fixes sans facture d'honoraires de Cabinet Exemple ; s'il n'y en a pas, un nouveau dossier fictif, noté dans donnees-fixes-des-images.md), et « Créer la fiche » ; dessous, « Saisir à la main », pour un client qui n'est pas sur PILIQI, qui ouvre le formulaire habituel ; ni « Client comptoir », ni devis.",
+   "page_nouvelle": "NC23-nouveau-client-depuis-un-dossier",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+    "chemin": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Clients › Nouveau client",
+    "menu": "menu"
+   },
+   "raison": "cabinets.md l. 26 ; equipe-du-cabinet.md l. 65",
+   "modeles_vus_par_un_autre_compte": [
+    "04:E4.2-creer-client-particulier",
+    "04:E4.4-creation-rapide-d-un-client"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Depuis un dossier",
+    "Saisir à la main",
+    "Lettre de mission",
+    "Créer la fiche"
+   ],
+   "contenu_interdit": [
+    "Client comptoir",
+    "Nouveau devis"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ]
+  },
+  {
+   "id": "W28a-9",
+   "ecran": "Fiche du service « Tenue de la comptabilité · forfait mensuel » de Cabinet Exemple · Lyon 2e, vue par Claire D. : nom, code, prix de référence HT, TVA à 20 %, « Prestation immatérielle » cochée d'office, unité ; ni stock, ni variante, ni code-barres, ni fournisseur, ni éco-contribution, ni prix d'achat ; « Enregistrer ».",
+   "page_nouvelle": "NC24-fiche-d-un-service-du-cabinet",
+   "dossier": "images-module-1d",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "depart": {
+    "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+    "chemin": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+    "compte": "Claire D. (propriétaire de Cabinet Exemple)",
+    "libelle": "Services › le service « Tenue de la comptabilité · forfait mensuel »",
+    "menu": "menu"
+   },
+   "raison": "catalogue.md l. 57 ; cabinets.md l. 100",
+   "modeles_vus_par_un_autre_compte": [
+    "04:E4.6-nouveau-service-ou-taxe",
+    "04:N4.7-modification-service-formulaire-nouveau-service"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Prestation immatérielle",
+    "Tenue de la comptabilité",
+    "Enregistrer"
+   ],
+   "contenu_interdit": [
+    "Code-barres",
+    "Variantes",
+    "Fournisseur",
+    "Éco-contribution"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ]
+  }
+ ],
+ "pages_a_corriger": [
+  {
+   "id": "W28a-C1",
+   "page": "REF-13-menu-proprietaire-panneau-du-cabinet",
+   "chemin": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "Menu de référence du panneau de Cabinet Exemple · Lyon 2e : le menu devient exactement le menu cible (ni « Caisse », ni « Devis », ni « Les caisses », ni « Produits », ni « Postes reconnus », ni « Réglages de la caisse » ; « Clôtures de caisse » devient « Clôtures », « Caisse sécurisée » devient « Registre sécurisé », « Factures et devis » devient « Réglages des factures »). Le texte « À quoi sert cette page » dit que Claire D. a coché « Je facture moi-même ici », qu'un établissement d'un cabinet n'a ni caisse, ni devis, ni produit, ni poste reconnu, et que ces entrées ne s'y montrent jamais.",
+   "raison": "cabinets.md l. 99 et l. 100 ; ecrans.md l. 101 ; comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 84 (noms « Registre sécurisé » et « Clôtures »)",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "« Caisse » ouvre le groupe « Ventes »"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Je facture moi-même ici"
+    }
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ],
+   "figees": []
+  },
+  {
+   "id": "W28a-C2",
+   "page": "NC3-factures-d-achat-recues-cabinet",
+   "chemin": "images-module-1d/NC3-factures-d-achat-recues-cabinet.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "Factures d'achat reçues de Cabinet Exemple · Lyon 2e : seul le menu change, exactement le menu cible ; le contenu de la page reste tel quel.",
+   "raison": "cabinets.md l. 100 ; ecrans.md l. 101",
+   "modele": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html (après W28a-C1)",
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ],
+   "figees": []
+  },
+  {
+   "id": "W28a-C3",
+   "page": "images-module-04-E4.3-fiche-client-reprendre-l-identite",
+   "chemin": "images-module-1d/images-module-04-E4.3-fiche-client-reprendre-l-identite.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "Fiche du client SAS Nettoyage Pro Est dans Cabinet Exemple · Lyon 2e : le menu devient le menu cible ; le bouton « Nouveau devis » disparaît (« Nouvelle facture » reste). Rien d'autre ne change.",
+   "raison": "cabinets.md l. 100 (pas de devis) ; documents-de-vente.md l. 109",
+   "modele": "images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html (après W28a-C1)",
+   "doit_disparaitre": [
+    {
+     "texte": "Nouveau devis"
+    }
+   ],
+   "doit_apparaitre": [],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ],
+   "figees": [
+    "images-module-04/E4.3-fiche-client-reprendre-l-identite.html",
+    "images-module-1d/depart-images-module-04-E4.3-fiche-client-reprendre-l-identite.html"
+   ]
+  },
+  {
+   "id": "W28a-C4",
+   "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+   "chemin": "images-module-26/N26.1-panneau-etablissement-cabinet-ou-il-facture-ses.html",
+   "who": "CD Claire D. Propriétaire · Cabinet Exemple",
+   "ce_qui_change": "Tableau de bord de Cabinet Exemple · Lyon 2e (vendredi 03/12/2027, avant toute facture du jour) : en-tête de l'établissement « CA » et « CABINET EXEMPLE · CAB » (au lieu de « CE » et « LY2 »), comme REF-13 ; menu cible ; « Nouveau devis » devient « Nouvelle facture » ; le bloc « Aujourd'hui » devient « Honoraires » : « Facturé aujourd'hui » 0,00 € TTC, 0,00 € HT · 0 facture ; « Encaissé aujourd'hui » 0,00 €, « Aucun encaissement » ; « En retard de paiement » : 1 facture d'honoraires, « Voir » ; les cartes « Panier moyen » et « Caisses » disparaissent. « Chiffre d'affaires » (2 400,00 / 6 200,00 / 58 400,00 € HT) et l'« À faire » restent tels quels.",
+   "raison": "tableau-de-bord.md l. 27 ; cabinets.md l. 100 et l. 102",
+   "modele": "images-module-11/E11.1-tableau-de-bord-d-un-etablissement.html (cartes du tableau de bord)",
+   "doit_disparaitre": [
+    {
+     "texte": "Nouveau devis"
+    },
+    {
+     "texte": "Panier moyen"
+    },
+    {
+     "texte": "Ventes du jour"
+    },
+    {
+     "texte": "Aucune caisse ouverte"
+    },
+    {
+     "texte": "0 ticket"
+    },
+    {
+     "texte": "CABINET EXEMPLE · LY2"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Nouvelle facture"
+    },
+    {
+     "texte": "Facturé aujourd'hui"
+    },
+    {
+     "texte": "En retard de paiement"
+    },
+    {
+     "texte": "CABINET EXEMPLE · CAB"
+    }
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Clôtures",
+    "E-reporting",
+    "Registre sécurisé",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Services",
+    "#Achats",
+    "Factures d'achat",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Réglages des factures",
+    "Relances",
+    "Données personnelles"
+   ],
+   "figees": []
+  }
+ ],
+ "pages_a_retirer": [
+  {
+   "chemin": "images-module-2c/PR6-postes-reconnus-etablissement-cabinet.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-remises-p1-p2/PR6-postes-reconnus-etablissement-cabinet.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-module-1d/images-module-2c-PR6-postes-reconnus-etablissement-cabinet.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-module-1d/images-remises-p1-p2-PR6-postes-reconnus-etablissement-cabinet.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-module-1d/depart-images-module-2c-PR6-postes-reconnus-etablissement-cabinet.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-module-1d/depart-images-remises-p1-p2-PR6-postes-reconnus-etablissement-cabinet.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-module-2c/N2c-reconnaitre-ce-navigateur-etablissement-cabinet.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-module-2c/N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-module-2c/N2c-retirer-poste-etablissement-cabinet-fenetre.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  },
+  {
+   "chemin": "images-module-2c/N2c-retirer-poste-etablissement-cabinet-fenetre-apres.html",
+   "raison": "Un établissement d'un cabinet n'a pas de postes reconnus (connexion-et-securite.md l. 76 ; QW28-3, option a) : la page se retire de la maquette à l'intégration, par le coordinateur, comme les pages retirées des lots passés (dossier etude-w20/retires/) ; le dessinateur ne la supprime pas."
+  }
+ ],
+ "fichiers_a_corriger": [
+  {
+   "fichier": "donnees-fixes-des-images.md",
+   "ce_qui_change": "La ligne de Claire D. (« Je vends moi-même ici » à Cabinet Exemple · Lyon 2e) dit « Je facture moi-même ici » ; la phrase « Claire D. voit « Caisse » dans le panneau de Cabinet Exemple · Lyon 2e » devient « Claire D. ne voit ni « Caisse », ni « Devis », ni « Produits », ni « Postes reconnus » dans le panneau de Cabinet Exemple · Lyon 2e » ; une ligne ajoutée dit que Paul R. a « Facturer » et « Clients » à Cabinet Exemple · Lyon 2e seulement sur NC5 et NC22 (état d'après NC7).",
+   "doit_disparaitre": [
+    {
+     "texte": "Claire D. voit « Caisse » dans le panneau de Cabinet Exemple · Lyon 2e"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Je facture moi-même ici"
+    }
+   ]
+  }
+ ],
+ "copies_avant": "travail/W28/avant/<lot>/",
+ "regles": "Numéros de ligne : ceux de W/travail/W28/archi/regles-apres-w28/<fichier> (règles au commit e1a783f2, puis les quatre corrections W27 qui restent, puis W28) ; pour un fichier absent de ce dossier, W/travail/W27/archi/regles-apres/<fichier>, sinon /home/user/piliqiediteur/.claude/rules/<fichier>.",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante (elle a alors sa propre entrée) ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "en_attente": {
+  "raison": "Abonnement d'un cabinet : page à part et carte des fonctions décidées par l'éditeur, à leur propre lot ; ces pages ne se touchent pas dans W28 et la porte ne les compte pas. Le lot de l'abonnement des cabinets tranche l'Essentielle, qui n'ajoute pour un cabinet que des devis qu'il n'a pas : ne pas la proposer à un cabinet (Simple, Étendue, Complète), ou, avec la carte, ne pas lui montrer la case des devis en ligne. La fenêtre « Changer votre formule et vos options » d'un cabinet (N24.1-fenetre-changer-votre-formule-vos-options-cabine et sa page « après ») montre encore des fonctions qui ne servent pas à un cabinet et « 30 à 490 » factures en plus (480 aujourd'hui) : elle attend ce même lot.",
+  "pages": [
+   "images-module-24/N24.1-abonnement-cabinet.html",
+   "images-module-24/N24.1-abonnement-cabinet-espace-du-cabinet.html",
+   "images-module-24/N24.1-fenetre-passer-annee-cabinet-exemple.html",
+   "images-module-24/N24.1-fenetre-passer-annee-cabinet-exemple-apres.html",
+   "images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html",
+   "images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres.html",
+   "images-module-24/N24.1-onglet-factures-piliqi-cabinet-exemple.html",
+   "images-module-1d/images-module-24-N24.1-abonnement-cabinet.html",
+   "images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html",
+   "images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html",
+   "images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres.html",
+   "site-public/SP6-cabinets.html (bloc de l'abonnement)",
+   "NC14 (accueil du cabinet avant la validation, carte « Votre formule ») : non dessiné"
+  ]
+ }
+}

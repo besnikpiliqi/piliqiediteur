@@ -1,0 +1,70 @@
+Télécharger mes données : jetons et adresses
+Annotation de maquette · ne se code pas
+Ajout · P16 « Télécharger mes données » (module 2b), fenêtre : une phrase dit que le JSON et le PDF listent aussi les jetons et les adresses du compte.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · phrase « Le fichier liste aussi vos jetons de l'API et vos adresses de webhook : nom, portée, cases, événements, dates et état. Il ne contient jamais un jeton, un secret, une empreinte ni le journal des appels. » (connexion-et-securite.md l. 61).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · la première phrase de la fenêtre, qui énumère les données du fichier, est corrigée à part en F22.2 ; le texte ajouté ici est écrit par Claude d'après la règle citée, à relire.
+Données fixes · le profil est celui de C. Ferrand, propriétaire de SAS Maison Ferrand (Lyon · Les Halles), tel que le module 2b le dessine ; ses jetons sont inventés pour cet exemple.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MF MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Votre profil
+Propriétaire · SAS Maison Ferrand
+Votre compte
+CF
+C. Ferrand
+Propriétaire
+Votre identifiant de connexion 47 026 851
+Dernière connexion 02/12/2027 à 18:04
+Votre nom
+Nom
+[CHAMP C. Ferrand]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail de connexion
+Adresse e-mail de connexion
+[CHAMP [adresse masquée]]
+Confirmée par un lien le 12/10/2027. Elle sert à vous connecter et à « Mot de passe oublié ».
+Changer d'adresse
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères, dont trois sortes, ou 15 caractères sans autre règle ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres, ni un mot de passe courant.
+Changer le mot de passe
+Double authentification
+Double authentification : non activée Obligatoire pour le propriétaire et les administrateurs de la société. Mettez-la en service pour continuer.
+Obligatoire
+Mettre en service
+Vos données
+Télécharger mes données Un fichier JSON et un PDF des données de votre compte : identité, adresses, connexions, appareils de confiance, acceptations des conditions.
+Télécharger mes données
+Conditions générales acceptées
+Version du 01/09/2027 Acceptée le 12/10/2027 par C. Ferrand, pour la société.
+Lire Télécharger (PDF)
+Postes reconnus
+Poste de la caisse · Lyon · Les Halles Ce poste Reconnu le 02/11/2027 par M. Joseph
+Poste du bureau · Lyon · Les Halles Reconnu le 14/09/2027 par C. Ferrand
+Un poste reconnu est un ordinateur d'un établissement que le propriétaire ou un responsable a reconnu : il permet l'accès avec un identifiant pour mot de passe. Reconnaître ou retirer un poste se fait dans « Postes reconnus » de l'établissement.
+Télécharger mes données
+Compte C. Ferrand
+Le fichier contient les données de votre compte : identité, adresses de connexion, appareils de confiance, dernières connexions, acceptations des conditions. Il ne contient ni clients ni documents de la société.
+Le fichier liste aussi vos jetons de l'API et vos adresses de webhook : nom, portée, cases, événements, dates et état. Il ne contient jamais un jeton, un secret, une empreinte ni le journal des appels.
+Format
+[CASE cochee] JSON Lisible par un autre logiciel.
+[CASE cochee] PDF Lisible par vous.
+Mot de passe actuel
+[CHAMP ••••••••••]
+Annuler Télécharger

@@ -1,0 +1,30 @@
+Mot de passe · le lien de l'expert-comptable (v2)
+Annotation de maquette · ne se code pas
+Ajout · Les règles à deux voies et l'information PC0c s'ajoutent.
+E7 · règles du mot de passe ; information courte PC0c, car le nom et l'adresse viennent du propriétaire (M2, R10, art. 14).
+Q6 , choix par défaut a : deux voies.
+P PILIQI
+Choisissez votre nouveau mot de passe.
+Le propriétaire de la société Maison Ferrand vous a ouvert un compte d'expert-comptable. Ce lien vaut 7 jours.
+Après avoir choisi votre mot de passe, vous verrez votre identifiant de 8 chiffres : vous vous connecterez avec lui, jamais avec votre adresse e-mail.
+Votre mot de passe
+[CHAMP ••••••••••]
+Confirmez-le
+[CHAMP ••••••••••]
+Choisissez l'une des deux voies
+i
+La liste des mots de passe les plus fréquents des fuites publiques est gardée dans PILIQI : aucun service extérieur n'est interrogé.
+Voie courte
+Au moins 8 caractères
+Au moins trois sortes : majuscules, minuscules, chiffres, caractères spéciaux
+ou
+Voie longue
+Au moins 15 caractères
+Aucune autre règle de composition
+Pas un seul caractère répété
+Pas une suite de chiffres
+Pas un mot de passe courant
+Jusqu'à 64 caractères et plus sont acceptés, sans troncature ; vous pouvez coller votre mot de passe.
+Vos données. Le propriétaire de Maison Ferrand a donné à PILIQI votre nom et votre adresse professionnelle pour vous ouvrir un compte d'expert-comptable de la société. L'éditeur de PILIQI, [dénomination de l'éditeur] , les utilise pour gérer votre accès et sa sécurité, sur la base de son intérêt légitime, le temps de votre compte puis 5 ans après son retrait. Vos droits et la réclamation à la CNIL : voir la politique de confidentialité .
+Choisir mon mot de passe
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

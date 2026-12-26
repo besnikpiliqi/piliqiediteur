@@ -1,0 +1,697 @@
+[
+ {
+  "page": "R18.1-onglets-proprietaire-paie-0702-claire-d",
+  "libelle": "Échanges",
+  "cible": "15:R15.1-echanges-proprietaire-en-lecture"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-paie-0702-claire-d",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-proprietaire-juridique-0702-claire-d"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-paie-0702-claire-d",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-sans-mission-conseil-0702-claire-d"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0702-claire-d",
+  "libelle": "Échanges",
+  "cible": "15:R15.1-echanges-proprietaire-en-lecture"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0702-claire-d",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-proprietaire-paie-0702-claire-d"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0702-claire-d",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-sans-mission-conseil-0702-claire-d"
+ },
+ {
+  "page": "R18.1-onglets-sans-mission-conseil-0702-claire-d",
+  "libelle": "Échanges",
+  "cible": "15:R15.1-echanges-proprietaire-en-lecture"
+ },
+ {
+  "page": "R18.1-onglets-sans-mission-conseil-0702-claire-d",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-proprietaire-paie-0702-claire-d"
+ },
+ {
+  "page": "R18.1-onglets-sans-mission-conseil-0702-claire-d",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-proprietaire-juridique-0702-claire-d"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+  "libelle": "Banque",
+  "cible": "16:F16.17-banque-etat-de-rapprochement"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0633-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0633-ines-b",
+  "libelle": "Banque",
+  "cible": "16:F16.17-banque-etat-de-rapprochement"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0633-ines-b",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0633-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0427-sarah-v",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.2-paie-et-dsn-dsn-a-deposer"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0427-sarah-v",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0633-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-conseil-et-is-dispense-du-4e-acompte"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0633-paul-r",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0633-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0633-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-conseil-et-is-dispense-du-4e-acompte"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0633-paul-r",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0633-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-paul-r",
+  "libelle": "Comptabilité",
+  "cible": "13:N13.4-comptabilite-lien-insuffisant"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-paul-r",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0512-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0512-paul-r",
+  "libelle": "Comptabilité",
+  "cible": "13:N13.4-comptabilite-lien-insuffisant"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0512-paul-r",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0512-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0512-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-lien-termine-paie-0731-claire-d",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-lien-termine"
+ },
+ {
+  "page": "R18.1-onglets-lien-termine-paie-0731-claire-d",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0702-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-lettre-de-mission-sans-conseil"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0702-paul-r",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0702-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0702-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-lettre-de-mission-sans-conseil"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0702-paul-r",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0702-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-ines-b",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0512-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0512-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0512-ines-b",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0512-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0655-ines-b",
+  "libelle": "Fiche",
+  "cible": "18:F18.2-R16.2-fiche-collaboratrice"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0655-ines-b",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0655-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0655-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0655-ines-b",
+  "libelle": "Fiche",
+  "cible": "18:F18.2-R16.2-fiche-collaboratrice"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0655-ines-b",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0655-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0655-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.2-paie-et-dsn-proprietaire-sans-role"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+  "libelle": "Ouvrir la décision",
+  "cible": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d-decision"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+  "libelle": "Ouvrir le récépissé",
+  "cible": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0633-marc-l",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-lettre-de-mission-sans-juridique"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0633-marc-l",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0633-marc-l"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0633-marc-l",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-lettre-de-mission-sans-juridique"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0633-marc-l",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0633-marc-l"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+  "libelle": "Échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+  "libelle": "Échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+  "libelle": "Échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0427-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "18:N18.1-notes-conseil-cours-modification"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0427-paul-r",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0427-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0427-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "18:N18.1-notes-conseil-cours-modification"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0427-paul-r",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0427-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-sans-mission-juridique-0633-claire-d",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-lettre-de-mission-sans-paie"
+ },
+ {
+  "page": "R18.1-onglets-sans-mission-juridique-0633-claire-d",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0731-ines-b",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0731-ines-b",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0731-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0731-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0731-ines-b",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0731-ines-b",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0731-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0731-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0702-ines-b",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0702-ines-b",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0702-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0702-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-sans-mission-conseil-0702-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0702-ines-b",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0702-ines-b",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0702-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0702-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-sans-mission-conseil-0702-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-sans-mission-conseil-0702-ines-b",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-sans-mission-conseil-0702-ines-b",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0702-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-sans-mission-conseil-0702-ines-b",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0702-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0641-ines-b",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0641-ines-b",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0641-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0641-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0641-ines-b",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0641-ines-b",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0641-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0641-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0655-paul-r",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-troc-multimedia-vu-pr-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0655-paul-r",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0655-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0655-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0655-paul-r",
+  "libelle": "Synthèse",
+  "cible": "16:N16.1-dossier-troc-multimedia-vu-pr-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0655-paul-r",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0655-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0655-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0427-ines-b",
+  "libelle": "Banque",
+  "cible": "16:N16.12-regles-du-dossier-vue-par-ines"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0427-ines-b",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0427-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0427-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0427-ines-b",
+  "libelle": "Banque",
+  "cible": "16:N16.12-regles-du-dossier-vue-par-ines"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0427-ines-b",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0427-ines-b"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0427-ines-b",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0731-paul-r",
+  "libelle": "TVA",
+  "cible": "17:R17.1-tva-lien-termine"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0731-paul-r",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0731-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0731-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0731-paul-r",
+  "libelle": "TVA",
+  "cible": "17:R17.1-tva-lien-termine"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0731-paul-r",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0731-paul-r"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0731-paul-r",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0655-sarah-v",
+  "libelle": "Paie et DSN",
+  "cible": "18:N18.2-dsn-teletransmise-piliqi-option-question-q18-2"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0655-sarah-v",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0655-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0655-sarah-v",
+  "libelle": "Paie et DSN",
+  "cible": "18:N18.2-dsn-teletransmise-piliqi-option-question-q18-2"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0655-sarah-v",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0655-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-paie-0702-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0702-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-paie-0702-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0702-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0641-marc-l",
+  "libelle": "Juridique",
+  "cible": "18:R18.3-juridique-comptes-a-approuver"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0641-marc-l",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0641-marc-l"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0641-marc-l",
+  "libelle": "Juridique",
+  "cible": "18:R18.3-juridique-comptes-a-approuver"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0641-marc-l",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0641-marc-l"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0702-marc-l",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-dossier-sans-signataire"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0702-marc-l",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0702-marc-l"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0702-marc-l",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-dossier-sans-signataire"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0702-marc-l",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0702-marc-l"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-partage-ferme-juridique"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-partage-ferme-juridique"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.2-paie-et-dsn-aucune-paie"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0641-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.2-paie-et-dsn-aucune-paie"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0641-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0427-marc-l",
+  "libelle": "Juridique",
+  "cible": "18:R18.3-juridique-comptes-approuves"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-paie-0427-marc-l",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0427-marc-l"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0427-marc-l",
+  "libelle": "Juridique",
+  "cible": "18:R18.3-juridique-comptes-approuves"
+ },
+ {
+  "page": "R18.1-onglets-role-sans-acces-conseil-0427-marc-l",
+  "libelle": "Paie et DSN",
+  "cible": "18:R18.1-onglets-role-sans-acces-paie-0427-marc-l"
+ },
+ {
+  "page": "R18.1-onglets-paie-0702-sarah-v",
+  "libelle": "Juridique",
+  "cible": "18:R18.1-onglets-role-sans-acces-juridique-0702-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-paie-0702-sarah-v",
+  "libelle": "Conseil et IS",
+  "cible": "18:R18.1-onglets-role-sans-acces-conseil-0702-sarah-v"
+ },
+ {
+  "page": "R18.1-onglets-paie-0702-sarah-v",
+  "libelle": "Noter le dépôt de la DSN",
+  "cible": "18:N18.2-cabinet-dossier-sans-signataire"
+ },
+ {
+  "page": "R18.1-onglets-paie-0702-sarah-v",
+  "libelle": "Déposer les pièces de paie",
+  "cible": "affichage"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-decision",
+  "libelle": "Fermer",
+  "cible": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d"
+ },
+ {
+  "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse",
+  "libelle": "Fermer",
+  "cible": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d"
+ }
+]

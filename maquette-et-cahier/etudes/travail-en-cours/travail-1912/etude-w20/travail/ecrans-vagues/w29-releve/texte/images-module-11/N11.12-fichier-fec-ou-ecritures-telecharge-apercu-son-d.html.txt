@@ -1,0 +1,264 @@
+Aperçu du fichier · FEC de 2027 · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fichier du FEC téléchargé : le début du fichier 005569900FEC20271231.txt de SAS Mobile Express, lu dans une fenêtre au-dessus de la page « Fichier des écritures » (comptabilite.md l. 72).
+Ajout · le fichier a les dix-huit champs de l'article A. 47 A-1 du LPF dans leur ordre, séparés par une tabulation, la première ligne portant leurs noms, les dates en AAAAMMJJ, et se nomme SIREN + FEC + date de clôture (comptabilite.md l. 72).
+Ajout · le FEC garde son format, sans aucune mention ajoutée (comptabilite-cloture-banque-et-tresorerie.md l. 16).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Fichier des écritures
+Télécharger la description (PDF)
+FEC de l'exercice 2027 produit : tous les contrôles ont réussi.
+Fichier
+Produit
+Nom 005569900FEC20271231.txt
+Format 18 champs, tabulation
+Produit le 15/04/2028 · S. Haddad
+Lignes 13773 lignes · 3975 écritures
+Empreinte (SHA-256) b577607bddedc77524c1ad8b5a39bc53b989894d0db1baa132cc5f001bd159ce
+Télécharger le FEC
+Contrôles avant la remise
+Contrôle
+Résultat
+Chaque écriture est équilibrée (3975 écritures)
+Contrôlé
+Les numéros se suivent par journal (24 journaux)
+Contrôlé
+Toutes les dates sont dans l'exercice, du 01/01/2027 au 31/12/2027
+Contrôlé
+PieceRef est rempli sur chaque ligne
+Contrôlé
+Aucune ligne sans compte
+Contrôlé
+Les totaux (7 660 707,17 € de chaque côté) sont ceux de la balance de clôture
+Contrôlé
+Premières lignes
+JournalCode
+JournalLib
+EcritureNum
+EcritureDate
+CompteNum
+CompteLib
+CompAuxNum
+CompAuxLib
+PieceRef
+PieceDate
+EcritureLib
+Debit
+Credit
+EcritureLet
+DateLet
+ValidDate
+Montantdevise
+Idevise
+AN
+À-nouveaux
+000001
+20270101
+2183
+Matériel de bureau et matériel informatique
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+20500,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+2184
+Mobilier
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+41500,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+2154
+Matériel industriel
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+18900,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+37
+Stocks de marchandises
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+142300,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+OPEX
+Opérateur Mobile Exemple
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+2580,00
+0,00
+EV
+20270115
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+NETPE
+SAS Nettoyage Pro Est
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+1412,40
+0,00
+FB
+20270111
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+ECOO
+Éco-organisme (bonus réparation)
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+967,20
+0,00
+FH
+20270115
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+530
+Caisse
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+1800,00
+0,00
+–
+–
+20270101
+–
+–
+Lignes 1 à 8 sur 13773 · les à-nouveaux viennent en premiers numéros.
+Produire à nouveau le FEC
+i
+Le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, ont les mêmes droits sur le FEC de la société. Le cabinet lié le produit depuis le dossier de son client, dans l'espace de son cabinet ; l'expert-comptable déclaré, ici, dans l'espace de la société. Chaque production s'inscrit au journal d'audit avec son auteur.
+Qui le produit Le propriétaire et l'expert-comptable de la société
+Où Dans l'espace de la société ; le cabinet lié, depuis le dossier de son client
+Double authentification Exigée de chacun pour produire le FEC
+Code de votre application d'authentification
+[CHAMP ]
+La double authentification est exigée pour produire le FEC : tapez le code à 6 chiffres.
+Produire à nouveau le FEC
+Productions de ce FEC
+Produit le
+Par
+Fichier
+Empreinte
+Contrôle
+15/04/2028
+S. Haddad · propriétaire
+005569900FEC20271231.txt
+b577607bddedc775…
+Contrôlé
+02/05/2028
+C. Martin · expert-comptable déclaré
+005569900FEC20271231.txt
+b577607bddedc775…
+Contrôlé
+Une nouvelle production du même exercice donne le même fichier, de même empreinte.
+Description du FEC
+Les champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », version du 12/12/2026.
+Télécharger la description (PDF)
+Aperçu du fichier · FEC de l'exercice 2027
+005569900FEC20271231.txt · 13773 lignes · 3975 écritures
+JournalCode JournalLib EcritureNum EcritureDate CompteNum CompteLib CompAuxNum CompAuxLib PieceRef PieceDate EcritureLib Debit Credit EcritureLet DateLet ValidDate Montantdevise Idevise
+AN À-nouveaux 000001 20270101 2183 Matériel de bureau et matériel informatique Bilan d'ouverture 20270101 Bilan d'ouverture · repris du FEC de l'exercice 2026 20500,00 0,00 20270101
+AN À-nouveaux 000001 20270101 2184 Mobilier Bilan d'ouverture 20270101 Bilan d'ouverture · repris du FEC de l'exercice 2026 41500,00 0,00 20270101
+AN À-nouveaux 000001 20270101 2154 Matériel industriel Bilan d'ouverture 20270101 Bilan d'ouverture · repris du FEC de l'exercice 2026 18900,00 0,00 20270101
+AN À-nouveaux 000001 20270101 37 Stocks de marchandises Bilan d'ouverture 20270101 Bilan d'ouverture · repris du FEC de l'exercice 2026 142300,00 0,00 20270101
+AN À-nouveaux 000001 20270101 411 Clients OPEX Opérateur Mobile Exemple Bilan d'ouverture 20270101 Bilan d'ouverture · repris du FEC de l'exercice 2026 2580,00 0,00 EV 20270115 20270101
+AN À-nouveaux 000001 20270101 411 Clients NETPE SAS Nettoyage Pro Est Bilan d'ouverture 20270101 Bilan d'ouverture · repris du FEC de l'exercice 2026 1412,40 0,00 FB 20270111 20270101
+AN À-nouveaux 000001 20270101 411 Clients ECOO Éco-organisme (bonus réparation) Bilan d'ouverture 20270101 Bilan d'ouverture · repris du FEC de l'exercice 2026 967,20 0,00 FH 20270115 20270101
+AN À-nouveaux 000001 20270101 530 Caisse Bilan d'ouverture 20270101 Bilan d'ouverture · repris du FEC de l'exercice 2026 1800,00 0,00 20270101
+Début du fichier : 8 lignes sur 13773 ; les champs sont séparés par une tabulation, les dates en AAAAMMJJ, les montants avec une virgule.
+Fermer

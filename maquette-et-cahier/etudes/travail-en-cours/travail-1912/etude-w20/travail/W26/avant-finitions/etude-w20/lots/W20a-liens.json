@@ -1,0 +1,322 @@
+[
+ {
+  "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+  "libelle": "Créer le fil",
+  "cible": "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres"
+ },
+ {
+  "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+  "libelle": "Joindre des fichiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+  "libelle": "Concerne la paie",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+  "libelle": "Poser une question au cabinet",
+  "cible": "17:F17.22-F15.6-098-poser-une-question"
+ },
+ {
+  "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+  "libelle": "Signer la lettre",
+  "cible": "17:E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes"
+ },
+ {
+  "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+  "libelle": "J’ai lu la lettre de mission et je l’accepte au nom de SAS Atelier Morel.",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Nouveau fil",
+  "cible": "15:R15.3-nouveau-fil"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Non lus",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Mes dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Dossier : tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Rechercher un sujet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Clore le fil",
+  "cible": "15:R15.1-echanges-du-dossier"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Joindre des fichiers",
+  "cible": "15:R15.1-joindre-des-fichiers"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+  "libelle": "Envoyer",
+  "cible": "15:R15.3-messagerie"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Nouveau fil",
+  "cible": "15:R15.3-nouveau-fil"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Non lus",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Mes dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Dossier : tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Rechercher un sujet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Clore le fil",
+  "cible": "15:R15.1-echanges-du-dossier"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Joindre des fichiers",
+  "cible": "15:R15.1-joindre-des-fichiers"
+ },
+ {
+  "page": "N15.1-messagerie-cabinet-vue-marc",
+  "libelle": "Envoyer",
+  "cible": "15:R15.3-messagerie"
+ },
+ {
+  "page": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+  "libelle": "Ouvrir",
+  "cible": "15:N15.4-visionneuse-document-remis-cabinet-pdf-bulletins"
+ },
+ {
+  "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+  "libelle": "Ouvrir",
+  "cible": "15:N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin"
+ },
+ {
+  "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+  "libelle": "Ouvrir",
+  "cible": "15:N15.4-visionneuse-document-remis-cabinet-pdf-bulletins"
+ },
+ {
+  "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+  "libelle": "Voir",
+  "cible": "15:F15.7-089-administrateur"
+ },
+ {
+  "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+  "libelle": "Voir les 5 en attente",
+  "cible": "15:F15.7-089-administrateur"
+ },
+ {
+  "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+  "libelle": "Mes déclarations",
+  "cible": "03:E3.12-declarations-cabinet-exercice-2026"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Synthèse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Fiche",
+  "cible": "16:R16.2-fiche-chef-de-mission"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Pièces",
+  "cible": "16:R16.3-pieces-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Charges",
+  "cible": "14:R14.2-charges-sans-report-du-credit"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Banque",
+  "cible": "16:R16.4-banque-tenue-par-mon-cabinet"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Écritures",
+  "cible": "16:R16.5-ecritures-brouillards"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Comptes",
+  "cible": "16:R16.6-comptes-balance"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "TVA",
+  "cible": "17:R17.1-tva-a-preparer"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Contrôles",
+  "cible": "17:R17.2-controles"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Juridique",
+  "cible": "18:R18.3-juridique-comptes-approuves"
+ },
+ {
+  "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+  "libelle": "Échanges",
+  "cible": "15:F15.7-098-echanges-lecture-seule"
+ },
+ {
+  "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+  "libelle": "Enregistrer",
+  "cible": "04:N4.1-fournisseurs-de-la-societe"
+ },
+ {
+  "page": "N4.7-modification-service-formulaire-nouveau-service",
+  "libelle": "Services",
+  "cible": "04:E4.5-services-exporter-importer-et-categories"
+ },
+ {
+  "page": "N4.7-modification-service-formulaire-nouveau-service",
+  "libelle": "Enregistrer",
+  "cible": "04:E4.5-services-exporter-importer-et-categories"
+ },
+ {
+  "page": "N4.7-modification-service-formulaire-nouveau-service",
+  "libelle": "Annuler",
+  "cible": "04:E4.5-services-exporter-importer-et-categories"
+ },
+ {
+  "page": "N4.8-modification-fournisseur-etablissement-formulair",
+  "libelle": "Fournisseurs",
+  "cible": "04:E4.7-fournisseurs-colonne-siren-et-pays"
+ },
+ {
+  "page": "N4.8-modification-fournisseur-etablissement-formulair",
+  "libelle": "Enregistrer",
+  "cible": "04:E4.8-fiche-fournisseur-de-l-etablissement"
+ },
+ {
+  "page": "N4.8-modification-fournisseur-etablissement-formulair",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.13-changement-role-administrateur-fontaine-fenetre",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.13-changement-role-administrateur-fontaine-fenetre",
+  "libelle": "Changer de rôle",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.13-transmission-propriete-societe-administrateur-fo",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.13-transmission-propriete-societe-administrateur-fo",
+  "libelle": "Envoyer la proposition",
+  "cible": "2:T9-transmission-en-attente"
+ },
+ {
+  "page": "N4.13-suspension-compte-administrateur-fontaine-confir",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.13-suspension-compte-administrateur-fontaine-confir",
+  "libelle": "Suspendre",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+  "libelle": "Retirer de la société",
+  "cible": "depart"
+ }
+]

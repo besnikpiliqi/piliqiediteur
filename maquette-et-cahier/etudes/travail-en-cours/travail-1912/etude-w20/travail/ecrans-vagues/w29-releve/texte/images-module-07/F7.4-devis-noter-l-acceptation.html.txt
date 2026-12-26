@@ -1,0 +1,132 @@
+Devis
+Annotation de maquette · ne se code pas
+Correction proposée · F7.4 · La fenêtre « Accepter » devient « Noter l'acceptation » : la forme (signé dans l'établissement, hors de l'établissement, reçu par courrier ou par e-mail, accord oral), la date, le nom du signataire (celui du client) et le document signé facultatif. Aujourd'hui : l'acceptation garde « Noté par [membre] » comme nom du signataire et « — » comme référence, sans date. Proposé : la fenêtre de la décision D6 ci-dessous, le bouton portant le même nom.
+R68 · noter la réponse du client (D6) : forme, date, signataire (celui du client), document signé facultatif ; refus après la validité ; avertissement au-delà de 1 500 € TTC pour un particulier.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+DEV-MTR-2027-000074
+Devis DEV-MTR-2027-000074
+Télécharger le PDF
+Renvoyer par e-mail
+Noter l'acceptation
+Noter le refus
+Devis
+Numéro
+DEV-MTR-2027-000074
+Statut
+Envoyé
+Client
+SAS Nettoyage Pro Est
+Dernier envoi le
+23/11/2027
+Valide jusqu'au
+23/12/2027
+Accepté le
+—
+Transformé en facture
+—
+Transformation en facture
+—
+Réponse en ligne du client
+Le client répond par le lien secret de cet envoi, valable jusqu'au 23/12/2027 et caduc dès sa réponse. Il y lit le devis en entier et l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse.
+Retirer le lien de réponse
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+CAB-USBC1
+Câble USB-C 1 m
+2
+10,75 €
+12,90 €
+—
+20 %
+21,50 €
+4,30 €
+25,80 €
+Service
+Pose de verre trempé
+1
+4,17 €
+5,00 €
+—
+20 %
+4,17 €
+0,83 €
+5,00 €
+SMS-RN13
+Smartphone Redmi Note 13
+2
+190,83 €
+229,00 €
+—
+20 %
+381,67 €
+76,33 €
+458,00 €
+Totaux
+Total HT
+407,34 €
+Total TVA
+81,46 €
+Total TTC
+488,80 €
+Noter l'acceptation
+Devis DEV-MTR-2027-000074 · SAS Nettoyage Pro Est
+Forme *
+Signé dans l'établissement
+Signé hors de l'établissement
+Reçu par courrier
+Reçu par e-mail
+Accord oral
+Date de l'acceptation * [CHAMP 02/12/2027] Au plus tôt la date d'émission du devis, au plus tard aujourd'hui, jamais après la fin de la validité.
+Nom du signataire * [CHAMP Nadia Garnier] Celui du client, jamais celui du membre qui note.
+Document signé
+devis-074-signe.pdf Glissez-déposez votre fichier ou Parcourir
+Facultatif : un PDF ou une image, conservé dix ans comme le devis.
+Noter l'acceptation
+Annuler

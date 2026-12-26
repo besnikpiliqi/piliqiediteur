@@ -1,0 +1,178 @@
+[
+ {
+  "page": "A-creation",
+  "libelle": "Continuer",
+  "cible": "1:A-creation-etape-4",
+  "partie": "1",
+  "index_avant_dessin": 31,
+  "ancienne_cible": "1:A-creation-etape-3",
+  "decision_a_changer": "decisions.json, élément",
+  "raison": "l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "A-creation-etape-4",
+  "libelle": "Retour",
+  "cible": "1:A-creation",
+  "partie": "1",
+  "index_avant_dessin": 30,
+  "ancienne_cible": "1:A-creation-etape-3",
+  "decision_a_changer": "decisions.json, élément",
+  "raison": "le récapitulatif devient l'étape 3 : « Retour » mène à l'étape 2, « Activités » (comptes-et-equipe.md l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "E8.8-creation-limites-connues",
+  "libelle": "Continuer",
+  "cible": "1:A-creation-etape-4",
+  "partie": "08",
+  "index_avant_dessin": 22,
+  "ancienne_cible": "1:A-creation-etape-3",
+  "decision_a_changer": "decisions.json, règle « contenu|continuer| » (cible_hors) et _reliure.json",
+  "raison": "l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "E8.8-creation-premier-hebergement",
+  "libelle": "Continuer",
+  "cible": "1:A-creation-etape-4",
+  "partie": "08",
+  "index_avant_dessin": 22,
+  "ancienne_cible": "1:A-creation-etape-3",
+  "decision_a_changer": "decisions.json, règle « contenu|continuer| » (cible_hors) et _reliure.json",
+  "raison": "l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "E8.8-creation-code-68-20-logements",
+  "libelle": "Continuer",
+  "cible": "1:A-creation-etape-4",
+  "partie": "08",
+  "index_avant_dessin": 22,
+  "ancienne_cible": "1:A-creation-etape-3",
+  "decision_a_changer": "decisions.json, règle « contenu|continuer| » (cible_hors) et _reliure.json",
+  "raison": "l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "F8.2-creation-code-55-restauration",
+  "libelle": "Continuer",
+  "cible": "1:A-creation-etape-4",
+  "partie": "08",
+  "index_avant_dessin": 22,
+  "ancienne_cible": "1:A-creation-etape-3",
+  "decision_a_changer": "decisions.json, règle « contenu|continuer| » (cible_hors) et _reliure.json",
+  "raison": "l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "E12.6-limites-occasion",
+  "libelle": "Continuer",
+  "cible": "1:A-creation-etape-4",
+  "partie": "12",
+  "index_avant_dessin": 32,
+  "ancienne_cible": "1:A-creation-etape-3",
+  "decision_a_changer": "decisions.json, élément (cible_hors) et _reliure.json",
+  "raison": "l'étape « Votre vente » de la création s'ôte : « Continuer » de l'étape 2 mène au récapitulatif, qui devient l'étape 3 (comptes-et-equipe.md l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L1-lien-diffusion-partielle",
+  "libelle": "Continuer",
+  "cible": "2:L3-lien-confirmation",
+  "partie": "2",
+  "index_avant_dessin": 1,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, règle « contenu|continuer| »",
+  "raison": "l'étape « Votre vente » de la page du lien s'ôte : « Continuer » de l'étape 4 mène à la confirmation, qui devient l'étape 5 (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L1-lien-etablissements",
+  "libelle": "Continuer",
+  "cible": "2:L3-lien-confirmation",
+  "partie": "2",
+  "index_avant_dessin": 2,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, règle « contenu|continuer| »",
+  "raison": "l'étape « Votre vente » de la page du lien s'ôte : « Continuer » de l'étape 4 mène à la confirmation, qui devient l'étape 5 (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L1-lien-avertissement",
+  "libelle": "Continuer",
+  "cible": "2:L3-lien-confirmation",
+  "partie": "2",
+  "index_avant_dessin": 1,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, règle « contenu|continuer| »",
+  "raison": "l'étape « Votre vente » de la page du lien s'ôte : « Continuer » de l'étape 4 mène à la confirmation, qui devient l'étape 5 (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L3-lien-confirmation",
+  "libelle": "Retour",
+  "cible": "2:L1-lien-etablissements",
+  "partie": "2",
+  "index_avant_dessin": 5,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, élément",
+  "raison": "la confirmation devient l'étape 5 : « Retour » mène à l'étape 4, les établissements (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L3-lien-case-non-cochee",
+  "libelle": "Retour",
+  "cible": "2:L1-lien-etablissements",
+  "partie": "2",
+  "index_avant_dessin": 5,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, élément",
+  "raison": "la confirmation devient l'étape 5 : « Retour » mène à l'étape 4, les établissements (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L3-lien-trop-de-courriers",
+  "libelle": "Retour",
+  "cible": "2:L1-lien-etablissements",
+  "partie": "2",
+  "index_avant_dessin": 5,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, élément",
+  "raison": "la confirmation devient l'étape 5 : « Retour » mène à l'étape 4, les établissements (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L1-lien-avertissement-v2",
+  "libelle": "Continuer",
+  "cible": "2:L3-lien-confirmation",
+  "partie": "2b",
+  "index_avant_dessin": 1,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, élément (cible_hors) et _reliure.json",
+  "raison": "l'étape « Votre vente » de la page du lien s'ôte : « Continuer » de l'étape 4 mène à la confirmation, qui devient l'étape 5 (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L1-lien-diffusion-partielle-v2",
+  "libelle": "Continuer",
+  "cible": "2:L3-lien-confirmation",
+  "partie": "2b",
+  "index_avant_dessin": 1,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, élément (cible_hors) et _reliure.json",
+  "raison": "l'étape « Votre vente » de la page du lien s'ôte : « Continuer » de l'étape 4 mène à la confirmation, qui devient l'étape 5 (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ },
+ {
+  "page": "L3-lien-adresse-introuvable",
+  "libelle": "Retour",
+  "cible": "2:L1-lien-etablissements",
+  "partie": "2b",
+  "index_avant_dessin": 5,
+  "ancienne_cible": "2:L2-lien-vente",
+  "decision_a_changer": "decisions.json, élément (cible_hors) et _reliure.json",
+  "raison": "la confirmation devient l'étape 5 : « Retour » mène à l'étape 4, les établissements (comptes-et-equipe.md l. 31 et l. 33)",
+  "note": "l'index de l'élément se relit après le dessin (un bouton ôté avant lui le décale) ; le libellé et la page le désignent"
+ }
+]

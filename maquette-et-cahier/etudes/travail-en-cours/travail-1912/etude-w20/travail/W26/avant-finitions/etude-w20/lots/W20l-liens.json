@@ -1,0 +1,372 @@
+[
+ {
+  "page": "N10.1-fenetre-piece-charge-apercu-piece-detail-charge",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-confirmation-supprimer-charge-charge-valider-cha",
+  "libelle": "Supprimer",
+  "cible": "10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres"
+ },
+ {
+  "page": "N10.1-confirmation-supprimer-charge-charge-valider-cha",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-confirmation-supprimer-charge-charge-valider-cha",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-fenetre-types-charge-types-habituels-coches-type",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-fenetre-types-charge-types-habituels-coches-type",
+  "libelle": "Ajouter un type",
+  "cible": "09:E9.7-ajouter-un-type-de-charge"
+ },
+ {
+  "page": "N10.1-fenetre-types-charge-types-habituels-coches-type",
+  "libelle": "Supprimer un type",
+  "cible": "09:E9.7-supprimer-un-type-de-charge"
+ },
+ {
+  "page": "N10.1-fenetre-types-charge-types-habituels-coches-type",
+  "libelle": "Loyer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.3-fenetre-modifier-credit-tva-depart",
+  "libelle": "Enregistrer",
+  "cible": "10:N10.3-fenetre-modifier-credit-tva-depart-apres"
+ },
+ {
+  "page": "N10.3-fenetre-modifier-credit-tva-depart",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.3-fenetre-modifier-credit-tva-depart",
+  "libelle": "Déclaration",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Déposer le trajet",
+  "cible": "10:N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi-apres"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Véhicule",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Date du trajet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Kilomètres",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Départ",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Arrivée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Motif",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Aller et retour",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi",
+  "libelle": "Kilomètres déjà indemnisés cette année hors de PILIQI",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge",
+  "libelle": "Reprendre",
+  "cible": "10:N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge-apres"
+ },
+ {
+  "page": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge",
+  "libelle": "Mois de la nouvelle charge",
+  "cible": "affichage"
+ },
+ {
+  "page": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou",
+  "libelle": "Corriger",
+  "cible": "10:N10.1-fenetre-corriger-avec-motif-charge-validee-extou-apres"
+ },
+ {
+  "page": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N10.1-fenetre-corriger-avec-motif-charge-validee-extou",
+  "libelle": "Motif",
+  "cible": "affichage"
+ },
+ {
+  "page": "N7.1-fiche-devis-refuse",
+  "libelle": "Voir le message envoyé",
+  "cible": "07:N7.3-modele-envoi-d-un-devis"
+ },
+ {
+  "page": "N7.1-fiche-devis-refuse",
+  "libelle": "Télécharger le PDF",
+  "cible": "affichage"
+ },
+ {
+  "page": "N7.1-fiche-devis-refuse",
+  "libelle": "Devis",
+  "cible": "07:E7.1-devis-colonne-envoi"
+ },
+ {
+  "page": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+  "libelle": "Voir le message envoyé",
+  "cible": "07:N7.3-modele-envoi-d-un-devis"
+ },
+ {
+  "page": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+  "libelle": "Télécharger le PDF",
+  "cible": "affichage"
+ },
+ {
+  "page": "N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000",
+  "libelle": "Devis",
+  "cible": "07:E7.1-devis-colonne-envoi"
+ },
+ {
+  "page": "N7.2-apercu-pdf-avoir",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N7.8-ventes-distance-fin-inscription-notee",
+  "libelle": "Déclarations du guichet unique",
+  "cible": "07:N7.15-guichet-unique-oss"
+ },
+ {
+  "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+  "libelle": "Clients",
+  "cible": "07:N7.5-clients-vu-observateur-etablissement-c-morel-lec"
+ },
+ {
+  "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+  "libelle": "Factures",
+  "cible": "07:N7.5-factures-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+  "libelle": "Avoirs",
+  "cible": "07:N7.5-avoirs-vu-observateur-etablissement-c-morel-lect"
+ },
+ {
+  "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+  "libelle": "Factures et devis",
+  "cible": "07:N7.5-factures-devis-vu-observateur-etablissement-c-mo"
+ },
+ {
+  "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+  "libelle": "Relances",
+  "cible": "07:N7.5-relances-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+  "libelle": "Clients",
+  "cible": "07:N7.5-clients-vu-observateur-etablissement-c-morel-lec"
+ },
+ {
+  "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+  "libelle": "Factures",
+  "cible": "07:N7.5-factures-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+  "libelle": "Avoirs",
+  "cible": "07:N7.5-avoirs-vu-observateur-etablissement-c-morel-lect"
+ },
+ {
+  "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+  "libelle": "Factures et devis",
+  "cible": "07:N7.5-factures-devis-vu-observateur-etablissement-c-mo"
+ },
+ {
+  "page": "N7.5-tableau-bord-vu-observateur-etablissement-c-more",
+  "libelle": "Relances",
+  "cible": "07:N7.5-relances-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+  "libelle": "Tableau de bord",
+  "cible": "07:N7.5-tableau-bord-vu-observateur-etablissement-c-more"
+ },
+ {
+  "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+  "libelle": "Factures",
+  "cible": "07:N7.5-factures-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+  "libelle": "Avoirs",
+  "cible": "07:N7.5-avoirs-vu-observateur-etablissement-c-morel-lect"
+ },
+ {
+  "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+  "libelle": "Factures et devis",
+  "cible": "07:N7.5-factures-devis-vu-observateur-etablissement-c-mo"
+ },
+ {
+  "page": "N7.5-clients-vu-observateur-etablissement-c-morel-lec",
+  "libelle": "Relances",
+  "cible": "07:N7.5-relances-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Tableau de bord",
+  "cible": "07:N7.5-tableau-bord-vu-observateur-etablissement-c-more"
+ },
+ {
+  "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Clients",
+  "cible": "07:N7.5-clients-vu-observateur-etablissement-c-morel-lec"
+ },
+ {
+  "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Avoirs",
+  "cible": "07:N7.5-avoirs-vu-observateur-etablissement-c-morel-lect"
+ },
+ {
+  "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Factures et devis",
+  "cible": "07:N7.5-factures-devis-vu-observateur-etablissement-c-mo"
+ },
+ {
+  "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Relances",
+  "cible": "07:N7.5-relances-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+  "libelle": "Tableau de bord",
+  "cible": "07:N7.5-tableau-bord-vu-observateur-etablissement-c-more"
+ },
+ {
+  "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+  "libelle": "Clients",
+  "cible": "07:N7.5-clients-vu-observateur-etablissement-c-morel-lec"
+ },
+ {
+  "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+  "libelle": "Factures",
+  "cible": "07:N7.5-factures-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+  "libelle": "Factures et devis",
+  "cible": "07:N7.5-factures-devis-vu-observateur-etablissement-c-mo"
+ },
+ {
+  "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+  "libelle": "Relances",
+  "cible": "07:N7.5-relances-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+  "libelle": "Tableau de bord",
+  "cible": "07:N7.5-tableau-bord-vu-observateur-etablissement-c-more"
+ },
+ {
+  "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+  "libelle": "Clients",
+  "cible": "07:N7.5-clients-vu-observateur-etablissement-c-morel-lec"
+ },
+ {
+  "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+  "libelle": "Factures",
+  "cible": "07:N7.5-factures-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+  "libelle": "Avoirs",
+  "cible": "07:N7.5-avoirs-vu-observateur-etablissement-c-morel-lect"
+ },
+ {
+  "page": "N7.5-factures-devis-vu-observateur-etablissement-c-mo",
+  "libelle": "Relances",
+  "cible": "07:N7.5-relances-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Tableau de bord",
+  "cible": "07:N7.5-tableau-bord-vu-observateur-etablissement-c-more"
+ },
+ {
+  "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Clients",
+  "cible": "07:N7.5-clients-vu-observateur-etablissement-c-morel-lec"
+ },
+ {
+  "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Factures",
+  "cible": "07:N7.5-factures-vu-observateur-etablissement-c-morel-le"
+ },
+ {
+  "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Avoirs",
+  "cible": "07:N7.5-avoirs-vu-observateur-etablissement-c-morel-lect"
+ },
+ {
+  "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Factures et devis",
+  "cible": "07:N7.5-factures-devis-vu-observateur-etablissement-c-mo"
+ },
+ {
+  "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+  "libelle": "Voir les relances parties",
+  "cible": "07:N7.2-envois"
+ }
+]

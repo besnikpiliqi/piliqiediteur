@@ -1,0 +1,709 @@
+{
+ "partie": "site-public/conditions-generales",
+ "ecrans": [
+  {
+   "code": "N2b",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N2b-apercu-pdf-version-conditions-generales.html",
+     "titre": "Aperçu du PDF des conditions générales du 15/03/2027 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Conditions générales d’utilisation",
+     "Les étapes du contrat",
+     "Les comptes de l’équipe",
+     "Les données",
+     "Les versions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Conditions générales",
+     "intitules": [
+      "Aperçu du PDF · Conditions générales",
+      "Conditions générales d’utilisation",
+      "Les étapes du contrat",
+      "Les comptes de l’équipe"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Avant la validation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "affiche",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "affiche",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "affiche",
+     "cible": "N2 · Changer le mot de passe · expert-comptable · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Corriger, archiver, conserver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "affiche",
+     "cible": "N2b · Profil · un appareil déconnecté · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Déconnecter tous les autres appareils",
+     "sorte": "affiche",
+     "cible": "P15 · Déconnecter tous les autres appareils",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "affiche",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Inscription",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Le code saisi par une autre personne, la clôture sans code",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "affiche",
+     "cible": "N2 · Double authentification · expert-comptable · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "affiche",
+     "cible": "N2b · Aperçu du PDF des conditions générales du 15/03/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N2b · Profil · appareil de confiance retiré · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "affiche",
+     "cible": "N2b · Télécharger mes données · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres.html"
+    },
+    {
+     "libelle": "Versions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions précédentes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Ajouter un véhicule",
+     "sorte": "mène à",
+     "cible": "N2b · Ajouter un véhicule · PILIQI",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "N2 · Changer le mot de passe · expert-comptable · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "N14 · Confirmez avec la double authentification",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "P10 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "P15 · Vos appareils et connexions",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "mène à",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "mène à",
+     "cible": "N2 · Double authentification · expert-comptable · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "P10 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable.html"
+    },
+    {
+     "libelle": "Confirmer",
+     "sorte": "affiche",
+     "cible": "N2b · Code confirmé · PILIQI",
+     "partie_cible": "acces/connexion",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "P10 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "N2b · Données du compte prêtes · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/N2b-fenetre-telecharger-mes-donnees-expert-comptable.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N14 · Confirmez avec la double authentification",
+     "partie_cible": "acces/connexion",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-apercu-pdf-version-conditions-generales.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N14 · Confirmez avec la double authentification",
+     "partie_cible": "acces/connexion",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    },
+    {
+     "libelle": "Revenir au code de l’application",
+     "sorte": "mène à",
+     "cible": "N14 · Confirmez avec la double authentification",
+     "partie_cible": "acces/connexion",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N2b-confirmation-code-secours-place-code-application.html"
+    }
+   ]
+  },
+  {
+   "code": "N11",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N11-conditions-generales.html",
+     "titre": "Conditions générales d’utilisation",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Conditions générales d’utilisation",
+     "Les étapes du contrat",
+     "Les comptes de l’équipe",
+     "Les données",
+     "Les versions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Avant la validation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "affiche",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Corriger, archiver, conserver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Inscription",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Le code saisi par une autre personne, la clôture sans code",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Versions précédentes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "mène à",
+     "cible": "N2b · Aperçu du PDF des conditions générales du 15/03/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N11-conditions-generales.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.9",
+   "galerie": "N24.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html",
+     "titre": "Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/N24.9-apercu-pdf-version-acceptee-conditions-generales.html",
+     "titre": "Aperçu du PDF des conditions générales du 01/09/2027 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les conditions générales changent"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "J’accepte les conditions générales d’utilisation de PILIQI, version du 03/12/2027.",
+      "type": "checkbox",
+      "nom": "cgu-v2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Les conditions générales changentLa version du 03/12/2027 remplace celle du 01/09/2027, que votre société a acceptée le 12/10/2027. Tant que"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Conditions générales",
+     "intitules": [
+      "Aperçu du PDF · Conditions générales",
+      "Conditions générales d’utilisation",
+      "Les étapes du contrat",
+      "Les comptes de l’équipe",
+      "Les versions"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Version acceptée (PDF)",
+     "sorte": "affiche",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 01/09/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Accepter et continuer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Lire la nouvelle version",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E24.9 · Les conditions changent : le prix",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,188 @@
+Factures de Montreuil
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Nouvelle facture N
+Ventes 872 12 factures · 860 tickets
+À émettre 2 2 brouillons pas encore émis
+À encaisser 7 727,32 € 7 factures ouvertes
+En retard 1 353,20 € 1 facture échue
+Tout 872
+Factures 12
+Tickets 860
+Statut
+Toutes
+Brouillon
+Émise
+Envoyée
+Partiellement payée
+Payée
+En retard
+À encaisser
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Vendeur
+Tous
+H. Perrin
+R. Diallo
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Client ↕
+Statut ↕
+TTC ↕
+Reste dû ↕
+Échéance ↕
+Créée par ↕
+À faire
+Actions
+Brouillon
+Facture
+SAS Nettoyage Pro Est
+Brouillon
+45,70 €
+—
+—
+R. Diallo
+À émettre
+Brouillon
+Facture
+Place de marché en ligne
+Brouillon
+507,80 €
+—
+—
+H. Perrin
+À émettre
+FAC-MTR-2027-000396
+Facture 24/11/2027
+Éco-organisme (bonus réparation)
+Envoyée
+1 929,10 €
+1 929,10 €
+23/01/2028 dans 51 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000395
+Facture 22/11/2027
+Opérateur Mobile Exemple
+Envoyée
+1 572,80 €
+1 572,80 €
+22/12/2027 dans 19 j
+R. Diallo
+À encaisser
+FAC-MTR-2027-000394
+Facture 19/11/2027
+SAS Nettoyage Pro Est
+Partiellement payée
+295,10 €
+177,06 €
+03/01/2028 dans 31 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000393
+Facture 06/11/2027
+Éco-organisme (bonus réparation)
+Envoyée
+2 294,10 €
+2 294,10 €
+05/01/2028 dans 33 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000392
+Facture 26/10/2027
+Éco-organisme (bonus réparation)
+Envoyée
+244,66 €
+244,66 €
+25/12/2027 dans 22 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000391
+Facture 23/10/2027
+Opérateur Mobile Exemple
+En retard
+1 353,20 €
+1 353,20 €
+22/11/2027 depuis 11 j
+R. Diallo
+En retard
+FAC-MTR-2027-000390
+Facture 19/10/2027
+SAS Nettoyage Pro Est
+Payée
+2 672,70 €
+0,00 €
+03/12/2027
+H. Perrin
+FAC-MTR-2027-000389
+Facture 18/10/2027
+Éco-organisme (bonus réparation)
+Payée
+172,20 €
+0,00 €
+17/12/2027
+H. Perrin
+FAC-MTR-2027-000388
+Facture 06/10/2027
+Éco-organisme (bonus réparation)
+Envoyée
+156,40 €
+156,40 €
+05/12/2027 dans 2 j
+H. Perrin
+À encaisser
+FAC-MTR-2027-000387
+Facture 01/10/2027
+SAS Nettoyage Pro Est
+Payée
+2 034,70 €
+0,00 €
+15/11/2027
+H. Perrin
+Affichage de 1 à 12 sur 12 résultats Total TTC : 13 278,46 €
+Par page
+10
+25
+50
+100

@@ -1,0 +1,43 @@
+Rémunérations · correction de l'accès
+Annotation de maquette · ne se code pas
+Correction proposée · 084 « Rémunérations » ouverte par un compte que la règle refuse : « Rémunérations » ne s'ouvre qu'au propriétaire et à l'administrateur qui a aussi l'autorisation « Paie », celui de tous les établissements et celui d'une sélection d'établissements pour ses seuls établissements employeurs (comptes-et-equipe.md l. 66) ; pour tout autre compte, la ligne du menu disparaît et l'adresse de « Rémunérations », écran de l'espace courant que ce compte n'a pas, répond « Cette page n'est pas ouverte à votre compte. » (ecrans.md l. 70 ; isolation-et-lectures.md l. 26). Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « Rémunérations » ne s'ouvre qu'au propriétaire et à l'administrateur qui a aussi l'autorisation « Paie » : celui de tous les établissements, et celui d'une sélection d'établissements, pour ses seuls établissements employeurs ; l'adresse de « Rémunérations » ouverte par un compte qui n'a pas « Paie » répond « Cette page n'est pas ouverte à votre compte. » (F18.12 ; comptes-et-equipe.md l. 66 ; ecrans.md l. 70 ; isolation-et-lectures.md l. 26) ; un compte « Paie » lit seulement la paie des établissements employeurs de sa portée ailleurs que dans « Rémunérations » (comptes-et-equipe.md l. 72).
+Changé · le compte montré : N. Bernard, administrateur de tous les établissements de SAS Atelier Morel (déjà montré en E24.2), sans l'autorisation « Paie », à la place de S. Renaud, propriétaire (le menu d'un compte refusé, pas celui du propriétaire). Son menu est celui de l'administrateur de F1.1, sans « Journal d'audit » (ecrans.md l. 90), sans « Rémunérations » (comptes-et-equipe.md l. 66) ni « Paie » sous « Mon cabinet » (comptes-et-equipe.md l. 67) ; le pied du menu dit « Administrateur » et non « Propriétaire ».
+F18.12 · la page s'ouvrait à tout compte qui voit la paie.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+1
+NB N. Bernard Administrateur · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Données personnelles
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Administrateur
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Rémunérations
+Cette page n'est pas ouverte à votre compte.

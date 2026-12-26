@@ -1,0 +1,201 @@
+=== sequences_documents
+  cahier seul : type_document ('varchar(40)', 'non', '—')
+  cahier seul : period_key ('varchar(20)', 'non', "''")
+  cahier seul : prefixe ('varchar(30)', 'non', "''")
+  essai seul : uuid ('uuid', 'non', 'uuidv7()')
+  essai seul : societe_id ('bigint', 'non', '—')
+  essai seul : serie ('text', 'non', '—')
+  essai seul : annee ('smallint', 'oui', '—')
+  created_at : nul oui -> non ; défaut — -> now()
+  updated_at : nul oui -> non ; défaut — -> now()
+  nom du cahier absent de l'essai : sequences_documents_unique
+=== factures
+  cahier seul : devise ('varchar(3)', 'non', 'EUR')
+  essai seul : uuid ('uuid', 'non', 'uuidv7()')
+  essai seul : nature_document ('text', 'non', "'facture'")
+  essai seul : sans_fiche_nominative ('boolean', 'non', 'false')
+  essai seul : lettre_mission_id ('bigint', 'oui', '—')
+  essai seul : facture_remplacee_id ('bigint', 'oui', '—')
+  essai seul : categorie_operation ('text', 'oui', '—')
+  essai seul : option_debits ('boolean', 'non', 'false')
+  essai seul : mode_restauration ('text', 'oui', '—')
+  essai seul : livraison_en_corse ('boolean', 'non', 'false')
+  essai seul : travaux_urgence ('boolean', 'non', 'false')
+  essai seul : certification_sur_la_facture ('boolean', 'non', 'false')
+  essai seul : immeuble_adresse ('text', 'oui', '—')
+  essai seul : nature_travaux ('text', 'oui', '—')
+  essai seul : client_numero_tgca ('text', 'oui', '—')
+  essai seul : facturation_adresse ('text', 'oui', '—')
+  essai seul : facturation_complement ('text', 'oui', '—')
+  essai seul : facturation_code_postal ('text', 'oui', '—')
+  essai seul : facturation_ville ('text', 'oui', '—')
+  essai seul : facturation_pays ('text', 'oui', '—')
+  essai seul : votre_reference ('text', 'oui', '—')
+  essai seul : numero_engagement ('text', 'oui', '—')
+  essai seul : code_service ('text', 'oui', '—')
+  essai seul : emetteur_denomination ('text', 'oui', '—')
+  essai seul : emetteur_forme_juridique ('text', 'oui', '—')
+  essai seul : emetteur_capital ('bigint', 'oui', '—')
+  essai seul : emetteur_capital_variable ('boolean', 'non', 'false')
+  essai seul : emetteur_siren ('text', 'oui', '—')
+  essai seul : emetteur_immatriculation ('text', 'oui', '—')
+  essai seul : emetteur_adresse_siege ('text', 'oui', '—')
+  essai seul : emetteur_numero_tva ('text', 'oui', '—')
+  essai seul : emetteur_numero_tgca ('text', 'oui', '—')
+  essai seul : emetteur_liquidation ('text', 'oui', '—')
+  essai seul : emetteur_exploitation ('text', 'non', "'propre'")
+  essai seul : emetteur_assurance ('text', 'oui', '—')
+  essai seul : etablissement_nom ('text', 'oui', '—')
+  essai seul : etablissement_adresse ('text', 'oui', '—')
+  essai seul : etablissement_siret ('text', 'oui', '—')
+  essai seul : etablissement_coordonnees ('text', 'oui', '—')
+  essai seul : mention_penalites ('text', 'oui', '—')
+  essai seul : mention_indemnite ('text', 'oui', '—')
+  essai seul : mention_escompte ('text', 'oui', '—')
+  essai seul : jour_emission ('date', 'oui', '—')
+  essai seul : remise_sur_le_total ('bigint', 'non', '0')
+  essai seul : total_ttc_marge ('bigint', 'non', '0')
+  essai seul : total_debours ('bigint', 'non', '0')
+  essai seul : total_taxe_sejour ('bigint', 'non', '0')
+  essai seul : retenue_garantie ('bigint', 'non', '0')
+  essai seul : retenue_payee ('bigint', 'non', '0')
+  essai seul : retenue_creditee ('bigint', 'non', '0')
+  essai seul : acomptes_deduits_ttc ('bigint', 'non', '0')
+  essai seul : acomptes_deduits_tva ('bigint', 'non', '0')
+  essai seul : net_a_payer ('bigint', 'non', '0')
+  essai seul : total_paye ('bigint', 'non', '0')
+  essai seul : total_credite ('bigint', 'non', '0')
+  essai seul : restant_du ('bigint', 'non', '0')
+  essai seul : etat_transmission ('text', 'oui', '—')
+  essai seul : client_nom_recherche ('text', 'oui', 'généré')
+  client_id : nul non -> oui
+  devis_numero : varchar(40) -> text (contrôle)
+  type_client : varchar(20) -> text (contrôle)
+  nature_operation : varchar(40) -> text (contrôle)
+  livraison_adresse : varchar(255) -> text (contrôle)
+  livraison_complement : varchar(255) -> text (contrôle)
+  livraison_code_postal : varchar(10) -> text (contrôle)
+  livraison_ville : varchar(100) -> text (contrôle)
+  livraison_pays : varchar(2) -> text (contrôle)
+  transport_par : varchar(20) -> text (contrôle)
+  client_nom : varchar(150) -> text (contrôle)
+  client_adresse : varchar(255) -> text (contrôle)
+  client_complement_adresse : varchar(255) -> text (contrôle)
+  client_code_postal : varchar(10) -> text (contrôle)
+  client_ville : varchar(100) -> text (contrôle)
+  client_pays : varchar(2) -> text (contrôle)
+  client_siren : varchar(9) -> text (contrôle)
+  client_siret : varchar(14) -> text (contrôle)
+  client_numero_tva : varchar(20) -> text (contrôle)
+  client_identifiant_etranger : varchar(50) -> text (contrôle)
+  client_etabli_en_france : nul oui -> non ; défaut — -> true
+  cree_par : nul oui -> non
+  cree_par_nom : nul oui -> non ; varchar(255) -> text (contrôle)
+  numero : varchar(40) -> text (contrôle)
+  statut : varchar(30) -> text (contrôle)
+  created_at : nul oui -> non ; défaut — -> now()
+  updated_at : nul oui -> non ; défaut — -> now()
+  nom du cahier absent de l'essai : factures_cloture_caisse_id_figee
+  nom du cahier absent de l'essai : garde_documents_emis_factures
+  nom du cahier absent de l'essai : garde_vente_factures
+=== lignes_facture
+  cahier seul : prix_unitaire_ht ('bigint', 'non', '—')
+  cahier seul : montant_marge ('bigint', 'oui', '—')
+  essai seul : uuid ('uuid', 'non', 'uuidv7()')
+  essai seul : societe_id ('bigint', 'non', '—')
+  essai seul : prix_unitaire_ht_millioniemes ('bigint', 'non', '0')
+  essai seul : territoire_tva ('text', 'non', '—')
+  essai seul : pays_tva ('text', 'oui', '—')
+  essai seul : motif_exoneration ('text', 'oui', '—')
+  essai seul : mention_exoneration ('text', 'oui', '—')
+  essai seul : remise ('bigint', 'non', '0')
+  essai seul : part_remise_totale ('bigint', 'non', '0')
+  essai seul : remise_fidelite ('boolean', 'non', 'false')
+  essai seul : eco_contribution ('bigint', 'non', '0')
+  essai seul : copie_privee ('bigint', 'non', '0')
+  essai seul : base_marge ('bigint', 'oui', '—')
+  essai seul : part_hors_marge ('bigint', 'non', '0')
+  essai seul : chiffre_affaires_ht ('bigint', 'oui', '—')
+  essai seul : cout_sortie ('bigint', 'oui', '—')
+  essai seul : mode_restauration ('text', 'oui', '—')
+  essai seul : travaux_logement ('boolean', 'non', 'false')
+  essai seul : reparation_entretien ('boolean', 'non', 'false')
+  essai seul : travaux_decennale ('boolean', 'non', 'false')
+  essai seul : operation_metier ('boolean', 'non', 'false')
+  essai seul : cession_bien_investissement ('boolean', 'non', 'false')
+  essai seul : tva_sur_prix_total ('boolean', 'non', 'false')
+  essai seul : reference_piece_debours ('text', 'oui', '—')
+  nature : varchar(10) -> text (contrôle)
+  description : varchar(255) -> text (contrôle)
+  reference : varchar(60) -> text (contrôle)
+  unite_nom : varchar(50) -> text (contrôle)
+  unite_code : varchar(3) -> text (contrôle)
+  prix_unitaire_ttc : défaut — -> 0
+  taux_tva : défaut — -> 0
+  taux_tva_du_prix : défaut — -> 0
+  remise_pourcentage : nul non -> oui ; défaut 0 -> —
+  montant_ht : nul non -> oui
+  montant_tva : nul non -> oui
+  montant_ttc : nul non -> oui
+  regime_tva : varchar(10) -> text (contrôle)
+  ordre : défaut 0 -> —
+  created_at : nul oui -> non ; défaut — -> now()
+  updated_at : nul oui -> non ; défaut — -> now()
+  nom du cahier absent de l'essai : garde_documents_emis_lignes_facture
+=== preuves_operation
+  essai seul : uuid ('uuid', 'non', 'uuidv7()')
+  type : varchar(30) -> text (contrôle)
+  reference : varchar(100) -> text (contrôle)
+  date_document : nul oui -> non
+  emetteur : varchar(150) -> text (contrôle)
+  note_par : nul oui -> non
+  note_par_nom : nul oui -> non ; varchar(255) -> text (contrôle)
+  created_at : défaut — -> now()
+  nom du cahier absent de l'essai : preuves_operation_ajout_seul_delete
+  nom du cahier absent de l'essai : preuves_operation_ajout_seul_truncate
+  nom du cahier absent de l'essai : preuves_operation_ajout_seul_update
+  nom du cahier absent de l'essai : preuves_operation_emetteur_ecrit
+=== annulations_preuve_operation
+  essai seul : uuid ('uuid', 'non', 'uuidv7()')
+  annulee_par : nul oui -> non
+  annulee_par_nom : nul oui -> non ; varchar(255) -> text (contrôle)
+  created_at : défaut — -> now()
+  nom du cahier absent de l'essai : annulations_preuve_operation_ajout_seul_delete
+  nom du cahier absent de l'essai : annulations_preuve_operation_ajout_seul_truncate
+  nom du cahier absent de l'essai : annulations_preuve_operation_ajout_seul_update
+  nom du cahier absent de l'essai : annulations_preuve_operation_motif_ecrit
+=== bordereaux_detaxe
+  cahier seul : facture_id ('bigint', 'non', '—')
+  essai seul : uuid ('uuid', 'non', 'uuidv7()')
+  essai seul : total_ttc ('bigint', 'non', '—')
+  essai seul : premier_ticket_le ('date', 'non', '—')
+  essai seul : dernier_ticket_le ('date', 'non', '—')
+  essai seul : visa_au_plus_tard_le ('date', 'non', '—')
+  numero : varchar(30) -> text (contrôle)
+  note_par : nul oui -> non
+  note_par_nom : nul oui -> non ; varchar(255) -> text (contrôle)
+  created_at : défaut — -> now()
+  nom du cahier absent de l'essai : bordereaux_detaxe_ajout_seul_delete
+  nom du cahier absent de l'essai : bordereaux_detaxe_ajout_seul_truncate
+  nom du cahier absent de l'essai : bordereaux_detaxe_ajout_seul_update
+=== annulations_bordereau_detaxe
+  cahier seul : note_par ('bigint', 'oui', '—')
+  cahier seul : note_par_nom ('varchar(255)', 'oui', '—')
+  essai seul : uuid ('uuid', 'non', 'uuidv7()')
+  essai seul : annulee_par ('bigint', 'non', '—')
+  essai seul : annulee_par_nom ('text', 'non', '—')
+  numero_nouveau_bordereau : varchar(30) -> text (contrôle)
+  created_at : défaut — -> now()
+  nom du cahier absent de l'essai : annulations_bordereau_detaxe_ajout_seul_delete
+  nom du cahier absent de l'essai : annulations_bordereau_detaxe_ajout_seul_truncate
+  nom du cahier absent de l'essai : annulations_bordereau_detaxe_ajout_seul_update
+  nom du cahier absent de l'essai : annulations_bordereau_detaxe_numero_ecrit
+=== visas_detaxe
+  essai seul : uuid ('uuid', 'non', 'uuidv7()')
+  note_par : nul oui -> non
+  note_par_nom : nul oui -> non ; varchar(255) -> text (contrôle)
+  created_at : défaut — -> now()
+  nom du cahier absent de l'essai : visas_detaxe_ajout_seul_delete
+  nom du cahier absent de l'essai : visas_detaxe_ajout_seul_truncate
+  nom du cahier absent de l'essai : visas_detaxe_ajout_seul_update
+  nom du cahier absent de l'essai : visas_detaxe_bordereau_non_annule

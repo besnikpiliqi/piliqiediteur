@@ -1,0 +1,242 @@
+{
+ "partie": "cabinet/bilan-d-ouverture",
+ "ecrans": [
+  {
+   "code": "R9.4",
+   "galerie": "R9.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html",
+     "titre": "Bilan d’ouverture validé · dossier 0719 · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/R9.4-bilan-d-ouverture-du-dossier.html",
+     "titre": "Bilan d’ouverture · dossier 0719 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Boulangerie des Quais",
+     "Bilan d’ouverture",
+     "Écriture d’à-nouveaux",
+     "Détail",
+     "Source du bilan d’ouverture",
+     "Fichier",
+     "Aperçu des comptes",
+     "Contrôle d’équilibre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Libellé",
+       "Auxiliaire",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "2135",
+       "Installations générales, agencements",
+       "–",
+       "21 500,00",
+       "–"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "FEC de l’exercice précédentPILIQI en lit les soldes des classes 1 à 5, par compte et par compte auxi",
+      "type": "radio",
+      "nom": "src"
+     },
+     {
+      "libelle": "Balance (CSV)Compte, libellé, auxiliaire, débit, crédit.",
+      "type": "radio",
+      "nom": "src"
+     },
+     {
+      "libelle": "SaisieVous saisissez chaque compte et son solde.",
+      "type": "radio",
+      "nom": "src"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Écriture d’à-nouveauxValidéNuméroAN 000001Date01/01/2027PièceBilan d’ouvertureValidée le03/12/2027 · Claire D.",
+     "DétailCompteLibelléAuxiliaireDébitCrédit2135Installations générales, agencements–21 500,00–2154Matériel industriel–38 400,00–2183Matériel de",
+     "Source du bilan d’ouvertureFEC de l’exercice précédentPILIQI en lit les soldes des classes 1 à 5, par compte et par compte auxiliaire.Balanc",
+     "FichierContrôléFichierbalance-2026-boulangerie-des-quais.csvDéposé le03/12/2027 par Claire D.Exercice repris01/01/2026 – 31/12/2026",
+     "Aperçu des comptesÉquilibréeCompteLibelléAuxiliaireDébitCrédit2135Installations générales, agencements–21 500,00–2154Matériel industriel–38 ",
+     "Contrôle d’équilibreTotal des débits102 563,55 €Total des crédits102 563,55 €Écart0,00 €"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Fiche du dossier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Inviter le client",
+     "sorte": "affiche",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance-apres.html"
+    },
+    {
+     "libelle": "Lettre de mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Mise en place",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Préparer le bilan d’ouverture",
+     "sorte": "affiche",
+     "cible": "R9.4 · Bilan d’ouverture · dossier 0719 · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance-apres.html"
+    },
+    {
+     "libelle": "Recommencer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/R9.4-bilan-d-ouverture-du-dossier.html"
+    },
+    {
+     "libelle": "Valider le bilan d’ouverture",
+     "sorte": "affiche",
+     "cible": "R9.4 · Bilan d’ouverture validé · dossier 0719 · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/R9.4-bilan-d-ouverture-du-dossier.html"
+    },
+    {
+     "libelle": "Envoyer pour signature",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance.html"
+    },
+    {
+     "libelle": "Vérifier l’identité",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Envoyer pour signature",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance-apres.html"
+    },
+    {
+     "libelle": "Inviter le client",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance.html"
+    },
+    {
+     "libelle": "Relire",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · modèle et rubriques",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F9.4 · Mise en place du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance.html"
+    },
+    {
+     "libelle": "Choisir un fichier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance.html"
+    },
+    {
+     "libelle": "Enregistrer l’identification",
+     "sorte": "affiche",
+     "cible": "R9.4 · Identification enregistrée · mise en place du dossier 0719 · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F9.4 · Mise en place du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-09/R9.4-identification-du-client-vigilance.html"
+    }
+   ]
+  }
+ ]
+}

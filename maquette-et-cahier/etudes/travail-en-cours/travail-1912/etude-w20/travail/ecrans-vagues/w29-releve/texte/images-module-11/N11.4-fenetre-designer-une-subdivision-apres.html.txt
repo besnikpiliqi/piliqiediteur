@@ -1,0 +1,88 @@
+Plan de comptes · subdivision désignée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Plan de comptes · désignation ajoutée : la ligne 401 montre 401100 comme compte des écritures générées, « À venir · 01/02/2028 », et un bandeau le dit (comptabilite-cloture-banque-et-tresorerie.md l. 59).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Plan de comptes
+Ouvrir une subdivision
+Compte 401100 désigné pour les écritures générées de 401, à partir du 01/02/2028.
+Votre plan est la liste datée des comptes de PILIQI, gardée entière, que vous complétez de vos subdivisions. Pour chaque compte de PILIQI, vous pouvez désigner l'une de vos subdivisions pour les écritures générées, à partir d'une date, sans changer aucune écriture enregistrée ; sans désignation, elles prennent le compte de PILIQI.
+[CHAMP ]
+Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026
+Compte de PILIQI Intitulé Vos subdivisions Compte des écritures générées Depuis le Gestes
+401
+Fournisseurs
+1 subdivision
+401100
+À venir · 01/02/2028
+Désigner une subdivision
+401100
+Fournisseurs de marchandises
+Porte des écritures
+Archiver
+512
+Banques
+2 subdivisions
+512100
+01/01/2027
+Désigner une subdivision
+512100
+Banque principale
+Porte des écritures
+Archiver
+512200
+Banque du prêt
+Porte des écritures
+Archiver
+6064
+Fournitures administratives
+1 subdivision
+— (compte de PILIQI)
+—
+Désigner une subdivision
+606410
+Fournitures de bureau · Paris 11e
+Aucune écriture
+Changer l'intitulé
+Supprimer
+6226
+Honoraires
+Aucune
+— (compte de PILIQI)
+—
+44566
+TVA sur autres biens et services
+Aucune
+— (compte de PILIQI)
+—
+Subdivisions archivées
+Numéro Intitulé Compte de PILIQI Archivée le Ce qui reste
+512300
+Ancien compte courant
+512 · Banques
+15/06/2027
+Ne reçoit plus d'écriture ; reste au grand livre, à la balance et au FEC.

@@ -1,0 +1,94 @@
+Caisse
+Annotation de maquette · ne se code pas
+Correction proposée · E8.1 · L'avatar du sélecteur d'un établissement prend les deux premières lettres de son code : « Lyon · Presqu'île » (code LYP) s'écrit « LY ». Aujourd'hui : « LP ». Proposé : « LY ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (donnees-fixes-des-images.md l. 156 (QM92)).
+Ajout · E8.1 · Le mode « À emporter » : un sandwich à consommer tout de suite à 10 %, des biscuits qui se conservent à 5,5 %, une bière à 20 % ; chaque ligne affiche son taux avant l'encaissement.
+Q8.1 , choix par défaut a : le mode « Sur place » ou « À emporter » de la vente s'applique d'office à chaque ligne et se change ligne par ligne ; le ticket regroupe ses lignes par mode et par taux.
+Changé · avatar du sélecteur « LP » → « LY » (Lyon · Presqu'île : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LY Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Mode de la vente
+Sur place
+À emporter
+Le mode de la vente s'applique à chacune de ses lignes et leur donne leur taux.
+Produit
+À emporter · 10 %
+Produit [CHAMP Sandwich jambon-beurre] SAND-JB
+Quantité * [CHAMP 2]
+PU HT [CHAMP 4.09]
+PU TTC * [CHAMP 4.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Produit
+À emporter · 5.5 %
+Produit [CHAMP Biscuits sablés (boîte)] BISC-250
+Quantité * [CHAMP 1]
+PU HT [CHAMP 5.69]
+PU TTC * [CHAMP 6.00]
+TVA % [CHAMP 5.5]
+Remise % [CHAMP 0]
+Produit
+À emporter · 20 %
+Produit [CHAMP Bière artisanale 33 cl] BIERE-33
+Quantité * [CHAMP 2]
+PU HT [CHAMP 2.50]
+PU TTC * [CHAMP 3.00]
+TVA % [CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 18,87 € · TVA 2,13 € · Total TTC 21,00 €
+Règlement
+Total à payer 21,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 21,00] €
+Ajouter un mode de paiement
+Encaisser

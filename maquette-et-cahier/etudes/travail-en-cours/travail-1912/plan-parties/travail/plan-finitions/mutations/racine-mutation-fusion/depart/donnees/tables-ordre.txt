@@ -1,0 +1,282 @@
+277 tables à créer, dans cet ordre (une table après celles que ses clés visent) ; 2 cycle(s) de clés
+
+CYCLE	societes ↔ users
+CYCLE	factures_achat ↔ lignes_achat ↔ objets_rachetes ↔ produits ↔ rachats
+
+1	societes	← users
+2	users	← societes
+3	abonnements	← societes, users
+4	etablissements	← societes
+5	actions_traitees	← etablissements, users
+6	actions_traitees_de_la_societe	← societes, users
+7	operateurs_editeur	← —
+8	actions_traitees_editeur	← operateurs_editeur
+9	connexions_pdp	← societes, users
+10	adresses_reception_pdp	← connexions_pdp, etablissements, societes
+11	adresses_webhooks	← etablissements, societes, users
+12	affectations	← etablissements, societes, users
+13	liens_cabinet	← societes, users
+14	dossiers_cabinet	← etablissements, liens_cabinet, societes, users
+15	exercices_dossier	← dossiers_cabinet, societes, users
+16	journaux_dossier	← dossiers_cabinet, societes
+17	types_de_charge_de_la_societe	← societes, users
+18	charges	← etablissements, societes, types_de_charge_de_la_societe, users
+19	pieces_deposees	← liens_cabinet, societes, users
+20	inventaires_ouverture	← etablissements, users
+21	imports_fichiers	← etablissements, inventaires_ouverture, users
+22	clients	← etablissements, imports_fichiers
+23	clotures_caisse	← etablissements, users
+24	consultations_vies	← clients, etablissements, users
+25	devis	← clients, etablissements
+26	lettres_mission	← dossiers_cabinet, societes, users
+27	factures	← clients, clotures_caisse, consultations_vies, devis, etablissements, lettres_mission, users
+28	avoirs	← clients, clotures_caisse, etablissements, factures, users
+29	fournisseurs	← etablissements, societes, users
+30	categories_produits	← etablissements
+31	unites_produits	← etablissements
+32	declarations_prealables	← societes, users
+33	livres_police	← declarations_prealables, etablissements, societes, users
+34	factures_achat	← etablissements, fournisseurs, rachats, users
+35	lignes_achat	← etablissements, factures_achat, objets_rachetes, produits
+36	objets_rachetes	← etablissements, rachats
+37	produits	← categories_produits, etablissements, fournisseurs, objets_rachetes, unites_produits
+38	rachats	← etablissements, fournisseurs, lignes_achat, livres_police, societes, users
+39	avoirs_fournisseur	← etablissements, factures_achat, users
+40	recus_paiement	← clients, etablissements, users
+41	paiements	← clients, etablissements, recus_paiement, users
+42	suivis_pieces_cabinet	← avoirs, avoirs_fournisseur, clotures_caisse, etablissements, factures, factures_achat, liens_cabinet, paiements, societes, users
+43	pieces_dossier	← charges, dossiers_cabinet, liens_cabinet, pieces_deposees, societes, suivis_pieces_cabinet, users
+44	ecritures	← dossiers_cabinet, exercices_dossier, journaux_dossier, pieces_dossier, societes, users
+45	comptes_dossier	← dossiers_cabinet, societes
+46	immobilisations	← comptes_dossier, dossiers_cabinet, pieces_dossier, societes
+47	annuites_amortissement	← dossiers_cabinet, ecritures, exercices_dossier, immobilisations, societes
+48	bordereaux_detaxe	← etablissements, factures, users
+49	annulations_bordereau_detaxe	← bordereaux_detaxe, etablissements, users
+50	preuves_operation	← etablissements, factures, users
+51	annulations_preuve_operation	← etablissements, preuves_operation, users
+52	jetons_api	← etablissements, societes, users
+53	appels_api	← etablissements, jetons_api, societes
+54	clotures_periodes	← clotures_caisse, etablissements
+55	archives_fiscales	← clotures_periodes, etablissements
+56	associes	← dossiers_cabinet, liens_cabinet, societes, users
+57	missions_dossier	← dossiers_cabinet, lettres_mission, societes
+58	attestations	← dossiers_cabinet, missions_dossier, societes, users
+59	modeles_attestation_editeur	← —
+60	attestations_editeur	← etablissements, modeles_attestation_editeur
+61	referentiel_autorisations_etablissement	← —
+62	autorisations_affectations	← affectations, referentiel_autorisations_etablissement
+63	referentiel_autorisations_cabinet	← —
+64	autorisations_cabinet	← liens_cabinet, referentiel_autorisations_cabinet, societes
+65	autorisations_jetons_api	← jetons_api, societes
+66	referentiel_autorisations_societe	← —
+67	autorisations_societe	← referentiel_autorisations_societe, societes, users
+68	avoir_allocations	← avoirs, etablissements, factures, paiements
+69	beneficiaires_effectifs	← dossiers_cabinet, societes
+70	biens_immobiliers	← dossiers_cabinet, societes
+71	conventions_collectives	← —
+72	salaries	← conventions_collectives, dossiers_cabinet, societes
+73	bulletins_paie	← dossiers_cabinet, ecritures, salaries, societes
+74	ca3_societe	← liens_cabinet, societes, users
+75	cabinets	← societes, users
+76	cache	← —
+77	cache_locks	← —
+78	formulaires_fiscaux	← —
+79	cases_formulaires	← formulaires_fiscaux
+80	changements_fin_exercice	← societes
+81	chronologies_controle	← dossiers_cabinet, missions_dossier, pieces_dossier, societes
+82	cles_securite_editeur	← operateurs_editeur
+83	clotures_caisse_personnelles	← etablissements, users
+84	clotures_caisse_personnelles_factures	← clotures_caisse_personnelles, etablissements, factures
+85	clotures_caisse_personnelles_paiements	← clotures_caisse_personnelles, etablissements, paiements
+86	clotures_caisse_personnelles_rachats	← clotures_caisse_personnelles, etablissements, rachats
+87	clotures_exercice_dossier	← dossiers_cabinet, exercices_dossier, societes, users
+88	codes_confirmation	← societes, users
+89	codes_de_secours	← societes, users
+90	connexions_bancaires	← societes, users
+91	comptes_bancaires_societe	← connexions_bancaires, societes
+92	comptes_bancaires_dossier	← comptes_bancaires_societe, dossiers_cabinet, journaux_dossier, liens_cabinet, societes
+93	comptes_expert_comptable	← liens_cabinet, societes, users
+94	comptes_paiement_en_ligne	← etablissements, users
+95	contrats_travail	← dossiers_cabinet, salaries, societes
+96	cycles_revision	← societes
+97	revisions_cycle	← cycles_revision, dossiers_cabinet, exercices_dossier, societes
+98	controles_revision	← dossiers_cabinet, revisions_cycle, societes
+99	correspondances_liasse	← cases_formulaires
+100	correspondances_liasse_cabinet	← correspondances_liasse, societes, users
+101	credits_de_tva	← societes, users
+102	decisions_associes	← dossiers_cabinet, liens_cabinet, societes, users
+103	declarations_fiscales	← dossiers_cabinet, exercices_dossier, societes, users
+104	declarations_sociales	← dossiers_cabinet, salaries, societes, users
+105	fils_declaration	← liens_cabinet, societes, users
+106	demandes_declaration	← fils_declaration, liens_cabinet, pieces_deposees, societes, users
+107	fils_messages	← dossiers_cabinet, liens_cabinet, societes, users
+108	demandes_documents	← dossiers_cabinet, fils_messages, liens_cabinet, pieces_deposees, societes, users
+109	demandes_inscription	← —
+110	demandes_personnes	← clients, etablissements, societes, users
+111	demandes_recuperation	← —
+112	distributions	← decisions_associes, dossiers_cabinet, liens_cabinet, societes, users
+113	documents_remis	← liens_cabinet, societes, users
+114	doubles_authentifications	← societes, users
+115	dsn_societe	← dossiers_cabinet, etablissements, liens_cabinet, societes, users
+116	ecarts_sirene	← etablissements, societes, users
+117	echanges_interfaces	← etablissements, societes
+118	echeances_dossier	← declarations_fiscales, dossiers_cabinet, societes
+119	enregistrements_fiscaux	← etablissements, users
+120	envois_documents	← etablissements, users
+121	envois_webhooks	← adresses_webhooks, etablissements, societes, users
+122	equipes_dossier	← dossiers_cabinet, societes, users
+123	estimations_is	← dossiers_cabinet, societes, users
+124	estimations_is_societe	← documents_remis, liens_cabinet, societes, users
+125	etablissements_cabinet	← etablissements, liens_cabinet, societes
+126	transmissions_pdp	← etablissements
+127	evenements_transmission_pdp	← transmissions_pdp
+128	exports_personnes	← demandes_personnes, liens_cabinet, societes, users
+129	moyens_paiement_abonnement	← societes, users
+130	factures_editeur	← moyens_paiement_abonnement, societes
+131	failed_jobs	← —
+132	fec_generes	← dossiers_cabinet, exercices_dossier, societes, users
+133	feuilles_travail	← dossiers_cabinet, pieces_dossier, revisions_cycle, societes, users
+134	fiches_stock	← categories_produits, etablissements, users
+135	pieces_fournisseur	← avoirs_fournisseur, etablissements, factures_achat, users
+136	fichiers_en_controle	← avoirs_fournisseur, etablissements, factures_achat, pieces_fournisseur, users
+137	pieces_de_charge	← charges, societes, users
+138	pieces_jointes_fournisseurs	← fournisseurs, societes, users
+139	vehicules_personnels	← societes, users
+140	fichiers_en_controle_societe	← charges, fournisseurs, liens_cabinet, pieces_de_charge, pieces_jointes_fournisseurs, societes, users, vehicules_personnels
+141	fonds_dedies	← dossiers_cabinet, exercices_dossier, societes
+142	operations_juridiques	← dossiers_cabinet, societes, users
+143	formalites	← dossiers_cabinet, operations_juridiques, societes
+144	formules_abonnement	← —
+145	foyers_fiscaux	← dossiers_cabinet, liens_cabinet, societes, users
+146	frais_approche_achat	← etablissements, factures_achat, fournisseurs, users
+147	gestes_a_deux	← operateurs_editeur
+148	honoraires_dossier	← dossiers_cabinet, missions_dossier, societes
+149	honoraires_a_facturer	← dossiers_cabinet, etablissements, factures, honoraires_dossier, lettres_mission, missions_dossier, societes, users
+150	identifiants	← etablissements, societes, users
+151	imports_ecritures	← dossiers_cabinet, societes, users
+152	imports_fournisseurs	← etablissements, societes, users
+153	invitations_cabinet	← dossiers_cabinet, societes, users
+154	invitations_cabinet_etablissements	← invitations_cabinet, societes
+155	job_batches	← —
+156	jobs	← —
+157	journal_audit	← etablissements, societes, users
+158	journal_editeur	← etablissements, gestes_a_deux, operateurs_editeur, societes
+159	journaux_systeme	← operateurs_editeur
+160	kilometres_hors_piliqi	← societes, users, vehicules_personnels
+161	lectures_fils	← fils_declaration, fils_messages, societes, users
+162	ouvertures_editeur	← etablissements, gestes_a_deux, operateurs_editeur, societes, users
+163	lectures_ouverture	← ouvertures_editeur, societes
+164	tiers_dossier	← dossiers_cabinet, societes
+165	lettrages	← comptes_dossier, dossiers_cabinet, societes, tiers_dossier, users
+166	liens_des_devis	← devis, envois_documents, etablissements, users
+167	liens_paiement	← comptes_paiement_en_ligne, envois_documents, etablissements, factures, users
+168	services	← categories_produits, etablissements
+169	lignes_facture	← etablissements, factures, produits, services
+170	lignes_avoir	← avoirs, etablissements, lignes_facture, produits
+171	lignes_avoir_fournisseur	← avoirs_fournisseur, etablissements, lignes_achat, produits
+172	lignes_bulletin	← bulletins_paie, dossiers_cabinet, societes
+173	lignes_de_charge	← charges, societes
+174	lignes_devis	← devis, etablissements, produits, services
+175	lignes_distribution	← associes, distributions, liens_cabinet, societes, users
+176	lignes_ecriture	← comptes_dossier, dossiers_cabinet, ecritures, societes, tiers_dossier
+177	lignes_facture_editeur	← etablissements, factures_editeur, formules_abonnement, societes
+178	lignes_fiche_stock	← etablissements, fiches_stock, produits, users
+179	lignes_import_fichier	← etablissements, imports_fichiers
+180	lignes_import_fournisseurs	← imports_fournisseurs, societes
+181	lignes_inventaire_ouverture	← categories_produits, etablissements, inventaires_ouverture, produits, unites_produits
+182	lignes_lettrage	← dossiers_cabinet, lettrages, lignes_ecriture, societes
+183	totaux_paie_mois	← dossiers_cabinet, etablissements, liens_cabinet, societes, users
+184	lignes_paie_mois	← etablissements, societes, totaux_paie_mois
+185	lignes_recu_paiement	← etablissements, factures, recus_paiement
+186	maintenances	← —
+187	membres_foyer	← dossiers_cabinet, foyers_fiscaux, societes
+188	mentions_rachat	← etablissements, objets_rachetes, rachats, users
+189	messages	← dossiers_cabinet, fils_messages, liens_cabinet, pieces_deposees, societes, users
+190	messages_declaration	← fils_declaration, liens_cabinet, pieces_deposees, societes, users
+191	modeles_ecriture	← dossiers_cabinet, societes
+192	mouvements_stock	← etablissements, objets_rachetes, produits, users
+193	mouvements_titres	← associes, dossiers_cabinet, operations_juridiques, societes
+194	notifications	← etablissements, societes, users
+195	operations_bancaires	← comptes_bancaires_societe, societes
+196	releves_bancaires	← comptes_bancaires_dossier, dossiers_cabinet, societes, users
+197	operations_bancaires_dossier	← comptes_bancaires_dossier, dossiers_cabinet, ecritures, liens_cabinet, operations_bancaires, releves_bancaires, societes
+198	paiement_allocations	← etablissements, factures, paiements
+199	versements_prestataire	← comptes_paiement_en_ligne, etablissements, operations_bancaires
+200	paiements_en_ligne	← etablissements, liens_paiement, paiements, versements_prestataire
+201	paiements_factures_editeur	← factures_editeur, moyens_paiement_abonnement, societes
+202	paiements_sous_mandat	← dossiers_cabinet, lettres_mission, societes, users
+203	paniers_caisse	← clients, etablissements, users
+204	parametres_fiscaux_dossier	← dossiers_cabinet, societes, users
+205	parametres_paie	← —
+206	referentiel_partages_dossier	← —
+207	partages_dossier	← liens_cabinet, referentiel_partages_dossier, societes
+208	password_reset_tokens	← —
+209	pcg_comptes	← —
+210	perimetres_consolidation	← dossiers_cabinet, societes
+211	periodes_activite	← etablissements, users
+212	periodes_comptables	← dossiers_cabinet, exercices_dossier, journaux_dossier, societes, users
+213	pieces_declaration_prealable	← declarations_prealables, societes, users
+214	pieces_demande_recuperation	← demandes_recuperation
+215	pieces_fiche_stock	← etablissements, fiches_stock, users
+216	pieces_jointes_cabinet	← dossiers_cabinet, messages, societes, users
+217	pieces_paie	← etablissements, societes, totaux_paie_mois
+218	pieces_rachat	← etablissements, mentions_rachat, rachats, users
+219	pieces_verification	← societes, users
+220	plaquettes	← dossiers_cabinet, exercices_dossier, societes, users
+221	questions_dossier	← dossiers_cabinet, liens_cabinet, pieces_deposees, societes, users
+222	points_en_suspens	← dossiers_cabinet, exercices_dossier, questions_dossier, revisions_cycle, societes
+223	postes_reconnus	← etablissements, users
+224	preferences_tableau_de_bord	← societes, users
+225	presentations_livre	← etablissements, livres_police, users
+226	propositions_ecriture	← dossiers_cabinet, ecritures, journaux_dossier, pieces_dossier, societes, tiers_dossier
+227	questions_dossier_declaration	← liens_cabinet, pieces_deposees, societes, users
+228	questions_pieces	← liens_cabinet, pieces_deposees, societes, suivis_pieces_cabinet, users
+229	quotes_parts	← associes, biens_immobiliers, dossiers_cabinet, societes
+230	rapprochements_bancaires	← comptes_bancaires_dossier, dossiers_cabinet, releves_bancaires, societes, users
+231	recuperations_propriete	← demandes_recuperation, gestes_a_deux, societes, users
+232	regimes_tva_societe	← societes, users
+233	registres_juridiques	← dossiers_cabinet, operations_juridiques, societes
+234	reglages_missions_societe	← dossiers_cabinet, liens_cabinet, societes, users
+235	regles_affectation	← dossiers_cabinet, societes, users
+236	relances_factures_editeur	← factures_editeur, societes
+237	remboursements_credit_tva	← societes, users
+238	remboursements_signales	← avoirs, etablissements, paiements_en_ligne, users
+239	reponses_des_devis	← devis, etablissements, liens_des_devis
+240	revenus_foyer	← dossiers_cabinet, foyers_fiscaux, societes
+241	rib_fournisseurs	← fournisseurs, pieces_jointes_fournisseurs, societes, users
+242	sequences_documents	← etablissements
+243	series_factures_editeur	← societes
+244	sessions	← —
+245	sessions_editeur	← —
+246	signatures_electroniques	← dossiers_cabinet, societes, users
+247	sirets_etablissements	← etablissements, societes
+248	sous_traitants_ulterieurs	← —
+249	suspensions_societe	← etablissements, factures_editeur, societes
+250	taches_dossier	← dossiers_cabinet, societes, users
+251	taux_avoirs_fournisseur	← avoirs_fournisseur, etablissements, users
+252	taux_factures_achat	← etablissements, factures_achat, users
+253	taux_tva_territoires	← —
+254	telechargements_documents	← liens_cabinet, societes, users
+255	temps_passes	← dossiers_cabinet, missions_dossier, societes, users
+256	tetes_journal_audit	← etablissements, societes
+257	tetes_journal_editeur	← —
+258	tetes_registre_fiscal	← etablissements
+259	tickets_bordereau_detaxe	← bordereaux_detaxe, factures
+260	totaux_ajustements_stock_jour	← etablissements
+261	totaux_factures_jour	← etablissements, societes
+262	traces_audit	← journal_audit, societes
+263	traces_evenements	← enregistrements_fiscaux, etablissements
+264	trajets	← charges, societes, users, vehicules_personnels
+265	transmissions_edi	← declarations_fiscales, dossiers_cabinet, societes, users
+266	transmissions_propriete	← recuperations_propriete, societes, users
+267	travaux_conseil	← dossiers_cabinet, societes, users
+268	travaux_inventaire	← dossiers_cabinet, ecritures, exercices_dossier, pieces_dossier, societes
+269	valeurs_declaration	← declarations_fiscales, dossiers_cabinet, societes
+270	variables_paie	← etablissements, liens_cabinet, pieces_deposees, societes, users
+271	verifications_societe	← etablissements, societes, users
+272	versions_des_regles	← —
+273	vigilances_lcbft	← dossiers_cabinet, societes, users
+274	violations_editeur	← —
+275	violations_signalees	← societes, users, violations_editeur
+276	visas_detaxe	← bordereaux_detaxe, etablissements, users
+277	visas_revision	← dossiers_cabinet, revisions_cycle, societes, users

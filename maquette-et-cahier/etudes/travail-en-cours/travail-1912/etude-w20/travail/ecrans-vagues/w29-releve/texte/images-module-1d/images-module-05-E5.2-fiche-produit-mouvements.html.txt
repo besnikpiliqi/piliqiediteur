@@ -1,0 +1,192 @@
+Carte microSD 128 Go
+Annotation de maquette · ne se code pas
+Correction proposée · E5.2 · Sur cet écran, 1 couleur est sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : pastille orange 3,07:1. Proposé : pastille orange 4,84:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Ajout · E5.2 · La fiche d'un produit avec les onglets « Mouvements », « Achats » et « Prix » ; l'onglet « Mouvements » garde le tableau de la maquette actuelle et lui ajoute l'auteur, le coût unitaire, la quantité et la valeur après chaque mouvement.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : le coût moyen, la valeur et le seuil ne se montrent qu'à qui a « Produits : voir la valeur totale du stock » ; le stock bouge seulement par les mouvements du grand livre.
+Note · les quantités et les valeurs « après » se déduisent du stock actuel (1) au coût moyen de 9,78 € ; la page suivante au serveur (50 par page) est dessinée en F5.9. Le document de chaque mouvement est un lien vers lui.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · lignes des tickets dans l'ordre de leurs numéros, du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord (colonnes Date, Document, Quantité, Auteur, Quantité après, Coût unitaire, Valeur après), ligne par ligne : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 · 9,7800 € · 9,78 € » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 · 9,7800 € · 9,78 € » ; « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 · 9,7800 € · 19,56 € » → « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 · 9,7800 € · 29,34 € » ; « 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 · 9,7800 € · 39,12 € » → « 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 · 9,7800 € · 39,12 € » ; « 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 · 9,7800 € · 48,90 € » → « 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 · 9,7800 € · 58,68 € » ; « 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 · 9,7800 € · 68,46 € » → « 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 · 9,7800 € · 78,24 € » ; « 30/11/2027 · Ticket TK-MTR-2027-008133 · -2 · R. Diallo · 11 · 9,7800 € · 107,58 € » → « 30/11/2027 · Ticket TK-MTR-2027-008140 · -2 · R. Diallo · 11 · 9,7800 € · 107,58 € » ; « 30/11/2027 · Ticket TK-MTR-2027-008134 · -2 · H. Perrin · 13 · 9,7800 € · 127,14 € » → « 30/11/2027 · Ticket TK-MTR-2027-008137 · -2 · H. Perrin · 13 · 9,7800 € · 127,14 € » ; « 30/11/2027 · Ticket TK-MTR-2027-008137 · -2 · H. Perrin · 17 · 9,7800 € · 166,26 € » → « 30/11/2027 · Ticket TK-MTR-2027-008134 · -2 · H. Perrin · 17 · 9,7800 € · 166,26 € » ; « 30/11/2027 · Ticket TK-MTR-2027-008140 · -2 · R. Diallo · 19 · 9,7800 € · 185,82 € » → « 30/11/2027 · Ticket TK-MTR-2027-008133 · -2 · R. Diallo · 19 · 9,7800 € · 185,82 € » ; « 27/11/2027 · Ticket TK-MTR-2027-008105 · -2 · H. Perrin · 21 · 9,7800 € · 205,38 € » → « 27/11/2027 · Ticket TK-MTR-2027-008108 · -2 · R. Diallo · 21 · 9,7800 € · 205,38 € » ; « 27/11/2027 · Ticket TK-MTR-2027-008106 · -2 · R. Diallo · 23 · 9,7800 € · 224,94 € » → « 27/11/2027 · Ticket TK-MTR-2027-008107 · -2 · H. Perrin · 23 · 9,7800 € · 224,94 € » ; « 27/11/2027 · Ticket TK-MTR-2027-008107 · -2 · H. Perrin · 25 · 9,7800 € · 244,50 € » → « 27/11/2027 · Ticket TK-MTR-2027-008106 · -2 · R. Diallo · 25 · 9,7800 € · 244,50 € » ; « 27/11/2027 · Ticket TK-MTR-2027-008108 · -2 · R. Diallo · 27 · 9,7800 € · 264,06 € » → « 27/11/2027 · Ticket TK-MTR-2027-008105 · -2 · H. Perrin · 27 · 9,7800 € · 264,06 € » ; quantité après et valeur après recalculées de bas en haut depuis la ligne du 01/12/2027 (9 et 88,02 €, qui ne change pas) ; chaque ticket garde son auteur sauf ceux que le tableau de bord de Montreuil donne (les 02 et 03/12/2027) ; les autres colonnes restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194) (documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l'ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)).
+Ajout · sous « Couleur — », la ligne « Modèle — » et le lien « Rattacher à un modèle » (Carte microSD 128 Go n'a ni taille, ni couleur, ni modèle) (catalogue.md l. 52 (une fiche existante se rattache à un modèle ou s'en détache sans rien changer de ses documents ni de son stock))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Carte microSD 128 Go
+Carte microSD 128 Go
+Modifier
+Produit
+Référence
+SD-128
+Code-barres
+2714165906104
+Nom
+Carte microSD 128 Go
+Taille
+—
+Couleur
+—
+Modèle
+—
+Rattacher à un modèle
+Prix de vente TTC
+19,90 €
+Taux de TVA
+20 %
+Fournisseur
+Caisse Pro Solutions
+CMUP HT
+9,78 €
+Stock actuel
+1 Stock bas
+Seuil d'alerte
+3
+Mouvements
+Achats
+Prix
+Mouvements de stock
+Date
+Document
+Quantité
+Auteur
+Quantité après
+Coût unitaire
+Valeur après
+03/12/2027
+Ticket TK-MTR-2027-008192
+-2
+R. Diallo
+1
+9,7800 €
+9,78 €
+03/12/2027
+Ticket TK-MTR-2027-008191
+-1
+H. Perrin
+3
+9,7800 €
+29,34 €
+02/12/2027
+Ticket TK-MTR-2027-008188
+-2
+H. Perrin
+4
+9,7800 €
+39,12 €
+02/12/2027
+Ticket TK-MTR-2027-008184
+-2
+H. Perrin
+6
+9,7800 €
+58,68 €
+02/12/2027
+Ticket TK-MTR-2027-008173
+-1
+R. Diallo
+8
+9,7800 €
+78,24 €
+01/12/2027
+Ticket TK-MTR-2027-008162
+-2
+H. Perrin
+9
+9,7800 €
+88,02 €
+30/11/2027
+Ticket TK-MTR-2027-008140
+-2
+R. Diallo
+11
+9,7800 €
+107,58 €
+30/11/2027
+Ticket TK-MTR-2027-008137
+-2
+H. Perrin
+13
+9,7800 €
+127,14 €
+30/11/2027
+Ticket TK-MTR-2027-008135
+-2
+R. Diallo
+15
+9,7800 €
+146,70 €
+30/11/2027
+Ticket TK-MTR-2027-008134
+-2
+H. Perrin
+17
+9,7800 €
+166,26 €
+30/11/2027
+Ticket TK-MTR-2027-008133
+-2
+R. Diallo
+19
+9,7800 €
+185,82 €
+27/11/2027
+Ticket TK-MTR-2027-008108
+-2
+R. Diallo
+21
+9,7800 €
+205,38 €
+27/11/2027
+Ticket TK-MTR-2027-008107
+-2
+H. Perrin
+23
+9,7800 €
+224,94 €
+27/11/2027
+Ticket TK-MTR-2027-008106
+-2
+R. Diallo
+25
+9,7800 €
+244,50 €
+27/11/2027
+Ticket TK-MTR-2027-008105
+-2
+H. Perrin
+27
+9,7800 €
+264,06 €

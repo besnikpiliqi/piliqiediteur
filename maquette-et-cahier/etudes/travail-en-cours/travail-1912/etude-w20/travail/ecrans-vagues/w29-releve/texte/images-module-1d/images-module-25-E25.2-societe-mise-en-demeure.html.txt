@@ -1,0 +1,113 @@
+Société : mise en demeure de l'éditeur
+Annotation de maquette · ne se code pas
+Ajout · Tableau de bord de la société vu par S. Haddad, propriétaire, après l'envoi d'une mise en demeure : un bandeau orange et « Répondre à l'éditeur ».
+Ajout · bandeau orange « Mise en demeure de l'éditeur : [catégorie]. Sans réponse avant le JJ/MM/AAAA, votre société sera suspendue. » et « Répondre à l'éditeur » (administration-de-l-editeur.md l. 53).
+Ajout · la mise en demeure part par e-mail et « À faire », avec le motif et ce qu'il faut faire (administration-de-l-editeur.md l. 53).
+D5 · huit jours de mise en demeure précèdent la suspension, sauf pour la sécurité, une décision d'une autorité qui l'ordonne ou une fraude en cours (administration-de-l-editeur.md l. 53).
+Données fixes · dates ancrées au vendredi 03/12/2027 : mise en demeure envoyée le 03/12/2027, terme le 11/12/2027, comme l'état de N25.10.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · « versements du prestataire à affecter » → « versements de Stripe à affecter » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « Notification du prestataire gardée » → « Notification de Stripe gardée » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « Mobile Express · Lyon est fermé » → « Mobile Express · Créteil · Soleil est fermé » ; LYO est un établissement de SAS Maison Ferrand ; une ligne de bande nouvelle dit que « Lyon », dans les lignes d'avant, se lit « Créteil · Soleil » (QM100) (donnees-fixes-des-images.md l. 174 (QM100), l. 26 et l. 170 ; m01.js l. 101 et l. 102).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mise en demeure de l'éditeur : Fraude ou usage contraire aux conditions.
+Sans réponse avant le 11/12/2027, votre société sera suspendue.
+Répondre à l'éditeur
+MOBILE EXPRESS
+SH
+Bonjour S. Haddad
+Propriétaire de MOBILE EXPRESS
+Déconnexion
+À faire
+À faire
+Abonnement · Ajoutez un moyen de paiement à votre abonnement avant le 15/12/2027.
+Ajouter un moyen de paiement
+À faire
+Abonnement · Votre carte expire à la fin du mois : changez-la avant le 15/12/2027.
+Changer la carte
+À faire
+Abonnement · Votre mandat de prélèvement a été révoqué : ajoutez un moyen de paiement.
+Ajouter un moyen de paiement
+À faire
+Achats à vérifier · 4 factures semblent saisies deux fois
+Même fournisseur, même numéro de facture, même montant.
+Voir la liste
+À faire
+Comptes bancaires à vérifier · 1 compte à confirmer, 1 facture avec un autre compte
+PILIQI compare, il ne paie pas : la société paie depuis sa banque.
+À confirmer
+Distrimobile France · compte •••• 7868 à confirmer Saisi par T. Girard le 03/12/2027 à 10:05 · titulaire DISTRIMOBILE FRANCE SAS · l'ancien compte •••• 8945 reste celui du fournisseur
+Confirmer
+Factures avec un autre compte
+Facture n° DM-2027-118452 · Distrimobile France · 02/12/2027 · Montreuil · Croix-de-Chavaux La facture n° DM-2027-118452 de Distrimobile France demande un paiement sur le compte •••• 7868 ; le compte enregistré est •••• 8945. Confirmez par un appel avant de payer.
+Vérifié après appel
+Urgent
+Données personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027
+Une personne a demandé ses données : la société répond, PILIQI suit l'échéance. Échue depuis 4 jours.
+Ouvrir
+Pour information
+Violation de données signalée par PILIQI le 02/12/2027 · avis non lu
+Vous devrez peut-être la notifier à la CNIL dans les 72 heures.
+Lire l'avis
+À faire
+Exercice 2016 clos depuis dix ans · ses documents peuvent s'effacer
+Rien ne s'efface sans votre accord ; un exercice gardé se repropose chaque année.
+Voir
+Pour information
+Nouveau sous-traitant de PILIQI à partir du 02/01/2028 · [nom du prestataire], envoi des e-mails
+Annoncé 30 jours avant : vous pouvez vous y opposer et résilier sans frais.
+Lire l'annonce
+Urgent Charges
+1 charge renvoyée par votre comptable : corrigez ou remplacez sa pièce, elle repassera « à valider ».
+Corriger
+En attente Équipe
+K. Benali a été nommé responsable de Paris 11e · Oberkampf par L. Fontaine le 09/01/2027 : la nomination a pris effet.
+Gardez-la, ou annulez-la : K. Benali redevient vendeur, avec ses autorisations d'avant. Votre choix est inscrit au journal d'audit.
+Annuler la nomination
+Garder
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+À faire
+Banque · 2 versements de Stripe à affecter.
+Affecter
+À faire
+Paiement en ligne · Compte de paiement en ligne de Mobile Express · Vincennes : les notifications n'arrivent plus depuis le 01/12.
+Ouvrir
+Pour information
+Paiement en ligne · Notification de Stripe gardée sans rien enregistrer : Mobile Express · Créteil · Soleil est fermé.
+Voir

@@ -1,0 +1,747 @@
+[
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Charges",
+  "cible": "25:N25.11-cadre-rouge-charges"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "TVA",
+  "cible": "25:N25.11-cadre-rouge-tva"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Paramètres fiscaux",
+  "cible": "25:N25.11-cadre-rouge-parametres-fiscaux"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Identité",
+  "cible": "25:N25.11-cadre-rouge-identite"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Équipe",
+  "cible": "25:N25.11-ouverte-cadre-rouge"
+ },
+ {
+  "page": "N25.11-cadre-rouge-tva",
+  "libelle": "Charges",
+  "cible": "25:N25.11-cadre-rouge-charges"
+ },
+ {
+  "page": "N25.11-cadre-rouge-tva",
+  "libelle": "TVA",
+  "cible": "25:N25.11-cadre-rouge-tva"
+ },
+ {
+  "page": "N25.11-cadre-rouge-tva",
+  "libelle": "Paramètres fiscaux",
+  "cible": "25:N25.11-cadre-rouge-parametres-fiscaux"
+ },
+ {
+  "page": "N25.11-cadre-rouge-tva",
+  "libelle": "Identité",
+  "cible": "25:N25.11-cadre-rouge-identite"
+ },
+ {
+  "page": "N25.11-cadre-rouge-tva",
+  "libelle": "Équipe",
+  "cible": "25:N25.11-ouverte-cadre-rouge"
+ },
+ {
+  "page": "N25.11-cadre-rouge-parametres-fiscaux",
+  "libelle": "Charges",
+  "cible": "25:N25.11-cadre-rouge-charges"
+ },
+ {
+  "page": "N25.11-cadre-rouge-parametres-fiscaux",
+  "libelle": "TVA",
+  "cible": "25:N25.11-cadre-rouge-tva"
+ },
+ {
+  "page": "N25.11-cadre-rouge-parametres-fiscaux",
+  "libelle": "Paramètres fiscaux",
+  "cible": "25:N25.11-cadre-rouge-parametres-fiscaux"
+ },
+ {
+  "page": "N25.11-cadre-rouge-parametres-fiscaux",
+  "libelle": "Identité",
+  "cible": "25:N25.11-cadre-rouge-identite"
+ },
+ {
+  "page": "N25.11-cadre-rouge-parametres-fiscaux",
+  "libelle": "Équipe",
+  "cible": "25:N25.11-ouverte-cadre-rouge"
+ },
+ {
+  "page": "N25.11-cadre-rouge-identite",
+  "libelle": "Charges",
+  "cible": "25:N25.11-cadre-rouge-charges"
+ },
+ {
+  "page": "N25.11-cadre-rouge-identite",
+  "libelle": "TVA",
+  "cible": "25:N25.11-cadre-rouge-tva"
+ },
+ {
+  "page": "N25.11-cadre-rouge-identite",
+  "libelle": "Paramètres fiscaux",
+  "cible": "25:N25.11-cadre-rouge-parametres-fiscaux"
+ },
+ {
+  "page": "N25.11-cadre-rouge-identite",
+  "libelle": "Identité",
+  "cible": "25:N25.11-cadre-rouge-identite"
+ },
+ {
+  "page": "N25.11-cadre-rouge-identite",
+  "libelle": "Équipe",
+  "cible": "25:N25.11-ouverte-cadre-rouge"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Période",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Vue",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Établissement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Mois",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, janvier 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, février 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, mars 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, avril 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, mai 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, juin 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, juillet 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, août 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, septembre 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, octobre 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Loyer, novembre 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, janvier 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, février 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, mars 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, avril 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, mai 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, juin 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, juillet 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, août 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, septembre 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, octobre 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Électricité, novembre 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, janvier 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, février 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, mars 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, avril 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, mai 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, juin 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, juillet 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, août 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, septembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, octobre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Téléphone et internet, novembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, janvier 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, février 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, mars 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, avril 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, mai 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, juin 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, juillet 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, août 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, septembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, octobre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Assurances, novembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, janvier 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, février 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, mars 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, avril 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, mai 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, juin 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, juillet 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, août 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, septembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, octobre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Honoraires, novembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Entretien et réparations, janvier 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Entretien et réparations, mars 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Entretien et réparations, mai 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Entretien et réparations, juillet 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Entretien et réparations, septembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Fournitures, novembre 2027 : Renvoyée au client",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, janvier 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, février 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, mars 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, avril 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, mai 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, juin 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, juillet 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, août 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, septembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, octobre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Carburant, novembre 2027 : À valider",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Hébergement, novembre 2027 : À valider",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Repas et réceptions, novembre 2027 : À valider",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Cadeaux, novembre 2027 : À valider",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Transport de personnes, novembre 2027 : Pièce sans chiffres",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, janvier 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, février 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, mars 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, avril 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, mai 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, juin 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, juillet 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, août 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, septembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Frais bancaires, octobre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, janvier 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, février 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, mars 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, avril 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, mai 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, juin 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, juillet 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, août 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, septembre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Publicité, octobre 2027 : Validée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, janvier 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, février 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, mars 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, avril 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, mai 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, juin 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, juillet 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, août 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, septembre 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Abonnements et logiciels, octobre 2027 : Validée (3 charges)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Janvier 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Février 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Mars 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Avril 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Mai 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Juin 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Juillet 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Août 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Septembre 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Octobre 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Novembre 2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N25.11-cadre-rouge-charges",
+  "libelle": "Décembre 2027, aucune charge",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-profil-operateur-editeur",
+  "libelle": "Nom",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-profil-operateur-editeur",
+  "libelle": "Adresse e-mail",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-profil-operateur-editeur",
+  "libelle": "Enregistrer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-profil-operateur-editeur",
+  "libelle": "Changer le mot de passe",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-profil-operateur-editeur",
+  "libelle": "Changer d’application",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-profil-operateur-editeur",
+  "libelle": "Déconnecter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.21-profil-operateur-editeur",
+  "libelle": "Déconnecter tous les autres appareils",
+  "cible": "affichage"
+ }
+]

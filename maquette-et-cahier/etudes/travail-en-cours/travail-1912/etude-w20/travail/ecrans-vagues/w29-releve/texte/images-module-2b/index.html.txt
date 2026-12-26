@@ -1,0 +1,2458 @@
+Module 2b · propositions
+Module 2b · propositions à accepter ou refuser
+107 écrans et e-mails, chacun en clair et en sombre, à 1 280 et à 390 px. Aucun écran accepté n'est modifié : chaque page « v2 » est une proposition, marquée Ajout (une fonction s'ajoute, le reste est inchangé) ou Correction proposée (quelque chose est faux sur l'image acceptée). Les écrans de la partie 2 sont marqués Nouvel écran . Pour chaque point numéroté, répondez Oui ou Non. Les images de gauche sont les images acceptées ( ../images-module-2/ ).
+Les 11 questions Inscription et code du courrier Lien avec un SIREN et vérification de la société Connexion et conditions générales Double authentification Mot de passe Profil Transmission de la propriété Pages publiques et courrier E-mails
+Les 11 questions et leur choix par défaut (a)
+Q1 · Double authentification obligatoire : pour qui ?
+Choix par défaut a, dessiné : Obligatoire pour le propriétaire et pour tout administrateur, proposée aux autres comptes.
+D5-2fa-obligatoire-v2 D6-2fa-plus-de-code-cabinet D6-2fa-plus-de-code-expert-comptable D6-2fa-plus-de-code-proprietaire D6-2fa-plus-de-code-responsable N10-politique-de-confidentialite P1-profil-proprietaire-v2 P6-profil-codes-de-secours-autre-compte P6-profil-codes-de-secours-v2 P7-profil-2fa-en-service-v2 P8-profil-2fa-desactiver-v2 V1-premieres-etapes-v2
+Q2 · Gérer la double authentification : avec quoi ?
+Choix par défaut a, dessiné : Le mot de passe actuel, plus un code quand la double authentification est déjà en service.
+P13-profil-application-changee P13-profil-changer-application P13-profil-changer-application-attente P13-profil-changer-application-code-refuse P13-profil-changer-application-mot-de-passe-refuse P14-profil-nouveaux-codes-etape-1 P14-profil-nouveaux-codes-etape-2 P14-profil-nouveaux-codes-etape-2-gardes P14-profil-nouveaux-codes-refus P5-profil-2fa-activer-v2 P8-profil-2fa-desactiver-v2
+Q3 · Appareils connectés et journal des connexions
+Choix par défaut a, dessiné : Une section « Vos appareils et connexions » dans le profil.
+N10-politique-de-confidentialite P15-profil-appareils-connexions P15-profil-appareils-connexions-vide P15-profil-deconnecter-tous P15-profil-deconnecter-tous-refus
+Q4 · Alertes de sécurité par e-mail
+Choix par défaut a, dessiné : Un e-mail à chaque geste sensible : appareil jamais vu, mot de passe changé, double authentification désactivée ou remise à zéro, nouveaux codes, seuil d'échecs au propriétaire.
+EM10-alerte-appareil-jamais-vu EM10b-alerte-mot-de-passe-change EM10c-alerte-double-authentification EM10d-alerte-nouveaux-codes EM10e-alerte-echecs-proprietaire N10-politique-de-confidentialite
+Q5 · Durée des sessions et « Rester connecté »
+Choix par défaut a, dessiné : Sessions de 12 h (16 h sur un poste reconnu), 2 h d'inactivité ; « Rester connecté » 30 jours.
+C1-connexion-proprietaire-v2 C1-connexion-session-terminee C1-connexion-v2 C2-connexion-erreur-v2 C2-connexion-forme-v2 C3-connexion-attente-v2 C4-connexion-poste-non-reconnu-v2 C5-connexion-compte-ferme-v2 N12-cookies-et-traceurs
+Q6 · Règles du mot de passe
+Choix par défaut a, dessiné : Les règles décidées, avec deux ajouts : trois sortes ou 15 caractères sans autre règle, et les mots de passe courants refusés.
+A3-inscription-proprietaire-v2 A3-mot-de-passe-refus-v2 K1-code-saisie-v2 K2-code-faux-v2 K3-code-trop-de-saisies-v2 K4-code-mot-de-passe-v2 K5-code-validation-impossible-v2 M2-nouveau-mot-de-passe-refus-v2 M2-nouveau-mot-de-passe-v2 M3-expert-comptable-lien-v2 M4-mot-de-passe-refus-v2 M4-premier-mot-de-passe-v2 N10-politique-de-confidentialite P4-profil-mot-de-passe-v2
+Q7 · Anti-robot
+Choix par défaut a, dessiné : Un test calculé par le navigateur, servi par PILIQI, sur A3, « Mot de passe oublié » et la page du code.
+A3-inscription-anti-robot-echec A3-inscription-anti-robot-en-cours A3-inscription-proprietaire-v2 K1-code-saisie-v2 K2-code-faux-v2 K3-code-trop-de-saisies-v2 K4-code-mot-de-passe-v2 K5-code-validation-impossible-v2 M1-mot-de-passe-oublie-v2
+Q8 · Clés d'accès (passkeys)
+Choix par défaut a, dessiné : Après la mise en production, d'abord second facteur, puis connexion sans mot de passe pour le propriétaire. Aucun écran dans ce module.
+Aucun écran dans ce module : rien à dessiner.
+Q9 · Délai après un changement d'adresse de connexion
+Choix par défaut a, dessiné : 72 heures.
+EM03b-ancienne-adresse P11-adresse-confirmee-v2
+Q10 · Export des données personnelles
+Choix par défaut a, dessiné : « Télécharger mes données » dans le profil, en JSON et en PDF.
+N10-politique-de-confidentialite P1-profil-proprietaire-v2 P10-profil-expert-comptable-v2 P16-profil-telecharger-mes-donnees P9-profil-membre-v2
+Q11 · Adresse du courrier recommandé, et courrier impossible
+Choix par défaut a, dessiné : Toujours l'adresse officielle du siège ; si aucune adresse n'est lisible, la société est créée sans courrier et le dépôt de pièces s'ouvre.
+A2-diffusion-partielle-v2 L1-lien-diffusion-partielle-v2 L3-lien-adresse-introuvable V2-verification-attente-diffusion-partielle V2-verification-courrier-impossible V5-nouveau-courrier-diffusion-partielle
+Inscription et code du courrier
+Inscription · diffusion partielle (v2)
+Correction proposée Q11 · choix a
+Le texte disait que le courrier part à l'adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ».
+Accepté · A2-diffusion-partielle
+Proposé · A2-diffusion-partielle-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Correction proposée · Le texte disait que le courrier part à l'adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ».
+Point 1 de A2-diffusion-partielle-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q11 , choix par défaut a : le courrier part toujours à l'adresse officielle du siège (E12).
+Point 2 de A2-diffusion-partielle-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Inscription · anti-robot refusé
+Ajout Q7 · choix a
+Deux états de l'anti-robot de l'inscription, sur l'écran v2.
+Accepté · A3-inscription-proprietaire
+Proposé · A3-inscription-anti-robot-echec
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Deux états de l'anti-robot de l'inscription, sur l'écran v2.
+Point 1 de A3-inscription-anti-robot-echec
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : Le test n'a pas pu se faire : alerte claire, en français. (M22). Le bouton « Recevoir le lien d'inscription » reste inactif tant que le test n'est pas fait.
+Point 2 de A3-inscription-anti-robot-echec
+[CHAMP oui] Oui
+[CHAMP non] Non
+Inscription · anti-robot en cours
+Ajout Q7 · choix a
+Deux états de l'anti-robot de l'inscription, sur l'écran v2.
+Accepté · A3-inscription-proprietaire
+Proposé · A3-inscription-anti-robot-en-cours
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Deux états de l'anti-robot de l'inscription, sur l'écran v2.
+Point 1 de A3-inscription-anti-robot-en-cours
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : Le test anti-robot tourne : le bouton attend. (M22). Le bouton « Recevoir le lien d'inscription » reste inactif tant que le test n'est pas fait.
+Point 2 de A3-inscription-anti-robot-en-cours
+[CHAMP oui] Oui
+[CHAMP non] Non
+Inscription · le propriétaire (v2)
+Ajout Q6 · choix a Q7 · choix a
+Le lien et le PDF des conditions, l'information PC0, les deux voies du mot de passe et l'anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Accepté · A3-inscription-proprietaire
+Proposé · A3-inscription-proprietaire-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Le lien et le PDF des conditions, l'information PC0, les deux voies du mot de passe et l'anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Point 1 de A3-inscription-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E1 · « conditions générales d'utilisation » devient un lien vers N11 , avec « Télécharger (PDF) » (M5, R11).
+Point 2 de A3-inscription-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E1 · l'information courte devient le texte PC0 (M4, R10) ; deux règles de plus : trois sortes, pas un mot de passe courant (M10, M32).
+Point 3 de A3-inscription-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : deux voies pour le mot de passe : 8 caractères dont trois sortes, ou 15 caractères sans autre règle ; mots de passe courants refusés.
+Point 4 de A3-inscription-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : test anti-robot calculé par le navigateur, sans site tiers, au-dessus du bouton.
+Point 5 de A3-inscription-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Inscription · mots de passe refusés (v2)
+Ajout Q6 · choix a
+Deux refus de plus (trois sortes, mot de passe courant), trois états nouveaux ; les états acceptés sont inchangés.
+Accepté · A3-mot-de-passe-refus
+Proposé · A3-mot-de-passe-refus-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Deux refus de plus (trois sortes, mot de passe courant), trois états nouveaux ; les états acceptés sont inchangés.
+Point 1 de A3-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E2 · deux refus de plus : « trois sortes » et « trop courant » (M10, M32, R7). Trois états nouveaux en bas de page.
+Point 2 de A3-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : le refus « trois sortes » propose aussi la voie des 15 caractères ; sans la réponse a, il se limite aux trois sortes. Le mot de passe « Azerty123! » est refusé comme connu des fuites avec le même message.
+Point 3 de A3-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le code du courrier · la saisie (v2)
+Ajout Q6 · choix a Q7 · choix a
+Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Accepté · K1-code-saisie
+Proposé · K1-code-saisie-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Point 1 de K1-code-saisie-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E3 · pour la personne qui choisit son adresse : les deux cases non cochées (conditions avec leur lien et leur PDF ; déclaration), les règles du mot de passe à deux voies et l'information courte PC0b (M2, M5, R10, R11).
+Point 2 de K1-code-saisie-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : règles à deux voies.
+Point 3 de K1-code-saisie-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : test anti-robot sur la page du code (M22).
+Point 4 de K1-code-saisie-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le code du courrier · code refusé (v2)
+Ajout Q6 · choix a Q7 · choix a
+Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Accepté · K2-code-faux
+Proposé · K2-code-faux-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Point 1 de K2-code-faux-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E3 · pour la personne qui choisit son adresse : les deux cases non cochées (conditions avec leur lien et leur PDF ; déclaration), les règles du mot de passe à deux voies et l'information courte PC0b (M2, M5, R10, R11).
+Point 2 de K2-code-faux-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : règles à deux voies.
+Point 3 de K2-code-faux-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : test anti-robot sur la page du code (M22).
+Point 4 de K2-code-faux-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le code du courrier · trop de saisies (v2)
+Ajout Q6 · choix a Q7 · choix a
+Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Accepté · K3-code-trop-de-saisies
+Proposé · K3-code-trop-de-saisies-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Point 1 de K3-code-trop-de-saisies-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E3 · pour la personne qui choisit son adresse : les deux cases non cochées (conditions avec leur lien et leur PDF ; déclaration), les règles du mot de passe à deux voies et l'information courte PC0b (M2, M5, R10, R11).
+Point 2 de K3-code-trop-de-saisies-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : règles à deux voies.
+Point 3 de K3-code-trop-de-saisies-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : test anti-robot sur la page du code (M22).
+Point 4 de K3-code-trop-de-saisies-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le code du courrier · mot de passe de l'inscription (v2)
+Ajout Q6 · choix a Q7 · choix a
+Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Accepté · K4-code-mot-de-passe
+Proposé · K4-code-mot-de-passe-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Point 1 de K4-code-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E4 · les règles du mot de passe à deux voies sous « Confirmation du mot de passe » (M32).
+Point 2 de K4-code-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Par cohérence, cette page porte aussi les deux cases, l'information PC0b et l'anti-robot de la saisie (c'est la même page que K1).
+Point 3 de K4-code-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : règles à deux voies.
+Point 4 de K4-code-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : anti-robot.
+Point 5 de K4-code-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le code du courrier · validation impossible (v2)
+Ajout Q6 · choix a Q7 · choix a
+Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Accepté · K5-code-validation-impossible
+Proposé · K5-code-validation-impossible-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Deux cases, règles du mot de passe, information PC0b et anti-robot s'ajoutent ; le reste de l'écran est inchangé.
+Point 1 de K5-code-validation-impossible-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E3 · pour la personne qui choisit son adresse : les deux cases non cochées (conditions avec leur lien et leur PDF ; déclaration), les règles du mot de passe à deux voies et l'information courte PC0b (M2, M5, R10, R11).
+Point 2 de K5-code-validation-impossible-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : règles à deux voies.
+Point 3 de K5-code-validation-impossible-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : test anti-robot sur la page du code (M22).
+Point 4 de K5-code-validation-impossible-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+M25 · « l'éditeur vous contactera » renvoie à la page « Aide et contact » (N13).
+Point 5 de K5-code-validation-impossible-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Lien avec un SIREN et vérification de la société
+Lien avec un SIREN · avertissement (v2)
+Correction proposée
+Le SIRET de l'établissement du Dr A. K. n'était pas celui de son SIREN : il est pris sur 003 344 553 (clé de Luhn valide).
+Accepté · L1-lien-avertissement
+Proposé · L1-lien-avertissement-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Correction proposée · Le SIRET de l'établissement du Dr A. K. n'était pas celui de son SIREN : il est pris sur 003 344 553 (clé de Luhn valide).
+Point 1 de L1-lien-avertissement-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E21 · le SIRET de l'établissement du Dr A. K. est pris sur son SIREN 003 344 553 (C16) ; il passe la clé de Luhn.
+Point 2 de L1-lien-avertissement-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Lien avec un SIREN · diffusion partielle (v2)
+Correction proposée Q11 · choix a
+Le texte disait que le courrier part à l'adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ».
+Accepté · L1-lien-diffusion-partielle
+Proposé · L1-lien-diffusion-partielle-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Correction proposée · Le texte disait que le courrier part à l'adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ».
+Point 1 de L1-lien-diffusion-partielle-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q11 , choix par défaut a : le courrier part toujours à l'adresse officielle du siège (E12).
+Point 2 de L1-lien-diffusion-partielle-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Confirmez votre inscription · courrier impossible
+Nouvel écran Q11 · choix a
+Écran ou e-mail nouveau de la partie 2.
+Accepté · L3-lien-confirmation
+Proposé · L3-lien-adresse-introuvable
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de L3-lien-adresse-introuvable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q11 , choix par défaut a : si aucune adresse n'est lisible, la société est créée, aucun courrier ne part, l'éditeur est prévenu et le dépôt de pièces s'ouvre aussitôt (N7, M28).
+Point 2 de L3-lien-adresse-introuvable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Boutons « Retour » et « Confirmer » ( inscription.confirmer_lien ).
+Point 3 de L3-lien-adresse-introuvable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Premières étapes (v2)
+Ajout Q1 · choix a
+Une première étape « Mettre en service la double authentification » s'ajoute.
+Accepté · V1-premieres-etapes
+Proposé · V1-premieres-etapes-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Une première étape « Mettre en service la double authentification » s'ajoute.
+Point 1 de V1-premieres-etapes-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 2 de V1-premieres-etapes-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société · diffusion partielle
+Ajout Q11 · choix a
+Nouvel état : le destinataire se limite à son nom et à sa commune.
+Accepté · V2-verification-attente
+Proposé · V2-verification-attente-diffusion-partielle
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Nouvel état : le destinataire se limite à son nom et à sa commune.
+Point 1 de V2-verification-attente-diffusion-partielle
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q11 , choix par défaut a : pour une unité en diffusion partielle, V2 ne montre avant la validation que le nom du destinataire et sa commune, jamais la voie (E18). L'entrepreneur individuel « Nadia Perret » est fictif.
+Point 2 de V2-verification-attente-diffusion-partielle
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société · courrier impossible
+Nouvel écran Q11 · choix a
+Écran ou e-mail nouveau de la partie 2.
+Accepté · V2-verification-attente
+Proposé · V2-verification-courrier-impossible
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de V2-verification-courrier-impossible
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q11 , choix par défaut a : V2 montre « Des pièces pour l'éditeur : possible » dès la création, sans courrier ni saisie de code (N7).
+Point 2 de V2-verification-courrier-impossible
+[CHAMP oui] Oui
+[CHAMP non] Non
+Nouveau courrier recommandé · diffusion partielle
+Ajout Q11 · choix a
+Nouvel état : le destinataire se limite à son nom et à sa commune.
+Accepté · V5-nouveau-courrier
+Proposé · V5-nouveau-courrier-diffusion-partielle
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Nouvel état : le destinataire se limite à son nom et à sa commune.
+Point 1 de V5-nouveau-courrier-diffusion-partielle
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q11 , choix par défaut a : pour une unité en diffusion partielle, V5 ne montre que le nom du destinataire et sa commune (E18).
+Point 2 de V5-nouveau-courrier-diffusion-partielle
+[CHAMP oui] Oui
+[CHAMP non] Non
+Nouveau courrier recommandé (v2)
+Correction proposée
+Le destinataire du courrier était celui de la Brasserie du Quai : c'est celui du Garage Lambert, société de l'écran.
+Accepté · V5-nouveau-courrier
+Proposé · V5-nouveau-courrier-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Correction proposée · Le destinataire du courrier était celui de la Brasserie du Quai : c'est celui du Garage Lambert, société de l'écran.
+Point 1 de V5-nouveau-courrier-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E18 · le destinataire est celui du Garage Lambert, société de cet écran (C15).
+Point 2 de V5-nouveau-courrier-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Déposer une pièce (v2)
+Ajout
+Le format HEIC s'ajoute aux formats acceptés.
+Accepté · V7-depot-de-pieces
+Proposé · V7-depot-de-pieces-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Le format HEIC s'ajoute aux formats acceptés.
+Point 1 de V7-depot-de-pieces-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E19 · « HEIC (photo d'iPhone, convertie en JPEG) » (C12).
+Point 2 de V7-depot-de-pieces-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Connexion et conditions générales
+Connexion · propriétaire (v2)
+Ajout Q5 · choix a
+L'aide de « Rester connecté » dit sa durée : 30 jours.
+Accepté · C1-connexion-proprietaire
+Proposé · C1-connexion-proprietaire-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide de « Rester connecté » dit sa durée : 30 jours.
+Point 1 de C1-connexion-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E13 · l'aide de « Rester connecté » dit la durée : 30 jours (M19, M35).
+Point 2 de C1-connexion-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : « Rester connecté » dure 30 jours, pour le propriétaire sur un appareil personnel ; le code de la double authentification se redemande à la fin des 30 jours de l'appareil de confiance.
+Point 3 de C1-connexion-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Connexion · la session a pris fin
+Ajout Q5 · choix a
+Nouvel état : la connexion après la fin d'une session.
+Accepté · C1-connexion
+Proposé · C1-connexion-session-terminee
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Nouvel état : la connexion après la fin d'une session.
+Point 1 de C1-connexion-session-terminee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : après 2 heures d'inactivité, ou au plus 12 heures après la connexion (16 heures et 12 heures sur un poste reconnu), la page dit « Votre session a pris fin : reconnectez-vous. » ; la saisie d'un formulaire non envoyé reste dans le navigateur (M19).
+Point 2 de C1-connexion-session-terminee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Connexion (v2)
+Ajout Q5 · choix a
+L'aide de « Rester connecté » dit sa durée : 30 jours.
+Accepté · C1-connexion
+Proposé · C1-connexion-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide de « Rester connecté » dit sa durée : 30 jours.
+Point 1 de C1-connexion-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E13 · l'aide de « Rester connecté » dit la durée : 30 jours (M19, M35).
+Point 2 de C1-connexion-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : « Rester connecté » dure 30 jours, pour le propriétaire sur un appareil personnel ; le code de la double authentification se redemande à la fin des 30 jours de l'appareil de confiance.
+Point 3 de C1-connexion-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Connexion refusée (v2)
+Ajout Q5 · choix a
+L'aide de « Rester connecté » dit sa durée : 30 jours.
+Accepté · C2-connexion-erreur
+Proposé · C2-connexion-erreur-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide de « Rester connecté » dit sa durée : 30 jours.
+Point 1 de C2-connexion-erreur-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E13 · l'aide de « Rester connecté » dit la durée : 30 jours (M19, M35).
+Point 2 de C2-connexion-erreur-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : « Rester connecté » dure 30 jours, pour le propriétaire sur un appareil personnel ; le code de la double authentification se redemande à la fin des 30 jours de l'appareil de confiance.
+Point 3 de C2-connexion-erreur-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Connexion · identifiant mal formé (v2)
+Ajout Q5 · choix a
+L'aide de « Rester connecté » dit sa durée : 30 jours.
+Accepté · C2-connexion-forme
+Proposé · C2-connexion-forme-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide de « Rester connecté » dit sa durée : 30 jours.
+Point 1 de C2-connexion-forme-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E13 · l'aide de « Rester connecté » dit la durée : 30 jours (M19, M35).
+Point 2 de C2-connexion-forme-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : « Rester connecté » dure 30 jours, pour le propriétaire sur un appareil personnel ; le code de la double authentification se redemande à la fin des 30 jours de l'appareil de confiance.
+Point 3 de C2-connexion-forme-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Connexion · attente (v2)
+Ajout Q5 · choix a
+L'aide de « Rester connecté » dit sa durée : 30 jours.
+Accepté · C3-connexion-attente
+Proposé · C3-connexion-attente-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide de « Rester connecté » dit sa durée : 30 jours.
+Point 1 de C3-connexion-attente-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E13 · l'aide de « Rester connecté » dit la durée : 30 jours (M19, M35).
+Point 2 de C3-connexion-attente-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : « Rester connecté » dure 30 jours, pour le propriétaire sur un appareil personnel ; le code de la double authentification se redemande à la fin des 30 jours de l'appareil de confiance.
+Point 3 de C3-connexion-attente-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Connexion refusée (v2)
+Ajout Q5 · choix a
+L'aide de « Rester connecté » dit sa durée : 30 jours.
+Accepté · C4-connexion-poste-non-reconnu
+Proposé · C4-connexion-poste-non-reconnu-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide de « Rester connecté » dit sa durée : 30 jours.
+Point 1 de C4-connexion-poste-non-reconnu-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E13 · l'aide de « Rester connecté » dit la durée : 30 jours (M19, M35).
+Point 2 de C4-connexion-poste-non-reconnu-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : « Rester connecté » dure 30 jours, pour le propriétaire sur un appareil personnel ; le code de la double authentification se redemande à la fin des 30 jours de l'appareil de confiance.
+Point 3 de C4-connexion-poste-non-reconnu-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Connexion impossible (v2)
+Ajout Q5 · choix a
+L'aide de « Rester connecté » dit sa durée : 30 jours.
+Accepté · C5-connexion-compte-ferme
+Proposé · C5-connexion-compte-ferme-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide de « Rester connecté » dit sa durée : 30 jours.
+Point 1 de C5-connexion-compte-ferme-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E13 · l'aide de « Rester connecté » dit la durée : 30 jours (M19, M35).
+Point 2 de C5-connexion-compte-ferme-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : « Rester connecté » dure 30 jours, pour le propriétaire sur un appareil personnel ; le code de la double authentification se redemande à la fin des 30 jours de l'appareil de confiance.
+Point 3 de C5-connexion-compte-ferme-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Les conditions générales changent
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+C6-conditions-changent · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de C6-conditions-changent
+[CHAMP oui] Oui
+[CHAMP non] Non
+N6 · écran C6, après la connexion du propriétaire, avant toute autre page, à chaque connexion jusqu'à son choix (M30, R11).
+Point 2 de C6-conditions-changent
+[CHAMP oui] Oui
+[CHAMP non] Non
+« Accepter et continuer » ( conditions.accepter ) inactif tant que la case n'est pas cochée ; « Plus tard » continue vers l'espace (affichage seul).
+Point 3 de C6-conditions-changent
+[CHAMP oui] Oui
+[CHAMP non] Non
+Les conditions générales changent · case cochée
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+C6-conditions-changent-acceptees · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de C6-conditions-changent-acceptees
+[CHAMP oui] Oui
+[CHAMP non] Non
+N6 · écran C6, après la connexion du propriétaire, avant toute autre page, à chaque connexion jusqu'à son choix (M30, R11).
+Point 2 de C6-conditions-changent-acceptees
+[CHAMP oui] Oui
+[CHAMP non] Non
+« Accepter et continuer » ( conditions.accepter ) inactif tant que la case n'est pas cochée ; « Plus tard » continue vers l'espace (affichage seul). Case cochée : le bouton est actif.
+Point 3 de C6-conditions-changent-acceptees
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification
+Double authentification · le code de l'application (v2)
+Ajout
+La case « Ne plus demander le code » et son aide s'ajoutent.
+Accepté · D1-2fa-code
+Proposé · D1-2fa-code-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · La case « Ne plus demander le code » et son aide s'ajoutent.
+Point 1 de D1-2fa-code-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E14 · D1 montre la case, non cochée, quand l'appareil est personnel (M35) ; elle ne se propose jamais sur un poste reconnu d'un établissement.
+Point 2 de D1-2fa-code-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · un code de secours (v2)
+Correction proposée
+« il vous restera 6 codes de secours » était fixé à tort : le nombre est lu (ici 9 sur 10) et le texte propose de changer d'application ou de générer de nouveaux codes.
+Accepté · D3-2fa-secours
+Proposé · D3-2fa-secours-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Correction proposée · « il vous restera 6 codes de secours » était fixé à tort : le nombre est lu (ici 9 sur 10) et le texte propose de changer d'application ou de générer de nouveaux codes.
+Point 1 de D3-2fa-secours-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E22 · « changez d'application depuis votre profil, ou générez de nouveaux codes » ; le nombre de codes restants est lu (ici 9 sur 10), pas fixé à 6 (M21).
+Point 2 de D3-2fa-secours-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+« Je n'ai plus de code » mène à l'écran D6 (N1, M20, M25).
+Point 3 de D3-2fa-secours-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · reconnaître cet appareil (v2)
+Ajout
+La case « Ne plus demander le code » et son aide s'ajoutent.
+Accepté · D4-2fa-appareil
+Proposé · D4-2fa-appareil-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · La case « Ne plus demander le code » et son aide s'ajoutent.
+Point 1 de D4-2fa-appareil-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E14 · case non cochée à l'arrivée ; l'aide dit ce que fait le témoin ; « Appareils reconnus » devient « Appareils de confiance » (M7, M35, C10).
+Point 2 de D4-2fa-appareil-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · exigée pour votre rôle (v2)
+Ajout Q1 · choix a
+Variante pour le propriétaire et les administrateurs, avec le texte « Votre rôle exige… ».
+Accepté · D5-2fa-obligatoire
+Proposé · D5-2fa-obligatoire-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Variante pour le propriétaire et les administrateurs, avec le texte « Votre rôle exige… ».
+Point 1 de D5-2fa-obligatoire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; D5 adapte son texte (« Votre rôle exige la double authentification. »). Le texte accepté « Votre cabinet exige… » reste celui des comptes d'un cabinet.
+Point 2 de D5-2fa-obligatoire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · vous n'avez plus de code (cabinet)
+Nouvel écran Q1 · choix a
+Écran ou e-mail nouveau de la partie 2.
+D6-2fa-plus-de-code-cabinet · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de D6-2fa-plus-de-code-cabinet
+[CHAMP oui] Oui
+[CHAMP non] Non
+N1 · écran D6, atteint par « Je n'ai plus de code » de D3, après le mot de passe : la personne est déjà identifiée. Texte pour un membre d'un cabinet (M20, M25).
+Point 2 de D6-2fa-plus-de-code-cabinet
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 3 de D6-2fa-plus-de-code-cabinet
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · vous n'avez plus de code (expert comptable)
+Nouvel écran Q1 · choix a
+Écran ou e-mail nouveau de la partie 2.
+D6-2fa-plus-de-code-expert-comptable · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de D6-2fa-plus-de-code-expert-comptable
+[CHAMP oui] Oui
+[CHAMP non] Non
+N1 · écran D6, atteint par « Je n'ai plus de code » de D3, après le mot de passe : la personne est déjà identifiée. Texte pour un expert-comptable de la société (M20, M25).
+Point 2 de D6-2fa-plus-de-code-expert-comptable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 3 de D6-2fa-plus-de-code-expert-comptable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · vous n'avez plus de code (proprietaire)
+Nouvel écran Q1 · choix a
+Écran ou e-mail nouveau de la partie 2.
+D6-2fa-plus-de-code-proprietaire · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de D6-2fa-plus-de-code-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+N1 · écran D6, atteint par « Je n'ai plus de code » de D3, après le mot de passe : la personne est déjà identifiée. Texte pour le propriétaire (M20, M25).
+Point 2 de D6-2fa-plus-de-code-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+« Écrire à l'éditeur » ouvre N13 avec l'objet « Récupération de l'accès du propriétaire » (affichage seul).
+Point 3 de D6-2fa-plus-de-code-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 4 de D6-2fa-plus-de-code-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · vous n'avez plus de code (responsable)
+Nouvel écran Q1 · choix a
+Écran ou e-mail nouveau de la partie 2.
+D6-2fa-plus-de-code-responsable · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de D6-2fa-plus-de-code-responsable
+[CHAMP oui] Oui
+[CHAMP non] Non
+N1 · écran D6, atteint par « Je n'ai plus de code » de D3, après le mot de passe : la personne est déjà identifiée. Texte pour un administrateur, un responsable, un vendeur ou un observateur (M20, M25).
+Point 2 de D6-2fa-plus-de-code-responsable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 3 de D6-2fa-plus-de-code-responsable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · attente (application)
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+D7-2fa-attente-application · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de D7-2fa-attente-application
+[CHAMP oui] Oui
+[CHAMP non] Non
+N2 · écran D7 sur la mise en page de D1 (M27). Le champ et « Vérifier » sont inactifs ; le décompte tourne dans le navigateur, sans appel au serveur ; « Utiliser un code de secours » et « Annuler la connexion » restent actifs. 2 minutes après 5 essais, doublées à chaque série.
+Point 2 de D7-2fa-attente-application
+[CHAMP oui] Oui
+[CHAMP non] Non
+Double authentification · attente (code de secours)
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+D7-2fa-attente-secours · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de D7-2fa-attente-secours
+[CHAMP oui] Oui
+[CHAMP non] Non
+N2 · écran D7 sur la mise en page de D3 (code de secours) : même alerte, même décompte (M27).
+Point 2 de D7-2fa-attente-secours
+[CHAMP oui] Oui
+[CHAMP non] Non
+Confirmez avec la double authentification
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N14-confirmer-double-authentification · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N14-confirmer-double-authentification
+[CHAMP oui] Oui
+[CHAMP non] Non
+N14 · fenêtre commune, dessinée ici sur le profil. Elle sert aux gestes qui exigent la double authentification, même sur un appareil de confiance : accord sur une déclaration de TVA, lien avec un cabinet, signature, gestion de la double authentification ( deux_facteurs.verifier_pour_geste ).
+Point 2 de N14-confirmer-double-authentification
+[CHAMP oui] Oui
+[CHAMP non] Non
+Confirmez avec la double authentification · attente
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N14-confirmer-double-authentification-attente · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N14-confirmer-double-authentification-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+N14 · fenêtre commune, dessinée ici sur le profil. Elle sert aux gestes qui exigent la double authentification, même sur un appareil de confiance : accord sur une déclaration de TVA, lien avec un cabinet, signature, gestion de la double authentification ( deux_facteurs.verifier_pour_geste ).
+Point 2 de N14-confirmer-double-authentification-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Confirmez avec la double authentification · code refusé
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N14-confirmer-double-authentification-refus · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N14-confirmer-double-authentification-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+N14 · fenêtre commune, dessinée ici sur le profil. Elle sert aux gestes qui exigent la double authentification, même sur un appareil de confiance : accord sur une déclaration de TVA, lien avec un cabinet, signature, gestion de la double authentification ( deux_facteurs.verifier_pour_geste ).
+Point 2 de N14-confirmer-double-authentification-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+Mot de passe
+Mot de passe oublié · lien envoyé (v2)
+Ajout
+Une phrase dit que le nouveau lien remplace le précédent.
+Accepté · M1-lien-envoye
+Proposé · M1-lien-envoye-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Une phrase dit que le nouveau lien remplace le précédent.
+Point 1 de M1-lien-envoye-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+M13 (complément de R9) · « redemandez un lien » dit que le lien précédent cesse de valoir.
+Point 2 de M1-lien-envoye-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Mot de passe oublié · la demande (v2)
+Ajout Q7 · choix a
+L'anti-robot et le lien « Aide et contact » s'ajoutent.
+Accepté · M1-mot-de-passe-oublie
+Proposé · M1-mot-de-passe-oublie-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'anti-robot et le lien « Aide et contact » s'ajoutent.
+Point 1 de M1-mot-de-passe-oublie-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q7 , choix par défaut a : test anti-robot calculé par le navigateur sur « Mot de passe oublié » (M22). La réponse reste la même quelle que soit l'adresse.
+Point 2 de M1-mot-de-passe-oublie-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+M25 · « il s'adresse à l'éditeur » devient un lien vers « Aide et contact » (N13).
+Point 3 de M1-mot-de-passe-oublie-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Mot de passe enregistré · expert-comptable après un accès redonné
+Ajout
+Variante de l'écran enregistré pour l'expert-comptable après un accès redonné : « Le propriétaire de la société en est prévenu. » reste.
+Accepté · M2-mot-de-passe-enregistre
+Proposé · M2-mot-de-passe-enregistre-expert-comptable
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Variante de l'écran enregistré pour l'expert-comptable après un accès redonné : « Le propriétaire de la société en est prévenu. » reste.
+Point 1 de M2-mot-de-passe-enregistre-expert-comptable
+[CHAMP oui] Oui
+[CHAMP non] Non
+E6 · pour le lien d'un expert-comptable après un accès redonné, la phrase « Le propriétaire de la société en est prévenu. » reste (C11).
+Point 2 de M2-mot-de-passe-enregistre-expert-comptable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Mot de passe oublié · mot de passe enregistré (v2)
+Correction proposée
+La phrase « Le propriétaire est prévenu du changement » est retirée quand le propriétaire renouvelle lui-même son mot de passe.
+Accepté · M2-mot-de-passe-enregistre
+Proposé · M2-mot-de-passe-enregistre-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Correction proposée · La phrase « Le propriétaire est prévenu du changement » est retirée quand le propriétaire renouvelle lui-même son mot de passe.
+Point 1 de M2-mot-de-passe-enregistre-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E6 · le propriétaire qui renouvelle lui-même son mot de passe n'est pas « prévenu » (C11) : la phrase est retirée.
+Point 2 de M2-mot-de-passe-enregistre-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Mot de passe oublié · mot de passe refusé (v2)
+Ajout Q6 · choix a
+Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+Accepté · M2-nouveau-mot-de-passe-refus
+Proposé · M2-nouveau-mot-de-passe-refus-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+Point 1 de M2-nouveau-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E5 · lignes et refus d'E1 et d'E2.
+Point 2 de M2-nouveau-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : deux voies ; les nouveaux refus (trois sortes, trop courant) sont montrés sur « A3-mot-de-passe-refus-v2 ».
+Point 3 de M2-nouveau-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Mot de passe oublié · choisir un nouveau mot de passe (v2)
+Ajout Q6 · choix a
+Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+Accepté · M2-nouveau-mot-de-passe
+Proposé · M2-nouveau-mot-de-passe-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+Point 1 de M2-nouveau-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E5 · lignes et refus d'E1 et d'E2 : trois sortes, pas un mot de passe courant (M10, M32).
+Point 2 de M2-nouveau-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : deux voies.
+Point 3 de M2-nouveau-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Mot de passe · le lien de l'expert-comptable (v2)
+Ajout Q6 · choix a
+Les règles à deux voies et l'information PC0c s'ajoutent.
+Accepté · M3-expert-comptable-lien
+Proposé · M3-expert-comptable-lien-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Les règles à deux voies et l'information PC0c s'ajoutent.
+Point 1 de M3-expert-comptable-lien-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E7 · règles du mot de passe ; information courte PC0c, car le nom et l'adresse viennent du propriétaire (M2, R10, art. 14).
+Point 2 de M3-expert-comptable-lien-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : deux voies.
+Point 3 de M3-expert-comptable-lien-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Premier mot de passe · refus : l'identifiant (v2)
+Ajout Q6 · choix a
+Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+Accepté · M4-mot-de-passe-refus
+Proposé · M4-mot-de-passe-refus-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+Point 1 de M4-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E8 · lignes des règles (la règle « ni votre identifiant » en rouge) ; information courte PC0d.
+Point 2 de M4-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : deux voies.
+Point 3 de M4-mot-de-passe-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Premier mot de passe · un membre doit choisir le sien (v2)
+Ajout Q6 · choix a
+Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+Accepté · M4-premier-mot-de-passe
+Proposé · M4-premier-mot-de-passe-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Les règles du mot de passe à deux voies et l'information courte s'ajoutent.
+Point 1 de M4-premier-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E8 · lignes des règles ; information courte PC0d à la première connexion d'un membre, dont le nom vient de la société (M2, R10, art. 14).
+Point 2 de M4-premier-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : deux voies.
+Point 3 de M4-premier-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Nouveau mot de passe imposé
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+M5-nouveau-mot-de-passe-impose · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de M5-nouveau-mot-de-passe-impose
+[CHAMP oui] Oui
+[CHAMP non] Non
+R14 · après une violation de données ou la découverte d'un mot de passe compromis, la personne choisit un nouveau mot de passe avant toute autre page (M9, M23). Règles à deux voies (Q6, choix a).
+Point 2 de M5-nouveau-mot-de-passe-impose
+[CHAMP oui] Oui
+[CHAMP non] Non
+Profil
+Votre profil · propriétaire (v2)
+Ajout Q1 · choix a Q10 · choix a
+L'aide du mot de passe, la carte « Vos données » et la carte des conditions acceptées s'ajoutent, et la double authentification est marquée obligatoire.
+Accepté · P1-profil-proprietaire
+Proposé · P1-profil-proprietaire-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide du mot de passe, la carte « Vos données » et la carte des conditions acceptées s'ajoutent, et la double authentification est marquée obligatoire.
+Point 1 de P1-profil-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E9 · l'aide du mot de passe ajoute « trois sortes » et « ni un mot de passe courant » (M10).
+Point 2 de P1-profil-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 3 de P1-profil-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q10 , choix par défaut a : « Télécharger mes données » dans le profil : JSON et PDF des données du compte (M33).
+Point 4 de P1-profil-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+R11 · la version des conditions acceptée et son PDF se relisent dans le profil du propriétaire (emplacement proposé : à valider).
+Point 5 de P1-profil-proprietaire-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre profil · expert-comptable (v2)
+Ajout Q10 · choix a
+L'aide du mot de passe et la carte « Vos données » s'ajoutent.
+Accepté · P10-profil-expert-comptable
+Proposé · P10-profil-expert-comptable-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide du mot de passe et la carte « Vos données » s'ajoutent.
+Point 1 de P10-profil-expert-comptable-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E9 · l'aide du mot de passe ajoute « trois sortes » et « ni un mot de passe courant » (M10).
+Point 2 de P10-profil-expert-comptable-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q10 , choix par défaut a : « Télécharger mes données » dans le profil : JSON et PDF des données du compte (M33).
+Point 3 de P10-profil-expert-comptable-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre adresse est confirmée (v2)
+Ajout Q9 · choix a
+Une phrase dit le délai de 72 heures avant un renouvellement du mot de passe à la nouvelle adresse.
+Accepté · P11-adresse-confirmee
+Proposé · P11-adresse-confirmee-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Une phrase dit le délai de 72 heures avant un renouvellement du mot de passe à la nouvelle adresse.
+Point 1 de P11-adresse-confirmee-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q9 , choix par défaut a : 72 heures après la confirmation, « Mot de passe oublié » n'envoie rien à la nouvelle adresse, avec la même réponse que d'habitude ; l'ancienne adresse est prévenue (R15, M11).
+Point 2 de P11-adresse-confirmee-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Changer d'application · réussite
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P13-profil-application-changee · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P13-profil-application-changee
+[CHAMP oui] Oui
+[CHAMP non] Non
+N3 · panneau P13, ouvert par « Changer d'application » de P7 (M21).
+Point 2 de P13-profil-application-changee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P13-profil-application-changee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Réussite : « Votre nouvelle application est réglée. Vos appareils de confiance ont été retirés et vos autres sessions fermées. »
+Point 4 de P13-profil-application-changee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Changer d'application d'authentification
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P13-profil-changer-application · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P13-profil-changer-application
+[CHAMP oui] Oui
+[CHAMP non] Non
+N3 · panneau P13, ouvert par « Changer d'application » de P7 (M21).
+Point 2 de P13-profil-changer-application
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P13-profil-changer-application
+[CHAMP oui] Oui
+[CHAMP non] Non
+Changer d'application · attente
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P13-profil-changer-application-attente · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P13-profil-changer-application-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+N3 · panneau P13, ouvert par « Changer d'application » de P7 (M21).
+Point 2 de P13-profil-changer-application-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P13-profil-changer-application-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+État d'attente de N2 : champs et bouton inactifs.
+Point 4 de P13-profil-changer-application-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Changer d'application · code refusé
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P13-profil-changer-application-code-refuse · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P13-profil-changer-application-code-refuse
+[CHAMP oui] Oui
+[CHAMP non] Non
+N3 · panneau P13, ouvert par « Changer d'application » de P7 (M21).
+Point 2 de P13-profil-changer-application-code-refuse
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P13-profil-changer-application-code-refuse
+[CHAMP oui] Oui
+[CHAMP non] Non
+Refus du code : texte de D2.
+Point 4 de P13-profil-changer-application-code-refuse
+[CHAMP oui] Oui
+[CHAMP non] Non
+Changer d'application · mot de passe refusé
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P13-profil-changer-application-mot-de-passe-refuse · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P13-profil-changer-application-mot-de-passe-refuse
+[CHAMP oui] Oui
+[CHAMP non] Non
+N3 · panneau P13, ouvert par « Changer d'application » de P7 (M21).
+Point 2 de P13-profil-changer-application-mot-de-passe-refuse
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P13-profil-changer-application-mot-de-passe-refuse
+[CHAMP oui] Oui
+[CHAMP non] Non
+Refus : « Le mot de passe est incorrect. »
+Point 4 de P13-profil-changer-application-mot-de-passe-refuse
+[CHAMP oui] Oui
+[CHAMP non] Non
+Nouveaux codes de secours · étape 1
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P14-profil-nouveaux-codes-etape-1 · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P14-profil-nouveaux-codes-etape-1
+[CHAMP oui] Oui
+[CHAMP non] Non
+N4 · panneau P14, ouvert par « Générer de nouveaux codes » de P7, qui remplace « Voir mes codes de secours » (C9, M21).
+Point 2 de P14-profil-nouveaux-codes-etape-1
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P14-profil-nouveaux-codes-etape-1
+[CHAMP oui] Oui
+[CHAMP non] Non
+Étape 1 : mot de passe actuel et code de l'application ; « Générer de nouveaux codes » ( codes_de_secours.regenerer ).
+Point 4 de P14-profil-nouveaux-codes-etape-1
+[CHAMP oui] Oui
+[CHAMP non] Non
+Nouveaux codes de secours · étape 2
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P14-profil-nouveaux-codes-etape-2 · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P14-profil-nouveaux-codes-etape-2
+[CHAMP oui] Oui
+[CHAMP non] Non
+N4 · panneau P14, ouvert par « Générer de nouveaux codes » de P7, qui remplace « Voir mes codes de secours » (C9, M21).
+Point 2 de P14-profil-nouveaux-codes-etape-2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P14-profil-nouveaux-codes-etape-2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Étape 2 : écran de P6 ; « Terminer » inactif tant que la case n'est pas cochée.
+Point 4 de P14-profil-nouveaux-codes-etape-2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Nouveaux codes de secours · codes gardés
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P14-profil-nouveaux-codes-etape-2-gardes · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P14-profil-nouveaux-codes-etape-2-gardes
+[CHAMP oui] Oui
+[CHAMP non] Non
+N4 · panneau P14, ouvert par « Générer de nouveaux codes » de P7, qui remplace « Voir mes codes de secours » (C9, M21).
+Point 2 de P14-profil-nouveaux-codes-etape-2-gardes
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P14-profil-nouveaux-codes-etape-2-gardes
+[CHAMP oui] Oui
+[CHAMP non] Non
+Case cochée : « Terminer » devient actif.
+Point 4 de P14-profil-nouveaux-codes-etape-2-gardes
+[CHAMP oui] Oui
+[CHAMP non] Non
+Nouveaux codes de secours · mot de passe refusé
+Nouvel écran Q2 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P14-profil-nouveaux-codes-refus · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P14-profil-nouveaux-codes-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+N4 · panneau P14, ouvert par « Générer de nouveaux codes » de P7, qui remplace « Voir mes codes de secours » (C9, M21).
+Point 2 de P14-profil-nouveaux-codes-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P14-profil-nouveaux-codes-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+Refus : « Le mot de passe est incorrect. »
+Point 4 de P14-profil-nouveaux-codes-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vos appareils et connexions
+Nouvel écran Q3 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P15-profil-appareils-connexions · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P15-profil-appareils-connexions
+[CHAMP oui] Oui
+[CHAMP non] Non
+N5 · section « Vos appareils et connexions » du profil, sous « Appareils de confiance » (M16, M17).
+Point 2 de P15-profil-appareils-connexions
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q3 , choix par défaut a : une section « Vos appareils et connexions » dans le profil : sessions ouvertes, 20 dernières connexions (M16, M17).
+Point 3 de P15-profil-appareils-connexions
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vos appareils et connexions · aucun autre appareil
+Nouvel écran Q3 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P15-profil-appareils-connexions-vide · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P15-profil-appareils-connexions-vide
+[CHAMP oui] Oui
+[CHAMP non] Non
+N5 · section « Vos appareils et connexions » du profil, sous « Appareils de confiance » (M16, M17).
+Point 2 de P15-profil-appareils-connexions-vide
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q3 , choix par défaut a : une section « Vos appareils et connexions » dans le profil : sessions ouvertes, 20 dernières connexions (M16, M17).
+Point 3 de P15-profil-appareils-connexions-vide
+[CHAMP oui] Oui
+[CHAMP non] Non
+État vide : « Aucun autre appareil n'est connecté. »
+Point 4 de P15-profil-appareils-connexions-vide
+[CHAMP oui] Oui
+[CHAMP non] Non
+Déconnecter tous les autres appareils
+Nouvel écran Q3 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P15-profil-deconnecter-tous · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P15-profil-deconnecter-tous
+[CHAMP oui] Oui
+[CHAMP non] Non
+N5 · section « Vos appareils et connexions » du profil, sous « Appareils de confiance » (M16, M17).
+Point 2 de P15-profil-deconnecter-tous
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q3 , choix par défaut a : une section « Vos appareils et connexions » dans le profil : sessions ouvertes, 20 dernières connexions (M16, M17).
+Point 3 de P15-profil-deconnecter-tous
+[CHAMP oui] Oui
+[CHAMP non] Non
+« Confirmez avec votre mot de passe » avec « Annuler » et « Déconnecter » ( sessions.fermer_les_autres ).
+Point 4 de P15-profil-deconnecter-tous
+[CHAMP oui] Oui
+[CHAMP non] Non
+Déconnecter tous les autres appareils · refus
+Nouvel écran Q3 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P15-profil-deconnecter-tous-refus · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P15-profil-deconnecter-tous-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+N5 · section « Vos appareils et connexions » du profil, sous « Appareils de confiance » (M16, M17).
+Point 2 de P15-profil-deconnecter-tous-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q3 , choix par défaut a : une section « Vos appareils et connexions » dans le profil : sessions ouvertes, 20 dernières connexions (M16, M17).
+Point 3 de P15-profil-deconnecter-tous-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+Refus : « Le mot de passe est incorrect. »
+Point 4 de P15-profil-deconnecter-tous-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+Télécharger mes données
+Nouvel écran Q10 · choix a
+Écran ou e-mail nouveau de la partie 2.
+P16-profil-telecharger-mes-donnees · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de P16-profil-telecharger-mes-donnees
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q10 , choix par défaut a : « Télécharger mes données » dans le profil : JSON et PDF des données du compte (M33).
+Point 2 de P16-profil-telecharger-mes-donnees
+[CHAMP oui] Oui
+[CHAMP non] Non
+Geste : « Télécharger » prépare le fichier (M26) ; les données de la société restent au module 11.
+Point 3 de P16-profil-telecharger-mes-donnees
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre profil · adresse en attente (v2)
+Ajout
+Une phrase dit que le nouveau lien remplace le précédent.
+Accepté · P2-profil-adresse-en-attente
+Proposé · P2-profil-adresse-en-attente-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Une phrase dit que le nouveau lien remplace le précédent.
+Point 1 de P2-profil-adresse-en-attente-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+M13 · « Renvoyer le lien » dit que le lien précédent ne vaut plus.
+Point 2 de P2-profil-adresse-en-attente-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre profil · changer le mot de passe (v2)
+Correction proposée Q6 · choix a
+La phrase « le propriétaire est prévenu du changement » contredit la règle pour le propriétaire lui-même ; l'aide et les lignes du mot de passe suivent les nouvelles règles.
+Accepté · P4-profil-mot-de-passe
+Proposé · P4-profil-mot-de-passe-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Correction proposée · La phrase « le propriétaire est prévenu du changement » contredit la règle pour le propriétaire lui-même ; l'aide et les lignes du mot de passe suivent les nouvelles règles.
+Point 1 de P4-profil-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E10 · lignes des règles ; dans le profil du propriétaire, « Vos autres sessions se ferment à l'enregistrement. » (le propriétaire n'a pas à être prévenu de son propre changement).
+Point 2 de P4-profil-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : deux voies.
+Point 3 de P4-profil-mot-de-passe-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre profil · mettre en service la double authentification (v2)
+Ajout Q2 · choix a
+Le mot de passe actuel et l'information courte PC0e s'ajoutent.
+Accepté · P5-profil-2fa-activer
+Proposé · P5-profil-2fa-activer-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Le mot de passe actuel et l'information courte PC0e s'ajoutent.
+Point 1 de P5-profil-2fa-activer-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E11 · « Mot de passe actuel » avant le premier code ; information courte PC0e (M12, R10).
+Point 2 de P5-profil-2fa-activer-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P5-profil-2fa-activer-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vos codes de secours · responsable (v2)
+Ajout Q1 · choix a
+Variante dessinée pour un responsable : aide selon le rôle ou code de l'application demandé.
+Accepté · P6-profil-codes-de-secours
+Proposé · P6-profil-codes-de-secours-autre-compte
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Variante dessinée pour un responsable : aide selon le rôle ou code de l'application demandé.
+Point 1 de P6-profil-codes-de-secours-autre-compte
+[CHAMP oui] Oui
+[CHAMP non] Non
+E15 · pour les autres comptes : « Sans application ni code, demandez à qui gère votre compte de vous redonner l'accès. » (C17). La double authentification reste facultative pour un responsable (Q1).
+Point 2 de P6-profil-codes-de-secours-autre-compte
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 3 de P6-profil-codes-de-secours-autre-compte
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vos codes de secours · propriétaire (v2)
+Ajout Q1 · choix a
+Aide selon le rôle (propriétaire) et bouton « Générer de nouveaux codes » ; le reste est inchangé.
+Accepté · P6-profil-codes-de-secours
+Proposé · P6-profil-codes-de-secours-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Aide selon le rôle (propriétaire) et bouton « Générer de nouveaux codes » ; le reste est inchangé.
+Point 1 de P6-profil-codes-de-secours-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E15 · pour le propriétaire : « Sans application ni code, l'accès se retrouve par la procédure de récupération de l'éditeur. » ; le bouton du bloc devient « Générer de nouveaux codes » (C9, C17).
+Point 2 de P6-profil-codes-de-secours-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 3 de P6-profil-codes-de-secours-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre profil · double authentification en service (v2)
+Ajout Q1 · choix a
+« Générer de nouveaux codes », « Changer d'application » et, quand il reste 3 codes, un avertissement s'ajoutent.
+Accepté · P7-profil-2fa-en-service
+Proposé · P7-profil-2fa-en-service-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · « Générer de nouveaux codes », « Changer d'application » et, quand il reste 3 codes, un avertissement s'ajoutent.
+Point 1 de P7-profil-2fa-en-service-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E16 · « Voir mes codes de secours » devient « Générer de nouveaux codes » ; « Changer d'application » s'ajoute (C9).
+Point 2 de P7-profil-2fa-en-service-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 3 de P7-profil-2fa-en-service-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre profil · il reste trois codes de secours
+Ajout
+« Générer de nouveaux codes », « Changer d'application » et, quand il reste 3 codes, un avertissement s'ajoutent.
+Accepté · P7-profil-2fa-en-service
+Proposé · P7-profil-2fa-peu-de-codes
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · « Générer de nouveaux codes », « Changer d'application » et, quand il reste 3 codes, un avertissement s'ajoutent.
+Point 1 de P7-profil-2fa-peu-de-codes
+[CHAMP oui] Oui
+[CHAMP non] Non
+E16 , N4 · quand il reste 3 codes ou moins : « Il vous reste 3 codes de secours : générez-en de nouveaux. » (M21).
+Point 2 de P7-profil-2fa-peu-de-codes
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre profil · désactiver la double authentification (v2)
+Ajout Q1 · choix a Q2 · choix a
+Variante dessinée pour un responsable : aide selon le rôle ou code de l'application demandé.
+Accepté · P8-profil-2fa-desactiver
+Proposé · P8-profil-2fa-desactiver-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Variante dessinée pour un responsable : aide selon le rôle ou code de l'application demandé.
+Point 1 de P8-profil-2fa-desactiver-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E17 · « Code de votre application ou code de secours » sous « Mot de passe actuel » (Q2). Dessiné pour un responsable : la section est cachée pour le propriétaire et les administrateurs (Q1).
+Point 2 de P8-profil-2fa-desactiver-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q2 , choix par défaut a : gérer la double authentification demande le mot de passe actuel et un code de l'application (ou un code de secours).
+Point 3 de P8-profil-2fa-desactiver-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 4 de P8-profil-2fa-desactiver-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Votre profil · membre (v2)
+Ajout Q10 · choix a
+L'aide du mot de passe et la carte « Vos données » s'ajoutent.
+Accepté · P9-profil-membre
+Proposé · P9-profil-membre-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · L'aide du mot de passe et la carte « Vos données » s'ajoutent.
+Point 1 de P9-profil-membre-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E9 · l'aide du mot de passe ajoute « trois sortes » et « ni un mot de passe courant » (M10).
+Point 2 de P9-profil-membre-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q10 , choix par défaut a : « Télécharger mes données » dans le profil : JSON et PDF des données du compte (M33).
+Point 3 de P9-profil-membre-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Transmission de la propriété
+Transmettre la propriété · refus (v2)
+Correction proposée
+« collaborateur actif » devient « membre du cabinet actif », mot de la règle des cabinets.
+Accepté · T8-transmission-proposer-refus
+Proposé · T8-transmission-proposer-refus-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Correction proposée · « collaborateur actif » devient « membre du cabinet actif », mot de la règle des cabinets.
+Point 1 de T8-transmission-proposer-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+E20 · « collaborateur » devient « membre du cabinet » (C13).
+Point 2 de T8-transmission-proposer-refus-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Transmission de la propriété · en attente (v2)
+Ajout
+Une phrase dit que le nouveau lien remplace le précédent.
+Accepté · T9-transmission-en-attente
+Proposé · T9-transmission-en-attente-v2
+Voir à 390 px, en clair et en sombre
+Accepté · 390 px
+Proposé · 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Ajout · Une phrase dit que le nouveau lien remplace le précédent.
+Point 1 de T9-transmission-en-attente-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+M13 · le renvoi d'un lien remplace le précédent.
+Point 2 de T9-transmission-en-attente-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Pages publiques et courrier
+Politique de confidentialité
+Nouvel écran Q1 · choix a Q3 · choix a Q4 · choix a Q6 · choix a Q10 · choix a
+Écran ou e-mail nouveau de la partie 2.
+N10-politique-de-confidentialite · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N10-politique-de-confidentialite
+[CHAMP oui] Oui
+[CHAMP non] Non
+N10 · page « Politique de confidentialité » (PC1 à PC18, M1, M3, M6, M14, R10). Le tableau de PC4 devient des cartes sur un téléphone ; les autres sections se déplient.
+Point 2 de N10-politique-de-confidentialite
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+Point 3 de N10-politique-de-confidentialite
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q3 , choix par défaut a : PC14 et PC15 sont écrits (appareils et connexions, alertes).
+Point 4 de N10-politique-de-confidentialite
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q4 , choix par défaut a : alertes de sécurité par e-mail.
+Point 5 de N10-politique-de-confidentialite
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q6 , choix par défaut a : deux voies.
+Point 6 de N10-politique-de-confidentialite
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q10 , choix par défaut a : « Télécharger mes données ».
+Point 7 de N10-politique-de-confidentialite
+[CHAMP oui] Oui
+[CHAMP non] Non
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans cahier/9 ). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+Point 8 de N10-politique-de-confidentialite
+[CHAMP oui] Oui
+[CHAMP non] Non
+Conditions générales d'utilisation
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N11-conditions-generales · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N11-conditions-generales
+[CHAMP oui] Oui
+[CHAMP non] Non
+N11 · page « Conditions générales d'utilisation » : « Télécharger (PDF) », « Versions précédentes », la liste des versions avec leur date et leur PDF (CG1 à CG13, M5, M15, M30, R11).
+Point 2 de N11-conditions-generales
+[CHAMP oui] Oui
+[CHAMP non] Non
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans cahier/9 ). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+Point 3 de N11-conditions-generales
+[CHAMP oui] Oui
+[CHAMP non] Non
+Cookies et traceurs
+Nouvel écran Q5 · choix a
+Écran ou e-mail nouveau de la partie 2.
+N12-cookies-et-traceurs · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N12-cookies-et-traceurs
+[CHAMP oui] Oui
+[CHAMP non] Non
+N12 · page « Cookies et traceurs » : le tableau des témoins (nom, à quoi il sert, durée, posé quand) (CT0 à CT6, M7, R13).
+Point 2 de N12-cookies-et-traceurs
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q5 , choix par défaut a : CT1 : 2 heures d'inactivité, 12 heures au plus ; CT3 : 30 jours.
+Point 3 de N12-cookies-et-traceurs
+[CHAMP oui] Oui
+[CHAMP non] Non
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans cahier/9 ). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+Point 4 de N12-cookies-et-traceurs
+[CHAMP oui] Oui
+[CHAMP non] Non
+Aide et contact
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N13-aide-et-contact · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N13-aide-et-contact
+[CHAMP oui] Oui
+[CHAMP non] Non
+N13 · page « Aide et contact », sans formulaire donc sans table : adresse e-mail et adresse postale de l'éditeur, les cas les plus fréquents en une phrase (M25, M31).
+Point 2 de N13-aide-et-contact
+[CHAMP oui] Oui
+[CHAMP non] Non
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans cahier/9 ). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+Point 3 de N13-aide-et-contact
+[CHAMP oui] Oui
+[CHAMP non] Non
+Aide et contact · récupération de l'accès
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N13-aide-et-contact-recuperation · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N13-aide-et-contact-recuperation
+[CHAMP oui] Oui
+[CHAMP non] Non
+N1 , N13 · ouverte depuis « Écrire à l'éditeur » de D6, avec l'objet « Récupération de l'accès du propriétaire » (affichage seul).
+Point 2 de N13-aide-et-contact-recuperation
+[CHAMP oui] Oui
+[CHAMP non] Non
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans cahier/9 ). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+Point 3 de N13-aide-et-contact-recuperation
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le courrier recommandé
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N8-courrier-recommande · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N8-courrier-recommande
+[CHAMP oui] Oui
+[CHAMP non] Non
+N8 · le courrier recommandé, document PDF de format A4 : identité de l'éditeur (partie 9), destinataire, objet, texte, encadré du code et du QR code, information de l'article 14 en bas (PC17, M29, M1, R10).
+Point 2 de N8-courrier-recommande
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le code se lit au format XXXX-XXXX-XXXX ; il est fictif.
+Point 3 de N8-courrier-recommande
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le courrier recommandé · récupération de l'accès
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N8-courrier-recommande-recuperation · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N8-courrier-recommande-recuperation
+[CHAMP oui] Oui
+[CHAMP non] Non
+N8 (variante K6) · pour une procédure de l'éditeur, l'objet et le texte changent : « Récupération de l'accès du propriétaire ».
+Point 2 de N8-courrier-recommande-recuperation
+[CHAMP oui] Oui
+[CHAMP non] Non
+Mentions légales
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+N9-mentions-legales · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de N9-mentions-legales
+[CHAMP oui] Oui
+[CHAMP non] Non
+N9 · page « Mentions légales » (ML1 à ML6, M8, M31, R13).
+Point 2 de N9-mentions-legales
+[CHAMP oui] Oui
+[CHAMP non] Non
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans cahier/9 ). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+Point 3 de N9-mentions-legales
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mails
+E-mail · lien d'inscription
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM01-lien-inscription · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM01-lien-inscription
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 1 · lien d'inscription, valable 24 heures.
+Point 2 de EM01-lien-inscription
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM01-lien-inscription
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · accusé de réception
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM02-accuse-de-reception · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM02-accuse-de-reception
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 2 · accusé de réception après la création de la société : société créée, courrier parti, lien de la page « Vérification », PDF des conditions acceptées joint (Code civil, art. 1127-2, R6, R11).
+Point 2 de EM02-accuse-de-reception
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM02-accuse-de-reception
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · nouvelle adresse (à la nouvelle)
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM03-nouvelle-adresse · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM03-nouvelle-adresse
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 3 · à la nouvelle adresse, le lien de 24 heures.
+Point 2 de EM03-nouvelle-adresse
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM03-nouvelle-adresse
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · nouvelle adresse (à l'ancienne)
+Nouvel écran Q9 · choix a
+Écran ou e-mail nouveau de la partie 2.
+EM03b-ancienne-adresse · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM03b-ancienne-adresse
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 3 · à l'ancienne adresse, l'avis avec « Ce n'est pas vous ? » (R15) et le délai de 72 heures de Q9.
+Point 2 de EM03b-ancienne-adresse
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM03b-ancienne-adresse
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q9 , choix par défaut a : 72 heures.
+Point 4 de EM03b-ancienne-adresse
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · mot de passe oublié
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM04-mot-de-passe-oublie · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM04-mot-de-passe-oublie
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 4 · mot de passe oublié, valable 60 minutes.
+Point 2 de EM04-mot-de-passe-oublie
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM04-mot-de-passe-oublie
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · lien de l'expert-comptable
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM05-lien-expert-comptable · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM05-lien-expert-comptable
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 5 · lien de l'expert-comptable (7 jours), avec l'information courte PC0c.
+Point 2 de EM05-lien-expert-comptable
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM05-lien-expert-comptable
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · transmission, la proposition
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM06-transmission-proposition · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM06-transmission-proposition
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 6 · transmission de la propriété : la proposition (24 heures).
+Point 2 de EM06-transmission-proposition
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM06-transmission-proposition
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · transmission, le refus
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM06b-transmission-refus · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM06b-transmission-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 6 · transmission : au propriétaire, le refus.
+Point 2 de EM06b-transmission-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM06b-transmission-refus
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · transmission, l'acceptation
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM06c-transmission-acceptation · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM06c-transmission-acceptation
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 6 · transmission : au propriétaire, l'acceptation.
+Point 2 de EM06c-transmission-acceptation
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM06c-transmission-acceptation
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · clôture de l'inscription
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM07-inscription-close · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM07-inscription-close
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 7 · clôture de l'inscription, sans l'identifiant.
+Point 2 de EM07-inscription-close
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM07-inscription-close
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · première connexion d'un compte
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM08-premiere-connexion-compte · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM08-premiere-connexion-compte
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 8 · première connexion d'un compte, au propriétaire.
+Point 2 de EM08-premiere-connexion-compte
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM08-premiere-connexion-compte
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · accès redonné
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM09-acces-redonne · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM09-acces-redonne
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 9 · accès redonné, au propriétaire.
+Point 2 de EM09-acces-redonne
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM09-acces-redonne
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · premier mot de passe choisi ensuite
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM09b-premier-mot-de-passe-choisi · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM09b-premier-mot-de-passe-choisi
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail 9 · premier mot de passe choisi après un accès redonné, au propriétaire.
+Point 2 de EM09b-premier-mot-de-passe-choisi
+[CHAMP oui] Oui
+[CHAMP non] Non
+L'e-mail part sans l'identifiant de connexion, avec le pied « PILIQI · [éditeur] · Politique de confidentialité ».
+Point 3 de EM09b-premier-mot-de-passe-choisi
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · alerte, appareil jamais vu
+Nouvel écran Q4 · choix a
+Écran ou e-mail nouveau de la partie 2.
+EM10-alerte-appareil-jamais-vu · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM10-alerte-appareil-jamais-vu
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q4 , choix par défaut a : alertes de sécurité par e-mail, six messages (M18) : appareil jamais vu, mot de passe changé, double authentification désactivée ou remise à zéro, nouveaux codes, seuil d'échecs au propriétaire. Celui-ci : appareil jamais vu.
+Point 2 de EM10-alerte-appareil-jamais-vu
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · alerte, mot de passe changé
+Nouvel écran Q4 · choix a
+Écran ou e-mail nouveau de la partie 2.
+EM10b-alerte-mot-de-passe-change · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM10b-alerte-mot-de-passe-change
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q4 , choix par défaut a : alertes de sécurité par e-mail, six messages (M18) : appareil jamais vu, mot de passe changé, double authentification désactivée ou remise à zéro, nouveaux codes, seuil d'échecs au propriétaire. Celui-ci : mot de passe changé.
+Point 2 de EM10b-alerte-mot-de-passe-change
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · alerte, double authentification
+Nouvel écran Q4 · choix a
+Écran ou e-mail nouveau de la partie 2.
+EM10c-alerte-double-authentification · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM10c-alerte-double-authentification
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q4 , choix par défaut a : alertes de sécurité par e-mail, six messages (M18) : appareil jamais vu, mot de passe changé, double authentification désactivée ou remise à zéro, nouveaux codes, seuil d'échecs au propriétaire. Celui-ci : double authentification désactivée ou remise à zéro.
+Point 2 de EM10c-alerte-double-authentification
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · alerte, nouveaux codes de secours
+Nouvel écran Q4 · choix a
+Écran ou e-mail nouveau de la partie 2.
+EM10d-alerte-nouveaux-codes · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM10d-alerte-nouveaux-codes
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q4 , choix par défaut a : alertes de sécurité par e-mail, six messages (M18) : appareil jamais vu, mot de passe changé, double authentification désactivée ou remise à zéro, nouveaux codes, seuil d'échecs au propriétaire. Celui-ci : nouveaux codes de secours.
+Point 2 de EM10d-alerte-nouveaux-codes
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · alerte, essais manqués
+Nouvel écran Q4 · choix a
+Écran ou e-mail nouveau de la partie 2.
+EM10e-alerte-echecs-proprietaire · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM10e-alerte-echecs-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q4 , choix par défaut a : alertes de sécurité par e-mail, six messages (M18) : appareil jamais vu, mot de passe changé, double authentification désactivée ou remise à zéro, nouveaux codes, seuil d'échecs au propriétaire. Celui-ci : seuil d'échecs, au propriétaire.
+Point 2 de EM10e-alerte-echecs-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+E-mail · violation de données
+Nouvel écran
+Écran ou e-mail nouveau de la partie 2.
+EM11-violation-de-donnees · 1280 px
+390 px
+Voir en clair et en sombre
+Clair 1280
+Sombre 1280
+Clair 390
+Sombre 390
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Point 1 de EM11-violation-de-donnees
+[CHAMP oui] Oui
+[CHAMP non] Non
+R14 · information de la personne en cas de violation à risque élevé (RGPD, art. 34). Le texte des faits reste à écrire par l'éditeur ; le reste est dessiné.
+Point 2 de EM11-violation-de-donnees
+[CHAMP oui] Oui
+[CHAMP non] Non
+Profil · appareil de confiance retiré
+Nouveau N2b-profil-apres-retrait-appareil-confiance-ligne-di
+Profil · appareil retiré : le profil de C. Ferrand après « Retirer » : l'appareil de confiance n'est plus dans la liste, qui dit que le code se demandera à la prochaine connexion Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conditions générales · aperçu du PDF
+Nouveau N24.9-apercu-pdf-conditions-generales-version-03-12-20
+Aperçu du PDF · conditions générales : le PDF de la version du 03/12/2027 des conditions générales, lu dans une fenêtre ouverte par « Télécharger (PDF) » de l'écran « Les conditions générales changent » : le texte, la version et sa date Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · un appareil déconnecté
+Nouveau N2b-liste-appareils-connectes-apres-deconnexion-seul
+Appareils connectés · un appareil déconnecté : la liste « Connectés maintenant » du profil de C. Ferrand après « Déconnecter » sur le téléphone : il n'y est plus, les autres appareils restent connectés Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conditions générales · version acceptée (PDF)
+Nouveau N24.9-apercu-pdf-version-acceptee-conditions-generales
+Aperçu du PDF · conditions générales : le PDF de la version du 01/09/2027, celle que la société a acceptée le 12/10/2027, lu dans une fenêtre ouverte par « Version acceptée (PDF) » : le texte, la version et sa date Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Double authentification · code de secours
+Nouveau N2b-confirmation-code-secours-place-code-application
+Confirmation par un code de secours : la fenêtre « Confirmez avec la double authentification » avec un code de secours à la place du code de l'application : un champ pour le code, et le retour au code de l'application Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conditions générales · aperçu d'une version
+Nouveau N2b-apercu-pdf-version-conditions-generales
+Aperçu du PDF · conditions générales : le PDF d'une version précédente des conditions générales, celle du 15/03/2027, lu dans une fenêtre ouverte par « PDF » de la liste des versions : le texte, la version et sa date Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Double authentification · code confirmé
+Nouveau N2b-resultat-geste-confirme-code-double-authentifica
+Code confirmé : le profil de C. Ferrand après « Confirmer » dans la fenêtre de la double authentification : la fenêtre se ferme et le geste demandé est fait ; ce que ce geste change dépend de lui Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · télécharger mes données (expert-comptable)
+Nouveau N2b-fenetre-telecharger-mes-donnees-expert-comptable
+Télécharger mes données · expert-comptable : la fenêtre ouverte par « Télécharger mes données » du profil de S. Marchetti, expert-comptable de la société : les formats JSON et PDF, le mot de passe actuel Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · données prêtes (expert-comptable)
+Nouveau N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres
+Mes données prêtes · expert-comptable : le profil de S. Marchetti après « Télécharger » : la fenêtre est fermée et le fichier des données du compte, en JSON et en PDF, est prêt Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · ajouter un véhicule
+Nouveau N2b-fenetre-ajouter-vehicule-profil-type-puissance-i
+Ajouter un véhicule : la fenêtre ouverte par « Ajouter un véhicule » de « Mes véhicules » du profil de C. Ferrand : le type, la puissance administrative, « 100 % électrique » ou non, l'immatriculation et la carte grise Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Profil · véhicule ajouté
+Nouveau N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres
+Véhicule ajouté : « Mes véhicules » du profil de C. Ferrand après « Ajouter le véhicule » : la fiche du véhicule avec son type, sa puissance, son immatriculation et sa carte grise Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

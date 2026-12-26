@@ -1,0 +1,31 @@
+X1-inscription-close-telecharger-mes-donnees ok
+X1-inscription-close-menu-du-compte 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:219>210
+    [dark 1280] texte coupé ? SMALL:219>210
+N17.10-impots-et-taxes-depot-note-expert-comptable-declare ok
+N17.12-charge-validee-collaboratrice ok
+F17.7-F16.17-controles-ecart-du-rapprochement ok
+F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles ok
+R14.1-fenetre-encaissements-carte-troc-nantes ok
+R14.1-fenetre-reglement-du-deposant ok
+N14.2-tva-ca3-notee-vue-expert-comptable-declare ok
+E14.1-menu-du-compte-expert-comptable-declare 4 alerte(s)
+    [light 390] texte coupé ? THEAD:153>1
+    [light 390] élément hors de l'écran : TABLE | THEAD | TR
+    [dark 390] texte coupé ? THEAD:153>1
+    [dark 390] élément hors de l'écran : TABLE | THEAD | TR
+E14.1-fenetre-ajouter-une-charge-expert-comptable-declare 6 alerte(s)
+    [light 1280] texte coupé ? INPUT:200>20
+    [light 390] texte coupé ? THEAD:153>1 | INPUT:200>20
+    [light 390] élément hors de l'écran : TABLE | THEAD | TR
+    [dark 1280] texte coupé ? INPUT:200>20
+    [dark 390] texte coupé ? THEAD:153>1 | INPUT:200>20
+    [dark 390] élément hors de l'écran : TABLE | THEAD | TR
+E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres 4 alerte(s)
+    [light 390] texte coupé ? THEAD:153>1
+    [light 390] élément hors de l'écran : TABLE | THEAD | TR
+    [dark 390] texte coupé ? THEAD:153>1
+    [dark 390] élément hors de l'écran : TABLE | THEAD | TR
+N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare ok
+N13.4-comptabilite-tenue-par-le-cabinet-controles ok
+F16.17-controles-ecart-du-rapprochement ok

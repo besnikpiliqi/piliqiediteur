@@ -1,0 +1,698 @@
+{
+ "partie": "editeur/ouvertures",
+ "ecrans": [
+  {
+   "code": "EM25.1",
+   "galerie": "EM25.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.1-email-l-editeur-consulte-votre-societe-incident.html",
+     "titre": "E-mail : l’éditeur consulte votre société, incident",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/EM25.1-email-l-editeur-consulte-votre-societe.html",
+     "titre": "E-mail : l’éditeur consulte votre société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Fermer l’accès",
+     "sorte": "mène à",
+     "cible": "N25.19 · Assistance de PILIQI : fermée",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/EM25.1-email-l-editeur-consulte-votre-societe-incident.html"
+    }
+   ]
+  },
+  {
+   "code": "EM25.2",
+   "galerie": "EM25.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.2-email-l-acces-de-l-editeur-est-ferme.html",
+     "titre": "E-mail : l’accès de l’éditeur est fermé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir les pages lues",
+     "sorte": "mène à",
+     "cible": "N25.19 · Assistance de PILIQI : pages lues",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/EM25.2-email-l-acces-de-l-editeur-est-ferme.html"
+    }
+   ]
+  },
+  {
+   "code": "EM25.3",
+   "galerie": "EM25.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.3-email-un-acces-pour-repondre-a-une-autorite.html",
+     "titre": "E-mail : un accès pour répondre à une autorité",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N25.11",
+   "galerie": "N25.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.11-cadre-rouge-charges.html",
+     "titre": "Charges lues dans le cadre rouge · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-cadre-rouge-identite.html",
+     "titre": "Identité lue dans le cadre rouge · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-cadre-rouge-parametres-fiscaux.html",
+     "titre": "Paramètres fiscaux lus dans le cadre rouge · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-cadre-rouge-tva.html",
+     "titre": "TVA lue dans le cadre rouge · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-etat-demandee.html",
+     "titre": "Ouverture : demandée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-etat-expiree.html",
+     "titre": "Ouverture : échue",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-etat-ouverte.html",
+     "titre": "Ouverture : ouverte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-etat-pages-lues.html",
+     "titre": "Ouverture : pages lues",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-etat-refermee.html",
+     "titre": "Ouverture : refermée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-ouverte-cadre-rouge.html",
+     "titre": "Ouverture : lecture dans le cadre rouge",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-ouvertures-liste.html",
+     "titre": "Ouvertures : liste",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-ouvrir-un-acces-incident.html",
+     "titre": "Ouvrir un accès : incident",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-ouvrir-un-acces-requisition.html",
+     "titre": "Ouvrir un accès : réquisition",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-page-interdite.html",
+     "titre": "Ouverture : page jamais ouverte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-prendre-la-demande.html",
+     "titre": "Prendre la demande du propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.11-requisition-cachee.html",
+     "titre": "Ouverture : réquisition cachée à la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Charges",
+     "Ce qui est déjà saisi",
+     "Charges de novembre 2027",
+     "La TVA du mois",
+     "TVA du mois après le report du crédit : Novembre 2027",
+     "Identité de la société",
+     "Identité légale",
+     "Siège social",
+     "Assurance professionnelle",
+     "Paramètres fiscaux de la société",
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Cadre réservé à la correspondance",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027",
+     "Ouverture de SAS Mobile Express",
+     "Ouverture · SAS Mobile Express",
+     "Pages lues",
+     "Équipe",
+     "Ouvertures",
+     "Ouvrir un accès : incident",
+     "Ouvrir un accès",
+     "Ce que verra la société",
+     "Ouvrir un accès : réquisition",
+     "Comptabilité",
+     "Prendre la demande du propriétaire",
+     "Prendre la demande",
+     "Réquisition",
+     "Réquisition · SAS Garage Delmas",
+     "Export remis à l’autorité"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Type",
+       "Janv.",
+       "Févr.",
+       "Mars",
+       "Avr.",
+       "Mai",
+       "Juin",
+       "Juil.",
+       "Août",
+       "Sept.",
+       "Oct.",
+       "Nov.",
+       "Déc."
+      ],
+      "exemple": [
+       "Loyer",
+       "✓3",
+       "✓3",
+       "✓3",
+       "✓3",
+       "✓3",
+       "✓3",
+       "✓3",
+       "✓3",
+       "✓3",
+       "✓3",
+       "✓3",
+       "·"
+      ]
+     },
+     {
+      "colonnes": [
+       "État",
+       "Type et date",
+       "Fournisseur et n°",
+       "Établissement",
+       "TTC",
+       "TVA déductible"
+      ],
+      "exemple": [
+       "✓ValidéeValidée par le cabinet",
+       "LoyerPièce du 01/11/2027",
+       "Foncière de l’EstN° LOY-11-MTRPlateforme agréée",
+       "Montreuil · Croix-de-Chavaux",
+       "3 480,00 €",
+       "580,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "",
+       "TVA collectée",
+       "TVA déductible",
+       "TVA du mois",
+       "Crédit reporté de la période d’avant",
+       "TVA à payer",
+       "Crédit de TVA à reporter"
+      ],
+      "exemple": [
+       "Réelle",
+       "17 523,37 €",
+       "6 180,80 €",
+       "11 342,57 €",
+       "0,00 €",
+       "11 342,57 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes des ven",
+       "83 097 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes"
+      ],
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Aucun crédit (0,00 €)",
+       "Vérifié par le comptable",
+       "Saisi par Paul R. le 21/10/2027.Vérifié par Paul R. le 21/10"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Instant",
+       "Page",
+       "Objet"
+      ],
+      "exemple": [
+       "02/12/2027 14:02",
+       "TVA",
+       "3f6e5b01-1b4b-43f4-aa00-5c0a1dafc547"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Rôle",
+       "Double authentification",
+       "Dernière connexion"
+      ],
+      "exemple": [
+       "S. Haddad",
+       "Propriétaire",
+       "En service",
+       "03/12/2027 08:14"
+      ]
+     },
+     {
+      "colonnes": [
+       "Société ou établissement",
+       "Origine",
+       "Motif",
+       "État",
+       "Ouverte par",
+       "Jusqu’à"
+      ],
+      "exemple": [
+       "SAS Mobile ExpressEspace de la société",
+       "Demande du propriétaire",
+       "Aide sur la TVA du mois",
+       "Ouverte",
+       "Opérateur B",
+       "03/12/2027 18:30"
+      ]
+     },
+     {
+      "colonnes": [
+       "Fichier",
+       "Champs choisis",
+       "Période",
+       "Empreinte"
+      ],
+      "exemple": [
+       "export-2027-031.pdf",
+       "Factures émises : numéro, date, total",
+       "01/2026 à 11/2027",
+       "9f2c…d41a"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "nom": "per",
+      "choix": [
+       "Année 2027",
+       "Année 2026"
+      ]
+     },
+     {
+      "libelle": "Vue",
+      "type": "select",
+      "nom": "vue",
+      "choix": [
+       "Toutes les charges",
+       "À valider",
+       "Renvoyées au client"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "nom": "mg",
+      "choix": [
+       "Toute la société et tous les établissements",
+       "Toute la société seulement",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Mois",
+      "type": "select",
+      "choix": [
+       "Janvier 2027",
+       "Février 2027",
+       "Mars 2027",
+       "Avril 2027",
+       "Mai 2027",
+       "Juin 2027",
+       "Juillet 2027",
+       "Août 2027",
+       "Septembre 2027",
+       "Octobre 2027",
+       "Novembre 2027",
+       "Décembre 2027"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Charges validées en 2027",
+      "156 855,23 €"
+     ],
+     [
+      "TVA récupérée",
+      "28 740,80 €"
+     ],
+     [
+      "Part non récupérable",
+      "3 412,50 €"
+     ],
+     [
+      "À valider par le cabinet",
+      "5"
+     ],
+     [
+      "Renvoyées par le cabinet",
+      "1"
+     ],
+     [
+      "TVA collectée",
+      "17 523,37 €"
+     ],
+     [
+      "TVA déductible",
+      "6 180,80 €"
+     ],
+     [
+      "TVA du mois (réelle)",
+      "11 342,57 €"
+     ],
+     [
+      "TVA du mois (estimation)",
+      "11 322,73 €"
+     ]
+    ],
+    "cartes": [
+     "Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesTVA récupérée28 740,80 €Sur les charges validéesPart non récupérable3 4",
+     "TVA collectée17 523,37 €ventes nettes des avoirsTVA déductible6 180,80 €achats 3 394,00 € + charges validées 2 786,80 €TVA du mois (réelle)1",
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2",
+     "Ouverture · SAS Mobile ExpressPrendre la demandeOrigineDemande du propriétaireMotifAide sur la TVA du moisPortéeEspace de la sociétéOuverte ",
+     "Ouverture · SAS Mobile ExpressOrigineDemande du propriétaireMotifAide sur la TVA du moisPortéeEspace de la sociétéOuverte parOpérateur BDema",
+     "Ouverture · SAS Mobile ExpressVoir l’accèsFermer l’accèsOrigineDemande du propriétaireMotifAide sur la TVA du moisPortéeEspace de la société",
+     "Ouverture · SAS Mobile ExpressOrigineDemande du propriétaireMotifAide sur la TVA du moisPortéeEspace de la sociétéOuverte parOpérateur BOuve",
+     "Pages luesTrois ans de conservation : la liste suit l’ouverture ; l’objet se désigne par son uuid.InstantPageObjet02/12/2027 14:02TVA3f6e5b0",
+     "ÉquipeCompteRôleDouble authentificationDernière connexionS. HaddadPropriétaireEn service03/12/2027 08:14L. FontaineAdministrateur de tous le",
+     "Ouvrir un accèsSociétéSAS Mobile Express · 005 569 900OrigineIncidentPortéeEspace de la société (comptabilité, charges, TVA, équipe, réglage",
+     "Ouvrir un accèsSociétéSAS Mobile Express · 005 569 900OrigineRéquisition d’une autoritéPortéeEspace de la société · export limité aux champs",
+     "Prendre la demandeSociétéSAS Mobile Express · 005 569 900OrigineDemande du propriétairePortéeEspace de la société (comptabilité, charges, TV",
+     "Réquisition · SAS Garage DelmasOrigineRéquisition d’une autoritéPiècerequisition-2027-031.pdfInterdiction d’informerÉcrite par l’autorité, d",
+     "Export remis à l’autoritéUn export limité à ce que l’autorité désigne, jamais une navigation ; PDF et CSV, avec leur empreinte.FichierChamps"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "!",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Août",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Avr.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Fermer l’accès",
+     "sorte": "affiche",
+     "cible": "N25.11 · Ouverture : refermée",
+     "partie_cible": "editeur/ouvertures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Févr.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Janv.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Juil.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Juin",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Mai",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Mars",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Nov.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Oct.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Ouvrir un accès",
+     "sorte": "affiche",
+     "cible": "N25.11 · Ouvrir un accès : incident",
+     "partie_cible": "editeur/ouvertures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.11-ouvertures-liste.html"
+    },
+    {
+     "libelle": "Prendre la demande",
+     "sorte": "affiche",
+     "cible": "N25.11 · Prendre la demande du propriétaire",
+     "partie_cible": "editeur/ouvertures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.11-etat-demandee.html"
+    },
+    {
+     "libelle": "Sept.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Voir l’accès",
+     "sorte": "affiche",
+     "cible": "N25.11 · Ouverture : lecture dans le cadre rouge",
+     "partie_cible": "editeur/ouvertures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.11-etat-ouverte.html"
+    },
+    {
+     "libelle": "↩",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "◦",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "✓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "✓3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Déc.",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-25/N25.11-cadre-rouge-charges.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.11-etat-demandee.html"
+    }
+   ]
+  }
+ ]
+}

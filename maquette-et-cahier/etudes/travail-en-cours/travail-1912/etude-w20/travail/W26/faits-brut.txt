@@ -1,0 +1,40 @@
+## 0702 E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html ['Fiche']
+   - Mission et équipe Tenue de la comptabilité des 5 établissements et TVA mensuelle Déclarations OSS trimestrielles Comptes annuels et liasse Juridique annuel Paie et DSN (6 salariés) Honoraires 780 € HT par mois (5 établissements, OSS, paie) Budget temps 104 h passées sur 130 h prévues PR Paul R. Chef de mission IB Inès B. Comptable au quotidien ML Marc L. Juriste SV Sarah V. Gestionnaire de paie Gérer l’équipe Chaqu
+   - Lien avec le client Relié depuis le 04/01/2027 Factures Pièces Banque Paie Juridique Désignation par le client, actif depuis le 04/01/2027 · demandé par C. Ferrand · accepté par Claire D. 7 autorisations accordées à votre cabinet Avoirs : voir Avoirs fournisseur : voir 
+   - Lettre de mission signée Mandat de télétransmission (EDI) Mandat SEPA et relevé d’identité bancaire Bail commercial Prochaines obligations 15 déc
+## 0427 N15.2-nouvelle-demande-plusieurs-pieces.html ['Échanges']
+   - Lettre de mission 2028 à signer Votre lettre de mission est renouvelée pour 2028
+## 0427 R16.2-fiche-chef-de-mission.html ['Fiche']
+   - Mission et équipe Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel Honoraires 890 € HT par mois (comptabilité, paie, juridique) Budget temps 118,5 h passées sur 142 h prévues CD Claire D. Signataire PR Paul R. Chef de mission IB Inès B. Collaboratrice comptable SV Sarah V. Assistante · Gestionnaire de paie ML Marc L. Juriste L’équipe donne l’accès à ce client : le propriétaire du cabinet 
+   - Lien avec le client Relié depuis le 11/01/2027 Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la société · lu le 03/12/2027 Les huit cases que la société a cochées Factures : voir toutes celles de l’établissement Paiements : 
+   - Lettre de mission signée Mandat de télétransmission (EDI) Mandat SEPA et relevé d’identité bancaire Prochaines obligations 15 déc
+## 0655 R16.2-fiche-collaboratrice.html ['Fiche']
+   - Mission et équipe Tenue de la comptabilité et TVA Livre de police et registre des dépôts contrôlés chaque mois Comptes annuels et liasse Paie et DSN (2 salariés) CD Claire D. Signataire PR Paul R. Chef de mission IB Inès B. Collaboratrice comptable SV Sarah V. Gestionnaire de paie L’équipe donne l’accès à ce client : le propriétaire du cabinet la compose. Social Effectif 2 salariés Paie Tenue par le cabinet · Sarah
+   - Lien avec le client Relié depuis le 01/02/2027 Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la société · lu le 03/12/2027 Les huit cases que la société a cochées Factures : voir toutes celles de l’établissement Paiements : 
+   - Lettre de mission signée Mandat de télétransmission (EDI) Mandat SEPA et relevé d’identité bancaire Registre des dépôts à jour Prochaines obligations 15 déc
+## 0427 N17.16-fenetre-preparer-la-lettre-de-mission-apres.html ['Mission']
+   - Lettre de mission 2028 Lettre préparée d’après le modèle « Présentation et paie » du 01/12/2027 : les rubriques de la version en vigueur sont remplies, les autres restent vides
+## 0427 N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html ['Mission']
+   - Missions de la lettre Tenue de la comptabilité Présentation des comptes annuels Déclarations fiscales Paie et DSN Juridique annuel Conseil Annuler Préparer la lettre
+   - Lettre de mission 2028 D’après le modèle « Présentation et paie » du 01/12/2027 Les textes de la version du modèle en vigueur, copiés dans la lettre : ils s’y changent tant qu’elle n’est pas signée
+## 0427 N17.3-attestation-refusee.html ['Conseil et IS']
+   - Lettre de mission Signée des deux côtés Signée Signer l’attestation
+## 0427 N17.6-lettre-de-mission-envoyer-au-client-et-versions.html ['Mission']
+   - Lettre de mission 2028 Lettre signée par le cabinet Version 2 Signée le 02/12/2027 à 16:20 par Claire D
+## 0427 N17.6-lettre-de-mission-signer-pour-le-cabinet.html ['Mission']
+   - Lettre de mission 2028 Le modèle du cabinet Identité du cabinet et mention du tableau de l’Ordre de Lyon Cabinet Exemple · SIREN 009 900 119 · tableau de l’Ordre de Lyon Remplie Client SAS Atelier Morel · SIREN 001 122 332 Remplie Missions Présentation des comptes an
+   - Lettre de mission 2028 · Atelier Morel Lettre Lettre de mission 2028 · version 1 Signataire Claire D
+## 0427 R17.1-tva-lettre-de-mission-non-signee.html ['TVA']
+   - Lettre de mission non signée La télétransmission et l’attestation attendent sa signature des deux côtés
+## 0427 R17.4-mission-chef-de-mission.html ['Mission']
+   - Lettre de mission Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel Honoraires 890,00 € HT par mois (comptabilité, paie, juridique) Mandat de télétransmission Télétransmission des CA3 par [partenaire EDI], télérèglement joint, après l’accord
+   - Lettre de mission 2028 Signée par le cabinet Cabinet Exemple (Claire D
+## 0641 R17.4-mission-lettre-non-signee.html ['Mission']
+   - Lettre de mission non signée La télétransmission et l’attestation attendent sa signature des deux côtés
+   - Lettre de mission Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel Honoraires 1 100,00 € HT par mois (comptabilité, paie, juridique) Mandat de télétransmission Télétransmission des CA3 par [partenaire EDI], télérèglement joint, après l’acco
+   - Lettre de mission 2027 Cabinet Exemple (Claire D
+   - Lettre de mission non signée : la télétransmission et l’attestation attendent sa signature des deux côtés
+## 0427 R17.4-mission-signataire-lettre-a-signer.html ['Mission']
+   - Lettre de mission 2028 Brouillon Cabinet Exemple (Claire D
+## 0427 F18.2-R16.2-fiche-chef-de-mission.html ['Fiche']
+   - Mission et équipe Présentation des comptes annuels Paie et DSN (7 salariés) Juridique annuel Honoraires 890 € HT par mois (comptabilité, paie, juridique) Budget temps 118,5 h passées sur 142 h prévues CD Claire D. Signataire PR Paul R. Chef de mission IB Inès B. Collaboratrice comptable SV Sarah V. Assistante · Gestionnaire de paie ML Marc L. Juriste L’équipe donne l’accès à ce client : le propriétaire du cabinet l

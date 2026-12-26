@@ -1,0 +1,289 @@
+{
+ "partie": "editeur/operateurs",
+ "ecrans": [
+  {
+   "code": "EM25.12",
+   "galerie": "E-mail : votre compte d’opérateur de l’éditeur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/EM25.12-email-votre-compte-d-operateur-de-l-editeur.html",
+     "titre": "E-mail : votre compte d’opérateur de l’éditeur"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir mon compte",
+     "sorte": "mène à",
+     "cible": "N25.1 · Première connexion : invitation, mot de passe, second facteur",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/EM25.12-email-votre-compte-d-operateur-de-l-editeur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.14",
+   "galerie": "Adresses IP autorisées",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.14-adresses-ip.html",
+     "titre": "Adresses IP autorisées"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de.html",
+     "titre": "Ajouter une adresse IP autorisée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de-apres.html",
+     "titre": "Adresse IP préparée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-changer-le-role.html",
+     "titre": "Changer le rôle d’un opérateur"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-desactiver.html",
+     "titre": "Désactiver un opérateur"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-desactiver-dernier-administrateur.html",
+     "titre": "Désactiver un opérateur : refus"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-inviter.html",
+     "titre": "Inviter un opérateur"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-operateurs-liste.html",
+     "titre": "Opérateurs"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-revue.html",
+     "titre": "Revue des comptes"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-second-facteur-perdu.html",
+     "titre": "Second facteur perdu"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.14-trop-de-gestes-graves.html",
+     "titre": "Inviter un opérateur : refus, trop de gestes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Adresses IP autorisées",
+     "Ajouter une adresse IP autorisée",
+     "Le geste",
+     "Changer le rôle d’un opérateur",
+     "Désactiver un opérateur",
+     "Désactiver un opérateur : refus",
+     "Inviter un opérateur",
+     "Opérateurs",
+     "Revue des comptes",
+     "Revue trimestrielle",
+     "Second facteur perdu",
+     "Opérateur C a perdu son second facteur",
+     "Inviter un opérateur : refus, trop de gestes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nom",
+       "Identifiant",
+       "Rôle",
+       "État",
+       "Dernière connexion",
+       "Revu le",
+       ""
+      ],
+      "lignes": 5,
+      "exemple": [
+       "Opérateur A",
+       "ed-admin",
+       "Administrateur de l’éditeur",
+       "Actif",
+       "03/12/2027 08:12",
+       "01/10/2027",
+       "Voir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Rôle",
+       "Dernière connexion",
+       "Revu le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Opérateur A",
+       "Administrateur de l’éditeur",
+       "03/12/2027 08:12",
+       "01/10/2027"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Adresses IP autorisées192.0.2.14Poste de l’Opérateur A · ajoutée le 01/10/2027Retirer192.0.2.15Poste de l’Opérateur B · ajoutée le 01/10/202",
+     "Ajouter une adresse IP autoriséeAdresse203.0.113.27Une adresse, ou une plage comme 198.51.100.0/28.DésignationPoste de l’Opérateur CHors de ",
+     "Le gesteActionAjouter une adresse IP autoriséeAdresse203.0.113.27DésignationPoste de l’Opérateur CPréparé parOpérateur APréparé le03/12/2027",
+     "Changer le rôle d’un opérateurOpérateurOpérateur B · ed-opsRôle actuelOpérateurNouveau rôleAdministrateur de l’éditeurL’administrateur de l’",
+     "Désactiver un opérateurOpérateurOpérateur E · ed-ancienMotifLa personne quitte l’éditeurCompte désactivé le jour même, sessions fermées, nom",
+     "Désactiver un opérateur : refusOpérateurOpérateur A · ed-adminMotifDépartCe geste se prépare ici ; un autre opérateur l’approuve depuis sa p",
+     "Inviter un opérateurNomOpérateur FAdresse e-mailoperateur.f@editeur.exampleRôleOpérateurInvitation valable 24 heures. L’identifiant est donn",
+     "Revue trimestrielleCompteRôleDernière connexionRevu leOpérateur AAdministrateur de l’éditeur03/12/2027 08:1201/10/2027Opérateur BOpérateur03",
+     "Opérateur C a perdu son second facteurAucun code de secoursLe compte ne se rouvre pas de lui-même2Nouvelle invitation, geste à deuxElle remp",
+     "Inviter un opérateur : refus, trop de gestesNomOpérateur GAdresse e-mailoperateur.g@editeur.exampleRôleOpérateurCe geste se prépare ici ; un"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-adresses-ip.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-adresses-ip.html"
+    },
+    {
+     "libelle": "Ajouter une adresse",
+     "sorte": "mène à",
+     "cible": "N25.14 · Ajouter une adresse IP autorisée · PILIQI",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-adresses-ip.html"
+    },
+    {
+     "libelle": "Préparer",
+     "sorte": "mène à",
+     "cible": "N25.14 · Adresse IP préparée · PILIQI",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N25.14 · Adresses IP autorisées",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de.html"
+    },
+    {
+     "libelle": "Retirer ma préparation",
+     "sorte": "mène à",
+     "cible": "N25.14 · Adresses IP autorisées",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de-apres.html"
+    },
+    {
+     "libelle": "Préparer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-changer-le-role.html"
+    },
+    {
+     "libelle": "Préparer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-desactiver-dernier-administrateur.html"
+    },
+    {
+     "libelle": "Inviter un opérateur",
+     "sorte": "mène à",
+     "cible": "N25.14 · Inviter un opérateur",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-operateurs-liste.html"
+    },
+    {
+     "libelle": "Adresses IP autorisées",
+     "sorte": "mène à",
+     "cible": "N25.14 · Adresses IP autorisées",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-operateurs-liste.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-operateurs-liste.html"
+    },
+    {
+     "libelle": "Changer le rôle",
+     "sorte": "mène à",
+     "cible": "N25.14 · Changer le rôle d’un opérateur",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-operateurs-liste.html"
+    },
+    {
+     "libelle": "Désactiver",
+     "sorte": "mène à",
+     "cible": "N25.14 · Désactiver un opérateur",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-operateurs-liste.html"
+    },
+    {
+     "libelle": "Revoir",
+     "sorte": "mène à",
+     "cible": "N25.14 · Revue des comptes",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-operateurs-liste.html"
+    },
+    {
+     "libelle": "Revoir Opérateur C",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-revue.html"
+    },
+    {
+     "libelle": "Inviter pour son remplacement",
+     "sorte": "mène à",
+     "cible": "N25.14 · Inviter un opérateur",
+     "partie_cible": "editeur/operateurs",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.14-second-facteur-perdu.html"
+    }
+   ]
+  }
+ ]
+}

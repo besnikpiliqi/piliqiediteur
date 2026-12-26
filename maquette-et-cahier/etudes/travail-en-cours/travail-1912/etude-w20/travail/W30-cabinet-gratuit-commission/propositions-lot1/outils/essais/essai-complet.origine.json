@@ -1,0 +1,108 @@
+[
+ {
+  "fichier": "CLAUDE.md",
+  "ligne": 22,
+  "avant": "Au début de chaque session, lire la note de reprise (`git show origin/claude/pilotage-reprise:notes/REPRISE-2026-11-23.md`), puis `.claude/rules/organisation-du-travail.md` en entier ; au début de chaque lot, aussi `.claude/feuille-de-route.md`, `.claude/rules/nouveau-piliqi.md` et `.claude/rules/lois-a-relire.md`.",
+  "apres": "Au début de chaque session, lire la note de reprise (`git show origin/claude/pilotage-reprise:notes/REPRISE-2026-11-23.md`), puis `.claude/rules/organisation-du-travail.md` en entier ; au début de chaque lot, aussi `.claude/feuille-de-route.md`, `.claude/rules/nouveau-piliqi.md` et `.claude/rules/lois-a-relire.md` et `.claude/rules/lois-a-relire-suite.md`.",
+  "raison": "ESSAI de l'outil, pas une proposition : CL22 (option a de Claude Q3, décision de Claude K8)",
+  "questions": []
+ },
+ {
+  "fichier": "CLAUDE.md",
+  "ligne": 68,
+  "avant": "| Abonnements, suite : le forfait et les neuf fonctions, leurs liens et leur plafond, cabinet à part, menus et contrôle des fonctions, options (établissements, comptes, factures en plus), factures comptées et alertes, « Stockage » (la place des documents déposés : `place-des-documents.md`), ajout et retrait d'une fonction et leurs gardes, ce que cache un retrait, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |",
+  "apres": "| Abonnements, suite : le forfait (paiement par lien compris) et les huit fonctions, leurs liens et leur plafond, cabinet à part, menus et contrôle des fonctions, options (établissements, comptes, factures en plus), factures comptées et alertes, « Stockage » (la place des documents déposés : `place-des-documents.md`), ajout et retrait d'une fonction et leurs gardes, ce que cache un retrait, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |",
+  "raison": "ESSAI de l'outil, pas une proposition : CL68",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/abonnements-formules.md",
+  "ligne": 19,
+  "avant": "- Le forfait et les fonctions (décision de l'éditeur) : chaque société « Entreprise » a le forfait, 13 € HT par mois, avec 1 établissement, 1 compte en plus de celui du propriétaire et 20 factures par mois compris, et tout ce qui est « dans votre forfait », devis compris ; elle y ajoute, une à une, les fonctions qu'il lui faut, chacune à son prix HT par mois : « TVA en temps réel », 8 € ; « Charges », 8 € ; « Chiffres clés », 5 € ; « Trésorerie », 5 € ; « Stockage », 5 € ; « Devis en ligne », 8 € ; « Comptabilité », 15 € ; « Votre comptable », 15 € ; « Paiement par lien », 20 € ; aucune n'est mise en avant ; le forfait et les fonctions ne coûtent jamais plus de 79 € HT par mois (ci-dessous, « Plafond ») (prix de « Stockage » : proposé par Claude, à confirmer par l'éditeur).",
+  "apres": "- Le forfait et les fonctions (décision de l'éditeur) : chaque société « Entreprise » a le forfait, 13 € HT par mois, avec 1 établissement, 1 compte en plus de celui du propriétaire et 20 factures par mois compris, et tout ce qui est « dans votre forfait », devis compris ; elle y ajoute, une à une, les fonctions qu'il lui faut, chacune à son prix HT par mois : « TVA en temps réel », 8 € ; « Charges », 8 € ; « Chiffres clés », 5 € ; « Trésorerie », 5 € ; « Stockage », 5 € ; « Devis en ligne », 8 € ; « Comptabilité », 15 € ; « Votre comptable », 15 € ; aucune n'est mise en avant ; le forfait et les fonctions ne coûtent jamais plus de 79 € HT par mois (ci-dessous, « Plafond ») (prix de « Stockage » : proposé par Claude, à confirmer par l'éditeur).",
+  "raison": "ESSAI de l'outil, pas une proposition : af19",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/abonnements-formules.md",
+  "ligne": 26,
+  "avant": "- L'API n'est ni dans le forfait ni dans une fonction, l'éditeur ne la retenant pas ; « Paiement par lien » ajoute le paiement d'une facture par un lien avec Stripe, par carte, Apple Pay et Google Pay compris, sur le compte Stripe de la société (voir « Intégrations et paiement en ligne ») (décision de l'éditeur, précisée par Claude, option recommandée).",
+  "apres": "- L'API n'est ni dans le forfait ni dans une fonction, l'éditeur ne la retenant pas ; le paiement d'une facture par un lien, sous le nom « Paiement par lien », dans le forfait, sans case à cocher ; e paiement d'une facture par un lien avec Stripe, par carte, Apple Pay et Google Pay compris, sur le compte Stripe de la société (voir « Intégrations et paiement en ligne ») (décision de l'éditeur, précisée par Claude, option recommandée).",
+  "raison": "ESSAI de l'outil, pas une proposition : af26",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/abonnements-formules.md",
+  "ligne": 44,
+  "avant": "- Retirer une fonction n'efface rien : ce qu'elle a fait se lit, se télécharge et s'exporte, sans geste nouveau ; sans « Devis en ligne », un devis ou un contrat de location déjà envoyé par son lien reste acceptable jusqu'à sa date ; sans « Charges », les charges, notes de frais et indemnités déjà faites restent lisibles ; sans « TVA en temps réel », les CA3 notées restent lisibles et la TVA du mois se cache ; sans « Chiffres clés » ou « Trésorerie », leurs pages se cachent ; sans « Comptabilité », la comptabilité générale passe en lecture seule : les écritures générées depuis les documents continuent et s'exportent au format du FEC, double authentification redemandée ; sont refusés l'écriture saisie, le lettrage, le rapprochement, les immobilisations, la clôture, les comptes annuels, la liasse et le FEC conforme ; les exercices et les mois tenus avant le retrait se lisent et se téléchargent ; l'exercice en cours devient « Tenue hors de PILIQI par mon expert-comptable » le jour où le retrait prend effet ; sans « Votre comptable », le lien du cabinet finit le jour où le retrait prend effet, avec la copie des échanges (voir « Échanges entre le comptable et la société ») ; sans « Paiement par lien », un lien de paiement déjà envoyé reste payable ; sans « Stockage », aucun fichier ne s'efface (ci-dessous, « Stockage ») (décision de Claude, option recommandée).",
+  "apres": "- Retirer une fonction n'efface rien : ce qu'elle a fait se lit, se télécharge et s'exporte, sans geste nouveau ; sans « Devis en ligne », un devis ou un contrat de location déjà envoyé par son lien reste acceptable jusqu'à sa date ; sans « Charges », les charges, notes de frais et indemnités déjà faites restent lisibles ; sans « TVA en temps réel », les CA3 notées restent lisibles et la TVA du mois se cache ; sans « Chiffres clés » ou « Trésorerie », leurs pages se cachent ; sans « Comptabilité », la comptabilité générale passe en lecture seule : les écritures générées depuis les documents continuent et s'exportent au format du FEC, double authentification redemandée ; sont refusés l'écriture saisie, le lettrage, le rapprochement, les immobilisations, la clôture, les comptes annuels, la liasse et le FEC conforme ; les exercices et les mois tenus avant le retrait se lisent et se téléchargent ; l'exercice en cours devient « Tenue hors de PILIQI par mon expert-comptable » le jour où le retrait prend effet ; sans « Votre comptable », le lien du cabinet finit le jour où le retrait prend effet, avec la copie des échanges (voir « Échanges entre le comptable et la société ») ; sans « Stockage », aucun fichier ne s'efface (ci-dessous, « Stockage ») (décision de Claude, option recommandée).",
+  "raison": "ESSAI de l'outil, pas une proposition : af44",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/integrations-et-paiement-en-ligne.md",
+  "ligne": 34,
+  "avant": "  - Le créent et le retirent les comptes autorisés à encaisser dans l'établissement, le propriétaire dans chaque établissement ; il part avec l'e-mail de la facture ou de sa relance, par qui peut l'envoyer, case « Joindre le lien de paiement en ligne » cochée par défaut ; s'il n'y en a pas, il se crée avec l'envoi, sous le jeton de l'envoi, pour qui peut le créer ; il se copie (décision de Claude, option recommandée). Dans la fenêtre du paiement d'une facture (« Nouveau paiement »), le mode « Paiement en ligne », offert à qui peut créer le lien, ouvre la fenêtre du lien, la même que « Lien de paiement » de la facture : elle montre le restant dû, le lien et son QR code, fait par PILIQI sans aucun service extérieur, que le client scanne sur place avec l'appareil photo de son téléphone pour arriver sur la page du lien, avec « Copier le lien » et « Envoyer par e-mail », qui envoie au client le lien et son QR code ; rien ne s'enregistre avant la confirmation de Stripe. L'e-mail, « Payer la facture [numéro] en ligne », part à l'adresse du client de la facture, modifiable, avec le lien et son QR code en image jointe, sous le jeton de l'envoi, se garde dans les envois de la facture et compte dans les plafonds ; il ne joint le PDF de la facture, et ne compte alors comme son envoi, que si elle n'est encore partie au client ni par e-mail ni par la plateforme agréée et que le client n'a pas demandé ses factures sur papier, car la facture se remet dès la vente, jamais après le paiement (code de commerce, L. 441-9, I), et, pour un service de 25,00 € TTC ou plus à un particulier, avant le paiement (arrêté n° 83-50/A du 03/10/1983) ; sans PDF, c'est un envoi de nature `lien_paiement`. Dès que Stripe confirme le paiement d'un lien parti par e-mail, PILIQI envoie de lui-même, à la dernière adresse où ce lien est parti, « Paiement reçu : facture [numéro] », avec le reçu de ce paiement en PDF, au nom de l'établissement, sans membre, sous le jeton du paiement, gardé dans les envois de la facture comme l'envoi d'un document et compté dans le plafond de l'établissement ; un lien payé sur place, sans e-mail, n'envoie rien de lui-même (décision de Claude). Le lien paie toujours tout le restant dû, sans montant saisi, et « Paiement en ligne » se choisit seul : une part d'un autre mode s'enregistre avant ou après, le lien proposant ce qui reste (décision de Claude, option recommandée). Ouverte, la fenêtre suit le paiement : « En attente du paiement », puis « Payé le JJ/MM à HH:MM » dès que Stripe le confirme, en relisant l'état du lien toutes les cinq secondes, au plus quinze minutes. Sans « Paiement par lien », le mode ne se montre pas ; avec elle et sans compte connecté, il se montre grisé : « Le paiement en ligne demande un compte Stripe connecté : le propriétaire le connecte dans « Intégrations ». ».",
+  "apres": "  - Le créent et le retirent les comptes autorisés à encaisser dans l'établissement, le propriétaire dans chaque établissement ; il part avec l'e-mail de la facture ou de sa relance, par qui peut l'envoyer, case « Joindre le lien de paiement en ligne » cochée par défaut ; s'il n'y en a pas, il se crée avec l'envoi, sous le jeton de l'envoi, pour qui peut le créer ; il se copie (décision de Claude, option recommandée). Dans la fenêtre du paiement d'une facture (« Nouveau paiement »), le mode « Paiement en ligne », offert à qui peut créer le lien, ouvre la fenêtre du lien, la même que « Lien de paiement » de la facture : elle montre le restant dû, le lien et son QR code, fait par PILIQI sans aucun service extérieur, que le client scanne sur place avec l'appareil photo de son téléphone pour arriver sur la page du lien, avec « Copier le lien » et « Envoyer par e-mail », qui envoie au client le lien et son QR code ; rien ne s'enregistre avant la confirmation de Stripe. L'e-mail, « Payer la facture [numéro] en ligne », part à l'adresse du client de la facture, modifiable, avec le lien et son QR code en image jointe, sous le jeton de l'envoi, se garde dans les envois de la facture et compte dans les plafonds ; il ne joint le PDF de la facture, et ne compte alors comme son envoi, que si elle n'est encore partie au client ni par e-mail ni par la plateforme agréée et que le client n'a pas demandé ses factures sur papier, car la facture se remet dès la vente, jamais après le paiement (code de commerce, L. 441-9, I), et, pour un service de 25,00 € TTC ou plus à un particulier, avant le paiement (arrêté n° 83-50/A du 03/10/1983) ; sans PDF, c'est un envoi de nature `lien_paiement`. Dès que Stripe confirme le paiement d'un lien parti par e-mail, PILIQI envoie de lui-même, à la dernière adresse où ce lien est parti, « Paiement reçu : facture [numéro] », avec le reçu de ce paiement en PDF, au nom de l'établissement, sans membre, sous le jeton du paiement, gardé dans les envois de la facture comme l'envoi d'un document et compté dans le plafond de l'établissement ; un lien payé sur place, sans e-mail, n'envoie rien de lui-même (décision de Claude). Le lien paie toujours tout le restant dû, sans montant saisi, et « Paiement en ligne » se choisit seul : une part d'un autre mode s'enregistre avant ou après, le lien proposant ce qui reste (décision de Claude, option recommandée). Ouverte, la fenêtre suit le paiement : « En attente du paiement », puis « Payé le JJ/MM à HH:MM » dès que Stripe le confirme, en relisant l'état du lien toutes les cinq secondes, au plus quinze minutes. Sans compte connecté, le mode se montre grisé : « Le paiement en ligne demande un compte Stripe connecté : le propriétaire le connecte dans « Intégrations ». ».",
+  "raison": "ESSAI de l'outil, pas une proposition : in34",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/activites-et-limites.md",
+  "ligne": 42,
+  "avant": "    - charges avec la fonction « Charges » ; paiement d'une facture par un lien avec Stripe avec la fonction « Paiement par lien » (voir « Abonnements · forfait et fonctions »).",
+  "apres": "    - charges avec la fonction « Charges » ; paiement d'une facture par un lien avec Stripe dans le forfait, « Paiement par lien » : 0,20 € HT par paiement en ligne réussi (voir « Commission du paiement en ligne »).",
+  "raison": "ESSAI de l'outil, pas une proposition : al42",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/feuille-de-route.md",
+  "ligne": 26,
+  "avant": "11. [ ] Paiement d'une facture émise par un lien Stripe, sur le compte Stripe de la société, PILIQI ne touchant jamais l'argent (`integrations-et-paiement-en-ligne.md`), avec la fonction « Paiement par lien » (`abonnements-formules.md`). Les connecteurs d'outils comptables ne se font pas ; les autres services extérieurs restent hors de PILIQI tant que l'éditeur ne les a pas acceptés (`outillage.md`) (décision de Claude, option recommandée).",
+  "apres": "11. [ ] Paiement d'une facture émise par un lien Stripe, sur le compte Stripe de la société, PILIQI ne touchant jamais l'argent (`integrations-et-paiement-en-ligne.md`), Stripe retenant pour lui la commission de chaque paiement (`commission-paiement-en-ligne.md`), au forfait (`abonnements-formules.md`). Les connecteurs d'outils comptables ne se font pas ; les autres services extérieurs restent hors de PILIQI tant que l'éditeur ne les a pas acceptés (`outillage.md`) (décision de Claude, option recommandée).",
+  "raison": "ESSAI de l'outil, pas une proposition : fr26",
+  "questions": []
+ },
+ {
+  "fichier": "CLAUDE.md",
+  "ligne": 84,
+  "avant": "| Paiement d'une facture par un lien Stripe : compte Stripe de la société connecté par Stripe Connect, compte de plateforme de l'éditeur, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` |",
+  "apres": "| Paiement d'une facture par un lien Stripe : compte Stripe de la société connecté par Stripe Connect, compte de plateforme de l'éditeur, lien, passage, notifications, contestations, remboursements signalés, versements | `integrations-et-paiement-en-ligne.md` |\n| Commission du paiement en ligne : 0,20 € HT par paiement réussi par un lien | `commission-paiement-en-ligne.md` |",
+  "raison": "ESSAI de l'outil, pas une proposition : CL84 (deux lignes du tableau)",
+  "questions": []
+ },
+ {
+  "fichier": "CLAUDE.md",
+  "ligne": 90,
+  "avant": "| Lois à relire sur leur source officielle avant le lot qui les code | `lois-a-relire.md` |",
+  "apres": "| Lois à relire sur leur source officielle avant le lot qui les code | `lois-a-relire.md` |\n| Lois à relire, suite | `lois-a-relire-suite.md` |",
+  "raison": "ESSAI de l'outil, pas une proposition : CL90",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/commission-paiement-en-ligne.md",
+  "ligne": "nouveau",
+  "avant": "",
+  "apres": "---\npaths:\n  - \"app/**\"\n---\n# Commission du paiement en ligne\n\n- Essai : 0,20 € HT par paiement réussi (QW30-1).\n",
+  "raison": "ESSAI de l'outil, pas une proposition : NEW-commission-paiement-en-ligne réduit",
+  "questions": [
+   "QW30-1"
+  ]
+ },
+ {
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "nouveau",
+  "avant": "",
+  "apres": "---\npaths:\n  - \"app/**\"\n---\n## Lois à relire avant leur lot (suite)\n",
+  "raison": "ESSAI de l'outil, pas une proposition : NEW-lois-a-relire-suite réduit",
+  "questions": []
+ },
+ {
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "avant": "",
+  "apres": "- **W30-1** · essai d'une entrée ajoutée à la fin d'un nouveau fichier.",
+  "raison": "ESSAI de l'outil, pas une proposition",
+  "questions": []
+ }
+]

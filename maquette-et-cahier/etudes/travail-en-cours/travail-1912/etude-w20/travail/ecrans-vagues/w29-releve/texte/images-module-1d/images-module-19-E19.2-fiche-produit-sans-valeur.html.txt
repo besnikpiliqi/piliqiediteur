@@ -1,0 +1,156 @@
+Fiche produit · mouvements sans valeur
+Annotation de maquette · ne se code pas
+Correction proposée · E19.2 · Dans l'onglet « Mouvements » de la fiche d'un produit, la ligne « Transfert n° TRF-MTR-2027-0001 · reçu d'un autre établissement de la société » du 02/11/2027 disparaît : PILIQI ne fait aucun transfert de marchandises entre établissements (achats-et-stock.md l. 119 ; societe-et-etablissements.md l. 96). Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · Onglet « Mouvements » de la fiche d'un produit, complété.
+Ajout · quatre mouvements nouveaux, au bas du tableau, chacun menant à son document : « Comptage n° … (écart) », « Casse n° … · motif », « Don n° … », « Transfert n° … » (achats-et-stock.md l. 62).
+Ajout · sous le titre, « Compté le 20/11/2027 » ; un produit jamais compté affiche « Jamais compté » (developpement.md l. 78).
+Ajout · le libellé « Cession » ne s'affiche pas sur un établissement ouvert : il apparaît seulement dans la liste de mouvements d'un établissement cédé, en lecture seule (achats-et-stock.md l. 61).
+Ajout · ce compte n'a pas « Produits : voir la valeur totale du stock » : les mouvements nouveaux n'ont ni coût unitaire ni valeur après, comme les ventes de la même fiche.
+Changé · rien : la fiche, la quantité après et le coût moyen restent ceux de la partie 5.
+Retiré · rien.
+Q19.2, recommandation appliquée (a) · le transfert est un document de chaque établissement : le libellé dit « reçu d'un autre établissement de la société », sans le nommer.
+Retiré · « 02/11/2027 Transfert n° TRF-MTR-2027-0001 · reçu d'un autre établissement de la société +4 H. Perrin 33 » → aucune ligne : la liste finit au don du 09/11/2027 (achats-et-stock.md l. 119 (Q19.2 bis) ; societe-et-etablissements.md l. 96).
+Ajout · le transfert entre établissements des lignes d'avant (Q19.2 a) ne vaut plus : PILIQI n'en fait aucun ; les lignes d'avant ne sont pas réécrites (achats-et-stock.md l. 119 (Q19.2 bis) ; societe-et-etablissements.md l. 96).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · lignes des tickets dans l'ordre de leurs numéros, du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord (fiche sans valeur : colonnes Date, Document, Quantité, Auteur, Quantité après), ligne par ligne : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 » ; « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 » → « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 » ; « 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 » → « 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 » ; « 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 » → « 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 » ; « 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 » → « 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 » ; « 30/11/2027 · Ticket TK-MTR-2027-008133 · -2 · R. Diallo · 11 » → « 30/11/2027 · Ticket TK-MTR-2027-008140 · -2 · R. Diallo · 11 » ; « 30/11/2027 · Ticket TK-MTR-2027-008134 · -2 · H. Perrin · 13 » → « 30/11/2027 · Ticket TK-MTR-2027-008137 · -2 · H. Perrin · 13 » ; « 30/11/2027 · Ticket TK-MTR-2027-008137 · -2 · H. Perrin · 17 » → « 30/11/2027 · Ticket TK-MTR-2027-008134 · -2 · H. Perrin · 17 » ; « 30/11/2027 · Ticket TK-MTR-2027-008140 · -2 · R. Diallo · 19 » → « 30/11/2027 · Ticket TK-MTR-2027-008133 · -2 · R. Diallo · 19 » ; « 27/11/2027 · Ticket TK-MTR-2027-008105 · -2 · H. Perrin · 21 » → « 27/11/2027 · Ticket TK-MTR-2027-008108 · -2 · R. Diallo · 21 » ; « 27/11/2027 · Ticket TK-MTR-2027-008106 · -2 · R. Diallo · 23 » → « 27/11/2027 · Ticket TK-MTR-2027-008107 · -2 · H. Perrin · 23 » ; « 27/11/2027 · Ticket TK-MTR-2027-008107 · -2 · H. Perrin · 25 » → « 27/11/2027 · Ticket TK-MTR-2027-008106 · -2 · R. Diallo · 25 » ; « 27/11/2027 · Ticket TK-MTR-2027-008108 · -2 · R. Diallo · 27 » → « 27/11/2027 · Ticket TK-MTR-2027-008105 · -2 · H. Perrin · 27 » ; quantité après recalculée de bas en haut depuis la ligne du 01/12/2027 (9, qui ne change pas) ; chaque ticket garde son auteur sauf ceux que le tableau de bord de Montreuil donne (les 02 et 03/12/2027) ; les autres colonnes restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194) (documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l'ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)).
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Produits
+Carte microSD 128 Go
+Carte microSD 128 Go
+Compté le 20/11/2027
+Produit
+Référence
+SD-128
+Code-barres
+2714165906104
+Nom
+Carte microSD 128 Go
+Taille
+—
+Couleur
+—
+Prix de vente TTC
+19,90 €
+Taux de TVA
+20 %
+Fournisseur
+Caisse Pro Solutions
+Stock actuel
+1 Stock bas
+Seuil d'alerte
+3
+Mouvements
+Achats
+Prix
+Mouvements de stock
+Date
+Document
+Quantité
+Auteur
+Quantité après
+03/12/2027
+Ticket TK-MTR-2027-008192
+-2
+R. Diallo
+1
+03/12/2027
+Ticket TK-MTR-2027-008191
+-1
+H. Perrin
+3
+02/12/2027
+Ticket TK-MTR-2027-008188
+-2
+H. Perrin
+4
+02/12/2027
+Ticket TK-MTR-2027-008184
+-2
+H. Perrin
+6
+02/12/2027
+Ticket TK-MTR-2027-008173
+-1
+R. Diallo
+8
+01/12/2027
+Ticket TK-MTR-2027-008162
+-2
+H. Perrin
+9
+30/11/2027
+Ticket TK-MTR-2027-008140
+-2
+R. Diallo
+11
+30/11/2027
+Ticket TK-MTR-2027-008137
+-2
+H. Perrin
+13
+30/11/2027
+Ticket TK-MTR-2027-008135
+-2
+R. Diallo
+15
+30/11/2027
+Ticket TK-MTR-2027-008134
+-2
+H. Perrin
+17
+30/11/2027
+Ticket TK-MTR-2027-008133
+-2
+R. Diallo
+19
+27/11/2027
+Ticket TK-MTR-2027-008108
+-2
+R. Diallo
+21
+27/11/2027
+Ticket TK-MTR-2027-008107
+-2
+H. Perrin
+23
+27/11/2027
+Ticket TK-MTR-2027-008106
+-2
+R. Diallo
+25
+27/11/2027
+Ticket TK-MTR-2027-008105
+-2
+H. Perrin
+27
+Ajout 20/11/2027
+Comptage n° CMP-MTR-2027-0002 (écart −1)
+-1
+H. Perrin
+29
+14/11/2027
+Casse n° CAS-MTR-2027-0002 · Destruction
+-2
+H. Perrin
+30
+09/11/2027
+Don n° CAS-MTR-2027-0001
+-1
+H. Perrin
+32

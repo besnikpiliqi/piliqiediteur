@@ -1,0 +1,305 @@
+## en-cours/images-module-14/R14.1-fenetre-encaissements-carte-troc-nantes.html
+  titre : Encaissements par carte · fenêtre de lecture · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Encaissements par carte du 23/11/2027 de Troc Multimédia (Nantes · Talensac), vus par Inès B., collaboratrice comptable : le numéro TK-NTE-2027-008041 du suivi des pièces ouvre en lecture les encaissements de ce mode et de cette journée (cabinet-hors-des-etablissements.md l. 23).Note · le fond n’a plus le bandeau « Question envoyée au client. »']
+## en-cours/images-module-14/R14.1-fenetre-reglement-du-deposant.html
+  titre : Règlement du déposant · fenêtre de lecture · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Règlement du déposant DV-NTE-2027-0031 (Étienne Gaillard), vu par Inès B., collaboratrice comptable : le numéro de la carte du suivi des pièces ouvre en lecture la facture du dépôt-vente, au nom du déposant tel qu’il est écrit, avec son contrat de dépôt signé et, sous la même case, le règlement : montant, mode, date et référence (cabinet-hors-d']
+## en-cours/images-module-17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html
+  titre : Impôts et taxes · dépôt noté · PILIQI
+  h1    : ['Impôts et taxes']
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · « Impôts et taxes » après « Enregistrer le dépôt », vu par Jean P., expert-comptable déclaré : la liasse fiscale 2027 passe à « Faite » (cabinets.md l. 83).Note · le dépôt du 12/05/2028 suit le modèle de J. Masson ; les autres lignes restent celles du 03/12/2027 : incohérence de date gardée, à redessiner avec une page datée après le dépôt (cabi']
+## en-cours/images-module-17/N17.12-charge-validee-collaboratrice.html
+  titre : Charges · charge validée · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Charge validée, vue par Inès B., collaboratrice comptable : la charge Fret Express du dossier 0633 après « Valider » (charges-et-tva.md l. 20).Changé · « TVA du mois (estimation) » refaite d’après les charges à valider de la page : la seule charge encore à valider, la commission de la place de marché PDM-COM-11-2027 (TVA 62,21 €, autoliquidée :']
+## en-cours/images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html
+  titre : Paie et DSN · 0731 · Claire D. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0731 · Claire D. · lien terminé : l’onglet « Paie et DSN » du dossier 0731 Café Rivoli, ouvert par Claire D., propriétaire du cabinet, signataire : le lien avec le client a pris fin le 30/11/2027, rien de ce dossier ne se lit plus ici (missions-du-cabinet.md l. 15).Ajout · « Le lien avec Café Rivoli a pris fin le 30/11/2027 : rien']
+## en-cours/images-module-18/R18.1-onglets-paie-0702-sarah-v.html
+  titre : Paie et DSN · 0702 · Sarah V. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0702 · Sarah V. · dossier sans signataire : l’onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Sarah V., gestionnaire de paie : la paie et la DSN de novembre d’un dossier sans signataire, aucune fenêtre ouverte (missions-du-cabinet.md l. 15).Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ou']
+## en-cours/images-module-18/R18.1-onglets-proprietaire-juridique-0641-claire-d-decision.html
+  titre : Décision des associés · aperçu · Claire D. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0641 · Claire D. · décision en lecture : la décision des associés du 25/06/2027 du dossier 0641 Mobile Express, ouverte en lecture par Claire D., propriétaire du cabinet, chef de mission : le PDF déposé, avec « Fermer » seulement (missions-du-cabinet.md l. 15).Ajout · La décision signée, déposée en PDF, se lit sans aucun geste par l']
+## en-cours/images-module-18/R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse.html
+  titre : Récépissé du dépôt des comptes · aperçu · Claire D. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0641 · Claire D. · récépissé en lecture : le récépissé du dépôt des comptes 2026 du dossier 0641 Mobile Express, ouvert en lecture par Claire D., propriétaire du cabinet, chef de mission, avec « Fermer » seulement (missions-du-cabinet.md l. 15).Ajout · La formalité faite sur le guichet unique se note avec son récépissé, que le propr']
+## en-cours/images-module-18/R18.1-onglets-proprietaire-juridique-0641-claire-d.html
+  titre : Juridique · 0641 · Claire D. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0641 · Claire D. · lecture seule : le juridique du dossier 0641 Mobile Express lu par Claire D., propriétaire du cabinet, chef de mission : la vie sociale, les associés et les réglages, sans aucun geste (missions-du-cabinet.md l. 15).Ajout · « Lecture seule » : le propriétaire du cabinet sans rôle de juriste ni de signataire lit « J']
+## en-cours/images-module-18/R18.1-onglets-proprietaire-juridique-0702-claire-d.html
+  titre : Juridique · 0702 · Claire D. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0702 · Claire D. · lecture seule : le juridique du dossier 0702 Maison Ferrand lu par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : la vie sociale, les associés et les réglages, sans aucun geste (missions-du-cabinet.md l. 15).Ajout · « Lecture seule » : le propriétaire du cabinet sans rôle de juriste ni de signatai']
+## en-cours/images-module-18/R18.1-onglets-proprietaire-paie-0702-claire-d.html
+  titre : Paie et DSN · 0702 · Claire D. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0702 · Claire D. · totaux et DSN : la paie du dossier 0702 Maison Ferrand lue par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : les totaux de novembre et l’état de la DSN seulement, sans pièce, sans ligne d’un salarié et sans geste (missions-du-cabinet.md l. 15).Ajout · « Totaux du mois et état des DSN seulement ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0427-marc-l.html
+  titre : Conseil et IS · 0427 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0427 · Marc L. · page refusée : l’onglet « Conseil et IS » du dossier 0427 Atelier Morel, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pa']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation.html
+  titre : Conseil et IS · 0512 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0512 · Marc L. · page refusée : l’onglet « Conseil et IS » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., en consultation : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste.html
+  titre : Conseil et IS · 0512 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0512 · Marc L. · page refusée : l’onglet « Conseil et IS » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne l']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0633-marc-l.html
+  titre : Conseil et IS · 0633 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0633 · Marc L. · page refusée : l’onglet « Conseil et IS » du dossier 0633 Lebrun Mobile, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pa']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0641-marc-l.html
+  titre : Conseil et IS · 0641 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0641 · Marc L. · page refusée : l’onglet « Conseil et IS » du dossier 0641 Mobile Express, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit p']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0641-sarah-v.html
+  titre : Conseil et IS · 0641 · Sarah V. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0641 · Sarah V. · page refusée : l’onglet « Conseil et IS » du dossier 0641 Mobile Express, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rô']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0655-sarah-v.html
+  titre : Conseil et IS · 0655 · Sarah V. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0655 · Sarah V. · page refusée : l’onglet « Conseil et IS » du dossier 0655 Troc Multimédia, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un r']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0702-marc-l.html
+  titre : Conseil et IS · 0702 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0702 · Marc L. · page refusée : l’onglet « Conseil et IS » du dossier 0702 Maison Ferrand, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit p']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-conseil-0702-sarah-v.html
+  titre : Conseil et IS · 0702 · Sarah V. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0702 · Sarah V. · page refusée : l’onglet « Conseil et IS » du dossier 0702 Maison Ferrand, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0427-ines-b.html
+  titre : Juridique · 0427 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0427 · Inès B. · page refusée : l’onglet « Juridique » du dossier 0427 Atelier Morel, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0427-paul-r.html
+  titre : Juridique · 0427 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0427 · Paul R. · page refusée : l’onglet « Juridique » du dossier 0427 Atelier Morel, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pa']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0427-sarah-v.html
+  titre : Juridique · 0427 · Sarah V. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0427 · Sarah V. · page refusée : l’onglet « Juridique » du dossier 0427 Atelier Morel, ouvert par Sarah V., assistante et gestionnaire de paie : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0512-ines-b.html
+  titre : Juridique · 0512 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0512 · Inès B. · page refusée : l’onglet « Juridique » du dossier 0512 Hôtel des Tilleuls, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation.html
+  titre : Juridique · 0512 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0512 · Marc L. · page refusée : l’onglet « Juridique » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., en consultation : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne l']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0512-paul-r.html
+  titre : Juridique · 0512 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0512 · Paul R. · page refusée : l’onglet « Juridique » du dossier 0512 Hôtel des Tilleuls, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne l']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0633-ines-b.html
+  titre : Juridique · 0633 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0633 · Inès B. · page refusée : l’onglet « Juridique » du dossier 0633 Lebrun Mobile, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0633-paul-r.html
+  titre : Juridique · 0633 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0633 · Paul R. · page refusée : l’onglet « Juridique » du dossier 0633 Lebrun Mobile, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pa']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0641-ines-b.html
+  titre : Juridique · 0641 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0641 · Inès B. · page refusée : l’onglet « Juridique » du dossier 0641 Mobile Express, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0641-sarah-v.html
+  titre : Juridique · 0641 · Sarah V. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0641 · Sarah V. · page refusée : l’onglet « Juridique » du dossier 0641 Mobile Express, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui n']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0655-ines-b.html
+  titre : Juridique · 0655 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0655 · Inès B. · page refusée : l’onglet « Juridique » du dossier 0655 Troc Multimédia, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qu']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0655-paul-r.html
+  titre : Juridique · 0655 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0655 · Paul R. · page refusée : l’onglet « Juridique » du dossier 0655 Troc Multimédia, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0655-sarah-v.html
+  titre : Juridique · 0655 · Sarah V. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0655 · Sarah V. · page refusée : l’onglet « Juridique » du dossier 0655 Troc Multimédia, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0702-ines-b.html
+  titre : Juridique · 0702 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0702 · Inès B. · page refusée : l’onglet « Juridique » du dossier 0702 Maison Ferrand, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0702-paul-r.html
+  titre : Juridique · 0702 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0702 · Paul R. · page refusée : l’onglet « Juridique » du dossier 0702 Maison Ferrand, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit p']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0702-sarah-v.html
+  titre : Juridique · 0702 · Sarah V. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0702 · Sarah V. · page refusée : l’onglet « Juridique » du dossier 0702 Maison Ferrand, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouv']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0731-ines-b.html
+  titre : Juridique · 0731 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0731 · Inès B. · page refusée : l’onglet « Juridique » du dossier 0731 Café Rivoli, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0731-paul-r.html
+  titre : Juridique · 0731 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0731 · Paul R. · page refusée : l’onglet « Juridique » du dossier 0731 Café Rivoli, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pas ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0427-ines-b.html
+  titre : Paie et DSN · 0427 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0427 · Inès B. · page refusée : l’onglet « Paie et DSN » du dossier 0427 Atelier Morel, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0427-marc-l.html
+  titre : Paie et DSN · 0427 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0427 · Marc L. · page refusée : l’onglet « Paie et DSN » du dossier 0427 Atelier Morel, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pas la']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0427-paul-r.html
+  titre : Paie et DSN · 0427 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0427 · Paul R. · page refusée : l’onglet « Paie et DSN » du dossier 0427 Atelier Morel, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne li']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0512-ines-b.html
+  titre : Paie et DSN · 0512 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0512 · Inès B. · page refusée : l’onglet « Paie et DSN » du dossier 0512 Hôtel des Tilleuls, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation.html
+  titre : Paie et DSN · 0512 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0512 · Marc L. · page refusée : l’onglet « Paie et DSN » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., en consultation : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste.html
+  titre : Paie et DSN · 0512 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0512 · Marc L. · page refusée : l’onglet « Paie et DSN » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit p']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0512-paul-r.html
+  titre : Paie et DSN · 0512 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0512 · Paul R. · page refusée : l’onglet « Paie et DSN » du dossier 0512 Hôtel des Tilleuls, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0633-ines-b.html
+  titre : Paie et DSN · 0633 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0633 · Inès B. · page refusée : l’onglet « Paie et DSN » du dossier 0633 Lebrun Mobile, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0633-marc-l.html
+  titre : Paie et DSN · 0633 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0633 · Marc L. · page refusée : l’onglet « Paie et DSN » du dossier 0633 Lebrun Mobile, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pas la']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0633-paul-r.html
+  titre : Paie et DSN · 0633 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0633 · Paul R. · page refusée : l’onglet « Paie et DSN » du dossier 0633 Lebrun Mobile, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne li']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0641-ines-b.html
+  titre : Paie et DSN · 0641 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0641 · Inès B. · page refusée : l’onglet « Paie et DSN » du dossier 0641 Mobile Express, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0641-marc-l.html
+  titre : Paie et DSN · 0641 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0641 · Marc L. · page refusée : l’onglet « Paie et DSN » du dossier 0641 Mobile Express, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pas l']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0655-ines-b.html
+  titre : Paie et DSN · 0655 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0655 · Inès B. · page refusée : l’onglet « Paie et DSN » du dossier 0655 Troc Multimédia, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôl']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0655-paul-r.html
+  titre : Paie et DSN · 0655 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0655 · Paul R. · page refusée : l’onglet « Paie et DSN » du dossier 0655 Troc Multimédia, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne ']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0702-ines-b.html
+  titre : Paie et DSN · 0702 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0702 · Inès B. · page refusée : l’onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0702-marc-l.html
+  titre : Paie et DSN · 0702 · Marc L. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0702 · Marc L. · page refusée : l’onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Marc L., juriste : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit pas l']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0702-paul-r.html
+  titre : Paie et DSN · 0702 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0702 · Paul R. · page refusée : l’onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne l']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0731-ines-b.html
+  titre : Paie et DSN · 0731 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0731 · Inès B. · page refusée : l’onglet « Paie et DSN » du dossier 0731 Café Rivoli, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qu']
+## en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0731-paul-r.html
+  titre : Paie et DSN · 0731 · Paul R. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Paie et DSN · 0731 · Paul R. · page refusée : l’onglet « Paie et DSN » du dossier 0731 Café Rivoli, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n’est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).Ajout · « Cette page n’est pas ouverte à votre compte. » : à un rôle qui ne lit ']
+## en-cours/images-module-18/R18.1-onglets-sans-mission-conseil-0702-claire-d.html
+  titre : Conseil et IS · 0702 · Claire D. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0702 · Claire D. · mission non prévue : l’onglet « Conseil et IS » du dossier 0702 Maison Ferrand, ouvert par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : la lettre de mission ne prévoit pas le conseil, rien du client ne se lit (missions-du-cabinet.md l. 15).Ajout · « La lettre de mission de ce dossier ne prév']
+## en-cours/images-module-18/R18.1-onglets-sans-mission-conseil-0702-ines-b.html
+  titre : Conseil et IS · 0702 · Inès B. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Conseil et IS · 0702 · Inès B. · mission non prévue : l’onglet « Conseil et IS » du dossier 0702 Maison Ferrand, ouvert par Inès B., collaboratrice comptable : la lettre de mission ne prévoit pas le conseil, rien du client ne se lit (missions-du-cabinet.md l. 15).Ajout · « La lettre de mission de ce dossier ne prévoit pas le conseil. » : l’ongl']
+## en-cours/images-module-18/R18.1-onglets-sans-mission-juridique-0633-claire-d.html
+  titre : Juridique · 0633 · Claire D. · PILIQI
+  h1    : []
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Juridique · 0633 · Claire D. · mission non prévue : l’onglet « Juridique » du dossier 0633 Lebrun Mobile, ouvert par Claire D., propriétaire du cabinet, signataire : la lettre de mission ne prévoit pas le juridique, rien du client ne se lit (missions-du-cabinet.md l. 15).Ajout · « La lettre de mission de ce dossier ne prévoit pas le juridique. ']
+## en-cours/images-module-2/X1-inscription-close-telecharger-mes-donnees.html
+  titre : Télécharger mes données · PILIQI
+  h1    : ['Inscription close le 05/12/2027']
+  actifs: []
+  annot : ['Annotation de maquette · ne se code pasNouvel écran · Télécharger mes données, compte d’une inscription close : la fenêtre par-dessus « Inscription close » demande le format et le mot de passe actuel, comme la fenêtre du profil P16 (connexion-et-securite.md l. 59 ; inscription-et-verification.md l. 50).Changé · le nom « Inscription close · SARL Garage Lambert » se lit entier dans le bouton du comp']

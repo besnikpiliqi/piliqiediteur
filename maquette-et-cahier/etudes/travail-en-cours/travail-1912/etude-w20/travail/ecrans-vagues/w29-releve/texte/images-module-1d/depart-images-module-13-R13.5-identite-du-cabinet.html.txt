@@ -1,0 +1,95 @@
+Identité du cabinet · propriétaire
+Annotation de maquette · ne se code pas
+Modernisé · identité du cabinet (212) : le style est déjà celui des écrans nouveaux, il est gardé ; trois sections s'ajoutent sous « Siège social ».
+Changé · menu : « Identité » devient « Identité du cabinet » ; rien d'autre ne change dans les deux premières sections : mêmes champs, mêmes textes d'aide, « Enregistrer » (chaque changement s'inscrit au journal d'audit avec l'avant et l'après).
+Ajout · section « Inscription à l'Ordre » : n° d'inscription, conseil régional, état, voie et date de la vérification, lien vers la page « Vérification » (cabinets.md : ce numéro figure sur chaque document signé).
+Ajout · section « Code d'activité » : 69.20Y ou 69.20Z avec sa nomenclature et son contrôle, en lecture. (règle : cabinets.md l. 48).
+Ajout · section « Établissements » du cabinet, en lecture, avec le lien vers l'espace d'administration où ils se gèrent. (règle : cabinets.md l. 52).
+Note · le conseil régional, les SIRET et les dates sont des exemples.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Identité du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Identité légale
+SIREN
+[CHAMP 009 900 119]
+Choisi à l'inscription, il ne change jamais.
+Type d'activité
+[CHAMP Cabinet d'expertise comptable]
+Choisi à l'inscription, il ne change jamais.
+Raison sociale
+[CHAMP Cabinet Exemple]
+Forme juridique SAS
+Libellé exact de la forme
+[CHAMP Société par actions simplifiée]
+Pour une variante (SELARL, SA coopérative...) ou une autre forme : le libellé imprimé sur vos documents.
+Capital social (€)
+[CHAMP 40 000]
+Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné.
+Capital variable
+Immatriculation
+[CHAMP RCS Lyon]
+RCS suivi de la ville du greffe, RM suivi du département pour un artisan, ou la mention de la dispense qui s'applique.
+N° TVA intracommunautaire
+[CHAMP FR36 009 900 119]
+Siège social
+Adresse
+[CHAMP 18 rue de la République]
+Complément d'adresse (facultatif)
+[CHAMP ]
+Code postal
+[CHAMP 69002]
+Ville
+[CHAMP Lyon]
+Inscription à l'Ordre
+N° d'inscription au tableau de l'Ordre
+14-0042871
+Conseil régional
+Auvergne-Rhône-Alpes
+État
+Vérifiée
+Voie de la vérification
+Vérifiée le 15/12/2026 par l'éditeur, sur l'annuaire de l'Ordre
+Ce numéro figure sur chaque document signé par le cabinet. Seul le propriétaire le déclare.
+Voir la vérification du cabinet
+Code d'activité
+Code d'activité
+69.20Z NAF rév. 2
+Contrôle
+Contrôlé le 15/12/2026 par PILIQI, au répertoire Sirene
+Le code est 69.20Y (NAF 2025) ou 69.20Z (NAF rév. 2) ; il se lit au répertoire Sirene et ne se modifie pas ici.
+Établissements
+Gérer dans l'administration
+Cabinet Exemple · Lyon 2e (siège) SIRET 009 900 119 25825 Actif
+Cabinet Exemple · Lyon 7e SIRET 009 900 119 26328 Actif
+Chaque établissement est l'endroit où le cabinet facture ses honoraires ; ils se gèrent dans l'administration de la société.
+Enregistrer

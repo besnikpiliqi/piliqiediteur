@@ -1,0 +1,58 @@
+Associés et dividendes · noter le paiement et la 2777
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Noter le paiement et la 2777 » (N18.3) vue par J. Masson.
+Ajout · les montants de la 2777 se notent d'après la déclaration déposée, jamais calculés (D4 ; missions-du-cabinet.md l. 40).
+Ajout · le rappel de l'IFU au plus tard le 15 février (D4 ; missions-du-cabinet.md l. 39).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SARL au capital de 8 000 €
+Associés J. Masson (100 %)
+Dirigeant J. Masson, gérant
+Comptes courants d'associés 9 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 22 900 € affecté en réserves
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Noter le paiement et la 2777
+Troc Multimédia · distribution du 03/12/2027
+Paiement à J. Masson [CHAMP Payé le 15/12/2027 · 10 000,00 €]
+Dispense de prélèvement demandée le [CHAMP ] La dispense se note avec la date de sa demande.
+2777 déposée le [CHAMP ] 2777 et paiement au plus tard le 15 du mois qui suit le paiement : 15/01/2028
+Base [CHAMP ] Montants lus sur la 2777 déposée : PILIQI ne les calcule pas
+Prélèvement [CHAMP ]
+Prélèvements sociaux [CHAMP ]
+Pièce (PDF) [CHAMP ]
+PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux : la société les déclare sur la 2777 et les paie au plus tard le 15 du mois qui suit le paiement. IFU de l'année : au plus tard le 15/02/2028.
+Annuler Noter

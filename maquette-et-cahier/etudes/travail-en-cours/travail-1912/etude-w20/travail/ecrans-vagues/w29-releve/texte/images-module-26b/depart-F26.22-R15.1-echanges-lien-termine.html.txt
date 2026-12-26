@@ -1,0 +1,79 @@
+Échanges du dossier · lien terminé
+Annotation de maquette · ne se code pas
+Modernisé · onglet « Échanges » d'un dossier dont le lien est terminé (Café Rivoli) : tout reste lisible par l'équipe, rien ne part plus au client.
+Ajout · bandeau « Lien terminé le JJ/MM/AAAA : les échanges restent lisibles par l'équipe du dossier ; rien ne part plus au client. » ; l'état des demandes ouvertes devient « Close, lien terminé » ; aucun geste d'écriture (échanges-cabinet-client.md ; D1).
+D1 · Ajout · rien ne s'efface à la fin du lien : le cabinet garde sa production dix ans ; le client reçoit, à la fin, une copie figée de ses échanges (page « Documents » de « Mon cabinet », E15.4).
+Note · Café Rivoli n'a ni chef de mission ni collaborateur ; Claire D. le lit comme signataire.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0731
+0731
+SARL Café Rivoli
+Café-restaurant · 5 salariés
+CD
+Lien terminé le 30/11/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Signataire marque les pièces, valide les charges, prépare le ZIP
+Lien terminé le 30/11/2027
+Les échanges restent lisibles par l'équipe du dossier ; rien ne part plus au client.
+En attente du client 0 lien terminé
+En retard 0 après la date attendue
+Réponse reçue 0 à traiter par l'équipe
+Non lus 0 fils et dépôts
+Demandes au client
+Justificatif bancaire Close, lien terminé avant le 10/12/2027
+PR Paul R. · 22/11/2027 à 10:15
+Relevé de novembre du compte Crédit Agricole
+Close, lien terminé le 30/11/2027.
+Fils
+PR Clôture de l'exercice Paul R. : Votre bilan sera prêt en février. 25/11
+Fil ouvert
+CR
+M. Rivoli 25/11/2027 à 08:40
+Pouvez-vous clore l'exercice avant février ?
+PR
+Paul R. 25/11/2027 à 15:12
+Votre bilan sera prêt en février.
+Lien terminé le 30/11/2027 : le fil est en lecture seule.
+Ce lien a pris fin : rien ne part plus au client.

@@ -1,0 +1,172 @@
+Accueil · collaboratrice comptable · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Nouvel écran · Accueil · collaboratrice comptable : l'accueil du cabinet tel que le voit Inès B. : l'« À faire » et « Mes dossiers » bornés à ses 7 dossiers, son rôle sur chaque ligne (cabinets.md l. 40). « Mes dossiers » reprend le tableau à colonnes de 209 (dix colonnes, qui défile dans sa carte) : les seuls dossiers où le membre a un rôle, son rôle sur chaque ligne (cabinets.md l. 40).
+Ajout · « Mes dossiers » : les 7 dossiers où Inès B. est collaboratrice comptable, avec son rôle sur chaque ligne (equipe-du-cabinet.md l. 47 et l. 48).
+Ajout · pas de « Mes signatures » : elle n'est signataire d'aucun dossier (equipe-du-cabinet.md l. 26).
+Ajout · l'« À faire » ne garde que ce que ses rôles lisent : ni les entrées du dossier Dr A. K., où elle n'a pas de rôle, ni « Demandez au propriétaire du cabinet de désigner un signataire » (equipe-du-cabinet.md l. 47 et l. 48 ; equipe-du-cabinet.md l. 34).
+Ajout · aucune étape, vérification ni démonstration : elles sont au propriétaire du cabinet (cabinets.md l. 40).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire 29 4 urgentes
+Pièces à traiter 50 Reçues des clients et de la plateforme
+Opérations à affecter 67 À rapprocher ou à catégoriser
+Échéances des 20 jours 22 56 917 € pour vos dossiers
+À faire
+i
+Calculé à l'affichage à partir de l'état des dossiers : une action faite disparaît de la liste.
+Chaque ligne d'échange mène à l'onglet « Échanges » du dossier, déjà filtré.
+29
+Tout 29
+Urgent 4
+En attente 19
+Pour information 6
+Tous les dossiers 29 Atelier Morel 7 Hôtel des Tilleuls 4 Lebrun Mobile 5 Mobile Express 4 Troc Multimédia 4 Maison Ferrand 5
+0427 1 réponse reçue · Atelier Morel Question sur la facture Martel · J. Morel a répondu le 02/12/2027 à 17:42 Ouvrir les échanges
+0512 1 réponse reçue · Hôtel des Tilleuls Z de caisse du 22 au 30 novembre · réponse du 02/12/2027 Ouvrir les échanges
+0427 1 demande en retard · Atelier Morel Relevé de novembre du compte Crédit Mutuel · avant le 01/12/2027 Ouvrir les échanges
+0633 2 demandes en retard · Lebrun Mobile Relevé de novembre · bonus réparation de novembre · avant le 30/11/2027 Ouvrir les échanges
+0427 1 dépôt nouveau · Atelier Morel Facture Menuiserie Fabre · déposée par J. Morel le 29/11/2027 Ouvrir les échanges
+0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges
+0702 1 fil non lu · Maison Ferrand TVA du dîner de dégustation Ouvrir les échanges
+0633 Pour information · Régime de TVA : réel normal, mensuel, à partir du 01/04/2027, enregistré par N. Lebrun le 02/12/2027 Lebrun Mobile · message de PILIQI dans le fil du dossier
+0427 8 pièces à traiter · Atelier Morel Ouvrir
+0512 9 pièces à traiter · Hôtel des Tilleuls Ouvrir
+0633 5 pièces à traiter · Lebrun Mobile Ouvrir
+0641 13 pièces à traiter · Mobile Express Ouvrir
+0655 9 pièces à traiter · Troc Multimédia Ouvrir
+0702 10 pièces à traiter · Maison Ferrand Ouvrir
+0427 10 opérations bancaires à affecter · Atelier Morel Ouvrir
+0633 16 opérations bancaires à affecter · Lebrun Mobile Ouvrir
+0641 22 opérations bancaires à affecter · Mobile Express Ouvrir
+0655 15 opérations bancaires à affecter · Troc Multimédia Ouvrir
+0702 13 opérations bancaires à affecter · Maison Ferrand Ouvrir
+0633 2 charges à valider · Lebrun Mobile Déposées par la société Ouvrir
+0641 4 charges à valider · Mobile Express Déposées par la société Ouvrir
+0655 3 charges à valider · Troc Multimédia Déposées par la société Ouvrir
+0702 5 charges à valider · Maison Ferrand Déposées par la société Ouvrir
+0427 Préparer la TVA de novembre (échéance vers le 21/12) Ouvrir
+0512 Préparer la TVA de novembre (échéance vers le 17/12) Ouvrir
+0641 Préparer la TVA de novembre (échéance vers le 19/12) Ouvrir
+0702 Préparer la TVA de novembre (échéance vers le 24/12) Ouvrir
+0655 Crédit de TVA de départ à vérifier Ouvrir
+0512 Proposer le partage de la banque (relevé de novembre manquant) Ouvrir
+Échéances à venir
+10 déc. 0633 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+10 déc. 0641 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+Activité récente de vos dossiers
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 0427 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 0427 02/12 à 15:05
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 0512 16/11 à 10:20
+IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20
+Mes dossiers
+7 dossiers
+Dossier
+SIREN
+État de la société
+Fin d'exercice
+Établissements
+Factures à encaisser
+Charges
+Lié depuis
+Mon rôle
+0427 SAS Atelier Morel
+001 122 332
+Active
+Décembre
+1
+—
+5 charges à valider
+11/01/2027
+Collaboratrice comptable
+Ouvrir
+0512 SARL Hôtel des Tilleuls
+002 233 443
+Active
+Décembre
+1
+—
+2 charges à valider
+15/03/2027
+Collaboratrice comptable
+Ouvrir
+0633 SAS Lebrun Mobile
+004 459 954
+Active
+Décembre
+1
+11 · 8 041,13 € dont 3 013,45 € en retard
+2 charges à valider
+10/01/2027
+Collaboratrice comptable
+Ouvrir
+0641 SAS Mobile Express
+005 569 900
+Active
+Décembre
+3
+23 · 22 324,35 € dont 1 353,20 € en retard
+5 charges à valider
+06/01/2027
+Collaboratrice comptable
+Ouvrir
+0655 SARL Troc Multimédia
+006 679 310
+Active
+Décembre
+1
+6 · 4 826,20 € dont 3 215,30 € en retard
+3 charges à valider Crédit de TVA de départ à vérifier
+01/02/2027
+Collaboratrice comptable
+Ouvrir
+0702 SAS Maison Ferrand
+007 788 995
+Active
+Décembre
+5
+20 · 3 814,39 € dont 245,55 € en retard
+5 charges à valider
+04/01/2027
+Collaboratrice comptable
+Ouvrir
+0731 SARL Café Rivoli
+009 663 345
+Lien terminé Lien terminé le 30/11/2027 à l'initiative du client
+—
+—
+—
+—
+—
+Collaboratrice comptable
+Ouvrir

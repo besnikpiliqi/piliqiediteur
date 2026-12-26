@@ -1,0 +1,18 @@
+W13d : 4 pages ; 0 problèmes ; 4 avertissements ; base f6f8bcbb ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 23, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W13)
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 433 : `N18.8-saisie-ecriture-de-paie` · code non lu dans « La page `N18.8-saisie-ecriture-de-paie`, déjà dessinée (passe C), n’avait pas de carte : elle en reç… · images-module-18/index.html
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 435 : carte `N18.9-ecriture-d-affectation-et-de-distribution` · la consigne ne donne pas le titre de la carte · images-module-18/index.html
+  à relire données fixes : 1 ligne(s) « États illustratifs du lot W13 » ajoutée(s) à la fin
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W13) : maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (2313), maquette-et-cahier/maquette/ (1)
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 367 : La page de départ porte toute sa CSS en ligne : la copie dans `images-module-16/` n'a aucun chemin à corriger. [précision de la façon] · N16.7-plan-standard-du-cabinet.html
+  hors porte l. 368 : Compte : Claire D., Propriétaire du cabinet (Cabinet Exemple), comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · N16.7-plan-standard-du-cabinet.html
+  hors porte l. 370 : Menu du cabinet : « Plan standard » s'ajoute après « Identité du cabinet », page en cours. [cours] · N16.7-plan-standard-du-cabinet.html
+  hors porte l. 383 : Au-dessus du tableau, l'étiquette « Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026 » : le tablea… [montre sept sans nombre total] · N16.7-plan-standard-du-cabinet.html
+  hors porte l. 403 : aspect de « Valider le travail » (la porte ne compare pas l’aspect) · N18.9-ecriture-d-affectation-et-de-distribution.html
+  hors porte l. 397 : Compte : Claire D., signataire du dossier 0512 SARL Hôtel des Tilleuls (Tenue dans PILIQI), comme la page de départ. La… [compte, scène ou données : la porte ne les vérifie pas] · N18.9-ecriture-d-affectation-et-de-distribution.html
+  hors porte l. 398 : derrière la fenêtre (la page de départ, avec ces changements) [intitulé de l’écran] · N18.9-ecriture-d-affectation-et-de-distribution.html
+  hors porte l. 399 : « Payée le 05/07/2027 » → « Décidée » (deux fois, une par associé) [deux fois associé] · N18.9-ecriture-d-affectation-et-de-distribution.html
+  hors porte l. 400 : « 2777 déposée le 12/08/2027 » → « — » (deux fois) [deux fois] · N18.9-ecriture-d-affectation-et-de-distribution.html
+  hors porte l. 403 : la fenêtre ouverte (`role="dialog"`), dans l'aspect de la fenêtre « Valider le travail » de `images-module-11/N11.9-val… [l'aspect] · N18.9-ecriture-d-affectation-et-de-distribution.html
+  hors porte l. 433 : La page `N18.8-saisie-ecriture-de-paie`, déjà dessinée (passe C), n’avait pas de carte : elle en reçoit une ici, et le … [déjà dessinée passe n’avait elle reçoit ici chapeau compte] · index.html
+  hors porte l. 435 : (ses quatre images existent déjà : ne les recapture pas, la page ne change pas) [la page ne change pas : vérifié avec les pages hors plan] · index.html

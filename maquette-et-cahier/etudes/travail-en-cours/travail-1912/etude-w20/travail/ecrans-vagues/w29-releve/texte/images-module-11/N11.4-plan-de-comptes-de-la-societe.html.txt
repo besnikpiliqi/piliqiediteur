@@ -1,0 +1,92 @@
+Plan de comptes · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Plan de comptes : la liste datée des comptes de PILIQI, gardée entière, que la société complète de ses subdivisions, et, pour chaque compte, le compte des écritures générées désigné à partir d'une date ; la page s'ouvre du bouton « Plan de comptes » du grand livre (comptabilite-cloture-banque-et-tresorerie.md l. 55 à 57).
+Ajout · le tableau, en extrait, a la disposition du plan standard du cabinet ; chaque subdivision a son numéro de chiffres seulement, douze au plus, qui prolonge celui de son compte parent, et son intitulé de 100 caractères au plus (comptabilite-cloture-banque-et-tresorerie.md l. 56 ; production-comptable-du-cabinet.md l. 19).
+Ajout · « Désigner une subdivision » : la désignation s'ajoute, datée, sans rien retirer ni changer aucune écriture enregistrée ; sans désignation, une écriture générée prend le compte de PILIQI (comptabilite-cloture-banque-et-tresorerie.md l. 59).
+Ajout · « Supprimer » sur une subdivision sans écriture, « Archiver » sur une subdivision qui porte une écriture, « Changer l'intitulé » seulement tant qu'aucun exercice clos ne porte d'écriture sur elle (ici 606410, pas 401100) ; une subdivision archivée ne reçoit plus d'écriture et reste au grand livre, à la balance et au FEC (comptabilite-cloture-banque-et-tresorerie.md l. 58).
+Ajout · la liste « Subdivisions archivées » (comptabilite-cloture-banque-et-tresorerie.md l. 58).
+Données fixes · un extrait de cinq comptes de PILIQI ; les subdivisions, leurs intitulés, leurs dates et les écritures qu'elles portent sont inventés : 401100 porte des écritures d'un exercice clos, d'où l'absence de « Changer l'intitulé » (comptabilite-cloture-banque-et-tresorerie.md l. 56 à 59).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Plan de comptes
+Ouvrir une subdivision
+Votre plan est la liste datée des comptes de PILIQI, gardée entière, que vous complétez de vos subdivisions. Pour chaque compte de PILIQI, vous pouvez désigner l'une de vos subdivisions pour les écritures générées, à partir d'une date, sans changer aucune écriture enregistrée ; sans désignation, elles prennent le compte de PILIQI.
+[CHAMP ]
+Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026
+Compte de PILIQI Intitulé Vos subdivisions Compte des écritures générées Depuis le Gestes
+401
+Fournisseurs
+1 subdivision
+— (compte de PILIQI)
+—
+Désigner une subdivision
+401100
+Fournisseurs de marchandises
+Porte des écritures
+Archiver
+512
+Banques
+2 subdivisions
+512100
+01/01/2027
+Désigner une subdivision
+512100
+Banque principale
+Porte des écritures
+Archiver
+512200
+Banque du prêt
+Porte des écritures
+Archiver
+6064
+Fournitures administratives
+1 subdivision
+— (compte de PILIQI)
+—
+Désigner une subdivision
+606410
+Fournitures de bureau · Paris 11e
+Aucune écriture
+Changer l'intitulé
+Supprimer
+6226
+Honoraires
+Aucune
+— (compte de PILIQI)
+—
+44566
+TVA sur autres biens et services
+Aucune
+— (compte de PILIQI)
+—
+Subdivisions archivées
+Numéro Intitulé Compte de PILIQI Archivée le Ce qui reste
+512300
+Ancien compte courant
+512 · Banques
+15/06/2027
+Ne reçoit plus d'écriture ; reste au grand livre, à la balance et au FEC.

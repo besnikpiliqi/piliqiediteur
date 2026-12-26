@@ -1,0 +1,841 @@
+{
+ "partie": "24",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "E24.1-verification-validee-abonnement-administrateur",
+   "index": 3,
+   "libelle": "MB M. Bailly Administrateur de tous les établissements",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "E24.2-societe-suspendue-pour-impaye-administrateur",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+   "index": 38,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+   "index": 44,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+   "index": 50,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+   "index": 60,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel",
+   "index": 66,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+   "index": 38,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+   "index": 44,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+   "index": 50,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+   "index": 60,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-avec-nouvel-2",
+   "index": 66,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E24.5-etablissements-compte-ce-mois",
+   "index": 38,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-etablissements-compte-ce-mois",
+   "index": 44,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-etablissements-compte-ce-mois",
+   "index": 60,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-fermer-un-etablissement-fenetre",
+   "index": 38,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-fermer-un-etablissement-fenetre",
+   "index": 44,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-fermer-un-etablissement-fenetre",
+   "index": 60,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-fermer-un-etablissement-fenetre",
+   "index": 62,
+   "libelle": "Fermer",
+   "cible": "E24.5-etablissements-compte-ce-mois",
+   "raison": "page sous la fenêtre (même fond) ; « au plus proche » : la page sans fenêtre est dessinée avec un fond presque identique"
+  },
+  {
+   "page": "E24.5-fermer-un-etablissement-fenetre",
+   "index": 63,
+   "libelle": "Annuler",
+   "cible": "E24.5-etablissements-compte-ce-mois",
+   "raison": "page sous la fenêtre (même fond) ; « au plus proche » : la page sans fenêtre est dessinée avec un fond presque identique"
+  },
+  {
+   "page": "E24.5-rouvrir-un-etablissement-fenetre",
+   "index": 38,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-rouvrir-un-etablissement-fenetre",
+   "index": 44,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-rouvrir-un-etablissement-fenetre",
+   "index": 60,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "même fenêtre « Fermer l'établissement » dessinée pour un autre établissement de la Maison Ferrand (Marigot) : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "E24.5-rouvrir-un-etablissement-fenetre",
+   "index": 62,
+   "libelle": "Fermer",
+   "cible": "E24.5-etablissements-compte-ce-mois",
+   "raison": "page sous la fenêtre (même fond) ; « au plus proche » : la page sans fenêtre est dessinée avec un fond presque identique"
+  },
+  {
+   "page": "E24.5-rouvrir-un-etablissement-fenetre",
+   "index": 63,
+   "libelle": "Annuler",
+   "cible": "E24.5-etablissements-compte-ce-mois",
+   "raison": "page sous la fenêtre (même fond) ; « au plus proche » : la page sans fenêtre est dessinée avec un fond presque identique"
+  },
+  {
+   "page": "N24.5-liste-etablissements-maison-ferrand-apres-reouve",
+   "index": 62,
+   "libelle": "Fermer l’établissement",
+   "cible": "E24.5-fermer-un-etablissement-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E24.7-a-attribuer-importer-en-charge-de-toute-la-societe",
+   "index": 29,
+   "libelle": "Importer en charge de toute la société",
+   "cible": "E24.7-importer-en-charge-facture-de-piliqi",
+   "raison": "« Importer en charge de toute la société » sur une ligne adressée au seul SIREN d'un autre fournisseur (Distrimobile France) : la même fenêtre, dessinée pour la facture de PILIQI (type proposé « Abonnements et logiciels » ; autre fournisseur, même compte) ; la note de cette page parle d'une saisie préremplie, la fenêtre dessinée ensuite demande le type"
+  },
+  {
+   "page": "E24.7-a-attribuer-sans-le-bouton",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur d’une sélection",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "R24.1-inviter-sur-piliqi-qui-paie",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "R24.1-dossiers-invitations-envoyees-qui-paie",
+   "raison": "page sous la fenêtre (même fond) ; « au plus proche » : la page sans fenêtre est dessinée avec un fond presque identique"
+  },
+  {
+   "page": "R24.1-inviter-sur-piliqi-qui-paie",
+   "index": 32,
+   "libelle": "Annuler",
+   "cible": "R24.1-dossiers-invitations-envoyees-qui-paie",
+   "raison": "page sous la fenêtre (même fond) ; « au plus proche » : la page sans fenêtre est dessinée avec un fond presque identique"
+  },
+  {
+   "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+   "index": 38,
+   "libelle": "Ajouter un moyen de paiement",
+   "cible": "EM24.12-email-alerte-moyen-de-paiement-change",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "index": 32,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "index": 33,
+   "libelle": "Passer à l’année : 15 % de moins",
+   "cible": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "index": 34,
+   "libelle": "Changer",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "index": 35,
+   "libelle": "Voir les factures de PILIQI",
+   "cible": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+   "index": 32,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+   "index": 33,
+   "libelle": "Passer à l’année : 15 % de moins",
+   "cible": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+   "index": 34,
+   "libelle": "Changer",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres",
+   "index": 35,
+   "libelle": "Voir les factures de PILIQI",
+   "cible": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "index": 32,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "index": 33,
+   "libelle": "Passer à l’année : 15 % de moins",
+   "cible": "N24.1-fenetre-passer-annee-cabinet-exemple-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "index": 34,
+   "libelle": "Changer",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "index": 35,
+   "libelle": "Voir les factures de PILIQI",
+   "cible": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "index": 36,
+   "libelle": "Résilier l’abonnement",
+   "cible": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple-apres",
+   "index": 32,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple-apres",
+   "index": 33,
+   "libelle": "Passer à l’année : 15 % de moins",
+   "cible": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple-apres",
+   "index": 34,
+   "libelle": "Changer",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple-apres",
+   "index": 35,
+   "libelle": "Voir les factures de PILIQI",
+   "cible": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-passer-annee-cabinet-exemple-apres",
+   "index": 36,
+   "libelle": "Résilier l’abonnement",
+   "cible": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "index": 33,
+   "libelle": "Passer à l’année : 15 % de moins",
+   "cible": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "index": 35,
+   "libelle": "Voir les factures de PILIQI",
+   "cible": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "index": 36,
+   "libelle": "Résilier l’abonnement",
+   "cible": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres",
+   "index": 32,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres",
+   "index": 33,
+   "libelle": "Passer à l’année : 15 % de moins",
+   "cible": "N24.1-fenetre-passer-annee-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres",
+   "index": 34,
+   "libelle": "Changer",
+   "cible": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres",
+   "index": 35,
+   "libelle": "Voir les factures de PILIQI",
+   "cible": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres",
+   "index": 36,
+   "libelle": "Résilier l’abonnement",
+   "cible": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N24.1-abonnement-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur d’une sélection",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N24.1-abonnement-a-l-annee",
+   "index": 23,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "raison": "seule fenêtre « Changer votre formule et vos options » de l'Hôtel des Tilleuls (payé à l'année) ; elle montre 20 factures en plus, pas les 40 de la page source : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "N24.1-abonnement-nombre-de-factures-proche",
+   "index": 24,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "raison": "seule fenêtre « Changer votre formule et vos options » de l'Hôtel des Tilleuls : 20 factures comprises, payé à l'année, sans option ; la page est dans le même état (avant la hausse à 40) ; la fenêtre est datée du 03/12/2027 (4 sur 20), la page d'un autre jour"
+  },
+  {
+   "page": "N24.1-abonnement-au-dela-du-nombre",
+   "index": 23,
+   "libelle": "Prendre plus de factures",
+   "cible": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "raison": "note de N24.1-nombre-de-factures-proche : « Prendre plus de factures » ouvre N24.10-prendre-plus-de-factures-a-l-annee ; la fenêtre est datée du 03/12 (4 sur 20) alors que la page est du 24/11 (16 sur 20) ou du 30/11 (27 sur 20)"
+  },
+  {
+   "page": "N24.1-abonnement-au-dela-du-nombre",
+   "index": 24,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "raison": "seule fenêtre « Changer votre formule et vos options » de l'Hôtel des Tilleuls : 20 factures comprises, payé à l'année, sans option ; la page est dans le même état (avant la hausse à 40) ; la fenêtre est datée du 03/12/2027 (4 sur 20), la page d'un autre jour"
+  },
+  {
+   "page": "N24.1-abonnement-annee-qui-se-renouvelle",
+   "index": 23,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "raison": "seule fenêtre « Changer votre formule et vos options » de l'Hôtel des Tilleuls (payé à l'année) ; elle montre 20 factures en plus, pas les 40 de la page source : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "index": 27,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012 ; la …000010 n'est pas dessinée) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "index": 30,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "index": 31,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "index": 32,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.3-fenetre-carte",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (SEPA enregistré, mêmes chiffres) ; état fermé non dessiné"
+  },
+  {
+   "page": "N24.3-fenetre-carte",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (SEPA enregistré, mêmes chiffres) ; état fermé non dessiné"
+  },
+  {
+   "page": "N24.3-fenetre-carte",
+   "index": 30,
+   "libelle": "Continuer sur la page de Prestataire d’encaissement (fictif)",
+   "cible": "N24.9-moyen-enregistre",
+   "raison": "même écran de retour du prestataire ; le moyen dessiné est un prélèvement SEPA, pas la carte •••• 4242 : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.3-fenetre-code-incorrect",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (SEPA enregistré, mêmes chiffres) ; état fermé non dessiné"
+  },
+  {
+   "page": "N24.3-fenetre-code-incorrect",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (SEPA enregistré, mêmes chiffres) ; état fermé non dessiné"
+  },
+  {
+   "page": "N24.3-fenetre-prelevement-sepa",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (SEPA enregistré, mêmes chiffres) ; état fermé non dessiné"
+  },
+  {
+   "page": "N24.3-fenetre-prelevement-sepa",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (SEPA enregistré, mêmes chiffres) ; état fermé non dessiné"
+  },
+  {
+   "page": "N24.3-regler-maintenant-choix",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-en-retard",
+   "raison": "page « Abonnement » de S. Haddad en retard (reste dû 270 €, facture …000010) sous la fenêtre"
+  },
+  {
+   "page": "N24.3-regler-maintenant-choix",
+   "index": 30,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-en-retard",
+   "raison": "page « Abonnement » de S. Haddad en retard (reste dû 270 €, facture …000010) sous la fenêtre"
+  },
+  {
+   "page": "N24.3-regler-maintenant-rien-a-payer",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-en-retard",
+   "raison": "page « Abonnement » de S. Haddad en retard (reste dû 270 €, facture …000010) sous la fenêtre"
+  },
+  {
+   "page": "N24.3-regler-maintenant-rien-a-payer",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-en-retard",
+   "raison": "page « Abonnement » de S. Haddad en retard (reste dû 270 €, facture …000010) sous la fenêtre"
+  },
+  {
+   "page": "N24.3-regler-maintenant-virement",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-en-retard",
+   "raison": "page « Abonnement » de S. Haddad en retard (reste dû 270 €, facture …000010) sous la fenêtre"
+  },
+  {
+   "page": "N24.3-regler-maintenant-virement",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-en-retard",
+   "raison": "page « Abonnement » de S. Haddad en retard (reste dû 270 €, facture …000010) sous la fenêtre"
+  },
+  {
+   "page": "N24.4-resilier-date-future",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (mêmes chiffres, 245 € HT)"
+  },
+  {
+   "page": "N24.4-resilier-date-future",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (mêmes chiffres, 245 € HT)"
+  },
+  {
+   "page": "N24.4-resilier-fenetre",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (mêmes chiffres, 245 € HT)"
+  },
+  {
+   "page": "N24.4-resilier-fenetre",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (mêmes chiffres, 245 € HT)"
+  },
+  {
+   "page": "N24.4-resilier-refus-code",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (mêmes chiffres, 245 € HT)"
+  },
+  {
+   "page": "N24.4-resilier-refus-code",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (mêmes chiffres, 245 € HT)"
+  },
+  {
+   "page": "N24.4-resilier-refus-nom",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (mêmes chiffres, 245 € HT)"
+  },
+  {
+   "page": "N24.4-resilier-refus-nom",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "page « Abonnement » de S. Haddad sous la fenêtre (mêmes chiffres, 245 € HT)"
+  },
+  {
+   "page": "N24.4-resilier-refus-poste-reconnu",
+   "index": 26,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-poste-reconnu",
+   "raison": "après le refus d'un poste reconnu, la page « Abonnement » montre l'alerte sans boutons (poste-reconnu) ; l'état « boutons visibles » est presque identique mais n'est pas la suite du refus"
+  },
+  {
+   "page": "N24.4-resilier-refus-poste-reconnu",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-poste-reconnu",
+   "raison": "après le refus d'un poste reconnu, la page « Abonnement » montre l'alerte sans boutons (poste-reconnu) ; l'état « boutons visibles » est presque identique mais n'est pas la suite du refus"
+  },
+  {
+   "page": "N24.4-resilier-a-l-annee",
+   "index": 23,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "raison": "seule fenêtre « Changer votre formule et vos options » de l'Hôtel des Tilleuls (payé à l'année) ; elle montre 20 factures en plus, pas les 40 de la page source : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "N24.6-avoir-de-piliqi",
+   "index": 27,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012 ; la …000010 n'est pas dessinée) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-avoir-de-piliqi",
+   "index": 30,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-avoir-de-piliqi",
+   "index": 31,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-avoir-de-piliqi",
+   "index": 32,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-avoir-de-piliqi",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-de-piliqi-deux-territoires",
+   "index": 27,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012 ; la …000010 n'est pas dessinée) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-de-piliqi-deux-territoires",
+   "index": 30,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-de-piliqi-deux-territoires",
+   "index": 31,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-de-piliqi-deux-territoires",
+   "index": 32,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-de-piliqi-deux-territoires",
+   "index": 33,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-de-piliqi-deux-territoires",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000012, autre numéro et autre mois) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-de-l-annee",
+   "index": 28,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-factures-au-dela",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000003 ; la …000002 n'est pas dessinée) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-de-l-annee",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "raison": "la page sous l'aperçu est la liste « Factures de PILIQI », non dessinée pour l'Hôtel des Tilleuls mais dessinée pour S. Haddad (SAS Mobile Express) : autre exemple, état le plus proche"
+  },
+  {
+   "page": "N24.6-facture-de-l-annee",
+   "index": 31,
+   "libelle": "Fermer",
+   "cible": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "raison": "la page sous l'aperçu est la liste « Factures de PILIQI », non dessinée pour l'Hôtel des Tilleuls mais dessinée pour S. Haddad (SAS Mobile Express) : autre exemple, état le plus proche"
+  },
+  {
+   "page": "N24.6-facture-factures-au-dela",
+   "index": 28,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-factures-au-dela",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000003 ; la …000002 n'est pas dessinée) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-factures-au-dela",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "raison": "la page sous l'aperçu est la liste « Factures de PILIQI », non dessinée pour l'Hôtel des Tilleuls mais dessinée pour S. Haddad (SAS Mobile Express) : autre exemple, état le plus proche"
+  },
+  {
+   "page": "N24.6-facture-factures-au-dela",
+   "index": 31,
+   "libelle": "Fermer",
+   "cible": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "raison": "la page sous l'aperçu est la liste « Factures de PILIQI », non dessinée pour l'Hôtel des Tilleuls mais dessinée pour S. Haddad (SAS Mobile Express) : autre exemple, état le plus proche"
+  },
+  {
+   "page": "N24.6-facture-hausse-en-cours-d-annee",
+   "index": 28,
+   "libelle": "Télécharger le PDF",
+   "cible": "N24.6-facture-factures-au-dela",
+   "raison": "même aperçu de PDF d'une facture de PILIQI du même compte (facture …000003 ; la …000002 n'est pas dessinée) : état dessiné le plus proche"
+  },
+  {
+   "page": "N24.6-facture-hausse-en-cours-d-annee",
+   "index": 30,
+   "libelle": "Fermer",
+   "cible": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "raison": "la page sous l'aperçu est la liste « Factures de PILIQI », non dessinée pour l'Hôtel des Tilleuls mais dessinée pour S. Haddad (SAS Mobile Express) : autre exemple, état le plus proche"
+  },
+  {
+   "page": "N24.6-facture-hausse-en-cours-d-annee",
+   "index": 31,
+   "libelle": "Fermer",
+   "cible": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "raison": "la page sous l'aperçu est la liste « Factures de PILIQI », non dessinée pour l'Hôtel des Tilleuls mais dessinée pour S. Haddad (SAS Mobile Express) : autre exemple, état le plus proche"
+  },
+  {
+   "page": "N24.9-moyen-refuse",
+   "index": 0,
+   "libelle": "Revenir à l’abonnement",
+   "cible": "N24.1-abonnement-actif",
+   "raison": "retour à la page « Abonnement » de S. Haddad : le moyen est refusé, rien n'est changé, SEPA …1234 reste enregistré"
+  },
+  {
+   "page": "N24.10-changer-votre-formule-refus-poste-reconnu",
+   "index": 26,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-poste-reconnu",
+   "raison": "après le refus d'un poste reconnu : page « Abonnement » avec l'alerte, sans boutons"
+  },
+  {
+   "page": "N24.10-changer-votre-formule-refus-poste-reconnu",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-poste-reconnu",
+   "raison": "après le refus d'un poste reconnu : page « Abonnement » avec l'alerte, sans boutons"
+  },
+  {
+   "page": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N24.1-abonnement-nombre-de-factures-proche",
+   "raison": "la note de N24.1-nombre-de-factures-proche dit que « Prendre plus de factures » ouvre cette fenêtre ; page de l'Hôtel des Tilleuls payée à l'année, 20 factures comprises"
+  },
+  {
+   "page": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "N24.1-abonnement-nombre-de-factures-proche",
+   "raison": "la note de N24.1-nombre-de-factures-proche dit que « Prendre plus de factures » ouvre cette fenêtre ; page de l'Hôtel des Tilleuls payée à l'année, 20 factures comprises"
+  },
+  {
+   "page": "N24.13-revenir-au-mois-fenetre",
+   "index": 23,
+   "libelle": "Changer votre formule et vos options",
+   "cible": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "raison": "seule fenêtre « Changer votre formule et vos options » de l'Hôtel des Tilleuls (payé à l'année) ; elle montre 20 factures en plus, pas les 40 de la page source : état dessiné le plus proche, même compte"
+  },
+  {
+   "page": "N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne",
+   "index": 4,
+   "libelle": "BQ BOULANGERIE DES QUAIS SIREN 004 981 270",
+   "cible": "N24.14-a-faire-cabinet-attend-votre-lien",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "EM24.14-email-premiere-facture-au-dela",
+   "index": 1,
+   "libelle": "Prendre plus de factures",
+   "cible": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "raison": "note de N24.1-nombre-de-factures-proche : « Prendre plus de factures » ouvre N24.10-prendre-plus-de-factures-a-l-annee ; la fenêtre est datée du 03/12 (4 sur 20) alors que la page est du 24/11 (16 sur 20) ou du 30/11 (27 sur 20)"
+  }
+ ]
+}

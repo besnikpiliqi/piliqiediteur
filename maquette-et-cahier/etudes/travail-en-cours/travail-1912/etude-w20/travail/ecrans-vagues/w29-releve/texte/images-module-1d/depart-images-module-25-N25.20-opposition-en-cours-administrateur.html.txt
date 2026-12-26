@@ -1,0 +1,38 @@
+Opposition : récupération en cours, administrateur
+Annotation de maquette · ne se code pas
+Nouvel écran · Page d'opposition de la société : ouverte par le lien de l'e-mail ou l'« À faire », connecté.
+Ajout · « Une récupération de l'accès du propriétaire [ou : un transfert de la propriété] a été demandée. Le code du courrier a été saisi le JJ/MM. Sans opposition avant le JJ/MM à HH h, l'éditeur la termine. » ; « Je m'oppose » avec la double authentification ; ni le nom du demandeur ni ses pièces (administration-de-l-editeur.md l. 92).
+D4 · sept jours d'opposition ; aucun compte ne sait qui s'est opposé (administration-de-l-editeur.md l. 48).
+Données fixes · société et dates de la maquette.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur de tous les établissements
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Abonnement
+Données personnelles
+API et webhooks
+Intégrations
+S'opposer à une récupération de l'accès du propriétaire
+SAS Mobile Express · propriétaire et administrateurs de tous les établissements
+Opposition
+Une récupération de l'accès du propriétaire a été demandée. Le code du courrier a été saisi le 02/12/2027. Sans opposition avant le 09/12/2027 à 14 h, l'éditeur la termine.
+Vous ne voyez ni le nom du demandeur ni ses pièces. Si cette demande ne vient pas de votre société, opposez-vous : la procédure s'arrête.
+Pour vous opposer, confirmez avec votre code de double authentification.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.
+Je m'oppose

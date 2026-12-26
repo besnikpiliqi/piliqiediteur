@@ -1,0 +1,322 @@
+Charge ajoutée · signataire · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Charge ajoutée, vue par Paul R., signataire : après « Ajouter la charge », la case « Transport de marchandises, novembre 2027 » passe à ✓ (validée), la charge entre dans la liste de novembre 2027 et les totaux suivent (charges-et-tva.md l. 25 et l. 44).
+Ajout · La charge naît validée : ni « à valider » ni « renvoyée » ; elle compte dans les charges validées, la TVA récupérée et la TVA déductible du mois (charges-et-tva.md l. 19 et l. 20).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Espace relié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Signataire marque les pièces, valide les charges, prépare le ZIP
+Charge ajoutée et validée
+Transport de marchandises, novembre 2027.
+Charges validées en 2027
+96 650,20 €
+Hors taxes · 152 charges validées
+TVA récupérée
+15 069,80 €
+Sur les charges validées
+À valider
+1
+Déposées, à vous de valider
+Renvoyées à la société
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Paris 11e · Oberkampf et Montreuil · Croix-de-Chavaux
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Supprimer un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv. J
+Févr. F
+Mars M
+Avr. A
+Mai M
+Juin J
+Juil. J
+Août A
+Sept. S
+Oct. O
+Nov. N
+Déc. D
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Fournitures
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Transport de marchandises
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Autres
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI du Commerce N° PAR-LOY-11 Plateforme agréée
+Paris 11e · Oberkampf
+6 120,00 €
+1 020,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Électricité Pièce du 05/11/2027
+Énergie Locale N° EL-2027-7711 Plateforme agréée
+Montreuil · Croix-de-Chavaux
+516,00 €
+86,00 €
+Corriger
+! À valider
+Fournitures Pièce du 08/11/2027
+Pro Mobile Distribution N° PMD-2210 Plateforme agréée
+Paris 11e · Oberkampf
+1 320,00 €
+220,00 €
+Valider
+✓ Validée Validée par le cabinet
+Transport de marchandises Pièce du 22/11/2027
+Fret Express N° FE-27-4502 Saisie du comptable
+Paris 11e · Oberkampf
+288,00 €
+48,00 €
+Corriger
+Total du mois
+8 244,00 €
+1 374,00 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+14 312,00 €
+ventes nettes des avoirs
+TVA déductible
+9 073,00 €
+achats et charges validées
+TVA du mois (réelle)
+5 239,00 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+4 868,00 €
+avec les 2 charges à valider
+Sans le report du crédit de TVA : votre lien n'ouvre que 2 des 3 établissements, le crédit de la société n'est pas compté ici.

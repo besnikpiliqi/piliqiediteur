@@ -1,0 +1,125 @@
+Facture reçue TRV-2027-11-0771
+Annotation de maquette · ne se code pas
+Exemple · Le transport de marchandises achetées n'est pas une charge : ses frais d'approche entrent dans le coût du stock de l'achat, répartis entre ses lignes selon leur valeur, et sa TVA se déduit comme celle d'un achat (règle « Achats et stock »).
+Exemple · Une facture de transport rattachée à aucun achat de marchandises est une charge : le geste « Importer en charge » reste offert pour ce cas.
+Proposition de Claude · Le geste « Rattacher à une facture d'achat » depuis une facture reçue n'est écrit dans aucune règle (elle dit seulement que la facture du transporteur « rattachée à la facture des marchandises » est un achat) : il est proposé ici, à côté de « Importer en charge », qui lui-même est une proposition.
+Proposition de Claude · Le geste « Importer en charge » n'est écrit dans aucune règle (la règle dit seulement qu'une facture de frais reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5) : il range la facture en charge « à valider » de la société, avec ses montants, sans rien créer d'autre.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+TRV-2027-11-0771
+Reçues
+Facture reçue · TRV-2027-11-0771
+Rattacher à une facture d'achat Importer en charge Refuser Contester
+Cette facture mentionne la commande F63759 de Reconditionneur Atlantique, livrée le 22/11/2027 : elle peut se rattacher à la facture d'achat ACH-MTR-2027-000089.
+Document
+Transports Rapides du Val SARL au capital de 60 000 € · RCS Créteil 16 rue des Entrepôts, 94120 Fontenay-sous-Bois SIREN 005 466 032 · SIRET 005 466 032 58502 N° de TVA FR64005466032
+FACTURE
+N° TRV-2027-11-0771 Date d'émission : 24/11/2027 Livraison du 22/11/2027
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Prestation de services
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+TRA
+Transport de 3 colis (34 articles), commande F63759 de Reconditionneur Atlantique, livrée le 22/11/2027 à Montreuil
+1
+38,00
+—
+20 %
+38,00 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+38,00 €
+7,60 €
+45,60 €
+Total HT 38,00 €
+Total TVA 7,60 €
+Net à payer 45,60 €
+Échéance : 24/12/2027 · Règlement : Virement
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Transports Rapides du Val
+SIREN du fournisseur 005 466 032
+Numéro TRV-2027-11-0771
+Date 24/11/2027
+Reçue le 24/11/2027
+Nature Services
+Adresse de réception 005569900_00556990067341
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Transport de 3 colis (34 articles), commande F63759 de Reconditionneur Atlantique, livrée le 22/11/2027 à Montreuil
+38,00 €
+20 %
+7,60 €
+45,60 €
+Total
+38,00 €
+7,60 €
+45,60 €
+Historique des statuts
+Date
+Statut
+Détail
+24/11/2027
+Déposée par le fournisseur
+statut 200
+24/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

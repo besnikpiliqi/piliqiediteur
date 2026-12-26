@@ -1,0 +1,1 @@
+{"le": "2026-12-12T10:59:59.146Z", "t": "Point 1 (Nettoyage des fonctions SQL dans down()) : très propre. Veillez juste à ce que GardesDeLaVente::retirer('factures') soit appelé avant Schema::dropIfExists('factures') (ou qu'il utilise DROP TRIGGER IF EXISTS), sinon un migrate:rollback ou migrate:fresh bloquera en disant que la table factures n'existe déjà plus."}

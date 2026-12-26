@@ -1,0 +1,85 @@
+Jeton non copié : le message
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.4 · après « Fermer quand même » : la page rappelle qu'un jeton non copié ne se relit plus.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · alerte « Ce jeton a été créé, mais il ne se montre qu'une fois : révoquez-le et créez-en un autre. » (api-et-webhooks.md l. 24).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+API et webhooks
+Un jeton permet à un outil (site de vente, logiciel de gestion) de lire ou d'écrire dans PILIQI à votre nom. Un webhook prévient cet outil quand un document change.
+Documentation de l'API Révoquer tous les jetons Créer un jeton
+Ce jeton a été créé, mais il ne se montre qu'une fois : révoquez-le et créez-en un autre.
+Jetons
+Webhooks
+Conditions d'utilisation
+Jetons actifs 4 dont 1 près d'expirer
+Adresses de webhook 3 1 en échec · 1 désactivée
+Appels aujourd'hui 412 2 refusés par la limite
+Tous
+Actifs
+Près d'expirer
+Expirés
+Révoqués
+Jeton
+Portée
+Créé par
+Expire le
+Dernière utilisation
+État
+Boutique en ligne
+pq1_3f9c… · Clients, devis, factures, paiements
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+01/05/2028
+03/12/2027 à 09:07
+Actif
+Export comptable
+pq1_b7e2… · Factures, avoirs, factures d'achat, charges
+Toute la société
+S. Haddad
+10/01/2028
+02/12/2027 à 23:00
+Actif
+Tableau de stock
+pq1_d418… · Produits et services, stock
+Vincennes · Château
+L. Fontaine
+17/12/2027
+03/12/2027 à 06:00
+Expire le 17/12/2027
+Ancien site
+pq1_5a0d… · Clients, factures
+Paris 11e · Oberkampf
+S. Haddad
+01/03/2028
+20/11/2027 à 17:32
+Révoqué le 21/11/2027
+Test d'import
+pq1_c92b… · Clients, produits et services
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+08/09/2027
+07/09/2027 à 14:12
+Expiré le 08/09/2027
+La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat.
+i
+PILIQI ne couvre que ce qui est enregistré dans PILIQI et n'écrit jamais qu'un outil est « dispensé » ni « conforme » (BOI-TVA-DECLA-30-10-30, § 40 et 280).

@@ -1,0 +1,1899 @@
+{
+ "partie": "etablissement/equipe",
+ "ecrans": [
+  {
+   "code": "B",
+   "galerie": "Temps 2 · l’établissement, l’équipe et les autorisations",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1/B-autorisations-observateur.html",
+     "titre": "Rôle et autorisations : observateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/B-autorisations-vendeur-occasion.html",
+     "titre": "Rôle et autorisations : vendeur d’un établissement « Objets d’occasion »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/B-autorisations-vendeur.html",
+     "titre": "Rôle et autorisations : vendeur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/B-cocher-je-vends.html",
+     "titre": "Cocher « Je vends moi-même ici »",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/B-equipe.html",
+     "titre": "Équipe de l’établissement",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Équipe de l’établissement",
+     "Je vends moi-même ici",
+     "M. Joseph",
+     "D. Roux",
+     "A. Vidal",
+     "T. Girard",
+     "E. Caron"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "CF C. Ferrand vous Propriétaire Tous les droits35719046 Je vends moi-même iciiCochée, elle vous donne ici les autorisations de vente (créer ",
+     "MJ M. Joseph Responsable46091825 Dernière connexion aujourd’hui à 08:31 Actif AutorisationsTous les droits iciTélécharger les documents Rôle",
+     "DR D. Roux Vendeur91836240 Dernière connexion le 29/11/2027 à 10:02 Actif Autorisations17 sur 51 Mot de passe : encore son identifiant Rôle ",
+     "AV A. Vidal Observateur82876040 Dernière connexion le 01/12/2027 à 15:10 Actif Autorisations8 sur 51 Rôle et autorisations Nommer responsabl",
+     "SH S. Haddad vous Propriétaire Tous les droits48207913 Je vends moi-même iciiCochée, elle vous donne ici les autorisations de vente (créer e",
+     "TG T. Girard Vendeur90437215 Dernière connexion aujourd’hui à 09:05 Actif Autorisations18 sur 52 Rôle et autorisations Nommer responsableRed",
+     "EC E. Caron Observateur62905318 Dernière connexion le 14/10/2027 à 17:40 Suspendu Autorisations8 sur 52 Rôle et autorisations RéactiverRetir"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "A. Vidal",
+     "intitules": [
+      "A. Vidal",
+      "Rôle",
+      "Dans tout établissement",
+      "Revente d’articlesiCes autorisations n’existent que dans un établissement qui a coché « Revente d’articles ».",
+      "Vente",
+      "Réservées au propriétaire"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "VendeurVend et encaisse · 17 précochées",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "ObservateurConsulte · 8 précochées",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "/",
+       "type": "search"
+      },
+      {
+       "libelle": "Voir",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Modifier",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Archiver et restaurer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Modifier, supprimer un brouillon",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Envoyer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Voir les siennes",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Voir celles de toute l’équipe",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Envoyer et relancer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Preuves d’exonération, détaxe",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Contre-passer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Clôturer la journée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Consulter, exporter",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer et modifier",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Remises et prix d’un service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Relances automatiques",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Paramètres de l’établissement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Gérer le stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Valeur du stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Barème des prix de vente",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Valider",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer un ticket ou une facture",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Émettre",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Enregistrer un encaissement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Vendre sans stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Télécharger les documents par période",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": [
+      "Observateur82876040Actif",
+      "RôleiLe rôle n’est qu’un modèle : il précoche des autorisations, que vous cochez ou décochez ensuite une à une.Un vendeur ou un observateur ",
+      "4 sur 29",
+      "4 sur 15",
+      "0 sur 4",
+      "0 sur 3"
+     ]
+    },
+    {
+     "titre": "T. Girard",
+     "intitules": [
+      "T. Girard",
+      "Rôle",
+      "Dans tout établissement",
+      "Revente d’articlesiCes autorisations n’existent que dans un établissement qui a coché « Revente d’articles ».",
+      "Objets d’occasioniJamais précochée. Elle se coche par le propriétaire ou un administrateur de tous les établissements, j",
+      "Vente",
+      "Réservées au propriétaire"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "VendeurVend et encaisse · 17 précochées",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "ObservateurConsulte · 8 précochées",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "/",
+       "type": "search"
+      },
+      {
+       "libelle": "Voir",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Modifier",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Archiver et restaurer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Modifier, supprimer un brouillon",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Envoyer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Voir les siennes",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Voir celles de toute l’équipe",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Envoyer et relancer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Preuves d’exonération, détaxe",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Contre-passer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Clôturer la journée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Consulter, exporter",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer et modifier",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Déposer mes notes de frais",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Remises et prix d’un service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Relances automatiques",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Paramètres de l’établissement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Gérer le stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Valeur du stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Barème des prix de vente",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Valider",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Inscrire un rachat",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer un ticket ou une facture",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Émettre",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Enregistrer un encaissement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Vendre sans stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Télécharger les documents par période",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": [
+      "Vendeur90437215Actif",
+      "RôleiLe rôle n’est qu’un modèle : il précoche des autorisations, que vous cochez ou décochez ensuite une à une.Un vendeur ou un observateur ",
+      "13 sur 29",
+      "1 sur 15",
+      "1 sur 1",
+      "3 sur 4",
+      "0 sur 3"
+     ]
+    },
+    {
+     "titre": "D. Roux",
+     "intitules": [
+      "D. Roux",
+      "Rôle",
+      "Dans tout établissement",
+      "Revente d’articlesiCes autorisations n’existent que dans un établissement qui a coché « Revente d’articles ».",
+      "Vente",
+      "Réservées au propriétaire"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "VendeurVend et encaisse · 17 précochées",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "ObservateurConsulte · 8 précochées",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "/",
+       "type": "search"
+      },
+      {
+       "libelle": "Voir",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Modifier",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Archiver et restaurer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Modifier, supprimer un brouillon",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Envoyer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Voir les siennes",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Voir celles de toute l’équipe",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Envoyer et relancer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Preuves d’exonération, détaxe",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Contre-passer",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Clôturer la journée",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Consulter, exporter",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer et modifier",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Déposer mes notes de frais",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Remises et prix d’un service",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Relances automatiques",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Paramètres de l’établissement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Gérer le stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Valeur du stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Barème des prix de vente",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Valider",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Créer un ticket ou une facture",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Émettre",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Enregistrer un encaissement",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Vendre sans stock",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Télécharger les documents par période",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": [
+      "Vendeur91836240Actif",
+      "RôleiLe rôle n’est qu’un modèle : il précoche des autorisations, que vous cochez ou décochez ensuite une à une.Un vendeur ou un observateur ",
+      "13 sur 29",
+      "1 sur 15",
+      "3 sur 4",
+      "0 sur 3"
+     ]
+    },
+    {
+     "titre": "Cocher « Je vends moi-même ici »",
+     "intitules": [
+      "Cocher « Je vends moi-même ici »"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "B · Cocher « Je vends moi-même ici »",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/B-equipe.html"
+    },
+    {
+     "libelle": "Autres gestes : A. Vidal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Autres gestes : D. Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Autres gestes : E. Caron",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-vendeur-occasion.html"
+    },
+    {
+     "libelle": "Autres gestes : M. Joseph",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Autres gestes : T. Girard",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-vendeur-occasion.html"
+    },
+    {
+     "libelle": "Créer un compteN",
+     "sorte": "affiche",
+     "cible": "N1 · Créer un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/B-equipe.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "affiche",
+     "cible": "N1 · Nommer responsable · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/B-equipe.html"
+    },
+    {
+     "libelle": "Observateurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "affiche",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/B-equipe.html"
+    },
+    {
+     "libelle": "Responsables 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "affiche",
+     "cible": "N1 · Retirer de la société · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/B-equipe.html"
+    },
+    {
+     "libelle": "Rôle et autorisations",
+     "sorte": "affiche",
+     "cible": "B · Rôle et autorisations : vendeur",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "affiche",
+     "cible": "N1 · Suspendre un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/B-equipe.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Vendeurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "À surveiller 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Créer un compteN",
+     "sorte": "mène à",
+     "cible": "N1 · Créer un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "mène à",
+     "cible": "N1 · Nommer responsable · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "mène à",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "mène à",
+     "cible": "N1 · Retirer de la société · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "mène à",
+     "cible": "N1 · Réactiver un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/B-autorisations-vendeur-occasion.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "N1 · Suspendre un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Revenir au modèle",
+     "sorte": "affiche",
+     "cible": "B · Rôle et autorisations : observateur",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-1/B-autorisations-observateur.html"
+    },
+    {
+     "libelle": "Cocher",
+     "sorte": "mène à",
+     "cible": "C2 · Refus : mot de passe incorrect",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-1/B-cocher-je-vends.html"
+    }
+   ]
+  },
+  {
+   "code": "C1",
+   "galerie": "Temps 2 · refus",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1/C1-refus-caisse-ouverte.html",
+     "titre": "Refus : caisse personnelle ouverte",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Équipe de l’établissement",
+     "Je vends moi-même ici",
+     "M. Joseph",
+     "D. Roux",
+     "A. Vidal"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "CF C. Ferrand vous Propriétaire Tous les droits35719046 Je vends moi-même iciiCochée, elle vous donne ici les autorisations de vente (créer ",
+     "MJ M. Joseph Responsable46091825 Dernière connexion aujourd’hui à 08:31 Actif AutorisationsTous les droits iciTélécharger les documents Rôle",
+     "DR D. Roux Vendeur91836240 Dernière connexion le 29/11/2027 à 10:02 Actif Autorisations17 sur 51 Mot de passe : encore son identifiant Rôle ",
+     "AV A. Vidal Observateur82876040 Dernière connexion le 01/12/2027 à 15:10 Actif Autorisations8 sur 51 Rôle et autorisations Nommer responsabl"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Autres gestes : A. Vidal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Autres gestes : D. Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Autres gestes : M. Joseph",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Créer un compteN",
+     "sorte": "affiche",
+     "cible": "N1 · Créer un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "affiche",
+     "cible": "N1 · Nommer responsable · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Observateurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "affiche",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Responsables 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "affiche",
+     "cible": "N1 · Retirer de la société · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Rôle et autorisations",
+     "sorte": "affiche",
+     "cible": "B · Rôle et autorisations : vendeur",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "affiche",
+     "cible": "N1 · Suspendre un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Vendeurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    },
+    {
+     "libelle": "À surveiller 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C1-refus-caisse-ouverte.html"
+    }
+   ]
+  },
+  {
+   "code": "C2",
+   "galerie": "Temps 2 · refus",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1/C2-refus-mot-de-passe.html",
+     "titre": "Refus : mot de passe incorrect",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Équipe de l’établissement",
+     "Je vends moi-même ici",
+     "M. Joseph",
+     "D. Roux",
+     "A. Vidal"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "CF C. Ferrand vous Propriétaire Tous les droits35719046 Je vends moi-même iciiCochée, elle vous donne ici les autorisations de vente (créer ",
+     "MJ M. Joseph Responsable46091825 Dernière connexion aujourd’hui à 08:31 Actif AutorisationsTous les droits iciTélécharger les documents Rôle",
+     "DR D. Roux Vendeur91836240 Dernière connexion le 29/11/2027 à 10:02 Actif Autorisations17 sur 51 Mot de passe : encore son identifiant Rôle ",
+     "AV A. Vidal Observateur82876040 Dernière connexion le 01/12/2027 à 15:10 Actif Autorisations8 sur 51 Rôle et autorisations Nommer responsabl"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Cocher « Je vends moi-même ici »",
+     "intitules": [
+      "Cocher « Je vends moi-même ici »"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Autres gestes : A. Vidal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Autres gestes : D. Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Autres gestes : M. Joseph",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Observateurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Responsables 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Vendeurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "À surveiller 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Créer un compteN",
+     "sorte": "mène à",
+     "cible": "N1 · Créer un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "mène à",
+     "cible": "N1 · Nommer responsable · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "mène à",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "mène à",
+     "cible": "N1 · Retirer de la société · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "N1 · Suspendre un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Cocher",
+     "sorte": "affiche",
+     "cible": "C2 · Refus : mot de passe incorrect",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1/C2-refus-mot-de-passe.html"
+    }
+   ]
+  },
+  {
+   "code": "N1",
+   "galerie": "Temps 1, refait avec le SIREN 007 788 995",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html",
+     "titre": "Compte créé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html",
+     "titre": "Créer un compte · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir-apres.html",
+     "titre": "Responsable nommé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir.html",
+     "titre": "Nommer responsable · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-reactiver-compte-suspendu-confirmation-apres.html",
+     "titre": "Compte réactivé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-reactiver-compte-suspendu-confirmation.html",
+     "titre": "Réactiver un compte · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-retirer-compte-societe-confirmation-apres.html",
+     "titre": "Compte retiré de la société · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-retirer-compte-societe-confirmation.html",
+     "titre": "Retirer de la société · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-suspendre-compte-etablissement-confirmation-apres.html",
+     "titre": "Compte suspendu · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-1/N1-suspendre-compte-etablissement-confirmation.html",
+     "titre": "Suspendre un compte · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Équipe de l’établissement",
+     "Je vends moi-même ici",
+     "M. Joseph",
+     "D. Roux",
+     "L. Marchand",
+     "A. Vidal",
+     "T. Girard",
+     "E. Caron"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "CF C. Ferrand vous Propriétaire Tous les droits35719046 Je vends moi-même iciiCochée, elle vous donne ici les autorisations de vente (créer ",
+     "MJ M. Joseph Responsable46091825 Dernière connexion aujourd’hui à 08:31 Actif AutorisationsTous les droits iciTélécharger les documents Rôle",
+     "DR D. Roux Vendeur91836240 Dernière connexion le 29/11/2027 à 10:02 Actif Autorisations17 sur 51 Mot de passe : encore son identifiant Rôle ",
+     "LM L. Marchand Vendeur57320486 Jamais connecté Actif Autorisations17 sur 51 Mot de passe : encore son identifiant Rôle et autorisations Nomm",
+     "AV A. Vidal Observateur82876040 Dernière connexion le 01/12/2027 à 15:10 Actif Autorisations8 sur 51 Rôle et autorisations Nommer responsabl",
+     "DR D. Roux Responsable91836240 Dernière connexion le 29/11/2027 à 10:02 Actif AutorisationsTous les droits iciTélécharger les documents Mot ",
+     "SH S. Haddad vous Propriétaire Tous les droits48207913 Je vends moi-même iciiCochée, elle vous donne ici les autorisations de vente (créer e",
+     "TG T. Girard Vendeur90437215 Dernière connexion aujourd’hui à 09:05 Actif Autorisations18 sur 52 Rôle et autorisations Nommer responsableRed",
+     "EC E. Caron Observateur62905318 Dernière connexion le 14/10/2027 à 17:40 Actif Autorisations8 sur 52 Rôle et autorisations Nommer responsabl",
+     "EC E. Caron Observateur62905318 Dernière connexion le 14/10/2027 à 17:40 Suspendu Autorisations8 sur 52 Rôle et autorisations RéactiverRetir",
+     "DR D. Roux Vendeur91836240 Dernière connexion le 29/11/2027 à 10:02 Retiré Autorisations17 sur 51 Rôle et autorisations",
+     "DR D. Roux Vendeur91836240 Dernière connexion le 29/11/2027 à 10:02 Suspendu Autorisations17 sur 51 Mot de passe : encore son identifiant Rô"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Créer un compte",
+     "intitules": [
+      "Créer un compte"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom complet",
+       "type": "text"
+      },
+      {
+       "libelle": "VendeurVend et encaisse · 17 précochées",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "ObservateurConsulte · 8 précochées",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "ResponsableTous les droits ici",
+       "type": "radio",
+       "nom": "role"
+      }
+     ],
+     "termes": [],
+     "cartes": [
+      "VendeurVend et encaisse · 17 précochéesObservateurConsulte · 8 précochéesResponsableTous les droits ici"
+     ]
+    },
+    {
+     "titre": "Nommer responsable",
+     "intitules": [
+      "Nommer responsable"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Réactiver",
+     "intitules": [
+      "Réactiver"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer de la société",
+     "intitules": [
+      "Retirer de la société"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Suspendre",
+     "intitules": [
+      "Suspendre"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Autres gestes : A. Vidal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Autres gestes : D. Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Autres gestes : E. Caron",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-reactiver-compte-suspendu-confirmation-apres.html"
+    },
+    {
+     "libelle": "Autres gestes : L. Marchand",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Autres gestes : M. Joseph",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Autres gestes : T. Girard",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-reactiver-compte-suspendu-confirmation-apres.html"
+    },
+    {
+     "libelle": "Créer un compteN",
+     "sorte": "affiche",
+     "cible": "N1 · Créer un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "affiche",
+     "cible": "N1 · Nommer responsable · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html"
+    },
+    {
+     "libelle": "Observateurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "affiche",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Responsables 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "affiche",
+     "cible": "N1 · Retirer de la société · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "affiche",
+     "cible": "N1 · Compte réactivé · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-reactiver-compte-suspendu-confirmation.html"
+    },
+    {
+     "libelle": "Rôle et autorisations",
+     "sorte": "affiche",
+     "cible": "B · Rôle et autorisations : vendeur",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "affiche",
+     "cible": "N1 · Suspendre un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Tout 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Vendeurs 2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "À surveiller 2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "mène à",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html"
+    },
+    {
+     "libelle": "Rôle et autorisations",
+     "sorte": "mène à",
+     "cible": "B · Rôle et autorisations : vendeur",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html"
+    },
+    {
+     "libelle": "Créer le compte",
+     "sorte": "affiche",
+     "cible": "N1 · Compte créé · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "affiche",
+     "cible": "N1 · Responsable nommé · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "affiche",
+     "cible": "N1 · Compte retiré de la société · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-retirer-compte-societe-confirmation.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "affiche",
+     "cible": "N1 · Compte suspendu · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1/N1-suspendre-compte-etablissement-confirmation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "B · Rôle et autorisations : vendeur d’un établissement « Objets d’occasion »",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-1/N1-reactiver-compte-suspendu-confirmation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "B · Rôle et autorisations : vendeur d’un établissement « Objets d’occasion »",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-1/N1-reactiver-compte-suspendu-confirmation.html"
+    }
+   ]
+  },
+  {
+   "code": "N1.3",
+   "galerie": "N1.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html",
+     "titre": "Équipe · accès redonné à A. Vidal · PILIQI",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1b/N1.3-equipe-redonner-l-acces.html",
+     "titre": "Redonner l’accès · A. Vidal",
+     "etat": "sans original (dossier 1b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Équipe de l’établissement",
+     "Je vends moi-même ici",
+     "M. Joseph",
+     "D. Roux",
+     "A. Vidal"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "/",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "CF C. Ferrand vous Propriétaire Tous les droits35719046 Je vends moi-même iciiCochée, elle vous donne ici les autorisations de vente (créer ",
+     "MJ M. Joseph Responsable46091825 Dernière connexion aujourd’hui à 08:31 Actif AutorisationsTous les droits iciTélécharger les documents Rôle",
+     "DR D. Roux Vendeur91836240 Dernière connexion le 29/11/2027 à 10:02 Actif Autorisations17 sur 51 Mot de passe : encore son identifiant Rôle ",
+     "AV A. Vidal Observateur82876040 Dernière connexion le 01/12/2027 à 15:10 Actif Autorisations8 sur 51 Rôle et autorisations Nommer responsabl"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Redonner l’accès",
+     "intitules": [
+      "Redonner l’accès"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "A. Vidal est làLa personne tape elle-même son nouveau mot de passe, ici, sur votre écran.",
+       "type": "radio",
+       "nom": "presence"
+      },
+      {
+       "libelle": "A. Vidal n’est pas làSon mot de passe redevient son identifiant, 82876040 : il ne sert qu’à une conn",
+       "type": "radio",
+       "nom": "presence"
+      },
+      {
+       "libelle": "Nouveau mot de passe, tapé par A. Vidal",
+       "type": "password"
+      }
+     ],
+     "termes": [],
+     "cartes": [
+      "A. Vidal est làLa personne tape elle-même son nouveau mot de passe, ici, sur votre écran.A. Vidal n’est pas làSon mot de passe redevient son"
+     ]
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Autres gestes : A. Vidal",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Autres gestes : D. Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Autres gestes : M. Joseph",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "affiche",
+     "cible": "N1 · Nommer responsable · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Observateurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "affiche",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Responsables 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Rôle et autorisations",
+     "sorte": "affiche",
+     "cible": "B · Rôle et autorisations : vendeur",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "affiche",
+     "cible": "N1 · Suspendre un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Tout 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Vendeurs 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "À surveiller 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html"
+    },
+    {
+     "libelle": "Créer un compteN",
+     "sorte": "mène à",
+     "cible": "N1 · Créer un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+    },
+    {
+     "libelle": "Nommer responsable",
+     "sorte": "mène à",
+     "cible": "N1 · Nommer responsable · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "mène à",
+     "cible": "N1 · Retirer de la société · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+    },
+    {
+     "libelle": "Rôle et autorisations",
+     "sorte": "mène à",
+     "cible": "B · Rôle et autorisations : vendeur",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "N1 · Suspendre un compte · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "affiche",
+     "cible": "N1.3 · Équipe · accès redonné à A. Vidal · PILIQI",
+     "partie_cible": "etablissement/equipe",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/N1.3-equipe-redonner-l-acces.html"
+    }
+   ]
+  }
+ ]
+}

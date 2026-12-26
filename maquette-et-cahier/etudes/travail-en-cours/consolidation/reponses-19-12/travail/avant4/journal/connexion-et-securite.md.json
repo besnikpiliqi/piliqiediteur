@@ -1,0 +1,648 @@
+{
+ "fichier": "connexion-et-securite.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:15",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 18,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:19",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 20,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:20",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 21,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 22,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:22",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:23",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:24",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 25,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:25",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 26,
+   "etat": "réécrite",
+   "nouvelle": "connexion-et-securite.md:26",
+   "S": [
+    "S177"
+   ],
+   "disparait": "l'exemption sans limite d'un poste où le compte s'est déjà connecté : ses propres échecs comptent désormais"
+  },
+  {
+   "ligne": 27,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:27",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 28,
+   "etat": "réécrite",
+   "nouvelle": "connexion-et-securite.md:28",
+   "S": [
+    "S102"
+   ],
+   "disparait": "« Ce compte ne peut pas se connecter. » pour un compte retiré"
+  },
+  {
+   "ligne": 29,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:29",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 30,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:30",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 31,
+   "etat": "réécrite",
+   "nouvelle": "connexion-et-securite.md:31",
+   "S": [
+    "S257"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 32,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:32",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 33,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:33",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 34,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:34",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 35,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 36,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:36",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 37,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:37",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 38,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:38",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 39,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:39",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 40,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:40",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 41,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:41",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 42,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:42",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 43,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "double authentification pour créer un jeton de l'API ou une adresse de webhook et changer son secret (API refusée par l'éditeur le 15/12/2026)"
+  },
+  {
+   "ligne": 44,
+   "etat": "réécrite",
+   "nouvelle": "connexion-et-securite.md:43",
+   "S": [
+    "S251",
+    "S252",
+    "S257"
+   ],
+   "disparait": "la condition « Si le paiement en ligne est accepté » ; le compte de paiement en ligne propre à chaque établissement"
+  },
+  {
+   "ligne": 45,
+   "etat": "réécrite",
+   "nouvelle": "connexion-et-securite.md:44",
+   "S": [
+    "S131"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 46,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:46",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:47",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 48,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:48",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:49",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 50,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "alerte à la création d'un jeton de l'API (API refusée par l'éditeur le 15/12/2026)"
+  },
+  {
+   "ligne": 51,
+   "etat": "réécrite",
+   "nouvelle": "connexion-et-securite.md:51",
+   "S": [
+    "S251",
+    "S252",
+    "S257"
+   ],
+   "disparait": "la condition « Si le paiement en ligne est accepté » ; le compte de paiement en ligne propre à chaque établissement"
+  },
+  {
+   "ligne": 52,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:52",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:53",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 54,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:54",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 55,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:55",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 56,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:56",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:57",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 58,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:58",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 59,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "jetons de l'API dans le profil et leur révocation (API refusée par l'éditeur le 15/12/2026)"
+  },
+  {
+   "ligne": 60,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:59",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 61,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:60",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 62,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S250"
+   ],
+   "disparait": "jetons et adresses de webhook dans « Télécharger mes données » (API refusée par l'éditeur le 15/12/2026)"
+  },
+  {
+   "ligne": 63,
+   "etat": "réécrite",
+   "nouvelle": "connexion-et-securite.md:61",
+   "S": [
+    "S178"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 64,
+   "etat": "réécrite",
+   "nouvelle": "connexion-et-securite.md:62",
+   "S": [
+    "S164"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 65,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:63",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:65",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 67,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:66",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 68,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:67",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 69,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:68",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 70,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:69",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 71,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:70",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 72,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:71",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 73,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:72",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 74,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:73",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 75,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:74",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 76,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:75",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 77,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:76",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 78,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:77",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 79,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:78",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 80,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:79",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 81,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:80",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 82,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:81",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 83,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:82",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 84,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:83",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 85,
+   "etat": "inchangée",
+   "nouvelle": "connexion-et-securite.md:84",
+   "S": [],
+   "disparait": ""
+  }
+ ],
+ "nouvelles_sans_ancienne": [
+  {
+   "nouvelle": "connexion-et-securite.md:45",
+   "S": [
+    "S142"
+   ]
+  },
+  {
+   "nouvelle": "connexion-et-securite.md:50",
+   "S": [
+    "S143"
+   ]
+  },
+  {
+   "nouvelle": "connexion-et-securite.md:64",
+   "S": [
+    "S144"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,98 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Correction proposée · E8.3 · L'avatar du sélecteur d'un établissement prend les deux premières lettres de son code : « Lyon · Presqu'île » (code LYP) s'écrit « LY ». Aujourd'hui : « LP ». Proposé : « LY ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (donnees-fixes-des-images.md l. 156 (QM92)).
+Ajout · E8.3 · Sur « Créer Facture » d'un établissement « Restauration », une section « Restauration » choisit « Sur place » ou « À emporter » ; chaque ligne affiche son mode et son taux.
+Q8.1 , choix par défaut a : le mode « Sur place » ou « À emporter » de la vente s'applique d'office à chaque ligne et se change ligne par ligne ; le ticket regroupe ses lignes par mode et par taux.
+Changé · avatar du sélecteur « LP » → « LY » (Lyon · Presqu'île : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LY Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Restaurant d'entreprise Les Quatre Vents
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Restauration
+Mode de la facture
+Sur place
+À emporter
+Chaque ligne garde le mode et le taux qu'il lui donne.
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Produit
+Sur place · 10 %
+Produit [CHAMP Menu du jour] MENU-JOUR
+Quantité * [CHAMP 2]
+PU HT [CHAMP 17.73]
+PU TTC * [CHAMP 19.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Produit
+Sur place · 10 %
+Produit [CHAMP Café] CAFE
+Quantité * [CHAMP 2]
+PU HT [CHAMP 2.27]
+PU TTC * [CHAMP 2.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Produit
+Sur place · 10 %
+Produit [CHAMP Eau minérale 1 L] EAU-1L
+Quantité * [CHAMP 1]
+PU HT [CHAMP 3.18]
+PU TTC * [CHAMP 3.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 43,18 € · TVA 4,32 € · Total TTC 47,50 €
+Créer
+Créer & Ajouter un autre
+Annuler

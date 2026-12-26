@@ -1,0 +1,132 @@
+Relancer : joindre le lien de paiement
+Annotation de maquette · ne se code pas
+Ajout · Fenêtre « Relancer » d'une facture en retard (FAC-MTR-2027-000391) : la case « Joindre le lien de paiement en ligne ».
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · case « Joindre le lien de paiement en ligne », cochée par défaut : le lien ouvert part avec la relance, ou se crée avec elle s'il n'y en a pas (integrations-et-paiement-en-ligne.md l. 31).
+Ajout · la case ne se montre pas quand le compte n'est pas branché ou que le restant dû n'est pas positif (integrations-et-paiement-en-ligne.md l. 30).
+Q23.5, recommandation appliquée (a) · le lien part avec la relance, par qui peut l'envoyer.
+Données fixes · FAC-MTR-2027-000391 (1 353,20 €) et son texte de relance sont ceux de la maquette vivante ; seule la case est ajoutée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000391
+Facture FAC-MTR-2027-000391
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Relancer
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000391
+Statut
+En retard
+Client
+Opérateur Mobile Exemple
+Émise le
+23/10/2027 à 11:46
+Échéance
+22/11/2027
+Créée par
+R. Diallo
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SMS-A15
+Smartphone Galaxy A15 128 Go
+6
+165,83 €
+199,00 €
+—
+20 %
+995,00 €
+199,00 €
+1 194,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 127,67 €
+225,53 €
+Totaux et règlement
+Total HT
+1 127,67 €
+Total TVA
+225,53 €
+Total TTC
+1 353,20 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+1 353,20 €
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Relancer
+[CHAMP f300]
+Le client reçoit par e-mail, avec la facture, un rappel de ce qu'il reste à payer, les pénalités de retard et l'indemnité forfaitaire de 40 €.
+[CASE cochee] Joindre le lien de paiement en ligne
+Un lien est ouvert : il part avec la relance. Le client paie le restant dû de la facture au moment où il ouvre la page.
+Relancer
+Annuler

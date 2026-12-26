@@ -1,0 +1,75 @@
+Nouvel avoir
+Annotation de maquette · ne se code pas
+Ajout · E6.10 · Un acompte en trop, devis réduit ou annulé : l'avoir d'acompte le constate et donne un crédit au client, que le vendeur laisse en avoir ou rembourse dans le mode qu'il choisit ; la TVA se minore quand ce crédit est utilisé. Le vendeur coche aussi ce que devient le crédit qui reste : « Avoir » ou « Remboursement », avec son mode.
+C1 · décision de l'éditeur du 12/12/2026 : une facture corrigée donne un avoir que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit ; PILIQI note le remboursement, avec son mode, sa date, son montant et sa référence, sans faire aucune opération de banque et sans rembourser rien lui-même (paiements-et-avoirs.md, « Retours et remboursements »).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+Créer
+Nouvel avoir
+Documents à créditer
+Numéro du ticket ou de la facture [CHAMP RAC-MTR-2027-000009] Le numéro imprimé sur le ticket ou la facture, en majuscules ou en minuscules ; les zéros avant le rang peuvent s'omettre.
+Chercher
+Lignes à créditer
+Acompte
+Reçu le
+TTC
+À créditer
+RAC-MTR-2027-000009 · devis DEV-MTR-2027-000081
+28/11/2027
+300,00 €
+[CHAMP 300,00]
+Pour le crédit qui reste au client
+Avoir
+Remboursement
+Avoir : le crédit s'impute sur les autres factures impayées du client, puis lui reste ; au client comptoir, il devient un bon d'avoir. Remboursement : vous rendez l'argent hors de PILIQI et vous le notez.
+Mode du remboursement
+Espèces
+Carte bancaire
+Chèque
+Virement
+Paiement en ligne
+Référence [CHAMP VIR-2027-1203-0042] Facultative : PILIQI ne fait aucune opération de banque et note seulement le remboursement.
+Motif de l'avoir *
+Choisir
+Retour d'articles
+Erreur de prix
+Geste commercial
+Annulation
+Autre
+Émettre l'avoir
+Annuler

@@ -1,0 +1,16 @@
+# table	cible	partie	raison
+factures	lettres_mission	etablissement/factures	clé factures_lettre_mission_fk (factures.donnees.md, point 14 de factures.donnees-3.md)
+vehicules_personnels	societes	societe/charges	charges.donnees : véhicule du compte, table de la société
+vehicules_personnels	users	societe/charges	charges.donnees : véhicule du compte
+trajets	societes	societe/charges	charges.donnees
+trajets	users	societe/charges	charges.donnees
+trajets	vehicules_personnels	societe/charges	charges-et-tva.md:52 « visé par (societe_id, vehicule_id) »
+trajets	charges	societe/charges	charges-et-tva.md:52 « sa charge par (societe_id, charge_id) »
+kilometres_hors_piliqi	societes	societe/charges	charges.donnees
+kilometres_hors_piliqi	users	societe/charges	charges.donnees
+kilometres_hors_piliqi	vehicules_personnels	societe/charges	charges-et-tva.md:52
+fichiers_en_controle_societe	vehicules_personnels	societe/charges	clé ajoutée en L100 (charges.donnees-4.md)
+totaux_factures_jour	etablissements	etablissement/factures	vitesse-et-tables-de-totaux.md:18
+totaux_factures_jour	societes	etablissement/factures	vitesse-et-tables-de-totaux.md:18
+tickets_bordereau_detaxe	bordereaux_detaxe	etablissement/factures	territoires-et-ventes-hors-de-france.md:103
+tickets_bordereau_detaxe	factures	etablissement/factures	territoires-et-ventes-hors-de-france.md:103

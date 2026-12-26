@@ -1,0 +1,14 @@
+Double authentification · vous n'avez plus de code (proprietaire)
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N1 · écran D6, atteint par « Je n'ai plus de code » de D3, après le mot de passe : la personne est déjà identifiée. Texte pour le propriétaire (M20, M25).
+« Écrire à l'éditeur » ouvre N13 avec l'objet « Récupération de l'accès du propriétaire » (affichage seul).
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+P PILIQI
+Vous n'avez plus de code
+CF C. Ferrand
+Propriétaire · SAS Maison Ferrand
+Personne d'autre que vous ne peut redonner l'accès au compte du propriétaire.
+Demandez à l'éditeur la récupération de votre accès : il enverra un courrier recommandé au représentant légal de votre société, à l'adresse officielle de son siège. Le code de ce courrier vous rendra l'accès et remettra à zéro votre double authentification.
+Écrire à l'éditeur Revenir au code de l'application Annuler la connexion
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

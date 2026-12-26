@@ -1,0 +1,13 @@
+déplacée : F17.12-E14.1-charges-expert-comptable #156 -> #168 « Corriger »
+déplacée : F17.12-E14.1-charges-expert-comptable #157 -> #169 « Corriger »
+déplacée : F17.12-E14.1-charges-expert-comptable #158 -> #170 « Valider »
+déplacée : F17.12-E14.1-charges-expert-comptable #160 -> #172 « Valider »
+déplacée : F17.12-E14.1-charges-expert-comptable #162 -> #174 « Valider »
+retirée (élément disparu de la page) : N17.8-reglages-fiscaux-comptes-de-paiement-des-impots #28 « Modifier » (page)
+retirée (élément disparu de la page) : N17.8-reglages-fiscaux-comptes-de-paiement-des-impots #30 « Modifier » (page)
+retirée (élément disparu de la page) : N17.8-ajouter-un-compte-de-paiement-des-impots #28 « Modifier » (page)
+retirée (élément disparu de la page) : N17.8-ajouter-un-compte-de-paiement-des-impots #30 « Modifier » (page)
+déplacée : N17.8-reglages-fiscaux-comptes-de-paiement-des-impots #31 -> #29 « Retirer »
+déplacée : N17.8-reglages-fiscaux-comptes-de-paiement-des-impots #29 -> #28 « Retirer »
+déplacée : N17.8-ajouter-un-compte-de-paiement-des-impots #31 -> #29 « Retirer »
+déplacée : N17.8-ajouter-un-compte-de-paiement-des-impots #29 -> #28 « Retirer »

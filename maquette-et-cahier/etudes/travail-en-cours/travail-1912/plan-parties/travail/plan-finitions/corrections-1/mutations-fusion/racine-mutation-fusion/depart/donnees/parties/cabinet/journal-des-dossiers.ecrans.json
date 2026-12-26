@@ -1,0 +1,167 @@
+{
+ "partie": "cabinet/journal-des-dossiers",
+ "ecrans": [
+  {
+   "code": "N16.1",
+   "galerie": "R16.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html",
+     "titre": "Journal des dossiers · Inès B. · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal des dossiers",
+     "Actions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tous mes dossiersMembre : tousNature : toutesAffichage de 1 à 12 sur 12 actions · 50 par page · t"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage total",
+     "partie_cible": "cabinet/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.3",
+   "galerie": "R16.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html",
+     "titre": "Journal des dossiers · Sarah V. · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal des dossiers",
+     "Actions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tous mes dossiersMembre : tousNature : toutesAffichage de 1 à 6 sur 6 actions · 50 par page · tro"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.7",
+   "galerie": "R16.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-membre.html",
+     "titre": "Journal des dossiers · membre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-periode-vide.html",
+     "titre": "Journal des dossiers · période vide",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-proprietaire.html",
+     "titre": "Journal des dossiers · propriétaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal des dossiers",
+     "Actions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tous mes dossiersMembre : tousNature : toutesAffichage de 1 à 14 sur 52 actions · 50 par page · t",
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tous mes dossiersMembre : tousNature : toutesAucune action sur vos dossiers entre le 01/03/2027 e",
+     "ActionsDu 03/09/2027au 03/12/2027Dossier : tousMembre : tousNature : toutesAffichage de 1 à 18 sur 214 actions · 50 par page · trois mois au"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Page suivante",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · télétransmise",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-membre.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien terminé",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/R16.7-journal-des-dossiers-proprietaire.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+Créer un accès pour son expert-comptable | Centre d'aide Pennylane
+Passer au contenu principal
+CommunautéPennylane Academy
+FrançaisDeutschEspañol
+FrançaisRechercher⌘K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collectionsCollaboration comptableCréer un accès pour son expert-comptable
+Créer un accès pour son expert-comptable
+GESTION - Ajoutez votre comptable sur Pennylane pour lui donner accès à votre dossier.
+Mis à jour aujourd’hui
+Copier pour LLM
+Le rôle Dirigeant/Admin est nécessaire créer ou supprimer l'accès accordé à un cabinet d'expertise comptable.
+L'accès comptable est disponible à partir du plan Starter. En savoir plus.
+En plus d'inviter vos collaborateurs à rejoindre votre espace de travail Pennylane, vous pouvez créer un accès spécial pour votre cabinet d'expertise comptable. Cet accès spécial n'engendre pas de surcoût pour vous.
+​
+Une fois votre expert-comptable invité sur Pennylane, vous n'avez plus besoin de lui envoyer vos relevés et vos factures par e-mail. Vous communiquez alors avec votre cabinet par le biais de Pennylane, sans passer par la case e-mail.
+L'accès de votre cabinet à la comptabilité ne lui accorde pas automatiquement le droit de créer ou modifier vos factures dans l'interface Gestion.
+Pour lui permettre de gérer vos factures, invitez la personne concernée comme utilisateur de votre équipe depuis Paramètres entreprise > Gestion de l'équipe, avec le rôle Gestionnaire de facturation, ou Gestionnaire de facturation clients pour limiter cet accès aux ventes.
+Cet accès supplémentaire occupe une place d'utilisateur de gestion dans l'abonnement de l'entreprise, contrairement à l'accès spécial du cabinet. Si vous gérez plusieurs sociétés, configurez cet accès et vérifiez les places disponibles sur chaque dossier.
+L'ajout de votre expert-comptable se déroule en deux temps :
+Vous envoyez une invitation à votre comptable.
+Votre comptable accède à son compte Pennylane.
+Inviter le cabinet
+ℹ️ Si vous tentez de rattacher votre cabinet depuis l'application mobile et que les paramètres nécessaires ne sont pas accessibles, connectez-vous à Pennylane depuis un ordinateur pour suivre la procédure ci-dessous.
+Vérifiez également que vous êtes sur le dossier de l'entreprise concernée avant d'envoyer l'invitation : le cabinet est rattaché à ce dossier, pas automatiquement à toutes les entreprises accessibles avec votre identifiant.
+Pour inviter votre comptable sur votre espace :
+Dans l'interface Gestion de Pennylane, allez dans le menu Paramètres entreprise (icône roue crantée).
+Accédez au module Gestion de l'équipe.
+Cliquez sur + Ajouter votre cabinet d'expertise, en haut à droite de votre écran. Si vous ne voyez pas ce bouton, c'est peut-être le signe que votre cabinet a déjà accès à vos comptes au travers de Pennylane.
+Saisissez le nom ou le numéro SIREN de votre cabinet d'expertise (voir où trouver un SIREN).
+ℹ️Vérifiez que le SIREN affiché correspond bien à celui transmis par votre cabinet.
+Saisissez l'adresse e-mail de votre comptable puis cliquez sur Continuer en bas de page. Nous lui enverrons un e-mail d'invitation.
+⚠️ Pour pouvoir accepter l'invitation et rattacher votre dossier au cabinet, la personne que vous invitez doit être administratrice du compte Pennylane (interface comptabilité).
+Si vous souhaitez envoyer un message personnel à votre expert-comptable, en plus de l'invitation envoyée par défaut, copiez votre lien et envoyez-le à votre cabinet.
+Cliquez sur Retour sur la page Gestion de l'équipe en bas de page pour terminer l'opération.
+⚠️ Pour accepter l'invitation et rattacher votre dossier au cabinet, la personne invitée doit disposer du rôle Administrateur dans l'interface Comptabilité de son cabinet.
+À partir de là, c'est à votre cabinet de jouer. Ce dernier a 7 jours pour cliquer sur votre lien d'invitation.
+Si votre cabinet n'a pas encore accepté l'invitation, des rappels automatiques par e-mail lui sont envoyés à J+3, J+5 et J+9 (jours ouvrés) après l'envoi de l'invitation. Vous pouvez également relancer votre cabinet manuellement à tout moment.
+ℹ️ Votre cabinet a accepté l'invitation, mais votre dossier n'est pas rattaché ?
+Demandez à votre cabinet de vérifier que votre dossier a bien été ajouté à la liste des dossiers qu'il suit.
+Si le problème persiste, contactez le support Pennylane pour faire examiner la situation.
+⚠️ Si le bouton + Ajouter votre cabinet d'expertise n'apparaît pas, vérifiez les points suivants :
+Assurez-vous de disposer du rôle Dirigeant/Admin.
+Vérifiez si un cabinet d'expertise comptable accède déjà à votre dossier dans Gestion de l'équipe. Auquel cas, le bouton + Ajouter votre cabinet d’expertise n’est plus affiché. Aucune nouvelle invitation n'est alors nécessaire.
+Vérifiez votre abonnement. Le plan Gratuit ne permet pas d'inviter un cabinet. Votre cabinet doit alors contacter le support avec sa lettre de mission et votre accord écrit pour rattacher le dossier.
+ℹ️ Si vous utilisez Pennylane en tant qu'indépendant, vous ne pouvez pas inviter d'autres utilisateurs sur votre espace. Vous pouvez toutefois créer un accès pour votre cabinet d'expertise comptable depuis Gestion de l'équipe.
+ℹ️ Un dossier Pennylane correspond toujours à un seul numéro SIREN. Si vous exercez plusieurs activités ou gérez plusieurs entreprises distinctes (chacune avec son propre SIREN), vous ne pouvez pas les regrouper sous un seul et même compte ou abonnement. Il faut créer un dossier Pennylane séparé pour chaque numéro SIREN, avec son propre abonnement. Si vous n'avez pas de cabinet comptable rattaché, contactez le support Pennylane pour être accompagné dans la création de ce nouveau dossier.
+Suivre la procédure côté cabinet
+Une fois que votre cabinet a reçu l'e-mail d'invitation (envoyé par Pennylane) ou votre lien d'invitation (envoyé par vos soins), votre expert-comptable dispose de 7 jours pour suivre la procédure qui lui est indiquée.
+​
+Deux cas de figure sont alors possibles :
+Votre cabinet utilise déjà Pennylane de son côté. Dans ce cas, votre comptable peut ajouter votre dossier à la liste des dossiers qu'il suit sur Pennylane.
+Votre cabinet n'a pas encore de compte Pennylane à son nom. Dans ce cas, votre expert-comptable peut obtenir un accès en lecture seule à votre dossier, ce qui lui permet d'exporter vos données gratuitement depuis Pennylane. Votre cabinet peut aussi faire de Pennylane son outil de production comptable en optant pour un abonnement payant (8€/mois/dossier) après avoir été rappelé par notre service commercial.
+Sans abonnement souscrit par le cabinet (par exemple le plan Collaboratif), cet accès en lecture seule ne permet pas d'utiliser le tableau de bord temps réel ni la GED partagée. Ces deux fonctionnalités sont configurées et partagées par le comptable depuis son interface comptable, qui nécessite un abonnement actif côté cabinet.
+Si un cabinet est déjà rattaché à votre entreprise
+Lorsqu'un cabinet d'expertise comptable a déjà accès à votre dossier Pennylane, le bouton + Ajouter votre cabinet d'expertise n'est plus disponible dans Gestion de l'équipe. Cette limitation est volontaire : elle protège l'intégrité du dossier et respecte l'encadrement déontologique du transfert entre cabinets (article 163 du Code de déontologie des experts-comptables).
+Le retrait d'un cabinet déjà rattaché ne s'effectue pas depuis l'interface entreprise. La procédure dépend de votre situation.
+Changer de cabinet comptable
+Si vous souhaitez rejoindre un autre cabinet utilisant Pennylane, le cabinet entrant doit effectuer une demande de transfert de votre dossier. Cette demande doit ensuite être acceptée par le cabinet sortant.
+📖 Consultez l'article Transférer un dossier d'un cabinet à un autre.
+Continuer à utiliser Pennylane après avoir quitté votre cabinet
+Si vous ne travaillez plus avec votre cabinet comptable et souhaitez continuer à utiliser Pennylane en autonomie :
+Si votre abonnement Pennylane est payé par votre cabinet (par exemple, un plan Collaboratif), souscrivez d'abord votre propre abonnement sur votre dossier existant, depuis Gestion des abonnements ou en contactant le support Pennylane.
+Une fois votre abonnement actif, demandez à votre ancien cabinet de procéder au détachement de votre dossier. Si vous rencontrez des difficultés, contactez le support Pennylane.
+La souscription de votre propre abonnement ne déclenche pas automatiquement le détachement de votre cabinet.
+⚠️ Si votre ancien cabinet ne répond pas ou refuse de détacher votre dossier, le détachement ne peut pas être effectué sans son accord.
+Une fois le détachement effectué, vous conservez votre espace Pennylane et les données de votre dossier. Les fonctionnalités auxquelles vous avez accès dépendent de l'abonnement que vous avez souscrit.
+Prochaines étapes
+Répondre aux demandes de votre comptable
+Répondez aux commentaires et aux demandes de justificatifs de votre comptable directement depuis votre espace Pennylane, sans passer par la case e-mail.
+Lire l'article Répondre aux demandes de son comptable ​
+Envoyer des documents administratifs à votre comptable
+Transmettez des documents administratifs à votre comptable, même si ces derniers ne sont pas liés à une transaction particulière.
+Lire l'article Partager des documents avec son comptable
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déceptionRéaction neutreSmiley de réaction
+Articles connexes
+Transférer un dossier d'un cabinet à un autre
+Donner accès aux fonctionnalités comptables
+Gérer les accès des collaborateurs aux dossiers
+Ajouter un collaborateur et gérer ses droits
+Utiliser Pennylane avec ou sans expert-comptable
+Sur cette page
+Inviter le cabinet
+Suivre la procédure côté cabinet
+Si un cabinet est déjà rattaché à votre entreprise
+Changer de cabinet comptable
+Continuer à utiliser Pennylane après avoir quitté votre cabinet
+Prochaines étapes
+Répondre aux demandes de votre comptable
+Envoyer des documents administratifs à votre comptable
+Centre d'aide Pennylane
+Communauté
+Academy

@@ -1,0 +1,9 @@
+ERREURS dans decisions.json :
+   elements[184] : le libellé « Créer ma démonstration » ne correspond plus à « Indiquer mon crédit de TVA » (E3.5-menu-de-la-societe-version-des-regles #35) : relancer inventaire.py et relire
+   elements[185] : le libellé « Créer ma démonstration » ne correspond plus à « Ouvrir » (E3.5-menu-du-cabinet-version-des-regles #42) : relancer inventaire.py et relire
+   elements[186] : le libellé « Créer ma démonstration » ne correspond plus à « Indiquer mon crédit de TVA » (E3.8-a-faire-regimes-et-exercice #38) : relancer inventaire.py et relire
+   elements[187] : le libellé « Créer ma démonstration » ne correspond plus à « Indiquer mon crédit de TVA » (E3.8-a-faire-franchise-documents-et-versions #38) : relancer inventaire.py et relire
+   elements[193] : le libellé « Ouvrir ma démonstration » ne correspond plus à « 2 charges à valider » (E3.5-menu-du-cabinet-version-des-regles #41) : relancer inventaire.py et relire
+   elements[198] : le libellé « Ouvrir » ne correspond plus à « Crédit de TVA de départ à vérifier » (E3.5-menu-du-cabinet-version-des-regles #52) : relancer inventaire.py et relire
+   elements[199] : index 55 hors limites pour E3.5-menu-du-cabinet-version-des-regles
+   elements[200] : index 54 hors limites pour E3.5-menu-du-cabinet-version-des-regles

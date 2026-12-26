@@ -1,0 +1,164 @@
+{
+ "lot": "W28c",
+ "objet": "Inscription d'un cabinet d'expertise comptable : étape « Votre facturation », établissements sans activité ni caisse (Cabinet Delmas Expertise).",
+ "apres_le_lot": "W27 (aucune page commune)",
+ "ecrans": [
+  {
+   "id": "W28c-1",
+   "ecran": "Page du lien d'inscription de Cabinet Delmas Expertise (SIREN 002 619 419), étape 4 « Établissements » : les établissements actifs lus au répertoire Sirene, le siège « Nantes · Notre-Dame », SIRET 002 619 419 00019, 21 rue Notre-Dame, 44000 Nantes, coché d'avance, et « Saint-Nazaire », SIRET 002 619 419 00027, non coché ; un code par établissement coché ; aucune case d'activité ; étape 5 « Votre facturation ».",
+   "page_nouvelle": "NC11-inscription-cabinet-vos-etablissements",
+   "dossier": "images-module-1d",
+   "who": "",
+   "depart": {
+    "page": "A2-inscription-cabinet",
+    "chemin": "images-module-2/A2-inscription-cabinet.html",
+    "compte": "futur propriétaire de Cabinet Delmas Expertise (avant son compte)",
+    "libelle": "« Continuer », puis l'étape du propriétaire et le lien de l'e-mail",
+    "menu": "contenu"
+   },
+   "raison": "inscription-et-verification.md l. 71 ; activites-et-limites.md l. 18",
+   "modeles_vus_par_un_autre_compte": [
+    "2:L1-lien-etablissements"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Continuer",
+     "cible": "NC12-inscription-cabinet-votre-facturation"
+    }
+   ],
+   "contenu_exige": [
+    "002 619 419 00019",
+    "002 619 419 00027",
+    "Votre facturation"
+   ],
+   "contenu_interdit": [
+    "Revente d'articles",
+    "Votre vente",
+    "Caisse au comptoir"
+   ]
+  },
+  {
+   "id": "W28c-2",
+   "ecran": "Étape 5 « Votre facturation » : pour l'établissement coché (Nantes · Notre-Dame), la case « Je facture moi-même ici », mot de passe redemandé ; ni caisse personnelle, ni ticket, ni vente sans stock ; une phrase dit qu'aucune facture réelle ne s'émet avant la validation de la société.",
+   "page_nouvelle": "NC12-inscription-cabinet-votre-facturation",
+   "dossier": "images-module-1d",
+   "who": "",
+   "depart": {
+    "page": "NC11-inscription-cabinet-vos-etablissements",
+    "chemin": "images-module-1d/NC11-inscription-cabinet-vos-etablissements.html",
+    "compte": "futur propriétaire de Cabinet Delmas Expertise (avant son compte)",
+    "libelle": "Continuer",
+    "menu": "contenu",
+    "nouvelle": true
+   },
+   "raison": "inscription-et-verification.md l. 71 ; comptes-et-equipe.md l. 33",
+   "modeles_vus_par_un_autre_compte": [
+    "2:L2-lien-vente"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Continuer",
+     "cible": "NC13-inscription-cabinet-confirmation"
+    },
+    {
+     "libelle": "Retour",
+     "cible": "depart"
+    }
+   ],
+   "contenu_exige": [
+    "Je facture moi-même ici",
+    "Votre facturation",
+    "Nantes"
+   ],
+   "contenu_interdit": [
+    "Je vends moi-même ici",
+    "Vendre sans stock",
+    "Votre vente"
+   ]
+  },
+  {
+   "id": "W28c-3",
+   "ecran": "Étape 6 « Confirmation » : récapitulatif de Cabinet Delmas Expertise (SIREN 002 619 419, code d'activité 69.20Z), l'établissement Nantes · Notre-Dame (SIRET 002 619 419 00019) sans activité, « Votre facturation » : « Je facture moi-même ici » ; la case qui dit que le type « Cabinet d'expertise comptable » sera définitif ; le courrier recommandé au représentant légal.",
+   "page_nouvelle": "NC13-inscription-cabinet-confirmation",
+   "dossier": "images-module-1d",
+   "who": "",
+   "depart": {
+    "page": "NC12-inscription-cabinet-votre-facturation",
+    "chemin": "images-module-1d/NC12-inscription-cabinet-votre-facturation.html",
+    "compte": "futur propriétaire de Cabinet Delmas Expertise (avant son compte)",
+    "libelle": "Continuer",
+    "menu": "contenu",
+    "nouvelle": true
+   },
+   "raison": "inscription-et-verification.md l. 71",
+   "modeles_vus_par_un_autre_compte": [
+    "2:L3-lien-confirmation"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Retour",
+     "cible": "depart"
+    }
+   ],
+   "contenu_exige": [
+    "002 619 419",
+    "002 619 419 00019",
+    "Votre facturation",
+    "définitif"
+   ],
+   "contenu_interdit": [
+    "Revente d'articles",
+    "Votre vente",
+    "Caisse au comptoir"
+   ]
+  }
+ ],
+ "pages_a_corriger": [
+  {
+   "id": "W28c-C1",
+   "page": "A2-inscription-cabinet",
+   "chemin": "images-module-2/A2-inscription-cabinet.html",
+   "who": "",
+   "ce_qui_change": "Inscription d'un cabinet : l'étape 5 de la barre des étapes s'appelle « Votre facturation » au lieu de « Votre vente » ; rien d'autre ne change.",
+   "raison": "inscription-et-verification.md l. 71",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre facturation"
+    }
+   ],
+   "figees": []
+  },
+  {
+   "id": "W28c-C2",
+   "page": "A2-cabinet-code",
+   "chemin": "images-module-2/A2-cabinet-code.html",
+   "who": "",
+   "ce_qui_change": "Inscription d'un cabinet : l'étape 5 de la barre des étapes s'appelle « Votre facturation » au lieu de « Votre vente » ; rien d'autre ne change.",
+   "raison": "inscription-et-verification.md l. 71",
+   "modele": "",
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre facturation"
+    }
+   ],
+   "figees": []
+  }
+ ],
+ "copies_avant": "travail/W28/avant/<lot>/",
+ "regles": "Numéros de ligne : ceux de W/travail/W28/archi/regles-apres-w28/<fichier> (règles après W27 puis W28) ; pour un fichier absent de ce dossier, W/travail/W27/archi/regles-apres/<fichier>, sinon /home/user/piliqiediteur/.claude/rules/<fichier>.",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante (elle a alors sa propre entrée) ; sinon elle est figée et ne se touche pas (champ « figees »)."
+}

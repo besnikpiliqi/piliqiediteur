@@ -1,0 +1,37 @@
+« À faire » · plafond du régime micro
+Annotation de maquette · ne se code pas
+Nouvel écran · “À faire” de l'espace de la société d'EI Atelier Lemoine : alerte du plafond du régime micro, sans montant ; état “deux années au-delà du plafond”
+Ajout · nouvel écran : l'« À faire » de l'espace de la société d'EI Atelier Lemoine, lu par son propriétaire, le 03/12/2027 ; l'alerte ne dit aucun montant ; aucune entrée dans la cloche (QM219) ; à 390 px : une colonne (comptabilite.md, « Régime micro, alertes » ; comptabilite.md, « au premier dépassement d'une année, l'année d'avant l'ayant dépassé »)
+Changé · en-tête : S. Haddad, SAS Mobile Express → R. Lemoine, « Propriétaire · EI Atelier Lemoine », « ATELIER LEMOINE SIREN 008 123 465 », menu de C11.6 ; dans le menu du compte, « Bonjour S. Haddad » → « Bonjour R. Lemoine » et « Propriétaire de MOBILE EXPRESS » → « Propriétaire de ATELIER LEMOINE », avec l'avatar « RL » (donnees-fixes-des-images.md, « | R. Lemoine | EI Atelier Lemoine »)
+Retiré · les entrées de SAS Mobile Express de la page de départ (achats, comptes bancaires, données personnelles, violation, exercice 2016, sous-traitant, équipe, banque, paiement en ligne) (nouveau-piliqi.md, « Zéro erreur »)
+Ajout · l'entrée « À faire » « Régime micro » de texte « 2026 et 2027 dépassent le plafond du régime micro : si l'année finit au-delà, le régime réel s'appliquera au 01/01/2028. », avec « Voir les réglages fiscaux », et dessous l'aide « PILIQI ne voit pas les ventes faites hors de PILIQI. L'année de début d'activité se ramène à l'année, sauf pour une entreprise saisonnière. La franchise en base de TVA a ses propres plafonds. » (comptabilite.md, « au premier dépassement d'une année, l'année d'avant l'ayant dépassé » ; comptabilite.md, « l'aide dit que PILIQI ne voit pas » ; comptabilite.md, « Régime micro, plafonds »)
+Ajout · textes de cet état : « 2026 et 2027 dépassent le plafond du régime micro : si l'année finit au-delà, le régime réel s'appliquera au 01/01/2028. » ; « Voir les réglages fiscaux » ; « PILIQI ne voit pas les ventes faites hors de PILIQI. » ; « ATELIER LEMOINE » (comptabilite.md, « Régime micro, alertes » ; comptabilite.md, « au premier dépassement d'une année, l'année d'avant l'ayant dépassé »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+ATELIER LEMOINE
+RL
+Bonjour R. Lemoine
+Propriétaire de ATELIER LEMOINE
+Déconnexion
+À faire
+À faire
+Régime micro · 2026 et 2027 dépassent le plafond du régime micro : si l'année finit au-delà, le régime réel s'appliquera au 01/01/2028.
+PILIQI ne voit pas les ventes faites hors de PILIQI. L'année de début d'activité se ramène à l'année, sauf pour une entreprise saisonnière. La franchise en base de TVA a ses propres plafonds.
+Voir les réglages fiscaux

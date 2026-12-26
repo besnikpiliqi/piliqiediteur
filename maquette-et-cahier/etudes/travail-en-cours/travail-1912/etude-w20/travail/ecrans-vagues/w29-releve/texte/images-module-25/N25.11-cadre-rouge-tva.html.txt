@@ -1,0 +1,196 @@
+TVA lue dans le cadre rouge · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · TVA de SAS Mobile Express lue par Opérateur B dans le cadre rouge de l'ouverture : la page « TVA » de la société, en lecture seule (administration-de-l-editeur.md l. 42).
+Ajout · la page « TVA » que voit le propriétaire (déclaration CA3 du mois calculée depuis la comptabilité, cadre réservé à la correspondance, crédit de TVA, déclarations de l'année), sans « Modifier » du crédit de TVA : ni écriture, ni e-mail, ni téléchargement (administration-de-l-editeur.md l. 42).
+D3 · chaque page lue s'inscrit, l'objet par son uuid ; au-delà de 50 pages lues en une heure, une alerte part à chaque administrateur de l'éditeur (administration-de-l-editeur.md l. 69).
+Lecture seule de l'éditeur · SAS Mobile Express · motif : Aide sur la TVA du mois · jusqu'à 18:30 Fermer l'accès
+P PILIQI Espace de l'éditeur · lecture seule
+Rechercher Ctrl K
+1
+OB Opérateur B Opérateur
+MO MOBILE EXPRESS SIREN 005 569 900
+Espace de la société · pages lues inscrites
+Comptabilité
+Charges
+TVA
+Équipe
+Paramètres fiscaux
+Identité
+TVA
+SAS Mobile Express · CA3 mensuelle, préparée par le cabinet, déposée après l'accord de la société · lecture seule
+Un montant arrivé après le dépôt de sa période : 200,00 € de TVA due, ligne 5B, mois d'origine octobre 2027. Un intérêt de retard de 0,20 % par mois peut être dû (CGI, art. 1727). PILIQI n'en calcule aucun.
+TVA de novembre 2027 · CA3
+novembre 2027 · à déposer vers le 20 décembre 2027, à la date de votre espace professionnel
+Montant à payer 11 642 €
+Selon la comptabilité
+11 642,57 €
+À payer · centimes enregistrés, écritures validées
+Avec les pièces en attente
+11 622,73 €
+À payer · 5 charges pas encore validées
+État de la déclaration
+À préparer
+Échéance
+Vers le 20/12/2027
+À la date de votre espace professionnel
+1 À préparer
+2 Préparée
+3 Envoyée au client
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+Le cabinet prépare la déclaration à partir de la comptabilité.
+Déclaration CA3 · calculée en direct depuis la comptabilité
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes des ventes taxables de la période, marge des occasions comprise.
+83 097 €
+A2
+Autres opérations imposables La cession d'un bien d'investissement de la société (350 €) et la valeur d'achat HT de cadeaux dont la TVA déjà déduite est collectée (50 €).
+400 €
+A3
+Achats de services d'un prestataire établi hors de France Charges autoliquidées : la taxe est due en entier sur la ligne de son taux et se déduit selon sa nature.
+1 000 €
+B2
+Acquisitions intracommunautaires Biens expédiés d'un autre pays de l'Union : achats de marchandises et charges de biens, au mois de la livraison.
+2 520 €
+B4
+Biens et services situés en France, fournisseur non établi en France Article 283, 1, deuxième alinéa du CGI.
+600 €
+E2
+Autres opérations non imposables Occasions : la part du prix de vente qui n'est pas de la marge (le prix d'achat, ou tout le prix d'un objet vendu à perte).
+2 920 €
+08
+Taux normal de 20 % Dont la marge hors taxes des occasions : 1 707 €. Taxe enregistrée : 17 523 € · base × 20 % : 17 523 €. La taxe déclarée est la plus haute des deux ; l'éventuel excédent de la taxe enregistrée va en ligne 5B.
+87 617 €
+17 523 €
+5B
+Sommes à ajouter : TVA due en retard Un virement de 1 200 € TTC reçu le 28/10/2027, saisi le 20/11/2027, après le dépôt de la CA3 d'octobre : sa TVA de 200 € est due ici.
+200 €
+15
+TVA déduite à rendre L'extourne d'une charge d'octobre, déduite puis corrigée : 100 € à rendre.
+100 €
+17
+Dont TVA sur les acquisitions intracommunautaires (B2)
+504 €
+16
+Total de la TVA brute due La TVA facturée aux clients et autoliquidée : elle appartient à l'État.
+17 823 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées, autoliquidations comprises.
+6 181 €
+23
+Total de la TVA déductible
+6 181 €
+TD
+TVA due La TVA brute due moins la TVA déductible, quand elle est positive.
+11 642 €
+28
+TVA nette due
+11 642 €
+32
+Total à payer La TVA nette due, sans taxe assimilée (ligne 29 vide).
+11 642 €
+Ligne 29 : PILIQI ne calcule aucune taxe assimilée de l'annexe 3310 A ; la société qui en relève la remplit elle-même.
+Les lignes des produits pétroliers, de l'énergie, de l'accise sur les énergies et du groupe de TVA restent vides : la société qui en relève les remplit elle-même.
+Cadre réservé à la correspondance
+Pour chaque montant en ligne 5B ou 15, le texte que PILIQI prépare ; le comptable le relit.
+Ligne 5B Régularisation d'octobre : TVA due d'un virement de 1 200,00 € TTC reçu le 28/10/2027, 200,00 €, déclaration d'octobre 2027.
+Ligne 15 Régularisation d'octobre : extourne d'une charge d'octobre corrigée, 100,00 €, déclaration d'octobre 2027.
+Comment ce montant est calculé
+TVA collectée à 20 % 16 278,00 €
+TVA sur marge des occasions 1 706,93 € de marge hors taxes, calculée objet par objet 341,37 €
+TVA d'une cession de bien et de cadeaux Ligne A2 : 70,00 € et 10,00 € 80,00 €
+TVA autoliquidée Un service hors de France 200,00 €, une acquisition dans l'Union 504,00 €, un service de l'article 283 120,00 € 824,00 €
+= TVA due 17 523,37 €
+− TVA récupérée sur les achats de marchandises Acquisitions dans l'Union comprises 3 394,00 €
+− TVA récupérée sur les charges Charges validées, règles de récupération appliquées, autoliquidées comprises 2 786,80 €
+= TVA à payer 11 342,57 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Règles appliquées
+CA3 mensuelle : chiffre d'affaires de plus de 1 000 000 €.
+Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d'occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d'occasion ».
+Recharges vendues au nom et pour le compte de l'opérateur (mandat écrit, sommes en compte 467, relevé rendu à l'opérateur) : hors chiffre d'affaires, seule la commission est taxée.
+Achats dans l'Union et importations : TVA autoliquidée, due et déductible du même montant.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Votre crédit de TVA
+Le crédit de TVA de la déclaration déposée que la société a choisie. PILIQI calcule sa TVA à partir du mois qui suit celui de la déclaration.
+Déclaration
+Solde
+État
+Gestes
+Septembre 2027 point de départ du report
+Aucun crédit (0,00 €)
+Vérifié par le comptable
+Saisi par Paul R. le 21/10/2027. Vérifié par Paul R. le 21/10/2027.
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+octobre 2027
+112 196 €
+23 965 €
+14 054 €
+9 911 €
+Déposée
+septembre 2027
+127 805 €
+27 255 €
+15 188 €
+12 067 €
+Déposée
+août 2027
+104 708 €
+22 402 €
+13 225 €
+9 176 €
+Déposée
+juillet 2027
+114 453 €
+24 487 €
+14 259 €
+10 227 €
+Déposée
+juin 2027
+106 494 €
+22 751 €
+13 416 €
+9 335 €
+Déposée
+mai 2027
+107 482 €
+22 942 €
+13 053 €
+9 889 €
+Déposée
+avril 2027
+99 200 €
+21 230 €
+12 659 €
+8 571 €
+Déposée
+mars 2027
+98 726 €
+21 129 €
+12 666 €
+8 463 €
+Déposée
+février 2027
+92 459 €
+19 688 €
+11 613 €
+8 075 €
+Déposée
+janvier 2027
+96 604 €
+20 659 €
+12 527 €
+8 132 €
+Déposée

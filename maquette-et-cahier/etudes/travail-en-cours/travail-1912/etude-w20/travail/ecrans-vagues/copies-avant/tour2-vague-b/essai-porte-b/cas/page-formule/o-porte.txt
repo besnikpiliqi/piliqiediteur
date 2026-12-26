@@ -1,0 +1,390 @@
+== A. Montants : 0 problème(s)
+== B. Consignes justes avant le dessin : 0 problème(s)
+== C. Pages corrigées et écrans nouveaux : 1 problème(s)
+   WBj-C7 : ancien nom de formule à l’écran : « l'Étendue » (le forfait et les fonctions, abonnements-formules.md l. 19)
+== D. Liens et documents : 0 problème(s) (pas encore dessiné)
+== E. Écrans et captures : 0 problème(s)
+== Reste à dessiner : 243 page(s) et écran(s) (pas encore dessiné)
+   WBa-C1 images-module-1d/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-1d__images-module-24-N24.1-abonnement-vue-de-l-administrateur.html)
+   WBa-C2 images-module-1c/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-1c__images-module-24-N24.1-abonnement-vue-de-l-administrateur.html)
+   WBa-C3 images-module-24/N24.1-abonnement-vue-de-l-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-vue-de-l-administrateur.html)
+   WBa-C4 images-module-24/N24.1-abonnement-a-l-annee.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-a-l-annee.html)
+   WBa-C5 images-module-24/N24.1-abonnement-actif.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-actif.html)
+   WBa-C6 images-module-24/N24.1-abonnement-annee-qui-se-renouvelle.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-annee-qui-se-renouvelle.html)
+   WBa-C7 images-module-24/N24.1-abonnement-au-dela-du-nombre.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-au-dela-du-nombre.html)
+   WBa-C8 images-module-24/N24.1-abonnement-baisse-a-venir.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-baisse-a-venir.html)
+   WBa-C9 images-module-24/N24.1-abonnement-carte-expire.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-carte-expire.html)
+   WBa-C10 images-module-24/N24.1-abonnement-en-retard.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-en-retard.html)
+   WBa-C11 images-module-24/N24.1-abonnement-formule-propre.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-formule-propre.html)
+   WBa-C12 images-module-24/N24.1-abonnement-mandat-revoque.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-mandat-revoque.html)
+   WBa-C13 images-module-24/N24.1-abonnement-nombre-de-factures-proche.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-nombre-de-factures-proche.html)
+   WBa-C14 images-module-24/N24.1-abonnement-paiement-echoue.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-paiement-echoue.html)
+   WBa-C15 images-module-24/N24.1-abonnement-poste-reconnu.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-poste-reconnu.html)
+   WBa-C16 images-module-24/N24.1-abonnement-prix-annonce.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-prix-annonce.html)
+   WBa-C17 images-module-24/N24.1-abonnement-resiliation-a-venir.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-resiliation-a-venir.html)
+   WBa-C18 images-module-24/N24.1-abonnement-resiliee.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-resiliee.html)
+   WBa-C19 images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-suspendue-par-l-editeur.html)
+   WBa-C20 images-module-24/N24.1-abonnement-suspendue-pour-impaye.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-suspendue-pour-impaye.html)
+   WBa-C21 images-module-24/N24.1-abonnement-suspension-annoncee.html (copie avant absente : travail/vague-b-dessin/avant/WBa/images-module-24__N24.1-abonnement-suspension-annoncee.html)
+   WBb-C1 images-module-13/index.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-13__index.html)
+   WBb-C2 images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-1d__images-module-24-E24.1-verification-validee-abonnement-administrateur.html)
+   WBb-C3 images-module-1c/images-module-24-E24.1-verification-validee-abonnement-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-1c__images-module-24-E24.1-verification-validee-abonnement-administrateur.html)
+   WBb-C4 images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-1d__images-module-24-E24.1-verification-validee-abonnement-proprietaire.html)
+   WBb-C5 images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-1d__images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html)
+   WBb-C6 images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-1d__images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html)
+   WBb-C7 images-module-24/N24.10-changer-votre-formule-fenetre.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.10-changer-votre-formule-fenetre.html)
+   WBb-C8 images-module-24/N24.10-changer-votre-formule-formule-propre.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.10-changer-votre-formule-formule-propre.html)
+   WBb-C9 images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.10-changer-votre-formule-refus-poste-reconnu.html)
+   WBb-C10 images-module-24/N24.10-changer-votre-formule-sous-la-complete.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.10-changer-votre-formule-sous-la-complete.html)
+   WBb-C11 images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.10-prendre-plus-de-factures-a-l-annee.html)
+   WBb-C12 images-module-24/N24.11-premieres-etapes-votre-formule.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.11-premieres-etapes-votre-formule.html)
+   WBb-C13 images-module-24/N24.11-societe-invitee-par-son-cabinet.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.11-societe-invitee-par-son-cabinet.html)
+   WBb-C14 images-module-24/N24.13-passer-a-l-annee-fenetre.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.13-passer-a-l-annee-fenetre.html)
+   WBb-C15 images-module-24/N24.13-revenir-au-mois-fenetre.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.13-revenir-au-mois-fenetre.html)
+   WBb-C16 images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.14-a-faire-cabinet-attend-votre-lien.html)
+   WBb-C17 images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.14-changer-votre-formule-prendre-la-complete.html)
+   WBb-C18 images-module-24/N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne.html)
+   WBb-C19 images-module-24/N24.14-refuser-l-invitation-fenetre.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-24__N24.14-refuser-l-invitation-fenetre.html)
+   WBb-C20 images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-13__N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html)
+   WBb-C21 images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html (copie avant absente : travail/vague-b-dessin/avant/WBb/images-module-13__N13.5-invitation-du-cabinet-votre-abonnement-commence.html)
+   WBc-C1 images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-1d__images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html)
+   WBc-C2 images-module-1d/images-module-24-E24.6-a-faire-retard-et-suspension.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-1d__images-module-24-E24.6-a-faire-retard-et-suspension.html)
+   WBc-C3 images-module-1d/images-module-24-E24.6-a-faire-vue-de-l-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-1d__images-module-24-E24.6-a-faire-vue-de-l-administrateur.html)
+   WBc-C4 images-module-1c/images-module-24-E24.6-a-faire-vue-de-l-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-1c__images-module-24-E24.6-a-faire-vue-de-l-administrateur.html)
+   WBc-C5 images-module-1d/images-module-24-E24.7-a-attribuer-facture-de-piliqi.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-1d__images-module-24-E24.7-a-attribuer-facture-de-piliqi.html)
+   WBc-C6 images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-1d__images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html)
+   WBc-C7 images-module-24/N24-confirmation-verifie-apres-appel-alerte.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24-confirmation-verifie-apres-appel-alerte.html)
+   WBc-C8 images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html)
+   WBc-C9 images-module-24/N24.3-fenetre-carte.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.3-fenetre-carte.html)
+   WBc-C10 images-module-24/N24.3-fenetre-code-incorrect.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.3-fenetre-code-incorrect.html)
+   WBc-C11 images-module-24/N24.3-fenetre-prelevement-sepa.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.3-fenetre-prelevement-sepa.html)
+   WBc-C12 images-module-24/N24.3-regler-maintenant-choix.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.3-regler-maintenant-choix.html)
+   WBc-C13 images-module-24/N24.3-regler-maintenant-rien-a-payer.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.3-regler-maintenant-rien-a-payer.html)
+   WBc-C14 images-module-24/N24.3-regler-maintenant-virement.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.3-regler-maintenant-virement.html)
+   WBc-C15 images-module-24/N24.6-avoir-de-piliqi.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.6-avoir-de-piliqi.html)
+   WBc-C16 images-module-24/N24.6-facture-de-l-annee.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.6-facture-de-l-annee.html)
+   WBc-C17 images-module-24/N24.6-facture-de-piliqi-deux-territoires.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.6-facture-de-piliqi-deux-territoires.html)
+   WBc-C18 images-module-24/N24.6-facture-factures-au-dela.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.6-facture-factures-au-dela.html)
+   WBc-C19 images-module-24/N24.6-facture-hausse-en-cours-d-annee.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.6-facture-hausse-en-cours-d-annee.html)
+   WBc-C20 images-module-24/N24.9-paiement-en-cours-de-confirmation.html (copie avant absente : travail/vague-b-dessin/avant/WBc/images-module-24__N24.9-paiement-en-cours-de-confirmation.html)
+   WBd-C1 images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-1d__images-module-24-E24.6-a-faire-changement-de-prix.html)
+   WBd-C2 images-module-1d/images-module-24-E24.9-conditions-changent-prix.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-1d__images-module-24-E24.9-conditions-changent-prix.html)
+   WBd-C3 images-module-24/EM24.1-email-votre-facture-carte.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.1-email-votre-facture-carte.html)
+   WBd-C4 images-module-24/EM24.1-email-votre-facture-prelevement.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.1-email-votre-facture-prelevement.html)
+   WBd-C5 images-module-24/EM24.11-email-le-prix-change.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.11-email-le-prix-change.html)
+   WBd-C6 images-module-24/EM24.15-email-formule-ou-options-changees.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.15-email-formule-ou-options-changees.html)
+   WBd-C7 images-module-24/EM24.16-email-annee-qui-se-renouvelle.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.16-email-annee-qui-se-renouvelle.html)
+   WBd-C8 images-module-24/EM24.2-email-paiement-refuse.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.2-email-paiement-refuse.html)
+   WBd-C9 images-module-24/EM24.3-email-facture-en-retard.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.3-email-facture-en-retard.html)
+   WBd-C10 images-module-24/EM24.4-email-rappel-facture-carte.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.4-email-rappel-facture-carte.html)
+   WBd-C11 images-module-24/EM24.4-email-rappel-facture.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.4-email-rappel-facture.html)
+   WBd-C12 images-module-24/EM24.5-email-mise-en-demeure-resolution.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.5-email-mise-en-demeure-resolution.html)
+   WBd-C13 images-module-24/EM24.5-email-mise-en-demeure.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.5-email-mise-en-demeure.html)
+   WBd-C14 images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.6-email-societe-suspendue-pour-impaye.html)
+   WBd-C15 images-module-24/EM24.7-email-societe-de-nouveau-active.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__EM24.7-email-societe-de-nouveau-active.html)
+   WBd-C16 images-module-24/N24.8-changement-de-prix.html (copie avant absente : travail/vague-b-dessin/avant/WBd/images-module-24__N24.8-changement-de-prix.html)
+   WBe-C1 images-module-1b/N1.1-etablissements-indiquer-comme-principal.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1b__N1.1-etablissements-indiquer-comme-principal.html)
+   WBe-C2 images-module-1b/N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1b__N1.3-ne-plus-indiquer-etablissement-comme-principal-c.html)
+   WBe-C3 images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1d__images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html)
+   WBe-C4 images-module-1c/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1c__images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html)
+   WBe-C5 images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1d__images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire.html)
+   WBe-C6 images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1d__images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html)
+   WBe-C7 images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1d__images-module-24-E24.5-etablissements-compte-ce-mois.html)
+   WBe-C8 images-module-1d/images-module-25-E25.3-societe-revoquee.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1d__images-module-25-E25.3-societe-revoquee.html)
+   WBe-C9 images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-1d__images-module-26-E26.6-journal-d-audit-heure-repetee.html)
+   WBe-C10 images-module-24/N24.4-resilier-a-l-annee.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.4-resilier-a-l-annee.html)
+   WBe-C11 images-module-24/N24.4-resilier-date-future.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.4-resilier-date-future.html)
+   WBe-C12 images-module-24/N24.4-resilier-fenetre.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.4-resilier-fenetre.html)
+   WBe-C13 images-module-24/N24.4-resilier-refus-code.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.4-resilier-refus-code.html)
+   WBe-C14 images-module-24/N24.4-resilier-refus-nom.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.4-resilier-refus-nom.html)
+   WBe-C15 images-module-24/N24.4-resilier-refus-poste-reconnu.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.4-resilier-refus-poste-reconnu.html)
+   WBe-C16 images-module-24/N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.5-liste-etablissements-maison-ferrand-avec-nouvel.html)
+   WBe-C17 images-module-24/N24.5-reactiver-fenetre.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.5-reactiver-fenetre.html)
+   WBe-C18 images-module-24/N24.5-reactiver-refus-societe-effacee.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.5-reactiver-refus-societe-effacee.html)
+   WBe-C19 images-module-24/N24.5-reactiver-refus-societe-revoquee.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__N24.5-reactiver-refus-societe-revoquee.html)
+   WBe-C20 images-module-24/index.html (copie avant absente : travail/vague-b-dessin/avant/WBe/images-module-24__index.html)
+   WBf-C1 images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-a-reconnecter.html)
+   WBf-C2 images-module-23/N23.1-compte-a-reconnecter.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-a-reconnecter.html)
+   WBf-C3 images-module-1d/images-module-23-N23.1-compte-branche.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-branche.html)
+   WBf-C4 images-module-23/N23.1-compte-branche.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-branche.html)
+   WBf-C5 images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-coupe-d-office.html)
+   WBf-C6 images-module-23/N23.1-compte-coupe-d-office.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-coupe-d-office.html)
+   WBf-C7 images-module-1d/images-module-23-N23.1-compte-coupe.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-coupe.html)
+   WBf-C8 images-module-23/N23.1-compte-coupe.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-coupe.html)
+   WBf-C9 images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-en-attente-de-verification.html)
+   WBf-C10 images-module-23/N23.1-compte-en-attente-de-verification.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-en-attente-de-verification.html)
+   WBf-C11 images-module-1d/images-module-23-N23.1-compte-en-erreur.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-en-erreur.html)
+   WBf-C12 images-module-23/N23.1-compte-en-erreur.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-en-erreur.html)
+   WBf-C13 images-module-1d/images-module-23-N23.1-compte-non-branche.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-non-branche.html)
+   WBf-C14 images-module-23/N23.1-compte-non-branche.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-non-branche.html)
+   WBf-C15 images-module-1d/images-module-23-N23.1-compte-poste-reconnu.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-poste-reconnu.html)
+   WBf-C16 images-module-23/N23.1-compte-poste-reconnu.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-poste-reconnu.html)
+   WBf-C17 images-module-1d/images-module-23-N23.1-compte-societe-suspendue.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-compte-societe-suspendue.html)
+   WBf-C18 images-module-23/N23.1-compte-societe-suspendue.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-societe-suspendue.html)
+   WBf-C19 images-module-1d/images-module-23-N23.1-versements.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.1-versements.html)
+   WBf-C20 images-module-23/N23.1-versements.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-versements.html)
+   WBf-C21 images-module-1d/images-module-23-N23.2-notifications-vide.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.2-notifications-vide.html)
+   WBf-C22 images-module-23/N23.2-notifications-vide.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.2-notifications-vide.html)
+   WBf-C23 images-module-1d/images-module-23-N23.2-notifications.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.2-notifications.html)
+   WBf-C24 images-module-23/N23.2-notifications.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.2-notifications.html)
+   WBf-C25 images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.6-fenetre-brancher-le-compte.html)
+   WBf-C26 images-module-23/N23.6-fenetre-brancher-le-compte.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.6-fenetre-brancher-le-compte.html)
+   WBf-C27 images-module-1d/images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html)
+   WBf-C28 images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.6-fenetre-brancher-titulaire-refuse.html)
+   WBf-C29 images-module-1d/images-module-23-N23.6-fenetre-changer-le-secret.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.6-fenetre-changer-le-secret.html)
+   WBf-C30 images-module-23/N23.6-fenetre-changer-le-secret.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.6-fenetre-changer-le-secret.html)
+   WBf-C31 images-module-1d/images-module-23-N23.6-fenetre-couper-le-compte.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.6-fenetre-couper-le-compte.html)
+   WBf-C32 images-module-23/N23.6-fenetre-couper-le-compte.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.6-fenetre-couper-le-compte.html)
+   WBf-C33 images-module-1d/images-module-23-N23.6-fenetre-double-authentification.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-1d__images-module-23-N23.6-fenetre-double-authentification.html)
+   WBf-C34 images-module-23/N23.6-fenetre-double-authentification.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.6-fenetre-double-authentification.html)
+   WBf-C35 images-module-23/N23.1-compte-debranche.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-debranche.html)
+   WBf-C36 images-module-23/N23.1-compte-vue-du-responsable.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.1-compte-vue-du-responsable.html)
+   WBf-C37 images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__N23.9-paiement-en-ligne-compte-de-la-societe.html)
+   WBf-C38 images-module-23/index.html (copie avant absente : travail/vague-b-dessin/avant/WBf/images-module-23__index.html)
+   WBg-C1 images-module-1c/images-module-23-N23.5-integrations-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-1c__images-module-23-N23.5-integrations-administrateur.html)
+   WBg-C2 images-module-23/N23.5-integrations-administrateur.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.5-integrations-administrateur.html)
+   WBg-C3 images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-1d__images-module-23-E23.7-affecter-versement-du-prestataire-attente.html)
+   WBg-C4 images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-1d__images-module-23-E23.7-affecter-versement-du-prestataire-charge.html)
+   WBg-C5 images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-1d__images-module-23-E23.7-affecter-versement-du-prestataire-choix.html)
+   WBg-C6 images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-1d__images-module-23-E23.7-banque-versements-du-prestataire.html)
+   WBg-C7 images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.10-banque-versement-du-compte-de-la-societe.html)
+   WBg-C8 images-module-23/N23.11-compte-stripe-refuse.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.11-compte-stripe-refuse.html)
+   WBg-C9 images-module-23/N23.11-confirmer-le-compte-stripe-nom-different.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.11-confirmer-le-compte-stripe-nom-different.html)
+   WBg-C10 images-module-23/N23.11-confirmer-le-compte-stripe.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.11-confirmer-le-compte-stripe.html)
+   WBg-C11 images-module-23/N23.11-connexion-n-a-pas-abouti.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.11-connexion-n-a-pas-abouti.html)
+   WBg-C12 images-module-23/N23.12-compte-d-un-etablissement.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.12-compte-d-un-etablissement.html)
+   WBg-C13 images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres.html)
+   WBg-C14 images-module-23/N23.12-fenetre-couper-compte-compte-propre-etablissemen.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.12-fenetre-couper-compte-compte-propre-etablissemen.html)
+   WBg-C15 images-module-23/N23.5-integrations-proprietaire.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.5-integrations-proprietaire.html)
+   WBg-C16 images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.7-banque-societe-apres-affectation-versement-strip.html)
+   WBg-C17 images-module-23/N23.8-compte-de-la-societe-branche.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.8-compte-de-la-societe-branche.html)
+   WBg-C18 images-module-23/N23.8-compte-de-la-societe-non-branche.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.8-compte-de-la-societe-non-branche.html)
+   WBg-C19 images-module-23/N23.8-compte-de-la-societe-poste-reconnu.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.8-compte-de-la-societe-poste-reconnu.html)
+   WBg-C20 images-module-23/N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.8-compte-stripe-propre-creteil-soleil-etat-coupe-m.html)
+   WBg-C21 images-module-23/N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.8-compte-stripe-societe-etat-coupe-page-n23-8-apre.html)
+   WBg-C22 images-module-23/N23.8-fenetre-brancher-le-compte-de-la-societe.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.8-fenetre-brancher-le-compte-de-la-societe.html)
+   WBg-C23 images-module-23/N23.8-fenetre-couper-le-compte-de-la-societe.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.8-fenetre-couper-le-compte-de-la-societe.html)
+   WBg-C24 images-module-23/N23.8-fenetre-double-authentification.html (copie avant absente : travail/vague-b-dessin/avant/WBg/images-module-23__N23.8-fenetre-double-authentification.html)
+   WBh-C1 images-module-25/N25.16-avoir-de-piliqi.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.16-avoir-de-piliqi.html)
+   WBh-C2 images-module-25/N25.16-facture-de-piliqi.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.16-facture-de-piliqi.html)
+   WBh-C3 images-module-25/N25.16-virement-recu.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.16-virement-recu.html)
+   WBh-C4 images-module-25/N25.16-vue-du-mois.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.16-vue-du-mois.html)
+   WBh-C5 images-module-25/N25.18-statistiques-jour.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.18-statistiques-jour.html)
+   WBh-C6 images-module-25/N25.21-ecrire-formule-propre.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.21-ecrire-formule-propre.html)
+   WBh-C7 images-module-25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.21-fiche-abonnement-formule-propre-en-vigueur.html)
+   WBh-C8 images-module-25/N25.21-fiche-abonnement-sans-formule-propre.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.21-fiche-abonnement-sans-formule-propre.html)
+   WBh-C9 images-module-25/N25.21-geste-formule-propre-en-attente.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.21-geste-formule-propre-en-attente.html)
+   WBh-C10 images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.21-geste-formule-propre-refus-meme-operateur.html)
+   WBh-C11 images-module-25/N25.4-fiche-societe-validee-abonnement.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__N25.4-fiche-societe-validee-abonnement.html)
+   WBh-C12 images-module-25/index.html (copie avant absente : travail/vague-b-dessin/avant/WBh/images-module-25__index.html)
+   WBi-C1 images-module-05/index.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-05__index.html)
+   WBi-C2 images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-06__N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html)
+   WBi-C3 images-module-07/N7.15-guichet-unique-oss.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-07__N7.15-guichet-unique-oss.html)
+   WBi-C4 images-module-11/N11.1-tenue-sortie-du-micro.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-11__N11.1-tenue-sortie-du-micro.html)
+   WBi-C5 images-module-11/N11.14-bilan-d-ouverture-apres-le-micro.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-11__N11.14-bilan-d-ouverture-apres-le-micro.html)
+   WBi-C6 images-module-11/N11.15-a-faire-passage-au-reel-formule.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-11__N11.15-a-faire-passage-au-reel-formule.html)
+   WBi-C7 images-module-11/N11.15-faire-r-lemoine-sans-rappel-formules-passage-ree.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-11__N11.15-faire-r-lemoine-sans-rappel-formules-passage-ree.html)
+   WBi-C8 images-module-11/index.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-11__index.html)
+   WBi-C9 images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-05-E5.4-liste-achats-lecture-seule.html)
+   WBi-C10 images-module-1d/images-module-05-E5.4-liste-achats-vide.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-05-E5.4-liste-achats-vide.html)
+   WBi-C11 images-module-1d/images-module-05-E5.4-liste-achats.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-05-E5.4-liste-achats.html)
+   WBi-C12 images-module-1d/images-module-05-E5.9-prix-de-vente-lecture-seule.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-05-E5.9-prix-de-vente-lecture-seule.html)
+   WBi-C13 images-module-1d/images-module-05-E5.9-prix-de-vente.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-05-E5.9-prix-de-vente.html)
+   WBi-C14 images-module-1d/images-module-06-E6.11-paiement-en-ligne-choisi.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-06-E6.11-paiement-en-ligne-choisi.html)
+   WBi-C15 images-module-1d/images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe.html)
+   WBi-C16 images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-07-E7.9-tva-de-la-societe-guichet-unique.html)
+   WBi-C17 images-module-1d/images-module-2b-N10-politique-de-confidentialite.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-1d__images-module-2b-N10-politique-de-confidentialite.html)
+   WBi-C18 images-module-09/N9.6-e-reporting-attente-de-la-cloture.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-09__N9.6-e-reporting-attente-de-la-cloture.html)
+   WBi-C19 images-module-09/index.html (copie avant absente : travail/vague-b-dessin/avant/WBi/images-module-09__index.html)
+   WBj-C1 site-public/SP1-accueil.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP1-accueil.html)
+   WBj-C2 site-public/SP10-aide-et-contact.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP10-aide-et-contact.html)
+   WBj-C3 site-public/SP13-avec-votre-comptable.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP13-avec-votre-comptable.html)
+   WBj-C4 site-public/SP16-aide-enregistrer-un-paiement-recu.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP16-aide-enregistrer-un-paiement-recu.html)
+   WBj-C5 site-public/SP2-ce-que-fait-piliqi.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP2-ce-que-fait-piliqi.html)
+   WBj-C6 site-public/SP9-commencer.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP9-commencer.html)
+   WBj-C8 site-public/SP4-caisse-securisee.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP4-caisse-securisee.html)
+   WBj-C9 site-public/SP5-pour-votre-activite.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP5-pour-votre-activite.html)
+   WBj-C10 site-public/SP7-securite-et-donnees.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP7-securite-et-donnees.html)
+   WBj-C11 site-public/SP11-demonstration.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP11-demonstration.html)
+   WBj-C12 site-public/SP12-etat-du-service.html (copie avant absente : travail/vague-b-dessin/avant/WBj/site-public__SP12-etat-du-service.html)
+   WBa C17 images-module-24/N24.1-abonnement-forfait-seul.html (écran nouveau : Page « Abonnement » au forfait seul)
+   WBa C18 images-module-24/N24.1-abonnement-fonction-ajoutee.html (écran nouveau : Page « Abonnement » : fonction ajoutée en cours de mois)
+   WBa C26 images-module-24/N24.1-abonnement-place-a-80.html (écran nouveau : Page « Abonnement » : place des documents à 80 %)
+   WBa W30-PLACE-PLEINE images-module-24/N24.1-abonnement-place-au-dela.html (écran nouveau : Page « Abonnement » : place au-delà de la place comprise)
+   WBa W30-TROP-RETENU images-module-24/N24.1-abonnement-trop-retenu.html (écran nouveau : Page « Abonnement » : trop retenu de commission à rendre)
+   WBb C02 images-module-24/N24.10-changer-vos-fonctions-plafond-atteint.html (écran nouveau : La fenêtre, plafond de 79 € atteint)
+   WBb C03 images-module-24/N24.10-changer-vos-fonctions-charges-ajoutee.html (écran nouveau : La fenêtre, « Charges » ajoutée d'elle-même)
+   WBb C04 images-module-24/N24.10-changer-vos-fonctions-comptabilite-grisee.html (écran nouveau : La fenêtre, « Comptabilité » grisée au micro)
+   WBb C04b images-module-24/N24.11-premieres-etapes-micro-entrepreneur.html (écran nouveau : Premières étapes d'un micro-entrepreneur)
+   WBb C28 images-module-24/N24.10-ajouter-une-fonction-fenetre.html (écran nouveau : Fenêtre « Ajouter [fonction] »)
+   WBb W30-RETRAIT-STOCKAGE images-module-24/N24.10-retirer-stockage-place-au-dela.html (écran nouveau : Confirmation du retrait de « Stockage », place au-delà de la place comprise)
+   WBb W30-RETRAIT-VC images-module-24/N24.10-retirer-votre-comptable.html (écran nouveau : Confirmation du retrait de « Votre comptable » : fin du lien avec le cabinet)
+   WBb C15 images-module-24/N24.14-designer-un-cabinet-sans-votre-comptable.html (écran nouveau : Désigner un cabinet sans « Votre comptable »)
+   WBb C15b images-module-24/N24.14-demande-de-rattachement-sans-votre-comptable.html (écran nouveau : Demande de rattachement reçue sans « Votre comptable »)
+   WBc W30-PDF-COMMISSIONS images-module-24/N24.6-facture-des-commissions.html (écran nouveau : PDF de la facture des commissions du mois)
+   WBc W30-PDF-COMPLEMENTAIRE images-module-24/N24.6-facture-complementaire-des-commissions.html (écran nouveau : PDF de la facture complémentaire des commissions)
+   WBd EM-C1 images-module-24/EM24.17-email-place-des-documents-a-80.html (écran nouveau : E-mail : place des documents déposés à 80 %)
+   WBd EM-C2 images-module-24/EM24.18-email-place-des-documents-pleine.html (écran nouveau : E-mail : place des documents déposés pleine)
+   WBf W30-PEL-SANS-TVA images-module-23/N23.1-compte-branche-cayenne.html (écran nouveau : « Paiement en ligne » d'un établissement sans TVA (Cayenne))
+   WBf W30-PEL-ZERO images-module-23/N23.1-compte-branche-sans-commission.html (écran nouveau : « Paiement en ligne » sans commission (forfait propre à 0 €))
+   WBf W30-CASE-COCHEE images-module-23/N23.6-fenetre-brancher-case-cochee.html (écran nouveau : Connexion du compte Stripe : case cochée)
+   WBh W30-COMMISSIONS-TOTAUX images-module-25/N25.16-commissions-totaux-du-mois.html (écran nouveau : Onglet « Commissions » : totaux de chaque mois)
+   WBh W30-COMMISSIONS-LISTE images-module-25/N25.16-commissions-liste-du-mois.html (écran nouveau : Onglet « Commissions » : liste d'un mois, par page)
+   WBh W30-COMMISSIONS-REFUS images-module-25/N25.16-commissions-refus-approbation.html (écran nouveau : Onglet « Commissions » refusé à un compte limité à l'approbation)
+   WBh W30-A-TRAITER images-module-25/N25.7-a-traiter-commissions.html (écran nouveau : « À traiter » : entrées de la commission et « Marquer traitée »)
+   WBh W30-NOTE-A-DEUX images-module-25/N25.7-noter-le-virement-du-trop-retenu.html (écran nouveau : Note du virement du trop retenu, par deux opérateurs)
+   WBi C08 images-module-1d/images-module-24-C08-fonction-non-prise-proprietaire.html (écran nouveau : Page d'une fonction non prise, propriétaire)
+   WBi C08b images-module-1d/images-module-24-C08b-fonction-non-prise-autre-compte.html (écran nouveau : La même, autre compte)
+   WBi C10 images-module-1d/images-module-24-C10-devis-sans-devis-en-ligne.html (écran nouveau : Fiche d'un devis sans « Devis en ligne »)
+   WBi C11 images-module-1d/images-module-24-C11-societe-au-forfait-seul.html (écran nouveau : Menu et tableau de bord de la société au forfait seul)
+   WBi C11b images-module-1d/images-module-24-C11b-etablissement-au-forfait-seul.html (écran nouveau : Menu d'un établissement au forfait seul)
+   WBi C12 images-module-1d/images-module-24-C12-autorisations-hors-abonnement.html (écran nouveau : Autorisations d'une fonction non prise)
+   WBi C20 images-module-1d/images-module-24-C20-charges-apres-retrait.html (écran nouveau : « Charges » en lecture seule après son retrait)
+   WBi C21 images-module-1d/images-module-24-C21-tva-apres-retrait.html (écran nouveau : CA3 notées lisibles après le retrait de « TVA en temps réel »)
+   WBi C22 images-module-1d/images-module-24-C22-comptabilite-apres-retrait.html (écran nouveau : « Comptabilité » en lecture seule après son retrait)
+   WBi C23 images-module-1d/images-module-24-C23-depot-refuse-place-pleine.html (écran nouveau : Dépôt d'une pièce refusé, place pleine)
+   WBi C24 images-module-1d/images-module-24-C24-a-faire-place-a-80.html (écran nouveau : « À faire » : place des documents à 80 %)
+   WBi W30-PLACE-COMPTABLE images-module-1d/images-module-24-W30-alerte-place-pleine-envoi-du-comptable.html (écran nouveau : Alerte : place pleine née d'un envoi du comptable)
+   WBi W30-FIN-STOCKAGE images-module-1d/images-module-24-W30-alerte-fin-de-stockage.html (écran nouveau : Alerte : « Stockage » a pris fin, place au-delà de la place comprise)
+   WBi C25 images-module-1d/images-module-24-C25-tresorerie-sans-tva.html (écran nouveau : « Trésorerie » sans « TVA en temps réel »)
+   WBi C27 images-module-1d/images-module-24-C27-charge-en-attente-de-sa-piece.html (écran nouveau : Charge en attente de sa pièce, place pleine)
+== F. Reste à retirer (coordinateur) : 1 page(s)
+   images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html (WBi ; encore dans la maquette ; le coordinateur la retire après le dessin de son lot)
+== G. Reste à relier (maquette cliquable, après le dessin) : 32 lien(s)
+   WB-liens : N5.13-proposer-depuis-le-stock-bas « Proposer depuis le stock bas » → 05:N5.13-proposer-depuis-le-stock-bas (décision à changer : parties/05/decisions.json, élément (page N5.13-proposer-depuis-le-stock-bas, index 34) ; index 34 à relire)
+   WB-liens : N24.1-abonnement-actif « Page « Abonnement » au forfait seul » → 24:N24.1-abonnement-forfait-seul (écran nouveau WBa C17 ; index à relire sur la page dessinée)
+   WB-liens : N24.1-abonnement-actif « Page « Abonnement » : place des documents à 80 % » → 24:N24.1-abonnement-place-a-80 (écran nouveau WBa C26 ; index à relire sur la page dessinée)
+   WB-liens : N24.1-abonnement-actif « Page « Abonnement » : place au-delà de la place comprise » → 24:N24.1-abonnement-place-au-dela (écran nouveau WBa W30-PLACE-PLEINE ; index à relire sur la page dessinée)
+   WB-liens : N24.1-abonnement-actif « Page « Abonnement » : trop retenu de commission à rendre » → 24:N24.1-abonnement-trop-retenu (écran nouveau WBa W30-TROP-RETENU ; index à relire sur la page dessinée)
+   WB-liens : N24.10-changer-votre-formule-fenetre « La fenêtre, plafond de 79 € atteint » → 24:N24.10-changer-vos-fonctions-plafond-atteint (écran nouveau WBb C02 ; index à relire sur la page dessinée)
+   WB-liens : N24.11-premieres-etapes-votre-formule « Premières étapes d'un micro-entrepreneur » → 24:N24.11-premieres-etapes-micro-entrepreneur (écran nouveau WBb C04b ; index à relire sur la page dessinée)
+   WB-liens : N24.10-changer-votre-formule-fenetre « Confirmation du retrait de « Stockage », place au-delà de la place comprise » → 24:N24.10-retirer-stockage-place-au-dela (écran nouveau WBb W30-RETRAIT-STOCKAGE ; index à relire sur la page dessinée)
+   WB-liens : N24.10-changer-votre-formule-fenetre « Confirmation du retrait de « Votre comptable » : fin du lien avec le cabinet » → 24:N24.10-retirer-votre-comptable (écran nouveau WBb W30-RETRAIT-VC ; index à relire sur la page dessinée)
+   WB-liens : N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du « PDF de la facture des commissions du mois » → 24:N24.6-facture-des-commissions (écran nouveau WBc W30-PDF-COMMISSIONS ; index à relire sur la page dessinée)
+   WB-liens : N25.16-vue-du-mois « Onglet « Commissions » : totaux de chaque mois » → 25:N25.16-commissions-totaux-du-mois (écran nouveau WBh W30-COMMISSIONS-TOTAUX ; index à relire sur la page dessinée)
+   WB-liens : N25.7-a-traiter-gestes-a-approuver « « À traiter » : entrées de la commission et « Marquer traitée » » → 25:N25.7-a-traiter-commissions (écran nouveau WBh W30-A-TRAITER ; index à relire sur la page dessinée)
+   WB-liens : E7.2-fiche-devis-envoye-envois « Fiche d'un devis sans « Devis en ligne » » → 24:C10-devis-sans-devis-en-ligne (écran nouveau WBi C10 ; index à relire sur la page dessinée)
+   WB-liens : E24.4-menu-societe-abonnement « Menu et tableau de bord de la société au forfait seul » → 24:C11-societe-au-forfait-seul (écran nouveau WBi C11 ; index à relire sur la page dessinée)
+   WB-liens : B-autorisations-vendeur « Autorisations d'une fonction non prise » → 24:C12-autorisations-hors-abonnement (écran nouveau WBi C12 ; index à relire sur la page dessinée)
+   WB-liens : E10.1-charges-entete-et-tva-du-mois « « Charges » en lecture seule après son retrait » → 24:C20-charges-apres-retrait (écran nouveau WBi C20 ; index à relire sur la page dessinée)
+   WB-liens : E3.10-tva-societe-jour-de-depot-non-saisi « CA3 notées lisibles après le retrait de « TVA en temps réel » » → 24:C21-tva-apres-retrait (écran nouveau WBi C21 ; index à relire sur la page dessinée)
+   WB-liens : E11.6-comptabilite-tenue-dans-piliqi « « Comptabilité » en lecture seule après son retrait » → 24:C22-comptabilite-apres-retrait (écran nouveau WBi C22 ; index à relire sur la page dessinée)
+   WB-liens : E5.6-fiche-achat « Dépôt d'une pièce refusé, place pleine » → 24:C23-depot-refuse-place-pleine (écran nouveau WBi C23 ; index à relire sur la page dessinée)
+   WB-liens : E10.4-tresorerie « « Trésorerie » sans « TVA en temps réel » » → 24:C25-tresorerie-sans-tva (écran nouveau WBi C25 ; index à relire sur la page dessinée)
+   WB-liens : E10.1-charges-entete-et-tva-du-mois « Charge en attente de sa pièce, place pleine » → 24:C27-charge-en-attente-de-sa-piece (écran nouveau WBi C27 ; index à relire sur la page dessinée)
+   parties/05/decisions.json : N5.13-proposer-depuis-le-stock-bas #34 « Proposer depuis le stock bas » mène encore à 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/05/decisions.json : élément #19 de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/05/decisions.json : élément #23 de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/05/decisions.json : élément #24 de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/05/decisions.json : élément #30 de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/05/decisions.json : élément #33 de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/05/decisions.json : élément #34 de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/05/decisions.json : élément #35 de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/05/decisions.json : élément #36 de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   _reliure.json : liens de la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere
+   parties/_global.json : la page retirée 05:N5.13-proposer-depuis-le-stock-bas-formule-legere y est encore
+TOTAL : 277 (dont 243 à dessiner, 1 à retirer et 32 à relier)
+
+== Annexe (hors total) : lignes de règle citées par les lots, au commit 348f0bf0 : 102
+   abonnements-formules.md l. 19 : - Le forfait et les fonctions (décision de l'éditeur) : chaque société « Entreprise » a le forfait, 13 € HT pa
+   abonnements-formules.md l. 20 : - Dans le forfait : tout ce que la page des abonnements range « dans votre forfait » : vendre, relances, remis
+   abonnements-formules.md l. 21 : - « Devis en ligne » ajoute « Envoyer par e-mail » et le lien du devis, son acceptation et sa signature en lig
+   abonnements-formules.md l. 22 : - « TVA en temps réel » ajoute la page « TVA » : la TVA de chaque mois, estimée jusqu'à la déclaration, le cré
+   abonnements-formules.md l. 23 : - « Comptabilité » ajoute la comptabilité générale (écritures saisies, lettrage, rapprochement bancaire, grand
+   abonnements-formules.md l. 26 : - L'API n'est ni dans le forfait ni dans une fonction, l'éditeur ne la retenant pas ; le paiement d'une factur
+   abonnements-formules.md l. 27 : - Un cabinet d'expertise comptable a PILIQI gratuit, sans condition ni limite de membres ni de place : il a to
+   abonnements-formules.md l. 28 : - « Votre comptable » ajoute le cabinet lié ou l'expert-comptable déclaré, ce qu'il voit, choisi par la sociét
+   abonnements-formules.md l. 29 : - La suspension et la résiliation ne retirent aucune fonction : le lien ou la déclaration qui dure continue en
+   abonnements-formules.md l. 30 : - Menus : le menu de l'espace de la société et celui d'un établissement ne montrent que les entrées des foncti
+   abonnements-formules.md l. 31 : - Chaque route, chaque action et chaque tâche d'une fonction lit les fonctions de la société prises ce jour-là
+   abonnements-formules.md l. 32 : - Liens entre les fonctions (décision de l'éditeur, précisée par Claude, option recommandée) : « Charges » s'a
+   abonnements-formules.md l. 33 : - Options, hors du plafond (décision de l'éditeur, précisée par Claude, option recommandée) : chaque établisse
+   abonnements-formules.md l. 35 : - L'abonnement du mois : le forfait, les fonctions, ramenés au plafond, les établissements, les comptes et le 
+   abonnements-formules.md l. 37 : - Comptes du forfait : chaque compte de la société, hors celui du propriétaire, qui ne compte jamais (administ
+   abonnements-formules.md l. 42 : - Le propriétaire choisit aux premières étapes les fonctions, le paiement et le nombre de factures, le forfait
+   abonnements-formules.md l. 43 : - Changer les fonctions, les options, le nombre de factures ou le paiement (chaque mois ou à l'année), et annu
+   abonnements-formules.md l. 44 : - Retirer une fonction n'efface rien : ce qu'elle a fait se lit, se télécharge et s'exporte, sans geste nouvea
+   abonnements-formules.md l. 45 : - La fin du lien ou de la déclaration par le retrait de « Votre comptable » se fait dans la transaction de la 
+   abonnements-formules.md l. 48 : - Paiement chaque mois ou à l'année : à l'année, 15 % de moins sur tout, hors la commission de chaque paiement
+   abonnements-formules.md l. 49 : - Passer à l'année prend effet le 1er du mois suivant ; revenir au mois, à la fin de l'année payée ; l'année s
+   abonnements-formules.md l. 52 : - À l'année, rien n'est remboursé quand la société retire une fonction ou des factures en plus, résilie, ferme
+   abonnements-formules.md l. 53 : - Les conditions générales, acceptées avant la validation et avant tout paiement, disent dans leur partie « Ab
+   abonnements-formules.md l. 54 : - Plafond (décision de l'éditeur, précisée par Claude, option recommandée) : chaque jour compté, le forfait et
+   abonnements-formules.md l. 55 : - Fonctions prises et garde commune (chaque case dans une table de la base, garde commune, prix de la commissi
+   abonnements-formules.md l. 56 : - Stockage (place sans limite, une seule pour toute la société, dépôts du cabinet lié jamais refusés : décisio
+   abonnements-formules.md l. 57 : - Ce qui ne sert pas à une société (Comptabilité : décision de l'éditeur ; TVA en temps réel : décision de Cla
+   abonnements.md l. 33 : - L'abonnement commence à la validation, après l'écran « Votre abonnement commence » (un cabinet d'expertise c
+   abonnements.md l. 37 : - aucun autre compte n'en voit la page ni le menu (« Cette page n'est pas ouverte à votre compte. ») ; aucun é
+   abonnements.md l. 45 : - Une ligne par prix : le forfait, avec l'établissement compris du mois nommé, avec ses jours ; chaque fonctio
+   abonnements.md l. 46 : - Une fonction ajoutée ou retirée dans le mois a sa ligne, avec ses jours (prix × jours ÷ jours du mois), arro
+   abonnements.md l. 47 : - Numéro : une série par société, son code de seize caractères tiré au hasard à la première facture (80 bits, 
+   abonnements.md l. 51 : - TVA : la ligne de chaque établissement en plus prend le territoire de cet établissement, lu sur sa fiche à l
+   abonnements.md l. 61 : - Le paiement s'enregistre à la notification signée de sa réussite, à la date où les fonds sont à la dispositi
+   abonnements.md l. 63 : - Un mandat révoqué ou caduc, une carte expirée laissent la société sans moyen de paiement, ce que disent le b
+   abonnements.md l. 74 : - Ni un impayé, ni une suspension, ni le nombre de factures choisi, ni le retrait d'une fonction, ni la place 
+   abonnements.md l. 78 : - La société résilie à tout moment, en ligne, sans frais ni préavis : le propriétaire seul, la double authenti
+   abonnements.md l. 81 : - Réactivation : une société résiliée et non effacée, ou suspendue pour impayé une fois le reste dû des factur
+   abonnements.md l. 82 : - Changement de prix : une nouvelle ligne de prix datée (forfait, fonction, plafond, option ou commission de c
+   achats-et-stock.md l. 113 : - Commande au fournisseur : dans un établissement « Revente d'articles », qui peut créer une facture d'achat p
+   achats-et-stock.md l. 115 : - Transfert entre établissements (décision de Claude, option recommandée) : aucun transfert de marchandises en
+   activites-et-limites.md l. 59 : - dépôt de l'état récapitulatif des ventes dans l'Union, que PILIQI prépare sans le déposer, déclaration stati
+   administration-de-l-editeur.md l. 30 : - Gestes à deux personnes (décision de Claude) : révocation d'une société, correction d'un SIREN, libération d
+   administration-de-l-editeur.md l. 31 : - Un seul opérateur suffit pour noter un virement reçu, pour faire partir un courrier après l'examen des pièce
+   administration-de-l-editeur.md l. 32 : - Un forfait propre à une société (voir « Abonnements · forfait et fonctions ») porte l'identifiant de cette s
+   administration-de-l-editeur.md l. 46 : - Hors d'une ouverture, rien de l'activité d'une société ne se lit, hors ses factures et avoirs de PILIQI (ci-
+   api-et-webhooks.md l. 16 : - L'API publique, ses webhooks et OAuth 2.0 ne se font pas : aucune route `/api`, aucun jeton, aucune adresse 
+   caisse-et-clotures.md l. 18 : - Le propriétaire a, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, une caisse
+   caisse-et-clotures.md l. 52 : - ses ventes aux particuliers et leurs avoirs, chacun avec son nombre et ses montants par taux (à Saint-Martin
+   caisse-et-clotures.md l. 82 : - Elle montre aussi, en français, l'aperçu de ce que l'e-reporting déclarera pour la journée (totaux par catég
+   charges-et-tva.md l. 12 : - Charges et TVA : dans toute société qui a la fonction « Charges » (voir « Abonnements · forfait et fonctions
+   charges-et-tva.md l. 19 : - Le cabinet lié et l'expert-comptable déclaré ont par défaut « Charges : voir, ajouter, saisir et valider », 
+   charges-et-tva.md l. 36 : - Le mois de TVA est proposé, et suivi en direct tant que personne ne l'a changé, fixé par qui valide ; le cli
+   charges-et-tva.md l. 45 : - Renvoyée au client avec un mot obligatoire, elle revient « à valider » quand il la corrige.
+   charges-et-tva.md l. 56 : - Le comptable qui valide a « N charges à valider », pièces sans chiffres comprises, qu'il saisit avant de les
+   charges-et-tva.md l. 82 : - Message de la TVA, page « TVA » et déclaration de TVA (CA3) : voir « Déclaration de TVA » (`declaration-de-t
+   commission-paiement-en-ligne.md l. 22 : - Montant et retenue (prix de 0,20 € HT, cabinet compris, somme retenue par territoire, forfait propre, 0 € co
+   commission-paiement-en-ligne.md l. 23 : - Facture du mois (une facture par mois, à part de la facture d'abonnement, une ligne par paiement : décision 
+   commission-paiement-en-ligne.md l. 24 : - Arrondi et trop retenu (décision de Claude, option recommandée, QW30-1) : la TVA de la facture se calcule un
+   commission-paiement-en-ligne.md l. 26 : - Remboursement et contestation (décision de l'éditeur) : la commission reste due quand la société rembourse s
+   commission-paiement-en-ligne.md l. 27 : - Prix (décision de l'éditeur ; prix de 0 € qui prend fin : décision de Claude, option recommandée) : la commi
+   commission-paiement-en-ligne.md l. 28 : - Annonce (bulle de « Paiement par lien » qui dit la commission : décision de l'éditeur ; le reste : décision 
+   commission-paiement-en-ligne.md l. 32 : - Lecture de l'éditeur (chaque commission montrée dans l'espace de l'éditeur : décision de l'éditeur ; colonne
+   commission-paiement-en-ligne.md l. 36 : - Cabinet (commission due par le cabinet : décision de l'éditeur ; ligne sans prix : décision de Claude, optio
+   commission-paiement-en-ligne.md l. 38 : - Écrans (décision de Claude, option recommandée) : la bulle, la case de la connexion, la page « Paiement en l
+   comptabilite-cloture-banque-et-tresorerie.md l. 24 : - Bilan d'ouverture (décision de Claude) : le premier exercice « Tenue dans PILIQI » d'une société qui tenait 
+   comptabilite-cloture-banque-et-tresorerie.md l. 35 : - La banque de la société entre dans PILIQI par l'import de ses relevés, sans aucun service extérieur ni clé d
+   comptabilite-cloture-banque-et-tresorerie.md l. 37 : - Paiement en ligne (voir « Intégrations et paiement en ligne ») : une opération se propose aussi contre un ve
+   comptabilite-cloture-banque-et-tresorerie.md l. 48 : - Trésorerie, impôts et taxes (décision de Claude, option recommandée) :
+   comptabilite-cloture-banque-et-tresorerie.md l. 49 : - La page « Trésorerie », avec cette fonction, pour qui voit les finances de la société (voir « Comptes et équ
+   comptabilite.md l. 12 : - Avec la fonction « Comptabilité » (voir « Abonnements · forfait et fonctions »), PILIQI tient toute la compt
+   comptabilite.md l. 73 : - Les à-nouveaux en premiers numéros, puis toutes les écritures validées, générées, saisies et d'inventaire, d
+   comptabilite.md l. 79 : - Comptes annuels, liasse fiscale, bilan d'ouverture, clôture et à-nouveaux, travaux d'inventaire, immobilisat
+   comptes-et-equipe.md l. 33 : - Vente : dans chaque établissement de sa société, hors d'un établissement d'un cabinet, il a d'office, sans c
+   conservation-et-effacements.md l. 48 : - les factures et avoirs de PILIQI, factures des commissions comprises, leurs paiements, leurs relances, l'abo
+   conservation-et-effacements.md l. 52 : - après la livraison de l'export complet d'une société ou d'un cabinet qui part, ses données : aussitôt sur so
+   demonstration.md l. 21 : - Elle ne montre que ce que PILIQI fait en production :
+   developpement.md l. 36 : - Vitesse, tables de totaux et index : voir « Vitesse et tables de totaux » (`vitesse-et-tables-de-totaux.md`)
+   donnees-personnelles.md l. 39 : - Stripe, prestataire du paiement d'une facture par un lien, est, comme la plateforme agréée, un destinataire 
+   ecrans.md l. 44 : - Tout ce que PILIQI écrit ou lit dans le navigateur, témoin ou stockage, est un traceur : il n'en pose que d'
+   ecrans.md l. 55 : - Aucune page ne charge rien d'un autre site (la police Inter est servie par PILIQI), hors Stripe.js sur la se
+   ecrans.md l. 63 : - Le gris des écrans est le gris « Gray » de la maquette, avec le même contrôle du contraste AA.
+   ecrans.md l. 64 : - Chaque écran, chaque fenêtre, chaque menu déroulant ouvert, chaque carte et chaque pastille se lit aussi bie
+   ecrans.md l. 65 : - Tout se fait au clavier ; les montants s'alignent à droite, en chiffres de largeur fixe ; chaque état a une 
+   ecrans.md l. 96 : - « Paiement en ligne » du panneau d'un établissement se montre au propriétaire et au responsable, qui la lit 
+   facture-electronique.md l. 100 : - Les ventes aux particuliers sont déclarées par journée ayant des opérations, à la date de chaque vente, et l
+   facture-electronique.md l. 101 : - Rythme et échéances (décision de Claude) : chaque journée, une fois finie à minuit au calendrier de son étab
+   facture-electronique.md l. 45 : - « Importer en charge », sur une facture reçue de frais ou de matières premières (matières premières : décisi
+   facture-electronique.md l. 67 : - Le statut de la fiche du client, figé à l'émission (« Entreprise assujettie à la TVA », « Professionnel non 
+   guichet-unique-oss.md l. 12 : ## Décisions de l'éditeur
+   integrations-et-paiement-en-ligne.md l. 16 : - Prestataire accepté : Stripe, pour le seul paiement d'une facture émise par un lien envoyé par e-mail ou mon
+   integrations-et-paiement-en-ligne.md l. 31 : - Connexion, acceptation de la commission de PILIQI qui la précède, confirmation, abandon, coupure, débranchem
+   integrations-et-paiement-en-ligne.md l. 48 : - Le versement du prestataire à la banque se garde avec ce qu'il porte (référence, net, paiements, rembourseme
+   place-des-documents.md l. 18 : - Refus faute de place (décision de Claude, option recommandée) : le navigateur ne contrôle jamais la place et
+   place-des-documents.md l. 19 : - Quand sa pièce est refusée faute de place, un achat ou un avoir fournisseur se valide quand même, « pièce du
+   place-des-documents.md l. 21 : - Alertes de la place, sans « Stockage » (dépôts du cabinet lié comptés dans les alertes : décision de l'édite
+   place-des-documents.md l. 22 : - Page « Abonnement », section « Place des documents déposés » (décision de Claude, option recommandée) : une 
+   place-des-documents.md l. 23 : - Place au-delà de la place comprise après le retrait de « Stockage » (envoi du cabinet lié jamais refusé : dé
+   prorata-et-credit-de-tva.md l. 43 : - Le comptable le confirme ou le corrige avec un motif obligatoire, et ce qu'il saisit naît vérifié.
+   prorata-et-credit-de-tva.md l. 45 : - Saisi par le propriétaire, il est « à vérifier par votre comptable » quand la société en a un, « non vérifié
+   regime-micro-et-reel.md l. 29 : - sans « Comptabilité », chaque exercice est « Tenue hors de PILIQI » (voir « Comptabilité de la société », « 
+   vitesse-et-tables-de-totaux.md l. 92 : - les factures de PILIQI, 25 par page, sur (societe_id, emise_le) de `factures_editeur` ; le reste dû, le band

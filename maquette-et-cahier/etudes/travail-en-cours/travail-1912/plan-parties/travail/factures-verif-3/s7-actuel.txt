@@ -1,0 +1,4 @@
+## 7. Tests
+
+Chaque cas a son test ciblé ; la CI les passe tous. Les cas, un à un : `factures.donnees-4.md` (actions, isolation, cabinet, concurrence), chaque fiche de table et `factures.ecrans-2.md`, « Tests en navigateur ». Fichiers de chaque sorte : ces deux annexes. Le SQL des fiches est essayé sur une base PostgreSQL 18 jetable (`factures.donnees-4.md`, « Essai du SQL »).
+

@@ -1,0 +1,420 @@
+{
+ "partie": "26",
+ "nombre_ecrans": 2,
+ "nombre_boutons": 2,
+ "ecrans": [
+  {
+   "ecran": "Résultat du geste d'en-tête « recherche »",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N25.2-administration-societe-cabinet-vue-proprietaire",
+     "index": 1,
+     "libelle": "Rechercher Ctrl K",
+     "source": "mecanique",
+     "raison": "en-tête « recherche » : aucune page dessinée ne le montre"
+    }
+   ]
+  },
+  {
+   "ecran": "Résultat du geste d'en-tête « notifications »",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N25.2-administration-societe-cabinet-vue-proprietaire",
+     "index": 2,
+     "libelle": "1",
+     "source": "mecanique",
+     "raison": "en-tête « notifications » : aucune page dessinée ne le montre"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "E26.1-menu-du-compte-etablissement-informations-legales",
+   "index": 3,
+   "libelle": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "cible": "E26.1-menu-du-compte-etablissement-ferme",
+   "raison": "menu du compte déjà ouvert : l’état fermé, même compte"
+  },
+  {
+   "page": "E26.1-menu-du-compte-etablissement-ouvert",
+   "index": 3,
+   "libelle": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+   "cible": "E26.1-menu-du-compte-etablissement-ferme",
+   "raison": "menu du compte déjà ouvert : l’état fermé, même compte"
+  },
+  {
+   "page": "E26.2-menu-du-compte-societe-informations-legales",
+   "index": 3,
+   "libelle": "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "cible": "F26.17-tableau-de-bord-societe-ma-demonstration",
+   "raison": "menu du compte déjà ouvert : l’état fermé (tableau de bord de la société), même compte"
+  },
+  {
+   "page": "N26.2-annulation-nomination-responsable-administrateur",
+   "index": 12,
+   "libelle": "Les caisses",
+   "cible": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.2-annulation-nomination-responsable-administrateur",
+   "index": 34,
+   "libelle": "Créer ma démonstration",
+   "cible": "F26.17-tableau-de-bord-societe-ma-demonstration",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.2-nomination-responsable-gardee-proprietaire",
+   "index": 12,
+   "libelle": "Les caisses",
+   "cible": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+   "index": 12,
+   "libelle": "Les caisses",
+   "cible": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E26.2-menu-du-compte-societe-ouvert",
+   "index": 3,
+   "libelle": "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "cible": "F26.17-tableau-de-bord-societe-ma-demonstration",
+   "raison": "menu du compte déjà ouvert : l’état fermé (tableau de bord de la société), même compte"
+  },
+  {
+   "page": "E26.10-photo-de-l-objet-telephone",
+   "index": 74,
+   "libelle": "Fermer",
+   "cible": "E26.5-liste-police-telephone",
+   "raison": "fenêtre du système : la liste du livre de police sous la fenêtre, même compte"
+  },
+  {
+   "page": "E26.10-photo-de-l-objet-telephone",
+   "index": 81,
+   "libelle": "Annuler",
+   "cible": "E26.5-liste-police-telephone",
+   "raison": "fenêtre du système : la liste du livre de police sous la fenêtre, même compte"
+  },
+  {
+   "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+   "index": 22,
+   "libelle": "Identité du cabinet",
+   "cible": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F26.20-menu-du-compte-panneau-administrateur",
+   "index": 34,
+   "libelle": "Les caisses",
+   "cible": "E26.5-liste-releves-telephone",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F26.20-menu-du-compte-panneau-administrateur",
+   "index": 47,
+   "libelle": "Voir",
+   "cible": "E26.5-liste-avoirs-telephone",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F26.20-menu-du-compte-panneau-administrateur",
+   "index": 48,
+   "libelle": "Voir",
+   "cible": "E26.5-liste-releves-telephone",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F26.20-menu-du-compte-panneau-administrateur",
+   "index": 49,
+   "libelle": "Toutes les factures",
+   "cible": "E26.5-liste-factures-telephone",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N26.20-produits-panneau-etablissement-vue-fontaine-admi",
+   "index": 56,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E26.5-liste-produits-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-produits-panneau-etablissement-vue-fontaine-admi",
+   "index": 57,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E26.5-liste-produits-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-produits-panneau-etablissement-vue-fontaine-admi",
+   "index": 58,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E26.5-liste-produits-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-produits-panneau-etablissement-vue-fontaine-admi",
+   "index": 59,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E26.5-liste-produits-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini",
+   "index": 34,
+   "libelle": "Les caisses",
+   "cible": "E26.5-liste-releves-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini",
+   "index": 49,
+   "libelle": "Toutes les factures",
+   "cible": "E26.5-liste-factures-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+   "index": 47,
+   "libelle": "Voir",
+   "cible": "E26.5-liste-avoirs-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+   "index": 48,
+   "libelle": "Voir",
+   "cible": "E26.5-liste-releves-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F26.20-menu-du-compte-panneau-proprietaire",
+   "index": 35,
+   "libelle": "Les caisses",
+   "cible": "E26.5-liste-releves-telephone",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F26.20-menu-du-compte-panneau-proprietaire",
+   "index": 48,
+   "libelle": "Voir",
+   "cible": "E26.5-liste-avoirs-telephone",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F26.20-menu-du-compte-panneau-proprietaire",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "E26.5-liste-releves-telephone",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F26.20-menu-du-compte-panneau-proprietaire",
+   "index": 50,
+   "libelle": "Toutes les factures",
+   "cible": "E26.5-liste-factures-telephone",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "index": 57,
+   "libelle": "Voir Support voiture magnétique",
+   "cible": "E26.5-liste-produits-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "index": 58,
+   "libelle": "Modifier Support voiture magnétique",
+   "cible": "E26.5-liste-produits-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "index": 59,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "cible": "E26.5-liste-produits-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "index": 60,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "cible": "E26.5-liste-produits-telephone",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+   "index": 2,
+   "libelle": "1",
+   "cible": "R26.2-carte-de-notification-cabinet-ouverture-de-session",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+   "index": 4,
+   "libelle": "CE Cabinet Exemple · Lyon 2e CABINET EXEMPLE · LY2",
+   "cible": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+   "index": 8,
+   "libelle": "Identité du cabinet",
+   "cible": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R26.2-carte-de-notification-cabinet-ouverture-de-session",
+   "index": 112,
+   "libelle": "Fermer la notification",
+   "cible": "R26.1-menu-du-compte-du-cabinet-ouvert",
+   "raison": "fermer la carte : l’accueil du cabinet sous la cloche (état fermé non dessiné), même compte"
+  },
+  {
+   "page": "R26.2-carte-de-notification-cabinet-trois-cartes",
+   "index": 112,
+   "libelle": "Fermer la notification",
+   "cible": "R26.1-menu-du-compte-du-cabinet-ouvert",
+   "raison": "fermer la carte : l’accueil du cabinet sous la cloche (état fermé non dessiné), même compte"
+  },
+  {
+   "page": "R26.2-carte-de-notification-cabinet-trois-cartes",
+   "index": 114,
+   "libelle": "Fermer la notification",
+   "cible": "R26.1-menu-du-compte-du-cabinet-ouvert",
+   "raison": "fermer la carte : l’accueil du cabinet sous la cloche (état fermé non dessiné), même compte"
+  },
+  {
+   "page": "R26.2-carte-de-notification-cabinet-trois-cartes",
+   "index": 116,
+   "libelle": "Fermer la notification",
+   "cible": "R26.1-menu-du-compte-du-cabinet-ouvert",
+   "raison": "fermer la carte : l’accueil du cabinet sous la cloche (état fermé non dessiné), même compte"
+  },
+  {
+   "page": "R26.2-carte-de-notification-cabinet-une-carte",
+   "index": 112,
+   "libelle": "Fermer la notification",
+   "cible": "R26.1-menu-du-compte-du-cabinet-ouvert",
+   "raison": "fermer la carte : l’accueil du cabinet sous la cloche (état fermé non dessiné), même compte"
+  },
+  {
+   "page": "N26.1-erreur-du-serveur-cabinet",
+   "index": 31,
+   "libelle": "Revenir au tableau de bord",
+   "cible": "R26.1-menu-du-compte-du-cabinet-ouvert",
+   "raison": "accueil du cabinet (état fermé non dessiné), même compte"
+  },
+  {
+   "page": "N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e-apres",
+   "index": 30,
+   "libelle": "Enregistrer",
+   "cible": "N26.20-coordonnees-panneau-etablissement-vue-fontaine-a",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon",
+   "index": 23,
+   "libelle": "Coordonnées",
+   "cible": "N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort",
+   "index": 23,
+   "libelle": "Coordonnées",
+   "cible": "N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+   "index": 23,
+   "libelle": "Coordonnées",
+   "cible": "N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.5-carte-de-notification-etablissement-ouverture-de-session",
+   "index": 66,
+   "libelle": "Fermer la notification",
+   "cible": "E26.1-menu-du-compte-etablissement-ferme",
+   "raison": "fermer la carte : le tableau de bord sous la cloche, même compte"
+  },
+  {
+   "page": "N26.5-carte-de-notification-etablissement-trois-cartes",
+   "index": 66,
+   "libelle": "Fermer la notification",
+   "cible": "E26.1-menu-du-compte-etablissement-ferme",
+   "raison": "fermer la carte : le tableau de bord sous la cloche, même compte"
+  },
+  {
+   "page": "N26.5-carte-de-notification-etablissement-trois-cartes",
+   "index": 68,
+   "libelle": "Fermer la notification",
+   "cible": "E26.1-menu-du-compte-etablissement-ferme",
+   "raison": "fermer la carte : le tableau de bord sous la cloche, même compte"
+  },
+  {
+   "page": "N26.5-carte-de-notification-etablissement-trois-cartes",
+   "index": 70,
+   "libelle": "Fermer la notification",
+   "cible": "E26.1-menu-du-compte-etablissement-ferme",
+   "raison": "fermer la carte : le tableau de bord sous la cloche, même compte"
+  },
+  {
+   "page": "N26.5-carte-de-notification-etablissement-une-carte",
+   "index": 66,
+   "libelle": "Fermer la notification",
+   "cible": "E26.1-menu-du-compte-etablissement-ferme",
+   "raison": "fermer la carte : le tableau de bord sous la cloche, même compte"
+  },
+  {
+   "page": "N26.5-carte-de-notification-societe-une-carte",
+   "index": 50,
+   "libelle": "Fermer la notification",
+   "cible": "F26.17-tableau-de-bord-societe-ma-demonstration",
+   "raison": "fermer la carte : le tableau de bord de la société sous la cloche, même compte"
+  },
+  {
+   "page": "N26.8-annoncer-une-maintenance",
+   "index": 21,
+   "libelle": "Annuler",
+   "cible": "N26.8-maintenances-liste-vide",
+   "raison": "abandon du formulaire : la liste d’où l’on vient (aucune maintenance annoncée)"
+  },
+  {
+   "page": "N26.8-annulation-confirmation",
+   "index": 24,
+   "libelle": "Annuler la maintenance",
+   "cible": "N26.8-maintenances-liste-vide",
+   "raison": "maintenance annulée : la liste sans maintenance annoncée (état « annulée » non dessiné)"
+  },
+  {
+   "page": "N26.8-maintenances-terminee",
+   "index": 21,
+   "libelle": "Annuler",
+   "cible": "N26.8-maintenances-liste-vide",
+   "raison": "abandon du formulaire : la liste d’où l’on vient (aucune maintenance annoncée)"
+  },
+  {
+   "page": "N26.8-refus-48-heures",
+   "index": 21,
+   "libelle": "Annuler",
+   "cible": "N26.8-maintenances-liste-vide",
+   "raison": "abandon du formulaire : la liste d’où l’on vient (aucune maintenance annoncée)"
+  },
+  {
+   "page": "N26.8-refus-journee-ouvree",
+   "index": 21,
+   "libelle": "Annuler",
+   "cible": "N26.8-maintenances-liste-vide",
+   "raison": "abandon du formulaire : la liste d’où l’on vient (aucune maintenance annoncée)"
+  }
+ ]
+}

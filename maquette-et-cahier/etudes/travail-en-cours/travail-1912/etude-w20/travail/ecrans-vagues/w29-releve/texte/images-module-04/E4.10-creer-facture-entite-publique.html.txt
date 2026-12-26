@@ -1,0 +1,75 @@
+Créer Facture · client entité publique
+Annotation de maquette · ne se code pas
+Ajout · E4.10 · Pour une entité publique : « N° d'engagement… » et « Code service » repris de la fiche, l'avertissement sans blocage et, tant que le bac à sable de SUPER PDP n'a pas confirmé l'envoi, le message qui dit de déposer le PDF sur Chorus Pro.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+D2 · une facture à une entité publique reste hors plateforme ; l'émission sans n° d'engagement ni code service avertit seulement.
+Source · documents-de-vente.md , facture-electronique.md : l'avertissement est celui de la règle ; Q9.2, recommandation appliquée (a) : le message « Déposez son PDF sur Chorus Pro » ne vaut que tant que le bac à sable de SUPER PDP n'a pas confirmé l'envoi vers Chorus Pro ; ensuite la facture part par SUPER PDP ( facture-electronique.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Commune de Val-des-Roches
+12 place de la Mairie, 94000 Val-des-Roches · SIRET 001 116 979 06894
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Votre référence (n° de commande) [CHAMP CMD-2027-0412] Facultatif : elle s'imprime et se transmet dans la facture électronique.
+N° d'engagement, de bon de commande ou référence du contrat [CHAMP ] Repris de la fiche, modifiable jusqu'à l'émission.
+Code service [CHAMP S1234]
+L'acheteur public vous a-t-il donné un n° d'engagement ou un code service ? Sa plateforme peut refuser une facture qui ne les porte pas.
+Cette facture va à une entité publique. Tant que SUPER PDP n'a pas confirmé l'envoi vers Chorus Pro, elle reste hors plateforme : déposez son PDF sur Chorus Pro.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €
+Créer
+Créer & Ajouter un autre
+Annuler

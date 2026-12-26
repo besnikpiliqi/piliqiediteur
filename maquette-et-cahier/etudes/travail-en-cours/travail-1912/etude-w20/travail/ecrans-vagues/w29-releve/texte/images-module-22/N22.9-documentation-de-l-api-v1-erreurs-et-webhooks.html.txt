@@ -1,0 +1,66 @@
+Documentation de l'API v1 : erreurs et webhooks
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.9 · suite de la documentation : les erreurs et leurs messages, les webhooks, les versions.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · tableau des erreurs : 400, 401, 403 (deux textes), 404, 409, 422 (deux textes), 429, avec le texte exact de chacune (api-et-webhooks.md l. 38).
+Ajout · webhooks : événements, corps (uuid seulement), signature, sept essais et leurs délais, désactivation (api-et-webhooks.md l. 46 ; api-et-webhooks.md l. 47 ; api-et-webhooks.md l. 49 ; api-et-webhooks.md l. 50).
+Ajout · versions : préavis de douze mois, en-têtes Deprecation et Sunset (api-et-webhooks.md l. 42).
+Q22.6, recommandation appliquée (a) · la description OpenAPI est publique, l'essai se montre dans la démonstration publique, sur des données fictives, sans aucun appel à un serveur (api-et-webhooks.md l. 55).
+D4 · l'API ne rend que les champs de l'écran ; le corps d'un webhook ne porte que des uuid (api-et-webhooks.md l. 31 ; api-et-webhooks.md l. 47).
+D5 · adresse en https:// seulement, aucune adresse interne, signature et secret montré une seule fois (api-et-webhooks.md l. 48 ; api-et-webhooks.md l. 49 ; api-et-webhooks.md l. 50).
+Données fixes · uuid inventés ; la phrase de vérification est un pseudo-code, écrit par Claude, à relire.
+P PILIQI
+Déjà inscrit ? Se connecter
+Documentation de l'API v1 : erreurs, webhooks et versions
+Version 1 Version du 01/09/2027
+Erreurs
+Les erreurs sont en application/problem+json , en français, jamais une erreur technique. Une erreur métier porte le texte de l'alerte de l'écran.
+Code
+Message
+Quand
+400
+L'en-tête Idempotency-Key est obligatoire et doit être un uuid.
+Une écriture sans clé, ou avec une clé qui n'est pas un uuid.
+401
+Jeton absent, expiré ou révoqué.
+La même réponse pour toute cause : jeton inconnu, faux, expiré, révoqué ou suspendu.
+403
+Ce jeton n'a pas la case « [ressource] : [lire ou écrire] ».
+La case manque ; décidé avant toute recherche de la ligne.
+403
+La société est en lecture seule.
+La société est suspendue.
+404
+Introuvable.
+La ligne n'existe pas, ou elle est dans un autre établissement ou une autre société : la même réponse.
+409
+Une demande avec cette clé est en cours. Réessayez dans un instant.
+La première demande n'a pas fini de s'exécuter.
+422
+Cette clé a déjà servi pour une autre demande.
+La même clé avec un autre contenu. Les erreurs des champs sont celles de l'écran.
+422
+Les espèces s'encaissent à la caisse de l'établissement.
+Un paiement noté en espèces.
+429
+Trop d'appels. Réessayez dans [n] secondes.
+Une limite est atteinte ; l'en-tête Retry-After dit combien attendre.
+Webhooks
+Une adresse se crée dans PILIQI, en https:// seulement, sans identifiant ni mot de passe, sur le port 443 ou un port au-dessus de 1023. Aucune adresse interne n'est jointe, aucune redirection suivie. Événements : facture créée, émise, envoyée, soldée ; avoir créé, émis, envoyé, soldé ; paiement noté ; devis accepté ; facture d'achat validée ; clôture du jour faite ; et l'essai.
+# Le corps ne porte que des uuid : l'outil lit le reste par l'API.
+{
+"evenement" : "0c7a52de-91b3-4f68-a2d5-3e8b60f1c947" ,
+"type" : "facture.emise" ,
+"instant" : "2027-12-03T08:07:12Z" ,
+"etablissement" : "3b9d17c2-84a6-4e0f-b5d3-72c1f06a98e4" ,
+"objet" : { "type" : "facture" , "uuid" : "0b52e9c1-6d47-4a30-9f18-d2c4e7a05b36" }
+}
+Chaque envoi porte les en-têtes webhook-id , webhook-timestamp et webhook-signature (HMAC-SHA256 de l'identifiant, de l'instant et du corps, en base64, avec le secret de l'adresse). Vérifiez la signature avant d'agir.
+# Vérification, en pseudo-code
+signature_attendue = base64( hmac_sha256( secret,
+webhook_id + "." + webhook_timestamp + "." + corps ) )
+refuser si signature_attendue != signature reçue
+Un envoi réussit sur une réponse 2xx. Sinon, sept essais au plus : le premier aussitôt, puis 1 minute, 5 minutes, 30 minutes, 2 heures, 6 heures et 24 heures après l'essai qui précède, puis « Abandonné ». Une réponse 410, ou sept essais manqués de suite dont le premier date d'au moins 24 heures, désactivent l'adresse. « Changer le secret » fait signer les envois avec les deux secrets pendant 24 heures.
+Versions
+Une version de l'API se retire après un préavis de douze mois, annoncé par les en-têtes Deprecation et Sunset et par e-mail au propriétaire de chaque société dont un jeton l'a appelée dans les 90 jours. Cette documentation ne contient aucune donnée d'une société : ses exemples sont fictifs.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

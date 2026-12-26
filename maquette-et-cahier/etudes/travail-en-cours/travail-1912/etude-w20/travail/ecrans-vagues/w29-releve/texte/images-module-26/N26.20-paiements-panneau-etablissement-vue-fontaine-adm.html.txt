@@ -1,0 +1,131 @@
+Paiements · L. Fontaine · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Paiements » du panneau de l'établissement, vue par L. Fontaine, administrateur : la liste de l'établissement de la session, avec les gestes que ce compte a (ecrans.md l. 73).
+Ajout · même écran que pour le responsable de l'établissement : le menu de L. Fontaine est celui de l'établissement de la session, et la liste en est lue sans rien montrer d'un autre établissement (ecrans.md l. 73).
+Ajout · pas de « Nouveau paiement » : un administrateur n'enregistre aucun encaissement sans les autorisations de vente, que L. Fontaine n'a pas (comptes-et-equipe.md l. 38).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Paiements 864 98 737,09 € reçus
+Aujourd'hui 59,70 € 2 paiements
+Espèces 27 691,78 € 225 paiements
+Contre-passations 0 Aucune correction
+Mode
+Tous
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Titres-restaurant
+Chèques-vacances
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Reçu le ↓
+Client ↕
+Mode ↕
+Montant ↕
+Documents réglés
+Clôture ↕
+Référence ↕
+Correction
+Enregistré par ↕
+Actions
+03/12/2027
+Client comptoir
+Carte bancaire
+39,80 €
+TK-MTR-2027-008192
+En cours
+—
+R. Diallo
+03/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008191
+En cours
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Chèque
+268,00 €
+TK-MTR-2027-008190
+Z-MTR-2027-000258
+Chèque n° 2357949
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+5,00 €
+TK-MTR-2027-008189
+Z-MTR-2027-000258
+—
+R. Diallo
+02/12/2027
+Client comptoir
+Carte bancaire
+39,80 €
+TK-MTR-2027-008188
+Z-MTR-2027-000258
+—
+H. Perrin
+02/12/2027
+Client comptoir
+Carte bancaire
+19,90 €
+TK-MTR-2027-008187
+Z-MTR-2027-000258
+—
+R. Diallo
+Affichage de 1 à 6 sur 6 résultats Total : 98 737,09 €
+1
+2
+…
+35
+Suivant
+Par page
+10
+25
+50
+100

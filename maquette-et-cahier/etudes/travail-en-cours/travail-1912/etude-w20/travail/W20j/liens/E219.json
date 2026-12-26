@@ -1,0 +1,27 @@
+[
+ {
+  "page": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+  "libelle": "À payer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+  "libelle": "Avoirs",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+  "libelle": "Télécharger le PDF",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-onglet-factures-piliqi-cabinet-exemple",
+  "libelle": "Abonnement",
+  "cible": "24:N24.1-abonnement-cabinet"
+ }
+]

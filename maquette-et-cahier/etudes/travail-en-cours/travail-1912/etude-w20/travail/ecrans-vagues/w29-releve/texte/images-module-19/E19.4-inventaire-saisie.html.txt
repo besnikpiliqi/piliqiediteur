@@ -1,0 +1,105 @@
+Inventaire d'ouverture · saisie
+Annotation de maquette · ne se code pas
+Ajout · Saisie du brouillon d'un inventaire d'ouverture, complétée.
+Ajout · colonne « TVA déduite à l'achat » : le taux de chaque ligne, proposé au taux du produit, modifiable dans le brouillon ; il ne se déduit jamais une seconde fois et ne sert qu'à la TVA à reverser d'une sortie (achats-et-stock.md l. 40).
+Ajout · pour une ligne nouvelle, « Catégorie » et « Unité » (listes de l'établissement, « unité » par défaut), sous le nom (catalogue.md l. 80).
+Ajout · chaque ligne reste un produit suivi en stock : aucune ligne d'article fabriqué (achats-et-stock.md l. 39).
+Changé · rien : les colonnes, le total et les boutons restent ceux de la partie 5.
+Retiré · rien.
+D1 · un franchisé en base ou un objet sur la marge porte 0 % ; ce taux ne sert qu'à la TVA à reverser.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Nantes · Commerce
+NC Nantes · Commerce MOBILE EXPRESS · NCO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+Nouveau
+Nouvel inventaire d'ouverture
+Enregistrer le brouillon Valider l'inventaire
+En-tête
+Numéro
+[CHAMP ]
+Date du comptage
+[CHAMP 30/11/2027]
+Jamais après aujourd'hui.
+Note facultatif
+[CHAMP Comptage de la réserve et de la surface de vente]
+Produits comptés
+i
+Le prix de vente proposé suit le barème de l'établissement, arrondi par la formule choisie ; il ne descend jamais sous le seuil de revente à perte.
+Produit
+Quantité
+Coût unitaire HT
+TVA déduite à l'achat
+Prix de vente TTC proposé
+Valeur HT
+Câble USB-C 1 m CAB-USBC1
+[CHAMP 40]
+3,2500 €
+[CHAMP 20 %]
+14,00 € taux 20 %
+130,00 €
+Chargeur USB-C 20 W CHG-USBC20
+[CHAMP 25]
+8,9000 €
+[CHAMP 20 %]
+20,00 € taux 20 %
+222,50 €
+Écouteurs Bluetooth ECO-BT
+[CHAMP 12]
+20,6200 €
+[CHAMP 20 %]
+43,00 € taux 20 %
+247,44 €
+Smartphone Galaxy A15 128 Go SMS-A15
+[CHAMP 6]
+99,5000 €
+[CHAMP 20 %]
+167,00 € taux 20 %
+597,00 €
+[CHAMP Coque silicone iPhone 16] Référence COQ-IP16
+Catégorie
+Protection
+Unité
+unité
+[CHAMP 12]
+8,9000 €
+[CHAMP 20 %]
+21,00 € taux 20 %
+106,80 €
+Ajouter un produit
+Produits 4
+Unités 83
+Total HT de l'inventaire 1 196,94 € au coût saisi
+Supprimer le brouillon

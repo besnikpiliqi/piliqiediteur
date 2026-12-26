@@ -1,0 +1,922 @@
+{
+ "partie": "etablissement/relances",
+ "ecrans": [
+  {
+   "code": "E23.2",
+   "galerie": "E23.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/E23.2-modele-relance-payer-en-ligne.html",
+     "titre": "E-mail : relance avec « Payer en ligne »",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Relances"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relancer automatiquement les factures impayées",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Relancer aussi les particuliers",
+      "type": "checkbox",
+      "nom": "part"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j0"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j1"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j2"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu de la relance",
+     "intitules": [
+      "Aperçu de la relance"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "De",
+       "Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)"
+      ],
+      [
+       "À",
+       "camille.roux@courriel.example"
+      ],
+      [
+       "Objet",
+       "Relance : facture FAC-MTR-2027-000391 de Mobile Express"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html"
+    },
+    {
+     "libelle": "Ajouter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html"
+    },
+    {
+     "libelle": "Retirer le palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "E7.5 · Relances",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E23.3 · Relancer : joindre le lien de paiement",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html"
+    },
+    {
+     "libelle": "Payer 129,00 € en ligne",
+     "sorte": "mène à",
+     "cible": "N23.3 · Lien de paiement : à payer",
+     "partie_cible": "etablissement/lien-de-paiement",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.2-modele-relance-payer-en-ligne.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.5",
+   "galerie": "E7.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/E7.5-relances-apres-cheque-impaye.html",
+     "titre": "Relances",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.5-relances-entite-publique.html",
+     "titre": "Relances",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.5-relances-texte-des-paliers.html",
+     "titre": "Relances",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Relances",
+     "Texte de chaque relance",
+     "Relances parties"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relancer automatiquement les factures impayées",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Relancer aussi les particuliers",
+      "type": "checkbox",
+      "nom": "part"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j0"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j1"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j2"
+     },
+     {
+      "libelle": "Relance 1 · 7 jours après l’échéance",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Après un chèque rejeté Ce texte remplace celui du palier tant que le motif « Chèque impayé » est le ",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Client « Entité publique » Sa relance ne parle ni de pénalités ni de l’indemnité forfaitaire : le te",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Relance 2 · 15 jours après l’échéance",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Relance 3 · 30 jours après l’échéance",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.5-relances-apres-cheque-impaye.html"
+    },
+    {
+     "libelle": "Ajouter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.5-relances-apres-cheque-impaye.html"
+    },
+    {
+     "libelle": "Aperçu",
+     "sorte": "affiche",
+     "cible": "N7.3 · Aperçu de l’e-mail",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-07/E7.5-relances-apres-cheque-impaye.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E7.5 · Relances",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/E7.5-relances-apres-cheque-impaye.html"
+    },
+    {
+     "libelle": "Retirer le palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.5-relances-apres-cheque-impaye.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "F6.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-relances-etablissement-montreuil-vu-s-haddad-pro.html",
+     "titre": "Relances vues par S. Haddad · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Relances",
+     "Texte de chaque relance",
+     "Relances parties"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relancer automatiquement les factures impayées",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Relancer aussi les particuliers",
+      "type": "checkbox",
+      "nom": "part"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j0"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j1"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j2"
+     },
+     {
+      "libelle": "Relance 1 · 7 jours après l’échéance",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Relance 2 · 15 jours après l’échéance",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Relance 3 · 30 jours après l’échéance",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-relances-etablissement-montreuil-vu-s-haddad-pro.html"
+    },
+    {
+     "libelle": "Ajouter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-relances-etablissement-montreuil-vu-s-haddad-pro.html"
+    },
+    {
+     "libelle": "Aperçu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-relances-etablissement-montreuil-vu-s-haddad-pro.html"
+    },
+    {
+     "libelle": "Retirer le palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-relances-etablissement-montreuil-vu-s-haddad-pro.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.2",
+   "galerie": "N7.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.2-apercu-pdf-avoir.html",
+     "titre": "Aperçu du PDF d’un avoir · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.2-envois-en-echec.html",
+     "titre": "Envois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.2-envois-lecture-seule.html",
+     "titre": "Envois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.2-envois-plafond-atteint.html",
+     "titre": "Envois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.2-envois-vide.html",
+     "titre": "Envois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.2-envois.html",
+     "titre": "Envois",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Envois"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date et heure",
+       "Document",
+       "Destinataire",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "03/12/2027 à 10:05H. Perrin",
+       "DEV-MTR-2027-000072Rappel",
+       "achats@operateurmobileexemple.example",
+       "Remis au serveur du destinataire",
+       "Voir le message envoyé"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF envoyé",
+     "intitules": [
+      "Aperçu du PDF envoyé",
+      "Mobile Express · Montreuil · Croix-de-Chavaux"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Réf.",
+        "Article",
+        "Qté",
+        "PU HT",
+        "Remise",
+        "TVA",
+        "Total HT"
+       ],
+       "exemple": [
+        "ECR-A15",
+        "Retour : écran de remplacement Galaxy A15",
+        "1",
+        "49,17 €",
+        "—",
+        "20 %",
+        "49,17 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Renvoyer",
+     "sorte": "affiche",
+     "cible": "N7.2 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.2-apercu-pdf-avoir.html"
+    },
+    {
+     "libelle": "Voir le PDF envoyé",
+     "sorte": "affiche",
+     "cible": "N7.2 · Aperçu du PDF d’un avoir · PILIQI",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.2-envois-en-echec.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "affiche",
+     "cible": "N7.3 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-07/N7.2-envois-lecture-seule.html"
+    },
+    {
+     "libelle": "Voir le PDF envoyé",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.2-apercu-pdf-avoir.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "mène à",
+     "cible": "N7.3 · Aperçu de l’e-mail",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.2-apercu-pdf-avoir.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "mène à",
+     "cible": "N7.3 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.2-apercu-pdf-avoir.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N7.2 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.2-apercu-pdf-avoir.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.3",
+   "galerie": "N7.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.3-modele-confirmation-d-acceptation.html",
+     "titre": "Envois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.3-modele-envoi-d-un-avoir.html",
+     "titre": "Envois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.3-modele-relance-cheque-rejete.html",
+     "titre": "Aperçu de l’e-mail",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.3-modele-relance-particulier.html",
+     "titre": "Aperçu de l’e-mail",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Envois",
+     "Relances"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date et heure",
+       "Document",
+       "Destinataire",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "03/12/2027 à 10:05H. Perrin",
+       "DEV-MTR-2027-000072Rappel",
+       "achats@operateurmobileexemple.example",
+       "Remis au serveur du destinataire",
+       "Voir le message envoyé"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Relancer automatiquement les factures impayées",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Relancer aussi les particuliers",
+      "type": "checkbox",
+      "nom": "part"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j0"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j1"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j2"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Message envoyé",
+     "intitules": [
+      "Message envoyé"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "De",
+       "Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)"
+      ],
+      [
+       "À",
+       "camille.roux@courriel.example"
+      ],
+      [
+       "Objet",
+       "Votre devis DEV-MTR-2027-000079 est accepté"
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu de l’e-mail",
+     "intitules": [
+      "Aperçu de l’e-mail"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "De",
+       "Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)"
+      ],
+      [
+       "À",
+       "compta@sasnettoyagepr.example"
+      ],
+      [
+       "Objet",
+       "Votre avoir AV-MTR-2027-000038 de Mobile Express"
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu de la relance",
+     "intitules": [
+      "Aperçu de la relance"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "De",
+       "Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)"
+      ],
+      [
+       "À",
+       "compta@sasnettoyagepr.example"
+      ],
+      [
+       "Objet",
+       "Relance : facture FAC-MTR-2027-000384 de Mobile Express"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.3-modele-relance-cheque-rejete.html"
+    },
+    {
+     "libelle": "Ajouter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.3-modele-relance-cheque-rejete.html"
+    },
+    {
+     "libelle": "Retirer le palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.3-modele-relance-cheque-rejete.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "affiche",
+     "cible": "N7.3 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/N7.3-modele-confirmation-d-acceptation.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "E7.5 · Relances",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-relance-cheque-rejete.html"
+    },
+    {
+     "libelle": "Voir le PDF envoyé",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-confirmation-d-acceptation.html"
+    },
+    {
+     "libelle": "Voir le PDF envoyé",
+     "sorte": "mène à",
+     "cible": "N7.2 · Aperçu du PDF d’un avoir · PILIQI",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-confirmation-d-acceptation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N7.2 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/N7.3-modele-confirmation-d-acceptation.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "F7.4 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Retirer le lien de réponse",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Lire le devis et répondre",
+     "sorte": "mène à",
+     "cible": "N7.1 · Votre devis",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Avoir",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+    },
+    {
+     "libelle": "Contre-passer",
+     "sorte": "mène à",
+     "cible": "N23.13 · Fiche de facture payée en ligne : contre-passer",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+    },
+    {
+     "libelle": "Factures",
+     "sorte": "mène à",
+     "cible": "E6.2 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E7.6 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.5",
+   "galerie": "F7.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.5-relances-vu-observateur-etablissement-c-morel-le.html",
+     "titre": "Relances · vu par un observateur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Relances",
+     "Texte de chaque relance",
+     "Relances parties"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relancer automatiquement les factures impayées",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Relancer aussi les particuliers",
+      "type": "checkbox",
+      "nom": "part"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j0"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j1"
+     },
+     {
+      "libelle": "Paliers",
+      "type": "input",
+      "nom": "j2"
+     },
+     {
+      "libelle": "Relance 1 · 7 jours après l’échéance",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Relance 2 · 15 jours après l’échéance",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Relance 3 · 30 jours après l’échéance",
+      "type": "textarea"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.5-relances-vu-observateur-etablissement-c-morel-le.html"
+    },
+    {
+     "libelle": "Aperçu",
+     "sorte": "affiche",
+     "cible": "N7.3 · Aperçu de l’e-mail",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-07/N7.5-relances-vu-observateur-etablissement-c-morel-le.html"
+    }
+   ]
+  }
+ ]
+}

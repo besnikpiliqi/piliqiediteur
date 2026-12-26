@@ -1,0 +1,50 @@
+{
+ "partie": "site-public/commencer",
+ "ecrans": [
+  {
+   "code": "SP9",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP9-commencer.html",
+     "titre": "PILIQI · Commencer",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inscrire votre société, en trois étapes.",
+     "Du SIREN à la validation",
+     "Le SIREN",
+     "Les établissements",
+     "Le courrier et son code",
+     "Il n’appartient qu’à votre société",
+     "Une société inscrite sans vous",
+     "Votre cabinet vous invite",
+     "Vous préparez tout",
+     "Vous préparez",
+     "Le courrier n’arrive pas",
+     "Vous reprenez ce que les règles tiennent",
+     "Votre stock et votre livre de police",
+     "Votre crédit de TVA",
+     "Votre bilan d’ouverture",
+     "Vos factures déjà émises",
+     "Vos clients et vos services",
+     "Les cas refusés",
+     "Inscrivez votre société, ou essayez d’abord."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Une société inscrite sans vousVotre SIREN n’appartient qu’à votre société dans PILIQI ; une société inscrite sans vous ? Le courrier dit com",
+     "Vous préparezPendant que le courrier arrive, vous préparez tout (établissements et activités, équipe, catalogue) ; rien de réel ne part avan",
+     "Votre stock et votre livre de policeVous démarrez avec votre stock : l’inventaire d’ouverture le reprend avec son coût, et vos objets d’occa",
+     "PILIQI n’accepte ni une commune ou un établissement public administratif, ni un assujetti unique à la TVA, ni une entreprise de Nouvelle-Cal"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

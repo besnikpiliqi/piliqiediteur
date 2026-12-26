@@ -1,0 +1,62 @@
+Menu du compte · vendeur de Vincennes · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Menu du compte · vendeur de Vincennes : le menu du compte ouvert sous la barre du haut, vu par T. Girard, vendeur de Vincennes · Château (ecrans.md l. 74 à l. 79).
+Ajout · « Votre profil », en tête du menu : ouvre le profil du compte (ecrans.md l. 75 ; connexion-et-securite.md l. 53).
+Ajout · « Thème clair ou sombre » passe du clair au sombre et retour ; le choix se garde dans le compte, sans appel au serveur pour l'affichage (ecrans.md l. 77).
+Ajout · « Aide et contact » ouvre dans un nouvel onglet la page publique de ce nom ; « Écrire à l'éditeur » la suit et ouvre la messagerie de l'appareil, le sujet ne portant que le nom de la société (ecrans.md l. 75 et l. 76).
+Ajout · « Informations légales » déplie dans le menu, sans appel au serveur, les pages du pied des pages publiques, chacune s'ouvrant dans un nouvel onglet (ecrans.md l. 75).
+Ajout · dans le panneau d'un établissement le menu du compte n'a ni « Administration de la société » ni « Changer d'établissement » ni « Mes établissements » (ecrans.md l. 73).
+Ajout · « Déconnexion » s'écrit ainsi partout (ecrans.md l. 79).
+P PILIQI Établissement
+Rechercher Ctrl K
+TG T. Girard Vendeur · établissement Vincennes · Château
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Occasions
+Livre de police
+La société
+Identité et réglages fiscaux
+En lecture seule : seul le propriétaire de la société les change.
+Dénomination
+MOBILE EXPRESS
+SIREN
+005 569 900
+Forme juridique
+SAS
+Type d'activité
+Vente au détail et réparation de téléphones
+Immatriculation
+RCS Paris
+N° de TVA
+FR07005569900
+Siège
+112 rue Oberkampf, 75011 Paris
+Régime de TVA
+Réel normal, déclaration mensuelle (CA3)
+Mois de fin d'exercice
+Décembre
+Type de société
+Entreprise
+Code d'activité de l'établissement
+47.40Y · Commerce de détail d'équipements de l'information et de la communication
+Activités cochées
+Revente d'articles · Objets d'occasion
+T. Girard Vendeur · établissement Vincennes · Château
+Votre profil
+Thème clair ou sombre
+Aide et contact
+Écrire à l'éditeur
+Informations légales
+Déconnexion

@@ -1,0 +1,1532 @@
+[
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Importer des clients",
+  "cible": "19:E19.11-clients-fichier"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Importer des clients : le modèle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Nouveau client",
+  "cible": "04:E4.2-creer-client-entite-publique"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Tous11",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Particuliers6",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Professionnels5",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Archivés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Rechercher un client",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner les clients de la page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Client↑",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "À encaisser↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Solde créditeur↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Dernier achat↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "achats@ateliermobile.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "camille.roux@courriel.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "compta@ecoorganismebo.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "lou.garnier@courriel.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "compta@operateurmobil.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "compta@placedemarchee.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "sacha.bernard@courriel.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Sélectionner SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "compta@sasnettoyagepr.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Voir SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Modifier SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Autres actions pour SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-fontaine-admin",
+  "libelle": "Par page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Tout872",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Factures12",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Tickets860",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Rechercher une facture ou un ticket",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Numéro↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Client↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Statut↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "TTC↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Reste dû↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Échéance↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Créée par↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Voir le brouillon",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Voir TK-MTR-2027-008192",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Voir TK-MTR-2027-008191",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Voir TK-MTR-2027-008190",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Voir TK-MTR-2027-008189",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "1",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "2",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "35",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Suivant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Rechercher un paiement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Reçu le↓",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Client↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Mode↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Montant↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Clôture↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Référence↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Enregistré par↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Voir le paiement du 03/12/2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Voir le paiement du 02/12/2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "1",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "2",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "35",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-paiements-panneau-etablissement-vue-fontaine-adm",
+  "libelle": "Suivant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Archives",
+  "cible": "06:E6.7-clotures-onglets-et-archives"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Rechercher une clôture",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Numéro↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Journée↓",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Ventes↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Avoirs↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Total TTC↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Encaissé↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Clôturée par↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Voir Z-MTR-2027-0258",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Voir Z-MTR-2027-0257",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Voir Z-MTR-2027-0256",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Voir Z-MTR-2027-0255",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Voir Z-MTR-2027-0254",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Voir Z-MTR-2027-0253",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "1",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "2",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "3",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai",
+  "libelle": "Suivant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-fonta",
+  "libelle": "Vérifier l’intégrité",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-fonta",
+  "libelle": "Exporter le journal (CSV)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-fonta",
+  "libelle": "Au",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-fonta",
+  "libelle": "Code de l’événement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-fonta",
+  "libelle": "Afficher",
+  "cible": "05:E5.8-fiche-inventaire"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Importer des services",
+  "cible": "04:N4.7-importer-des-services-apercu"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Le modèle à télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Exporter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Nouveau service",
+  "cible": "04:E4.6-nouveau-service-ou-taxe"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Rechercher un service",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Service↑",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Proposé à la caisse↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Prix de référence TTC↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "TVA %↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Modifier Diagnostic",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Modifier Frais de port",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Modifier Pose de verre trempé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Modifier Remplacement d’écran",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Modifier Remplacement de batterie",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-fontaine-admi",
+  "libelle": "Modifier Transfert de données",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Nouvelle facture d’achat",
+  "cible": "04:E4.11-nouvelle-facture-d-achat-fournisseur"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Rechercher une facture d’achat",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Numéro↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Fournisseur↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "N° fournisseur↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Statut↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "TTC↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Date facture↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Voir le brouillon",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Voir ACH-MTR-2027-000089",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Voir ACH-MTR-2027-000088",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Voir ACH-MTR-2027-000087",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-factures-achat-panneau-etablissement-vue-fontain",
+  "libelle": "Voir ACH-MTR-2027-000086",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-inventaire-ouverture-panneau-etablissement-vue-f",
+  "libelle": "Nouvel inventaire d’ouverture",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-inventaire-ouverture-panneau-etablissement-vue-f",
+  "libelle": "Afficher",
+  "cible": "05:E5.8-fiche-inventaire"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Importer des clients",
+  "cible": "19:E19.11-clients-fichier"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Importer des clients : le modèle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Exporter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Nouveau client",
+  "cible": "04:E4.2-creer-client-entite-publique"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Tous11",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Particuliers6",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Professionnels5",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Archivés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Rechercher un client",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner les clients de la page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Client↑",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "À encaisser↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Solde créditeur↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Dernier achat↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Alex Martin",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "achats@ateliermobile.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Atelier Mobile Bruxelles SRL",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "camille.roux@courriel.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Camille Roux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "compta@ecoorganismebo.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Éco-organisme (bonus réparation)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Eden Faure",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "lou.garnier@courriel.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Lou Garnier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Noa Petit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "compta@operateurmobil.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Opérateur Mobile Exemple",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "compta@placedemarchee.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Place de marché en ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "sacha.bernard@courriel.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour Sacha Bernard",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Sélectionner SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "compta@sasnettoyagepr.example",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Voir SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Modifier SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Autres actions pour SAS Nettoyage Pro Est",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+  "libelle": "Par page",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Nouvel avoir",
+  "cible": "06:E6.10-avoir-apercu-de-l-imputation"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Rechercher un avoir",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Numéro↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Client↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "TTC↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Reste à utiliser↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Motif↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Émis par↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Voir AV-MTR-2027-000035",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Voir AV-MTR-2027-000034",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+  "libelle": "Voir AV-MTR-2027-000033",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Archives",
+  "cible": "06:E6.7-clotures-onglets-et-archives"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Clôturer la journée",
+  "cible": "06:F6.15-cloturer-la-journee-confirmation"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Rechercher une clôture",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Numéro↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Journée↓",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Ventes↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Avoirs↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Total TTC↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Encaissé↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Clôturée par↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Voir Z-MTR-2027-0258",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Voir Z-MTR-2027-0257",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Voir Z-MTR-2027-0256",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Voir Z-MTR-2027-0255",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Voir Z-MTR-2027-0254",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Voir Z-MTR-2027-0253",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "1",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "2",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "3",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+  "libelle": "Suivant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+  "libelle": "Vérifier l’intégrité",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+  "libelle": "Exporter le journal (CSV)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+  "libelle": "Au",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+  "libelle": "Code de l’événement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+  "libelle": "Afficher",
+  "cible": "05:E5.8-fiche-inventaire"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Importer des services",
+  "cible": "04:N4.7-importer-des-services-apercu"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Le modèle à télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Exporter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Nouveau service",
+  "cible": "04:E4.6-nouveau-service-ou-taxe"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Rechercher un service",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Service↑",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Proposé à la caisse↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Prix de référence TTC↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "TVA %↕",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Modifier Diagnostic",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Modifier Frais de port",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Modifier Pose de verre trempé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Modifier Remplacement d’écran",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Modifier Remplacement de batterie",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+  "libelle": "Modifier Transfert de données",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-inventaire-ouverture-panneau-etablissement-vue-s",
+  "libelle": "Nouvel inventaire d’ouverture",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-inventaire-ouverture-panneau-etablissement-vue-s",
+  "libelle": "Afficher",
+  "cible": "05:E5.8-fiche-inventaire"
+ }
+]

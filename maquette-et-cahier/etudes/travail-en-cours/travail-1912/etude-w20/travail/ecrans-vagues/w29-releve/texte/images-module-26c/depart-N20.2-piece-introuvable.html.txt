@@ -1,0 +1,44 @@
+Pièce d'un achat : introuvable dans cet établissement
+Annotation de maquette · ne se code pas
+Nouvel écran · Une pièce ou un fichier d'un autre établissement, ou qui n'existe pas, répond comme un identifiant inconnu.
+Ajout · « Pièce introuvable dans cet établissement. » : rien ne laisse deviner qu'il existe d'autres établissements (ecrans.md l. 70).
+IL20.1 · une pièce et chacun de ses fichiers se désignent par leur uuid, relus dans l'établissement actif avant toute écriture (isolation-et-lectures.md l. 61).
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Facture d'achat
+Pièce introuvable dans cet établissement.

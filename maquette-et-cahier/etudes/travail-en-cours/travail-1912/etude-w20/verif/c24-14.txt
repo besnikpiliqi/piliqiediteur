@@ -1,0 +1,116 @@
+ERREURS dans decisions.json :
+   regles[6] : clé « contenu|ajouter une charge| » inconnue de l'inventaire
+   regles[30] : clé « contenu|modifier| » inconnue de l'inventaire
+   regles[42] : clé « contenu|pièce| » inconnue de l'inventaire
+   regles[59] : clé « contenu|supprimer| » inconnue de l'inventaire
+   regles[60] : clé « contenu|supprimer| » inconnue de l'inventaire
+   regles[61] : clé « contenu|supprimer| » inconnue de l'inventaire
+   regles[62] : clé « contenu|supprimer| » inconnue de l'inventaire
+partie 14 · pages construites : 63 (index compris : 64)
+  éléments cliquables contrôlés : 1884 ; décisions : 1484 mécaniques, 2003 par règle, 290 par élément, 226 à décider
+  marques : affichage 803, hors 124, lien 443, lien-exemple 36, lien-partie 456, sans-effet 22
+  entrées de menu reliées à une autre partie : 1195
+  atteignables depuis index.html : 64 / 64
+  atteignables depuis « Commencer » par les seuls liens des pages : 41 / 63
+
+ERREURS (100) :
+   regles[6] : clé « contenu|ajouter une charge| » inconnue de l'inventaire
+   regles[30] : clé « contenu|modifier| » inconnue de l'inventaire
+   regles[42] : clé « contenu|pièce| » inconnue de l'inventaire
+   regles[59] : clé « contenu|supprimer| » inconnue de l'inventaire
+   regles[60] : clé « contenu|supprimer| » inconnue de l'inventaire
+   regles[61] : clé « contenu|supprimer| » inconnue de l'inventaire
+   regles[62] : clé « contenu|supprimer| » inconnue de l'inventaire
+   reliure : R14.2-charges-collaboratrice #42 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-charges-collaboratrice #44 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-charges-collaboratrice #46 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-charges-collaboratrice #48 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-charges-collaboratrice #50 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-charges-collaboratrice #57 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-charges-sans-report-du-credit #45 « Supprimer un type » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-charges-sans-report-du-credit #47 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-renvoyer-une-charge #42 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-renvoyer-une-charge #44 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-renvoyer-une-charge #46 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-renvoyer-une-charge #48 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-renvoyer-une-charge #50 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R14.2-renvoyer-une-charge #57 « ✓ » n'est pas un élément « hors » (relancer relier.py)
+   R14.1-avant-votre-lien #42 « À traiter 0 » : encore à décider
+   R14.1-avant-votre-lien #43 « Questions au client 0 » : encore à décider
+   R14.1-avant-votre-lien #44 « Traitées 3 » : encore à décider
+   R14.1-avant-votre-lien #45 « Toutes 3 » : encore à décider
+   R14.1-avant-votre-lien #52 « TK-HTL-2026-009001 » : encore à décider
+   R14.1-avant-votre-lien #53 « F-2026-0302 » : encore à décider
+   R14.1-avant-votre-lien #54 « F-2026-0301 » : encore à décider
+   R14.1-case-close #47 « Achats 8 » : encore à décider
+   R14.1-export #44 « Achats 6 » : encore à décider
+   R14.1-export #48 « Préparer le ZIP du mois » : encore à décider
+   R14.1-export #49 « Exporter » : encore à décider
+   R14.1-export #50 « Z-LYO-2027-000250 » : encore à décider
+   R14.1-export #51 « Z-FDF-2027-000237 » : encore à décider
+   R14.1-export #52 « Z-LYO-2027-000251 » : encore à décider
+   R14.1-export #53 « Z-FDF-2027-000238 » : encore à décider
+   R14.1-export #54 « FAC-LYO-2027-000391 » : encore à décider
+   R14.1-export #55 « Z-LYO-2027-000252 » : encore à décider
+   R14.1-export #56 « Z-FDF-2027-000239 » : encore à décider
+   R14.1-export #57 « Z-LYO-2027-000253 » : encore à décider
+   R14.1-export #58 « Z-FDF-2027-000240 » : encore à décider
+   R14.1-export #59 « Z-LYO-2027-000254 » : encore à décider
+   R14.1-journal-achats #43 « Achats 8 » : encore à décider
+   R14.1-journal-achats #49 « RB-NTE-2027-0412 » : encore à décider
+   R14.1-journal-achats #50 « F-2027-0988 » : encore à décider
+   R14.1-journal-achats #51 « RB-NTE-2027-0413 » : encore à décider
+   R14.1-journal-achats #52 « RB-NTE-2027-0415 » : encore à décider
+   R14.1-journal-achats #53 « DV-NTE-2027-0031 » : encore à décider
+   R14.1-journal-achats #54 « DV-NTE-2027-0032 » : encore à décider
+   R14.1-journal-achats #55 « AV-2027-0044 » : encore à décider
+   R14.1-journal-achats #56 « F-2027-1011 » : encore à décider
+   R14.1-journal-clotures #46 « Achats 22 » : encore à décider
+   R14.1-journal-clotures #52 « Z-PAR-2027-000228 » : encore à décider
+   R14.1-journal-clotures #53 « Z-MTR-2027-000228 » : encore à décider
+   R14.1-journal-clotures #54 « Z-VIN-2027-000228 » : encore à décider
+   R14.1-journal-clotures #55 « Z-PAR-2027-000229 » : encore à décider
+   R14.1-journal-clotures #56 « TK-PAR-2027-008971 » : encore à décider
+   R14.1-journal-clotures #57 « TK-PAR-2027-008972 » : encore à décider
+   R14.1-journal-clotures #58 « TK-PAR-2027-008973 » : encore à décider
+   R14.1-journal-clotures #59 « TK-PAR-2027-008974 » : encore à décider
+   R14.1-journal-encaissements #43 « Achats 14 » : encore à décider
+   R14.1-journal-encaissements #54 « Voir » : encore à décider
+   R14.1-journal-encaissements #55 « Voir » : encore à décider
+   R14.1-journal-encaissements #56 « Voir » : encore à décider
+   R14.1-journal-encaissements #57 « Voir » : encore à décider
+   R14.1-journal-encaissements #58 « Voir » : encore à décider
+   R14.1-journal-encaissements #59 « Voir » : encore à décider
+   R14.1-journal-encaissements #60 « Voir » : encore à décider
+   R14.1-journal-encaissements #61 « Voir » : encore à décider
+   R14.1-journal-ventes #44 « Achats 6 » : encore à décider
+   R14.1-journal-ventes #50 « Z-LYO-2027-000250 » : encore à décider
+   … et 176 autres éléments à décider
+   N14.1-ventes-et-achats-journaux : 26 éléments cliquables dans la page construite, 35 attendus
+   N14.1-ventes-et-achats-mois-par-mois : 21 éléments cliquables dans la page construite, 24 attendus
+   N14.1-ventes-et-achats-suivi-des-pieces : 23 éléments cliquables dans la page construite, 51 attendus
+   R14.1-avant-votre-lien : 42 éléments cliquables dans la page construite, 55 attendus
+   R14.1-cabinet-non-verifie : 46 éléments cliquables dans la page construite, 50 attendus
+   R14.1-case-close : 46 éléments cliquables dans la page construite, 50 attendus
+   R14.1-export : 46 éléments cliquables dans la page construite, 65 attendus
+   R14.1-huit-cases-fermees : 43 éléments cliquables dans la page construite, 47 attendus
+   R14.1-journal-achats : 44 éléments cliquables dans la page construite, 57 attendus
+   R14.1-journal-clotures : 47 éléments cliquables dans la page construite, 60 attendus
+   R14.1-journal-encaissements : 45 éléments cliquables dans la page construite, 63 attendus
+   R14.1-journal-ventes : 47 éléments cliquables dans la page construite, 62 attendus
+   R14.1-mois-par-mois : 45 éléments cliquables dans la page construite, 56 attendus
+   R14.1-mois-par-mois-exercice : 42 éléments cliquables dans la page construite, 47 attendus
+   R14.1-mois-sans-piece : 42 éléments cliquables dans la page construite, 52 attendus
+   R14.1-piece-et-questions #45 « Fermer » : marque lien-exemple au lieu de lien
+   R14.1-role-assistante : 38 éléments cliquables dans la page construite, 55 attendus
+   R14.1-societe-suspendue : 43 éléments cliquables dans la page construite, 62 attendus
+   R14.1-suivi-des-pieces : 45 éléments cliquables dans la page construite, 76 attendus
+   R14.1-zip-du-mois : 46 éléments cliquables dans la page construite, 65 attendus
+   R14.2-charges-assistante : 45 éléments cliquables dans la page construite, 187 attendus
+   R14.2-charges-collaboratrice : 64 éléments cliquables dans la page construite, 202 attendus
+   R14.2-charges-sans-report-du-credit : 54 éléments cliquables dans la page construite, 197 attendus
+   R14.2-charges-sans-signataire : 46 éléments cliquables dans la page construite, 192 attendus
+   R14.2-renvoyer-une-charge : 67 éléments cliquables dans la page construite, 205 attendus
+   R14.4-aucun-dossier : 18 éléments cliquables dans la page construite, 26 attendus
+   R14.4-clients-du-membre : 26 éléments cliquables dans la page construite, 36 attendus
+   R14.4-telecharger-les-documents : 29 éléments cliquables dans la page construite, 42 attendus

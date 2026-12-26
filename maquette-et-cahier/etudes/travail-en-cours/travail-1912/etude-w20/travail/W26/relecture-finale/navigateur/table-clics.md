@@ -1,0 +1,74 @@
+| n° | groupe | page de départ | élément | lien | arrivée | à l'arrivée (onglet · dossier · compte · fenêtres) | verdict |
+|---|---|---|---|---|---|---|---|
+| 1 | W26b | 2:X1-inscription-close | « Télécharger mes données » | lien | 2:X1-inscription-close-telecharger-mes-donnees | — · — · J. LambertInscription close · SARL Garage Lambert · 2 | BON |
+| 2 | W26b | 2:X1-inscription-close-telecharger-mes-donnees | « Fermer » | lien | 2:X1-inscription-close | — · — · J. LambertInscription close · SARL Garage Lambert · 0 | BON |
+| 3 | W26b | 2:X1-inscription-close-telecharger-mes-donnees | « Annuler » | lien | 2:X1-inscription-close | — · — · J. LambertInscription close · SARL Garage Lambert · 0 | BON |
+| 4 | W26b | 2:X1-inscription-close-telecharger-mes-donnees | « Télécharger » | affichage | 2:X1-inscription-close-telecharger-mes-donnees | — · — · J. LambertInscription close · SARL Garage Lambert · 2 | BON |
+| 5 | W26b | 2:X1-inscription-close-telecharger-mes-donnees | « Afficher le mot de passe » | affichage | 2:X1-inscription-close-telecharger-mes-donnees | — · — · J. LambertInscription close · SARL Garage Lambert · 2 | BON |
+| 6 | W26b | 17:N17.10-noter-un-depot-fenetre-expert-comptable-declare | « Enregistrer le dépôt » | lien | 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare | — · — · Jean P. · 0 | BON |
+| 7 | W26b | 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare | « Noter un dépôt » | lien | 17:N17.10-noter-un-depot-fenetre-expert-comptable-declare | — · — · Jean P. · 2 | BON |
+| 8 | W26b | 17:F17.12-R14.2-charges-collaboratrice | « Valider » | lien | 17:N17.12-charge-validee-collaboratrice | Charges · 0633 · Inès B. · 0 | BON |
+| 9 | W26b | 17:N17.12-charge-validee-collaboratrice | « Corriger » | lien-partie | 14:R14.2-fenetre-corriger-une-charge | Charges · 0633 · Inès B. · 2 | BON |
+| 10 | W26b | 14:R14.1-fenetre-poser-une-question-apres | « TK-NTE-2027-008041 » | lien | 14:R14.1-fenetre-encaissements-carte-troc-nantes | Ventes et achats · 0655 · Inès B. · 2 | BON |
+| 11 | W26b | 14:R14.1-fenetre-encaissements-carte-troc-nantes | « Fermer » | lien | 14:R14.1-fenetre-poser-une-question-apres | Ventes et achats · 0655 · Inès B. · 0 | BON |
+| 12 | W26b | 14:R14.1-fenetre-encaissements-carte-troc-nantes | « Remettre à traiter » | affichage | 14:R14.1-fenetre-encaissements-carte-troc-nantes | Ventes et achats · 0655 · Inès B. · 2 | BON |
+| 13 | W26b | 14:R14.1-fenetre-encaissements-carte-troc-nantes | « Poser une question » | lien | 14:R14.1-fenetre-poser-une-question | Ventes et achats · 0655 · Inès B. · 2 | BON |
+| 14 | W26b | 14:R14.1-fenetre-poser-une-question-apres | « DV-NTE-2027-0031 » | lien | 14:R14.1-fenetre-reglement-du-deposant | Ventes et achats · 0655 · Inès B. · 2 | BON |
+| 15 | W26b | 14:R14.1-fenetre-reglement-du-deposant | « Fermer » | lien | 14:R14.1-fenetre-poser-une-question-apres | Ventes et achats · 0655 · Inès B. · 0 | BON |
+| 16 | W26b | 14:R14.1-fenetre-reglement-du-deposant | « Marquer traitée » | affichage | 14:R14.1-fenetre-reglement-du-deposant | Ventes et achats · 0655 · Inès B. · 2 | BON |
+| 17 | W26b | 14:R14.1-fenetre-reglement-du-deposant | « Poser une question » | lien | 14:R14.1-fenetre-poser-une-question | Ventes et achats · 0655 · Inès B. · 2 | BON |
+| 18 | C1 | 2:X1-inscription-close-menu-du-compte | « Télécharger mes données » | lien | 2:X1-inscription-close-telecharger-mes-donnees | — · — · J. LambertInscription close · SARL Garage Lambert · 2 | BON |
+| 19 | C1 | 2:X1-inscription-close-menu-du-compte | « Votre profil » | lien-exemple | 2:P3-profil-inscription-close | — · — · C. Ferrand · 0 | FAUX : autre compte : C. FerrandPropriétaire · SAS Maison Ferrand ; marqué « Autre exemple » |
+| 20 | C1 | 2:X1-inscription-close-menu-du-compte | « Déconnexion » | lien | 2:C1-connexion | — · — · — · 0 | BON |
+| 21 | menu-dossier | 03:E3.4-veille-du-cabinet-versions | « 0641 Mobile Express » | lien-partie | 18:R18.1-onglets-proprietaire-juridique-0641-claire-d | Juridique · 0641 · Claire D. · 0 | FAUX : onglet actif « Juridique » au lieu de « Synthèse » |
+| 22 | menu-dossier | 03:E3.4-veille-du-cabinet-versions | « 0702 Maison Ferrand » | lien | 03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe | — · 0702 · Claire D. · 0 | FAUX : onglet actif « aucun » au lieu de « Synthèse » |
+| 23 | menu-dossier | 03:E3.4-veille-du-cabinet-versions | « 0633 Lebrun Mobile » | lien-partie | 17:N17.1-cloture-etape-5-revision-sans-objet | Contrôles · 0633 · Claire D. · 0 | FAUX : onglet actif « Contrôles » au lieu de « Synthèse » |
+| 24 | menu-dossier | 03:E3.4-veille-du-cabinet-versions | « 0731 Café Rivoli » | lien-partie | 18:R18.1-onglets-lien-termine | Juridique · 0731 · Claire D. · 0 | FAUX : onglet actif « Juridique » au lieu de « Synthèse » |
+| 25 | menu-dossier | 25:R25.1-journal-du-cabinet-actes-de-l-editeur | « 0641 Mobile Express » | lien-partie | 18:R18.1-onglets-proprietaire-juridique-0641-claire-d | Juridique · 0641 · Claire D. · 0 | FAUX : onglet actif « Juridique » au lieu de « Synthèse » |
+| 26 | menu-dossier | 25:R25.1-journal-du-cabinet-actes-de-l-editeur | « 0512 Hôtel des Tilleuls » | lien-partie | 18:R18.3-juridique-distribution | Juridique · 0512 · Claire D. · 0 | FAUX : onglet actif « Juridique » au lieu de « Synthèse » |
+| 27 | menu-dossier | 16:R16.1-synthese-tenue-dans-piliqi | « 0641 Mobile Express » | lien | 16:N16.1-dossier-mobile-express-vu-ib-ines-b | Synthèse · 0641 · Inès B. · 0 | BON |
+| 28 | menu-dossier | 16:R16.1-synthese-tenue-dans-piliqi | « 0702 Maison Ferrand » | lien | 16:N16.1-dossier-maison-ferrand-vu-ib-ines-b | Synthèse · 0702 · Inès B. · 0 | BON |
+| 29 | menu-dossier | 16:R16.1-synthese-tenue-dans-piliqi | « 0633 Lebrun Mobile » | lien | 16:F16.17-banque-etat-de-rapprochement | Banque · 0633 · Inès B. · 0 | FAUX : onglet actif « Banque » au lieu de « Synthèse » |
+| 30 | menu-dossier | 16:R16.1-synthese-tenue-dans-piliqi | « 0731 Café Rivoli » | lien | 16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b | Synthèse · 0731 · Inès B. · 0 | BON |
+| 31 | menu-dossier | 13:R13.2-accueil-chef-de-mission | « 0641 Mobile Express » | lien-partie | 14:R14.2-fenetre-ajouter-une-charge-signataire-apres | Charges · 0641 · Paul R. · 0 | FAUX : onglet actif « Charges » au lieu de « Synthèse » |
+| 32 | menu-dossier | 13:R13.2-accueil-chef-de-mission | « 0702 Maison Ferrand » | lien | 13:N13.2-dossier-sans-signataire-membre | — · 0702 · Paul R. · 0 | FAUX : onglet actif « aucun » au lieu de « Synthèse » |
+| 33 | menu-dossier | 13:R13.2-accueil-chef-de-mission | « 0633 Lebrun Mobile » | lien | 13:N13.4-comptabilite-tenue-dans-piliqi | Comptabilité · 0633 · Paul R. · 0 | FAUX : onglet actif « Comptabilité » au lieu de « Synthèse » |
+| 34 | menu-dossier | 13:R13.2-accueil-chef-de-mission | « 0427 Atelier Morel » | lien-partie | 17:R17.1-tva-a-preparer | TVA · 0427 · Paul R. · 0 | FAUX : onglet actif « TVA » au lieu de « Synthèse » |
+| 35 | impots | 14:E14.1-charges-expert-comptable | « Impôts et taxes » | — | (aucune) | — · — · — · 0 | INTROUVABLE : entrée absente du menu de la page (ancien menu, B4) |
+| 36 | impots | 14:N14.3-bonjour-expert-comptable | « Impôts et taxes » | — | (aucune) | — · — · — · 0 | INTROUVABLE : entrée absente du menu de la page (ancien menu, B4) |
+| 37 | impots | 2:P10-profil-expert-comptable | « Impôts et taxes » | lien-partie | 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare | — · — · Jean P. · 0 | FAUX : autre compte : Jean P.Expert-comptable · Cabinet Voisin |
+| 38 | impots | 11:C11.1-fec-de-l-expert-comptable-declare | « Impôts et taxes » | lien-partie | 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare | — · — · Jean P. · 0 | FAUX : autre compte : Jean P.Expert-comptable · Cabinet Voisin |
+| 39 | M2 | 13:N13.4-comptabilite-sans-signataire | « Charges » | lien-partie | 14:R14.2-charges-sans-report-du-credit | Charges · 0641 · Paul R. · 0 | FAUX : cible 14:R14.2-charges-sans-report-du-credit au lieu de 14:R14.2-charges-sans-signataire |
+| 40 | M2 | 03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe | « Échanges » | lien-partie | 15:R15.1-echanges-cabinet-non-verifie | Échanges · 0427 · Claire D. · 0 | FAUX : cible 15:R15.1-echanges-cabinet-non-verifie au lieu de 15:R15.1-echanges-proprietaire-en-lecture |
+| 41 | M2 | 14:R14.1-journal-clotures | « Mission » | lien-partie | 17:N17.16-fenetre-preparer-la-lettre-de-mission-apres | Mission · 0427 · Claire D. · 0 | FAUX : cible 17:N17.16-fenetre-preparer-la-lettre-de-mission-apres au lieu de 17:R17.4-mission-lettre-non-signee |
+| 42 | M2 | 14:N14.4-lien-sans-tous-les-etablissements | « Écritures » | lien-partie | 13:N13.4-comptabilite-sans-signataire | Écritures · 0702 · Paul R. · 0 | FAUX : cible 13:N13.4-comptabilite-sans-signataire au lieu de 16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie |
+| 43 | M2 | 23:R23.2-banque-versement-du-prestataire-a-affecter | « Contrôles » | lien-partie | 17:N17.13-fenetre-viser-la-feuille-apres | Contrôles · 0427 · Inès B. · 0 | FAUX : cible 17:N17.13-fenetre-viser-la-feuille-apres au lieu de 17:R17.2-controles-collaboratrice-comptable |
+| 44 | M2 | 16:R16.5-ecritures-copie-au-rattachement | « Ventes et achats » | lien-partie | 14:R14.1-cabinet-non-verifie | Ventes et achats · 0702 · Claire D. · 0 | FAUX : cible 14:R14.1-cabinet-non-verifie au lieu de 14:R14.1-case-close |
+| 45 | M4 | 13:N13.4-comptabilite-sans-signataire | « TVA » | lien-partie | 17:R17.1-tva-a-preparer | TVA · 0427 · Paul R. · 0 | FAUX : cible 17:R17.1-tva-a-preparer au lieu de 17:R17.1-tva-sans-signataire |
+| 46 | M4 | 14:R14.1-societe-suspendue | « TVA » | lien-partie | 17:R17.1-tva-a-preparer | TVA · 0427 · Paul R. · 0 | FAUX : cible 17:R17.1-tva-a-preparer au lieu de 17:R17.1-tva-societe-suspendue |
+| 47 | M4 | 16:R16.1-synthese-sans-signataire | « TVA » | lien-partie | 17:R17.1-tva-a-preparer | TVA · 0427 · Paul R. · 0 | FAUX : cible 17:R17.1-tva-a-preparer au lieu de 17:R17.1-tva-sans-signataire |
+| 48 | M4 | 16:R16.3-pieces-sans-signataire | « TVA » | lien-partie | 17:R17.1-tva-a-preparer | TVA · 0427 · Paul R. · 0 | FAUX : cible 17:R17.1-tva-a-preparer au lieu de 17:R17.1-tva-sans-signataire |
+| 49 | W26a | 16:R16.1-synthese-tenue-dans-piliqi | « Paie et DSN » | lien-partie | 18:R18.1-onglets-role-sans-acces-paie-0655-ines-b | Paie et DSN · 0655 · Inès B. · 0 | BON |
+| 50 | W26a | 16:R16.1-synthese-tenue-dans-piliqi | « Juridique » | lien-partie | 18:R18.1-onglets-role-sans-acces-juridique-0655-ines-b | Juridique · 0655 · Inès B. · 0 | BON |
+| 51 | W26a | 16:R16.1-synthese-tenue-dans-piliqi | « Conseil et IS » | lien-partie | 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice | Conseil et IS · 0512 · Inès B. · 0 | FAUX : dossier 0512 au lieu de 0655 |
+| 52 | W26a | 17:R17.1-tva-a-preparer | « Paie et DSN » | lien-partie | 18:R18.1-onglets-role-sans-acces-paie-0427-paul-r | Paie et DSN · 0427 · Paul R. · 0 | BON |
+| 53 | W26a | 17:R17.1-tva-a-preparer | « Juridique » | lien-partie | 18:R18.1-onglets-role-sans-acces-juridique-0427-paul-r | Juridique · 0427 · Paul R. · 0 | BON |
+| 54 | W26a | 17:R17.1-tva-a-preparer | « Conseil et IS » | lien | 17:N17.2-liasse-preparee | Conseil et IS · 0427 · Paul R. · 0 | BON |
+| 55 | W26a | 16:R16.1-synthese-lien-termine | « Juridique » | lien-partie | 18:R18.1-onglets-lien-termine | Juridique · 0731 · Claire D. · 0 | BON |
+| 56 | W26a | 16:R16.1-synthese-lien-termine | « Paie et DSN » | lien-partie | 18:R18.1-onglets-lien-termine-paie-0731-claire-d | Paie et DSN · 0731 · Claire D. · 0 | BON |
+| 57 | W26a | 18:R18.1-onglets-proprietaire-juridique-0641-claire-d | « Synthèse » | lien-partie | 16:R16.1-synthese-societe-suspendue | Synthèse · 0633 · Claire D. · 0 | FAUX : dossier 0633 au lieu de 0641 |
+| 58 | W26a | 18:R18.1-onglets-proprietaire-juridique-0641-claire-d | « Paie et DSN » | lien | 18:R18.2-paie-et-dsn-proprietaire-sans-role | Paie et DSN · 0641 · Claire D. · 0 | BON |
+| 59 | W26a | 18:R18.1-onglets-lettre-de-mission-sans-juridique | « Juridique » | affichage | 18:R18.1-onglets-lettre-de-mission-sans-juridique | Juridique · 0633 · Marc L. · 0 | BON : onglet actif de la page : pas de navigation attendue |
+| 60 | W26a | 18:R18.1-onglets-lettre-de-mission-sans-juridique | « Synthèse » | lien-exemple | 18:F18.9-R16.1-synthese-tenue-par-mon-cabinet | Synthèse · 0427 · Paul R. · 0 | FAUX : autre compte : Paul R.Membre du cabinet ; dossier 0427 au lieu de 0633 ; marqué « Autre exemple » |
+| 61 | impots | 14:N14.2-tva-ca3-notee-vue-expert-comptable-declare | « Impôts et taxes » | lien-partie | 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare | — · — · Jean P. · 0 | FAUX (élément couvert, clic par script, voir B6) : cible 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare au lieu de 17:N17.10-impots-et-taxes-expert-comptable-declare |
+| 62 | impots | 03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare | « Impôts et taxes » | lien-partie | 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare | — · — · Jean P. · 0 | FAUX : cible 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare au lieu de 17:N17.10-impots-et-taxes-expert-comptable-declare |
+| 63 | C4 | 14:E14.1-menu-du-compte-expert-comptable-declare | « Pièces » | lien-partie | 16:N16.1-pieces-expert-comptable-declare-apres-jointure-p | — · — · Jean P. · 0 | BON |
+| 64 | C3 | 14:N14.2-tva-ca3-notee-vue-expert-comptable-declare | « Contrôles » | lien-partie | 17:N17.9-controles-de-la-comptabilite-expert-comptable-declare | — · — · Jean P. · 0 | BON (élément couvert, clic par script, voir B6) |
+| 65 | QW26a-1 | 18:R18.4-juridique-portefeuille-signataire | « Ouvrir » | lien-exemple | 18:R18.3-juridique-comptes-approuves | Juridique · 0427 · Marc L. · 0 | FAUX : autre compte : Marc L.Membre du cabinet ; marqué « Autre exemple » |
+| 66 | QW26a-1 | 18:R18.1-onglets-sans-mission-juridique-0633-claire-d | « Synthèse » | lien-partie | 16:R16.1-synthese-societe-suspendue | Synthèse · 0633 · Claire D. · 0 | BON |
+| 67 | QW26a-1 | 18:R18.1-onglets-sans-mission-juridique-0633-claire-d | « Paie et DSN » | lien | 18:R18.1-onglets-lettre-de-mission-sans-paie | Paie et DSN · 0633 · Claire D. · 0 | BON |
+| 68 | W26a | 16:R16.1-synthese-lien-termine | « Conseil et IS » | lien-partie | 18:R18.1-conseil-et-is-dossier-non-lie | Conseil et IS · 0719 · Claire D. · 0 | FAUX : dossier 0719 au lieu de 0731 |
+| 69 | W26a | 17:R17.1-tva-a-preparer | « 0731 Café Rivoli » | lien | 17:R17.1-tva-lien-termine | TVA · 0731 · Paul R. · 0 | FAUX : onglet actif « TVA » au lieu de « Synthèse » |
+| 70 | W26a | 16:N16.1-dossier-mobile-express-vu-ib-ines-b | « Conseil et IS » | affichage | 16:N16.1-dossier-mobile-express-vu-ib-ines-b | Conseil et IS · 0641 · Inès B. · 0 | FAUX : aucune navigation |
+
+Total : 70 clics ; BON 35 ; FAUX 33 ; entrée introuvable 2.

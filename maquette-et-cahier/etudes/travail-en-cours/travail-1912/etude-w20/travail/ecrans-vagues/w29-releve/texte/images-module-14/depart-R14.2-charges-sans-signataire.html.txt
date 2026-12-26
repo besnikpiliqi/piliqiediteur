@@ -1,0 +1,396 @@
+Tel qu'il est · C188
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 04/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Charges validées en 2027
+122 548,49 €
+Hors taxes · 116 charges validées
+TVA récupérée
+18 927,00 €
+Sur les charges validées
+À valider
+5
+Déposées, à vous de valider
+Renvoyées à la société
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Lyon · Les Halles
+Fort-de-France · Martinique
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Supprimer un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+·
+Électricité
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+·
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Carburant
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Hébergement
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Cadeaux
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+·
+·
+✓
+·
+·
+✓
+·
+·
+✓
+·
+·
+·
+Transport de marchandises
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+✓ 2
+!
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI Caraïbes N° LOY-11-FDF Plateforme agréée
+Fort-de-France · Martinique
+2 604,00 €
+204,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI des Halles N° LOY-11-LYO Plateforme agréée
+Lyon · Les Halles
+6 240,00 €
+1 040,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° CE-2027-11-0702 Plateforme agréée
+Toute la société
+1 140,00 €
+190,00 €
+Corriger
+! À valider
+Carburant Pièce du 23/11/2027
+Station des Brotteaux N° SB-2027-55120 Saisie du client · M. Joseph
+Lyon · Les Halles
+75,00 €
+10,00 € sur 12,50 €
+Valider
+! À valider
+Hébergement Pièce du 20/11/2027
+Hôtel de la Savane N° HS-1127 Saisie du client · C. Ferrand
+Fort-de-France · Martinique
+400,00 €
+0,00 € sur 31,34 €
+Valider
+! À valider
+Repas et réceptions Pièce du 29/11/2027
+Restaurant Le Bouchon des Halles N° BH-30112 Saisie du client · C. Ferrand
+Lyon · Les Halles
+140,00 €
+12,73 €
+Valider
+! À valider
+Cadeaux Pièce du 27/11/2027
+Coffrets Prestige N° CP-27-0412 Saisie du client · C. Ferrand
+Lyon · Les Halles
+900,00 €
+0,00 € sur 150,00 €
+Valider
+! À valider
+Transport de marchandises Pièce du 20/11/2027
+Caraïbe Livraisons N° FC-27-9921 Plateforme agréée
+Fort-de-France · Martinique
+694,40 €
+54,40 €
+Valider
+Total du mois
+12 193,40 €
+1 511,13 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+6 675,14 €
+ventes nettes des avoirs
+TVA déductible
+2 539,00 €
+achats 1 105,00 € + charges validées 1 434,00 €
+TVA du mois (réelle)
+4 136,14 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+4 059,01 €
+avec 77,13 € de TVA de charges à valider
+TVA du mois après le report du crédit : Novembre 2027
+TVA collectée
+TVA déductible
+TVA du mois
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+6 675,14 €
+2 539,00 €
+4 136,14 €
+0,00 €
+4 136,14 €
+0,00 €
+Estimation, avec les charges à valider
+6 675,14 €
+2 616,13 €
+4 059,01 €
+0,00 €
+4 059,01 €
+0,00 €
+TVA du mois 4 136,14 € − crédit reporté 0,00 € = 4 136,14 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.

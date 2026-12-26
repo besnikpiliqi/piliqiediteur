@@ -1,0 +1,137 @@
+Créer Client
+Annotation de maquette · ne se code pas
+Correction proposée · F4.11 · Aujourd'hui : un n° XI d'Irlande du Nord est vérifiable et utilisable pour toute nature, et un préfixe GR n'est pas refusé. Proposé : un n° XI ne vaut que pour des biens (« Un n° XI ne vaut que pour des biens : pour un service, ce client est établi au Royaume-Uni. ») et un préfixe GR est refusé : « Pour la Grèce, le n° de TVA commence par EL. ».
+Correction proposée · ce qui est faux sur l'écran existant, et non manquant ; l'aspect de l'écran ne change pas, seuls le texte, le bouton ou la donnée en cause changent. Elle attend l'accord de l'éditeur.
+Source · territoires-et-ventes-hors-de-france.md ; l'Irlande du Nord suit le Royaume-Uni pour les services (D3).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clients
+Créer
+Créer Client
+[CHAMP ] [CHAMP ]
+1
+Identité
+Nom *
+[CHAMP Atelier Mobile Athènes SA]
+Type de client *
+[CHAMP part] Particulier Nom, téléphone et e-mail suffisent.
+[CHAMP pro] Professionnel Ses identifiants et son adresse dès la création.
+Pays ou territoire *
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Dans la liste ; la métropole et l'outre-mer sont « établis en France ».
+Statut *
+Entreprise assujettie à la TVA
+Professionnel non assujetti
+Entité publique
+Il décide du circuit de ses factures ; changer le statut ne touche aucun document émis.
+Établi en France
+[CASE cochee grisee] Oui
+Son adresse est en France : il y est établi, et son SIREN l'identifie.
+SIREN *
+[CHAMP ] 9 chiffres, sans espace. Ou un SIRET à la place.
+SIRET
+[CHAMP ]
+N° TVA intracommunautaire
+[CHAMP GR123456789] Saisi avec ou sans séparateurs : il s'enregistre sans eux. Pour la Grèce, le n° de TVA commence par EL. Le n° de TVA sera vérifié sur VIES à l'émission.
+Autre identifiant (entreprise étrangère) *
+[CHAMP ]
+2
+Coordonnées
+Adresse
+[CHAMP ]
+Complément d'adresse
+[CHAMP ]
+Code postal
+[CHAMP ]
+Ville
+[CHAMP ]
+Téléphone
+[CHAMP ]
+E-mail
+[CHAMP ] Ses factures et ses relances partent à cette adresse.
+3
+Paiement et notes
+Délai de paiement (jours)
+[CHAMP ] De 0 à 60 jours pour un professionnel. Vide : délai par défaut de l'établissement (Paramètres > Factures et devis).
+Fin de mois
+[CASE] Fin de mois
+45 jours au plus fin de mois.
+Mode de paiement préféré
+Sélectionnez une option
+Virement
+Chèque
+Espèces
+Carte bancaire
+Prélèvement
+Titre-restaurant
+Chèque-vacances
+Les modes que l'établissement accepte.
+Notes
+i
+Notez ce qui sert à la vente. N'écrivez ni santé, ni opinion, ni jugement sur la personne.
+0 / 1 000 caractères
+1 Identité
+2 Coordonnées
+3 Paiement et notes
+Créer
+Créer & Ajouter un autre
+Annuler
+Sur vos factures et devis
+Nom du client
+Le bloc du client, tel qu'il s'imprime.
+Ce que PILIQI contrôle
+Établi en France : un SIREN, ou un SIRET qui commence par lui.
+Établi ailleurs : un n° de TVA ou un autre identifiant.
+Ni le SIREN, ni le SIRET, ni le n° de TVA de votre propre entreprise.
+Le SIREN ou le SIRET : sa clé de contrôle.
+L'adresse du client, exigée à l'émission d'une facture.

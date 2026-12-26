@@ -1,0 +1,87 @@
+Casse validée lue par le cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche de casse validée lue par le cabinet : la fiche CAS-MTR-2027-0005, vue par Inès B. du cabinet, sans aucun bouton qui écrit (isolation-cabinets.md l. 26).
+Ajout · le cabinet lit les fiches de comptage, de casse et de transfert validées : numéro, date, nature, motif, lignes, quantités, coût, TVA à reverser, pièces jointes, jamais un brouillon (isolation-cabinets.md l. 26).
+Ajout · un compte d'un cabinet ne saisit ni ne valide aucune fiche (achats-et-stock.md l. 72).
+Données fixes · la fiche est celle de Montreuil, reprise pour l'exemple comme la liste ; produits, coûts et TVA sont des exemples (perte de 3 unités, 38,86 € HT, 7,77 € de TVA à reverser).
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 8
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Casse CAS-MTR-2027-0005
+SAS Lebrun Mobile · fiche du cabinet
+Fiche de casse
+Numéro CAS-MTR-2027-0005
+Motif Perte
+Date 02/12/2027
+Validée par H. Perrin
+État Validée
+Lignes
+Produit
+Quantité sortie
+Coût moyen
+Valeur HT
+TVA à reverser
+Écouteurs filaires USB-C ECO-UC1
+2
+14,6200 €
+29,24 €
+5,85 €
+Chargeur USB-C 20 W CHG-20W
+1
+9,6200 €
+9,62 €
+1,92 €
+Total : 38,86 € HT au coût moyen · TVA à reverser : 7,77 €
+Fiche validée, en lecture seule : ni le cabinet ni l'expert-comptable ne saisissent rien dans un établissement.
+Fermer

@@ -1,0 +1,69 @@
+Accueil du cabinet · pas encore actif
+Annotation de maquette · ne se code pas
+Modernisé · accueil d'un cabinet validé dont le code d'activité n'est pas encore contrôlé.
+Ajout · état du cabinet avant sa vérification (étudié en M13.19) : bandeau qui dit ce qui est permis (dossiers non liés) et ce qui ne l'est pas (inviter, lier, lire un client) ; les étapes restent ouvertes. (règle : cabinets.md l. 59).
+Changé · menu et tuiles comme R13.1 ; « Nouveau dossier » reste permis, sans invitation ; « Mon rôle » : le propriétaire sans rôle de dossier.
+Retiré · rien : toutes les cartes de 209 sont reprises ou remplacées (« Vérification du cabinet » par « Vos étapes »).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet en attente Nouveau dossier
+Votre cabinet n'est pas encore actif
+Le code d'activité est en cours de contrôle. En attendant, vous créez et travaillez vos dossiers non liés ; vous n'invitez, ne liez ni ne lisez aucun client.
+À faire 2 À faire pour vérifier le cabinet
+Pièces à traiter 0 Reçues des clients et de la plateforme
+Opérations à affecter 0 À rapprocher ou à catégoriser
+Échéances des 20 jours 0 Aucune échéance suivie
+Vos étapes
+1 sur 6
+Fait Saisir le code du courrier recommandé Validé le 14/12/2026.
+En attente Faire contrôler votre code d'activité (69.20Y ou 69.20Z) Code absent du répertoire Sirene : l'éditeur le contrôle.
+À faire Faire vérifier votre inscription au tableau de l'Ordre Se déclare une fois le code contrôlé.
+À faire Créer vos membres et déclarer vos experts-comptables Possible dès aujourd'hui : vos membres travaillent vos dossiers non liés.
+À faire Inviter vos clients Après la vérification de l'Ordre.
+À faire Composer l'équipe de chaque dossier Dès qu'un dossier est lié.
+À faire
+2
+Le code d'activité du cabinet est en cours de contrôle Déposé le 02/12/2027 · l'éditeur le contrôle faute de code au répertoire Sirene Voir la vérification
+Créez vos membres et déclarez vos experts-comptables Vous le pouvez dès maintenant Membres et équipes
+Vos dossiers
+2 dossiers non liés
+Dossier État de la société Mon rôle
+0427 SAS Atelier Morel SIREN 001 122 332 · fin d'exercice décembre · dossier non lié
+Non lié
+Propriétaire
+Ouvrir
+0388 Dr A. K., médecin SIREN 003 344 553 · fin d'exercice décembre · dossier non lié
+Non lié
+Propriétaire
+Ouvrir

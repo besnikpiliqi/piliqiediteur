@@ -1,0 +1,120 @@
+Dossiers · membre · tel qu'il est
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+7 clients suivis par le cabinet · un clic ouvre le dossier.
+Nouveau client N
+Inviter par SIREN
+[CHAMP ]
+Tous
+Reliés
+En attente de liaison
+Non reliés
+Client Espace client Novembre TVA Prochaine échéance Équipe
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+Relié depuis le 11/01/2027
+60 % de novembre traité
+À préparer mensuelle (CA3)
+15 déc. DSN de novembre et cotisations sociales dans 12 jours
+CD PR IB SV +1 118,5 h sur 142 h
+0388
+Dr A. K., médecin
+Médecin généraliste, secteur 1 · sans salarié
+Demande reçue le 01/12/2027
+— sans liaison
+Exonérée soins médicaux
+15 déc. CFE 2027 (solde) dans 12 jours
+CD PR IB 3,5 h sur 24 h
+0512
+SARL Hôtel des Tilleuls
+Hôtel 3 étoiles (24 chambres) et restaurant · 14 salariés
+Relié depuis le 15/03/2027 Banque non partagée
+23 % de novembre traité
+À préparer mensuelle (CA3)
+15 déc. Acompte d'impôt sur les sociétés n°4 dans 12 jours
+CD PR IB ML 171 h sur 196 h
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+Relié depuis le 08/01/2027
+76 % de novembre traité
+T4 en cours trimestrielle · CA3 en janvier
+10 déc. Remboursement des bonus réparation de novembre dans 7 jours
+CD PR IB ML 81 h sur 96 h
+0702
+SAS Maison Ferrand
+Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés
+Relié depuis le 04/01/2027
+53 % de novembre traité
+À préparer mensuelle (CA3)
+15 déc. DSN de novembre et cotisations sociales dans 12 jours
+CD PR IB ML 104 h sur 130 h
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+Relié depuis le 05/01/2027
+58 % de novembre traité
+À préparer mensuelle (CA3)
+10 déc. Remboursement des bonus réparation de novembre dans 7 jours
+CD PR IB ML 128 h sur 150 h
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+Relié depuis le 01/02/2027
+78 % de novembre traité
+T4 en cours trimestrielle · CA3 en janvier
+10 déc. Reversement aux déposants (objets vendus en novembre) dans 7 jours
+CD PR IB 61 h sur 80 h
+Aucun client ne correspond à « ».
+Invitations et demandes
+Demandes reçues des clients
+Les entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jours.
+Dr A. K., médecin · SIREN 003344553
+Reçue le 01/12/2027 · expire le 08/12/2027
+Accepter
+Refuser
+Invitations envoyées
+Les entreprises pas encore inscrites que votre cabinet a invitées. Une invitation close disparaît 48 heures après sa fin, une invitation refusée 7 jours après.
+SIREN 004981270 · [adresse masquée]
+Envoyée le 29/11/2027 par Claire D. · expire le 06/12/2027 · Ouverte
+Retirer
+SIREN 527340918 · [adresse masquée]
+Envoyée le 18/11/2027 par Claire D. · expire le 25/11/2027 · Refusée
+Demandes de rattachement envoyées
+Les SIREN déjà inscrits que votre cabinet a invités : leur propriétaire répond dans son espace. Vous n'en voyez que le SIREN tant que le lien n'est pas actif. Une demande refusée, retirée ou expirée reste ici 7 jours.
+SIREN 531902774
+Envoyée le 30/11/2027 · expire le 07/12/2027 · En cours
+Retirer
+SIREN 402118539
+Envoyée le 20/11/2027 · Refusée le 30/11/2027

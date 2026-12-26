@@ -1,0 +1,46 @@
+pages mesurées 3003 ; par groupe {'suivie': 2384, 'maquette unique': 177, 'lot V3': 21, 'lot V4': 12, 'galerie': 31, 'copie': 269, 'lot V5': 26, 'lot V6': 18, 'lot V2': 17, 'lot V1': 33, 'copie d’un écran de la maquette unique': 2, 'site-public': 13}
+pages avec alerte par groupe {'galerie': 1, 'lot V1': 1, 'lot V2': 1, 'lot V3': 10, 'lot V4': 4, 'lot V5': 3, 'lot V6': 3, 'site-public': 13}
+alertes par groupe {'lot V3': 40, 'lot V4': 90, 'lot V5': 24, 'lot V6': 6, 'lot V2': 2, 'lot V1': 4, 'galerie': 60, 'site-public': 54}
+erreurs de mesure 0
+
+S001 clair 1.05 btn btn-sec×26 | couleur .appel .btn-sec {var(--appel-texte)} | fond body body {var(--fond)} | #ECFDF5 sur #FFFFFF | 13 pages {'site-public': 13} | 26 alertes | 1280/390 | taille 15 600
+      ex. site-public/SP1-accueil.html [clair-1280] « Inscrire ma société » a.btn.btn-sec < div.boutons
+      ex. site-public/SP10-aide-et-contact.html [clair-1280] « Inscrire ma société » a.btn.btn-sec < div.boutons
+S002 clair 1.05 H2×26 | couleur .appel h2 {var(--appel-texte)} | fond body body {var(--fond)} | #ECFDF5 sur #FFFFFF | 13 pages {'site-public': 13} | 26 alertes | 1280/390 | taille 44 720 grand
+      ex. site-public/SP1-accueil.html [clair-1280] « Voyez PILIQI à l’œuvre, sans inscription » h2#t-appel < div.conteneur
+      ex. site-public/SP10-aide-et-contact.html [clair-1280] « Essayez PILIQI sans inscription. » h2 < div.conteneur
+S003 clair 3.77 b p s×24 b p×4 | couleur .b.p {var(--on-ac)} | fond button .b.p {var(--ac)} | #FFFFFF sur #059669 | 6 pages {'lot V5': 2, 'lot V6': 2, 'lot V3': 2} | 28 alertes | 1280/390 | taille 12.5 600
+      ex. images-module-18/F18.9-E15.7-075-mon-cabinet.html [clair-1280] « Répondre » button.b.p.s < li
+      ex. images-module-18/N18.6-expert-comptable-distribution-et-2777.html [clair-1280] « Noter la 2777 » button.b.p.s < div.acts
+S004 sombre 2.82 on×6 | couleur .lx-t thead th button.on {var(--p600)} | fond button .lx-t thead th button {var(--sf)} | #4F46E5 sur #111827 | 6 pages {'lot V3': 6} | 6 alertes | 390 | taille 11.5 600
+      ex. images-module-04/F4.6-fournisseurs-bouton-selon-l-autorisation.html [sombre-390] « Fournisseur » button.on < th
+      ex. images-module-1d/images-module-05-E5.1-liste-produits-sans-valeur.html [sombre-390] « Produit » button.on < th
+S005 clair 4.39 chip gray s×90 | couleur .chip.gray {var(--tx3)} | fond span .chip {var(--sf3)} | #6B7280 sur #F3F4F6 | 4 pages {'lot V4': 4} | 90 alertes | 1280/390 | taille 11.5 500
+      ex. images-module-12/F12.10-registre.html [clair-1280] « Vendu » span.chip.gray.s < td
+      ex. images-module-12/F12.11-registre.html [clair-1280] « Vendu » span.chip.gray.s < td
+S006 sombre 1.14 annotation__titre×2 LI×14 B×12 | couleur .annotation {var(--m1-inf-texte)} | fond body body.p26-a4 {rgb(217, 221, 227) ; rgb(217, 221, 227)} | #93C5FD sur #C0CEE6 | 2 pages {'lot V3': 2} | 28 alertes | 1280 | taille 12 700 BANDE
+      ex. images-module-26/N26.6-impression-fiche-d-une-facture.html [sombre-1280] « Annotation de maquette · ne se code pas » p.annotation__titre < aside.annotation
+      ex. images-module-26/N26.6-impression-liste-des-factures.html [sombre-1280] « Annotation de maquette · ne se code pas » p.annotation__titre < aside.annotation
+S007 sombre 1.04 marque marque--nouveau×2 | couleur .marque--nouveau {var(--m1-accent-texte)} | fond body body.p26-a4 {rgb(217, 221, 227) ; rgb(217, 221, 227)} | #6EE7B7 sur #C0CEE6 | 2 pages {'lot V3': 2} | 2 alertes | 1280 | taille 13.5 700 BANDE
+      ex. images-module-26/N26.6-impression-fiche-d-une-facture.html [sombre-1280] « Nouvel écran » b.marque.marque--nouveau < li
+      ex. images-module-26/N26.6-impression-liste-des-factures.html [sombre-1280] « Nouvel écran » b.marque.marque--nouveau < li
+S008 clair 1.13 appel-t×2 | couleur .appel-t {var(--appel-texte-2)} | fond body body {var(--fond)} | #D1FAE5 sur #FFFFFF | 1 pages {'site-public': 1} | 2 alertes | 1280/390 | taille 16 400
+      ex. site-public/SP5-pour-votre-activite.html [clair-1280] « La démonstration est ouverte sans inscri » p.appel-t < div.conteneur
+S009 clair 4.20 BUTTON×2 | couleur button {inherit} | fond button — {—} | #6B7280 sur #EFEFEF | 1 pages {'lot V5': 1} | 2 alertes | 1280/390 | taille 12 600
+      ex. images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html [clair-1280] « Écart » button < th.ajout-col.r
+S010 sombre 3.20 on×2 | couleur .cx-tabs button.on {var(--p600)} | fond body body {var(--bg)} | #4F46E5 sur #030712 | 1 pages {'lot V6': 1} | 2 alertes | 1280/390 | taille 14 600
+      ex. images-module-1d/images-module-04-E4.3-fiche-client-verifications-vies.html [sombre-1280] « VIES » button.on < div.cx-tabs
+S011 sombre 3.20 db-date×2 | couleur .db-date {var(--p600)} | fond body body {var(--bg)} | #4F46E5 sur #030712 | 1 pages {'lot V2': 1} | 2 alertes | 1280/390 | taille 13 500
+      ex. images-module-1d/images-module-22-E22.9-tableau-de-bord-d-un-etablissement-a-faire.html [sombre-1280] « Vendredi 3 décembre 2027 » p.db-date < div.t
+S012 sombre 2.16 SPAN×2 | couleur .pf-tete div span {rgb(74, 85, 104)} | fond div .pf-carte {rgb(22, 33, 45) ; rgb(22, 33, 45)} | #4A5568 sur #16212D | 1 pages {'lot V1': 1} | 2 alertes | 1280/390 | taille 13.5 400
+      ex. images-module-23/N23.3-page-du-prestataire.html [sombre-1280] « Vous payez Mobile Express · Montreuil ·  » span < div
+S013 sombre 1.39 pf-logo×2 | couleur .pf-tete span, .pf-note, .pf-pied, .pf-champ {rgb(183, 195, 211)} | fond span .pf-logo {rgb(20, 184, 166) ; rgb(20, 184, 166)} | #B7C3D3 sur #14B8A6 | 1 pages {'lot V1': 1} | 2 alertes | 1280/390 | taille 14 800
+      ex. images-module-23/N23.3-page-du-prestataire.html [sombre-1280] « ST » span.pf-logo < div.pf-tete
+S014 sombre 1.86 A×50 | couleur body {var(--texte)} | fond section#E24 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 50 alertes | 1280/390 | taille 15 700
+      ex. images-module-24/index.html [sombre-1280] « Ouvrir la page » a < h4
+S015 sombre 1.86 A×2 | couleur body {var(--texte)} | fond section#F24 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 2 alertes | 1280/390 | taille 15 700
+      ex. images-module-24/index.html [sombre-1280] « Ouvrir la page » a < h4
+S016 sombre 1.86 A×8 | couleur body {var(--texte)} | fond section#R24 .ecran {var(--surface)} | #0000EE sur #131A26 | 1 pages {'galerie': 1} | 8 alertes | 1280/390 | taille 15 700
+      ex. images-module-24/index.html [sombre-1280] « Ouvrir la page » a < h4
+S017 sombre 2.10 BUTTON×2 | couleur button {inherit} | fond button — {—} | #9CA3AF sur #6B6B6B | 1 pages {'lot V5': 1} | 2 alertes | 1280/390 | taille 12 600
+      ex. images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html [sombre-1280] « Écart » button < th.ajout-col.r

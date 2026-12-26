@@ -1,0 +1,23 @@
+Traceurs de Stripe · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Notice sur les traceurs de Stripe : la mention d'information que lie « En savoir plus sur ces traceurs » : finalité, données lues, noms et durées des traceurs, responsables, droits, liens vers Stripe (donnees-personnelles.md l. 39).
+Ajout · les traceurs listés : __stripe_mid (un an), __stripe_sid (30 minutes), m de m.stripe.com (deux ans), stockage de session de m.stripe.network (ecrans.md l. 41).
+Ajout · le choix ne se garde pas, chaque ouverture de la page le redemandant ; sans choix ou après « Refuser », rien de Stripe ne se charge et le client peut payer (integrations-et-paiement-en-ligne.md l. 19).
+ME
+Mobile Express · Montreuil · Croix-de-Chavaux 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Facture n° FAC-MTR-2027-000394 du 19/11/2027
+Les traceurs de Stripe sur cette page
+Cette page vous mène à la page de paiement de Stripe, qui reçoit votre paiement. Stripe propose d'y déposer sur votre appareil des traceurs ; ils ne se posent qu'avec votre accord.
+À quoi ils servent
+À la lutte contre la fraude au paiement par carte, et à la sécurité du paiement. Stripe déclare n'en faire que cela.
+Ce qu'ils lisent
+Votre appareil, votre navigateur, votre activité sur la page et votre adresse IP.
+Les traceurs, leur nom et leur durée
+__stripe_mid un an __stripe_sid 30 minutes m , de m.stripe.com deux ans Stockage de session de m.stripe.network la durée de la session
+Qui en est responsable
+L'éditeur de PILIQI, qui sert cette page, et Stripe, conjointement. Les traceurs ne se posent que si vous cliquez sur « Accepter » ; que vous acceptiez ou non, vous pouvez payer sur la page de Stripe. Votre choix ne se garde pas : la page le redemande à chaque ouverture.
+Vos droits
+Vous pouvez demander l'accès à vos données, leur rectification ou leur effacement, vous opposer à leur traitement ou en demander la limitation, et saisir la CNIL. Pour les exercer auprès de Stripe, lisez sa politique de confidentialité et ses réglages des témoins.
+Politique de confidentialité de Stripe Réglages des témoins de Stripe
+Retour à la page de paiement
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide Page du lien de paiement, en français.

@@ -1,0 +1,951 @@
+{
+ "partie": "cabinet/verification",
+ "ecrans": [
+  {
+   "code": "R13.1",
+   "galerie": "Accueil du cabinet · demander le courrier · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-R13.1-demander-le-courrier.html",
+     "titre": "Accueil du cabinet · demander le courrier · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Vos étapes"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vos étapes0 sur 6Demander le courrier À faireLe courrier recommandé part à ce moment-là.Saisir le code du courrier recommandé À faireIl vali"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Demander le courrier",
+     "intitules": [
+      "Demander le courrier"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Demander le courrier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Voir la démonstration",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · propriétaire",
+     "partie_cible": "cabinet/accueil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Saisir le code du courrier recommandé",
+     "sorte": "mène à",
+     "cible": "VC5 · Vérification du cabinet · code d’activité en attente",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Faire vérifier votre inscription à l’Ordre",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · inscription à déclarer",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Créer vos membres et déclarer vos experts-comptables",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · membres",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Inviter vos clients",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · aucun dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Composer l’équipe de chaque dossier",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · essai gratuit · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · essai gratuit · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    },
+    {
+     "libelle": "Demander le courrier",
+     "sorte": "mène à",
+     "cible": "VC3 · Vérification du cabinet · courrier en attente",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-demander-le-courrier.html"
+    }
+   ]
+  },
+  {
+   "code": "VC1",
+   "galerie": "Vérification du cabinet (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2d/VC1-verification-cabinet-v2.html",
+     "titre": "Vérification du cabinet (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification du cabinet",
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69",
+     "Inscription au tableau de l’Ordre des experts-comptablesiLe propriétaire du cabinet déclare le n° d’inscription et le co"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "N° d’inscription",
+      "14-0042871"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ]
+    ],
+    "cartes": [
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, q",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69.20Z (NAF rév. 2, ta"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC1-verification-cabinet-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "VC2",
+   "galerie": "Vérification du cabinet · bulle « i » de l’inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2d/VC2-bulle-inscription.html",
+     "titre": "Vérification du cabinet · bulle « i » de l’inscription"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/VC2-verification-cabinet-69-20Y-attestation.html",
+     "titre": "Vérification du cabinet · 69.20Y et attestation"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC2-verification-cabinet-69-20Y-attestation.html",
+     "titre": "Vérification du cabinet · 69.20Y et attestation"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/VC2-verification-cabinet-verifiee.html",
+     "titre": "Vérification du cabinet · vérifié"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC2-verification-cabinet-verifiee.html",
+     "titre": "Vérification du cabinet · vérifié"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification du cabinet",
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69",
+     "Inscription au tableau de l’Ordre des experts-comptablesiLe propriétaire du cabinet déclare le n° d’inscription et le co"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "N° d’inscription",
+      "14-0042871"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ]
+    ],
+    "cartes": [
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, q",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69.20Z (NAF rév. 2, ta"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC2-bulle-inscription.html"
+    }
+   ]
+  },
+  {
+   "code": "VC3",
+   "galerie": "Vérification du cabinet · code qui expire bientôt",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2d/VC3-code-expire-bientot.html",
+     "titre": "Vérification du cabinet · code qui expire bientôt"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC3-courrier-attente.html",
+     "titre": "Vérification du cabinet · courrier en attente"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC3-courrier-epuise.html",
+     "titre": "Vérification du cabinet · courrier épuisé"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC3-depot-de-pieces.html",
+     "titre": "Vérification du cabinet · dépôt de pièces"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC3-nouveau-courrier.html",
+     "titre": "Vérification du cabinet · nouveau courrier"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC3-piece-deposee.html",
+     "titre": "Vérification du cabinet · pièce déposée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification du cabinet",
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.",
+     "Où en est votre courrier",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69",
+     "Saisir le code",
+     "Le courrier n’arrive pas ?",
+     "Inscription au tableau de l’Ordre des experts-comptablesiLe propriétaire du cabinet déclare le n° d’inscription et le co",
+     "Destinataire du courrier",
+     "Où en est votre dossier"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code-app"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, q",
+     "Où en est votre courrierInscription confirmée05/11/2027Courrier recommandé envoyé05/11/2027Code non saisiIl vaut jusqu’au 05/12/2027, dans 2",
+     "Où en est votre courrierInscription confirmée03/12/2027 à 09:41Courrier recommandé envoyé03/12/2027 · au nom du représentant légalRemise con",
+     "Où en est votre courrierPremier courrier envoyé30/10/2027 · son code ne vaut plusNouveau courrier envoyé15/11/2027 · le seul permisCode non ",
+     "Où en est votre dossierNouveau courrier envoyé15/11/2027Pièce déposée03/12/2027 · extrait KbisL’éditeur traite votre casIl vous écrit : seul"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer des pièces pour l’éditeur",
+     "intitules": [
+      "Déposer des pièces pour l’éditeur",
+      "Pièce"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Extrait Kbis ou extrait du registre national des entreprises",
+       "type": "radio",
+       "nom": "piece"
+      },
+      {
+       "libelle": "Pièce d’identité du représentant légal",
+       "type": "radio",
+       "nom": "piece"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Demander un nouveau courrier",
+     "intitules": [
+      "Demander un nouveau courrier",
+      "Destinataire du courrier"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": [
+      "Destinataire du courrier"
+     ]
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-code-expire-bientot.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "VC2 · Vérification du cabinet · vérifié",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-code-expire-bientot.html"
+    },
+    {
+     "libelle": "Demander un nouveau courrier",
+     "sorte": "mène à",
+     "cible": "VC3 · Vérification du cabinet · nouveau courrier",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-code-expire-bientot.html"
+    },
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-code-expire-bientot.html"
+    },
+    {
+     "libelle": "Déclarer l’inscription",
+     "sorte": "mène à",
+     "cible": "VC4 · Déclarer l’inscription à l’Ordre",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-code-expire-bientot.html"
+    },
+    {
+     "libelle": "Demander un nouveau courrier",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-courrier-attente.html"
+    },
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "mène à",
+     "cible": "VC3 · Vérification du cabinet · dépôt de pièces",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-courrier-epuise.html"
+    },
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "affiche",
+     "cible": "VC3 · Vérification du cabinet · dépôt de pièces",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-depot-de-pieces.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "VC3 · Vérification du cabinet · courrier épuisé",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC3-depot-de-pieces.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "VC3 · Vérification du cabinet · courrier épuisé",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC3-depot-de-pieces.html"
+    },
+    {
+     "libelle": "Déposer la pièce",
+     "sorte": "mène à",
+     "cible": "VC3 · Vérification du cabinet · pièce déposée",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC3-depot-de-pieces.html"
+    },
+    {
+     "libelle": "Demander un nouveau courrier",
+     "sorte": "affiche",
+     "cible": "VC3 · Vérification du cabinet · nouveau courrier",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC3-nouveau-courrier.html"
+    },
+    {
+     "libelle": "Envoyer un nouveau courrier",
+     "sorte": "mène à",
+     "cible": "VC3 · Vérification du cabinet · courrier épuisé",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC3-nouveau-courrier.html"
+    }
+   ]
+  },
+  {
+   "code": "VC4",
+   "galerie": "Vérification du cabinet · déposer l’attestation",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2d/VC4-attestation.html",
+     "titre": "Vérification du cabinet · déposer l’attestation"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC4-declarer.html",
+     "titre": "Déclarer l’inscription à l’Ordre"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC4-modifier.html",
+     "titre": "Vérification du cabinet · modifier la déclaration"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC4-ordre-a-declarer.html",
+     "titre": "Vérification du cabinet · inscription à déclarer"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC4-ordre-a-reverifier.html",
+     "titre": "Vérification du cabinet · SIREN corrigé"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC4-ordre-en-attente.html",
+     "titre": "Vérification du cabinet · inscription en attente de l’éditeur"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC4-ordre-introuvable.html",
+     "titre": "Vérification du cabinet · inscription introuvable"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC4-ordre-radiee.html",
+     "titre": "Vérification du cabinet · inscription radiée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification du cabinet",
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69",
+     "Inscription au tableau de l’Ordre des experts-comptablesiLe propriétaire du cabinet déclare le n° d’inscription et le co"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "N° d’inscription",
+      "14-0042871"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ]
+    ],
+    "cartes": [
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, q",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69.20Z (NAF rév. 2, ta"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer l’attestation",
+     "intitules": [
+      "Déposer l’attestation"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Déclarer l’inscription",
+     "intitules": [
+      "Déclarer l’inscription"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "N° d’inscription*",
+       "type": "text",
+       "nom": "n-ordre"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Modifier la déclaration",
+     "intitules": [
+      "Modifier la déclaration"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "N° d’inscription*",
+       "type": "text",
+       "nom": "n-ordre"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC4-attestation.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC4-attestation.html"
+    },
+    {
+     "libelle": "Déposer l’attestation",
+     "sorte": "affiche",
+     "cible": "VC4 · Vérification du cabinet · déposer l’attestation",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC4-attestation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · inscription introuvable",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC4-attestation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · inscription introuvable",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC4-attestation.html"
+    },
+    {
+     "libelle": "Déposer l’attestation",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · inscription en attente de l’éditeur",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC4-attestation.html"
+    },
+    {
+     "libelle": "Déclarer l’inscription",
+     "sorte": "affiche",
+     "cible": "VC4 · Déclarer l’inscription à l’Ordre",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC4-declarer.html"
+    },
+    {
+     "libelle": "Déclarer",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · inscription en attente de l’éditeur",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC4-declarer.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "affiche",
+     "cible": "VC4 · Vérification du cabinet · modifier la déclaration",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC4-modifier.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · inscription en attente de l’éditeur",
+     "partie_cible": "cabinet/verification",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2d/VC4-modifier.html"
+    },
+    {
+     "libelle": "Déclarer l’inscription",
+     "sorte": "mène à",
+     "cible": "VC4 · Déclarer l’inscription à l’Ordre",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC4-ordre-a-declarer.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · modifier la déclaration",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC4-ordre-en-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "VC5",
+   "galerie": "Vérification du cabinet · code d’activité en attente",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2d/VC5-code-en-attente.html",
+     "titre": "Vérification du cabinet · code d’activité en attente"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification du cabinet",
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69",
+     "Inscription au tableau de l’Ordre des experts-comptablesiLe propriétaire du cabinet déclare le n° d’inscription et le co"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, q",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69.20Z (NAF rév. 2, ta"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC5-code-en-attente.html"
+    },
+    {
+     "libelle": "Déclarer l’inscription",
+     "sorte": "mène à",
+     "cible": "VC4 · Déclarer l’inscription à l’Ordre",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC5-code-en-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "VC6",
+   "galerie": "Vérification du cabinet · parti",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2d/VC6-cabinet-resilie.html",
+     "titre": "Vérification du cabinet · parti"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC6-cabinet-revoque.html",
+     "titre": "Vérification du cabinet · révoqué"
+    },
+    {
+     "chemin": "en-cours/images-module-2d/VC6-cabinet-suspendu.html",
+     "titre": "Vérification du cabinet · suspendu"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification du cabinet",
+     "Export complet",
+     "Réactiver votre cabinet",
+     "Après votre départ",
+     "Choisissez ce que devient votre cabinet dans PILIQI.",
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69",
+     "Inscription au tableau de l’Ordre des experts-comptablesiLe propriétaire du cabinet déclare le n° d’inscription et le co"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Garder jusqu’aux délais légauxChoix par défaut : chaque donnée reste jusqu’au terme que la loi lui d",
+      "type": "radio",
+      "nom": "apres-depart"
+     },
+     {
+      "libelle": "Effacer maintenantVotre instruction écrite, avec la double authentification et le nom du cabinet ret",
+      "type": "radio",
+      "nom": "apres-depart"
+     }
+    ],
+    "termes": [
+     [
+      "N° d’inscription",
+      "14-0042871"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ]
+    ],
+    "cartes": [
+     "Export completIl porte la vigilance de chaque dossier, avec ses dates : gardez-la vous-même cinq ans après la fin de la relation.Télécharger",
+     "Après votre départChoisissez ce que devient votre cabinet dans PILIQI.Garder jusqu’aux délais légauxChoix par défaut : chaque donnée reste j",
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, q",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69.20Z (NAF rév. 2, ta"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger l’export complet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC6-cabinet-resilie.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "mène à",
+     "cible": "WC13 · Réactiver : départ en cours",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC6-cabinet-resilie.html"
+    },
+    {
+     "libelle": "Enregistrer mon choix",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC6-cabinet-resilie.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2d/VC6-cabinet-resilie.html"
+    }
+   ]
+  },
+  {
+   "code": "VC7",
+   "galerie": "Vérification du cabinet · membre, inscription à déclarer",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2d-VC7-membre-a-declarer.html",
+     "titre": "Vérification du cabinet · membre, inscription à déclarer"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2c-VC7-membre-verifiee.html",
+     "titre": "Vérification du cabinet · membre du cabinet"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2d-VC7-membre-verifiee.html",
+     "titre": "Vérification du cabinet · membre du cabinet"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2d-VC7-membre-a-declarer.html",
+     "titre": "Vérification du cabinet · membre, inscription à déclarer"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2d-VC7-membre-verifiee.html",
+     "titre": "Vérification du cabinet · membre du cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification du cabinet",
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69",
+     "Inscription au tableau de l’Ordre des experts-comptablesiLe propriétaire du cabinet déclare le n° d’inscription et le co"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "N° d’inscription",
+      "14-0042871"
+     ],
+     [
+      "Conseil régional",
+      "Auvergne-Rhône-Alpes"
+     ]
+    ],
+    "cartes": [
+     "Où en est votre cabinetiUn cabinet invite et lie ses clients quand il est validé, que son code d’activité (69.20Y ou 69.20Z) est contrôlé, q",
+     "Code d’activitéiLe code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69.20Z (NAF rév. 2, ta"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2d-VC7-membre-a-declarer.html"
+    }
+   ]
+  },
+  {
+   "code": "WC10",
+   "galerie": "E-mail : votre cabinet quitte PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-WC10-email-depart-du-cabinet.html",
+     "titre": "E-mail : votre cabinet quitte PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "WC13",
+   "galerie": "Réactiver : départ en cours",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-WC13-reactivation-refusee-depart-en-cours.html",
+     "titre": "Réactiver : départ en cours"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Factures des commissions"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Émise le",
+       "État"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "C9M4XQ7R2TLH5WBD-000001Commissions de novembre 2027 · 14 pai",
+       "01/12/2027",
+       "Payée, retenue par Stripe"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementPILIQI est gratuit pour un cabinet d’expertise comptable, sans limite de membres ni de place. Une commission de 0,20 € TTC s",
+     "Factures des commissionsFactureÉmise leÉtatC9M4XQ7R2TLH5WBD-000001Commissions de novembre 2027 · 14 paiements · 2,80 € TTCTélécharger le PDF"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Réactiver l’abonnement",
+     "intitules": [
+      "Réactiver l’abonnement"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC13-reactivation-refusee-depart-en-cours.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.1 · Factures de PILIQI du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC13-reactivation-refusee-depart-en-cours.html"
+    },
+    {
+     "libelle": "Réactiver l’abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC13-reactivation-refusee-depart-en-cours.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC13-reactivation-refusee-depart-en-cours.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.1 · Factures de PILIQI du cabinet · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-WC13-reactivation-refusee-depart-en-cours.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-24-WC13-reactivation-refusee-depart-en-cours.html"
+    }
+   ]
+  }
+ ]
+}

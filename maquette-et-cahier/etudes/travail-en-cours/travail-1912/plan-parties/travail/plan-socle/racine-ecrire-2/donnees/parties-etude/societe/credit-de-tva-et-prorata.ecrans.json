@@ -1,0 +1,783 @@
+{
+ "partie": "societe/credit-de-tva-et-prorata",
+ "ecrans": [
+  {
+   "code": "N10.2",
+   "galerie": "N10.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/N10.2-aucune-demande.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.2-decision-notee.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.2-fenetre-noter-la-decision.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.2-fenetre-parts-differentes.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.2-fenetre-periode-sans-la-part.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.2-janvier-credit-de-l-annee.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.2-remboursement-demande.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.2-remboursement-sous-le-seuil.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.2-societe-suspendue.html",
+     "titre": "Remboursement du crédit de TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Remboursement du crédit de TVA",
+     "La demande",
+     "La décision notée",
+     "Historique"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Part",
+       "Montant",
+       "Suite"
+      ],
+      "exemple": [
+       "Versée",
+       "1 200,00 €",
+       "Sur le compte de la société"
+      ]
+     },
+     {
+      "colonnes": [
+       "Demande",
+       "Notée le",
+       "État",
+       "Pourquoi"
+      ],
+      "exemple": [
+       "2 000,00 €",
+       "19/10/2027",
+       "Annulé",
+       "La ligne 26 de septembre a changé (note remplacée) : 1 800 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "La demandeAucun remboursement demandé. Le crédit se reporte de lui-même d’une déclaration à l’autre.",
+     "La demandePériodeseptembre 2027Ligne 261 800,00 €CA3 qui la porteCA3 notée le 19/10/2027Formulaire n° 3519formulaire-3519-sept-2027.pdfÉtatA",
+     "La décision notéeDécision du12/11/2027Pièce de l’administrationdecision-remboursement-TVA-sept-2027.pdfÉtatAccordéPartMontantSuiteVersée1 20",
+     "HistoriqueDemandeNotée leÉtatPourquoi2 000,00 €19/10/2027AnnuléLa ligne 26 de septembre a changé (note remplacée) : 1 800 €. Aucune décision",
+     "La demandePériodeseptembre 2027Ligne 261 800,00 €CA3 qui la porteCA3 notée le 19/10/2027Formulaire n° 3519formulaire-3519-sept-2027.pdfÉtatD",
+     "La demandePériodeseptembre 2027Ligne 26500,00 €CA3 qui la porteCA3 notée le 19/10/2027Formulaire n° 3519formulaire-3519-sept-2027.pdfÉtatDem"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter la décision",
+     "intitules": [
+      "Noter la décision"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de la décision",
+       "type": "text",
+       "nom": "dec-date"
+      },
+      {
+       "libelle": "Pièce de l’administration",
+       "type": "text",
+       "nom": "dec-piece"
+      },
+      {
+       "libelle": "Versée",
+       "type": "text",
+       "nom": "dec-versee"
+      },
+      {
+       "libelle": "Imputée sur une dette fiscale",
+       "type": "text",
+       "nom": "dec-imputee"
+      },
+      {
+       "libelle": "Refusée en la forme",
+       "type": "text",
+       "nom": "dec-forme"
+      },
+      {
+       "libelle": "Refusée au fond",
+       "type": "text",
+       "nom": "dec-fond"
+      },
+      {
+       "libelle": "Période qui reprend la part refusée en la forme",
+       "type": "select",
+       "nom": "dec-periode",
+       "choix": [
+        "octobre 2027",
+        "novembre 2027",
+        "décembre 2027"
+       ]
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Noter la décision",
+     "sorte": "affiche",
+     "cible": "N10.2 · Remboursement du crédit de TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-10/N10.2-fenetre-noter-la-decision.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/N10.2-decision-notee.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/N10.2-aucune-demande.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "E10.3 · TVA",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/N10.2-aucune-demande.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N10.2 · Remboursement du crédit de TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.2-fenetre-noter-la-decision.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N10.2 · Remboursement du crédit de TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.2-fenetre-noter-la-decision.html"
+    },
+    {
+     "libelle": "Noter la décision",
+     "sorte": "affiche",
+     "cible": "N10.2 · Remboursement du crédit de TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.2-fenetre-noter-la-decision.html"
+    }
+   ]
+  },
+  {
+   "code": "N10.3",
+   "galerie": "N10.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/N10.3-fenetre-corriger-avec-un-motif.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-fenetre-modifier-credit-tva-depart-apres.html",
+     "titre": "Crédit de TVA de départ modifié · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-fenetre-modifier-credit-tva-depart.html",
+     "titre": "Modifier le crédit de TVA de départ · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-fenetre-previsionnel.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-immobilisations.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-prorata-definitif-a-confirmer.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-prorata-en-cours.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-prorata-premiere-annee.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-prorata-regularisation-en-baisse.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "Prorata définitif de 2027",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027",
+     "Prorata de déduction",
+     "Immobilisations",
+     "Régularisations de 2027",
+     "Prorata définitif de 2026"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes des ven",
+       "83 097 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Crédit de 250,00 € (−250,00 €)",
+       "À vérifier par votre comptable",
+       "Saisi par S. Haddad le 03/12/2027.",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Immobilisation",
+       "TVA déduite",
+       "Suite"
+      ],
+      "exemple": [
+       "Imprimante professionnellePièce LB-2025-0412 · 2025",
+       "360,00 €",
+       "Régularisation annuelle à faire par votre comptable jusqu’en"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ligne mixte",
+       "TVA déjà déduite",
+       "TVA au prorata définitif",
+       "Écart"
+      ],
+      "exemple": [
+       "Électricité · Montreuil · Croix-de-ChavauxPièce EL-11-MTR · ",
+       "37,72 €",
+       "38,13 €",
+       "+ 0,41 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Prorata définitif de 2027Ventes ouvrant droit à déduction1 258 340,00 €Toutes les ventes1 367 000,00 €Prorata, arrondi par excès au centième",
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2",
+     "Prorata de déductionAucune ligne mixte ne se valide avant le prorata prévisionnel.Saisir le prévisionnel",
+     "ImmobilisationsImmobilisationTVA déduiteSuiteImprimante professionnellePièce LB-2025-0412 · 2025360,00 €Régularisation annuelle à faire par ",
+     "Régularisations de 2027Ligne mixteTVA déjà déduiteTVA au prorata définitifÉcartÉlectricité · Montreuil · Croix-de-ChavauxPièce EL-11-MTR · T",
+     "Prorata de déductionProrata de 202792 %D’où il vientProrata définitif de 2026, confirméVentes ouvrant droit à déduction1 468 000,00 €Toutes ",
+     "Prorata définitif de 2026Ventes ouvrant droit à déduction1 468 000,00 €Toutes les ventes1 600 000,00 €Prorata, arrondi par excès au centième",
+     "Prorata de déductionAucune ligne mixte ne se valide avant le prorata prévisionnel.Sans prorata de l’année précédente, une ligne mixte prend ",
+     "Prorata définitif de 2027Ventes ouvrant droit à déduction1 243 000,00 €Toutes les ventes1 367 000,00 €Prorata, arrondi par excès au centième"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Corriger le prorata définitif",
+     "intitules": [
+      "Corriger le prorata définitif"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Prorata corrigé, en pourcentage",
+       "type": "text",
+       "nom": "cor-pc"
+      },
+      {
+       "libelle": "Motif",
+       "type": "text",
+       "nom": "cor-motif"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Modifier le crédit de TVA de départ",
+     "intitules": [
+      "Modifier le crédit de TVA de départ"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Déclaration",
+       "type": "select",
+       "nom": "declaration",
+       "choix": [
+        "Janvier 2027",
+        "Février 2027",
+        "Mars 2027",
+        "Avril 2027",
+        "Mai 2027",
+        "Juin 2027",
+        "Juillet 2027",
+        "Août 2027",
+        "Septembre 2027",
+        "Octobre 2027"
+       ]
+      },
+      {
+       "libelle": "Solde de la déclaration (€)Négatif pour un crédit, 0,00 sans crédit. Un montant positif est refusé.",
+       "type": "text",
+       "nom": "solde"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Saisir le prévisionnel",
+     "intitules": [
+      "Saisir le prévisionnel"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Ventes prévues ouvrant droit à déduction",
+       "type": "text",
+       "nom": "prev-avec"
+      },
+      {
+       "libelle": "Toutes les ventes prévues",
+       "type": "text",
+       "nom": "prev-toutes"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html"
+    },
+    {
+     "libelle": "Confirmer le prorata définitif",
+     "sorte": "affiche",
+     "cible": "N10.3 · TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html"
+    },
+    {
+     "libelle": "Corriger avec un motif",
+     "sorte": "affiche",
+     "cible": "N10.3 · TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html"
+    },
+    {
+     "libelle": "Le dire non représentatif",
+     "sorte": "affiche",
+     "cible": "N10.3 · TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.3-prorata-en-cours.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "affiche",
+     "cible": "N10.3 · Modifier le crédit de TVA de départ · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.3-fenetre-modifier-credit-tva-depart-apres.html"
+    },
+    {
+     "libelle": "Saisir le prévisionnel",
+     "sorte": "affiche",
+     "cible": "N10.3 · TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-10/N10.3-fenetre-previsionnel.html"
+    },
+    {
+     "libelle": "Télécharger le détail",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N10.3 · TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N10.3 · Crédit de TVA de départ modifié · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.3-fenetre-modifier-credit-tva-depart.html"
+    },
+    {
+     "libelle": "Enregistrer la correction",
+     "sorte": "affiche",
+     "cible": "N10.3 · TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N10.3 · TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E10.3 · TVA",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-10/N10.3-fenetre-modifier-credit-tva-depart.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E10.3 · TVA",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-10/N10.3-fenetre-modifier-credit-tva-depart.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.1",
+   "galerie": "E17.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres.html",
+     "titre": "TVA · crédit de TVA indiqué · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr.html",
+     "titre": "TVA · indiquer mon crédit de TVA · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "71 430,00 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "Octobre 2027point de départ du report",
+       "0,00 €",
+       "À vérifier par votre comptable",
+       "Saisi par J. Morel (propriétaire) le 03/12/2027.",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %14 286,00 €= TVA due14 286,00 €− TVA récupérée sur les chargesCharges validées par le cabi",
+     "Règles appliquéesCA3 mensuelle, sur option.Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôt",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202771 500 €14 300 €6 982 €7 318 €Déposéeseptembre 202"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Indiquer mon crédit de TVA",
+     "intitules": [
+      "Indiquer mon crédit de TVA"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Déclaration",
+       "type": "select",
+       "choix": [
+        "Janvier 2027",
+        "Février 2027",
+        "Mars 2027",
+        "Avril 2027",
+        "Mai 2027",
+        "Juin 2027",
+        "Juillet 2027",
+        "Août 2027",
+        "Septembre 2027",
+        "Octobre 2027"
+       ]
+      },
+      {
+       "libelle": "Solde de la déclaration (€)Négatif pour un crédit, 0,00 sans crédit. Un montant positif est refusé.",
+       "type": "text",
+       "nom": "solde"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres.html"
+    },
+    {
+     "libelle": "Indiquer mon crédit de TVA",
+     "sorte": "affiche",
+     "cible": "N17.1 · TVA · indiquer mon crédit de TVA · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "affiche",
+     "cible": "N17.1 · TVA · indiquer mon crédit de TVA · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres.html"
+    },
+    {
+     "libelle": "Donner mon accord",
+     "sorte": "mène à",
+     "cible": "N17.8 · Accord sur la CA3 · compte et montant",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "F17.22 · Poser une question sur cet écran · correction",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "N17.1 · TVA · crédit de TVA indiqué · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E17.1 · TVA de la société · en attente de votre accord",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E17.1 · TVA de la société · en attente de votre accord",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-saisie-ou-modification-credit-tva-societe-son-pr.html"
+    }
+   ]
+  }
+ ]
+}

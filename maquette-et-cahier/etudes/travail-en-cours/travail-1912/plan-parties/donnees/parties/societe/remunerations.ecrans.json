@@ -1,0 +1,782 @@
+{
+ "partie": "societe/remunerations",
+ "ecrans": [
+  {
+   "code": "E18.3",
+   "galerie": "Rémunérations · paie faite par le cabinet",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-E18.3-remunerations-atelier-morel.html",
+     "titre": "Rémunérations · paie faite par le cabinet"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26c-E18.3-remunerations-atelier-morel.html",
+     "titre": "Rémunérations · paie faite par le cabinet"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-E18.3-remunerations-correction.html",
+     "titre": "Rémunérations · correction du dépôt et du prélèvement"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-E18.3-remunerations-correction-acces.html",
+     "titre": "Rémunérations · correction de l’accès"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26c-E18.3-remunerations-correction-acces.html",
+     "titre": "Rémunérations · correction de l’accès"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-E18.3-remunerations-pieces-et-dsn.html",
+     "titre": "Rémunérations · pièces de paie et DSN"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26c-E18.3-remunerations-pieces-et-dsn.html",
+     "titre": "Rémunérations · pièces de paie et DSN"
+    },
+    {
+     "chemin": "en-cours/images-module-21/F21.3-E18.3-remunerations-atelier-morel.html",
+     "titre": "Rémunérations : accès corrigé (Atelier Morel)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-F21.3-E18.3-remunerations-correction-acces.html",
+     "titre": "Rémunérations : accès corrigé (page d’accès refusé)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-F21.3-E18.3-remunerations-pieces-et-dsn.html",
+     "titre": "Rémunérations : accès corrigé (Troc Multimédia)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Rémunérations",
+     "Novembre 2027",
+     "Ce que coûte la paie",
+     "Déclarations sociales",
+     "Pièces de paie de novembre",
+     "DSN de novembre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Hugo B.Vendeur · CDI",
+       "2 200,00 €",
+       "484,00 €",
+       "40,00 €",
+       "1 676,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Novembre 2027Salariés7Brut de novembre22 970,00 €Net versé17 144,23 €Cotisations patronales7 637,00 €Totaux repris du journal de paie déposé",
+     "Ce que coûte la paieSalaires bruts4 300,00 €+ Cotisations patronales817,00 €= Coût total pour la société5 117,00 €",
+     "Déclarations sociales15déc.DSN de novembre et cotisations socialesÀ déposer au plus tard le 15/12 · PILIQI ne paie rien et ne déplace aucun ",
+     "Pièces de paie de novembreDéposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet : le journal de paie, les bulletins PDF et le",
+     "DSN de novembreÀ déposer au plus tard le 15/12/2027Cotisations patronales, salariales et prélèvement à la source1 836,00 €Les organismes pré"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-E18.3-remunerations-atelier-morel.html"
+    },
+    {
+     "libelle": "Ouvrir la paie",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-E18.3-remunerations-atelier-morel.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-E18.3-remunerations-atelier-morel.html"
+    },
+    {
+     "libelle": "Ouvrir la paie",
+     "sorte": "mène à",
+     "cible": "E18.1 · Rémunérations · compte rendu de la DSN de novembre 2027",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26c-E18.3-remunerations-atelier-morel.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "mène à",
+     "cible": "N18.1 · Rémunérations · déposer les pièces du mois",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-E18.3-remunerations-correction.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "mène à",
+     "cible": "N18.2 · Rémunérations · noter le dépôt de la DSN",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-E18.3-remunerations-pieces-et-dsn.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "mène à",
+     "cible": "E18.3 · Rémunérations · pièces de paie et DSN",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26c-E18.3-remunerations-pieces-et-dsn.html"
+    }
+   ]
+  },
+  {
+   "code": "E21.3",
+   "galerie": "Rémunérations : administrateur d’une sélection d’établissements",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-E21.3-084-remunerations-administrateur-d-une-selection.html",
+     "titre": "Rémunérations : administrateur d’une sélection d’établissements"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html",
+     "titre": "Rémunérations : pièces d’un salarié"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie-fenetre.html",
+     "titre": "Rémunérations : fenêtre « Pièces d’un salarié »"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-21-E21.3-084-remunerations-administrateur-d-une-selection.html",
+     "titre": "Rémunérations : administrateur d’une sélection d’établissements"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Rémunérations",
+     "Vos établissements employeurs",
+     "Pièces d’un salarié",
+     "Ce que coûte la paie",
+     "Déclarations sociales",
+     "Pièces de paie de novembre",
+     "DSN de novembre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement employeur",
+       "Salariés",
+       "Dernier dépôt"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "Paris 11e · OberkampfSIRET 005 569 900 00011",
+       "3",
+       "26/11/2027"
+      ]
+     },
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Hugo B.Vendeur · CDI",
+       "2 200,00 €",
+       "484,00 €",
+       "40,00 €",
+       "1 676,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vos établissements employeursVous ne lisez la paie que de ces établissements ; aucun autre établissement de la société n’y apparaît.Établiss",
+     "Pièces d’un salariéPréparez le ZIP des bulletins d’un salarié de vos établissements.Les fichiers de la DSN et les bulletins contiennent le n",
+     "Ce que coûte la paieSalaires bruts4 300,00 €+ Cotisations patronales817,00 €= Coût total pour la société5 117,00 €",
+     "Déclarations sociales15déc.DSN de novembre et cotisations socialesÀ déposer au plus tard le 15/12 · PILIQI ne paie rien et ne déplace aucun ",
+     "Pièces de paie de novembreDéposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet : le journal de paie, les bulletins PDF et le",
+     "DSN de novembreÀ déposer au plus tard le 15/12/2027Cotisations patronales, salariales et prélèvement à la source1 836,00 €Les organismes pré",
+     "Pièces d’un salariéPour répondre à la demande d’un salarié, ou pour la lui remettre, préparez le ZIP de ses bulletins : un nom, des mois, et"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Pièces d’un salarié",
+     "intitules": [
+      "Pièces d’un salarié"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.3-084-remunerations-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Préparer les pièces d’un salarié",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.3-084-remunerations-administrateur-d-une-selection.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "mène à",
+     "cible": "N18.2 · Rémunérations · noter le dépôt de la DSN",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html"
+    },
+    {
+     "libelle": "Préparer les pièces d’un salarié",
+     "sorte": "mène à",
+     "cible": "E21.3 · Rémunérations : fenêtre « Pièces d’un salarié »",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html"
+    },
+    {
+     "libelle": "Préparer les pièces d’un salarié",
+     "sorte": "affiche",
+     "cible": "E21.3 · Rémunérations : fenêtre « Pièces d’un salarié »",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E21.3 · Rémunérations : pièces d’un salarié",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie-fenetre.html"
+    },
+    {
+     "libelle": "Préparer le ZIP",
+     "sorte": "mène à",
+     "cible": "N21.11 · Pièces d’un salarié : en préparation (société)",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie-fenetre.html"
+    }
+   ]
+  },
+  {
+   "code": "F1.1",
+   "galerie": "Rémunérations : administrateur d’une sélection d’établissements",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/F1.1-menu-espace-client-administrateur.html",
+     "titre": "Rémunérations : administrateur d’une sélection d’établissements"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Rémunérations",
+     "Vos établissements employeurs",
+     "Pièces d’un salarié"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement employeur",
+       "Salariés",
+       "Dernier dépôt"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "Paris 11e · OberkampfSIRET 005 569 900 00011",
+       "3",
+       "26/11/2027"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vos établissements employeursVous ne lisez la paie que de ces établissements ; aucun autre établissement de la société n’y apparaît.Établiss",
+     "Pièces d’un salariéPréparez le ZIP des bulletins d’un salarié de vos établissements.Les fichiers de la DSN et les bulletins contiennent le n"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1b/F1.1-menu-espace-client-administrateur.html"
+    },
+    {
+     "libelle": "Préparer les pièces d’un salarié",
+     "sorte": "mène à",
+     "cible": "E21.3 · Rémunérations : fenêtre « Pièces d’un salarié »",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1b/F1.1-menu-espace-client-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.1",
+   "galerie": "Rémunérations · déposer les pièces du mois",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-N18.1-societe-deposer-les-pieces-de-paie.html",
+     "titre": "Rémunérations · déposer les pièces du mois"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Rémunérations",
+     "Ce que coûte la paie",
+     "Déclarations sociales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que coûte la paieSalaires bruts4 300,00 €+ Cotisations patronales817,00 €= Coût total pour la société5 117,00 €",
+     "Déclarations sociales15déc.DSN de novembre et cotisations socialesÀ déposer au plus tard le 15/12 · PILIQI ne paie rien et ne déplace aucun "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer les pièces de paie de novembre",
+     "intitules": [
+      "Déposer les pièces de paie de novembre"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Salarié",
+        "Brut",
+        "Cotisations salariales",
+        "Prélèvement à la source",
+        "Net versé"
+       ],
+       "lignes": 2,
+       "exemple": [
+        "Hugo B.Vendeur · CDI",
+        "2 200,00 €",
+        "484,00 €",
+        "40,00 €",
+        "1 676,00 €"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Établissement employeur",
+       "type": "input"
+      },
+      {
+       "libelle": "Mois",
+       "type": "input"
+      },
+      {
+       "libelle": "Bulletins de paie (PDF)Un fichier par salarié ou un seul fichier",
+       "type": "input"
+      },
+      {
+       "libelle": "Journal de paie (PDF)",
+       "type": "input"
+      },
+      {
+       "libelle": "Fichier de la DSN",
+       "type": "input"
+      },
+      {
+       "libelle": "Compte rendu de la DSNJoint quand la DSN est déposée",
+       "type": "input"
+      },
+      {
+       "libelle": "Cotisations patronales du mois (€)",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.1-societe-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.1-societe-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E18.3 · Rémunérations · correction du dépôt et du prélèvement",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.1-societe-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E18.3 · Rémunérations · correction du dépôt et du prélèvement",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.1-societe-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "Déposer",
+     "sorte": "mène à",
+     "cible": "E18.3 · Rémunérations · pièces de paie et DSN",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.1-societe-deposer-les-pieces-de-paie.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.2",
+   "galerie": "Rémunérations · noter le dépôt de la DSN",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-N18.2-societe-noter-le-depot-de-la-dsn.html",
+     "titre": "Rémunérations · noter le dépôt de la DSN"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Rémunérations",
+     "Ce que coûte la paie",
+     "Déclarations sociales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que coûte la paieSalaires bruts4 300,00 €+ Cotisations patronales817,00 €= Coût total pour la société5 117,00 €",
+     "Déclarations sociales15déc.DSN de novembre et cotisations socialesÀ déposer au plus tard le 15/12 · PILIQI ne paie rien et ne déplace aucun "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter le dépôt de la DSN de novembre",
+     "intitules": [
+      "Noter le dépôt de la DSN de novembre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mois",
+       "type": "input"
+      },
+      {
+       "libelle": "Établissement employeur",
+       "type": "input"
+      },
+      {
+       "libelle": "Date du dépôtJour ouvré : le dépôt est dû au plus tard le 15/12/2027",
+       "type": "input"
+      },
+      {
+       "libelle": "Compte rendu (pièce jointe)",
+       "type": "input"
+      },
+      {
+       "libelle": "ÉtatDéposée ou rejetée",
+       "type": "input"
+      },
+      {
+       "libelle": "Motif du rejetObligatoire quand la DSN est rejetée",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.2-societe-noter-le-depot-de-la-dsn.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "mène à",
+     "cible": "N18.1 · Rémunérations · déposer les pièces du mois",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-N18.2-societe-noter-le-depot-de-la-dsn.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E18.3 · Rémunérations · correction du dépôt et du prélèvement",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.2-societe-noter-le-depot-de-la-dsn.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E18.3 · Rémunérations · correction du dépôt et du prélèvement",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.2-societe-noter-le-depot-de-la-dsn.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "mène à",
+     "cible": "E18.3 · Rémunérations · pièces de paie et DSN",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-18-N18.2-societe-noter-le-depot-de-la-dsn.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.4",
+   "galerie": "Échanges · fil « Paie » en lecture seule",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1c/images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html",
+     "titre": "Échanges · fil « Paie » en lecture seule"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échanges",
+     "Fil « Paie »"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Fil « Paie »PaieSarah V. · Cabinet Exemple · 01/12/2027Demande des variables de décembre 2027, à envoyer avant le 20/12/2027.J. Masson · pro"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Fils",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html"
+    },
+    {
+     "libelle": "Demandes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html"
+    },
+    {
+     "libelle": "Questions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html"
+    },
+    {
+     "libelle": "Vos dépôts",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-22-F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.11",
+   "galerie": "Pièces d’un salarié : expiré (société)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-expire-societe.html",
+     "titre": "Pièces d’un salarié : expiré (société)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-inconnu-societe.html",
+     "titre": "Pièces d’un salarié : salarié inconnu (société)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-preparation-societe.html",
+     "titre": "Pièces d’un salarié : en préparation (société)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-pret-societe.html",
+     "titre": "Pièces d’un salarié : ZIP prêt (société)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Rémunérations",
+     "Ce que coûte la paie",
+     "Déclarations sociales",
+     "Pièces de paie de novembre",
+     "DSN de novembre",
+     "Pièces d’un salarié"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Hugo B.Vendeur · CDI",
+       "2 200,00 €",
+       "484,00 €",
+       "40,00 €",
+       "1 676,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que coûte la paieSalaires bruts4 300,00 €+ Cotisations patronales817,00 €= Coût total pour la société5 117,00 €",
+     "Déclarations sociales15déc.DSN de novembre et cotisations socialesÀ déposer au plus tard le 15/12 · PILIQI ne paie rien et ne déplace aucun ",
+     "Pièces de paie de novembreDéposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet : le journal de paie, les bulletins PDF et le",
+     "DSN de novembreÀ déposer au plus tard le 15/12/2027Cotisations patronales, salariales et prélèvement à la source1 836,00 €Les organismes pré",
+     "Pièces d’un salariéPour répondre à la demande d’un salarié, ou pour la lui remettre, préparez le ZIP de ses bulletins : un nom, des mois, et"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Pièces d’un salarié",
+     "intitules": [
+      "Pièces d’un salarié"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-expire-societe.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-expire-societe.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "mène à",
+     "cible": "N18.2 · Rémunérations · noter le dépôt de la DSN",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-expire-societe.html"
+    },
+    {
+     "libelle": "Préparer les pièces d’un salarié",
+     "sorte": "mène à",
+     "cible": "E21.3 · Rémunérations : fenêtre « Pièces d’un salarié »",
+     "partie_cible": "societe/remunerations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-expire-societe.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E21.3 · Rémunérations : pièces d’un salarié",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-expire-societe.html"
+    },
+    {
+     "libelle": "Préparer de nouveau",
+     "sorte": "mène à",
+     "cible": "N21.11 · Pièces d’un salarié : en préparation (société)",
+     "partie_cible": "societe/remunerations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-expire-societe.html"
+    },
+    {
+     "libelle": "Préparer le ZIP",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-inconnu-societe.html"
+    },
+    {
+     "libelle": "Télécharger le ZIP",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-21-N21.11-pieces-d-un-salarie-pret-societe.html"
+    }
+   ]
+  }
+ ]
+}

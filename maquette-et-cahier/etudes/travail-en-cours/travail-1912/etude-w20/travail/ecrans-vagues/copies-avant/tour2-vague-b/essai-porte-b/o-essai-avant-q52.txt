@@ -1,0 +1,28 @@
+OK   départ : A à E vides avant tout dessin (0 ligne(s))
+OK   juste : aucune ligne en A à E pour SP3 et EM24.17
+OK   juste, à dessiner : SP3 et EM24.17 ne sont plus « à dessiner »
+OK   sans-ligne-change : attendu trouvé : WBj-C7 : la bande n.a pas de nouvelle ligne « Changé »
+OK   ppl-20 : attendu trouvé : WBj-C7 : « Paiement par lien » vendu à 20 €
+OK   ppl-case : attendu trouvé : WBj-C7 : « Paiement par lien » avec une case à cocher
+OK   neuf-fonctions : attendu trouvé : WBj-C7 : « neuf fonctions » reste à l.écran
+OK   moi-meme-attribut : attendu trouvé : WBj-C7 : « moi-même ici » reste dans le HTML
+OK   bulle-mauvais-prix : attendu trouvé : WBj-C7 : bulle « Paiement par lien » à 0,30 €
+OK   bulle-du-releve : attendu trouvé : WBj-C7 : texte de bulle du relevé
+OK   citation-morte : attendu trouvé : WBj-C7 : « developpement.md l. 35 » est encore dans la bande; WBj-C7 : cite developpement.md l. 35, ligne vide
+OK   ecran-copie-du-modele : attendu trouvé : WBd EM-C1 : écran nouveau identique à son modèle
+OK   ecran-sans-nouvel-ecran : attendu trouvé : WBd EM-C1 : la bande ne commence pas par la ligne « Nouvel écran »
+OK   ecran-formule : attendu trouvé : WBd EM-C1 : ancien nom de formule à l.écran : « Votre formule »
+OK   magasin : attendu trouvé : SP3-facture-electronique : le mot « magasin » à l.écran
+OK   citation-hors-bande : attendu trouvé : SP3-facture-electronique : citation de règle ou de question à l.écran
+OK   images-vieilles : attendu trouvé : SP3-facture-electronique : image clair-1280 plus vieille que la page
+OK   page-identique : attendu trouvé : WBj-C7 : page identique à sa copie avant
+OK   ecran-texte-manquant : attendu trouvé : WBd EM-C1 : « Ajouter « Stockage » » n.est pas sur l.écran nouveau
+OK   ecran-montant-invente : attendu trouvé : WBd EM-C1 : montant 12,34 sur l.écran nouveau
+OK   ecran-sans-bande-citee : attendu trouvé : WBd EM-C1 : la bande ne cite pas la règle de l.écran
+OK   menu-sans-caisse : attendu trouvé : WBf\-C1 : menu différent du menu cible; WBf\-C1 : « Caisse » n.est pas en tête de « Ventes »
+OK   figee-changee : attendu trouvé : WBb\-C2 : la variante figée .* a changé
+OK   retrait-documents : D signale l'index du module 05 et la ligne 18 du LISEZMOI-ECH-W2
+OK   retrait-F : F à 0 quand la page est absente
+OK   sans-rapport : E signale le rapport absent
+OK   lot-inconnu : code 2
+0 échec(s)

@@ -1,0 +1,192 @@
+fenetre|fermer| | n=51 | fermer la fenêtre : aucun fond identique unique, voir les pa | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #39 | autres:C8.1-garder-une-part-remise-en-etat
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|attestations d’assurance | n=51 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #21 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|retenues à encaisser | n=47 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #20 | autres:C8.2-facture-travaux-d-urgence
+fenetre|annuler| | n=43 | fermer la fenêtre : aucun fond identique unique, voir les pa | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #41 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|chercher un client|pvclcherche | n=37 | résultat à nommer | prop= | ex: C8.2-facture-moins-de-1000-euros #36 | autres:C8.2-facture-travaux-d-urgence
+contenu|ajouter un produit|pvprod | n=37 | résultat à nommer | prop= | ex: C8.2-facture-moins-de-1000-euros #37 | autres:C8.2-facture-travaux-d-urgence
+contenu|ajouter un service|pvserv | n=37 | résultat à nommer | prop= | ex: C8.2-facture-moins-de-1000-euros #38 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|taxe de séjour | n=36 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #19 | autres:C8.7-sejour-refuse-sans-motif
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|chantiers | n=26 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #19 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|vg vannes · hôtel du golfe mobile express · vgo | n=25 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #4 | autres:C8.7-sejour-refuse-sans-motif
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|devis | n=25 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #10 | autres:C8.7-sejour-refuse-sans-motif
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|tableau de bord | n=24 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #5 | autres:C8.7-sejour-refuse-sans-motif
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|clôtures de caisse | n=24 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #15 | autres:C8.7-sejour-refuse-sans-motif
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|télécharger les documents | n=24 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #18 | autres:C8.7-sejour-refuse-sans-motif
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|services | n=24 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #21 | autres:C8.7-sejour-refuse-sans-motif
+contenu|retour d’un ticket|go | n=24 | retour / annuler hors fenêtre : page d'où l'on vient | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #33 | autres:C8.7-sejour-refuse-sans-motif
+contenu|nouveau client|clnew | n=24 | résultat à nommer | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #35 | autres:C8.7-sejour-refuse-sans-motif
+contenu|ajouter un mode de paiement|capadd | n=24 | résultat à nommer | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #39 | autres:C8.7-sejour-refuse-sans-motif
+contenu|client comptoir|pvclpick | n=23 | résultat à nommer | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #34 | autres:C8.7-sejour-refuse-sans-motif
+contenu|chantiers| | n=22 | résultat à nommer | prop= | ex: N8.4-chantier #34 | autres:N8.4-chantier-ajouter-un-avenant
+contenu|voir|go | n=21 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-chantiers #48 | autres:E8.10-tableau-de-bord-hebergement
+contenu|voir| | n=20 | résultat à nommer | prop= | ex: E8.10-tableau-de-bord-chantiers #19 | autres:E8.10-tableau-de-bord-hebergement
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|factures | n=19 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #11 | autres:C8.7-sejour-refuse-sans-motif
+contenu|exporter la liste| | n=18 | résultat à nommer | prop= | ex: N8.11-ouvrir-un-sejour #35 | autres:N8.11-sejours-en-cours
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|rr rennes · rénovation mobile express · rrn | n=18 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #4 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|caisse | n=18 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #8 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|clôtures de caisse | n=18 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #15 | autres:C8.2-facture-travaux-d-urgence
+contenu|annuler|go | n=18 | retour / annuler hors fenêtre : page d'où l'on vient | prop= | ex: C8.2-facture-moins-de-1000-euros #43 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|tableau de bord | n=17 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #5 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|télécharger les documents | n=17 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #18 | autres:C8.2-facture-travaux-d-urgence
+contenu|contrats de location| | n=16 | résultat à nommer | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #32 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|télécharger| | n=16 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-etats-et-reversements #36 | autres:N8.1-taxe-de-sejour-lecture-seule
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|services | n=16 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #23 | autres:C8.2-facture-travaux-d-urgence
+contenu|créer| | n=15 | résultat à nommer | prop= | ex: C8.2-facture-moins-de-1000-euros #41 | autres:C8.2-facture-travaux-d-urgence
+contenu|contrat (pdf)| | n=14 | résultat à nommer | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #33 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|rendre| | n=14 | résultat à nommer | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #36 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|voir le devis| | n=14 | résultat à nommer | prop= | ex: N8.4-chantier #40 | autres:N8.4-chantier-ajouter-un-avenant
+contenu|établissements couverts| | n=14 | résultat à nommer | prop= | ex: N8.10-attestations-d-assurance #21 | autres:N8.10-attestations-d-assurance-expiree
+contenu|factures|go | n=14 | route d'écran : plusieurs pages de la partie | prop= | ex: C8.2-facture-moins-de-1000-euros #34 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|devis | n=14 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-facture-moins-de-1000-euros #10 | autres:C8.2-facture-travaux-d-urgence
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|séjours en cours | n=13 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-hebergement-mettre-sur-la-chambre #20 | autres:E8.1-caisse-hebergement-nuitee
+contenu|créer|pvclnew | n=13 | résultat à nommer | prop= | ex: C8.2-facture-moins-de-1000-euros #37 | autres:C8.2-facture-travaux-d-urgence
+contenu|clore le contrat| | n=12 | résultat à nommer | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #34 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|recevoir le dépôt| | n=12 | résultat à nommer | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #35 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|garder une part| | n=12 | résultat à nommer | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #37 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|ouvrir la liste « à émettre »| | n=12 | résultat à nommer | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #38 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|annuler| | n=12 | retour / annuler hors fenêtre : page d'où l'on vient | prop= | ex: N8.1-taxe-de-sejour-forfait #34 | autres:N8.1-taxe-de-sejour-reglages
+contenu|exporter| | n=11 | résultat à nommer | prop= | ex: C8.7-hebergements-prestations #34 | autres:N8.1-taxe-de-sejour-ajouter-un-hebergement
+contenu|ajouter un tarif| | n=11 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond #33 | autres:N8.1-taxe-de-sejour-ajouter-un-tarif-refuse
+menu|HP H. Perrin Responsable de l’établissement Lyon · Presqu’îl|ly lyon · presqu’île mobile express · lyp | n=11 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-restauration-a-emporter #4 | autres:E8.1-caisse-restauration-sur-place
+menu|HP H. Perrin Responsable de l’établissement Lyon · Presqu’îl|tableau de bord | n=11 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-restauration-a-emporter #5 | autres:E8.1-caisse-restauration-sur-place
+menu|HP H. Perrin Responsable de l’établissement Lyon · Presqu’îl|devis | n=11 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-restauration-a-emporter #10 | autres:E8.1-caisse-restauration-sur-place
+menu|HP H. Perrin Responsable de l’établissement Lyon · Presqu’îl|télécharger les documents | n=11 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-restauration-a-emporter #18 | autres:E8.1-caisse-restauration-sur-place
+menu|HP H. Perrin Responsable de l’établissement Lyon · Presqu’îl|services | n=11 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-restauration-a-emporter #20 | autres:E8.1-caisse-restauration-sur-place
+menu|HP H. Perrin Responsable de l’établissement Rennes · Rénovat|factures | n=11 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: C8.2-fiche-client-attestation-annuelle #11 | autres:C8.2-service-reparation-ou-entretien
+menu|HP H. Perrin Responsable de l’établissement Vannes · Hôtel d|caisse | n=11 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.10-tableau-de-bord-hebergement #8 | autres:E8.11-telecharger-hebergement
+contenu|encaisser| | n=10 | résultat à nommer | prop= | ex: N8.6-encaisser-la-retenue #36 | autres:N8.6-encaisser-la-retenue-consignataire
+menu|HP H. Perrin Responsable de l’établissement Lyon · Presqu’îl|factures | n=10 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-restauration-a-emporter #11 | autres:E8.1-caisse-restauration-sur-place
+menu|HP H. Perrin Responsable de l’établissement Lyon · Presqu’îl|clôtures de caisse | n=10 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-restauration-a-emporter #15 | autres:E8.1-caisse-restauration-sur-place
+contenu|créer & ajouter un autre|pvautre | n=10 | résultat à nommer | prop= | ex: C8.2-facture-moins-de-1000-euros #42 | autres:C8.2-facture-travaux-d-urgence
+contenu|proposer les tarifs du catalogue| | n=9 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond #32 | autres:N8.1-taxe-de-sejour-ajouter-un-tarif-refuse
+fenetre|valider le séjour| | n=8 | résultat à nommer | prop= | ex: C8.7-sejour-de-plus-de-trente-nuitees #43 | autres:N8.2-sejour
+contenu|aperçu| | n=8 | résultat à nommer | prop= | ex: N8.5-facture-de-solde #35 | autres:N8.5-nouvelle-situation
+menu|SH S. Haddad Propriétaire · SAS Mobile Express|établissements | n=8 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.7-identite-attestations #10 | autres:F8.1-identite-assurance-professionnelle
+contenu|déposer une attestation| | n=8 | résultat à nommer | prop= | ex: E8.7-identite-attestations #18 | autres:N8.10-attestations-d-assurance
+contenu|séjours en cours| | n=8 | résultat à nommer | prop= | ex: N8.11-ajouter-a-la-note #33 | autres:N8.11-annuler-une-ligne
+contenu|facturer le séjour| | n=7 | résultat à nommer | prop= | ex: N8.11-ajouter-a-la-note #34 | autres:N8.11-annuler-une-ligne
+contenu|ajouter| | n=7 | résultat à nommer | prop= | ex: N8.11-ajouter-a-la-note #35 | autres:N8.11-annuler-une-ligne
+contenu|annuler une ligne| | n=7 | résultat à nommer | prop= | ex: N8.11-ajouter-a-la-note #36 | autres:N8.11-annuler-une-ligne
+contenu|imprimer la note provisoire| | n=7 | résultat à nommer | prop= | ex: N8.11-ajouter-a-la-note #37 | autres:N8.11-annuler-une-ligne
+contenu|m. et mme le bihan|pvclpick | n=7 | résultat à nommer | prop= | ex: E8.2-devis-avenant #36 | autres:E8.2-devis-chantier
+contenu|noter une opposition| | n=6 | résultat à nommer | prop= | ex: N8.4-chantier-consignation #37 | autres:N8.4-chantier-lecture-seule
+contenu|encaisser la retenue| | n=6 | résultat à nommer | prop= | ex: E8.4-fiche-facture-retenue-echue #35 | autres:N8.4-chantier-consignation
+contenu|identité| | n=6 | résultat à nommer | prop= | ex: N8.10-attestations-d-assurance #17 | autres:N8.10-attestations-d-assurance-aucune
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|lo lorient · location mobile express · lor | n=6 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-location-depots #4 | autres:E8.10-tableau-de-bord-location
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|devis | n=6 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-location-depots #10 | autres:E8.10-tableau-de-bord-location
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|factures | n=6 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-location-depots #11 | autres:E8.10-tableau-de-bord-location
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|contrats de location | n=6 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-location-depots #19 | autres:E8.10-tableau-de-bord-location
+contenu|télécharger le pdf|pdf | n=6 | résultat à nommer | prop= | ex: E8.4-fiche-avoir-situation #37 | autres:E8.4-fiche-facture-chantier
+contenu|tk-rrn--|go | n=6 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-chantiers #58
+contenu|tk-vgo--|go | n=6 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-hebergement #59
+contenu|tk-lor--|go | n=6 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-location #56
+contenu|établir l’état| | n=5 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-etat-a-etablir #34 | autres:N8.1-taxe-de-sejour-etats-et-reversements
+contenu|noter le reversement| | n=5 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-etat-etabli #35 | autres:N8.1-taxe-de-sejour-etats-et-reversements
+contenu|enregistrer| | n=5 | résultat à nommer | prop= | ex: E8.12-factures-et-devis-chantiers #35 | autres:E8.7-identite-attestations
+contenu|nouvelle situation| | n=5 | résultat à nommer | prop= | ex: N8.4-chantier #35 | autres:N8.4-chantier-ajouter-un-avenant
+contenu|facture de solde| | n=5 | résultat à nommer | prop= | ex: N8.4-chantier #36 | autres:N8.4-chantier-ajouter-un-avenant
+contenu|ajouter un avenant| | n=5 | résultat à nommer | prop= | ex: N8.4-chantier #37 | autres:N8.4-chantier-ajouter-un-avenant
+contenu|noter la réception| | n=5 | résultat à nommer | prop= | ex: N8.4-chantier #38 | autres:N8.4-chantier-ajouter-un-avenant
+contenu|abandonner la vente|caab | n=5 | résultat à nommer | prop= | ex: E8.1-caisse-hebergement-mettre-sur-la-chambre #33 | autres:E8.1-caisse-hebergement-nuitee
+contenu|encaisser|caenc | n=5 | résultat à nommer | prop= | ex: E8.1-caisse-hebergement-mettre-sur-la-chambre #40 | autres:E8.1-caisse-hebergement-nuitee
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|tableau de bord | n=5 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-location-depots #5 | autres:E8.11-telecharger-location
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|clôtures de caisse | n=5 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-location-depots #15 | autres:E8.10-tableau-de-bord-location
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|télécharger les documents | n=5 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-location-depots #18 | autres:E8.10-tableau-de-bord-location
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|services | n=5 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.1-caisse-location-depots #21 | autres:E8.10-tableau-de-bord-location
+contenu|envoyer par e-mail|fenv | n=5 | résultat à nommer | prop= | ex: E8.4-fiche-facture-chantier #38 | autres:E8.4-fiche-facture-retenue-echue
+contenu|avoir|go | n=5 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.4-fiche-facture-chantier #39 | autres:E8.4-fiche-facture-retenue-echue
+menu|HP H. Perrin Responsable de l’établissement Lorient · Locati|caisse | n=5 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.10-tableau-de-bord-location #8 | autres:E8.11-telecharger-location
+contenu|voir z-vgo--|go | n=5 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.9-clotures-hebergement #46
+contenu|voir z-lor--|go | n=5 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.9-clotures-location #45
+contenu|voir z-lyp--|go | n=5 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.9-clotures-restauration #44
+contenu|nouveau contrat| | n=4 | résultat à nommer | prop= | ex: N8.7-contrats-de-location #33 | autres:N8.7-contrats-de-location-depot-a-rendre
+fenetre|garder| | n=4 | résultat à nommer | prop= | ex: C8.1-garder-une-part-perte-ou-destruction #41 | autres:C8.1-garder-une-part-remise-en-etat
+contenu|ouvrir un chantier| | n=4 | résultat à nommer | prop= | ex: N8.3-chantiers #34 | autres:N8.3-chantiers-receptionnes
+contenu|ouvrir un séjour| | n=4 | résultat à nommer | prop= | ex: N8.11-ouvrir-un-sejour #33 | autres:N8.11-sejours-en-cours
+contenu|mme sophie le goff|pvclpick | n=4 | résultat à nommer | prop= | ex: E8.1-caisse-hebergement-nuitee #36 | autres:E8.3-facture-meuble
+contenu|devis|go | n=4 | route d'écran : plusieurs pages de la partie | prop= | ex: E8.2-devis-avenant #35 | autres:E8.2-devis-chantier
+contenu|encaisser|fenc | n=4 | résultat à nommer | prop= | ex: E8.4-fiche-facture-chantier #36 | autres:E8.4-fiche-facture-retenue-echue
+contenu|services|go | n=4 | route d'écran : plusieurs pages de la partie | prop= | ex: C8.2-service-reparation-ou-entretien #35 | autres:E8.6-service-location-moyen-de-transport
+menu|SH S. Haddad Propriétaire · SAS Mobile Express|identité | n=4 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.8-creation-code-68-20-logements #9 | autres:E8.8-creation-limites-connues
+contenu|établissements| | n=4 | résultat à nommer | prop= | ex: E8.8-creation-code-68-20-logements #17 | autres:E8.8-creation-limites-connues
+contenu|modifier| | n=4 | résultat à nommer | prop= | ex: E8.8-creation-code-68-20-logements #18 | autres:E8.8-creation-limites-connues
+contenu|retour| | n=4 | retour / annuler hors fenêtre : page d'où l'on vient | prop= | ex: E8.8-creation-code-68-20-logements #21 | autres:E8.8-creation-limites-connues
+contenu|continuer| | n=4 | résultat à nommer | prop= | ex: E8.8-creation-code-68-20-logements #22 | autres:E8.8-creation-limites-connues
+contenu|à émettre ()| | n=3 | résultat à nommer | prop= | ex: N8.7-contrats-de-location #32 | autres:N8.7-contrats-de-location-depot-a-rendre
+contenu|ajouter un hébergement| | n=3 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-aucun-hebergement #32 | autres:N8.1-taxe-de-sejour-hebergements
+fenetre|ajouter| | n=3 | résultat à nommer | prop= | ex: C8.7-hebergements-prestations #36 | autres:N8.1-taxe-de-sejour-ajouter-un-hebergement
+fenetre|imprimer l’addition| | n=3 | résultat à nommer | prop= | ex: N8.12-addition-provisoire #42 | autres:N8.12-table-modifiee
+fenetre|nouvelle table| | n=3 | résultat à nommer | prop= | ex: N8.12-table-modifiee #44 | autres:N8.12-tables
+contenu|ajouter une nuitée| | n=3 | résultat à nommer | prop= | ex: E8.1-caisse-hebergement-nuitee #41 | autres:E8.3-facture-meuble
+contenu|clôturer la journée|zclot | n=3 | résultat à nommer | prop= | ex: E8.9-clotures-hebergement #34 | autres:E8.9-clotures-location
+contenu|caisse|go | n=3 | route d'écran : plusieurs pages de la partie | prop= | ex: E8.10-tableau-de-bord-chantiers #35 | autres:E8.10-tableau-de-bord-hebergement
+contenu|nouvelle facture|go | n=3 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-chantiers #36 | autres:E8.10-tableau-de-bord-hebergement
+contenu|nouveau devis|go | n=3 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-chantiers #37 | autres:E8.10-tableau-de-bord-hebergement
+contenu|facture d’achat|go | n=3 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-chantiers #38 | autres:E8.10-tableau-de-bord-hebergement
+contenu|déconnexion|umout | n=3 | résultat à nommer | prop= | ex: E8.10-tableau-de-bord-chantiers #39 | autres:E8.10-tableau-de-bord-hebergement
+contenu|toutes les factures|go | n=3 | route d'écran : plusieurs pages de la partie | prop= | ex: E8.10-tableau-de-bord-chantiers #57 | autres:E8.10-tableau-de-bord-hebergement
+contenu|voir les factures à encaisser|go | n=3 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-chantiers #66 | autres:E8.10-tableau-de-bord-hebergement
+contenu|produits en stock bas|go | n=3 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-chantiers #67 | autres:E8.10-tableau-de-bord-hebergement
+contenu|carte microsd go|go | n=3 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-chantiers #68 | autres:E8.10-tableau-de-bord-hebergement
+contenu|ce mois|dlracc | n=3 | résultat à nommer | prop= | ex: E8.11-telecharger-chantiers #34 | autres:E8.11-telecharger-hebergement
+contenu|mois dernier|dlracc | n=3 | résultat à nommer | prop= | ex: E8.11-telecharger-chantiers #35 | autres:E8.11-telecharger-hebergement
+contenu|trimestre en cours|dlracc | n=3 | résultat à nommer | prop= | ex: E8.11-telecharger-chantiers #36 | autres:E8.11-telecharger-hebergement
+contenu|trimestre dernier|dlracc | n=3 | résultat à nommer | prop= | ex: E8.11-telecharger-chantiers #37 | autres:E8.11-telecharger-hebergement
+contenu|exercice en cours|dlracc | n=3 | résultat à nommer | prop= | ex: E8.11-telecharger-chantiers #38 | autres:E8.11-telecharger-hebergement
+contenu|exercice précédent|dlracc | n=3 | résultat à nommer | prop= | ex: E8.11-telecharger-chantiers #39 | autres:E8.11-telecharger-hebergement
+contenu|tout sélectionner|dltout | n=3 | résultat à nommer | prop= | ex: E8.11-telecharger-chantiers #40 | autres:E8.11-telecharger-hebergement
+contenu|page suivante|dlpage | n=3 | résultat à nommer | prop= | ex: E8.11-telecharger-chantiers #43 | autres:E8.11-telecharger-hebergement
+contenu|paiement virement|go | n=3 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: C8.2-fiche-client-attestation-annuelle #44
+contenu|facture fac-rrn--|go | n=3 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: C8.2-fiche-client-attestation-annuelle #47
+contenu|enregistrer le brouillon| | n=2 | résultat à nommer | prop= | ex: N8.8-nouveau-contrat #33 | autres:N8.8-nouveau-contrat-moyen-de-transport-refus
+fenetre|recevoir| | n=2 | résultat à nommer | prop= | ex: N8.9-recevoir-un-depot #42 | autres:N8.9-recevoir-un-depot-au-dela-du-prix
+fenetre|rendre| | n=2 | résultat à nommer | prop= | ex: N8.9-rendre-le-depot #41 | autres:N8.9-rendre-le-depot-lecture-seule
+fenetre|ajouter le tarif| | n=2 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond #36 | autres:N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher
+fenetre|confirmer| | n=2 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue #35
+contenu|taxe de séjour| | n=2 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-etat-a-etablir #32 | autres:N8.1-taxe-de-sejour-etat-etabli
+contenu|télécharger (pdf)| | n=2 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-etat-a-etablir #34 | autres:N8.1-taxe-de-sejour-etat-etabli
+contenu|télécharger (tableur)| | n=2 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-etat-a-etablir #35 | autres:N8.1-taxe-de-sejour-etat-etabli
+fenetre|noter le reversement| | n=2 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-noter-le-reversement #42 | autres:N8.1-taxe-de-sejour-noter-le-reversement-en-retard
+fenetre|noter la réception| | n=2 | résultat à nommer | prop= | ex: N8.4-chantier-noter-la-reception #43 | autres:N8.4-chantier-noter-la-reception-avec-reserves
+contenu|émettre la situation| | n=2 | résultat à nommer | prop= | ex: N8.5-nouvelle-situation #36 | autres:N8.5-situation-en-autoliquidation
+fenetre|enregistrer l’encaissement| | n=2 | résultat à nommer | prop= | ex: N8.6-encaisser-la-retenue #40 | autres:N8.6-encaisser-la-retenue-consignataire
+fenetre|facturer le séjour| | n=2 | résultat à nommer | prop= | ex: N8.11-facturer-le-sejour #40 | autres:N8.11-facturer-le-sejour-en-facture
+fenetre|reprendre| | n=2 | résultat à nommer | prop= | ex: N8.12-table-modifiee #41 | autres:N8.12-tables
+fenetre|encaisser| | n=2 | résultat à nommer | prop= | ex: N8.12-table-modifiee #43 | autres:N8.12-tables
+menu|HP H. Perrin Responsable de l’établissement Lyon · Presqu’îl|caisse | n=2 | menu : plusieurs pages de la partie pour ce compte (états) | prop= | ex: E8.3-facture-restauration #8 | autres:E8.9-clotures-restauration
+contenu|fac-rrn--|go | n=2 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: C8.2-fiche-client-attestation-annuelle #65 | autres:E8.10-tableau-de-bord-chantiers
+contenu|devis dev-rrn--|go | n=2 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: C8.2-fiche-client-attestation-annuelle #46
+contenu|confirmer| | n=1 | résultat à nommer | prop= | ex: N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer #34
+fenetre|créer le devis d’avenant| | n=1 | résultat à nommer | prop= | ex: N8.4-chantier-ajouter-un-avenant #43
+contenu|réserves levées| | n=1 | résultat à nommer | prop= | ex: N8.4-chantier-receptionne #36
+fenetre|noter l’opposition| | n=1 | résultat à nommer | prop= | ex: N8.4-chantier-noter-une-opposition #41
+contenu|lever l’opposition| | n=1 | résultat à nommer | prop= | ex: N8.4-chantier-sous-opposition #35
+contenu|émettre la facture de solde| | n=1 | résultat à nommer | prop= | ex: N8.5-facture-de-solde #36
+fenetre|déposer l’attestation| | n=1 | résultat à nommer | prop= | ex: N8.10-deposer-une-attestation #30
+fenetre|enregistrer| | n=1 | résultat à nommer | prop= | ex: N8.10-etablissements-couverts #30
+fenetre|ouvrir le séjour| | n=1 | résultat à nommer | prop= | ex: N8.11-ouvrir-un-sejour #38
+fenetre|ajouter à la note| | n=1 | résultat à nommer | prop= | ex: N8.11-ajouter-a-la-note #40
+fenetre|annuler la ligne| | n=1 | résultat à nommer | prop= | ex: N8.11-annuler-une-ligne #40
+contenu|voir le ticket| | n=1 | résultat à nommer | prop= | ex: N8.11-sejour-facture #34
+contenu|imprimer la note| | n=1 | résultat à nommer | prop= | ex: N8.11-sejour-facture #35
+fenetre|ouvrir la table| | n=1 | résultat à nommer | prop= | ex: N8.12-nouvelle-table #42
+contenu|tables ()| | n=1 | résultat à nommer | prop= | ex: E8.1-caisse-restauration-tables #32
+contenu|mettre sur la chambre| | n=1 | résultat à nommer | prop= | ex: E8.1-caisse-hebergement-nuitee #44
+fenetre|mettre sur la chambre| | n=1 | résultat à nommer | prop= | ex: E8.1-caisse-hebergement-mettre-sur-la-chambre #45
+contenu|recevoir un dépôt| | n=1 | résultat à nommer | prop= | ex: E8.1-caisse-location-depots #33
+contenu|rendre un dépôt| | n=1 | résultat à nommer | prop= | ex: E8.1-caisse-location-depots #34
+contenu|restaurant d’entreprise les quatre vents|pvclpick | n=1 | résultat à nommer | prop= | ex: E8.3-facture-restauration #33
+contenu|signaler un départ sans paiement| | n=1 | résultat à nommer | prop= | ex: E8.4-fiche-facture-sejour #35
+contenu|contre-passer|pacp | n=1 | résultat à nommer | prop= | ex: E8.4-fiche-ticket-sejour #38
+contenu|ouvrir la page des attestations| | n=1 | résultat à nommer | prop= | ex: E8.7-identite-attestations #28
+contenu|fermer ma caisse|relfermer | n=1 | résultat à nommer | prop= | ex: E8.9-releves-location #33
+contenu|fermer la caisse d’un vendeur|relfermerv | n=1 | résultat à nommer | prop= | ex: E8.9-releves-location #34
+contenu|voir les retenues| | n=1 | résultat à nommer | prop= | ex: E8.10-tableau-de-bord-chantiers #64
+contenu|fac-vgo--|go | n=1 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-hebergement #65
+contenu|fac-lor--|go | n=1 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: E8.10-tableau-de-bord-location #62
+contenu|m. hamon|pvclpick | n=1 | résultat à nommer | prop= | ex: C8.2-facture-moins-de-1000-euros #36
+contenu|mme dubreuil|pvclpick | n=1 | résultat à nommer | prop= | ex: C8.2-facture-travaux-d-urgence #36
+contenu|nouvelle facture|clvente | n=1 | résultat à nommer | prop= | ex: C8.2-fiche-client-attestation-annuelle #36
+contenu|nouveau devis|clvente | n=1 | résultat à nommer | prop= | ex: C8.2-fiche-client-attestation-annuelle #37
+contenu|modifier|go | n=1 | route d'écran sans page exacte (objet précis ou état non des | prop= | ex: C8.2-fiche-client-attestation-annuelle #38
+contenu|⋯|clmenu2 | n=1 | résultat à nommer | prop= | ex: C8.2-fiche-client-attestation-annuelle #39

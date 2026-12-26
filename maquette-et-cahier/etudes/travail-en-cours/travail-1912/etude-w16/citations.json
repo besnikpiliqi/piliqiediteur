@@ -1,0 +1,168 @@
+{
+  "citees": {
+    "abonnements-formules.md:36": "l'établissement compris se fixe chaque jour : c'est le siège",
+    "achats-et-stock.md:83": "donne en PDF et en Excel, à la date choisie (la fin du dernier exercice proposée, jamais une date à venir)",
+    "cabinet-hors-des-etablissements.md:22": "Ni le cabinet lié ni l'expert-comptable déclaré ne voient les chiffres clés ni les graphiques du tableau de bord de leur client",
+    "cabinets.md:24": "un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs)",
+    "cabinets.md:30": "une liste d'étapes (saisir le code du courrier, faire vérifier l'inscription à l'Ordre, créer ses membres et déclarer ses experts-comptables, inviter ses clients, composer l'équipe de chaque dossier)",
+    "cabinets.md:40": "Accueil : un seul pour tout compte du cabinet",
+    "cabinets.md:43": "seul son propriétaire voit les invitations et les demandes",
+    "cabinets.md:44": "Il invite depuis le dossier du client, uniquement par son SIREN",
+    "cabinets.md:45": "Une invitation ou une demande sans réponse expire 7 × 24 heures après son envoi",
+    "cabinets.md:46": "Une invitation que PILIQI rend caduque se montre au cabinet « Close », sans la raison",
+    "cabinets.md:96": "Au plus 50 invitations et demandes de lien par cabinet sur les 24 heures glissantes",
+    "caisse-et-clotures.md:19": "Les titres-restaurant et les chèques-vacances sont des modes de paiement de tout établissement",
+    "caisse-et-clotures.md:21": "PILIQI ne contrôle pas les produits payés en titres-restaurant",
+    "caisse-et-clotures.md:120": "Registre signé",
+    "charges-et-tva.md:32": [
+      "« Location d'un véhicule de tourisme » `6135`, « Entretien et réparations » `615`, « Entretien d'un véhicule de tourisme » `6155`",
+      "« Indemnités kilométriques » `6251`",
+      "ce dernier ne se choisissant qu'au dépôt d'un trajet"
+    ],
+    "comptabilite-cloture-banque-et-tresorerie.md:30": "l'écriture du stock et les dotations proposées se valident ou se corrigent, jamais « Sans objet »",
+    "comptabilite-cloture-banque-et-tresorerie.md:31": [
+      "datée du dernier jour de l'exercice",
+      "elle ne s'extourne jamais, la clôture suivante l'annulant comme stock initial"
+    ],
+    "comptabilite-cloture-banque-et-tresorerie.md:33": "les charges et produits constatés d'avance et les provisions se saisissent en écritures d'inventaire, PILIQI n'en calculant aucun",
+    "comptabilite.md:17": "« Tenue par mon cabinet », seulement quand le lien ouvre au cabinet tous les établissements",
+    "comptabilite.md:62": "`4684` « Remboursements aux clients à rapprocher » par chèque ou par virement",
+    "comptabilite.md:68": "`4684` « Remboursements aux clients à rapprocher »",
+    "comptes-et-equipe.md:51": "Il n'a jamais les droits de la société (identité et réglages fiscaux",
+    "connexion-et-securite.md:33": "obligatoire pour le propriétaire, pour tout administrateur et pour tout compte d'un cabinet",
+    "connexion-et-securite.md:34": "Le propriétaire et l'administrateur la mettent en service à leur première connexion",
+    "connexion-et-securite.md:45": "« Ce geste demande la double authentification : activez-la. »",
+    "declaration-de-tva.md:36": "le chef de mission le relance à la main, une fois par jour au plus et par CA3, ce qui renvoie au propriétaire le même avis, par la cloche et par un e-mail sans contenu ; aucune relance ne part d'elle-même",
+    "demonstration.md:17": "La démonstration de PILIQI est sa maquette, pour toujours",
+    "demonstration.md:18": "elle remplace le site de démonstration (copies, bases modèles, lien de chaque société",
+    "documents-de-vente.md:32": [
+      "« RP » : reçus de paiement",
+      "« RAC » : reçus d'acompte",
+      "« ACC » : acceptations en ligne"
+    ],
+    "documents-de-vente.md:34": "« TK-MTR-2027-000123 »",
+    "documents-de-vente.md:110": "un reçu d'acompte numéroté à un particulier",
+    "documents-de-vente.md:111": "le reçu d'acompte a sa série « RAC »",
+    "echanges-cabinet-client.md:28": "il quitte les listes et les nombres du comptable, reste dans « Vos dépôts » de la société",
+    "ecrans.md:17": "Les écrans venus avec la maquette unique ne se touchent pas",
+    "ecrans.md:43": [
+      "une page publique par geste, rangée comme les menus",
+      "elle ne montre ni droits ni rôles"
+    ],
+    "ecrans.md:65": "chaque état a une couleur et un mot",
+    "emails-audit-fichiers.md:77": "les éditions et les listes s'exportent en CSV et en XLSX",
+    "equipe-du-cabinet.md:43": "chacun saisit son temps passé, que le signataire et le chef de mission lisent pour leur dossier",
+    "equipe-du-cabinet.md:60": "Créer un dossier ne lit jamais les sociétés inscrites",
+    "equipe-du-cabinet.md:61": "Un dossier est non lié, en invitation, lié ou au lien terminé",
+    "equipe-du-cabinet.md:63": "Chaque dossier porte un établissement de facturation du cabinet",
+    "facture-electronique.md:45": [
+      "ouvre une fenêtre qui demande le type de la charge, sans lequel elle ne se crée pas",
+      "« Abonnements et logiciels » pour une facture de PILIQI ; sinon le type de la dernière charge validée du même fournisseur",
+      "porte son jeton, et la facture reçue passe à « Importée en charge »"
+    ],
+    "facture-electronique.md:50": [
+      "en charge « à valider » de « Toute la société »",
+      "le geste porte son jeton et la facture passe à « Importée en charge »"
+    ],
+    "isolation-cabinets.md:75": "un compte de paiement des impôts ne se modifie jamais : un changement crée un nouveau compte",
+    "nouveau-piliqi.md:35": "Menus des images de la maquette",
+    "organisation-du-travail.md:20": "tout le reste : Sonnet 5.5, high",
+    "nouveau-piliqi.md:36": "le zéro erreur vaut pour le code, pas pour la maquette",
+    "paiements-et-avoirs.md:14": "le montant d'un paiement est égal au total imputé",
+    "paiements-et-avoirs.md:16": "Une vente se règle en un ou plusieurs modes",
+    "paiements-et-avoirs.md:17": "Les titres-restaurant et les chèques-vacances sont des modes de tout établissement",
+    "paiements-et-avoirs.md:19": "leur somme ne dépasse jamais le restant dû",
+    "paiements-et-avoirs.md:21": "Un paiement a une date de réception, au plus tard le jour de sa saisie",
+    "paiements-et-avoirs.md:22": "Date de réception de chaque mode",
+    "paiements-et-avoirs.md:26": "Une vente dont le TTC dépasse 1 000,00 € ne se paie pas en espèces",
+    "paiements-et-avoirs.md:27": "Le plafond passe à 10 000,00 €",
+    "paiements-et-avoirs.md:28": "Les deux plafonds sont des paramètres datés",
+    "paiements-et-avoirs.md:29": "Les espèces restent toujours un moyen accepté",
+    "paiements-et-avoirs.md:43": "Paiement reçu avant tout document de sa vente",
+    "paiements-et-avoirs.md:53": "Un paiement erroné se corrige par une contre-passation",
+    "paiements-et-avoirs.md:55": "Une contre-passation saisie par un compte porte un motif",
+    "paiements-et-avoirs.md:56": "Sa date est celle du rejet",
+    "societe-et-etablissements.md:96": "l'écran disant « établissement principal », jamais « siège » : il ne change ni le siège lu au répertoire Sirene, ni le territoire du siège",
+    "tva-exigible-et-regimes.md:74": "jamais le mot de passe à sa place : seuls le propriétaire et l'administrateur, qui ont la double authentification obligatoire, enregistrent ces réglages"
+  },
+  "perimees": {
+    "cabinets.md:24": {
+      "dit": "Établissement et honoraires",
+      "se_lit": [
+        "cabinet-hors-des-etablissements.md:22"
+      ]
+    },
+    "cabinets.md:70": {
+      "dit": "À toute fin d'un lien décidée du côté du client",
+      "se_lit": [
+        "cabinets.md:43",
+        "cabinets.md:44",
+        "cabinets.md:45",
+        "cabinets.md:46",
+        "cabinets.md:96"
+      ]
+    },
+    "cabinets.md:71": {
+      "dit": "Aucun geste de PILIQI ne lie un accès, une remise, une copie ni la fin d'un lien au paiement des honoraires",
+      "se_lit": [
+        "cabinets.md:43",
+        "cabinets.md:44",
+        "cabinets.md:45",
+        "cabinets.md:46",
+        "cabinets.md:96"
+      ]
+    },
+    "cabinets.md:72": {
+      "dit": "les téléchargements prêts qu'ils servaient deviennent « Expiré »",
+      "se_lit": [
+        "cabinets.md:43",
+        "cabinets.md:44",
+        "cabinets.md:45",
+        "cabinets.md:46",
+        "cabinets.md:96"
+      ]
+    },
+    "comptabilite.md:16": {
+      "dit": "« Tenue dans PILIQI », par défaut",
+      "se_lit": [
+        "comptabilite.md:17"
+      ]
+    },
+    "equipe-du-cabinet.md:41": {
+      "dit": "gestionnaire de paie : la paie, la DSN et les données des salariés du dossier",
+      "se_lit": [
+        "equipe-du-cabinet.md:43"
+      ]
+    },
+    "equipe-du-cabinet.md:56": {
+      "dit": "Un membre du cabinet suspendu garde ses rôles",
+      "se_lit": [
+        "equipe-du-cabinet.md:60"
+      ]
+    },
+    "equipe-du-cabinet.md:57": {
+      "dit": "Avant de valider le retrait, le propriétaire voit les dossiers",
+      "se_lit": [
+        "equipe-du-cabinet.md:61"
+      ]
+    },
+    "equipe-du-cabinet.md:59": {
+      "dit": "Dossiers du cabinet : un cabinet tient ses dossiers par SIREN",
+      "se_lit": [
+        "equipe-du-cabinet.md:63"
+      ]
+    },
+    "nouveau-piliqi.md:34": {
+      "dit": "Ordre de priorité",
+      "se_lit": [
+        "nouveau-piliqi.md:35"
+      ]
+    },
+    "tableau-de-bord.md:31": {
+      "dit": "le stock à surveiller",
+      "se_lit": [
+        "cabinets.md:40"
+      ]
+    }
+  }
+}

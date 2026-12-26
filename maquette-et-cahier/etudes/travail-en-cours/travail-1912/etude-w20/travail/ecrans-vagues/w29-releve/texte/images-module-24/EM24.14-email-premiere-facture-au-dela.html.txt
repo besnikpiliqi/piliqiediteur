@@ -1,0 +1,13 @@
+E-mail : première facture au-delà
+Annotation de maquette · ne se code pas
+Nouvel écran · e-mail du 27/11/2027 à S. Renaud : première facture au-delà ; état “rempli”
+Ajout · nouvel écran : e-mail du 27/11/2027 à S. Renaud : première facture au-delà ; état « rempli » (abonnements-formules.md l. 33 ; QM172)
+Ajout · bouton « Prendre plus de factures » (abonnements-formules.md l. 33 ; QM172)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+E-mail envoyé le 27/11/2027 au propriétaire
+De : PILIQI <[adresse masquée]> À : S. Renaud <[adresse masquée]> Objet : votre première facture au-delà de 20 ce mois-ci
+Bonjour S. Renaud,
+Vos factures ce mois-ci : 21 sur 20 au 27/11/2027.
+Elle part, comme les suivantes : chacune coûte 0,30 € HT, sur une facture du 01/12/2027.
+Voir mon abonnement Prendre plus de factures
+Cet e-mail est envoyé par PILIQI aux comptes de la société qui lisent son abonnement ; il ne contient aucun lien de suivi.

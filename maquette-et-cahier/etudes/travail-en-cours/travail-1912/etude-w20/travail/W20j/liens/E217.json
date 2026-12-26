@@ -1,0 +1,42 @@
+[
+ {
+  "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+  "libelle": "Enregistrer le changement",
+  "cible": "24:N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres"
+ },
+ {
+  "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+  "libelle": "Simple 13 € HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+  "libelle": "Essentielle 25 € HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+  "libelle": "Étendue 45 € HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+  "libelle": "Complète 79 € HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-fenetre-changer-votre-formule-vos-options-cabine",
+  "libelle": "Code de votre application d’authentification",
+  "cible": "affichage"
+ }
+]

@@ -1,0 +1,26 @@
+1. fichiers.json : 188 ; différents de l’état publié : 45 ; a-publier-v21.json : 45 ; identiques : True
+   dans la liste seulement : [] ; changés hors de la liste : []
+   fichiers de publie-tout hors de fichiers.json : ['essai.html', 'fichiers.json', 'page.html'] ; suivis par l’état publié : []
+   donnees/21.json dans a-publier : True
+   donnees/22.json dans a-publier : True
+2. assemblage : du 1798072344.4371724 au 1798072670.8859441
+   sources des sources.json : 3676 ; plus récentes que l’assemblage : 0 []
+   galeries : 35 ; plus récentes : []
+   moteur/*.py : 14 ; plus récents : []
+   moteur/parties/*/sortie/*.html : 3712 ; plus récentes : 3605
+   _reliure.json plus récent : False
+3. page.html : correction du voile présente : True ; ancienne forme sans « return true » : False
+3. essai.html : correction du voile présente : True ; ancienne forme sans « return true » : False
+   assembler.py porte la correction : True
+   servi 21:F21.1-077-livre-de-police-completer-la-piece-d-identite : onglet ['Livre de police']
+   servi 21:F21.1-206-livre-de-police-completer-la-piece-d-identite : onglet ['Livre de police']
+   servi 21:N21.1-cloture-livre-police-etablissement : onglet ['Livre de police']
+   servi 22:F21b.3-livre-de-police-phrase-du-cabinet : onglet ['Livre de police']
+   servi 22:N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph : onglet ['Livre de police']
+   servi 22:N21b.3-cloture-livre-police-etablissement-confirmation : onglet ['Livre de police']
+   servi 22:N21b.3-cloture-livre-police-etablissement-confirmation-apres : onglet ['Livre de police']
+   servi 22:F21b.4-stock-et-occasions-phrase-du-cabinet : onglet ['Livre de police']
+4. tour 4 : 8 pages ; servies et égales : 8 ; écarts : 0 [] ; non servies : 0 []
+4. tour 3 : 39 pages ; servies et égales : 37 ; écarts : 0 [] ; non servies : 2 ['images-module-14/E14.2-tva-credit-a-verifier.html', 'images-module-14/E14.2-noter-une-ca3.html']
+4. tour 2 : 80 pages ; servies et égales : 57 ; écarts : 0 [] ; non servies : 23 ['images-module-13/R13.1-accueil-proprietaire.html', 'images-module-14/E14.2-noter-une-ca3.html', 'images-module-14/E14.2-tva-credit-a-verifier.html', 'images-module-15/R15.2-a-faire-du-cabinet.html', 'images-module-17/F17.4-E14.2-noter-une-ca3.html']
+5. onglets « Livre de police » servis : 43 (éléments qui commencent ainsi : 43) ; avec un nombre : 0

@@ -1,0 +1,40 @@
+Opposition faite par le cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Opposition : opposée, vue par Claire D. : l'écran après « Je m'oppose » : la récupération de l'accès du propriétaire du cabinet est arrêtée, avec la date de l'opposition (administration-de-l-editeur.md l. 50).
+Ajout · une opposition arrête la procédure ; l'écran ne dit ni le nom du demandeur ni ses pièces (administration-de-l-editeur.md l. 50).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+S'opposer à une récupération de l'accès du propriétaire
+Cabinet Exemple · propriétaire et administrateurs du cabinet
+Opposition
+Opposée
+Vous avez fait opposition le 03/12/2027. La procédure est arrêtée.

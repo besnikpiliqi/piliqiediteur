@@ -1,0 +1,3 @@
+site-public/mentions-legales : 0 problème(s) ; 1 avis ; règles au commit : 84734c3d ; taille assemblée : 4112 (cible 34500, limite 40000)
+citations : id 4
+AVIS	[C03] paths du fichier remplacés par ceux du découpage

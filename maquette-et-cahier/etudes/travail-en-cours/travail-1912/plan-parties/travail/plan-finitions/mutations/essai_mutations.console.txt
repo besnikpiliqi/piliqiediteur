@@ -1,0 +1,97 @@
+46 altération(s) trouvée(s) sur 46, chacune par son contrôle, code de sortie 1
+départ (copie du témoin sans accents graves, sans altération) : code de sortie 0, 2 partie(s) ; 0 problème(s) ; 3 avis ; porte seule, rien d’assemblé
+trouvé	C01	marque des règles absente	code de sortie 1	1 problème(s)
+		PROBLÈME	[C01] la marque <!-- RÈGLES --> doit paraître une fois dans la section 2 (trouvée 0)
+trouvé	C02	ligne de règle de la partie non rangée	code de sortie 1	1 problème(s)
+		PROBLÈME	[C02] ligne de la partie non placée : connexion-et-securite.md:78
+trouvé	C03	« À lire aussi » nomme un commun que la partie ne suit pas	code de sortie 1	1 problème(s)
+		PROBLÈME	[C03] « À lire aussi » nomme commun/stock, que la partie ne suit pas (decoupage, « communs »)
+trouvé	C05	annexe non nommée dans le fichier principal	code de sortie 1	1 problème(s)
+		PROBLÈME	[C05] l’annexe postes-reconnus.donnees-2.md n’est pas nommée dans le fichier principal
+trouvé	C06	fiche sans sa ligne « Modèle »	code de sortie 1	1 problème(s)
+		PROBLÈME	[C06] fiche de postes_reconnus sans sa ligne « Modèle : `Nom` »
+trouvé	C07	.noms.tsv sans lot	code de sortie 1	1 problème(s)
+		PROBLÈME	[C07] .noms.tsv : 1 nom(s) sans lot : LienDeLaDemonstration
+trouvé	C07	.noms.tsv différent de « Noms partagés »	code de sortie 1	1 problème(s)
+		PROBLÈME	[C07] .noms.tsv différent de « Noms partagés » : en plus dans le .noms.tsv : AutreNom
+trouvé	C08	signature différente de celle fixée	code de sortie 1	1 problème(s)
+		PROBLÈME	[C08] LienDeLaDemonstration : signature différente de celle que fixe site-public/demonstration au registre, sans « Demande de changement » en section 9
+trouvé	C09	sous-titre de section 4 absent	code de sortie 1	1 problème(s)
+		PROBLÈME	[C09] section 4 : sous-titre « ### Champs des écrans » absent
+trouvé	C10	commit des règles non noté	code de sortie 1	1 problème(s)
+		PROBLÈME	[C10] commit des règles non noté (ligne « Règles au commit : `<sha>`. » sous le titre)
+trouvé	C11	identifiant entre accents graves	code de sortie 1	1 problème(s)
+		PROBLÈME	[C11] 1 citation(s) de forme refusée, identifiant entre accents graves (`fichier.md:N`) au lieu de fichier.md:N : mentions-legales.md:29
+trouvé	C11	citation séparée `fichier.md`:N	code de sortie 1	1 problème(s)
+		PROBLÈME	[C11] 1 citation(s) de forme refusée, fichier et ligne séparés (`fichier.md`:N) au lieu de fichier.md:N : mentions-legales.md:29
+trouvé	C11	citation abrégée :N	code de sortie 1	1 problème(s)
+		PROBLÈME	[C11] 1 citation(s) de forme refusée, ligne sans son fichier (:N) au lieu de fichier.md:N : mentions-legales.md:29
+trouvé	C11	plage de lignes	code de sortie 1	1 problème(s)
+		PROBLÈME	[C11] 1 citation(s) de forme refusée, plage (N–M) au lieu de deux identifiants fichier.md:N à fichier.md:M : mentions-legales.md:29
+trouvé	C11	fichier du cahier sans cahier/2/	code de sortie 1	1 problème(s)
+		PROBLÈME	[C11] 1 citation(s) de forme refusée, fichier inconnu, ou fichier du cahier sans cahier/2/ : users.md:20 (mentions-legales.md:29)
+trouvé	C11	fichier de règles inconnu	code de sortie 1	1 problème(s)
+		PROBLÈME	[C11] 1 citation(s) de forme refusée, fichier inconnu, ou fichier du cahier sans cahier/2/ : regles-inventees.md:3 (mentions-legales.md:29)
+trouvé	C11	fichier inconnu de cahier/2	code de sortie 1	1 problème(s)
+		PROBLÈME	[C11] 1 citation(s) de forme refusée, fichier inconnu, ou fichier du cahier sans cahier/2/ : cahier/2/inventee.md:3 (mentions-legales.md:29)
+trouvé	C11	plage dans un commentaire SQL d’un bloc de code	code de sortie 1	1 problème(s)
+		PROBLÈME	[C11] 1 citation(s) de forme refusée, plage (N–M) au lieu de deux identifiants fichier.md:N à fichier.md:M : postes-reconnus.donnees.md:6
+trouvé	C12	citation d’une ligne vide	code de sortie 1	1 problème(s)
+		PROBLÈME	[C12] citation vers une ligne vide ou inexistante : isolation-et-lectures.md:20 (mentions-legales.md:29)
+trouvé	C13	commit ancien : règle citée changée depuis	code de sortie 1	1 problème(s)
+		PROBLÈME	[C13] 1 règle(s) citée(s) changée(s) ou retirée(s) depuis 3ca2e9b3, à relire : comptes-et-equipe.md:33
+trouvé	C14	« Tables écrites » en liste	code de sortie 1	2 problème(s)
+		PROBLÈME	[C14] mentions-legales.md : « Tables écrites » en liste à puces au lieu du tableau « Table | Partie propriétaire | Action appelée | Étapes »
+trouvé	C14	colonne « Étapes » remplacée par « Geste »	code de sortie 1	1 problème(s)
+		PROBLÈME	[C14] postes-reconnus.md : tableau « Tables écrites » de colonnes « Table | Partie propriétaire | Action appelée | Geste » au lieu de « Table | Partie propriétaire | Action appelée | Étapes »
+trouvé	C15	table écrite dite à une autre partie que la sienne	code de sortie 1	1 problème(s)
+		PROBLÈME	[C15] postes-reconnus.md : journal_audit dite à societe/comptes, à commun/emails-audit-et-fichiers au découpage
+trouvé	C15	table écrite par une action d’une autre partie que la sienne	code de sortie 1	2 problème(s)
+		PROBLÈME	[C15] postes-reconnus.md : sessions (à acces/connexion) écrite par PosteReconnuDuTemoin, action de etablissement/postes-reconnus : le propriétaire d’une action d’écriture est celui de la table
+trouvé	C16	action d’écriture sans étape numérotée	code de sortie 1	1 problème(s)
+		PROBLÈME	[C16] postes-reconnus.md : aucune étape numérotée n’appelle FermerLesSessionsDuPoste (sessions)
+trouvé	C16	garde sans étape numérotée	code de sortie 1	1 problème(s)
+		PROBLÈME	[C16] garde GardeEquipeQuiSeGere sans étape numérotée qui l’appelle
+trouvé	C16	garde sans test de concurrence	code de sortie 1	1 problème(s)
+		PROBLÈME	[C16] garde GardeEquipeQuiSeGere sans test de concurrence qui la nomme
+trouvé	C17	table de niveau « Cabinet » écrite hors du cabinet	code de sortie 1	2 problème(s)
+		PROBLÈME	[C17] postes-reconnus.md : ecritures, table de niveau « Cabinet (société du cabinet) », écrite depuis une partie hors du cabinet (tables-de-la-base.md:39 ; seule exception, la ligne du cabinet que le client écrit, tables-de-la-base.md:53)
+trouvé	C18	lot plus tardif dit « déjà là » (L88 après L110 dans cahier/5 § 3.1, avant par son numéro)	code de sortie 1	1 problème(s)
+		PROBLÈME	[C18] section 8 : LienDeLaDemonstration arrive avec L88, après L110, sans « arrive avec L88 … ; d'ici là … »
+trouvé	C18	lot de la partie absent	code de sortie 1	1 problème(s)
+		PROBLÈME	[C18] section 8 : ligne « Lot de la partie : Lxx » absente (« Lot de la partie : aucun » pour une partie à qui le découpage ne donne aucun lot)
+trouvé	C19	variante de rôle P+	code de sortie 1	2 problème(s)
+		PROBLÈME	[C19] mentions-legales.md : tableau des droits « Geste » : colonne(s) hors de la liste fermée des rôles (P, A, R, V, O, M, SG, CM, CC, AST, CO, GP, JU, EC, OP, AE, VI) : P+
+		PROBLÈME	[C19] 1 variante(s) de rôle du type P+ ou P− : la condition va dans la cellule
+trouvé	C19	rôle hors de la liste fermée	code de sortie 1	1 problème(s)
+		PROBLÈME	[C19] postes-reconnus.md : tableau des droits « Geste » : colonne(s) hors de la liste fermée des rôles (P, A, R, V, O, M, SG, CM, CC, AST, CO, GP, JU, EC, OP, AE, VI) : Adm
+trouvé	C20	liste à compteurs sans CompteursDesListes	code de sortie 1	1 problème(s)
+		PROBLÈME	[C20] contrat commun CompteursDesListes (de ?) non pris dans « Noms partagés » : liste à compteurs (« compteur » ou « tuile » : 1 fois)
+trouvé	C21	point de section 9 sans recommandation	code de sortie 1	1 problème(s)
+		PROBLÈME	[C21] section 9 : 1 point(s) sans « Recommandation : » : 1
+trouvé	C22	terme retiré des règles	code de sortie 1	1 problème(s)
+		PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles (comptes-et-equipe.md:33 : le propriétaire a d'office les autorisations de vente dans chaque établissement de sa société, sans case), écrit 1 fois : mentions-legales.md:11
+trouvé	C23	décision annoncée sans point en section 9	code de sortie 1	1 problème(s)
+		PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'é) : la partie en parle (1 fois) sans point « Décision annoncée
+trouvé	C23	point de section 9 sur un autre effet de la même décision	code de sortie 1	1 problème(s)
+		PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'é) : la partie en parle (1 fois) sans point « Décision annoncée
+trouvé	C24	conventions de la base réécrites	code de sortie 1	1 problème(s)
+		PROBLÈME	[C24] postes-reconnus.donnees.md : section « Règles communes aux tables » : les conventions de la base sont celles de commun/tables-de-la-base et commun/securite-de-la-base, citées, jamais réécrites
+trouvé	C24	instant sans précision	code de sortie 1	1 problème(s)
+		PROBLÈME	[C24] 1 instant(s) `timestamptz` sans leur précision dans les fiches (tables-de-la-base.md:78)
+trouvé	C25	registre des index demandés absent	code de sortie 1	1 problème(s)
+		PROBLÈME	[C25] registre des index demandés absent (donnees/index-demandes.tsv) : C25 non contrôlé ; passer la fusion (outils/fusionner_propositions.py --ecrire) avant la porte
+trouvé	C25	index demandé à la partie, absent de sa fiche (fusion puis porte)	code de sortie 1	1 problème(s)
+		fusion : CONFLIT	site-public/mentions-legales : postes_reconnus_nom_idx (nom) sur postes_reconnus, demandé à etablissement/postes-reconnus (mentions-legales.md:44) : absent de la fiche
+		PROBLÈME	[C25] postes_reconnus_nom_idx sur postes_reconnus, demandé par site-public/mentions-legales : absent de la fiche
+trouvé	C26	colonne lue absente de la fiche ou de cahier/2	code de sortie 1	1 problème(s)
+		PROBLÈME	[C26] postes-reconnus.md : users : colonne(s) lue(s) absente(s) de cahier/2/users.md : role_du_compte
+trouvé	C26	colonnes lues sans accents graves	code de sortie 1	1 problème(s)
+		PROBLÈME	[C26] postes-reconnus.md : users : colonnes lues sans accents graves (« name, role_societe, statut »)
+trouvé	C27	tests en navigateur dans une annexe .donnees	code de sortie 1	1 problème(s)
+		PROBLÈME	[C27] postes-reconnus.donnees-2.md : « Tests en navigateur » : les tests en navigateur vont dans une annexe .ecrans-N
+trouvé	C28	index de la fiche sans sa ligne dans le tableau des EXPLAIN	code de sortie 1	1 problème(s)
+		PROBLÈME	[C28] 1 index des fiches sans leur ligne remplie dans un tableau à colonne « EXPLAIN » (EXPLAIN de la lecture d’écran, ou « clé : … », « lecture de la nuit : … ») : postes_reconnus_etablissement_idx
+trouvé	C28	index de la fiche avec une case EXPLAIN vide	code de sortie 1	1 problème(s)
+		PROBLÈME	[C28] 1 index des fiches sans leur ligne remplie dans un tableau à colonne « EXPLAIN » (EXPLAIN de la lecture d’écran, ou « clé : … », « lecture de la nuit : … ») : postes_reconnus_etablissement_idx
+fin (copie remise à l’état de départ) : code de sortie 0, 2 partie(s) ; 0 problème(s) ; 3 avis ; porte seule, rien d’assemblé

@@ -1,0 +1,90 @@
+Règle d'affectation · enregistrée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Règle d'affectation · enregistrée : la liste des règles du cabinet après « Enregistrer la règle », avec le message « Règle enregistrée. » (methodes-du-cabinet.md l. 18 et l. 20).
+Ajout · chaque changement crée une version datée, en ajout seul (methodes-du-cabinet.md l. 18).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Une règle propose un compte pour une opération bancaire sans document de PILIQI ; elle ne crée rien et ne propose jamais de TVA. Les règles d'un dossier, réglées par son chef de mission et son signataire, passent avant celles du cabinet.
+Règle enregistrée.
+Nouvelle règle
+Règles du cabinet
+Rang Nom Sens Le libellé contient Montant Compte proposé État Gestes
+1
+Frais bancaires
+Débit
+FRAIS
+entre 1,00 € et 60,00 €
+627000 Services bancaires
+Active
+Descendre Changer Désactiver
+2
+URSSAF
+Débit
+URSSAF
+—
+431000 Sécurité sociale
+Active
+Monter Descendre Changer Désactiver
+3
+DGFIP TVA
+Débit
+DGFIP · TVA
+—
+445510 TVA à décaisser
+Active
+Monter Changer Désactiver
+Règles des dossiers
+En lecture : chaque dossier règle les siennes, qui passent avant celles du cabinet.
+0427 SAS Atelier Morel · chef de mission : Paul R.
+Rang Nom Sens Le libellé contient Montant Compte proposé État
+1
+Loyer SCI Les Charpentiers
+Débit
+SCI LES CHARPENTIERS
+—
+613200 Loyers immobiliers
+Active
+2
+Abonnement téléphone
+Débit
+ORANGE
+—
+626000 Frais postaux et de télécommunications
+Active

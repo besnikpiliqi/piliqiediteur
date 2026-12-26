@@ -1,0 +1,657 @@
+source	entree	fichier	ligne	point_ou_raison	lot
+releve-regles	A1	.claude/rules/abonnements-formules.md	19	af19	1
+releve-regles	A2	.claude/rules/abonnements-formules.md	20	af20	1
+releve-regles	A3	.claude/rules/abonnements-formules.md	26	af26	1
+releve-regles	A4	.claude/rules/abonnements-formules.md	44	af44	1
+releve-regles	A5	.claude/rules/abonnements-formules.md	54	af54	1
+releve-regles	A6	.claude/rules/abonnements-formules.md	55	af55	1
+releve-regles	A7	.claude/rules/activites-et-limites.md	42	al42	1
+releve-regles	A8	.claude/rules/integrations-et-paiement-en-ligne.md	34	in34	1
+releve-regles	A9	.claude/rules/integrations-et-paiement-en-ligne.md	16	in16	1
+releve-regles	A10	.claude/rules/integrations-et-paiement-en-ligne.md	18	in18	1
+releve-regles	A11	.claude/rules/integrations-et-paiement-en-ligne.md	20	in20	1
+releve-regles	A12	.claude/rules/integrations-et-paiement-en-ligne.md	21	in21	1
+releve-regles	A13	.claude/rules/integrations-et-paiement-en-ligne.md	24	in24	1
+releve-regles	A14	.claude/rules/integrations-et-paiement-en-ligne.md	48	in48	1
+releve-regles	A15	.claude/rules/paiements-et-avoirs.md	34	pa34	1
+releve-regles	A16	.claude/rules/paiements-et-avoirs.md	38	pa38	1
+releve-regles	A17	.claude/rules/abonnements.md	45	ab45	1
+releve-regles	A18	.claude/rules/abonnements.md	51	ab51	1
+releve-regles	A19	.claude/rules/abonnements.md	91	ab91	1
+releve-regles	A20	.claude/rules/administration-de-l-editeur.md	46	ad46	1
+releve-regles	A21	.claude/rules/administration-de-l-editeur.md	69	ad69	1
+releve-regles	A22	.claude/rules/administration-de-l-editeur.md	73	ad73	1
+releve-regles	A23	.claude/rules/administration-de-l-editeur.md	97	ad97	1
+releve-regles	A24	.claude/rules/vitesse-et-tables-de-totaux.md	96	vt96	1
+releve-regles	A25	.claude/rules/abonnements-formules.md	27	af27	1
+releve-regles	A26	.claude/rules/abonnements-formules.md	31	af31	1
+releve-regles	A27	.claude/rules/abonnements.md	15	ab15	1
+releve-regles	A28	.claude/rules/abonnements.md	20	ab20	1
+releve-regles	A29	.claude/rules/abonnements.md	28	ab28	1
+releve-regles	A30	.claude/rules/abonnements.md	32	ab32	1
+releve-regles	A31	.claude/rules/abonnements.md	33	ab33	1
+releve-regles	A32	.claude/rules/abonnements.md	38	ab38	1
+releve-regles	A33	.claude/rules/abonnements.md	92	ab92	1
+releve-regles	A34	.claude/rules/cabinets.md	97	cb97	1
+releve-regles	A35	.claude/rules/cabinets.md	100	cb100	1
+releve-regles	A36	.claude/rules/cabinets.md	101	cb101	1
+releve-regles	A37	.claude/rules/charges-et-tva.md	12	ch12	1
+releve-regles	A38	.claude/rules/societe-et-etablissements.md	54	se54	1
+releve-regles	A39	.claude/rules/place-des-documents.md	25	pd25	1
+releve-regles	A40	.claude/feuille-de-route.md	27	fr27	1
+releve-regles	A41	.claude/rules/donnees-personnelles.md	39	dp39	1
+releve-regles	A42	.claude/rules/demonstration.md	40	de40	1
+releve-regles	A43	CLAUDE.md	68	CL68	1
+releve-regles	A44	.claude/feuille-de-route.md	26	fr26	1
+releve-regles	A45	.claude/rules/lois-a-relire.md	173	laissée : S282 reste vraie (l'argent du client va au compte de la société) ; la commission se relit à W30-7 (lois-a-relire-suite)	-
+releve-regles	B1	.claude/rules/abonnements-formules.md	30	af30	1
+releve-regles	B2	.claude/rules/abonnements-formules.md	47	af47	1
+releve-regles	B3	.claude/rules/abonnements-formules.md	48	af48	1
+releve-regles	B4	.claude/rules/abonnements-formules.md	53	af53	1
+releve-regles	B5	.claude/rules/abonnements.md	24	ab24	1
+releve-regles	B6	.claude/rules/abonnements.md	25	ab25	1
+releve-regles	B7	.claude/rules/abonnements.md	82	ab82	1
+releve-regles	B8	.claude/rules/abonnements.md	95	ab95	1
+releve-regles	B9	.claude/rules/integrations-et-paiement-en-ligne.md	12	in12	1
+releve-regles	B10	.claude/rules/integrations-et-paiement-en-ligne.md	31	in31	1
+releve-regles	B11	.claude/rules/paiements-et-avoirs.md	40	pa40	1
+releve-regles	B12	.claude/rules/abonnements.md	43	ab43	1
+releve-regles	B13	.claude/rules/abonnements.md	54	ab54	1
+releve-regles	B14	.claude/rules/abonnements.md	55	laissée : conservation des factures de PILIQI : vaut pour la facture des commissions (point ce48)	-
+releve-regles	B15	.claude/rules/abonnements.md	58	ab58	1
+releve-regles	B16	.claude/rules/charges-et-tva.md	32	ch32	1
+releve-regles	B17	.claude/rules/comptabilite-cloture-banque-et-tresorerie.md	37	cc37	1
+releve-regles	B18	.claude/rules/isolation-et-lectures.md	42	il42	1
+releve-regles	B19	.claude/rules/isolation-et-lectures.md	79	il79	1
+releve-regles	B20	.claude/rules/vitesse-et-tables-de-totaux.md	82	laissée : tête de la section ; la commission se dit l. 88 (point vt88)	-
+releve-regles	B21	.claude/rules/tables-de-la-base.md	226	tb226	1
+releve-regles	B22	.claude/rules/conservation-et-effacements.md	48	ce48	1
+releve-regles	B23	.claude/rules/conservation-et-effacements.md	52	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles	B42	.claude/rules/abonnements.md	52	ab52	1
+releve-regles	B24	.claude/rules/administration-de-l-editeur.md	18	laissée : étape 13 citée mot pour mot : « abonnements » couvre l'onglet « Commissions » ; feuille-de-route l. 28 reste, les deux ensemble	-
+releve-regles	B25	.claude/rules/tables-de-la-base.md	146	tb146	1
+releve-regles	B26	.claude/rules/isolation-et-lectures.md	81	il81	1
+releve-regles	B41	.claude/rules/administration-de-l-editeur.md	91	ad91	1
+releve-regles	B27	.claude/rules/cabinets.md	30	laissée : étapes du cabinet : rien n'y nomme un abonnement à choisir	-
+releve-regles	B28	.claude/rules/cabinets.md	35	cb35 (renvoi seul vers « Un cabinet d'expertise comptable » ; le reste de la ligne, fin du lien et départ du cabinet, au lot 2)	1
+releve-regles	B29	.claude/rules/isolation-cabinets.md	33	ic33 (écriture de la taille d'un envoi du cabinet lié dans la place du client, par la fonction de la base ; la lecture de la place reste refusée)	1
+releve-regles	B30	.claude/rules/lois-a-relire.md	203	lr203	1
+releve-regles	B31	.claude/rules/donnees-personnelles.md	50	laissée : « factures et avoirs de PILIQI » comprend les factures des commissions	-
+releve-regles	B40	.claude/rules/emails-audit-fichiers.md	49	em49	1
+releve-regles	B32	CLAUDE.md	67	CL67	1
+releve-regles	B33	CLAUDE.md	84	CL84	1
+releve-regles	B34	CLAUDE.md	88	CL88	1
+releve-regles	B35	.claude/feuille-de-route.md	28	laissée : « abonnements » couvre les commissions ; administration l. 18 la cite mot pour mot	-
+releve-regles	B36	.claude/rules/nouveau-piliqi.md	31	np31	1
+releve-regles	B37	.claude/rules/outillage.md	28	ou28	1
+releve-regles	B38	.claude/rules/lois-a-relire.md	176	laissée : S257 inchangée ; les conditions de Stripe sur la commission : W30-1 (lois-a-relire-suite)	-
+releve-regles	B39	.claude/rules/lois-a-relire.md	183	laissée : S169 inchangée ; la marge de 389 caractères est gardée pour la l. 203	-
+releve-regles	C1	.claude/rules/abonnements-formules.md	15	af15	1
+releve-regles	C2	.claude/rules/abonnements-formules.md	35	af35	1
+releve-regles	C3	.claude/rules/abonnements-formules.md	42	laissée : aucune fonction cochée d'office : le paiement par lien est au forfait, sans geste	-
+releve-regles	C4	.claude/rules/abonnements-formules.md	50	laissée : hausse en cours d'année du forfait et des fonctions ; la commission n'est ni une fonction ni payée à l'année (P6)	-
+releve-regles	C5	.claude/rules/paiements-et-avoirs.md	16	laissée : mode « Paiement en ligne » inchangé	-
+releve-regles	C6	.claude/rules/integrations-et-paiement-en-ligne.md	22	laissée : les écrans nomment Stripe : inchangé	-
+releve-regles	C7	.claude/rules/integrations-et-paiement-en-ligne.md	30	laissée : unicité des notifications ; celle de la commission est au nouveau fichier (2) et au point vt88	-
+releve-regles	C8	.claude/rules/integrations-et-paiement-en-ligne.md	42	in42	1
+releve-regles	C9	.claude/rules/integrations-et-paiement-en-ligne.md	45	in45	1
+releve-regles	C10	.claude/rules/integrations-et-paiement-en-ligne.md	47	in47	1
+releve-regles	C11	.claude/rules/integrations-et-paiement-en-ligne.md	62	laissée : la commission s'écrit dans le traitement de la notification, dans sa société et l'établissement du paiement : aucune lecture de plus	-
+releve-regles	C12	.claude/rules/integrations-et-paiement-en-ligne.md	64	in64	1
+releve-regles	C13	.claude/rules/paiements-et-avoirs.md	36	laissée : enregistrement du paiement inchangé	-
+releve-regles	C14	.claude/rules/abonnements.md	65	laissée : notification du moyen de paiement : rien de la commission	-
+releve-regles	C15	.claude/rules/abonnements.md	93	ab93	1
+releve-regles	C54	.claude/rules/integrations-et-paiement-en-ligne.md	39	in39	1
+releve-regles	C55	.claude/rules/integrations-et-paiement-en-ligne.md	52	in52	1
+releve-regles	C56	.claude/rules/integrations-et-paiement-en-ligne.md	68	laissée : le versement porte la commission parmi ses frais : mêmes lignes lues	-
+releve-regles	C16	.claude/rules/abonnements.md	44	ab44	1
+releve-regles	C17	.claude/rules/abonnements.md	48	laissée : mentions des factures de PILIQI : valent pour la facture des commissions, que le nouveau fichier renvoie ici	-
+releve-regles	C18	.claude/rules/abonnements.md	49	ab49	1
+releve-regles	C19	.claude/rules/abonnements.md	53	laissée : transmission par la plateforme de l'éditeur : vaut pour la facture des commissions	-
+releve-regles	C20	.claude/rules/abonnements.md	94	ab94	1
+releve-regles	C21	.claude/rules/abonnements.md	96	ab96	1
+releve-regles	C22	.claude/rules/abonnements.md	37	ab37	1
+releve-regles	C23	.claude/rules/charges-et-tva.md	21	ch21	1
+releve-regles	C24	.claude/rules/facture-electronique.md	50	ajout à la fusion : type « Frais bancaires » proposé pour la facture des commissions, comme ab54 et ch32 (le relevé disait « rien, sauf le type proposé »)	1
+releve-regles	C25	.claude/rules/societe-et-etablissements.md	93	se93	1
+releve-regles	C26	.claude/rules/vitesse-et-tables-de-totaux.md	89	vt89	1
+releve-regles	C58	.claude/rules/abonnements.md	50	ab50	1
+releve-regles	C59	.claude/rules/abonnements.md	60	laissée : aucune facture des commissions n'est prélevée : nouveau fichier (3) et point ab49	-
+releve-regles	C60	.claude/rules/abonnements.md	61	laissée : paiement de l'abonnement ; la facture des commissions naît payée (nouveau fichier (4))	-
+releve-regles	C62	.claude/rules/abonnements.md	68	ab68	1
+releve-regles	C27	.claude/rules/administration-de-l-editeur.md	30	ad30	1
+releve-regles	C28	.claude/rules/tables-de-la-base.md	31	laissée : niveau « Éditeur » inchangé : les commissions sont des tables de l'établissement et de la société	-
+releve-regles	C29	.claude/rules/vitesse-et-tables-de-totaux.md	18	vt18	1
+releve-regles	C30	.claude/rules/isolation-et-lectures.md	78	il78	1
+releve-regles	C31	.claude/rules/isolation-et-lectures.md	91	laissée : unicités voulues inchangées : la commission est unique dans sa société	-
+releve-regles	C32	CLAUDE.md	9	laissée : unicités voulues inchangées (la commission est unique dans sa société)	-
+releve-regles	C52	.claude/rules/administration-de-l-editeur.md	39	laissée : catégories de motif inchangées	-
+releve-regles	C63	.claude/rules/abonnements.md	85	ab85	1
+releve-regles	C33	.claude/rules/abonnements-formules.md	28	af28 (lot 2)	2
+releve-regles	C34	.claude/rules/abonnements.md	34	ab34	1
+releve-regles	C35	.claude/rules/cabinets.md	31	laissée : sans objet : la gratuité est sans condition (décision de l'éditeur du 23/12)	-
+releve-regles	C36	.claude/rules/cabinets.md	44	laissée : sans objet : la gratuité est sans condition, plus de « client invité » à compter	-
+releve-regles	C37	.claude/rules/cabinets.md	52	laissée : la phrase de la place sur la page de l'invitation s'écrit dans place-des-documents.md (pd22), cabinets.md n'ayant que 537 caractères de marge ; le reste de la page d'invitation est inchangé	-
+releve-regles	C38	.claude/rules/cabinets.md	99	cb99	1
+releve-regles	C39	.claude/rules/cabinets.md	102	cb102	1
+releve-regles	C40	.claude/rules/place-des-documents.md	26	pd26	1
+releve-regles	C41	.claude/rules/tableau-de-bord.md	91	laissée : « À faire » de l'abonnement du cabinet : il n'en a plus d'entrée (point td59)	-
+releve-regles	C42	.claude/rules/ecrans.md	100	laissée : « abonnement » reste une page du propriétaire du cabinet ; le reste de la ligne : lot 2	-
+releve-regles	C43	.claude/rules/ecrans.md	102	laissée : menu de l'espace de la société d'un cabinet : rien du lot 1	-
+releve-regles	C44	CLAUDE.md	48	CL48	1
+releve-regles	C57	.claude/rules/abonnements.md	23	ab23	1
+releve-regles	C61	.claude/rules/abonnements.md	63	ab63	1
+releve-regles	C45	.claude/rules/emails-audit-fichiers.md	46	em46	1
+releve-regles	C46	.claude/rules/emails-audit-fichiers.md	47	laissée : notifications du prestataire d'encaissement ; les `application_fee.*` se disent l. 46	-
+releve-regles	C47	.claude/rules/ecrans.md	96	ec96	1
+releve-regles	C48	.claude/rules/tableau-de-bord.md	59	td59	1
+releve-regles	C49	CLAUDE.md	37	CL37	1
+releve-regles	C50	.claude/rules/lois-a-relire.md	182	laissée : S159 vaut pour la facture des commissions ; W30-3 (lois-a-relire-suite)	-
+releve-regles	C51	.claude/rules/nouveau-piliqi.md	37	np37	1
+releve-regles	C53	CLAUDE.md	86	CL86	1
+releve-regles-cabinet	A1	.claude/rules/cabinets.md	26	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A2	.claude/rules/cabinets.md	30	laissée : étapes du cabinet : rien n'y nomme un abonnement à choisir	-
+releve-regles-cabinet	A3	.claude/rules/cabinets.md	31	laissée : sans objet : la gratuité est sans condition (décision de l'éditeur du 23/12)	-
+releve-regles-cabinet	A4	.claude/rules/cabinets.md	35	cb35 (renvoi seul vers « Un cabinet d'expertise comptable » ; le reste de la ligne, fin du lien et départ du cabinet, au lot 2)	1
+releve-regles-cabinet	A5	.claude/rules/cabinets.md	39	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A6	.claude/rules/cabinets.md	44	laissée : sans objet : la gratuité est sans condition, plus de « client invité » à compter	-
+releve-regles-cabinet	A7	.claude/rules/cabinets.md	51	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A8	.claude/rules/cabinets.md	52	laissée : la phrase de la place sur la page de l'invitation s'écrit dans place-des-documents.md (pd22), cabinets.md n'ayant que 537 caractères de marge ; le reste de la page d'invitation est inchangé	-
+releve-regles-cabinet	A9	.claude/rules/cabinets.md	69	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A10	.claude/rules/cabinets.md	71	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A11	.claude/rules/equipe-du-cabinet.md	16	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A12	.claude/rules/equipe-du-cabinet.md	24	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A13	.claude/rules/equipe-du-cabinet.md	30	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A14	.claude/rules/equipe-du-cabinet.md	59	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A15	.claude/rules/equipe-du-cabinet.md	60	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A16	.claude/rules/equipe-du-cabinet.md	61	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A17	.claude/rules/equipe-du-cabinet.md	63	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A18	.claude/rules/equipe-du-cabinet.md	66	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A19	.claude/rules/equipe-du-cabinet.md	69	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A20	.claude/rules/equipe-du-cabinet.md	72	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A21	.claude/rules/equipe-du-cabinet.md	76	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A22	.claude/rules/production-comptable-du-cabinet.md	16	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A23	.claude/rules/production-comptable-du-cabinet.md	22	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A24	.claude/rules/production-comptable-du-cabinet.md	27	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A25	.claude/rules/production-comptable-du-cabinet.md	31	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A26	.claude/rules/production-comptable-du-cabinet.md	33	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A27	.claude/rules/missions-du-cabinet.md	15	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A28	.claude/rules/missions-du-cabinet.md	18	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A29	.claude/rules/missions-du-cabinet.md	46	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A30	.claude/rules/missions-du-cabinet.md	50	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A31	.claude/rules/cabinet-hors-des-etablissements.md	39	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A32	.claude/rules/cabinet-hors-des-etablissements.md	40	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A33	.claude/rules/isolation-cabinets.md	49	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A34	.claude/rules/isolation-cabinets.md	54	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A35	.claude/rules/isolation-cabinets.md	62	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A36	.claude/rules/isolation-cabinets.md	77	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A37	.claude/rules/isolation-et-lectures.md	36	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	A38	.claude/rules/isolation-et-lectures.md	72	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	A39	.claude/rules/isolation-et-lectures.md	83	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	A40	.claude/rules/facture-electronique.md	28	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A41	.claude/rules/declaration-de-tva.md	32	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A42	.claude/rules/methodes-du-cabinet.md	21	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A43	.claude/rules/demandes-repetees.md	23	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	A44	.claude/rules/demandes-repetees.md	26	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	A45	.claude/rules/demandes-repetees.md	27	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	A46	.claude/rules/emails-audit-fichiers.md	86	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A47	.claude/rules/emails-audit-fichiers.md	91	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A48	.claude/rules/ecrans.md	100	laissée : « abonnement » reste une page du propriétaire du cabinet ; le reste de la ligne : lot 2	-
+releve-regles-cabinet	A49	.claude/rules/abonnements-formules.md	28	af28 (lot 2)	2
+releve-regles-cabinet	A50	.claude/rules/abonnements-formules.md	46	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A51	.claude/rules/conservation-et-effacements.md	34	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A52	.claude/rules/tableau-de-bord.md	50	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A53	.claude/rules/vitesse-et-tables-de-totaux.md	40	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A54	.claude/rules/vitesse-et-tables-de-totaux.md	41	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	A55	.claude/rules/vitesse-et-tables-de-totaux.md	70	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B1	CLAUDE.md	96	laissée : rien du lot 1 (relevé B du cabinet : lot 2)	-
+releve-regles-cabinet	B2	.claude/rules/cabinets.md	24	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B3	.claude/rules/cabinets.md	101	cb101	1
+releve-regles-cabinet	B4	.claude/rules/inscription-et-verification.md	71	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B5	.claude/rules/equipe-du-cabinet.md	65	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B6	.claude/rules/equipe-du-cabinet.md	67	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B7	.claude/rules/production-comptable-du-cabinet.md	28	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B8	.claude/rules/production-comptable-du-cabinet.md	30	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B9	.claude/rules/missions-du-cabinet.md	47	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B10	.claude/rules/isolation-cabinets.md	39	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B11	.claude/rules/paiements-et-avoirs.md	48	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	B12	.claude/rules/documents-de-vente.md	109	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	B13	.claude/rules/catalogue.md	76	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	-
+releve-regles-cabinet	C1	CLAUDE.md	68	CL68	1
+releve-regles-cabinet	C2	.claude/rules/abonnements-formules.md	27	af27	1
+releve-regles-cabinet	C3	.claude/rules/abonnements-formules.md	31	af31	1
+releve-regles-cabinet	C4	.claude/rules/abonnements-formules.md	53	af53	1
+releve-regles-cabinet	C5	.claude/rules/abonnements-formules.md	55	af55	1
+releve-regles-cabinet	C6	.claude/rules/abonnements.md	15	ab15	1
+releve-regles-cabinet	C7	.claude/rules/abonnements.md	20	ab20	1
+releve-regles-cabinet	C8	.claude/rules/abonnements.md	23	ab23	1
+releve-regles-cabinet	C9	.claude/rules/abonnements.md	28	ab28	1
+releve-regles-cabinet	C10	.claude/rules/abonnements.md	32	ab32	1
+releve-regles-cabinet	C11	.claude/rules/abonnements.md	33	ab33	1
+releve-regles-cabinet	C12	.claude/rules/abonnements.md	34	ab34	1
+releve-regles-cabinet	C13	.claude/rules/abonnements.md	38	ab38	1
+releve-regles-cabinet	C14	.claude/rules/abonnements.md	92	ab92	1
+releve-regles-cabinet	C15	.claude/rules/cabinets.md	97	cb97	1
+releve-regles-cabinet	C16	.claude/rules/cabinets.md	99	cb99	1
+releve-regles-cabinet	C17	.claude/rules/cabinets.md	100	cb100	1
+releve-regles-cabinet	C18	.claude/rules/cabinets.md	102	cb102	1
+releve-regles-cabinet	C19	.claude/rules/charges-et-tva.md	12	ch12	1
+releve-regles-cabinet	C20	.claude/rules/societe-et-etablissements.md	54	se54	1
+releve-regles-cabinet	C21	.claude/feuille-de-route.md	27	fr27	1
+releve-regles-cabinet	C22	.claude/rules/place-des-documents.md	13	pd13	1
+releve-regles-cabinet	C23	.claude/rules/place-des-documents.md	14	pd14	1
+releve-regles-cabinet	C24	.claude/rules/place-des-documents.md	16	pd16	1
+releve-regles-cabinet	C25	.claude/rules/place-des-documents.md	18	laissée : message du refus : ne vise plus que les dépôts de la société (point pd16)	-
+releve-regles-cabinet	C26	.claude/rules/place-des-documents.md	21	pd21	1
+releve-regles-cabinet	C27	.claude/rules/place-des-documents.md	22	pd22	1
+releve-regles-cabinet	C28	.claude/rules/place-des-documents.md	23	pd23	1
+releve-regles-cabinet	C29	.claude/rules/place-des-documents.md	25	pd25	1
+releve-regles-cabinet	C30	.claude/rules/place-des-documents.md	26	pd26	1
+releve-regles-cabinet	C31	.claude/rules/vitesse-et-tables-de-totaux.md	97	vt97	1
+releve-regles-cabinet	C32	.claude/rules/tableau-de-bord.md	91	laissée : « À faire » de l'abonnement du cabinet : il n'en a plus d'entrée (point td59)	-
+releve-regles-cabinet	C33	.claude/rules/lois-a-relire.md	203	lr203	1
+releve-regles-cabinet	C34	.claude/rules/tableau-de-bord.md	59	td59	1
+releve-regles-cabinet	D1	.claude/rules/cabinets.md	16	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	D2	.claude/rules/cabinets.md	53	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D3	.claude/rules/equipe-du-cabinet.md	64	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D4	.claude/rules/isolation-cabinets.md	33	ic33 (écriture de la taille d'un envoi du cabinet lié dans la place du client, par la fonction de la base ; la lecture de la place reste refusée)	1
+releve-regles-cabinet	D5	.claude/rules/isolation-cabinets.md	40	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D6	.claude/rules/isolation-cabinets.md	64	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D7	.claude/rules/isolation-et-lectures.md	51	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D8	.claude/rules/comptes-et-equipe.md	66	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D9	.claude/rules/comptes-et-equipe.md	70	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D10	.claude/rules/facture-electronique.md	63	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D11	.claude/rules/tva-exigible-et-regimes.md	30	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D12	.claude/rules/production-comptable-du-cabinet.md	29	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D13	.claude/rules/abonnements.md	63	ab63	1
+releve-regles-cabinet	D14	.claude/rules/abonnements.md	68	ab68	1
+releve-regles-cabinet	D15	.claude/rules/abonnements-formules.md	37	laissée : rien du lot 1 (relevé D du cabinet)	-
+releve-regles-cabinet	D16	.claude/rules/abonnements-formules.md	42	laissée : aucune fonction cochée d'office : le paiement par lien est au forfait, sans geste	-
+releve-regles-cabinet	D17	.claude/rules/emails-audit-fichiers.md	49	em49	1
+releve-regles-cabinet	D18	.claude/rules/administration-de-l-editeur.md	69	ad69	1
+releve-regles-cabinet	D19	.claude/rules/ecrans.md	102	laissée : menu de l'espace de la société d'un cabinet : rien du lot 1	-
+releve-regles-cabinet	D20	.claude/rules/echanges-cabinet-client.md	27	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D21	.claude/rules/catalogue.md	80	laissée : relevé D du cabinet (la ligne reste vraie, rien du lot 1)	-
+releve-regles-cabinet	D22	.claude/rules/tables-de-la-base.md	47	laissée : clé d'un dossier : rien du lot 1	-
+releve-regles-cabinet	D23	CLAUDE.md	48	CL48	1
+releve-regles-cabinet	D24	CLAUDE.md	50	laissée : missions du cabinet : rien du lot 1	-
+releve-regles-cabinet	D25	CLAUDE.md	51	laissée : missions du cabinet : rien du lot 1	-
+releve-regles-cabinet	D26	CLAUDE.md	86	CL86	1
+releve-regles-cabinet	D27	.claude/feuille-de-route.md	15	laissée : rien du lot 1	-
+releve-regles-cabinet	D28	.claude/feuille-de-route.md	16	laissée : rien du lot 1	-
+releve-regles-cabinet	D29	.claude/rules/abonnements-formules.md	15	af15	1
+releve-regles-cabinet	D30	.claude/rules/abonnements.md	43	ab43	1
+releve-regles-cabinet	D31	.claude/rules/abonnements.md	94	ab94	1
+releve-regles-cabinet	D32	.claude/rules/isolation-et-lectures.md	79	il79	1
+releve-regles-cabinet	D33	.claude/rules/lois-a-relire.md	183	laissée : S169 inchangée ; la marge de 389 caractères est gardée pour la l. 203	-
+releve-regles-cabinet	D34	.claude/rules/nouveau-piliqi.md	31	np31	1
+releve-regles-cabinet	N1			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	N2			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	N3			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	N4			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	N5			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	N6			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	N7			af27, ab32, cb97 (gratuité sans condition ni limite)	1
+releve-regles-cabinet	N8			pd13, pd14, pd16, ab98, vt97 (dépôts du cabinet comptés chez le client, jamais refusés)	1
+releve-regles-cabinet	N9			NEW-commission-paiement-en-ligne (10) ; tb226 ; contrôle `app:verifier-isolation` des tables des commissions au lot du code	1
+releve-regles-cabinet	N10			NEW-commission-paiement-en-ligne (15) ; pd26	1
+releve-regles-cabinet	PO1			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	PO2			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	PO3			pd14 (K8 : les natures qui ne comptent jamais ne comptent pas non plus déposées par le cabinet)	1
+releve-regles-cabinet	PO4			laissée : tranché par W29 (missions-du-cabinet l. 47)	-
+releve-regles-cabinet	PO5			cb97 à cb102 (marge de cabinets.md : 537 caractères, chaque point raccourcit sa ligne)	1
+releve-regles-cabinet	PO6			laissée : sans objet, la gratuité est sans condition	-
+releve-regles-cabinet	PO7			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	PO8			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	PO9			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	PO10			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	PO11			ab23, ab33, ab38, af27, tb226 (ligne d'abonnement du cabinet sans prix, qui porte ses factures de commission)	1
+releve-regles-cabinet	PO12			pd21, pd22 (barre pleine, « [1,2 Go] utilisés sur [1 Go] compris », 0 Mo restant)	1
+releve-regles-cabinet	PO13			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	PO14			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+releve-regles-cabinet	PO15			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-du-releve	B1			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-du-releve	B2			DROIT-a, NEW-commission-paiement-en-ligne (3) et (5), QW30-1	1
+critique-du-releve	B3			DROIT-d, ab37, ec96, in24, in39	1
+critique-du-releve	B4			NEW-commission-paiement-en-ligne (1) et (2), in42, in52	1
+critique-du-releve	B5			NEW-commission-paiement-en-ligne (10), tb226, vt18, vt88	1
+critique-du-releve	B6			QW30-1 (seule question d'argent encore ouverte ; P1 à P8 acceptés)	1
+critique-cabinet	K1			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	K2			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	K3			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	K4			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	K5			ab23, ab33, ab38, af27, tb226 (ligne sans prix : lot 1) ; départ du cabinet et fin des liens : lot 2	1
+critique-cabinet	K6			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	K7			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	K8			pd13, pd14, pd16, pd26	1
+critique-cabinet	C1			laissée : les numéros de ligne du plan sont relus à 84734c3d (git diff 3ca2e9b3..84734c3d : aucune ligne du lot 1 déplacée)	-
+critique-cabinet	C2			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C3			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C4			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C5			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C6			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C7			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C8			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C9			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C10			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C11			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C12			af20, af26, af27, ab20, ab32, cb97, cb100, se54, fr27, CL48, NEW-commission-paiement-en-ligne (9)	1
+critique-cabinet	C13			laissée : « trois mois offerts » ne figure dans aucune règle (recherche faite à 84734c3d : 0 occurrence) ; un cabinet sans moyen de paiement : ab63, td59	-
+critique-cabinet	C14			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C15			marges données dans le « quoi » de chaque point de cabinets.md, lois-a-relire.md, vitesse et tables ; nouvelles lois dans NEW-lois-a-relire-suite	1
+critique-cabinet	C16			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C17			NEW-commission-paiement-en-ligne (10), DROIT-e	1
+critique-cabinet	C18			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C19			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-cabinet	C20			NEW-lois-a-relire-suite (W30-8 marqué source non officielle) ; aucune règle tirée d'une source douteuse seule	1
+critique-cabinet	C21			tb226 (ligne d'abonnement d'un cabinet sans prix) ; écrans : lot de la maquette	1
+critique-cabinet	C22			laissée : lignes communes avec W29 relues à 84734c3d	-
+critique-cabinet	C23			laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+critique-du-releve §2.1	oubliée	.claude/rules/vitesse-et-tables-de-totaux.md	97	vt97	1
+critique-du-releve §2.1	oubliée	.claude/rules/integrations-et-paiement-en-ligne.md	20	in20	1
+critique-du-releve §2.1	oubliée	.claude/rules/integrations-et-paiement-en-ligne.md	33	laissée : un acompte payé compte une commission : nouveau fichier (1)	-
+critique-du-releve §2.1	oubliée	.claude/rules/integrations-et-paiement-en-ligne.md	43	laissée : trop-perçu : un paiement, une commission : nouveau fichier (1)	-
+critique-du-releve §2.1	oubliée	.claude/rules/integrations-et-paiement-en-ligne.md	51	laissée : société suspendue : la commission naît des notifications qui s'enregistrent encore : nouveau fichier (2) et (4)	-
+critique-du-releve §2.1	oubliée	.claude/rules/administration-de-l-editeur.md	32	ad32	1
+critique-du-releve §2.1	oubliée	.claude/rules/administration-de-l-editeur.md	73	ad73	1
+critique-du-releve §2.1	oubliée	.claude/rules/demandes-repetees.md	31	dr31	1
+critique-du-releve §2.1	oubliée	.claude/rules/demandes-repetees.md	32	laissée : gestes de l'abonnement : rien de nouveau ; l'acceptation de la commission est à la l. 31	-
+critique-du-releve §2.1	oubliée	.claude/rules/emails-audit-fichiers.md	49	em49	1
+critique-du-releve §2.1	oubliée	.claude/rules/ecrans.md	68	laissée : règle générale de la bulle « i » : vaut pour celle de « Paiement par lien », dont le texte est au nouveau fichier (9)	-
+critique-du-releve §2.1	oubliée	.claude/rules/tables-de-la-base.md	225	laissée : titre de section ; la l. 226 porte le changement (point tb226)	-
+critique-du-releve §2.1	oubliée	.claude/rules/cabinets.md	16	laissée : lot 2 (fin du dossier non lié, honoraires aux seuls clients liés, fin du lien, départ du cabinet : K1 à K7)	2
+recherche large	lois_suite	CLAUDE.md	22	CL22	1
+recherche large	plafond	CLAUDE.md	73	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	lois_suite	CLAUDE.md	90	CL90	1
+recherche large	stockage	.claude/rules/abonnements-formules.md	24	laissée : « Stockage » de la société inchangé ; la place du cabinet se dit dans place-des-documents.md	-
+recherche large	cab_abo	.claude/rules/abonnements-formules.md	29	laissée : « Votre comptable » reste une fonction : inchangé	-
+recherche large	20e+plafond	.claude/rules/abonnements-formules.md	33	laissée : « 20 € » d'un établissement en plus, « 0,20 € HT » d'une facture en plus : rien de la commission, qui se dit toujours « par paiement en ligne » (Q13)	-
+recherche large	plafond+stockage	.claude/rules/abonnements-formules.md	56	af56 (dépôts suivants de la société refusés, jamais ceux du cabinet lié ni de l'expert-comptable déclaré)	1
+recherche large	stripe	.claude/rules/abonnements.md	19	laissée : le prestataire d'encaissement de l'éditeur est Stripe : inchangé	-
+recherche large	plafond	.claude/rules/abonnements.md	30	laissée : plafond de 79 € gardé (P6) : inchangé	-
+recherche large	plafond	.claude/rules/abonnements.md	46	laissée : ligne du plafond jour par jour : inchangée	-
+recherche large	stockage	.claude/rules/abonnements.md	74	laissée : la place ne bloque jamais la caisse : inchangé	-
+recherche large	plafond+stockage	.claude/rules/abonnements.md	97	ab97	1
+recherche large	stockage	.claude/rules/abonnements.md	98	ab98	1
+recherche large	carte	.claude/rules/achats-et-stock.md	92	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/achats-et-stock.md	108	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	stripe	.claude/rules/administration-de-l-editeur.md	98	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/api-et-webhooks.md	16	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	cab_abo	.claude/rules/cabinets.md	48	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	plafond	.claude/rules/cabinets.md	73	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	cab_abo	.claude/rules/cabinets.md	90	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	plafond	.claude/rules/caisse-et-clotures.md	19	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/caisse-et-clotures.md	22	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	carte	.claude/rules/caisse-et-clotures.md	24	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	stripe	.claude/rules/caisse-et-clotures.md	44	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	plafond	.claude/rules/caisse-et-clotures.md	119	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	carte	.claude/rules/catalogue.md	43	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/catalogue.md	44	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	commission	.claude/rules/catalogue.md	48	laissée : « commission » d'un autre sens (copie privée, dépôt-vente, frais financiers)	-
+recherche large	carte	.claude/rules/charges-et-tva.md	42	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/charges-et-tva.md	51	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/charges-et-tva.md	52	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/charges-et-tva.md	84	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	lois_suite	.claude/rules/comptabilite-cloture-banque-et-tresorerie.md	28	laissée : renvoi à une entrée de lois-a-relire.md, qui reste	-
+recherche large	plafond	.claude/rules/comptabilite.md	78	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	touche_argent	.claude/rules/comptes-et-equipe.md	47	laissée : « ne touche jamais » ou « aucun frais » d'un autre sens	-
+recherche large	touche_argent	.claude/rules/comptes-et-equipe.md	52	laissée : « ne touche jamais » ou « aucun frais » d'un autre sens	-
+recherche large	touche_argent	.claude/rules/comptes-et-equipe.md	74	laissée : « ne touche jamais » ou « aucun frais » d'un autre sens	-
+recherche large	stripe	.claude/rules/comptes-et-equipe.md	99	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/connexion-et-securite.md	31	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/connexion-et-securite.md	43	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/connexion-et-securite.md	51	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	cab_abo	.claude/rules/connexion-et-securite.md	81	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	stripe	.claude/rules/conservation-et-effacements.md	47	laissée : les notifications de Stripe sans effet sur un paiement, celles de la commission comprises, s'effacent au bout d'un an comme les autres : la commission elle-même reste dans sa table et sur la facture du mois de PILIQI (nouveau fichier (2), (4), (10))	-
+recherche large	stockage	.claude/rules/conservation-et-effacements.md	53	laissée : aucun fichier ne s'efface quand la place est pleine : vaut au-delà de 100 %	-
+recherche large	cab_abo	.claude/rules/declaration-de-tva.md	36	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	cab_abo	.claude/rules/declaration-de-tva.md	46	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	touche_argent	.claude/rules/developpement.md	43	laissée : « ne touche jamais » ou « aucun frais » d'un autre sens	-
+recherche large	plafond	.claude/rules/developpement.md	55	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	stripe	.claude/rules/developpement.md	57	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	gratuit	.claude/rules/devis.md	58	laissée : « gratuit » d'un autre sens (devis gratuit, acquisition gratuite)	-
+recherche large	gratuit	.claude/rules/devis.md	59	laissée : « gratuit » d'un autre sens (devis gratuit, acquisition gratuite)	-
+recherche large	stripe	.claude/rules/donnees-personnelles.md	42	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	plafond	.claude/rules/echanges-cabinet-client.md	18	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	cab_abo	.claude/rules/echanges-cabinet-client.md	21	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	carte	.claude/rules/ecrans.md	27	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	stripe	.claude/rules/ecrans.md	41	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/ecrans.md	44	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	carte	.claude/rules/ecrans.md	49	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/ecrans.md	53	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	stripe	.claude/rules/ecrans.md	55	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/ecrans.md	56	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/ecrans.md	58	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	plafond	.claude/rules/emails-audit-fichiers.md	15	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/emails-audit-fichiers.md	16	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/emails-audit-fichiers.md	17	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/emails-audit-fichiers.md	28	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/emails-audit-fichiers.md	29	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/emails-audit-fichiers.md	32	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/emails-audit-fichiers.md	33	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	carte	.claude/rules/emails-audit-fichiers.md	89	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	stockage	.claude/rules/emails-audit-fichiers.md	124	laissée : place des documents ou « Stockage » de la société : inchangés	-
+recherche large	carte	.claude/rules/facture-electronique.md	51	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	plafond	.claude/rules/hebergement-chantiers-location.md	25	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/hebergement-chantiers-location.md	28	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/hebergement-chantiers-location.md	29	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	carte	.claude/rules/hebergement-chantiers-location.md	30	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	plafond	.claude/rules/hebergement-chantiers-location.md	35	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/hebergement-chantiers-location.md	51	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	stripe+carte	.claude/rules/integrations-et-paiement-en-ligne.md	17	laissée : moyens de la page de Stripe : inchangés	-
+recherche large	stripe+carte	.claude/rules/integrations-et-paiement-en-ligne.md	19	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	23	laissée : le compte Stripe de la société : inchangé	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	25	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	26	laissée : données gardées d'un compte connecté ; la commission a sa table (nouveau fichier (10))	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	27	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	28	laissée : compte coupé : les commissions des passages déjà ouverts naissent encore (nouveau fichier (2))	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	29	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	37	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe+carte	.claude/rules/integrations-et-paiement-en-ligne.md	40	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	41	laissée : enregistrement du paiement ; la commission naît même sans lui (points in42, in52)	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	46	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	touche_argent	.claude/rules/integrations-et-paiement-en-ligne.md	49	in49	1
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	65	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	67	laissée : page « Intégrations » : l'annonce de la commission (nouveau fichier (9)) lit le seul prix public, sans donnée de la société	-
+recherche large	stripe	.claude/rules/integrations-et-paiement-en-ligne.md	69	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	cab_abo	.claude/rules/isolation-cabinets.md	28	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	cab_abo	.claude/rules/isolation-cabinets.md	29	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	cab_abo	.claude/rules/isolation-cabinets.md	55	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	cab_abo	.claude/rules/isolation-cabinets.md	58	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	cab_abo	.claude/rules/isolation-cabinets.md	79	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	plafond	.claude/rules/isolation-espace-de-la-societe.md	32	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	carte	.claude/rules/isolation-espace-de-la-societe.md	60	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/isolation-et-lectures.md	66	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	cab_abo	.claude/rules/isolation-et-lectures.md	84	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	cab_abo	.claude/rules/isolation-et-lectures.md	94	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	stripe	.claude/rules/isolation-et-lectures.md	96	laissée : contrôle des unicités inchangé	-
+recherche large	plafond	.claude/rules/livre-de-police-et-occasion.md	31	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/livre-de-police-et-occasion.md	37	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/livre-de-police-et-occasion.md	52	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/livre-de-police-et-occasion.md	53	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/livre-de-police-et-occasion.md	54	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	commission	.claude/rules/livre-de-police-et-occasion.md	69	laissée : « commission » d'un autre sens (copie privée, dépôt-vente, frais financiers)	-
+recherche large	gratuit	.claude/rules/livre-de-police-et-occasion.md	82	laissée : « gratuit » d'un autre sens (devis gratuit, acquisition gratuite)	-
+recherche large	plafond	.claude/rules/livre-de-police-et-occasion.md	86	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/lois-a-relire.md	29	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/lois-a-relire.md	34	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/lois-a-relire.md	35	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/lois-a-relire.md	38	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	commission	.claude/rules/lois-a-relire.md	47	laissée : « commission » d'un autre sens (copie privée, dépôt-vente, frais financiers)	-
+recherche large	plafond	.claude/rules/lois-a-relire.md	74	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/lois-a-relire.md	76	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/lois-a-relire.md	100	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/lois-a-relire.md	110	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	touche_argent	.claude/rules/lois-a-relire.md	174	laissée : « ne touche jamais » ou « aucun frais » d'un autre sens	-
+recherche large	cab_abo	.claude/rules/lois-a-relire.md	204	laissée : W29-1 : rien du lot 1	-
+recherche large	cab_abo	.claude/rules/methodes-du-cabinet.md	25	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	stripe	.claude/rules/nouveau-piliqi.md	41	laissée : seul le paiement par lien avec Stripe est retenu : inchangé	-
+recherche large	plafond	.claude/rules/outillage.md	53	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/paiements-et-avoirs.md	27	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/paiements-et-avoirs.md	28	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	carte	.claude/rules/paiements-et-avoirs.md	33	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	stripe	.claude/rules/paiements-et-avoirs.md	35	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/paiements-et-avoirs.md	55	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	plafond	.claude/rules/paiements-et-avoirs.md	63	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	stockage	.claude/rules/place-des-documents.md	3	laissée : place des documents ou « Stockage » de la société : inchangés	-
+recherche large	stockage	.claude/rules/place-des-documents.md	4	laissée : place des documents ou « Stockage » de la société : inchangés	-
+recherche large	stockage	.claude/rules/place-des-documents.md	8	laissée : en-tête du thème : inchangé	-
+recherche large	stockage	.claude/rules/place-des-documents.md	12	laissée : une seule place pour toute la société : inchangé	-
+recherche large	stockage	.claude/rules/place-des-documents.md	20	laissée : place comprise lue dans `tarifs_abonnement` : inchangée	-
+recherche large	carte	.claude/rules/prix-et-tva.md	58	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/prix-et-tva.md	63	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	plafond	.claude/rules/prix-et-tva.md	138	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	cab_abo	.claude/rules/production-comptable-du-cabinet.md	40	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	carte	.claude/rules/prorata-et-credit-de-tva.md	22	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	3	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	4	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	14	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	17	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	18	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	19	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	21	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	22	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	23	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	24	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	25	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	32	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/regime-micro-et-reel.md	33	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	stripe	.claude/rules/securite-du-code.md	48	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	69	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	76	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	77	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	81	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	82	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	84	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	85	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	86	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	88	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	plafond	.claude/rules/societe-et-etablissements.md	90	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	cab_abo	.claude/rules/tableau-de-bord.md	27	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	carte	.claude/rules/tableau-de-bord.md	43	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	carte	.claude/rules/tableau-de-bord.md	44	laissée : « carte » au sens de carte d'écran, carte bancaire, carte grise ou prix à la carte	-
+recherche large	cab_abo	.claude/rules/tableau-de-bord.md	52	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	stripe	.claude/rules/tableau-de-bord.md	58	laissée : « À faire » du paiement en ligne : rien de la commission pour la société	-
+recherche large	plafond	.claude/rules/tables-de-la-base.md	85	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	stripe	.claude/rules/tables-de-la-base.md	94	laissée : le corps d'une notification ne se garde jamais : vaut pour `application_fee.*`	-
+recherche large	stockage	.claude/rules/tva-exigible-et-regimes.md	19	laissée : place des documents ou « Stockage » de la société : inchangés	-
+recherche large	plafond	.claude/rules/tva-exigible-et-regimes.md	69	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	commission	.claude/rules/tva-sur-la-marge.md	22	laissée : « commission » d'un autre sens (copie privée, dépôt-vente, frais financiers)	-
+recherche large	plafond	.claude/rules/tva-sur-la-marge.md	30	laissée : « plafond » d'un autre sens (espèces, franchise, régime micro, e-mails, taxe de séjour, montants)	-
+recherche large	commission	.claude/rules/tva-sur-la-marge.md	35	laissée : « commission » d'un autre sens (copie privée, dépôt-vente, frais financiers)	-
+recherche large	cab_abo	.claude/rules/vitesse-et-tables-de-totaux.md	46	laissée : cabinet nommé sans rien de son abonnement (recherche large « cabinet » + abonnement, page dédiée, place, prix) : rien du lot 1	-
+recherche large	stockage	.claude/rules/vitesse-et-tables-de-totaux.md	61	laissée : place des documents ou « Stockage » de la société : inchangés	-
+recherche large	stripe	.claude/rules/vitesse-et-tables-de-totaux.md	84	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/vitesse-et-tables-de-totaux.md	85	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/vitesse-et-tables-de-totaux.md	87	laissée : Stripe dans un autre sujet (connexion, traceurs, notifications, violation, contre-passation, versements) : rien de la commission	-
+recherche large	stripe	.claude/rules/vitesse-et-tables-de-totaux.md	88	vt88	1
+fichier relu (G2, nommé dans la tâche)	inscription-et-verification	.claude/rules/inscription-et-verification.md	1-79	laissée : aucune ligne du lot 1 (l. 67 : le type « Cabinet d'expertise comptable » sans prix ni abonnement ; l. 71 : honoraires aux seuls clients liés, lot 2 ; l. 38 : invitation d'un cabinet, inchangée)	-
+plan (avis de relecture ou recherche de Claude)	DROIT-b	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne, point de droit DROIT-b	1
+plan (avis de relecture ou recherche de Claude)	DROIT-c	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne, point de droit DROIT-c	1
+plan (avis de relecture ou recherche de Claude)	DROIT-f	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne, point de droit DROIT-f	1
+critique-plan-lot1	B1	.claude/rules/place-des-documents.md	26	pd26 (tests contraires retirés, tests du cabinet ajoutés)	1
+critique-plan-lot1	B2	.claude/rules/place-des-documents.md	23	pd23 (exception du comptable, « vos nouveaux dépôts » dans les trois messages)	1
+critique-plan-lot1	B2	.claude/rules/place-des-documents.md	21	pd21 (message de 80 % : « vos nouveaux dépôts »)	1
+critique-plan-lot1	B3	.claude/rules/place-des-documents.md	21	pd21 (seuil de la place pleine noté par un envoi du comptable, texte propre)	1
+critique-plan-lot1	B3	.claude/rules/vitesse-et-tables-de-totaux.md	97	vt97 (seuils notés pour un envoi du comptable)	1
+critique-plan-lot1	B4	.claude/rules/vitesse-et-tables-de-totaux.md	97	vt97 (contexte de la société cliente, verrou de sa ligne, rien rendu au cabinet)	1
+critique-plan-lot1	B4	.claude/rules/isolation-cabinets.md	33	ic33	1
+critique-plan-lot1	B4	.claude/rules/tables-de-la-base.md	226	tb226 (lecture de `place_documents` refusée au contexte d'un geste du cabinet)	1
+critique-plan-lot1	B4	.claude/rules/place-des-documents.md	13	pd13 (chemins de dépôt du cabinet lié et de l'expert-comptable déclaré)	1
+critique-plan-lot1	B4	.claude/rules/place-des-documents.md	26	pd26 (tests d'isolation du dépôt du cabinet)	1
+critique-plan-lot1	B5	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (11), point de droit DROIT-e	1
+critique-plan-lot1	B5	.claude/rules/administration-de-l-editeur.md	46	ad46	1
+critique-plan-lot1	B5	.claude/rules/administration-de-l-editeur.md	97	ad97	1
+critique-plan-lot1	B5	.claude/rules/isolation-et-lectures.md	81	il81	1
+critique-plan-lot1	B5	.claude/rules/tables-de-la-base.md	146	tb146	1
+critique-plan-lot1	B5	.claude/rules/vitesse-et-tables-de-totaux.md	96	vt96 (index de la liste par mois et par société)	1
+critique-plan-lot1	B6	.claude/rules/abonnements.md	20	ab20 (renvoi changé)	1
+critique-plan-lot1	B6	.claude/rules/cabinets.md	35	cb35	1
+critique-plan-lot1	B7	.claude/rules/abonnements.md	82	ab82 (sans prix futur du cabinet)	1
+critique-plan-lot1	N1	.claude/rules/nouveau-piliqi.md	31	np31	1
+critique-plan-lot1	N1	.claude/feuille-de-route.md	26	fr26	1
+critique-plan-lot1	N1	.claude/feuille-de-route.md	27	fr27	1
+critique-plan-lot1	N2	.claude/rules/abonnements-formules.md	53	af53 (phrases du lot 1, sans renvoi à l'étude)	1
+critique-plan-lot1	N3	.claude/rules/place-des-documents.md	22	pd22 (phrase de la page « Abonnement » et de la page de l'invitation)	1
+critique-plan-lot1	N4	.claude/rules/integrations-et-paiement-en-ligne.md	24	in24	1
+critique-plan-lot1	N4	.claude/rules/ecrans.md	96	ec96	1
+critique-plan-lot1	N4	.claude/rules/abonnements-formules.md	26	af26	1
+critique-plan-lot1	N4	.claude/rules/abonnements-formules.md	30	af30	1
+critique-plan-lot1	N4	.claude/rules/demonstration.md	40	de40	1
+critique-plan-lot1	N4	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (9) (textes avec [prix HT], [retenu TTC] et leur forme à 0 €) et (15) (tests au prix d'un forfait propre et à 0 €), point de droit DROIT-d	1
+critique-plan-lot1	N5	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (3) et (15), point de droit DROIT-a	1
+critique-plan-lot1	N6	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (4) et (12), point de droit DROIT-f ; ab91 ; ad97	1
+critique-plan-lot1	N7	.claude/rules/place-des-documents.md	25	pd25	1
+critique-plan-lot1	N8	.claude/rules/abonnements-formules.md	56	af56	1
+critique-plan-lot1	N8	.claude/rules/abonnements-formules.md	53	af53	1
+critique-plan-lot1	N9			clé « marque » dans chaque entrée du plan (marques séparées : « [partie de l'éditeur] : décision de l'éditeur ; le reste : décision de Claude, option recommandée ») ; contrôle des marques dans outils/controle.py (faux-11, et une entrée juste à marques séparées dans essai-complet.json)	1
+critique-plan-lot1	N10	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (13), point de droit DROIT-c	1
+critique-plan-lot1	N10	.claude/rules/charges-et-tva.md	32	ch32	1
+critique-plan-lot1	N10	.claude/rules/comptabilite-cloture-banque-et-tresorerie.md	37	cc37	1
+critique-plan-lot1	N10	.claude/rules/comptabilite-cloture-banque-et-tresorerie.md	40	cc40	1
+critique-plan-lot1	N10	.claude/rules/abonnements.md	54	ab54	1
+critique-plan-lot1	N11	.claude/rules/nouveau-piliqi.md	fin	np-fin	1
+critique-plan-lot1	N12	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (6), point de droit DROIT-b ; NEW-lois-a-relire-suite (W30-4)	1
+critique-plan-lot1	N13	.claude/rules/commission-paiement-en-ligne.md	nouveau	point de droit DROIT-a (BR-CO-17 seul ; G1.53 écartée, flux F10) ; copie dl/annexe7-regles-de-gestion-v2.0.xlsx et dl/annexe7-extrait.txt ; NEW-lois-a-relire-suite (W30-3) ; QW30-1	1
+critique-plan-lot1	N14	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (4), (5), (6) ; NEW-lois-a-relire-suite (W30-2 à W30-4)	1
+critique-plan-lot1	N15	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (5) ; ab85 ; ad30 ; ad91 ; pd22 ; QW30-1	1
+critique-plan-lot1	N16	.claude/rules/abonnements.md	93	ab93	1
+critique-plan-lot1	N16	.claude/rules/administration-de-l-editeur.md	73	ad73	1
+critique-plan-lot1	N16	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (2) et (10)	1
+critique-plan-lot1	N17			outils/controle.py (contrôles ajoutés) et outils/essayer.py (un faux JSON par défaut, outils/essais/faux-*.json)	1
+critique-plan-lot1	N18	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (ligne "nouveau", DROIT-a à DROIT-f dans « points_de_droit ») ; NEW-lois-a-relire-suite	1
+critique-plan-lot1	N19	.claude/rules/integrations-et-paiement-en-ligne.md	16	in16 (« ses frais à Stripe »)	1
+critique-plan-lot1	N19	.claude/rules/tableau-de-bord.md	59	td59 (« changement de prix annoncé » gardé pour le cabinet)	1
+critique-plan-lot1	N19	CLAUDE.md		laissée : rappel facultatif non ajouté (voir reponses-critique-plan.md, N19)	-
+fusion (notes-G1, « À signaler »)	fe45	.claude/rules/facture-electronique.md	45	ajout à la fusion : type « Frais bancaires » proposé pour la facture des commissions, exception à « Abonnements et logiciels », comme ab54 et ch32	1
+fusion (avis de relecture)	trop-retenu-ecrans	.claude/rules/commission-paiement-en-ligne.md	nouveau	NEW-commission-paiement-en-ligne (Tests et Écrans : entrée du trop retenu dans « À traiter » de l'éditeur et note de son virement par deux opérateurs, ajoutées à la fusion) ; np-fin (même liste d'écrans en attente d'image)	1
+critique-du-releve §2.2	fermer la ligne de Paiement par lien			af55 (le paiement par lien, au forfait, n'a jamais de période dans `fonctions_societe` : aucune ligne à fermer, aucune donnée réelle)	1
+critique-du-releve §2.2	annonce aux sociétés déjà abonnées			laissée : sans objet (aucune donnée réelle, developpement.md l. 18 : aucune société déjà abonnée ; la commission entre dans la première version des conditions générales, af53)	-
+critique-du-releve §2.2	dossier non lié à migrer			laissée : lot 2 (fin du dossier non lié ; aucun dossier existant à migrer)	-
+critique-du-releve §2.2	conditions générales			af53 (la commission dans la première version des conditions générales)	1
+critique-du-releve §2.2	changement futur de la commission			NEW-commission-paiement-en-ligne (Prix) ; ab25 ; ab82 ; af47	1
+critique-du-releve §2.3	paiement remboursé			NEW-commission-paiement-en-ligne (Remboursement et contestation : commission gardée, sans avoir ni geste de l'éditeur) ; in47	1
+critique-du-releve §2.3	contestation perdue ou gagnée			NEW-commission-paiement-en-ligne (Commission, Remboursement et contestation) ; in45	1
+critique-du-releve §2.3	paiement partiel			NEW-commission-paiement-en-ligne (Commission : une par paiement réussi, quel que soit son montant ; Tests : plus petit montant que Stripe accepte, complété à la fusion) ; NEW-lois-a-relire-suite (W30-1 : montant minimal d'un paiement, complété à la fusion)	1
+critique-du-releve §2.3	acompte, provision			NEW-commission-paiement-en-ligne (Commission : un acompte puis le solde en font deux)	1
+critique-du-releve §2.3	lien payé deux fois, trop-perçu			NEW-commission-paiement-en-ligne (Commission : un paiement au-delà du restant dû en fait une ; deux paiements en font deux)	1
+critique-du-releve §2.3	société ou établissement suspendu			NEW-commission-paiement-en-ligne (Naissance, Facture du mois : société suspendue comprise) ; ab28	1
+critique-du-releve §2.3	établissement fermé, clôtures finales			NEW-commission-paiement-en-ligne (Naissance) ; in52	1
+critique-du-releve §2.3	société en impayé			ab68 (une facture des commissions, déjà payée, n'est jamais en retard) ; ab63 (aucun moyen de paiement pour un cabinet) ; td59	1
+critique-du-releve §2.3	honoraires après la fin du lien			laissée : lot 2 (fin du lien et honoraires, K7)	-
+critique-du-releve §2.3	territoire qui change en cours de mois			NEW-commission-paiement-en-ligne (Montant et retenue, TVA et territoire : prix, taux et territoire du jour du paiement) ; se93	1
+critique-du-releve §2.3	année, forfait propre, prix gardés			NEW-commission-paiement-en-ligne (Prix) ; af47 ; af48 ; ad32	1
+critique-du-releve §2.3	compte Stripe débranché			NEW-commission-paiement-en-ligne (Remboursement et contestation : commission gardée ; Arrondi et trop retenu : compte déconnecté)	1
+critique-du-releve §2.4	CMF L. 314-1 et L. 521-2, S27			NEW-lois-a-relire-suite (W30-7, relu sur sa source officielle au lot) ; in18	1
+critique-du-releve §2.4	CGI art. 271			NEW-lois-a-relire-suite (W30-5 : `44566` et cas sans TVA déductible) ; ch32 (la déduction suit les règles en vigueur de « Charges et TVA »)	1
+critique-du-releve §2.4	sources faibles S18, S23, S26, S33 à S35			NEW-lois-a-relire-suite (W30-8 marqué source non officielle) ; aucune règle tirée d'une source faible seule	1
+critique-du-releve §2.4	minimum de Stripe et frais inférieur au montant			NEW-lois-a-relire-suite (W30-1, complété à la fusion : montant minimal d'un paiement, commission plus petite que lui) ; NEW-commission-paiement-en-ligne (Tests)	1
+critique-du-releve §2.4	frais de Stripe sur un remboursement fait par la société			NEW-commission-paiement-en-ligne (Remboursement et contestation : commission gardée) ; NEW-lois-a-relire-suite (W30-1 : remboursement d'une commission)	1
+critique-du-releve §2.4	page des frais perçus de la plateforme			ad73 (tableau de bord de la plateforme : jamais pour lire les paiements, hors les commissions) ; NEW-commission-paiement-en-ligne (Lecture de l'éditeur : jamais un identifiant de Stripe)	1
+critique-du-releve §2.4	mentions du code de commerce sur une facture acquittée			NEW-commission-paiement-en-ligne (Facture du mois : la facture dit qu'elle est payée) ; abonnements.md l. 48 inchangée (mentions de toute facture de PILIQI, celle des commissions comprise)	1
+critique-du-releve §2.4	taxes locales de Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon			laissée : les règles en vigueur de l'abonnement valent ; la commission sans TVA y porte la mention de l'art. L. 211-92 du CIBS (NEW-commission-paiement-en-ligne, TVA et territoire ; W30-4)	-
+critique-du-releve §2.4	CMF L. 561-5 et L. 561-12			laissée : lot 2 (vigilance avant le lien, invitation refusée ou retirée)	-
+critique-du-releve §2.5	pages du dossier non lié			laissée : lot 2 (fin du dossier non lié)	-
+critique-du-releve §2.5	écrans du dossier			laissée : lot 2 (invitation ouverte, lien terminé, refus de facturer un client non lié, foyer fiscal)	-
+critique-du-releve §2.5	case d'acceptation à la connexion Stripe			in24 ; NEW-commission-paiement-en-ligne (Annonce, Écrans) ; np-fin	1
+critique-du-releve §2.5	geste qui rend une commission			ad30 ; NEW-commission-paiement-en-ligne (Arrondi et trop retenu ; Écrans et Tests, complétés à la fusion) ; np-fin (aucun geste ne rend une commission sur un remboursement : elle est gardée ; seul le virement du trop retenu se note à deux)	1
+critique-du-releve §2.5	passage de la facture des commissions à une liste			laissée : sans objet (aucune liste des commissions à part pour la société : la facture des commissions donne une ligne par paiement ; NEW-commission-paiement-en-ligne, Facture du mois et Annonce)	-
+critique-du-releve §2.5	page Abonnement du cabinet			ab38 ; af27 ; np-fin	1
+critique-du-releve §2.6	table des remboursements de commission			NEW-commission-paiement-en-ligne (Tables : somme rendue et état ; aucune table à part, la commission n'étant jamais rendue sur un remboursement)	1
+critique-du-releve §2.6	état de chaque commission			NEW-commission-paiement-en-ligne (Tables : état)	1
+critique-du-releve §2.6	notifications application_fee et leur clé			em46 ; ab93 ; NEW-commission-paiement-en-ligne (Naissance)	1
+critique-du-releve §2.6	prix daté de la commission			tb226 ; af55 ; NEW-commission-paiement-en-ligne (Montant et retenue)	1
+critique-du-releve §2.6	tables des dossiers du cabinet			laissée : lot 2 (fin du dossier non lié, foyer fiscal)	-
+critique-du-releve §2.6	tables de W28 de la condition de gratuité			laissée : plan du cahier, hors des règles (aucune règle ne porte de condition de gratuité : af27)	-
+critique-du-releve §2.6	colonnes lues par l'éditeur			NEW-commission-paiement-en-ligne (Lecture de l'éditeur, Tests) ; il81 ; ad46	1
+critique-du-releve §2.6	identifiant Stripe à l'écran			NEW-commission-paiement-en-ligne (Lecture de l'éditeur : jamais un identifiant de Stripe) ; ad73	1
+critique-du-releve §2.6	garde des seuls clients sur PILIQI			laissée : lot 2 (honoraires aux seuls clients liés)	-
+critique-du-releve §2.6	page des commissions de la société			laissée : sans objet (aucune page des commissions de la société ; sa facture ne se voit que du propriétaire et de l'administrateur qui a accès à tous les établissements : ab54)	-
+critique-du-releve §2.7	déontologie et question à l'Ordre			NEW-lois-a-relire-suite (W30-8) ; af53 (jamais écrire que l'Ordre a validé la gratuité) ; question écrite à l'Ordre conseillée à l'éditeur dans proposition.md	1
+critique-du-releve §2.7	encaissement pour un client			laissée : lot 2 (honoraires aux seuls clients liés ; un lien ne paie qu'une facture de l'établissement qui l'émet)	-
+critique-du-releve §2.7	information du client			af53 (les conditions générales disent la gratuité du cabinet et la commission)	1
+critique-du-releve §2.8	facturation des honoraires, lignes communes			laissée : W29 est au dépôt (84734c3d), chaque « avant » le contient ; « client lié seulement » : lot 2	-
+critique-du-releve §2.8	administration-de-l-editeur.md			ad46 ; ad69 ; ad73 ; ad97 (W29 au dépôt, lignes différentes)	1
+critique-du-releve §2.8	tableau-de-bord.md			td59 ; tableau-de-bord.md l. 91 laissée (accueil de l'espace du cabinet, rien du lot 1)	1
+critique-du-releve §2.8	effet croisé avec W29			ab37 ; NEW-commission-paiement-en-ligne (Annonce : page « Paiement en ligne » au propriétaire et au responsable)	1
+critique-du-releve §2.9	tailles des fichiers			NEW-commission-paiement-en-ligne (fichier à part) ; tous les fichiers sous 40 000 caractères (controle.py)	1

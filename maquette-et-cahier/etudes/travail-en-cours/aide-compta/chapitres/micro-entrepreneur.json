@@ -1,0 +1,281 @@
+{
+ "id": "micro-entrepreneur",
+ "titre": "Vous êtes micro-entrepreneur",
+ "page": "Livre des recettes",
+ "partie": "societe/livres-du-micro-entrepreneur",
+ "moment": "cas",
+ "fonction": "",
+ "seul": "PILIQI remplit vos livres depuis vos factures, vos tickets et vos achats. Vous les téléchargez. Vous déclarez vos recettes ailleurs.",
+ "avec": "Vous pouvez envoyer les livres téléchargés à votre comptable.",
+ "but": "Pour une entreprise individuelle au régime micro (impôt calculé sur vos recettes). La loi vous demande un livre des recettes et, selon votre activité, un registre des achats.",
+ "avant": [
+  "Vos factures et tickets faits dans PILIQI, avec leurs paiements notés",
+  "Vos factures d’achat et vos charges validées"
+ ],
+ "etapes": [
+  "Ouvrez « Livre des recettes » : choisissez la période avec « Du » et « Au ».",
+  "Choisissez « Télécharger (PDF) » ou « Télécharger (tableur) » et gardez le fichier.",
+  "Ouvrez « Registre des achats » si le menu vous le propose, et faites de même.",
+  "Déclarez vos recettes hors de PILIQI, sur autoentrepreneur.urssaf.fr, chaque mois ou chaque trimestre selon votre choix."
+ ],
+ "groupes": [
+  {
+   "t": "Choisir la période des livres",
+   "champs": [
+    {
+     "c": "Du",
+     "q": "Le premier jour voulu.",
+     "o": "",
+     "e": "01/11/2027",
+     "a": ""
+    },
+    {
+     "c": "Au",
+     "q": "Le dernier jour voulu.",
+     "o": "",
+     "e": "30/11/2027",
+     "a": "Une période qui touche le début d’un régime réel s’arrête la veille."
+    },
+    {
+     "c": "Établissement",
+     "q": "L’établissement dont vous voulez le livre.",
+     "o": "La liste.",
+     "e": "Atelier Lemoine · Lyon 3e",
+     "a": "Avec plusieurs établissements, vérifiez que vos totaux les comptent tous."
+    },
+    {
+     "c": "Télécharger (PDF)",
+     "libre": true,
+     "q": "Le livre prêt à imprimer. « Télécharger (tableur) » le donne en tableau.",
+     "o": "En haut de chaque livre.",
+     "e": "Livre des recettes de novembre 2027",
+     "a": "Une vente faite hors de PILIQI n’y est pas. Ajoutez-la à vos propres comptes."
+    }
+   ]
+  },
+  {
+   "t": "Ce que PILIQI écrit seul, sans saisie de votre part",
+   "champs": [
+    {
+     "c": "Livre des recettes",
+     "libre": true,
+     "q": "Chaque recette perçue, avec sa pièce, son client et son mode de paiement. Les espèces, les ventes et les services sont distingués.",
+     "o": "Vos factures, tickets, avoirs et remboursements notés.",
+     "e": "FAC-ATL-2027-000041 · Service · 89,00 €",
+     "a": "Encaissez et notez chaque paiement : sinon, le livre est faux."
+    },
+    {
+     "c": "Registre des achats",
+     "libre": true,
+     "q": "Vos factures d’achat validées, leurs avoirs et vos achats de fournitures. En franchise en base de TVA, toutes vos autres charges validées aussi.",
+     "o": "Vos factures d’achat et la page « Charges ».",
+     "e": "FA-88213 · 186,40 €",
+     "a": "Une facture non validée n’y apparaît pas."
+    }
+   ]
+  },
+  {
+   "t": "Si l’« À faire » parle d’un plafond dépassé",
+   "champs": [
+    {
+     "c": "Motif (obligatoire)",
+     "q": "Avec « Rester au régime micro », écrivez pourquoi l’entreprise reste au micro. Le message quitte l’« À faire ».",
+     "o": "Votre situation, vue avec un comptable ou les impôts.",
+     "e": "Une partie des ventes de 2027 vient de la cession de matériel de l’atelier.",
+     "a": "Ce texte ne change pas la loi. Vérifiez d’abord que vous pouvez vraiment rester au micro."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Votre déclaration de recettes, hors de PILIQI",
+   "tete": [
+    "Question",
+    "Réponse"
+   ],
+   "lignes": [
+    [
+     "Où la faire ?",
+     "Sur autoentrepreneur.urssaf.fr. PILIQI ne la remplit pas et ne l’envoie pas."
+    ],
+    [
+     "Quel montant ?",
+     "Les recettes encaissées dans la période : le total de votre livre, plus vos ventes faites hors de PILIQI."
+    ],
+    [
+     "Ventes et services ?",
+     "Déclarez-les séparément. Le livre donne les deux totaux."
+    ],
+    [
+     "Vous facturez la TVA ?",
+     "Déclarez les recettes sans la TVA."
+    ],
+    [
+     "Aucune recette ?",
+     "Faites la déclaration quand même, à zéro."
+    ],
+    [
+     "Et l’impôt sur le revenu ?",
+     "Reportez aussi vos recettes de l’année dans votre déclaration de revenus."
+    ]
+   ]
+  },
+  {
+   "t": "Les plafonds, hors TVA, de 2026 à 2028",
+   "tete": [
+    "Votre activité",
+    "Plafond par année"
+   ],
+   "lignes": [
+    [
+     "Toutes les ventes (commerçant, artisan)",
+     "203 100 €"
+    ],
+    [
+     "Les services (commerçant, artisan), sans les repas sur place ni les nuits d’hôtel de tourisme",
+     "83 600 €"
+    ],
+    [
+     "Meublés de tourisme non classés",
+     "15 000 €"
+    ],
+    [
+     "Profession libérale (micro-BNC), recettes reçues",
+     "83 600 €"
+    ]
+   ]
+  },
+  {
+   "t": "Comment lire les plafonds",
+   "tete": [
+    "Situation",
+    "Effet"
+   ],
+   "lignes": [
+    [
+     "Un seul dépassement",
+     "Un message vous prévient. Rien n’est bloqué."
+    ],
+    [
+     "Deux années de suite au-dessus",
+     "Le régime réel s’applique au 1er janvier suivant."
+    ],
+    [
+     "Année de début d’activité",
+     "Le montant est ramené à une année entière."
+    ],
+    [
+     "Somme égale au plafond",
+     "Elle ne dépasse pas."
+    ],
+    [
+     "TVA : franchise en base",
+     "Elle a ses propres plafonds, différents."
+    ]
+   ]
+  },
+  {
+   "t": "Ce que la loi ne demande pas au régime micro",
+   "tete": [
+    "Document",
+    "Au micro"
+   ],
+   "lignes": [
+    [
+     "Clôture et inventaire",
+     "Non"
+    ],
+    [
+     "Comptes annuels et liasse",
+     "Non"
+    ],
+    [
+     "FEC (fichier des écritures)",
+     "Non"
+    ],
+    [
+     "Registre des achats, activité de services seule, hors franchise en base",
+     "Non"
+    ]
+   ]
+  },
+  {
+   "t": "Si vous passez au régime réel",
+   "tete": [
+    "À faire",
+    "Où"
+   ],
+   "lignes": [
+    [
+     "Enregistrer le nouveau régime et sa date",
+     "« Paramètres fiscaux », « Ajouter un régime »"
+    ],
+    [
+     "Ajouter la fonction « Comptabilité »",
+     "La loi demande alors une comptabilité"
+    ],
+    [
+     "Préparer le bilan d’ouverture (ce que vous avez et devez au départ)",
+     "Voir « Reprendre votre comptabilité d’avant »"
+    ],
+    [
+     "Garder les livres des jours d’avant",
+     "Ils s’arrêtent la veille du régime réel"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Le livre des recettes de novembre 2027 d’EI Atelier Lemoine",
+   "champs": [
+    [
+     "Du",
+     "01/11/2027"
+    ],
+    [
+     "Au",
+     "30/11/2027"
+    ],
+    [
+     "Établissement",
+     "Atelier Lemoine · Lyon 3e"
+    ]
+   ],
+   "note": "Total : 1 035,30 €, dont 358,30 € de ventes et 677,00 € de services, et 179,30 € en espèces."
+  }
+ ],
+ "suite": [
+  "Le livre se totalise à la fin de chaque trimestre et de l’année.",
+  "Les ventes de moins de 76 € d’un même jour tiennent sur une ligne.",
+  "Un remboursement noté apparaît en moins, à sa date."
+ ],
+ "regles": [
+  "RMR12",
+  "RMR13",
+  "RMR14",
+  "RMR15",
+  "RMR16",
+  "RMR17",
+  "RMR18",
+  "RMR19",
+  "RMR20",
+  "RMR23",
+  "RMR24",
+  "RMR25",
+  "RMR26",
+  "RMR28",
+  "RMR30",
+  "RMR32",
+  "EAF63",
+  "EAF64",
+  "EAF65",
+  "CCB28"
+ ],
+ "ecrans": [
+  "678",
+  "679",
+  "684"
+ ]
+}

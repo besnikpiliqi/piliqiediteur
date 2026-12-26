@@ -1,0 +1,1695 @@
+[
+ {
+  "id": "donner-accord-declaration-tva-comptable",
+  "partie": "societe/declaration-ca3",
+  "q": "Comment donner mon accord sur la déclaration de TVA de mon comptable ?",
+  "r": [
+   "Ouvrez « TVA » : quand la CA3 préparée par votre cabinet attend, seul le propriétaire donne l’accord. Il faut les fonctions « Votre comptable » et « TVA en temps réel ». S’il y a une TVA à payer, un compte de paiement doit déjà être enregistré. La DGFiP, l’administration des impôts, prélève ensuite la somme à l’échéance."
+  ],
+  "pas": [
+   "Cliquez sur « Donner mon accord ».",
+   "Choisissez le compte qui paiera et le montant à prélever.",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "valider",
+   "signer",
+   "télétransmettre",
+   "prélèvement",
+   "approuver"
+  ],
+  "gestes": [
+   "Donner mon accord"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "DTV22",
+   "DTV36",
+   "DTV46",
+   "DTV48",
+   "AFO28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ne-comprends-pas-montant-poser",
+  "partie": "societe/declaration-ca3",
+  "q": "Je ne comprends pas un montant : comment poser une question à mon comptable ?",
+  "r": [
+   "Au lieu de donner votre accord, cliquez sur « Poser une question ». Seul le propriétaire le peut, avec la fonction « TVA en temps réel ». Votre comptable vous répond dans « Échanges » ; donnez ensuite votre accord quand sa réponse vous convient."
+  ],
+  "pas": [
+   "Ouvrez « TVA ».",
+   "Cliquez sur « Poser une question ».",
+   "Écrivez votre question.",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "doute",
+   "explication",
+   "demander",
+   "cabinet",
+   "chiffre bizarre"
+  ],
+  "gestes": [
+   "Poser une question"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "DTV36"
+  ],
+  "doute": "Les règles ne disent pas où se lit la réponse du comptable à une question posée sur la CA3."
+ },
+ {
+  "id": "montant-change-apres-accord-passe",
+  "partie": "societe/declaration-ca3",
+  "q": "Un montant a changé après mon accord : que se passe-t-il ?",
+  "r": [
+   "L’accord déjà donné tombe. Votre comptable recalcule la CA3 et vous la renvoie pour un nouvel accord. Cela vaut tant qu’elle n’est pas télétransmise.",
+   "Si la DGFiP la rejette, votre comptable la reprend et vous redemande votre accord. Ce circuit demande la fonction « TVA en temps réel »."
+  ],
+  "pas": [],
+  "mots": [
+   "recalcul",
+   "correction",
+   "rejet",
+   "annulé",
+   "nouvelle version"
+  ],
+  "gestes": [],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "DTV38",
+   "DTV40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-compte-paie-tva",
+  "partie": "societe/declaration-ca3",
+  "q": "Comment ajouter le compte qui paie la TVA ?",
+  "r": [
+   "Seul le propriétaire enregistre ce compte, trois au plus. Le compte doit être déclaré dans votre espace professionnel sur impots.gouv.fr, avec le mandat de prélèvement signé auprès de votre banque. PILIQI ne le vérifie pas."
+  ],
+  "pas": [
+   "Dans la fenêtre d’accord ou dans « Paramètres fiscaux », cliquez sur « Ajouter un compte ».",
+   "Saisissez le titulaire, l’IBAN et le BIC.",
+   "Confirmez avec la double authentification."
+  ],
+  "mots": [
+   "RIB",
+   "débit",
+   "SEPA",
+   "télérèglement",
+   "numéro bancaire"
+  ],
+  "gestes": [
+   "Ajouter un compte"
+  ],
+  "fonction": null,
+  "regles": [
+   "DTV47",
+   "DTV48",
+   "CEQ98"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "trouver-chaque-case-ca3",
+  "partie": "societe/declaration-ca3",
+  "q": "Où trouver chaque case de ma CA3 ?",
+  "r": [
+   "Avec la fonction « TVA en temps réel », ouvrez « TVA ». La CA3 de la période y montre chaque ligne avec son numéro, son montant et ce qu’elle veut dire. « Comment ce montant est calculé » détaille le calcul.",
+   "Une ligne que PILIQI ne sait pas justifier reste vide : voyez-la avec votre comptable."
+  ],
+  "pas": [],
+  "mots": [
+   "formulaire",
+   "3310",
+   "détail",
+   "report",
+   "impots.gouv.fr"
+  ],
+  "gestes": [],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "DTV24",
+   "DTV62",
+   "DTV67"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-noter-ca3-deposee-seul",
+  "partie": "societe/declaration-ca3",
+  "q": "J’ai déposé ma CA3 moi-même : comment la noter ?",
+  "r": [
+   "Avec la fonction « TVA en temps réel », la page « TVA » enregistre une déclaration déposée hors de PILIQI, une fois sa période finie. Seul le propriétaire ou le comptable la note. Une note ne s’efface pas : en cas d’erreur, notez de nouveau la période, avec un motif."
+  ],
+  "pas": [
+   "Ouvrez « TVA » et cliquez sur « Noter une CA3 ».",
+   "Indiquez la période, les montants et la date de dépôt.",
+   "Joignez l’accusé de réception de la DGFiP.",
+   "Saisissez le code à 6 chiffres, puis « Noter la CA3 »."
+  ],
+  "mots": [
+   "sans comptable",
+   "enregistrer",
+   "impots.gouv.fr",
+   "déclaration faite",
+   "hors logiciel"
+  ],
+  "gestes": [
+   "Noter la CA3"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "DTV52",
+   "DTV53"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "demander-remboursement-credit-tva",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Comment demander le remboursement de mon crédit de TVA ?",
+  "r": [
+   "La demande se fait sur la ligne 26 de la CA3 : votre comptable la prépare, ou vous la déposez vous-même puis la notez, avec la fonction « TVA en temps réel ».",
+   "Il faut au moins 760 € en cours d’année, ou 150 € en décembre ou au quatrième trimestre."
+  ],
+  "pas": [
+   "Sur votre CA3, remplissez la ligne 26, puis déposez-la avec le formulaire n° 3519.",
+   "Ouvrez « TVA » et cliquez sur « Noter une CA3 ».",
+   "Indiquez le montant demandé et le code, puis « Noter la CA3 »."
+  ],
+  "mots": [
+   "restitution",
+   "trop payé",
+   "3519",
+   "rembourser",
+   "excédent"
+  ],
+  "gestes": [],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "PRR32",
+   "PRR34",
+   "DTV52",
+   "DTV53"
+  ],
+  "doute": "Les règles lues ne disent pas si le formulaire de remboursement joint à la CA3 se remplit dans PILIQI."
+ },
+ {
+  "id": "noter-reponse-impots-remboursement",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Comment noter la réponse des impôts sur mon remboursement ?",
+  "r": [
+   "Avec la fonction « TVA en temps réel », « Noter la décision » enregistre la réponse des impôts. Une part refusée pour la forme revient dans le crédit à reporter ; une part refusée au fond ne revient pas."
+  ],
+  "pas": [
+   "Ouvrez « TVA », tableau « Report du crédit de TVA », et cliquez sur « voir ».",
+   "Cliquez sur « Noter la décision ».",
+   "Indiquez la date et la répartition du montant.",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "accordé",
+   "rejet",
+   "courrier",
+   "service des impôts",
+   "versé"
+  ],
+  "gestes": [
+   "Noter la décision"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "PRR32",
+   "PRR33"
+  ],
+  "doute": "Les règles ne disent pas quel compte peut noter la décision des impôts."
+ },
+ {
+  "id": "quest-prorata-tva-suis-concerne",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Qu’est-ce que le prorata de TVA, et suis-je concerné ?",
+  "r": [
+   "Le prorata est la part de la TVA que vous déduisez sur une dépense qui sert à la fois à des ventes taxées et à des ventes exonérées.",
+   "Il vous concerne si vous êtes au réel normal ou au régime agricole et avez déclaré un motif d’exonération sans droit à déduction. Il se calcule sur la part de vos ventes qui ouvrent ce droit."
+  ],
+  "pas": [],
+  "mots": [
+   "mixte",
+   "récupérer la TVA",
+   "pourcentage",
+   "charges",
+   "activité double"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PRR13",
+   "PRR14",
+   "PRR15",
+   "PRR16"
+  ],
+  "doute": "Les règles ne disent pas clairement quelle fonction ouvre le prorata, « Charges » ou « TVA en temps réel »."
+ },
+ {
+  "id": "confirmer-prorata-fin-dannee",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Comment confirmer mon prorata en fin d’année ?",
+  "r": [
+   "L’année finie, PILIQI calcule le prorata définitif et la personne qui valide les charges le confirme, avec la fonction « Charges » : votre comptable s’il le fait, sinon le propriétaire.",
+   "La différence se régularise sur la déclaration en cours, au plus tard sur celle déposée avant le 25 avril."
+  ],
+  "pas": [
+   "Ouvrez « Paramètres fiscaux », puis « Prorata de déduction ».",
+   "Cliquez sur « Confirmer le prorata définitif ».",
+   "S’il est faux, choisissez « Corriger avec un motif », puis « Enregistrer la correction »."
+  ],
+  "mots": [
+   "clôture annuelle",
+   "régularisation",
+   "ajustement",
+   "année précédente",
+   "déclaration d’avril"
+  ],
+  "gestes": [
+   "Confirmer le prorata définitif",
+   "Corriger avec un motif",
+   "Enregistrer la correction"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "PRR18",
+   "CHT17"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-saisir-prorata-previsionnel",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "Charge mixte impossible à valider : comment saisir le prorata prévisionnel ?",
+  "r": [
+   "Sans prorata de l’année précédente, saisissez les deux sommes prévues : les ventes qui ouvrent droit à déduction et toutes les ventes. Aucune charge mixte ne se valide avant.",
+   "Le geste revient à qui valide les charges, avec la fonction « Charges » : votre comptable, sinon le propriétaire. Un ancien prorata inadapté se dit « Le dire non représentatif »."
+  ],
+  "pas": [
+   "Ouvrez « Paramètres fiscaux », puis « Prorata de déduction ».",
+   "Cliquez sur « Saisir le prévisionnel ».",
+   "Indiquez les deux sommes et cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "estimation",
+   "premier exercice",
+   "charge bloquée",
+   "démarrage",
+   "pourcentage"
+  ],
+  "gestes": [
+   "Enregistrer (prorata prévisionnel)",
+   "Le dire non représentatif"
+  ],
+  "fonction": "Charges",
+  "regles": [
+   "PRR17",
+   "CHT17"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-indiquer-credit-depart",
+  "partie": "societe/credit-de-tva-et-prorata",
+  "q": "J’avais un crédit de TVA avant PILIQI : où l’indiquer ?",
+  "r": [
+   "Avec la fonction « TVA en temps réel », indiquez sur la page « TVA » le crédit d’une déclaration déposée depuis votre arrivée, une fois la période finie. Saisissez-le en négatif, ou 0 € sans crédit : un montant positif est refusé.",
+   "Seul le propriétaire ou le comptable le saisit ; la saisie du propriétaire reste à vérifier par le comptable."
+  ],
+  "pas": [
+   "Cliquez sur « Indiquer mon crédit de TVA ».",
+   "Choisissez la période et saisissez le montant.",
+   "Cliquez sur « Enregistrer »."
+  ],
+  "mots": [
+   "report",
+   "ancien solde",
+   "reprise",
+   "modifier",
+   "à nouveau"
+  ],
+  "gestes": [
+   "Enregistrer (crédit de départ)"
+  ],
+  "fonction": "TVA en temps réel",
+  "regles": [
+   "PRR37",
+   "PRR38",
+   "PRR39",
+   "PRR42",
+   "PRR43"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "vends-particuliers-europe-quelle-tva",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Je vends à des particuliers en Europe : quelle TVA ?",
+  "r": [
+   "Tant que vos ventes à distance à des particuliers d’autres pays de l’Union n’ont dépassé 10 000 € HT ni l’année dernière ni cette année, c’est la TVA française. Au-delà, ou dès que vous êtes inscrit au guichet unique, c’est la TVA du pays du client.",
+   "Cela vaut pour les établissements de métropole et de Corse. Les services électroniques entrent dans le même total."
+  ],
+  "pas": [],
+  "mots": [
+   "internet",
+   "e-commerce",
+   "Belgique",
+   "envoi",
+   "colis",
+   "étranger"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TER70",
+   "TER71",
+   "GUO15",
+   "GUO16",
+   "GUO22"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "passe-dela-10-000-ventes",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Que se passe-t-il au-delà de 10 000 € de ventes en Europe ?",
+  "r": [
+   "PILIQI prévient à 8 000 €. Sans inscription au guichet unique, il refuse la vente qui ferait dépasser 10 000 €.",
+   "Si le dépassement vient de ventes faites hors de PILIQI, le propriétaire le signale, et cette case ne se décoche plus : les ventes à distance sont alors refusées jusqu’à la fin de l’année suivante, sauf inscription."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », ouvrez « Ventes à distance dans l’Union ».",
+   "Sous « Seuil dépassé hors de PILIQI », cliquez sur « Cocher la case »."
+  ],
+  "mots": [
+   "plafond",
+   "vente bloquée",
+   "refus",
+   "OSS",
+   "limite"
+  ],
+  "gestes": [
+   "Cocher la case"
+  ],
+  "fonction": null,
+  "regles": [
+   "TER71",
+   "TER73",
+   "GUO90"
+  ],
+  "doute": "Aucune règle ni aucun écran ne dit d’où s’ouvre la page « Ventes à distance dans l’Union », surtout sans la fonction « TVA en temps réel »."
+ },
+ {
+  "id": "noter-inscription-guichet-unique",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Comment noter mon inscription au guichet unique ?",
+  "r": [
+   "Inscrivez-vous d’abord sur impots.gouv.fr, puis le propriétaire note l’inscription dans PILIQI. Elle n’est pas possible en franchise de TVA, au remboursement agricole ni en activité exonérée. À partir de sa date d’effet, chaque vente à distance se taxe au taux du pays du client, même sous 10 000 €, pour l’année de la demande et les deux suivantes au moins.",
+   "Notée par erreur, elle s’annule avec « Annuler cette note », un motif et votre code, tant qu’aucune vente n’a été taxée au guichet."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », ouvrez « Ventes à distance dans l’Union ».",
+   "Cliquez sur « Noter l’inscription ».",
+   "Indiquez les dates de demande et d’effet.",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "OSS",
+   "s’enregistrer",
+   "one stop shop",
+   "guichet européen",
+   "immatriculation"
+  ],
+  "gestes": [
+   "Noter l’inscription",
+   "Annuler cette note"
+  ],
+  "fonction": null,
+  "regles": [
+   "GUO19",
+   "GUO20",
+   "GUO21",
+   "GUO22",
+   "GUO86",
+   "GUO90",
+   "GUO17"
+  ],
+  "doute": "Aucune règle ni aucun écran ne dit d’où s’ouvre la page « Ventes à distance dans l’Union », surtout sans la fonction « TVA en temps réel »."
+ },
+ {
+  "id": "declarer-payer-tva-guichet-unique",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Comment déclarer et payer la TVA du guichet unique ?",
+  "r": [
+   "PILIQI prépare la déclaration de chaque trimestre, mais ne la transmet pas. Vous la déposez sur impots.gouv.fr avant la fin du mois qui suit, même sans vente, puis payez par virement. Le propriétaire, l’expert-comptable déclaré ou le chef de mission note ensuite le dépôt et le paiement."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », ouvrez « Ventes à distance dans l’Union », puis « Guichet unique (OSS) », et téléchargez la déclaration.",
+   "Déposez-la sur impots.gouv.fr.",
+   "Cliquez sur « Noter le dépôt ».",
+   "Payez, puis cliquez sur « Noter le paiement »."
+  ],
+  "mots": [
+   "date limite",
+   "échéance",
+   "régler",
+   "référence",
+   "accusé"
+  ],
+  "gestes": [
+   "Noter le dépôt",
+   "Noter le paiement"
+  ],
+  "fonction": null,
+  "regles": [
+   "GUO58",
+   "GUO59",
+   "GUO63",
+   "GUO68",
+   "GUO69",
+   "GUO90"
+  ],
+  "doute": "Aucune règle ni aucun écran ne dit d’où s’ouvre la page « Ventes à distance dans l’Union », surtout sans la fonction « TVA en temps réel »."
+ },
+ {
+  "id": "plus-sortir-du-guichet-unique",
+  "partie": "societe/guichet-unique-oss",
+  "q": "Comment noter la fin de mon inscription au guichet unique ?",
+  "r": [
+   "Demandez d’abord la sortie sur impots.gouv.fr, au moins 15 jours avant la fin du trimestre, puis le propriétaire la note dans PILIQI ; cette note ne s’efface pas. Ensuite, PILIQI refuse les ventes à distance, sauf nouvelle inscription notée. La dernière déclaration reste due."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », ouvrez « Ventes à distance dans l’Union » et cliquez sur « Noter la fin de l’inscription ».",
+   "Choisissez le motif : sortie demandée ou exclusion.",
+   "Cliquez sur « Noter la fin » et confirmez avec le code."
+  ],
+  "mots": [
+   "quitter",
+   "radiation",
+   "arrêter l’OSS",
+   "désinscription",
+   "mettre fin"
+  ],
+  "gestes": [
+   "Noter la fin"
+  ],
+  "fonction": null,
+  "regles": [
+   "GUO27",
+   "GUO28",
+   "GUO29",
+   "GUO31",
+   "GUO20",
+   "GUO90"
+  ],
+  "doute": "Aucune règle ni aucun écran ne dit d’où s’ouvre la page « Ventes à distance dans l’Union », surtout sans la fonction « TVA en temps réel »."
+ },
+ {
+  "id": "regime-tva",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Où choisir mon régime de TVA ?",
+  "r": [
+   "Dans « Paramètres fiscaux » : réel normal (mensuel ou trimestriel), franchise en base, régime agricole ou activité exonérée (déclarez d’abord un motif d’exonération). En métropole, Corse, Guadeloupe, Martinique ou à La Réunion, choisissez-le avant votre première vente.",
+   "Seul le propriétaire, ou un administrateur qu’il y autorise, change ces réglages."
+  ],
+  "pas": [
+   "Choisissez le « Régime de TVA » et sa date d’effet.",
+   "Cliquez sur « Enregistrer », ou sur « Choisir ce régime » pour un régime sans TVA.",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "réglage",
+   "assujetti",
+   "micro",
+   "option",
+   "changer de régime"
+  ],
+  "gestes": [
+   "Enregistrer (régime de TVA)",
+   "Choisir ce régime"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC57",
+   "SOC58",
+   "SOC59",
+   "SOC68",
+   "SOC70",
+   "TEX74",
+   "TEX78",
+   "PTV133"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "franchise-tva",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Je suis en franchise de TVA : que change PILIQI ?",
+  "r": [
+   "Vous vendez sans TVA, au même prix, avec la mention de la franchise. PILIQI n’affiche aucune TVA ni déclaration.",
+   "Il suit vos plafonds, mais ne voit pas vos autres ventes. Dans « Franchise en base », confirmez qu’elles restent sous les plafonds. « Ma profession » sert aux avocats, auteurs et artistes-interprètes."
+  ],
+  "pas": [],
+  "mots": [
+   "micro-entrepreneur",
+   "auto-entrepreneur",
+   "293 B",
+   "seuil",
+   "facture hors taxe"
+  ],
+  "gestes": [
+   "Certifier",
+   "Enregistrer (profession)"
+  ],
+  "fonction": null,
+  "regles": [
+   "TEX64",
+   "SOC77",
+   "SOC78",
+   "SOC88",
+   "AFO57",
+   "TEX74"
+  ],
+  "doute": "Le bouton qui confirme les ventes faites ailleurs porte un mot que la consigne interdit : la réponse décrit le geste sans le nommer."
+ },
+ {
+  "id": "depasse-plafond-franchise",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Je dépasse le plafond de la franchise : que faire ?",
+  "r": [
+   "PILIQI refuse la vente qui dépasserait le plafond de l’année : choisissez un régime avec TVA, puis refaites-la. Si le dépassement vient de ventes hors de PILIQI, déclarez-le : toute vente en franchise est alors refusée jusqu’à ce que vous choisissiez un régime avec TVA.",
+   "Plafond de l’année précédente dépassé : la franchise cesse le 1er janvier."
+  ],
+  "pas": [
+   "Ouvrez « Paramètres fiscaux », puis « Franchise en base ».",
+   "Cliquez sur « Signaler un dépassement ».",
+   "Indiquez la date ou l’année, puis cliquez sur « Signaler »."
+  ],
+  "mots": [
+   "seuil",
+   "vente refusée",
+   "sortir de la franchise",
+   "micro",
+   "chiffre d’affaires"
+  ],
+  "gestes": [
+   "Signaler"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC85",
+   "SOC86",
+   "SOC88",
+   "SOC89"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "mensuelle-trimestrielle-choisir-rythme-tva",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Mensuelle ou trimestrielle : comment choisir le rythme de ma TVA ?",
+  "r": [
+   "Le trimestriel reste possible jusqu’à 1 000 000 € de ventes HT l’année précédente et 1 100 000 € l’année en cours. Au-delà, c’est mensuel. Vous pouvez aussi opter pour le mensuel.",
+   "Si un seuil est franchi, « À faire » le signale : « Passer au mensuel ». Rien ne change sans votre geste."
+  ],
+  "pas": [
+   "Ouvrez « Paramètres fiscaux » et cliquez sur « Changer le rythme ».",
+   "Choisissez la date d’effet, enregistrez et confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "CA3",
+   "périodicité",
+   "tous les mois",
+   "tous les trimestres",
+   "fréquence"
+  ],
+  "gestes": [
+   "Changer le rythme",
+   "Enregistrer (rythme de la CA3)",
+   "Passer au mensuel"
+  ],
+  "fonction": null,
+  "regles": [
+   "TEX78",
+   "TEX81",
+   "TEX82",
+   "TEX84",
+   "SOC63",
+   "TEX74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quest-loption-debits",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Qu’est-ce que l’option pour les débits ?",
+  "r": [
+   "Pour les services, la TVA est normalement due à l’encaissement. Avec l’option pour les débits, elle est due dès la facture. Elle vaut pour tous les services de la société et commence le premier jour d’un mois.",
+   "Seul le propriétaire, ou un administrateur qu’il y autorise, change ces réglages."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », cliquez sur « Opter » ou « Renoncer à l’option ».",
+   "Choisissez la date et confirmez avec le code."
+  ],
+  "mots": [
+   "paiement du client",
+   "facturation",
+   "prestations",
+   "exigibilité",
+   "acompte"
+  ],
+  "gestes": [
+   "Opter",
+   "Renoncer à l’option"
+  ],
+  "fonction": null,
+  "regles": [
+   "TEX68",
+   "TEX69",
+   "TEX74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suis-exonere-tva-sante-formation",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Je suis exonéré de TVA (enseignement, logement…) : où l’indiquer ?",
+  "r": [
+   "Dans « Paramètres fiscaux », avec « Motifs d’exonération ». La liste propose l’enseignement scolaire et supérieur et la location de logements. La formation professionnelle continue n’est pas dans ces premiers motifs.",
+   "Seul le propriétaire, ou un administrateur qu’il autorise, les change."
+  ],
+  "pas": [
+   "Cliquez sur « Motifs d’exonération » puis « Ajouter un motif ».",
+   "Choisissez le motif et sa date, puis « Déclarer ».",
+   "Pour le retirer, cliquez sur « Retirer » et donnez la date.",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "sans TVA",
+   "école",
+   "cours",
+   "loyer",
+   "location",
+   "activité libérale"
+  ],
+  "gestes": [
+   "Déclarer",
+   "Retirer (motif d’exonération)"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC72",
+   "PTV133",
+   "PTV134",
+   "TEX74"
+  ],
+  "doute": "La formation professionnelle continue ne figure pas parmi les premiers motifs d’exonération des règles, alors que la question la cite."
+ },
+ {
+  "id": "changer-fin-exercice",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Comment changer la fin de mon exercice ?",
+  "r": [
+   "Choisissez le « Mois de fin d’exercice » dans « Paramètres fiscaux ». Il se verrouille à la première vente ; au régime micro et à la déclaration contrôlée, c’est toujours décembre. PILIQI garde aussi la date de fin de l’exercice en cours, à confirmer.",
+   "Ensuite, seul un changement légal de la date de clôture, sur procès-verbal, le modifie : envoyez-le par « Écrire à l’éditeur », au menu du compte."
+  ],
+  "pas": [
+   "Choisissez le mois et cliquez sur « Enregistrer ».",
+   "Si on vous le demande, cliquez sur « Confirmer la date ».",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "date de bilan",
+   "année comptable",
+   "décembre",
+   "premier exercice"
+  ],
+  "gestes": [
+   "Enregistrer (page)",
+   "Confirmer la date",
+   "Confirmer"
+  ],
+  "fonction": null,
+  "regles": [
+   "CAC91",
+   "CAC93",
+   "CAC95",
+   "TEX74"
+  ],
+  "doute": "La démarche à suivre pour un changement légal de clôture après la première vente n’est pas décrite au client."
+ },
+ {
+  "id": "indiquer-regime-dimpot-micro-reel",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Comment indiquer mon régime d’impôt (micro ou réel) ?",
+  "r": [
+   "Ce réglage existe seulement pour une entreprise individuelle à l’impôt sur le revenu. Choisissez micro-BIC, micro-BNC, réel simplifié, réel normal ou déclaration contrôlée ; un régime réel demande sa raison. Il prend effet un 1er janvier ou à votre début d’activité."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », cliquez sur « Ajouter un régime ».",
+   "Choisissez le régime et la date d’effet.",
+   "Cliquez sur « Enregistrer » et confirmez avec le code."
+  ],
+  "mots": [
+   "micro-entreprise",
+   "bénéfices",
+   "auto-entrepreneur",
+   "libéral",
+   "IR"
+  ],
+  "gestes": [
+   "Enregistrer (régime d’imposition des bénéfices)"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC76",
+   "TEX74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "suis-trompe-reglage-fiscal-lannuler",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Je me suis trompé dans un réglage fiscal : comment l’annuler ?",
+  "r": [
+   "Vous pouvez l’annuler tant qu’aucun document émis ni aucune période déclarée ne l’a utilisé ; un changement encore « À venir » s’annule toujours. Sinon, ajoutez un nouveau réglage avec sa date d’effet. La ligne annulée reste visible, barrée."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », ouvrez « Historique des réglages ».",
+   "Cliquez sur « Corriger » sur la ligne.",
+   "Écrivez le motif et le code à 6 chiffres, puis « Annuler cette saisie »."
+  ],
+  "mots": [
+   "erreur",
+   "revenir en arrière",
+   "supprimer",
+   "mauvaise date",
+   "défaire"
+  ],
+  "gestes": [
+   "Annuler cette saisie"
+  ],
+  "fonction": null,
+  "regles": [
+   "TEX73",
+   "TEX74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "quest-globalisation-tva-marge",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Qu’est-ce que la globalisation de la TVA sur la marge ?",
+  "r": [
+   "C’est un réglage facultatif : la TVA sur la marge se calcule une fois par période de déclaration, sur toutes les ventes et tous les achats d’objets d’occasion, au lieu d’objet par objet. Il vaut pour toute la société et commence au premier jour d’une période."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », cliquez sur « Ajouter un réglage daté ».",
+   "Choisissez la date d’effet, puis « Enregistrer »."
+  ],
+  "mots": [
+   "brocante",
+   "relevé",
+   "dépôt-vente",
+   "revente",
+   "marge globale"
+  ],
+  "gestes": [
+   "Enregistrer (globalisation de la marge)"
+  ],
+  "fonction": null,
+  "regles": [
+   "TVM37",
+   "TVM39",
+   "TVM42",
+   "TEX74"
+  ],
+  "doute": "La globalisation est prévue avec le registre des objets : elle peut manquer tant que ce lot n’est pas codé."
+ },
+ {
+  "id": "etablissement-saint-martin-regler-tgca",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Mon établissement est à Saint-Martin : comment régler la TGCA ?",
+  "r": [
+   "Saisissez le numéro d’identification TGCA de la société avant votre première vente à Saint-Martin. La TGCA est due à l’encaissement, sauf option pour les débits. L’état est mensuel, ou trimestriel si la TGCA de l’année est inférieure à 2 000 €."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », ouvrez « TGCA de Saint-Martin ».",
+   "Cliquez sur « Changer », remplissez, puis « Enregistrer ».",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "Antilles",
+   "taxe générale",
+   "chiffre d’affaires",
+   "vente refusée",
+   "outre-mer"
+  ],
+  "gestes": [
+   "Enregistrer (TGCA)"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC62",
+   "SOC75",
+   "TEX74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-comptes-paiement-impots",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Comment ajouter ou retirer un compte de paiement des impôts ?",
+  "r": [
+   "Dans « Paramètres fiscaux », carte « Comptes de paiement des impôts ». Seul le propriétaire les gère, trois au plus. Un compte retiré reste visible ; un accord sur une CA3 qui l’avait choisi tombe."
+  ],
+  "pas": [
+   "Cliquez sur « Ajouter un compte », puis « Enregistrer le compte ».",
+   "Pour en ôter un, cliquez sur « Retirer », puis « Retirer le compte ».",
+   "Confirmez avec la double authentification."
+  ],
+  "mots": [
+   "RIB",
+   "IBAN",
+   "prélèvement",
+   "banque",
+   "supprimer"
+  ],
+  "gestes": [
+   "Enregistrer le compte",
+   "Retirer le compte"
+  ],
+  "fonction": null,
+  "regles": [
+   "DTV47",
+   "CEQ98"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-groupe-tva-assujetti-unique",
+  "partie": "societe/parametres-fiscaux",
+  "q": "Ma société entre dans un groupe TVA : que se passe-t-il ?",
+  "r": [
+   "PILIQI ne gère pas encore les membres d’un groupe TVA, appelé assujetti unique : tant que la société l’est, aucune vente, facture, avoir, encaissement ni devis numéroté n’est possible.",
+   "Déclarez l’entrée, en principe au 1er janvier, puis la sortie le jour venu. Les ventes reprennent alors."
+  ],
+  "pas": [
+   "Dans « Paramètres fiscaux », saisissez la date d’entrée et « Enregistrer l’entrée ».",
+   "À la sortie, saisissez la date et « Enregistrer la sortie ».",
+   "Confirmez avec le code à 6 chiffres."
+  ],
+  "mots": [
+   "holding",
+   "filiale",
+   "256 C",
+   "vente bloquée",
+   "consolidation"
+  ],
+  "gestes": [
+   "Enregistrer l’entrée",
+   "Enregistrer la sortie"
+  ],
+  "fonction": null,
+  "regles": [
+   "SOC56",
+   "TEX74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-documents-a-verifier",
+  "partie": "societe/parametres-fiscaux",
+  "q": "« À faire » me demande de vérifier des documents : pourquoi ?",
+  "r": [
+   "Un réglage daté dans le passé, comme la fin de la franchise, fait lister les documents émis depuis cette date. Rien n’est recalculé. Vérifiez-les avec votre comptable ; un avoir et une nouvelle facture corrigent un document si besoin.",
+   "Seul le propriétaire, ou un administrateur qu’il y autorise, change ces réglages."
+  ],
+  "pas": [
+   "Ouvrez la liste depuis « À faire ».",
+   "Quand tout est vu, cliquez sur « C’est vérifié »."
+  ],
+  "mots": [
+   "alerte",
+   "ancienne TVA",
+   "rappel",
+   "factures à revoir",
+   "rétroactif"
+  ],
+  "gestes": [
+   "C’est vérifié"
+  ],
+  "fonction": null,
+  "regles": [
+   "TEX71",
+   "DEV54",
+   "SOC89"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "recevoir-obligatoire",
+  "partie": "societe/facture-electronique",
+  "q": "Dois-je recevoir des factures électroniques ?",
+  "r": [
+   "Oui, depuis le 1er septembre 2026, si vous avez un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion. PILIQI les reçoit à l’adresse de chacun de vos établissements, une fois la société connectée dans « Facture électronique »."
+  ],
+  "pas": [],
+  "mots": [
+   "obligation",
+   "loi",
+   "PDP",
+   "plateforme",
+   "agréée"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "FEL15",
+   "FEL22",
+   "FEL24"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "emettre-quand",
+  "partie": "societe/facture-electronique",
+  "q": "À partir de quand dois-je envoyer mes factures en électronique ?",
+  "r": [
+   "Depuis le 1er septembre 2026 pour les grandes entreprises et les entreprises de taille intermédiaire, à partir du 1er septembre 2027 pour les PME et les microentreprises. Vous pouvez commencer plus tôt.",
+   "Cela vaut si vous avez un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion."
+  ],
+  "pas": [],
+  "mots": [
+   "obligation",
+   "calendrier",
+   "échéance",
+   "réforme",
+   "date limite"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "FEL15",
+   "FEL17"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "activer-electronique",
+  "partie": "societe/facture-electronique",
+  "q": "Comment mettre en route la facture électronique ?",
+  "r": [
+   "La connexion se fait une fois pour toute la société, par le propriétaire. Rien ne part ni n’arrive avant l’accord signé, et rien ne part avant la validation de votre société."
+  ],
+  "pas": [
+   "Ouvrez « Facture électronique ».",
+   "Si on vous la demande, indiquez la taille avec « Déclarer la taille », puis « Déclarer ».",
+   "Cliquez sur « Connecter » et redonnez votre mot de passe.",
+   "Signez chez SUPER PDP, la plateforme agréée : représentant légal ou personne mandatée."
+  ],
+  "mots": [
+   "brancher",
+   "activer",
+   "démarrer",
+   "inscription",
+   "réforme"
+  ],
+  "gestes": [
+   "Connecter",
+   "Déclarer"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL14",
+   "FEL22",
+   "FEL23",
+   "FEL27",
+   "SOC73"
+  ],
+  "doute": "L’ordre entre la déclaration de la taille de l’entreprise et la connexion n’est pas fixé par les règles."
+ },
+ {
+  "id": "attribuer-facture-recue-etablissement",
+  "partie": "societe/facture-electronique",
+  "q": "Comment attribuer une facture reçue à un établissement ?",
+  "r": [
+   "Les factures dont le destinataire n’est pas sûr arrivent dans l’onglet « À attribuer ». Il vous faut être propriétaire ou avoir l’autorisation « Attribuer les factures reçues ».",
+   "Avec la fonction « Charges », une facture adressée à la société peut aussi devenir une charge : « Importer en charge de toute la société »."
+  ],
+  "pas": [
+   "Ouvrez « Facture électronique », onglet « À attribuer ».",
+   "Cliquez sur « Attribuer à » et choisissez l’établissement.",
+   "Cliquez sur « Attribuer »."
+  ],
+  "mots": [
+   "SIREN",
+   "fournisseur",
+   "perdue",
+   "introuvable",
+   "mal adressée"
+  ],
+  "gestes": [
+   "Attribuer",
+   "Importer en charge"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL32",
+   "FEL33",
+   "FEL45",
+   "FEL50",
+   "FEL120",
+   "FEL124"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "envoyer-factures-faites-avant-connexion",
+  "partie": "societe/facture-electronique",
+  "q": "Comment envoyer les factures faites avant la connexion ?",
+  "r": [
+   "Elles attendent dans l’onglet « À rattraper », pour le propriétaire ou qui a l’autorisation « Suivre la plateforme agréée ». Elles partent sous leur numéro, sans changement. Connectez d’abord la société."
+  ],
+  "pas": [
+   "Ouvrez « Facture électronique », onglet « À rattraper ».",
+   "Cliquez sur « Transmettre » pour une facture, ou sur « Tout transmettre ».",
+   "Confirmez dans la fenêtre."
+  ],
+  "mots": [
+   "anciennes",
+   "rattrapage",
+   "non transmise",
+   "arriérés",
+   "envoi groupé"
+  ],
+  "gestes": [
+   "Transmettre",
+   "Transmettre 5 factures"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL19",
+   "FEL100",
+   "FEL122"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "periodes-reporting-retard",
+  "partie": "societe/facture-electronique",
+  "q": "Que faire des périodes d’e-reporting en retard ?",
+  "r": [
+   "Une période regroupe les ventes aux particuliers et les encaissements déclarés à l’État. Elle est « En retard » quand la société s’est connectée après sa date d’obligation : envoyez-la depuis « À rattraper ». Les autres partent d’elles-mêmes.",
+   "Une journée corrigée après l’envoi se rectifie aussi d’elle-même. Si la plateforme rejette une période, « À faire » vous le dit : ouvrez cette période et confirmez « Transmettre la rectification »."
+  ],
+  "pas": [
+   "Ouvrez « Facture électronique », onglet « À rattraper ».",
+   "Cliquez sur « Tout rattraper » et confirmez."
+  ],
+  "mots": [
+   "déclaration",
+   "manquée",
+   "sanction",
+   "journées",
+   "transactions"
+  ],
+  "gestes": [
+   "Tout rattraper (9)",
+   "Transmettre la rectification"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL100",
+   "FEL101",
+   "FEL107",
+   "FEL108",
+   "FEL122",
+   "TDB63"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "code-routage",
+  "partie": "societe/facture-electronique",
+  "q": "À quoi sert un code de routage ?",
+  "r": [
+   "Il désigne un service d’un établissement dans l’annuaire des destinataires, par exemple sa comptabilité. Une facture envoyée à un code inconnu arrive dans « À attribuer ».",
+   "L’ajout se confirme avec le code à 6 chiffres de la double authentification.",
+   "PILIQI ne crée pas d’adresse à suffixe : une facture arrive au SIREN de la société, au SIRET d’un établissement ou à un code de routage."
+  ],
+  "pas": [
+   "Dans « Facture électronique », cliquez sur « Ajouter un code de routage ».",
+   "Saisissez-le, puis cliquez sur « Ajouter le code »."
+  ],
+  "mots": [
+   "adresse",
+   "acheminement",
+   "SIRET",
+   "destinataire",
+   "sous-adresse"
+  ],
+  "gestes": [
+   "Ajouter le code"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL24"
+  ],
+  "doute": "Les règles ne disent pas qui peut ajouter un code de routage."
+ },
+ {
+  "id": "arreter-connexion-plateforme-agreee",
+  "partie": "societe/facture-electronique",
+  "q": "Comment arrêter la connexion à la plateforme agréée ?",
+  "r": [
+   "Seul le propriétaire peut déconnecter. L’obligation d’émettre et de recevoir reste : choisissez une autre plateforme agréée, qui reprendra vos adresses. Les fichiers déjà reçus se gardent dix ans."
+  ],
+  "pas": [
+   "Ouvrez « Facture électronique » et cliquez sur « Déconnecter ».",
+   "Retapez le nom de la société et votre mot de passe.",
+   "Confirmez."
+  ],
+  "mots": [
+   "résilier",
+   "couper",
+   "changer de prestataire",
+   "débrancher",
+   "quitter"
+  ],
+  "gestes": [
+   "Déconnecter"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL26",
+   "CEQ97"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "accord-avec-plateforme-arrive-fin",
+  "partie": "societe/facture-electronique",
+  "q": "« En attente de l’accord formel » : que faire ?",
+  "r": [
+   "Tant que SUPER PDP n’a pas l’accord signé, la page affiche « En attente de l’accord formel » et rien ne se reçoit ni ne s’émet. Le propriétaire peut le faire signer de nouveau avec « Reprendre l’accord formel »."
+  ],
+  "pas": [
+   "Ouvrez « Facture électronique ».",
+   "Cliquez sur « Reprendre l’accord formel » et redonnez votre mot de passe.",
+   "Signez chez SUPER PDP."
+  ],
+  "mots": [
+   "expiration",
+   "renouveler",
+   "signature",
+   "mandat",
+   "bloqué"
+  ],
+  "gestes": [
+   "Reprendre l’accord formel"
+  ],
+  "fonction": null,
+  "regles": [
+   "FEL23",
+   "CEQ97"
+  ],
+  "doute": "Ni les règles ni les écrans ne parlent d’un accord qui expire ; la question suppose une fin que la réponse ne peut pas confirmer."
+ },
+ {
+  "id": "connecter-stripe",
+  "partie": "societe/integrations",
+  "q": "Comment connecter mon compte Stripe ?",
+  "r": [
+   "La connexion se fait par le propriétaire, une fois la société validée et son régime de TVA choisi, et pas depuis un poste reconnu."
+  ],
+  "pas": [
+   "Ouvrez « Intégrations », puis « Ouvrir » sur le compte Stripe de la société.",
+   "Cliquez sur « Connecter votre compte Stripe », puis cochez l’acceptation de la commission.",
+   "Cliquez sur « Continuer vers Stripe » et confirmez avec le code à 6 chiffres.",
+   "Chez Stripe, choisissez votre compte ou créez-en un.",
+   "Au retour, cochez qu’il est à votre société, puis « Confirmer »."
+  ],
+  "mots": [
+   "brancher",
+   "paiement en ligne",
+   "prestataire",
+   "activer la carte",
+   "lien de paiement"
+  ],
+  "gestes": [
+   "Continuer vers Stripe",
+   "Confirmer (double authentification)",
+   "Confirmer (compte Stripe)"
+  ],
+  "fonction": null,
+  "regles": [
+   "IPL23",
+   "IPL24",
+   "IPL25"
+  ],
+  "doute": "L’écran place l’acceptation de la commission dans une fenêtre, alors que la règle la montre avant le bouton de connexion."
+ },
+ {
+  "id": "piliqi-montre-compte-stripe-nest",
+  "partie": "societe/integrations",
+  "q": "PILIQI me montre un compte Stripe qui n’est pas le mien : que faire ?",
+  "r": [
+   "Cliquez sur « Ce n’est pas le bon compte » : la connexion est abandonnée et PILIQI débranche ce compte chez Stripe. Recommencez depuis « Intégrations » avec le bon compte.",
+   "Sans confirmation de votre part, la connexion s’abandonne d’elle-même."
+  ],
+  "pas": [],
+  "mots": [
+   "mauvais compte",
+   "erreur",
+   "autre société",
+   "refuser",
+   "nom différent"
+  ],
+  "gestes": [
+   "Ce n’est pas le bon compte"
+  ],
+  "fonction": null,
+  "regles": [
+   "IPL25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "couper-reconnecter-compte-stripe",
+  "partie": "societe/integrations",
+  "q": "Comment couper ou reconnecter mon compte Stripe ?",
+  "r": [
+   "Seul le propriétaire le fait, dans « Intégrations ». Couper ferme les liens de paiement ouverts qui utilisent ce compte. Les contestations, remboursements et versements passés se lisent encore quinze mois."
+  ],
+  "pas": [
+   "Cliquez sur « Ouvrir » sur le compte.",
+   "Cliquez sur « Couper le compte », puis « Couper », avec le code à 6 chiffres.",
+   "Pour le rétablir, cliquez sur « Reconnecter le compte »."
+  ],
+  "mots": [
+   "désactiver",
+   "arrêter les liens",
+   "remettre",
+   "en erreur",
+   "débrancher"
+  ],
+  "gestes": [
+   "Couper",
+   "Reconnecter le compte"
+  ],
+  "fonction": null,
+  "regles": [
+   "IPL24",
+   "IPL27",
+   "IPL28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "servent-integrations",
+  "partie": "societe/integrations",
+  "q": "À quoi servent les intégrations ?",
+  "r": [
+   "La page « Intégrations » réunit les liaisons de la société : le paiement en ligne avec Stripe, la plateforme agréée SUPER PDP pour la facture électronique, et la banque. « Ouvrir » mène à chacune.",
+   "Un établissement peut avoir son propre compte Stripe, sinon il se sert de celui de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "connexions",
+   "services",
+   "partenaires",
+   "brancher",
+   "comptes reliés"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "IPL23",
+   "IPL24",
+   "IPL67",
+   "FEL22"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "lier-comptable",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment lier mon expert-comptable ?",
+  "r": [
+   "Depuis votre compte de propriétaire, avec la fonction « Votre comptable », vous désignez son cabinet, s’il est inscrit et vérifié dans PILIQI. Le lien naît quand il accepte, dans les 7 jours."
+  ],
+  "pas": [
+   "Ouvrez « Mon expert-comptable ».",
+   "Cherchez son cabinet par son SIREN ou son nom.",
+   "Cliquez sur « Désigner ce cabinet » et confirmez avec le code."
+  ],
+  "mots": [
+   "rattacher",
+   "associer",
+   "relier",
+   "ajouter",
+   "partager mes comptes"
+  ],
+  "gestes": [
+   "Désigner ce cabinet"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "AFO28",
+   "CAB55",
+   "CAB59",
+   "ISC46"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "comptable-hors-piliqi",
+  "partie": "societe/cabinet-comptable",
+  "q": "Mon comptable n’est pas dans PILIQI : est-ce un problème ?",
+  "r": [
+   "Non. Avec la fonction « Votre comptable », une fois votre société validée, vous le déclarez dans « Mon expert-comptable » : il a alors, dans votre dossier, les mêmes écrans qu’un cabinet lié. La télétransmission de la TVA demande, elle, un cabinet lié.",
+   "Quand son cabinet est vérifié dans PILIQI, le lien se fait de lui-même."
+  ],
+  "pas": [],
+  "mots": [
+   "pas inscrit",
+   "externe",
+   "logiciel différent",
+   "sans compte",
+   "extérieur"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "AFO28",
+   "CAB15",
+   "CAB16",
+   "CAB74",
+   "CAB75",
+   "CAB89"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "voit-comptable",
+  "partie": "societe/cabinet-comptable",
+  "q": "Que voit mon comptable ?",
+  "r": [
+   "Avec la fonction « Votre comptable », il voit ce que vous lui ouvrez : factures, tickets, paiements, avoirs, clôtures de caisse, achats, charges et téléchargement des documents. Tout est coché au départ, sauf le téléchargement.",
+   "Vous choisissez aussi ses établissements et vos partages, comme la banque. De ces établissements, il lit aussi, sans case à cocher, le stock et les chiffres. Selon vos fonctions et ces accès, il lit aussi votre TVA et votre comptabilité. Il travaille dans l’espace comptable, jamais dans le vôtre."
+  ],
+  "pas": [],
+  "mots": [
+   "accès",
+   "droits",
+   "confidentialité",
+   "lire",
+   "visibilité"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CHE16",
+   "CHE38",
+   "CAB15",
+   "CAB58",
+   "CAB62",
+   "ISC23",
+   "CPT20",
+   "AFO28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "comptable-envoye-invitation-laccepter",
+  "partie": "societe/cabinet-comptable",
+  "q": "Mon comptable m’a envoyé une invitation : comment l’accepter ?",
+  "r": [
+   "Si vous avez déjà un compte, la demande du cabinet est dans « À faire ». Sans la fonction « Votre comptable », un seul geste l’ajoute à votre abonnement et accepte.",
+   "Sans compte, ouvrez le lien de l’e-mail, valable 7 jours, puis choisissez « Accepter l’invitation » ou « Refuser l’invitation » : accepter commence votre abonnement."
+  ],
+  "pas": [
+   "Ouvrez « À faire ».",
+   "Avec « Votre comptable » déjà dans votre abonnement, choisissez ce que le cabinet verra, puis « Accepter la demande » ; sans elle, « Ajouter « Votre comptable » et accepter ». Ou « Refuser la demande ».",
+   "Confirmez avec la double authentification."
+  ],
+  "mots": [
+   "confirmer",
+   "expert",
+   "courriel",
+   "rattachement",
+   "proposition"
+  ],
+  "gestes": [
+   "Accepter l’invitation",
+   "Refuser l’invitation",
+   "Accepter la demande",
+   "Ajouter Votre comptable et accepter",
+   "Refuser la demande"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CAB47",
+   "CAB49",
+   "CAB52",
+   "CAB53",
+   "CAB54"
+  ],
+  "doute": "Le libellé du bouton qui accepte la demande d’un cabinet quand la fonction est déjà prise n’apparaît à aucun écran."
+ },
+ {
+  "id": "declarer-expert-comptable-nest-pas",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment déclarer un expert-comptable qui n’est pas inscrit comme cabinet ?",
+  "r": [
+   "Avec la fonction « Votre comptable » et une société validée, le propriétaire le déclare : SIREN de son cabinet, nom et e-mail professionnel. Il reçoit un lien de 7 jours. Le cabinet ou comptable précédent est remplacé.",
+   "Pour l’inviter à créer un espace de cabinet, utilisez « Envoyer l’invitation »."
+  ],
+  "pas": [
+   "Ouvrez « Mon expert-comptable ».",
+   "Saisissez le SIREN du cabinet, le nom et l’e-mail.",
+   "Cliquez sur « Déclarer » et confirmez avec le code."
+  ],
+  "mots": [
+   "externe",
+   "sans compte",
+   "ajouter mon comptable",
+   "cabinet inconnu",
+   "accès"
+  ],
+  "gestes": [
+   "Déclarer",
+   "Envoyer l’invitation"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "AFO28",
+   "CAB73",
+   "CAB74",
+   "CAB77",
+   "CAB78"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-collaborateurs-comptable",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment ajouter les collaborateurs de mon comptable ?",
+  "r": [
+   "Avec la fonction « Votre comptable », votre expert-comptable déclaré crée lui-même les comptes de son cabinet, dans la limite du nombre que vous ouvrez. Chacun compte comme un compte de votre société, payé en plus au-delà de celui compris. Un cabinet lié gère sa propre équipe."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement », puis « Changer vos fonctions et vos options ».",
+   "Fixez le nombre de comptes ouverts et confirmez.",
+   "Demandez à votre comptable de créer les comptes."
+  ],
+  "mots": [
+   "personnel",
+   "assistant",
+   "salarié du cabinet",
+   "places",
+   "ouvrir un accès"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CAB78",
+   "CAB87",
+   "AFO28",
+   "AFO33",
+   "AFO37"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-partage-avec-comptable",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment changer ce que je partage avec mon comptable ?",
+  "r": [
+   "Avec la fonction « Votre comptable », seul le propriétaire change, dans « Mon expert-comptable », les établissements, les cases « Consulter » et les partages. La banque exige tous les établissements. La tenue de la comptabilité exige aussi toutes les cases, sauf le téléchargement, et la banque."
+  ],
+  "pas": [
+   "Choisissez les établissements et cochez ce qu’il peut voir.",
+   "Cliquez sur « Enregistrer ».",
+   "Saisissez le code et cliquez sur « Confirmer »."
+  ],
+  "mots": [
+   "droits",
+   "autorisations",
+   "retirer un accès",
+   "paie",
+   "justificatifs"
+  ],
+  "gestes": [
+   "Enregistrer",
+   "Confirmer"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CAB60",
+   "CAB61",
+   "CAB62",
+   "CAB63",
+   "CHE16",
+   "CHE38",
+   "CPT20"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "question-comptable",
+  "partie": "societe/cabinet-comptable",
+  "q": "Mon comptable m’a posé une question : où répondre ?",
+  "r": [
+   "Avec la fonction « Votre comptable », répondez dans « Échanges ». Une question sur une pièce se lit aussi sur sa fiche, dans votre établissement : répondez par un texte ou un fichier.",
+   "La cloche et un e-mail vous préviennent, et le « À faire » de l’établissement compte les questions sur ses pièces."
+  ],
+  "pas": [],
+  "mots": [
+   "message",
+   "demande",
+   "justificatif",
+   "relance",
+   "réponse"
+  ],
+  "gestes": [],
+  "fonction": "Votre comptable",
+  "regles": [
+   "AFO28",
+   "ECH16",
+   "ECH17",
+   "ECH18",
+   "ECH26",
+   "ISC58",
+   "ISC83"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "fin-du-lien",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment arrêter avec mon comptable ?",
+  "r": [
+   "Depuis votre compte de propriétaire, quand vous voulez, avec la fonction « Votre comptable ». Son accès s’arrête aussitôt et vous gardez tout ce qu’il a fait chez vous. Un cabinet peut encore relire les échanges de votre lien."
+  ],
+  "pas": [
+   "Ouvrez « Mon expert-comptable ».",
+   "Cliquez sur « Mettre fin au lien ».",
+   "Lisez ce que chacun garde, puis confirmez avec le code."
+  ],
+  "mots": [
+   "rupture",
+   "changer de cabinet",
+   "départ",
+   "résilier",
+   "retirer l’accès"
+  ],
+  "gestes": [
+   "Mettre fin au lien"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CAB59",
+   "CAB68",
+   "CAB69",
+   "ISC31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-suspendre-retirer-compte-comptable",
+  "partie": "societe/cabinet-comptable",
+  "q": "Comment suspendre ou retirer un compte de mon expert-comptable déclaré ?",
+  "r": [
+   "Avec la fonction « Votre comptable », le propriétaire peut « Suspendre » un compte puis le « Réactiver », ou le « Retirer » puis le « Réintégrer ». « Remplacer » change de comptable. Retirer le comptable sans le remplacer met fin à la déclaration."
+  ],
+  "pas": [
+   "Ouvrez « Mon expert-comptable ».",
+   "Sur la personne, cliquez sur le bouton voulu.",
+   "Confirmez dans la fenêtre."
+  ],
+  "mots": [
+   "bloquer",
+   "désactiver",
+   "départ",
+   "ancien collaborateur",
+   "révoquer"
+  ],
+  "gestes": [
+   "Suspendre",
+   "Retirer",
+   "Réactiver",
+   "Réintégrer",
+   "Remplacer"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CAB86",
+   "CAB87",
+   "CAB88"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plus-nouveau-lien-comptable",
+  "partie": "societe/cabinet-comptable",
+  "q": "Mon comptable n’a pas reçu son lien : que faire ?",
+  "r": [
+   "Avec la fonction « Votre comptable », envoyez un nouveau lien à qui ne l’a pas reçu : valable 7 jours, il permet de choisir son mot de passe. Si l’adresse du comptable est fausse, corrigez-la avant."
+  ],
+  "pas": [
+   "Ouvrez « Mon expert-comptable ».",
+   "Cliquez sur « Envoyer un nouveau lien » ou « Corriger l’adresse ».",
+   "Cliquez sur « Envoyer le lien » ou « Corriger et envoyer le lien », avec le code."
+  ],
+  "mots": [
+   "mot de passe oublié",
+   "mail non reçu",
+   "lien expiré",
+   "connexion",
+   "adresse fausse"
+  ],
+  "gestes": [
+   "Envoyer un nouveau lien",
+   "Envoyer le lien",
+   "Corriger et envoyer le lien"
+  ],
+  "fonction": "Votre comptable",
+  "regles": [
+   "CAB86",
+   "CAB87"
+  ],
+  "doute": ""
+ }
+]

@@ -1,0 +1,288 @@
+codes vus 41 []
+libellés 445 absents 286
+champ | 100 % électrique | N2b
+champ | Abonnements et logiciels | N10.1
+champ | Adresse e-mail de connexion | N2b
+champ | Adresse e-mail de contact (facultative) | N10.9
+champ | Adresse e-mail professionnelle | N2b
+champ | Ajouter un graphique— Choisir —Ventes et | N10.3
+champ | Assurances | N10.1
+champ | Autoliquidation Autoliquidation : la lig | E10.1 E10.2 F20.2 F20b.1
+champ | Comparer avec l’année précédente | N10.3
+champ | Compte auxiliaire | N17.12
+champ | Crédit à reporter (ligne 27) | N10.1
+champ | Entretien d’un véhicule de tourisme | N10.1
+champ | Entretien et réparations | N10.1
+champ | Formation | N10.1
+champ | Frais bancaires | N10.1
+champ | Glissez-déposez vos fichiers ou Parcouri | F20.2 F20b.1
+champ | Glissez-déposez vos fichiers ou Parcourir | C10.2 E10.1 E10.2 E14.1 E4.12 F10.13
+champ | HT€ | N20.6
+champ | Hébergement | N10.1
+champ | JSON | N2b
+champ | Kilomètres déjà indemnisés cette année hors de PILIQI | N10.4 N10.8
+champ | Libellé, pièce, compte | F17.12 N17.12
+champ | Location d’un véhicule de tourisme | N10.1
+champ | Motif obligatoire | N20.6
+champ | Prorata corrigé, en pourcentage | N10.3
+champ | Précision facultative | X9.7
+champ | Publicité | N10.1
+champ | Puissance administrative (CV) | N2b
+champ | Repas et réceptions | N10.1
+champ | TTC€ | N20.6
+champ | TVA déductible proposée | E10.1 E4.12 F10.13 F10.8 F10.9 F20.2
+champ | TVA déductible proposée100 % de la TVA : | E10.1 F20.2
+champ | TVA déductible proposée80 % de la TVA :  | E10.1 F20.2
+champ | TVA déductible proposéeAucune TVA déduct | E10.1 F20b.1
+champ | TVA déductible proposéeMixte : 40,00 € d | E10.1 F20b.1
+champ | TVA déductible proposéeProposée selon la | R14.2
+champ | TVA déductible proposéeSans TVA : établi | C10.2 E10.1 F20b.1
+champ | TVA déductible proposéeToute la TVA de l | E10.1 E10.2 F20.2 F20b.1 N17.12 R14.2
+champ | TVA déductibleProposée selon la nature d | E14.1 R14.2
+champ | TVA nette due (ligne 28) | N10.1
+champ | TVA€ | N20.6
+champ | Toutes les ventes prévues | N10.3
+champ | Téléphone et internet | N10.1
+champ | Ventes prévues ouvrant droit à déduction | N10.3
+champ | Véhicule utilitaire (100 %) | C10.2 E10.1 E10.2 E4.12 F10.13 F10.8
+champ | cdj-2711-0427.pdfGlissez-déposez vos fichiers ou Parcourir | R14.2
+champ | facture-rpr-2027-1187.pdfGlissez-déposez | R14.2
+champ | fe-27-4502.pdfGlissez-déposez vos fichiers ou Parcourir | R14.2
+champ | pr-2711-318.pdfGlissez-déposez vos fichiers ou Parcourir | R14.2
+champ | Établissement concerné | C10.2 E10.1 E10.2 E14.1 E4.12 F10.13
+col | Août | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | AoûtA | F17.12 N17.12 R14.2
+col | Au cabinet | E9.7
+col | Avr. | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | Avr.A | F17.12 N17.12 R14.2
+col | Base HT | N10.3 N20.2 N9.7 X9.1 X9.10 X9.2
+col | Bénéficiaire et nature | X9.10
+col | Compte auxiliaire | N17.12
+col | Coût d’entrée | N20.2
+col | Crédit (ligne 25) | N10.1
+col | Crédit de TVA | E10.1
+col | Crédit de TVA à reporter | C10.2 E10.1 E14.1 E4.12 E9.7 F10.13
+col | Crédit reporté (ligne 22) | N10.1
+col | Crédit reporté de la période d’avant | C10.2 E10.1 E14.1 E4.12 E9.7 F10.13
+col | Déc.D | F17.12 N17.12 R14.2
+col | Déposée le | N10.1
+col | Détail | N9.7 X9.1 X9.10 X9.2 X9.3 X9.4
+col | Empreinte et contrôle | N17.12
+col | Extraction | N17.12
+col | Févr. | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | Févr.F | F17.12 N17.12 R14.2
+col | Intitulé | N17.12
+col | Janv.J | F17.12 N17.12 R14.2
+col | Juil. | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | Juil.J | F17.12 N17.12 R14.2
+col | Juin | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | JuinJ | F17.12 N17.12 R14.2
+col | Libellé de la banque | N10.6
+col | Libellé, et ce qu’elle veut dire | N10.3
+col | MaiM | F17.12 N17.12 R14.2
+col | Mars | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | MarsM | F17.12 N17.12 R14.2
+col | Mode | N10.6 N9.7
+col | Montant encaissé | N10.6
+col | Montant imputé | N9.7
+col | Nov. | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | Nov.N | F17.12 N17.12 R14.2
+col | N° du reçu | N9.7
+col | Oct. | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | Oct.O | F17.12 N17.12 R14.2
+col | PU HT | N20.2 N9.7 X9.1 X9.10 X9.2 X9.3
+col | PU TTC | N9.7
+col | Payée ou crédit | N10.3
+col | Produit | N20.2
+col | Produite le | N17.12
+col | Qté | N10.1 N17.12 X9.1 X9.10 X9.2 X9.3
+col | Quantité | N20.2 N9.7
+col | Remboursement demandé (ligne 26) | N10.1
+col | Remise | N9.7 X9.1 X9.10 X9.2 X9.3 X9.4
+col | Restant dû | N10.3
+col | Reste dû | N10.6
+col | Reçu le | N9.7
+col | Réf. | X9.1 X9.10 X9.2 X9.3 X9.4 X9.5
+col | Référence | N20.2 N9.7
+col | SIRET | N10.3
+col | Sept. | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+col | Sept.S | F17.12 N17.12 R14.2
+col | Solde | N10.3
+col | Statut | X9.1 X9.10 X9.2 X9.3 X9.4 X9.5
+col | TTC de la pièce | X9.8
+col | TVA 20 % | N10.1 N17.12 R14.2
+col | TVA au prorata définitif | N10.3
+col | TVA autoliquidée | X9.8
+col | TVA du trimestre | E14.1 F14.10 F14.9 F17.12 N17.12 R14.2
+col | TVA déductible proposée | X9.1 X9.10 X9.2 X9.3 X9.4 X9.5
+col | TVA déduite | N10.3
+col | TVA déjà déduite | N10.3
+col | TVA à payer | C10.2 E10.1 E14.1 E4.12 E9.7 F10.13
+col | TVA à payer (ligne 28) | N10.1
+col | Taux TVA | N9.7
+col | Total HT | N20.2 N9.7 X9.1 X9.10 X9.2 X9.3
+col | Total TTC | N10.6 N9.7
+col | Ventes HT | N10.1 N10.3
+col | dont en retard | N10.3
+col | dont remboursement demandé | E10.1
+col | À encaisser | N10.3
+col | À reporter (ligne 27) | N10.1
+terme | Charges validées en 2027 | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+terme | Circuit réglementaire | N9.7
+terme | Crédité par avoir | N9.7
+terme | Créée par | N9.7
+terme | Date de la facture du fournisseur | N20.2
+terme | Devis d’origine | N9.7
+terme | Déposé le | N10.11
+terme | Escompte obtenu | N20.2
+terme | Identité du fournisseur | N20.2
+terme | Kilomètres de 2027 | N10.11
+terme | Monnaie | N20.2
+terme | Motif en clair | N9.7
+terme | Nature de l’opération | N9.7
+terme | N° de facture du fournisseur | N20.2
+terme | Payé | N9.7
+terme | Pièce du fournisseur | N20.2
+terme | Renvoyées par le cabinet | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+terme | Renvoyées à la société | F17.12 N17.12 R14.2
+terme | Restant dû | N9.7
+terme | Référence de dépôt | N9.7
+terme | Saisie par | N20.2
+terme | Source | N20.2
+terme | Statut | N20.2 N9.7
+terme | TVA du mois (estimation) | C10.2 E10.1 E14.1 E4.12 E9.7 F10.13
+terme | TVA du mois (réelle) | C10.2 E10.1 E14.1 E4.12 E9.7 F10.13
+terme | Total HT | N20.2 N9.7
+terme | Total TTC | N20.2 N9.7
+terme | Total TVA | N20.2 N9.7
+terme | Total après avoirs fournisseur | N20.2
+terme | Validée le | N20.2
+terme | À valider par le cabinet | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+terme | Échéance | N9.7
+terme | Émise le | N9.7
+terme | État de la transmission | N9.7
+titre | Achats et dépenses | E9.7
+titre | Adresse e-mail de connexion | N2b
+titre | Adresse e-mail de contact (facultative) | N10.9
+titre | Adresse e-mail professionnelle | N2b
+titre | Ajouter un trajet | N10.4 N10.8
+titre | Ajouter un type de charge | E9.7
+titre | Ajouter un véhicule | N2b
+titre | Aperçu du PDF · Conditions générales | N2b
+titre | Appareils de confiance | N2b
+titre | Bonjour S. Haddad | N10.3
+titre | Boutique en ligne | N10.1
+titre | Cabinet comptable | N10.3
+titre | Ce qui en est né | X9.7
+titre | Ce qui est déjà saisi | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+titre | Charges de décembre 2027 | N10.11
+titre | Charges de l’établissement | E10.2 E20.6 F20.2 N20.6
+titre | Charges de novembre 2027 | C10.2 E10.1 E10.2 E14.1 E20.6 E4.12
+titre | Chiffre d’affaires HT par mois | N10.3
+titre | Chiffre d’affaires par établissement | N10.3
+titre | Comment ce montant est calculé | N10.1 N10.3
+titre | Conditions générales d’utilisation | N2b
+titre | Confirmer avec votre mot de passe | N10.9
+titre | Confirmez avec la double authentification | N2b
+titre | Connectés maintenant | N2b
+titre | Corriger le prorata définitif | N10.3
+titre | Cumul de chaque bénéficiaire sur l’année 2027 | X9.10
+titre | Cumul de l’année | N10.10
+titre | Documents joints | N20.2
+titre | Données de la facture | X9.1 X9.10 X9.2 X9.3 X9.4 X9.5
+titre | Double authentification | N10.9 N2b
+titre | Déclaration CA3 · calculée en direct depuis la comptabilité | N10.3
+titre | Déclarations de TVA 2027 | N10.1 N10.3
+titre | Déposer une note de frais | F20.6 N10.4
+titre | Encaissements des documents | N10.6
+titre | Facture FAC-MTR-2027-000391 | N9.7
+titre | Facture FAC-MTR-2027-000394 | N9.7
+titre | Facture d’achat ACH-MTR-2027-000088 | N20.2
+titre | Facture reçue · EL-2027-11-47112 | X9.2
+titre | Facture reçue · EL-2027-11-47983 | X9.2
+titre | Facture reçue · FAC-CAB-2027-000294 | X9.4
+titre | Facture reçue · FC-2027-1342 | X9.10
+titre | Facture reçue · HPE-2027-6218 | X9.6
+titre | Facture reçue · IR-2027-04418 | X9.7
+titre | Facture reçue · LOY-2027-12-0418 | X9.1
+titre | Facture reçue · MLG-2027-0233 | X9.8
+titre | Facture reçue · SC-2027-0092417 | X9.5
+titre | Facture reçue · TP-2027-11-308841 | X9.3
+titre | Factures et justificatifs | E9.7
+titre | Format | N2b
+titre | Fret Express | R14.2
+titre | Garage du Port | N17.12
+titre | Historique des statuts | X9.1 X9.10 X9.2 X9.3 X9.4 X9.5
+titre | Les comptes de l’équipe | N2b
+titre | Les données | N2b
+titre | Les versions | N2b
+titre | Les étapes du contrat | N2b
+titre | Lettre de mission 2028 | F17.12
+titre | Lignes et totaux par taux | X9.1 X9.10 X9.2 X9.3 X9.4 X9.5
+titre | Loyer · novembre 2027 | N10.1
+titre | MOBILE EXPRESS | N10.3
+titre | Marquer comme recette | N10.6
+titre | Mes véhicules | N10.9 N2b
+titre | Mission et honoraires | F17.12
+titre | Modifier le crédit de TVA de départ | N10.3
+titre | Mot de passe | N10.9 N2b
+titre | Noter une CA3 | N10.1
+titre | Page introuvable. | N20.2
+titre | Paiements reçus | N9.7
+titre | Pièce du fournisseur | N20.2
+titre | Postes reconnus | N2b
+titre | Produire le FEC | F17.12
+titre | Produits reçus | N20.2
+titre | Prorata de déduction | N10.3
+titre | Prorata définitif de 2026 | N10.3
+titre | Prorata définitif de 2027 | N10.3
+titre | Qui fait quoi | F17.12
+titre | Recettes | N10.6
+titre | Recettes arrivées par la banque, sans document de PILIQI | N10.6
+titre | Redéposer la facture | N9.7
+titre | Refuser la facture | X9.7
+titre | Remettre le FEC à la société | F17.12
+titre | Remise du FEC à la société | F17.12 N17.12
+titre | Report du crédit de TVA | N10.1
+titre | Retransmettre la facture | N9.7
+titre | Règles appliquées | N10.1 N10.3
+titre | Régularisations de 2027 | N10.3
+titre | SAS Atelier Morel | F17.12 R14.2
+titre | SAS Lebrun Mobile | F17.12 N17.12 R14.2
+titre | SAS Maison Ferrand | F17.12 R14.2
+titre | SAS Mobile Express | R14.2
+titre | Saisir le prévisionnel | N10.3
+titre | Saisir une écriture | N17.12
+titre | Supprimer un type de charge | E9.7
+titre | Sur la déclaration de TVA (CA3), numéros | X9.8
+titre | TVA de novembre 2027 · CA3 | N10.3
+titre | TVA de novembre 2027 · estimation | N10.1
+titre | TVA des charges | E10.1
+titre | TVA du mois après le report du crédit : Novembre 2027 | C10.2 E10.1 E4.12 E9.7 F10.13 F10.5
+titre | TVA du mois après le report du crédit : Septembre 2027 | E10.1
+titre | TVA du trimestre après le report du créd | E14.1 F14.10 F14.9 F17.12 N17.12 R14.2
+titre | TVA par taux | N20.2 N9.7
+titre | TVA à payer par mois (estimation) | N10.3
+titre | Totaux et règlement | N9.7
+titre | Trajets de 2027 | N10.10
+titre | Transmission électronique | N9.7
+titre | Transport de marchandises · novembre 2027 | R14.2
+titre | Types de PILIQI habituels de la société | N10.1
+titre | Télécharger mes données | N2b
+titre | Vos 20 dernières connexions | N2b
+titre | Vos appareils et connexions | N2b
+titre | Vos données | N2b
+titre | Vos factures d’honoraires | F17.12
+titre | Vos établissements | N10.3
+titre | Votre compte | N10.9 N2b
+titre | Votre crédit de TVA | N10.3
+titre | Votre lettre de mission | F17.12
+titre | Votre nom | N10.9 N2b
+titre | Votre profil | N10.9 N2b
+titre | Votre équipe | F17.12
+titre | Vous | F17.12
+titre | Vérification de la société | N10.3
+titre | Écritures | F17.12 N17.12
+titre | Écritures de l’exercice en cours · exercice 2027 | N17.12
+titre | Établissement destinataire et nature | X9.1 X9.10 X9.2 X9.3 X9.4 X9.5
+titre | État annuel des trajets | N10.10

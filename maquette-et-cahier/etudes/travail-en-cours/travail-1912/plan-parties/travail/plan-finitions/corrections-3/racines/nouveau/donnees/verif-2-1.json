@@ -1,0 +1,224 @@
+{
+ "constats": [
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:200",
+   "gravite": "critique",
+   "defaut": "Dans Filament 3.3.55, remplacer seulement getTableRecordKey et resolveTableRecord ne suffit pas. La sélection groupée relit ses lignes par whereKey(uuid), que Laravel change en entier : l'action groupée touche alors d'autres lignes que celles choisies. « Tout sélectionner » envoie les id au navigateur. Les pages Edit et View et les gestionnaires de relations gardent leur modèle dans une propriété publique, dont Livewire envoie l'id.",
+   "preuve": "Lu dans vendor, pas essayé dans un écran Filament. filament/tables/src/Concerns/HasBulkActions.php:355 fait `$table->getQuery()->whereKey($this->selectedTableRecords)`. Eloquent/Builder::whereKey appelle whereIntegerInRaw pour une clé int, et whereIntegerInRaw fait `(int)` sur chaque valeur. Essai `php -r` : (int) '01a29aa5-184a-70e1-…' = 1 et (int) '019b4c2e-…' = 19, donc la requête devient `id in (1, 19)`. HasBulkActions.php:250-251 et 291-292 font `pluck(getQualifiedKeyName())` (les id) pour « Tout sélectionner », aussi par groupe. InteractsWithRecord.php:14 déclare `public Model|int|string|null $record` et RelationManager.php:46 `public Model $ownerRecord`. livewire ModelSynth::dehydrate met `$meta['key'] = id` dans l'instantané de la page. Resource::resolveRecordRouteBinding lit $recordRouteKeyName, nul par défaut.",
+   "remplacement": "Filament désigne chaque ligne, action et sélection par son uuid, jamais par son `id` : `$recordRouteKeyName = 'uuid'` sur chaque ressource ; `getTableRecordKey`, `resolveTableRecord`, `getSelectedTableRecords`, `getAllSelectableTableRecordKeys` et `getGroupedSelectableTableRecordKeys` remplacés pour rendre et relire l'uuid (sinon Filament relit la sélection par `whereKey`, qui change un uuid en entier) ; aucune page ni aucun gestionnaire de relations ne garde un modèle dans une propriété publique (`$record` et `$ownerRecord` compris) : il garde l'uuid verrouillé et relit la fiche ; le test de chaque action groupée vérifie les lignes touchées (décision de Claude)."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:126",
+   "gravite": "grave",
+   "defaut": "set_config(…, true) ne revient pas de lui-même à la fin d'un DB::transaction imbriqué. Laravel en fait un point de sauvegarde (SAVEPOINT), et le contexte de l'autre société reste actif jusqu'à la fin de la transaction externe. C'est toujours le cas dans un test RefreshDatabase.",
+   "preuve": "Essai avec le rôle de PILIQI : contexte 1 ; BEGIN ; SAVEPOINT trans2 ; set_config('piliqi.societe_id','2',true) ; RELEASE SAVEPOINT trans2. Résultat : current_setting vaut 2 dans la transaction externe, et ne revient à 1 qu'après le COMMIT externe. ROLLBACK TO SAVEPOINT remet bien 1. Une transaction simple, validée ou annulée, revient à 1 (cela est juste). Côté Laravel : ManagesTransactions::createSavepoint envoie 'SAVEPOINT trans'.n, et tests/Pest.php utilise RefreshDatabase.",
+   "remplacement": "un geste qui écrit dans une autre société ou un autre établissement change le contexte dans sa transaction par `set_config(…, true)` et remet lui-même, dans un `finally` de cette transaction, les valeurs lues avant, par `set_config(…, true)` : dans une transaction imbriquée (point de sauvegarde, toujours le cas sous RefreshDatabase), la fin de la sienne ne remet rien ; jamais `set_config(…, false)` dans une transaction ; un test prouve, dans une transaction externe, que le contexte revient après le geste, validé ou annulé."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:159",
+   "gravite": "grave",
+   "defaut": "La condition `current_user` = rôle des migrations ne laisse pas passer « cette seule fonction ». Elle laisse passer toute fonction SECURITY DEFINER de ce rôle, et toute migration. Si la fonction du déclencheur est elle-même SECURITY DEFINER, `current_user` vaut toujours ce rôle, et la table n'est plus figée du tout.",
+   "preuve": "Essai : table `fige`, déclencheur BEFORE UPDATE OR DELETE `IF current_user = 'migr' THEN RETURN NEW`. Avec le rôle de PILIQI : un UPDATE direct est refusé (« ligne figée (current_user=app) »), et SET piliqi.effacement ne change rien (juste). efface_texte(), SECURITY DEFINER, passe (juste). autre_fonction_migr(), une autre fonction SECURITY DEFINER du même rôle, passe aussi et change le texte. Après `ALTER FUNCTION refuse_modification() SECURITY DEFINER`, l'UPDATE direct du rôle de PILIQI donne UPDATE 1.",
+   "remplacement": "le déclencheur qui fige la table est une fonction ordinaire (`SECURITY INVOKER`, jamais `SECURITY DEFINER`) qui laisse passer `current_user` = rôle des migrations, jamais un réglage de la connexion ; comme toute fonction de ce rôle passe, seules les fonctions d'effacement de la liste écrivent dans une table figée ou en ajout seul, ce que vérifie un test sur chaque fonction du rôle des migrations."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:132, 134, 154 et 158",
+   "gravite": "grave",
+   "defaut": "Avec la sécurité forcée (FORCE ROW LEVEL SECURITY), le rôle des migrations n'a que les politiques qu'on lui donne, commande par commande. La règle ne lui donne que `FOR SELECT` (l. 132) et `FOR UPDATE` ou `FOR DELETE` (l. 158). Une fonction qui verrouille, qui efface par `WHERE` ou qui crée (création d'une société, l. 134) ne touche alors aucune ligne sans erreur, ou se voit refusée.",
+   "preuve": "Essais avec des fonctions SECURITY DEFINER du rôle des migrations. verrouille_facture() (`SELECT … FOR UPDATE`) avec la seule politique `FOR SELECT TO migr USING (true)` : rend NULL (0 ligne, sans erreur). Après `CREATE POLICY … FOR UPDATE TO migr USING (true) WITH CHECK (false)` : la ligne 6 est verrouillée. efface_texte() (`UPDATE … WHERE id = …`) avec la seule `FOR UPDATE` du rôle : 0 ligne ; avec une `FOR SELECT` du rôle en plus : 1 ligne. Un INSERT direct du rôle des migrations sans politique `FOR INSERT` : « new row violates row-level security policy ».",
+   "remplacement": "Sous la sécurité forcée, chaque fonction du rôle des migrations a, sur chaque table qu'elle touche, une politique de ce rôle pour chaque commande qu'elle fait, limitée aux lignes que sa règle permet : `FOR SELECT` pour lire, et aussi pour un `UPDATE` ou un `DELETE` par `WHERE` ; `FOR SELECT` et `FOR UPDATE` (`WITH CHECK (false)` si elle n'écrit pas) pour verrouiller ; `FOR INSERT` pour créer ; sans elles, PostgreSQL ne rend, ne verrouille ni n'efface aucune ligne, sans erreur."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:127",
+   "gravite": "moyen",
+   "defaut": "Effacer le contexte à JobProcessed vide celui de la page quand la tâche tourne en mode `sync`, ce qui est le cas des tests. De plus, dans SyncQueue, JobExceptionOccurred part avant failed(), qui tourne alors sans contexte. L'ordre n'est pas le même dans le travailleur.",
+   "preuve": "Lu, pas essayé. phpunit.xml règle QUEUE_CONNECTION=sync. SyncQueue::executeJob lance JobProcessing, fire() puis JobProcessed au milieu de la page ; handleException lance JobExceptionOccurred, puis fail(), c'est-à-dire failed() puis JobFailed. Worker::process lance JobProcessing avant fire(), et l'unserialize se fait après, dans CallQueuedHandler::getCommand (cela est juste) ; handleJobException y fait fail() avant JobExceptionOccurred. JobAttempted part en dernier, en finally, dans les deux cas.",
+   "remplacement": "en file, le contexte voyage dans la charge de la tâche (`Queue::createPayloadUsing`) ; il se pose à `JobProcessing`, avant que Laravel relise les modèles de la tâche, et à `JobAttempted`, dernier événement de la tâche, PILIQI remet le contexte d'avant elle : vide dans un travailleur, celui de la page pour une tâche `sync`."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:98",
+   "gravite": "moyen",
+   "defaut": "La liste est fausse sur les types. Un index ne sert qu'à une comparaison que PostgreSQL juge étanche, donc entre une colonne et une valeur du même type. Une date comparée à un timestamptz, le type numeric, le jsonb et tout cast (whereDate, whereYear) n'utilisent aucun index. À l'inverse, IS NULL et la comparaison de lignes en utilisent un, et la liste ne les cite pas.",
+   "preuve": "Dans pg_proc et pg_amop (PostgreSQL 18.7), <, <=, =, >=, > sont étanches pour bigint, integer, smallint (et entre eux), text, uuid, date, timestamptz et boolean. Ils ne le sont pas entre date et timestamptz, ni pour numeric et jsonb. date(timestamptz), date_part et extract ne sont pas étanches ; textlike, texticlike et lower non plus ; starts_with (^@) l'est. EXPLAIN avec le rôle de PILIQI, contexte posé, 120 000 lignes : `cree_le >= DATE '2026-12-20'` donne un Filter ; `cree_le >= '2026-12-20'` une Index Cond ; `(cree_le, id) < (…, 1000)` une Index Cond ; `supprime_le IS NULL` lit l'index partiel ; `id IN (5,6,7)` une Index Cond.",
+   "remplacement": "Sous la sécurité au niveau des lignes, un index ne sert qu'aux comparaisons `=`, `<`, `<=`, `>`, `>=`, `BETWEEN`, `IN`, `IS NULL` et `(date, id) < (x, y)` d'une colonne à une valeur du même type (bigint, integer, smallint, text, uuid, date, timestamptz, boolean) : jamais entre deux types (un instant et une date), ni sur `numeric` ou `jsonb`, ni après un cast ou une fonction (`whereDate`, `whereYear`, `lower()`, `sans_casse_ni_accents()`), ni `LIKE`, `ILIKE`, opérateurs JSON et recherche plein texte, que PostgreSQL ne juge pas étanches (décision de Claude). Donc :"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:100",
+   "gravite": "moyen",
+   "defaut": "Écrite comme le dit la règle, la fonction « contient » peut ne pas lire l'index par trigrammes. Un `LIMIT` dans la même requête fait parcourir toute la table. La colonne de tête (`btree_gin`) n'est lue que pour une valeur `bigint` comparée par `=`, pas pour un entier `integer` ni pour `= ANY`. Et l'EXPLAIN de la requête qui appelle la fonction ne montre pas le plan de la fonction.",
+   "preuve": "Table de 120 000 lignes, index gin (etablissement_id, nom_recherche gin_trgm_ops). Fonction SECURITY DEFINER avec `LIMIT 50` dans sa requête : parcours de toute la table (Seq Scan), 119 971 lignes écartées, 36 ms, vu par auto_explain avec log_nested_statements (la cause est le LIMIT, pas la sécurité). Même fonction sans LIMIT, ou avec le LIMIT hors d'un `WITH … AS MATERIALIZED` : Bitmap Index Scan sur le gin, Index Cond (etablissement_id = …::bigint AND nom_recherche ~~ '%c4ca%'), 1,6 à 2,7 ms. Avec `etablissement_id = 7` (integer), la colonne de tête n'est jamais utilisée, même avec enable_seqscan=off ; avec `= 7::bigint`, elle l'est ; avec `= ANY('{1,5}'::bigint[])`, elle passe en Filter. Pour le rôle de PILIQI, le LIKE reste en Filter et le gin n'est jamais lu (cela est juste).",
+   "remplacement": "une recherche « contient », à partir de 3 caractères, passe par la fonction de la base faite pour elle, qui prend l'établissement ou la société dans le contexte, en `bigint` comparé par `=`, jamais dans ses paramètres ; elle lit l'index par trigrammes (`pg_trgm`, l'établissement ou la société en tête par `btree_gin`) dans une sous-requête `MATERIALIZED`, sa limite posée hors d'elle, et rend des `id`, relus sous la sécurité au niveau des lignes ; sur plusieurs établissements, elle lit un index mené par la société ; le test « vitesse » lit son plan intérieur (`auto_explain`, `log_nested_statements`)."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:93 et 95",
+   "gravite": "moyen",
+   "defaut": "Une liste de l'espace de la société couvre plusieurs établissements (l. 119). Elle ne peut pas lire dans l'ordre un index qui commence par l'établissement : elle trie toutes les lignes, ce que la l. 95 interdit (« sans trier en mémoire »). L'index qui la sert, mené par la société, n'est pas dans la liste fermée des exceptions de la l. 93.",
+   "preuve": "Rôle de PILIQI, 20 établissements lisibles (60 000 lignes), `ORDER BY cree_le DESC, id DESC LIMIT 20` : Bitmap Index Scan de 68 571 entrées, puis un tri (Sort top-N), 14 ms. Avec l'index (societe_id, cree_le, id) et `societe_id = 2` écrit dans la requête : Index Scan Backward, 20 lignes lues, 0,15 ms ; la politique s'applique alors en Filter.",
+   "remplacement": "… Seuls font exception, chacun nommé par la fiche : les unicités voulues dans tout le logiciel, l'index (uuid) d'une table lue par un lien secret, l'index d'une tâche qui parcourt toutes les sociétés, lu par sa seule fonction, et l'index (société, filtres, tri) d'une table d'un établissement qu'une liste de l'espace de la société lit sur plusieurs établissements, la requête nommant la société, la portée du compte restant filtrée par la sécurité au niveau des lignes."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:138",
+   "gravite": "moyen",
+   "defaut": "Le contrôle de chaque nuit ne vérifie pas deux choses. D'abord, que le rôle de PILIQI n'est pas membre du rôle des migrations : s'il l'est, il gagne toutes les politiques `TO <rôle des migrations>` et peut faire `SET ROLE`. Ensuite, que le rôle des migrations n'est ni superutilisateur ni BYPASSRLS : s'il l'est, ses politiques « limitées au contexte » (l. 158) ne valent plus rien.",
+   "preuve": "Essai : après `GRANT migr TO app`, le rôle de PILIQI lit sans contexte les 4 lignes de factures (politique `FOR SELECT TO migr USING (true)`), et `SET ROLE migr` réussit. Après REVOKE : 0 ligne. Un rôle BYPASSRLS ou superutilisateur passe outre toute politique (documentation de CREATE ROLE, pas essayé).",
+   "remplacement": "que le rôle de PILIQI n'est ni propriétaire, ni superutilisateur, ni `BYPASSRLS`, ni membre d'un autre rôle (`pg_auth_members`), et que le rôle des migrations n'est ni superutilisateur ni `BYPASSRLS` ;"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:146 (et 22)",
+   "gravite": "moyen",
+   "defaut": "Le droit « SELECT seulement » sur les tables ne suffit pas à pg_dump, qui lit aussi chaque séquence d'identité. Et la fiche d'une table (l. 22) ne dit que les droits du rôle de PILIQI. Elle ne dit ni ceux du rôle du contrôle, ni les politiques du rôle des migrations, ni les fonctions qui lisent ou écrivent la table hors contexte.",
+   "preuve": "Essai : rôle du contrôle BYPASSRLS avec `GRANT SELECT ON ALL TABLES`. pg_dump échoue (code 1) : « failed to get data for sequence \"clients_id_seq\"; user may lack SELECT privilege on the sequence ». Après `GRANT SELECT ON ALL SEQUENCES` : code 0, 32 politiques dans la copie. Le rôle ne peut toujours pas écrire (INSERT : « permission denied for table societes ») ni appeler nextval.",
+   "remplacement": "l. 146 : « celui du contrôle de l'isolation, en lecture seule (`SELECT` sur chaque table et sur sa séquence d'identité, rien d'autre ; `BYPASSRLS`), … » ; l. 22 : « ses politiques, rôle par rôle, les fonctions qui la lisent, la verrouillent ou l'effacent hors contexte, et les droits des trois rôles sur elle et sur sa séquence ; »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:73 (et 77)",
+   "gravite": "moyen",
+   "defaut": "`timestampsTz()` crée `created_at` et `updated_at` nuls et à la seconde près. La l. 77 dit pourtant qu'une colonne est NOT NULL, sauf quand son absence a un sens.",
+   "preuve": "Laravel 13.42 : Blueprint::timestampsTz() fait `timestampTz(...)->nullable()`. SQL produit (pretend) : `\"created_at\" timestamp(0) with time zone null, \"updated_at\" timestamp(0) with time zone null`. information_schema : is_nullable YES, datetime_precision 0. Builder::$defaultTimePrecision vaut 0.",
+   "remplacement": "instants, `created_at` et `updated_at` compris : `timestamptz`, en UTC, `NOT NULL` (`timestampTz('created_at')` et `timestampTz('updated_at')`, jamais `timestamps()`, qui crée un instant sans fuseau, ni `timestampsTz()`, qui les crée nuls) ; la fiche dit leur précision (0 par défaut dans Laravel, seconde arrondie) ;"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:43 (et 53)",
+   "gravite": "moyen",
+   "defaut": "La clé identité ne peut pas servir aux tables de Laravel qui écrivent leur propre clé : `notifications` (id uuid donné par Laravel), `sessions`, `cache`, `cache_locks` et `job_batches` (clés texte). Et `$table->id()` seul crée un `bigserial`.",
+   "preuve": "Lu : DatabaseChannel::buildPayload écrit 'id' => $notification->id ; DatabaseNotification a $keyType 'string' et $incrementing false ; le gabarit de la table fait `uuid('id')->primary()`. Essai : `INSERT … (id, …)` dans une colonne GENERATED ALWAYS donne « cannot insert a non-DEFAULT value into column \"id\" ». Blueprint::id() appelle bigIncrements, et PostgresGrammar::typeBigInteger rend 'bigserial' sans generatedAs. `$table->id()->generatedAs()->always()` donne « \"id\" bigint not null generated always as identity primary key » ; le rôle de PILIQI y insère sans droit sur la séquence (Eloquent `insert … returning \"id\"` rend id=1). Avec `bigserial` : « permission denied for sequence ». Le canal « database » ne remplit pas `societe_id` (l. 53).",
+   "remplacement": "Clé primaire : `id bigint GENERATED ALWAYS AS IDENTITY` (`$table->id()->generatedAs()->always()` ; `$table->id()` seul crée un `bigserial`, qui demanderait au rôle de PILIQI un droit sur sa séquence) (décision de Claude) ; les tables techniques de Laravel gardent la clé que Laravel écrit (`sessions`, `cache`, `cache_locks`, `job_batches`) ; `notifications` garde `id uuid`, donné par Laravel, avec l'unicité (societe_id, id), son modèle remplissant `societe_id`."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:49",
+   "gravite": "moyen",
+   "defaut": "« dès que la colonne visée est remplie » se lit de deux façons. Si c'est la colonne de l'auteur, la règle est juste. Si c'est `lien_id`, elle interdit toute ligne écrite par le client, où `cabinet_id` est nul.",
+   "preuve": "Essai, table `suivis`, avec trois clés : (societe_id, lien_id) vers liens_cabinet, (societe_id, lien_id, cabinet_id) vers liens_cabinet, (cabinet_id, auteur_cabinet_id) vers users (societe_id, id). En MATCH SIMPLE, une ligne avec cabinet_id nul et un auteur d'une autre société est acceptée : le trou existe bien. CHECK (auteur_cabinet_id IS NULL OR cabinet_id IS NOT NULL) refuse ce cas et accepte la ligne du client. CHECK (lien_id IS NULL OR cabinet_id IS NOT NULL) est refusé à sa création (« is violated by some row ») : la lecture `lien_id` casse les lignes du client.",
+   "remplacement": "Dans une clé composée, une colonne de portée qui peut être nulle (`cabinet_id`, `client_societe_id`) a une contrainte nommée qui l'exige dès qu'une autre colonne de cette clé, qu'aucune autre clé ne tient, est remplie (l'auteur du cabinet ; jamais `lien_id`, tenu par (societe_id, lien_id)) : PostgreSQL ne vérifie pas une clé dont une colonne est nulle (décision de Claude)."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:115 (avec 118-119 et 187)",
+   "gravite": "moyen",
+   "defaut": "La règle ne dit pas trois choses : à quel rôle s'applique chaque politique, que les établissements où écrire doivent aussi être lisibles, et qu'une modification ou une suppression refusée ne lève aucune erreur. Le test « une écriture dans B est refusée » peut donc s'écrire de deux façons.",
+   "preuve": "Essais avec le rôle de PILIQI. Avec « où écrire » = 1 et « lisibles » vide : un INSERT sans RETURNING passe, mais INSERT … RETURNING (ce qu'écrit Eloquent) échoue (« new row violates row-level security policy ») ; `UPDATE … WHERE numero = …` touche 0 ligne ; `UPDATE factures SET montant = 5` sans WHERE modifie 3 lignes qu'il ne peut pas lire. Sur une ligne lisible mais non modifiable : UPDATE 0 et DELETE 0, sans erreur ; un INSERT, lui, est refusé avec une erreur. `save()` d'Eloquent sur une ligne que la politique ne laisse pas modifier rend `true` sans rien changer (essai PHP sur une ligne hors contexte). PostgreSQL refuse `CREATE POLICY … FOR INSERT … USING` et `FOR DELETE … WITH CHECK` (cela est juste).",
+   "remplacement": "chaque politique nomme son rôle (`TO <rôle de PILIQI>`, ou le rôle des migrations pour ses fonctions) ; les établissements où écrire sont toujours aussi lisibles (Eloquent écrit par `INSERT … RETURNING`, que la politique de lecture doit laisser passer) ; une modification ou une suppression que la politique refuse touche 0 ligne sans erreur (`save()` rend `true`) : l'action relit sa fiche dans sa portée avant d'écrire, et le test d'une écriture refusée vérifie que la ligne n'a pas changé."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:32 et .claude/rules/conservation-et-effacements.md:51",
+   "gravite": "moyen",
+   "defaut": "Laravel ne vide pas ses tables seul. `failed_jobs` et `job_batches` demandent une commande planifiée, et une ligne échue de `cache` ne s'efface que si on la relit. De plus, `failed_jobs.exception` garde le message de PostgreSQL, qui peut porter des données d'une personne.",
+   "preuve": "Lu, pas essayé. Queue/Console contient PruneFailedJobsCommand et PruneBatchesCommand, qui ne se lancent pas d'elles-mêmes (aucune n'est planifiée dans routes/ ni bootstrap/). Cache/Console ne contient que ClearCommand et PruneStaleTagsCommand. DatabaseStore::many n'efface une ligne échue qu'à sa lecture (forgetManyIfExpired). Les sessions s'effacent par la loterie [2, 100] de config/session.php. QueryException::formatMessage met les valeurs liées dans le message, sauf si `mask_bindings_in_exception_messages` est réglé (Connection.php:871). Ce réglage ne masque pas le détail de PostgreSQL ; dans les essais, PostgreSQL a écrit « DETAIL: Failing row contains (4, 1, 1, null, 2) » et « Key (identifiant)=(…) already exists ».",
+   "remplacement": "l. 32 : « … Laravel ne les vide pas seul : une tâche planifiée efface `failed_jobs` 30 jours après l'échec (`queue:prune-failed --hours=720`), `job_batches` (`queue:prune-batches`) et les lignes échues de `cache` et `cache_locks`, Laravel les sessions échues ; la connexion règle `mask_bindings_in_exception_messages`, et `failed_jobs.exception`, qui peut garder un message de PostgreSQL avec des valeurs, ne vit pas plus de 30 jours. » ; conservation l. 51 : « … les tâches en échec (`failed_jobs`) 30 jours après leur échec, les lots (`job_batches`) et les lignes échues du cache, par une tâche planifiée, les sessions à leur échéance (`tables-de-la-base.md`) … »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/securite-du-code.md:20",
+   "gravite": "moyen",
+   "defaut": "`verify-full` sans `sslrootcert` ne se connecte pas. Et la valeur de production vient d'une variable (`DB_SSLMODE`, `prefer` par défaut) gardée dans le coffre de l'hébergeur, que la CI ne peut pas lire.",
+   "preuve": "Essai TLS par TCP, avec un certificat auto-signé. `sslmode=verify-full` seul : « root certificate file \".../.postgresql/root.crt\" does not exist ». `sslrootcert=system` : « certificate verify failed » (autorité privée). `sslrootcert=<fichier de l'autorité>` : connecté, ssl=true. config/database.php contient `'sslmode' => env('DB_SSLMODE', 'prefer')` et aucune clé `sslrootcert`, alors que PostgresConnector accepte sslmode, sslcert, sslkey et sslrootcert. La l. 23 met les secrets dans le coffre de l'hébergeur.",
+   "remplacement": "En production, la connexion à la base vérifie le certificat de l'hébergeur (`sslmode=verify-full` et `sslrootcert`, le certificat racine de l'hébergeur, ou `system` s'il vient d'une autorité publique) ; `config/database.php` impose ces deux valeurs quand l'environnement est la production, sans les lire d'une variable, et la CI vérifie ce fichier (décision de Claude)."
+  },
+  {
+   "fichier_ligne": ".claude/rules/securite-du-code.md:42",
+   "gravite": "moyen",
+   "defaut": "Des clés « qui permettent d'écrire mais pas d'effacer » permettent quand même d'écraser une sauvegarde : écrire sous le même nom remplace l'objet. Et si le compartiment est versionné, la règle de cycle de vie doit aussi effacer les anciennes versions ; sinon, une donnée effacée y reste au-delà de 30 jours.",
+   "preuve": "D'après la documentation S3, pas essayé ici (aucun stockage objet). PutObject remplace l'objet de même clé dans un compartiment non versionné. Un compartiment versionné garde les versions précédentes jusqu'à une règle NoncurrentVersionExpiration. Object Lock empêche de supprimer ou d'écraser une version avant son terme.",
+   "remplacement": "Les sauvegardes sont dans un autre compartiment, dans une autre zone de disponibilité de la région de Paris (`outillage.md`), versionné et verrouillé (Object Lock, mode conformité, 30 jours), avec des clés qui écrivent sans effacer ; chacune, avec ses versions anciennes, s'efface d'elle-même 30 jours après son écriture, par la règle de cycle de vie du compartiment, …"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:38",
+   "gravite": "moyen",
+   "defaut": "La clé (societe_id, type_societe) → societes (id, type) exige une unicité (id, type) sur `societes`, que la règle ne donne pas. Et cette clé n'empêche de changer le type que si une ligne du cabinet existe déjà, alors que le type est définitif (`cabinets.md:18`).",
+   "preuve": "Essai. Sans unicité (id, type) : « there is no unique constraint matching given keys for referenced table ». Avec elle : une ligne du cabinet dans une entreprise est refusée par la clé, et type_societe = 'entreprise' est refusé par le contrôle. `UPDATE societes SET type = 'entreprise'` sur un cabinet qui a un dossier est refusé. Sur une entreprise sans ligne de cabinet, le passage à 'cabinet' puis le retour à 'entreprise' sont acceptés.",
+   "remplacement": "… et la clé (societe_id, type_societe) → societes (id, type), vers l'unicité (id, type) de `societes`, qui refuse sa ligne dans une société qui n'est pas un cabinet ; un déclencheur nommé de `societes` refuse tout changement de `type` (`cabinets.md`)."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:47",
+   "gravite": "mineur",
+   "defaut": "Les unicités de `liens_cabinet` ne citent pas (societe_id, id), dont la clé (societe_id, lien_id) a besoin. `isolation-et-lectures.md:46` ne la cite pas non plus. Par ailleurs, PostgreSQL accepte une clé vers une unicité des mêmes colonnes dans n'importe quel ordre : (cabinet_id, id, societe_id) ne sert que d'index mené par le cabinet.",
+   "preuve": "Essai : avec seulement (societe_id, id, cabinet_id) et (cabinet_id, id, societe_id), la clé (societe_id, lien_id) → liens_cabinet (societe_id, id) est refusée (« there is no unique constraint matching given keys »). La clé (type_societe, societe_id) → societes (type, id) est acceptée avec la seule unicité (id, type).",
+   "remplacement": "`liens_cabinet` porte les unicités (societe_id, id), (societe_id, id, cabinet_id) et (cabinet_id, id, societe_id), cette dernière pour son index mené par le cabinet ; …"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:58",
+   "gravite": "mineur",
+   "defaut": "Le 404 sans requête ne vient que de la liaison de route. Ailleurs (geste Livewire, resolveTableRecord de Filament, `where('uuid', …)`), un uuid mal formé fait lever une erreur à PostgreSQL, ce qui donne une erreur 500.",
+   "preuve": "Essai PHP (Laravel 13.42, HasUuids, uniqueIds() ['uuid'], getRouteKeyName 'uuid'). resolveRouteBinding('pas-un-uuid') donne ModelNotFoundException avec 0 requête (cela est juste). `Produit::where('uuid', 'pas-un-uuid')->first()` donne QueryException SQLSTATE[22P02] « invalid input syntax for type uuid ».",
+   "remplacement": "un uuid mal formé rend « Page introuvable. » (404), sans requête : par la liaison de route (`HasUuids`, `getRouteKeyName()` rendant `'uuid'`), et ailleurs (geste Livewire, Filament) par un contrôle de sa forme (`Str::isUuid`) avant toute requête ;"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:99",
+   "gravite": "mineur",
+   "defaut": "Les bornes ne trouvent que le début du texte entier (le premier mot), pas le début de n'importe quel mot. « début de mot » peut donc s'appliquer de deux façons.",
+   "preuve": "Essai sur une colonne générée STORED COLLATE \"C\" = sans_casse_ni_accents(nom) : `>= 'eleonore 0' AND < 'eleonore 1'` donne une Index Cond sur (etablissement_id, nom_recherche) (cela est juste). La valeur 'dupont c4ca…' n'est trouvée par aucune borne sur 'c4ca'. `^@` est étanche et donne lui aussi une Index Cond (essayé avec une constante seulement).",
+   "remplacement": "une recherche sans casse ni accents (nom, numéro, référence) lit une colonne générée stockée (`GENERATED ALWAYS AS (sans_casse_ni_accents(nom)) STORED`, `COLLATE \"C\"`), par égalité, ou par bornes (>= préfixe, < préfixe dont le dernier caractère est augmenté) pour le début du texte, sur un index B-tree (établissement ou société, colonne) ; le début d'un autre mot passe par la recherche « contient » ;"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:123",
+   "gravite": "mineur",
+   "defaut": "La règle ne donne la forme que pour une valeur seule. Les listes (établissements lisibles, établissements où écrire) n'ont pas de forme écrite, alors que chaque fiche doit la reprendre.",
+   "preuve": "Essai : `etablissement_id = ANY (string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles', true), ''), ',')::bigint[])` ne rend aucune ligne sans contexte, et apparaît en Index Cond. Après RESET, `current_setting(…, true)::bigint` plante (« invalid input syntax for type bigint: \"\" »), et NULLIF rend NULL (cela est juste).",
+   "remplacement": "une politique lit le contexte par `NULLIF(current_setting('piliqi.etablissement_id', true), '')::bigint`, et une liste par `= ANY (string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles', true), ''), ',')::bigint[])`, jamais par `current_setting(…)::bigint`, qui plante quand la valeur est vide."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:125",
+   "gravite": "mineur",
+   "defaut": "« RESET » peut se lire `RESET ALL`. Or `RESET ALL` remet aussi le fuseau, le `search_path` et les délais posés à la connexion. Et la règle ne dit pas qu'avec une connexion de lecture séparée (`read`), le contexte ne serait posé que sur la connexion d'écriture.",
+   "preuve": "Essai avec Europe/Paris comme fuseau du serveur : SET TIME ZONE 'UTC', SET search_path TO public, SET statement_timeout '5s', puis RESET ALL. Résultat : fuseau Europe/Paris, search_path \"$user\", public, statement_timeout 0, contexte ''. Lu : DatabaseManager::reconnect relance ConnectionEstablished (cela est juste) ; refreshPdoConnections pose un PDO de lecture à part.",
+   "remplacement": "… se repose à chaque reconnexion à la base (événement `ConnectionEstablished`) et se retire par `RESET piliqi.…`, réglage par réglage, jamais `RESET ALL`, qui remettrait le fuseau, le `search_path` et les délais ; la base n'a pas de connexion de lecture séparée (`read`), où le contexte ne serait pas posé ;"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:139 et 155",
+   "gravite": "mineur",
+   "defaut": "Une fonction neuve s'exécute par `PUBLIC` tant que son `proacl` est nul, et une requête naïve sur `proacl` ne le voit pas. « au seul rôle qui l'appelle » ne dit pas non plus ce qu'il faut pour une fonction de colonne générée ou de politique (il faut EXECUTE pour le rôle de PILIQI), ni pour une fonction de déclencheur (aucun droit nécessaire).",
+   "preuve": "Essai : f_nouvelle, SECURITY DEFINER, créée sans REVOKE. proacl est nul, has_function_privilege('app', …) vaut t, et aclexplode(proacl) avec grantee 0 rend 0 ligne. Une colonne générée dont la fonction n'a pas EXECUTE pour le rôle de PILIQI : « permission denied for function sans_casse_ni_accents ». Une fonction de déclencheur sans EXECUTE : le déclencheur part quand même. CREATE OR REPLACE garde les droits (proacl {migr=X/migr,app=X/migr}).",
+   "remplacement": "l. 155 : « Chaque fonction de la base naît sans droit pour `PUBLIC` (`ALTER DEFAULT PRIVILEGES FOR ROLE <rôle des migrations> REVOKE EXECUTE ON FUNCTIONS FROM PUBLIC`, puis `REVOKE` à chaque création) ; le droit de l'exécuter va au seul rôle qui l'appelle, au rôle de PILIQI pour une fonction d'une colonne générée ou d'une politique, à personne pour une fonction de déclencheur (décision de Claude). » ; l. 139 : « que `PUBLIC` n'a le droit d'exécuter aucune fonction, `proacl` nul compris (lu par `acldefault`). »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:148 (et 191)",
+   "gravite": "mineur",
+   "defaut": "Le rôle de PILIQI peut encore créer des tables et des fonctions temporaires : le droit TEMPORARY est donné à PUBLIC par défaut.",
+   "preuve": "Essai avec le rôle de PILIQI. Refusés : `CREATE TABLE public.x`, TRUNCATE, `ALTER TABLE … DISABLE ROW LEVEL SECURITY` et `CREATE SCHEMA` (cela est juste). Acceptés : `CREATE TEMP TABLE x` et `CREATE FUNCTION pg_temp.f()`.",
+   "remplacement": "Le rôle de PILIQI ne peut ni créer, ni modifier, ni supprimer une table, même temporaire (`REVOKE TEMPORARY ON DATABASE … FROM PUBLIC`), ni la vider d'un coup (`TRUNCATE`)."
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:166 et 176",
+   "gravite": "mineur",
+   "defaut": "`CREATE OR REPLACE` ne peut changer ni le type rendu ni le nom d'un paramètre, et une nouvelle signature laisse l'ancienne fonction en place, avec ses droits. Une fonction `LANGUAGE sql` ne peut pas naître avant la table qu'elle lit, alors que la l. 176 crée « les fonctions des recherches » dans les premières migrations. Enfin, `migrate:fresh` retire aussi les fonctions qui dépendent d'une table.",
+   "preuve": "Essais. CREATE OR REPLACE avec un autre type rendu : « cannot change return type of existing function ». Avec un autre nom de paramètre : « cannot change name of input parameter ». Avec un paramètre de plus : deux surcharges f_param(text) et f_param(text,integer). Une fonction `LANGUAGE sql` avant sa table : « relation \"public.pas_encore_creee\" does not exist » (en plpgsql, elle passe). `drop table … cascade`, la commande de migrate:fresh (PostgresBuilder::dropAllTables), retire aussi une fonction BEGIN ATOMIC et une fonction qui rend `SETOF` la table.",
+   "remplacement": "l. 166 : « Chaque fonction se crée par `CREATE OR REPLACE FUNCTION`, chaque extension par `CREATE EXTENSION IF NOT EXISTS` : `migrate:fresh` ne retire que les tables et ce qui en dépend ; une migration qui change la signature ou le type rendu d'une fonction retire d'abord l'ancienne (`DROP FUNCTION IF EXISTS` avec sa signature) (décision de Claude). » ; l. 176 : « Les premières migrations créent les extensions, le fuseau par défaut et les fonctions qui ne lisent aucune table (`sans_casse_ni_accents`, contexte, déclencheurs communs) ; une fonction qui lit une table naît dans la migration de cette table, ou après. »"
+  },
+  {
+   "fichier_ligne": ".claude/rules/tables-de-la-base.md:165",
+   "gravite": "mineur",
+   "defaut": "Dans un déclencheur BEFORE, une colonne générée vaut NULL dans NEW. Un déclencheur qui compare NEW et OLD en entier voit donc toujours un changement.",
+   "preuve": "Essai : déclencheur BEFORE UPDATE sur une table avec une colonne générée STORED. OLD.nom_r = 'dupont' et NEW.nom_r = NULL. La comparaison (nom, nom_r) trouve une différence alors que seul `statut` change.",
+   "remplacement": "Ce que les règles disent figé après l'enregistrement est gardé par un déclencheur nommé, qui refuse sa modification et sa suppression ; un déclencheur qui compare NEW et OLD le fait colonne par colonne, sans jamais une colonne générée, nulle dans NEW avant l'écriture."
+  },
+  {
+   "fichier_ligne": ".claude/rules/securite-du-code.md:47",
+   "gravite": "mineur",
+   "defaut": "La règle ne dit pas où se fixent ces réglages. Dans le code actuel, le chiffrement de la session et le témoin sûr viennent de variables, dont l'oubli ne se voit pas. Et `__Host-` exige aussi `Path=/` et l'absence de `Domain`.",
+   "preuve": "Lu : config/session.php contient `'encrypt' => env('SESSION_ENCRYPT', false)`, `'secure' => env('SESSION_SECURE_COOKIE')` (nul) et `'domain' => env('SESSION_DOMAIN')` ; .env.example contient SESSION_ENCRYPT=false. Un navigateur n'accepte un témoin `__Host-` qu'avec Secure, Path=/ et sans Domain (RFC 6265bis, pas essayé).",
+   "remplacement": "Le témoin de session est réservé au site et invisible pour les scripts (`Secure`, `HttpOnly`, `SameSite=Lax`, `Path=/`, sans `Domain`, nom préfixé `__Host-`) ; le contenu de la session est chiffré en base ; `config/session.php` fixe ces valeurs et `encrypt` à `true` en production, sans les lire d'une variable (précisée par Claude)."
+  }
+ ],
+ "verifie_juste": [
+  "Cadre : les numéros de ligne cités sont ceux de l'état 6a53a3db. Ils sont les mêmes qu'en 5a087a84 (les lignes 95, 106 et 192 ont été remplacées une pour une). Les essais ont tourné sur une grappe PostgreSQL 18.7 jetable (rôles migr propriétaire, app sans BYPASSRLS, ctrl BYPASSRLS en lecture seule), effacée à la fin. Le dépôt et le dossier scratchpad n'ont pas changé (git status vide).",
+  "l. 43 : une colonne `GENERATED ALWAYS AS IDENTITY` laisse le rôle de PILIQI insérer sans aucun droit sur la séquence, alors que `bigserial` donne « permission denied for sequence ». Laravel 13 produit cette colonne par `$table->id()->generatedAs()->always()`, et l'insertion Eloquent (`insert … returning \"id\"`) rend bien l'id.",
+  "l. 51 : PostgreSQL vérifie une clé étrangère sans la sécurité au niveau des lignes et sans droit sur la table visée. L'insertion vers un établissement invisible passe, et la clé composée refuse (societe_id 2, etablissement_id 1) avec « Key is not present », sans montrer la valeur.",
+  "l. 56 : `uuid NOT NULL DEFAULT uuidv7()` fonctionne en PostgreSQL 18. Avec HasUuids et uniqueIds() ['uuid'], Laravel 13 remplit l'uuid avant l'écriture (Model::performInsert appelle setUniqueIds avant `creating`), en version 7 (Str::uuid7). `id` reste un entier incrémenté (keyType int).",
+  "l. 58, liaison de route seulement : un uuid mal formé donne ModelNotFoundException (404) sans aucune requête, que ce soit par getRouteKeyName() = 'uuid' ou par un champ 'uuid'. Un uuid valide d'un autre établissement rend null sous la sécurité au niveau des lignes.",
+  "l. 61 : `INSERT … ON CONFLICT (identifiant) DO NOTHING` face à une ligne invisible d'une autre société rend 0 ligne, sans erreur, et ne révèle rien. Un INSERT simple lève l'erreur d'unicité.",
+  "l. 98-99 : LIKE '%x%', LIKE 'x%' et sans_casse_ni_accents(nom) LIKE … n'utilisent aucun index sous la sécurité au niveau des lignes (Filter). L'égalité et les bornes sur une colonne générée STORED COLLATE \"C\" utilisent l'index B-tree (etablissement_id, colonne) en Index Cond. text <, <=, >= et > sont étanches en PostgreSQL 18.",
+  "l. 100 : sous la sécurité au niveau des lignes, le rôle de PILIQI ne lit jamais l'index par trigrammes pour un LIKE. Une fonction SECURITY DEFINER du rôle des migrations, avec une politique `FOR SELECT TO migr USING (true)`, le lit, sous les conditions dites dans le constat.",
+  "l. 115 : PostgreSQL refuse une politique `FOR INSERT` avec USING et une politique `FOR DELETE` avec WITH CHECK. Avec des politiques de lecture et d'écriture séparées, un contexte qui lit sans écrire ne peut ni ajouter (erreur), ni modifier, ni supprimer (0 ligne).",
+  "l. 122-123 : sans contexte, aucune ligne n'est rendue. Après un RESET, `current_setting(…, true)::bigint` plante sur la chaîne vide, et `NULLIF(…, '')` évite l'erreur. Un réglage jamais posé rend NULL.",
+  "l. 126, transaction non imbriquée : `set_config(…, true)` revient au contexte de la requête après un ROLLBACK comme après un COMMIT. `set_config(…, false)` dans une transaction revient si elle est annulée, et reste si elle est validée (cela justifie l'interdiction).",
+  "l. 125 et 127, lu dans vendor : DatabaseManager::reconnect relance ConnectionEstablished après une connexion perdue. Dans le travailleur, JobProcessing part avant fire(), et CallQueuedHandler::getCommand relit les modèles (unserialize) après.",
+  "l. 131-133 : une fonction SECURITY DEFINER du rôle des migrations, avec FORCE ROW LEVEL SECURITY et `FOR SELECT TO migr USING (true)`, lit les 4 lignes hors contexte. Le rôle de PILIQI n'en gagne aucune (0 ligne en lecture directe), tant qu'il n'est pas membre de ce rôle.",
+  "l. 148 : le rôle de PILIQI ne peut ni créer une table dans public, ni faire TRUNCATE, ni ALTER TABLE … DISABLE ROW LEVEL SECURITY, ni CREATE SCHEMA (les tables temporaires sont traitées dans un constat).",
+  "l. 152-153 : FOR SHARE, FOR KEY SHARE et FOR UPDATE demandent le droit UPDATE : sur une table en ajout seul, on obtient « permission denied ». Sur une ligne lisible mais pas modifiable, FOR SHARE rend 0 ligne (politique de modification).",
+  "l. 154 : une fonction SECURITY DEFINER verrouille pour l'appelant, et le verrou dure jusqu'à la fin de la transaction de l'appelant. Une 2e session obtient « canceling statement due to lock timeout » pendant la transaction, puis le verrou après le COMMIT (à condition d'avoir la politique FOR UPDATE du constat).",
+  "l. 159, en partie : le déclencheur refuse le rôle de PILIQI, même après `SET piliqi.…`, et laisse passer la fonction d'effacement SECURITY DEFINER du rôle des migrations.",
+  "l. 166 : `migrate:fresh` fait `drop table … cascade` sur toutes les tables (PostgresBuilder::dropAllTables) ; les vues et les types ne partent qu'avec --drop-views et --drop-types. Les fonctions à corps texte restent, et CREATE OR REPLACE garde leurs droits.",
+  "l. 199 : ModelSynth de Livewire 3.8 envoie bien l'`id` du modèle (`key`) dans l'instantané de la page, ce qui justifie l'interdiction d'un modèle dans une propriété publique.",
+  "l. 38 : la clé (societe_id, type_societe) → societes (id, type), avec CHECK type_societe = 'cabinet', refuse une ligne de cabinet dans une entreprise, et refuse le changement de type d'un cabinet qui a déjà des lignes.",
+  "l. 49 : en MATCH SIMPLE, PostgreSQL ne vérifie pas une clé composée dont une colonne est nulle. La contrainte sur l'auteur ferme ce trou.",
+  "l. 146 : une fois SELECT donné sur les tables et les séquences, pg_dump passe avec le rôle BYPASSRLS. Ce rôle ne peut ni écrire ni appeler nextval."
+ ]
+}

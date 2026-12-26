@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Comment se chargent les graphiques</title>
+<meta name="claude:search" content="Page d'explication à essayer : une vente s'ajoute à des lignes de totaux, et les graphiques lisent seulement ces lignes. On enregistre une vente, on clique sur les barres et un compteur montre combien de fois le serveur est appelé.">
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0f1020);--ink:light-dark(#14142b,#f1f1fb);--doux:light-dark(#4b4b66,#b9b9d6);--bleu:light-dark(#4f46e5,#8f88ff);--fond:light-dark(#4f46e5,#2f289e);--clair:light-dark(#eeedfd,#1c1c3a);--trait:light-dark(#d9d8f3,#34345c);--gris:light-dark(#b9b7e6,#55538f);--vert:light-dark(#0b7a4b,#5fd6a0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+.large{max-width:1240px;margin:auto}
+header,section{padding:clamp(24px,4vw,44px) max(5vw,16px)}
+header{background:var(--fond);color:#fff}
+h1{font:600 clamp(32px,4.6vw,50px)/1.05 "Inter Tight",Inter,sans-serif;letter-spacing:-.02em;margin:0 0 12px;text-wrap:balance}
+h2{font:600 clamp(22px,2.6vw,30px)/1.15 "Inter Tight",Inter,sans-serif;margin:0 0 14px;text-wrap:balance}
+h3{font-size:17px;margin:0 0 10px}
+p{margin:0 0 12px;max-width:68ch}header p{margin:0;font-size:18px}
+.essai{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:20px;align-items:start}
+.carte{border:1px solid var(--trait);border-radius:12px;padding:18px;background:var(--bg)}
+.pile{display:grid;gap:20px}
+label{display:block;font-size:14px;font-weight:500;color:var(--doux)}
+select,input{width:100%;min-height:44px;font:inherit;padding:8px 10px;border:1px solid var(--trait);border-radius:8px;background:var(--bg);color:var(--ink);margin-top:4px}
+.champs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:12px}
+button{min-height:44px;font:600 16px Inter,sans-serif;border-radius:8px;border:1px solid var(--bleu);background:none;color:var(--bleu);padding:8px 14px;cursor:pointer}
+button.plein{background:var(--fond);color:#fff;border-color:var(--fond)}
+:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+.ligne{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-top:1px solid var(--trait)}
+.ligne:first-of-type{border-top:0}.ligne b{flex:none;white-space:nowrap;font-variant-numeric:tabular-nums}
+.ligne small{display:block;color:var(--doux);font-size:14px}.ligne.neuf b{color:var(--vert)}
+.compte{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.compte div{flex:1 1 150px;background:var(--clair);border-radius:10px;padding:10px 14px}
+.compte b{display:block;font:600 34px/1.1 "Inter Tight",Inter,sans-serif;font-variant-numeric:tabular-nums}
+.filtres{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-bottom:8px}.filtres label{flex:1 1 150px}
+.coche{display:flex!important;align-items:center;gap:8px;min-height:44px;flex:1 1 210px!important}.coche input{width:20px;min-height:20px;margin:0;accent-color:var(--bleu)}
+.tete{display:flex;justify-content:space-between;align-items:center;gap:10px;min-height:48px}.tete h3{margin:0}
+#barres{display:flex;align-items:end;gap:clamp(2px,.6vw,8px);height:250px;border-bottom:1px solid var(--trait)}
+#barres button{flex:1 1 0;height:100%;min-height:0;border:0;border-radius:6px 6px 0 0;padding:0;display:flex;align-items:end;gap:2px;background:none}
+#barres button:hover,#barres button:focus-visible{background:var(--clair)}
+#barres i{flex:1;border-radius:4px 4px 0 0;background:var(--bleu);min-height:1px}#barres i.avant{background:var(--gris)}
+#noms{display:flex;gap:clamp(2px,.6vw,8px);font-size:13px;color:var(--doux);margin-top:6px}#noms span{flex:1 1 0;display:flex;justify-content:center;white-space:nowrap}
+#dit{min-height:52px;margin:12px 0 0;font-size:16px}
+table{border-collapse:collapse;width:100%}td,th{text-align:left;padding:11px 10px 11px 0;border-top:1px solid var(--trait);vertical-align:top}th{font-size:14px;color:var(--doux);font-weight:500;border-top:0}td:last-child.n,th.n{text-align:right;white-space:nowrap;padding-right:0;font-variant-numeric:tabular-nums}
+.deux{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px)}
+.bande{background:var(--clair)}ul{margin:0;padding-left:20px;max-width:68ch}li{margin-bottom:8px}
+small.note{color:var(--doux);font-size:14px;display:block;margin-top:10px}
+@media(max-width:820px){.essai,.deux{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){#noms{font-size:13px}#noms.serre span:nth-child(even){visibility:hidden}#barres{height:210px}}
+</style></head><body>
+<header><div class="large"><h1>Les graphiques se chargent une seule fois</h1><p>PILIQI additionne chaque vente au moment où elle se fait. Les graphiques lisent ces totaux, jamais tous vos tickets ni toutes vos factures. Essayez ci-dessous.</p></div></header>
+
+<section><div class="large essai">
+ <div class="pile">
+  <form class="carte" id="vente"><h3>1. Une vente se fait à la caisse</h3>
+   <div class="champs"><label for="ou">Établissement<select id="ou"><option>Lyon</option><option>Paris</option></select></label><label for="qui">Vendeur<select id="qui"><option>Camille</option><option>Karim</option></select></label>
+   <label for="combien">Montant HT en €<input id="combien" inputmode="decimal" value="120,00"></label><label for="mode">Paiement<select id="mode"><option>Carte bancaire</option><option>Espèces</option></select></label></div>
+   <button class="plein">Enregistrer la vente</button><p id="erreur" role="alert" style="margin:8px 0 0"></p></form>
+  <div class="carte"><h3>2. PILIQI ajoute la vente à ses totaux du jour</h3><div id="totaux" aria-live="polite"></div></div>
+ </div>
+ <div class="carte"><h3>3. Le tableau de bord lit les totaux</h3>
+  <div class="compte"><div><b id="lu">1</b>appel au serveur, à l’ouverture</div><div><b id="clics">0</b>clic sans aucun appel</div></div>
+  <div class="filtres"><label for="etab">Établissement<select id="etab"><option value="">Tous</option><option>Lyon</option><option>Paris</option></select></label><label for="par">Découper par<select id="par"><option value="1">Mois</option><option value="3">Trimestre</option></select></label><label class="coche" for="comp"><input type="checkbox" id="comp">Comparer avec 2025</label></div>
+  <div class="tete"><h3 id="titre"></h3><button id="retour" hidden>Revenir</button></div>
+  <div id="barres"></div><div id="noms" aria-hidden="true"></div>
+  <p id="dit" aria-live="polite"></p>
+  <button id="rouvrir" hidden>Rouvrir le tableau de bord</button>
+ </div>
+</div><div class="large"><small class="note">Société, vendeurs et montants inventés pour l’exemple.</small></div></section>
+
+<section class="bande"><div class="large deux">
+ <div><h2>Quand le serveur est-il appelé ?</h2><ul>
+  <li><b>À l’ouverture du tableau de bord :</b> une lecture pour tous les graphiques, y compris ceux que l’on peut ajouter.</li>
+  <li><b>Juste après, une fois :</b> les dix dernières années arrivent en plus, sans retarder l’écran.</li>
+  <li><b>Barre, période, établissement, comparaison :</b> aucun appel. Tout est déjà dans le navigateur.</li>
+  <li><b>Clic sur un jour :</b> la liste des documents de ce jour s’ouvre. C’est une autre page, donc un appel.</li></ul></div>
+ <div><h2>Et avec énormément de ventes ?</h2>
+  <table><thead><tr><th>Très grande société d’essai, 5 établissements, 2,19 millions de lignes de vente en 3 ans</th><th class="n">Temps</th></tr></thead><tbody>
+  <tr><td>Ventes de chaque jour, sur 3 ans</td><td class="n">0,02 s</td></tr><tr><td>Chiffre d’affaires de dix années</td><td class="n">0,03 s</td></tr><tr><td>Meilleurs produits, le calcul le plus lourd</td><td class="n">0,13 s</td></tr></tbody></table>
+  <small class="note">Mesuré sur une machine d’essai, avec des ventes inventées. Le vrai serveur donnera des temps un peu différents.</small></div>
+</div></section>
+
+<section><div class="large"><h2>Les tables de totaux des graphiques</h2>
+ <table><thead><tr><th>Ce que PILIQI additionne, par établissement et par jour</th><th>Graphiques qui le lisent</th></tr></thead><tbody id="tables"></tbody></table>
+ <p style="margin-top:18px"><b>Et si un total était faux ?</b> Chaque nuit, PILIQI compare les totaux à vos documents. S’il trouve un écart, il refait le total depuis les documents et l’écrit sur la page. Vos documents ne changent jamais.</p></div></section>
+
+<script>{
+const $=i=>document.getElementById(i),eur=c=>(c/100).toLocaleString('fr-FR',{style:'currency',currency:'EUR'});
+const M=['Janvier','Février','Mars','Avril','Mai','Juin','Juillet','Août','Septembre','Octobre','Novembre','Décembre'],C=['Janv.','Févr.','Mars','Avr.','Mai','Juin','Juil.','Août','Sept.','Oct.','Nov.','Déc.'];
+const FIN=26,force=[8,8,9,9,10,9,10,7,11,10,11,14];let g=7;const h=()=>(g=(g*16807)%2147483647)/2147483647;
+// base[an][établissement][mois][jour] : les totaux du jour, en centimes entiers
+const base={};for(const an of[2025,2026]){base[an]={};for(const e of['Lyon','Paris'])base[an][e]=M.map((_,m)=>{const n=new Date(an,m+1,0).getDate();return Array.from({length:n},(_,j)=>an===2026&&m===11&&j>=FIN?0:new Date(an,m,j+1).getDay()===0?0:Math.round((e==='Lyon'?5200:3900)*force[m]*(an===2026?1.12:1)*(.6+h()*.8)))})}
+const jour={'Lyon·Camille':[18450,3],'Lyon·Karim':[24200,4],'Paris·Camille':[9900,2],'Paris·Karim':[15600,3]},paie={'Lyon·Carte bancaire':[37200],'Lyon·Espèces':[13980],'Paris·Carte bancaire':[23760],'Paris·Espèces':[6840]};
+base[2026].Lyon[11][FIN-1]=42650;base[2026].Paris[11][FIN-1]=25500;
+let lu=JSON.parse(JSON.stringify(base)),appels=1,clics=0,mois=null,trim=null,neuf=null;
+const som=a=>a.reduce((x,y)=>x+y,0),etabs=()=>$('etab').value?[$('etab').value]:['Lyon','Paris'];
+const duMois=(an,m)=>som(etabs().map(e=>som(lu[an][e][m]))),duJour=(an,m,j)=>som(etabs().map(e=>lu[an][e][m][j]||0));
+function totaux(){const o=$('ou').value,l=[['Ventes HT de '+$('qui').value+', '+o,o+'·'+$('qui').value,jour],['Paiements TTC en '+$('mode').value.toLowerCase()+', '+o,o+'·'+$('mode').value,paie]];
+ $('totaux').innerHTML=l.map(([t,k,d])=>`<div class="ligne ${neuf&&neuf.includes(k)?'neuf':''}"><span>${t}<small>26 décembre 2026${d===jour?' · '+d[k][1]+' tickets':''}</small></span><b>${eur(d[k][0])}</b></div>`).join('')+(neuf?'<small class="note">Deux lignes changées. Aucun ancien ticket n’a été relu.</small>':'')}
+function dessine(){const pas=+$('par').value,comp=$('comp').checked;let L;
+ if(mois!==null)L=lu[2026].Lyon[mois].map((_,j)=>({n:String(j+1),t:(j+1)+' '+M[mois].toLowerCase()+' 2026',a:duJour(2026,mois,j),b:duJour(2025,mois,j),j}));
+ else{const s=trim!==null?[trim*3,trim*3+1,trim*3+2].map(m=>[m,1]):pas===3?[0,1,2,3].map(q=>[q*3,3]):M.map((_,m)=>[m,1]);
+  L=s.map(([m,n])=>{const ms=Array.from({length:n},(_,k)=>m+k);return{n:n===3?'Trim. '+(m/3+1):C[m],t:n===3?(m/3+1)+(m?'e':'er')+' trimestre 2026':M[m]+' 2026',a:som(ms.map(x=>duMois(2026,x))),b:som(ms.map(x=>duMois(2025,x))),m,n3:n===3}})}
+ const max=Math.max(1,...L.flatMap(x=>comp?[x.a,x.b]:[x.a]));
+ $('titre').textContent=mois!==null?'Ventes HT de '+M[mois].toLowerCase()+', jour par jour':trim!==null?'Ventes HT du trimestre '+(trim+1)+', mois par mois':'Ventes HT de 2026';
+ $('retour').hidden=mois===null&&trim===null;
+ $('barres').innerHTML=L.map((x,i)=>`<button data-i="${i}" aria-label="${x.t} : ${eur(x.a)}">${comp?`<i class="avant" style="height:${x.b/max*100}%"></i>`:''}<i style="height:${x.a/max*100}%"></i></button>`).join('');
+ $('noms').innerHTML=L.map(x=>`<span>${mois===null||+x.n%5===0||x.n==='1'?x.n:''}</span>`).join('');$('noms').className=L.length===12?'serre':'';
+ $('barres').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=L[b.dataset.i];
+  if(x.j!==undefined){$('dit').textContent=x.t+' : '+eur(x.a)+' HT. Dans PILIQI, ce clic ouvre la liste des documents de ce jour, sur une autre page.';return}
+  if(x.n3)trim=x.m/3;else mois=x.m;compte();dessine();$('dit').textContent=x.t+' : '+eur(x.a)+' HT. Le détail vient de s’afficher sans appel au serveur.'};}
+function compte(){clics++;$('clics').textContent=clics;$('clics').nextSibling.textContent=(clics>1?'clics':'clic')+' sans aucun appel'}
+for(const i of['etab','par','comp'])$(i).onchange=()=>{if(i==='par'){mois=null;trim=null}compte();dessine();$('dit').textContent='Graphique changé sans appel au serveur.'};
+$('retour').onclick=()=>{if(mois!==null)mois=null;else trim=null;compte();dessine();$('dit').textContent='Retour au graphique, sans appel au serveur.'};
+for(const i of['ou','qui','mode'])$(i).onchange=()=>{neuf=null;totaux()};
+$('vente').onsubmit=e=>{e.preventDefault();const t=$('combien').value.trim().replace(/[\s\u202f\u00a0€]/g,'').replace(',','.');
+ if(!/^\d{1,6}(\.\d{1,2})?$/.test(t)||+t===0){$('erreur').textContent='Écrivez un montant, par exemple 120,00.';return}
+ $('erreur').textContent='';const c=Math.round(+t*100),o=$('ou').value,a=o+'·'+$('qui').value,b=o+'·'+$('mode').value;
+ jour[a][0]+=c;jour[a][1]++;paie[b][0]+=Math.round(c*1.2);base[2026][o][11][FIN-1]+=c;neuf=[a,b];totaux();
+ $('rouvrir').hidden=false;$('dit').textContent='La vente est dans les totaux. Elle se verra à la prochaine ouverture du tableau de bord.'};
+$('rouvrir').onclick=()=>{lu=JSON.parse(JSON.stringify(base));appels++;$('lu').textContent=appels;$('lu').nextSibling.textContent='appels au serveur, un par ouverture';$('rouvrir').hidden=true;dessine();$('dit').textContent='Tableau de bord rouvert : un seul appel, et décembre compte votre vente.'};
+$('tables').innerHTML=[['Ventes de chaque vendeur : HT, TTC, tickets, factures, avoirs, coût des articles','Ventes, vendeurs, établissements, dix années, marge, panier moyen, particuliers et professionnels, jours de la semaine'],['Ventes par taux de TVA','Ventes par taux et TVA'],['Paiements par mode','Encaissements : carte, espèces, virement…'],['Ventes de chaque produit','Meilleurs produits'],['Ventes à chaque client','Meilleurs clients'],['Achats à chaque fournisseur','Achats et meilleurs fournisseurs'],['Valeur du stock à la fin du jour','Valeur du stock'],['Factures à encaisser, par échéance','Factures à encaisser et retards']].map(r=>`<tr><td>${r[0]}</td><td>${r[1]}</td></tr>`).join('');
+totaux();dessine();$('dit').textContent='Cliquez sur une barre pour voir ses jours.';
+}</script></body></html>

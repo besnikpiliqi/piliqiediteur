@@ -1,0 +1,175 @@
+[
+[
+"ECH-JP",
+"17",
+"F17.4-E14.2-tva-credit-a-verifier",
+[
+[
+"clic",
+"nav.side a, nav.side button",
+"Échanges",
+0
+]
+],
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"SOI-X",
+"21",
+"F21.1-198-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[aria-label=Fermer]",
+null,
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"SOI-ANNULER",
+"21",
+"F21.1-198-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"SOI-ENREGISTRER",
+"21",
+"F21.1-198-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Enregistrer",
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"VOILE-SEUL",
+"21",
+"F21.1-198-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+]
+],
+"fenêtre fermée, même adresse"
+],
+[
+"SOI-X",
+"21",
+"F21.1-202-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[aria-label=Fermer]",
+null,
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"SOI-ANNULER",
+"21",
+"F21.1-202-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"SOI-ENREGISTRER",
+"21",
+"F21.1-202-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Enregistrer",
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"VOILE-SEUL",
+"21",
+"F21.1-202-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+]
+],
+"fenêtre fermée, même adresse"
+],
+[
+"SOI-X",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[aria-label=Fermer]",
+null,
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"SOI-ANNULER",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Annuler",
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"SOI-ENREGISTRER",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"clic",
+"[role=dialog] a[href], [role=dialog] button",
+"Enregistrer",
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"VOILE-SEUL",
+"21",
+"F21.1-206-livre-de-police-completer-la-piece-d-identite",
+[
+[
+"voile"
+]
+],
+"fenêtre fermée, même adresse"
+]
+]

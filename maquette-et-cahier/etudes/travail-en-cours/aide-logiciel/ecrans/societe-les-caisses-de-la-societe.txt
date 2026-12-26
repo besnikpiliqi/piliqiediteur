@@ -1,0 +1,8 @@
+### images-module-06-E6.13-caisses-de-la-societe-derniere-cloture
+P PILIQI Administration de la société | [ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | Les caisses | Relevés du | Sans jour choisi, chaque établissement montre sa journée en cours, à l’heure de son territoire ; un jour choisi est celui de chaque établissement. Les heures sont à l’heure de Paris, sauf mention. | Paris 11e · Oberkampf (PAR) — journée du 03/12/2027 | [Ouvrir dans l’établissement] | Caisses encore ouvertes : K. Benali. | Aucun relevé de caisse fermé le 03/12/2027. | Dernière clôture du jour : Z-PAR-2027-000258 du 02/12/2027 | Montreuil · Croix-de-Chavaux (MTR) — journée du 03/12/2027 | [Ouvrir dans l’établissement] | Caisses encore ouvertes : H. Perrin, R. Diallo. | Aucun relevé de caisse fermé le 03/12/2027. | Dernière clôture du jour : Z-MTR-2027-000258 du 02/12/2027 | Vincennes · Château (VIN) — journée du 03/12/2027 | [Ouvrir dans l’établissement] | Caisses encore ouvertes : T. Girard. | Aucun relevé de caisse fermé le 03/12/2027. | Dernière clôture du jour : Z-VIN-2027-000258 du 02/12/2027
+### images-module-06-E6.13-caisses-de-la-societe-ecarts-du-jour
+Écart de caisse du jour : 0,00 € | Écart de caisse du jour : −2,00 € | Écart de caisse du jour : 0,00 €
+### images-module-06-E6.13-caisses-de-la-societe-z-manquant
+Dernière clôture du jour : Z-VIN-2027-000257 du 01/12/2027 | Ticket Z manquant. Aucune clôture pour le 02/12/2027 : le ticket Z de ce jour reste à produire.
+### F6.13-caisses-de-la-societe-heure
+Sans jour choisi, chaque établissement montre sa journée en cours, à l’heure de son territoire ; un jour choisi est celui de chaque établissement. Chaque heure est celle de l’établissement.

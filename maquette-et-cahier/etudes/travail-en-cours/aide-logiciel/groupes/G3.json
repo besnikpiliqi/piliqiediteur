@@ -1,0 +1,931 @@
+[
+ {
+  "partie": "etablissement/prix-de-vente",
+  "titre": "Réglages · Prix de vente",
+  "regles": [
+   "etablissement/prix-de-vente.md"
+  ],
+  "ecrans": "ecrans/etablissement-prix-de-vente.txt",
+  "boutons": [
+   "Enregistrer"
+  ],
+  "questions": [
+   {
+    "id": "prix-de-vente",
+    "ou": "etablissement",
+    "partie": "etablissement/prix-de-vente",
+    "q": "Comment PILIQI fait-il mes prix de vente ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Quand un produit naît d’un achat ou de l’inventaire d’ouverture, PILIQI prend son prix d’achat, ajoute votre bénéfice et la TVA, puis arrondit si vous le voulez.",
+      "Réglez cela dans « Prix de vente », avec « Calculer automatiquement le prix de vente » coché. « Essayer le barème » montre le résultat avant d’enregistrer."
+     ],
+     "pas": [],
+     "mots": [
+      "marge",
+      "coefficient",
+      "calcul du tarif",
+      "prix public",
+      "PV",
+      "automatique"
+     ],
+     "regles": [
+      "PTV22",
+      "PTV25",
+      "PTV27",
+      "PTV30",
+      "PTV38"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "regler-paliers-bareme",
+    "ou": "etablissement",
+    "partie": "etablissement/prix-de-vente",
+    "q": "Comment régler les paliers de mon barème ?"
+   },
+   {
+    "id": "mots-cles",
+    "ou": "etablissement",
+    "partie": "etablissement/prix-de-vente",
+    "q": "À quoi servent les mots-clés du barème ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Ils réservent un bénéfice à certains produits. Dans « Prix de vente », écrivez « coque » à droite d’une ligne : elle vaut alors pour les seuls produits dont le nom contient ce mot, sous le prix d’achat de cette ligne, et passe avant les lignes sans mot.",
+      "Les majuscules, les accents et un « s » ou un « x » final ne comptent pas."
+     ],
+     "pas": [],
+     "mots": [
+      "palier",
+      "catégorie de marge",
+      "accessoires",
+      "coefficient différent",
+      "tarif par famille"
+     ],
+     "regles": [
+      "PTV38"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "arrondir-prix-par-exemple-99",
+    "ou": "etablissement",
+    "partie": "etablissement/prix-de-vente",
+    "q": "Comment arrondir mes prix (par exemple à ,99) ?"
+   },
+   {
+    "id": "essayer-bareme-avant-lenregistrer",
+    "ou": "etablissement",
+    "partie": "etablissement/prix-de-vente",
+    "q": "Comment essayer mon barème avant de l’enregistrer ?"
+   },
+   {
+    "id": "jai-change-bareme-prix-changent",
+    "ou": "etablissement",
+    "partie": "etablissement/prix-de-vente",
+    "q": "J’ai changé mon barème : mes prix changent-ils tout de suite ?"
+   },
+   {
+    "id": "piliqi-mavertit-dune-vente-perte",
+    "ou": "etablissement",
+    "partie": "etablissement/prix-de-vente",
+    "q": "PILIQI m’avertit d’une vente à perte : pourquoi ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/factures-d-achat",
+  "titre": "Factures d’achat",
+  "regles": [
+   "etablissement/factures-d-achat.md",
+   "etablissement/factures-d-achat.ecrans.md"
+  ],
+  "ecrans": "ecrans/etablissement-factures-d-achat.txt",
+  "boutons": [
+   "Ajouter 1 fichier",
+   "Ajouter une copie lisible",
+   "Contester la facture",
+   "Créer",
+   "Enregistrer (achat validé)",
+   "Enregistrer la déclaration",
+   "Envoyer (fichiers joints)",
+   "Envoyer 1 fichier",
+   "Envoyer 3 fichiers",
+   "Envoyer la réponse",
+   "Importer en brouillon d’achat",
+   "Importer en charge",
+   "Je n’ai pas ce document",
+   "Joindre 3 fichiers",
+   "Joindre la facture",
+   "Noter la régularisation",
+   "Noter le paiement",
+   "Rattacher",
+   "Rattacher à une facture d’achat",
+   "Refuser la facture",
+   "Remplacer",
+   "Retirer (fichier d’un brouillon)",
+   "Retirer ce paiement",
+   "Supprimer (brouillon)",
+   "Valider",
+   "Émettre l’avoir"
+  ],
+  "questions": [
+   {
+    "id": "facture-achat",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Comment enregistrer une facture d’achat ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Saisissez-la dans « Factures d’achat » : le stock n’entre qu’à la validation. Seules les marchandises à revendre vont ici ; vos frais vont dans les charges, avec la fonction « Charges »."
+     ],
+     "pas": [
+      "Ouvrez « Factures d’achat », puis « Nouvelle facture d’achat ».",
+      "Saisissez le fournisseur, le numéro, la date, les produits et la TVA.",
+      "Joignez la facture en PDF ou en photo.",
+      "Choisissez « Créer » : le brouillon est gardé.",
+      "Relisez-le, puis choisissez « Valider »."
+     ],
+     "mots": [
+      "facturette",
+      "entrée de marchandises",
+      "bon de livraison",
+      "réception",
+      "grossiste"
+     ],
+     "regles": [
+      "ACS22",
+      "ACS23",
+      "ACS25",
+      "ACS27",
+      "AFO22"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "marchandise-mais-pas-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "La marchandise est là, mais pas la facture : que faire ?"
+   },
+   {
+    "id": "quelle-difference-entre-achat-brouillon",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Quelle différence entre un achat en brouillon et un achat validé ?"
+   },
+   {
+    "id": "corriger-achat",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "J’ai validé une facture d’achat avec une erreur : que faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Ouvrez la facture, choisissez « Modifier », corrigez, puis « Enregistrer » : le stock et les totaux suivent.",
+      "Elle ne se modifie plus si un avoir fournisseur ou un rachat la vise, si le livre de police l’a créée, ou si elle a été reçue automatiquement. Pour des marchandises rendues, saisissez l’avoir du fournisseur."
+     ],
+     "pas": [],
+     "mots": [
+      "rectifier",
+      "me suis trompé",
+      "mauvaise quantité",
+      "mauvais montant",
+      "annuler un achat"
+     ],
+     "regles": [
+      "ACS42",
+      "ACS112",
+      "ACS49",
+      "LDP55"
+     ],
+     "doute": "Que faire d’une erreur sur une facture reçue automatiquement ou déjà visée par un avoir : les règles ne le disent pas clairement."
+    }
+   },
+   {
+    "id": "joindre-facture-fournisseur-photo-pdf",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Comment joindre la facture du fournisseur en photo ou en PDF ?"
+   },
+   {
+    "id": "factures-recues",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Où arrivent les factures de mes fournisseurs ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Une fois la société connectée, vos factures électroniques arrivent dans « Factures d’achat », onglet « Reçues », de l’établissement concerné. Chaque établissement a sa propre adresse de réception.",
+      "Quand le destinataire n’est pas certain, la facture attend dans « À attribuer », sur la page « Facture électronique » de la société."
+     ],
+     "pas": [],
+     "mots": [
+      "achats",
+      "boîte de réception",
+      "factures entrantes",
+      "plateforme agréée"
+     ],
+     "regles": [
+      "FEL14",
+      "FEL23",
+      "FEL30",
+      "FEL31",
+      "FEL37",
+      "FEL120",
+      "FEL15"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "refuser-contester-facture-recue",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Comment refuser ou contester une facture reçue ?"
+   },
+   {
+    "id": "ajouter-frais-transport-cout-produits",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Comment ajouter les frais de transport au coût de mes produits ?"
+   },
+   {
+    "id": "acheter-autre-pays-deurope-hors",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Comment acheter dans un autre pays d’Europe ou hors d’Europe ?"
+   },
+   {
+    "id": "payer-achat",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Comment noter le paiement d’un achat ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Notez-le sur la facture d’achat : elle passe à « Payée ». PILIQI garde la trace, il n’envoie pas d’argent.",
+      "Les espèces ne se notent pas ici. Une erreur se corrige avec « Retirer ce paiement », tant que la banque ne l’a pas confirmé."
+     ],
+     "pas": [
+      "Ouvrez la facture dans « Factures d’achat ».",
+      "Choisissez « Noter le paiement ».",
+      "Indiquez la date et le mode (virement, prélèvement, chèque ou carte), puis confirmez."
+     ],
+     "mots": [
+      "régler mon fournisseur",
+      "échéance",
+      "à payer",
+      "virement fournisseur",
+      "dette"
+     ],
+     "regles": [
+      "PTA22"
+     ],
+     "doute": "Un achat payé en espèces : « Noter le paiement » l’exclut, les règles ne disent pas où le noter."
+    }
+   },
+   {
+    "id": "retirer-paiement-note-par-erreur",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Comment retirer un paiement noté par erreur sur un achat ?"
+   },
+   {
+    "id": "comptable-demande-piece-achat-repondre",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Mon comptable me demande une pièce sur un achat : où répondre ?"
+   },
+   {
+    "id": "fournisseur-franchise-tva-saisir",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Mon fournisseur est en franchise de TVA : que saisir ?"
+   },
+   {
+    "id": "pourquoi-ne-pas-valider-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-d-achat",
+    "q": "Pourquoi ne puis-je pas valider ma facture d’achat ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/avoirs-fournisseur",
+  "titre": "Avoirs fournisseur",
+  "regles": [
+   "etablissement/avoirs-fournisseur.md"
+  ],
+  "ecrans": "ecrans/etablissement-avoirs-fournisseur.txt",
+  "boutons": [
+   "Enregistrer la note",
+   "Joindre la pièce",
+   "Émettre l’avoir"
+  ],
+  "questions": [
+   {
+    "id": "avoir-fournisseur",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs-fournisseur",
+    "q": "Mon fournisseur me fait un avoir : où le saisir ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Dans « Avoirs fournisseur », ou depuis la fiche de la facture d’achat. Choisissez les produits et les quantités rendus, puis « Émettre l’avoir » : le stock sort.",
+      "Sans la note du fournisseur, il attend en « Note d’avoir à recevoir » et la TVA ne baisse pas encore. À son arrivée, choisissez « Noter la note d’avoir »."
+     ],
+     "pas": [],
+     "mots": [
+      "retour de marchandise",
+      "remboursement fournisseur",
+      "article défectueux",
+      "renvoi",
+      "note de crédit"
+     ],
+     "regles": [
+      "ACS48",
+      "ACS49",
+      "ACS51",
+      "PTA25"
+     ],
+     "doute": "Un avoir de prix sans marchandise rendue : les règles ne disent pas clairement comment le saisir."
+    }
+   },
+   {
+    "id": "rends-marchandise-fournisseur",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs-fournisseur",
+    "q": "Je rends de la marchandise à mon fournisseur : comment faire ?"
+   },
+   {
+    "id": "fournisseur-na-pas-encore-envoye",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs-fournisseur",
+    "q": "Le fournisseur n’a pas encore envoyé son avoir : que faire ?"
+   },
+   {
+    "id": "devient-montant-lavoir-fournisseur",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs-fournisseur",
+    "q": "Que devient le montant de l’avoir du fournisseur ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/commandes-aux-fournisseurs",
+  "titre": "Commandes aux fournisseurs",
+  "regles": [
+   "etablissement/commandes-aux-fournisseurs.md"
+  ],
+  "ecrans": "ecrans/etablissement-commandes-aux-fournisseurs.txt",
+  "boutons": [
+   "Annuler la commande",
+   "Créer",
+   "Enregistrer le brouillon",
+   "Envoyer la commande"
+  ],
+  "questions": [
+   {
+    "id": "commander",
+    "ou": "etablissement",
+    "partie": "etablissement/commandes-aux-fournisseurs",
+    "q": "Comment commander à un fournisseur ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Dans un établissement « Revente d’articles », la commande part au fournisseur par e-mail. Elle ne change ni le stock ni la TVA."
+     ],
+     "pas": [
+      "Ouvrez « Factures d’achat », puis « Commandes ».",
+      "Choisissez « Nouvelle commande ».",
+      "Indiquez le fournisseur, puis les produits, à la main ou avec « Proposer depuis le stock bas ».",
+      "Choisissez « Envoyer la commande ».",
+      "À la livraison, choisissez « Reprendre une commande » dans la facture d’achat."
+     ],
+     "mots": [
+      "bon de commande",
+      "réapprovisionner",
+      "grossiste",
+      "rupture",
+      "passer commande"
+     ],
+     "regles": [
+      "ACS113",
+      "ACT28"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "transformer-commande-facture-dachat",
+    "ou": "etablissement",
+    "partie": "etablissement/commandes-aux-fournisseurs",
+    "q": "Comment transformer une commande en facture d’achat ?"
+   },
+   {
+    "id": "nai-recu-quune-partie-commande",
+    "ou": "etablissement",
+    "partie": "etablissement/commandes-aux-fournisseurs",
+    "q": "Je n’ai reçu qu’une partie de ma commande : que faire ?"
+   },
+   {
+    "id": "annuler-commande",
+    "ou": "etablissement",
+    "partie": "etablissement/commandes-aux-fournisseurs",
+    "q": "Comment annuler une commande ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/inventaire-d-ouverture",
+  "titre": "Inventaire d’ouverture",
+  "regles": [
+   "etablissement/inventaire-d-ouverture.md"
+  ],
+  "ecrans": "ecrans/etablissement-inventaire-d-ouverture.txt",
+  "boutons": [
+   "Choisir un fichier",
+   "Créer le brouillon d’inventaire",
+   "Enregistrer le brouillon",
+   "Supprimer le brouillon",
+   "Valider l’inventaire"
+  ],
+  "questions": [
+   {
+    "id": "linventaire-douverture",
+    "ou": "etablissement",
+    "partie": "etablissement/inventaire-d-ouverture",
+    "q": "À quoi sert l’inventaire d’ouverture ?"
+   },
+   {
+    "id": "saisir-stock-jai-deja",
+    "ou": "etablissement",
+    "partie": "etablissement/inventaire-d-ouverture",
+    "q": "Comment saisir le stock que j’ai déjà ?"
+   },
+   {
+    "id": "importer-stock-depuis-fichier",
+    "ou": "etablissement",
+    "partie": "etablissement/inventaire-d-ouverture",
+    "q": "Comment importer mon stock depuis un fichier ?"
+   },
+   {
+    "id": "jai-fait-erreur-inventaire-valide",
+    "ou": "etablissement",
+    "partie": "etablissement/inventaire-d-ouverture",
+    "q": "J’ai fait une erreur dans mon inventaire validé : que faire ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/livre-de-police",
+  "titre": "Livre de police",
+  "regles": [
+   "etablissement/livre-de-police.md"
+  ],
+  "ecrans": "ecrans/etablissement-livre-de-police.txt",
+  "boutons": [
+   "Ajouter la mention",
+   "Appliquer le contrat",
+   "Changer",
+   "Clore le livre",
+   "Contre-passer le règlement",
+   "Inscrire le rachat",
+   "Joindre",
+   "Joindre le récépissé",
+   "L’objet revient à l’établissement",
+   "Modifier",
+   "Noter la déclaration",
+   "Noter le règlement",
+   "Prolonger le dépôt",
+   "Présenter le livre",
+   "Rendre l’objet",
+   "Télécharger en CSV",
+   "Télécharger en PDF"
+  ],
+  "questions": [
+   {
+    "id": "livre-police-doit-tenir",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "À quoi sert le livre de police, et qui doit le tenir ?"
+   },
+   {
+    "id": "acheter-particulier",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Comment acheter un objet d’occasion à un particulier ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Inscrivez-le au livre de police le jour même, avec la pièce d’identité du vendeur. Avant le premier, ouvrez ce livre avec le récépissé de la préfecture.",
+      "Si le prix dépasse 1 000 €, ou pour un métal acheté pour sa matière, rien ne se paie en espèces. Saisissez ensuite le prix de vente."
+     ],
+     "pas": [
+      "Dans un établissement « Objets d’occasion », ouvrez « Livre de police », puis « Nouveau rachat ».",
+      "Saisissez le vendeur, sa pièce, l’objet, le prix et le paiement, puis « Inscrire le rachat ».",
+      "Imprimez le bon, faites-le signer et joignez-le."
+     ],
+     "mots": [
+      "brocante",
+      "reprise",
+      "rachat cash",
+      "IMEI",
+      "téléphone d’occasion"
+     ],
+     "regles": [
+      "LDP29",
+      "LDP40",
+      "LDP50",
+      "LDP51",
+      "LDP72",
+      "LDP74",
+      "LDP14",
+      "LDP16",
+      "LDP17"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "quelle-piece-didentite-demander-vendeur",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Quelle pièce d’identité demander au vendeur ?"
+   },
+   {
+    "id": "payer-particulier-jachete-objet",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Comment payer un particulier à qui j’achète un objet ?"
+   },
+   {
+    "id": "depot-vente",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Comment prendre un objet en dépôt-vente ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Inscrivez-le au livre de police, ouvert avec le récépissé de la préfecture. L’objet reste au déposant jusqu’à sa vente, faite à votre nom.",
+      "La TVA éventuelle porte sur la marge : prix de vente moins somme due au déposant."
+     ],
+     "pas": [
+      "Dans un établissement « Objets d’occasion », ouvrez « Livre de police », puis « Nouveau rachat », nature « Dépôt ».",
+      "Saisissez le déposant, sa pièce, la valeur estimée et les conditions, puis « Inscrire le rachat ».",
+      "Imprimez, faites signer et joignez le contrat.",
+      "Après la vente, choisissez « Régler le déposant »."
+     ],
+     "mots": [
+      "consignation",
+      "vendre pour un tiers",
+      "commission",
+      "mandat de vente",
+      "déposer un article"
+     ],
+     "regles": [
+      "LDP30",
+      "LDP79",
+      "LDP80",
+      "LDP82",
+      "LDP86",
+      "TVM19",
+      "TVM35",
+      "LDP14",
+      "LDP16",
+      "LDP17"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "lobjet-depose-vendu-regler-deposant",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "L’objet déposé est vendu : comment régler le déposant ?"
+   },
+   {
+    "id": "rendre-objet-deposant-prolonger-depot",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Comment rendre un objet au déposant ou prolonger le dépôt ?"
+   },
+   {
+    "id": "suis-trompe-livre-police-corriger",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Je me suis trompé dans le livre de police : comment corriger ?"
+   },
+   {
+    "id": "police-veut-voir-livre-presenter",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "La police veut voir mon livre : comment le présenter ?"
+   },
+   {
+    "id": "ajouter-bon-signe-photo-ligne",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Comment ajouter le bon signé ou une photo à une ligne ?"
+   },
+   {
+    "id": "enregistrer-recepisse-declaration-revendeur",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Où enregistrer le récépissé de ma déclaration de revendeur ?"
+   },
+   {
+    "id": "javais-livre-papier",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "J’avais un livre en papier : que faire ?"
+   },
+   {
+    "id": "tva-occasion",
+    "ou": "etablissement",
+    "partie": "etablissement/livre-de-police",
+    "q": "Comment se calcule la TVA d’un objet d’occasion ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Pour un objet acheté à un particulier, la TVA porte sur la marge : prix de vente moins prix d’achat. Acheté 120 € et revendu 180 € à 20 %, le taux du neuf : marge 60 €, dont 10 € de TVA. Sans marge, pas de TVA.",
+      "PILIQI fait le calcul, et vos documents ne la montrent pas au client. Se taxent sur le prix total : l’objet d’un lot acheté avec TVA, l’objet rénové ou transformé, celui acheté pour sa matière. En franchise en base, aucune TVA."
+     ],
+     "pas": [],
+     "mots": [
+      "seconde main",
+      "reconditionné",
+      "brocante",
+      "revente",
+      "TVA sur marge"
+     ],
+     "regles": [
+      "TVM19",
+      "TVM20",
+      "TVM21",
+      "TVM23",
+      "TVM26",
+      "TVM28",
+      "TVM34",
+      "LDP67",
+      "PTV138",
+      "TVM31",
+      "LDP42",
+      "LDP75"
+     ],
+     "doute": ""
+    }
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/sejours-en-cours",
+  "titre": "Séjours en cours",
+  "regles": [
+   "etablissement/sejours-en-cours.md"
+  ],
+  "ecrans": "ecrans/etablissement-sejours-en-cours.txt",
+  "boutons": [
+   "Ajouter",
+   "Ajouter à la note",
+   "Annuler la ligne",
+   "Enregistrer le séjour",
+   "Facturer le séjour",
+   "Ouvrir le séjour"
+  ],
+  "questions": [
+   {
+    "id": "ouvrir-sejour",
+    "ou": "etablissement",
+    "partie": "etablissement/sejours-en-cours",
+    "q": "Comment ouvrir un séjour ?"
+   },
+   {
+    "id": "ajouter-repas-service-note-dun",
+    "ou": "etablissement",
+    "partie": "etablissement/sejours-en-cours",
+    "q": "Comment ajouter un repas ou un service à la note d’un client ?"
+   },
+   {
+    "id": "facturer-sejour",
+    "ou": "etablissement",
+    "partie": "etablissement/sejours-en-cours",
+    "q": "Comment facturer un séjour ?"
+   },
+   {
+    "id": "client-part-plus-tot-reste",
+    "ou": "etablissement",
+    "partie": "etablissement/sejours-en-cours",
+    "q": "Le client part plus tôt ou reste plus longtemps : que faire ?"
+   },
+   {
+    "id": "client-parti-sans-payer",
+    "ou": "etablissement",
+    "partie": "etablissement/sejours-en-cours",
+    "q": "Un client est parti sans payer : que faire ?"
+   },
+   {
+    "id": "corriger-ligne-note",
+    "ou": "etablissement",
+    "partie": "etablissement/sejours-en-cours",
+    "q": "Comment corriger une ligne de la note ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/taxe-de-sejour",
+  "titre": "Taxe de séjour",
+  "regles": [
+   "etablissement/taxe-de-sejour.md"
+  ],
+  "ecrans": "ecrans/etablissement-taxe-de-sejour.txt",
+  "boutons": [
+   "Ajouter",
+   "Ajouter le tarif",
+   "Ajouter un hébergement",
+   "Confirmer (taxe additionnelle)",
+   "Enregistrer",
+   "Noter le reversement",
+   "Proposer les tarifs du catalogue",
+   "Établir l’état"
+  ],
+  "questions": [
+   {
+    "id": "taxe-de-sejour",
+    "ou": "etablissement",
+    "partie": "etablissement/taxe-de-sejour",
+    "q": "Comment gérer la taxe de séjour ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Dans un établissement « Hébergement », PILIQI calcule la taxe au réel, par personne et par nuit, et l’ajoute au ticket ou à la facture, sans TVA. Certaines collectivités d’outre-mer ont leurs règles."
+     ],
+     "pas": [
+      "Ouvrez « Taxe de séjour », puis « Ajouter un hébergement ».",
+      "Saisissez les tarifs votés, ou choisissez « Proposer les tarifs du catalogue ».",
+      "À la caisse, saisissez les nuitées, puis « Valider le séjour ».",
+      "En fin de période, choisissez « Établir l’état ».",
+      "Après le versement, choisissez « Noter le reversement »."
+     ],
+     "mots": [
+      "hôtel",
+      "gîte",
+      "meublé",
+      "chambre d’hôtes",
+      "commune"
+     ],
+     "regles": [
+      "HCL24",
+      "HCL25",
+      "HCL26",
+      "HCL31",
+      "HCL34",
+      "HCL38",
+      "HCL45",
+      "HCL47",
+      "TER19",
+      "TER38",
+      "ACT31"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "trouver-saisir-tarif-commune",
+    "ou": "etablissement",
+    "partie": "etablissement/taxe-de-sejour",
+    "q": "Où trouver et saisir le tarif de ma commune ?"
+   },
+   {
+    "id": "ne-paie-pas-taxe-sejour",
+    "ou": "etablissement",
+    "partie": "etablissement/taxe-de-sejour",
+    "q": "Qui ne paie pas la taxe de séjour ?"
+   },
+   {
+    "id": "ajouter-hebergement",
+    "ou": "etablissement",
+    "partie": "etablissement/taxe-de-sejour",
+    "q": "Comment ajouter un hébergement ?"
+   },
+   {
+    "id": "reverser-taxe-sejour-commune",
+    "ou": "etablissement",
+    "partie": "etablissement/taxe-de-sejour",
+    "q": "Comment reverser la taxe de séjour à ma commune ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/chantiers",
+  "titre": "Chantiers",
+  "regles": [
+   "etablissement/chantiers.md"
+  ],
+  "ecrans": "ecrans/etablissement-chantiers.txt",
+  "boutons": [
+   "Créer le devis d’avenant",
+   "Encaisser la retenue",
+   "Lever l’opposition",
+   "Noter la réception",
+   "Noter l’opposition",
+   "Ouvrir un chantier",
+   "Réserves levées",
+   "Émettre la facture de solde",
+   "Émettre la situation"
+  ],
+  "questions": [
+   {
+    "id": "ouvrir-chantier",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Comment ouvrir un chantier ?"
+   },
+   {
+    "id": "chantier-situations",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Comment facturer un chantier au fur et à mesure ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Dans un établissement « Chantiers », avec des situations : des factures qui suivent l’avancement, acomptes déduits. La dernière se fait avec « Facture de solde ». Une retenue de garantie, s’il y en a une, fait 5 % au plus et se paie un an après la réception."
+     ],
+     "pas": [
+      "Dans « Chantiers », choisissez « Ouvrir un chantier » à partir du devis accepté.",
+      "Choisissez « Nouvelle situation ».",
+      "Saisissez l’avancement de chaque ligne depuis le début.",
+      "Choisissez « Émettre la situation »."
+     ],
+     "mots": [
+      "travaux",
+      "BTP",
+      "paiement échelonné",
+      "pourcentage",
+      "artisan"
+     ],
+     "regles": [
+      "HCL66",
+      "HCL67",
+      "HCL69",
+      "HCL72",
+      "HCL75",
+      "HCL76",
+      "HCL77",
+      "ACT32"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "ajouter-travaux-non-prevus-avenant",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Comment ajouter des travaux non prévus (avenant) ?"
+   },
+   {
+    "id": "quel-taux-tva-travaux-chez",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Quel taux de TVA pour des travaux chez un particulier ?"
+   },
+   {
+    "id": "doit-signer-client-taux-reduit",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Que doit signer mon client pour le taux réduit ?"
+   },
+   {
+    "id": "marche-retenue-garantie",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Comment marche la retenue de garantie ?"
+   },
+   {
+    "id": "noter-reception-chantier-reserves",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Comment noter la réception du chantier et les réserves ?"
+   },
+   {
+    "id": "facture-fin-chantier",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Comment faire la facture de fin de chantier ?"
+   },
+   {
+    "id": "suis-sous-traitant-facturer-sans",
+    "ou": "etablissement",
+    "partie": "etablissement/chantiers",
+    "q": "Je suis sous-traitant : comment facturer sans TVA ?"
+   }
+  ]
+ }
+]

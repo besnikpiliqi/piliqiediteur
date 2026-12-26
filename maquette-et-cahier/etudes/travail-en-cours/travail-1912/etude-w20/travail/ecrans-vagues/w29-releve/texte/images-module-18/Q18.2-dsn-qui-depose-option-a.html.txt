@@ -1,0 +1,84 @@
+DSN · option a : PILIQI télétransmet
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Question ouverte · Q18.2 · Qui dépose la DSN, et par où ? Option a de l'étude (recommandée, non appliquée) : PILIQI transmet la DSN par un partenaire DSN choisi par l'éditeur, au titre du mandat du signataire, comme la CA3.
+Question ouverte · ce que la page montre est l'option a, jamais appliquée ailleurs : « Télétransmettre la DSN », « Télétransmise par [partenaire DSN] au titre du mandat de Claire D., … n° 14-0042871 » et le compte rendu revenu par l'interface.
+Question ouverte · elle touche une décision de l'éditeur déjà écrite : « Chaque télétransmission et chaque dépôt de DSN du dossier se fait au titre de son mandat » (equipe-du-cabinet.md l. 30) et la réserve de « la télétransmission de la CA3 et de la DSN » au cabinet lié (cabinets.md l. 16).
+Question ouverte · si l'éditeur dit non, la page se retire : les écrans R18.2 et N18.2 valent pour toute option (état de la DSN, « Noter le dépôt de la DSN »).
+Q18.2, question ouverte · a : un partenaire DSN choisi par l'éditeur, nommé au client et dans la lettre de mission ; b : PILIQI ne dépose jamais la DSN, elle se note (ce qui s'applique ici) ; c : PILIQI calcule et dépose.
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Ajouté · « Troc Multimédia » (dossier 0655) sous « Mes dossiers », marquée, avec 0641, 0655 et 0702 que Sarah V. suit aussi comme gestionnaire de paie (equipe-du-cabinet.md l. 44 ; ecrans.md l. 98 ; QM18, option a).
+Données fixes · Sarah V. est gestionnaire de paie de 0641, 0655 et 0702, comme de 0427 : elle entre dans la pastille d'équipe du dossier 0655, qui compte CD, PR, IB, SV (missions-du-cabinet.md l. 15 ; missions-du-cabinet.md l. 21 ; QM18, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0655, vue par Sarah V., gestionnaire de paie : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » s'ouvre ; « Juridique » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Gestionnaire de paie dépose les pièces de paie et note les DSN
+Question ouverte : ne s'applique pas ; la décision de l'éditeur du 07/12/2026 s'applique en attendant
+L'option a est dessinée ici seulement, pour la juger. Aucune autre page de la partie 18 ne la montre.
+Salariés
+2
+au journal de paie de novembre
+Brut de novembre
+4 300,00 €
+repris du journal de paie
+Net du mois
+3 281,00 €
+repris du journal de paie
+Charges patronales
+817,00 €
+au dépôt du journal
+DSN de novembre · échéance le 15/12/2027
+Pièces de paie déposées
+À déposer avant le 15/12
+Télétransmise le 13/12
+État Télétransmise le 13/12/2027
+Télétransmise par le partenaire DSN de PILIQI au titre du mandat de Claire D., expert-comptable inscrite au tableau de l'Ordre de Lyon, n° 14-0042871. Accusé de réception reçu par l'interface.
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Télétransmettre la DSN Noter le dépôt de la DSN

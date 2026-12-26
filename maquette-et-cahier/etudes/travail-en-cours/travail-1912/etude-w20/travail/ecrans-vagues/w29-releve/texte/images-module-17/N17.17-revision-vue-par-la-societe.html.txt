@@ -1,0 +1,152 @@
+Révision vue par la société · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Révision vue par la société : La révision 2027 en cours, lue par J. Morel : six feuilles avec leurs états et leurs visas, les comptes de la feuille Trésorerie et les deux questions du cabinet, avec « Répondre ». (methodes-du-cabinet.md l. 55).
+Changé · la page n'est plus figée (« inert ») : aucune fenêtre n'y est ouverte, tout s'y fait au clavier et à la souris ; rien d'autre ne change (ecrans.md l. 65).
+Ajout · la révision de l'exercice dans l'onglet « Contrôles » de « Le dossier vu par le cabinet » : les feuilles avec leurs comptes, leurs soldes, leurs variations, leurs états et leurs visas, et les questions du cabinet, avec « Répondre » pour le propriétaire seul ; jamais les justifications, les renvois, les diligences, les explications des contrôles, les conclusions, la note de synthèse ni le seuil de signification (methodes-du-cabinet.md l. 55).
+Données fixes · les cycles, leurs soldes, leurs visas et les questions sont ceux de la révision de « Révision » du dossier 0427, inventés.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet › Le dossier vu par le cabinet
+0427
+SAS Atelier Morel
+Les écrans de votre comptable, en lecture. Vous agissez seulement là où le cabinet attend une réponse.
+Poser une question sur cet écran
+Lecture seule · même dossier, mêmes chiffres, au même instant que Paul R. et Inès B.
+Synthèse
+Fiche
+Pièces 8
+Charges 5
+Banque 10
+Écritures
+Comptes
+TVA
+Contrôles 2
+Paie et DSN
+Juridique
+Échanges
+Révision de l'exercice 2027
+En cours
+Votre cabinet relit vos comptes cycle par cycle. Vous lisez ses feuilles, leurs soldes, leurs variations, leurs états et leurs visas ; ses notes de travail restent au cabinet.
+Cycle
+Solde 2027
+Variation
+État
+Visas
+Trésorerie 512
+142 318,40 €
++45 448,25 € (+46,9 %)
+Visée niveau 2
+Niveau 1 : Inès B. · Niveau 2 : Paul R.
+Clients 411
+103 662,00 €
++12 422,00 € (+13,6 %)
+Visée niveau 2
+Niveau 1 : Inès B. · Niveau 2 : Paul R.
+Fournisseurs 401 · 404
+32 148,00 €
+−1 252,00 € (−3,7 %)
+Visée niveau 1
+Niveau 1 : Inès B.
+Immobilisations 21 · 28
+184 200,00 €
++14 400,00 € (+8,5 %)
+Visée niveau 2
+Niveau 1 : Inès B. · Niveau 2 : Paul R.
+Personnel 42 · 43 · 64
+243 750,00 €
++7 100,00 € (+3,0 %)
+À revoir
+Visas du 03/12/2027 : ne comptent plus
+Stocks et en-cours 3 · 71
+—
+—
+Sans objet
+—
+Feuille Trésorerie
+En cours
+Compte
+Intitulé
+Solde 2027
+Solde 2026
+Variation
+État
+512000
+Banque Exemple · compte courant
+142 318,40 €
+96 870,15 €
++45 448,25 € (+46,9 %)
+À justifier
+511200
+Chèques à encaisser
+6 450,00 €
+3 120,00 €
++3 330,00 € (+106,7 %)
+À justifier
+512200
+Banque Exemple · épargne
+12 400,00 €
+12 400,00 €
+0,00 € (0,0 %)
+Point en suspens
+530000
+Caisse
+2 120,00 €
+1 980,00 €
++140,00 € (+7,1 %)
+Sous le seuil
+Questions du cabinet
+2 en attente de votre réponse
+Facture Scierie Durand SD-27-1184 comptabilisée deux fois Posée le 01/12/2027 par Inès B., collaboratrice comptable Répondre
+Virement de 12 400,00 € du compte épargne à confirmer Posée le 01/12/2027 par Inès B., collaboratrice comptable Répondre

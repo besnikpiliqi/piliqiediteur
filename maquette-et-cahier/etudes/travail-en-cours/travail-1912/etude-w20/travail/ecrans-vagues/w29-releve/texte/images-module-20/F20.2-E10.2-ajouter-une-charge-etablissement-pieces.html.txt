@@ -1,0 +1,419 @@
+Ajouter une charge dans l'établissement : pièce en plusieurs fichiers
+Annotation de maquette · ne se code pas
+Correction proposée · Zone de la pièce d'une charge dans l'établissement : elle prend plusieurs fichiers et une photo d'iPhone. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · le libellé « La pièce (PDF, JPEG ou PNG) » devient « La pièce (PDF, JPEG, PNG ou photo d'iPhone) » : un HEIC s'accepte (emails-audit-fichiers.md l. 89 ; charges-et-tva.md l. 30).
+Changé · la zone « Glissez-déposez vos fichiers ou Parcourir » prend plusieurs fichiers, ajoute « 10 Mo au plus par fichier, dix fichiers au plus. » et accepte le HEIC : la pièce d'une charge compte jusqu'à dix fichiers dans leur ordre (charges-et-tva.md l. 30).
+Changé · « Elle remplace la pièce d'avant. » devient « Avant la validation, un fichier retiré ou remplacé reste gardé, marqué comme tel. » : le fichier retiré ou remplacé se garde dix ans avec sa marque, sauf si la charge est supprimée avant sa validation, ses fichiers s'effaçant alors avec elle (charges-et-tva.md l. 30 ; caisse-et-clotures.md l. 115).
+F20.2 · la zone n'acceptait que .pdf, .jpg, .jpeg et .png ; F20.7 : elle n'avait pas « multiple » alors qu'elle dit « vos fichiers » ; même défaut dans les autres écrans « Ajouter une charge » de la partie 10 (liste dans LISEZMOI.md).
+D2 · la photo d'iPhone se garde telle quelle avec sa copie en JPEG (emails-audit-fichiers.md l. 91).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · le type « Véhicule de tourisme (achat, location, entretien) » de la liste de PILIQI → deux types, « Location d'un véhicule de tourisme » (6135) et « Entretien d'un véhicule de tourisme » (6155) ; l'achat d'un véhicule se saisit sur une ligne cochée « Immobilisation » (charges-et-tva.md l. 32).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Charges de l'établissement
+Charges validées en 2027
+34 700,00 €
+Hors taxes · 32 charges validées
+TVA récupérée
+6 940,00 €
+Sur les charges validées
+À valider par le cabinet
+1
+Déposées par la société
+Renvoyées par le cabinet
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Télécharger
+Ajouter une charge
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Téléphone et internet
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Assurances
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Honoraires
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Entretien et réparations
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Fournitures
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Carburant
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Hébergement
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Cadeaux
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Transport de personnes
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Frais bancaires
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Publicité
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+Foncière de l'Est N° LOY-11-MTR Plateforme agréée
+3 480,00 €
+580,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 06/11/2027
+Énergie Locale N° EL-11-MTR Plateforme agréée
+246,00 €
+41,00 €
+! À valider
+Carburant Pièce du 27/11/2027
+Station du Canal N° SC-0091877 Saisie du client · H. Perrin
+84,00 €
+11,20 € sur 14,00 €
+Écrire les chiffres
+Total du mois
+3 810,00 €
+632,20 €
+La TVA du mois
+Les seules charges que vous voyez, sans les ventes ni les achats, que vous ne voyez pas.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA déductible
+621,00 €
+charges validées 621,00 €
+TVA déductible des charges à valider
+11,20 €
+elle ne compte qu'en estimation tant qu'elles ne sont pas validées
+Ajouter une charge
+[CHAMP ]
+La pièce (PDF, JPEG, PNG ou photo d'iPhone)
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par fichier, dix fichiers au plus.
+Facultative pour l'enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Avant la validation, un fichier retiré ou remplacé reste gardé, marqué comme tel.
+Type de charge *
+Loyer
+Électricité
+Gaz
+Eau
+Téléphone et internet
+Assurances
+Honoraires
+Entretien et réparations
+Fournitures
+Carburant
+Location d'un véhicule de tourisme
+Entretien d'un véhicule de tourisme
+Hébergement
+Repas et réceptions
+Cadeaux
+Transport de personnes
+Frais bancaires
+Publicité
+Transport de marchandises
+Sous-traitance
+Location de matériel
+Formation
+Abonnements et logiciels
+Autres
+Réparations sous-traitées (écrans)
+Fournisseur [CHAMP Dublin Soft Ltd] Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n'est créée.
+N° de la pièce [CHAMP DS-2027-1180] Facultatif pour un ticket.
+Date de la pièce * [CHAMP 03/12/2027]
+Date de paiement [CHAMP ]
+Mois de TVA proposé [CHAMP Décembre 2027] Calculé par défaut depuis les dates ; le comptable fixe le mois définitif.
+Établissement concerné
+Toute la société
+Montreuil · Croix-de-Chavaux
+Autoliquidation
+Aucune
+Service d'un prestataire établi hors de France
+Bien expédié d'un autre pays de l'Union
+Bien ou service situé en France, fournisseur non établi en France
+Sous-traitance de travaux (la pièce porte « Autoliquidation »)
+Autoliquidation : la ligne se saisit HT ; sa TVA est due en entier et se déduit selon sa nature : seule sa part non déductible pèse sur la TVA à payer.
+[CASE] Fournisseur qui a opté pour les débits
+La pièce porte « Option pour le paiement de la taxe d'après les débits » : le mois de TVA est celui de la pièce, sans « à confirmer au paiement ».
+[CASE] Véhicule utilitaire (100 %)
+Sinon véhicule de tourisme (80 % de la TVA déductible).
+Une ligne par taux
+Taux *
+20 %
+10 %
+8,5 %
+5,5 %
+2,1 %
+0 % ou sans TVA
+HT [CHAMP 1000,00]
+TVA [CHAMP 200,00]
+TTC [CHAMP 1200,00]
+TVA déductible proposée [CHAMP 200,00] Toute la TVA de la ligne : logiciel d'un prestataire hors de France, autoliquidée.
+Nature de la ligne
+Toute la TVA de la ligne
+Véhicule de tourisme (0 %)
+Véhicule utilitaire (100 %)
+Carburant · gazole ou essence (80 %)
+Carburant · GPL ou gaz naturel (50 %)
+Carburant · carburéacteur (0 %)
+Carburant · électricité de recharge (100 %)
+Logement fourni (0 %)
+Transport de personnes (0 %)
+Cadeau
+Mixte (prorata de la société)
+Ajouter un autre taux
+[CHAMP 1] [CHAMP 0] [CHAMP 0641] [CHAMP 0]
+Note
+Enregistrer (à valider par le comptable)
+Annuler

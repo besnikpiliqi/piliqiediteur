@@ -1,0 +1,59 @@
+entrée {"hash":"","titre":"Menu de référence · S. Haddad, propriétaire","role":"r1","autre":"","bandes":1}
+rôles 17
+rôle r1 | Espace de la société | S. Haddad · propriétaire · SAS Mobile Express | Menu de référence · S. Haddad, propriétaire | liens 42 dont autre exemple 5 | autres liens du menu 0
+rôle r3 | Espace de la société | L. Fontaine · administratrice de tous les établissements | Menu de référence · L. Fontaine, administratrice de tous les établissements | liens 36 dont autre exemple 19 | autres liens du menu 0
+rôle r4 | Espace de la société | A. Morel · administrateur d’une sélection d’établissements | Menu de l’administrateur d’une sélection d’établissements | liens 43 dont autre exemple 30 | autres liens du menu 0
+rôle r5 | Espace de la société | Jean P. · expert-comptable déclaré (Cabinet Voisin) | Menu de référence · Jean P., expert-comptable déclaré | liens 10 dont autre exemple 8 | autres liens du menu 0
+rôle r6 | Panneau d’un établissement | S. Haddad · propriétaire · Montreuil | Menu de référence · S. Haddad, propriétaire, à Montreuil | liens 32 dont autre exemple 5 | autres liens du menu 0
+rôle r7 | Panneau d’un établissement | L. Fontaine · administratrice · Montreuil | Menu de référence · L. Fontaine, administratrice, à Montreuil | liens 27 dont autre exemple 6 | autres liens du menu 0
+rôle r8 | Panneau d’un établissement | H. Perrin · responsable · Montreuil | Menu de référence · H. Perrin, responsable de Montreuil | liens 34 dont autre exemple 1 | autres liens du menu 0
+rôle r9 | Panneau d’un établissement | R. Diallo · vendeur · Montreuil | Menu de référence · R. Diallo, vendeur de Montreuil | liens 16 dont autre exemple 12 | autres liens du menu 0
+rôle r10 | Panneau d’un établissement | L. Robin · observateur · Nantes | Menu de référence · L. Robin, observateur de Nantes | liens 22 dont autre exemple 21 | autres liens du menu 0
+rôle r11 | Cabinet d’expertise comptable | Claire D. · propriétaire du cabinet · espace du cabinet | Menu de référence · Claire D., propriétaire du cabinet | liens 32 dont autre exemple 2 | autres liens du menu 0
+rôle r12 | Cabinet d’expertise comptable | Paul R. · chef de mission · espace du cabinet | Menu de référence · Paul R., chef de mission | liens 26 dont autre exemple 7 | autres liens du menu 0
+rôle r13 | Cabinet d’expertise comptable | Claire D. · propriétaire · panneau du cabinet | REF-13 · menu de Claire D., propriétaire, dans le panneau de Cabinet Exemple · Lyon 2e | liens 19 dont autre exemple 17 | autres liens du menu 0
+rôle r14 | Cabinet d’expertise comptable | Claire D. · propriétaire · administration du cabinet | Menu de référence · Claire D., administration du cabinet | liens 30 dont autre exemple 24 | autres liens du menu 0
+rôle e1 | Éditeur de PILIQI | Opérateur A · administrateur de l’éditeur | Menu de référence · Claire D., administration du cabinet | liens 3 dont autre exemple 0 | autres liens du menu 13
+rôle e2 | Éditeur de PILIQI | Opérateur B · opérateur | Tableau de bord de l’éditeur : vu par un opérateur | liens 3 dont autre exemple 3 | autres liens du menu 10
+rôle v1 | Sans compte | Visiteur · se connecter | Connexion | liens 4 dont autre exemple 0 | autres liens du menu 0
+rôle v2 | Sans compte | Visiteur · inscrire sa société | Inscrire votre société | liens 4 dont autre exemple 0 | autres liens du menu 0
+menu r1 "MO MOBILE EXPRESS SIREN 005 569 900" ../21/E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html -> {"hash":"#p-21-0","titre":"Tableau de bord : « À faire » des données personnelles","role":"r1","autre":"","bandes":1}
+  goBack -> {"hash":"#role-r1","titre":"Menu de référence · S. Haddad, propriétaire","role":"r1","autre":"","bandes":1}
+exemple r9 "MT Montreuil · Croix-de-Chavaux MOBILE E" -> {"hash":"#p-11-156","titre":"Tableau de bord d’un vendeur · remboursé et gestes","role":"r9","autre":"Écran dessiné pour T. Girard Vendeur · établissement Vincennes · Château","bandes":1} menu #role-r9
+exemple r6 "Télécharger les documents" -> {"hash":"#p-11-157","titre":"Télécharger les documents d’un établissement · remboursements et état du stock","role":"r6","autre":"Écran dessiné pour H. Perrin · responsable · Montreuil","bandes":1} menu #role-r6
+exemple r14 "Ventes" -> {"hash":"#p-10-39","titre":"Ventes · documents des établissements","role":"r14","autre":"Écran dessiné pour S. Haddad · propriétaire · SAS Mobile Express","bandes":1} menu #role-r14
+exemple r10 "NT Nantes · Talensac TROC MULTIMÉDIA · N" -> {"hash":"#p-07-156","titre":"Tableau de bord · vu par un observateur","role":"r10","autre":"Écran dessiné pour C. Morel Observateur de l’établissement Montreuil · Croix-de-Chavaux","bandes":1} menu #role-r10
+rôle gardé {"hash":"","titre":"Menu de référence · H. Perrin, responsable de Montreuil","role":"r8","autre":"","bandes":1}
+tous les écrans cartes 36 liens listes 3441 {"hash":"#parties","titre":"Maquette cliquable PILIQI","role":"r8","autre":"","bandes":1}
+apres Commencer #p-24-108 | Premières étapes pendant l’essai gratuit
+clic "Vérification" E24.1-verification-validee-abonnement-proprietaire.html -> #p-24-1 | Vérification de la société, validée : « Votre abonnement commence », propriétaire
+goBack -> #p-24-108 | Premières étapes pendant l’essai gratuit
+index href index.html
+Index -> #partie-24 cartes 36 listes 3441
+direct #p-12-0 | {"hash":"#p-12-0","titre":"Le livre de police : consultations, achats de métaux, déménagement et étiquette","role":"r8","autre":"","bandes":1}
+reliure #p-03-24 "Mon expert-comptable" ../13/E13.2-cabinet-comptable-cabinet-lie-verifie.html -> #p-13-54 | Mon expert-comptable · cabinet lié vérifié OK
+  goBack -> #p-03-24 OK
+reliure #p-06-18 "MT Montreuil · Croix-de-Chavaux MOBILE E" ../11/E11.1-tableau-de-bord-d-un-etablissement.html -> #p-11-151 | Tableau de bord d’un établissement · remboursé, « À faire », avoirs OK
+  goBack -> #p-06-18 OK
+reliure #p-21-0 "Mon expert-comptable" ../09/E9.14-liaison-et-partage-facture-electronique.html -> #p-09-93 | Mon expert-comptable · factures électroniques OK
+  goBack -> #p-21-0 OK
+reliure #p-13-0 "CA Cabinet Exemple SIREN 009 900 119" ../26b/F26.22-R13.1-accueil-proprietaire.html -> #p-26b-6 | Accueil du cabinet · propriétaire OK
+  goBack -> #p-13-0 OK
+contenu #p-18-0 "Fiche" ../26b/F26.22-R16.2-fiche-chef-de-mission.html -> #p-26b-19 | Fiche · chef de mission OK
+  goBack -> #p-18-0 OK
+contenu #p-08-10 aucun bouton relié visible
+contenu #p-21-5 aucun bouton relié visible
+contenu #p-09-exemples-3 "Mettre fin au lien" ../13/E13.2-fin-du-lien.html -> #p-13-59 | Mon expert-comptable · fin du lien OK
+  goBack -> #p-09-exemples-3 OK
+contenu #p-24-20 "Déconnexion" ../2/C1-connexion.html -> #p-2-42 | Connexion OK
+  goBack -> #p-24-20 OK
+contenu #p-13-12 "Voir la vérification du cabinet" ../2d/VC7-membre-verifiee.html -> #p-2d-23 | Vérification du cabinet · membre du cabinet OK
+  goBack -> #p-13-12 OK
+image 1280 light {"sw":1280,"cw":1280,"haut":36,"larg":1280}
+image 1280 dark {"sw":1280,"cw":1280,"haut":36,"larg":1280}
+image 390 light {"sw":390,"cw":390,"haut":36,"larg":390}
+  ham side.open true
+image 390 dark {"sw":390,"cw":390,"haut":36,"larg":390}
+  ham side.open true
+scrollWidth tous les écrans 1280 1280
+erreurs aucune

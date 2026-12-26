@@ -1,0 +1,5 @@
+# nom	sorte	signature	partie	lot	etat	source
+PosteReconnuDuTemoin	lecture	(etablissement, temoin) : poste reconnu non retiré dont le témoin « <uuid>.<secret> » donne l’uuid et dont l’empreinte du secret est égale, comparée en temps constant, ou rien	etablissement/postes-reconnus	L07	fixé	etablissement/postes-reconnus
+InscrireAuJournal	action	(societe, etablissement, compte, entree, objet_uuid, details) : inscrit une entrée au journal d’audit, dans la transaction du geste	commun/emails-audit-et-fichiers	L05	demandé	etablissement/postes-reconnus
+FermerLesSessionsDuPoste	action	(etablissement, poste_uuid, session_gardee) : ferme toutes les sessions ouvertes depuis le poste, sauf la session gardée, dans la transaction de l’appelant	acces/connexion	L07	demandé	etablissement/postes-reconnus
+GardeEquipeQuiSeGere	garde	(etablissement) : relit l’établissement sous verrou partagé et refuse quand il est cédé ou fermé pour cessation	societe/etablissements	L11	demandé	etablissement/postes-reconnus

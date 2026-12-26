@@ -1,0 +1,119 @@
+Document remis · bulletins de paie · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Bulletins de paie de novembre 2027 : la visionneuse d'un document remis par le cabinet, au-dessus de « Documents » de « Mon cabinet » : le PDF des bulletins, ici le premier des sept (missions-du-cabinet.md l. 20).
+Ajout · les montants de chaque salarié : nom, poste, brut, cotisations salariales, prélèvement à la source, net (missions-du-cabinet.md l. 20).
+Ajout · le document se lit « Remis le JJ/MM/AAAA par [nom], [cabinet] » (production-comptable-du-cabinet.md l. 37) ; chaque ouverture d'un bulletin s'inscrit au journal d'audit de la société (missions-du-cabinet.md l. 24).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Documents
+Ce que vous envoyez au cabinet, et ce qu'il vous renvoie : déclarations, bulletins, procès-verbaux, comptes annuels.
+Une facture, un ticket de dépense ?
+Ils se déposent dans « Charges », avec leur pièce : le cabinet les reçoit aussitôt et les valide. Une seule entrée pour toutes vos dépenses.
+Ajouter une charge
+Ouvrir les charges
+Vos dépôts
+23/11 photo-note-restaurant.jpg Restaurant L'Établi · 104,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+Retirer
+Tant que le cabinet n'en a rien fait : le dépôt quitte ses listes ; le fichier se garde dix ans.
+22/11 photo-ticket-carburant.jpg Station du Pont · 126,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+12/11 scierie-durand-novembre.pdf Scierie Durand · 3 744,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+10/11 facture-martel-QM5631.pdf Quincaillerie Martel · 223,80 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+24/11 photo-ticket-carburant-doublon.jpg Station du Pont · 126,00 € Retiré par J. Morel le 24/11/2027
+Ce dépôt a été retiré avant que le cabinet en fasse quelque chose : il ne compte plus pour lui, et le fichier reste gardé.
+23 factures fournisseur reçues directement par la plateforme agréée en 2027 : rien à déposer pour celles-là.
+Documents du cabinet
+Échanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027 Copie figée (PDF) · remise à la fin du lien
+Ouvrir
+Échanges « Paie » avec Cabinet Exemple du 11/01/2027 au 02/12/2027 Copie figée (PDF) · lue par les comptes qui lisent la paie
+Ouvrir
+Bulletins de paie de novembre 2027 (7) Paie · 26/11/2027
+Ouvrir
+TVA d'octobre 2027 (CA3) · accusé de réception de la DGFiP Déclaration · 16/11/2027
+Ouvrir
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) Juridique · 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 Juridique · 24/06/2027
+Ouvrir
+Liasse fiscale 2026 (2065 et annexes) · accusé EDI Déclaration · 30/04/2027
+Ouvrir
+Comptes annuels 2026 et attestation de l'expert-comptable Comptes · 21/04/2027
+Ouvrir
+Lettre de mission 2027 (signée) Mission · 12/01/2027
+Ouvrir
+Bulletins de paie de novembre 2027 (7)
+Paie · remis le 26/11/2027 par Sarah V., Cabinet Exemple
+SAS Atelier Morel Employeur · SIREN 001 122 332
+Novembre 2027 Bulletin 1 sur 7
+Bulletin de paie
+Fichier remis : bulletins-paie-novembre-2027.pdf
+M. Perrin
+Menuisier
+Salaire brut
+2 650,00 €
+Cotisations salariales
+583,00 €
+Net avant prélèvement à la source
+2 067,00 €
+Prélèvement à la source (5,3 %)
+109,55 €
+Net à payer
+1 957,45 €
+Pièce de paie du mois de novembre 2027 : 7 bulletins dans ce fichier.
+Fermer

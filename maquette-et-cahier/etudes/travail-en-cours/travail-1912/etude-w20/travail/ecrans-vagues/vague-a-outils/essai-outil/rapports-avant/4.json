@@ -1,0 +1,51 @@
+{
+ "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me": [
+  "[light 390] élément hors de l'écran : db-pill gris | n",
+  "[dark 390] élément hors de l'écran : db-pill gris | n"
+ ],
+ "X9.0-factures-recues-exemples": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : TR | TH | BUTTON",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : TR | TH | BUTTON"
+ ],
+ "X9.1-facture-recue-loyer": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "X9.10-facture-recue-cadeaux": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] page trop haute : 8363",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] page trop haute : 8363"
+ ],
+ "X9.2-facture-recue-electricite": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "X9.2-facture-recue-electricite-en-litige": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "X9.3-facture-recue-telephone": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "X9.5-facture-recue-gazole": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "X9.6-facture-recue-hotel": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "X9.7-facture-recue-fournitures": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "X9.7-facture-recue-fournitures-doublon": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "X9.7-refuser-doublon": []
+}

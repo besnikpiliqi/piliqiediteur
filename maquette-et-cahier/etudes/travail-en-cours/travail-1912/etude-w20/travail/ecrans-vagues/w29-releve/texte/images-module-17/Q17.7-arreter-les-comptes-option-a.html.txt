@@ -1,0 +1,317 @@
+Arrêter les comptes · option a
+Annotation de maquette · ne se code pas
+Question ouverte · Question ouverte : ne s'applique pas ; la décision de l'éditeur du 12/12/2026 s'applique en attendant (qui tient la comptabilité arrête les comptes : comptabilite.md l. 71 ; cahier/4 · R173).
+Ajout · seulement dans l'option a : « Comptes arrêtés par [organe] le JJ/MM/AAAA », enregistré par le propriétaire avec la double authentification, qui fait partir le rappel d'approbation ; l'attestation du cabinet peut se signer dès les comptes figés.
+Q17.7, question ouverte · a : deux gestes, le comptable fige et le propriétaire arrête ; b : le propriétaire seul arrête (question L2) ; c : rien ne change, le geste du comptable vaut arrêté (à confirmer par un professionnel, R99). C. com., L. 232-1, I : les dirigeants dressent les comptes annuels.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · « Dernières écritures » : chaque compte à six chiffres devient celui de la liste de PILIQI, sans les zéros d'un plan à six chiffres, sous l'intitulé du plan comptable général ou de la subdivision de PILIQI (401 Fournisseurs, 421, 431, 437, 4421, 44566, 5115 Cartes à encaisser, 512 Banques, 530 Caisse, 607 Achats de marchandises, 6226 Honoraires, 6411, 6451, 6453, 707 Ventes de marchandises) ; « 445712 TVA collectée (20 %) » et « 445713 TVA collectée sur la marge » deviennent une seule ligne « 44571120 TVA collectée, métropole continentale, taux 20 % », la TVA d'une vente sur la marge allant sur la subdivision de son territoire et de son taux (QM37, option a) (comptabilite.md l. 38 ; comptabilite.md l. 40 ; comptabilite.md l. 55 ; comptabilite.md l. 56 ; comptabilite.md l. 57 ; comptabilite.md l. 60 ; donnees-fixes-des-images.md l. 90).
+Changé · Journaux de « Dernières écritures » : « BQ » devient « BQ01 » (salaires, prélèvement des honoraires, remise carte, prélèvement à la source) ; « PA · Paie de novembre » devient « OD » (écriture saisie depuis le journal de paie) ; « AC » des rachats devient « AC-NTE » ; la colonne du journal s'élargit pour les codes à suffixe (comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; maquette/demo/fictif/m01.js l. 100 ; donnees-fixes-des-images.md l. 90).
+Changé · « VT · Z de caisse du 15 au 21/11 · Nantes » devient « CA-ESP-NTE · Clôture du jour du 21/11/2027 · Nantes · Talensac », pièce son ticket Z (QM38, option a) : 530 Caisse 416,26 ; 5115 Cartes à encaisser 3 052,54 ; 707 Ventes de marchandises 3 086,33 ; 44571120 TVA collectée 382,47 (débit = crédit = 3 468,80). Les 280,00 de « 706800 Commissions de dépôt-vente » et les 784,00 de « 467500 Déposants » disparaissent : l'objet en dépôt se vend sur la marge, au nom de l'établissement ; la somme due au déposant naît de la facture d'achat « Créée par le dépôt-vente », ajoutée à la liste (21/11, AC-NTE : 607 au débit 784,00, 401 du déposant au crédit 784,00) (comptabilite.md l. 38 ; comptabilite.md l. 40 ; comptabilite.md l. 43 ; comptabilite.md l. 46 ; comptabilite.md l. 50 ; livre-de-police-et-occasion.md l. 80 et l. 84 ; donnees-fixes-des-images.md l. 90 et l. 93).
+Changé · Rachats du livre de police (n° 2027-824, 825 et 826) : « 607400 ou 607420 au débit, 512000 ou 530000 au crédit » devient « 607 Achats de marchandises au débit, 401 du vendeur (compte auxiliaire) au crédit » ; le paiement de chaque rachat s'ajoute juste au-dessus de lui, écriture à part, même date, même montant : n° 2027-826 et 825 par la banque, « BQ01 · Paiement du rachat… » (401 au débit, 512 Banques au crédit) ; n° 2027-824 en espèces, « CA-ESP-NTE · Paiement du rachat… en espèces » (401 au débit, 530 Caisse au crédit) (QM42, option a) (comptabilite.md l. 38 ; comptabilite.md l. 45 ; comptabilite.md l. 46 ; comptabilite.md l. 50 ; comptabilite.md l. 57 ; livre-de-police-et-occasion.md l. 54 ; caisse-et-clotures.md l. 27 et l. 41 ; donnees-fixes-des-images.md l. 90).
+Changé · « AC · Cabinet Exemple · Honoraires de novembre (forfait mensuel) · facture électronique reçue » devient le journal « CH » : une facture reçue de frais s'importe en charge ; lignes 6226 Honoraires 650,00 ; 44566 TVA sur autres biens et services 130,00 ; 401 Fournisseurs · Cabinet Exemple 780,00 (comptabilite.md l. 47 ; comptabilite.md l. 50 ; facture-electronique.md l. 43 et l. 46 ; donnees-fixes-des-images.md l. 90).
+Données fixes · « Achats consommés · Bois, panneaux, quincaillerie, petit matériel. » devient « Achats consommés · Marchandises neuves et objets d'occasion revendus. » : SARL Troc Multimédia vend des biens d'occasion (47.79Z) dans un établissement « Revente d'articles » et « Objets d'occasion » (maquette/demo/fictif/m01.js l. 73 ; maquette/demo/fictif/m01.js l. 100 ; donnees-fixes-des-images.md l. 92 ; nouveau-piliqi.md l. 34).
+Changé · Écriture « CA-ESP-NTE · Clôture du jour du 21/11/2027 · Nantes · Talensac » (3 468,80 €, montants gardés) : « pièce : son ticket Z » devient « pièce : ticket Z-NTE-2027-0276 » : un ticket Z est produit chaque jour, dimanches compris, et numéroté dans l'année (le premier de Nantes · Talensac est du 19/02/2027, celui du dimanche 21/11/2027 est le 0276) ; la ligne de bande précédente qui dit « pièce son ticket Z » ne vaut plus (caisse-et-clotures.md l. 47 ; comptabilite.md l. 38 ; donnees-fixes-des-images.md l. 105).
+Changé · Écriture du 22/11 au journal BQ01 : « Remise carte bancaire du Z n°3 » devient « Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-0276 », 3 052,54 € : « Z n°3 » n'est pas un numéro de ticket Z ; la remise solde le 5115 de cette clôture (comptabilite.md l. 52 ; caisse-et-clotures.md l. 47 ; donnees-fixes-des-images.md l. 105).
+Données fixes · « Résultat provisoire » : « 10 680,64 € » devient « 11 470,64 € » (341 560,48 − 228 840,00 − 44 788,84 − 56 287,00 − 174,00) et la tuile « 10 681 € » devient « 11 471 € » ; avec décembre, 11 470,64 + 1 305,28 = 12 775,92 € au 31/12 (donnees-fixes-des-images.md l. 97 ; donnees-fixes-des-images.md l. 108).
+Changé · Numéro du ticket Z du 21/11/2027 de Troc Multimédia sur six chiffres, comme tous les numéros de documents : « Z-NTE-2027-0276 » devient « Z-NTE-2027-000276 », dans la pièce de la clôture du jour et dans la remise de carte du 22/11 (seule la forme change ; la ligne de bande précédente qui l'écrit « Z-NTE-2027-0276 » ne vaut plus pour la forme) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 105).
+Données fixes · « journal de paie du prestataire » → « journal de paie du cabinet » : dossier 0655, paie tenue par le cabinet (donnees-fixes-des-images.md l. 81 et l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mon cabinet · Cabinet Exemple
+Comptabilité
+Tenue par le cabinet, consultable par vous à tout moment. Les chiffres se mettent à jour à chaque écriture.
+Chiffre d'affaires 2027
+341 560 €
+De janvier à novembre
+Résultat provisoire
+11 471 €
+Trésorerie
+9 923 €
+Banque et caisse
+Clients à encaisser
+0 €
+Fournisseurs à payer
+5 256 €
+Chiffre d'affaires par mois
+0
+10 k€
+20 k€
+30 k€
+40 k€
+janv. J
+févr. F
+mars M
+avr. A
+mai M
+juin J
+juil. J
+août A
+sept. S
+oct. O
+9,02 k€
+nov. N
+déc. D
+Voir le tableau
+Mois
+2027
+janvier
+30 717,50 €
+février
+27 926,83 €
+mars
+31 511,50 €
+avril
+31 277,67 €
+mai
+32 708,00 €
+juin
+34 328,33 €
+juillet
+36 028,83 €
+août
+33 201,83 €
+septembre
+39 355,83 €
+octobre
+35 488,67 €
+novembre
+9 015,49 €
+décembre
+—
+Compte de résultat simplifié au 30/11
+Chiffre d'affaires Vos ventes hors taxes de janvier à novembre.
+341 560,48 €
+− Achats consommés Marchandises neuves et objets d'occasion revendus.
+228 840,00 €
+− Services extérieurs Loyers, crédit-bail, honoraires, assurances, télécoms.
+44 788,84 €
+− Salaires et charges sociales
+56 287,00 €
+− Charges financières Intérêts des emprunts.
+174,00 €
+Résultat provisoire Avant amortissements, écritures d'inventaire et impôt sur les sociétés.
+11 470,64 €
+Clients en retard de paiement
+Aucun client en retard de paiement
+Dernières écritures du cabinet
+30/11 BQ01 Salaires de novembre (virements) Comptabilisée 3 280,99 €
+Compte
+Intitulé
+Débit
+Crédit
+421
+Personnel - Rémunérations dues
+3 280,99 €
+512
+Banques
+3 280,99 €
+30/11 OD Paie de novembre 2027 · journal de paie du cabinet (2 salariés) Comptabilisée 5 117,00 €
+Compte
+Intitulé
+Débit
+Crédit
+6411
+Salaires, appointements
+4 300,00 €
+6451
+Cotisations à l'Urssaf
+653,60 €
+6453
+Cotisations aux caisses de retraites
+163,40 €
+421
+Personnel - Rémunérations dues
+3 280,99 €
+431
+Sécurité sociale
+1 315,80 €
+437
+Autres organismes sociaux
+447,20 €
+4421
+Prélèvements à la source (Impôt sur le revenu)
+73,01 €
+25/11 BQ01 Prélèvement honoraires Cabinet Exemple Comptabilisée 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · Cabinet Exemple lettré AB
+780,00 €
+512
+Banques
+780,00 €
+22/11 BQ01 Remise carte bancaire de la clôture du 21/11/2027 · Z-NTE-2027-000276 Comptabilisée 3 052,54 €
+Compte
+Intitulé
+Débit
+Crédit
+512
+Banques
+3 052,54 €
+5115
+Cartes à encaisser
+3 052,54 €
+21/11 BQ01 Paiement du rachat n° 2027-826 · Ordinateur MacBook Air M1 · 256 Go Comptabilisée 420,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · vendeur du rachat n° 2027-826
+420,00 €
+512
+Banques
+420,00 €
+21/11 AC-NTE Rachat à un particulier · livre de police n° 2027-826 · Ordinateur MacBook Air M1 · 256 Go Facture émise dans Piliqi par la société 420,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+420,00 €
+401
+Fournisseurs · vendeur du rachat n° 2027-826
+420,00 €
+21/11 AC-NTE Facture d'achat du dépôt-vente · objet vendu le 21/11/2027 · somme due au déposant Créée par le dépôt-vente 784,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+784,00 €
+401
+Fournisseurs · déposant de l'objet vendu le 21/11/2027
+784,00 €
+21/11 CA-ESP-NTE Clôture du jour du 21/11/2027 · Nantes · Talensac Clôture du jour · pièce : ticket Z-NTE-2027-000276 3 468,80 €
+Compte
+Intitulé
+Débit
+Crédit
+530
+Caisse
+416,26 €
+5115
+Cartes à encaisser
+3 052,54 €
+707
+Ventes de marchandises
+3 086,33 €
+44571120
+TVA collectée, métropole continentale, taux 20 %
+382,47 €
+19/11 BQ01 Paiement du rachat n° 2027-825 · Tablette iPad Air (4e génération) · 64 Go Comptabilisée 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · vendeur du rachat n° 2027-825
+220,00 €
+512
+Banques
+220,00 €
+19/11 AC-NTE Rachat à un particulier · livre de police n° 2027-825 · Tablette iPad Air (4e génération) · 64 Go Facture émise dans Piliqi par la société 220,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+220,00 €
+401
+Fournisseurs · vendeur du rachat n° 2027-825
+220,00 €
+18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) Facture électronique reçue (plateforme agréée) 780,00 €
+Compte
+Intitulé
+Débit
+Crédit
+6226
+Honoraires
+650,00 €
+44566
+TVA sur autres biens et services
+130,00 €
+401
+Fournisseurs · Cabinet Exemple lettré AB
+780,00 €
+17/11 CA-ESP-NTE Paiement du rachat n° 2027-824 en espèces · Smartphone Galaxy S21 · 128 Go Comptabilisée 160,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401
+Fournisseurs · vendeur du rachat n° 2027-824
+160,00 €
+530
+Caisse
+160,00 €
+17/11 AC-NTE Rachat à un particulier · livre de police n° 2027-824 · Smartphone Galaxy S21 · 128 Go Facture émise dans Piliqi par la société 160,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607
+Achats de marchandises
+160,00 €
+401
+Fournisseurs · vendeur du rachat n° 2027-824
+160,00 €
+15/11 BQ01 Prélèvement à la source d'octobre (DSN) Comptabilisée 73,01 €
+Compte
+Intitulé
+Débit
+Crédit
+4421
+Prélèvements à la source (Impôt sur le revenu)
+73,01 €
+512
+Banques
+73,01 €
+Enregistrer l'arrêté des comptes
+SARL Troc Multimédia · exercice 2027
+Question ouverte : ne s'applique pas ; la décision de l'éditeur du 12/12/2026 s'applique en attendant (« Arrêter les comptes » est fait par qui tient la comptabilité : comptabilite.md l. 70 ; cahier/4 · R173).
+Option a, deux gestes : le comptable fige les comptes ; le propriétaire enregistre ensuite l'arrêté de ses dirigeants, avec la double authentification.
+Organe qui arrête les comptes
+[CHAMP Gérant]
+Date de l'arrêté
+[CHAMP 15/04/2028]
+Le rappel d'approbation des comptes dans les six mois de la clôture, et du dépôt au greffe, part de cet enregistrement dans l'option a.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Enregistrer l'arrêté

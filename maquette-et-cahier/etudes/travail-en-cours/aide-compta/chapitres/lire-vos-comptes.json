@@ -1,0 +1,317 @@
+{
+ "id": "lire-vos-comptes",
+ "titre": "Lire vos comptes",
+ "page": "Grand livre",
+ "partie": "societe/grand-livre-et-balance",
+ "moment": "mois",
+ "fonction": "Comptabilité",
+ "seul": "Vous consultez, téléchargez et ouvrez vos comptes en plus.",
+ "avec": "Vous lisez comme lui. En « Tenue par mon expert-comptable », lui seul ouvre et désigne les comptes.",
+ "but": "Pour savoir où en est un compte. Le grand livre détaille un compte, la balance les résume tous, le plan de comptes est leur liste.",
+ "avant": [
+  "La période à regarder",
+  "Le numéro du compte, ou le nom du client ou du fournisseur"
+ ],
+ "etapes": [
+  "« Grand livre » : choisissez un compte et une période pour lire ses lignes.",
+  "« Balance » : choisissez la période pour voir tous les comptes.",
+  "« Plan de comptes », ouvert depuis le grand livre : ouvrez un compte en plus.",
+  "« Télécharger (PDF) », « CSV » ou « XLSX » pour garder le document. Pour toute la société, « Balance », puis « Éditions »."
+ ],
+ "groupes": [
+  {
+   "t": "Le grand livre",
+   "champs": [
+    {
+     "c": "Compte",
+     "q": "Le numéro du compte à lire.",
+     "o": "La balance ou le plan de comptes.",
+     "e": "411 (les clients)",
+     "a": ""
+    },
+    {
+     "c": "Compte auxiliaire",
+     "q": "Facultatif : un seul client ou fournisseur, pour ne voir que ses lignes.",
+     "o": "Le nom ou le code.",
+     "e": "OPEX · Opérateur Mobile Exemple",
+     "a": "Vide, vous voyez tous les clients ensemble."
+    },
+    {
+     "c": "Du",
+     "q": "Le premier jour de la période à lire.",
+     "o": "Votre question.",
+     "e": "01/11/2027",
+     "a": ""
+    },
+    {
+     "c": "Au",
+     "q": "Le dernier jour de la période.",
+     "o": "Votre question.",
+     "e": "03/12/2027",
+     "a": ""
+    },
+    {
+     "c": "Établissement",
+     "q": "« Toute la société », ou un seul établissement.",
+     "o": "La liste affichée.",
+     "e": "Toute la société",
+     "a": "Un établissement seul ne montre que ses écritures."
+    },
+    {
+     "c": "Solde d’ouverture",
+     "libre": true,
+     "q": "Le solde de la veille. « D » : au débit (colonne de gauche). « C » : au crédit (à droite).",
+     "o": "La première ligne.",
+     "e": "1 409,20 D",
+     "a": "Sur un compte client, « D » : on vous doit de l’argent."
+    }
+   ]
+  },
+  {
+   "t": "La balance",
+   "champs": [
+    {
+     "c": "Comptes ou comptes auxiliaires",
+     "libre": true,
+     "q": "« Comptes » : une ligne par numéro. « Comptes auxiliaires » : le détail par client ou fournisseur.",
+     "o": "Au-dessus du tableau.",
+     "e": "Comptes",
+     "a": ""
+    },
+    {
+     "c": "Ouverture, Mouvements et Solde",
+     "libre": true,
+     "q": "Le début, ce qui a bougé pendant la période, et ce qui reste. Chaque fois en débit et en crédit.",
+     "o": "Les colonnes du tableau.",
+     "e": "512 : solde au débit 184 192,23",
+     "a": ""
+    },
+    {
+     "c": "Équilibrée",
+     "libre": true,
+     "q": "Les totaux de débit et de crédit sont égaux. C’est le signe normal.",
+     "o": "Au-dessus du tableau.",
+     "e": "Totaux égaux",
+     "a": "Si PILIQI dit « Contrôle échoué », les totaux se corrigent. Attendez avant de télécharger."
+    }
+   ]
+  },
+  {
+   "t": "Ouvrir un compte de plus",
+   "champs": [
+    {
+     "c": "Numéro",
+     "q": "Chiffres seulement, douze au plus. Il commence par le numéro d’un compte d’au moins trois chiffres.",
+     "o": "Le plan de comptes.",
+     "e": "512400, sous 512 (la banque)",
+     "a": "Un numéro déjà au plan, ou sans compte parent, est refusé."
+    },
+    {
+     "c": "Intitulé",
+     "q": "Le nom du compte, 100 caractères au plus.",
+     "o": "Ce que vous voulez suivre à part.",
+     "e": "Banque du deuxième établissement",
+     "a": "Une fois utilisé, le compte ne se supprime plus : il s’archive."
+    },
+    {
+     "c": "Subdivision",
+     "q": "Une subdivision est votre compte en plus. « Désigner une subdivision » : PILIQI écrit dessus à la place du sien.",
+     "o": "Vos comptes déjà ouverts.",
+     "e": "401100 · Fournisseurs de marchandises",
+     "a": ""
+    },
+    {
+     "c": "À partir du",
+     "q": "La date à laquelle PILIQI commence à l’utiliser : aujourd’hui ou plus tard.",
+     "o": "Votre choix.",
+     "e": "01/02/2028",
+     "a": "Les écritures déjà passées ne changent pas."
+    }
+   ]
+  },
+  {
+   "t": "Télécharger",
+   "champs": [
+    {
+     "c": "PDF",
+     "q": "Pour lire ou imprimer. Le grand livre est résumé par mois.",
+     "o": "La fenêtre « Télécharger ».",
+     "e": "Balance au 03/12/2027",
+     "a": ""
+    },
+    {
+     "c": "CSV",
+     "q": "Un fichier texte, séparé par des points-virgules, pour l’envoyer à un autre outil.",
+     "o": "La même fenêtre.",
+     "e": "Une ligne par compte",
+     "a": ""
+    },
+    {
+     "c": "XLSX",
+     "q": "Un tableur, pour trier et calculer.",
+     "o": "La même fenêtre.",
+     "e": "Balance en tableur",
+     "a": "La période et l’établissement choisis sont repris : vérifiez-les avant."
+    }
+   ]
+  },
+  {
+   "t": "Les éditions : tous vos livres au même endroit",
+   "champs": [
+    {
+     "c": "Du … au …",
+     "libre": true,
+     "q": "La période des livres à sortir.",
+     "o": "Un mois, un trimestre ou l’exercice.",
+     "e": "01/01/2027 au 03/12/2027",
+     "a": ""
+    },
+    {
+     "c": "Livre-journal",
+     "libre": true,
+     "q": "Chaque journal, additionné par mois et par compte.",
+     "o": "« Balance », puis « Éditions ».",
+     "e": "Livre-journal de 2027",
+     "a": ""
+    },
+    {
+     "c": "Centralisateur mensuel",
+     "libre": true,
+     "q": "Le total de chaque journal, mois par mois.",
+     "o": "« Éditions ».",
+     "e": "Total des ventes de novembre",
+     "a": ""
+    },
+    {
+     "c": "Balance âgée",
+     "libre": true,
+     "q": "Qui vous doit de l’argent, et depuis combien de jours. Et la même chose pour vos fournisseurs.",
+     "o": "« Éditions ».",
+     "e": "Lemoine et Fils : 183,10 € en retard de 1 à 30 jours",
+     "a": "Au-delà de 90 jours, relancez vite : une vieille facture se paie rarement seule."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Quelques comptes que vous verrez souvent",
+   "tete": [
+    "Compte",
+    "Ce que c’est"
+   ],
+   "lignes": [
+    [
+     "401 et 411",
+     "Vos fournisseurs et vos clients"
+    ],
+    [
+     "512 et 530",
+     "La banque et la caisse"
+    ],
+    [
+     "5112, 5115, 5116",
+     "Chèques, cartes et virements à encaisser"
+    ],
+    [
+     "44566 et 44571…",
+     "TVA à récupérer et TVA collectée sur vos ventes"
+    ],
+    [
+     "607, 706, 707",
+     "Achats de marchandises, services et ventes"
+    ],
+    [
+     "4711",
+     "Lignes de banque à classer"
+    ]
+   ]
+  },
+  {
+   "t": "Que regarder ?",
+   "tete": [
+    "Votre question",
+    "Où"
+   ],
+   "lignes": [
+    [
+     "Qui me doit de l’argent ?",
+     "Balance, « Comptes auxiliaires », compte 411"
+    ],
+    [
+     "Que dois-je à mes fournisseurs ?",
+     "Balance, « Comptes auxiliaires », compte 401"
+    ],
+    [
+     "Pourquoi ce compte a-t-il ce solde ?",
+     "Grand livre du compte"
+    ],
+    [
+     "Qui me paie en retard ?",
+     "« Balance », « Éditions », « Balance âgée »"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Lire le compte client d’Opérateur Mobile Exemple",
+   "champs": [
+    [
+     "Compte",
+     "411"
+    ],
+    [
+     "Compte auxiliaire",
+     "OPEX · Opérateur Mobile Exemple"
+    ],
+    [
+     "Du",
+     "01/11/2027"
+    ],
+    [
+     "Au",
+     "03/12/2027"
+    ],
+    [
+     "Solde d’ouverture",
+     "1 409,20 D"
+    ],
+    [
+     "Solde à la fin",
+     "4 353,20 D"
+    ]
+   ],
+   "note": "Ce client doit encore 4 353,20 € à la société à la fin de la période."
+  }
+ ],
+ "hors": [],
+ "suite": [
+  "Lire et télécharger ne modifie aucune écriture.",
+  "Une différence étonnante ? Lisez le détail des lignes dans le grand livre.",
+  "La balance sert à préparer la clôture."
+ ],
+ "regles": [
+  "CPT35",
+  "CPT36",
+  "CPT65",
+  "CPT66",
+  "CPT67",
+  "CCB55",
+  "CCB56",
+  "CCB57",
+  "CCB58",
+  "CCB59",
+  "CPT17",
+  "CPT19",
+  "CPT82"
+ ],
+ "ecrans": [
+  "740",
+  "747",
+  "748",
+  "749",
+  "751",
+  "757"
+ ]
+}

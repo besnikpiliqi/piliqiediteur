@@ -1,0 +1,25 @@
+const { chromium } = require('playwright');
+const base = 'file:///tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/13/sortie/';
+(async () => {
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: 1280, height: 900 }, deviceScaleFactor: 1 });
+  const pg = await ctx.newPage();
+  const erreurs = [];
+  pg.on('pageerror', e => erreurs.push(String(e)));
+  const etapes = [];
+  const titre = async () => (await pg.title()) + ' | ' + pg.url().split('/').pop();
+  await pg.goto(base + 'index.html');
+  await pg.click('text=Commencer'); etapes.push('Commencer -> ' + await titre());
+  await pg.locator('a:has-text("Nouveau dossier")').first().click(); etapes.push('Nouveau dossier -> ' + await titre());
+  await pg.screenshot({ path: '/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/13/controle/p1.png' });
+  await pg.locator('[role=dialog] a:has-text("Annuler")').first().click(); etapes.push('Annuler -> ' + await titre());
+  await pg.locator('nav.side a:has-text("Membres et équipes")').first().click(); etapes.push('Menu Membres -> ' + await titre());
+  await pg.waitForTimeout(300); console.log(etapes.join(' ; ')); await pg.locator('a[data-essai="lien"][href="N13.1-fiche-d-un-membre.html"]').first().click(); etapes.push('Fiche (Paul R.) -> ' + await titre());
+  await pg.locator('a:has-text("Équipe du dossier")').first().click(); etapes.push('Équipe du dossier -> ' + await titre());
+  await pg.screenshot({ path: '/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/13/controle/p2.png' });
+  await pg.locator('[role=dialog] a:has-text("Annuler")').first().click(); etapes.push('Annuler -> ' + await titre());
+  await pg.locator('nav.side a:has-text("Accueil")').first().click().catch(()=>etapes.push('pas de lien Accueil (page courante)'));
+  etapes.push('fin -> ' + await titre());
+  console.log(etapes.join('\n')); console.log('erreurs script:', erreurs.length);
+  await b.close();
+})();

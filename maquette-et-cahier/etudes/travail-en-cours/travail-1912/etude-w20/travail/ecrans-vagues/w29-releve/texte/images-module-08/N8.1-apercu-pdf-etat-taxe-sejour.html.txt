@@ -1,0 +1,179 @@
+Aperçu du PDF · état de la taxe de séjour · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF · état de la taxe de séjour : la première page de l'état de septembre 2027, établi le 01/10/2027, ouverte par « Télécharger » sur la ligne « Reversé » de septembre (hebergement-chantiers-location.md l. 45 ; emails-audit-fichiers.md l. 58).
+Ajout · colonnes du PDF : date du début du séjour, date de la perception, hébergement et adresse, personnes et exonérés avec leur motif, nuitées, prix de la nuitée d'un hébergement non classé, montant collecté et part départementale, numéro de déclaration du meublé (hebergement-chantiers-location.md l. 45).
+Ajout · « Un état établi ne change plus » ; l'état se garde dix ans (hebergement-chantiers-location.md l. 45 et l. 46).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Taxe de séjour
+Exporter
+Reversement en retard depuis le 10/11 : un intérêt de 0,20 % par mois s'ajoute (CGCT, L. 2333-38).
+Collectée en décembre 2027 16,98 € Période en cours
+À reverser 139,61 € Prochaine date : 10/12/2027
+Dernier reversement 701,34 € Noté le 08/10/2027
+Hébergements Tarifs Taxes additionnelles États et reversements Réglages
+Période
+Collecté
+État établi le
+À reverser avant le
+Reversé le
+Situation
+Décembre 2027
+16,98 €
+—
+10/01/2028
+—
+Période en cours
+Se clôt le 31/12/2027
+Novembre 2027
+27,56 €
+—
+10/12/2027
+—
+À établir
+Établir l'état
+Octobre 2027
+112,05 €
+02/11/2027
+10/11/2027
+—
+En retard
+Noter le reversement
+Septembre 2027
+701,34 €
+01/10/2027
+10/10/2027
+08/10/2027
+Reversé
+Télécharger
+Août 2027
+1 388,92 €
+01/09/2027
+10/09/2027
+07/09/2027
+Reversé
+Télécharger
+Juillet 2027
+1 204,16 €
+02/08/2027
+10/08/2027
+09/08/2027
+Reversé
+Télécharger
+Juin 2027
+612,48 €
+01/07/2027
+10/07/2027
+08/07/2027
+Reversé
+Télécharger
+Aperçu du PDF · État de la taxe de séjour
+Vannes · Hôtel du Golfe · septembre 2027
+Mobile Express · Vannes · Hôtel du Golfe 14 quai de l'Exemple, 56000 Vannes
+Commune de Vannes Taxe de séjour au réel
+État de la taxe de séjour · septembre 2027
+Période du 01/09/2027 au 30/09/2027 · état établi le 01/10/2027 · à reverser avant le 10/10/2027 · 64 séjours · total de la période : 701,34 €
+Séjour
+Hébergement
+Personnes
+Nuitées
+Communale
+Dép. 10 %
+Total
+Du 01/09 au 03/09
+perçue le 01/09/2027 · FAC-VGO-2027-000171
+Hôtel du Golfe
+14 quai de l'Exemple, 56000 Vannes
+4
+2 exonérés (mineurs)
+2
+3,60 €
+0,36 €
+3,96 €
+Du 02/09 au 07/09
+perçue le 02/09/2027 · FAC-VGO-2027-000172
+Meublé Les Remparts
+6 rue de l'Exemple, 56000 Vannes · déclaration M5600417
+4
+5
+150,30 € HT la nuitée
+37,58 €
+3,76 €
+41,34 €
+Du 03/09 au 06/09
+perçue le 03/09/2027 · TK-VGO-2027-004531
+Chambre d'hôtes La Vigie
+3 impasse de l'Exemple, 56000 Vannes
+2
+3
+4,20 €
+0,42 €
+4,62 €
+Du 04/09 au 10/09
+perçue le 04/09/2027 · FAC-VGO-2027-000174
+Hôtel du Golfe
+14 quai de l'Exemple, 56000 Vannes
+2
+6
+10,80 €
+1,08 €
+11,88 €
+Du 05/09 au 12/09
+perçue le 05/09/2027 · FAC-VGO-2027-000175
+Meublé Les Remparts
+6 rue de l'Exemple, 56000 Vannes · déclaration M5600417
+3
+7
+130,00 € HT la nuitée
+45,57 €
+4,56 €
+50,13 €
+Du 06/09 au 08/09
+perçue le 06/09/2027 · TK-VGO-2027-004540
+Hôtel du Golfe
+14 quai de l'Exemple, 56000 Vannes
+3
+2
+5,40 €
+0,54 €
+5,94 €
+Total de la page 1 · à reporter
+107,15 €
+10,72 €
+117,87 €
+État de la période arrêté le 01/10/2027 : il ne change plus. Il se garde dix ans. Page 1 sur 5.
+Fermer

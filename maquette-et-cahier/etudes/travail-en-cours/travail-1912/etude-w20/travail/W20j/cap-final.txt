@@ -1,0 +1,36 @@
+N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:228>210
+    [dark 1280] texte coupé ? SMALL:228>210
+N2c-reconnaitre-ce-navigateur-etablissement-cabinet 4 alerte(s)
+    [light 1280] texte coupé ? fi-ta:922>920
+    [light 390] texte coupé ? fi-ta:360>358
+    [dark 1280] texte coupé ? fi-ta:922>920
+    [dark 390] texte coupé ? fi-ta:360>358
+N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres 4 alerte(s)
+    [light 1280] texte coupé ? fi-ta:922>920
+    [light 390] texte coupé ? fi-ta:360>358
+    [dark 1280] texte coupé ? fi-ta:922>920
+    [dark 390] texte coupé ? fi-ta:360>358
+N2c-retirer-poste-etablissement-cabinet-fenetre 4 alerte(s)
+    [light 1280] texte coupé ? fi-ta:922>920
+    [light 390] texte coupé ? fi-ta:360>358
+    [dark 1280] texte coupé ? fi-ta:922>920
+    [dark 390] texte coupé ? fi-ta:360>358
+N2c-retirer-poste-etablissement-cabinet-fenetre-apres 4 alerte(s)
+    [light 1280] texte coupé ? fi-ta:922>920
+    [light 390] texte coupé ? fi-ta:360>358
+    [dark 1280] texte coupé ? fi-ta:922>920
+    [dark 390] texte coupé ? fi-ta:360>358
+N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul 2 alerte(s)
+    [light 1280] texte coupé ? SMALL:317>210
+    [dark 1280] texte coupé ? SMALL:317>210
+N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph 2 alerte(s)
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+N21b.3-cloture-livre-police-etablissement-confirmation 2 alerte(s)
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+N21b.3-cloture-livre-police-etablissement-confirmation-apres 2 alerte(s)
+    [light 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+    [dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b
+FIN

@@ -1,0 +1,62 @@
+etude-w20/plan.json : {'index': 74}
+etude-w20/travail/W26/decisions-w26b.avant-reindex.json : {'index': 10, 'rang': 5}
+etude-w20/travail/W26/decisions-w26b.json : {'rang': 6, 'index': 10}
+etude-w20/travail/reste-104-decisions.json : {'index': 10}
+etude-w20/travail/reste-hors-decisions.json : {'index': 471}
+maquette-cliquable/moteur/parties/03/decisions.json : {'index': 40}
+maquette-cliquable/moteur/parties/03/w20.json : {'index': 26}
+maquette-cliquable/moteur/parties/13/decisions.json : {'index': 102}
+maquette-cliquable/moteur/parties/13/w20.json : {'index': 45}
+maquette-cliquable/moteur/parties/14/decisions.json : {'index': 188}
+maquette-cliquable/moteur/parties/14/w20.json : {'index': 188}
+maquette-cliquable/moteur/parties/15/decisions.json : {'index': 10}
+maquette-cliquable/moteur/parties/15/w20.json : {'index': 3}
+maquette-cliquable/moteur/parties/16/decisions.json : {'index': 63}
+maquette-cliquable/moteur/parties/16/w20.json : {'index': 43}
+maquette-cliquable/moteur/parties/17/decisions.json : {'index': 542, 'propositions_retirees': 2}
+maquette-cliquable/moteur/parties/17/w20.json : {'index': 532}
+maquette-cliquable/moteur/parties/18/decisions.json : {'index': 206}
+maquette-cliquable/moteur/parties/18/w20.json : {'index': 156}
+maquette-cliquable/moteur/parties/19/decisions.json : {'index': 25}
+maquette-cliquable/moteur/parties/19/w20.json : {'index': 12}
+maquette-cliquable/moteur/parties/2/decisions.json : {'index': 1}
+maquette-cliquable/moteur/parties/20/decisions.json : {'index': 13}
+maquette-cliquable/moteur/parties/20/w20.json : {'index': 1}
+maquette-cliquable/moteur/parties/21/decisions.json : {'index': 26, 'regles_retirees': 1}
+maquette-cliquable/moteur/parties/21/w20.json : {'index': 16}
+maquette-cliquable/moteur/parties/22/decisions.json : {'index': 7, 'regles_retirees': 1}
+maquette-cliquable/moteur/parties/22/w20.json : {'index': 7}
+maquette-cliquable/moteur/parties/24/decisions.json : {'index': 75}
+maquette-cliquable/moteur/parties/24/w20.json : {'index': 49}
+maquette-cliquable/moteur/parties/25/decisions.json : {'index': 25}
+maquette-cliquable/moteur/parties/25/w20.json : {'index': 15}
+maquette-cliquable/moteur/parties/26/decisions.json : {'index': 230}
+maquette-cliquable/moteur/parties/26/w20.json : {'index': 121}
+maquette-cliquable/moteur/parties/26b/decisions.json : {'index': 134}
+maquette-cliquable/moteur/parties/26b/w20.json : {'index': 120}
+pages appariées : 191 ; éléments disparus : 56 ; nouveaux : 290 ; entrées retirées : 54 ; fichiers écrits : 42
+entrées laissées (ne désignaient déjà plus leur élément avant les finitions) : 55
+reindexer --ecrire code 0
+lignes gardées : 721 ; remises à un autre index : 100 ; retirées (élément disparu) : 4 ; laissées (déjà décalées avant les finitions) : 2
+  retirée R13.1-accueil-proprietaire #74 «Ouvrir»
+  retirée R13.1-accueil-proprietaire-etapes-depliees #82 «Ouvrir»
+  retirée N13.1-fenetre-noter-date-fin-relation-avec-client-dont #74 «Ouvrir»
+  retirée N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #74 «Ouvrir»
+déjà à jour : /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/13/outils/contexte.txt
+contexte code 0
+explicites écrites 119 Counter({'en-tête administrateur': 44, 'M2': 27, 'B4': 21, 'Échanges Jean P.': 16, 'B11': 8, 'Banque 0633': 3})
+explicites code 0
+integrer code 0
+relier code 0
+{'relies': 36678, 'relies_meme_sorte': 13078, 'relies_meme_cote': 3589, 'hors_menu': 57568, 'sans_page_du_meme_compte': 2, 'exclus': 1483, 'seulement_dans_la_partie': 0, 'contenu_hors': 28431, 'conten
+génériques écrites 1999
+  1311 ('menu', 'corrigé')
+  2126 ('menu', 'juste')
+  703 ('menu', 'reste')
+  494 ('onglet', 'corrigé')
+  30 ('onglet', 'explicite')
+  1370 ('onglet', 'juste')
+  129 ('onglet', 'repli « Autre exemple »')
+  2213 ('onglet', 'reste')
+  65 ('onglet', 'sans lien (QW26a-2)')
+generiques code 0

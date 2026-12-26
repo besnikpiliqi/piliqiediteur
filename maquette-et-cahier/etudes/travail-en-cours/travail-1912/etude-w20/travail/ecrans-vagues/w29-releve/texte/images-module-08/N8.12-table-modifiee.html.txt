@@ -1,0 +1,89 @@
+Caisse
+Annotation de maquette · ne se code pas
+Q8.2 , recommandation appliquée (a) : une table est un panier mis en attente, nommé par son numéro, plusieurs à la fois, repris par tout vendeur de l'établissement ; « Imprimer l'addition » imprime « Addition provisoire, ne vaut pas ticket » et s'inscrit au journal des événements ; l'encaissement de la table émet le ticket ; à la clôture du jour, une table encore ouverte est abandonnée et inscrite au journal (règle : caisse-et-clotures.md , « Tables d'un établissement « Restauration »).
+Nouveau · N8.12 · Deux vendeurs sur la même table : le second voit « Cette table vient d'être modifiée : rechargez-la. » et la reprise est bloquée jusqu'au rechargement.
+Changé · avatar du sélecteur « LP » → « LY » (Lyon · Presqu'île : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LY Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Aucun article. Scannez un code-barres, ou cliquez sur « Ajouter un produit » ou « Ajouter un service ».
+Ajouter un produit
+Ajouter un service
+Règlement
+Total à payer 0,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser
+Tables
+Lyon · Presqu'île
+Cette table vient d'être modifiée : rechargez-la.
+Table
+Couverts
+Total
+Ouverte
+Vendeur
+Table 2
+6
+139,00 €
+Depuis 12:02
+C. Roux
+Table 4
+4
+86,50 €
+Depuis 12:10
+C. Roux
+Table 7
+2
+42,50 €
+Depuis 12:25
+M. Berthier
+Une table est un panier mis en attente, nommé par son numéro, repris par tout vendeur de l'établissement. Une table encore ouverte à la clôture du jour est abandonnée et inscrite au journal.
+Reprendre Imprimer l'addition Encaisser Nouvelle table
+Fermer

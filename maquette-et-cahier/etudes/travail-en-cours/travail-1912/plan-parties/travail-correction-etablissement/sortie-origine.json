@@ -1,0 +1,5497 @@
+{
+ "groupe": "etablissement",
+ "parties": [
+  {
+   "id": "etablissement/tableau-de-bord",
+   "titre": "Tableau de bord de l’établissement",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Tableau de bord",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : tout compte de l’établissement ; chacun n’y voit que ce que ses autorisations ouvrent (`tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/tableau-de-bord"
+   ],
+   "description": "Page d’accueil du panneau de l’établissement (route `/app/{uuid}`) : tuiles, « À faire », graphiques et chiffres lus dans les tables de totaux, vue d’un vendeur limitée à ses propres ventes.",
+   "paths": [
+    "app/Domain/TableauDeBord/**",
+    "app/Filament/App/**/*TableauDeBord*",
+    "app/Policies/*TableauDeBord*",
+    "tests/**/*TableauDeBord*",
+    "app/Filament/App/**/*Widget*",
+    "app/Policies/*Widget*",
+    "tests/**/*Widget*",
+    "app/Filament/App/**/*AFaire*",
+    "app/Policies/*AFaire*",
+    "tests/**/*AFaire*",
+    "database/migrations/*_create_preferences_tableau_de_bord_table.php",
+    "app/Filament/App/**/Widgets/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L29",
+    "L91",
+    "L92"
+   ]
+  },
+  {
+   "id": "etablissement/la-societe",
+   "titre": "La société, vue depuis l’établissement",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "La société",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : tout compte de l’établissement qui a cette entrée ; lecture de l’identité, du type et du régime de TVA de la société (`isolation-et-lectures.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/la-societe"
+   ],
+   "description": "Page `la-societe` du panneau : la société de l’établissement en lecture (identité, type, régime de TVA, territoire), sans rien des autres établissements.",
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Filament/App/**/*LaSociete*",
+    "app/Policies/*LaSociete*",
+    "tests/**/*LaSociete*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/isolation-espace-de-la-societe"
+   ],
+   "lots": [
+    "L11",
+    "L10"
+   ]
+  },
+  {
+   "id": "etablissement/caisse",
+   "titre": "Caisse",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Caisse",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse",
+    "etablissement/paiements",
+    "etablissement/restauration"
+   ],
+   "description": "Vente au comptoir (route `caisse`) : panier, ticket, encaissement, ventes en attente, tables d’un établissement « Restauration », séjour et dépôts vendus à la caisse, déclinaisons et remise de fidélité, remise du ticket.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Domain/CaisseSecurisee/**",
+    "app/Filament/App/**/*Caisse*",
+    "app/Policies/*Caisse*",
+    "tests/**/*Caisse*",
+    "app/Filament/App/**/*Panier*",
+    "app/Policies/*Panier*",
+    "tests/**/*Panier*",
+    "app/Filament/App/**/*Ticket*",
+    "app/Policies/*Ticket*",
+    "tests/**/*Ticket*",
+    "database/migrations/*_create_paniers_caisse_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L24",
+    "L30",
+    "L31",
+    "L33",
+    "L43",
+    "L94",
+    "L95",
+    "L96"
+   ]
+  },
+  {
+   "id": "etablissement/les-caisses",
+   "titre": "Les caisses et Ma caisse",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Les caisses",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui voit les relevés de toute l’équipe, avec les caisses encore ouvertes (`caisse-et-clotures.md`, « Menus »)."
+    },
+    {
+     "libelle": "Ma caisse",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : vendeur. Accès : qui tient une caisse sans voir les relevés de toute l’équipe : il n’y voit que sa caisse personnelle (`caisse-et-clotures.md`, « Menus »)."
+    },
+    {
+     "libelle": "Les caisses",
+     "sorte": "entrée de menu",
+     "comptes": "Espace de la société (menu de la société dans la maquette) : le propriétaire et chaque administrateur, pour chaque établissement de sa portée où il voit les relevés de toute l’équipe (`caisse-et-clotures.md`, « Menus »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse",
+    "etablissement/caisses-et-clotures"
+   ],
+   "description": "Relevés des caisses personnelles (route `caisses`) : ouvrir, compter et fermer sa caisse ou celle d’un vendeur, espèces à part, « Hors des caisses » ; « Ma caisse » et « Les caisses » ouvrent les mêmes données, et la page « Les caisses » de l’espace de la société en est la vue de tous les établissements de la portée. Les gestes « Fermer ma caisse », « Fermer la caisse d’un vendeur » et « Compter » suivent aussi `caisse-et-clotures.md:37` à `:48` (« Clôture du jour »), rangé dans `etablissement/clotures-de-caisse`.",
+   "paths": [
+    "app/Domain/CaisseSecurisee/**",
+    "app/Filament/App/**/*CaissePersonnelle*",
+    "app/Policies/*CaissePersonnelle*",
+    "tests/**/*CaissePersonnelle*",
+    "app/Filament/App/**/*Comptage*",
+    "app/Policies/*Comptage*",
+    "tests/**/*Comptage*",
+    "database/migrations/*_create_clotures_caisse_personnelles_table.php",
+    "database/migrations/*_create_clotures_caisse_personnelles_factures_table.php",
+    "database/migrations/*_create_clotures_caisse_personnelles_paiements_table.php",
+    "database/migrations/*_create_clotures_caisse_personnelles_rachats_table.php",
+    "app/Filament/Societe/**/*Caisse*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calculs",
+    "commun/isolation-espace-de-la-societe"
+   ],
+   "lots": [
+    "L24"
+   ]
+  },
+  {
+   "id": "etablissement/reglages-de-la-caisse",
+   "titre": "Réglages de la caisse",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Réglages de la caisse",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, responsable, propriétaire d’un cabinet (établissement du cabinet). Accès : les modifie qui a l’autorisation de modifier les réglages de la caisse ; vue en lecture seule pour les autres (`caisse-et-clotures.md`, « Réglages de la caisse »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse"
+   ],
+   "description": "Réglages de la caisse de l’établissement : moyens de paiement acceptés (les espèces toujours), fond de caisse.",
+   "paths": [
+    "app/Domain/CaisseSecurisee/**",
+    "app/Filament/App/**/*ReglagesCaisse*",
+    "app/Policies/*ReglagesCaisse*",
+    "tests/**/*ReglagesCaisse*",
+    "app/Filament/App/**/*FondDeCaisse*",
+    "app/Policies/*FondDeCaisse*",
+    "tests/**/*FondDeCaisse*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L24"
+   ]
+  },
+  {
+   "id": "etablissement/clotures-de-caisse",
+   "titre": "Clôtures de caisse",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`) ; « Clôturer la journée » selon les autorisations (`caisse-et-clotures.md`, « Clôture du jour »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse-securisee",
+    "etablissement/caisses-et-clotures"
+   ],
+   "description": "Clôtures du jour (ticket Z), du mois et de l’exercice (route `clotures`) : « Clôturer la journée », clôture automatique, fiche d’une clôture, grands totaux perpétuels, PDF du ticket Z et des clôtures CLM et CLE, fin d’exercice, clôtures finales à la fermeture.",
+   "paths": [
+    "app/Domain/CaisseSecurisee/**",
+    "app/Domain/Calendrier/**",
+    "app/Filament/App/**/*Cloture*",
+    "app/Policies/*Cloture*",
+    "tests/**/*Cloture*",
+    "app/Filament/App/**/*TicketZ*",
+    "app/Policies/*TicketZ*",
+    "tests/**/*TicketZ*",
+    "database/migrations/*_create_clotures_caisse_table.php",
+    "database/migrations/*_create_clotures_periodes_table.php",
+    "database/migrations/*_create_changements_fin_exercice_table.php",
+    "app/Console/Commands/*Caisse*",
+    "app/Console/Commands/*Cloture*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calculs",
+    "commun/documents-de-vente"
+   ],
+   "lots": [
+    "L21",
+    "L26",
+    "L02"
+   ]
+  },
+  {
+   "id": "etablissement/clients",
+   "titre": "Clients",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Clients",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/clients"
+   ],
+   "description": "Fiches des clients de l’établissement (route `clients`) : création, recherche, import, crédit d’avoir, anonymisation et limitation, documents du client.",
+   "paths": [
+    "app/Domain/Contacts/**",
+    "app/Domain/Recherche/**",
+    "app/Filament/App/**/*Client*",
+    "app/Policies/*Client*",
+    "tests/**/*Client*",
+    "database/migrations/*_create_clients_table.php",
+    "database/migrations/*_create_consultations_vies_table.php",
+    "app/Integrations/Vies/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L13",
+    "L78",
+    "L96"
+   ]
+  },
+  {
+   "id": "etablissement/devis",
+   "titre": "Devis",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Devis",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`) ; lecture selon les autorisations."
+    },
+    {
+     "libelle": "Lien du devis (réponse du client)",
+     "sorte": "page publique",
+     "comptes": "Le client qui reçoit le lien du devis, sans compte (route publique `/devis/{jeton}`, cahier/5 § 2.5)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/devis"
+   ],
+   "description": "Devis de l’établissement (route `devis`) : création, envoi et lien, réponse du client par la page publique du lien, rétractation, devis de dépannage et signé hors de l’établissement, transformation en facture.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Devis*",
+    "app/Policies/*Devis*",
+    "tests/**/*Devis*",
+    "app/Filament/App/**/*Retractation*",
+    "app/Policies/*Retractation*",
+    "tests/**/*Retractation*",
+    "database/migrations/*_create_devis_table.php",
+    "database/migrations/*_create_lignes_devis_table.php",
+    "database/migrations/*_create_liens_des_devis_table.php",
+    "database/migrations/*_create_reponses_des_devis_table.php",
+    "resources/views/**/*devis*",
+    "app/Http/Controllers/**/*Devis*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L25",
+    "L97",
+    "L90"
+   ]
+  },
+  {
+   "id": "etablissement/factures",
+   "titre": "Factures",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Factures",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`) ; un vendeur ne voit que ses factures sans l’autorisation « voir celles de toute l’équipe » (`tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/factures",
+    "etablissement/hebergement"
+   ],
+   "description": "Factures et tickets faits hors de la caisse (route `factures`) : création, émission et encaissement, échéance, facture à un professionnel ou à une entité publique, factures répétées et « À émettre », ticket transformé en facture, bon de livraison, réservation non honorée, fiche d’une facture et ses envois.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Facture*",
+    "app/Policies/*Facture*",
+    "tests/**/*Facture*",
+    "app/Filament/App/**/*ModeleRepete*",
+    "app/Policies/*ModeleRepete*",
+    "tests/**/*ModeleRepete*",
+    "app/Filament/App/**/*BonDeLivraison*",
+    "app/Policies/*BonDeLivraison*",
+    "tests/**/*BonDeLivraison*",
+    "database/migrations/*_create_factures_table.php",
+    "database/migrations/*_create_lignes_facture_table.php",
+    "database/migrations/*_create_preuves_operation_table.php",
+    "database/migrations/*_create_annulations_preuve_operation_table.php",
+    "database/migrations/*_create_bordereaux_detaxe_table.php",
+    "database/migrations/*_create_visas_detaxe_table.php",
+    "database/migrations/*_create_annulations_bordereau_detaxe_table.php",
+    "resources/views/**/*facture*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L21",
+    "L98",
+    "L99",
+    "L22",
+    "L30",
+    "L32",
+    "L43",
+    "L45"
+   ]
+  },
+  {
+   "id": "etablissement/avoirs",
+   "titre": "Avoirs",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Avoirs",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/avoirs"
+   ],
+   "description": "Avoirs de l’établissement (route `avoirs`) : retours, avoir d’annulation, crédit d’avoir et bons d’avoir, remboursement noté.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Avoir*",
+    "app/Policies/*Avoir*",
+    "tests/**/*Avoir*",
+    "app/Filament/App/**/*BonDAvoir*",
+    "app/Policies/*BonDAvoir*",
+    "tests/**/*BonDAvoir*",
+    "database/migrations/*_create_avoirs_table.php",
+    "database/migrations/*_create_lignes_avoir_table.php",
+    "database/migrations/*_create_avoir_allocations_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L23"
+   ]
+  },
+  {
+   "id": "etablissement/paiements",
+   "titre": "Paiements",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Paiements",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`) ; encaisser : un compte autorisé à vendre (`paiements-et-avoirs.md`, « Qui encaisse »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/paiements"
+   ],
+   "description": "Paiements de l’établissement (route `paiements`) : modes de règlement, plafonds des espèces, acomptes, reçus, contre-passations, paiements notés hors de la caisse.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Paiement*",
+    "app/Policies/*Paiement*",
+    "tests/**/*Paiement*",
+    "app/Filament/App/**/*ContrePassation*",
+    "app/Policies/*ContrePassation*",
+    "tests/**/*ContrePassation*",
+    "database/migrations/*_create_paiements_table.php",
+    "database/migrations/*_create_paiement_allocations_table.php",
+    "database/migrations/*_create_recus_paiement_table.php",
+    "database/migrations/*_create_lignes_recu_paiement_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/documents-de-vente",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L22"
+   ]
+  },
+  {
+   "id": "etablissement/e-reporting",
+   "titre": "E-reporting",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "E-reporting",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/e-reporting"
+   ],
+   "description": "E-reporting de l’établissement (route `e-reporting`) : journées transmises, fiche d’une journée, catégories et encaissements de services par taux.",
+   "paths": [
+    "app/Filament/App/**/*EReporting*",
+    "app/Policies/*EReporting*",
+    "tests/**/*EReporting*",
+    "app/Filament/App/**/*Ereporting*",
+    "app/Policies/*Ereporting*",
+    "tests/**/*Ereporting*",
+    "app/Integrations/Pdp/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/versions-des-regles-fiscales",
+    "commun/calcul-des-ventes",
+    "commun/ventes-hors-de-france"
+   ],
+   "lots": [
+    "L41"
+   ]
+  },
+  {
+   "id": "etablissement/caisse-securisee",
+   "titre": "Caisse sécurisée",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse-securisee"
+   ],
+   "description": "Registre signé et journal des événements de l’établissement (route `caisse-securisee`) : suites signées et chaînées, contrôle d’intégrité, archives fiscales, attestation de l’éditeur.",
+   "paths": [
+    "app/Domain/CaisseSecurisee/**",
+    "app/Filament/App/**/*Registre*",
+    "app/Policies/*Registre*",
+    "tests/**/*Registre*",
+    "app/Filament/App/**/*Archive*",
+    "app/Policies/*Archive*",
+    "tests/**/*Archive*",
+    "app/Filament/App/**/*Integrite*",
+    "app/Policies/*Integrite*",
+    "tests/**/*Integrite*",
+    "database/migrations/*_create_tetes_registre_fiscal_table.php",
+    "database/migrations/*_create_enregistrements_fiscaux_table.php",
+    "database/migrations/*_create_traces_evenements_table.php",
+    "database/migrations/*_create_archives_fiscales_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L20",
+    "L26"
+   ]
+  },
+  {
+   "id": "etablissement/telecharger-les-documents",
+   "titre": "Télécharger les documents",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Télécharger les documents",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    },
+    {
+     "libelle": "Télécharger les documents",
+     "sorte": "entrée de menu",
+     "comptes": "Espace de la société (menu de la société dans la maquette) : propriétaire, administrateurs selon leur portée, expert-comptable déclaré selon ses partages."
+    },
+    {
+     "libelle": "Télécharger les documents",
+     "sorte": "entrée de menu",
+     "comptes": "Espace du cabinet (menu du cabinet dans la maquette) : propriétaire du cabinet et membres qui en ont le rôle, pour les clients qui l’accordent (`equipe-du-cabinet.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/commandes-aux-fournisseurs",
+    "etablissement/telecharger-les-documents"
+   ],
+   "description": "Téléchargement des documents par période (route `telechargements`), une seule partie pour ses quatre vues (établissement, société, expert-comptable déclaré, cabinet) : choix des documents, préparation en file, lien valable 7 jours.",
+   "paths": [
+    "app/Filament/App/**/*Telechargement*",
+    "app/Policies/*Telechargement*",
+    "tests/**/*Telechargement*",
+    "database/migrations/*_create_telechargements_documents_table.php",
+    "app/Filament/Societe/**/*Telechargement*",
+    "app/Filament/Cabinet/**/*Telechargement*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/isolation-cabinets"
+   ],
+   "lots": [
+    "L28",
+    "L105"
+   ]
+  },
+  {
+   "id": "etablissement/chantiers",
+   "titre": "Chantiers",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Chantiers",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » ; selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/chantiers"
+   ],
+   "description": "Chantiers de l’établissement « Chantiers » : fiche du chantier, situations et facture de solde, mention de certification, avenant, réception et opposition.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Chantier*",
+    "app/Policies/*Chantier*",
+    "tests/**/*Chantier*",
+    "app/Filament/App/**/*Situation*",
+    "app/Policies/*Situation*",
+    "tests/**/*Situation*",
+    "app/Filament/App/**/*Avenant*",
+    "app/Policies/*Avenant*",
+    "tests/**/*Avenant*",
+    "app/Filament/App/**/*Certification*",
+    "app/Policies/*Certification*",
+    "tests/**/*Certification*",
+    "database/migrations/*_create_chantiers_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L32"
+   ]
+  },
+  {
+   "id": "etablissement/retenues-a-encaisser",
+   "titre": "Retenues à encaisser",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Retenues à encaisser",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » ; encaisser : un compte autorisé à encaisser."
+    }
+   ],
+   "vient_de": [
+    "etablissement/chantiers"
+   ],
+   "description": "Retenues de garantie des situations, échues ou non, sous opposition ou consignées, et leur encaissement. Suit aussi le calcul et l’impression de la retenue, la réception et l’opposition (`hebergement-chantiers-location.md:69`, `:75`, `:76` et `:96` à `:100`), rangés dans `etablissement/chantiers`.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Retenue*",
+    "app/Policies/*Retenue*",
+    "tests/**/*Retenue*",
+    "database/migrations/*_create_retenues_garantie_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/documents-de-vente",
+    "commun/calculs"
+   ],
+   "lots": [
+    "L32"
+   ]
+  },
+  {
+   "id": "etablissement/attestations-d-assurance",
+   "titre": "Attestations d’assurance",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Attestations d’assurance",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » : il ne voit que l’attestation qui le couvre."
+    }
+   ],
+   "vient_de": [
+    "etablissement/chantiers"
+   ],
+   "description": "Attestation d’assurance décennale qui couvre l’établissement, jointe aux devis et aux factures de travaux soumis à l’assurance décennale ; la société la dépose dans son identité (écrans de l’identité de la société, même donnée).",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*AttestationAssurance*",
+    "app/Policies/*AttestationAssurance*",
+    "tests/**/*AttestationAssurance*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/isolation-espace-de-la-societe"
+   ],
+   "lots": [
+    "L32"
+   ]
+  },
+  {
+   "id": "etablissement/taxe-de-sejour",
+   "titre": "Taxe de séjour",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Taxe de séjour",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Hébergement » ; saisir les tarifs et reverser : selon les autorisations (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/hebergement"
+   ],
+   "description": "Taxe de séjour d’un établissement « Hébergement » : hébergements et prestations, tarifs, taxes additionnelles, état de chaque période et reversement, régime au forfait.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*TaxeDeSejour*",
+    "app/Policies/*TaxeDeSejour*",
+    "tests/**/*TaxeDeSejour*",
+    "app/Filament/App/**/*Hebergement*",
+    "app/Policies/*Hebergement*",
+    "tests/**/*Hebergement*",
+    "database/migrations/*_create_tarifs_taxe_sejour_table.php",
+    "database/migrations/*_create_taxes_sejour_table.php",
+    "database/migrations/*_create_etats_taxe_sejour_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L31"
+   ]
+  },
+  {
+   "id": "etablissement/sejours-en-cours",
+   "titre": "Séjours en cours",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Séjours en cours",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Hébergement » ; qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/hebergement"
+   ],
+   "description": "Séjours ouverts d’un établissement « Hébergement » : ouvrir un séjour, mettre sur la chambre, note provisoire, facturer le séjour. La taxe de séjour de chaque nuitée suit `etablissement/taxe-de-sejour` (`hebergement-chantiers-location.md:24` à `:52`).",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Sejour*",
+    "app/Policies/*Sejour*",
+    "tests/**/*Sejour*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L31"
+   ]
+  },
+  {
+   "id": "etablissement/contrats-de-location",
+   "titre": "Contrats de location",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Contrats de location",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Location » ; selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/location"
+   ],
+   "description": "Contrats de location d’un établissement « Location » : contrat et son PDF, loyers préparés en brouillon, dépôts de garantie reçus, gardés ou rendus, reçu d’indemnité.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Location*",
+    "app/Policies/*Location*",
+    "tests/**/*Location*",
+    "app/Filament/App/**/*DepotGarantie*",
+    "app/Policies/*DepotGarantie*",
+    "tests/**/*DepotGarantie*",
+    "database/migrations/*_create_depots_garantie_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L33"
+   ]
+  },
+  {
+   "id": "etablissement/produits",
+   "titre": "Produits",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Produits",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/produits"
+   ],
+   "description": "Produits de l’établissement (route `produits`) : fiches, stock, déclinaisons, articles fabriqués, fiches de stock (comptage, casse).",
+   "paths": [
+    "app/Domain/Catalogue/**",
+    "app/Domain/Stock/**",
+    "app/Filament/App/**/*Produit*",
+    "app/Policies/*Produit*",
+    "tests/**/*Produit*",
+    "app/Filament/App/**/*Stock*",
+    "app/Policies/*Stock*",
+    "tests/**/*Stock*",
+    "app/Filament/App/**/*Declinaison*",
+    "app/Policies/*Declinaison*",
+    "tests/**/*Declinaison*",
+    "database/migrations/*_create_produits_table.php",
+    "database/migrations/*_create_categories_produits_table.php",
+    "database/migrations/*_create_unites_produits_table.php",
+    "database/migrations/*_create_mouvements_stock_table.php",
+    "database/migrations/*_create_fiches_stock_table.php",
+    "database/migrations/*_create_lignes_fiche_stock_table.php",
+    "database/migrations/*_create_pieces_fiche_stock_table.php",
+    "database/migrations/*_create_totaux_ajustements_stock_jour_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calcul-des-ventes",
+    "commun/calculs"
+   ],
+   "lots": [
+    "L17",
+    "L78",
+    "L96"
+   ]
+  },
+  {
+   "id": "etablissement/services",
+   "titre": "Services",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Services",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/services"
+   ],
+   "description": "Services de l’établissement (route `services`) : fiches, prix de référence, taux, import.",
+   "paths": [
+    "app/Domain/Catalogue/**",
+    "app/Filament/App/**/*Prestation*",
+    "app/Policies/*Prestation*",
+    "tests/**/*Prestation*",
+    "database/migrations/*_create_services_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calcul-des-ventes"
+   ],
+   "lots": [
+    "L15"
+   ]
+  },
+  {
+   "id": "etablissement/factures-d-achat",
+   "titre": "Factures d’achat",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Factures d’achat",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/factures-d-achat"
+   ],
+   "description": "Factures d’achat de l’établissement (route `factures-achat`), avec ses sous-onglets (dont « Reçues ») : saisie, validation qui crée les produits suivis en stock, frais d’approche, pièces.",
+   "paths": [
+    "app/Domain/Achats/**",
+    "app/Domain/Stock/**",
+    "app/Filament/App/**/*Achat*",
+    "app/Policies/*Achat*",
+    "tests/**/*Achat*",
+    "app/Filament/App/**/*FactureAchat*",
+    "app/Policies/*FactureAchat*",
+    "tests/**/*FactureAchat*",
+    "database/migrations/*_create_factures_achat_table.php",
+    "database/migrations/*_create_lignes_achat_table.php",
+    "database/migrations/*_create_taux_factures_achat_table.php",
+    "database/migrations/*_create_pieces_fournisseur_table.php",
+    "database/migrations/*_create_frais_approche_achat_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calculs",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L17",
+    "L40",
+    "L79"
+   ]
+  },
+  {
+   "id": "etablissement/commandes-aux-fournisseurs",
+   "titre": "Commandes aux fournisseurs",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Commandes",
+     "sorte": "page hors menu",
+     "comptes": "Bouton de la page « Factures d’achat » (`boutons-par-ecran.tsv`) ; selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/commandes-aux-fournisseurs"
+   ],
+   "description": "Commandes aux fournisseurs (série « BC ») : nouvelle commande, proposition depuis le stock bas, commande reprise dans une facture d’achat.",
+   "paths": [
+    "app/Domain/Achats/**",
+    "app/Filament/App/**/*Commande*",
+    "app/Policies/*Commande*",
+    "tests/**/*Commande*",
+    "database/migrations/*_create_commandes_fournisseur_table.php",
+    "database/migrations/*_create_lignes_commande_fournisseur_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L93"
+   ]
+  },
+  {
+   "id": "etablissement/avoirs-fournisseur",
+   "titre": "Avoirs fournisseur",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Avoirs fournisseur",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/avoirs-fournisseur"
+   ],
+   "description": "Avoirs reçus des fournisseurs (route `avoirs-fournisseur`) et modification d’un achat.",
+   "paths": [
+    "app/Domain/Achats/**",
+    "app/Filament/App/**/*AvoirFournisseur*",
+    "app/Policies/*AvoirFournisseur*",
+    "tests/**/*AvoirFournisseur*",
+    "database/migrations/*_create_avoirs_fournisseur_table.php",
+    "database/migrations/*_create_lignes_avoir_fournisseur_table.php",
+    "database/migrations/*_create_taux_avoirs_fournisseur_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calculs"
+   ],
+   "lots": [
+    "L18"
+   ]
+  },
+  {
+   "id": "etablissement/inventaire-d-ouverture",
+   "titre": "Inventaire d’ouverture",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Inventaire d’ouverture",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/inventaire-d-ouverture"
+   ],
+   "description": "Inventaire d’ouverture de l’établissement (route `inventaire-ouverture`) : saisie ou import, application qui crée les produits suivis en stock.",
+   "paths": [
+    "app/Domain/Stock/**",
+    "app/Filament/App/**/*Inventaire*",
+    "app/Policies/*Inventaire*",
+    "tests/**/*Inventaire*",
+    "database/migrations/*_create_inventaires_ouverture_table.php",
+    "database/migrations/*_create_lignes_inventaire_ouverture_table.php",
+    "database/migrations/*_create_imports_fichiers_table.php",
+    "database/migrations/*_create_lignes_import_fichier_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calculs"
+   ],
+   "lots": [
+    "L19"
+   ]
+  },
+  {
+   "id": "etablissement/livre-de-police",
+   "titre": "Livre de police",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Livre de police",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur. Accès : établissement qui tient un livre de police ; lecture du livre et rachats selon les autorisations (`livre-de-police-et-occasion.md`, « Lecture du livre »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/livre-de-police"
+   ],
+   "description": "Livre de police de l’établissement (route `livre-de-police`) : déclaration préalable, rachats et bons de rachat, numéro d’ordre, dépôt-vente, consultations et présentation du livre, registre des métaux précieux.",
+   "paths": [
+    "app/Domain/LivreDePolice/**",
+    "app/Domain/Occasion/**",
+    "app/Filament/App/**/*Rachat*",
+    "app/Policies/*Rachat*",
+    "tests/**/*Rachat*",
+    "app/Filament/App/**/*LivreDePolice*",
+    "app/Policies/*LivreDePolice*",
+    "tests/**/*LivreDePolice*",
+    "app/Filament/App/**/*Deposant*",
+    "app/Policies/*Deposant*",
+    "tests/**/*Deposant*",
+    "app/Filament/App/**/*DepotVente*",
+    "app/Policies/*DepotVente*",
+    "tests/**/*DepotVente*",
+    "app/Filament/App/**/*Occasion*",
+    "app/Policies/*Occasion*",
+    "tests/**/*Occasion*",
+    "database/migrations/*_create_livres_police_table.php",
+    "database/migrations/*_create_rachats_table.php",
+    "database/migrations/*_create_objets_rachetes_table.php",
+    "database/migrations/*_create_mentions_rachat_table.php",
+    "database/migrations/*_create_pieces_rachat_table.php",
+    "database/migrations/*_create_declarations_prealables_table.php",
+    "database/migrations/*_create_pieces_declaration_prealable_table.php",
+    "database/migrations/*_create_presentations_livre_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/tva-sur-la-marge",
+    "commun/calcul-des-ventes",
+    "commun/calculs"
+   ],
+   "lots": [
+    "L42",
+    "L43",
+    "L44",
+    "L106"
+   ]
+  },
+  {
+   "id": "etablissement/equipe-de-l-etablissement",
+   "titre": "Équipe de l’établissement",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Équipe de l’établissement",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : propriétaire, responsable et administrateur selon sa portée et ses autorisations (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/equipe"
+   ],
+   "description": "Comptes de l’établissement (route `equipe`) : vendeurs et observateurs, leurs autorisations, accès redonné, identifiant montré selon les règles.",
+   "paths": [
+    "app/Domain/Authorization/**",
+    "app/Filament/App/**/*Equipe*",
+    "app/Policies/*Equipe*",
+    "tests/**/*Equipe*",
+    "app/Filament/App/**/*Affectation*",
+    "app/Policies/*Affectation*",
+    "tests/**/*Affectation*",
+    "app/Filament/App/**/*Autorisation*",
+    "app/Policies/*Autorisation*",
+    "tests/**/*Autorisation*",
+    "database/migrations/*_create_affectations_table.php",
+    "database/migrations/*_create_autorisations_affectations_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees"
+   ],
+   "lots": [
+    "L04",
+    "L12"
+   ]
+  },
+  {
+   "id": "etablissement/postes-reconnus",
+   "titre": "Postes reconnus",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Postes reconnus",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, propriétaire d’un cabinet (établissement du cabinet). Accès : propriétaire, responsable de l’établissement et administrateur autorisé à nommer et retirer les responsables (`connexion-et-securite.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/postes-reconnus"
+   ],
+   "description": "Postes reconnus de l’établissement (route `postes-reconnus`) : reconnaître ce navigateur, retirer un poste et fermer ses sessions, retrait d’office après 13 mois.",
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Filament/App/**/*Poste*",
+    "app/Policies/*Poste*",
+    "tests/**/*Poste*",
+    "database/migrations/*_create_postes_reconnus_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation"
+   ],
+   "lots": [
+    "L07"
+   ]
+  },
+  {
+   "id": "etablissement/factures-et-devis",
+   "titre": "Réglages · Factures et devis",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Factures et devis",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`) ; les autres le lisent (vue d’un observateur dans la maquette)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/reglages-factures-et-devis"
+   ],
+   "description": "Réglages des documents de l’établissement (route `reglages/factures-et-devis`) : délai de paiement et « Fin de mois », validité et conditions des devis, logo et aperçu du PDF, réglages d’un établissement « Chantiers ».",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*ReglagesFactures*",
+    "app/Policies/*ReglagesFactures*",
+    "tests/**/*ReglagesFactures*",
+    "app/Filament/App/**/*Logo*",
+    "app/Policies/*Logo*",
+    "tests/**/*Logo*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente"
+   ],
+   "lots": [
+    "L21"
+   ]
+  },
+  {
+   "id": "etablissement/prix-de-vente",
+   "titre": "Réglages · Prix de vente",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Prix de vente",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/prix-de-vente"
+   ],
+   "description": "Réglage des prix de vente de l’établissement (route `reglages/prix-de-vente`) : formules d’arrondi et essai, appliqués aux produits suivis en stock.",
+   "paths": [
+    "app/Domain/Catalogue/**",
+    "app/Filament/App/**/*PrixDeVente*",
+    "app/Policies/*PrixDeVente*",
+    "tests/**/*PrixDeVente*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/calcul-des-ventes",
+    "commun/calculs"
+   ],
+   "lots": [
+    "L19"
+   ]
+  },
+  {
+   "id": "etablissement/relances",
+   "titre": "Réglages · Relances",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Relances",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/relances"
+   ],
+   "description": "Relances des factures impayées (route `reglages/relances`) : réglage des relances et envois.",
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Filament/App/**/*Relance*",
+    "app/Policies/*Relance*",
+    "tests/**/*Relance*",
+    "database/migrations/*_create_envois_documents_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente"
+   ],
+   "lots": [
+    "L27",
+    "L22"
+   ]
+  },
+  {
+   "id": "etablissement/paiement-en-ligne",
+   "titre": "Paiement en ligne",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Paiement en ligne",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, responsable, propriétaire d’un cabinet (établissement du cabinet). Accès : propriétaire (connecter, reconnecter ou couper le compte Stripe) et responsable en lecture (vue du responsable dans la maquette) (`integrations-et-paiement-en-ligne.md`)."
+    },
+    {
+     "libelle": "Lien de paiement",
+     "sorte": "page publique",
+     "comptes": "Le client qui reçoit le lien de paiement d’une facture, sans compte ; puis la page de Stripe et le retour de Stripe (`integrations-et-paiement-en-ligne.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/factures",
+    "etablissement/paiement-en-ligne"
+   ],
+   "description": "Paiement d’une facture par un lien Stripe : compte Stripe de l’établissement ou de la société connecté par Stripe Connect, page publique du lien et ses traceurs, passage chez Stripe et retour, notifications, contestations, remboursements signalés, versements.",
+   "paths": [
+    "app/Integrations/PaiementEnLigne/**",
+    "app/Domain/PaiementEnLigne/**",
+    "app/Http/Controllers/PaiementEnLigne/**",
+    "app/Filament/App/**/*PaiementEnLigne*",
+    "tests/**/*PaiementEnLigne*",
+    "tests/**/*LienDePaiement*",
+    "database/migrations/*_create_comptes_paiement_en_ligne_table.php",
+    "database/migrations/*_create_liens_paiement_table.php",
+    "database/migrations/*_create_paiements_en_ligne_table.php",
+    "database/migrations/*_create_versements_prestataire_table.php",
+    "database/migrations/*_create_remboursements_signales_table.php"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/documents-de-vente"
+   ],
+   "lots": [
+    "L82",
+    "L22"
+   ]
+  }
+ ],
+ "parties_d_autres_espaces": [
+  {
+   "bouton": "Charges de l’établissement",
+   "partie": "societe/charges",
+   "raison": "Mêmes données que la page « Charges » de la société (charges et notes de frais), lues pour cet établissement : une partie, deux vues (étude précédente, cas 1)."
+  },
+  {
+   "bouton": "Mes notes de frais",
+   "partie": "societe/charges",
+   "raison": "Le vendeur y saisit ses notes de frais, qui sont des charges de la société : mêmes données que « Charges » (`charges-et-tva.md`)."
+  },
+  {
+   "bouton": "Fournisseurs",
+   "partie": "societe/fournisseurs",
+   "raison": "Les fournisseurs sont des fiches de la société (`BelongsToSociete`), montrées dans le panneau : mêmes données que « Fournisseurs » de la société."
+  },
+  {
+   "bouton": "Coordonnées",
+   "partie": "societe/etablissements",
+   "raison": "Coordonnées de l’établissement : mêmes données que sa fiche dans « Établissements » de la société."
+  },
+  {
+   "bouton": "Données personnelles",
+   "partie": "societe/donnees-personnelles",
+   "raison": "Demandes des personnes : la demande est de la société ; le responsable n’y voit que celles notées depuis une fiche de son établissement (`donnees-personnelles.md`)."
+  }
+ ],
+ "communs_proposes": [
+  {
+   "id": "commun/calcul-des-ventes",
+   "sujet": "Calcul des ventes : prix TTC et arrondis, TVA ligne par ligne, taux, remises, barème et seuil de revente à perte, éco-contribution et copie privée, débours, acomptes, autoliquidation ; suit chaque ticket, facture, avoir et devis de toutes les parties qui vendent.",
+   "vient_de": [
+    "etablissement/calcul-des-ventes",
+    "etablissement/livre-de-police"
+   ],
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Domain/CaisseSecurisee/**",
+    "tests/Feature/Facturation/**",
+    "**/*{Prix,Tva,Taux,Arrondi,Remise,Montant,Bareme,Calcul,Exoneration,Acompte}*",
+    "**/*{Prix,Tva,Taux,Arrondi,Remise,Montant,Bareme,Calcul,Exoneration,Acompte}*/**"
+   ],
+   "taille_estimee": 29600
+  },
+  {
+   "id": "commun/ventes-hors-de-france",
+   "sujet": "Ventes hors de France et territoires : natures des ventes hors de France, exportation et détaxe, livraisons intracommunautaires, ventes à distance, prestations à l’étranger, territoires (DOM, Guyane, Mayotte, Saint-Martin et sa TGCA, Saint-Barthélemy, Saint-Pierre-et-Miquelon) ; suit la caisse, les factures, les avoirs, les devis et l’e-reporting.",
+   "vient_de": [
+    "etablissement/ventes-hors-de-france"
+   ],
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Domain/CaisseSecurisee/**",
+    "tests/Feature/Facturation/**",
+    "**/*{Territoire,Tgca,Export,Vies,Nature,Detaxe,VenteADistance,Collectivite}*",
+    "**/*{Territoire,Tgca,Export,Vies,Nature,Detaxe,VenteADistance,Collectivite}*/**"
+   ],
+   "taille_estimee": 24565
+  },
+  {
+   "id": "commun/tva-sur-la-marge",
+   "sujet": "TVA sur la marge des biens d’occasion : base et calcul objet par objet, dépôt-vente, option pour le régime général, globalisation et relevé de la marge globale ; suit la caisse, les factures, les avoirs, les devis et le livre de police.",
+   "vient_de": [
+    "etablissement/livre-de-police"
+   ],
+   "paths": [
+    "app/Domain/Facturation/**",
+    "app/Domain/Occasion/**",
+    "tests/Feature/Facturation/**",
+    "**/*{Marge,Occasion,DepotVente,Globalisation}*",
+    "**/*{Marge,Occasion,DepotVente,Globalisation}*/**"
+   ],
+   "taille_estimee": 7508
+  },
+  {
+   "id": "commun/documents-de-vente",
+   "sujet": "Documents de vente communs au ticket, à la facture, à l’avoir et au devis : client figé, numérotation et séries, date de la livraison ou de la prestation, identité imprimée, PDF et modèles, mentions de TVA, ligne sur la marge, Saint-Martin, émission et règlements imprimés, acomptes, autres lignes et notes, une ligne par produit, documents de la caisse sécurisée et remise du ticket.",
+   "vient_de": [
+    "etablissement/caisse-securisee",
+    "etablissement/factures",
+    "etablissement/reglages-factures-et-devis"
+   ],
+   "paths": [
+    "app/Domain/Facturation/**",
+    "tests/Feature/Facturation/**",
+    "database/migrations/*_create_sequences_documents_table.php",
+    "resources/views/**/*{pdf,facture,devis,avoir,ticket,recu}*",
+    "resources/views/**/*{pdf,facture,devis,avoir,ticket,recu}*/**",
+    "**/*{Facture,Devis,Avoir,Ticket,Pdf,Mention,Document,Acompte,Sequence,Numerotation}*"
+   ],
+   "taille_estimee": 27323
+  }
+ ],
+ "ecrans": [
+  {
+   "chemin": "en-cours/images-module-08/C8.7-sejour-de-plus-de-trente-nuitees.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/C8.7-sejour-refuse-sans-motif.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-1b/E1.2-facture-mention-liquidation.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.6-caisse-detaxe.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.6-caisse-prix-total.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.6-caisse-reprise-deja-utilisee.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.6-caisse-reprise.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-05/E5.10-caisse-contributions-et-avertissements.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-client-non-resident.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-connexion-perdue.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-garantie-legale.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-journee-cloturee.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-lecture-seule.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-numero-tgca-a-saisir.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-ouverte-ailleurs.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-refus-especes.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-regime-de-tva-a-choisir.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-remise-et-attente.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-retrouver-un-ticket.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-societe-non-validee.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.1-caisse-titres-restaurant.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.6-ma-caisse-especes-a-part.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.1-caisse-hebergement-mettre-sur-la-chambre.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.1-caisse-hebergement-nuitee.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.1-caisse-location-depots.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.1-caisse-restauration-a-emporter.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.1-caisse-restauration-sur-place.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.1-caisse-restauration-tables.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.9-caisse.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.14-ma-caisse-fermee-automatiquement.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-12/N12.6-caisse-apres-abandon-vente.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-recherche.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-19/N19.14-choix-de-la-declinaison-a-la-caisse.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.2-maintenance-caisse-15-minutes.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.2-maintenance-caisse-pendant.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.11-ventes-en-attente-repris-ailleurs.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.11-ventes-en-attente.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.12-ticket-80-mm-duplicata-saint-martin.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.12-ticket-80-mm.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.16-remise-de-fidelite-appliquee.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.16-remise-de-fidelite-proposee-sous-le-seuil.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.16-remise-de-fidelite-proposee-vendeur.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.16-remise-de-fidelite-proposee.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket-aucun.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket-plusieurs.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket-transforme.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket-trouve.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.2-retrouver-un-ticket.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.3-ticket-adresse-invalide.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.3-ticket-e-mail-non-parti.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.3-ticket-envoi-par-e-mail.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.3-ticket-garantie-legale.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.3-ticket-prestation.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.3-ticket.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.4-reglages-de-la-caisse-especes.html",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.4-reglages-de-la-caisse-lecture-seule.html",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.4-reglages-de-la-caisse.html",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-caisse-apres-abandon-vente.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.12-addition-provisoire.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.12-nouvelle-table-numero-deja-ouvert.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.12-nouvelle-table.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.12-table-modifiee.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.12-tables-aucune.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.12-tables.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-exoneres-et-domicilie.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-formule-petit-dejeuner.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-meuble-sans-numero.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-non-classe.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-plafond.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-plateforme.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-refus-aucun-tarif.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-refus-depart-avant-arrivee.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour-refus-exoneres.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.2-sejour.html",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-25/E25.9-attestation-version-majeure-et-signataire.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-26/E26.5-liste-registre-telephone.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.8-registre-attestation-et-archives.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.8-registre-chaine-rompue.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.8-registre-nouveaux-evenements.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.8-registre-export-xlsx.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.8-registre-fiche-d-une-ligne.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-25/EM25.11-email-ip-nouvelle.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-25/EM25.11-email-rupture-de-chaine.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-25/EM25.11-email-ticket-z-non-signe.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-25/F25.10-attestation-version-majeure.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-25/N25.9-pdf-attestation-individuelle-editeur-version-maj.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-caisse-securisee-panneau-etablissement-vue-fonta.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-caisse-securisee-panneau-etablissement-vue-s-had.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.6-archives-de-la-caisse.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.6-archives-echec.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.6-archives-vide.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.6-fichier-archive-signee-exercice-clos.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.7-attestation-a-signer.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.7-attestation-signee-a-la-main.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.7-attestation-signee.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.7-pdf-attestation-editeur-etablissement.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.7-pdf-volet-2-signe-attestation.html",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "chemin": "en-cours/images-module-26/E26.5-liste-clotures-telephone.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-26/E26.5-liste-releves-telephone.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-derniere-cloture.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-ecarts-du-jour.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-z-manquant.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.6-releves-aucune-caisse.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.6-releves-compter-et-ecart.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.6-releves-especes-a-part.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.6-releves-journee-cloturee.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.6-releves-lecture-seule.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.7-clotures-onglets-et-archives.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.7-fiche-cloture-contenu.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.7-fiche-cloture-dimanche-a-zero.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.7-fiche-cloture-documents-et-ereporting.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.9-clotures-hebergement.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.9-clotures-location.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.9-clotures-restauration.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.9-releves-location.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.4-fiche-d-une-cloture.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-23/F23.1-cloture-du-jour-paiement-en-ligne.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.1-clotures-chaque-jour.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.1-clotures-liste-vide.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.12-clotures-sans-encadre-propose.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.13-caisses-de-la-societe-heure.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.15-cloturer-la-journee-confirmation.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.16-fiche-cloture-numero-sur-six-chiffres.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.9-fiche-cloture-pour-information.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-caisses-panneau-etablissement-vue-fontaine-admin.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.10-compter-la-caisse-sans-ecart.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.10-compter-la-caisse.html",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-clotures-de-l-exercice.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-clotures-du-mois.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-fiche-d-un-exercice.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-fiche-d-un-mois-rupture-trouvee.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-fiche-d-un-mois-signature-intacte.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-fiche-d-un-mois.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-fin-anticipee.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-mois-en-cours.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-pdf-cloture-mois-ou-exercice-clm-cle.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.7-pdf-ticket-z-journee.html",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.10-attestation-de-l-etablissement-aucune.html",
+   "partie": "etablissement/attestations-d-assurance"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.10-attestation-de-l-etablissement.html",
+   "partie": "etablissement/attestations-d-assurance"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.3-chantiers-lecture-seule.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.3-chantiers-receptionnes.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.3-chantiers-sans-attestation.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.3-chantiers-vide.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.3-chantiers.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-ajouter-un-avenant.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-caution-bancaire.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-consignation.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-lecture-seule.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-noter-la-reception-avec-reserves.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-noter-la-reception.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-noter-une-opposition-apres-l-echeance.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-noter-une-opposition.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-receptionne.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-retenue-echue.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-sans-attestation.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-solde.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier-sous-opposition.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.4-chantier.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-apercu-avant-emission-situation-travaux-ou-factu.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-facture-de-solde.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-aucune-ligne-avancee.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-certification-manquante.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-refus-avancement.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-refus-plus-de-100.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-sans-attestation.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.5-situation-en-autoliquidation.html",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.6-encaisser-la-retenue-consignataire.html",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.6-encaisser-la-retenue.html",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.6-retenues-a-encaisser-echues.html",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.6-retenues-a-encaisser-lecture-seule.html",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.6-retenues-a-encaisser-vide.html",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.6-retenues-a-encaisser.html",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.11-commandes-refus-vendeur.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.11-commandes-vide.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.11-commandes.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi.html",
+   "partie": "etablissement/telecharger-les-documents"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.12-nouvelle-commande-refus-sans-fournisseur.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.12-nouvelle-commande-vide.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.12-nouvelle-commande.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.13-proposer-depuis-le-stock-bas-vide.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.13-proposer-depuis-le-stock-bas.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.14-commande-brouillon.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.14-commande-refus-annuler.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.14-commande.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.15-reprendre-une-commande-vide.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-05/N5.15-reprendre-une-commande.html",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "chemin": "en-cours/images-module-08/C8.2-facture-moins-de-1000-euros.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/C8.2-facture-travaux-d-urgence.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/C9.1-facture-refusee-annuler-et-refaire.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.6-facture-dix-mille.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.6-facture-reprise-deja-utilisee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.6-facture-reprise.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-21/E21.4-creer-facture-soins-sans-fiche-nominative.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-23-E23.1-message-envoye-recu-de-paiement.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-23-E23.1-message-envoye-recu-paiement-en-ligne.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-fiche-facture-contestation.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-fiche-facture-fenetre-lien-cree.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-fiche-facture-fenetre-nouveau-lien.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-fiche-facture-paiement-en-attente.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-fiche-facture-paiement-en-ligne-recu.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-fiche-facture-remboursement-a-noter.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-lien-de-paiement-refus-compte-non-branche.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.1-lien-de-paiement-refus-rien-a-payer.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.3-facture-relancer-lien.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/E23.6-menu-etablissement-paiement-en-ligne.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-26/E26.5-liste-factures-telephone.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-04/E4.10-creer-facture-adresse-et-reference.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-04/E4.10-creer-facture-adresse-manquante.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-04/E4.10-creer-facture-entite-publique.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-04/E4.10-creer-facture-vies-indisponible.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-04/E4.10-creer-facture-vies-non-valide.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-04/E4.4-creation-rapide-d-un-client.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.15-creer-facture-debours.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.15-creer-facture-ligne-exoneree.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.2-factures-lecture-seule.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.2-factures-liste-vide.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.2-factures-nature-et-recherche.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.2-factures-puces-transforme-et-cheque-impaye.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.3-encaisser-refus-especes.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.3-encaisser-titres-restaurant-et-date.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.3-fiche-facture-acomptes-deduits.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.3-fiche-garantie-legale.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.3-fiche-ticket-transformer-et-reimprimer.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.9-facture-acomptes-a-deduire.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.9-facture-reference-et-adresses.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.9-facture-remise-sur-le-total.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/E7.6-facture-encaisser-intervention-urgente.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/E7.6-facture-encaisser-refuse-sept-jours.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/E7.6-facture-envoyer-prefere-le-papier.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/E7.6-fiche-facture-envois.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/E7.8-creer-facture-livraison-enlevee-par-le-client.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.3-facture-certification-manquante.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.3-facture-chantier-situation.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.3-facture-meuble.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.3-facture-reservation-non-honoree.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.3-facture-restauration.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.3-facture-sans-attestation.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.3-facture-sejour.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.4-fiche-facture-chantier.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.4-fiche-facture-retenue-echue.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.4-fiche-facture-sejour-signale.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.4-fiche-facture-sejour.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.4-fiche-ticket-sejour.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.3-fiche-facture-deposee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.3-fiche-facture-non-transmise-incident.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.3-fiche-facture-refusee-erreur-de-routage.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.3-fiche-facture-refusee-par-le-client.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.3-fiche-facture-rejetee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.3-liste-des-factures-transmission.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.5-creer-facture-e-reporting.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.5-creer-facture-entite-publique-par-la-plateforme.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.5-creer-facture-entite-publique.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.5-creer-facture-plateforme-agreee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/E9.5-creer-facture-societe-non-connectee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.9-facture-pdf.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.12-factures-sans-encadre-propose.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.16-fiche-facture-numero-du-recu.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.7-facture-phrase-sur-l-acompte.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/F7.1-creer-facture-natures-et-mentions.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/F7.7-fiche-facture-nature-de-l-operation.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/F9.1-circuit-reglementaire-de-la-facture.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.13-contre-passer-un-paiement-en-ligne.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.13-fiche-facture-fac-mtr-2027-000394-apres-contre-p.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-du-prestataire.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-a-payer.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-en-attente.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-expiree.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-indisponible.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-introuvable.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-payee.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-reglee-autrement.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-sept-jours.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-traceurs-acceptes.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-23/N23.3-page-publique-traceurs-refuses.html",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-factures-panneau-etablissement-vue-fontaine-admi.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.5-modeles-factures-repetees.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.1-transformer-en-facture-adresse-manquante.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.1-transformer-en-facture-client-professionnel.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.1-transformer-en-facture-deja-transformee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.1-transformer-en-facture-detaxe.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.1-transformer-en-facture-repris-par-un-avoir.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.1-transformer-en-facture-ticket-du.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.1-transformer-en-facture.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.13-modeles-repetes-vendeur.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.13-modeles-repetes-vide.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.13-modeles-repetes.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.14-modele-repete-arreter-apres.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.14-modele-repete-arreter.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.14-modele-repete-nouveau.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.14-modele-repete-refus-prix.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.14-modele-repete-suspendu.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.14-modele-repete.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.15-a-emettre-refus-prix-fixe.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.15-a-emettre-vide.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.15-a-emettre.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.12-imprimer-un-bon-de-livraison-refus-quantite.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.12-imprimer-un-bon-de-livraison-sans-bien.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.12-imprimer-un-bon-de-livraison.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.13-bon-de-livraison-imprime.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.14-creer-facture-vente-a-distance-taux-du-pays.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.3-modele-envoi-d-une-facture.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-annuler-la-preuve-sans-motif.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-annuler-la-preuve.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-modele-de-declaration-de-l-acquereur.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-noter-une-preuve-date-future.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-noter-une-preuve-deja-notee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-noter-une-preuve-export.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-noter-une-preuve.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-etablie-par-le-client.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-export-a-fournir.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-export-en-retard.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-export-prouve.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-intracommunautaire-incomplete.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-intracommunautaire-prouvee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-lecture-seule.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-preuve-annulee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-saint-martin.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.4-preuves-sans-autorisation.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.5-factures-vu-observateur-etablissement-c-morel-le.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-aucun-bordereau.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-avoir-emis.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-bordereau-deja-note.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-bordereau-note.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-bordereau-sous-le-seuil.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-noter-l-annulation.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-noter-le-bordereau.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-noter-le-visa.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-rembourser-la-detaxe.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-sans-visa-dans-le-delai.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-societe-suspendue.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-visa-hors-delai.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-detaxe-visa-note.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.6-fiche-ticket-annulation-bordereau-notee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.7-regulariser-la-vente-preuve-notee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.7-regulariser-la-vente-tva-en-plus.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.7-regulariser-la-vente.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.7-vente-deja-regularisee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/N9.7-redeposer-la-facture-rejetee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-09/N9.7-retransmettre-la-facture-refusee.html",
+   "partie": "etablissement/factures"
+  },
+  {
+   "chemin": "en-cours/images-module-08/C8.7-hebergements-prestations.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-apercu-pdf-etat-taxe-sejour.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-hebergement.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-meuble-sans-numero.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-au-dessus-du-plafond.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-refuse.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-tarif-sous-le-plancher.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-ajouter-un-taux-refuse.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-aucun-hebergement.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-catalogue-non-publie.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-etat-a-etablir.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-etat-etabli.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-etats-et-reversements.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-forfait.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-hebergements.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-lecture-seule.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-noter-le-reversement-en-retard.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-noter-le-reversement.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-proposer-les-tarifs-du-catalogue.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-reglages.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-tarif-hors-bareme-confirme.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-tarifs-2028-a-saisir.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-tarifs.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-taxes-additionnelles-a-confirmer.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.1-taxe-de-sejour-taxes-additionnelles.html",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-ajouter-a-la-note.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-annuler-une-ligne-sans-motif.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-annuler-une-ligne.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-apercu-pdf-note-provisoire-sejour.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-facturer-le-sejour-en-facture.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-facturer-le-sejour.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-ouvrir-un-sejour.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-sejour-depart-passe.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-sejour-en-cours.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-sejour-facture.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-sejours-en-cours-vide.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-08/N8.11-sejours-en-cours.html",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "chemin": "en-cours/images-module-12/C12.1-ligne-du-livre.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/C12.1-nouveau-rachat-personne-morale.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/C12.8-fiche-d-un-rachat.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-bon-de-rachat-mineur.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-bon-de-rachat.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-consultations.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-demenagement.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-etiquette.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-fiche-rachat.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-fin-inscription.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-livre-vendeur-autorise.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-livre.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-mention-correction.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-metaux.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-nouveau-depot-estimation.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-nouveau-depot.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-nouveau-rachat-achat.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-nouveau-rachat-don.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-nouveau-rachat-etat-neuf.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-nouveau-rachat-matiere.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-nouveau-rachat-mineur.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-nouveau-rachat-reprise.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/E12.1-presenter-le-livre.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-26/E26.10-photo-de-l-objet-telephone.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-26/E26.5-liste-police-telephone.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.1-controle-du-cabinet.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.1-fiche-controle.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.2-piece-manquante.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.3-copie-de-la-piece.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.3-fiche-et-bon.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.4-imei.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.5-plafond-du-lot.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.6-lot-heterogene.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.6-partage-du-prix.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.7-vendeur-autorise.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/F12.8-conservation.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/N12.1-apercu-fichier-recepisse-declaration-prealable.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/N12.1-cloture-livre-police-etablissement-apres.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-12/N12.1-cloture-livre-police-etablissement.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-livre-police-panneau-etablissement-vue-fontaine.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-livre-police-panneau-etablissement-vue-s-haddad.html",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "chemin": "en-cours/images-module-26/E26.5-liste-paiements-telephone.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.11-paiement-aucun-document-du.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.11-paiement-lecture-seule.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.11-paiement-refus-especes.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.11-paiement-titres-restaurant-et-bulle.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-choisi.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-lien-et-qr-code.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-paye.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-06-E6.11-paiement-en-ligne-sans-compte-stripe.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.3-contre-passer-motif.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.5-fiche-paiement-recu.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.5-paiements-encaisser-un-acompte.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.5-paiements-modes-et-cloture.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/E6.5-paiements-motif-de-la-contre-passation.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-23/F23.1-paiements-liste-filtre-paiement-en-ligne.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.12-paiements-sans-encadre-propose.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/F6.6-paiement-tous-les-clients.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-paiements-panneau-etablissement-vue-fontaine-adm.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.20-paiements-panneau-etablissement-vue-s-haddad-pro.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.5-pdf-recu-paiement-serie-rp.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.8-acompte-depasse-le-devis.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.8-acompte-devis-expire.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.8-acompte-particulier.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.8-acompte-professionnel.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.8-acompte-refus-especes.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-06/N6.8-acompte-sans-devis.html",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "chemin": "en-cours/images-module-07/E7.4-factures-et-devis-validite-et-conditions.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-08/E8.12-factures-et-devis-chantiers.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-07/F7.9-factures-et-devis-delai-fin-de-mois-trop-long.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-07/F7.9-factures-et-devis-delai-fin-de-mois.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.10-logo-refus-svg.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.10-logo-vide.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.10-logo.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.11-apercu-du-pdf-avec-le-logo-sans-logo.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.11-apercu-du-pdf-avec-le-logo.html",
+   "partie": "etablissement/factures-et-devis"
+  },
+  {
+   "chemin": "en-cours/images-module-07/N7.5-factures-devis-vu-observateur-etablissement-c-mo.html",
+   "partie": "etablissement/factures-et-devis"
+  }
+ ],
+ "regles": [
+  {
+   "id": "achats-et-stock.md:20",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "achats-et-stock.md:113",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "id": "achats-et-stock.md:114",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "caisse-et-clotures.md:16",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:17",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:18",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:19",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:20",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:21",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:22",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:23",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:24",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:25",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:26",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:27",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:28",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "caisse-et-clotures.md:29",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:30",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:35",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:36",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:37",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:38",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:39",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:40",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:41",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:42",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:43",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:44",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:45",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:46",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:47",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:48",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:49",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:50",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:51",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:52",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:53",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:54",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:55",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:56",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:57",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:58",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:59",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:60",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:61",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:62",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:63",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:64",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:65",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:66",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:67",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:68",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:69",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:70",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:71",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:72",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:73",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:74",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:75",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:76",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:77",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:78",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:79",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:80",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:81",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:82",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:83",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "caisse-et-clotures.md:84",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "caisse-et-clotures.md:85",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "caisse-et-clotures.md:86",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:87",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:88",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:89",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:90",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:91",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:92",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:93",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:94",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:95",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:96",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:97",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:98",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:99",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:100",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:101",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:102",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:103",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:104",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:105",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:106",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:107",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:108",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:109",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:110",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:112",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:113",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:114",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:115",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:116",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:117",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:118",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:119",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "caisse-et-clotures.md:120",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "catalogue.md:44",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "comptes-et-equipe.md:92",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "comptes-et-equipe.md:93",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "documents-de-vente.md:16",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:17",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:18",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:19",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:20",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:21",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:22",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:23",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:24",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:25",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:26",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:27",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:28",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:29",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:30",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:31",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:32",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:33",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:34",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:35",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:36",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:37",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:38",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:39",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:40",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:41",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:42",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:43",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:44",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:45",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:46",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:47",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:48",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:49",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:50",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:51",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:52",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:53",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:54",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:55",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:56",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:57",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:58",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:59",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:60",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:61",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:62",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:63",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:64",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:65",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:66",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:67",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:68",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:69",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:70",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:71",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:72",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:73",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:74",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:75",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:76",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:77",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:78",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:79",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:80",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:81",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:82",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:83",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:84",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:85",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:86",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:87",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:88",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:89",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:90",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:91",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:92",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:93",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:94",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:95",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:96",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:97",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:98",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:99",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:100",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:101",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:102",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:103",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:104",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:105",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:106",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:107",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:108",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:109",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:110",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:111",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:112",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:113",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:114",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:116",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:117",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:118",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:119",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:120",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:121",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:122",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:123",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:124",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:125",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:126",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:127",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:128",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:129",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "documents-de-vente.md:130",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:131",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:132",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:133",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:134",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:135",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:136",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:137",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:138",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:139",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:140",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:141",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:142",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:143",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:144",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:23",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:24",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:25",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:26",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:27",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:28",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:29",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:30",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:31",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:32",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:33",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:34",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:35",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:36",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:37",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:38",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:39",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:40",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:41",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:42",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:43",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:44",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:45",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:46",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:47",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:48",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:49",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:50",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:51",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:52",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:53",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:54",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:55",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:56",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:57",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:58",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:59",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:60",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:61",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:62",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:63",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:64",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:65",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:66",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:67",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:68",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:69",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:70",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:71",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:72",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:73",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:74",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:75",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:76",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:77",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:78",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:79",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:80",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:81",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:82",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:83",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:84",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:85",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:86",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:87",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:88",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:89",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:90",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:91",
+   "partie": "etablissement/attestations-d-assurance"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:92",
+   "partie": "etablissement/attestations-d-assurance"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:93",
+   "partie": "etablissement/attestations-d-assurance"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:94",
+   "partie": "etablissement/attestations-d-assurance"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:95",
+   "partie": "etablissement/attestations-d-assurance"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:96",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:97",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:98",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:99",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:100",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:14",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:15",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:16",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:17",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:18",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:19",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:20",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:21",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:22",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:23",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:24",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:25",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:26",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:27",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:28",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:29",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:30",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:31",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:32",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:33",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:34",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:35",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:36",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:37",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:38",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:39",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:40",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:41",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:42",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:43",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:44",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:45",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:46",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:47",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:48",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:49",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:50",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:51",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:52",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:53",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:54",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:55",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:56",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:57",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:58",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:59",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:60",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:61",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:62",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:63",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:64",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:65",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:66",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:67",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:68",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:69",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:70",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:71",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:72",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:73",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:74",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:75",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:76",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:77",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:78",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:79",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:80",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:81",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:82",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:83",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:84",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:85",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:86",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:87",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:88",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:62",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "lois-a-relire.md:64",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "lois-a-relire.md:66",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "lois-a-relire.md:68",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "lois-a-relire.md:69",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "lois-a-relire.md:70",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "lois-a-relire.md:72",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "lois-a-relire.md:74",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "lois-a-relire.md:75",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "lois-a-relire.md:76",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "lois-a-relire.md:78",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "lois-a-relire.md:80",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "lois-a-relire.md:98",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "lois-a-relire.md:100",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "lois-a-relire.md:101",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "lois-a-relire.md:103",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "lois-a-relire.md:105",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "lois-a-relire.md:106",
+   "partie": "etablissement/attestations-d-assurance"
+  },
+  {
+   "id": "lois-a-relire.md:127",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:129",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:130",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:132",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:134",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "outillage.md:77",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "paiements-et-avoirs.md:14",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:15",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:16",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:17",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:18",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:19",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:20",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:21",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:22",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:23",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:24",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:25",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:26",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:27",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:28",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:29",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:30",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:31",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:41",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:42",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:43",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:44",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:45",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:46",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:47",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:48",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:52",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:53",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:54",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:55",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:56",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:57",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:77",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "id": "paiements-et-avoirs.md:78",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "id": "paiements-et-avoirs.md:79",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "id": "paiements-et-avoirs.md:80",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "id": "prix-et-tva.md:123",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "prix-et-tva.md:143",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "tableau-de-bord.md:14",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "tableau-de-bord.md:15",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "tva-sur-la-marge.md:17",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:18",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:19",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:20",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:21",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:22",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:23",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:24",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:25",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:26",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:27",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:28",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:29",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:30",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:31",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:32",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:33",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:34",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:35",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:36",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:37",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:38",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:39",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:40",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:41",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:42",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:43",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:44",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:45",
+   "partie": "commun/tva-sur-la-marge"
+  }
+ ],
+ "remarques": [
+  "Méthode : chaque ancienne partie de l’établissement a une destination par défaut ; les écrans et les lignes qui en sortent sont nommés un à un ; `vient_de` est tiré de ces destinations, et toute ancienne partie qui a plus d’une destination a tous ses écrans et toutes ses lignes dans `ecrans` et `regles`, même ceux qui restent dans la partie par défaut.",
+  "« Ma caisse » et « Les caisses » (panneau et espace de la société) ouvrent les mêmes données, les relevés des caisses personnelles (`caisse-et-clotures.md`, « Menus ») : une seule partie, `etablissement/les-caisses`, qui décrit les trois vues. La page « Les caisses » de l’espace de la société y est rangée : le groupe de la société la nomme comme un bouton qui l’ouvre.",
+  "Le bloc « Clôture du jour » (`caisse-et-clotures.md:37` à `:48`) reste entier dans `etablissement/clotures-de-caisse`, ses sous-points avec lui ; les gestes « Fermer ma caisse », « Fermer la caisse d’un vendeur » et « Compter », sur les pages de `etablissement/les-caisses`, suivent ce bloc : la partie « Les caisses » le cite comme règle d’une autre partie, et seuls « Comptage de la caisse » (`:28`), « Menus » (`:83` à `:85`) et le relevé de caisse de chaque vendeur (`tableau-de-bord.md:15`) y sont rangés.",
+  "Lignes titres d’un fichier entier (mère de tout le fichier, sans règle propre aux sous-points) : `caisse-et-clotures.md:16`, `documents-de-vente.md:16`, `paiements-et-avoirs.md:14`, `catalogue.md:18`, `tableau-de-bord.md:13`, `comptes-et-equipe.md:16`, `prix-et-tva.md:22`, et, dans ce fichier-là, `hebergement-chantiers-location.md:23` (« Hébergement ») et `:65` (« Chantiers ») : leurs sous-points vont dans plusieurs parties, ce que le contrôle « sous-puce dans une autre partie que sa ligne mère » signale : 116 paires pour les parties de ce fichier, dont 107 déjà séparées dans l’étude précédente et 9 nouvelles (sous `caisse-et-clotures.md:16`, `documents-de-vente.md:16`, `hebergement-chantiers-location.md:23` et `:65`), toutes sous une ligne de niveau 0. Ce n’est pas une ligne coupée de son bloc : chaque bloc (ligne de niveau 2 et ses sous-points) reste entier. Le script `appliquer_decoupage.py` a besoin d’une exception pour ces lignes de niveau 0.",
+  "Fichiers communs proposés : `commun/calcul-des-ventes` et `commun/ventes-hors-de-france` (sans entrée de menu, suivis par la caisse, les factures, les avoirs, les devis, l’e-reporting) ; `commun/tva-sur-la-marge` (`tva-sur-la-marge.md:17` à `:45`, sorti du livre de police : la vente sur la marge se fait à la caisse, en facture, en avoir et en devis) ; `commun/documents-de-vente` (les blocs de `documents-de-vente.md` qui valent pour plusieurs sortes de documents, l’identité imprimée, le PDF et les mentions de TVA sortis de « Factures et devis », et le bloc « Documents » de `caisse-et-clotures.md:97` à `:106`, sorti de « Caisse sécurisée »). Les quatre restent sous 40 000 caractères (voir `taille_estimee`).",
+  "Restent dans `etablissement/factures` les blocs propres à la facture : brouillon (`documents-de-vente.md:25` et `:26`), facture à un professionnel et à une entité publique (`:44` à `:51`), factures répétées (`:116` à `:121`), ticket transformé en facture (`:122` à `:128`), bon de livraison (`:130`), S030, et la réservation non honorée (`hebergement-chantiers-location.md:60` à `:64`, écran E8.3 de « Créer Facture », lot L99). L’échéance et son délai réglable (`documents-de-vente.md:22` à `:24`) vont dans `commun/documents-de-vente`, que lisent `etablissement/factures` (calcul à l’émission) et `etablissement/factures-et-devis` (réglage du délai, écrans F7.9) : la partie « Factures et devis » n’a ainsi que des écrans, ses règles étant toutes dans ce commun.",
+  "Les règles des paiements et des avoirs (`paiements-et-avoirs.md`) restent dans `etablissement/paiements` et `etablissement/avoirs`, propriétaires de leurs tables : la caisse et les factures encaissent par leurs actions. Seule S074 (`lois-a-relire.md:76`, titres-restaurant) passe dans `etablissement/caisse`, avec les règles qu’elle cite (`caisse-et-clotures.md:19` à `:22`).",
+  "Écrans déplacés hors de « Factures » vers `etablissement/paiement-en-ligne` : la page publique du lien de paiement (N23.3, dix états), la page de Stripe, la notice des traceurs et le menu « Paiement en ligne » (E23.6) ; les états de la fiche d’une facture (E23.1, N23.1, N23.13) restent dans `etablissement/factures`.",
+  "Pages publiques gardées dans leur partie : la réponse du client à un devis (`/devis/{jeton}`) dans `etablissement/devis`, le lien de paiement dans `etablissement/paiement-en-ligne`. Le groupe du site public ne les reprend pas.",
+  "Les écrans de dépôt des attestations d’assurance dans l’identité de la société (E8.7-identite-attestations, N8.10-attestations-d-assurance*, N8.10-deposer-une-attestation*, N8.10-etablissements-couverts, N8.10-apercu-pdf-attestation-assurance-deposee) montrent les mêmes données que `etablissement/attestations-d-assurance` : à ranger avec elle, comme sa vue de la société, par le groupe de la société, ou à y renvoyer.",
+  "Les lignes `territoires-et-ventes-hors-de-france.md:70`, `:71` et `:114` à `:118` touchent aussi les écrans de la TVA de la société (N7.8, N7.9) : `societe/tva` liste `commun/ventes-hors-de-france` dans ses communs.",
+  "Les tables des chantiers, des retenues, de la taxe de séjour et des contrats de location ne sont pas encore dans `cahier/2` : leurs noms viennent des lots L31, L32 et L33 (`cahier/5`) ; la table des contrats de location n’y est pas nommée, et l’attestation d’assurance n’a pas de table nommée (dépôt dans l’identité de la société).",
+  "Les identifiants `societe/charges`, `societe/fournisseurs`, `societe/etablissements` et `societe/donnees-personnelles` de `parties_d_autres_espaces` sont ceux de l’étude précédente : à suivre si le groupe de la société les renomme.",
+  "Restent dans `etablissement/caisse-securisee` : « Tout établissement a la caisse sécurisée » (`:17`), le journal des événements (`:86` à `:89`), l’attestation (`:113` à `:118`), le registre signé (`:120`) et S073.",
+  "Tailles calculées (texte des lignes de règles seul) et écrans des plus grandes parties : `commun/calcul-des-ventes` 29 600 caractères, 0 écrans ; `etablissement/livre-de-police` 28 328 caractères, 41 écrans ; `commun/documents-de-vente` 27 323 caractères, 0 écrans ; `etablissement/factures-d-achat` 25 417 caractères, 134 écrans ; `etablissement/paiement-en-ligne` 24 616 caractères, 31 écrans ; `commun/ventes-hors-de-france` 24 565 caractères, 0 écrans ; `etablissement/produits` 14 917 caractères, 108 écrans ; `etablissement/factures` 10 009 caractères, 159 écrans ; avec leurs sections d’écrans et de données, ces parties auront besoin des annexes `<partie>.ecrans.md` et `<partie>.donnees.md` prévues par les consignes."
+ ]
+}

@@ -1,0 +1,78 @@
+Fiche de comptage · vue du compteur
+Annotation de maquette · ne se code pas
+Nouvel écran · La même fiche vue par R. Diallo, qui compte avec les quantités du livre masquées et sans « Produits : voir la valeur totale du stock ».
+Changé · l'ordre sur téléphone : le champ de lecture d'abord, l'en-tête de la fiche au bas, puisque le compteur lit des codes-barres.
+Retiré · les colonnes « Livre » et « Écart » : le compteur ne recopie pas la quantité du livre (achats-et-stock.md l. 76).
+Retiré · toute valeur, tout coût et toute TVA : qui ne voit pas la valeur du stock ne voit ni le coût ni la TVA d'une fiche, seulement ses quantités (achats-et-stock.md l. 81).
+Données fixes · Montreuil, le 03/12/2027 : brouillon « Comptage partiel · Accessoires » de 5 produits ; chaque heure et chaque auteur sont fictifs.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Produits
+Comptages et casses
+Comptage partiel · Accessoires
+Comptage partiel · Accessoires
+Brouillon · créé le 03/12/2027 par H. Perrin
+Ajouter à la fiche
+Code-barres ou référence
+[CHAMP ]
+Chaque lecture ajoute une unité à la quantité comptée.
+Ajouter un produit
+Lignes comptées
+Aussi sur cette fiche : H. Perrin
+Produit
+Catégorie
+Quantité comptée
+Compté par
+Note
+Batterie externe 10 000 mAh BAT-EXT10
+Accessoires
+− 7 +
+H. Perrin 09:42
+—
+Câble USB-C 1 m CAB-USBC1
+Accessoires
+− 20 +
+R. Diallo 09:51
+—
+Carte microSD 128 Go SD-128
+Accessoires
+− 1 +
+R. Diallo 09:55
+—
+Chargeur USB-C 20 W CHG-USBC20
+Accessoires
+− 32 +
+H. Perrin 10:03
+—
+Support voiture magnétique SUP-VOIT
+Accessoires
+− 8 +
+R. Diallo 10:10
+Deux supports vendus au salon, non passés en caisse.
+5 produits comptés
+Imprimer la feuille de comptage Enregistrer le brouillon Valider le comptage Supprimer le brouillon
+Fiche de comptage
+Numéro [CHAMP Donné à la validation] Série CMP- de l'établissement, sans trou, donnée à la validation.
+Type
+Comptage partiel
+Inventaire complet
+Catégorie ou zone [CHAMP Accessoires] Une catégorie ou une zone écrite : « Réserve », « Vitrine 2 ».
+Motif [CHAMP Comptage tournant]
+[CASE cochee] Masquer les quantités du livre Qui compte ne voit pas la quantité du livre ; qui valide voit l'écart.

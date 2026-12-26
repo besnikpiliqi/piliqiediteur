@@ -1,0 +1,34 @@
+{
+ "partie": "site-public/caisse-securisee",
+ "ecrans": [
+  {
+   "code": "SP4",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP4-caisse-securisee.html",
+     "titre": "PILIQI · Caisse sécurisée",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ma caisse est sécurisée, et je sais ce qui le prouve.",
+     "Le ticket Z",
+     "Ce que vous gardez, et combien de temps",
+     "Ce qui prouve votre caisse",
+     "Essayez PILIQI sans inscription."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chaque jour a son ticket Z, numéroté et signé, même à zéro ; une journée qu’on oublie de clôturer se clôt d’elle-même après minuit.",
+     "Chaque mois et chaque exercice ont leur clôture signée ; l’exercice clos donne une archive signée, gardée dix ans.Les grands totaux de chaqu"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

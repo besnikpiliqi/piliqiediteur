@@ -1,0 +1,71 @@
+Tel qu'il est · S091
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Documents
+Ce que vous envoyez au cabinet, et ce qu'il vous renvoie : déclarations, bulletins, procès-verbaux, comptes annuels.
+Une facture, un ticket de dépense ?
+Ils se déposent dans « Charges », avec leur pièce : le cabinet les reçoit aussitôt et les valide. Une seule entrée pour toutes vos dépenses.
+Ajouter une charge
+Ouvrir les charges
+Vos dépôts
+23/11 photo-note-restaurant.jpg Restaurant L'Établi · 104,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+22/11 photo-ticket-carburant.jpg Station du Pont · 126,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+12/11 scierie-durand-novembre.pdf Scierie Durand · 3 744,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+10/11 facture-martel-QM5631.pdf Quincaillerie Martel · 223,80 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+23 factures fournisseur reçues directement par la plateforme agréée en 2027 : rien à déposer pour celles-là.
+Documents du cabinet
+Bulletins de paie de novembre 2027 (7) Paie · 26/11/2027
+Ouvrir
+TVA d'octobre 2027 (CA3) · accusé de réception de la DGFiP Déclaration · 16/11/2027
+Ouvrir
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) Juridique · 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 Juridique · 24/06/2027
+Ouvrir
+Liasse fiscale 2026 (2065 et annexes) · accusé EDI Déclaration · 30/04/2027
+Ouvrir
+Comptes annuels 2026 et attestation de l'expert-comptable Comptes · 21/04/2027
+Ouvrir
+Lettre de mission 2027 (signée) Mission · 12/01/2027
+Ouvrir

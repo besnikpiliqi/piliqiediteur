@@ -1,0 +1,155 @@
+Ventes et achats · encaissements
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · colonnes de l'écran d'origine ajoutées (une ligne par journée et par mode, avec « Paiements », « Contre-passations » et le lien « Voir »), en plus de celles de l'écran modernisé (cabinet-hors-des-etablissements.md l. 23).
+Corrigé le 21/12/2026 · disposition de l'écran d'origine reprise, avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (cabinet-hors-des-etablissements.md l. 23).
+Modernisé · Journal « Encaissements » de Lebrun Mobile (écran 145), un filtre par mode de paiement.
+Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d'achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l'onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).
+Changé · le bandeau « Écran proposé par le cahier des charges » n'est plus montré, le mot de l'ancienne image pour les établissements est remplacé par « établissements » (F3.4) ; l'écran passe au style de l'espace du cabinet : en-tête du dossier, trois vues en boutons, barre exercice, mois et établissement, journaux en onglets à puces de nombre, dans une seule carte avec leur tableau, qui devient des fiches au téléphone.
+Changé · un encaissement dit son mode et son code de journal (CA-ESP-LYN espèces, CA-CB-LYN carte bancaire) ; les encaissements ne sont plus un onglet de plus mais un journal à part entière.
+Ajout · filtre par mode : Tous les modes, Espèces, Carte bancaire, Virement, Chèque.
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+F14.7 · les encaissements entrent dans le suivi des pièces : chaque pièce encaissée y a sa ligne (voir R14.1-suivi-des-pieces).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « 08/01/2027 » devient « 10/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Forme des numéros de facture de Lyon 3e : chaque « FAC-LYN-2027-0NNN » s'écrit « FAC-LYN-2027-000NNN » (0118, 0121 et 0124, là où la page les montre). Les deux lignes de FAC-LYN-2027-000121 (paiement en ligne du 05/11, contre-passation du 07/11) sont justes (documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 126).
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · Tickets de novembre de Lyon 3e · Guillotière : « T-LYN-2027-5012 » → « TK-LYN-2027-005012 » ; « T-LYN-2027-5013 » → « TK-LYN-2027-005013 » ; « T-LYN-2027-5021 » → « TK-LYN-2027-005021 » ; « T-LYN-2027-5030 » → « TK-LYN-2027-005030 » ; « T-LYN-2027-5031 » → « TK-LYN-2027-005031 » ; « T-LYN-2027-5044 » → « TK-LYN-2027-005044 » ; « T-LYN-2027-5046 » → « TK-LYN-2027-005046 » (documents-de-vente.md l. 27 ; documents-de-vente.md l. 29 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 144).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 8
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Ventes 120
+Achats 14
+Encaissements 158
+Clôtures de caisse 26
+Encaissements · novembre 2027
+i
+Les paiements reçus, que l'on filtre par mode de paiement ; chaque ligne dit sa caisse (CA-…).
+CA
+Préparer le ZIP du mois
+Exporter
+Tous les modes
+Espèces
+Carte bancaire
+Virement
+Chèque
+Date
+Journal
+Mode de paiement
+Paiements
+Contre-passations
+Montant
+01/11/2027
+CA-CB-LYN
+Carte bancaire
+1
+0
+249,00 €
+Voir
+01/11/2027
+CA-ESP-LYN
+Espèces
+1
+0
+59,90 €
+Voir
+02/11/2027
+CA-VIR-LYN
+Virement
+1
+0
+890,00 €
+Voir
+02/11/2027
+CA-CB-LYN
+Carte bancaire
+1
+0
+129,00 €
+Voir
+03/11/2027
+CA-ESP-LYN
+Espèces
+1
+0
+19,90 €
+Voir
+03/11/2027
+CA-CB-LYN
+Carte bancaire
+1
+0
+319,00 €
+Voir
+04/11/2027
+CA-ESP-LYN
+Espèces
+1
+0
+49,00 €
+Voir
+04/11/2027
+CA-CHQ-LYN
+Chèque
+1
+0
+460,00 €
+Voir
+Total · 158 encaissements
+158
+0
+46 820,10 €
+Afficher les 42 lignes suivantes de la page
+Page 1 sur 4

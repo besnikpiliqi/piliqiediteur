@@ -1,0 +1,6 @@
+etablissement/postes-reconnus : 0 problème(s) ; 3 avis ; règles au commit : 84734c3d ; taille assemblée : 9300 (cible 34500, limite 40000)
+annexes : postes-reconnus.donnees-2.md 2229, postes-reconnus.donnees.md 4285
+citations : id 22
+AVIS	[C02] mère connexion-et-securite.md:68 (acces/connexion) recopiée en tête de sa sous-puce connexion-et-securite.md:75
+AVIS	[C03] paths du fichier remplacés par ceux du découpage
+AVIS	[C11] 4 citation(s) non réécrite(s) en « partie, bloc » (2 règle(s) distincte(s)) : isolation-et-lectures.md:30 (commun/isolation sans .regles.json qui la range) ; tables-de-la-base.md:78 (commun/tables-de-la-base sans .regles.json qui la range)

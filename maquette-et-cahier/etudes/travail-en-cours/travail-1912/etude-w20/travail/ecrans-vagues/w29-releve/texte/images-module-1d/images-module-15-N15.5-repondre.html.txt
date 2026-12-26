@@ -1,0 +1,65 @@
+Répondre à votre comptable
+Annotation de maquette · ne se code pas
+Nouvel écran · écran du panneau de l'établissement (H. Perrin, responsable de l'établissement Montreuil · Croix-de-Chavaux), à l'aspect de 018.
+N15.3 · Nouvel écran · la même fenêtre « Répondre » qu'à « Mon cabinet », ouverte depuis la fiche d'une pièce par un compte qui n'a pas « Mon cabinet » ; la question reste visible derrière la fenêtre.
+C15.4 · Note · la question se dit « votre comptable » suivi du nom de la personne, jamais le nom du cabinet ; l'écran ne dit rien d'un autre établissement et ne montre que les pièces que le compte voit (comptes-et-equipe.md, l. 70).
+Changé · menu : l'entrée « Factures d'achat », celle de la page ouverte, se marque ouverte (nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+ACH-MTR-2027-000088
+Facture d'achat · Mobilteile Großhandel GmbH
+Facture d'achat
+Fournisseur Mobilteile Großhandel GmbH
+N° fournisseur F93283
+Date de la facture 13/11/2027
+Montant TTC 1 111,94 €
+Statut Validée Pièce manquante
+Comptable
+Question de votre comptable · Inès B. · 01/12/2027
+La facture du fournisseur manque pour valider cet achat. Pouvez-vous la déposer ?
+Réponse attendue avant le 08/12/2027.
+Répondre
+Répondre
+Facture d'achat ACH-MTR-2027-000088 · votre comptable, Inès B. · avant le 08/12
+Votre réponse
+Voici la facture du fournisseur.
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+facture-mobilteile-novembre.pdf 528 Ko
+Annuler Je n'ai pas ce document Envoyer la réponse

@@ -1,0 +1,141 @@
+Fiche d'une facture
+Annotation de maquette · ne se code pas
+Ajout · E8.4 · Sur la fiche de la facture d'un chantier réceptionné le 12/11/2026 : la retenue de 1 240,00 € est échue depuis le 12/11/2027 ; le message de la règle et « Encaisser la retenue » (N8.6) apparaissent ; jamais avant l'échéance, jamais sous une opposition.
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-RRN-2026-000188
+Facture FAC-RRN-2026-000188
+Encaisser la retenue
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-RRN-2026-000188
+Statut
+Retenue échue
+Client
+M. et Mme Guéguen
+Émise le
+30/10/2026 à 14:05
+Échéance
+29/11/2026
+Créée par
+H. Perrin
+Devis d'origine
+DEV-RRN-2026-000071
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+EXT-26
+Extension de la maison
+1
+22 545,45 €
+24 800,00 €
+—
+10 %
+22 545,45 €
+2 254,55 €
+24 800,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+10 %
+22 545,45 €
+2 254,55 €
+Totaux et règlement
+Total HT
+22 545,45 €
+Total TVA
+2 254,55 €
+Total TTC
+24 800,00 €
+Payé
+23 560,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+1 240,00 €
+Retenue de garantie échue : à encaisser.
+Chantier et situation
+Chantier
+M. et Mme Guéguen · 2 rue de l'Exemple, 35000 Rennes
+Devis du chantier
+DEV-RRN-2026-000071
+Situation
+n° 1
+Retenue de garantie. 1 240,00 € (5 % du TTC), payable un an après la réception des travaux, due le 12/11/2027.
+Mentions et pièces jointes
+Certification
+Certification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027
+Attestation d'assurance
+Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, jointe au PDF et à l'e-mail
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+20/11/2026
+Virement
+23 560,00 €
+VIR 20261120-045
+REC-RRN-00051
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.

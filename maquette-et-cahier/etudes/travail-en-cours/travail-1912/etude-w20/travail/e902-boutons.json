@@ -1,0 +1,234 @@
+[
+ {
+  "partie": "03",
+  "page": "E3.13-a-traiter-changement-de-reglage-fiscal",
+  "index": 34,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "03",
+  "page": "F3.15-a-traiter-echeance-vers-le",
+  "index": 34,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "13",
+  "page": "R13.1-accueil-proprietaire",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "13",
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "13",
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "15",
+  "page": "R15.2-a-faire-du-cabinet",
+  "index": 28,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "18",
+  "page": "F18.2-R13.1-accueil-proprietaire",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "18",
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "18",
+  "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "18",
+  "page": "F18.2-R15.2-a-faire-du-cabinet",
+  "index": 28,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "21",
+  "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+  "index": 30,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "24",
+  "page": "R24.2-accueil-du-cabinet-espace-du-cabinet",
+  "index": 31,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "24",
+  "page": "R24.2-accueil-du-cabinet-menu-et-a-faire",
+  "index": 31,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "24",
+  "page": "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple",
+  "index": 31,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "25",
+  "page": "R25.2-menu-du-cabinet-assistance-de-piliqi",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "R26.1-menu-du-compte-du-cabinet-ouvert",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-ouverture-de-session",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-trois-cartes",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "R26.2-carte-de-notification-cabinet-une-carte",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "N26.2-maintenance-bandeau-cabinet",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "N26.3-trop-de-demandes-cabinet",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26",
+  "page": "N26.4-connexion-cabinet-perdue",
+  "index": 32,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26b",
+  "page": "F26.22-R13.1-accueil-proprietaire",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26b",
+  "page": "N26.22-revue-annuelle-vigilance-dossier",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26b",
+  "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26b",
+  "page": "N26.22-noter-date-fin-relation-avec-client",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ },
+ {
+  "partie": "26b",
+  "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+  "index": 29,
+  "libelle": "Afficher",
+  "zone": "contenu",
+  "compte": "CD Claire D. Propriétaire du cabinet"
+ }
+]

@@ -1,0 +1,157 @@
+{
+ "partie": "societe/recettes",
+ "ecrans": [
+  {
+   "code": "N10.6",
+   "galerie": "N10.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/N10.6-recettes-aucune-recette.html",
+     "titre": "Recettes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.6-recettes-documents-et-banque.html",
+     "titre": "Recettes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.6-recettes-marquer-une-recette.html",
+     "titre": "Recettes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.6-recettes-recette-marquee.html",
+     "titre": "Recettes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.6-recettes-sans-banque.html",
+     "titre": "Recettes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Recettes",
+     "Encaissements des documents",
+     "Recettes arrivées par la banque, sans document de PILIQI"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Mode",
+       "Document",
+       "Établissement",
+       "Client",
+       "Montant encaissé"
+      ],
+      "exemple": [
+       "22/11/2027",
+       "Chèque",
+       "FAC-VIN-2027-000058Ouvrir dans Vincennes",
+       "Vincennes · Château",
+       "SAS Nettoyage Pro Est",
+       "218,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Libellé de la banque",
+       "Origine",
+       "Montant",
+       "État"
+      ],
+      "exemple": [
+       "30/11/2027",
+       "VIR SEPA CPAM 93 · remboursement",
+       "Assurance maladie",
+       "1 184,60 €",
+       "Marquée · dans « Recettes »"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Encaissements des documentsAucun encaissement dans les établissements de votre portée pour le moment.",
+     "Recettes arrivées par la banque, sans document de PILIQIImportez vos relevés dans « Banque » : une opération sans document de PILIQI, comme ",
+     "Encaissements des documentsToutEncaissementsRemboursementsEspècesDateModeDocumentÉtablissementClientMontant encaissé22/11/2027ChèqueFAC-VIN-",
+     "Recettes arrivées par la banque, sans document de PILIQIDateLibellé de la banqueOrigineMontantÉtat30/11/2027VIR SEPA CPAM 93 · remboursement"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Marquer comme recette",
+     "intitules": [
+      "Marquer comme recette"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Origine de la recette",
+       "type": "select",
+       "nom": "rec-origine",
+       "choix": [
+        "Assurance maladie",
+        "Plateforme de réservation",
+        "Autre recette"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Marquer comme recette",
+     "sorte": "affiche",
+     "cible": "N10.6 · Recettes",
+     "partie_cible": "societe/recettes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.6-recettes-documents-et-banque.html"
+    },
+    {
+     "libelle": "Importer un relevé",
+     "sorte": "mène à",
+     "cible": "N10.5 · Banque de la société",
+     "partie_cible": "societe/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/N10.6-recettes-aucune-recette.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N10.6 · Recettes",
+     "partie_cible": "societe/recettes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.6-recettes-marquer-une-recette.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N10.6 · Recettes",
+     "partie_cible": "societe/recettes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.6-recettes-marquer-une-recette.html"
+    },
+    {
+     "libelle": "Marquer",
+     "sorte": "affiche",
+     "cible": "N10.6 · Recettes",
+     "partie_cible": "societe/recettes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/N10.6-recettes-marquer-une-recette.html"
+    }
+   ]
+  }
+ ]
+}

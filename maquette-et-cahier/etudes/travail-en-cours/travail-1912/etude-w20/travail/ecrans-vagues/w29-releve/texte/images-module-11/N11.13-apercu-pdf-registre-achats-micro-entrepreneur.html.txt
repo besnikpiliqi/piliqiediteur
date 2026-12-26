@@ -1,0 +1,138 @@
+Aperçu du PDF · registre des achats · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF du registre des achats : le registre des achats de novembre 2027 d'EI Atelier Lemoine, lu dans une fenêtre au-dessus de la page « Registre des achats » (emails-audit-fichiers.md l. 63).
+Ajout · les factures d'achat validées et leurs avoirs fournisseur, dans l'ordre chronologique et récapitulés par année, avec la date, le fournisseur, la référence de la pièce et le montant (emails-audit-fichiers.md l. 64).
+Ajout · les charges validées dont le type est un achat, avec les mêmes colonnes et le mode de règlement quand PILIQI le connaît (emails-audit-fichiers.md l. 65).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+Registre des achats
+Télécharger (PDF) Télécharger (tableur)
+Période
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 30/11/2027]
+Établissement
+Atelier Lemoine · Lyon 3e
+Registre des achats
+Date
+Fournisseur
+Pièce
+Nature
+Mode
+Montant
+03/11/2027
+Pièces Mobiles France
+FA-88213
+Facture d'achat
+Virement
+186,40 €
+08/11/2027
+Écrans Distribution
+FA-7714
+Facture d'achat
+Virement
+325,00 €
+15/11/2027
+Pièces Mobiles France
+AF-1207
+Avoir fournisseur
+–
+– 24,00 €
+22/11/2027
+Grossiste Accessoires Est
+FA-9031
+Facture d'achat
+Carte
+98,80 €
+25/11/2027
+Papeterie du Centre
+CH-0018
+Charge d'achat · fournitures
+Carte
+34,65 €
+Total de la période
+620,85 €
+Récapitulatif par année
+Année
+Achats
+Avoirs fournisseur
+Total
+2027
+644,85 €
+– 24,00 €
+620,85 €
+Aperçu du PDF · Registre des achats
+EI Atelier Lemoine · novembre 2027
+EI Atelier Lemoine SIREN 008 123 465
+Atelier Lemoine · Lyon 3e
+Novembre 2027 Du 01/11/2027 au 30/11/2027
+Registre des achats
+Dans l'ordre chronologique, récapitulé par année · factures d'achat validées, avoirs fournisseur et charges d'achat
+Date
+Fournisseur
+Pièce
+Nature
+Mode
+Montant
+03/11/2027
+Pièces Mobiles France
+FA-88213
+Facture d'achat
+Virement
+186,40 €
+08/11/2027
+Écrans Distribution
+FA-7714
+Facture d'achat
+Virement
+325,00 €
+15/11/2027
+Pièces Mobiles France
+AF-1207
+Avoir fournisseur
+–
+– 24,00 €
+22/11/2027
+Grossiste Accessoires Est
+FA-9031
+Facture d'achat
+Carte
+98,80 €
+25/11/2027
+Papeterie du Centre
+CH-0018
+Charge d'achat · fournitures
+Carte
+34,65 €
+Total de la période
+620,85 €
+Récapitulatif par année
+Année
+Achats
+Avoirs fournisseur
+Total
+2027
+644,85 €
+– 24,00 €
+620,85 €
+Registre tenu dans PILIQI depuis les factures d'achat validées, leurs avoirs fournisseur et les charges d'achat validées. Page 1 sur 1.
+Fermer

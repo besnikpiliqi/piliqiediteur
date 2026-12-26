@@ -1,0 +1,4 @@
+partie 1b : 18 pages (0 retirées écartées), 695 éléments dont 0 notes ignorées
+  décidés mécaniquement : 457 (66 %) ; à décider : 238 (34 %) en 52 gestes distincts
+  par règle : {"5": 171, "3": 283, "6": 1, "4": 2}
+  0.7 s

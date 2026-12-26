@@ -1,0 +1,84 @@
+Abonnement : un cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Abonnement » de l'espace du cabinet, vue par Claire D., propriétaire du cabinet : son propre abonnement, aux mêmes règles.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · onglet « Abonnement » : le prix (Prix fictif), la liste des établissements comptés du mois avec leurs jours, leur montant HT prévu et leur taux, le total HT et TTC prévu, le moyen de paiement, la prochaine facture et le contrat (abonnements.md l. 25 ; abonnements.md l. 39).
+Ajout · l'entrée « Abonnement » du menu du cabinet (R24.2) mène à cette page, la même que celle d'une société : le cabinet paie ses établissements, et chacun de ses clients paie le sien (abonnements.md l. 28 ; cabinets.md l. 120).
+Q24.11, recommandation appliquée (a) · un cabinet dont aucun établissement n'est ouvert compte une ligne « Espace du cabinet » tant qu'il a un lien actif ; sans lien ni établissement, il ne paie rien (abonnements.md l. 27).
+Q24.3, recommandation appliquée (a) · le cabinet ne paie rien pour ses clients : aucune facture ne parle d'une autre société (abonnements.md l. 28).
+Données fixes · Cabinet Exemple (SIREN 009 900 119, Claire D., Lyon siège), ses six liens actifs viennent des parties 13 à 21 ; le montant de la ligne « Espace du cabinet » est celui d'un établissement.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Abonnement
+Cabinet Exemple
+Abonnement
+Factures de PILIQI
+Votre abonnement
+Un seul prix, sans limite : caisses, comptes, documents, plateforme agréée et export au départ.
+Actif
+49,00 € HT par établissement ouvert et par mois, tout compris, au jour près. Prix fictif
+Vous ne payez que les jours où chaque établissement est ouvert.
+Ce mois-ci
+Décembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.
+Établissement
+Jours comptés
+HT prévu
+Taux
+Cabinet Exemple · Lyon (siège) LYO · Métropole
+31 jours sur 31
+49,00 €
+20 %
+Total HT prévu
+49,00 €
+TVA
+9,80 €
+Total TTC prévu
+58,80 €
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••1234
+Référence unique du mandat (RUM) PLQ-ME-000417
+Signé le 04/01/2027 sur la page de Prestataire d'encaissement (fictif)
+Changer
+Prochaine facture
+Elle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.
+Prochaine facture 01/01/2028
+Montant prévu 58,80 € TTC
+Prélèvement prévu 15/01/2028
+Voir les factures de PILIQI
+Votre contrat
+Vous résiliez à tout moment, en ligne, sans frais ni préavis.
+Début 04/01/2027, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé
+Résilier l'abonnement

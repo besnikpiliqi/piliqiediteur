@@ -1,0 +1,191 @@
+Ventes et achats · mois par mois
+Annotation de maquette · ne se code pas
+Corrigé le 20/12/2026 · disposition de l'écran d'origine reprise, avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (cabinet-hors-des-etablissements.md l. 23).
+Modernisé · Vue « Mois par mois » de Lebrun Mobile : chiffres du mois et tableau des mois de l'exercice, nouvelle vue du « Ventes et achats » (voir la rubrique « Mois par mois » de cabinets.md).
+Ajout · la vue « Mois par mois » : ventes HT, TVA collectée par taux, marge à 20 % et sa TVA, stock à la fin du mois, charges et pièces « à vérifier » ; elle remplace les cases de totaux de l'ancienne image.
+Ajout · bouton « Voir l'état du stock à une date » : il ouvre « Télécharger les documents » sur ce type de document (R14.4).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Règle · le stock est lu sans case à cocher ; il ne dit ni fournisseur ni client (cabinets.md, ligne 20 ; isolation-cabinets.md, ligne 26).
+Note · les chiffres sont ceux des journaux, sans brouillon ; « Marge à 20 % » n'apparaît que si l'établissement vend d'occasion.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « 08/01/2027 » devient « 10/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Données fixes · chiffres ajoutés pour novembre 2027 de 0633 : TVA déductible, écart de TVA, encaissé et détail de l'établissement Lyon 3e · Guillotière (donnees-fixes-des-images.md, « W23b · Mois par mois de 0633, novembre 2027 »).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 8
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Novembre 2027, tel que la société le compte
+i
+Les chiffres viennent des journaux de la société, sans brouillon : ce que vous lisez ici est ce que la déclaration de TVA reprendra.
+Mois Exercice
+Ventes HT 41 298,66 € avoirs clients déduits
+TVA collectée 7 846,74 € 20 % : 6 277,39 € · 5,5 % : 1 569,35 €
+Achats HT 21 475,30 € avoirs fournisseur déduits
+TVA déductible 4 210,24 € 20 % : 4 178,06 € · 5,5 % : 32,18 €
+Écart de TVA
+i
+Une indication seulement, sur les pièces des établissements : la déclaration se prépare dans l'onglet TVA, avec les autres charges.
+3 636,50 € collectée moins déductible
+Encaissé 46 820,10 € tous modes
+Stock à la fin du mois 37 731,14 € valeur d'achat
+Marge à 20 % 6 120,00 € TVA sur la marge : 1 020,00 €
+Lyon 3e · Guillotière
+Lyon · LYN
+41 298,66 € HT vendus
+Ventes
+89 factures 17 842,16 € HT
+69 tickets sur 26 journées 23 806,40 € HT
+5 avoirs clients −349,90 € HT
+TVA collectée : 20 % 6 277,39 € 5,5 % 1 569,35 €
+Encaissements
+Carte bancaire 28 114,60 €
+Espèces 9 862,30 €
+Virement 7 231,20 €
+Chèque 1 612,00 €
+Caisse
+26 clôtures sur 26 journées de vente toutes par une personne
+Achats
+13 factures d'achat 21 655,30 € HT
+1 avoir fournisseur −180,00 € HT
+TVA déductible : 20 % 4 178,06 € 5,5 % 32,18 €
+Rien à vérifier
+Les montants de ce mois sont ceux du mois entier. « À vérifier » compte les pièces sans suite à donner (papier manquant, question ouverte).
+Voir l'état du stock à une date Exporter
+Mois par mois · exercice 2027
+Mois
+Ventes HT
+TVA collectée
+Achats HT
+Charges
+Stock fin de mois
+À vérifier
+Janvier 2027
+42 300,10 €
+8 037,01 €
+21 996,05 €
+5 499,01 €
+39 834,74 €
+—
+Février 2027
+42 043,51 €
+7 988,26 €
+21 862,62 €
+5 465,65 €
+37 050,23 €
+—
+Mars 2027
+43 130,49 €
+8 194,79 €
+22 427,85 €
+5 606,96 €
+42 987,40 €
+2 à vérifier
+Avril 2027
+41 987,24 €
+7 977,57 €
+21 833,36 €
+5 458,34 €
+36 050,75 €
+2 à vérifier
+Mai 2027
+47 498,75 €
+9 024,76 €
+24 699,35 €
+6 174,83 €
+33 050,88 €
+—
+Juin 2027
+37 594,56 €
+7 142,96 €
+19 549,17 €
+4 887,29 €
+43 425,99 €
+—
+Juillet 2027
+41 010,39 €
+7 791,97 €
+21 325,40 €
+5 331,35 €
+43 639,16 €
+1 à vérifier
+Août 2027
+40 835,14 €
+7 758,67 €
+21 234,27 €
+5 308,56 €
+39 951,82 €
+—
+Septembre 2027
+39 460,13 €
+7 497,42 €
+20 519,26 €
+5 129,81 €
+34 828,34 €
+2 à vérifier
+Octobre 2027
+42 460,01 €
+8 067,40 €
+22 079,20 €
+5 519,80 €
+44 198,12 €
+1 à vérifier
+Novembre 2027
+41 298,66 €
+7 846,74 €
+21 475,30 €
+5 368,82 €
+37 731,14 €
+—

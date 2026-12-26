@@ -1,0 +1,206 @@
+Fiche d'une facture payée en ligne : reçu envoyé de lui-même
+Annotation de maquette · ne se code pas
+Ajout · E23.1 · dès que Stripe confirme le paiement d'un lien parti par e-mail, PILIQI envoie de lui-même, à la dernière adresse où ce lien est parti, « Paiement reçu : facture FAC-MTR-2027-000394 », avec le reçu du paiement en PDF, au nom de l'établissement, sans membre ; l'envoi se garde dans les « Envois » de la facture, avec « Voir le message envoyé » (integrations-et-paiement-en-ligne.md l. 34, QW17-4 ; emails-audit-fichiers.md l. 26).
+Ajout · l'envoi porte le jeton du paiement, l'identifiant de l'événement de Stripe, et ne part qu'une fois ; il compte dans le plafond de l'établissement et, s'il l'atteindrait, part l'heure suivante ; un lien payé sur place, sans e-mail, n'envoie rien de lui-même (demandes-repetees.md l. 31 ; emails-audit-fichiers.md l. 16 ; integrations-et-paiement-en-ligne.md l. 34, QW17-4).
+Données fixes · le lien est parti avec l'e-mail de la facture du 19/11/2027 à [adresse masquée] ; passage « Reçu » le 02/12/2027 à 14:05, reçu RP-MTR-2027-000002 envoyé à 14:06 ; empreinte et identifiant du message inventés.
+Repris · la fiche de la facture payée en ligne de images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu ; la fenêtre « Message envoyé » de images-module-23-E23.1-message-envoye-recu-de-paiement.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+295,10 €
+Crédité par avoir
+0,00 €
+Restant dû
+0,00 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+RP-MTR-2027-000001
+Contre-passer
+Paiement
+02/12/2027
+Paiement en ligne
+177,06 €
+PS-7Q2F-0A91
+RP-MTR-2027-000002
+Paiement en ligne
+État du lien Payé
+Créé le 19/11/2027 à 11:41 par H. Perrin, avec l'envoi de la facture
+Expire le 19/11/2028
+Adresse …/payer/b6d1e9a2-…
+Passages à la page de Stripe
+Date et heure
+Montant
+Moyen
+État
+30/11/2027 à 18:31
+177,06 €
+Carte
+Refusé
+02/12/2027 à 14:05
+177,06 €
+Carte
+Reçu
+Envois
+Date et heure
+Nature
+Destinataire
+État
+02/12/2027 à 14:06
+Reçu de paiement, envoi automatique
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+27/11/2027 à 14:05
+Reçu de paiement
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+19/11/2027 à 11:41
+Facture, premier envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Message envoyé
+Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est
+Envoyé le 02/12/2027 à 14:06
+Envoyé par Montreuil · Croix-de-Chavaux, envoi automatique
+Destinataire [adresse masquée]
+Objet Paiement reçu : facture FAC-MTR-2027-000394
+État de remise Remis au serveur du destinataire
+Message
+Bonjour, nous avons bien reçu votre paiement en ligne de 177,06 € du 02/12/2027 sur la facture FAC-MTR-2027-000394, qui est maintenant payée. Vous trouverez ci-joint le reçu de ce paiement. Mobile Express · Montreuil · Croix-de-Chavaux
+Pièce jointe
+RP-MTR-2027-000002.pdf
+Empreinte SHA-256 de la pièce jointe
+ea0cae424a9cdfe44c2f0b3d6c9932361d2046ed5e2c7ee9bc919b612519d48d
+Identifiant du message chez le fournisseur d'e-mails
+[adresse masquée]
+Fermer

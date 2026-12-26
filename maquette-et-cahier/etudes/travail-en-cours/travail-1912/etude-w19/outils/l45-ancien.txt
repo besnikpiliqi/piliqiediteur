@@ -1,0 +1,13 @@
+#### L45 · Guichet unique OSS
+
+- **But** : les ventes à distance aux particuliers des autres pays de l'Union au-delà de 10 000 € par année civile, à la TVA du pays de destination, déclarées par le guichet unique OSS (TA, D10 : « Un lot ajouté après l'étape 14 code l'OSS »).
+- **Dépend de** : L44, L21, L35, L41.
+- **Entrée** : les règles de l'OSS (taux de chaque pays, déclaration, paiement, mentions de la facture), cherchées sur les textes en vigueur (Légifrance, BOFiP, impots.gouv.fr) et écrites dans `prix-et-tva.md` et `charges-et-tva.md` ; leurs tables dans `cahier/2`, écrites et validées. Aucune n'existe à ce jour.
+- **Code existant** : aucun (`cahier/8-reprise-du-code-existant/` n'a aucune ligne pour L45) ; le lot écrit tout ce qu'il décrit.
+- **Écrans** : la déclaration OSS de la société et le choix du pays de destination d'une vente à distance. Aucun n'est dans la maquette.
+- **Ce que le lot écrit** : la levée du refus de L21 au-delà de 1 000 000 de ventes à distance dans l'année, remplacée par la TVA du pays de destination ; la déclaration du guichet unique, d'après les règles écrites en entrée.
+- **Calculs** : ceux des règles écrites en entrée, avec leurs exemples chiffrés dans `regles.json`.
+- **Tests** : chaque règle écrite en entrée, de part et d'autre de chaque seuil ; isolation : le total de l'année et la déclaration d'une société ne se lisent jamais d'une autre ; concurrence : deux ventes à distance qui franchissent ensemble le seuil ; navigateur : chaque geste des écrans du lot.
+- **Vérification de l'isolation** : chaque table nouvelle, par société.
+- **Marques** : « Attend l'écran de la maquette : déclaration OSS et pays de destination ».
+- **Fait** : CI verte ; relecture par le relecteur TVA et caisse.

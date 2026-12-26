@@ -1,0 +1,1 @@
+societe/abonnement societe/assistance societe/comptabilite societe/comptes societe/donnees-personnelles societe/etablissements societe/facture-electronique societe/fonctions-et-options societe/identite societe/integrations societe/journal-d-audit societe/tableau-de-bord societe/verification

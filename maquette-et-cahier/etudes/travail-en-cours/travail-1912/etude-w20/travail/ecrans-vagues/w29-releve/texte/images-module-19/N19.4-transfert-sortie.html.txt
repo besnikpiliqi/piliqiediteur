@@ -1,0 +1,82 @@
+Fiche de transfert · sortie
+Annotation de maquette · ne se code pas
+Nouvel écran · Sortie de 6 chargeurs vers un autre établissement de la société.
+Ajout · la nature « Transfert » : ni motif, ni TVA à reverser, la case « L'établissement qui reçoit est dans le même territoire que celui-ci » à cocher, et « Imprimer le bon de transfert » (référence, nom, quantité, coût moyen et TVA déduite moyenne de l'unité) (achats-et-stock.md l. 90).
+Ajout · aucun nom d'autre établissement : le bon ne le nomme pas (achats-et-stock.md l. 89).
+Q19.2, recommandation appliquée (a) · le transfert est une nature de la même liste de fiches ; 6 × 12,87 € = 77,22 € au coût moyen ; 6 × 2,5740 € = 15,44 € de TVA déduite sur le bon.
+Données fixes · Montreuil, le 03/12/2027 ; les lignes de la fiche sont celles de la liste N19.1 quand la fiche y est déjà, sinon des quantités fictives ; coût au coût moyen, quatre décimales, TVA déduite moyenne par unité (20 % du coût).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Comptages et casses
+Sortie de transfert
+Sortie de transfert
+Brouillon · créé le 03/12/2027 par H. Perrin
+Sortie de transfert
+Numéro [CHAMP Donné à la validation] Série CAS- de l'établissement, sans trou.
+Nature
+Casse
+Transfert
+Date de l'événement [CHAMP 03/12/2027] Jamais à venir.
+Vers un autre établissement de la société
+[CASE cochee] L'établissement qui reçoit est dans le même territoire que celui-ci Un envoi entre deux territoires est une expédition, hors de ce transfert.
+Lignes
+Produit
+Quantité sortie
+En stock
+Coût moyen
+Valeur HT
+Chargeur USB-C 20 W CHG-USBC20
+− 6 +
+31
+12,8700 €
+77,22 €
+Total au coût moyen : 77,22 €
+Aucune TVA à reverser : un transfert n'en porte pas.
+Bon de transfert
+Référence
+Produit
+Quantité
+Coût moyen
+TVA déduite moyenne
+CHG-USBC20
+Chargeur USB-C 20 W
+6
+12,8700 €
+2,5740 €
+Imprimer le bon de transfert
+Ajouter un produit Enregistrer le brouillon Valider la fiche Supprimer le brouillon

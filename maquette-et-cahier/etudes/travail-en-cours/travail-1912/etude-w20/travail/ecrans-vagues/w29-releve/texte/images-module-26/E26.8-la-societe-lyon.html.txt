@@ -1,0 +1,71 @@
+« La société » de Lyon · Les Halles
+Annotation de maquette · ne se code pas
+Ajout · « La société » de Lyon · Les Halles, vu depuis l'établissement : le type de la société et, à part, le code d'activité de l'établissement avec son libellé, et ses activités cochées s'ajoutent.
+Ajout · « Type de société », « Code d'activité de l'établissement » (code et libellé lus au répertoire Sirene) et « Activités cochées » : inscription-et-verification.md l. 70.
+Données fixes · code d'activité 47.27H · Commerce de détail spécialisé d'autres produits d'épicerie et d'autres produits alimentaires n.c.a. : un code de la NAF 2025 avec son libellé officiel exact, lu dans le fichier de l'INSEE, en vigueur le 01/01/2027 ; la maquette vivante porte 47.29Z (NAF rév. 2) pour cet établissement (demonstration.md l. 37).
+Écran touché · le reste de « La société » (Dénomination, SIREN, forme juridique, type d'activité, immatriculation, N° de TVA, siège, régime de TVA, mois de fin d'exercice) est gardé tel quel (ecrans.md l. 17).
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+Écran touché · Lyon · Les Halles est un établissement de Maison Ferrand (SIREN 007 788 995), une épicerie fine : son code d'activité est celui de Maison Ferrand, 47.27H.
+Q26.9, question ouverte · le cas réel d'un code de la NAF rév. 2 dont le libellé porte le mot que le vocabulaire écarte n'est pas tranché (question ouverte) ; la démonstration prend des codes dont le libellé n'a pas ce mot (demonstration.md l. 37).
+F26.2 · le libellé de code d'activité faussé des images de la partie 3 est sur les pages F26.2.
+P PILIQI Établissement
+Rechercher Ctrl K
+MJ M. Joseph Responsable de l'établissement Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+La société
+Identité et réglages fiscaux
+En lecture seule : seul le propriétaire de la société les change.
+Dénomination
+MAISON FERRAND
+SIREN
+007 788 995
+Forme juridique
+SAS
+Type d'activité
+Épicerie fine et cave
+Immatriculation
+RCS Lyon
+N° de TVA
+FR85007788995
+Siège
+102 cours Lafayette, 69003 Lyon
+Régime de TVA
+Réel normal, déclaration mensuelle (CA3)
+Mois de fin d'exercice
+Décembre
+Type de société
+Entreprise
+Code d'activité de l'établissement
+47.27H · Commerce de détail spécialisé d'autres produits d'épicerie et d'autres produits alimentaires n.c.a.
+Activités cochées
+Revente d'articles

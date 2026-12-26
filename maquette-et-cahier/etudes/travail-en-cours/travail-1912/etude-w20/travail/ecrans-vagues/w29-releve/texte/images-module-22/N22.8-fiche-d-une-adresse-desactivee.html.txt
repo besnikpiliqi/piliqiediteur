@@ -1,0 +1,70 @@
+Fiche d'une adresse désactivée
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.8 · une adresse désactivée après sept essais manqués de suite : « Réactiver » remet les échecs à zéro.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · fiche d'une adresse : domaine, adresse complète, portée, événements, créée par et le, état avec son motif, dernier envoi réussi (api-et-webhooks.md l. 45 ; api-et-webhooks.md l. 51).
+Ajout · journal « Envois » (30 jours) : événement, objet (type et uuid), instant, état « Réussi », « Nouvel essai à HH:MM (essai [n] sur 7) » ou « Abandonné », code de réponse, durée ; jamais la réponse reçue (api-et-webhooks.md l. 50 ; api-et-webhooks.md l. 53).
+Ajout · gestes « Essayer », « Modifier » (événements et description ; l'adresse elle-même ne change pas), « Changer le secret » (api-et-webhooks.md l. 52 ; api-et-webhooks.md l. 49).
+Ajout · « Réactiver » remet les échecs à zéro sans renvoyer les envois abandonnés ; un événement survenu pendant la désactivation ne s'envoie pas (api-et-webhooks.md l. 52 ; api-et-webhooks.md l. 51).
+D5 · adresse en https:// seulement, aucune adresse interne, signature et secret montré une seule fois (api-et-webhooks.md l. 48 ; api-et-webhooks.md l. 49 ; api-et-webhooks.md l. 50).
+Q22.3, recommandation appliquée (a) · le journal des appels et celui des envois se lisent par leur créateur et par le propriétaire ; l'administrateur ne voit que ses jetons et ses adresses (api-et-webhooks.md l. 44).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+stock.example
+Adresse de webhook · SAS Mobile Express
+Retour à la liste
+stock.example
+Désactivée
+Adresse https://stock.example/piliqi
+Portée Vincennes · Château
+Créée par L. Fontaine le 18/09/2027
+Dernier envoi réussi 24/11/2027 à 16:20
+Description Outil de stock
+Événements
+Facture d'achat validée
+Désactivée le 27/11/2027 à 17:18, après 7 essais manqués de suite depuis le 26/11/2027 à 08:40
+Essayer Modifier Changer le secret Réactiver
+Les événements survenus pendant la désactivation ne s'envoient pas. Les envois abandonnés ne se renvoient pas d'eux-mêmes : renvoyez ceux dont vous avez besoin.
+Envois
+Tous
+Réussis
+En attente
+Abandonnés
+Instant
+Événement
+Objet
+État
+Réponse
+Durée
+26/11/2027 08:40
+Facture d'achat validée
+facture d'achat · 5b19d7a2…
+Abandonné
+503
+10 s
+24/11/2027 16:20
+Facture d'achat validée
+facture d'achat · e630c4f8…
+Réussi
+200
+402 ms
+Les 30 derniers jours : jamais la réponse reçue. Le corps envoyé se lit sur un clic.

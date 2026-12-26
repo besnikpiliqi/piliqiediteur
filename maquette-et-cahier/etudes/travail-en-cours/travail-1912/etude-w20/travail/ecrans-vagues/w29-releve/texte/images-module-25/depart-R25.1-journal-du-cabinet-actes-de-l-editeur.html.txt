@@ -1,0 +1,147 @@
+Journal d'audit du cabinet
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Journal d'audit
+Cabinet Exemple · SIREN 009 900 119 · période obligatoire
+Période : du 01/12/2026 au 03/12/2027 Membre : tous Dossier : tous Télécharger la période (CSV)
+Toutes
+Opérations
+Accès
+Vérification
+Toutes origines
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+Date (heure de Paris) Catégorie Qui Quoi Sur quoi
+03/12/2027 09:12
+Accès
+Claire D.
+Rôle de signataire donné
+Paul R. · dossier 0641
+Afficher
+Avant
+Aucun rôle
+Après
+Signataire
+02/12/2027 17:40
+Accès
+Claire D.
+Qualité déclarée
+Sarah V.
+Afficher
+02/12/2027 15:02
+Accès
+Inès B.
+Rappel du secret professionnel lu
+Inès B.
+Afficher
+01/12/2027 10:20
+Accès
+Claire D.
+Membre du cabinet créé
+L. Garnier
+Afficher
+30/11/2027 18:12
+Accès
+SIREN 004 021 184
+Rattachement à un cabinet refusé
+Cabinet Exemple
+Afficher
+30/11/2027 14:30
+Accès
+Un client, par son lien
+Fin du lien à l'initiative du client
+Café Rivoli · SIREN 009 663 345
+Afficher
+30/11/2027 11:05
+Accès
+Claire D.
+Rattachement à un cabinet demandé
+Cabinet Voisin
+Afficher
+29/11/2027 09:31
+Accès
+Claire D.
+Invitation d'un client envoyée
+Boulangerie des Quais · SIREN 004 981 270
+Afficher
+27/11/2027 16:02
+Accès
+SIREN 527 340 913
+Invitation du cabinet refusée
+Cabinet Exemple
+Afficher
+20/11/2027 10:14
+Accès
+Claire D.
+Rattachement à un cabinet demandé
+Cabinet Voisin
+Afficher
+18/11/2027 15:40
+Accès
+Claire D.
+Invitation d'un client envoyée
+Garage Dubois · SIREN 003 506 474
+Afficher
+30/09/2027 17:15
+Accès
+Claire D.
+Membre retiré du cabinet
+R. Blanc
+Afficher
+04/01/2027 11:03
+Accès
+Claire D.
+Rôle de chef de mission donné
+Paul R. · dossier 0427
+Afficher
+15/12/2026 10:02
+Vérification
+L'éditeur, sur l'annuaire de l'Ordre
+Inscription à l'Ordre vérifiée
+Cabinet Exemple · n° 14-0042871
+Afficher
+15/12/2026 09:58
+Vérification
+PILIQI, au répertoire Sirene
+Code d'activité du cabinet contrôlé
+Cabinet Exemple · 69.20Z
+Afficher
+14/12/2026 08:47
+Vérification
+Claire D.
+Société validée
+Cabinet Exemple
+Afficher
+Affichage de 1 à 16 sur 16 résultats · par page : 25

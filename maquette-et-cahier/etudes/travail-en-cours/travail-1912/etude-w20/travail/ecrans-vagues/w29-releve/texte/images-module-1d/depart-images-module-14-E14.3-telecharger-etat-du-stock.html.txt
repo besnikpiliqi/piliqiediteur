@@ -1,0 +1,257 @@
+Télécharger les documents · état du stock
+Annotation de maquette · ne se code pas
+Ajout · Page « Télécharger les documents » de la société (108), lue par son expert-comptable déclaré.
+Changé · l'écran est celui de l'espace de la société, lu par l'expert-comptable déclaré : barre du haut « Jean P. · Expert-comptable déclaré · Cabinet Voisin » et menu de l'expert-comptable (N14.3) ; la page ne change pas.
+Ajout · type « État du stock à une date » avec la date et l'origine (Toutes, Rachat, Dépôt-vente) : le stock se lit sans case, comme côté cabinet (R14.4), sans nom de vendeur ni de déposant (D1).
+Note · la page reste celle de la société ; elle ne propose que les établissements de la déclaration de l'expert-comptable (D2).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Télécharger les documents
+Période et documents
+Du [CHAMP 01/11/2027]
+Au [CHAMP 30/11/2027]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements
+[CASE cochee] Charges (pièces)
+[CASE cochee] État du stock à une date
+À la date du [CHAMP 03/12/2027]
+Origine
+[CHAMP ] Toutes
+[CHAMP ] Rachat
+[CHAMP ] Dépôt-vente
+La valeur du stock à la date choisie, par établissement, sans nom de vendeur ni de déposant.
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissements
+[CASE cochee] Toute la société (charges sans établissement)
+[CASE cochee] Nantes · Talensac (NTE)
+Documents trouvés : 388
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Nantes · Talensac
+ACH-NTE-2027-000082
+01/11/2027
+Accessoires Pro Distribution
+831,61 €
+[CASE]
+Charge
+Pièce manquante
+Nantes · Talensac
+LOY-11
+01/11/2027
+SCI Talensac
+2 520,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007751
+01/11/2027
+Client comptoir
+258,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007752
+01/11/2027
+Client comptoir
+49,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007753
+01/11/2027
+Client comptoir
+397,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007754
+01/11/2027
+Client comptoir
+180,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007755
+01/11/2027
+Client comptoir
+15,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007756
+01/11/2027
+Client comptoir
+218,90 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007757
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007758
+01/11/2027
+Client comptoir
+16,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007759
+01/11/2027
+Client comptoir
+240,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007760
+01/11/2027
+Client comptoir
+2,61 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007761
+01/11/2027
+Client comptoir
+198,90 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007762
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007763
+01/11/2027
+Client comptoir
+287,90 €
+[CASE]
+Clôture du jour
+Nantes · Talensac
+Z-NTE-2027-0256
+01/11/2027
+—
+1 912,41 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007764
+02/11/2027
+Client comptoir
+29,90 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007765
+02/11/2027
+Client comptoir
+636,00 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007766
+02/11/2027
+Client comptoir
+109,60 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007767
+02/11/2027
+Client comptoir
+397,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007768
+02/11/2027
+Client comptoir
+49,80 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007769
+02/11/2027
+Client comptoir
+159,60 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007770
+02/11/2027
+Client comptoir
+109,60 €
+[CASE]
+Vente
+Nantes · Talensac
+TK-NTE-2027-007771
+02/11/2027
+Client comptoir
+397,80 €
+[CASE]
+Clôture du jour
+Nantes · Talensac
+Z-NTE-2027-0257
+02/11/2027
+—
+1 890,10 €
+Page précédente
+Page 1 sur 16
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.

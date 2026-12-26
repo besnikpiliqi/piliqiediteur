@@ -1,0 +1,25 @@
+Votre lien · votre vente
+P PILIQI
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+Propriétaire
+Établissements
+5 Votre vente
+6 Confirmation
+Étape 5 sur 6 Après votre e-mail
+Votre vente
+Votre vente
+Vendez-vous vous-même dans vos établissements ? Vous pourrez le changer plus tard, un établissement après l'autre.
+Cochée, elle vous donne dans cet établissement les autorisations de vente : créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock.
+Vos ventes sont à votre nom, comme celles de tout vendeur, et vous avez une caisse personnelle.
+Vous la décochez quand votre caisse y est fermée. Aucune vente réelle n'est possible avant la validation de la société.
+Je vends moi-même ici
+[CASE cochee] Brasserie du Quai 8 quai des Tonneliers, 33000 Bordeaux Autorisations de vente et caisse personnelle dans cet établissement
+[CASE] Cave du Quai 14 rue des Tonneliers, 33000 Bordeaux
+Votre mot de passe
+[CHAMP ••••••••••]
+Redemandé pour cocher « Je vends moi-même ici ».
+Retour Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

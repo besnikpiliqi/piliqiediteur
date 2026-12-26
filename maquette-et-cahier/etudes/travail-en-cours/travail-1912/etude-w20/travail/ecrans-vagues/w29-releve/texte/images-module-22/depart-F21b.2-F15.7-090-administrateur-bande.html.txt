@@ -1,0 +1,53 @@
+Messages · administrateur
+Annotation de maquette · ne se code pas
+Correction proposée · écran 090 « Messages » vu par l'administrateur de tous les établissements : il lit la conversation sans y écrire.
+F15.7 · Correction proposée · la zone « Écrire un message… » et « Envoyer » sont remplacées par « Seul le propriétaire écrit au cabinet. » (cabinets.md, l. 69).
+D2 · Note · les fils « Paie » ne se montrent pas à ce compte, qui n'a pas l'autorisation « Paie ».
+Retiré · rien d'autre : l'écran d'origine est gardé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Mon cabinet · Cabinet Exemple
+Messages
+Vos échanges avec le cabinet : toute l'équipe affectée à votre dossier les voit.
+Conversation avec le Cabinet Exemple
+SH
+S. Haddad 30/11 à 09:12
+Bonjour Paul, j'ai déposé les tickets de la semaine. Pour le casque audio, je demande au vendeur une facture au nom de la société.
+PR
+Paul R. 30/11 à 10:02
+Merci. Les 6 Z de fin novembre sont arrivés par la caisse : nous les comptabilisons cette semaine, puis nous vous envoyons la TVA de novembre pour accord.
+Seul le propriétaire écrit au cabinet.
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Comptable au quotidien
+ML Marc L. Juriste
+Paie confiée à un prestataire extérieur : le cabinet comptabilise chaque mois le journal de paie reçu.

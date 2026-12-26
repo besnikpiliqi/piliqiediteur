@@ -1,0 +1,100 @@
+Factures d'achat · reçues · cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · NC3 · « Factures d'achat » de Cabinet Exemple · Lyon 2e vue par Claire D., propriétaire : l'onglet « Reçues » seul, avec son nombre à traiter, sans onglet ni bouton de facture d'achat ; trois factures de frais reçues par l'établissement, chacune s'ouvre sur sa fiche (N9.4), où elle s'importe en charge, se refuse ou se conteste. L'aspect est celui de images-module-09/N9.3-factures-recues ; le menu est celui de REF-13, entrée « Factures d'achat » ouverte.
+Règle · ecrans.md l. 99 : « Le menu et la palette d'un établissement qui n'a pas coché « Revente d'articles », celui d'un cabinet d'expertise comptable compris, n'ont ni « Fournisseurs », ni « Avoirs fournisseur », ni « Inventaire d'ouverture », ni « Prix de vente » (voir « Société et établissements », « Prix et TVA des ventes ») ; du groupe « Achats », ils ne gardent que « Factures d'achat », réduite à son onglet « Reçues », sans onglet ni bouton de facture d'achat : ses factures électroniques reçues s'y lisent, s'y refusent, s'y contestent et, celles de frais, s'y importent en charge (voir « Facture électronique et e-reporting », « Écran des factures reçues ») ; ils gardent les écrans de tout établissement, caisse sécurisée, clôtures, « Les caisses » et e-reporting compris (voir « Caisse et clôtures ») (décision de Claude, option recommandée, 14/12/2026). »
+Règle · facture-electronique.md l. 37 : « Écran des factures reçues : elles se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (voir « Import d'une facture reçue ») (décision de l'éditeur du 12/12/2026). »
+Règle · facture-electronique.md l. 43 : « une facture reçue de frais (loyer, énergie, honoraires, sous-traitance…) ou de matières premières, et toute facture reçue par un établissement qui n'a pas coché « Revente d'articles », ne crée jamais de produit ni d'entrée en stock ; celle de frais s'importe en charge (ci-dessous), celle d'un sous-traitant de travaux en autoliquidation en charge autoliquidée (voir « Charges et TVA ») ; celle de matières premières reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5 ; »
+Règle · societe-et-etablissements.md l. 119 : « Un établissement qui n'a pas coché « Revente d'articles » n'a ni produits suivis en stock, ni stock, ni achats de marchandises, ni avoirs fournisseur, ni inventaire d'ouverture, ni barème, ni vente sans stock, ni écran des fournisseurs ; la base refuse ses produits suivis en stock, factures d'achat, avoirs fournisseur et inventaires d'ouverture. »
+Changé · tuile « Importées » : « en charge » seulement, sans brouillon d'achat ni frais d'approche (societe-et-etablissements.md l. 119 ; facture-electronique.md l. 43).
+Données fixes · Cabinet Exemple · Lyon 2e (CAB), sans activité, Claire D. propriétaire (donnees-fixes-des-images.md ; m01.js l. 107). Les trois factures, leurs fournisseurs « (fictif) », leurs numéros, montants et dates de décembre 2027 sont des exemples.
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple · Lyon 2e CABINET EXEMPLE · CAB
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Factures d'achat
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Relances
+Réglages de la caisse
+Données personnelles
+Paiement en ligne
+Factures d'achat
+Télécharger les fichiers
+Reçues 3
+À traiter 3 à importer, refuser ou contester
+Importées 0 en charge
+Refusées ou en litige 0 le fournisseur doit répondre
+Statut
+Tous
+À traiter
+Importées
+Refusées ou en litige
+Fournisseur
+Tous
+SCI Les Quais Exemple (fictif)
+Logiciels Compta Exemple (fictif)
+Énergie Exemple (fictif)
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Fournisseur ↕
+Statut ↕
+Ce qui en est né ↕
+Net à payer ↕
+Reçue le ↕
+Actions
+LQ-2027-12-0042
+SCI Les Quais Exemple (fictif) Loyer de décembre 2027
+À traiter
+—
+1 560,00 €
+01/12/2027
+LC-27-004471
+Logiciels Compta Exemple (fictif) Abonnement du logiciel de facturation
+À traiter
+—
+119,88 €
+03/12/2027
+EE-27-120815
+Énergie Exemple (fictif) Électricité de novembre 2027
+À traiter
+—
+214,80 €
+06/12/2027
+Affichage de 1 à 3 sur 3 résultats Total net à payer : 1 894,68 €
+Par page
+10
+25
+50
+100

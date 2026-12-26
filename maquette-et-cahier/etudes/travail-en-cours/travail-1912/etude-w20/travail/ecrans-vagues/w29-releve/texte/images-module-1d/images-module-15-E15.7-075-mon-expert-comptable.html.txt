@@ -1,0 +1,127 @@
+Bonjour · expert-comptable
+Annotation de maquette · ne se code pas
+Ajout · écran 075 d'une société qui n'a pas de cabinet lié et dont l'expert-comptable est déclaré : le même bloc, nommé « Mon expert-comptable ».
+E15.7 · Ajout · même bloc que « Mon cabinet », mêmes lignes, mêmes comptes : il mène à N15.4 « Mon expert-comptable » (Q15.1, recommandation appliquée (a) ; comptes-et-equipe.md, l. 68).
+Retiré · rien : le reste de l'écran d'origine est gardé, dont la carte « Cabinet comptable ».
+Note · sur cette société de la démonstration le cabinet est aussi lié : la carte « Cabinet comptable » d'origine reste ; une société sans cabinet lié n'a que ce bloc.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Correction proposée · la société a un expert-comptable déclaré, donc pas de cabinet lié : une société n'a qu'un cabinet à la fois, lié ou déclaré (cabinets.md l. 68). Elle s'applique, sauf si vous dites non.
+Retiré · la carte « Cabinet comptable » (« Cabinet comptable : Cabinet Exemple ») ; le bloc « Mon expert-comptable » reste (cabinets.md l. 68 ; QM29, option a).
+Retiré · le groupe « Mon cabinet » du menu : il n'est qu'à une société liée (ecrans.md l. 103 ; donnees-fixes-des-images.md l. 83 ; nouveau-piliqi.md l. 34 ; QM29, option a).
+Note · la note « sur cette société de la démonstration le cabinet est aussi lié : la carte « Cabinet comptable » d'origine reste… » et la ligne « Retiré · rien : le reste de l'écran d'origine est gardé, dont la carte « Cabinet comptable » » ne valent plus : SARL Troc Multimédia n'a pas de cabinet lié dans cet état, la carte est retirée (cabinets.md l. 68 ; donnees-fixes-des-images.md l. 83).
+Changé · colonne « État » : « ouvert », écrit sans pastille (1 ligne) → le même mot dans sa pastille bleue (`fi-badge info`, ou la classe bleue de la page), écrit « Ouvert » avec sa majuscule, comme le mot du tableau des états (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · la carte « Ma démonstration » et son geste « Créer ma démonstration » : la démonstration propre à une société ou à un cabinet n'existe plus, celle de PILIQI est sa maquette publique (demonstration.md l. 17 et l. 18).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+TROC MULTIMEDIA
+JM
+Bonjour J. Masson
+Propriétaire de TROC MULTIMEDIA
+Déconnexion
+À faire
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+CA HT du mois
+3 783,01 €
++4,3 % sur un an
+Achats HT du mois
+2 194,15 €
+-3 % sur un an
+TVA à payer (estimation) · 4e trimestre 2027
+1 310,41 €
+TVA du trimestre 1 910,41 € − crédit reporté 600,00 € = 1 310,41 € à payer.
+collectée 5 298,00 € − déductible 3 387,59 €
+estimation avec les charges à valider : 1 214,41 € à payer
+Restant dû des clients
+811,63 €
+dont 77,74 € en retard
+Période
+12 derniers mois
+Année 2027 (exercice en cours)
+Année 2026 (exercice précédent)
+Établissement
+Tous mes établissements
+Nantes · Talensac
+[CASE] Comparer avec l'année précédente
+Ajouter un graphique
+— Choisir —
+Ventes et achats HT par mois
+Chiffre d'affaires HT par an
+Marge brute HT par mois
+Ventes par taux de TVA
+Particuliers et professionnels
+Encaissements par mode de paiement
+Meilleurs produits
+Meilleurs clients
+Achats par fournisseur
+Factures à encaisser par ancienneté
+Valeur du stock au coût moyen
+Nombre de ventes et panier moyen
+Avoirs émis par mois
+Ventes par jour de la semaine
+Articles et services
+Écart des prix d'achat
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+TVA à payer par mois (estimation)
+Barres
+Lignes
+Aires
+La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.
+Voir les chiffres
+Chiffre d'affaires par établissement
+Barres
+Lignes
+Aires
+Les ventes HT nettes des avoirs de chaque établissement, sur la période.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 03/02/2027.
+SIREN : 006679310
+Mon expert-comptable
+2 demandes de votre expert-comptable vous attendent :
+Question sur une pièce Facture d'achat n° 2027-0931 · Distrimobile France Jean P. · avant le 10/12
+Répondre
+Document Relevé de novembre du compte de la boutique Jean P. · avant le 14/12
+Répondre
+Ouvrir « Mon expert-comptable »
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Nantes · Talensac (NTE)
+00667931000018 · établissement vérifié
+Ouvert
+9
+576,94 €
+2 · 487,80 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (82,70 €)

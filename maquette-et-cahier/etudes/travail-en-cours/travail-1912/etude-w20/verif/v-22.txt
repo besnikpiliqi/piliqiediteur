@@ -1,0 +1,9 @@
+partie 22 · pages construites : 22 (index compris : 23)
+  éléments cliquables contrôlés : 1062 ; décisions : 734 mécaniques, 294 par règle, 33 par élément, 1 à décider
+  marques : a-decider 1, affichage 203, hors 216, lien 37, lien-exemple 12, lien-partie 572, manque 5, sans-effet 16
+  entrées de menu reliées à une autre partie : 572
+  atteignables depuis index.html : 23 / 23
+  atteignables depuis « Commencer » par les seuls liens des pages : 4 / 22
+
+ERREURS (1) :
+   F21b.4-stock-et-occasions-phrase-du-cabinet #29 « Livre de police 1 » : encore à décider

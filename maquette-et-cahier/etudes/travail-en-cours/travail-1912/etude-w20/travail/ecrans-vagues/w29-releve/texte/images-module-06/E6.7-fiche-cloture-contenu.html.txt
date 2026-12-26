@@ -1,0 +1,163 @@
+Clôture
+Annotation de maquette · ne se code pas
+Ajout · E6.7 · La fiche montre ce que la règle y met : les ventes aux particuliers par taux avec leur net, les lignes sur la marge à part, les acomptes, les débours, la taxe de séjour et les dépôts, et les factures aux professionnels pour information, hors du net des particuliers.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Z-MTR-2027-0258
+Clôture Z-MTR-2027-0258
+Télécharger le PDF
+Clôture
+Numéro
+Z-MTR-2027-0258
+Journée clôturée
+02/12/2027
+Clôturée le
+03/12/2027 à 00:00
+Déclenchée par
+Automatique (planifiée à minuit)
+Ventes et avoirs
+Rubrique
+Nombre
+Total HT
+TVA
+Total TTC
+Tickets
+23
+2 214,74 €
+442,97 €
+2 657,71 €
+Factures
+0
+0,00 €
+0,00 €
+0,00 €
+Avoirs
+0
+0,00 €
+0,00 €
+0,00 €
+Total de la journée
+23
+2 214,74 €
+442,97 €
+2 657,71 €
+Contenu de la clôture
+Ventes aux particuliers, par taux
+Nombre
+HT
+TVA
+TTC
+Taux de 20 %
+14
+1 500,00 €
+300,00 €
+1 800,00 €
+Taux de 5,5 %
+2
+36,97 €
+2,03 €
+39,00 €
+Avoirs à 20 %
+1
+− 165,83 €
+− 33,17 €
+− 199,00 €
+Net des particuliers
+17
+1 371,14 €
+268,86 €
+1 640,00 €
+Lignes sur la marge
+Nombre
+Marge
+TVA sur la marge
+TTC
+Occasions (smartphones)
+1
+83,33 €
+16,67 €
+100,00 €
+Acomptes
+Nombre
+TTC
+Acomptes reçus, comptés à leur encaissement
+1
+100,00 €
+Hors vente
+TTC
+Débours
+12,00 €
+Taxe de séjour
+0,00 €
+Dépôts de garantie reçus
+50,00 €
+Pour information
+Nombre
+HT
+TVA
+TTC
+Factures aux professionnels
+2
+500,00 €
+100,00 €
+600,00 €
+Encaissements
+Mode de paiement
+Paiements
+Contre-passations
+Montant encaissé
+Carte bancaire
+15
+0
+1 550,81 €
+Espèces
+3
+0
+264,60 €
+Chèque
+5
+0
+842,30 €
+Total
+2 657,71 €
+Grands totaux
+Cumulés depuis la première vente de l'établissement, jamais remis à zéro : le réel retranche les avoirs, l'absolu les ajoute en valeur absolue.
+Grand total perpétuel réel
+350 062,13 €
+Grand total perpétuel absolu
+354 603,38 €

@@ -1,0 +1,72 @@
+Pièce du demandeur · extrait Kbis · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Pièce du demandeur ouverte dans la page : l'extrait Kbis du demandeur (S. Haddad), lu dans une fenêtre de la page sans téléchargement ; la pièce d'identité et le mandat s'ouvrent de la même façon (administration-de-l-editeur.md l. 48).
+Ajout · pièce chiffrée, jamais téléchargée, effacée 30 jours après la décision ; aucun bouton de téléchargement (administration-de-l-editeur.md l. 48 ; emails-audit-fichiers.md l. 114).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 3
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Récupération de l'accès du propriétaire
+Procédure de l'éditeur · SAS Mobile Express
+Reçue
+Nature Récupération de l'accès du propriétaire
+Société SAS Mobile Express · 3f6abaff-1b2d…
+Demandeur S. Haddad · [adresse masquée]
+Demandée le 29/11/2027
+Déroulement
+1
+Demande reçue 29/11/2027 · à examiner sous dix jours
+2
+Courrier recommandé Au représentant légal, au siège
+3
+Code saisi Dans les 30 jours
+4
+Opposition Sept jours
+5
+Décision Deux opérateurs
+Pièces du demandeur
+Ouvertes dans la page, jamais téléchargées ; effacées 30 jours après la décision.
+Extrait Kbis du 12/11/2027 Moins de trois mois · chiffré
+Ouvrir dans la page
+Pièce d'identité Chiffrée · jamais téléchargée
+Ouvrir dans la page
+Mandat Pas nécessaire : le demandeur est le représentant légal inscrit
+Ouvrir dans la page
+Comparaison au registre national des entreprises
+Représentant légal inscrit S. Haddad
+Représentant légal de l'extrait S. Haddad
+Siège inscrit 112 rue Oberkampf, 75011 Paris
+Siège de l'extrait 112 rue Oberkampf, 75011 Paris
+Les deux concordent.
+Envoyer le courrier Refuser
+Le courrier recommandé part comme celui de la vérification, au représentant légal, au siège inscrit au registre. Refuser demande un motif ; la réponse au demandeur est la même pour tout SIREN.
+Pièce du demandeur · Extrait Kbis du 12/11/2027
+Récupération de l'accès du propriétaire · SAS Mobile Express
+Extrait Kbis Registre du commerce et des sociétés
+Délivré le 12/11/2027 Moins de trois mois
+SAS Mobile Express
+SIREN
+005 569 900
+Forme juridique
+Société par actions simplifiée
+Siège
+112 rue Oberkampf, 75011 Paris
+Représentant légal
+S. Haddad
+Pièce chiffrée, ouverte dans la page et jamais téléchargée ; elle s'efface 30 jours après la décision.
+Fermer

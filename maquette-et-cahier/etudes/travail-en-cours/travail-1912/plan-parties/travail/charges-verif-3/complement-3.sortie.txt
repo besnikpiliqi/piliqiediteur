@@ -1,0 +1,14 @@
+Pager usage is off.
+W5 pièce de charge envoyée par le compte de l expert-comptable déclaré, sans lien (piliqi_app, espace de la société A)
+BEGIN
+SET
+NOTICE:  W5 charge non validée choisie : 14
+NOTICE:  W5 expert-comptable déclaré sans lien, pièce de charge : ACCEPTÉ par la base
+DO
+ROLLBACK
+W6 type de la société créé par le compte de l expert-comptable déclaré, sans lien
+BEGIN
+SET
+NOTICE:  W6 expert-comptable déclaré sans lien, type de la société : ACCEPTÉ par la base
+DO
+ROLLBACK

@@ -1,0 +1,70 @@
+Paie et DSN · établissements employeurs
+Annotation de maquette · ne se code pas
+Modernisé · 222 sur le dossier 0641 Mobile Express, vu par Sarah V. : chaque établissement employeur a sa paie et sa DSN ; le lien n'en ouvre que deux.
+Ajout · l'entrée de l'« À faire » « DSN de [mois] : l'échéance du JJ/MM est passée et aucun dépôt n'est noté. », une fois l'échéance passée sans dépôt noté (D2 ; tableau-de-bord.md l. 50).
+Ajout · une carte par établissement employeur, avec son SIRET : les pièces, les totaux et la DSN du mois se tiennent établissement par établissement (D2 ; missions-du-cabinet.md l. 20).
+Ajout · l'établissement que le client n'ouvre pas au cabinet n'affiche que son état : rien de sa paie ne se lit (D2 ; missions-du-cabinet.md l. 21).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+Données fixes · état illustratif : la maquette actuelle montre la paie de 0641 d'un bloc ; 0641 a 7 salariés dans 3 établissements, SIRET à clé de Luhn valide.
+Calcul · Paris 11e : 7 900,00 − 1 738,00 − 214,00 = 5 948,00 € ; Montreuil : 5 100,00 − 1 122,00 − 98,00 = 3 880,00 €.
+D1 · PILIQI ne calcule aucune paie.
+D2 · la DSN se note ; elle ne part pas de PILIQI.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML
+Lié depuis le 05/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Gestionnaire de paie dépose les pièces de paie et note les DSN
+À faire
+DSN d'octobre : l'échéance du 15/11 est passée et aucun dépôt n'est noté. Mobile Express · Paris 11e À faire
+DSN de novembre à déposer avant le 15/12 Mobile Express · Paris 11e À faire
+Établissements employeurs de Mobile Express
+La paie se dépose et se note établissement par établissement ; le cabinet ne lit que ceux que le client lui ouvre : 2 sur 3.
+Paris 11e · SIRET 005 569 900 00011
+Effectif · brut · net 3 salariés 7 900,00 € · 5 948,00 €
+Cotisations patronales · salariales · PAS 2 370,00 € · 1 738,00 € · 214,00 €
+DSN de novembre total prélevé par les organismes : 4 322,00 € À déposer avant le 15/12/2027
+Noter le dépôt de la DSN Déposer les pièces de paie
+Montreuil · SIRET 005 569 900 00029
+Effectif · brut · net 2 salariés 5 100,00 € · 3 880,00 €
+Cotisations patronales · salariales · PAS 1 530,00 € · 1 122,00 € · 98,00 €
+DSN de novembre total prélevé par les organismes : 2 750,00 € Déposée le 10/12/2027
+Vincennes
+Établissement non ouvert au cabinet par Mobile Express : sa paie ne se lit pas ici. SIRET 005 569 900 00037 .

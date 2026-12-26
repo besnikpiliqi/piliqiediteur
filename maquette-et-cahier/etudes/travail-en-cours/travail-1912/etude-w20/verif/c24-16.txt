@@ -1,0 +1,156 @@
+ERREURS dans decisions.json :
+   elements[120] : le libellé « Arrêter l’état au 30/11 » ne correspond plus à « i » (R16.4-banque-tenue-par-mon-cabinet #58) : relancer inventaire.py et relire
+   elements[123] : le libellé « Ouvrir » ne correspond plus à « Classer » (R16.4-banque-tenue-par-mon-cabinet #62) : relancer inventaire.py et relire
+   elements[468] : le libellé « Affecter » ne correspond plus à « Valider » (R16.4-banque-tenue-par-mon-cabinet #43) : relancer inventaire.py et relire
+   elements[469] : le libellé « Affecter » ne correspond plus à « Valider » (R16.4-banque-tenue-par-mon-cabinet #45) : relancer inventaire.py et relire
+   elements[470] : le libellé « Affecter » ne correspond plus à « Demander au client » (R16.4-banque-tenue-par-mon-cabinet #48) : relancer inventaire.py et relire
+   elements[471] : le libellé « Affecter » ne correspond plus à « Valider » (R16.4-banque-tenue-par-mon-cabinet #51) : relancer inventaire.py et relire
+   elements[472] : le libellé « Affecter » ne correspond plus à « Valider » (R16.4-banque-tenue-par-mon-cabinet #53) : relancer inventaire.py et relire
+   elements[549] : le libellé « Valider » ne correspond plus à « Valider les 4 propositions prêtes » (R16.4-banque-tenue-par-mon-cabinet #42) : relancer inventaire.py et relire
+   elements[550] : le libellé « Valider » ne correspond plus à « Affecter » (R16.4-banque-tenue-par-mon-cabinet #44) : relancer inventaire.py et relire
+   elements[551] : le libellé « Valider » ne correspond plus à « Voir la pièce » (R16.4-banque-tenue-par-mon-cabinet #50) : relancer inventaire.py et relire
+   elements[552] : le libellé « Valider » ne correspond plus à « Affecter » (R16.4-banque-tenue-par-mon-cabinet #52) : relancer inventaire.py et relire
+   elements[573] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-plan-standard-du-cabinet #32) : relancer inventaire.py et relire
+   elements[574] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-plan-standard-du-cabinet #33) : relancer inventaire.py et relire
+   elements[575] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-plan-standard-du-cabinet #35) : relancer inventaire.py et relire
+   elements[576] : le libellé « Fermer » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-designer-compte-plan-standard #37) : relancer inventaire.py et relire
+   elements[577] : le libellé « Annuler » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-designer-compte-plan-standard #38) : relancer inventaire.py et relire
+   elements[578] : le libellé « Désigner ce compte » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-designer-compte-plan-standard #39) : relancer inventaire.py et relire
+   elements[579] : le libellé « Ajouter une subdivision » ne correspond plus à « Plan standard » (N16.7-fenetre-designer-compte-plan-standard #29) : relancer inventaire.py et relire
+   elements[580] : le libellé « Désigner un compte » ne correspond plus à « Lettres de mission » (N16.7-fenetre-designer-compte-plan-standard #34) : relancer inventaire.py et relire
+   elements[581] : le libellé « Ajouter une subdivision » ne correspond plus à « Plan standard » (N16.7-fenetre-designer-compte-plan-standard-apres #29) : relancer inventaire.py et relire
+   elements[582] : le libellé « Désigner un compte » ne correspond plus à « Lettres de mission » (N16.7-fenetre-designer-compte-plan-standard-apres #34) : relancer inventaire.py et relire
+   elements[621] : le libellé « Valider les 4 propositions prêtes » ne correspond plus à « Toutes 34 » (R16.4-banque-tenue-par-mon-cabinet #41) : relancer inventaire.py et relire
+   elements[815] : le libellé « Classer » ne correspond plus à « i » (R16.4-banque-tenue-par-mon-cabinet #60) : relancer inventaire.py et relire
+   elements[883] : le libellé « Fermer » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-ajouter-subdivision-plan-standard #37) : relancer inventaire.py et relire
+   elements[884] : le libellé « Annuler » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-ajouter-subdivision-plan-standard #38) : relancer inventaire.py et relire
+   elements[885] : le libellé « Ajouter la subdivision » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-ajouter-subdivision-plan-standard #39) : relancer inventaire.py et relire
+   elements[886] : le libellé « Ajouter une subdivision » ne correspond plus à « Plan standard » (N16.7-fenetre-ajouter-subdivision-plan-standard #29) : relancer inventaire.py et relire
+   elements[887] : le libellé « Désigner un compte » ne correspond plus à « Lettres de mission » (N16.7-fenetre-ajouter-subdivision-plan-standard #34) : relancer inventaire.py et relire
+   elements[888] : le libellé « Ajouter une subdivision » ne correspond plus à « Plan standard » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #29) : relancer inventaire.py et relire
+   elements[889] : le libellé « Désigner un compte » ne correspond plus à « Lettres de mission » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #34) : relancer inventaire.py et relire
+   elements[892] : le libellé « Enregistrer le modèle » ne correspond plus à « Modèles d’écritures » (N16.7-modele-de-la-plaquette #31) : relancer inventaire.py et relire
+   elements[893] : le libellé « Enregistrer le modèle » ne correspond plus à « Modèles d’écritures » (N16.7-modele-de-la-plaquette-apres #31) : relancer inventaire.py et relire
+   elements[953] : le libellé « Ajouter une subdivision » ne correspond plus à « Modèles d’écritures » (N16.7-plan-standard-du-cabinet #31) : relancer inventaire.py et relire
+   elements[954] : le libellé « Désigner un compte » ne correspond plus à « Désigner un autre compte » (N16.7-plan-standard-du-cabinet #36) : relancer inventaire.py et relire
+   elements[1044] : le libellé « Désigner un autre compte » ne correspond plus à « Lettres de mission » (N16.7-plan-standard-du-cabinet #34) : relancer inventaire.py et relire
+   elements[1050] : le libellé « Désigner un autre compte » ne correspond plus à « Modèle de la plaquette » (N16.7-fenetre-ajouter-subdivision-plan-standard #30) : relancer inventaire.py et relire
+   elements[1051] : le libellé « Désigner un autre compte » ne correspond plus à « Modèles d’écritures » (N16.7-fenetre-ajouter-subdivision-plan-standard #31) : relancer inventaire.py et relire
+   elements[1052] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-fenetre-ajouter-subdivision-plan-standard #32) : relancer inventaire.py et relire
+   elements[1053] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-fenetre-ajouter-subdivision-plan-standard #33) : relancer inventaire.py et relire
+   elements[1054] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-fenetre-ajouter-subdivision-plan-standard #35) : relancer inventaire.py et relire
+   elements[1057] : le libellé « Désigner un autre compte » ne correspond plus à « Modèle de la plaquette » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #30) : relancer inventaire.py et relire
+   elements[1058] : le libellé « Désigner un autre compte » ne correspond plus à « Modèles d’écritures » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #31) : relancer inventaire.py et relire
+   elements[1059] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #32) : relancer inventaire.py et relire
+   elements[1060] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #33) : relancer inventaire.py et relire
+   elements[1061] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #35) : relancer inventaire.py et relire
+   elements[1064] : le libellé « Désigner un autre compte » ne correspond plus à « Modèle de la plaquette » (N16.7-fenetre-designer-compte-plan-standard #30) : relancer inventaire.py et relire
+   elements[1065] : le libellé « Désigner un autre compte » ne correspond plus à « Modèles d’écritures » (N16.7-fenetre-designer-compte-plan-standard #31) : relancer inventaire.py et relire
+   elements[1066] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-fenetre-designer-compte-plan-standard #32) : relancer inventaire.py et relire
+   elements[1067] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-fenetre-designer-compte-plan-standard #33) : relancer inventaire.py et relire
+   elements[1068] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-fenetre-designer-compte-plan-standard #35) : relancer inventaire.py et relire
+   elements[1071] : le libellé « Désigner un autre compte » ne correspond plus à « Modèle de la plaquette » (N16.7-fenetre-designer-compte-plan-standard-apres #30) : relancer inventaire.py et relire
+   elements[1072] : le libellé « Désigner un autre compte » ne correspond plus à « Modèles d’écritures » (N16.7-fenetre-designer-compte-plan-standard-apres #31) : relancer inventaire.py et relire
+   elements[1073] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-fenetre-designer-compte-plan-standard-apres #32) : relancer inventaire.py et relire
+   elements[1074] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-fenetre-designer-compte-plan-standard-apres #33) : relancer inventaire.py et relire
+   elements[1075] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-fenetre-designer-compte-plan-standard-apres #35) : relancer inventaire.py et relire
+partie 16 · pages construites : 118 (index compris : 119)
+  éléments cliquables contrôlés : 4798 ; décisions : 3249 mécaniques, 844 par règle, 1036 par élément, 27 à décider
+  marques : affichage 944, hors 29, lien 984, lien-exemple 204, lien-partie 2628, sans-effet 9
+  entrées de menu reliées à une autre partie : 2793
+  atteignables depuis index.html : 119 / 119
+  atteignables depuis « Commencer » par les seuls liens des pages : 74 / 118
+
+ERREURS (92) :
+   elements[120] : le libellé « Arrêter l’état au 30/11 » ne correspond plus à « i » (R16.4-banque-tenue-par-mon-cabinet #58) : relancer inventaire.py et relire
+   elements[123] : le libellé « Ouvrir » ne correspond plus à « Classer » (R16.4-banque-tenue-par-mon-cabinet #62) : relancer inventaire.py et relire
+   elements[468] : le libellé « Affecter » ne correspond plus à « Valider » (R16.4-banque-tenue-par-mon-cabinet #43) : relancer inventaire.py et relire
+   elements[469] : le libellé « Affecter » ne correspond plus à « Valider » (R16.4-banque-tenue-par-mon-cabinet #45) : relancer inventaire.py et relire
+   elements[470] : le libellé « Affecter » ne correspond plus à « Demander au client » (R16.4-banque-tenue-par-mon-cabinet #48) : relancer inventaire.py et relire
+   elements[471] : le libellé « Affecter » ne correspond plus à « Valider » (R16.4-banque-tenue-par-mon-cabinet #51) : relancer inventaire.py et relire
+   elements[472] : le libellé « Affecter » ne correspond plus à « Valider » (R16.4-banque-tenue-par-mon-cabinet #53) : relancer inventaire.py et relire
+   elements[549] : le libellé « Valider » ne correspond plus à « Valider les 4 propositions prêtes » (R16.4-banque-tenue-par-mon-cabinet #42) : relancer inventaire.py et relire
+   elements[550] : le libellé « Valider » ne correspond plus à « Affecter » (R16.4-banque-tenue-par-mon-cabinet #44) : relancer inventaire.py et relire
+   elements[551] : le libellé « Valider » ne correspond plus à « Voir la pièce » (R16.4-banque-tenue-par-mon-cabinet #50) : relancer inventaire.py et relire
+   elements[552] : le libellé « Valider » ne correspond plus à « Affecter » (R16.4-banque-tenue-par-mon-cabinet #52) : relancer inventaire.py et relire
+   elements[573] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-plan-standard-du-cabinet #32) : relancer inventaire.py et relire
+   elements[574] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-plan-standard-du-cabinet #33) : relancer inventaire.py et relire
+   elements[575] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-plan-standard-du-cabinet #35) : relancer inventaire.py et relire
+   elements[576] : le libellé « Fermer » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-designer-compte-plan-standard #37) : relancer inventaire.py et relire
+   elements[577] : le libellé « Annuler » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-designer-compte-plan-standard #38) : relancer inventaire.py et relire
+   elements[578] : le libellé « Désigner ce compte » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-designer-compte-plan-standard #39) : relancer inventaire.py et relire
+   elements[579] : le libellé « Ajouter une subdivision » ne correspond plus à « Plan standard » (N16.7-fenetre-designer-compte-plan-standard #29) : relancer inventaire.py et relire
+   elements[580] : le libellé « Désigner un compte » ne correspond plus à « Lettres de mission » (N16.7-fenetre-designer-compte-plan-standard #34) : relancer inventaire.py et relire
+   elements[581] : le libellé « Ajouter une subdivision » ne correspond plus à « Plan standard » (N16.7-fenetre-designer-compte-plan-standard-apres #29) : relancer inventaire.py et relire
+   elements[582] : le libellé « Désigner un compte » ne correspond plus à « Lettres de mission » (N16.7-fenetre-designer-compte-plan-standard-apres #34) : relancer inventaire.py et relire
+   elements[621] : le libellé « Valider les 4 propositions prêtes » ne correspond plus à « Toutes 34 » (R16.4-banque-tenue-par-mon-cabinet #41) : relancer inventaire.py et relire
+   elements[815] : le libellé « Classer » ne correspond plus à « i » (R16.4-banque-tenue-par-mon-cabinet #60) : relancer inventaire.py et relire
+   elements[883] : le libellé « Fermer » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-ajouter-subdivision-plan-standard #37) : relancer inventaire.py et relire
+   elements[884] : le libellé « Annuler » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-ajouter-subdivision-plan-standard #38) : relancer inventaire.py et relire
+   elements[885] : le libellé « Ajouter la subdivision » ne correspond plus à « Désigner un autre compte » (N16.7-fenetre-ajouter-subdivision-plan-standard #39) : relancer inventaire.py et relire
+   elements[886] : le libellé « Ajouter une subdivision » ne correspond plus à « Plan standard » (N16.7-fenetre-ajouter-subdivision-plan-standard #29) : relancer inventaire.py et relire
+   elements[887] : le libellé « Désigner un compte » ne correspond plus à « Lettres de mission » (N16.7-fenetre-ajouter-subdivision-plan-standard #34) : relancer inventaire.py et relire
+   elements[888] : le libellé « Ajouter une subdivision » ne correspond plus à « Plan standard » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #29) : relancer inventaire.py et relire
+   elements[889] : le libellé « Désigner un compte » ne correspond plus à « Lettres de mission » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #34) : relancer inventaire.py et relire
+   elements[892] : le libellé « Enregistrer le modèle » ne correspond plus à « Modèles d’écritures » (N16.7-modele-de-la-plaquette #31) : relancer inventaire.py et relire
+   elements[893] : le libellé « Enregistrer le modèle » ne correspond plus à « Modèles d’écritures » (N16.7-modele-de-la-plaquette-apres #31) : relancer inventaire.py et relire
+   elements[953] : le libellé « Ajouter une subdivision » ne correspond plus à « Modèles d’écritures » (N16.7-plan-standard-du-cabinet #31) : relancer inventaire.py et relire
+   elements[954] : le libellé « Désigner un compte » ne correspond plus à « Désigner un autre compte » (N16.7-plan-standard-du-cabinet #36) : relancer inventaire.py et relire
+   elements[1044] : le libellé « Désigner un autre compte » ne correspond plus à « Lettres de mission » (N16.7-plan-standard-du-cabinet #34) : relancer inventaire.py et relire
+   elements[1050] : le libellé « Désigner un autre compte » ne correspond plus à « Modèle de la plaquette » (N16.7-fenetre-ajouter-subdivision-plan-standard #30) : relancer inventaire.py et relire
+   elements[1051] : le libellé « Désigner un autre compte » ne correspond plus à « Modèles d’écritures » (N16.7-fenetre-ajouter-subdivision-plan-standard #31) : relancer inventaire.py et relire
+   elements[1052] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-fenetre-ajouter-subdivision-plan-standard #32) : relancer inventaire.py et relire
+   elements[1053] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-fenetre-ajouter-subdivision-plan-standard #33) : relancer inventaire.py et relire
+   elements[1054] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-fenetre-ajouter-subdivision-plan-standard #35) : relancer inventaire.py et relire
+   elements[1057] : le libellé « Désigner un autre compte » ne correspond plus à « Modèle de la plaquette » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #30) : relancer inventaire.py et relire
+   elements[1058] : le libellé « Désigner un autre compte » ne correspond plus à « Modèles d’écritures » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #31) : relancer inventaire.py et relire
+   elements[1059] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #32) : relancer inventaire.py et relire
+   elements[1060] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #33) : relancer inventaire.py et relire
+   elements[1061] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-fenetre-ajouter-subdivision-plan-standard-apres #35) : relancer inventaire.py et relire
+   elements[1064] : le libellé « Désigner un autre compte » ne correspond plus à « Modèle de la plaquette » (N16.7-fenetre-designer-compte-plan-standard #30) : relancer inventaire.py et relire
+   elements[1065] : le libellé « Désigner un autre compte » ne correspond plus à « Modèles d’écritures » (N16.7-fenetre-designer-compte-plan-standard #31) : relancer inventaire.py et relire
+   elements[1066] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-fenetre-designer-compte-plan-standard #32) : relancer inventaire.py et relire
+   elements[1067] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-fenetre-designer-compte-plan-standard #33) : relancer inventaire.py et relire
+   elements[1068] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-fenetre-designer-compte-plan-standard #35) : relancer inventaire.py et relire
+   elements[1071] : le libellé « Désigner un autre compte » ne correspond plus à « Modèle de la plaquette » (N16.7-fenetre-designer-compte-plan-standard-apres #30) : relancer inventaire.py et relire
+   elements[1072] : le libellé « Désigner un autre compte » ne correspond plus à « Modèles d’écritures » (N16.7-fenetre-designer-compte-plan-standard-apres #31) : relancer inventaire.py et relire
+   elements[1073] : le libellé « Désigner un autre compte » ne correspond plus à « Règles d’affectation » (N16.7-fenetre-designer-compte-plan-standard-apres #32) : relancer inventaire.py et relire
+   elements[1074] : le libellé « Désigner un autre compte » ne correspond plus à « Cycles de révision » (N16.7-fenetre-designer-compte-plan-standard-apres #33) : relancer inventaire.py et relire
+   elements[1075] : le libellé « Désigner un autre compte » ne correspond plus à « Ajouter une subdivision » (N16.7-fenetre-designer-compte-plan-standard-apres #35) : relancer inventaire.py et relire
+   reliure : R16.4-banque-tenue-par-mon-cabinet #39 « À traiter 10 » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.4-banque-tenue-par-mon-cabinet #47 « Voir la pièce » n'est pas un élément « hors » (relancer relier.py)
+   R16.4-banque-tenue-par-mon-cabinet #38 « Règles de ce dossier » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #44 « Affecter » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #46 « Affecter » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #49 « Affecter » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #52 « Affecter » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #54 « Affecter » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #59 « Arrêter l’état au 30/11 » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #64 « Ouvrir » : encore à décider
+   N16.7-plan-standard-du-cabinet #35 « Ajouter une subdivision » : encore à décider
+   N16.7-plan-standard-du-cabinet #40 « Désigner un compte » : encore à décider
+   N16.7-modele-de-la-plaquette #35 « Enregistrer le modèle » : encore à décider
+   N16.7-modele-de-la-plaquette-apres #29 « Plan standard » : encore à décider
+   N16.7-modele-de-la-plaquette-apres #35 « Enregistrer le modèle » : encore à décider
+   N16.7-fenetre-ajouter-subdivision-plan-standard #30 « Modèle de la plaquette » : encore à décider
+   N16.7-fenetre-ajouter-subdivision-plan-standard #35 « Ajouter une subdivision » : encore à décider
+   N16.7-fenetre-ajouter-subdivision-plan-standard #40 « Désigner un compte » : encore à décider
+   N16.7-fenetre-ajouter-subdivision-plan-standard #45 « Ajouter la subdivision » : encore à décider
+   N16.7-fenetre-ajouter-subdivision-plan-standard-apres #30 « Modèle de la plaquette » : encore à décider
+   N16.7-fenetre-ajouter-subdivision-plan-standard-apres #35 « Ajouter une subdivision » : encore à décider
+   N16.7-fenetre-ajouter-subdivision-plan-standard-apres #40 « Désigner un compte » : encore à décider
+   N16.7-fenetre-designer-compte-plan-standard #30 « Modèle de la plaquette » : encore à décider
+   N16.7-fenetre-designer-compte-plan-standard #35 « Ajouter une subdivision » : encore à décider
+   N16.7-fenetre-designer-compte-plan-standard #40 « Désigner un compte » : encore à décider
+   N16.7-fenetre-designer-compte-plan-standard #45 « Désigner ce compte » : encore à décider
+   N16.7-fenetre-designer-compte-plan-standard-apres #30 « Modèle de la plaquette » : encore à décider
+   N16.7-fenetre-designer-compte-plan-standard-apres #35 « Ajouter une subdivision » : encore à décider
+   N16.7-fenetre-designer-compte-plan-standard-apres #40 « Désigner un compte » : encore à décider
+   N16.7-fenetre-ajouter-subdivision-plan-standard : 40 éléments cliquables dans la page construite, 46 attendus
+   N16.7-fenetre-ajouter-subdivision-plan-standard-apres : 37 éléments cliquables dans la page construite, 43 attendus
+   N16.7-fenetre-designer-compte-plan-standard : 40 éléments cliquables dans la page construite, 46 attendus
+   N16.7-fenetre-designer-compte-plan-standard-apres : 37 éléments cliquables dans la page construite, 43 attendus
+   N16.7-modele-de-la-plaquette : 32 éléments cliquables dans la page construite, 36 attendus
+   N16.7-modele-de-la-plaquette-apres : 32 éléments cliquables dans la page construite, 36 attendus
+   N16.7-plan-standard-du-cabinet : 39 éléments cliquables dans la page construite, 43 attendus
+   R16.4-banque-tenue-par-mon-cabinet : 64 éléments cliquables dans la page construite, 65 attendus

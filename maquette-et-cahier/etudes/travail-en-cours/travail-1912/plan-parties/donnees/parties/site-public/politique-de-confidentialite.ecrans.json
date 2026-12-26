@@ -1,0 +1,287 @@
+{
+ "partie": "site-public/politique-de-confidentialite",
+ "ecrans": [
+  {
+   "code": "N10",
+   "galerie": "Politique de confidentialité",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-N10-politique-de-confidentialite.html",
+     "titre": "Politique de confidentialité"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Politique de confidentialité",
+     "Qui est responsable",
+     "Les deux rôles de PILIQI",
+     "Vos données, leurs usages, leurs bases et leurs durées",
+     "D’où viennent les données",
+     "Qui reçoit les données",
+     "Le paiement d’une facture par un lien",
+     "Vos droits",
+     "La sécurité de votre compte",
+     "Ce que PILIQI fait pour votre compte",
+     "Les comptes ouverts par la société",
+     "Dans cette page",
+     "Pages légales"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Données",
+       "Pour quoi",
+       "Base",
+       "Gardées"
+      ],
+      "lignes": 14,
+      "exemple": [
+       "Adresse e-mail et mot de passe du propriétaire (haché)",
+       "Créer le compte, se connecter, recevoir les liens",
+       "Contrat",
+       "Le temps du compte ; après son retrait, l’adresse 5 ans, le "
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aller au contenu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Ce que fait PILIQI",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Pour votre activité",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Facture électronique",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Abonnements",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Cabinets",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Menu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Cabinets d’expertise comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "La politique de confidentialité de Stripe",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Les réglages des témoins de Stripe",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Qui est responsable",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Vos données, leurs usages, leurs bases et leurs durées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Le paiement d’une facture par un lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Vos droits",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "La sécurité de votre compte",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Les comptes ouverts par la société",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Conditions générales",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "« Cookies et traceurs »",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Sécurité et données",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Avec votre comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Commencer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "affiche",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-N10-politique-de-confidentialite.html"
+    }
+   ]
+  }
+ ]
+}

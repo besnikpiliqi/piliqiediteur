@@ -1,0 +1,10 @@
+[
+ {
+  "fichier": ".claude/rules/cabinets-suite.md",
+  "ligne": "nouveau",
+  "avant": "",
+  "apres": "---\npaths:\n  - \"app/**\"\n---\n# Cabinets d'expertise comptable, suite\n\n- Aucun dossier ne se crée à la main : un dossier naît seulement dans la transaction d'un lien (voir « Équipe et dossiers du cabinet » et « Tables de la base, suite » ; voir `cabinets.md`) (décision de Claude, option recommandée).\n",
+  "raison": "décision de Claude, option recommandée",
+  "questions": []
+ }
+]

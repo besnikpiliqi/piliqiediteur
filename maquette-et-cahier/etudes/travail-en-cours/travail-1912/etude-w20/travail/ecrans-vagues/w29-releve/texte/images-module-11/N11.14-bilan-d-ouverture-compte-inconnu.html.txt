@@ -1,0 +1,186 @@
+Bilan d'ouverture
+Annotation de maquette · ne se code pas
+Corrigé le 20/12/2026 · le compte importé 4011002, qui prolonge 4011, se montre « S'ouvrira comme subdivision de 4011 » avec son intitulé importé, et un compte qui ne prolonge aucun compte (9010) garde la liste « Ranger sur » ; la ligne 4011002 passe de 2 143,20 à 1 643,20 pour que les totaux restent égaux ; le liseré « Ajout » du menu part (comptabilite-cloture-banque-et-tresorerie.md l. 60).
+Données fixes · l'intitulé importé « Fournisseurs de reconditionnement », le compte 9010 et sa ligne de 500,00 sont inventés ; ils sont pris sur l'ancienne ligne de 2 143,20, pour que les totaux restent égaux (comptabilite-cloture-banque-et-tresorerie.md l. 60).
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Q11.3 , décision de l'éditeur du 20/12/2026 : le plan de comptes de la société se complète de ses subdivisions : la liste datée des comptes de PILIQI, gardée entière, que complètent les subdivisions de la société, et les comptes auxiliaires des clients et des fournisseurs (comptabilite-cloture-banque-et-tresorerie.md l. 56).
+Nouveau · N11.14 · Deux comptes du fichier ne sont pas au plan : 4011002 prolonge 4011, compte d'au moins trois chiffres, et s'ouvrira à la validation comme subdivision avec son intitulé importé ; 9010 ne prolonge aucun compte, et la ligne propose « Ranger sur », la liste du plan où qui importe choisit ; « Valider » reste fermé tant que ce compte n'est pas rangé (comptabilite-cloture-banque-et-tresorerie.md l. 60).
+Nouveau · N11.14 · page dessinée au 04/01/2027, avant la première écriture validée du premier exercice tenu dans PILIQI : aucune écriture de l'exercice ne se valide avant le bilan d'ouverture.
+D1 · cahier 4, R94 · écritures : une écriture enregistrée n'est jamais modifiée ni supprimée, numérotée sans trou par journal et par exercice ; une écriture saisie naît au brouillard, validée elle ne change plus et se corrige par une extourne ; chaque mois se fige d'un geste ou de lui-même au plus tard le dernier jour du mois qui le suit ; une opération d'un mois figé prend le premier jour du mois ouvert.
+D8 · cahier 4, R101 · bilan d'ouverture : le premier exercice tenu dans PILIQI s'ouvre par un bilan égal au bilan de clôture précédent, importé d'un FEC ou d'une balance, ou saisi ; équilibré ; il donne l'écriture d'à-nouveaux (journal AN ) ; les comptes de tiers gardent leurs auxiliaires.
+Données fixes · FEC 2026 : « Reçu le 04/01/2027 » devient « Reçu le 08/01/2027 », jour de la validation de la société, où S. Haddad choisit la tenue « Tenue dans PILIQI » et importe le FEC ; la mention « page dessinée au 04/01/2027 » de la ligne N11.14 ci-dessus ne vaut plus : la page montre l'état du 08/01/2027 (maquette/demo/fictif/m01.js l. 70 ; maquette/demo/fictif/m01.js l. 220 ; maquette/demo/fictif/m01.js l. 221 ; donnees-fixes-des-images.md l. 111 ; nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Bilan d'ouverture
+Recommencer Valider le bilan d'ouverture
+Le compte 9010 ne prolonge aucun compte du plan : choisissez son compte.
+Fichier
+Contrôlé
+Fichier 005569900FEC20261231.txt
+Reçu le 08/01/2027
+Contrôle du fichier Contrôlé
+Empreinte 3f9a1c07d2b84e55a6c1e90b7d4f8a23c5e61b09d7a4f2e8c3b5a90d1e7f6a42
+Aperçu des comptes
+Un compte à choisir
+Compte
+Libellé
+Auxiliaire
+Débit
+Crédit
+2183
+Matériel de bureau et matériel informatique
+–
+20 500,00
+–
+2184
+Mobilier
+–
+41 500,00
+–
+2154
+Matériel industriel
+–
+18 900,00
+–
+37
+Stocks de marchandises
+–
+142 300,00
+–
+411
+Clients
+Opérateur Mobile Exemple
+2 580,00
+–
+411
+Clients
+SAS Nettoyage Pro Est
+1 412,40
+–
+411
+Clients
+Éco-organisme (bonus réparation)
+967,20
+–
+530
+Caisse
+–
+1 800,00
+–
+44566
+TVA déductible sur autres biens et services
+–
+15 300,00
+–
+512
+Banque
+–
+58 327,81
+–
+28183
+Amortissements du matériel de bureau et du matériel informatique
+–
+–
+16 125,54
+28184
+Amortissements du mobilier
+–
+–
+15 664,16
+2815
+Amortissements des installations techniques, matériel et outillage industriels
+–
+–
+11 266,50
+401
+Fournisseurs
+Distrimobile France
+–
+6 842,00
+401
+Fournisseurs
+Accessoires Pro Distribution
+–
+3 514,80
+4011002 Nouvelle subdivision
+S'ouvrira comme subdivision de 4011 « Fournisseurs – Achats de biens et prestations de services » Intitulé importé : Fournisseurs de reconditionnement
+Reconditionneur Atlantique
+–
+1 643,20
+9010 Hors plan
+Ranger sur
+Choisir un compte
+401 · Fournisseurs
+467 · Divers comptes débiteurs et produits à recevoir
+–
+–
+500,00
+44571120
+TVA collectée, métropole continentale, taux 20 %
+–
+–
+22 140,00
+421
+Personnel, rémunérations dues
+–
+–
+15 200,00
+431
+Sécurité sociale
+–
+–
+11 860,00
+164
+Emprunts auprès des établissements de crédit
+–
+–
+86 400,00
+101
+Capital
+–
+–
+10 000,00
+1068
+Autres réserves
+–
+–
+5 000,00
+120
+Résultat de l'exercice (bénéfice)
+–
+–
+18 000,00
+110
+Report à nouveau (solde créditeur)
+–
+–
+79 431,21
+Totaux
+303 587,41
+303 587,41

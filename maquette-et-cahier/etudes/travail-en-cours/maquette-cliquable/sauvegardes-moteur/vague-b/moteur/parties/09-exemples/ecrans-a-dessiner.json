@@ -1,0 +1,464 @@
+{
+ "partie": "09-exemples",
+ "nombre_ecrans": 14,
+ "nombre_boutons": 31,
+ "ecrans": [
+  {
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "X9.0-factures-recues-exemples",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.1-facture-recue-loyer",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.2-facture-recue-electricite",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.2-facture-recue-electricite-en-litige",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.3-facture-recue-telephone",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.5-facture-recue-gazole",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.6-facture-recue-hotel",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.7-facture-recue-fournitures",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.7-facture-recue-fournitures-doublon",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.7-refuser-doublon",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.9-facture-recue-transport",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.9-achat-rattache-transport",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "X9.10-facture-recue-cadeaux",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    }
+   ]
+  },
+  {
+   "ecran": "« Caisse » de l’établissement de Rennes · Rénovation vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "X9.8-facture-recue-sous-traitance",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 33,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    }
+   ]
+  },
+  {
+   "ecran": "« Nouvelle facture d’achat » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 36,
+     "libelle": "Facture d’achat",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "« Les caisses » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 39,
+     "libelle": "Les caisses",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    },
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 54,
+     "libelle": "Voir",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "« Factures » en brouillon de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 47,
+     "libelle": "Voir",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "Liste des « Devis » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 48,
+     "libelle": "Voir",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    },
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 49,
+     "libelle": "Voir",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "« Produits » en stock bas de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 52,
+     "libelle": "Voir",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    },
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 65,
+     "libelle": "Produits en stock bas",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche du ticket TK-RRN-2027-008192 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 56,
+     "libelle": "TK-RRN-2027-008192",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche du ticket TK-RRN-2027-008191 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 57,
+     "libelle": "TK-RRN-2027-008191",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche du ticket TK-RRN-2027-008190 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 58,
+     "libelle": "TK-RRN-2027-008190",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche du ticket TK-RRN-2027-008189 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 59,
+     "libelle": "TK-RRN-2027-008189",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche du ticket TK-RRN-2027-008188 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 60,
+     "libelle": "TK-RRN-2027-008188",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche du ticket TK-RRN-2027-008187 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 61,
+     "libelle": "TK-RRN-2027-008187",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  },
+  {
+   "ecran": "Fiche « Carte microSD 128 Go » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+     "index": 66,
+     "libelle": "Carte microSD 128 Go",
+     "source": "element",
+     "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "X9.1-facture-recue-loyer",
+   "index": 35,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "cible": "13:E13.2-inviter-votre-expert-comptable",
+   "raison": "W25 : « L’inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour le propriétaire de SARL Troc Multimédia, du même côté que S. Haddad (cabinets.md l. 73)."
+  },
+  {
+   "page": "X9.2-facture-recue-electricite",
+   "index": 35,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.2-facture-recue-electricite-en-litige",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.3-facture-recue-telephone",
+   "index": 35,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.4-facture-recue-honoraires",
+   "index": 34,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.5-facture-recue-gazole",
+   "index": 35,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.6-facture-recue-hotel",
+   "index": 35,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.8-facture-recue-sous-traitance",
+   "index": 37,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 34,
+   "libelle": "Nouvelle facture",
+   "cible": "08:E8.3-facture-chantier-situation",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (créer une facture d’un chantier)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 35,
+   "libelle": "Nouveau devis",
+   "cible": "08:E8.2-devis-chantier",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (créer un devis de chantier)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 46,
+   "libelle": "Voir",
+   "cible": "08:E8.4-fiche-facture-retenue-echue",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (facture en retard)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 50,
+   "libelle": "Voir",
+   "cible": "X9.8-facture-recue-sous-traitance",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (facture d’achat reçue)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 51,
+   "libelle": "Voir",
+   "cible": "X9.8-facture-recue-sous-traitance",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (facture d’achat reçue)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 53,
+   "libelle": "Voir",
+   "cible": "08:E8.4-fiche-avoir-situation",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (fiche d’un avoir)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 55,
+   "libelle": "Toutes les factures",
+   "cible": "08:E8.4-fiche-facture-chantier",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (fiche d’une facture d’un chantier)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 63,
+   "libelle": "FAC-RRN-2027-000391",
+   "cible": "08:E8.4-fiche-facture-chantier",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (fiche d’une facture d’un chantier)"
+  },
+  {
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 64,
+   "libelle": "Voir les factures à encaisser",
+   "cible": "08:E8.4-fiche-facture-retenue-echue",
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (facture avec un montant à encaisser)"
+  },
+  {
+   "page": "X9.9-facture-recue-transport",
+   "index": 35,
+   "libelle": "Importer en charge",
+   "cible": "X9.1-charge-loyer",
+   "raison": "la facture de transport s’importe en charge comme une autre facture de frais : même écran, autre exemple (même compte)"
+  },
+  {
+   "page": "X9.9-facture-recue-transport",
+   "index": 36,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  },
+  {
+   "page": "X9.9-achat-rattache-transport",
+   "index": 32,
+   "libelle": "Factures d’achat",
+   "cible": "X9.0-factures-recues-exemples",
+   "raison": "fil d’Ariane : la liste des factures d’achat (même compte, autre onglet, « Reçues »)"
+  },
+  {
+   "page": "X9.10-facture-recue-cadeaux",
+   "index": 35,
+   "libelle": "Refuser",
+   "cible": "X9.7-refuser-doublon",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)"
+  }
+ ]
+}

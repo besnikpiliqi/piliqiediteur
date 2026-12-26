@@ -1,0 +1,33 @@
+Menu de référence · R. Diallo, vendeur de Montreuil
+Annotation de maquette · ne se code pas
+Nouvel écran · REF-9 · page de référence du menu de R. Diallo, vendeur, dans le panneau de Montreuil · Croix-de-Chavaux : le menu complet de ce compte, pied compris quand l'espace en a un.
+Convention · nouveau-piliqi.md l. 34 : le menu complet de chaque sorte de compte, pied « Règles fiscales … Veille et mises à jour » compris, se dessine sur une page de référence par sorte de compte ; le code donne ce menu à tout écran de ce compte.
+Règle · comptes-et-equipe.md l. 56 : « Pour eux, le rôle n'est qu'un modèle qui précoche des autorisations. »
+Règle · comptes-et-equipe.md l. 60 : « cochée d'office dans le modèle du vendeur, que le propriétaire ou le responsable de l'établissement décoche à son gré »
+Règle · caisse-et-clotures.md l. 83 : « Le menu des relevés de caisse s'appelle « Ma caisse » pour qui tient une caisse sans voir les relevés de toute l'équipe, « Les caisses » pour les autres »
+Règle · isolation-espace-de-la-societe.md l. 50 : « dans le panneau d'un établissement, filtrées par (societe_id, etablissement_id), celles de cet établissement pour le responsable coché et ses seules notes de frais pour un vendeur »
+Règle · ecrans.md l. 96 : « Dans le panneau d'un établissement, « Charges de l'établissement » ne se montre qu'au responsable coché « Charges : ajouter », le propriétaire et l'administrateur voyant ces charges à la page « Charges » de l'espace de la société ; l'entrée du vendeur coché « Charges : déposer mes notes de frais » s'appelle « Mes notes de frais » (voir « Charges et TVA ») (décision de Claude, option recommandée, 14/12/2026). »
+Données fixes · R. Diallo, vendeur de Montreuil, avec le modèle du vendeur et « Avoirs : voir » (m01.js l. 129 ; donnees-fixes-des-images.md) ; menu de modeles/comptes/rdiallo.md.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Mes notes de frais
+Menu de référence · R. Diallo, vendeur de Montreuil
+À quoi sert cette page
+Cette page dessine le menu complet de R. Diallo, vendeur de Montreuil · Croix-de-Chavaux : le modèle du vendeur, avec « Avoirs : voir », et « Mes notes de frais ». Il tient une caisse sans voir les relevés de toute l'équipe : l'entrée s'appelle « Ma caisse ». Le panneau d'un établissement n'a pas de pied « Règles fiscales ».

@@ -1,0 +1,5 @@
+216 éléments ; 0 avec des mots absents des fichiers actuels
+
+=== recouvrement par ligne actuelle (meilleure ligne) < 0.7
+0.50 [factures.md ## 7] - Navigateur (`tests/Browser`) : chaque geste de chaque écran de l'annexe, à 1280 et à 390 pixels, clair et sombre : tuiles, onglets, tris, colonnes, bulles et lignes du formulaire sans requête au serveur
+1

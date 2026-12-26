@@ -1,0 +1,536 @@
+================= S001
+{
+ "id": "S001",
+ "points": [
+  "G1-1"
+ ],
+ "sorte": "contradiction",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    57,
+    61
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "catalogue.md",
+   "lignes": [
+    44
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "hebergement-chantiers-location.md",
+   "lignes": [
+    30,
+    61
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Corse : deux façons de partager une pension ou une demi-pension à prix unique",
+ "option_a": "prix-et-tva.md l. 61 devient :\n      - En Corse, une pension ou une demi-pension à prix unique se partage comme un menu (ligne « Un menu à prix unique » ci-dessus), au prorata des prix TTC à la carte de ses composants gardés sur sa fiche (voir « Clients, produits, fournisseurs ») : l'hébergement à 2,1 % (L. 213-260), les repas à 10 %, chaque part une ligne de son taux ; la taxe de séjour prend le HT de la ligne d'hébergement (voir « Hébergement, chantiers et location ») (formule de 120,00 €, chambre à 90,00 € et repas à 40,00 € à la carte : 83,08 € à 2,1 %, TVA 1,71 €, et 36,92 € à 10 %, TVA 3,36 €).\n\n(texte du rapport : remplacer `prix-et-tva.md` l. 61 par :\n\nEn Corse, une pension ou une demi-pension à prix unique se partage comme un menu (ligne « Un menu à prix unique » ci-dessus), au prorata des prix TTC à la carte de ses composants gardés sur sa fiche (voir « Clients, produits, fournisseurs ») : l'hébergement à 2,1 % (L. 213-260), les repas à 10 %, chaque part une ligne de son taux ; la taxe de séjour prend le HT de la ligne d'hébergement (voir « Hébergement, chantiers et location ») (formule de 120,00 €, chambre à 90,00 € et repas à 40,00 € à la carte : 83,08 € à 2,1 %, TVA 1,71 €, et 36,92 € à 10 %, TVA 3,36 €).)",
+ "disparait": "",
+ "option_b": "garder la clé du quart, et écrire à la fin de l. 57 et de `hebergement-chantiers-location.md` l. 30 : « sauf la pension et la demi-pension de Corse, partagées par la clé du quart (voir « Hébergement ») ».",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 61,
+   "section": "",
+   "ligne_actuelle": "      - En Corse, une pension ou une demi-pension à prix unique se partage entre l'hébergement et la restauration, la restauration valant le quart de son prix hors taxe : sa part à 10 % est arrondi(TTC × 1 100 ÷ 4 163), le reste à 2,1 % ; aucun texte en vigueur ne ventile une pension ; la clé du quart est une décision de Claude (méthode économiquement rationnelle, par analogie avec BOI-TVA-LIQ-30-20-10-20, § 80) (120,00 € : 31,71 € à 10 %, TVA 2,88 €, et 88,29 € à 2,1 %, TVA 1,82 €).",
+   "texte_consolide": "      - En Corse, une pension ou une demi-pension à prix unique se partage comme un menu (ligne « Un menu à prix unique » ci-dessus), au prorata des prix TTC à la carte de ses composants gardés sur sa fiche (voir « Clients, produits, fournisseurs ») : l'hébergement à 2,1 % (L. 213-260), les repas à 10 %, chaque part une ligne de son taux ; la taxe de séjour prend le HT de la ligne d'hébergement (voir « Hébergement, chantiers et location ») (formule de 120,00 €, chambre à 90,00 € et repas à 40,00 € à la carte : 83,08 € à 2,1 %, TVA 1,71 €, et 36,92 € à 10 %, TVA 3,36 €)."
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S002
+{
+ "id": "S002",
+ "points": [
+  "G1-2",
+  "G1-31"
+ ],
+ "sorte": "contradiction",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    57,
+    74,
+    124
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "achats-et-stock.md",
+   "lignes": [
+    104
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "prix-et-tva-des-achats.md",
+   "lignes": [
+    20,
+    21
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Un seul partage au centime d'un prix TTC unique entre plusieurs taux : le cumul dans l'ordre des taux croissants, défini une fois (menu, frais de livraison, remise sur le total).",
+ "option_a": "prix-et-tva.md l. 124 devient :\n    - Frais de livraison ou accessoires vendus avec des biens : au taux de ces biens ; avec des biens de plusieurs taux, leur prix TTC se répartit au prorata du HT des biens de chaque taux, une ligne par taux, par cumul dans l'ordre des taux croissants, chaque cumul arrondi au centime le plus proche (un demi-centime exact au centime supérieur), comme un menu ; seuls, au taux de leur fiche (décision de Claude du 10/12/2026).\n\n(texte du rapport : dans `prix-et-tva.md` l. 124, remplacer « au centime, le dernier centime à la plus grosse part » par :\n\npar cumul dans l'ordre des taux croissants, chaque cumul arrondi au centime le plus proche (un demi-centime exact au centime supérieur), comme un menu)",
+ "disparait": "",
+ "option_b": "garder les deux méthodes et écrire en l. 124 : « chaque part arrondie au centime le plus proche, l'écart avec le prix, positif ou négatif, allant en entier à la part du plus gros HT ».",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 124,
+   "section": "",
+   "ligne_actuelle": "    - Frais de livraison ou accessoires vendus avec des biens : au taux de ces biens ; avec des biens de plusieurs taux, leur prix TTC se répartit au prorata du HT des biens de chaque taux, une ligne par taux, au centime, le dernier centime à la plus grosse part ; seuls, au taux de leur fiche (décision de Claude du 10/12/2026).",
+   "texte_consolide": "    - Frais de livraison ou accessoires vendus avec des biens : au taux de ces biens ; avec des biens de plusieurs taux, leur prix TTC se répartit au prorata du HT des biens de chaque taux, une ligne par taux, par cumul dans l'ordre des taux croissants, chaque cumul arrondi au centime le plus proche (un demi-centime exact au centime supérieur), comme un menu ; seuls, au taux de leur fiche (décision de Claude du 10/12/2026)."
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S004
+{
+ "id": "S004",
+ "points": [
+  "G1-4"
+ ],
+ "sorte": "remplacee",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    29
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "CLAUDE.md",
+   "lignes": [
+    22
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Le prix TTC « arrondi une seule fois » s'arrondit de nouveau (`prix-et-tva.md` l. 22 et l. 29)",
+ "option_a": "- l. 22 : « seul le prix de vente TTC est un prix arrondi, une seule fois, quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit ».\n- l. 29 (décision de Claude du 13/12/2026, plus récente) : après chaque achat validé, « Appliquer le prix du barème » enregistre un nouveau prix arrondi.\n\nLa l. 29 remplace donc en silence le « une seule fois » de la l. 22. Texte consolidé de la l. 22 :\n\nPrix et TVA des ventes : seul le prix de vente TTC est un prix arrondi ; il s'arrondit quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit, puis seulement par « Appliquer le prix du barème » ou la saisie d'un prix sur sa fiche (voir « Arrondi du prix de vente ») ; un prix enregistré sur une ligne de vente ne se recalcule jamais.\n\nDisparaît : l'idée que le prix d'un produit ne s'arrondit qu'une fois dans sa vie.",
+ "disparait": "l'idée que le prix d'un produit ne s'arrondit qu'une fois dans sa vie.",
+ "option_b": "",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 22,
+   "section": "",
+   "ligne_actuelle": "- Prix et TVA des ventes : seul le prix de vente TTC est un prix arrondi, une seule fois, quand la facture d'achat ou l'inventaire d'ouverture enregistre le produit.",
+   "texte_consolide": null
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S005
+{
+ "id": "S005",
+ "points": [
+  "G1-5"
+ ],
+ "sorte": "trou",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    26
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "activites-et-limites.md",
+   "lignes": [
+    21
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Le « bénéfice » du barème n'est défini nulle part (argent)",
+ "option_a": "à la fin de « Arrondi du prix de vente » dans `prix-et-tva.md` :\n\nLe bénéfice du barème est un pourcentage du prix d'achat du barème, saisi dans les paramètres « Prix de vente » de l'établissement, de 0 % à 1 000 % avec deux décimales, 0 % au départ, réglage daté en ajout seul, donnée de l'établissement ; une catégorie de produits peut porter le sien, qui prime ; le prix exact vaut prix d'achat × (1 + bénéfice) × (1 + taux de TVA de la vente), calculé en décimales exactes et jamais arrondi avant la formule.",
+ "disparait": "",
+ "option_b": "un coefficient multiplicateur unique de l'établissement (par exemple 1,80), appliqué au prix d'achat hors taxe.",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "ajouter",
+   "ligne": null,
+   "section": "« Arrondi du prix de vente », à la fin"
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S006
+{
+ "id": "S006",
+ "points": [
+  "G1-6"
+ ],
+ "sorte": "trou",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    26,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54,
+    55
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "catalogue.md",
+   "lignes": [
+    35,
+    43
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Prix et taux du barème d'un produit à deux taux (établissement « Restauration »)",
+ "option_a": "à la fin de « Restauration » dans `prix-et-tva.md` :\n\nUn produit ou un article d'un établissement « Restauration » a un seul prix TTC, le même sur place et à emporter, sa TVA et son HT suivant le taux du mode de chaque vente ; le barème, « Essayer le barème » et le seuil de revente à perte de sa fiche prennent le plus haut de ses deux taux ; à la vente, le seuil prend le taux de la ligne.",
+ "disparait": "",
+ "option_b": "deux prix TTC sur la fiche, un par mode, chacun avec son barème.",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "ajouter",
+   "ligne": null,
+   "section": "« Restauration », à la fin"
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S007
+{
+ "id": "S007",
+ "points": [
+  "G1-7"
+ ],
+ "sorte": "trou",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    74,
+    75
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Remise sur le total : lignes sur la marge, éco-contribution, ordre (argent)",
+ "option_a": "remplacer la fin de `prix-et-tva.md` l. 74, après « le calcul reste ligne par ligne », par :\n\n; elle se répartit sur toutes les lignes de vente, sur la marge et exonérées comprises, jamais sur les débours ni la taxe de séjour ; sur une ligne sur la marge, sa part baisse le TTC, donc la marge ; une remise sur le total dont une part laisserait une ligne sous la somme de son éco-contribution et de sa copie privée est refusée en entier, avec le message de la ligne « Éco-contribution DEEE et copie privée » ; elle ne dépasse jamais le TTC des lignes de vente (décision de Claude, option recommandée, 13/12/2026).",
+ "disparait": "",
+ "option_b": "la remise sur le total ne porte que sur les lignes au régime général ; les lignes sur la marge et celles qui portent une éco-contribution ou une copie privée n'en reçoivent aucune part.",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 74,
+   "section": "",
+   "ligne_actuelle": "    - Remise sur le total, en % ou en €, sous la même autorisation que la remise d'une ligne : elle se répartit sur les lignes de vente au prorata de leur TTC, par cumul, au centime, comme les frais d'approche ; la part de chaque ligne s'ajoute à sa remise, imprimée, et le calcul reste ligne par ligne ; les lignes sur la marge et l'éco-contribution suivent leurs règles (décision de Claude, option recommandée, 13/12/2026).",
+   "texte_consolide": null
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S016
+{
+ "id": "S016",
+ "points": [
+  "G1-17"
+ ],
+ "sorte": "loi",
+ "classe": "loi-fausse",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    42,
+    43,
+    44,
+    46,
+    54,
+    134
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Pain et riz vendus en Guadeloupe, en Martinique et à La Réunion : la règle dit « 0 % », la loi dit « exonérés » (prix-et-tva.md l. 44 et l. 54).",
+ "option_a": "prix-et-tva.md l. 44 devient :\n      - Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 % et 1,05 %.\n\nprix-et-tva.md l. 54 devient :\n        - Guadeloupe, Martinique et La Réunion : 2,1 % pour tout plat, toute boisson sans alcool et tout produit alimentaire, sur place comme à emporter, hors ceux de la ligne suivante, le pain et le riz à emporter exonérés, avec leur motif imprimé (BOFiP, BOI-TVA-GEO-20-20, § 65 ; article du CIBS relu avant le code), 8,5 % pour l'alcool (L. 213-151, L. 213-165) ;",
+ "disparait": "« 0 % » dans la liste des taux des trois DOM et « 0 % pour le pain et le riz à emporter ».",
+ "option_b": "Garder « 0 % » à l'écran pour le pain et le riz, mais toujours lié au motif d'exonération imprimé, la base refusant un taux nul sans motif.",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 44,
+   "section": "",
+   "ligne_actuelle": "      - Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 %, 1,05 % et 0 %.",
+   "texte_consolide": "      - Guadeloupe, Martinique et La Réunion : 8,5 %, 2,1 %, 1,75 % et 1,05 %."
+  },
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 54,
+   "section": "",
+   "ligne_actuelle": "        - Guadeloupe, Martinique et La Réunion : 2,1 % pour tout plat, toute boisson sans alcool et tout produit alimentaire, sur place comme à emporter, hors ceux de la ligne suivante, 0 % pour le pain et le riz à emporter, 8,5 % pour l'alcool (L. 213-151, L. 213-165) ;",
+   "texte_consolide": "        - Guadeloupe, Martinique et La Réunion : 2,1 % pour tout plat, toute boisson sans alcool et tout produit alimentaire, sur place comme à emporter, hors ceux de la ligne suivante, le pain et le riz à emporter exonérés, avec leur motif imprimé (BOFiP, BOI-TVA-GEO-20-20, § 65 ; article du CIBS relu avant le code), 8,5 % pour l'alcool (L. 213-151, L. 213-165) ;"
+  }
+ ],
+ "source_loi": "officielle",
+ "loi_a_relire": "",
+ "gravite": "loi",
+ "note": "Source relue le 19/12/2026 : https://bofip.impots.gouv.fr/doctrine/BOI-TVA-GEO-20-20 (version en vigueur du 02/09/2026), § 65 : « Le pain et le riz sont exonérés de TVA en Guadeloupe, en Martinique et à La Réunion »."
+}
+================= S018
+{
+ "id": "S018",
+ "points": [
+  "G1-18"
+ ],
+ "sorte": "loi",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [],
+ "resume": "Exonération temporaire des produits de première nécessité dans les DOM — manquante (à prévoir)",
+ "option_a": "BOI-TVA-GEO-20-20, version du 02/09/2026, § 67 et § 10 : du 01/03/2025 au 31/12/2027, en Guadeloupe, en Martinique et à La Réunion, certains produits alimentaires, d'hygiène et de soins corporels de première nécessité sont exonérés ; leur liste est à l'art. 50 duodecies de l'annexe IV au CGI (III pour La Réunion, IV pour la Guadeloupe et la Martinique) ; fondement : loi n° 2025-127, art. 45. https://bofip.impots.gouv.fr/doctrine/BOI-TVA-GEO-20-20\n\nAucune règle n'en parle : PILIQI facturerait 2,1 % sur des produits exonérés. Proposition (option a), à la fin de « Taux de TVA » dans `prix-et-tva.md` :\n\nEn Guadeloupe, en Martinique et à La Réunion, du 01/03/2025 au 31/12/2027, les produits de la liste de l'art. 50 duodecies de l'annexe IV au CGI (III pour La Réunion, IV pour la Guadeloupe et la Martinique) sont exonérés (loi n° 2025-127, art. 45) : la fiche du produit porte la case « Produit de première nécessité (liste de l'art. 50 duodecies) », que l'établissement coche ; sa vente prend alors ce motif d'exonération daté, sans TVA, jusqu'au 31/12/2027 inclus, puis le taux de sa fiche ; la liste se relit à chaque arrêté qui la change.",
+ "disparait": "",
+ "option_b": "ne pas gérer l'exonération et l'écrire dans les limites connues (`activites-et-limites.md`), l'établissement concerné ne pouvant alors pas utiliser PILIQI pour ces produits.",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "ajouter",
+   "ligne": null,
+   "section": "« Taux de TVA », à la fin"
+  }
+ ],
+ "source_loi": "officielle",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": "Source relue le 19/12/2026 : https://bofip.impots.gouv.fr/doctrine/BOI-TVA-GEO-20-20 (version du 02/09/2026), § 67 : « Du 1er mars 2025 au 31 décembre 2027, dans les collectivités de La Réunion, de Guadeloupe et de Martinique, » « l'exonération de TVA bénéficie à certains produits alimentaires, d'hygiène et de soins corporels, » « considérés comme de première nécessité »."
+}
+================= S038
+{
+ "id": "S038",
+ "points": [
+  "G1-27"
+ ],
+ "sorte": "texte",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [],
+ "resume": "« Un prix qui deviendrait 0 € » (`prix-et-tva.md` l. 28)",
+ "option_a": "prix-et-tva.md l. 28 devient :\n    - Quand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sous 2,50 € pour le multiple de 5 €, sous 0,50 € pour l'euro), et quand « Arrondir le prix de vente » n'est pas coché, le prix de vente est le prix exact arrondi au centime le plus proche, un demi-centime exact au centime supérieur ; le seuil de revente à perte s'applique ensuite.\n\n(texte du rapport : remplacer l. 28 par :\n\nQuand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sous 2,50 € pour le multiple de 5 €, sous 0,50 € pour l'euro), et quand « Arrondir le prix de vente » n'est pas coché, le prix de vente est le prix exact arrondi au centime le plus proche, un demi-centime exact au centime supérieur ; le seuil de revente à perte s'applique ensuite.)",
+ "disparait": "",
+ "option_b": "au lieu de garder le prix exact, prendre le plus petit prix de la formule au-dessus de 0 € (9 €, 5 € ou 1 €).",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 28,
+   "section": "",
+   "ligne_actuelle": "    - Un prix qui deviendrait 0 € (pour un prix en 9, un prix sous 5 €) reste tel quel.",
+   "texte_consolide": "    - Quand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sous 2,50 € pour le multiple de 5 €, sous 0,50 € pour l'euro), et quand « Arrondir le prix de vente » n'est pas coché, le prix de vente est le prix exact arrondi au centime le plus proche, un demi-centime exact au centime supérieur ; le seuil de revente à perte s'applique ensuite."
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S039
+{
+ "id": "S039",
+ "points": [
+  "G1-28"
+ ],
+ "sorte": "texte",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "achats-et-stock.md",
+   "lignes": [
+    30,
+    55,
+    56
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    29,
+    32
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Quel coût prend le barème ? (`prix-et-tva.md` l. 30 et l. 32)",
+ "option_a": "remplacer le début de l. 30 par :\n\nLe prix d'achat du barème est le coût d'entrée unitaire de la dernière ligne d'achat validée du produit, ou, sans achat validé, le coût saisi à son inventaire d'ouverture, TVA non récupérable comprise, jamais le coût moyen (voir « Achats et stock ») :",
+ "disparait": "",
+ "option_b": "le coût moyen pondéré du produit après le dernier mouvement.",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 30,
+   "section": "le début de la ligne",
+   "ligne_actuelle": "    - Le prix d'achat du barème est le coût d'entrée unitaire du produit, TVA non récupérable comprise (voir « Achats et stock ») : qui ne peut pas déduire la TVA de ses achats vend sans TVA, et rien ne compte deux fois (décision de Claude du 10/12/2026).",
+   "texte_consolide": null
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S040
+{
+ "id": "S040",
+ "points": [
+  "G1-29"
+ ],
+ "sorte": "texte",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [],
+ "resume": "Quel taux de TVA prend le barème en franchise ? (`prix-et-tva.md` l. 26, l. 30 et l. 135)",
+ "option_a": "prix-et-tva.md l. 26 devient :\n    - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + le taux de TVA que porte la vente du produit : 0 % en franchise en base, au remboursement forfaitaire agricole, en activité exonérée et hors des territoires de la TVA, jamais le taux que sa fiche garde caché), jamais sur le prix déjà arrondi au centime ; le milieu monte.\n\n(texte du rapport : dans l. 26, remplacer « fois 1 + TVA » par :\n\nfois 1 + le taux de TVA que porte la vente du produit : 0 % en franchise en base, au remboursement forfaitaire agricole, en activité exonérée et hors des territoires de la TVA, jamais le taux que sa fiche garde caché)",
+ "disparait": "",
+ "option_b": "prendre le taux caché de la fiche, pour qu'un passage à un régime avec TVA ne change pas les prix TTC.",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 26,
+   "section": "",
+   "ligne_actuelle": "    - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + TVA), jamais sur le prix déjà arrondi au centime ; le milieu monte.",
+   "texte_consolide": "    - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + le taux de TVA que porte la vente du produit : 0 % en franchise en base, au remboursement forfaitaire agricole, en activité exonérée et hors des territoires de la TVA, jamais le taux que sa fiche garde caché), jamais sur le prix déjà arrondi au centime ; le milieu monte."
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "argent",
+ "note": ""
+}
+================= S041
+{
+ "id": "S041",
+ "points": [
+  "G1-32"
+ ],
+ "sorte": "texte",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    41
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "« Dans un établissement de la métropole » (`prix-et-tva.md` l. 41)",
+ "option_a": "remplacer le début de l. 41 par :\n\nDans un établissement de la métropole continentale ou de Corse, la vente porte la case « Livraison ou exécution en Corse » : PILIQI la coche d'office quand l'adresse de livraison ou du chantier a un code postal qui commence par 20, et, sans adresse (vente au comptoir), quand l'établissement est en Corse ; l'établissement peut la changer ; pour un bien expédié, l'établissement garde la preuve du transport (voir aussi la ligne sur les biens expédiés depuis la Corse).",
+ "disparait": "",
+ "option_b": "la case seulement dans un établissement de la métropole continentale, un établissement de Corse vendant toujours aux taux de la Corse.",
+ "ou": [
+  {
+   "fichier": "prix-et-tva.md",
+   "mode": "remplacer",
+   "ligne": 41,
+   "section": "le début de la ligne",
+   "ligne_actuelle": "      - Dans un établissement de la métropole, la vente porte la case « Livraison ou exécution en Corse », que PILIQI coche d'office d'après l'établissement et l'adresse de livraison ou du chantier (code postal qui commence par 20) et que l'établissement peut changer ; pour un bien expédié, l'établissement garde la preuve du transport.",
+   "texte_consolide": null
+  }
+ ],
+ "source_loi": "sans-objet",
+ "loi_a_relire": "",
+ "gravite": "autre",
+ "note": ""
+}
+================= S021
+{
+ "id": "S021",
+ "points": [
+  "G1-21"
+ ],
+ "sorte": "loi",
+ "classe": "option-a",
+ "abonnements": false,
+ "fichiers": [
+  {
+   "fichier": "prix-et-tva.md",
+   "lignes": [
+    58
+   ],
+   "verif_lignes": "ok"
+  },
+  {
+   "fichier": "hebergement-chantiers-location.md",
+   "lignes": [
+    39
+   ],
+   "verif_lignes": "ok"
+  }
+ ],
+ "resume": "Hébergement : trois des quatre prestations — juste",
+ "option_a": "`prix-et-tva.md` l. 58 et `hebergement-chantiers-location.md` l. 39. Source : BOI-TVA-CHAMP-10-10-50-20, version du 26/03/2025, § 40, § 60, § 100 et § 110 à 130 (réception même non personnalisée, séjour de plus de trente nuitées) : https://bofip.impots.gouv.fr/doctrine/BOI-TVA-CHAMP-10-10-50-20 . L'article du CIBS qui remplace l'art. 261 D, 4° est en G1-16.",
+ "disparait": "",
+ "option_b": "",
+ "ou": [],
+ "source_loi": "officielle",
+ "loi_a_relire": "",
+ "gravite": "loi",
+ "note": "Juste : rien à changer."
+}

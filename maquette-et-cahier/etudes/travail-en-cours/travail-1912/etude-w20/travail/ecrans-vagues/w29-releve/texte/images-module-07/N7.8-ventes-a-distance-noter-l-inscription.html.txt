@@ -1,0 +1,58 @@
+Ventes à distance dans l'Union · noter l'inscription au guichet unique
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.8 · fenêtre « Noter l'inscription au guichet unique », ouverte par « Noter l'inscription », au propriétaire seul : la date de la demande et la date d'effet, avec le code à 6 chiffres ; la note porte son jeton, s'inscrit au journal d'audit de la société et au journal des événements de chaque établissement de la métropole et de la Corse, et ne s'efface jamais (guichet-unique-oss.md l. 20).
+Ajout · la date d'effet est le premier jour du trimestre civil qui suit la demande, ou le jour de la première vente au guichet quand la demande est faite au plus tard le 10 du mois qui suit cette vente ; toute autre date est refusée par le message de la règle (guichet-unique-oss.md l. 21).
+Ajout · l'inscription vaut renonciation à la qualité de petit vendeur à distance, pour l'année de la demande d'inscription et les deux années civiles suivantes, puis de deux ans en deux ans sauf dénonciation : de sa date d'effet, la vente se taxe au taux du pays du client, même sous le seuil ; une note faite par erreur s'annule, avec son motif, tant qu'aucune ligne n'a été taxée au guichet (guichet-unique-oss.md l. 22 et l. 25).
+Données fixes · vue le 08/01/2027, jour de la validation de SAS Mobile Express et de la case cochée pour 2026 : demande du 08/01/2027, date d'effet le 01/04/2027 ; numéro de TVA FR07005569900 (donnees-fixes-des-images.md l. 111 et l. 142).
+Repris · la page de N7.8-ventes-a-distance-seuil-depasse, avec les changements de W19a-1, sous la fenêtre ; la forme de la fenêtre, de N10.1-noter-une-ca3-tva-due.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Ventes à distance dans l'Union
+Le seuil de 10 000 € HT de vos ventes à distance de biens aux particuliers des autres pays de l'Union, tous établissements réunis.
+Année 2026
+14 000,00 € HT
+0 € 8 000 € 10 000 €
+Toute vente à distance est refusée jusqu'au 31/12/2027, sauf inscription de la société au guichet unique (OSS).
+Année 2027
+0,00 € HT
+0 € 8 000 € 10 000 €
+Aucune vente à distance depuis le 1er janvier.
+Seuil dépassé hors de PILIQI
+[CASE cochee] Le seuil de 10 000 € HT des ventes à distance est dépassé
+Cochée le 08/01/2027 par le propriétaire de la société, pour l'année 2026.
+Guichet unique (OSS)
+Pas inscrite
+La société s'inscrit sur impots.gouv.fr, dans son espace professionnel ; le propriétaire note ensuite ici la date de sa demande et sa date d'effet.
+Inscrite, la société vend à distance au taux du pays du client, même sous le seuil, pour l'année de sa demande d'inscription et les deux suivantes au moins.
+Noter l'inscription
+PILIQI additionne les ventes à distance de la société et ses services électroniques, de télécommunication ou de radiodiffusion à des particuliers de l'Union. Il ne voit pas les ventes faites ailleurs ; au-delà de 10 000 €, la TVA est celle du pays du client, déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.
+Noter l'inscription au guichet unique
+La société s'inscrit sur impots.gouv.fr ; son inscription se note ici, et ne s'efface jamais.
+Société SAS Mobile Express
+Numéro de TVA FR07005569900
+Date de la demande
+[CHAMP 08/01/2027]
+Date d'effet
+01/04/2027, premier jour du trimestre qui suit la demande
+Jour de la première vente au guichet
+Le premier jour du trimestre qui suit votre demande, ou le jour de votre première vente au guichet si vous avez demandé l'inscription au plus tard le 10 du mois suivant.
+Dès le 01/04/2027, toute vente à distance de la société se taxe au taux du pays du client, même sous le seuil, jusqu'au 31/12/2029 au moins.
+Code de votre application d'authentification
+[CHAMP 482 913]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Noter l'inscription

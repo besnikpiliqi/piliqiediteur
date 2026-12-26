@@ -1,0 +1,1086 @@
+{
+ "partie": "25",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 4,
+ "ecrans": [
+  {
+   "ecran": "« À traiter », Commissions : après « Marquer traitée »",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N25.7-a-traiter-commissions",
+     "index": 22,
+     "libelle": "Marquer traitée",
+     "source": "element",
+     "raison": "Vague B : aucune page ne la montre"
+    },
+    {
+     "page": "N25.7-a-traiter-commissions",
+     "index": 23,
+     "libelle": "Marquer traitée",
+     "source": "element",
+     "raison": "Vague B : aucune page ne la montre"
+    },
+    {
+     "page": "N25.7-a-traiter-commissions",
+     "index": 24,
+     "libelle": "Marquer traitée",
+     "source": "element",
+     "raison": "Vague B : aucune page ne la montre"
+    },
+    {
+     "page": "N25.7-a-traiter-commissions",
+     "index": 25,
+     "libelle": "Marquer traitée",
+     "source": "element",
+     "raison": "Vague B : aucune page ne la montre"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "index": 33,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "cible": "E25.9-attestation-version-majeure-et-signataire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N25.9-pdf-attestation-individuelle-editeur-version-maj",
+   "index": 34,
+   "libelle": "Télécharger l’attestation (PDF)",
+   "cible": "E25.9-attestation-version-majeure-et-signataire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N25.3-societes-aucun-resultat",
+   "index": 19,
+   "libelle": "Chercher",
+   "cible": "N25.3-societes-liste",
+   "raison": "recherche de sociétés : la liste des résultats"
+  },
+  {
+   "page": "N25.3-societes-liste",
+   "index": 19,
+   "libelle": "Chercher",
+   "cible": "N25.3-societes-liste",
+   "raison": "recherche de sociétés : la liste des résultats"
+  },
+  {
+   "page": "N25.3-societes-trop-court",
+   "index": 19,
+   "libelle": "Chercher",
+   "cible": "N25.3-societes-liste",
+   "raison": "recherche de sociétés : la liste des résultats"
+  },
+  {
+   "page": "N25.3-societes-vide",
+   "index": 19,
+   "libelle": "Chercher",
+   "cible": "N25.3-societes-liste",
+   "raison": "recherche de sociétés : la liste des résultats"
+  },
+  {
+   "page": "N25.4-fiche-societe-mise-en-demeure",
+   "index": 19,
+   "libelle": "Suspendre maintenant",
+   "cible": "N25.10-suspension-sans-preavis",
+   "raison": "suspendre sans attendre le terme : le formulaire « sans préavis »"
+  },
+  {
+   "page": "N25.4-fiche-societe-mise-en-demeure",
+   "index": 20,
+   "libelle": "Ouvrir un accès",
+   "cible": "N25.11-ouvrir-un-acces-incident",
+   "raison": "ouvrir un accès pour la société : le formulaire « incident » (celui de Mobile Express, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-resiliee",
+   "index": 19,
+   "libelle": "Ouvrir un accès",
+   "cible": "N25.11-ouvrir-un-acces-incident",
+   "raison": "ouvrir un accès pour la société : le formulaire « incident » (celui de Mobile Express, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-revoquee",
+   "index": 19,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-suspendue-editeur",
+   "index": 20,
+   "libelle": "Ouvrir un accès",
+   "cible": "N25.11-ouvrir-un-acces-incident",
+   "raison": "ouvrir un accès pour la société : le formulaire « incident » (celui de Mobile Express, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-suspendue-impaye",
+   "index": 19,
+   "libelle": "Ouvrir un accès",
+   "cible": "N25.11-ouvrir-un-acces-incident",
+   "raison": "ouvrir un accès pour la société : le formulaire « incident » (celui de Mobile Express, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-validee",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-validee-abonnement",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-validee-abonnement",
+   "index": 29,
+   "libelle": "Ouvrir dans « Abonnements »",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "ouvrir l’abonnement de la société dans « Abonnements » : la vue du mois"
+  },
+  {
+   "page": "N25.4-fiche-societe-validee-comptes",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-validee-etablissements",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-validee-ouvertures",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-validee-procedures",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.4-fiche-societe-validee-verification",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.5-fiche-compte-proprietaire",
+   "index": 19,
+   "libelle": "Préparer une récupération",
+   "cible": "N25.9-recuperation-a-decider",
+   "raison": "préparer une récupération pour ce compte : la page de décision d’une récupération"
+  },
+  {
+   "page": "N25.6-modele-brouillon",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.6-modele-refuse-par-un-controle",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 22,
+   "libelle": "Ouvrir",
+   "cible": "N25.7-geste-en-attente",
+   "raison": "ouvrir un geste à approuver : le geste vu par le second opérateur (Opérateur B)"
+  },
+  {
+   "page": "N25.7-a-traiter-gestes-a-approuver",
+   "index": 23,
+   "libelle": "Ouvrir",
+   "cible": "N25.7-geste-en-attente",
+   "raison": "ouvrir un geste à approuver : le geste vu par le second opérateur (Opérateur B)"
+  },
+  {
+   "page": "N25.8-annuler-une-cession",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-annuler-une-cession",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-annuler-une-cession-refus",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-annuler-une-cession-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-changer-la-fin-d-exercice",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-changer-la-fin-d-exercice",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-changer-la-fin-d-exercice-refus",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-changer-la-fin-d-exercice-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-charger-un-referentiel",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-charger-un-referentiel",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-charger-un-referentiel-refus",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-charger-un-referentiel-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-clore-une-inscription",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-clore-une-inscription",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-clore-une-inscription-refus",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-clore-une-inscription-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-controler-le-code-d-activite",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-controler-le-code-d-activite",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-controler-le-code-d-activite-refus",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-controler-le-code-d-activite-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-corriger-le-territoire",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-corriger-le-territoire",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-corriger-le-territoire-refus",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-corriger-le-territoire-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-corriger-un-siren",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-corriger-un-siren",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-corriger-un-siren-refus",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-corriger-un-siren-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-envoyer-un-courrier",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-envoyer-un-courrier-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-examiner-les-pieces",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-examiner-les-pieces-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-examiner-un-siren",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-examiner-un-siren",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-examiner-un-siren-refus",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-examiner-un-siren-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-liberer-le-siret-d-un-etablissement",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-liberer-le-siret-d-un-etablissement",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-liberer-le-siret-d-un-etablissement-refus",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-liberer-le-siret-d-un-etablissement-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-liberer-un-siret-saisi-par-erreur",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-liberer-un-siret-saisi-par-erreur",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-liberer-un-siret-saisi-par-erreur-refus",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-liberer-un-siret-saisi-par-erreur-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-ordre-des-experts-comptables",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-ordre-des-experts-comptables",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-ordre-des-experts-comptables-refus",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-ordre-des-experts-comptables-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-retirer-un-ticket-z-non-signe",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-retirer-un-ticket-z-non-signe",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-retirer-un-ticket-z-non-signe-refus",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.8-retirer-un-ticket-z-non-signe-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-revoquer-une-societe",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-revoquer-une-societe-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-transmettre-une-demande",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-transmettre-une-demande",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.8-transmettre-une-demande-refus",
+   "index": 19,
+   "libelle": "Faire",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "procédure à un opérateur faite : la fiche de la société (le plus proche : SAS Mobile Express)"
+  },
+  {
+   "page": "N25.8-transmettre-une-demande-refus",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.8-liste-des-procedures",
+   "raison": "annuler le formulaire : la liste des procédures"
+  },
+  {
+   "page": "N25.9-recuperation-a-decider",
+   "index": 19,
+   "libelle": "Préparer la décision",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "décision préparée : l’écran « geste vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.9-recuperation-courrier-envoye",
+   "index": 19,
+   "libelle": "Envoyer un nouveau courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "nouveau courrier : le formulaire « Envoyer un nouveau courrier »"
+  },
+  {
+   "page": "N25.9-recuperation-decision-refusee-proprietaire-change",
+   "index": 19,
+   "libelle": "Préparer la décision",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "décision préparée : l’écran « geste vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.9-recuperation-transfert-compte-existant",
+   "index": 19,
+   "libelle": "Préparer la décision",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "décision préparée : l’écran « geste vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.9-recuperation-transfert-compte-nouveau",
+   "index": 19,
+   "libelle": "Préparer la décision",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "décision préparée : l’écran « geste vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.10-suspension-etablissement",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.10-etat-prete-a-suspendre",
+   "raison": "suspension préparée : l’état « prête à suspendre » (celui de SARL Atelier Morel)"
+  },
+  {
+   "page": "N25.10-suspension-etablissement",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.4-fiche-societe-validee-etablissements",
+   "raison": "annuler la suspension d’un établissement : la fiche, onglet Établissements"
+  },
+  {
+   "page": "N25.10-suspension-levee",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.10-etat-levee",
+   "raison": "levée préparée : l’état « levée » de la suspension de SARL Atelier Morel (même société ; l’état « levée préparée » n’est pas dessiné)"
+  },
+  {
+   "page": "N25.10-suspension-levee",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.4-fiche-societe-suspendue-editeur",
+   "raison": "annuler la levée : la fiche de SARL Atelier Morel suspendue par l’éditeur"
+  },
+  {
+   "page": "N25.10-suspension-refus-procedure-en-cours",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.10-etat-prete-a-suspendre",
+   "raison": "suspension préparée : l’état « prête à suspendre » (celui de SARL Atelier Morel)"
+  },
+  {
+   "page": "N25.10-suspension-refus-procedure-en-cours",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "annuler le formulaire de suspension : la fiche de la société"
+  },
+  {
+   "page": "N25.10-suspension-sans-preavis",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.10-etat-prete-a-suspendre",
+   "raison": "suspension préparée : l’état « prête à suspendre » (celui de SARL Atelier Morel)"
+  },
+  {
+   "page": "N25.10-suspension-sans-preavis",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "annuler le formulaire de suspension : la fiche de la société"
+  },
+  {
+   "page": "N25.10-suspension-societe",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.10-etat-prete-a-suspendre",
+   "raison": "suspension préparée : l’état « prête à suspendre » (celui de SARL Atelier Morel)"
+  },
+  {
+   "page": "N25.10-suspension-societe",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.4-fiche-societe-validee",
+   "raison": "annuler le formulaire de suspension : la fiche de la société"
+  },
+  {
+   "page": "N25.11-ouvrir-un-acces-incident",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.11-ouvrir-un-acces-requisition",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.13-journaux-liste",
+   "index": 19,
+   "libelle": "Marquer comme lu",
+   "cible": "N25.13-journaux-tout-lu",
+   "raison": "journal marqué lu : l’écran « tout lu »"
+  },
+  {
+   "page": "N25.13-journaux-liste",
+   "index": 20,
+   "libelle": "Marquer comme lu",
+   "cible": "N25.13-journaux-tout-lu",
+   "raison": "journal marqué lu : l’écran « tout lu »"
+  },
+  {
+   "page": "N25.14-adresses-ip",
+   "index": 19,
+   "libelle": "Retirer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "retirer une adresse IP : un geste à deux, préparé (le plus proche : geste d’une autre procédure)"
+  },
+  {
+   "page": "N25.14-adresses-ip",
+   "index": 20,
+   "libelle": "Retirer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "retirer une adresse IP : un geste à deux, préparé (le plus proche : geste d’une autre procédure)"
+  },
+  {
+   "page": "N25.14-adresses-ip",
+   "index": 21,
+   "libelle": "Retirer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "retirer une adresse IP : un geste à deux, préparé (le plus proche : geste d’une autre procédure)"
+  },
+  {
+   "page": "N25.14-changer-le-role",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.14-changer-le-role",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.14-operateurs-liste",
+   "raison": "annuler le formulaire : la liste des opérateurs"
+  },
+  {
+   "page": "N25.14-desactiver",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.14-desactiver",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.14-operateurs-liste",
+   "raison": "annuler le formulaire : la liste des opérateurs"
+  },
+  {
+   "page": "N25.14-desactiver-dernier-administrateur",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.14-operateurs-liste",
+   "raison": "annuler le formulaire : la liste des opérateurs"
+  },
+  {
+   "page": "N25.14-inviter",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.14-inviter",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.14-operateurs-liste",
+   "raison": "annuler le formulaire : la liste des opérateurs"
+  },
+  {
+   "page": "N25.14-operateurs-liste",
+   "index": 21,
+   "libelle": "Voir",
+   "cible": "N25.14-revue",
+   "raison": "voir le compte de l’Opérateur A : la revue des comptes (le plus proche)"
+  },
+  {
+   "page": "N25.14-revue",
+   "index": 19,
+   "libelle": "Revoir Opérateur C",
+   "cible": "N25.14-operateurs-liste",
+   "raison": "revue faite : retour à la liste des opérateurs (l’état « revu » n’est pas dessiné)"
+  },
+  {
+   "page": "N25.14-trop-de-gestes-graves",
+   "index": 20,
+   "libelle": "Annuler",
+   "cible": "N25.14-operateurs-liste",
+   "raison": "annuler le formulaire : la liste des opérateurs"
+  },
+  {
+   "page": "N25.15-attestations-liste",
+   "index": 21,
+   "libelle": "Redonner une copie",
+   "cible": "N25.15-redonner-une-copie",
+   "raison": "redonner une copie d’attestation (Cayenne) : le formulaire (celui de SARL Atelier Nord)"
+  },
+  {
+   "page": "N25.15-attestations-liste",
+   "index": 22,
+   "libelle": "Redonner une copie",
+   "cible": "N25.15-redonner-une-copie",
+   "raison": "redonner une copie d’attestation (Montreuil) : le formulaire (celui de SARL Atelier Nord)"
+  },
+  {
+   "page": "N25.15-redonner-une-copie",
+   "index": 19,
+   "libelle": "Redonner une copie",
+   "cible": "N25.15-attestations-liste",
+   "raison": "copie redonnée : retour à la liste des attestations"
+  },
+  {
+   "page": "N25.15-signer-le-modele",
+   "index": 19,
+   "libelle": "Signer le modèle",
+   "cible": "N25.15-attestations-liste",
+   "raison": "modèle signé : retour à la liste des attestations (l’état « signé » n’est pas dessiné)"
+  },
+  {
+   "page": "N25.16-avoir-de-piliqi",
+   "index": 20,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.16-virement-recu",
+   "index": 19,
+   "libelle": "Noter le virement",
+   "cible": "N25.16-facture-de-piliqi",
+   "raison": "virement noté : la facture de PILIQI (l’état « payée » n’est pas dessiné)"
+  },
+  {
+   "page": "N25.16-vue-du-mois",
+   "index": 23,
+   "libelle": "Ouvrir",
+   "cible": "N25.16-facture-de-piliqi",
+   "raison": "ligne « -000012 » de Mobile Express : la facture de PILIQI (celle du -000010, même société)"
+  },
+  {
+   "page": "N25.16-vue-du-mois",
+   "index": 24,
+   "libelle": "Ouvrir",
+   "cible": "N25.16-facture-de-piliqi",
+   "raison": "Vague B : facture des commissions, comme les autres lignes"
+  },
+  {
+   "page": "N25.16-vue-du-mois",
+   "index": 26,
+   "libelle": "Ouvrir",
+   "cible": "N25.16-facture-de-piliqi",
+   "raison": "ligne du Cabinet Exemple : la facture de PILIQI (celle de Mobile Express)"
+  },
+  {
+   "page": "N25.16-vue-du-mois",
+   "index": 27,
+   "libelle": "Ouvrir",
+   "cible": "N25.16-facture-de-piliqi",
+   "raison": "ligne de la Maison Ferrand : la facture de PILIQI (celle de Mobile Express)"
+  },
+  {
+   "page": "N25.16-commissions-totaux-du-mois",
+   "index": 18,
+   "libelle": "Factures et avoirs",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "Vague B : onglet « Factures et avoirs »"
+  },
+  {
+   "page": "N25.16-commissions-totaux-du-mois",
+   "index": 20,
+   "libelle": "Voir la liste",
+   "cible": "N25.16-commissions-liste-du-mois",
+   "raison": "Vague B : la liste des commissions du mois"
+  },
+  {
+   "page": "N25.16-commissions-totaux-du-mois",
+   "index": 22,
+   "libelle": "Voir la liste",
+   "cible": "N25.16-commissions-liste-du-mois",
+   "raison": "Vague B : la liste des commissions du mois"
+  },
+  {
+   "page": "N25.16-commissions-liste-du-mois",
+   "index": 18,
+   "libelle": "Factures et avoirs",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "Vague B : onglet « Factures et avoirs »"
+  },
+  {
+   "page": "N25.17-demande-refus",
+   "index": 19,
+   "libelle": "Transmettre",
+   "cible": "N25.17-demandes-liste",
+   "raison": "demande transmise : la liste des demandes transmises"
+  },
+  {
+   "page": "N25.17-demande-transmettre",
+   "index": 19,
+   "libelle": "Transmettre",
+   "cible": "N25.17-demandes-liste",
+   "raison": "demande transmise : la liste des demandes transmises"
+  },
+  {
+   "page": "N25.17-violation-fiche",
+   "index": 19,
+   "libelle": "Noter l’avis à la CNIL",
+   "cible": "N25.17-violation-fiche",
+   "raison": "avis noté : la fiche de la violation (l’état « CNIL prévenue » n’est pas dessiné)"
+  },
+  {
+   "page": "N25.17-violation-fiche",
+   "index": 20,
+   "libelle": "Prévenir les sociétés touchées",
+   "cible": "N25.17-violation-fiche",
+   "raison": "sociétés prévenues : la fiche de la violation (l’état « sociétés prévenues » n’est pas dessiné)"
+  },
+  {
+   "page": "N25.17-violation-noter",
+   "index": 19,
+   "libelle": "Noter la violation",
+   "cible": "N25.17-violation-fiche",
+   "raison": "violation notée : sa fiche (V-2027-002)"
+  },
+  {
+   "page": "N25.17-violations-registre",
+   "index": 23,
+   "libelle": "Ouvrir",
+   "cible": "N25.17-violation-fiche",
+   "raison": "ligne V-2027-001 : la fiche d’une violation (celle de V-2027-002)"
+  },
+  {
+   "page": "N25.17-violations-registre",
+   "index": 24,
+   "libelle": "Ouvrir",
+   "cible": "N25.17-violation-fiche",
+   "raison": "ligne V-2026-004 : la fiche d’une violation (celle de V-2027-002)"
+  },
+  {
+   "page": "N25.19-assistance-pages-lues",
+   "index": 23,
+   "libelle": "Retour",
+   "cible": "N25.19-assistance-en-cours",
+   "raison": "retour à l’accès d’où l’on vient (le plus proche : accès en cours)"
+  },
+  {
+   "page": "N25.20-opposition-en-cours-administrateur",
+   "index": 20,
+   "libelle": "Je m’oppose",
+   "cible": "N25.20-opposition-opposee",
+   "raison": "opposition faite : l’écran « Opposée » (dessiné pour S. Haddad ; le plus proche pour ce cas)"
+  },
+  {
+   "page": "N25.20-opposition-transfert-en-cours",
+   "index": 22,
+   "libelle": "Je m’oppose",
+   "cible": "N25.20-opposition-opposee",
+   "raison": "opposition faite : l’écran « Opposée » (dessiné pour S. Haddad ; le plus proche pour ce cas)"
+  },
+  {
+   "page": "N25.21-fiche-abonnement-sans-formule-propre",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.21-fiche-abonnement-sans-formule-propre",
+   "index": 21,
+   "libelle": "Ouvrir un accès",
+   "cible": "N25.11-ouvrir-un-acces-incident",
+   "raison": "ouvrir un accès pour la société : le formulaire « incident » (celui de Mobile Express, autre société)"
+  },
+  {
+   "page": "N25.21-fiche-abonnement-sans-formule-propre",
+   "index": 29,
+   "libelle": "Ouvrir dans « Abonnements »",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "ouvrir l’abonnement de la société dans « Abonnements » : la vue du mois"
+  },
+  {
+   "page": "N25.21-ecrire-formule-propre",
+   "index": 19,
+   "libelle": "Préparer",
+   "cible": "N25.7-geste-premier-operateur",
+   "raison": "geste à deux préparé : l’écran « vu par l’opérateur qui l’a préparé »"
+  },
+  {
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "index": 17,
+   "libelle": "Refuser",
+   "cible": "N25.7-geste-refuse",
+   "raison": "geste refusé par le second opérateur : l’écran « refusé » (autre geste)"
+  },
+  {
+   "page": "N25.21-fiche-abonnement-formule-propre-en-vigueur",
+   "index": 20,
+   "libelle": "Envoyer un courrier",
+   "cible": "N25.8-envoyer-un-courrier",
+   "raison": "envoyer un nouveau courrier : le formulaire (celui de SARL Atelier Nord, autre société)"
+  },
+  {
+   "page": "N25.21-fiche-abonnement-formule-propre-en-vigueur",
+   "index": 21,
+   "libelle": "Ouvrir un accès",
+   "cible": "N25.11-ouvrir-un-acces-incident",
+   "raison": "ouvrir un accès pour la société : le formulaire « incident » (celui de Mobile Express, autre société)"
+  },
+  {
+   "page": "N25.21-fiche-abonnement-formule-propre-en-vigueur",
+   "index": 29,
+   "libelle": "Ouvrir dans « Abonnements »",
+   "cible": "N25.16-vue-du-mois",
+   "raison": "ouvrir l’abonnement de la société dans « Abonnements » : la vue du mois"
+  },
+  {
+   "page": "N25.21-fiche-abonnement-formule-propre-en-vigueur",
+   "index": 30,
+   "libelle": "Préparer un changement",
+   "cible": "N25.21-ecrire-formule-propre",
+   "raison": "changer la formule propre : le même formulaire (le plus proche)"
+  },
+  {
+   "page": "N25.21-fiche-abonnement-formule-propre-en-vigueur",
+   "index": 31,
+   "libelle": "Préparer le retrait",
+   "cible": "N25.21-ecrire-formule-propre",
+   "raison": "retirer la formule propre : le même formulaire (le plus proche)"
+  }
+ ]
+}

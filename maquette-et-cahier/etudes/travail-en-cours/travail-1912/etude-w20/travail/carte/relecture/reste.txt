@@ -1,0 +1,66 @@
+.claude/rules/abonnements-formules.md:19 [PROP]: tions (décision de l'éditeur) : PILIQI n'a pas de formule ; chaque société « Entreprise » a le fo
+.claude/rules/abonnements.md:15 [PROP]: Abonnements · forfait et fonctions », abonnements-formules.md). Le prestataire d'encaissement de 
+.claude/rules/abonnements.md:59: e paiement » mène à la page du prestataire par un simple lien, sans formulaire ni script du pres
+.claude/rules/abonnements.md:97 [PROP]: Abonnements · forfait et fonctions » (abonnements-formules.md), chaque règle se lisant dans un se
+.claude/rules/cabinet-hors-des-etablissements.md:27: AA) ou en XLSX (montants en vrais nombres, aucune formule), aux mêmes colonnes : code du journal,
+.claude/rules/cabinets.md:15 [PROP]:  « Votre comptable » du client (voir `abonnements-formules.md`), l'expert-comptable de la société
+.claude/rules/cabinets.md:51: étaire les corrige ensuite dans sa société, où il complète ce qui manque encore.
+.claude/rules/cabinets.md:54 [PROP]: rdes de l'ajout d'une fonction (voir `abonnements-formules.md`) ; la demande expire comme toute d
+.claude/rules/cabinets.md:99:  la création d'un établissement et aucun choix de formule ou d'option ne montre une fonction qui 
+.claude/rules/cabinets.md:100:  carte, chèque, virement, prélèvement et, dans la Complète, paiement en ligne ; jamais titres-rest
+.claude/rules/cabinets.md:101: , facture électronique, paiement en ligne dans la Complète, « Équipe de l'établissement », « Régla
+.claude/rules/caisse-et-clotures.md:89:     - Les simples gestes d'écran (recherches, ajouts de 
+.claude/rules/catalogue.md:44: un établissement qui a coché « Hébergement », une formule à prix unique (chambre et petit-déjeune
+.claude/rules/charges-et-tva.md:31:    - Le type : la liste de PILIQI, que la société complète de ses types, par son propriétaire, l'a
+.claude/rules/charges-et-tva.md:40: hoisi, sans pièce ni numéro, que la pièce du mois complète (décision de Claude, option recommandée
+.claude/rules/charges-et-tva.md:91: TVA par mois) : montants en vrais nombres, aucune formule, un texte qui commencerait comme une fo || cune formule, un texte qui commencerait comme une formule précédé d'une apostrophe.
+.claude/rules/comptabilite-cloture-banque-et-tresorerie.md:55: »), gardée entière, que qui tient la comptabilité complète de subdivisions propres à la société ; 
+.claude/rules/comptabilite.md:52: '« À faire » de qui tient la comptabilité, qui la complète des ventes faites hors de PILIQI ; dans
+.claude/rules/comptes-et-equipe.md:20: e), et « Je déclare agir pour cette entreprise », simple déclaration dont la preuve reste le cou
+.claude/rules/declaration-de-tva.md:42: orrection d'une CA3 déposée est une rectificative complète de la même période (toutes ses lignes, 
+.claude/rules/demonstration.md:20:  inscription, sans compte et sans formulaire : un simple lien y mène, depuis les pages publiques
+.claude/rules/developpement.md:22: ifier l'existant : si réécrire donne un code plus simple, on réécrit. Les fonctions, colonnes, t
+.claude/rules/documents-de-vente.md:45:     - Elle exige l'identité légale complète de la société : raison sociale, forme j
+.claude/rules/ecrans.md:17: nt ; ce qu'une règle exige et qui leur manque les complète, à leur aspect, sans jamais en retirer 
+.claude/rules/ecrans.md:56: eur va à la page d'autorisation de Stripe par une simple navigation (lien, ou redirection de Liv
+.claude/rules/emails-audit-fichiers.md:78:  d'une apostrophe un texte qui commence comme une formule (la cellule `=SOMME(A1:A9)` s'écrit `'=
+.claude/rules/emails-audit-fichiers.md:92: e cellule se lit comme du texte, jamais comme une formule : une valeur qui commence par `=`, `+`,
+.claude/rules/emails-audit-fichiers.md:98: ociété les conditions qui dépendent d'elle (copie complète, lisible, aux couleurs fidèles) avant d
+.claude/rules/equipe-du-cabinet.md:67: les professionnelles de l'Ordre, le mandat et son étendue, dont la télétransmission des CA3 par l
+.claude/rules/guichet-unique-oss.md:82: '« À faire » de qui tient la comptabilité, qui la complète ; dans un exercice « Tenue hors de PILI
+.claude/rules/hebergement-chantiers-location.md:30:     - pour une formule à prix unique (chambre et petit-déjeune || nt dont la nuitée est exonérée (ci-dessous, « Une formule à prix unique d'un hébergement »), c'es || ir « Prix et TVA des ventes », « Hébergement ») ; formule de 120,00 € TTC à 10 % (chambre 100,00 
+.claude/rules/hebergement-chantiers-location.md:42:     - Une formule à prix unique d'un hébergement dont la  || a ligne d'hébergement ; sans ce motif déclaré, la formule ne se vend pas, avec le message de la n
+.claude/rules/integrations-et-paiement-en-ligne.md:19: carte. », avec « Accepter » et « Refuser », aussi simples l'un que l'autre, et un lien vers la m
+.claude/rules/integrations-et-paiement-en-ligne.md:24: e code ni le `state` dans l'adresse ; son adresse complète ne s'écrit dans aucun journal, ni dans 
+.claude/rules/livre-de-police-et-occasion.md:34: produite, il est refusé : une pièce oubliée ne se complète pas après coup ; PILIQI ne demande ni n
+.claude/rules/livre-de-police-et-occasion.md:43: le sous la ligne ; seul l'établissement du rachat complète sa ligne.
+.claude/rules/lois-a-relire.md:183: s faute de la société, l'éditeur » ; `abonnements-formules.md`, « Les conditions générales, accep
+.claude/rules/methodes-du-cabinet.md:35: inet n'en crée pas : son programme de travail les complète de diligences écrites (décision de Clau
+.claude/rules/methodes-du-cabinet.md:57:  au code de déontologie et aux normes de l'Ordre, étendue du mandat, durée et renouvellement, con
+.claude/rules/nouveau-piliqi.md:18: - La maquette se complète avant le code : pour chaque partie de P || IQI, une étude de ce qui manque pour qu'elle soit complète, d'après les lois en vigueur et les bes
+.claude/rules/nouveau-piliqi.md:35: e-et-cahier/en-cours/donnees-fixes-des-images.md` complète sans la changer (cases cochées, activit
+.claude/rules/nouveau-piliqi.md:37 [PROP]: eurs prix et la présentation du logiciel, fluide, simple, moderne et convaincante pour les socié
+.claude/rules/organisation-du-travail.md:20: evue indépendante : Opus 5.5, xhigh ; corrections simples : Sonnet 5.5, high ; corrections criti
+.claude/rules/outillage.md:39: ur ni aucune autre version ; la CI passe la suite complète sur PHP 8.5 et PostgreSQL 18, et seulem
+.claude/rules/prix-et-tva.md:25:  ») peut ramener ce prix à un prix rond, selon la formule que l'établissement choisit quand il co
+.claude/rules/prix-et-tva.md:26:     - La formule se calcule sur le prix exact (le prix d
+.claude/rules/prix-et-tva.md:27:     - Ces trois formules restent celles du nouveau PILIQI ; le 
+.claude/rules/prix-et-tva.md:28:     - Quand la formule donnerait 0 € ou moins (prix exact sous
+.claude/rules/prix-et-tva.md:34:  ne donne jamais un prix sous le seuil : quand sa formule y tombe, il prend le cran suivant de la || mule y tombe, il prend le cran suivant de la même formule (l'euro suivant, le multiple de 5 € sui || à ne plus y être ; sans « Arrondir », ou quand la formule donnerait 0 € ou moins (ci-dessus, « Qu || ule donnerait 0 € ou moins (ci-dessus, « Quand la formule donnerait 0 € »), un prix sous le seuil
+.claude/rules/prix-et-tva.md:38: é en décimales exactes et jamais arrondi avant la formule (décision de Claude, option recommandée
+.claude/rules/prix-et-tva.md:63: nt (voir « Hébergement, chantiers et location ») (formule de 120,00 €, chambre à 90,00 € et repas
+.claude/rules/production-comptable-du-cabinet.md:19: tée des comptes de PILIQI, qu'il garde entière et complète de ses subdivisions ; pour chaque compt
+.claude/rules/prorata-et-credit-de-tva.md:49: rtielle », et dit que la société et son comptable complètent le reste hors de PILIQI.
+.claude/rules/tables-de-la-base.md:55: - Une clé simple vers `users` n'est permise que gardée p
+.claude/rules/territoires-et-ventes-hors-de-france.md:84: a société ni le client ; sinon, la preuve reste incomplète et rappelée dans l'« À faire », sans ja
+.claude/rules/territoires-et-ventes-hors-de-france.md:97: euve et de chaque annulation : « À fournir », « Incomplète », « Prouvée » (export et livraison ver
+.claude/rules/tva-exigible-et-regimes.md:49: a répartition : sa part cumulée de k suit la même formule, avec R' et a(k) ; sa TVA cumulée de k 
+.claude/rules/tva-exigible-et-regimes.md:84: excède pas 1 000 000 € revient au trimestriel sur simple demande à son service des impôts : PILI
+.claude/rules/vitesse-et-tables-de-totaux.md:18 [PROP]: r une facture reçue « À attribuer » (`abonnements-formules.md`, « Le compte s'écrit dans la trans
+CLAUDE.md:68 [PROP]: nt à l'année, conditions générales | `abonnements-formules.md` |
+CLAUDE.md:125: eule fois, dans `.claude/rules/` ; la maquette se complète avant le code : étude de ce qui manque 
+.claude/feuille-de-route.md:14: eule fois, dans `.claude/rules/` ; la maquette se complète d'abord, partie par partie (étude de ce
+.claude/feuille-de-route.md:16: t publié et son empreinte, journal d'un tiers, ou simple déclaration) (décision de Claude, optio
+.claude/feuille-de-route.md:26 [PROP]: c la fonction « Paiement par lien » (`abonnements-formules.md`). Les connecteurs d'outils comptab
+.claude/feuille-de-route.md:27 [PROP]: diteur. Règles : `abonnements.md` et `abonnements-formules.md`. Le prestataire d'encaissement de 
+.claude/feuille-de-route.md:30: cran pour chaque rôle (L86, ex-NAV-2 à NAV-5), CI complète, configuration de production (PostgreSQ

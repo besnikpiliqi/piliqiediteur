@@ -1,0 +1,46 @@
+/* ------------------------------------------------------------------ 2. tableaux qui deviennent des fiches */
+.tab13{display:grid;border-radius:16px;background:var(--sf);box-shadow:var(--m1-ombre);overflow:hidden;min-width:0}
+.tab13__tete,.tab13__ligne{display:grid;grid-template-columns:var(--cols);gap:6px 14px;align-items:center;padding:13px 18px;min-width:0}
+.tab13__tete{padding-top:10px;padding-bottom:10px;background:var(--m1-fond-doux);border-bottom:1px solid var(--m1-trait);font:600 12px/16px var(--f-b);color:var(--tx2)}
+.tab13__ligne{border-top:1px solid var(--m1-trait);font-size:13.5px;line-height:19px;color:var(--tx)}
+.tab13__tete+.tab13__ligne{border-top:0}
+.tab13__ligne>*{min-width:0}
+.tab13__ligne--grise{background:var(--m1-fond-doux);color:var(--tx2)}
+.tab13__ligne--ouverte{background:var(--m1-fond-doux)}
+.tab13__nom{display:flex;align-items:center;gap:10px;min-width:0}
+.tab13__nom b{font-weight:650;font-size:14px;display:block}
+.tab13__nom small,.petit13{display:block;font-size:12.5px;line-height:17px;color:var(--tx2);font-weight:400}
+.tab13__droite{display:flex;justify-content:flex-end;align-items:center;gap:8px;flex-wrap:wrap}
+.tab13__detail{grid-column:1 / -1;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:12px 14px;border-radius:12px;background:var(--sf);box-shadow:inset 0 0 0 1px var(--ring)}
+.tab13__detail h4{margin:0 0 4px;font-size:12px;font-weight:600;color:var(--tx2)}
+.tab13__detail p{margin:0;font-size:13.5px;line-height:19px}
+@media (max-width:760px){
+  .tab13__tete{display:none}
+  .tab13__ligne{display:flex;flex-direction:column;align-items:flex-start;gap:7px;padding:14px 16px}
+  .tab13__ligne>[data-l]::before{content:attr(data-l) " : ";color:var(--tx2);font-weight:500}
+  .tab13__ligne>[data-l].tab13__droite::before{content:none}
+  .tab13__droite{justify-content:flex-start}
+  .tab13__detail{grid-template-columns:minmax(0,1fr);width:100%}
+}
+/* ------------------------------------------------------------------ 8. téléphone : pages plus serrées (une image de page ne dépasse pas 8 000 px de haut) */
+@media (max-width:640px){
+  .annotation{padding:12px 14px}
+  .annotation__liste{gap:3px}
+  .annotation__liste li,.annotation__liste{font-size:12px;line-height:16px}
+  .chiffres .chiffre{flex-direction:column;gap:8px;padding:12px 14px}
+  .chiffre__icone{width:32px;height:32px}
+  .liste13>li{padding:7px 0}
+  .liste13__gestes{padding-left:0}
+  .echeance13{padding:8px 0}
+  .fil13>li{padding:8px 0}
+  .tab13__ligne{padding:12px 14px;gap:5px}
+}
+.tab13__nom small .nombre-fixe{display:inline;white-space:nowrap}
+@media (max-width:760px){.tab13__ligne>[data-l="Dossier"]::before,.tab13__ligne>[data-l="Nom"]::before{content:none}}
+.tab13__ligne .pastille{white-space:normal}
+@media (max-width:760px){.tab13__ligne{padding:10px 12px;gap:4px}}
+.mono13{font-variant-numeric:tabular-nums;font-size:12.5px;letter-spacing:.01em;word-break:break-all}
+.plan-chapeau{margin:0;font-size:14.5px;line-height:22px;color:var(--tx)}
+.tab15 .tab13__droite{justify-content:flex-start}
+.plan-extrait .pastille{white-space:normal}
+@media (max-width:760px){.tab15 .tab13__ligne>[data-l="Compte de PILIQI"]::before{content:none}}

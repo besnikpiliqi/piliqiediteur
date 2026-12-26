@@ -1,0 +1,1858 @@
+{
+ "partie": "09-exemples",
+ "commencer": "X9.0-factures-recues-exemples",
+ "regles": [
+  {
+   "cle": "menu|SH*|comptabilité",
+   "decision": "hors",
+   "raison": "écran « Comptabilité » de la société (même compte), partie 11",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "11:E11.6-comptabilite-tenue-dans-piliqi"
+  },
+  {
+   "cle": "menu|SH*|cabinet comptable",
+   "decision": "a_dessiner",
+   "raison": "écran « Cabinet comptable » de la société du propriétaire : aucune page de ce compte (il n’existe que pour d’autres comptes, parties 13 et 17) ; un lien de menu ne change pas de compte",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "ecran": "Cabinet comptable de la société vu par le propriétaire"
+  },
+  {
+   "cle": "menu|SH*|mission et honoraires",
+   "decision": "a_dessiner",
+   "raison": "écran « Mission et honoraires » de la société du propriétaire : aucune page de ce compte (il n’existe que pour d’autres comptes, partie 17) ; un lien de menu ne change pas de compte",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "ecran": "Mission et honoraires de la société vu par le propriétaire"
+  },
+  {
+   "cle": "contenu|nouvelle facture d’achat n|",
+   "decision": "hors",
+   "raison": "écran « Nouvelle facture d’achat » : choix du fournisseur, partie 4",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ],
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur"
+  },
+  {
+   "cle": "contenu|à traiter à importer*",
+   "decision": "affichage",
+   "raison": "filtre de la liste par état : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|importées en charge*",
+   "decision": "affichage",
+   "raison": "filtre de la liste par état : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|refusées ou en litige*",
+   "decision": "affichage",
+   "raison": "filtre de la liste par état : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|numéro ↕|",
+   "decision": "affichage",
+   "raison": "tri d’une colonne : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|fournisseur ↕|",
+   "decision": "affichage",
+   "raison": "tri d’une colonne : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|statut ↕|",
+   "decision": "affichage",
+   "raison": "tri d’une colonne : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|ce qui en est né ↕|",
+   "decision": "affichage",
+   "raison": "tri d’une colonne : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|net à payer ↕|",
+   "decision": "affichage",
+   "raison": "tri d’une colonne : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|reçue le ↕|",
+   "decision": "affichage",
+   "raison": "tri d’une colonne : geste d’affichage, aucun appel au serveur",
+   "pages": [
+    "X9.0-factures-recues-exemples"
+   ]
+  },
+  {
+   "cle": "contenu|factures d’achat|",
+   "decision": "page",
+   "raison": "fil d’Ariane : la liste des factures d’achat, onglet « Reçues » (même compte)",
+   "pages": [
+    "X9.1-facture-recue-loyer",
+    "X9.2-facture-recue-electricite",
+    "X9.2-facture-recue-electricite-en-litige",
+    "X9.3-facture-recue-telephone",
+    "X9.4-facture-recue-honoraires",
+    "X9.5-facture-recue-gazole",
+    "X9.6-facture-recue-hotel",
+    "X9.7-facture-recue-fournitures",
+    "X9.7-facture-recue-fournitures-doublon",
+    "X9.8-facture-recue-sous-traitance",
+    "X9.9-facture-recue-transport",
+    "X9.10-facture-recue-cadeaux",
+    "X9.7-refuser-doublon"
+   ],
+   "cible": "X9.0-factures-recues-exemples"
+  },
+  {
+   "cle": "contenu|reçues|",
+   "decision": "page",
+   "raison": "fil d’Ariane ou onglet « Reçues » : la liste des factures reçues (même compte)",
+   "pages": [
+    "X9.1-facture-recue-loyer",
+    "X9.2-facture-recue-electricite",
+    "X9.2-facture-recue-electricite-en-litige",
+    "X9.3-facture-recue-telephone",
+    "X9.4-facture-recue-honoraires",
+    "X9.5-facture-recue-gazole",
+    "X9.6-facture-recue-hotel",
+    "X9.7-facture-recue-fournitures",
+    "X9.7-facture-recue-fournitures-doublon",
+    "X9.8-facture-recue-sous-traitance",
+    "X9.9-facture-recue-transport",
+    "X9.10-facture-recue-cadeaux",
+    "X9.7-refuser-doublon"
+   ],
+   "cible": "X9.0-factures-recues-exemples"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.1-facture-recue-loyer"
+   ],
+   "cible": "X9.1-charge-loyer"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.2-facture-recue-electricite"
+   ],
+   "cible": "X9.2-charge-electricite"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.3-facture-recue-telephone"
+   ],
+   "cible": "X9.3-charge-telephone"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.4-facture-recue-honoraires"
+   ],
+   "cible": "X9.4-charge-honoraires"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.5-facture-recue-gazole"
+   ],
+   "cible": "X9.5-charge-gazole"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.6-facture-recue-hotel"
+   ],
+   "cible": "X9.6-charge-hotel"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.7-facture-recue-fournitures"
+   ],
+   "cible": "X9.7-charge-fournitures"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.8-facture-recue-sous-traitance"
+   ],
+   "cible": "X9.8-charge-sous-traitance"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge « À valider » née de cette facture (même compte)",
+   "pages": [
+    "X9.10-facture-recue-cadeaux"
+   ],
+   "cible": "X9.10-charge-cadeaux"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la charge née de cette facture (même compte) : la fenêtre « Refuser » est ouverte sur la fiche de la première réception",
+   "pages": [
+    "X9.7-refuser-doublon"
+   ],
+   "cible": "X9.7-charge-fournitures"
+  },
+  {
+   "cle": "contenu|importer en charge|",
+   "decision": "page",
+   "raison": "la facture de transport s’importe en charge comme une autre facture de frais : même écran, autre exemple (même compte)",
+   "pages": [
+    "X9.9-facture-recue-transport"
+   ],
+   "cible": "X9.1-charge-loyer",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|refuser|",
+   "decision": "page",
+   "raison": "fenêtre « Refuser » avec son motif (même compte)",
+   "pages": [
+    "X9.7-facture-recue-fournitures",
+    "X9.7-refuser-doublon"
+   ],
+   "cible": "X9.7-refuser-doublon"
+  },
+  {
+   "cle": "contenu|refuser|",
+   "decision": "page",
+   "raison": "même fenêtre « Refuser », avec les données d’une autre facture (même compte)",
+   "pages": [
+    "X9.1-facture-recue-loyer",
+    "X9.2-facture-recue-electricite",
+    "X9.2-facture-recue-electricite-en-litige",
+    "X9.3-facture-recue-telephone",
+    "X9.4-facture-recue-honoraires",
+    "X9.5-facture-recue-gazole",
+    "X9.6-facture-recue-hotel",
+    "X9.7-facture-recue-fournitures",
+    "X9.7-facture-recue-fournitures-doublon",
+    "X9.8-facture-recue-sous-traitance",
+    "X9.9-facture-recue-transport",
+    "X9.10-facture-recue-cadeaux",
+    "X9.7-refuser-doublon"
+   ],
+   "cible": "X9.7-refuser-doublon",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|contester|",
+   "decision": "hors",
+   "raison": "fenêtre « Contester la facture » d’une facture reçue, partie 9 (même compte, même écran)",
+   "pages": [
+    "X9.1-facture-recue-loyer",
+    "X9.2-facture-recue-electricite",
+    "X9.2-facture-recue-electricite-en-litige",
+    "X9.3-facture-recue-telephone",
+    "X9.4-facture-recue-honoraires",
+    "X9.5-facture-recue-gazole",
+    "X9.6-facture-recue-hotel",
+    "X9.7-facture-recue-fournitures",
+    "X9.7-facture-recue-fournitures-doublon",
+    "X9.8-facture-recue-sous-traitance",
+    "X9.9-facture-recue-transport",
+    "X9.10-facture-recue-cadeaux",
+    "X9.7-refuser-doublon"
+   ],
+   "cible_hors": "09:N9.4-contester-la-facture"
+  },
+  {
+   "cle": "contenu|télécharger|",
+   "decision": "hors",
+   "raison": "téléchargement du PDF de la facture reçue : l’écran du PDF, partie 12",
+   "pages": [
+    "X9.1-facture-recue-loyer",
+    "X9.2-facture-recue-electricite",
+    "X9.2-facture-recue-electricite-en-litige",
+    "X9.3-facture-recue-telephone",
+    "X9.4-facture-recue-honoraires",
+    "X9.5-facture-recue-gazole",
+    "X9.6-facture-recue-hotel",
+    "X9.7-facture-recue-fournitures",
+    "X9.7-facture-recue-fournitures-doublon",
+    "X9.8-facture-recue-sous-traitance",
+    "X9.9-facture-recue-transport",
+    "X9.10-facture-recue-cadeaux",
+    "X9.7-refuser-doublon"
+   ],
+   "cible_hors": "12:F12.9-facture-pdf"
+  },
+  {
+   "cle": "contenu|rattacher à une facture d’achat|",
+   "decision": "page",
+   "raison": "la facture d’achat avec les frais d’approche rattachés (même compte)",
+   "pages": [
+    "X9.9-facture-recue-transport"
+   ],
+   "cible": "X9.9-achat-rattache-transport"
+  },
+  {
+   "cle": "contenu|charge à valider · fournitures · imprimerie rapide · ir--|",
+   "decision": "page",
+   "raison": "la charge née de la facture (même compte)",
+   "pages": [
+    "X9.7-facture-recue-fournitures"
+   ],
+   "cible": "X9.7-charge-fournitures"
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "decision": "page",
+   "raison": "fermer la fenêtre « Refuser » : la fiche dessous",
+   "pages": [
+    "X9.7-refuser-doublon"
+   ],
+   "cible": "X9.7-facture-recue-fournitures"
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "decision": "page",
+   "raison": "annuler la fenêtre « Refuser » : la fiche dessous",
+   "pages": [
+    "X9.7-refuser-doublon"
+   ],
+   "cible": "X9.7-facture-recue-fournitures"
+  },
+  {
+   "cle": "fenetre|refuser la facture|",
+   "decision": "page",
+   "raison": "refus confirmé : la copie en doublon, refusée (même compte)",
+   "pages": [
+    "X9.7-refuser-doublon"
+   ],
+   "cible": "X9.7-facture-recue-fournitures-doublon"
+  },
+  {
+   "cle": "contenu|factures d’achat|go",
+   "decision": "page",
+   "raison": "fil d’Ariane : la liste des factures d’achat (même compte, autre onglet, « Reçues »)",
+   "pages": [
+    "X9.9-achat-rattache-transport"
+   ],
+   "cible": "X9.0-factures-recues-exemples",
+   "au_plus_proche": true
+  },
+  {
+   "cle": "contenu|créer un avoir fournisseur|avfnew",
+   "decision": "hors",
+   "raison": "fenêtre « Nouvel avoir fournisseur » : choisir la facture, partie 5",
+   "pages": [
+    "X9.9-achat-rattache-transport"
+   ],
+   "cible_hors": "05:N5.3-avoir-recherche"
+  },
+  {
+   "cle": "contenu|retourner ce produit|avfnew",
+   "decision": "hors",
+   "raison": "fenêtre « Nouvel avoir fournisseur » avec retour du produit, partie 5",
+   "pages": [
+    "X9.9-achat-rattache-transport"
+   ],
+   "cible_hors": "05:N5.3-avoir-avec-retour"
+  },
+  {
+   "cle": "contenu|télécharger|chetat",
+   "decision": "hors",
+   "raison": "état des charges à télécharger : l’écran « Télécharger les documents » de la société, partie 11",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "11:E11.4-telecharger-les-documents-de-la-societe"
+  },
+  {
+   "cle": "contenu|types de charge|chtypes",
+   "decision": "hors",
+   "raison": "types de charge de la société, partie 14",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "14:F14.9-types-de-charge-montres-au-comptable"
+  },
+  {
+   "cle": "contenu|ajouter un type|chtyadd",
+   "decision": "a_dessiner",
+   "raison": "aucune page ne montre cette fenêtre",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "ecran": "Fenêtre « Ajouter un type de charge »"
+  },
+  {
+   "cle": "contenu|supprimer un type|chtydel",
+   "decision": "a_dessiner",
+   "raison": "aucune page ne montre cette confirmation",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "ecran": "Confirmation « Supprimer un type de charge »"
+  },
+  {
+   "cle": "contenu|ajouter une charge|chadd",
+   "decision": "hors",
+   "raison": "fenêtre « Ajouter une charge » de la société, partie 4",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe"
+  },
+  {
+   "cle": "contenu|✓|chcase",
+   "decision": "hors",
+   "raison": "case validée : « un clic ouvre ses charges, une par ligne » : l’écran « Charges » de la société, partie 10",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "10:E10.1-charges-entete-et-tva-du-mois"
+  },
+  {
+   "cle": "contenu|·|chadd",
+   "decision": "hors",
+   "raison": "case vide : « un clic ajoute une charge de ce type et de ce mois » : fenêtre « Ajouter une charge », partie 4",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe"
+  },
+  {
+   "cle": "contenu|·|",
+   "decision": "hors",
+   "raison": "case vide (sans geste dessiné) : « un clic ajoute une charge » : fenêtre « Ajouter une charge », partie 4",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe"
+  },
+  {
+   "cle": "contenu|!|",
+   "decision": "hors",
+   "raison": "case « à valider » : ses charges, une par ligne : l’écran « Charges » de la société, partie 10",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "10:E10.1-charges-entete-et-tva-du-mois"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.1-charge-loyer"
+   ],
+   "cible": "X9.1-facture-recue-loyer"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.1-charge-loyer"
+   ],
+   "cible": "X9.1-facture-recue-loyer"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.2-charge-electricite"
+   ],
+   "cible": "X9.2-facture-recue-electricite"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.2-charge-electricite"
+   ],
+   "cible": "X9.2-facture-recue-electricite"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.3-charge-telephone"
+   ],
+   "cible": "X9.3-facture-recue-telephone"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.3-charge-telephone"
+   ],
+   "cible": "X9.3-facture-recue-telephone"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.4-charge-honoraires"
+   ],
+   "cible": "X9.4-facture-recue-honoraires"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.4-charge-honoraires"
+   ],
+   "cible": "X9.4-facture-recue-honoraires"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.5-charge-gazole"
+   ],
+   "cible": "X9.5-facture-recue-gazole"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.5-charge-gazole"
+   ],
+   "cible": "X9.5-facture-recue-gazole"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.6-charge-hotel"
+   ],
+   "cible": "X9.6-facture-recue-hotel"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.6-charge-hotel"
+   ],
+   "cible": "X9.6-facture-recue-hotel"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.7-charge-fournitures"
+   ],
+   "cible": "X9.7-facture-recue-fournitures"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.7-charge-fournitures"
+   ],
+   "cible": "X9.7-facture-recue-fournitures"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.8-charge-sous-traitance"
+   ],
+   "cible": "X9.8-facture-recue-sous-traitance"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.8-charge-sous-traitance"
+   ],
+   "cible": "X9.8-facture-recue-sous-traitance"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.10-charge-cadeaux"
+   ],
+   "cible": "X9.10-facture-recue-cadeaux"
+  },
+  {
+   "cle": "fenetre|facture reçue d’origine|",
+   "decision": "page",
+   "raison": "la fiche de la facture reçue d’où vient la charge (même compte)",
+   "pages": [
+    "X9.10-charge-cadeaux"
+   ],
+   "cible": "X9.10-facture-recue-cadeaux"
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "decision": "hors",
+   "raison": "fermer la fenêtre de la charge : l’écran « Charges » de la société qui est dessous, partie 10",
+   "pages": [
+    "X9.1-charge-loyer",
+    "X9.2-charge-electricite",
+    "X9.3-charge-telephone",
+    "X9.4-charge-honoraires",
+    "X9.5-charge-gazole",
+    "X9.6-charge-hotel",
+    "X9.7-charge-fournitures",
+    "X9.8-charge-sous-traitance",
+    "X9.10-charge-cadeaux"
+   ],
+   "cible_hors": "10:E10.1-charges-entete-et-tva-du-mois"
+  }
+ ],
+ "elements": [
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 44,
+   "libelle": "Voir FC-2027-1342",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.10-facture-recue-cadeaux"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 45,
+   "libelle": "Voir SC-2027-0092417",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.5-facture-recue-gazole"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 46,
+   "libelle": "Voir EL-2027-11-47983",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.2-facture-recue-electricite-en-litige"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 47,
+   "libelle": "Voir LOY-2027-12-0418",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.1-facture-recue-loyer"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 48,
+   "libelle": "Voir TRV-2027-11-0771",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.9-facture-recue-transport"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 49,
+   "libelle": "Voir HPE-2027-6218",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.6-facture-recue-hotel"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 50,
+   "libelle": "Voir IR-2027-04418",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.7-facture-recue-fournitures-doublon"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 51,
+   "libelle": "Voir FAC-CAB-2027-000294",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.4-facture-recue-honoraires"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 52,
+   "libelle": "Voir IR-2027-04418",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.7-facture-recue-fournitures"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 53,
+   "libelle": "Voir EL-2027-11-47112",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.2-facture-recue-electricite"
+  },
+  {
+   "page": "X9.0-factures-recues-exemples",
+   "index": 54,
+   "libelle": "Voir TP-2027-11-308841",
+   "decision": "page",
+   "raison": "ligne de la liste : la fiche de cette facture reçue (même compte)",
+   "cible": "X9.3-facture-recue-telephone"
+  },
+  {
+   "page": "X9.1-charge-loyer",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.1-charge-loyer",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.2-charge-electricite",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.2-charge-electricite",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.3-charge-telephone",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.3-charge-telephone",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.4-charge-honoraires",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.4-charge-honoraires",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.5-charge-gazole",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.5-charge-gazole",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.6-charge-hotel",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.6-charge-hotel",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.7-charge-fournitures",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.7-charge-fournitures",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.8-charge-sous-traitance",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.8-charge-sous-traitance",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.10-charge-cadeaux",
+   "index": 30,
+   "libelle": "Ajouter un type",
+   "decision": "hors",
+   "raison": "« Ajouter un type » ouvre la fenêtre « Ajouter un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-ajouter-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "page": "X9.10-charge-cadeaux",
+   "index": 31,
+   "libelle": "Supprimer un type",
+   "decision": "hors",
+   "raison": "« Supprimer un type » ouvre la fenêtre « Supprimer un type de charge » du même compte (S. Haddad), dessinée en partie 9 sur l'écran « Charges »",
+   "cible_hors": "09:E9.7-supprimer-un-type-de-charge",
+   "lot": "W16",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.1-charge-loyer",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.2-charge-electricite",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.3-charge-telephone",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.4-charge-honoraires",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.5-charge-gazole",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.6-charge-hotel",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.7-charge-fournitures",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.8-charge-sous-traitance",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E066, W20o)",
+   "w20": "W20o",
+   "page": "X9.10-charge-cadeaux",
+   "index": 6,
+   "libelle": "Cabinet comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:E13.2-fin-du-lien",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 28,
+   "libelle": "Mettre fin au lien",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:E13.2-declarer-un-autre-expert-comptable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 29,
+   "libelle": "Déclarer un autre expert-comptable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.6-comptabilite-tenue-dans-piliqi",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 20,
+   "libelle": "Comptabilité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable",
+   "candidats_hors": [
+    "03:E3.5-menu-de-la-societe-version-des-regles",
+    "03:E3.8-a-faire-franchise-documents-et-versions",
+    "03:E3.8-a-faire-regimes-et-exercice",
+    "03:N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+    "05:N5.9-carte-achats-a-verifier"
+   ],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.1-charge-loyer",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.2-charge-electricite",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.3-charge-telephone",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.4-charge-honoraires",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.5-charge-gazole",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.6-charge-hotel",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.7-charge-fournitures",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.8-charge-sous-traitance",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "raison": "W20 : écran dessiné (E067, W20o)",
+   "w20": "W20o",
+   "page": "X9.10-charge-cadeaux",
+   "index": 23,
+   "libelle": "Mission et honoraires",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.6-comptabilite-tenue-dans-piliqi",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "index": 20,
+   "libelle": "Comptabilité",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.2-089-a-faire",
+   "candidats_hors": [
+    "15:E15.7-075-mon-cabinet",
+    "18:F18.9-E15.7-075-mon-cabinet",
+    "24:E24.2-societe-suspendue-par-l-editeur",
+    "24:E24.2-societe-suspendue-pour-impaye-proprietaire",
+    "24:E24.3-societe-resiliee-factures-et-reactivation"
+   ],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20o",
+   "page": "N9.1-mission-honoraires-societe-vu-proprietaire",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "raison": "W20 : écran dessiné (E251, W20o)",
+   "w20": "W20o",
+   "page": "X9.8-facture-recue-sous-traitance",
+   "index": 4,
+   "libelle": "RR Rennes · Rénovation MOBILE EXPRESS · RRN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 34,
+   "libelle": "Nouvelle facture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+   "candidats_hors": [
+    "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 35,
+   "libelle": "Nouveau devis",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "X9.0-factures-recues-exemples",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 36,
+   "libelle": "Facture d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 46,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 47,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+   "candidats_hors": [
+    "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 48,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+   "candidats_hors": [
+    "26:N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 49,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "X9.0-factures-recues-exemples",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 50,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "X9.0-factures-recues-exemples",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 51,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "candidats_hors": [
+    "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 52,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 56,
+   "libelle": "TK-RRN-2027-008192",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 57,
+   "libelle": "TK-RRN-2027-008191",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 58,
+   "libelle": "TK-RRN-2027-008190",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 59,
+   "libelle": "TK-RRN-2027-008189",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 60,
+   "libelle": "TK-RRN-2027-008188",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 61,
+   "libelle": "TK-RRN-2027-008187",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 63,
+   "libelle": "FAC-RRN-2027-000391",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:F6.10-fiche-ticket-sans-bouton-avoir",
+   "candidats_hors": [
+    "06:F6.10-fiche-ticket-sans-bouton-avoir",
+    "23:E23.6-menu-etablissement-paiement-en-ligne",
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 64,
+   "libelle": "Voir les factures à encaisser",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "candidats_hors": [
+    "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 65,
+   "libelle": "Produits en stock bas",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "candidats_hors": [
+    "26:N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+    "03:E3.6-taux-a-une-date",
+    "03:E3.6-taux-corse",
+    "03:E3.6-taux-guyane-sans-champ"
+   ],
+   "raison": "W20 : écran dessiné dans une autre partie (inventaire)",
+   "w20": "W20o",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 66,
+   "libelle": "Carte microSD 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.1-charge-loyer",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.2-charge-electricite",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.3-charge-telephone",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.4-charge-honoraires",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.5-charge-gazole",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.6-charge-hotel",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.7-charge-fournitures",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.8-charge-sous-traitance",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "X9.10-charge-cadeaux",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.1-charge-loyer",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.10-charge-cadeaux",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.2-charge-electricite",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.3-charge-telephone",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.4-charge-honoraires",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-fenetre-piece-charge-apercu-piece-detail-charge (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.5-charge-gazole",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.6-charge-hotel",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.7-charge-fournitures",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.1-fenetre-types-charge-types-habituels-coches-type",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:N10.1-confirmation-supprimer-charge-charge-valider-cha-apres (#29)",
+   "w20": "W25-jumeau",
+   "page": "X9.8-charge-sous-traitance",
+   "index": 29,
+   "libelle": "Types de charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « L’inviter à créer son espace » ouvre la fenêtre « Inviter votre expert-comptable », dessinée pour le propriétaire de SARL Troc Multimédia, du même côté que S. Haddad (cabinets.md l. 73).",
+   "w20": "W25-agents",
+   "page": "N9.1-cabinet-comptable-societe-vu-proprietaire",
+   "index": 30,
+   "libelle": "L’inviter à créer son espace",
+   "w16": "nouveau",
+   "cible_hors": "13:E13.2-inviter-votre-expert-comptable",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "cible": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "raison": "W20 suite : écran dessiné (E251, W20o)",
+   "w20": "suite",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 4,
+   "libelle": "RR Rennes · Rénovation MOBILE EXPRESS · RRN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:N8.10-attestation-de-l-etablissement",
+   "raison": "W20 manuel : carte « L'attestation d'assurance de l'établissement finit le 31/12 » : l'attestation de l'établissement, comme la carte équivalente de E8.10-tableau-de-bord-chantiers ; même côté société (propriétaire au lieu du responsable, même établissement Rennes)",
+   "w20": "manuel",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 45,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:N8.6-retenues-a-encaisser",
+   "raison": "W20 manuel : carte « Retenues à encaisser » : la liste des retenues à encaisser de l'établissement ; même côté société (propriétaire au lieu du responsable)",
+   "w20": "manuel",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 62,
+   "libelle": "Voir les retenues",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "W20 manuel : « Déconnexion » : la page de connexion de PILIQI",
+   "w20": "manuel",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 37,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  }
+ ]
+}

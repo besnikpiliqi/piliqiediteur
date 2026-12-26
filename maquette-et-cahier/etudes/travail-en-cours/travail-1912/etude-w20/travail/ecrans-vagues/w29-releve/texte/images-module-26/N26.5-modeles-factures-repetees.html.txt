@@ -1,0 +1,80 @@
+Modèles de factures répétées · H. Perrin · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Modèles de factures répétées : la liste des modèles répétés de Montreuil · Croix-de-Chavaux, vue par H. Perrin : chacun prépare à sa date prévue le brouillon d'une facture qui revient (documents-de-vente.md l. 116).
+Ajout · chaque modèle montre son client, ses lignes, son rythme et son jour, sa prochaine date, sa fin (aucune, une date ou un nombre de factures) et la période de prestation qu'il propose, à échoir ou échue (documents-de-vente.md l. 116).
+Ajout · un modèle se suspend, reprend ou s'arrête et ne se supprime jamais : la liste ne montre que son état, « Actif » ou « Suspendu » ; aucune facture ne s'émet d'elle-même (documents-de-vente.md l. 116).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures Modèles répétés
+Modèles répétés
+Tous 3
+Actifs 2
+Suspendus 1
+Arrêtés 0
+Client
+Lignes du modèle
+Rythme
+Prochaine date
+Fin
+Période proposée
+État
+Auteur
+SAS Nettoyage Pro Est
+Forfait d'entretien du parc de téléphones
+Chaque mois, le 5
+05/01/2028
+Aucune
+À échoir
+Actif
+H. Perrin
+Opérateur Mobile Exemple
+Abonnement de maintenance des bornes de caisse
+Chaque trimestre, le 1er
+01/01/2028
+Après 8 factures
+À échoir
+Actif
+H. Perrin
+Place de marché en ligne
+Forfait de reconditionnement
+Chaque mois, le dernier jour
+31/12/2027
+Le 31/03/2028
+Échue
+Suspendu
+R. Diallo
+Affichage de 1 à 3 sur 3 résultats

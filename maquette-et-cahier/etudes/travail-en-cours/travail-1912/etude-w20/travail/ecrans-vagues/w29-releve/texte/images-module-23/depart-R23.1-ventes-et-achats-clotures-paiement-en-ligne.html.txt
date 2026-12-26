@@ -1,0 +1,101 @@
+Ventes et achats · clôtures de caisse
+Annotation de maquette · ne se code pas
+Modernisé · Journal « Clôtures de caisse » de Mobile Express (écran 159), avec la liste des tickets d'une clôture.
+Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d'achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l'onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).
+Changé · le bandeau « Écran proposé par le cahier des charges » n'est plus montré, le mot de l'ancienne image pour les établissements est remplacé par « établissements » (F3.4) ; l'écran passe au style de l'espace du cabinet : en-tête du dossier, trois vues en boutons, barre exercice, mois et établissement, journaux en onglets à puces de nombre, tableau qui devient des fiches au téléphone.
+Changé · une ligne par clôture du jour avec le montant par mode ; le code de journal CA-PAR, CA-MTR, CA-VIN dit la caisse.
+F14.2 · les tickets d'une clôture se listent sous la ligne et chacun s'ouvre en lecture, comme une facture (voir R14.1-ticket-ouvert) ; l'ancienne image ne les montrait pas.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML
+Espace relié depuis le 05/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Signataire marque les pièces, valide les charges, prépare le ZIP
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 23
+Exercice 2027 Tous les établissements
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Ventes 140 Achats 22 Encaissements 310 Clôtures de caisse 4
+Clôtures de caisse · novembre 2027 Z
+Exporter Préparer le ZIP du mois
+Date Pièce Journal Tickets Espèces Carte bancaire Total
+02/11/2027
+Z-PAR-2027-0301 Paris 11e · Oberkampf
+CA-PAR
+52 tickets
+618,00 €
+4 126,00 €
+4 744,00 €
+02/11/2027
+Z-MTR-2027-0288 Montreuil · Croix-de-Chavaux
+CA-MTR
+31 tickets
+284,00 €
+1 635,00 €
+1 919,00 €
+02/11/2027
+Z-VIN-2027-0276 Vincennes · Château
+CA-VIN
+27 tickets
+196,00 €
+1 483,00 €
+1 679,00 €
+03/11/2027
+Z-PAR-2027-0302 Paris 11e · Oberkampf
+CA-PAR
+47 tickets
+432,00 €
+3 809,00 €
+4 241,00 €
+Z-PAR-2027-0301 · 52 tickets du 02/11/2027 (les 4 premiers)
+T-PAR-2027-5101 09:12 24,90 € Ouvrir le ticket
+T-PAR-2027-5102 09:40 149,00 € Ouvrir le ticket
+T-PAR-2027-5103 10:05 9,90 € Ouvrir le ticket
+T-PAR-2027-5104 10:31 89,00 € Ouvrir le ticket
+Un ticket s'ouvre en lecture : lignes, mode de paiement et PDF du ticket, sans modifier.

@@ -1,0 +1,107 @@
+Lettre de mission · lecture par un administrateur
+Annotation de maquette · ne se code pas
+Nouvel écran · Même fenêtre vue par A. Roux, administrateur de tous les établissements d'Atelier Morel : il lit, il ne signe pas.
+Ajout · « Seul le propriétaire de la société signe la lettre de mission. » ; ni nom, ni qualité, ni « Signer » (D4).
+Q17.5, recommandation appliquée (a) · l'administrateur de tous les établissements lit la lettre, le propriétaire seul la signe.
+Données fixes · A. Roux est un utilisateur illustratif : la maquette n'a pas de second compte pour Atelier Morel.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+AR A. Roux Administrateur · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Mission et honoraires
+Ce que le cabinet fait pour vous, ce qu'il attend de vous, et ce que cela coûte.
+Votre lettre de mission
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Honoraires 890 € HT par mois (comptabilité, paie, juridique)
+Lettre 2027 Signée le 12/01/2027
+Lettre de mission 2028
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+Le client En attente
+Lire et signer
+Qui fait quoi
+Le cabinet
+Comptabilité et rapprochement bancaire
+TVA mensuelle (CA3), déposée après votre accord
+Bulletins de paie et DSN
+Comptes annuels, liasse fiscale, impôt sur les sociétés
+Approbation des comptes et dépôt au greffe
+Vous
+Émettre vos factures dans Piliqi (envoyées par la plateforme agréée)
+Déposer ou photographier les justificatifs papier
+Envoyer les variables de paie avant le 20 du mois
+Répondre aux demandes du cabinet dans « À faire »
+Donner votre accord sur chaque déclaration de TVA
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Comptable au quotidien
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Vos factures d'honoraires
+Facture
+Mois
+Montant TTC
+CE-2027-11-0427
+novembre
+1 068,00 €
+Prélevée le 25
+CE-2027-10-0427
+octobre
+1 068,00 €
+Prélevée le 25
+CE-2027-09-0427
+septembre
+1 068,00 €
+Prélevée le 25
+CE-2027-08-0427
+août
+1 068,00 €
+Prélevée le 25
+CE-2027-07-0427
+juillet
+1 068,00 €
+Prélevée le 25
+Signer la lettre de mission 2028
+Cabinet Exemple · SIREN 009 900 119
+Seul le propriétaire de la société signe la lettre de mission.
+Lettre Lettre de mission 2028
+Signée par le cabinet le 02/12/2027 à 16:20
+Vous pouvez lire la lettre : l'administrateur de tous les établissements la lit, sans la signer.
+Fermer

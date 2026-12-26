@@ -1,0 +1,3279 @@
+{
+ "groupe": "societe",
+ "parties": [
+  {
+   "id": "societe/tableau-de-bord",
+   "titre": "Tableau de bord",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Tableau de bord",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chacun avec son « À faire » ; « Bonjour [nom] », rôle, À faire, chiffres clés et graphiques selon ses autorisations ; route `/societe/{uuid}`"
+    },
+    {
+     "libelle": "Administration de la société (menu du compte)",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, depuis le panneau d’un établissement : passage à l’espace de la société"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société (bloc « Votre société » de l’accueil du cabinet)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire d’un cabinet d’expertise comptable, pour la société de son cabinet"
+    },
+    {
+     "libelle": "Premières étapes",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire d’une société pas encore validée ou qui commence son abonnement"
+    }
+   ],
+   "vient_de": [
+    "societe/tableau-de-bord"
+   ],
+   "description": "Page d'arrivée de l'espace de la société : « À faire » de chaque compte (achats à vérifier, comptes bancaires de fournisseurs à vérifier, TVA à déclarer, comptabilité, médiateur, données personnelles, actes de l'éditeur, abonnement et bandeaux), dont les règles sont dans commun/a-faire, chiffres clés et graphiques lus dans les tables de totaux, états de la société (suspendue, résiliée, révoquée), premières étapes.",
+   "paths": [
+    "app/Domain/TableauDeBord/**/TableauDeBordSociete*",
+    "app/Domain/TableauDeBord/**/PremieresEtapes*",
+    "app/Filament/Societe/**/TableauDeBord*",
+    "app/Filament/Societe/**/Accueil*",
+    "app/Filament/Societe/**/PremieresEtapes*",
+    "tests/**/TableauDeBordSociete*",
+    "tests/**/PremieresEtapes*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/versions-des-regles-fiscales",
+    "commun/a-faire",
+    "commun/lien-de-paiement",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L36",
+    "L79",
+    "L84",
+    "L29"
+   ]
+  },
+  {
+   "id": "societe/ventes",
+   "titre": "Ventes",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Ventes",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée ; route `/societe/{uuid}/ventes`"
+    }
+   ],
+   "vient_de": [
+    "societe/tableau-de-bord"
+   ],
+   "description": "Ventes de la société, établissement par établissement (factures, avoirs, tickets et caisses), lues sans jamais ouvrir un établissement : liste des documents par période, totaux lus dans les tables de totaux, portée limitée d'un administrateur.",
+   "paths": [
+    "app/Domain/TableauDeBord/**/VentesSociete*",
+    "app/Filament/Societe/**/VentesSociete*",
+    "tests/**/VentesSociete*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/calcul-des-ventes",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L36"
+   ]
+  },
+  {
+   "id": "societe/recettes",
+   "titre": "Recettes",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Recettes",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée ; route `/societe/{uuid}/finances/recettes`"
+    }
+   ],
+   "vient_de": [
+    "societe/tableau-de-bord"
+   ],
+   "description": "Recettes encaissées de la société : documents payés et opérations de banque, recette marquée à la main, mention que la liste ne remplace pas le livre-journal des recettes et des dépenses ; lecture des encaissements dans la répartition des encaissements.",
+   "paths": [
+    "app/Domain/TableauDeBord/**/RecettesSociete*",
+    "app/Domain/Facturation/**/RecetteMarquee*",
+    "app/Filament/Societe/**/Recettes*",
+    "tests/**/RecettesSociete*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/calcul-des-ventes",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L36"
+   ]
+  },
+  {
+   "id": "societe/achats-et-depenses",
+   "titre": "Achats et dépenses",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Achats et dépenses",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée ; route `/societe/{uuid}/achats-et-depenses`"
+    }
+   ],
+   "vient_de": [
+    "societe/tableau-de-bord"
+   ],
+   "description": "Achats et dépenses de la société réunis : factures d'achat de chaque établissement, charges et notes de frais, avec leur origine (saisie, facture électronique reçue, cabinet), lus sans ouvrir les établissements.",
+   "paths": [
+    "app/Domain/TableauDeBord/**/AchatsEtDepenses*",
+    "app/Filament/Societe/**/AchatsEtDepenses*",
+    "tests/**/AchatsEtDepenses*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/calcul-des-ventes",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L36"
+   ]
+  },
+  {
+   "id": "societe/cabinet-comptable",
+   "titre": "Mon expert-comptable",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Mon expert-comptable",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire : désigner un cabinet, accepter ou refuser son invitation, déclarer un expert-comptable et créer, suspendre, réactiver, retirer et réintégrer les comptes de ses personnes, régler les huit cases, les établissements et les partages, mettre fin au lien ; administrateur de tous les établissements en lecture seule"
+    },
+    {
+     "libelle": "Invitation de votre cabinet (`/invitation-cabinet/{jeton}`)",
+     "sorte": "page hors menu",
+     "comptes": "Société invitée par un cabinet : le propriétaire accepte ou refuse le lien, ou crée sa société"
+    },
+    {
+     "libelle": "Refuser l’invitation (carte de l’« À faire »)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire"
+    }
+   ],
+   "vient_de": [
+    "societe/mon-cabinet",
+    "societe/expert-comptable-declare"
+   ],
+   "description": "« Mon expert-comptable » : la société désigne un cabinet ou déclare un expert-comptable, accepte une invitation, règle les cases, les établissements ouverts et les partages, choisit le nombre de membres d'un expert-comptable déclaré, signe la lettre de mission d'un cabinet lié et met fin au lien ; l'envoi de l'invitation et ses tables sont à cabinet/inviter-le-client.",
+   "paths": [
+    "app/Domain/Cabinets/**/DesignationDuCabinet*",
+    "app/Domain/Cabinets/**/AcceptationInvitation*",
+    "app/Domain/Cabinets/**/ExpertComptableDeclare*",
+    "app/Domain/Cabinets/**/CompteExpertComptable*",
+    "app/Domain/Cabinets/**/AutorisationCabinet*",
+    "app/Domain/Cabinets/**/PartageDossier*",
+    "app/Domain/Cabinets/**/FinDuLien*",
+    "app/Filament/Societe/**/CabinetComptable*",
+    "app/Filament/Societe/**/InvitationCabinet*",
+    "tests/**/CabinetComptable*",
+    "tests/**/InvitationCabinet*",
+    "tests/**/ExpertComptableDeclare*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/cabinets-et-liens",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/double-authentification",
+    "commun/verification-par-courrier",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L48",
+    "L49",
+    "L50",
+    "L52"
+   ],
+   "meres_en_renvoi": [
+    "comptes-et-equipe.md:19"
+   ]
+  },
+  {
+   "id": "societe/comptes",
+   "titre": "Comptes",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Comptes",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chaque geste selon ses autorisations : comptes de la société, rôles et autorisations ; route `/societe/{uuid}/societe/comptes`. À ne pas confondre avec l’onglet « Comptes » du dossier (comptabilité)"
+    },
+    {
+     "libelle": "Transmettre la propriété",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire, puis l’administrateur actif qui suit le lien de 24 heures et confirme"
+    },
+    {
+     "libelle": "Nomination gardée ou annulée (carte de l’« À faire »)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire"
+    }
+   ],
+   "vient_de": [
+    "societe/comptes",
+    "societe/transmission-de-la-propriete"
+   ],
+   "description": "Comptes de la société : création, rôles, autorisations, suspension, retrait et réintégration, nomination d'un administrateur et son alerte, transmission de la propriété.",
+   "paths": [
+    "app/Domain/Authorization/**/AutorisationSociete*",
+    "app/Domain/Authorization/**/RoleSociete*",
+    "app/Domain/Tenancy/**/CompteSociete*",
+    "app/Domain/Tenancy/**/TransmissionPropriete*",
+    "app/Domain/Tenancy/**/NominationAdministrateur*",
+    "app/Filament/Societe/**/Comptes*",
+    "app/Filament/Societe/**/TransmettreLaPropriete*",
+    "tests/**/ComptesSociete*",
+    "tests/**/TransmissionDeLaPropriete*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/double-authentification",
+    "commun/lecture-seule-et-fermeture",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L04",
+    "L12",
+    "L47"
+   ]
+  },
+  {
+   "id": "societe/verification",
+   "titre": "Vérification",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Vérification",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire, qui fait la vérification ; chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, qui lit son état"
+    },
+    {
+     "libelle": "Saisir le code du courrier (K1 à K6)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire, une fois l’abonnement payé et le courrier reçu : validation de la société par le code du courrier recommandé"
+    }
+   ],
+   "vient_de": [
+    "societe/verification"
+   ],
+   "description": "Vérification de la société par l'éditeur : courrier recommandé et son code, pièces déposées, contrôle de chaque établissement au répertoire Sirene, états et refus. Tables : verifications_societe, pieces_verification, ecarts_sirene, codes_confirmation (le premier code naît au paiement de l’abonnement par societe/abonnement, ou à « Demander le courrier » d’un cabinet par cabinet/verification, ceux des motifs recuperation et transfert_force par editeur/recuperations, chacun par l’action de cette partie) et echanges_interfaces, journal à part des échanges de chaque interface (emails-audit-fichiers.md:45), que le contrôle au répertoire Sirene écrit le premier (L09) et que les autres interfaces écrivent par l’action de cette partie.",
+   "paths": [
+    "app/Domain/Tenancy/**/VerificationSociete*",
+    "app/Domain/Tenancy/**/PieceVerification*",
+    "app/Domain/Tenancy/**/EcartSirene*",
+    "app/Domain/Tenancy/**/CodeDuCourrier*",
+    "app/Filament/Societe/**/Verification*",
+    "app/Filament/Societe/**/CodeDuCourrier*",
+    "app/Integrations/Sirene/**/Siret*",
+    "app/Integrations/EnvoiRecommande/**",
+    "tests/**/VerificationSociete*",
+    "tests/**/CodeDuCourrier*",
+    "app/Domain/Tenancy/**/CodeConfirmation*",
+    "tests/**/CodeConfirmation*",
+    "app/Integrations/**/EchangeInterface*",
+    "tests/**/EchangeInterface*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/conditions-generales",
+    "commun/verification-par-courrier",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L09",
+    "L11",
+    "L107"
+   ]
+  },
+  {
+   "id": "societe/identite",
+   "titre": "Identité",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Identité",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements, chaque geste selon ses autorisations"
+    },
+    {
+     "libelle": "Identité du cabinet (menu du cabinet)",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet (gestes) ; chaque membre du cabinet en lecture"
+    },
+    {
+     "libelle": "Cadre rouge d’une ouverture : Identité",
+     "sorte": "page hors menu",
+     "comptes": "Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+    },
+    {
+     "libelle": "Identité · Attestations d’assurance (espace de la société)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements, qui déposent l’attestation d’assurance décennale et choisissent les établissements couverts (onglet de « Identité »)"
+    }
+   ],
+   "vient_de": [
+    "societe/identite",
+    "cabinet/identite-du-cabinet"
+   ],
+   "description": "Identité de la société : SIREN, dénomination, forme, siège, type et code d'activité, médiateur de la consommation, mentions de ses documents, attestations d'assurance déposées (onglet de l'écran, règles dans commun/chantiers). Dans l’espace du cabinet, « Identité du cabinet » (N13.2, N13.3, R13.5) ouvre la même identité, celle de la société du cabinet, que le propriétaire du cabinet modifie et que chaque membre lit, avec en lecture le code d’activité et l’inscription à l’Ordre (données de cabinet/verification) et la liste de ses établissements, où il facture ses honoraires.",
+   "paths": [
+    "app/Domain/Tenancy/**/IdentiteSociete*",
+    "app/Domain/Tenancy/**/BeneficiaireEffectif*",
+    "app/Domain/Tenancy/**/Mediateur*",
+    "app/Filament/Societe/**/Identite*",
+    "app/Integrations/Sirene/**/Siren*",
+    "app/Integrations/Rne/**",
+    "tests/**/IdentiteSociete*",
+    "app/Filament/Cabinet/Pages/IdentiteDuCabinet*",
+    "app/Domain/Cabinets/**/Identite*",
+    "tests/Feature/Cabinets/Identite*",
+    "tests/Browser/Cabinet/IdentiteDuCabinet*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/chantiers",
+    "commun/lecture-seule-et-fermeture",
+    "commun/cabinets-et-liens",
+    "commun/equipe-du-cabinet",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/ouvertures-de-l-editeur",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L11",
+    "L09",
+    "L10",
+    "L46",
+    "L03",
+    "L34"
+   ],
+   "meres_en_renvoi": [
+    "societe-et-etablissements.md:36"
+   ]
+  },
+  {
+   "id": "societe/etablissements",
+   "titre": "Établissements",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Établissements",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chaque geste selon ses autorisations"
+    },
+    {
+     "libelle": "Coordonnées (panneau de l’établissement)",
+     "sorte": "entrée de menu",
+     "comptes": "Responsable de l’établissement et comptes qui peuvent modifier ses coordonnées"
+    }
+   ],
+   "vient_de": [
+    "societe/etablissements"
+   ],
+   "description": "Établissements de la société : ouverture par le SIRET, territoire, activités cochées, coordonnées, suspension, fermeture, réouverture et cession (fenêtre de cession et sortie du stock, achats-et-stock.md:89-93) ; la lecture seule d'une société ou d'un établissement suspendu, fermé, résilié ou révoqué est dans commun/lecture-seule-et-fermeture ; bandeau « Suspendu par l'éditeur » d'un établissement.",
+   "paths": [
+    "app/Domain/Tenancy/**/OuvertureEtablissement*",
+    "app/Domain/Tenancy/**/FermetureEtablissement*",
+    "app/Domain/Tenancy/**/ReouvertureEtablissement*",
+    "app/Domain/Tenancy/**/CessionEtablissement*",
+    "app/Domain/Tenancy/**/PeriodeActivite*",
+    "app/Domain/Tenancy/**/SiretEtablissement*",
+    "app/Domain/Tenancy/**/Coordonnees*",
+    "app/Filament/Societe/**/Etablissements*",
+    "app/Filament/Societe/**/Coordonnees*",
+    "tests/**/EtablissementsSociete*",
+    "tests/**/Coordonnees*",
+    "tests/**/CessionEtablissement*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/versions-des-regles-fiscales",
+    "commun/lecture-seule-et-fermeture",
+    "commun/stock",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L11",
+    "L09",
+    "L33",
+    "L106",
+    "L03"
+   ]
+  },
+  {
+   "id": "societe/parametres-fiscaux",
+   "titre": "Paramètres fiscaux",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Paramètres fiscaux",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements, chaque geste selon ses autorisations"
+    },
+    {
+     "libelle": "Cadre rouge d’une ouverture : Paramètres fiscaux",
+     "sorte": "page hors menu",
+     "comptes": "Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+    }
+   ],
+   "vient_de": [
+    "societe/parametres-fiscaux"
+   ],
+   "description": "Réglages fiscaux communs de la société : régime de TVA et son rythme, régime d'imposition, exercice, options datées, territoires de ses établissements ; chaque réglage enregistré se signale dans le fil du dossier.",
+   "paths": [
+    "app/Domain/Tva/**/RegimeTvaSociete*",
+    "app/Domain/Tenancy/**/ParametresFiscaux*",
+    "app/Filament/Societe/**/ParametresFiscaux*",
+    "tests/**/ParametresFiscaux*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/versions-des-regles-fiscales",
+    "commun/ventes-hors-de-france",
+    "commun/isolation-cabinets",
+    "commun/double-authentification",
+    "commun/ouvertures-de-l-editeur",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L10",
+    "L35",
+    "L16",
+    "L11"
+   ],
+   "meres_en_renvoi": [
+    "societe-et-etablissements.md:36"
+   ]
+  },
+  {
+   "id": "societe/fournisseurs",
+   "titre": "Fournisseurs",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Fournisseurs",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et l’administrateur coché « Gérer les fournisseurs de la société »"
+    },
+    {
+     "libelle": "Fournisseurs (panneau de l’établissement)",
+     "sorte": "entrée de menu",
+     "comptes": "Comptes de l’établissement qui peuvent lire ou gérer les fournisseurs"
+    }
+   ],
+   "vient_de": [
+    "societe/fournisseurs"
+   ],
+   "description": "Fiches des fournisseurs, propres à la société et partagées par ses établissements : identité, comptes bancaires et leur confirmation par le propriétaire, pièces jointes, contacts.",
+   "paths": [
+    "app/Domain/Contacts/**/Fournisseur*",
+    "app/Domain/Contacts/**/RibFournisseur*",
+    "app/Domain/Contacts/**/PieceJointeFournisseur*",
+    "app/Domain/Contacts/**/ImportFournisseur*",
+    "app/Filament/Societe/**/Fournisseurs*",
+    "tests/**/Fournisseurs*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/double-authentification",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L14",
+    "L79",
+    "L78"
+   ],
+   "meres_en_renvoi": [
+    "catalogue.md:18"
+   ]
+  },
+  {
+   "id": "societe/stock-et-occasions",
+   "titre": "Stock et occasions",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Stock et occasions",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée"
+    },
+    {
+     "libelle": "Registres et occasions",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements d’une société qui tient un livre de police"
+    },
+    {
+     "libelle": "État du stock à une date, comptages et casses (depuis « Ventes et achats » de l’expert-comptable déclaré)",
+     "sorte": "page hors menu",
+     "comptes": "expert-comptable déclaré, en lecture"
+    },
+    {
+     "libelle": "État du stock à une date, comptages et casses (depuis « Ventes et achats » du dossier, espace du cabinet)",
+     "sorte": "page hors menu",
+     "comptes": "Équipe du dossier d’un cabinet lié, en lecture, selon les huit cases"
+    }
+   ],
+   "vient_de": [
+    "societe/stock-et-occasions"
+   ],
+   "description": "Stock de la société lu établissement par établissement : état du stock à une date, comptages, casses et dons (règles dans commun/stock), valeur du stock ; objets d'occasion, récépissé de la déclaration préalable, livres de la société, registre des objets et dépôt-vente (règles dans commun/livre-de-police). Le cabinet lié et l'expert-comptable déclaré y lisent les mêmes fenêtres (pages jumelles « -cabinet » et « -expert-comptable »).",
+   "paths": [
+    "app/Domain/Stock/**/StockSociete*",
+    "app/Domain/Stock/**/ValeurDuStock*",
+    "app/Domain/Occasion/**/RegistresSociete*",
+    "app/Domain/Occasion/**/RecepisseDeclarationPrealable*",
+    "app/Filament/Societe/**/StockEtOccasions*",
+    "app/Filament/Societe/**/RegistresEtOccasions*",
+    "tests/**/StockSociete*",
+    "tests/**/RegistresEtOccasions*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/stock",
+    "commun/livre-de-police",
+    "commun/tva-sur-la-marge",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L78",
+    "L42",
+    "L44"
+   ]
+  },
+  {
+   "id": "societe/charges",
+   "titre": "Charges",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Charges",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et chaque administrateur, de tous les établissements ou d’une sélection, sur les établissements de sa portée, chaque geste selon ses autorisations"
+    },
+    {
+     "libelle": "Charges de l’établissement (panneau de l’établissement)",
+     "sorte": "entrée de menu",
+     "comptes": "Responsable et comptes de l’établissement qui ajoutent des charges"
+    },
+    {
+     "libelle": "Mes notes de frais (panneau de l’établissement)",
+     "sorte": "entrée de menu",
+     "comptes": "Vendeur et tout compte qui a des notes de frais"
+    },
+    {
+     "libelle": "Mes véhicules (dans « Votre profil »)",
+     "sorte": "page hors menu",
+     "comptes": "Comptes qui saisissent des indemnités kilométriques"
+    },
+    {
+     "libelle": "Charges (onglet du dossier, espace du cabinet)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier, sous la case « Charges »"
+    },
+    {
+     "libelle": "Cadre rouge d’une ouverture : Charges",
+     "sorte": "page hors menu",
+     "comptes": "Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+    }
+   ],
+   "vient_de": [
+    "societe/charges",
+    "cabinet/charges-et-tva"
+   ],
+   "description": "Charges de la société : ajout et circuit d'une charge, justificatif, validation, indemnités kilométriques et véhicules, notes de frais, propositions, état des charges ; la même page s'ouvre dans l'onglet « Charges » du dossier, dans l'espace comptable.",
+   "paths": [
+    "app/Domain/Charges/**/Charge*",
+    "app/Domain/Charges/**/LigneDeCharge*",
+    "app/Domain/Charges/**/PieceDeCharge*",
+    "app/Domain/Charges/**/TypeDeCharge*",
+    "app/Domain/Charges/**/NoteDeFrais*",
+    "app/Domain/Charges/**/IndemniteKilometrique*",
+    "app/Domain/Charges/**/Vehicule*",
+    "app/Domain/Charges/**/PropositionDeCharge*",
+    "app/Domain/Charges/**/EtatDesCharges*",
+    "app/Filament/Societe/**/Charges*",
+    "app/Filament/Societe/**/NotesDeFrais*",
+    "app/Filament/Societe/**/MesVehicules*",
+    "tests/**/Charges*",
+    "tests/**/NotesDeFrais*",
+    "tests/**/MesVehicules*",
+    "app/Domain/Charges/**/Trajet*",
+    "app/Domain/Charges/**/KilometresHorsPiliqi*",
+    "app/Domain/Charges/**/VehiculePersonnel*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/versions-des-regles-fiscales",
+    "commun/calcul-des-ventes",
+    "commun/ouvertures-de-l-editeur",
+    "commun/lecture-seule-et-fermeture",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L34",
+    "L40",
+    "L100",
+    "L79"
+   ]
+  },
+  {
+   "id": "societe/tva",
+   "titre": "TVA",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "TVA",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements"
+    },
+    {
+     "libelle": "TVA (onglet du dossier, espace du cabinet)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier"
+    },
+    {
+     "libelle": "Cadre rouge d’une ouverture : TVA",
+     "sorte": "page hors menu",
+     "comptes": "Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+    }
+   ],
+   "vient_de": [
+    "societe/tva",
+    "cabinet/charges-et-tva"
+   ],
+   "description": "Page « TVA » de la société : TVA de chaque période, exigibilité, échéances, crédit de départ à vérifier, accord du propriétaire sur une déclaration préparée et compte de paiement des impôts, ventes dans l'Union et e-reporting ; elle mène à la déclaration CA3, au crédit de TVA et au guichet unique.",
+   "paths": [
+    "app/Domain/Tva/**/PageTva*",
+    "app/Domain/Tva/**/TvaDeLaPeriode*",
+    "app/Domain/Tva/**/Exigibilite*",
+    "app/Domain/Tva/**/EcheanceTva*",
+    "app/Domain/Tva/**/CompteDePaiementDesImpots*",
+    "app/Filament/Societe/**/Tva*",
+    "tests/**/TvaSociete*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/versions-des-regles-fiscales",
+    "commun/ventes-hors-de-france",
+    "commun/double-authentification",
+    "commun/tva-sur-la-marge",
+    "commun/ouvertures-de-l-editeur",
+    "commun/lecture-seule-et-fermeture",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L35",
+    "L22",
+    "L23",
+    "L60"
+   ]
+  },
+  {
+   "id": "societe/declaration-ca3",
+   "titre": "Déclaration de TVA (CA3)",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Déclaration de TVA (depuis « TVA »)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire, qui tient la comptabilité, expert-comptable déclaré et équipe du dossier selon leur rôle"
+    }
+   ],
+   "vient_de": [
+    "societe/declaration-ca3"
+   ],
+   "description": "Déclaration de TVA CA3 préparée depuis les montants enregistrés : lignes et cadres, régularisations, dépôt et paiement notés, rectificative, accord du propriétaire.",
+   "paths": [
+    "app/Domain/Tva/**/DeclarationCa3*",
+    "app/Domain/Tva/**/ValeurDeclaration*",
+    "app/Domain/Tva/**/AccordCa3*",
+    "app/Filament/Societe/**/DeclarationCa3*",
+    "app/Filament/Societe/**/Ca3*",
+    "tests/**/DeclarationCa3*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/versions-des-regles-fiscales",
+    "commun/double-authentification",
+    "commun/lecture-seule-et-fermeture",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L60",
+    "L35"
+   ]
+  },
+  {
+   "id": "societe/credit-de-tva-et-prorata",
+   "titre": "Crédit de TVA et prorata",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Crédit de TVA, remboursement et prorata (depuis « TVA »)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire et qui tient la comptabilité"
+    },
+    {
+     "libelle": "Indiquer mon crédit de TVA de départ",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire, aussi depuis l’administration de la société d’un cabinet"
+    }
+   ],
+   "vient_de": [
+    "societe/credit-de-tva-et-prorata"
+   ],
+   "description": "Société mixte et prorata de déduction, report du crédit de TVA et demandes de remboursement, crédit de TVA de départ et sa vérification.",
+   "paths": [
+    "app/Domain/Tva/**/CreditDeTva*",
+    "app/Domain/Tva/**/Prorata*",
+    "app/Domain/Tva/**/RemboursementCreditTva*",
+    "app/Filament/Societe/**/CreditDeTva*",
+    "app/Filament/Societe/**/Prorata*",
+    "tests/**/CreditDeTva*",
+    "tests/**/Prorata*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/ecritures-comptables",
+    "commun/versions-des-regles-fiscales",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L35"
+   ]
+  },
+  {
+   "id": "societe/guichet-unique-oss",
+   "titre": "Guichet unique (OSS)",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Guichet unique (OSS) et Ventes à distance dans l’Union (depuis « TVA »)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire et qui voit la TVA de la société"
+    }
+   ],
+   "vient_de": [
+    "societe/guichet-unique-oss"
+   ],
+   "description": "Ventes à distance dans l'Union et leur seuil, inscription au guichet unique notée et sa fin, déclaration trimestrielle préparée, dépôt et paiement notés, retard, registre.",
+   "paths": [
+    "app/Domain/Tva/**/GuichetUnique*",
+    "app/Domain/Tva/**/VentesADistance*",
+    "app/Domain/Tva/**/DeclarationOss*",
+    "app/Filament/Societe/**/GuichetUnique*",
+    "app/Filament/Societe/**/VentesADistance*",
+    "tests/**/GuichetUnique*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/ecritures-comptables",
+    "commun/versions-des-regles-fiscales",
+    "commun/ventes-hors-de-france",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L45"
+   ]
+  },
+  {
+   "id": "societe/facture-electronique",
+   "titre": "Facture électronique",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Facture électronique",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements"
+    }
+   ],
+   "vient_de": [
+    "societe/facture-electronique"
+   ],
+   "description": "Plateforme agréée de la société, réception des factures électroniques, annuaire, e-reporting de la société et leurs états ; les règles partagées avec le cabinet sont dans commun/facture-electronique. Ses échanges avec la plateforme agréée s’inscrivent dans echanges_interfaces, table de societe/verification, par l’action de cette partie.",
+   "paths": [
+    "app/Domain/Facturation/**/PlateformeAgreee*",
+    "app/Domain/Facturation/**/AdresseDeReception*",
+    "app/Domain/Facturation/**/TransmissionPdp*",
+    "app/Filament/Societe/**/FactureElectronique*",
+    "app/Integrations/Pdp/**/Connexion*",
+    "app/Integrations/Pdp/**/Annuaire*",
+    "app/Integrations/Pdp/**/Reception*",
+    "tests/**/FactureElectronique*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/facture-electronique",
+    "commun/a-faire",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L39",
+    "L38",
+    "L40"
+   ]
+  },
+  {
+   "id": "societe/journal-d-audit",
+   "titre": "Journal d’audit",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Journal d’audit",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire seul (absent du menu de l’administrateur)"
+    },
+    {
+     "libelle": "Journal d’audit (menu du cabinet)",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet seul"
+    }
+   ],
+   "vient_de": [
+    "societe/journal-d-audit",
+    "cabinet/journaux-d-audit"
+   ],
+   "description": "Journal d'audit de la société : chaque geste inscrit, filtré par période, compte et établissement, sans donnée effacée. Dans l’espace du cabinet, « Journal d’audit » (R13.6, R25.1) ouvre le même journal, celui de la société du cabinet, actes de l’éditeur et événements des liens compris, au seul propriétaire du cabinet ; le « Journal des dossiers » reste cabinet/journal-des-dossiers. Les tables journal_audit, tetes_journal_audit et traces_audit sont les tables de tous de commun/emails-audit-et-fichiers (organisation-du-travail.md:54) : la page les lit, et chaque partie y écrit par les actions de ce fichier commun.",
+   "paths": [
+    "app/Filament/Societe/**/JournalDAudit*",
+    "tests/**/JournalAuditSociete*",
+    "app/Filament/Cabinet/Pages/JournalDAudit*",
+    "tests/Feature/Cabinets/JournalDAudit*",
+    "tests/Browser/Cabinet/JournalDAudit*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/isolation-cabinets",
+    "commun/equipe-du-cabinet",
+    "commun/cabinets-et-liens",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L05",
+    "L38",
+    "L51",
+    "L83",
+    "L84"
+   ]
+  },
+  {
+   "id": "societe/banque",
+   "titre": "Banque",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements"
+    }
+   ],
+   "vient_de": [
+    "societe/banque"
+   ],
+   "description": "Banque de la société : relevés importés, opérations et leur affectation (facture, charge, CA3, versement du prestataire de paiement, remboursement), compte d'attente, remboursements à rapprocher, état de rapprochement ; les règles du bloc « Banque » sont dans commun/banque-et-rapprochement. L'onglet « Banque » du dossier, état « Tenue dans PILIQI » compris, est cabinet/banque.",
+   "paths": [
+    "app/Domain/Comptabilite/**/CompteBancaireSociete*",
+    "app/Domain/Comptabilite/**/ReleveBancaire*",
+    "app/Domain/Comptabilite/**/OperationBancaire*",
+    "app/Domain/Comptabilite/**/AffectationOperation*",
+    "app/Domain/Comptabilite/**/RemboursementARapprocher*",
+    "app/Domain/Comptabilite/**/EtatDeRapprochement*",
+    "app/Filament/Societe/**/Banque*",
+    "tests/**/BanqueSociete*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/banque-et-rapprochement",
+    "commun/lien-de-paiement",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L37",
+    "L82",
+    "L103"
+   ]
+  },
+  {
+   "id": "societe/lettrage",
+   "titre": "Lettrage",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Lettrage",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements, gestes pour qui tient la comptabilité de la société (« Tenue dans PILIQI »)"
+    },
+    {
+     "libelle": "Lettrage (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI »)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier qui tient la comptabilité de la société"
+    }
+   ],
+   "vient_de": [
+    "societe/banque"
+   ],
+   "description": "Lettrage des comptes de tiers de la société : lettrer, lettrage partiel, écart, délettrer, tout lettré, lecture seule ; ses règles (comptabilite-cloture-banque-et-tresorerie.md:41-46, « Rapprochement et lettrage ») sont dans commun/banque-et-rapprochement.",
+   "paths": [
+    "app/Domain/Comptabilite/**/Lettrage*",
+    "app/Filament/Societe/**/Lettrage*",
+    "tests/**/Lettrage*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/banque-et-rapprochement",
+    "commun/plan-de-comptes-et-editions",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L102"
+   ]
+  },
+  {
+   "id": "societe/tresorerie",
+   "titre": "Trésorerie",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Trésorerie",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire, administrateur de tous les établissements et l’administrateur d’une sélection qui voit les finances de la société"
+    }
+   ],
+   "vient_de": [
+    "societe/tresorerie"
+   ],
+   "description": "Trésorerie de la société : solde de la banque tiré des relevés, espèces, onglet « Semaines à venir » dans les formules qui l'ont, échéance de la CA3 (comptabilite-cloture-banque-et-tresorerie.md:54) ; le bloc « Trésorerie, impôts et taxes » est dans commun/tresorerie-et-impots.",
+   "paths": [
+    "app/Domain/Comptabilite/**/Tresorerie*",
+    "app/Domain/Comptabilite/**/SemainesAVenir*",
+    "app/Filament/Societe/**/Tresorerie*",
+    "tests/**/Tresorerie*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/versions-des-regles-fiscales",
+    "commun/tresorerie-et-impots",
+    "commun/banque-et-rapprochement",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L36",
+    "L103"
+   ]
+  },
+  {
+   "id": "societe/impots-et-taxes",
+   "titre": "Impôts et taxes",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Impôts et taxes",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements"
+    }
+   ],
+   "vient_de": [
+    "societe/impots-et-taxes"
+   ],
+   "description": "Page « Impôts et taxes » : échéances notées par la société ou remises par le cabinet, dépôts notés, quatrième acompte, dernière estimation de l'impôt sur les sociétés remise ; le bloc « Trésorerie, impôts et taxes » est dans commun/tresorerie-et-impots.",
+   "paths": [
+    "app/Domain/Comptabilite/**/ImpotsEtTaxes*",
+    "app/Domain/Comptabilite/**/EcheanceFiscale*",
+    "app/Filament/Societe/**/ImpotsEtTaxes*",
+    "tests/**/ImpotsEtTaxes*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/versions-des-regles-fiscales",
+    "commun/tresorerie-et-impots",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L77",
+    "L68"
+   ]
+  },
+  {
+   "id": "societe/remunerations",
+   "titre": "Rémunérations",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Rémunérations",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et l’administrateur qui a l’autorisation de la paie, de tous les établissements ou d’une sélection, sur sa portée"
+    }
+   ],
+   "vient_de": [
+    "societe/remunerations"
+   ],
+   "description": "Paie de la société : pièces de paie déposées, salariés, variables, sans jamais lire le numéro de sécurité sociale ; les règles partagées avec la paie du dossier sont dans commun/paie-du-dossier.",
+   "paths": [
+    "app/Domain/Paie/**/PieceDePaie*",
+    "app/Domain/Paie/**/RemunerationsSociete*",
+    "app/Filament/Societe/**/Remunerations*",
+    "tests/**/Remunerations*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/paie-du-dossier",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L04",
+    "L71"
+   ],
+   "meres_en_renvoi": [
+    "comptes-et-equipe.md:16"
+   ]
+  },
+  {
+   "id": "societe/associes-et-dividendes",
+   "titre": "Associés et dividendes",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Associés et dividendes",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements"
+    }
+   ],
+   "vient_de": [
+    "societe/associes-et-dividendes"
+   ],
+   "description": "Associés de la société, décisions, dividendes décidés et versés ; les règles partagées avec le juridique du dossier sont dans commun/juridique-du-dossier.",
+   "paths": [
+    "app/Domain/Juridique/**/Associe*",
+    "app/Domain/Juridique/**/Dividende*",
+    "app/Domain/Juridique/**/Distribution*",
+    "app/Domain/Juridique/**/DecisionDesAssocies*",
+    "app/Domain/Juridique/**/MouvementDeTitres*",
+    "app/Filament/Societe/**/AssociesEtDividendes*",
+    "tests/**/AssociesEtDividendes*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/juridique-du-dossier",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L72"
+   ]
+  },
+  {
+   "id": "societe/tenue-de-l-exercice",
+   "titre": "Tenue de l’exercice",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Tenue de l’exercice",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire, qui choisit la tenue de chaque exercice avec « Comptabilité » ; administrateur de tous les établissements en lecture"
+    },
+    {
+     "libelle": "Bilan d’ouverture",
+     "sorte": "page hors menu",
+     "comptes": "Qui tient la comptabilité de la société"
+    },
+    {
+     "libelle": "Bilan d’ouverture (dossier en « Tenue dans PILIQI »)",
+     "sorte": "page hors menu",
+     "comptes": "Équipe du dossier du cabinet lié qui tient la comptabilité de la société"
+    },
+    {
+     "libelle": "Préparer le bilan d’ouverture",
+     "sorte": "étape",
+     "comptes": "Équipe du dossier selon son rôle ; validation par le chef de mission ou le signataire"
+    },
+    {
+     "libelle": "Cadre rouge d’une ouverture : Tenue de l’exercice",
+     "sorte": "page hors menu",
+     "comptes": "Opérateur de l’éditeur qui a pris l’ouverture, en lecture seule, 24 heures au plus (la page s’ouvre depuis editeur/ouvertures, où sont les écrans N25.11-cadre-rouge-*)"
+    }
+   ],
+   "vient_de": [
+    "societe/tenue-de-l-exercice",
+    "cabinet/dossiers",
+    "societe/mon-cabinet",
+    "societe/ecritures-et-livres"
+   ],
+   "description": "Tenue de chaque exercice (dans PILIQI, par mon expert-comptable, hors de PILIQI), changement et reprise, ses conditions, bilan d'ouverture importé et validé (règles dans commun/cloture-et-comptes-annuels), sortie du régime micro, téléchargement de la documentation « Comptabilité tenue par PILIQI · description » (comptabilite.md:77) ; comptes, journaux et tiers de la société.",
+   "paths": [
+    "app/Domain/Comptabilite/**/TenueDeLExercice*",
+    "app/Domain/Comptabilite/**/PeriodeComptable*",
+    "app/Domain/Comptabilite/**/ImportEcritures*",
+    "app/Filament/Societe/**/TenueDeLExercice*",
+    "app/Filament/Societe/**/BilanDOuverture*",
+    "tests/**/TenueDeLExercice*",
+    "tests/**/BilanDOuverture*",
+    "app/Filament/Cabinet/**/Dossier/BilanDOuverture*",
+    "app/Domain/Production/**/BilanDOuverture*",
+    "tests/Feature/Production/BilanDOuverture*",
+    "tests/Browser/Cabinet/BilanDOuverture*",
+    "app/Domain/Comptabilite/**/SyntheseComptabilite*",
+    "app/Domain/Comptabilite/**/Documentation*",
+    "app/Filament/Societe/**/Comptabilite/Synthese*",
+    "app/Filament/Societe/**/ComptabiliteSociete*",
+    "tests/**/ComptabiliteSociete*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/cloture-et-comptes-annuels",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/plan-de-comptes-et-editions",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet",
+    "commun/cabinets-et-liens",
+    "commun/comptabilite-du-dossier",
+    "commun/dossiers-du-cabinet",
+    "commun/equipe-du-cabinet",
+    "commun/fichier-des-ecritures",
+    "commun/ouvertures-de-l-editeur"
+   ],
+   "lots": [
+    "L102",
+    "L104",
+    "L105",
+    "L53",
+    "L52"
+   ]
+  },
+  {
+   "id": "societe/livres-du-micro-entrepreneur",
+   "titre": "Livres du micro-entrepreneur",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Livre des recettes",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire d’une entreprise individuelle au régime micro"
+    },
+    {
+     "libelle": "Registre des achats",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire d’une entreprise individuelle au régime micro (micro-BIC de vente)"
+    }
+   ],
+   "vient_de": [
+    "societe/livres-du-micro-entrepreneur"
+   ],
+   "description": "Régime micro d'une entreprise individuelle : livre des recettes et registre des achats édités depuis les documents, cumuls et plafonds, alertes, passage au régime réel et retour au micro. Les deux boutons lisent les mêmes règles et les mêmes tables de cumuls : une seule partie.",
+   "paths": [
+    "app/Domain/Comptabilite/**/LivreDesRecettes*",
+    "app/Domain/Comptabilite/**/RegistreDesAchats*",
+    "app/Domain/Comptabilite/**/RegimeMicro*",
+    "app/Filament/Societe/**/LivreDesRecettes*",
+    "app/Filament/Societe/**/RegistreDesAchats*",
+    "tests/**/LivreDesRecettes*",
+    "tests/**/RegistreDesAchats*",
+    "tests/**/RegimeMicro*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L105"
+   ]
+  },
+  {
+   "id": "societe/ecritures",
+   "titre": "Écritures",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Écritures",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements ; saisie et validation pour qui tient la comptabilité de la société (« Tenue dans PILIQI »)"
+    },
+    {
+     "libelle": "Comptabilité (onglet du dossier en « Tenue dans PILIQI », espace du cabinet)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier qui tient la comptabilité de la société : l’onglet ouvre d’abord « Écritures » ; ses autres sous-onglets sont les boutons de societe/lettrage, societe/grand-livre-et-balance, societe/immobilisations, societe/cloture-de-l-exercice et societe/fichier-des-ecritures"
+    },
+    {
+     "libelle": "Écritures (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI »)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier qui tient la comptabilité de la société ; les écritures propres au dossier en « Tenue par mon cabinet » sont cabinet/ecritures"
+    },
+    {
+     "libelle": "Livre-journal des recettes et des dépenses (BNC à la déclaration contrôlée)",
+     "sorte": "page hors menu",
+     "comptes": "Qui tient la comptabilité"
+    }
+   ],
+   "vient_de": [
+    "societe/ecritures-et-livres"
+   ],
+   "description": "Écritures de la société : liste par journal et par mois, saisie au brouillard, pièce, validation, suppression d'un brouillard, aperçu du livre-journal en PDF et livre-journal des recettes et des dépenses d'un BNC ; c'est aussi la page d'arrivée de l'onglet « Comptabilité » du dossier en « Tenue dans PILIQI ». Les règles des écritures sont dans commun/ecritures-comptables, qui ne tient aucune table ; la partie tient soldes_comptes_jour ; ecritures et lignes_ecriture de cahier/2 sont les tables d’un dossier du cabinet (niveau Cabinet, à cabinet/ecritures) ; les tables des écritures propres à la société, que cahier/2 ne décrit pas encore (cahier/5, L37 et L102), seront à cette partie.",
+   "paths": [
+    "app/Domain/Comptabilite/**/SaisieEcriture*",
+    "app/Domain/Comptabilite/**/Brouillard*",
+    "app/Domain/Comptabilite/**/LivreJournal*",
+    "app/Filament/Societe/**/Ecritures*",
+    "app/Filament/Societe/**/LivreJournal*",
+    "tests/**/EcrituresSociete*",
+    "tests/**/LivreJournal*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/plan-de-comptes-et-editions",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L37",
+    "L102",
+    "L105"
+   ]
+  },
+  {
+   "id": "societe/grand-livre-et-balance",
+   "titre": "Grand livre et balance",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Grand livre",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements ; expert-comptable déclaré en téléchargement depuis « Comptabilité »"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements"
+    },
+    {
+     "libelle": "Grand livre et Balance (sous-onglets de « Comptabilité » du dossier en « Tenue dans PILIQI »)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier qui tient la comptabilité de la société ; les comptes propres au dossier sont cabinet/comptes"
+    },
+    {
+     "libelle": "Plan de comptes (bouton du grand livre et de la saisie)",
+     "sorte": "page hors menu",
+     "comptes": "Qui tient la comptabilité"
+    }
+   ],
+   "vient_de": [
+    "societe/ecritures-et-livres"
+   ],
+   "description": "Grand livre et balance de la société, lus des mêmes lignes d'écritures par compte (soldes d'ouverture, mouvements, totaux), éditions en PDF et en tableur ; page du plan de comptes de la société, subdivisions et désignations, dont les règles sont dans commun/plan-de-comptes-et-editions.",
+   "paths": [
+    "app/Domain/Comptabilite/**/GrandLivre*",
+    "app/Domain/Comptabilite/**/Balance*",
+    "app/Domain/Comptabilite/**/PlanDeComptesSociete*",
+    "app/Filament/Societe/**/GrandLivre*",
+    "app/Filament/Societe/**/Balance*",
+    "app/Filament/Societe/**/PlanDeComptes*",
+    "tests/**/GrandLivre*",
+    "tests/**/Balance*",
+    "tests/**/PlanDeComptes*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/plan-de-comptes-et-editions",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L37",
+    "L102",
+    "L54"
+   ]
+  },
+  {
+   "id": "societe/immobilisations",
+   "titre": "Immobilisations",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Immobilisations",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements, gestes pour qui tient la comptabilité"
+    },
+    {
+     "libelle": "Immobilisations (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI »)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier qui tient la comptabilité de la société"
+    }
+   ],
+   "vient_de": [
+    "societe/immobilisations"
+   ],
+   "description": "Fiches d'immobilisation, plan d'amortissement, registre des immobilisations et des amortissements.",
+   "paths": [
+    "app/Domain/Comptabilite/**/Immobilisation*",
+    "app/Domain/Comptabilite/**/Amortissement*",
+    "app/Filament/Societe/**/Immobilisations*",
+    "tests/**/Immobilisations*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/ecritures-comptables",
+    "commun/cloture-et-comptes-annuels",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L104",
+    "L61"
+   ]
+  },
+  {
+   "id": "societe/cloture-de-l-exercice",
+   "titre": "Clôture de l’exercice",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Clôture de l’exercice",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements, gestes pour qui tient la comptabilité"
+    },
+    {
+     "libelle": "Arrêter les comptes",
+     "sorte": "page hors menu",
+     "comptes": "Qui tient la comptabilité"
+    },
+    {
+     "libelle": "Travaux d’inventaire, Clôture, Comptes annuels et liasse (sous-onglets de « Comptabilité » du dossier en « Tenue dans PILIQI »)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier qui tient la comptabilité de la société"
+    }
+   ],
+   "vient_de": [
+    "societe/cloture-de-l-exercice"
+   ],
+   "description": "Travaux d'inventaire, arrêté des comptes, comptes annuels et liasse, clôture et à-nouveaux ; leurs règles sont dans commun/cloture-et-comptes-annuels.",
+   "paths": [
+    "app/Domain/Comptabilite/**/ArreteDesComptes*",
+    "app/Domain/Comptabilite/**/ANouveaux*",
+    "app/Filament/Societe/**/ClotureDeLExercice*",
+    "app/Filament/Societe/**/ArreterLesComptes*",
+    "tests/**/ClotureExercice*",
+    "tests/**/ArreterLesComptes*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/versions-des-regles-fiscales",
+    "commun/cloture-et-comptes-annuels",
+    "commun/banque-et-rapprochement",
+    "commun/controles-comptables",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L104"
+   ]
+  },
+  {
+   "id": "societe/fichier-des-ecritures",
+   "titre": "Fichier des écritures",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Fichier des écritures",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire (absent du menu de l’administrateur) ; expert-comptable déclaré depuis « Comptabilité »"
+    },
+    {
+     "libelle": "Fichier des écritures (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI »)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier qui tient la comptabilité de la société"
+    }
+   ],
+   "vient_de": [
+    "societe/fichier-des-ecritures"
+   ],
+   "description": "FEC de la société : production, contrôle, production à nouveau, téléchargement ; ses règles sont dans commun/fichier-des-ecritures.",
+   "paths": [
+    "app/Domain/Comptabilite/**/FichierDesEcritures*",
+    "app/Filament/Societe/**/FichierDesEcritures*",
+    "tests/**/FichierDesEcritures*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/fichier-des-ecritures",
+    "commun/banque-et-rapprochement",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L37"
+   ]
+  },
+  {
+   "id": "societe/donnees-personnelles",
+   "titre": "Données personnelles",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Données personnelles",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire et administrateur de tous les établissements"
+    },
+    {
+     "libelle": "Données personnelles (panneau de l’établissement)",
+     "sorte": "entrée de menu",
+     "comptes": "Responsable de l’établissement, pour noter une demande"
+    },
+    {
+     "libelle": "Données personnelles (menu de l’espace du cabinet)",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet, pour les données du cabinet"
+    },
+    {
+     "libelle": "Après votre départ",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire d’une société résiliée, jusqu’à son effacement"
+    }
+   ],
+   "vient_de": [
+    "societe/donnees-personnelles"
+   ],
+   "description": "Demandes des personnes et leur réponse, export d'une personne, limitation, registres, avis de violation, effacement au bout des dix ans et départ de la société.",
+   "paths": [
+    "app/Domain/Rgpd/**/ReponseDemande*",
+    "app/Domain/Rgpd/**/ExportPersonne*",
+    "app/Domain/Rgpd/**/Limitation*",
+    "app/Domain/Rgpd/**/RegistreDesTraitements*",
+    "app/Domain/Rgpd/**/AvisDeViolation*",
+    "app/Domain/Rgpd/**/ApresVotreDepart*",
+    "app/Filament/Societe/**/DonneesPersonnelles*",
+    "app/Filament/Societe/**/ApresVotreDepart*",
+    "tests/**/DonneesPersonnelles*",
+    "tests/**/ApresVotreDepart*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/a-faire",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L80",
+    "L05"
+   ]
+  },
+  {
+   "id": "societe/integrations",
+   "titre": "Intégrations",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Intégrations",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire ; administrateur de tous les établissements en lecture"
+    }
+   ],
+   "vient_de": [
+    "societe/integrations"
+   ],
+   "description": "Compte Stripe de la société connecté par Stripe Connect et son état, au niveau de la société ; le lien de paiement, le passage, les contestations et les remboursements signalés sont dans commun/lien-de-paiement.",
+   "paths": [
+    "app/Domain/Facturation/**/ConnexionStripe*",
+    "app/Domain/Facturation/**/CompteStripeSociete*",
+    "app/Filament/Societe/**/Integrations*",
+    "tests/**/Integrations*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/lien-de-paiement",
+    "commun/double-authentification",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet",
+    "commun/commission-du-paiement-en-ligne"
+   ],
+   "lots": [
+    "L82"
+   ]
+  },
+  {
+   "id": "societe/abonnement",
+   "titre": "Abonnement",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire ; administrateur de tous les établissements en lecture"
+    },
+    {
+     "libelle": "Abonnement (menu de l’espace du cabinet)",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet"
+    },
+    {
+     "libelle": "Changer le moyen de paiement (carte de l’« À faire » de l’accueil du cabinet)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire du cabinet"
+    },
+    {
+     "libelle": "S’abonner (premières étapes et page « Votre essai gratuit est terminé »)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire"
+    }
+   ],
+   "vient_de": [
+    "societe/abonnement"
+   ],
+   "description": "Abonnement de la société : « S’abonner », qui paie le premier mois ou l’année, prend le SIREN et fait partir le courrier ; forfait et fonctions en vigueur, factures de PILIQI lues (émises par editeur/abonnements), moyen de paiement, impayé et suspension, résiliation, réactivation, changement de prix. Place des documents déposés (place_documents, une ligne par société, tenue par l’action de dépôt que les autres parties appellent).",
+   "paths": [
+    "app/Domain/Abonnements/**/AbonnementSociete*",
+    "app/Domain/Abonnements/**/MoyenDePaiement*",
+    "app/Domain/Abonnements/**/Impaye*",
+    "app/Domain/Abonnements/**/Resiliation*",
+    "app/Domain/Abonnements/**/Reactivation*",
+    "app/Filament/Societe/**/Abonnement*",
+    "tests/**/Abonnement*",
+    "app/Domain/Abonnements/**/PlaceDesDocuments*",
+    "tests/**/PlaceDesDocuments*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/versions-des-regles-fiscales",
+    "commun/cabinets-et-liens",
+    "commun/a-faire",
+    "commun/double-authentification",
+    "commun/conditions-generales",
+    "commun/lecture-seule-et-fermeture",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet",
+    "commun/commission-du-paiement-en-ligne"
+   ],
+   "lots": [
+    "L83",
+    "L11",
+    "L90"
+   ]
+  },
+  {
+   "id": "societe/fonctions-et-options",
+   "titre": "Changer vos fonctions et vos options",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Ajouter des fonctions / Changer vos fonctions et vos options (depuis « Abonnement »)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire"
+    },
+    {
+     "libelle": "Choisir vos fonctions (premières étapes)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire"
+    },
+    {
+     "libelle": "Passer à l’année / Revenir au mois (depuis « Abonnement »)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire"
+    }
+   ],
+   "vient_de": [
+    "societe/formules-et-fonctions"
+   ],
+   "description": "Le forfait et les neuf fonctions de la carte, leurs liens et le plafond de 79 € HT, les options (établissements, comptes, factures en plus), « Stockage », l’ajout et le retrait d’une fonction et leurs gardes, la garde commune des fonctions, les prix gardés, le paiement à l’année, le forfait propre lu dans l’espace de la société. Tables : fonctions_societe, reglages_abonnement ; prix lus dans tarifs_abonnement et tarifs_fonctions (editeur/abonnements) et tarifs_propres (editeur/societes).",
+   "paths": [
+    "app/Domain/Abonnements/**/Fonction*",
+    "app/Domain/Abonnements/**/GardeDesFonctions*",
+    "app/Domain/Abonnements/**/OptionAbonnement*",
+    "app/Domain/Abonnements/**/FacturesComptees*",
+    "app/Domain/Abonnements/**/PaiementAnnuel*",
+    "app/Filament/Societe/**/ChangerVosFonctions*",
+    "app/Filament/Societe/**/Fonctions*",
+    "tests/**/Fonctions*",
+    "tests/**/ChangerVosFonctions*",
+    "app/Domain/Abonnements/**/CompterFacture*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/versions-des-regles-fiscales",
+    "commun/double-authentification",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L90",
+    "L83",
+    "L09",
+    "L48",
+    "L84",
+    "L21"
+   ]
+  },
+  {
+   "id": "societe/assistance",
+   "titre": "Assistance de PILIQI",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Assistance de PILIQI",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire seul (refusé à un administrateur)"
+    },
+    {
+     "libelle": "Assistance de PILIQI (menu de l’espace du cabinet)",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet"
+    }
+   ],
+   "vient_de": [
+    "societe/assistance"
+   ],
+   "description": "Ouvertures de l'espace par l'éditeur vues par la société (assistance demandée, incident, réquisition), leurs pages lues et leur fermeture par le propriétaire ; les règles des ouvertures sont dans commun/ouvertures-de-l-editeur et leurs tables à editeur/ouvertures.",
+   "paths": [
+    "app/Domain/Editeur/**/DemandeDAssistance*",
+    "app/Domain/Editeur/**/FermetureOuverture*",
+    "app/Filament/Societe/**/AssistanceDePiliqi*",
+    "tests/**/AssistanceDePiliqi*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/ouvertures-de-l-editeur",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L84"
+   ]
+  },
+  {
+   "id": "societe/controles",
+   "titre": "Contrôles",
+   "espace": "societe",
+   "boutons": [
+    {
+     "libelle": "Contrôles",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire, pour qui tient la comptabilité de la société (absent du menu de l’administrateur)"
+    }
+   ],
+   "vient_de": [
+    "societe/controles"
+   ],
+   "description": "Page « Contrôles » de la comptabilité de la société, pour qui la tient (écrans N17.9) : les contrôles du dossier d’un cabinet, calculés par le même code et de la même façon sur les soldes de la société, sans cycles ni visas ; calcul à l’ouverture de la page après un changement, au figement d’un mois et par « Relancer les contrôles », jamais à chaque écriture ; résultat gardé avec la date de son calcul ; un contrôle en anomalie n’empêche la clôture que là où une règle de clôture le dit. Ce n’est pas l’onglet « Contrôles » d’un dossier (cabinet/controles) : ses résultats sont ceux de la société, sans dossier ni cycle de révision, et la révision (feuilles maîtresses, visas, seuil de signification) reste au cabinet. Règle : comptabilite-cloture-banque-et-tresorerie.md:47, dans commun/controles-comptables.",
+   "paths": [
+    "app/Filament/Societe/**/Controles*",
+    "tests/Feature/Societe/Controles*",
+    "tests/Browser/Societe/Controles*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/outillage",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/ecritures-comptables",
+    "commun/controles-comptables",
+    "commun/cloture-et-comptes-annuels",
+    "commun/banque-et-rapprochement",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/organisation",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L104"
+   ]
+  }
+ ],
+ "parties_d_autres_espaces": [
+  {
+   "bouton": "« À faire » de « Mon expert-comptable » (page 089, cartes « Répondre » du tableau de bord) et « Mon expert-comptable »",
+   "partie": "cabinet/echanges",
+   "raison": "Demandes de documents et questions du dossier auxquelles la société répond, et page des échanges avec l’expert-comptable déclaré (comptes-et-equipe.md, « Mon expert-comptable »)."
+  },
+  {
+   "bouton": "Ma déclaration de revenus",
+   "partie": "cabinet/foyer-fiscal",
+   "raison": "Pages du foyer fiscal du dirigeant tenu par le cabinet, sans rien lire de la société."
+  },
+  {
+   "bouton": "Les caisses (espace de la société)",
+   "partie": "etablissement/les-caisses",
+   "raison": "Relevés des caisses personnelles de chaque établissement : les mêmes données que « Ma caisse » et « Les caisses » du panneau."
+  },
+  {
+   "bouton": "Paiement en ligne (panneau de l’établissement, page non ouverte)",
+   "partie": "etablissement/paiement-en-ligne",
+   "raison": "L’écran N23.7 « Paiement en ligne : page non ouverte » est une page du panneau de l’établissement ; il quitte l’ancienne partie societe/banque."
+  },
+  {
+   "bouton": "Aide et contact (menu du compte)",
+   "partie": "site-public/aide-et-contact",
+   "raison": "Le menu du compte ouvre dans un nouvel onglet la page publique de ce nom (ecrans.md:75) ; ses écrans E21.5-n13-aide-et-contact-exercer-mes-droits, E25.5-aide-et-contact-demande et E25.5-aide-et-contact-formulaire (en-tête public) y vont par « ecrans »."
+  },
+  {
+   "bouton": "Règles fiscales [version] · Veille et mises à jour (pied du menu)",
+   "partie": "commun/veille-et-mises-a-jour",
+   "raison": "Page des versions des règles fiscales, commune à tous les espaces ; ses règles sont dans commun/versions-des-regles-fiscales, que nomment les parties de la société qui en dépendent."
+  },
+  {
+   "bouton": "Dossier du menu (espace du cabinet) : dossier sans signataire, geste refusé par le rôle, gestionnaire de paie",
+   "partie": "cabinet/synthese",
+   "raison": "Quatre écrans de l’espace du cabinet rangés à tort dans l’ancienne partie societe/mon-cabinet."
+  },
+  {
+   "bouton": "Opposition à une récupération ou à un transfert (e-mail, « À faire », cloche)",
+   "partie": "editeur/recuperations",
+   "raison": "La page « Je m’oppose » (N25.20) écrit dans la procédure de récupération ou de transfert (demandes_recuperation, recuperations_propriete) et suit administration-de-l-editeur.md:50, rangées dans editeur/recuperations ; la page ne lit que la procédure en cours (:95)."
+  }
+ ],
+ "communs_proposes": [
+  {
+   "id": "commun/ecritures-comptables",
+   "sujet": "Écritures comptables de PILIQI : enregistrement en ajout seul, brouillard, pièce et validation, numérotation continue, mois figés, éditions du livre-journal et du grand livre (comptabilite.md:24-38) ; écritures générées par chaque document et chaque événement et leurs journaux (:39-60) ; remboursement noté et liste « Remboursements à rapprocher » (:61-64) ; comptes de PILIQI (:65-70). Suivi par tout ce qui crée ou lit une écriture : documents de vente, achats, charges, TVA, banque, lettrage, stock, immobilisations, clôture, FEC, écritures, grand livre et balance, et la comptabilité d’un dossier du cabinet (production-comptable-du-cabinet.md, « même code et mêmes règles »). Il ne tient aucune table : ecritures et lignes_ecriture sont à cabinet/ecritures (tables d’un dossier, niveau Cabinet), pcg_comptes à societe/grand-livre-et-balance.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Comptabilite/**/Ecriture*",
+    "app/Domain/Comptabilite/**/Journal*",
+    "app/Domain/Comptabilite/**/CompteDePiliqi*",
+    "tests/**/Ecriture*"
+   ],
+   "taille_estimee": 17906
+  },
+  {
+   "id": "commun/tresorerie-et-impots",
+   "sujet": "Bloc « Trésorerie, impôts et taxes (décision de Claude, option recommandée) » entier (comptabilite-cloture-banque-et-tresorerie.md:48-53) : la ligne mère et ses sous-points, page « Trésorerie » et son onglet « Semaines à venir » (:49-50), page « Impôts et taxes », ce qu’y fait l’expert-comptable déclaré et l’estimation de l’impôt sur les sociétés remise par le cabinet (:51-53). Nommé par societe/tresorerie et societe/impots-et-taxes, qui gardent chacune leurs écrans.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Comptabilite/**/Tresorerie*",
+    "app/Domain/Comptabilite/**/ImpotsEtTaxes*",
+    "app/Filament/Societe/**/Tresorerie*",
+    "app/Filament/Societe/**/ImpotsEtTaxes*",
+    "tests/**/Tresorerie*",
+    "tests/**/ImpotsEtTaxes*"
+   ],
+   "taille_estimee": 2349
+  },
+  {
+   "id": "commun/stock",
+   "sujet": "Stock des établissements : grand livre du stock et ses mouvements (vente, avoir, achat, inventaire, livre de police) et vente au-delà du stock disponible (achats-et-stock.md:61-65, :67-71) ; ajustement du stock à la main, comptage, casse et don, état du stock à une date (:72-88), limites (:94) et isolation du stock avancé (:95). Nommé par les parties qui font bouger le stock (etablissement/caisse, factures, avoirs, produits, factures-d-achat, avoirs-fournisseur, inventaire-d-ouverture, livre-de-police) et par celles qui le lisent (etablissement/telecharger-les-documents, societe/stock-et-occasions, societe/etablissements, cabinet/ventes-et-achats). Il porte aussi la ligne mère du thème, achats-et-stock.md:21 (seul un établissement qui a coché « Revente d’articles » a des produits suivis en stock, des achats de marchandises et un stock).",
+   "vient_de": [
+    "etablissement/produits"
+   ],
+   "paths": [
+    "**/*{VenteSansStock,StockInsuffisant,ManqueDeStock,MouvementStock,StockLedger,DecrementerStock,RestaurerStock,IncrementerStock}*",
+    "**/*{VenteSansStock,StockInsuffisant,ManqueDeStock,MouvementStock,StockLedger,DecrementerStock,RestaurerStock,IncrementerStock}*/**",
+    "app/Domain/Stock/**/FicheDeStock*",
+    "app/Domain/Stock/**/Comptage*",
+    "app/Domain/Stock/**/Casse*",
+    "app/Domain/Stock/**/DonDeStock*",
+    "app/Domain/Stock/**/AjustementDuStock*",
+    "app/Domain/Stock/**/EtatDuStock*",
+    "tests/**/Comptage*",
+    "tests/**/EtatDuStock*"
+   ],
+   "taille_estimee": 12599
+  },
+  {
+   "id": "commun/lecture-seule-et-fermeture",
+   "sujet": "Société ou établissement suspendu, fermé, résilié ou révoqué : lecture seule partout (consultation et téléchargements), ce qui continue (clôtures, statuts, e-reporting, preuves d’exonération), fermeture et réouverture d’un établissement par la société, carte d’un établissement fermé, cession par le propriétaire, aucune suppression d’une société ni d’un établissement, SIRET réservé (societe-et-etablissements.md:18-28, la ligne mère :18 et tous ses sous-points). Nommé par societe/etablissements, societe/identite et societe/abonnement ; chaque partie qui écrit, dans le panneau de l’établissement, dans l’espace de la société et pour un cabinet sur un client, a à le nommer.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Tenancy/**/LectureSeule*",
+    "app/Domain/Tenancy/**/FermetureEtablissement*",
+    "app/Domain/Tenancy/**/ReouvertureEtablissement*",
+    "app/Domain/Tenancy/**/CessionEtablissement*",
+    "app/Http/Middleware/*LectureSeule*",
+    "tests/**/LectureSeule*"
+   ],
+   "taille_estimee": 4402
+  },
+  {
+   "id": "commun/verification-par-courrier",
+   "sujet": "Vérification d’une société par courrier recommandé (inscription-et-verification.md:18, ligne mère qui porte la règle du SIREN unique, et :24-46, trois blocs entiers) : envoi du courrier, son code, son QR code, son destinataire et son adresse, nouveau courrier et dépôt de pièces (:24-35) ; validation par le code ou par l’invitation acceptée d’un cabinet, attente du SIREN, page « Vérification » (:36-41) ; personne qui saisit le code et adresse de connexion du propriétaire (:42-46). Lu par societe/verification (« Vérification » et « Saisir le code du courrier »), cabinet/verification (blocs du courrier de « Vérification du cabinet », dont la société est vérifiée comme toute autre), acces/inscription (courrier qui part à la création de la société), acces/connexion (test anti-robot de « Mot de passe oublié » et adresse de connexion qui ne sert qu’une fois confirmée, :32, :45, :46), societe/cabinet-comptable (validation par l’invitation d’un cabinet), editeur/a-traiter (pièces déposées) et editeur/recuperations (même procédure postale, :59).",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Tenancy/**/CodeDuCourrier*",
+    "app/Domain/Tenancy/**/PieceVerification*",
+    "app/Domain/Tenancy/**/VerificationSociete*",
+    "app/Integrations/EnvoiRecommande/**",
+    "app/Filament/Societe/**/CodeDuCourrier*",
+    "app/Filament/Cabinet/Pages/Verification*",
+    "tests/**/CodeDuCourrier*"
+   ],
+   "taille_estimee": 7749
+  }
+ ],
+ "regles": [
+  {
+   "id": "tableau-de-bord.md:42",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:43",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:44",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:45",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:46",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:47",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:48",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:49",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:60",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:16",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:38",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinets.md:59",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:60",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:61",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:62",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:63",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:64",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:65",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:66",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:67",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:68",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:69",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:70",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:71",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:72",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:37",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinets.md:15",
+   "partie": "societe/cabinet-comptable"
+  },
+  {
+   "id": "cabinets.md:16",
+   "partie": "societe/cabinet-comptable"
+  },
+  {
+   "id": "cabinets.md:73",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:74",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:75",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:76",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:77",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:78",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:79",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:80",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:81",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:82",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:83",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:84",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:85",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:86",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:87",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:88",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:89",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:90",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:91",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:92",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:93",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:94",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:95",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "comptes-et-equipe.md:48",
+   "partie": "societe/comptes"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:55",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:56",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:57",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:58",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:59",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:60",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:61",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite.md:24",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:25",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:26",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:27",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:28",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:29",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:30",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:31",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:32",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:33",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:34",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:35",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:36",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:37",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:38",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:39",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:40",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:41",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:42",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:43",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:44",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:45",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:46",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:47",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:48",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:49",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:50",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:51",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:52",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:53",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:54",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:55",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:56",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:57",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:58",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:59",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:60",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:61",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:62",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:63",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:65",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:66",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:67",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:68",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:69",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:70",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "comptabilite.md:77",
+   "partie": "societe/tenue-de-l-exercice"
+  },
+  {
+   "id": "lois-a-relire.md:193",
+   "partie": "societe/cloture-de-l-exercice"
+  },
+  {
+   "id": "lois-a-relire.md:195",
+   "partie": "societe/cloture-de-l-exercice"
+  },
+  {
+   "id": "lois-a-relire.md:196",
+   "partie": "societe/tenue-de-l-exercice"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:34",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:35",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:36",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:37",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:38",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:39",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:40",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:41",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:42",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:43",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:44",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:45",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:46",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite.md:64",
+   "partie": "commun/ecritures-comptables"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:48",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:66",
+   "partie": "societe/banque"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:68",
+   "partie": "societe/banque"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:47",
+   "partie": "commun/controles-comptables"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:48",
+   "partie": "commun/tresorerie-et-impots"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:49",
+   "partie": "commun/tresorerie-et-impots"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:50",
+   "partie": "commun/tresorerie-et-impots"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:51",
+   "partie": "commun/tresorerie-et-impots"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:52",
+   "partie": "commun/tresorerie-et-impots"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:53",
+   "partie": "commun/tresorerie-et-impots"
+  },
+  {
+   "id": "charges-et-tva.md:81",
+   "partie": "societe/charges"
+  },
+  {
+   "id": "charges-et-tva.md:82",
+   "partie": "societe/charges"
+  },
+  {
+   "id": "societe-et-etablissements.md:18",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:19",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:20",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:21",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:22",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:23",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:24",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:25",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:26",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:27",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:28",
+   "partie": "commun/lecture-seule-et-fermeture"
+  },
+  {
+   "id": "societe-et-etablissements.md:54",
+   "partie": "societe/etablissements"
+  },
+  {
+   "id": "societe-et-etablissements.md:55",
+   "partie": "societe/etablissements"
+  },
+  {
+   "id": "regime-micro-et-reel.md:31",
+   "partie": "societe/ecritures"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:15",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:16",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:17",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:18",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:19",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:20",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:21",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:22",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:23",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:24",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:25",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:26",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:27",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:28",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:29",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:30",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:31",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:32",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:33",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:34",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:35",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:36",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:37",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:38",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:39",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:40",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:41",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:42",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:43",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "territoires-et-ventes-hors-de-france.md:44",
+   "partie": "commun/ventes-hors-de-france"
+  },
+  {
+   "id": "abonnements-formules.md:33",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:34",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:35",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:36",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:37",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:38",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:39",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:40",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:41",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:47",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:48",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:49",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:50",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:51",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "abonnements-formules.md:52",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "achats-et-stock.md:72",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:73",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:74",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:75",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:76",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:77",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:78",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:79",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:80",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:81",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:82",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:83",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:84",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:85",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:86",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:87",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:88",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:94",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:95",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:89",
+   "partie": "societe/etablissements"
+  },
+  {
+   "id": "achats-et-stock.md:90",
+   "partie": "societe/etablissements"
+  },
+  {
+   "id": "achats-et-stock.md:91",
+   "partie": "societe/etablissements"
+  },
+  {
+   "id": "achats-et-stock.md:92",
+   "partie": "societe/etablissements"
+  },
+  {
+   "id": "achats-et-stock.md:93",
+   "partie": "societe/etablissements"
+  },
+  {
+   "id": "administration-de-l-editeur.md:32",
+   "partie": "commun/espace-de-l-editeur"
+  },
+  {
+   "id": "administration-de-l-editeur.md:44",
+   "partie": "commun/ouvertures-de-l-editeur"
+  },
+  {
+   "id": "inscription-et-verification.md:24",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:25",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:26",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:27",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:28",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:29",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:30",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:31",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:32",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:33",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:34",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:35",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:36",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:37",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:38",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:39",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:40",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:41",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:42",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:43",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:44",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:45",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:46",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "inscription-et-verification.md:18",
+   "partie": "commun/verification-par-courrier"
+  },
+  {
+   "id": "abonnements-formules.md:54",
+   "partie": "societe/fonctions-et-options"
+  },
+  {
+   "id": "place-des-documents.md:22",
+   "partie": "societe/abonnement"
+  },
+  {
+   "id": "abonnements.md:98",
+   "partie": "societe/abonnement"
+  }
+ ]
+}

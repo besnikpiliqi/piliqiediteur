@@ -1,0 +1,217 @@
+   OBJECT STORAGE
+   CHOISIR
+   LE BON MODE                                                                                                 OBJECT
+                                                                                                               STORAGE
+   DE DÉPLOIEMENT
+
+
+
+
+                                                        RÉGION                                                       RÉGION
+
+                                                      1-AZ                                                          3-AZ                                             LOCAL ZONES
+
+
+
+
+                                                        RÉGION                                                       RÉGION
+
+                                                      1-AZ                                                          3-AZ                                             LOCAL ZONES
+                                   Pour les besoins                                                    Adapté aux applications                           Conçu pour rapprocher
+                                généraux de stockage                                                    critiques nécessitant                         les données des utilisateurs
+                              et de sauvegarde, oﬀrant                                                 une haute disponibilité                          finaux, réduire la latence
+                                une résilience de base                                                   avec une tolérance                          et garantir la conformité locale
+                                avec un coût optimisé                                                   aux pannes renforcée
+
+
+
+                           Une région 1-AZ utilise une seule                                         Les régions 3-AZ sont composées                      Les Local Zones permettent de
+                           zone de disponibilité comprenant                                          de trois zones de disponibilité                      rapprocher les services OVHcloud
+                           un ou plusieurs datacenters avec une                                      indépendantes, chacune étant                         des utilisateurs finaux, réduisant
+                           redondance 2N+1. Elle protège                                             isolée au niveau de l’alimentation,                  ainsi la latence et garantissant le
+                           contre les défaillances de serveurs                                       du refroidissement et du réseau,                     respect     des    réglementations
+                           et de disques, mais peut être                                             garantissant une véritable isolation                 locales en matière de données. Ces
+                           vulnérable    aux     pannes      de                                      des pannes. Cette architecture                       zones      sont     particulièrement
+                           datacenter, ce qui peut impacter                                          assure la disponibilité des services                 adaptées       aux       applications
+                           l’accès aux données en cas                                                même en cas d’interruption totale                    nécessitant des temps de réponse
+                           d’indisponibilité     du      centre                                      d’une zone de disponibilité.                         minimaux.
+                           d’hébergement.
+
+
+
+
+OBJECT STORAGE
+           RÉGION
+
+        1-AZ                                                                                                 RÉSISTANCE AUX PANNES                                            BESOINS
+
+                                                                                                             Tolérance aux pannes au niveau serveur :                         Solution éprouvée et fiable.
+                                                                                                             maintien du service même en cas
+                                                                                                             de défaillance d’un serveur individuel.                          Rentabilité optimale.
+ASSUREZ                                                                                                      Protection contre les pannes                                     Flexibilité et une évolutivité
+LA PÉRENNITÉ                                                                                                 de serveur et de disque.                                         adaptées aux besoins, permettant
+                                                                                                                                                                              une personnalisation selon
+DE VOTRE ENTREPRISE !                                                                                        En cas de perte du datacenter,
+                                                                                                             les données peuvent être
+                                                                                                             perdues ou temporairement
+                                                                                                                                                                              les exigences métier.
+Tarifs compétitifs, pas de compromis                                                                         indisponibles.
+sur les performances de stockage.
+
+
+À PARTIR DE
+
+
+
+
+~€7                                    To/
+                                       par mois*
+* Le prix mensuel est une estimation basée sur une moyenne de 730
+  heures par mois. La facturation réelle est calculée en fonction du
+                                                                                     Rentabilité
+                                                                                     Protection contre les
+                                                                                     défaillances de rack
+                                                                                     de serveurs et de disques.
+                                                                                                                                          ALLEZ PLUS LOIN
+                                                                                                                                          AVEC LA RÉPLICATION ASYNCHRONE
+                                                                                                                                          Améliorez la résilience de vos applications et de vos données en
+  nombre de GiB par heure. Veuillez consulter le site web pour plus de
+  détails sur la tarification.
+                                                                                     Engagement de niveau                                                                                                       En savoir plus
+                                                                                     de service (SLA) de 99,9 %.                          répliquant celles-ci de manière fluide entre diﬀérentes régions.
+
+
+
+
+OBJECT STORAGE
+
+           RÉGION
+                                                                                                             RÉSISTANCE AUX PANNES                                              BESOINS
+        3-AZ
+                                                                                                             Tolérance aux pannes au niveau serveur :                           Architecture 3-AZ essentielle
+                                                                                                             service ininterrompu malgré la défaillance                         pour une résilience maximale.
+                                                                                                             d’un serveur individuel.
+                                                                                                                                                                                Répond aux exigences de haute
+ASSUREZ LA CONTINUITÉ                                                                                        Les données restent accessibles en
+                                                                                                             lecture/écriture même en cas de panne
+                                                                                                                                                                                disponibilité pour assurer
+                                                                                                                                                                                la continuité des activités
+DE VOS APPLICATIONS !                                                                                        d’une zone.
+
+                                                                                                             Pas de protection complète contre
+                                                                                                                                                                                sans interruption.
+
+                                                                                                                                                                                Conforme aux réglementations
+Haute disponibilité intégrée,                                                                                un sinistre régional.                                              et aux exigences de conformité.
+idéale pour les applications critiques.
+
+
+
+À PARTIR DE
+
+
+
+
+~€14
+                                                                                         Les données restent
+                                                                                         accessibles en lecture/
+                                                    To/                                  écriture même en cas
+                                                                                         de panne d’une zone.
+                                                    par mois*                            Scénarios nécessitant
+                                                                                         une haute disponibilité.                            ALLEZ PLUS LOIN
+* Le prix mensuel est une estimation basée sur une moyenne de 730 heures par                                                                 AVEC LA RÉPLICATION ASYNCHRONE
+  mois. La facturation réelle est calculée en fonction du nombre de GiB par
+  heure. Veuillez consulter le site web pour plus de détails sur la tarification.
+                                                                                         Engagement de niveau                                Améliorez la résilience de vos applications et de vos données en   En savoir plus
+                                                                                         de service (SLA) de 99,99 %.                        répliquant celles-ci de manière fluide entre diﬀérentes régions.
+
+
+
+
+OBJECT STORAGE
+
+
+     LOCAL ZONES
+                                                                                                             RÉSISTANCE AUX PANNES                                            BESOINS
+
+                                                                                                             Tolérance aux pannes au niveau serveur :                           Axé sur un accès à faible latence
+                                                                                                             service ininterrompu malgré                                        dans des zones géographiques
+GARANTISSEZ                                                                                                  la défaillance d’un serveur individuel.                            spécifiques.
+
+LA SATISFACTION                                                                                                                                                                 Proximité garantie pour
+                                                                                                                                                                                l’edge computing, la diﬀusion
+DE VOS CLIENTS !                                                                                                                                                                de contenus multimédias
+                                                                                                                                                                                et les applications sensibles
+Axé sur un accès à faible latence                                                                                                                                               à la latence.
+et la localisation des données.
+
+À PARTIR DE
+
+
+
+
+~€18
+                                                                                          Faible latence pour
+                                                   To/                                    le traitement local.
+                                                                                          Plus proche des
+                                                   par mois*                              utilisateurs finaux.
+* Le prix mensuel est une estimation basée sur une moyenne de 730 heures par
+  mois. La facturation réelle est calculée en fonction du nombre de GiB par heure.        Engagement de niveau
+  Veuillez consulter le site web pour plus de détails sur la tarification.                de service (SLA) de 99,99 %.
+
+
+
+
+                                                                                      2 CLASSES                                 1 CLASSE                                                 1 CLASSE
+                                                                                     HAUTE PERFORMANCE                             STANDARD                                                 STANDARD
+                                                                                         & STANDARD
+ COMPAREZ                                                                                 RÉGION                                     RÉGION
+ ET FAITES                                                                               1-AZ                                      3-AZ                                           LOCAL ZONES
+ LE BON CHOIX !
+
+
+
+
+                                                                                                                            Trois zones de disponibilité
+ STRUCTURE DE DÉPLOIEMENT                                                   Zone de disponibilité unique
+                                                                                                                                   indépendantes
+                                                                                                                                                                                Zone de disponibilité unique
+
+
+
+ REDONDANCE                                                                   Redondance interne 2N+1                         Redondance inter-zones                                Triple réplication locale
+
+                                                                               Limitée en cas de panne                                                                            Limitée en cas de panne
+                                                                            de datacenter, protégée contre                       Maintenue entre                               de datacenter, protégée contre
+ DISPONIBILITÉ DES DONNÉES                                                    les défaillances de serveur                   les zones de disponibilité.                          les défaillances de serveur
+                                                                                     et de disque.                                                                                      et de disque.
+                                                                                                                         Faible pour les utilisateurs finaux
+                                                                              Faible pour les utilisateurs                proches et ultra-faible entre les                      Faible pour les utilisateurs
+ LATENCE
+                                                                                    finaux proches                             zones de disponibilité                                  finaux proches
+
+
+                                                                              Applications polyvalentes                 Applications critiques et sensibles                        Applications régionales
+ CAS D’USAGE IDÉAL                                                                 et sauvegardes                                à la disponibilité                                et sensibles à la latence
+
+                                                                                                                                                                                Dépendant de la zone locale
+                                                                                                                                Plus élevé en raison                            spécifique et des exigences
+ COÛT                                                                                   Inférieur
+                                                                                                                             d’une redondance accrue                            de performance en matière
+                                                                                                                                                                                        de latence.
+
+
+
+
+                                             Selon votre mode de déploiement
+            (Région ou Local Zone), Object Storage compatible avec Amazon S3, les fonctionnalités peuvent varier.
+
+
+                                                         Consultez nos tarifs                       Voir les prix          Suivez notre roadmap                  En savoir plus
+
+
+
+
+                                                                                                                 OBJECT
+                                                                                                                 STORAGE
+

@@ -1,0 +1,101 @@
+DSN · dossier sans signataire
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · le fond suit la disposition de l'écran du modèle, comme la page N18.2-dsn-teletransmise-piliqi-option-question-q18-2 refaite dans le lot W24h ; la fenêtre, le menu ou le bandeau ouvert dessus ne change pas (nouveau-piliqi.md l. 19).
+Nouvel écran · N18.2 sur un dossier sans signataire valable : rien ne se note.
+Ajout · « Ce dossier n'a pas de signataire : rien ne se dépose, ne se note ni ne se remet. » : « Noter le dépôt de la DSN » est refusé sans signataire valable (D2 ; equipe-du-cabinet.md l. 30).
+Données fixes · état illustratif : le signataire de 0655, Claire D., a une qualité vérifiée dans la maquette.
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · le dossier est 0702 Maison Ferrand, le dossier sans signataire de R13.4 : en-tête du dossier, équipe (PR, IB, ML, SV, sans signataire), effectif de 6 salariés et chiffres de paie refaits (brut 12 900,00 €, cotisations salariales 2 838,00 €, prélèvement à la source 286,00 €, net 9 776,00 €, charges patronales 2 451,00 €), établissement employeur Lyon (Halles) ; les lignes « Données fixes » ci-dessus, écrites pour 0655, ne valent plus (equipe-du-cabinet.md l. 32 ; missions-du-cabinet.md l. 29 ; QM18, option a).
+Retiré · dans la fenêtre, « Au titre du mandat de Claire D., … n° 14-0042871 » : un dossier sans signataire valable ne note rien, donc aucun mandat n'est nommé (missions-du-cabinet.md l. 29 ; equipe-du-cabinet.md l. 32).
+Ajouté · « Maison Ferrand » (dossier 0702) sous « Mes dossiers », marquée, avec 0641 et 0655 que Sarah V. suit aussi comme gestionnaire de paie (equipe-du-cabinet.md l. 44 ; ecrans.md l. 98 ; QM18, option a).
+Données fixes · Sarah V. est gestionnaire de paie de 0641, 0655 et 0702, comme de 0427 : elle est dans l'équipe de 0702, que R13.4 montre sans signataire (missions-du-cabinet.md l. 15 ; missions-du-cabinet.md l. 21 ; QM18, option a).
+Données fixes · En-tête de 0702 : « Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés » → « Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés » (donnees-fixes-des-images.md l. 123 ; maquette/demo/fictif/m01.js l. 101 à l. 105).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0702, vue par Sarah V., gestionnaire de paie : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » s'ouvre ; « Juridique » et « Conseil et IS » disent seulement « Cette page n'est pas ouverte à votre compte. ». La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Lié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Ce dossier n'a pas de signataire : rien ne se dépose, ne se note ni ne se remet.
+Seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles.
+Votre rôle dans ce dossier : Gestionnaire de paie dépose les pièces de paie et note les DSN
+Salariés
+6
+au journal de paie de novembre
+Brut de novembre
+12 900,00 €
+repris du journal de paie
+Net du mois
+9 776,00 €
+repris du journal de paie
+Charges patronales
+2 451,00 €
+au dépôt du journal
+DSN de novembre · échéance le 15/12/2027
+Pièces de paie déposées
+2 À déposer avant le 15/12
+3 Déposée (notée)
+État À déposer avant le 15/12/2027
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Noter le dépôt de la DSN Déposer les pièces de paie
+Noter le dépôt de la DSN de novembre
+Maison Ferrand · dossier sans signataire
+Ce dossier n'a pas de signataire : la DSN ne se note pas. Le propriétaire du cabinet en est prévenu dans son « À faire ».
+Mois
+[CHAMP Novembre 2027]
+Établissement employeur
+[CHAMP Maison Ferrand · SIRET 00778899500012]
+Date du dépôt
+[CHAMP 13/12/2027]
+Jour ouvré : le dépôt est dû avant le 15/12/2027
+Compte rendu (pièce jointe)
+[CHAMP compte-rendu-dsn-2027-11.pdf]
+État
+[CHAMP Déposée]
+Déposée ou rejetée
+La DSN se dépose hors de PILIQI : aucun envoi ne part d'ici. Noter le dépôt arrête le rappel de l'« À faire ».
+Annuler Noter le dépôt

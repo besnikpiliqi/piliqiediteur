@@ -1,0 +1,534 @@
+{
+ "partie": "cabinet/honoraires-a-facturer",
+ "ecrans": [
+  {
+   "code": "N17.5",
+   "galerie": "Honoraires à facturer",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html",
+     "titre": "Honoraires à facturer"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html",
+     "titre": "Préciser et émettre · honoraires au temps passé"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures.html",
+     "titre": "Honoraires · cinq factures émises · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre.html",
+     "titre": "Honoraires · lecture sans droit de vendre"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.5-honoraires-mettre-de-cote.html",
+     "titre": "Honoraires · mettre de côté"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-N17.5-honoraires-mises-de-cote.html",
+     "titre": "Honoraires à facturer · Mises de côté"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Honoraires à facturer",
+     "À émettre · 6 lignes",
+     "Émises à l’instant · 5 factures",
+     "À émettre · 1 ligne",
+     "Mises de côté · 1 ligne"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "Période",
+       "Nature",
+       "Montant TTC",
+       "État",
+       ""
+      ],
+      "lignes": 6,
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Dossier",
+       "Période",
+       "Nature",
+       "Montant TTC",
+       "Motif",
+       ""
+      ],
+      "lignes": 1,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À émettre · 6 lignesDossierPériodeNatureMontant TTCÉtat0427 Atelier Moreldécembre 2027Forfait mensuel1 068,00 €PrêteÉmettreMettre de côté051",
+     "Émises à l’instant · 5 facturesDossierPériodeNatureMontant TTCÉtat0427 Atelier Moreldécembre 2027Forfait mensuel1 068,00 €ÉmiseFAC-CAB-2027-",
+     "À émettre · 1 ligneDossierPériodeNatureMontant TTCÉtat0641 Mobile Expressnovembre 2027Temps passé · 6,5 h à 110,40 €717,60 €À préciserPrécis",
+     "À émettre · 6 lignesDossierPériodeNatureMontant TTCÉtat0427 Atelier Moreldécembre 2027Forfait mensuel1 068,00 €Prête0512 Hôtel des Tilleulsd",
+     "Mises de côté · 1 ligneDossierPériodeNatureMontant TTCMotif0641 Mobile Expressnovembre 2027Temps passé · 6,5 h à 110,40 €717,60 €Honoraires "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Préciser et émettre",
+     "intitules": [
+      "Préciser et émettre"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Client",
+       "SAS Mobile Express"
+      ],
+      [
+       "Établissement",
+       "Cabinet Exemple · Lyon 2e"
+      ],
+      [
+       "Ligne",
+       "Temps passé, novembre 2027 : 6,5 h à 110,40 €"
+      ],
+      [
+       "Série",
+       "FAC"
+      ],
+      [
+       "Montant HT",
+       "598,00 €"
+      ],
+      [
+       "TVA 20 %",
+       "119,60 €"
+      ],
+      [
+       "Montant TTC",
+       "717,60 €"
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Mettre de côté",
+     "intitules": [
+      "Mettre de côté"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Ajouter des honoraires",
+     "sorte": "mène à",
+     "cible": "WC7 · Ajouter des honoraires · PILIQI",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "À facturer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Mises de côté",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires à facturer · Mises de côté",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Rentabilité",
+     "sorte": "mène à",
+     "cible": "WC8 · Rentabilité des dossiers · PILIQI",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Émettre",
+     "sorte": "mène à",
+     "cible": "N17.5 · Préciser et émettre · honoraires au temps passé",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Mettre de côté",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires · mettre de côté",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Préciser et émettre",
+     "sorte": "mène à",
+     "cible": "N17.5 · Préciser et émettre · honoraires au temps passé",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Émettre les 5 factures prêtes",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires · cinq factures émises · PILIQI",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Mises de côté",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html"
+    },
+    {
+     "libelle": "Émettre",
+     "sorte": "affiche",
+     "cible": "N17.5 · Préciser et émettre · honoraires au temps passé",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html"
+    },
+    {
+     "libelle": "Préciser et émettre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html"
+    },
+    {
+     "libelle": "Ajouter des honoraires",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre.html"
+    },
+    {
+     "libelle": "Rentabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre.html"
+    },
+    {
+     "libelle": "Mettre de côté",
+     "sorte": "affiche",
+     "cible": "N17.5 · Honoraires · mettre de côté",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-17/N17.5-honoraires-mettre-de-cote.html"
+    },
+    {
+     "libelle": "Mettre de côté",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/N17.5-honoraires-mettre-de-cote.html"
+    },
+    {
+     "libelle": "À facturer",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-mises-de-cote.html"
+    },
+    {
+     "libelle": "Remettre à facturer",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-N17.5-honoraires-mises-de-cote.html"
+    }
+   ]
+  },
+  {
+   "code": "WC7",
+   "galerie": "Ajouter des honoraires · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html",
+     "titre": "Ajouter des honoraires · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Honoraires à facturer",
+     "À émettre · 6 lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "Période",
+       "Nature",
+       "Montant TTC",
+       "État",
+       ""
+      ],
+      "lignes": 6,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À émettre · 6 lignesDossierPériodeNatureMontant TTCÉtat0427 Atelier Moreldécembre 2027Forfait mensuel1 068,00 €PrêteÉmettreMettre de côté051"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter des honoraires",
+     "intitules": [
+      "Ajouter des honoraires",
+      "Nature"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Dossier lié",
+       "type": "select",
+       "choix": [
+        "0427 · SAS Atelier Morel"
+       ]
+      },
+      {
+       "libelle": "Mission",
+       "type": "select",
+       "choix": [
+        "Présentation des comptes annuels"
+       ]
+      },
+      {
+       "libelle": "Période",
+       "type": "text"
+      },
+      {
+       "libelle": "Travail en plus",
+       "type": "radio",
+       "nom": "nature"
+      },
+      {
+       "libelle": "Honoraire complémentaire lié à un résultatLa loi interdit cet honoraire pour cette mission.",
+       "type": "radio",
+       "nom": "nature"
+      },
+      {
+       "libelle": "Montant TTC",
+       "type": "text"
+      },
+      {
+       "libelle": "Date de l’accord écrit",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Ajouter des honoraires",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "À facturer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Mises de côté",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Rentabilité",
+     "sorte": "mène à",
+     "cible": "WC8 · Rentabilité des dossiers · PILIQI",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Émettre",
+     "sorte": "mène à",
+     "cible": "N17.5 · Préciser et émettre · honoraires au temps passé",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Mettre de côté",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires · mettre de côté",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Préciser et émettre",
+     "sorte": "mène à",
+     "cible": "N17.5 · Préciser et émettre · honoraires au temps passé",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Émettre les 5 factures prêtes",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires · cinq factures émises · PILIQI",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    },
+    {
+     "libelle": "Ajouter les honoraires",
+     "sorte": "mène à",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-WC7-ajouter-des-honoraires.html"
+    }
+   ]
+  },
+  {
+   "code": "WC8",
+   "galerie": "Rentabilité des dossiers · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-WC8-rentabilite-des-dossiers.html",
+     "titre": "Rentabilité des dossiers · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Honoraires à facturer",
+     "Rentabilité par dossier et par mission · exercice 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "Mission",
+       "Exercice",
+       "Honoraires HT facturés",
+       "Heures saisies",
+       "Par heure"
+      ],
+      "lignes": 13,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Rentabilité par dossier et par mission · exercice 2027DossierMissionExerciceHonoraires HT facturésHeures saisiesPar heure0427 Atelier MorelP"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ajouter des honoraires",
+     "sorte": "mène à",
+     "cible": "WC7 · Ajouter des honoraires · PILIQI",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC8-rentabilite-des-dossiers.html"
+    },
+    {
+     "libelle": "À facturer",
+     "sorte": "mène à",
+     "cible": "WC7 · Ajouter des honoraires · PILIQI",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC8-rentabilite-des-dossiers.html"
+    },
+    {
+     "libelle": "Mises de côté",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC8-rentabilite-des-dossiers.html"
+    },
+    {
+     "libelle": "Rentabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-WC8-rentabilite-des-dossiers.html"
+    }
+   ]
+  }
+ ]
+}

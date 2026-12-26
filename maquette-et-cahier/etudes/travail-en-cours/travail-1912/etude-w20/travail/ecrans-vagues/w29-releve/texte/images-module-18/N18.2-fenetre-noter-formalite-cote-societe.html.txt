@@ -1,0 +1,117 @@
+Noter une formalité · Juridique · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Noter une formalité : la fenêtre qui s'ouvre depuis « Noter une formalité » de « Formalités » de « Juridique » de « Mon cabinet », vue par J. Morel, propriétaire : la formalité, la date de son dépôt et son récépissé (missions-du-cabinet.md l. 36).
+Ajout · « Les formalités se font sur le guichet unique, hors de PILIQI. » : la formalité se note avec son récépissé (missions-du-cabinet.md l. 36).
+Ajout · le propriétaire de la société note les formalités ; PILIQI n'en fait aucune (missions-du-cabinet.md l. 33).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Juridique
+La vie de votre société : approbation des comptes, dépôt au greffe, registres.
+Votre société
+Forme SAS au capital de 20 000 €
+Dirigeant J. Morel, président
+Associés J. Morel (85 %) et A. Morel (15 %)
+SIREN 001 122 332
+Siège ZA des Grands Champs, lot 12
+Approbation des comptes
+Étape
+Date
+Comptes 2026 approuvés
+24/06/2027
+Fait
+Affectation du résultat 2026
+Bénéfice 2026 de 58 640 € affecté en autres réserves
+Dépôt au greffe
+15/07/2027
+Fait
+Approbation des comptes 2027
+Avant le 30/06/2028
+À programmer par le cabinet
+En clair Le cabinet prépare les documents (rapport, procès-verbal, texte des décisions) et dépose les comptes au greffe : vous signez en ligne.
+Décision déposée
+Procès-verbal des décisions des associés du 24/06/2027, déposé en PDF par Marc L., juriste du cabinet, le 25/06/2027.
+Forme Procès-verbal d'assemblée
+Date de la décision 24/06/2027
+Affectation du résultat Bénéfice 2026 de 58 640 € affecté en autres réserves
+PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal : la décision signée se dépose en PDF.
+Ouvrir la décision
+Documents juridiques
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 24/06/2027
+Ouvrir
+Formalités
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Formalité
+Date
+Récépissé
+Dépôt des comptes 2026 au greffe
+15/07/2027
+Ouvrir
+Bénéficiaires effectifs
+à noter avec son récépissé
+Noter une formalité
+Noter une formalité
+SAS Atelier Morel · guichet unique
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Formalité
+[CHAMP Bénéficiaires effectifs]
+Date du dépôt
+[CHAMP 03/12/2027]
+Récépissé (PDF)
+[CHAMP recepisse-beneficiaires-effectifs-2027.pdf]
+Le récépissé du guichet unique, joint à la note.
+Annuler Noter la formalité

@@ -1,0 +1,100 @@
+===== S160 option-a loi ['G3-78']
+RESUME: Reconduction de l'année annoncée « trente jours avant » (formules l. 40)
+OPTION_A: « un mois au moins avant, au même quantième ». C'est sans risque si une association est un jour jugée non-professionnelle.
+
+Source : https://www.service-public.gouv.fr/particuliers/vosdroits/F33991
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md remplacer 40 section= 
+     ACTUELLE: - Passer à l'année prend effet le 1er du mois suivant ; revenir au mois, à la fin de l'année payée ; l'année se renouvelle d'elle-même pour 12 mois, aux prix en vigueur ce jour-là, annoncée trente jou
+     CONSOLIDE: None
+     MENTION: None
+===== S173 option-a texte ['G3-93']
+RESUME: Les lignes « Elle remplace abonnements.md l. N » visent un numéro de ligne, qui bouge dès qu'une ligne s'ajoute plus haut.
+OPTION_A: - réécrire tout de suite abonnements.md avec les textes consolidés de la partie 2 ;
+- supprimer les lignes remplacées et les mentions « Elle remplace … » ;
+- dans les règles, ne plus renvoyer que par titre et par les premiers mots cités.
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md supprimer 17 section= la passe de réécriture retire les lignes remplacées et leurs renvois « Elle remplace »
+     ACTUELLE: Une ligne d'ici qui dit remplacer une ligne d'un autre fichier de règles la remplace : la ligne remplacée reste écrite, pour que ses renvois ne bougent pas, mais elle ne vaut plus (décision de Claude 
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements.md remplacer 106 section= retirer le renvoi par numéro de ligne
+     ACTUELLE: - Les quatre formules, leurs fonctions, leurs options, le forfait, les établissements, les comptes et les factures du forfait, les alertes, le changement de formule, ce que cache une baisse, les prix 
+     CONSOLIDE: None
+     MENTION: ["décision de l'éditeur du 19/12/2026"]
+===== S174 option-a texte ['G3-95']
+RESUME: « Formule active » (formules l. 26)
+OPTION_A: - l. 26 commence par « Sur l'écran de choix, la formule proposée est la moins chère… » ;
+- en l. 42, « formule active » devient « formule de l'abonnement en vigueur ce jour-là ».
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md remplacer 26 section= 
+     ACTUELLE: - Formule active : la moins chère, parmi celle choisie et celles du dessus, qui a tout ce qui est coché dans « Ce qu'il vous faut » ; à prix égal, la plus haute ; une case que contient la formule acti
+     CONSOLIDE: None
+     MENTION: ["décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026"]
+  -- OU abonnements-formules.md remplacer 42 section= 
+     ACTUELLE: - Menus : le menu de l'espace de la société et celui d'un établissement ne montrent que les entrées des fonctions de la formule active, comme ils ne montrent que les activités cochées et les autorisat
+     CONSOLIDE: - Menus : le menu de l'espace de la société et celui d'un établissement ne montrent que les entrées des fonctions de la formule de l'abonnement en vigueur ce jour-là, comme ils ne montrent que les activités cochées et les autorisations du compte (voir « Écrans ») ; l'entrée « Cabinet comptable » n'est que dans la Complète ; après une baisse, une entrée reste, en lecture seule, tant qu'elle a quelque chose à lire (charges, CA3, comptabilité, copie des échanges) ; « Changer votre formule et vos options » dit ce que chaque formule ajoute (décision de Claude, option recommandée, 19/12/2026, QM181, QM156).
+     MENTION: None
+===== S182 option-a texte ['G3-108']
+RESUME: « Reste dû » de la levée d'une suspension pour impayé (abonnements l. 79)
+OPTION_A: On ne sait pas si c'est le reste dû des factures échues seulement, ou aussi des factures émises et non échues.
+
+**Option a (recommandée)** : « au paiement confirmé du reste dû des factures échues ».
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements.md remplacer 79 section= 
+     ACTUELLE:   - La suspension pour impayé a les effets de toute suspension (voir « Société et établissements ») et se lève d'elle-même, le jour même, au paiement confirmé du reste dû ; une suspension décidée par 
+     CONSOLIDE: None
+     MENTION: None
+===== S184 option-a contradiction ['G4-3']
+RESUME: Société résiliée ou hors de la Complète : déclarer, désigner, accepter
+OPTION_A: cabinets.md l. 69 devient :
+  - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend son code.
+
+(texte du rapport : Texte prêt à écrire dans cabinets.md, à la place de l. 69 :
+« Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend son code. »
+
+  Puis, à la fin de abonnements-formules.md :
+« La suspension et la résiliation ne sont pas une baisse : le lien ou la déclaration qui dure continue en lecture (voir « Le cabinet hors des établissements ») ; une société résiliée ne déclare plus, ne désigne plus et n'accepte plus de demande. Une société hors de la Complète qui reçoit une demande de rattachement ou veut désigner un cabinet voit « Le lien avec un cabinet est dans la Complète. » et « Passer à la Complète » ; la demande reste ouverte pendant son délai. »)
+DISPARAIT: 
+NOTE: 
+  -- OU cabinets.md remplacer 69 section= 
+     ACTUELLE:   - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée qui n'est ni un cabinet, ni close, ni révoquée ; une société suspendue ou résiliée le peut encor
+     CONSOLIDE:   - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend son code.
+     MENTION: None
+  -- OU abonnements-formules.md ajouter None section= à la fin du fichier
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+===== S207 option-a trou ['G4-31']
+RESUME: Retour à la Complète après une baisse
+OPTION_A: Texte prêt à écrire à la fin de abonnements-formules.md :
+« Revenir à la Complète ne fait revivre ni lien, ni déclaration, ni tenue : un nouveau lien naît d'une invitation, d'une demande ou d'une déclaration, relie le dossier existant du cabinet et part de pièces « À traiter », hors celles des exercices clos ; un exercice passé « Tenue hors de PILIQI » par la baisse le reste jusqu'à sa clôture. »
+DISPARAIT: 
+NOTE: 
+  -- OU abonnements-formules.md ajouter None section= à la fin du fichier
+     ACTUELLE: 
+     CONSOLIDE: None
+     MENTION: None
+===== S253 option-a remplacee ['G5-17', 'G5-43']
+RESUME: Feuille de route : étapes 12 et 13 (questions closes, renvois faux) et renvois de questions vers outillage.md.
+OPTION_A: - étape 12 : « … Règles : `abonnements.md` et `abonnements-formules.md` (quatre formules, options, prix : décisions de l'éditeur des 16 au 19/12/2026). Attend l'accord écrit de l'éditeur sur son prestataire d'encaissement (Q24.4) et sur la plateforme agréée de ses factures (Q24.5), ouvertes (`abonnements.md`) … » ;
+  - `abonnements.md` l. 24 : « … celles que l'éditeur a acceptées (`abonnements-formules.md`) … » ;
+  - étape 13 : « … (Q25.7, ouverte, `outillage.md` ; Q25.10, ouverte, `administration-de-l-editeur.md`) ».
+DISPARAIT: 
+NOTE: 
+  -- OU feuille-de-route.md remplacer 27 section= étape 12
+     ACTUELLE: 12. [ ] Abonnements SaaS souscrits par chaque société pour ses établissements : plans, limites, fonctionnalités par plan, facturation des sociétés par l'éditeur ; abonnement d'un cabinet d'expertise c
+     CONSOLIDE: None
+     MENTION: None
+  -- OU feuille-de-route.md remplacer 28 section= étape 13
+     ACTUELLE: 13. [ ] Administration de l'éditeur (comptes distincts de ceux des sociétés, opérateurs authentifiés) : sociétés, établissements, utilisateurs, abonnements, suspension (société ou établissement), écra
+     CONSOLIDE: None
+     MENTION: None
+  -- OU abonnements.md remplacer 24 section= « celles que l'éditeur a acceptées »
+     ACTUELLE:   - Formule (décision de Claude du 13/12/2026) : une ou plusieurs formules, celles que l'éditeur accepte (Q24.1, ouverte), chacune avec son prix mensuel HT par établissement compté, ses limites et ses
+     CONSOLIDE: None
+     MENTION: None

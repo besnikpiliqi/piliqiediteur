@@ -1,0 +1,650 @@
+{
+ "partie": "etablissement/postes-reconnus",
+ "ecrans": [
+  {
+   "code": "E26.5",
+   "galerie": "« Postes reconnus » sur téléphone, en cartes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-E26.5-liste-postes-telephone.html",
+     "titre": "« Postes reconnus » sur téléphone, en cartes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Reconnu par",
+      "H. Perrin"
+     ],
+     [
+      "Le",
+      "12/01/2027"
+     ],
+     [
+      "Retiré",
+      "—"
+     ]
+    ],
+    "cartes": [
+     "Caisse 1Reconnu parH. PerrinLe12/01/2027Retiré—Ce navigateurRetirerComptoir arrièreReconnu parH. PerrinLe01/02/2027Retiré—RetirerAncienne ta"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-postes-telephone.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "PR1 · Postes reconnus · l’administrateur",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-postes-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "Postes reconnus · propriétaire · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd.html",
+     "titre": "Postes reconnus · propriétaire · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Postes reconnus"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Poste",
+       "Ce navigateur",
+       "Reconnu par",
+       "Le",
+       "Retiré",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Caisse 1",
+       "",
+       "H. Perrin",
+       "12/01/2027",
+       "—",
+       "Retirer"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "PR1 · Postes reconnus · le propriétaire",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd.html"
+    }
+   ]
+  },
+  {
+   "code": "PR1",
+   "galerie": "Postes reconnus · l’administrateur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2c-PR1-postes-reconnus-administrateur.html",
+     "titre": "Postes reconnus · l’administrateur"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/PR1-postes-reconnus-bulle.html",
+     "titre": "Postes reconnus · la bulle « i » ouverte"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/PR1-postes-reconnus-proprietaire.html",
+     "titre": "Postes reconnus · le propriétaire"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/PR1-postes-reconnus-responsable.html",
+     "titre": "Postes reconnus · le responsable"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/PR1-postes-reconnus-vide.html",
+     "titre": "Postes reconnus · aucun poste"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Postes reconnus",
+     "Aucun poste reconnu : ces comptes ne peuvent pas se connecter."
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Poste",
+       "Ce navigateur",
+       "Reconnu par",
+       "Le",
+       "Dernière connexion",
+       "Retiré",
+       "Actions"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Comptoir arrière Actif",
+       "",
+       "H. Perrin",
+       "28/01/2027",
+       "02/12/2027",
+       "—",
+       "Retirer"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR1-postes-reconnus-administrateur.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR1-postes-reconnus-administrateur.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR1-postes-reconnus-administrateur.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR1-postes-reconnus-administrateur.html"
+    },
+    {
+     "libelle": "Voir l’équipe",
+     "sorte": "mène à",
+     "cible": "B · Équipe de l’établissement",
+     "partie_cible": "etablissement/equipe-de-l-etablissement",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR1-postes-reconnus-bulle.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "PR4 · Retirer un poste",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR1-postes-reconnus-responsable.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur",
+     "sorte": "mène à",
+     "cible": "PR3 · Reconnaître ce navigateur",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR1-postes-reconnus-vide.html"
+    }
+   ]
+  },
+  {
+   "code": "PR2",
+   "galerie": "Postes reconnus · cartes sur téléphone (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2c/PR2-postes-reconnus-telephone-v2.html",
+     "titre": "Postes reconnus · cartes sur téléphone (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Postes reconnus"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Poste",
+       "Ce navigateur",
+       "Reconnu par",
+       "Le",
+       "Retiré",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Caisse 1",
+       "Ce navigateur",
+       "M. Joseph",
+       "08/01/2027",
+       "—",
+       "Retirer"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR2-postes-reconnus-telephone-v2.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "PR4 · Retirer un poste",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR2-postes-reconnus-telephone-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "PR3",
+   "galerie": "Reconnaître ce navigateur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2c-PR3-reconnaitre.html",
+     "titre": "Reconnaître ce navigateur"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2c-PR3-reconnaitre-bulle.html",
+     "titre": "Reconnaître ce navigateur · bulle ouverte"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2c-PR3-reconnaitre-refus-deja-pris.html",
+     "titre": "Reconnaître ce navigateur · nom déjà pris"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2c-PR3-reconnaitre-refus-long.html",
+     "titre": "Reconnaître ce navigateur · nom trop long"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2c-PR3-reconnaitre-refus-vide.html",
+     "titre": "Reconnaître ce navigateur · nom manquant"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Postes reconnus"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Poste",
+       "Ce navigateur",
+       "Reconnu par",
+       "Le",
+       "Dernière connexion",
+       "Retiré",
+       "Actions"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Comptoir arrière Actif",
+       "",
+       "M. Joseph",
+       "28/01/2027",
+       "02/12/2027",
+       "—",
+       "Retirer"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Reconnaître ce navigateur",
+     "intitules": [
+      "Reconnaître ce navigateur"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom du poste*",
+       "type": "text",
+       "nom": "nom",
+       "obligatoire": true
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur",
+     "sorte": "affiche",
+     "cible": "PR3 · Reconnaître ce navigateur",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "PR4 · Retirer un poste",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur Nom du poste * Ne reconnaissez qu’un ordinateur de l’établissement, jamais un appareil personn",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur",
+     "sorte": "mène à",
+     "cible": "PR3 · Reconnaître ce navigateur",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre-bulle.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur Nom du poste * Un poste de l’établissement porte déjà ce nom : choisissez-en un autre. Ne reco",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre-refus-deja-pris.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur Nom du poste * Le nom du poste tient en 60 caractères au plus. Ne reconnaissez qu’un ordinateu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre-refus-long.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur Nom du poste * Saisissez le nom du poste. Ne reconnaissez qu’un ordinateur de l’établissement,",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2c-PR3-reconnaitre-refus-vide.html"
+    }
+   ]
+  },
+  {
+   "code": "PR4",
+   "galerie": "Retirer un poste",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2c/PR4-retirer.html",
+     "titre": "Retirer un poste"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/PR4-retirer-ce-navigateur.html",
+     "titre": "Retirer un poste · ce navigateur"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/PR4-retirer-deja-retire.html",
+     "titre": "Retirer un poste · déjà retiré"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Postes reconnus"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Poste",
+       "Ce navigateur",
+       "Reconnu par",
+       "Le",
+       "Dernière connexion",
+       "Retiré",
+       "Actions"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Comptoir arrière Actif",
+       "",
+       "M. Joseph",
+       "28/01/2027",
+       "02/12/2027",
+       "—",
+       "Retirer"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Retirer le poste « Comptoir arrière » ?",
+     "intitules": [
+      "Retirer le poste « Comptoir arrière » ?"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer le poste « Caisse 1 » ?",
+     "intitules": [
+      "Retirer le poste « Caisse 1 » ?"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR4-retirer.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR4-retirer.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "PR4 · Retirer un poste",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR4-retirer.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "PR4 · Retirer un poste · ce navigateur",
+     "partie_cible": "etablissement/postes-reconnus",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR4-retirer.html"
+    },
+    {
+     "libelle": "Retirer le poste « Comptoir arrière » ? Ce poste n’ouvrira plus aucun compte dont le mot de passe est encore son identif",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR4-retirer.html"
+    },
+    {
+     "libelle": "Retirer le poste « Caisse 1 » ? Ce poste n’ouvrira plus aucun compte dont le mot de passe est encore son identifiant. C’",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR4-retirer-ce-navigateur.html"
+    },
+    {
+     "libelle": "Retirer le poste « Comptoir arrière » ? Ce poste est déjà retiré. Ce poste n’ouvrira plus aucun compte dont le mot de pa",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR4-retirer-deja-retire.html"
+    }
+   ]
+  },
+  {
+   "code": "PR5",
+   "galerie": "Postes reconnus · établissement cédé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2c/PR5-lecture-seule-cede.html",
+     "titre": "Postes reconnus · établissement cédé"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/PR5-lecture-seule-suspendu.html",
+     "titre": "Postes reconnus · établissement suspendu"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Postes reconnus"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Poste",
+       "Ce navigateur",
+       "Reconnu par",
+       "Le",
+       "Dernière connexion",
+       "Retiré",
+       "Actions"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Comptoir arrière Actif",
+       "",
+       "M. Joseph",
+       "28/01/2027",
+       "02/12/2027",
+       "—",
+       "Retirer"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR5-lecture-seule-cede.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR5-lecture-seule-cede.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR5-lecture-seule-cede.html"
+    },
+    {
+     "libelle": "Reconnaître ce navigateur",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2c/PR5-lecture-seule-suspendu.html"
+    }
+   ]
+  }
+ ]
+}

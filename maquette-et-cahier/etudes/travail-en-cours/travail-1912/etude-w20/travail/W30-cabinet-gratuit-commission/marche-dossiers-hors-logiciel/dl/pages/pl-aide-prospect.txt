@@ -1,0 +1,110 @@
+Créer un prospect | Centre d'aide Pennylane
+Passer au contenu principal
+CommunautéPennylane Academy
+FrançaisDeutschEspañol
+FrançaisRechercher⌘K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collectionsGestion interneModulesCréer un prospect
+Créer un prospect
+ESPACE CABINET - Créez un prospect sur Pennylane et envoyez-lui une lettre de mission pour signature.
+Mis à jour il y a plus d'un mois
+Copier pour LLM
+ℹ️ La création et la gestion des prospects, ainsi que l'envoi des lettres de mission sont réservées aux Administrateurs du cabinet.
+📖 Retrouvez toutes les étapes pour paramétrer et prendre en main la gestion interne de votre cabinet dans notre article Découvrir la gestion interne sur Pennylane.
+Vous avez la possibilité de créer des prospects sur Pennylane et de leur envoyer une lettre de mission directement depuis Pennylane. Notre partenariat avec JeSigneExpert permet la signature électronique de la lettre de mission.
+ℹ️ Établir un devis pour un prospect
+Pour établir un devis destiné à un prospect, créez d'abord sa fiche dans Ventes > Clients, puis utilisez cette fiche pour créer votre devis.
+La création d'un prospect dans le CRM du cabinet ne l'ajoute pas automatiquement à la liste des clients utilisée pour la facturation.
+​
+📖 Consultez l'article Créer un client.
+Création d'un prospect
+Vous avez deux possibilités pour ajouter un prospect sur Pennylane :
+Depuis la page Production ou CRM, cliquez sur le bouton Nouveau puis sur Prospect.
+Rendez-vous dans le menu CRM, sélectionnez le module Prospects. Puis, cliquez sur le bouton Ajouter un prospect situé en haut à droite de votre écran.
+Ensuite, complétez le formulaire :
+Saisissez les informations de l'entreprise.
+ℹ️ Si jamais votre prospect n'est pas encore immatriculé, cliquez sur Vous ne trouvez pas l'entreprise, puis sur le bouton L'entreprise n'a pas encore de numéro SIREN.
+Gérer un prospect dont le SIREN existe déjà dans Pennylane
+Si le SIREN du prospect est déjà associé à un dossier Pennylane géré par un autre cabinet, vous ne pouvez pas créer un nouveau prospect avec ce SIREN. Utilisez la procédure de demande de transfert pour rattacher le dossier existant à votre cabinet.
+Puis, complétez les informations du client.
+ℹ️ Si votre client est déjà sur Pennylane, cochez la case Cette ou ce client est déjà renseigné sur Pennylane.
+Cliquez sur le bouton Valider et passer à l'étape suivante. Vous pouvez alors :
+Renseigner les informations et documents du client ;
+Télécharger et envoyer une lettre de mission ;
+Ajouter un nouveau prospect ;
+Revenir à la liste des prospects.
+Saisir des temps pour un prospect
+La création d'un prospect ne l'ajoute pas automatiquement à la base clients utilisée pour la saisie des temps. Si vous devez saisir des temps avant sa conversion en client, créez une fiche client depuis Ventes > Clients.
+⚠️ Lors de la conversion du prospect en client, cette fiche n'est pas automatiquement rapprochée du nouveau dossier client. Vous pouvez donc vous retrouver avec deux fiches distinctes.
+Si deux fiches du même client apparaissent dans Ventes > Clients, vous pouvez les fusionner pour regrouper leurs informations et leurs documents sur une seule fiche.
+​
+📖 Consultez l'article Créer un client, section consacrée à la fusion des fiches clients.
+Télécharger et envoyer une lettre de mission au client pour signature
+Pour envoyer une lettre de mission :
+Depuis le formulaire prospect : cliquez sur Télécharger et envoyer une lettre de mission.
+Depuis le menu CRM, ouvrez le module Prospects. Cliquez sur la barre de progression dans la colonne À faire, puis sur Renseigner.
+Dans l'écran Télécharger et envoyer une lettre de mission :
+Si vous avez déjà une lettre prête, cliquez sur Ajouter un fichier.
+Sinon, cliquez sur Accéder aux modèles de lettres de mission pour en créer une à partir d'un modèle.
+ℹ️ Vous devez pour cela vous connecter à votre compte de l'Ordre des Experts Comptables.
+Une fois la lettre téléchargée, vous pouvez l'envoyer au client avec signature électronique.
+ℹ️ Pennylane vous propose d'utiliser JeSigneExpert, l'outil de signature électronique le plus utilisé par les experts-comptables.
+Vous êtes redirigé sur le site de Jesignexpert. Sélectionnez le cabinet puis cliquez sur Valider.
+Une fois l'authentification réussie, vous êtes redirigé vers Pennylane.
+Avant d'envoyer votre lettre de mission, vous pouvez ajouter un message si vous le désirez. Puis, cliquez sur le bouton Envoyer avec signature électronique.
+ℹ️ N'oubliez pas de compléter le champ Numéro de téléphone afin que votre prospect puisse recevoir le code qui lui permettra de signer électroniquement.
+⚠️ La signature électronique est à la charge du comptable. Le montant de chaque signature électronique est prélevé directement sur le compte JeSigneExpert de l'Expert-comptable. Si le compte n'est pas suffisamment alimenté, vous ne pouvez pas signer électroniquement la lettre de mission.
+📖 Découvrez comment créer facilement une lettre de mission depuis Pennylane.
+Suivi des prospects
+Sur la page de suivi des prospects, retrouvez l'ensemble des prospects créés. Vous avez accès à deux onglets : Signature Lettre de mission et Prospects perdus.
+​
+Dans l'onglet Signature Lettre de mission, vous pouvez :
+Modifier les informations relatives à un prospect en cliquant sur la barre de progression située dans la colonne À faire, puis sur le bouton Modifier.
+Télécharger la lettre de mission (comme vu ci-dessus).
+Suivre le statut de la lettre de mission. La pastille de couleur vous indique l'avancée du prospect :
+Rouge : la lettre de mission n'est pas encore envoyée ;
+Gris : la lettre de mission est envoyée, mais pas signée par votre prospect ;
+Vert : la lettre de mission est signée par le client et l'expert-comptable.
+Renseigner les informations du prospect (informations fiscales, comptables,…) en cliquant sur la pastille Paramètres du profil.
+Écrire une note en cliquant sur la pastille Créer une note.
+Marquer le prospect comme perdu en cliquant sur la pastille Prospect perdu.
+ℹ️ Le prospect se retrouve alors dans l'onglet Prospects perdus.
+Transformer le prospect en client en cliquant sur le bouton Convertir en client. Retrouvez le dossier de votre nouveau client dans le module Paramétrage du menu Production.
+ℹ️ La création d'un prospect ne déclenche ni facturation du dossier ni invitation à rejoindre Pennylane. Le prospect reçoit uniquement la lettre de mission lorsqu'elle lui est envoyée. Le dossier commence à être facturé après la conversion du prospect en client.
+📖 Découvrez comment inviter un client et comment reprendre un dossier sur Pennylane.
+Dans l'onglet Prospects perdus, vous avez la possibilité de réinitialiser le profil d'un prospect perdu en cliquant sur la pastille Restaurer le profil prospect. Le prospect est alors à nouveau visible dans l'onglet Signature Lettre de mission.
+⚠️ Si vous avez supprimé un prospect pour tenter de recréer le dossier et que son SIREN reste inutilisable, contactez le support Pennylane. Le support doit faire vérifier la situation par l'équipe technique. Dans ce cas, le blocage peut nécessiter une libération du SIREN. La suppression du prospect ne garantit donc pas que le SIREN sera immédiatement disponible pour une nouvelle création.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déceptionRéaction neutreSmiley de réaction
+Articles connexes
+Ajouter un dossier et inviter un client
+Naviguer dans l’espace cabinet
+Découvrir la gestion interne sur Pennylane
+Créer une lettre de mission
+Questions fréquentes sur la lettre de mission
+Sur cette page
+Création d'un prospect
+Télécharger et envoyer une lettre de mission au client pour signature
+Suivi des prospects
+Centre d'aide Pennylane
+Communauté
+Academy

@@ -1,0 +1,31 @@
+Messagerie · aucun fil
+Annotation de maquette · ne se code pas
+Modernisé · « Messagerie » d'un membre sans dossier lié (L. Garnier) : la liste vide dit pourquoi.
+Ajout · état vide (M15.26) : une phrase dit pourquoi aucun fil n'est offert (equipe-du-cabinet.md : un membre ne voit que les dossiers où il a un rôle).
+Note · le texte est écrit pour cette maquette : à relire.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+LG L. Garnier Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Messagerie
+Les messages sont rattachés au dossier : l'équipe du dossier les voit, le client les retrouve dans « Mon cabinet ».
+Cabinet actif
+Fils
+Aucun fil pour le moment. Vous n'avez aucun rôle dans un dossier lié : aucun fil ne se montre. Le propriétaire du cabinet vous en confie un.

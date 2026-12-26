@@ -1,0 +1,35 @@
+{
+ "partie": "site-public/demonstration",
+ "ecrans": [
+  {
+   "code": "SP11",
+   "galerie": "Démonstration",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP11-demonstration.html",
+     "titre": "Démonstration"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Entrez, tout est ouvert",
+     "Changez de regard",
+     "Laissez-vous guider",
+     "Rien ne part",
+     "Des sociétés fictives, des chiffres justes",
+     "Prêt à entrer ?"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Changez de regardChacun n’y voit que ce que son rôle voit dans PILIQI. C’est la meilleure façon de comprendre les droits.",
+     "Laissez-vous guider« Parcours guidé » vous mène d’écran en écran. « Réinitialiser », ou recharger la page, remet tout au départ.",
+     "Rien ne partRien de ce que vous tapez ne quitte votre navigateur : ni saisie, ni e-mail. Aucun traceur ne vous suit."
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

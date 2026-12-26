@@ -1,0 +1,59 @@
+{
+ "lot": "W20u",
+ "ecrans": [
+  {
+   "id": "E908",
+   "ecran": "Fenêtre « Ajouter une charge » vue par Jean P., expert-comptable déclaré (Cabinet Voisin), au-dessus de « Charges » de l'espace de Troc Multimédia, ouverte d'un clic sur une case vide du tableau « type de charge × mois » (Loyer, décembre 2027) : le type et le mois déjà choisis, les champs de la charge comme dans la fenêtre du propriétaire, « Annuler » et « Ajouter la charge » ; puis la page d'après, où la charge ajoutée par l'expert-comptable déclaré, qui peut valider, naît validée (case ✓ de Loyer, décembre 2027, bandeau de réussite court)",
+   "page_nouvelle": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "dossier": "images-module-14",
+   "nb_boutons": 471,
+   "parties": {
+    "14": 124,
+    "17": 347
+   },
+   "depart": {
+    "page": "E14.1-charges-expert-comptable",
+    "chemin": "images-module-14/E14.1-charges-expert-comptable.html",
+    "compte": "celui de l'en-tête de la page de départ (Jean P., expert-comptable déclaré, Cabinet Voisin)",
+    "libelle": "case vide « Loyer, décembre 2027 : rien de saisi, ajouter une charge » (et le bouton « Ajouter une charge »)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la fenêtre d'ajout d'une charge pour l'expert-comptable déclaré ; la même fenêtre existe pour le propriétaire (04:E4.12-charges-fournisseur-de-la-societe, 10:E10.1-ajouter-une-charge-*). Règles : charges-et-tva.md l. 19 (le cabinet lié et l'expert-comptable déclaré ont par défaut « Charges : voir, ajouter, saisir et valider » ; une charge qu'ajoute, avec ses chiffres et sa pièce, qui peut la valider naît validée), l. 25 (un clic sur une case vide ajoute une charge de ce type et de ce mois, pour qui peut en ajouter)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "04:E4.12-charges-fournisseur-de-la-societe"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E909",
+   "ecran": "Menu du compte ouvert par Jean P., expert-comptable déclaré (Cabinet Voisin), dans l'espace de la société Troc Multimédia, au-dessus de « Charges » : le menu déroulant du bouton du compte de l'en-tête, avec les entrées que la règle donne à ce compte dans l'espace de la société (profil, thème, aide et contact, informations légales, Déconnexion…), sans aucune entrée réservée au propriétaire",
+   "page_nouvelle": "E14.1-menu-du-compte-expert-comptable-declare",
+   "dossier": "images-module-14",
+   "nb_boutons": 99,
+   "parties": {
+    "14": 25,
+    "17": 19,
+    "18": 17,
+    "16": 12
+   },
+   "depart": {
+    "page": "E14.1-charges-expert-comptable",
+    "chemin": "images-module-14/E14.1-charges-expert-comptable.html",
+    "compte": "celui de l'en-tête de la page de départ (Jean P., expert-comptable déclaré)",
+    "libelle": "Menu du compte (bouton « JP Jean P. Expert-comptable · Cabinet Voisin » de l'en-tête)",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le menu du compte de l'expert-comptable déclaré ; il existe pour le propriétaire (26:E26.2-menu-du-compte-societe-informations-legales). Règles : ecrans.md l. 74 à 79 (menu du compte des trois espaces, « Déconnexion »), l. 103 (passage d'un espace à l'autre, réservé au propriétaire du cabinet) ; comptes-et-equipe.md et cabinets.md pour les droits de l'expert-comptable déclaré",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.2-menu-du-compte-societe-informations-legales"
+    }
+   ],
+   "autres_boutons": []
+  }
+ ]
+}

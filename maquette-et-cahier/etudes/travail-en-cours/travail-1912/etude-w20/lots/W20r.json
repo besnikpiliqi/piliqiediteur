@@ -1,0 +1,58 @@
+{
+ "lot": "W20r",
+ "ecrans": [
+  {
+   "id": "E901",
+   "ecran": "Menu « ⋯ » (Autres actions) ouvert sur la fiche d'un client professionnel personne morale : « Noter une demande », « Limiter l'utilisation », « Archiver »",
+   "page_nouvelle": "E4.3-fiche-client-professionnel-menu",
+   "dossier": "images-module-04",
+   "nb_boutons": 0,
+   "parties": {
+    "04": 1
+   },
+   "depart": {
+    "page": "E4.3-fiche-client-professionnel",
+    "chemin": "images-module-04/E4.3-fiche-client-professionnel.html",
+    "compte": "celui de l'en-tête de la page de départ",
+    "libelle": "Autres actions",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le menu « ⋯ » d'un client professionnel ; règle : catalogue.md l. 34, dernière phrase (QW20-1) ; « Noter une demande » : donnees-personnelles.md l. 18",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "04:E4.3-fiche-client-particulier-menu"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E902",
+   "ecran": "Accueil du cabinet, carte « Vos étapes : les huit sont faites » dépliée : les huit étapes, toutes cochées, avec leur date",
+   "page_nouvelle": "R13.1-accueil-proprietaire-etapes-depliees",
+   "dossier": "images-module-13",
+   "nb_boutons": 0,
+   "parties": {
+    "13": 1
+   },
+   "depart": {
+    "page": "R13.1-accueil-proprietaire",
+    "chemin": "images-module-13/R13.1-accueil-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Afficher",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le bouton « Afficher » de la carte « Vos étapes : les huit sont faites » (25 pages) ne mène à rien : le contenu déplié n'est dessiné nulle part ; les étapes et leur libellé sont sur R13.1-accueil-cabinet-non-actif et R13.1-accueil-sans-dossier",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:R13.1-accueil-cabinet-non-actif"
+    },
+    {
+     "page": "13:R13.1-accueil-sans-dossier"
+    }
+   ],
+   "autres_boutons": []
+  }
+ ]
+}

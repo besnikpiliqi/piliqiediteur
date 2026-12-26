@@ -1,0 +1,889 @@
+{
+ "lot": "W20e",
+ "ecrans": [
+  {
+   "id": "E040",
+   "ecran": "Aperçu du PDF du livre-journal de la société",
+   "page_nouvelle": "N11.2-apercu-pdf-livre-journal-societe",
+   "dossier": "images-module-11",
+   "nb_boutons": 14,
+   "parties": {
+    "11": 13,
+    "1c": 1
+   },
+   "depart": {
+    "page": "N11.2-ecritures",
+    "chemin": "images-module-11/N11.2-ecritures.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Télécharger le livre-journal",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.2-figer-un-mois",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.2-mois-fige-de-lui-meme",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.2-extourner",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.2-ecritures-vide",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.2-lecture-seule",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.2-societe-suspendue",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.3-saisie-vide",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.3-saisie-equilibree",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.3-saisie-non-equilibree",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.3-saisie-compte-hors-plan",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.3-saisie-mois-fige",
+     "libelle": "Télécharger le livre-journal",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E057",
+   "ecran": "Balance lue par un administrateur (L. Fontaine, SAS Mobile Express)",
+   "page_nouvelle": "N11.12-balance-lue-administrateur-fontaine-sas-mobile-e",
+   "dossier": "images-module-11",
+   "nb_boutons": 10,
+   "parties": {
+    "11": 10
+   },
+   "depart": {
+    "page": "N11.12-fec-administrateur",
+    "chemin": "images-module-11/N11.12-fec-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · SAS Mobile Express",
+    "libelle": "Balance",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de balance n'est dessinée pour L. Fontaine (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:N11.5-balance",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Balance · toute la société"
+    },
+    {
+     "page": "11:N11.5-balance-comptes-auxiliaires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Balance · comptes auxiliaires"
+    },
+    {
+     "page": "11:N11.5-balance-ecart",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Balance · écart trouvé par la vérification de la nuit"
+    },
+    {
+     "page": "11:N11.5-balance-un-etablissement",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Balance · un établissement"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.4-grand-livre-administrateur",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.1-lecture-seule",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.2-lecture-seule",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.6-lettrage-lecture-seule",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.7-banque-lecture-seule",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.8-immobilisations-administrateur",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.9-lecture-seule",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.10-lecture-seule",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.11-lecture-seule",
+     "libelle": "Balance",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E069",
+   "ecran": "Télécharger les documents de la société d'un micro-entrepreneur (R. Lemoine, EI Atelier Lemoine)",
+   "page_nouvelle": "N11.1-telecharger-documents-societe-micro-entrepreneur",
+   "dossier": "images-module-11",
+   "nb_boutons": 9,
+   "parties": {
+    "11": 9
+   },
+   "depart": {
+    "page": "N11.1-tenue-sortie-du-micro",
+    "chemin": "images-module-11/N11.1-tenue-sortie-du-micro.html",
+    "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine",
+    "libelle": "Télécharger les documents",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page « Télécharger les documents » pour R. Lemoine (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:C11.3-charges-de-toute-la-societe-expert-comptable-declare",
+     "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express",
+     "titre": "Télécharger les documents · charges de « Toute la société » pour l’expert-comptable déclaré"
+    },
+    {
+     "page": "11:E11.3-telecharger-les-documents-lyon",
+     "compte": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+     "titre": "Télécharger les documents d’un établissement · Lyon"
+    },
+    {
+     "page": "11:E11.3-telecharger-les-documents-montreuil",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Télécharger les documents d’un établissement · remboursements et état du stock"
+    },
+    {
+     "page": "11:E11.4-telecharger-les-documents-de-la-societe",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Télécharger les documents de la société · comptabilité et nouveaux types"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.13-livre-des-recettes",
+     "libelle": "Télécharger les documents",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    },
+    {
+     "partie": "11",
+     "page": "N11.13-registre-des-achats",
+     "libelle": "Télécharger les documents",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    },
+    {
+     "partie": "11",
+     "page": "N11.13-registre-non-demande",
+     "libelle": "Télécharger les documents",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    },
+    {
+     "partie": "11",
+     "page": "N11.13-livre-sans-recette",
+     "libelle": "Télécharger les documents",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    },
+    {
+     "partie": "11",
+     "page": "C11.6-micro-entrepreneur-livres-seulement",
+     "libelle": "Télécharger les documents",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    },
+    {
+     "partie": "11",
+     "page": "N11.14-bilan-d-ouverture-apres-le-micro",
+     "libelle": "Télécharger les documents",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    },
+    {
+     "partie": "11",
+     "page": "N11.15-a-faire-plafond-du-micro",
+     "libelle": "Télécharger les documents",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    },
+    {
+     "partie": "11",
+     "page": "N11.15-a-faire-passage-au-reel-formule",
+     "libelle": "Télécharger les documents",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    }
+   ]
+  },
+  {
+   "id": "E093",
+   "ecran": "Aperçu du PDF du tableau des immobilisations et des amortissements",
+   "page_nouvelle": "N11.8-apercu-pdf-tableau-immobilisations-amortissement",
+   "dossier": "images-module-11",
+   "nb_boutons": 6,
+   "parties": {
+    "11": 5,
+    "1c": 1
+   },
+   "depart": {
+    "page": "N11.8-immobilisations",
+    "chemin": "images-module-11/N11.8-immobilisations.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Télécharger le tableau des immobilisations",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.8-ajouter-une-immobilisation",
+     "libelle": "Télécharger le tableau des immobilisations",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.8-ajouter-sans-date",
+     "libelle": "Télécharger le tableau des immobilisations",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.8-sortir-ou-ceder",
+     "libelle": "Télécharger le tableau des immobilisations",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.8-immobilisations-administrateur",
+     "libelle": "Télécharger le tableau des immobilisations",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "1c",
+     "page": "images-module-11-N11.8-immobilisations-administrateur",
+     "libelle": "Télécharger le tableau des immobilisations",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E114",
+   "ecran": "Fichier du FEC ou des écritures téléchargé (aperçu de son début)",
+   "page_nouvelle": "N11.12-fichier-fec-ou-ecritures-telecharge-apercu-son-d",
+   "dossier": "images-module-11",
+   "nb_boutons": 5,
+   "parties": {
+    "11": 5
+   },
+   "depart": {
+    "page": "N11.12-fec-exercice-clos",
+    "chemin": "images-module-11/N11.12-fec-exercice-clos.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Télécharger le FEC",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce fichier téléchargé",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.12-fec-exercice-en-cours",
+     "libelle": "Télécharger les écritures",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.12-fec-tenue-par-mon-cabinet",
+     "libelle": "Télécharger le FEC",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "N11.12-fec-tenue-hors-de-piliqi",
+     "libelle": "Télécharger les écritures",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "C11.1-fec-de-l-expert-comptable-declare",
+     "libelle": "Télécharger le FEC",
+     "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E154",
+   "ecran": "Aperçu du PDF du livre des recettes d'un micro-entrepreneur",
+   "page_nouvelle": "N11.13-apercu-pdf-livre-recettes-micro-entrepreneur",
+   "dossier": "images-module-11",
+   "nb_boutons": 3,
+   "parties": {
+    "11": 3
+   },
+   "depart": {
+    "page": "N11.13-livre-des-recettes",
+    "chemin": "images-module-11/N11.13-livre-des-recettes.html",
+    "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.13-livre-sans-recette",
+     "libelle": "Télécharger (PDF)",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    },
+    {
+     "partie": "11",
+     "page": "C11.6-micro-entrepreneur-livres-seulement",
+     "libelle": "Télécharger (PDF)",
+     "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine"
+    }
+   ]
+  },
+  {
+   "id": "E156",
+   "ecran": "Banque de la société vue par l'expert-comptable déclaré (C. Martin)",
+   "page_nouvelle": "N11.1-banque-societe-vue-expert-comptable-declare-c-ma",
+   "dossier": "images-module-11",
+   "nb_boutons": 3,
+   "parties": {
+    "11": 3
+   },
+   "depart": {
+    "page": "C11.1-fec-de-l-expert-comptable-declare",
+    "chemin": "images-module-11/C11.1-fec-de-l-expert-comptable-declare.html",
+    "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express",
+    "libelle": "Banque",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page « Banque » pour C. Martin (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:N11.7-aucune-banque",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Banque de la société · aucune banque à affecter"
+    },
+    {
+     "page": "11:N11.7-banque-lecture-seule",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express",
+     "titre": "Banque de la société · lue par un administrateur"
+    },
+    {
+     "page": "11:N11.7-banque-operations-a-affecter",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Banque de la société · opérations à affecter"
+    },
+    {
+     "page": "11:N11.7-remboursements-a-rapprocher",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Remboursements à rapprocher · liste"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+     "libelle": "Banque",
+     "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "C11.3-charges-de-toute-la-societe-expert-comptable-declare",
+     "libelle": "Banque",
+     "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E158",
+   "ecran": "Fenêtre « Télécharger » du grand livre vu par l'expert-comptable déclaré",
+   "page_nouvelle": "N11.1-fenetre-telecharger-grand-livre-vu-expert-compta",
+   "dossier": "images-module-11",
+   "nb_boutons": 3,
+   "parties": {
+    "11": 3
+   },
+   "depart": {
+    "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+    "chemin": "images-module-11/C11.1-grand-livre-de-l-expert-comptable-declare.html",
+    "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre « Télécharger » n'est dessinée que pour S. Haddad (propriétaire)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+     "libelle": "CSV",
+     "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express"
+    },
+    {
+     "partie": "11",
+     "page": "C11.1-grand-livre-de-l-expert-comptable-declare",
+     "libelle": "XLSX",
+     "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E160",
+   "ecran": "Aperçu du PDF des comptes annuels arrêtés",
+   "page_nouvelle": "N11.11-apercu-pdf-comptes-annuels-arretes",
+   "dossier": "images-module-11",
+   "nb_boutons": 3,
+   "parties": {
+    "11": 2,
+    "1c": 1
+   },
+   "depart": {
+    "page": "N11.11-comptes-arretes",
+    "chemin": "images-module-11/N11.11-comptes-arretes.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.11-lecture-seule",
+     "libelle": "Télécharger (PDF)",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    },
+    {
+     "partie": "1c",
+     "page": "images-module-11-N11.11-lecture-seule",
+     "libelle": "Télécharger (PDF)",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E192",
+   "ecran": "Page « Tableau de bord » de la société d'un micro-entrepreneur en SARL (M. Rey, SARL Atelier Rey)",
+   "page_nouvelle": "N11.11-page-tableau-bord-societe-micro-entrepreneur-sar",
+   "dossier": "images-module-11",
+   "nb_boutons": 2,
+   "parties": {
+    "11": 2
+   },
+   "depart": {
+    "page": "N11.11-societe-micro-entreprise",
+    "chemin": "images-module-11/N11.11-societe-micro-entreprise.html",
+    "compte": "MR M. Rey Propriétaire · SARL Atelier Rey",
+    "libelle": "AT ATELIER REY SIREN 005 123 450",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune autre page n'est dessinée pour M. Rey (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.11-societe-micro-entreprise",
+     "libelle": "Tableau de bord",
+     "compte": "MR M. Rey Propriétaire · SARL Atelier Rey"
+    }
+   ]
+  },
+  {
+   "id": "E194",
+   "ecran": "Page « Télécharger les documents » du menu d'un entrepreneur individuel au BNC (A. Marchal, EI Studio Marchal)",
+   "page_nouvelle": "N11.16-page-telecharger-documents-menu-entrepreneur-ind",
+   "dossier": "images-module-11",
+   "nb_boutons": 2,
+   "parties": {
+    "11": 2
+   },
+   "depart": {
+    "page": "N11.16-livre-journal-des-recettes-et-des-depenses",
+    "chemin": "images-module-11/N11.16-livre-journal-des-recettes-et-des-depenses.html",
+    "compte": "AM A. Marchal Propriétaire · EI Studio Marchal",
+    "libelle": "Télécharger les documents",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de ce menu pour A. Marchal : seuls le livre-journal et le registre des immobilisations sont dessinés (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:C11.3-charges-de-toute-la-societe-expert-comptable-declare",
+     "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express",
+     "titre": "Télécharger les documents · charges de « Toute la société » pour l’expert-comptable déclaré"
+    },
+    {
+     "page": "11:E11.3-telecharger-les-documents-lyon",
+     "compte": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+     "titre": "Télécharger les documents d’un établissement · Lyon"
+    },
+    {
+     "page": "11:E11.3-telecharger-les-documents-montreuil",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Télécharger les documents d’un établissement · remboursements et état du stock"
+    },
+    {
+     "page": "11:E11.4-telecharger-les-documents-de-la-societe",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Télécharger les documents de la société · comptabilité et nouveaux types"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "11",
+     "page": "N11.17-registre-des-immobilisations-et-des-amortissements",
+     "libelle": "Télécharger les documents",
+     "compte": "AM A. Marchal Propriétaire · EI Studio Marchal"
+    }
+   ]
+  },
+  {
+   "id": "E259",
+   "ecran": "Aperçu du PDF du registre des achats d'un micro-entrepreneur",
+   "page_nouvelle": "N11.13-apercu-pdf-registre-achats-micro-entrepreneur",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.13-registre-des-achats",
+    "chemin": "images-module-11/N11.13-registre-des-achats.html",
+    "compte": "RL R. Lemoine Propriétaire · EI Atelier Lemoine",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E261",
+   "ecran": "Aperçu du PDF du plan d'amortissement d'une immobilisation",
+   "page_nouvelle": "N11.8-apercu-pdf-plan-amortissement-immobilisation",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.8-immobilisation-fiche",
+    "chemin": "images-module-11/N11.8-immobilisation-fiche.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Télécharger le plan",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E263",
+   "ecran": "Aperçu du PDF de la liasse fiscale préparée",
+   "page_nouvelle": "N11.11-apercu-pdf-liasse-fiscale-preparee",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.11-liasse-preparee",
+    "chemin": "images-module-11/N11.11-liasse-preparee.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E265",
+   "ecran": "Page « Télécharger les documents » de la société d'un entrepreneur individuel (P. Colin, EI Atelier Colin)",
+   "page_nouvelle": "N11.11-page-telecharger-documents-societe-entrepreneur",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.11-entrepreneur-individuel",
+    "chemin": "images-module-11/N11.11-entrepreneur-individuel.html",
+    "compte": "PC P. Colin Propriétaire · EI Atelier Colin",
+    "libelle": "Télécharger les documents",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune autre page n'est dessinée pour P. Colin (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:C11.3-charges-de-toute-la-societe-expert-comptable-declare",
+     "compte": "CM C. Martin Expert-comptable déclaré · SAS Mobile Express",
+     "titre": "Télécharger les documents · charges de « Toute la société » pour l’expert-comptable déclaré"
+    },
+    {
+     "page": "11:E11.3-telecharger-les-documents-lyon",
+     "compte": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+     "titre": "Télécharger les documents d’un établissement · Lyon"
+    },
+    {
+     "page": "11:E11.3-telecharger-les-documents-montreuil",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Télécharger les documents d’un établissement · remboursements et état du stock"
+    },
+    {
+     "page": "11:E11.4-telecharger-les-documents-de-la-societe",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Télécharger les documents de la société · comptabilité et nouveaux types"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E267",
+   "ecran": "Aperçu du PDF du livre-journal des recettes et des dépenses",
+   "page_nouvelle": "N11.16-apercu-pdf-livre-journal-recettes-depenses",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.16-livre-journal-des-recettes-et-des-depenses",
+    "chemin": "images-module-11/N11.16-livre-journal-des-recettes-et-des-depenses.html",
+    "compte": "AM A. Marchal Propriétaire · EI Studio Marchal",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E269",
+   "ecran": "Page « Écritures » du menu d'un entrepreneur individuel au BNC (A. Marchal, EI Studio Marchal)",
+   "page_nouvelle": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.17-registre-des-immobilisations-et-des-amortissements",
+    "chemin": "images-module-11/N11.17-registre-des-immobilisations-et-des-amortissements.html",
+    "compte": "AM A. Marchal Propriétaire · EI Studio Marchal",
+    "libelle": "Écritures",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de ce menu pour A. Marchal : seuls le livre-journal et le registre des immobilisations sont dessinés (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:N11.2-autre-tenue",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Écritures · exercice tenu par le cabinet"
+    },
+    {
+     "page": "11:N11.2-brouillards-a-valider",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Écritures · brouillards à valider avant de figer"
+    },
+    {
+     "page": "11:N11.2-ecritures",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Écritures · liste du mois"
+    },
+    {
+     "page": "11:N11.2-ecritures-vide",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Écritures · aucune écriture ne correspond"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E271",
+   "ecran": "Page « Balance » du menu d'un entrepreneur individuel au BNC (A. Marchal, EI Studio Marchal)",
+   "page_nouvelle": "N11.17-page-balance-menu-entrepreneur-individuel-bnc-ma",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.17-registre-des-immobilisations-et-des-amortissements",
+    "chemin": "images-module-11/N11.17-registre-des-immobilisations-et-des-amortissements.html",
+    "compte": "AM A. Marchal Propriétaire · EI Studio Marchal",
+    "libelle": "Balance",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de ce menu pour A. Marchal : seuls le livre-journal et le registre des immobilisations sont dessinés (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:N11.5-balance",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Balance · toute la société"
+    },
+    {
+     "page": "11:N11.5-balance-comptes-auxiliaires",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Balance · comptes auxiliaires"
+    },
+    {
+     "page": "11:N11.5-balance-ecart",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Balance · écart trouvé par la vérification de la nuit"
+    },
+    {
+     "page": "11:N11.5-balance-un-etablissement",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Balance · un établissement"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E273",
+   "ecran": "Page « Clôture de l’exercice » du menu d'un entrepreneur individuel au BNC (A. Marchal, EI Studio Marchal)",
+   "page_nouvelle": "N11.17-page-cloture-exercice-menu-entrepreneur-individu",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.17-registre-des-immobilisations-et-des-amortissements",
+    "chemin": "images-module-11/N11.17-registre-des-immobilisations-et-des-amortissements.html",
+    "compte": "AM A. Marchal Propriétaire · EI Studio Marchal",
+    "libelle": "Clôture de l’exercice",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de ce menu pour A. Marchal : seuls le livre-journal et le registre des immobilisations sont dessinés (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "11:N11.10-cloture-etapes",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Clôture de l’exercice · étapes et opérations à classer"
+    },
+    {
+     "page": "11:N11.10-exercice-clos",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Clôture de l’exercice · exercice clos"
+    },
+    {
+     "page": "11:N11.10-lecture-seule",
+     "compte": "LF L. Fontaine Administrateur · SAS Mobile Express",
+     "titre": "Clôture de l’exercice · lue par un administrateur"
+    },
+    {
+     "page": "11:N11.10-mois-non-figes",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Clôture de l’exercice · un mois n’est pas figé"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E275",
+   "ecran": "Aperçu du PDF du registre des immobilisations et des amortissements",
+   "page_nouvelle": "N11.17-apercu-pdf-registre-immobilisations-amortissemen",
+   "dossier": "images-module-11",
+   "nb_boutons": 1,
+   "parties": {
+    "11": 1
+   },
+   "depart": {
+    "page": "N11.17-registre-des-immobilisations-et-des-amortissements",
+    "chemin": "images-module-11/N11.17-registre-des-immobilisations-et-des-amortissements.html",
+    "compte": "AM A. Marchal Propriétaire · EI Studio Marchal",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cet aperçu de PDF",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

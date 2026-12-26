@@ -1,0 +1,737 @@
+{
+ "lot": "W27e",
+ "objet": "Factures de PILIQI : les factures de Mobile Express et ce qui les cite (e-mails, journaux, import en charge), les lignes « Caisse au comptoir · [établissement] », les conditions générales et leurs aperçus.",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27e/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "W27e-C1",
+   "page": "N24.6-facture-de-piliqi-deux-territoires",
+   "chemin": "images-module-24/N24.6-facture-de-piliqi-deux-territoires.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Aperçu de la facture 000012 : une ligne « Caisse au comptoir · [établissement] » après chaque établissement : PAR, MTR, VIN, CRS 30 jours sur 30, 20,00 € à 20 % ; SDE 19 jours sur 30, 12,67 € à 8,5 % ; CAY 29 jours sur 30, 19,33 €, sans TVA. Récapitulatif par taux : 309,20 € à 20 %, TVA 61,84 € ; 25,34 € à 8,5 %, TVA 2,15 € ; 38,66 € hors TVA ; total 373,20 € HT, 63,99 € de TVA, 437,19 € TTC. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54 ; abonnements.md (factures de PILIQI, TVA du territoire de chaque établissement)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "261,20"
+    },
+    {
+     "texte": "308,12"
+    },
+    {
+     "texte": "229,20"
+    },
+    {
+     "texte": "45,84"
+    },
+    {
+     "texte": "294,00"
+    },
+    {
+     "texte": "196,00"
+    },
+    {
+     "texte": "235,20"
+    },
+    {
+     "texte": "270,00"
+    },
+    {
+     "texte": "1,08"
+    },
+    {
+     "texte": "245,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "437,19"
+    },
+    {
+     "texte": "309,20"
+    },
+    {
+     "texte": "61,84"
+    },
+    {
+     "texte": "390,00"
+    },
+    {
+     "texte": "276,00"
+    },
+    {
+     "texte": "331,20"
+    },
+    {
+     "texte": "366,00"
+    },
+    {
+     "texte": "2,15"
+    },
+    {
+     "texte": "325,00"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    },
+    {
+     "texte": "63,99"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C2",
+   "page": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "chemin": "images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "261,20"
+    },
+    {
+     "texte": "308,12"
+    },
+    {
+     "texte": "294,00"
+    },
+    {
+     "texte": "196,00"
+    },
+    {
+     "texte": "235,20"
+    },
+    {
+     "texte": "270,00"
+    },
+    {
+     "texte": "245,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "437,19"
+    },
+    {
+     "texte": "390,00"
+    },
+    {
+     "texte": "276,00"
+    },
+    {
+     "texte": "331,20"
+    },
+    {
+     "texte": "366,00"
+    },
+    {
+     "texte": "325,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C3",
+   "page": "N24.6-avoir-de-piliqi",
+   "chemin": "images-module-24/N24.6-avoir-de-piliqi.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "261,20"
+    },
+    {
+     "texte": "308,12"
+    },
+    {
+     "texte": "294,00"
+    },
+    {
+     "texte": "196,00"
+    },
+    {
+     "texte": "235,20"
+    },
+    {
+     "texte": "270,00"
+    },
+    {
+     "texte": "245,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "437,19"
+    },
+    {
+     "texte": "390,00"
+    },
+    {
+     "texte": "276,00"
+    },
+    {
+     "texte": "331,20"
+    },
+    {
+     "texte": "366,00"
+    },
+    {
+     "texte": "325,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C4",
+   "page": "EM24.1-email-votre-facture-carte",
+   "chemin": "images-module-24/EM24.1-email-votre-facture-carte.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "308,12"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "437,19"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C5",
+   "page": "EM24.1-email-votre-facture-prelevement",
+   "chemin": "images-module-24/EM24.1-email-votre-facture-prelevement.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "308,12"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "437,19"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C6",
+   "page": "EM24.2-email-paiement-refuse",
+   "chemin": "images-module-24/EM24.2-email-paiement-refuse.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "390,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C7",
+   "page": "EM24.3-email-facture-en-retard",
+   "chemin": "images-module-24/EM24.3-email-facture-en-retard.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "390,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C8",
+   "page": "EM24.4-email-rappel-facture-carte",
+   "chemin": "images-module-24/EM24.4-email-rappel-facture-carte.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "390,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C9",
+   "page": "EM24.4-email-rappel-facture",
+   "chemin": "images-module-24/EM24.4-email-rappel-facture.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C10",
+   "page": "EM24.5-email-mise-en-demeure",
+   "chemin": "images-module-24/EM24.5-email-mise-en-demeure.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C11",
+   "page": "N24-confirmation-verifie-apres-appel-alerte",
+   "chemin": "images-module-24/N24-confirmation-verifie-apres-appel-alerte.html",
+   "who": "Rechercher Ctrl K 1 LF L. Fontaine Administrateur · SAS Mobile Express",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C12",
+   "page": "N24.8-suspension-annoncee",
+   "chemin": "images-module-24/N24.8-suspension-annoncee.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C13",
+   "page": "N24.9-paiement-en-cours-de-confirmation",
+   "chemin": "images-module-24/N24.9-paiement-en-cours-de-confirmation.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C14",
+   "page": "images-module-24-E24.6-a-faire-retard-et-suspension",
+   "chemin": "images-module-1d/images-module-24-E24.6-a-faire-retard-et-suspension.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.6-a-faire-retard-et-suspension.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C15",
+   "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+   "chemin": "images-module-1c/images-module-24-E24.6-a-faire-vue-de-l-administrateur.html",
+   "who": "Rechercher Ctrl K 1 LF L. Fontaine Administrateur · SAS Mobile Express",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.6-a-faire-vue-de-l-administrateur.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C16",
+   "page": "images-module-24-E24.6-a-faire-vue-de-l-administrateur",
+   "chemin": "images-module-1d/images-module-24-E24.6-a-faire-vue-de-l-administrateur.html",
+   "who": "Rechercher Ctrl K 1 LF L. Fontaine Administrateur · SAS Mobile Express",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.6-a-faire-vue-de-l-administrateur.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C17",
+   "page": "images-module-26-E26.6-journal-d-audit-heure-repetee",
+   "chemin": "images-module-1d/images-module-26-E26.6-journal-d-audit-heure-repetee.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Montants seulement. Montants selon la table de Mobile Express : facture 000012 (novembre) 261,20 → 373,20 € HT, 308,12 → 437,19 € TTC (309,20 € à 20 %, TVA 61,84 ; 25,34 € à 8,5 %, TVA 2,15 ; 38,66 € hors TVA) ; 000010 (octobre) 245,00 → 325,00 € HT, 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; juin à septembre 196,00 → 276,00 € HT, 235,20 → 331,20 € TTC ; l'avoir 000011 ne change pas (−20,00 € HT, −24,00 € TTC).",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "235,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "331,20"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C18",
+   "page": "images-module-24-E24.7-a-attribuer-facture-de-piliqi",
+   "chemin": "images-module-1d/images-module-24-E24.7-a-attribuer-facture-de-piliqi.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "La facture 000012 dans « À attribuer » et son import en charge de « Toute la société » : TTC 308,12 → 437,19 € ; base à 20 % 229,20 → 309,20 €, TVA 45,84 → 61,84 € ; base à 8,5 % 12,67 → 25,34 €, TVA 1,08 → 2,15 € ; hors TVA 19,33 → 38,66 €.",
+   "raison": "abonnements-formules.md l. 54 ; charges-et-tva.md (import en charge par taux)",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.7-a-attribuer-facture-de-piliqi.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "308,12"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "437,19"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C19",
+   "page": "images-module-24-E24.7-importer-en-charge-facture-de-piliqi",
+   "chemin": "images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "La facture 000012 dans « À attribuer » et son import en charge de « Toute la société » : TTC 308,12 → 437,19 € ; base à 20 % 229,20 → 309,20 €, TVA 45,84 → 61,84 € ; base à 8,5 % 12,67 → 25,34 €, TVA 1,08 → 2,15 € ; hors TVA 19,33 → 38,66 €.",
+   "raison": "abonnements-formules.md l. 54 ; charges-et-tva.md (import en charge par taux)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "308,12"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "437,19"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C20",
+   "page": "EM24.11-email-le-prix-change",
+   "chemin": "images-module-24/EM24.11-email-le-prix-change.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "E-mail du changement de prix : 245,00 → 345,00 € HT par mois aujourd'hui, 250,00 → 350,00 € HT par mois au nouveau prix ; « Le prix de la caisse au comptoir ne change pas : 20,00 € HT par mois. »",
+   "raison": "abonnements-formules.md l. 54 (prix gardés)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00"
+    },
+    {
+     "texte": "250,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00"
+    },
+    {
+     "texte": "350,00"
+    },
+    {
+     "texte": "Le prix de la caisse au comptoir ne change pas"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C21",
+   "page": "EM24.15-email-formule-ou-options-changees",
+   "chemin": "images-module-24/EM24.15-email-formule-ou-options-changees.html",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express (e-mail ou page reçus)",
+   "ce_qui_change": "E-mail « Votre formule ou vos options ont changé » (baisse du nombre de factures) : le nouveau prix 235,00 → 335,00 € HT par mois, 275,70 → 389,40 € TTC, les cinq caisses au comptoir restant comptées ; la liste des options dit « 5 caisses au comptoir ». Rien d'autre ne change.",
+   "raison": "abonnements-formules.md l. 54 ; caisse-et-clotures.md l. 128 (e-mail au propriétaire)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "235,00"
+    },
+    {
+     "texte": "275,70"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "335,00"
+    },
+    {
+     "texte": "389,40"
+    },
+    {
+     "texte": "5 caisses au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C22",
+   "page": "images-module-24-E24.6-a-faire-changement-de-prix",
+   "chemin": "images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Changement de prix annoncé à SAS Mobile Express : 245,00 → 345,00 € HT par mois aujourd'hui, 250,00 → 350,00 € HT au nouveau prix ; « La caisse au comptoir reste à 20,00 € HT par mois. » ; la mention « Prix fictif » disparaît là où elle est.",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.6-a-faire-changement-de-prix.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Prix fictif"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "La caisse au comptoir reste à 20,00 € HT par mois."
+    }
+   ]
+  },
+  {
+   "id": "W27e-C23",
+   "page": "N24.8-changement-de-prix",
+   "chemin": "images-module-24/N24.8-changement-de-prix.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Changement de prix annoncé à SAS Mobile Express : 245,00 → 345,00 € HT par mois aujourd'hui, 250,00 → 350,00 € HT au nouveau prix ; « La caisse au comptoir reste à 20,00 € HT par mois. » ; la mention « Prix fictif » disparaît là où elle est.",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Prix fictif"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "La caisse au comptoir reste à 20,00 € HT par mois."
+    }
+   ]
+  },
+  {
+   "id": "W27e-C24",
+   "page": "images-module-24-E24.9-conditions-generales-abonnement",
+   "chemin": "images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html",
+   "who": "propriétaire (aperçu des conditions générales)",
+   "ce_qui_change": "Partie « Abonnement » des conditions générales : la ligne « Caisse au comptoir, par établissement : 20,00 € HT par mois, au jour près, aucune comprise dans une formule » ; « tout compris : caisses » et la mention « Prix fictif » disparaissent là où elles sont.",
+   "raison": "abonnements-formules.md l. 53 et l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.9-conditions-generales-abonnement.html"
+   ],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C25",
+   "page": "images-module-24-E24.9-conditions-changent-prix",
+   "chemin": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Partie « Abonnement » des conditions générales : la ligne « Caisse au comptoir, par établissement : 20,00 € HT par mois, au jour près, aucune comprise dans une formule » ; « tout compris : caisses » et la mention « Prix fictif » disparaissent là où elles sont.",
+   "raison": "abonnements-formules.md l. 53 et l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.9-conditions-changent-prix.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Prix fictif"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse au comptoir, par établissement : 20,00 € HT par mois"
+    },
+    {
+     "texte": "Caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C26",
+   "page": "N24.9-apercu-pdf-version-conditions-generales",
+   "chemin": "images-module-24/N24.9-apercu-pdf-version-conditions-generales.html",
+   "who": "propriétaire (aperçu des conditions générales)",
+   "ce_qui_change": "Partie « Abonnement » des conditions générales : la ligne « Caisse au comptoir, par établissement : 20,00 € HT par mois, au jour près, aucune comprise dans une formule » ; « tout compris : caisses » et la mention « Prix fictif » disparaissent là où elles sont.",
+   "raison": "abonnements-formules.md l. 53 et l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C27",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "chemin": "images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Partie « Abonnement » des conditions générales : la ligne « Caisse au comptoir, par établissement : 20,00 € HT par mois, au jour près, aucune comprise dans une formule » ; « tout compris : caisses » et la mention « Prix fictif » disparaissent là où elles sont.",
+   "raison": "abonnements-formules.md l. 53 et l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Prix fictif"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse au comptoir, par établissement : 20,00 € HT par mois"
+    },
+    {
+     "texte": "Caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27e-C28",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "chemin": "images-module-2b/N24.9-apercu-pdf-version-acceptee-conditions-generales.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "Partie « Abonnement » des conditions générales : la ligne « Caisse au comptoir, par établissement : 20,00 € HT par mois, au jour près, aucune comprise dans une formule » ; « tout compris : caisses » et la mention « Prix fictif » disparaissent là où elles sont.",
+   "raison": "abonnements-formules.md l. 53 et l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Prix fictif"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisse au comptoir, par établissement : 20,00 € HT par mois"
+    },
+    {
+     "texte": "Caisse au comptoir"
+    }
+   ]
+  }
+ ]
+}

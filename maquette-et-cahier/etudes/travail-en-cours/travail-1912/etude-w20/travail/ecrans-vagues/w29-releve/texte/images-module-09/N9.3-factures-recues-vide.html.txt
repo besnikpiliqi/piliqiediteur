@@ -1,0 +1,77 @@
+Factures d'achat · onglet « Reçues »
+Annotation de maquette · ne se code pas
+Nouveau · N9.3 · Aucune facture reçue : les chiffres sont à zéro et le message d'attente explique d'où elles viennent.
+Décision du 12/12/2026 · les factures reçues se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (règle : facture-electronique.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Télécharger les fichiers
+Factures d'achat 6
+Reçues
+À traiter 0 à importer, refuser ou contester
+Importées 0 brouillon d'achat, charge ou frais d'approche
+Refusées ou en litige 0 le fournisseur doit répondre
+Statut
+Tous
+À traiter
+Importées
+Refusées ou en litige
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+SCI Plateau Croix
+Énergie Locale Distribution
+Télécom Rive Ouest
+Cabinet Martin & Associés
+Relais Carburant du Parc
+Hôtel Le Cormier
+Fournitures Lacombe
+Transports Valmont Express
+Atelier Cadeaux Ombelle
+Pièces Mobiles Réparation
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Aucune facture reçue
+Les factures que la plateforme agréée attribue à l'établissement arrivent ici.

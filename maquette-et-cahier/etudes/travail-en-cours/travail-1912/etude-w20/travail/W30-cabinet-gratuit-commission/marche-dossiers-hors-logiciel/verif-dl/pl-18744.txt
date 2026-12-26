@@ -1,0 +1,280 @@
+
+Ajouter un dossier et inviter un client | Centre d'aide Pennylane
+Passer au contenu principal
+Communauté
+Pennylane Academy
+Français
+Deutsch
+Español
+Français
+Rechercher
+⌘
+K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collections
+Gestion interne
+Accès
+Ajouter un dossier et inviter un client
+Ajouter un dossier et inviter un client
+ESPACE CABINET - Créez un nouveau dossier ou ajouter un nouvel utilisateur à un dossier existant.
+Mis à jour aujourd’hui
+Copier pour LLM
+Vous invitez vos clients à rejoindre Pennylane ? Téléchargez le guide complet pour une expérience client simple et transparente.
+Télécharger le guide
+Ajouter un dossier sur Pennylane
+Les utilisateurs rattachés à un cabinet d'expert-comptable peuvent créer un dossier sur Pennylane et inviter leur client, sous réserve des restrictions de création configurées pour leur groupe.
+ℹ️ Si un collaborateur rencontre un blocage lors de la création, faites vérifier l'option 
+Restreindre la création d'entreprises
+ dans 
+Paramètres
+ > 
+Paramètres du cabinet
+ > 
+Paramètres du groupe
+. Si vous ne disposez pas de ce menu, contactez le support pour faire vérifier la restriction.
+Depuis l'espace cabinet, allez sur 
+Production
+ ou 
+CRM
+.
+Cliquez sur le bouton 
+Nouveau
+ en haut à droite de votre écran.
+Sélectionnez 
+Client
+.
+Choisissez si vous souhaitez créer ou non un dossier comptable pour votre client :
+Sélectionnez 
+Oui, créer un dossier comptable
+ pour les clients en tenue complète ou en révision à gérer sur Pennylane.
+ℹ️ Vous êtes alors redirigé vers le formulaire de création de dossier habituel.
+Sélectionnez 
+Non, pas besoin de dossier comptable
+ pour les clients dont vous réalisez des missions non comptables ou hors Pennylane. Par exemple, les clients qui utilisent un autre outil de production ou qui vous confient uniquement une mission sociale, fiscale, juridique ou de conseil.
+ℹ️ Vous profiterez des fonctionnalités de gestion interne sans aucun frais.
+Cliquez sur 
+Continuer
+.
+Renseignez les informations du client, puis validez.
+📖 Consultez notre article 
+Suivre l'ensemble de vos clients depuis le Portefeuille clients
+.
+ℹ️ Pour permettre au cabinet d'accéder à l'interface 
+Gestion
+ du dossier, sélectionnez 
+Tenue complète
+ car le périmètre 
+Révision des comptes
+ masque cette vue.
+📖 Pour tout savoir sur le fonctionnement d'un dossier en mission de révision, consultez notre article 
+Utiliser un dossier en mission de révision
+.
+ℹ️ Si votre client a déjà créé lui-même son compte Pennylane et son dossier, il peut inviter votre cabinet. Pour cela, depuis le dossier existant, il doit se rendre dans 
+Paramètres entreprise
+ > 
+Gestion de l'équipe
+ > 
+Ajouter votre cabinet d'expertise
+. Une personne de votre cabinet ayant le rôle 
+Administrateur
+ pourra alors accepter l'invitation.
+Saisir les informations
+Renseignez ici l'
+entreprise 
+de votre client ainsi que le 
+cabinet de rattachement
+ si vous avez plusieurs cabinets sur Pennylane.
+ℹ️ Si l'entreprise n'est pas encore immatriculée, cliquez sur 
+Je ne trouve pas l'entreprise
+ et cochez la case 
+L'entreprise n'a pas encore de SIREN
+.
+Concernant les informations client :
+Si votre client est déjà sur Pennylane, cochez la case "
+Ce client est déjà renseigné sur Pennylane
+" et sélectionnez votre client dans le champ "Client".
+Si votre client n'est pas sur Pennylane, complétez les coordonnées de votre client : Prénom, Nom, adresse e-mail et numéro de téléphone.
+Enfin, renseignez le 
+nombre d'employés de l'entreprise
+.
+Si l'entreprise est une
+ SCI
+ ou une 
+LMNP
+, cochez la case correspondante.
+Choisir la facturation
+Validez, le dossier est alors créé sur Pennylane.
+Inviter le client
+Avant de valider, si vous n'avez pas encore importé de FEC, nous vous recommandons de différer l'envoi de l'invitation à votre client en cochant la case 
+Je souhaite inviter mon client plus tard sur Pennylane. 
+Il est préférable de faire ceci pour plusieurs raisons :
+Si vous n'avez pas encore importé votre FEC, le client risque de créer de nouveaux comptes de tiers qui ne correspondent pas à ceux de votre FEC.
+​
+Lorsque vous importez votre FEC et que Pennylane détecte une connexion bancaire, les opérations présentes dans votre FEC ne seront pas reportées dans le module 
+Transactions
+. Cela empêchera le bon fonctionnement des automatisations Pennylane sur ces transactions passées.
+Si vous avez choisi d'envoyer l'invitation maintenant à votre client, ce dernier reçoit une invitation par email pour se connecter à Pennylane et pour suivre une formation à Pennylane pour l'aider à brancher ses différents flux.
+Depuis le menu 
+CRM
+ > module 
+Portefeuille clients
+ > onglet 
+Déploiement Pennylane
+ :
+suivez l'embarquement de vos clients,
+invitez vos clients à rejoindre Pennylane.​
+La colonne 
+Invitations
+ indique où en est chaque client : 
+Non envoyée
+, 
+Non acceptée
+, 
+Rappel envoyé ou Contact manquant.
+✍️ Si une invitation a expiré, renvoyez-en une nouvelle. Pour cela, survolez la pastille de couleur et cliquez sur Relancer, puis demandez au client d'utiliser le nouveau lien. Une invitation expirée et un compte utilisateur bloqué sont deux situations différentes. L'expiration ne permet pas, à elle seule, de conclure que le compte est bloqué. Si l'envoi ou l'acceptation reste impossible, faites vérifier le compte par le support.
+ℹ️ 
+Un client utilise plusieurs adresses e-mail pour ses sociétés ?
+Un même utilisateur peut accéder à plusieurs entreprises Pennylane avec une seule adresse e-mail.
+Si votre client utilise actuellement plusieurs comptes avec des adresses différentes et souhaite regrouper ses accès, contactez le support Pennylane pour faire examiner sa situation.
+Le regroupement de comptes existants n'est pas disponible en autonomie depuis l'espace cabinet.
+ℹ️ Un client dont le contact principal est manquant ne peut pas être invité tant que sa fiche n'est pas complétée.
+📖 Découvrez notre article 
+Reprendre un dossier sur Pennylane
+L'utilisateur client que vous avez invité doit avoir un rôle "Dirigeant/Admin". Vous pouvez gérer son rôle depuis l'onglet 
+Utilisateurs
+ dans les paramètres du dossier.
+📖 Consultez l'article 
+Gérer les droits utilisateurs de vos clients
+Choisir l'abonnement
+Vous êtes redirigé vers le dossier nouvellement créé dans les 
+Paramètres
+ > 
+Gestion abonnement
+.
+Sélectionnez alors l'abonnement de votre choix.
+ℹ️ Cliquez sur 
+Comparer les fonctionnalités des plans
+ pour afficher les fonctionnalités couvertes par chaque plan d'abonnement.
+Ajouter un nouvel utilisateur client
+📖 Consultez notre article 
+Gérer les droits utilisateurs de vos clients
+Résoudre un problème
+Ajouter un client
+Vous ne parvenez pas inviter un client sur un dossier et recevez un message d'erreur.
+Dans ce cas de figure, que votre client a déjà un compte sur Pennylane, cependant son compte est bloqué. Remédiez à la situation en quelques clics :
+Depuis l'
+espace cabinet
+, rendez vous sur la page 
+Utilisateurs
+.
+Renseignez le nom de votre client dans la barre de recherche.
+Cliquez sur son nom dans les résultats.
+Dans le volet latéral qui s'affiche, cliquez sur 
+Débloquer
+ en haut à droite.
+Si malgré cette procédure une erreur technique persiste et vous empêche toujours d'inviter votre client, contactez le support Pennylane en précisant le nom de la société concernée, son SIREN et l'adresse e-mail du client. Le support pourra alors effectuer le déblocage manuellement de son côté.
+Si le message « Échec de l'invitation – Ce profil utilisateur est bloqué » apparaît mais que la personne ne figure pas dans les résultats de la page 
+Utilisateurs
+ (par exemple parce que son ancien dossier a été supprimé ou qu'elle n'a jamais été invitée par votre cabinet), vous ne pouvez pas la débloquer vous-même. Contactez directement le support en indiquant son adresse e-mail. Une fois le déblocage confirmé, renvoyez l'invitation ou reprenez la création du dossier.
+Créer deux dossiers pour un même SIREN
+Pennylane utilise le SIREN comme identifiant unique d'un dossier. Vous ne pouvez donc pas créer deux dossiers distincts avec le même SIREN.
+ℹ️ 
+L'entreprise existe déjà dans Pennylane ?
+Si vous ne retrouvez pas l'entreprise dans votre portefeuille, vérifiez les situations suivantes avant de tenter de créer un dossier :
+L'entreprise possède déjà un dossier Pennylane, sans cabinet rattaché :
+ contactez le support Pennylane pour faire examiner son rattachement à votre cabinet. L'accord écrit du dirigeant et la lettre de mission pourront vous être demandés.
+L'entreprise figure déjà parmi vos prospects :
+ ouvrez sa fiche prospect, puis cliquez sur 
+Convertir en client
+ pour créer son dossier.
+L'entreprise est rattachée à un autre cabinet :
+ effectuez une 
+demande de transfert de dossier
+.
+Il n'est pas possible de créer deux dossiers distincts avec le même SIREN.
+Si plusieurs activités partagent un SIREN, mais disposent de SIRET différents, renseignez leur SIRET à la place du SIREN :
+Dans le premier dossier, accédez au menu 
+Paramètres
+ > module 
+Informations entreprise
+ > onglet 
+Général
+.
+Remplacez le SIREN par le SIRET complet de la première activité, composé de 14 chiffres.
+Depuis l'espace cabinet, lancez la création du second dossier.
+Cliquez sur 
+Je ne trouve pas l'entreprise
+.
+Cochez 
+L'entreprise n'a pas encore de SIREN
+, puis validez la création du dossier.
+Dans le second dossier, accédez au menu 
+Paramètres
+ > module 
+Informations entreprise
+ > onglet 
+Général
+.
+Renseignez le SIRET complet de la seconde activité à la place du SIREN.
+Vous pouvez ainsi gérer les deux activités dans des dossiers distincts.
+ℹ️ Cliquez sur le bouton 
+Mettre à jour les informations
+, présent à côté du bouton 
+Enregistrer 
+dans l'onglet 
+Général
+, afin d'aller rechercher les informations de la base INSEE.
+📖 Découvrez comment Pennylane sécurise vos données ! 
+Lire l'article
+.
+Recréer un dossier après une demande de suppression
+Si Pennylane vous indique que le SIREN est déjà utilisé alors que vous avez demandé la suppression d'un dossier, vérifiez que la procédure de suppression est terminée.
+Selon la situation de votre client, notamment son inscription actuelle ou passée à la PA Pennylane, le dossier peut être conservé pendant une période définie après la demande de suppression. Dans certains cas, il est uniquement retiré de votre portefeuille et reste actif côté entreprise.
+📖 Consultez l'article 
+Supprimer un dossier sur Pennylane
+, section « Recréer un dossier avec le même SIREN ».
+Si le blocage persiste, contactez le support Pennylane pour faire vérifier la disponibilité du SIREN.
+Il n'existe pas de vérification directe dans l'interface permettant de confirmer si un SIREN reste bloqué après une demande de suppression. Si le délai de conservation (30 jours, ou 12 mois pour les clients inscrits à la Plateforme Agréée Pennylane) est dépassé et que le message « L'entreprise existe déjà sur Pennylane » persiste lors d'une tentative de recréation, cela signifie généralement que le dossier reste actif côté entreprise (abonnement toujours payé, ou utilisateurs encore connectés). Dans ce cas, seule une vérification par l'équipe technique de Pennylane permet de déterminer si une réactivation de l'ancien dossier est possible ou si le SIREN peut être libéré pour une nouvelle création.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception
+Réaction neutre
+Smiley de réaction
+Articles connexes
+Créer un prospect
+Naviguer dans l’espace cabinet
+Migrer les données de votre cabinet sur Pennylane
+Utiliser un dossier en mission de révision
+Suivre l’ensemble de vos clients depuis le Portefeuille clients
+Sur cette page
+Ajouter un dossier sur Pennylane
+Saisir les informations
+Choisir la facturation
+Inviter le client
+Choisir l'abonnement
+Ajouter un nouvel utilisateur client
+Résoudre un problème
+Ajouter un client
+Créer deux dossiers pour un même SIREN
+Recréer un dossier après une demande de suppression
+Centre d'aide Pennylane
+Communauté
+Academy

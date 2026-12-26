@@ -1,0 +1,28 @@
+Build a CLICKABLE trial maquette for one part of the PILIQI mock-up (a French invoicing SaaS), from screens that are already drawn and accepted. Everything you produce is in French. Time yourself: note the start and end time (`date -u`) in your report.
+
+## Inputs (read only — never modify these files)
+- Drawn screens of part 23 (paiement d'une facture par un lien Stripe): `/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-23/*.html` (89 pages; `index.html` is the gallery, `depart-*` are old starting points: ignore them). Each page is a standalone HTML file with its styles inline; `.webp` files are just screenshots of them.
+- Corrected versions ("pages à part") of some of these screens live in `/tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/` under names starting `images-module-23-…`. When a page à part exists for a screen, it is the current version and replaces the original in the clickable maquette.
+- Read `en-cours/images-module-1d/LISEZMOI-ECH-W7.md`, `LISEZMOI-ECH-W8.md` and `LISEZMOI-ECH-W9.md`: they list recent additions to part 23 (Stripe Connect connection, tracer consent).
+- Several pages of one screen are usually STATES or ACCOUNT VARIANTS of the same screen (empty, filled, error, refusal, confirmation window, owner vs administrator…). Screen codes are the filename prefix (e.g. `N23.3`, `E23.4`).
+
+## Output
+Create `/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/partie-23/`:
+1. A copy of each current page (original or page à part), turned clickable:
+   - every `<button>` or `<a>` whose action is clear leads, by a plain `<a href="…html">` (or a link wrapping/replacing `href="#"`), to the page showing the result: the right screen in the right state (e.g. « Connecter votre compte Stripe » → the connection window page; « Refuser » on the tracer card → the « traceurs refusés » page; « Annuler »/« Fermer »/« Retour » → the page it came from);
+   - a button whose target page does not exist stays visibly marked (a small dashed outline and a `title="Écran à dessiner"`), and goes into the report;
+   - menu entries of the left menu / header that lead outside part 23: greyed, `title="Hors de l'essai"`.
+   - keep each page's look exactly; you may remove the drawing notes band (the list explaining the drawing, usually at the bottom) from the clickable page, or fold it into a closed `<details>` « Notes du dessin ».
+   - no JavaScript calling anything, no network, no database: plain links only (tiny inline JS allowed only for showing/hiding, never required).
+2. `index.html`: entry page « Maquette cliquable · partie 23 · essai » listing each screen once (code + title), with its states/account variants as sub-links, and a « Commencer » link to the natural start of the flow.
+3. `rapport.md` (French): start/end time and duration; number of pages, screens, buttons linked automatically vs. by judgment; the list of buttons leading to a missing screen (page, button label, what screen it would need); any contradiction found between two versions of a screen; your estimate for doing all other parts the same way, given that the whole mock-up has about 3 900 pages, 815 screens and about 10 900 screen+button pairs outside menus, spread over about 36 folders `en-cours/images-module-*`.
+4. A check script `verifier.py` (run with `python3 -I`) that confirms every `href` in the output resolves to an existing file and every page is reachable from `index.html`; run it and put its result in the report.
+5. Look at 3 pages with Playwright (pre-installed: `require('playwright')` in node, `chromium.launch()`), at 390 and 1280 px wide, deviceScaleFactor 1, to confirm nothing broke; mention it in the report.
+
+## Rules
+- Never modify anything under `maquette/` or the git repos; never commit, never push; never touch `CLAUDE.md` or `.claude/`.
+- Send nothing about PILIQI, its editor or the project to any website.
+- Use `python3 -I` for Python.
+- Keep it to part 23 only.
+
+Final message: a short French summary (duration, counts, missing screens count, estimate for the rest, path of `index.html`).

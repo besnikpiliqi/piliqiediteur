@@ -1,0 +1,126 @@
+Caisse sécurisée vue par S. Haddad · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Caisse sécurisée vue par S. Haddad : l'entrée « Caisse sécurisée » du menu de Montreuil · Croix-de-Chavaux ouverte par S. Haddad, propriétaire de SAS Mobile Express : le registre signé, avec « Attestation », « Archives » et « Vérifier l'intégrité » (caisse-et-clotures.md l. 120).
+Ajout · le registre tient six suites chaînées par l'empreinte de la ligne précédente ; « Afficher » ouvre la fiche d'une ligne, sans rien écrire (caisse-et-clotures.md l. 120).
+Ajout · « Attestation » et « Archives » mènent à l'attestation de l'éditeur de l'établissement et aux archives signées des exercices clos (caisse-et-clotures.md l. 66 ; caisse-et-clotures.md l. 114).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Attestation
+Archives
+Vérifier l'intégrité
+Exporter le journal (CSV)
+Chaîne
+Toutes
+Tickets
+Factures
+Avoirs
+Paiements
+Clôtures
+Événements
+Du [CHAMP ]
+Au [CHAMP ]
+Code de l'événement
+Tous
+AVOIR_EMIS
+CLOTURE_JOURNEE
+FACTURE_EMISE
+OUVERTURE_REGISTRE
+PAIEMENT
+TICKET_EMIS
+TICKET_REMIS
+TICKET_REIMPRIME
+REGLAGES_CAISSE
+NON_RESIDENT_DECLARE
+VOLET_2_SIGNE
+Chaîne
+Séquence
+Type ou code
+Horodatage
+Opérateur
+Document
+Signature
+Actions
+Paiements
+864
+PAIEMENT
+03/12/2027 à 09:07:35
+R. Diallo
+TK-MTR-2027-008192
+a4e78b67b3fd…
+Afficher
+Tickets
+860
+TICKET_EMIS
+03/12/2027 à 09:07:04
+R. Diallo
+TK-MTR-2027-008192
+5fb401fc1175…
+Afficher
+Paiements
+863
+PAIEMENT
+03/12/2027 à 09:03:35
+H. Perrin
+TK-MTR-2027-008191
+c84fb4e6469a…
+Afficher
+Tickets
+859
+TICKET_EMIS
+03/12/2027 à 09:03:04
+H. Perrin
+TK-MTR-2027-008191
+963b0f00d231…
+Afficher
+Clôtures
+54
+CLOTURE_JOURNEE
+03/12/2027 à 00:00:01
+Automatique
+Z-MTR-2027-0258
+d5f62badf3d6…
+Afficher
+Paiements
+862
+PAIEMENT
+02/12/2027 à 18:52:35
+R. Diallo
+TK-MTR-2027-008190
+d56d3ead0461…
+Afficher
+Affichage de 1 à 100 sur 100 résultats
+Les 100 plus récents sur 1792 : affinez par la chaîne, la période ou le code.

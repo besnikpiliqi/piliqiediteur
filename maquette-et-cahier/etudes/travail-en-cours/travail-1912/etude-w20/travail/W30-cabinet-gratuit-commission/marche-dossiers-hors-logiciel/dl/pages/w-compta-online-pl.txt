@@ -1,0 +1,255 @@
+Plateforme agr��e : ce que les cabinets attendent vraiment
+Menu
+Connexion espace membre
+Poser une question
+Moteur de recherche
++
+Articles
+Comptabilité
+Fiscalité
+Droit social
+Paie
+Durabilité
+BTS CG
+DCG
+DSCG
+DEC
+RH
+Recrutement
+Professionnels
+Entrepreneurs
+Particuliers
+Étudiants
+Annales
+Dossiers
+Interviews
+Vidéos
+Podcasts
+Échéancier
+Logiciels
+Loi de finances
+Simulateurs
+Salaire
+P�riode fiscale
+ResponsabiliteEC
+Jurisprudence
+Règlement ANC n�2022-06
+Communication
+Num�rique
+Livres blancs
+Les + lus
+Facturation électronique : au-delà de la conformité, ce que les cabinets attendent d'une plateforme agréée
+698 lectures
+0 commentaire
+Catégorie : Actualit� des m�tiers du chiffre
+» Accueil » Les articles » Facturation électronique : au-delà de la conformité, ce que les cabinets attendent d'une plateforme agréée
+698
+0
+Article en partenariat avec Pennylane
+Modifié le 02/09/2026
+Poser une question à notre IA Luca Online...
+ou r�sumer avec
+🧠 ChatGPT
+🤖 Claude
+✨ Gemini
+🔎 Perplexity
+Depuis le 1er septembre 2026, toutes les entreprises concern�es par la r�forme doivent �tre en mesure de recevoir leurs factures au format �lectronique. Pennylane revendique 930 000 entreprises ayant choisi sa plateforme agr��e (PA). Antoine Mouchot, General Manager e-Invoicing de Pennylane, revient sur ce que ce chiffre dit du r�le jou� par les cabinets, sur la s�curit� des donn�es apr�s le piratage de la DGFiP et sur l'�ch�ance suivante�: le e-reporting.
+930 000 entreprises, et un message adress� � la profession
+Sur la seule journ�e du 31 ao�t, plus de 25 000 entreprises se sont enregistr�es sur la PA de Pennylane. Au matin du 1er septembre, le compteur d�passait 930 000 entreprises.
+Le chiffre m�rite que l'on s'arr�te sur ce qu'il raconte. Ces entreprises ne sont pas arriv�es seules. Pennylane y voit le r�sultat d'une prescription, celle des cabinets d'expertise comptable aupr�s de leurs clients.
+��L� o� nous sommes satisfaits, c'est qu'on se rend compte que le march� a compris que la facture �lectronique �tait une r�forme comptable, et pas une r�forme bancaire��, observe Antoine Mouchot. ��Les experts-comptables ont r�ussi � faire passer ce message, pour garder la main sur les flux de leurs clients, continuer � les servir au mieux et les accompagner dans leur modernisation.��
+Un tel volume engage, �crivait-il le matin du lancement�:
+��Ce n'est pas une fin en soi, cela nous oblige.��
+Toutes conformes, toutes diff�rentes
+La liste publi�e par la DGFiP recensait, au 19 ao�t 2026, 149 PA ayant satisfait � l'ensemble des conditions d'immatriculation, tests d'interop�rabilit� compris, et 14 op�rateurs suppl�mentaires en attente de ces tests. Leur point commun est qu'elles permettent toutes de r�pondre aux obligations r�glementaires.
+��Toutes les plateformes agr��es permettent une mise en conformit�. Par contre, elles n'offrent pas toutes le m�me niveau de service, ni les m�mes fonctionnalit�s.��
+Une fois la question r�glementaire r�gl�e, c'est donc sur les usages et les services que se joue le choix. Pennylane a construit dans cet espace ce qu'elle appelle sa ��suite modulaire��, c'est-�-dire quatre usages ajout�s � la tuyauterie r�glementaire.
+Quatre usages qui servent le cabinet autant que son client
+Centraliser les factures
+Prenez la TPE fran�aise type. Elle re�oit certaines factures par email, d'autres par courrier, et d'autres encore sur le portail d�mat�rialis� d'un grand fournisseur, o� elle doit aller se connecter pour les r�cup�rer. Elle �met parall�lement ses propres factures depuis un ou plusieurs logiciels de facturation, quand ce n'est pas depuis Excel ou Word.
+La r�forme doit progressivement mettre fin � cet �parpillement en permettant de centraliser les factures �lectroniques re�ues et �mises sur une m�me plateforme. L'entreprise retrouve ainsi ses documents dans un espace unique, sans avoir � multiplier les outils et les points de collecte.
+Partager les flux avec le cabinet
+Les factures peuvent ensuite �tre directement mises � la disposition du cabinet. Le gain de temps ne se limite pas � une collecte automatis�e des pi�ces.
+En recevant les flux en continu, le cabinet peut tenir les dossiers plus r�guli�rement et disposer d'une vision plus actuelle de l'activit� r�elle de son client. Il r�duit les relances documentaires et peut consacrer davantage de temps � l'analyse et au conseil.
+��Je suis convaincu qu'une partie des cabinets a sugg�r� Pennylane � ses clients parce que �a leur permet de gagner en productivit�, et de mieux comprendre le business de leurs clients pour leur apporter un conseil de plus en plus avis�.��
+Suivre les encaissements, les paiements et la tr�sorerie
+Reste la question que tout associ� finit par se poser avant de prescrire un outil�: sert-il r�ellement le client ou seulement le cabinet�? Antoine Mouchot estime que de nombreux cabinets se sont mis � la place de leurs clients avant de trancher.
+��Est-ce que, par le choix d'une plateforme agr��e, je vais pouvoir aider mon client � piloter sa tr�sorerie, simplifier ses relances, suivre ses paiements et ses encaissements�?��
+La centralisation des flux doit faciliter le suivi des sommes � recevoir et � payer. Elle peut �galement donner au dirigeant une vision plus pr�cise de sa tr�sorerie et des prochaines �ch�ances.
+Payer et �tre pay� depuis la m�me interface
+Le dernier usage porte sur l'ex�cution du paiement. Avec un compte professionnel int�gr�, le r�glement d'une facture peut �tre r�alis� directement depuis la plateforme, y compris depuis un t�l�phone.
+Cette brique rejoint l'un des objectifs affich�s par Bercy. La facture �lectronique doit am�liorer la collecte de la TVA, mais �galement servir de levier de digitalisation pour l'�conomie fran�aise.
+��Toute sa gestion d'entreprise dans sa poche avec sa compta, sa tr�sorerie, sa relation avec son expert-comptable, et la capacit� � payer et �tre pay�.��
+Ce que le pilote a permis, et ce qu'il reste � faire
+Le pilote national de la DGFiP est op�rationnel depuis le 26 f�vrier 2026, au lendemain de la conf�rence de presse organis�e � Bercy avec l'AIFE. Pennylane l'a rejoint d�s son ouverture, en sollicitant imm�diatement des cabinets volontaires.
+Les tests sont mont�s en charge au fil des mois, avec un objectif assum�: d�couvrir le maximum de bugs avant l'�ch�ance.
+Certains cas d'usage seront couverts ult�rieurement. Des bugs appara�tront, chez Pennylane comme ailleurs. Le chantier de l'interop�rabilit�, c'est-�-dire la capacit� � �changer des factures avec les autres plateformes, reste lui aussi ouvert.
+��Toutes les plateformes agr��es n'�taient pas pr�tes � faire des tests dans le cadre du pilote. On est en train de faire des tests qu'on aurait d� faire avant. Certaines ne nous ont pas encore contact�s, alors qu'on les a toutes contact�es. D'autres nous ont donn� leur accord fin ao�t.��
+Piratage de la DGFiP�: ce que l'administration re�oit vraiment
+Le 14 ao�t, le minist�re de l'Action et des Comptes publics a confirm� des acc�s ill�gitimes au syst�me d'information de la DGFiP, survenus en juin et juillet apr�s l'usurpation des identifiants d'un agent et d'un tiers habilit�.
+Les investigations ont �tabli la consultation ou l'extraction de donn�es concernant 678 000 particuliers et professionnels�: revenu fiscal de r�f�rence, quotient familial et taux de pr�l�vement � la source pour les particuliers, raison sociale et SIREN pour les entreprises.
+Les espaces Finances publiques, les identifiants et les mots de passe n'ont pas �t� compromis. L'incident ne touche pas non plus l'infrastructure de la facturation �lectronique. Il est n�anmoins survenu � 15 jours de l'�ch�ance, alimentant les appels au report auxquels le pr�sident du Conseil national de l'Ordre, Damien Charrier, a oppos� une fin de non-recevoir lors d'un point presse organis� le 27 ao�t.
+Un point m�rite d'�tre rappel�, parce qu'il reste mal connu. L'administration ne r�cup�re pas le contenu int�gral des factures. Elle re�oit les donn�es pr�vues par la r�glementation, notamment celles n�cessaires � l'identification des parties et au contr�le de la TVA.
+Ce d�coupage de la donn�e r�pond � un choix d'architecture, les factures sont �chang�es entre les PA et ne sont pas centralis�es dans leur int�gralit� par l'administration.
+C�t� plateformes, l'État a plac� la barre haut d�s l'immatriculation. Le d�cret du 27 juillet 2026 pr�voit notamment une certification ISO/IEC 27001 en cours de validit�, des exigences relatives � la qualification SecNumCloud lorsque la plateforme recourt � un prestataire d'h�bergement en nuage, l'engagement qu'aucun transfert des donn�es h�berg�es n'intervienne en dehors de l'Union europ�enne et la production de rapports d'audit de conformit�.
+Le ministre David Amiel a ajout� un cran le 26 ao�t, en r�unissant les dirigeants des PA � Bercy�: bilan de suivi de la cybers�curit� � remettre avant la fin du mois de septembre, signalement imm�diat de tout incident, g�n�ralisation des tests d'intrusion d�s l'automne et possibilit� de suspendre les op�rations des plateformes qui ne d�montreraient pas le niveau de s�curit� exig�.
+Antoine Mouchot rappelle que Pennylane manipulait d�j� des donn�es sensibles avant la r�forme.
+��Ce n'est pas nouveau qu'on manipule de la donn�e sensible. Aujourd'hui, ce sont des factures, mais avant, on avait d�j� les factures et la comptabilit�. Nos processus de s�curit� n'ont pas chang�, ils sont con�us depuis longtemps pour prot�ger ce type de donn�es.��
+Les clients sans plateforme agr��e ne sont plus en r�gle
+Depuis le 1er septembre, une entreprise qui n'a pas d�sign� de PA pour recevoir ses factures ne respecte pas l'obligation de r�ception pr�vue par l'article 289 bis du Code g�n�ral des imp�ts. Le 26 ao�t, David Amiel indiquait que 58% des entreprises avaient choisi leur plateforme.
+Sur le terrain des sanctions, l'administration a choisi une approche progressive, avec une nuance qui m�rite d'�tre lue attentivement. Le ministre a indiqu� le 26 ao�t qu'aucune sanction ne serait appliqu�e aux entreprises en 2026, les premiers mois relevant d'une phase de d�ploiement et d'accompagnement.
+Le guide de d�marrage de la DGFiP r�serve toutefois cette tol�rance aux entreprises engag�es dans une trajectoire s�rieuse de mise en conformit�.
+Le bar�me de sanctions existe. L'article 1737, IV bis du Code g�n�ral des imp�ts pr�voit une mise en demeure ouvrant un d�lai de 3 mois. En l'absence de r�gularisation, une amende de 500� peut �tre appliqu�e. Une nouvelle mise en demeure ouvre ensuite un nouveau d�lai de 3 mois, � l'issue duquel une amende de 1 000� est susceptible d'�tre prononc�e et renouvel�e pour chaque nouvelle p�riode de 3 mois.
+L'identification des entreprises n'ayant pas d�sign� de plateforme ne pose, en outre, aucune difficult� technique particuli�re.
+��C'est extr�mement simple pour la DGFiP. Ils prennent leur annuaire, il y a les lignes, et ils regardent s'il y a une plateforme agr��e en face. Oui, non.��
+À cela s'ajoute un argument de calendrier que les cabinets connaissent bien�: la p�riode fiscale approche. Ce qui n'est pas trait� en septembre a peu de chances de l'�tre en janvier.
+Pour Antoine Mouchot, insister rel�ve du devoir de conseil.
+Le e-reporting : une mission que le cabinet ne devrait pas laisser filer
+La transmission des donn�es de transaction et de paiement s'applique depuis le 1er septembre 2026 aux grandes entreprises et aux entreprises de taille interm�diaire (ETI), au titre des articles 290 et 290 A du Code g�n�ral des imp�ts. Les PME, TPE et micro-entreprises suivront le 1er septembre 2027.
+De nombreux cabinets ont donc d�j� dans leur portefeuille des dossiers concern�s, quand le cabinet n'est pas lui-m�me soumis � cette obligation.
+Pennylane, elle-m�me une ETI, transmettra ses premiers flux le 10 septembre. Sa recommandation aux cabinets ne se limite pas � ceux qui g�rent des ETI.
+��M�me si le cabinet n'a aucun dossier ETI, je recommande vraiment � chacun d'essayer d'envoyer un flux de e-reporting, ne serait-ce qu'� des fins de compr�hension en interne et de formation des collaborateurs. Parce qu'on l'a fait une fois, parce qu'on l'a vu, on est capable de mieux l'expliquer � son client.��
+Derri�re la question technique s'en cache une autre, plus strat�gique. Le cabinet est historiquement le garant de l'information fiscale de ses clients, c'est lui qui �tablit la d�claration de TVA et pr�pare la liasse fiscale. Avec le e-reporting, l'État ajoute une nouvelle transmission fiscale � cette liste.
+��Le cabinet doit se positionner comme l'acteur, le tiers de confiance qui va aussi prendre cette mission. Dans une immense majorit� des cas, elle doit pouvoir �tre vendue par le cabinet � son client.��
+Reste ensuite � d�cider si cette prestation sera factur�e et � quel prix. Cet arbitrage appartient au cabinet.
+Dans un an, les PME, TPE et micro-entreprises basculeront � leur tour de la seule obligation de r�ception � celles d'�mission et de e-reporting. Les cabinets qui auront pris le temps d'envoyer un premier flux cet automne, sur leur propre dossier ou sur celui d'un client concern�, aborderont l'�ch�ance avec une longueur d'avance sur ceux qui d�couvriront la proc�dure en septembre 2027.
+🎯 Pennylane au 81e congr�s de l'Ordre�
+Le 81e congr�s de l'Ordre des experts-comptables se tient du 16 au 18 septembre 2026 � Paris Expo Porte de Versailles, sur le th�me ��[Re]fondation des cabinets�: environnement, valeur, comp�tences��. Pennylane y mobilisera 200 collaborateurs.
+L'�diteur s'attend � une �dition largement domin�e par les questions de facturation �lectronique et de e-reporting, avec des cas concrets remont�s par les cabinets et leurs collaborateurs.
+Des experts produit seront pr�sents sur le stand R 136 pour traiter les situations les plus pointues, aux c�t�s des �quipes charg�es de r�aliser des d�monstrations en direct de la solution.
+www.pennylane.com
+����
+[Article] 18 juin 2026
+ComptaTech 2026 : facturation électronique, IA et cybersécurité au programme des cabinets
+[Article] 04 d�cembre 2025
+Pennylane franchit les 100 M€ d'ARR et démontre la solidité de son modèle tech au service des cabinets et des entreprises
+[Article] 15 d�cembre 2025
+Pennylane adapte sa plateforme comptable aux spécificités du secteur agricole
+« Expertise comptable : pourquoi le réseau se joue pendant les études | Les articles | Souveraineté numérique et facturation électronique : le vrai enjeu des cabinets »
+Recevoir nos articles sur votre email
+Facturation électronique : au-delà de la conformité, ce que les cabinets attendent d'une plateforme agréée
+© 2026 Compta Online
+Article a lire sur Compta Online : https://www.compta-online.com/facturation-electronique-plateforme-agreee-ao8861
+Les articles : https://www.compta-online.com/articles
+connect�s
+Newsletter
+Derni�res publications
+Publications les plus lues
+Derni�res discussions
+Discussions sans r�ponse
+Newsletter
+18
+DecFlash News CO : semaine du 14 décembre 2026
+14
+DecE-reporting : Damien Cartel veut un « stop d'études » avant septembre 2027
+14
+DecConnecteur ou API ? Open Bee lance son programme pour connecter les outils comptables
+14
+DecQuand les clients devancent leur cabinet sur l'IA, qui garde la main ?
+14
+DecFacture électronique : Cerfrance tire le bilan des premiers mois et prépare 2027
+14
+DecComment Forvis Mazars a simplifié et accéléré sa transformation digitale avec Yooz ?
+14
+DecUn cabinet né avec l'IA : ce que devient le métier sans saisie manuelle
+13
+DecHonoraires d'audit et intelligence artificielle : jusqu'où négocier avec son auditeur ?
+12
+DecL'IA en cabinet d'expertise comptable : ce qui change vraiment
+Publicit�
+Recherche sur tout le site
+Recherche dans les publications
+Recherche dans le forum
+fermer
+Étudiants
+Publications
+Discussions
+BAC PRO AGOrA
+BUT GEA
+BUT GACO
+Espace BTS CG
+Annales BTS CG ✅
+Espace DCG : UE1 UE2 UE3 UE4 UE5 UE6 UE7 UE8 UE9 UE10 UE11 UE12 UE13 UE14
+Annales DCG ✅
+Espace DSCG : UE1 UE2 UE3 UE4 UE5 UE6 UE7 UE8
+Annales DSCG ✅
+Espace DEC : �preuve 1 �preuve 2 m�moire
+Annales DEC ✅
+Sujets CPCAC
+Sujets CAFCAC
+QCM
+Écoles DCG / DSCG
+Entrepreneurs
+Publications
+Discussions
+Optimisation de la r�mun�ration du dirigeant
+Simulateur du co�t d'un salari�
+Calculer un num�ro de TVA intracommunautaire
+Particuliers
+Publications
+Discussions
+Contact
+Newsletter
+CGV
+Professionnels
+Publications
+Discussions
+Comptabilit�
+Fiscalit�
+P�riode fiscale
+Droit social
+Paie
+Échéancier
+Salaires 💰
+Logiciels
+ResponsabiliteEC
+Jurisprudence
+Plan comptable
+Loi de finances
+Num�rique
+Communication
+Recrutement
+Ressources humaines
+Durabilit�
+Chaine Youtube
+Podcasts 🎧
+Vid�os 🎬
+Interviews
+Livres blancs
+fermer
+Connexion membre
+Nom d'utilisateur ou email
+Mot de passe
+Erreur !
+Veuillez essayer � nouveau
+Veuillez entrer vos donn�es
+Connexion en cours...
+Connexion réussie
+Veuillez patienter...
+Devenir membre
+Inscription gratuite
+Codes d'acc�s perdus
+Perte du nom d'utilisateur
+Perte de mot de passe
+Contactfermer
+A propos de Compta Online
+Enquête sur notre public
+Chiffres clés en 2016
+Les statistiques en live depuis 2003
+Tout savoir sur Compta Online de 2003 � 2014
+Notre histoire depuis 2003
+Compta Online et les réseaux sociaux
+fermer
+Avertissement : Ce site permet aux internautes de dialoguer librement sur le th�me de la comptabilit�.
+Les r�ponses des Internautes et des membres du forum n'engagent en aucun cas la responsabilit� de Compta Online.
+Tout �l�ment se trouvant sur ce site est la propri�t� exclusive de Compta Online, sous r�serve de droits appartenant � des tiers.
+Toute copie, toute reprise ou tout usage des photographies, illustrations et graphismes, ainsi que toute reprise de la mise en page figurant sur ce site, ainsi que toute copie ou reprise en tout ou partie des textes cit�s sur ce site sont strictement interdits, sous r�serve de l'autorisation express �crite de l'ayant droit.
+Toute reprise ou tout usage, � quelque titre que ce soit, des marques textuelles, graphiques ou combin�es (comme notamment les logos) sont �galement interdits, sous r�serve de l'autorisation express �crite de l'ayant droit.
+© 2003-2026 Compta Online
+S'informer, partager, �voluer
+Compta Online
+S'informer, partager, �voluer
+M�dia communautaire 100% digital destin� aux professions du Chiffre
+Service de presse en ligne CPPAP n�0329W94840
+Mentions L�gales
+×

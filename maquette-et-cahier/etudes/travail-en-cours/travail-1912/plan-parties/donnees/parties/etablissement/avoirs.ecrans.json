@@ -1,0 +1,2555 @@
+{
+ "partie": "etablissement/avoirs",
+ "ecrans": [
+  {
+   "code": "C9.1",
+   "galerie": "Avoir AV-MTR-2027-000040",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/C9.1-avoir-interne-non-transmis.html",
+     "titre": "Avoir AV-MTR-2027-000040"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir AV-MTR-2027-000040",
+     "Avoir",
+     "Lignes",
+     "Totaux",
+     "Crédit appliqué"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Service",
+       "Frais de port",
+       "1",
+       "5,75 €",
+       "6,90 €",
+       "—",
+       "20 %",
+       "5,75 €",
+       "1,15 €",
+       "6,90 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "AV-MTR-2027-000040"
+     ],
+     [
+      "Documents crédités",
+      "FAC-MTR-2027-000394"
+     ],
+     [
+      "Émis le",
+      "03/12/2027"
+     ],
+     [
+      "Émis par",
+      "H. Perrin"
+     ],
+     [
+      "Motif",
+      "Annulation de la facture FAC-MTR-2027-000394 rejetée par la plateforme : avoir n"
+     ],
+     [
+      "Client",
+      "SAS Nettoyage Pro Est"
+     ],
+     [
+      "Total HT",
+      "245,92 €"
+     ],
+     [
+      "Total TVA",
+      "49,18 €"
+     ],
+     [
+      "Total TTC",
+      "295,10 €"
+     ],
+     [
+      "Reste sur le bon d’avoir",
+      "295,10 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-09/C9.1-avoir-interne-non-transmis.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-09/C9.1-avoir-interne-non-transmis.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-09/C9.1-avoir-interne-non-transmis.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000394",
+     "sorte": "mène à",
+     "cible": "E9.3 · Facture FAC-MTR-2027-000394",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-09/C9.1-avoir-interne-non-transmis.html"
+    }
+   ]
+  },
+  {
+   "code": "E23.8",
+   "galerie": "Rembourser : mode « Paiement en ligne »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html",
+     "titre": "Rembourser : mode « Paiement en ligne »"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-E23.8-rembourser-prerempli-depuis-la-facture.html",
+     "titre": "Rembourser : prérempli depuis la facture"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir AV-MTR-2027-000033",
+     "Avoir",
+     "Lignes",
+     "Totaux",
+     "Crédit appliqué",
+     "Avoir AV-MTR-2027-000041"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "SMS-A15",
+       "Smartphone Galaxy A15 128 Go",
+       "1",
+       "165,83 €",
+       "199,00 €",
+       "—",
+       "20 %",
+       "165,83 €",
+       "33,17 €",
+       "199,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "AV-MTR-2027-000033"
+     ],
+     [
+      "Documents crédités",
+      "TK-MTR-2027-007556"
+     ],
+     [
+      "Émis le",
+      "20/10/2027"
+     ],
+     [
+      "Émis par",
+      "R. Diallo"
+     ],
+     [
+      "Motif",
+      "Article défectueux"
+     ],
+     [
+      "Client",
+      "Client comptoir"
+     ],
+     [
+      "Total HT",
+      "165,83 €"
+     ],
+     [
+      "Total TVA",
+      "33,17 €"
+     ],
+     [
+      "Total TTC",
+      "199,00 €"
+     ],
+     [
+      "Reste sur le bon d’avoir",
+      "199,00 €"
+     ]
+    ],
+    "cartes": [
+     "AvoirFacture d’origineFAC-MTR-2027-000394ClientSAS Nettoyage Pro EstÉmis le03/12/2027Total177,06 €"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rembourser",
+     "intitules": [
+      "Rembourser"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Montant (€)",
+       "type": "text",
+       "nom": "rb-m"
+      },
+      {
+       "libelle": "Mode",
+       "type": "select",
+       "nom": "rb-moyen",
+       "choix": [
+        "Espèces",
+        "Carte bancaire",
+        "Chèque",
+        "Virement",
+        "Paiement en ligne"
+       ]
+      },
+      {
+       "libelle": "Date du remboursement",
+       "type": "text",
+       "nom": "rb-date"
+      },
+      {
+       "libelle": "Référence facultatif",
+       "type": "text",
+       "nom": "rb-ref"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "mène à",
+     "cible": "E23.8 · Rembourser : prérempli depuis la facture",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-007556",
+     "sorte": "mène à",
+     "cible": "E6.3 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E23.1 · Fiche d’une facture : remboursement à noter",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E23.1 · Fiche d’une facture : remboursement à noter",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Noter le remboursement",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-23-E23.8-rembourser-paiement-en-ligne.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "« Avoirs » sur téléphone, en cartes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html",
+     "titre": "« Avoirs » sur téléphone, en cartes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Crédit",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Avec un crédit restant",
+       "Soldés"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Documents crédités",
+      "TK-MTR-2027-007628"
+     ],
+     [
+      "Client",
+      "Client comptoir"
+     ],
+     [
+      "TTC",
+      "199,00 €"
+     ],
+     [
+      "Reste à utiliser",
+      "199,00 €"
+     ],
+     [
+      "Motif",
+      "Erreur de modèle"
+     ],
+     [
+      "Émis par",
+      "R. Diallo"
+     ]
+    ],
+    "cartes": [
+     "AV-MTR-2027-00003527/10/2027Documents créditésTK-MTR-2027-007628ClientClient comptoirTTC199,00 €Reste à utiliser199,00 €MotifErreur de modèl"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Nouvel avoir N",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Avoirs 3 410,90 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Crédit restant 410,90 € 3 avoirs pas encore utilisés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Reste à utiliser ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Émis par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000035",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-E26.5-liste-avoirs-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.10",
+   "galerie": "Nouvel avoir",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.10-avoir-apercu-de-l-imputation.html",
+     "titre": "Nouvel avoir"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.10-avoir-d-acompte.html",
+     "titre": "Nouvel avoir"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.10-avoir-detaxe.html",
+     "titre": "Nouvel avoir"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.10-avoir-motif-en-liste.html",
+     "titre": "Nouvel avoir"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.10-avoir-refus-deja-credite.html",
+     "titre": "Nouvel avoir"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.10-avoir-refus-ticket-transforme.html",
+     "titre": "Nouvel avoir"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouvel avoir",
+     "Documents à créditer",
+     "Lignes à créditer"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Vendue",
+       "PU TTC",
+       "À créditer"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Frais de port",
+       "1",
+       "6,90 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Aperçu de l’avoir",
+       "Montant"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Avoir à émettre (TTC)",
+       "295,10 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Acompte",
+       "Reçu le",
+       "TTC",
+       "À créditer"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "RAC-MTR-2027-000009 · devis DEV-MTR-2027-000076",
+       "28/11/2027",
+       "300,00 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Numéro du ticket ou de la factureLe numéro imprimé sur le ticket ou la facture, en majuscules ou en ",
+      "type": "input",
+      "nom": "recherche"
+     },
+     {
+      "libelle": "Quantité à créditer",
+      "type": "input"
+     },
+     {
+      "libelle": "Pour le crédit qui reste au client Avoir : le crédit s’impute sur les autres factures impayées du cl",
+      "type": "select",
+      "nom": "rendre",
+      "choix": [
+       "Avoir",
+       "Remboursement"
+      ]
+     },
+     {
+      "libelle": "Motif de l’avoir*",
+      "type": "select",
+      "nom": "motif",
+      "choix": [
+       "Choisir",
+       "Retour d’articles",
+       "Erreur de prix",
+       "Geste commercial",
+       "Annulation",
+       "Rétractation",
+       "Défaut de conformité",
+       "Autre"
+      ]
+     },
+     {
+      "libelle": "Montant à créditer",
+      "type": "input"
+     },
+     {
+      "libelle": "Mode du remboursement",
+      "type": "select",
+      "nom": "moderb",
+      "choix": [
+       "Espèces",
+       "Carte bancaire",
+       "Chèque",
+       "Virement",
+       "Paiement en ligne"
+      ]
+     },
+     {
+      "libelle": "RéférenceFacultative : PILIQI ne fait aucune opération de banque et note seulement le remboursement.",
+      "type": "input",
+      "nom": "refrb"
+     },
+     {
+      "libelle": "Précisez le motif*",
+      "type": "textarea",
+      "nom": "x"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.10-avoir-apercu-de-l-imputation.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.10-avoir-apercu-de-l-imputation.html"
+    },
+    {
+     "libelle": "Chercher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.10-avoir-apercu-de-l-imputation.html"
+    },
+    {
+     "libelle": "Émettre l’avoir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.10-avoir-apercu-de-l-imputation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.10-avoir-apercu-de-l-imputation.html"
+    },
+    {
+     "libelle": "Émettre l’avoir",
+     "sorte": "affiche",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.10-avoir-refus-deja-credite.html"
+    }
+   ]
+  },
+  {
+   "code": "E6.4",
+   "galerie": "Avoirs",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html",
+     "titre": "Avoirs"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.4-avoirs-nature.html",
+     "titre": "Avoirs"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.4-fiche-avoir-d-annulation.html",
+     "titre": "Avoir"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-06-E6.4-fiche-avoir-rembourser.html",
+     "titre": "Avoir"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs",
+     "Avoir AV-MTR-2027-000033",
+     "Avoir",
+     "Lignes",
+     "Totaux",
+     "Crédit appliqué"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Documents crédités",
+       "Client↕",
+       "TTC↕",
+       "Reste à utiliser↕",
+       "Remboursé↕",
+       "Motif↕",
+       "Émis par↕",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "AV-MTR-2027-00003527/10/2027",
+       "TK-MTR-2027-007628",
+       "Client comptoir",
+       "199,00 €",
+       "199,00 €",
+       "—",
+       "Erreur de modèle",
+       "R. Diallo",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Documents crédités",
+       "Client↕",
+       "TTC↕",
+       "Reste à utiliser↕",
+       "Motif↕",
+       "Émis par↕",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "AV-MTR-2027-00003527/10/2027",
+       "TK-MTR-2027-007628",
+       "Client comptoir",
+       "199,00 €",
+       "199,00 €",
+       "Erreur de modèle",
+       "R. Diallo",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "SMS-A15",
+       "Smartphone Galaxy A15 128 Go",
+       "1",
+       "165,83 €",
+       "199,00 €",
+       "—",
+       "20 %",
+       "165,83 €",
+       "33,17 €",
+       "199,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Crédit",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Avec un crédit restant",
+       "Soldés"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     },
+     {
+      "libelle": "Nature",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Sur ticket",
+       "Sur facture",
+       "Avoir d’acompte",
+       "Avoir d’annulation"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Numéro",
+      "AV-MTR-2027-000033"
+     ],
+     [
+      "Documents crédités",
+      "TK-MTR-2027-007556"
+     ],
+     [
+      "Émis le",
+      "20/10/2027"
+     ],
+     [
+      "Émis par",
+      "R. Diallo"
+     ],
+     [
+      "Motif",
+      "Annulation du ticket, transformé en facture"
+     ],
+     [
+      "Client",
+      "Client comptoir"
+     ],
+     [
+      "Total HT",
+      "165,83 €"
+     ],
+     [
+      "Total TVA",
+      "33,17 €"
+     ],
+     [
+      "Total TTC",
+      "199,00 €"
+     ],
+     [
+      "Reste sur le bon d’avoir",
+      "199,00 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Nouvel avoir N",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Avoirs 3 410,90 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Crédit restant 410,90 € 3 avoirs pas encore utilisés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Reste à utiliser ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Remboursé ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Émis par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000035",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000033",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-avoirs-colonne-rembourse.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-fiche-avoir-d-annulation.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-fiche-avoir-d-annulation.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-007556",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-fiche-avoir-d-annulation.html"
+    },
+    {
+     "libelle": "Rembourser",
+     "sorte": "mène à",
+     "cible": "N6.9 · Rembourser",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-06-E6.4-fiche-avoir-rembourser.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.7",
+   "galerie": "Avoirs",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-07-E7.7-avoir-envoyer-par-e-mail.html",
+     "titre": "Avoirs"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-07-E7.7-avoir-prefere-le-papier.html",
+     "titre": "Avoirs"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-07-E7.7-fiche-avoir-envois.html",
+     "titre": "Avoirs"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-07-E7.7-fiche-avoir-retractation.html",
+     "titre": "Avoirs"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir AV-MTR-2027-000039",
+     "Avoir",
+     "Lignes",
+     "Totaux",
+     "Crédit appliqué",
+     "Envois"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "ECR-A15",
+       "Écran de remplacement Galaxy A15",
+       "1",
+       "65,83 €",
+       "79,00 €",
+       "—",
+       "20 %",
+       "65,83 €",
+       "13,17 €",
+       "79,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date et heure",
+       "Nature",
+       "Destinataire",
+       "État",
+       ""
+      ],
+      "lignes": 1,
+      "exemple": [
+       "03/12/2027 à 17:02",
+       "Avoir",
+       "camille.roux@courriel.example",
+       "Remis au serveur du destinataire",
+       "Voir le message envoyé"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "AV-MTR-2027-000039"
+     ],
+     [
+      "Documents crédités",
+      "FAC-MTR-2027-000414"
+     ],
+     [
+      "Émis le",
+      "03/12/2027"
+     ],
+     [
+      "Émis par",
+      "H. Perrin"
+     ],
+     [
+      "Motif",
+      "Rétractation"
+     ],
+     [
+      "Client",
+      "Camille Roux"
+     ],
+     [
+      "Total HT",
+      "110,75 €"
+     ],
+     [
+      "Total TVA",
+      "22,15 €"
+     ],
+     [
+      "Total TTC",
+      "132,90 €"
+     ],
+     [
+      "Reste à rembourser",
+      "50,00 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Envoyer par e-mail",
+     "intitules": [
+      "Envoyer par e-mail"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Adresse e-mail*",
+       "type": "input",
+       "nom": "email"
+      },
+      {
+       "libelle": "Objet",
+       "type": "input"
+      },
+      {
+       "libelle": "Message (facultatif)Ajouté au texte de l’e-mail, avant votre signature.",
+       "type": "textarea"
+      },
+      {
+       "libelle": "M’envoyer une copie",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Avoirs",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Envoyer par e-mail",
+     "sorte": "affiche",
+     "cible": "E7.7 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E7.7 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Aperçu",
+     "sorte": "mène à",
+     "cible": "N7.3 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E7.7 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Envoyer par e-mail",
+     "sorte": "mène à",
+     "cible": "E7.7 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-avoir-prefere-le-papier.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "mène à",
+     "cible": "N7.3 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.7-fiche-avoir-envois.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.4",
+   "galerie": "Fiche d’un avoir",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/E8.4-fiche-avoir-situation.html",
+     "titre": "Fiche d’un avoir"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir AV-RRN-2027-000007",
+     "Avoir",
+     "Lignes",
+     "Totaux",
+     "Crédit appliqué"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "GO-27",
+       "Gros œuvre · avoir de la situation n° 1",
+       "1",
+       "3 636,36 €",
+       "4 000,00 €",
+       "—",
+       "10 %",
+       "3 636,36 €",
+       "363,64 €",
+       "4 000,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Ligne",
+       "TTC au devis",
+       "Avancement avant",
+       "Avancement ramené à",
+       "TTC déjà facturé",
+       "Avoir"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Gros œuvre",
+       "20 000,00 €",
+       "80 %",
+       "60 %",
+       "16 000,00 €",
+       "4 000,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "AV-RRN-2027-000007"
+     ],
+     [
+      "Documents crédités",
+      "FAC-RRN-2027-000140"
+     ],
+     [
+      "Émis le",
+      "03/12/2027"
+     ],
+     [
+      "Émis par",
+      "H. Perrin"
+     ],
+     [
+      "Motif",
+      "Avancement surévalué"
+     ],
+     [
+      "Client",
+      "Mme Kerloc’h"
+     ],
+     [
+      "Total HT",
+      "3 636,36 €"
+     ],
+     [
+      "Total TVA",
+      "363,64 €"
+     ],
+     [
+      "Total TTC",
+      "4 000,00 €"
+     ],
+     [
+      "Crédit laissé au client",
+      "4 000,00 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-08/E8.4-fiche-avoir-situation.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-08/E8.4-fiche-avoir-situation.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-08/E8.4-fiche-avoir-situation.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.12",
+   "galerie": "Avoirs",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.12-avoirs-sans-encadre-propose.html",
+     "titre": "Avoirs"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Documents crédités",
+       "Client↕",
+       "TTC↕",
+       "Reste à utiliser↕",
+       "Motif↕",
+       "Émis par↕",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "AV-MTR-2027-00003527/10/2027",
+       "TK-MTR-2027-007628",
+       "Client comptoir",
+       "199,00 €",
+       "199,00 €",
+       "Erreur de modèle",
+       "R. Diallo",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Crédit",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Avec un crédit restant",
+       "Soldés"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Nouvel avoir N",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Avoirs 3 410,90 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Crédit restant 410,90 € 3 avoirs pas encore utilisés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Reste à utiliser ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Émis par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000035",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000033",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-06/F6.12-avoirs-sans-encadre-propose.html"
+    }
+   ]
+  },
+  {
+   "code": "F7.6",
+   "galerie": "Avoirs",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/F7.6-fiche-avoir-envoyer-par-e-mail.html",
+     "titre": "Avoirs"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir AV-MTR-2027-000039",
+     "Avoir",
+     "Lignes",
+     "Totaux",
+     "Crédit appliqué"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "ECR-A15",
+       "Écran de remplacement Galaxy A15",
+       "1",
+       "65,83 €",
+       "79,00 €",
+       "—",
+       "20 %",
+       "65,83 €",
+       "13,17 €",
+       "79,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "AV-MTR-2027-000039"
+     ],
+     [
+      "Documents crédités",
+      "FAC-MTR-2027-000414"
+     ],
+     [
+      "Émis le",
+      "03/12/2027"
+     ],
+     [
+      "Émis par",
+      "H. Perrin"
+     ],
+     [
+      "Motif",
+      "Rétractation"
+     ],
+     [
+      "Client",
+      "Camille Roux"
+     ],
+     [
+      "Total HT",
+      "110,75 €"
+     ],
+     [
+      "Total TVA",
+      "22,15 €"
+     ],
+     [
+      "Total TTC",
+      "132,90 €"
+     ],
+     [
+      "Reste à rembourser",
+      "50,00 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Avoirs",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-07/F7.6-fiche-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-07/F7.6-fiche-avoir-envoyer-par-e-mail.html"
+    },
+    {
+     "libelle": "Envoyer par e-mail",
+     "sorte": "mène à",
+     "cible": "E7.7 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-07/F7.6-fiche-avoir-envoyer-par-e-mail.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "Avoirs · administrateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html",
+     "titre": "Avoirs · administrateur · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri.html",
+     "titre": "Avoirs · S. Haddad · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Documents crédités",
+       "Client↕",
+       "TTC↕",
+       "Reste à utiliser↕",
+       "Motif↕",
+       "Émis par↕",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "AV-MTR-2027-00003521/10/2027",
+       "TK-MTR-2027-007583",
+       "Client comptoir",
+       "12,90 €",
+       "12,90 €",
+       "Retour sous 14 jours",
+       "H. Perrin",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Crédit",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Avec un crédit restant",
+       "Soldés"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     },
+     {
+      "libelle": "Nature",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Sur ticket",
+       "Sur facture",
+       "Avoir d’acompte",
+       "Avoir d’annulation"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Avoirs 3 410,90 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Crédit restant 410,90 € 3 avoirs pas encore utilisés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Reste à utiliser ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Émis par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000035",
+     "sorte": "mène à",
+     "cible": "E7.7 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000034",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-fontaine-admini.html"
+    },
+    {
+     "libelle": "Nouvel avoir N",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000035",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "Avoirs de l’établissement vus par S. Haddad · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html",
+     "titre": "Avoirs de l’établissement vus par S. Haddad · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Documents crédités",
+       "Client↕",
+       "TTC↕",
+       "Reste à utiliser↕",
+       "Motif↕",
+       "Émis par↕",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "AV-MTR-2027-00003521/10/2027",
+       "TK-MTR-2027-007583",
+       "Client comptoir",
+       "12,90 €",
+       "12,90 €",
+       "Retour sous 14 jours",
+       "H. Perrin",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Crédit",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Avec un crédit restant",
+       "Soldés"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "Nature",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "Sur ticket",
+       "Sur facture",
+       "Avoir d’acompte",
+       "Avoir d’annulation"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Nouvel avoir N",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Avoirs 3 410,90 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Crédit restant 410,90 € 3 avoirs pas encore utilisés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Reste à utiliser ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Émis par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000035",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.9",
+   "galerie": "Rembourser",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.9-rembourser.html",
+     "titre": "Rembourser"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.9-rembourser-especes.html",
+     "titre": "Rembourser"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.9-rembourser-refus-montant.html",
+     "titre": "Rembourser"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir AV-MTR-2027-000033",
+     "Avoir",
+     "Lignes",
+     "Totaux",
+     "Crédit appliqué"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "SMS-A15",
+       "Smartphone Galaxy A15 128 Go",
+       "1",
+       "165,83 €",
+       "199,00 €",
+       "—",
+       "20 %",
+       "165,83 €",
+       "33,17 €",
+       "199,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "AV-MTR-2027-000033"
+     ],
+     [
+      "Documents crédités",
+      "TK-MTR-2027-007556"
+     ],
+     [
+      "Émis le",
+      "20/10/2027"
+     ],
+     [
+      "Émis par",
+      "R. Diallo"
+     ],
+     [
+      "Motif",
+      "Article défectueux"
+     ],
+     [
+      "Client",
+      "Client comptoir"
+     ],
+     [
+      "Total HT",
+      "165,83 €"
+     ],
+     [
+      "Total TVA",
+      "33,17 €"
+     ],
+     [
+      "Total TTC",
+      "199,00 €"
+     ],
+     [
+      "Reste sur le bon d’avoir",
+      "199,00 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Rembourser",
+     "intitules": [
+      "Rembourser"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Montant (€)",
+       "type": "text",
+       "nom": "rb-m"
+      },
+      {
+       "libelle": "Mode",
+       "type": "select",
+       "nom": "rb-moyen",
+       "choix": [
+        "Espèces",
+        "Carte bancaire",
+        "Chèque",
+        "Virement",
+        "Paiement en ligne"
+       ]
+      },
+      {
+       "libelle": "Date du remboursement",
+       "type": "text",
+       "nom": "rb-date"
+      },
+      {
+       "libelle": "Référence facultatif",
+       "type": "text",
+       "nom": "rb-ref"
+      },
+      {
+       "libelle": "Accord exprès du client pour un autre moyenDemandée pour une rétractation ou une résolution pour déf",
+       "type": "checkbox",
+       "nom": "autre"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.9-rembourser.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoirs",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.9-rembourser.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.9-rembourser.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-007556",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.9-rembourser.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.9-rembourser.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E6.4 · Avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.9-rembourser.html"
+    },
+    {
+     "libelle": "Noter le remboursement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.9-rembourser.html"
+    },
+    {
+     "libelle": "Noter le remboursement",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-06/N6.9-rembourser-refus-montant.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.5",
+   "galerie": "Avoirs · vu par un observateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html",
+     "titre": "Avoirs · vu par un observateur · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Documents crédités",
+       "Client↕",
+       "TTC↕",
+       "Reste à utiliser↕",
+       "Motif↕",
+       "Émis par↕",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "AV-MTR-2027-00003521/10/2027",
+       "TK-MTR-2027-007583",
+       "Client comptoir",
+       "12,90 €",
+       "12,90 €",
+       "Retour sous 14 jours",
+       "H. Perrin",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Crédit",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Avec un crédit restant",
+       "Soldés"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Avoirs 3 410,90 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Crédit restant 410,90 € 3 avoirs pas encore utilisés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 € crédités",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Reste à utiliser ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Émis par ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    },
+    {
+     "libelle": "Voir AV-MTR-2027-000035",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.5-avoirs-vu-observateur-etablissement-c-morel-lect.html"
+    }
+   ]
+  }
+ ]
+}

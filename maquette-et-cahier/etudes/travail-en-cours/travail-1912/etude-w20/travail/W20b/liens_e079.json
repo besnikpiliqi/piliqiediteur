@@ -1,0 +1,27 @@
+[
+ {
+  "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+  "libelle": "Enregistrer la revue",
+  "cible": "26b:N26.22-revue-annuelle-vigilance-dossier-apres"
+ },
+ {
+  "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+  "libelle": "Garder la mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.1-revue-annuelle-vigilance-dossier-cabinet",
+  "libelle": "Ne pas garder la mission",
+  "cible": "affichage"
+ }
+]

@@ -1,0 +1,51 @@
+36 charges | Ajout · les 6 charges de novembre qui manquent, prises de F4.12-charges-aid | C10.2-ajouter-une-charge-saint
+34 charges | Changé · « 16 619,37 € » → « 23 199,37 € » ; « 5 356,80 € » → « 6 180,80 €  | C10.2-ajouter-une-charge-saint
+34 charges | Changé · « achats 2 890,00 € + charges validées 2 466,80 € » → « achats 3 3 | C10.2-ajouter-une-charge-saint
+1 charges | Ajout · les 4 charges de novembre qui manquent, prises de F4.12-charges-aid | images-module-09-E9.7-charges-
+5 charges | Changé · « 17 523,37 € » → « 23 199,37 € » ; « 11 342,57 € » → « 17 018,57  | images-module-10-E10.1-charges
+1 tva_l | Changé · « 11 342 € » → « 17 018 € » ; « 83 697 € » → « 112 077 € » ; « 17  | C10.3-tva-ca3-avoirs-en-b5-et-
+4 tva_l | Ajout · les lignes « E1 Exportations hors de l’Union Les biens expédiés hor | C10.3-tva-ca3-avoirs-en-b5-et-
+5 tva_l | Changé · « 16 278,00 € » → « 21 954,00 € » ; « 17 523,37 € » → « 23 199,37  | C10.3-tva-ca3-avoirs-en-b5-et-
+4 tva_l | Changé · « 11 342,57 € » → « 17 018,57 € » ; « 11 322,73 € » → « 16 998,73  | C10.3-tva-ca3-avoirs-en-b5-et-
+10 tva_l | Changé · « août 2027 104 708 € 22 402 € 13 225 € 9 176 € » → « août 2027 10 | C10.3-tva-ca3-avoirs-en-b5-et-
+10 tva_l | Changé · « juillet 2027 114 453 € 24 487 € 14 259 € 10 227 € » → « juillet  | C10.3-tva-ca3-avoirs-en-b5-et-
+10 tva_l | Ajout · sous le tableau « Déclarations de TVA 2027 », la phrase grise « Jan | C10.3-tva-ca3-avoirs-en-b5-et-
+1 tva_l | Note · bande de la page : « (83 697 € et 17 643 €) » devient « (112 077 € e | C10.3-tva-ca3-avoirs-en-b5-et-
+6 tva_l | Changé · « A1 Ventes et prestations de services Le total hors taxes de ce q | F10.1-tva-lignes-de-la-ca3-en-
+5 tva_l | Changé · « Comment ce montant est calculé TVA collectée à 20 % 16 278,00 €  | F10.1-tva-lignes-de-la-ca3-en-
+4 tva_l | Changé · « Selon la comptabilité 11 262,57 € » → « Selon la comptabilité 17 | F10.1-tva-lignes-de-la-ca3-en-
+4 tva_l | Changé · « Avec les pièces en attente 16 309,03 € À payer 12 pièces pas enc | F10.1-tva-lignes-de-la-ca3-en-
+5 tva_l | Changé · « échéance le lundi 20 décembre 2027 » → « à déposer vers le 20 dé | F10.1-tva-lignes-de-la-ca3-en-
+5 tva_l | Changé · « Échéance 20/12/2027 Dans 17 jours » → « Échéance Vers le 20/12/2 | F10.1-tva-lignes-de-la-ca3-en-
+1 tva_l | Note · bande de la page : « (83 096,93 €, 16 619,37 €, 5 356,80 €) » devien | F10.1-tva-lignes-de-la-ca3-en-
+4 tva_l | Changé · « Montant à payer 11 262,57 € » → « Montant à payer 17 018 € » (la | F10.10-tva-regles-appliquees.h
+1 tva_l | Changé · « Pièces validées 11 262,57 € » → « Pièces validées 17 018,57 € »  | F10.2-tva-declaration-calculee
+1 tva_l | Changé · « Avec les pièces en attente 11 242,73 € À payer » → « Avec les pi | F10.3-tva-estimation-unique.ht
+1 tva_l | Note · bande de la page : « où l’estimation de novembre est de 11 242,73 €  | F10.3-tva-estimation-unique.ht
+2 tva_l | Changé · « 11 342 € » → « 17 018 € » ; « 83 097 € » → « 111 477 € » ; « 17  | images-module-10-E10.3-tva-lig
+1 tva_l | Changé · « 11 642 € » → « 17 318 € » ; « 83 097 € » → « 111 477 € » ; « 17  | images-module-10-E10.3-tva-reg
+1 tva_l | Changé · « 11 642,57 € » → « 17 318,57 € » ; « 11 622,73 € » → « 17 298,73  | images-module-10-E10.3-tva-reg
+10 tva_s | Changé · « 10 922,73 € » → « 16 598,73 € » ; « 10 942,57 € » → « 16 618,57  | N10.1-noter-une-ca3-credit.htm
+10 tva_s | Changé · « novembre 2027 estimation 400 € 0 € 0 € 0 € 10 923 € » → « novemb | N10.1-noter-une-ca3-credit.htm
+10 tva_s | Changé · « août 2027 104 782 € » → « août 2027 104 708 € » (les ventes HT d | N10.1-noter-une-ca3-credit.htm
+10 tva_s | Ajout · sous le tableau « Déclarations de TVA 2027 », la phrase grise « Jan | N10.1-noter-une-ca3-credit.htm
+1 e105 | Changé · « télétransmise après votre accord 11 342 € » → « télétransmise ap | images-module-10-E10.5-impots-
+2 e105 | Changé · « 10 922,73 € » → « 16 598,73 € » (estimation du cas sans cabinet  | images-module-10-E10.5-impots-
+2 e104 | Changé · « Sorties connues sous 45 jours 13 863 € » → « Sorties connues sou | images-module-10-E10.4-tresore
+2 e104 | Changé · « TVA de novembre (estimation) 10 922,73 € » → « TVA de novembre ( | images-module-10-E10.4-tresore
+2 e104 | Changé · « 15 déc. CFE 2027 (solde) Échéance notée par la société · avis-cf | images-module-10-E10.4-tresore
+2 e104 | Changé · « 20 déc. TVA de novembre (CA3) Vers le 20/12/2027, à la date de v | images-module-10-E10.4-tresore
+2 e104 | Ajout · sous le titre « Trésorerie », deux onglets : « Aujourd’hui » (ouver | images-module-10-E10.4-tresore
+1 e104 | Ajout · sous « Fournisseurs à payer », la ligne « Restant à payer des achat | images-module-10-E10.4-tresore
+1 e104 | Ajout · sous « Fournisseurs à payer 17 566,80 € », la ligne « Restant à pay | images-module-10-E10.4-tresore
+18 banque | Changé · « 01/11/2027 – 30/11/2027 CAMT.053 86 » → « 01/11/2027 – 02/12/202 | N10.5-banque-comptes-et-operat
+6 banque | Changé · « PRLV DGFIP TVA octobre 2027 − 7 805,00 € » → « PRLV DGFIP TVA oc | N10.5-banque-comptes-et-operat
+11 banque | Changé · « 6411 170 553,73 € au dernier relevé, le 02/12/2027 » → « 6411 19 | N11.7-affecter-a-classer.html
+1 f103t | Changé · « TVA de novembre (estimation) 11 242,73 € » → « TVA de novembre ( | F10.3-tresorerie-estimation-un
+1 f103t | Changé · « télétransmise après votre accord 11 243 € » → « télétransmise ap | F10.3-tresorerie-estimation-un
+1 f103t | Changé · « Sorties prévues sous 45 jours 25 743 € » → « Sorties prévues sou | F10.3-tresorerie-estimation-un
+1 f103t | Note · bande de la page : « l’estimation de la page « Charges » est de 11 2 | F10.3-tresorerie-estimation-un
+1 index10 | Changé · « (83 697 € et 17 643 €) » → « (112 077 € et 23 319 €) » (C10.3 ap | index.html
+1 index10 | Changé · « la TVA à payer reste 11 342 € » → « la TVA à payer reste 17 018  | index.html
+1 index10 | Changé · « (83 096,93 €, 16 619,37 €, 5 356,80 €) » → « (111 476,93 €, 23 1 | index.html
+1 index10 | Changé · « 11 242,73 » → « 16 998,73 » (l’estimation de la page « Charges » | index.html

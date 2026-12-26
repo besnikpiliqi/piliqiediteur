@@ -1,0 +1,90 @@
+Factures d'achat
+Annotation de maquette · ne se code pas
+Ajout · E5.4 · Une liste sans facture d'achat : le message dit que les produits entrent en stock à la validation de la première facture.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : nature de l'achat, monnaie, TVA étrangère, facture à recevoir.
+Source · achats-et-stock.md (texte à valider) : « Saisissez votre première facture d'achat : ses produits entrent en stock à sa validation. »
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Nouvelle facture d'achat N
+Factures d'achat 0 4 211,76 € validés
+À valider 0 276,91 € en brouillon
+Pièce manquante 0 La facture du fournisseur est à joindre
+Ce mois-ci 0 0 facture
+Statut
+Tous
+Brouillon
+Validée
+Pièce du fournisseur manquante
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Source
+Toutes
+Saisie manuelle
+Récupérée automatiquement (API)
+Créée par le livre de police
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Saisissez votre première facture d'achat : ses produits entrent en stock à sa validation.
+Nouvelle facture d'achat

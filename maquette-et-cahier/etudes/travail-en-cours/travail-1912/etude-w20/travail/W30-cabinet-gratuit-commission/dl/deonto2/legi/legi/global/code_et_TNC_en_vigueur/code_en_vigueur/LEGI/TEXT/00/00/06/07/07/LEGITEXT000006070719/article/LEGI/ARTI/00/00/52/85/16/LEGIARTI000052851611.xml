@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052851611</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/85/16/LEGIARTI000052851611.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>225-11-2</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2029-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006070719" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code pénal" debut="1990-09-01" fin="2999-01-01" id_txt="LEGITEXT000006070719">Code pénal</TITRE_TXT>
+<TM>
+<TITRE_TM debut="1990-09-01" fin="2999-01-01" id="LEGISCTA000006089684">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-23" fin="2999-01-01" id="LEGISCTA000006117597">Livre II : Des crimes et délits contre les personnes</TITRE_TM>
+<TM>
+<TITRE_TM debut="1992-07-23" fin="2999-01-01" id="LEGISCTA000006136041">Titre II : Des atteintes à la personne humaine</TITRE_TM>
+<TM>
+<TITRE_TM debut="1994-03-01" fin="2999-01-01" id="LEGISCTA000006149830">Chapitre V : Des atteintes à la dignité de la personne</TITRE_TM>
+<TM>
+<TITRE_TM debut="2003-03-19" fin="2999-01-01" id="LEGISCTA000006165301">Section 2 : Du proxénétisme et des infractions qui en résultent</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2006-04-05" etat="MODIFIE" fin="2013-08-07" id="LEGIARTI000006417877" num="225-11-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2013-08-07" etat="ABROGE_DIFF" fin="2029-01-01" id="LEGIARTI000027811120" num="225-11-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2029-01-01" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052851611" num="225-11-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 57 de l'ordonnance n° 2025-1091 du 19 novembre 2025, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 1<sup>er</sup> janvier 2029.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Dans le cas où le délit prévu par le 1° de l'article 225-7 est commis à l'étranger par un Français ou par une personne résidant habituellement sur le territoire français, la loi française est applicable par dérogation au deuxième alinéa de l'article 113-6 .</p>
+<p>Il en est de même dans le cas où l'un des crimes mentionnés aux articles 225-7-1, 225-8 ou 225-9 a été commis sur un mineur hors du territoire de la République par un étranger résidant habituellement sur le territoire français.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000000540288" datesignatexte="1992-07-22" id="JORFTEXT000000540288" naturetexte="LOI" nortexte="JUSX8900010L" num="" numtexte="92-684" sens="source" typelien="CODIFICATION">Loi n° 92-684 du 22 juillet 1992</LIEN>
+<LIEN cidtexte="JORFTEXT000052650320" datesignatexte="2025-11-19" id="LEGIARTI000052660055" naturetexte="ORDONNANCE" nortexte="JUSD2530057R" num="54" numtexte="2025-1091" sens="cible" typelien="MODIFIE">Ordonnance n°2025-1091 du 19 novembre 2025 - art. 54</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417191" naturetexte="CODE" nortexte="" num="113-6" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 113-6</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417856" naturetexte="CODE" nortexte="" num="225-7" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 225-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417860" naturetexte="CODE" nortexte="" num="225-7-1" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 225-7-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006070719" datesignatexte="2999-01-01" id="LEGIARTI000006417862" naturetexte="CODE" nortexte="" num="225-8" numtexte="" sens="source" typelien="CITATION">Code pénal - art. 225-8</LIEN>
+</LIENS>
+</ARTICLE>

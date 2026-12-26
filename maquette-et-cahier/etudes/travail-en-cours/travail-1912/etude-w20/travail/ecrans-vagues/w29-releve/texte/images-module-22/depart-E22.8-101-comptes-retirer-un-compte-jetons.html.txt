@@ -1,0 +1,70 @@
+Comptes et rôles
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Comptes
+H. Perrin
+H. Perrin
+Rôle et autorisations
+Redonner l'accès
+Changer de rôle
+Suspendre
+Retirer de la société
+Équipe de l'établissement
+Nom
+H. Perrin
+Identifiant de connexion
+26581430
+Adresse e-mail de contact
+Non renseignée
+Rôle dans la société
+Responsable
+Statut
+Actif
+Mot de passe
+Choisi par la personne
+Dernière connexion
+aujourd'hui à 09:02
+Établissement
+Établissement
+Rôle
+Autorisations
+Nomination
+Montreuil · Croix-de-Chavaux
+Responsable
+Tous les droits de l'établissement, sans case
+Nommé par S. Haddad
+Retirer de la société
+H. Perrin
+[CHAMP 28f584fa-5f56-4e00-b152-407e3aee083e] [CHAMP 34d49e79-8ed5-4b6d-a144-8361d649e5fc]
+Annuler
+Retirer de la société

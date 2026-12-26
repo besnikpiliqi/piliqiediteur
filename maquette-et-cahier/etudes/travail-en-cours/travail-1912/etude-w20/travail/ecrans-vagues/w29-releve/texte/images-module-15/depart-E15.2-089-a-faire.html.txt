@@ -1,0 +1,61 @@
+Tel qu'il est · S089
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+À faire
+2 demandes du cabinet. Répondez ici : le cabinet est prévenu aussitôt.
+Question Avant le 10/12 IB Inès B. · 30/11 à 11:05
+Avenant au crédit-bail du fourgon
+Bonjour, Loc'Utilitaires a modifié le loyer en octobre. Pouvez-vous déposer l'avenant signé pour que nous mettions à jour l'échéancier ?
+[CHAMP q1]
+Votre réponse Voici l'avenant signé : le loyer passe à 412 € HT par mois depuis octobre.
+Joindre un fichier [CHAMP ]
+[CASE cochee] Joindre l'exemple « avenant-credit-bail-fourgon.pdf »
+Envoyer la réponse
+Signature Avant le 17/12 CD Claire D. · 02/12 à 16:20
+Lettre de mission 2028 à signer
+Votre lettre de mission est renouvelée pour 2028. Nouveauté : le cabinet pilote votre facturation électronique et le e-reporting, obligatoires pour les PME depuis le 1er septembre 2027. Honoraires inchangés.
+Lettre de mission 2028
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+890 € HT par mois (comptabilité, paie, juridique)
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+Le client En attente
+Lire et signer

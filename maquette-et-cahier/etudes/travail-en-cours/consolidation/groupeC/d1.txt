@@ -1,0 +1,179 @@
+====================================================================================================
+S184 option-a contradiction ['G4-3'] autre
+RESUME: Société résiliée ou hors de la Complète : déclarer, désigner, accepter
+FICHIERS: [{"fichier": "cabinet-hors-des-etablissements.md", "lignes": [32], "verif_lignes": "ok"}, {"fichier": "abonnements-formules.md", "lignes": [32, 50, 51, 66], "verif_lignes": "ok"}, {"fichier": "cabinets.md", "lignes": [69], "verif_lignes": "ok"}]
+OPTION_A: cabinets.md l. 69 devient :
+  - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend son code.
+
+(texte du rapport : Texte prêt à écrire dans cabinets.md, à la place de l. 69 :
+« Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend son code. »
+
+  Puis, à la fin de abonnements-formules.md :
+« La suspension et la résiliation ne sont pas une baisse : le lien ou la déclaration qui dure continue en lecture (voir « Le cabinet hors des établissements ») ; une société résiliée ne déclare plus, ne désigne plus et n'accepte plus de demande. Une société hors de la Complète qui reçoit une demande de rattachement ou veut désigner un cabinet voit « Le lien avec un cabinet est dans la Complète. » et « Passer à la Complète » ; la demande reste ouverte pendant son délai. »)
+DISPARAIT: 
+OPTION_B: La résiliation met fin au lien et à la déclaration, comme une baisse.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 69,
+ "section": "",
+ "ligne_actuelle": "  - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée qui n'est ni un cabinet, ni close, ni révoquée ; une société suspendue ou résiliée le peut encore, et la base refuse une déclaration dans une société qui attend son code.",
+ "texte_consolide": "  - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée, dans la Complète, qui n'est ni un cabinet, ni résiliée, ni close, ni révoquée ; une société suspendue dans la Complète le peut encore ; la base refuse une déclaration dans une société qui attend son code."
+}
+-- OU: {
+ "fichier": "abonnements-formules.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S190 option-a contradiction ['G4-9'] isolation
+RESUME: Banque, justificatifs et factures électroniques reçues, quand le lien n'ouvre qu'une sélection
+FICHIERS: [{"fichier": "cabinets.md", "lignes": [58], "verif_lignes": "ok"}, {"fichier": "isolation-cabinets.md", "lignes": [28, 37], "verif_lignes": "ok"}, {"fichier": "isolation-espace-de-la-societe.md", "lignes": [51], "verif_lignes": "ok"}, {"fichier": "comptabilite.md", "lignes": [16], "verif_lignes": "ok"}]
+OPTION_A: Texte prêt à écrire à la fin de cabinets.md :
+« Le partage « banque en lecture seule » ne s'offre qu'avec « Tous les établissements, présents et futurs » ; passer à une sélection le retire dans le même geste, après la confirmation « Votre comptable ne verra plus votre banque. », ce que la base garantit ; avec une sélection, un justificatif déposé ou une facture électronique reçue ne s'ouvre que s'il vise un établissement de la sélection. »
+DISPARAIT: 
+OPTION_B: Garder la banque avec une sélection. La confirmation dit alors que les libellés peuvent nommer des clients ou des fournisseurs des autres établissements.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "ajouter",
+ "ligne": null,
+ "section": "à la fin du fichier"
+}
+====================================================================================================
+S193 option-a contradiction ['G4-13'] isolation
+RESUME: « Une seule case » pour les factures et les clôtures
+FICHIERS: [{"fichier": "cabinets.md", "lignes": [16, 59], "verif_lignes": "ok"}, {"fichier": "cabinet-hors-des-etablissements.md", "lignes": [16], "verif_lignes": "ok"}]
+OPTION_A: cabinets.md l. 59 devient :
+  - Pour un cabinet comme pour l'expert-comptable déclaré, « Factures : voir toutes celles de l'établissement » et « Clôtures de caisse : voir toutes celles de l'établissement » sont deux cases, chacune pour toutes les pièces de sa nature de l'établissement, jamais celles d'un seul vendeur ou d'une seule caisse.
+
+(texte du rapport : Texte prêt à écrire, à la place de cabinets l. 59 :
+« Pour un cabinet comme pour l'expert-comptable déclaré, « Factures : voir toutes celles de l'établissement » et « Clôtures de caisse : voir toutes celles de l'établissement » sont deux cases, chacune pour toutes les pièces de sa nature de l'établissement, jamais celles d'un seul vendeur ou d'une seule caisse. »)
+DISPARAIT: 
+OPTION_B: Supprimer cabinets.md l. 59 : la liste fermée de l. 16 suffit.
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 59,
+ "section": "",
+ "ligne_actuelle": "  - Pour un cabinet comme pour l'expert-comptable déclaré, « voir les factures » et « voir les clôtures » sont une seule case, celles de tout l'établissement.",
+ "texte_consolide": "  - Pour un cabinet comme pour l'expert-comptable déclaré, « Factures : voir toutes celles de l'établissement » et « Clôtures de caisse : voir toutes celles de l'établissement » sont deux cases, chacune pour toutes les pièces de sa nature de l'établissement, jamais celles d'un seul vendeur ou d'une seule caisse."
+}
+====================================================================================================
+S194 option-a remplacee ['G4-16'] autre
+RESUME: cabinets.md l. 15, limitée sans le dire par la Complète
+FICHIERS: [{"fichier": "cabinets.md", "lignes": [15], "verif_lignes": "ok"}, {"fichier": "comptabilite.md", "lignes": [12, 110], "verif_lignes": "ok"}, {"fichier": "abonnements-formules.md", "lignes": [15, 25, 51], "verif_lignes": "ok"}]
+OPTION_A: écrire au début de l. 15 « Dans la Complète du client (voir « Abonnements, suite »), l'expert-comptable de la société… ».
+DISPARAIT: rien en pratique, puisque le cabinet n'existe que dans la Complète. La règle doit pourtant le dire, pour que le code ne lise pas un droit hors de la Complète.
+OPTION_B: 
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 15,
+ "section": "le début de la ligne",
+ "ligne_actuelle": "- L'expert-comptable de la société, cabinet lié ou expert-comptable déclaré (décision de l'éditeur du 12/12/2026) : l'un et l'autre ont les mêmes droits sur la société, dont il est l'expert-comptable dans les deux cas, comptabilité de la société et FEC compris (`comptabilite.md`) ; seule change la place : le cabinet lié travaille depuis l'espace de son cabinet, où il voit la société de son client dans le dossier de ce client ; l'expert-comptable déclaré travaille directement dans l'espace de la société, où il voit et fait ce que le cabinet lié voit et fait dans son espace, de la même façon. Les huit cases, les établissements ouverts et les partages que règle le propriétaire valent pour l'un comme pour l'autre ; ni l'un ni l'autre n'ouvre un établissement du client ; dans le cabinet lié, chaque membre exerce ces droits selon ses rôles dans le dossier. La double authentification reste offerte dans les deux cas : obligatoire pour tout compte d'un cabinet, proposée au compte de l'expert-comptable déclaré, exigée de l'un comme de l'autre pour clôturer un exercice et produire le FEC (voir « Connexion et sécurité des comptes »).",
+ "garder_mention": [
+  "décision de l'éditeur du 12/12/2026"
+ ],
+ "texte_consolide": null
+}
+====================================================================================================
+S195 option-a remplacee ['G4-17'] autre
+RESUME: Télétransmission de la DSN, retirée par missions-du-cabinet.md l. 29 et l. 31
+FICHIERS: [{"fichier": "cabinets.md", "lignes": [16], "verif_lignes": "ok"}, {"fichier": "equipe-du-cabinet.md", "lignes": [30], "verif_lignes": "ok"}, {"fichier": "missions-du-cabinet.md", "lignes": [29, 31], "verif_lignes": "ok"}]
+OPTION_A: - cabinets l. 16 :
+« … et la télétransmission de la CA3 au titre du mandat d'un signataire vérifié ; une DSN ne part pas de PILIQI tant que l'éditeur n'en a pas choisi le canal, et le cabinet note celle qu'il dépose hors de PILIQI (voir « Autres missions du cabinet ») ; … »
+  - equipe l. 30 :
+« Chaque télétransmission d'une CA3 et chaque note d'une DSN déposée hors de PILIQI se fait au titre de son mandat et enregistre son nom ; sans signataire valable, rien ne part ni ne se note, et une CA3 ne part qu'après l'accord du client. »
+DISPARAIT: la télétransmission de la DSN.
+OPTION_B: 
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: ""
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 16,
+ "section": "",
+ "ligne_actuelle": "  - N'existent qu'avec un cabinet lié, faute d'espace du cabinet de l'expert-comptable déclaré dans PILIQI : la « Tenue par mon cabinet », l'équipe et les rôles du dossier, sa production et sa vue miroir (« Mon cabinet »), et la télétransmission de la CA3 et de la DSN au titre du mandat d'un signataire vérifié ; l'expert-comptable déclaré note les CA3 qu'il dépose hors de PILIQI (voir « Déclaration de TVA ») (décision de Claude du 13/12/2026) ; les échanges avec la société (messages, demandes de documents, questions du dossier) existent avec l'un comme avec l'autre (voir « Échanges entre le comptable et la société ») (échanges : décision de Claude, option recommandée, 13/12/2026).",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "equipe-du-cabinet.md",
+ "mode": "remplacer",
+ "ligne": 30,
+ "section": "",
+ "ligne_actuelle": "    - Chaque télétransmission et chaque dépôt de DSN du dossier se fait au titre de son mandat et enregistre son nom ; sans signataire valable, rien ne part, et une CA3 ne part qu'après l'accord du client.",
+ "texte_consolide": null
+}
+====================================================================================================
+S197 option-a remplacee ['G4-19'] autre
+RESUME: Lignes de cabinets.md changées sans le dire par les décisions sur la Complète
+FICHIERS: [{"fichier": "cabinets.md", "lignes": [43, 44, 46, 50, 51, 69], "verif_lignes": "ok"}, {"fichier": "abonnements-formules.md", "lignes": [17, 34, 51, 66], "verif_lignes": "ok"}, {"fichier": "charges-et-tva.md", "lignes": [17], "verif_lignes": "ok"}]
+OPTION_A: ceux de G4-1, G4-3 et G4-11.
+- **À faire en même temps** : à chaque ligne réécrite, ajouter « Elle remplace cabinets.md l. N », comme le prévoit abonnements-formules.md l. 17, pour qu'un développeur ne code pas l'ancienne version.
+DISPARAIT: 
+OPTION_B: 
+SOURCE_LOI: "sans-objet"
+LOI_A_RELIRE: ""
+NOTE: "Le rapport propose d'ajouter « Elle remplace cabinets.md l. N » ; la synthèse suit G3-93 : les lignes de cabinets.md se réécrivent à leur place, sans renvoi par numéro."
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 43,
+ "section": "textes de l'élément de l'invitation (G4-1)",
+ "ligne_actuelle": "  - Une invitation ou une demande sans réponse expire après 7 jours, et le cabinet peut la retirer tant qu'elle n'est pas acceptée.",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 44,
+ "section": "idem",
+ "ligne_actuelle": "    - Une invitation que PILIQI rend caduque se montre au cabinet « Close », sans la raison, comme une invitation non activée se montre « Non activée » (décision de Claude du 13/12/2026).",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 46,
+ "section": "idem",
+ "ligne_actuelle": "    - La société invitée est de type « Entreprise ». En invitant, le cabinet choisit aussi, dans la liste des établissements actifs du SIREN au répertoire Sirene, ceux que la société gérera dans PILIQI (au moins un) et leurs activités, proposées d'après leur code d'activité. La personne les voit en lecture seule et ne choisit que son mot de passe ; s'ils ne conviennent pas, elle refuse l'invitation, et le cabinet en envoie une nouvelle après le délai prévu plus bas.",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 50,
+ "section": "idem",
+ "ligne_actuelle": "  - (b) Société déjà inscrite : quand le SIREN invité est déjà pris, l'invitation devient une demande de rattachement, sans les établissements choisis par le cabinet, dont l'e-mail part à l'adresse saisie et qui s'affiche aussi dans l'espace du propriétaire de la société. Le lien de l'e-mail mène, après la connexion de ce propriétaire, à une page de rattachement qui montre le cabinet et ses choix : accepter avec les autorisations par défaut, accepter en les ajustant, ou refuser. Tant que le lien n'est pas actif, le cabinet ne connaît de cette société que le SIREN qu'il a saisi.",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 51,
+ "section": "idem",
+ "ligne_actuelle": "  - Le propriétaire d'une société inscrite peut aussi désigner lui-même un cabinet vérifié, cherché par SIREN ou par nom ; le lien naît quand le propriétaire du cabinet accepte, dans les 7 jours.",
+ "texte_consolide": null
+}
+-- OU: {
+ "fichier": "cabinets.md",
+ "mode": "remplacer",
+ "ligne": 69,
+ "section": "texte de G4-3",
+ "ligne_actuelle": "  - Seul le propriétaire de la société déclare, en redonnant son mot de passe, dans une société validée qui n'est ni un cabinet, ni close, ni révoquée ; une société suspendue ou résiliée le peut encore, et la base refuse une déclaration dans une société qui attend son code.",
+ "texte_consolide": null
+}

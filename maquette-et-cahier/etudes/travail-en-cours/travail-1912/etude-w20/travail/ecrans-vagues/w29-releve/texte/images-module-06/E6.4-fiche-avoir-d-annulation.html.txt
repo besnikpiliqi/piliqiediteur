@@ -1,0 +1,86 @@
+Avoir
+Annotation de maquette · ne se code pas
+Ajout · E6.4 · L'avoir d'annulation d'un ticket transformé en facture ne montre ni « Reste à utiliser » ni « Bon d'avoir » : il n'est jamais remis au client, son crédit s'impute en entier sur la facture née de la transformation.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+AV-MTR-2027-000033
+Avoir AV-MTR-2027-000033
+Télécharger le PDF
+Avoir
+Numéro
+AV-MTR-2027-000033
+Documents crédités
+TK-MTR-2027-007556
+Émis le
+20/10/2027
+Émis par
+R. Diallo
+Motif
+Annulation du ticket, transformé en facture
+Client
+Client comptoir
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SMS-A15
+Smartphone Galaxy A15 128 Go
+1
+165,83 €
+199,00 €
+—
+20 %
+165,83 €
+33,17 €
+199,00 €
+Totaux
+Total HT
+165,83 €
+Total TVA
+33,17 €
+Total TTC
+199,00 €
+Crédit appliqué
+Imputé en entier sur la facture née de la transformation du ticket TK-MTR-2027-007556. Cet avoir n'est pas un bon d'avoir.

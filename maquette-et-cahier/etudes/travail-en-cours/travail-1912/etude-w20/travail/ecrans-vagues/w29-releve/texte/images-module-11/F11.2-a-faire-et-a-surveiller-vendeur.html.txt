@@ -1,0 +1,92 @@
+Tableau de bord
+Annotation de maquette · ne se code pas
+Correction proposée · F11.2 · Le tableau de bord de Vincennes, vendeur (028) : le bloc unique « À faire » devient deux parties ; « À faire » garde le bouton du geste (« Reprendre », « Relancer », « Facturer », « Fermer ma caisse »), « À surveiller » n'a que « Voir ». Aujourd'hui : un seul bloc « À faire », chaque ligne avec « Voir », qu'elle soit un geste de la personne ou de son équipe. Proposé : deux parties, et le bouton du geste sur chaque ligne de « À faire ».
+D3 · cahier 4, R96 · remboursement noté d'un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+TG T. Girard Vendeur · établissement Vincennes · Château
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Occasions
+Livre de police
+Tableau de bord
+TG
+Vendredi 3 décembre 2027
+Bonjour T. Girard
+Vendeur de l'établissement Vincennes · Château
+Caisse
+Nouvelle facture
+Nouveau devis
+Déconnexion
+Aujourd'hui
+Mes ventes du jour 5,00 € TTC 4,17 € HT · 2 tickets, 0 facture · 1 avoir déduit (22,41 €)
+Encaissé 27,41 € Carte bancaire 27,41 €
+Panier moyen 13,71 € TTC, sur 2 ventes
+Ma caisse Votre caisse est ouverte Fermée d'elle-même à la clôture de la journée.
+Ma caisse
+Mes ventes
+Cette semaine depuis lundi
+6 175,68 € HT
+7 410,96 € TTC · 90 factures, 1 avoir
+↓ -3 % (en baisse de 3 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+3 724,65 € HT
+4 469,65 € TTC · 57 factures, 1 avoir
+↓ -7 % (en baisse de 7 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+334 133,71 € HT
+400 964,40 € TTC · 3715 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 4
+Urgent 0
+En attente 3
+Pour information 1
+À faire
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Reprendre
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Relancer
+En attente Devis
+1 devis accepté à transformer en facture
+Facturer
+Pour information Caisse
+1 caisse encore ouverte, fermée d'elle-même à la clôture de la journée
+Fermer ma caisse
+À surveiller
+Mes dernières ventes
+Toutes les factures
+TK-VIN-2027-006979
+Client comptoir · Aujourd'hui à 09:07
+5,00 € Payée
+TK-VIN-2027-006978
+Client comptoir · Aujourd'hui à 09:04
+22,41 € Payée
+TK-VIN-2027-006977
+Client comptoir · Hier à 18:46
+199,00 € Payée
+TK-VIN-2027-006976
+Client comptoir · Hier à 18:16
+59,80 € Payée
+TK-VIN-2027-006975
+Client comptoir · Hier à 17:47
+39,90 € Payée
+TK-VIN-2027-006974
+Client comptoir · Hier à 17:18
+59,80 € Payée

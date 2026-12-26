@@ -1,0 +1,36 @@
+« À faire » : plateforme à désigner après la résiliation
+Annotation de maquette · ne se code pas
+Ajout · Page d'une société résiliée, vue par H. Morel, propriétaire : la ligne qui demande de désigner une autre plateforme agréée.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · « Désignez une autre plateforme agréée : PILIQI reçoit vos factures jusqu'au 30/11/2028 au plus tard. » (abonnements.md l. 72).
+D3 · PILIQI continue de recevoir les factures de la société jusqu'au changement de plateforme, au plus un an (abonnements.md l. 72).
+Données fixes · la page d'Atelier Morel, résiliée le 30/11/2027, est celle de S2 ; la ligne se pose sous son bandeau, faute de liste « À faire » dans cette page.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+HM H. Morel Propriétaire · SARL Atelier Morel
+AM ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Tableau de bord
+Atelier Morel · SIREN 001 122 332
+Résiliée le 30/11/2027
+Votre abonnement est résilié
+La société reste en lecture seule : documents, registres et journaux se conservent 10 ans et se téléchargent. Aucune vente, aucun e-mail aux clients.
+À faire
+Abonnement · Désignez une autre plateforme agréée : PILIQI reçoit vos factures jusqu'au 30/11/2028 au plus tard.
+La réception des factures électroniques reste obligatoire pour votre société.
+Voir « Après votre départ »
+Télécharger vos documents
+Tous vos documents restent téléchargeables, période par période.
+Télécharger les documents

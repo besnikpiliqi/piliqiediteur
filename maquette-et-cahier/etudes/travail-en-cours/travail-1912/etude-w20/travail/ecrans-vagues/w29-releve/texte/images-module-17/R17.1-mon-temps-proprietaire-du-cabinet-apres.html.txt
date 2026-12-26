@@ -1,0 +1,95 @@
+Temps ajouté · mon temps du propriétaire du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Temps ajouté : « Mon temps » de Claire D. après « Ajouter le temps » : la saisie du 03/12/2027 (1 h 15, dossier 0512 Hôtel des Tilleuls, « Rapprochement bancaire ») est dans la semaine, qui totalise 7 h 15 (equipe-du-cabinet.md l. 43).
+Ajout · la saisie est en ajout seul : elle ne se corrige ni ne se retire qu'en gardant l'ancienne valeur ; 6 h 00 + 1 h 15 = 7 h 15 (equipe-du-cabinet.md l. 43).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d'audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Temps ajouté : 1 h 15 sur le dossier 0512 Hôtel des Tilleuls.
+Mon temps
+Chacun saisit son temps passé, que le signataire et le chef de mission lisent pour leur dossier.
+Saisir un temps
+Dossier
+0512 Hôtel des Tilleuls
+Mission
+Comptabilité
+Date
+[CHAMP 03/12/2027]
+Durée
+[CHAMP ]
+Par exemple 1 h 45 ou 1,75 : la durée se contrôle ici, sans attendre le serveur.
+Note (facultatif)
+[CHAMP ]
+Ajouter le temps
+Ma semaine · 29/11 au 03/12/2027
+Date Dossier Mission Durée Note
+lun. 29/11
+Atelier Morel
+Comptabilité
+1 h 30
+Visa de la révision de novembre
+Corriger Retirer
+mar. 30/11
+Hôtel des Tilleuls
+Comptabilité
+0 h 45
+Relecture de la CA3 d'octobre
+Corriger Retirer
+mer. 01/12
+Mobile Express
+Comptabilité
+2 h 15
+Revue des comptes de novembre
+Corriger Retirer
+jeu. 02/12
+Boulangerie des Quais
+Comptabilité
+1 h 00
+Identification du client
+Corriger Retirer
+ven. 03/12
+Atelier Morel
+Comptabilité
+0 h 30
+Questions au client
+Corriger Retirer
+ven. 03/12
+Hôtel des Tilleuls
+Comptabilité
+1 h 15
+Rapprochement bancaire
+Corriger Retirer
+Total : 7 h 15

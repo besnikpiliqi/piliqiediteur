@@ -1,0 +1,7 @@
+TVA 0702 de Paul R. : ['17:R17.1-tva-sans-signataire']
+onglets « Synthèse » en défaut : 178 {'repli possible': 129, 'aucun accueil du dossier': 49}
+  ex. ('13:N13.4-comptabilite-assistant-brouillard', 'sv sarah v.', '0427', '16:N16.1-dossier-maison-ferrand-vu-ib-ines-b', '16:R16.1-synthese-tenue-par-mon-cabinet')
+  ex. ('13:N13.4-comptabilite-lien-insuffisant', 'pr paul r.', '0512', 'affichage', '16:R16.1-synthese-lien-insuffisant')
+  ex. ('14:R14.1-avant-votre-lien', 'ib inès b.', '0512', '16:N16.1-dossier-maison-ferrand-vu-ib-ines-b', '16:R16.1-synthese-lien-insuffisant')
+  ex. ('14:R14.1-case-close', 'cd claire d.', '0655', '16:R16.1-synthese-societe-suspendue', '16:R16.1-synthese-tenue-dans-piliqi')
+  ex. ('14:R14.1-journal-clotures', 'cd claire d.', '0641', '16:Q16.2-tuiles-et-graphique-de-la-synthese', '16:N16.1-dossier-mobile-express-vu-ib-ines-b')

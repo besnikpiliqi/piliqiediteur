@@ -1,0 +1,34 @@
+Inscription · mots de passe refusés
+P PILIQI
+Déjà inscrit ? Se connecter
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+3 Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 3 sur 6 Demande
+Propriétaire
+Le propriétaire
+Le mot de passe suit la règle du mot de passe choisi, partout dans PILIQI.
+Votre mot de passe
+[CHAMP 11111111]
+Le mot de passe ne doit pas être un seul caractère répété.
+Au moins 8 caractères
+Pas un seul caractère répété
+Pas une suite de chiffres
+Votre mot de passe
+[CHAMP 12345678]
+Le mot de passe ne doit pas être une suite de chiffres.
+Au moins 8 caractères
+Pas un seul caractère répété
+Pas une suite de chiffres
+Votre mot de passe
+[CHAMP abc12]
+Le mot de passe doit compter au moins 8 caractères.
+Au moins 8 caractères
+Pas un seul caractère répété
+Pas une suite de chiffres
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

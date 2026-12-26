@@ -1,0 +1,194 @@
+{
+ "lot": "W27g",
+ "objet": "Espace de l'éditeur : l'option « caisse au comptoir » dans la formule propre, la vue du mois, les factures de Mobile Express, la fiche d'une société et les statistiques.",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27g/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "W27g-C1",
+   "page": "N25.21-ecrire-formule-propre",
+   "chemin": "images-module-25/N25.21-ecrire-formule-propre.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Nouveau champ, en lecture, « Option « caisse au comptoir » : 20,00 € HT par mois », à côté des options « établissement en plus » et « compte en plus » (même prix dans chaque formule, formule propre comprise : l'opérateur ne le change pas) ; dans « Après » : « caisse au comptoir, 20,00 € HT ». Aucun montant ne change.",
+   "raison": "abonnements-formules.md l. 54 (même prix dans chaque formule, prix gardés)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27g-C2",
+   "page": "N25.21-geste-formule-propre-en-attente",
+   "chemin": "images-module-25/N25.21-geste-formule-propre-en-attente.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Nouveau champ, en lecture, « Option « caisse au comptoir » : 20,00 € HT par mois », à côté des options « établissement en plus » et « compte en plus » (même prix dans chaque formule, formule propre comprise : l'opérateur ne le change pas) ; dans « Après » : « caisse au comptoir, 20,00 € HT ». Aucun montant ne change.",
+   "raison": "abonnements-formules.md l. 54 (même prix dans chaque formule, prix gardés)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27g-C3",
+   "page": "N25.21-geste-formule-propre-refus-meme-operateur",
+   "chemin": "images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Nouveau champ, en lecture, « Option « caisse au comptoir » : 20,00 € HT par mois », à côté des options « établissement en plus » et « compte en plus » (même prix dans chaque formule, formule propre comprise : l'opérateur ne le change pas) ; dans « Après » : « caisse au comptoir, 20,00 € HT ». Aucun montant ne change.",
+   "raison": "abonnements-formules.md l. 54 (même prix dans chaque formule, prix gardés)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "caisse au comptoir"
+    }
+   ]
+  },
+  {
+   "id": "W27g-C4",
+   "page": "N25.16-vue-du-mois",
+   "chemin": "images-module-25/N25.16-vue-du-mois.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Montants seulement : Mobile Express 000012 : 308,12 → 437,19 € TTC ; 000010 : 294,00 → 390,00 € TTC ; Maison Ferrand R2H7KD5W9CL4P8NA-000011 : 199,70 → 245,40 € TTC (caisses de Lyon · Les Halles, 24,00 € TTC, et de Fort-de-France, 21,70 € TTC) ; Cabinet Exemple 103,20 € TTC, inchangé (aucune caisse).",
+   "raison": "abonnements-formules.md l. 54 ; isolation-et-lectures.md (lectures de l'éditeur)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "308,12"
+    },
+    {
+     "texte": "294,00"
+    },
+    {
+     "texte": "199,70"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "437,19"
+    },
+    {
+     "texte": "390,00"
+    },
+    {
+     "texte": "245,40"
+    }
+   ]
+  },
+  {
+   "id": "W27g-C5",
+   "page": "N25.16-avoir-de-piliqi",
+   "chemin": "images-module-25/N25.16-avoir-de-piliqi.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Factures de SAS Mobile Express vues par l'éditeur : 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; l'aperçu de la facture reçoit les lignes « Caisse au comptoir · [établissement] » comme N24.6.",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00"
+    },
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "390,00"
+    },
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27g-C6",
+   "page": "N25.16-facture-de-piliqi",
+   "chemin": "images-module-25/N25.16-facture-de-piliqi.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Factures de SAS Mobile Express vues par l'éditeur : 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; l'aperçu de la facture reçoit les lignes « Caisse au comptoir · [établissement] » comme N24.6.",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "294,00"
+    },
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "390,00"
+    },
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27g-C7",
+   "page": "N25.16-virement-recu",
+   "chemin": "images-module-25/N25.16-virement-recu.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Factures de SAS Mobile Express vues par l'éditeur : 294,00 → 390,00 € TTC ; reste dû 270,00 → 366,00 € ; l'aperçu de la facture reçoit les lignes « Caisse au comptoir · [établissement] » comme N24.6.",
+   "raison": "abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "270,00"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "366,00"
+    }
+   ]
+  },
+  {
+   "id": "W27g-C8",
+   "page": "N25.4-fiche-societe-validee-abonnement",
+   "chemin": "images-module-25/N25.4-fiche-societe-validee-abonnement.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Nouvelle ligne sous les établissements : « Caisses au comptoir : 5 actives (PAR, MTR, VIN, SDE, CAY) » (sans montant : la fiche n'en montre aucun).",
+   "raison": "abonnements-formules.md l. 54 ; administration-de-l-editeur.md (fiche d'une société)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisses au comptoir : 5 actives"
+    }
+   ]
+  },
+  {
+   "id": "W27g-C9",
+   "page": "N25.18-statistiques-territoires",
+   "chemin": "images-module-25/N25.18-statistiques-territoires.html",
+   "who": "opérateur de l’éditeur (espace de l’éditeur)",
+   "ce_qui_change": "Nouvelle colonne « Avec une caisse au comptoir active » dans « Établissements par territoire et par activité », comptée comme les autres (« moins de 10 » sous 10, aucun nombre par société).",
+   "raison": "administration-de-l-editeur.md (statistiques)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Avec une caisse au comptoir active"
+    }
+   ]
+  }
+ ]
+}

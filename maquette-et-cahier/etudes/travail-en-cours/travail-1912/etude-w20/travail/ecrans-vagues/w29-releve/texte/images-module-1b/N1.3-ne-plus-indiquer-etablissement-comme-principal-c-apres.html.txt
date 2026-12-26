@@ -1,0 +1,75 @@
+Établissement principal retiré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche de Lyon · Les Halles après le retrait de l'établissement principal : le geste de la fiche redevient « Indiquer comme principal » (societe-et-etablissements.md l. 96).
+Ajout · chaque changement s'inscrit au journal d'audit de la société, avec l'ancien et le nouveau (societe-et-etablissements.md l. 96).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Lyon · Les Halles n'est plus l'établissement principal.
+Établissements
+Lyon · Les Halles
+Lyon · Les Halles
+Ouvert
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+[CHAMP LYO]
+Répertoire Sirene
+SIRET
+00778899500012
+Établissement au répertoire Sirene
+vérifié
+Territoire
+Métropole
+Lu au répertoire Sirene, à la commune de l'établissement, il fixe le taux de TVA proposé et l'heure de l'établissement, et ne change plus.
+NIC de l'établissement [CHAMP 00012] Les 5 derniers chiffres du SIRET, après le SIREN : il se corrige tant que votre société n'est pas validée, contrôlé au répertoire Sirene.
+Adresse [CHAMP 102 cours Lafayette]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 69003]
+Ville [CHAMP Lyon]
+Pays * [CHAMP FR]
+Établissement
+Nom de l'établissement * [CHAMP Lyon · Les Halles]
+Code de l'établissement [CHAMP LYO] Il figure déjà dans les numéros des documents de l'établissement : il ne change plus.
+Adresse e-mail de l'établissement [CHAMP [adresse masquée]]
+Exploitation du fonds
+[CHAMP propre] En propre
+[CHAMP location_gerance] Location-gérance
+[CHAMP gerance_mandat] Gérance-mandat
+En location-gérance ou en gérance-mandat, la mention « Locataire-gérant » ou « Gérant-mandataire » s'imprime sur les documents de cet établissement.
+Activités de l'établissement
+Elles ouvrent ce que la loi demande en plus ; le code d'activité du répertoire Sirene les propose.
+Enregistrer les activités
+[CASE cochee] Revente d'articles Produits suivis en stock, achats de marchandises, fournisseurs, stock, inventaire.
+[CASE] Objets d'occasion Livre de police, rachats, dépôt-vente, TVA sur la marge. Demande aussi « Revente d'articles ».
+[CASE] Restauration « Sur place » ou « À emporter » sur chaque vente, deux taux par article.
+[CASE] Hébergement Nuitées, taxe de séjour, son état et son reversement.
+[CASE] Chantiers Factures de situation, retenue de garantie, autoliquidation de la sous-traitance.
+[CASE] Location Contrats de location à durée, dépôts de garantie reçus, rendus ou gardés.
+Sauvegarder les modifications
+Annuler

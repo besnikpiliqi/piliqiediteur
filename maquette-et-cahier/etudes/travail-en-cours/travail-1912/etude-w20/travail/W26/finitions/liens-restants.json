@@ -1,0 +1,4763 @@
+[
+{
+"sorte": "menu",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre onglet",
+"nombre": 227
+},
+{
+"sorte": "menu",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre onglet",
+"nombre": 196
+},
+{
+"sorte": "menu",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre onglet",
+"nombre": 117
+},
+{
+"sorte": "menu",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre onglet",
+"nombre": 76
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0427",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 55
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0427",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 53
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0427",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 45
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0427",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 44
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 30
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 30
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 30
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 30
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 30
+},
+{
+"sorte": "menu",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 28
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 26
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 26
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 26
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 25
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 25
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 21
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 21
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Juridique",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 21
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 20
+},
+{
+"sorte": "menu",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 19
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 19
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 18
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 17
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 16
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 16
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 16
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0702",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 15
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0702",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 15
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 15
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 15
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 15
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 15
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 15
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 14
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0702",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 14
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0702",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 14
+},
+{
+"sorte": "menu",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre onglet",
+"nombre": 14
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0427",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 13
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0702",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 12
+},
+{
+"sorte": "menu",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 12
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0427",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 12
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 11
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 11
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 11
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 11
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 11
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 11
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 11
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 11
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 10
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 10
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 10
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 10
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 10
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 10
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 10
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 9
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 9
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 9
+},
+{
+"sorte": "menu",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 9
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "état d’après un geste",
+"nombre": 9
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 8
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 8
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0388",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 8
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 7
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 7
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 7
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 7
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 7
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 7
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 7
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 6
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 6
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Paie et DSN",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Juridique",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Juridique",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0388",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "menu",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Paie et DSN",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 5
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Paie et DSN",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0388",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0388",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0388",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0388",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0388",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0427",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 4
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0702",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Paie et DSN",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Juridique",
+"page": "aucune page juste",
+"defaut": "sans destination (None)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "repli « Autre exemple » (accueil d’un autre membre)",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0702",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 3
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0702",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0427",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "fenêtre ouverte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0633",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0702",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0641",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0427",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 2
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0641",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Synthèse",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0633",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0388",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0655",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0731",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0702",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0641",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0427",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0731",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0633",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0719",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0702",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0702",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0633",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "pr paul r.",
+"dossier": "0512",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0427",
+"onglet": "Conseil et IS",
+"page": "aucune page juste",
+"defaut": "sans destination (affichage)",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0641",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0641",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Banque",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Comptes",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ml marc l.",
+"dossier": "0427",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0512",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0655",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "TVA",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "ib inès b.",
+"dossier": "0655",
+"onglet": "Mission",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Pièces",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Ventes et achats",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Charges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Écritures",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Contrôles",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "sv sarah v.",
+"dossier": "0655",
+"onglet": "Échanges",
+"page": "aucune page juste",
+"defaut": "autre compte",
+"nombre": 1
+},
+{
+"sorte": "onglet",
+"personne": "cd claire d.",
+"dossier": "0731",
+"onglet": "Fiche",
+"page": "aucune page juste",
+"defaut": "autre dossier",
+"nombre": 1
+}
+]

@@ -1,0 +1,129 @@
+État du stock à une date · cabinet
+Annotation de maquette · ne se code pas
+Correction proposée · Fenêtre « État du stock à une date » du dossier d'un client lié (partie 14), lue par un membre du cabinet. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · le tableau par famille et origine, en « valeur d'achat », devient l'état de l'établissement : référence, nom du produit, quantité, coût moyen, valeur HT, dernière vente, total, lus dans la quantité et la valeur gardées après le dernier mouvement de chaque produit (isolation-cabinets.md l. 26).
+Retiré · la ligne « Objets du dépôt-vente » : un objet en dépôt n'entre pas dans l'état du stock (achats-et-stock.md l. 84) ; et rien qui montre le fournisseur, le prix de vente ni un numéro de série (isolation-cabinets.md l. 26).
+Ajout · la phrase « Dernier inventaire complet le 20/01/2027 ; 12 produits comptés depuis. » et la case « Regrouper par catégorie » (achats-et-stock.md l. 86).
+Ajout · le bouton « Voir les fiches de comptage et de casse de l'exercice » : la liste en lecture seule des fiches validées, jamais un brouillon (isolation-cabinets.md l. 26).
+Ajout · aucun bouton « Nouveau comptage », « Nouvelle fiche de casse », catégories, unités ni import : un cabinet ne saisit rien dans un établissement (achats-et-stock.md l. 72).
+F19.7 · défaut trouvé dans la partie 14 : l'écran regroupait par famille et origine, en valeur d'achat, et comptait les objets en dépôt, que la règle écarte de l'état du stock.
+Données fixes · les quantités de Lyon 3e · Guillotière sont illustratives ; le total de 4 535,20 € est la somme des lignes.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « Espace relié depuis le 08/01/2027 » devient « Espace relié depuis le 10/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Barre des onglets du dossier 0633, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 8
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+État du stock à une date
+SAS Lebrun Mobile · fiche du cabinet
+À la date du
+[CHAMP 03/12/2027]
+Un jour, jamais dans le futur.
+Lyon 3e · Guillotière
+Référence Produit Quantité Coût moyen Valeur HT Dernière vente
+CAB-USBC1
+Câble USB-C 1 m
+112
+5,4800 €
+613,76 €
+02/12/2027
+CHG-USBC20
+Chargeur USB-C 20 W
+48
+12,8700 €
+617,76 €
+03/12/2027
+COQ-IP15
+Coque silicone iPhone 15
+64
+8,6200 €
+551,68 €
+01/12/2027
+VTR-IP15
+Verre trempé iPhone 15
+140
+7,2000 €
+1 008,00 €
+03/12/2027
+SMS-A15
+Smartphone Galaxy A15 128 Go
+12
+99,5000 €
+1 194,00 €
+29/11/2027
+LYG-0112
+iPhone 12 · 128 Go · graphite · Grade B
+1
+230,0000 €
+230,00 €
+—
+LYG-0113
+Pixel 7 · 128 Go · bleu · Grade A
+1
+170,0000 €
+170,00 €
+—
+LYG-0114
+iPad 9e génération · 64 Go · violet · Grade B
+1
+150,0000 €
+150,00 €
+—
+Total de l'établissement
+379
+4 535,20 €
+Dernier inventaire complet le 20/01/2027 ; 12 produits comptés depuis. Les objets d'occasion comptent à leur prix d'achat, sans nom de vendeur ni de déposant, sans numéro de série : un nom ne se lit qu'avec sa pièce.
+[CASE] Regrouper par catégorie Affichage et fichier.
+Fermer Voir les fiches de comptage et de casse de l'exercice Télécharger en XLSX Télécharger en CSV

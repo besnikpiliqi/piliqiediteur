@@ -1,0 +1,75 @@
+Nouveau paiement
+Annotation de maquette · ne se code pas
+Correction proposée · F6.6 · Tout client non archivé qui a un document dû se choisit, particulier ou professionnel ; le client comptoir se règle depuis la fiche du document. Aujourd'hui : seuls les clients professionnels se choisissent. Proposé : tous les clients non archivés qui ont un document dû : une vente à un particulier peut rester due.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Créer
+Nouveau paiement
+Paiement
+Client *
+Choisir
+Place de marché en ligne
+SAS Nettoyage Pro Est
+Opérateur Mobile Exemple
+Éco-organisme (bonus réparation)
+Atelier Mobile Bruxelles SRL
+Camille Roux
+Mode de paiement *
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Montant reçu * [CHAMP ] €
+Référence [CHAMP ]
+Reçu le [CHAMP 2027-12-03]
+Notes
+Imputation
+Répartissez ce paiement sur une ou plusieurs factures du client : le montant reçu est égal au total imputé.
+Document
+Échéance
+Reste dû
+Imputé
+TK-MTR-2027-008141
+—
+45,00 €
+[CHAMP 45,00]
+Créer
+Annuler

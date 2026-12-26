@@ -1,0 +1,106 @@
+Préparer la lettre · nouvelle version · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Préparer la lettre · nouvelle version : Fenêtre « Préparer la lettre de mission » ouverte par « Repartir du modèle » : le modèle actif, les missions cochées et le choix « Partir de la version du 03/12/2027 » ou « Repartir du modèle ». (methodes-du-cabinet.md l. 60 et l. 61).
+Ajout · le choix du modèle actif et les cases des missions ; pour une nouvelle version, « Partir de la version du [date] » ou « Repartir du modèle » ; « Préparer la lettre » copie dans la lettre les textes de la version en vigueur du modèle, que le chef de mission et le signataire changent tant qu'elle n'est pas signée (methodes-du-cabinet.md l. 60 et l. 61).
+Ajout · sans modèle actif, la fenêtre dit « Aucun modèle de lettre de mission : le propriétaire du cabinet les règle dans Méthodes du cabinet. » ; « Préparer la lettre » porte son jeton et s'inscrit à l'historique du dossier (methodes-du-cabinet.md l. 60).
+Données fixes · les modèles, les missions et les dates sont inventés.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Lettre de mission 2028
+D'après le modèle « Présentation et paie » du 01/12/2027
+Les textes de la version du modèle en vigueur, copiés dans la lettre : ils s'y changent tant qu'elle n'est pas signée. Un champ vide se signale avant la signature.
+Identité du cabinet et mention du tableau de l'Ordre de Lyon Cabinet Exemple · SIREN 009 900 119 · tableau de l'Ordre de Lyon Remplie
+Client SAS Atelier Morel · SIREN 001 122 332 Remplie
+Missions Présentation des comptes annuels · paie et DSN · juridique annuel Remplie
+Droits et obligations Pièces à fournir avant le 10 du mois ; délais de réponse Remplie
+Règles professionnelles de l'Ordre Renvoi au règlement intérieur Remplie
+Mandat de télétransmission CA3 par [partenaire EDI], après l'accord du client, avec leur télérèglement Remplie
+Déclarations déposées hors de PILIQI Liasse fiscale, déclaration de résultats Remplie
+Durée et renouvellement Un an, renouvelable par tacite reconduction Remplie
+Honoraires et budget de temps 890,00 € HT par mois · budget de 142 h Remplie
+Article 163 Case de l'article 163 : cochée Remplie
+Clauses de l'article 28 du RGPD (paie) Instructions, confidentialité, sécurité, sous-traitant ultérieur, sort des données Remplie
+Nature et objectif de la mission de présentation À remplir avant la signature. Vide
+Responsabilités de chacun Le client et le cabinet répondent chacun de leurs travaux ; renvoi au code de déontologie et à la norme Remplie
+Limites des diligences Ni contrôle de la réalité et de l'exhaustivité des opérations, ni inventaires physiques, ni appréciation du contrôle interne Remplie
+Responsabilité de l'entité sur les informations L'entité répond de la fiabilité, de l'exhaustivité et de l'exactitude des informations fournies Remplie
+Conclusion par une attestation Attestation sur la cohérence et la vraisemblance des comptes Remplie
+Conditions générales Conditions générales du cabinet, version du modèle Remplie
+Référentiel comptable Plan comptable général Remplie
+Répartition des tâches Le client tient ses pièces ; le cabinet établit les comptes Remplie
+Mission non destinée à déceler les fraudes Mention portée Remplie
+Préalables du dossier
+Identification du client Enregistrée le 28/11/2027 par Claire D. Faite
+Niveau de risque Faible · Vigilance standard · enregistré le 28/11/2027 Fait
+Case de l'article 163 Cochée par Claire D. Faite
+La lettre ne peut pas être signée : 1 champ reste vide (« Nature et objectif de la mission de présentation »).
+Signer pour le cabinet Enregistrer le brouillon Repartir du modèle
+Préparer la lettre de mission
+Dossier 0427 SAS Atelier Morel
+Modèle de lettre de mission
+Présentation et paie · version du 01/12/2027
+Tenue et déclarations · version du 15/11/2027
+Les textes de la version en vigueur du modèle sont copiés dans la lettre ; ils s'y changent tant qu'elle n'est pas signée.
+Missions de la lettre
+[CASE] Tenue de la comptabilité
+[CASE cochee] Présentation des comptes annuels
+[CASE] Déclarations fiscales
+[CASE cochee] Paie et DSN
+[CASE cochee] Juridique annuel
+[CASE] Conseil
+Nouvelle version de la lettre
+[CHAMP ] Partir de la version du 03/12/2027 Les textes déjà écrits dans la version précédente sont repris.
+[CHAMP ] Repartir du modèle Les textes du modèle en vigueur y sont recopiés ; ce que remplit le dossier reste.
+Annuler Préparer la lettre

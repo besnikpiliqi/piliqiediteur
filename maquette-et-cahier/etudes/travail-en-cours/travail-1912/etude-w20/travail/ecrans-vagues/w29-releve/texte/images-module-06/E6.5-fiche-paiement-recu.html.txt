@@ -1,0 +1,67 @@
+Paiement
+Annotation de maquette · ne se code pas
+Ajout · E6.5 · Chaque encaissement et chaque contre-passation faits après l'émission du document donnent un reçu de paiement en PDF, numéroté sur la série « RP » ; il n'est pas une facture et ne modifie jamais le document.
+R62 · séries de numérotation (D6) : une série par nature de document, par établissement et par année, continue et sans trou : FAC, TK, AV, RP, RAC, IND, ACC, DEV, CLM, CLE.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+27/11/2027
+Paiement du 27/11/2027
+Télécharger le reçu (PDF)
+Contre-passer
+Paiement
+Reçu le
+27/11/2027
+Client
+SAS Nettoyage Pro Est
+Mode
+Virement
+Montant
+118,04 €
+Référence
+VIR 20271127-685
+Enregistré par
+H. Perrin
+Correction
+—
+N° du reçu
+RP-MTR-2027-000001
+Documents réglés
+Document
+Montant imputé
+FAC-MTR-2027-000394
+118,04 €

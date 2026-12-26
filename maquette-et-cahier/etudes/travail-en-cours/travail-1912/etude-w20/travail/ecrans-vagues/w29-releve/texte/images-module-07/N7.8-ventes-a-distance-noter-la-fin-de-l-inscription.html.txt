@@ -1,0 +1,63 @@
+Ventes à distance dans l'Union · noter la fin de l'inscription
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.8 · fenêtre « Noter la fin de l'inscription », ouverte par son bouton, au propriétaire seul : le motif, « Sortie demandée » ou « Exclusion par l'administration », la date de la demande et la date d'effet, toujours le premier jour d'un trimestre civil, avec le code à 6 chiffres ; la note porte son jeton et ne s'efface jamais (guichet-unique-oss.md l. 20 et l. 28).
+Ajout · après la fin, la vente à distance est refusée par « La société n'est plus inscrite au guichet unique (OSS) : cette vente à distance ne peut pas se faire dans PILIQI. » ; l'option de l'inscription court encore, et PILIQI ne note pas sa dénonciation ; une nouvelle inscription notée lève le refus ; la déclaration du dernier trimestre inscrit reste due (guichet-unique-oss.md l. 22, l. 29 et l. 31, QW19-7).
+Ajout · une exclusion pour manquements répétés porte en plus la date jusqu'à laquelle la société ne peut se réinscrire, deux ans après son effet ; PILIQI refuse d'ici là toute nouvelle note d'inscription (guichet-unique-oss.md l. 30).
+Données fixes · vue le 03/12/2027 : sortie demandée sur impots.gouv.fr le 03/12/2027, plus de 15 jours avant la fin du 4e trimestre, effet le 01/01/2028 ; inscription du 01/04/2027, option jusqu'au 31/12/2029 au moins, l'année de la demande d'inscription et les deux suivantes.
+Repris · la page de la société inscrite, celle de W19a-3, sous la fenêtre ; la forme de la fenêtre, de N10.1-noter-une-ca3-tva-due.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Ventes à distance dans l'Union
+Le seuil de 10 000 € HT de vos ventes à distance de biens aux particuliers des autres pays de l'Union, tous établissements réunis.
+Année 2026
+14 000,00 € HT
+0 € 8 000 € 10 000 €
+Seuil dépassé en 2026 : la société vend à distance par le guichet unique (OSS).
+Année 2027
+5 345,00 € HT
+0 € 8 000 € 10 000 €
+Sous le seuil de 10 000 € : inscrite, la société vend quand même au taux du pays du client.
+Seuil dépassé hors de PILIQI
+[CASE cochee grisee] Le seuil de 10 000 € HT des ventes à distance est dépassé
+Cochée le 08/01/2027 par le propriétaire de la société, pour l'année 2026.
+Tant que la société est inscrite au guichet unique, la case ne se demande plus.
+Guichet unique (OSS)
+Inscrite
+Date d'effet 01/04/2027
+Demande 08/01/2027
+Notée le 08/01/2027 par S. Haddad
+Numéro de TVA FR07005569900
+La société vend à distance au taux du pays du client ; PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.
+Déclarations du guichet unique Noter la fin de l'inscription
+PILIQI additionne les ventes à distance de la société et ses services électroniques, de télécommunication ou de radiodiffusion à des particuliers de l'Union. Il ne voit pas les ventes faites ailleurs ; au-delà de 10 000 €, la TVA est celle du pays du client, déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.
+Noter la fin de l'inscription
+La sortie se demande sur impots.gouv.fr ; la fin de l'inscription se note ici, et ne s'efface jamais.
+Motif
+Sortie demandée
+Exclusion par l'administration
+Une sortie se demande au moins 15 jours avant la fin d'un trimestre.
+Date de la demande
+[CHAMP 03/12/2027]
+Date d'effet
+[CHAMP 01/01/2028]
+Toujours le premier jour d'un trimestre civil.
+Dès le 01/01/2028, la vente à distance ne se fait plus dans PILIQI : l'option de l'inscription court jusqu'au 31/12/2029 au moins, puis de deux ans en deux ans sauf dénonciation. La déclaration du 4e trimestre 2027 reste due.
+Code de votre application d'authentification
+[CHAMP 482 913]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Noter la fin

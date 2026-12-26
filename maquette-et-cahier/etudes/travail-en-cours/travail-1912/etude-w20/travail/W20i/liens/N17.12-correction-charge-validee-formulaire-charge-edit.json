@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+  "libelle": "Corriger",
+  "cible": "17:N17.12-correction-charge-validee-formulaire-charge-edit-apres"
+ },
+ {
+  "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

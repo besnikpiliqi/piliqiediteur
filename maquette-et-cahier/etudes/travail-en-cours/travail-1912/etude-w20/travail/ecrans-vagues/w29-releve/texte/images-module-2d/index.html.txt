@@ -1,0 +1,229 @@
+Module 2d · images
+Vérification du cabinet, modernisée
+24 écrans de la vérification du cabinet (espace du cabinet d'expertise comptable), redessinés dans l'aspect des écrans modernes de la société, chacun en mode clair et sombre, à 1 280 px et à 390 px (96 images, au facteur 2). 7 sont des états ajoutés (les fenêtres des gestes et la bulle « i » ouverte). Pour chaque écran qui existe aujourd'hui, l'écran de départ de la maquette est à côté. Le fond ne change pas : seul l'aspect change. Données fictives, ancrées au 03/12/2027. Chaque écran s'ouvre aussi en page HTML autonome ; le détail est dans LISEZMOI.md .
+VC1-verification-cabinet-v2
+VC2-verification-cabinet-69-20Y-attestation
+VC2-verification-cabinet-verifiee
+VC2-bulle-inscription
+VC3-courrier-attente
+VC3-courrier-epuise
+VC3-code-expire-bientot
+VC3-nouveau-courrier
+VC3-depot-de-pieces
+VC3-piece-deposee
+VC4-declarer
+VC4-ordre-a-declarer
+VC4-ordre-a-reverifier
+VC4-ordre-en-attente
+VC4-modifier
+VC4-ordre-introuvable
+VC4-attestation
+VC4-ordre-radiee
+VC5-code-en-attente
+VC6-cabinet-suspendu
+VC6-cabinet-resilie
+VC6-cabinet-revoque
+VC7-membre-a-declarer
+VC7-membre-verifiee
+Vérification du cabinet (7 bis.2), modernisée
+Ces écrans fixent l'aspect moderne de l'espace du cabinet : barre du haut et menu de la société, cartes, pastilles d'état, bulles « i ». Les parties 13 à 18 le reprendront.
+Vérification du cabinet (v2)
+Modernisé VC1-verification-cabinet-v2
+L'écran « Vérification du cabinet » (211) est redessiné dans l'aspect des écrans modernes : barre du haut et menu de la société, cartes, pastille de validation en haut, code d'activité en grand, n° d'inscription et conseil régional en deux repères ; le fond ne change pas. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · 69.20Y et attestation
+Modernisé VC2-verification-cabinet-69-20Y-attestation
+Même écran que VC2 « vérifié », avec un code 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) et une inscription vérifiée sur l'attestation du conseil régional. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · vérifié
+Modernisé VC2-verification-cabinet-verifiee
+Les quatre conditions du cabinet deviennent quatre repères cochés un à un ; le code d'activité est en grand ; le n° d'inscription et le conseil régional sont en deux repères ; chaque carte reçoit sa pastille d'état. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · bulle « i » de l'inscription
+Modernisé État ajouté VC2-bulle-inscription
+État ajouté : la bulle « i » de la carte de l'Ordre, ouverte, pour lire l'explication qui remplace le texte sur la page (R39) ; le reste est celui de VC2-verification-cabinet-verifiee. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · courrier en attente
+Modernisé VC3-courrier-attente
+Avant la validation, la page reprend les composants de V2 (chronologie du courrier, saisie du code, destinataire, nouveau courrier, dépôt de pièces) au-dessous des quatre repères. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · courrier épuisé
+Modernisé VC3-courrier-epuise
+Le seul nouveau courrier permis est parti (état de V6) : « Demander un nouveau courrier » dit « Déjà demandé », le dépôt de pièces est possible. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · code qui expire bientôt
+Modernisé État ajouté VC3-code-expire-bientot
+État ajouté, repris de V4 : le code expire dans 2 jours, le bandeau le dit et « Demander un nouveau courrier » est possible. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · nouveau courrier
+Modernisé État ajouté VC3-nouveau-courrier
+État ajouté, repris de V5 : la fenêtre « Demander un nouveau courrier » s'ouvre sur la page VC3-code-expire-bientot (derrière, inerte). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · dépôt de pièces
+Modernisé État ajouté VC3-depot-de-pieces
+État ajouté, repris de V7 : la fenêtre « Déposer des pièces pour l'éditeur » s'ouvre sur la page VC3-courrier-epuise (derrière, inerte). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · pièce déposée
+Modernisé État ajouté VC3-piece-deposee
+État ajouté, repris de V8 : la pièce est déposée, le message vert le dit, l'éditeur traite le cas ; la saisie du code reste possible. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Déclarer l'inscription à l'Ordre
+Modernisé VC4-declarer
+La fenêtre « Déclarer l'inscription », ouverte depuis la carte de l'Ordre : n° d'inscription, conseil régional et, facultative, l'attestation d'inscription ; la page derrière elle est inerte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · inscription à déclarer
+Modernisé VC4-ordre-a-declarer
+La carte de l'Ordre dit « À déclarer » et propose « Déclarer l'inscription » au propriétaire du cabinet ; le repère « Inscription vérifiée » est « À faire ». Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · SIREN corrigé
+Modernisé VC4-ordre-a-reverifier
+Une correction du SIREN par la procédure de l'éditeur remet à faire le contrôle du code d'activité et la vérification à l'Ordre : les deux repères et les deux cartes le disent. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · inscription en attente de l'éditeur
+Modernisé VC4-ordre-en-attente
+L'inscription est déclarée : la carte dit « En attente de l'éditeur », garde « Modifier » tant que l'éditeur n'a pas décidé, et le repère est orange. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · modifier la déclaration
+Modernisé État ajouté VC4-modifier
+État ajouté : la fenêtre ouverte par « Modifier » (et par « Corriger » après un refus) reprend la déclaration avec ses valeurs, sur la page VC4-ordre-en-attente. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · inscription introuvable
+Modernisé VC4-ordre-introuvable
+L'éditeur n'a pas trouvé l'inscription : la carte dit « Introuvable », son motif s'affiche dans une alerte rouge, avec « Corriger » et « Déposer l'attestation » ; le repère est « Refusé ». Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · déposer l'attestation
+Modernisé État ajouté VC4-attestation
+État ajouté : la fenêtre ouverte par « Déposer l'attestation » (après « Introuvable »), sur la page VC4-ordre-introuvable. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · inscription radiée
+Modernisé VC4-ordre-radiee
+La radiation de l'Ordre, constatée par l'éditeur, met fin aux liens du cabinet avec ses clients : la carte dit « Radiée » en rouge et le repère est « Refusé ». Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · code d'activité en attente
+Modernisé VC5-code-en-attente
+Le répertoire Sirene ne donne pas de code utilisable : la carte « Code d'activité » dit « En attente », l'éditeur le contrôle, et aucun courrier ne part avant. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · suspendu
+Modernisé VC6-cabinet-suspendu
+Le repère « Cabinet actif » passe en rouge et dit ce que cela change ; un bandeau rouge et la pastille du haut le disent aussi. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · résilié
+Modernisé VC6-cabinet-resilie
+Le repère « Cabinet actif » passe en rouge et dit ce que cela change ; un bandeau rouge et la pastille du haut le disent aussi. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · révoqué
+Modernisé VC6-cabinet-revoque
+Le repère « Cabinet actif » passe en rouge et dit ce que cela change ; un bandeau rouge et la pastille du haut le disent aussi. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · membre, inscription à déclarer
+Modernisé VC7-membre-a-declarer
+Vue d'un membre du cabinet (Paul R., chef de mission) : la carte de l'Ordre dit « À déclarer » sans bouton, et une ligne grise dit que le propriétaire mène la vérification. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px
+Vérification du cabinet · membre du cabinet
+Modernisé VC7-membre-verifiee
+Vue d'un membre du cabinet (Paul R., chef de mission) : il lit le parcours et les deux cartes ; aucun geste ; une ligne grise dit que le propriétaire mène la vérification. Ouvrir la page
+Départ · maquette actuelle · 1280 px
+Clair · 1280 px
+Sombre · 1280 px
+Départ · maquette actuelle · 390 px
+Clair · 390 px
+Sombre · 390 px

@@ -1,0 +1,14 @@
+# nom	sorte	signature	partie	lot	etat	source
+CompterFacture	action	(etablissement, jour, nature_document, facture_rectifiee_id, facture_remplacee_id) : écrit totaux_factures_jour dans la transaction de l'émission	societe/fonctions-et-options		demandé	etablissement/factures (factures.donnees-2.md) ; abonnements-formules.md:40
+RegistreAEncaisser	action	nom à confirmer	etablissement/paiements		demandé	etablissement/factures
+CompterPiece	action	nom à confirmer : compte une pièce reçue (place des documents)	etablissement/factures-d-achat		demandé	etablissement/factures
+RegistreDesTotaux	registre	registre commun des tables de totaux (L91)	etablissement/tableau-de-bord	L91	demandé	etablissement/tableau-de-bord ; etablissement/factures (point 17 : propriétaire à fixer)
+factures_chercher_par_nom	fonction de la base	recherche par nom de client, index trigramme	etablissement/factures		demandé	etablissement/factures (F05)
+verrouiller_lien_du_cabinet	fonction de la base	verrou de la ligne du lien (FOR SHARE, VOLATILE)	societe/cabinet-comptable		demandé	societe/charges (CH-R04)
+lien_actif_du_cabinet_pour_les_charges	fonction de la base	rôle du compte, équipe du dossier, cabinet vérifié et actif	societe/cabinet-comptable		demandé	societe/charges (CH-R04)
+compte_dans_la_place	fonction de la base	ajout d'un envoi à la place des documents (oui ou non)	societe/abonnement		demandé	societe/charges (D16) ; abonnements.md:98
+LienDeLaDemonstration	lecture	() : adresse de la démonstration publique, ou rien tant qu’elle n’est pas en ligne	site-public/demonstration	L88	fixé	site-public/demonstration (témoin de la porte) ; site-public/mentions-legales
+PosteReconnuDuTemoin	lecture	(etablissement, temoin) : poste reconnu non retiré dont le témoin « <uuid>.<secret> » donne l’uuid et dont l’empreinte du secret est égale, comparée en temps constant, ou rien	etablissement/postes-reconnus	L07	fixé	etablissement/postes-reconnus
+InscrireAuJournal	action	(societe, etablissement, compte, entree, objet_uuid, details) : inscrit une entrée au journal d’audit, dans la transaction du geste	commun/emails-audit-et-fichiers	L05	demandé	etablissement/postes-reconnus
+FermerLesSessionsDuPoste	action	(etablissement, poste_uuid, session_gardee) : ferme toutes les sessions ouvertes depuis le poste, sauf la session gardée, dans la transaction de l’appelant	acces/connexion	L07	demandé	etablissement/postes-reconnus
+GardeEquipeQuiSeGere	garde	(etablissement) : relit l’établissement sous verrou partagé et refuse quand il est cédé ou fermé pour cessation	societe/etablissements	L11	demandé	etablissement/postes-reconnus

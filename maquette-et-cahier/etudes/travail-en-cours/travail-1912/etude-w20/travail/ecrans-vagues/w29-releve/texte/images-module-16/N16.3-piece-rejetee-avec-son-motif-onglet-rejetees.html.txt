@@ -1,0 +1,78 @@
+Pièce rejetée · Inès B. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · pièces du dossier 0427 Atelier Morel, vues par Inès B., une fois la pièce « Scierie Durand AV-27-0091 » rejetée : l'onglet « Rejetées » s'allume avec 1 pièce, « À traiter » passe de 7 à 6, la pièce porte la pastille « Rejetée » et son motif. Aucune règle n'écrit ce qu'affiche un rejet : écran dessiné au plus simple (production-comptable-du-cabinet.md l. 24).
+Ajout · « Rejetée par Inès B. · 03/12/2027 » et « Motif » : l'auteur du rejet et sa date ; le motif de la pièce est inventé pour l'image (equipe-du-cabinet.md l. 45).
+Retiré · l'écriture proposée et les gestes « Valider l'écriture », « Rejeter », « Poser une question » et « Rapprocher aussi l'opération bancaire » : une pièce rejetée n'a plus d'écriture à valider.
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+À traiter 6
+Comptabilisées 0
+Rejetées 1
+Toutes 7
+Mois : novembre 2027
+[CHAMP ]
+12 propositions prêtes · journal des ventes, novembre 2027 Valider les 12 propositions prêtes
+Pièces
+Scierie Durand AV-27-0091 30/11 · Facture électronique −312,00 € Avoir Rejetée
+Pièce sélectionnée
+Scierie Durand · AVOIR n° AV-27-0091
+Date 30/11/2027 · échéance 04/12/2027
+Client SAS Atelier Morel
+Désignation Avoir : planches de chêne retournées (défaut de séchage)
+Total HT −260,00 €
+TVA 20 % −52,00 €
+Total TTC −312,00 €
+Données structurées reçues de la plateforme agréée : rien à lire ni à ressaisir.
+Rejetée
+Rejetée par Inès B. · 03/12/2027
+Motif Avoir non reconnu : le fournisseur doit confirmer le défaut de séchage avant toute écriture.
+Aucune écriture n'est proposée pour une pièce rejetée.

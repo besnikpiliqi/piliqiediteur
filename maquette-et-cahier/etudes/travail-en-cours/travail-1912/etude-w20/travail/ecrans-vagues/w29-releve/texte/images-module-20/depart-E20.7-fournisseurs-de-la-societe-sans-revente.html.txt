@@ -1,0 +1,26 @@
+Fournisseurs de la société · aucun établissement ne revend d'articles
+Annotation de maquette · ne se code pas
+Nouveau · N4.1 · La page d'une société dont aucun établissement n'a coché « Revente d'articles » : aucune fiche de fournisseur, la phrase de la règle.
+Ajout · la ligne « Fournisseurs » du menu de la société, pour le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » ; tout autre compte reçoit « Cette page n'est pas ouverte à votre compte. »
+Source · catalogue.md : la société crée, modifie, archive et restaure ses fournisseurs ; seule cette page archive et restaure.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Exporter Nouveau fournisseur
+Vos établissements ne revendent pas d'articles : vous n'avez pas de fiche de fournisseur.

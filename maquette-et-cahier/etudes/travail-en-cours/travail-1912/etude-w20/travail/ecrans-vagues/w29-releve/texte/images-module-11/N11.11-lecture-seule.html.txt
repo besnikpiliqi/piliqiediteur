@@ -1,0 +1,140 @@
+Comptes annuels et liasse
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.11 · Les comptes annuels vus par L. Fontaine, administrateur de tous les établissements : il lit et télécharge, sans « Arrêter » ni « Préparer la liasse ».
+D6 · cahier 4, R99 · comptes annuels : PILIQI propose la catégorie (micro, petite, moyenne, grande) d'après le bilan et le chiffre d'affaires, aux seuils de l'article D. 123-200 ; le nombre de salariés se saisit ; bilan, compte de résultat et annexe en PDF et en tableur ; « Arrêter les comptes » les fige ; PILIQI ne dépose jamais à la place de la société.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Retiré · l'entrée « Fichier des écritures » du menu : elle ne se montre qu'à qui tient la comptabilité, jamais à l'administrateur de tous les établissements, qui la lit (ecrans.md l. 92 ; comptabilite.md l. 18).
+Retiré · « Cabinet comptable » : désigner, déclarer, régler et mettre fin au lien n'est qu'au propriétaire ; l'administrateur de tous les établissements lit « Mon cabinet » (ecrans.md l. 103 ; cabinets.md l. 83).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Télécharger les documents
+Comptes annuels et liasse
+Télécharger (PDF)
+Vous lisez la comptabilité de la société : seuls le propriétaire et l'expert-comptable de la société la tiennent.
+Taille de la société
+i
+La catégorie est proposée d'après le bilan et le chiffre d'affaires net de l'exercice et du précédent, aux seuils de l'article D. 123-200 du code de commerce ; le nombre moyen de salariés, que PILIQI ne connaît pas, se saisit.
+Total du bilan 413 222,68 €
+Chiffre d'affaires net 1 451 468,34 €
+Nombre moyen de salariés 12 · saisi
+Catégorie proposée Petite entreprise
+Modèle Bilan et compte de résultat abrégés
+Bilan au 31/12/2027 · actif
+Proposé
+Poste
+2027
+2026
+Immobilisations corporelles, brutes
+82 190,00 €
+à saisir
+Amortissements
+−54 218,62 €
+à saisir
+Stocks de marchandises
+148 120,00 €
+à saisir
+Créances clients
+9 624,00 €
+à saisir
+Autres créances (TVA, charges constatées d'avance)
+23 076,83 €
+à saisir
+Disponibilités et valeurs à encaisser
+204 430,47 €
+à saisir
+Total de l'actif
+413 222,68 €
+–
+Bilan au 31/12/2027 · passif
+Proposé
+Poste
+2027
+2026
+Capital et réserves
+94 431,21 €
+à saisir
+Résultat de l'exercice précédent
+18 000,00 €
+à saisir
+Résultat de l'exercice
+177 097,92 €
+à saisir
+Emprunts
+67 920,00 €
+à saisir
+Fournisseurs
+18 887,00 €
+à saisir
+Dettes fiscales et sociales
+36 248,55 €
+à saisir
+Autres dettes (dépôts, remboursements à rapprocher)
+638,00 €
+à saisir
+Total du passif
+413 222,68 €
+–
+Compte de résultat de 2027
+Proposé
+Poste
+2027
+2026
+Chiffre d'affaires net
+1 451 468,34 €
+à saisir
+Achats de marchandises et variation de stock
+– 818 235,00 €
+à saisir
+Autres achats et charges externes
+– 161 394,23 €
+à saisir
+Impôts et taxes
+– 2 070,00 €
+à saisir
+Salaires et charges sociales
+– 279 626,00 €
+à saisir
+Dotations aux amortissements
+– 11 162,42 €
+à saisir
+Autres charges
+– 2,20 €
+à saisir
+Produits divers
+0,84 €
+à saisir
+Charges financières
+– 1 881,41 €
+à saisir
+Résultat de l'exercice
+177 097,92 €
+–
+Annexe
+Les mentions de l'annexe (règles et méthodes comptables, engagements, effectif) : PILIQI remplit ce qu'il sait, le reste est à saisir.
+Méthodes comptables Rempli · plan comptable général
+Immobilisations Rempli · tableau des immobilisations
+Engagements hors bilan À saisir
+Effectif moyen À saisir

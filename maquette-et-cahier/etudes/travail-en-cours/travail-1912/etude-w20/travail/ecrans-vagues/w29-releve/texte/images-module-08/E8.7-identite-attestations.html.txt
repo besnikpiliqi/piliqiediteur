@@ -1,0 +1,94 @@
+Identité de la société
+Annotation de maquette · ne se code pas
+Ajout · E8.7 · La section « Attestations d'assurance » de l'identité de la société : chaque attestation déposée avec sa période, son fichier et sa puce ; « Déposer une attestation » et le lien vers la page complète (N8.10) ; chaque établissement « Chantiers » désigne celles qui le couvrent.
+Correction proposée · « Commerce ou atelier » devient « Entreprise » (inscription-et-verification.md l. 60 à 63) (F14.11b).
+D6 · cahier 4, R79 · attestation d'assurance décennale : la société dépose ses attestations, chaque établissement « Chantiers » désigne celles qui le couvrent ; tout devis et toute facture de travaux soumis à l'assurance décennale joint l'attestation en vigueur ; sans elle, ni émission ni envoi.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Identité de la société
+Identité légale
+Imprimée dans le pied des devis, factures, tickets et avoirs de tous vos établissements.
+SIREN
+005569900
+Type d'activité
+Entreprise
+Choisi à l'inscription, il ne change jamais.
+Raison sociale [CHAMP MOBILE EXPRESS]
+Forme juridique
+SARL
+EURL
+SAS
+SASU
+SA
+SCA
+SE
+SNC
+SCS
+Entrepreneur individuel (micro-entrepreneur compris)
+Autre forme
+Libellé exact de la forme [CHAMP ] Pour une variante (SELARL, SA coopérative...) ou une autre forme : le libellé imprimé sur vos documents.
+Capital social [CHAMP 30000] € Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné.
+[CASE] Capital variable
+Immatriculation [CHAMP RCS Paris] RCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artisan (ex. RM 69), ou la mention de la dispense qui s'applique.
+N° TVA intracommunautaire [CHAMP FR07005569900]
+Siège social
+Adresse [CHAMP 112 rue Oberkampf]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP 75011]
+Ville [CHAMP Paris]
+Assurance professionnelle
+Facultative. Renseignée, elle s'imprime dans le pied des devis, factures, tickets et avoirs de tous vos établissements. La loi impose cette mention, sur chaque devis et chaque facture, aux artisans dont l'activité exige une assurance professionnelle, notamment la garantie décennale des travaux du bâtiment.
+Assureur ou garant [CHAMP ] Obligatoire dès qu'un autre champ de l'assurance est renseigné.
+N° de contrat [CHAMP ]
+Adresse de l'assureur ou du garant [CHAMP ]
+Couverture géographique [CHAMP ]
+Attestations d'assurance
+Attestation
+Période
+Fichier
+État
+Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120
+01/01/2027 au 31/12/2027
+attestation-DEC-2027-48120.pdf
+Finit dans 30 jours
+Assurances Générales de l'Armor · DEC-2027-77013
+01/03/2027 au 29/02/2028
+attestation-DEC-2027-77013.pdf
+En vigueur
+Mutuelle du Bâtiment de l'Ouest · DEC-2028-51209
+01/01/2028 au 31/12/2028
+attestation-DEC-2028-51209.pdf
+À venir
+Déposer une attestation
+Ouvrir la page des attestations
+Enregistrer

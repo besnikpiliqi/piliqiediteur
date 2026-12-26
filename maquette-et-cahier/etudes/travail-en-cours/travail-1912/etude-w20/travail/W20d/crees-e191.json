@@ -1,0 +1,22 @@
+[
+ [
+  "E191",
+  "images-module-11",
+  "N11.12-production-nouveau-fec-confirmation-avec-double",
+  "Fichier des écritures · produire à nouveau le FEC",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "fenêtre",
+  "Confirmation de la production à nouveau du FEC 2027 : code à 6 chiffres, « Annuler » ou « Produire à nouveau le FEC ».",
+  "comptabilite.md l. 76 ; connexion-et-securite.md l. 45 ; demandes-repetees.md l. 20"
+ ],
+ [
+  "E191",
+  "images-module-11",
+  "N11.12-production-nouveau-fec-confirmation-avec-double-apres",
+  "Fichier des écritures · FEC produit à nouveau",
+  "SH S. Haddad Propriétaire · SAS Mobile Express",
+  "après",
+  "Le FEC 2027 produit à nouveau : une troisième ligne dans « Productions de ce FEC », bandeau de réussite.",
+  "comptabilite.md l. 76"
+ ]
+]

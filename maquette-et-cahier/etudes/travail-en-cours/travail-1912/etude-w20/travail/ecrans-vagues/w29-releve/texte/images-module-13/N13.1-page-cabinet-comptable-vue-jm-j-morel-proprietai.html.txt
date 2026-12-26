@@ -1,0 +1,90 @@
+Cabinet comptable · cabinet lié · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Cabinet comptable · cabinet lié : la page « Cabinet comptable » de J. Morel (SAS Atelier Morel), lié au Cabinet Exemple depuis le 11/01/2027 : le cabinet, sa vérification, les établissements et les autorisations qu'il voit (cabinets.md l. 41).
+Ajout · pas de bloc « Ce que demande la tenue de votre comptabilité » : la banque est partagée, rien ne manque (cabinets.md l. 63).
+Ajout · les gestes sont ceux du propriétaire : enregistrer les autorisations, mettre fin au lien, déclarer ou désigner un autre cabinet (cabinets.md l. 55).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Cabinet comptable
+Votre cabinet : Cabinet Exemple
+SIREN 009900119 · Lyon · inscrit à l'Ordre sous le n° 14-0042871
+Vérifiée le 29/12/2026 par l'éditeur, sur l'annuaire de l'Ordre
+Lié depuis le 11/01/2027.
+Ont accès à votre société : Claire D., Paul R., Inès B., Sarah V., Marc L.
+Établissements que voit votre cabinet *
+[CHAMP tous] Tous les établissements, présents et futurs
+[CHAMP selection] Seulement les établissements cochés ci-dessous
+Consulter
+[CASE cochee] Factures : voir toutes celles de l'établissement
+[CASE cochee] Paiements : voir
+[CASE cochee] Avoirs : voir
+[CASE cochee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee] Factures d'achat : voir
+[CASE cochee] Avoirs fournisseur : voir
+[CASE cochee] Charges : voir, ajouter, saisir et valider
+Téléchargement des documents par période
+[CASE] Documents : télécharger les documents par période (ZIP ou CSV)
+Jamais accordé par défaut : vous seul le cochez. Votre cabinet n'y reçoit que les documents que ses autres autorisations lui laissent voir.
+Votre cabinet ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.
+Enregistrer
+Mettre fin au lien
+Déclarer votre expert-comptable
+Votre expert-comptable n'a pas encore d'espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée un compte pour chaque personne que vous nommez, qui choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.
+Déclarer un autre expert-comptable
+Désigner votre cabinet
+Cherchez un cabinet d'expertise comptable vérifié par son SIREN ou par son nom.
+[CHAMP ]
+Votre expert-comptable n'est pas encore sur PILIQI ?
+L'inviter à créer son espace

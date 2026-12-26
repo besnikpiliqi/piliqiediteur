@@ -1,0 +1,75 @@
+Les caisses
+Annotation de maquette · ne se code pas
+Correction proposée · E6.6 · Le pied de la liste d'une journée clôturée compte les lignes que la liste montre (ecrans.md l. 106). Aujourd'hui : « Affichage de 1 à 14 sur 14 résultats » sous les deux caisses du 02/12/2027. Proposé : « Affichage de 1 à 2 sur 2 résultats ».
+Ajout · E6.6 · Une journée clôturée : chaque caisse est fermée automatiquement à la clôture, avec le ticket Z qui la compte ; plus aucun bouton de fermeture.
+Changé · « Affichage de 1 à 14 sur 14 résultats » → « Affichage de 1 à 2 sur 2 résultats » (la journée du 02/12/2027 est choisie) (ecrans.md l. 106 ; option légère du 19/12/2026)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Les caisses
+Fermer ma caisse
+Fermer la caisse d'un vendeur
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+Journée du 02/12/2027 clôturée par Z-MTR-2027-000258 : les caisses sont fermées et ne se rouvrent pas.
+Vendeur
+Depuis
+Jusqu'à
+Fermeture
+Ventes
+TTC vendu
+Encaissé
+Crédit d'avoir
+Reste dû
+H. Perrin
+02/12/2027 à 09:04
+02/12/2027 à 19:48
+Par le vendeur
+11
+1 393,20 €
+CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 €
+0,00 €
+0,00 €
+R. Diallo
+02/12/2027 à 09:53
+02/12/2027 à 19:51
+Par le vendeur
+12
+1 264,51 €
+CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 €
+0,00 €
+0,00 €
+Affichage de 1 à 2 sur 2 résultats

@@ -1,0 +1,45 @@
+{'éléments appariés': 10960, 'changés menu': 423, 'changés contenu': 42, 'changés explicite': 2}
+13 N13.4-comptabilite-tenue-par-le-cabinet-contr #28 Ventes et achats | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:R14.1-journal-encaissements
+13 N13.4-comptabilite-tenue-par-le-cabinet-contr #29 Charges | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:R14.2-charges-collaboratrice
+13 N13.4-comptabilite-tenue-par-le-cabinet-contr #33 TVA | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:N14.4-tva-sur-la-marge-cabinet
+14 R14.2-charges-assistante #29 Paie et DSN | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 18:N18.2-dsn-teletransmise-piliqi-option-question-q18-2 -> 18:R18.2-paie-et-dsn-dsn-a-deposer
+14 R14.2-charges-sans-report-du-credit #26 Synthèse | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:Q16.2-tuiles-et-graphique-de-la-synthese -> 16:R16.1-synthese-tenue-hors-de-piliqi
+14 R14.2-charges-sans-report-du-credit #32 Écritures | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 13:N13.4-comptabilite-sans-signataire -> 16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie
+14 R14.2-charges-sans-report-du-credit #38 Conseil et IS | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 17:N17.2-liasse-preparee -> None
+14 R14.2-charges-sans-signataire #26 Synthèse | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:Q16.2-tuiles-et-graphique-de-la-synthese -> 16:R16.1-synthese-sans-signataire
+14 R14.2-charges-sans-signataire #34 TVA | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 17:R17.1-tva-a-preparer -> 17:R17.1-tva-sans-signataire
+14 R14.2-charges-sans-signataire #35 Contrôles | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 17:N17.1-cloture-etape-3-inventaire-et-extournes -> 17:N17.1-cloture-sans-signataire
+16 F16.17-controles-ecart-du-rapprochement #27 Ventes et achats | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:R14.1-journal-encaissements
+16 F16.17-controles-ecart-du-rapprochement #28 Charges | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:R14.2-charges-collaboratrice
+16 F16.17-controles-ecart-du-rapprochement #29 Banque | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:F16.17-banque-etat-de-rapprochement -> 13:N13.4-comptabilite-tenue-par-le-cabinet-banque
+16 F16.17-controles-ecart-du-rapprochement #32 TVA | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:N14.4-tva-sur-la-marge-cabinet
+17 F17.7-N13.4-comptabilite-tenue-par-le-cabinet #28 Ventes et achats | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:R14.1-journal-encaissements
+17 F17.7-N13.4-comptabilite-tenue-par-le-cabinet #29 Charges | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:R14.2-charges-collaboratrice
+17 F17.7-N13.4-comptabilite-tenue-par-le-cabinet #30 Banque | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 13:N13.4-banque-dossier-apres-validation-propositions-ope -> 13:N13.4-comptabilite-tenue-par-le-cabinet-banque
+17 F17.7-N13.4-comptabilite-tenue-par-le-cabinet #33 TVA | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:N14.4-tva-sur-la-marge-cabinet
+17 F17.7-F16.17-controles-ecart-du-rapprochement #27 Ventes et achats | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:R14.1-journal-encaissements
+17 F17.7-F16.17-controles-ecart-du-rapprochement #28 Charges | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:R14.2-charges-collaboratrice
+17 F17.7-F16.17-controles-ecart-du-rapprochement #29 Banque | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 13:N13.4-banque-dossier-apres-validation-propositions-ope -> 13:N13.4-comptabilite-tenue-par-le-cabinet-banque
+17 F17.7-F16.17-controles-ecart-du-rapprochement #32 TVA | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | affichage -> 14:N14.4-tva-sur-la-marge-cabinet
+17 F17.12-R14.2-charges-collaboratrice #28 Ventes et achats | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 14:R14.1-avant-votre-lien -> 14:R14.1-journal-encaissements
+17 F17.12-R14.2-charges-collaboratrice #30 Banque | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:N16.12-regles-du-dossier-vue-par-ines -> 13:N13.4-comptabilite-tenue-par-le-cabinet-banque
+17 F17.12-R14.2-charges-collaboratrice #32 Comptes | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:N16.3-lettrage-partiel -> 13:N13.4-comptabilite-tenue-par-le-cabinet-comptes
+17 F17.12-R14.2-charges-collaboratrice #33 TVA | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 17:R17.1-tva-collaboratrice-prepare-sans-valider -> 14:N14.4-tva-sur-la-marge-cabinet
+17 N17.12-charge-validee-collaboratrice #28 Ventes et achats | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 14:R14.1-avant-votre-lien -> 14:R14.1-journal-encaissements
+17 N17.12-charge-validee-collaboratrice #30 Banque | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:N16.12-regles-du-dossier-vue-par-ines -> 13:N13.4-comptabilite-tenue-par-le-cabinet-banque
+17 N17.12-charge-validee-collaboratrice #32 Comptes | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:N16.3-lettrage-partiel -> 13:N13.4-comptabilite-tenue-par-le-cabinet-comptes
+17 N17.12-charge-validee-collaboratrice #33 TVA | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 17:R17.1-tva-collaboratrice-prepare-sans-valider -> 14:N14.4-tva-sur-la-marge-cabinet
+17 N17.12-modification-charge-formulaire-edition #28 Ventes et achats | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 14:R14.1-avant-votre-lien -> 14:R14.1-journal-encaissements
+17 N17.12-modification-charge-formulaire-edition #30 Banque | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:N16.12-regles-du-dossier-vue-par-ines -> 13:N13.4-comptabilite-tenue-par-le-cabinet-banque
+17 N17.12-modification-charge-formulaire-edition #32 Comptes | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 16:N16.3-lettrage-partiel -> 13:N13.4-comptabilite-tenue-par-le-cabinet-comptes
+17 N17.12-modification-charge-formulaire-edition #33 TVA | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 17:R17.1-tva-collaboratrice-prepare-sans-valider -> 14:N14.4-tva-sur-la-marge-cabinet
+18 R18.1-onglets-sans-mission-juridique-0633-cla #44 Contrôles | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 17:N17.1-cloture-etape-1-controles-bloquants -> 17:N17.1-cloture-etape-5-revision-sans-objet
+18 R18.1-onglets-sans-mission-juridique-0633-cla #49 Échanges | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 15:R15.1-echanges-cabinet-non-verifie -> 15:R15.1-echanges-sans-echange
+18 R18.1-onglets-lettre-de-mission-sans-juridiqu #27 Charges | Synthèse Fiche Pièces Ventes et achats Charges Banque Écritu | 14:R14.2-charges-collaboratrice -> 14:R14.2-role-sans-acces
+18 R18.1-onglets-lien-termine-paie-0731-claire-d #40 Conseil et IS | Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA C | affichage -> None
+18 R18.1-onglets-lien-termine-paie-0731-claire-d #42 Échanges | Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA C | affichage -> 15:R15.1-echanges-lien-termine
+21 N21.1-cloture-livre-police-etablissement #43 Pièce manquante 0 | Tous 24 Particuliers 24 Professionnels 0 À contrôler 0 Pièce | affichage -> sans_effet
+22 F21b.3-livre-de-police-phrase-du-cabinet #43 Pièce manquante 0 | Tous 24 Particuliers 24 Professionnels 0 À contrôler 0 Pièce | affichage -> sans_effet
+22 N21b.3-cloture-livre-police-etablissement-con #43 Pièce manquante 0 | Tous 24 Particuliers 24 Professionnels 0 À contrôler 0 Pièce | affichage -> sans_effet
+22 N21b.3-cloture-livre-police-etablissement-con #41 Pièce manquante 0 | Tous 24 Particuliers 24 Professionnels 0 À contrôler 0 Pièce | affichage -> sans_effet
+22 N21b.3-apercu-recepisse-declaration-prealable #43 Pièce manquante 0 | Tous 24 Particuliers 24 Professionnels 0 À contrôler 0 Pièce | affichage -> sans_effet

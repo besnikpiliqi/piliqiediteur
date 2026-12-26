@@ -1,0 +1,89 @@
+Envois
+Annotation de maquette · ne se code pas
+Nouveau · N7.2 · La liste des e-mails partis de l'établissement : date et heure, document, nature (« Envoi », « Rappel », « Relance 1 », « Confirmation d'acceptation »), destinataire, état de remise, membre ; « Renvoyer » sur un envoi refusé ou en échec ; « Voir le PDF envoyé ». Aucune mesure d'ouverture : l'état ne vient que des avis du fournisseur d'e-mails.
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+Q7.4 , recommandation appliquée (a) : l'état de remise seulement, aucune mesure d'ouverture du lien.
+Q7.2 , recommandation appliquée (a) : « Rappeler au client », à la main : même lien, une fois par jour au plus, à partir du troisième jour qui suit l'envoi et jusqu'à la fin de la validité.
+Données fixes · Devis de Montreuil dans l'ordre de leurs dates (table donnees-fixes-des-images.md l. 125) : « DEV-MTR-2027-000078 » (SAS Nettoyage Pro Est, créé le 14/10/2027, 223,90 €) → « DEV-MTR-2027-000069 » ; « DEV-MTR-2027-000077 » (Place de marché en ligne, 24/10/2027) → « DEV-MTR-2027-000070 » ; « DEV-MTR-2027-000075 » (Opérateur Mobile Exemple, 07/11/2027) → « DEV-MTR-2027-000072 » ; « DEV-MTR-2027-000076 » (Éco-organisme (bonus réparation), 21/11/2027) → « DEV-MTR-2027-000073 ». Les quatre remplacements se font ensemble ; une liste triée par numéro remet ses lignes dans l'ordre des numéros (documents-de-vente.md l. 27 et l. 33 ; documents-de-vente.md l. 31 ; devis.md l. 27).
+Données fixes · Envoi du 01/12/2027 à 17:48 à SAS Nettoyage Pro Est : « FAC-MTR-2027-000412 » → « FAC-MTR-2027-000408 » (000412 est émise par l'API le 03/12/2027 à 09:07) (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 124).
+Données fixes · Relance du 02/12/2027 à 14:30 à SAS Nettoyage Pro Est (QM75, option a) : « FAC-MTR-2027-000388 Relance 1 [adresse masquée] » → « FAC-MTR-2027-000384 Relance 1 [adresse masquée] » (000388 est la facture d'Éco-organisme (bonus réparation) du 06/10/2027, pas encore échue ; 000384 de SAS Nettoyage Pro Est est échue le 23/10/2027) (documents-de-vente.md l. 27 et l. 33 ; paiements-et-avoirs.md l. 72 ; donnees-fixes-des-images.md l. 124).
+Données fixes · Avoir du 02/12/2027 à SAS Nettoyage Pro Est (59,00 €, sur FAC-MTR-2027-000408) : « AV-MTR-2027-000034 » → « AV-MTR-2027-000038 » sur la page (ligne d'envoi du 02/12/2027 à 11:02) (documents-de-vente.md l. 27 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 131 (QM78, option a) ; donnees-fixes-des-images.md l. 124).
+Changé · pastille « Envoyé », en neutre → en bleu, sa couleur dans tout PILIQI (parti, la réponse du destinataire reste à venir) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Ajout · l'éditeur ne retient pas l'API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d'avant disent de l'API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l'écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d'avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Envois
+Les e-mails partis de l'établissement vers ses clients : devis, factures, avoirs, relances. Montreuil · Croix-de-Chavaux.
+Tous En échec Refusés Relances Période : 30 derniers jours
+Date et heure
+Document
+Destinataire
+État
+03/12/2027 à 10:05 H. Perrin
+DEV-MTR-2027-000072 Rappel
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+03/12/2027 à 09:41 Envoi automatique
+DEV-MTR-2027-000079 Confirmation d'acceptation
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+02/12/2027 à 14:30 H. Perrin
+FAC-MTR-2027-000384 Relance 1
+[adresse masquée]
+Refusé : adresse inconnue Adresse inconnue : corrigez l'adresse sur la fiche du client, puis renvoyez.
+Renvoyer
+Voir le PDF envoyé
+02/12/2027 à 11:02 R. Diallo
+AV-MTR-2027-000038 Envoi
+[adresse masquée]
+En échec Le serveur du destinataire n'a pas répondu après trois essais.
+Renvoyer
+Voir le PDF envoyé
+01/12/2027 à 17:48 R. Diallo
+FAC-MTR-2027-000408 Envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le PDF envoyé
+29/11/2027 à 15:20 R. Diallo
+DEV-MTR-2027-000079 Envoi
+[adresse masquée]
+Envoyé
+Voir le message envoyé

@@ -1,0 +1,119 @@
+Noter une demande : aucune nature cochée
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.2 · Aucune nature cochée : message.
+Ajout · message « Cochez au moins une demande. » (étude 21, messages ; donnees-personnelles.md l. 18).
+D1 · la société répond des données de son activité ; PILIQI suit l'échéance et ne répond jamais à sa place (donnees-personnelles.md l. 17 ; donnees-personnelles.md l. 21).
+Données fixes · personnes, adresses e-mail (.example), canaux, dates et échéances inventés, ancrés au vendredi 03/12/2027 ; SAS Mobile Express et ses trois établissements viennent de la maquette.
+Changé · pastille « Refusée », en neutre → en rouge, sa couleur dans tout PILIQI (refusée : un refus, comme « Refusé ») (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Données personnelles
+SAS Mobile Express
+Noter une demande
+Demandes
+Registre des traitements
+Conservation
+Violations signalées
+Sous-traitants de PILIQI
+Contrat de sous-traitance
+Ouvertes 3 Dont 1 échue
+Prochaine échéance 29/11/2027 Mathieu Lambert · échue depuis 4 jours
+Faites ou refusées 3 Gardées cinq ans après la réponse
+Toutes
+Ouvertes
+Faites
+Refusées
+Personne
+Demande
+Reçue le
+Échéance
+État
+Établissements
+Mathieu Lambert
+Courrier
+Effacement · Opposition
+29/10/2027
+29/11/2027
+Échue depuis 4 jours
+Reçue
+Paris 11e · Oberkampf
+Camille Roux
+E-mail
+Accès · Portabilité
+11/11/2027
+11/12/2027
+Dans 8 jours
+Reçue
+Montreuil · Croix-de-Chavaux
+Julien Faure
+E-mail
+Accès
+04/11/2027
+04/02/2028
+Dans 63 jours
+Prolongée
+Trois établissements
+Nadia Benhamou
+Au comptoir
+Rectification
+08/11/2027
+08/12/2027
+Répondue le 19/11/2027
+Faite
+Montreuil · Croix-de-Chavaux
+Élodie Marchand
+E-mail
+Effacement
+20/10/2027
+20/11/2027
+Répondue le 12/11/2027
+Faite en partie
+Paris 11e · Oberkampf
+Thibault Renard
+E-mail
+Limitation
+02/11/2027
+02/12/2027
+Répondue le 25/11/2027
+Refusée
+Vincennes · Château
+Noter une demande
+Une personne demande ses données : notez-la ici, PILIQI suit l'échéance.
+Nom de la personne
+Léa Fabre
+Adresse e-mail ou postale
+[adresse masquée]
+PILIQI ne demande aucune copie d'une pièce d'identité : en cas de doute, posez vos questions à la personne.
+Ce qu'elle demande
+[CASE] Accès
+[CASE] Rectification
+[CASE] Effacement
+[CASE] Limitation
+[CASE] Opposition
+[CASE] Portabilité
+Cochez au moins une demande.
+Reçue le
+03/12/2027
+Le jour où la société a reçu la demande.
+Par quel canal
+E-mail Courrier Au comptoir Transmise par PILIQI
+Annuler Noter la demande

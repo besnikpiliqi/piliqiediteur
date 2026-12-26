@@ -1,0 +1,1036 @@
+Module 2c · propositions
+Module 2c · propositions à accepter ou refuser
+41 écrans, chacun en clair et en sombre, à 1 280 et à 390 px. Aucun écran accepté n'est modifié, et aucun écran de la maquette unique n'est redessiné : chaque page part de l'écran tel que la maquette le montre aujourd'hui (image « Départ ») et n'y ajoute que ce qui manque, dans un cadre bleu. Marques : Ajout (une fonction, un état ou une mention s'ajoute ; le reste est identique), Correction proposée (quelque chose est faux sur l'image acceptée ; cadre en tirets orange) et Nouvel écran (rien n'existe). Pour chaque point numéroté, répondez Oui ou Non.
+Les 6 questions Postes reconnus (7 bis.1) Vérification du cabinet (7 bis.2) Vérification de la société (7 bis.3)
+Les 6 questions et leur choix par défaut (a)
+Q12 · Retirer un poste : que deviennent les sessions ouvertes sur lui ?
+Choix par défaut a, dessiné : Le retrait ferme, dans la même transaction, toutes les sessions ouvertes depuis ce poste, quel que soit le compte, sauf celle de qui retire.
+PR4-retirer PR4-retirer-ce-navigateur PR4-retirer-deja-retire
+Q13 · Reconnaître et retirer un poste dans un établissement en lecture seule
+Choix par défaut a, dessiné : « Retirer » est toujours permis ; « Reconnaître ce navigateur » est permis tant que l'équipe se gère (suspension, fermeture temporaire, résiliation), refusé dans un établissement cédé ou fermé pour cessation.
+PR5-lecture-seule-cede PR5-lecture-seule-suspendu
+Q14 · Un administrateur et les postes reconnus
+Choix par défaut a, dessiné : L'administrateur autorisé à nommer et retirer les responsables reconnaît et retire les postes des établissements de sa portée ; le compte d'un administrateur dont le mot de passe est encore son identifiant s'ouvre sur tout poste d'un établissement de sa portée.
+PR1-postes-reconnus-administrateur
+Q15 · Le premier mot de passe égal à l'identifiant, face à la CNIL
+Choix par défaut a, dessiné : L'identifiant reste le premier mot de passe, sur un poste reconnu seulement, mais il ne sert qu'une fois, pour tout compte ; la carte A7 ne compte que les comptes jamais connectés.
+PR1-postes-reconnus-proprietaire PR1-postes-reconnus-responsable PR1-postes-reconnus-vide
+Q16 · Revérifier un cabinet déjà vérifié
+Choix par défaut a, dessiné : Une fois par an, l'éditeur revérifie l'inscription de chaque cabinet (D9) et PILIQI relit son code d'activité et son état au répertoire Sirene ; la carte montre « Relu le … » et « Revérifiée le … ».
+VC2-verification-cabinet-verifiee
+Q17 · Les gestes de la vérification : au propriétaire seul ?
+Choix par défaut a, dessiné : La page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes sont au propriétaire seul : saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription à l'Ordre.
+VC3-courrier-attente VC3-courrier-epuise VC4-declarer VC4-ordre-a-declarer VC4-ordre-en-attente VC4-ordre-introuvable VC7-membre-a-declarer VC7-membre-verifiee VS1-verification-administrateur-attente VS1-verification-administrateur-courrier-epuise VS1-verification-administrateur-expire-bientot VS1-verification-administrateur-piece-deposee VS1-verification-administrateur-valide
+Postes reconnus (7 bis.1)
+Postes reconnus · l'administrateur
+Ajout Q14 · choix a
+La page « Postes reconnus » s'ouvre à l'administrateur autorisé à « nommer et retirer les responsables » ; l'écran est celui du responsable, avec les ajouts A6 et A8.
+Départ · maquette unique · 1280 px
+Proposé · PR1-postes-reconnus-administrateur · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+Q14 , choix par défaut a : l'administrateur autorisé à « nommer et retirer les responsables » reconnaît et retire les postes des établissements de sa portée, et la page s'ouvre à lui.
+Point 1 de PR1-postes-reconnus-administrateur
+[CHAMP oui] Oui
+[CHAMP non] Non
+A6 · une bulle « i » à la suite du sous-titre, qui dit ce que fait un poste et qui le reconnaît ou le retire. Le texte de la bulle ajoute les administrateurs autorisés.
+Point 2 de PR1-postes-reconnus-administrateur
+[CHAMP oui] Oui
+[CHAMP non] Non
+A8 · pastille d'état « Actif », « Retiré » ou « Retiré d'office » ( R38 ) ; colonne « Dernière connexion » ; la colonne « Retiré » dit « Le JJ/MM/AAAA par ». Postes actifs d'abord, puis retirés, chacun du plus récent au plus ancien.
+Point 3 de PR1-postes-reconnus-administrateur
+[CHAMP oui] Oui
+[CHAMP non] Non
+A7 · la carte ne compte, pour un administrateur, que les responsables jamais connectés : il n'y en a aucun ici, la carte ne s'affiche pas.
+Point 4 de PR1-postes-reconnus-administrateur
+[CHAMP oui] Oui
+[CHAMP non] Non
+Postes reconnus · la bulle « i » ouverte
+Ajout
+La bulle « i » du sous-titre, ouverte : ses trois phrases ; le reste de l'écran est celui de PR1.
+Départ · maquette unique · 1280 px
+Proposé · PR1-postes-reconnus-bulle · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A6 · une bulle « i » à la suite du sous-titre, qui dit ce que fait un poste et qui le reconnaît ou le retire.
+Point 1 de PR1-postes-reconnus-bulle
+[CHAMP oui] Oui
+[CHAMP non] Non
+Postes reconnus · le propriétaire
+Ajout Q15 · choix a
+La bulle « i », la carte des comptes qui attendent un poste, la pastille d'état et les colonnes « Dernière connexion » et « Retiré » s'ajoutent à l'écran accepté (024 et 062) ; le reste de l'écran est inchangé. À 390 px, les lignes s'affichent en cartes (F2, page PR2).
+Départ · maquette unique · 1280 px
+Proposé · PR1-postes-reconnus-proprietaire · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A6 · une bulle « i » à la suite du sous-titre, qui dit ce que fait un poste et qui le reconnaît ou le retire.
+Point 1 de PR1-postes-reconnus-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+A7 · la carte « comptes qui attendent un poste », avec le lien « Voir l'équipe » : 3 pour le propriétaire (responsables, vendeurs et observateurs de l'établissement).
+Point 2 de PR1-postes-reconnus-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+A8 · pastille d'état « Actif », « Retiré » ou « Retiré d'office » ( R38 ) ; colonne « Dernière connexion » ; la colonne « Retiré » dit « Le JJ/MM/AAAA par ». Postes actifs d'abord, puis retirés, chacun du plus récent au plus ancien.
+Point 3 de PR1-postes-reconnus-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q15 , choix par défaut a : l'identifiant ne sert qu'une fois ; A7 ne compte que les comptes jamais connectés.
+Point 4 de PR1-postes-reconnus-proprietaire
+[CHAMP oui] Oui
+[CHAMP non] Non
+Postes reconnus · le responsable
+Ajout Q15 · choix a
+Les mêmes ajouts que pour le propriétaire, vus par M. Joseph, responsable de l'établissement.
+Départ · maquette unique · 1280 px
+Proposé · PR1-postes-reconnus-responsable · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A6 · une bulle « i » à la suite du sous-titre, qui dit ce que fait un poste et qui le reconnaît ou le retire.
+Point 1 de PR1-postes-reconnus-responsable
+[CHAMP oui] Oui
+[CHAMP non] Non
+A7 · la carte « comptes qui attendent un poste », avec le lien « Voir l'équipe » : 2 pour un responsable (seulement les vendeurs et les observateurs).
+Point 2 de PR1-postes-reconnus-responsable
+[CHAMP oui] Oui
+[CHAMP non] Non
+A8 · pastille d'état « Actif », « Retiré » ou « Retiré d'office » ( R38 ) ; colonne « Dernière connexion » ; la colonne « Retiré » dit « Le JJ/MM/AAAA par ». Postes actifs d'abord, puis retirés, chacun du plus récent au plus ancien.
+Point 3 de PR1-postes-reconnus-responsable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q15 , choix par défaut a : l'identifiant ne sert qu'une fois ; A7 ne compte que les comptes jamais connectés.
+Point 4 de PR1-postes-reconnus-responsable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Postes reconnus · aucun poste
+Ajout Q15 · choix a
+L'état vide dit que les comptes qui attendent un poste ne peuvent pas se connecter ; la carte A7 reste au-dessus.
+Départ · maquette unique · 1280 px
+Proposé · PR1-postes-reconnus-vide · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A7 · la carte « comptes qui attendent un poste », avec le lien « Voir l'équipe » : 2 pour un responsable. Quand aucun poste n'est actif, l'état vide devient « Aucun poste reconnu : ces comptes ne peuvent pas se connecter. ».
+Point 1 de PR1-postes-reconnus-vide
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q15 , choix par défaut a : l'identifiant ne sert qu'une fois ; A7 ne compte que les comptes jamais connectés.
+Point 2 de PR1-postes-reconnus-vide
+[CHAMP oui] Oui
+[CHAMP non] Non
+Postes reconnus · cartes sur téléphone (v2)
+Correction proposée
+L'image acceptée à 390 px montre un tableau coupé qui défile de côté ; une carte par poste la remplace, comme la liste des factures du même panneau. À 1 280 px, l'écran est identique à l'image acceptée.
+Départ · maquette unique · 1280 px
+Image acceptée · 062 · Postes reconnus, Lyon · Les Halles
+Proposé · PR2-postes-reconnus-telephone-v2 · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Image acceptée · 062 · Postes reconnus, Lyon · Les Halles, téléphone
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+F2 · contraire à ecrans.md (« Sur un téléphone, les listes de l'établissement s'affichent en cartes ») : en tête, le nom et ses pastilles ; dessous, « Reconnu par », « Le » et « Retiré », le libellé à gauche, la valeur à droite ; au pied (ici à droite du nom), « Retirer ». Les colonnes sont celles de l'écran accepté ; A8 en ajoute deux (page PR1).
+Point 1 de PR2-postes-reconnus-telephone-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+F1 · les images acceptées 024 et 062 disent « magasin » (sous-titre, menu « Charges du magasin » et « Équipe du magasin », rôle) : le code de la maquette dit déjà « établissement » et cette page le montre ; il suffit de refaire les captures de modeles/ecrans/ , sans rien redessiner.
+Point 2 de PR2-postes-reconnus-telephone-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+F3 · un seul jeu de données pour la démonstration, celui de 062 (Lyon · Les Halles) ; un seul mot pour la pastille, « Ce navigateur », car le témoin est propre au navigateur (les images du module 2 disent « Ce poste » : à aligner, voir LISEZMOI) ; « Ancienne tablette » : les textes diront « ordinateur ou tablette de l'établissement ».
+Point 3 de PR2-postes-reconnus-telephone-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Reconnaître ce navigateur
+Ajout
+La fenêtre garde son titre, son champ et ses boutons ; une alerte d'avertissement et une bulle « i » s'ajoutent sous le champ.
+Départ · maquette unique · 1280 px
+Proposé · PR3-reconnaitre · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A5 · sous le champ « Nom du poste », une alerte d'avertissement d'une ligne et une bulle « i » ; le titre, le champ et les boutons ne changent pas.
+Point 1 de PR3-reconnaitre
+[CHAMP oui] Oui
+[CHAMP non] Non
+R38 · le témoin postes_reconnus dure 13 mois après la dernière connexion (la bulle le dit).
+Point 2 de PR3-reconnaitre
+[CHAMP oui] Oui
+[CHAMP non] Non
+Reconnaître ce navigateur · bulle ouverte
+Ajout
+La bulle « i » de la fenêtre, ouverte : ses deux paragraphes.
+Départ · maquette unique · 1280 px
+Proposé · PR3-reconnaitre-bulle · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A5 · sous le champ « Nom du poste », une alerte d'avertissement d'une ligne et une bulle « i » ; le titre, le champ et les boutons ne changent pas.
+Point 1 de PR3-reconnaitre-bulle
+[CHAMP oui] Oui
+[CHAMP non] Non
+R38 · durée du témoin : 13 mois, renouvelés à chaque connexion réussie depuis ce poste.
+Point 2 de PR3-reconnaitre-bulle
+[CHAMP oui] Oui
+[CHAMP non] Non
+Reconnaître ce navigateur · nom déjà pris
+Ajout
+Nouveau refus : deux postes actifs du même nom ne se distingueraient pas dans la fenêtre « Retirer ».
+Départ · maquette unique · 1280 px
+Proposé · PR3-reconnaitre-refus-deja-pris · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A5 · sous le champ « Nom du poste », une alerte d'avertissement d'une ligne et une bulle « i » ; le titre, le champ et les boutons ne changent pas.
+Point 1 de PR3-reconnaitre-refus-deja-pris
+[CHAMP oui] Oui
+[CHAMP non] Non
+A5 · refus « Un poste de l'établissement porte déjà ce nom : choisissez-en un autre. ». L'unicité ne vaut que parmi les postes actifs de l'établissement.
+Point 2 de PR3-reconnaitre-refus-deja-pris
+[CHAMP oui] Oui
+[CHAMP non] Non
+Reconnaître ce navigateur · nom trop long
+Ajout
+Le refus s'affiche sous le champ, en alerte claire ; la fenêtre reste ouverte.
+Départ · maquette unique · 1280 px
+Proposé · PR3-reconnaitre-refus-long · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A5 · sous le champ « Nom du poste », une alerte d'avertissement d'une ligne et une bulle « i » ; le titre, le champ et les boutons ne changent pas.
+Point 1 de PR3-reconnaitre-refus-long
+[CHAMP oui] Oui
+[CHAMP non] Non
+A5 · refus « Le nom du poste tient en 60 caractères au plus. » (le nom saisi ici en compte 61).
+Point 2 de PR3-reconnaitre-refus-long
+[CHAMP oui] Oui
+[CHAMP non] Non
+Reconnaître ce navigateur · nom manquant
+Ajout
+Le refus s'affiche sous le champ, en alerte claire ; la fenêtre reste ouverte.
+Départ · maquette unique · 1280 px
+Proposé · PR3-reconnaitre-refus-vide · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A5 · sous le champ « Nom du poste », une alerte d'avertissement d'une ligne et une bulle « i » ; le titre, le champ et les boutons ne changent pas.
+Point 1 de PR3-reconnaitre-refus-vide
+[CHAMP oui] Oui
+[CHAMP non] Non
+A5 · refus « Saisissez le nom du poste. ».
+Point 2 de PR3-reconnaitre-refus-vide
+[CHAMP oui] Oui
+[CHAMP non] Non
+Retirer un poste
+Ajout Q12 · choix a
+Le titre nomme le poste et une ligne dit ce que deviennent les sessions ; le texte d'origine et les boutons restent.
+Départ · maquette unique · 1280 px
+Proposé · PR4-retirer · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A9 · le titre nomme le poste ; le texte d'origine et les boutons « Confirmer » et « Annuler » restent.
+Point 1 de PR4-retirer
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q12 , choix par défaut a : le retrait ferme, dans la même transaction, toutes les sessions ouvertes depuis ce poste, sauf celle de qui retire.
+Point 2 de PR4-retirer
+[CHAMP oui] Oui
+[CHAMP non] Non
+Retirer un poste · ce navigateur
+Ajout Q12 · choix a
+Quand le poste est ce navigateur, une ligne s'ajoute.
+Départ · maquette unique · 1280 px
+Proposé · PR4-retirer-ce-navigateur · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A9 · le titre nomme le poste ; le texte d'origine et les boutons « Confirmer » et « Annuler » restent.
+Point 1 de PR4-retirer-ce-navigateur
+[CHAMP oui] Oui
+[CHAMP non] Non
+A9 · « C'est ce navigateur : un compte dont le mot de passe est encore son identifiant ne pourra plus s'y connecter. »
+Point 2 de PR4-retirer-ce-navigateur
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q12 , choix par défaut a : le retrait ferme, dans la même transaction, toutes les sessions ouvertes depuis ce poste, sauf celle de qui retire.
+Point 3 de PR4-retirer-ce-navigateur
+[CHAMP oui] Oui
+[CHAMP non] Non
+Retirer un poste · déjà retiré
+Ajout Q12 · choix a
+Le poste a été retiré dans un autre onglet : refus en alerte claire, rien n'est écrit.
+Départ · maquette unique · 1280 px
+Proposé · PR4-retirer-deja-retire · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A9 · le titre nomme le poste ; le texte d'origine et les boutons « Confirmer » et « Annuler » restent.
+Point 1 de PR4-retirer-deja-retire
+[CHAMP oui] Oui
+[CHAMP non] Non
+A9 · refus « Ce poste est déjà retiré. », sans rien écrire. (Un poste qui n'est pas de l'établissement donne « Page introuvable. » : écran existant, non redessiné.)
+Point 2 de PR4-retirer-deja-retire
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q12 , choix par défaut a : le retrait ferme, dans la même transaction, toutes les sessions ouvertes depuis ce poste, sauf celle de qui retire.
+Point 3 de PR4-retirer-deja-retire
+[CHAMP oui] Oui
+[CHAMP non] Non
+Postes reconnus · établissement cédé
+Ajout Q13 · choix a
+« Reconnaître ce navigateur » ne se montre plus ; « Retirer » reste. Un geste forcé est refusé en alerte claire.
+Départ · maquette unique · 1280 px
+Proposé · PR5-lecture-seule-cede · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+Q13 , choix par défaut a : « Retirer » reste toujours permis ; « Reconnaître ce navigateur » ne se montre que là où l'équipe de l'établissement se gère encore (suspension, fermeture temporaire, résiliation), jamais dans un établissement cédé ou fermé pour cessation.
+Point 1 de PR5-lecture-seule-cede
+[CHAMP oui] Oui
+[CHAMP non] Non
+A10 · refus « Cet établissement est cédé : aucun poste ne s'y reconnaît plus. »
+Point 2 de PR5-lecture-seule-cede
+[CHAMP oui] Oui
+[CHAMP non] Non
+Postes reconnus · établissement suspendu
+Ajout Q13 · choix a
+L'équipe de l'établissement se gère encore : « Retirer » et « Reconnaître ce navigateur » restent.
+Départ · maquette unique · 1280 px
+Proposé · PR5-lecture-seule-suspendu · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+Q13 , choix par défaut a : « Retirer » reste toujours permis ; « Reconnaître ce navigateur » ne se montre que là où l'équipe de l'établissement se gère encore (suspension, fermeture temporaire, résiliation), jamais dans un établissement cédé ou fermé pour cessation.
+Point 1 de PR5-lecture-seule-suspendu
+[CHAMP oui] Oui
+[CHAMP non] Non
+A10 · le bandeau de lecture seule est celui du panneau ; le texte « suspendu » est écrit sur le modèle de « cédé » et « fermé » (voir LISEZMOI).
+Point 2 de PR5-lecture-seule-suspendu
+[CHAMP oui] Oui
+[CHAMP non] Non
+Postes reconnus · établissement d'un cabinet
+Nouvel écran
+L'écran « Postes reconnus » d'un établissement du cabinet, ouvert seulement à son propriétaire : le sous-titre change, la carte A7 ne s'affiche jamais. L'écran est celui de l'établissement (image PR1), avec ces deux seuls changements.
+PR6-postes-reconnus-etablissement-cabinet · 1280 px
+390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A13 · sources : comptes-et-equipe.md (un membre du cabinet n'ouvre jamais son compte avec son identifiant, même sur un poste reconnu d'un établissement du cabinet ; un cabinet n'a pas de compte de membre). Le sous-titre devient « Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés. » ; la carte A7 ne s'affiche jamais.
+Point 1 de PR6-postes-reconnus-etablissement-cabinet
+[CHAMP oui] Oui
+[CHAMP non] Non
+Aucun responsable dans un établissement de cabinet : seule Claire D., propriétaire du cabinet, ouvre la page. La bulle « i » (A6) n'est pas dessinée : ni l'étude ni les règles n'en écrivent le texte pour un cabinet. Le menu est celui d'un établissement ; l'étude ne dit pas ce que le menu d'un établissement de cabinet garde.
+Point 2 de PR6-postes-reconnus-etablissement-cabinet
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet (7 bis.2)
+Vérification du cabinet (v2)
+Correction proposée
+Cinq textes de l'image acceptée 211 sont faux ou contredisent une règle ; l'écran est refait à l'identique, avec ces seuls textes changés (cadre en tirets).
+Départ · maquette unique · 1280 px
+Image acceptée · 211 · Vérification du cabinet
+Proposé · VC1-verification-cabinet-v2 · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+F4 · « Contrôlé le 15/12/2026 » suivait la validation du 14/12/2026 ; cabinets.md dit « contrôlé avant tout courrier » : le contrôle est daté du jour de l'inscription, le 07/12/2026.
+Point 1 de VC1-verification-cabinet-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+F6 · l'image 211 portait un SIREN qui ne passe pas la clé de Luhn. 009 900 119 la passe (calcul fait) : c'est le SIREN du code de la maquette, écrit ici par groupes de trois chiffres, comme V3.
+Point 2 de VC1-verification-cabinet-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+F7 · « NAFRev2 » est le nom technique du répertoire ; les règles disent « NAF rév. 2 » (et « NAF 2025 »).
+Point 3 de VC1-verification-cabinet-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+F8 · le menu « Collaborateurs » devient « Membres du cabinet » : le mot « collaborateur comptable » est un rôle du dossier. À décider avec l'étude de la partie 13.
+Point 4 de VC1-verification-cabinet-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+F9 · « Vérifiée … par l'annuaire de l'Ordre » laisse croire à un contrôle automatique qui n'existe pas : « par l'éditeur, sur l'annuaire de l'Ordre » ( R39 ).
+Point 5 de VC1-verification-cabinet-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+F5 · la phrase « invitera et liera … » reste ici ; elle est corrigée par A15 (page VC2).
+Point 6 de VC1-verification-cabinet-v2
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · 69.20Y et attestation
+Ajout
+Même écran que VC2 avec un code 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) et une inscription vérifiée sur l'attestation du conseil régional.
+Départ · maquette unique · 1280 px
+Proposé · VC2-verification-cabinet-69-20Y-attestation · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A16 · la carte « Code d'activité » garde ses deux lignes et dit l'état réel ; sa pastille d'état s'ajoute. « 69.20Y (NAF 2025) ».
+Point 1 de VC2-verification-cabinet-69-20Y-attestation
+[CHAMP oui] Oui
+[CHAMP non] Non
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute. « Vérifiée le … par l'éditeur, sur l'attestation du conseil régional » ( R39 ).
+Point 2 de VC2-verification-cabinet-69-20Y-attestation
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 3 de VC2-verification-cabinet-69-20Y-attestation
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · vérifié
+Ajout Q16 · choix a
+La seconde phrase de la première carte devient quatre lignes cochées une à une ; les deux autres cartes gardent leurs deux lignes et reçoivent leur pastille d'état. Les corrections de textes sont sur VC1.
+Départ · maquette unique · 1280 px
+Proposé · VC2-verification-cabinet-verifiee · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 1 de VC2-verification-cabinet-verifiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+A16 · la carte « Code d'activité » garde ses deux lignes et dit l'état réel ; sa pastille d'état s'ajoute. Contrôlé : « Code lu au répertoire Sirene : 69.20Z (NAF rév. 2). Contrôlé le … ».
+Point 2 de VC2-verification-cabinet-verifiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute. Vérifiée : « Vérifiée le … par l'éditeur, sur l'annuaire de l'Ordre » ( R39 ), voie réelle (corrige F9).
+Point 3 de VC2-verification-cabinet-verifiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q16 , choix par défaut a : une fois par an, l'éditeur revérifie l'inscription ( R39 ) et PILIQI relit le code d'activité ; la carte montre « Relu le … » et « Revérifiée le … ».
+Point 4 de VC2-verification-cabinet-verifiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Dans la maquette, Claire D. est le propriétaire du cabinet ( PROPRIETAIRE_CAB ) : c'est son écran que montre l'image 211.
+Point 5 de VC2-verification-cabinet-verifiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · courrier en attente
+Ajout Q17 · choix a
+Avant la validation, la carte « Où en est votre cabinet » reprend V2 : chronologie du courrier, saisie du code, destinataire, nouveau courrier et dépôt de pièces.
+Départ · maquette unique · 1280 px
+Proposé · VC3-courrier-attente · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A14 · avant la validation, la première carte reprend, telles quelles, les parties de V2 à V8 (chronologie du courrier, « Saisir le code », destinataire, « Demander un nouveau courrier », « Déposer des pièces ») ; ce sont les composants de V2, écrits dans l'aspect de l'écran. Les deux autres cartes restent dessous.
+Point 1 de VC3-courrier-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC3-courrier-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+A16 · le code d'activité est déjà contrôlé : il l'est avant tout courrier.
+Point 3 de VC3-courrier-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+Point 4 de VC3-courrier-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le choix de style est dit dans le LISEZMOI : les composants de V2 sont repris dans l'aspect de l'écran du cabinet (cartes « fi-sec »), non dans celui des cartes du module 2.
+Point 5 de VC3-courrier-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · courrier épuisé
+Ajout Q17 · choix a
+Le seul nouveau courrier permis est parti (état de V6) : « Demander un nouveau courrier » dit « Déjà demandé », le dépôt de pièces est possible.
+Départ · maquette unique · 1280 px
+Proposé · VC3-courrier-epuise · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A14 · avant la validation, la première carte reprend, telles quelles, les parties de V2 à V8 (chronologie du courrier, « Saisir le code », destinataire, « Demander un nouveau courrier », « Déposer des pièces ») ; ce sont les composants de V2, écrits dans l'aspect de l'écran. Les deux autres cartes restent dessous.
+Point 1 de VC3-courrier-epuise
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC3-courrier-epuise
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+Point 3 de VC3-courrier-epuise
+[CHAMP oui] Oui
+[CHAMP non] Non
+Déclarer l'inscription à l'Ordre
+Nouvel écran Q17 · choix a
+Fenêtre nouvelle, ouverte depuis « Déclarer l'inscription » : n° d'inscription, conseil régional de l'Ordre et, facultative, l'attestation d'inscription.
+VC4-declarer · 1280 px
+390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A17 · « N° d'inscription », « Conseil régional » (la liste des conseils régionaux de l'Ordre) et l'attestation d'inscription, facultative, dans les formats de V7 (PDF, JPG, PNG, HEIC ; 10 Mo au plus).
+Point 1 de VC4-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+Point 2 de VC4-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+R39 · la demande arrive dans la file de l'éditeur, qui la vérifie sur l'annuaire ou sur l'attestation.
+Point 3 de VC4-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · inscription à déclarer
+Ajout Q17 · choix a
+La carte « Inscription au tableau de l'Ordre » propose « Déclarer l'inscription » au propriétaire du cabinet.
+Départ · maquette unique · 1280 px
+Proposé · VC4-ordre-a-declarer · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute. État « À déclarer » : le bouton « Déclarer l'inscription », au propriétaire seul.
+Point 1 de VC4-ordre-a-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC4-ordre-a-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+Point 3 de VC4-ordre-a-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · SIREN corrigé
+Ajout
+Une correction du SIREN par la procédure de l'éditeur remet à faire le contrôle du code d'activité et la vérification à l'Ordre.
+Départ · maquette unique · 1280 px
+Proposé · VC4-ordre-a-reverifier · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A16 · la carte « Code d'activité » garde ses deux lignes et dit l'état réel ; sa pastille d'état s'ajoute. État « À faire » : « Votre SIREN a été corrigé : le code d'activité est à contrôler de nouveau. »
+Point 1 de VC4-ordre-a-reverifier
+[CHAMP oui] Oui
+[CHAMP non] Non
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute. État « À vérifier de nouveau » : « Votre SIREN a été corrigé. »
+Point 2 de VC4-ordre-a-reverifier
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 3 de VC4-ordre-a-reverifier
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · inscription en attente de l'éditeur
+Ajout Q17 · choix a
+L'inscription est déclarée ; « Modifier » reste tant que l'éditeur n'a pas décidé.
+Départ · maquette unique · 1280 px
+Proposé · VC4-ordre-en-attente · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute. État « En attente de l'éditeur » : « Déclarée le … par … », et « Modifier ».
+Point 1 de VC4-ordre-en-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC4-ordre-en-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+Point 3 de VC4-ordre-en-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · inscription introuvable
+Ajout Q17 · choix a
+L'éditeur n'a pas trouvé l'inscription : son motif s'affiche, avec « Corriger » et « Déposer l'attestation ».
+Départ · maquette unique · 1280 px
+Proposé · VC4-ordre-introuvable · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute. État « Introuvable » : le motif de l'éditeur, puis « Corriger » et « Déposer l'attestation ». Le motif écrit ici est un exemple (voir LISEZMOI).
+Point 1 de VC4-ordre-introuvable
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC4-ordre-introuvable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+Point 3 de VC4-ordre-introuvable
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · inscription radiée
+Ajout
+La radiation de l'Ordre, constatée par l'éditeur, met fin aux liens du cabinet avec ses clients.
+Départ · maquette unique · 1280 px
+Proposé · VC4-ordre-radiee · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute. État « Radiée » (rouge) : « Radiation constatée le … : vos liens avec vos clients ont pris fin. »
+Point 1 de VC4-ordre-radiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC4-ordre-radiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · code d'activité en attente
+Ajout
+Le répertoire Sirene ne donne pas de code utilisable : l'éditeur le contrôle, et aucun courrier ne part avant.
+Départ · maquette unique · 1280 px
+Proposé · VC5-code-en-attente · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A16 · la carte « Code d'activité » garde ses deux lignes et dit l'état réel ; sa pastille d'état s'ajoute. « Le répertoire ne donne pas de code utilisable : l'éditeur le contrôle. » ( cabinets.md : un code absent ou d'une autre nomenclature est contrôlé par l'éditeur.)
+Point 1 de VC5-code-en-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC5-code-en-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+La phrase d'introduction de la première carte est écrite pour cet état (voir LISEZMOI).
+Point 3 de VC5-code-en-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · résilié
+Ajout
+La ligne « Cabinet actif » passe en rouge et dit ce que cela change.
+Départ · maquette unique · 1280 px
+Proposé · VC6-cabinet-resilie · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A18 · « Résilié le 02/12/2027 » avec : « Vos liens restent, sans aucun accès. ». La ligne qui dit ce que le cabinet peut faire est retirée : un cabinet sans accès ne travaille plus (voir LISEZMOI).
+Point 1 de VC6-cabinet-resilie
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC6-cabinet-resilie
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · révoqué
+Ajout
+La ligne « Cabinet actif » passe en rouge et dit ce que cela change.
+Départ · maquette unique · 1280 px
+Proposé · VC6-cabinet-revoque · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A18 · « Révoqué le 02/12/2027 » avec : « Vos liens ont pris fin. ». La ligne qui dit ce que le cabinet peut faire est retirée : un cabinet sans accès ne travaille plus (voir LISEZMOI).
+Point 1 de VC6-cabinet-revoque
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC6-cabinet-revoque
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · suspendu
+Ajout
+La ligne « Cabinet actif » passe en rouge et dit ce que cela change.
+Départ · maquette unique · 1280 px
+Proposé · VC6-cabinet-suspendu · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A18 · « Suspendu le 02/12/2027 » avec : « Vos liens restent, sans aucun accès. ». La ligne qui dit ce que le cabinet peut faire est retirée : un cabinet sans accès ne travaille plus (voir LISEZMOI).
+Point 1 de VC6-cabinet-suspendu
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 2 de VC6-cabinet-suspendu
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · membre, inscription à déclarer
+Ajout Q17 · choix a
+Dans l'état « À déclarer », le membre du cabinet ne voit pas « Déclarer l'inscription ».
+Départ · maquette unique · 1280 px
+Proposé · VC7-membre-a-declarer · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A19 · aucun geste ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »
+Point 1 de VC7-membre-a-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+Point 2 de VC7-membre-a-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute.
+Point 3 de VC7-membre-a-declarer
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification du cabinet · membre du cabinet
+Ajout Q17 · choix a
+Un membre du cabinet (Paul R., chef de mission) lit les trois cartes ; une ligne grise dit que le propriétaire mène la vérification.
+Départ · maquette unique · 1280 px
+Proposé · VC7-membre-verifiee · 1280 px
+Voir à 390 px
+Départ · maquette unique · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A19 · aucun geste (ni « Saisir le code », ni « Déclarer l'inscription », ni pièces) ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »
+Point 1 de VC7-membre-verifiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+Point 2 de VC7-membre-verifiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+A15 · la seconde phrase de la première carte devient quatre lignes, chacune avec sa pastille « Fait » (vert), « En attente » (orange), « À faire » (gris) ou « Refusé » (rouge), puis une ligne qui dit ce que le cabinet peut faire. Cet ajout corrige F5.
+Point 3 de VC7-membre-verifiee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société (7 bis.3)
+Vérification de la société · administrateur · en attente du code
+Ajout Q17 · choix a
+La page V2 du module 2, vue par un administrateur de la société (« en attente du code ») : la chronologie et l'état restent ; les gestes disparaissent ; une ligne grise le dit.
+Départ · page V2 du module 2 · 1280 px
+Proposé · VS1-verification-administrateur-attente · 1280 px
+Voir à 390 px
+Départ · page V2 du module 2 · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A20 · « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent ; la chronologie et les états restent. Une ligne grise s'ajoute (cadre bleu). L'en-tête montre un compte administrateur de la même société.
+Point 1 de VS1-verification-administrateur-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces) restent au propriétaire seul.
+Point 2 de VS1-verification-administrateur-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le bouton « Revérifier auprès de l'INSEE » de V2 reste : ni A20 ni Q17 ne le citent parmi les gestes du propriétaire (voir LISEZMOI).
+Point 3 de VS1-verification-administrateur-attente
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société · administrateur · dernier courrier envoyé
+Ajout Q17 · choix a
+La page V6 du module 2, vue par un administrateur de la société (« dernier courrier envoyé ») : la chronologie et l'état restent ; les gestes disparaissent ; une ligne grise le dit.
+Départ · page V6 du module 2 · 1280 px
+Proposé · VS1-verification-administrateur-courrier-epuise · 1280 px
+Voir à 390 px
+Départ · page V6 du module 2 · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A20 · « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent ; la chronologie et les états restent. Une ligne grise s'ajoute (cadre bleu). L'en-tête montre un compte administrateur de la même société.
+Point 1 de VS1-verification-administrateur-courrier-epuise
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces) restent au propriétaire seul.
+Point 2 de VS1-verification-administrateur-courrier-epuise
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société · administrateur · code qui expire bientôt
+Ajout Q17 · choix a
+La page V4 du module 2, vue par un administrateur de la société (« code qui expire bientôt ») : la chronologie et l'état restent ; les gestes disparaissent ; une ligne grise le dit.
+Départ · page V4 du module 2 · 1280 px
+Proposé · VS1-verification-administrateur-expire-bientot · 1280 px
+Voir à 390 px
+Départ · page V4 du module 2 · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A20 · « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent ; la chronologie et les états restent. Une ligne grise s'ajoute (cadre bleu). L'en-tête montre un compte administrateur de la même société.
+Point 1 de VS1-verification-administrateur-expire-bientot
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces) restent au propriétaire seul.
+Point 2 de VS1-verification-administrateur-expire-bientot
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société · administrateur · pièces déposées
+Ajout Q17 · choix a
+La page V8 du module 2, vue par un administrateur de la société (« pièces déposées ») : la chronologie et l'état restent ; les gestes disparaissent ; une ligne grise le dit.
+Départ · page V8 du module 2 · 1280 px
+Proposé · VS1-verification-administrateur-piece-deposee · 1280 px
+Voir à 390 px
+Départ · page V8 du module 2 · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A20 · « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent ; la chronologie et les états restent. Une ligne grise s'ajoute (cadre bleu). L'en-tête montre un compte administrateur de la même société.
+Point 1 de VS1-verification-administrateur-piece-deposee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces) restent au propriétaire seul.
+Point 2 de VS1-verification-administrateur-piece-deposee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Le bandeau vert « Pièce déposée : l'éditeur est prévenu. » de V8 est le message qui suit le geste du propriétaire : il n'est pas montré à l'administrateur.
+Point 3 de VS1-verification-administrateur-piece-deposee
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société · administrateur · validée
+Ajout Q17 · choix a
+La page V3 du module 2, vue par un administrateur de la société (« validée ») : la chronologie et l'état restent ; les gestes disparaissent ; une ligne grise le dit.
+Départ · page V3 du module 2 · 1280 px
+Proposé · VS1-verification-administrateur-valide · 1280 px
+Voir à 390 px
+Départ · page V3 du module 2 · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A20 · « Saisir le code », « Demander un nouveau courrier » et « Déposer des pièces » disparaissent ; la chronologie et les états restent. Une ligne grise s'ajoute (cadre bleu). L'en-tête montre un compte administrateur de la même société.
+Point 1 de VS1-verification-administrateur-valide
+[CHAMP oui] Oui
+[CHAMP non] Non
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces) restent au propriétaire seul.
+Point 2 de VS1-verification-administrateur-valide
+[CHAMP oui] Oui
+[CHAMP non] Non
+A20 · dans la dernière ligne de « Ce que la validation ouvre », « réservée à vous » devient « réservée au propriétaire qui a saisi le code ».
+Point 3 de VS1-verification-administrateur-valide
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société · validée par l'invitation d'un cabinet
+Ajout
+La page V3 du module 2 pour une société inscrite par le lien d'invitation de son cabinet : une autre chronologie, sans courrier ni code.
+Départ · page V3 du module 2 · 1280 px
+Proposé · VS2-verification-invitation-cabinet · 1280 px
+Voir à 390 px
+Départ · page V3 du module 2 · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A21 · la chronologie devient « Invitation de Cabinet Exemple reçue » puis « Société inscrite et validée par l'invitation » ; la ligne des attestations devient « Les attestations se signent à la main : votre société a été validée par l'invitation de votre cabinet. »
+Point 1 de VS2-verification-invitation-cabinet
+[CHAMP oui] Oui
+[CHAMP non] Non
+Société fictive : SARL Garage Lambert, SIREN 009 324 625 (clé de Luhn vérifiée), propriétaire J. Lambert, déjà dans V4. Le titre de la carte « Votre courrier » devient « Votre inscription » : il n'y a pas de courrier.
+Point 2 de VS2-verification-invitation-cabinet
+[CHAMP oui] Oui
+[CHAMP non] Non
+Vérification de la société · propriété transmise
+Ajout
+La page V3 du module 2 vue par le nouveau propriétaire : la chronologie reste, le code saisi garde le nom de l'ancien propriétaire, une ligne s'ajoute.
+Départ · page V3 du module 2 · 1280 px
+Proposé · VS3-verification-propriete-transmise · 1280 px
+Voir à 390 px
+Départ · page V3 du module 2 · 390 px
+Proposé · 390 px
+Voir en clair et en sombre, à 1 280 et à 390 px
+Proposé · clair 1280
+Proposé · sombre 1280
+Proposé · clair 390
+Proposé · sombre 390
+A22 · la ligne « Propriété transmise à C. Marchand » s'ajoute en dernier ; la ligne des attestations devient « Les attestations se signent à la main : vous êtes devenu propriétaire par transmission. »
+Point 1 de VS3-verification-propriete-transmise
+[CHAMP oui] Oui
+[CHAMP non] Non
+Compte fictif : C. Marchand, propriétaire de la SAS Brasserie du Quai depuis le 09/12/2027 ; le code a été saisi par É. Garnier le 06/12/2027.
+Point 2 de VS3-verification-propriete-transmise
+[CHAMP oui] Oui
+[CHAMP non] Non
+Reconnaître ce navigateur · établissement d'un cabinet
+Nouveau N2c-reconnaitre-ce-navigateur-etablissement-cabinet
+Fenêtre « Reconnaître ce navigateur » de « Postes reconnus » d'un établissement du cabinet : seule la propriétaire, Claire D., la voit ; un nom de poste à donner, « Reconnaître » ou « Annuler » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Postes reconnus · navigateur reconnu, établissement d'un cabinet
+Nouveau N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres
+Liste « Postes reconnus » d'un établissement du cabinet après « Reconnaître » : le navigateur de Claire D. figure comme « Bureau du cabinet », « Actif » et « Ce navigateur » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retirer un poste · établissement d'un cabinet
+Nouveau N2c-retirer-poste-etablissement-cabinet-fenetre
+Fenêtre « Retirer le poste « Poste du cabinet » ? » d'un établissement du cabinet : elle dit que les sessions ouvertes depuis ce poste se ferment, sauf celle de qui retire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Postes reconnus · poste retiré, établissement d'un cabinet
+Nouveau N2c-retirer-poste-etablissement-cabinet-fenetre-apres
+Liste « Postes reconnus » d'un établissement du cabinet après « Confirmer » : « Poste du cabinet » est « Retiré », avec la date et qui l'a retiré, sans bouton « Retirer » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

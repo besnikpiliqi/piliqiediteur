@@ -1,0 +1,49 @@
+Postes reconnus · aucun poste
+Annotation de maquette · ne se code pas
+Ajout · l'état vide dit que les comptes qui attendent un poste ne peuvent pas se connecter ; la carte A7 reste au-dessus.
+A7 · la carte « comptes qui attendent un poste », avec le lien « Voir l'équipe » : 2 pour un responsable. Quand aucun poste n'est actif, l'état vide devient « Aucun poste reconnu : ces comptes ne peuvent pas se connecter. ».
+Q15 , choix par défaut a : l'identifiant ne sert qu'une fois ; A7 ne compte que les comptes jamais connectés.
+P PILIQI Établissement
+Rechercher Ctrl K
+MJ M. Joseph Responsable de l'établissement Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Postes reconnus
+Un compte dont le mot de passe est encore son identifiant ne s'ouvre que sur un poste reconnu de l'établissement.
+i
+Sur un poste reconnu, un compte de l'établissement dont le mot de passe est encore son identifiant peut s'ouvrir.
+« Rester connecté » et « Ne plus demander le code » n'y sont jamais proposés.
+Seuls le propriétaire et les responsables de l'établissement reconnaissent et retirent un poste. Chacun voit dans son profil les postes qui le concernent.
+Reconnaître ce navigateur
+2 comptes de l'établissement ont encore leur identifiant pour mot de passe : ils ne s'ouvrent que sur un poste reconnu.
+Voir l'équipe
+Aucun poste reconnu : ces comptes ne peuvent pas se connecter.

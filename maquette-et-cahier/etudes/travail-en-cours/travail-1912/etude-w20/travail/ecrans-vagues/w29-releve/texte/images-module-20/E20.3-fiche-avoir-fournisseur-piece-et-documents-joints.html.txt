@@ -1,0 +1,98 @@
+Fiche d'un avoir fournisseur : pièce et documents joints
+Annotation de maquette · ne se code pas
+Ajout · Fiche d'un avoir fournisseur (E5.7, complétée par la partie 5) : la pièce de l'avoir, en plusieurs fichiers comme celle d'un achat, et les documents joints. La liste des avoirs ne change pas. Seul ce qui est encadré est nouveau.
+Ajout · le bloc « Pièce du fournisseur » : ici « Manquante », avec « Joindre la pièce » ; jointe, il montre ses fichiers comme celui d'un achat (achats-et-stock.md l. 30).
+Ajout · le bloc « Documents joints » : un bon de retour de marchandises, « Ajouter un document » (Q20.1 ; D1 ; achats-et-stock.md l. 31).
+Q20.1, recommandation appliquée (a) · les documents joints valent pour les achats et les avoirs fournisseur (achats-et-stock.md l. 31).
+Q20.8, recommandation appliquée (a) · le comptable lit la pièce et les documents joints d'un avoir comme ceux d'un achat (isolation-cabinets.md l. 24).
+Données fixes · bon de retour inventé pour montrer l'état.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs fournisseur
+AVF-MTR-2027-000008
+Avoir fournisseur AVF-MTR-2027-000008
+Noter la note d'avoir
+Avoir fournisseur
+Numéro
+AVF-MTR-2027-000008
+Facture d'achat
+ACH-MTR-2027-000086
+Fournisseur
+Distrimobile France
+N° avoir fournisseur
+À recevoir
+Motif
+Produit livré abîmé
+Source
+Saisie manuelle
+Émis le
+26/10/2027
+Émis par
+H. Perrin
+Date du retour
+24/10/2027
+Date de la note
+À recevoir
+Pièce du fournisseur
+Manquante
+Pièce du fournisseur manquante. La note d'avoir du fournisseur n'est pas encore jointe : l'avoir reste « à recevoir » et la TVA déductible ne diminue pas encore.
+Joindre la pièce
+Documents joints
+bon-de-retour-BR-2027-019.pdf
+Accepté
+Bon de retour · PDF · 104 Ko · reçu le 28/11/2027 à 11:20 par H. Perrin
+Télécharger
+Ajouter un document
+Un document joint se garde dix ans avec l'avoir et ne se retire plus après la validation.
+Produits rendus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Coque silicone iPhone 15
+1
+8,62 €
+20 %
+8,62 €
+Totaux
+Total HT
+8,62 €
+Total TVA
+1,72 €
+Total TTC
+10,34 €

@@ -1,0 +1,86 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Ajout · E9.5 · Sur « Créer Facture », le circuit que prendra la facture se lit du client choisi : une entreprise assujettie à la TVA (statut figé de sa fiche), la facture électronique partira par la plateforme agréée, à l'adresse SIREN_SIRET du client ; PILIQI envoie les données, fait convertir en Factur-X, puis lit le rapport de validation.
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+SAS Nettoyage Pro Est
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Circuit de la facture
+Circuit de la facture Partira par la plateforme agréée
+Client SAS Nettoyage Pro Est · entreprise assujettie à la TVA
+Adresse du client à l'annuaire 003046893_00304689385884
+La facture est envoyée en données à SUPER PDP, convertie en Factur-X, puis déposée : elle va à la plateforme de votre client.
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Câble USB-C 1 m] CAB-USBC1
+Quantité * [CHAMP 10]
+PU HT [CHAMP 10.75]
+PU TTC * [CHAMP 12.90]
+TVA % [CHAMP 20]
+Remise % [CHAMP 0]
+Produit
+Produit [CHAMP Coque silicone iPhone 15] COQ-IP15
+Quantité * [CHAMP 8]
+PU HT [CHAMP 16.58]
+PU TTC * [CHAMP 19.90]
+TVA % [CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 240,17 € · TVA 48,03 € · Total TTC 288,20 €
+Créer
+Créer & Ajouter un autre
+Annuler

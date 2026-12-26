@@ -1,0 +1,12 @@
+ERREURS dans decisions.json :
+   elements[310] : le libellé « Corriger » ne correspond plus à « Janv. » (F17.12-E14.1-charges-expert-comptable #156) : relancer inventaire.py et relire
+   elements[311] : le libellé « Corriger » ne correspond plus à « Févr. » (F17.12-E14.1-charges-expert-comptable #157) : relancer inventaire.py et relire
+   elements[393] : le libellé « Valider » ne correspond plus à « Mars » (F17.12-E14.1-charges-expert-comptable #158) : relancer inventaire.py et relire
+   elements[394] : le libellé « Valider » ne correspond plus à « Mai » (F17.12-E14.1-charges-expert-comptable #160) : relancer inventaire.py et relire
+   elements[395] : le libellé « Valider » ne correspond plus à « Juil. » (F17.12-E14.1-charges-expert-comptable #162) : relancer inventaire.py et relire
+   elements[410] : le libellé « Modifier » ne correspond plus à « Retirer » (N17.8-reglages-fiscaux-comptes-de-paiement-des-impots #28) : relancer inventaire.py et relire
+   elements[411] : le libellé « Modifier » ne correspond plus à « Ajouter un compte » (N17.8-reglages-fiscaux-comptes-de-paiement-des-impots #30) : relancer inventaire.py et relire
+   elements[412] : le libellé « Modifier » ne correspond plus à « Retirer » (N17.8-ajouter-un-compte-de-paiement-des-impots #28) : relancer inventaire.py et relire
+   elements[413] : le libellé « Modifier » ne correspond plus à « Ajouter un compte » (N17.8-ajouter-un-compte-de-paiement-des-impots #30) : relancer inventaire.py et relire
+   elements[453] : index 31 hors limites pour N17.8-reglages-fiscaux-comptes-de-paiement-des-impots
+   elements[455] : le libellé « Retirer » ne correspond plus à « Fermer » (N17.8-ajouter-un-compte-de-paiement-des-impots #31) : relancer inventaire.py et relire

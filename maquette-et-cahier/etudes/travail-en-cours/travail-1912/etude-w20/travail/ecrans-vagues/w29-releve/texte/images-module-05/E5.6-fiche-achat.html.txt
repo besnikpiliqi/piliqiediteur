@@ -1,0 +1,133 @@
+Facture d'achat ACH-MTR-2027-000088
+Annotation de maquette · ne se code pas
+Ajout · E5.6 · La fiche d'un achat avec ce qui lui manquait : la nature, la date de livraison, la monnaie, l'identité figée du fournisseur, le coût d'entrée de chaque ligne, ce qui en a été retourné (en orange), « Rattacher des frais » et « Modifier » grisé avec sa raison.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : nature de l'achat, monnaie, TVA étrangère, facture à recevoir.
+R50 · coût d'entrée d'un produit : prix HT net de remises et d'escompte, plus les frais d'approche, plus la TVA qu'on ne récupère pas ; coût moyen pondéré arrondi au dix-millième d'euro.
+R53 · avoir fournisseur : la date de la note du fournisseur décide du mois où la TVA déductible diminue ; le retour de marchandises baisse le stock.
+Note · le coût d'entrée ne se montre qu'à qui a « Produits : voir la valeur totale du stock ».
+Note · le total après avoirs fournisseur tient compte de l'avoir de 74,23 € TTC de la fenêtre N5.3.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000088
+Facture d'achat ACH-MTR-2027-000088
+Rattacher des frais
+Modifier
+Créer un avoir fournisseur
+Joindre la pièce
+Pièce du fournisseur manquante. Joignez le PDF ou la photo de la facture reçue : votre cabinet comptable en a besoin pour la déduction de la TVA.
+Facture d'achat
+Numéro
+ACH-MTR-2027-000088
+Statut
+Validée
+Source
+Saisie manuelle
+Fournisseur
+Mobilteile Großhandel GmbH
+N° de facture du fournisseur
+F93283
+Date de la facture du fournisseur
+13/11/2027
+Validée le
+15/11/2027
+Pièce du fournisseur
+Manquante
+Saisie par
+H. Perrin
+Nature
+Acquisition intracommunautaire
+Date de livraison
+12/11/2027
+Monnaie
+Euro
+Identité du fournisseur
+Mobilteile Großhandel GmbH
+Hauptstraße 12, 80331 München · TVA DE812345674
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+Coût d'entrée
+TVA
+Total HT
+Actions
+ECO-BT
+Écouteurs Bluetooth
+Retourné : 3 sur 11 · avoir AVF-MTR-2027-000009
+11
+20,62 €
+20,62 €
+20 %
+226,82 €
+Retourner ce produit
+BAT-EXT10
+Batterie externe 10 000 mAh
+14
+14,45 €
+14,45 €
+20 %
+202,30 €
+Retourner ce produit
+SMS-A15
+Smartphone Galaxy A15 128 Go
+5
+99,50 €
+99,50 €
+20 %
+497,50 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+926,62 €
+185,32 €
+Totaux
+Total HT
+926,62 €
+Total TVA
+185,32 €
+Total TTC
+1 111,94 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+1 037,71 €

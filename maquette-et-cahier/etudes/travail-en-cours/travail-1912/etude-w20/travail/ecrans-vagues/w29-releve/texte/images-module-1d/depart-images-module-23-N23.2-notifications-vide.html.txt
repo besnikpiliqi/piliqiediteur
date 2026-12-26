@@ -1,0 +1,50 @@
+Paiement en ligne : aucune notification
+Annotation de maquette · ne se code pas
+Nouvel écran · Onglet « Notifications » d'un compte qui n'a encore reçu aucune notification.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · état vide « Aucune notification reçue. » (integrations-et-paiement-en-ligne.md l. 39).
+Données fixes · phrase d'aide « Dès qu'un client paie, … envoie ses notifications ici. » : texte de Claude, à relire.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+Vos clients paient vos factures en ligne, par carte, depuis leur banque ou par PayPal. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Prestataire de paiement (fictif) : PILIQI ne le touche jamais et ne prend rien dessus. Prestataire de paiement (fictif) vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+Compte
+Notifications
+Versements
+Aucune notification reçue. Dès qu'un client paie, Prestataire de paiement (fictif) envoie ses notifications ici.

@@ -1,0 +1,256 @@
+Fichier des écritures
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.12 · Le FEC de l'exercice 2027, clos le 15/04/2028 : son nom (SIREN, FEC, date de clôture), ses dix-huit champs séparés par une tabulation, son empreinte, qui l'a produit et quand, les six contrôles réussis, un aperçu des premières lignes, le téléchargement, qui peut le produire à nouveau (le propriétaire et l'expert-comptable de la société, avec la double authentification exigée de l'un comme de l'autre) et ses productions, la description en PDF.
+Nouveau · N11.12 · le FEC est produit par le propriétaire et par l'expert-comptable de la société, déclaré ou cabinet lié (le cabinet lié depuis le dossier de son client), avec les mêmes droits ; la double authentification est exigée pour le produire ; chaque production s'inscrit au journal d'audit avec son auteur.
+D4 · cahier 4, R97 · FEC : un fichier par exercice clos tenu dans PILIQI, dix-huit champs séparés par une tabulation, nommé SIRENFECAAAAMMJJ ; contrôlé avant sa remise (écritures équilibrées, numéros continus, totaux égaux à la balance) ; l'exercice ouvert donne « Écritures de l'exercice en cours » ; produit par le propriétaire et par l'expert-comptable de la société, déclaré ou cabinet lié (le cabinet lié depuis le dossier de son client), avec la double authentification exigée de l'un comme de l'autre (décision de l'éditeur du 12/12/2026).
+D5 · cahier 4, R98 · documentation : « Comptabilité tenue par PILIQI · description » (plan, journaux, schéma de chaque écriture générée, numérotation, validation, périodes, clôture, FEC, conservation), datée, une version par changement des règles de génération, jointe en PDF.
+D9 · cahier 4, R102 · conservation : écritures, journaux, grand livre, balance, FEC et sa description, documentation, inventaire, comptes annuels, liasse et bilan d'ouverture se gardent dix ans (C. com., L. 123-22 ; loi n° 2026-534, art. 36) et entrent dans la liste fermée des effacements.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Fichier des écritures
+Télécharger la description (PDF)
+FEC de l'exercice 2027 produit : tous les contrôles ont réussi.
+Fichier
+Produit
+Nom 005569900FEC20271231.txt
+Format 18 champs, tabulation
+Produit le 15/04/2028 · S. Haddad
+Lignes 13773 lignes · 3975 écritures
+Empreinte (SHA-256) b577607bddedc77524c1ad8b5a39bc53b989894d0db1baa132cc5f001bd159ce
+Télécharger le FEC
+Contrôles avant la remise
+Contrôle
+Résultat
+Chaque écriture est équilibrée (3975 écritures)
+Contrôlé
+Les numéros se suivent par journal (24 journaux)
+Contrôlé
+Toutes les dates sont dans l'exercice, du 01/01/2027 au 31/12/2027
+Contrôlé
+PieceRef est rempli sur chaque ligne
+Contrôlé
+Aucune ligne sans compte
+Contrôlé
+Les totaux (7 660 707,17 € de chaque côté) sont ceux de la balance de clôture
+Contrôlé
+Premières lignes
+JournalCode
+JournalLib
+EcritureNum
+EcritureDate
+CompteNum
+CompteLib
+CompAuxNum
+CompAuxLib
+PieceRef
+PieceDate
+EcritureLib
+Debit
+Credit
+EcritureLet
+DateLet
+ValidDate
+Montantdevise
+Idevise
+AN
+À-nouveaux
+000001
+20270101
+2183
+Matériel de bureau et matériel informatique
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+20500,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+2184
+Mobilier
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+41500,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+2154
+Matériel industriel
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+18900,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+37
+Stocks de marchandises
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+142300,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+OPEX
+Opérateur Mobile Exemple
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+2580,00
+0,00
+EV
+20270115
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+NETPE
+SAS Nettoyage Pro Est
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+1412,40
+0,00
+FB
+20270111
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+ECOO
+Éco-organisme (bonus réparation)
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+967,20
+0,00
+FH
+20270115
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+530
+Caisse
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+1800,00
+0,00
+–
+–
+20270101
+–
+–
+Lignes 1 à 8 sur 13773 · les à-nouveaux viennent en premiers numéros.
+Produire à nouveau le FEC
+i
+Le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, ont les mêmes droits sur le FEC de la société. Le cabinet lié le produit depuis le dossier de son client, dans l'espace de son cabinet ; l'expert-comptable déclaré, ici, dans l'espace de la société. Chaque production s'inscrit au journal d'audit avec son auteur.
+Qui le produit Le propriétaire et l'expert-comptable de la société
+Où Dans l'espace de la société ; le cabinet lié, depuis le dossier de son client
+Double authentification Exigée de chacun pour produire le FEC
+Code de votre application d'authentification
+[CHAMP ]
+La double authentification est exigée pour produire le FEC : tapez le code à 6 chiffres.
+Produire à nouveau le FEC
+Productions de ce FEC
+Produit le
+Par
+Fichier
+Empreinte
+Contrôle
+15/04/2028
+S. Haddad · propriétaire
+005569900FEC20271231.txt
+b577607bddedc775…
+Contrôlé
+02/05/2028
+C. Martin · expert-comptable déclaré
+005569900FEC20271231.txt
+b577607bddedc775…
+Contrôlé
+Une nouvelle production du même exercice donne le même fichier, de même empreinte.
+Description du FEC
+Les champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », version du 12/12/2026.
+Télécharger la description (PDF)

@@ -1,0 +1,87 @@
+Fiche d'un membre
+Annotation de maquette · ne se code pas
+Nouvel écran · fiche d'un membre du cabinet : qualité, rôles, établissements, gestes (le « Fiche » de « Membres et équipes »).
+Changé · la « fiche d'un collaborateur » de 210 (Compte : nom, identifiant, e-mail de contact, statut, mot de passe, clients confiés, dernière connexion ; gestes « Redonner l'accès », « Suspendre », « Réactiver », « Retirer du cabinet », « Clients confiés », « Transmettre la propriété du cabinet », « Renvoyer le lien de transmission », « Annuler la transmission », « Réintégrer ») passe au style des écrans nouveaux ; nom, identifiant, e-mail, statut et dernière connexion y restent.
+Ajout · la qualité du membre et son historique : expert-comptable inscrit, salarié autorisé d'une association de gestion et de comptabilité, professionnel à accès partiel, stagiaire ou aucune ; n°, conseil régional, attestation, état (déclarée, en attente de l'éditeur, vérifiée sur l'annuaire de l'Ordre, refusée, radiée ou suspendue) ; « Changer la qualité » au propriétaire, avec le code de double authentification (D1 : PILIQI ne vérifie une qualité qu'à l'annuaire de l'Ordre). (règle : equipe-du-cabinet.md l. 19 à 22).
+Ajout · « Rôles dans les dossiers » (chaque ligne mène à la fenêtre « Équipe du dossier »), « Dans les établissements du cabinet » (jamais coché d'avance), l'état de la double authentification et la date du rappel du secret lu (Q13.4). (règle : equipe-du-cabinet.md l. 15, l. 17 et l. 45).
+F13.8 · Retiré · le geste « Clients confiés » : l'équipe du dossier (N13.2) le remplace.
+F13.7 · Retiré · « Mot de passe : l'identifiant » et « Encore l'identifiant : la personne ne peut pas se connecter avant de choisir le sien ».
+Changé · « Transmettre la propriété du cabinet » est gardé, dans la carte « Propriété du cabinet » ; « Renvoyer le lien de transmission » et « Annuler la transmission » y restent tant qu'une transmission est en cours (non dessiné : la transmission est celle de la partie des comptes).
+Données fixes · les rôles de Paul R. suivent « Équipes des dossiers » : il est aussi chef de mission du dossier 0655, où une personne n'a qu'un rôle (equipe-du-cabinet.md l. 25) (F26.22).
+Données fixes · Paul R. est aussi chef de mission du dossier 0731 au lien terminé, dont l'équipe reste au cabinet (equipe-du-cabinet.md l. 66) (F26.22).
+Note · le n° 14-0051930 de Paul R. et les dates sont des exemples.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Paul R.
+Membre du cabinet · Cabinet Exemple
+Retour aux membres
+PR
+Paul R.
+Identifiant 40718263 [adresse masquée] Rappel du secret lu le 03/12/2027 à 08:55
+Actif
+Double authentification en service
+Qualité
+Changer la qualité
+Qualité
+Expert-comptable inscrit
+Forme d'exercice
+Exerce à titre individuel, associé du cabinet
+N° d'inscription
+14-0051930
+Conseil régional
+Auvergne-Rhône-Alpes
+Attestation d'inscription
+Jointe le 18/01/2027
+État
+Vérifiée Vérifiée le 20/01/2027 par l'éditeur, sur l'annuaire de l'Ordre.
+Historique
+CD Claire D. a déclaré la qualité 18/01/2027 à 10:12
+ÉD L'éditeur a vérifié la qualité sur l'annuaire de l'Ordre 20/01/2027 à 14:03
+Rôles dans les dossiers
+0427 Atelier Morel Chef de mission Équipe du dossier
+0512 Hôtel des Tilleuls Chef de mission Équipe du dossier
+0388 Dr A. K. Chef de mission Équipe du dossier
+0633 Lebrun Mobile Chef de mission Équipe du dossier
+0641 Mobile Express Signataire Équipe du dossier
+0655 Troc Multimédia Chef de mission Équipe du dossier
+0702 Maison Ferrand Chef de mission Équipe du dossier
+0731 Café Rivoli Chef de mission Équipe du dossier
+Dans les établissements du cabinet
+[CASE] Lyon 2e (siège) Accès à l'établissement du cabinet · jamais coché d'avance
+[CASE] Lyon 7e Accès à l'établissement du cabinet · jamais coché d'avance
+Ces cases ne donnent aucun accès à un client : l'accès aux dossiers vient des rôles ci-dessus.
+Gestes sur le compte
+Suspendre Redonner l'accès Retirer du cabinet
+« Redonner l'accès » se fait en présence du membre, sur votre écran : il choisit son mot de passe, avec votre code de double authentification.
+Propriété du cabinet
+Le propriétaire peut transmettre la propriété du cabinet à ce membre. Le lien de transmission se renvoie ou s'annule tant que le membre ne l'a pas accepté.
+Transmettre la propriété du cabinet

@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052190734</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/19/07/LEGIARTI000052190734.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L351-4</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226222">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032225510">Titre V : DISPOSITIONS RELATIVES À L'OUTRE-MER</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-07-01" fin="2999-01-01" id="LEGISCTA000034130264">Chapitre Ier : Opérations de crédit</TITRE_TM>
+<TM>
+<TITRE_TM debut="2017-07-01" fin="2999-01-01" id="LEGISCTA000034130272">Section 2 : Crédit à la consommation</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2017-07-01" etat="ABROGE_DIFF" fin="2026-11-20" id="LEGIARTI000034130276" num="L351-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052190734" num="L351-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p align="left">Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.<br/>
+<br/>
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application dans les îles Wallis et Futuna de l'article L. 351-3 :<br/>
+<br/>
+1° Au II de l'article L. 312-4-1 le montant : " 200 € " est remplacé par le montant : " 24 000 francs CFP " et le montant : " 75 000 € " est remplacé par le montant : " 8 950 000 francs CFP " ;<br/>
+<br/>
+2° Aux 2° et 3° de l'article L. 312-7, les mots : " en euros " sont remplacés par les mots : " en francs CFP ".</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000052184230" datesignatexte="2025-09-03" id="LEGIARTI000052185233" naturetexte="ORDONNANCE" nortexte="ECOT2515537R" num="95" numtexte="2025-880" sens="cible" typelien="MODIFIE">Ordonnance n°2025-880 du 3 septembre 2025 - art. 95</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032222023" naturetexte="CODE" nortexte="" num="L312-20" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-20</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032221979" naturetexte="CODE" nortexte="" num="L312-4" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-4</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032221987" naturetexte="CODE" nortexte="" num="L312-7" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-7</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052190742" naturetexte="CODE" nortexte="" num="L351-3" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L351-3 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

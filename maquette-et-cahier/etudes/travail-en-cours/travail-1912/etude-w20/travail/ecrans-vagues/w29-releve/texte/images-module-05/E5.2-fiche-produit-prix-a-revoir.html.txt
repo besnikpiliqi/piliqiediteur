@@ -1,0 +1,191 @@
+Carte microSD 128 Go
+Annotation de maquette · ne se code pas
+Ajout · E5.2 · La puce « Prix à revoir » sur le prix de vente, le seuil de revente à perte (coût d'entrée × (1 + TVA), arrondi au centime supérieur) et « Appliquer le prix du barème » ; le prix ne change jamais tout seul.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : le coût moyen, la valeur et le seuil ne se montrent qu'à qui a « Produits : voir la valeur totale du stock » ; le stock bouge seulement par les mouvements du grand livre.
+R54 · seuil de revente à perte : coût d'entrée × (1 + taux de TVA), arrondi au centime supérieur, × 1,10 pour une denrée alimentaire jusqu'au 15/04/2028 ; le barème ne propose jamais moins.
+Note · coût moyen 9,78 € à 20 % : seuil 11,74 € ; le barème de l'établissement (palier « moins de 10 € » : 8,00 € de bénéfice, euro le plus proche) propose 21,00 € TTC (calculé par script).
+Q5.6 , choix par défaut a : la puce « Prix à revoir » quand le barème de l'établissement donnerait un autre prix, et « Appliquer le prix du barème » sur la fiche (journal d'audit) ; le prix ne change jamais tout seul.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Carte microSD 128 Go
+Carte microSD 128 Go
+Modifier
+Produit
+Référence
+SD-128
+Code-barres
+2714165906104
+Nom
+Carte microSD 128 Go
+Taille
+—
+Couleur
+—
+Prix de vente TTC
+19,90 € Prix à revoir
+Taux de TVA
+20 %
+Fournisseur
+Caisse Pro Solutions
+CMUP HT
+9,78 €
+Stock actuel
+1 Stock bas
+Seuil d'alerte
+3
+Seuil de revente à perte
+11,74 € TTC
+Prix à revoir : le barème de l'établissement proposerait aujourd'hui 21,00 € TTC pour un coût de 9,7800 € HT, au lieu de 19,90 €.
+Appliquer le prix du barème
+Mouvements
+Achats
+Prix
+Mouvements de stock
+Date
+Document
+Quantité
+Auteur
+Quantité après
+Coût unitaire
+Valeur après
+03/12/2027
+Ticket TK-MTR-2027-008191
+-1
+R. Diallo
+1
+9,7800 €
+9,78 €
+03/12/2027
+Ticket TK-MTR-2027-008192
+-2
+H. Perrin
+2
+9,7800 €
+19,56 €
+02/12/2027
+Ticket TK-MTR-2027-008173
+-1
+R. Diallo
+4
+9,7800 €
+39,12 €
+02/12/2027
+Ticket TK-MTR-2027-008184
+-2
+H. Perrin
+5
+9,7800 €
+48,90 €
+02/12/2027
+Ticket TK-MTR-2027-008188
+-2
+R. Diallo
+7
+9,7800 €
+68,46 €
+01/12/2027
+Ticket TK-MTR-2027-008162
+-2
+H. Perrin
+9
+9,7800 €
+88,02 €
+30/11/2027
+Ticket TK-MTR-2027-008133
+-2
+R. Diallo
+11
+9,7800 €
+107,58 €
+30/11/2027
+Ticket TK-MTR-2027-008134
+-2
+H. Perrin
+13
+9,7800 €
+127,14 €
+30/11/2027
+Ticket TK-MTR-2027-008135
+-2
+R. Diallo
+15
+9,7800 €
+146,70 €
+30/11/2027
+Ticket TK-MTR-2027-008137
+-2
+H. Perrin
+17
+9,7800 €
+166,26 €
+30/11/2027
+Ticket TK-MTR-2027-008140
+-2
+R. Diallo
+19
+9,7800 €
+185,82 €
+27/11/2027
+Ticket TK-MTR-2027-008105
+-2
+H. Perrin
+21
+9,7800 €
+205,38 €
+27/11/2027
+Ticket TK-MTR-2027-008106
+-2
+R. Diallo
+23
+9,7800 €
+224,94 €
+27/11/2027
+Ticket TK-MTR-2027-008107
+-2
+H. Perrin
+25
+9,7800 €
+244,50 €
+27/11/2027
+Ticket TK-MTR-2027-008108
+-2
+R. Diallo
+27
+9,7800 €
+264,06 €

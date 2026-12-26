@@ -1,0 +1,80 @@
+Compte bancaire d'un fournisseur : nouveau compte à confirmer, vu par un administrateur
+Annotation de maquette · ne se code pas
+Nouvel écran · Section « Compte bancaire » vue par l'administrateur coché « Gérer les fournisseurs de la société » : il enregistre et change le compte, il ne le confirme pas.
+Ajout · l'état « À confirmer » sans « Confirmer le compte » ni « Refuser » : ils sont réservés au propriétaire, avec la double authentification (Q20.4 ; comptes-et-equipe.md l. 95).
+Q20.4, recommandation appliquée (a) · une case confirme l'appel au fournisseur ; saisi par un administrateur, le compte reste « À confirmer » jusqu'au propriétaire, l'ancien restant en cours (catalogue.md l. 103 ; comptes-et-equipe.md l. 95).
+IL20.1 · le compte et les documents d'un fournisseur ne se lisent que dans l'espace de la société, par le propriétaire et l'administrateur coché « Gérer les fournisseurs de la société » (catalogue.md l. 100 ; isolation-et-lectures.md l. 61).
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Changé · L. Fontaine, « Administrateur · SAS Mobile Express » → A. Morel, « Administrateur · SAS Mobile Express », administrateur d'une sélection d'établissements (Montreuil · Croix-de-Chavaux et Vincennes · Château) coché « Gérer les fournisseurs de la société » : la bande de la page disait déjà un administrateur d'une sélection avec cette case, que L. Fontaine, administratrice de tous les établissements, n'a pas ; A. Morel est un compte que la base m01.js n'a pas : sa société, son rôle, sa portée et ses cases (« Gérer les fournisseurs de la société », « Charges : ajouter », « Paie », « Documents : télécharger les documents par période (ZIP ou CSV) ») sont ceux de donnees-fixes-des-images.md, section « Comptes que la base n'a pas » (comptes-et-equipe.md l. 37 ; isolation-et-lectures.md l. 60).
+Retiré · l'entrée « Cabinet comptable » du menu : « Mon cabinet » et ses pages s'ouvrent au propriétaire et à l'administrateur de tous les établissements, jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65).
+Retiré · l'entrée « Identité » du menu : elle ne se montre qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (ecrans.md l. 91).
+Retiré · l'entrée « Paramètres fiscaux » du menu : elle ne se montre qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (ecrans.md l. 91).
+Retiré · l'entrée « TVA » du menu : la TVA de la société ne se montre jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65 ; declaration-de-tva.md l. 22).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Morel Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Fournisseurs
+Charges
+Télécharger les documents
+Fournisseurs
+Distrimobile France
+Distrimobile France
+Modifier Archiver
+Nom
+Distrimobile France
+SIREN
+009 307 554
+SIRET
+009 307 554 87459
+N° de TVA
+FR60009307554
+Adresse
+12 rue de la Réunion, 75020 Paris
+Pays
+France métropolitaine
+Téléphone
+01 55 00 12 34
+E-mail
+[adresse masquée]
+Modifiée le 04/11/2027 dans Montreuil · Croix-de-Chavaux par H. Perrin.
+Compte bancaire
+Nouveau compte à confirmer
+Nouveau compte •••• 7868 en attente de confirmation par S. Haddad ; l'ancien reste celui du fournisseur jusque-là.
+Saisi par T. Girard le 03/12/2027 à 10:05, titulaire DISTRIMOBILE FRANCE SAS. Seul le propriétaire le confirme ou le refuse.
+Titulaire DISTRIMOBILE FRANCE SAS
+BIC ZZZZFRPPXXX
+Depuis le 12/03/2027
+Enregistré par · confirmé par N. Lebrun · S. Haddad
+IBAN •••• 8945 Afficher l'IBAN
+PILIQI ne vérifie pas ce compte et ne fait aucun virement : votre banque vérifiera, à chaque virement, que le nom du titulaire correspond à l'IBAN. Écrivez le titulaire exactement comme sur le RIB.
+Comparer un IBAN Changer de compte
+Historique des comptes
+03/12/2027 10:05 Compte •••• 7868 enregistré par T. Girard, à confirmer
+12/03/2027 14:20 Compte •••• 8945 enregistré par N. Lebrun, confirmé par S. Haddad le 12/03/2027
+Un compte remplacé ou refusé se garde dix ans : ses quatre derniers caractères, son titulaire et ses dates.
+Achats par établissement
+Établissement
+Factures d'achat
+Avoirs fournisseur
+Total TTC
+Dernière facture
+Montreuil · Croix-de-Chavaux
+2
+0
+1 111,94 €
+13/11/2027
+Vincennes · Château
+1
+1
+286,20 €
+02/11/2027

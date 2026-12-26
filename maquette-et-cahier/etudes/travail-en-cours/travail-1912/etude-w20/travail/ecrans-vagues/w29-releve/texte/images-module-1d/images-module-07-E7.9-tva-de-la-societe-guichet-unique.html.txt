@@ -1,0 +1,193 @@
+TVA de la société · guichet unique (OSS)
+Annotation de maquette · ne se code pas
+Ajout · E7.9 · la page TVA de la société mène aussi à la page « Guichet unique (OSS) », là où la formule a la page « TVA » ; elle se trouve aussi depuis « Ventes à distance dans l'Union » (guichet-unique-oss.md l. 90, QW19-2).
+Ajout · la phrase dit l'inscription de la société ; la page du guichet et ses déclarations ont les lecteurs de la page « TVA » (guichet-unique-oss.md l. 58 et l. 86).
+Ajout · sur la CA3, la base des ventes à distance du guichet va en ligne E3, celle des services du guichet en ligne E2, les avoirs des unes et des autres en ligne F8, sans TVA ; la TVA des achats se déduit toujours sur la CA3, jamais au guichet (guichet-unique-oss.md l. 83 et l. 95).
+Repris · la page TVA de la société de images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union, avec les corrections que dit sa bande.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+TVA
+SAS Mobile Express · CA3 mensuelle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable.
+TVA de novembre 2027 · CA3
+novembre 2027 · à déposer vers le 20 décembre 2027, à la date de votre espace professionnel
+Montant à payer 11 262,57 €
+Selon la comptabilité
+11 262,57 €
+À payer · écritures validées
+Avec les pièces en attente
+11 242,73 €
+À payer · 12 pièces pas encore validées
+État de la déclaration
+À préparer
+Échéance
+Vers le 20/12/2027
+À la date de votre espace professionnel
+1 À préparer
+2 Préparée
+3 Envoyée au client
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+Le cabinet prépare la déclaration à partir de la comptabilité.
+Déclaration CA3 · calculée en direct depuis la comptabilité
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période, dont la marge des occasions.
+83 096,93 €
+E2
+Autres opérations non imposables Occasions : la part du prix de vente qui n'est pas de la marge (le prix d'achat, ou tout le prix d'un objet vendu à perte).
+2 920,00 €
+08
+Taux normal de 20 % Dont la marge hors taxes des occasions : 1 706,93 €.
+83 096,93 €
+16 619,37 €
+16
+Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l'État.
+16 619,37 €
+19
+TVA déductible sur immobilisations Aucun investissement sur la période.
+0,00 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées.
+5 356,80 €
+22
+Report du crédit de TVA de la période précédente Pas de crédit à reporter.
+0,00 €
+23
+Total de la TVA déductible
+5 356,80 €
+28
+TVA nette due
+11 262,57 €
+32
+Total à payer Prélevé sur le compte de la société à l'échéance.
+11 262,57 €
+Comment ce montant est calculé
+TVA collectée à 20 % 16 278,00 €
+TVA sur marge des occasions 1 706,93 € de marge hors taxes, calculée objet par objet 341,37 €
+= TVA due 16 619,37 €
+− TVA récupérée sur les achats de marchandises 2 890,00 €
+− TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 2 466,80 €
+= TVA à payer 11 262,57 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Règles appliquées
+CA3 mensuelle : chiffre d'affaires de plus de 1 000 000 €.
+Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d'occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d'occasion ».
+Recharges vendues au nom et pour le compte de l'opérateur (mandat écrit, sommes en compte 467, relevé rendu à l'opérateur) : hors chiffre d'affaires, seule la commission est taxée.
+Achats dans l'Union et importations : TVA autoliquidée, due et déductible du même montant.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Ventes dans l'Union
+Les livraisons intracommunautaires et les services autoliquidés de chaque mois, par client et par numéro de TVA, pour votre état récapitulatif. PILIQI ne dépose rien : vous le déposez sur le site des douanes.
+La société est inscrite au guichet unique (OSS) : ses ventes à distance et ses services électroniques à des particuliers de l'Union se déclarent chaque trimestre. PILIQI prépare la déclaration, que vous déposez sur impots.gouv.fr.
+Ventes dans l'Union Ventes à distance dans l'Union Guichet unique (OSS)
+Votre crédit de TVA
+Indiquez le crédit de TVA de l'une de vos déclarations déposées, du mois d'arrivée (janvier 2027) ou d'un mois suivant. PILIQI calcule votre TVA à partir du mois qui suit celui de la déclaration.
+Faites vérifier ce montant par votre expert-comptable.
+Il figure à la ligne « Crédit de TVA à reporter » de votre déclaration. Une erreur fausse toute la TVA à payer qui suit.
+Déclaration
+Solde
+État
+Gestes
+Actions
+Septembre 2027 point de départ du report
+Aucun crédit (0,00 €)
+Vérifié par le comptable
+Saisi par Paul R. le 21/10/2027. Vérifié par Paul R. le 21/10/2027.
+Modifier
+Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. » Pour changer de déclaration ou de montant, utilisez « Modifier ».
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+octobre 2027
+112 196 €
+23 965 €
+14 054 €
+9 911 €
+Déposée
+septembre 2027
+127 805 €
+27 255 €
+15 188 €
+12 067 €
+Déposée
+août 2027
+104 708 €
+22 402 €
+13 225 €
+9 177 €
+Déposée
+juillet 2027
+114 453 €
+24 487 €
+14 259 €
+10 228 €
+Déposée
+juin 2027
+106 494 €
+22 751 €
+13 416 €
+9 335 €
+Déposée
+mai 2027
+107 482 €
+22 942 €
+13 053 €
+9 889 €
+Déposée
+avril 2027
+99 200 €
+21 230 €
+12 659 €
+8 571 €
+Déposée
+mars 2027
+98 726 €
+21 129 €
+12 666 €
+8 463 €
+Déposée
+février 2027
+92 459 €
+19 688 €
+11 613 €
+8 075 €
+Déposée
+janvier 2027
+96 604 €
+20 659 €
+12 527 €
+8 132 €
+Déposée

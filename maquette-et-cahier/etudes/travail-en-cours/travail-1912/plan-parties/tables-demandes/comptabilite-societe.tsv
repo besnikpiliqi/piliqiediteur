@@ -1,0 +1,4 @@
+table	colonne ou clé	pourquoi
+fichiers_en_controle_societe	destinations « releve_bancaire » (compte_bancaire_id | → comptes_bancaires_societe | oui, et son usage), « import_ecritures » (exercice_id | → exercices | oui) et « piece_ecriture » (ecriture_id | → ecritures | oui, un brouillard) ; aucune ne compte dans la place	releves_bancaires, imports_ecritures et le fichier joint à une écriture ne s'enregistrent qu'une fois le contrôle antivirus passé (emails-audit-fichiers.md:91,101 ; place-des-documents.md:14)
+modeles_ecriture	chaque version est une ligne en ajout seul, avec son uuid	ecritures.modele_uuid garde la version suivie, sans clé vers une table du cabinet (methodes-du-cabinet.md:16-34)
+regles_affectation	chaque version est une ligne en ajout seul, avec son uuid	même raison (methodes-du-cabinet.md:16-34)

@@ -1,0 +1,1486 @@
+[
+ {
+  "partie": "etablissement/factures",
+  "titre": "Factures",
+  "regles": [
+   "etablissement/factures.md",
+   "etablissement/factures.ecrans.md"
+  ],
+  "ecrans": "ecrans/etablissement-factures.txt",
+  "boutons": [
+   "Annuler et refaire",
+   "Annuler la preuve",
+   "Arrêter",
+   "Contre-passer",
+   "Créer",
+   "Créer & Ajouter un autre",
+   "Créer le lien",
+   "Créer le modèle",
+   "Créer un nouveau lien",
+   "Encaisser",
+   "Encaisser la retenue",
+   "Enregistrer (facture répétée)",
+   "Enregistrer le brouillon",
+   "Envoyer par e-mail",
+   "Noter (bordereau)",
+   "Noter (preuve)",
+   "Noter le visa",
+   "Noter l’annulation",
+   "Redéposer",
+   "Redéposer sous le même numéro",
+   "Relancer",
+   "Relancer la transmission",
+   "Rembourser",
+   "Reprendre",
+   "Retirer le lien",
+   "Retransmettre",
+   "Signaler un départ sans paiement",
+   "Supprimer (brouillon)",
+   "Suspendre",
+   "Transformer en facture",
+   "Émettre",
+   "Émettre et encaisser",
+   "Émettre la facture (réservation non honorée)",
+   "Émettre la sélection",
+   "Émettre l’avoir et la facture"
+  ],
+  "questions": [
+   {
+    "id": "faire-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment faire une facture ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Une facture se prépare dans « Factures » et reçoit son numéro à l’émission. Une fois émise, elle ne change plus. Votre société doit d’abord être validée."
+     ],
+     "pas": [
+      "Ouvrez « Factures », puis « Nouvelle facture ».",
+      "Choisissez le client et ajoutez vos produits ou services.",
+      "Cliquez sur « Créer », relisez, puis « Émettre ».",
+      "Si le client paie aussitôt, choisissez « Émettre et encaisser »."
+     ],
+     "mots": [
+      "facturer",
+      "établir une note",
+      "facturation"
+     ],
+     "regles": [
+      "DOC16",
+      "DOC25",
+      "DOC103",
+      "INS51"
+     ],
+     "doute": "La place d’« Émettre et encaisser » (brouillon ou écran de création) dépend de l’écran."
+    }
+   },
+   {
+    "id": "quelle-difference-entre-brouillon-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Quelle différence entre un brouillon et une facture émise ?"
+   },
+   {
+    "id": "envoyer-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment envoyer une facture à mon client ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "La facture part par e-mail depuis sa fiche, avec son PDF. Quand elle doit passer par la plateforme agréée (le service des factures électroniques), l’e-mail ne la remplace pas."
+     ],
+     "pas": [
+      "Ouvrez la facture dans « Factures ».",
+      "Choisissez « Envoyer par e-mail ».",
+      "Vérifiez le destinataire et le message ; cochez « M’envoyer une copie » si vous le voulez.",
+      "Confirmez l’envoi."
+     ],
+     "mots": [
+      "courrier électronique",
+      "courriel",
+      "transmettre",
+      "pièce jointe"
+     ],
+     "regles": [
+      "EAF26",
+      "EAF29",
+      "EAF31"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "numero-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Puis-je choisir le numéro de mes factures ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Non. PILIQI numérote chaque facture à son émission, à la suite et sans trou. Chaque établissement a sa série, année par année, par exemple « FAC-MTR-2027-000123 ».",
+      "Un brouillon n’a pas encore de numéro : vous pouvez le modifier ou le supprimer."
+     ],
+     "pas": [],
+     "mots": [
+      "numérotation",
+      "séquence",
+      "référence",
+      "compteur"
+     ],
+     "regles": [
+      "DOC25",
+      "DOC28",
+      "DOC29",
+      "DOC34"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "corriger-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment corriger une facture émise ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Une facture émise ne se modifie pas : vous la corrigez par un avoir, le document qui l’annule en tout ou en partie. Si besoin, vous faites ensuite une nouvelle facture juste."
+     ],
+     "pas": [
+      "Ouvrez « Avoirs », puis « Nouvel avoir ».",
+      "Choisissez la facture et ce qui doit être corrigé.",
+      "Pour la somme qui reste au client, choisissez « Avoir » ou « Remboursement ».",
+      "Cliquez sur « Émettre l’avoir »."
+     ],
+     "mots": [
+      "erreur",
+      "modifier",
+      "mauvais montant",
+      "rectifier",
+      "annulation"
+     ],
+     "regles": [
+      "DOC16",
+      "PAI59",
+      "FEL110"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "supprimer-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Puis-je supprimer une facture ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Non, pas une facture émise : elle ne change plus et ne se supprime pas. Pour l’annuler, faites un avoir.",
+      "Une facture encore en brouillon, sans numéro, se supprime en entier, d’un geste."
+     ],
+     "pas": [],
+     "mots": [
+      "effacer",
+      "enlever",
+      "retirer",
+      "détruire"
+     ],
+     "regles": [
+      "DOC16",
+      "DOC25"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "annuler-facture-refaire",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment annuler une facture et la refaire ?"
+   },
+   {
+    "id": "mentions-obligatoires",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Les mentions obligatoires sont-elles déjà sur mes factures ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "PILIQI imprime les mentions à partir de vos informations : identité de votre société, fiche du client et réglages. À vous de les compléter.",
+      "Pour un professionnel, il ajoute les pénalités de retard, l’indemnité de 40 € et l’absence d’escompte (remise pour paiement anticipé). Sans adresse du client, la facture ne s’émet pas."
+     ],
+     "pas": [],
+     "mots": [
+      "SIRET",
+      "conformité",
+      "mentions légales",
+      "pied de page",
+      "TVA intracommunautaire"
+     ],
+     "regles": [
+      "DOC18",
+      "DOC45",
+      "DOC46",
+      "DOC62"
+     ],
+     "doute": "Les règles ne promettent pas que toute mention est couverte dans chaque cas (assurance obligatoire pour les chantiers, par exemple) : la réponse ne dit pas « toutes »."
+    }
+   },
+   {
+    "id": "facture-repetee",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment facturer le même client chaque mois ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Créez un modèle répété : PILIQI prépare un brouillon à chaque date prévue, et vous l’émettez. Aucune facture ne s’émet d’elle-même."
+     ],
+     "pas": [
+      "Ouvrez « Factures », puis « Modèles répétés » et « Nouveau modèle ».",
+      "Choisissez le client, les lignes, le rythme et la première date.",
+      "Cliquez sur « Créer le modèle ».",
+      "Le moment venu, relisez le brouillon dans « À émettre ».",
+      "Cochez-le, puis « Émettre la sélection »."
+     ],
+     "mots": [
+      "abonnement",
+      "récurrente",
+      "loyer",
+      "forfait mensuel",
+      "automatique"
+     ],
+     "regles": [
+      "DOC116",
+      "DOC117",
+      "DOC121"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "arreter-suspendre-facture-repetee",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment arrêter ou suspendre une facture répétée ?"
+   },
+   {
+    "id": "emettre-plusieurs-factures-dun-coup",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment émettre plusieurs factures d’un coup ?"
+   },
+   {
+    "id": "facture-dacompte-facture-finale",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment faire une facture d’acompte puis la facture finale ?"
+   },
+   {
+    "id": "bon-de-livraison",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment imprimer un bon de livraison ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Le bon de livraison s’imprime depuis une facture émise, ou un devis accepté, qui contient des biens. Il ne montre pas les prix. PILIQI n’en garde rien : conservez l’exemplaire signé."
+     ],
+     "pas": [
+      "Ouvrez la facture ou le devis.",
+      "Choisissez « Imprimer un bon de livraison ».",
+      "Réduisez au besoin les quantités livrées, puis imprimez.",
+      "Faites signer votre client."
+     ],
+     "mots": [
+      "BL",
+      "bordereau",
+      "réception de marchandise",
+      "colis"
+     ],
+     "regles": [
+      "DOC130"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "antidater-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Puis-je antidater une facture ?"
+   },
+   {
+    "id": "veulent-dire-etats-dune-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Que veulent dire les états d’une facture ?"
+   },
+   {
+    "id": "relancer",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment relancer un client qui n’a pas payé ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Sur la facture, « Relancer » envoie par e-mail un rappel de ce qui reste à payer. PILIQI peut aussi relancer de lui-même, avec vos délais et vos textes ; les particuliers, si vous le cochez."
+     ],
+     "pas": [
+      "Ouvrez « Factures », puis la facture impayée.",
+      "Cliquez sur « Relancer ».",
+      "Pour l’automatique, ouvrez « Relances », réglez, puis « Enregistrer »."
+     ],
+     "mots": [
+      "impayé",
+      "retard",
+      "retardataire",
+      "recouvrement",
+      "débiteur"
+     ],
+     "regles": [
+      "EAF18",
+      "EAF19",
+      "CAT66",
+      "CAT67"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "facture-rejetee",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Ma facture électronique est rejetée ou refusée : que faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Rejetée ou refusée par votre client : sur la facture, « Annuler et refaire » crée un avoir interne et prépare la nouvelle, à corriger puis émettre.",
+      "Erreur d’adresse de réception : quand votre client l’a corrigée, « Retransmettre ». « Refusée par la conversion » (à l’envoi) : corrigez les données d’envoi, puis « Redéposer ». Après une panne, PILIQI réessaie de lui-même."
+     ],
+     "pas": [],
+     "mots": [
+      "statut",
+      "erreur de transmission",
+      "refus du client",
+      "facture bloquée"
+     ],
+     "regles": [
+      "FEL110",
+      "FEL111",
+      "FEL113",
+      "FEL114"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "facturer-mairie",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment facturer une mairie ou une administration ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Enregistrez-la comme « Entité publique », puis facturez-la. Tant que la plateforme agréée ne la transmet pas, vous la déposez sur Chorus Pro, le portail des factures publiques : PILIQI vous le dit."
+     ],
+     "pas": [
+      "Ouvrez « Clients », puis « Nouveau client ».",
+      "Choisissez « Professionnel », puis le statut « Entité publique », et saisissez les 14 chiffres du SIRET.",
+      "Faites la facture, avec le code service et le n° d’engagement si vous les avez.",
+      "Déposez-la sur Chorus Pro."
+     ],
+     "mots": [
+      "commune",
+      "collectivité",
+      "secteur public",
+      "marché public",
+      "hôpital"
+     ],
+     "regles": [
+      "CAT23",
+      "DOC48",
+      "FEL66"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "client-etranger",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Je vends à un client hors de France : comment faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Un bien expédié hors de l’Union se vend sans TVA française, avec sa preuve de sortie. Depuis la métropole, un bien expédié à un professionnel de l’Union aussi, si son numéro de TVA est valide ce jour-là sur VIES, le service européen.",
+      "À un particulier de l’Union, sans guichet unique (OSS), la TVA française s’applique ; PILIQI refuse ces ventes à distance au-delà de 10 000 € HT par an."
+     ],
+     "pas": [
+      "Sur la facture, choisissez la nature de la vente.",
+      "Ajoutez vos preuves avec « Noter une preuve »."
+     ],
+     "mots": [
+      "export",
+      "étranger",
+      "intracommunautaire",
+      "Belgique",
+      "Suisse",
+      "livraison internationale"
+     ],
+     "regles": [
+      "TER48",
+      "TER49",
+      "TER51",
+      "TER70",
+      "TER73",
+      "TER85",
+      "TER91",
+      "TER67"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "prouver-quune-vente-bien-partie",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment prouver qu’une vente est bien partie à l’étranger ?"
+   },
+   {
+    "id": "detaxe-touriste",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment faire une détaxe à un touriste ?"
+   },
+   {
+    "id": "vendre-article-facturer-livraison-frais",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment vendre un article et facturer sa livraison ou ses frais de port ?"
+   },
+   {
+    "id": "ajouter-eco-contribution-debours-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Comment ajouter une éco-contribution ou un débours sur une facture ?"
+   },
+   {
+    "id": "pourquoi-ne-pas-emettre-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/factures",
+    "q": "Pourquoi ne puis-je pas émettre ma facture ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/avoirs",
+  "titre": "Avoirs",
+  "regles": [
+   "etablissement/avoirs.md"
+  ],
+  "ecrans": "ecrans/etablissement-avoirs.txt",
+  "boutons": [
+   "Envoyer par e-mail",
+   "Noter le remboursement",
+   "Émettre l’avoir"
+  ],
+  "questions": [
+   {
+    "id": "avoir",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs",
+    "q": "À quoi sert un avoir ?"
+   },
+   {
+    "id": "avoir-partie-dune-facture",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs",
+    "q": "Comment faire un avoir sur une partie d’une facture ?"
+   },
+   {
+    "id": "article-rapporte",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs",
+    "q": "Un client rapporte un article : que faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Faites un avoir : il remet en stock ce qui revient et paie d’abord ce que le client doit sur cette vente. Le reste se rend en argent (« Remboursement ») ou en crédit (« Avoir »), un bon d’avoir pour un client sans fiche.",
+      "Vente annulée pour rétractation ou défaut de conformité : remboursez par le mode de paiement d’origine, sauf accord exprès du client."
+     ],
+     "pas": [
+      "Ouvrez « Caisse », « Retrouver un ticket », puis « Retour d’articles ».",
+      "Choisissez les articles, le motif et la façon de rendre.",
+      "Touchez « Émettre l’avoir »."
+     ],
+     "mots": [
+      "échange",
+      "reprise de marchandise",
+      "bon d’achat",
+      "rendre",
+      "marchandise défectueuse"
+     ],
+     "regles": [
+      "PAI59",
+      "PAI60",
+      "PAI61",
+      "PAI65",
+      "PAI69"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "avoir-rembourse",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs",
+    "q": "Un avoir rembourse-t-il mon client tout seul ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Non. PILIQI ne fait aucune opération de banque : vous rendez l’argent vous-même à votre client, puis vous notez le remboursement, avec son mode, sa date, son montant et sa référence.",
+      "Vous le notez avec l’avoir, ou plus tard avec « Rembourser ». Le crédit de l’avoir règle d’abord ce qui reste dû sur la facture corrigée."
+     ],
+     "pas": [],
+     "mots": [
+      "rendre l’argent",
+      "virement automatique",
+      "restitution",
+      "retour d’article"
+     ],
+     "regles": [
+      "PAI59",
+      "PAI61",
+      "PAI62"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "avoir-en-credit",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs",
+    "q": "Que devient un avoir laissé en crédit ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Il règle d’abord ce qui reste dû sur la facture corrigée, puis les autres factures impayées du client, de la plus ancienne à la plus récente. Ce qui reste demeure à son crédit.",
+      "Pour une vente sans fiche client, l’avoir sert de bon d’avoir, à utiliser sur une prochaine vente à la caisse. Vous pouvez aussi rembourser le crédit restant."
+     ],
+     "pas": [],
+     "mots": [
+      "solde client",
+      "avance à déduire",
+      "à valoir",
+      "note de crédit"
+     ],
+     "regles": [
+      "PAI59",
+      "PAI60",
+      "PAI62",
+      "PAI69"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "noter-remboursement-dun-avoir",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs",
+    "q": "Comment noter le remboursement d’un avoir ?"
+   },
+   {
+    "id": "annuler-avoir",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs",
+    "q": "Puis-je annuler un avoir ?"
+   },
+   {
+    "id": "larticle-rendu-revient-stock",
+    "ou": "etablissement",
+    "partie": "etablissement/avoirs",
+    "q": "L’article rendu revient-il en stock ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/paiements",
+  "titre": "Paiements",
+  "regles": [
+   "etablissement/paiements.md"
+  ],
+  "ecrans": "ecrans/etablissement-paiements.txt",
+  "boutons": [
+   "Contre-passer",
+   "Créer",
+   "Encaisser l’acompte",
+   "Envoyer"
+  ],
+  "questions": [
+   {
+    "id": "enregistrer-paiement",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Comment enregistrer un paiement reçu ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Le paiement s’enregistre depuis « Paiements », avec son mode et sa date de réception, ou depuis la facture avec « Encaisser »."
+     ],
+     "pas": [
+      "Ouvrez « Paiements », puis « Nouveau paiement ».",
+      "Choisissez le client et les factures réglées.",
+      "Indiquez le montant, le mode et la date de réception.",
+      "Cliquez sur « Créer »."
+     ],
+     "mots": [
+      "virement",
+      "chèque",
+      "espèces",
+      "règlement",
+      "encaissement"
+     ],
+     "regles": [
+      "PAI14",
+      "PAI16",
+      "PAI21",
+      "DOC106"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "enregistrer-paiement-partiel",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Comment enregistrer un paiement partiel ?"
+   },
+   {
+    "id": "client-regle-plusieurs-factures-dun",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Un client règle plusieurs factures d’un seul virement : comment faire ?"
+   },
+   {
+    "id": "client-paye-trop",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Un client a payé trop : que faire ?"
+   },
+   {
+    "id": "encaisser-lacompte-dun-devis",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Comment encaisser l’acompte d’un devis ?"
+   },
+   {
+    "id": "corriger-paiement",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Je me suis trompé en saisissant un paiement : comment corriger ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Un paiement ne se modifie pas : vous l’annulez par un paiement inverse, puis vous saisissez le bon. Un paiement en ligne ne s’annule pas ainsi à la main."
+     ],
+     "pas": [
+      "Ouvrez le paiement dans « Paiements ».",
+      "Choisissez « Contre-passer », motif « Erreur de saisie ».",
+      "Gardez la date du paiement à corriger.",
+      "Saisissez le bon avec « Nouveau paiement »."
+     ],
+     "mots": [
+      "erreur de montant",
+      "mauvais mode",
+      "supprimer",
+      "modifier"
+     ],
+     "regles": [
+      "PAI53",
+      "PAI55",
+      "PAI56",
+      "IPL46"
+     ],
+     "doute": "Un paiement en ligne se contre-passe à la main dans un cas rare (compte Stripe débranché), non mentionné."
+    }
+   },
+   {
+    "id": "cheque-impaye",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Un chèque revient impayé : que faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Ouvrez le paiement dans « Paiements », choisissez « Contre-passer » (un paiement inverse), motif « Chèque impayé », à la date du rejet. La facture redevient due : relancez votre client.",
+      "Les frais de rejet ne se retiennent sur aucun paiement. Pour les faire payer, facturez-les à part."
+     ],
+     "pas": [],
+     "mots": [
+      "sans provision",
+      "rejet bancaire",
+      "chèque refusé",
+      "chèque en bois"
+     ],
+     "regles": [
+      "PAI53",
+      "PAI55",
+      "PAI56",
+      "PAI57",
+      "PAI74"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "trouver-recu-dun-paiement",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Où trouver le reçu d’un paiement ?"
+   },
+   {
+    "id": "quelle-date-mettre-paiement-recu",
+    "ou": "etablissement",
+    "partie": "etablissement/paiements",
+    "q": "Quelle date mettre à un paiement reçu ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/paiement-en-ligne",
+  "titre": "Paiement en ligne",
+  "regles": [
+   "etablissement/paiement-en-ligne.md"
+  ],
+  "ecrans": "ecrans/etablissement-paiement-en-ligne.txt",
+  "boutons": [
+   "Continuer vers Stripe",
+   "Contre-passer",
+   "Encaisser",
+   "Envoyer par e-mail"
+  ],
+  "questions": [
+   {
+    "id": "paiement-ligne",
+    "ou": "etablissement",
+    "partie": "etablissement/paiement-en-ligne",
+    "q": "À quoi sert « Paiement en ligne » ?"
+   },
+   {
+    "id": "payer-par-lien",
+    "ou": "etablissement",
+    "partie": "etablissement/paiement-en-ligne",
+    "q": "Comment faire payer une facture par un lien ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Connectez d’abord votre compte Stripe, le prestataire de paiement. Votre client paie ensuite par carte, Apple Pay ou Google Pay."
+     ],
+     "pas": [
+      "Ouvrez la facture émise.",
+      "Choisissez « Envoyer par e-mail » et laissez cochée « Joindre le lien de paiement en ligne ».",
+      "Pour donner le lien vous-même, ouvrez « Lien de paiement », puis « Créer le lien ».",
+      "Sur place, faites scanner le QR code affiché."
+     ],
+     "mots": [
+      "carte bancaire à distance",
+      "payer en ligne",
+      "URL",
+      "CB"
+     ],
+     "regles": [
+      "IPL16",
+      "IPL17",
+      "IPL33",
+      "IPL34"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "remplacer-retirer-lien-paiement",
+    "ou": "etablissement",
+    "partie": "etablissement/paiement-en-ligne",
+    "q": "Comment remplacer ou retirer un lien de paiement ?"
+   },
+   {
+    "id": "cout-lien",
+    "ou": "etablissement",
+    "partie": "etablissement/paiement-en-ligne",
+    "q": "Que coûte un paiement par un lien ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Chaque paiement réussi par un lien coûte 0,22 € TTC pour PILIQI, en plus des frais de Stripe. PILIQI ne prend rien sur un paiement qui n’aboutit pas.",
+      "Votre client ne paie rien de plus. Un acompte puis un solde payés par lien comptent pour deux paiements."
+     ],
+     "pas": [],
+     "mots": [
+      "tarif",
+      "commission",
+      "frais bancaires",
+      "prix de la transaction"
+     ],
+     "regles": [
+      "COP20",
+      "COP22",
+      "IPL49",
+      "PAI38"
+     ],
+     "doute": "Les frais de Stripe ne sont pas chiffrés dans les règles."
+    }
+   },
+   {
+    "id": "argent-du-lien",
+    "ou": "etablissement",
+    "partie": "etablissement/paiement-en-ligne",
+    "q": "Quand l’argent d’un paiement par lien arrive-t-il sur mon compte ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "PILIQI ne fixe pas cette date : l’argent va sur votre compte Stripe, puis Stripe le verse à votre banque. Vous suivez ces versements dans votre espace Stripe.",
+      "Dès que Stripe confirme que la somme est à votre disposition, PILIQI enregistre le paiement sur la facture."
+     ],
+     "pas": [],
+     "mots": [
+      "délai",
+      "virement",
+      "versement",
+      "RIB",
+      "encaissement"
+     ],
+     "regles": [
+      "IPL16",
+      "IPL18",
+      "IPL41",
+      "IPL48"
+     ],
+     "doute": "Aucun délai de versement de Stripe vers la banque n’est écrit dans les règles : la réponse ne donne aucune date."
+    }
+   },
+   {
+    "id": "paiement-conteste",
+    "ou": "etablissement",
+    "partie": "etablissement/paiement-en-ligne",
+    "q": "Mon client conteste son paiement par carte : que faire ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Payé par lien : quand Stripe retire la somme, PILIQI annule de lui-même le paiement. La facture redevient due et vous êtes prévenu. Si la somme vous est rendue, un nouveau paiement s’enregistre.",
+      "Payé sur votre terminal : ouvrez le paiement dans « Paiements », puis « Contre-passer » (annuler par un paiement inverse), motif « Paiement par carte contesté »."
+     ],
+     "pas": [],
+     "mots": [
+      "litige",
+      "opposition",
+      "fraude",
+      "rétrofacturation",
+      "chargeback"
+     ],
+     "regles": [
+      "IPL45",
+      "PAI35",
+      "PAI53",
+      "PAI55"
+     ],
+     "doute": "Les règles ne disent pas comment répondre à la banque du client (dans Stripe ou auprès de sa propre banque)."
+    }
+   },
+   {
+    "id": "client-dit-lien-ne-marche",
+    "ou": "etablissement",
+    "partie": "etablissement/paiement-en-ligne",
+    "q": "Mon client dit que le lien ne marche plus : pourquoi ?"
+   },
+   {
+    "id": "rembourser-client-paye-par-lien",
+    "ou": "etablissement",
+    "partie": "etablissement/paiement-en-ligne",
+    "q": "Comment rembourser un client qui a payé par le lien ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/relances",
+  "titre": "Réglages · Relances",
+  "regles": [
+   "etablissement/relances.md"
+  ],
+  "ecrans": "ecrans/etablissement-relances.txt",
+  "boutons": [
+   "Enregistrer",
+   "Renvoyer"
+  ],
+  "questions": [
+   {
+    "id": "mettre-route-relances-automatiques",
+    "ou": "etablissement",
+    "partie": "etablissement/relances",
+    "q": "Comment mettre en route les relances automatiques ?"
+   },
+   {
+    "id": "disent-relances-changer-leur-texte",
+    "ou": "etablissement",
+    "partie": "etablissement/relances",
+    "q": "Que disent les relances, et puis-je changer leur texte ?"
+   },
+   {
+    "id": "quand-relances-partent-elles",
+    "ou": "etablissement",
+    "partie": "etablissement/relances",
+    "q": "Quand les relances partent-elles ?"
+   },
+   {
+    "id": "ne-pas-relancer-client",
+    "ou": "etablissement",
+    "partie": "etablissement/relances",
+    "q": "Comment ne pas relancer un client ?"
+   },
+   {
+    "id": "e-mail-nest-pas-arrive",
+    "ou": "etablissement",
+    "partie": "etablissement/relances",
+    "q": "Un e-mail n’est pas arrivé à mon client : comment le savoir ?"
+   },
+   {
+    "id": "penalites-retard-40-sajoutent-ils",
+    "ou": "etablissement",
+    "partie": "etablissement/relances",
+    "q": "Les pénalités de retard et les 40 € s’ajoutent-ils tout seuls ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/factures-et-devis",
+  "titre": "Réglages · Factures et devis",
+  "regles": [
+   "etablissement/factures-et-devis.md"
+  ],
+  "ecrans": "ecrans/etablissement-factures-et-devis.txt",
+  "boutons": [
+   "Déposer un logo",
+   "Enregistrer",
+   "Remplacer",
+   "Retirer"
+  ],
+  "questions": [
+   {
+    "id": "regle-on-factures-devis",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-et-devis",
+    "q": "Que règle-t-on dans « Factures et devis » ?"
+   },
+   {
+    "id": "ajouter-logo",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-et-devis",
+    "q": "Comment ajouter le logo de mon établissement ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Vous le déposez dans les réglages « Factures et devis » de l’établissement. Il s’imprime en tête des factures, devis et avoirs en PDF émis ensuite, pas sur le ticket de caisse ni dans les e-mails."
+     ],
+     "pas": [
+      "Dans l’établissement, ouvrez « Factures et devis ».",
+      "Cliquez sur « Déposer un logo ».",
+      "Choisissez une image PNG ou JPEG de 1 Mo au plus."
+     ],
+     "mots": [
+      "marque",
+      "en-tête",
+      "personnaliser",
+      "enseigne",
+      "charte graphique"
+     ],
+     "regles": [
+      "DOC63",
+      "EAF88"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "aspect-factures",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-et-devis",
+    "q": "Puis-je changer l’aspect de mes factures ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Vous pouvez y ajouter le logo de votre établissement, dans « Factures et devis », avec « Déposer un logo ».",
+      "Il s’imprime en haut des documents au format A4, pas sur le ticket imprimé à la caisse. Il vaut pour les documents émis ensuite : les anciens ne changent pas."
+     ],
+     "pas": [],
+     "mots": [
+      "personnaliser",
+      "couleurs",
+      "modèle",
+      "mise en page",
+      "design"
+     ],
+     "regles": [
+      "DOC63",
+      "CAC104"
+     ],
+     "doute": "Les règles ne prévoient que le logo ; elles ne disent pas en toutes lettres que couleurs et mise en page ne se changent pas."
+    }
+   },
+   {
+    "id": "changer-delai-paiement-habituel",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-et-devis",
+    "q": "Comment changer mon délai de paiement habituel ?"
+   },
+   {
+    "id": "regler-duree-validite-devis",
+    "ou": "etablissement",
+    "partie": "etablissement/factures-et-devis",
+    "q": "Comment régler la durée de validité de mes devis ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/e-reporting",
+  "titre": "E-reporting",
+  "regles": [
+   "etablissement/e-reporting.md"
+  ],
+  "ecrans": "ecrans/etablissement-e-reporting.txt",
+  "boutons": [],
+  "questions": [
+   {
+    "id": "page-e-reporting",
+    "ou": "etablissement",
+    "partie": "etablissement/e-reporting",
+    "q": "À quoi sert la page « E-reporting » ?"
+   },
+   {
+    "id": "ventes-particuliers",
+    "ou": "etablissement",
+    "partie": "etablissement/e-reporting",
+    "q": "Mes ventes aux particuliers sont-elles aussi déclarées ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Oui, par l’e-reporting, la déclaration de ce qui ne passe pas en facture électronique. Dès la date où vous devez émettre en électronique, une fois la société connectée, PILIQI transmet les ventes de chaque journée et les paiements des services (sauf si votre TVA est due dès la facture). Suivez-les dans « E-reporting ».",
+      "Restent à part certaines activités exonérées, comme les soins, et les établissements de Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon."
+     ],
+     "pas": [],
+     "mots": [
+      "B2C",
+      "tickets de caisse",
+      "administration fiscale",
+      "transmission des recettes"
+     ],
+     "regles": [
+      "FEL14",
+      "FEL23",
+      "FEL55",
+      "FEL61",
+      "FEL92",
+      "FEL94",
+      "FEL100",
+      "FEL17"
+     ],
+     "doute": "La date de départ de l’e-reporting se déduit de FEL100 et de l’écran N9.1 ; les règles ne disent pas s’il commence plus tôt pour une société qui anticipe l’émission."
+    }
+   },
+   {
+    "id": "transmission-erreur",
+    "ou": "etablissement",
+    "partie": "etablissement/e-reporting",
+    "q": "Une transmission est en erreur : que dois-je faire ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/produits",
+  "titre": "Produits",
+  "regles": [
+   "etablissement/produits.md"
+  ],
+  "ecrans": "ecrans/etablissement-produits.txt",
+  "boutons": [
+   "Ajouter un produit (comptage)",
+   "Appliquer le prix du barème",
+   "Archiver (catégorie ou unité)",
+   "Archiver (fiche)",
+   "Archiver le modèle",
+   "Créer",
+   "Créer la catégorie",
+   "Créer le modèle",
+   "Créer l’unité",
+   "Détacher",
+   "Enregistrer",
+   "Enregistrer le brouillon",
+   "Joindre l’attestation",
+   "Joindre une pièce",
+   "Rattacher",
+   "Renommer",
+   "Restaurer (catégorie ou unité)",
+   "Restaurer (fiche)",
+   "Sauvegarder les modifications",
+   "Supprimer le brouillon",
+   "Valider la fiche",
+   "Valider le comptage"
+  ],
+  "questions": [
+   {
+    "id": "produits-automatiques",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Faut-il créer mes produits un par un ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Non. Quand vous validez une facture d’achat, PILIQI crée les produits qui n’existaient pas, avec leur prix de vente si le calcul automatique est activé. L’inventaire d’ouverture et le livre de police en créent aussi.",
+      "Les services et les articles que vous fabriquez, eux, se créent à la main ou s’importent d’un fichier."
+     ],
+     "pas": [],
+     "mots": [
+      "fiche article",
+      "catalogue",
+      "référence",
+      "importer ma liste",
+      "saisie des articles"
+     ],
+     "regles": [
+      "ACS22",
+      "PTV22",
+      "PTV38",
+      "CAT38",
+      "CAT55",
+      "PTV23",
+      "CAT76",
+      "CAT77"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "retrouver-produit-voir-stock",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment retrouver un produit et voir son stock ?"
+   },
+   {
+    "id": "creer-article-fabrique",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment créer un article que je fabrique ?"
+   },
+   {
+    "id": "changer-prix",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Puis-je changer un prix moi-même ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Oui. Ouvrez la fiche du produit, choisissez « Modifier », saisissez le prix, puis « Sauvegarder les modifications ». Sous votre prix d’achat, PILIQI vous avertit : la revente à perte est interdite, sauf exceptions.",
+      "Après un nouvel achat, rien ne change tout seul : « Prix à revoir » s’affiche si le barème donne un autre prix."
+     ],
+     "pas": [],
+     "mots": [
+      "tarif",
+      "augmenter",
+      "modifier le montant",
+      "étiquette",
+      "promotion"
+     ],
+     "regles": [
+      "CAT54",
+      "CAT70",
+      "PTV22",
+      "PTV29",
+      "PTV35"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "veut-dire-prix-revoir",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Que veut dire « Prix à revoir » ?"
+   },
+   {
+    "id": "stock-vide",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Puis-je vendre un article qui n’est plus en stock ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Oui, si votre compte a l’autorisation de vendre sans stock : PILIQI vous avertit avant de valider, et la quantité reste négative jusqu’à un achat ou un comptage. Sans elle, la vente est refusée.",
+      "Un objet d’occasion ne se vend jamais sans stock. Les articles que vous fabriquez se vendent sans contrôle de stock."
+     ],
+     "pas": [],
+     "mots": [
+      "rupture",
+      "quantité à zéro",
+      "stock négatif",
+      "épuisé",
+      "vente bloquée"
+     ],
+     "regles": [
+      "ACS67",
+      "ACS69",
+      "ACS70"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "compter-stock",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment compter mon stock ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Avec une fiche de comptage, pour tout le stock ou une partie, hors objets d’occasion. À la validation, PILIQI ajuste le stock. Un gros écart demande une note.",
+      "Le stock que vous avez au départ se saisit dans « Inventaire d’ouverture »."
+     ],
+     "pas": [
+      "Ouvrez « Produits », puis « Nouveau comptage ».",
+      "Saisissez les quantités comptées.",
+      "Choisissez « Valider le comptage »."
+     ],
+     "mots": [
+      "inventaire",
+      "recensement",
+      "différence",
+      "fin d’année",
+      "douchette"
+     ],
+     "regles": [
+      "ACS72",
+      "ACS75",
+      "ACS76",
+      "ACS77",
+      "ACS22",
+      "ACS37"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "corriger-stock-dun-seul-produit",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment corriger le stock d’un seul produit ?"
+   },
+   {
+    "id": "article-casse",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Un article est cassé, perdu ou volé : comment le sortir du stock ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Faites une fiche de casse. PILIQI sort le produit du stock et calcule la TVA à reverser quand il y en a."
+     ],
+     "pas": [
+      "Ouvrez « Produits », puis « Nouvelle fiche de casse ».",
+      "Ajoutez le produit et la quantité.",
+      "Choisissez « Destruction », « Perte » ou « Vol », et donnez les précisions demandées.",
+      "Joignez la pièce utile : constat, photo ou récépissé de plainte.",
+      "Choisissez « Valider la fiche »."
+     ],
+     "mots": [
+      "périmé",
+      "démarque",
+      "abîmé",
+      "cambriolage",
+      "jeter"
+     ],
+     "regles": [
+      "ACS72",
+      "ACS75",
+      "ACS78",
+      "ACS79"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "noter-don-marchandises",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment noter un don de marchandises ?"
+   },
+   {
+    "id": "jai-pris-article-moi-sortir",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "J’ai pris un article pour moi : comment le sortir du stock ?"
+   },
+   {
+    "id": "creer-categorie-unite-vente",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment créer une catégorie ou une unité de vente ?"
+   },
+   {
+    "id": "grouper-modeles",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment grouper des produits par modèle ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Un modèle réunit les fiches qui ne diffèrent que par la taille et la couleur. Chacune garde son prix et son stock."
+     ],
+     "pas": [
+      "Ouvrez « Produits », puis « Grouper par modèle ».",
+      "Choisissez « Nouveau modèle », puis « Créer le modèle ».",
+      "Rattachez chaque produit avec « Rattacher à un modèle »."
+     ],
+     "mots": [
+      "déclinaisons",
+      "variantes",
+      "pointure",
+      "famille",
+      "coloris"
+     ],
+     "regles": [
+      "CAT51",
+      "CAT52"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "retirer-produit",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment ne plus vendre un produit ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Archivez sa fiche : elle n’est plus proposée, reste lisible sur les anciens documents et peut se restaurer. Elle ne se supprime pas.",
+      "Pour un service, décochez « Proposé à la caisse ». Un objet d’occasion vendu quitte de lui-même les produits à vendre."
+     ],
+     "pas": [
+      "Ouvrez « Produits » et la fiche à retirer.",
+      "Choisissez « Archiver »."
+     ],
+     "mots": [
+      "supprimer un article",
+      "effacer",
+      "désactiver",
+      "fin de série",
+      "masquer"
+     ],
+     "regles": [
+      "CAT31",
+      "CAT35",
+      "CAT36",
+      "CAT42"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "imprimer-etiquette-utiliser-code-barres",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment imprimer une étiquette ou utiliser un code-barres ?"
+   },
+   {
+    "id": "etre-prevenu-quand-stock-bas",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Comment être prévenu quand le stock est bas ?"
+   },
+   {
+    "id": "dou-vient-cout-dachat-dun",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "D’où vient le coût d’achat d’un produit ?"
+   },
+   {
+    "id": "voir-toutes-entrees-sorties-dun",
+    "ou": "etablissement",
+    "partie": "etablissement/produits",
+    "q": "Où voir toutes les entrées et sorties d’un produit ?"
+   }
+  ]
+ },
+ {
+  "partie": "etablissement/services",
+  "titre": "Services",
+  "regles": [
+   "etablissement/services.md"
+  ],
+  "ecrans": "ecrans/etablissement-services.txt",
+  "boutons": [
+   "Créer",
+   "Enregistrer",
+   "Importer 2 articles fabriqués",
+   "Importer 2 services"
+  ],
+  "questions": [
+   {
+    "id": "ajouter-service",
+    "ou": "etablissement",
+    "partie": "etablissement/services",
+    "q": "Comment ajouter un service ou une prestation ?",
+    "reprise": true,
+    "ancienne": {
+     "r": [
+      "Un service se crée dans « Services » et n’a pas de stock. Son prix de référence est celui que la vente reprend."
+     ],
+     "pas": [
+      "Ouvrez « Services », puis « Nouveau service ».",
+      "Saisissez son nom, son prix et sa TVA.",
+      "Choisissez « Créer »."
+     ],
+     "mots": [
+      "main d’œuvre",
+      "forfait",
+      "réparation",
+      "tarif horaire",
+      "acte"
+     ],
+     "regles": [
+      "CAT35",
+      "CAT55",
+      "CAT59",
+      "PTV73",
+      "PTV40"
+     ],
+     "doute": ""
+    }
+   },
+   {
+    "id": "choisir-tva-dun-service",
+    "ou": "etablissement",
+    "partie": "etablissement/services",
+    "q": "Comment choisir la TVA d’un service ?"
+   },
+   {
+    "id": "importer-services-plats-depuis-fichier",
+    "ou": "etablissement",
+    "partie": "etablissement/services",
+    "q": "Comment importer mes services ou mes plats depuis un fichier ?"
+   },
+   {
+    "id": "place-emporter-regler-plat",
+    "ou": "etablissement",
+    "partie": "etablissement/services",
+    "q": "Sur place ou à emporter : comment régler un plat ?"
+   },
+   {
+    "id": "changer-prix-dun-service-ne",
+    "ou": "etablissement",
+    "partie": "etablissement/services",
+    "q": "Comment changer le prix d’un service ou ne plus le vendre ?"
+   }
+  ]
+ }
+]

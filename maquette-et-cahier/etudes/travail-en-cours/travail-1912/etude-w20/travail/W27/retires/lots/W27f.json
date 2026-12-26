@@ -1,0 +1,478 @@
+{
+ "lot": "W27f",
+ "objet": "SAS Atelier Morel (une caisse au comptoir à Grands Champs), formule propre de SAS Logistique Rivage (aucune caisse), et ce qui ne sert pas à une société : lignes grisées et fenêtre qui prévient (EI Atelier Royer, nouvelle société fictive).",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27f/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [
+  {
+   "id": "W27f-1",
+   "ecran": "Premières étapes de EI Atelier Royer (nouvelle société fictive, à ajouter aux données fixes : entrepreneur individuel N. Royer, SIREN 010 347 201, régime micro-BIC sans régime réel à venir, franchise en base de TVA sans sortie à venir, un établissement ROY · Atelier Royer en métropole, aucune des six cases d'activité cochée, formule Simple à 13,00 € HT par mois, 15,60 € TTC, sans caisse au comptoir), étape « Votre formule » : les quatre formules restent choisissables ; dans « Ce qu'il vous faut », les lignes qui ne servent pas sont grisées avec leur raison et leur case ne se coche pas : « Comptabilité générale » grisée : « Au régime micro, la loi vous en dispense. » ; « TVA de chaque mois et déclaration CA3 » grisée : « En franchise en base, vous ne déclarez pas de TVA. » ; « Quantités proposées depuis le stock bas » grisée : « Aucun de vos établissements n'a coché « Revente d'articles ». » ; « Formule proposée : la Simple, 13,00 € HT par mois (15,60 € TTC). » ; « Vous choisirez à la validation si votre établissement a une caisse au comptoir : 20,00 € HT par mois. »",
+   "page_nouvelle": "N24.20-premieres-etapes-lignes-grisees",
+   "dossier": "images-module-24",
+   "who": "N. Royer, propriétaire de EI Atelier Royer",
+   "depart": {
+    "page": null,
+    "chemin": "",
+    "compte": "N. Royer, propriétaire de EI Atelier Royer",
+    "libelle": "(première page de la société après son inscription)",
+    "menu": "aucun"
+   },
+   "raison": "abonnements-formules.md l. 56 (aucune formule ne se bloque ; ligne grisée avec sa raison ; formule proposée sans elle ; fenêtre « Garder la [formule proposée] » / « Choisir la [formule] ») ; abonnements-formules.md l. 55 (rangée « Caisses au comptoir » de « Changer votre formule et vos options » ; premières étapes et « Vérification » : le prix seul)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:N24.11-premieres-etapes-votre-formule (étape « Votre formule »)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [],
+   "contenu_exige": [
+    "Au régime micro, la loi vous en dispense.",
+    "En franchise en base, vous ne déclarez pas de TVA.",
+    "Revente d'articles",
+    "13,00 € HT",
+    "15,60 €"
+   ],
+   "contenu_interdit": [
+    "Atelier Roux"
+   ]
+  },
+  {
+   "id": "W27f-2",
+   "ecran": "Fenêtre « Changer votre formule et vos options » de EI Atelier Royer (validée, Simple) : les quatre formules sont choisissables, aucune n'est bloquée ; les lignes qui ne servent pas sont grisées avec leur raison : « Comptabilité générale » grisée : « Au régime micro, la loi vous en dispense. » ; « TVA de chaque mois et déclaration CA3 » grisée : « En franchise en base, vous ne déclarez pas de TVA. » ; « Quantités proposées depuis le stock bas » grisée : « Aucun de vos établissements n'a coché « Revente d'articles ». » ; bandeau « La Simple a tout ce qui vous sert. » ; rangée « Caisses au comptoir » : « ROY · Atelier Royer », interrupteur désactivé, 20,00 € HT par mois ; prix actuel 13,00 € HT par mois.",
+   "page_nouvelle": "N24.20-changer-votre-formule-lignes-grisees",
+   "dossier": "images-module-24",
+   "who": "N. Royer, propriétaire de EI Atelier Royer",
+   "depart": {
+    "page": "N24.20-premieres-etapes-lignes-grisees",
+    "chemin": "images-module-24/N24.20-premieres-etapes-lignes-grisees.html",
+    "compte": "N. Royer, propriétaire de EI Atelier Royer",
+    "libelle": "Changer votre formule et vos options",
+    "menu": "contenu",
+    "nouvelle": true
+   },
+   "raison": "abonnements-formules.md l. 56 (aucune formule ne se bloque ; ligne grisée avec sa raison ; formule proposée sans elle ; fenêtre « Garder la [formule proposée] » / « Choisir la [formule] ») ; abonnements-formules.md l. 55",
+   "modeles_vus_par_un_autre_compte": [
+    "24:N24.10-changer-votre-formule-fenetre"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Complète",
+     "cible": "24:N24.20-choisir-la-complete-avertissement"
+    }
+   ],
+   "contenu_exige": [
+    "Au régime micro, la loi vous en dispense.",
+    "En franchise en base, vous ne déclarez pas de TVA.",
+    "La Simple a tout ce qui vous sert.",
+    "Caisses au comptoir",
+    "13,00 € HT"
+   ],
+   "contenu_interdit": []
+  },
+  {
+   "id": "W27f-3",
+   "ecran": "Fenêtre ouverte en choisissant la Complète dans la fenêtre précédente : « Ce qui ne vous sert pas dans la Complète : la comptabilité générale (au régime micro, la loi vous en dispense) ; la TVA de chaque mois et la CA3 (en franchise en base, vous ne déclarez pas de TVA) ; les quantités proposées depuis le stock bas. Ce qui vous sert encore : [les fonctions de la Complète qui servent à la société, selon abonnements-formules.md]. » ; « La Complète : 79,00 € HT par mois (94,80 € TTC), au lieu de 13,00 € HT. » ; boutons « Garder la Simple » (principal) et « Choisir la Complète » (secondaire) ; rien n'est bloqué.",
+   "page_nouvelle": "N24.20-choisir-la-complete-avertissement",
+   "dossier": "images-module-24",
+   "who": "N. Royer, propriétaire de EI Atelier Royer",
+   "depart": {
+    "page": "N24.20-changer-votre-formule-lignes-grisees",
+    "chemin": "images-module-24/N24.20-changer-votre-formule-lignes-grisees.html",
+    "compte": "N. Royer, propriétaire de EI Atelier Royer",
+    "libelle": "Complète",
+    "menu": "contenu",
+    "nouvelle": true
+   },
+   "raison": "abonnements-formules.md l. 56 (aucune formule ne se bloque ; ligne grisée avec sa raison ; formule proposée sans elle ; fenêtre « Garder la [formule proposée] » / « Choisir la [formule] »)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:N24.14-changer-votre-formule-prendre-la-complete (fenêtre de choix)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Garder la Simple",
+     "cible": "24:N24.20-changer-votre-formule-lignes-grisees"
+    },
+    {
+     "libelle": "Choisir la Complète",
+     "cible": "24:N24.20-changer-votre-formule-lignes-grisees"
+    }
+   ],
+   "contenu_exige": [
+    "Garder la Simple",
+    "Choisir la Complète",
+    "79,00 € HT",
+    "94,80 €",
+    "13,00 € HT"
+   ],
+   "contenu_interdit": []
+  }
+ ],
+ "pages_a_corriger": [
+  {
+   "id": "W27f-C1",
+   "page": "N24.1-abonnement-suspendue-pour-impaye",
+   "chemin": "images-module-24/N24.1-abonnement-suspendue-pour-impaye.html",
+   "who": "Rechercher Ctrl K 1 JM J. Morel Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "84,00 € HT par mois"
+    },
+    {
+     "texte": "100,80"
+    },
+    {
+     "texte": "43,68"
+    },
+    {
+     "texte": "245,28"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "104,00 € HT par mois"
+    },
+    {
+     "texte": "124,80"
+    },
+    {
+     "texte": "54,08"
+    },
+    {
+     "texte": "303,68"
+    },
+    {
+     "texte": "vos options : 1 caisse au comptoir et 1 compte en plus"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C2",
+   "page": "N24.1-abonnement-resiliee",
+   "chemin": "images-module-24/N24.1-abonnement-resiliee.html",
+   "who": "Rechercher Ctrl K 1 JM J. Morel Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "84,00 € HT par mois"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "104,00 € HT par mois"
+    },
+    {
+     "texte": "vos options : 1 caisse au comptoir et 1 compte en plus"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C3",
+   "page": "N24.1-abonnement-suspendue-par-l-editeur",
+   "chemin": "images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html",
+   "who": "Rechercher Ctrl K 1 JM J. Morel Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "84,00 € HT par mois"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "104,00 € HT par mois"
+    },
+    {
+     "texte": "vos options : 1 caisse au comptoir et 1 compte en plus"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C4",
+   "page": "N24.5-reactiver-fenetre",
+   "chemin": "images-module-24/N24.5-reactiver-fenetre.html",
+   "who": "Rechercher Ctrl K 1 JM J. Morel Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "84,00 € HT par mois"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "104,00 € HT par mois"
+    },
+    {
+     "texte": "vos options : 1 caisse au comptoir et 1 compte en plus"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C5",
+   "page": "N24.5-reactiver-refus-societe-effacee",
+   "chemin": "images-module-24/N24.5-reactiver-refus-societe-effacee.html",
+   "who": "Rechercher Ctrl K 1 JM J. Morel Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "84,00 € HT par mois"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "104,00 € HT par mois"
+    },
+    {
+     "texte": "vos options : 1 caisse au comptoir et 1 compte en plus"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C6",
+   "page": "N24.5-reactiver-refus-societe-revoquee",
+   "chemin": "images-module-24/N24.5-reactiver-refus-societe-revoquee.html",
+   "who": "Rechercher Ctrl K 1 JM J. Morel Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "84,00 € HT par mois"
+    },
+    {
+     "texte": "votre option : 1 compte en plus"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "104,00 € HT par mois"
+    },
+    {
+     "texte": "vos options : 1 caisse au comptoir et 1 compte en plus"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C7",
+   "page": "EM24.5-email-mise-en-demeure-resolution",
+   "chemin": "images-module-24/EM24.5-email-mise-en-demeure-resolution.html",
+   "who": "H. Morel, propriétaire de SAS Atelier Morel (e-mail reçu)",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "303,68"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C8",
+   "page": "EM24.6-email-societe-suspendue-pour-impaye",
+   "chemin": "images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html",
+   "who": "H. Morel, propriétaire de SAS Atelier Morel (e-mail reçu)",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "100,80"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "124,80"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C9",
+   "page": "EM24.7-email-societe-de-nouveau-active",
+   "chemin": "images-module-24/EM24.7-email-societe-de-nouveau-active.html",
+   "who": "H. Morel, propriétaire de SAS Atelier Morel (e-mail reçu)",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "303,68"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C10",
+   "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire",
+   "chemin": "images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire.html",
+   "who": "JM J. Morel Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.2-societe-suspendue-pour-impaye-proprietaire.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "303,68"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C11",
+   "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur",
+   "chemin": "images-module-1c/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html",
+   "who": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.2-societe-suspendue-pour-impaye-administrateur.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "303,68"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C12",
+   "page": "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur",
+   "chemin": "images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html",
+   "who": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.2-societe-suspendue-pour-impaye-administrateur.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "245,28"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "303,68"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C13",
+   "page": "images-module-24-E24.3-societe-resiliee-factures-et-reactivation",
+   "chemin": "images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html",
+   "who": "Rechercher Ctrl K 1 JM J. Morel Propriétaire · SAS Atelier Morel",
+   "ce_qui_change": "SAS Atelier Morel : 84,00 → 104,00 € HT par mois ; factures -000009 et -000010 : 100,80 → 124,80 € TTC chacune ; -000011 (01 au 13/11, 13 jours sur 30) : 36,40 → 45,07 € HT, 43,68 → 54,08 € TTC ; reste dû 245,28 → 303,68 € ; ligne « Caisse au comptoir · Grands Champs » sous la formule là où les lignes se détaillent ; les mois résiliés ou suspendus restent à 0,00 €.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "",
+   "figees": [
+    "images-module-24/E24.3-societe-resiliee-factures-et-reactivation.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "100,80"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "124,80"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C14",
+   "page": "N24.1-abonnement-formule-propre",
+   "chemin": "images-module-24/N24.1-abonnement-formule-propre.html",
+   "who": "Rechercher Ctrl K 1 CD C. Delmas Propriétaire · SAS Logistique Rivage",
+   "ce_qui_change": "Bloc « Votre formule propre » : sous « Option « compte en plus » 5,00 € HT par mois », la ligne « Option « caisse au comptoir » 20,00 € HT par mois ». Aucune caisse active : pas de ligne de caisse dans « Ce mois-ci » ; total 320,00 € HT inchangé. Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "abonnements-formules.md l. 54 (même prix dans chaque formule) ; caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Option « caisse au comptoir » 20,00 € HT par mois"
+    }
+   ]
+  },
+  {
+   "id": "W27f-C15",
+   "page": "N24.10-changer-votre-formule-formule-propre",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+   "who": "Rechercher Ctrl K 1 CD C. Delmas Propriétaire · SAS Logistique Rivage",
+   "ce_qui_change": "Rangée « Caisses au comptoir » : les six établissements ouverts (LYV, MAR, BDX, LIL, NAN, STR), interrupteurs désactivés, 20,00 € HT par mois chacun, « Aucune caisse au comptoir : 0,00 € HT par mois » ; le total reste 320,00 € HT. Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "abonnements-formules.md l. 55 ; caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Caisses au comptoir"
+    },
+    {
+     "texte": "Aucune caisse au comptoir"
+    }
+   ]
+  }
+ ]
+}

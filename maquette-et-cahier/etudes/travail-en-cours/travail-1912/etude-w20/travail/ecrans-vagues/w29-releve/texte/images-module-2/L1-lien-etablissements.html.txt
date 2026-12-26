@@ -1,0 +1,48 @@
+Votre lien · établissements
+P PILIQI
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 4 sur 6 Après votre e-mail
+Établissements
+Vos établissements
+Cochez ceux que vous gérez dans PILIQI, un SIRET chacun, et confirmez ce qu'ils font.
+BRASSERIE DU QUAI
+SIREN 006 371 298 · SAS · lu au répertoire Sirene le 03/12/2027
+Adresse confirmée
+Établissements actifs de votre SIREN
+[CASE cochee] Brasserie du Quai Siège 8 quai des Tonneliers, 33000 Bordeaux
+006 371 298 00016 · 56.11G Restauration traditionnelle
+Code
+[CHAMP BRA]
+Court, unique dans la société : il entre dans tous les numéros de l'établissement.
+Ses numéros FAC- BRA -2027-000001 Ce que cet établissement fait Cochées d'après son code d'activité 56.11G : changez-les si besoin.
+[CASE] Revente d'articles
+[CASE] Objets d'occasion
+[CASE cochee] Restauration
+[CASE] Hébergement
+[CASE] Chantiers
+[CASE] Location
+[CASE cochee] Cave du Quai 14 rue des Tonneliers, 33000 Bordeaux
+006 371 298 00024 · 47.25Y Commerce de détail de boissons
+Code
+[CHAMP CAV]
+Court, unique dans la société : il entre dans tous les numéros de l'établissement.
+Ses numéros FAC- CAV -2027-000001 Ce que cet établissement fait Cochées d'après son code d'activité 47.25Y : changez-les si besoin.
+[CASE cochee] Revente d'articles
+[CASE] Objets d'occasion
+[CASE] Restauration
+[CASE] Hébergement
+[CASE] Chantiers
+[CASE] Location
+[CASE] Traiteur du Quai 3 rue Lafaurie, 33300 Bordeaux
+006 371 298 00032 · 56.21Y Activités de traiteur événementiel
+Un établissement absent de la liste ? Saisir un NIC .
+Choisissez au moins un établissement : une société naît avec au moins un établissement. Les autres se créent ensuite dans l'espace de la société.
+Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

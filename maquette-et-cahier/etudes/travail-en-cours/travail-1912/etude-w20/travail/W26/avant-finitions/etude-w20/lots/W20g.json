@@ -1,0 +1,1555 @@
+{
+ "lot": "W20g",
+ "ecrans": [
+  {
+   "id": "E024",
+   "ecran": "Page « Dossiers » vue par PR Paul R.",
+   "page_nouvelle": "N13.2-page-dossiers-vue-pr-paul-r",
+   "dossier": "images-module-13",
+   "nb_boutons": 20,
+   "parties": {
+    "13": 20
+   },
+   "depart": {
+    "page": "R13.2-accueil-chef-de-mission",
+    "chemin": "images-module-13/R13.2-accueil-chef-de-mission.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Dossiers",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Dossiers » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:R13.3-dossiers-membre",
+     "compte": "IB Inès B. Membre du cabinet",
+     "titre": "Dossiers · membre"
+    },
+    {
+     "page": "13:R13.3-dossiers-proprietaire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossiers · propriétaire"
+    },
+    {
+     "page": "13:R13.3-dossiers-vide",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossiers · aucun dossier"
+    },
+    {
+     "page": "18:N18.7-foyer-fiscal-echeances-et-notes",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Foyer fiscal · échéances et notes"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.2-accueil-chef-de-mission",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "R13.5-identite-du-cabinet-membre",
+     "libelle": "Dossiers",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "R13.5-identite-du-cabinet-membre",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-dossier-sans-signataire-membre",
+     "libelle": "Dossiers",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-dossier-sans-signataire-membre",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-double-authentification",
+     "libelle": "Dossiers",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-double-authentification",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-exercice-clos",
+     "libelle": "Dossiers",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-exercice-clos",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-lien-insuffisant",
+     "libelle": "Dossiers",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-lien-insuffisant",
+     "libelle": "Portefeuille",
+     "compte": "PR Paul R. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E049",
+   "ecran": "Page « Accueil » vue par IB Inès B.",
+   "page_nouvelle": "N13.3-page-accueil-vue-ib-ines-b",
+   "dossier": "images-module-13",
+   "nb_boutons": 12,
+   "parties": {
+    "13": 12
+   },
+   "depart": {
+    "page": "R13.3-dossiers-membre",
+    "chemin": "images-module-13/R13.3-dossiers-membre.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « accueil du cabinet » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.3-dossiers-membre",
+     "libelle": "Accueil",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "R13.4-membres-vue-membre",
+     "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "R13.4-membres-vue-membre",
+     "libelle": "Accueil",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-geste-refuse-par-le-role",
+     "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-geste-refuse-par-le-role",
+     "libelle": "Accueil",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "Accueil",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-comptes",
+     "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-comptes",
+     "libelle": "Accueil",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-controles",
+     "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-controles",
+     "libelle": "Accueil",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E050",
+   "ecran": "Retrait d’une personne de l’expert-comptable déclaré (confirmation)",
+   "page_nouvelle": "N13.2-retrait-personne-expert-comptable-declare-confir",
+   "dossier": "images-module-13",
+   "nb_boutons": 12,
+   "parties": {
+    "13": 12
+   },
+   "depart": {
+    "page": "E13.2-ajouter-une-personne",
+    "chemin": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la confirmation ni la liste après le retrait",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "E13.2-ajouter-une-personne",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-ajouter-une-personne",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-ajouter-une-personne",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Retirer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E059",
+   "ecran": "Page « Membres et équipes » vue par PR Paul R.",
+   "page_nouvelle": "N13.2-page-membres-equipes-vue-pr-paul-r",
+   "dossier": "images-module-13",
+   "nb_boutons": 10,
+   "parties": {
+    "13": 10
+   },
+   "depart": {
+    "page": "R13.2-accueil-chef-de-mission",
+    "chemin": "images-module-13/R13.2-accueil-chef-de-mission.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "Membres et équipes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Membres et équipes » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:N13.1-fiche-d-un-membre",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-qualite-radiee",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre radié de l’Ordre"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-retire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre retiré"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-sans-role",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre sans rôle"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.5-identite-du-cabinet-membre",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-dossier-sans-signataire-membre",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-double-authentification",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-exercice-clos",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-lien-insuffisant",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-remise-du-fec",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-sans-signataire",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-dans-piliqi",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+     "libelle": "Membres et équipes",
+     "compte": "PR Paul R. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E083",
+   "ecran": "Banque du dossier après la validation des propositions (opérations rapprochées)",
+   "page_nouvelle": "N13.4-banque-dossier-apres-validation-propositions-ope",
+   "dossier": "images-module-13",
+   "nb_boutons": 7,
+   "parties": {
+    "13": 7
+   },
+   "depart": {
+    "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+    "chemin": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Valider les 11 propositions prêtes",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’état après validation d’une proposition",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "Valider",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E095",
+   "ecran": "Page « Identité du cabinet » vue par IB Inès B.",
+   "page_nouvelle": "N13.3-page-identite-cabinet-vue-ib-ines-b",
+   "dossier": "images-module-13",
+   "nb_boutons": 6,
+   "parties": {
+    "13": 6
+   },
+   "depart": {
+    "page": "R13.3-dossiers-membre",
+    "chemin": "images-module-13/R13.3-dossiers-membre.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Identité du cabinet",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Identité du cabinet » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:R13.5-identite-du-cabinet",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Identité du cabinet · propriétaire"
+    },
+    {
+     "page": "13:R13.5-identite-du-cabinet-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Identité du cabinet · membre"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.4-membres-vue-membre",
+     "libelle": "Identité du cabinet",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-geste-refuse-par-le-role",
+     "libelle": "Identité du cabinet",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "Identité du cabinet",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-comptes",
+     "libelle": "Identité du cabinet",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-controles",
+     "libelle": "Identité du cabinet",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E096",
+   "ecran": "Page « 0702 Maison Ferrand » vue par IB Inès B.",
+   "page_nouvelle": "N13.3-page-0702-maison-ferrand-vue-ib-ines-b",
+   "dossier": "images-module-13",
+   "nb_boutons": 6,
+   "parties": {
+    "13": 6
+   },
+   "depart": {
+    "page": "R13.3-dossiers-membre",
+    "chemin": "images-module-13/R13.3-dossiers-membre.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "0702 Maison Ferrand",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « 0702 Maison Ferrand » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:N13.2-dossier-sans-signataire-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Dossier sans signataire · membre"
+    },
+    {
+     "page": "13:N13.2-dossier-sans-signataire-proprietaire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossier sans signataire · propriétaire"
+    },
+    {
+     "page": "13:N13.4-comptabilite-sans-signataire",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Comptabilité du dossier · sans signataire"
+    },
+    {
+     "page": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossier d’un client lié · fiche, réglages fiscaux de la société"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.4-membres-vue-membre",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-geste-refuse-par-le-role",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-comptes",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-controles",
+     "libelle": "0702 Maison Ferrand",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E097",
+   "ecran": "Page « 0731 Café Rivoli » vue par IB Inès B.",
+   "page_nouvelle": "N13.3-page-0731-cafe-rivoli-vue-ib-ines-b",
+   "dossier": "images-module-13",
+   "nb_boutons": 6,
+   "parties": {
+    "13": 6
+   },
+   "depart": {
+    "page": "R13.3-dossiers-membre",
+    "chemin": "images-module-13/R13.3-dossiers-membre.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "0731 Café Rivoli",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « 0731 Café Rivoli » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:N13.4-comptabilite-lien-termine",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Comptabilité du dossier · lien terminé"
+    },
+    {
+     "page": "13:R13.3-dossier-lien-termine",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossier · lien terminé"
+    },
+    {
+     "page": "15:R15.1-echanges-lien-termine",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Échanges du dossier · lien terminé"
+    },
+    {
+     "page": "16:R16.1-synthese-lien-termine",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Synthèse · lien terminé"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.4-membres-vue-membre",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-geste-refuse-par-le-role",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-banque",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-comptes",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-tenue-par-le-cabinet-controles",
+     "libelle": "0731 Café Rivoli",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E098",
+   "ecran": "Nouveau lien envoyé à une personne de l’expert-comptable déclaré (confirmation)",
+   "page_nouvelle": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+   "dossier": "images-module-13",
+   "nb_boutons": 6,
+   "parties": {
+    "13": 6
+   },
+   "depart": {
+    "page": "E13.2-ajouter-une-personne",
+    "chemin": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Envoyer un nouveau lien",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "E13.2-ajouter-une-personne",
+     "libelle": "Envoyer un nouveau lien",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Envoyer un nouveau lien",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Envoyer un nouveau lien",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Envoyer un nouveau lien",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Envoyer un nouveau lien",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E099",
+   "ecran": "Page « Liaison et partage » vue par NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+   "page_nouvelle": "N13.2-page-liaison-partage-vue-nl-n-lebrun-proprietair",
+   "dossier": "images-module-13",
+   "nb_boutons": 6,
+   "parties": {
+    "13": 6
+   },
+   "depart": {
+    "page": "E13.2-cabinet-comptable-cabinet-lie-verifie",
+    "chemin": "images-module-1d/images-module-13-E13.2-cabinet-comptable-cabinet-lie-verifie.html",
+    "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+    "libelle": "Liaison et partage",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Liaison et partage » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:E13.1-liaison-et-partage-cabinet-lie",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Liaison et partage · cabinet lié"
+    },
+    {
+     "page": "13:F13.16-dossier-sans-signataire",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Liaison et partage · dossier sans signataire"
+    },
+    {
+     "page": "13:F13.16-equipe-lue-par-le-lien",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+     "titre": "Liaison et partage · équipe lue par le lien"
+    },
+    {
+     "page": "09:E9.14-liaison-et-partage-facture-electronique",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Liaison et partage · factures électroniques, statuts et périodes"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "E13.2-declarer-un-autre-expert-comptable",
+     "libelle": "Liaison et partage",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-designer-un-autre-cabinet",
+     "libelle": "Liaison et partage",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-fin-du-lien",
+     "libelle": "Liaison et partage",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "13",
+     "page": "F13.17-ont-acces-equipe-du-dossier",
+     "libelle": "Liaison et partage",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "13",
+     "page": "F13.19-code-avant-enregistrer-et-fin-du-lien",
+     "libelle": "Liaison et partage",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    }
+   ]
+  },
+  {
+   "id": "E117",
+   "ecran": "Fenêtre « Redonner l’accès » à un membre (en présence du membre)",
+   "page_nouvelle": "N13.1-fenetre-redonner-acces-membre-presence-membre",
+   "dossier": "images-module-13",
+   "nb_boutons": 5,
+   "parties": {
+    "13": 5
+   },
+   "depart": {
+    "page": "N13.1-declarer-la-qualite",
+    "chemin": "images-module-13/N13.1-declarer-la-qualite.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Redonner l’accès",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre cette fenêtre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "N13.1-fiche-d-un-membre",
+     "libelle": "Redonner l’accès",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.1-fiche-membre-qualite-radiee",
+     "libelle": "Redonner l’accès",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.1-fiche-membre-sans-role",
+     "libelle": "Redonner l’accès",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.3-retirer-un-membre",
+     "libelle": "Redonner l’accès",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E128",
+   "ecran": "Page « Dossiers » vue par SV Sarah V.",
+   "page_nouvelle": "N13.2-page-dossiers-vue-sv-sarah-v",
+   "dossier": "images-module-13",
+   "nb_boutons": 4,
+   "parties": {
+    "13": 4
+   },
+   "depart": {
+    "page": "R13.2-accueil-assistante-paie",
+    "chemin": "images-module-13/R13.2-accueil-assistante-paie.html",
+    "compte": "SV Sarah V. Membre du cabinet",
+    "libelle": "Dossiers",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Dossiers » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:R13.3-dossiers-membre",
+     "compte": "IB Inès B. Membre du cabinet",
+     "titre": "Dossiers · membre"
+    },
+    {
+     "page": "13:R13.3-dossiers-proprietaire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossiers · propriétaire"
+    },
+    {
+     "page": "13:R13.3-dossiers-vide",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossiers · aucun dossier"
+    },
+    {
+     "page": "18:N18.7-foyer-fiscal-echeances-et-notes",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Foyer fiscal · échéances et notes"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.2-accueil-assistante-paie",
+     "libelle": "Portefeuille",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-assistant-brouillard",
+     "libelle": "Dossiers",
+     "compte": "SV Sarah V. Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-assistant-brouillard",
+     "libelle": "Portefeuille",
+     "compte": "SV Sarah V. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E129",
+   "ecran": "Page « Dossiers » vue par LG L. Garnier",
+   "page_nouvelle": "N13.2-page-dossiers-vue-lg-garnier",
+   "dossier": "images-module-13",
+   "nb_boutons": 4,
+   "parties": {
+    "13": 4
+   },
+   "depart": {
+    "page": "R13.2-accueil-membre-sans-role",
+    "chemin": "images-module-13/R13.2-accueil-membre-sans-role.html",
+    "compte": "LG L. Garnier Membre du cabinet",
+    "libelle": "Dossiers",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Dossiers » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:R13.3-dossiers-membre",
+     "compte": "IB Inès B. Membre du cabinet",
+     "titre": "Dossiers · membre"
+    },
+    {
+     "page": "13:R13.3-dossiers-proprietaire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossiers · propriétaire"
+    },
+    {
+     "page": "13:R13.3-dossiers-vide",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossiers · aucun dossier"
+    },
+    {
+     "page": "18:N18.7-foyer-fiscal-echeances-et-notes",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Foyer fiscal · échéances et notes"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.2-accueil-membre-sans-role",
+     "libelle": "Portefeuille",
+     "compte": "LG L. Garnier Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-dossier-sans-role-page-introuvable",
+     "libelle": "Dossiers",
+     "compte": "LG L. Garnier Membre du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "N13.2-dossier-sans-role-page-introuvable",
+     "libelle": "Portefeuille",
+     "compte": "LG L. Garnier Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E130",
+   "ecran": "Page « Cabinet comptable » vue par JM J. Morel Propriétaire · SAS Atelier Morel",
+   "page_nouvelle": "N13.1-page-cabinet-comptable-vue-jm-j-morel-proprietai",
+   "dossier": "images-module-13",
+   "nb_boutons": 4,
+   "parties": {
+    "13": 4
+   },
+   "depart": {
+    "page": "E13.1-liaison-et-partage-cabinet-lie",
+    "chemin": "images-module-1d/images-module-13-E13.1-liaison-et-partage-cabinet-lie.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Cabinet comptable",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Cabinet comptable » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:E13.1-liaison-et-partage-expert-comptable-declare",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+     "titre": "Liaison et partage · expert-comptable déclaré"
+    },
+    {
+     "page": "13:E13.2-cabinet-comptable-cabinet-lie-verifie",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+     "titre": "Cabinet comptable · cabinet lié vérifié"
+    },
+    {
+     "page": "13:E13.2-cabinet-comptable-expert-comptable-declare",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+     "titre": "Cabinet comptable · expert-comptable déclaré"
+    },
+    {
+     "page": "13:F13.17-ont-acces-equipe-du-dossier",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+     "titre": "Cabinet comptable · équipe du dossier seule"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "E13.1-liaison-et-partage-code-de-double-authentification",
+     "libelle": "Cabinet comptable",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "13",
+     "page": "F13.16-dossier-sans-signataire",
+     "libelle": "Cabinet comptable",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    },
+    {
+     "partie": "13",
+     "page": "F13.16-equipe-lue-par-le-lien",
+     "libelle": "Cabinet comptable",
+     "compte": "JM J. Morel Propriétaire · SAS Atelier Morel"
+    }
+   ]
+  },
+  {
+   "id": "E131",
+   "ecran": "Invitation du cabinet refusée par le client (confirmation)",
+   "page_nouvelle": "N13.5-invitation-cabinet-refusee-client-confirmation",
+   "dossier": "images-module-13",
+   "nb_boutons": 4,
+   "parties": {
+    "13": 4
+   },
+   "depart": {
+    "page": "N13.5-invitation-du-cabinet",
+    "chemin": "images-module-13/N13.5-invitation-du-cabinet.html",
+    "compte": "",
+    "libelle": "Refuser l’invitation",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "N13.5-invitation-du-cabinet-votre-abonnement-commence",
+     "libelle": "Refuser l’invitation",
+     "compte": ""
+    },
+    {
+     "partie": "13",
+     "page": "N13.5-invitation-du-cabinet-cabinet-suspendu",
+     "libelle": "Refuser l’invitation",
+     "compte": ""
+    },
+    {
+     "partie": "13",
+     "page": "N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete",
+     "libelle": "Refuser l’invitation",
+     "compte": ""
+    }
+   ]
+  },
+  {
+   "id": "E161",
+   "ecran": "Dossier du Dr A. K. après l’acceptation de sa demande de lien",
+   "page_nouvelle": "N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+   "dossier": "images-module-13",
+   "nb_boutons": 3,
+   "parties": {
+    "13": 2,
+    "17": 1
+   },
+   "depart": {
+    "page": "R13.1-accueil-proprietaire",
+    "chemin": "images-module-1d/images-module-13-R13.1-accueil-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Accepter",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’état après acceptation de la demande de lien (même décision qu’en partie 17)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.3-dossiers-proprietaire",
+     "libelle": "Accepter",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.20-R16.1-synthese-client-non-lie",
+     "libelle": "Accepter",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E162",
+   "ecran": "Dossier du Dr A. K. après le refus de sa demande de lien",
+   "page_nouvelle": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+   "dossier": "images-module-13",
+   "nb_boutons": 3,
+   "parties": {
+    "13": 2,
+    "17": 1
+   },
+   "depart": {
+    "page": "R13.1-accueil-proprietaire",
+    "chemin": "images-module-1d/images-module-13-R13.1-accueil-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Refuser",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’état après refus de la demande de lien (même décision qu’en partie 17)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.3-dossiers-proprietaire",
+     "libelle": "Refuser",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "17",
+     "page": "F17.20-R16.1-synthese-client-non-lie",
+     "libelle": "Refuser",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E163",
+   "ecran": "Retrait d’une invitation envoyée par le cabinet (confirmation)",
+   "page_nouvelle": "N13.3-retrait-invitation-envoyee-cabinet-confirmation",
+   "dossier": "images-module-13",
+   "nb_boutons": 3,
+   "parties": {
+    "13": 3
+   },
+   "depart": {
+    "page": "R13.3-dossiers-proprietaire",
+    "chemin": "images-module-13/R13.3-dossiers-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce résultat (même décision qu’en partie 24)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.3-dossiers-proprietaire",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "13",
+     "page": "R13.3-dossiers-proprietaire",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E164",
+   "ecran": "Fenêtre « Corriger l’adresse » d’une personne invitée par l’expert-comptable déclaré",
+   "page_nouvelle": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+   "dossier": "images-module-13",
+   "nb_boutons": 3,
+   "parties": {
+    "13": 3
+   },
+   "depart": {
+    "page": "E13.2-ajouter-une-personne",
+    "chemin": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Corriger l’adresse",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre cette fenêtre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Corriger l’adresse",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Corriger l’adresse",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E165",
+   "ecran": "Suspension d’une personne de l’expert-comptable déclaré (confirmation)",
+   "page_nouvelle": "N13.2-suspension-personne-expert-comptable-declare-con",
+   "dossier": "images-module-13",
+   "nb_boutons": 3,
+   "parties": {
+    "13": 3
+   },
+   "depart": {
+    "page": "E13.2-ajouter-une-personne",
+    "chemin": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Suspendre",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Suspendre",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Suspendre",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E166",
+   "ecran": "Réactivation d’une personne de l’expert-comptable déclaré (confirmation)",
+   "page_nouvelle": "N13.2-reactivation-personne-expert-comptable-declare-c",
+   "dossier": "images-module-13",
+   "nb_boutons": 3,
+   "parties": {
+    "13": 3
+   },
+   "depart": {
+    "page": "E13.2-ajouter-une-personne",
+    "chemin": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Réactiver",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Réactiver",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Réactiver",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E167",
+   "ecran": "Réintégration d’une personne retirée de l’expert-comptable déclaré (confirmation)",
+   "page_nouvelle": "N13.2-reintegration-personne-retiree-expert-comptable",
+   "dossier": "images-module-13",
+   "nb_boutons": 3,
+   "parties": {
+    "13": 3
+   },
+   "depart": {
+    "page": "E13.2-ajouter-une-personne",
+    "chemin": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Réintégrer",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "E13.2-cabinet-comptable-expert-comptable-declare",
+     "libelle": "Réintégrer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "13",
+     "page": "E13.2-inviter-votre-expert-comptable",
+     "libelle": "Réintégrer",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E195",
+   "ecran": "Fenêtre « Noter la date de fin de la relation » avec un client dont le lien est terminé",
+   "page_nouvelle": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+   "dossier": "images-module-13",
+   "nb_boutons": 2,
+   "parties": {
+    "13": 2
+   },
+   "depart": {
+    "page": "R13.1-accueil-proprietaire",
+    "chemin": "images-module-1d/images-module-13-R13.1-accueil-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Noter la date",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cette fenêtre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "R13.3-dossier-lien-termine",
+     "libelle": "Noter la date",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E196",
+   "ecran": "Page « Membres et équipes » vue par SV Sarah V.",
+   "page_nouvelle": "N13.2-page-membres-equipes-vue-sv-sarah-v",
+   "dossier": "images-module-13",
+   "nb_boutons": 2,
+   "parties": {
+    "13": 2
+   },
+   "depart": {
+    "page": "R13.2-accueil-assistante-paie",
+    "chemin": "images-module-13/R13.2-accueil-assistante-paie.html",
+    "compte": "SV Sarah V. Membre du cabinet",
+    "libelle": "Membres et équipes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Membres et équipes » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:N13.1-fiche-d-un-membre",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-qualite-radiee",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre radié de l’Ordre"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-retire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre retiré"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-sans-role",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre sans rôle"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-assistant-brouillard",
+     "libelle": "Membres et équipes",
+     "compte": "SV Sarah V. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E197",
+   "ecran": "Page « Identité du cabinet » vue par SV Sarah V.",
+   "page_nouvelle": "N13.2-page-identite-cabinet-vue-sv-sarah-v",
+   "dossier": "images-module-13",
+   "nb_boutons": 2,
+   "parties": {
+    "13": 2
+   },
+   "depart": {
+    "page": "R13.2-accueil-assistante-paie",
+    "chemin": "images-module-13/R13.2-accueil-assistante-paie.html",
+    "compte": "SV Sarah V. Membre du cabinet",
+    "libelle": "Identité du cabinet",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Identité du cabinet » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:R13.5-identite-du-cabinet",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Identité du cabinet · propriétaire"
+    },
+    {
+     "page": "13:R13.5-identite-du-cabinet-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Identité du cabinet · membre"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "N13.4-comptabilite-assistant-brouillard",
+     "libelle": "Identité du cabinet",
+     "compte": "SV Sarah V. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E198",
+   "ecran": "Page « Membres et équipes » vue par LG L. Garnier",
+   "page_nouvelle": "N13.2-page-membres-equipes-vue-lg-garnier",
+   "dossier": "images-module-13",
+   "nb_boutons": 2,
+   "parties": {
+    "13": 2
+   },
+   "depart": {
+    "page": "R13.2-accueil-membre-sans-role",
+    "chemin": "images-module-13/R13.2-accueil-membre-sans-role.html",
+    "compte": "LG L. Garnier Membre du cabinet",
+    "libelle": "Membres et équipes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Membres et équipes » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:N13.1-fiche-d-un-membre",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-qualite-radiee",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre radié de l’Ordre"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-retire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre retiré"
+    },
+    {
+     "page": "13:N13.1-fiche-membre-sans-role",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Fiche d’un membre sans rôle"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "N13.2-dossier-sans-role-page-introuvable",
+     "libelle": "Membres et équipes",
+     "compte": "LG L. Garnier Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E199",
+   "ecran": "Page « Identité du cabinet » vue par LG L. Garnier",
+   "page_nouvelle": "N13.2-page-identite-cabinet-vue-lg-garnier",
+   "dossier": "images-module-13",
+   "nb_boutons": 2,
+   "parties": {
+    "13": 2
+   },
+   "depart": {
+    "page": "R13.2-accueil-membre-sans-role",
+    "chemin": "images-module-13/R13.2-accueil-membre-sans-role.html",
+    "compte": "LG L. Garnier Membre du cabinet",
+    "libelle": "Identité du cabinet",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « Identité du cabinet » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:R13.5-identite-du-cabinet",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Identité du cabinet · propriétaire"
+    },
+    {
+     "page": "13:R13.5-identite-du-cabinet-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Identité du cabinet · membre"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "13",
+     "page": "N13.2-dossier-sans-role-page-introuvable",
+     "libelle": "Identité du cabinet",
+     "compte": "LG L. Garnier Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E281",
+   "ecran": "Page « 0702 Maison Ferrand » vue par SV Sarah V.",
+   "page_nouvelle": "N13.2-page-0702-maison-ferrand-vue-sv-sarah-v",
+   "dossier": "images-module-13",
+   "nb_boutons": 1,
+   "parties": {
+    "13": 1
+   },
+   "depart": {
+    "page": "R13.2-accueil-assistante-paie",
+    "chemin": "images-module-13/R13.2-accueil-assistante-paie.html",
+    "compte": "SV Sarah V. Membre du cabinet",
+    "libelle": "0702 Maison Ferrand",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d'aucune partie ne montre « 0702 Maison Ferrand » pour ce compte (règle 7 : même compte)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "13:N13.2-dossier-sans-signataire-membre",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Dossier sans signataire · membre"
+    },
+    {
+     "page": "13:N13.2-dossier-sans-signataire-proprietaire",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossier sans signataire · propriétaire"
+    },
+    {
+     "page": "13:N13.4-comptabilite-sans-signataire",
+     "compte": "PR Paul R. Membre du cabinet",
+     "titre": "Comptabilité du dossier · sans signataire"
+    },
+    {
+     "page": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Dossier d’un client lié · fiche, réglages fiscaux de la société"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E282",
+   "ecran": "Page « Cabinet comptable » après la désignation d’un autre cabinet (Cabinet Voisin lié)",
+   "page_nouvelle": "N13.2-page-cabinet-comptable-apres-designation-autre-c",
+   "dossier": "images-module-13",
+   "nb_boutons": 1,
+   "parties": {
+    "13": 1
+   },
+   "depart": {
+    "page": "E13.2-designer-un-autre-cabinet",
+    "chemin": "images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html",
+    "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+    "libelle": "Désigner ce cabinet",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre le cabinet changé",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

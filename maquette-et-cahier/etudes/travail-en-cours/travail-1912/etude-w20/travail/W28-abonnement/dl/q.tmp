@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" prefix="content: http://purl.org/rss/1.0/modules/content/  dc: http://purl.org/dc/terms/  foaf: http://xmlns.com/foaf/0.1/  og: http://ogp.me/ns#  rdfs: http://www.w3.org/2000/01/rdf-schema#  schema: http://schema.org/  sioc: http://rdfs.org/sioc/ns#  sioct: http://rdfs.org/sioc/types#  skos: http://www.w3.org/2004/02/skos/core#  xsd: http://www.w3.org/2001/XMLSchema# ">
+  <head>
+    <meta charset="utf-8" />
+<link rel="canonical" href="https://www.experts-comptables.fr/404" />
+<meta name="Generator" content="Drupal 9 (https://www.drupal.org)" />
+<meta name="MobileOptimized" content="width" />
+<meta name="HandheldFriendly" content="true" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<link rel="icon" href="/themes/csoec/favicon.ico" type="image/vnd.microsoft.icon" />
+
+    <title>404 | Site officiel de l&#039;Ordre des experts-comptables</title>
+    <link rel="stylesheet" media="all" href="/sites/default/files/css/css__qVyyWc_L8W9tKR9f9BSuhzdyQMX8LpeTAIWlh1gXws.css" />
+<link rel="stylesheet" media="all" href="/sites/default/files/css/css_XgaPG0-PcpLIEgvLy0S7OoFkQRbvk4Lm_YFKwAQuCTU.css" />
+
+    
+  </head>
+  <body class="type-page is-404" id="page-top">
+              <a href="#main-content" class="visually-hidden focusable skip-links">
+        Aller au contenu principal
+      </a>
+        
+      <div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+    
+<div class="layout-container   ">
+  
+    <header role="banner" class="header-wrapper">
+    <div class="stacked-header">
+      <div class="container">
+        <div class="row justify-content-between no-gutters align-items-center align-items-lg-stretch">
+          <div class="col-sm-6 stacked-header-logo">
+          </div>
+                    <div class="col-sm-6 stacked-header-button text-right">
+            <button class="mt-10">
+              <span class="sr-only sr-only-focusable">Ouvrir le menu</span>
+              <span class="csoec-icon csoec-icon-arrow text-primary fs-20"></span>
+            </button>
+          </div>
+                  </div>
+      </div>
+    </div>
+    <div class="scrolling-header bg-white w-100">
+      <div class="container">
+        <div class="row justify-content-between no-gutters align-items-center align-items-lg-stretch">
+          <div class="col-sm-12 col-md-8 col-lg-10 order-2 order-lg-1" id="header-main-section">
+            <div class="row d-flex header-main-section-wrapper">
+              
+
+  <div id="site-logo" class="logo-wrapper">
+          <a href="/page-d-accueil" rel="home" class="site-logo d-inline-block">
+          <img src="/themes/csoec/logo.svg?cnoec" alt="Retourner à la page d'accueil du site public" class="img-fluid" />
+    </a>
+  </div>
+
+<nav role="navigation" aria-labelledby="block-csoec-secondary-menu-menu" id="block-csoec-secondary-menu" class="block block-menu navigation menu--secondary navbar navbar-expand navbar-light justify-content-end d-none d-lg-flex">
+            
+  <h2 class="sr-only" id="block-csoec-secondary-menu-menu">Navigation secondaire</h2>
+  
+
+    <div id="header-secondary-menu" class="d-flex justify-content-between w-100 align-items-center">
+          <div></div>
+      
+              <ul class="clearfix nav navbar-nav fs-14">
+                    <li class="nav-item">
+                          <a href="https://annuaire.experts-comptables.org/" class="nav-link">Annuaire</a>
+              </li>
+                <li class="nav-item">
+                          <a href="http://www.boutique-experts-comptables.com/" class="nav-link">Boutique</a>
+              </li>
+                <li class="nav-item">
+                          <a href="http://congres.experts-comptables.com/" class="nav-link">Congrès</a>
+              </li>
+                <li class="nav-item">
+                          <a href="https://www.business-story.biz/" class="nav-link">Business Story</a>
+              </li>
+                <li class="nav-item">
+                          <a href="/l-institution/les-partenaires-de-l-ordre" class="nav-link" data-drupal-link-system-path="node/12">Partenariat</a>
+              </li>
+        </ul>
+  
+
+
+      </div>
+</nav>
+
+<nav role="navigation" aria-labelledby="block-csoec-main-menu-menu" id="block-csoec-main-menu" class="block block-menu navigation menu--main navbar navbar-expand-lg navbar-light flex-row-reverse csoec-main-menu">
+  <button class="navbar-toggler menu-icon-bar-wrapper" type="button" data-toggle="collapse" data-target="#header-primary-menu" aria-controls="header-primary-menu" aria-expanded="false" aria-label="Toggle navigation">
+    <div class="menu-icon-bar"></div>
+    <div class="menu-icon-bar"></div>
+    <div class="menu-icon-bar"></div>
+  </button>
+  <!--
+  <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#header-primary-menu" aria-controls="header-primary-menu" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  -->
+            
+  <h2 class="sr-only" id="block-csoec-main-menu-menu">Navigation principale</h2>
+  
+
+    <div class="collapse navbar-collapse header-primary-menu d-lg-flex align-items-start" id="header-primary-menu">
+          
+              <ul class="clearfix nav navbar-nav">
+                    <li class="nav-item menu-item--expanded dropdown">
+                          <a href="" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-expanded="false" aria-haspopup="true">L'institution</a>
+                        <ul class="dropdown-menu">
+                    <li class="dropdown-item">
+                          <a href="/l-institution/l-institution" data-drupal-link-system-path="node/40">Qui sommes-nous ?</a>
+              </li>
+                <li class="dropdown-item menu-item--collapsed">
+                          <a href="/l-institution/le-conseil-national" data-drupal-link-system-path="node/41">Le Conseil national / la gouvernance</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/l-institution/organigramme-du-conseil-national-0" data-drupal-link-system-path="node/35">Organigramme du Conseil national</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/l-institution/rapport-moral-et-comptes-sociaux-du-conseil-national" data-drupal-link-system-path="node/1212">Rapport moral et comptes sociaux du Conseil national</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/l-institution/notre-presence-en-region" data-drupal-link-system-path="node/103">Notre présence en région</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/l-institution/les-partenaires-de-l-ordre" data-drupal-link-system-path="node/12">Partenariat</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/l-institution/la-fondation-des-experts-comptables" data-drupal-link-system-path="node/945">Fondation des experts-comptables</a>
+              </li>
+        </ul>
+  
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                          <a href="" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Devenir expert-comptable</a>
+                        <ul class="dropdown-menu">
+                    <li class="dropdown-item">
+                          <a href="/devenir-expert-comptable/qu-est-ce-qu-un-expert-comptable" data-drupal-link-system-path="node/2">Qu’est-ce qu’un expert-comptable ?</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/devenir-expert-comptable/le-cursus" data-drupal-link-system-path="node/45">Le cursus</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/devenir-expert-comptable/la-vae-du-dec" data-drupal-link-system-path="node/927">La VAE du DEC</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/devenir-expert-comptable/la-formation-continue-des-professionnels" data-drupal-link-system-path="node/47">La formation continue des professionnels</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/devenir-expert-comptable/la-reconnaissance-des-qualifications" data-drupal-link-system-path="node/48">La reconnaissance des qualifications</a>
+              </li>
+        </ul>
+  
+              </li>
+                <li class="nav-item menu-item--collapsed">
+                          <a href="http://www.rejoinslesexperts.fr/" class="nav-link">Les métiers en cabinet</a>
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                          <a href="" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Être conseillé par un expert-comptable</a>
+                        <ul class="dropdown-menu">
+                    <li class="dropdown-item">
+                          <a href="/etre-conseille-par-un-expert-comptable/acteurs-publics" data-drupal-link-system-path="node/50">Acteurs publics</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/etre-conseille-par-un-expert-comptable/associations" data-drupal-link-system-path="node/51">Associations</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/etre-conseille-par-un-expert-comptable/comite-social-et-economique" data-drupal-link-system-path="node/52">Comité Social et Économique</a>
+              </li>
+                <li class="dropdown-item menu-item--collapsed">
+                          <a href="/etre-conseille-par-un-expert-comptable/entreprises" title="Entreprises" data-drupal-link-system-path="node/53">Entreprises</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/etre-conseille-par-un-expert-comptable/exploitations-agricoles" data-drupal-link-system-path="node/276">Exploitations agricoles</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/etre-conseille-par-un-expert-comptable/particuliers" data-drupal-link-system-path="node/99">Particuliers</a>
+              </li>
+        </ul>
+  
+              </li>
+                <li class="nav-item menu-item--expanded dropdown">
+                          <a href="" class="nav-link dropdown-toggle" data-toggle="dropdown" aria-expanded="false" aria-haspopup="true">SIC, émissions, événements, presse</a>
+                        <ul class="dropdown-menu">
+                    <li class="dropdown-item menu-item--collapsed">
+                          <a href="/sic-emissions-evenements-presse/sic-webzine" data-drupal-link-system-path="node/438">SIC Webzine</a>
+              </li>
+                <li class="dropdown-item">
+                          <a href="/sic-emissions-evenements-presse/evenements" data-drupal-link-system-path="node/263">Evénements</a>
+              </li>
+                <li class="dropdown-item menu-item--collapsed">
+                          <a href="/sic-emissions-evenements-presse/espace-presse" data-drupal-link-system-path="node/142">Espace presse</a>
+              </li>
+        </ul>
+  
+              </li>
+        </ul>
+  
+
+
+<div class="dropdown d-none d-lg-block" id="menu-search">
+  <button class="dropdown-toggle" type="button" id="dropdown-search-button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+    <span class="sr-only">Rechercher sur le site</span>
+  </button>
+  <div class="dropdown-menu dropdown-menu-right" aria-labelledby="dropdown-search-button">
+    
+<form class="views-exposed-form form-inline" data-drupal-selector="views-exposed-form-search-csoec-search-block" action="/rechercher" method="get" id="views-exposed-form-search-csoec-search-block" accept-charset="UTF-8">
+  <div class="col-12 js-form-item form-item js-form-type-textfield form-item-keys js-form-item-keys form-group">
+      <label for="edit-keys" class="visually-hidden d-block font-weight-bold text-dark-gray2">Texte recherché</label>
+        <input data-drupal-selector="edit-keys" type="text" id="edit-keys" name="keys" value="" size="30" maxlength="128" class="form-text form-control" />
+
+        </div>
+
+<div data-drupal-selector="edit-actions" class="form-actions col-12 col-md -6 js-form-wrapper form-wrapper" id="edit-actions">
+      
+  <span class="form-submit-wrapper mt-50">
+  <input data-drupal-selector="edit-submit-search" type="submit" id="edit-submit-search" value="OK" class="button js-form-submit form-submit btn btn-dark-gray2 form-control" />
+</span>  
+  </div>
+
+
+  <button class="btn text-secondary" id="close-dropdown-search-button" data-target="dropdown-search-button">
+    <span class="sr-only">Fermer le formulaire de recherche et revenir au menu principal</span>
+    <span class="csoec-icon csoec-icon-close"></span>
+  </button>
+  <span class="btn text-secondary" id="search-search-button">
+    <span class="csoec-icon csoec-icon-search d-lg-none"></span>
+  </span>  
+</form>
+
+    <!--
+    <form class="form-inline">
+      <input type="text">
+      <input type="submit" class="btn btn-primary" value="OK">      
+    </form>
+    -->
+  </div>
+</div>
+
+        <button class="sr-only-coheractio d-lg-none" id="navbar-toggler-close">Fermer le menu</button>
+  </div>
+</nav>
+
+
+            </div>
+          </div>
+                    <div class="col-2 col-sm-4 col-lg-2 d-none d-sm-none d-md-flex order-1 order-lg-2" id="header-complementary-section">
+              
+      <a href="https://extranet.experts-comptables.org" class="member-link d-flex align-items-start w-100 font-weight-bold pb-10" id="member-link"><span>Accès au site privé</span></a>
+    
+  
+
+
+          </div>
+                  </div>
+      </div>
+    </div>
+  </header>
+  
+  
+
+  
+
+  
+
+  <div>
+    <div class="container">
+      <div class="row justify-content-between">
+        <div class="col-12">
+          <div id="block-csoec-breadcrumbs">
+  
+    
+      
+
+  </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+    <div class="container">
+    <!--
+      <div class="row">
+      <div class="col-12">
+    -->
+        <div class="fs-18 region-highlighted row">
+          <div data-drupal-messages-fallback class="hidden"></div>
+
+        </div>
+    <!--
+      </div>
+    </div>
+    -->
+  </div>
+
+
+  
+
+  <main role="main" class="main-wrapper">
+    <a id="main-content" tabindex="-1"></a>
+    <div class="layout-content-top">
+      
+    </div>
+    <div class="layout-content">
+        <div>  
+          <div id="header-image-top">
+        <div class="container">
+          <div class="row justify-content-center no-gutters">
+            <div class="col-12 text-center main-image">  
+              
+            </div>
+          </div>
+        </div>
+      </div>
+        <div id="block-csoec-page-title">
+  
+    
+      
+
+
+
+  <div class="no-page-title">
+  </div>
+
+
+
+  </div>
+
+<div id="block-csoec-content">
+  
+    
+        <article role="article" about="/404" typeof="schema:WebPage">
+
+  
+      <span property="schema:name" content="404" class="hidden"></span>
+
+
+    <div>
+        
+    
+
+    <div class="container">
+      <div class="row justify-content-center no-gutters">
+        <div class="col-12 text-center main-image">
+          <!--
+<div class="container">
+  <div class="row">
+    <div class="col text-center"> 
+-->
+                                    <div class="main-image-wrapper"><article>
+  
+      
+            <div class="field-wrapper">    <picture>
+                  <source srcset="/sites/default/files/styles/csoec_1_auto/public/assets/images/404_0.png?itok=pF5ZYs_T 1x" media="all and (min-width: 1280px)" type="image/png"/>
+              <source srcset="/sites/default/files/styles/csoec_19/public/assets/images/404_0.png?itok=59l8xkkK 1x" media="all and (min-width: 768px) and (max-width: 1279px)" type="image/png"/>
+              <source srcset="/sites/default/files/styles/csoec_11_auto/public/assets/images/404_0.png?itok=e-_yRvvQ 1x" media="all and (max-width: 767px)" type="image/png"/>
+                  <img src="/sites/default/files/styles/csoec_1_auto/public/assets/images/404_0.png?itok=pF5ZYs_T" typeof="foaf:Image" class="img-fluid" />
+
+  </picture>
+
+</div>
+      
+    </article>
+</div>
+                        <!--      
+    </div>
+  </div>
+</div>
+-->
+
+
+                  </div>
+        <div class="col-12 col-md-10 col-lg-8">
+          
+        </div>
+      </div>
+    </div>
+      
+      <div class="field-wrapper">
+              <div class="paragraph paragraph--type--rich-text paragraph--view-mode--default">
+  <div class="container">
+    <div class="row justify-content-center">
+      <div class="col-0 col-md-1 col-lg-2">
+      </div>        
+      <div class="col-12 col-md-10 col-lg-8">        
+                  
+            <div class="field-wrapper"><h2 class="text-align-center">Page introuvable</h2>
+
+<p class="text-align-center">Nous sommes désolés, la page demandée n’existe pas.</p>
+
+<p class="text-align-center"> </p>
+
+<p class="text-align-center"><a class="btn btn-primary" data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="0050129b-c7ff-400a-9782-838a7caaf669" href="/page-d-accueil" title="Page d'accueil">Retour à la page d'accueil</a></p></div>
+      
+              </div>
+      <div class="col-0 col-md-1 col-lg-2">
+                
+          <div class="d-none d-md-block print-button-wrapper">
+            <button class="print-button mt-10" onclick="window.print();">
+              <span class="csoec-icon csoec-icon-print text-primary"></span>
+              <span class="print-link-text">Imprimer</span>
+            </button>
+          </div>
+                </div>      
+    </div>
+  </div>
+</div>
+
+          </div>
+  
+              </div>
+
+</article>
+
+    </div>
+
+  </div>
+
+    </div>
+    
+    
+  </main>
+
+  <footer role="contentinfo" class="footer fs-14 text-dark-gray  ">
+    <div class="footer-wrapper">
+            <div class="container">
+        <div class="row pt-40 pb-30 justify-content-center">
+          <div class="col-8 col-md-5 col-lg-12">
+            <div class="row">
+              <div class="col-12 col-md-12 col-lg-3">
+                  <div>
+    <div id="block-contact-links" class="page-sharing-links">
+  
+    
+  <div class="text-primary font-weight-bold mb-20 page-sharing-links-title">
+    Suivez-nous
+  </div>
+  <ul class="list-inline">
+          <li class="list-inline-item"><a href="https://www.facebook.com/CSOEC" target="_blank" class="facebook" title="facebook (Ce lien s&#039;ouvre dans une nouvelle fenêtre)"></a></li>
+          <li class="list-inline-item"><a href="https://www.youtube.com/user/oecmedia/videos" target="_blank" class="youtube" title="youtube (Ce lien s&#039;ouvre dans une nouvelle fenêtre)"></a></li>
+          <li class="list-inline-item"><a href="https://www.linkedin.com/company/csoec" target="_blank" class="linkedin" title="linkedin (Ce lien s&#039;ouvre dans une nouvelle fenêtre)"></a></li>
+          <li class="list-inline-item"><a href="https://www.instagram.com/cnoec_" target="_blank" class="instagram" title="instagram (Ce lien s&#039;ouvre dans une nouvelle fenêtre)"></a></li>
+          <li class="list-inline-item"><a href="/rss.xml" target="_blank" class="rss" title="Flux RSS (Ce lien s&#039;ouvre dans une nouvelle fenêtre)"></a></li>
+      </ul> 
+  <div class="">
+    
+  </div>
+</div><div id="block-footer-block4">
+  
+    
+      
+            <div class="field-wrapper"><p><a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="b0ced3b9-3c27-4cd3-9b3f-ca327d9d2c73" href="/rentrez-en-contact-avec-l-ordre-des-experts-comptables" title="Rentrez en contact avec l’ordre des experts-comptables">Contacts</a></p>
+
+<p><a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="d073f699-06da-4a3f-bb13-c14efd678d6d" href="/faq" title="FAQ">FAQ</a></p>
+
+<p><a href="https://identification.experts-comptables.org/">Comptexpert</a></p>
+
+<p><a href="https://cnoec.zendesk.com/hc/fr ">Aide</a></p></div>
+      
+  </div>
+
+  </div>
+
+              </div>
+              <div class="col-12 col-md-12 col-lg-2 footer-content-block">
+                  <div>
+    <div id="block-footer-block2">
+  
+    
+      
+            <div class="field-wrapper"><h2>Les services de l'Ordre</h2>
+
+<ul><li><a href="/node/95#clubs" target="_blank">Clubs <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://www.infodoc-experts.com/?no_prehome" target="_blank">Infodoc-experts <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://www.boutique-experts-comptables.com/">Boutique d&rsquo;experts-comptables services</a></li>
+	<li><a data-entity-substitution="canonical" data-entity-type="node" data-entity-uuid="c6007fa7-9480-4314-9c42-c5517bf05ebd" href="/cfpc" target="_blank" title="CFPC">CFPC <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://professioncomptable2030.fr/">Profession comptable 2030</a></li>
+	<li><a href="https://www.experts-comptables.fr/l-academie-des-sciences-et-techniques-comptables-et-financieres" target="_blank">L'Acad&eacute;mie <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="https://www.experts-comptables.fr/l-institution/la-fondation-des-experts-comptables" target="_blank">La Fondation des experts-comptables <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+</ul></div>
+      
+  </div>
+
+  </div>
+
+              </div>
+              <div class="col-12 col-md-12 col-lg-2 footer-content-block">
+                  <div>
+    <div id="block-footer-block1">
+  
+    
+      
+            <div class="field-wrapper"><h2>Les ressources documentaires de l'Ordre</h2>
+
+<ul><li><a href="https://bibliotique.com/" target="_blank">Bibliotique <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="https://bibliotique.com/bibliordre" target="_blank">Bibliordre <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="https://bibliotique.com/bibliodec" target="_blank">Bibliodec <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="https://bibliotique.com/bibliobase" target="_blank">Bibliobase <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="https://www.fuzexperts.tv/" target="_blank">Fuz'experts.tv <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://revuefrancaisedecomptabilite.fr/" target="_blank">Revue Fran&ccedil;aise de Comptabilit&eacute; <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><span><span><a href="https://www.experts-comptables.fr/sic-evenements-espace-presse/sic-webzine/tous-les-sic-mag">SIC mag</a></span></span></li>
+	<li><span><span><a href="/sic-evenements-espace-presse/sic-webzine">SIC webzine</a></span></span></li>
+</ul></div>
+      
+  </div>
+
+  </div>
+
+              </div>
+              <div class="col-12 col-md-12 col-lg-2 d-md-none d-lg-block footer-content-block">
+                  <div>
+    <div id="block-footer-block3">
+  
+    
+      
+            <div class="field-wrapper"><h2>Autour de la profession</h2>
+
+<ul><li><a href="https://www.cip-national.fr/" target="_blank">CIP National <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://anecs.anecs-cjec.org/" target="_blank">Anecs <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://cjec.anecs-cjec.org/" target="_blank">CJEC <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://www.femmes-experts-comptables.com/">Association des femmes experts-comptables</a></li>
+	<li><a href="https://www.cavec.fr/fr/accueil-2">CAVEC</a></li>
+	<li><a href="https://www.experts-comptables-retraites.fr">ECR</a></li>
+	<li><a href="https://www.experts-comptables-mandatspublics.com/" target="_blank" title="ECMP">ECMP <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="https://www.ece.asso.fr/" target="_blank" title="ECE">ECE <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+</ul></div>
+      
+  </div>
+
+  </div>
+
+              </div>
+              <div class="col-12 col-md-12 col-lg-3 d-md-none d-lg-block">
+                  <div>
+    <div id="block-directory-link" class="directory-link">
+  
+    
+  <div class="text-center fs-16 font-weight-bold mb-30 directory-link-title text-secondary">
+    Trouvez l'expert-comptable <br />
+qu'il vous faut
+  </div>
+  <div class="text-center">
+    <a href="http://annuaire.experts-comptables.org" class="btn btn-primary w-100">Accédez à l’annuaire</a>
+  </div>
+</div>
+
+  </div>
+
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-md-4 col-lg-12 d-none d-md-flex d-lg-none">
+            <div class="row">
+              <div class="col-12 col-md-12 col-lg-2 align-self-start footer-content-block">
+                  <div>
+    <div id="block-footer-block3">
+  
+    
+      
+            <div class="field-wrapper"><h2>Autour de la profession</h2>
+
+<ul><li><a href="https://www.cip-national.fr/" target="_blank">CIP National <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://anecs.anecs-cjec.org/" target="_blank">Anecs <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://cjec.anecs-cjec.org/" target="_blank">CJEC <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="http://www.femmes-experts-comptables.com/">Association des femmes experts-comptables</a></li>
+	<li><a href="https://www.cavec.fr/fr/accueil-2">CAVEC</a></li>
+	<li><a href="https://www.experts-comptables-retraites.fr">ECR</a></li>
+	<li><a href="https://www.experts-comptables-mandatspublics.com/" target="_blank" title="ECMP">ECMP <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+	<li><a href="https://www.ece.asso.fr/" target="_blank" title="ECE">ECE <span class="sr-only-coheractio">(Ce lien s'ouvre dans une nouvelle fen&ecirc;tre)</span></a></li>
+</ul></div>
+      
+  </div>
+
+  </div>
+
+              </div>
+              <div class="col-12 col-md-12 col-lg-3 align-self-end">
+                  <div>
+    <div id="block-directory-link" class="directory-link">
+  
+    
+  <div class="text-center fs-16 font-weight-bold mb-30 directory-link-title text-secondary">
+    Trouvez l'expert-comptable <br />
+qu'il vous faut
+  </div>
+  <div class="text-center">
+    <a href="http://annuaire.experts-comptables.org" class="btn btn-primary w-100">Accédez à l’annuaire</a>
+  </div>
+</div>
+
+  </div>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+            <div class="footer-bottom pb-20 pt-20 bg-medium-gray text-dark-gray fs-12">
+        <div class="container">
+          <div class="row justify-content-center justify-content-lg-start">
+            <div class="col-12 col-md-10">
+                <div>
+    
+<nav role="navigation" aria-labelledby="block-csoec-footer-menu" id="block-csoec-footer" class="block block-menu navigation menu--footer navbar navbar-expand">
+            
+  <h2 class="sr-only" id="block-csoec-footer-menu">Menu Pied de page</h2>
+  
+
+        
+
+              <ul class="clearfix nav">
+            <li class="nav-item">
+          <a class="nav-link" href="javascript:tarteaucitron.userInterface.openPanel();">Gestion des cookies</a>
+        </li>
+                <li class="nav-item">
+                <a href="https://identification.experts-comptables.org/cas/login?service=https%3A//identification.experts-comptables.org/moncompte/mes-infos" class="nav-link">Comptexpert</a>
+              </li>
+                <li class="nav-item">
+                <a href="https://cnoec.zendesk.com/hc/fr" class="nav-link">Aide en ligne sur Guidexpert</a>
+              </li>
+                <li class="nav-item">
+                <a href="https://extranet.experts-comptables.org/download/document/f05916de-a920-4ec7-933d-1411288eff28/pdf" class="nav-link">Mentions légales</a>
+              </li>
+                <li class="nav-item">
+                <a href="/politique-de-confidentialite" class="nav-link" data-drupal-link-system-path="node/578">Politique de confidentialité</a>
+              </li>
+                <li class="nav-item">
+                <a href="/formulaire-d-exercice-des-droits-sur-les-donnees-personnelles" class="nav-link" data-drupal-link-system-path="node/857">Droits RGPD</a>
+              </li>
+        </ul>
+  
+
+<span class="copyright">
+  © CNOEC - 2026
+</span>
+
+  </nav>
+
+  </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+  </div>
+
+    
+    <script type="application/json" data-drupal-selector="drupal-settings-json">{"path":{"baseUrl":"\/","scriptPath":null,"pathPrefix":"","currentPath":"","currentPathIsAdmin":false,"isFront":false,"currentLanguage":"fr"},"pluralDelimiter":"\u0003","suppressDeprecationErrors":true,"ajaxPageState":{"libraries":"coheractio_accessibility\/accessibility,core\/picturefill,csoec\/common,csoec\/csoec_site,csoec\/masonry,csoec\/region_site,csoec\/regions_map,paragraphs\/drupal.paragraphs.unpublished,system\/base,tacjs\/tacjs,tacjs\/tarteaucitron.fr.js","theme":"csoec","theme_token":null},"ajaxTrustedUrl":{"\/rechercher":true},"tacjs":{"dialog":{"adblocker":false,"hashtag":"#tarteaucitron","cookieName":"tarteaucitron","highPrivacy":true,"orientation":"bottom","bodyPosition":"bottom","removeCredit":true,"showAlertSmall":false,"cookieslist":false,"handleBrowserDNTRequest":true,"DenyAllCta":true,"AcceptAllCta":true,"moreInfoLink":true,"privacyUrl":"\/politique-de-confidentialite","useExternalCss":true,"useExternalJs":true,"mandatory":true,"cookieDomain":"","readmoreLink":"\/politique-de-confidentialite"},"services":{"activecampaign":false,"adform":false,"adsense":false,"adsensesearchform":false,"adsensesearchresult":false,"aduptech_ads":false,"aduptech_conversion":false,"aduptech_retargeting":false,"amazon":false,"bingads":false,"clicmanager":false,"criteo":false,"datingaffiliation":false,"datingaffiliationpopup":false,"ferankpub":false,"googleadwordsconversion":false,"googleadwordsremarketing":false,"googlepartners":false,"prelinker":false,"pubdirecte":false,"shareasale":false,"twenga":false,"vshop":false,"adobeanalytics":false,"alexa":false,"amplitude":false,"analytics":false,"atinternet":false,"atinternethightrack":false,"clicky":false,"crazyegg":false,"etracker":false,"ferank":false,"gajs":false,"getplus":false,"getquanty":false,"gtag":false,"hotjar":false,"hubspot":false,"koban":false,"matomo":true,"matomohightrack":false,"mautic":false,"metrica":false,"microsoftcampaignanalytics":false,"multiplegtag":false,"statcounter":false,"visualrevenue":false,"webmecanik":false,"woopra":false,"wysistat":false,"xiti":false,"abtasty":false,"contentsquare":false,"googlefonts":false,"googlemaps":false,"googlemapssearch":false,"googletagmanager":false,"jsapi":false,"recaptcha":false,"tagcommander":false,"timelinejs":false,"twitterwidgetsapi":false,"typekit":false,"disqus":false,"facebookcomment":false,"faciliti":false,"addthis":false,"addtoanyfeed":false,"addtoanyshare":false,"ekomi":false,"facebook":false,"facebooklikebox":false,"facebookpixel":false,"gplus":false,"gplusbadge":false,"linkedin":false,"pinterest":false,"shareaholic":false,"sharethis":false,"twitter":false,"twitterembed":false,"twittertimeline":false,"purechat":false,"tawkto":false,"userlike":false,"uservoice":false,"zopim":false,"calameo":true,"dailymotion":false,"issuu":false,"prezi":false,"slideshare":false,"vimeo":true,"youtube":true,"youtubeapi":false},"user":{"actid":"","adformpm":"","adformpagename":"","adsensesearchresultCx":"","bingadsTag":"","bingadsID":"","adwordsconversionId":"","adwordsconversionLabel":"","adwordsconversionLanguage":"","adwordsconversionFormat":"","adwordsconversionColor":"","adwordsconversionValue":"","adwordsconversionCurrency":"","adwordsremarketingId":"","twengaId":"","twengaLocale":"","adobeanalyticskey":"","alexaAccountID":"","amplitude":"","analyticsUa":"","atLibUrl":"","clickyId":"","crazyeggId":"","etracker":"","gajsUa":"","getplusId":"","getguanty":"","gtagUa":"","hotjarId":"","HotjarSv":"","hubspotId":"","kobanurl":"","kobanapi":"","matomoId":"5","matomoHost":"https:\/\/matomo.experts-comptables.org\/","mauticurl":"","yandexmetrica":"","microsoftcampaignanalyticsUUID":"","microsoftcampaignanalyticsdomaineId":"","microsoftcampaignanalyticsactionId":"","multiplegtagUa":"","visualrevenueId":"","webmecanikurl":"","woopraDomain":"","xitiId":"","abtastyID":"","contentsquareID":"","googleFonts":"","googlemapsKey":"","googletagmanagerId":"","tagcommanderid":"","typekitId":"","disqusShortname":"","facilitiID":"","addthisPubId":"","addtoanyfeedUri":"","ekomiCertId":"","facebookpixelId":"","shareaholicSiteId":"","sharethisPublisher":"","purechatId":"","tawktoId":"","userlikekey":"","userVoiceApi":"","zopimID":""},"texts":null},"csoec_external_js":[],"csoec":{"itemsListLoadMore":{"step":"5"},"ga_id":"UA-2663246-59"},"user":{"uid":0,"permissionsHash":"a337f242cab203f40db6e49835e1b9526b3426a7fd5b389d261fd21220e671e2"}}</script>
+<script src="/sites/default/files/js/js_veDZ0p-xwiRCJtBb5kAMuuIN921ku0rfCr6b86ijB3A.js"></script>
+
+    <!-- breakpoint flags -->
+    <div class="device-xs d-block d-sm-none"></div>
+    <div class="device-sm d-none d-sm-block d-md-none"></div>
+    <div class="device-md d-none d-md-block d-lg-none"></div>
+    <div class="device-lg d-none d-lg-block"></div>   
+    <a href="#page-top" class="d-none" id="scrollToTop"><span class="invisible">Retourner en haut de la page</span></a>     
+  </body>
+</html>

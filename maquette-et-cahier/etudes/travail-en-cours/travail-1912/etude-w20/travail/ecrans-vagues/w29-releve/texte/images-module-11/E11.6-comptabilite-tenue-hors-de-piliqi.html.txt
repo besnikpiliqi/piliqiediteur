@@ -1,0 +1,44 @@
+Comptabilité
+Annotation de maquette · ne se code pas
+Ajout · E11.6 · L'écran « Comptabilité » (093) pour un exercice « Tenue hors de PILIQI par mon expert-comptable » : la seule carte « Tenue de l'exercice » avec le téléchargement des écritures de gestion ; les tuiles et les graphiques ne s'affichent pas, PILIQI n'ayant pas cette comptabilité.
+D4 · cahier 4, R97 · FEC : un fichier par exercice clos tenu dans PILIQI, dix-huit champs séparés par une tabulation, nommé SIRENFECAAAAMMJJ ; contrôlé avant sa remise (écritures équilibrées, numéros continus, totaux égaux à la balance) ; l'exercice ouvert donne « Écritures de l'exercice en cours » ; produit par le propriétaire et par l'expert-comptable de la société, déclaré ou cabinet lié (le cabinet lié depuis le dossier de son client), avec la double authentification exigée de l'un comme de l'autre (décision de l'éditeur du 12/12/2026).
+D8 · cahier 4, R101 · bilan d'ouverture : le premier exercice tenu dans PILIQI s'ouvre par un bilan égal au bilan de clôture précédent, importé d'un FEC ou d'une balance, ou saisi ; équilibré ; il donne l'écriture d'à-nouveaux (journal AN ) ; les comptes de tiers gardent leurs auxiliaires.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Comptabilité
+Tenue hors de PILIQI par votre expert-comptable.
+Tenue de l'exercice
+Exercice du 01/01/2028 au 31/12/2028 Tenue hors de PILIQI
+Votre expert-comptable tient la comptabilité hors de PILIQI : PILIQI ne produit aucun FEC de cet exercice et ne saisit ni ne clôture rien.
+Télécharger les écritures de gestion
+Changer la tenue

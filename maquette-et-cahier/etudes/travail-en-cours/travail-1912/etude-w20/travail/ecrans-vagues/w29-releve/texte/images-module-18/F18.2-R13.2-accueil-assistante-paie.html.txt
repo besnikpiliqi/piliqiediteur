@@ -1,0 +1,100 @@
+Accueil du cabinet · assistante · correction
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Correction proposée · Accueil de la gestionnaire de paie (R13.2) : la DSN est à déposer hors de PILIQI, puis à noter. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit. « Mes dossiers » reprend le tableau à colonnes de 209, sans « Factures à encaisser » ni « Charges », que ces rôles ne lisent pas (cabinets.md l. 40).
+Changé · « Déposer la DSN de novembre (échéance 15/12) » devient « DSN de novembre à déposer avant le 15/12 : à noter une fois déposée » : la DSN se note au titre du mandat du signataire, par le gestionnaire de paie ou le signataire (D2 ; missions-du-cabinet.md l. 29 ; tableau-de-bord.md l. 51).
+Changé · « a préparé la DSN de novembre (prête à déposer) » devient « a noté que la DSN de novembre est à déposer avant le 15/12 » : le dépôt se fait hors de PILIQI et se note ensuite (F18.14 ; D2 ; missions-du-cabinet.md l. 29).
+D2 · la DSN est « à déposer » jusqu'à ce que son dépôt soit noté ; PILIQI ne paie rien et ne déplace aucun fonds.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · ses dossiers 0641 Mobile Express, 0655 Troc Multimédia et 0702 Maison Ferrand, dont elle est gestionnaire de paie (R13.4), s'ajoutent à 0427 : « À faire » (5 : les quatre DSN de novembre et les 8 pièces de 0427), « Échéances de paie » (4), activité récente, « Mes dossiers » (4 dossiers) et menu ; les lignes ci-dessus qui disent « un seul dossier » ou « ni dans le menu » ne valent plus (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 44 ; QM18, option a).
+Données fixes · les lignes ajoutées sont des exemples ; 0702, sans signataire valable, garde sa DSN « à déposer » sans pouvoir la noter (equipe-du-cabinet.md l. 32 ; missions-du-cabinet.md l. 29).
+Changé · dans la liste des dossiers, colonne « Lié depuis », « 05/01/2027 » devient « 06/01/2027 » : la société n'existe que le 06/01/2027, et le lien du dossier 0641 (SAS Mobile Express) naît le jour de sa création, comme ceux de 0702 et de 0655 (cabinets.md l. 79 ; donnees-fixes-des-images.md l. 111 ; m01.js l. 70 et l. 221 ; QM61, option a).
+Données fixes · Ligne du dossier 0702 (SAS Maison Ferrand) dans la liste des dossiers (SIREN 007 788 995), colonne « Établissements » : « 2 » devient « 5 » : en « Tenue par mon cabinet », le lien ouvre tous les établissements de la société (Lyon · Les Halles, Fort-de-France, Marigot, Gustavia, Saint-Pierre) ; l'ancien nombre ne vaut plus (donnees-fixes-des-images.md l. 102 ; comptabilite.md l. 16 ; maquette/demo/fictif/m01.js l. 101 à l. 105).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire 5 4 prioritaires
+Pièces à traiter 8 Du dossier 0427
+Échéances de paie 4 DSN de novembre · dans 12 jours
+À faire
+5
+0427 DSN de novembre à déposer avant le 15/12 : à noter une fois déposée Gestionnaire de paie Ouvrir
+0641 DSN de novembre à déposer avant le 15/12 : à noter une fois déposée Gestionnaire de paie Ouvrir
+0655 DSN de novembre à déposer avant le 15/12 : à noter une fois déposée Gestionnaire de paie Ouvrir
+0702 DSN de novembre à déposer avant le 15/12 : à noter une fois déposée Gestionnaire de paie · sans signataire : la note du dépôt attend un signataire Ouvrir
+0427 8 pièces à traiter Saisie au brouillard · assistante Ouvrir
+Activité récente de vos dossiers
+CD Claire D. a signé la lettre de mission 2028 et l'a envoyée pour signature 0427 02/12 à 16:20
+IB Inès B. a comptabilisé les factures de vente et d'achat de novembre reçues par la plateforme 0427 02/12 à 15:40
+IB Inès B. a rapproché les opérations bancaires de novembre au fil de l'eau 0427 02/12 à 15:05
+SV Sarah V. a déposé les pièces de paie de novembre 0641 02/12 à 11:20
+SV Sarah V. a reçu les variables de paie de novembre de J. Masson 0655 01/12 à 14:05
+SV Sarah V. a noté que la DSN de novembre est à déposer avant le 15/12 0427 01/12 à 10:15
+SV Sarah V. a demandé les variables de paie de novembre 0702 30/11 à 16:45
+Mes dossiers
+4 dossiers
+Dossier
+SIREN
+État de la société
+Fin d'exercice
+Établissements
+Lié depuis
+Mon rôle
+0427 SAS Atelier Morel
+001 122 332
+Active
+Décembre
+1
+11/01/2027
+Assistante Gestionnaire de paie
+Ouvrir
+0641 SAS Mobile Express
+005 569 900
+Active
+Décembre
+3
+06/01/2027
+Gestionnaire de paie
+Ouvrir
+0655 SARL Troc Multimédia
+006 679 310
+Active
+Décembre
+1
+01/02/2027
+Gestionnaire de paie
+Ouvrir
+0702 SAS Maison Ferrand
+007 788 995
+Active
+Décembre
+5
+04/01/2027
+Gestionnaire de paie
+Ouvrir
+Votre rôle ne lit ni les charges, ni les opérations bancaires, ni les montants à encaisser : ces chiffres ne se montrent pas.

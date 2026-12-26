@@ -1,0 +1,109 @@
+Mission et honoraires · ajouts
+Annotation de maquette · ne se code pas
+Ajout · 097 « Mission et honoraires » de « Mon cabinet », vu par J. Morel : l'écran se garde tel quel, les ajouts sont en liseré.
+Ajout · sous Claire D. : « Inscrite au tableau de l'Ordre de Lyon, n° 14-0042871 » (ordonnance n° 45-2138, art. 18 ; cahier/4 · EQ10).
+Ajout · dans « Votre lettre de mission », la ligne du mandat : « Votre cabinet télétransmet vos CA3 par [partenaire EDI], après votre accord pour chacune, avec le télérèglement que vous choisissez. » (declaration-de-tva.md l. 29 ; D2).
+Ajout · une carte « Temps passé sur votre dossier » : le total par mission et par mois face au budget de la lettre, jamais par membre (Q17.1 a, IL17.5).
+Q17.5, recommandation appliquée (a) · seul le propriétaire de la société signe la lettre de mission, dans « Mon cabinet », avec la double authentification : « Lire et signer » ouvre N17.7.
+Données fixes · les corrections de cet écran (état des factures, rôle) sont sur les pages F17.13 et F17.22.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Mon cabinet · Cabinet Exemple
+Mission et honoraires
+Ce que le cabinet fait pour vous, ce qu'il attend de vous, et ce que cela coûte.
+Votre lettre de mission
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Honoraires 890 € HT par mois (comptabilité, paie, juridique)
+Lettre 2027 Signée le 12/01/2027
+Votre cabinet télétransmet vos CA3 par [partenaire EDI], après votre accord pour chacune, avec le télérèglement que vous choisissez.
+Lettre de mission 2028
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+Le client En attente
+Lire et signer
+Qui fait quoi
+Le cabinet
+Comptabilité et rapprochement bancaire
+TVA mensuelle (CA3), déposée après votre accord
+Bulletins de paie et DSN
+Comptes annuels, liasse fiscale, impôt sur les sociétés
+Approbation des comptes et dépôt au greffe
+Vous
+Émettre vos factures dans Piliqi (envoyées par la plateforme agréée)
+Déposer ou photographier les justificatifs papier
+Envoyer les variables de paie avant le 20 du mois
+Répondre aux demandes du cabinet dans « À faire »
+Donner votre accord sur chaque déclaration de TVA
+Temps passé sur votre dossier
+Total 2027 118,4 h sur 142 h budgétées
+Présentation des comptes annuels 81,5 h
+Paie et DSN 25,9 h
+Juridique annuel 11 h
+Par mois : janv. 9,2 h · févr. 10,4 h · mars 11,8 h · avr. 10,1 h · mai 10,9 h · juin 11,4 h · juil. 9,6 h · août 8,8 h · sept. 10,5 h · oct. 12,3 h · nov. 13,4 h. Le cabinet ne vous montre que les totaux par mission et par mois, jamais le détail par membre.
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet Inscrite au tableau de l'Ordre de Lyon, n° 14-0042871
+PR Paul R. Chef de mission
+IB Inès B. Comptable au quotidien
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Vos factures d'honoraires
+Facture
+Mois
+Montant TTC
+CE-2027-11-0427
+novembre
+1 068,00 €
+Prélevée le 25
+CE-2027-10-0427
+octobre
+1 068,00 €
+Prélevée le 25
+CE-2027-09-0427
+septembre
+1 068,00 €
+Prélevée le 25
+CE-2027-08-0427
+août
+1 068,00 €
+Prélevée le 25
+CE-2027-07-0427
+juillet
+1 068,00 €
+Prélevée le 25

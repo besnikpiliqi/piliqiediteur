@@ -1,0 +1,83 @@
+Honoraires · cinq factures émises · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Honoraires · cinq factures émises : la page « Honoraires à facturer » après l'émission en lot : les cinq factures prêtes sont émises avec leur numéro de la série « FAC », la ligne « À préciser » reste à émettre (production-comptable-du-cabinet.md l. 28).
+Ajout · plusieurs factures prêtes s'émettent d'un geste, chacune avec son jeton ; la facture d'honoraires est une facture ordinaire de l'établissement, dans sa série « FAC » continue (production-comptable-du-cabinet.md l. 28 et l. 29).
+Ajout · données fixes : les numéros FAC-CAB-2027-000295 à 000299 suivent le dernier numéro montré (000294) ; aucune image n'en montre plus loin (production-comptable-du-cabinet.md l. 29).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Honoraires à facturer
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+5 factures émises
+Les cinq factures prêtes sont émises dans la série « FAC » de Cabinet Exemple · Lyon 2e, de FAC-CAB-2027-000295 à FAC-CAB-2027-000299. Il reste une ligne à préciser : le temps de Mobile Express (0641).
+Honoraires à facturer
+Les lignes à émettre dans l'établissement de facturation du cabinet, depuis chaque lettre de mission signée (production-comptable-du-cabinet.md l. 27).
+Établissement de facturation : Cabinet Exemple · Lyon 2e Période : décembre 2027
+Émises à l'instant · 5 factures
+Dossier Période Nature Montant HT État
+0427 Atelier Morel
+décembre 2027
+Forfait mensuel
+890,00 €
+Émise
+FAC-CAB-2027-000295
+0512 Hôtel des Tilleuls
+décembre 2027
+Forfait mensuel
+1 200,00 €
+Émise
+FAC-CAB-2027-000296
+0633 Lebrun Mobile
+décembre 2027
+Forfait mensuel
+780,00 €
+Émise
+FAC-CAB-2027-000297
+0388 Dr A. K.
+décembre 2027
+Forfait mensuel
+220,00 €
+Émise
+FAC-CAB-2027-000298
+0427 Atelier Morel
+novembre 2027
+Honoraires complémentaires · attestation de présentation
+450,00 €
+Émise
+FAC-CAB-2027-000299
+Émises le 03/12/2027 dans la série « FAC » de Cabinet Exemple · Lyon 2e, chacune avec son jeton de demande ; elles ne changent plus, une erreur se corrige par un avoir.
+À émettre · 1 ligne
+Dossier Période Nature Montant HT État
+0641 Mobile Express
+novembre 2027
+Temps passé · 6,5 h à 92,00 €
+598,00 €
+À préciser
+Émettre Mettre de côté
+50 lignes par page. Les factures s'émettent dans la série « FAC » de l'établissement ; l'émission d'un compte autorisé à y vendre, jamais seule.

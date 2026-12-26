@@ -1,0 +1,106 @@
+Paiement en ligne : notifications
+Annotation de maquette · ne se code pas
+Nouvel écran · Onglet « Notifications » du compte : les notifications reçues du prestataire, réduites à l'essentiel.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · date et heure, type (« Paiement reçu », « En attente », « Refusé », « Contesté », « Litige gagné », « Remboursement signalé », « Versement »), facture, montant et traitement (« Enregistré », « Déjà reçu », « Ignoré », « Signature refusée ») (integrations-et-paiement-en-ligne.md l. 39).
+Ajout · filtres par type et par traitement, qui se font dans le navigateur, sans appeler le serveur (ecrans.md).
+Ajout · jamais le corps reçu : la notification se garde réduite au type, aux références, au montant, à l'état et aux dates ; dix ans si elle a fait ou changé un paiement, un an sinon (emails-audit-fichiers.md l. 44).
+D2 · une notification « En attente » ou « Refusé » n'enregistre rien ; une notification déjà reçue ne s'enregistre pas deux fois (integrations-et-paiement-en-ligne.md l. 38).
+Données fixes · les sept notifications sont inventées ; celles de FAC-MTR-2027-000394 suivent les passages de E23.1 : refusé le 30/11, en attente puis reçu le 02/12, contesté le 03/12/2027.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+Vos clients paient vos factures en ligne, par carte, depuis leur banque ou par PayPal. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Prestataire de paiement (fictif) : PILIQI ne le touche jamais et ne prend rien dessus. Prestataire de paiement (fictif) vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+Compte
+Notifications
+Versements
+Ce que Prestataire de paiement (fictif) a envoyé à PILIQI : un type, une facture, un montant et ce que PILIQI en a fait. PILIQI ne garde ni ne montre le contenu reçu.
+Tous les types
+Paiement reçu
+En attente
+Refusé
+Contesté
+Litige gagné
+Remboursement signalé
+Versement
+Tous les traitements
+Enregistré
+Déjà reçu
+Ignoré
+Signature refusée
+Date et heure
+Type
+Facture
+Montant
+Traitement
+03/12/2027 à 08:47
+Contesté
+FAC-MTR-2027-000394
+177,06 €
+Enregistré
+03/12/2027 à 06:30
+Versement
+—
+1 391,46 €
+Enregistré
+02/12/2027 à 14:06
+Paiement reçu
+FAC-MTR-2027-000394
+177,06 €
+Déjà reçu
+02/12/2027 à 14:05
+Paiement reçu
+FAC-MTR-2027-000394
+177,06 €
+Enregistré
+02/12/2027 à 14:01
+En attente
+FAC-MTR-2027-000394
+177,06 €
+Ignoré
+01/12/2027 à 22:15
+—
+—
+—
+Signature refusée
+30/11/2027 à 18:31
+Refusé
+FAC-MTR-2027-000394
+177,06 €
+Ignoré

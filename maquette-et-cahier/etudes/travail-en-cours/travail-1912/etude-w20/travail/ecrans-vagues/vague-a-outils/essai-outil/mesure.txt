@@ -1,0 +1,5 @@
+entrées faites en entier par l’outil (porte superposée) : 105
+par lot : {'W29a': 6, 'W29b': 2, 'W29d': 3, 'W29e': 12, 'W29g': 22, 'W29h': 31, 'W29i': 15, 'W29j': 14}
+raisons des autres : {'C': 58, 'à dessiner': 61}
+lignes E sans image : porte 9, refaites par chemin 0
+annoncées par l’outil : 105 ; communes : 105 ; annoncées non confirmées : [] ; confirmées non annoncées : []

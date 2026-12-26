@@ -1,0 +1,2920 @@
+{
+ "partie": "18",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "R18.1-conseil-et-is-estimation-preparee",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.1-notes-conseil-cours-modification",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0427-paul-r",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0427-paul-r",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.1-notes-conseil-cours-modification-apres",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.1-notes-conseil-cours-modification-apres",
+   "index": 45,
+   "libelle": "Modifier les notes",
+   "cible": "N18.1-notes-conseil-cours-modification",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-taux-normal-conditions-non-cochees",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-taux-normal-conditions-non-cochees",
+   "index": 42,
+   "libelle": "Enregistrer l’estimation",
+   "cible": "R18.1-conseil-et-is-estimation-preparee",
+   "raison": "estimation enregistrée : la page « estimation préparée »"
+  },
+  {
+   "page": "R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice",
+   "index": 40,
+   "libelle": "Enregistrer l’estimation",
+   "cible": "R18.1-conseil-et-is-estimation-preparee",
+   "raison": "estimation enregistrée : la page « estimation préparée »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-ines-b",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-ines-b",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-ines-b",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-ines-b",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-conseil-et-is-dispense-du-4e-acompte",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-dispense-du-4e-acompte",
+   "index": 42,
+   "libelle": "Enregistrer l’estimation",
+   "cible": "R18.1-conseil-et-is-estimation-preparee",
+   "raison": "estimation enregistrée : la page « estimation préparée »"
+  },
+  {
+   "page": "R18.1-conseil-et-is-dispense-du-4e-acompte",
+   "index": 43,
+   "libelle": "Remettre au client",
+   "cible": "R18.1-conseil-et-is-estimation-remise",
+   "raison": "estimation remise au client : la page « estimation remise » de l'Atelier Morel"
+  },
+  {
+   "page": "R18.1-conseil-et-is-estimation-remise",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-estimation-remise",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-estimation-remise",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-estimation-remise",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-conseil-et-is-estimation-remise",
+   "index": 40,
+   "libelle": "Juridique",
+   "cible": "R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier 0427 : page du même dossier dessinée pour un autre compte du cabinet (Autre exemple)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-estimation-remise",
+   "index": 45,
+   "libelle": "Préparer une nouvelle estimation",
+   "cible": "R18.1-conseil-et-is-estimation-preparee",
+   "raison": "W24 : « Préparer une nouvelle estimation » : l’estimation préparée (dessinée pour Paul R., autre compte du cabinet)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-dossier-non-lie",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-dossier-non-lie",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-dossier-non-lie",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-dossier-non-lie",
+   "index": 30,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0719 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-conseil-et-is-dossier-non-lie",
+   "index": 44,
+   "libelle": "Enregistrer l’estimation",
+   "cible": "R18.1-conseil-et-is-estimation-preparee",
+   "raison": "estimation enregistrée : la page « estimation préparée »"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-conseil",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-paie",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-paie",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-paie",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-paie",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-paie",
+   "index": 40,
+   "libelle": "Juridique",
+   "cible": "R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier 0427 : page du même dossier dessinée pour un autre compte du cabinet (Autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-paie",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-paie",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-paie",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-paie",
+   "index": 36,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0633 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-sans-mission-juridique-0633-claire-d",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-sans-mission-juridique-0633-claire-d",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-sans-mission-juridique-0633-claire-d",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier 0633 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+   "index": 24,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0633 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0633-marc-l",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0633-marc-l",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-juridique",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-juridique",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-juridique",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-juridique",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-juridique",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-partage-ferme-juridique",
+   "index": 24,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0512 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-lien-termine",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lien-termine",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lien-termine",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lien-termine",
+   "index": 30,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0731 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "index": 18,
+   "libelle": "0633 Lebrun Mobile",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-paie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-dossier-sans-signataire",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-dossier-sans-signataire",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-dossier-sans-signataire",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-dossier-sans-signataire",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-dossier-sans-signataire",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-dossier-sans-signataire",
+   "index": 24,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0702 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0702-marc-l",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0702-marc-l",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0702-marc-l",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0702-marc-l",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-societe-suspendue",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-societe-suspendue",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-sans-role-page-introuvable",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-sans-role-page-introuvable",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-sans-role-page-introuvable",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-sans-role-page-introuvable",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+   "index": 19,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+   "index": 35,
+   "libelle": "Noter le dépôt de la DSN",
+   "cible": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "raison": "fenêtre « Noter le dépôt de la DSN » dessinée pour Troc Multimédia (Sarah V.)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-a-deposer",
+   "index": 36,
+   "libelle": "Demander les variables à J. Morel",
+   "cible": "N18.4-cabinet-demander-les-variables-du-mois",
+   "raison": "fenêtre « Demander les variables de décembre » : dessinée pour Troc Multimédia (même compte ou autre compte du cabinet, autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0427-sarah-v",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0427-sarah-v",
+   "index": 19,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-deposee",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-deposee",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-deposee",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-deposee",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-deposee",
+   "index": 40,
+   "libelle": "Juridique",
+   "cible": "R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier 0427 : page du même dossier dessinée pour un autre compte du cabinet (Autre exemple)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-rejetee",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-rejetee",
+   "index": 19,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-rejetee",
+   "index": 35,
+   "libelle": "Noter le nouveau dépôt",
+   "cible": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "raison": "fenêtre « Noter le dépôt de la DSN » dessinée pour Troc Multimédia (même compte)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-dsn-rejetee",
+   "index": 36,
+   "libelle": "Demander les variables à J. Morel",
+   "cible": "N18.4-cabinet-demander-les-variables-du-mois",
+   "raison": "fenêtre « Demander les variables de décembre » : dessinée pour Troc Multimédia (même compte ou autre compte du cabinet, autre dossier)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-depot-remplace",
+   "index": 35,
+   "libelle": "Noter le dépôt de la DSN",
+   "cible": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "raison": "fenêtre « Noter le dépôt de la DSN » dessinée pour Troc Multimédia (Sarah V.)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-depot-remplace",
+   "index": 57,
+   "libelle": "Déposer en remplaçant le précédent",
+   "cible": "R18.2-paie-et-dsn-dsn-deposee",
+   "raison": "dépôt qui remplace : retour à l'onglet « Paie et DSN » avec les pièces déposées (même dossier, autre compte du cabinet) ; l'état « Remplacé » n'est pas dessiné"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-etablissements-employeurs",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-etablissements-employeurs",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-etablissements-employeurs",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-etablissements-employeurs",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-etablissements-employeurs",
+   "index": 37,
+   "libelle": "Noter le dépôt de la DSN",
+   "cible": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "raison": "fenêtre « Noter le dépôt de la DSN » dessinée pour Troc Multimédia (Sarah V.)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-etablissements-employeurs",
+   "index": 38,
+   "libelle": "Déposer les pièces de paie",
+   "cible": "N18.1-cabinet-deposer-les-pieces-de-paie",
+   "raison": "fenêtre « Déposer les pièces de paie » dessinée pour Troc Multimédia (Sarah V.)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-aucune-paie",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-aucune-paie",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-aucune-paie",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-aucune-paie",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-aucune-paie",
+   "index": 37,
+   "libelle": "Noter le dépôt de la DSN",
+   "cible": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "raison": "fenêtre « Noter le dépôt de la DSN » dessinée pour Troc Multimédia (Sarah V.)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0641-sarah-v",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0641-sarah-v",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-proprietaire-sans-role",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-proprietaire-sans-role",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-proprietaire-sans-role",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-proprietaire-sans-role",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.2-paie-et-dsn-proprietaire-sans-role",
+   "index": 30,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0641 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+   "index": 18,
+   "libelle": "0633 Lebrun Mobile",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-paie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse",
+   "index": 5,
+   "libelle": "Accueil",
+   "cible": "F18.2-R13.1-accueil-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse",
+   "index": 6,
+   "libelle": "Dossiers",
+   "cible": "N18.7-foyer-fiscal-fiche",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "R18.1-conseil-et-is-estimation-remise",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse",
+   "index": 18,
+   "libelle": "0633 Lebrun Mobile",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-paie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse",
+   "index": 21,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "R18.1-onglets-proprietaire-paie-0702-claire-d",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse",
+   "index": 23,
+   "libelle": "0731 Café Rivoli",
+   "cible": "R18.1-onglets-lien-termine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse",
+   "index": 28,
+   "libelle": "Dossiers",
+   "cible": "R18.4-juridique-portefeuille-juriste",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-decision",
+   "index": 5,
+   "libelle": "Accueil",
+   "cible": "F18.2-R13.1-accueil-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-decision",
+   "index": 6,
+   "libelle": "Dossiers",
+   "cible": "N18.7-foyer-fiscal-fiche",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-decision",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "R18.1-conseil-et-is-estimation-remise",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-decision",
+   "index": 18,
+   "libelle": "0633 Lebrun Mobile",
+   "cible": "R18.1-onglets-lettre-de-mission-sans-paie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-decision",
+   "index": 21,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "R18.1-onglets-proprietaire-paie-0702-claire-d",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-decision",
+   "index": 23,
+   "libelle": "0731 Café Rivoli",
+   "cible": "R18.1-onglets-lien-termine",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d-decision",
+   "index": 28,
+   "libelle": "Dossiers",
+   "cible": "R18.4-juridique-portefeuille-juriste",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-a-approuver",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-a-approuver",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-a-approuver",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-a-approuver",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-a-approuver",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.3-juridique-comptes-a-approuver",
+   "index": 24,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0641 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0641-marc-l",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0641-marc-l",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0641-marc-l",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0641-marc-l",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0641-marc-l",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0641-marc-l",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N18.3-apercu-document-juridique-depose-recepisse-depot",
+   "index": 38,
+   "libelle": "Ouvrir la décision",
+   "cible": "N18.2-revue-annuelle-vigilance-dossier",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-approuves",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-approuves",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-approuves",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-approuves",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-comptes-approuves",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0427-marc-l",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0427-marc-l",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0427-marc-l",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0427-marc-l",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0427-marc-l",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0427-marc-l",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.3-juridique-delai-passe",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-delai-passe",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-delai-passe",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-delai-passe",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-delai-passe",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.3-juridique-delai-passe",
+   "index": 24,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0702 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.3-juridique-distribution",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-distribution",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-distribution",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-distribution",
+   "index": 30,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0512 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.3-juridique-fenetre-distribution",
+   "index": 30,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0512 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.3-juridique-fenetre-distribution",
+   "index": 38,
+   "libelle": "Paie et DSN",
+   "cible": "R18.1-onglets-partage-ferme-paie",
+   "raison": "onglet « Paie et DSN » du dossier 0512 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.3-juridique-associe-unique-dirigeant",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-associe-unique-dirigeant",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-associe-unique-dirigeant",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.3-juridique-associe-unique-dirigeant",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.3-juridique-fenetre-programmer",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier 0641 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.3-juridique-fenetre-programmer",
+   "index": 24,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0641 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "R18.3-juridique-fenetre-programmer",
+   "index": 44,
+   "libelle": "Programmer",
+   "cible": "R18.3-juridique-comptes-a-approuver",
+   "raison": "approbation programmée : la page « Juridique » de Mobile Express (même dossier) ; l'état « programmée » n'est pas dessiné à part"
+  },
+  {
+   "page": "R18.4-juridique-portefeuille-juriste",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.4-juridique-portefeuille-juriste",
+   "index": 16,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.4-juridique-portefeuille-juriste",
+   "index": 18,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.4-juridique-portefeuille-juriste",
+   "index": 19,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.4-juridique-portefeuille-signataire",
+   "index": 16,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.4-juridique-portefeuille-signataire",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.4-juridique-portefeuille-signataire",
+   "index": 21,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.1-apercu-piece-paie-deposee-bulletins-journal-paie",
+   "index": 26,
+   "libelle": "Associés et dividendes",
+   "cible": "E18.4-associes-et-dividendes-reglages-et-decisions",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 13,
+   "libelle": "Associés et dividendes",
+   "cible": "E18.4-associes-et-dividendes-reglages-et-decisions",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 37,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 38,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 39,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 40,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 41,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 42,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 43,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 44,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 45,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 46,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.1-apercu-compte-rendu-dsn-societe",
+   "index": 47,
+   "libelle": "Ouvrir le compte rendu",
+   "cible": "E18.3-remunerations-correction-acces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.2-apercu-document-juridique-depose-societe",
+   "index": 13,
+   "libelle": "Associés et dividendes",
+   "cible": "E18.4-associes-et-dividendes-reglages-et-decisions",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.2-apercu-document-juridique-depose-societe",
+   "index": 32,
+   "libelle": "Ouvrir la décision",
+   "cible": "E18.2-juridique-decision-deposee-et-formalites",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E18.2-apercu-document-juridique-depose-societe",
+   "index": 36,
+   "libelle": "Noter une formalité",
+   "cible": "N18.2-fenetre-noter-formalite-cote-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.2-fenetre-noter-formalite-cote-societe",
+   "index": 26,
+   "libelle": "Associés et dividendes",
+   "cible": "E18.4-associes-et-dividendes-reglages-et-decisions",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.2-fenetre-noter-formalite-cote-societe",
+   "index": 52,
+   "libelle": "Ouvrir la décision",
+   "cible": "E18.2-apercu-document-juridique-depose-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.2-fenetre-noter-formalite-cote-societe",
+   "index": 56,
+   "libelle": "Noter une formalité",
+   "cible": "N18.2-fenetre-noter-formalite-cote-societe-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.2-fenetre-noter-formalite-cote-societe-apres",
+   "index": 26,
+   "libelle": "Associés et dividendes",
+   "cible": "E18.4-associes-et-dividendes-reglages-et-decisions",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.2-fenetre-noter-formalite-cote-societe-apres",
+   "index": 52,
+   "libelle": "Ouvrir la décision",
+   "cible": "E18.2-apercu-document-juridique-depose-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.2-fenetre-noter-formalite-cote-societe-apres",
+   "index": 57,
+   "libelle": "Noter une formalité",
+   "cible": "N18.2-fenetre-noter-formalite-cote-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.3-juridique-espace-jm-j-masson-proprietaire-sarl-t",
+   "index": 28,
+   "libelle": "Ouvrir la décision",
+   "cible": "E18.2-apercu-document-juridique-depose-societe",
+   "raison": "W25 : « Ouvrir la décision » ouvre la fenêtre de lecture de la décision déposée en PDF, dessinée côté société (missions-du-cabinet.md l. 34)"
+  },
+  {
+   "page": "N18.4-reglages-juridiques-societe-modification-associe",
+   "index": 52,
+   "libelle": "Modifier les réglages",
+   "cible": "E18.4-associes-et-dividendes-reglages-et-decisions",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.4-reglages-juridiques-societe-modification-associe-apres",
+   "index": 52,
+   "libelle": "Modifier les réglages",
+   "cible": "N18.4-reglages-juridiques-societe-modification-associe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h",
+   "index": 51,
+   "libelle": "Ouvrir la décision",
+   "cible": "E18.2-apercu-document-juridique-depose-societe",
+   "raison": "W25 : « Ouvrir la décision » ouvre la fenêtre de lecture de la décision déposée en PDF, dessinée côté société (missions-du-cabinet.md l. 34)"
+  },
+  {
+   "page": "E18.3-remunerations-correction-acces",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N18.3-juridique-espace-nb-n-bernard-administrateur-sas",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N18.3-juridique-espace-nb-n-bernard-administrateur-sas",
+   "index": 44,
+   "libelle": "Ouvrir la décision",
+   "cible": "E18.2-apercu-document-juridique-depose-societe",
+   "raison": "W25 : « Ouvrir la décision » ouvre la fenêtre de lecture de la décision déposée en PDF, dessinée côté société (missions-du-cabinet.md l. 34)"
+  },
+  {
+   "page": "N18.3-associes-dividendes-espace-nb-n-bernard-administ",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "F18.2-R13.2-accueil-chef-de-mission",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R16.2-fiche-chef-de-mission",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R16.2-fiche-collaboratrice",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R13.1-accueil-proprietaire",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R13.1-accueil-proprietaire",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R13.1-accueil-proprietaire",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.2-revue-annuelle-vigilance-dossier-apres",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R13.2-accueil-assistante-paie",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R13.2-accueil-assistante-paie",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R13.2-accueil-assistante-paie",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R13.2-accueil-assistante-paie",
+   "index": 23,
+   "libelle": "Ouvrir",
+   "cible": "R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "carte « 0655 DSN de novembre à déposer » de l'accueil : l'onglet « Paie et DSN » avec la DSN de novembre à déposer (dossier 0655) : la page « Paie et DSN » la plus proche"
+  },
+  {
+   "page": "F18.2-R13.2-accueil-assistante-paie",
+   "index": 24,
+   "libelle": "Ouvrir",
+   "cible": "R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "carte « 0702 DSN de novembre à déposer » de l'accueil : l'onglet « Paie et DSN » avec la DSN de novembre à déposer (dossier 0702) : la page « Paie et DSN » la plus proche"
+  },
+  {
+   "page": "F18.2-R15.2-a-faire-du-cabinet",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R15.2-a-faire-du-cabinet",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R15.2-a-faire-du-cabinet",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R15.2-a-faire-filtre-par-dossier",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R15.2-a-faire-filtre-par-dossier",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R15.2-a-faire-filtre-par-dossier",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R15.2-a-traiter-retire",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R15.2-a-traiter-retire",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.2-R15.2-a-traiter-retire",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F18.9-F17.22-F15.6-098-poser-une-question",
+   "index": 67,
+   "libelle": "Fermer",
+   "cible": "F18.9-F17.22-F15.7-098-administrateur",
+   "raison": "« Fermer » : même écran « Le dossier vu par le cabinet » sans la fenêtre, vu par l'administrateur de la même société"
+  },
+  {
+   "page": "F18.9-F17.22-F15.6-098-poser-une-question",
+   "index": 68,
+   "libelle": "Annuler",
+   "cible": "F18.9-F17.22-F15.7-098-administrateur",
+   "raison": "« Annuler » : même écran « Le dossier vu par le cabinet » sans la fenêtre, vu par l'administrateur de la même société"
+  },
+  {
+   "page": "F18.9-F17.22-F15.7-098-administrateur",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N18.9-juridique-espace-rl-r-lambert-administrateur-tou",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N18.9-juridique-espace-rl-r-lambert-administrateur-tou",
+   "index": 45,
+   "libelle": "Ouvrir la décision",
+   "cible": "E18.2-apercu-document-juridique-depose-societe",
+   "raison": "W25 : « Ouvrir la décision » ouvre la fenêtre de lecture de la décision déposée en PDF, dessinée côté société (missions-du-cabinet.md l. 34)"
+  },
+  {
+   "page": "N18.9-paie-espace-rl-r-lambert-administrateur-tous-eta",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N18.9-associes-dividendes-espace-rl-r-lambert-administ",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet",
+   "index": 40,
+   "libelle": "Juridique",
+   "cible": "R18.3-juridique-comptes-approuves",
+   "raison": "onglet « Juridique » du dossier 0427 : page du même dossier dessinée pour un autre compte du cabinet (Autre exemple)"
+  },
+  {
+   "page": "N18.1-cabinet-deposer-les-pieces-de-paie",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier 0655 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.1-cabinet-deposer-les-pieces-de-paie",
+   "index": 41,
+   "libelle": "Déposer",
+   "cible": "R18.2-paie-et-dsn-dsn-deposee",
+   "raison": "pièces déposées : l'onglet « Paie et DSN » avec les pièces de novembre déposées, dessiné pour l'Atelier Morel (Troc Multimédia n'a pas cet état)"
+  },
+  {
+   "page": "N18.1-cabinet-ecart-entre-le-brut-et-le-net",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier 0655 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.1-cabinet-ecart-entre-le-brut-et-le-net",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Fermer » : onglet « Paie et DSN » de Troc Multimédia, même dossier"
+  },
+  {
+   "page": "N18.1-cabinet-ecart-entre-le-brut-et-le-net",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Annuler » : onglet « Paie et DSN » de Troc Multimédia, même dossier"
+  },
+  {
+   "page": "N18.1-cabinet-ecart-entre-le-brut-et-le-net",
+   "index": 41,
+   "libelle": "Déposer",
+   "cible": "R18.2-paie-et-dsn-dsn-deposee",
+   "raison": "pièces déposées : l'onglet « Paie et DSN » avec les pièces de novembre déposées, dessiné pour l'Atelier Morel (Troc Multimédia n'a pas cet état)"
+  },
+  {
+   "page": "N18.1-cabinet-le-depot-remplace-le-precedent",
+   "index": 46,
+   "libelle": "Fermer",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Fermer » : onglet « Paie et DSN » de Troc Multimédia (vu par la gestionnaire de paie), même dossier"
+  },
+  {
+   "page": "N18.1-cabinet-le-depot-remplace-le-precedent",
+   "index": 47,
+   "libelle": "Annuler",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Annuler » : onglet « Paie et DSN » de Troc Multimédia (vu par la gestionnaire de paie), même dossier"
+  },
+  {
+   "page": "N18.1-cabinet-le-depot-remplace-le-precedent",
+   "index": 48,
+   "libelle": "Déposer en remplaçant le précédent",
+   "cible": "R18.2-paie-et-dsn-dsn-deposee",
+   "raison": "dépôt qui remplace : l'onglet « Paie et DSN » avec pièces déposées dessiné pour le même compte (autre dossier)"
+  },
+  {
+   "page": "N18.1-expert-comptable-deposer-les-pieces-de-paie",
+   "index": 22,
+   "libelle": "Fermer",
+   "cible": "N18.5-expert-comptable-remunerations",
+   "raison": "« Fermer » : écran « Rémunérations » vu par l'expert-comptable déclaré, même compte"
+  },
+  {
+   "page": "N18.1-expert-comptable-deposer-les-pieces-de-paie",
+   "index": 23,
+   "libelle": "Annuler",
+   "cible": "N18.5-expert-comptable-remunerations",
+   "raison": "« Annuler » : écran « Rémunérations » vu par l'expert-comptable déclaré, même compte"
+  },
+  {
+   "page": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier 0655 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Fermer » : onglet « Paie et DSN » de Troc Multimédia, même dossier"
+  },
+  {
+   "page": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Annuler » : onglet « Paie et DSN » de Troc Multimédia, même dossier"
+  },
+  {
+   "page": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "index": 41,
+   "libelle": "Noter le dépôt",
+   "cible": "R18.2-paie-et-dsn-dsn-deposee",
+   "raison": "DSN notée : l'onglet « Paie et DSN » avec la DSN déposée et notée, dessiné pour l'Atelier Morel"
+  },
+  {
+   "page": "N18.2-cabinet-dsn-rejetee",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier 0655 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.2-cabinet-dsn-rejetee",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Fermer » : onglet « Paie et DSN » de Troc Multimédia, même dossier"
+  },
+  {
+   "page": "N18.2-cabinet-dsn-rejetee",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Annuler » : onglet « Paie et DSN » de Troc Multimédia, même dossier"
+  },
+  {
+   "page": "N18.2-cabinet-dsn-rejetee",
+   "index": 41,
+   "libelle": "Noter le rejet",
+   "cible": "R18.2-paie-et-dsn-dsn-rejetee",
+   "raison": "rejet noté : l'onglet « Paie et DSN » avec la DSN rejetée, dessiné pour l'Atelier Morel (même compte)"
+  },
+  {
+   "page": "N18.2-cabinet-dossier-sans-signataire",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier 0702 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.2-cabinet-dossier-sans-signataire",
+   "index": 37,
+   "libelle": "Noter le dépôt de la DSN",
+   "cible": "N18.2-cabinet-noter-le-depot-de-la-dsn",
+   "raison": "fenêtre « Noter le dépôt de la DSN » dessinée pour Troc Multimédia (Sarah V.)"
+  },
+  {
+   "page": "N18.2-cabinet-dossier-sans-signataire",
+   "index": 38,
+   "libelle": "Déposer les pièces de paie",
+   "cible": "N18.1-cabinet-deposer-les-pieces-de-paie",
+   "raison": "fenêtre « Déposer les pièces de paie » dessinée pour Troc Multimédia (Sarah V.)"
+  },
+  {
+   "page": "N18.2-cabinet-dossier-sans-signataire",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "R18.1-onglets-dossier-sans-signataire",
+   "raison": "« Fermer » : dossier Maison Ferrand sans signataire : la page du dossier sans signataire (autre compte du cabinet)"
+  },
+  {
+   "page": "N18.2-cabinet-dossier-sans-signataire",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "R18.1-onglets-dossier-sans-signataire",
+   "raison": "« Annuler » : dossier Maison Ferrand sans signataire : la page du dossier sans signataire (autre compte du cabinet)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0702-sarah-v",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0702-sarah-v",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-paie-0702-sarah-v",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-paie-0702-sarah-v",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-paie-0702-sarah-v",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-paie-0702-sarah-v",
+   "index": 17,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-paie-0702-sarah-v",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N18.2-expert-comptable-noter-le-depot-de-la-dsn",
+   "index": 22,
+   "libelle": "Fermer",
+   "cible": "N18.5-expert-comptable-remunerations",
+   "raison": "« Fermer » : écran « Rémunérations » vu par l'expert-comptable déclaré, même compte"
+  },
+  {
+   "page": "N18.2-expert-comptable-noter-le-depot-de-la-dsn",
+   "index": 23,
+   "libelle": "Annuler",
+   "cible": "N18.5-expert-comptable-remunerations",
+   "raison": "« Annuler » : écran « Rémunérations » vu par l'expert-comptable déclaré, même compte"
+  },
+  {
+   "page": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "cible": "R18.1-onglets-partage-ferme-paie",
+   "raison": "onglet « Paie et DSN » du dossier 0655 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (au plus proche)"
+  },
+  {
+   "page": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "index": 48,
+   "libelle": "Saisir l’écriture",
+   "cible": "N18.9-ecriture-d-affectation-et-de-distribution",
+   "raison": "« Saisir l'écriture » ouvre l'écriture d'affectation et de distribution proposée (fenêtre dessinée pour l'Hôtel des Tilleuls, même compte)"
+  },
+  {
+   "page": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "index": 50,
+   "libelle": "Déposer la décision",
+   "cible": "R18.3-juridique-comptes-approuves",
+   "raison": "décision déposée : la page « Juridique » avec la décision des associés déposée (Atelier Morel), dessinée pour un autre compte et un autre dossier du cabinet"
+  },
+  {
+   "page": "N18.3-cabinet-noter-le-paiement-et-la-2777",
+   "index": 39,
+   "libelle": "Paie et DSN",
+   "cible": "R18.1-onglets-partage-ferme-paie",
+   "raison": "onglet « Paie et DSN » du dossier 0655 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (au plus proche)"
+  },
+  {
+   "page": "N18.3-cabinet-noter-le-paiement-et-la-2777",
+   "index": 49,
+   "libelle": "Noter",
+   "cible": "R18.3-juridique-distribution",
+   "raison": "paiement et 2777 notés : la page « Juridique » de l'Hôtel des Tilleuls montre dividendes payés et 2777 déposées (même compte)"
+  },
+  {
+   "page": "N18.3-societe-deposer-une-decision",
+   "index": 31,
+   "libelle": "Déposer la décision",
+   "cible": "E18.4-associes-et-dividendes-reglages-et-decisions",
+   "raison": "décision déposée : « Associés et dividendes » avec la décision déposée (SAS Atelier Morel), même côté société"
+  },
+  {
+   "page": "N18.3-societe-noter-le-paiement-et-la-2777",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E18.4-associes-et-dividendes-associe-unique",
+   "raison": "« Fermer » : écran « Associés et dividendes » de Troc Multimédia, même compte"
+  },
+  {
+   "page": "N18.3-societe-noter-le-paiement-et-la-2777",
+   "index": 29,
+   "libelle": "Annuler",
+   "cible": "E18.4-associes-et-dividendes-associe-unique",
+   "raison": "« Annuler » : écran « Associés et dividendes » de Troc Multimédia, même compte"
+  },
+  {
+   "page": "N18.3-societe-noter-le-paiement-et-la-2777",
+   "index": 30,
+   "libelle": "Noter",
+   "cible": "E18.4-associes-et-dividendes-distribution-et-2777",
+   "raison": "paiement et 2777 notés : « Associés et dividendes · distribution et 2777 » (Hôtel des Tilleuls), même côté société"
+  },
+  {
+   "page": "N18.4-cabinet-demander-les-variables-du-mois",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "onglet « Synthèse » du dossier 0655 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.4-cabinet-demander-les-variables-du-mois",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Fermer » : onglet « Paie et DSN » de Troc Multimédia, même dossier"
+  },
+  {
+   "page": "N18.4-cabinet-demander-les-variables-du-mois",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "Q18.2-dsn-qui-depose-option-a",
+   "raison": "« Annuler » : onglet « Paie et DSN » de Troc Multimédia, même dossier"
+  },
+  {
+   "page": "N18.4-societe-compte-paie-en-lecture-seule",
+   "index": 3,
+   "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N18.4-juridique-espace-cp-c-perrin-administrateur-sarl",
+   "index": 3,
+   "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N18.4-juridique-espace-cp-c-perrin-administrateur-sarl",
+   "index": 26,
+   "libelle": "Ouvrir la décision",
+   "cible": "E18.2-apercu-document-juridique-depose-societe",
+   "raison": "W25 : « Ouvrir la décision » ouvre la fenêtre de lecture de la décision déposée en PDF, dessinée côté société (missions-du-cabinet.md l. 34)"
+  },
+  {
+   "page": "N18.4-paie-espace-cp-c-perrin-administrateur-sarl-troc",
+   "index": 3,
+   "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N18.4-relance-demande-variables-envoyee-echange-paie",
+   "index": 21,
+   "libelle": "Demander les variables à J. Masson",
+   "cible": "N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+   "index": 21,
+   "libelle": "Demander les variables à J. Masson",
+   "cible": "N18.4-cabinet-demander-les-variables-du-mois",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+   "index": 22,
+   "libelle": "Relancer",
+   "cible": "N18.4-relance-demande-variables-envoyee-echange-paie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres",
+   "index": 21,
+   "libelle": "Demander les variables à J. Masson",
+   "cible": "N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres",
+   "index": 22,
+   "libelle": "Relancer",
+   "cible": "N18.4-relance-demande-variables-envoyee-echange-paie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "index": 22,
+   "libelle": "Modifier les réglages",
+   "cible": "N18.1-notes-conseil-cours-modification",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "index": 23,
+   "libelle": "Noter une distribution",
+   "cible": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "index": 24,
+   "libelle": "Déposer une décision signée",
+   "cible": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "index": 25,
+   "libelle": "Noter une distribution",
+   "cible": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+   "index": 22,
+   "libelle": "Modifier les réglages",
+   "cible": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+   "index": 23,
+   "libelle": "Noter une distribution",
+   "cible": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+   "index": 24,
+   "libelle": "Déposer une décision signée",
+   "cible": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+   "index": 25,
+   "libelle": "Noter une distribution",
+   "cible": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres",
+   "index": 22,
+   "libelle": "Modifier les réglages",
+   "cible": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres",
+   "index": 23,
+   "libelle": "Noter une distribution",
+   "cible": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres",
+   "index": 24,
+   "libelle": "Déposer une décision signée",
+   "cible": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres",
+   "index": 25,
+   "libelle": "Noter une distribution",
+   "cible": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-noter-distribution-vue-expert-comptable",
+   "index": 22,
+   "libelle": "Modifier les réglages",
+   "cible": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-noter-distribution-vue-expert-comptable",
+   "index": 23,
+   "libelle": "Noter une distribution",
+   "cible": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-noter-distribution-vue-expert-comptable",
+   "index": 24,
+   "libelle": "Déposer une décision signée",
+   "cible": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-noter-distribution-vue-expert-comptable",
+   "index": 25,
+   "libelle": "Noter une distribution",
+   "cible": "N18.3-cabinet-deposer-une-decision-et-noter-une-distribution",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+   "index": 22,
+   "libelle": "Modifier les réglages",
+   "cible": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+   "index": 23,
+   "libelle": "Noter la 2777",
+   "cible": "N18.2-cabinet-dsn-rejetee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-noter-paiement-2777-vue-expert-comptable-apres",
+   "index": 22,
+   "libelle": "Modifier les réglages",
+   "cible": "N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.6-fenetre-noter-paiement-2777-vue-expert-comptable-apres",
+   "index": 23,
+   "libelle": "Noter la 2777",
+   "cible": "N18.2-cabinet-dsn-rejetee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-fiche",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-fiche",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-fiche",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-pieces",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-pieces",
+   "index": 25,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-collaboratrice",
+   "raison": "onglet « Fiche » du dossier None : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-echeances-et-notes",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-echeances-et-notes",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-echeances-et-notes",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification",
+   "index": 34,
+   "libelle": "Noter une échéance",
+   "cible": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification-apres",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification-apres",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification-apres",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification-apres",
+   "index": 34,
+   "libelle": "Noter une échéance",
+   "cible": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.7-notes-foyer-fiscal-cours-modification-apres",
+   "index": 35,
+   "libelle": "Modifier les notes",
+   "cible": "N18.1-notes-conseil-cours-modification",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+   "index": 34,
+   "libelle": "Noter une échéance",
+   "cible": "N18.7-fenetre-noter-echeance-foyer-fiscal-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+   "index": 35,
+   "libelle": "Modifier les notes",
+   "cible": "N18.1-notes-conseil-cours-modification",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.7-fenetre-noter-echeance-foyer-fiscal-apres",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-fenetre-noter-echeance-foyer-fiscal-apres",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-fenetre-noter-echeance-foyer-fiscal-apres",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-fenetre-noter-echeance-foyer-fiscal-apres",
+   "index": 34,
+   "libelle": "Noter une échéance",
+   "cible": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.7-fenetre-noter-echeance-foyer-fiscal-apres",
+   "index": 35,
+   "libelle": "Modifier les notes",
+   "cible": "N18.1-notes-conseil-cours-modification",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-deposer-une-piece",
+   "index": 25,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-collaboratrice",
+   "raison": "onglet « Fiche » du dossier None : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-deposer-une-piece",
+   "index": 36,
+   "libelle": "Déposer la pièce",
+   "cible": "N18.7-foyer-fiscal-pieces",
+   "raison": "pièce déposée : la liste « Foyer fiscal · pièces » (même compte)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-hors-equipe",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-hors-equipe",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-hors-equipe",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.7-foyer-fiscal-hors-equipe",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.8-saisie-ecriture-de-paie",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "« Fermer » : la saisie s'ouvre depuis l'onglet « Paie et DSN » de l'Atelier Morel (même compte, même dossier)"
+  },
+  {
+   "page": "N18.8-saisie-ecriture-de-paie",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "« Annuler » la saisie : retour à l'onglet « Paie et DSN » d'où elle s'ouvre (même compte, même dossier)"
+  },
+  {
+   "page": "N18.9-ecriture-d-affectation-et-de-distribution",
+   "index": 30,
+   "libelle": "Fiche",
+   "cible": "F18.2-R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier 0512 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "N18.9-ecriture-d-affectation-et-de-distribution",
+   "index": 38,
+   "libelle": "Paie et DSN",
+   "cible": "R18.1-onglets-partage-ferme-paie",
+   "raison": "onglet « Paie et DSN » du dossier 0512 : cet onglet n'est pas dessiné pour ce dossier : la page de l'onglet la plus proche (autre dossier)"
+  },
+  {
+   "page": "Q18.2-dsn-qui-depose-option-a",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "Q18.2-dsn-qui-depose-option-a",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "Q18.2-dsn-qui-depose-option-a",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "Q18.2-dsn-qui-depose-option-a",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N18.2-dsn-teletransmise-piliqi-option-question-q18-2",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.2-dsn-teletransmise-piliqi-option-question-q18-2",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.2-dsn-teletransmise-piliqi-option-question-q18-2",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N18.2-dsn-teletransmise-piliqi-option-question-q18-2",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0655-sarah-v",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0655-sarah-v",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0655-sarah-v",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0655-sarah-v",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-paie-0702-claire-d",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-proprietaire-juridique-0702-claire-d",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-sans-mission-conseil-0702-claire-d",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-paul-r",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-paul-r",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-paul-r",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-paul-r",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+   "index": 17,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+   "index": 18,
+   "libelle": "0702 Maison Ferrand",
+   "cible": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation",
+   "index": 23,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0427-ines-b",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0427-ines-b",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0427-ines-b",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0427-ines-b",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0731-paul-r",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-paie-0731-paul-r",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0731-paul-r",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R18.1-onglets-role-sans-acces-juridique-0731-paul-r",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  }
+ ]
+}

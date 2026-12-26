@@ -1,0 +1,114 @@
+partie 16 · pages construites : 116 (index compris : 117)
+  éléments cliquables contrôlés : 5053 ; décisions : 3182 mécaniques, 915 par règle, 897 par élément, 59 à décider
+  marques : a-decider 59, affichage 901, hors 1116, lien 1075, lien-exemple 197, lien-partie 1581, manque 115, sans-effet 9
+  entrées de menu reliées à une autre partie : 1581
+  atteignables depuis index.html : 117 / 117
+  atteignables depuis « Commencer » par les seuls liens des pages : 66 / 116
+
+ERREURS (106) :
+   reliure : R16.1-synthese-client-non-lie #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.1-synthese-lien-termine #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.1-synthese-societe-suspendue #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.1-synthese-lien-insuffisant #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.3-pieces-tenue-par-mon-cabinet #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.4-banque-tenue-par-mon-cabinet #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.4-banque-non-partagee #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.4-recettes-et-depenses #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.5-ecritures-exercice-clos #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.5-ecritures-copie-au-rattachement #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.6-comptes-balance #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.6-comptes-clients #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.6-comptes-fournisseurs #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.6-comptes-grand-livre #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.6-comptes-grand-livre-sans-mouvement #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : R16.7-journal-des-dossiers-proprietaire #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.2-saisie-ecriture-desequilibree #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.2-saisie-ecriture-sans-piece #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.2-saisie-ecriture-mois-fige #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.2-saisie-ecriture-prete #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.3-lettrage-partiel #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.3-lettrage-total #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.3-balance-agee-et-relance #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.4-importer-un-releve #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.4-importer-un-releve-deja-importe #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.4-releves-et-continuite #12 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.5-editions-du-dossier #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.5-edition-livre-journal #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.6-fiche-ecriture-validee #25 « Synthèse » n'est pas un élément « hors » (relancer relier.py)
+   reliure : N16.7-plan-standard-du-cabinet #13 « Portefeuille » n'est pas un élément « hors » (relancer relier.py)
+   R16.1-synthese-tenue-dans-piliqi #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.2-fiche-collaboratrice #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.3-pieces-tenue-par-mon-cabinet #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.3-pieces-assistante #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.3-pieces-tenue-dans-piliqi #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.4-banque-tenue-par-mon-cabinet #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.4-banque-tenue-dans-piliqi #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.6-comptes-balance #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.6-comptes-clients #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.6-comptes-fournisseurs #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.6-comptes-grand-livre #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.6-comptes-grand-livre-sans-mouvement #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   F16.16-comptabilite-assistant #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   F16.17-controles-ecart-du-rapprochement #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   F16.17-banque-etat-de-rapprochement #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.2-saisie-ecriture-desequilibree #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.2-saisie-ecriture-sans-piece #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.2-saisie-ecriture-mois-fige #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.2-saisie-ecriture-prete #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.3-lettrage-partiel #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.3-lettrage-total #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.3-balance-agee-et-relance #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.5-editions-du-dossier #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.5-edition-livre-journal #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   N16.6-fiche-ecriture-validee #11 « Portefeuille » : entrée de menu ou d'en-tête vers N16.1-portefeuille-cabinet-entree-menu, qui est la page d'un autre compte (règle 7)
+   R16.1-synthese-tenue-dans-piliqi #27 « Pièces » : encore à décider
+   R16.2-fiche-collaboratrice #27 « Pièces » : encore à décider
+   R16.3-pieces-tenue-par-mon-cabinet #25 « Synthèse » : encore à décider
+   R16.3-pieces-tenue-par-mon-cabinet #30 « Banque » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #25 « Synthèse » : encore à décider
+   R16.4-banque-tenue-par-mon-cabinet #27 « Pièces » : encore à décider
+   R16.4-banque-tenue-dans-piliqi #27 « Pièces » : encore à décider
+   R16.4-recettes-et-depenses #29 « Synthèse » : encore à décider
+   R16.6-comptes-balance #25 « Synthèse » : encore à décider
+   R16.6-comptes-balance #27 « Pièces » : encore à décider
+   R16.6-comptes-balance #30 « Banque » : encore à décider
+   R16.6-comptes-clients #25 « Synthèse » : encore à décider
+   R16.6-comptes-clients #27 « Pièces » : encore à décider
+   R16.6-comptes-clients #30 « Banque » : encore à décider
+   R16.6-comptes-fournisseurs #25 « Synthèse » : encore à décider
+   R16.6-comptes-fournisseurs #27 « Pièces » : encore à décider
+   R16.6-comptes-fournisseurs #30 « Banque » : encore à décider
+   R16.6-comptes-grand-livre #25 « Synthèse » : encore à décider
+   R16.6-comptes-grand-livre #27 « Pièces » : encore à décider
+   R16.6-comptes-grand-livre #30 « Banque » : encore à décider
+   R16.6-comptes-grand-livre-sans-mouvement #25 « Synthèse » : encore à décider
+   R16.6-comptes-grand-livre-sans-mouvement #27 « Pièces » : encore à décider
+   R16.6-comptes-grand-livre-sans-mouvement #30 « Banque » : encore à décider
+   N16.1-pieces-expert-comptable-declare #12 « Justificatifs » : encore à décider
+   N16.1-pieces-acces-incomplets #12 « Justificatifs » : encore à décider
+   N16.1-pieces-exercice-clos #12 « Justificatifs » : encore à décider
+   N16.1-joindre-a-une-ecriture #12 « Justificatifs » : encore à décider
+   N16.1-joindre-a-une-operation-bancaire #12 « Justificatifs » : encore à décider
+   N16.1-classer-sans-ecriture #12 « Justificatifs » : encore à décider
+   N16.2-saisie-ecriture-desequilibree #25 « Synthèse » : encore à décider
+   N16.2-saisie-ecriture-desequilibree #27 « Pièces » : encore à décider
+   N16.2-saisie-ecriture-desequilibree #30 « Banque » : encore à décider
+   N16.2-saisie-ecriture-sans-piece #25 « Synthèse » : encore à décider
+   N16.2-saisie-ecriture-sans-piece #27 « Pièces » : encore à décider
+   N16.2-saisie-ecriture-sans-piece #30 « Banque » : encore à décider
+   N16.2-saisie-ecriture-mois-fige #25 « Synthèse » : encore à décider
+   N16.2-saisie-ecriture-mois-fige #27 « Pièces » : encore à décider
+   N16.2-saisie-ecriture-mois-fige #30 « Banque » : encore à décider
+   N16.2-saisie-ecriture-prete #25 « Synthèse » : encore à décider
+   N16.2-saisie-ecriture-prete #27 « Pièces » : encore à décider
+   N16.2-saisie-ecriture-prete #30 « Banque » : encore à décider
+   N16.3-lettrage-partiel #25 « Synthèse » : encore à décider
+   N16.3-lettrage-partiel #27 « Pièces » : encore à décider
+   N16.3-lettrage-partiel #30 « Banque » : encore à décider
+   N16.3-lettrage-total #25 « Synthèse » : encore à décider
+   N16.3-lettrage-total #27 « Pièces » : encore à décider
+   N16.3-lettrage-total #30 « Banque » : encore à décider
+   N16.3-balance-agee-et-relance #25 « Synthèse » : encore à décider
+   N16.3-balance-agee-et-relance #27 « Pièces » : encore à décider
+   N16.3-balance-agee-et-relance #30 « Banque » : encore à décider
+   … et 9 autres éléments à décider

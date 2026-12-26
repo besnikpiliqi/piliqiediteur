@@ -1,0 +1,69 @@
+Étiquettes de prix · planche de 21
+Annotation de maquette · ne se code pas
+Nouvel écran · Étiquettes de prix de produits cochés dans « Produits », sur une planche A4 de 21 étiquettes.
+Ajout · les produits à cocher, le format (planche A4 de 21 ou 40 étiquettes) et l'aperçu : nom, prix TTC et, avec une quantité nette, « 12,90 € le m » (catalogue.md l. 52).
+Ajout · le produit sans prix : « Prix à fixer », non imprimé, et dit.
+Ajout · le bouton « Imprimer » : l'impression se fait dans le navigateur, sans appel au serveur ; PILIQI ne vend jamais au poids, au volume ni à la longueur.
+Q19.1, recommandation appliquée (a) · étiquettes imprimées dans le navigateur, quantités toujours entières.
+Données fixes · le câble de 1 m porte une quantité nette de 1 m pour l'exemple ; « Support bureau pliable » est un produit fictif sans prix.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Ajout · sous « Étiquettes de prix », le champ « Ajouter les déclinaisons d'un modèle », vide, avec la bulle « Aucun modèle dans cet établissement » : Montreuil n'a aucun modèle, la liste de ses quatre produits ne change pas (catalogue.md l. 52 (le modèle sert à imprimer les étiquettes) ; ecrans.md l. 64 et l. 65 (contraste du champ vide))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Imprimer des étiquettes
+Étiquettes de prix
+Imprimer
+Ajouter les déclinaisons d'un modèle
+Choisir un modèle
+i
+Aucun modèle dans cet établissement
+Produits
+[CASE cochee] Câble USB-C 1 m Prix 12,90 € · quantité nette 1 m
+[CASE cochee] Chargeur USB-C 20 W Prix 24,90 € · sans quantité nette : le prix seul
+[CASE cochee] Écouteurs Bluetooth Prix 39,90 €
+[CASE] Support bureau pliable Prix à fixer : cette étiquette ne s'imprime pas.
+Format
+Planche A4
+21 étiquettes
+40 étiquettes
+Aperçu
+Câble USB-C 1 m 12,90 € 12,90 € le m
+Chargeur USB-C 20 W 24,90 €
+Écouteurs Bluetooth 39,90 €
+L'impression se fait depuis le navigateur, sans appel au serveur. Le prix au mètre se calcule à l'affichage : prix TTC ÷ quantité nette, arrondi au centime.

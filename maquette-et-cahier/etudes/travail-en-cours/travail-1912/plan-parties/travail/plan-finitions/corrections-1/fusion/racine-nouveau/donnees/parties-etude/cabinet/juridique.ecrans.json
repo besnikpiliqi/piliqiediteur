@@ -1,0 +1,1085 @@
+{
+ "partie": "cabinet/juridique",
+ "ecrans": [
+  {
+   "code": "N18.3",
+   "galerie": "R18.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html",
+     "titre": "Décision des associés déposée · aperçu · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html",
+     "titre": "Juridique · déposer une décision, noter une distribution",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.3-cabinet-noter-le-paiement-et-la-2777.html",
+     "titre": "Juridique · noter le paiement et la 2777",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Mobile Express",
+     "Vie sociale",
+     "Associés et réglages juridiques",
+     "SARL Troc Multimédia"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Événement",
+       "Date",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "Approbation des comptes 2026 · décisions des associésDécisio",
+       "25/06/2027",
+       "Fait",
+       "Ouvrir la décision"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Associé unique",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "L’associé unique est le seul dirigeant (président ou gérant)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "La consultation écrite ou l’acte signé de tous les associés est prévu par les statuts",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Délai d’approbation des statuts (autre SAS)",
+      "type": "text"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "Vie socialeÉvénementDateÉtatApprobation des comptes 2026 · décisions des associésDécision signée déposée par Marc L.25/06/2027FaitOuvrir la ",
+     "Associés et réglages juridiquesFormeSAS au capital de 30 000 €DirigeantS. Haddad, présidentAssociésS. Haddad (70 %) et L. Fontaine (30 %)SIR",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "Vie socialeTroc Multimédia · J. Masson, associé unique et gérant · exercice 2027 en cours.Déposer une décision signéeNoter une distributionN"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Décision des associés du 25/06/2027",
+     "intitules": [
+      "Décision des associés du 25/06/2027",
+      "Procès-verbal des décisions des associés",
+      "Associés présents",
+      "Première décision · approbation des comptes",
+      "Deuxième décision · affectation du résultat"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Bénéfice de l’exercice 2026"
+       ],
+       "exemple": [
+        "Bénéfice de l’exercice 2026",
+        "96 400,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Déposer une décision signée",
+     "intitules": [
+      "Déposer une décision signée"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Exercice",
+       "type": "text"
+      },
+      {
+       "libelle": "Nature",
+       "type": "text"
+      },
+      {
+       "libelle": "Date de la décision",
+       "type": "text"
+      },
+      {
+       "libelle": "Forme",
+       "type": "text"
+      },
+      {
+       "libelle": "Décision signée (PDF)",
+       "type": "text"
+      },
+      {
+       "libelle": "Bilan certifié (PDF)",
+       "type": "text"
+      },
+      {
+       "libelle": "Réserve légale proposée",
+       "type": "text"
+      },
+      {
+       "libelle": "Dividende de J. Masson · 100 % · proposé 10 000,00 €",
+       "type": "text"
+      },
+      {
+       "libelle": "Date de mise en paiement",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter le paiement et la 2777",
+     "intitules": [
+      "Noter le paiement et la 2777"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Paiement à J. Masson",
+       "type": "text"
+      },
+      {
+       "libelle": "Dispense de prélèvement demandée le",
+       "type": "text"
+      },
+      {
+       "libelle": "2777 déposée le",
+       "type": "text"
+      },
+      {
+       "libelle": "Base",
+       "type": "text"
+      },
+      {
+       "libelle": "Prélèvement",
+       "type": "text"
+      },
+      {
+       "libelle": "Prélèvements sociaux",
+       "type": "text"
+      },
+      {
+       "libelle": "Pièce (PDF)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Déposer une décision signée",
+     "sorte": "affiche",
+     "cible": "N18.3 · Juridique · déposer une décision, noter une distribution",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Ouvrir le récépissé",
+     "sorte": "affiche",
+     "cible": "N18.3 · Décision des associés déposée · aperçu · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · rôle sans accès",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation remise au client",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html"
+    },
+    {
+     "libelle": "Enregistrer les réglages",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · comptes 2027 à approuver",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "F18.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html"
+    },
+    {
+     "libelle": "Noter une formalité",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · noter une formalité",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Programmer l’approbation des comptes 2027",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · programmer l’approbation des comptes",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.3-cabinet-deposer-une-decision-et-noter-une-distribution.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · comptes 2027 à approuver",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.3-apercu-document-juridique-depose-recepisse-depot.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.9",
+   "galerie": "N18.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html",
+     "titre": "Juridique · écriture d’affectation et de distribution",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Hôtel des Tilleuls",
+     "Distribution des dividendes 2026"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Associé",
+       "Titres",
+       "Dividende",
+       "Paiement",
+       "2777"
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "Distribution des dividendes 2026Décidée le 28/06/2027 avec l’approbation des comptes · mise en paiement avant le 30/09/2027 (neuf mois après"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Écriture d’affectation et de distribution",
+     "intitules": [
+      "Écriture d’affectation et de distribution"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Intitulé",
+        "Débit",
+        "Crédit"
+       ],
+       "exemple": [
+        "120",
+        "Résultat de l’exercice - bénéfice",
+        "64 300,00",
+        "–"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Voir l’écriture",
+     "sorte": "affiche",
+     "cible": "N18.9 · Juridique · écriture d’affectation et de distribution",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Noter la 2777",
+     "sorte": "mène à",
+     "cible": "N18.3 · Juridique · noter le paiement et la 2777",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Noter une distribution",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · noter une distribution",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien insuffisant",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.9-ecriture-d-affectation-et-de-distribution.html"
+    }
+   ]
+  },
+  {
+   "code": "R18.1",
+   "galerie": "R18.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-dossier-sans-signataire.html",
+     "titre": "Onglets · dossier sans signataire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-lettre-de-mission-sans-juridique.html",
+     "titre": "Onglets · la lettre de mission ne prévoit pas le juridique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-lien-termine.html",
+     "titre": "Onglets · le lien est terminé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-partage-ferme-juridique.html",
+     "titre": "Onglets · le client ne partage pas son juridique",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Maison Ferrand",
+     "Ce que le cabinet ne lit pas",
+     "SAS Lebrun Mobile",
+     "SARL Café Rivoli",
+     "SARL Hôtel des Tilleuls"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "Ce que le cabinet ne lit pasRien du client ne se lit tant que ce qui manque ne l’est pas : ni montant, ni pièce, ni ligne d’un salarié.",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "0731SARL Café RivoliCafé-restaurant · 5 salariésCDPRIB",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-partage-ferme-juridique.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-dossier-sans-signataire.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · dossier non lié",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien terminé",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine.html"
+    }
+   ]
+  },
+  {
+   "code": "R18.3",
+   "galerie": "R18.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/R18.3-juridique-associe-unique-dirigeant.html",
+     "titre": "Juridique · associé unique et dirigeant",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.3-juridique-comptes-a-approuver.html",
+     "titre": "Juridique · comptes 2027 à approuver",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.3-juridique-comptes-approuves.html",
+     "titre": "Juridique · décision des associés déposée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.3-juridique-delai-passe.html",
+     "titre": "Juridique · le délai d’approbation est passé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.3-juridique-distribution.html",
+     "titre": "Juridique · dividendes décidés, payés et 2777 déposées",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.3-juridique-fenetre-distribution.html",
+     "titre": "Juridique · noter une distribution",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.3-juridique-fenetre-formalite.html",
+     "titre": "Juridique · noter une formalité",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.3-juridique-fenetre-programmer.html",
+     "titre": "Juridique · programmer l’approbation des comptes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Troc Multimédia",
+     "Vie sociale",
+     "Associés et réglages juridiques",
+     "SAS Mobile Express",
+     "SAS Atelier Morel",
+     "SAS Maison Ferrand",
+     "SARL Hôtel des Tilleuls",
+     "Distribution des dividendes 2026"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Événement",
+       "Date",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "Approbation des comptes 2026Dépôt des comptes signés au gref",
+       "28/06/2027",
+       "Approuvés",
+       "Ouvrir la décision"
+      ]
+     },
+     {
+      "colonnes": [
+       "Associé",
+       "Titres",
+       "Dividende",
+       "Paiement",
+       "2777"
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Associé unique",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "L’associé unique est le seul dirigeant (président ou gérant)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "La consultation écrite ou l’acte signé de tous les associés est prévu par les statuts",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Délai d’approbation des statuts (autre SAS)",
+      "type": "text"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "Vie socialeÉvénementDateÉtatApprobation des comptes 2026Dépôt des comptes signés au greffe : il valait approbation28/06/2027ApprouvésOuvrir ",
+     "Associés et réglages juridiquesFormeSARL au capital de 8 000 €DirigeantJ. Masson, gérantAssociésJ. Masson (100 %)SIREN006 679 310Siège7 rue ",
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "Vie socialeÉvénementDateÉtatApprobation des comptes 2026 · décisions des associésDécision signée déposée par Marc L.25/06/2027FaitOuvrir la ",
+     "Associés et réglages juridiquesFormeSAS au capital de 30 000 €DirigeantS. Haddad, présidentAssociésS. Haddad (70 %) et L. Fontaine (30 %)SIR",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Vie socialeÉvénementDateÉtatApprobation des comptes 2026Procès-verbal d’assemblée déposé par Marc L. le 25/06/202724/06/2027ApprouvésOuvrir ",
+     "Associés et réglages juridiquesFormeSAS au capital de 20 000 €DirigeantJ. Morel, présidentAssociésJ. Morel (85 %) et A. Morel (15 %)SIREN001",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "Vie socialeLes comptes 2026 ne sont pas approuvés : le délai est passé.ÉvénementDateÉtatApprobation des comptes 2026Aucune décision déposéeA",
+     "Associés et réglages juridiquesFormeSAS au capital de 50 000 €DirigeantC. Ferrand, présidentAssociésC. Ferrand (60 %) et L. Ferrand (40 %)SI",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "Distribution des dividendes 2026Décidée le 28/06/2027 avec l’approbation des comptes · mise en paiement avant le 30/09/2027 (neuf mois après",
+     "Vie socialeÉvénementDateÉtatDépôt des comptes 2027 au greffeFormalité à noter avec son récépisséAvant le 31/07/2028À noterProgrammer l’appro",
+     "Vie socialeÉvénementDateÉtatApprobation des comptes 2027Six mois après la clôture : « six mois, à vérifier dans vos statuts »Avant le 30/06/"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter une distribution",
+     "intitules": [
+      "Noter une distribution"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Montant total des dividendes (€)",
+       "type": "text"
+      },
+      {
+       "libelle": "Date de mise en paiement",
+       "type": "text"
+      },
+      {
+       "libelle": "S. Renaud · 60 % · proposé 12 000,00 €",
+       "type": "text"
+      },
+      {
+       "libelle": "M. Renaud · 40 % · proposé 8 000,00 €",
+       "type": "text"
+      },
+      {
+       "libelle": "Motif d’un montant changé (facultatif)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter une formalité",
+     "intitules": [
+      "Noter une formalité"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Formalité",
+       "type": "text"
+      },
+      {
+       "libelle": "Date du dépôt",
+       "type": "text"
+      },
+      {
+       "libelle": "Récépissé (PDF)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Programmer l’approbation des comptes 2027",
+     "intitules": [
+      "Programmer l’approbation des comptes 2027"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date prévue de la décision",
+       "type": "text"
+      },
+      {
+       "libelle": "Décision par consultation écrite ou acte signé de tous les associésProposé seulement si les statuts ",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.3-juridique-distribution.html"
+    },
+    {
+     "libelle": "Déposer une décision signée",
+     "sorte": "affiche",
+     "cible": "N18.3 · Juridique · déposer une décision, noter une distribution",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Enregistrer les réglages",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · comptes 2027 à approuver",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/R18.3-juridique-comptes-a-approuver.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Noter une distribution",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · noter une distribution",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Noter une formalité",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · noter une formalité",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Ouvrir la décision",
+     "sorte": "affiche",
+     "cible": "N18.3 · Décision des associés déposée · aperçu · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/R18.3-juridique-comptes-a-approuver.html"
+    },
+    {
+     "libelle": "Ouvrir le récépissé",
+     "sorte": "affiche",
+     "cible": "N18.3 · Décision des associés déposée · aperçu · PILIQI",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/R18.3-juridique-comptes-a-approuver.html"
+    },
+    {
+     "libelle": "Programmer l’approbation des comptes 2027",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · programmer l’approbation des comptes",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation remise au client",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "F18.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Noter la 2777",
+     "sorte": "mène à",
+     "cible": "N18.3 · Juridique · noter le paiement et la 2777",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.3-juridique-distribution.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.3-juridique-associe-unique-dirigeant.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.3-juridique-fenetre-distribution.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.3-juridique-fenetre-distribution.html"
+    },
+    {
+     "libelle": "Noter la distribution",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.3-juridique-fenetre-distribution.html"
+    },
+    {
+     "libelle": "Noter la formalité",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · décision des associés déposée",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.3-juridique-fenetre-formalite.html"
+    },
+    {
+     "libelle": "Programmer",
+     "sorte": "affiche",
+     "cible": "R18.3 · Juridique · comptes 2027 à approuver",
+     "partie_cible": "cabinet/juridique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.3-juridique-fenetre-programmer.html"
+    }
+   ]
+  },
+  {
+   "code": "R18.4",
+   "galerie": "R18.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/R18.4-juridique-portefeuille-juriste.html",
+     "titre": "Juridique du portefeuille · vu par un juriste",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.4-juridique-portefeuille-signataire.html",
+     "titre": "Juridique du portefeuille · vu par la propriétaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "À faire du juridique",
+     "Juridique",
+     "Approbation des comptes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "Dirigeant",
+       "Comptes 2026",
+       "Comptes 2027",
+       "Votre rôle",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faire du juridiqueComptes 2027 à approuver avant le 30/06/20280641 Mobile ExpressÀ faireLes comptes 2026 ne sont pas approuvés : le délai ",
+     "Approbation des comptesDossierDirigeantComptes 2026Comptes 2027Votre rôle0427 SAS Atelier MorelJ. Morel, présidentApprouvés le 24/06/2027 · "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · décision des associés déposée",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.4-juridique-portefeuille-juriste.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · le client ne partage pas son juridique",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.4-juridique-portefeuille-juriste.html"
+    }
+   ]
+  }
+ ]
+}

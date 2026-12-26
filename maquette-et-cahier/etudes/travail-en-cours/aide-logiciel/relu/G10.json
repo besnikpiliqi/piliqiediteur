@@ -1,0 +1,392 @@
+[
+ {
+  "id": "pourboire",
+  "partie": "etablissement/caisse",
+  "q": "Un client laisse un pourboire : que faire ?",
+  "r": [
+   "PILIQI n’enregistre pas les pourboires : la caisse encaisse le montant de la vente, rien de plus.",
+   "Un pourboire payé par carte se règle sur votre terminal de paiement, hors de la vente. En espèces, gardez-le hors du tiroir-caisse, sinon le compte de vos espèces ne tombera pas juste."
+  ],
+  "pas": [],
+  "mots": [
+   "service",
+   "serveur",
+   "tip",
+   "geste du client"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC30"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "produits-titres-restaurant",
+  "partie": "etablissement/caisse",
+  "q": "Que peut-on payer avec un titre-restaurant ?",
+  "r": [
+   "Jusqu’au 31/12/2026, tout produit alimentaire. À partir du 01/01/2027, seulement des repas, des préparations à consommer directement, des fruits et des légumes, sauf si une nouvelle loi en décide autrement.",
+   "La caisse ne contrôle pas les produits payés ainsi : vous en répondez."
+  ],
+  "pas": [],
+  "mots": [
+   "ticket resto",
+   "courses",
+   "épicerie",
+   "Swile",
+   "Edenred",
+   "alimentation"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAC21"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "caisse-payer-par-lien",
+  "partie": "etablissement/caisse",
+  "q": "Un client peut-il payer par un lien à la caisse ?",
+  "r": [
+   "Non. À la caisse, le client paie sur place : en espèces, par carte sur votre terminal, ou par un autre moyen que vous acceptez.",
+   "Le lien de paiement se crée seulement sur une facture. Pour être payé à distance, faites la facture dans « Factures », puis créez son lien ou envoyez-le par e-mail."
+  ],
+  "pas": [],
+  "mots": [
+   "Stripe",
+   "QR code",
+   "à distance",
+   "paiement en ligne",
+   "Apple Pay",
+   "Google Pay"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PAI16",
+   "IPL33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "periode-facture-repetee",
+  "partie": "etablissement/factures",
+  "q": "Facture répétée : quelle période choisir ?",
+  "r": [
+   "« À échoir » : la période commence à la date prévue, vous facturez d’avance. « Échue » : elle finit la veille, vous facturez après.",
+   "La facture imprime ses deux dates."
+  ],
+  "pas": [],
+  "mots": [
+   "abonnement",
+   "entretien",
+   "loyer",
+   "mensuel",
+   "prestation"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DOC117"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "modele-repete-a-revoir",
+  "partie": "etablissement/factures",
+  "q": "« Modèle répété à revoir » : que faire ?",
+  "r": [
+   "Ce modèle ne prépare plus de brouillon : son client est archivé, un de ses articles n’est plus en vente, ou la personne qui l’a créé ne peut plus émettre de facture.",
+   "Un brouillon que vous supprimez, lui, ne se prépare plus : refaites cette facture à la main."
+  ],
+  "pas": [
+   "Ouvrez « Factures », puis « Modèles répétés » et le modèle.",
+   "Changez le client ou l’article en cause, puis « Enregistrer »."
+  ],
+  "mots": [
+   "abonnement bloqué",
+   "facture pas préparée",
+   "client archivé"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DOC119",
+   "DOC120"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "emporter-tout-de-suite-ou-conserver",
+  "partie": "etablissement/services",
+  "q": "À emporter : 10 % ou 5,5 % de TVA ?",
+  "r": [
+   "En métropole continentale, 10 % pour un plat ou une boisson à consommer tout de suite, 5,5 % pour un produit alimentaire qui se conserve, 20 % pour l’alcool.",
+   "C’est vous qui choisissez : un sandwich ou un café se consomment tout de suite ; un pot, une conserve ou une boisson fermée se gardent. Le taux choisi reste sur la fiche. En cas de doute, demandez à votre comptable."
+  ],
+  "pas": [],
+  "mots": [
+   "taux réduit",
+   "snack",
+   "boulangerie",
+   "traiteur",
+   "vente à emporter"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "PTV53",
+   "PTV57"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "soigne-patients-nom",
+  "partie": "etablissement/clients",
+  "q": "Puis-je noter une information de santé sur un client ?",
+  "r": [
+   "Non, jamais : ni dans sa fiche, ni dans une note, ni sur une ligne, ni dans un document déposé. PILIQI ne garde aucune donnée de santé, et les métiers de la santé ne s’y inscrivent pas.",
+   "Notez seulement ce qui sert à la vente, par exemple une taille ou une préférence de livraison."
+  ],
+  "pas": [],
+  "mots": [
+   "santé",
+   "médecin",
+   "maladie",
+   "allergie",
+   "ordonnance",
+   "secret médical"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "DPE46",
+   "INS94"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "informer-clients-donnees",
+  "partie": "etablissement/clients",
+  "q": "Que dire à mes clients sur leurs données ?",
+  "r": [
+   "Dites-leur ce que vous gardez et pourquoi. PILIQI n’imprime rien de lui-même : reprenez cette phrase sur une affiche ou un devis, avec le nom de votre société.",
+   "Nous gardons votre nom, vos coordonnées et vos achats pour établir vos documents, suivre vos paiements et respecter nos obligations. Vous pouvez demander à les voir, à les corriger ou à les effacer."
+  ],
+  "pas": [],
+  "mots": [
+   "RGPD",
+   "CNIL",
+   "mentions",
+   "confidentialité",
+   "vie privée",
+   "affiche"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT27",
+   "DPE18"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "louer-residence-principale",
+  "partie": "etablissement/taxe-de-sejour",
+  "q": "Je loue ma résidence principale : y a-t-il une limite ?",
+  "r": [
+   "Oui. Une résidence principale ne se loue en meublé de tourisme que 120 jours par an au plus. Votre commune peut descendre jusqu’à 90 jours : demandez-lui.",
+   "PILIQI ne compte pas ces jours. La taxe de séjour, elle, se calcule sur ces nuits comme sur les autres."
+  ],
+  "pas": [],
+  "mots": [
+   "Airbnb",
+   "gîte",
+   "chambre d’hôtes",
+   "location saisonnière",
+   "120 nuits"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL41"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "jeter-facture-papier",
+  "partie": "etablissement/factures-d-achat",
+  "q": "Puis-je jeter une facture papier après l’avoir photographiée ?",
+  "r": [
+   "Oui, si votre copie est complète, lisible et de la même couleur que l’original. Vérifiez-la à l’écran avant de jeter le papier : toutes les pages, sans ombre ni bord coupé.",
+   "PILIQI range la photo dans un PDF sans la retoucher, avec sa date. En cas de doute, gardez le papier."
+  ],
+  "pas": [],
+  "mots": [
+   "original",
+   "archiver",
+   "numériser",
+   "dématérialiser",
+   "conserver le papier"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "EAF98"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "acheter-or-argent",
+  "partie": "etablissement/livre-de-police",
+  "q": "J’achète de l’or ou de l’argent : PILIQI suffit-il ?",
+  "r": [
+   "Non. Le livre de police garde l’objet et l’identité du vendeur, mais PILIQI ne tient pas le registre propre aux métaux précieux et ne fait pas vos déclarations à la douane. L’or d’investissement et la revente d’or à un affineur n’y ont pas leur place.",
+   "PILIQI n’évalue pas non plus un risque de blanchiment : à 10 000 € ou plus, il vous rappelle seulement de vérifier vos obligations."
+  ],
+  "pas": [],
+  "mots": [
+   "bijoux",
+   "bijouterie",
+   "platine",
+   "métaux précieux",
+   "lingot",
+   "pièces",
+   "douane"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "ACT61"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "arrhes-ou-acompte",
+  "partie": "etablissement/factures",
+  "q": "Arrhes ou acompte : que choisir dans PILIQI ?",
+  "r": [
+   "PILIQI ne connaît que l’acompte : le client s’engage à acheter et vous à vendre, et la somme se retire de la facture finale. Il ne reçoit pas d’arrhes.",
+   "Écrivez donc « acompte » sur vos devis et dans vos échanges."
+  ],
+  "pas": [],
+  "mots": [
+   "réservation",
+   "avance",
+   "versement",
+   "se désister",
+   "annulation"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "HCL64"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "remboursement-forfaitaire-agricole",
+  "partie": "societe/tva",
+  "q": "Je suis au remboursement forfaitaire agricole : que prépare PILIQI ?",
+  "r": [
+   "La page « TVA » montre la liste des encaissements de l’année pour vos ventes de biens à des clients assujettis, à télécharger en PDF et en Excel. Aucune TVA ni déclaration ne s’affiche.",
+   "Avant de faire vous-même votre demande, retirez-en les ventes à un agriculteur en franchise, ajoutez vos livraisons en Europe à une personne morale non assujettie et appliquez la règle des animaux de boucherie et de charcuterie."
+  ],
+  "pas": [],
+  "mots": [
+   "agriculteur",
+   "ferme",
+   "exploitant",
+   "éleveur",
+   "RFA",
+   "compensation"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TEX64",
+   "TEX65"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "declarer-tgca-saint-martin",
+  "partie": "societe/tva",
+  "q": "Comment déclarer la TGCA de Saint-Martin ?",
+  "r": [
+   "PILIQI prépare l’état de la TGCA de tous vos établissements de Saint-Martin, au mois ou au trimestre, en PDF et en Excel. Il ne l’envoie jamais."
+  ],
+  "pas": [
+   "Ouvrez « TVA » et téléchargez l’état de la période.",
+   "Relisez-le, puis déposez-le au service des impôts de Saint-Martin.",
+   "Payez avant le 15 du mois suivant."
+  ],
+  "mots": [
+   "taxe générale",
+   "Antilles",
+   "COM",
+   "formulaire"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "TER31",
+   "TER32",
+   "TER36"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "informer-contact-fournisseur",
+  "partie": "societe/fournisseurs",
+  "q": "Que dire au contact d’un fournisseur sur ses données ?",
+  "r": [
+   "Son nom et sa fonction servent à suivre vos achats. Vous pouvez reprendre cette phrase dans un e-mail :",
+   "Nous gardons votre nom, votre fonction et vos coordonnées professionnelles pour suivre nos achats. Vous pouvez demander à les voir, à les corriger ou à vous y opposer.",
+   "Son nom et sa fonction s’effacent trois ans après l’archivage de la fiche."
+  ],
+  "pas": [],
+  "mots": [
+   "RGPD",
+   "CNIL",
+   "interlocuteur",
+   "commercial",
+   "vie privée"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "CAT101"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "plafond-micro-surveille",
+  "partie": "societe/livres-du-micro-entrepreneur",
+  "q": "PILIQI surveille-t-il mon plafond micro ?",
+  "r": [
+   "Oui, sur vos ventes faites dans PILIQI : au premier dépassement, « À faire » vous prévient. Rien n’est bloqué, et votre régime ne change pas de lui-même.",
+   "PILIQI ne voit pas vos ventes faites ailleurs ni, au micro-BNC, votre part des recettes d’une société ou d’un groupement : ajoutez-les vous-même.",
+   "La première année, le plafond se compare à une année entière, sauf si votre activité est saisonnière. La franchise de TVA a ses propres plafonds."
+  ],
+  "pas": [],
+  "mots": [
+   "seuil",
+   "dépasser",
+   "limite",
+   "chiffre d’affaires",
+   "auto-entrepreneur"
+  ],
+  "gestes": [],
+  "fonction": null,
+  "regles": [
+   "RMR20",
+   "RMR21",
+   "RMR22",
+   "RMR24"
+  ],
+  "doute": ""
+ }
+]

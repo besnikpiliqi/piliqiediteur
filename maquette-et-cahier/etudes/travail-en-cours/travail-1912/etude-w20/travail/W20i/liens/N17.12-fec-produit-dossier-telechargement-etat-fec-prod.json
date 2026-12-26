@@ -1,0 +1,12 @@
+[
+ {
+  "page": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+  "libelle": "Produire de nouveau",
+  "cible": "depart"
+ }
+]

@@ -1,0 +1,357 @@
+{
+ "partie": "editeur/a-traiter",
+ "ecrans": [
+  {
+   "code": "N25.21",
+   "galerie": "N25.21",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.21-geste-formule-propre-en-attente.html",
+     "titre": "Geste à deux : formule propre, en attente, vu par le second opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html",
+     "titre": "Geste à deux : formule propre, refus pour l’opérateur qui l’a préparé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Écrire une formule propre",
+     "Le geste",
+     "Ce que l’opérateur a saisi",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Le gesteActionÉcrire une formule propre à une sociétéSociétéSAS Logistique Rivage · 7d2e51a8-4c39…Préparé parOpérateur APréparé le03/12/2027",
+     "Ce que l’opérateur a saisiFormule de baseÉtendue · chaque moisNombre de factures par mois du devis800Prix mensuel HT de la formule190,00 €Ét",
+     "Ce qui va changerAvantFormule Étendue publique : au plus 490 factures en plus par mois (510 par mois) ; chaque facture au-delà, 0,30 € HT.Ap"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Approuver",
+     "sorte": "mène à",
+     "cible": "N25.7 · Geste à deux : approuvé et fait",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-geste-formule-propre-en-attente.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-geste-formule-propre-en-attente.html"
+    },
+    {
+     "libelle": "Retirer ma préparation",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.21-geste-formule-propre-refus-meme-operateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.7",
+   "galerie": "N25.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.7-a-traiter-gestes-a-approuver.html",
+     "titre": "À traiter : gestes à approuver",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-approuve.html",
+     "titre": "Geste à deux : approuvé et fait",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-en-attente.html",
+     "titre": "Geste à deux : en attente, vu par le second opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-expire.html",
+     "titre": "Geste à deux : expiré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-premier-operateur.html",
+     "titre": "Geste à deux : vu par l’opérateur qui l’a préparé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-refus-premier.html",
+     "titre": "Geste à deux : refus du serveur au premier opérateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-refuse.html",
+     "titre": "Geste à deux : refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-situation-changee.html",
+     "titre": "Geste à deux : refusé par le contrôle",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.7-geste-un-seul-operateur.html",
+     "titre": "Geste à deux : un seul opérateur actif",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "À traiter",
+     "Révoquer une société",
+     "Le geste",
+     "Ce que l’opérateur a saisi",
+     "Ce qui va changer",
+     "Avant",
+     "Après",
+     "Ce que verra la société"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Geste",
+       "Société",
+       "Préparé par",
+       "Il y a",
+       "Expire à",
+       ""
+      ],
+      "exemple": [
+       "Révoquer une société",
+       "SARL Delta Services",
+       "Opérateur A",
+       "il y a 35 min",
+       "04/12/2027 09:30",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Le gesteActionRévoquer une société qui a pris le SIREN d’un autreSociétéSARL Delta Services · 3f6b9388-1b34…Préparé parOpérateur APréparé le",
+     "Ce que l’opérateur a saisiSociété à révoquerSARL Delta Services · SIREN 008 250 771Code de révocationSaisi le 18/11/2027 · valable 30 joursJ",
+     "Ce qui va changerAvantSociété validée.AprèsSociété révoquée : lecture seule, documents gardés pendant leur durée légale ; « Réactiver » ne s"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Approuver",
+     "sorte": "affiche",
+     "cible": "N25.7 · Geste à deux : approuvé et fait",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.7-geste-en-attente.html"
+    },
+    {
+     "libelle": "Codes saisis",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Demandes transmises",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Gestes à approuver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Ouvertures demandées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N25.7 · Geste à deux : en attente, vu par le second opérateur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "affiche",
+     "cible": "N25.7 · Geste à deux : refusé",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.7-geste-en-attente.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.7-a-traiter-gestes-a-approuver.html"
+    },
+    {
+     "libelle": "Retirer ma préparation",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.7-geste-premier-operateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.8",
+   "galerie": "N25.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.8-liste-des-procedures.html",
+     "titre": "Les procédures de l’éditeur",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Procédures"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Procédure",
+       "Opérateurs",
+       "Sociétés touchées",
+       ""
+      ],
+      "exemple": [
+       "Clore une inscription",
+       "Un opérateur",
+       "Une société",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.8 · Clore une inscription",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.10 · Suspendre une société : formulaire",
+     "partie_cible": "editeur/societes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.9 · Récupérations et transferts : liste",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.11 · Ouvrir un accès : incident",
+     "partie_cible": "editeur/ouvertures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N25.16 · Émettre un avoir de PILIQI",
+     "partie_cible": "editeur/abonnements",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.8-liste-des-procedures.html"
+    }
+   ]
+  }
+ ]
+}

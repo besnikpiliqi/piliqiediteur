@@ -1,0 +1,94 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Ajout · E8.3 · Sur « Créer Facture » d'un établissement « Restauration », une section « Restauration » choisit « Sur place » ou « À emporter » ; chaque ligne affiche son mode et son taux.
+Q8.1 , choix par défaut a : le mode « Sur place » ou « À emporter » de la vente s'applique d'office à chaque ligne et se change ligne par ligne ; le ticket regroupe ses lignes par mode et par taux.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LP Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Restaurant d'entreprise Les Quatre Vents
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Restauration
+Mode de la facture
+Sur place
+À emporter
+Chaque ligne garde le mode et le taux qu'il lui donne.
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Produit
+Sur place · 10 %
+Produit [CHAMP Menu du jour] MENU-JOUR
+Quantité * [CHAMP 2]
+PU HT [CHAMP 17.73]
+PU TTC * [CHAMP 19.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Produit
+Sur place · 10 %
+Produit [CHAMP Café] CAFE
+Quantité * [CHAMP 2]
+PU HT [CHAMP 2.27]
+PU TTC * [CHAMP 2.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Produit
+Sur place · 10 %
+Produit [CHAMP Eau minérale 1 L] EAU-1L
+Quantité * [CHAMP 1]
+PU HT [CHAMP 3.18]
+PU TTC * [CHAMP 3.50]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 43,18 € · TVA 4,32 € · Total TTC 47,50 €
+Créer
+Créer & Ajouter un autre
+Annuler

@@ -1,0 +1,1516 @@
+{
+ "partie": "cabinet/accueil",
+ "ecrans": [
+  {
+   "code": "E3.5",
+   "galerie": "Tableau de bord du cabinet",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.5-menu-du-cabinet-version-des-regles.html",
+     "titre": "Tableau de bord du cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Cabinet Exemple",
+     "Bonjour Claire D.",
+     "Vos étapes",
+     "Vérification du cabinet",
+     "Vos clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Client",
+       "SIREN",
+       "Statut",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Ouvrir"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "LEBRUN MOBILE",
+       "004459954",
+       "Validée",
+       "Décembre",
+       "1",
+       "11 · 8 041,13 €, dont 3 013,45 € en retard",
+       "2 charges à valider",
+       "10/01/2027",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "Saisir le code du courrier recommandé",
+     "sorte": "mène à",
+     "cible": "VC3 · Vérification du cabinet · courrier en attente",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "Faire contrôler votre code d’activité 69.20Z",
+     "sorte": "mène à",
+     "cible": "VC1 · Vérification du cabinet (v2)",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "Faire vérifier votre inscription au tableau de l’Ordre",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · inscription à déclarer",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "Créer vos membres et déclarer vos experts-comptables",
+     "sorte": "mène à",
+     "cible": "R13.4 · Nouveau membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "Inviter vos clients",
+     "sorte": "mène à",
+     "cible": "R24.1 · Accepter la demande du Dr A. K.",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "2 charges à valider",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    },
+    {
+     "libelle": "Crédit de TVA de départ à vérifier",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.2",
+   "galerie": "Dossier sans rôle · page introuvable",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.2-dossier-sans-role-page-introuvable.html",
+     "titre": "Dossier sans rôle · page introuvable"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Page introuvable."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Page introuvable.Retour à l’accueil"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Retour à l’accueil",
+     "sorte": "mène à",
+     "cible": "R13.2 · Accueil du cabinet · membre sans rôle",
+     "partie_cible": "cabinet/accueil",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.2-dossier-sans-role-page-introuvable.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.3",
+   "galerie": "Accueil · collaboratrice comptable · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.3-page-accueil-vue-ib-ines-b.html",
+     "titre": "Accueil · collaboratrice comptable · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Échéances à venir",
+     "Activité récente de vos dossiers",
+     "Mes dossiers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "lignes": 7,
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Collaboratrice comptable",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Échéances à venir10déc.0633 Remboursement des bonus réparation de novembreDemande déposée sur la plateforme de l’éco-organismeDans 7 jours10",
+     "Mes dossiers7 dossiersDossierSIRENÉtat de la sociétéFin d’exerciceÉtablissementsFactures à encaisserChargesLié depuisMon rôle0427SAS Atelier"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Tout 29",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Urgent 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "En attente 19",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Pour information 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · ticket ouvert",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "5 charges à valider",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    },
+    {
+     "libelle": "Crédit de TVA de départ à vérifier",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.3-page-accueil-vue-ib-ines-b.html"
+    }
+   ]
+  },
+  {
+   "code": "N14.3",
+   "galerie": "Accueil · expert-comptable déclaré",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-14-N14.3-bonjour-expert-comptable.html",
+     "titre": "Accueil · expert-comptable déclaré"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "À faire",
+     "Factures à encaisser",
+     "Pièces traitées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Factures à encaisser",
+       "Restant dû",
+       "En retard"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Nantes · Talensac",
+       "6",
+       "4 826,20 €",
+       "3 215,30 € · 3 factures"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faire54 pièces à traiter en novembre 2027Ouvrir le suivi1 réponse reçue du client à une questionLire la réponse3 charges attendent votre v"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir le suivi",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-14-N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Lire la réponse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-14-N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Ouvrir les charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-14-N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Ouvrir la TVA",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-14-N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Noter la CA3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-14-N14.3-bonjour-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.1",
+   "galerie": "Accueil du cabinet · propriétaire",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html",
+     "titre": "Accueil du cabinet · propriétaire"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html",
+     "titre": "Accueil du cabinet · pas encore actif"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.1-accueil-cabinet-suspendu.html",
+     "titre": "Accueil du cabinet · suspendu"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-R13.1-accueil-essai.html",
+     "titre": "Accueil du cabinet · essai gratuit · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html",
+     "titre": "Accueil du cabinet · étapes dépliées · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html",
+     "titre": "Accueil du cabinet · aucun dossier"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients",
+     "Vos étapes",
+     "Vérification du cabinet",
+     "À faire"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "lignes": 8,
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "2 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Dossier",
+       "État de la société",
+       "Mon rôle",
+       ""
+      ],
+      "lignes": 7,
+      "exemple": [
+       "0427SAS Atelier MorelSIREN 001 122 332 · lié depuis le 11/01",
+       "Accès suspendu",
+       "Signataire",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les cinq sont faites5 sur 5Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients8 dossiersTous8Liés7Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociétéFin d’exerciceÉtablissementsF",
+     "Vos étapes1 sur 5Saisir le code du courrier recommandéValidé le 28/12/2026.Faire vérifier votre inscription à l’OrdreÀ faireSe déclare une f",
+     "Vérification du cabinetVotre cabinet est validé ; son code d’activité est en cours de contrôle par l’éditeur (déposé le 02/12/2027). En atte",
+     "À faire2Le code d’activité du cabinet est en cours de contrôleDéposé le 02/12/2027 · l’éditeur le contrôle faute de code au répertoire Siren",
+     "Vos clientsDossierSIRENÉtat de la sociétéFin d’exerciceÉtablissementsFactures à encaisserChargesLié depuisMon rôleAucun dossier : vous invit",
+     "Vos clients7 dossiers liésDossierÉtat de la sociétéMon rôle0427SAS Atelier MorelSIREN 001 122 332 · lié depuis le 11/01/2027Accès suspenduSi",
+     "Vos étapes0 sur 6Demander le courrier À faireLe courrier recommandé part à ce moment-là.Saisir le code du courrier recommandé À faireIl vali",
+     "Vos étapes : les cinq sont faites5 sur 5MasquerSaisir le code du courrier recommandéValidé le 28/12/2026.Faire vérifier votre inscription à ",
+     "Vos étapes3 sur 5Saisir le code du courrier recommandéValidé le 28/12/2026.Faire vérifier votre inscription à l’OrdreVérifiée le 29/12/2026.",
+     "Vos clientsDossierSIRENÉtat de la sociétéFin d’exerciceÉtablissementsFactures à encaisserChargesLié depuisMon rôleAucun client lié. Invitez "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Inviter un client",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter un client",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Tout 43",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Urgent 8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "En attente 22",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Pour information 13",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter un client",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Invitations et demandes",
+     "sorte": "mène à",
+     "cible": "N24.14 · Invitations et demandes",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.4 · Juridique du portefeuille · vu par la propriétaire",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "mène à",
+     "cible": "N26.22 · Noter la date de fin de relation · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N26.22 · Revue de la vigilance · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "E3.13 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Tous 8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Liés 7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Liens terminés 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "2 charges à valider",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Crédit de TVA de départ à vérifier",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html"
+    },
+    {
+     "libelle": "Saisir le code du courrier recommandé",
+     "sorte": "mène à",
+     "cible": "VC5 · Vérification du cabinet · code d’activité en attente",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+    },
+    {
+     "libelle": "Faire vérifier votre inscription à l’Ordre",
+     "sorte": "mène à",
+     "cible": "VC4 · Vérification du cabinet · inscription à déclarer",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+    },
+    {
+     "libelle": "Créer vos membres et déclarer vos experts-comptables",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · membres",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+    },
+    {
+     "libelle": "Inviter vos clients",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · aucun dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+    },
+    {
+     "libelle": "Composer l’équipe de chaque dossier",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · équipes des dossiers",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+    },
+    {
+     "libelle": "Voir la démonstration",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · propriétaire",
+     "partie_cible": "cabinet/accueil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+    },
+    {
+     "libelle": "Voir la vérification",
+     "sorte": "mène à",
+     "cible": "VC5 · Vérification du cabinet · code d’activité en attente",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+    },
+    {
+     "libelle": "Membres et équipes",
+     "sorte": "mène à",
+     "cible": "R13.4 · Membres et équipes · membres",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-cabinet-suspendu.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.2 · Dossier sans signataire · propriétaire",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-cabinet-suspendu.html"
+    },
+    {
+     "libelle": "Demander le courrier",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · demander le courrier · PILIQI",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-13-R13.1-accueil-essai.html"
+    },
+    {
+     "libelle": "Masquer",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · propriétaire",
+     "partie_cible": "cabinet/accueil",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html"
+    },
+    {
+     "libelle": "Saisir le code du courrier recommandé",
+     "sorte": "mène à",
+     "cible": "VC2 · Vérification du cabinet · vérifié",
+     "partie_cible": "cabinet/verification",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · programmer l’approbation des comptes",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.2",
+   "galerie": "Accueil du cabinet · assistante · correction",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/F18.2-R13.2-accueil-assistante-paie.html",
+     "titre": "Accueil du cabinet · assistante · correction"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html",
+     "titre": "Accueil du cabinet · chef de mission"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.2-accueil-membre-sans-role.html",
+     "titre": "Accueil du cabinet · membre sans rôle"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "À faire",
+     "Activité récente de vos dossiers",
+     "Mes dossiers",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "lignes": 4,
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "11/01/2027",
+       "AssistanteGestionnaire de paie",
+       "Ouvrir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "lignes": 8,
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "2 charges à valider",
+       "11/01/2027",
+       "Chef de mission",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faire50427 DSN de novembre à déposer au plus tard le 15/12 : à noter une fois déposéeGestionnaire de paieOuvrir0641 DSN de novembre à dépo",
+     "Activité récente de vos dossiersCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature042702/12 à 16:20IBInès B. a comp",
+     "Mes dossiers4 dossiersDossierSIRENÉtat de la sociétéFin d’exerciceÉtablissementsLié depuisMon rôle0427SAS Atelier Morel001 122 332ActiveDéce",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Échéances à venir10déc.0633 Remboursement des bonus réparation de novembreDemande déposée sur la plateforme de l’éco-organismeDans 7 jours10",
+     "Mes dossiers8 dossiersDossierSIRENÉtat de la sociétéFin d’exerciceÉtablissementsFactures à encaisserChargesLié depuisMon rôle0427SAS Atelier",
+     "Mes dossiers0 dossierDossierSIRENÉtat de la sociétéFin d’exerciceÉtablissementsFactures à encaisserChargesLié depuisMon rôleVous n’avez aucu"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.2-R13.2-accueil-assistante-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.2-R13.2-accueil-assistante-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · rôle d’assistante",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.2-R13.2-accueil-assistante-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue dans PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-18/F18.2-R13.2-accueil-assistante-paie.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Tout 34",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Urgent 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "En attente 22",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Pour information 8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · chef de mission",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "N13.2 · Dossier sans signataire · membre",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · préparée",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · signataire, lettre à signer",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "2 charges à valider",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue dans PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Crédit de TVA de départ à vérifier",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html"
+    }
+   ]
+  },
+  {
+   "code": "R15.2",
+   "galerie": "À faire du cabinet · propriétaire",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html",
+     "titre": "À faire du cabinet · propriétaire"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.2-R15.2-a-faire-filtre-par-dossier.html",
+     "titre": "À faire du cabinet · filtré par dossier"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-R15.2-a-faire-borne-au-role.html",
+     "titre": "À faire du cabinet · chef de mission"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.2-a-faire-borne-au-role.html",
+     "titre": "À faire du cabinet · chef de mission"
+    },
+    {
+     "chemin": "en-cours/images-module-15/R15.2-a-faire-vide.html",
+     "titre": "À faire du cabinet · vide"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients",
+     "À faire"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "lignes": 8,
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "2 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les cinq sont faites5 sur 5Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients8 dossiersTous8Liés7Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociétéFin d’exerciceÉtablissementsF",
+     "À faire0Tout0Urgent0En attente0Pour information0Rien à traiter. Tout est à jour."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Inviter un client",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter un client",
+     "partie_cible": "cabinet/inviter-le-client",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · propriétaire",
+     "partie_cible": "cabinet/accueil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Tout 46",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Urgent 8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "En attente 25",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Pour information 13",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · trimestrielle, marge et ventes dans l’Union",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "N13.2 · Équipe du dossier",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Invitations et demandes",
+     "sorte": "mène à",
+     "cible": "N24.14 · Invitations et demandes",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Fiche d’un membre",
+     "partie_cible": "cabinet/membres-et-equipes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · sans signataire",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "mène à",
+     "cible": "R18.1 · Dossier au lien terminé · 0731 · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N26.22 · Revue de la vigilance · PILIQI",
+     "partie_cible": "cabinet/identification-du-client",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "E3.13 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Tous 8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Liés 7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Liens terminés 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "2 charges à valider",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Crédit de TVA de départ à vérifier",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "N13.2 · Dossier sans signataire · membre",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R15.2-a-faire-borne-au-role.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-15/R15.2-a-faire-borne-au-role.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-15/R15.2-a-faire-borne-au-role.html"
+    }
+   ]
+  }
+ ]
+}

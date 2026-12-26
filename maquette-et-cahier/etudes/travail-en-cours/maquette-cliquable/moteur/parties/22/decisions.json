@@ -1,0 +1,1169 @@
+{
+ "partie": "22",
+ "regles": [
+  {
+   "cle": "menu|CP C. Perrin Administrateur · SARL Troc Multimédia|tr troc multimédia siren",
+   "decision": "hors",
+   "raison": "tableau de bord de l'administrateur d'une société : dessiné en partie 11 (autre société) ; rien en partie 22 pour ce compte",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur"
+  },
+  {
+   "cle": "menu|CP C. Perrin Administrateur · SARL Troc Multimédia|tableau de bord",
+   "decision": "hors",
+   "raison": "tableau de bord de l'administrateur d'une société : dessiné en partie 11 (autre société) ; rien en partie 22 pour ce compte",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur"
+  },
+  {
+   "cle": "menu|LF L. Fontaine Administrateur, tous les établissements · SAS|établissements",
+   "decision": "hors",
+   "raison": "liste des établissements d'une société : dessinée en partie 09 (autre société) ; rien en partie 22 pour ce compte",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception"
+  },
+  {
+   "cle": "menu|NL N. Lebrun Propriétaire · SAS Lebrun Mobile|le lebrun mobile siren",
+   "decision": "hors",
+   "raison": "tableau de bord de N. Lebrun : dessiné en partie 03 (même compte)",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice"
+  },
+  {
+   "cle": "menu|NL N. Lebrun Propriétaire · SAS Lebrun Mobile|tableau de bord",
+   "decision": "hors",
+   "raison": "tableau de bord de N. Lebrun : dessiné en partie 03 (même compte)",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice"
+  },
+  {
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|ma maison ferrand siren",
+   "decision": "hors",
+   "raison": "tableau de bord d'une société : dessiné en partie 11 (autre société) ; aucune page de la partie 22 ne le montre pour ce compte",
+   "cible_hors": "11:E11.5-accueil-de-la-societe"
+  },
+  {
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|tableau de bord",
+   "decision": "hors",
+   "raison": "tableau de bord d'une société : dessiné en partie 11 (autre société) ; aucune page de la partie 22 ne le montre pour ce compte",
+   "cible_hors": "11:E11.5-accueil-de-la-societe"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|mt montreuil · croix-de-chavaux mobile express · mtr",
+   "decision": "page",
+   "raison": "la carte de l'établissement ouvre son tableau de bord : la page « À faire » de H. Perrin, même compte",
+   "cible": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser"
+  },
+  {
+   "cle": "menu|HP H. Perrin Responsable de l’établissement Montreuil · Croi|factures d’achat",
+   "decision": "page",
+   "raison": "la liste des factures d'achat de H. Perrin : la liste vivante (la page E9.6 est la même liste filtrée sur la source)",
+   "cible": "F22.1-liste-d-achats-de-l-etablissement-origine"
+  },
+  {
+   "cle": "menu|AM A. Morel Administrateur · SAS Mobile Express|mo mobile express siren",
+   "decision": "hors",
+   "raison": "tableau de bord d'un administrateur d'une sélection : dessiné en partie 11 (A. Morel, même compte)",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur"
+  },
+  {
+   "cle": "menu|AM A. Morel Administrateur · SAS Mobile Express|tableau de bord",
+   "decision": "hors",
+   "raison": "tableau de bord d'un administrateur d'une sélection : dessiné en partie 11 (A. Morel, même compte)",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|ca cabinet exemple siren",
+   "decision": "hors",
+   "raison": "carte du cabinet (identité) : dessinée en partie 13 (candidat à relire)",
+   "cible_hors": "13:R13.5-identite-du-cabinet"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|portefeuille",
+   "decision": "hors",
+   "raison": "« Portefeuille » du cabinet : écran dessiné en partie 16 (candidat à relire)",
+   "cible_hors": "16:R16.7-journal-des-dossiers-proprietaire"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|règles fiscales veille et mises à jour",
+   "decision": "hors",
+   "raison": "veille et mises à jour du cabinet : dessinée en partie 03",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions"
+  },
+  {
+   "cle": "menu|JM J. Masson Propriétaire · SARL Troc Multimédia|tr troc multimédia siren",
+   "decision": "hors",
+   "raison": "tableau de bord de J. Masson (bloc « Mon expert-comptable ») : dessiné en partie 15 (même compte)",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable"
+  },
+  {
+   "cle": "menu|JM J. Masson Propriétaire · SARL Troc Multimédia|tableau de bord",
+   "decision": "hors",
+   "raison": "tableau de bord de J. Masson (bloc « Mon expert-comptable ») : dessiné en partie 15 (même compte)",
+   "cible_hors": "15:E15.7-075-mon-expert-comptable"
+  },
+  {
+   "cle": "contenu|-|lpfiche",
+   "decision": "hors",
+   "raison": "fiche d'un rachat du livre : dessinée en partie 12 (H. Perrin, autre compte de société)",
+   "cible_hors": "12:E12.1-fiche-rachat"
+  },
+  {
+   "cle": "contenu|fiche du rachat n° -|lpfiche",
+   "decision": "hors",
+   "raison": "fiche d'un rachat du livre : dessinée en partie 12",
+   "cible_hors": "12:E12.1-fiche-rachat"
+  },
+  {
+   "cle": "contenu|bon signé|lpbon",
+   "decision": "hors",
+   "raison": "bon de rachat signé : dessiné en partie 12",
+   "cible_hors": "12:E12.1-bon-de-rachat"
+  },
+  {
+   "cle": "contenu|changer|lpdecl",
+   "decision": "hors",
+   "raison": "saisie d'un nouveau récépissé de déclaration préalable : fenêtre dessinée en partie 12 (S. Haddad, même écran, autre société)",
+   "cible_hors": "12:E12.2-avant-recepisse"
+  },
+  {
+   "cle": "contenu|modifier|lppap",
+   "decision": "hors",
+   "raison": "saisie de l'ancien livre papier (jour de clôture, lieu de rangement) : fenêtre « Ouvrir un livre » dessinée en partie 12",
+   "cible_hors": "12:E12.2-ouvrir-un-livre"
+  },
+  {
+   "cle": "contenu|nouveau rachat|lpnew",
+   "decision": "hors",
+   "raison": "fenêtre « Nouveau rachat » : dessinée en partie 12",
+   "cible_hors": "12:E12.1-nouveau-rachat-achat"
+  },
+  {
+   "cle": "contenu|présenter le livre|lppres",
+   "decision": "hors",
+   "raison": "« Présenter le livre » : page de garde dessinée en partie 12",
+   "cible_hors": "12:E12.1-presenter-le-livre"
+  },
+  {
+   "cle": "contenu|voir le récépissé|lpdeclvoir",
+   "decision": "a_dessiner",
+   "raison": "aucune page d'aucune partie ne montre ce fichier ouvert ; la règle dit qu'il se joint, se revoit et s'imprime (livre-de-police-et-occasion.md l. 16)",
+   "ecran": "Aperçu du récépissé de déclaration préalable (PDF ou photo joint)"
+  },
+  {
+   "cle": "contenu|clore|lpclore",
+   "decision": "a_dessiner",
+   "raison": "aucune page ne montre la clôture d'un livre ; la règle la cite (ouverture, clôture au journal d'audit, livre clos lisible : livre-de-police-et-occasion.md l. 19 et l. 23)",
+   "ecran": "Clôture du livre de police d'un établissement (confirmation)"
+  },
+  {
+   "cle": "contenu|lyon e · guillotière lignes|lpsel",
+   "decision": "affichage",
+   "raison": "sélecteur du livre de l'établissement : un seul livre affiché, aucun autre écran"
+  },
+  {
+   "cle": "contenu|tous|lpfilt",
+   "decision": "affichage",
+   "raison": "filtre de la liste du livre (« Tous ») : change seulement l'affichage"
+  },
+  {
+   "cle": "contenu|particuliers|lpfilt",
+   "decision": "affichage",
+   "raison": "filtre de la liste du livre (« Particuliers ») : change seulement l'affichage"
+  },
+  {
+   "cle": "contenu|professionnels|lpfilt",
+   "decision": "affichage",
+   "raison": "filtre de la liste du livre (« Professionnels ») : change seulement l'affichage"
+  },
+  {
+   "cle": "contenu|nouveau devis|go",
+   "decision": "hors",
+   "raison": "page « Créer Devis » : dessinée en partie 07 (autre compte de l'établissement)",
+   "cible_hors": "07:F7.1-creer-devis-natures-et-mentions"
+  },
+  {
+   "cle": "contenu|facture d’achat|go",
+   "decision": "hors",
+   "raison": "nouvelle facture d'achat : dessinée en partie 04",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur"
+  },
+  {
+   "cle": "contenu|nouvelle facture|go",
+   "decision": "hors",
+   "raison": "page « Créer une facture » : dessinée en partie 04",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference"
+  },
+  {
+   "cle": "contenu|déconnexion|umout",
+   "decision": "hors",
+   "raison": "la déconnexion mène à la page de connexion « la session a pris fin » : dessinée en partie 2b",
+   "cible_hors": "2b:C1-connexion-session-terminee"
+  },
+  {
+   "cle": "contenu|tk-mtr--|go",
+   "decision": "hors",
+   "raison": "fiche d'un ticket de caisse : dessinée en partie 06",
+   "cible_hors": "06:E6.3-fiche-ticket-transformer-et-reimprimer"
+  },
+  {
+   "cle": "contenu|fac-mtr--|go",
+   "decision": "hors",
+   "raison": "fiche d'une facture à encaisser : dessinée en partie 23 et en partie 07 (candidat à relire)",
+   "cible_hors": "23:E23.1-fiche-facture-paiement-en-attente"
+  },
+  {
+   "cle": "contenu|voir les factures à encaisser|go",
+   "decision": "hors",
+   "raison": "liste des factures : dessinée en partie 06",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche"
+  },
+  {
+   "cle": "contenu|produits en stock bas|go",
+   "decision": "hors",
+   "raison": "liste des produits (stock bas) : dessinée en partie 05",
+   "cible_hors": "05:E5.1-liste-produits"
+  },
+  {
+   "cle": "contenu|carte microsd go|go",
+   "decision": "hors",
+   "raison": "fiche d'un produit : dessinée en partie 05",
+   "cible_hors": "05:E5.2-fiche-produit-prix"
+  },
+  {
+   "cle": "contenu|ouvrir la demande|",
+   "decision": "hors",
+   "raison": "demandes sur des données personnelles vues par le responsable d'un établissement : dessinées en partie 21",
+   "cible_hors": "21:N21.1-donnees-personnelles-responsable-de-l-etablissement"
+  },
+  {
+   "cle": "contenu|ouvrir la fiche|",
+   "decision": "hors",
+   "raison": "fiches à anonymiser de l'« À faire » : fenêtre dessinée en partie 04",
+   "cible_hors": "04:N4.6-fiches-a-anonymiser"
+  },
+  {
+   "cle": "contenu|voir le brouillon|go",
+   "decision": "hors",
+   "raison": "fiche d'une facture d'achat en brouillon : dessinée en partie 05 (candidat à relire)",
+   "cible_hors": "05:E5.6-fiche-achat"
+  },
+  {
+   "cle": "contenu|nouvelle facture d’achat n|go",
+   "decision": "hors",
+   "raison": "nouvelle facture d'achat : dessinée en partie 04",
+   "cible_hors": "04:E4.11-nouvelle-facture-d-achat-fournisseur"
+  },
+  {
+   "cle": "contenu|voir la facture reçue|",
+   "decision": "hors",
+   "raison": "facture reçue de la plateforme agréée (brouillon importé, refusée, en litige) : liste « Factures reçues » dessinée en partie 09",
+   "cible_hors": "09:N9.3-factures-recues"
+  },
+  {
+   "cle": "contenu|reçue par la plateforme agréée|",
+   "decision": "affichage",
+   "raison": "pastille de la colonne « Source » : filtre de la liste, la page montre déjà la liste filtrable ; affichage seul"
+  },
+  {
+   "cle": "contenu|factures d’achat|go",
+   "decision": "page",
+   "raison": "fil d'Ariane de la fiche : retour à la liste des factures d'achat de H. Perrin (la liste vivante, même compte)",
+   "cible": "F22.1-liste-d-achats-de-l-etablissement-origine"
+  },
+  {
+   "cle": "contenu|créer un avoir fournisseur|avfnew",
+   "decision": "hors",
+   "raison": "fenêtre « Nouvel avoir fournisseur » (choix de la facture) : dessinée en partie 05",
+   "cible_hors": "05:N5.3-avoir-recherche"
+  },
+  {
+   "cle": "contenu|retourner ce produit|avfnew",
+   "decision": "hors",
+   "raison": "« Nouvel avoir fournisseur » avec retour du produit : dessiné en partie 05",
+   "cible_hors": "05:N5.3-avoir-avec-retour"
+  },
+  {
+   "cle": "contenu|envoyer la réponse|",
+   "decision": "hors",
+   "raison": "réponse à une question du comptable : écran « Questions de votre comptable » dessiné en partie 15 (H. Perrin, autre compte)",
+   "cible_hors": "15:N15.5-questions-de-votre-comptable"
+  },
+  {
+   "cle": "contenu|changer d’adresse|",
+   "decision": "hors",
+   "raison": "fenêtre « Changer d'adresse de connexion » : dessinée en partie 2 (même compte)",
+   "cible_hors": "2:P3-profil-changer-adresse"
+  },
+  {
+   "cle": "contenu|changer le mot de passe|",
+   "decision": "hors",
+   "raison": "fenêtre « Changer le mot de passe » : dessinée en partie 2b (même compte)",
+   "cible_hors": "2b:P4-profil-mot-de-passe-v2"
+  },
+  {
+   "cle": "contenu|mettre en service|",
+   "decision": "hors",
+   "raison": "fenêtre « Mettre en service la double authentification » : dessinée en partie 2b (même compte)",
+   "cible_hors": "2b:P5-profil-2fa-activer-v2"
+  },
+  {
+   "cle": "contenu|télécharger mes données|",
+   "decision": "page",
+   "raison": "la fenêtre « Télécharger mes données » : la page P16 de la partie, même compte",
+   "cible": "F22.2-P16-telecharger-mes-donnees-phrase"
+  },
+  {
+   "cle": "contenu|lire|",
+   "decision": "hors",
+   "raison": "texte des conditions générales : dessiné en partie 2b",
+   "cible_hors": "2b:N11-conditions-generales"
+  },
+  {
+   "cle": "contenu|télécharger (pdf)|",
+   "decision": "affichage",
+   "raison": "télécharge le PDF des conditions acceptées : aucun autre écran"
+  },
+  {
+   "cle": "contenu|enregistrer|",
+   "decision": "affichage",
+   "raison": "enregistre le nom du profil : aucun écran de résultat dessiné, l'affichage reste celui du profil"
+  },
+  {
+   "cle": "fenetre|afficher le mot de passe|",
+   "decision": "affichage",
+   "raison": "œil du champ mot de passe : change seulement l'affichage"
+  },
+  {
+   "cle": "fenetre|télécharger|",
+   "decision": "affichage",
+   "raison": "télécharge le fichier JSON ou PDF des données du compte : aucun autre écran"
+  },
+  {
+   "cle": "contenu|exporter|",
+   "decision": "affichage",
+   "raison": "« Exporter » télécharge un fichier de la liste : aucun autre écran"
+  },
+  {
+   "cle": "contenu|nouveau fournisseur|",
+   "decision": "hors",
+   "raison": "fenêtre « Nouveau fournisseur » : dessinée en partie 04 (S. Haddad, autre compte de la société)",
+   "cible_hors": "04:N4.1-nouveau-fournisseur"
+  },
+  {
+   "cle": "contenu|sans compte bancaire|",
+   "decision": "hors",
+   "raison": "filtre « Sans compte bancaire » : dessiné en partie 20 (S. Haddad, autre compte de la société)",
+   "cible_hors": "20:E20.7-fournisseurs-de-la-societe-filtres-compte"
+  },
+  {
+   "cle": "contenu|compte à confirmer|",
+   "decision": "hors",
+   "raison": "filtre « Compte à confirmer » : dessiné en partie 20 (S. Haddad, autre compte de la société)",
+   "cible_hors": "20:E20.7-fournisseurs-de-la-societe-filtres-compte"
+  },
+  {
+   "cle": "contenu|fournisseur ↕|",
+   "decision": "affichage",
+   "raison": "tri de la colonne : change seulement l'affichage"
+  },
+  {
+   "cle": "contenu|siren ↕|",
+   "decision": "affichage",
+   "raison": "tri de la colonne : change seulement l'affichage"
+  },
+  {
+   "cle": "contenu|n° de tva ↕|",
+   "decision": "affichage",
+   "raison": "tri de la colonne : change seulement l'affichage"
+  },
+  {
+   "cle": "contenu|créée dans ↕|",
+   "decision": "affichage",
+   "raison": "tri de la colonne : change seulement l'affichage"
+  },
+  {
+   "cle": "contenu|achats de l’année ↕|",
+   "decision": "affichage",
+   "raison": "tri de la colonne : change seulement l'affichage"
+  },
+  {
+   "cle": "contenu|voir|",
+   "decision": "hors",
+   "raison": "fiche d'un fournisseur vue par A. Morel : dessinée en partie 04 (même compte)",
+   "cible_hors": "04:N4.2-fiche-fournisseur-administrateur"
+  },
+  {
+   "cle": "contenu|modifier|",
+   "decision": "hors",
+   "raison": "fenêtre de modification d'un fournisseur : même formulaire que « Nouveau fournisseur », dessiné en partie 04 (candidat à relire)",
+   "cible_hors": "04:N4.1-nouveau-fournisseur"
+  },
+  {
+   "cle": "contenu|archiver|",
+   "decision": "hors",
+   "raison": "fenêtre « Archiver un fournisseur » : dessinée en partie 04 (S. Haddad, autre compte de la société)",
+   "cible_hors": "04:N4.2-archiver-un-fournisseur"
+  },
+  {
+   "cle": "contenu|télécharger l’export complet|",
+   "decision": "affichage",
+   "raison": "télécharge l'export de la société : aucun autre écran"
+  },
+  {
+   "cle": "contenu|enregistrer mon choix|",
+   "decision": "page",
+   "raison": "le choix « Garder jusqu'aux délais légaux » enregistré : l'aperçu de l'attestation que dessine cette page, même compte",
+   "cible": "C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux"
+  },
+  {
+   "cle": "fenetre|télécharger le pdf|",
+   "decision": "affichage",
+   "raison": "télécharge le PDF que l'aperçu montre déjà : aucun autre écran"
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "decision": "hors",
+   "raison": "fermer l'aperçu : la page « Après votre départ » de J. Masson, dessinée en partie 21 (même compte) ; non dessinée en partie 22 sans fenêtre",
+   "cible_hors": "21:N21.8-apres-votre-depart-export-pret"
+  }
+ ],
+ "elements": [
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 45,
+   "libelle": "Voir",
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (en retard) : dessinée en partie 06"
+  },
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 46,
+   "libelle": "Voir",
+   "decision": "hors",
+   "cible_hors": "06:E6.2-factures-nature-et-recherche",
+   "raison": "liste des factures (brouillons) : dessinée en partie 06"
+  },
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 47,
+   "libelle": "Voir",
+   "decision": "hors",
+   "cible_hors": "07:F7.8-devis-tuile-a-relancer",
+   "raison": "liste des devis qui expirent sous 7 jours : dessinée en partie 07"
+  },
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 48,
+   "libelle": "Voir",
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "raison": "liste des devis (acceptés) : dessinée en partie 07"
+  },
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 49,
+   "libelle": "Voir",
+   "decision": "page",
+   "cible": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "au_plus_proche": true,
+   "raison": "liste des factures d'achat du même compte (H. Perrin) : la liste dessinée, sans filtre « brouillon » (même écran, autres données)"
+  },
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 50,
+   "libelle": "Voir",
+   "decision": "page",
+   "cible": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "au_plus_proche": true,
+   "raison": "liste des factures d'achat du même compte (H. Perrin) : la liste dessinée, sans filtre « piece » (même écran, autres données)"
+  },
+  {
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 51,
+   "libelle": "Voir",
+   "decision": "hors",
+   "cible_hors": "05:E5.1-liste-produits",
+   "raison": "liste des produits (stock bas) : dessinée en partie 05"
+  },
+  {
+   "page": "F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000089",
+   "decision": "page",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "au_plus_proche": true,
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee",
+   "index": 54,
+   "libelle": "Voir ACH-MTR-2027-000088",
+   "decision": "page",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "au_plus_proche": true,
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee",
+   "index": 55,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "decision": "page",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "raison": "fiche de la facture ACH-MTR-2027-000087, celle que dessine la page (même compte, mêmes données)"
+  },
+  {
+   "page": "F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee",
+   "index": 56,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "decision": "page",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "au_plus_proche": true,
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "index": 46,
+   "libelle": "Voir ACH-MTR-2027-000089",
+   "decision": "page",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "au_plus_proche": true,
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "index": 47,
+   "libelle": "Voir ACH-MTR-2027-000088",
+   "decision": "page",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "au_plus_proche": true,
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "index": 48,
+   "libelle": "Voir ACH-MTR-2027-000087",
+   "decision": "page",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "raison": "fiche de la facture ACH-MTR-2027-000087, celle que dessine la page (même compte, mêmes données)"
+  },
+  {
+   "page": "F22.1-liste-d-achats-de-l-etablissement-origine",
+   "index": 49,
+   "libelle": "Voir ACH-MTR-2027-000086",
+   "decision": "page",
+   "cible": "F22.1-fiche-d-une-facture-d-achat-origine",
+   "au_plus_proche": true,
+   "raison": "autre facture d'achat du même compte : la fiche dessinée est celle de la 000087 (même écran, autres données)"
+  },
+  {
+   "page": "F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 3,
+   "libelle": "CP C. Perrin Administrateur · SARL Troc Multimédia",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "page": "C21b.2-menu-de-l-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 : écran dessiné (E340, W20j)",
+   "w20": "W20j",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 24,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 60,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 62,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 61,
+   "libelle": "Ouvrir le fichier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 63,
+   "libelle": "Imprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E341, W20j)",
+   "w20": "W20j",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 30,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 61,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 60,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 62,
+   "libelle": "Clore le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 23,
+   "libelle": "Lyon 3e · Guillotière Clos le 03/12/2027",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 21,
+   "libelle": "Livre de police",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#31)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 34,
+   "libelle": "Registre des traitements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#33)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 36,
+   "libelle": "Violations signalées",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#34)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 37,
+   "libelle": "Sous-traitants de PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#35)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 38,
+   "libelle": "Contrat de sous-traitance",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 24,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E341, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 30,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 24,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 24,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E341, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 30,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F21b.2-F15.7-089-administrateur-bande",
+   "index": 11,
+   "libelle": "Établissements",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "F21b.2-F15.7-090-administrateur-bande",
+   "index": 11,
+   "libelle": "Établissements",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "C21b.1-tableau-de-bord-d-un-etablissement-demandes-et-fiches-a-anonymiser",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "03:E3.5-menu-du-cabinet-version-des-regles",
+    "18:F18.2-R15.2-a-faire-du-cabinet",
+    "26b:F26.22-R13.1-accueil-proprietaire",
+    "26b:N26.22-noter-date-fin-relation-avec-client-apres",
+    "13:R13.1-accueil-cabinet-non-actif"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:F18.2-R15.2-a-faire-du-cabinet",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 5,
+   "libelle": "Accueil",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+    "26b:F26.22-R15.1-echanges-lien-termine"
+   ],
+   "raison": "Vague C : la page visée est remplacée",
+   "cible_hors": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 19,
+   "libelle": "0731 Café Rivoli",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "raison": "Vague C : la décision de la version 23 reste",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 32,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "F22.2-P1-profil-vos-donnees-phrase",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "F22.2-P16-telecharger-mes-donnees-phrase",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "Vague C : entrée de menu reliée par relier.py",
+   "page": "C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "vagueC",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 4,
+   "libelle": "TR TROC MULTIMÉDIA SIREN 006 679 310",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:F11.4-graphiques-et-tva-d-un-administrateur",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.1-N18.4-societe-compte-paie-en-lecture-seule-bande",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.2-F15.7-089-administrateur-bande",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.2-F15.7-090-administrateur-bande",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.2-F15.7-089-administrateur-bande",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.2-F15.7-089-administrateur-bande",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.2-F15.7-090-administrateur-bande",
+   "index": 4,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.2-F15.7-089-administrateur-bande",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.2-F15.7-090-administrateur-bande",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 4,
+   "libelle": "LE LEBRUN MOBILE SIREN 004 459 954",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.8-a-faire-regimes-et-exercice",
+   "raison": "Décision de ce bouton",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "Décision de ce bouton",
+   "page": "F22.2-P1-profil-vos-donnees-phrase",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "Décision de ce bouton",
+   "page": "F22.2-P1-profil-vos-donnees-phrase",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "Décision de ce bouton",
+   "page": "F22.2-P16-telecharger-mes-donnees-phrase",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "Décision de ce bouton",
+   "page": "F22.2-P16-telecharger-mes-donnees-phrase",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "candidats_hors": [
+    "2c:VC2-verification-cabinet-69-20Y-attestation",
+    "2c:VC2-verification-cabinet-verifiee",
+    "2d:VC3-courrier-attente",
+    "2d:VC3-courrier-epuise",
+    "2d:VC4-ordre-a-declarer"
+   ],
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2d:VC1-verification-cabinet-v2",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 23,
+   "libelle": "Vérification",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "21:N21.3-comptes-troc-multimedia-vu-j-masson",
+   "candidats_hors": [
+    "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+    "09:E9.10-comptes-autorisations-facture-electronique",
+    "21:E21.2-101-comptes-colonne-paie",
+    "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+    "21:N21.1-comptes-lebrun-mobile-vu-n-lebrun"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "C21b.4-pdf-attestation-de-depart-garder-jusqu-aux-delais-legaux",
+   "index": 8,
+   "libelle": "Comptes",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "page": "C21b.2-menu-de-l-administrateur-d-une-selection",
+   "index": 18,
+   "libelle": "Importer",
+   "decision": "hors",
+   "cible_hors": "04:N4.7-importer-des-fournisseurs-apercu",
+   "raison": "écran déjà dessiné : Importer"
+  }
+ ]
+}

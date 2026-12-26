@@ -1,0 +1,31 @@
+== etablissement/factures nouveaux
++ PROBLÈME	[C11] 1 citation(s) de forme refusée, fichier inconnu, ou fichier du cahier sans cahier/2/ : etablissements.md:42 (factures.donnees.md:110)
++ PROBLÈME	[C08] garde_auteur_de_l_etablissement : signature différente de celle que fixe commun/tables-de-la-base au registre, sans « Demande de changement » en section 9
++ PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'é) : la partie en parle (10 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changer
++ PROBLÈME	[C23] décision annoncée W30 (Ce que déposent le cabinet lié et l'expert-comptable déclaré chez leur client compte dans la place de la société cliente, mais ne s'y refuse jamais faute de pla) : la partie en parle (3 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
++ PROBLÈME	[C23] décision annoncée W30 (Le cabinet d'expertise comptable est gratuit : aucun abonnement, aucune facture de PILIQI ; abonnements-formules.md:27 et abonnements.md:32 lui donnent encore u) : la partie en parle (1 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
++ PROBLÈME	[C24] factures.donnees.md : section « Règles communes aux tables de la partie » : les conventions de la base sont celles de commun/tables-de-la-base et commun/securite-de-la-base, citées, jamais réécrites
++ PROBLÈME	[C04] 36332 caractères assemblés, cible 34500 (36000 moins une marge de 1500)
++ AVIS	[C03] « À lire aussi » complété de commun/securite-de-la-base
+== etablissement/factures disparus
+- PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'éditeur ; abonnements-formules.md:19, abonnements-formules.md:26 et activites-et-limites.md:42 en font 
+- PROBLÈME	[C24] factures.donnees.md : section « Règles communes aux tables de la partie » : les conventions de la base sont celles de commun/tables-de-la-base, citées, jamais réécrites
+- PROBLÈME	[C04] 36299 caractères assemblés, cible 34500 (36000 moins une marge de 1500)
+== etablissement/tableau-de-bord nouveaux
++ PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'é) : la partie en parle (2 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
++ PROBLÈME	[C23] décision annoncée W30 (Ce que déposent le cabinet lié et l'expert-comptable déclaré chez leur client compte dans la place de la société cliente, mais ne s'y refuse jamais faute de pla) : la partie en parle (1 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
++ PROBLÈME	[C23] décision annoncée W30 (Le cabinet d'expertise comptable est gratuit : aucun abonnement, aucune facture de PILIQI ; abonnements-formules.md:27 et abonnements.md:32 lui donnent encore u) : la partie en parle (3 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
+== etablissement/tableau-de-bord disparus
+- PROBLÈME	[C23] décision annoncée W30 (« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'éditeur ; abonnements-formules.md:19, abonnements-formules.md:26 et activites-et-limites.md:42 en font 
+== societe/charges nouveaux
++ PROBLÈME	[C15] charges.donnees-4.md : actions_traitees_de_la_societe dite à commun/demandes-repetees, à retirée au découpage
++ PROBLÈME	[C23] décision annoncée W30 (Ce que déposent le cabinet lié et l'expert-comptable déclaré chez leur client compte dans la place de la société cliente, mais ne s'y refuse jamais faute de pla) : la partie en parle (7 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
++ PROBLÈME	[C23] décision annoncée W30 (Le cabinet d'expertise comptable est gratuit : aucun abonnement, aucune facture de PILIQI ; abonnements-formules.md:27 et abonnements.md:32 lui donnent encore u) : la partie en parle (2 fois) sans point « Décision annoncée » en section 9 qui dise ce qui changera
++ PROBLÈME	[C24] charges.donnees-4.md : section « Règles communes aux trois tables » : les conventions de la base sont celles de commun/tables-de-la-base et commun/securite-de-la-base, citées, jamais réécrites
++ PROBLÈME	[C24] charges.donnees.md : section « Règles communes aux cinq tables » : les conventions de la base sont celles de commun/tables-de-la-base et commun/securite-de-la-base, citées, jamais réécrites
++ PROBLÈME	[C04] 36196 caractères assemblés, cible 34500 (36000 moins une marge de 1500)
++ AVIS	[C03] « À lire aussi » complété de commun/securite-de-la-base
+== societe/charges disparus
+- PROBLÈME	[C24] charges.donnees-4.md : section « Règles communes aux trois tables » : les conventions de la base sont celles de commun/tables-de-la-base, citées, jamais réécrites
+- PROBLÈME	[C24] charges.donnees.md : section « Règles communes aux cinq tables » : les conventions de la base sont celles de commun/tables-de-la-base, citées, jamais réécrites
+- PROBLÈME	[C04] 36163 caractères assemblés, cible 34500 (36000 moins une marge de 1500)

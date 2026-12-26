@@ -1,0 +1,3 @@
+table	colonne ou clé	pourquoi
+transmissions_propriete	expire_le : « 24 heures après son envoi ; sept jours pour le compte nouveau d'un transfert forcé » (recuperation_id rempli), et `_20_destinataire` qui admet ce compte, né administrateur par l'invitation	l'invitation de ce compte vaut sept jours, puis il accepte la propriété (administration-de-l-editeur.md:51,52) ; à 24 heures, sa transmission finirait avant son invitation
+users	password et lien_mot_de_passe_expire_le, sens seulement : le compte nouveau d'un transfert forcé naît aussi sans mot de passe, avec un lien de sept jours	administration-de-l-editeur.md:52 ; aucun contrôle ne s'y oppose, seul le texte ne nomme que l'expert-comptable

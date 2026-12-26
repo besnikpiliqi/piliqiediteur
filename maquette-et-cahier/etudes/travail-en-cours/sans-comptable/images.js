@@ -1,0 +1,4 @@
+const {chromium}=require('playwright');const fs=require('fs');(async()=>{const b=await chromium.launch();const R=process.cwd()+'/sans-comptable/';fs.mkdirSync(R+'images',{recursive:true});
+const L=[['21-declaration-2035-a-preparer','1-declaration-2035-a-preparer'],['21-declaration-2035-preparee','2-declaration-2035-preparee'],['22-pieces-de-la-comptabilite','3-pieces'],['23-ecriture-depuis-un-modele','4-ecriture-depuis-un-modele'],['23-modeles-d-ecritures','5-modeles-d-ecritures'],['24-regles-de-banque','6-regles-d-affectation'],['25-editions','7-editions']];
+for(const [n,img] of L){const p=await b.newPage({viewport:{width:1280,height:900},deviceScaleFactor:2});await p.goto('file://'+R+'images-module-11-N11.'+n+'.html');await p.waitForTimeout(400);
+await p.screenshot({path:R+'images/'+img+'.png',fullPage:true});await p.close()}await b.close()})()

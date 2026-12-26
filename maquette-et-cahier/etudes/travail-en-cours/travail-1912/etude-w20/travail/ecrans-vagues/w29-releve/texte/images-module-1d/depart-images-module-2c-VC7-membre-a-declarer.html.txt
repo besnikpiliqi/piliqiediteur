@@ -1,0 +1,50 @@
+Vérification du cabinet · membre, inscription à déclarer
+Annotation de maquette · ne se code pas
+Ajout · dans l'état « À déclarer », le membre du cabinet ne voit pas « Déclarer l'inscription ».
+A19 · aucun geste ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »
+Q17 , choix par défaut a : la page s'ouvre en lecture à tout administrateur et à tout membre du cabinet ; ses gestes (saisir le code, demander un nouveau courrier, déposer des pièces, déclarer l'inscription) sont au propriétaire seul.
+A17 · la carte « Inscription au tableau de l'Ordre » dit l'état réel ; sa pastille d'état s'ajoute.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Chef de mission
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Vérification
+Clients
+Télécharger les documents
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Vérification du cabinet
+Où en est votre cabinet
+Votre cabinet est validé depuis le 01/12/2027.
+Société validée Fait
+Code d'activité contrôlé (69.20Y ou 69.20Z) Fait
+Inscription au tableau de l'Ordre vérifiée À faire
+Cabinet actif Fait
+En attendant, vous créez et travaillez vos dossiers non liés.
+Code d'activité
+Fait
+Code lu au répertoire Sirene : 69.20Y (NAF 2025).
+Contrôlé le 22/11/2027.
+Inscription au tableau de l'Ordre des experts-comptables
+À déclarer
+Votre inscription au tableau de l'Ordre n'est pas encore déclarée.
+Seul le propriétaire du cabinet mène la vérification.

@@ -1,0 +1,136 @@
+{
+ "partie": "societe/bonjour",
+ "ecrans": [
+  {
+   "code": "N11.1",
+   "galerie": "C11.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.1-accueil-societe-vu-expert-comptable-declare-c-ma.html",
+     "titre": "Bonjour · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour C. Martin",
+     "À faire",
+     "Factures à encaisser",
+     "Part des pièces traitées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Factures à encaisser",
+       "Restant dû",
+       "En retard"
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf",
+       "10",
+       "1 343,62 €",
+       "165,32 € · 3 factures"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Pièces4 pièces à traiter en novembre 2027.Réponse1 réponse reçue du client à une question.Charges3 charges attendent votre validation.TVACré"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N14.3",
+   "galerie": "N14.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/N14.3-bonjour-expert-comptable-rien-a-faire.html",
+     "titre": "Bonjour · expert-comptable déclaré · rien à faire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.3-bonjour-expert-comptable.html",
+     "titre": "Bonjour · expert-comptable déclaré",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Bonjour Jean",
+     "À faire",
+     "Factures à encaisser",
+     "Part des pièces traitées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Factures à encaisser",
+       "Restant dû",
+       "En retard"
+      ],
+      "exemple": [
+       "Nantes · Talensac",
+       "6",
+       "4 826,20 €",
+       "3 215,30 € · 3 factures"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faireRien à faire pour le moment.Aucune pièce à traiter, aucune réponse attendue, aucune charge à valider.",
+     "Factures à encaisserÉtablissementFactures à encaisserRestant dûEn retardNantes · Talensac64 826,20 €3 215,30 € · 3 facturesSeulement le nomb",
+     "Part des pièces traitéesPièces traitées en novembre : 12 sur 12",
+     "À faire4 pièces à traiter en novembre 2027Ouvrir le suivi1 réponse reçue du client à une questionLire la réponse3 charges attendent votre va",
+     "Part des pièces traitéesPièces traitées en novembre : 8 sur 12"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Lire la réponse",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Ouvrir la TVA",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Ouvrir le suivi",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Ouvrir les charges",
+     "sorte": "mène à",
+     "cible": "E14.1 · Charges · expert-comptable déclaré",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.3-bonjour-expert-comptable.html"
+    }
+   ]
+  }
+ ]
+}

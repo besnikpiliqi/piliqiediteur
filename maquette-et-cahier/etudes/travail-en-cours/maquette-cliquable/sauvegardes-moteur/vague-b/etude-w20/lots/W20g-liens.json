@@ -1,0 +1,677 @@
+[
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Liés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Non liés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Liens terminés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Établissement de facturation : tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Rechercher un dossier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-assistant-brouillard"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-lien-insuffisant"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Ouvrir",
+  "cible": "16:R16.1-synthese-client-non-lie"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-tenue-par-le-cabinet-banque"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-ticket-ouvert"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.2-dossier-sans-signataire-membre"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-pr-paul-r",
+  "libelle": "Ouvrir",
+  "cible": "13:R13.3-dossier-lien-termine"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+  "libelle": "Tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+  "libelle": "Liés",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+  "libelle": "Établissement de facturation : tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+  "libelle": "Rechercher un dossier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-assistant-brouillard"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-ticket-ouvert"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "N13.2-page-dossiers-vue-sv-sarah-v",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.2-page-0702-maison-ferrand-vue-sv-sarah-v"
+ },
+ {
+  "page": "N13.2-page-membres-equipes-vue-pr-paul-r",
+  "libelle": "Membres",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-membres-equipes-vue-pr-paul-r",
+  "libelle": "Équipes des dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-membres-equipes-vue-sv-sarah-v",
+  "libelle": "Membres",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-membres-equipes-vue-sv-sarah-v",
+  "libelle": "Équipes des dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-membres-equipes-vue-lg-garnier",
+  "libelle": "Membres",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-membres-equipes-vue-lg-garnier",
+  "libelle": "Équipes des dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.3-page-identite-cabinet-vue-ib-ines-b",
+  "libelle": "Capital variable",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.3-page-identite-cabinet-vue-ib-ines-b",
+  "libelle": "Voir la vérification du cabinet",
+  "cible": "2d:VC7-membre-verifiee"
+ },
+ {
+  "page": "N13.2-page-identite-cabinet-vue-sv-sarah-v",
+  "libelle": "Capital variable",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-identite-cabinet-vue-sv-sarah-v",
+  "libelle": "Voir la vérification du cabinet",
+  "cible": "2d:VC7-membre-verifiee"
+ },
+ {
+  "page": "N13.2-page-identite-cabinet-vue-lg-garnier",
+  "libelle": "Capital variable",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.2-page-identite-cabinet-vue-lg-garnier",
+  "libelle": "Voir la vérification du cabinet",
+  "cible": "2d:VC7-membre-verifiee"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Explication : la liste « À faire »",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Tout",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Urgent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "En attente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Pour information",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir les échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir les échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir les échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir les échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir les échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir les échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir les échanges",
+  "cible": "15:R15.1-echanges-consultation"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-assistant-brouillard"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-lien-insuffisant"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-tenue-par-le-cabinet-banque"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-ticket-ouvert"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.2-dossier-sans-signataire-membre"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-assistant-brouillard"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-tenue-par-le-cabinet-banque"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-ticket-ouvert"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.2-dossier-sans-signataire-membre"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-tenue-par-le-cabinet-banque"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-ticket-ouvert"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.2-dossier-sans-signataire-membre"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-assistant-brouillard"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-lien-insuffisant"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-ticket-ouvert"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.2-dossier-sans-signataire-membre"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-lien-insuffisant"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-assistant-brouillard"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-lien-insuffisant"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.4-comptabilite-tenue-par-le-cabinet-banque"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-ticket-ouvert"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "14:R14.1-suivi-des-pieces"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:N13.2-dossier-sans-signataire-membre"
+ },
+ {
+  "page": "N13.3-page-accueil-vue-ib-ines-b",
+  "libelle": "Ouvrir",
+  "cible": "13:R13.3-dossier-lien-termine"
+ },
+ {
+  "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-retrait-personne-expert-comptable-declare-confir",
+  "libelle": "Retirer Jean P.",
+  "cible": "13:N13.2-retrait-personne-expert-comptable-declare-confir-apres"
+ },
+ {
+  "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-suspension-personne-expert-comptable-declare-con",
+  "libelle": "Suspendre Jean P.",
+  "cible": "13:N13.2-suspension-personne-expert-comptable-declare-con-apres"
+ },
+ {
+  "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-reactivation-personne-expert-comptable-declare-c",
+  "libelle": "Réactiver Camille T.",
+  "cible": "13:N13.2-reactivation-personne-expert-comptable-declare-c-apres"
+ },
+ {
+  "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-reintegration-personne-retiree-expert-comptable",
+  "libelle": "Réintégrer Yann G.",
+  "cible": "13:N13.2-reintegration-personne-retiree-expert-comptable-apres"
+ },
+ {
+  "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-nouveau-lien-envoye-personne-expert-comptable-de",
+  "libelle": "Envoyer le lien",
+  "cible": "13:N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres"
+ },
+ {
+  "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.2-fenetre-corriger-adresse-personne-invitee-expert",
+  "libelle": "Corriger et envoyer le lien",
+  "cible": "13:N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-membre"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Synthèse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Fiche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Pièces",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Ventes et achats",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Charges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Banque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Écritures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Comptes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Stock et occasions",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Conseil et IS",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Échanges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "À traiter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Rapprochées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Voir la pièce",
+  "cible": "14:R14.1-piece-et-questions"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Affecter",
+  "cible": "16:F16.12-affecter-mettre-en-attente"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Demander au client",
+  "cible": "15:N15.2-nouvelle-demande"
+ },
+ {
+  "page": "N13.4-banque-dossier-apres-validation-propositions-ope",
+  "libelle": "Affecter",
+  "cible": "16:F16.12-affecter-mettre-en-attente"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+  "libelle": "Valider cette équipe",
+  "cible": "13:R13.3-dossier-equipe-validee"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+  "libelle": "Reprendre l’équipe de Atelier Morel",
+  "cible": "13:N13.2-equipe-du-dossier"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien",
+  "libelle": "Composer l’équipe",
+  "cible": "13:N13.2-equipe-du-dossier"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Dossiers",
+  "cible": "13:R13.3-dossiers-membre"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Synthèse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Fiche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Recettes et dépenses",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Déclaration 2035",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Contrôles",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Échanges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N13.1-dossier-dr-k-apres-refus-sa-demande-lien",
+  "libelle": "Tout voir",
+  "cible": "03:E3.13-echeancier-sans-jour-de-depot"
+ },
+ {
+  "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.3-retrait-invitation-envoyee-cabinet-confirmation",
+  "libelle": "Retirer l’invitation",
+  "cible": "13:N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres"
+ },
+ {
+  "page": "N13.1-fenetre-redonner-acces-membre-presence-membre",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.1-fenetre-redonner-acces-membre-presence-membre",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.1-fenetre-redonner-acces-membre-presence-membre",
+  "libelle": "Redonner l’accès",
+  "cible": "13:N13.1-fenetre-redonner-acces-membre-presence-membre-apres"
+ },
+ {
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N13.1-fenetre-noter-date-fin-relation-avec-client-dont",
+  "libelle": "Noter la date",
+  "cible": "13:N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres"
+ }
+]

@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.12-suppression-charge-confirmation",
+  "libelle": "Supprimer",
+  "cible": "17:N17.12-suppression-charge-confirmation-apres"
+ },
+ {
+  "page": "N17.12-suppression-charge-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-suppression-charge-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

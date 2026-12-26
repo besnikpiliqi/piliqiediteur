@@ -1,0 +1,1 @@
+R=/tmp/claude-0/s/776445562285/scratchpad; cd $R; mkdir -p /dev/shm/sc/new; F=""; for f in sans-comptable/images-module-*.html; do F="$F $R/$f@1280 $R/$f@390"; done; NODE_PATH=$(npm root -g) timeout 500 node is-societe/cap.js /dev/shm/sc/new $F; ls /dev/shm/sc/new

@@ -1,0 +1,1589 @@
+{
+ "partie": "etablissement/avoirs-fournisseur",
+ "ecrans": [
+  {
+   "code": "E20.3",
+   "galerie": "Fiche d’un avoir fournisseur : pièce et documents joints",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html",
+     "titre": "Fiche d’un avoir fournisseur : pièce et documents joints"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir fournisseur AVF-MTR-2027-000008",
+     "Avoir fournisseur",
+     "Pièce du fournisseur",
+     "Documents joints",
+     "Produits rendus",
+     "Totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "PU HT",
+       "TVA",
+       "Total HT"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Coque silicone iPhone 15",
+       "1",
+       "8,62 €",
+       "20 %",
+       "8,62 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "AVF-MTR-2027-000008"
+     ],
+     [
+      "Facture d’achat",
+      "ACH-MTR-2027-000086"
+     ],
+     [
+      "Fournisseur",
+      "Distrimobile France"
+     ],
+     [
+      "N° avoir fournisseur",
+      "À recevoir"
+     ],
+     [
+      "Motif",
+      "Produit livré abîmé"
+     ],
+     [
+      "Source",
+      "Saisie manuelle"
+     ],
+     [
+      "Émis le",
+      "26/10/2027"
+     ],
+     [
+      "Émis par",
+      "H. Perrin"
+     ],
+     [
+      "Date du retour",
+      "24/10/2027"
+     ],
+     [
+      "Date de la note",
+      "À recevoir"
+     ],
+     [
+      "Total HT",
+      "8,62 €"
+     ],
+     [
+      "Total TVA",
+      "1,72 €"
+     ],
+     [
+      "Total TTC",
+      "10,34 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html"
+    },
+    {
+     "libelle": "Avoirs fournisseur",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoir fournisseur AVF-MTR-2027-000008",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html"
+    },
+    {
+     "libelle": "Noter la note d’avoir",
+     "sorte": "mène à",
+     "cible": "N5.7 · Avoir fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000086",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html"
+    },
+    {
+     "libelle": "Joindre la pièce",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html"
+    },
+    {
+     "libelle": "Ajouter un document",
+     "sorte": "mène à",
+     "cible": "N20.1 · Joindre un document à un achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "« Avoirs fournisseur » sur téléphone, en cartes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.5-liste-avf-telephone.html",
+     "titre": "« Avoirs fournisseur » sur téléphone, en cartes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs fournisseur"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Fournisseur",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Distrimobile France",
+       "Accessoires Pro Distribution",
+       "Mobilteile Großhandel GmbH",
+       "Reconditionneur Atlantique",
+       "SCI Oberkampf",
+       "Foncière de l’Est",
+       "SCI du Château",
+       "Énergie Locale",
+       "Télécom Pro",
+       "Caisse Pro Solutions",
+       "Assurance Commerce Plus"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Facture d’achat",
+      "ACH-MTR-2027-000086"
+     ],
+     [
+      "Fournisseur",
+      "Distrimobile France"
+     ],
+     [
+      "N° avoir fournisseur",
+      "AV-4663"
+     ],
+     [
+      "TTC",
+      "10,34 €"
+     ],
+     [
+      "Motif",
+      "Produit livré abîmé"
+     ]
+    ],
+    "cartes": [
+     "AVF-MTR-2027-00000826/10/2027Facture d’achatACH-MTR-2027-000086FournisseurDistrimobile FranceN° avoir fournisseurAV-4663TTC10,34 €MotifProdu"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "Avoirs fournisseur 1 10,34 € à recevoir ou reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "Facture d’achat ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "Fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "N° avoir fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    },
+    {
+     "libelle": "Voir AVF-MTR-2027-000008",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoir fournisseur AVF-MTR-2027-000008",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-26/E26.5-liste-avf-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E5.7",
+   "galerie": "Avoir fournisseur AVF-MTR-2027-000008",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.7-fiche-avoir-a-recevoir.html",
+     "titre": "Avoir fournisseur AVF-MTR-2027-000008"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html",
+     "titre": "Avoirs fournisseur"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir fournisseur AVF-MTR-2027-000008",
+     "Avoir fournisseur",
+     "Produits rendus",
+     "Totaux",
+     "Avoirs fournisseur"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "PU HT",
+       "TVA",
+       "Total HT"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Coque silicone iPhone 15",
+       "1",
+       "8,62 €",
+       "20 %",
+       "8,62 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Facture d’achat↕",
+       "Fournisseur↕",
+       "N° avoir fournisseur↕",
+       "TTC↕",
+       "Motif↕",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "AVF-MTR-2027-000010Retour : aucunNote : 25/11/2027",
+       "ACH-MTR-2027-000089",
+       "Reconditionneur Atlantique",
+       "AV-7188",
+       "36,00 €",
+       "Remise accordée après coup Sans retour",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Fournisseur",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Distrimobile France",
+       "Accessoires Pro Distribution",
+       "Mobilteile Großhandel GmbH",
+       "Reconditionneur Atlantique",
+       "SCI Oberkampf",
+       "Foncière de l’Est",
+       "SCI du Château",
+       "Énergie Locale",
+       "Télécom Pro",
+       "Caisse Pro Solutions",
+       "Assurance Commerce Plus"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "Note d’avoir",
+      "type": "select",
+      "choix": [
+       "Toutes",
+       "À recevoir",
+       "Reçue"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Numéro",
+      "AVF-MTR-2027-000008"
+     ],
+     [
+      "Facture d’achat",
+      "ACH-MTR-2027-000086"
+     ],
+     [
+      "Fournisseur",
+      "Distrimobile France"
+     ],
+     [
+      "N° avoir fournisseur",
+      "À recevoir"
+     ],
+     [
+      "Motif",
+      "Produit livré abîmé"
+     ],
+     [
+      "Source",
+      "Saisie manuelle"
+     ],
+     [
+      "Émis le",
+      "26/10/2027"
+     ],
+     [
+      "Émis par",
+      "H. Perrin"
+     ],
+     [
+      "Date du retour",
+      "24/10/2027"
+     ],
+     [
+      "Date de la note",
+      "À recevoir"
+     ],
+     [
+      "Total HT",
+      "8,62 €"
+     ],
+     [
+      "Total TVA",
+      "1,72 €"
+     ],
+     [
+      "Total TTC",
+      "10,34 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-fiche-avoir-a-recevoir.html"
+    },
+    {
+     "libelle": "Avoirs fournisseur",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoirs fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-fiche-avoir-a-recevoir.html"
+    },
+    {
+     "libelle": "Noter la note d’avoir",
+     "sorte": "mène à",
+     "cible": "N5.7 · Avoir fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-fiche-avoir-a-recevoir.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000086",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-fiche-avoir-a-recevoir.html"
+    },
+    {
+     "libelle": "Nouvel avoir fournisseur",
+     "sorte": "mène à",
+     "cible": "N5.3 · Avoirs fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Avoirs fournisseur 3 120,57 € à recevoir ou reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Note d’avoir à recevoir 1 Le fournisseur n’a pas encore envoyé sa note",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Facture d’achat ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "N° avoir fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    },
+    {
+     "libelle": "Voir AVF-MTR-2027-000008",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoir fournisseur AVF-MTR-2027-000008",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.7-liste-avoirs-fournisseur.html"
+    }
+   ]
+  },
+  {
+   "code": "F5.10",
+   "galerie": "Avoirs fournisseur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html",
+     "titre": "Avoirs fournisseur"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs fournisseur"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Facture d’achat↕",
+       "Fournisseur↕",
+       "N° avoir fournisseur↕",
+       "TTC↕",
+       "Motif↕",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "AVF-MTR-2027-00000826/10/2027",
+       "ACH-MTR-2027-000086",
+       "Distrimobile France",
+       "AV-4663",
+       "10,34 €",
+       "Produit livré abîmé",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Fournisseur",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Distrimobile France",
+       "Accessoires Pro Distribution",
+       "Mobilteile Großhandel GmbH",
+       "Reconditionneur Atlantique",
+       "SCI Oberkampf",
+       "Foncière de l’Est",
+       "SCI du Château",
+       "Énergie Locale",
+       "Télécom Pro",
+       "Caisse Pro Solutions",
+       "Assurance Commerce Plus"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Nouvel avoir fournisseur",
+     "sorte": "mène à",
+     "cible": "N5.3 · Avoirs fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Avoirs fournisseur 1 10,34 € à recevoir ou reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Facture d’achat ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "N° avoir fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    },
+    {
+     "libelle": "Voir AVF-MTR-2027-000008",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoir fournisseur AVF-MTR-2027-000008",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.10-bouton-nouvel-avoir-fournisseur.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "Avoirs fournisseur · administrateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html",
+     "titre": "Avoirs fournisseur · administrateur · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h.html",
+     "titre": "Avoirs fournisseur · propriétaire · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs fournisseur"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Facture d’achat↕",
+       "Fournisseur↕",
+       "N° avoir fournisseur↕",
+       "TTC↕",
+       "Motif↕",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "AVF-MTR-2027-00000826/10/2027",
+       "ACH-MTR-2027-000086",
+       "Distrimobile France",
+       "AV-4663",
+       "10,34 €",
+       "Produit livré abîmé",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Fournisseur",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Distrimobile France",
+       "Accessoires Pro Distribution",
+       "Mobilteile Großhandel GmbH",
+       "Reconditionneur Atlantique",
+       "SCI Oberkampf",
+       "Foncière de l’Est",
+       "SCI du Château",
+       "Énergie Locale",
+       "Télécom Pro",
+       "Caisse Pro Solutions",
+       "Assurance Commerce Plus"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "Avoirs fournisseur 1 10,34 € à recevoir ou reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "Facture d’achat ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "Fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "N° avoir fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    },
+    {
+     "libelle": "Voir AVF-MTR-2027-000008",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoir fournisseur AVF-MTR-2027-000008",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon.html"
+    }
+   ]
+  },
+  {
+   "code": "N5.3",
+   "galerie": "Avoirs fournisseur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.3-aucune-facture.html",
+     "titre": "Avoirs fournisseur"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.3-avoir-avec-retour.html",
+     "titre": "Avoirs fournisseur"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.3-avoir-recherche.html",
+     "titre": "Avoirs fournisseur"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.3-avoir-sans-retour.html",
+     "titre": "Avoirs fournisseur"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoirs fournisseur"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Facture d’achat↕",
+       "Fournisseur↕",
+       "N° avoir fournisseur↕",
+       "TTC↕",
+       "Motif↕",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "AVF-MTR-2027-00000826/10/2027",
+       "ACH-MTR-2027-000086",
+       "Distrimobile France",
+       "AV-4663",
+       "10,34 €",
+       "Produit livré abîmé",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Fournisseur",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Distrimobile France",
+       "Accessoires Pro Distribution",
+       "Mobilteile Großhandel GmbH",
+       "Reconditionneur Atlantique",
+       "SCI Oberkampf",
+       "Foncière de l’Est",
+       "SCI du Château",
+       "Énergie Locale",
+       "Télécom Pro",
+       "Caisse Pro Solutions",
+       "Assurance Commerce Plus"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Nouvel avoir fournisseur",
+     "intitules": [
+      "Nouvel avoir fournisseur",
+      "Note d’avoir du fournisseurfacultative"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Produit",
+        "Reçu",
+        "Déjà retourné",
+        "Retour",
+        "PU HT",
+        "Total HT"
+       ],
+       "lignes": 3,
+       "exemple": [
+        "Écouteurs BluetoothECO-BT",
+        "11",
+        "0",
+        "",
+        "20,62 €",
+        "61,86 €"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Rechercher une facture d’achat validée",
+       "type": "text",
+       "nom": "a-rech"
+      },
+      {
+       "libelle": "Date du retour",
+       "type": "text",
+       "nom": "a-dret"
+      },
+      {
+       "libelle": "Motif",
+       "type": "select",
+       "nom": "a-motif",
+       "choix": [
+        "Produit livré abîmé",
+        "Erreur de référence",
+        "Retour commercial"
+       ]
+      },
+      {
+       "libelle": "Avoir sans retour (rabais, ristourne, escompte)Un montant HT remplace la quantité : aucune marchandi",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Quantité retournée",
+       "type": "input"
+      },
+      {
+       "libelle": "N° de la note facultatif",
+       "type": "text",
+       "nom": "a-nnote"
+      },
+      {
+       "libelle": "Date de la note facultatif",
+       "type": "text",
+       "nom": "a-dnote"
+      },
+      {
+       "libelle": "ACH-MTR-2027-000086Distrimobile France · n° F38467 du 18/10/2027 · 370,36 € TTC",
+       "type": "radio",
+       "nom": "ach"
+      },
+      {
+       "libelle": "ACH-MTR-2027-000087Accessoires Pro Distribution · n° EI-92276 du 01/11/2027 · 585,49 € TTC",
+       "type": "radio",
+       "nom": "ach"
+      },
+      {
+       "libelle": "ACH-MTR-2027-000088Mobilteile Großhandel GmbH · n° F93283 du 13/11/2027 · 1 111,94 € TTC",
+       "type": "radio",
+       "nom": "ach"
+      },
+      {
+       "libelle": "ACH-MTR-2027-000089Reconditionneur Atlantique · n° F63759 du 22/11/2027 · 2 143,97 € TTC",
+       "type": "radio",
+       "nom": "ach"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouvel avoir fournisseur · sans retour",
+     "intitules": [
+      "Nouvel avoir fournisseur · sans retour"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Produit",
+        "Reçu",
+        "En stock",
+        "HT de la ligne",
+        "Montant HT de l’avoir"
+       ],
+       "lignes": 3,
+       "exemple": [
+        "Support voiture magnétiqueSUP-VOIT",
+        "17",
+        "10",
+        "155,04 €",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Date de l’avoir",
+       "type": "text",
+       "nom": "a-dret"
+      },
+      {
+       "libelle": "Motif",
+       "type": "select",
+       "nom": "a-motif",
+       "choix": [
+        "Rabais obtenu",
+        "Ristourne",
+        "Escompte obtenu après coup"
+       ]
+      },
+      {
+       "libelle": "Avoir sans retour (rabais, ristourne, escompte)Un montant HT remplace la quantité : aucune marchandi",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Montant HT de l’avoir",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Avoirs fournisseur 1 10,34 € à recevoir ou reçus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Ce mois-ci 0 0,00 €",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Facture d’achat ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "N° avoir fournisseur ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Motif ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Voir AVF-MTR-2027-000008",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoir fournisseur AVF-MTR-2027-000008",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "F5.10 · Avoirs fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "F5.10 · Avoirs fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.3-aucune-facture.html"
+    },
+    {
+     "libelle": "Émettre l’avoir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.3-avoir-avec-retour.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "mène à",
+     "cible": "N5.3 · Avoirs fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.3-avoir-recherche.html"
+    }
+   ]
+  },
+  {
+   "code": "N5.7",
+   "galerie": "Avoir fournisseur",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.7-note-davoir.html",
+     "titre": "Avoir fournisseur"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.7-note-ecart.html",
+     "titre": "Avoir fournisseur"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.7-note-mois-declare.html",
+     "titre": "Avoir fournisseur"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.7-note-nette-de-taxe.html",
+     "titre": "Avoir fournisseur"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.7-note-numero-deja-note.html",
+     "titre": "Avoir fournisseur"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Avoir fournisseur AVF-MTR-2027-000008",
+     "Avoir fournisseur",
+     "Produits rendus",
+     "Totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "PU HT",
+       "TVA",
+       "Total HT"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Coque silicone iPhone 15",
+       "1",
+       "8,62 €",
+       "20 %",
+       "8,62 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "AVF-MTR-2027-000008"
+     ],
+     [
+      "Facture d’achat",
+      "ACH-MTR-2027-000086"
+     ],
+     [
+      "Fournisseur",
+      "Distrimobile France"
+     ],
+     [
+      "N° avoir fournisseur",
+      "À recevoir"
+     ],
+     [
+      "Motif",
+      "Produit livré abîmé"
+     ],
+     [
+      "Source",
+      "Saisie manuelle"
+     ],
+     [
+      "Émis le",
+      "26/10/2027"
+     ],
+     [
+      "Émis par",
+      "H. Perrin"
+     ],
+     [
+      "Total HT",
+      "8,62 €"
+     ],
+     [
+      "Total TVA",
+      "1,72 €"
+     ],
+     [
+      "Total TTC",
+      "10,34 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Noter la note d’avoir",
+     "intitules": [
+      "Noter la note d’avoir"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Taux",
+        "HT de la note",
+        "TVA de la note",
+        "HT proposé",
+        "TVA proposée"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "20 %",
+        "8,62 €",
+        "1,72 €",
+        "8,62 €",
+        "1,72 €"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "N° de la note",
+       "type": "text",
+       "nom": "n-num"
+      },
+      {
+       "libelle": "Date de la note",
+       "type": "text",
+       "nom": "n-date"
+      },
+      {
+       "libelle": "Note nette de taxeLe fournisseur n’a porté aucune TVA sur sa note : aucune TVA déductible ne diminue",
+       "type": "checkbox",
+       "nom": "nette"
+      },
+      {
+       "libelle": "Je confirme les montants de la note",
+       "type": "checkbox",
+       "nom": "conf"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.7-note-davoir.html"
+    },
+    {
+     "libelle": "Avoirs fournisseur",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoirs fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.7-note-davoir.html"
+    },
+    {
+     "libelle": "ACH-MTR-2027-000086",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/N5.7-note-davoir.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoir fournisseur AVF-MTR-2027-000008",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.7-note-davoir.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E5.7 · Avoir fournisseur AVF-MTR-2027-000008",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.7-note-davoir.html"
+    },
+    {
+     "libelle": "Enregistrer la note",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.7-note-davoir.html"
+    },
+    {
+     "libelle": "Enregistrer la note",
+     "sorte": "affiche",
+     "cible": "N5.7 · Avoir fournisseur",
+     "partie_cible": "etablissement/avoirs-fournisseur",
+     "zone": "fenetre",
+     "premiere_page": "images-module-05/N5.7-note-numero-deja-note.html"
+    }
+   ]
+  }
+ ]
+}

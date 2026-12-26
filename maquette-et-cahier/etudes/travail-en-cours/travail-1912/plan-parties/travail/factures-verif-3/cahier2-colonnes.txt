@@ -1,0 +1,144 @@
+== sequences_documents cahier/2: 9 SQL essayé: 10
+   retirée/renommée : type_document | dans les écarts : True
+   retirée/renommée : period_key | dans les écarts : True
+   retirée/renommée : prefixe | dans les écarts : True
+   ajoutée : uuid | dans les écarts : True | dans le plan : True
+   ajoutée : societe_id | dans les écarts : True | dans le plan : True
+   ajoutée : serie | dans les écarts : True | dans le plan : True
+   ajoutée : annee | dans les écarts : True | dans le plan : True
+   nullité changée : id cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : created_at cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : updated_at cahier2 nul=oui SQL not null=True | dans les écarts : True
+== factures cahier/2: 47 SQL essayé: 103
+   retirée/renommée : devise | dans les écarts : True
+   ajoutée : uuid | dans les écarts : True | dans le plan : True
+   ajoutée : nature_document | dans les écarts : True | dans le plan : True
+   ajoutée : sans_fiche_nominative | dans les écarts : True | dans le plan : True
+   ajoutée : lettre_mission_id | dans les écarts : True | dans le plan : True
+   ajoutée : facture_remplacee_id | dans les écarts : True | dans le plan : True
+   ajoutée : categorie_operation | dans les écarts : True | dans le plan : True
+   ajoutée : option_debits | dans les écarts : True | dans le plan : True
+   ajoutée : mode_restauration | dans les écarts : True | dans le plan : True
+   ajoutée : livraison_en_corse | dans les écarts : True | dans le plan : True
+   ajoutée : travaux_urgence | dans les écarts : True | dans le plan : True
+   ajoutée : certification_sur_la_facture | dans les écarts : True | dans le plan : True
+   ajoutée : immeuble_adresse | dans les écarts : True | dans le plan : True
+   ajoutée : nature_travaux | dans les écarts : True | dans le plan : True
+   ajoutée : client_numero_tgca | dans les écarts : True | dans le plan : True
+   ajoutée : facturation_adresse | dans les écarts : False | dans le plan : True
+   ajoutée : facturation_complement | dans les écarts : False | dans le plan : True
+   ajoutée : facturation_code_postal | dans les écarts : False | dans le plan : True
+   ajoutée : facturation_ville | dans les écarts : False | dans le plan : True
+   ajoutée : facturation_pays | dans les écarts : False | dans le plan : True
+   ajoutée : votre_reference | dans les écarts : True | dans le plan : True
+   ajoutée : numero_engagement | dans les écarts : True | dans le plan : True
+   ajoutée : code_service | dans les écarts : True | dans le plan : True
+   ajoutée : emetteur_denomination | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_forme_juridique | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_capital | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_capital_variable | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_siren | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_immatriculation | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_adresse_siege | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_numero_tva | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_numero_tgca | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_liquidation | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_exploitation | dans les écarts : False | dans le plan : True
+   ajoutée : emetteur_assurance | dans les écarts : False | dans le plan : True
+   ajoutée : etablissement_nom | dans les écarts : False | dans le plan : True
+   ajoutée : etablissement_adresse | dans les écarts : False | dans le plan : True
+   ajoutée : etablissement_siret | dans les écarts : False | dans le plan : True
+   ajoutée : etablissement_coordonnees | dans les écarts : False | dans le plan : True
+   ajoutée : mention_penalites | dans les écarts : False | dans le plan : True
+   ajoutée : mention_indemnite | dans les écarts : False | dans le plan : True
+   ajoutée : mention_escompte | dans les écarts : False | dans le plan : True
+   ajoutée : jour_emission | dans les écarts : True | dans le plan : True
+   ajoutée : remise_sur_le_total | dans les écarts : True | dans le plan : True
+   ajoutée : total_ttc_marge | dans les écarts : True | dans le plan : True
+   ajoutée : total_debours | dans les écarts : True | dans le plan : True
+   ajoutée : total_taxe_sejour | dans les écarts : True | dans le plan : True
+   ajoutée : retenue_garantie | dans les écarts : True | dans le plan : True
+   ajoutée : retenue_payee | dans les écarts : True | dans le plan : True
+   ajoutée : retenue_creditee | dans les écarts : True | dans le plan : True
+   ajoutée : acomptes_deduits_ttc | dans les écarts : True | dans le plan : True
+   ajoutée : acomptes_deduits_tva | dans les écarts : True | dans le plan : True
+   ajoutée : net_a_payer | dans les écarts : True | dans le plan : True
+   ajoutée : total_paye | dans les écarts : True | dans le plan : True
+   ajoutée : total_credite | dans les écarts : True | dans le plan : True
+   ajoutée : restant_du | dans les écarts : True | dans le plan : True
+   ajoutée : etat_transmission | dans les écarts : True | dans le plan : True
+   ajoutée : client_nom_recherche | dans les écarts : True | dans le plan : True
+   nullité changée : id cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : client_id cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : client_etabli_en_france cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : cree_par cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : cree_par_nom cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : created_at cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : updated_at cahier2 nul=oui SQL not null=True | dans les écarts : True
+== lignes_facture cahier/2: 25 SQL essayé: 47
+   retirée/renommée : prix_unitaire_ht | dans les écarts : True
+   retirée/renommée : montant_marge | dans les écarts : True
+   ajoutée : uuid | dans les écarts : True | dans le plan : True
+   ajoutée : societe_id | dans les écarts : True | dans le plan : True
+   ajoutée : prix_unitaire_ht_millioniemes | dans les écarts : True | dans le plan : True
+   ajoutée : territoire_tva | dans les écarts : True | dans le plan : True
+   ajoutée : pays_tva | dans les écarts : True | dans le plan : True
+   ajoutée : motif_exoneration | dans les écarts : True | dans le plan : True
+   ajoutée : mention_exoneration | dans les écarts : True | dans le plan : True
+   ajoutée : remise | dans les écarts : True | dans le plan : True
+   ajoutée : part_remise_totale | dans les écarts : True | dans le plan : True
+   ajoutée : remise_fidelite | dans les écarts : True | dans le plan : True
+   ajoutée : eco_contribution | dans les écarts : True | dans le plan : True
+   ajoutée : copie_privee | dans les écarts : True | dans le plan : True
+   ajoutée : base_marge | dans les écarts : True | dans le plan : True
+   ajoutée : part_hors_marge | dans les écarts : True | dans le plan : True
+   ajoutée : chiffre_affaires_ht | dans les écarts : True | dans le plan : True
+   ajoutée : cout_sortie | dans les écarts : True | dans le plan : True
+   ajoutée : mode_restauration | dans les écarts : True | dans le plan : True
+   ajoutée : travaux_logement | dans les écarts : True | dans le plan : True
+   ajoutée : reparation_entretien | dans les écarts : True | dans le plan : True
+   ajoutée : travaux_decennale | dans les écarts : True | dans le plan : True
+   ajoutée : operation_metier | dans les écarts : True | dans le plan : True
+   ajoutée : cession_bien_investissement | dans les écarts : True | dans le plan : True
+   ajoutée : tva_sur_prix_total | dans les écarts : True | dans le plan : True
+   ajoutée : reference_piece_debours | dans les écarts : True | dans le plan : True
+   nullité changée : id cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : remise_pourcentage cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : montant_ht cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : montant_tva cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : montant_ttc cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : created_at cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : updated_at cahier2 nul=oui SQL not null=True | dans les écarts : True
+== preuves_operation cahier/2: 11 SQL essayé: 12
+   ajoutée : uuid | dans les écarts : True | dans le plan : True
+   nullité changée : id cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : date_document cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : note_par cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : note_par_nom cahier2 nul=oui SQL not null=True | dans les écarts : True
+== annulations_preuve_operation cahier/2: 8 SQL essayé: 9
+   ajoutée : uuid | dans les écarts : True | dans le plan : True
+   nullité changée : id cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : annulee_par cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : annulee_par_nom cahier2 nul=oui SQL not null=True | dans les écarts : True
+== bordereaux_detaxe cahier/2: 8 SQL essayé: 12
+   retirée/renommée : facture_id | dans les écarts : True
+   ajoutée : uuid | dans les écarts : True | dans le plan : True
+   ajoutée : total_ttc | dans les écarts : True | dans le plan : True
+   ajoutée : premier_ticket_le | dans les écarts : True | dans le plan : True
+   ajoutée : dernier_ticket_le | dans les écarts : True | dans le plan : True
+   ajoutée : visa_au_plus_tard_le | dans les écarts : True | dans le plan : True
+   nullité changée : id cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : note_par cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : note_par_nom cahier2 nul=oui SQL not null=True | dans les écarts : True
+== annulations_bordereau_detaxe cahier/2: 9 SQL essayé: 10
+   retirée/renommée : note_par | dans les écarts : True
+   retirée/renommée : note_par_nom | dans les écarts : True
+   ajoutée : uuid | dans les écarts : True | dans le plan : True
+   ajoutée : annulee_par | dans les écarts : True | dans le plan : True
+   ajoutée : annulee_par_nom | dans les écarts : True | dans le plan : True
+   nullité changée : id cahier2 nul=non SQL not null=False | dans les écarts : True
+== visas_detaxe cahier/2: 8 SQL essayé: 9
+   ajoutée : uuid | dans les écarts : True | dans le plan : True
+   nullité changée : id cahier2 nul=non SQL not null=False | dans les écarts : True
+   nullité changée : note_par cahier2 nul=oui SQL not null=True | dans les écarts : True
+   nullité changée : note_par_nom cahier2 nul=oui SQL not null=True | dans les écarts : True

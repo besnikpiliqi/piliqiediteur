@@ -1,0 +1,515 @@
+<title>Règles par partie</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+/* VOICE work : une proposition à valider, lue par l'éditeur du logiciel
+   IDEA le classeur de règles : un intercalaire par espace, une fiche par partie
+   PICTURE la carte des six espaces, chaque partie une fiche cliquable qui ouvre ses écrans et leurs boutons
+   COLOUR fond blanc, encre vert-noir, un vert de travail, une couleur par espace en liseré
+   TYPE IBM Plex Sans, IBM Plex Mono pour les noms de fichiers
+   LAYOUT en tête titre et chiffres côte à côte ; la carte en pleine largeur ; puis exemple, questions ; sur téléphone tout s'empile */
+:root{
+  --bg:#ffffff; --surface:#f4f7f5; --ink:#13201b; --ink2:#4b5c55; --ln:#d6e0db;
+  --ac:#17694f; --ac-s:#e3f1ea; --warn:#8a5a00; --err:#a3262a;
+  --e1:#5b3fa8; --e2:#17694f; --e3:#2d5ba8; --e4:#b4561f; --e5:#5d6b66; --e6:#0f7a8a;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+    --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --err:#f29a9c;
+    --e1:#b59cf2; --e2:#5cc69e; --e3:#86a9f0; --e4:#f0905a; --e5:#a9bab3; --e6:#5cc8d6;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1613; --surface:#15211c; --ink:#e7efeb; --ink2:#a9bab3; --ln:#2a3a34;
+  --ac:#5cc69e; --ac-s:#173328; --warn:#f0c46a; --err:#f29a9c;
+  --e1:#b59cf2; --e2:#5cc69e; --e3:#86a9f0; --e4:#f0905a; --e5:#a9bab3; --e6:#5cc8d6;
+}
+html{background:var(--bg)}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.55;margin:0}
+.page{max-width:1240px;margin:0 auto;padding-block:28px 64px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+h1,h2,h3{letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:clamp(32px,4.6vw,48px);font-weight:700}
+h2{font-size:26px;font-weight:700;margin-bottom:6px}
+h3{font-size:18px;font-weight:600;letter-spacing:-.01em}
+section{margin-top:44px}
+.chapo{color:var(--ink2);max-width:72ch;margin:6px 0 0}
+code,.fic{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:13.5px;overflow-wrap:anywhere}
+
+.tete{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px;align-items:end;padding-bottom:18px;border-bottom:2px solid var(--ink)}
+.tete > *{min-width:0}
+.tete__sur{font-size:14px;font-weight:600;color:var(--ac);margin-bottom:8px}
+.tete__intro{font-size:17px;color:var(--ink2);margin:12px 0 0;max-width:62ch}
+.chiffres{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.chiffres div{border-top:4px solid var(--ac);padding-top:6px;min-width:0}
+.chiffres b{display:block;font-size:clamp(28px,3.6vw,40px);font-weight:700;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
+.chiffres span{display:block;font-size:14px;color:var(--ink2);margin-top:4px}
+.etat-base{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;font-size:14px;color:var(--ink2);margin-top:14px}
+.statut{display:inline-flex;align-items:center;gap:7px}
+.statut::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--ink2)}
+.statut[data-s="ok"]::before{background:var(--ac)}
+.statut[data-s="attente"]::before{background:var(--warn)}
+.statut[data-s="erreur"]{color:var(--err)} .statut[data-s="erreur"]::before{background:var(--err)}
+
+.carte{margin-top:26px}
+.espace{border-top:1px solid var(--ln);padding:16px 0 6px;display:grid;grid-template-columns:220px minmax(0,1fr);gap:18px}
+.espace > *{min-width:0}
+.espace__t{border-left:6px solid var(--g);padding-left:12px}
+.espace__t h3{font-size:19px}
+.espace__t p{margin:4px 0 0;font-size:14px;color:var(--ink2)}
+.fiches{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px}
+.fiche{display:flex;flex-direction:column;gap:2px;text-align:left;font:inherit;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-left:5px solid var(--g);border-radius:9px;padding:8px 10px;cursor:pointer;min-width:0}
+.fiche:hover{border-color:var(--g)}
+.fiche:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.fiche__n{font-size:14.5px;font-weight:600;line-height:1.3;overflow-wrap:anywhere}
+.fiche__c{font-size:13px;color:var(--ink2);font-variant-numeric:tabular-nums}
+.fiche.note{background:var(--ac-s)}
+.fiche.note .fiche__c::after{content:" · remarque";color:var(--ac);font-weight:600}
+.e-acces{--g:var(--e1)} .e-etablissement{--g:var(--e2)} .e-societe{--g:var(--e3)} .e-cabinet{--g:var(--e4)} .e-editeur{--g:var(--e5)} .e-site-public{--g:var(--e6)} .e-commun{--g:var(--ink2)}
+
+.communs{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:8px 18px;margin:12px 0 0;padding:0;list-style:none}
+.communs li{border-left:3px solid var(--ink2);padding:2px 0 2px 10px;font-size:15px;min-width:0}
+.communs li .fic{display:block;font-size:13px;color:var(--ink2)}
+
+.exemple{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:28px;align-items:start;margin-top:14px}
+.exemple > *{min-width:0}
+.fichier-ex{border:1.5px solid var(--ln);border-radius:10px;padding:14px 16px;background:var(--surface)}
+.fichier-ex .fic{color:var(--ac);font-weight:500}
+.fichier-ex h4{margin:12px 0 4px;font-size:16px}
+.fichier-ex ul{margin:4px 0 0;padding-left:20px;font-size:15px}
+.fichier-ex li{margin-bottom:4px}
+.fl{color:var(--ink2)}
+
+.q{border-top:1px solid var(--ln);padding:20px 0 8px}
+.q__tete{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:baseline}
+.q__id{font-weight:700;color:var(--ac);font-variant-numeric:tabular-nums}
+.q__etat{font-size:13px;color:var(--ink2);background:var(--surface);border-radius:999px;padding:2px 10px}
+.q__etat.choisi{background:var(--ac-s);color:var(--ac);font-weight:600}
+.q__corps{margin-top:8px;max-width:78ch;font-size:15.5px}
+.q__corps p{margin:0}
+.opts{display:grid;gap:8px;margin-top:12px;max-width:80ch}
+.opt{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;text-align:left;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:10px;padding:10px 12px;cursor:pointer}
+.opt:hover{border-color:var(--ink2)}
+.opt:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.opt .lettre{width:28px;height:28px;border-radius:50%;border:2px solid var(--ink2);display:inline-flex;align-items:center;justify-content:center;font-weight:700}
+.opt .badge{display:block;font-size:12.5px;font-weight:600;color:var(--ac);margin-bottom:2px}
+.opt.applique{border-color:var(--ac);border-style:dashed}
+.opt[aria-pressed="true"]{border-color:var(--ac);border-style:solid;background:var(--ac-s)}
+.opt[aria-pressed="true"] .lettre{background:var(--ac);border-color:var(--ac);color:var(--bg)}
+.rq{display:block;margin-top:10px;max-width:80ch}
+.rq span{display:block;font-size:13px;color:var(--ink2);margin-bottom:4px}
+.rq textarea{width:100%;box-sizing:border-box;font:inherit;font-size:15px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ln);border-radius:8px;padding:8px 10px;resize:vertical}
+.rq textarea:focus{outline:none;border-color:var(--ac)}
+details.fab{margin-top:22px;border-top:2px solid var(--ink);padding-top:12px}
+details.fab > summary{cursor:pointer;font-size:20px;font-weight:700;letter-spacing:-.02em}
+details.fab > summary span{display:block;font-size:15px;font-weight:400;color:var(--ink2);letter-spacing:0;margin-top:2px}
+.suite{margin:10px 0 0;padding-left:22px;max-width:78ch}
+.suite li{margin-bottom:6px}
+.resume{background:var(--surface);border-radius:10px;padding:14px;margin-top:12px}
+.resume pre{white-space:pre-wrap;font-size:14px;margin:0 0 10px;font-family:inherit;overflow-wrap:anywhere}
+.bouton{font:inherit;font-size:15px;font-weight:600;border:0;border-radius:8px;padding:9px 14px;background:var(--ac);color:var(--bg);cursor:pointer}
+.bouton:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.note-bas{font-size:14px;color:var(--ink2)}
+.tab-wrap{overflow-x:auto;margin-top:10px}
+table.corr{border-collapse:collapse;font-size:14px;min-width:640px;width:100%}
+table.corr th,table.corr td{text-align:left;vertical-align:top;border-bottom:1px solid var(--ln);padding:6px 8px}
+table.corr th{font-weight:600;color:var(--ink2)}
+
+/* volet d'une partie */
+.voile{position:fixed;inset:0;background:rgba(10,20,16,.42);z-index:20}
+.volet{position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);background:var(--bg);color:var(--ink);z-index:21;display:flex;flex-direction:column;border-left:1px solid var(--ln);box-shadow:-12px 0 32px rgba(0,0,0,.18)}
+.volet__tete{padding:calc(env(safe-area-inset-top,0px) + 16px) max(18px,env(safe-area-inset-right,0px)) 12px 18px;border-bottom:1px solid var(--ln);border-top:6px solid var(--g)}
+.volet__haut{display:flex;gap:12px;align-items:flex-start;justify-content:space-between}
+.volet__haut h3{font-size:22px}
+.fermer{font:inherit;font-size:15px;font-weight:600;border:1.5px solid var(--ln);background:var(--bg);color:var(--ink);border-radius:8px;padding:6px 12px;cursor:pointer;flex:none}
+.fermer:focus-visible{outline:3px solid var(--ac);outline-offset:2px}
+.volet__sous{font-size:14px;color:var(--ink2);margin-top:6px}
+.volet__corps{overflow-y:auto;padding:12px max(18px,env(safe-area-inset-right,0px)) calc(env(safe-area-inset-bottom,0px) + 24px) 18px;flex:1}
+.ecr{border-bottom:1px solid var(--ln)}
+.ecr > summary{cursor:pointer;padding:10px 0;list-style:none;display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:10px;align-items:baseline}
+.ecr > summary::-webkit-details-marker{display:none}
+.ecr > summary::before{content:"▸";color:var(--ink2)}
+.ecr[open] > summary::before{content:"▾"}
+.ecr__code{font-weight:700;color:var(--g);font-variant-numeric:tabular-nums;margin-right:6px}
+.ecr__nb{font-size:13px;color:var(--ink2);white-space:nowrap}
+.ecr__corps{padding:0 0 12px 22px;font-size:14.5px}
+.ecr__corps h5{font-size:13.5px;margin:10px 0 4px;color:var(--ink2);font-weight:600}
+.ecr__corps ul{margin:0;padding-left:18px}
+.ecr__corps li{margin-bottom:3px;overflow-wrap:anywhere}
+.lib{font-weight:600}
+.ailleurs{color:var(--ac);font-weight:600}
+.pages{color:var(--ink2);font-size:13.5px}
+.charge{color:var(--ink2);font-size:15px;padding:10px 0}
+@media (max-width:900px){ .tete,.exemple{grid-template-columns:minmax(0,1fr);gap:18px} .espace{grid-template-columns:minmax(0,1fr);gap:10px} }
+@media (max-width:520px){ .fiches{grid-template-columns:repeat(2,minmax(0,1fr))} .fiche__n{font-size:14px} }
+</style>
+
+<div class="page">
+  <header class="tete">
+    <div>
+      <div class="tete__sur">Avant le code · proposition à valider</div>
+      <h1>Un fichier par partie du logiciel</h1>
+      <p class="tete__intro">Chaque partie aura son fichier : toutes ses règles, puis tous ses écrans, et pour chaque écran ses boutons, avec ce qu’ils affichent sur place ou l’écran où ils mènent. Rien n’est encore déplacé. Touchez une partie pour voir ses écrans et leurs boutons.</p>
+    </div>
+    <div>
+      <div class="chiffres">
+        <div><b>106</b><span>parties, dans 6 espaces</span></div>
+        <div><b>13</b><span>fichiers communs à toutes</span></div>
+        <div><b>4 165</b><span>lignes de règles rangées, aucune perdue</span></div>
+        <div><b>12 298</b><span>boutons décrits, écran par écran</span></div>
+      </div>
+      <div class="etat-base"><span class="statut" id="statut" data-s="attente">Lecture des réponses…</span></div>
+    </div>
+  </header>
+
+  <section class="carte" aria-labelledby="t-carte">
+    <h2 id="t-carte">Les parties, espace par espace</h2>
+    <p class="chapo">Dans l’ordre des menus. Sous chaque nom : le nombre d’écrans et de boutons de la partie.</p>
+    <div id="carte"></div>
+  </section>
+
+  <section aria-labelledby="t-communs">
+    <h2 id="t-communs">Les 13 fichiers communs</h2>
+    <p class="chapo">Seules les règles qui valent pour toutes les parties : chaque lot les applique en plus du fichier de sa partie.</p>
+    <ul class="communs" id="communs"></ul>
+  </section>
+
+  <section aria-labelledby="t-ex">
+    <h2 id="t-ex">Un écran dans le fichier de sa partie</h2>
+    <p class="chapo">Exemple : l’onglet « Pièces » d’un dossier, dans le fichier de « Suivi des pièces ». Chaque écran de chaque partie s’écrit de cette façon.</p>
+    <div class="exemple">
+      <div>
+        <ol class="suite">
+          <li><b>Pages</b> : chaque état de l’écran, avec ses images.</li>
+          <li><b>Sur place</b> : ce qui ne change que l’affichage (filtre, onglet, fenêtre, menu « ⋯ »).</li>
+          <li><b>Dans la partie</b> : les boutons qui mènent à un autre écran de la même partie.</li>
+          <li><b>Vers une autre partie</b> : l’écran visé et le fichier où il se trouve.</li>
+          <li><b>Pas encore relié</b> : bouton désactivé dans le dessin ou écran à dessiner.</li>
+        </ol>
+        <p class="note-bas">Le menu et l’en-tête (recherche, cloche, menu du compte) s’écrivent une seule fois par espace, dans le fichier commun des écrans.</p>
+      </div>
+      <div class="fichier-ex">
+        <div class="fic">cabinet/suivi-des-pieces.md</div>
+        <h4>R16.3 · Pièces — onglet « Pièces » d’un dossier</h4>
+        <ul>
+          <li><b>Pages</b> : tenue par mon cabinet, tenue dans PILIQI, rôle d’assistante, sans signataire ; et 9 fenêtres et suites (choix de l’écriture ou de l’opération bancaire, avant et après ; pièce classée sans écriture ; pièce rejetée ; frais importés en charge ; liste après la validation du lot).</li>
+          <li><b>Sur place</b> : « À traiter », « Comptabilisées », « Rejetées », « Classées », « Toutes » filtrent la liste ; « Joindre à une écriture », « Joindre à une opération bancaire », « Classer sans écriture » ouvrent leur fenêtre sur la pièce ; « Annuler » la ferme.</li>
+          <li><b>Dans la partie</b> : « Rejeter » → pièce rejetée ; « Importer en charge » → frais importés en charge ; « Valider les 12 propositions prêtes » → liste après la validation.</li>
+          <li><b>Vers une autre partie</b> : « Valider l’écriture » → fiche d’une écriture <span class="fl">(Écritures et comptes)</span> ; « Rapprocher aussi l’opération bancaire » → Banque <span class="fl">(Banque)</span> ; « Poser une question » → nouvelle demande au client <span class="fl">(Échanges)</span> ; les onglets du dossier → l’écran de chaque onglet, dans le fichier de sa partie.</li>
+          <li><b>Pas encore relié</b> : aucun.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="t-q">
+    <h2 id="t-q">Les points où votre avis compte</h2>
+    <p class="chapo">Mis de côté à votre demande : rien ne se range, les règles restent dans leurs fichiers par thème, et aucune option de cette page ne s’applique tant que vous ne reprenez pas ce travail.</p>
+    <div class="qs"><article class="q" id="q-QP1"><header class="q__tete"><span class="q__id">QP1</span><h3>« Suivi des pièces » dans l’espace du cabinet</h3><span class="q__etat" data-etat="QP1"></span></header><div class="q__corps"><p>Deux écrans du cabinet parlent des pièces du client : la vue « Suivi des pièces » de « Ventes et achats » (celle que vous avez fait refaire au dessin d’origine, avec « Poser une question ») et l’onglet « Pièces » d’un dossier (joindre une pièce à une écriture, la classer, la rejeter).</p></div><div class="opts" role="group" aria-label="Options de QP1"><button type="button" class="opt" data-q="QP1" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Une seule partie « Suivi des pièces » réunit les deux écrans et leurs règles ; « Ventes et achats » garde les journaux et le mois par mois.</span></button><button type="button" class="opt" data-q="QP1" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">« Suivi des pièces » n’est que l’onglet « Pièces » ; la vue « Suivi des pièces » reste dans « Ventes et achats ».</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP1" data-rq="QP1" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP2"><header class="q__tete"><span class="q__id">QP2</span><h3>Une même fonction dans plusieurs espaces</h3><span class="q__etat" data-etat="QP2"></span></header><div class="q__corps"><p>Certaines fonctions se voient à plusieurs endroits : « Fournisseurs » dans le panneau d’un établissement et dans la société, « Télécharger les documents » dans les quatre espaces, « Données personnelles », « Abonnement », les notes de frais.</p></div><div class="opts" role="group" aria-label="Options de QP2"><button type="button" class="opt" data-q="QP2" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Un seul fichier, dans l’espace qui tient la donnée (les fournisseurs dans la société, par exemple) ; les autres menus renvoient à ce fichier.</span></button><button type="button" class="opt" data-q="QP2" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Un fichier par espace qui montre la fonction.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP2" data-rq="QP2" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP3"><header class="q__tete"><span class="q__id">QP3</span><h3>Les écrans de l’expert-comptable déclaré</h3><span class="q__etat" data-etat="QP3"></span></header><div class="q__corps"><p>L’expert-comptable déclaré voit 115 écrans : 39 sont à lui (Bonjour, Ventes et achats, Échanges, Pièces, Justificatifs, La société) ; les 76 autres sont des écrans de la société (charges, TVA, banque…) vus par son compte.</p></div><div class="opts" role="group" aria-label="Options de QP3"><button type="button" class="opt" data-q="QP3" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Ses 39 écrans propres vont dans sa partie ; les 76 autres vont dans la partie de leur fonction, à côté du même écran vu par le propriétaire.</span></button><button type="button" class="opt" data-q="QP3" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Ses 115 écrans vont tous dans sa partie.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP3" data-rq="QP3" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP4"><header class="q__tete"><span class="q__id">QP4</span><h3>« Cabinet comptable » vu par la société</h3><span class="q__etat" data-etat="QP4"></span></header><div class="q__corps"><p>Dans l’espace de la société, le menu « Cabinet comptable » (Messages, Documents, Déclarations, Paie, Juridique, Mission et honoraires…) a 145 écrans.</p></div><div class="opts" role="group" aria-label="Options de QP4"><button type="button" class="opt" data-q="QP4" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Une partie « Cabinet comptable (côté client) » de la société tient ces écrans ; les règles de la paie, du juridique et de la mission restent dans les parties du cabinet, et elle y renvoie.</span></button><button type="button" class="opt" data-q="QP4" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Ces écrans vont dans les parties du cabinet (la paie avec « Paie et DSN », et ainsi de suite).</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP4" data-rq="QP4" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP5"><header class="q__tete"><span class="q__id">QP5</span><h3>Les règles sans entrée de menu</h3><span class="q__etat" data-etat="QP5"></span></header><div class="q__corps"><p>Cinq ensembles de règles n’ont pas d’entrée de menu à eux : le calcul des ventes (prix, TVA, remises, commun à la caisse, aux devis et aux factures), les ventes hors de France, la restauration sur place, la transmission de la propriété, les formules de l’abonnement.</p></div><div class="opts" role="group" aria-label="Options de QP5"><button type="button" class="opt" data-q="QP5" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Chacun est une partie à lui, que les parties concernées citent.</span></button><button type="button" class="opt" data-q="QP5" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Chacun se fond dans la partie du menu qui l’ouvre : la restauration dans la caisse, la transmission dans les comptes, les formules dans l’abonnement, le calcul des ventes dans les factures.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP5" data-rq="QP5" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP6"><header class="q__tete"><span class="q__id">QP6</span><h3>L’écran « Dépôt-vente »</h3><span class="q__etat" data-etat="QP6"></span></header><div class="q__corps"><p>L’écran accepté n° 078 « Stock et occasions · Dépôt-vente » n’a aucune page dans la maquette en cours.</p></div><div class="opts" role="group" aria-label="Options de QP6"><button type="button" class="opt" data-q="QP6" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Il se range dans « Stock et occasions » de la société et se dessine avant le lot qui le code.</span></button><button type="button" class="opt" data-q="QP6" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Vous m’indiquez la page de la maquette qui le remplace.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP6" data-rq="QP6" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP7"><header class="q__tete"><span class="q__id">QP7</span><h3>Les renvois écrits sur les écrans</h3><span class="q__etat" data-etat="QP7"></span></header><div class="q__corps"><p>Les notes en haut des écrans de la maquette citent les fichiers de règles actuels (environ 41 000 renvois). Ces notes sont aussi sur les images : changer le texte des pages rendrait chaque image différente de sa page.</p></div><div class="opts" role="group" aria-label="Options de QP7"><button type="button" class="opt" data-q="QP7" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Les écrans et leurs images ne changent pas : un renvoi d’un écran se lit dans le fichier de la partie qui nomme cet écran. Le plan de construction, le cahier 4 et les données fixes, eux, renvoient aux nouveaux fichiers.</span></button><button type="button" class="opt" data-q="QP7" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Tous les renvois des pages se réécrivent vers les nouveaux fichiers, et toutes les images se refont.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP7" data-rq="QP7" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article></div>
+    <details class="fab">
+      <summary>Points de fabrication <span>Des choix de rangement sans effet sur le logiciel ; mis de côté, comme toute la page.</span></summary>
+      <div class="qs"><article class="q" id="q-QP8"><header class="q__tete"><span class="q__id">QP8</span><h3>Les fichiers communs</h3><span class="q__etat" data-etat="QP8"></span></header><div class="q__corps"><p>Treize fichiers valent pour toutes les parties : isolation (trois), sécurité, calculs, écrans, vitesse, demandes répétées, e-mails et journal d’audit, conservation, règles fiscales datées, outillage, organisation.</p></div><div class="opts" role="group" aria-label="Options de QP8"><button type="button" class="opt" data-q="QP8" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Ils restent communs, et ceux que cite le sommaire gardent leur nom actuel.</span></button><button type="button" class="opt" data-q="QP8" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Les parties par module du fichier « vitesse » vont dans la partie de leur module.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP8" data-rq="QP8" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP9"><header class="q__tete"><span class="q__id">QP9</span><h3>Une partie trop longue</h3><span class="q__etat" data-etat="QP9"></span></header><div class="q__corps"><p>Un fichier de règles reste sous 40 000 caractères. « Abonnement » et « Paramètres fiscaux » dépassent déjà avec leurs seules règles, et 11 parties dépassent avec leurs écrans et leurs boutons.</p></div><div class="opts" role="group" aria-label="Options de QP9"><button type="button" class="opt" data-q="QP9" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>La partie trop longue se partage en deux fichiers de règles, et ses écrans vont dans un second fichier « …-ecrans ».</span></button><button type="button" class="opt" data-q="QP9" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Un dossier par partie, avec un fichier de règles et un fichier d’écrans.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP9" data-rq="QP9" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP10"><header class="q__tete"><span class="q__id">QP10</span><h3>Les pages retirées</h3><span class="q__etat" data-etat="QP10"></span></header><div class="q__corps"><p>83 pages ont été retirées de leur galerie (API refusée, transferts entre établissements, essais).</p></div><div class="opts" role="group" aria-label="Options de QP10"><button type="button" class="opt" data-q="QP10" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Elles ne se rangent dans aucune partie.</span></button><button type="button" class="opt" data-q="QP10" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Elles se rangent, marquées « retirée ».</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP10" data-rq="QP10" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP11"><header class="q__tete"><span class="q__id">QP11</span><h3>Les versions d’un même écran</h3><span class="q__etat" data-etat="QP11"></span></header><div class="q__corps"><p>44 écrans ont été refaits en « v2 » et quelques pages n’existent qu’en copie.</p></div><div class="opts" role="group" aria-label="Options de QP11"><button type="button" class="opt" data-q="QP11" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Une version se range avec son écran d’origine ; une copie sans original se range comme un écran.</span></button><button type="button" class="opt" data-q="QP11" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Vous choisissez pour chacune la version gardée.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP11" data-rq="QP11" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP12"><header class="q__tete"><span class="q__id">QP12</span><h3>Les pages de refus</h3><span class="q__etat" data-etat="QP12"></span></header><div class="q__corps"><p>Certains écrans ont leur propre page de refus (par exemple « page introuvable » pour un compte hors de l’équipe).</p></div><div class="opts" role="group" aria-label="Options de QP12"><button type="button" class="opt" data-q="QP12" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>La page de refus propre à un écran reste avec son écran.</span></button><button type="button" class="opt" data-q="QP12" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Toutes les pages de refus vont dans le fichier commun des écrans.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP12" data-rq="QP12" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP13"><header class="q__tete"><span class="q__id">QP13</span><h3>Le début de chaque fichier</h3><span class="q__etat" data-etat="QP13"></span></header><div class="q__corps"><p>Les fichiers actuels commencent par des renvois (« X est dans Y »).</p></div><div class="opts" role="group" aria-label="Options de QP13"><button type="button" class="opt" data-q="QP13" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Ces renvois disparaissent ; chaque nouveau fichier commence par une ligne qui dit sa partie, ses lots et ses écrans.</span></button><button type="button" class="opt" data-q="QP13" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Ils se gardent en renvois.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP13" data-rq="QP13" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article><article class="q" id="q-QP14"><header class="q__tete"><span class="q__id">QP14</span><h3>Les lots qui touchent plusieurs parties</h3><span class="q__etat" data-etat="QP14"></span></header><div class="q__corps"><p>Certains lots du plan de construction servent plusieurs parties (la facture, les comptes, le lien avec un cabinet).</p></div><div class="opts" role="group" aria-label="Options de QP14"><button type="button" class="opt" data-q="QP14" data-l="a" aria-pressed="false"><span class="lettre">a</span><span class="otexte"><span class="badge">Recommandée</span>Chaque lot nomme le fichier de sa partie principale et les autres fichiers qu’il applique.</span></button><button type="button" class="opt" data-q="QP14" data-l="b" aria-pressed="false"><span class="lettre">b</span><span class="otexte">Un lot qui touche deux parties se coupe en deux.</span></button></div><label class="rq"><span>Remarque (facultative)</span><textarea id="rq-QP14" data-rq="QP14" rows="2" placeholder="Ce que vous voulez changer"></textarea></label></article></div>
+    </details>
+  </section>
+
+  <section aria-labelledby="t-suite">
+    <h2 id="t-suite">Ce qui se passe ensuite</h2>
+    <ol class="suite">
+      <li>Les règles se rangent dans ces fichiers en un seul passage contrôlé : chaque ligne une fois, aucune perdue, aucune réécrite.</li>
+      <li>Chaque fichier de partie se complète de ses écrans et de leurs boutons, comme l’exemple.</li>
+      <li>Le sommaire dit qu’au début de chaque lot on lit le fichier de sa partie, et chaque lot du plan nomme ce fichier.</li>
+      <li>Une décision nouvelle s’écrit dans le fichier de sa partie, à la place de celle qu’elle change.</li>
+    </ol>
+    <details class="fab">
+      <summary>Où va chaque fichier de règles actuel <span>Pour chacun des 55 fichiers d’aujourd’hui, les fichiers qui reçoivent ses lignes.</span></summary>
+      <div class="tab-wrap"><table class="corr"><thead><tr><th>Fichier actuel</th><th>Ses lignes vont dans</th></tr></thead><tbody id="corr"></tbody></table></div>
+    </details>
+  </section>
+
+  <section aria-labelledby="t-resume">
+    <h2 id="t-resume">Résumé de vos réponses</h2>
+    <div class="resume">
+      <pre id="resume-texte">Aucune réponse : rien ne s’applique, le travail est mis de côté.</pre>
+      <button type="button" class="bouton" id="copier">Copier le résumé</button> <span id="copie-etat" class="note-bas"></span>
+    </div>
+  </section>
+</div>
+
+<div class="voile" id="voile" hidden></div>
+<aside class="volet" id="volet" role="dialog" aria-modal="true" aria-labelledby="volet-titre" hidden>
+  <div class="volet__tete">
+    <div class="volet__haut"><h3 id="volet-titre"></h3><button type="button" class="fermer" id="fermer">Fermer</button></div>
+    <div class="volet__sous"><span class="fic" id="volet-fic"></span> · <span id="volet-nb"></span></div>
+    <label class="rq"><span>Remarque sur cette partie (facultative)</span><textarea id="volet-rq" rows="2" placeholder="Ce que vous voulez changer dans cette partie"></textarea></label>
+  </div>
+  <div class="volet__corps" id="volet-corps"></div>
+</aside>
+
+<script type="application/json" id="meta">{"espaces":[["acces","Inscription et connexion"],["etablissement","Panneau d’un établissement"],["societe","Espace de la société"],["cabinet","Espace du cabinet"],["editeur","Espace de l’éditeur"],["site-public","Site public"]],"parties":[{"id":"acces/inscription","e":"acces","n":"Inscription","ne":6,"np":34,"nb":45,"na":30},{"id":"acces/connexion","e":"acces","n":"Connexion, accès perdu, alertes","ne":8,"np":55,"nb":72,"na":44},{"id":"acces/profil","e":"acces","n":"Profil","ne":5,"np":61,"nb":116,"na":36},{"id":"etablissement/tableau-de-bord","e":"etablissement","n":"Tableau de bord","ne":26,"np":41,"nb":542,"na":346},{"id":"etablissement/la-societe","e":"etablissement","n":"La société","ne":7,"np":10,"nb":7,"na":0},{"id":"etablissement/caisse","e":"etablissement","n":"Caisse, Ma caisse, Réglages de la caisse","ne":22,"np":77,"nb":250,"na":45},{"id":"etablissement/restauration","e":"etablissement","n":"Restauration (sur place)","ne":0,"np":0,"nb":0,"na":0},{"id":"etablissement/clients","e":"etablissement","n":"Clients","ne":17,"np":56,"nb":494,"na":32},{"id":"etablissement/devis","e":"etablissement","n":"Devis et son lien public","ne":16,"np":66,"nb":174,"na":21},{"id":"etablissement/factures","e":"etablissement","n":"Factures, bon de livraison","ne":46,"np":172,"nb":493,"na":57},{"id":"etablissement/avoirs","e":"etablissement","n":"Avoirs","ne":13,"np":28,"nb":121,"na":15},{"id":"etablissement/paiements","e":"etablissement","n":"Paiements","ne":10,"np":28,"nb":134,"na":6},{"id":"etablissement/caisses-et-clotures","e":"etablissement","n":"Les caisses, Clôtures de caisse","ne":17,"np":44,"nb":179,"na":8},{"id":"etablissement/e-reporting","e":"etablissement","n":"E-reporting","ne":6,"np":11,"nb":36,"na":0},{"id":"etablissement/caisse-securisee","e":"etablissement","n":"Caisse sécurisée","ne":9,"np":24,"nb":45,"na":3},{"id":"etablissement/telecharger-les-documents","e":"etablissement","n":"Télécharger les documents","ne":18,"np":30,"nb":228,"na":7},{"id":"etablissement/chantiers","e":"etablissement","n":"Chantiers, Retenues, Attestations d’assurance","ne":5,"np":36,"nb":31,"na":4},{"id":"etablissement/hebergement","e":"etablissement","n":"Taxe de séjour, Séjours en cours","ne":3,"np":37,"nb":38,"na":1},{"id":"etablissement/location","e":"etablissement","n":"Contrats de location","ne":4,"np":23,"nb":38,"na":0},{"id":"etablissement/produits","e":"etablissement","n":"Produits","ne":33,"np":108,"nb":480,"na":5},{"id":"etablissement/services","e":"etablissement","n":"Services","ne":10,"np":15,"nb":144,"na":3},{"id":"etablissement/factures-d-achat","e":"etablissement","n":"Factures d’achat","ne":44,"np":134,"nb":495,"na":50},{"id":"etablissement/commandes-aux-fournisseurs","e":"etablissement","n":"Commandes aux fournisseurs","ne":5,"np":16,"nb":46,"na":16},{"id":"etablissement/avoirs-fournisseur","e":"etablissement","n":"Avoirs fournisseur","ne":7,"np":16,"nb":78,"na":5},{"id":"etablissement/inventaire-d-ouverture","e":"etablissement","n":"Inventaire d’ouverture","ne":11,"np":25,"nb":69,"na":13},{"id":"etablissement/livre-de-police","e":"etablissement","n":"Livre de police, occasion, TVA sur la marge","ne":15,"np":41,"nb":320,"na":9},{"id":"etablissement/equipe","e":"etablissement","n":"Équipe de l’établissement","ne":4,"np":19,"nb":84,"na":2},{"id":"etablissement/postes-reconnus","e":"etablissement","n":"Postes reconnus","ne":4,"np":23,"nb":21,"na":1},{"id":"etablissement/reglages-factures-et-devis","e":"etablissement","n":"Factures et devis (réglages)","ne":6,"np":10,"nb":15,"na":2},{"id":"etablissement/prix-de-vente","e":"etablissement","n":"Prix de vente","ne":3,"np":5,"nb":12,"na":1},{"id":"etablissement/relances","e":"etablissement","n":"Relances","ne":6,"np":16,"nb":45,"na":17},{"id":"etablissement/paiement-en-ligne","e":"etablissement","n":"Paiement en ligne","ne":6,"np":18,"nb":7,"na":5},{"id":"etablissement/calcul-des-ventes","e":"etablissement","n":"Calcul des ventes (sans entrée de menu)","ne":0,"np":0,"nb":0,"na":0},{"id":"etablissement/ventes-hors-de-france","e":"etablissement","n":"Ventes hors de France (sans entrée de menu)","ne":0,"np":0,"nb":0,"na":0},{"id":"societe/tableau-de-bord","e":"societe","n":"Tableau de bord, Ventes, Recettes, Achats et dépenses","ne":57,"np":116,"nb":574,"na":313},{"id":"societe/mon-cabinet","e":"societe","n":"Cabinet comptable (côté client)","ne":42,"np":145,"nb":400,"na":43},{"id":"societe/comptes","e":"societe","n":"Comptes","ne":12,"np":30,"nb":53,"na":5},{"id":"societe/transmission-de-la-propriete","e":"societe","n":"Transmission de la propriété","ne":1,"np":3,"nb":2,"na":2},{"id":"societe/verification","e":"societe","n":"Vérification","ne":7,"np":28,"nb":30,"na":17},{"id":"societe/identite","e":"societe","n":"Identité","ne":6,"np":15,"nb":21,"na":0},{"id":"societe/etablissements","e":"societe","n":"Établissements, Coordonnées","ne":27,"np":57,"nb":311,"na":4},{"id":"societe/parametres-fiscaux","e":"societe","n":"Paramètres fiscaux, territoires","ne":22,"np":87,"nb":145,"na":5},{"id":"societe/fournisseurs","e":"societe","n":"Fournisseurs","ne":20,"np":61,"nb":524,"na":8},{"id":"societe/stock-et-occasions","e":"societe","n":"Stock et occasions","ne":19,"np":40,"nb":261,"na":29},{"id":"societe/charges","e":"societe","n":"Charges, notes de frais, véhicules","ne":38,"np":126,"nb":935,"na":57},{"id":"societe/tva","e":"societe","n":"TVA","ne":18,"np":39,"nb":63,"na":33},{"id":"societe/declaration-ca3","e":"societe","n":"Déclaration de TVA (CA3)","ne":7,"np":19,"nb":32,"na":15},{"id":"societe/credit-de-tva-et-prorata","e":"societe","n":"Crédit de TVA et prorata","ne":4,"np":20,"nb":25,"na":7},{"id":"societe/guichet-unique-oss","e":"societe","n":"Guichet unique OSS","ne":3,"np":10,"nb":19,"na":6},{"id":"societe/facture-electronique","e":"societe","n":"Facture électronique","ne":7,"np":39,"nb":49,"na":2},{"id":"societe/journal-d-audit","e":"societe","n":"Journal d’audit","ne":10,"np":21,"nb":35,"na":5},{"id":"societe/banque","e":"societe","n":"Banque, Lettrage","ne":14,"np":45,"nb":100,"na":29},{"id":"societe/tresorerie","e":"societe","n":"Trésorerie","ne":3,"np":6,"nb":9,"na":2},{"id":"societe/impots-et-taxes","e":"societe","n":"Impôts et taxes","ne":5,"np":13,"nb":14,"na":2},{"id":"societe/remunerations","e":"societe","n":"Rémunérations","ne":9,"np":21,"nb":31,"na":3},{"id":"societe/associes-et-dividendes","e":"societe","n":"Associés et dividendes","ne":4,"np":19,"nb":23,"na":3},{"id":"societe/tenue-de-l-exercice","e":"societe","n":"Tenue de l’exercice","ne":5,"np":24,"nb":46,"na":4},{"id":"societe/livres-du-micro-entrepreneur","e":"societe","n":"Livre des recettes, Registre des achats","ne":2,"np":7,"nb":6,"na":1},{"id":"societe/ecritures-et-livres","e":"societe","n":"Écritures, Grand livre, Balance","ne":9,"np":51,"nb":121,"na":29},{"id":"societe/immobilisations","e":"societe","n":"Immobilisations","ne":2,"np":11,"nb":21,"na":2},{"id":"societe/controles","e":"societe","n":"Contrôles","ne":1,"np":2,"nb":2,"na":1},{"id":"societe/cloture-de-l-exercice","e":"societe","n":"Clôture de l’exercice","ne":5,"np":26,"nb":29,"na":7},{"id":"societe/fichier-des-ecritures","e":"societe","n":"Fichier des écritures","ne":2,"np":11,"nb":10,"na":1},{"id":"societe/donnees-personnelles","e":"societe","n":"Données personnelles, Après votre départ","ne":18,"np":63,"nb":135,"na":7},{"id":"societe/integrations","e":"societe","n":"Intégrations","ne":4,"np":17,"nb":22,"na":1},{"id":"societe/abonnement","e":"societe","n":"Abonnement","ne":23,"np":76,"nb":130,"na":18},{"id":"societe/formules-et-fonctions","e":"societe","n":"Formules et fonctions","ne":5,"np":10,"nb":26,"na":20},{"id":"societe/assistance","e":"societe","n":"Assistance de PILIQI, Aide et contact","ne":4,"np":14,"nb":21,"na":10},{"id":"societe/expert-comptable-declare","e":"societe","n":"Vue de l’expert-comptable déclaré","ne":14,"np":39,"nb":112,"na":32},{"id":"cabinet/accueil","e":"cabinet","n":"Accueil","ne":18,"np":42,"nb":323,"na":162},{"id":"cabinet/dossiers","e":"cabinet","n":"Dossiers, Portefeuille, Nouveau dossier, onglet Fiche","ne":16,"np":53,"nb":227,"na":69},{"id":"cabinet/juridique","e":"cabinet","n":"Juridique (menu et onglet)","ne":5,"np":18,"nb":73,"na":45},{"id":"cabinet/echeancier","e":"cabinet","n":"Échéancier","ne":3,"np":7,"nb":21,"na":1},{"id":"cabinet/echanges","e":"cabinet","n":"Échanges (Messagerie et onglet)","ne":6,"np":32,"nb":154,"na":83},{"id":"cabinet/synthese","e":"cabinet","n":"Synthèse","ne":4,"np":17,"nb":65,"na":54},{"id":"cabinet/suivi-des-pieces","e":"cabinet","n":"Suivi des pièces (vue « Suivi des pièces » et onglet « Pièces »)","ne":2,"np":24,"nb":129,"na":36},{"id":"cabinet/ventes-et-achats","e":"cabinet","n":"Ventes et achats (journaux, mois par mois), Stock et occasions","ne":9,"np":34,"nb":204,"na":92},{"id":"cabinet/charges-et-tva","e":"cabinet","n":"Charges et TVA (onglets)","ne":6,"np":50,"nb":209,"na":103},{"id":"cabinet/banque","e":"cabinet","n":"Banque","ne":6,"np":25,"nb":154,"na":73},{"id":"cabinet/ecritures-et-comptes","e":"cabinet","n":"Écritures, Comptes, Lettrage","ne":14,"np":60,"nb":423,"na":174},{"id":"cabinet/controles-et-revision","e":"cabinet","n":"Contrôles, feuille maîtresse","ne":7,"np":40,"nb":151,"na":85},{"id":"cabinet/cloture","e":"cabinet","n":"Clôture, FEC, livrables","ne":5,"np":18,"nb":160,"na":56},{"id":"cabinet/paie-et-dsn","e":"cabinet","n":"Paie et DSN","ne":8,"np":25,"nb":141,"na":85},{"id":"cabinet/conseil-et-is","e":"cabinet","n":"Conseil et IS, 2035, foyer fiscal","ne":5,"np":26,"nb":92,"na":52},{"id":"cabinet/mission","e":"cabinet","n":"Mission","ne":5,"np":17,"nb":107,"na":73},{"id":"cabinet/equipe","e":"cabinet","n":"Équipe (Membres et équipes)","ne":6,"np":24,"nb":56,"na":4},{"id":"cabinet/identite-du-cabinet","e":"cabinet","n":"Identité du cabinet","ne":3,"np":5,"nb":8,"na":4},{"id":"cabinet/verification-du-cabinet","e":"cabinet","n":"Vérification du cabinet","ne":1,"np":24,"nb":14,"na":0},{"id":"cabinet/honoraires-et-temps","e":"cabinet","n":"Honoraires (à facturer, Mon temps)","ne":3,"np":12,"nb":16,"na":1},{"id":"cabinet/journaux-d-audit","e":"cabinet","n":"Journal d’audit, Journal des dossiers","ne":5,"np":8,"nb":28,"na":3},{"id":"cabinet/methodes-du-cabinet","e":"cabinet","n":"Méthodes du cabinet","ne":1,"np":42,"nb":32,"na":4},{"id":"editeur/tableau-de-bord","e":"editeur","n":"Tableau de bord","ne":3,"np":5,"nb":7,"na":7},{"id":"editeur/societes","e":"editeur","n":"Sociétés, suspension, révocation","ne":10,"np":76,"nb":49,"na":19},{"id":"editeur/a-traiter","e":"editeur","n":"À traiter","ne":3,"np":12,"nb":16,"na":4},{"id":"editeur/recuperations","e":"editeur","n":"Récupérations, transfert forcé","ne":10,"np":35,"nb":66,"na":23},{"id":"editeur/ouvertures","e":"editeur","n":"Ouvertures (accès aux données)","ne":4,"np":20,"nb":25,"na":4},{"id":"editeur/abonnements","e":"editeur","n":"Abonnements","ne":1,"np":4,"nb":7,"na":2},{"id":"editeur/attestations","e":"editeur","n":"Attestations","ne":1,"np":4,"nb":6,"na":1},{"id":"editeur/violations-et-demandes","e":"editeur","n":"Violations et demandes","ne":1,"np":6,"nb":11,"na":1},{"id":"editeur/journal-de-l-editeur","e":"editeur","n":"Journal de l’éditeur","ne":1,"np":5,"nb":1,"na":1},{"id":"editeur/operateurs","e":"editeur","n":"Opérateurs","ne":2,"np":12,"nb":15,"na":4},{"id":"editeur/journaux-et-statistiques","e":"editeur","n":"Journaux du système, Statistiques","ne":2,"np":4,"nb":3,"na":2},{"id":"editeur/maintenances","e":"editeur","n":"Maintenances","ne":2,"np":13,"nb":69,"na":45},{"id":"site-public/presentation","e":"site-public","n":"Présentation et tarifs","ne":0,"np":0,"nb":0,"na":0},{"id":"site-public/pages-legales","e":"site-public","n":"Pages légales, sous-traitants, traceurs","ne":3,"np":6,"nb":40,"na":14},{"id":"site-public/demonstration","e":"site-public","n":"Démonstration publique","ne":0,"np":0,"nb":0,"na":0}],"communs":[["isolation-et-lectures","Isolation : lectures permises hors portée, unicités voulues dans tout le logiciel, liens secrets"],["isolation-cabinets","Isolation : lectures des cabinets et entre cabinets et sociétés"],["isolation-espace-de-la-societe","Isolation : lectures de l’espace de la société"],["developpement","Repartir de zéro, semis, vérification de l’isolation, types, sécurité, API refusée"],["demandes-repetees","Jeton unique de chaque geste de la liste, journal de ces gestes"],["calculs","Centimes entiers, calcul unique ligne par ligne, montants enregistrés jamais recalculés"],["ecrans","Écrans, gestes, pages de refus et d’erreur, menu du compte, cloche, palette, impression, langue, accessibilité ; menus de référence"],["versions-des-regles-fiscales","Règles fiscales datées et « Veille et mises à jour » (même écran dans la société, le cabinet et chez l’expert-comptable déclaré)"],["vitesse-et-tables-de-totaux","Lectures de chaque écran, tables de totaux, contrôle de chaque nuit, index"],["emails-audit-fichiers","Mécanique des e-mails, du journal d’audit et des fichiers reçus"],["conservation-et-effacements","Conservation de dix ans, liste fermée des effacements"],["outillage","Paquets, versions, PostgreSQL, heures et fuseaux, tests, déploiement, Laravel Boost"],["organisation-du-travail","Agents, CI, commits, questions, notes, maquette et cahier, lois à relire (méthode)"]],"correspondance":[["abonnements-formules.md",[["societe/formules-et-fonctions","Formules et fonctions",18],["societe/abonnement","Abonnement",15],["etablissement/devis","Devis et son lien public",1],["site-public/pages-legales","Pages légales, sous-traitants, traceurs",1]]],["abonnements.md",[["societe/abonnement","Abonnement",68],["editeur/abonnements","Abonnements",1],["site-public/presentation","Présentation et tarifs",1],["societe/formules-et-fonctions","Formules et fonctions",1]]],["achats-et-stock.md",[["etablissement/factures-d-achat","Factures d’achat",37],["societe/stock-et-occasions","Stock et occasions",25],["etablissement/produits","Produits",19],["etablissement/avoirs-fournisseur","Avoirs fournisseur",6],["etablissement/inventaire-d-ouverture","Inventaire d’ouverture",5],["etablissement/livre-de-police","Livre de police, occasion, TVA sur la marge",2],["vitesse-et-tables-de-totaux","Fichier commun « vitesse-et-tables-de-totaux »",1],["etablissement/commandes-aux-fournisseurs","Commandes aux fournisseurs",1]]],["activites-et-limites.md",[["societe/etablissements","Établissements, Coordonnées",45]]],["administration-de-l-editeur.md",[["editeur/operateurs","Opérateurs",17],["editeur/societes","Sociétés, suspension, révocation",10],["editeur/recuperations","Récupérations, transfert forcé",9],["editeur/ouvertures","Ouvertures (accès aux données)",7],["editeur/journal-de-l-editeur","Journal de l’éditeur",6],["editeur/a-traiter","À traiter",6],["editeur/maintenances","Maintenances",6],["editeur/journaux-et-statistiques","Journaux du système, Statistiques",5],["editeur/tableau-de-bord","Tableau de bord",3],["editeur/violations-et-demandes","Violations et demandes",3],["societe/formules-et-fonctions","Formules et fonctions",1],["societe/assistance","Assistance de PILIQI, Aide et contact",1],["cabinet/synthese","Synthèse",1],["editeur/attestations","Attestations",1],["site-public/demonstration","Démonstration publique",1],["editeur/abonnements","Abonnements",1]]],["api-et-webhooks.md",[["developpement","Fichier commun « developpement »",1]]],["cabinet-hors-des-etablissements.md",[["cabinet/suivi-des-pieces","Suivi des pièces (vue « Suivi des pièces » et onglet « Pièces »)",13],["cabinet/ventes-et-achats","Ventes et achats (journaux, mois par mois), Stock et occasions",7],["societe/mon-cabinet","Cabinet comptable (côté client)",2],["cabinet/echanges","Échanges (Messagerie et onglet)",2],["cabinet/dossiers","Dossiers, Portefeuille, Nouveau dossier, onglet Fiche",2],["societe/expert-comptable-declare","Vue de l’expert-comptable déclaré",1],["cabinet/ecritures-et-comptes","Écritures, Comptes, Lettrage",1],["cabinet/paie-et-dsn","Paie et DSN",1],["societe/tenue-de-l-exercice","Tenue de l’exercice",1]]],["cabinets.md",[["societe/expert-comptable-declare","Vue de l’expert-comptable déclaré",25],["cabinet/dossiers","Dossiers, Portefeuille, Nouveau dossier, onglet Fiche",21],["societe/mon-cabinet","Cabinet comptable (côté client)",14],["cabinet/verification-du-cabinet","Vérification du cabinet",12],["cabinet/identite-du-cabinet","Identité du cabinet",6],["cabinet/equipe","Équipe (Membres et équipes)",2],["ecrans","Fichier commun « ecrans »",2],["cabinet/ventes-et-achats","Ventes et achats (journaux, mois par mois), Stock et occasions",1],["societe/abonnement","Abonnement",1]]],["caisse-et-clotures.md",[["etablissement/caisses-et-clotures","Les caisses, Clôtures de caisse",58],["etablissement/caisse-securisee","Caisse sécurisée",26],["etablissement/caisse","Caisse, Ma caisse, Réglages de la caisse",15],["etablissement/restauration","Restauration (sur place)",4],["conservation-et-effacements","Fichier commun « conservation-et-effacements »",1],["etablissement/paiements","Paiements",1]]],["catalogue.md",[["etablissement/clients","Clients",31],["etablissement/produits","Produits",23],["societe/fournisseurs","Fournisseurs",23],["etablissement/services","Services",7],["etablissement/relances","Relances",3],["etablissement/hebergement","Taxe de séjour, Séjours en cours",1],["ecrans","Fichier commun « ecrans »",1]]],["charges-et-tva.md",[["societe/charges","Charges, notes de frais, véhicules",82],["societe/credit-de-tva-et-prorata","Crédit de TVA et prorata",1],["societe/tva","TVA",1]]],["comptabilite-cloture-banque-et-tresorerie.md",[["societe/cloture-de-l-exercice","Clôture de l’exercice",16],["societe/banque","Banque, Lettrage",13],["societe/ecritures-et-livres","Écritures, Grand livre, Balance",7],["societe/tenue-de-l-exercice","Tenue de l’exercice",5],["societe/tresorerie","Trésorerie",4],["societe/impots-et-taxes","Impôts et taxes",3],["societe/immobilisations","Immobilisations",1],["societe/controles","Contrôles",1]]],["comptabilite.md",[["societe/ecritures-et-livres","Écritures, Grand livre, Balance",47],["societe/tenue-de-l-exercice","Tenue de l’exercice",12],["societe/fichier-des-ecritures","Fichier des écritures",7],["societe/banque","Banque, Lettrage",1],["societe/cloture-de-l-exercice","Clôture de l’exercice",1]]],["comptes-et-equipe.md",[["societe/comptes","Comptes",56],["acces/inscription","Inscription",13],["etablissement/equipe","Équipe de l’établissement",11],["societe/transmission-de-la-propriete","Transmission de la propriété",7],["societe/remunerations","Rémunérations",2],["societe/expert-comptable-declare","Vue de l’expert-comptable déclaré",1],["etablissement/factures","Factures, bon de livraison",1],["etablissement/caisse","Caisse, Ma caisse, Réglages de la caisse",1],["emails-audit-fichiers","Fichier commun « emails-audit-fichiers »",1]]],["connexion-et-securite.md",[["acces/connexion","Connexion, accès perdu, alertes",56],["acces/profil","Profil",8],["etablissement/postes-reconnus","Postes reconnus",4]]],["conservation-et-effacements.md",[["conservation-et-effacements","Fichier commun « conservation-et-effacements »",39]]],["declaration-de-tva.md",[["societe/declaration-ca3","Déclaration de TVA (CA3)",49],["societe/tva","TVA",14]]],["demandes-repetees.md",[["demandes-repetees","Fichier commun « demandes-repetees »",24]]],["demonstration.md",[["site-public/demonstration","Démonstration publique",24],["organisation-du-travail","Fichier commun « organisation-du-travail »",2]]],["developpement.md",[["developpement","Fichier commun « developpement »",22],["versions-des-regles-fiscales","Fichier commun « versions-des-regles-fiscales »",6],["isolation-et-lectures","Fichier commun « isolation-et-lectures »",2],["vitesse-et-tables-de-totaux","Fichier commun « vitesse-et-tables-de-totaux »",2],["editeur/violations-et-demandes","Violations et demandes",2]]],["devis.md",[["etablissement/devis","Devis et son lien public",58]]],["documents-de-vente.md",[["etablissement/factures","Factures, bon de livraison",86],["etablissement/reglages-factures-et-devis","Factures et devis (réglages)",41],["etablissement/devis","Devis et son lien public",1],["etablissement/chantiers","Chantiers, Retenues, Attestations d’assurance",1]]],["donnees-personnelles.md",[["societe/donnees-personnelles","Données personnelles, Après votre départ",40],["site-public/pages-legales","Pages légales, sous-traitants, traceurs",4],["editeur/violations-et-demandes","Violations et demandes",2]]],["echanges-cabinet-client.md",[["cabinet/echanges","Échanges (Messagerie et onglet)",15]]],["ecrans.md",[["ecrans","Fichier commun « ecrans »",89],["versions-des-regles-fiscales","Fichier commun « versions-des-regles-fiscales »",2]]],["emails-audit-fichiers.md",[["emails-audit-fichiers","Fichier commun « emails-audit-fichiers »",43],["etablissement/telecharger-les-documents","Télécharger les documents",21],["conservation-et-effacements","Fichier commun « conservation-et-effacements »",16],["societe/journal-d-audit","Journal d’audit",15],["etablissement/relances","Relances",2],["etablissement/produits","Produits",2],["outillage","Fichier commun « outillage »",2],["etablissement/devis","Devis et son lien public",1],["cabinet/suivi-des-pieces","Suivi des pièces (vue « Suivi des pièces » et onglet « Pièces »)",1],["cabinet/journaux-d-audit","Journal d’audit, Journal des dossiers",1],["societe/tva","TVA",1]]],["equipe-du-cabinet.md",[["cabinet/equipe","Équipe (Membres et équipes)",39],["cabinet/dossiers","Dossiers, Portefeuille, Nouveau dossier, onglet Fiche",17],["cabinet/mission","Mission",5],["cabinet/methodes-du-cabinet","Méthodes du cabinet",2]]],["facture-electronique.md",[["societe/facture-electronique","Facture électronique",69],["etablissement/e-reporting","E-reporting",25],["etablissement/factures-d-achat","Factures d’achat",15],["cabinet/suivi-des-pieces","Suivi des pièces (vue « Suivi des pièces » et onglet « Pièces »)",1],["societe/charges","Charges, notes de frais, véhicules",1]]],["guichet-unique-oss.md",[["societe/guichet-unique-oss","Guichet unique OSS",80]]],["hebergement-chantiers-location.md",[["etablissement/hebergement","Taxe de séjour, Séjours en cours",42],["etablissement/chantiers","Chantiers, Retenues, Attestations d’assurance",36],["etablissement/location","Contrats de location",15]]],["inscription-et-verification.md",[["societe/verification","Vérification",36],["acces/inscription","Inscription",19],["societe/etablissements","Établissements, Coordonnées",3],["etablissement/la-societe","La société",1]]],["integrations-et-paiement-en-ligne.md",[["etablissement/paiement-en-ligne","Paiement en ligne",34],["societe/integrations","Intégrations",13],["societe/banque","Banque, Lettrage",3],["editeur/violations-et-demandes","Violations et demandes",1]]],["isolation-cabinets.md",[["isolation-cabinets","Fichier commun « isolation-cabinets »",67]]],["isolation-espace-de-la-societe.md",[["isolation-espace-de-la-societe","Fichier commun « isolation-espace-de-la-societe »",53]]],["isolation-et-lectures.md",[["isolation-et-lectures","Fichier commun « isolation-et-lectures »",76]]],["laravel-boost/laravel-boost.md",[["outillage","Fichier commun « outillage »",81]]],["livre-de-police-et-occasion.md",[["etablissement/livre-de-police","Livre de police, occasion, TVA sur la marge",75]]],["lois-a-relire.md",[["societe/parametres-fiscaux","Paramètres fiscaux, territoires",11],["organisation-du-travail","Fichier commun « organisation-du-travail »",7],["calculs","Fichier commun « calculs »",6],["cabinet/juridique","Juridique (menu et onglet)",6],["etablissement/paiement-en-ligne","Paiement en ligne",6],["etablissement/livre-de-police","Livre de police, occasion, TVA sur la marge",5],["societe/abonnement","Abonnement",5],["etablissement/factures-d-achat","Factures d’achat",4],["etablissement/factures","Factures, bon de livraison",4],["etablissement/paiements","Paiements",4],["etablissement/telecharger-les-documents","Télécharger les documents",4],["societe/charges","Charges, notes de frais, véhicules",4],["cabinet/methodes-du-cabinet","Méthodes du cabinet",4],["etablissement/devis","Devis et son lien public",3],["etablissement/tableau-de-bord","Tableau de bord",3],["etablissement/hebergement","Taxe de séjour, Séjours en cours",3],["etablissement/chantiers","Chantiers, Retenues, Attestations d’assurance",3],["societe/declaration-ca3","Déclaration de TVA (CA3)",3],["societe/ecritures-et-livres","Écritures, Grand livre, Balance",3],["outillage","Fichier commun « outillage »",2],["societe/journal-d-audit","Journal d’audit",2],["societe/fournisseurs","Fournisseurs",2],["etablissement/prix-de-vente","Prix de vente",2],["etablissement/caisse-securisee","Caisse sécurisée",2],["etablissement/caisse","Caisse, Ma caisse, Réglages de la caisse",2],["societe/fichier-des-ecritures","Fichier des écritures",2],["societe/facture-electronique","Facture électronique",2],["societe/guichet-unique-oss","Guichet unique OSS",2],["cabinet/verification-du-cabinet","Vérification du cabinet",2],["cabinet/equipe","Équipe (Membres et équipes)",2],["cabinet/ecritures-et-comptes","Écritures, Comptes, Lettrage",2],["cabinet/paie-et-dsn","Paie et DSN",2],["societe/donnees-personnelles","Données personnelles, Après votre départ",2],["editeur/tableau-de-bord","Tableau de bord",2],["site-public/pages-legales","Pages légales, sous-traitants, traceurs",2]]],["methodes-du-cabinet.md",[["cabinet/methodes-du-cabinet","Méthodes du cabinet",27],["cabinet/controles-et-revision","Contrôles, feuille maîtresse",18],["cabinet/mission","Mission",2]]],["missions-du-cabinet.md",[["cabinet/paie-et-dsn","Paie et DSN",13],["societe/associes-et-dividendes","Associés et dividendes",8],["cabinet/conseil-et-is","Conseil et IS, 2035, foyer fiscal",6],["cabinet/juridique","Juridique (menu et onglet)",5],["cabinet/mission","Mission",3],["societe/remunerations","Rémunérations",1]]],["nouveau-piliqi.md",[["organisation-du-travail","Fichier commun « organisation-du-travail »",25],["site-public/presentation","Présentation et tarifs",5],["site-public/demonstration","Démonstration publique",1]]],["organisation-du-travail.md",[["organisation-du-travail","Fichier commun « organisation-du-travail »",41]]],["outillage.md",[["outillage","Fichier commun « outillage »",55],["site-public/presentation","Présentation et tarifs",1],["societe/donnees-personnelles","Données personnelles, Après votre départ",1],["etablissement/reglages-factures-et-devis","Factures et devis (réglages)",1]]],["paiements-et-avoirs.md",[["etablissement/paiements","Paiements",32],["etablissement/avoirs","Avoirs",18],["etablissement/location","Contrats de location",10],["etablissement/paiement-en-ligne","Paiement en ligne",9],["etablissement/relances","Relances",4],["etablissement/chantiers","Chantiers, Retenues, Attestations d’assurance",4],["demandes-repetees","Fichier commun « demandes-repetees »",1]]],["prix-et-tva-des-achats.md",[["etablissement/factures-d-achat","Factures d’achat",12],["etablissement/avoirs-fournisseur","Avoirs fournisseur",2]]],["prix-et-tva.md",[["etablissement/calcul-des-ventes","Calcul des ventes (sans entrée de menu)",106],["etablissement/prix-de-vente","Prix de vente",15],["calculs","Fichier commun « calculs »",7],["etablissement/chantiers","Chantiers, Retenues, Attestations d’assurance",1],["etablissement/livre-de-police","Livre de police, occasion, TVA sur la marge",1]]],["production-comptable-du-cabinet.md",[["cabinet/ecritures-et-comptes","Écritures, Comptes, Lettrage",8],["cabinet/cloture","Clôture, FEC, livrables",7],["cabinet/echeancier","Échéancier",4],["cabinet/honoraires-et-temps","Honoraires (à facturer, Mon temps)",3],["cabinet/suivi-des-pieces","Suivi des pièces (vue « Suivi des pièces » et onglet « Pièces »)",2],["cabinet/banque","Banque",1]]],["prorata-et-credit-de-tva.md",[["societe/credit-de-tva-et-prorata","Crédit de TVA et prorata",38]]],["regime-micro-et-reel.md",[["societe/livres-du-micro-entrepreneur","Livre des recettes, Registre des achats",24]]],["societe-et-etablissements.md",[["societe/etablissements","Établissements, Coordonnées",39],["societe/parametres-fiscaux","Paramètres fiscaux, territoires",33],["societe/identite","Identité",16],["societe/abonnement","Abonnement",2]]],["tableau-de-bord.md",[["etablissement/tableau-de-bord","Tableau de bord",50],["societe/tableau-de-bord","Tableau de bord, Ventes, Recettes, Achats et dépenses",9],["cabinet/accueil","Accueil",6],["societe/donnees-personnelles","Données personnelles, Après votre départ",4],["societe/facture-electronique","Facture électronique",4],["etablissement/equipe","Équipe de l’établissement",1],["etablissement/factures","Factures, bon de livraison",1],["etablissement/caisses-et-clotures","Les caisses, Clôtures de caisse",1],["etablissement/paiement-en-ligne","Paiement en ligne",1],["societe/abonnement","Abonnement",1]]],["territoires-et-ventes-hors-de-france.md",[["etablissement/ventes-hors-de-france","Ventes hors de France (sans entrée de menu)",73],["societe/parametres-fiscaux","Paramètres fiscaux, territoires",30]]],["tva-exigible-et-regimes.md",[["societe/tva","TVA",43],["societe/parametres-fiscaux","Paramètres fiscaux, territoires",36]]],["tva-sur-la-marge.md",[["etablissement/livre-de-police","Livre de police, occasion, TVA sur la marge",29]]],["vitesse-et-tables-de-totaux.md",[["vitesse-et-tables-de-totaux","Fichier commun « vitesse-et-tables-de-totaux »",84]]]],"noms":{"acces/inscription":"Inscription","acces/connexion":"Connexion, accès perdu, alertes","acces/profil":"Profil","etablissement/tableau-de-bord":"Tableau de bord","etablissement/la-societe":"La société","etablissement/caisse":"Caisse, Ma caisse, Réglages de la caisse","etablissement/restauration":"Restauration (sur place)","etablissement/clients":"Clients","etablissement/devis":"Devis et son lien public","etablissement/factures":"Factures, bon de livraison","etablissement/avoirs":"Avoirs","etablissement/paiements":"Paiements","etablissement/caisses-et-clotures":"Les caisses, Clôtures de caisse","etablissement/e-reporting":"E-reporting","etablissement/caisse-securisee":"Caisse sécurisée","etablissement/telecharger-les-documents":"Télécharger les documents","etablissement/chantiers":"Chantiers, Retenues, Attestations d’assurance","etablissement/hebergement":"Taxe de séjour, Séjours en cours","etablissement/location":"Contrats de location","etablissement/produits":"Produits","etablissement/services":"Services","etablissement/factures-d-achat":"Factures d’achat","etablissement/commandes-aux-fournisseurs":"Commandes aux fournisseurs","etablissement/avoirs-fournisseur":"Avoirs fournisseur","etablissement/inventaire-d-ouverture":"Inventaire d’ouverture","etablissement/livre-de-police":"Livre de police, occasion, TVA sur la marge","etablissement/equipe":"Équipe de l’établissement","etablissement/postes-reconnus":"Postes reconnus","etablissement/reglages-factures-et-devis":"Factures et devis (réglages)","etablissement/prix-de-vente":"Prix de vente","etablissement/relances":"Relances","etablissement/paiement-en-ligne":"Paiement en ligne","etablissement/calcul-des-ventes":"Calcul des ventes (sans entrée de menu)","etablissement/ventes-hors-de-france":"Ventes hors de France (sans entrée de menu)","societe/tableau-de-bord":"Tableau de bord, Ventes, Recettes, Achats et dépenses","societe/mon-cabinet":"Cabinet comptable (côté client)","societe/comptes":"Comptes","societe/transmission-de-la-propriete":"Transmission de la propriété","societe/verification":"Vérification","societe/identite":"Identité","societe/etablissements":"Établissements, Coordonnées","societe/parametres-fiscaux":"Paramètres fiscaux, territoires","societe/fournisseurs":"Fournisseurs","societe/stock-et-occasions":"Stock et occasions","societe/charges":"Charges, notes de frais, véhicules","societe/tva":"TVA","societe/declaration-ca3":"Déclaration de TVA (CA3)","societe/credit-de-tva-et-prorata":"Crédit de TVA et prorata","societe/guichet-unique-oss":"Guichet unique OSS","societe/facture-electronique":"Facture électronique","societe/journal-d-audit":"Journal d’audit","societe/banque":"Banque, Lettrage","societe/tresorerie":"Trésorerie","societe/impots-et-taxes":"Impôts et taxes","societe/remunerations":"Rémunérations","societe/associes-et-dividendes":"Associés et dividendes","societe/tenue-de-l-exercice":"Tenue de l’exercice","societe/livres-du-micro-entrepreneur":"Livre des recettes, Registre des achats","societe/ecritures-et-livres":"Écritures, Grand livre, Balance","societe/immobilisations":"Immobilisations","societe/controles":"Contrôles","societe/cloture-de-l-exercice":"Clôture de l’exercice","societe/fichier-des-ecritures":"Fichier des écritures","societe/donnees-personnelles":"Données personnelles, Après votre départ","societe/integrations":"Intégrations","societe/abonnement":"Abonnement","societe/formules-et-fonctions":"Formules et fonctions","societe/assistance":"Assistance de PILIQI, Aide et contact","societe/expert-comptable-declare":"Vue de l’expert-comptable déclaré","cabinet/accueil":"Accueil","cabinet/dossiers":"Dossiers, Portefeuille, Nouveau dossier, onglet Fiche","cabinet/juridique":"Juridique (menu et onglet)","cabinet/echeancier":"Échéancier","cabinet/echanges":"Échanges (Messagerie et onglet)","cabinet/synthese":"Synthèse","cabinet/suivi-des-pieces":"Suivi des pièces (vue « Suivi des pièces » et onglet « Pièces »)","cabinet/ventes-et-achats":"Ventes et achats (journaux, mois par mois), Stock et occasions","cabinet/charges-et-tva":"Charges et TVA (onglets)","cabinet/banque":"Banque","cabinet/ecritures-et-comptes":"Écritures, Comptes, Lettrage","cabinet/controles-et-revision":"Contrôles, feuille maîtresse","cabinet/cloture":"Clôture, FEC, livrables","cabinet/paie-et-dsn":"Paie et DSN","cabinet/conseil-et-is":"Conseil et IS, 2035, foyer fiscal","cabinet/mission":"Mission","cabinet/equipe":"Équipe (Membres et équipes)","cabinet/identite-du-cabinet":"Identité du cabinet","cabinet/verification-du-cabinet":"Vérification du cabinet","cabinet/honoraires-et-temps":"Honoraires (à facturer, Mon temps)","cabinet/journaux-d-audit":"Journal d’audit, Journal des dossiers","cabinet/methodes-du-cabinet":"Méthodes du cabinet","editeur/tableau-de-bord":"Tableau de bord","editeur/societes":"Sociétés, suspension, révocation","editeur/a-traiter":"À traiter","editeur/recuperations":"Récupérations, transfert forcé","editeur/ouvertures":"Ouvertures (accès aux données)","editeur/abonnements":"Abonnements","editeur/attestations":"Attestations","editeur/violations-et-demandes":"Violations et demandes","editeur/journal-de-l-editeur":"Journal de l’éditeur","editeur/operateurs":"Opérateurs","editeur/journaux-et-statistiques":"Journaux du système, Statistiques","editeur/maintenances":"Maintenances","site-public/presentation":"Présentation et tarifs","site-public/pages-legales":"Pages légales, sous-traitants, traceurs","site-public/demonstration":"Démonstration publique","commun/isolation":"Fichier commun « isolation-et-lectures »","commun/isolation-cabinets":"Fichier commun « isolation-cabinets »","commun/isolation-espace-de-la-societe":"Fichier commun « isolation-espace-de-la-societe »","commun/developpement-et-securite":"Fichier commun « developpement »","commun/demandes-repetees":"Fichier commun « demandes-repetees »","commun/calculs":"Fichier commun « calculs »","commun/ecrans-et-gestes":"Fichier commun « ecrans »","commun/versions-des-regles-fiscales":"Fichier commun « versions-des-regles-fiscales »","commun/vitesse-et-tables-de-totaux":"Fichier commun « vitesse-et-tables-de-totaux »","commun/emails-audit-et-fichiers":"Fichier commun « emails-audit-fichiers »","commun/conservation":"Fichier commun « conservation-et-effacements »","commun/outillage":"Fichier commun « outillage »","commun/organisation":"Fichier commun « organisation-du-travail »"}}</script>
+<script type="application/json" id="plan">{"questions": ["QP1", "QP2", "QP3", "QP4", "QP5", "QP6", "QP7", "QP8", "QP9", "QP10", "QP11", "QP12", "QP13", "QP14"]}</script>
+<script>
+(function () {
+  'use strict';
+  var META = JSON.parse(document.getElementById('meta').textContent);
+  var PLAN = JSON.parse(document.getElementById('plan').textContent);
+  var QS = PLAN.questions;
+  var PIDS = META.parties.map(function (p) { return p.id; });
+  function rqId(pid) { return 'P-' + pid.replace(/\//g, '-'); }
+  var RQP = PIDS.map(rqId);
+  var etat = { q: {}, rq: {} };
+  var db = null, mode = 'attente', enAttente = {}, chaines = {}, minuteries = {};
+  var CLE = 'regles-par-partie-v1';
+  var statutEl = document.getElementById('statut');
+  function statut(s, t) { statutEl.setAttribute('data-s', s); statutEl.textContent = t; }
+  function maintenant() { return new Date().toISOString(); }
+  function el(tag, cls, texte) { var e = document.createElement(tag); if (cls) e.className = cls; if (texte != null) e.textContent = texte; return e; }
+  function nb(n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '\u202f'); }
+  function pluriel(n, s, p) { return nb(n) + ' ' + (n > 1 ? p : s); }
+  function lireLocal() { try { var v = localStorage.getItem(CLE); return v ? JSON.parse(v) : null; } catch (err) { return null; } }
+  function ecrireLocal() { if (mode !== 'local') return; try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (err) { /* rien */ } }
+  function ecrire(collection, id, donnees) {
+    var cle = collection + '/' + id;
+    if (!db) { if (mode === 'attente') enAttente[cle] = { collection: collection, id: id, donnees: donnees }; ecrireLocal(); return; }
+    statut('attente', 'Enregistrement…');
+    var precedente = chaines[cle] || Promise.resolve();
+    chaines[cle] = precedente.then(function () {
+      var ref = db.collection(collection).doc(id);
+      return donnees === null ? ref.delete() : ref.set(donnees);
+    }).then(function () { statut('ok', 'Réponses enregistrées'); })
+      .catch(function () { statut('erreur', 'Pas enregistré : réessayez, ou copiez le résumé dans la conversation.'); });
+  }
+  var parId = {}; META.parties.forEach(function (p) { parId[p.id] = p; });
+
+  /* carte */
+  var carte = document.getElementById('carte');
+  META.espaces.forEach(function (es) {
+    var parts = META.parties.filter(function (p) { return p.e === es[0]; });
+    var bloc = el('div', 'espace e-' + es[0]);
+    var t = el('div', 'espace__t');
+    t.appendChild(el('h3', null, es[1]));
+    var ne = parts.reduce(function (s, p) { return s + p.ne; }, 0);
+    t.appendChild(el('p', null, pluriel(parts.length, 'partie', 'parties') + ' · ' + pluriel(ne, 'écran', 'écrans')));
+    bloc.appendChild(t);
+    var g = el('div', 'fiches');
+    parts.forEach(function (p) {
+      var b = el('button', 'fiche'); b.type = 'button'; b.setAttribute('data-p', p.id);
+      b.appendChild(el('span', 'fiche__n', p.n));
+      b.appendChild(el('span', 'fiche__c', p.ne ? pluriel(p.ne, 'écran', 'écrans') + ' · ' + pluriel(p.nb, 'bouton', 'boutons') : 'règles seules, sans écran'));
+      b.addEventListener('click', function () { ouvrir(p.id, b); });
+      g.appendChild(b);
+    });
+    bloc.appendChild(g);
+    carte.appendChild(bloc);
+  });
+  var ul = document.getElementById('communs');
+  META.communs.forEach(function (c) { var li = el('li', null, c[1]); li.appendChild(el('span', 'fic', c[0] + '.md')); ul.appendChild(li); });
+  var corr = document.getElementById('corr');
+  META.correspondance.forEach(function (r) {
+    var tr = el('tr'); var td = el('td'); td.appendChild(el('span', 'fic', r[0])); tr.appendChild(td);
+    tr.appendChild(el('td', null, r[1].map(function (x) { return x[1] + ' (' + x[2] + ')'; }).join(' · ')));
+    corr.appendChild(tr);
+  });
+
+  /* volet d'une partie */
+  var DON = null, chargement = null, ouvert = null, retour = null;
+  var voile = document.getElementById('voile'), volet = document.getElementById('volet'), corps = document.getElementById('volet-corps');
+  var rqVolet = document.getElementById('volet-rq');
+  function charger() {
+    if (DON) return Promise.resolve(DON);
+    if (chargement) return chargement;
+    chargement = fetch('parties.json').then(function (r) {
+      if (!r.ok) throw new Error('lecture');
+      var total = 0, lecteur = r.body && r.body.getReader ? r.body.getReader() : null;
+      if (!lecteur) return r.json();
+      var morceaux = [];
+      function lire() {
+        return lecteur.read().then(function (x) {
+          if (x.done) { var t = new TextDecoder().decode(concat(morceaux, total)); return JSON.parse(t); }
+          morceaux.push(x.value); total += x.value.length;
+          var c = document.getElementById('charge'); if (c) c.textContent = 'Chargement des écrans… ' + Math.round(total / 1024) + ' Ko reçus';
+          return lire();
+        });
+      }
+      return lire();
+    }).then(function (d) { DON = d; return d; }, function (e) { chargement = null; throw e; });
+    return chargement;
+  }
+  function concat(m, n) { var o = new Uint8Array(n), i = 0; m.forEach(function (x) { o.set(x, i); i += x.length; }); return o; }
+  function nomPartie(id) { return (META.noms[id] || id); }
+  function liste(titre, items, rendu) {
+    if (!items.length) return null;
+    var f = document.createDocumentFragment();
+    f.appendChild(el('h5', null, titre));
+    var u = el('ul'); items.forEach(function (x) { u.appendChild(rendu(x)); }); f.appendChild(u);
+    return f;
+  }
+  function rendreEcran(e) {
+    var d = el('details', 'ecr');
+    var s = el('summary');
+    var tt = el('span'); if (e.c) tt.appendChild(el('span', 'ecr__code', e.c)); tt.appendChild(document.createTextNode(e.n || ''));
+    s.appendChild(tt);
+    var nbb = e.s.length + e.m.length + e.h.length;
+    s.appendChild(el('span', 'ecr__nb', pluriel(nbb, 'bouton', 'boutons')));
+    d.appendChild(s);
+    d.addEventListener('toggle', function () {
+      if (!d.open || d.getAttribute('data-fait')) return;
+      d.setAttribute('data-fait', '1');
+      var c = el('div', 'ecr__corps');
+      var p = el('p', 'pages', 'Pages : ' + e.t.join(' ; ') + (e.nt > e.t.length ? ' ; et ' + pluriel(e.nt - e.t.length, 'autre', 'autres') : '') + '.');
+      c.appendChild(p);
+      var dans = e.m.filter(function (x) { return x[1].every(function (y) { return !y[2]; }); });
+      var vers = e.m.filter(function (x) { return x[1].some(function (y) { return y[2]; }); });
+      var a = liste('Sur place', e.s, function (x) { var li = el('li'); li.appendChild(el('span', 'lib', '« ' + x[0] + ' »')); li.appendChild(document.createTextNode(' : ' + x[1])); return li; });
+      var b = liste('Dans la partie', dans, function (x) {
+        var li = el('li'); li.appendChild(el('span', 'lib', '« ' + x[0] + ' »'));
+        li.appendChild(document.createTextNode(' → ' + x[1].slice(0, 3).map(function (y) { return y[0] + (y[1] ? ' · ' + y[1] : ''); }).join(' ; ') + (x[1].length > 3 ? ' ; …' : ''))); return li; });
+      var v = liste('Vers une autre partie', vers, function (x) {
+        var li = el('li'); li.appendChild(el('span', 'lib', '« ' + x[0] + ' »')); li.appendChild(document.createTextNode(' → '));
+        x[1].slice(0, 3).forEach(function (y, i) {
+          if (i) li.appendChild(document.createTextNode(' ; '));
+          li.appendChild(document.createTextNode(y[0] + (y[1] ? ' · ' + y[1] : '') + ' '));
+          if (y[2]) li.appendChild(el('span', 'ailleurs', '(' + nomPartie(y[2]) + ')'));
+        });
+        if (x[1].length > 3) li.appendChild(document.createTextNode(' ; …'));
+        return li; });
+      var h = liste('Pas encore relié', e.h, function (x) { var li = el('li'); li.appendChild(el('span', 'lib', '« ' + x[0] + ' »')); li.appendChild(document.createTextNode(' : ' + x[1])); return li; });
+      [a, b, v, h].forEach(function (x) { if (x) c.appendChild(x); });
+      if (!nbb) c.appendChild(el('p', 'pages', 'Aucun bouton sur cet écran.'));
+      d.appendChild(c);
+    });
+    return d;
+  }
+  function ouvrir(pid, depuis) {
+    var p = parId[pid]; ouvert = pid; retour = depuis || null;
+    volet.className = 'volet e-' + p.e;
+    document.getElementById('volet-titre').textContent = p.n;
+    document.getElementById('volet-fic').textContent = p.id + '.md';
+    document.getElementById('volet-nb').textContent = p.ne ? pluriel(p.ne, 'écran', 'écrans') + ', ' + pluriel(p.nb, 'bouton', 'boutons') + (p.na ? ', dont ' + pluriel(p.na, 'qui mène', 'qui mènent') + ' vers une autre partie' : '') : 'règles seules, sans écran dans la maquette';
+    rqVolet.value = etat.rq[rqId(pid)] || '';
+    corps.textContent = '';
+    if (p.ne) { var ch = el('p', 'charge', 'Chargement des écrans…'); ch.id = 'charge'; corps.appendChild(ch); }
+    else corps.appendChild(el('p', 'charge', 'Cette partie n’a que des règles : ses écrans sont à dessiner avant son lot, ou elle sert les autres parties.'));
+    voile.hidden = false; volet.hidden = false; document.body.style.overflow = 'hidden';
+    document.getElementById('fermer').focus();
+    if (!p.ne) return;
+    charger().then(function (d) {
+      if (ouvert !== pid) return;
+      corps.textContent = '';
+      (d[pid] || []).forEach(function (e) { corps.appendChild(rendreEcran(e)); });
+    }, function () { if (ouvert === pid) { corps.textContent = ''; corps.appendChild(el('p', 'charge', 'Les écrans ne se lisent pas pour l’instant : fermez et rouvrez la partie.')); } });
+  }
+  function fermer() {
+    envoyerVolet();
+    voile.hidden = true; volet.hidden = true; document.body.style.overflow = ''; ouvert = null;
+    if (retour) retour.focus();
+  }
+  document.getElementById('fermer').addEventListener('click', fermer);
+  voile.addEventListener('click', fermer);
+  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && !volet.hidden) fermer(); });
+  function envoyerVolet() {
+    if (!ouvert) return;
+    var id = rqId(ouvert), v = rqVolet.value;
+    clearTimeout(minuteries.volet);
+    if ((etat.rq[id] || '') === v) return;
+    if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+    rendre(); ecrire('remarques', id, v.trim() ? { texte: v, partie: ouvert, le: maintenant() } : null);
+  }
+  rqVolet.addEventListener('input', function () { clearTimeout(minuteries.volet); minuteries.volet = setTimeout(envoyerVolet, 900); });
+  rqVolet.addEventListener('blur', envoyerVolet);
+
+  /* réponses */
+  function texteResume() {
+    var l = [];
+    QS.forEach(function (id) {
+      var c = etat.q[id], r = (etat.rq[id] || '').trim();
+      if (c || r) l.push(id + ' : ' + (c ? 'option ' + c : 'sans réponse') + (r ? ' · remarque : ' + r : ''));
+    });
+    PIDS.forEach(function (pid) { var r = (etat.rq[rqId(pid)] || '').trim(); if (r) l.push(parId[pid].n + ' : ' + r); });
+    return l.length ? l.join('\n') : 'Aucune réponse : rien ne s’applique, le travail est mis de côté.';
+  }
+  function sel(attr, id) { return document.querySelectorAll('[' + attr + '="' + String(id).replace(/"/g, '') + '"]'); }
+  function rendre() {
+    QS.forEach(function (id) {
+      var c = etat.q[id];
+      sel('data-q', id).forEach(function (b) {
+        var l = b.getAttribute('data-l');
+        b.setAttribute('aria-pressed', c === l ? 'true' : 'false');
+        b.classList.toggle('applique', !c && l === 'a');
+      });
+      sel('data-etat', id).forEach(function (et) { et.textContent = c ? 'Votre choix : ' + c : 'Sans réponse'; et.classList.toggle('choisi', !!c); });
+      sel('data-rq', id).forEach(function (z) { if (document.activeElement !== z) { var v = etat.rq[id] || ''; if (z.value !== v) z.value = v; } });
+    });
+    document.querySelectorAll('.fiche').forEach(function (b) { b.classList.toggle('note', !!(etat.rq[rqId(b.getAttribute('data-p'))] || '').trim()); });
+    if (ouvert && document.activeElement !== rqVolet) { var v = etat.rq[rqId(ouvert)] || ''; if (rqVolet.value !== v) rqVolet.value = v; }
+    document.getElementById('resume-texte').textContent = texteResume();
+  }
+  document.querySelectorAll('.opt').forEach(function (b) {
+    b.addEventListener('click', function () {
+      var id = b.getAttribute('data-q'), l = b.getAttribute('data-l');
+      var nv = etat.q[id] === l ? null : l;
+      if (nv) etat.q[id] = nv; else delete etat.q[id];
+      rendre(); ecrire('questions', id, nv ? { choix: nv, le: maintenant() } : null);
+    });
+  });
+  document.querySelectorAll('textarea[data-rq]').forEach(function (z) {
+    var id = z.getAttribute('data-rq');
+    function envoyer() {
+      clearTimeout(minuteries[id]);
+      var v = z.value;
+      if ((etat.rq[id] || '') === v) return;
+      if (v.trim()) etat.rq[id] = v; else delete etat.rq[id];
+      rendre(); ecrire('remarques', id, v.trim() ? { texte: v, le: maintenant() } : null);
+    }
+    z.addEventListener('input', function () { clearTimeout(minuteries[id]); minuteries[id] = setTimeout(envoyer, 900); });
+    z.addEventListener('blur', envoyer);
+  });
+  document.getElementById('copier').addEventListener('click', function () {
+    var t = texteResume(), e = document.getElementById('copie-etat');
+    try { navigator.clipboard.writeText(t).then(function () { e.textContent = 'Copié.'; }, function () { e.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }); }
+    catch (err) { e.textContent = 'La copie n’a pas marché : sélectionnez le texte.'; }
+  });
+  function appliquer(nom, snap) {
+    var cible = {};
+    snap.docs.forEach(function (d) {
+      var v = d.data(); if (!v) return;
+      if (nom === 'questions' && QS.indexOf(d.id) >= 0 && typeof v.choix === 'string' && /^[ab]$/.test(v.choix)) cible[d.id] = v.choix;
+      if (nom === 'remarques' && (QS.indexOf(d.id) >= 0 || RQP.indexOf(d.id) >= 0) && typeof v.texte === 'string') cible[d.id] = v.texte;
+    });
+    if (nom === 'questions') etat.q = cible;
+    if (nom === 'remarques') {
+      document.querySelectorAll('textarea[data-rq]').forEach(function (z) { if (document.activeElement === z) cible[z.getAttribute('data-rq')] = z.value; });
+      if (ouvert && document.activeElement === rqVolet) cible[rqId(ouvert)] = rqVolet.value;
+      etat.rq = cible;
+    }
+    rendre();
+  }
+  function demarrerBase() {
+    mode = 'base';
+    var recus = { questions: false, remarques: false };
+    var minuterie = setTimeout(function () { statut('erreur', 'Les réponses enregistrées ne se lisent pas encore'); }, 10000);
+    Object.keys(recus).forEach(function (nom) {
+      db.collection(nom).onSnapshot(function (snap) {
+        appliquer(nom, snap);
+        if (!snap.metadata || !snap.metadata.fromCache) recus[nom] = true;
+        if (recus.questions && recus.remarques) { clearTimeout(minuterie); statut('ok', 'Réponses enregistrées'); }
+      }, function () { clearTimeout(minuterie); statut('erreur', 'Les réponses ne se lisent plus : copiez le résumé dans la conversation.'); });
+    });
+    Object.keys(enAttente).forEach(function (cle) { var a = enAttente[cle]; ecrire(a.collection, a.id, a.donnees); });
+    enAttente = {};
+  }
+  function passerEnLocal() {
+    mode = 'local';
+    var l = lireLocal();
+    if (l) { etat.q = Object.assign({}, l.q || {}, etat.q); etat.rq = Object.assign({}, l.rq || {}, etat.rq); }
+    ecrireLocal(); rendre();
+    statut('erreur', 'Réponses gardées dans ce navigateur seulement : copiez le résumé dans la conversation.');
+  }
+  rendre();
+  var c = window.claude;
+  if (c && typeof c.use === 'function') { c.use('db').then(function (d) { if (d) { db = d; demarrerBase(); } else passerEnLocal(); }, passerEnLocal); }
+  else passerEnLocal();
+})();
+</script>

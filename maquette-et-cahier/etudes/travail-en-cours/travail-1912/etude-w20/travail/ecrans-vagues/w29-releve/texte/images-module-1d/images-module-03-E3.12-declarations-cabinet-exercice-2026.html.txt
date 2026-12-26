@@ -1,0 +1,107 @@
+Déclarations
+Annotation de maquette · ne se code pas
+Ajout · E3.12 · Pour une société dont l'exercice ouvert en 2026 se clôt en 2027, le texte « En clair » dit les quatre dates à la place de « le régime simplifié n'existe plus ».
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Retiré · « Dispense possible : les acomptes versés couvrent l'impôt estimé (à confirmer avec le cabinet) » et « 0 € » de « Acompte d'impôt sur les sociétés n°4 » : PILIQI n'estime ni n'établit l'impôt sur les sociétés ; la société ne lit que l'estimation que le cabinet remet ou que l'expert-comptable déclaré note, avec son auteur et sa date, et aucune n'est remise ni notée ici. La ligne garde son intitulé, sa date et son état « Planifié », sans texte d'origine ni montant. (production-comptable-du-cabinet.md l. 31 ; comptabilite.md l. 104 ; comptabilite.md l. 106 ; missions-du-cabinet.md l. 45).
+Retiré · le montant « 640 € » de l'échéance « CFE 2027 (solde) » (« Avis dans l'espace professionnel · prélèvement à l'échéance ») : une échéance ne porte un montant que d'une déclaration préparée, copiée ou notée, ou d'un calcul d'acompte d'impôt sur les sociétés que le cabinet a remis ; PILIQI n'estime pas la CFE. La ligne garde son intitulé, sa date, son texte et son état, sans montant, comme « TVA de décembre (CA3) · Planifié ». (production-comptable-du-cabinet.md l. 31 ; comptabilite.md l. 104).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mon cabinet · Cabinet Exemple
+Déclarations
+Ce que le cabinet déclare pour vous, et quand. Rien ne part sans votre accord pour la TVA.
+TVA du 4e trimestre · 4e trimestre 2027
+Période en cours
+Le cabinet préparera la déclaration début janvier, à partir de la comptabilité d'octobre à décembre. Estimation à date : 5 616,34 €.
+Ouvrir ma page TVA
+Impôt sur les sociétés 2027
+Date
+Paiement
+Montant
+15/03/2027
+1er acompte
+1 680,00 €
+Payé
+15/06/2027
+2e acompte
+1 680,00 €
+Payé
+15/09/2027
+3e acompte
+1 680,00 €
+Payé
+15/12/2027
+4e acompte
+1 680,00 €
+À payer
+15/05/2028
+Solde de l'impôt 2027
+—
+Calculé à la clôture
+En clair Avant le 15 décembre, le cabinet estime votre impôt 2027 pour vous dire si le 4e acompte est nécessaire. Taux : 15 % jusqu'à 42 500 € de bénéfice, 25 % au-delà.
+En clair Pour une société restée au régime simplifié jusqu'à la clôture de son exercice ouvert en 2026 : dernière CA12E dans les 3 mois de la clôture, première CA3 au titre du premier mois ou trimestre qui suit, acompte de juillet 2027 seulement si la TVA exigible de l'exercice précédent dépasse 1 000 €, aucun acompte en décembre 2027.
+Vos déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+3e trimestre 2027
+103 264 €
+21 700 €
+12 803 €
+8 896 €
+Déposée
+2e trimestre 2027
+95 057 €
+20 279 €
+12 282 €
+7 997 €
+Déposée
+1er trimestre 2027
+89 152 €
+18 774 €
+12 120 €
+6 654 €
+Déposée
+Autres échéances
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+10 déc. Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 2 733 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Planifié
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI Planifié
+30 juin 2028 Approbation des comptes 2027 Dans les 6 mois de la clôture Planifié
+En clair Depuis le 1er janvier 2027, le régime simplifié de TVA (CA12) n'existe plus : avec un chiffre d'affaires d'au plus 1 M€, votre CA3 est trimestrielle.

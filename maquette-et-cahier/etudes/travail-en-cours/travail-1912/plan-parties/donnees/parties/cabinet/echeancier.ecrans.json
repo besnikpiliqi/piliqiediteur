@@ -1,0 +1,526 @@
+{
+ "partie": "cabinet/echeancier",
+ "ecrans": [
+  {
+   "code": "E3.13",
+   "galerie": "Échéancier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.13-echeancier-sans-jour-de-depot.html",
+     "titre": "Échéancier"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échéancier",
+     "Décembre 2027",
+     "Janvier 2028",
+     "Mai 2028",
+     "Juin 2028"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Décembre 202710déc.0633 E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des ven",
+     "Janvier 202817janv. 20280427 DSN de décembreÀ déposer par le cabinet (le 15 tombe un samedi)Planifié17janv. 20280512 TVA de décembre (CA3)Pr",
+     "Mai 202803mai 20280427 Liasse fiscale 2027 (2065 et annexes)Télétransmise par le cabinet · délai jusqu’au 18/05/2028 en EDIPlanifié03mai 202",
+     "Juin 202830juin 20280427 Approbation des comptes 2027Dans les 6 mois de la clôturePlanifié30juin 20280512 Approbation des comptes 2027Dans l"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Toutes 53",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Social 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Fiscal 37",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Juridique 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Local 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Ventes 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.15",
+   "galerie": "Échéancier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.15-echeancier-vers-le.html",
+     "titre": "Échéancier"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échéancier",
+     "Décembre 2027",
+     "Janvier 2028",
+     "Mai 2028",
+     "Juin 2028"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Décembre 202710déc.0633 E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des ven",
+     "Janvier 202817janv. 20280427 DSN de décembreÀ déposer par le cabinet (le 15 tombe un samedi)Planifié17janv. 20280512 TVA de décembre (CA3)Pr",
+     "Mai 202803mai 20280427 Liasse fiscale 2027 (2065 et annexes)Télétransmise par le cabinet · délai jusqu’au 18/05/2028 en EDIPlanifié03mai 202",
+     "Juin 202830juin 20280427 Approbation des comptes 2027Dans les 6 mois de la clôturePlanifié30juin 20280512 Approbation des comptes 2027Dans l"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Toutes 52",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Social 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Fiscal 36",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Juridique 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Local 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Ventes 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    }
+   ]
+  },
+  {
+   "code": "R17.5",
+   "galerie": "Échéancier · chef de mission",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html",
+     "titre": "Échéancier · chef de mission"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-chef-de-mission.html",
+     "titre": "Échéancier · chef de mission"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-dates-2028-a-confirmer.html",
+     "titre": "Échéancier · dates 2028 à confirmer"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-etats-et-natures.html",
+     "titre": "Échéancier · états des échéances"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-gestionnaire-de-paie.html",
+     "titre": "Échéancier · gestionnaire de paie"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-juriste.html",
+     "titre": "Échéancier · juriste"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-R17.5-echeancier-noter-un-depot.html",
+     "titre": "Échéancier · noter un dépôt"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-R17.5-echeancier-noter-une-echeance.html",
+     "titre": "Échéancier · noter une échéance"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échéancier",
+     "Mes échéances"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Mes échéancesÉchéancierLes échéances des dossiers où vous avez un rôle, d’après le calendrier fiscal 2027 lu le 01/12/2027 ; une date pas en"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter un dépôt",
+     "intitules": [
+      "Noter un dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date du dépôt",
+       "type": "text",
+       "nom": "dp-dt"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter une échéance",
+     "intitules": [
+      "Noter une échéance"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Dossier",
+       "type": "select",
+       "nom": "ech-dossier",
+       "choix": [
+        "0427 · Atelier Morel",
+        "0512 · Hôtel des Tilleuls"
+       ]
+      },
+      {
+       "libelle": "Titre",
+       "type": "text",
+       "nom": "ech-titre"
+      },
+      {
+       "libelle": "Date",
+       "type": "text",
+       "nom": "ech-date"
+      },
+      {
+       "libelle": "Montant facultatif",
+       "type": "text",
+       "nom": "ech-montant"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Noter une échéance",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · noter une échéance",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Toutes 10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Fiscal 10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · sans signataire",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · noter un dépôt",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Vingt jours précédents",
+     "sorte": "affiche",
+     "cible": "R17.5 · Échéancier · chef de mission",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Vingt jours suivants",
+     "sorte": "affiche",
+     "cible": "R17.5 · Échéancier · chef de mission",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans signataire",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · à préparer",
+     "partie_cible": "cabinet/declaration",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Vingt jours précédents",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Vingt jours suivants",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Vingt jours suivants",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-dates-2028-a-confirmer.html"
+    },
+    {
+     "libelle": "Vingt jours précédents",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-etats-et-natures.html"
+    },
+    {
+     "libelle": "Social 8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · établissements employeurs",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "Q18.2 · DSN · option a : PILIQI télétransmet",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Juridique 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-juriste.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · décision des associés déposée",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.5-echeancier-juriste.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.5-echeancier-noter-un-depot.html"
+    },
+    {
+     "libelle": "Vingt jours précédents",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · états des échéances",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.5-echeancier-noter-un-depot.html"
+    },
+    {
+     "libelle": "Vingt jours suivants",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · dates 2028 à confirmer",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.5-echeancier-noter-un-depot.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · chef de mission",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-R17.5-echeancier-noter-un-depot.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · chef de mission",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-R17.5-echeancier-noter-un-depot.html"
+    },
+    {
+     "libelle": "Enregistrer le dépôt",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · chef de mission",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-R17.5-echeancier-noter-un-depot.html"
+    },
+    {
+     "libelle": "Noter une échéance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.5-echeancier-noter-une-echeance.html"
+    },
+    {
+     "libelle": "Noter l’échéance",
+     "sorte": "mène à",
+     "cible": "R17.5 · Échéancier · chef de mission",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-R17.5-echeancier-noter-une-echeance.html"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+Mon temps · retirer une saisie · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Mon temps · retirer une saisie : confirmation du retrait d'une saisie de temps : la saisie est marquée « Retirée le JJ/MM/AAAA » sans être effacée (equipe-du-cabinet.md l. 43).
+Ajout · chacun retire ses seules saisies de temps, en ajout seul : le retrait marque la saisie « Retirée le JJ/MM/AAAA » sans l'effacer (equipe-du-cabinet.md l. 43).
+Ajout · le retrait porte son jeton de demande répétée et s'inscrit au journal d'audit du cabinet (demandes-repetees.md l. 26).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Mon temps
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Mon temps
+Chacun saisit son temps passé, que le signataire et le chef de mission lisent pour leur dossier (equipe-du-cabinet.md l. 43).
+Saisir un temps
+Dossier
+0427 Atelier Morel
+Mission
+Comptabilité
+Date
+[CHAMP 03/12/2027]
+Durée
+[CHAMP 1 h 45]
+Par exemple 1 h 45 ou 1,75 : la durée se contrôle ici, sans attendre le serveur.
+Note (facultatif)
+[CHAMP Questions au client]
+Ajouter le temps
+Ma semaine · 29/11 au 03/12/2027
+Date Dossier Mission Durée Note
+lun. 29/11
+Atelier Morel
+Comptabilité
+2 h 30
+Saisie des factures de novembre
+Corriger Retirer
+lun. 29/11
+Hôtel des Tilleuls
+Comptabilité
+1 h 15
+Rapprochement
+Corriger Retirer
+mar. 30/11
+Atelier Morel
+Paie et DSN
+0 h 45
+Bulletin de novembre
+Corriger Retirer
+mer. 01/12
+Atelier Morel
+Comptabilité
+3 h 00
+Révision des cycles clients et fournisseurs
+Corriger Retirer
+jeu. 02/12
+Lebrun Mobile
+Comptabilité
+1 h 30
+Lettrage
+Corriger Retirer
+ven. 03/12
+Atelier Morel
+Comptabilité
+1 h 45
+Questions au client
+Corriger Retirer
+Total : 10 h 45
+Retirer la saisie de temps
+Atelier Morel · mar. 30/11/2027
+Atelier Morel · Paie et DSN
+mar. 30/11/2027 · 0 h 45 · Bulletin de novembre
+La saisie reste dans la semaine, marquée « Retirée le 01/12/2027 » : elle ne s'efface pas, et le total ne la compte plus.
+Annuler Retirer la saisie

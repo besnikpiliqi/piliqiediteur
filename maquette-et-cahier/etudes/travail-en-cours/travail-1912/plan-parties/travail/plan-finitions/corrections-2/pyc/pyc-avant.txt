@@ -1,0 +1,1 @@
+2026-12-24 06:33:24.670542209 +0000 /tmp/claude-0/s/776445562285/scratchpad/historique/parties/outils/__pycache__/base_ecrans.cpython-313.pyc

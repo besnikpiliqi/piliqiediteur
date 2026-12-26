@@ -1,0 +1,111 @@
+Factures d'achat · onglet « Reçues »
+Annotation de maquette · ne se code pas
+Nouveau · N9.4 · Une facture d'achat déjà validée : « Refuser » n'existe plus, la société demande un avoir au fournisseur (règle des achats) ; « Contester » et « Télécharger » restent.
+Décision du 12/12/2026 · les factures reçues se lisent dans l'onglet « Reçues » de la page « Factures d'achat » de l'établissement, à côté de l'onglet de ses factures d'achat, jamais sur une page ni dans une entrée de menu à part ; l'onglet montre le nombre de factures reçues à traiter ; chacune s'y ouvre, s'y refuse ou s'y conteste, et celle de marchandises s'y importe (règle : facture-electronique.md ).
+Q9.4 , recommandation appliquée (a) : « Refuser » (statut 210, motif obligatoire) et « Contester » (statut 207, en litige) ; les autres statuts facultatifs ne s'envoient pas (règle : facture-electronique.md ).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+DM-2027-117980
+Facture reçue · DM-2027-117980
+Contester
+L'achat né de cette facture est validé : elle ne se refuse plus dans PILIQI. Pour la corriger, demandez un avoir au fournisseur.
+Ce qui en est né
+Facture d'achat validée
+Distrimobile France · ACH-MTR-2027-000090
+Totaux ceux de la facture reçue, ni proposés ni modifiables
+Document
+Distrimobile France
+SAS · 18 rue des Entrepôts, 94200 Ivry-sur-Seine
+SIREN 009 307 554 · SIRET 009 307 554 00015
+N° de TVA FR60009307554
+Facture n° DM-2027-117980
+Date : 26/11/2027
+Échéance : 26/12/2027
+Nature : Livraisons de biens
+Facturé à
+SAS Mobile Express
+SIREN 005 569 900 · N° de TVA FR07005569900
+Établissement Montreuil · Croix-de-Chavaux, 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Désignation
+Qté
+PU HT
+TVA
+Total HT
+Chargeurs 20 W
+100
+5,50 €
+20 %
+550,00 €
+Total HT 550,00 €
+TVA 20 % sur 550,00 € 110,00 €
+Net à payer 660,00 €
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Distrimobile France
+SIREN du fournisseur 009 307 554
+Numéro DM-2027-117980
+Date 26/11/2027
+Reçue le 26/11/2027
+Adresse de réception 005569900_00556990067341
+Genre Marchandises : elle s'importe en brouillon de facture d'achat.
+État Importée
+Lignes et totaux par taux
+Ligne
+HT
+TVA
+Chargeurs 20 W × 100
+550,00 €
+20 %
+Total
+550,00 €
+TVA 110,00 € · TTC 660,00 €
+Historique des statuts
+Date
+Statut
+Détail
+26/11/2027
+Déposée par le fournisseur
+statut 200
+26/11/2027
+Attribuée à l'établissement
+adresse de réception exacte
+27/11/2027
+Importée
+Brouillon de facture d'achat

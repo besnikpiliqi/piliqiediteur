@@ -1,0 +1,3131 @@
+{
+ "essai-gratuit": {
+  "r": [
+   "Vous avez 14 jours gratuits, sans carte bancaire. Vous découvrez PILIQI de l’intérieur, avec un exemple déjà rempli, et vous préparez votre espace. Rien ne se paie tout seul."
+  ],
+  "pas": [
+   "Cliquez sur « Inscrire ma société », remplissez, puis « Recevoir le lien d’inscription ».",
+   "Ouvrez le lien reçu par e-mail, valable 24 heures.",
+   "Cochez vos établissements, puis cliquez sur « Commencer l’essai gratuit »."
+  ],
+  "mots": [
+   "tester",
+   "version d’évaluation",
+   "sans CB",
+   "découverte"
+  ],
+  "regles": [
+   "INS81",
+   "INS82",
+   "INS85",
+   "CEQ19",
+   "SOC38"
+  ],
+  "doute": ""
+ },
+ "essai-vendre": {
+  "r": [
+   "Non. Pendant l’essai, aucune vente ni facture réelle n’est possible. Vous préparez vos établissements, votre équipe et votre catalogue.",
+   "Les ventes s’ouvrent après la saisie du code du courrier recommandé, envoyé quand vous payez votre abonnement, et le choix de votre régime de TVA, là où il se choisit."
+  ],
+  "pas": [],
+  "mots": [
+   "ticket",
+   "encaisser",
+   "commencer à travailler",
+   "devis réel",
+   "validation"
+  ],
+  "regles": [
+   "INS51",
+   "INS80",
+   "INS83",
+   "INS37",
+   "SOC59",
+   "TER16"
+  ],
+  "doute": ""
+ },
+ "essai-fin": {
+  "r": [
+   "Votre espace se bloque et rien n’est prélevé. Vous choisissez « S’abonner », et tout rouvre tel quel, ou « Quitter PILIQI ».",
+   "Sans abonnement 30 jours plus tard, l’inscription est close. Un e-mail vous prévient trois jours avant la fin de l’essai."
+  ],
+  "pas": [],
+  "mots": [
+   "expiration",
+   "période d’essai terminée",
+   "prélèvement automatique",
+   "compte bloqué",
+   "deux semaines"
+  ],
+  "regles": [
+   "INS85",
+   "INS86",
+   "INS48"
+  ],
+  "doute": ""
+ },
+ "inscrire": {
+  "r": [
+   "Il vous faut le SIREN de votre société, une adresse e-mail et un mot de passe. Vous indiquez aussi votre type : « Entreprise » ou « Cabinet d’expertise comptable ». Ce choix devient définitif.",
+   "Vous acceptez les conditions générales et déclarez agir pour l’entreprise. Aucune carte bancaire n’est demandée."
+  ],
+  "pas": [],
+  "mots": [
+   "documents à fournir",
+   "Kbis",
+   "créer un compte",
+   "ouvrir un espace",
+   "auto-entrepreneur"
+  ],
+  "regles": [
+   "INS19",
+   "INS64",
+   "INS68",
+   "CEQ20",
+   "INS81"
+  ],
+  "doute": ""
+ },
+ "courrier-depart": {
+  "r": [
+   "Il part dès que le paiement de votre abonnement réussit : aussitôt par carte, quelques jours après par prélèvement.",
+   "C’est une lettre recommandée au nom de votre représentant légal, à l’adresse officielle du siège de votre société. Elle lui est remise en main propre, contre signature."
+  ],
+  "pas": [],
+  "mots": [
+   "activation",
+   "gérant",
+   "envoi du code",
+   "délai",
+   "lettre postale"
+  ],
+  "regles": [
+   "INS25",
+   "INS91"
+  ],
+  "doute": "La réponse ne dit pas le cas rare où aucune adresse n’est lisible et où aucun courrier ne part (INS28)."
+ },
+ "courrier-code": {
+  "r": [
+   "Dans la page « Vérification » de votre espace. Le code vaut 30 jours.",
+   "La personne qui le saisit devient le propriétaire de la société. Si elle n’est pas la personne inscrite, les comptes créés avant sont retirés.",
+   "Les ventes s’ouvrent ensuite, une fois votre régime de TVA choisi, là où il se choisit."
+  ],
+  "pas": [
+   "Ouvrez « Vérification », ou scannez le QR code.",
+   "Tapez le code et, après le QR code, l’adresse e-mail et le mot de passe de votre inscription.",
+   "Cliquez sur « Valider »."
+  ],
+  "mots": [
+   "activer mon compte",
+   "lettre reçue",
+   "validation",
+   "activation",
+   "recommandé reçu"
+  ],
+  "regles": [
+   "INS29",
+   "INS37",
+   "INS43",
+   "INS51",
+   "SOC59",
+   "TER16",
+   "INS44"
+  ],
+  "doute": ""
+ },
+ "ajouter-etablissement": {
+  "r": [
+   "Vous le créez dans l’espace de votre société, sous le même SIREN. Avant de valider, l’écran dit ce qu’il coûtera ou s’il est compris."
+  ],
+  "pas": [
+   "Ouvrez « Établissements », puis « Créer un établissement ».",
+   "Choisissez-le dans la liste proposée, ou tapez son NIC (les 5 derniers chiffres du SIRET).",
+   "Vérifiez son nom et son code, puis cochez ses activités.",
+   "Redonnez votre mot de passe, puis cliquez sur « Créer l’établissement »."
+  ],
+  "mots": [
+   "deuxième boutique",
+   "succursale",
+   "point de vente",
+   "nouveau local",
+   "multi-sites"
+  ],
+  "regles": [
+   "SOC43",
+   "SOC44",
+   "SOC46",
+   "ACT19",
+   "ABO34",
+   "SOC45"
+  ],
+  "doute": ""
+ },
+ "choisir-activites": {
+  "r": [
+   "Dans « Établissements », sur la fiche de l’établissement. Les six cases sont « Revente d’articles », « Objets d’occasion » (avec la première), « Restauration », « Hébergement », « Chantiers » et « Location ». Les services n’en demandent aucune. Une case déjà utilisée ne se décoche plus."
+  ],
+  "pas": [
+   "Ouvrez « Établissements », puis « Gérer » sur l’établissement.",
+   "Cochez les cases sous « Activités de l’établissement ».",
+   "Cliquez sur « Enregistrer les activités »."
+  ],
+  "mots": [
+   "métier",
+   "hôtel",
+   "bâtiment",
+   "friperie",
+   "stock",
+   "bar"
+  ],
+  "regles": [
+   "ACT18",
+   "ACT19",
+   "ACT20",
+   "ACT29",
+   "ACT35"
+  ],
+  "doute": ""
+ },
+ "reprendre-donnees": {
+  "r": [
+   "Les clients se reprennent par un fichier CSV, un tableau exporté en texte. Le stock, avec l’activité « Revente d’articles », se reprend par l’inventaire d’ouverture, avant la première vente d’un article suivi."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Clients », puis « Importer des clients ».",
+   "Remplissez le modèle, déposez-le, vérifiez l’aperçu, puis importez.",
+   "Ouvrez « Inventaire d’ouverture » : importez ou saisissez vos produits.",
+   "Cliquez sur « Valider l’inventaire »."
+  ],
+  "mots": [
+   "migration",
+   "changer de logiciel",
+   "Excel",
+   "transfert",
+   "importation",
+   "fichier clients"
+  ],
+  "regles": [
+   "CAT76",
+   "CAT78",
+   "ACS37",
+   "ACS41",
+   "ACT44"
+  ],
+  "doute": ""
+ },
+ "ajouter-logo": {
+  "r": [
+   "Vous le déposez dans les réglages « Factures et devis » de l’établissement. Il s’imprime en tête des factures, devis et avoirs en PDF émis ensuite, pas sur le ticket de caisse ni dans les e-mails."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Factures et devis ».",
+   "Cliquez sur « Déposer un logo ».",
+   "Choisissez une image PNG ou JPEG de 1 Mo au plus."
+  ],
+  "mots": [
+   "marque",
+   "en-tête",
+   "personnaliser",
+   "enseigne",
+   "charte graphique"
+  ],
+  "regles": [
+   "DOC63",
+   "EAF88"
+  ],
+  "doute": ""
+ },
+ "changer-fonctions": {
+  "r": [
+   "Dans « Abonnement », avec votre compte de propriétaire, pas depuis un poste reconnu d’un établissement. Un ajout s’ouvre le jour même. Un retrait prend effet le 1er du mois suivant, ou à la fin de l’année payée. Rien ne s’efface. « Charges » vient avec « TVA en temps réel » ou « Comptabilité » et reste tant que l’une est prise."
+  ],
+  "pas": [
+   "Cliquez sur « Changer vos fonctions et vos options ».",
+   "Ajoutez ou retirez les fonctions voulues.",
+   "Cliquez sur « Enregistrer le changement » et confirmez avec la double authentification."
+  ],
+  "mots": [
+   "module",
+   "abonnement à la carte",
+   "supprimer",
+   "activer",
+   "désactiver",
+   "formule"
+  ],
+  "regles": [
+   "AFO42",
+   "AFO43",
+   "AFO44",
+   "CEQ101",
+   "AFO32"
+  ],
+  "doute": ""
+ },
+ "payer-annee": {
+  "r": [
+   "Oui. Vous payez douze mois d’avance, avec 15 % de moins. Choisissez « À l’année » en vous abonnant, ou plus tard « Passer à l’année » dans « Abonnement » : cela commence le 1er du mois suivant.",
+   "L’année se renouvelle d’elle-même, après une annonce au moins un mois avant. Elle ne se rembourse pas quand vous arrêtez."
+  ],
+  "pas": [],
+  "mots": [
+   "annuel",
+   "remise",
+   "réduction",
+   "engagement",
+   "tarif à l’an"
+  ],
+  "regles": [
+   "AFO48",
+   "AFO49",
+   "AFO52",
+   "INS83"
+  ],
+  "doute": ""
+ },
+ "changer-moyen-paiement": {
+  "r": [
+   "Vous le changez avec votre compte de propriétaire, mais pas depuis un poste reconnu d’un établissement."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Sous « Moyen de paiement », cliquez sur « Changer ».",
+   "Choisissez « Carte » ou « Prélèvement SEPA ».",
+   "Confirmez avec la double authentification, puis terminez sur la page de Stripe."
+  ],
+  "mots": [
+   "CB",
+   "RIB",
+   "IBAN",
+   "mandat",
+   "carte expirée",
+   "coordonnées bancaires"
+  ],
+  "regles": [
+   "ABO58",
+   "ABO59",
+   "ABO64",
+   "CEQ101"
+  ],
+  "doute": "Le bouton « Changer » est lu sur l’écran de la maquette (N24.1), qui nomme un « Prestataire d’encaissement (fictif) » ; les règles nomment Stripe (ABO58)."
+ },
+ "paiement-abonnement-refuse": {
+  "r": [
+   "Rien ne se bloque tout de suite : réglez la facture par « Régler maintenant », dans « Abonnement », ou par virement.",
+   "Sans paiement 30 jours après l’échéance, la société passe en lecture seule : plus de vente, mais vos documents restent lisibles. Tout reprend dès que le paiement est confirmé.",
+   "Au tout premier paiement, un refus n’envoie aucun courrier : recommencez."
+  ],
+  "pas": [],
+  "mots": [
+   "impayé",
+   "carte rejetée",
+   "prélèvement rejeté",
+   "suspension",
+   "retard",
+   "solde insuffisant"
+  ],
+  "regles": [
+   "INS91",
+   "ABO62",
+   "ABO68",
+   "ABO70",
+   "ABO74",
+   "SOC18"
+  ],
+  "doute": ""
+ },
+ "factures-piliqi": {
+  "r": [
+   "Elles sont dans votre espace société, et chacune vous est aussi envoyée par e-mail le jour de son émission."
+  ],
+  "pas": [
+   "Ouvrez « Abonnement ».",
+   "Cliquez sur « Factures de PILIQI ».",
+   "Téléchargez la facture en PDF."
+  ],
+  "mots": [
+   "justificatif",
+   "reçu",
+   "ma comptabilité",
+   "facture d’abonnement",
+   "avoir"
+  ],
+  "regles": [
+   "ABO54",
+   "ABO60",
+   "ABO96"
+  ],
+  "doute": ""
+ },
+ "place-pleine": {
+  "r": [
+   "Vos nouvelles pièces d’achat et de charges sont refusées, mais rien ne s’efface. Les documents faits par PILIQI, les factures électroniques reçues et les fichiers que la loi demande, comme le livre de police, passent toujours. Votre comptable peut aussi déposer.",
+   "Ajoutez la fonction « Stockage » pour ne plus avoir de limite. PILIQI vous prévient dès 80 %."
+  ],
+  "pas": [],
+  "mots": [
+   "espace disque",
+   "quota",
+   "1 Go",
+   "mémoire saturée",
+   "envoi impossible",
+   "capacité"
+  ],
+  "regles": [
+   "PLD12",
+   "PLD13",
+   "PLD14",
+   "PLD16",
+   "PLD18",
+   "PLD21",
+   "PLD22"
+  ],
+  "doute": ""
+ },
+ "resilier": {
+  "r": [
+   "Vous résiliez en ligne, sans frais ni préavis, avec votre compte de propriétaire. Payé chaque mois, l’abonnement s’arrête à la fin du jour choisi. Payé à l’année, il va jusqu’au bout de l’année, ou s’arrête plus tôt sans remboursement."
+  ],
+  "pas": [
+   "Hors d’un poste reconnu, ouvrez « Abonnement », puis « Résilier l’abonnement ».",
+   "Choisissez la date de fin.",
+   "Retapez le nom de votre société.",
+   "Confirmez avec la double authentification."
+  ],
+  "mots": [
+   "arrêter",
+   "annuler",
+   "se désabonner",
+   "fermer mon compte",
+   "stopper"
+  ],
+  "regles": [
+   "ABO78",
+   "ABO64",
+   "CEQ101"
+  ],
+  "doute": ""
+ },
+ "mot-de-passe": {
+  "r": [
+   "Si vous êtes le propriétaire, vous recevez un lien par e-mail. Sinon, demandez au propriétaire de vous redonner l’accès, puis tapez vous-même votre nouveau mot de passe sur son écran."
+  ],
+  "pas": [
+   "Propriétaire : sur « Se connecter », cliquez sur « Mot de passe oublié ? ».",
+   "Saisissez votre adresse, puis « Envoyer le lien ».",
+   "Ouvrez le lien dans les 60 minutes et choisissez un nouveau mot de passe."
+  ],
+  "mots": [
+   "mdp",
+   "perdu",
+   "réinitialiser",
+   "connexion impossible",
+   "identifiant"
+  ],
+  "regles": [
+   "CNX61",
+   "CNX80",
+   "CNX81",
+   "CNX83"
+  ],
+  "doute": ""
+ },
+ "double-authentification": {
+  "r": [
+   "Vous la mettez en service dans « Votre profil ». Propriétaire et administrateurs : PILIQI la demande d’office à la première connexion."
+  ],
+  "pas": [
+   "Installez une application d’authentification sur votre téléphone.",
+   "Cliquez sur « Mettre en service » et donnez votre mot de passe.",
+   "Scannez le QR code, saisissez le code à six chiffres, puis « Activer ».",
+   "Gardez les dix codes de secours, montrés une seule fois, puis « Terminer »."
+  ],
+  "mots": [
+   "2FA",
+   "A2F",
+   "authentificateur",
+   "sécurité",
+   "validation en deux étapes"
+  ],
+  "regles": [
+   "CNX33",
+   "CNX34",
+   "CNX36",
+   "CNX37"
+  ],
+  "doute": ""
+ },
+ "telephone-perdu": {
+  "r": [
+   "Connectez-vous avec un de vos codes de secours : chacun sert une fois.",
+   "Plus aucun code ? Demandez la remise à zéro à qui peut vous redonner l’accès. Propriétaire : écrivez à l’éditeur, qui vous rend l’accès par un courrier recommandé au siège."
+  ],
+  "pas": [
+   "À la connexion, cliquez sur « Utiliser un code de secours ».",
+   "Dans « Votre profil », choisissez « Changer d’application », avec votre mot de passe et un autre code de secours."
+  ],
+  "mots": [
+   "smartphone volé",
+   "nouveau portable",
+   "2FA",
+   "authentificateur",
+   "téléphone cassé"
+  ],
+  "regles": [
+   "CNX33",
+   "CNX36",
+   "CNX38"
+  ],
+  "doute": ""
+ },
+ "changer-email": {
+  "r": [
+   "Vous la changez dans « Votre profil », si vous êtes le propriétaire : les autres comptes se connectent avec leur identifiant. L’ancienne adresse est prévenue."
+  ],
+  "pas": [
+   "Ouvrez « Votre profil », puis « Changer d’adresse ».",
+   "Saisissez la nouvelle adresse et votre mot de passe, puis « Envoyer le lien ».",
+   "Dans les 24 heures, ouvrez le lien reçu à la nouvelle adresse, connecté à votre compte."
+  ],
+  "mots": [
+   "courrier électronique",
+   "courriel",
+   "login",
+   "modifier",
+   "nouvelle messagerie"
+  ],
+  "regles": [
+   "CNX21",
+   "CNX53",
+   "CNX54",
+   "CNX61"
+  ],
+  "doute": ""
+ },
+ "ajouter-compte": {
+  "r": [
+   "Vous créez son compte dans « Équipe de l’établissement ». La personne choisit son mot de passe à sa première connexion, sur un poste reconnu.",
+   "Le forfait comprend un compte en plus de celui du propriétaire ; chaque autre s’ajoute au prix."
+  ],
+  "pas": [
+   "Au besoin, sur l’ordinateur de l’établissement, ouvrez « Postes reconnus », puis « Reconnaître ce navigateur ».",
+   "Ouvrez « Équipe de l’établissement », puis « Créer un compte ».",
+   "Saisissez le nom et choisissez « Vendeur » ou « Responsable ».",
+   "Cliquez sur « Créer le compte » et remettez l’identifiant en main propre."
+  ],
+  "mots": [
+   "employé",
+   "salarié",
+   "utilisateur",
+   "collaborateur",
+   "inviter",
+   "caissier"
+  ],
+  "regles": [
+   "CEQ49",
+   "CEQ53",
+   "CEQ72",
+   "CNX68",
+   "CNX70",
+   "CNX74",
+   "CNX76",
+   "AFO33",
+   "AFO37"
+  ],
+  "doute": "Le premier mot de passe d’un compte est son identifiant (CNX68) : la réponse ne le dit pas, pour ne pas le publier. L’éditeur dira s’il faut l’écrire ; l’écran de création l’annonce à celui qui crée le compte."
+ },
+ "choisir-autorisations": {
+  "r": [
+   "Vous cochez ses autorisations une à une. Le rôle ne fait que les précocher. Un responsable a déjà tous les droits courants dans son établissement."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Équipe de l’établissement ».",
+   "Sur le compte, cliquez sur « Rôle et autorisations ».",
+   "Cochez ou décochez les cases, puis « Enregistrer »."
+  ],
+  "mots": [
+   "habilitations",
+   "permissions",
+   "accès",
+   "restreindre",
+   "limiter un vendeur"
+  ],
+  "regles": [
+   "CEQ50",
+   "CEQ54",
+   "CEQ55"
+  ],
+  "doute": ""
+ },
+ "salarie-part": {
+  "r": [
+   "Retirez son compte : ses connexions se ferment aussitôt et l’historique garde son nom. S’il s’absente seulement, suspendez-le. Un compte suspendu compte encore dans l’abonnement jusqu’à son retrait."
+  ],
+  "pas": [
+   "Dans l’établissement, ouvrez « Équipe de l’établissement ».",
+   "Ouvrez les gestes de son compte, puis « Retirer de la société ».",
+   "Confirmez."
+  ],
+  "mots": [
+   "démission",
+   "licenciement",
+   "supprimer un utilisateur",
+   "ancien employé",
+   "désactiver",
+   "départ"
+  ],
+  "regles": [
+   "CEQ86",
+   "CEQ91",
+   "AFO38",
+   "CEQ75"
+  ],
+  "doute": ""
+ },
+ "vendre-caisse": {
+  "r": [
+   "La vente se fait dans « Caisse ». Votre première vente ouvre votre caisse.",
+   "Avant la validation de votre société, aucune vente n’est possible."
+  ],
+  "pas": [
+   "Ouvrez « Caisse ».",
+   "Ajoutez les articles avec « Ajouter un produit » ou « Ajouter un service ».",
+   "Choisissez le mode de paiement.",
+   "Touchez « Encaisser ».",
+   "Choisissez « Imprimer », « Envoyer par e-mail » ou, s’il est proposé, « Pas de ticket », puis « Valider »."
+  ],
+  "mots": [
+   "encaisser un client",
+   "comptoir",
+   "panier",
+   "ticket de caisse",
+   "point de vente"
+  ],
+  "regles": [
+   "CAC18",
+   "DRE14",
+   "PAI16",
+   "CAC100",
+   "CAC101",
+   "CAC102",
+   "INS51"
+  ],
+  "doute": ""
+ },
+ "vendre-sans-fiche": {
+  "r": [
+   "Oui. Vous vendez au « Client comptoir » : aucune fiche à créer. S’il veut ensuite une facture, vous saisissez alors le client.",
+   "À un client professionnel, vous devez une facture : créez sa fiche pendant la vente, avec « Nouveau client », sans quitter la caisse."
+  ],
+  "pas": [],
+  "mots": [
+   "client de passage",
+   "anonyme",
+   "sans nom",
+   "particulier inconnu",
+   "vente rapide"
+  ],
+  "regles": [
+   "CAT61",
+   "CAT64",
+   "CAT75",
+   "DOC123",
+   "DOC128"
+  ],
+  "doute": ""
+ },
+ "remise": {
+  "r": [
+   "À la caisse, la remise se fait sur un article ou sur le total. Sur le total, elle se saisit en % ou en euros.",
+   "PILIQI peut aussi proposer une remise de fidélité à un client connu, selon le seuil que vous avez réglé."
+  ],
+  "pas": [
+   "Ajoutez les articles à la vente.",
+   "Saisissez la remise sur la ligne ou sur le total.",
+   "Touchez « Encaisser »."
+  ],
+  "mots": [
+   "réduction",
+   "rabais",
+   "promo",
+   "geste commercial",
+   "ristourne",
+   "baisser le prix"
+  ],
+  "regles": [
+   "PTV76",
+   "PTV77",
+   "CAT83",
+   "CAC18"
+  ],
+  "doute": ""
+ },
+ "deux-modes": {
+  "r": [
+   "Oui. Vous encaissez en un ou plusieurs modes, d’un seul geste. La somme des parts doit égaler le total. La monnaie se rend seulement sur les espèces.",
+   "Au-delà de 1 000 € TTC, aucune part ne se paie en espèces, sauf, sous conditions, pour un client domicilié hors de France."
+  ],
+  "pas": [
+   "Dans « Caisse », ajoutez les articles.",
+   "Saisissez le premier mode et son montant.",
+   "Touchez « Ajouter un mode de paiement » pour le reste.",
+   "Touchez « Encaisser »."
+  ],
+  "mots": [
+   "paiement mixte",
+   "moitié carte moitié liquide",
+   "partager le paiement",
+   "plusieurs moyens",
+   "chèque et CB"
+  ],
+  "regles": [
+   "PAI16",
+   "PAI18",
+   "CAC18",
+   "PAI26",
+   "PAI27"
+  ],
+  "doute": ""
+ },
+ "especes-maximum": {
+  "r": [
+   "Jusqu’à 1 000 € TTC par vente, 1 000 € compris. Au-delà, rien ne se paie en espèces, même en partie : choisissez un autre moyen.",
+   "La limite monte à 10 000 € pour un particulier ou le client comptoir dont le domicile fiscal est hors de France, et qui n’achète pas pour son métier. Vous cochez la case prévue, après avoir vu un justificatif."
+  ],
+  "pas": [],
+  "mots": [
+   "liquide",
+   "cash",
+   "plafond",
+   "billets",
+   "touriste étranger",
+   "limite légale"
+  ],
+  "regles": [
+   "PAI26",
+   "PAI27",
+   "PAI28"
+  ],
+  "doute": ""
+ },
+ "titres-restaurant": {
+  "r": [
+   "La caisse les propose d’office. Elle vous avertit, sans bloquer, au-delà du plafond journalier des titres-restaurant, ou s’ils servent un dimanche ou un jour férié. Elle ne contrôle pas les produits payés ainsi."
+  ],
+  "pas": [
+   "Dans « Caisse », choisissez titre-restaurant ou chèque-vacances comme mode de paiement.",
+   "Complétez avec un autre mode si besoin.",
+   "Touchez « Encaisser ».",
+   "Pour ne plus les proposer, retirez-les dans « Réglages de la caisse », puis « Enregistrer »."
+  ],
+  "mots": [
+   "ticket resto",
+   "Swile",
+   "Edenred",
+   "ANCV",
+   "carte déjeuner"
+  ],
+  "regles": [
+   "PAI17",
+   "PAI16",
+   "CAC19",
+   "CAC20",
+   "CAC21",
+   "CAC24"
+  ],
+  "doute": "LOI76 : les produits payables changent en 2027, puis le dimanche et les plafonds en 2028 ; l’avertissement du dimanche sera alors à revoir."
+ },
+ "erreur-ticket": {
+  "r": [
+   "Un ticket encaissé ne se modifie pas : un avoir annule tout ou partie de la vente, puis vous la refaites si besoin.",
+   "Seul le mode de paiement est faux ? Dans « Factures », sur le ticket, touchez « Contre-passer », avec le motif « Erreur de saisie », puis enregistrez le bon avec « Encaisser »."
+  ],
+  "pas": [
+   "Ouvrez « Caisse », puis « Retrouver un ticket ».",
+   "Sur ce ticket, touchez « Retour d’articles ».",
+   "Choisissez les lignes, le motif, puis « Avoir » ou « Remboursement ».",
+   "Touchez « Émettre l’avoir »."
+  ],
+  "mots": [
+   "annuler une vente",
+   "ticket faux",
+   "mauvais prix",
+   "supprimer un ticket",
+   "rectifier"
+  ],
+  "regles": [
+   "DOC16",
+   "DOC123",
+   "PAI59",
+   "PAI28",
+   "PAI53",
+   "PAI55",
+   "PAI56"
+  ],
+  "doute": ""
+ },
+ "article-rapporte": {
+  "r": [
+   "Faites un avoir : il remet en stock ce qui revient et paie d’abord ce que le client doit sur cette vente. Le reste se rend en argent (« Remboursement ») ou en crédit (« Avoir »), un bon d’avoir pour un client sans fiche.",
+   "Vente annulée pour rétractation ou défaut de conformité : remboursez par le mode de paiement d’origine, sauf accord exprès du client."
+  ],
+  "pas": [
+   "Ouvrez « Caisse », « Retrouver un ticket », puis « Retour d’articles ».",
+   "Choisissez les articles, le motif et la façon de rendre.",
+   "Touchez « Émettre l’avoir »."
+  ],
+  "mots": [
+   "échange",
+   "reprise de marchandise",
+   "bon d’achat",
+   "rendre",
+   "marchandise défectueuse"
+  ],
+  "regles": [
+   "PAI59",
+   "PAI60",
+   "PAI61",
+   "PAI65",
+   "PAI69"
+  ],
+  "doute": ""
+ },
+ "facture-apres-ticket": {
+  "r": [
+   "Vous transformez le ticket en facture, sans refaire la vente. Le ticket doit être entièrement payé, sans avoir ni détaxe, et pas déjà transformé. La facture garde les mêmes articles et les mêmes prix."
+  ],
+  "pas": [
+   "Ouvrez « Caisse », puis « Retrouver un ticket ».",
+   "Retrouvez le ticket par son numéro.",
+   "Touchez « Transformer en facture ».",
+   "Saisissez le client, puis confirmez."
+  ],
+  "mots": [
+   "note de frais",
+   "justificatif",
+   "facture pour entreprise",
+   "facturette",
+   "après coup"
+  ],
+  "regles": [
+   "DOC122",
+   "DOC123",
+   "DOC124",
+   "DOC127"
+  ],
+  "doute": ""
+ },
+ "cloturer-journee": {
+  "r": [
+   "La clôture produit le ticket Z, le récapitulatif de la journée, et abandonne les ventes en attente. Ensuite, jusqu’à minuit, plus aucune vente, facture, avoir ni remboursement n’est possible.",
+   "Pour compter vos espèces, fermez d’abord votre caisse avec « Fermer ma caisse »."
+  ],
+  "pas": [
+   "Ouvrez « Clôtures de caisse ».",
+   "Touchez « Clôturer la journée ».",
+   "Confirmez."
+  ],
+  "mots": [
+   "fermer le soir",
+   "fin de journée",
+   "Z de caisse",
+   "arrêter la caisse"
+  ],
+  "regles": [
+   "CAC38",
+   "CAC45",
+   "CAC46",
+   "CAC27",
+   "CAC34",
+   "CAC28",
+   "CAC76"
+  ],
+  "doute": ""
+ },
+ "ecart-especes": {
+  "r": [
+   "Comptez vos espèces à la fermeture de votre caisse. PILIQI garde l’écart avec votre note sur le relevé. Aucune vente ne change.",
+   "Les espèces attendues comprennent le fond de caisse : vérifiez son montant dans « Réglages de la caisse »."
+  ],
+  "pas": [
+   "Ouvrez « Ma caisse » ou « Les caisses ».",
+   "Au moment de fermer votre caisse, touchez « Compter ».",
+   "Saisissez les espèces comptées et une note.",
+   "Touchez « Enregistrer le comptage »."
+  ],
+  "mots": [
+   "trou de caisse",
+   "erreur de monnaie",
+   "il manque de l’argent",
+   "liquide en trop",
+   "différence"
+  ],
+  "regles": [
+   "CAC28",
+   "CAC26",
+   "CAC84"
+  ],
+  "doute": "Les règles ne disent pas ce qu’il faut faire après un écart."
+ },
+ "cloture-oubliee": {
+  "r": [
+   "Rien à faire. Sans clôture de votre part, PILIQI clôture la journée après minuit, ferme les caisses restées ouvertes et produit le ticket Z. Les journées manquées sont rattrapées dans l’ordre.",
+   "Les espèces ne sont alors pas comptées, et les ventes restées en attente sont abandonnées."
+  ],
+  "pas": [],
+  "mots": [
+   "caisse restée ouverte",
+   "pas fermé",
+   "automatique",
+   "oubli du Z",
+   "veille"
+  ],
+  "regles": [
+   "CAC47",
+   "CAC38",
+   "CAC48",
+   "CAC28",
+   "CAC27",
+   "CAC34"
+  ],
+  "doute": ""
+ },
+ "retrouver-ticket-z": {
+  "r": [
+   "Dans « Clôtures de caisse ». Chaque journée y a son ticket Z. Il est numéroté et ne se modifie ni ne se supprime. Il se garde dix ans."
+  ],
+  "pas": [
+   "Ouvrez « Clôtures de caisse ».",
+   "Choisissez la journée voulue.",
+   "Touchez « Télécharger le PDF »."
+  ],
+  "mots": [
+   "rapport journalier",
+   "historique",
+   "réimprimer",
+   "archives",
+   "comptable demande le Z"
+  ],
+  "regles": [
+   "CAC76",
+   "CAC48",
+   "CSE16",
+   "CAC65"
+  ],
+  "doute": ""
+ },
+ "controle-fiscal": {
+  "r": [
+   "Pour votre caisse, présentez l’attestation individuelle de l’éditeur et son volet 2 signé. Vos tickets Z sont dans « Clôtures de caisse », les archives dans « Caisse sécurisée ».",
+   "Avec la fonction « Comptabilité », ajoutez le fichier des écritures (FEC), la copie de votre comptabilité, pour un exercice clos tenu dans PILIQI."
+  ],
+  "pas": [
+   "Ouvrez « Caisse sécurisée », puis « Attestation ».",
+   "Téléchargez l’attestation et le volet 2 signé.",
+   "Pour le FEC, dans l’espace de la société, ouvrez « Fichier des écritures », puis « Produire le FEC »."
+  ],
+  "mots": [
+   "inspecteur des impôts",
+   "vérification",
+   "administration fiscale",
+   "preuve",
+   "justificatif de conformité"
+  ],
+  "regles": [
+   "CAC114",
+   "CAC115",
+   "CAC118",
+   "CAC76",
+   "CAC66",
+   "AFO23",
+   "CPT14",
+   "CPT72"
+  ],
+  "doute": "LOI64 : il n’est pas confirmé que l’attestation individuelle de l’éditeur suffise encore après le 31/12/2026 (un certificat d’organisme pourrait être exigé). La liste de ce qu’un contrôle demande n’est pas écrite dans les règles."
+ },
+ "materiel": {
+  "r": [
+   "PILIQI s’ouvre dans votre navigateur, même sur un téléphone, sans application à installer. Il faut une connexion Internet : sans elle, la vente ne s’enregistre pas tout de suite.",
+   "Le ticket de 80 mm s’imprime depuis votre navigateur. Vous pouvez ajouter les articles avec une douchette (lecteur de code-barres). La carte bancaire se paie sur votre propre terminal de paiement."
+  ],
+  "pas": [],
+  "mots": [
+   "imprimante",
+   "scanner",
+   "TPE",
+   "équipement",
+   "ordinateur"
+  ],
+  "regles": [
+   "ECR36",
+   "CAC29",
+   "CAC104",
+   "DOC139",
+   "CAT72",
+   "PAI16"
+  ],
+  "doute": "Aucune règle ne liste les modèles compatibles d’imprimante ou de douchette, ni le tiroir-caisse."
+ },
+ "faire-devis": {
+  "r": [
+   "Un devis se prépare en brouillon dans « Devis », puis s’émet une fois votre société validée et son régime de TVA choisi. Pour l’envoyer par e-mail depuis PILIQI, il faut la fonction « Devis en ligne »."
+  ],
+  "pas": [
+   "Ouvrez « Devis », puis « Nouveau devis ».",
+   "Choisissez le client et ajoutez vos produits ou services.",
+   "Cliquez sur « Créer » pour garder le brouillon.",
+   "Cliquez sur « Émettre » pour le numéroter et le remettre à votre client."
+  ],
+  "mots": [
+   "chiffrage",
+   "estimation",
+   "proposition de prix",
+   "offre commerciale"
+  ],
+  "regles": [
+   "DVS20",
+   "DVS27",
+   "DVS29",
+   "AFO21",
+   "DVS73",
+   "INS51"
+  ],
+  "doute": ""
+ },
+ "devis-accepte": {
+  "r": [
+   "Avec la fonction « Devis en ligne », votre client répond depuis un lien reçu par e-mail. Il peut aussi refuser, et vous êtes prévenu. Sans cette fonction, vous notez son accord sur le devis."
+  ],
+  "pas": [
+   "Ouvrez le devis, puis « Envoyer par e-mail ».",
+   "Votre client ouvre le lien et lit le devis.",
+   "Il tape son nom, coche « Bon pour accord » et choisit « Vérifier ma réponse ».",
+   "Il confirme son acceptation."
+  ],
+  "mots": [
+   "signature",
+   "signer à distance",
+   "valider un devis"
+  ],
+  "regles": [
+   "DVS38",
+   "DVS40",
+   "DVS41",
+   "DVS53",
+   "DVS73",
+   "AFO21"
+  ],
+  "doute": ""
+ },
+ "devis-en-facture": {
+  "r": [
+   "Un devis accepté devient une facture en un geste, avec ses lignes et ses prix, une seule fois. Pour un chantier, vous facturez par situations, selon l’avancement des travaux."
+  ],
+  "pas": [
+   "Ouvrez le devis dans « Devis ».",
+   "Si son acceptation n’est pas encore enregistrée, choisissez « Noter l’acceptation ».",
+   "Cliquez sur « Transformer en facture ».",
+   "Relisez la facture, puis « Émettre »."
+  ],
+  "mots": [
+   "convertir",
+   "conversion",
+   "devis signé",
+   "bon pour accord"
+  ],
+  "regles": [
+   "DVS53",
+   "DVS70",
+   "DVS71",
+   "DOC25",
+   "HCL72"
+  ],
+  "doute": "Les règles ne disent pas en toutes lettres que « Transformer en facture » crée un brouillon : c’est déduit des tables écrites (aucune série de numéros)."
+ },
+ "demander-acompte": {
+  "r": [
+   "PILIQI enregistre l’acompte reçu sur un devis émis ou accepté, puis la facture finale le déduit. Un professionnel reçoit une facture d’acompte, un particulier un reçu. Un devis ne se paie pas en ligne. Signé chez un particulier, il ne reçoit aucun paiement pendant sept jours, sauf intervention urgente."
+  ],
+  "pas": [
+   "Faites et émettez le devis.",
+   "Une fois l’argent reçu, ouvrez « Paiements », puis « Encaisser un acompte ».",
+   "Indiquez le devis, le montant et le mode de paiement.",
+   "Validez avec « Encaisser l’acompte »."
+  ],
+  "mots": [
+   "arrhes",
+   "avance",
+   "provision",
+   "versement à la commande"
+  ],
+  "regles": [
+   "PAI37",
+   "PAI42",
+   "PAI48",
+   "DOC110",
+   "DOC114",
+   "PAI47",
+   "DVS68"
+  ],
+  "doute": "Les règles ne décrivent aucun document de « demande d’acompte » : la réponse parle de l’enregistrement de l’acompte reçu."
+ },
+ "faire-facture": {
+  "r": [
+   "Une facture se prépare dans « Factures » et reçoit son numéro à l’émission. Une fois émise, elle ne change plus. Votre société doit d’abord être validée."
+  ],
+  "pas": [
+   "Ouvrez « Factures », puis « Nouvelle facture ».",
+   "Choisissez le client et ajoutez vos produits ou services.",
+   "Cliquez sur « Créer », relisez, puis « Émettre ».",
+   "Si le client paie aussitôt, choisissez « Émettre et encaisser »."
+  ],
+  "mots": [
+   "facturer",
+   "établir une note",
+   "facturation"
+  ],
+  "regles": [
+   "DOC16",
+   "DOC25",
+   "DOC103",
+   "INS51"
+  ],
+  "doute": "La place d’« Émettre et encaisser » (brouillon ou écran de création) dépend de l’écran."
+ },
+ "corriger-facture": {
+  "r": [
+   "Une facture émise ne se modifie pas : vous la corrigez par un avoir, le document qui l’annule en tout ou en partie. Si besoin, vous faites ensuite une nouvelle facture juste."
+  ],
+  "pas": [
+   "Ouvrez « Avoirs », puis « Nouvel avoir ».",
+   "Choisissez la facture et ce qui doit être corrigé.",
+   "Pour la somme qui reste au client, choisissez « Avoir » ou « Remboursement ».",
+   "Cliquez sur « Émettre l’avoir »."
+  ],
+  "mots": [
+   "erreur",
+   "modifier",
+   "mauvais montant",
+   "rectifier",
+   "annulation"
+  ],
+  "regles": [
+   "DOC16",
+   "PAI59",
+   "FEL110"
+  ],
+  "doute": ""
+ },
+ "supprimer-facture": {
+  "r": [
+   "Non, pas une facture émise : elle ne change plus et ne se supprime pas. Pour l’annuler, faites un avoir.",
+   "Une facture encore en brouillon, sans numéro, se supprime en entier, d’un geste."
+  ],
+  "pas": [],
+  "mots": [
+   "effacer",
+   "enlever",
+   "retirer",
+   "détruire"
+  ],
+  "regles": [
+   "DOC16",
+   "DOC25"
+  ],
+  "doute": ""
+ },
+ "avoir-rembourse": {
+  "r": [
+   "Non. PILIQI ne fait aucune opération de banque : vous rendez l’argent vous-même à votre client, puis vous notez le remboursement, avec son mode, sa date, son montant et sa référence.",
+   "Vous le notez avec l’avoir, ou plus tard avec « Rembourser ». Le crédit de l’avoir règle d’abord ce qui reste dû sur la facture corrigée."
+  ],
+  "pas": [],
+  "mots": [
+   "rendre l’argent",
+   "virement automatique",
+   "restitution",
+   "retour d’article"
+  ],
+  "regles": [
+   "PAI59",
+   "PAI61",
+   "PAI62"
+  ],
+  "doute": ""
+ },
+ "avoir-en-credit": {
+  "r": [
+   "Il règle d’abord ce qui reste dû sur la facture corrigée, puis les autres factures impayées du client, de la plus ancienne à la plus récente. Ce qui reste demeure à son crédit.",
+   "Pour une vente sans fiche client, l’avoir sert de bon d’avoir, à utiliser sur une prochaine vente à la caisse. Vous pouvez aussi rembourser le crédit restant."
+  ],
+  "pas": [],
+  "mots": [
+   "solde client",
+   "avance à déduire",
+   "à valoir",
+   "note de crédit"
+  ],
+  "regles": [
+   "PAI59",
+   "PAI60",
+   "PAI62",
+   "PAI69"
+  ],
+  "doute": ""
+ },
+ "facture-repetee": {
+  "r": [
+   "Créez un modèle répété : PILIQI prépare un brouillon à chaque date prévue, et vous l’émettez. Aucune facture ne s’émet d’elle-même."
+  ],
+  "pas": [
+   "Ouvrez « Factures », puis « Modèles répétés » et « Nouveau modèle ».",
+   "Choisissez le client, les lignes, le rythme et la première date.",
+   "Cliquez sur « Créer le modèle ».",
+   "Le moment venu, relisez le brouillon dans « À émettre ».",
+   "Cochez-le, puis « Émettre la sélection »."
+  ],
+  "mots": [
+   "abonnement",
+   "récurrente",
+   "loyer",
+   "forfait mensuel",
+   "automatique"
+  ],
+  "regles": [
+   "DOC116",
+   "DOC117",
+   "DOC121"
+  ],
+  "doute": ""
+ },
+ "bon-de-livraison": {
+  "r": [
+   "Le bon de livraison s’imprime depuis une facture émise, ou un devis accepté, qui contient des biens. Il ne montre pas les prix. PILIQI n’en garde rien : conservez l’exemplaire signé."
+  ],
+  "pas": [
+   "Ouvrez la facture ou le devis.",
+   "Choisissez « Imprimer un bon de livraison ».",
+   "Réduisez au besoin les quantités livrées, puis imprimez.",
+   "Faites signer votre client."
+  ],
+  "mots": [
+   "BL",
+   "bordereau",
+   "réception de marchandise",
+   "colis"
+  ],
+  "regles": [
+   "DOC130"
+  ],
+  "doute": ""
+ },
+ "numero-facture": {
+  "r": [
+   "Non. PILIQI numérote chaque facture à son émission, à la suite et sans trou. Chaque établissement a sa série, année par année, par exemple « FAC-MTR-2027-000123 ».",
+   "Un brouillon n’a pas encore de numéro : vous pouvez le modifier ou le supprimer."
+  ],
+  "pas": [],
+  "mots": [
+   "numérotation",
+   "séquence",
+   "référence",
+   "compteur"
+  ],
+  "regles": [
+   "DOC25",
+   "DOC28",
+   "DOC29",
+   "DOC34"
+  ],
+  "doute": ""
+ },
+ "envoyer-facture": {
+  "r": [
+   "La facture part par e-mail depuis sa fiche, avec son PDF. Quand elle doit passer par la plateforme agréée (le service des factures électroniques), l’e-mail ne la remplace pas."
+  ],
+  "pas": [
+   "Ouvrez la facture dans « Factures ».",
+   "Choisissez « Envoyer par e-mail ».",
+   "Vérifiez le destinataire et le message ; cochez « M’envoyer une copie » si vous le voulez.",
+   "Confirmez l’envoi."
+  ],
+  "mots": [
+   "courrier électronique",
+   "courriel",
+   "transmettre",
+   "pièce jointe"
+  ],
+  "regles": [
+   "EAF26",
+   "EAF29",
+   "EAF31"
+  ],
+  "doute": ""
+ },
+ "relancer": {
+  "r": [
+   "Sur la facture, « Relancer » envoie par e-mail un rappel de ce qui reste à payer. PILIQI peut aussi relancer de lui-même, avec vos délais et vos textes ; les particuliers, si vous le cochez."
+  ],
+  "pas": [
+   "Ouvrez « Factures », puis la facture impayée.",
+   "Cliquez sur « Relancer ».",
+   "Pour l’automatique, ouvrez « Relances », réglez, puis « Enregistrer »."
+  ],
+  "mots": [
+   "impayé",
+   "retard",
+   "retardataire",
+   "recouvrement",
+   "débiteur"
+  ],
+  "regles": [
+   "EAF18",
+   "EAF19",
+   "CAT66",
+   "CAT67"
+  ],
+  "doute": ""
+ },
+ "mentions-obligatoires": {
+  "r": [
+   "PILIQI imprime les mentions à partir de vos informations : identité de votre société, fiche du client et réglages. À vous de les compléter.",
+   "Pour un professionnel, il ajoute les pénalités de retard, l’indemnité de 40 € et l’absence d’escompte (remise pour paiement anticipé). Sans adresse du client, la facture ne s’émet pas."
+  ],
+  "pas": [],
+  "mots": [
+   "SIRET",
+   "conformité",
+   "mentions légales",
+   "pied de page",
+   "TVA intracommunautaire"
+  ],
+  "regles": [
+   "DOC18",
+   "DOC45",
+   "DOC46",
+   "DOC62"
+  ],
+  "doute": "Les règles ne promettent pas que toute mention est couverte dans chaque cas (assurance obligatoire pour les chantiers, par exemple) : la réponse ne dit pas « toutes »."
+ },
+ "aspect-factures": {
+  "r": [
+   "Vous pouvez y ajouter le logo de votre établissement, dans « Factures et devis », avec « Déposer un logo ».",
+   "Il s’imprime en haut des documents au format A4, pas sur le ticket imprimé à la caisse. Il vaut pour les documents émis ensuite : les anciens ne changent pas."
+  ],
+  "pas": [],
+  "mots": [
+   "personnaliser",
+   "couleurs",
+   "modèle",
+   "mise en page",
+   "design"
+  ],
+  "regles": [
+   "DOC63",
+   "CAC104"
+  ],
+  "doute": "Les règles ne prévoient que le logo ; elles ne disent pas en toutes lettres que couleurs et mise en page ne se changent pas."
+ },
+ "enregistrer-paiement": {
+  "r": [
+   "Le paiement s’enregistre depuis « Paiements », avec son mode et sa date de réception, ou depuis la facture avec « Encaisser »."
+  ],
+  "pas": [
+   "Ouvrez « Paiements », puis « Nouveau paiement ».",
+   "Choisissez le client et les factures réglées.",
+   "Indiquez le montant, le mode et la date de réception.",
+   "Cliquez sur « Créer »."
+  ],
+  "mots": [
+   "virement",
+   "chèque",
+   "espèces",
+   "règlement",
+   "encaissement"
+  ],
+  "regles": [
+   "PAI14",
+   "PAI16",
+   "PAI21",
+   "DOC106"
+  ],
+  "doute": ""
+ },
+ "payer-par-lien": {
+  "r": [
+   "Connectez d’abord votre compte Stripe, le prestataire de paiement. Votre client paie ensuite par carte, Apple Pay ou Google Pay."
+  ],
+  "pas": [
+   "Ouvrez la facture émise.",
+   "Choisissez « Envoyer par e-mail » et laissez cochée « Joindre le lien de paiement en ligne ».",
+   "Pour donner le lien vous-même, ouvrez « Lien de paiement », puis « Créer le lien ».",
+   "Sur place, faites scanner le QR code affiché."
+  ],
+  "mots": [
+   "carte bancaire à distance",
+   "payer en ligne",
+   "URL",
+   "CB"
+  ],
+  "regles": [
+   "IPL16",
+   "IPL17",
+   "IPL33",
+   "IPL34"
+  ],
+  "doute": ""
+ },
+ "connecter-stripe": {
+  "r": [
+   "La connexion se fait dans « Intégrations », depuis votre compte de propriétaire, une fois la société validée et son régime de TVA choisi."
+  ],
+  "pas": [
+   "Ouvrez « Intégrations » et cochez l’acceptation de la commission.",
+   "Cliquez sur « Connecter votre compte Stripe » et passez la double authentification.",
+   "Chez Stripe, choisissez votre compte ou créez-en un.",
+   "De retour, cochez que ce compte est celui de votre société, puis « Confirmer »."
+  ],
+  "mots": [
+   "brancher",
+   "paiement en ligne",
+   "prestataire",
+   "activer la carte"
+  ],
+  "regles": [
+   "IPL23",
+   "IPL24",
+   "IPL25"
+  ],
+  "doute": ""
+ },
+ "cout-lien": {
+  "r": [
+   "Chaque paiement réussi par un lien coûte 0,22 € TTC pour PILIQI, en plus des frais de Stripe. PILIQI ne prend rien sur un paiement qui n’aboutit pas.",
+   "Votre client ne paie rien de plus. Un acompte puis un solde payés par lien comptent pour deux paiements."
+  ],
+  "pas": [],
+  "mots": [
+   "tarif",
+   "commission",
+   "frais bancaires",
+   "prix de la transaction"
+  ],
+  "regles": [
+   "COP20",
+   "COP22",
+   "IPL49",
+   "PAI38"
+  ],
+  "doute": "Les frais de Stripe ne sont pas chiffrés dans les règles."
+ },
+ "argent-du-lien": {
+  "r": [
+   "PILIQI ne fixe pas cette date : l’argent va sur votre compte Stripe, puis Stripe le verse à votre banque. Vous suivez ces versements dans votre espace Stripe.",
+   "Dès que Stripe confirme que la somme est à votre disposition, PILIQI enregistre le paiement sur la facture."
+  ],
+  "pas": [],
+  "mots": [
+   "délai",
+   "virement",
+   "versement",
+   "RIB",
+   "encaissement"
+  ],
+  "regles": [
+   "IPL16",
+   "IPL18",
+   "IPL41",
+   "IPL48"
+  ],
+  "doute": "Aucun délai de versement de Stripe vers la banque n’est écrit dans les règles : la réponse ne donne aucune date."
+ },
+ "paiement-conteste": {
+  "r": [
+   "Payé par lien : quand Stripe retire la somme, PILIQI annule de lui-même le paiement. La facture redevient due et vous êtes prévenu. Si la somme vous est rendue, un nouveau paiement s’enregistre.",
+   "Payé sur votre terminal : ouvrez le paiement dans « Paiements », puis « Contre-passer » (annuler par un paiement inverse), motif « Paiement par carte contesté »."
+  ],
+  "pas": [],
+  "mots": [
+   "litige",
+   "opposition",
+   "fraude",
+   "rétrofacturation",
+   "chargeback"
+  ],
+  "regles": [
+   "IPL45",
+   "PAI35",
+   "PAI53",
+   "PAI55"
+  ],
+  "doute": "Les règles ne disent pas comment répondre à la banque du client (dans Stripe ou auprès de sa propre banque)."
+ },
+ "cheque-impaye": {
+  "r": [
+   "Ouvrez le paiement dans « Paiements », choisissez « Contre-passer » (un paiement inverse), motif « Chèque impayé », à la date du rejet. La facture redevient due : relancez votre client.",
+   "Les frais de rejet ne se retiennent sur aucun paiement. Pour les faire payer, facturez-les à part."
+  ],
+  "pas": [],
+  "mots": [
+   "sans provision",
+   "rejet bancaire",
+   "chèque refusé",
+   "chèque en bois"
+  ],
+  "regles": [
+   "PAI53",
+   "PAI55",
+   "PAI56",
+   "PAI57",
+   "PAI74"
+  ],
+  "doute": ""
+ },
+ "corriger-paiement": {
+  "r": [
+   "Un paiement ne se modifie pas : vous l’annulez par un paiement inverse, puis vous saisissez le bon. Un paiement en ligne ne s’annule pas ainsi à la main."
+  ],
+  "pas": [
+   "Ouvrez le paiement dans « Paiements ».",
+   "Choisissez « Contre-passer », motif « Erreur de saisie ».",
+   "Gardez la date du paiement à corriger.",
+   "Saisissez le bon avec « Nouveau paiement »."
+  ],
+  "mots": [
+   "erreur de montant",
+   "mauvais mode",
+   "supprimer",
+   "modifier"
+  ],
+  "regles": [
+   "PAI53",
+   "PAI55",
+   "PAI56",
+   "IPL46"
+  ],
+  "doute": "Un paiement en ligne se contre-passe à la main dans un cas rare (compte Stripe débranché), non mentionné."
+ },
+ "emettre-quand": {
+  "r": [
+   "Depuis le 1er septembre 2026 pour les grandes entreprises et les entreprises de taille intermédiaire, à partir du 1er septembre 2027 pour les PME et les microentreprises. Vous pouvez commencer plus tôt.",
+   "Cela vaut avec un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion."
+  ],
+  "pas": [],
+  "mots": [
+   "obligation",
+   "calendrier",
+   "échéance",
+   "réforme",
+   "date limite"
+  ],
+  "regles": [
+   "FEL15",
+   "FEL17"
+  ],
+  "doute": ""
+ },
+ "activer-electronique": {
+  "r": [
+   "La connexion se fait une fois pour toute la société, depuis votre compte de propriétaire. Rien ne part ni n’arrive avant l’accord signé, et rien ne part avant la validation de votre société."
+  ],
+  "pas": [
+   "Ouvrez « Facture électronique ».",
+   "Si la page vous la demande, indiquez la taille de votre entreprise avec « Déclarer la taille ».",
+   "Cliquez sur « Connecter » et redonnez votre mot de passe.",
+   "Signez l’accord chez SUPER PDP, la plateforme agréée : représentant légal ou personne mandatée."
+  ],
+  "mots": [
+   "activer",
+   "paramétrer",
+   "Factur-X",
+   "inscription à l’annuaire",
+   "e-invoicing"
+  ],
+  "regles": [
+   "FEL14",
+   "FEL22",
+   "FEL23",
+   "FEL27",
+   "SOC73"
+  ],
+  "doute": "L’ordre entre la déclaration de la taille et la connexion n’est pas imposé par les règles lues ; « Déclarer la taille » ne concerne que les sociétés ayant un établissement dans un territoire de la TVA."
+ },
+ "ventes-particuliers": {
+  "r": [
+   "Oui, par l’e-reporting, la déclaration de ce qui ne passe pas en facture électronique. Dès la date où vous devez émettre en électronique, une fois la société connectée, PILIQI transmet les ventes de chaque journée et les paiements des services (sauf si votre TVA est due dès la facture). Suivez-les dans « E-reporting ».",
+   "Restent à part certaines activités exonérées, comme les soins, et les établissements de Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon."
+  ],
+  "pas": [],
+  "mots": [
+   "B2C",
+   "tickets de caisse",
+   "administration fiscale",
+   "transmission des recettes"
+  ],
+  "regles": [
+   "FEL14",
+   "FEL23",
+   "FEL55",
+   "FEL61",
+   "FEL92",
+   "FEL94",
+   "FEL100",
+   "FEL17"
+  ],
+  "doute": "La date de départ de l’e-reporting se déduit de FEL100 et de l’écran N9.1 ; les règles ne disent pas s’il commence plus tôt pour une société qui anticipe l’émission."
+ },
+ "facture-rejetee": {
+  "r": [
+   "Rejetée ou refusée par votre client : sur la facture, « Annuler et refaire » crée un avoir interne et prépare la nouvelle, à corriger puis émettre.",
+   "Erreur d’adresse de réception : quand votre client l’a corrigée, « Retransmettre ». « Refusée par la conversion » (à l’envoi) : corrigez les données d’envoi, puis « Redéposer ». Après une panne, PILIQI réessaie de lui-même."
+  ],
+  "pas": [],
+  "mots": [
+   "statut",
+   "erreur de transmission",
+   "refus du client",
+   "facture bloquée"
+  ],
+  "regles": [
+   "FEL110",
+   "FEL111",
+   "FEL113",
+   "FEL114"
+  ],
+  "doute": ""
+ },
+ "factures-recues": {
+  "r": [
+   "Une fois la société connectée, vos factures électroniques arrivent dans « Factures d’achat », onglet « Reçues », de l’établissement concerné. Chaque établissement a sa propre adresse de réception.",
+   "Quand le destinataire n’est pas certain, la facture attend dans « À attribuer », sur la page « Facture électronique » de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "achats",
+   "boîte de réception",
+   "factures entrantes",
+   "plateforme agréée"
+  ],
+  "regles": [
+   "FEL14",
+   "FEL23",
+   "FEL30",
+   "FEL31",
+   "FEL37",
+   "FEL120",
+   "FEL15"
+  ],
+  "doute": ""
+ },
+ "facturer-mairie": {
+  "r": [
+   "Enregistrez-la comme « Entité publique », puis facturez-la. Tant que la plateforme agréée ne la transmet pas, vous la déposez sur Chorus Pro, le portail des factures publiques : PILIQI vous le dit."
+  ],
+  "pas": [
+   "Ouvrez « Clients », puis « Nouveau client ».",
+   "Choisissez « Professionnel », puis le statut « Entité publique », et saisissez les 14 chiffres du SIRET.",
+   "Faites la facture, avec le code service et le n° d’engagement si vous les avez.",
+   "Déposez-la sur Chorus Pro."
+  ],
+  "mots": [
+   "commune",
+   "collectivité",
+   "secteur public",
+   "marché public",
+   "hôpital"
+  ],
+  "regles": [
+   "CAT23",
+   "DOC48",
+   "FEL66"
+  ],
+  "doute": ""
+ },
+ "facture-achat": {
+  "r": [
+   "Saisissez-la dans « Factures d’achat » : le stock n’entre qu’à la validation. Seules les marchandises à revendre vont ici ; vos frais vont dans les charges, avec la fonction « Charges »."
+  ],
+  "pas": [
+   "Ouvrez « Factures d’achat », puis « Nouvelle facture d’achat ».",
+   "Saisissez le fournisseur, le numéro, la date, les produits et la TVA.",
+   "Joignez la facture en PDF ou en photo.",
+   "Choisissez « Créer » : le brouillon est gardé.",
+   "Relisez-le, puis choisissez « Valider »."
+  ],
+  "mots": [
+   "facturette",
+   "entrée de marchandises",
+   "bon de livraison",
+   "réception",
+   "grossiste"
+  ],
+  "regles": [
+   "ACS22",
+   "ACS23",
+   "ACS25",
+   "ACS27",
+   "AFO22"
+  ],
+  "doute": ""
+ },
+ "produits-automatiques": {
+  "r": [
+   "Non. Quand vous validez une facture d’achat, PILIQI crée les produits qui n’existaient pas, avec leur prix de vente si le calcul automatique est activé. L’inventaire d’ouverture et le livre de police en créent aussi.",
+   "Les services et les articles que vous fabriquez, eux, se créent à la main ou s’importent d’un fichier."
+  ],
+  "pas": [],
+  "mots": [
+   "fiche article",
+   "catalogue",
+   "référence",
+   "importer ma liste",
+   "saisie des articles"
+  ],
+  "regles": [
+   "ACS22",
+   "PTV22",
+   "PTV38",
+   "CAT38",
+   "CAT55",
+   "PTV23",
+   "CAT76",
+   "CAT77"
+  ],
+  "doute": ""
+ },
+ "corriger-achat": {
+  "r": [
+   "Ouvrez la facture, choisissez « Modifier », corrigez, puis « Enregistrer » : le stock et les totaux suivent.",
+   "Elle ne se modifie plus si un avoir fournisseur ou un rachat la vise, si le livre de police l’a créée, ou si elle a été reçue automatiquement. Pour des marchandises rendues, saisissez l’avoir du fournisseur."
+  ],
+  "pas": [],
+  "mots": [
+   "rectifier",
+   "me suis trompé",
+   "mauvaise quantité",
+   "mauvais montant",
+   "annuler un achat"
+  ],
+  "regles": [
+   "ACS42",
+   "ACS112",
+   "ACS49",
+   "LDP55"
+  ],
+  "doute": "Que faire d’une erreur sur une facture reçue automatiquement ou déjà visée par un avoir : les règles ne le disent pas clairement."
+ },
+ "avoir-fournisseur": {
+  "r": [
+   "Dans « Avoirs fournisseur », ou depuis la fiche de la facture d’achat. Choisissez les produits et les quantités rendus, puis « Émettre l’avoir » : le stock sort.",
+   "Sans la note du fournisseur, il attend en « Note d’avoir à recevoir » et la TVA ne baisse pas encore. À son arrivée, choisissez « Noter la note d’avoir »."
+  ],
+  "pas": [],
+  "mots": [
+   "retour de marchandise",
+   "remboursement fournisseur",
+   "article défectueux",
+   "renvoi",
+   "note de crédit"
+  ],
+  "regles": [
+   "ACS48",
+   "ACS49",
+   "ACS51",
+   "PTA25"
+  ],
+  "doute": "Un avoir de prix sans marchandise rendue : les règles ne disent pas clairement comment le saisir."
+ },
+ "commander": {
+  "r": [
+   "Dans un établissement « Revente d’articles », la commande part au fournisseur par e-mail. Elle ne change ni le stock ni la TVA."
+  ],
+  "pas": [
+   "Ouvrez « Factures d’achat », puis « Commandes ».",
+   "Choisissez « Nouvelle commande ».",
+   "Indiquez le fournisseur, puis les produits, à la main ou avec « Proposer depuis le stock bas ».",
+   "Choisissez « Envoyer la commande ».",
+   "À la livraison, choisissez « Reprendre une commande » dans la facture d’achat."
+  ],
+  "mots": [
+   "bon de commande",
+   "réapprovisionner",
+   "grossiste",
+   "rupture",
+   "passer commande"
+  ],
+  "regles": [
+   "ACS113",
+   "ACT28"
+  ],
+  "doute": ""
+ },
+ "payer-achat": {
+  "r": [
+   "Notez-le sur la facture d’achat : elle passe à « Payée ». PILIQI garde la trace, il n’envoie pas d’argent.",
+   "Les espèces ne se notent pas ici. Une erreur se corrige avec « Retirer ce paiement », tant que la banque ne l’a pas confirmé."
+  ],
+  "pas": [
+   "Ouvrez la facture dans « Factures d’achat ».",
+   "Choisissez « Noter le paiement ».",
+   "Indiquez la date et le mode (virement, prélèvement, chèque ou carte), puis confirmez."
+  ],
+  "mots": [
+   "régler mon fournisseur",
+   "échéance",
+   "à payer",
+   "virement fournisseur",
+   "dette"
+  ],
+  "regles": [
+   "PTA22"
+  ],
+  "doute": "Un achat payé en espèces : « Noter le paiement » l’exclut, les règles ne disent pas où le noter."
+ },
+ "prix-de-vente": {
+  "r": [
+   "Quand un produit naît d’un achat ou de l’inventaire d’ouverture, PILIQI prend son prix d’achat, ajoute votre bénéfice et la TVA, puis arrondit si vous le voulez.",
+   "Réglez cela dans « Prix de vente », avec « Calculer automatiquement le prix de vente » coché. « Essayer le barème » montre le résultat avant d’enregistrer."
+  ],
+  "pas": [],
+  "mots": [
+   "marge",
+   "coefficient",
+   "calcul du tarif",
+   "prix public",
+   "PV",
+   "automatique"
+  ],
+  "regles": [
+   "PTV22",
+   "PTV25",
+   "PTV27",
+   "PTV30",
+   "PTV38"
+  ],
+  "doute": ""
+ },
+ "changer-prix": {
+  "r": [
+   "Oui. Ouvrez la fiche du produit, choisissez « Modifier », saisissez le prix, puis « Sauvegarder les modifications ». Sous votre prix d’achat, PILIQI vous avertit : la revente à perte est interdite, sauf exceptions.",
+   "Après un nouvel achat, rien ne change tout seul : « Prix à revoir » s’affiche si le barème donne un autre prix."
+  ],
+  "pas": [],
+  "mots": [
+   "tarif",
+   "augmenter",
+   "modifier le montant",
+   "étiquette",
+   "promotion"
+  ],
+  "regles": [
+   "CAT54",
+   "CAT70",
+   "PTV22",
+   "PTV29",
+   "PTV35"
+  ],
+  "doute": ""
+ },
+ "mots-cles": {
+  "r": [
+   "Ils réservent un bénéfice à certains produits. Dans « Prix de vente », écrivez « coque » à droite d’une ligne : elle vaut alors pour les seuls produits dont le nom contient ce mot, sous le prix d’achat de cette ligne, et passe avant les lignes sans mot.",
+   "Les majuscules, les accents et un « s » ou un « x » final ne comptent pas."
+  ],
+  "pas": [],
+  "mots": [
+   "palier",
+   "catégorie de marge",
+   "accessoires",
+   "coefficient différent",
+   "tarif par famille"
+  ],
+  "regles": [
+   "PTV38"
+  ],
+  "doute": ""
+ },
+ "compter-stock": {
+  "r": [
+   "Avec une fiche de comptage, pour tout le stock ou une partie, hors objets d’occasion. À la validation, PILIQI ajuste le stock. Un gros écart demande une note.",
+   "Le stock que vous avez au départ se saisit dans « Inventaire d’ouverture »."
+  ],
+  "pas": [
+   "Ouvrez « Produits », puis « Nouveau comptage ».",
+   "Saisissez les quantités comptées.",
+   "Choisissez « Valider le comptage »."
+  ],
+  "mots": [
+   "inventaire",
+   "recensement",
+   "différence",
+   "fin d’année",
+   "douchette"
+  ],
+  "regles": [
+   "ACS72",
+   "ACS75",
+   "ACS76",
+   "ACS77",
+   "ACS22",
+   "ACS37"
+  ],
+  "doute": ""
+ },
+ "stock-vide": {
+  "r": [
+   "Oui, si votre compte a l’autorisation de vendre sans stock : PILIQI vous avertit avant de valider, et la quantité reste négative jusqu’à un achat ou un comptage. Sans elle, la vente est refusée.",
+   "Un objet d’occasion ne se vend jamais sans stock. Les articles que vous fabriquez se vendent sans contrôle de stock."
+  ],
+  "pas": [],
+  "mots": [
+   "rupture",
+   "quantité à zéro",
+   "stock négatif",
+   "épuisé",
+   "vente bloquée"
+  ],
+  "regles": [
+   "ACS67",
+   "ACS69",
+   "ACS70"
+  ],
+  "doute": ""
+ },
+ "article-casse": {
+  "r": [
+   "Faites une fiche de casse. PILIQI sort le produit du stock et calcule la TVA à reverser quand il y en a."
+  ],
+  "pas": [
+   "Ouvrez « Produits », puis « Nouvelle fiche de casse ».",
+   "Ajoutez le produit et la quantité.",
+   "Choisissez « Destruction », « Perte » ou « Vol », et donnez les précisions demandées.",
+   "Joignez la pièce utile : constat, photo ou récépissé de plainte.",
+   "Choisissez « Valider la fiche »."
+  ],
+  "mots": [
+   "périmé",
+   "démarque",
+   "abîmé",
+   "cambriolage",
+   "jeter"
+  ],
+  "regles": [
+   "ACS72",
+   "ACS75",
+   "ACS78",
+   "ACS79"
+  ],
+  "doute": ""
+ },
+ "ajouter-service": {
+  "r": [
+   "Un service se crée dans « Services » et n’a pas de stock. Son prix de référence est celui que la vente reprend."
+  ],
+  "pas": [
+   "Ouvrez « Services », puis « Nouveau service ».",
+   "Saisissez son nom, son prix et sa TVA.",
+   "Choisissez « Créer »."
+  ],
+  "mots": [
+   "main d’œuvre",
+   "forfait",
+   "réparation",
+   "tarif horaire",
+   "acte"
+  ],
+  "regles": [
+   "CAT35",
+   "CAT55",
+   "CAT59",
+   "PTV73",
+   "PTV40"
+  ],
+  "doute": ""
+ },
+ "grouper-modeles": {
+  "r": [
+   "Un modèle réunit les fiches qui ne diffèrent que par la taille et la couleur. Chacune garde son prix et son stock."
+  ],
+  "pas": [
+   "Ouvrez « Produits », puis « Grouper par modèle ».",
+   "Choisissez « Nouveau modèle », puis « Créer le modèle ».",
+   "Rattachez chaque produit avec « Rattacher à un modèle »."
+  ],
+  "mots": [
+   "déclinaisons",
+   "variantes",
+   "pointure",
+   "famille",
+   "coloris"
+  ],
+  "regles": [
+   "CAT51",
+   "CAT52"
+  ],
+  "doute": ""
+ },
+ "retirer-produit": {
+  "r": [
+   "Archivez sa fiche : elle n’est plus proposée, reste lisible sur les anciens documents et peut se restaurer. Elle ne se supprime pas.",
+   "Pour un service, décochez « Proposé à la caisse ». Un objet d’occasion vendu quitte de lui-même les produits à vendre."
+  ],
+  "pas": [
+   "Ouvrez « Produits » et la fiche à retirer.",
+   "Choisissez « Archiver »."
+  ],
+  "mots": [
+   "supprimer un article",
+   "effacer",
+   "désactiver",
+   "fin de série",
+   "masquer"
+  ],
+  "regles": [
+   "CAT31",
+   "CAT35",
+   "CAT36",
+   "CAT42"
+  ],
+  "doute": ""
+ },
+ "acheter-particulier": {
+  "r": [
+   "Inscrivez-le au livre de police le jour même, avec la pièce d’identité du vendeur. Avant le premier, ouvrez ce livre avec le récépissé de la préfecture.",
+   "Si le prix dépasse 1 000 €, ou pour un métal acheté pour sa matière, rien ne se paie en espèces. Saisissez ensuite le prix de vente."
+  ],
+  "pas": [
+   "Dans un établissement « Objets d’occasion », ouvrez « Livre de police », puis « Nouveau rachat ».",
+   "Saisissez le vendeur, sa pièce, l’objet, le prix et le paiement, puis « Inscrire le rachat ».",
+   "Imprimez le bon, faites-le signer et joignez-le."
+  ],
+  "mots": [
+   "brocante",
+   "reprise",
+   "rachat cash",
+   "IMEI",
+   "téléphone d’occasion"
+  ],
+  "regles": [
+   "LDP29",
+   "LDP40",
+   "LDP50",
+   "LDP51",
+   "LDP72",
+   "LDP74",
+   "LDP14",
+   "LDP16",
+   "LDP17"
+  ],
+  "doute": ""
+ },
+ "depot-vente": {
+  "r": [
+   "Inscrivez-le au livre de police, ouvert avec le récépissé de la préfecture. L’objet reste au déposant jusqu’à sa vente, faite à votre nom.",
+   "La TVA éventuelle porte sur la marge : prix de vente moins somme due au déposant."
+  ],
+  "pas": [
+   "Dans un établissement « Objets d’occasion », ouvrez « Livre de police », puis « Nouveau rachat », nature « Dépôt ».",
+   "Saisissez le déposant, sa pièce, la valeur estimée et les conditions, puis « Inscrire le rachat ».",
+   "Imprimez, faites signer et joignez le contrat.",
+   "Après la vente, choisissez « Régler le déposant »."
+  ],
+  "mots": [
+   "consignation",
+   "vendre pour un tiers",
+   "commission",
+   "mandat de vente",
+   "déposer un article"
+  ],
+  "regles": [
+   "LDP30",
+   "LDP79",
+   "LDP80",
+   "LDP82",
+   "LDP86",
+   "TVM19",
+   "TVM35",
+   "LDP14",
+   "LDP16",
+   "LDP17"
+  ],
+  "doute": ""
+ },
+ "tva-occasion": {
+  "r": [
+   "Pour un objet acheté à un particulier, la TVA porte sur la marge : prix de vente moins prix d’achat. Acheté 120 € et revendu 180 € à 20 %, le taux du neuf : marge 60 €, dont 10 € de TVA. Sans marge, pas de TVA.",
+   "PILIQI fait le calcul, et vos documents ne la montrent pas au client. Se taxent sur le prix total : l’objet d’un lot acheté avec TVA, l’objet rénové ou transformé, celui acheté pour sa matière. En franchise en base, aucune TVA."
+  ],
+  "pas": [],
+  "mots": [
+   "seconde main",
+   "reconditionné",
+   "brocante",
+   "revente",
+   "TVA sur marge"
+  ],
+  "regles": [
+   "TVM19",
+   "TVM20",
+   "TVM21",
+   "TVM23",
+   "TVM26",
+   "TVM28",
+   "TVM34",
+   "LDP67",
+   "PTV138",
+   "TVM31",
+   "LDP42",
+   "LDP75"
+  ],
+  "doute": ""
+ },
+ "sur-place-emporter": {
+  "r": [
+   "Dans un établissement « Restauration », choisissez « Sur place » ou « À emporter » : PILIQI applique le taux de la fiche. En métropole, hors Corse, sur place : 10 %, et 20 % pour l’alcool.",
+   "À emporter : 10 % à consommer tout de suite, 5,5 % pour un aliment qui se conserve, 20 % pour l’alcool et quelques produits, comme les confiseries. La Corse et l’outre-mer ont leurs taux."
+  ],
+  "pas": [],
+  "mots": [
+   "restaurant",
+   "boulangerie",
+   "snack",
+   "boisson",
+   "livraison de repas"
+  ],
+  "regles": [
+   "PTV50",
+   "PTV51",
+   "PTV52",
+   "PTV53",
+   "PTV56"
+  ],
+  "doute": ""
+ },
+ "taxe-de-sejour": {
+  "r": [
+   "Dans un établissement « Hébergement », PILIQI calcule la taxe au réel, par personne et par nuit, et l’ajoute au ticket ou à la facture, sans TVA. Certaines collectivités d’outre-mer ont leurs règles."
+  ],
+  "pas": [
+   "Ouvrez « Taxe de séjour », puis « Ajouter un hébergement ».",
+   "Saisissez les tarifs votés, ou choisissez « Proposer les tarifs du catalogue ».",
+   "À la caisse, saisissez les nuitées, puis « Valider le séjour ».",
+   "En fin de période, choisissez « Établir l’état ».",
+   "Après le versement, choisissez « Noter le reversement »."
+  ],
+  "mots": [
+   "hôtel",
+   "gîte",
+   "meublé",
+   "chambre d’hôtes",
+   "commune"
+  ],
+  "regles": [
+   "HCL24",
+   "HCL25",
+   "HCL26",
+   "HCL31",
+   "HCL34",
+   "HCL38",
+   "HCL45",
+   "HCL47",
+   "TER19",
+   "TER38",
+   "ACT31"
+  ],
+  "doute": ""
+ },
+ "chantier-situations": {
+  "r": [
+   "Dans un établissement « Chantiers », avec des situations : des factures qui suivent l’avancement, acomptes déduits. La dernière se fait avec « Facture de solde ». Une retenue de garantie, s’il y en a une, fait 5 % au plus et se paie un an après la réception."
+  ],
+  "pas": [
+   "Dans « Chantiers », choisissez « Ouvrir un chantier » à partir du devis accepté.",
+   "Choisissez « Nouvelle situation ».",
+   "Saisissez l’avancement de chaque ligne depuis le début.",
+   "Choisissez « Émettre la situation »."
+  ],
+  "mots": [
+   "travaux",
+   "BTP",
+   "paiement échelonné",
+   "pourcentage",
+   "artisan"
+  ],
+  "regles": [
+   "HCL66",
+   "HCL67",
+   "HCL69",
+   "HCL72",
+   "HCL75",
+   "HCL76",
+   "HCL77",
+   "ACT32"
+  ],
+  "doute": ""
+ },
+ "contrat-location": {
+  "r": [
+   "Dans un établissement « Location », le contrat réunit le bien, la durée, le prix, les loyers, le dépôt et la restitution. À chaque échéance, PILIQI prépare la facture du loyer en brouillon ; vous l’émettez.",
+   "Avec la fonction « Devis en ligne », votre client peut l’accepter par un lien."
+  ],
+  "pas": [
+   "Ouvrez « Contrats de location », puis « Nouveau contrat ».",
+   "Remplissez-le, puis « Enregistrer le brouillon ».",
+   "Imprimez-le, faites-le signer, puis « Noter la signature sur papier »."
+  ],
+  "mots": [
+   "bail",
+   "louer du matériel",
+   "caution",
+   "loueur",
+   "véhicule"
+  ],
+  "regles": [
+   "HCL113",
+   "HCL114",
+   "HCL115",
+   "AFO21",
+   "ACT33"
+  ],
+  "doute": ""
+ },
+ "outre-mer": {
+  "r": [
+   "Cela dépend de la commune de votre établissement. Guadeloupe, Martinique et La Réunion : TVA, à 8,5 % par défaut. Guyane et Mayotte : pas de TVA.",
+   "Saint-Martin : pas de TVA, mais la TGCA, une taxe locale sur les ventes, à 4 % par défaut. Saint-Barthélemy et Saint-Pierre-et-Miquelon : aucune taxe sur les ventes."
+  ],
+  "pas": [],
+  "mots": [
+   "DOM",
+   "Antilles",
+   "octroi de mer",
+   "Cayenne",
+   "collectivité"
+  ],
+  "regles": [
+   "TER16",
+   "TER17",
+   "TER19",
+   "TER20",
+   "TER21",
+   "TER37",
+   "PTV40"
+  ],
+  "doute": ""
+ },
+ "client-etranger": {
+  "r": [
+   "Un bien expédié hors de l’Union se vend sans TVA française, avec sa preuve de sortie. Depuis la métropole, un bien expédié à un professionnel de l’Union aussi, si son numéro de TVA est valide ce jour-là sur VIES, le service européen.",
+   "À un particulier de l’Union, sans guichet unique (OSS), la TVA française s’applique ; PILIQI refuse ces ventes à distance au-delà de 10 000 € HT par an."
+  ],
+  "pas": [
+   "Sur la facture, choisissez la nature de la vente.",
+   "Ajoutez vos preuves avec « Noter une preuve »."
+  ],
+  "mots": [
+   "export",
+   "étranger",
+   "intracommunautaire",
+   "Belgique",
+   "Suisse",
+   "livraison internationale"
+  ],
+  "regles": [
+   "TER48",
+   "TER49",
+   "TER51",
+   "TER70",
+   "TER73",
+   "TER85",
+   "TER91",
+   "TER67"
+  ],
+  "doute": ""
+ },
+ "ajouter-charge": {
+  "r": [
+   "Vos charges s’ajoutent sur la page « Charges », avec la fonction « Charges ». La pièce peut attendre, mais elle est obligatoire pour valider la charge."
+  ],
+  "pas": [
+   "Ouvrez « Charges », puis « Ajouter une charge ».",
+   "Choisissez le type et indiquez la date de la pièce.",
+   "Saisissez le montant hors taxes et le taux : PILIQI calcule la TVA.",
+   "Joignez la facture (PDF ou photo), puis enregistrez."
+  ],
+  "mots": [
+   "dépense",
+   "frais",
+   "électricité",
+   "facturette",
+   "justificatif",
+   "EDF"
+  ],
+  "regles": [
+   "AFO22",
+   "CHT12",
+   "CHT29",
+   "CHT30",
+   "CHT31",
+   "CHT34",
+   "CHT37"
+  ],
+  "doute": "Le libellé du bouton qui enregistre quand la société n’a pas de comptable n’est pas sûr (la table des boutons dit « Enregistrer (à valider par le comptable) ») : la réponse dit seulement « enregistrez »."
+ },
+ "noter-trajet": {
+  "r": [
+   "Avec la fonction « Charges », notez-le pour un véhicule personnel, ni acheté ni loué par la société. Le montant se calcule au barème kilométrique à la validation. Le propriétaire d’une entreprise individuelle n’en déclare pas pour lui-même."
+  ],
+  "pas": [
+   "Dans « Votre profil », sous « Mes véhicules », ajoutez votre véhicule et sa carte grise.",
+   "Si votre menu d’établissement montre la page « Mes notes de frais », ouvrez-la, puis « Ajouter un trajet ».",
+   "Indiquez la date, le départ, l’arrivée, le motif et les kilomètres.",
+   "Choisissez « Déposer le trajet »."
+  ],
+  "mots": [
+   "indemnités kilométriques",
+   "IK",
+   "déplacement",
+   "frais de route",
+   "moto",
+   "kilométrage"
+  ],
+  "regles": [
+   "AFO22",
+   "CHT50",
+   "CHT51",
+   "CHT52",
+   "CHT53",
+   "ECR98"
+  ],
+  "doute": "« Mes notes de frais » est une entrée du panneau de l’établissement, montrée au vendeur et à tout compte qui a des notes de frais : les règles ne disent pas où le propriétaire ou un administrateur, qui ne la voit pas, ouvre « Ajouter un trajet »."
+ },
+ "tva-non-deductible": {
+  "r": [
+   "La TVA déductible dépend de la nature de la dépense. PILIQI la propose pour chaque ligne, avec la raison.",
+   "PILIQI propose par exemple 0 € sur l’achat ou l’entretien d’une voiture de tourisme, 80 % sur son gazole ou son essence, et 0 € sur le train ou l’avion. Sans pièce, aucune TVA ne se déduit."
+  ],
+  "pas": [],
+  "mots": [
+   "récupérer la TVA",
+   "carburant",
+   "restaurant",
+   "hôtel",
+   "cadeau client",
+   "assurance"
+  ],
+  "regles": [
+   "CHT29",
+   "CHT61",
+   "CHT62",
+   "CHT64",
+   "CHT67"
+  ],
+  "doute": ""
+ },
+ "tva-a-payer": {
+  "r": [
+   "Il vient de la TVA que vous devez, surtout celle de vos ventes, moins la TVA déductible de vos achats et de vos charges validées. L’estimation compte aussi les charges à valider.",
+   "Au réel normal, le crédit de TVA de la période précédente se déduit. Une fois la déclaration déposée, c’est le montant déclaré qui compte. Le détail est sur la page « TVA », avec la fonction « TVA en temps réel »."
+  ],
+  "pas": [],
+  "mots": [
+   "TVA à reverser",
+   "calcul",
+   "collectée",
+   "solde",
+   "montant dû",
+   "fisc"
+  ],
+  "regles": [
+   "AFO22",
+   "TEX15",
+   "TEX32",
+   "TEX33",
+   "PRR24",
+   "PRR25"
+  ],
+  "doute": ""
+ },
+ "declarer-tva": {
+  "r": [
+   "Avec la fonction « TVA en temps réel », PILIQI prépare les lignes de la CA3, votre déclaration de TVA. Un cabinet lié la prépare et, après votre accord et la signature de sa lettre de mission, l’envoie aux impôts."
+  ],
+  "pas": [
+   "Ouvrez « TVA » et vérifiez les lignes de la période.",
+   "Avec un cabinet lié : quand il vous l’envoie, choisissez « Donner mon accord ».",
+   "Sans cabinet lié : déposez la déclaration sur impots.gouv.fr.",
+   "Notez ensuite ce dépôt avec « Noter une CA3 »."
+  ],
+  "mots": [
+   "télédéclaration",
+   "fisc",
+   "transmettre",
+   "échéance",
+   "mensuelle",
+   "trimestrielle"
+  ],
+  "regles": [
+   "AFO22",
+   "DTV27",
+   "DTV34",
+   "DTV36",
+   "DTV52",
+   "DTV53",
+   "DTV31"
+  ],
+  "doute": "Quand il y a de la TVA à payer, l’accord se refuse tant qu’aucun compte de paiement n’est enregistré (DTV48) : non dit pour rester court."
+ },
+ "credit-de-tva": {
+  "r": [
+   "Sur la page « TVA », avec « Indiquer mon crédit de TVA » (fonction « TVA en temps réel »).",
+   "Choisissez une déclaration déjà déposée, pour une période terminée. Ce peut être celle de votre arrivée dans PILIQI ou une suivante. Saisissez le crédit en négatif, ou 0 € sans crédit. PILIQI le reporte ensuite, et votre comptable peut le confirmer ou le corriger."
+  ],
+  "pas": [],
+  "mots": [
+   "report",
+   "solde de départ",
+   "ancien logiciel",
+   "ligne 27",
+   "trop payé",
+   "reprise du crédit"
+  ],
+  "regles": [
+   "AFO22",
+   "PRR37",
+   "PRR38",
+   "PRR39",
+   "PRR43"
+  ],
+  "doute": "La page SP9 dit « celui de votre dernière déclaration déposée » ; PRR37 laisse choisir une période à partir de celle de l’arrivée, ce que suit la réponse."
+ },
+ "franchise-tva": {
+  "r": [
+   "Vous vendez sans TVA, au même prix, avec la mention « TVA non applicable, article L. 233-3 du CIBS ». PILIQI ne montre aucune TVA ni déclaration, et ne vous propose pas « TVA en temps réel ».",
+   "Il suit vos plafonds, mais ne voit pas les ventes faites hors de PILIQI : signalez-lui un dépassement qui en vient. La vente qui dépasserait celui de l’année est refusée : choisissez un régime avec TVA, puis refaites-la."
+  ],
+  "pas": [],
+  "mots": [
+   "micro-entrepreneur",
+   "auto-entrepreneur",
+   "293 B",
+   "exonéré",
+   "seuil",
+   "sans TVA sur facture"
+  ],
+  "regles": [
+   "PTV138",
+   "TEX34",
+   "TEX64",
+   "AFO57",
+   "SOC78",
+   "SOC86",
+   "SOC88"
+  ],
+  "doute": ""
+ },
+ "regime-tva": {
+  "r": [
+   "Dans « Paramètres fiscaux ». Vous y choisissez le réel normal (mensuel ou trimestriel), la franchise en base, un régime agricole ou l’activité exonérée.",
+   "Ce choix est demandé avant votre première vente en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion. Vous indiquez sa date d’effet et confirmez avec un code de double authentification."
+  ],
+  "pas": [],
+  "mots": [
+   "réglage",
+   "assujetti",
+   "simplifié",
+   "micro",
+   "option",
+   "changer de régime"
+  ],
+  "regles": [
+   "SOC58",
+   "SOC59",
+   "SOC68",
+   "SOC69",
+   "SOC70",
+   "TEX60",
+   "TEX74",
+   "TEX78"
+  ],
+  "doute": ""
+ },
+ "lier-comptable": {
+  "r": [
+   "Depuis votre compte de propriétaire, avec la fonction « Votre comptable », vous désignez son cabinet, s’il est inscrit et vérifié dans PILIQI."
+  ],
+  "pas": [
+   "Ouvrez « Mon expert-comptable ».",
+   "Cherchez son cabinet par son SIREN ou son nom.",
+   "Choisissez « Désigner ce cabinet ».",
+   "Le lien naît quand il accepte, dans les 7 jours."
+  ],
+  "mots": [
+   "associer",
+   "connecter",
+   "inviter",
+   "rattacher",
+   "donner accès",
+   "fiduciaire"
+  ],
+  "regles": [
+   "AFO28",
+   "CAB55",
+   "CAB59",
+   "ISC46"
+  ],
+  "doute": "AFO30 ne montre « Mon expert-comptable » qu’avec la fonction ; CAB55 fait dire à la page que la fonction manque : la réponse suppose la fonction prise."
+ },
+ "comptable-hors-piliqi": {
+  "r": [
+   "Non. Avec la fonction « Votre comptable », une fois votre société validée, vous le déclarez depuis « Mon expert-comptable », avec son nom, son adresse e-mail et le SIREN de son cabinet. Dans votre dossier, il a les mêmes écrans qu’un cabinet lié.",
+   "La télétransmission de la TVA, elle, demande un cabinet lié. Le jour où son cabinet est vérifié dans PILIQI, le lien se fait de lui-même."
+  ],
+  "pas": [],
+  "mots": [
+   "déclarer",
+   "externe",
+   "pas inscrit",
+   "autre logiciel",
+   "extérieur",
+   "fiduciaire"
+  ],
+  "regles": [
+   "AFO28",
+   "CAB15",
+   "CAB16",
+   "CAB74",
+   "CAB75",
+   "CAB78",
+   "CAB89",
+   "CAB73"
+  ],
+  "doute": ""
+ },
+ "voit-comptable": {
+  "r": [
+   "Avec la fonction « Votre comptable », ce que vous lui ouvrez : factures et tickets, paiements, avoirs, clôtures de caisse, factures d’achat, avoirs fournisseur, charges et téléchargement des documents. Tout est coché au départ, sauf le téléchargement.",
+   "Vous choisissez aussi les établissements et partages, comme la banque. Il lit le stock et les chiffres de ces établissements. Il travaille dans l’espace comptable, jamais dans l’espace de la société. Selon vos fonctions et ces accès, il lit aussi votre TVA et votre comptabilité."
+  ],
+  "pas": [],
+  "mots": [
+   "autorisations",
+   "droits",
+   "confidentialité",
+   "permissions",
+   "consulter",
+   "visibilité"
+  ],
+  "regles": [
+   "CHE16",
+   "CHE38",
+   "CAB15",
+   "CAB58",
+   "CAB62",
+   "ISC23",
+   "CPT20",
+   "AFO28"
+  ],
+  "doute": "Le stock et les chiffres lus sans case (ISC23) sont écrits pour le cabinet lié ; pour l’expert-comptable déclaré, la réponse s’appuie sur « mêmes droits » (CAB15)."
+ },
+ "question-comptable": {
+  "r": [
+   "Dans « Échanges », dans l’espace de la société, avec les demandes de documents et les messages. Une question sur une pièce se lit aussi sur la fiche de cette pièce, dans votre établissement : répondez-y par un texte ou un fichier.",
+   "La cloche et un e-mail vous préviennent, et le « À faire » de l’établissement compte les questions sur ses pièces."
+  ],
+  "pas": [],
+  "mots": [
+   "messagerie",
+   "demande",
+   "notification",
+   "justificatif",
+   "joindre",
+   "discussion"
+  ],
+  "regles": [
+   "AFO28",
+   "ECH16",
+   "ECH17",
+   "ECH18",
+   "ECH26",
+   "ISC58",
+   "ISC83"
+  ],
+  "doute": ""
+ },
+ "fin-du-lien": {
+  "r": [
+   "Depuis votre compte de propriétaire, quand vous voulez. Son accès s’arrête aussitôt et vous gardez tout ce qu’il a fait chez vous. Un cabinet peut encore relire les échanges de votre lien."
+  ],
+  "pas": [
+   "Ouvrez « Mon expert-comptable ».",
+   "Choisissez « Mettre fin au lien ».",
+   "Lisez ce que chacun garde, puis confirmez."
+  ],
+  "mots": [
+   "rompre",
+   "changer de comptable",
+   "résilier",
+   "retirer l’accès",
+   "couper",
+   "se séparer"
+  ],
+  "regles": [
+   "CAB59",
+   "CAB68",
+   "CAB69",
+   "ISC31"
+  ],
+  "doute": "La page SP13 annonce « la copie de vos échanges » à la fin du lien ; ISC78 dit que rien ne se copie et que la société les garde : la réponse ne parle pas de copie."
+ },
+ "sans-comptable": {
+  "r": [
+   "Oui, avec la fonction « Comptabilité ». PILIQI passe de lui-même les écritures de vos ventes, achats et paiements ; vous saisissez les autres, validez vos charges et clôturez l’exercice. Les comptes annuels et la liasse fiscale (vos résultats pour les impôts) se déposent ensuite hors de PILIQI.",
+   "Au régime micro, une entreprise individuelle est dispensée de cette comptabilité : ses livres sont compris dans le forfait."
+  ],
+  "pas": [],
+  "mots": [
+   "moi-même",
+   "bilan",
+   "seul",
+   "expert-comptable obligatoire",
+   "tenue",
+   "grand livre"
+  ],
+  "regles": [
+   "AFO23",
+   "AFO57",
+   "CPT12",
+   "CPT13",
+   "CPT16",
+   "CPT19",
+   "CPT39",
+   "CHT17",
+   "DTV30"
+  ],
+  "doute": ""
+ },
+ "telecharger-fec": {
+  "r": [
+   "Avec la fonction « Comptabilité », PILIQI produit le FEC (fichier des écritures comptables) d’un exercice clos qu’il tient. Pour l’exercice en cours, le fichier s’appelle « Écritures de l’exercice en cours » et n’est pas un FEC. Si votre comptable tient l’exercice, c’est lui qui produit le FEC."
+  ],
+  "pas": [
+   "Ouvrez « Fichier des écritures ».",
+   "Pour l’exercice clos, choisissez « Produire le FEC ».",
+   "Saisissez votre code de double authentification.",
+   "Choisissez « Télécharger le FEC »."
+  ],
+  "mots": [
+   "contrôle fiscal",
+   "export comptable",
+   "journal",
+   "vérificateur",
+   "administration",
+   "A47 A-1"
+  ],
+  "regles": [
+   "AFO23",
+   "CPT14",
+   "CPT17",
+   "CPT19",
+   "CPT72",
+   "CPT74",
+   "CPT76"
+  ],
+  "doute": ""
+ },
+ "releve-banque": {
+  "r": [
+   "Avec la fonction « Trésorerie » ou « Comptabilité », vous déposez le fichier vous-même : PILIQI ne se connecte pas à votre banque. Il propose ensuite des rapprochements, sans rien créer seul."
+  ],
+  "pas": [
+   "Sur le site de votre banque, téléchargez le relevé en CAMT.053, OFX, CFONB 120 ou CSV.",
+   "Ouvrez « Banque », puis « Importer un relevé ».",
+   "Choisissez le fichier, puis « Importer »."
+  ],
+  "mots": [
+   "compte bancaire",
+   "extrait",
+   "synchronisation",
+   "virements",
+   "opérations",
+   "pointage"
+  ],
+  "regles": [
+   "AFO24",
+   "CCB34",
+   "CCB35",
+   "CCB36"
+  ],
+  "doute": ""
+ },
+ "je-suis-comptable": {
+  "r": [
+   "Votre cabinet s’inscrit dans PILIQI, puis vous travaillez dans les dossiers de vos clients liés, sur ce que chacun vous ouvre. Chaque client prend la fonction « Votre comptable »."
+  ],
+  "pas": [
+   "Inscrivez-vous avec le type « Cabinet d’expertise comptable ».",
+   "Validez le cabinet par le courrier recommandé et faites vérifier votre inscription à l’Ordre.",
+   "Ouvrez « Inviter un client » : SIREN et adresse e-mail.",
+   "Après son accord, composez l’équipe du dossier."
+  ],
+  "mots": [
+   "collaborer",
+   "portefeuille",
+   "fiduciaire",
+   "inviter mes clients",
+   "espace cabinet",
+   "EC"
+  ],
+  "regles": [
+   "CAB15",
+   "CAB18",
+   "CAB19",
+   "CAB30",
+   "CAB31",
+   "CAB44",
+   "CAB97"
+  ],
+  "doute": ""
+ },
+ "telecharger-documents": {
+  "r": [
+   "La page « Télécharger les documents » rassemble ventes, avoirs, achats, clôtures, encaissements et charges. PILIQI prépare le fichier, disponible pendant 7 jours après votre demande."
+  ],
+  "pas": [
+   "Ouvrez « Télécharger les documents ».",
+   "Choisissez la période et les types de documents.",
+   "Cochez les documents, un par un ou tous.",
+   "Prenez les PDF en ZIP ou le récapitulatif CSV, puis « Télécharger »."
+  ],
+  "mots": [
+   "export",
+   "archive",
+   "factures du mois",
+   "trimestre",
+   "exercice",
+   "contrôle"
+  ],
+  "regles": [
+   "EAF55",
+   "EAF57",
+   "CSE27"
+  ],
+  "doute": ""
+ },
+ "duree-conservation": {
+  "r": [
+   "Dix ans, sans aucune purge, même si vous résiliez. Pour la comptabilité, les dix ans partent de la clôture de l’exercice. Ensuite, PILIQI demande votre accord avant d’effacer un ancien exercice.",
+   "Quand vous partez, vous recevez l’export complet de vos données, puis choisissez : les garder jusqu’aux délais légaux, ou les effacer."
+  ],
+  "pas": [],
+  "mots": [
+   "archivage",
+   "durée légale",
+   "factures anciennes",
+   "supprimer",
+   "résiliation",
+   "10 ans"
+  ],
+  "regles": [
+   "CSE16",
+   "CSE18",
+   "DPE48",
+   "DPE49"
+  ],
+  "doute": ""
+ },
+ "sauvegardes": {
+  "r": [
+   "Oui. Vos données et leurs sauvegardes sont hébergées en France. Les sauvegardes sont chiffrées et placées dans un autre centre de données que vos données. Leur restauration est testée chaque trimestre."
+  ],
+  "pas": [],
+  "mots": [
+   "panne",
+   "perte",
+   "backup",
+   "copie de secours",
+   "sécurité",
+   "hébergement"
+  ],
+  "regles": [
+   "OUT73",
+   "OUT74"
+  ],
+  "doute": "La page SP7 donne en plus « 1 heure » de perte et « 4 heures » de reprise (objectifs d’OUT73) et nomme l’hébergeur : rien de cela n’est repris ici."
+ },
+ "client-efface": {
+  "r": [
+   "Vous avez un mois pour lui répondre. C’est vous qui lui envoyez la réponse, préparée par PILIQI. Ses documents émis restent, car la loi oblige à les garder. Une facture due, un devis sans réponse ou un brouillon retardent l’effacement de sa fiche."
+  ],
+  "pas": [
+   "Ouvrez « Données personnelles » et notez sa demande.",
+   "Cochez ses fiches, puis « Anonymiser les fiches cochées » : son nom et ses coordonnées s’effacent.",
+   "Choisissez « Préparer la réponse » et envoyez-lui le PDF."
+  ],
+  "mots": [
+   "RGPD",
+   "droit à l’oubli",
+   "suppression",
+   "vie privée",
+   "CNIL",
+   "supprimer un client"
+  ],
+  "regles": [
+   "DPE17",
+   "DPE18",
+   "DPE21",
+   "DPE24",
+   "DPE30",
+   "DPE31",
+   "CAT33",
+   "CAT34"
+  ],
+  "doute": ""
+ },
+ "fermer-etablissement": {
+  "r": [
+   "Un établissement fermé passe en lecture seule : ses documents se consultent et se téléchargent. Il ne se supprime jamais, et se rouvre s’il est toujours actif au répertoire Sirene, le fichier officiel des entreprises. Pour une cessation, PILIQI fait aussi les dernières clôtures de caisse et leur archive."
+  ],
+  "pas": [
+   "Ouvrez « Établissements ».",
+   "Choisissez « Fermer l’établissement ».",
+   "Confirmez avec votre mot de passe."
+  ],
+  "mots": [
+   "cessation d’activité",
+   "boutique",
+   "arrêter",
+   "supprimer un local",
+   "fermeture temporaire",
+   "SIRET"
+  ],
+  "regles": [
+   "SOC18",
+   "SOC22",
+   "SOC28",
+   "CAC109"
+  ],
+  "doute": "Les règles distinguent fermeture temporaire et cessation (CAC109) sans donner le libellé du choix à l’écran : aucune étape ne le nomme."
+ },
+ "transmettre-societe": {
+  "r": [
+   "Vous transmettez la propriété à un administrateur actif. Vos caisses personnelles doivent être fermées, et vous devenez ensuite administrateur. Si une autre société reprend l’activité, elle ouvre son propre compte."
+  ],
+  "pas": [
+   "Dans « Comptes », créez au repreneur un compte d’administrateur.",
+   "Il choisit son mot de passe et renseigne sa propre adresse e-mail.",
+   "Choisissez « Transmettre la propriété », puis « Envoyer la proposition », avec votre mot de passe.",
+   "Il accepte par le lien reçu, valable 24 heures."
+  ],
+  "mots": [
+   "vente",
+   "successeur",
+   "changer de gérant",
+   "nouveau dirigeant",
+   "rachat",
+   "céder mon fonds"
+  ],
+  "regles": [
+   "CEQ102",
+   "CEQ103",
+   "CEQ104",
+   "CEQ106",
+   "CEQ107",
+   "SOC107"
+  ],
+  "doute": "Les règles ne disent pas d’où s’ouvre « Transmettre la propriété » (page hors menu), ni comment le nom du représentant légal se met à jour après la cession."
+ },
+ "courrier-absent": {
+  "r": [
+   "Un nouveau courrier se demande 15 jours après le premier. Ensuite, l’éditeur traite votre cas sur pièces."
+  ],
+  "pas": [],
+  "mots": [
+   "lettre",
+   "recommandé",
+   "pas",
+   "reçu",
+   "perdu",
+   "poste",
+   "délai",
+   "retard"
+  ],
+  "regles": [
+   "INS33"
+  ],
+  "doute": ""
+ },
+ "inscrite-sans-moi": {
+  "r": [
+   "Le courrier recommandé reçu au siège dit comment le signaler. L’éditeur révoque la société qui a pris votre SIREN, qui n’appartient qu’à vous."
+  ],
+  "pas": [],
+  "mots": [
+   "usurpation",
+   "fraude",
+   "volé",
+   "quelqu’un",
+   "SIREN",
+   "pris",
+   "lettre",
+   "reçue"
+  ],
+  "regles": [
+   "INS30",
+   "INS59"
+  ],
+  "doute": ""
+ },
+ "prix": {
+  "r": [
+   "Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT ensemble. Vos établissements, comptes et factures en plus se comptent à part. Chaque paiement réussi par un lien : 0,22 € TTC pour PILIQI, en plus des frais de Stripe.Calculer mon abonnement"
+  ],
+  "pas": [],
+  "mots": [
+   "tarif",
+   "prix",
+   "coût",
+   "cher",
+   "forfait",
+   "payer",
+   "abonnement",
+   "combien"
+  ],
+  "regles": [
+   "AFO19",
+   "AFO33",
+   "AFO54",
+   "COP22"
+  ],
+  "doute": ""
+ },
+ "depasser-factures": {
+  "r": [
+   "Rien ne s’arrête. Chaque facture au-delà coûte 0,10 € HT, comptée à la fin du mois. PILIQI vous prévient à 80 %, puis quand le nombre est atteint.Vous pouvez aussi en prendre plus d’avance, autant que vous voulez : 50 factures de plus par mois coûtent 2,50 € HT."
+  ],
+  "pas": [],
+  "mots": [
+   "dépassement",
+   "plafond",
+   "limite",
+   "maximum",
+   "quota",
+   "trop"
+  ],
+  "regles": [
+   "AFO33",
+   "AFO41"
+  ],
+  "doute": ""
+ },
+ "factures-comptees": {
+  "r": [
+   "Chaque facture que vous émettez et chaque facture reçue par la plateforme agréée. Les tickets, les devis, les factures d’acompte et les avoirs ne comptent jamais."
+  ],
+  "pas": [],
+  "mots": [
+   "nombre",
+   "compter",
+   "quota",
+   "tickets"
+  ],
+  "regles": [
+   "AFO39"
+  ],
+  "doute": ""
+ },
+ "comptes-comptes": {
+  "r": [
+   "Chaque compte que vous ouvrez, une seule fois, même s’il a accès à plusieurs établissements. Une personne qui a deux comptes compte deux fois. Votre compte de propriétaire et votre expert-comptable ne comptent pas. Si vous déclarez un cabinet qui n’est pas encore dans PILIQI, chaque membre que votre comptable ajoute compte. Un compte suspendu compte jusqu’à son retrait."
+  ],
+  "pas": [],
+  "mots": [
+   "utilisateur",
+   "salarié",
+   "employé",
+   "vendeur",
+   "licence",
+   "nombre"
+  ],
+  "regles": [
+   "AFO37",
+   "AFO38"
+  ],
+  "doute": ""
+ },
+ "micro-entrepreneur": {
+  "r": [
+   "Le forfait tient déjà votre livre des recettes et, si vous vendez des marchandises, votre registre des achats. « Comptabilité » ne vous est pas proposée : au régime micro, la loi vous en dispense. En franchise en base, « TVA en temps réel » non plus : vous ne déclarez pas de TVA."
+  ],
+  "pas": [],
+  "mots": [
+   "auto-entrepreneur",
+   "autoentrepreneur",
+   "entreprise",
+   "individuelle",
+   "livre"
+  ],
+  "regles": [
+   "RMR12",
+   "EAF63",
+   "AFO57"
+  ],
+  "doute": ""
+ },
+ "sans-devis-en-ligne": {
+  "r": [
+   "Vous faites quand même vos devis : vous les imprimez ou les remettez en main propre, vous notez l’accord du client, puis vous les transformez en facture."
+  ],
+  "pas": [],
+  "mots": [
+   "imprimer",
+   "papier",
+   "signature",
+   "accord"
+  ],
+  "regles": [
+   "DVS73",
+   "AFO21"
+  ],
+  "doute": ""
+ },
+ "acces-perdu": {
+  "r": [
+   "Vous n’avez plus ni votre adresse e-mail ni votre double authentification ? L’éditeur vous rend l’accès par un courrier recommandé au siège de votre société."
+  ],
+  "pas": [],
+  "mots": [
+   "bloqué",
+   "récupérer",
+   "compte",
+   "e-mail",
+   "perdu",
+   "téléphone",
+   "plus",
+   "accès"
+  ],
+  "regles": [
+   "ADM48",
+   "INS59"
+  ],
+  "doute": ""
+ },
+ "attestation-caisse": {
+  "r": [
+   "L’attestation individuelle de l’éditeur, que la loi reconnaît comme preuve. Chaque établissement reçoit la sienne, à son nom, et la télécharge en PDF pour la présenter en cas de contrôle.L’attestation"
+  ],
+  "pas": [],
+  "mots": [
+   "certification",
+   "certificat",
+   "NF525",
+   "loi",
+   "antifraude",
+   "logiciel",
+   "conforme",
+   "contrôle"
+  ],
+  "regles": [
+   "CAC114",
+   "CAC115"
+  ],
+  "doute": ""
+ },
+ "internet-coupe": {
+  "r": [
+   "La caisse demande une connexion : la vente s’enregistre dès qu’elle revient. Une vente, un paiement ou une clôture renvoyés après une réponse perdue ne comptent jamais deux fois."
+  ],
+  "pas": [],
+  "mots": [
+   "connexion",
+   "panne",
+   "réseau",
+   "wifi",
+   "hors",
+   "ligne",
+   "box"
+  ],
+  "regles": [
+   "CAC29",
+   "DRE14"
+  ],
+  "doute": ""
+ },
+ "recevoir-obligatoire": {
+  "r": [
+   "Oui, depuis le 1er septembre 2026, si vous avez un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion. PILIQI les reçoit pour vous, à l’adresse de chacun de vos établissements.La facture électronique"
+  ],
+  "pas": [],
+  "mots": [
+   "obligation",
+   "loi",
+   "2026",
+   "PDP",
+   "plateforme",
+   "agréée"
+  ],
+  "regles": [
+   "FEL15"
+  ],
+  "doute": ""
+ },
+ "droits-donnees": {
+  "r": [
+   "Écrivez à l’éditeur, par e-mail ou par courrier : la réponse vient dans le mois. Si vous êtes le client d’une société qui utilise PILIQI, adressez-vous d’abord à elle."
+  ],
+  "pas": [],
+  "mots": [
+   "RGPD",
+   "vie",
+   "privée",
+   "effacement",
+   "suppression",
+   "personnelles"
+  ],
+  "regles": [
+   "CEQ28"
+  ],
+  "doute": ""
+ },
+ "partir": {
+  "r": [
+   "PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une attestation qui dit ce qui est effacé, ce qui est gardé et jusqu’à quand.Le jour où vous partez"
+  ],
+  "pas": [],
+  "mots": [
+   "quitter",
+   "arrêter",
+   "export",
+   "récupérer",
+   "logiciel",
+   "changer"
+  ],
+  "regles": [
+   "OUT76",
+   "DPE49"
+  ],
+  "doute": ""
+ },
+ "documents-apres-depart": {
+  "r": [
+   "Ils se gardent dix ans. PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, et vous pouvez toujours les consulter."
+  ],
+  "pas": [],
+  "mots": [
+   "factures",
+   "anciennes",
+   "conserver",
+   "archives",
+   "consulter",
+   "quitter"
+  ],
+  "regles": [
+   "OUT76",
+   "DPE49",
+   "ABO74"
+  ],
+  "doute": ""
+ }
+}

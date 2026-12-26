@@ -1,0 +1,53 @@
+{
+ "partie": "site-public/facture-electronique",
+ "ecrans": [
+  {
+   "code": "SP3",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP3-facture-electronique.html",
+     "titre": "PILIQI · Facture électronique",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La facture électronique, reçue et émise pour vous.",
+     "Avez-vous un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion ?",
+     "Vos établissements",
+     "Recevoir ses factures électroniques",
+     "Recevoir",
+     "Émettre",
+     "Pour chaque établissement",
+     "Les clients publics",
+     "Plateforme agréée, Factur-X, e-reporting",
+     "Vérifier la plateforme",
+     "Essayez PILIQI sans inscription."
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Oui",
+      "type": "radio",
+      "nom": "c"
+     },
+     {
+      "libelle": "Non, seulement ailleurs",
+      "type": "radio",
+      "nom": "c"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "RecevoirDepuis le 1er septembre 2026, toute entreprise qui a un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La R",
+     "PILIQI émet et reçoit vos factures électroniques par une plateforme agréée : le propriétaire de la société la connecte une seule fois, pour ",
+     "Tant que la plateforme agréée ne transmet pas les factures à Chorus Pro, une facture à un client public ne passe pas par elle : PILIQI vous ",
+     "Vérifier la plateformeLa liste officielle des plateformes agréées est publiée sur impots.gouv.fr : vous y vérifiez le nom de la plateforme d"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

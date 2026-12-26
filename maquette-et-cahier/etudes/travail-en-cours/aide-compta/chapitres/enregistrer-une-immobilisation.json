@@ -1,0 +1,367 @@
+{
+ "id": "enregistrer-une-immobilisation",
+ "titre": "Enregistrer du matériel",
+ "page": "Immobilisations",
+ "partie": "societe/immobilisations",
+ "moment": "fil",
+ "fonction": "Comptabilité",
+ "seul": "Vous saisissez la fiche et vous notez la sortie du bien.",
+ "avec": "En « Tenue par mon expert-comptable », lui seul agit. Sinon, vous pouvez agir tous les deux.",
+ "but": "Pour un bien que vous gardez plusieurs années : ordinateur, machine, meuble, véhicule. C’est une immobilisation : son prix se répartit sur les années où il sert.",
+ "avant": [
+  "La facture d’achat, si vous en avez une",
+  "La date à laquelle le bien a commencé à servir",
+  "Le nombre d’années pendant lesquelles vous comptez l’utiliser"
+ ],
+ "etapes": [
+  "Bien acheté avec une facture : dans « Charges », « Ajouter une charge », puis cochez « Immobilisation » sur sa ligne. Donnez son compte, sa date de mise en service et sa durée.",
+  "Faites valider la charge : la fiche naît dans « Immobilisations », si l’exercice est tenu dans PILIQI. Relisez-la.",
+  "Bien entré sans facture (un apport) : dans « Immobilisations », « Ajouter une immobilisation », puis « Enregistrer ».",
+  "Bien jeté ou vendu : ouvrez sa fiche, « Sortir ou céder », puis « Enregistrer la cession »."
+ ],
+ "groupes": [
+  {
+   "t": "La fiche du bien",
+   "champs": [
+    {
+     "c": "Libellé",
+     "q": "Un nom qui permet de reconnaître le bien.",
+     "o": "L’acte d’apport ou votre inventaire du bien.",
+     "e": "Armoire forte",
+     "a": "Acheté avec une facture ? Passez par « Charges », sinon le bien compte deux fois."
+    },
+    {
+     "c": "Compte",
+     "q": "La famille du bien : informatique, mobilier, matériel, véhicule, agencement ou logiciel.",
+     "o": "Le tableau « Quel compte choisir ? », plus bas.",
+     "e": "2184 · Mobilier",
+     "a": "Voiture de tourisme : l’impôt peut refuser une part de l’amortissement. Demandez à un comptable."
+    },
+    {
+     "c": "Date de mise en service",
+     "q": "Le jour où le bien a commencé à servir. L’amortissement (la perte de valeur comptée chaque année) part de cette date.",
+     "o": "Le bon de livraison ou le jour d’installation.",
+     "e": "03/12/2027",
+     "a": "Sans elle, PILIQI refuse d’enregistrer. Ce n’est pas toujours la date de la facture."
+    },
+    {
+     "c": "Valeur HT",
+     "q": "La valeur hors taxes du bien apporté, plus la TVA que vous ne récupérez pas.",
+     "o": "L’acte d’apport ou l’estimation du bien.",
+     "e": "2 400,00",
+     "a": "N’écrivez pas le TTC si vous récupérez la TVA."
+    },
+    {
+     "c": "Durée d’amortissement",
+     "q": "Le nombre d’années pendant lesquelles le bien va réellement servir.",
+     "o": "Le tableau « Combien d’années ? », plus bas.",
+     "e": "10 ans",
+     "a": "Les durées du tableau sont des repères, pas une obligation."
+    },
+    {
+     "c": "Mode",
+     "q": "« Linéaire » : la même somme chaque année, calculée au jour près la première et la dernière année.",
+     "o": "Seul mode proposé par PILIQI.",
+     "e": "Linéaire",
+     "a": "Le dégressif et la découpe en plusieurs parties se saisissent à la main dans « Écritures »."
+    }
+   ]
+  },
+  {
+   "t": "Quand le bien s’en va",
+   "champs": [
+    {
+     "c": "Sortie sans prix",
+     "q": "Cochez si vous le jetez : mise au rebut. Ce qu’il restait à amortir part en dépense.",
+     "o": "Le constat de la mise au rebut.",
+     "e": "Ancien serveur jeté",
+     "a": ""
+    },
+    {
+     "c": "Cession",
+     "q": "Cochez si vous le vendez ou le cédez contre de l’argent.",
+     "o": "L’accord avec l’acheteur.",
+     "e": "Serveur revendu 1 500,00 € HT",
+     "a": "Ce geste ne fait pas la facture : émettez-la à part."
+    },
+    {
+     "c": "Date",
+     "q": "Le jour où le bien sort de la société.",
+     "o": "Le jour de la vente ou de la mise au rebut.",
+     "e": "03/12/2027",
+     "a": ""
+    },
+    {
+     "c": "Prix de cession HT",
+     "q": "Le prix de vente hors taxes, seulement pour une cession.",
+     "o": "Votre accord avec l’acheteur.",
+     "e": "1 500,00",
+     "a": "Vide pour un bien jeté."
+    },
+    {
+     "c": "La facture de cession",
+     "libre": true,
+     "q": "Facturez la vente avec la ligne « Cession d’un bien d’investissement de la société ».",
+     "o": "Dans l’établissement qui vend.",
+     "e": "Facture de 1 500,00 € HT",
+     "a": "Sans cette facture, le prix de vente n’entre pas dans vos comptes, et sa TVA n’est pas déclarée."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Charge ou immobilisation ?",
+   "tete": [
+    "Achat",
+    "Quoi faire"
+   ],
+   "lignes": [
+    [
+     "Petit matériel, meuble de bureau ou logiciel de 500 € HT au plus, pour tout l’ensemble",
+     "Peut rester une charge"
+    ],
+    [
+     "Équipement complet d’un local",
+     "Immobilisation, même par petits morceaux"
+    ],
+    [
+     "Bien au-dessus de 500 € HT gardé plusieurs années",
+     "Immobilisation"
+    ]
+   ]
+  },
+  {
+   "t": "Quel compte choisir ?",
+   "tete": [
+    "Votre bien",
+    "Compte"
+   ],
+   "lignes": [
+    [
+     "Ordinateur, serveur, poste de caisse, imprimante",
+     "2183 · Matériel de bureau et matériel informatique"
+    ],
+    [
+     "Meubles, vitrines, armoire",
+     "2184 · Mobilier"
+    ],
+    [
+     "Banc de réparation, outillage, machine",
+     "2154 · Matériel industriel"
+    ],
+    [
+     "Voiture, camionnette",
+     "2182 · Matériel de transport"
+    ],
+    [
+     "Travaux d’aménagement du local",
+     "2181 · Installations générales, agencements"
+    ],
+    [
+     "Logiciel acheté, gardé plusieurs années",
+     "205 · Logiciels et droits"
+    ],
+    [
+     "Terrain",
+     "211 · Terrains"
+    ],
+    [
+     "Local, bâtiment",
+     "213 · Constructions"
+    ]
+   ]
+  },
+  {
+   "t": "Combien d’années ? (repères)",
+   "tete": [
+    "Bien",
+    "Durée d’usage"
+   ],
+   "lignes": [
+    [
+     "Matériel de transport",
+     "4 à 5 ans"
+    ],
+    [
+     "Outillage et matériel de bureau",
+     "5 à 10 ans"
+    ],
+    [
+     "Matériel",
+     "7 à 10 ans"
+    ],
+    [
+     "Mobilier",
+     "10 ans"
+    ],
+    [
+     "Agencements et installations",
+     "10 à 20 ans"
+    ]
+   ]
+  },
+  {
+   "t": "Un serveur à 5 200 € HT sur 4 ans, en service le 03/02/2025",
+   "tete": [
+    "Année",
+    "Amorti dans l’année",
+    "Valeur restante"
+   ],
+   "lignes": [
+    [
+     "2025",
+     "1 184,44 €",
+     "4 015,56 €"
+    ],
+    [
+     "2026",
+     "1 300,00 €",
+     "2 715,56 €"
+    ],
+    [
+     "2027",
+     "1 300,00 €",
+     "1 415,56 €"
+    ],
+    [
+     "2028",
+     "1 300,00 €",
+     "115,56 €"
+    ],
+    [
+     "2029",
+     "115,56 €",
+     "0,00 €"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Une armoire forte apportée à l’activité (entreprise individuelle)",
+   "champs": [
+    [
+     "Libellé",
+     "Armoire forte"
+    ],
+    [
+     "Compte",
+     "2184 · Mobilier"
+    ],
+    [
+     "Date de mise en service",
+     "03/12/2027"
+    ],
+    [
+     "Valeur HT",
+     "2 400,00"
+    ],
+    [
+     "Durée d’amortissement",
+     "10 ans"
+    ],
+    [
+     "Mode",
+     "Linéaire"
+    ]
+   ],
+   "note": "La fiche ne crée pas cette écriture : saisissez-la à part. Dans une société, un apport suit d’autres règles : demandez à un comptable.",
+   "ecriture": [
+    [
+     "2184",
+     "Armoire forte",
+     "2 400,00",
+     ""
+    ],
+    [
+     "108",
+     "Compte de l’exploitant",
+     "",
+     "2 400,00"
+    ]
+   ]
+  },
+  {
+   "t": "L’amortissement d’une année du serveur",
+   "champs": [
+    [
+     "Journal",
+     "IN · Inventaire"
+    ],
+    [
+     "Montant",
+     "1 300,00"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6811",
+     "Dotation aux amortissements",
+     "1 300,00",
+     ""
+    ],
+    [
+     "28183",
+     "Amortissement du matériel informatique",
+     "",
+     "1 300,00"
+    ]
+   ],
+   "note": "PILIQI la propose à la clôture. Vous la validez ou la corrigez."
+  },
+  {
+   "t": "Le serveur jeté le 03/12/2027",
+   "champs": [
+    [
+     "Sortie",
+     "Sortie sans prix"
+    ],
+    [
+     "Date",
+     "03/12/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "28183",
+     "Amortissements déjà comptés",
+     "3 686,94",
+     ""
+    ],
+    [
+     "657",
+     "Valeur qui restait",
+     "1 513,06",
+     ""
+    ],
+    [
+     "2183",
+     "Sortie du serveur",
+     "",
+     "5 200,00"
+    ]
+   ],
+   "note": "PILIQI propose l’amortissement jusqu’à ce jour, puis cette sortie, au journal « IN ». Vous les validez."
+  }
+ ],
+ "hors": [],
+ "suite": [
+  "La fiche montre son plan d’amortissement, que « Télécharger le plan » met en PDF.",
+  "« Télécharger le tableau des immobilisations » donne la liste complète.",
+  "L’amortissement de l’année se valide à la clôture, avec les autres écritures de fin d’année (travaux d’inventaire)."
+ ],
+ "regles": [
+  "CCB33",
+  "CCB63",
+  "CHT38",
+  "CPT17",
+  "CPT19",
+  "CHT96",
+  "CPT80"
+ ],
+ "ecrans": [
+  "807",
+  "810"
+ ]
+}

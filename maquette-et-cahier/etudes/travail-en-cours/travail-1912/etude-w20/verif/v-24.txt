@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/24/outils/generer.py", line 786, in <module>
+    nd = main()
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/24/outils/generer.py", line 742, in main
+    r = traiter(n, e)
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/24/outils/generer.py", line 211, in traiter
+    return generique(p, e, a)
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/24/outils/generer.py", line 570, in generique
+    ctx = contexte(p, [i], 260)[i][1] if p in PAGES else ''
+          ~~~~~~~~^^^^^^^^^^^^^
+  File "/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/24/outils/ctx.py", line 7, in contexte
+    f=src[page]; f=f if isinstance(f,str) else f[1]
+      ~~~^^^^^^
+KeyError: 'N24.5-liste-etablissements-maison-ferrand-avec-nouvel'
+modifiés 28
+w14 : 968 éléments, 85 règles
+w16 : 968 éléments, 85 règles
+  décisions : 2566 mécaniques, 672 par règle, 968 par élément, 24 encore à décider
+  Éléments cliquables : 4230 (24 à décider, 52 a_dessiner, 588 affichage, 2786 hors, 668 page, 110 page (autre exemple), 2 sans_effet).
+  liens entre parties : 2786 (dont 2010 entrées de menu reliées) ; écrans à dessiner : 9 (52 boutons) ; « au plus proche » : 94
+   N24.1-abonnement-vue-de-l-administrateur #5 « Tableau de bord » : encore à décider
+   N24.8-changement-de-prix #28 « Liaison et partage » : encore à décider
+   N24.8-prelevement-rejete #28 « Liaison et partage » : encore à décider
+   N24.8-sans-moyen #28 « Liaison et partage » : encore à décider
+   N24.8-suspension-annoncee #28 « Liaison et partage » : encore à décider
+   N24.12-a-faire-nombre-de-factures #27 « Liaison et partage » : encore à décider
+   N24.14-refuser-l-invitation-fenetre #4 « BQ BOULANGERIE DES QUAIS SIREN 004 981 270 » : encore à décider
+   N24.14-changer-votre-formule-prendre-la-complete #4 « BQ BOULANGERIE DES QUAIS SIREN 004 981 270 » : encore à décider

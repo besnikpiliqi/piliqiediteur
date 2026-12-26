@@ -1,0 +1,3 @@
+fd3119be717397ee22715962622b047a  donnees/parties/societe/charges.ecrans.json
+b6db0910dd35a941dbae948fe4767ddd  donnees/parties/etablissement/factures.ecrans.json
+af7c90192644373096df0825a0359432  donnees/parties/etablissement/tableau-de-bord.ecrans.json

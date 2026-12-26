@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052452500</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/45/25/LEGIARTI000052452500.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R412-43-3</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2025-10-30</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807108">Partie réglementaire nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807802">Livre IV : CONFORMITÉ ET SÉCURITÉ DES PRODUITS ET SERVICES</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807804">Titre Ier : CONFORMITÉ</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807810">Chapitre II : Mesures d'application</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807860">Section 4 : Règlements de l'Union européenne constituant des mesures d'exécution de l'article L. 412-1</TITRE_TM>
+<TM>
+<TITRE_TM debut="2025-10-30" fin="2999-01-01" id="LEGISCTA000052452498">Sous-section 30 : Batteries et déchets de batteries</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2025-10-30" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000052452500" num="R412-43-3" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU/>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Constituent les mesures d'exécution prévues à l'article L. 412-1, en ce qui concerne les produits destinés aux consommateurs, les dispositions des articles 1 et 3, du paragraphe 2 de l'article 4, des articles 5 à 13, des paragraphes 1 à 4 de l'article 14, des articles 15 à 20, des articles 38 à 46, des articles 52 et 62, des articles 77 et 78, du paragraphe 3 de l'article 79 et du paragraphe 2 de l'article 81 du règlement (UE) 2023/1542 du Parlement européen et du Conseil du 12 juillet 2023 relatif aux batteries et aux déchets de batteries et ses annexes.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000052450618" datesignatexte="2025-10-28" id="LEGIARTI000052452488" naturetexte="DECRET" nortexte="ECOC2513712D" num="1" numtexte="2025-992" sens="cible" typelien="CREE">Décret n°2025-992 du 28 octobre 2025 - art. 1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032222675" naturetexte="CODE" nortexte="" num="L412-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L412-1</LIEN>
+</LIENS>
+</ARTICLE>

@@ -1,0 +1,95 @@
+Révoquer tous les jetons
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.6 · le propriétaire révoque tous les jetons d'un geste : il retape le nom de la société et son mot de passe.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · « Révoquer tous les jetons de la société ? 3 jetons, dans 3 portées. Tous les outils branchés s'arrêtent aussitôt. », le nom de la société retapé, le mot de passe redemandé (api-et-webhooks.md l. 27 ; api-et-webhooks.md l. 28).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · le nombre de jetons et de portées est un exemple ; le texte vient de l'étude 22, à relire.
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+API et webhooks
+Un jeton permet à un outil (site de vente, logiciel de gestion) de lire ou d'écrire dans PILIQI à votre nom. Un webhook prévient cet outil quand un document change.
+Documentation de l'API Révoquer tous les jetons Créer un jeton
+Jetons
+Webhooks
+Conditions d'utilisation
+Jetons actifs 3 dont 1 près d'expirer
+Adresses de webhook 3 1 en échec · 1 désactivée
+Appels aujourd'hui 412 2 refusés par la limite
+Tous
+Actifs
+Près d'expirer
+Expirés
+Révoqués
+Jeton
+Portée
+Créé par
+Expire le
+Dernière utilisation
+État
+Boutique en ligne
+pq1_3f9c… · Clients, devis, factures, paiements
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+01/05/2028
+03/12/2027 à 09:07
+Actif
+Export comptable
+pq1_b7e2… · Factures, avoirs, factures d'achat, charges
+Toute la société
+S. Haddad
+10/01/2028
+02/12/2027 à 23:00
+Actif
+Tableau de stock
+pq1_d418… · Produits et services, stock
+Vincennes · Château
+L. Fontaine
+17/12/2027
+03/12/2027 à 06:00
+Expire le 17/12/2027
+Ancien site
+pq1_5a0d… · Clients, factures
+Paris 11e · Oberkampf
+S. Haddad
+01/03/2028
+20/11/2027 à 17:32
+Révoqué le 21/11/2027
+Test d'import
+pq1_c92b… · Clients, produits et services
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+08/09/2027
+07/09/2027 à 14:12
+Expiré le 08/09/2027
+La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat.
+i
+PILIQI ne couvre que ce qui est enregistré dans PILIQI et n'écrit jamais qu'un outil est « dispensé » ni « conforme » (BOI-TVA-DECLA-30-10-30, § 40 et 280).
+Révoquer tous les jetons
+SAS Mobile Express
+Révoquer tous les jetons de la société ? 3 jetons, dans 3 portées. Tous les outils branchés s'arrêtent aussitôt.
+Retapez le nom de la société
+SAS Mobile Express
+Pour éviter un geste par erreur.
+Votre mot de passe
+Mot de passe
+Annuler Révoquer tous les jetons

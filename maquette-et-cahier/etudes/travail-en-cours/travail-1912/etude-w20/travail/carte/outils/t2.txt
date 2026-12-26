@@ -1,0 +1,324 @@
+##### m1d/m25-E25.1-journal-d-audit-actes-de-l-editeur.html | on= ['Journal d’audit']
+Journal d’audit
+49 entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Accès de l’éditeur
+Établissement
+La société (hors établissement)
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Origine
+Une personne
+L’éditeur
+Le système
+L’autre société
+Un client, par son lien
+[Rechercher] /
+Date (heure de Paris)
+Action
+Auteur
+Actions
+03/12/2027 10:52
+Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, pièce de l’achat F-2027-0412
+H. Perrin
+Afficher
+03/12/2027 10:41
+Fichier refusé : plan-atelier.gif, 96 Ko, type non accepté
+03/12/2027 10:38
+Fichier ajouté : facture-F93283.pdf, pièce de l’achat F-2027-0412
+03/12/2027 10:31
+IBAN affiché : Distrimobile France, compte •••• 8945
+S. Haddad
+03/12/2027 10:05
+Compte bancaire enregistré : Distrimobile France, compte •••• 7868, à confirmer
+T. Girard
+Facture électronique
+Facture rejetée redéposée
+L. Fontaine
+03/12/2027 09:40
+Contact modifié : Distrimobile France (la valeur ne s’inscrit pas)
+03/12/2027 09:31
+Période d’e-reporting rectifiée
+03/12/2027 09:15
+Abonnement résilié (fin le 31/12/2027)
+03/12/2027 09:12
+Page lue par l’éditeur : TVA
+Copie lisible ajoutée : facture-F93283-lisible.pdf, pièce de l’achat F-2027-0412
+Connexion depuis « Qui regarde »
+03/12/2027 09:00
+Accès de l’éditeur ouvert : à la demande de votre société
+03/12/2027 08:58
+02/12/2027 16:20
+Facture reçue contestée
+02/12/2027 15:10
+Compte bancaire confirmé : Accessoires Pro Distribution, compte •••• 7727
+02/12/2027 14:20
+Récupération de l’accès du propriétaire : code saisi
+02/12/2027 11:02
+Compte bancaire refusé : Distrimobile France, compte •••• 7868, motif écrit
+02/12/2027 10:42
+Moyen de paiement de l’abonnement changé : prélèvement SEPA, compte ••••1234
+02/12/2027 08:50
+Document de fournisseur ajouté : RIB-distrimobile-2027.pdf (RIB), Distrimobile France
+01/12/2027 11:42
+Facture reçue refusée
+01/12/2027 10:02
+Suspension levée
+01/12/2027 09:05
+Abonnement réactivé
+30/11/2027 16:40
+Territoire corrigé
+Saint-Denis · Centre
+30/11/2027 14:08
+Facture reçue attribuée à un établissement
+Affichage de 1 à 25 sur 49 résultats
+1
+2
+Suivant
+par page
+25
+
+##### m1d/m25-E25.2-societe-mise-en-demeure.html | on= ['Tableau de bord']
+Mise en demeure de l’éditeur : Fraude ou usage contraire aux conditions.
+Sans réponse avant le 11/12/2027, votre société sera suspendue.
+Répondre à l’éditeur
+MOBILE EXPRESS
+SH
+Bonjour S. Haddad
+Propriétaire de MOBILE EXPRESS
+Déconnexion
+À faire
+Abonnement · Ajoutez un moyen de paiement à votre abonnement avant le 15/12/2027.
+Ajouter un moyen de paiement
+Abonnement · Votre carte expire à la fin du mois : changez-la avant le 15/12/2027.
+Changer la carte
+Abonnement · Votre mandat de prélèvement a été révoqué : ajoutez un moyen de paiement.
+Achats à vérifier · 4 factures semblent saisies deux fois
+Même fournisseur, même numéro de facture, même montant.
+Voir la liste
+Comptes bancaires à vérifier · 1 compte à confirmer, 1 facture avec un autre compte
+PILIQI compare, il ne paie pas : la société paie depuis sa banque.
+À confirmer
+Distrimobile France · compte •••• 7868 à confirmerSaisi par T. Girard le 03/12/2027 à 10:05 · titulaire DISTRIMOBILE FRANCE SAS · l’ancien compte •••• 8945 reste celui du fournisseur
+Confirmer
+Factures avec un autre compte
+Facture n° DM-2027-118452 · Distrimobile France · 02/12/2027 · Montreuil · Croix-de-ChavauxLa facture n° DM-2027-118452 de Distrimobile France demande un paiement sur le compte •••• 7868 ; le compte enregistré est •••• 8945. Confirmez par un appel avant de payer.
+Vérifié après appel
+Urgent
+Données personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027
+Une personne a demandé ses données : la société répond, PILIQI suit l’échéance. Échue depuis 4 jours.
+Ouvrir
+Pour information
+Violation de données signalée par PILIQI le 02/12/2027 · avis non lu
+Vous devrez peut-être la notifier à la CNIL dans les 72 heures.
+Lire l’avis
+Exercice 2016 clos depuis dix ans · ses documents peuvent s’effacer
+Rien ne s’efface sans votre accord ; un exercice gardé se repropose chaque année.
+Voir
+Nouveau sous-traitant de PILIQI à partir du 02/01/2028 · [nom du prestataire], envoi des e-mails
+Annoncé 30 jours avant : vous pouvez vous y opposer et résilier sans frais.
+Lire l’annonce
+UrgentCharges
+1 charge renvoyée par votre comptable : corrigez ou remplacez sa pièce, elle repassera « à valider ».
+Corriger
+En attenteÉquipe
+K. Benali a été nommé responsable de Paris 11e · Oberkampf par L. Fontaine le 09/01/2027 : la nomination a pris effet.
+Gardez-la, ou annulez-la : K. Benali redevient vendeur, avec ses autorisations d’avant. Votre choix est inscrit au journal d’audit.
+Annuler la nomination
+Garder
+Pour informationÉquipe
+1 compte a encore son identifiant pour mot de passe : il n’ouvre son compte que depuis un poste reconnu de l’établissement.
+Banque · 2 versements de Stripe à affecter.
+Affecter
+Paiement en ligne · Compte de paiement en ligne de Mobile Express · Vincennes : les notifications n’arrivent plus depuis le 01/12.
+Paiement en ligne · Notification de Stripe gardée sans rien enregistrer : Mobile Express · Créteil · Soleil est fermé.
+##### m25/N25.4-fiche-societe-validee-abonnement.html | on= ['Sociétés']
+Opérateur A · Administrateur de l’éditeur · Session jusqu’à 17:42 ·
+SAS Mobile Express
+Fiche d’une société, vue par l’éditeur · 3f6abaff-1b2d-43d6-a9e2-5c0a1d7fd459
+SIREN 005 569 900 · Entreprise · 112 rue Oberkampf, 75011 Paris
+Validée
+Préparer une suspension
+Envoyer un courrier
+Ouvrir un accès
+Identité et état
+Établissements
+Comptes
+Abonnement
+Procédures
+Ouvertures
+Ouvrir dans « Abonnements »
+ÉtatActif
+FormuleComplète · chaque mois
+Établissements5, dont 1 compris
+Comptes13, dont 3 compris
+Factures par mois200, dont 20 comprises
+Dernière factureK7Q2XD9M4PTH8WRC-000012 · émise le 01/12/2027
+État de la facturePayée
+Moyen de paiementPrélèvement SEPA · ••••1234
+Prochaine facture01/01/2028
+Aucun montant sur la fiche d’une société : les factures et leurs montants se lisent dans « Abonnements ».
+##### m25/N25.16-vue-du-mois.html | on= ['Abonnements']
+Abonnements et factures
+Les factures de PILIQI, vues par l’éditeur
+Émettre un avoir de PILIQI
+Noter un virement reçu
+412Factures émisesen novembre 2027
+371Payées
+29En retard
+12Rejetéesprélèvement ou carte
+6Suspensions pour impayélevées au paiement du reste dû
+Factures et avoirs de PILIQI
+Mois
+Octobre 2027Novembre 2027Décembre 2027
+État
+ToutesEn retardRejetéesSuspension pour impayé
+Facture
+Société
+Émise le
+Total
+K7Q2XD9M4PTH8WRC-000012
+01/12/2027
+Prélèvement prévu
+308,12 € TTC
+K7Q2XD9M4PTH8WRC-000010
+01/11/2027
+En retard
+294,00 € TTC
+C3K7PW5N9QTX2D8H-000012
+SAS Cabinet Exemple
+Payée
+103,20 € TTC
+R2H7KD5W9CL4P8NA-000011
+SAS Maison Ferrand
+Rejetée
+199,70 € TTC
+##### m25/N25.16-facture-de-piliqi.html | on= ['Abonnements']
+Facture de PILIQI
+Une facture émise ne change plus jamais
+Facture K7Q2XD9M4PTH8WRC-000010
+SociétéSAS Mobile Express
+Émise le01/11/2027
+Échéance15/11/2027
+Total294,00 € TTC
+Corrigée parAvoir 000011 du 22/11/2027 · reste dû 270,00 € TTC
+TransmissionDéposée sur la plateforme le 01/11/2027
+Télécharger le PDF
+##### m25/N25.16-avoir-de-piliqi.html | on= ['Abonnements']
+Geste à deux opérateurs
+Lignes à corriger
+Abonnement d’octobre 2027 · un établissement en plus compté deux fois : −20,00 € HT
+Motif
+Établissement compté à tort
+Avant
+Reste dû : 294,00 € TTC
+Après
+Reste dû : 270,00 € TTC
+Ce geste se prépare ici ; un autre opérateur l’approuve depuis sa propre session, dans les 24 heures, sinon il échoit.
+Ce que verra la société
+E-mailAvoir de PILIQI avec sa facture et son PDF
+Code de votre application d’authentification
+[000 000]
+Confirmez l’enregistrement avec le code à 6 chiffres.
+Préparer
+##### m25/N25.18-statistiques-jour.html | on= ['Statistiques']
+Statistiques
+Réservé à l’administrateur de l’éditeur
+JourSemaineMois
+2 184Ticketsle 03/12/2027
+613Factures
+41Avoirs
+212Sociétésdont moins de 10 cabinets d’expertise comptable
+Tickets par jour
+14 derniers jours · nombres de la table des totaux de ventes par jour, tous établissements.
+20/1122/1124/1126/1128/1130/1102/12
+Factures par jour
+Aucun montant, aucune société : la page compte, pour les seuls jours affichés, les tickets, factures et avoirs de tous les établissements ; un nombre inférieur à 10 s’affiche « moins de 10 ». Chaque lecture s’inscrit au journal de l’éditeur.
+##### m25/N25.21-ecrire-formule-propre.html | on= ['Sociétés']
+Écrire une formule propre
+Geste à deux opérateurs · SAS Logistique Rivage
+La société
+SociétéSAS Logistique Rivage
+SIREN812 604 337
+Identifiant7d2e51a8-4c39-4b7f-a1d6-93e0c8b2f4a7
+Formule propre
+Formule de base de la société
+Étendue · chaque mois
+Nombre de factures par mois du devis
+800 (plus de 510 par mois, soit plus de 490 en plus des 20 comprises)
+Prix mensuel HT de la formule
+190,00 €
+Établissements compris
+Comptes compris
+3
+Prix de l’option « établissement en plus »
+20,00 € HT par mois
+Prix de l’option « compte en plus »
+5,00 € HT par mois
+Prix de chaque facture au-delà des 800 comprises
+0,25 € HT
+Fonctions
+Celles de l’Étendue
+Date d’effet
+01/01/2028
+Justification (20 caractères au moins)
+Devis n° 2027-0412 accepté par la société le 29/11/2027 pour 800 factures par mois ; message reçu de la société, dossier de l’éditeur 2027-131.
+Pièce devis-2027-0412-accepte.pdf · devis accepté par la société
+Ce qui va changer
+Formule Étendue publique : au plus 490 factures en plus par mois (510 par mois) ; chaque facture au-delà, 0,30 € HT.
+Formule propre Étendue : 800 factures par mois comprises, 190,00 € HT par mois, à partir du 01/01/2028 ; chaque facture au-delà de 800, 0,25 € HT ; établissement en plus, 20,00 € HT ; compte en plus, 5,00 € HT.
+Journal d’auditAuteur « L’éditeur » · « Formule propre écrite » · catégorie « À la demande de votre société » · « 800 factures par mois à partir du 01/01/2028 » · ni le nom d’un opérateur, ni la justification, ni la pièce
+AbonnementSa formule propre, datée, lisible dans l’espace de sa société seulement
+Seule cette société lit cette formule : la page publique, « Changer votre formule et vos options » et la facturation des autres sociétés ne la lisent jamais ; elle porte l’identifiant de cette société.
+Ce geste se prépare ici ; un autre opérateur l’approuve depuis sa propre session, dans les 24 heures, sinon il échoit. Une formule déjà écrite ne se modifie jamais : un changement est une nouvelle formule datée.
+##### m25/N25.21-geste-formule-propre-en-attente.html | on= ['À traiter 3']
+Opérateur B · Opérateur · Session jusqu’à 17:42 ·
+Geste à deux · approbation
+En attente de votre approbation. Préparé par Opérateur A le 03/12/2027 à 09:30 · expire le 04/12/2027 à 09:30.
+Le geste
+ActionÉcrire une formule propre à une société
+SociétéSAS Logistique Rivage · 7d2e51a8-4c39…
+Préparé parOpérateur A
+Préparé le03/12/2027 à 09:30
+Expire le04/12/2027 à 09:30
+Ce que l’opérateur a saisi
+Formule de base
+800
+Justification
+Pièce devis-2027-0412-accepte.pdf · ouverte dans la page
+Motif du refus (à remplir seulement pour refuser)
+Approuver
+Refuser
+##### m25/N25.21-fiche-abonnement-formule-propre-en-vigueur.html | on= ['Sociétés']
+SAS Logistique Rivage
+Fiche d’une société, vue par l’éditeur · 7d2e51a8-4c39-4b7f-a1d6-93e0c8b2f4a7
+SIREN 812 604 337 · Entreprise · 27 quai de la Saône, 69009 Lyon
+FormuleÉtendue · propre à cette société
+Établissements6, dont 1 compris
+Comptes9, dont 3 compris
+Factures par mois800, comprises dans la formule propre
+Prochaine facture01/02/2028
+En vigueur
+En vigueur depuis01/01/2028
+Formule de baseÉtendue · chaque mois
+Factures comprises par mois800
+Établissements compris1
+Comptes compris3
+Écrite le03/12/2027 · préparée par Opérateur A, approuvée par Opérateur B
+Piècedevis-2027-0412-accepte.pdf
+Une formule propre ne se modifie jamais : un changement est une nouvelle formule datée, un retrait remet la formule publique. Chacun se prépare et s’approuve par deux opérateurs.
+Préparer un changement
+Préparer le retrait
+Voir le geste approuvé
+Cette fiche ne montre aucun prix ni le nombre de factures d’un mois : les prix de la formule se lisent dans le geste approuvé. Seule cette société lit cette formule : la page publique, « Changer votre formule et vos options » et la facturation des autres sociétés ne la lisent jamais ; elle porte l’identifiant de cette société.
+##### m25/N25.21-fiche-abonnement-sans-formule-propre.html | on= ['Sociétés']
+FormuleÉtendue · chaque mois
+Factures par mois510, dont 20 comprises
+Aucune
+Aucune formule propre. La société garde sa formule publique : au plus 490 factures en plus par mois (510 par mois), chaque facture au-delà comptée au prix de l’option.
+Une formule propre s’écrit quand la société a accepté un devis au-delà de 490 factures en plus par mois (message « Devis pour plus de 510 factures par mois »). Deux opérateurs l’écrivent : l’un la prépare, l’autre l’approuve.

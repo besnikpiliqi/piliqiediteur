@@ -1,0 +1,65 @@
+Premières étapes : votre formule
+Annotation de maquette · ne se code pas
+Nouvel écran · premières étapes de SAS Brasserie du Quai le 03/12/2027 : « Votre formule », la Complète choisie ; état “rempli”
+Ajout · nouvel écran : premières étapes de SAS Brasserie du Quai le 03/12/2027 : « Votre formule », la Complète choisie ; état « rempli » (abonnements-formules.md l. 21 à l. 28, l. 34, l. 39, l. 42 ; l. 62 ; QM177, QM181)
+Ajout · les conditions générales (E24.9) s'acceptent avant la validation, avant tout paiement (abonnements-formules.md l. 62)
+Ajout · ce que chaque formule ajoute se lit comme sur SP8, la ligne de la déclaration de TVA vraie de chaque formule : dans l'Étendue, « Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous » ; dans la Complète, au groupe « Votre comptable », « Votre déclaration de TVA déposée par votre cabinet, après votre accord » (abonnements-formules.md l. 24, l. 25, l. 42 ; QM175, QM181)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+EG É. Garnier Propriétaire · SAS Brasserie du Quai
+BR BRASSERIE DU QUAI SIREN 006 371 298
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Bienvenue dans PILIQI
+Brasserie du Quai · SIREN 006 371 298
+Votre société attend le code de son courrier recommandé
+Vous la configurez dès maintenant : identité, établissements, équipe, catalogue. Aucune vente, facture, avoir, paiement, devis numéroté, PDF de document ni e-mail à un client n'est possible avant la validation.
+Inscription confirmée Brasserie du Quai · 2 établissements, le 03/12/2027 à 09:41 Fait
+Courrier recommandé envoyé Au représentant légal, à l'adresse officielle du siège, le 03/12/2027 Fait
+Saisir le code du courrier Il valide la société : valable jusqu'au 02/01/2028 Saisir le code
+Vérifier vos établissements Leur contrôle au répertoire Sirene, leurs activités et leur vente À faire
+Créer votre équipe Administrateurs, responsables, vendeurs et observateurs À faire
+Choisir le régime de TVA de la société Exigé avant la première vente d'un établissement en métropole À faire
+Votre formule
+Chaque formule a tout ce qu'a celle d'en dessous. Votre choix se change jusqu'à la validation de la société.
+Ce qu'il vous faut
+[CASE] Des devis signés en ligne : déjà dans votre formule
+[CASE] La comptabilité générale : déjà dans votre formule
+[CASE cochee] Votre comptable dans PILIQI
+[CASE] La TVA en temps réel : déjà dans votre formule
+[CASE] Vos charges et notes de frais : déjà dans votre formule
+[CASE] Vos chiffres clés et graphiques : déjà dans votre formule
+[CASE] La « Trésorerie » : déjà dans votre formule
+[CASE] Le stock bas et la fidélité : déjà dans votre formule
+[CASE] Le paiement par lien : déjà dans votre formule
+Cochez ce qu'il vous faut : la formule qui a tout ce que vous avez coché est proposée, au prix le plus bas. Une case en vert, sans coche, est déjà dans votre formule.
+[CHAMP ] Simple 13 € HT Tout ce qu'a chaque formule : vendre, encaisser, acheter et stocker, facture électronique, équipe et établissements. 1 compte compris.
+[CHAMP ] Essentielle 25 € HT 2 comptes compris. Ajoute les devis en ligne : envoi par e-mail, lien, acceptation et signature en ligne.
+[CHAMP ] Étendue 45 € HT 3 comptes compris. Ajoute la TVA en temps réel, les charges, les chiffres clés et la trésorerie. Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous
+[CHAMP ] Complète 79 € HT · choisie 3 comptes compris. Ajoute la comptabilité générale et le paiement par lien. Votre comptable · Votre déclaration de TVA déposée par votre cabinet, après votre accord
+Paiement
+[CHAMP ] Chaque mois
+[CHAMP ] À l'année, 15 % de moins
+Factures par mois
+20
+Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis.
+Établissements
+2, dont 1 compris : 20,00 € HT pour Le Petit Quai
+Comptes
+3, compris
+Votre abonnement dès la validation : 99,00 € HT (118,80 € TTC) par mois.
+Les conditions générales de l'abonnement s'acceptent avant la validation, avant tout paiement. Lire les conditions de l'abonnement
+Rien n'est facturé avant la validation ; vous changez votre choix jusque-là.
+Enregistrer

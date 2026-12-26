@@ -1,0 +1,93 @@
+Établissements · carte d'un établissement cédé
+Annotation de maquette · ne se code pas
+Ajout · Carte d'un établissement cédé, lue par le propriétaire.
+Ajout · le bouton « Documents de la cession » (N19.10), à côté de « Gérer » : il ouvre la fenêtre de la valeur du stock sorti, pour le propriétaire seul (achats-et-stock.md l. 98).
+Changé · rien : la puce « Cession enregistrée » et l'absence de menu « ⋯ » sont celles du code de la maquette, qui cache déjà pour un établissement cédé « Changer de SIRET », « Indiquer comme principal », « Fermer », « Rouvrir » et « Céder » (achats-et-stock.md l. 96 ; societe-et-etablissements.md l. 27).
+Retiré · rien : « Gérer » reste, il ouvre la fiche de l'établissement, qui reste lisible (achats-et-stock.md l. 96).
+Données fixes · numéros et codes d'exemple corrigés (code d'activité).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Établissements
+SAS Mobile Express · SIREN 005 569 900
+[CHAMP ]
+Créer un établissement
+Ouverts 3 sur 3 établissements
+Fermés 0 temporairement ou définitivement
+Territoires 1 dont 0 sans TVA
+Répertoire Sirene 3 sur 3 ouverts vérifiés
+Tout 3
+Ouverts 3
+Fermés 0
+Métropole 3
+PAR
+Paris 11e · Oberkampf
+Paris · 75111
+Ouvert Métropole Établissement principal
+SIRET 005 569 900 00011
+Code d'activité 47.40Y NAF 2025
+Adresse de réception 005569900_00556990000011
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+MTR
+Montreuil · Croix-de-Chavaux
+Montreuil · 93048
+Ouvert Métropole
+SIRET 005 569 900 00029
+Code d'activité 95.10Y NAF 2025
+Adresse de réception 005569900_00556990000029
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+VIN
+Vincennes · Château
+Vincennes · 94080
+Ouvert Métropole Cession enregistrée
+SIRET 005 569 900 00037
+Code d'activité 47.40Y NAF 2025
+Adresse de réception 005569900_00556990000037
+À l'annuaire Inscrite
+Revente d'articles Objets d'occasion
+1 membre de l'équipe Sirene vérifié
+Gérer
+Documents de la cession
+Aucun établissement ne correspond.

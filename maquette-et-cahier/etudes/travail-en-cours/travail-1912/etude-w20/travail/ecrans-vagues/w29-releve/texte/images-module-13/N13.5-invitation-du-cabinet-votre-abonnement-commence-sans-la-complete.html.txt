@@ -1,0 +1,31 @@
+Invitation de votre cabinet · votre abonnement commence sans la Complète
+Annotation de maquette · ne se code pas
+Nouvel écran · N13.5 · étape 2 de l'invitation avec une autre formule que la Complète, ici l'Étendue : « Accepter l'invitation » valide la société et commence l'abonnement, sans lien ; l'invitation passe « En attente », sans expiration, jusqu'à ce que la société prenne la Complète, que son propriétaire la refuse ou que le cabinet la retire (cabinets.md l. 52 ; abonnements-formules.md l. 28 ; cabinets.md l. 45).
+Changé · « Votre lien avec Cabinet Exemple naît en même temps. » → « Le lien avec un cabinet est dans la Complète : l'invitation de Cabinet Exemple reste en attente, sans date de fin, jusqu'à ce que vous preniez la Complète, que vous la refusiez ou que Cabinet Exemple la retire. » : le lien ne vaut que dans la Complète du client (cabinets.md l. 52 ; cabinets.md l. 97 ; abonnements-formules.md l. 23).
+Changé · « Formule Complète, payée chaque mois » → « Formule Étendue, payée chaque mois », avec la rangée de la formule, le total et la première facture de l'Étendue ; les établissements, les comptes et les factures comptés dès ce jour ne changent pas (abonnements-formules.md l. 19 ; abonnements-formules.md l. 33 ; abonnements.md l. 33).
+Données fixes · Étendue 45,00 € HT + Villeurbanne 20,00 € HT = 65,00 € HT (78,00 € TTC) par mois ; du 06/12 au 31/12, 26 jours sur 31, chaque ligne arrondie une fois : 37,74 € + 16,77 € = 54,51 € HT, TVA 10,90 €, 65,41 € TTC (abonnements.md l. 30 ; abonnements.md l. 45).
+P PILIQI
+Déjà inscrit ? Se connecter
+1 Votre compte et votre formule
+2 Votre abonnement commence
+Étape 2 sur 2
+Votre abonnement commence
+Votre abonnement commence
+En acceptant aujourd'hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, validée sans courrier recommandé : l'invitation de Cabinet Exemple en tient lieu. Le lien avec un cabinet est dans la Complète : l'invitation de Cabinet Exemple reste en attente, sans date de fin, jusqu'à ce que vous preniez la Complète, que vous la refusiez ou que Cabinet Exemple la retire.
+Votre abonnement
+Formule Étendue, payée chaque mois
+Formule Étendue 45,00 € HT (54,00 € TTC) par mois
+Établissement en plus · Boulangerie des Quais · Villeurbanne 20,00 € HT (24,00 € TTC) par mois
+Total 65,00 € HT (78,00 € TTC) par mois
+Établissements comptés dès ce jour 2, dont 1 compris dans la formule
+Boulangerie des Quais · Lyon 2e 004 981 270 00012
+Boulangerie des Quais · Villeurbanne 004 981 270 00020
+Comptes comptés dès ce jour aucun en plus du vôtre, 3 compris
+Factures par mois 20 comprises
+Première facture 01/01/2028, pour les jours du 06/12 au 31/12 : 54,51 € HT (65,41 € TTC)
+Ajoutez un moyen de paiement avant le 15/01/2028.
+Ce que vous acceptez
+[CASE cochee] J'accepte les conditions générales d'utilisation de PILIQI. Version du 03/12/2027 · Télécharger (PDF) · la date et la version de votre acceptation sont conservées.
+Vos données. L'éditeur de PILIQI, [dénomination de l'éditeur] , est responsable de leur traitement. Il utilise votre adresse e-mail, votre mot de passe (gardé haché), votre SIREN et l'adresse IP de votre demande pour créer votre compte, vérifier votre entreprise au répertoire Sirene, prouver votre acceptation des conditions et protéger le service. Ses bases : le contrat et son intérêt légitime. Ces données sont gardées le temps de la relation puis 5 ans ; l'adresse IP, un an ; une demande non suivie, 30 jours. Vous pouvez y accéder, les faire rectifier ou effacer, en limiter l'usage, vous y opposer, les recevoir, et adresser une réclamation à la CNIL : voir la politique de confidentialité . Contact : [adresse e-mail] .
+Accepter l'invitation Retour Refuser l'invitation
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

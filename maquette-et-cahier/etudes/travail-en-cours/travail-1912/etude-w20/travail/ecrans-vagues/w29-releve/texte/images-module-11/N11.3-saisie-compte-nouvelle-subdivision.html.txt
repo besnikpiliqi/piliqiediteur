@@ -1,0 +1,182 @@
+Saisie · ouvrir un compte du plan · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Saisie d'une écriture · numéro à ouvrir au plan : le numéro tapé, 606410, n'est pas encore dans le plan : un encadré d'information dit qu'il s'ouvre sous 6064 « Fournitures administratives », avec son intitulé et « Ouvrir ce compte », à la place du refus (comptabilite-cloture-banque-et-tresorerie.md l. 57).
+Ajout · le champ « Intitulé » de la nouvelle subdivision, de 100 caractères au plus, rempli « Fournitures de bureau · Paris 11e » (comptabilite-cloture-banque-et-tresorerie.md l. 56).
+Ajout · le compte parent est le plus long compte du plan, d'au moins trois chiffres, par lequel le numéro commence : ici 6064 (comptabilite-cloture-banque-et-tresorerie.md l. 56).
+Données fixes · le numéro 606410 et l'intitulé « Fournitures de bureau · Paris 11e » sont inventés ; les libellés des deux lignes passent de « Charge exceptionnelle » à « Fournitures de bureau » pour rester justes avec le compte (comptabilite-cloture-banque-et-tresorerie.md l. 56).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Écritures
+Saisir une écriture Figer novembre Télécharger le livre-journal
+Mois de l'exercice 2027
+Janv. Figé
+Févr. Figé
+Mars Figé
+Avr. Figé
+Mai Figé
+Juin Figé
+Juil. Figé
+Août Figé
+Sept. Figé
+Oct. Figé
+Nov. Ouvert
+Déc. Ouvert
+Écritures
+Tous les journaux VT-MTR CA-ESP-MTR CH BQ01 OD
+Toutes Brouillards Validées Extournées Établissement : Toute la société · Mois : Décembre 2027
+Numéro
+Date
+Pièce
+Libellé
+Débit
+Crédit
+État
+BQ01 000477
+03/12/2027
+REL-BQ01-20271203
+Opérations bancaires du 25/11/2027 au 01/12/2027 · remises de cartes, de chèques, de virements et d'espèces Banque 1
+33 391,70
+33 391,70
+Validée
+Compte
+Intitulé
+Débit
+Crédit
+Lettre
+512
+Banque
+33 391,70
+–
+–
+5112
+Chèques à encaisser
+–
+4 382,81
+–
+5115
+Cartes bancaires à encaisser
+–
+18 178,38
+–
+5116
+Virements et prélèvements à encaisser
+–
+6 260,84
+–
+530
+Caisse
+–
+4 569,67
+–
+Total de l'écriture
+33 391,70
+33 391,70
+CH 000084
+03/12/2027
+CHG-2027-00084
+Télécommunications de décembre · Télécom Entreprises Charges
+432,00
+432,00
+Validée
+BQ01 000476
+03/12/2027
+VIR-00083
+Règlement de Honoraires du cabinet comptable de décembre Banque 1
+1 320,00
+1 320,00
+Validée
+BQ01 000475
+03/12/2027
+VIR-00082
+Règlement de Assurance multirisque de décembre Banque 1
+760,00
+760,00
+Validée
+BQ01 000474
+03/12/2027
+VIR-00081
+Règlement de Loyer Vincennes · Château de décembre Banque 1
+3 720,00
+3 720,00
+Validée
+BQ01 000473
+03/12/2027
+VIR-00080
+Règlement de Loyer Montreuil · Croix-de-Chavaux de décembre Banque 1
+4 560,00
+4 560,00
+Validée
+BQ01 000472
+03/12/2027
+VIR-00079
+Règlement de Loyer Paris 11e · Oberkampf de décembre Banque 1
+5 040,00
+5 040,00
+Validée
+AC-VIN 000101
+03/12/2027
+ACH-VIN-2027-000101
+Facture d'achat ACH-VIN-2027-000101 · Accessoires Pro Distribution (ACC-24460) Achats · Vincennes · Château · Vincennes · Château
+3 408,29
+3 408,29
+Validée
+Lignes 1 à 8 sur 411 · le livre-journal du mois se télécharge en PDF, centralisé par journal.
+Saisir une écriture
+Opération diverse
+Journal
+OD · Opérations diverses
+IN · Inventaire
+BQ01 · Banque 1
+Jamais un journal de documents.
+Date
+[CHAMP 03/12/2027]
+Une date dans un mois ouvert.
+Pièce
+[CHAMP RGL-2027-009]
+Référence de la pièce justificative.
+Compte
+Auxiliaire
+Libellé
+Débit
+Crédit
+[CHAMP 606410]
+[CHAMP ]
+[CHAMP Fournitures de bureau]
+[CHAMP 50,00]
+[CHAMP ]
+[CHAMP 530]
+[CHAMP ]
+[CHAMP Fournitures de bureau]
+[CHAMP ]
+[CHAMP 50,00]
+Ce compte n'est pas encore dans votre plan : il s'ouvre sous 6064 « Fournitures administratives ».
+Intitulé
+[CHAMP Fournitures de bureau · Paris 11e]
+Ouvrir ce compte
+Total des débits 50,00 € Total des crédits 50,00 € Écart 0,00 €
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Enregistrer au brouillard Valider

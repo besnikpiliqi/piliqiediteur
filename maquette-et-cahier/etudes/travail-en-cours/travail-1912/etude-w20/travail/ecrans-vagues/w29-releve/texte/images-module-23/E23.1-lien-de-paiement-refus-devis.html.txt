@@ -1,0 +1,139 @@
+Lien de paiement refusé : devis
+Annotation de maquette · ne se code pas
+Ajout · Fenêtre « Lien de paiement » : le serveur refuse le geste (devis) ; la fenêtre reste ouverte et « Créer le lien » est grisé.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · alerte « Un devis ne se paie pas en ligne : transformez-le en facture. » : un devis ne reçoit jamais de lien : « jamais sur un devis ni sur le reçu d'acompte d'un devis » (integrations-et-paiement-en-ligne.md l. 30).
+Messages · erreur métier : alerte claire, en français, jamais une erreur technique (ecrans.md) ; la garde du serveur prime sur l'écran.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+DEV-MTR-2027-000074
+Devis DEV-MTR-2027-000074
+Télécharger le PDF
+Nouvelle version
+Renvoyer par e-mail
+Accepter
+Refuser
+Devis
+Numéro
+DEV-MTR-2027-000074
+Statut
+Envoyé
+Client
+SAS Nettoyage Pro Est
+Dernier envoi le
+23/11/2027
+Valide jusqu'au
+23/12/2027
+Accepté le
+—
+Transformé en facture
+—
+Transformation en facture
+—
+Réponse en ligne du client
+Le client répond par le lien secret de cet envoi, valable jusqu'au 23/12/2027 et caduc dès sa réponse. Il y lit le devis en entier et l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse.
+Retirer le lien de réponse
+Rappeler au client
+Envois
+Date et heure
+Nature
+Destinataire
+État
+27/11/2027 à 09:30
+Rappel
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+23/11/2027 à 10:14
+Envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+CAB-USBC1
+Câble USB-C 1 m
+2
+10,75 €
+12,90 €
+—
+20 %
+21,50 €
+4,30 €
+25,80 €
+Service
+Pose de verre trempé
+1
+4,17 €
+5,00 €
+—
+20 %
+4,17 €
+0,83 €
+5,00 €
+SMS-RN13
+Smartphone Redmi Note 13
+2
+190,83 €
+229,00 €
+—
+20 %
+381,67 €
+76,33 €
+458,00 €
+Totaux
+Total HT
+407,34 €
+Total TVA
+81,46 €
+Total TTC
+488,80 €
+Lien de paiement
+Devis DEV-MTR-2027-000074 · SAS Nettoyage Pro Est
+Un devis ne se paie pas en ligne : transformez-le en facture.
+Créer le lien
+Fermer

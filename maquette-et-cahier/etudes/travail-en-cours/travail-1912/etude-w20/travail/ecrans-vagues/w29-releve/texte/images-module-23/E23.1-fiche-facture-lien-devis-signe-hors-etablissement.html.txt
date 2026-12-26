@@ -1,0 +1,119 @@
+Fiche d'une facture : lien refusé sous sept jours
+Annotation de maquette · ne se code pas
+Ajout · Fiche de la facture FAC-MTR-2027-000413, née d'un devis signé hors de l'établissement le 01/12/2027 : le bouton « Lien de paiement » reste visible, comme « Encaisser », et la fenêtre refuse en alerte.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · bouton « Lien de paiement » visible dans le délai des sept jours, comme « Encaisser » (integrations-et-paiement-en-ligne.md l. 30).
+Ajout · alerte « Ce devis a été signé hors de l'établissement le 01/12 : le lien de paiement s'ouvre le 09/12 (code de la consommation, L. 221-10). » ; rien ne se crée (integrations-et-paiement-en-ligne.md l. 30).
+D2 · pas avant le huitième jour qui suit la signature, comme pour « Encaisser » (E7.6) ; le texte de la règle porte « JJ/MM », la date s'affiche sans l'année, comme l'alerte d'« Encaisser » déjà dessinée.
+Données fixes · FAC-MTR-2027-000413 (69,00 €), Julien Leroy et le devis DEV-MTR-2027-000072 signé le 01/12/2027 viennent de E7.6.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000413
+Facture FAC-MTR-2027-000413
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Lien de paiement
+Avoir
+Devis signé hors de l'établissement le 01/12, un mercredi. Aucun paiement ne se reçoit jusqu'au 08/12 inclus ; le premier jour où l'on peut encaisser est le 09/12.
+Facture
+Numéro
+FAC-MTR-2027-000413
+Statut
+Émise
+Client
+Julien Leroy
+Émise le
+02/12/2027 à 14:12
+Échéance
+01/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+DEV-MTR-2027-000072 · accepté le 01/12/2027
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Remplacement de batterie
+1
+57,50 €
+69,00 €
+—
+20 %
+57,50 €
+11,50 €
+69,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+57,50 €
+11,50 €
+Totaux et règlement
+Total HT
+57,50 €
+Total TVA
+11,50 €
+Total TTC
+69,00 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+69,00 €
+Paiements reçus
+Aucun paiement reçu.
+Lien de paiement
+FAC-MTR-2027-000413 · Julien Leroy
+Ce devis a été signé hors de l'établissement le 01/12 : le lien de paiement s'ouvre le 09/12 (code de la consommation, L. 221-10).
+Restant dû : 69,00 € .
+Créer le lien
+Fermer

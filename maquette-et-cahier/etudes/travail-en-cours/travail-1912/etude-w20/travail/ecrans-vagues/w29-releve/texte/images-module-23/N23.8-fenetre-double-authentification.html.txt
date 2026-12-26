@@ -1,0 +1,56 @@
+Compte Stripe de la société : double authentification
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre de double authentification redemandée avant d'aller chez Stripe ; état “code demandé”
+Ajout · nouvel écran : la fenêtre de la double authentification, redemandée même sur un appareil de confiance, avant d'aller sur la page d'autorisation de Stripe ; à 390 px : la fenêtre prend tout l'écran (connexion-et-securite.md, « Elle est aussi exigée, code redemandé » ; integrations-et-paiement-en-ligne.md, « Connexion (Stripe Connect »)
+Retiré · le contenu de la fenêtre « Connecter votre compte Stripe » de la page de départ (texte, « Annuler », « Continuer vers Stripe ») ; la page derrière la fenêtre ne change pas (connexion-et-securite.md, « Elle est aussi exigée, code redemandé »)
+Ajout · textes de cet état : « Confirmez qu'il s'agit bien de vous » ; « Pour connecter votre compte Stripe, saisissez le code de votre application d'authentification, même si cet appareil est de confiance. » ; « Code à 6 chiffres » ; « Confirmer » (connexion-et-securite.md, « Elle est aussi exigée, code redemandé » ; integrations-et-paiement-en-ligne.md, « Connexion (Stripe Connect »)
+Retiré · les onglets « Compte », « Notifications » et « Versements » au-dessus de la carte : aucune règle ne demande d'écran des notifications ni des versements sur la page d'un compte ; « Intégrations » montre l'état des comptes et les paiements pas encore versés, les versements se lisent et s'affectent dans « Banque » (integrations-et-paiement-en-ligne.md l. 67 ; integrations-et-paiement-en-ligne.md l. 66 ; integrations-et-paiement-en-ligne.md l. 68).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Compte Stripe de la société
+SAS Mobile Express
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte Stripe de SAS Mobile Express : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+ST
+Compte Stripe de la société
+Compte de SAS Mobile Express, pour chaque établissement qui n'a pas son propre compte
+Non connecté
+Aucun compte n'est connecté.
+Connecter votre compte Stripe
+Établissements
+ST
+Paris 11e · Oberkampf
+Se servira du compte de la société
+ST
+Rennes · Rénovation
+Se servira du compte de la société
+ST
+Montreuil · Croix-de-Chavaux
+Son propre compte
+ST
+Mobile Express · Vincennes
+Son propre compte
+ST
+Mobile Express · Créteil · Soleil
+Son propre compte · Coupé
+Confirmez qu'il s'agit bien de vous
+Double authentification
+Pour connecter votre compte Stripe, saisissez le code de votre application d'authentification, même si cet appareil est de confiance.
+Code à 6 chiffres [CHAMP ]
+Annuler Confirmer

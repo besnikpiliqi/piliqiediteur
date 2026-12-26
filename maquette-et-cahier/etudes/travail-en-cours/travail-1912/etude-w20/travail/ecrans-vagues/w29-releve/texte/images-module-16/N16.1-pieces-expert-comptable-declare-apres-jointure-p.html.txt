@@ -1,0 +1,56 @@
+Pièces après la jointure à une écriture · Jean P. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · pièces de l'espace de la société Troc Multimédia, vues par Jean P., expert-comptable déclaré, une fois la pièce Lambert Avocats jointe à l'écriture du 29/11/2027 : sa référence FA-2027-088 et sa date passent dans l'écriture, qui peut se valider (comptabilite.md l. 23 ; comptabilite.md l. 30).
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · bandeau de réussite ; la pièce quitte « À traiter » (4 devient 3) et rejoint « Classées » (6 devient 7) ; le geste s'inscrit au journal d'audit de la société (demandes-repetees.md l. 20).
+Retiré · « Pièce sélectionnée » et sa proposition d'écriture : la pièce n'est plus à traiter.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Pièces
+Troc Multimédia · les pièces qui attendent un geste, comme dans le dossier d'un cabinet lié
+Exercice
+Exercice 2027
+Exercice 2026
+Mois
+novembre 2027
+octobre 2027
+À traiter · 3
+Classées · 7
+Toutes · 10
+Pièce jointe : la facture FA-2027-088 de Lambert Avocats est la pièce de l'écriture du 29/11/2027 · Honoraires juridiques (CH, 1 200,00 €) ; l'écriture peut se valider.
+Pièces du mois
+41 documents de PILIQI comptabilisés d'eux-mêmes ce mois · ils ont leur écriture générée
+Ventes et achats
+2 pièces d'octobre sans écriture · fin de mois : elles attendent encore un geste
+Pièces à traiter
+Pièce
+Montant
+Note
+Énergie Nantes EN-1127
+03/11 · Justificatif déposé par la société
+375,00 €
+Assurance Atlantique AT-4410
+27/11 · Justificatif déposé par la société
+642,00 €
+Journal de paie novembre
+30/11 · Pièce de paie déposée
+—
+Paie

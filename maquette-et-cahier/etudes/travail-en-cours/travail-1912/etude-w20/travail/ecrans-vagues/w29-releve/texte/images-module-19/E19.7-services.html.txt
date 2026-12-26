@@ -1,0 +1,115 @@
+Services · catégorie
+Annotation de maquette · ne se code pas
+Ajout · Liste des services de Montreuil, complétée.
+Ajout · filtre « Catégorie » (catégories de l'établissement, partagées avec les produits et les articles fabriqués) et catégorie en gris sous le nom du service (catalogue.md l. 80).
+Changé · rien : la puce « Électronique » de la partie 4 reste celle de la nature du service, que la catégorie de l'établissement ne remplace pas.
+Retiré · rien.
+M19.33 · une catégorie est propre à son établissement ; un service n'a pas d'unité de vente : il garde « unité ».
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Importer des services
+Le modèle à télécharger
+Exporter
+Nouveau service N
+Services 6 6 proposés à la caisse
+Retirés de la caisse 0 Plus proposés à la vente
+Prix fixé à la vente 1 Saisi par un vendeur autorisé
+Catégorie
+Toutes
+Accessoires
+Audio
+Déplacement
+Livraison
+Packs
+Protection
+Réparation
+Smartphones
+À la caisse
+Tous
+Proposés
+Retirés
+Prix
+Tous
+Prix de référence fixé
+Fixé à la vente
+[CHAMP ] /
+Colonnes
+Service ↑
+Proposé à la caisse ↕
+Prix de référence TTC ↕
+TVA % ↕
+Actions
+Diagnostic
+Électronique
+Réparation
+Oui
+25,00 €
+20 %
+Frais de port
+Frais de livraison ou accessoires
+Prestation immatérielle
+Livraison
+Oui
+6,90 €
+20 %
+Pose de verre trempé
+Réparation
+Oui
+5,00 €
+20 %
+Remplacement d'écran
+Réparation
+Oui
+Non fixé
+20 %
+Remplacement de batterie
+Réparation
+Oui
+69,00 €
+20 %
+Transfert de données
+Réparation
+Oui
+19,90 €
+20 %
+Affichage de 1 à 6 sur 6 résultats
+Par page
+10
+25
+50
+100

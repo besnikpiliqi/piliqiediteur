@@ -1,0 +1,416 @@
+Charges
+Annotation de maquette · ne se code pas
+Ajout · E10.1 · En tête de la page « Charges », la part non récupérable de l'année s'ajoute aux totaux (le « dont 1 pièce sans chiffres » y est déjà). Sous « La TVA du mois », un lien mène à la carte « Prorata de déduction » de la société mixte (N10.3) ; les chiffres de novembre sont ceux d'une seule estimation, la même que sur les pages TVA et Trésorerie (acquisitions et charges autoliquidées comprises).
+D1 · cahier 4, R90 · lignes de la CA3 que PILIQI remplit : chaque montant va sur la ligne que la notice lui donne ; PILIQI laisse vides les lignes qu'il ne peut pas justifier par ses pièces et le dit.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Charges
+Charges validées en 2027
+156 855,23 €
+Hors taxes · 164 charges validées
+TVA récupérée
+28 740,80 €
+Sur les charges validées
+Part non récupérable
+3 412,50 €
+TVA des charges validées qui ne se déduit pas
+À valider par le cabinet
+5
+dont 1 pièce sans chiffres
+Renvoyées par le cabinet
+1
+En attente d'une correction
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Supprimer un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+Électricité
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Entretien et réparations
+✓
+·
+✓
+·
+✓
+·
+✓
+·
+✓
+·
+·
+·
+Fournitures
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+↩
+·
+Carburant
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Hébergement
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Cadeaux
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Transport de personnes
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+◦
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Abonnements et logiciels
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+✓ 3
+·
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+Foncière de l'Est N° LOY-11-MTR Plateforme agréée
+Montreuil · Croix-de-Chavaux
+3 480,00 €
+580,00 €
+✓ Validée Validée par le cabinet
+Électricité Pièce du 06/11/2027
+Énergie Locale N° EL-11-MTR Plateforme agréée
+Montreuil · Croix-de-Chavaux
+246,00 €
+41,00 €
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° CE-2027-11-0641 Plateforme agréée
+Toute la société
+1 320,00 €
+220,00 €
+↩ Renvoyée au client Mot du comptable : La facture est au nom d'un particulier et non de SAS Mobile Express : demandez au vendeur une facture au nom de la société (avec son numéro SIREN), puis déposez-la ici. Sans elle, la TVA ne peut pas être récupérée.
+Fournitures Pièce du 23/11/2027
+Boutique en ligne N° BL-77120 Saisie du client · L. Fontaine
+Vincennes · Château
+129,90 €
+21,65 €
+Écrire les chiffres
+! À valider
+Carburant Pièce du 27/11/2027
+Station du Canal N° SC-0091877 Saisie du client · H. Perrin
+Montreuil · Croix-de-Chavaux
+84,00 €
+11,20 € sur 14,00 €
+Écrire les chiffres
+! À valider
+Hébergement Pièce du 25/11/2027
+Hôtel du Parc des Expositions N° HPE-27-5531 Saisie du client · S. Haddad
+Toute la société
+300,00 €
+0,00 € sur 27,27 €
+Écrire les chiffres
+! À valider
+Repas et réceptions Pièce du 22/11/2027
+Restaurant Le Comptoir N° T-88412 Saisie du client · L. Fontaine
+Paris 11e · Oberkampf
+95,00 €
+8,64 €
+Écrire les chiffres
+! À valider
+Cadeaux Pièce du 29/11/2027
+Fleurs et Coffrets N° FC-2027-1188 Saisie du client · S. Haddad
+Toute la société
+285,00 €
+0,00 € sur 47,50 €
+Écrire les chiffres
+◦ Pièce sans chiffres
+Transport de personnes Pièce du 30/11/2027
+Fournisseur non renseigné Sans n° de pièce Saisie du client · S. Haddad
+Vincennes · Château
+—
+—
+Écrire les chiffres
+Total du mois 14 charges chiffrées sur 15
+16 104,70 €
+2 508,29 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+17 523,37 €
+ventes nettes des avoirs
+TVA déductible
+6 180,80 €
+achats 3 394,00 € + charges validées 2 786,80 €
+TVA du mois (réelle)
+11 342,57 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+11 322,73 €
+avec 19,84 € de TVA de charges à valider
+TVA du mois après le report du crédit : Novembre 2027
+TVA collectée
+TVA déductible
+TVA du mois
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+17 523,37 €
+6 180,80 €
+11 342,57 €
+0,00 €
+11 342,57 €
+0,00 €
+Estimation, avec les charges à valider
+17 523,37 €
+6 200,64 €
+11 322,73 €
+0,00 €
+11 322,73 €
+0,00 €
+TVA du mois 11 342,57 € − crédit reporté 0,00 € = 11 342,57 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.
+Prorata de déduction · la société est mixte : ses lignes mixtes se déduisent au prorata de l'année.

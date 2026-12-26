@@ -1,0 +1,82 @@
+Vérification du cabinet · membre du cabinet
+Annotation de maquette · ne se code pas
+Modernisé · vue d'un membre du cabinet (Paul R., chef de mission) : il lit le parcours et les deux cartes ; aucun geste ; une ligne grise dit que le propriétaire mène la vérification.
+A19 · aucun geste ; ligne grise : « Seul le propriétaire du cabinet mène la vérification. »
+Q17 , choix par défaut a : la page est en lecture pour tout administrateur et tout membre du cabinet ; les gestes sont au propriétaire seul.
+A15 · quatre repères (société validée, code d'activité contrôlé, inscription à l'Ordre vérifiée, cabinet actif), chacun « Fait », « En attente », « À faire » ou « Refusé », puis une ligne sur ce que le cabinet peut faire ; corrige F5.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit du cabinet est réservé au propriétaire du cabinet (equipe-du-cabinet.md l. 48 ; emails-audit-fichiers.md l. 41 ; comptes-et-equipe.md l. 91) (F1.1).
+Retiré · l'entrée « Nouveau client » du menu : seul le propriétaire crée un dossier ; c'est une page de gestion du propriétaire du cabinet (equipe-du-cabinet.md l. 55 ; ecrans.md l. 98).
+Retiré · l'entrée « Collaborateurs et droits » du menu : le propriétaire seul crée, suspend, réactive, retire et réintègre les comptes des membres du cabinet (equipe-du-cabinet.md l. 16 ; ecrans.md l. 98 : le menu d'un membre est sans les pages de gestion du propriétaire).
+Retiré · l'entrée « Collaborateurs » du menu : le propriétaire seul crée, suspend, réactive, retire et réintègre les comptes des membres du cabinet (equipe-du-cabinet.md l. 16 ; ecrans.md l. 98 : le menu d'un membre est sans les pages de gestion du propriétaire).
+Changé · l'ancien menu du cabinet (Tableau de bord, Collaborateurs, Identité, Clients, Nouveau client, groupe « Proposé · cahier des charges », À traiter, Collaborateurs et droits) est remplacé par le menu de REF-12 (Accueil, Dossiers, Portefeuille, Juridique, Échéancier, Messagerie, groupe « Mes dossiers » : Atelier Morel, Hôtel des Tilleuls, Dr A. K., Lebrun Mobile, Mobile Express, Troc Multimédia, Maison Ferrand, Café Rivoli ; Membres et équipes, Identité du cabinet, Vérification, Télécharger les documents, Honoraires à facturer, Mon temps, groupe « Cabinet », pied « Règles fiscales 2027.4 · Veille et mises à jour »), « Vérification » marquée ; le menu d'un membre est le même pour chaque membre, sans les pages de gestion du propriétaire (ecrans.md l. 98 ; nouveau-piliqi.md l. 34).
+Changé · « Tableau de bord » devient « Accueil » : un seul accueil pour tout compte du cabinet (cabinets.md l. 67).
+Retiré · l'entrée « À traiter » du menu : le tableau de bord est le seul endroit où se rassemble ce qui reste à faire (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Ajouté · l'entrée « Juridique » après « Portefeuille » (missions-du-cabinet.md l. 50 ; QM22, option a).
+Données fixes · l'en-tête « Paul R. Chef de mission » devient « Paul R. Membre du cabinet », comme sur REF-12 et sur les autres pages de Paul R. (ecrans.md l. 98 ; nouveau-piliqi.md l. 34).
+Données fixes · Cabinet Exemple (validé le 28/12/2026, code d'activité 69.20Z contrôlé le 28/12/2026, inscription à l'Ordre vérifiée le 29/12/2026) : « Validé depuis le 14/12/2026 » devient « Validé depuis le 28/12/2026 », « Le 14/12/2026 » (étape « Société validée ») devient « Le 28/12/2026 », « Contrôlé le 07/12/2026 » devient « Contrôlé le 28/12/2026 » et « Vérifiée le 15/12/2026 par l'éditeur » devient « Vérifiée le 29/12/2026 par l'éditeur » ; les anciennes dates ne valent plus (donnees-fixes-des-images.md l. 114 ; maquette/demo/fictif/m01.js l. 85 et l. 86 ; cabinets.md l. 59 ; nouveau-piliqi.md l. 34).
+Changé · « Contrôlé le 28/12/2026. » devient « Contrôlé le 26/12/2026. » : le code d'activité 69.20Z de Cabinet Exemple est contrôlé le jour de son inscription, le 26/12/2026, avant tout courrier ; la validation du 28/12/2026 et la vérification à l'Ordre du 29/12/2026 ne changent pas ; les lignes de cette bande qui datent ce contrôle du 28/12/2026 ne valent plus (cabinets.md l. 48 ; inscription-et-verification.md l. 63 ; donnees-fixes-des-images.md l. 114).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Vérification du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Validé depuis le 28/12/2026
+Seul le propriétaire du cabinet mène la vérification.
+Où en est votre cabinet
+i
+Un cabinet invite et lie ses clients quand il est validé, que son code d'activité (69.20Y ou 69.20Z) est contrôlé, que son inscription au tableau de l'Ordre est vérifiée et qu'il est actif.
+Avant cela, il crée et travaille ses dossiers non liés.
+4 sur 4
+Fait Société validée Le 28/12/2026
+Fait Code d'activité contrôlé (69.20Y ou 69.20Z)
+Fait Inscription au tableau de l'Ordre vérifiée
+Fait Cabinet actif
+Votre cabinet est vérifié : il invite et lie ses clients.
+Code d'activité
+i
+Le code est lu au répertoire Sirene : 69.20Y (NAF 2025, que le répertoire donne dès le 01/01/2027) ou 69.20Z (NAF rév. 2, tant que le répertoire en donne encore). Il est contrôlé avant tout courrier.
+Un code absent ou d'une autre nomenclature est contrôlé par l'éditeur.
+Fait
+69.20Z Code lu au répertoire Sirene NAF rév. 2
+Contrôlé le 26/12/2026.
+Relu le 02/12/2027.
+Inscription au tableau de l'Ordre des experts-comptables
+i
+Le propriétaire du cabinet déclare le n° d'inscription et le conseil régional, et peut joindre l'attestation d'inscription.
+L'éditeur cherche le cabinet dans l'annuaire officiel de l'Ordre et vérifie la dénomination, le SIREN et l'adresse du siège ; sans correspondance certaine, il contrôle l'attestation du conseil régional.
+Fait
+N° d'inscription
+14-0042871
+Conseil régional
+Auvergne-Rhône-Alpes
+Vérifiée le 29/12/2026 par l'éditeur, sur l'annuaire de l'Ordre.
+Revérifiée le 02/12/2027.

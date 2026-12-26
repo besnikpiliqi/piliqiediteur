@@ -1,0 +1,249 @@
+{
+ "restes": [
+  [
+   ".claude/feuille-de-route.md",
+   26,
+   "t-en-ligne.md`), avec la fonction « Paiement par lien » (`abonnements-formules.md`). Les connecteurs d'outils comptables ne se font pas ; les autres"
+  ],
+  [
+   ".claude/feuille-de-route.md",
+   27,
+   "age acceptée par l'éditeur. Règles : `abonnements.md` et `abonnements-formules.md`. Le prestataire d'encaissement de l'éditeur est Stripe, sur son p"
+  ],
+  [
+   ".claude/rules/abonnements-formules.md",
+   19,
+   " forfait et les fonctions (décision de l'éditeur) : PILIQI n'a pas de formule ; chaque société « Entreprise » a le forfait, 13 € HT par mois, avec "
+  ],
+  [
+   ".claude/rules/abonnements.md",
+   15,
+   "r l'éditeur (voir « Abonnements · forfait et fonctions », abonnements-formules.md). Le prestataire d'encaissement de l'éditeur est Stripe, sur son p"
+  ],
+  [
+   ".claude/rules/abonnements.md",
+   97,
+   " à l'année : voir « Abonnements · forfait et fonctions » (abonnements-formules.md), chaque règle se lisant dans un seul des deux fichiers (un fichie"
+  ],
+  [
+   ".claude/rules/cabinet-hors-des-etablissements.md",
+   27,
+   "male, dates JJ/MM/AAAA) ou en XLSX (montants en vrais nombres, aucune formule), aux mêmes colonnes : code du journal, établissement (code et nom), "
+  ],
+  [
+   ".claude/rules/cabinets.md",
+   15,
+   "- Avec la fonction « Votre comptable » du client (voir `abonnements-formules.md`), l'expert-comptable de la société, cabinet lié ou expert-comptab"
+  ],
+  [
+   ".claude/rules/cabinets.md",
+   54,
+   "l geste, avec les gardes de l'ajout d'une fonction (voir `abonnements-formules.md`) ; la demande expire comme toute demande (ci-dessus) ; une sociét"
+  ],
+  [
+   ".claude/rules/catalogue.md",
+   44,
+   "  - Dans un établissement qui a coché « Hébergement », une formule à prix unique (chambre et petit-déjeuner, demi-pension) garde de même"
+  ],
+  [
+   ".claude/rules/charges-et-tva.md",
+   91,
+   " liste des charges, TVA par mois) : montants en vrais nombres, aucune formule, un texte qui commencerait comme une formule précédé d'une apostrophe"
+  ],
+  [
+   ".claude/rules/charges-et-tva.md",
+   91,
+   "en vrais nombres, aucune formule, un texte qui commencerait comme une formule précédé d'une apostrophe."
+  ],
+  [
+   ".claude/rules/emails-audit-fichiers.md",
+   78,
+   "ableur fait précéder d'une apostrophe un texte qui commence comme une formule (la cellule `=SOMME(A1:A9)` s'écrit `'=SOMME(A1:A9)`)."
+  ],
+  [
+   ".claude/rules/emails-audit-fichiers.md",
+   92,
+   "e qui manque ; chaque cellule se lit comme du texte, jamais comme une formule : une valeur qui commence par `=`, `+`, `-`, `@`, une tabulation ou u"
+  ],
+  [
+   ".claude/rules/hebergement-chantiers-location.md",
+   30,
+   "    - pour une formule à prix unique (chambre et petit-déjeuner, demi-pension), dont la fich"
+  ],
+  [
+   ".claude/rules/hebergement-chantiers-location.md",
+   30,
+   "et pour un hébergement dont la nuitée est exonérée (ci-dessous, « Une formule à prix unique d'un hébergement »), c'est le HT de sa ligne d'hébergem"
+  ],
+  [
+   ".claude/rules/hebergement-chantiers-location.md",
+   30,
+   "ne d'hébergement (voir « Prix et TVA des ventes », « Hébergement ») ; formule de 120,00 € TTC à 10 % (chambre 100,00 €, petit-déjeuner 20,00 €), un"
+  ],
+  [
+   ".claude/rules/hebergement-chantiers-location.md",
+   42,
+   "    - Une formule à prix unique d'un hébergement dont la nuitée est exonérée se partage"
+  ],
+  [
+   ".claude/rules/hebergement-chantiers-location.md",
+   42,
+   "our prend le HT de la ligne d'hébergement ; sans ce motif déclaré, la formule ne se vend pas, avec le message de la nuitée (décision de Claude, opt"
+  ],
+  [
+   ".claude/rules/lois-a-relire.md",
+   183,
+   "erme fixé » et « Sans faute de la société, l'éditeur » ; `abonnements-formules.md`, « Les conditions générales, acceptées avant »."
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   25,
+   "res, « Prix de vente ») peut ramener ce prix à un prix rond, selon la formule que l'établissement choisit quand il coche « Arrondir le prix de vent"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   26,
+   "    - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   27,
+   "    - Ces trois formules restent celles du nouveau PILIQI ; le bouton « Essayer le barème » mo"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   28,
+   "    - Quand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sou"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   34,
+   "      - le barème ne donne jamais un prix sous le seuil : quand sa formule y tombe, il prend le cran suivant de la même formule (l'euro suivant,"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   34,
+   "seuil : quand sa formule y tombe, il prend le cran suivant de la même formule (l'euro suivant, le multiple de 5 € suivant, le prix en 9 de la dizai"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   34,
+   "ine suivante) jusqu'à ne plus y être ; sans « Arrondir », ou quand la formule donnerait 0 € ou moins (ci-dessus, « Quand la formule donnerait 0 € »"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   34,
+   " », ou quand la formule donnerait 0 € ou moins (ci-dessus, « Quand la formule donnerait 0 € »), un prix sous le seuil devient le seuil ; « Essayer "
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   38,
+   "de la vente), calculé en décimales exactes et jamais arrondi avant la formule (décision de Claude, option recommandée)."
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   63,
+   "la ligne d'hébergement (voir « Hébergement, chantiers et location ») (formule de 120,00 €, chambre à 90,00 € et repas à 40,00 € à la carte : 83,08 "
+  ],
+  [
+   ".claude/rules/tva-exigible-et-regimes.md",
+   49,
+   " utilisé, il garde sa répartition : sa part cumulée de k suit la même formule, avec R' et a(k) ; sa TVA cumulée de k est arrondi(w(k) × R' ÷ α)."
+  ],
+  [
+   ".claude/rules/vitesse-et-tables-de-totaux.md",
+   18,
+   "longsToSociete`) pour une facture reçue « À attribuer » (`abonnements-formules.md`, « Le compte s'écrit dans la transaction ») ; la vue de la sociét"
+  ],
+  [
+   "CLAUDE.md",
+   68,
+   " prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |"
+  ]
+ ],
+ "renvois_repares": [],
+ "renvois_casses_avant": [
+  [
+   ".claude/rules/abonnements.md",
+   "Paiements et avoirs, demandes répétées",
+   "E-mails, journal d'audit, téléchargements, fichiers reçus"
+  ],
+  [
+   ".claude/rules/administration-de-l-editeur.md",
+   "Données personnelles",
+   "Paiements et avoirs, demandes répétées"
+  ],
+  [
+   ".claude/rules/catalogue.md",
+   "Documents de vente",
+   "Devis signé hors de l'établissement"
+  ],
+  [
+   ".claude/rules/hebergement-chantiers-location.md",
+   "Société et établissements",
+   "Limites connues"
+  ],
+  [
+   ".claude/rules/paiements-et-avoirs.md",
+   "Documents de vente",
+   "Devis signé hors de l'établissement"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   "Société et établissements",
+   "Limites connues"
+  ],
+  [
+   ".claude/rules/societe-et-etablissements.md",
+   "Documents de vente",
+   "Devis à un particulier"
+  ],
+  [
+   ".claude/rules/territoires-et-ventes-hors-de-france.md",
+   "Société et établissements",
+   "Limites connues"
+  ]
+ ],
+ "renvois_casses_apres": [
+  [
+   ".claude/rules/abonnements.md",
+   "Paiements et avoirs, demandes répétées",
+   "E-mails, journal d'audit, téléchargements, fichiers reçus"
+  ],
+  [
+   ".claude/rules/administration-de-l-editeur.md",
+   "Données personnelles",
+   "Paiements et avoirs, demandes répétées"
+  ],
+  [
+   ".claude/rules/catalogue.md",
+   "Documents de vente",
+   "Devis signé hors de l'établissement"
+  ],
+  [
+   ".claude/rules/hebergement-chantiers-location.md",
+   "Société et établissements",
+   "Limites connues"
+  ],
+  [
+   ".claude/rules/paiements-et-avoirs.md",
+   "Documents de vente",
+   "Devis signé hors de l'établissement"
+  ],
+  [
+   ".claude/rules/prix-et-tva.md",
+   "Société et établissements",
+   "Limites connues"
+  ],
+  [
+   ".claude/rules/societe-et-etablissements.md",
+   "Documents de vente",
+   "Devis à un particulier"
+  ],
+  [
+   ".claude/rules/territoires-et-ventes-hors-de-france.md",
+   "Société et établissements",
+   "Limites connues"
+  ]
+ ]
+}

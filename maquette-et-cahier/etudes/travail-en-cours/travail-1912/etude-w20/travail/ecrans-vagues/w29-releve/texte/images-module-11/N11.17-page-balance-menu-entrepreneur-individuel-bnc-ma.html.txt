@@ -1,0 +1,172 @@
+Balance · entrepreneur individuel au BNC · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Balance : la balance d'EI Studio Marchal au 03/12/2027, vue par A. Marchal, propriétaire : ouverture, mouvements et soldes de chaque compte, totaux égaux colonne à colonne (comptabilite.md l. 19).
+Ajout · le propriétaire tient la comptabilité de l'exercice « Tenue dans PILIQI » et lit sa balance ; le bilan d'ouverture de l'entreprise individuelle met l'écart au compte de l'exploitant (108) et les amortissements reconstitués en 28183 (comptabilite-cloture-banque-et-tresorerie.md l. 28).
+Ajout · la balance se lit dans les soldes des comptes par jour, jamais dans les écritures une à une ; un seul établissement, donc aucun filtre par établissement (comptabilite.md l. 67).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Balance
+Télécharger (PDF) CSV XLSX
+Période et niveau
+Du
+[CHAMP 01/01/2027]
+Au
+[CHAMP 03/12/2027]
+Comptes Comptes auxiliaires
+Balance au 03/12/2027
+Équilibrée
+Compte
+Intitulé
+Ouverture
+Mouvements
+Solde
+Débit
+Crédit
+Débit
+Crédit
+Débit
+Crédit
+108
+Compte de l'exploitant
+–
+7 850,40
+6 000,00
+–
+–
+1 850,40
+2183
+Matériel de bureau et matériel informatique
+600,00
+–
+1 899,00
+–
+2 499,00
+–
+28183
+Amortissements du matériel de bureau et du matériel informatique
+–
+100,00
+–
+–
+–
+100,00
+401
+Fournisseurs
+–
+–
+4 600,00
+4 870,66
+–
+270,66
+411
+Clients
+–
+–
+21 600,00
+19 800,00
+1 800,00
+–
+44562
+TVA déductible sur immobilisations
+–
+–
+379,80
+–
+379,80
+–
+44566
+TVA déductible sur autres biens et services
+–
+–
+351,98
+–
+351,98
+–
+44571120
+TVA collectée, métropole continentale, taux 20 %
+–
+–
+–
+3 760,00
+–
+3 760,00
+512
+Banque
+7 350,40
+–
+19 800,00
+10 600,00
+16 550,40
+–
+530
+Caisse
+–
+–
+960,00
+–
+960,00
+–
+6064
+Fournitures administratives
+–
+–
+1 040,00
+–
+1 040,00
+–
+616
+Primes d'assurance
+–
+–
+480,00
+–
+480,00
+–
+651
+Redevances pour concessions, brevets, licences
+–
+–
+719,88
+–
+719,88
+–
+706
+Prestations de services
+–
+–
+–
+18 800,00
+–
+18 800,00
+Totaux
+7 950,40
+7 950,40
+57 830,66
+57 830,66
+24 781,06
+24 781,06
+14 comptes · lue dans les soldes des comptes par jour, jamais dans les écritures une à une.

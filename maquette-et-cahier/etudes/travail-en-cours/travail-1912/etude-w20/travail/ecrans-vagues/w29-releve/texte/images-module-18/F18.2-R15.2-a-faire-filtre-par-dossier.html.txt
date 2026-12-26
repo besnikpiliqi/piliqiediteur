@@ -1,0 +1,61 @@
+À faire du cabinet · filtré par dossier · correction
+Annotation de maquette · ne se code pas
+Changé · compteurs non filtrés de l'« À faire » alignés sur R15.2-a-faire-du-cabinet, d'où la ligne « 0633 Programmer l'approbation des comptes 2027 » est retirée, selon QW26a-1 (décision de Claude, option recommandée) : « Tout » 44 → 43, « Tous les dossiers » 44 → 43, « Pour information » 14 → 13 et « Lebrun Mobile » 6 → 5 ; « Urgent 8 », « En attente 22 », les autres puces et les 9 lignes de 0427 ne changent pas ; la ligne « compteurs seuls » de cette bande dit ces nombres (missions-du-cabinet.md l. 15 ; cabinets.md l. 90).
+Correction proposée · « À faire » du cabinet filtré par dossier (R15.2) : même correction de la DSN. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « Déposer la DSN de novembre (échéance 15/12) » devient « DSN de novembre à déposer avant le 15/12 : à noter une fois déposée » : la DSN se note au titre du mandat du signataire, par le gestionnaire de paie ou le signataire (D2 ; missions-du-cabinet.md l. 29 ; tableau-de-bord.md l. 51).
+Changé · « Préparer la TVA de novembre (échéance JJ/12) » devient « (échéance vers le JJ/12) » sur la ligne de TVA : la société saisit, si elle le veut, son jour habituel de dépôt, et l'écran dit « vers le JJ », comme F3.15 (declaration-de-tva.md l. 34).
+Changé · compteurs seuls : « Tout » 43, « Tous les dossiers » 43, « Pour information » 13 et « Lebrun Mobile » 5, comme R15.2-a-faire-du-cabinet, qui a l'entrée « Pour information » de 0633 (régime de TVA) et n'a plus la ligne « 0633 Programmer l'approbation des comptes 2027 » ; la page est filtrée sur 0427, aucune ligne de 0633 n'y paraît (cabinets.md l. 90 ; declaration-de-tva.md l. 27 ; nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Accueil
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+À faire
+i
+Calculé à l'affichage à partir de l'état des dossiers : une action faite disparaît de la liste.
+Chaque ligne d'échange mène à l'onglet « Échanges » du dossier, déjà filtré.
+9
+Tout 43
+Urgent 8
+En attente 22
+Pour information 13
+Tous les dossiers 43 Atelier Morel 9 Hôtel des Tilleuls 5 Dr A. K. 2 Lebrun Mobile 5 Mobile Express 5 Troc Multimédia 6 Maison Ferrand 7 Boulangerie des Quais 1 Café Rivoli 1
+0427 1 réponse reçue · Atelier Morel Question sur la facture Martel · J. Morel a répondu le 02/12/2027 à 17:42 Ouvrir les échanges
+0427 1 demande en retard · Atelier Morel Relevé de novembre du compte Crédit Mutuel · avant le 01/12/2027 Ouvrir les échanges
+0427 DSN de novembre à déposer avant le 15/12 : à noter une fois déposée Gestionnaire de paie et signataire du dossier Ouvrir
+0427 1 dépôt nouveau · Atelier Morel Facture Menuiserie Fabre · déposée par J. Morel le 29/11/2027 Ouvrir les échanges
+0427 2 fils non lus · Atelier Morel Tickets de novembre · Chèque Menuiserie Fabre Ouvrir les échanges
+0427 8 pièces à traiter · Atelier Morel Ouvrir
+0427 10 opérations bancaires à affecter · Atelier Morel Ouvrir
+0427 Préparer la TVA de novembre (échéance vers le 21/12) Ouvrir
+0427 Programmer l'approbation des comptes 2027 Ouvrir

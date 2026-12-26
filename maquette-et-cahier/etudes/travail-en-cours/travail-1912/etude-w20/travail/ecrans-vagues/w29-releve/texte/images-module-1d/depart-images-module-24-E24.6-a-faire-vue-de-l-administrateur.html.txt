@@ -1,0 +1,102 @@
+« À faire » : vue de l'administrateur
+Annotation de maquette · ne se code pas
+Ajout · Tableau de bord de la société, vu par L. Fontaine, administrateur de tous les établissements : les mêmes lignes, sans aucun bouton.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · les mêmes lignes que pour le propriétaire, sans « Régler maintenant » ; sous la première, « Seul le propriétaire peut régler. » (abonnements.md l. 32).
+D4 · le propriétaire seul ajoute ou change le moyen de paiement ; l'administrateur de tous les établissements lit la ligne sans aucun bouton (abonnements.md l. 32).
+Données fixes · L. Fontaine est l'administrateur de tous les établissements de SAS Mobile Express ; aucun autre compte ne voit ces lignes (abonnements.md l. 33).
+Écran touché · l'image s'arrête sous l'« À faire », pour tenir sous la hauteur d'image permise à 390 px : ce qui suit (graphiques, vérification, cabinet comptable, établissements) est celui de « Tel qu'il est », qu'aucun ajout ne touche.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Données personnelles
+Intégrations
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+MOBILE EXPRESS
+SH
+Bonjour S. Haddad
+Propriétaire de MOBILE EXPRESS
+Déconnexion
+À faire
+Urgent
+Facture de PILIQI K7Q2XD9M4PTH8WRC-000010 · 235,20 € dus depuis le 15/11/2027.
+Seul le propriétaire peut régler.
+Urgent
+Abonnement · Votre société sera suspendue le 15/12/2027 faute de paiement.
+À faire
+Achats à vérifier · 4 factures semblent saisies deux fois
+Même fournisseur, même numéro de facture, même montant.
+Voir la liste
+À faire
+Comptes bancaires à vérifier · 1 compte à confirmer, 1 facture avec un autre compte
+PILIQI compare, il ne paie pas : la société paie depuis sa banque.
+À confirmer
+Distrimobile France · compte •••• 7868 à confirmer Saisi par T. Girard le 03/12/2027 à 10:05 · titulaire DISTRIMOBILE FRANCE SAS · l'ancien compte •••• 8945 reste celui du fournisseur
+Confirmer
+Factures avec un autre compte
+Facture n° DM-2027-118452 · Distrimobile France · 02/12/2027 · Montreuil · Croix-de-Chavaux La facture n° DM-2027-118452 de Distrimobile France demande un paiement sur le compte •••• 7868 ; le compte enregistré est •••• 8945. Confirmez par un appel avant de payer.
+Vérifié après appel
+Urgent
+Données personnelles · 3 demandes ouvertes · la prochaine échoit le 29/11/2027
+Une personne a demandé ses données : la société répond, PILIQI suit l'échéance. Échue depuis 4 jours.
+Ouvrir
+Pour information
+Violation de données signalée par PILIQI le 02/12/2027 · avis non lu
+Vous devrez peut-être la notifier à la CNIL dans les 72 heures.
+Lire l'avis
+À faire
+Exercice 2016 clos depuis dix ans · ses documents peuvent s'effacer
+Rien ne s'efface sans votre accord ; un exercice gardé se repropose chaque année.
+Voir
+Pour information
+Nouveau sous-traitant de PILIQI à partir du 02/01/2028 · [nom du prestataire], envoi des e-mails
+Annoncé 30 jours avant : vous pouvez vous y opposer et résilier sans frais.
+Lire l'annonce
+Urgent Charges
+1 charge renvoyée par votre comptable : corrigez ou remplacez sa pièce, elle repassera « à valider ».
+Corriger
+En attente Équipe
+K. Benali a été nommé responsable de Paris 11e · Oberkampf par L. Fontaine le 09/01/2027 : la nomination a pris effet.
+Gardez-la, ou annulez-la : K. Benali redevient vendeur, avec ses autorisations d'avant. Votre choix est inscrit au journal d'audit.
+Annuler la nomination
+Garder
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+À faire
+Banque · 2 versements du prestataire à affecter.
+Affecter
+À faire
+Paiement en ligne · Compte de paiement en ligne de Mobile Express · Vincennes : les notifications n'arrivent plus depuis le 01/12.
+Ouvrir
+Pour information
+Paiement en ligne · Notification du prestataire gardée sans rien enregistrer : Mobile Express · Lyon est fermé.
+Voir

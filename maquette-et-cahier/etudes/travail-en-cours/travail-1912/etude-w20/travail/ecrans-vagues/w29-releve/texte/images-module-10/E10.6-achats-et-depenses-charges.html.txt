@@ -1,0 +1,85 @@
+Achats et dépenses
+Annotation de maquette · ne se code pas
+Ajout · E10.6 · La liste « Achats et dépenses » montre aussi les charges de la page « Charges » (des établissements de la portée et de « Toute la société » pour qui les voit), avec leur état (« À valider », « Renvoyée », « Validée par … »), l'origine « Note de frais » et les avoirs fournisseur ; chaque ligne mène à sa charge.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Achats et dépenses
+Factures fournisseurs reçues par la plateforme agréée, et justificatifs que vous déposez.
+Ajouter une charge
+Factures et justificatifs
+Date
+Fournisseur
+Montant TTC
+Origine
+Au cabinet
+24/11/2027
+Distrimobile France DM-2027-11-0488
+9 120,00 €
+Facture électronique
+En cours de traitement
+15/11/2027
+Mobilteile Großhandel GmbH GM-DE-78110
+2 520,00 €
+Déposée par le client
+En cours de traitement
+22/11/2027
+Restaurant Le Comptoir T-88412
+95,00 €
+Déposée par le client
+En cours de traitement
+25/11/2027
+Hôtel du Parc des Expositions HPE-27-5531
+300,00 €
+Déposée par le client
+En cours de traitement
+26/11/2027
+Énergie Locale EL-11-MTR
+246,00 €
+Charge · Électricité · Montreuil
+Validée par Paul R.
+25/11/2027
+Fleurs et Coffrets FC-27-0187
+285,00 €
+Charge · Cadeaux clients · Montreuil
+À valider
+28/11/2027
+Billet de train Paris-Lyon N. Roux
+86,00 €
+Note de frais · Montreuil
+Renvoyée
+02/12/2027
+Énergie Locale AV-11-MTR
+− 60,00 €
+Avoir fournisseur · rattaché à EL-11-MTR
+Validé par Paul R.
+Janvier à octobre : achats regroupés par mois dans cette démonstration.

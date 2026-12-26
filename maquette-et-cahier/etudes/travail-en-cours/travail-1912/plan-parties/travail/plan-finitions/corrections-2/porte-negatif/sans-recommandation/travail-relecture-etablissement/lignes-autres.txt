@@ -1,0 +1,330 @@
+===== etablissement/tableau-de-bord
+  lois-a-relire.md:93 | reportee | ### L29 · Tableau de bord de l'établissement
+  lois-a-relire.md:95 | reportee | - **S086** · CGI, art. 1727 et 1728 : intérêt de retard de 0,20 % par mois et majoration de 10 %. Règles : `tableau-de-bord.md`, « au réel n
+  lois-a-relire.md:96 | reportee | - **S281** · Code de commerce, L. 123-12 : inventaire au moins une fois tous les douze mois. Règle : `tableau-de-bord.md`, « l'inventaire on
+  tableau-de-bord.md:16 | reportee |   - Le tableau de bord dit le rôle de la personne après « Bonjour », puis réunit, calculé à chaque affichage, tout ce qui reste en attente :
+  tableau-de-bord.md:17 | reportee |     - « À faire » : ce qu'elle peut faire elle-même, avec le bouton du geste ;
+  tableau-de-bord.md:18 | reportee |     - « À surveiller » : ce que son équipe doit faire, pour le propriétaire, les responsables de l'établissement et les administrateurs qui 
+  tableau-de-bord.md:19 | reportee |     - chaque ligne donne un nombre et une phrase claire, et mène d'un clic à la fiche quand il n'y a qu'un document, sinon à la liste filtré
+  tableau-de-bord.md:20 | reportee |     - un brouillon (facture, devis, facture d'achat, avoir fournisseur, inventaire d'ouverture) y entre dès sa création, un devis envoyé 7 j
+  tableau-de-bord.md:21 | reportee |     - y entrent aussi, pour le propriétaire, les responsables de l'établissement et les comptes autorisés à ajuster le stock, une fiche de s
+  tableau-de-bord.md:22 | reportee |     - y entre aussi, dès sa date prévue, chaque modèle répété qui n'a pas pu préparer son brouillon, « Modèle répété à revoir », avec sa rai
+  tableau-de-bord.md:23 | reportee |     - ce qui se fera tout seul y est en gris ; tout se range par urgence puis par date, et rien ne se masque ;
+  tableau-de-bord.md:24 | reportee |     - « À faire » et « À surveiller » restent deux parties, avec toutes leurs entrées ; des filtres d'urgence, « Tout » par défaut, « Urgent
+  tableau-de-bord.md:25 | reportee |   - Le tableau de bord d'un établissement garde ses quatre chiffres clés et ses dix-neuf graphiques ; au-dessus s'ajoutent :
+  tableau-de-bord.md:26 | reportee |     - les raccourcis que permettent les droits de la personne (« Caisse », « Nouvelle facture », « Nouveau devis », « Facture d'achat ») ;
+  tableau-de-bord.md:27 | reportee |     - « Aujourd'hui » : les ventes du jour nettes des avoirs, TTC puis HT, avec le nombre de tickets et de factures ; l'encaissé du jour par
+  tableau-de-bord.md:28 | reportee |       - sous l'encaissé, « Remboursé : [montant] € · [mode] » pour chaque mode qui a un remboursement noté du jour, à part, jamais déduit de
+  tableau-de-bord.md:29 | reportee |     - le chiffre d'affaires, ou « Mes ventes », de la semaine, du mois et de l'année, avec l'écart avec la semaine ou le mois précédent arrê
+  tableau-de-bord.md:30 | reportee |     - les dernières ventes, pour qui voit les factures ;
+  tableau-de-bord.md:31 | reportee |     - le stock à surveiller (les produits suivis à leur seuil ou dessous), pour qui voit les achats.
+  tableau-de-bord.md:32 | reportee |   - Le tableau de bord est le seul endroit où se rassemble ce qui reste à faire, et aucun menu n'affiche de nombre ; une liste peut montrer,
+  tableau-de-bord.md:33 | reportee |   - Le propriétaire y a les ventes et les encaissements de l'équipe à surveiller et, dans un établissement où il a coché « Je vends moi-même
+  tableau-de-bord.md:34 | reportee |   - Les factures à encaisser y figurent avec leur nombre, leur restant dû, celles en retard et celles dont un paiement a été contre-passé, l
+  tableau-de-bord.md:35 | reportee |     - toutes celles de l'établissement pour le propriétaire, un responsable et un administrateur qui voit celles de toute l'équipe ;
+  tableau-de-bord.md:36 | reportee |     - pour tout compte qui peut encaisser, même sans pouvoir contre-passer, toutes les siennes, ou toutes avec « voir celles de toute l'équi
+  tableau-de-bord.md:37 | reportee |   - Dans un établissement « Hébergement », « Chantiers » ou « Location », l'« À faire » dit aussi, à qui peut faire le geste (décision de Cl
+  tableau-de-bord.md:38 | reportee |     - « État de la taxe de séjour à établir avant le JJ/MM. », au réel seulement, puis, tant que le reversement n'est pas noté après sa date
+  tableau-de-bord.md:39 | reportee |     - « Retenue de garantie échue : à encaisser. », jamais avant son échéance ni sous une opposition notée, qui la laisse hors des factures 
+  tableau-de-bord.md:40 | reportee |     - « L'attestation d'assurance de l'établissement finit le JJ/MM. », dans les 30 jours qui précèdent sa fin, sans rien dire des autres ét
+  tableau-de-bord.md:41 | reportee |     - « Dépôt de garantie à rendre : contrat clos le JJ/MM. », jusqu'à ce que le dépôt soit rendu ou gardé en entier.
+  tableau-de-bord.md:65 | reportee |   - Le tableau de bord montre aussi, à qui voit les avoirs de l'établissement, les avoirs non utilisés (bons d'avoir du client comptoir et c
+  tableau-de-bord.md:66 | reportee |     - Un avoir remboursé n'y compte que pour ce qui en reste ; le graphique des encaissements par mode montre les remboursements à part (déc
+  tableau-de-bord.md:68 | reportee | - Graphiques du tableau de bord : modèle « G1 + chiffres de G2 ».
+  tableau-de-bord.md:69 | reportee |   - En tête des graphiques, quatre chiffres clés du mois en cours :
+  tableau-de-bord.md:70 | reportee |     - CA HT net des avoirs et sa variation sur un an ;
+  tableau-de-bord.md:71 | reportee |     - achats HT nets, quand le tableau compte au moins un établissement qui a coché « Revente d'articles » ;
+  tableau-de-bord.md:72 | reportee |     - TVA à payer, pour le propriétaire et l'administrateur de tous les établissements seulement, toujours dite « estimation » et calculée d
+  tableau-de-bord.md:73 | reportee |     - restant dû des clients, avec sa part en retard.
+  tableau-de-bord.md:74 | reportee |   - Puis les filtres :
+  tableau-de-bord.md:75 | reportee |     - la période : 12 derniers mois par défaut, année civile en cours ou précédente, exercice en cours ou précédent ; quand l'exercice finit
+  tableau-de-bord.md:76 | reportee |       - l'exercice en cours ou précédent se borne par la date de fin de l'exercice en cours que garde la société (voir « Caisse et clôtures 
+  tableau-de-bord.md:77 | reportee |     - l'établissement : « Tous mes établissements » ou un seul, jamais dans le panneau d'un établissement ;
+  tableau-de-bord.md:78 | reportee |     - « Comparer avec l'année précédente » et le menu « Ajouter un graphique ».
+  tableau-de-bord.md:79 | reportee |   - Puis les cartes, deux colonnes sur grand écran, chacune avec son type, « Monter », « Descendre », sa croix, sa ligne grise et « Voir les
+  tableau-de-bord.md:80 | reportee |     - La marge brute d'une ligne sur la marge est son chiffre d'affaires (TTC moins la TVA de sa marge) moins le prix d'achat de l'objet, né
+  tableau-de-bord.md:81 | reportee |   - Le dix-neuvième, « Écart des prix d'achat », n'existe que pour les établissements qui ont coché « Revente d'articles » : il ne compte qu
+  tableau-de-bord.md:82 | reportee |     - pour chaque produit de chaque établissement, il compare chaque achat validé au premier achat du mois, ou, sur les 12 mois, au premier 
+  tableau-de-bord.md:83 | reportee |     - son seul réglage retenu est l'affichage (un total par mois, ou un seul total pour les 12 mois), le mois choisi ne se retenant pas.
+  tableau-de-bord.md:84 | reportee |   - Les graphiques se montrent au propriétaire (espace de la société et panneau de chaque établissement), à l'administrateur et au responsab
+  tableau-de-bord.md:85 | reportee |   - Le graphique de la TVA, comme son chiffre clé, ne se montre qu'au propriétaire et à l'administrateur de tous les établissements ; sa TVA
+  tableau-de-bord.md:86 | reportee |   - Les montants sont ceux des documents émis ou validés, en centimes, chaque opération dans le jour, le mois et l'année de son établissemen
+  tableau-de-bord.md:87 | reportee |   - À l'ouverture, le navigateur reçoit en une seule lecture les totaux de tout ce que les graphiques proposent sans changer d'écran : chaqu
+  tableau-de-bord.md:88 | reportee |   - Les graphiques affichés, leur ordre, leur type et les filtres se retiennent en base, par compte et par écran (espace de la société, pann
+  tableau-de-bord.md:89 | reportee |   - Rapports exportables : aucun ; « Voir les chiffres » de chaque graphique se lit à l'écran, sans export CSV ni XLSX ni bouton d'export, e
+===== etablissement/equipe
+  comptes-et-equipe.md:49 | reportee |   - Responsables : un établissement peut en avoir plusieurs, et une même personne peut être responsable de plusieurs établissements, avec un
+  comptes-et-equipe.md:50 | reportee |     - Un responsable a tous les droits dans son établissement, sans case (ventes, remises et prix, avoirs, achats, stock, caisse et clôtures
+  comptes-et-equipe.md:51 | reportee |     - Il n'a jamais les droits de la société (identité et réglages fiscaux, création, fermeture, réouverture et cession d'établissements, pl
+  comptes-et-equipe.md:52 | reportee |     - Il ne crée, ne nomme ni ne retire jamais un responsable et ne touche jamais au compte d'un responsable, d'un administrateur ni du prop
+  comptes-et-equipe.md:53 | reportee |   - Vendeurs et observateurs : seuls le propriétaire et un responsable de l'établissement les créent pour cet établissement et leur cochent 
+  comptes-et-equipe.md:54 | reportee |     - Le propriétaire coche toutes les autorisations, y compris celles de vente, qu'il n'exerce lui-même que là où il a coché « Je vends moi
+  comptes-et-equipe.md:55 | reportee |     - Pour eux, le rôle n'est qu'un modèle qui précoche des autorisations.
+  comptes-et-equipe.md:72 | reportee |   - Compte de membre : un compte de responsable, de vendeur ou d'observateur ne vaut que pour un établissement, qu'il ne quitte jamais ; un 
+  comptes-et-equipe.md:73 | reportee |     - Une personne qui travaille dans plusieurs établissements de la société a un compte et un identifiant dans chacun, créés par qui peut y
+  comptes-et-equipe.md:74 | reportee |     - Un responsable gère (crée, coche, modifie, suspend, réactive, retire, redonne l'accès) les comptes de vendeur et d'observateur de son 
+  comptes-et-equipe.md:75 | reportee |     - Retirer un compte de son établissement le retire de la société.
+  tableau-de-bord.md:13 | reportee | - Vendeurs : les ventes sont faites par les responsables et les vendeurs, par un administrateur ou un observateur seulement si on lui a coch
+===== etablissement/la-societe
+  inscription-et-verification.md:74 | reportee |   - La page « La société » d'un établissement montre le libellé du type et, à part, le code d'activité de l'établissement lu au répertoire S
+===== etablissement/avoirs
+  paiements-et-avoirs.md:49 | reportee |   - Crédit d'avoir :
+  paiements-et-avoirs.md:50 | reportee |     - Il ne fait entrer aucun argent : il s'affiche comme le mode « Avoir » (le crédit du client, imputé d'office, ou un bon d'avoir, dont o
+  paiements-et-avoirs.md:51 | reportee |     - La TVA de services que rend le crédit resté au client se minore le jour où il règle une autre vente, à proportion de ce qu'il en règle
+  paiements-et-avoirs.md:58 | reportee |   - Retours et remboursements :
+  paiements-et-avoirs.md:59 | reportee |     - Un retour donne un avoir, dont le crédit s'impute automatiquement d'abord sur ce qui reste dû des factures qu'il corrige (pour le clie
+  paiements-et-avoirs.md:60 | reportee |     - « Avoir » : le crédit s'impute sur les autres factures impayées du client, de la plus ancienne à la plus récente, puis lui reste ; au 
+  paiements-et-avoirs.md:61 | reportee |     - « Remboursement » : le vendeur choisit le mode (espèces, carte bancaire, chèque, virement, paiement en ligne) ; PILIQI ne fait aucune 
+  paiements-et-avoirs.md:62 | reportee |     - Le remboursement se note dans le geste de l'avoir ou plus tard, depuis le crédit qui reste au client ou un bon d'avoir (« Rembourser »
+  paiements-et-avoirs.md:63 | reportee |     - C'est une opération de la caisse sécurisée, signée et chaînée, liée à son avoir (pour un trop-perçu, au paiement qui l'a fait : décisi
+  paiements-et-avoirs.md:64 | reportee |     - Un remboursement noté par erreur se corrige par une contre-passation liée, avec son motif, qui rend le crédit au client (décision de C
+  paiements-et-avoirs.md:65 | reportee |     - Rétractation d'un particulier (code de la consommation, L. 221-24) et résolution d'une vente pour défaut de conformité (L. 217-16 et L
+  paiements-et-avoirs.md:66 | reportee |     - Le remboursement de la TVA au voyageur après le visa d'un bordereau de détaxe n'est pas un retour : c'est une opération de caisse à pa
+  paiements-et-avoirs.md:67 | reportee |     - Exceptions à cet ordre d'imputation : le crédit d'un avoir de régularisation (procédure exceptionnelle de l'éditeur) s'impute d'abord 
+  paiements-et-avoirs.md:68 | reportee |   - Bon d'avoir :
+  paiements-et-avoirs.md:69 | reportee |     - Un avoir fait au client comptoir sert de bon d'avoir : son numéro et son code de contrôle (ci-dessous) permettent d'imputer son crédit
+  paiements-et-avoirs.md:70 | reportee |     - Son crédit ne s'impute jamais sur une autre facture ; plusieurs bons peuvent régler une même vente.
+  paiements-et-avoirs.md:71 | reportee |     - L'avoir d'annulation d'un ticket transformé en facture n'est pas un bon d'avoir : son crédit ne s'impute que sur la facture née de la 
+  paiements-et-avoirs.md:72 | reportee |     - Un bon d'avoir imprime, sous son numéro, un code de contrôle de huit caractères tirés au hasard, et un code-barres qui porte les deux 
+===== etablissement/paiements
+  caisse-et-clotures.md:119 | reportee | - Paiement noté hors de la caisse (décision de Claude, option recommandée) : un paiement de facture noté depuis sa fiche ou depuis un rappro
+  lois-a-relire.md:72 | reportee | ### L22 · Paiements et crédit
+  lois-a-relire.md:74 | reportee | - **S023** (source non officielle) · Code monétaire et financier, L. 112-6 et D. 112-3 (Légifrance), et règlement (UE) 2024/1624, art. 80 (E
+  lois-a-relire.md:75 | reportee | - **S025** · Code de la consommation, L. 214-1 à L. 214-4 : le paiement d'un particulier reçu avant tout devis, sans accord écrit, est-il de
+  lois-a-relire.md:76 | reportee | - **S074** (source non officielle) · Code du travail, R. 3262-8 et R. 3262-10, et la loi sur les titres-restaurant adoptée le 14/12/2026, au
+  paiements-et-avoirs.md:14 | reportee | - Paiements et avoirs : le montant d'un paiement est égal au total imputé sur les factures, ou sur le reçu d'un acompte.
+  paiements-et-avoirs.md:15 | reportee |   - Modes de règlement :
+  paiements-et-avoirs.md:16 | reportee |     - Une vente se règle en un ou plusieurs modes (espèces, carte bancaire, chèque, virement, prélèvement, titre-restaurant, chèque-vacances
+  paiements-et-avoirs.md:17 | reportee |     - Les titres-restaurant et les chèques-vacances sont des modes de tout établissement, sans règle de TVA propre. Ils se proposent partout
+  paiements-et-avoirs.md:18 | reportee |     - À la caisse, les parts et le crédit d'avoir égalent exactement le total à payer, et seule la part en espèces rend la monnaie.
+  paiements-et-avoirs.md:19 | reportee |     - Sur une facture, leur somme ne dépasse jamais le restant dû.
+  paiements-et-avoirs.md:20 | reportee |       - Seul un paiement en ligne confirmé au-delà du restant dû fait exception à cette ligne et au total imputé : il s'enregistre en entier
+  paiements-et-avoirs.md:21 | reportee |     - Un paiement a une date de réception, au plus tard le jour de sa saisie et jamais avant la date du document qu'il règle (du devis pour 
+  paiements-et-avoirs.md:22 | reportee |     - Date de réception de chaque mode : un chèque, le jour où il est remis à l'établissement, ou celui où il arrive par la poste ; une cart
+  paiements-et-avoirs.md:23 | reportee |     - Reprise : une vente, à la caisse ou en facture, se règle aussi en mode « Reprise », qui désigne une reprise inscrite au livre de polic
+  paiements-et-avoirs.md:24 | reportee |     - Rachats et dépôts : le paiement d'un rachat et le règlement d'un déposant se notent avec leur mode, leur date et leur référence ; PILI
+  paiements-et-avoirs.md:25 | reportee |   - Espèces (décision de Claude) :
+  paiements-et-avoirs.md:26 | reportee |     - Une vente dont le TTC dépasse 1 000,00 € ne se paie pas en espèces, même en partie : ses paiements et ses acomptes s'additionnent, et 
+  paiements-et-avoirs.md:27 | reportee |     - Le plafond passe à 10 000,00 € quand celui qui encaisse coche, pour un particulier ou le client comptoir, « Client sans domicile fisca
+  paiements-et-avoirs.md:28 | reportee |     - Les deux plafonds sont des paramètres datés. Au-delà, toute part en espèces est refusée, pas seulement signalée : à la caisse dès la s
+  paiements-et-avoirs.md:29 | reportee |     - Les espèces restent toujours un moyen accepté : elles ont cours légal, et les refuser est une contravention (code pénal, R. 642-3) ; l
+  paiements-et-avoirs.md:30 | reportee |   - Qui encaisse :
+  paiements-et-avoirs.md:31 | reportee |     - Un compte autorisé à vendre dans l'établissement, le propriétaire seulement dans un établissement où il a coché « Je vends moi-même ic
+  paiements-et-avoirs.md:41 | reportee |   - Acompte :
+  paiements-et-avoirs.md:42 | reportee |     - Un acompte reçu avant la facture est un paiement d'un mode, imputé sur sa facture d'acompte ou son reçu d'acompte ; la facture finale 
+  paiements-et-avoirs.md:43 | reportee |     - Paiement reçu avant tout document de sa vente (ni devis, ni facture, ni ticket ; décision de Claude) : il règle un document fait après
+  paiements-et-avoirs.md:44 | reportee |       - reçu avant la livraison ou la prestation, c'est un acompte, sur la facture d'acompte ou le reçu d'acompte d'un devis, fait au besoin
+  paiements-et-avoirs.md:45 | reportee |       - reçu après, il règle la facture, ou le ticket fait hors de la caisse, qui porte la date de la livraison ou de la prestation : la TVA
+  paiements-et-avoirs.md:46 | reportee |       - exemples : un virement de 1 200,00 € TTC reçu le 28/02 sans aucun document, pour une prestation à 20 % à faire en mars, saisi le 02/
+  paiements-et-avoirs.md:47 | reportee |     - Un devis signé hors de l'établissement (voir « Documents de vente », « Devis signé hors de l'établissement ») ne reçoit aucun paiement
+  paiements-et-avoirs.md:48 | reportee |     - Un acompte ne se reçoit que sur un devis émis ou accepté, ni refusé, ni expiré, ni rétracté, ni remplacé, ni transformé : « Ce devis n
+  paiements-et-avoirs.md:52 | reportee |   - Correction d'un paiement :
+  paiements-et-avoirs.md:53 | reportee |     - Un paiement erroné se corrige par une contre-passation (paiement opposé, lié à l'original et signé), puis par le bon paiement.
+  paiements-et-avoirs.md:54 | reportee |     - À la contre-passation, le crédit d'avoir disponible du client s'impute aussitôt sur ce qui reste dû, dans le même ordre qu'à l'émissio
+  paiements-et-avoirs.md:55 | reportee |     - Une contre-passation saisie par un compte porte un motif, choisi dans une liste : « Chèque impayé », « Paiement par carte contesté », 
+  paiements-et-avoirs.md:56 | reportee |     - Sa date est celle du rejet, ou, pour une erreur de saisie, celle du paiement corrigé : jamais avant la date de réception du paiement q
+  paiements-et-avoirs.md:57 | reportee |     - Les frais d'un rejet ne se retiennent sur aucun paiement : l'établissement qui veut les faire payer au client les facture par une vent
+===== etablissement/devis
+  abonnements-formules.md:25 | reportee | - « Lien ouvert le … » ne se fait dans aucune formule : la page du lien d'un devis ne relève pas l'ouverture du lien pour le vendeur, PILIQI
+  devis.md:16 | reportee | - Devis (partie de « Documents de vente ») :
+  devis.md:17 | reportee |   - Devis, états :
+  devis.md:18 | reportee |     - Seul un devis brouillon jamais numéroté se supprime.
+  devis.md:19 | reportee |     - Un devis brouillon dont la validité est déjà dépassée ne s'envoie pas.
+  devis.md:20 | reportee |     - Un devis n'accepte ni une date de validité ni une date prévue de la livraison ou de la prestation antérieure au jour de sa saisie, au 
+  devis.md:21 | reportee |     - Un devis envoyé dont la validité est dépassée est traité comme expiré dès son échéance et expire automatiquement.
+  devis.md:22 | reportee |     - Un devis émis ne se modifie plus et son acceptation ne s'efface jamais : sur un devis envoyé ou accepté, « Nouvelle version » fait un 
+  devis.md:23 | reportee |       - Un acompte garde toujours le devis qu'il a payé, imprimé sur sa facture ou son reçu ; la facture née de la version acceptée déduit a
+  devis.md:24 | reportee |     - Un devis refusé, expiré, converti ou remplacé reste figé.
+  devis.md:25 | reportee |     - « Dupliquer », sur tout devis, même refusé ou expiré, fait un nouveau brouillon qui reprend ses lignes et leurs quantités, au prix d'a
+  devis.md:26 | reportee |     - Un devis refusé ou expiré ne s'envoie plus.
+  devis.md:27 | reportee |     - Un devis prend son numéro « DEV » et sa date d'émission à sa première émission, dans la transaction qui l'émet : « Envoyer par e-mail 
+  devis.md:28 | reportee |     - Un devis émis sans être envoyé suit les règles d'un devis envoyé : il expire à la fin de sa validité et, refusé ou expiré, ne s'envoie
+  devis.md:29 | reportee |     - « Émettre » et « Envoyer par e-mail » sont refusés, chacun avec le message de sa règle, avant la validation de la société, tant que so
+  devis.md:30 | reportee |     - « Retirer le lien » ou « Nouvelle version » sur un devis envoyé dont la validité court demandent une confirmation : « Le client avait 
+  devis.md:31 | reportee |     - Un devis dont le client s'est rétracté devient « Rétracté », reste figé et ne se transforme plus (voir « Réponse notée par l'établisse
+  devis.md:32 | reportee |   - Devis à un particulier (décision de Claude) :
+  devis.md:33 | reportee |     - Il porte « Date prévue de la livraison ou de la prestation » ou « Délai après l'acceptation » (en jours), l'un des deux exigé, et impr
+  devis.md:34 | reportee |     - Sa validité se propose d'après « Validité par défaut des devis » des paramètres « Factures et devis » de l'établissement, 30 jours d'o
+  devis.md:35 | reportee |     - « Pas de droit de rétractation » se coche sur le devis, avec son motif dans une liste fermée : « Biens faits selon vos spécifications 
+  devis.md:36 | reportee |     - Le médiateur de la consommation de la société (voir « Société et établissements », « Identité et réglages communs ») s'imprime à son p
+  devis.md:37 | reportee |   - Réponse du client à un devis envoyé :
+  devis.md:38 | reportee |     - Par un lien secret propre à cet envoi, valable jusqu'à la fin de la validité du devis et caduc dès sa réponse, son remplacement par un
+  devis.md:39 | reportee |     - Il y lit le devis en entier, avec tout ce que son PDF imprime (sauf le « PU HT exact », que seul le PDF écrit), et « Télécharger le de
+  devis.md:40 | reportee |     - Il l'accepte en tapant son nom et en cochant « Bon pour accord », ou le refuse. Sa réponse est enregistrée une seule fois, avec ses tr
+  devis.md:41 | reportee |     - L'acceptation se fait en deux temps : le devis, « Nom et prénom », la case « Bon pour accord » et, pour un particulier, sa demande de 
+  devis.md:42 | reportee |     - Avant la réponse, un bloc « Comment ça marche » dit les deux étapes, que la page est en français, que le devis et la réponse sont gard
+  devis.md:43 | reportee |     - Un second envoi du formulaire d'acceptation ou de refus (double clic, formulaire renvoyé par le navigateur) montre encore la confirmat
+  devis.md:44 | reportee |     - Après une acceptation, le même lien ne montre plus que « Devis accepté le … par … » et le PDF du devis signé, tant que le devis n'est 
+  devis.md:45 | reportee |     - Après l'acceptation en ligne d'un particulier, hors un devis sans droit de rétractation, le lien reste ouvert pour la seule rétractati
+  devis.md:46 | reportee |       - Délai : quatorze jours après l'acceptation ou, pour un bien, après la date de livraison de la facture née du devis, ouvert tant qu'e
+  devis.md:47 | reportee |     - Le cadre « Bon pour accord » du PDF d'un devis accepté en ligne porte le cachet « Accepté en ligne », la date et l'heure de l'acceptat
+  devis.md:48 | reportee |     - L'e-mail d'un envoi dont le lien ne vaut plus à son départ ne part pas ; l'envoi en échec dit sa vraie cause (lien retiré, remplacé pa
+  devis.md:49 | reportee |     - À un particulier, hors un devis sans droit de rétractation, la page du lien et l'e-mail de confirmation donnent son droit de rétractat
+  devis.md:50 | reportee |     - La conversion en facture reste un geste de l'établissement.
+  devis.md:51 | reportee |     - Le client ne paie jamais un devis en ligne : une fois le devis accepté, l'établissement le transforme lui-même en facture, puis le cli
+  devis.md:52 | reportee |   - Réponse notée par l'établissement (décision de Claude) :
+  devis.md:53 | reportee |     - « Noter l'acceptation » s'offre sur tout devis émis, ni refusé, ni expiré, ni transformé, ni rétracté, à qui peut envoyer un devis : «
+  devis.md:54 | reportee |     - Le geste est refusé pour une date d'acceptation après la fin de la validité, ou pour un devis expiré entre-temps : « La validité de ce
+  devis.md:55 | reportee |     - La fiche montre « Accepté le … par [signataire] — noté par [membre] le … » ; la réponse notée s'écrit une seule fois, en ajout seul, e
+  devis.md:56 | reportee |     - La rétractation d'un particulier reçue par courrier ou par e-mail se note sur la fiche du devis accepté (« Noter une rétractation » : 
+  devis.md:57 | reportee |   - Devis de dépannage, réparation ou entretien à domicile (arrêté du 24 janvier 2017) :
+  devis.md:58 | reportee |     - Un établissement peut cocher dans ses paramètres (« Factures et devis ») le réglage « Dépannage, réparation ou entretien à domicile »,
+  devis.md:59 | reportee |     - Chaque devis à un particulier porte alors : le lieu de l'intervention, obligatoire et prérempli avec l'adresse du client (que celle d'
+  devis.md:60 | reportee |     - Un devis marqué « signé chez le client » imprime aussi, sur une page à part, le droit de rétractation de quatorze jours et son formula
+  devis.md:61 | reportee |     - Le lieu s'imprime une ligne par ligne saisie. La modification d'un brouillon enregistré avant que le réglage soit coché préremplit le 
+  devis.md:62 | reportee |     - Le réglage et le prix se figent à l'envoi du devis, qui efface le lieu et la case « signé chez le client » d'un devis que l'établissem
+  devis.md:63 | reportee |     - Rien de tout cela ne vaut pour un professionnel, hors « Devis signé hors de l'établissement » pour le client qui a la case des cinq sa
+  devis.md:64 | reportee |   - Devis signé hors de l'établissement (décision de Claude) :
+  devis.md:65 | reportee |     - Tout devis à un particulier peut porter la case « Signé hors de l'établissement (chez le client) », pour un contrat signé, les deux pa
+  devis.md:66 | reportee |     - Avec un client professionnel dont la fiche a la case « Cinq salariés au plus, achat hors de son activité principale », un devis signé 
+  devis.md:67 | reportee |     - Cochée, sauf sur un devis « Pas de droit de rétractation », le PDF imprime, sur une page à part, le droit de rétractation de quatorze 
+  devis.md:68 | reportee |     - Jusqu'à la fin du septième jour qui suit la signature, aucun paiement lié au devis ne se reçoit, et la facture née du devis s'émet san
+  devis.md:69 | reportee |   - Transformation d'un devis accepté :
+  devis.md:70 | reportee |     - Un devis accepté se transforme en facture, une seule fois, par un compte autorisé à vendre. La facture reprend ses lignes et ses prix 
+  devis.md:71 | reportee |     - Le devis accepté d'un chantier se facture, lui, par situations (voir « Hébergement, chantiers et location », « Chantiers »).
+  devis.md:72 | reportee |     - Un devis ne réserve aucun stock : ses lignes et l'avis de son acceptation signalent un stock insuffisant, que l'émission de la facture
+  devis.md:73 | reportee | - Dans la Simple, un devis s'émet par « Émettre » seulement (remis en main propre, imprimé ou envoyé hors de PILIQI) et l'établissement note
+  documents-de-vente.md:115 | reportee |   - Devis : états, envoi, réponse du client, devis à un particulier, de dépannage, signé hors de l'établissement, et transformation d'un dev
+  emails-audit-fichiers.md:28 | reportee |   - « Rappeler au client », à la main, sur un devis envoyé sans réponse, à partir du troisième jour qui suit l'envoi et jusqu'à la fin de sa
+  lois-a-relire.md:82 | reportee | ### L25 · Devis
+  lois-a-relire.md:84 | reportee | - **S029** · Code de la consommation, L. 221-1, L. 221-3, L. 221-9, L. 221-10, dont l'exception de l'intervention urgente, L. 221-14, L. 221
+  lois-a-relire.md:85 | reportee | - **S032** · Code civil, art. 1359, et décret n° 80-533 : preuve par écrit d'un accord de plus de 1 500 €. Règle : `devis.md`, « au-delà de 
+===== etablissement/location
+  hebergement-chantiers-location.md:101 | reportee | - Location (établissement « Location ») :
+  hebergement-chantiers-location.md:102 | reportee |   - Dépôts de garantie (établissement « Location ») : reçus et rendus, ni vente ni paiement d'une facture, hors chiffre d'affaires et hors T
+  hebergement-chantiers-location.md:103 | reportee |     - pour un dommage au bien loué, c'est une indemnité, hors du champ de la TVA : elle reçoit un reçu d'indemnité numéroté, dans sa propre 
+  hebergement-chantiers-location.md:104 | reportee |     - pour régler une facture restée due du même client (loyer, frais), c'est un paiement de cette facture, du mode « Dépôt de garantie », i
+  hebergement-chantiers-location.md:105 | reportee |     - le reste se rend ;
+  hebergement-chantiers-location.md:106 | reportee |     - exemple : dépôt de 500,00 €, loyer impayé de 120,00 € TTC à 20 %, rayure réparée pour 80,00 € : 120,00 € réglés par le dépôt (TVA 20,0
+  hebergement-chantiers-location.md:107 | reportee |   - Le reçu d'indemnité d'un dépôt de garantie gardé pour un dommage (voir « Dépôts de garantie » ci-dessus) a sa propre série, par établiss
+  hebergement-chantiers-location.md:108 | reportee |   - Dépôt, empreinte et moyen de transport (décision de Claude) :
+  hebergement-chantiers-location.md:109 | reportee |     - « Recevoir un dépôt » propose le dépôt prévu au contrat et une part « taxable dès l'encaissement », nulle d'office : la part d'un vers
+  hebergement-chantiers-location.md:110 | reportee |     - Une empreinte de carte bancaire n'encaisse rien : elle ne s'enregistre pas, ce que dit l'aide ; seul un débit réel se note, comme dépô
+  hebergement-chantiers-location.md:111 | reportee |     - Le contrat porte la case « Moyen de transport » et sa durée : la location longue d'un moyen de transport à un client établi hors de Fr
+  hebergement-chantiers-location.md:112 | reportee |   - Contrat de location (décision de Claude, option recommandée) :
+  hebergement-chantiers-location.md:113 | reportee |     - Le contrat porte l'objet loué, la durée, le prix, la périodicité des loyers, le dépôt et les conditions de restitution ; il prend à sa
+  hebergement-chantiers-location.md:114 | reportee |     - Il s'imprime en PDF, se signe sur papier ou s'accepte par le lien de réponse d'un devis (voir « Devis », « Devis, états »).
+  hebergement-chantiers-location.md:115 | reportee |     - À chaque échéance, une tâche planifiée prépare en brouillon, dans l'établissement du contrat, la facture du loyer ; la liste « À émett
+  paiements-et-avoirs.md:81 | reportee |   - Dépôts de garantie (établissement « Location » ; part gardée pour une facture : paiement taxable, comme l'impose la loi) :
+  paiements-et-avoirs.md:82 | reportee |     - Un dépôt reçu ou rendu n'est ni une vente ni un paiement (voir « Hébergement, chantiers et location », « Location ») : il ne s'impute 
+  paiements-et-avoirs.md:83 | reportee |     - Il désigne son contrat de location et son client ; il se reçoit et se rend, en un mode de règlement, par un compte autorisé à encaisse
+  paiements-et-avoirs.md:84 | reportee |     - La part gardée l'est avec son motif, par un compte autorisé à encaisser, jamais au-delà de ce qui reste du dépôt :
+  paiements-et-avoirs.md:85 | reportee |       - pour un dommage au bien loué, une indemnité hors du champ de la TVA, avec son reçu d'indemnité numéroté (voir « Hébergement, chantie
+  paiements-et-avoirs.md:86 | reportee |       - pour régler une facture restée due du même client (loyer, frais), un paiement de cette facture, du mode « Dépôt de garantie », imput
+  paiements-et-avoirs.md:87 | reportee |       - le reste se rend (voir l'exemple de « Hébergement, chantiers et location », « Dépôts de garantie »).
+  paiements-et-avoirs.md:88 | reportee |     - Chaque geste porte le jeton du dépôt gardé et s'inscrit au journal d'audit.
+  paiements-et-avoirs.md:89 | reportee |     - Un dépôt enregistré par erreur se corrige par une contre-passation liée, comme un paiement.
+  paiements-et-avoirs.md:90 | reportee |     - La part d'un versement qui dépasse les risques couverts se reçoit comme un acompte du contrat, avec sa TVA, et une empreinte de carte 
+===== etablissement/relances
+  catalogue.md:66 | reportee |   - Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche « Relancer aussi les particuliers » (P
+  catalogue.md:67 | reportee |     - « Relancer », à la main, reste possible pour un client particulier qui a une adresse e-mail.
+  catalogue.md:68 | reportee |     - Une relance à un particulier, à la main ou automatique, ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €.
+  emails-audit-fichiers.md:18 | reportee |   - Les relances partent dans l'ordre, chacune pas avant son délai, en respectant l'écart entre deux relances.
+  emails-audit-fichiers.md:19 | reportee |   - Les relances automatiques ne partent qu'aux clients professionnels, sauf si l'établissement coche « Relancer aussi les particuliers » ; 
+  paiements-et-avoirs.md:73 | reportee |   - Facture en retard :
+  paiements-et-avoirs.md:74 | reportee |     - Une facture en retard le reste tant qu'un montant reste dû après l'échéance, et seulement jusque-là ; la retenue de garantie d'une fac
+  paiements-et-avoirs.md:75 | reportee |     - Réglée ou soldée par un avoir, même après son échéance, elle n'est plus dite en retard nulle part (liste, filtre, « À faire », totaux)
+  paiements-et-avoirs.md:76 | reportee |     - Une facture n'a qu'une échéance, sans échéancier : un paiement en plusieurs fois s'écrit dans ses conditions de paiement, chaque paiem
+===== etablissement/prix-de-vente
+  lois-a-relire.md:58 | reportee | ### L19 · Inventaire d'ouverture et prix de vente
+  lois-a-relire.md:60 | reportee | - **S022** (source non officielle) · Code de commerce, L. 442-5 (Légifrance), lois n° 2023-221 du 30/03/2023 et n° 2025-337 du 14/04/2025 (J
+  prix-et-tva.md:24 | reportee |   - Arrondi du prix de vente
+  prix-et-tva.md:25 | reportee |     - Le barème de l'établissement (Paramètres, « Prix de vente ») peut ramener ce prix à un prix rond, selon la formule que l'établissement
+  prix-et-tva.md:26 | reportee |     - La formule se calcule sur le prix exact (le prix d'achat au dix-millième plus le bénéfice, fois 1 + le taux de TVA que porte la vente 
+  prix-et-tva.md:27 | reportee |     - Ces trois formules restent celles du nouveau PILIQI ; le bouton « Essayer le barème » montre le prix obtenu avant tout enregistrement,
+  prix-et-tva.md:28 | reportee |     - Quand la formule donnerait 0 € ou moins (prix exact sous 5,00 € pour un prix en 9, sous 2,50 € pour le multiple de 5 €, sous 0,50 € po
+  prix-et-tva.md:29 | reportee |     - Après un achat validé, un produit dont le barème donnerait un autre prix de vente porte la puce « Prix à revoir », que la liste des pr
+  prix-et-tva.md:30 | reportee |     - Le prix d'achat du barème est le coût d'entrée unitaire de la dernière ligne d'achat validée du produit, ou, sans achat validé, le coû
+  prix-et-tva.md:31 | reportee |     - Seuil de revente à perte (Code de commerce, L. 442-5) (décision de Claude) :
+  prix-et-tva.md:32 | reportee |       - le seuil d'un produit suivi en stock est le coût d'entrée unitaire de sa dernière ligne d'achat validée, TVA non récupérable compris
+  prix-et-tva.md:33 | reportee |       - pour un produit coché « Denrée alimentaire ou aliment pour animaux de compagnie revendu en l'état au consommateur » (jamais des frui
+  prix-et-tva.md:34 | reportee |       - le barème ne donne jamais un prix sous le seuil : quand sa formule y tombe, il prend le cran suivant de la même formule (l'euro suiv
+  prix-et-tva.md:35 | reportee |       - sur la fiche, un prix saisi sous le seuil s'enregistre après l'avertissement « Ce prix est sous votre prix d'achat : la revente à pe
+  prix-et-tva.md:36 | reportee |       - à la vente, une remise qui met une ligne d'un produit suivi en stock sous son seuil avertit, sans refuser : « Ce prix est sous votre
+  prix-et-tva.md:37 | reportee |       - un produit coché « Prix imposé (livre) » n'est jamais tarifé par le barème : son prix de vente se saisit sur la ligne d'achat qui le
+  prix-et-tva.md:38 | reportee |     - Le bénéfice du barème est un pourcentage du prix d'achat du barème, saisi dans les paramètres « Prix de vente » de l'établissement, de
+===== etablissement/e-reporting
+  facture-electronique.md:52 | reportee |   - Encaissement des services :
+  facture-electronique.md:53 | reportee |     - le statut « encaissée » d'une facture de services part à chaque paiement, avec le montant et la date, sauf option pour les débits ;
+  facture-electronique.md:54 | reportee |       - c'est le statut 212 « Encaissée » (CGI, ann. IV, art. 41 septies O, III) : il porte la date d'encaissement effectif, qui est la date
+  facture-electronique.md:55 | reportee |     - les paiements de particuliers pour des services, sans option pour les débits, se déclarent dans l'e-reporting des paiements, agrégés p
+  facture-electronique.md:56 | reportee |     - d'une vente qui mêle biens, services, débours ou taxe de séjour, seule la part des services soumis à la TVA se déclare, jamais celle d
+  facture-electronique.md:57 | reportee |     - chaque paiement, contre-passation, avoir, remboursement et utilisation d'un crédit se répartit entre les parts du document d'origine p
+  facture-electronique.md:58 | reportee |     - un crédit d'avoir utilisé compte comme un paiement ;
+  facture-electronique.md:59 | reportee |     - le crédit d'un avoir qui s'impute sur ce qui reste dû du document qu'il corrige change ses cumuls le jour de son émission (une réparat
+  facture-electronique.md:60 | reportee |     - quand le crédit d'un avoir qui annule une prestation déjà payée reste au client puis règle une autre vente ou lui est remboursé, la pa
+  facture-electronique.md:61 | reportee |     - une vente émise sous l'option pour les débits, que son émetteur figé garde, ne déclare aucun paiement de services, quoi que la société
+  facture-electronique.md:62 | reportee |     - une prestation de services réglée par un crédit d'avoir compte comme encaissée à la date où ce crédit est utilisé, sauf l'imputation d
+  facture-electronique.md:63 | reportee |     - pour les ventes de PILIQI, la répartition entre les taux de chaque encaissement de services, calculée ainsi pour tout client, professi
+  facture-electronique.md:71 | reportee |   - E-reporting des opérations internationales entre professionnels (`b2bint_invoices`, décision de Claude) :
+  facture-electronique.md:72 | reportee |     - un client professionnel non établi en France (export, livraison intracommunautaire, prestation à un professionnel établi hors de Franc
+  facture-electronique.md:73 | reportee |     - dans le sens « in » entrent seulement une acquisition intracommunautaire et un service acheté à un fournisseur non établi en France do
+  facture-electronique.md:100 | reportee |   - Les ventes aux particuliers sont déclarées par clôture journalière ayant des opérations, suivies jusqu'à l'accusé de réception, journées
+  facture-electronique.md:101 | reportee |     - Rythme et échéances (décision de Claude) : chaque journée close se dépose à SUPER PDP, qui reçoit aussi le régime de TVA daté de la so
+  facture-electronique.md:102 | reportee |       - réel normal mensuel : transactions par décade (du 1er au 10, du 11 au 20, du 21 à la fin du mois), dans les dix jours qui suivent la
+  facture-electronique.md:103 | reportee |       - réel normal trimestriel : transactions et paiements par mois, dans les dix jours qui suivent la fin du mois ;
+  facture-electronique.md:104 | reportee |       - régime simplifié agricole, et régime simplifié d'imposition d'une société qui y reste jusqu'à la clôture de son exercice ouvert en 2
+  facture-electronique.md:105 | reportee |       - franchise en base et remboursement forfaitaire agricole : par bimestre civil (janvier et février, mars et avril…), entre le 25 et le
+  facture-electronique.md:106 | reportee |       - en février, l'échéance du 30 est le dernier jour du mois ; une période sans opération ne se transmet pas ; une activité exonérée de 
+  facture-electronique.md:107 | reportee |     - Total du SIREN : la période, son total, son échéance, son état (300 « Déposée », 301 « Rejetée ») et le motif d'un rejet ne se lisent 
+  facture-electronique.md:108 | reportee |     - Une journée close ou rattrapée après la transmission de sa période, ou une régularisation qui change une journée transmise, fait trans
+  facture-electronique.md:109 | reportee |     - Qui forme la transmission du SIREN depuis les journées déposées, SUPER PDP ou PILIQI, se relit sur son bac à sable avant d'être codé ;
+===== etablissement/telecharger-les-documents
+  emails-audit-fichiers.md:55 | reportee | - Téléchargement des documents par période : dans chaque établissement, dans l'espace de la société (établissements de sa portée) et dans l'
+  emails-audit-fichiers.md:56 | reportee |   - Le calendrier propose aussi le raccourci « Exercice en cours », borné par la date de fin de l'exercice en cours que garde la société (vo
+  emails-audit-fichiers.md:57 | reportee |   - Les types sont : ventes, avoirs des clients, factures d'achat et avoirs fournisseurs (avec le choix de leur origine), clôtures du jour, 
+  emails-audit-fichiers.md:58 | reportee |     - L'état de la taxe de séjour se télécharge en PDF et en tableur et se garde dix ans (voir « Hébergement, chantiers et location », « Éta
+  emails-audit-fichiers.md:59 | reportee |     - Le relevé des encaissements et son récapitulatif CSV portent une ligne par remboursement noté (date, établissement, avoir, reçu « RR »
+  emails-audit-fichiers.md:60 | reportee |     - Ni le FEC ni les écritures de la société ne passent par ce téléchargement : ils se produisent dans sa comptabilité (voir « Comptabilit
+  emails-audit-fichiers.md:61 | reportee |     - Dans un établissement qui a coché « Revente d'articles », la page ouvre aussi l'état du stock à une date (voir « Achats et stock ») ; 
+  emails-audit-fichiers.md:62 | reportee |     - Pour un tel établissement, le téléchargement, dans l'établissement comme dans l'espace de la société, propose aussi la case « Fiches d
+  emails-audit-fichiers.md:63 | reportee |   - Pour une entreprise individuelle au régime micro, pour les jours où elle y est, PILIQI produit de lui-même, depuis ses ventes et ses ach
+  emails-audit-fichiers.md:64 | reportee |     - Le livre des recettes distingue les règlements en espèces des autres règlements et donne la référence de chaque pièce ; il distingue l
+  emails-audit-fichiers.md:65 | reportee |     - Le livre des recettes porte chaque remboursement noté en négatif, à sa date, avec son mode, les espèces distinguées ; le registre des 
+  emails-audit-fichiers.md:66 | reportee |   - Les charges se choisissent par leur mois de TVA, validées seulement par défaut ou toutes :
+  emails-audit-fichiers.md:67 | reportee |     - celles d'un établissement pour qui y voit les charges ;
+  emails-audit-fichiers.md:68 | reportee |     - celles de « Toute la société » pour qui les voit dans l'espace de la société, l'expert-comptable déclaré compris, ou dans l'espace du 
+  emails-audit-fichiers.md:69 | reportee |   - Les pièces des charges vont, telles qu'enregistrées, dans le dossier « Charges » du ZIP ; une charge sans pièce est dite « Manquante » d
+  emails-audit-fichiers.md:70 | reportee |   - La liste de ses téléchargements se relit d'elle-même tant que l'un d'eux est en préparation, et dit, au bout de deux minutes, que le ser
+  emails-audit-fichiers.md:71 | reportee |   - Le bouton du ZIP du mois de l'écran « Ventes et achats » passe par la même préparation : en arrière-plan, lien valable 7 jours, même réc
+  emails-audit-fichiers.md:72 | reportee |   - L'autorisation « télécharger les documents par période » n'appartient d'office qu'au propriétaire, qui la coche compte par compte (jamai
+  emails-audit-fichiers.md:73 | reportee |   - Chacun ne reçoit que les documents qu'il peut voir ; chaque téléchargement s'inscrit au journal d'audit.
+  emails-audit-fichiers.md:74 | reportee |     - Droits relus au clic (décision de Claude) : au clic sur un téléchargement prêt, PILIQI relit les droits de qui l'a préparé comme à sa 
+  emails-audit-fichiers.md:75 | reportee |   - Les originaux des pièces reçues entrent dans le téléchargement, pour que la société puisse les présenter lors d'un contrôle ; les docume
+  lois-a-relire.md:87 | reportee | ### L28 · Téléchargement des documents par période
+  lois-a-relire.md:89 | reportee | - **S286** · BOI-CF-COM-10-10-30, § 260 : ce paragraphe, qui traite du droit de communication de l'administration, fonde-t-il la relecture d
+  lois-a-relire.md:90 | reportee | - **S161** (source non officielle) · Code de commerce, L. 123-28 et D. 123-205-1, que citent les règles, quand la page de service-public.gou
+  lois-a-relire.md:91 | reportee | - **S067** · BOI-BNC-DECLA-20-30 (bofip.impots.gouv.fr) : livre des recettes du micro-BNC d'un professionnel tenu au secret, un renvoi à la 
+===== etablissement/postes-reconnus
+  connexion-et-securite.md:75 | reportee |   - Témoin d'un poste reconnu (décision de Claude) : exempté de consentement, il ne sert que la connexion et sa sécurité ; il dure 13 mois e
+  connexion-et-securite.md:76 | reportee |   - Postes reconnus : le propriétaire, un responsable de l'établissement et un administrateur autorisé à nommer et retirer les responsables,
+  connexion-et-securite.md:77 | reportee |     - Retirer un poste ferme, dans la même transaction, toutes les sessions ouvertes depuis ce poste, quel que soit le compte, sauf celle de
+  connexion-et-securite.md:78 | reportee |     - « Retirer » est toujours permis, même dans un établissement en lecture seule ; « Reconnaître ce navigateur » est permis tant que l'équ
+===== etablissement/restauration
+  caisse-et-clotures.md:31 | reportee |   - Tables d'un établissement « Restauration » (décision de Claude, option recommandée) :
+  caisse-et-clotures.md:32 | reportee |     - Une table est un panier mis en attente, nommé par son numéro ; plusieurs tables sont ouvertes à la fois, et tout vendeur de l'établiss
+  caisse-et-clotures.md:33 | reportee |     - « Imprimer l'addition » imprime « Addition provisoire, ne vaut pas ticket » et s'inscrit au journal des événements ; l'encaissement de
+  caisse-et-clotures.md:34 | reportee |     - À la clôture du jour, une table encore ouverte est abandonnée et inscrite au journal des événements.
+===== etablissement/services
+  catalogue.md:45 | reportee |   - Dans un établissement qui a coché « Chantiers », la fiche d'un service porte la case « Travaux dans un logement », recopiée sur chaque l
+  catalogue.md:46 | reportee |   - Dans un établissement qui a coché « Chantiers », la fiche d'un service porte aussi la case « Travaux soumis à l'assurance décennale », c
+  catalogue.md:55 | reportee |   - Fiche d'un service (décision de Claude) :
+  catalogue.md:56 | reportee |     - « Où ce service est-il taxé ? », liste fermée, « Règle générale » d'office : règle générale, immeuble, restauration, hébergement, loca
+  catalogue.md:57 | reportee |     - En règle générale, deux cases, recopiées de même : « Service électronique, de télécommunication ou de radiodiffusion » et « Prestation
+  catalogue.md:58 | reportee |     - « Unité de vente », facultative (« l'heure », « le quart d'heure »), imprimée sur chaque ligne qui le vend ; la quantité d'un service 
+  catalogue.md:59 | reportee |     - Autorisations des services : « Services : voir » et « Services : modifier », qui permet de créer et de modifier une fiche, et coche au
+===== etablissement/inventaire-d-ouverture
+  achats-et-stock.md:37 | reportee |   - Un inventaire d'ouverture se saisit et se valide jusqu'à la première vente d'un produit suivi en stock de l'établissement (un établissem
+  achats-et-stock.md:38 | reportee |     - Dans un établissement qui a coché « Objets d'occasion », une ligne d'inventaire d'ouverture peut être un objet d'occasion au régime de
+  achats-et-stock.md:39 | reportee |     - Chaque ligne d'un inventaire d'ouverture est un produit suivi en stock, jamais un article fabriqué ou préparé par l'entreprise ; la ba
+  achats-et-stock.md:40 | reportee |     - Chaque ligne d'un inventaire d'ouverture porte aussi son taux de TVA déduite à l'achat, proposé au taux du produit, 0 % pour une socié
+  achats-et-stock.md:41 | reportee |     - Import d'un inventaire d'ouverture (décision de Claude) : un fichier crée un brouillon d'inventaire d'ouverture de l'établissement act
+===== etablissement/avoirs-fournisseur
+  achats-et-stock.md:48 | reportee |   - Un avoir fournisseur se crée à la main, depuis le menu « Avoirs fournisseur » ou depuis la fiche d'une facture d'achat (les avoirs reçus
+  achats-et-stock.md:49 | reportee |     - il ne porte que des lignes d'une facture d'achat validée de l'établissement, chacune liée à sa ligne d'achat, dans la limite de ce qui
+  achats-et-stock.md:50 | reportee |     - il garde le n° de l'avoir du fournisseur, que l'écran demande, avec un avertissement sans refus quand il manque ;
+  achats-et-stock.md:51 | reportee |     - il porte la date du retour, qui date son mouvement de stock ; tant que la note d'avoir du fournisseur n'est pas reçue, il s'émet « Not
+  achats-et-stock.md:52 | reportee |     - il ne modifie jamais la facture d'achat et s'inscrit au journal d'audit ; la fiche de la facture d'achat montre sous chaque ligne, en 
+  achats-et-stock.md:53 | reportee |     - sur une ligne « Lot d'occasion », il rend la part pas encore inscrite au livre, sans mouvement de stock, ou un objet inscrit qu'il dés
+  prix-et-tva-des-achats.md:24 | reportee |   - Un avoir fournisseur garde de même les montants de la note d'avoir du fournisseur, qui prime : PILIQI propose, pour tous les articles d'
+  prix-et-tva-des-achats.md:25 | reportee |     - Il diminue la TVA déductible au mois de la date de la note d'avoir, ou au mois en cours quand ce mois est déjà déclaré (voir « TVA exi

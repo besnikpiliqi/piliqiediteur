@@ -1,0 +1,11 @@
+#1 2:X1-inscription-close-menu-du-compte « 1 » : bouton retiré (page corrigée), décision « laisser » résolue
+#2 2:X1-inscription-close-menu-du-compte « Télécharger mes données » : index [5] devenu [1, 4]
+#9 03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare « Factures reçues » : bouton retiré (page corrigée), décision « laisser » résolue
+#10 03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare « Paie » : bouton retiré (page corrigée), décision « laisser » résolue
+#11 03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare « Juridique » : bouton retiré (page corrigée), décision « laisser » résolue
+#25 13:N13.4-comptabilite-tenue-par-le-cabinet-controles « Corriger » : bouton retiré (page corrigée), décision « laisser » résolue
+#46 14:N14.2-tva-ca3-notee-vue-expert-comptable-declare « Factures reçues » : bouton retiré (page corrigée), décision « laisser » résolue
+#47 14:N14.2-tva-ca3-notee-vue-expert-comptable-declare « Paie » : bouton retiré (page corrigée), décision « laisser » résolue
+#48 14:N14.2-tva-ca3-notee-vue-expert-comptable-declare « Juridique » : bouton retiré (page corrigée), décision « laisser » résolue
+97 entrées pour 96 boutons (8 résolues par une correction, 0 introuvables) ; 9 changements
+écrit /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/decisions-w26b.json et /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/decisions-w26b-resolues.json

@@ -1,0 +1,79 @@
+Pièce ouverte d'un expert-comptable déclaré : fichiers reçus et documents joints
+Annotation de maquette · ne se code pas
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · Pièce ouverte de l'expert-comptable déclaré (N14.1, partie 14), au même endroit et avec les mêmes gestes que celle du cabinet lié : les fichiers reçus, les documents joints et le motif de sa question. Seul ce qui est encadré est nouveau.
+Données fixes · la pièce ouverte est une facture d'achat (F-2027-0988, Distrib. Électro Ouest, Nantes · Talensac) et non le rachat de l'image d'origine : seuls les achats, les avoirs fournisseur et les charges ont des fichiers reçus et des documents joints (achats-et-stock.md l. 30 ; charges-et-tva.md l. 30) ; le rachat du livre de police s'ouvre comme avant, rien n'y change.
+Ajout · le bloc « Fichiers reçus » : chaque fichier, son type, sa taille, « Télécharger » (copie nettoyée ou fichier reçu, en pièce jointe) ; un fichier « Bloqué » le dit (isolation-cabinets.md l. 24).
+Ajout · le bloc « Documents joints » (Q20.8, recommandation appliquée (a) ; isolation-cabinets.md l. 24).
+Ajout · « Poser une question » demande un motif : « Pièce illisible », « Pièce incomplète (pages manquantes) », « Ce n'est pas la facture de cet achat » ou « Autre » (echanges-cabinet-client.md l. 24).
+Q20.8, recommandation appliquée (a) · le comptable lit chacun de ces fichiers avec l'achat, sous la même case, et ils entrent dans le ZIP du mois (isolation-cabinets.md l. 24 ; emails-audit-fichiers.md l. 73).
+D1 · les documents joints sont des fichiers reçus de la piste d'audit : dix ans avec l'achat (achats-et-stock.md l. 32).
+IL20.2 · le comptable ne lit jamais un contact, un compte ni un document de fiche de fournisseur, et n'écrit rien de cette partie (isolation-cabinets.md l. 24).
+Données fixes · facture F-2027-0988 du 03/11/2027 de la partie 14 (1 840,00 € HT, 2 208,00 € TTC) ; fichiers et question inventés.
+Correction proposée · le menu de Jean P., expert-comptable déclaré, suit les règles citées ci-dessous : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Retiré · l'entrée « Factures reçues » du menu de Jean P., expert-comptable déclaré : il n'a pas d'entrée « Factures reçues », les factures électroniques reçues que la société lui partage se lisent dans « Ventes et achats » et, quand il tient la comptabilité, dans « Pièces » (ecrans.md l. 97 ; facture-electronique.md l. 37).
+Changé · « Paie » → « Rémunérations » : sous le partage « paie », l'expert-comptable déclaré ouvre « Rémunérations » (cabinets.md l. 107).
+Changé · « Juridique » → « Associés et dividendes » : sous le partage « juridique », l'expert-comptable déclaré ouvre « Associés et dividendes » (cabinets.md l. 107).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · suivi des pièces de novembre 2027
+Journaux
+Mois par mois
+Suivi des pièces
+Facture d'achat n° F-2027-0988
+Facture n° F-2027-0988
+03/11/2027 · Distrib. Électro Ouest · Nantes · Talensac
+Consoles et manettes 1 840,00 €
+TVA 20 % 368,00 €
+Total TTC 2 208,00 €
+Fichiers reçus
+1 · facture-F-2027-0988.pdf
+Accepté
+PDF · 356 Ko · reçu le 03/11/2027 à 15:20 par H. Perrin
+Télécharger
+2 · IMG_1980.jpg
+Accepté
+Copie nettoyée de IMG_1980.HEIC · reçu le 03/11/2027 à 15:21 par H. Perrin
+Télécharger
+3 · facture-F-2027-0988-page-3.jpg
+Bloquée
+JPEG · 1,6 Mo · reçu le 03/11/2027 à 15:21 par H. Perrin
+Le contrôle des fichiers a bloqué ce fichier : il ne se télécharge plus. Demandez une nouvelle copie à votre fournisseur.
+Télécharger
+Documents joints
+bon-de-livraison-BL-5521.pdf
+Accepté
+Bon de livraison · PDF · 201 Ko · reçu le 03/11/2027 à 15:24 par H. Perrin
+Télécharger
+Question de Jean P. · 03/12/2027
+La page 3 est coupée en bas. Pouvez-vous envoyer une copie lisible ?
+Motif de la question
+Pièce illisible
+Pièce incomplète (pages manquantes)
+Ce n'est pas la facture de cet achat
+Autre
+Votre question [CHAMP ]
+Remettre à traiter
+Poser une question
+Marquer traitée

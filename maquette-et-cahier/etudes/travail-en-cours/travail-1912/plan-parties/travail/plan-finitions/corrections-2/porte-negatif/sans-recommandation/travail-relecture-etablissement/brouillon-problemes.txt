@@ -1,0 +1,17 @@
+Brouillon des problèmes (avant envoi) :
+1 bloquant  tables créées par deux parties : comptes_paiement_en_ligne (etablissement/paiement-en-ligne + societe/integrations), changements_fin_exercice (etablissement/clotures-de-caisse + societe/parametres-fiscaux)
+2 important paiement-en-ligne fusionne menu (N23.1 états du compte) et page publique « Lien de paiement » (N23.3, N23.4)
+3 important devis fusionne « Devis » et la page publique « Lien du devis » (N7.1-lien-devis-*, N7.1-retractation-*)
+4 important livre de police : écrans de la société « Stock et occasions » (E12.2, E12.4, N12.2, N12.3) gardés dans societe/stock-et-occasions, règles :16, :77-87 dans etablissement/livre-de-police
+5 important attestations d'assurance : règles :91-95 + lois :106 ici, écrans de dépôt (N8.10-deposer..., E8.7) dans societe/identite
+6 important lignes multi-parties paiements-et-avoirs.md:14-31, :41-48, :49-51, caisse-et-clotures.md:19-22, lois :76
+7 important caisse-et-clotures.md:35-48 dans clotures-de-caisse
+8 important tableau-de-bord.md:13 dans equipe, :14 dans factures
+9 important hebergement-chantiers-location.md:24-35, :50-52, :55, :67-79, :80-90, :93
+10 important chemins
+11 mineur/important lots manquants
+12 mineur tables sans partie : attestations_editeur, actions_traitees, fichiers_en_controle ; sequences_documents dans un commun
+13 mineur livre :71-76, :55-60 ; catalogue.md:83 ; achats-et-stock
+14 mineur communs manquants
+15 mineur écrans N6.11 aide paiement en caisse
+16 mineur factures-et-devis sans règle

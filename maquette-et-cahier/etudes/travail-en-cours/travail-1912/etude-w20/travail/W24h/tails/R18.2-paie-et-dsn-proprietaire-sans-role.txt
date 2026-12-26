@@ -1,0 +1,12 @@
+
+<p class="roles-ici13"><span>Votre rôle dans ce dossier :</span><span class="role13 role13--chef">Chef de mission</span><span>fige les mois, valide les travaux d’inventaire et produit le FEC</span></p>
+<section class="carte">
+<div class="carte__tete"><h2 class="carte__titre"><svg/>Paie de novembre 2027</h2></div>
+<div class="chiffres">
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Brut de novembre</span><span class="chiffre__valeur">13 000,00 €</span><span class="chiffre__detail">deux établissements ouverts</span></div></div>
+<div class="chiffre"><span class="chiffre__icone"><svg/></span>
+<div class="chiffre__texte"><span class="chiffre__libelle">Salariés</span><span class="chiffre__valeur">5</span><span class="chiffre__detail">effectif du mois</span></div></div></div>
+<div class="ligne17"><span>DSN de novembre · Paris 11e</span><span class="ligne17__droite"><span class="pastille pastille--attention"><span class="pastille__point"></span>À déposer avant le 15/12/2027</span></span></div>
+<div class="ligne17"><span>DSN de novembre · Montreuil</span><span class="ligne17__droite"><span class="pastille pastille--attention"><span class="pastille__point"></span>À déposer avant le 15/12/2027</span></span></div>
+<p class="note17">Le propriétaire du cabinet, sans rôle de gestionnaire de paie ni de signataire, ne lit de la paie que les totaux du mois et l’état des DSN : jamais une pièce ni une ligne d’un salarié.</p></section>

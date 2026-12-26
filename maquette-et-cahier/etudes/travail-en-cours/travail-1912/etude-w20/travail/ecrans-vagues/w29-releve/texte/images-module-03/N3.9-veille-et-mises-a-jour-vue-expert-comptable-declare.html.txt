@@ -1,0 +1,80 @@
+Veille et mises à jour · expert-comptable déclaré · PILIQI
+Annotation de maquette · ne se code pas
+Changé · Menu de gauche de l'expert-comptable déclaré : « Factures reçues », « Paie » et « Juridique » disparaissent, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Nouvel écran · Veille et mises à jour, vue par l'expert-comptable déclaré : les règles fiscales de PILIQI (version en vigueur, version à venir, ce qui vaut pour la société, journal des versions), lues dans l'espace de la société, sans aucun bouton d'écriture (ecrans.md l. 90 et l. 91 ; cabinets.md l. 79).
+Ajout · le pied du menu « Règles fiscales 2027.4 · Veille et mises à jour » est l'entrée allumée, celle de la page ouverte (ecrans.md l. 90 ; nouveau-piliqi.md l. 35).
+Ajout · carte « À venir » : la version programmée avec ses dates de publication et d'effet, l'ancienne et la nouvelle valeur de chaque changement (developpement.md l. 50 et l. 51).
+Ajout · carte « Ce qui vaut pour la société » : les taux et seuils des territoires des établissements de sa déclaration et les règles du régime de TVA, qu'il lit avec les réglages fiscaux de la société, en lecture seule (ecrans.md l. 91 ; cabinets.md l. 79).
+Ajout · journal des versions : en vigueur, rétroactive (aucun document déjà émis ne se recalcule) et annulée (developpement.md l. 50, l. 51 et l. 54).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Veille et mises à jour
+Veille et mises à jour
+i
+Chaque changement s'applique de lui-même à sa date. Un document déjà émis ne se recalcule jamais.
+Les règles fiscales de PILIQI et ce qui change.
+Règles fiscales 2027.4 · en vigueur depuis le 01/12/2027
+Tout
+TVA
+TGCA
+Seuils
+Mentions
+À venir
+Règles fiscales 2028.1 En vigueur le 01/07/2028 · publiée le 15/11/2027
+Mention de franchise en base Article L. 233-3 du CIBS TVA non applicable, article L. 233-3 du CIBS (ancien art. 293 B du CGI) TVA non applicable, article L. 233-3 du CIBS
+Ce qui vaut pour la société
+Taux
+Valeur
+Pour
+Taux normal
+20 %
+Ventes de biens et de services
+Taux intermédiaire
+10 %
+Restauration, hébergement
+Taux réduit
+5,5 %
+Alimentation
+Taux particulier
+2,1 %
+Médicaments remboursables
+Franchise en base : 93 500,00 € et 85 000,00 € (services : 41 250,00 € et 37 500,00 €)
+Mention de franchise : TVA non applicable, article L. 233-3 du CIBS (ancien art. 293 B du CGI)
+Journal des versions
+2027.4
+Taux et seuils de la métropole
+Publiée le 20/11/2027 · en vigueur le 01/12/2027
+Arrêté du 15/11/2027
+En vigueur
+2027.1
+Fin du régime simplifié d'imposition
+Publiée le 20/12/2026 · en vigueur le 01/01/2027
+Loi n° 2025-127 du 14/02/2025, art. 38
+2026.2
+Loi publiée après sa date d'effet : rétroactive
+Publiée le 19/02/2026 · en vigueur le 01/01/2026
+Loi n° 2026-103 du 19/02/2026 (mesure à relire)
+Rétroactive
+2025.3
+Seuil unique de franchise de 25 000 €
+Publiée le 14/02/2025 · prévue le 01/03/2025
+Loi n° 2025-127, art. 31 ; supprimé par la loi n° 2025-1044 du 03/11/2025
+Annulée

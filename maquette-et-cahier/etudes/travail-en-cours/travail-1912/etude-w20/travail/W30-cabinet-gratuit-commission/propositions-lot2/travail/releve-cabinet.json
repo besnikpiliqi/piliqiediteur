@@ -1,0 +1,1104 @@
+{
+"A1": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 26,
+"raison": "",
+"citation": "- La fiche client de son établissement se crée depuis la lettre de mission du dossier, avec l'identité du client (dénomination, SIREN, adresse) lue dans le dossier et, pour un client lié, dans son identité légale, ou se tape pour un client qui n'est pas sur PILIQI. Dans un établissement du cabinet, « Nouveau client » propose d'abord « Depuis un dossier », la saisie à la main restant possible (décision de Claude, option recommandée).",
+"ligne_actuelle": 26
+},
+"A2": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 30,
+"raison": "",
+"citation": "- Après l'inscription, le propriétaire du cabinet arrive dans l'espace du cabinet, sur une liste d'étapes (saisir le code du courrier, faire vérifier l'inscription à l'Ordre, créer ses membres et déclarer ses experts-comptables, inviter ses clients, composer l'équipe de chaque dossier) ; l'étape des experts-comptables reste tant qu'aucune qualité d'expert-comptable inscrit ou de salarié autorisé n'est vérifiée.",
+"ligne_actuelle": 30
+},
+"A3": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 31,
+"raison": "",
+"citation": "- Un cabinet validé crée et travaille ses dossiers non liés avant sa vérification ; tant qu'il n'est pas validé, contrôlé 69.20Y ou 69.20Z, vérifié à l'Ordre et actif, il n'invite, ne lie ni ne lit aucun client, et son propriétaire peut seulement mettre fin à ses liens et retirer ses invitations et demandes de lien encore ouvertes. Suspendu ou fermé, il suit aussi les règles de la suspension et de la fermeture d'une société.",
+"ligne_actuelle": 31
+},
+"A4": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 35,
+"raison": "",
+"citation": "(ci-dessus, « Un cabinet validé crée et travaille »)",
+"ligne_actuelle": 35
+},
+"A5": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 39,
+"raison": "",
+"citation": "- L'espace du cabinet est un panneau à lui, distinct de l'espace d'administration d'une société et du panneau d'un établissement, le sien compris : ses dossiers, liés ou non, avec leur production et, pour un client lié, ses pièces dans « Ventes et achats » ; un tableau de bord qui réunit ses clients liés dans la limite de ce que chacun autorise ; son équipe ; ses invitations et ses liens. Il n'ouvre jamais un établissement d'un client.",
+"ligne_actuelle": 39
+},
+"A6": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 44,
+"raison": "",
+"citation": "- Il invite depuis le dossier du client, uniquement par son SIREN et l'adresse e-mail à laquelle part le lien, en redonnant son mot de passe ; l'e-mail nomme le cabinet qui invite, et la personne qui reçoit le lien accepte ou refuse. Un cabinet a au plus une invitation ouverte par SIREN, sans aucune unicité dans tout le logiciel.",
+"ligne_actuelle": 44
+},
+"A7": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 51,
+"raison": "",
+"citation": "L'e-mail et le téléphone que le cabinet a saisis dans son dossier ne remplissent que ce que ces registres ne donnent pas",
+"ligne_actuelle": 51
+},
+"A8": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 52,
+"raison": "",
+"citation": "Avec « Votre comptable », le lien naît dans la même transaction.",
+"ligne_actuelle": 52
+},
+"A9": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 69,
+"raison": "",
+"citation": "- La confirmation de la fin, des deux côtés, et celle qui lie ou déclare un autre cabinet disent ce que chacun garde : le cabinet quitté perd tout accès aussitôt et garde ses propres travaux ; la société garde ses pièces, sa comptabilité tenue dans PILIQI, les livrables remis et les CA3 déposées pour elle (voir « Équipe et dossiers du cabinet ») (décision de Claude).",
+"ligne_actuelle": 69
+},
+"A10": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 71,
+"raison": "",
+"citation": "- Aucun geste de PILIQI ne lie un accès, une remise, une copie ni la fin d'un lien au paiement des honoraires : une facture d'honoraires impayée se relance comme toute facture, dans l'établissement du cabinet ; la rétention de ses travaux faute de paiement, que le cabinet ne peut envisager qu'après en avoir informé le président du conseil régional de l'ordre (décret n° 2012-432, art. 168), se règle hors de PILIQI (décision de Claude).",
+"ligne_actuelle": 71
+},
+"A11": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 16,
+"raison": "",
+"citation": "- Le propriétaire seul crée, suspend, réactive, retire et réintègre les comptes des membres du cabinet et leur redonne l'accès, selon les règles des comptes de PILIQI (identifiant de 8 chiffres ; le membre choisit toujours son mot de passe en sa présence, sur l'écran du propriétaire, à la création de son compte ou quand celui-ci lui redonne l'accès, et n'ouvre jamais son compte avec son identifiant). Il déclare la qualité de chacun, donne et retire tous les rôles, crée les dossiers et compose l'équipe de chacun ; aucun rôle ne donne de rôle.",
+"ligne_actuelle": 16
+},
+"A12": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 24,
+"raison": "",
+"citation": "- Responsable du dispositif anti-blanchiment, seul rôle donné au niveau du cabinet : un à la fois, désigné par le propriétaire parmi les membres du cabinet actifs ; tant que personne n'est désigné, c'est le propriétaire. Il lit, de tous les dossiers, la fiche (dénomination, SIREN, état du lien, signataire) et la vigilance (registre, niveaux de risque, revues échues), et rien d'autre de ces dossiers (décision de Claude, option recommandée).",
+"ligne_actuelle": 24
+},
+"A13": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 30,
+"raison": "",
+"citation": "décision d'accepter ou de garder la mission ; la lettre de mission ne se signe qu'une fois l'identification et le niveau de risque enregistrés",
+"ligne_actuelle": 30
+},
+"A14": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 59,
+"raison": "",
+"citation": "- Dossiers du cabinet : un cabinet tient ses dossiers par SIREN, liés ou non, et, à part, le foyer fiscal d'un dirigeant, avec sa propre équipe ; seul le propriétaire crée un dossier. Le SIREN d'un dossier est unique dans le cabinet seulement, jamais dans tout le logiciel. Aucun dossier ne se crée au SIREN du cabinet lui-même, dont la comptabilité se tient dans l'espace de sa société (voir « Comptabilité de la société ») (décision de Claude, option recommandée).",
+"ligne_actuelle": 59
+},
+"A15": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 60,
+"raison": "",
+"citation": "- Créer un dossier ne lit jamais les sociétés inscrites : le dossier naît non lié et ne contient que ce que le cabinet saisit. Seul le geste « Inviter sur PILIQI » apprend que le SIREN est inscrit, l'invitation devenant alors une demande de rattachement ; pour le SIREN d'une société inscrite comme cabinet, l'invitation reçoit le refus « Ce SIREN ne peut pas être invité par votre cabinet. » et le dossier reste non lié.",
+"ligne_actuelle": 60
+},
+"A16": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 61,
+"raison": "",
+"citation": "- Un dossier est non lié, en invitation, lié ou au lien terminé. L'acceptation d'un lien et le rattachement d'une déclaration créent le dossier de ce SIREN, ou relient celui qui existe, sans équipe ; le propriétaire la compose.",
+"ligne_actuelle": 61
+},
+"A17": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 63,
+"raison": "",
+"citation": "- Chaque dossier porte un établissement de facturation du cabinet, choisi par le propriétaire à la création du dossier, proposé d'office quand le cabinet n'en a qu'un, et que lui seul change ; la fiche client et chaque facture d'honoraires du dossier se font dans cet établissement ; un changement vaut pour les factures suivantes, jamais pour une facture émise, et n'ouvre à aucun membre, à ce seul titre, la caisse ni les documents de cet établissement (décision de Claude, option recommandée).",
+"ligne_actuelle": 63
+},
+"A18": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 66,
+"raison": "",
+"citation": "- La lettre de mission d'un nouveau dossier porte, l'une ou l'autre exigée avant sa signature et inscrite au journal du dossier, la case « Ce client avait un autre expert-comptable : je l'ai informé de ma mission » ou « Ce client n'avait pas d'autre expert-comptable » (décret n° 2012-432, art. 163) (décision de Claude).",
+"ligne_actuelle": 66
+},
+"A19": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 69,
+"raison": "",
+"citation": "- Le signataire signe d'abord, avec la double authentification redemandée, une fois enregistrés l'identification du client, son niveau de risque et la case de l'article 163 ; puis seul le propriétaire du client la signe, dans « Mon cabinet », avec la double authentification, son nom et sa qualité (président, gérant…) tapés (« Seul le propriétaire de la société signe la lettre de mission. ») ; un client qui n'est pas sur PILIQI la signe hors de PILIQI, le signataire déposant le PDF signé et la date de cette signature, et la page dit « Signée hors de PILIQI le JJ/MM/AAAA » (signature du client : décision de Claude, option recommandée).",
+"ligne_actuelle": 69
+},
+"A20": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 72,
+"raison": "",
+"citation": "- À la fin d'un lien, le dossier et son équipe restent au cabinet, sans plus aucun accès aux pièces ni aux partages du client : le cabinet garde en lecture son dossier de révision et ses livrables, et le client garde les livrables qui lui ont été remis et les CA3 déposées pour lui (voir « Déclaration de TVA »).",
+"ligne_actuelle": 72
+},
+"A21": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 76,
+"raison": "",
+"citation": "- La vigilance anti-blanchiment d'un dossier (identification du client et de son bénéficiaire effectif, copies et extraits, niveau de risque, revues, décisions, accords du responsable du dispositif) se garde cinq ans après la fin de la relation avec le client ou le refus de la mission, puis s'efface ; la fin de la relation est la date que le propriétaire ou le signataire note dans le dossier, et que l'« À faire » du propriétaire lui demande à la fin d'un lien (CMF, L. 561-12 ; règlement (UE) 2024/1624, art. 77, à partir du 10/07/2027 ; RGPD, art. 5, § 1, e) (décision de Claude, option recommandée).",
+"ligne_actuelle": 76
+},
+"A22": {
+"fichier": ".claude/rules/production-comptable-du-cabinet.md",
+"ligne": 16,
+"raison": "",
+"citation": "- Le cabinet tient dans le dossier la comptabilité d'un client non lié et, pour un client lié, celle d'un exercice « Tenue par mon cabinet » ; en « Tenue dans PILIQI », il tient la comptabilité de la société, sans copie de travail dans le dossier (voir « Comptabilité de la société ») ; la copie du rattachement d'un expert-comptable déclaré n'en est qu'une archive en lecture seule (voir « Cabinets d'expertise comptable ») ; en « Tenue hors de PILIQI par mon expert-comptable », il n'en tient aucune (voir « Comptabilité de la société »).",
+"ligne_actuelle": 16
+},
+"A23": {
+"fichier": ".claude/rules/production-comptable-du-cabinet.md",
+"ligne": 22,
+"raison": "",
+"citation": "- Elle se garde dix ans à compter de la clôture de l'exercice qu'elle concerne (écritures, pièces, relevés importés, états de rapprochement arrêtés, lettrages, FEC produits et leur description), comme celle de la société (voir « Conservation et effacements »). Modèles d'écritures, règles d'affectation, cycles de révision, seuil de signification, feuilles maîtresses et visas d'un dossier : voir `methodes-du-cabinet.md` (« Méthodes du cabinet ») (décision de Claude, d'après la pratique des cabinets et NP 2300, A9).",
+"ligne_actuelle": 22
+},
+"A24": {
+"fichier": ".claude/rules/production-comptable-du-cabinet.md",
+"ligne": 27,
+"raison": "",
+"citation": "- « Recettes et dépenses » d'un dossier au régime de la déclaration contrôlée est un outil du cabinet pour préparer la déclaration de résultats : il classe les lignes de banque, chaque classement proposé par PILIQI et validé par un rôle qui valide ; il n'est jamais le livre-journal de l'article 99 du CGI, que le client tient, et la page le dit : « Ce relevé ne remplace pas votre livre-journal des recettes et des dépenses : il ne dit ni l'identité de chaque client ni la forme de chaque versement. » ; PILIQI n'y reçoit jamais l'identité d'un patient ni d'un client du professionnel ; le document des immobilisations et des amortissements se garde dans le dossier, avec ses pièces (CGI, art. 99) (décision de Claude).",
+"ligne_actuelle": 27
+},
+"A25": {
+"fichier": ".claude/rules/production-comptable-du-cabinet.md",
+"ligne": 31,
+"raison": "",
+"citation": "chaque dossier a ses échéances fiscales et juridiques, nées à la création de chaque exercice",
+"ligne_actuelle": 31
+},
+"A26": {
+"fichier": ".claude/rules/production-comptable-du-cabinet.md",
+"ligne": 33,
+"raison": "",
+"citation": "- Passée sans dépôt, elle entre dans l'« À faire » du chef de mission du dossier, et sans lui du signataire (voir « Vendeurs et tableau de bord ») ; celles d'un client lié se remettent à sa société, qui les lit dans « Impôts et taxes » et dans « Déclarations » de « Mon cabinet », marquées « remise par [cabinet] ».",
+"ligne_actuelle": 33
+},
+"A27": {
+"fichier": ".claude/rules/missions-du-cabinet.md",
+"ligne": 15,
+"raison": "",
+"citation": "pour un client lié, quand il accorde le partage correspondant (paie, juridique)",
+"ligne_actuelle": 15
+},
+"A28": {
+"fichier": ".claude/rules/missions-du-cabinet.md",
+"ligne": 18,
+"raison": "",
+"citation": "pour un dossier non lié, la paie et la vie sociale sont des données du cabinet, avec les mêmes gestes, sans remise.",
+"ligne_actuelle": 18
+},
+"A29": {
+"fichier": ".claude/rules/missions-du-cabinet.md",
+"ligne": 46,
+"raison": "",
+"citation": "- Foyer fiscal d'un dirigeant (décision de Claude ; ce que tient son dossier : décision de Claude, option recommandée) : le dossier du foyer, que le cabinet tient à part de ses dossiers par SIREN, avec sa propre équipe (voir « Équipe et dossiers du cabinet », « Dossiers du cabinet »), est une donnée du cabinet ; il se lit par les membres de cette équipe selon leurs rôles et par le propriétaire du cabinet, chaque consultation inscrite au journal d'audit du cabinet, et rien de la société ne s'y lit.",
+"ligne_actuelle": 46
+},
+"A30": {
+"fichier": ".claude/rules/missions-du-cabinet.md",
+"ligne": 50,
+"raison": "",
+"citation": "- Le menu de l'espace du cabinet a, après « Portefeuille », une entrée « Juridique », la même pour chaque membre : sa page réunit l'onglet « Juridique » des seuls dossiers où le membre est juriste ou signataire et, pour le propriétaire, de tous les dossiers qui ont la mission juridique, en lecture, pour un client lié sous le partage « juridique » ; elle ne dit que « Aucun dossier » à qui n'en a pas (décision de Claude, option recommandée).",
+"ligne_actuelle": 50
+},
+"A31": {
+"fichier": ".claude/rules/cabinet-hors-des-etablissements.md",
+"ligne": 39,
+"raison": "",
+"citation": "- La production du cabinet (dossiers, exercices, écritures, rapprochements, révision, livrables, équipe du dossier) est une donnée du cabinet. Tant que le lien est actif, le client lié la lit en lecture seule, sur les mêmes écrans (vue miroir), sauf la vigilance anti-blanchiment, la rentabilité et les notes internes du cabinet ; les données de paie ne s'y lisent que par les comptes que désigne « Comptes et équipe », et le foyer fiscal d'un dirigeant, dossier du cabinet, ne s'y lit jamais (voir « Autres missions du cabinet »). Un livrable remis au client se copie dans la société du client au moment de la remise et lui reste à la fin du lien (décision de Claude, option recommandée).",
+"ligne_actuelle": 39
+},
+"A32": {
+"fichier": ".claude/rules/cabinet-hors-des-etablissements.md",
+"ligne": 40,
+"raison": "",
+"citation": "- En « Tenue dans PILIQI », les écritures que le cabinet passe sont celles de la société, dans sa comptabilité (`comptabilite.md`), jamais une production du cabinet ; la production comptable du cabinet est la comptabilité de ses dossiers : dossiers non liés et exercices « Tenue par mon cabinet » d'un client lié (décision de Claude).",
+"ligne_actuelle": 40
+},
+"A33": {
+"fichier": ".claude/rules/isolation-cabinets.md",
+"ligne": 49,
+"raison": "",
+"citation": "- Les invitations et demandes de lien sont une table du cabinet (`BelongsToSociete` sur le cabinet) : SIREN invité, `client_societe_id` quand ce SIREN est inscrit (nul sinon), sens, état, dates ; la société lit et répond aux siennes par une requête filtrée explicitement par `client_societe_id` égal à la société active, limitée aux colonnes de « Pour le propriétaire d'une société » ; au plus une demande ouverte par (cabinet, SIREN), par un index unique partiel (décision de Claude, option recommandée).",
+"ligne_actuelle": 49
+},
+"A34": {
+"fichier": ".claude/rules/isolation-cabinets.md",
+"ligne": 54,
+"raison": "",
+"citation": "- les données de paie, pour les seuls comptes que désigne « Comptes et équipe » ; jamais le foyer fiscal d'un dirigeant, dossier du cabinet sans lien avec la société (voir « Autres missions du cabinet ») (décision de Claude, option recommandée) ;",
+"ligne_actuelle": 54
+},
+"A35": {
+"fichier": ".claude/rules/isolation-cabinets.md",
+"ligne": 62,
+"raison": "",
+"citation": "- quand un cabinet devient vérifié et actif, et chaque heure pour rattraper un rattachement manqué, les déclarations encore en attente de son SIREN dans les autres sociétés (l'identifiant de chacune et de sa société) et les demandes en cours entre chacune de ces sociétés et ce cabinet, pour rattacher chaque déclaration depuis le contexte de sa société et créer ou relier, sans équipe, le dossier de ce SIREN dans le cabinet, sans que le cabinet apprenne rien d'une société avant que son lien soit actif ni qu'une société apprenne qu'une autre a déclaré le même SIREN ;",
+"ligne_actuelle": 62
+},
+"A36": {
+"fichier": ".claude/rules/isolation-cabinets.md",
+"ligne": 77,
+"raison": "",
+"citation": "- à la fin d'un lien décidée du côté du client, le dossier du cabinet qu'il relie (identifiant seulement), marqué « lien terminé » depuis le contexte du cabinet ;",
+"ligne_actuelle": 77
+},
+"A37": {
+"fichier": ".claude/rules/isolation-et-lectures.md",
+"ligne": 36,
+"raison": "",
+"citation": "- du côté d'un cabinet : sa vérification à l'Ordre, ses invitations, la qualité de ses membres, son responsable du dispositif anti-blanchiment, ses dossiers, liés ou non, leurs équipes et leurs rôles, la vigilance anti-blanchiment et les signatures de chaque dossier, et toute sa production (exercices, écritures, révision, livrables, honoraires, temps passé, questions, demandes de documents, messages), la base refusant chacune de ces lignes dans une société qui n'est pas un cabinet ;",
+"ligne_actuelle": 36
+},
+"A38": {
+"fichier": ".claude/rules/isolation-et-lectures.md",
+"ligne": 72,
+"raison": "",
+"citation": "- l'invitation d'un cabinet que désigne son lien (le cabinet qui invite, le SIREN, les établissements et les activités que le cabinet a choisis) et, de son dossier, le seul e-mail et le seul téléphone saisis par le cabinet, copiés à l'activation dans la société qui naît ; à l'activation, le seul fait que l'adresse de l'invitation est déjà l'adresse de connexion d'un propriétaire, qui la fait refuser sans rien dire d'autre ;",
+"ligne_actuelle": 72
+},
+"A39": {
+"fichier": ".claude/rules/isolation-et-lectures.md",
+"ligne": 83,
+"raison": "",
+"citation": "- l'existence d'une autre inscription (sans jamais son identité), y compris pour le cabinet qui invite ce SIREN (jamais quand il crée un dossier, qui ne lit aucune société inscrite) et pour la personne qui reçoit le lien de sa demande de rattachement, la demande allant alors au propriétaire de la société inscrite, sans que le cabinet en apprenne rien d'autre tant que le lien n'est pas actif ;",
+"ligne_actuelle": 83
+},
+"A40": {
+"fichier": ".claude/rules/facture-electronique.md",
+"ligne": 28,
+"raison": "",
+"citation": "- Le cabinet peut recevoir, pour ses dossiers non liés, les factures d'une ou de plusieurs autres plateformes agréées (UBL, CII, Factur-X).",
+"ligne_actuelle": 28
+},
+"A41": {
+"fichier": ".claude/rules/declaration-de-tva.md",
+"ligne": 32,
+"raison": "",
+"citation": "- Le cabinet ne prépare pas la CA3 d'un client lié dont il ne voit pas la TVA de la société (voir « Page « TVA » ») : l'onglet « TVA » du dossier dit « Le lien ne vous ouvre pas toute la TVA de la société : la CA3 ne se prépare pas ici. Seul le propriétaire de [client] peut l'ouvrir. », et la page « TVA » de la société le dit à son propriétaire ; la CA3 d'un dossier non lié se prépare dans la comptabilité du dossier et se valide comme toute CA3, puis se dépose hors de PILIQI par la voie du cabinet, jamais par le partenaire EDI de PILIQI faute d'accord du client dans PILIQI, et le cabinet en note le dépôt et l'accusé (décision de Claude, option recommandée).",
+"ligne_actuelle": 32
+},
+"A42": {
+"fichier": ".claude/rules/methodes-du-cabinet.md",
+"ligne": 21,
+"raison": "",
+"citation": "- Les modèles d'écritures et les règles d'affectation ne valent que dans la comptabilité d'un dossier (client non lié, ou exercice « Tenue par mon cabinet »), jamais dans celle d'une société, en « Tenue dans PILIQI » comme ailleurs ; la révision vaut pour chaque exercice dont le cabinet tient la comptabilité dans PILIQI, celle de son dossier ou celle de la société ; aucune méthode n'existe pour l'expert-comptable déclaré (décision de Claude, option recommandée, d'après la pratique des cabinets et PCG, art. 1121-1).",
+"ligne_actuelle": 21
+},
+"A43": {
+"fichier": ".claude/rules/demandes-repetees.md",
+"ligne": 23,
+"raison": "",
+"citation": "la création d'un dossier d'un cabinet",
+"ligne_actuelle": 23
+},
+"A44": {
+"fichier": ".claude/rules/demandes-repetees.md",
+"ligne": 26,
+"raison": "",
+"citation": "et le dépôt d'une lettre signée hors de PILIQI",
+"ligne_actuelle": 26
+},
+"A45": {
+"fichier": ".claude/rules/demandes-repetees.md",
+"ligne": 27,
+"raison": "",
+"citation": "la création d'un dossier de foyer fiscal",
+"ligne_actuelle": 27
+},
+"A46": {
+"fichier": ".claude/rules/emails-audit-fichiers.md",
+"ligne": 86,
+"raison": "",
+"citation": "- Sont aussi des fichiers reçus, contrôlés de même, le compte rendu du partenaire EDI d'une CA3 (rejet ou accusé), la lettre de mission signée hors de PILIQI et l'accusé ou le récépissé d'un dépôt noté (liasse, déclaration de résultats, comptes déposés au greffe) (décision de Claude).",
+"ligne_actuelle": 86
+},
+"A47": {
+"fichier": ".claude/rules/emails-audit-fichiers.md",
+"ligne": 91,
+"raison": "",
+"citation": "- Un relevé bancaire importé, de la société ou d'un dossier du cabinet, est un fichier texte CAMT.053, OFX, CFONB 120 ou CSV, son format lu dans son contenu ; aucun autre type ne s'accepte comme relevé (voir `comptabilite-cloture-banque-et-tresorerie.md`, « Banque ») (décision de Claude).",
+"ligne_actuelle": 91
+},
+"A48": {
+"fichier": ".claude/rules/ecrans.md",
+"ligne": 100,
+"raison": "",
+"citation": "(nouveau dossier ou client, comptes des membres",
+"ligne_actuelle": 100
+},
+"A49": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 28,
+"raison": "",
+"citation": "le cabinet gardant son dossier, sans lien",
+"ligne_actuelle": 28
+},
+"A50": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 46,
+"raison": "",
+"citation": "- Reprendre « Votre comptable » ou « Comptabilité » ne fait revivre ni lien, ni déclaration, ni tenue : un nouveau lien naît d'une invitation, d'une demande ou d'une déclaration, relie le dossier existant du cabinet et part de pièces « À traiter », hors celles des exercices clos ; un exercice passé « Tenue hors de PILIQI » par le retrait le reste jusqu'à sa clôture (décision de Claude, option recommandée).",
+"ligne_actuelle": 46
+},
+"A51": {
+"fichier": ".claude/rules/conservation-et-effacements.md",
+"ligne": 34,
+"raison": "",
+"citation": "- la vigilance anti-blanchiment d'un dossier d'un cabinet, cinq ans après la fin de la relation avec le client ou le refus de la mission, notée dans le dossier (voir « Équipe et dossiers du cabinet »), par une seule fonction, inscrite au journal d'audit du cabinet, la tâche planifiée qui efface filtrant explicitement par cabinet ; le reste du dossier garde ses dix ans (CMF, L. 561-12 ; règlement (UE) 2024/1624, art. 77, à partir du 10/07/2027) (décision de Claude, option recommandée) ;",
+"ligne_actuelle": 34
+},
+"A52": {
+"fichier": ".claude/rules/tableau-de-bord.md",
+"ligne": 50,
+"raison": "",
+"citation": "au tableau de bord du cabinet, le chef de mission d'un dossier, et sans lui son signataire, lit chaque échéance passée sans dépôt",
+"ligne_actuelle": 50
+},
+"A53": {
+"fichier": ".claude/rules/vitesse-et-tables-de-totaux.md",
+"ligne": 40,
+"raison": "",
+"citation": "- les nombres d'une file de travail (dossiers, invitations et demandes par état, charges à valider d'un client lié, opérations bancaires non affectées de chacun de ses comptes) se comptent sur un index partiel des seules lignes en attente, filtrés par le cabinet ou par le lien et les établissements que le lien ouvre, jamais en lisant les autres lignes (décision de Claude, option recommandée) ;",
+"ligne_actuelle": 40
+},
+"A54": {
+"fichier": ".claude/rules/vitesse-et-tables-de-totaux.md",
+"ligne": 41,
+"raison": "",
+"citation": "- listes : dossiers par pages de 50, sur l'index (societe_id, etat, denomination), filtrées par établissement de facturation ; membres sur (societe_id, statut, nom) ; invitations sur (societe_id, etat, expire_le) ; journal d'audit du cabinet pour une période bornée, sur (societe_id, cree_le) ; échéances à faire des dossiers d'un membre sur un index partiel (societe_id, due_le) des seules échéances à faire, lues vingt jours par page dans l'« Échéancier », et celles d'un dossier sur (societe_id, dossier_id, due_le) ;",
+"ligne_actuelle": 41
+},
+"A55": {
+"fichier": ".claude/rules/vitesse-et-tables-de-totaux.md",
+"ligne": 70,
+"raison": "",
+"citation": "- `soldes_comptes_dossier_jour` (établissement de facturation du dossier, dossier visé par (societe_id, dossier_id), exercice, compte, compte auxiliaire, jour) : de même pour un dossier ; le changement de l'établissement de facturation du dossier y déplace ses lignes dans sa transaction ;",
+"ligne_actuelle": 70
+},
+"B1": {
+"fichier": "CLAUDE.md",
+"ligne": 96,
+"raison": "",
+"citation": "au moins un établissement, où il facture ses honoraires, et qui suit ses clients sans jamais ouvrir leurs établissements",
+"ligne_actuelle": 98
+},
+"B2": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 24,
+"raison": "",
+"citation": "- Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), sans aucune activité, et y facture ses honoraires avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique par sa plateforme agréée), sans caisse ni rien de ce que lui retire « Ce que voit un cabinet », ci-dessous (décision de l'éditeur, précisée par Claude, option recommandée).",
+"ligne_actuelle": 24
+},
+"B3": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 101,
+"raison": "",
+"citation": "notes de frais et indemnités kilométriques selon son abonnement",
+"ligne_actuelle": 101
+},
+"B4": {
+"fichier": ".claude/rules/inscription-et-verification.md",
+"ligne": 71,
+"raison": "",
+"citation": "- Un cabinet d'expertise comptable a ses établissements, créés à l'inscription comme ceux de toute société, sans aucune activité, et y facture ses honoraires avec le moteur de vente de toutes les sociétés (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique) ; sa page du lien d'inscription ne montre ni activité ni caisse, son étape de vente s'y appelant « Votre facturation », et qui y facture suit « Cabinets d'expertise comptable » et « Comptes et équipe » (décision de l'éditeur, précisée par Claude, option recommandée).",
+"ligne_actuelle": 71
+},
+"B5": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 65,
+"raison": "",
+"citation": "- La fiche client d'un dossier se crée par le propriétaire du cabinet ou par un membre de l'équipe du dossier qui a, dans l'établissement de facturation, l'autorisation de créer un client ; la facture d'honoraires s'émet par un compte autorisé à vendre dans cet établissement, comme toute facture (décision de Claude, option recommandée).",
+"ligne_actuelle": 65
+},
+"B6": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 67,
+"raison": "",
+"citation": "pour un client particulier le médiateur de la consommation du cabinet",
+"ligne_actuelle": 67
+},
+"B7": {
+"fichier": ".claude/rules/production-comptable-du-cabinet.md",
+"ligne": 28,
+"raison": "",
+"citation": "la page « Honoraires à facturer » de l'espace du cabinet propose, depuis chaque lettre de mission signée",
+"ligne_actuelle": 28
+},
+"B8": {
+"fichier": ".claude/rules/production-comptable-du-cabinet.md",
+"ligne": 30,
+"raison": "",
+"citation": "- Un cabinet qui prélève ses honoraires le fait hors de PILIQI, par sa banque : PILIQI note le paiement reçu au mode « prélèvement » (voir « Paiements et avoirs, demandes répétées ») ; une facture impayée se relance comme toute facture de l'établissement, sans rien bloquer (voir « Cabinets d'expertise comptable ») (décision de Claude).",
+"ligne_actuelle": 30
+},
+"B9": {
+"fichier": ".claude/rules/missions-du-cabinet.md",
+"ligne": 47,
+"raison": "",
+"citation": "- Il ne tient que des pièces, des notes et des échéances (déclaration de revenus, impôt sur la fortune immobilière), datées par le calendrier fiscal ; les documents que la société remet au dirigeant (bulletins, IFU, relevés de dividendes) s'y déposent comme pièces. PILIQI n'y calcule ni l'impôt sur le revenu ni l'impôt sur la fortune immobilière, n'y fait aucun inventaire du patrimoine et ne télétransmet aucune déclaration de revenus, ce que demanderait une lettre de mission propre (décret n° 2012-432, art. 151-2).",
+"ligne_actuelle": 47
+},
+"B10": {
+"fichier": ".claude/rules/isolation-cabinets.md",
+"ligne": 39,
+"raison": "",
+"citation": "- dans un établissement du cabinet, pour créer la fiche client d'un client lié depuis la lettre de mission de son dossier, ou la reprendre (décision de Claude, option recommandée), son identité légale (dénomination, SIREN, n° de TVA, adresse du siège), copiée dans la fiche au moment du geste, pour le propriétaire et le membre de l'équipe de ce dossier qui le fait ;",
+"ligne_actuelle": 39
+},
+"B11": {
+"fichier": ".claude/rules/paiements-et-avoirs.md",
+"ligne": 48,
+"raison": "",
+"citation": "la provision sur honoraires se reçoit sur la version en vigueur, signée, de la lettre de mission du dossier",
+"ligne_actuelle": 48
+},
+"B12": {
+"fichier": ".claude/rules/documents-de-vente.md",
+"ligne": 109,
+"raison": "",
+"citation": "l'acompte est la provision sur honoraires : il désigne la version signée de la lettre de mission du dossier",
+"ligne_actuelle": 109
+},
+"B13": {
+"fichier": ".claude/rules/catalogue.md",
+"ligne": 76,
+"raison": "",
+"citation": "- Import (décision de Claude, option recommandée) : les clients et les services s'importent par un fichier CSV dans un établissement, les fournisseurs dans l'espace de la société, par qui peut les créer : un modèle à télécharger, un aperçu ligne par ligne, les doublons signalés comme à la saisie, les lignes en erreur écartées avec leur raison, puis « Importer » ; le fichier suit les règles des fichiers reçus ; un produit suivi en stock ne s'importe jamais.",
+"ligne_actuelle": 76
+},
+"C1": {
+"fichier": "CLAUDE.md",
+"ligne": 68,
+"raison": "",
+"citation": "| Abonnements, suite : le forfait et les neuf fonctions, leurs liens et leur plafond, cabinet à part, menus et contrôle des fonctions, options (établissements, comptes, factures en plus), factures comptées et alertes, « Stockage » (la place des documents déposés : `place-des-documents.md`), ajout et retrait d'une fonction et leurs gardes, ce que cache un retrait, prix gardés, paiement à l'année, conditions générales | `abonnements-formules.md` |",
+"ligne_actuelle": null
+},
+"C2": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 27,
+"raison": "",
+"citation": "- Un cabinet d'expertise comptable a son abonnement à part, qui suit sa page dédiée : le forfait, les fonctions, le plafond et les options de ce fichier ne valent que pour une société « Entreprise » ; un cabinet n'a jamais « Votre comptable » ; ce que paie un cabinet et comment son abonnement se compte s'écrivent avec cette page, aux prix que décide l'éditeur (décision de l'éditeur).",
+"ligne_actuelle": null
+},
+"C3": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 31,
+"raison": "",
+"citation": "tant que la page dédiée de l'abonnement d'un cabinet d'expertise comptable ne fixe pas ce qu'il prend, ni cette garde, ni les menus, ni une règle qui dit « avec » ou « sans » une fonction ne refusent ni ne cachent à un cabinet ce qui lui sert",
+"ligne_actuelle": null
+},
+"C4": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 53,
+"raison": "",
+"citation": "- Les conditions générales, acceptées avant la validation et avant tout paiement, disent dans leur partie « Abonnement » le forfait, chaque fonction et son prix HT, le plafond, les options, les factures au-delà, le devis au-delà de 500 factures par mois, la place comprise des documents déposés, le refus d'un dépôt qui la dépasserait et que rien ne s'efface, le paiement à l'année d'avance et non remboursé, la date d'effet de chaque ajout, retrait et résiliation ; tous les prix s'affichent hors taxes, PILIQI ne s'adressant qu'à des professionnels pour leur activité (C. civ., art. 1119 et 1127-1 ; C. com., L. 441-1 ; C. conso., article liminaire) (décision de l'éditeur, précisée par Claude, option recommandée).",
+"ligne_actuelle": 53
+},
+"C5": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 55,
+"raison": "",
+"citation": "un cabinet d'expertise comptable suit sa page dédiée",
+"ligne_actuelle": null
+},
+"C6": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 15,
+"raison": "",
+"citation": "un cabinet d'expertise comptable suivant sa page dédiée (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable a son abonnement à part », abonnements-formules.md)",
+"ligne_actuelle": null
+},
+"C7": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 20,
+"raison": "",
+"citation": "un cabinet d'expertise comptable suivant sa page dédiée (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable a son abonnement à part »)",
+"ligne_actuelle": null
+},
+"C8": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 23,
+"raison": "",
+"citation": "- Chaque société a un abonnement, une seule ligne en cours, de sa validation à sa résiliation ou à sa révocation ; rien n'est facturé avant la validation, et il n'y a pas de période d'essai (décision de Claude, option recommandée).",
+"ligne_actuelle": 23
+},
+"C9": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 28,
+"raison": "",
+"citation": "un cabinet d'expertise comptable suit sa page dédiée",
+"ligne_actuelle": null
+},
+"C10": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 32,
+"raison": "",
+"citation": "- Chaque société paie son propre abonnement : un cabinet le sien, selon sa page dédiée ; un client invité par lui, ou venu par la déclaration de son expert-comptable, paie le sien, comme toute société ; aucune facture ne parle d'une autre société (décision de Claude, option recommandée).",
+"ligne_actuelle": 32
+},
+"C11": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 33,
+"raison": "",
+"citation": "- L'abonnement commence à la validation, après l'écran « Votre abonnement commence » (celui d'un cabinet d'expertise comptable suivant sa page dédiée), qui en montre le forfait, les fonctions, la ligne du plafond s'il s'applique, le paiement, chaque ligne de prix HT et TTC par mois, ou pour l'année, les établissements et les comptes comptés dès ce jour et la date de la première facture ; l'e-mail de la validation en accuse réception, avec ce prix et la version des conditions acceptées, dont la partie « Abonnement » dit, avant tout paiement, le paiement à l'année d'avance et non remboursé ; il dure sans terme fixé (C. civ., art. 1119, 1127-1 à 1127-3) (décision de Claude, option recommandée).",
+"ligne_actuelle": 33
+},
+"C12": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 34,
+"raison": "",
+"citation": "celle d'un établissement d'un cabinet d'expertise comptable ne montrant que ce que dit sa page dédiée : « Compris dans votre forfait » s'il devient l'établissement compris ; sinon le prix d'un établissement en plus en vigueur",
+"ligne_actuelle": 34
+},
+"C13": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 38,
+"raison": "",
+"citation": "le cabinet a son propre abonnement, dans son espace, selon sa page dédiée.",
+"ligne_actuelle": null
+},
+"C14": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 92,
+"raison": "",
+"citation": "- La tâche de facturation du mois lit aussi, une société à la fois, le compte des factures de chacun de ses établissements et de la société, par jour, le nombre de ses comptes comptés par jour, les jours où la société ou chacun de ses établissements est suspendu par l'éditeur, avec le motif, jamais une facture ni un compte ; d'un cabinet d'expertise comptable, elle ne lit que ce que dira sa page dédiée, jamais une table d'un lien ni rien d'un client (décision de Claude, option recommandée).",
+"ligne_actuelle": 92
+},
+"C15": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 97,
+"raison": "",
+"citation": "- L'abonnement d'un cabinet suit sa page dédiée (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable a son abonnement à part ») ; chaque client, invité ou venu par la déclaration de son expert-comptable, paie le sien ; le lien et la déclaration ne valent qu'avec « Votre comptable » du client, et un client qui la retire voit le lien finir le jour où le retrait prend effet (décision de l'éditeur, précisée par Claude, option recommandée).",
+"ligne_actuelle": null
+},
+"C16": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 99,
+"raison": "",
+"citation": "- Ce que voit un cabinet (décision de l'éditeur, précisée par Claude, option recommandée) : dans l'espace du cabinet, l'espace de sa société et le panneau de ses établissements, aucun menu, aucune palette, aucun tableau de bord, aucun « À faire », aucune cloche, aucun réglage, aucune étape de l'inscription ou de la création d'un établissement et aucun choix de son abonnement ne montre une fonction qui ne sert pas à un cabinet, celles des lignes qui suivent ; sa route rend « Page introuvable. », comme celle d'une activité non cochée, son geste est refusé sans rien écrire, et la base refuse ses données dans une société de ce type.",
+"ligne_actuelle": 99
+},
+"C17": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 100,
+"raison": "",
+"citation": "- Un établissement d'un cabinet n'a ni activité, ni caisse, caisse personnelle, ticket de vente, « Ma caisse », « Les caisses » ou « Réglages de la caisse », ni « Moyens de paiement », ses moyens étant fixes (espèces, carte, chèque, virement, prélèvement et, selon son abonnement, paiement en ligne ; jamais titres-restaurant ni chèques-vacances), ni produit, article fabriqué, stock, achat de marchandises ou fiche de fournisseur, ni devis, facture répétée, remise de fidélité, variante ou bon de livraison, ni vendeur ou tableau « Vendeurs », ni poste reconnu ; son catalogue n'a que ses services, et ses autorisations ne sont que celles des fonctions qu'il garde, jamais précochées.",
+"ligne_actuelle": 100
+},
+"C18": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 102,
+"raison": "",
+"citation": "- L'espace de sa société n'a ni « Les caisses », ni « Fournisseurs », ni « Achats et dépenses » ; le choix de son abonnement ne lui montre jamais les devis, le stock et la fidélité, ni le lien avec un cabinet ou un expert-comptable déclaré pour lui-même ; le tableau de bord et les graphiques de ses établissements ne comptent que ses factures, ses avoirs et ses paiements (voir « Vendeurs et tableau de bord »).",
+"ligne_actuelle": 102
+},
+"C19": {
+"fichier": ".claude/rules/charges-et-tva.md",
+"ligne": 12,
+"raison": "",
+"citation": "un cabinet d'expertise comptable suivant sa page dédiée",
+"ligne_actuelle": null
+},
+"C20": {
+"fichier": ".claude/rules/societe-et-etablissements.md",
+"ligne": 54,
+"raison": "",
+"citation": "- L'abonnement (étape 12) compte les établissements de toute société « Entreprise » ; celui d'un cabinet d'expertise comptable suit sa page dédiée (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable a son abonnement à part »).",
+"ligne_actuelle": 54
+},
+"C21": {
+"fichier": ".claude/feuille-de-route.md",
+"ligne": 27,
+"raison": "",
+"citation": "un cabinet d'expertise comptable selon sa page dédiée",
+"ligne_actuelle": null
+},
+"C22": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 13,
+"raison": "",
+"citation": "- Comptent, seuls, les fichiers que déposent les comptes de la société et qui se rangent dans ses tables : la pièce, les pages ajoutées et les documents joints d'un achat ou d'un avoir fournisseur, « Joindre la facture » compris ; la pièce d'une charge ou d'une note de frais ; les documents d'une fiche de fournisseur ; les dépôts et les pièces jointes que la société met elle-même dans les échanges qu'elle garde (dépôts, même à l'endroit d'une demande de son cabinet, réponses aux questions sur ses pièces, échanges avec l'expert-comptable déclaré) (décision de Claude, option recommandée).",
+"ligne_actuelle": 13
+},
+"C23": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 14,
+"raison": "",
+"citation": "ce que déposent chez leur client le cabinet lié et l'expert-comptable déclaré",
+"ligne_actuelle": null
+},
+"C24": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 16,
+"raison": "",
+"citation": "sans « Stockage », si elle la dépasse, tout l'envoi se refuse",
+"ligne_actuelle": 16
+},
+"C25": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 18,
+"raison": "",
+"citation": "la place restante écrite « 0 Mo » dès que la place utilisée atteint ou dépasse la place comprise",
+"ligne_actuelle": 18
+},
+"C26": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 21,
+"raison": "",
+"citation": "et au premier envoi refusé faute de place",
+"ligne_actuelle": 21
+},
+"C27": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 22,
+"raison": "",
+"citation": "la barre change de couleur à 80 % et pleine",
+"ligne_actuelle": 22
+},
+"C28": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 23,
+"raison": "",
+"citation": "dès la fin de « Stockage » chaque envoi qui compte se refuse tant que la place utilisée plus l'envoi dépasse la place comprise",
+"ligne_actuelle": 23
+},
+"C29": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 25,
+"raison": "",
+"citation": "- Cabinet d'expertise comptable, dont l'abonnement est à part (décision de Claude, option recommandée) : sa place se compte de même, sur sa ligne de `place_documents`, avec les fichiers rangés dans ses tables : ses propres pièces, les pièces jointes de ses échanges, celles que ses clients y mettent comprises, et les fichiers que son équipe dépose dans ses dossiers ; tant que son abonnement ne fixe pas sa place comprise, aucun de ses envois ne se refuse faute de place et aucune alerte ne part, sa page d'abonnement disant « [x] utilisés », sans barre ; ce que son équipe dépose chez un client se range chez le client et ne compte dans aucune place (ci-dessus, « Ne comptent jamais »).",
+"ligne_actuelle": null
+},
+"C30": {
+"fichier": ".claude/rules/place-des-documents.md",
+"ligne": 26,
+"raison": "",
+"citation": "dépôt du cabinet lié et de l'expert-comptable déclaré chez un client, sans un mot sur la place",
+"ligne_actuelle": null
+},
+"C31": {
+"fichier": ".claude/rules/vitesse-et-tables-de-totaux.md",
+"ligne": 97,
+"raison": "",
+"citation": "et rend toujours oui, sans noter de seuil, pour un cabinet d'expertise comptable tant que son abonnement ne fixe pas sa place comprise",
+"ligne_actuelle": null
+},
+"C32": {
+"fichier": ".claude/rules/tableau-de-bord.md",
+"ligne": 91,
+"raison": "",
+"citation": "- Dans un cabinet d'expertise comptable, les entrées de l'« À faire » de l'abonnement, des données personnelles du cabinet et de l'éditeur (ci-dessus) se montrent à son propriétaire à l'accueil de l'espace du cabinet, où sont ses pages « Abonnement » et « Données personnelles » (voir « Écrans »), et non dans l'espace de sa société ; le bloc « Votre société » ne les compte pas (décision de Claude, option recommandée).",
+"ligne_actuelle": 91
+},
+"C33": {
+"fichier": ".claude/rules/lois-a-relire.md",
+"ligne": 203,
+"raison": "",
+"citation": "- **W28-1** (source non officielle) · Ordonnance n° 45-2138 du 19/09/1945, art. 2 et 24, dans sa version d'aujourd'hui sur Légifrance (lue seulement dans sa version en vigueur au 10/01/2022) ; code de déontologie des experts-comptables (décret n° 2012-432) après les décrets n° 2025-483 et n° 2025-506 ; code de la consommation, L. 616-1 : honoraires exclusifs de toute rémunération indirecte d'un tiers, honoraire lié à un résultat, médiateur de la consommation. Règles : `production-comptable-du-cabinet.md`, « Honoraires à facturer » ; `equipe-du-cabinet.md`, lettre de mission ; et toute règle future de l'abonnement des cabinets.",
+"ligne_actuelle": 203
+},
+"C34": {
+"fichier": ".claude/rules/tableau-de-bord.md",
+"ligne": 59,
+"raison": "",
+"citation": "moyen de paiement à ajouter avant le 15, carte qui expire, mandat révoqué ou caduc, facture de PILIQI en retard, suspension annoncée",
+"ligne_actuelle": 59
+},
+"D1": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 16,
+"raison": "P10 : un client lié sans « Comptabilité » reste comme aujourd'hui.",
+"citation": "N'existent qu'avec un cabinet lié",
+"ligne_actuelle": 16
+},
+"D2": {
+"fichier": ".claude/rules/cabinets.md",
+"ligne": 53,
+"raison": "Reste vrai avec Q8 a.",
+"citation": "Tant que le lien n'est pas actif, le cabinet ne connaît de cette société que le SIREN qu'il a saisi.",
+"ligne_actuelle": 53
+},
+"D3": {
+"fichier": ".claude/rules/equipe-du-cabinet.md",
+"ligne": 64,
+"raison": "Reste vrai pour un dossier lié ; la garde N3 s'y applique.",
+"citation": "changer d'établissement crée, dans la même transaction, la fiche client dans le nouvel établissement ou reprend celle qui y existe",
+"ligne_actuelle": 64
+},
+"D4": {
+"fichier": ".claude/rules/isolation-cabinets.md",
+"ligne": 33,
+"raison": "La gratuité sans condition ne lit rien des clients : l'ancienne lecture nouvelle tombe.",
+"citation": "le seul état de la société d'un client lié (active, suspendue, résiliée, close)",
+"ligne_actuelle": 33
+},
+"D5": {
+"fichier": ".claude/rules/isolation-cabinets.md",
+"ligne": 40,
+"raison": "Lecture gardée, en lecture seule, pour un dossier au lien terminé (Q9 a).",
+"citation": "les factures d'honoraires de ce client dans l'établissement de facturation du dossier",
+"ligne_actuelle": 40
+},
+"D6": {
+"fichier": ".claude/rules/isolation-cabinets.md",
+"ligne": 64,
+"raison": "Reste, porté par la fenêtre « Inviter un client ».",
+"citation": "hors le refus d'inviter le SIREN d'une société inscrite comme cabinet",
+"ligne_actuelle": 64
+},
+"D7": {
+"fichier": ".claude/rules/isolation-et-lectures.md",
+"ligne": 51,
+"raison": "La garde N3 s'appuie sur ce verrou pour la paire « fin du lien, émission ».",
+"citation": "la fin du lien, le retrait d'une case, d'un partage ou d'un établissement et le changement d'un rôle verrouillent la ligne du lien en écriture",
+"ligne_actuelle": 51
+},
+"D8": {
+"fichier": ".claude/rules/comptes-et-equipe.md",
+"ligne": 66,
+"raison": "Q10 a garde le foyer hors de la société.",
+"citation": "et jamais le foyer fiscal d'un dirigeant",
+"ligne_actuelle": 66
+},
+"D9": {
+"fichier": ".claude/rules/comptes-et-equipe.md",
+"ligne": 70,
+"raison": "Même raison.",
+"citation": "Le foyer fiscal d'un dirigeant n'est jamais une donnée de la société et ne se lit jamais depuis une société",
+"ligne_actuelle": 70
+},
+"D10": {
+"fichier": ".claude/rules/facture-electronique.md",
+"ligne": 63,
+"raison": "Couvre déjà les clients que le cabinet facture hors de PILIQI.",
+"citation": "le lettrage du cabinet ne sert qu'aux ventes faites hors de PILIQI",
+"ligne_actuelle": 63
+},
+"D11": {
+"fichier": ".claude/rules/tva-exigible-et-regimes.md",
+"ligne": 30,
+"raison": "Même raison.",
+"citation": "le lettrage du cabinet ne sert qu'aux ventes faites hors de PILIQI",
+"ligne_actuelle": 30
+},
+"D12": {
+"fichier": ".claude/rules/production-comptable-du-cabinet.md",
+"ligne": 29,
+"raison": "W30 n'y change rien ; W29 la change.",
+"citation": "La facture d'honoraires est une facture ordinaire de cet établissement",
+"ligne_actuelle": 29
+},
+"D13": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 63,
+"raison": "P1, acceptée le 24/12 : la commission est retenue par Stripe ; un cabinet n'enregistre aucun moyen de paiement, et la ligne ne vise qu'un mandat ou une carte qui cesse.",
+"citation": "laissent la société sans moyen de paiement",
+"ligne_actuelle": 63
+},
+"D14": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 68,
+"raison": "P1 : la facture des commissions est déjà réglée ; un cabinet n'est jamais en retard.",
+"citation": "Une facture non payée à son échéance est en retard",
+"ligne_actuelle": 68
+},
+"D15": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 37,
+"raison": "Les comptes du forfait sont ceux d'une société « Entreprise » (C2) ; les membres du cabinet sont sans limite.",
+"citation": "ni le cabinet lié, ni l'expert-comptable déclaré",
+"ligne_actuelle": 37
+},
+"D16": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 42,
+"raison": "Reste vrai : le client invité paie son abonnement.",
+"citation": "une société invitée par son cabinet les choisit sur la page de son invitation",
+"ligne_actuelle": 42
+},
+"D17": {
+"fichier": ".claude/rules/emails-audit-fichiers.md",
+"ligne": 49,
+"raison": "Gratuité sans condition : aucune gratuité acquise ou perdue à inscrire.",
+"citation": "S'inscrivent aussi au journal d'audit de la société chaque geste de l'abonnement",
+"ligne_actuelle": 49
+},
+"D18": {
+"fichier": ".claude/rules/administration-de-l-editeur.md",
+"ligne": 69,
+"raison": "Les statistiques comptent les cabinets ; rien à changer.",
+"citation": "les sociétés, cabinets, établissements",
+"ligne_actuelle": 69
+},
+"D19": {
+"fichier": ".claude/rules/ecrans.md",
+"ligne": 102,
+"raison": "La page « Abonnement » du cabinet reste (« [x] utilisés »).",
+"citation": "« Abonnement » ni « Assistance de PILIQI », qui ne sont que dans l'espace du cabinet",
+"ligne_actuelle": 102
+},
+"D20": {
+"fichier": ".claude/rules/echanges-cabinet-client.md",
+"ligne": 27,
+"raison": "Déjà conforme à Q9 a.",
+"citation": "lue par l'équipe du dossier en lecture seule après la fin du lien",
+"ligne_actuelle": 27
+},
+"D21": {
+"fichier": ".claude/rules/catalogue.md",
+"ligne": 80,
+"raison": "Reste vrai ; le changement d'établissement de facturation crée la fiche (equipe-du-cabinet.md, l. 64).",
+"citation": "Une fiche de client ne se copie jamais d'un établissement à un autre",
+"ligne_actuelle": 80
+},
+"D22": {
+"fichier": ".claude/rules/tables-de-la-base.md",
+"ligne": 47,
+"raison": "Reste vrai.",
+"citation": "Une table d'un dossier du cabinet vise ses voisines du même dossier",
+"ligne_actuelle": 47
+},
+"D23": {
+"fichier": "CLAUDE.md",
+"ligne": 48,
+"raison": "Sommaire ; reste vrai.",
+"citation": "ce que voit un cabinet",
+"ligne_actuelle": 48
+},
+"D24": {
+"fichier": "CLAUDE.md",
+"ligne": 50,
+"raison": "Sommaire ; reste vrai.",
+"citation": "foyer fiscal",
+"ligne_actuelle": 50
+},
+"D25": {
+"fichier": "CLAUDE.md",
+"ligne": 51,
+"raison": "Sommaire ; reste vrai.",
+"citation": "dossiers, établissement de facturation",
+"ligne_actuelle": 51
+},
+"D26": {
+"fichier": "CLAUDE.md",
+"ligne": 86,
+"raison": "Sommaire ; reste vrai.",
+"citation": "cabinet, tests",
+"ligne_actuelle": 85
+},
+"D27": {
+"fichier": ".claude/feuille-de-route.md",
+"ligne": 15,
+"raison": "Reste vrai (« invitation d'un client par son SIREN ») ; W29 change la ligne.",
+"citation": "invitation d'un client par son",
+"ligne_actuelle": 15
+},
+"D28": {
+"fichier": ".claude/feuille-de-route.md",
+"ligne": 16,
+"raison": "Reste vrai ; W29 change la ligne.",
+"citation": "un cabinet d'expertise comptable vérifié, avec son propriétaire et deux collaborateurs, lié à deux des sociétés",
+"ligne_actuelle": 16
+},
+"D29": {
+"fichier": ".claude/rules/abonnements-formules.md",
+"ligne": 15,
+"raison": "En-tête du fichier : il ne nomme pas aujourd'hui l'abonnement à part du cabinet, que tient la l. 27 (C2) ; la gratuité peut y rester sans être nommée, comme lui, ou s'y ajouter en deux mots si la marge le permet.",
+"citation": "Décisions de l'éditeur sur le forfait, les fonctions, leurs liens et leur plafond",
+"ligne_actuelle": 15
+},
+"D30": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 43,
+"raison": "Reste vrai et sert la gratuité : un cabinet n'a aucun jour compté, donc aucune facture d'abonnement ; la facture mensuelle de ses commissions (P5, acceptée le 24/12) relève de l'autre relevé.",
+"citation": "aucune facture sans jour compté",
+"ligne_actuelle": 43
+},
+"D31": {
+"fichier": ".claude/rules/abonnements.md",
+"ligne": 94,
+"raison": "P1, acceptée le 24/12 : la facture des commissions est déjà réglée ; un cabinet n'a jamais de facture de PILIQI due, et cette tâche n'a rien à lire de lui.",
+"citation": "La tâche des relances et de la suspension pour impayé lit les factures de PILIQI dues par leur échéance",
+"ligne_actuelle": 94
+},
+"D32": {
+"fichier": ".claude/rules/isolation-et-lectures.md",
+"ligne": 79,
+"raison": "La gratuité sans condition ne demande aucune lecture qui l'établisse : rien à ajouter pour le cabinet ; la lecture des commissions relève de l'autre relevé.",
+"citation": "Abonnements (tâche de facturation du mois",
+"ligne_actuelle": 79
+},
+"D33": {
+"fichier": ".claude/rules/lois-a-relire.md",
+"ligne": 183,
+"raison": "S169 garde le contrat d'abonnement ; la gratuité du cabinet se relit avec W28-1 (l. 203, C33), qui vise la déontologie.",
+"citation": "contrat d'abonnement, prix, fin, paiement et conservation",
+"ligne_actuelle": 183
+},
+"D34": {
+"fichier": ".claude/rules/nouveau-piliqi.md",
+"ligne": 31,
+"raison": "Le relevé des lots range chaque section des règles dans un lot : la gratuité du cabinet (abonnements-formules.md, l. 27) va à L83, la garde « client lié », la fenêtre « Inviter un client » et le dossier au lien terminé aux lots du cabinet ; aucun lot à nommer ici pour ce relevé.",
+"citation": "réécrit L82 (compte Stripe de la société, Stripe seul) et L83 (forfait, fonctions et plafond, options, factures comptées, place des documents déposés, paiement à l'année)",
+"ligne_actuelle": 31
+},
+"N1": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Naissance du dossier à l'acceptation"
+},
+"N2": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Fenêtre « Inviter un client » et liste des invitations"
+},
+"N3": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Garde « client lié » dans un établissement du cabinet"
+},
+"N4": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Dossier au lien terminé"
+},
+"N5": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Définition de « client lié » (Q11)"
+},
+"N6": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Foyer fiscal rattaché (Q10)"
+},
+"N7": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Gratuité du cabinet, sans condition ni limite"
+},
+"N8": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Dépôts du cabinet chez un client, comptés et jamais refusés (24/12)"
+},
+"N9": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Base et contrôle de l'isolation"
+},
+"N10": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Tests d'ensemble du lot"
+},
+"PO1": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Fin du lien, provision et travail non facturé · bloquant"
+},
+"PO2": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Établissement de facturation d'un dossier né d'un lien · bloquant"
+},
+"PO3": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Natures que la place n'a jamais comptées, déposées par le cabinet · bloquant"
+},
+"PO4": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Lettre de mission et honoraires du foyer fiscal · bloquant"
+},
+"PO5": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Taille de cabinets.md · non bloquant"
+},
+"PO6": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Cabinet avant sa vérification · non bloquant"
+},
+"PO7": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Téléphone de l'invitation · non bloquant"
+},
+"PO8": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Import de relevés bancaires dans un dossier · non bloquant"
+},
+"PO9": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Équipe du foyer fiscal · non bloquant"
+},
+"PO10": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Dossier au lien terminé relié par un nouveau lien · non bloquant"
+},
+"PO11": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Ligne d'abonnement d'un cabinet gratuit · non bloquant"
+},
+"PO12": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Place du client au-delà de 100 % · non bloquant"
+},
+"PO13": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Pièces jointes du client dans un fil du cabinet · non bloquant"
+},
+"PO14": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Client lié suspendu · non bloquant"
+},
+"PO15": {
+"fichier": "",
+"ligne": "",
+"raison": "",
+"titre": "Note de la fin de la relation sur un dossier au lien terminé · non bloquant"
+}
+}

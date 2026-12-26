@@ -1,0 +1,399 @@
+{
+ "id": "saisir-une-ecriture",
+ "titre": "Saisir une écriture",
+ "page": "Écritures",
+ "partie": "societe/ecritures",
+ "moment": "mois",
+ "fonction": "Comptabilité",
+ "seul": "Vous saisissez, vous validez et vous figez les mois.",
+ "avec": "En « Tenue dans PILIQI », vous et lui. En « Tenue par mon expert-comptable », lui seul.",
+ "but": "Pour ce que PILIQI ne passe pas de lui-même : paie, écart de caisse, correction, fin d’année. Une écriture note une opération sur au moins deux lignes : au débit et au crédit.",
+ "avant": [
+  "La pièce qui prouve l’opération : facture, relevé, contrat ou votre propre calcul",
+  "Les numéros de compte à utiliser, voir « Quelle écriture pour quelle opération »"
+ ],
+ "etapes": [
+  "Dans « Écritures », « Saisir une écriture ».",
+  "Choisissez le journal, la date et la pièce.",
+  "Remplissez au moins deux lignes, jusqu’à ce que « Écart » vaille 0,00 €.",
+  "« Valider », ou « Enregistrer au brouillard » (le brouillon) pour finir plus tard.",
+  "Chaque fin de mois, validez les brouillards, puis « Figer » le mois."
+ ],
+ "groupes": [
+  {
+   "t": "L’en-tête",
+   "champs": [
+    {
+     "c": "Journal",
+     "q": "Le carnet où ranger l’écriture. « OD » pour presque tout, « IN » pour la fin d’année, « BQ01 » pour la banque.",
+     "o": "Le tableau « Quel journal ? », plus bas.",
+     "e": "OD · Opérations diverses",
+     "a": "Les journaux des ventes, des achats et des charges ne se saisissent jamais à la main."
+    },
+    {
+     "c": "Date",
+     "q": "Le jour de l’opération, dans un mois encore ouvert.",
+     "o": "La pièce.",
+     "e": "03/12/2027",
+     "a": "Si le mois est figé, l’écriture prend le premier jour du premier mois ouvert. La vraie date reste notée."
+    },
+    {
+     "c": "Pièce",
+     "q": "La preuve : un document de PILIQI, un fichier reçu, une opération bancaire ou une pièce interne.",
+     "o": "La liste « Choisir la pièce ».",
+     "e": "Pièce interne (nouvelle)",
+     "a": "Sans pièce, pas de validation. La pièce interne porte votre libellé et votre calcul."
+    }
+   ]
+  },
+  {
+   "t": "Les lignes",
+   "champs": [
+    {
+     "c": "Compte",
+     "libre": true,
+     "q": "Le numéro qui dit de quoi il s’agit : 530 la caisse, 512 la banque, 626 la poste et le téléphone.",
+     "o": "Le « Plan de comptes » (la liste des numéros).",
+     "e": "658",
+     "a": "Vérifiez le nom qui s’affiche à côté du numéro."
+    },
+    {
+     "c": "Auxiliaire",
+     "libre": true,
+     "q": "Le nom du client ou du fournisseur. Obligatoire sur un compte de tiers comme 411 (clients) ou 401 (fournisseurs).",
+     "o": "La facture.",
+     "e": "Opérateur Mobile Exemple",
+     "a": "Laissez vide pour la banque ou la caisse."
+    },
+    {
+     "c": "Libellé",
+     "libre": true,
+     "q": "Une phrase qui explique la ligne, avec la date ou le nom utile.",
+     "o": "La pièce.",
+     "e": "Écart de caisse de Paris du 30/11",
+     "a": "« Divers » ne vous dira plus rien l’an prochain."
+    },
+    {
+     "c": "Débit",
+     "libre": true,
+     "q": "La colonne de gauche : où va l’argent, ou ce qu’est la dépense.",
+     "o": "Le tableau « Débit ou crédit ? », plus bas.",
+     "e": "8,60",
+     "a": "Une ligne a un seul côté : débit ou crédit, jamais les deux."
+    },
+    {
+     "c": "Crédit",
+     "libre": true,
+     "q": "La colonne de droite : d’où vient l’argent, ou ce qu’est la recette.",
+     "o": "Le même tableau.",
+     "e": "8,60",
+     "a": "Les deux totaux doivent être égaux au centime."
+    }
+   ]
+  },
+  {
+   "t": "Un compte qui n’existe pas encore",
+   "champs": [
+    {
+     "c": "Intitulé",
+     "q": "PILIQI vous dit que le compte n’est pas au plan. Donnez-lui un nom, puis « Ouvrir ce compte ».",
+     "o": "Ce que vous voulez suivre à part.",
+     "e": "Fournitures de bureau · Paris 11e",
+     "a": "Ouvrez-le seulement si le compte proposé par PILIQI ne suffit pas."
+    }
+   ]
+  },
+  {
+   "t": "Après la saisie",
+   "champs": [
+    {
+     "c": "Enregistrer au brouillard",
+     "libre": true,
+     "q": "Garde l’écriture sans la rendre définitive, même incomplète. Vous pouvez la modifier ou la supprimer.",
+     "o": "En bas de la fenêtre.",
+     "e": "Il manque 12,40 € au crédit",
+     "a": "Un brouillard n’apparaît dans aucun état. Validez-le ou supprimez-le."
+    },
+    {
+     "c": "Valider",
+     "libre": true,
+     "q": "Rend l’écriture définitive et lui donne son numéro.",
+     "o": "En bas de la fenêtre.",
+     "e": "OD 000016",
+     "a": "Relisez avant : une écriture validée ne se modifie ni ne se supprime."
+    },
+    {
+     "c": "Date de l’extourne",
+     "q": "Pour annuler une écriture validée : « Extourner » crée l’écriture inverse à cette date, dans un mois ouvert.",
+     "o": "La date du jour convient. Pour une écriture de fin d’année à cheval (408, 418, 486, 487) : le 1er janvier.",
+     "e": "03/12/2027",
+     "a": "Après l’extourne d’une erreur, saisissez la bonne écriture."
+    },
+    {
+     "c": "Figer le mois",
+     "libre": true,
+     "q": "Ferme le mois : plus aucune écriture n’y entre, sauf celles de fin d’année. Sinon, PILIQI le fait à la fin du mois suivant.",
+     "o": "Le bouton « Figer novembre », avec le mois.",
+     "e": "Figer novembre",
+     "a": "Validez d’abord les brouillards et passez les écritures du mois."
+    }
+   ]
+  },
+  {
+   "t": "Un modèle, pour une écriture qui revient",
+   "champs": [
+    {
+     "c": "Nom",
+     "libre": true,
+     "q": "Le nom du modèle, pour le retrouver.",
+     "o": "« Modèles d’écritures », puis « Nouveau modèle ».",
+     "e": "Salaires du mois",
+     "a": ""
+    },
+    {
+     "c": "Libellé de l’écriture",
+     "libre": true,
+     "q": "Le texte de chaque écriture faite avec ce modèle.",
+     "o": "Une phrase courte.",
+     "e": "Salaires et charges du mois",
+     "a": "Vous pouvez le changer à chaque usage."
+    },
+    {
+     "c": "Journal proposé",
+     "libre": true,
+     "q": "Le journal où va l’écriture. « OD » le plus souvent.",
+     "o": "Le tableau « Quel journal ? », plus bas.",
+     "e": "OD",
+     "a": ""
+    },
+    {
+     "c": "Compte et Sens",
+     "libre": true,
+     "q": "Pour chaque ligne, le compte et le côté : débit ou crédit.",
+     "o": "Le chapitre « Quelle écriture pour quelle opération ».",
+     "e": "641 au débit",
+     "a": "Jamais de TVA déductible (4456…) dans un modèle : une facture qui en porte se saisit dans « Charges »."
+    },
+    {
+     "c": "Montant",
+     "libre": true,
+     "q": "« Fixe » : toujours la même somme. « À saisir » : vous l’écrivez chaque mois. « Équilibre » : PILIQI calcule la différence.",
+     "o": "Ce qui change ou non d’un mois à l’autre.",
+     "e": "641, 645 et 421 : à saisir · 431 : équilibre",
+     "a": "Une seule ligne « Équilibre » par modèle."
+    },
+    {
+     "c": "Depuis un modèle",
+     "libre": true,
+     "q": "Le bouton qui sert le modèle : choisissez-le, vérifiez la date et les sommes, puis « Créer le brouillard ».",
+     "o": "Page « Écritures ».",
+     "e": "Salaires de novembre",
+     "a": "L’écriture reste au brouillard : elle se valide avec sa pièce."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Débit ou crédit ?",
+   "tete": [
+    "Compte",
+    "Au débit (gauche)",
+    "Au crédit (droite)"
+   ],
+   "lignes": [
+    [
+     "Banque (512), caisse (530)",
+     "L’argent entre",
+     "L’argent sort"
+    ],
+    [
+     "Dépense (comptes commençant par 6)",
+     "La dépense augmente",
+     "La dépense est annulée"
+    ],
+    [
+     "Vente (comptes commençant par 7)",
+     "La vente est annulée",
+     "La vente augmente"
+    ],
+    [
+     "Client (411)",
+     "Il vous doit plus",
+     "Il vous a payé"
+    ],
+    [
+     "Fournisseur (401)",
+     "Vous le payez",
+     "Vous lui devez plus"
+    ]
+   ]
+  },
+  {
+   "t": "Quel journal ?",
+   "tete": [
+    "Journal",
+    "Pour quoi"
+   ],
+   "lignes": [
+    [
+     "OD · Opérations diverses",
+     "Corrections, écart de caisse, écritures diverses"
+    ],
+    [
+     "IN · Inventaire",
+     "Fin d’année : stock, amortissements"
+    ],
+    [
+     "BQ01 · Banque 1",
+     "Une opération de banque sans relevé importé. Sinon, classez la ligne dans « Banque »"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Il manque 8,60 € dans la caisse",
+   "champs": [
+    [
+     "Journal",
+     "OD · Opérations diverses"
+    ],
+    [
+     "Date",
+     "03/12/2027"
+    ],
+    [
+     "Pièce",
+     "Pièce interne"
+    ],
+    [
+     "Libellé",
+     "Écart de caisse de Paris du 30/11"
+    ]
+   ],
+   "ecriture": [
+    [
+     "658",
+     "Écart de caisse de Paris du 30/11",
+     "8,60",
+     ""
+    ],
+    [
+     "530",
+     "Caisse",
+     "",
+     "8,60"
+    ]
+   ],
+   "note": "Débit 658 : la perte est une dépense. Crédit 530 : la caisse diminue."
+  },
+  {
+   "t": "45 € de frais postaux rangés par erreur en réparations",
+   "champs": [
+    [
+     "Journal",
+     "OD · Opérations diverses"
+    ],
+    [
+     "Date",
+     "28/10/2027"
+    ],
+    [
+     "Libellé",
+     "Frais postaux d’octobre"
+    ]
+   ],
+   "ecriture": [
+    [
+     "626",
+     "Frais postaux",
+     "45,00",
+     ""
+    ],
+    [
+     "615",
+     "Entretien et réparations",
+     "",
+     "45,00"
+    ]
+   ],
+   "note": "Débit 626 : la vraie dépense. Crédit 615 : on retire la fausse. Octobre étant figé, l’écriture prend le 01/11/2027."
+  },
+  {
+   "t": "Matières premières : 1 200 € au début de l’année, 1 500 € au 31 décembre",
+   "champs": [
+    [
+     "Journal",
+     "IN · Inventaire"
+    ],
+    [
+     "Date",
+     "31/12/2027"
+    ],
+    [
+     "Pièce",
+     "Pièce interne : comptage"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6031",
+     "Stock du début annulé",
+     "1 200,00",
+     ""
+    ],
+    [
+     "31",
+     "Stock du début annulé",
+     "",
+     "1 200,00"
+    ],
+    [
+     "31",
+     "Stock compté à la fin",
+     "1 500,00",
+     ""
+    ],
+    [
+     "6031",
+     "Stock compté à la fin",
+     "",
+     "1 500,00"
+    ]
+   ],
+   "note": "On retire le stock du début, puis on écrit celui de la fin. Sans stock au début, les deux dernières lignes suffisent. Cette écriture ne s’extourne jamais."
+  }
+ ],
+ "hors": [],
+ "suite": [
+  "L’écriture validée apparaît dans la liste du mois, le grand livre et la balance.",
+  "« Télécharger le livre-journal » donne les écritures du mois en PDF.",
+  "PILIQI annonce dans « À faire », cinq jours avant, un mois qu’il va figer."
+ ],
+ "regles": [
+  "CPT19",
+  "CPT17",
+  "CPT25",
+  "CPT27",
+  "CPT28",
+  "CPT29",
+  "CPT30",
+  "CPT31",
+  "CPT32",
+  "CPT33",
+  "CPT34",
+  "CPT59",
+  "CCB32",
+  "CCB56",
+  "CCB57",
+  "CCB31",
+  "CPT81"
+ ],
+ "ecrans": [
+  "721",
+  "722",
+  "728",
+  "730"
+ ]
+}

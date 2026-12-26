@@ -1,0 +1,116 @@
+Ventes et achats · encaissements
+Annotation de maquette · ne se code pas
+Modernisé · Journal « Encaissements » de Lebrun Mobile (écran 145), un filtre par mode de paiement.
+Q14.1, recommandation appliquée (a) · quatre journaux qui suivent ceux de la comptabilité : « Ventes » (factures, tickets réunis par clôture du jour, avoirs des clients), « Achats » (factures d'achat, rachats, factures du dépôt-vente, avoirs fournisseur), « Encaissements » (un filtre par mode) et « Clôtures de caisse » ; chaque ligne dit son code de journal (VT-FDF, AC-NTE, CA-ESP-LYN) ; l'onglet « Avoirs » disparaît (cabinets.md, ligne des journaux).
+Changé · le bandeau « Écran proposé par le cahier des charges » n'est plus montré, le mot de l'ancienne image pour les établissements est remplacé par « établissements » (F3.4) ; l'écran passe au style de l'espace du cabinet : en-tête du dossier, trois vues en boutons, barre exercice, mois et établissement, journaux en onglets à puces de nombre, tableau qui devient des fiches au téléphone.
+Changé · un encaissement dit son mode et son code de journal (CA-ESP-LYN espèces, CA-CB-LYN carte bancaire) ; les encaissements ne sont plus un onglet de plus mais un journal à part entière.
+Ajout · filtre par mode : Tous les modes, Espèces, Carte bancaire, Virement, Chèque.
+F14.7 · les encaissements entrent dans le suivi des pièces : chaque pièce encaissée y a sa ligne (voir R14.1-suivi-des-pieces).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 08/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 8
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Ventes 120 Achats 14 Encaissements 158 Clôtures de caisse 26
+Tous les modes Espèces Carte bancaire Virement Chèque
+Encaissements · novembre 2027 CA
+Exporter Préparer le ZIP du mois
+Date Pièce Journal Mode Libellé Montant
+01/11/2027
+T-LYN-2027-5012 Lyon 3e · Guillotière
+CA-CB-LYN
+Carte bancaire
+Ticket au comptoir
+249,00 €
+01/11/2027
+T-LYN-2027-5013 Lyon 3e · Guillotière
+CA-ESP-LYN
+Espèces
+Ticket au comptoir
+59,90 €
+02/11/2027
+FAC-LYN-2027-0118 Lyon 3e · Guillotière
+CA-VIR-LYN
+Virement
+Facture réglée
+890,00 €
+02/11/2027
+T-LYN-2027-5021 Lyon 3e · Guillotière
+CA-CB-LYN
+Carte bancaire
+Ticket au comptoir
+129,00 €
+03/11/2027
+T-LYN-2027-5030 Lyon 3e · Guillotière
+CA-ESP-LYN
+Espèces
+Ticket au comptoir
+19,90 €
+03/11/2027
+T-LYN-2027-5031 Lyon 3e · Guillotière
+CA-CB-LYN
+Carte bancaire
+Ticket au comptoir
+319,00 €
+04/11/2027
+T-LYN-2027-5044 Lyon 3e · Guillotière
+CA-ESP-LYN
+Espèces
+Ticket au comptoir
+49,00 €
+04/11/2027
+T-LYN-2027-5046 Lyon 3e · Guillotière
+CA-CHQ-LYN
+Chèque
+Facture réglée
+460,00 €
+Total · 158 encaissements 46 820,10 €
+Afficher les 42 lignes suivantes de la page Page 1 sur 4

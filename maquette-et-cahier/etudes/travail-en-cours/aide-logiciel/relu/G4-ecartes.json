@@ -1,0 +1,28 @@
+{
+ "acces/connexion": {
+  "J’ai lu": "rappel du secret professionnel, réservé aux membres d’un cabinet",
+  "Se connecter": "expliqué par la question ajoutée plus-me-connecter",
+  "Choisir mon mot de passe": "expliqué par la question ajoutée plus-me-connecter",
+  "Me déconnecter": "expliqué par la question ajoutée plus-me-connecter",
+  "Accepter et continuer": "expliqué par la question ajoutée plus-conditions-generales-changent",
+  "Enregistrer et continuer": "expliqué par la question ajoutée plus-nouveau-mot-de-passe-impose"
+ },
+ "societe/tableau-de-bord": {
+  "Fermer l’accès": "porte sur un accès de l’éditeur, que l’aide ne décrit pas",
+  "Garder": "expliqué par la question ajoutée plus-responsable-nomme-par-administrateur",
+  "Annuler la nomination": "expliqué par la question ajoutée plus-responsable-nomme-par-administrateur",
+  "Confirmer (compte bancaire d’un fournisseur)": "expliqué par la question ajoutée plus-compte-bancaire-fournisseur-verifier",
+  "Vérifié après appel": "expliqué par la question ajoutée plus-compte-bancaire-fournisseur-verifier",
+  "Confirmer (fin de l’exercice en cours)": "expliqué par la question ajoutée plus-confirmer-fin-exercice",
+  "C’est vérifié (documents émis en franchise)": "expliqué par la question ajoutée plus-documents-emis-en-franchise",
+  "J’ai compris": "expliqué par la question ajoutée plus-passage-au-regime-reel",
+  "Refuser l’invitation": "expliqué par la question ajoutée plus-invitation-cabinet-refuser"
+ },
+ "societe/verification": {
+  "Valider (code d’une procédure de l’éditeur)": "procédure de l’éditeur, hors du parcours d’un client",
+  "Revérifier auprès de l’INSEE": "expliqué par la question ajoutée plus-etablissement-controle-en-attente"
+ },
+ "acces/profil": {
+  "Désactiver": "expliqué par la question ajoutée plus-desactiver-double-authentification"
+ }
+}

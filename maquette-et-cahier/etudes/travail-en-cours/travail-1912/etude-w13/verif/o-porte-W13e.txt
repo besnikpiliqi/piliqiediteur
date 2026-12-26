@@ -1,0 +1,22 @@
+W13e : 7 pages ; 0 problèmes ; 2 avertissements ; base f6f8bcbb ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 23, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W13)
+  à relire données fixes : 1 ligne(s) « États illustratifs du lot W13 » ajoutée(s) à la fin
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W13) : maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (2313), maquette-et-cahier/maquette/ (1)
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notifi… [l'élément entier trois] · N23.8-compte-de-la-societe-branche.html
+  hors porte l. 452 : La carte du compte reste où elle est. [compte où elle] · N23.8-compte-de-la-societe-branche.html
+  hors porte l. 456 : Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les menti… [mentions bande] · N23.8-compte-de-la-societe-branche.html
+  hors porte l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notifi… [l'élément entier trois] · N23.8-compte-de-la-societe-non-branche.html
+  hors porte l. 452 : La carte du compte reste où elle est. [compte où elle] · N23.8-compte-de-la-societe-non-branche.html
+  hors porte l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notifi… [l'élément entier trois] · N23.8-compte-de-la-societe-poste-reconnu.html
+  hors porte l. 452 : La carte du compte reste où elle est. [compte où elle] · N23.8-compte-de-la-societe-poste-reconnu.html
+  hors porte l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notifi… [l'élément entier trois] · N23.8-fenetre-brancher-le-compte-de-la-societe.html
+  hors porte l. 452 : La carte du compte reste où elle est. [compte où elle] · N23.8-fenetre-brancher-le-compte-de-la-societe.html
+  hors porte l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notifi… [l'élément entier trois] · N23.8-fenetre-couper-le-compte-de-la-societe.html
+  hors porte l. 452 : La carte du compte reste où elle est. [compte où elle] · N23.8-fenetre-couper-le-compte-de-la-societe.html
+  hors porte l. 456 : Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les menti… [mentions bande] · N23.8-fenetre-couper-le-compte-de-la-societe.html
+  hors porte l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notifi… [l'élément entier trois] · N23.8-fenetre-double-authentification.html
+  hors porte l. 452 : La carte du compte reste où elle est. [compte où elle] · N23.8-fenetre-double-authentification.html
+  hors porte l. 452 : Retiré : l'élément entier `<div class="cx-tabs p21-t" role="tablist">…</div>` et ses trois boutons « Compte », « Notifi… [l'élément entier trois] · N23.12-compte-d-un-etablissement.html
+  hors porte l. 452 : La carte du compte reste où elle est. [compte où elle] · N23.12-compte-d-un-etablissement.html
+  hors porte l. 456 : Retiré : la rangée `<div><span>Dernière notification reçue</span><b>…</b></div>` de la carte (une à l'écran ; les menti… [mentions bande] · N23.12-compte-d-un-etablissement.html
+  hors porte l. 459 (ligne du lot) : La galerie de la partie 23 ne nomme pas les onglets : elle ne change pas.

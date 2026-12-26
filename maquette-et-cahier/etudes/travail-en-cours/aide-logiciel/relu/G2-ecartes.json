@@ -1,0 +1,19 @@
+{
+ "etablissement/factures": {
+  "Contre-passer": "expliqué par plus-encaisser-ou-annuler-paiement",
+  "Créer le lien": "expliqué par plus-lien-de-paiement-facture",
+  "Créer un nouveau lien": "expliqué par plus-lien-de-paiement-facture",
+  "Encaisser": "expliqué par plus-encaisser-ou-annuler-paiement",
+  "Encaisser la retenue": "expliqué par plus-encaisser-retenue-garantie",
+  "Retirer le lien": "expliqué par plus-lien-de-paiement-facture",
+  "Signaler un départ sans paiement": "expliqué par plus-depart-sans-paiement",
+  "Transformer en facture": "expliqué par plus-ticket-en-facture",
+  "Émettre la facture (réservation non honorée)": "expliqué par plus-reservation-non-honoree"
+ },
+ "etablissement/avoirs": {
+  "Envoyer par e-mail": "expliqué par plus-envoyer-avoir-email"
+ },
+ "etablissement/paiements": {
+  "Envoyer": "expliqué par plus-envoyer-lien-depuis-paiements"
+ }
+}

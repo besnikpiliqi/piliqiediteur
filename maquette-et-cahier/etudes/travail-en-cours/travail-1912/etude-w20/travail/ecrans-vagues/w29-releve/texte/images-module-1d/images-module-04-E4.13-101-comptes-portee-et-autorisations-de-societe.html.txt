@@ -1,0 +1,85 @@
+Comptes · portée et autorisations de société
+Annotation de maquette · ne se code pas
+Ajout · 101 « Comptes et rôles » : la fenêtre « Modifier la portée et les autorisations de société » d'un administrateur, avec la case « Gérer les fournisseurs de la société » (comptes-et-equipe.md l. 37 ; comptes-et-equipe.md l. 95 ; catalogue.md l. 89).
+Ajout · « Gérer les fournisseurs de la société » ouvre la page « Fournisseurs » de l'espace de la société, son entrée de menu, le compte bancaire et les documents des fiches ; les achats et avoirs ne se lisent que pour les établissements de sa portée (catalogue.md l. 89 ; catalogue.md l. 102 ; ecrans.md l. 92).
+Ajout · la fenêtre envoie la portée et les cases lues à son ouverture ; si elles ont changé depuis, l'enregistrement est refusé sans rien écrire : « Ces autorisations ont changé depuis l'ouverture de la fenêtre. Fermez-la et rouvrez-la pour voir leur état. » (comptes-et-equipe.md l. 95).
+Retiré · la fenêtre « Suspendre » de la page de départ, qui n'appartient pas à cet état.
+Changé · couleur du bouton « Suspendre » de la fiche, derrière la fenêtre, au contraste AA : fond orange 500 → orange 700 (2,15:1 → 5,02:1 ; ecrans.md l. 64 et l. 65).
+Changé · couleur du badge « Actif » de la fiche, derrière la fenêtre, au contraste AA : texte vert 600 → vert 700 (3,15:1 → 4,79:1 ; ecrans.md l. 64 et l. 65).
+Repris · l'en-tête, le menu, la fiche de L. Fontaine et les couleurs de images-module-22-E22.8-101-comptes-suspendre-un-compte-jetons, avec les corrections que dit sa bande.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Comptes
+L. Fontaine
+L. Fontaine
+Redonner l'accès
+Modifier sa portée et ses autorisations de société
+Changer de rôle
+Transmettre la propriété
+Suspendre
+Retirer de la société
+Nom
+L. Fontaine
+Identifiant de connexion
+73019482
+Adresse e-mail de contact
+[adresse masquée]
+Rôle dans la société
+Administrateur
+Statut
+Actif
+Mot de passe
+Choisi par la personne
+Dernière connexion
+le 02/12/2027 à 18:20
+Établissements
+Établissement
+Rôle
+Autorisations
+Tous les établissements, présents et futurs
+Administrateur
+Tous les droits de gestion de l'établissement, sans la vente
+Autorisations de société
+Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir
+Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l'accès (un responsable a tous les droits de son établissement)
+Paramètres de la société : identité légale, siège, TVA et fin d'exercice (avec tous les établissements)
+Accès : redonner l'accès aux vendeurs et aux observateurs de ses établissements (la personne présente choisit son mot de passe ; absente, il redevient son identifiant)
+Modifier la portée et les autorisations de société
+L. Fontaine · Administrateur
+Accès aux établissements
+[CHAMP tous] Tous les établissements, présents et futurs
+[CHAMP selection] Une sélection d'établissements
+Autorisations de société
+[CASE cochee] Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir
+[CASE cochee] Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur redonner l'accès (un responsable a tous les droits de son établissement)
+[CASE cochee] Paramètres de la société : identité légale, siège, TVA et fin d'exercice (avec tous les établissements)
+[CASE cochee] Accès : redonner l'accès aux vendeurs et aux observateurs de ses établissements (la personne présente choisit son mot de passe ; absente, il redevient son identifiant)
+[CASE cochee] Gérer les fournisseurs de la société Créer, modifier, archiver et restaurer les fiches des fournisseurs, avec leur compte bancaire et leurs documents ; voir les achats et les avoirs des établissements de sa portée.
+[CHAMP 7a2498da-79cd-4fb7-b79f-fa0d950eaef9] [CHAMP ]
+Annuler
+Enregistrer

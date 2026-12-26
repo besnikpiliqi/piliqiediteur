@@ -1,0 +1,7 @@
+Draw lot LOT of the PILIQI mock-up (HTML pages, in French). Time yourself (`date -u` at start and end).
+
+Read `/tmp/claude-0/s/776445562285/scratchpad/etude-w15/consignes-w15.md` in full first, then follow it exactly for lot LOT only: its general sections (interdits, ce qui guide le dessin, façons, bande, captures et LISEZMOI, porte, ordre des lots, ordre de travail) and the section « Lot LOT ». Read each rule it cites in `/home/user/piliqiediteur/.claude/rules/`, read-only. The baseline `controles/resultats/base-W15` already exists; the plan `etude-w15/plan.json` is up to date.
+
+Other drawers work on the other W15 lots at the same time; never touch their pages or galleries. Write nothing outside the pages of your lot, its galleries, its LISEZMOI and the capture folder of your lot. No git command that writes. Do not visit any website.
+
+End with the porte at 0 problème, then your short report in French, as the section « Ton compte rendu » says.

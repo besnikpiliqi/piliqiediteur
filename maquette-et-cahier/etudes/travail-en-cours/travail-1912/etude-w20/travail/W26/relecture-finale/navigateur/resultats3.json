@@ -1,0 +1,82 @@
+[
+ {
+  "g": "impots",
+  "nn": "14",
+  "page": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "zone": "menu",
+  "libelle": "Impôts et taxes",
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "TVA",
+   "h1": "TVA",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-65",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-17-201",
+  "arrivee": "17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Impôts et taxes",
+   "h1": "Impôts et taxes",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare au lieu de 17:N17.10-impots-et-taxes-expert-comptable-declare"
+ },
+ {
+  "g": "C3",
+  "nn": "14",
+  "page": "N14.2-tva-ca3-notee-vue-expert-comptable-declare",
+  "zone": "menu",
+  "libelle": "Contrôles",
+  "regle": "meme-compte",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "TVA",
+   "h1": "TVA",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-65",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.9-controles-de-la-comptabilite-expert-comptable-declare.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-17-196",
+  "arrivee": "17:N17.9-controles-de-la-comptabilite-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Contrôles",
+   "h1": "Contrôles",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ }
+]

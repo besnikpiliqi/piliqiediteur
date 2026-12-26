@@ -1,0 +1,807 @@
+{
+ "lot": "W20k",
+ "ecrans": [
+  {
+   "id": "E106",
+   "ecran": "PDF de la clôture du mois ou de l’exercice (CLM / CLE)",
+   "page_nouvelle": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+   "dossier": "images-module-06",
+   "nb_boutons": 5,
+   "parties": {
+    "06": 5
+   },
+   "depart": {
+    "page": "N6.5-fiche-d-un-mois",
+    "chemin": "images-module-06/N6.5-fiche-d-un-mois.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Télécharger le PDF",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le fichier de la clôture n’est dessiné nulle part ; le code le sait par la fiche : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "06",
+     "page": "N6.5-fiche-d-un-exercice",
+     "libelle": "Télécharger le PDF",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "N6.5-fin-anticipee",
+     "libelle": "Télécharger le PDF",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "N6.5-fiche-d-un-mois-signature-intacte",
+     "libelle": "Télécharger le PDF",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "N6.5-fiche-d-un-mois-rupture-trouvee",
+     "libelle": "Télécharger le PDF",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E107",
+   "ecran": "Liste des modèles de factures répétées",
+   "page_nouvelle": "N6.13-modeles-repetes",
+   "dossier": "images-module-06",
+   "nb_boutons": 5,
+   "parties": {
+    "06": 5
+   },
+   "depart": {
+    "page": "E6.2-factures-nature-et-recherche",
+    "chemin": "images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Modèles répétés",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page dessinée ne montre ce que fait ce bouton (pages de la partie retirées de la galerie) : manque pour le code",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "06",
+     "page": "E6.2-factures-puces-transforme-et-cheque-impaye",
+     "libelle": "Modèles répétés",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "E6.2-factures-liste-vide",
+     "libelle": "Modèles répétés",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "E6.2-factures-lecture-seule",
+     "libelle": "Modèles répétés",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "F6.12-factures-sans-encadre-propose",
+     "libelle": "Modèles répétés",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ],
+   "page_nouvelle_w20": "N6.2-liste-modeles-factures-repetees",
+   "raccord": "copie d’une page existante du 19/12 retirée ; le bouton mène à la page existante"
+  },
+  {
+   "id": "E108",
+   "ecran": "PDF du ticket Z d’une journée",
+   "page_nouvelle": "N6.7-pdf-ticket-z-journee",
+   "dossier": "images-module-06",
+   "nb_boutons": 5,
+   "parties": {
+    "06": 5
+   },
+   "depart": {
+    "page": "E6.7-fiche-cloture-contenu",
+    "chemin": "images-module-1d/images-module-06-E6.7-fiche-cloture-contenu.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Télécharger le PDF",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le fichier du ticket Z n’est dessiné nulle part ; le code le sait par la fiche de la clôture : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "06",
+     "page": "E6.7-fiche-cloture-documents-et-ereporting",
+     "libelle": "Télécharger le PDF",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "E6.7-fiche-cloture-dimanche-a-zero",
+     "libelle": "Télécharger le PDF",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "F6.9-fiche-cloture-pour-information",
+     "libelle": "Télécharger le PDF",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "F6.16-fiche-cloture-numero-sur-six-chiffres",
+     "libelle": "Télécharger le PDF",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E149",
+   "ecran": "PDF de l’attestation de l’éditeur pour l’établissement",
+   "page_nouvelle": "N6.7-pdf-attestation-editeur-etablissement",
+   "dossier": "images-module-06",
+   "nb_boutons": 3,
+   "parties": {
+    "06": 3
+   },
+   "depart": {
+    "page": "N6.7-attestation-a-signer",
+    "chemin": "images-module-06/N6.7-attestation-a-signer.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Télécharger l’attestation (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le fichier téléchargé n’est dessiné nulle part ; le code le sait par l’écran de l’attestation : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "06",
+     "page": "N6.7-attestation-signee",
+     "libelle": "Télécharger l’attestation (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "06",
+     "page": "N6.7-attestation-signee-a-la-main",
+     "libelle": "Télécharger l’attestation (PDF)",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E187",
+   "ecran": "Fichier de l’archive signée d’un exercice clos",
+   "page_nouvelle": "N6.6-fichier-archive-signee-exercice-clos",
+   "dossier": "images-module-06",
+   "nb_boutons": 2,
+   "parties": {
+    "06": 2
+   },
+   "depart": {
+    "page": "N6.6-archives-de-la-caisse",
+    "chemin": "images-module-06/N6.6-archives-de-la-caisse.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Télécharger",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le fichier téléchargé n’est dessiné nulle part ; le code le sait par la page des archives : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "06",
+     "page": "N6.6-archives-echec",
+     "libelle": "Télécharger",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E188",
+   "ecran": "Écran de la page retirée « SP16-aide-enregistrer-un-paiement-recu »",
+   "page_nouvelle": "N6.11-ecran-page-retiree-sp16-aide-enregistrer-paiemen",
+   "dossier": "images-module-06",
+   "nb_boutons": 2,
+   "parties": {
+    "06": 2
+   },
+   "depart": {
+    "page": "E6.11-paiement-titres-restaurant-et-bulle",
+    "chemin": "images-module-1d/images-module-06-E6.11-paiement-titres-restaurant-et-bulle.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "En savoir plus",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "href vers une page retirée de la galerie : plus dessinée",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "06",
+     "page": "E6.11-paiement-en-ligne-sans-compte-stripe",
+     "libelle": "En savoir plus",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E229",
+   "ecran": "PDF du volet 2 signé de l’attestation",
+   "page_nouvelle": "N6.7-pdf-volet-2-signe-attestation",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "N6.7-attestation-signee",
+    "chemin": "images-module-06/N6.7-attestation-signee.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Télécharger le volet 2 signé",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le fichier téléchargé n’est dessiné nulle part ; le code le sait par l’écran du volet signé : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E230",
+   "ecran": "PDF du reçu de paiement (série RP)",
+   "page_nouvelle": "N6.5-pdf-recu-paiement-serie-rp",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "E6.5-fiche-paiement-recu",
+    "chemin": "images-module-1d/images-module-06-E6.5-fiche-paiement-recu.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Télécharger le reçu (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le fichier du reçu n’est dessiné nulle part ; le code le sait par la fiche du paiement : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E232",
+   "ecran": "« Avoirs » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "page_nouvelle": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+    "chemin": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Avoirs",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la liste des avoirs n’est dessinée que pour H. Perrin (autre compte) ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "06:E6.10-avoir-apercu-de-l-imputation",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouvel avoir · aperçu de l’imputation du crédit"
+    },
+    {
+     "page": "06:E6.10-avoir-d-acompte",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouvel avoir · avoir d’acompte"
+    },
+    {
+     "page": "06:E6.10-avoir-detaxe",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouvel avoir · ticket avec bordereau de détaxe"
+    },
+    {
+     "page": "06:E6.10-avoir-motif-en-liste",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouvel avoir · motif en liste"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E233",
+   "ecran": "« Paiements » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "page_nouvelle": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+    "chemin": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Paiements",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la liste des paiements n’est dessinée que pour H. Perrin (autre compte) ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "06:E6.11-paiement-aucun-document-du",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau paiement · aucun document dû"
+    },
+    {
+     "page": "06:E6.11-paiement-en-ligne-choisi",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau paiement · mode « Paiement en ligne » choisi"
+    },
+    {
+     "page": "06:E6.11-paiement-en-ligne-sans-compte-stripe",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau paiement · paiement en ligne grisé, sans compte Stripe connecté"
+    },
+    {
+     "page": "06:E6.11-paiement-lecture-seule",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau paiement · établissement fermé"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E234",
+   "ecran": "« Les caisses » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "page_nouvelle": "N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+    "chemin": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Les caisses",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la seule page « Les caisses » de l’établissement est dessinée pour H. Perrin (autre compte) ; le code la sait (même écran, autorisations du propriétaire) : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Les caisses de la société · dernière clôture du jour"
+    },
+    {
+     "page": "06:E6.13-caisses-de-la-societe-ecarts-du-jour",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Les caisses de la société · écarts de caisse du jour"
+    },
+    {
+     "page": "06:E6.13-caisses-de-la-societe-z-manquant",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Les caisses de la société · ticket Z manquant"
+    },
+    {
+     "page": "06:E6.6-releves-aucune-caisse",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Les caisses · journée sans caisse"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E235",
+   "ecran": "« Clôtures de caisse » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "page_nouvelle": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+    "chemin": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Clôtures de caisse",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : les clôtures ne sont dessinées que pour H. Perrin (autre compte) ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "06:E6.7-clotures-onglets-et-archives",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Clôtures de caisse · onglets « Mois » et « Exercices », lien « Archives »"
+    },
+    {
+     "page": "06:E6.7-fiche-cloture-contenu",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’une clôture · contenu de la journée"
+    },
+    {
+     "page": "06:E6.7-fiche-cloture-dimanche-a-zero",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’une clôture · dimanche sans vente"
+    },
+    {
+     "page": "06:E6.7-fiche-cloture-documents-et-ereporting",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’une clôture · documents, e-reporting, empreinte"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E236",
+   "ecran": "« Caisse sécurisée » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "page_nouvelle": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+    "chemin": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Caisse sécurisée",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : le registre n’est dessiné que pour H. Perrin (autre compte) ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "06:E6.8-registre-attestation-et-archives",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Caisse sécurisée · liens « Attestation » et « Archives »"
+    },
+    {
+     "page": "06:E6.8-registre-chaine-rompue",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Caisse sécurisée · « Vérifier l’intégrité », chaîne rompue"
+    },
+    {
+     "page": "06:E6.8-registre-export-xlsx",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Caisse sécurisée · export XLSX"
+    },
+    {
+     "page": "06:E6.8-registre-nouveaux-evenements",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Caisse sécurisée · nouveaux événements"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E237",
+   "ecran": "« Prix de vente » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "page_nouvelle": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+    "chemin": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Prix de vente",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : le réglage (partie 05) n’est dessiné que pour H. Perrin (autre compte) ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "05:E5.9-essai-arrondi-au-dessus",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Prix de vente · l’essai arrondit au-dessus du seuil"
+    },
+    {
+     "page": "05:E5.9-prix-de-vente",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Prix de vente · seuil de revente à perte et coefficient des denrées"
+    },
+    {
+     "page": "05:E5.9-prix-de-vente-lecture-seule",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Prix de vente · compte sans l’autorisation de régler"
+    },
+    {
+     "page": "05:F5.6-formules-d-arrondi",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Prix de vente · les trois formules d’arrondi de la règle"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E238",
+   "ecran": "« Relances » de l’établissement de Montreuil vu par S. Haddad, propriétaire",
+   "page_nouvelle": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+    "chemin": "images-module-06/F6.10-fiche-ticket-sans-bouton-avoir.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Relances",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : les relances (partie 07) ne sont dessinées que pour H. Perrin (autre compte) ; manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "07:E7.5-relances-apres-cheque-impaye",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Relances · texte après un chèque rejeté"
+    },
+    {
+     "page": "07:E7.5-relances-entite-publique",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Relances · client entité publique"
+    },
+    {
+     "page": "07:E7.5-relances-texte-des-paliers",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Relances · texte de chaque palier et lien vers les relances parties"
+    },
+    {
+     "page": "07:N7.2-envois",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Envois"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E239",
+   "ecran": "Écran « LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN » du menu (YB Y. Bernard Responsable de l’établissement Lyon )",
+   "page_nouvelle": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+   "dossier": "images-module-06",
+   "nb_boutons": 1,
+   "parties": {
+    "06": 1
+   },
+   "depart": {
+    "page": "E6.15-creer-facture-ligne-exoneree",
+    "chemin": "images-module-1d/images-module-06-E6.15-creer-facture-ligne-exoneree.html",
+    "compte": "YB Y. Bernard Responsable de l’établissement Lyon 3e · Guillotière",
+    "libelle": "LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E044",
+   "ecran": "Reprise d’une commande au fournisseur dans la saisie d’une facture d’achat",
+   "page_nouvelle": "N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+   "dossier": "images-module-05",
+   "nb_boutons": 13,
+   "parties": {
+    "05": 13
+   },
+   "depart": {
+    "page": "E5.5-acquisition-ue",
+    "chemin": "images-module-1d/images-module-05-E5.5-acquisition-ue.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Reprendre une commande",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "écran des commandes au fournisseur : pages retirées de la galerie, aucune page ne le montre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "05",
+     "page": "E5.5-importation-usd",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-mentions-et-refus",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-doublon-refuse",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-doublon-averti",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-totaux-par-taux",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-totaux-tva-a-verifier",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-creer-produit",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-creer-produit-prix-impose",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-code-barres",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-escompte-franchise",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.5-tva-a-la-main",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E125",
+   "ecran": "Rattacher une fiche de produit à un modèle (déclinaisons)",
+   "page_nouvelle": "N5.2-rattacher-fiche-produit-modele-declinaisons",
+   "dossier": "images-module-05",
+   "nb_boutons": 4,
+   "parties": {
+    "05": 4
+   },
+   "depart": {
+    "page": "E5.2-fiche-produit-mouvements",
+    "chemin": "images-module-1d/images-module-05-E5.2-fiche-produit-mouvements.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Rattacher à un modèle",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "regroupement de fiches par modèle (déclinaisons taille et couleur) : aucun écran dessiné",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "05",
+     "page": "E5.2-fiche-produit-achats",
+     "libelle": "Rattacher à un modèle",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.2-fiche-produit-prix",
+     "libelle": "Rattacher à un modèle",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.2-fiche-produit-prix-a-revoir",
+     "libelle": "Rattacher à un modèle",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E148",
+   "ecran": "Liste des commandes au fournisseur",
+   "page_nouvelle": "N5.11-commandes",
+   "dossier": "images-module-05",
+   "nb_boutons": 3,
+   "parties": {
+    "05": 3
+   },
+   "depart": {
+    "page": "E5.4-liste-achats",
+    "chemin": "images-module-1d/images-module-05-E5.4-liste-achats.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Commandes",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "liste des commandes au fournisseur : pages retirées de la galerie, aucune page ne la montre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "05",
+     "page": "E5.4-liste-achats-vide",
+     "libelle": "Commandes",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "05",
+     "page": "E5.4-liste-achats-lecture-seule",
+     "libelle": "Commandes",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ],
+   "page_nouvelle_w20": "N5.4-liste-commandes-fournisseur",
+   "raccord": "copie d’une page existante du 19/12 retirée ; le bouton mène à la page existante"
+  },
+  {
+   "id": "E186",
+   "ecran": "Fenêtre « Noter le paiement » d’une facture d’achat",
+   "page_nouvelle": "N5.10-noter-le-paiement",
+   "dossier": "images-module-05",
+   "nb_boutons": 2,
+   "parties": {
+    "05": 2
+   },
+   "depart": {
+    "page": "E5.6-fiche-achat",
+    "chemin": "images-module-1d/images-module-05-E5.6-fiche-achat.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Noter le paiement",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "fenêtre « Noter le paiement » d’un achat : pages retirées de la galerie (N5.10), aucune page ne la montre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "05",
+     "page": "E5.6-fiche-achat-frais",
+     "libelle": "Noter le paiement",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ],
+   "page_nouvelle_w20": "N5.6-fenetre-noter-paiement-facture-achat",
+   "raccord": "copie d’une page existante du 19/12 retirée ; le bouton mène à la page existante"
+  },
+  {
+   "id": "E228",
+   "ecran": "Fichier PDF de l'état du stock à une date, téléchargé en pièce jointe",
+   "page_nouvelle": "N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi",
+   "dossier": "images-module-05",
+   "nb_boutons": 1,
+   "parties": {
+    "05": 1
+   },
+   "depart": {
+    "page": "E5.12-pdf-etat-du-stock",
+    "chemin": "images-module-1d/images-module-05-E5.12-pdf-etat-du-stock.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Télécharger le PDF",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "le fichier PDF se télécharge en pièce jointe, jamais affiché dans une page de PILIQI : l'aperçu est le contenu du fichier ; manque pour la maquette seulement (achats-et-stock.md l. 83)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

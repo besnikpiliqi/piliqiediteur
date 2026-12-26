@@ -1,0 +1,1012 @@
+{
+ "lot": "W27i",
+ "objet": "Menus et bulles : « Les caisses » quitte le menu de l'espace d'une société qui n'a aucune caisse au comptoir active à la date de la page (Brasserie du Quai avant le 06/12/2027, Hôtel des Tilleuls, Logistique Rivage) ; la bulle de « Je vends moi-même ici » ne promet la caisse personnelle que si l'établissement a sa caisse.",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27i/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "W27i-C1",
+   "page": "N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h",
+   "chemin": "images-module-18/N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h.html",
+   "who": "Rechercher Ctrl K 1 SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C2",
+   "page": "images-module-2c-VS1-verification-administrateur-attente",
+   "chemin": "images-module-1c/images-module-2c-VS1-verification-administrateur-attente.html",
+   "who": "Rechercher Ctrl K 1 JB J. Bonnet Administrateur · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C3",
+   "page": "images-module-2c-VS1-verification-administrateur-valide",
+   "chemin": "images-module-1c/images-module-2c-VS1-verification-administrateur-valide.html",
+   "who": "JB J. Bonnet Administrateur · SAS Brasserie du",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C4",
+   "page": "images-module-18-E18.4-associes-et-dividendes-distribution-et-2777",
+   "chemin": "images-module-1d/images-module-18-E18.4-associes-et-dividendes-distribution-et-2777.html",
+   "who": "Rechercher Ctrl K 1 SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C5",
+   "page": "images-module-2-V1-premieres-etapes",
+   "chemin": "images-module-1d/images-module-2-V1-premieres-etapes.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C6",
+   "page": "images-module-2-V2-verification-attente",
+   "chemin": "images-module-1d/images-module-2-V2-verification-attente.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C7",
+   "page": "images-module-2-V3-verification-valide",
+   "chemin": "images-module-1d/images-module-2-V3-verification-valide.html",
+   "who": "EG É. Garnier Propriétaire · SAS Brasserie du",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C8",
+   "page": "images-module-2-V5-nouveau-courrier",
+   "chemin": "images-module-1d/images-module-2-V5-nouveau-courrier.html",
+   "who": "Rechercher Ctrl K 1 JL J. Lambert Propriétaire · SARL Garage Lambert",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C9",
+   "page": "images-module-2b-V1-premieres-etapes-v2",
+   "chemin": "images-module-1d/images-module-2b-V1-premieres-etapes-v2.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C10",
+   "page": "images-module-2c-VS1-verification-administrateur-attente",
+   "chemin": "images-module-1d/images-module-2c-VS1-verification-administrateur-attente.html",
+   "who": "Rechercher Ctrl K 1 JB J. Bonnet Administrateur · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C11",
+   "page": "images-module-2c-VS1-verification-administrateur-valide",
+   "chemin": "images-module-1d/images-module-2c-VS1-verification-administrateur-valide.html",
+   "who": "JB J. Bonnet Administrateur · SAS Brasserie du",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C12",
+   "page": "V1-premieres-etapes",
+   "chemin": "images-module-2/V1-premieres-etapes.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C13",
+   "page": "V2-verification-attente",
+   "chemin": "images-module-2/V2-verification-attente.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C14",
+   "page": "V3-verification-valide",
+   "chemin": "images-module-2/V3-verification-valide.html",
+   "who": "EG É. Garnier Propriétaire · SAS Brasserie du",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C15",
+   "page": "V5-nouveau-courrier",
+   "chemin": "images-module-2/V5-nouveau-courrier.html",
+   "who": "Rechercher Ctrl K 1 JL J. Lambert Propriétaire · SARL Garage Lambert",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C16",
+   "page": "N24.1-abonnement-a-l-annee",
+   "chemin": "images-module-24/N24.1-abonnement-a-l-annee.html",
+   "who": "SR S. Renaud Propriétaire · SARL Hôtel des",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C17",
+   "page": "N24.1-abonnement-annee-qui-se-renouvelle",
+   "chemin": "images-module-24/N24.1-abonnement-annee-qui-se-renouvelle.html",
+   "who": "SR S. Renaud Propriétaire · SARL Hôtel des",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C18",
+   "page": "N24.1-abonnement-au-dela-du-nombre",
+   "chemin": "images-module-24/N24.1-abonnement-au-dela-du-nombre.html",
+   "who": "SR S. Renaud Propriétaire · SARL Hôtel des",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C19",
+   "page": "N24.1-abonnement-nombre-de-factures-proche",
+   "chemin": "images-module-24/N24.1-abonnement-nombre-de-factures-proche.html",
+   "who": "SR S. Renaud Propriétaire · SARL Hôtel des",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C20",
+   "page": "N24.10-prendre-plus-de-factures-a-l-annee",
+   "chemin": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html",
+   "who": "SR S. Renaud Propriétaire · SARL Hôtel des",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C21",
+   "page": "N24.12-a-faire-nombre-de-factures",
+   "chemin": "images-module-24/N24.12-a-faire-nombre-de-factures.html",
+   "who": "Rechercher Ctrl K 1 SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C22",
+   "page": "N24.13-revenir-au-mois-fenetre",
+   "chemin": "images-module-24/N24.13-revenir-au-mois-fenetre.html",
+   "who": "SR S. Renaud Propriétaire · SARL Hôtel des",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C23",
+   "page": "N24.4-resilier-a-l-annee",
+   "chemin": "images-module-24/N24.4-resilier-a-l-annee.html",
+   "who": "SR S. Renaud Propriétaire · SARL Hôtel des",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C24",
+   "page": "N24.6-facture-de-l-annee",
+   "chemin": "images-module-24/N24.6-facture-de-l-annee.html",
+   "who": "Rechercher Ctrl K 1 SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C25",
+   "page": "N24.6-facture-factures-au-dela",
+   "chemin": "images-module-24/N24.6-facture-factures-au-dela.html",
+   "who": "Rechercher Ctrl K 1 SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C26",
+   "page": "N24.6-facture-hausse-en-cours-d-annee",
+   "chemin": "images-module-24/N24.6-facture-hausse-en-cours-d-annee.html",
+   "who": "Rechercher Ctrl K 1 SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C27",
+   "page": "V1-premieres-etapes-v2",
+   "chemin": "images-module-2b/V1-premieres-etapes-v2.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C28",
+   "page": "V2-verification-courrier-impossible",
+   "chemin": "images-module-2b/V2-verification-courrier-impossible.html",
+   "who": "Rechercher Ctrl K 1 EG É. Garnier Propriétaire · SAS Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C29",
+   "page": "VS1-verification-administrateur-attente",
+   "chemin": "images-module-2c/VS1-verification-administrateur-attente.html",
+   "who": "Rechercher Ctrl K 1 JB J. Bonnet Administrateur · Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C30",
+   "page": "VS1-verification-administrateur-valide",
+   "chemin": "images-module-2c/VS1-verification-administrateur-valide.html",
+   "who": "JB J. Bonnet Administrateur · Brasserie du Quai",
+   "ce_qui_change": "Le menu de l'espace de la société perd « Les caisses » : la société n'a aucune caisse au comptoir active à la date de la page. Le reste du menu ne bouge pas.",
+   "raison": "caisse-et-clotures.md l. 123 (sans caisse active, la caisse sécurisée reste : « Registre sécurisé », « Clôtures ») et l. 132 (aucun ticket, clôture d'elle-même à minuit, espèces « Hors des caisses »)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Les caisses"
+    }
+   ],
+   "doit_apparaitre": []
+  },
+  {
+   "id": "W27i-C31",
+   "page": "A-creation-etape-3",
+   "chemin": "images-module-1/A-creation-etape-3.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C32",
+   "page": "B-autorisations-observateur",
+   "chemin": "images-module-1/B-autorisations-observateur.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C33",
+   "page": "B-autorisations-vendeur-occasion",
+   "chemin": "images-module-1/B-autorisations-vendeur-occasion.html",
+   "who": "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C34",
+   "page": "B-autorisations-vendeur",
+   "chemin": "images-module-1/B-autorisations-vendeur.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C35",
+   "page": "B-cocher-je-vends",
+   "chemin": "images-module-1/B-cocher-je-vends.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C36",
+   "page": "B-equipe",
+   "chemin": "images-module-1/B-equipe.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C37",
+   "page": "C1-refus-caisse-ouverte",
+   "chemin": "images-module-1/C1-refus-caisse-ouverte.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C38",
+   "page": "C2-refus-mot-de-passe",
+   "chemin": "images-module-1/C2-refus-mot-de-passe.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C39",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "chemin": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C40",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "chemin": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C41",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "chemin": "images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir-apres.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C42",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "chemin": "images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C43",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "chemin": "images-module-1/N1-reactiver-compte-suspendu-confirmation-apres.html",
+   "who": "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C44",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "chemin": "images-module-1/N1-reactiver-compte-suspendu-confirmation.html",
+   "who": "SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C45",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "chemin": "images-module-1/N1-retirer-compte-societe-confirmation-apres.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C46",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "chemin": "images-module-1/N1-retirer-compte-societe-confirmation.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C47",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "chemin": "images-module-1/N1-suspendre-compte-etablissement-confirmation-apres.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C48",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "chemin": "images-module-1/N1-suspendre-compte-etablissement-confirmation.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C49",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "chemin": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C50",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "chemin": "images-module-1b/N1.3-equipe-redonner-l-acces.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C51",
+   "page": "images-module-1-A-creation-etape-3",
+   "chemin": "images-module-1d/images-module-1-A-creation-etape-3.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C52",
+   "page": "images-remises-p1-p2-A-creation-bulle",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation-bulle.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C53",
+   "page": "images-remises-p1-p2-A-creation-etape-1",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation-etape-1.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C54",
+   "page": "images-remises-p1-p2-A-creation-etape-3",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation-etape-3.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C55",
+   "page": "images-remises-p1-p2-A-creation-etape-4",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation-etape-4.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C56",
+   "page": "images-remises-p1-p2-A-creation",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C57",
+   "page": "images-remises-p1-p2-B-cocher-je-vends",
+   "chemin": "images-module-1d/images-remises-p1-p2-B-cocher-je-vends.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C58",
+   "page": "images-remises-p1-p2-B-equipe",
+   "chemin": "images-module-1d/images-remises-p1-p2-B-equipe.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C59",
+   "page": "images-remises-p1-p2-C1-refus-caisse-ouverte",
+   "chemin": "images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C60",
+   "page": "images-remises-p1-p2-C2-refus-mot-de-passe",
+   "chemin": "images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe.html",
+   "who": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  },
+  {
+   "id": "W27i-C61",
+   "page": "images-remises-p1-p2-C4-refus-occasion-sans-revente",
+   "chemin": "images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html",
+   "who": "Rechercher Ctrl K 1 CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": "La bulle « Cochée, elle vous donne ici les autorisations de vente (…) et une caisse personnelle. » devient « (…) et, si l'établissement a sa caisse au comptoir, une caisse personnelle. » ; « Elle se décoche quand votre caisse personnelle est fermée » reste. Rien d'autre ne change.",
+   "raison": "caisse-et-clotures.md l. 132 (« Je vends moi-même ici » sans caisse personnelle sans caisse active)",
+   "modele": "",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "et, si l'établissement a sa caisse au comptoir, une caisse personnelle"
+    }
+   ]
+  }
+ ],
+ "exclus": [
+  {
+   "chemin": "images-module-11/N11.11-page-telecharger-documents-societe-micro-entrepr.html",
+   "raison": "fausse alerte : la société est Atelier Rey, « Hôtel des Tilleuls » y est un client"
+  },
+  {
+   "chemin": "images-module-2c/VS3-verification-propriete-transmise.html",
+   "raison": "datée du 09/12/2027, après l'activation des caisses BRA et PQU le 06/12/2027 : le menu garde « Les caisses »"
+  },
+  {
+   "chemin": "images-module-24/N24.2-factures-de-piliqi-vide.html",
+   "raison": "datée du 31/12/2027, après l'activation des caisses BRA et PQU : le menu garde « Les caisses »"
+  },
+  {
+   "chemin": "images-module-24/E24.1-verification-validee-abonnement-administrateur.html",
+   "raison": "variante figée d'une page corrigée dans un autre sous-lot (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-24/E24.1-verification-validee-abonnement-proprietaire.html",
+   "raison": "variante figée d'une page corrigée dans un autre sous-lot (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-24/E24.8-premieres-etapes-rien-n-est-facture.html",
+   "raison": "variante figée d'une page corrigée dans un autre sous-lot (texte visible différent de la page vivante) : ne se touche pas"
+  }
+ ]
+}

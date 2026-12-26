@@ -1,0 +1,14 @@
+Agent for each lot: model Sonnet 5.5 (`claude-sonnet-5-5`), effort high (organisation-du-travail.md l. 21: « tout le reste : Sonnet 5.5, high »). One agent per lot, W16a to W16h; replace LOT below with the lot.
+Before the first agent, the caller has run, with nothing changed in EC: `python3 -I tout.py --date base-W16` in `controles/`, then `python3 -I /tmp/claude-0/s/776445562285/scratchpad/etude-w16/verif/plan_depuis_consignes.py --base HEAD` (0 problème, 0 texte non lu) and `python3 -I /tmp/claude-0/s/776445562285/scratchpad/etude-w16/verifier.py` (0 problème).
+
+---
+
+Correct lot LOT of the PILIQI mock-up (HTML pages, in French). Time yourself (`date -u` at start and end).
+
+Read `/tmp/claude-0/s/776445562285/scratchpad/etude-w16/consignes-w16.md` in full first, then follow it exactly for lot LOT only: its general sections (état de départ, interdits, ce qui guide la correction, façons, changements à l'écran, bande, ordre de travail, captures et LISEZMOI, porte, compte rendu) and the section « Lot LOT ». Read each rule it cites in `/home/user/piliqiediteur/.claude/rules/`, read-only. The baseline `controles/resultats/base-W16` already exists; the plan `etude-w16/plan.json` is up to date. W16 corrects existing pages in place: change only what your lot's sections say, one place at a time, never a `sed` or a replacement over the whole file, and keep every existing line of the bande byte for byte.
+
+Other drawers work on the other W16 lots at the same time; never touch their pages or galleries. Write nothing outside the pages of your lot, its gallery if it has one, its LISEZMOI and the capture folder of your lot (`dessin-1d/ECH-LOT`); copies only through `etude-w16/verif/copies_w16.py LOT`. No git command that writes. Do not visit any website.
+
+End with the porte at 0 problème:
+`flock /tmp/claude-0/s/776445562285/scratchpad/etude-v/verif/porte.lock python3 -I /tmp/claude-0/s/776445562285/scratchpad/etude-w16/verif/porte-lot-w16.py LOT`
+then your short report in French, as the section « Ton compte rendu » says.

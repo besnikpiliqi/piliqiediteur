@@ -1,0 +1,974 @@
+{
+ "partie": "etablissement/les-caisses",
+ "ecrans": [
+  {
+   "code": "E6.6",
+   "galerie": "E6.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/E6.6-ma-caisse-especes-a-part.html",
+     "titre": "Ma caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-aucune-caisse.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-compter-et-ecart.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-especes-a-part.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-journee-cloturee.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.6-releves-lecture-seule.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ma caisse",
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "T. Girard",
+       "03/12/2027 à 09:04",
+       "—",
+       "Ouverte",
+       "2",
+       "27,41 €",
+       "CB27,41 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Écart↕",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "—",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Aucune caisse ce jour-là : personne n’a vendu ni encaissé le 05/12/2027."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.6-ma-caisse-especes-a-part.html"
+    },
+    {
+     "libelle": "Compter",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.6-releves-compter-et-ecart.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.6-releves-aucune-caisse.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/E6.6-releves-aucune-caisse.html"
+    },
+    {
+     "libelle": "Écart↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.6-releves-compter-et-ecart.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/E6.6-releves-journee-cloturee.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/E6.6-releves-journee-cloturee.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.14",
+   "galerie": "F6.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.14-ma-caisse-fermee-automatiquement.html",
+     "titre": "Ma caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ma caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "T. Girard",
+       "03/12/2027 à 09:04",
+       "—",
+       "Ouverte",
+       "2",
+       "27,41 €",
+       "CB27,41 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.14-ma-caisse-fermee-automatiquement.html"
+    }
+   ]
+  },
+  {
+   "code": "F6.8",
+   "galerie": "F6.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html",
+     "titre": "Ma caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ma caisse"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "T. Girard",
+       "02/12/2027 à 09:03",
+       "03/12/2027 à 00:00",
+       "Automatique, à la clôture de la journée",
+       "20",
+       "1 925,71 €",
+       "CB893,30 €ESP873,01 €CHQ159,40 €Total1 925,71 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "E26.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.5-liste-releves-telephone.html",
+     "titre": "« Les caisses » sur téléphone, en cartes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [
+     [
+      "Depuis",
+      "03/12/2027 à 09:03"
+     ],
+     [
+      "Jusqu’à",
+      "—"
+     ],
+     [
+      "Fermeture",
+      "Ouverte"
+     ],
+     [
+      "Ventes",
+      "1"
+     ],
+     [
+      "TTC vendu",
+      "19,90 €"
+     ],
+     [
+      "Encaissé",
+      "CB19,90 €"
+     ],
+     [
+      "Crédit d’avoir",
+      "0,00 €"
+     ],
+     [
+      "Reste dû",
+      "0,00 €"
+     ]
+    ],
+    "cartes": [
+     "H. PerrinDepuis03/12/2027 à 09:03Jusqu’à—FermetureOuverteVentes1TTC vendu19,90 €EncaisséCB19,90 €Crédit d’avoir0,00 €Reste dû0,00 €R. Diallo"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "E6.13",
+   "galerie": "E6.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-derniere-cloture.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-ecarts-du-jour.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/E6.13-caisses-de-la-societe-z-manquant.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses",
+     "Paris 11e · Oberkampf (PAR) — journée du 03/12/2027",
+     "Montreuil · Croix-de-Chavaux (MTR) — journée du 03/12/2027",
+     "Vincennes · Château (VIN) — journée du 03/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relevés du",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/E6.13-caisses-de-la-societe-derniere-cloture.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.9",
+   "galerie": "E8.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/E8.9-releves-location.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "F6.13",
+   "galerie": "F6.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/F6.13-caisses-de-la-societe-heure.html",
+     "titre": "Les caisses",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses",
+     "Paris 11e · Oberkampf (PAR) — journée du 03/12/2027",
+     "Montreuil · Croix-de-Chavaux (MTR) — journée du 03/12/2027",
+     "Vincennes · Château (VIN) — journée du 03/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Relevés du",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/F6.13-caisses-de-la-societe-heure.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "N26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-caisses-panneau-etablissement-vue-fontaine-admin.html",
+     "titre": "Les caisses · administrateur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-caisses-panneau-etablissement-vue-fontaine-admin.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd.html"
+    },
+    {
+     "libelle": "Clôtures automatiques11Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Clôtures54Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    },
+    {
+     "libelle": "Voir Z-MTR-2027-0258",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-clotures-caisse-panneau-etablissement-vue-fontai.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "F6.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html",
+     "titre": "Les caisses de l’établissement vues par S. Haddad · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.10-compter-la-caisse-sans-ecart.html",
+     "titre": "Compter la caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-06/N6.10-compter-la-caisse.html",
+     "titre": "Compter la caisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les caisses"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Vendeur",
+       "Depuis",
+       "Jusqu’à",
+       "Fermeture",
+       "Ventes",
+       "TTC vendu",
+       "Encaissé",
+       "Crédit d’avoir",
+       "Reste dû"
+      ],
+      "exemple": [
+       "H. Perrin",
+       "03/12/2027 à 09:03",
+       "—",
+       "Ouverte",
+       "1",
+       "19,90 €",
+       "CB19,90 €",
+       "0,00 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Journée",
+      "type": "date"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Compter la caisse",
+     "intitules": [
+      "Compter la caisse"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Espèces comptées (€)",
+       "type": "text",
+       "nom": "cc-compte"
+      },
+      {
+       "libelle": "Note facultatif",
+       "type": "text",
+       "nom": "cc-note"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Avoirs↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Ce mois-ci5 635,63 €2 journées clôturées",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Clôturer la journée",
+     "sorte": "affiche",
+     "cible": "F6.15 · Clôturer la journée",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Clôtures automatiques11Faites à minuit, sans personne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Clôtures54Dernière : 02/12/2027",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Clôturée par↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Encaissé↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Fermer la caisse d’un vendeur",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop.html"
+    },
+    {
+     "libelle": "Fermer ma caisse",
+     "sorte": "affiche",
+     "cible": "N6.10 · Compter la caisse",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    },
+    {
+     "libelle": "Journée↓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Total TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Ventes↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-clotures-caisse-etablissement-montreuil-vu-s-had.html"
+    },
+    {
+     "libelle": "Enregistrer le comptage",
+     "sorte": "affiche",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    },
+    {
+     "libelle": "Fermer sans compter",
+     "sorte": "affiche",
+     "cible": "E6.6 · Les caisses",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html"
+    }
+   ]
+  }
+ ]
+}

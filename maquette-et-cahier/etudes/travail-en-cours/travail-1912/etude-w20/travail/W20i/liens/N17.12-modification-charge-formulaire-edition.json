@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.12-modification-charge-formulaire-edition",
+  "libelle": "Enregistrer",
+  "cible": "17:N17.12-modification-charge-formulaire-edition-apres"
+ },
+ {
+  "page": "N17.12-modification-charge-formulaire-edition",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.12-modification-charge-formulaire-edition",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

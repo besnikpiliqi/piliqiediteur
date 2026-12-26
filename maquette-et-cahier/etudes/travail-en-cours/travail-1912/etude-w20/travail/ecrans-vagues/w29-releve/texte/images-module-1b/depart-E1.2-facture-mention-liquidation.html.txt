@@ -1,0 +1,86 @@
+Ticket de caisse de 80 mm
+Annotation de maquette · ne se code pas
+Q6.7 , recommandation appliquée (a) : un ticket de 80 mm imprimé par le navigateur, en plus du PDF A4, qui reste le document archivé et envoyé.
+Nouveau · N6.12 · Le modèle d'impression du ticket, en plus du PDF A4 : l'en-tête de l'établissement, le numéro, la date, l'heure et le vendeur, les lignes, le récapitulatif par taux, les règlements et la monnaie rendue, la mention de la garantie légale au pied, le numéro en code-barres pour le retrouver.
+R58 · remise du ticket (D2) : seulement à la demande du client (imprimé ou envoyé par e-mail), « Pas de ticket » choisi par défaut ; remis d'office pour un bien sous garantie légale ou des services de 25,00 € TTC ou plus, à un particulier ; « Duplicata » après la première impression.
+R59 · garantie légale de conformité (D3) : case de la fiche du produit, astérisque sur la ligne et phrase une fois dans le pied du ticket ou de la facture d'un particulier ; jamais sur un avoir ni sur une vente à un professionnel.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Aucun article. Scannez un code-barres, ou cliquez sur « Ajouter un produit » ou « Ajouter un service ».
+Ajouter un produit
+Ajouter un service
+Règlement
+Total à payer 0,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser
+Aperçu du ticket
+Ticket de caisse (80 mm)
+MOBILE EXPRESS · MTR
+12 rue de l'Exemple
+93100 Montreuil
+SIRET 005 569 900 67341
+TK-MTR-2027-008193
+03/12/2027 09:07 R. Diallo
+Article Qté × PU = Total TVA
+Smartphone Galaxy A15 128 Go *
+1 × 199,00 € 199,00 € 20 %
+Verre trempé iPhone 15
+1 × 14,90 € 14,90 € 20 %
+Total HT 178,25 €
+TVA 20 % 35,65 €
+TOTAL TTC 213,90 €
+Espèces 220,00 €
+Monnaie rendue 6,10 €
+* Bien qui bénéficie auprès du vendeur d'une garantie légale de conformité d'une durée minimale de deux ans à compter de sa remise (code de la consommation, L. 217-3 et suivants).
+TK-MTR-2027-008193
+Aperçu : le ticket de 80 mm de large s'imprime par le navigateur, sans pilote d'imprimante.
+Fermer Imprimer

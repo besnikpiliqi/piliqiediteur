@@ -1,0 +1,75 @@
+Comptabilité du dossier · tenue par le cabinet · écritures
+Annotation de maquette · ne se code pas
+Modernisé · écran 148 « Écritures » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l'espace du cabinet.
+Changé · le dossier adopte le style du cabinet ; « Clients › Dossier 0633 » devient « Dossiers › Dossier 0633 » ; filtres « Journal », « Mois » et recherche gardés, « Nouvelle écriture » gardé, « Afficher 40 de plus » gardé ; chaque ligne dit sa pièce, son état et son auteur « [nom], [cabinet] ».
+Ajout · bandeau « Tenue par mon cabinet », ligne du rôle, carte « Remise du FEC à la société » (chef de mission, signataire ; code de double authentification). (règle : cabinets.md l. 32 ; equipe-du-cabinet.md l. 33).
+Retiré · le bandeau « Écran proposé par le cahier des charges » (démonstration) ; rien d'autre.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 08/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Écritures
+Journal : tous les journaux Mois : toute l'année 2027
+[CHAMP ]
+Nouvelle écriture
+138 écritures · 2 024 418,73 € au débit. Cliquez sur une écriture pour voir ses lignes.
+30/11 AC Cabinet Exemple · Honoraires de novembre (forfait mensuel) CE-2027-11-0633 · facture électronique reçue (plateforme agréée) · Inès B., Cabinet Exemple Validée 936,00 €
+622600 Honoraires 780,00 €
+445660 TVA déductible sur autres biens et services 156,00 €
+401000 Fournisseurs 936,00 €
+30/11 BQ Salaires de novembre (virements) REL-11 · relevé bancaire · Inès B., Cabinet Exemple Validée 4 883,34 €
+30/11 PA Paie de novembre 2027 · journal de paie du prestataire (3 salariés) PA-11 · paie · Sarah V., Cabinet Exemple Brouillard 7 616,00 €
+30/11 VT Place de marché en ligne · ventes du 16 au 30/11 (6 téléphones d'occasion, régime de la marge) PDM-11-B · comptabilisée · Générée par PILIQI Validée 1 974,00 €
+25/11 BQ Prélèvement honoraires Cabinet Exemple REL-11 · relevé bancaire · Inès B., Cabinet Exemple Validée 936,00 €
+21/11 VT Z de caisse du 15 au 21/11 (boutique et atelier) Z-11-3 · Z de caisse · Générée par PILIQI Validée 9 434,00 €
+Afficher 40 de plus
+Remise du FEC à la société
+Le FEC que vous remettez devient celui de la société. Il se remet au nom du chef de mission ou du signataire, avec le code de double authentification.
+Exercice Exercice 2027
+Produire et remettre le FEC Dernier FEC remis : exercice 2026, le 20/02/2027

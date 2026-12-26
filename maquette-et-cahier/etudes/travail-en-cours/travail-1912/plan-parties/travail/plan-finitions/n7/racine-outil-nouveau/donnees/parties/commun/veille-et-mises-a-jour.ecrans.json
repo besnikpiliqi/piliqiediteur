@@ -1,0 +1,519 @@
+{
+ "partie": "commun/veille-et-mises-a-jour",
+ "ecrans": [
+  {
+   "code": "E3.4",
+   "galerie": "E3.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.4-veille-du-cabinet-aucune-version-a-venir.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.4-veille-du-cabinet-versions.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Veille et mises à jour",
+     "Règles appliquées aujourd’hui",
+     "Journal des mises à jour",
+     "Ce qui se met à jour tout seul"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Domaine",
+       "Règle",
+       "Depuis",
+       "Dossiers concernés"
+      ],
+      "exemple": [
+       "TVA",
+       "CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’af",
+       "01/01/2027",
+       "Tous les dossiers à la TVA"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Règles appliquées aujourd’huiDomaineRègleDepuisDossiers concernésTVACA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires (1,1 ",
+     "Journal des mises à jour2027.4Publiée le 20/11/2027 · en vigueur le 01/12/2027 En vigueurAcomptes d’impôt sur les sociétés du 15 décembre : ",
+     "Ce qui se met à jour tout seulLes calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes.Les contrôles de chaque dossier et leurs expli",
+     "Journal des mises à jour2028.1Publiée le 15/11/2027 · en vigueur le 01/07/2028 À venirMention de franchise : article L. 233-3 du CIBS seul, "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.4-veille-du-cabinet-aucune-version-a-venir.html"
+    },
+    {
+     "libelle": "Voir les documents à vérifier",
+     "sorte": "affiche",
+     "cible": "N3.4 · Documents à vérifier · cabinet · PILIQI",
+     "partie_cible": "commun/versions-des-regles-fiscales",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-03/E3.4-veille-du-cabinet-aucune-version-a-venir.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.10",
+   "galerie": "F3.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.10-veille-du-cabinet-validation-par-l-editeur.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Veille et mises à jour",
+     "Règles appliquées aujourd’hui",
+     "Journal des mises à jour",
+     "Ce qui se met à jour tout seul"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Domaine",
+       "Règle",
+       "Depuis",
+       "Dossiers concernés"
+      ],
+      "exemple": [
+       "TVA",
+       "CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’af",
+       "01/01/2027",
+       "Tous les dossiers à la TVA"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Règles appliquées aujourd’huiDomaineRègleDepuisDossiers concernésTVACA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires (1,1 ",
+     "Journal des mises à jour2027.401/12/2027Acomptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelleE-reporting : contrô",
+     "Ce qui se met à jour tout seulLes calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes.Les contrôles de chaque dossier et leurs expli"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.10-veille-du-cabinet-validation-par-l-editeur.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.11",
+   "galerie": "F3.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.11-veille-du-cabinet-dossiers-concernes.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Veille et mises à jour",
+     "Règles appliquées aujourd’hui",
+     "Journal des mises à jour",
+     "Ce qui se met à jour tout seul"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Domaine",
+       "Règle",
+       "Depuis",
+       "Dossiers concernés"
+      ],
+      "exemple": [
+       "TVA",
+       "CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’af",
+       "01/01/2027",
+       "Tous les dossiers à la TVA"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Règles appliquées aujourd’huiDomaineRègleDepuisDossiers concernésTVACA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires (1,1 ",
+     "Journal des mises à jour2027.401/12/2027Acomptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelleE-reporting : contrô",
+     "Ce qui se met à jour tout seulLes calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes.Les contrôles de chaque dossier et leurs expli"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.11-veille-du-cabinet-dossiers-concernes.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.12",
+   "galerie": "F3.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.12-veille-du-cabinet-rien-ne-se-recalcule.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Veille et mises à jour",
+     "Règles appliquées aujourd’hui",
+     "Journal des mises à jour",
+     "Ce qui se met à jour tout seul"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Domaine",
+       "Règle",
+       "Depuis",
+       "Dossiers concernés"
+      ],
+      "exemple": [
+       "TVA",
+       "CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’af",
+       "01/01/2027",
+       "Tous les dossiers à la TVA"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Règles appliquées aujourd’huiDomaineRègleDepuisDossiers concernésTVACA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires (1,1 ",
+     "Journal des mises à jour2027.401/12/2027Acomptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelleE-reporting : contrô",
+     "Ce qui se met à jour tout seulChaque changement s’applique de lui-même, à sa date, aux opérations à venir ; rien de ce qui est enregistré ne"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.12-veille-du-cabinet-rien-ne-se-recalcule.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.13",
+   "galerie": "F3.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.13-veille-du-cabinet-taux-des-dom.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Veille et mises à jour",
+     "Règles appliquées aujourd’hui",
+     "Journal des mises à jour",
+     "Ce qui se met à jour tout seul"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Domaine",
+       "Règle",
+       "Depuis",
+       "Dossiers concernés"
+      ],
+      "exemple": [
+       "TVA",
+       "CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’af",
+       "01/01/2027",
+       "Tous les dossiers à la TVA"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Règles appliquées aujourd’huiDomaineRègleDepuisDossiers concernésTVACA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires (1,1 ",
+     "Journal des mises à jour2027.401/12/2027Acomptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelleE-reporting : contrô",
+     "Ce qui se met à jour tout seulLes calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes.Les contrôles de chaque dossier et leurs expli"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.13-veille-du-cabinet-taux-des-dom.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.4",
+   "galerie": "E3.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.4-documents-verifier-dossier-vue-cabinet.html",
+     "titre": "Documents à vérifier · cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Veille et mises à jour",
+     "Règles appliquées aujourd’hui",
+     "Journal des mises à jour",
+     "Ce qui se met à jour tout seul"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Domaine",
+       "Règle",
+       "Depuis",
+       "Dossiers concernés"
+      ],
+      "exemple": [
+       "TVA",
+       "CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’af",
+       "01/01/2027",
+       "Tous les dossiers à la TVA"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Règles appliquées aujourd’huiDomaineRègleDepuisDossiers concernésTVACA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires (1,1 ",
+     "Journal des mises à jour2028.1Publiée le 15/11/2027 · en vigueur le 01/07/2028 À venirMention de franchise : article L. 233-3 du CIBS seul, ",
+     "Ce qui se met à jour tout seulLes calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes.Les contrôles de chaque dossier et leurs expli"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Documents à vérifier",
+     "intitules": [
+      "Documents à vérifier",
+      "0633 SAS Lebrun Mobile · SIREN 004 459 954"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": [
+      "0633 SAS Lebrun Mobile · SIREN 004 459 954"
+     ]
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.4-documents-verifier-dossier-vue-cabinet.html"
+    },
+    {
+     "libelle": "Voir les documents à vérifier",
+     "sorte": "affiche",
+     "cible": "N3.4 · Documents à vérifier · cabinet · PILIQI",
+     "partie_cible": "commun/versions-des-regles-fiscales",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-03/N3.4-documents-verifier-dossier-vue-cabinet.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E3.4 · Veille et mises à jour",
+     "partie_cible": "commun/versions-des-regles-fiscales",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-03/N3.4-documents-verifier-dossier-vue-cabinet.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.4-documents-verifier-dossier-vue-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N3.9",
+   "galerie": "N3.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.9-veille-et-mises-a-jour-sans-version-a-venir.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare.html",
+     "titre": "Veille et mises à jour · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/N3.9-veille-et-mises-a-jour.html",
+     "titre": "Veille et mises à jour",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Veille et mises à jour",
+     "Ce qui vaut pour votre société",
+     "Journal des versions",
+     "À venir",
+     "Ce qui vaut pour la société"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Taux",
+       "Valeur",
+       "Pour"
+      ],
+      "exemple": [
+       "Taux normal",
+       "20 %",
+       "Ventes de biens et de services"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faireLa loi du 19/02/2026 a changé le taux de certains services de gestion des déchets à 5,5 % à partir du 01/01/2026. 3 documents émis av",
+     "Ce qui vaut pour votre sociétéTauxValeurPourTaux normal20 %Ventes de biens et de servicesTaux intermédiaire10 %Restauration, hébergementTaux",
+     "Journal des versions2027.4Taux et seuils de la métropolePubliée le 20/11/2027 · en vigueur le 01/12/2027Arrêté du 15/11/2027En vigueur2027.1",
+     "À venirAucune version à venir.",
+     "À venirRègles fiscales 2028.1En vigueur le 01/07/2028 · publiée le 15/11/2027Mention de franchise en baseArticle L. 233-3 du CIBSTVA non app",
+     "Ce qui vaut pour la sociétéTauxValeurPourTaux normal20 %Ventes de biens et de servicesTaux intermédiaire10 %Restauration, hébergementTaux ré"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Mentions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html"
+    },
+    {
+     "libelle": "Seuils",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html"
+    },
+    {
+     "libelle": "TGCA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html"
+    },
+    {
+     "libelle": "Tout",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html"
+    },
+    {
+     "libelle": "Voir la liste",
+     "sorte": "mène à",
+     "cible": "N3.11 · Documents à vérifier",
+     "partie_cible": "societe/parametres-fiscaux",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/N3.9-veille-et-mises-a-jour-loi-retroactive.html"
+    }
+   ]
+  }
+ ]
+}

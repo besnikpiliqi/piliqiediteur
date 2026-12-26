@@ -1,0 +1,30 @@
+[
+[
+"SOI-ANNULER",
+"04",
+"E4.13-101-comptes-portee-et-autorisations-de-societe",
+[
+[
+"clic",
+"a[href]",
+"Annuler",
+0
+]
+],
+"la page elle-même (décision d’avant le lot)"
+],
+[
+"SOI-ACTION",
+"2c",
+"PR3-reconnaitre-refus-vide",
+[
+[
+"clic",
+"a[href]",
+"Reconnaître",
+0
+]
+],
+"la page de refus elle-même"
+]
+]

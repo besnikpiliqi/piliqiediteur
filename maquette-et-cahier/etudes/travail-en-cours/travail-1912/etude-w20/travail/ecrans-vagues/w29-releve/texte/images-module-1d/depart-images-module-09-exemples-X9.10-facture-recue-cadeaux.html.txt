@@ -1,0 +1,231 @@
+Facture reçue FC-2027-1342
+Annotation de maquette · ne se code pas
+Exemple · Chaque ligne a sa TVA arrondie une seule fois : 29,17 € HT et 5,83 € de TVA, soit 35,00 € TTC par coffret, 291,70 € HT, 58,30 € de TVA et 350,00 € TTC pour la facture.
+Exemple · La ligne d'un cadeau demande son bénéficiaire : la pièce le porte dans sa désignation (« livré à … »), la charge le reprendra (règle « Charges et TVA »).
+Proposition de Claude · Le geste « Importer en charge » n'est écrit dans aucune règle (la règle dit seulement qu'une facture de frais reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5) : il range la facture en charge « à valider » de la société, avec ses montants, sans rien créer d'autre.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+FC-2027-1342
+Reçues
+Facture reçue · FC-2027-1342
+Importer en charge Refuser Contester
+Document
+Fleurs et Coffrets SARL au capital de 30 000 € · RCS Bobigny 7 rue de Paris, 93100 Montreuil SIREN 006 547 798 · SIRET 006 547 798 98331 N° de TVA FR33006547798
+FACTURE
+N° FC-2027-1342 Date d'émission : 29/11/2027 Livraisons du 26/11/2027 au 29/11/2027
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Livraison de biens
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+COF
+Coffret gourmand « Fêtes », livré à Mme Noémie Charpentier
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à M. Hugo Delmas
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à Mme Inès Rousseau
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à M. Théo Bellanger
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à Mme Camille Vasseur
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à M. Paul Lenormand
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à Mme Alice Fournier
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à M. Samir Haddouche
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à Mme Léa Marchand
+1
+29,17
+—
+20 %
+29,17 €
+COF
+Coffret gourmand « Fêtes », livré à M. Victor Lambert
+1
+29,17
+—
+20 %
+29,17 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+291,70 €
+58,30 €
+350,00 €
+Total HT 291,70 €
+Total TVA 58,30 €
+Net à payer 350,00 €
+Échéance : 29/12/2027 · Règlement : Virement
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Fleurs et Coffrets
+SIREN du fournisseur 006 547 798
+Numéro FC-2027-1342
+Date 29/11/2027
+Reçue le 29/11/2027
+Nature Biens
+Adresse de réception 005569900_00556990067341
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Coffret gourmand « Fêtes », livré à Mme Noémie Charpentier
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à M. Hugo Delmas
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à Mme Inès Rousseau
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à M. Théo Bellanger
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à Mme Camille Vasseur
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à M. Paul Lenormand
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à Mme Alice Fournier
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à M. Samir Haddouche
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à Mme Léa Marchand
+29,17 €
+20 %
+5,83 €
+35,00 €
+Coffret gourmand « Fêtes », livré à M. Victor Lambert
+29,17 €
+20 %
+5,83 €
+35,00 €
+Total
+291,70 €
+58,30 €
+350,00 €
+Historique des statuts
+Date
+Statut
+Détail
+29/11/2027
+Déposée par le fournisseur
+statut 200
+29/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

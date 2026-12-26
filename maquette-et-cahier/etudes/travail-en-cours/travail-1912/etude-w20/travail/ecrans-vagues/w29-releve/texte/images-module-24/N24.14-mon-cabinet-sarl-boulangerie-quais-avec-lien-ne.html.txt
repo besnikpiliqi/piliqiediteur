@@ -1,0 +1,100 @@
+Liaison et partage · lien né de l'invitation · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Liaison et partage » de SARL Boulangerie des Quais, le jour où le lien naît de l'invitation de Cabinet Exemple : la société a pris la Complète, le menu montre « Cabinet comptable » et le groupe « Mon cabinet », et aucun partage n'est encore ouvert (cabinets.md l. 52 ; abonnements-formules.md l. 30).
+Ajout · les cinq partages sont à « Non partagé » : le lien né de l'invitation n'ouvre aucun partage, et le propriétaire les règle ensuite ici, chacun demandant le code de la double authentification (cabinets.md l. 52).
+Ajout · le lien ouvre les établissements de l'invitation, en sélection, avec toutes les autorisations par défaut sauf le téléchargement des documents par période, que le propriétaire règle dans « Cabinet comptable » (cabinets.md l. 52).
+Retiré · l'entrée « À faire » du tableau de bord (« Cabinet Exemple attend votre lien ») : l'invitation est devenue le lien, il n'y a plus rien à lire (cabinets.md l. 52 ; tableau-de-bord.md l. 59).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+EC E. Collin Propriétaire · SARL Boulangerie des Quais
+BQ BOULANGERIE DES QUAIS SIREN 004 981 270
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Votre lien avec Cabinet Exemple est créé
+Vous avez pris la Complète : l'invitation de Cabinet Exemple est devenue votre lien.
+Mon cabinet · Cabinet Exemple
+Liaison et partage
+Vous décidez de ce que le cabinet voit. Chaque changement s'applique immédiatement.
+Espace relié au Cabinet Exemple depuis le 03/12/2027
+Dossier n° 0719 · expert-comptable : Claire D.
+Ce que vous partagez
+[CASE] Compte bancaire, en lecture seule
+Compte bancaire, en lecture seule
+Les opérations de votre compte professionnel, chaque jour. Aucun paiement possible.
+Non partagé
+[CASE] Justificatifs déposés
+Justificatifs déposés
+Les photos et PDF que vous déposez : tickets, factures papier, notes de frais.
+Non partagé
+[CASE] Factures électroniques
+Factures électroniques
+Vos factures reçues et émises par la plateforme agréée.
+Non partagé
+[CASE] Paie
+Paie
+Les variables du mois et les documents du personnel.
+Non partagé
+[CASE] Juridique
+Juridique
+Registres, procès-verbaux et statuts.
+Non partagé
+Code de votre application d'authentification [CHAMP ]
+Chaque changement d'un partage demande ce code, même sur un appareil de confiance.
+Ce que le cabinet peut faire
+Voir ce que vous partagez, et rien d'autre.
+Vous envoyer des demandes, des messages et des documents.
+Préparer vos déclarations : la TVA n'est déposée qu'après votre accord.
+Tenir votre comptabilité dans PILIQI, et produire votre FEC.
+Télétransmettre vos déclarations de TVA, après votre accord pour chacune, par Partenaire EDI Exemple. Vous les retrouvez ensuite dans votre espace professionnel sur impots.gouv.fr.
+Faire un paiement ou un virement.
+Modifier vos factures émises.
+Recevoir ou garder vos identifiants de l'espace professionnel des impôts.
+Se connecter à votre place.
+Historique
+Espace relié le 03/12/2027, à la prise de la Complète. Aucun partage ouvert.

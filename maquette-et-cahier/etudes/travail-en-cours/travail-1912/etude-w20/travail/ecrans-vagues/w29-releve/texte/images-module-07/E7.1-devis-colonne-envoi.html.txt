@@ -1,0 +1,126 @@
+Devis
+Annotation de maquette · ne se code pas
+Ajout · E7.1 · Une colonne « Envoi » : l'état de remise du dernier envoi (« Envoyé », « Remis au serveur du destinataire », « Refusé : adresse inconnue », « En échec »), et le rappel quand il y en a eu un ; « — » pour un brouillon jamais envoyé. Aucune mesure d'ouverture du lien.
+R70 · envoyer un document par e-mail (D8) : accord tacite du client, case « Préfère recevoir ses factures sur papier », PDF et empreinte gardés, aucun pixel ni lien de pistage.
+Q7.4 , recommandation appliquée (a) : l'état de remise seulement, aucune mesure d'ouverture du lien.
+Q7.2 , recommandation appliquée (a) : « Rappeler au client », à la main : même lien, une fois par jour au plus, à partir du troisième jour qui suit l'envoi et jusqu'à la fin de la validité.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+Nouveau devis N
+Devis 6 2 devis attendent une réponse
+À envoyer 1 1 brouillon
+Expirent sous 7 jours 1 205,90 € à relancer
+À transformer en facture 1 59,80 € acceptés
+Statut
+Tous
+Brouillon
+Envoyé
+Accepté
+Refusé
+Expiré
+Transformé en facture
+Expirent dans les 7 jours
+À transformer en facture
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Client ↕
+Statut ↕
+Envoi ↕
+TTC ↕
+Validité ↕
+À faire
+Actions
+DEV-MTR-2027-000078
+Créé le 14/10/2027
+SAS Nettoyage Pro Est
+Transformé en facture
+Remis au serveur du destinataire
+223,90 €
+13/11/2027
+DEV-MTR-2027-000077
+Créé le 24/10/2027
+Place de marché en ligne
+Refusé
+Remis au serveur du destinataire
+248,80 €
+23/11/2027
+DEV-MTR-2027-000076
+Créé le 21/11/2027
+Éco-organisme (bonus réparation)
+Accepté
+Remis au serveur du destinataire
+59,80 €
+21/12/2027
+À transformer en facture
+DEV-MTR-2027-000075
+Créé le 07/11/2027
+Opérateur Mobile Exemple
+Envoyé
+Remis au serveur du destinataire Rappel le 03/12/2027
+205,90 €
+07/12/2027 encore 4 j
+Expire le 07/12/2027
+DEV-MTR-2027-000074
+Créé le 23/11/2027
+SAS Nettoyage Pro Est
+Envoyé
+Envoyé
+488,80 €
+23/12/2027 encore 20 j
+Brouillon
+Créé le 02/12/2027
+Place de marché en ligne
+Brouillon
+—
+78,61 €
+01/01/2028
+À envoyer
+Affichage de 1 à 6 sur 6 résultats Total TTC : 1 305,81 €
+Par page
+10
+25
+50
+100

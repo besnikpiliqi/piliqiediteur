@@ -1,0 +1,1143 @@
+                 Tillmann Wagner, Thorsten Hennig-Thurau, & Thomas Rudolph
+
+
+                       Does Customer Demotion
+                         Jeopardize Loyalty?
+Hierarchical loyalty programs award elevated customer status (e.g., “elite membership”) to consumers who meet a
+predefined spending level. However, if a customer subsequently falls short of the required spending level, firms
+commonly revoke that status. The authors investigate the impact of such customer demotion on loyalty intentions
+toward the firm. Building on prospect theory and emotions theory, the authors hypothesize that changes in
+customer status have an asymmetric negative effect, such that the negative impact of customer demotion is
+stronger than the positive impact of status increases. An experimental scenario study provides evidence that loyalty
+intentions are indeed lower for demoted customers than for those who have never been awarded a preferred status,
+meaning that hierarchical loyalty programs can drive otherwise loyal customers away from a firm. A field study using
+proprietary sales data from a different industry context demonstrates the robustness of the negative impact of
+customer demotion. The authors test the extent to which design variables of hierarchical loyalty programs may
+attenuate the negative consequences of status demotions with a second experimental scenario study and present
+an analytical model that links status demotion to customer equity to aid managerial decision making.
+
+Keywords: loyalty programs, customer demotion, customer loyalty, prospect theory, relationship marketing
+
+
+
+        ompanies in the United States spend more than $1.2                        remain unclear. Whereas disciplines such as sociology
+
+C       billion on customer loyalty programs per year, and
+        the average household belongs to 12 of such pro-
+grams (Ferguson and Hlavinka 2007; Kumar 2008). Hierar-
+                                                                                  (Garfinkel 1956) and organizational psychology (Gephart
+                                                                                  1978) have long recognized status demotion as an important
+                                                                                  research issue, no existing marketing research has consid-
+chical loyalty programs award preferred customer status                           ered the effects of status reductions of consumers. This lack
+(e.g., “elite membership”), providing exclusive benefits to                       of research has particular importance because arguments
+consumers who have exceeded a certain spending level.                             from prospect theory and emotions theory suggest that cus-
+Such programs are common in many service industries,                              tomer demotion has the potential to destroy healthy cus-
+including airlines (e.g., Continental), banking (e.g., UBS),                      tomer relationships. Specifically, we theorize that customer
+department store retailing (e.g., Neiman Marcus), and                             demotion reduces loyalty intentions toward a firm to a level
+hotels (e.g., Marriott).                                                          that is lower than the level of loyalty intentions the cus-
+    To maintain preferred customer status, elevated con-                          tomer held before being elevated to preferred status. We
+sumers usually must maintain high levels of spending with                         present the psychological mechanisms through which this
+the company (Kumar and Shah 2004), but what happens                               destructive effect takes place and test them through an
+when a customer falls short of the company’s expectations                         experimental investigation using the scenario method and
+and therefore loses his or her preferred status? That is, what                    a field study based on proprietary company data from a dif-
+happens when the customer is “demoted” by the company?                            ferent industry context. We test whether certain loyalty pro-
+Service firms that run hierarchical loyalty programs demote                       gram design variables limit the destructive effect caused by
+thousands of customers every day (Reed 2005), but the full                        customer demotion with a second scenario experiment and
+ramifications of such systematic customer status reductions                       analytically link our findings to the strategic variable of
+                                                                                  customer equity.
+
+
+                                                                                         Status Demotion Research
+Tillmann Wagner is Assistant Professor of Marketing, Rawls College of             Status, or the position or rank in a certain group awarded to
+Business, Texas Tech University (e-mail: t.wagner@ttu.edu). Thorsten              a person by others (Packard 1959), is a strong motivator of
+Hennig-Thurau is Professor of Marketing and Media, Department of Mar-
+keting and Media Research, Bauhaus-University of Weimar, and Hon-                 human behavior (Frank 1985). Elevated levels of status
+orary Visiting Professor of Movie Marketing, Cass Business School, Lon-           correspond to a set of exclusive rights and benefits, which
+don (e-mail: tht@medien.uni-weimar.de). Thomas Rudolph is Professor of            often provoke respect, consideration, or envy from others
+Marketing and International Retail Management, Institute of Marketing             (Csikszentmihalyi and Rochberg-Halton 1981). The phe-
+and Retailing, University of St. Gallen (e-mail: thomas.rudolph@unisg.ch).        nomenon of status demotion initially emerged as a relevant
+The authors thank Markus Groth, Roy D. Howell, Michael Paul, Henrik               research topic among sociologists and anthropologists and
+Sattler, Franziska Völckner, Florian v. Wangenheim, and the three anony-
+                                                                                  was first recognized by Garfinkel (1956), who coined the
+mous JM reviewers for their helpful und constructive comments.
+                                                                                  term “status degradation ceremony” to refer to the commu-
+
+
+© 2009, American Marketing Association                                                                                Journal of Marketing
+ISSN: 0022-2429 (print), 1547-7185 (electronic)                              69                                       Vol. 73 (May 2009), 69–85
+nication of a status reduction to the affected person (Finkel-   tion, the customer can no longer access the additional bene-
+stein 1996; Young 1965). Some 20 years later, Gephart            fits that correspond to elevated status. Prospect theory’s loss
+(1978) became the first organizational behavior scholar to       aversion bias suggests that status demotion (i.e., the loss of
+address the topic. Employing an ethnomethodological              customer status and its exclusive benefits) should be more
+approach, he investigated the demotion process in relation       influential for human judgments and future behavior—
+to organizational succession. Since then, other scholars         namely, customer loyalty intentions—than equally strong
+have studied status reductions in organizations and have         gains (i.e., the initial increase in customer status and the
+found that demotion constitutes a critical incident, followed    associated benefits) (Ho, Lim, and Camerer 2006). Accord-
+by the experience of negative affect and “withdrawal behav-      ingly, we expect that status demotion exerts an asymmetric
+iors” (e.g., decreasing loyalty to the organization) by the      negative effect on customer loyalty intentions, such that the
+demoted consumers (e.g., Pfeffer 1981; Trice and Beyer           negative effect of status decreases on loyalty intentions
+1984). Although the impact of preferential customer treat-       demonstrates a stronger magnitude than the positive effect
+ments on loyalty has emerged as an urgent research topic in      of status increases. In other words, members of loyalty pro-
+the marketing discipline (e.g., Dreze and Nunes 2007;            grams who lose their previously elevated customer status
+Wangenheim and Bayon 2007), we are not aware of a single         and return to the customer status they had before their ele-
+study that examines the demotion of customers and their          vation will demonstrate lower loyalty intentions than not
+reactions to it.                                                 only members who maintain their elevated customer status
+                                                                 (i.e., experienced a gain but no loss) but also members
+                                                                 whose status never increased in the first place (i.e., experi-
+  How Customer Demotion Affects                                  enced neither a gain nor a loss).
+        Loyalty Intentions
+In hierarchical loyalty programs, introducing preferential       An Emotion Theoretical Perspective on Customer
+customer treatment provides additional benefits to cus-          Demotion
+tomers, which should increase their loyalty intentions           As a cognitive theory originating in behavioral economics,
+toward the firm (Lacey, Suh, and Morgan 2007). Intuitively,      prospect theory elides the potential effect of emotional reac-
+withdrawing preferred customer status and the benefits           tions to status changes. However, a status demotion also
+associated with it then should cause the customer to return      conveys to the customer that he or she has not performed to
+to his or her original level of loyalty intentions. However,     meet the company’s expectations and is no longer part of
+arguments from both prospect and emotions theory suggest         the company’s “inner circle” (Trice and Beyer 1984). Such
+that such withdrawal can cause negative effects, which in        an unpleasant experience is likely to elicit the experience of
+turn can drive an otherwise loyal customer away from the         negative emotional states, such as anger and disappointment
+firm.                                                            (Fournier, Dobscha, and Mick 1998; Lazarus 1991). This
+                                                                 argument is in line with demotion research in organizational
+A Prospect Theoretical Perspective on Customer
+                                                                 psychology and sociology, which indicates that status
+Demotion
+                                                                 reductions commonly cause negative emotions within the
+Prospect theory helps explain asymmetries in people’s            person who loses status (e.g., Smith 2002). Building on
+evaluations and behaviors relative to their perceived losses     extensive research that demonstrates the destructive effects
+or gains in conditions of perceived uncertainty (Kahneman        of negative emotions on customer attitudes and behaviors
+and Tversky 1979). It builds on the principle that human         (e.g., Bougie, Pieters, and Zeelenberg 2003), we propose
+perception tends to be related to changes in or differences      that the negative emotions triggered by demotion will trans-
+among certain conditions instead of their absolute magni-        late into reduced customer loyalty intentions, strengthening
+tude; it also assumes that people regard given outcomes          the negative effect caused by the withdrawal of benefits
+either as losses or as gains relative to a certain reference     captured by the loss aversion bias.
+point (Qualls and Puto 1989). A key element of prospect               In summary, arguments from prospect and emotions
+theory entails the loss aversion bias, which states that         theory lead to us expect that customer demotion will have
+people tend to be more sensitive to changes they perceive as     an asymmetric negative impact on customer loyalty inten-
+losses than to equally strong changes they interpret as gains    tions. Furthermore, we argue that customers’ greater sensi-
+(Ho, Lim, and Camerer 2006; Thaler 1980). According to a         tivity to a loss of benefits than to a gain of the same bene-
+prospect theoretical perspective, an increase in customer        fits, combined with the negative affect caused by the
+status constitutes a gain for the awarded customer because       demotion act, represents the psychological mechanism
+the customer receives certain benefits to which he or she        through which demotion reduces loyalty intentions. We
+had no access before the status elevation. Such benefits         illustrate this rationale in Figure 1 and summarize it in our
+include convenience (e.g., personal assistance by courteous      first two hypotheses:
+service personnel instead of automated service kiosks or
+telephone help lines) and recognition (e.g., giving cus-            H1: Customer demotion exerts a negative asymmetric effect
+                                                                        on customer loyalty intentions; decreases in loyalty inten-
+tomers “the ability to feel special”; Shugan 2005, p. 190).             tions caused by status reductions have a greater magnitude
+However, the withdrawal of a customer’s preferred status                than increases caused by status elevations.
+because of a reduced spending level represents a loss for the       H2: Customer demotion decreases customer loyalty intentions
+customer relative to his or her reference point, that is, the           through (a) decreased perceptions of experienced benefits
+previously held status (Knetsch 1989). After such a demo-               and (b) increased levels of negative affect.
+
+
+70 / Journal of Marketing, May 2009
+                  FIGURE 1                                       line. We required all participants to be active members of at
+     Structural Model of the Psychological                       least one frequent-flier program in real life. We offered no
+   Mechanisms Between Demotion and Loyalty                       further information to the stable-status group but presented
+                  Intentions                                     the elevation manipulation to the elevated- and demoted-
+                                                                 status groups. Finally, for the demoted group only, we pro-
+                                                                 vided the demotion manipulation. We report all manipula-
+                         Customer                                tions in Appendix A.
+                (–)      benefits        (+)                          Measures. After presenting the background information
+                                                                 and manipulations, we asked participants to rate their per-
+  Customer                                         Loyalty       ceptions of the convenience and recognition benefits offered
+  demotion                                       intentions
+                                                                 by Premier Air, their experience of negative affect, and their
+                (+)                       (–)                    loyalty intentions (Agustin and Singh 2005). We adopt
+                         Negative                                reflective multi-item measures for all latent variables from
+                          affect                                 the extant literature and slightly modify them to fit the pur-
+                                                                 pose of the current research; all items appear in Appendix
+                                                                 B. Furthermore, the questionnaire includes manipulation
+                                                                 and realism check items.
+     Study 1: Testing the Effect of                                   Sample. We applied a data collection procedure similar
+    Customer Demotion on Loyalty                                 to that which Tokman, Davis, and Lemon (2007) use.
+     Intentions with a Laboratory                                Specifically, students in undergraduate marketing classes at
+              Experiment                                         a major public university in the southwestern United States
+                                                                 solicited participants according to a provided list of criteria
+Methodology                                                      and directed them to a Web site that contained the scenario
+     Context and dramaturgy. We test the proposed effects of     descriptions and questionnaire. The quota character is an
+customer demotion in the context of airlines’ frequent-flier     accepted characteristic for experimental research (Hennig-
+programs (see Dreze and Nunes 2004). This industry con-          Thurau et al. 2006). Students received extra credit for their
+text is appropriate because differentiation in customer status   contribution. Participants were incentivized by being
+is a widespread marketing practice among airlines. We con-       entered into a free drawing to win one of ten $30 gift cer-
+duct an experimental scenario study with three different ser-    tificates for the online retailer Amazon.com. Each partici-
+vice scenarios, corresponding to a nested between-groups         pant in the experiment agreed to be called if they won the
+design in which the scenarios vary on two factors: status        drawing or for personal validation. Contacting the winners
+elevation and status demotion. A status reduction implies        of the drawing and a set of random participants indicated no
+that the customer has been awarded elevated status previ-        problematic responses. Our final sample included 359 par-
+ously, so status demotion represents a nested factor within      ticipants; their average age was 45 years, 53% were women,
+the elevated condition. Consequently, the three experimen-       and 49% had experienced college education.
+tal groups are as follows: (1) a stable-status group (no ele-
+                                                                 Manipulation and Realism Checks
+vation, no demotion), (2) an elevated-status group (eleva-
+tion, no demotion), and (3) a demoted-status group               We record the effectiveness of our manipulation of status
+(elevation, demotion).                                           elevation with two items (“At one point, I was elevated to a
+     Scenario methods, which ask participants of experi-         higher customer status,” and “At one point, I was given a
+ments to imagine themselves in hypothetical constellations       preferred customer status by Premier Air”) measured on
+and roles, are designed to provide insight into social psy-      seven-point scales ranging from “absolutely false” (1) to
+chological responses to hypothetical situations and have         “absolutely true” (7) (α = .88). An analysis of variance
+proved ideal for such constellations (Kwon and Weingart          (ANOVA) of the composite score supports the effectiveness
+2004). In this specific case, each of our three scenarios asks   of the status elevation manipulation (Melevation = 5.96,
+participants to envision themselves as long-term customers       Mno elevation = 4.59; F(1, 357) = 59.03, p < .001).1 Likewise,
+of the fictitious airline Premier Air. We assigned respon-       we test our status demotion manipulation using three items:
+dents randomly to one of the three customer status scenar-       “My status as a customer was degraded,” “My status as a
+ios, in line with Dreze and Nunes’s (2007) recommenda-           customer was demoted,” and “My status as a customer was
+tion. To provide realistic experimental manipulations, we        reduced” (α = .92). Again, the manipulation is successful
+reviewed existing hierarchical loyalty programs to deter-        (Mdemotion = 5.02, Mno demotion = 2.35; F(1, 357) = 218.73,
+mine the benefits they offer customers with elevated status.     p < .001). We find no significant effect of the status demo-
+We found that convenience and recognition benefits are           tion manipulation on the respondents’ elevation perceptions
+among the most widely used in the airline industry, and          (Mdemotion = 6.09, Mno demotion = 5.75; F(1, 245) = 3.58, not
+therefore we focus on these benefits. We also studied the        significant) and thus rule out confounding effects.
+formal conditions of elevated customer membership in the
+airline industry and designed our manipulations accord-             1An explanation for the relatively high mean value in the non-
+ingly. At the beginning of the experiment, participants in all   elevated condition is that, to some extent, respondents may con-
+three experimental groups reviewed background informa-           sider participation in the loyalty program per se one form of a sta-
+tion about Premier Air and their relationship with the air-      tus advantage (compared with nonmembers of the program).
+
+
+                                                                            Does Customer Demotion Jeopardize Loyalty? / 71
+    To investigate the realism of our experimental design,                and reductions to provide evidence for the asymmetric
+we also include two “realism check” items (Darley and Lim                 nature of the overall effect (e.g., Sen and Bhattacharya
+1993) in the questionnaire, using the same scales (“I could               2001). In a first step, an integrative analysis with all three
+imagine an actual airline doing the things described in the               groups reveals that the differences in the loyalty intentions
+situation earlier,” and “I believe that the described situation           means are highly significant (F(2, 356) = 43.80, p < .001).
+could happen in real life,” α = .90). The responses to these              More specifically, although status elevations exert a positive
+items reflect a sufficient level of realism of the employed               impact on loyalty intentions (MSS = 5.38, MES = 5.84; F(1,
+manipulations (Mcomposite score = 5.43, SD = 1.51).2                      212) = 5.55, p < .05), the negative impact of demotions
+                                                                          appears to be much more pronounced (MES = 5.84, MDS =
+Validity Assessment                                                       4.09; F(1, 245) = 77.57, p < .001), demonstrating asymmet-
+We conduct a confirmatory factor analysis using LISREL                    ric characteristics. Moreover, the findings suggest that
+8.71 to assess the measurement properties of our scales for               demoted customers’ loyalty intentions are significantly
+convenience benefits, recognition benefits, negative affect,              lower than those of customers whose status never increased
+and loyalty intentions. The results indicate a good overall fit           in the first place (MSS = 5.38; F(1, 257) = 39.33, p < .001).
+of the model (χ2(95) = 173.42, p < .001; root mean square                 These results fully support H1 and suggest that though ele-
+error of approximation = .04; nonnormed fit index = .99;                  vated customer status increases customers’ loyalty inten-
+and comparative fit index = .99), as well as solid psychome-              tions as companies hope, demoted customers exhibit sub-
+tric properties of the measures. Specifically, all standard-              stantially lower loyalty intentions than customers who have
+ized factor loadings exhibit statistical significance at p <              never experienced a status increase.
+.001, which indicates convergent validity. Factor magni-                      In the next step, we investigate the psychological
+tudes range from .69 to .97 and demonstrate positive signs.               mechanisms through which status demotions may reduce
+Evidence of internal consistency stems from composite reli-               customer loyalty intentions. Following the advice of
+ability (values ranging from .90 to .97), alpha scores (.90 to            Bagozzi and Yi (1994), we apply the distribution-free
+.97), and average variance extracted (AVE; .69 to .89). We                approach of partial least squares (PLS) structural equation
+also achieve discriminant validity according to Fornell and               modeling to analyze our experimental data.3 We use Smart-
+Larcker’s (1981) suggested criterion because the AVE is                   PLS 2.3 to conduct the analysis. We create two subsamples
+greater than the squared correlation for each pair of factors.            to provide evidence of the proposed relationships from dif-
+We provide the descriptive information and bivariate corre-               ferent conceptual angles. The first subsample comprises
+lations in Table 1.                                                       demoted- versus elevated-status respondents (but excludes
+                                                                          members of the stable-status group), whereas the second
+Results                                                                   subsample contains demoted-status and stable-status (but
+To assess the proposed overall asymmetric effect of cus-                  not elevated-status) respondents. To determine the statistical
+tomer demotion on loyalty intentions, we compare the three                significance of the parameter estimates, we generate t-
+groups, which differ in terms of initial and final elevated               values with a nonparametric bootstrapping procedure. We
+status (i.e., stable, elevated, and demoted status), akin to the          generate 500 resamples, all of which are the size of the
+procedures that Strahilevitz and Loewenstein (1998)                       original observations (Efron 2000). Table 2 summarizes the
+demonstrate. We employ a set of corresponding ANOVAs to                   estimation results for both subsample comparisons.
+compare the size of the effects caused by status elevations                   Comparing demoted- and elevated-status customers, we
+                                                                          find that status demotion exerts a strong negative effect on
+   2A postexperimental inquiry yielding 82 additional qualitative
+                                                                          both convenience benefits (γ = –.52, t = –11.47) and recog-
+                                                                          nition benefits (γ = –.37, t = –6.75). In other words, cus-
+responses regarding participants’ perceived purpose of the experi-
+ment indicates that demand artifacts are of no relevant concern for       tomers’ benefit perceptions are lower after a demotion.
+this research. Detailed information on this inquiry is available on       Similarly, status demotion strongly increases customers’
+request.                                                                  experience of negative affect (γ = .57, t = 12.64). Regarding
+                                                                          the impact of benefits and emotions on loyalty intentions,
+                      TABLE 1                                             we find that convenience benefits (β = .23, t = 3.63) and
+         Study 1: Correlation Matrix (n = 359)                            negative affect (β = –.53, t = –9.68) influence loyalty inten-
+                                                                          tions, whereas the path coefficient from recognition benefits
+                           M (SD) DEM CB RC AFF LOY                       to loyalty intentions is positive but insignificant (p < .05).
+                                                                          To determine whether the benefits and negative affect fully
+Customer demotion           N.A.      1.00                                mediate demotion’s impact on customer loyalty intentions
+  (DEM)
+                                                                          or whether other phenomena also influence it, we estimate a
+Convenience benefits        4.81      –.43 1.00
+  (CB)                     (1.82)                                         rival model with an additional direct path from customer
+Recognition benefits        3.12      –.31    .53 1.00                    demotion to loyalty intentions (Iacobucci, Saldanha, and
+  (RC)                     (1.64)
+Negative affect             2.83       .54 –.38 –.24 1.00                    3All structural models, including rival models, were also esti-
+  (AFF)                    (2.07)
+                                                                          mated with covariance-based structural equation modeling using
+Loyalty intentions          4.99      –.43    .50 .36 –.61         1
+                                                                          LISREL 8.71. Both methods, PLS and LISREL, lead to identical
+  (LOY)                    (1.72)
+                                                                          findings in terms of the (in)significance of parameter estimates
+Notes: All correlations are significant at p < .01 (two-tailed). N.A. =   and their signs. Neither method provides higher or lower estimates
+       not applicable.                                                    or t-values than the other one.
+
+
+72 / Journal of Marketing, May 2009
+                                                          TABLE 2
+                                        Study 1: Path Coefficients from PLS Analysis
+
+                                            Effects on Cognitive and Affective Consequences
+                                                          Estimate                           t-Value                         R2
+                                                 Demoted   Demoted   Demoted   Demoted   Demoted   Demoted
+                                                  Versus    Versus    Versus    Versus    Versus    Versus
+Dependent                                        Elevated   Stable   Elevated   Stable   Elevated   Stable
+Variable                  Structural Path       Subsample Subsample Subsample Subsample Subsample Subsample
+Convenience        Demotion →                      –.52**        –.32**            –11.47              –5.78         .27             .10
+  benefits           convenience benefits
+Recognition        Demotion →                      –.37**        –.29**              –6.75             –4.80         .13             .09
+  benefits           recognition benefits
+Negative           Demotion →                       .57**            .49**           12.64              9.88         .33             .24
+  affect             negative affect
+
+                                                      Effects of Loyalty Intentions
+
+Loyalty            Convenience benefits →           .23**            .21**            3.63              3.16         .52             .40
+  intentions         loyalty intentions
+                   Recognition benefits →           .08              .13*             1.58              2.15
+                     loyalty intentions
+                   Negative affect →               –.53**        –.48**              –9.68             –8.81
+                     loyalty intentions
+*p < .05 (two-tailed).
+**p < .01 (two-tailed).
+
+
+Deng 2007). The added path is insignificant (t = .95), pro-                  hierarchical loyalty program that distinguishes between a
+viding evidence for full mediation and support for H2.                       standard customer card, which any customer can apply for
+     The results remain similar when we compare demoted-                     and which offers minor advantages, such as flexible pay-
+and stable-status customers. All the path coefficients point                 ment plans, and a “gold card,” which assigns customers an
+in the same directions, and all significant paths from the                   elevated status with several additional recognition and con-
+first analysis are also significant here. The only difference is             venience benefits (e.g., VIP events and access, preferred
+that the relationship between recognition benefits and loy-                  parking). The company automatically upgrades customers
+alty intentions is indeed significant in this analysis (β = .13,             to gold status when they spend $7,500 or more within two
+t = 2.15). A key insight of the second model test is that cus-               consecutive years; the upgrading takes place throughout the
+tomers who lose their preferred customer status perceive                     year after the required spending level has been reached.4 In
+significantly fewer benefits from a service provider and                     2006, approximately 1.5% of the company’s customer cards
+report significantly more negative feelings toward the ser-                  were gold cards. The company systematically demotes gold
+vice provider than otherwise identical customers who have                    card owners when they no longer meet the required reve-
+never been elevated. Again, we estimate a rival model, and                   nues, sending a letter that states that because the customer’s
+the results suggest that the added relationship between                      revenues did not meet the revenue required for gold status
+demotion and loyalty intentions is insignificant (t = .54)                   over the past two years, he or she has been demoted and that
+and, therefore, fully mediated by the proposed psychologi-                   the gold card is no longer valid, a procedure similar to our
+cal mechanisms.                                                              experimental manipulations. The demotion act is conducted
+                                                                             annually by the end of February.
+    Study 2: Investigating Demoted                                           Study Population
+     Customer Behavior in a Field                                            We obtained two sets of purchase data from the company.
+                Setting                                                      The first data set includes all transactions between January
+We conducted Study 1 in a laboratory context. In Study 2,                    2004 and July 2007 from the 1423 customers whose status
+we analyze customers’ behavioral reactions to status demo-                   was reduced in 2006 (individual-level data before 2004 are
+tion using proprietary purchase data from a different indus-                 deleted by the company and therefore were not available).
+try context.                                                                 Note that our key variable for this analysis is purchase
+                                                                             behavior of relationship customers over a limited period,
+Company Background                                                           which is conceptually different from loyalty intentions,
+We gained access to proprietary sales activity data from a                   which tend to have a “stronger theoretical meaning”
+major retail company that operates department stores across                  (Kumar and Reinartz 2006, p. 98). However, we expect
+Europe. Department store retailing has been demonstrated
+to be an effective context for this type of research (e.g.,                    4To protect the company’s identity, all numbers reported in this
+Lacey, Suh, and Morgan 2007). The company maintains a                        part of the article are multiplied by a constant factor.
+
+
+                                                                                        Does Customer Demotion Jeopardize Loyalty? / 73
+similar results for both constructs. To include data for four    and between t + 1 and t + 2 (the periods following demo-
+years (two years before demotion and two years after demo-       tion). Predemotion differences are nonsignificant (revenues:
+tion), we consider transactions that took place only until       t(2763) = 1.337; transactions: t(2844) = –.078). The differ-
+July of the respective year. A time frame of four years of       ence in revenues between the two postdemotion states is
+such proprietary company data of customers’ purchase             also nonsignificant (t(2824) =.86), but the decline in trans-
+behaviors parallels similar research efforts (e.g., Wangen-      actions is significant, though smaller than immediately after
+heim and Bayon 2007). Because of the strong seasonal var-        demotion (p < .05, t(2844) = 2.31). These results strongly
+iation in retail revenues, comparing revenues (or transac-       suggest that the decline in revenues and transactions
+tions) between different months or periods does not seem         observed after the demotion is mainly caused by the demo-
+appropriate. Overall, this data set contains approximately       tion act itself rather than by any kind of trend. This is also
+150,000 individual transactions, corresponding to revenues       supported by t-tests of the differences in revenues and trans-
+of approximately $4.4 million. All data are adjusted for         actions following the demotion and the predemotion and
+inflation. The second data set contains all transactions from    postdemotion differences, which show that the effects
+the 1810 customers whose status was upgraded to gold dur-        immediately following demotion are significantly stronger
+ing 2006, which enables us to compare the revenues after         than those before and after the demotion act (predemotion
+the demotion with customers’ reaction to a status increase.      versus demotion: revenues: p < .001, t(2785) = 4.549; trans-
+With regard to the status increase effect on purchase behav-     actions: p < .001, t(2826) = 8.46; postdemotion versus
+ior, we compare a period of equal length before the status       demotion: revenues: p < .001, t(2842) = 5.427; transactions:
+increase with purchase patterns a year after the status          p < .001, t(2774) = 6.22).
+increase.                                                            To test for potential effects of relationship and con-
+                                                                 sumer variables that may provide an alternative explanation
+Results                                                          of the decline in revenues and transactions, we run regres-
+Regarding the customers’ reactions to status demotion, Fig-      sions with the change in revenues and transactions, respec-
+ure 2 depicts the mean scores of the demoted customers’          tively, as dependent variable and the following variables as
+amount spent and number of transactions in our data set for      regressors: length of gold status (in years), relationship
+the two years before the demotion (i.e., t – 2 and t – 1) and    length (in years), and gender and age as customer character-
+the following two years (i.e., t + 1 and t + 2). Both revenues   istics. For change in revenues, the regression function
+and transactions clearly decrease after the demotion (com-       explains only .3% of the dependent variable and is nonsig-
+pared with the same period in the year before the demo-          nificant (F = 1.20). The change in transactions regression
+tion), with revenues being 17.9% lower and transactions          explains only marginally more variance (R2 = .05) and is
+being 21.5% lower. We run t-tests to test the significance of    also nonsignificant (F = 1.62). We conclude that neither
+this decrease; both changes are highly significant (revenues:    alternative relationship variables nor customer characteris-
+p < .001, t(2844) = 7.261; transactions: p < .001, t(2814) =     tics explain the decline in revenues and transactions that
+7.94). We also test the change in revenues and transactions      emerge in the data after consumers are degraded, which
+between t – 2 and t – 1 (the periods preceding demotion)         supports the external validity of the laboratory experimental
+                                                                 findings of Study 1.
+                                                                     Because H1 suggests an asymmetric effect of status
+                   FIGURE 2                                      demotion compared with a status upgrade, we also analyze
+ Study 2: Revenue and Transactions of Demoted                    customers’ reactions to a status upgrade, using the data
+                  Customers                                      from customers upgraded in 2006. We find that revenues do
+                                                                 not increase at all as a reaction to the gold card status. Cus-
+1000                                                             tomers spent $2,432.8 on average in the five-month period
+                                                                 before the status upgrade and $1,735.5 in the same period a
+900                                                              year later. The same pattern can be found for the number of
+                           853.0                                 transactions; whereas the customers in our sample pur-
+             883.2
+800                                                              chased 45.9 times in the preupgrade period, they purchased
+                                        700.3                    only 39.5 times after being upgraded. These results do not
+700
+                                                      680.9      reflect the expected positive effect of the status increase on
+                           607.0                                 customers but show that customers actually buy less,
+600
+             593.5                                               despite their status being upgraded.
+500                                                                  We believe that this finding is specific to our outcome
+                                        476.4         440.3      variables of revenues and transactions and would not exist
+400                                                              for customer loyalty intentions. Likewise, recent research
+                                                                 has suggested that the actual spending levels of “heavy
+300
+                                                                 users” of a service provider, such as the elevated customers
+          t–2           t–1           t+1           t+2
+                                                                 in this field study, are not positively influenced by tiered
+       Average revenues per customer (in U.S. dollars)
+                                                                 rewards provided by loyalty programs (Liu 2007). The cur-
+       Average number of transactions (× 20)                     rent findings suggest that the high revenues that led to the
+                                                                 status increase reflect exceptional one-time constellations
+                                                                 for a substantial number of customers, who have difficulty
+
+
+74 / Journal of Marketing, May 2009
+maintaining such spending levels. However, note that our         events (Kelley and Michela 1980). This impulse offers com-
+results cannot rule out that customers would have shopped        panies an opportunity to modify customers’ causal attribu-
+less in the postupgrade period with the company even if          tions by manipulating the information available to them
+their status had not been increased, because customer life-      (Folkes 1987). Causal attributions refer to people’s percep-
+time value models usually assume a retention rate of less        tions about who or what is responsible for certain events,
+than 1, which implies a continuous downward slope of reve-       and they serve as important determinants of consumers’
+nues over time for a given cohort of customers (Kumar and        respective affective and behavioral responses (Poon, Hui,
+Reinartz 2006); the status increase might have diminished        and Au 2004). Attribution theory explains causal attribution,
+the function’s slope. A comparison of the postupgrade and        proposing that an event (e.g., negative service incident)
+predemotion revenues and transactions, even though they          prompts a sequence of (1) causal antecedents, (2) causal
+result from two samples and may be biased by seasonal            dimensions, (3) affect, and (4) behavior (Weiner 1985).
+effects, supports the existence of this downward slope, the           In our discussion as to which loyalty program design
+decline of which is substantially strengthened by customer       variables service companies can use effectively to manipu-
+demotion.                                                        late customers’ causal attributions for their demotions (for a
+     In summary, our initial experiment supports our propo-      similar approach, see Bitner 1990), we concentrate on two
+sition that demotion has the potential to drive loyal cus-       causal dimensions—namely, locus of control and controlla-
+tomers away from a company through different psychologi-         bility—and introduce the design variables of membership
+cal mechanisms. Our analyses of company sales data show          condition information, customer spending information, and
+that the negative effect of demotion can also affect actual      competitive pressure information, all of which the fictitious
+spending behavior. This raises the question whether firms        company in Study 1 did not use. We refrain from manipu-
+can mitigate (or even completely compensate for) the             lating the causal dimension of status stability, because the
+potentially harmful consequences of customer demotion            customer status awarded by hierarchical loyalty programs
+when they design their hierarchical loyalty programs. Next,      varies with customers’ spending behavior and thus is unsta-
+we propose and test the effectiveness of measures that com-      ble by definition. In addition, we propose two forms of
+panies can deploy to reduce such negative effects.               company compensation that can reduce customers’ negative
+                                                                 affect and decreases in loyalty intentions: monetary and
+                                                                 emotional compensation (i.e., offering an apology). We
+  Alleviating the Pain: Can Loyalty                              expect that some design variables influence loyalty inten-
+ Program Design Variables Reduce                                 tions through affect, and therefore we include the latter con-
+                                                                 struct in our model (see Figure 3).
+   the Negative Consequences of
+        Customer Demotion?                                       Locus of Control Effects
+Customers tend to search for information that helps them         When consumers believe that they can influence a certain
+comprehend the underlying causes that trigger negative           outcome (i.e., have an internal locus of control), the inten-
+
+                                                 FIGURE 3
+            Structural Model of Marketing Activities, Causal Dimensions, and Loyalty Intentions
+
+
+                                                                        Negative
+                                                                         affect
+      Membership                                                                       (–)
+       condition      (+)
+                                                  (–)
+      information
+                                 Customer              (+)
+                              locus of control
+                     (+)
+        Customer                                                                                              Loyalty
+        spending                                                                                            intentions
+       information
+                                                 (+)
+
+      Competitive                                      (–)
+                      (–)
+        pressure              Controllability                                                (+)
+      information                                                      (+)
+                                                                 (–)                 (–)
+
+                                                                Value of
+                                                                monetary             Value of
+                                                              compensation           apology
+
+
+
+
+                                                                             Does Customer Demotion Jeopardize Loyalty? / 75
+sity of their feelings toward a third party that is also related         H5: When a customer’s status is demoted, the provision of
+to the outcome tends to be weaker (Hui and Toffoli 2002).                    information about competitive pressures on the firm
+Such an internal locus of control occurs when a consumer                     decreases the customer’s negative affect and increases loy-
+                                                                             alty intentions through perceptions of uncontrollability.
+expects a specific outcome because he or she has the infor-
+mation needed to build that expectation, making him- or
+herself responsible for the outcome (Zuckerman 1979).                Compensation Effects
+Specifically, information about “causal rules” influences            Companies can also use design variables to reduce the
+people’s causal attributions (Weiner 1985, p. 565). Transfer-        negative consequences of customer demotion more directly.
+ring this rationale into the context of customer demotion,           Specifically, prior applications of attribution theory in the
+we argue that formal membership conditions, such as a cer-           context of negative consumption experiences indicate that
+tain spending level (e.g., flight miles per year) required to        consumers desire financial compensation and apologies
+maintain an elevated status, function as the causal rules of         from the offending firm (Folkes 1984a). Financial compen-
+hierarchical loyalty programs, so timely provision of infor-         sation represents monetary value for the recipient, and
+mation about such membership conditions by the service               apologies increase liking and forgiveness (Darby and
+firm should facilitate an internal locus of control. This shift      Schlenker 1982). We expect that monetary compensations
+of locus should then reduce the negative affect that results         and apologies offered by a firm reduce negative affect and
+from a status demotion and eventually lead to a lower drop           increase the loyalty intentions of demoted customers:
+in loyalty intentions:
+                                                                         H6: When a customer’s status is demoted, monetary compen-
+   H3: When a customer’s status is demoted, the provision of                 sation offered to the customer by the firm decreases nega-
+       information about elevated-status membership conditions               tive affect and increases loyalty intentions.
+       decreases the customer’s negative affect and increases loy-       H7: When a customer’s status is demoted, an apology offered
+       alty intentions through perceptions of an internal locus of           to the customer by the firm decreases negative affect and
+       control.                                                              increases loyalty intentions.
+    People’s attributions of locus of control also stem from
+their knowledge of their own behavior (Hansen and
+Donoghue 1977). For example, people who are aware that                 Study 3: Testing the Effects of
+they have failed to follow instructions for product usage             Loyalty Program Design Variables
+perceive an internal locus of causality for related product          Methodology
+failures (Folkes 1984b). With regard to demotion, a cus-
+                                                                         Context and dramaturgy. We test our loyalty program
+tomer’s causal attributions related to the locus of control
+                                                                     design variables hypotheses with a second scenario experi-
+should depend on information about his or her decline in
+                                                                     ment, employing the same industry context (i.e., airlines) as
+spending with the company as the reason for the demotion.
+                                                                     in Study 1. The design is a 2 (membership information ver-
+Specifically, such information by the service firm suggests
+                                                                     sus no information) × 2 (customer spending information
+that the customer holds personal responsibility for the
+                                                                     versus no information) × 2 (competitive pressure informa-
+demotion of his or her status and thus should reduce the
+                                                                     tion versus no information) × 2 (monetary compensation
+stimulation of negative affect and limit the resulting
+                                                                     versus no monetary compensation) × 2 (apology versus no
+decrease of loyalty intentions:
+                                                                     apology) full-factorial between-groups design with 32
+   H4: When a customer’s status is demoted, the provision of         experimental groups. We report the full manipulations,
+       information about the customer’s decline in spending with     which extend the background, elevation, and demotion
+       the firm decreases the customer’s negative affect and
+                                                                     information used in Study 1, in Appendix C. After present-
+       increases loyalty intentions through perceptions of an
+       internal locus of control.                                    ing the manipulations, we asked participants to indicate
+                                                                     their attributional reactions (i.e., locus of causality, control-
+                                                                     lability), level of negative affect, and loyalty intentions
+Controllability Effects                                              toward Premier Air on a set of rating scales. We also
+Judgments about the controllability of an event become less          included a stable-status group and an elevated-status control
+pronounced when people acknowledge the situational con-              group.
+straints of the actor that causes the event (Gilbert, Pelham,            Measures. We use the same scales for negative affect
+and Krull 1988). In other words, external explanations of a          and loyalty intentions as in the first study. Our scales for
+negative event reduce people’s perceptions of controllability        locus of causality and controllability come from Oliver
+(Folkes 1984b). In particular, information about a com-              (1997) and McAuley, Duncan, and Russell (1992), respec-
+pany’s competitive situation can influence customers’ per-           tively, and are slightly modified to fit the context of this
+ceptions of the controllability of an event (Hunt, Kernan,           research (i.e., airline frequent-flier programs). Because con-
+and Mizerski 1983). Accordingly, we suggest that informa-            sumers maintain different normative expectations about
+tion about competitive pressure experienced by a company             compensation (Bolton and Lemon 1999), we measure the
+might create a notion of increased uncontrollability, which          perceived value of the monetary and emotional compensa-
+should decrease customers’ negative affect, leading to               tions in our empirical investigation by adapting Yi and
+higher loyalty intentions toward the focal firm (e.g., Folkes,       Jeon’s (2003) scale and thus detect the general effect of our
+Koletsky, and Graham 1987):                                          compensation manipulations rather than the idiosyncratic
+
+
+76 / Journal of Marketing, May 2009
+effects of a specific fee or apology. We list all the measures       tive fit index = .99) and solid psychometric properties of our
+used in this study in Appendix B.                                    scales. Specifically, all standardized factors loadings have a
+    Sample. We apply the same sampling procedure as in               positive sign and substantial magnitude, ranging between
+Study 1 for the full-factorial design but use a different set of     .76 and .97. Each loading is significant at p < .001, in sup-
+students. Again, participants need to be current members of          port of convergent validity. The composite reliabilities
+actual frequent-flier programs. Overall, 487 participants            demonstrate values between .89 and .95, alphas range from
+completed this experiment and were considered usable for             .90 to .95, and AVEs vary from .68 to .82. All construct
+data analysis (319 corresponding to the factorial design and         pairs achieve discriminant validity (Fornell and Larcker
+168 to the control groups). Participants were an average age         1981). Descriptive statistics and correlations for this study
+of 43 years, 49% were women, and 49% had attended at                 appear in Table 3.
+least some college.
+                                                                     Results
+Manipulation and Realism Checks                                      We first compare the combined sample of respondents who
+We asked respondents whether they believed that they had             experienced a status demotion with the stable-status and
+received information regarding membership conditions,                elevated-status control groups. The results are consistent
+customer spending, and competitive pressure on a scale               with Study 1, and ANOVAs provide additional evidence
+from 1 (“absolutely false”) to 7 (“absolutely true”). For            that customer demotion can harm healthy relationships with
+example, we measure respondents’ perceptions of member-              customers. Specifically, loyalty intentions scores are signif-
+ship condition information with the statement “When I was            icantly lower for demoted customers (MDS = 4.50) than for
+first awarded Elite Member status, I was informed by Pre-            both stable-status (MSS = 5.92; F(1, 384) = 37.88, p < .001)
+mier Air about the formal requirements to maintain that sta-         and elevated-status (MES = 6.25; F(1, 418) = 88.02, p <
+tus.” The ANOVA results show that all mean differences are           .001) customers.
+statistically significant and in the expected direction (F-              When we compare the loyalty intentions means of
+values range from 7.70 to 90.60, all ps < .01). We also test         demoted customers exposed to one of the five manipula-
+for confounding effects. The only potentially confounding            tions with those of elevated-status and stable-status cus-
+relationship is a significant effect of membership condition         tomers, we find that loyalty intentions are higher for four of
+information on customer spending information (F(1, 287) =            the five manipulations compared with demoted customers
+10.94, p < .001). However, this unintended manipulation              with no positive manipulation, which suggests that loyalty
+corresponds to an effect size of a partial η2 = .03, which is        program design variables can indeed mitigate the negative
+much smaller than the effect size of the desired effect (par-        effects of customer demotion to a certain extent (see Table
+tial η2 = .24) and, according to Perdue and Summers (1986,           4). However, customers who were neither demoted nor ele-
+p. 323), should “not be of great concern.” We again asked            vated exhibited higher loyalty intentions than those who
+respondents to judge the realism of our experimental sce-            were exposed to one or even all relevant loyalty program
+narios, using the same items as in Study 1. As in our first          design variables, so the power of these actions appears lim-
+experiment, the results suggest that participants perceived          ited in its effect.
+the experimental design as realistic (Mcomposite score = 5.86,           Next, to test the relationships proposed in H3–H7, we
+SD = 1.45).                                                          use the demotion scenarios and apply PLS. The results
+                                                                     appear in Table 5. Regarding the links between loyalty pro-
+Validity Assessment                                                  gram design variables and causal dimensions, our findings
+We again assess the measurement properties of all depen-             suggest that membership condition information (γ = .19, t =
+dent variables with a confirmatory factor analysis (LISREL           3.53) and customer spending information (γ = .20, t = 3.94)
+8.71), which indicates a good overall fit of the model               increase perceptions of an internal locus of control, as H3
+(χ2(67) = 109.83, p < .001; root mean square error of                and H4 propose. Consistent with H3 and H4, an internal
+approximation = .04; nonnormed fit index = .99; compara-             locus of control reduces negative affect (β = –.34, t = –6.28)
+
+                                                         TABLE 3
+                                            Study 3: Correlation Matrix (n = 319)
+
+                                             M (SD)         CI      MI       CP       CLO      AFF      CO     LOY      EC     AP
+
+Customer spending information (CI)            N.A.        1
+Membership condition information (MI)         N.A.        –.01     1
+Competitive pressure information (CP)         N.A.        –.04      .08     1
+Customer locus of control (CLO)            4.19 (2.22)     .19**    .19**   –.15**   1
+Negative affect (AFF)                      4.09 (1.78)    –.05     –.12*    –.02     –.35**   1
+Controllability (CO)                       5.40 (1.91)     .00     –.04     –.22**    .11*     .07     1
+Loyalty intentions (LOY)                   5.06 (1.79)     .07      .04     –.09      .39**   –.39**    .06   1
+Value of monetary compensation (EC)        2.32 (1.80)      .00    –.08     –.05       .00      .00      .11*   .06  1
+Value of apology (AP)                      3.33 (2.06)     .04      .01      .14      .06     –.14*     .18**  .20**  .34**     1
+*p < .05 (two-tailed).
+**p < .01 (two-tailed).
+Notes: N.A. = not applicable.
+
+
+
+                                                                                  Does Customer Demotion Jeopardize Loyalty? / 77
+                                                         TABLE 4
+                                        Study 3: Overview of Loyalty Intention Means
+                                                                       Elevated-Status Control                  Stable-Status Control
+                                                                       Group (n = 101, M = 6.26)               Group (n = 67, M = 5.93)
+Company Measures                               M            n                  F                  p<                   F                 p<
+
+Membership condition information              4.59         167         (1, 266) = 72.87          .001         (1, 232) = 30.25           .001
+Customer spending information                 4.63         157         (1, 256) = 61.36          .001         (1, 222) = 25.17           .001
+Competitive pressure information              4.33         146         (1, 245) = 92.75          .001         (1, 211) = 40.92           .001
+Monetary compensation                         4.54         173         (1, 272) = 76.59          .001         (1, 238) = 32.31           .001
+Apology                                       4.57         168         (1, 267) = 71.07          .001         (1, 233) = 29.71           .001
+All measuresa                                 4.77          11               N.A.c               N.A.               N.A.                 N.A.
+No measuresb                                  4.44          13               N.A.                N.A.               N.A.                 N.A.
+a“All measures” denotes that participants were exposed to all five manipulated conditions, including information pertaining to membership con-
+ditions, customer spending, competitive pressure, monetary compensation, and apology.
+b“No measures” denotes that participants were not exposed to any of the five manipulated conditions.
+cN.A. = significance tests are not applicable because of a limited number of cases in group.
+
+
+
+                                                          TABLE 5
+                                        Study 3: Path Coefficients from PLS Analysis
+                                                     Effects on Causal Dimensions
+Structural Path                                                        Estimate             t-Value             Total Impact              R2
+
+Membership condition information → customer locus                         .19**               3.53                    .19                 .08
+Customer spending information → customer locus                            .20**               3.94                    .20
+Competitive pressure information → controllability                       –.23**              –4.43                   –.23                 .05
+
+                                                       Effects on Negative Affect
+
+Customer locus → negative affect                                         –.34**              –6.28                   –.34                 .14
+Controllability → negative affect                                         .01                  .21                    .01
+Value of monetary compensation → negative affect                          .06                 1.04                    .06
+Value of apology → negative affect                                       –.14*               –2.38                   –.14
+
+                                                     Effects on Loyalty Intentions
+
+Customer locus → loyalty intentions                                       .27**               4.96                    .37                 .25
+Controllability → loyalty intentions                                     –.02                 –.33                   –.01
+Value of monetary compensation → loyalty Intentions                       .01                  .21                    .00
+Value of apology → loyalty intentions                                     .15*                2.49                    .19
+Negative affect → loyalty intentions                                     –.28**              –4.93                   –.28
+*p < .05 (two-tailed).
+**p < .01 (two-tailed).
+
+
+and increases loyalty intentions (β = .27, t = 4.96). Accord-             full support of H7. The difference in impact of apologies
+ingly, we find full support for H3 and H4. However, while                 and monetary compensations is in line with research that
+competitive pressure information indeed negatively affects                suggests that social benefits, such as personal communica-
+the notion of controllability (γ = –.23, t = –4.43), as H5 pro-           tion by service firm representatives, affect customers’ com-
+poses, the relationships between controllability and both                 mitment to and, thus, loyalty toward firms to a greater
+negative affect and loyalty intentions are insignificant,                 extent than economic incentives (Hennig-Thurau, Gwinner,
+meaning that information about competitive pressure does                  and Gremler 2002). Finally, negative affect again reduces
+not reach these outcome variables, which is in conflict with              customer loyalty intentions (β = –.28, t = –4.93).
+H5. The rationale for this lack of impact of controllability                  In summary, the results of Study 3 suggest that cus-
+may be that the formal requirements and assured benefits of               tomers’ perceptions of locus of control and controllability
+loyalty programs are perceived as contractual in nature by                can be manipulated by deploying relevant loyalty program
+consumers (Rowley 2007), thus potentially eliciting little                design variables. However, the impact of these two causal
+sympathy for firms struggling with their self-imposed rules.              dimensions on customers’ experiences of negative affect
+The value of the monetary compensation has no impact on                   and loyalty intentions differs. Whereas a perceived internal
+either outcome variable, which does not support H6. How-                  locus of control increases loyalty intentions both directly
+ever, the value of an apology reduces the customer’s nega-                and indirectly by reducing the negative affect caused by
+tive affect (γ = –.14, t = –2.38) and directly increases his or           demotion incidents, controllability does not influence any
+her loyalty intentions toward the firm (γ = .15, t = 2.49), in            of the outcome variables significantly. The two compensa-
+
+
+78 / Journal of Marketing, May 2009
+tion measures included in our study also differ in their         pose, we compare the effects of a bidirectional hierarchical
+potential to reduce negative affect and increase loyalty         customer loyalty program (BHLP), in which customers are
+intentions. While the value of a monetary compensation           both upgraded and demoted, on customer equity with two
+does not appear to exert any impact on these outcome             strategic alternatives to such a program: (1) a nonhierarchi-
+variables, the value of an apology reduces demoted cus-          cal loyalty program in which customers are neither
+tomers’ negative affect and increases their loyalty inten-       upgraded nor demoted (NHLP) and (2) a unidirectional
+tions, both directly and indirectly through affect. At the       hierarchical customer loyalty program (UHLP) in which
+same time, even when we find significant relationships, the      customers are only upgraded but not demoted. In line with
+absolute size of the effects appears limited, meaning that       the rationale of our empirical studies, we model upgraded
+the loyalty program design variables can only partially          customers U, demoted customers D, and regular (i.e., nei-
+compensate for the overall negative impact caused by cus-        ther upgraded nor demoted) customers R as separate
+tomer demotion.                                                  groups, all being members of the company’s loyalty pro-
+                                                                 gram. Their customer lifetime value, weighted with the
+                                                                 respective group size, determines the company’s customer
+ Managerial Implications: Deciding                               equity:
+    When and How to Demote
+                                                                                                         ⎧                    ⎫
+Whereas hierarchical loyalty programs have been imple-
+mented in several service industries for many years, market-
+                                                                 (1)   CE = N ×   ∑ w × CLV , ⎪⎨⎪0 ≤ w ≤ 1; ∑ w = 1⎪⎬⎪,
+                                                                                        g        g                g       g
+                                                                                   G                     ⎩            G       ⎭
+ing academics have just recently began acknowledging dif-
+ferentiations in customer status as a crucial relationship       where CE is the firm’s customer equity, CLVg is the aver-
+management variable (e.g., Wangenheim and Bayon 2007).           age customer lifetime value per member of group g, w is the
+The initial findings suggest that elevated-status customers      size of a group, G are the groups (with U, D, R ∈ G), and N
+tend to demonstrate certain desired characteristics, such as     is the total number of customers the company has, which
+more pronounced intentions of future purchases (Dreze and        we assume to be constant over time. We define each group’s
+Nunes 2007; Lacey, Suh, and Morgan 2007) and superior            customer lifetime value as follows (Berger and Nasr 1998):
+satisfaction with the firm, compared with standard cus-                                              ∞
+                                                                                    (         ) ∑ (1 +gd)t , {0 ≤ r ≤ 1} ,
+                                                                                                             rt
+tomers (Homburg, Droll, and Totzek 2008). What has               (2)       CLVg = Sg − Cg ×
+remained unexplained, however, is the dark side of such sta-                                     t =1
+tus differences—namely, the demotion inherent with the
+concept of status differences commonly imposed by service        where r is the retention rate for each group g per period t, d
+firms on thousands of customers every day. As a first step       is the discount rate, S are the average sales per member of a
+toward closing this gap, studying customers’ psychological       group, and C are the average marketing costs per member
+and behavioral responses to relationship status reductions       of a group. The marketing costs result from the loyalty pro-
+appears to be highly relevant for marketing researchers and      gram and other marketing activities of the firm. The differ-
+practitioners alike.                                             ence between S and C represents the contribution margin.5
+    Using two experimental investigations and a field study      We assume that r values are equal for R and for customers
+of proprietary company data, we apply ANOVA and PLS              of a firm that does not offer such a program. Studies 1 and 3
+and find that status demotion exerts an overall asymmetric       provide evidence that both the elevation and the demotion
+negative effect on customer loyalty intentions, such that the    of customer status influence customer loyalty intentions,
+negative impact of status decreases is stronger than the         which can be translated into customers’ retention rate r
+positive influence of status increases. We test how service      (Gupta and Zeithaml 2006). More specifically, our experi-
+firms can mitigate the harmful consequences of customer          mental findings suggest that rU > rR > rD and that the effect
+demotion when they design their loyalty programs and find        of demotion is asymmetric (i.e., rU – rR < rR – rD). Study 3
+that firms can indeed manipulate customers’ causal attribu-      also shows that the latter condition is true regardless of the
+tions, but only a perceived internal locus of control and per-   design of the upgrading and demotion process. Further-
+sonal apologies offered to demoted customers reduce              more, we assume that the customers’ sales are not affected
+decreases in loyalty intentions to a certain extent.             by the existence of a hierarchical loyalty program and that,
+    To derive better assessments of whether hierarchical         as customers are upgraded according to their sales, sales are
+loyalty programs are economically reasonable and how
+they should be structured, firms must analyze how status
+increases and decreases affect their success. We address this
+issue, proposing an analytical model with the purpose to aid        5Note that estimating the retention rate for customers in non-
+respective managerial decision making (Thompson, Hamil-          contractual settings “might be an especially daunting task” (Vil-
+ton, and Rust 2005).                                             lanueva and Hanssens 2007, p. 9). Several different methods have
+                                                                 been suggested in the customer lifetime value literature to accom-
+The Effects of Customer Demotion on Customer                     plish this task, but it is beyond the realm of our analytical model-
+Equity                                                           ing to include them in our argumentation. The company in our
+                                                                 empirical case, as well as several airlines, solves this challenge by
+The analytical model links customer demotion to customer         offering a “basic” customer card, which enables the company to
+equity, a key element of firm value from a strategic perspec-    track the purchases of a majority of its customers even when no
+tive (e.g., Rust, Lemon, and Zeithaml 2004). For that pur-       formal “contract” exists.
+
+
+                                                                            Does Customer Demotion Jeopardize Loyalty? / 79
+higher for U than for both D and R (i.e., SU > SR, SD).                               tus upgrades on retention, lowering the marketing costs for
+Regarding costs, the different groups U, D, and R differ in                           U is not an easy solution, because it will not only reduce
+terms of marketing costs, with the average costs per mem-                             ΔCE3 but also alleviate ΔCE1.
+ber of U being higher than those for both members of R and                                Comparing the effects of BHLP and UHLP. Would it be
+D (i.e., CU > CR, CD) as a result of the additional benefits                          a solution only to upgrade but not to demote customers (i.e.,
+offered to upgraded customers. In addition, average market-                           using the positive effects of upgrading and avoiding the
+ing costs per member of R are equal to average marketing
+                                                                                      negative effects of demotion)? To address this question, we
+costs for customers who are NHLP members.
+                                                                                      compare the standard BHLP with the UHLP. The latter pro-
+    Comparing the effects of BHLP and NHLP. To generate                               gram would contain one additional group of customers,
+higher customer equity than a nonhierarchical program, the                            U*—customers who have been upgraded but who no longer
+weighted total customer lifetime value of the three groups                            meet the upgrading requirements but are still treated prefer-
+of the BHLP must be higher than the total NHLP. Formally,                             entially. It is important to consider this group, because the
+                                           ∞                                          average sales per member SU* are equal to those of the
+                                          ∑ (1 + d)
+                                                   rRt
+(3)               w R × ( SR − C R ) ×                                                demoted customer group SD of the BHLP but lower than the
+                                                         t
+                                          t =1                                        average sales per member of the “regular” upgraded cus-
+                          ∞                                           ∞               tomers SU. In this case, the UHLP would need to meet the
+                                rUt
+                         ∑ (1 + d) + w × (S − C ) × ∑ (1 + d)
+                                                                            rDt
++ w U × ( SU − C U ) ×                    D        D             D                    following condition:
+                                      t                                           t
+                         t =1                                        t =1                                                     ∞
+                                                                                                                                         rRt
+                                               ∞    t                                 (7)             w R × ( SR − C R ) ×   ∑ (1 + d)
+                                           ∑ (1 + d) .
+                                                   rNHLP
+                > ( SNHLP − C NHLP ) ×
+                                                                                                                                                 t
+                                                                                                                             t =1
+                                                             t
+                                           t =1                                                                                  ∞
+                                                                                                                                        rUt
+    Whether this condition is met depends on the size of
+                                                                                                     + w U × ( SU − C U ) ×   ∑      (1 + d) t
+                                                                                                                              t =1
+three effects: (1) a positive effect on the customer equity of
+                                                                                                                                     ∞
+the BHLP that stems from the higher retention rate for                                                                                         rUt *
+upgraded customers, (2) a negative effect on the customer                                           + w UN × ( SU * − CU * ) ×    ∑ (1 + d)              t
+                                                                                                                                  t =1
+equity of the BHLP as a result of the lower retention rate for
+demoted customers, and (3) another negative effect on the                                                                        ∞
+                                                                                                                                          rRt
+customer equity of the BHLP caused by the higher market-                                             > w R × ( SR − C R ) ×   ∑ (1 + d)              t
+ing costs (and, consequently, the lower average contribution                                                                  t =1
+margin) for upgraded customers. Formally,                                                                                        ∞
+                                                                                                                                          rUt
+(4)                       rU − rNHLP → ΔCΕ1 ,
+                                                                                                     + w U × ( SU − C U ) ×   ∑ (1 + d)              t
+                                                                                                                              t =1
+(5)                  rNHLP − rD → ΔCΕ 2 , and                                                                                    ∞
+                                                                                                                                        rDt
+(6)                      CU − C NHLP → ΔCΕ 3 .                                                       + w D × ( SD − C D ) ×   ∑      (1 + d) t
+                                                                                                                                               ,
+                                                                                                                              t =1
+    A first finding of our analytical model is that the BHLP
+generates higher customer equity than the NHLP if ΔCE1                                where the term before the greater than sign is the customer
+exceeds the sum of ΔCE2 and ΔCE3. Because of the asym-                                equity of the UHLP and the term after the sign is the cus-
+metric effect of demotion shown in Studies 1 and 3, a posi-                           tomer equity of the BHLP. The U* group has a lower con-
+tive total effect can exist only if the number of upgraded                            tribution margin than demoted customers as a result of the
+customers wU (and, consequently, ΔCE1) is higher than the                             higher marketing costs for upgraded customers, but this
+number of demoted customers wD (and, consequently,                                    group exhibits a higher retention rate. Formally,
+ΔCE2), which constitutes a second finding. The relative                               (8)                 rU * − rD → ΔCΕ 4 , and
+group sizes can be actively influenced by the company
+through manipulating the conditions under which customers                             (9)                   C U * − C D → ΔC Ε 5 .
+are elevated and under which they are demoted, such as the
+minimum spending level required for a higher status (i.e.,                                If we assume that all other parameters are equal, the
+higher spending levels reduce the number of upgraded cus-                             UHLP is superior to the BHLP if the retention rate–based
+tomers) and the length of status upgrade intervals (i.e.,                             effect on customer equity is greater than the cost-based
+longer intervals reduce the number of demoted customers).                             effect (i.e., ΔCE4 > ΔCE5); this is our fourth finding.
+In addition, the incremental marketing costs for the                                  Finally, note that even if this condition is met, the UHLP
+upgraded customer group must be considered. Even if wU is                             must also generate higher customer equity than the NHLP
+greater than wD, a positive total effect of the BHLP requires                         to make sense economically. If the condition given in Equa-
+the retention rate–based increase in customer equity (i.e.,                           tion 3 is not met by the BHLP, the difference in customer
+ΔCE1 – ΔCE2) for upgraded customers to be greater than                                equity between the UHLP and the BDHL (see Equation 7)
+the cost-based decrease in customer equity (i.e., ΔCE3),                              must exceed the difference in customer equity between the
+which represents our third finding. Because Study 1 demon-                            NHLP and the BDHL (see Equation 3), which represents
+strates that perceived benefits fully mediate the effect of sta-                      our fifth finding.
+
+
+80 / Journal of Marketing, May 2009
+Handling the Demotion Process                                     and compare various time frames of (minimum) elevated-
+Although firm-specific applications of the discussed ana-         status membership, as well as incorporating costs into the
+lytical principles may suggest that the elevation and demo-       analysis. At a more fundamental level, it is important to
+tion of customer status is not economically reasonable, it        investigate the extent to which loyalty programs in general
+must be acknowledged that in many service industries, the         and customer status differentiations indeed create “true”
+awarding of such preferred status to high-spending cus-           customer loyalty instead of providing incentives of a short-
+tomers frequently occurs simply for reasons of competitive        term nature to choose a certain service provider (i.e., spuri-
+parity, and it is unrealistic to expect that customer status      ous loyalty; Dick and Basu 1994). Further research could
+demotions can be largely avoided in general. However,             also incorporate a wider array of psychological variables
+many service firms award elevated customer status in one-         into theoretical explanations of customers’ reactions to sta-
+year periods, such that initially elevated customers fre-         tus changes. For example, the potentially moderating
+quently lose their status after one year. Because making          impact of relevant personality traits on status change out-
+reliable assessments about customers’ contributions to            comes represents an avenue for further research. Relatedly,
+firms’ profits based on such brief periods tends to be prob-      it would be worthwhile to account for potential additional
+lematic (Venkatesan, Kumar, and Bohling 2007), it is possi-       effects of attributions in the context of relationship status
+ble that the loyalty of far too many potentially valuable         changes (e.g., positive outcomes). Regarding the samples of
+customers is jeopardized by demoting them prematurely. In         our two experimental studies, we included only consumers
+addition, people may feel that they were not given a fair         who were experienced with airline loyalty programs; we did
+chance to prove themselves as valuable customers within           not limit our study to those whose status had been elevated
+such a limited time frame, which may lead to perceptions of       by an airline in real life. Although our description of bene-
+unfairness, another critical psychological mechanism in           fits exclusively offered to elevated customers is based on a
+customer–company relationships. Given the substantially           content analysis of actual bonus programs, which should
+negative consequences following incidents of status demo-         ensure a high level of external validity, it would be worth-
+tions, we suggest that firms implement longer periods of          while to determine whether customers’ actual experience
+status elevation. We speculate that minimizing the risk of        has any influence on the results. Although our analytical
+driving away valuable customers outweighs the additional          procedures suggest that demand artifacts are no substantial
+marketing costs of extending elevated status for another          threat to our experimental findings, it must be acknowl-
+year or two.                                                      edged that all behavioral experiments are subject to demand
+    Companies should aggressively attempt to maximize the         artifacts to some extent (Argyris 1968), thus representing a
+salience of an internal locus of control by reminding cus-        methodological limitation. Finally, although our analytical
+tomers proactively of both their spending decline and the         model provides important insights into the economic conse-
+formal requirements to maintain an elevated status. We find       quences of hierarchical loyalty programs, further research
+it remarkable that some companies (e.g., Lufthansa) have          could clearly extend the model by testing its assumptions
+begun to offer customers who are about to be demoted the          and by empirically estimating its parameters.
+opportunity to purchase the revenues (e.g., flight miles) that
+are “missing” to maintain their elevated status. Such an
+offer clearly contributes to an internal locus because cus-                   Appendix A
+tomers are enabled to maintain their status actively instead        Study 1: Background Information
+of simply having to accept the company’s decision. In addi-                and Manipulations
+tion, our findings demonstrate that offering customers an
+apology (e.g., through a letter) is a much more efficient         Initial Background Information (Stable-, Elevated-,
+marketing tool in a degradation context than providing            and Demoted-Status Groups)
+monetary compensation. This finding is especially notewor-        Premier Air is one of the largest airline companies in the
+thy because apologies are much cheaper for a company than         world, connecting all major airports around the globe.
+offering financial forms of compensation.                             As a frequent customer of Premier Air, you have been
+                                                                  enrolled in the company’s frequent-flier program ever since
+  Limitations and Further Research                                you started flying with them 5 years ago. The frequent-flier
+Although this study provides initial insights into the psy-       program allows you to accumulate flight miles and to
+chological and behavioral consequences of changes in ser-         redeem those miles on future flights.
+vice customers’ relationship status, subsequent research              You have been flying frequently with Premier Air and
+efforts are needed to gain additional insights into this issue.   enjoyed it.
+Foremost, the effectiveness of varying configurations of
+hierarchical loyalty programs needs to be studied in more         Status Elevation Manipulation (Elevated- and
+detail. For example, future work could investigate the            Demoted-Status Groups)
+dynamics caused by status changes among more differenti-          Two years ago, the company elevated you to Elite Member
+ated hierarchical levels with several elevated-status designa-    status because you have been such a loyal customer. As an
+tions. Likewise, other research could examine the effective-      Elite Member you get preferred customer treatment. The
+ness of varying lengths of initial status qualification periods   benefits of being an Elite Member include:
+
+
+                                                                            Does Customer Demotion Jeopardize Loyalty? / 81
+    •You are often bumped up to fly Business Class or even First          questions answered by specially qualified and courteous ser-
+     Class for free;                                                      vice personnel.
+    •You are allowed to use the company’s exclusive Elite Mem-
+     ber airport lounges, which allow you to relax in a pleasant      Status Demotion Manipulation (Demoted-Status
+     setting and to enjoy a selection of complementary beverages,     Group Only)
+     snacks, and newspapers;                                          Over the last 12 months, you have continued to travel fre-
+    •You are guaranteed a seat on board when requesting it up to      quently with Premier Air, but not quite as much as in previ-
+     48 hours before departure;                                       ous years.
+    •You are invited to enter the airplane before the standard cus-       Today you receive a letter by Premier Air’s customer
+     tomer; and                                                       service department. It tells you that your customer status
+    •You have access to a special telephone hotline for preferred     has been reduced. From today on, you are no longer an Elite
+     customers where you can make reservations and get your           Member.
+
+                                                          APPENDIX B
+                                                    Studies 1 and 3: Measures
+
+Construct                                                Items                                CR/AVEa             Based on
+                        What benefits do you gain from being a customer of this airline?b
+Convenience              •Being a customer of this airline makes my traveling more             .97/.87f    Morganosky 1986; Paul
+  benefits                convenient.                                                                           et al. 2009
+  (Study 1)              •Being a customer of this airline makes me save time and
+                          effort.
+                         •Being a customer of this airline allows me to travel with lesser
+                          effort.
+                         •Being a customer of this airline makes my traveling easier.
+Recognition              •Being a customer of this company makes me feel privileged            .90/.69f    Netemeyer, Burton, and
+  benefits                 compared to others.                                                             Lichtenstein 1995; Paul
+  (Study 1)              •Being a customer of this company makes me feel special                                 et al. 2009
+                          compared to others.
+                         •Because I am a customer of this company others look up to
+                          me.
+                         •Being a customer of this company makes me demonstrate
+                          greater success than others.
+
+                        The status reduction …c
+Customer locus            •Occurred because of something I did/occurred because of             .93/.81g           Oliver 1997
+  of control               something the airline did. (R)
+  (Study 3)               •Was caused by me/was caused by the airline. (R)
+                          •Is due to my behavior/is due to the airline’s behavior. (R)
+
+Controllability           •Was not controllable by the airline/was controllable by the         .93/.82g     McAuley, Duncan, and
+  (Study 3)                airline.                                                                            Russell 1992
+                          •Is something the airline had no power over/is something the
+                           airline had power over.
+                          •Could not have been regulated by the airline/could have been
+                           regulated by the airline.
+
+                        Did you receive any compensation of value to you by the airline?d
+Value of                  •I received an economic compensation by the airline which has          N.A.         Yi and Jeon 2003
+  compensation             a high cash value for me.
+  (Study 3)               •I received an apology by the airline which has a high
+                           emotional value for me.
+
+                        How does this situation make you feel?b
+Negative affect           •Angry                                                               .97/.88f   Larsen and Diener 1992;
+  (Studies 1              •Frustrated                                                          .89/.68g        Richins 1997
+  and 3)                  •Irritated
+                          •Annoyed
+
+
+
+
+82 / Journal of Marketing, May 2009
+                                                              APPENDIX B
+                                                               Continued
+Construct                                                 Items                                     CR/AVEa            Based on
+                        How would you behave based on this experience?e
+Loyalty intentions        •I would continue flying with this airline.                                .97/.89f    Agustin and Singh 2005;
+  (Studies 1              •The next time I need to air travel, I would fly with this airline.        .95/.82g    Johnson, Herrmann, and
+  and 3)                  •I would consider this airline my first choice to air travel.                           Huber 2006; Zeithaml,
+                          •I would use the services of this airline in the next years.                           Berry, and Parasuraman
+                                                                                                                           1996
+aCR = construct reliability, and AVE = average variance extracted.
+bWe obtained responses using seven-point scales, anchored by “disagree completely” (1) and “agree completely” (7).
+cWe obtained responses using seven-point bipolar scales, anchored by the statement mentioned first (1) and the statement mentioned second
+(7).
+dWe obtained responses using seven-point scales, anchored by “absolutely false” (1) and “absolutely true” (7).
+eWe obtained responses using seven-point scales, anchored by “very unlikely” (1) and “very likely” (7).
+fWe obtained measurement properties from Study 1.
+gWe obtained measurement properties from Study 3.
+Notes: N.A. = not applicable, and (R) = reverse scored.
+
+
+                 Appendix C                                               company is forced to reduce costs and can afford to have
+                                                                          only a limited number of Elite Members.
+            Study 3: Manipulations
+                                                                          Apology (Presented Following the Status
+Membership Condition Information (Presented                               Degradation Information)
+Following the Status Elevation Information)
+                                                                          Dave Smith, CEO of Premier Air, has added and personally
+Along with the information on your Elite Member status,                   signed the following postscript: “I wish to personally apolo-
+you were informed that in order to maintain this preferred                gize for this inconvenience. We appreciate having you as a
+customer status, you are required to fly at least 25,000 miles            customer and look very much forward to serving you in the
+every year with Premier Air.                                              future.”
+Customer Spending Information (Presented                                  Monetary Compensation (Presented Following
+Following the Status Degradation Information)                             the Status Degradation Information)
+The reason given in the letter is that you flew less than                 Enclosed with the letter, you find a $30 gift certificate for
+25,000 miles within the last 12 months and, hence, do not                 future Premier Air flights issued to your name as a compen-
+meet the requirements for being an Elite Member.                          sation for potential inconveniences.
+Competitive Pressure Information (Presented
+Following the Status Degradation Information)
+The letter informs you that Premier Air is currently facing
+dramatic competitive pressure. To avoid bankruptcy, the
+
+
+REFERENCES
+Agustin, Clara and Jagdip Singh (2005), “Curvilinear Effects of           Bougie, Roger, Rik Pieters, and Marcel Zeelenberg (2003),
+   Consumer Loyalty Determinants in Relational Exchanges,”                   “Angry Customers Don’t Come Back, They Get Back: The
+   Journal of Marketing Research, 42 (February), 96–108.                     Experience and Behavioral Implications of Anger and Dissatis-
+Argyris, Chris (1968), “Some Unintended Consequences of Rigor-               faction in Services,” Journal of the Academy of Marketing Sci-
+   ous Research,” Psychological Bulletin, 70 (3), 185–97.                    ence, 31 (4), 377–93.
+Bagozzi, Richard P. and Youjae Yi (1994), “Advanced Topics in             Csikszentmihalyi, Mihaly and Eugene Rochberg-Halton (1981),
+   Structural Equation Models,” in Advanced Methods of Market-               The Meaning of Things: Domestic Symbols and the Self. New
+   ing Research, Richard P. Bagozzi, ed. Cambridge, MA: Black-               York: Cambridge University Press.
+                                                                          Darby, Bruce W. and Barry R. Schlenker (1982), “Children’s
+   well Publishers, 1–52.
+                                                                             Reactions to Apologies,” Journal of Personality & Social Psy-
+Berger, Paul D. and Nada I. Nasr (1998), “Customer Lifetime
+                                                                             chology, 43 (October), 742–53.
+   Value: Marketing Models and Applications,” Journal of Inter-
+                                                                          Darley, William K. and Jeen-Su Lim (1993), “Assessing Demand
+   active Marketing, 12 (1), 17–30.                                          Artifacts in Consumer Research: An Alternative Perspective,”
+Bitner, Mary Jo (1990), “Evaluating Service Encounters: The                  Journal of Consumer Research, 20 (3), 489–95.
+   Effects of Physical Surroundings and Employee Responses,”              Dick, Alan S. and Kunal Basu (1994), “Customer Loyalty: Toward
+   Journal of Marketing, 54 (April), 69–82.                                  an Integrated Conceptual Framework,” Journal of the Academy
+Bolton, Ruth N. and Katherine N. Lemon (1999), “A Dynamic                    of Marketing Science, 22 (2), 99–113.
+   Model of Customers’ Usage of Services: Usage as an                     Dreze, Xavier and Joseph C. Nunes (2004), “Using Combined-
+   Antecedent and Consequence of Satisfaction,” Journal of Mar-              Currency Prices to Lower Consumers’ Perceived Cost,” Jour-
+   keting Research, 36 (May), 171–86.                                        nal of Marketing Research, 41 (February), 59–72.
+
+
+                                                                                      Does Customer Demotion Jeopardize Loyalty? / 83
+——— and ——— (2007), “Recurring Goals: The Effect of                  Hui, Michael K. and Roy Toffoli (2002), “Perceived Control and
+   Divisibility and Goal Attainment on Self-Efficacy and Effort,”       Consumer Attribution for the Service Encounter,” Journal of
+   Working Paper No. MKT 07-07, Marshall School of Business,            Applied Social Psychology, 32 (9), 1825–44.
+   University of Southern California.                                Hunt, James M., Jerome B. Kernan, and Richard W. Mizerski
+Efron, Bradley (2000), “The Bootstrap and Modern Statistics,”           (1983), “Causal Inference in Consumer Response to
+   Journal of the American Statistical Association, 95 (452),           Inequitable Exchange,” in Advances in Consumer Research,
+   1293–96.                                                             Vol. 10, Richard P. Bagozzi and Alice M. Tybout, eds. Ann
+Ferguson, Rick and Kelly Hlavinka (2007), “The COLLOQUY                 Arbor, MI: Association for Consumer Research, 136–41.
+   Loyalty Marketing Census: Sizing Up the US Loyalty Market-        Iacobucci, Dawn, Neela Saldanha, and Xiaoyan Deng (2007), “A
+   ing Industry,” Journal of Consumer Marketing, 24 (5), 313–21.        Mediation on Mediation: Evidence That Structural Equations
+Finkelstein, Ellis (1996), “Status Degradation and Organizational       Models Perform Better Than Regressions,” Journal of Con-
+   Succession in Prison,” British Journal of Sociology, 47 (4),         sumer Psychology, 17 (2), 139–53.
+   671–83.                                                           Johnson, Michael D., Andreas Herrmann, and Frank Huber
+Folkes, Valerie S. (1984a), “An Attributional Approach to Postpur-      (2006), “The Evolution of Loyalty Intentions,” Journal of Mar-
+   chase Conflict Between Buyers and Sellers,” in Advances in           keting, 70 (April), 122–32.
+   Consumer Research, Vol. 11, Thomas C. Kinnear, ed. Provo,         Kahneman, Daniel and Amos Tversky (1979), “Prospect Theory:
+   UT: Association for Consumer Research, 500–503.                      An Analysis of Decision Under Risk,” Econometrica, 47 (2),
+——— (1984b), “Consumer Reactions to Product Failure: An                 263–91.
+   Attributional Approach,” Journal of Consumer Research, 10         Kelley, Harold H. and John L. Michela (1980), “Attribution
+   (4), 398–409.                                                        Theory and Research,” Annual Review of Psychology, 31,
+——— (1987), “The Role of Causal Inferences in Postpurchase              457–501.
+   Processes,” in Research in Consumer Behavior, Vol. 2, Jagdish     Knetsch, Jack L. (1989), “The Endowment Effect and Evidence of
+   N. Sheth and Elizabeth C. Hirschman, eds. Greenwich, CT: JAI         Nonreversible Indifference Curves,” American Economic
+   Press, 137–60.                                                       Review, 79 (5), 1277–84.
+———, Susan Koletsky, and John L. Graham (1987), “A Field             Kumar, V. (2008), Managing Customers for Profit: Strategies to
+   Study of Causal Inferences and Consumer Reaction: The View           Increase Profits and Build Loyalty. Philadelphia: Wharton
+   from the Airport,” Journal of Consumer Research, 13 (4),             School Publishing.
+   534–39.                                                           ——— and Werner Reinartz (2006), Customer Relationship Man-
+Fornell, Claes and David F. Larcker (1981), “Evaluating Structural      agement: A Databased Approach. Hoboken, NJ: John Wiley &
+   Equation Models with Unobservable Variables and Measure-             Sons.
+   ment Error,” Journal of Marketing Research, 18 (February),        ——— and Denish Shah (2004), “Building and Sustaining Prof-
+   39–50.                                                               itable Customer Loyalty for the 21st Century,” Journal of
+Fournier, Susan, Susan Dobscha, and David Glen Mick (1998),             Retailing, 80 (4), 317–30.
+   “Preventing the Premature Death of Relationship Marketing,”       Kwon, Seungwoo and Laurie R. Weingart (2004), “Unilateral
+   Harvard Business Review, 76 (1), 42–51.                              Concessions from the Other Party: Concession Behavior, Attri-
+Frank, Robert (1985), Choosing the Right Pond: Human Behavior           butions, and Negotiation Judgments,” Journal of Applied Psy-
+   and the Quest for Status. New York: Oxford University Press.         chology, 89 (2), 263–78.
+Garfinkel, Harold (1956), “Conditions of Successful Degradation      Lacey, Russell, Jaebeom Suh, and Robert M. Morgan (2007),
+   Ceremonies,” American Journal of Sociology, 61 (5), 420–24.          “Differential Effects of Preferential Treatment Levels of Rela-
+Gephart, Robert P. (1978), “Status Degradation and Organizational       tional Outcomes,” Journal of Service Research, 9 (3), 241–56.
+   Succession: An Ethnomethodological Approach,” Administra-         Larsen, Randy J. and Edward Diener (1992), “Promises and Prob-
+   tive Science Quarterly, 23 (4), 553–81.                              lems with the Circumplex Model of Emotion,” in Review of
+Gilbert, Daniel T., Brett W. Pelham, and Douglas S. Krull (1988),       Personality and Social Psychology, Vol. 13. Margaret Clark,
+   “On Cognitive Busyness: When Person Perceivers Meet Per-             ed. Newbury Park, CA: Sage Publications, 25–59.
+   sons Perceived,” Journal of Personality and Social Psychology,    Lazarus, Richard S. (1991), “Cognition and Motivation in Emo-
+   54 (5), 733–40.                                                      tion,” American Psychologist, 46 (4), 352–67.
+Gupta, Sunil and Valarie Zeithaml (2006), “Customer Metrics and      Liu, Yuping (2007), “The Long-Term Impact of Loyalty Programs
+   Their Impact on Financial Performance,” Marketing Science,           on Consumer Purchase Behavior and Loyalty,” Journal of Mar-
+   25 (6), 718–39.                                                      keting, 71 (October), 19–35.
+Hansen, Ranald D. and James M. Donoghue (1977), “The Power           McAuley, Edward, Terry E. Duncan, and Daniel W. Russell
+   of Consensus: Information Derived from One’s Own and Oth-            (1992), “Measuring Causal Attributions: The Revised Causal
+   ers’ Behavior,” Journal of Personality and Social Psychology,        Dimension Scale (CDSII),” Personality and Social Psychology
+   35 (5), 294–302.                                                     Bulletin, 18 (5), 566–73.
+Hennig-Thurau, Thorsten, Markus Groth, Michael Paul, and             Morganosky, Michelle A. (1986), “Cost- Versus Convenience-
+   Dwayne D. Gremler (2006), “Are All Smiles Created Equal?             Oriented Consumers: Demographic, Lifestyle, and Value Per-
+   How Emotional Contagion and Emotional Labor Affect Ser-              spectives,” Psychology & Marketing, 3 (1), 35–46.
+   vice Relationships,” Journal of Marketing, 70 (July), 58–73.      Netemeyer, Richard G., Scot Burton, and Donald R. Lichtenstein
+———, Kevin P. Gwinner, and Dwayne D. Gremler (2002),                    (1995), “Trait Aspects of Vanity: Measurement and Relevance
+   “Understanding Relationship Marketing Outcomes: An Inte-             to Consumer Behavior,” Journal of Consumer Research, 21 (4),
+   gration of Relational Benefits and Relationship Quality,” Jour-      612–26.
+   nal of Service Research, 4 (3), 230–47.                           Oliver, Richard L. (1997), Satisfaction: A Behavioral Perspective
+Ho, Teck H., Noah Lim, and Colin F. Camerer (2006), “Modeling           on the Consumer. Boston: Richard D. Irwin/McGraw-Hill.
+   the Psychology of Consumer and Firm Behavior with Behav-          Packard, Vance (1959), The Status Seekers. New York: Simon &
+   ioral Economics,” Journal of Marketing Research, 43 (August),        Schuster.
+   307–331.                                                          Paul, Michael, Thorsten Hennig-Thurau, Dwayne D. Gremler,
+Homburg, Christian, Mathias Droll, and Dirk Totzek (2008), “Cus-        Kevin P. Gwinner, and Caroline Wiertz (2009), “Toward a
+   tomer Prioritization: Does It Pay Off, and How Should It Be          Theory of Repeat Purchase Drivers for Consumer Services,”
+   Implemented?” Journal of Marketing, 72 (September), 110–30.          Journal of the Academy of Marketing Science, forthcoming.
+
+
+84 / Journal of Marketing, May 2009
+Perdue, Barbara C. and John O. Summers (1986), “Checking the         Thaler, Richard H. (1980), “Toward a Positive Theory of Con-
+   Success of Manipulations in Marketing Experiments,” Journal          sumer Choice,” Journal of Economic Behavior and Organiza-
+   of Marketing Research, 23 (November), 317–26.                        tion, 1 (1), 39–60.
+Pfeffer, Jeffrey (1981), Power in Organizations. Boston: Pitman.     Thompson, Debora Viana, Rebecca W. Hamilton, and Roland T.
+Poon, Patrick S., Michael K. Hui, and Kevin Au (2004), “Attribu-        Rust (2005), “Feature Fatigue: When Product Capabilities
+   tions on Dissatisfying Service Encounters,” European Journal         Become Too Much of a Good Thing,” Journal of Marketing
+   of Marketing, 38 (11–12), 1527–40.                                   Research, 42 (November), 431–42.
+Qualls, William J. and Christopher P. Puto (1989), “Organizational   Tokman, Mert, Lenita M. Davis, and Katherine N. Lemon (2007),
+   Climate and Decision Framing: An Integrated Approach to              “The WOW Factor: Creating Value Through Win-Back Offers
+   Analyzing Industrial Buying Decisions,” Journal of Marketing         to Reacquire Lost Customers,” Journal of Retailing, 83 (1),
+   Research, 26 (May), 179–92.                                          47–64.
+Reed, Dan (2005), “Some Fliers Fly Extra to Keep Elite Status,”      Trice, Harrison M. and Janice M. Beyer (1984), “Studying Organi-
+   USA Today, (December 27), 1B.                                        zational Cultures Through Rites and Ceremonials,” Academy of
+Richins, Marsha L. (1997), “Measuring Emotions in the Con-              Management Review, 9 (4), 653–69.
+   sumption Experience,” Journal of Consumer Research, 24 (2),       Venkatesan, Rajkumar, V. Kumar, and Timothy Bohling (2007),
+   127–46.                                                              “Optimal Customer Relationship Management Using Bayesian
+Rowley, Jennifer (2007), “Reconceptualising the Strategic Role of       Decision Theory: An Application for Customer Selection,”
+   Loyalty Schemes,” Journal of Consumer Marketing, 24 (6),             Journal of Marketing Research, 44 (November), 579–94.
+   366–74.                                                           Villanueva, Julian and Dominique M. Hanssens (2007), “Cus-
+Rust, Roland T., Katherine N. Lemon, and Valarie A. Zeithaml            tomer Equity: Measurement, Management, and Research
+   (2004), “Return on Marketing: Using Customer Equity to               Opportunities,” Foundations and Trends in Marketing, 1 (1),
+   Focus Marketing Strategy,” Journal of Marketing, 68 (Janu-           1–95.
+   ary), 109–127.                                                    Wangenheim, Florian v. and Tomas Bayon (2007), “Behavioral
+Sen, Sankar and C.B. Bhattacharya (2001), “Does Doing Good              Consequences of Overbooking Service Capacity,” Journal of
+   Always Lead to Doing Better? Consumer Reactions to Corpo-            Marketing, 71 (October), 36–47.
+   rate Social Responsibility,” Journal of Marketing Research, 38    Weiner, Bernard (1985), “An Attributional Theory of Achievement
+   (May), 225–43.                                                       Motivation and Emotion,” Psychological Review, 92 (4),
+Shugan, Steven M. (2005), “Brand Loyalty Programs: Are They             548–73.
+   Shams?” Marketing Science, 24 (2), 185–93.                        Yi, Youjae and Hoseong Jeon (2003), “Effects of Loyalty Pro-
+Smith, Dennis (2002), “The Humiliating Organization: The Func-          grams on Value Perception, Program Loyalty, and Brand Loy-
+   tions and Dysfunctions of Degradation,” in The Civilized Orga-       alty,” Journal of the Academy of Marketing Science, 31 (3),
+   nization: Norbert Elias and the Future of Organization Studies,      229–40.
+   Ad Van Iterson, Willem Mastenbroek, Tim Newton, and Den-          Young, Frank (1965), Initiation Ceremonies: A Cross-Cultural
+   nis Smith, eds. Philadelphia: John Benjamins Publishing,             Study of Status Dramatization. New York: Bobbs-Merrill.
+   41–57.                                                            Zeithaml, Valarie A., Leonard L. Berry, and A. Parasuraman
+Strahilevitz, Michal A. and George Loewenstein (1998), “The             (1996), “The Behavioral Consequences of Service Quality,”
+   Effect of Ownership History on the Valuation of Objects,”            Journal of Marketing, 60 (April), 31–46.
+   Journal of Consumer Research, 25 (3), 276–89.                     Zuckerman, Marvin (1979), “Attribution of Success and Failure
+                                                                        Revisited, or the Motivational Bias Is Alive and Well in Attri-
+                                                                        bution Theory,” Journal of Personality, 47 (2), 245–87.
+
+
+
+
+                                                                                Does Customer Demotion Jeopardize Loyalty? / 85
+

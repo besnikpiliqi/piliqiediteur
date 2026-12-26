@@ -1,0 +1,111 @@
+Équipe du dossier
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre « Équipe du dossier », où le propriétaire compose l'équipe d'un dossier (remplace « Confier » de 213 et la matrice de 219).
+F13.18 · Changé · le dossier naît sans équipe : le propriétaire n'est plus signataire d'office ni chef de mission par défaut ; il compose, ou accepte une proposition (« Me désigner signataire », « Reprendre l'équipe de … »).
+F13.8 · Changé · remplace « Confier » et « Clients confiés » : un rôle par membre et par dossier, choisi parmi ceux de la règle.
+F13.10 · Ajout · l'aide de chaque rôle : collaborateur comptable, assistant, consultation, chef de mission, signataire, plus les cases « Gestionnaire de paie » et « Juriste » ; le menu du signataire ne propose que les membres à la qualité vérifiée, les autres sont grisés avec leur motif. (règle : equipe-du-cabinet.md l. 25 à 28 et l. 33 à 38).
+Ajout · un chef de mission au plus par dossier ; ce que chaque rôle fait ; « Enregistrer l'équipe » inscrit au journal d'audit « Rôle donné » et « Rôle retiré » avec l'avant et l'après. (règle : equipe-du-cabinet.md l. 34 et l. 45).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Membres et équipes
+Cabinet Exemple · SIREN 009 900 119
+Nouveau membre
+Membres 7
+Équipes des dossiers 9
+Un dossier est sans signataire
+Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. Composez son équipe.
+Dossier Signataire Chef de mission Autres rôles
+0427 SAS Atelier Morel Dossier lié
+CD Claire D.
+PR Paul R.
+Collaboratrice comptable · Inès B. Assistante · Sarah V. Gestionnaire de paie · Sarah V. Juriste · Marc L.
+Équipe du dossier
+0512 SARL Hôtel des Tilleuls Dossier lié
+CD Claire D.
+PR Paul R.
+Collaboratrice comptable · Inès B. Juriste · Marc L.
+Équipe du dossier
+0388 Dr A. K., médecin Demande de lien reçue
+CD Claire D.
+PR Paul R.
+—
+Équipe du dossier
+0633 SAS Lebrun Mobile Dossier lié
+CD Claire D.
+PR Paul R.
+Collaboratrice comptable · Inès B. Juriste · Marc L.
+Équipe du dossier
+0641 SAS Mobile Express Dossier lié
+PR Paul R.
+CD Claire D.
+Collaboratrice comptable · Inès B. Juriste · Marc L.
+Équipe du dossier
+0655 SARL Troc Multimédia Dossier lié
+CD Claire D.
+CD Claire D.
+Collaboratrice comptable · Inès B.
+Équipe du dossier
+0702 SAS Maison Ferrand Dossier lié
+Sans signataire
+PR Paul R.
+Collaboratrice comptable · Inès B. Juriste · Marc L.
+Équipe du dossier
+0719 SARL Boulangerie des Quais Invitation envoyée
+CD Claire D.
+—
+—
+Équipe du dossier
+0731 SARL Café Rivoli Lien terminé
+CD Claire D.
+—
+—
+Équipe du dossier
+Équipe du dossier
+SAS Maison Ferrand · dossier 0702
+Me désigner signataire Reprendre l'équipe de Atelier Morel
+Signataire Choisir un signataire
+Claire D. Expert-comptable inscrit · qualité vérifiée
+Paul R. Expert-comptable inscrit · qualité vérifiée
+Sarah V. Qualité non vérifiée
+Inès B. Aucune qualité vérifiée
+Marc L. Aucune qualité vérifiée
+Seul un membre dont la qualité est vérifiée signe. Un stagiaire ou un accès partiel ne peut pas l'être.
+Chef de mission (un au plus) Paul R.
+Autres membres (un rôle chacun)
+Inès B. Aucune qualité Collaborateur comptable
+Sarah V. Stagiaire Aucun rôle du dossier
+Marc L. Aucune qualité Consultation
+Rôles de la paie et du juridique
+[CASE] Sarah V., gestionnaire de paie
+[CASE cochee] Marc L., juriste
+Collaborateur comptable saisit, valide, extourne, lettre et affecte la banque. Assistant saisit au brouillard. Consultation lit. Chef de mission fige les mois et produit le FEC. Signataire arrête les comptes et clôture.
+Annuler Enregistrer l'équipe

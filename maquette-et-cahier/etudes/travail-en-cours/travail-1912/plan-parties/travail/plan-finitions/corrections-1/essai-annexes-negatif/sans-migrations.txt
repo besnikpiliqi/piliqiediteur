@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/plan-finitions/corrections-1/essai-annexes-negatif/essai_annexes_copie.py", line 49, in <module>
+    assert liste_sql(d3[3], 'c.relname') == {'taux_du_site'} | techniques, (liste_sql(d3[3], 'c.relname'), techniques)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: ({'cache', 'sessions', 'job_batches', 'jobs', 'cache_locks', 'taux_du_site', 'migrations', 'password_reset_tokens', 'failed_jobs'}, {'cache', 'sessions', 'job_batches', 'jobs', 'cache_locks', 'password_reset_tokens', 'failed_jobs'})

@@ -1,0 +1,8 @@
+téléchargements : 85 boutons dans 8 parties
+3 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-telechargements.txt
+suite : {'liens': 433, 'telechargements': 23, 'menus_vers_relier': 48, 'autre_cote_laisses': 0, 'sans_ecran_dessine': 144}
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-suite.txt
+manuel : {'ecrites': 1501, 'a_dessiner_laisses': 23, 'refusees': 3}
+3 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-manuel.txt
+corrigees : {'ecrites': 1294, 'refusees': 8}
+8 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-corrigees.txt

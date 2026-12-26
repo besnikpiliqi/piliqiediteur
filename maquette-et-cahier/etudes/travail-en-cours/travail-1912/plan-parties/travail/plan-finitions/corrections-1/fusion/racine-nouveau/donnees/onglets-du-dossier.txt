@@ -1,0 +1,22 @@
+Barres d'onglets du dossier relevées dans la maquette (nombre de pages · sorte · onglets). 'mir' = le dossier vu par le cabinet, côté société ; 'dos' et div.filtres = espace du cabinet.
+188 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Conseil et IS | Mission | Échanges
+72 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Paie et DSN | Juridique | Conseil et IS | Mission | Échanges
+29 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Paie et DSN | Conseil et IS | Mission | Échanges
+21 · mir · Synthèse | Fiche | Pièces | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Paie et DSN | Juridique | Échanges
+21 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Comptabilité | TVA | Contrôles | Conseil et IS | Mission | Échanges
+18 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Paie et DSN | Mission | Échanges
+17 · div.filtres · Synthèse | Fiche | Recettes et dépenses | Déclaration | Contrôles | Mission | Échanges
+14 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Stock et occasions | Contrôles | Conseil et IS | Mission | Échanges
+12 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Comptabilité | TVA | Stock et occasions | Contrôles | Conseil et IS | Mission | Échanges
+7 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Juridique | Mission | Échanges
+7 · div.filtres · Synthèse | Fiche | Pièces | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Paie et DSN | Juridique | Conseil et IS | Mission | Échanges
+5 · dos · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Paie et DSN | Mission | Échanges
+4 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Comptabilité | TVA | Contrôles | Paie et DSN | Juridique | Conseil et IS | Mission | Échanges
+3 · div.filtres · Synthèse | Fiche | Pièces | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Conseil et IS | Mission | Échanges
+2 · div.filtres · Synthèse | Fiche | Pièces | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Juridique | Mission | Échanges
+2 · dos · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Stock et occasions | Contrôles | Paie et DSN | Juridique | Conseil et IS | Mission | Échanges
+1 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Comptabilité | TVA | Stock et occasions | Contrôles | Paie et DSN | Juridique | Conseil et IS | Mission | Échanges
+1 · mir · Synthèse | Fiche | Pièces | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Juridique | Échanges
+1 · div.filtres · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Contrôles | Mission | Échanges
+1 · div.filtres · Synthèse | Fiche | Pièces | Charges | Banque | Comptabilité | TVA | Contrôles | Juridique | Mission | Échanges
+1 · dos · Synthèse | Fiche | Pièces | Ventes et achats | Charges | Banque | Écritures | Comptes | TVA | Stock et occasions | Contrôles | Paie et DSN | Conseil et IS | Mission | Échanges

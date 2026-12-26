@@ -1,0 +1,4 @@
+partie 04 : 84 pages (0 retirées écartées), 4548 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2675 (59 %) ; à décider : 1873 (41 %) en 228 gestes distincts
+  par règle : {"5": 562, "3": 1954, "7": 127, "2": 16, "4": 16}
+  6.4 s

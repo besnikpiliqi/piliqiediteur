@@ -1,0 +1,28 @@
+API et webhooks : compte sans accès
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.1 · C. Lemoine, administrateur d'une sélection d'établissements, ouvre l'adresse de la page de la société : un message clair, sans rien dire des jetons.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · message « Cette page n'est pas ouverte à votre compte. » : il ne dit ni qu'un jeton existe, ni combien, ni où ; ce compte gère ses jetons dans l'établissement de sa portée (N22.2) (api-et-webhooks.md l. 22 ; isolation-et-lectures.md l. 73).
+Données fixes · le menu de ce compte ne porte pas l'entrée « API et webhooks » de la société ; le texte du message est celui de la règle des écrans (ecrans.md).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CL C. Lemoine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Données personnelles
+API et webhooks
+Cette page n'est pas ouverte à votre compte.

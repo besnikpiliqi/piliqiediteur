@@ -1,0 +1,108 @@
+Facture reçue : compte de paiement lu dans la facture
+Annotation de maquette · ne se code pas
+Ajout · Facture reçue (N9.4, partie 9) : la ligne « Compte de paiement » s'ajoute aux données de la facture. Seul ce qui est encadré est nouveau.
+Ajout · « Compte de paiement : •••• 7868 », lu dans la facture (le BT-84 de la facture électronique) ; le compte enregistré du fournisseur ne se lit pas dans un établissement, il n'y a donc aucune comparaison ici (facture-electronique.md l. 52 ; catalogue.md l. 100).
+D4 · la comparaison au compte enregistré se fait dans l'espace de la société : la carte « Comptes bancaires à vérifier » (N20.4) ; l'IBAN entier ne se montre jamais ici (catalogue.md l. 101).
+IL20.1 · dans un établissement, ni le compte enregistré du fournisseur ni ses documents ne se lisent (isolation-et-lectures.md l. 61).
+Données fixes · facture DM-2027-118452 de la partie 9 ; compte •••• 7868 du chiffrier fictif, code banque 99999.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+DM-2027-118452
+Facture reçue · DM-2027-118452
+Importer en brouillon d'achat
+Refuser
+Contester
+Document
+Distrimobile France
+SAS · 18 rue des Entrepôts, 94200 Ivry-sur-Seine
+SIREN 009 307 554 · SIRET 009 307 554 00015
+N° de TVA FR60009307554
+Facture n° DM-2027-118452
+Date : 02/12/2027
+Échéance : 01/01/2028
+Nature : Livraisons de biens
+Facturé à
+SAS Mobile Express
+SIREN 005 569 900 · N° de TVA FR07005569900
+Établissement Montreuil · Croix-de-Chavaux, 4 place de la Croix-de-Chavaux, 93100 Montreuil
+Désignation
+Qté
+PU HT
+TVA
+Total HT
+Smartphones Nova A15 128 Go
+12
+98,00 €
+20 %
+1 176,00 €
+Total HT 1 176,00 €
+TVA 20 % sur 1 176,00 € 235,20 €
+Net à payer 1 411,20 €
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Télécharger
+Données de la facture
+Fournisseur Distrimobile France
+SIREN du fournisseur 009 307 554
+Numéro DM-2027-118452
+Date 02/12/2027
+Reçue le 02/12/2027
+Adresse de réception 005569900_00556990067341
+Genre Marchandises : elle s'importe en brouillon de facture d'achat.
+État À traiter
+Compte de paiement •••• 7868 lu dans la facture, sans comparaison
+Lignes et totaux par taux
+Ligne
+HT
+TVA
+Smartphones Nova A15 128 Go × 12
+1 176,00 €
+20 %
+Total
+1 176,00 €
+TVA 235,20 € · TTC 1 411,20 €
+Historique des statuts
+Date
+Statut
+Détail
+02/12/2027
+Déposée par le fournisseur
+statut 200
+02/12/2027
+Attribuée à l'établissement
+adresse de réception exacte

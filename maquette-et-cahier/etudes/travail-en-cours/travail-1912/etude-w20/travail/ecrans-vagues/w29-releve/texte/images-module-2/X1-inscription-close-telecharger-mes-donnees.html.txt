@@ -1,0 +1,22 @@
+Télécharger mes données · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Télécharger mes données, compte d'une inscription close : la fenêtre par-dessus « Inscription close » demande le format et le mot de passe actuel, comme la fenêtre du profil P16 (connexion-et-securite.md l. 59 ; inscription-et-verification.md l. 50).
+Changé · le nom « Inscription close · SARL Garage Lambert » se lit entier dans le bouton du compte : sa largeur passe de 210 à 240 px ; aucun texte ne change (ecrans.md l. 65).
+Ajout · le fichier des données du compte (identité, adresses, connexions, appareils de confiance, acceptations des conditions), en JSON et en PDF, les deux cochés comme sur la fenêtre du profil (connexion-et-securite.md l. 59).
+P PILIQI Administration de la société
+JL J. Lambert Inscription close · SARL Garage Lambert
+Inscription close le 05/12/2027
+Le code du courrier recommandé n'a pas été saisi dans les 30 jours : l'inscription de Garage Lambert, SIREN 009 324 625 , est close le 05/12/2027 et son SIREN est libéré.
+Votre compte reste dans l'inscription close : vous ne vous connectez plus qu'avec votre identifiant.
+Votre adresse e-mail n'est plus une adresse de connexion : elle peut servir à une nouvelle inscription.
+Aucune vente ni aucun document n'a été créé : rien n'est à conserver.
+Télécharger mes données Votre profil Déconnexion
+Télécharger mes données
+Compte J. Lambert
+Le fichier contient les données de votre compte : identité, adresses, connexions, appareils de confiance, acceptations des conditions.
+Format
+[CASE cochee] JSON Lisible par un autre logiciel.
+[CASE cochee] PDF Lisible par vous.
+Mot de passe actuel
+[CHAMP ••••••••••]
+Annuler Télécharger

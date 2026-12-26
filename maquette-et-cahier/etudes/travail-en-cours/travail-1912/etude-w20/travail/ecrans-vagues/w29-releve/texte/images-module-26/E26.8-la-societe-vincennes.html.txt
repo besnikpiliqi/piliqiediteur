@@ -1,0 +1,55 @@
+« La société » de Vincennes · Château
+Annotation de maquette · ne se code pas
+Ajout · « La société » de Vincennes · Château, vu depuis l'établissement : le type de la société et, à part, le code d'activité de l'établissement avec son libellé, et ses activités cochées s'ajoutent.
+Ajout · « Type de société », « Code d'activité de l'établissement » (code et libellé lus au répertoire Sirene) et « Activités cochées » : inscription-et-verification.md l. 70.
+Données fixes · code d'activité 47.40Y · Commerce de détail d'équipements de l'information et de la communication : un code de la NAF 2025 avec son libellé officiel exact, lu dans le fichier de l'INSEE, en vigueur le 01/01/2027 ; la maquette vivante porte 47.79Z (NAF rév. 2) pour cet établissement (demonstration.md l. 37).
+Écran touché · le reste de « La société » (Dénomination, SIREN, forme juridique, type d'activité, immatriculation, N° de TVA, siège, régime de TVA, mois de fin d'exercice) est gardé tel quel (ecrans.md l. 17).
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+Q26.9, question ouverte · le cas réel d'un code de la NAF rév. 2 dont le libellé porte le mot que le vocabulaire écarte n'est pas tranché (question ouverte) ; la démonstration prend des codes dont le libellé n'a pas ce mot (demonstration.md l. 37).
+F26.2 · le libellé de code d'activité faussé des images de la partie 3 est sur les pages F26.2.
+P PILIQI Établissement
+Rechercher Ctrl K
+TG T. Girard Vendeur · établissement Vincennes · Château
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Occasions
+Livre de police
+La société
+Identité et réglages fiscaux
+En lecture seule : seul le propriétaire de la société les change.
+Dénomination
+MOBILE EXPRESS
+SIREN
+005 569 900
+Forme juridique
+SAS
+Type d'activité
+Vente au détail et réparation de téléphones
+Immatriculation
+RCS Paris
+N° de TVA
+FR07005569900
+Siège
+112 rue Oberkampf, 75011 Paris
+Régime de TVA
+Réel normal, déclaration mensuelle (CA3)
+Mois de fin d'exercice
+Décembre
+Type de société
+Entreprise
+Code d'activité de l'établissement
+47.40Y · Commerce de détail d'équipements de l'information et de la communication
+Activités cochées
+Revente d'articles · Objets d'occasion

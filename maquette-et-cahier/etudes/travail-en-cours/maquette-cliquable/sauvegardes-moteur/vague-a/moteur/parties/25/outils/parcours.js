@@ -1,0 +1,22 @@
+const { chromium } = require('playwright');
+const path = require('path');
+(async () => {
+  const base = path.resolve('parties/25/sortie');
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
+  const p = await ctx.newPage();
+  const log = [];
+  const titre = async () => (await p.title()) + ' | ' + p.url().split('/').pop();
+  await p.goto('file://' + base + '/index.html');
+  await p.click('text=Commencer'); log.push('1 Commencer -> ' + await titre());
+  await p.click('a:has-text("Se connecter")'); log.push('2 Se connecter -> ' + await titre());
+  await p.locator('a:has-text("Ouvrir la société")').first().click(); log.push('3 Ouvrir la société -> ' + await titre());
+  await p.locator('a:has-text("Envoyer un courrier")').first().click(); log.push('4 Envoyer un courrier -> ' + await titre());
+  await p.locator('a:has-text("Annuler")').first().click(); log.push('5 Annuler -> ' + await titre());
+  await p.locator('a:has-text("Ouvrir")').first().click(); log.push('6 Ouvrir (1re procédure) -> ' + await titre());
+  await p.screenshot({ path: 'parties/25/controle/parcours-fin.png' });
+  for (let i = 0; i < 4; i++) await p.goBack();
+  log.push('retour x4 -> ' + await titre());
+  console.log(log.join('\n'));
+  await b.close();
+})();

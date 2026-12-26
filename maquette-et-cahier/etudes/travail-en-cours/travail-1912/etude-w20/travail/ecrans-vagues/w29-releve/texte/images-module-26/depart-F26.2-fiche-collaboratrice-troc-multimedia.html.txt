@@ -1,0 +1,134 @@
+Fiche · collaboratrice comptable · correction
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD IB
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Identité
+i
+Identité légale et réglages fiscaux communs d'un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ; ceux d'un dossier non lié se saisissent.
+Dénomination
+SARL Troc Multimédia
+Forme
+SARL au capital de 8 000 €
+SIREN
+006 679 310
+Activité
+47.79Z · Commerce de détail de biens d'occasion en établissement
+Siège
+7 rue Talensac, Nantes
+Dirigeant
+J. Masson, gérant
+Associés
+J. Masson (100 %)
+Établissements
+Nantes · Talensac
+Fiscalité
+Régime
+Impôt sur les sociétés · BIC
+TVA
+CA3 trimestrielle · échéance le 19 du mois
+Exercice
+01/01/2027 – 31/12/2027
+Déclaration annuelle
+Liasse 2065 et annexes
+Crédit de TVA de départ
+600,00 € · à vérifier
+Régime de la marge
+Dépôt-vente
+Mission et équipe
+Tenue de la comptabilité et TVA
+Livre de police et registre des dépôts contrôlés chaque mois
+Comptes annuels et liasse
+CD Claire D. Signataire
+CD Claire D. Chef de mission
+IB Inès B. Collaboratrice comptable
+Social
+Effectif
+2 salariés
+Paie
+Prestataire de paie : le cabinet comptabilise
+DSN
+Mensuelle, le 15
+Lien avec le client
+Relié depuis le 01/02/2027 · Invitation du cabinet acceptée · demandé par Claire D. · accepté par le propriétaire de la société · lu le 03/12/2027
+Les huit cases que la société a cochées
+[CASE cochee grisee] Factures : voir toutes celles de l'établissement
+[CASE cochee grisee] Paiements : voir
+[CASE cochee grisee] Avoirs : voir
+[CASE cochee grisee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee grisee] Factures d'achat : voir
+[CASE cochee grisee] Avoirs fournisseur : voir
+[CASE cochee grisee] Charges : voir, ajouter, saisir et valider
+[CASE cochee grisee] Documents : télécharger les documents par période (ZIP ou CSV)
+Établissements ouverts : 1
+Les cinq partages
+Banque en lecture seule Justificatifs déposés Factures électroniques reçues Paie Juridique : non partagé
+Mettre fin au lien
+Comptabilité
+Exercice 2027 · du 01/01/2027 au 31/12/2027 Ouvert · dernier mois figé : octobre
+Exercice 2026 Clos le 20/02/2027
+Tenue Tenue dans PILIQI
+Plan de comptes Plan de la société, tenu par PILIQI
+Journaux VT Ventes · AC Achats · CH Charges · BQ Banque · OD Opérations diverses · IN Inventaire
+Banques
+Compte principal Banque Exemple · IBAN FR76 •••• •••• •••• 4471 8
+Entrée des relevés Partagés par la société (banque en lecture seule)
+Dernier relevé 30/11/2027
+Relevé manquant aucun
+Dossier permanent
+Statuts à jour
+Extrait Kbis de moins de trois mois
+Lettre de mission signée
+Mandat de télétransmission (EDI)
+Mandat SEPA et relevé d'identité bancaire
+Registre des dépôts à jour
+6 pièces sur 6
+Prochaines obligations
+15 déc. 0427 DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien 13 463 € Dans 12 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 1 846 € Dans 12 jours
+21 déc. 0427 TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours

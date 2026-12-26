@@ -1,0 +1,2265 @@
+{
+ "partie": "societe/expert-comptable-declare",
+ "ecrans": [
+  {
+   "code": "E14.4",
+   "galerie": "E14.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/E14.4-identite-en-lecture-seule.html",
+     "titre": "Identité · lecture seule",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/E14.4-parametres-fiscaux-en-lecture-seule.html",
+     "titre": "Paramètres fiscaux · lecture seule",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité de la société",
+     "Identité légale",
+     "Siège social",
+     "Assurance professionnelle",
+     "Paramètres fiscaux de la société"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Raison sociale",
+      "type": "text",
+      "nom": "rs"
+     },
+     {
+      "libelle": "Forme juridique",
+      "type": "select",
+      "nom": "forme",
+      "choix": [
+       "SARL",
+       "EURL",
+       "SAS",
+       "SASU",
+       "SA",
+       "SCA",
+       "SE",
+       "SNC",
+       "SCS",
+       "Entrepreneur individuel (micro-entrepreneur compri",
+       "Autre forme"
+      ]
+     },
+     {
+      "libelle": "Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libel",
+      "type": "text",
+      "nom": "autre"
+     },
+     {
+      "libelle": "Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est r",
+      "type": "input",
+      "nom": "cap"
+     },
+     {
+      "libelle": "Capital variable",
+      "type": "checkbox",
+      "nom": "capv"
+     },
+     {
+      "libelle": "ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artis",
+      "type": "text",
+      "nom": "imm"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text",
+      "nom": "tva"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné.",
+      "type": "text",
+      "nom": "ass"
+     },
+     {
+      "libelle": "N° de contrat",
+      "type": "text",
+      "nom": "ctr"
+     },
+     {
+      "libelle": "Adresse de l’assureur ou du garant",
+      "type": "text",
+      "nom": "assAdr"
+     },
+     {
+      "libelle": "Couverture géographique",
+      "type": "text",
+      "nom": "couv"
+     },
+     {
+      "libelle": "Régime de TVA* Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il di",
+      "type": "select",
+      "nom": "reg",
+      "choix": [
+       "Réel normal, déclaration mensuelle (CA3)",
+       "Réel normal, déclaration trimestrielle (CA3)",
+       "Franchise en base de TVA"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Option pour les débits",
+      "type": "checkbox",
+      "nom": "debits"
+     },
+     {
+      "libelle": "Mois de fin d’exercice* Verrouillé depuis la première vente de l’un de vos établissements.",
+      "type": "select",
+      "nom": "fin",
+      "choix": [
+       "Janvier",
+       "Février",
+       "Mars",
+       "Avril",
+       "Mai",
+       "Juin",
+       "Juillet",
+       "Août",
+       "Septembre",
+       "Octobre",
+       "Novembre",
+       "Décembre"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI)",
+      "type": "checkbox",
+      "nom": "au"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.4-identite-en-lecture-seule.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/E14.4-identite-en-lecture-seule.html"
+    }
+   ]
+  },
+  {
+   "code": "E19.13",
+   "galerie": "E19.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/E19.13-etat-du-stock-expert-comptable.html",
+     "titre": "État du stock à une date · expert-comptable déclaré",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes et achats"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "État du stock à une date",
+     "intitules": [
+      "État du stock à une date"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Référence",
+        "Produit",
+        "Quantité",
+        "Coût moyen",
+        "Valeur HT",
+        "Dernière vente"
+       ],
+       "exemple": []
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "À la date du",
+       "type": "input",
+       "nom": "d"
+      },
+      {
+       "libelle": "Établissement",
+       "type": "select",
+       "nom": "e",
+       "choix": [
+        "Nantes · Talensac"
+       ]
+      },
+      {
+       "libelle": "Regrouper par catégorie",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Voir l’état du stock à une date",
+     "sorte": "affiche",
+     "cible": "E19.13 · État du stock à une date · expert-comptable déclaré",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-19/E19.13-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.13-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.13-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-19/E19.13-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.13-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Télécharger en CSV",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.13-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Télécharger en XLSX",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-19/E19.13-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Voir les fiches de comptage et de casse de l’exercice",
+     "sorte": "affiche",
+     "cible": "N19.1 · Comptages et casses · expert-comptable déclaré",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-19/E19.13-etat-du-stock-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "E20.10",
+   "galerie": "E20.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html",
+     "titre": "Pièce ouverte d’un expert-comptable déclaré : fichiers reçus et documents joints",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes et achats"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Facture d’achat n° F-2027-0988",
+     "intitules": [
+      "Facture d’achat n° F-2027-0988"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif de la question",
+       "type": "select",
+       "choix": [
+        "Pièce illisible",
+        "Pièce incomplète (pages manquantes)",
+        "Ce n’est pas la facture de cet achat",
+        "Autre"
+       ]
+      },
+      {
+       "libelle": "Votre question",
+       "type": "input",
+       "nom": "q"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Journaux",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Marquer traitée",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    }
+   ]
+  },
+  {
+   "code": "F14.11b",
+   "galerie": "F14.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26b-F14.11b-identite-type-d-activite.html",
+     "titre": "Identité · lecture seule",
+     "etat": "sans original (dossier 1d)"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/F14.11b-identite-type-d-activite.html",
+     "titre": "Identité · lecture seule",
+     "etat": "sans original (dossier 26b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Identité de la société",
+     "Identité légale",
+     "Siège social",
+     "Assurance professionnelle"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Raison sociale",
+      "type": "text",
+      "nom": "rs"
+     },
+     {
+      "libelle": "Forme juridique",
+      "type": "select",
+      "nom": "forme",
+      "choix": [
+       "SARL",
+       "EURL",
+       "SAS",
+       "SASU",
+       "SA",
+       "SCA",
+       "SE",
+       "SNC",
+       "SCS",
+       "Entrepreneur individuel (micro-entrepreneur compri",
+       "Autre forme"
+      ]
+     },
+     {
+      "libelle": "Libellé exact de la formePour une variante (SELARL, SA coopérative...) ou une autre forme : le libel",
+      "type": "text",
+      "nom": "autre"
+     },
+     {
+      "libelle": "Capital social€Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est r",
+      "type": "input",
+      "nom": "cap"
+     },
+     {
+      "libelle": "Capital variable",
+      "type": "checkbox",
+      "nom": "capv"
+     },
+     {
+      "libelle": "ImmatriculationRCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artis",
+      "type": "text",
+      "nom": "imm"
+     },
+     {
+      "libelle": "N° TVA intracommunautaire",
+      "type": "text",
+      "nom": "tva"
+     },
+     {
+      "libelle": "Adresse",
+      "type": "text",
+      "nom": "adr"
+     },
+     {
+      "libelle": "Complément d’adresse",
+      "type": "text",
+      "nom": "comp"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Ville",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Assureur ou garantObligatoire dès qu’un autre champ de l’assurance est renseigné.",
+      "type": "text",
+      "nom": "ass"
+     },
+     {
+      "libelle": "N° de contrat",
+      "type": "text",
+      "nom": "ctr"
+     },
+     {
+      "libelle": "Adresse de l’assureur ou du garant",
+      "type": "text",
+      "nom": "assAdr"
+     },
+     {
+      "libelle": "Couverture géographique",
+      "type": "text",
+      "nom": "couv"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1d/images-module-26b-F14.11b-identite-type-d-activite.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-1d/images-module-26b-F14.11b-identite-type-d-activite.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.1",
+   "galerie": "C11.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.1-accueil-societe-vu-expert-comptable-declare-c-ma.html",
+     "titre": "Bonjour · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.1-justificatifs-societe-vus-expert-comptable-decla.html",
+     "titre": "Justificatifs · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour C. Martin",
+     "À faire",
+     "Factures à encaisser",
+     "Part des pièces traitées",
+     "Justificatifs",
+     "Choix du mois",
+     "Dépôts de novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Factures à encaisser",
+       "Restant dû",
+       "En retard"
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf",
+       "10",
+       "1 343,62 €",
+       "165,32 € · 3 factures"
+      ]
+     },
+     {
+      "colonnes": [
+       "Fichier",
+       "Dépôt",
+       "État",
+       "Télécharger"
+      ],
+      "exemple": [
+       "loyer-novembre-2027-oberkampf.pdf",
+       "Hors d’une demande · déposé par S. Haddad le 02/11/2027",
+       "Utilisé",
+       "Télécharger"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Exercice",
+      "type": "select",
+      "nom": "exo",
+      "choix": [
+       "Exercice 2027",
+       "Exercice 2026"
+      ]
+     },
+     {
+      "libelle": "Mois",
+      "type": "select",
+      "nom": "mois",
+      "choix": [
+       "novembre 2027",
+       "octobre 2027"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Pièces4 pièces à traiter en novembre 2027.Réponse1 réponse reçue du client à une question.Charges3 charges attendent votre validation.TVACré",
+     "Choix du moisExerciceExercice 2027Exercice 2026Moisnovembre 2027octobre 2027",
+     "Dépôts de novembre 20274 dépôtsFichierDépôtÉtatTéléchargerloyer-novembre-2027-oberkampf.pdfHors d’une demande · déposé par S. Haddad le 02/1"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-11/N11.1-justificatifs-societe-vus-expert-comptable-decla.html"
+    }
+   ]
+  },
+  {
+   "code": "N14.1",
+   "galerie": "N14.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-case-fermee.html",
+     "titre": "Ventes et achats · case fermée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-journaux.html",
+     "titre": "Ventes et achats · journaux",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-mois-par-mois.html",
+     "titre": "Ventes et achats · mois par mois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-piece-ouverte.html",
+     "titre": "Ventes et achats · pièce ouverte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html",
+     "titre": "Ventes et achats · suivi des pièces",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes et achats",
+     "Achats · novembre 2027iLes factures d’achat, les rachats, les factures du dépôt-vente et les avoirs des fournisseurs.AC",
+     "Novembre 2027, tel que la société le compteiLes chiffres viennent des journaux de la société, sans brouillon : ce que vo",
+     "Nantes · Talensac",
+     "Ventes",
+     "Achats",
+     "Rien à vérifier",
+     "Mois par mois · exercice 2027",
+     "Suivi des pièces · novembre 2027",
+     "Mardi 23 novembre 2027",
+     "Lundi 8 novembre 2027",
+     "Vendredi 5 novembre 2027",
+     "Mercredi 3 novembre 2027",
+     "Mardi 2 novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Pièce",
+       "Journal",
+       "Libellé",
+       "Nom sur la pièce",
+       "N° du fournisseur",
+       "HT",
+       "TVA",
+       "TTC",
+       "Pièce jointe"
+      ],
+      "exemple": [
+       "02/11/2027",
+       "RB-NTE-2027-0412Nantes · Talensac",
+       "AC-NTE",
+       "RachatSmartphone reconditionnable · bon de rachat lu avec la",
+       "Léa Dupuy",
+       "—",
+       "210,00 €",
+       "—",
+       "210,00 €",
+       "Jointe"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "Ventes HT",
+       "TVA collectée",
+       "Achats HT",
+       "Charges",
+       "Stock fin de mois",
+       "À vérifier"
+      ],
+      "exemple": [
+       "Janvier 2027",
+       "5 287,51 €",
+       "1 004,62 €",
+       "2 749,50 €",
+       "687,37 €",
+       "4 979,34 €",
+       "—"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Novembre 2027"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Nantes · Talensac"
+      ]
+     },
+     {
+      "libelle": "Sélectionner TK-NTE-2027-008041",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner DV-NTE-2027-0031",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner RB-NTE-2027-0415",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner F-2027-0988",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner RB-NTE-2027-0412",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Ventes41Achats8Encaissements · non accordéClôtures de caisse · non accordéNon accordé par Troc Multimédia.Votre client ne vous ouvre pas ses",
+     "Ventes41Achats8Encaissements63Clôtures de caisse26Achats · novembre 2027iLes factures d’achat, les rachats, les factures du dépôt-vente et l",
+     "Nantes · TalensacNantes · NTE5 162,33 € HT vendusVentesVentes du mois5 162,33 € HTTVA collectée : 980,84 €AchatsAchats du mois2 684,41 € HTR",
+     "Mois par mois · exercice 2027MoisVentes HTTVA collectéeAchats HTChargesStock fin de moisÀ vérifierJanvier 20275 287,51 €1 004,62 €2 749,50 €",
+     "Suivi des pièces · novembre 2027À traiter3Questions au client1Traitées2Toutes6ToutesVentesAchatsAvoirsEncaissementsJournées de caisseTout sé"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rachat n° RB-NTE-2027-0415",
+     "intitules": [
+      "Rachat n° RB-NTE-2027-0415"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Désignation",
+        "Qté",
+        "Prix d’achat",
+        "TVA"
+       ],
+       "exemple": [
+        "Console de salon d’occasion",
+        "1",
+        "98,00 €",
+        "—"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Achats8",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Achats8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-journaux.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Encaissements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-mois-par-mois.html"
+    },
+    {
+     "libelle": "Journées de caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-mois-par-mois.html"
+    },
+    {
+     "libelle": "RB-NTE-2027-0412",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-journaux.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Traitées2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Voir l’état du stock à une date",
+     "sorte": "affiche",
+     "cible": "N14.2 · État du stock à une date",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-mois-par-mois.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-journaux.html"
+    },
+    {
+     "libelle": "Clôtures de caisse · non accordé",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Encaissements · non accordé",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Marquer traitées",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-piece-ouverte.html"
+    },
+    {
+     "libelle": "Marquer traitée",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-piece-ouverte.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-piece-ouverte.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-piece-ouverte.html"
+    }
+   ]
+  },
+  {
+   "code": "N14.2",
+   "galerie": "N14.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/N14.2-etat-du-stock-expert-comptable.html",
+     "titre": "État du stock à une date",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.2-etat-du-stock-sans-produit.html",
+     "titre": "État du stock à une date · sans produit",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes et achats"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "État du stock à une date",
+     "intitules": [
+      "État du stock à une date"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Famille",
+        "Origine",
+        "Quantité",
+        "Valeur d’achat"
+       ],
+       "exemple": [
+        "Smartphones d’occasion",
+        "Rachat",
+        "118",
+        "42 100,00 €"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "À la date du",
+       "type": "input",
+       "nom": "d"
+      },
+      {
+       "libelle": "Établissement",
+       "type": "select",
+       "nom": "e",
+       "choix": [
+        "Nantes · Talensac"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Voir l’état du stock à une date",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.2-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Voir l’état du stock à une date",
+     "sorte": "affiche",
+     "cible": "N14.2 · État du stock à une date",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.2-etat-du-stock-sans-produit.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.2-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.2-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.2-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-14/N14.2-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Télécharger en CSV",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.2-etat-du-stock-expert-comptable.html"
+    },
+    {
+     "libelle": "Télécharger en XLSX",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.2-etat-du-stock-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N14.3",
+   "galerie": "N14.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/N14.3-bonjour-expert-comptable-rien-a-faire.html",
+     "titre": "Bonjour · expert-comptable déclaré · rien à faire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.3-bonjour-expert-comptable.html",
+     "titre": "Bonjour · expert-comptable déclaré",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Bonjour Jean",
+     "À faire",
+     "Factures à encaisser",
+     "Part des pièces traitées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Factures à encaisser",
+       "Restant dû",
+       "En retard"
+      ],
+      "exemple": [
+       "Nantes · Talensac",
+       "6",
+       "4 826,20 €",
+       "3 215,30 € · 3 factures"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faireRien à faire pour le moment.Aucune pièce à traiter, aucune réponse attendue, aucune charge à valider.",
+     "Factures à encaisserÉtablissementFactures à encaisserRestant dûEn retardNantes · Talensac64 826,20 €3 215,30 € · 3 facturesSeulement le nomb",
+     "Part des pièces traitéesPièces traitées en novembre : 12 sur 12",
+     "À faire4 pièces à traiter en novembre 2027Ouvrir le suivi1 réponse reçue du client à une questionLire la réponse3 charges attendent votre va",
+     "Part des pièces traitéesPièces traitées en novembre : 8 sur 12"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Lire la réponse",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Ouvrir la TVA",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · crédit de départ à vérifier",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Ouvrir le suivi",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.3-bonjour-expert-comptable.html"
+    },
+    {
+     "libelle": "Ouvrir les charges",
+     "sorte": "mène à",
+     "cible": "E14.1 · Charges · expert-comptable déclaré",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.3-bonjour-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N15.1",
+   "galerie": "N15.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.1-echanges-expert-comptable.html",
+     "titre": "Échanges · expert-comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/N15.1-echanges-sans-echange.html",
+     "titre": "Échanges · expert-comptable · sans échange",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échanges avec Troc Multimédia",
+     "Demandes et questions",
+     "Contrat de dépôt n° 32 signé",
+     "Écart de caisse du 12/11",
+     "Rachat n° RB-NTE-2027-0415",
+     "Fils",
+     "Fil ouvert",
+     "Clôture de novembre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Demandes et questionsNouvelle demandeDocumentDemandéeavant le 10/12/2027JPJean P. · 02/12/2027 à 14:30Contrat de dépôt n° 32 signéLe contrat",
+     "FilsNouveau filJMClôture de novembreJ. Masson : Les tickets Z sont à jour.02/121JPContrat de dépôt n° 32Jean P. : Merci de le retrouver avan",
+     "Demandes et questionsAucune demande pour le momentDemandez un document ou posez une question : la société est prévenue aussitôt.Nouvelle dem",
+     "FilsAucun fil pour le momentOuvrez un fil pour échanger sur un sujet.Nouveau fil"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "N15.1 · Échanges · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.1-echanges-expert-comptable.html"
+    },
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/N15.1-echanges-expert-comptable.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.1-echanges-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N15.2",
+   "galerie": "N15.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.2-nouvelle-demande-expert-comptable.html",
+     "titre": "Nouvelle demande · expert-comptable",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échanges avec Troc Multimédia",
+     "Demandes et questions",
+     "Contrat de dépôt n° 32 signé",
+     "Écart de caisse du 12/11",
+     "Rachat n° RB-NTE-2027-0415",
+     "Fils",
+     "Fil ouvert",
+     "Clôture de novembre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Demandes et questionsNouvelle demandeDocumentDemandéeavant le 10/12/2027JPJean P. · 02/12/2027 à 14:30Contrat de dépôt n° 32 signéLe contrat",
+     "FilsNouveau filJMClôture de novembreJ. Masson : Les tickets Z sont à jour.02/121JPContrat de dépôt n° 32Jean P. : Merci de le retrouver avan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouvelle demande au client",
+     "intitules": [
+      "Nouvelle demande au client"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Cible (facultative)",
+       "type": "text"
+      },
+      {
+       "libelle": "Objet",
+       "type": "text"
+      },
+      {
+       "libelle": "Texte",
+       "type": "textarea"
+      },
+      {
+       "libelle": "Plusieurs piècesUne ligne par pièce manquante : chaque ligne devient sa propre demande.",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Nouvelle demande",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N15.1 · Échanges · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Document",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "N15.1 · Échanges · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N15.1 · Échanges · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    },
+    {
+     "libelle": "Question",
+     "sorte": "affiche",
+     "cible": "N15.2 · Nouvelle demande · expert-comptable",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.2-nouvelle-demande-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.1",
+   "galerie": "N16.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.1-classer-sans-ecriture.html",
+     "titre": "Pièces · classer sans écriture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-fichier-depot-societe-telecharge-piece-jointe-ju.html",
+     "titre": "Fichier téléchargé · Jean P. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-joindre-a-une-ecriture.html",
+     "titre": "Pièces · joindre à une écriture",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-joindre-a-une-operation-bancaire.html",
+     "titre": "Pièces · joindre à une opération bancaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-justificatifs-expert-comptable-declare.html",
+     "titre": "Justificatifs · expert-comptable déclaré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-pieces-acces-incomplets.html",
+     "titre": "Pièces · accès incomplets",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-pieces-declaration-retiree.html",
+     "titre": "Pièces · déclaration retirée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-pieces-exercice-clos.html",
+     "titre": "Pièces · exercice clos",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-pieces-expert-comptable-declare-apres-classement.html",
+     "titre": "Pièces après le classement sans écriture · Jean P. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-pieces-expert-comptable-declare-apres-jointure-p-2.html",
+     "titre": "Pièces après la jointure à une opération · Jean P. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-pieces-expert-comptable-declare-apres-jointure-p.html",
+     "titre": "Pièces après la jointure à une écriture · Jean P. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.1-pieces-expert-comptable-declare.html",
+     "titre": "Pièces · expert-comptable déclaré",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Pièces",
+     "Pièces du mois",
+     "Pièces à traiter",
+     "Pièce sélectionnée",
+     "Proposition d’écriture · journal CH (charges)",
+     "Justificatifs",
+     "Dépôts de novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Pièce",
+       "Montant",
+       "Note"
+      ],
+      "exemple": [
+       "Lambert Avocats FA-2027-08829/11 · Facture électronique reçu",
+       "1 200,00 €",
+       "Charge possible"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Libellé du compte",
+       "Débit",
+       "Crédit"
+      ],
+      "exemple": [
+       "6226",
+       "Honoraires",
+       "1 000,00 €",
+       "–"
+      ]
+     },
+     {
+      "colonnes": [
+       "Fichier",
+       "Dépôt",
+       "État",
+       "Télécharger"
+      ],
+      "exemple": [
+       "loyer-novembre-2027.pdf",
+       "Hors d’une demande · déposé par J. Masson le 02/11/2027",
+       "Utilisé",
+       "Télécharger"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Exercice",
+      "type": "select",
+      "nom": "exo",
+      "choix": [
+       "Exercice 2027",
+       "Exercice 2026"
+      ]
+     },
+     {
+      "libelle": "Mois",
+      "type": "select",
+      "nom": "mois",
+      "choix": [
+       "novembre 2027",
+       "octobre 2027"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Pièces du mois41 documents de PILIQI comptabilisés d’eux-mêmes ce mois · ils ont leur écriture généréeVentes et achats2 pièces d’octobre san",
+     "Pièces à traiterPièceMontantNoteLambert Avocats FA-2027-08829/11 · Facture électronique reçue1 200,00 €Charge possibleÉnergie Nantes EN-1127",
+     "Pièce sélectionnéeLambert Avocats · FACTURE n° FA-2027-08829/11/2027 · échéance 29/12/2027 · SARL Troc MultimédiaHonoraires juridiques : con",
+     "Dépôts de novembre 2027FichierDépôtÉtatTéléchargerloyer-novembre-2027.pdfHors d’une demande · déposé par J. Masson le 02/11/2027UtiliséTéléc",
+     "Pièces à traiterPièceMontantNoteÉnergie Nantes EN-112703/11 · Justificatif déposé par la société375,00 €Assurance Atlantique AT-441027/11 · "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Classer sans écriture",
+     "intitules": [
+      "Classer sans écriture"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif *",
+       "type": "textarea",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Joindre à une écriture",
+     "intitules": [
+      "Joindre à une écriture"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "",
+        "Date",
+        "Journal",
+        "Libellé",
+        "Montant",
+        "État"
+       ],
+       "exemple": [
+        "",
+        "29/11/2027",
+        "CH",
+        "Honoraires juridiques : contrat de dépôt-vente",
+        "1 200,00 €",
+        "Pièce à indiquer"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Écriture du 29/11/2027 · Honoraires juridiques : contrat de dépôt-vente",
+       "type": "radio",
+       "nom": "ecriture"
+      },
+      {
+       "libelle": "Écriture du 26/11/2027 · Régularisation du loyer de novembre",
+       "type": "radio",
+       "nom": "ecriture"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Joindre à une opération bancaire",
+     "intitules": [
+      "Joindre à une opération bancaire"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "",
+        "Date",
+        "Compte",
+        "Libellé",
+        "Montant"
+       ],
+       "exemple": [
+        "Du même montant"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Opération du 01/12/2027 · PRLV SEPA LAMBERT AVOCATS",
+       "type": "radio",
+       "nom": "operation"
+      },
+      {
+       "libelle": "Opération du 26/11/2027 · CB FOURNITURES BUREAU NANTES",
+       "type": "radio",
+       "nom": "operation"
+      },
+      {
+       "libelle": "Opération du 18/11/2027 · VIR SEPA LOYER NOVEMBRE",
+       "type": "radio",
+       "nom": "operation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Classer sans écriture",
+     "sorte": "affiche",
+     "cible": "N16.1 · Pièces · classer sans écriture",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Classées · 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Joindre à une opération bancaire",
+     "sorte": "affiche",
+     "cible": "N16.1 · Pièces · joindre à une opération bancaire",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Joindre à une écriture",
+     "sorte": "affiche",
+     "cible": "N16.1 · Pièces · joindre à une écriture",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Toutes · 10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-fichier-depot-societe-telecharge-piece-jointe-ju.html"
+    },
+    {
+     "libelle": "À traiter · 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Classer sans écriture",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-16/N16.1-pieces-exercice-clos.html"
+    },
+    {
+     "libelle": "Importer en charge",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-16/N16.1-pieces-exercice-clos.html"
+    },
+    {
+     "libelle": "Joindre à une opération bancaire",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-16/N16.1-pieces-acces-incomplets.html"
+    },
+    {
+     "libelle": "Joindre à une écriture",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-16/N16.1-pieces-acces-incomplets.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · case fermée",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N16.1 · Pièces · expert-comptable déclaré",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Classer sans écriture",
+     "sorte": "affiche",
+     "cible": "N16.1 · Pièces · joindre à une écriture",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N16.1 · Pièces · expert-comptable déclaré",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.1-classer-sans-ecriture.html"
+    },
+    {
+     "libelle": "Joindre la pièce",
+     "sorte": "affiche",
+     "cible": "N16.1 · Pièces · joindre à une opération bancaire",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.1-joindre-a-une-ecriture.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.4",
+   "galerie": "N18.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.4-expert-comptable-variables-du-mois.html",
+     "titre": "Échanges · variables de décembre (expert-comptable déclaré)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres.html",
+     "titre": "Demande de variables envoyée · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c.html",
+     "titre": "Demander les variables de décembre · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-relance-demande-variables-envoyee-echange-paie.html",
+     "titre": "Relance envoyée · échange Paie · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échanges",
+     "Variables de décembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Prime (€)",
+       "Heures sup.",
+       "Absence : nature et dates",
+       "Entrée ou sortie"
+      ],
+      "exemple": [
+       "Hugo B.",
+       "",
+       "",
+       "AucuneCongés payésMaladieAccident du travailAutre",
+       "Aucune"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Prime de Hugo B.",
+      "type": "input"
+     },
+     {
+      "libelle": "Heures supplémentaires de Hugo B.",
+      "type": "input"
+     },
+     {
+      "libelle": "Nature de l’absence de Hugo B.",
+      "type": "select",
+      "choix": [
+       "Aucune",
+       "Congés payés",
+       "Maladie",
+       "Accident du travail",
+       "Autre"
+      ]
+     },
+     {
+      "libelle": "Prime de Lucie D.",
+      "type": "input"
+     },
+     {
+      "libelle": "Heures supplémentaires de Lucie D.",
+      "type": "input"
+     },
+     {
+      "libelle": "Prime de Amine K.",
+      "type": "input"
+     },
+     {
+      "libelle": "Heures supplémentaires de Amine K.",
+      "type": "input"
+     },
+     {
+      "libelle": "Nature de l’absence de Amine K.",
+      "type": "select",
+      "choix": [
+       "Aucune",
+       "Congés payés",
+       "Maladie",
+       "Accident du travail",
+       "Autre"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Variables de décembre 2027PaieJean P. · expert-comptable déclaré · 01/12/2027Demande des variables de décembre 2027, à envoyer avant le 20/1"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Demander les variables de décembre",
+     "intitules": [
+      "Demander les variables de décembre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date limite de réponse",
+       "type": "text"
+      },
+      {
+       "libelle": "Message",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Demander les variables à J. Masson",
+     "sorte": "affiche",
+     "cible": "N18.4 · Demander les variables de décembre · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-expert-comptable-variables-du-mois.html"
+    },
+    {
+     "libelle": "Relancer",
+     "sorte": "affiche",
+     "cible": "N18.4 · Relance envoyée · échange Paie · PILIQI",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-expert-comptable-variables-du-mois.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N18.4 · Échanges · variables de décembre (expert-comptable déclaré)",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c.html"
+    },
+    {
+     "libelle": "Envoyer la demande",
+     "sorte": "affiche",
+     "cible": "N18.4 · Demande de variables envoyée · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N18.4 · Échanges · variables de décembre (expert-comptable déclaré)",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.4-fenetre-demander-variables-decembre-vue-expert-c.html"
+    }
+   ]
+  },
+  {
+   "code": "N19.1",
+   "galerie": "N19.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-19/N19.1-comptages-et-casses-expert-comptable.html",
+     "titre": "Comptages et casses · expert-comptable déclaré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-19/N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2.html",
+     "titre": "Casse validée lue par l’expert-comptable · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptages et casses de l’exercice",
+     "Fiches validées",
+     "Casse CAS-MTR-2027-0005",
+     "Fiche de casse",
+     "Lignes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Nature et motif",
+       "Date et auteur",
+       "Écart ou quantité",
+       "Valeur HT",
+       "TVA à reverser",
+       "État"
+      ],
+      "exemple": [
+       "CAS-MTR-2027-0005",
+       "Casse · perte2 produits",
+       "02/12/2027H. Perrin",
+       "−3",
+       "38,86 €",
+       "7,77 €",
+       "Validée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité sortie",
+       "Coût moyen",
+       "Valeur HT",
+       "TVA à reverser"
+      ],
+      "exemple": [
+       "Écouteurs filaires USB-CECO-UC1",
+       "2",
+       "14,6200 €",
+       "29,24 €",
+       "5,85 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Fiches validéesNuméroNature et motifDate et auteurÉcart ou quantitéValeur HTTVA à reverserÉtatCAS-MTR-2027-0005Casse · perte2 produits02/12/",
+     "Fiche de casseNuméroCAS-MTR-2027-0005MotifPerteDate02/12/2027Validée parH. PerrinÉtatValidée",
+     "LignesProduitQuantité sortieCoût moyenValeur HTTVA à reverserÉcouteurs filaires USB-CECO-UC1214,6200 €29,24 €5,85 €Chargeur USB-C 20 WCHG-20"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "CAS-MTR-2027-0005",
+     "sorte": "affiche",
+     "cible": "N19.1 · Casse validée lue par l’expert-comptable · PILIQI",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-19/N19.1-comptages-et-casses-expert-comptable.html"
+    },
+    {
+     "libelle": "CMP-MTR-2027-0002",
+     "sorte": "affiche",
+     "cible": "N19.1 · Casse validée lue par l’expert-comptable · PILIQI",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-19/N19.1-comptages-et-casses-expert-comptable.html"
+    },
+    {
+     "libelle": "Comptages et casses de l’exercice",
+     "sorte": "affiche",
+     "cible": "N19.1 · Comptages et casses · expert-comptable déclaré",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-19/N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2.html"
+    }
+   ]
+  },
+  {
+   "code": "N2",
+   "galerie": "Profil",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/N2-ecran-justificatifs-expert-comptable-declare-s-m.html",
+     "titre": "Justificatifs · expert-comptable · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Justificatifs",
+     "Dépôts de novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Fichier",
+       "Dépôt",
+       "État",
+       "Télécharger"
+      ],
+      "exemple": [
+       "loyer-novembre-2027.pdf",
+       "Hors d’une demande · déposé par C. Ferrand le 02/11/2027",
+       "Utilisé",
+       "Télécharger"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Exercice",
+      "type": "select",
+      "nom": "exo",
+      "choix": [
+       "Exercice 2027",
+       "Exercice 2026"
+      ]
+     },
+     {
+      "libelle": "Mois",
+      "type": "select",
+      "nom": "mois",
+      "choix": [
+       "novembre 2027",
+       "octobre 2027"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Dépôts de novembre 2027FichierDépôtÉtatTéléchargerloyer-novembre-2027.pdfHors d’une demande · déposé par C. Ferrand le 02/11/2027UtiliséTélé"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/N2-ecran-justificatifs-expert-comptable-declare-s-m.html"
+    }
+   ]
+  }
+ ]
+}

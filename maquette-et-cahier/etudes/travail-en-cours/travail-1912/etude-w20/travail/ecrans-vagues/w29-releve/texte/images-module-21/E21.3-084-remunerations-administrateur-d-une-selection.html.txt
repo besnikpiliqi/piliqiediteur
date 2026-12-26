@@ -1,0 +1,69 @@
+Rémunérations : administrateur d'une sélection d'établissements
+Annotation de maquette · ne se code pas
+Ajout · 084 « Rémunérations » de l'écran de la maquette vivante, vu par un administrateur d'une sélection d'établissements qui a « Paie » : seule page des finances qu'il ouvre.
+Ajout · section « Vos établissements employeurs » : la paie ne se lit que pour les établissements de sa portée, sans aucun autre nom ni nombre (comptes-et-equipe.md l. 66).
+Ajout · section « Pièces d'un salarié », limitée à ses établissements (donnees-personnelles.md l. 60).
+Retiré · bouton « Ouvrir la paie » de l'encart « Paie faite par le cabinet » : il mène à « Mon cabinet », fermé à l'administrateur d'une sélection (comptes-et-equipe.md l. 65 ; echanges-cabinet-client.md l. 21).
+Ajout · phrase « « Mon cabinet » reste fermé à votre compte » sous l'encart, pour que le retrait du bouton se comprenne (écrite par Claude, à relire).
+Q21.3, recommandation appliquée (a) · l'administrateur d'une sélection d'établissements qui a « Paie » lit « Rémunérations » filtrée sur ses établissements employeurs, jamais « Mon cabinet » ni les échanges « Paie ».
+Données fixes · C. Lemoine, administrateur de Paris 11e et Montreuil, est inventé (la maquette n'a qu'un administrateur, de tous les établissements) ; nombres de salariés des établissements inventés ; le menu est celui du propriétaire, figé : le menu de cet administrateur n'est pas dessiné.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+CL C. Lemoine Administrateur · SAS Mobile Express
+Tableau de bord
+La société
+Comptes
+Établissements
+Données personnelles
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Rémunérations
+La paie est faite par le cabinet. Vous lisez celle de vos établissements employeurs.
+Paie faite par le cabinet
+Bulletins, DSN et variables du mois sont dans « Mon cabinet › Paie ».
+« Mon cabinet » reste fermé à votre compte : bulletins, DSN et variables se lisent ici, pour vos établissements.
+Vos établissements employeurs
+Vous ne lisez la paie que de ces établissements ; aucun autre établissement de la société n'y apparaît.
+Établissement employeur
+Salariés
+Dernier dépôt
+Paris 11e · Oberkampf
+SIRET 005 569 900 00011
+3
+26/11/2027
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 00029
+2
+26/11/2027
+Pièces d'un salarié
+Préparez le ZIP des bulletins d'un salarié de vos établissements.
+Les fichiers de la DSN et les bulletins contiennent le numéro de sécurité sociale des salariés : PILIQI ne le lit jamais.
+Préparer les pièces d'un salarié

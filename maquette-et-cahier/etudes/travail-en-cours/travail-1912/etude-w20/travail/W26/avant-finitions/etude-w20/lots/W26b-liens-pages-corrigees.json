@@ -1,0 +1,32 @@
+[
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Télécharger mes données",
+  "cible": "2:X1-inscription-close-telecharger-mes-donnees"
+ },
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Votre profil",
+  "cible": "2:P3-profil-inscription-close"
+ },
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Déconnexion",
+  "cible": "2:C1-connexion"
+ },
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Télécharger mes données",
+  "cible": "2:X1-inscription-close-telecharger-mes-donnees"
+ },
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Votre profil",
+  "cible": "2:P3-profil-inscription-close"
+ },
+ {
+  "page": "X1-inscription-close-menu-du-compte",
+  "libelle": "Déconnexion",
+  "cible": "2:C1-connexion"
+ }
+]

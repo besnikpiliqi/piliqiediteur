@@ -1,0 +1,22 @@
+{
+ "sorte": "etats",
+ "commit": "9d3c173b",
+ "erreurs": [
+  {
+   "page": "images-module-25/N25.4-fiche-societe-validee-verification.html",
+   "ecran": "Possible à partir du 13/12/2027, quinze jours après le premi (1 ligne ; ex. : – | Nouveau courrier | Possible à partir du 13/12/2027, quinze jours après le premier)",
+   "attendu": "le mot de l’état dans sa pastille de couleur",
+   "source": "ecrans.md l. 65 (« chaque état a une couleur et un mot »)",
+   "genre": "sans pastille",
+   "ou": "tableau 1, colonne « État », lignes 2",
+   "etat": "Possible à partir",
+   "lignes": 1
+  }
+ ],
+ "nombre": 1,
+ "couvertes_par_exception": [],
+ "notes": [
+  "235 pastilles de barres de filtres (« Tous », « Toutes ») écartées : pas des états",
+  "138 mots d’état lus dans les colonnes « État » et « Statut »"
+ ]
+}

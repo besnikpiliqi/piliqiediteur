@@ -1,0 +1,260 @@
+{
+ "R18.4-juridique-portefeuille-signataire": [],
+ "R18.4-juridique-portefeuille-juriste": [],
+ "F18.2-R13.1-accueil-proprietaire": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "F18.2-R15.2-a-faire-du-cabinet": [
+  "[light 390] page trop haute : 8654",
+  "[dark 390] page trop haute : 8654"
+ ],
+ "N18.2-revue-annuelle-vigilance-dossier-apres": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N18.2-revue-annuelle-vigilance-dossier": [],
+ "F18.2-R15.2-a-traiter-retire": [],
+ "R18.1-onglets-lettre-de-mission-sans-juridique": [],
+ "F26.22-R18.4-juridique-portefeuille-signataire": [],
+ "F26.22-R13.1-accueil-proprietaire": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N26.22-noter-date-fin-relation-avec-client-apres": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N26.22-noter-date-fin-relation-avec-client": [],
+ "N26.22-revue-annuelle-vigilance-dossier-apres": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N26.22-revue-annuelle-vigilance-dossier": [],
+ "E3.13-a-traiter-changement-de-reglage-fiscal": [
+  "[light 390] page trop haute : 8526",
+  "[dark 390] page trop haute : 8526"
+ ],
+ "F3.15-a-traiter-echeance-vers-le": [
+  "[light 390] page trop haute : 8721",
+  "[dark 390] page trop haute : 8721"
+ ],
+ "R3.5-menu-du-cabinet-version-des-regles": [],
+ "N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N13.1-fenetre-noter-date-fin-relation-avec-client-dont": [],
+ "R13.1-accueil-proprietaire-etapes-depliees": [],
+ "R13.1-accueil-proprietaire": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "R15.2-a-faire-du-cabinet": [
+  "[light 390] page trop haute : 8379",
+  "[dark 390] page trop haute : 8379"
+ ],
+ "R15.2-a-traiter-retire": [],
+ "images-module-13-R13.1-accueil-proprietaire": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-15-R15.2-a-faire-du-cabinet": [
+  "[light 390] page trop haute : 8379",
+  "[dark 390] page trop haute : 8379"
+ ],
+ "images-module-18-F18.2-R13.1-accueil-proprietaire": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-18-F18.2-R15.2-a-faire-du-cabinet": [
+  "[light 390] page trop haute : 8654",
+  "[dark 390] page trop haute : 8654"
+ ],
+ "images-module-21-R21.1-menu-du-cabinet-donnees-personnelles": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-22-R22.1-menu-du-cabinet-api-et-webhooks": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-24-R24.2-accueil-du-cabinet-espace-du-cabinet": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-25-R25.2-menu-du-cabinet-assistance-de-piliqi": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-26-N26.2-maintenance-bandeau-cabinet": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-26-N26.3-trop-de-demandes-cabinet": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-26-N26.4-connexion-cabinet-perdue": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-26-R26.1-menu-du-compte-du-cabinet-informations-legales": [],
+ "images-module-26-R26.1-menu-du-compte-du-cabinet-ouvert": [],
+ "images-module-26-R26.2-carte-de-notification-cabinet-ouverture-de-session": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-26-R26.2-carte-de-notification-cabinet-trois-cartes": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-26-R26.2-carte-de-notification-cabinet-une-carte": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-26b-F26.22-R13.1-accueil-proprietaire": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "images-module-14-E14.2-noter-une-ca3": [],
+ "images-module-14-E14.2-tva-credit-a-verifier": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "images-module-17-F17.4-E14.2-noter-une-ca3": [],
+ "images-module-17-F17.4-E14.2-tva-credit-a-verifier": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "R21.1-menu-du-cabinet-donnees-personnelles": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "F21.1-206-livre-de-police-completer-la-piece-d-identite": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "F21.1-198-livre-de-police-completer-la-piece-d-identite": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "F21.1-202-livre-de-police-completer-la-piece-d-identite": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "R22.1-menu-du-cabinet-api-et-webhooks": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N24.2-fenetre-changer-moyen-paiement-cabinet-exemple": [],
+ "R24.2-accueil-du-cabinet-espace-du-cabinet": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "R24.2-accueil-du-cabinet-menu-et-a-faire": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "R25.2-menu-du-cabinet-assistance-de-piliqi": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N26.1-revue-annuelle-vigilance-dossier-cabinet": [],
+ "N26.2-maintenance-bandeau-cabinet": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N26.3-trop-de-demandes-cabinet": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N26.4-connexion-cabinet-perdue": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "R26.1-menu-du-compte-du-cabinet-informations-legales": [],
+ "R26.1-menu-du-compte-du-cabinet-ouvert": [],
+ "R26.2-carte-de-notification-cabinet-ouverture-de-session": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "R26.2-carte-de-notification-cabinet-trois-cartes": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "R26.2-carte-de-notification-cabinet-une-carte": [
+  "[light 390] page trop haute : 8365",
+  "[dark 390] page trop haute : 8365"
+ ],
+ "N14.2-tva-ca3-notee-vue-expert-comptable-declare": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "E14.2-tva-credit-a-verifier": [
+  "[light 1280] contraste : 3.77 « Confirmer le crédit » b p ; 3.77 « Noter une CA3 » b p",
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[light 390] contraste : 3.77 « Confirmer le crédit » b p ; 3.77 « Noter une CA3 » b p",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "E14.2-noter-une-ca3": [
+  "[light 1280] contraste : 3.77 « Noter la CA3 » b p",
+  "[light 390] contraste : 3.77 « Noter la CA3 » b p"
+ ],
+ "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob": [],
+ "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare": [
+  "[light 1280] texte coupé ? INPUT:265>20",
+  "[light 390] texte coupé ? THEAD:153>1 | INPUT:265>20",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? INPUT:265>20",
+  "[dark 390] texte coupé ? THEAD:153>1 | INPUT:265>20",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "N17.4-correction-credit-tva-depart-champ-edition-apres": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "N17.4-modification-credit-tva-depart-expert-comptable-apres": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "F17.4-E14.2-noter-une-ca3": [],
+ "F17.4-E14.2-tva-credit-a-verifier": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "N17.4-correction-credit-tva-depart-champ-edition": [],
+ "N17.4-modification-credit-tva-depart-expert-comptable": [],
+ "N21.1-cloture-livre-police-etablissement": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "F21b.3-livre-de-police-phrase-du-cabinet": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "N21b.3-cloture-livre-police-etablissement-confirmation": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ],
+ "N21b.3-cloture-livre-police-etablissement-confirmation-apres": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ]
+}

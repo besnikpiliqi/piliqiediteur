@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/ce-que-fait-piliqi",
+ "ecrans": [
+  {
+   "code": "SP2",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP2-ce-que-fait-piliqi.html",
+     "titre": "PILIQI · Ce que fait PILIQI",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

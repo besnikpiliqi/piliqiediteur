@@ -1,0 +1,220 @@
+{
+ "id": "les-mots",
+ "titre": "Les mots de la comptabilité",
+ "page": "Écritures",
+ "partie": "societe/ecritures",
+ "moment": "main",
+ "fonction": "Comptabilité",
+ "seul": "Vous lisez ces mots ici quand vous en avez besoin.",
+ "avec": "Ces mots servent aussi à comprendre ce que vous dit votre comptable.",
+ "but": "Débit, crédit, brouillard, lettrage : chaque mot en une phrase, avec un exemple.",
+ "avant": [],
+ "groupes": [],
+ "reperes": [
+  {
+   "t": "Les mots, de A à Z",
+   "tete": [
+    "Le mot",
+    "Ce que ça veut dire",
+    "Exemple"
+   ],
+   "lignes": [
+    [
+     "Acompte d’impôt",
+     "Une avance sur l’impôt de l’année, versée avant son calcul final.",
+     "Le 15 décembre, 2 850 € d’avance."
+    ],
+    [
+     "Amortissement",
+     "La part du prix d’un matériel comptée en charge chaque année, parce qu’il dure longtemps.",
+     "Un présentoir se compte sur plusieurs années."
+    ],
+    [
+     "À-nouveaux",
+     "Les écritures qui reportent les soldes au début de l’exercice suivant.",
+     "La banque et les dettes repartent du 31 décembre."
+    ],
+    [
+     "Auxiliaire (compte)",
+     "Le sous-compte d’un client ou d’un fournisseur précis.",
+     "401, fournisseur Énergie Locale."
+    ],
+    [
+     "Balance",
+     "La liste de tous les comptes avec leurs totaux et leurs soldes.",
+     "Le total des débits égale celui des crédits."
+    ],
+    [
+     "Bilan",
+     "La photo de ce que la société possède et doit, à une date.",
+     "Au 31 décembre 2027."
+    ],
+    [
+     "Brouillard",
+     "Une écriture pas encore validée. Elle se modifie et ne compte pas dans les comptes.",
+     "L’écriture de paie avant « Valider »."
+    ],
+    [
+     "Charge",
+     "Une dépense de la société, qui diminue le résultat.",
+     "Loyer, électricité, assurance."
+    ],
+    [
+     "Charge constatée d’avance",
+     "Une dépense payée cette année pour l’année suivante. Elle en sort à la clôture.",
+     "Neuf mois d’assurance de 2028."
+    ],
+    [
+     "Clôture",
+     "La fin définitive d’un exercice : plus rien ne s’y modifie.",
+     "Clôturer l’exercice 2027."
+    ],
+    [
+     "Compte",
+     "Une case numérotée où se rangent les sommes de même nature.",
+     "6132 pour le loyer."
+    ],
+    [
+     "Compte d’attente",
+     "Le compte 4711, pour un mouvement de banque qu’on ne sait pas encore classer.",
+     "Un virement reçu sans nom."
+    ],
+    [
+     "Compte de résultat",
+     "Le tableau des produits et des charges d’un exercice. Sa différence est le bénéfice ou la perte.",
+     "Ventes moins dépenses de 2027."
+    ],
+    [
+     "Crédit",
+     "La colonne de droite d’une écriture. Elle ne veut pas dire « argent gagné ».",
+     "La banque au crédit : l’argent sort."
+    ],
+    [
+     "Crédit de TVA",
+     "La TVA à récupérer qui dépasse la TVA due.",
+     "3 906 € en septembre 2027."
+    ],
+    [
+     "Débit",
+     "La colonne de gauche d’une écriture.",
+     "La banque au débit : l’argent entre."
+    ],
+    [
+     "Écriture",
+     "Une opération notée en colonnes, débit et crédit, au total égal.",
+     "Une charge payée."
+    ],
+    [
+     "Exercice",
+     "La période d’une année comptable, qui peut ne pas suivre l’année civile.",
+     "Du 1er janvier au 31 décembre 2027."
+    ],
+    [
+     "Extourne",
+     "L’écriture qui annule une autre, à l’envers. Rien ne s’efface.",
+     "Corriger une erreur, ou annuler au 1er janvier une facture à cheval."
+    ],
+    [
+     "Facture non parvenue",
+     "Une dépense de l’année dont la facture n’est pas encore arrivée.",
+     "Les honoraires de décembre, facturés en janvier."
+    ],
+    [
+     "FEC",
+     "Le fichier de toutes les écritures, demandé en cas de contrôle fiscal.",
+     "À télécharger après la clôture."
+    ],
+    [
+     "Grand livre",
+     "Le détail de chaque compte, écriture par écriture.",
+     "Toutes les lignes du compte 401."
+    ],
+    [
+     "HT",
+     "Hors taxes : le prix sans la TVA.",
+     "205 € HT."
+    ],
+    [
+     "Immobilisation",
+     "Un bien gardé plusieurs années : machine, meuble, ordinateur.",
+     "Un présentoir à 1 200 € HT."
+    ],
+    [
+     "Journal",
+     "La liste des écritures d’une même famille, dans l’ordre.",
+     "Ventes, achats, banque."
+    ],
+    [
+     "Lettrage",
+     "Relier un paiement à sa facture par la même lettre.",
+     "Facture et virement de 246 €."
+    ],
+    [
+     "Liasse fiscale",
+     "Les tableaux de résultats envoyés aux impôts après la clôture.",
+     "Déclaration 2065 et annexes."
+    ],
+    [
+     "Pièce",
+     "Le document qui prouve une écriture.",
+     "La facture, le ticket, le relevé."
+    ],
+    [
+     "Produit",
+     "Une recette de la société, qui augmente le résultat.",
+     "Une vente."
+    ],
+    [
+     "Prorata",
+     "La part de TVA récupérable quand des ventes sont avec et sans TVA.",
+     "92 % en 2027."
+    ],
+    [
+     "Rapprochement bancaire",
+     "Vérifier que la banque et la comptabilité disent la même chose.",
+     "Le solde du relevé du 30 novembre."
+    ],
+    [
+     "Régularisation",
+     "Une écriture de correction ou de rattrapage sur une période.",
+     "La TVA d’un montant arrivé en retard."
+    ],
+    [
+     "TTC",
+     "Toutes taxes comprises : le prix avec la TVA.",
+     "246 € TTC."
+    ],
+    [
+     "TVA collectée",
+     "La TVA que vos clients vous paient et que vous devez aux impôts.",
+     "41 € sur 246 € TTC."
+    ],
+    [
+     "TVA déductible",
+     "La TVA payée sur vos achats, que vous récupérez.",
+     "La TVA d’une facture d’électricité."
+    ],
+    [
+     "Validation",
+     "Le geste qui fige une écriture ou une charge : elle ne change plus.",
+     "« Valider » une écriture saisie."
+    ]
+   ]
+  }
+ ],
+ "suite": [],
+ "regles": [
+  "CPT25",
+  "CPT27",
+  "CPT32",
+  "CCB40",
+  "CCB43",
+  "CCB47",
+  "MIS44",
+  "PRR16",
+  "CPT14",
+  "CPT67",
+  "CCB30"
+ ],
+ "ecrans": []
+}

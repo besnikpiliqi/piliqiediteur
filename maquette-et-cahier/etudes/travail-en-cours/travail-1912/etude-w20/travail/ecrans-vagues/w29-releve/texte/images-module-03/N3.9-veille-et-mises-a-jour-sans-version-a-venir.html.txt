@@ -1,0 +1,75 @@
+Veille et mises à jour
+Annotation de maquette · ne se code pas
+Nouveau · N3.9 · Sans version programmée : la carte « À venir » dit « Aucune version à venir. »
+D6 · une version réunit des changements datés ; elle entre à la publication, après validation par l'éditeur ; chaque changement s'applique à sa date.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Règles fiscales 2027.4 Veille et mises à jour
+Veille et mises à jour
+Veille et mises à jour
+i
+Chaque changement s'applique de lui-même à sa date. Un document déjà émis ne se recalcule jamais.
+Les règles fiscales de PILIQI et ce qui change.
+Règles fiscales 2027.4 · en vigueur depuis le 01/12/2027
+Tout
+TVA
+TGCA
+Seuils
+Mentions
+À venir
+Aucune version à venir.
+Ce qui vaut pour votre société
+Taux
+Valeur
+Pour
+Taux normal
+20 %
+Ventes de biens et de services
+Taux intermédiaire
+10 %
+Restauration, hébergement
+Taux réduit
+5,5 %
+Alimentation
+Taux particulier
+2,1 %
+Médicaments remboursables
+Franchise en base : 93 500,00 € et 85 000,00 € (services : 41 250,00 € et 37 500,00 €)
+Mention de franchise : TVA non applicable, article L. 233-3 du CIBS (ancien art. 293 B du CGI)
+Journal des versions
+2027.4
+Taux et seuils de la métropole
+Publiée le 20/11/2027 · en vigueur le 01/12/2027
+Arrêté du 15/11/2027
+En vigueur
+2027.1
+Fin du régime simplifié d'imposition
+Publiée le 20/12/2026 · en vigueur le 01/01/2027
+Loi n° 2025-127 du 14/02/2025, art. 38
+2026.2
+Loi publiée après sa date d'effet : rétroactive
+Publiée le 19/02/2026 · en vigueur le 01/01/2026
+Loi n° 2026-103 du 19/02/2026 (mesure à relire)
+Rétroactive
+2025.3
+Seuil unique de franchise de 25 000 €
+Publiée le 14/02/2025 · prévue le 01/03/2025
+Loi n° 2025-127, art. 31 ; supprimé par la loi n° 2025-1044 du 03/11/2025
+Annulée

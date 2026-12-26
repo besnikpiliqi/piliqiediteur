@@ -1,0 +1,123 @@
+Abonnement : formule propre
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Abonnement » de l'espace de SAS Logistique Rivage, vue par C. Delmas, propriétaire, en janvier 2028 : la formule propre, en vigueur depuis le 01/01/2028, avec ses prix, sa formule de base (Étendue), ses 800 factures comprises par mois, le prix de la facture au-delà, ses options et sa date.
+Ajout · bloc « Votre formule propre » : formule de base, date d'entrée en vigueur, prix mensuel HT, factures comprises par mois, prix de la facture au-delà, prix des options, établissements et comptes compris ; la page « Abonnement » de sa société la montre avec ses prix (administration-de-l-editeur.md, « Une formule propre à une société », fin du point : décision S290).
+Ajout · une formule propre part de la formule de la société, dont elle garde les fonctions, et fixe, datés, son prix mensuel HT, ses factures comprises par mois, le prix de la facture au-delà et ceux des options ; elle prend effet à la date que dit le devis accepté (01/01/2028), sans l'annonce de trois mois d'un changement de prix (administration-de-l-editeur.md, « Une formule propre à une société » ; abonnements.md, « Formule »).
+Ajout · « Ce mois-ci » : le prix de la formule propre à la place de celui de la formule publique, chaque établissement en plus à 20,00 € HT par mois, chaque compte en plus à 5,00 € HT par mois ; 5 établissements en plus et 6 comptes en plus, d'où 320,00 € HT, 64,00 € de TVA et 384,00 € TTC (abonnements-formules.md, « Options, au même prix dans chaque formule » ; « Établissements du forfait » ; « Comptes du forfait »).
+Ajout · ligne « Factures au-delà des 800 comprises » : 0,25 € HT chacune, comptée à la fin du mois, aucune ce mois-ci (abonnements-formules.md, « Options, au même prix dans chaque formule » : facture au-delà comptée à la fin du mois ; administration-de-l-editeur.md, « Une formule propre à une société » : le prix de la facture au-delà est fixé par la formule propre).
+Ajout · « Vos factures ce mois-ci : 131 sur 800 au 05/01/2028 » et sa barre : le nombre se lit sur les 800 factures comprises de la formule propre (abonnements-formules.md, « Factures comptées » ; « À 80 % du nombre de factures du mois »).
+Ajout · « Le nombre de factures de votre formule propre ne change que par un nouveau devis. » ; une hausse de ses prix sans nouveau devis accepté et son retrait par l'éditeur suivent « Changement de prix » : annoncés trois mois avant leur date ; retirée, la société suit l'Étendue, aux prix du jour, avec ses options et au plus 490 factures en plus (administration-de-l-editeur.md, « Une formule propre à une société » ; abonnements.md, « Changement de prix »).
+Ajout · bouton « Changer votre formule et vos options », pour le propriétaire seul, qui ouvre N24.10-changer-votre-formule-formule-propre (abonnements-formules.md, « Changer la formule, les options, le nombre de factures ou le paiement »).
+Ajout · menu de l'espace de la société sans l'entrée « Cabinet comptable » : la formule de base est l'Étendue, et cette entrée n'est que dans la Complète (abonnements-formules.md, « Menus »).
+Ajout · aucun nom d'opérateur, aucune justification ni pièce de l'éditeur sur cette page ; la formule propre porte l'identifiant de cette société et ne se lit que dans son espace (administration-de-l-editeur.md, « Une formule propre à une société » ; abonnements-formules.md, « Devis au-delà de 490 factures en plus par mois »).
+Ajout · pas de bouton « Passer à l'année : 15 % de moins » : aucune règle ne dit si le paiement à l'année vaut pour une formule propre ; le bouton n'est pas dessiné, le point reste à décider par l'éditeur (abonnements-formules.md, « Forfait » ; « Paiement chaque mois ou à l'année »).
+Données fixes · SAS Logistique Rivage, SIREN 812 604 337, Étendue en formule de base, 800 factures comprises par mois, 190,00 € HT par mois, 0,25 € HT la facture au-delà, établissement en plus 20,00 € HT, compte en plus 5,00 € HT, en vigueur au 01/01/2028, devis n° 2027-0412 accepté le 29/11/2027, 6 établissements dont 1 compris, 9 comptes dont 3 compris, prochaine facture 01/02/2028 : ceux des pages N25.21 de l'éditeur.
+Données inventées · C. Delmas (propriétaire), les cinq établissements en plus et leurs codes, la date du 05/01/2028, 131 factures, IBAN ••••5821, mandat PLQ-LR-000288 signé le 14/03/2027, début du contrat au 14/03/2027, facture R4M8TC2VQ6ZJ3HNB-000019 de décembre 2027 (396,00 € TTC) et son détail.
+Texte d'exemple · la règle ne fixe pas : « Votre formule propre », « Écrite pour votre société seule à la suite de votre devis ; aucune autre société ne la voit. », les intitulés du bloc, la phrase sur le trimestre d'annonce telle qu'écrite ici, la ligne « Factures au-delà des 800 comprises » et le détail de la facture de décembre 2027.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CD C. Delmas Propriétaire · SAS Logistique Rivage
+LR LOGISTIQUE RIVAGE SIREN 812 604 337
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Intégrations
+Abonnement
+SAS Logistique Rivage
+Abonnement
+Factures de PILIQI
+Votre abonnement
+Formule propre à votre société, partie de l'Étendue · chaque mois · elle garde les fonctions de l'Étendue.
+Actif
+320,00 € HT par mois : votre formule propre, 190,00 € HT, avec 1 établissement, 3 comptes et 800 factures compris ; vos options : 5 établissements et 6 comptes en plus.
+Un établissement en plus se compte au jour près, les jours où il est ouvert.
+Vos factures ce mois-ci : 131 sur 800 au 05/01/2028
+Changer votre formule et vos options
+Votre formule propre
+Écrite pour votre société seule à la suite de votre devis ; aucune autre société ne la voit.
+Formule de base Étendue · chaque mois
+En vigueur depuis 01/01/2028
+Prix mensuel 190,00 € HT
+Factures comprises par mois 800
+Chaque facture au-delà de 800 0,25 € HT, comptée à la fin du mois
+Établissements et comptes compris 1 établissement, 3 comptes
+Option « établissement en plus » 20,00 € HT par mois
+Option « compte en plus » 5,00 € HT par mois
+Votre devis n° 2027-0412, accepté le 29/11/2027
+Le nombre de factures de votre formule propre ne change que par un nouveau devis. Un prix plus haut sans nouveau devis accepté, ou le retrait de votre formule propre par l'éditeur, vous est annoncé trois mois avant sa date ; retirée, votre société suit l'Étendue, aux prix du jour, avec vos options et au plus 490 factures en plus par mois.
+Ce mois-ci
+Janvier 2028 · Montant prévu au 05/01/2028 : la facture du 01/02/2028 le fixe.
+Ligne
+Jours ou nombre
+HT prévu
+Taux
+Formule propre Étendue · avec Logistique Rivage · Lyon · Vaise LYV · Métropole (siège)
+31 jours sur 31
+190,00 €
+20 %
+Établissement en plus · Logistique Rivage · Marseille · Joliette MAR · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus · Logistique Rivage · Bordeaux · Bacalan BDX · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus · Logistique Rivage · Lille · Euralille LIL · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus · Logistique Rivage · Nantes · Île de Nantes NAN · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Établissement en plus · Logistique Rivage · Strasbourg · Port du Rhin STR · Métropole
+31 jours sur 31
+20,00 €
+20 %
+Comptes en plus 9 comptes, dont 3 compris
+6 × 5,00 €
+30,00 €
+20 %
+Factures au-delà des 800 comprises 0,25 € HT chacune, comptées à la fin du mois
+0 × 0,25 €
+—
+20 %
+Total HT prévu
+320,00 €
+TVA
+64,00 €
+Total TTC prévu
+384,00 €
+TVA : 64,00 € à 20 % sur 320,00 €.
+Moyen de paiement
+L'éditeur encaisse lui-même ses factures chez Prestataire d'encaissement (fictif) ; PILIQI n'en garde que des références.
+Prélèvement SEPA IBAN ••••5821
+Référence unique du mandat (RUM) PLQ-LR-000288
+Signé le 14/03/2027 sur la page de Prestataire d'encaissement (fictif)
+Changer
+Prochaine facture
+Elle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.
+Dernière facture R4M8TC2VQ6ZJ3HNB-000019 · 396,00 € TTC · prélèvement prévu le 15/01/2028 · facture de décembre 2027 : 330,00 € HT, dont 190 factures au-delà, 57,00 € HT
+Prochaine facture 01/02/2028
+Montant prévu 384,00 € TTC
+Prélèvement prévu 15/02/2028
+Voir les factures de PILIQI
+Votre contrat
+Payé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.
+Début 14/03/2027, à la validation de la société
+Conditions acceptées Version du 15/12/2026 · PDF
+Durée Sans terme fixé
+Résilier l'abonnement

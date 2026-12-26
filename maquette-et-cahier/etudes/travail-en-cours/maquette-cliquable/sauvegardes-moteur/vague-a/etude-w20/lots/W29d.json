@@ -1,0 +1,2651 @@
+{
+ "lot": "W29d",
+ "objet": "Équipe de l'établissement : la carte du propriétaire garde « Tous les droits », sans case, bulle, mot de passe ni « Vous ne vendez pas ici » ; « Caisse » en tête de « Ventes » ; les index des modules 1 et 1b suivent.",
+ "vague": "A",
+ "apres_le_lot": "W26 (commit de la maquette 9e5a6807) ; règles de W29 au commit 84734c3d. Chaque page se dessine une seule fois, avec tous les changements qui la touchent (travail/ecrans-vagues/vague-a.md).",
+ "copies_avant": "travail/W29-proprietaire-vend/avant/W29d/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante (elle a alors sa propre entrée, « variante à corriger ») ; sinon elle est figée et ne se touche pas (champ « figees » et « exclus »). Une copie « depart-… » ne se touche jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Aucune mention « Je vends moi-même ici » ne reste sur la page, ni dans son texte, ni dans sa bande, ni dans un attribut (bulle, aria-label, title).",
+  "La bande reçoit une nouvelle ligne « Changé » qui cite une des règles de la raison de l'entrée ; ligne proposée dans ligne_changee_proposee (elle ne cite jamais la case par son nom).",
+  "menu_cible est le menu attendu après le dessin, entrée par entrée (« #… » : titre de groupe) ; le pied « Règles fiscales … » n'y est pas compté.",
+  "Les textes de doit_disparaitre et doit_apparaitre se lisent dans le texte visible de la page (bande, scripts et styles ôtés) ; html_doit_contenir dans le HTML entier (bulle).",
+  "Chaque page changée se recapture : quatre images webp (clair et sombre, 1280 et 390), plus récentes que la page ; une page index n'a ni bande ni image.",
+  "Ne jamais écrire « magasin » ; aucune citation de règle ni de question hors de la bande."
+ ],
+ "nombres": {
+  "pages_vivantes": 22,
+  "variantes_a_corriger": 3,
+  "entrees": 25,
+  "variantes_figees": 1
+ },
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "W29d-C1",
+   "page": "B-autorisations-observateur",
+   "chemin": "images-module-1/B-autorisations-observateur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": true,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C2",
+   "page": "B-autorisations-vendeur-occasion",
+   "chemin": "images-module-1/B-autorisations-vendeur-occasion.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": true,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C3",
+   "page": "B-autorisations-vendeur",
+   "chemin": "images-module-1/B-autorisations-vendeur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": true,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C4",
+   "page": "B-equipe",
+   "chemin": "images-module-1/B-equipe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant.",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": true,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C5",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "chemin": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant-apres.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C6",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "chemin": "images-module-1/N1-creer-compte-dans-etablissement-role-identifiant.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C7",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "chemin": "images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir-apres.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C8",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "chemin": "images-module-1/N1-nommer-responsable-vendeur-ou-observateur-confir.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C9",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "chemin": "images-module-1/N1-reactiver-compte-suspendu-confirmation-apres.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C10",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "chemin": "images-module-1/N1-reactiver-compte-suspendu-confirmation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C11",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "chemin": "images-module-1/N1-retirer-compte-societe-confirmation-apres.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C12",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "chemin": "images-module-1/N1-retirer-compte-societe-confirmation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C13",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "chemin": "images-module-1/N1-suspendre-compte-etablissement-confirmation-apres.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C14",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "chemin": "images-module-1/N1-suspendre-compte-etablissement-confirmation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C15",
+   "page": "index",
+   "chemin": "images-module-1/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "aucun (index du module)",
+   "ce_qui_change": [
+    "Ôter du sommaire et de la galerie les fiches A-creation-etape-3 (« Créer un établissement · étape 3, Votre vente »), B-cocher-je-vends (« Cocher « Je vends moi-même ici » »), C1-refus-caisse-ouverte et C2-refus-mot-de-passe, avec leurs liens (#ancre et page) et leurs quatre images.",
+    "« Créer un établissement · étape 4, Récapitulatif » devient « Créer un établissement · étape 3, Récapitulatif » (sommaire et fiche) ; le titre de groupe « Temps 2 · création, étapes 3 et 4, et territoires » devient « Temps 2 · création, étape 3, et territoires ».",
+    "Légende de B-equipe : « Lyon · Les Halles, vue par le propriétaire : sa carte, puis M. Joseph, D. Roux et A. Vidal ; menu « ⋯ » de D. Roux ouvert. »",
+    "Légende de A-modification : ôter « , et « Votre vente » en lecture, avec le lien vers l'équipe » ; légende du refus d'autorisation : « … sans « Établissement principal ». »",
+    "Si le groupe « Temps 2 · refus » ne garde plus de fiche après C1 et C2, il garde les autres refus (« décocher une activité utilisée », « Objets d'occasion » sans « Revente d'articles », …) : seules les deux fiches s'ôtent."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 ; questions.md Q10, Q18 et Q26",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Cocher « Je vends moi-même ici »"
+    },
+    {
+     "texte": "Refus · décocher « Je vends moi-même ici », caisse ouverte"
+    },
+    {
+     "texte": "Refus · mauvais mot de passe"
+    },
+    {
+     "texte": "étape 3, Votre vente"
+    },
+    {
+     "texte": "étape 4, Récapitulatif"
+    },
+    {
+     "texte": "étapes 3 et 4"
+    },
+    {
+     "texte": "sa carte et « Je vends moi-même ici » (décochée), puis"
+    },
+    {
+     "texte": "et « Votre vente » en lecture, avec le lien vers l'équipe"
+    },
+    {
+     "texte": "ni « Votre vente »"
+    },
+    {
+     "texte": "Le propriétaire coche pour lui-même « Je vends moi-même ici » dans le nouvel établissement"
+    },
+    {
+     "texte": "La fenêtre ouverte depuis la carte du propriétaire : ce que la case ouvre"
+    },
+    {
+     "texte": "Le propriétaire vend à Lyon et sa caisse personnelle est ouverte depuis 08:30 : la case ne se décoche pas."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "étape 3, Récapitulatif"
+    },
+    {
+     "texte": "sa carte, puis M. Joseph"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "alt",
+     "valeur": "Cocher « Je vends moi-même ici », mode clair, 1280 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Cocher « Je vends moi-même ici », mode sombre, 1280 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Cocher « Je vends moi-même ici », mode clair, 390 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Cocher « Je vends moi-même ici », mode sombre, 390 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Refus · décocher « Je vends moi-même ici », caisse ouverte, mode clair, 1280 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Refus · décocher « Je vends moi-même ici », caisse ouverte, mode sombre, 1280 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Refus · décocher « Je vends moi-même ici », caisse ouverte, mode clair, 390 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    },
+    {
+     "attribut": "alt",
+     "valeur": "Refus · décocher « Je vends moi-même ici », caisse ouverte, mode sombre, 390 px",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29d-C16",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "chemin": "images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C17",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "chemin": "images-module-1b/N1.3-equipe-redonner-l-acces.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Carte du propriétaire (C. Ferrand ou S. Haddad, « vous ») : ôter l'interrupteur « Je vends moi-même ici », sa bulle « i » et son texte, la phrase du mot de passe et l'état « Vous ne vendez pas ici » ; la carte garde l'avatar, le nom, « vous », « Propriétaire », « Tous les droits » et l'identifiant."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Je vends moi-même ici"
+    },
+    {
+     "texte": "Cochée, elle vous donne ici les autorisations de vente"
+    },
+    {
+     "texte": "Votre mot de passe est redemandé pour la cocher."
+    },
+    {
+     "texte": "Elle se décoche quand votre caisse personnelle est fermée."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · la carte du propriétaire garde « Tous les droits », sans interrupteur, bulle, mot de passe ni état de vente : il vend d'office, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C18",
+   "page": "index",
+   "chemin": "images-module-1b/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "aucun (index du module)",
+   "ce_qui_change": [
+    "Ôter le lien « A-creation-etape-3 » (vers ../images-remises-p1-p2/A-creation-etape-3.html, écran retiré) de la liste des pages corrigées."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 ; questions.md Q10",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "A-creation-etape-1 A-creation-etape-3 A-creation-etape-4"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "A-creation-etape-1 A-creation-etape-4"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29d-C19",
+   "page": "images-remises-p1-p2-B-autorisations-observateur",
+   "chemin": "images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C20",
+   "page": "B-autorisations-observateur",
+   "chemin": "images-remises-p1-p2/B-autorisations-observateur.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html",
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18)."
+   ],
+   "bande_a_creer": true,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C21",
+   "page": "images-remises-p1-p2-B-autorisations-vendeur-occasion",
+   "chemin": "images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18",
+   "figees": [
+    "images-remises-p1-p2/B-autorisations-vendeur-occasion.html"
+   ],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Occasions",
+    "Livre de police",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C22",
+   "page": "images-remises-p1-p2-B-autorisations-vendeur",
+   "chemin": "images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C23",
+   "page": "B-autorisations-vendeur",
+   "chemin": "images-remises-p1-p2/B-autorisations-vendeur.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-remises-p1-p2-B-autorisations-vendeur.html",
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18",
+   "figees": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18)."
+   ],
+   "bande_a_creer": true,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C24",
+   "page": "images-remises-p1-p2-B-equipe",
+   "chemin": "images-module-1d/images-remises-p1-p2-B-equipe.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Ôter le bloc « Votre vente » au-dessus de la liste de l'équipe (case « Je vends moi-même ici », son texte et la phrase du mot de passe) ; le reste de la page ne bouge pas (questions.md Q25)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Elle vous donne ici les autorisations de vente (tickets, factures, encaissements, bons d'avoir, vente sans stock) et une caisse personnelle."
+    },
+    {
+     "texte": "Votre mot de passe vous est redemandé pour la cocher."
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · le bloc de la vente au-dessus de l'équipe s'ôte : le propriétaire vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  },
+  {
+   "id": "W29d-C25",
+   "page": "B-equipe",
+   "chemin": "images-remises-p1-p2/B-equipe.html",
+   "sorte": "variante à corriger",
+   "variante_de": "images-module-1d/images-remises-p1-p2-B-equipe.html",
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Menu : ajouter l'entrée « Caisse » en tête du groupe « Ventes », juste avant « Clients » ; les autres entrées ne bougent pas (menu cible exact dans menu_cible ; modèle : images-module-1d/REF-8-menu-responsable-panneau-de-montreuil.html pour la place et l'icône de l'entrée « Caisse »).",
+    "Ôter le bloc « Votre vente » au-dessus de la liste de l'équipe (case « Je vends moi-même ici », son texte et la phrase du mot de passe) ; le reste de la page ne bouge pas (questions.md Q25).",
+    "La page n'a pas de bande : en créer une (<aside class=\"annotation\">) avec la ligne « Changé » proposée."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (le propriétaire a d'office, dans chaque établissement de sa société, hors d'un établissement d'un cabinet, sans case ni geste, les autorisations de vente et une caisse personnelle) ; caisse-et-clotures.md l. 18 ; comptes-et-equipe.md l. 32 et l. 33 (tous les droits, vente comprise, sans case ni geste)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Elle vous donne ici les autorisations de vente (tickets, factures, encaissements, bons d'avoir, vente sans stock) et une caisse personnelle."
+    },
+    {
+     "texte": "Votre mot de passe vous est redemandé pour la cocher."
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · « Caisse » en tête du groupe « Ventes » du menu : le propriétaire vend d'office dans chaque établissement de sa société (comptes-et-equipe.md l. 33 ; caisse-et-clotures.md l. 18).",
+    "Changé · le bloc de la vente au-dessus de l'équipe s'ôte : le propriétaire vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 32 et l. 33)."
+   ],
+   "bande_a_creer": true,
+   "menu_avant": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ],
+   "menu_cible": [
+    "Tableau de bord",
+    "La société",
+    "#Ventes",
+    "Caisse",
+    "Clients",
+    "Devis",
+    "Factures",
+    "Avoirs",
+    "Paiements",
+    "Les caisses",
+    "Clôtures de caisse",
+    "E-reporting",
+    "Caisse sécurisée",
+    "Télécharger les documents",
+    "#Catalogue",
+    "Produits",
+    "Services",
+    "#Achats",
+    "Fournisseurs",
+    "Factures d'achat",
+    "Avoirs fournisseur",
+    "Inventaire d'ouverture",
+    "#Paramètres",
+    "Coordonnées",
+    "Équipe de l'établissement",
+    "Postes reconnus",
+    "Factures et devis",
+    "Prix de vente",
+    "Relances"
+   ]
+  }
+ ],
+ "pages_a_retirer": [
+  {
+   "chemin": "images-module-1/B-cocher-je-vends.html",
+   "images": [
+    "images-module-1/B-cocher-je-vends-clair-1280.webp",
+    "images-module-1/B-cocher-je-vends-clair-390.webp",
+    "images-module-1/B-cocher-je-vends-sombre-1280.webp",
+    "images-module-1/B-cocher-je-vends-sombre-390.webp"
+   ],
+   "raison": "fenêtre « Cocher « Je vends moi-même ici » », geste qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-module-1d/images-remises-p1-p2-B-cocher-je-vends.html",
+   "images": [
+    "images-module-1d/images-remises-p1-p2-B-cocher-je-vends-clair-1280.webp",
+    "images-module-1d/images-remises-p1-p2-B-cocher-je-vends-clair-390.webp",
+    "images-module-1d/images-remises-p1-p2-B-cocher-je-vends-sombre-1280.webp",
+    "images-module-1d/images-remises-p1-p2-B-cocher-je-vends-sombre-390.webp"
+   ],
+   "raison": "fenêtre « Cocher « Je vends moi-même ici » », geste qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-remises-p1-p2/B-cocher-je-vends.html",
+   "images": [
+    "images-remises-p1-p2/B-cocher-je-vends-clair-1280.webp",
+    "images-remises-p1-p2/B-cocher-je-vends-clair-390.webp",
+    "images-remises-p1-p2/B-cocher-je-vends-sombre-1280.webp",
+    "images-remises-p1-p2/B-cocher-je-vends-sombre-390.webp"
+   ],
+   "raison": "fenêtre « Cocher « Je vends moi-même ici » », geste qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-module-1/C1-refus-caisse-ouverte.html",
+   "images": [
+    "images-module-1/C1-refus-caisse-ouverte-clair-1280.webp",
+    "images-module-1/C1-refus-caisse-ouverte-clair-390.webp",
+    "images-module-1/C1-refus-caisse-ouverte-sombre-1280.webp",
+    "images-module-1/C1-refus-caisse-ouverte-sombre-390.webp"
+   ],
+   "raison": "refus du décochage de la case, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte.html",
+   "images": [
+    "images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte-clair-1280.webp",
+    "images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte-clair-390.webp",
+    "images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte-sombre-1280.webp",
+    "images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte-sombre-390.webp"
+   ],
+   "raison": "refus du décochage de la case, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-remises-p1-p2/C1-refus-caisse-ouverte.html",
+   "images": [
+    "images-remises-p1-p2/C1-refus-caisse-ouverte-clair-1280.webp",
+    "images-remises-p1-p2/C1-refus-caisse-ouverte-clair-390.webp",
+    "images-remises-p1-p2/C1-refus-caisse-ouverte-sombre-1280.webp",
+    "images-remises-p1-p2/C1-refus-caisse-ouverte-sombre-390.webp"
+   ],
+   "raison": "refus du décochage de la case, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-module-1/C2-refus-mot-de-passe.html",
+   "images": [
+    "images-module-1/C2-refus-mot-de-passe-clair-1280.webp",
+    "images-module-1/C2-refus-mot-de-passe-clair-390.webp",
+    "images-module-1/C2-refus-mot-de-passe-sombre-1280.webp",
+    "images-module-1/C2-refus-mot-de-passe-sombre-390.webp"
+   ],
+   "raison": "refus du mot de passe redonné pour la case, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe.html",
+   "images": [
+    "images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe-clair-1280.webp",
+    "images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe-clair-390.webp",
+    "images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe-sombre-1280.webp",
+    "images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe-sombre-390.webp"
+   ],
+   "raison": "refus du mot de passe redonné pour la case, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-remises-p1-p2/C2-refus-mot-de-passe.html",
+   "images": [
+    "images-remises-p1-p2/C2-refus-mot-de-passe-clair-1280.webp",
+    "images-remises-p1-p2/C2-refus-mot-de-passe-clair-390.webp",
+    "images-remises-p1-p2/C2-refus-mot-de-passe-sombre-1280.webp",
+    "images-remises-p1-p2/C2-refus-mot-de-passe-sombre-390.webp"
+   ],
+   "raison": "refus du mot de passe redonné pour la case, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  }
+ ],
+ "boutons_otes": [
+  {
+   "partie": "1",
+   "page": "B-equipe",
+   "libelle": "(interrupteur « Je vends moi-même ici »)",
+   "index_avant": 32,
+   "raison": "l'interrupteur de la carte du propriétaire, qui menait à B-cocher-je-vends, s'ôte (questions.md Q10)"
+  }
+ ],
+ "liens": "lots/W29-liens.json (cibles des liens qui menaient aux pages retirées)",
+ "exclus": [
+  {
+   "chemin": "images-remises-p1-p2/B-autorisations-vendeur-occasion.html",
+   "raison": "variante figée de images-module-1d/images-remises-p1-p2-B-autorisations-vendeur-occasion.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1d/depart-images-remises-p1-p2-B-autorisations-vendeur-occasion.html",
+   "raison": "copie « depart-… » : jamais touchée"
+  }
+ ]
+}

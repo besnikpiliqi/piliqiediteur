@@ -1,0 +1,39 @@
+Bonjour · expert-comptable déclaré · rien à faire
+Annotation de maquette · ne se code pas
+Nouvel écran · Page d'accueil « Bonjour » de l'expert-comptable déclaré dans l'espace de la société : rien à faire.
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Ajout · « Rien à faire pour le moment. » quand aucune ligne n'attend l'expert-comptable.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Bonjour Jean
+Expert-comptable déclaré de Troc Multimédia · Cabinet Voisin
+À faire
+Rien à faire pour le moment.
+Aucune pièce à traiter, aucune réponse attendue, aucune charge à valider.
+Factures à encaisser
+Établissement
+Factures à encaisser
+Restant dû
+En retard
+Nantes · Talensac
+6
+4 826,20 €
+3 215,30 € · 3 factures
+Seulement le nombre, le restant dû et le retard : ni nom de client, ni numéro de document.
+Part des pièces traitées
+Pièces traitées en novembre : 12 sur 12

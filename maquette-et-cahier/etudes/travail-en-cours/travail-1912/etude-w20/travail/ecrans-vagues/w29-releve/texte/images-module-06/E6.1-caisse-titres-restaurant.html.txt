@@ -1,0 +1,84 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E6.1 · Les modes « Titres-restaurant » et « Chèques-vacances » rejoignent la liste des modes ; un titre-restaurant un dimanche (ici le dimanche 05/12/2027) avertit sans bloquer, et l'aide du mode dit, datée, quels produits ils paient.
+R61 · titres-restaurant (D5) : avertissement, jamais un refus, au-delà du plafond journalier et le dimanche ou un jour férié ; l'aide du mode dit, datée, quels produits ils paient.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Smartphone Redmi Note 13] Référence : SMS-RN13
+Quantite * [CHAMP 5]
+PU HT [CHAMP 190.83]
+PU TTC * [CHAMP 229.00]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 954,17 € · TVA 190,83 € · Total TTC 1 145,00 €
+Règlement
+Total à payer 1 145,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Titres-restaurant
+Chèques-vacances
+Montant [CHAMP 25,00] €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Titres-restaurant
+Chèques-vacances
+Montant [CHAMP 1 120,00] €
+Titres-restaurant. Les titres-restaurant ne s'utilisent pas le dimanche ni un jour férié, sauf si l'employeur l'a permis à ses salariés qui travaillent ce jour-là. Les titres-restaurant ne paient que des repas, des préparations alimentaires directement consommables, des fruits et des légumes, directement consommables ou non. Vous en répondez.
+Ajouter un mode de paiement
+Encaisser

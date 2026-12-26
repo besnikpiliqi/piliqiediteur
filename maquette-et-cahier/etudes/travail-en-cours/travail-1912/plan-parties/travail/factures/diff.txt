@@ -1,0 +1,272 @@
+== C8.2 json=10 extrait=9 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | C8.2-facture-moins-de-1000-euros.html
+== C9.1 json=14 extrait=10 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | C9.1-annuler-et-refaire-fenetre.html
+== E12.6 json=43 extrait=18 seulement extrait=2 seulement json=25
+  +X Télécharger le PDF | contenu | E12.6-facture-reprise-deja-utilisee.html
+  +X Fermer | fenêtre | E12.6-facture-reprise-deja-utilisee.html
+  -J (sans libellé) | contenu | affiche ->  | E12.6-caisse-detaxe.html
+  -J Ajouter un mode de paiement | contenu | affiche ->  | E12.6-caisse-detaxe.html
+  -J Client comptoir | contenu | affiche ->  | E12.6-caisse-detaxe.html
+  -J Proposer la détaxe | contenu | affiche -> E12.6 · L’occasion dans les autres écrans | E12.6-caisse-detaxe.html
+  -J Retour d’un ticket | contenu | affiche -> N6.2 · Retrouver un ticket | E12.6-caisse-detaxe.html
+  -J Abandonner la vente | contenu | mène à -> N12.6 · Caisse · vente abandonnée · PILIQI | E12.6-caisse-detaxe.html
+  -J Nouveau client | contenu | mène à -> E4.2 · Créer Client · un particulier : adresses, notes | E12.6-caisse-detaxe.html
+  -J EncaisserRestant dû : 156,40 €. Un encaissement fait après l’émission donne un reçu de paiement en PDF, qui n’est pas un | contenu | affiche ->  | E12.6-facture-reprise-deja-utilisee.html
+  -J Ajouter le lot | contenu | affiche -> E12.6 · L’occasion dans les autres écrans | E12.6-facture-achat-lot-refus.html
+  -J Ajouter le lot | contenu | affiche ->  | E12.6-facture-achat-lot.html
+  -J En savoir plus : le lot d’occasion | contenu | affiche ->  | E12.6-facture-achat-lot-refus.html
+  -J Factures d’achat | contenu | affiche -> E12.6 · L’occasion dans les autres écrans | E12.6-facture-achat-lot-refus.html
+  -J ACH-MTR-2027-000095 | contenu | mène à -> E5.6 · Facture d’achat ACH-MTR-2027-000088 | E12.6-fiche-objet-renove.html
+  -J Fixer le prix de vente | contenu | mène à -> E5.3 · Modifier Carte microSD 128 Go | E12.6-fiche-objet-renove.html
+  -J Produits | contenu | mène à -> F12.9 · Produits | E12.6-fiche-objet-renove.html
+  -J Voir la ligne du livre MTR-086 | contenu | mène à -> C12.1 · Livre de police | E12.6-fiche-objet-renove.html
+  -J En attente7 | contenu | affiche ->  | E12.6-a-faire-depots.html
+  -J En savoir plus : aujourd’hui | contenu | affiche ->  | E12.6-a-faire-depots.html
+  -J En savoir plus : le chiffre d’affaires | contenu | affiche ->  | E12.6-a-faire-depots.html
+  -J Pour information3 | contenu | affiche ->  | E12.6-a-faire-depots.html
+  -J Tout11 | contenu | affiche ->  | E12.6-a-faire-depots.html
+  -J Urgent1 | contenu | affiche ->  | E12.6-a-faire-depots.html
+  -J Voir les chiffres | contenu | affiche ->  | E12.6-a-faire-depots.html
+  -J Déconnexion | contenu | mène à -> C1 · Connexion | E12.6-a-faire-depots.html
+  -J Voir | contenu | mène à -> E12.4 · Stock et occasions | E12.6-a-faire-depots.html
+== E21.4 json=8 extrait=7 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | E21.4-creer-facture-soins-sans-fiche-nominative.html
+== E23.1 json=22 extrait=17 seulement extrait=1 seulement json=1
+  +X Rembourser | contenu | images-module-23-E23.1-fiche-facture-trop-percu.html
+  -J (sans libellé) | contenu | affiche ->  | images-module-23-E23.1-fiche-facture-trop-percu.html
+== E23.2 json=9 extrait=8 seulement extrait=1 seulement json=2
+  +X Payer <montant> en ligne | fenêtre | E23.2-modele-envoi-payer-en-ligne.html
+  -J (sans libellé) | contenu | affiche ->  | E23.2-modele-envoi-payer-en-ligne.html
+  -J Payer 295,10 € en ligne | fenetre | mène à -> N23.3 · Lien de paiement : à payer | E23.2-modele-envoi-payer-en-ligne.html
+== E23.3 json=10 extrait=12 seulement extrait=4 seulement json=3
+  +X Fermer | fenêtre | E23.3-facture-envoyer-par-e-mail-lien.html
+  +X Aperçu | fenêtre | E23.3-facture-envoyer-par-e-mail-lien.html
+  +X Envoyer | fenêtre | E23.3-facture-envoyer-par-e-mail-lien.html
+  +X Annuler | fenêtre | E23.3-facture-envoyer-par-e-mail-lien.html
+  -J (sans libellé) | contenu | affiche ->  | E23.3-facture-envoyer-par-e-mail-lien.html
+  -J Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.Adresse e-m | contenu | affiche ->  | E23.3-facture-envoyer-par-e-mail-lien.html
+  -J RelancerLe client reçoit par e-mail, avec la facture, un rappel de ce qu’il reste à payer, les pénalités de retard et l’ | contenu | affiche ->  | E23.3-facture-relancer-lien.html
+== E26.5 json=22 extrait=22 seulement extrait=9 seulement json=9
+  +X Ventes87212 factures · 860 tickets | contenu | E26.5-liste-factures-telephone.html
+  +X À encaisser<montant>7 factures ouvertes | contenu | E26.5-liste-factures-telephone.html
+  +X En retard<montant>1 facture échue | contenu | E26.5-liste-factures-telephone.html
+  +X Tout | contenu | E26.5-liste-factures-telephone.html
+  +X Factures | contenu | E26.5-liste-factures-telephone.html
+  +X Tickets | contenu | E26.5-liste-factures-telephone.html
+  +X Voir <n°> | contenu | E26.5-liste-factures-telephone.html
+  +X 2 | contenu | E26.5-liste-factures-telephone.html
+  +X 35 | contenu | E26.5-liste-factures-telephone.html
+  -J (sans libellé) | contenu | affiche ->  | E26.5-liste-factures-telephone.html
+  -J En retard0,00 €Aucune facture échue | contenu | affiche ->  | E26.5-liste-factures-telephone.html
+  -J Factures2 | contenu | affiche ->  | E26.5-liste-factures-telephone.html
+  -J Tickets6 | contenu | affiche ->  | E26.5-liste-factures-telephone.html
+  -J Tout8 | contenu | affiche ->  | E26.5-liste-factures-telephone.html
+  -J Ventes82 factures · 6 tickets | contenu | affiche ->  | E26.5-liste-factures-telephone.html
+  -J À encaisser0,00 €Aucune facture ouverte | contenu | affiche ->  | E26.5-liste-factures-telephone.html
+  -J Modèles répétés | contenu | mène à -> N26.5 · Modèles de factures répétées · H. Perrin · PILIQI | E26.5-liste-factures-telephone.html
+  -J Voir TK-MTR-2027-008192 | contenu | mène à -> E6.3 · Ticket | E26.5-liste-factures-telephone.html
+== E4.10 json=11 extrait=9 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | E4.10-creer-facture-adresse-et-reference.html
+== E4.4 json=14 extrait=12 seulement extrait=1 seulement json=2
+  +X i [À propos de l’adresse] | fenêtre | E4.4-creation-rapide-d-un-client.html
+  -J (sans libellé) | contenu | affiche ->  | E4.4-creation-rapide-d-un-client.html
+  -J i | fenetre | affiche ->  | E4.4-creation-rapide-d-un-client.html
+== E6.15 json=9 extrait=10 seulement extrait=2 seulement json=1
+  +X Créer | contenu | images-module-06-E6.15-creer-facture-debours.html
+  +X Créer & Ajouter un autre | contenu | images-module-06-E6.15-creer-facture-debours.html
+  -J (sans libellé) | contenu | affiche ->  | images-module-06-E6.15-creer-facture-debours.html
+== E6.2 json=22 extrait=22 seulement extrait=10 seulement json=10
+  +X Ventes87212 factures · 860 tickets | contenu | E6.2-factures-lecture-seule.html
+  +X À encaisser<montant>7 factures ouvertes | contenu | E6.2-factures-lecture-seule.html
+  +X En retard<montant>1 facture échue | contenu | E6.2-factures-lecture-seule.html
+  +X Tout | contenu | E6.2-factures-lecture-seule.html
+  +X Factures | contenu | E6.2-factures-lecture-seule.html
+  +X Tickets | contenu | E6.2-factures-lecture-seule.html
+  +X Voir le brouillon | contenu | E6.2-factures-lecture-seule.html
+  +X Voir <n°> | contenu | E6.2-factures-lecture-seule.html
+  +X 2 | contenu | E6.2-factures-lecture-seule.html
+  +X 35 | contenu | E6.2-factures-lecture-seule.html
+  -J (sans libellé) | contenu | affiche ->  | E6.2-factures-lecture-seule.html
+  -J En retard0,00 €Aucune facture échue | contenu | affiche ->  | E6.2-factures-lecture-seule.html
+  -J En retard1 353,20 €1 facture échue | contenu | affiche ->  | E6.2-factures-liste-vide.html
+  -J Factures2 | contenu | affiche ->  | E6.2-factures-lecture-seule.html
+  -J Tickets4 | contenu | affiche ->  | E6.2-factures-lecture-seule.html
+  -J Tout6 | contenu | affiche ->  | E6.2-factures-lecture-seule.html
+  -J Ventes62 factures · 4 tickets | contenu | affiche ->  | E6.2-factures-lecture-seule.html
+  -J À encaisser0,00 €Aucune facture ouverte | contenu | affiche ->  | E6.2-factures-lecture-seule.html
+  -J À encaisser7 727,32 €7 factures ouvertes | contenu | affiche ->  | E6.2-factures-liste-vide.html
+  -J Voir TK-MTR-2027-008192 | contenu | mène à -> E6.3 · Ticket | E6.2-factures-lecture-seule.html
+== E6.3 json=13 extrait=12 seulement extrait=3 seulement json=1
+  +X Avoir | contenu | E6.3-encaisser-refus-especes.html
+  +X Contre-passer | contenu | E6.3-encaisser-titres-restaurant-et-date.html
+  +X Réimprimer | contenu | E6.3-fiche-ticket-transformer-et-reimprimer.html
+  -J (sans libellé) | contenu | affiche ->  | E6.3-encaisser-refus-especes.html
+== E6.9 json=9 extrait=8 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | E6.9-facture-acomptes-a-deduire.html
+== E7.6 json=14 extrait=12 seulement extrait=4 seulement json=6
+  +X Fermer | fenêtre | E7.6-facture-encaisser-intervention-urgente.html
+  +X Annuler | fenêtre | E7.6-facture-encaisser-intervention-urgente.html
+  +X Aperçu | fenêtre | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+  +X Envoyer | fenêtre | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+  -J (sans libellé) | contenu | affiche ->  | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+  -J EncaisserCe devis a été signé hors de l’établissement le 01/12 : la loi interdit de recevoir un paiement avant le 09/12  | contenu | affiche ->  | E7.6-facture-encaisser-refuse-sept-jours.html
+  -J EncaisserRestant dû : 54,00 €. Un encaissement fait après l’émission donne un reçu de paiement en PDF, qui n’est pas une | contenu | affiche ->  | E7.6-facture-encaisser-intervention-urgente.html
+  -J Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.Adresse e-m | contenu | affiche ->  | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+  -J Envoyer par e-mailLe document part par e-mail, PDF en pièce jointe ; s’il ne part pas, vous en serez prévenu.Ce client a | contenu | affiche ->  | E7.6-facture-envoyer-prefere-le-papier.html
+  -J Imprimer un bon de livraison | contenu | affiche ->  | E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+== E7.8 json=9 extrait=8 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | E7.8-creer-facture-livraison-enlevee-par-le-client.html
+== E8.3 json=14 extrait=11 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | E8.3-facture-certification-manquante.html
+== E8.4 json=9 extrait=8 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | E8.4-fiche-facture-chantier.html
+== E9.3 json=31 extrait=29 seulement extrait=5 seulement json=7
+  +X À encaisser<montant>7 factures ouvertes | contenu | E9.3-liste-des-factures-transmission.html
+  +X En retard<montant>1 facture échue | contenu | E9.3-liste-des-factures-transmission.html
+  +X Tout | contenu | E9.3-liste-des-factures-transmission.html
+  +X Tickets | contenu | E9.3-liste-des-factures-transmission.html
+  +X Voir <n°> | contenu | E9.3-liste-des-factures-transmission.html
+  -J (sans libellé) | contenu | affiche ->  | E9.3-fiche-facture-deposee.html
+  -J En retard1 353,20 €1 facture échue | contenu | affiche ->  | E9.3-liste-des-factures-transmission.html
+  -J Factures12 | contenu | affiche ->  | E9.3-liste-des-factures-transmission.html
+  -J Tickets860 | contenu | affiche ->  | E9.3-liste-des-factures-transmission.html
+  -J Tout872 | contenu | affiche ->  | E9.3-liste-des-factures-transmission.html
+  -J Voir FAC-MTR-2027-000396 | contenu | affiche -> E9.3 · Facture FAC-MTR-2027-000396 | E9.3-liste-des-factures-transmission.html
+  -J À encaisser7 727,32 €7 factures ouvertes | contenu | affiche ->  | E9.3-liste-des-factures-transmission.html
+== E9.5 json=11 extrait=10 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | E9.5-creer-facture-e-reporting.html
+== F12.9 json=15 extrait=13 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | F12.9-facture-pdf.html
+== F6.10 json=2 extrait=4 seulement extrait=3 seulement json=1
+  +X Factures | contenu | F6.10-fiche-ticket-sans-bouton-avoir.html
+  +X Envoyer par e-mail | contenu | F6.10-fiche-ticket-sans-bouton-avoir.html
+  +X Contre-passer | contenu | F6.10-fiche-ticket-sans-bouton-avoir.html
+  -J (sans libellé) | contenu | affiche ->  | F6.10-fiche-ticket-sans-bouton-avoir.html
+== F6.12 json=20 extrait=21 seulement extrait=8 seulement json=7
+  +X Modèles répétés | contenu | F6.12-factures-sans-encadre-propose.html
+  +X À encaisser<montant>Aucune facture ouverte | contenu | F6.12-factures-sans-encadre-propose.html
+  +X En retard<montant>Aucune facture échue | contenu | F6.12-factures-sans-encadre-propose.html
+  +X Tout | contenu | F6.12-factures-sans-encadre-propose.html
+  +X Factures | contenu | F6.12-factures-sans-encadre-propose.html
+  +X Tickets | contenu | F6.12-factures-sans-encadre-propose.html
+  +X Voir le brouillon | contenu | F6.12-factures-sans-encadre-propose.html
+  +X Voir <n°> | contenu | F6.12-factures-sans-encadre-propose.html
+  -J (sans libellé) | contenu | affiche ->  | F6.12-factures-sans-encadre-propose.html
+  -J En retard0,00 €Aucune facture échue | contenu | affiche ->  | F6.12-factures-sans-encadre-propose.html
+  -J Factures2 | contenu | affiche ->  | F6.12-factures-sans-encadre-propose.html
+  -J Tickets6 | contenu | affiche ->  | F6.12-factures-sans-encadre-propose.html
+  -J Tout8 | contenu | affiche ->  | F6.12-factures-sans-encadre-propose.html
+  -J À encaisser0,00 €Aucune facture ouverte | contenu | affiche ->  | F6.12-factures-sans-encadre-propose.html
+  -J Voir TK-MTR-2027-008192 | contenu | mène à -> E6.3 · Ticket | F6.12-factures-sans-encadre-propose.html
+== F6.16 json=6 extrait=6 seulement extrait=1 seulement json=1
+  +X Contre-passer | contenu | F6.16-fiche-facture-numero-du-recu.html
+  -J (sans libellé) | contenu | affiche ->  | F6.16-fiche-facture-numero-du-recu.html
+== F6.7 json=7 extrait=8 seulement extrait=2 seulement json=1
+  +X Créer | contenu | F6.7-facture-phrase-sur-l-acompte.html
+  +X Créer & Ajouter un autre | contenu | F6.7-facture-phrase-sur-l-acompte.html
+  -J (sans libellé) | contenu | affiche ->  | F6.7-facture-phrase-sur-l-acompte.html
+== F7.1 json=9 extrait=8 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | F7.1-creer-facture-natures-et-mentions.html
+== F7.2 json=9 extrait=8 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | F7.2-creer-facture-pays-ou-territoire.html
+== F7.7 json=4 extrait=4 seulement extrait=0 seulement json=0
+== F9.1 json=6 extrait=5 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | F9.1-circuit-reglementaire-de-la-facture.html
+== N23.1 json=10 extrait=9 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | N23.1-fiche-facture-avec-lien-retire-section-paiement.html
+== N23.13 json=14 extrait=9 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | N23.13-contre-passer-un-paiement-en-ligne-fenetre.html
+== N23.3 json=20 extrait=7 seulement extrait=0 seulement json=13
+  -J (sans libellé) | contenu | affiche ->  | N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html
+  -J Accepter | contenu | affiche -> N23.3 · Lien de paiement : traceurs acceptés | N23.3-page-publique-a-payer.html
+  -J En savoir plus sur ces traceurs | contenu | affiche -> N23.3 · Traceurs de Stripe · PILIQI | N23.3-page-publique-a-payer.html
+  -J Payer 177,06 € sur la page de Stripe | contenu | affiche -> N23.3 · Page de paiement de Stripe (fictive) | N23.3-page-publique-a-payer.html
+  -J Politique de confidentialité de Stripe | contenu | affiche ->  | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html
+  -J Refuser | contenu | affiche -> N23.3 · Lien de paiement : traceurs refusés | N23.3-page-publique-a-payer.html
+  -J Retour à la page de paiement | contenu | affiche -> N23.3 · Lien de paiement : à payer | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html
+  -J Réglages des témoins de Stripe | contenu | affiche ->  | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html
+  -J Aide | contenu | mène à -> N13 · Aide et contact | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html
+  -J Conditions générales d’utilisation | contenu | mène à -> N11 · Conditions générales d’utilisation | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html
+  -J Mentions légales | contenu | mène à -> N9 · Mentions légales | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html
+  -J Payer 177,06 € | contenu | mène à -> N23.4 · Retour de Stripe : paiement réussi | N23.3-page-du-prestataire.html
+  -J Politique de confidentialité | contenu | mène à -> N10 · Politique de confidentialité | N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html
+== N26.20 json=20 extrait=21 seulement extrait=8 seulement json=7
+  +X À encaisser<montant>7 factures ouvertes | contenu | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  +X En retard<montant>1 facture échue | contenu | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  +X Tout | contenu | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  +X Factures | contenu | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  +X Tickets | contenu | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  +X Voir <n°> | contenu | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  +X 2 | contenu | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  +X 35 | contenu | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  -J (sans libellé) | contenu | affiche ->  | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  -J En retard1 353,20 €1 facture échue | contenu | affiche ->  | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  -J Factures12 | contenu | affiche ->  | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  -J Tickets860 | contenu | affiche ->  | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  -J Tout872 | contenu | affiche ->  | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  -J Voir TK-MTR-2027-008192 | contenu | affiche ->  | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+  -J À encaisser7 727,32 €7 factures ouvertes | contenu | affiche ->  | N26.20-factures-panneau-etablissement-vue-fontaine-admi.html
+== N26.5 json=5 extrait=4 seulement extrait=4 seulement json=5
+  +X Tous | contenu | N26.5-modeles-factures-repetees.html
+  +X Actifs | contenu | N26.5-modeles-factures-repetees.html
+  +X Suspendus | contenu | N26.5-modeles-factures-repetees.html
+  +X Arrêtés | contenu | N26.5-modeles-factures-repetees.html
+  -J (sans libellé) | contenu | affiche ->  | N26.5-modeles-factures-repetees.html
+  -J Actifs2 | contenu | affiche ->  | N26.5-modeles-factures-repetees.html
+  -J Arrêtés0 | contenu | affiche ->  | N26.5-modeles-factures-repetees.html
+  -J Suspendus1 | contenu | affiche ->  | N26.5-modeles-factures-repetees.html
+  -J Tous3 | contenu | affiche ->  | N26.5-modeles-factures-repetees.html
+== N6.1 json=8 extrait=9 seulement extrait=3 seulement json=1
+  +X Envoyer par e-mail | contenu | N6.1-transformer-en-facture-adresse-manquante.html
+  +X Avoir | contenu | N6.1-transformer-en-facture-adresse-manquante.html
+  +X Contre-passer | contenu | N6.1-transformer-en-facture-adresse-manquante.html
+  -J (sans libellé) | contenu | affiche ->  | N6.1-transformer-en-facture-adresse-manquante.html
+== N6.13 json=4 extrait=2 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | N6.13-modeles-repetes-vendeur.html
+== N6.14 json=8 extrait=9 seulement extrait=1 seulement json=1
+  +X Créer le modèle | contenu | N6.14-modele-repete-nouveau.html
+  -J (sans libellé) | contenu | affiche ->  | N6.14-modele-repete-arreter-apres.html
+== N6.15 json=2 extrait=2 seulement extrait=1 seulement json=1
+  +X Modèles répétés | contenu | N6.15-a-emettre-refus-prix-fixe.html
+  -J (sans libellé) | contenu | affiche ->  | N6.15-a-emettre-refus-prix-fixe.html
+== N7.12 json=5 extrait=3 seulement extrait=1 seulement json=2
+  +X <n°> | contenu | N7.12-imprimer-un-bon-de-livraison-refus-quantite.html
+  -J (sans libellé) | contenu | affiche ->  | N7.12-imprimer-un-bon-de-livraison-refus-quantite.html
+  -J FAC-MTR-2027-000394 | contenu | mène à -> E9.3 · Facture FAC-MTR-2027-000394 | N7.12-imprimer-un-bon-de-livraison-refus-quantite.html
+== N7.13 json=0 extrait=0 seulement extrait=0 seulement json=0
+== N7.14 json=13 extrait=11 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | N7.14-creer-facture-vente-a-distance-refusee.html
+== N7.3 json=12 extrait=7 seulement extrait=2 seulement json=6
+  +X Encaisser | contenu | N7.3-modele-envoi-d-une-facture.html
+  +X Envoyer par e-mail | contenu | N7.3-modele-envoi-d-une-facture.html
+  -J (sans libellé) | contenu | affiche ->  | N7.3-modele-envoi-d-un-devis.html
+  -J Accepter | contenu | mène à -> F7.4 · Devis | N7.3-modele-envoi-d-un-devis.html
+  -J Devis | contenu | mène à -> E7.1 · Devis | N7.3-modele-envoi-d-un-devis.html
+  -J Refuser | contenu | mène à -> E7.2 · Devis | N7.3-modele-envoi-d-un-devis.html
+  -J Retirer le lien de réponse | contenu | mène à -> E7.2 · Devis | N7.3-modele-envoi-d-un-devis.html
+  -J Lire le devis et répondre | fenetre | mène à -> N7.1 · Votre devis | N7.3-modele-envoi-d-un-devis.html
+== N7.4 json=13 extrait=12 seulement extrait=0 seulement json=0
+== N7.5 json=17 extrait=21 seulement extrait=9 seulement json=5
+  +X À encaisser<montant>7 factures ouvertes | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  +X En retard<montant>1 facture échue | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  +X Tout | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  +X Factures | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  +X Tickets | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  +X Voir le brouillon | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  +X Voir <n°> | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  +X 2 | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  +X 35 | contenu | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  -J (sans libellé) | contenu | affiche ->  | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  -J En retard1 353,20 €1 facture échue | contenu | affiche ->  | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  -J Tout872 | contenu | affiche ->  | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  -J Voir TK-MTR-2027-008192 | contenu | affiche -> N7.3 · Aperçu de l’e-mail | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+  -J À encaisser7 727,32 €7 factures ouvertes | contenu | affiche ->  | N7.5-factures-vu-observateur-etablissement-c-morel-le.html
+== N7.6 json=14 extrait=14 seulement extrait=1 seulement json=1
+  +X i [Régularisation de la TVA au mois du visa] | fenêtre | N7.6-detaxe-noter-le-visa.html
+  -J i | fenetre | affiche ->  | N7.6-detaxe-noter-le-visa.html
+== N7.7 json=9 extrait=9 seulement extrait=1 seulement json=0
+  +X Noter une preuve | contenu | N7.7-regulariser-la-vente-preuve-notee.html
+== N9.7 json=15 extrait=13 seulement extrait=0 seulement json=1
+  -J (sans libellé) | contenu | affiche ->  | N9.7-redeposer-code-de-routage-vide.html
+TOTAL 571 493

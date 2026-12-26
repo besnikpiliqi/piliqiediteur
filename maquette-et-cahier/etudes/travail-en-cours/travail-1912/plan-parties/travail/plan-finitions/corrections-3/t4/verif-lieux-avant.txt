@@ -1,0 +1,29 @@
+t4/porte-essais-avant.txt : 140 lieu(x) juste(s), 28 faux
+  FAUX tableau-de-bord.md:13 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : "Page d'arrivée du panneau d'un établissement (route `/app/{uuid}`) : « Bonjour », raccourcis, « Aujourd'hui », chiffre 
+  FAUX tableau-de-bord.md:13 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : "Page d'arrivée du panneau d'un établissement (route `/app/{uuid}`) : « Bonjour », raccourcis, « Aujourd'hui », chiffre 
+  FAUX tableau-de-bord.md:14 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : ''
+  FAUX tableau-de-bord.md:16 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : ''
+  FAUX tableau-de-bord.md:18 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : ''
+  FAUX tableau-de-bord.md:18 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : ''
+  FAUX tableau-de-bord.md:37 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : ''
+  FAUX tableau-de-bord.md:43 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : "- états de l'« À faire » : C21b.1, E3.8, E4.1, E5.11, E7.9, E8.10 (chantiers, hébergement, location), E9.8, E12.6, E15.
+  FAUX tableau-de-bord.md:44 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : "- pages ouvertes de l'« À faire », sans entrée de menu : N15.5 « Questions de votre comptable », N7.5 « Preuves et visa
+  FAUX tableau-de-bord.md:56 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : '## 4. Données'
+  FAUX tableau-de-bord.md:92 (PROBLÈME	[C11] 178 citation(s) de forme refusée, identifiant…) : '- `StockASurveiller` · lecture · pris à etablissement/produits'
+  FAUX tableau-de-bord.md:15 (PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans s…) : "À lire aussi : `commun/a-faire.md` (règles de l'« À faire », des raccourcis et des blocs du haut, `tableau-de-bord.md:1
+  FAUX tableau-de-bord.md:138 (PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans s…) : "- L91 (avant L92, après L12) : le contrat `TableDeTotaux` (table d'établissement, ou de la société pour les exceptions 
+  FAUX tableau-de-bord.md:139 (PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans s…) : "- L92 (après L91) : le composant de liste (tuiles qui suivent la période, onglet actif, pied « de 1 à 25 sur N », total
+  FAUX tableau-de-bord.md:141 (PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans s…) : '- Arrivent avec le lot de leur source, ses tests compris : chiffre clé et graphique de la TVA avec L35 (`TvaDeLaPeriode
+  FAUX tableau-de-bord.md:142 (PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans s…) : '- Fait : CI verte.'
+  FAUX tableau-de-bord.md:143 (PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans s…) : ''
+  FAUX tableau-de-bord.md:144 (PROBLÈME	[C11] 45 citation(s) de forme refusée, ligne sans s…) : '## 9. Points ouverts'
+  FAUX tableau-de-bord.md:5 (PROBLÈME	[C11] 20 citation(s) de forme refusée, plage (N–M) …) : '  - "app/Policies/*{TableauDeBord,Widget,AFaire}*"'
+  FAUX tableau-de-bord.md:24 (PROBLÈME	[C11] 20 citation(s) de forme refusée, plage (N–M) …) : "| Nom de l'établissement en tête du menu | panneau de l'établissement | tout compte du panneau | mène à son tableau de 
+  FAUX tableau-de-bord.md:56 (PROBLÈME	[C11] 20 citation(s) de forme refusée, plage (N–M) …) : '## 4. Données'
+  FAUX tableau-de-bord.md:150 (PROBLÈME	[C11] 20 citation(s) de forme refusée, plage (N–M) …) : "3. Question : `vitesse-et-tables-de-totaux.md:89` : « aucun écran d'un établissement ne lit l'abonnement ». Option a, a
+  FAUX tableau-de-bord.md:44 (PROBLÈME	[C11] 16 citation(s) de forme refusée, fichier de t…) : "- pages ouvertes de l'« À faire », sans entrée de menu : N15.5 « Questions de votre comptable », N7.5 « Preuves et visa
+  FAUX tableau-de-bord.md:145 (PROBLÈME	[C11] 16 citation(s) de forme refusée, fichier de t…) : ''
+  FAUX tableau-de-bord.md:32 (PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles …) : '<!-- RÈGLES -->'
+  FAUX tableau-de-bord.md:99 (PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles …) : ''
+  FAUX tableau-de-bord.md:115 (PROBLÈME	[C22] « Je vends moi-même ici », retiré des règles …) : '- garder : `TypeDeGraphique`, `PreferencesDuTableauDeBord`, `PreferencesDesGraphiques`, `CarteDuTableauDeBord`, `Dessin
+  FAUX charges.md:83 (PROBLÈME	[C11] 11 citation(s) de forme refusée, fichier de t…) : ''

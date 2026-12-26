@@ -1,0 +1,43 @@
+W19b : 7 pages ; 0 problèmes ; 42 avertissements ; base e420adb9 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 35, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W19)
+  à relire données fixes : 1 ligne(s) « États illustratifs du lot W19 » ajoutée(s) à la fin
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-refusee-clair-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-refusee-clair-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-refusee-sombre-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-refusee-sombre-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-taux-du-pays-clair-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-taux-du-pays-clair-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-taux-du-pays-sombre-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-taux-du-pays-sombre-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-creer-facture-vente-a-distance-taux-du-pays.html
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays-clair-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays-clair-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays-sombre-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays-sombre-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays.html
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-inscrite-au-guichet-unique-clair-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-inscrite-au-guichet-unique-clair-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-inscrite-au-guichet-unique-sombre-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-inscrite-au-guichet-unique-sombre-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-inscrite-au-guichet-unique.html
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-l-inscription-clair-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-l-inscription-clair-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-l-inscription-sombre-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-l-inscription-sombre-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-l-inscription.html
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-clair-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-clair-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-sombre-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-sombre-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription.html
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-seuil-depasse-clair-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-seuil-depasse-clair-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-seuil-depasse-sombre-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-seuil-depasse-sombre-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-07/N7.8-ventes-a-distance-seuil-depasse.html
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique-clair-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique-clair-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique-sombre-1280.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique-sombre-390.webp
+  à relire fichier d’un autre lot W19 (W19a), changé : images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html
+  à relire fichiers changés hors de EC (aucun n’est une page) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/etudes/ (4864), maquette-et-cahier/maquette/ (1)

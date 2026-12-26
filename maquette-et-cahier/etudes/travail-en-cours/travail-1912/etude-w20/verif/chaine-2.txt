@@ -1,0 +1,37 @@
+{'boutons': 2008, 'boutons_refuses': 40, 'liens': 1561, 'liens_introuvables': 344, 'depart': 3491, 'modele': 169, 'reste_a_dessiner': 31, 'cible_absente': 4, 'proche': 517, 'menu_autre_compte': 193, 'autre_cote': 53, 'doublons': 621, 'reparees': 1224, 'regles_corrigees': 15}
+665 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-preparer.txt
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-telechargements.txt
+appliquer ok
+03 : RÉSULTAT : OK
+04 : 
+05 : 
+06 : 
+07 : RÉSULTAT : OK
+08 : RÉSULTAT : OK
+09-exemples : 
+09 : RÉSULTAT : OK
+1 : RÉSULTAT : OK
+10 : RÉSULTAT : OK
+11 : 
+12 : RÉSULTAT : OK
+13 : RÉSULTAT : OK
+15 : RÉSULTAT : OK
+16 : 
+17 : RÉSULTAT : OK
+18 : RÉSULTAT : OK
+19 : RÉSULTAT : OK
+1b : RÉSULTAT : OK
+1c : RÉSULTAT : OK
+2 : RÉSULTAT : OK
+20 : RÉSULTAT : OK
+20b : RÉSULTAT : OK
+21 : 
+22 : RÉSULTAT : OK
+23 : RÉSULTAT : OK
+24 : RÉSULTAT : OK
+25 : RÉSULTAT : OK
+26 : RÉSULTAT : OK
+26b : RÉSULTAT : OK
+2b : 
+2c : RÉSULTAT : OK
+fin 0

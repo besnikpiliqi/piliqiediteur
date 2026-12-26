@@ -1,0 +1,270 @@
+{
+ "partie": "etablissement/paiement-en-ligne",
+ "ecrans": [
+  {
+   "code": "EM23.1",
+   "galerie": "EM23.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/EM23.1-email-paiement-en-ligne-conteste.html",
+     "titre": "E-mail : paiement en ligne contesté",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir la facture",
+     "sorte": "mène à",
+     "cible": "E23.1 · Fiche d’une facture : paiement en ligne contesté",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/EM23.1-email-paiement-en-ligne-conteste.html"
+    }
+   ]
+  },
+  {
+   "code": "EM23.2",
+   "galerie": "EM23.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/EM23.2-email-compte-a-reconnecter.html",
+     "titre": "E-mail : compte à reconnecter",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Reconnecter",
+     "sorte": "mène à",
+     "cible": "N23.5 · Intégrations : vue du propriétaire",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/EM23.2-email-compte-a-reconnecter.html"
+    }
+   ]
+  },
+  {
+   "code": "EM23.3",
+   "galerie": "EM23.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/EM23.3-email-alerte-de-securite-branche.html",
+     "titre": "E-mail : alerte de sécurité, compte branché",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/EM23.3-email-alerte-de-securite-coupe.html",
+     "titre": "E-mail : alerte de sécurité, compte coupé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/EM23.3-email-alerte-de-securite-debranche.html",
+     "titre": "E-mail : alerte de sécurité, compte débranché",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir « Intégrations »",
+     "sorte": "mène à",
+     "cible": "N23.5 · Intégrations : vue du propriétaire",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/EM23.3-email-alerte-de-securite-branche.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.1",
+   "galerie": "N23.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-a-reconnecter.html",
+     "titre": "Paiement en ligne : compte à reconnecter",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-branche.html",
+     "titre": "Paiement en ligne : compte branché",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-coupe-d-office.html",
+     "titre": "Paiement en ligne : compte coupé d’office",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-coupe.html",
+     "titre": "Paiement en ligne : compte coupé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-debranche.html",
+     "titre": "Paiement en ligne : compte débranché",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-en-attente-de-verification.html",
+     "titre": "Paiement en ligne : en attente de vérification",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-en-erreur.html",
+     "titre": "Paiement en ligne : compte en erreur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-non-branche.html",
+     "titre": "Paiement en ligne : compte non branché",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-vue-du-responsable.html",
+     "titre": "Paiement en ligne : vue du responsable",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiement en ligne",
+     "Compte chez Stripe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressÀ reconnecterL’accès de PILIQI à vo",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressConnectéConnecté le15/11/2027 à 09:",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressCoupéCompte coupé d’office depuis l",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressCoupéCoupé le 20/11/2027 par S. Had",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressDébranchéCoupé le 20/11/2027 par S.",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressÀ compléter chez StripeStripe atten",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressEn erreurStripe refuse les appels d",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressNon connectéAucun compte n’est conn"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/N23.1-compte-a-reconnecter.html"
+    },
+    {
+     "libelle": "Ouvrir Intégrations",
+     "sorte": "mène à",
+     "cible": "N23.5 · Intégrations : vue du propriétaire",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/N23.1-compte-a-reconnecter.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.4",
+   "galerie": "N23.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-en-attente.html",
+     "titre": "Retour de Stripe : paiement en attente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-refuse.html",
+     "titre": "Retour de Stripe : paiement non fait",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-reussi.html",
+     "titre": "Retour de Stripe : paiement réussi",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N23.9",
+   "galerie": "N23.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html",
+     "titre": "Paiement en ligne : compte de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiement en ligne",
+     "Compte chez Stripe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "STCompte chez StripeCompte de la société SAS Mobile Express, connecté dans Intégrations de l’espace de la sociétéConnectéConnecté le22/11/20"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Ouvrir Intégrations",
+     "sorte": "mène à",
+     "cible": "N23.5 · Intégrations : vue du propriétaire",
+     "partie_cible": "societe/integrations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html"
+    }
+   ]
+  }
+ ]
+}

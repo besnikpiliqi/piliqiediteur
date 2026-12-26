@@ -1,0 +1,11 @@
+121 éléments ; 10 non retrouvés mot pour mot
+[] fichiers sous tests/feature/facturation, tests/feature/filament, tests/browser et le groupe concurrence
+[Formulaire] réparation à 999,99 € ttc au taux réduit, à 1 000,01 € sans certification au taux normal (1 000,00 € : section 9), travaux d'urgence à 10 %, attestation du client (prix-et-tva.md:64)
+[Factures répétées] client archivé, anonymisé, « utilisation limitée », fiche archivée, auteur sans droit : rien et « modèle répété à revoir »
+[Tables de totaux] chaque émission met à jour les quatre tables, débours et taxe de séjour exclus
+[Cabinet] cabinet lié (fonctions de factures.donnees-2.md) : lien terminé, autre cabinet ou rôle sans cette lecture, aucune ligne, jamais un brouillon
+[Navigateur (`tests/Browser`)] chaque geste de chaque écran de l'annexe, à 1280 et à 390 pixels, clair et sombre : tuiles, onglets, tris, colonnes, bulles et lignes du formulaire sans requête au serveur
+[Navigateur (`tests/Browser`)] « créer », « créer & ajouter un autre »
+[Navigateur (`tests/Browser`)] chaque fenêtre fermée sans rien écrire
+[Navigateur (`tests/Browser`)] impression du bon de livraison sans requête
+[Navigateur (`tests/Browser`)] chaque refus en alerte claire

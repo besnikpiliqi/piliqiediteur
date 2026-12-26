@@ -1,0 +1,147 @@
+Fiche d'une facture
+Annotation de maquette · ne se code pas
+Correction proposée · E8.4 · Sur la fiche de la facture du chantier de M. et Mme Guéguen, les numéros et les dates sont ceux de 2027 : FAC-RRN-2026-000188 devient FAC-RRN-2027-000044 et DEV-RRN-2026-000071 devient DEV-RRN-2027-000054 ; la facture est du 03/05/2027, son échéance du 02/06/2027, son paiement du 20/05/2027 et la retenue de 1 240,00 € est due le 12/05/2028 (écran du 16/05/2028, jour illustratif). Aujourd'hui : les numéros et les dates de 2026 et la retenue due le 12/11/2027. Proposé : ceux de 2027 et la retenue due le 12/05/2028. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (donnees-fixes-des-images.md l. 157 et l. 158 (QM93) ; inscription-et-verification.md l. 48 ; hebergement-chantiers-location.md l. 97).
+Ajout · E8.4 · Sur la fiche de la facture d'un chantier réceptionné le 12/11/2026 : la retenue de 1 240,00 € est échue depuis le 12/11/2027 ; le message de la règle et « Encaisser la retenue » (N8.6) apparaissent ; jamais avant l'échéance, jamais sous une opposition.
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+Données fixes · « DEV-RRN-2026-000071 » → « DEV-RRN-2027-000054 » ; « FAC-RRN-2026-000188 » → « FAC-RRN-2027-000044 » (numéros de 2027 des chantiers de Rennes) (donnees-fixes-des-images.md l. 157 (QM93) ; inscription-et-verification.md l. 48 (aucune opération commerciale réelle avant la validation)).
+Données fixes · « 12/11/2027 » → « 12/05/2028 » ; « 30/10/2026 » → « 03/05/2027 » ; « 29/11/2026 » → « 02/06/2027 » ; « 20/11/2026 » → « 20/05/2027 » (dates des chantiers de Rennes en 2027 ; écran du 16/05/2028, jour illustratif de la l. 158) (donnees-fixes-des-images.md l. 157 et l. 158 (QM93) ; hebergement-chantiers-location.md l. 97).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · le numéro du reçu de paiement « REC-… » devient celui de la série RP de l'établissement, au format préfixe, code de l'établissement, année et numéro sur six chiffres (documents-de-vente.md l. 32 et l. 34).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-RRN-2027-000044
+Facture FAC-RRN-2027-000044
+Encaisser la retenue
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-RRN-2027-000044
+Statut
+Retenue échue
+Client
+M. et Mme Guéguen
+Émise le
+03/05/2027 à 14:05
+Échéance
+02/06/2027
+Créée par
+H. Perrin
+Devis d'origine
+DEV-RRN-2027-000054
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+EXT-26
+Extension de la maison
+1
+22 545,45 €
+24 800,00 €
+—
+10 %
+22 545,45 €
+2 254,55 €
+24 800,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+10 %
+22 545,45 €
+2 254,55 €
+Totaux et règlement
+Total HT
+22 545,45 €
+Total TVA
+2 254,55 €
+Total TTC
+24 800,00 €
+Payé
+23 560,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+1 240,00 €
+Retenue de garantie échue : à encaisser.
+Chantier et situation
+Chantier
+M. et Mme Guéguen · 2 rue de l'Exemple, 35000 Rennes
+Devis du chantier
+DEV-RRN-2027-000054
+Situation
+n° 1
+Retenue de garantie. 1 240,00 € (5 % du TTC), payable un an après la réception des travaux, due le 12/05/2028.
+Mentions et pièces jointes
+Certification
+Certification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027
+Attestation d'assurance
+Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, jointe au PDF et à l'e-mail
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+20/05/2027
+Virement
+23 560,00 €
+VIR 20261120-045
+RP-RRN-2027-000051
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.

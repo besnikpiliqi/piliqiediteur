@@ -1,0 +1,146 @@
+Tableau de bord
+Annotation de maquette · ne se code pas
+Ajout · E3.5 · En bas du menu de l'espace de la société : « Règles fiscales 2027.4 » et le lien « Veille et mises à jour » (N3.9). Rien de tel dans le panneau d'un établissement.
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+Q3.5 , choix par défaut a : tout compte qui ouvre l'espace de la société ouvre la veille.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Règles fiscales 2027.4 Veille et mises à jour
+LEBRUN MOBILE
+NL
+Bonjour N. Lebrun
+Propriétaire de LEBRUN MOBILE
+Déconnexion
+À faire
+En attente TVA
+Indiquez le crédit de TVA de votre dernière déclaration.
+Tant qu'il manque, la TVA à payer est une estimation sans crédit. Vous pouvez le déclarer pour n'importe quel trimestre depuis votre arrivée (1er trimestre 2027).
+Saisir
+Vos premières étapes
+Saisir le code du courrier recommandé
+Validée le 12/01/2027.
+Choisir le régime de TVA
+Régime choisi : Réel normal, déclaration trimestrielle (CA3).
+Votre TVA avant PILIQI : avez-vous un crédit de TVA ?
+Indiquez le crédit de TVA de votre déclaration du 1er trimestre 2027, ou d'une plus récente : négatif pour un crédit, 0 € si vous n'en avez pas.
+Ajouter un établissement
+1 établissement
+Ajouter votre équipe
+2 comptes en plus du vôtre
+Ma démonstration
+Une société fictive, déjà remplie : plusieurs établissements, toute l'équipe, treize mois de ventes, d'achats et de clôtures. Rien de votre vraie société n'y entre.
+Créer ma démonstration
+Chaque création, renouvellement, ouverture et nouveau départ s'inscrit au journal d'audit de la société, sans jamais le lien.
+Indiquez le crédit de TVA de votre déclaration du 1er trimestre 2027, ou d'une plus récente
+Tant qu'il manque, le montant à payer est une estimation sans crédit : il peut changer. Vous pouvez le déclarer pour n'importe quel trimestre depuis votre arrivée.
+Indiquer mon crédit de TVA
+CA HT du mois
+3 597,58 €
++4,3 % sur un an
+Achats HT du mois
+2 086,60 €
+-3 % sur un an
+TVA à payer (estimation) · 4e trimestre 2027
+4 215,48 €
+Crédit de TVA de départ à indiquer
+TVA du trimestre 4 215,48 € − crédit reporté 0,00 € (non déclaré).
+collectée 13 646,17 € − déductible 9 430,69 €
+estimation avec les charges à valider : 4 178,48 € à payer
+Indiquer ou voir le crédit de TVA
+Restant dû des clients
+3 642,97 €
+dont 343,96 € en retard
+Période
+12 derniers mois
+Année 2027 (exercice en cours)
+Année 2026 (exercice précédent)
+Établissement
+Tous mes établissements
+Lyon 3e · Guillotière
+[CASE] Comparer avec l'année précédente
+Ajouter un graphique
+— Choisir —
+Ventes et achats HT par mois
+Chiffre d'affaires HT par an
+Marge brute HT par mois
+Ventes par taux de TVA
+Particuliers et professionnels
+Encaissements par mode de paiement
+Meilleurs produits
+Meilleurs clients
+Achats par fournisseur
+Factures à encaisser par ancienneté
+Valeur du stock au coût moyen
+Nombre de ventes et panier moyen
+Avoirs émis par mois
+Ventes par jour de la semaine
+Articles et services
+Écart des prix d'achat
+Chiffre d'affaires HT par mois
+Barres
+Lignes
+Aires
+Les ventes HT émises, moins les avoirs émis, mois par mois.
+Voir les chiffres
+TVA à payer par mois (estimation)
+Barres
+Lignes
+Aires
+La TVA collectée des ventes (nette des avoirs), moins la TVA déductible des achats et des charges validées.
+Voir les chiffres
+Chiffre d'affaires par établissement
+Barres
+Lignes
+Aires
+Les ventes HT nettes des avoirs de chaque établissement, sur la période.
+Voir les chiffres
+Vérification de la société
+Votre société est validée depuis le 12/01/2027.
+SIREN : 004459954
+Cabinet comptable
+Cabinet comptable : Cabinet Exemple
+Vos établissements
+Établissement
+SIRET
+État
+À encaisser
+Restant dû
+dont en retard
+À faire
+Lyon 3e · Guillotière (LYN)
+00445995400014 · établissement vérifié
+ouvert
+2
+3 052,60 €
+0 · 0,00 €
+2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 avoirs non utilisés (52,70 €)

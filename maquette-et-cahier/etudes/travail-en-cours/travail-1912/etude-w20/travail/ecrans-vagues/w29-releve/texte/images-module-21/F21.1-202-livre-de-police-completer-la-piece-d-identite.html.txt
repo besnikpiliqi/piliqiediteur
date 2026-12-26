@@ -1,0 +1,369 @@
+Livre de police : compléter la pièce d'identité (202)
+Annotation de maquette · ne se code pas
+Note · pour mémoire, comme F21.1-077 : la fenêtre « Compléter la pièce d'identité » ne se code pas, un rachat sans pièce d'identité est refusé et une pièce oubliée ne se complète pas après coup ; le reste de la page ne change pas (livre-de-police-et-occasion.md l. 34).
+Changé · la fenêtre « Compléter la pièce d'identité », gardée pour mémoire, est ouverte sur le rachat 2027-801 de MARCHAND Nina, que le livre de la page montre avec sa pièce d'identité (carte nationale d'identité n° E7TXA3R9D, 20/10/2017, préfecture de la Loire-Atlantique) et « Contrôlé » : sa ligne « Pièce d'identité » reprend cette pièce au lieu de « Manquante » ; aucun rachat de la page n'est sans pièce d'identité (livre-de-police-et-occasion.md l. 34).
+Correction proposée · 202 « Stock et occasions » du dossier Troc Multimédia, espace du cabinet : la fenêtre « Compléter la pièce d'identité » d'un rachat dit à tort que le cabinet voit les données personnelles du vendeur. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « Données personnelles : visibles seulement par la société et son cabinet. » devient « Données personnelles : visibles seulement par la société ; jamais par son cabinet. » : le cabinet lié et l'expert-comptable déclaré ne lisent jamais l'identité du livre de police (F21.1 ; cabinets.md l. 21 ; livre-de-police-et-occasion.md l. 45).
+Changé · la phrase dit combien de temps : « Effacées dix ans après l'inscription du rachat, au jour anniversaire. », au lieu d'une durée absente ou « conservées pendant la durée légale » (F21.2 ; livre-de-police-et-occasion.md l. 45 ; caisse-et-clotures.md l. 129).
+Retiré · le champ « Copie de la pièce » (photo ou PDF) et sa bulle « Seuls la société et son cabinet la voient » : PILIQI ne garde aucune copie d'une pièce d'identité, le livre n'en garde que la nature, le numéro, la date et l'autorité (donnees-personnelles.md l. 46 ; déjà proposé par F12.3 du module 12).
+Doute · dans l'espace d'un cabinet, le livre de police d'un dossier est une page que le cabinet ne voit pas (cabinets.md l. 21) : le module 14 (R14.3) propose déjà de retirer l'onglet « Stock et occasions » ; si l'onglet est gardé, cette fenêtre ne s'y montre pas. La phrase est corrigée ici pour le cas où l'écran resterait.
+Données fixes · écran figé de la maquette vivante : rachat, vendeur, numéro et préfecture sont ceux de la maquette ; la nature de la pièce, le numéro et la date sont ceux que la maquette y met.
+Changé · Barre des onglets du dossier 0655, vue par Claire D., propriétaire du cabinet, signataire : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » s'ouvre ; « Juridique » et « Conseil et IS » mènent à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Stock et occasions · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête du dossier 0655 : « Espace relié depuis le 01/02/2027 CD PR IB Synthèse » → « Espace relié depuis le 01/02/2027 CD PR IB SV Synthèse » (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · « SIREN 009900119 » → « SIREN 009 900 119 » (écriture du sélecteur, comme sur toutes les autres pages) (pages du sélecteur « Cabinet Exemple » : SIREN 009 900 119 (390 pages), SIREN 009900119 (3 pages)).
+Changé · en-tête du compte : « CD Claire D. Expert-comptable associée » → « CD Claire D. Propriétaire du cabinet », comme sur les autres écrans de l'espace du cabinet (rôle de son compte) (m01.js l. 143 ; donnees-fixes-des-images.md l. 47).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 01/02/2027 CD PR IB SV
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Stock et occasions
+Registre des objets, livre de police, dépôt-vente et TVA sur marge : les mêmes registres que dans l'espace de la société.
+Registre des objets 5
+Livre de police
+Dépôt-vente 3
+TVA sur marge
+Nantes · Talensac 26 lignes
+Livre de police · Nantes · Talensac
+Tenu dans PILIQI
+depuis le 01/02/2027 · ouvert par J. Masson
+Déclaration préalable
+récépissé n° 44-2027-00262 du 26/01/2027, Préfecture de la Loire-Atlantique · fichier pas encore joint
+Ancien livre papier
+clos le 31/01/2027, conservé jusqu'au 31/01/2032 · À l'établissement, bureau du responsable
+D'où viennent ces informations ?
+Tenu dans PILIQI : PILIQI l'écrit seul quand le propriétaire ou un administrateur de toute la société ouvre le livre de cet établissement (« Ouvrir un livre »). Cette date ne change plus : les rachats d'avant sont dans l'ancien livre papier.
+Déclaration préalable : avant le premier rachat, la société déclare son activité de revendeur d'objets mobiliers à la préfecture de son établissement principal (à Paris, la préfecture de police), en ligne ou par le formulaire cerfa n° 11733*02. La préfecture lui remet un récépissé : son numéro, sa date et la préfecture se saisissent une seule fois pour toute la société, à l'ouverture de son premier livre. Le récépissé lui-même (PDF ou photo) se joint aussi : on le garde, on le revoit et on l'imprime quand il faut le montrer. Si la préfecture remet un nouveau récépissé, on le saisit par « Changer » ; l'ancien, avec son fichier, reste dans l'historique.
+Ancien livre papier : si l'établissement tenait un livre papier avant PILIQI, on indique à l'ouverture le jour de sa clôture (sa dernière ligne) et l'endroit où il est rangé. Il se garde cinq ans après sa clôture et se présente aux autorités comme celui-ci.
+Seuls le propriétaire et les administrateurs de toute la société saisissent ces informations ; chaque saisie est inscrite au journal d'audit. Le responsable, les vendeurs et le cabinet les lisent.
+Présenter le livre
+Tous 26
+Particuliers 26
+Professionnels 0
+À contrôler 1
+Pièce manquante 0
+Bon manquant 0
+Hors service 0
+Sans numéro 0
+[CHAMP ]
+Les rachats · 26 lignes
+N° d'ordre
+Date
+Objet
+Prix
+Paiement et bon
+Vendeur
+Pièce d'identité ou facture
+Contrôle
+Fiche
+2027-826
+21/11 15:01
+Ordinateur MacBook Air M1 · 256 Go N° de série SNFHE1ZCNYU1 · Bon état (rayures légères)
+420,00 €
+Virement
+Bon signé
+MOREAU Mia Particulier 48 rue de la Ville-en-Bois, 44100 Nantes
+Carte nationale d'identité n° L9VWZWL39 · 12/08/2023 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-825
+19/11 18:57
+Tablette iPad Air (4e génération) · 64 Go IMEI 359094141141077 · Bon état (rayures légères)
+220,00 €
+Virement
+Bon signé
+FLEURY Jade Particulier 36 quai de Versailles, 44000 Nantes
+Carte nationale d'identité n° WNTT3MXYB · 04/06/2023 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-824
+17/11 13:52
+Smartphone Galaxy S21 · 128 Go IMEI 352609738498445 · Bon état (rayures légères)
+160,00 €
+Espèces
+Bon signé
+GAILLARD Jules Particulier 56 rue Paul-Bellamy, 44000 Nantes
+Carte nationale d'identité n° W419MPR02 · 21/10/2017 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-823
+15/11 16:32
+Smartphone iPhone 12 · 64 Go IMEI 353912113016439 · Très bon état
+220,00 €
+Espèces
+Bon signé
+RIVIÈRE Baptiste Particulier 87 rue Paul-Bellamy, 44000 Nantes
+Carte nationale d'identité n° 2AMLYKU34 · 19/04/2024 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-822
+13/11 15:19
+Console Lot de 5 jeux PS5 N° de série SN2MBCP3VMUM · État correct (traces d'usure)
+50,00 €
+Virement
+Bon signé
+RENARD Farid Particulier 15 quai de Versailles, 44000 Nantes
+Carte nationale d'identité n° TBDMPHYJ3 · 17/06/2020 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-821
+11/11 12:04
+Console Xbox Series S · 512 Go N° de série SN0SU8SLR4US · Très bon état
+150,00 €
+Virement
+Bon signé
+BOUCHER Hana Particulier 9 boulevard des Poilus, 44300 Nantes
+Permis de conduire n° 0PGSWCPU7 · 08/06/2017 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-820
+09/11 14:57
+Console Nintendo Switch OLED N° de série SNEPMGLHGD3B · Bon état (rayures légères)
+170,00 €
+Virement
+Bon signé
+SCHMITT Ilyes Particulier 19 quai de Versailles, 44000 Nantes
+Permis de conduire n° 3PTXFJLW9 · 22/07/2023 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-819
+07/11 10:46
+Console PlayStation 5 · 825 Go N° de série SNC9XDDKNKHV · Bon état (rayures légères)
+260,00 €
+Virement
+Bon signé
+LACROIX Clara Particulier 7 rue de la Marne, 44000 Nantes
+Permis de conduire n° PG4TX7D29 · 06/02/2019 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-818
+05/11 12:45
+Ordinateur PC portable 15 pouces · i5 · 512 Go N° de série SNP835UA43DY · Très bon état
+190,00 €
+Virement
+Bon signé
+PICARD Zoé Particulier 14 rue Paul-Bellamy, 44000 Nantes
+Carte nationale d'identité n° 9RZZ8MBEY · 13/02/2018 · Préfecture de la Loire-Atlantique
+Marquer contrôlé
+2027-817
+03/11 12:36
+Ordinateur MacBook Air M1 · 256 Go N° de série SN7X9JMFMVBG · Bon état (rayures légères)
+420,00 €
+Virement
+Bon signé
+HAMEL Sami Particulier 74 rue de la Marne, 44000 Nantes
+Permis de conduire n° LB63DX8S3 · 26/07/2015 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-816
+01/11 14:47
+Tablette iPad Air (4e génération) · 64 Go IMEI 353329115102929 · Bon état (rayures légères)
+220,00 €
+Espèces
+Bon signé
+ADAM Alice Particulier 18 rue Paul-Bellamy, 44000 Nantes
+Carte nationale d'identité n° X7WF7GUP0 · 03/02/2022 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-815
+30/10 12:21
+Smartphone Galaxy S21 · 128 Go IMEI 354670114560826 · Très bon état
+170,00 €
+Espèces
+Bon signé
+DUMONT Mia Particulier 68 rue de la Marne, 44000 Nantes
+Permis de conduire n° WKDWUZB6T · 21/12/2019 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-814
+28/10 10:10
+Smartphone iPhone 12 · 64 Go IMEI 352086144034488 · Bon état (rayures légères)
+200,00 €
+Espèces
+Bon signé
+DAVID Rose Particulier 4 quai de Versailles, 44000 Nantes
+Permis de conduire n° J9K7FRFPU · 07/01/2025 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-813
+26/10 18:46
+Console Lot de 5 jeux PS5 N° de série SNVT1W78F6AS · État correct (traces d'usure)
+50,00 €
+Virement
+Bon signé
+PICARD Baptiste Particulier 96 quai de Versailles, 44000 Nantes
+Carte nationale d'identité n° C71L2DPP1 · 11/07/2016 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-812
+24/10 10:29
+Console Xbox Series S · 512 Go N° de série SNVDZRLUA37D · Bon état (rayures légères)
+140,00 €
+Espèces
+Bon signé
+DUMONT Nina Particulier 83 rue de la Ville-en-Bois, 44100 Nantes
+Carte nationale d'identité n° 3UJG8X2JR · 23/08/2020 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-811
+22/10 16:42
+Console Nintendo Switch OLED N° de série SNKR4BUJE1L7 · Très bon état
+180,00 €
+Espèces
+Bon signé
+AUBERT Nina Particulier 91 avenue de la République, 44600 Saint-Nazaire
+Carte nationale d'identité n° 12CGJ1B5K · 09/01/2017 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-810
+20/10 18:41
+Console PlayStation 5 · 825 Go N° de série SN8L3J0JLP25 · Très bon état
+280,00 €
+Virement
+Bon signé
+AUBERT Nina Particulier 48 rue Paul-Bellamy, 44000 Nantes
+Passeport n° KG5AFF40H · 05/05/2016 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-809
+18/10 11:30
+Ordinateur PC portable 15 pouces · i5 · 512 Go N° de série SN1064JNSUTA · Très bon état
+190,00 €
+Espèces
+Bon signé
+TESSIER Omar Particulier 49 rue Paul-Bellamy, 44000 Nantes
+Passeport n° J519APLDN · 24/12/2016 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-808
+16/10 15:37
+Ordinateur MacBook Air M1 · 256 Go N° de série SNTVDE501R8K · Bon état (rayures légères)
+420,00 €
+Virement
+Bon signé
+BLANCHARD Lucie Particulier 75 rue de la Marne, 44000 Nantes
+Carte nationale d'identité n° YD1U5LBRG · 10/11/2022 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-807
+14/10 16:43
+Tablette iPad Air (4e génération) · 64 Go IMEI 352086144204966 · Bon état (rayures légères)
+220,00 €
+Virement
+Bon signé
+TESSIER Clara Particulier 70 rue Paul-Bellamy, 44000 Nantes
+Carte nationale d'identité n° 6H7EHA476 · 22/01/2023 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-806
+12/10 13:11
+Smartphone Galaxy S21 · 128 Go IMEI 864751046364421 · État correct (traces d'usure)
+140,00 €
+Espèces
+Bon signé
+CLÉMENT Malik Particulier 79 rue Paul-Bellamy, 44000 Nantes
+Carte nationale d'identité n° 7VF8C2KY8 · 10/10/2021 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-805
+10/10 16:11
+Smartphone iPhone 12 · 64 Go IMEI 359094143769974 · Très bon état
+220,00 €
+Virement
+Bon signé
+LEROUX Hana Particulier 35 rue de la Marne, 44000 Nantes
+Carte nationale d'identité n° NCRM6CMSF · 07/11/2021 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-804
+08/10 11:23
+Console Lot de 5 jeux PS5 N° de série SNJGD9MRA08M · Très bon état
+60,00 €
+Espèces
+Bon signé
+FERNANDES Hana Particulier 16 rue de la Marne, 44000 Nantes
+Passeport n° P0AYK7XWY · 06/02/2019 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-803
+06/10 13:09
+Console Xbox Series S · 512 Go N° de série SN02C7E0UCZW · État correct (traces d'usure)
+120,00 €
+Espèces
+Bon signé
+RENARD Laura Particulier 76 boulevard des Poilus, 44300 Nantes
+Permis de conduire n° 5LRDE4TV6 · 17/01/2017 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-802
+04/10 12:05
+Console Nintendo Switch OLED N° de série SN6VMHCWM9RD · Très bon état
+180,00 €
+Virement
+Bon signé
+FERNANDES Omar Particulier 68 boulevard des Poilus, 44300 Nantes
+Carte nationale d'identité n° PUWPKRC91 · 27/03/2015 · Préfecture de la Loire-Atlantique
+Contrôlé
+2027-801
+02/10 14:26
+Console PlayStation 5 · 825 Go N° de série SNDUPZ7K6AKD · Bon état (rayures légères)
+260,00 €
+Virement
+Bon signé
+MARCHAND Nina Particulier 73 quai de Versailles, 44000 Nantes
+Carte nationale d'identité n° E7TXA3R9D · 20/10/2017 · Préfecture de la Loire-Atlantique
+Contrôlé
+En clair Chaque ligne est inscrite au moment du rachat et ne se modifie plus : une correction s'ajoute en mention datée. Le numéro d'ordre est reporté sur l'objet. Le cabinet rapproche chaque mois le livre du registre des objets et des achats comptabilisés.
+Qui fait quoi, selon la loi
+La société déclare l'activité à la préfecture de son établissement principal avant le premier rachat, puis ouvre un livre par établissement ouvert au public.
+L'établissement inscrit chaque rachat le jour même, au moment où il a lieu : identité, qualité (particulier ou professionnel) et domicile du vendeur, nature, numéro, date et autorité de sa pièce d'identité, description et état de l'objet avec son IMEI ou son numéro de série (un appareil hors service, acheté en l'état, peut ne pas en avoir de lisible : il s'ajoute plus tard en mention datée), prix et mode de règlement. Le numéro d'ordre est reporté sur l'objet.
+Le cabinet contrôle le livre et demande les corrections ; il n'y écrit jamais : il n'a pas vu le vendeur ni sa pièce.
+Un professionnel qui vend à l'établissement le fait avec sa facture : on la lie à la facture d'achat déjà saisie, ou on la joint. Elle remplace la pièce d'identité et le bon de rachat ; sa TVA dit si l'objet se revend sur la marge ou en TVA normale.
+Le bon de rachat reprend la ligne (vendeur, pièce d'identité, objets, prix et mode de règlement) ; le vendeur y certifie être propriétaire des objets et le signe. Sa photo ou son PDF est joint à la ligne : c'est la preuve de l'achat à un particulier. S'il manque, il se joint plus tard en mention datée.
+Une ligne ne se modifie pas : tenu dans un logiciel, le livre garantit l'intégrité des données ; une correction s'ajoute en mention datée.
+Les autorités (police, gendarmerie) peuvent demander le livre à tout moment. Tenu dans un logiciel, chaque ligne est conservée dix ans après son inscription (un livre papier : cinq ans après sa clôture).
+Ne pas tenir le livre est puni de six mois d'emprisonnement et de 30 000 € d'amende (art. 321-7 du code pénal).
+Compléter la pièce d'identité
+[CHAMP 0655] [CHAMP 2027-801]
+Rachat n° 2027-801 du 02/10/2027 à 14:26 260,00 €
+Objet Console PlayStation 5 · 825 Go
+Vendeur MARCHAND Nina
+Pièce d'identité Carte nationale d'identité n° E7TXA3R9D · 20/10/2017 · Préfecture de la Loire-Atlantique
+Nature de la pièce
+Carte nationale d'identité
+Passeport
+Titre de séjour
+Permis de conduire
+Numéro [CHAMP ]
+Délivrée le [CHAMP ]
+Par [CHAMP ]
+La pièce s'ajoute en mention datée : la ligne d'origine ne change pas. Données personnelles : visibles seulement par la société ; jamais par son cabinet. Effacées dix ans après l'inscription du rachat, au jour anniversaire.
+Annuler
+Enregistrer

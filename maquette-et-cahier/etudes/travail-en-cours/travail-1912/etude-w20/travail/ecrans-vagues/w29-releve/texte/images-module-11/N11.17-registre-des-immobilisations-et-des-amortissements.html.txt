@@ -1,0 +1,64 @@
+Registre des immobilisations et des amortissements
+Annotation de maquette · ne se code pas
+Nouvel écran · registre des immobilisations et des amortissements 2027 d'un BNC à la déclaration contrôlée, tiré des fiches ; état “rempli”
+Ajout · nouvel écran : le registre des immobilisations et des amortissements d'EI Studio Marchal pour 2027, tiré des fiches d'immobilisation ; une édition, jamais une écriture ; à 390 px : le tableau défile dans son cadre (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) »)
+Changé · en-tête : S. Haddad, SAS Mobile Express → A. Marchal, « Propriétaire · EI Studio Marchal », « STUDIO MARCHAL SIREN 009 245 630 » (nouveau-piliqi.md, « Zéro erreur »)
+Retiré · la liste des immobilisations de SAS Mobile Express de la page de départ et ses boutons d'ajout (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) »)
+Ajout · lignes : Ordinateur iMac 24 pouces, mis en service le 01/01/2027, 1 899,00 €, linéaire sur 3 ans, dotation 2027 633,00 €, cumul 633,00 €, valeur nette 1 266,00 € ; Tablette graphique, mise en service le 01/07/2026, 600,00 €, linéaire sur 3 ans, dotation 2027 200,00 €, cumul 300,00 € dont 100,00 € reconstitués avant le 01/01/2027, valeur nette 300,00 € ; totaux 2 499,00 €, 833,00 €, 933,00 € et 1 566,00 € ; « Télécharger (PDF) », « Télécharger (tableur) » (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) » ; comptabilite-cloture-banque-et-tresorerie.md, « une société dont le premier exercice depuis sa création »)
+Ajout · textes de cet état : « Registre des immobilisations et des amortissements » ; « Ordinateur iMac 24 pouces » ; « Tablette graphique » ; « 2 499,00 € » ; « 833,00 € » ; « 1 566,00 € » (comptabilite.md, « Régime réel, déclaration contrôlée (BNC) »)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Registre des immobilisations et des amortissements
+Télécharger (PDF) Télécharger (tableur)
+Exercice 2027
+Immobilisation
+Mise en service
+Valeur HT
+Amortissement
+Dotation 2027
+Cumul
+Valeur nette
+Ordinateur iMac 24 pouces
+01/01/2027
+1 899,00 €
+Linéaire · 3 ans
+633,00 €
+633,00 €
+1 266,00 €
+Tablette graphique
+01/07/2026
+600,00 €
+Linéaire · 3 ans
+200,00 €
+300,00 € dont 100,00 € reconstitués avant le 01/01/2027
+300,00 €
+Totaux
+2 499,00 €
+833,00 €
+933,00 €
+1 566,00 €
+Édition tirée des fiches d'immobilisation : ce n'est pas une écriture.

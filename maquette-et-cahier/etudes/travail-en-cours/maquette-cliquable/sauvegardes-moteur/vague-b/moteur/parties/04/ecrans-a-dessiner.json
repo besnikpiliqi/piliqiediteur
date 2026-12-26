@@ -1,0 +1,309 @@
+{
+ "partie": "04",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+   "index": 33,
+   "libelle": "Modifier",
+   "cible": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+   "index": 37,
+   "libelle": "Modifier",
+   "cible": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+   "index": 41,
+   "libelle": "Modifier",
+   "cible": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+   "index": 45,
+   "libelle": "Modifier",
+   "cible": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+   "index": 49,
+   "libelle": "Modifier",
+   "cible": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+   "index": 53,
+   "libelle": "Modifier",
+   "cible": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.1-modification-fournisseur-societe-formulaire-remp",
+   "index": 57,
+   "libelle": "Modifier",
+   "cible": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N4.2-fiche-fournisseur-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N4.4-tgca-et-engagement-stock",
+   "index": 51,
+   "libelle": "Fermer",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)"
+  },
+  {
+   "page": "N4.4-tgca-et-engagement-stock",
+   "index": 53,
+   "libelle": "Fermer",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)"
+  },
+  {
+   "page": "N4.4-tgca-sans-numero",
+   "index": 51,
+   "libelle": "Fermer",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)"
+  },
+  {
+   "page": "N4.4-tgca-sans-numero",
+   "index": 53,
+   "libelle": "Fermer",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)"
+  },
+  {
+   "page": "N4.4-tgca-annuler-un-engagement",
+   "index": 51,
+   "libelle": "Fermer",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "annuler l’annulation : retour à la fenêtre TGCA et engagement stock, état le plus proche"
+  },
+  {
+   "page": "N4.4-tgca-annuler-un-engagement",
+   "index": 54,
+   "libelle": "Annuler l’engagement",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "engagement annulé : la fenêtre TGCA et engagement stock (état le plus proche)"
+  },
+  {
+   "page": "N4.4-tgca-annuler-un-engagement",
+   "index": 55,
+   "libelle": "Fermer",
+   "cible": "N4.4-tgca-et-engagement-stock",
+   "raison": "annuler l’annulation : retour à la fenêtre TGCA et engagement stock, état le plus proche"
+  },
+  {
+   "page": "N4.6-fiches-a-anonymiser",
+   "index": 68,
+   "libelle": "Garder",
+   "cible": "N4.6-fiches-a-anonymiser",
+   "raison": "garder la fiche : elle sort de la liste pour un an ; la liste, mêmes écrans (état dessiné le plus proche)"
+  },
+  {
+   "page": "E4.3-fiche-client-reprendre-l-identite",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)"
+  },
+  {
+   "page": "E4.3-fiche-client-reprendre-l-identite",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "fermer : la fiche sous la fenêtre n’est pas dessinée ; l’état le plus proche est la fiche d’un professionnel (même disposition, mêmes montants)"
+  },
+  {
+   "page": "E4.3-fiche-client-reprendre-l-identite",
+   "index": 39,
+   "libelle": "Reprendre l’identité du dossier",
+   "cible": "E4.3-fiche-client-professionnel",
+   "raison": "reprendre l’identité du dossier : la fiche du client sans fenêtre n’est pas dessinée pour ce compte ; l’état le plus proche est la fiche d’un professionnel (même client, SAS Nettoyage Pro Est)"
+  },
+  {
+   "page": "E4.5-services-exporter-importer-et-categories",
+   "index": 34,
+   "libelle": "Importer des services",
+   "cible": "N4.7-importer-des-services-apercu",
+   "raison": "importer des services : la fenêtre d’import des services (seul état dessiné : l’aperçu)"
+  },
+  {
+   "page": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "index": 27,
+   "libelle": "Comptes",
+   "cible": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "index": 31,
+   "libelle": "Transmettre la propriété",
+   "cible": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "index": 32,
+   "libelle": "Suspendre",
+   "cible": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "index": 33,
+   "libelle": "Retirer de la société",
+   "cible": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "index": 27,
+   "libelle": "Comptes",
+   "cible": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "index": 30,
+   "libelle": "Changer de rôle",
+   "cible": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "index": 32,
+   "libelle": "Suspendre",
+   "cible": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "index": 33,
+   "libelle": "Retirer de la société",
+   "cible": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "index": 27,
+   "libelle": "Comptes",
+   "cible": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "index": 30,
+   "libelle": "Changer de rôle",
+   "cible": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "index": 31,
+   "libelle": "Transmettre la propriété",
+   "cible": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "index": 33,
+   "libelle": "Retirer de la société",
+   "cible": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "index": 27,
+   "libelle": "Comptes",
+   "cible": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "index": 30,
+   "libelle": "Changer de rôle",
+   "cible": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "index": 31,
+   "libelle": "Transmettre la propriété",
+   "cible": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "index": 32,
+   "libelle": "Suspendre",
+   "cible": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+   "index": 27,
+   "libelle": "Comptes",
+   "cible": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+   "index": 30,
+   "libelle": "Changer de rôle",
+   "cible": "N4.13-changement-role-administrateur-fontaine-fenetre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+   "index": 31,
+   "libelle": "Transmettre la propriété",
+   "cible": "N4.13-transmission-propriete-societe-administrateur-fo",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+   "index": 32,
+   "libelle": "Suspendre",
+   "cible": "N4.13-suspension-compte-administrateur-fontaine-confir",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+   "index": 33,
+   "libelle": "Retirer de la société",
+   "cible": "N4.13-retrait-compte-administrateur-fontaine-societe-c",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "raison": "« Annuler » ferme la fenêtre : la fiche du compte sous la fenêtre n'est dessinée qu'avec elle, d'où cette page, l'état le plus proche"
+  }
+ ]
+}

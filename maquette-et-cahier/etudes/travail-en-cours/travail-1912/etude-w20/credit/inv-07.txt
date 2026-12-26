@@ -1,0 +1,4 @@
+partie 07 : 172 pages (0 retirées écartées), 5761 éléments dont 0 notes ignorées
+  décidés mécaniquement : 3852 (67 %) ; à décider : 1909 (33 %) en 209 gestes distincts
+  par règle : {"5": 476, "3": 3229, "4": 42, "7": 104, "6": 1}
+  11.4 s

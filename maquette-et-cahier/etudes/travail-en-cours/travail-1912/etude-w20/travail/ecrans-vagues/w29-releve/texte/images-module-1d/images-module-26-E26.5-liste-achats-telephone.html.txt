@@ -1,0 +1,164 @@
+« Factures d'achat » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Correction proposée · E26.5 · Aujourd'hui : « Récupérée automatiquement (API) » (valeur du filtre « Source ») et « Récupérée par API » (étiquette de ACH-MTR-2027-000087). Proposé : « Reçue par la plateforme agréée » pour les deux : l'éditeur ne retient pas l'API publique (décision du 15/12/2026) (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; facture-electronique.md l. 39 ; donnees-fixes-des-images.md l. 169). Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · « Factures d'achat » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Factures d'achat » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Numéro, Fournisseur, N° fournisseur, Statut, TTC, Date facture, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau : Numéro, Fournisseur, N° fournisseur, Statut, TTC, Date facture (ecrans.md l. 36).
+Écran touché · Les 5 lignes de la liste sont dessinées.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+Changé · « Toutes Saisie manuelle Récupérée automatiquement (API) Créée par le livre de police » → « Toutes Saisie manuelle Reçue par la plateforme agréée Créée par le livre de police » (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; facture-electronique.md l. 39 (import d'une facture reçue) ; comme F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee ; donnees-fixes-des-images.md l. 169).
+Changé · « ACH-MTR-2027-000087 Récupérée par API » → « ACH-MTR-2027-000087 Reçue par la plateforme agréée » (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; facture-electronique.md l. 39 (import d'une facture reçue) ; comme F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Nouvelle facture d'achat N
+Factures d'achat 5 4 211,76 € validés
+À valider 1 276,91 € en brouillon
+Pièce manquante 1 La facture du fournisseur est à joindre
+Ce mois-ci 0,00 € 0 facture
+Statut
+Tous
+Brouillon
+Validée
+Pièce du fournisseur manquante
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Source
+Toutes
+Saisie manuelle
+Reçue par la plateforme agréée
+Créée par le livre de police
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Trier par
+Numéro ↕
+Fournisseur ↕
+N° fournisseur ↕
+Statut ↕
+TTC ↕
+Date facture ↕
+Brouillon
+Fournisseur
+SCI Oberkampf
+N° fournisseur
+F24282
+Statut
+Brouillon
+TTC
+276,91 €
+Date facture
+29/11/2027
+ACH-MTR-2027-000089
+Fournisseur
+Reconditionneur Atlantique
+N° fournisseur
+F63759
+Statut
+Validée
+TTC
+2 143,97 €
+Date facture
+22/11/2027
+ACH-MTR-2027-000088
+Fournisseur
+Mobilteile Großhandel GmbH
+N° fournisseur
+F93283
+Statut
+Validée Pièce manquante
+TTC
+1 111,94 €
+Date facture
+13/11/2027
+ACH-MTR-2027-000087
+Reçue par la plateforme agréée
+Fournisseur
+Accessoires Pro Distribution
+N° fournisseur
+EI-92276
+Statut
+Validée
+TTC
+585,49 €
+Date facture
+01/11/2027
+ACH-MTR-2027-000086
+Fournisseur
+Distrimobile France
+N° fournisseur
+F38467
+Statut
+Validée
+TTC
+370,36 €
+Date facture
+18/10/2027
+Affichage de 1 à 5 sur 5 résultats Total TTC : 4 488,67 €
+Par page
+10
+25
+50
+100

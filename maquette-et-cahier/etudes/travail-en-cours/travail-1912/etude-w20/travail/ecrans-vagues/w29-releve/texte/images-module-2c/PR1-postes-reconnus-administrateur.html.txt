@@ -1,0 +1,78 @@
+Postes reconnus · l'administrateur
+Annotation de maquette · ne se code pas
+Ajout · la page « Postes reconnus » s'ouvre à l'administrateur autorisé à « nommer et retirer les responsables » ; l'écran est celui du responsable, avec les ajouts A6 et A8.
+Q14 , choix par défaut a : l'administrateur autorisé à « nommer et retirer les responsables » reconnaît et retire les postes des établissements de sa portée, et la page s'ouvre à lui.
+A6 · une bulle « i » à la suite du sous-titre, qui dit ce que fait un poste et qui le reconnaît ou le retire. Le texte de la bulle ajoute les administrateurs autorisés.
+A8 · pastille d'état « Actif », « Retiré » ou « Retiré d'office » ( R38 ) ; colonne « Dernière connexion » ; la colonne « Retiré » dit « Le JJ/MM/AAAA par ». Postes actifs d'abord, puis retirés, chacun du plus récent au plus ancien.
+A7 · la carte ne compte, pour un administrateur, que les responsables jamais connectés : il n'y en a aucun ici, la carte ne s'affiche pas.
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+Postes reconnus
+Un compte dont le mot de passe est encore son identifiant ne s'ouvre que sur un poste reconnu de l'établissement.
+i
+Sur un poste reconnu, un compte de l'établissement dont le mot de passe est encore son identifiant peut s'ouvrir.
+« Rester connecté » et « Ne plus demander le code » n'y sont jamais proposés.
+Seuls le propriétaire, les responsables de l'établissement et les administrateurs autorisés à nommer et retirer les responsables reconnaissent et retirent un poste. Chacun voit dans son profil les postes qui le concernent.
+Reconnaître ce navigateur
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Comptoir arrière Actif
+H. Perrin
+28/01/2027
+02/12/2027
+—
+Retirer
+Caisse 1 Actif
+H. Perrin
+08/01/2027
+03/12/2027
+—
+Retirer
+Ordinateur du bureau Retiré d'office
+H. Perrin
+15/09/2026
+20/10/2026
+Le 20/11/2027 par PILIQI
+Ancienne tablette Retiré
+S. Haddad
+08/01/2027
+29/06/2027
+Le 30/06/2027 par C. Ferrand
+Affichage de 1 à 4 sur 4 résultats

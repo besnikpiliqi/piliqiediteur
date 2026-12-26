@@ -1,0 +1,9 @@
+Invitation de votre cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · N13.5 · activation refusée : l'adresse de l'invitation est déjà l'adresse de connexion d'un propriétaire ; seul message, demander au cabinet une invitation à une autre adresse ; rien n'est créé ; le cabinet voit seulement que l'invitation n'est pas activée (cabinets.md l. 49).
+Retiré · tout autre geste ou texte, même « Me connecter » : la page n'a que le message de la règle (cabinets.md l. 49).
+P PILIQI
+Déjà inscrit ? Se connecter
+Invitation de Cabinet Exemple
+Demandez à Cabinet Exemple une invitation à une autre adresse e-mail.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

@@ -1,0 +1,618 @@
+{
+ "partie": "societe/immobilisations",
+ "ecrans": [
+  {
+   "code": "N11.17",
+   "galerie": "Aperçu du PDF · registre des immobilisations et des amortissements · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.17-apercu-pdf-registre-immobilisations-amortissemen.html",
+     "titre": "Aperçu du PDF · registre des immobilisations et des amortissements · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.17-registre-des-immobilisations-et-des-amortissements.html",
+     "titre": "Registre des immobilisations et des amortissements"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Registre des immobilisations et des amortissements",
+     "Exercice 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Immobilisation",
+       "Mise en service",
+       "Valeur HT",
+       "Amortissement",
+       "Dotation 2027",
+       "Cumul",
+       "Valeur nette"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Ordinateur iMac 24 pouces",
+       "01/01/2027",
+       "1 899,00 €",
+       "Linéaire · 3 ans",
+       "633,00 €",
+       "633,00 €",
+       "1 266,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Exercice 2027ImmobilisationMise en serviceValeur HTAmortissementDotation 2027CumulValeur netteOrdinateur iMac 24 pouces01/01/20271 899,00 €L"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu du PDF · Registre des immobilisations",
+     "intitules": [
+      "Aperçu du PDF · Registre des immobilisations",
+      "Registre des immobilisations et des amortissements"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Immobilisation",
+        "Mise en service",
+        "Valeur HT",
+        "Amortissement",
+        "Dotation 2027",
+        "Cumul",
+        "Valeur nette"
+       ],
+       "lignes": 2,
+       "exemple": [
+        "Ordinateur iMac 24 pouces",
+        "01/01/2027",
+        "1 899,00 €",
+        "Linéaire · 3 ans",
+        "633,00 €",
+        "633,00 €",
+        "1 266,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-apercu-pdf-registre-immobilisations-amortissemen.html"
+    },
+    {
+     "libelle": "Télécharger (tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-apercu-pdf-registre-immobilisations-amortissemen.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.17 · Registre des immobilisations et des amortissements",
+     "partie_cible": "societe/immobilisations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.17-apercu-pdf-registre-immobilisations-amortissemen.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N11.17 · Aperçu du PDF · registre des immobilisations et des amortissements · PILIQI",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.17-registre-des-immobilisations-et-des-amortissements.html"
+    }
+   ]
+  },
+  {
+   "code": "N11.8",
+   "galerie": "Immobilisations",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/N11.8-ajouter-sans-date.html",
+     "titre": "Immobilisations"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.8-ajouter-une-immobilisation.html",
+     "titre": "Immobilisations"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.8-apercu-pdf-plan-amortissement-immobilisation.html",
+     "titre": "Aperçu du PDF · plan d’amortissement · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.8-apercu-pdf-tableau-immobilisations-amortissement.html",
+     "titre": "Aperçu du PDF · tableau des immobilisations · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.8-immobilisation-fiche.html",
+     "titre": "Serveur et sauvegarde"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.8-immobilisation-imprimante.html",
+     "titre": "Imprimante d’étiquettes"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.8-immobilisations.html",
+     "titre": "Immobilisations"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html",
+     "titre": "Immobilisations"
+    },
+    {
+     "chemin": "en-cours/images-module-11/N11.8-sortir-ou-ceder.html",
+     "titre": "Immobilisations"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-11-N11.8-immobilisations-administrateur.html",
+     "titre": "Immobilisations"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Immobilisations",
+     "Immobilisations de la société",
+     "Serveur et sauvegarde",
+     "Plan d’amortissement",
+     "Imprimante d’étiquettes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Immobilisation",
+       "Mise en service",
+       "Valeur HT",
+       "Amortissement",
+       "Cumul",
+       "Valeur nette"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "Postes de caisse · Paris 11eParis 11e · Oberkampf · compte 2",
+       "01/03/2024",
+       "6 900,00 €",
+       "Linéaire · 3 ans",
+       "6 900,00 €",
+       "Amortie"
+      ]
+     },
+     {
+      "colonnes": [
+       "Année",
+       "Dotation",
+       "Cumul",
+       "Valeur nette"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "2025",
+       "1 184,44 €",
+       "1 184,44 €",
+       "4 015,56 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Immobilisations de la sociétéiUn bien se range en immobilisation quand sa charge d’origine le déclare ; l’amortissement linéaire part de sa ",
+     "Serveur et sauvegardeEn coursImmobilisationServeur et sauvegardeCompte2183 · Matériel de bureau et matériel informatiqueMise en service03/02",
+     "Plan d’amortissementAnnéeDotationCumulValeur nette20251 184,44 €1 184,44 €4 015,56 €20261 300,00 €2 484,44 €2 715,56 €2027 · en cours1 300,0",
+     "Imprimante d’étiquettesEn coursImmobilisationImprimante d’étiquettesÉtablissementMontreuil · Croix-de-ChavauxCompte2183 · Matériel de bureau",
+     "Plan d’amortissementAnnéeDotationCumulValeur nette2027 · en cours273,53 €273,53 €1 016,47 €2028430,00 €703,53 €586,47 €2029430,00 €1 133,53 "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter une immobilisation",
+     "intitules": [
+      "Ajouter une immobilisation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Libellé",
+       "type": "text",
+       "nom": "lib"
+      },
+      {
+       "libelle": "Compte",
+       "type": "select",
+       "nom": "cpt",
+       "choix": [
+        "2183 · Matériel de bureau et matériel informatique",
+        "2184 · Mobilier",
+        "2154 · Matériel industriel",
+        "2181 · Agencements et installations",
+        "2182 · Matériel de transport",
+        "205 · Logiciels et licences"
+       ]
+      },
+      {
+       "libelle": "Date de mise en service",
+       "type": "text",
+       "nom": "mes"
+      },
+      {
+       "libelle": "Valeur HT",
+       "type": "text",
+       "nom": "val"
+      },
+      {
+       "libelle": "Durée d’amortissement",
+       "type": "text",
+       "nom": "duree"
+      },
+      {
+       "libelle": "Mode",
+       "type": "select",
+       "nom": "mode",
+       "choix": [
+        "Linéaire"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du PDF · Plan d’amortissement",
+     "intitules": [
+      "Aperçu du PDF · Plan d’amortissement",
+      "Plan d’amortissement · Serveur et sauvegarde"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Année",
+        "Dotation",
+        "Cumul",
+        "Valeur nette"
+       ],
+       "lignes": 5,
+       "exemple": [
+        "2025",
+        "1 184,44 €",
+        "1 184,44 €",
+        "4 015,56 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du PDF · Tableau des immobilisations",
+     "intitules": [
+      "Aperçu du PDF · Tableau des immobilisations",
+      "Tableau des immobilisations et des amortissements"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Immobilisation",
+        "Compte",
+        "Mise en service",
+        "Valeur HT",
+        "Amortissement",
+        "Cumul",
+        "Valeur nette"
+       ],
+       "lignes": 7,
+       "exemple": [
+        "Postes de caisse · Paris 11eParis 11e · Oberkampf",
+        "2183",
+        "01/03/2024",
+        "6 900,00 €",
+        "Linéaire · 3 ans",
+        "6 900,00 €",
+        "Amortie"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Sortir ou céder",
+     "intitules": [
+      "Sortir ou céder",
+      "geste"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Sortie sans prixMise au rebut : la valeur nette part en charge (compte 657).",
+       "type": "radio",
+       "nom": "geste"
+      },
+      {
+       "libelle": "CessionLe prix se compte en produit (compte 757) et se facture avec la ligne « Cession d’un bien d’i",
+       "type": "radio",
+       "nom": "geste"
+      },
+      {
+       "libelle": "Date",
+       "type": "text",
+       "nom": "date"
+      },
+      {
+       "libelle": "Prix de cession HT",
+       "type": "text",
+       "nom": "prix"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Ajouter une immobilisation",
+     "sorte": "mène à",
+     "cible": "N11.8 · Immobilisations",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Télécharger le tableau des immobilisations",
+     "sorte": "mène à",
+     "cible": "N11.8 · Aperçu du PDF · tableau des immobilisations · PILIQI",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Postes de caisse · Paris 11e",
+     "sorte": "mène à",
+     "cible": "N11.8 · Serveur et sauvegarde",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Postes de caisse · Montreuil",
+     "sorte": "mène à",
+     "cible": "N11.8 · Serveur et sauvegarde",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Serveur et sauvegarde",
+     "sorte": "mène à",
+     "cible": "N11.8 · Serveur et sauvegarde",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Comptoirs et mobilier de Vincennes",
+     "sorte": "mène à",
+     "cible": "N11.8 · Serveur et sauvegarde",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Vitrines et mobilier · Montreuil",
+     "sorte": "mène à",
+     "cible": "N11.8 · Serveur et sauvegarde",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Banc de réparation et outillage",
+     "sorte": "mène à",
+     "cible": "N11.8 · Serveur et sauvegarde",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Imprimante d’étiquettes",
+     "sorte": "mène à",
+     "cible": "N11.8 · Imprimante d’étiquettes",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N11.8 · Immobilisations",
+     "partie_cible": "societe/immobilisations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N11.8 · Immobilisations",
+     "partie_cible": "societe/immobilisations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.8-ajouter-sans-date.html"
+    },
+    {
+     "libelle": "Ajouter une immobilisation",
+     "sorte": "affiche",
+     "cible": "N11.8 · Immobilisations",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-ajouter-une-immobilisation.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "N11.8 · Immobilisations",
+     "partie_cible": "societe/immobilisations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.8-ajouter-une-immobilisation.html"
+    },
+    {
+     "libelle": "Retour à la liste",
+     "sorte": "mène à",
+     "cible": "N11.8 · Immobilisations",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-apercu-pdf-plan-amortissement-immobilisation.html"
+    },
+    {
+     "libelle": "Sortir ou céder",
+     "sorte": "mène à",
+     "cible": "N11.8 · Immobilisations",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-apercu-pdf-plan-amortissement-immobilisation.html"
+    },
+    {
+     "libelle": "Télécharger le plan",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-apercu-pdf-plan-amortissement-immobilisation.html"
+    },
+    {
+     "libelle": "Télécharger le tableau des immobilisations",
+     "sorte": "affiche",
+     "cible": "N11.8 · Aperçu du PDF · tableau des immobilisations · PILIQI",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-apercu-pdf-tableau-immobilisations-amortissement.html"
+    },
+    {
+     "libelle": "Télécharger le plan",
+     "sorte": "mène à",
+     "cible": "N11.8 · Aperçu du PDF · plan d’amortissement · PILIQI",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-immobilisation-fiche.html"
+    },
+    {
+     "libelle": "CHG-2027-00036",
+     "sorte": "mène à",
+     "cible": "E10.1 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-11/N11.8-immobilisation-imprimante.html"
+    },
+    {
+     "libelle": "Télécharger le tableau des immobilisations",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html"
+    },
+    {
+     "libelle": "Postes de caisse · Paris 11e",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html"
+    },
+    {
+     "libelle": "Postes de caisse · Montreuil",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html"
+    },
+    {
+     "libelle": "Serveur et sauvegarde",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html"
+    },
+    {
+     "libelle": "Comptoirs et mobilier de Vincennes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html"
+    },
+    {
+     "libelle": "Vitrines et mobilier · Montreuil",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html"
+    },
+    {
+     "libelle": "Banc de réparation et outillage",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html"
+    },
+    {
+     "libelle": "Imprimante d’étiquettes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-11-N11.8-immobilisations-administrateur.html"
+    },
+    {
+     "libelle": "Enregistrer la cession",
+     "sorte": "mène à",
+     "cible": "N11.8 · Immobilisations",
+     "partie_cible": "societe/immobilisations",
+     "zone": "fenetre",
+     "premiere_page": "images-module-11/N11.8-sortir-ou-ceder.html"
+    },
+    {
+     "libelle": "Agencement de l’établissement de Vincennes",
+     "sorte": "mène à",
+     "cible": "N11.8 · Serveur et sauvegarde",
+     "partie_cible": "societe/immobilisations",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-11-N11.8-immobilisations-administrateur.html"
+    }
+   ]
+  }
+ ]
+}

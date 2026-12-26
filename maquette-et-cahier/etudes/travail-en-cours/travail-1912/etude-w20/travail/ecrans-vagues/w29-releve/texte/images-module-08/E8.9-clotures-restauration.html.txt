@@ -1,0 +1,132 @@
+Clôtures de caisse
+Annotation de maquette · ne se code pas
+Ajout · E8.9 · Sur « Clôtures de caisse » d'un établissement « Restauration », selon Q8.2 : les tables encore ouvertes à la clôture du jour sont abandonnées et comptées ici ; chacune s'inscrit au journal.
+Q8.2 , recommandation appliquée (a) : une table est un panier mis en attente, nommé par son numéro, plusieurs à la fois, repris par tout vendeur de l'établissement ; « Imprimer l'addition » imprime « Addition provisoire, ne vaut pas ticket » et s'inscrit au journal des événements ; l'encaissement de la table émet le ticket ; à la clôture du jour, une table encore ouverte est abandonnée et inscrite au journal (règle : caisse-et-clotures.md , « Tables d'un établissement « Restauration »).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lyon · Presqu'île
+LP Lyon · Presqu'île MOBILE EXPRESS · LYP
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Clôturer la journée
+Aujourd'hui Ouverte Clôture automatique planifiée à minuit
+Clôtures 54 Dernière : 02/12/2027
+Ce mois-ci 5 635,63 € 2 journées clôturées
+Clôtures automatiques 11 Faites à minuit, sans personne
+Tables abandonnées 1 À la clôture du 02/12/2027, inscrite au journal
+Clôturée
+Toutes
+Par une personne
+Automatiquement
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Journée ↓
+Ventes ↕
+Avoirs ↕
+Total TTC ↕
+Encaissé ↕
+Clôturée par ↕
+Actions
+Z-LYP-2027-0258
+02/12/2027
+23 tickets
+0
+2 657,71 €
+2 657,71 €
+Automatique, à minuit
+Z-LYP-2027-0257
+01/12/2027
+20 tickets
+0
+2 977,92 €
+2 977,92 €
+H. Perrin
+Z-LYP-2027-0256
+30/11/2027
+21 tickets
+0
+1 976,01 €
+1 976,01 €
+H. Perrin
+Z-LYP-2027-0255
+29/11/2027
+4 tickets
+0
+1 430,71 €
+1 430,71 €
+Automatique, à minuit
+Z-LYP-2027-0254
+27/11/2027
+18 tickets
+0
+2 404,30 €
+2 522,34 €
+H. Perrin
+Z-LYP-2027-0253
+26/11/2027
+10 tickets
+0
+2 405,21 €
+2 577,41 €
+H. Perrin
+Z-LYP-2027-0252
+25/11/2027
+16 tickets
+0
+1 989,02 €
+1 989,02 €
+Automatique, à minuit
+Z-LYP-2027-0251
+24/11/2027
+2 tickets · 1 facture
+0
+1 995,70 €
+2 739,30 €
+H. Perrin
+Affichage de 1 à 8 sur 8 résultats Total TTC : 105 993,81 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

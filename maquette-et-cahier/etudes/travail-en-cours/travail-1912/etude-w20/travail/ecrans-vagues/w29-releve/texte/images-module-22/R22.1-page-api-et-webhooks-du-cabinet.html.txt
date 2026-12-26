@@ -1,0 +1,70 @@
+Page « API et webhooks » du cabinet
+Annotation de maquette · ne se code pas
+Modernisé · Page « API et webhooks » de l'espace du cabinet (Claire D., propriétaire), bornée à la société du cabinet : « Les dossiers de vos clients ne sont pas ouverts à l'API. ».
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · phrase « Les dossiers de vos clients ne sont pas ouverts à l'API. » en tête de la page (api-et-webhooks.md l. 36).
+Ajout · la même page que celle de la société (N22.1), limitée aux jetons et adresses du cabinet : aucun dossier, aucune production, aucun lien, rien d'un client (api-et-webhooks.md l. 36).
+Ajout · rappel de la caisse en bas de l'onglet « Jetons » (api-et-webhooks.md l. 32).
+D1 · le cabinet crée ses jetons sur sa propre société ; le cabinet lié à une société cliente n'a aucun jeton sur elle (api-et-webhooks.md l. 36).
+Données fixes · Cabinet Exemple (SIREN 009 900 119), Claire D., jeton « Facturation des honoraires » inventé ; le texte de la phrase est celui de l'étude 22 (R22.1).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+API et webhooks
+Un jeton permet à un outil (site de vente, logiciel de gestion) de lire ou d'écrire dans PILIQI à votre nom. Un webhook prévient cet outil quand un document change.
+Documentation de l'API Créer un jeton
+Jetons
+Webhooks
+Conditions d'utilisation
+Les dossiers de vos clients ne sont pas ouverts à l'API. Les jetons et les adresses de cette page ne valent que pour la société du cabinet et ses établissements : jamais pour vos dossiers, votre production, vos liens ni rien d'un client.
+Tous
+Actifs
+Près d'expirer
+Expirés
+Révoqués
+Jeton
+Portée
+Créé par
+Expire le
+Dernière utilisation
+État
+Facturation des honoraires
+pq1_7d31… · Clients, factures
+Cabinet Exemple · siège
+Claire D.
+18/02/2028
+02/12/2027 à 18:44
+Actif
+La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat.
+i
+PILIQI ne couvre que ce qui est enregistré dans PILIQI et n'écrit jamais qu'un outil est « dispensé » ni « conforme » (BOI-TVA-DECLA-30-10-30, § 40 et 280).

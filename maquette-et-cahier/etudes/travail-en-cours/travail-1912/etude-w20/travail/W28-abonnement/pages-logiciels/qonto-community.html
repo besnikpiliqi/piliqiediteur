@@ -1,0 +1,1739 @@
+<!DOCTYPE html>
+<html class='scroll-smooth' lang='fr'>
+<head>
+<!-- Hotwire - Custom Event -->
+<script>
+  // There is no inbuilt 'turbo:after-stream-render' event in Hotwire, so we first write a custom one here and mount it
+  const afterRenderEvent = new Event('turbo:after-stream-render');
+  document.addEventListener('turbo:before-stream-render', (event) => {
+    const originalRender = event.detail.render
+
+    event.detail.render = (streamElement) => {
+      originalRender(streamElement).then(() => document.dispatchEvent(afterRenderEvent));
+    }
+  })
+</script>
+
+<!-- Segment - Analytics -->
+<script>
+  !function(){
+    var i="analytics",analytics=window[i]=window[i]||[];if(!analytics.initialize)if(analytics.invoked)window.console&&console.error&&console.error("Segment snippet included twice.");else{analytics.invoked=!0;analytics.methods=["trackSubmit","trackClick","trackLink","trackForm","pageview","identify","reset","group","track","ready","alias","debug","page","screen","once","off","on","addSourceMiddleware","addIntegrationMiddleware","setAnonymousId","addDestinationMiddleware","register"];analytics.factory=function(e){return function(){if(window[i].initialized)return window[i][e].apply(window[i],arguments);var n=Array.prototype.slice.call(arguments);if(["track","screen","alias","group","page","identify"].indexOf(e)>-1){var c=document.querySelector("link[rel='canonical']");n.push({__t:"bpc",c:c&&c.getAttribute("href")||void 0,p:location.pathname,u:location.href,s:location.search,t:document.title,r:document.referrer})}n.unshift(e);analytics.push(n);return analytics}};for(var n=0;n<analytics.methods.length;n++){var key=analytics.methods[n];analytics[key]=analytics.factory(key)}analytics.load=function(key,n){var t=document.createElement("script");t.type="text/javascript";t.async=!0;t.setAttribute("data-global-segment-analytics-key",i);t.src="https://cdn.segment.com/analytics.js/v1/" + key + "/analytics.min.js";var r=document.getElementsByTagName("script")[0];r.parentNode.insertBefore(t,r);analytics._loadOptions=n};analytics._writeKey="SOURCE-API-KEY";;analytics.SNIPPET_VERSION="5.2.0";
+    analytics.load("CznPpYlGojKVbA3OWaY7LpRWtWPIbQbN");
+  }}();
+</script>
+
+<!-- Didomi - GDPR Consent Management Platform -->
+<script type="text/javascript">
+  // Set GDPR to apply globally
+  window.gdprAppliesGlobally = true;
+
+  (function() {
+    // Create an iframe for TCF API communication
+    function createTcfApiFrame(frameName) {
+      if (!window.frames[frameName]) {
+        if (document.body && document.body.firstChild) {
+          var body = document.body;
+          var iframe = document.createElement("iframe");
+          iframe.style.display = "none";
+          iframe.name = frameName;
+          iframe.title = frameName;
+          body.insertBefore(iframe, body.firstChild);
+        } else {
+          setTimeout(function() {
+            createTcfApiFrame(frameName);
+          }, 5);
+        }
+      }
+    }
+
+    // Initialize TCF API handler
+    function initTcfApi(apiName, bufferName, callName, returnName, customCallback) {
+      function apiHandler(command, parameter, callback, version) {
+        if (typeof callback !== "function") {
+          return;
+        }
+
+        if (!window[bufferName]) {
+          window[bufferName] = [];
+        }
+
+        var isHandled = false;
+        if (customCallback) {
+          isHandled = customCallback(command, parameter, callback);
+        }
+
+        if (!isHandled) {
+          window[bufferName].push({
+            command: command,
+            parameter: parameter,
+            callback: callback,
+            version: version
+          });
+        }
+      }
+
+      apiHandler.stub = true;
+
+      function messageHandler(event) {
+        if (!window[apiName] || window[apiName].stub !== true) {
+          return;
+        }
+
+        if (!event.data) {
+          return;
+        }
+
+        var isString = typeof event.data === "string";
+        var eventData;
+
+        try {
+          eventData = isString ? JSON.parse(event.data) : event.data;
+        } catch (error) {
+          return;
+        }
+
+        if (eventData[callName]) {
+          var call = eventData[callName];
+          window[apiName](
+            call.command,
+            call.parameter,
+            function(returnValue, success) {
+              var response = {};
+              response[returnName] = {
+                returnValue: returnValue,
+                success: success,
+                callId: call.callId
+              };
+              event.source.postMessage(
+                isString ? JSON.stringify(response) : response,
+                "*"
+              );
+            },
+            call.version
+          );
+        }
+      }
+
+      if (typeof window[apiName] !== "function") {
+        window[apiName] = apiHandler;
+
+        if (window.addEventListener) {
+          window.addEventListener("message", messageHandler, false);
+        } else {
+          window.attachEvent("onmessage", messageHandler);
+        }
+      }
+    }
+
+    // Initialize TCF API
+    initTcfApi(
+      "__tcfapi",
+      "__tcfapiBuffer",
+      "__tcfapiCall",
+      "__tcfapiReturn"
+    );
+
+    // Create the TCF API locator frame
+    createTcfApiFrame("__tcfapiLocator");
+
+    // Load Didomi SDK
+    (function(didomiToken) {
+      var script = document.createElement("script");
+      script.id = "spcloader";
+      script.type = "text/javascript";
+      script.async = true;
+      script.src = "https://sdk.privacy-center.org/" + didomiToken + "/loader.js?target=" + document.location.hostname;
+      script.charset = "utf-8";
+
+      var firstScript = document.getElementsByTagName("script")[0];
+      firstScript.parentNode.insertBefore(script, firstScript);
+    })("99e8835d-ab08-4716-a9f3-47e233bc25bf");
+  })();
+</script>
+
+<title>Devenir partenaire Qonto | Qonto Community</title>
+<meta content='Vous souhaitez recommander Qonto ? Postulez à notre programme d&#39;affiliation !Les avantages du programme d&#39;affiliation QontoNous aimons travailler avec des annonceurs influents, dans des univers trè...' name='description'>
+<meta content='Devenir partenaire Qonto | Qonto Community' property='og:title'>
+<meta content='Vous souhaitez recommander Qonto ? Postulez à notre programme d&#39;affiliation !Les avantages du programme d&#39;affiliation QontoNous aimons travailler avec des annonceurs influents, dans des univers trè...' property='og:description'>
+<meta content='https://qonto.com/blog/images/asset/4619/image/a3707b7dfec81eac12e6173362bde242.png' property='og:image'>
+<meta content='https://qonto.com/blog/images/asset/4619/image/a3707b7dfec81eac12e6173362bde242.png' property='og:image:secure_url'>
+<meta content='Qonto Community' property='og:site_name'>
+<meta content='article' property='og:type'>
+<meta content='https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto' property='og:url'>
+<meta content='fr_FR' property='og:locale'>
+<meta content='Alice Paul' property='author'>
+<meta content='https://fr-fr.facebook.com/getqonto/' property='article:publisher'>
+<meta content='FinTech' property='article:section'>
+<meta content='2025-09-30 09:41:57 +0200' property='og:updated_time'>
+<meta content='2025-09-30 09:41:57 +0200' property='article:modified_time'>
+<meta content='summary_large_image' name='twitter:card'>
+<meta content='Devenir partenaire Qonto | Qonto Community' name='twitter:title'>
+<meta content='Vous souhaitez recommander Qonto ? Postulez à notre programme d&#39;affiliation !Les avantages du programme d&#39;affiliation QontoNous aimons travailler avec des annonceurs influents, dans des univers trè...' name='twitter:description'>
+<meta content='https://qonto.com/blog/images/asset/4619/image/a3707b7dfec81eac12e6173362bde242.png' name='twitter:image'>
+<meta content='@getqonto' name='twitter:site'>
+
+<meta content='width=device-width, initial-scale=1, maximum-scale=1' name='viewport'>
+<link href='https://cdn.jsdelivr.net/npm/bootstrap-icons@1.8.1/font/bootstrap-icons.css' rel='stylesheet'>
+<link rel="canonical" href="https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto">
+<meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="bQQQNB6chtAvhcIwm9ktTSMT8NhSOg9Tcl2vrAziWrzp3DAVJmKk057jZmGq4GsYImYcMzvKDjznfeSzAuNNaQ" />
+
+<link rel="icon" type="image/x-icon" href="/assets/qonto-logo-round-8ddb699c0620bd4d8c252e5caa3df6d0b29ba8126d76f8670618a0c9f167474b.svg" />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css" data-turbo-track="reload" />
+<link href='https://cdnjs.cloudflare.com/ajax/libs/slim-select/2.8.2/slimselect.min.css' rel='stylesheet'>
+<link rel="stylesheet" href="/assets/tailwind-55215331d8d9ba5efdcfb02cf37b964d02b368090b165b02c34c14b09ec5042f.css" data-turbo-track="reload" />
+<link rel="stylesheet" href="/assets/application-8e4f08559d8689dd8304a8cc7617798672554939369e8536c3a8371eae6e5056.css" data-turbo-track="reload" />
+<script type="importmap" data-turbo-track="reload">{
+  "imports": {
+    "application": "/assets/application-37f365cbecf1fa2810a8303f4b6571676fa1f9c56c248528bc14ddb857531b95.js",
+    "@hotwired/turbo-rails": "/assets/turbo.min-b86d83036ff04169e5bf3ebbc82e0ad528456259e47091b448f41a3cadabdb40.js",
+    "@hotwired/stimulus": "/assets/stimulus.min-dd364f16ec9504dfb72672295637a1c8838773b01c0b441bd41008124c407894.js",
+    "@hotwired/stimulus-loading": "/assets/stimulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js",
+    "lodash.debounce": "https://ga.jspm.io/npm:lodash.debounce@4.0.8/index.js",
+    "stimulus-notification": "/assets/stimulus-notification-a14bc6758570491e272ead3eb563aab2d145300f4cd403aeaac977cc093b1b5c.js",
+    "hotkeys-js": "/assets/hotkeys-js-2d6141869401623a9ac28ea1f8a85cde936277a980b4e7880d075e41919d7add.js",
+    "stimulus-use": "/assets/stimulus-use-8b0ae74337c38828f34f74e6e7a8eef10090e122ab782d33db0efbec84f3d6d4.js",
+    "stimulus-autocomplete": "https://ga.jspm.io/npm:stimulus-autocomplete@3.0.2/src/autocomplete.js",
+    "swiper": "https://ga.jspm.io/npm:swiper@11.0.3/swiper.mjs",
+    "swiper/modules": "https://ga.jspm.io/npm:swiper@11.0.3/modules/index.mjs",
+    "@lottiefiles/lottie-player": "https://cdn.jsdelivr.net/npm/@lottiefiles/lottie-player@1.6.0/dist/lottie-player.esm.js",
+    "slim-select": "https://cdnjs.cloudflare.com/ajax/libs/slim-select/2.8.2/slimselect.es.min.js",
+    "flatpickr": "/assets/flatpickr-ccb36f17c0c654f44cca01322dcaa8ba638860dd2915c34c99b519c044f3b882.js",
+    "@tiptap/core": "/assets/@tiptap--core-f92d77f1e48af3d218b8408eb29ac60ff07d56349043f1db5b2437ff7d6b7671.js",
+    "@tiptap/starter-kit": "/assets/@tiptap--starter-kit-f2333915229299ff7bb2dbd2422b42346dd8fc5b0ddc919b2b6c5d0cd5b9923f.js",
+    "@tiptap/extension-link": "/assets/@tiptap--extension-link-151c7af1436873ee68eef7b5fc4f1c31d7d517d6d9e66024bed71c859a05b502.js",
+    "@tiptap/extension-image": "/assets/@tiptap--extension-image-c54f2b870fef1e3863a1649c9a12148d95a620a44fd3a8aaeab0c13c92078d35.js",
+    "@tiptap/extension-youtube": "/assets/@tiptap--extension-youtube-c3d6f9ba714c889b135cde121178a3da0c43585c3546cf03b3468b3b9d821d45.js",
+    "@tiptap/extension-mention": "/assets/@tiptap--extension-mention-61b68b8509e21308eca710529ef8041b009a060735d5d0d6f6e20a47ab6b0164.js",
+    "tippy.js": "/assets/tippy.js-2220bce874192d84512f22bf384e85508f8fc92dfd511b52fb85816c6372f628.js",
+    "@popperjs/core": "/assets/@popperjs--core-0ba4121eb1ce0243c61eba2aaf7148ccb148462159ff2c2396f1fd6431742e43.js",
+    "@tiptap/extension-blockquote": "/assets/@tiptap--extension-blockquote-eabd94253e6d26bc68646c88b9df7e96dcfd74ea065b6568f0f13d9d5e23947d.js",
+    "@tiptap/extension-bold": "/assets/@tiptap--extension-bold-6514ef35b10cfe3f89f1fe4e3e66ee40fa31f7d54063f3804845b6f36bdc60c9.js",
+    "@tiptap/extension-bullet-list": "/assets/@tiptap--extension-bullet-list-9e36eb39c8f5e0f684441d7f611f2ba74fd959001870a7ba08b1f0942d53c7f5.js",
+    "@tiptap/extension-code": "/assets/@tiptap--extension-code-d49c5ccfdb36f0681ed568c5a94363f8b637215af03b4a7d63a5c3aa14057f4b.js",
+    "@tiptap/extension-code-block": "/assets/@tiptap--extension-code-block-2af480efba30eb28a42d2714a1cf3cd9515d8559ed2a8e2ebbcf6b7a592c9fef.js",
+    "@tiptap/extension-document": "/assets/@tiptap--extension-document-2bd77487450aeab89084e4eff6ddb883c88cecc13325a52dfe38a3c53af63c10.js",
+    "@tiptap/extension-dropcursor": "/assets/@tiptap--extension-dropcursor-d4ad02ea063445198aaf738f790e20a47335720690cac353e93d9e841e01f07b.js",
+    "@tiptap/extension-gapcursor": "/assets/@tiptap--extension-gapcursor-fe0173f7d2a4e04920f9e773de14a8f393a4b3e922ffa919d8571a8bd59461e4.js",
+    "@tiptap/extension-hard-break": "/assets/@tiptap--extension-hard-break-3b6399209033f6f4a92830a61bcf93df3d425ce725b40af3582ff7ad6a4ff828.js",
+    "@tiptap/extension-heading": "/assets/@tiptap--extension-heading-01a3c292c1e76fff4bcd5fce6830dcbee0364b47dabc9402f938c845890d508b.js",
+    "@tiptap/extension-history": "/assets/@tiptap--extension-history-20da3b1a78bdc08f9e9127b158c55d02a98c7c1d18a0dec96d71879a1f7a9602.js",
+    "@tiptap/extension-horizontal-rule": "/assets/@tiptap--extension-horizontal-rule-ebe137e20788253d37edab88a71b1abb37232d0eae0898343749ce7cc1c065c7.js",
+    "@tiptap/extension-italic": "/assets/@tiptap--extension-italic-5c10b0518b24d30ff5acf66edf369c5e8b94513fb332c2204f9e39fd21a0932d.js",
+    "@tiptap/extension-list-item": "/assets/@tiptap--extension-list-item-b65dec3ac90a9cb818adf219dcfc1c63ea01857ec601922bfcaf40d8bdf4dc0b.js",
+    "@tiptap/extension-ordered-list": "/assets/@tiptap--extension-ordered-list-36c90c97fdaf485e21536115346c7402ef938da8270ade9c94363245eb183f60.js",
+    "@tiptap/extension-paragraph": "/assets/@tiptap--extension-paragraph-e3a0e77275cd923decbdd25c3e950a54cb22375dddf575d784582ba0f9f210e6.js",
+    "@tiptap/extension-strike": "/assets/@tiptap--extension-strike-fcb19dd6295b1cb0fbc4b28d42afbe0d64c88c9f1836e7f8298e16a58a8d10dc.js",
+    "@tiptap/extension-text": "/assets/@tiptap--extension-text-8545989163770341149d04acdd06c426765a283d29626bfa1633503873066326.js",
+    "@tiptap/pm/commands": "/assets/@tiptap--pm--commands-5bd8b8c341a064771de647813678c313bdf52d132211aec201b140907ce9b258.js",
+    "@tiptap/pm/dropcursor": "/assets/@tiptap--pm--dropcursor-48fc3b82cc8eb5424f2fce76b029b3ae547c1c23f1bb9194663c130916c6e5ff.js",
+    "@tiptap/pm/gapcursor": "/assets/@tiptap--pm--gapcursor-cc4b8a58f4a9409877d11a36ae7c0131f95fd9a7e789256488fc9e0fb08be03f.js",
+    "@tiptap/pm/history": "/assets/@tiptap--pm--history-6e522edd00c920c0217ddf8704c94609e8c4eb2654ccaf786f95057bfac7acdd.js",
+    "@tiptap/pm/keymap": "/assets/@tiptap--pm--keymap-4e081166dc9b0b77c42585982c6611d3cc4a52e7b8f2627d8bd385037bd22efa.js",
+    "@tiptap/pm/model": "/assets/@tiptap--pm--model-638cfa1da8a158432879e6594955e8e7f621ee56c9809c7c3dbb612fb0ed775a.js",
+    "@tiptap/pm/schema-list": "/assets/@tiptap--pm--schema-list-5fb26cd1a3b9c72db87e370bee40de80ca3cae7378a44b1dd6252e4d43c75119.js",
+    "@tiptap/pm/state": "/assets/@tiptap--pm--state-947d0edcdf18089d0d1253293d29dd46debd16d19265071d3ef95a3d117c7a27.js",
+    "@tiptap/pm/transform": "/assets/@tiptap--pm--transform-c6d13cadd02898fc1b44be89348b04908fa2a15b040763c101fada3b0f3f4013.js",
+    "@tiptap/pm/view": "/assets/@tiptap--pm--view-9232d554c892fdcf31f2c1952c45c7d686366e7cd239527d68969a82da1a9931.js",
+    "@tiptap/suggestion": "/assets/@tiptap--suggestion-d4a2496df0798dafac9678f081bbbdc8ae759ce0262dbec3acd0b6c82fe1c018.js",
+    "linkifyjs": "/assets/linkifyjs-ab96b2cf94f5b8a9e45c1466bd146e0431ccb99e60eea8cb8b05e3f4b9613c68.js",
+    "orderedmap": "/assets/orderedmap-6d9c0bfb5679e534b5048536855c9e764807c1114867bc9226d2f1e2741d1050.js",
+    "prosemirror-commands": "/assets/prosemirror-commands-02744d68b9da7dcd04646a97d597a7fa4db9a00c16f2311f81cea934b5c5312d.js",
+    "prosemirror-dropcursor": "/assets/prosemirror-dropcursor-d38da429c83d3c211fb4ad0ab4aefcf2ec0ba6c5336e2e713411f1758468e7b2.js",
+    "prosemirror-gapcursor": "/assets/prosemirror-gapcursor-869cd9a909ba5431ff7fda3bea7e7ea3e51349f3294d8e70656463a8869c55a4.js",
+    "prosemirror-history": "/assets/prosemirror-history-fc1f3ff9a617b243c1d2d86957016200660cd99932548ef80f50cedded1d5c8a.js",
+    "prosemirror-keymap": "/assets/prosemirror-keymap-6716e40519fb5b421e96fcaabd40d31d59ee6641f70984b6aaf46c96e311cb03.js",
+    "prosemirror-model": "/assets/prosemirror-model-54816837ab48b0c1cd39154edb8c5bc21fc503efe5f97c84ef5e9cfda4dcad2d.js",
+    "prosemirror-schema-list": "/assets/prosemirror-schema-list-92e20efd8ab93b95f1e1ece514e6f4146f515253ee36c3c2e0e2184f292449d0.js",
+    "prosemirror-state": "/assets/prosemirror-state-4fa6ec51604b8da49d34a0ed8e3fe6deedc1cffc297cdd11de179a260eaaf3aa.js",
+    "prosemirror-transform": "/assets/prosemirror-transform-c4c98adccb5d901e4bc677b288d2ecb553d1c0089b8a10ae5d9478cdd862923d.js",
+    "prosemirror-view": "/assets/prosemirror-view-e4b81089227fdd253a69b172f815f9a675187b98c6b9025c2dc7faaa8ec16f94.js",
+    "rope-sequence": "/assets/rope-sequence-6b59386dc9a4df7939efcf0b0e57e733df885e20686c895a5bbce8950d2d03f6.js",
+    "w3c-keyname": "/assets/w3c-keyname-bb2ec36849bd240d06b703c5c45689cb643931adf77c06c4838f7e58137b7887.js",
+    "controllers/accordion_controller": "/assets/controllers/accordion_controller-b9b9c92bff00d29a8ebc0a2a18ba1832a6b3ea974c3bd98e903ae92673caa712.js",
+    "controllers/application": "/assets/controllers/application-c4c2e1c8202586f87205411fdbd00c0d1286f1e6ee8173b07e6c87df00eba508.js",
+    "controllers/button_proxy_controller": "/assets/controllers/button_proxy_controller-a83f8957baa743f1e2bb641b5eac099d4b2b627d8bdcbd4fa8f46a06a20a9bcb.js",
+    "controllers/categories_swiper_controller": "/assets/controllers/categories_swiper_controller-08ab84e976977f7af912d643c7cae8769b4c6f88e51ba2cfb79a62b9e103d844.js",
+    "controllers/category_form_controller": "/assets/controllers/category_form_controller-fe6f1193bad9fe037a505c142e29172e21096c6a6fcd5736d4a213b4e5bc7b3d.js",
+    "controllers/clipboard_controller": "/assets/controllers/clipboard_controller-36f94d7d701608b38ecd66be852298d1d7ef2976da9fa42b006f61bc6604d08f.js",
+    "controllers/community_category_controller": "/assets/controllers/community_category_controller-248474f6caa88536361c10457520f48d2d9fc68dfc0cafb3244306dd61b90ea3.js",
+    "controllers/datepicker_controller": "/assets/controllers/datepicker_controller-e0bb0c7393c1acd46bf3c2dfc1c4c3cc128bcc26d41b80fec3a11a9b8fb20735.js",
+    "controllers/fade_in_controller": "/assets/controllers/fade_in_controller-ab09bf217afc1bbf8161442bedc29c263b5b47de646a9933a2e0ec511a0bf3a6.js",
+    "controllers/form_controller": "/assets/controllers/form_controller-aed5377b8b1556fa8581b77200d6b54b89fd0ff82b440706628e851804b4c5a1.js",
+    "controllers/gate_content_controller": "/assets/controllers/gate_content_controller-b5a9c5c27f1a82a38545bdec0135364f85b23d79bbe16a1f6d4f29d6eba80de6.js",
+    "controllers/hide_element_controller": "/assets/controllers/hide_element_controller-4c14a9cf8d833487e6e78ee6ae8ed98b9b809f9b373a3d44cfa8bc0607c84736.js",
+    "controllers": "/assets/controllers/index-2db729dddcc5b979110e98de4b6720f83f91a123172e87281d5a58410fc43806.js",
+    "controllers/load_recaptcha_v2_controller": "/assets/controllers/load_recaptcha_v2_controller-af3bc1055c11895b0fde9ed8431cb5d906998e32af169ac6cc786446f2ef1137.js",
+    "controllers/lottie_player_controller": "/assets/controllers/lottie_player_controller-03d3adc9f4573723826afdb450e50d338a2d3dff12032371d2a18afec225b74c.js",
+    "controllers/mobile_menu_controller": "/assets/controllers/mobile_menu_controller-8c21621997a6afe80a48b5d51f43ef7ea415cc45afe5ee2d457a22819daa2da3.js",
+    "controllers/modal_controller": "/assets/controllers/modal_controller-44a87129d66de7084577963920ac6af73f04e5e85e0a152e23fa5f51a8473276.js",
+    "controllers/prevent_leaving_page_controller": "/assets/controllers/prevent_leaving_page_controller-fa44409116a3d727424323afecaf2db0c9dc087d33c1d74cb735ef2d5dce8dba.js",
+    "controllers/reset_form_controller": "/assets/controllers/reset_form_controller-232a594cc559b006e5e0d2fbb3181e679503bb70e881d56faec405d9be61e46b.js",
+    "controllers/reveal_controller": "/assets/controllers/reveal_controller-8fc8d2d4d363e0f1261d72117b9a2a7a183906bbca53471027f565a161d5097e.js",
+    "controllers/scroll_anim_controller": "/assets/controllers/scroll_anim_controller-dc5c3fbb3f089082031df8e1d5168716b44cec9f29180e8158f372d479cdd699.js",
+    "controllers/scroll_to_controller": "/assets/controllers/scroll_to_controller-adc6832a5409921f8452f4d814bc0975a9d8fa6957ece92977d165eeab1f7755.js",
+    "controllers/searchbar_controller": "/assets/controllers/searchbar_controller-f6f773c04aabca8f31686b65b1edeafd78656154f7896a71b870fcc3ffe38747.js",
+    "controllers/slim_select_controller": "/assets/controllers/slim_select_controller-ca5bdf8f81f74905b118006c8115aeec3ec2372031240fe7990e9d257de80bf5.js",
+    "controllers/swiper_controller": "/assets/controllers/swiper_controller-2e1533da144436c5e1eb8543184389fb504e9e069c3845f35f4ecf5ef2d80be3.js",
+    "controllers/tiptap_controller": "/assets/controllers/tiptap_controller-14aa2695d12b9ae937f6f8ed672f3ff1f8f9c846a97e500969ce2508b22c61b9.js",
+    "controllers/toggle_hidden_controller": "/assets/controllers/toggle_hidden_controller-51e800c600fe0b303568c21f4afb0af2d045ff3d125917d23030e84694283204.js",
+    "controllers/vote_controller": "/assets/controllers/vote_controller-a288e79bb152127299fc599c288ca7b9ca85eb6735bf9dc33bbf9932b34ade39.js"
+  }
+}</script>
+<link rel="modulepreload" href="/assets/application-37f365cbecf1fa2810a8303f4b6571676fa1f9c56c248528bc14ddb857531b95.js">
+<link rel="modulepreload" href="/assets/turbo.min-b86d83036ff04169e5bf3ebbc82e0ad528456259e47091b448f41a3cadabdb40.js">
+<link rel="modulepreload" href="/assets/stimulus.min-dd364f16ec9504dfb72672295637a1c8838773b01c0b441bd41008124c407894.js">
+<link rel="modulepreload" href="/assets/stimulus-loading-3576ce92b149ad5d6959438c6f291e2426c86df3b874c525b30faad51b0d96b3.js">
+<link rel="modulepreload" href="https://ga.jspm.io/npm:lodash.debounce@4.0.8/index.js">
+<link rel="modulepreload" href="/assets/stimulus-notification-a14bc6758570491e272ead3eb563aab2d145300f4cd403aeaac977cc093b1b5c.js">
+<link rel="modulepreload" href="/assets/hotkeys-js-2d6141869401623a9ac28ea1f8a85cde936277a980b4e7880d075e41919d7add.js">
+<link rel="modulepreload" href="/assets/stimulus-use-8b0ae74337c38828f34f74e6e7a8eef10090e122ab782d33db0efbec84f3d6d4.js">
+<link rel="modulepreload" href="https://ga.jspm.io/npm:stimulus-autocomplete@3.0.2/src/autocomplete.js">
+<link rel="modulepreload" href="https://ga.jspm.io/npm:swiper@11.0.3/swiper.mjs">
+<link rel="modulepreload" href="https://ga.jspm.io/npm:swiper@11.0.3/modules/index.mjs">
+<link rel="modulepreload" href="https://cdn.jsdelivr.net/npm/@lottiefiles/lottie-player@1.6.0/dist/lottie-player.esm.js">
+<link rel="modulepreload" href="https://cdnjs.cloudflare.com/ajax/libs/slim-select/2.8.2/slimselect.es.min.js">
+<link rel="modulepreload" href="/assets/flatpickr-ccb36f17c0c654f44cca01322dcaa8ba638860dd2915c34c99b519c044f3b882.js">
+<link rel="modulepreload" href="/assets/@tiptap--core-f92d77f1e48af3d218b8408eb29ac60ff07d56349043f1db5b2437ff7d6b7671.js">
+<link rel="modulepreload" href="/assets/@tiptap--starter-kit-f2333915229299ff7bb2dbd2422b42346dd8fc5b0ddc919b2b6c5d0cd5b9923f.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-link-151c7af1436873ee68eef7b5fc4f1c31d7d517d6d9e66024bed71c859a05b502.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-image-c54f2b870fef1e3863a1649c9a12148d95a620a44fd3a8aaeab0c13c92078d35.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-youtube-c3d6f9ba714c889b135cde121178a3da0c43585c3546cf03b3468b3b9d821d45.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-mention-61b68b8509e21308eca710529ef8041b009a060735d5d0d6f6e20a47ab6b0164.js">
+<link rel="modulepreload" href="/assets/tippy.js-2220bce874192d84512f22bf384e85508f8fc92dfd511b52fb85816c6372f628.js">
+<link rel="modulepreload" href="/assets/@popperjs--core-0ba4121eb1ce0243c61eba2aaf7148ccb148462159ff2c2396f1fd6431742e43.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-blockquote-eabd94253e6d26bc68646c88b9df7e96dcfd74ea065b6568f0f13d9d5e23947d.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-bold-6514ef35b10cfe3f89f1fe4e3e66ee40fa31f7d54063f3804845b6f36bdc60c9.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-bullet-list-9e36eb39c8f5e0f684441d7f611f2ba74fd959001870a7ba08b1f0942d53c7f5.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-code-d49c5ccfdb36f0681ed568c5a94363f8b637215af03b4a7d63a5c3aa14057f4b.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-code-block-2af480efba30eb28a42d2714a1cf3cd9515d8559ed2a8e2ebbcf6b7a592c9fef.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-document-2bd77487450aeab89084e4eff6ddb883c88cecc13325a52dfe38a3c53af63c10.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-dropcursor-d4ad02ea063445198aaf738f790e20a47335720690cac353e93d9e841e01f07b.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-gapcursor-fe0173f7d2a4e04920f9e773de14a8f393a4b3e922ffa919d8571a8bd59461e4.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-hard-break-3b6399209033f6f4a92830a61bcf93df3d425ce725b40af3582ff7ad6a4ff828.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-heading-01a3c292c1e76fff4bcd5fce6830dcbee0364b47dabc9402f938c845890d508b.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-history-20da3b1a78bdc08f9e9127b158c55d02a98c7c1d18a0dec96d71879a1f7a9602.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-horizontal-rule-ebe137e20788253d37edab88a71b1abb37232d0eae0898343749ce7cc1c065c7.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-italic-5c10b0518b24d30ff5acf66edf369c5e8b94513fb332c2204f9e39fd21a0932d.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-list-item-b65dec3ac90a9cb818adf219dcfc1c63ea01857ec601922bfcaf40d8bdf4dc0b.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-ordered-list-36c90c97fdaf485e21536115346c7402ef938da8270ade9c94363245eb183f60.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-paragraph-e3a0e77275cd923decbdd25c3e950a54cb22375dddf575d784582ba0f9f210e6.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-strike-fcb19dd6295b1cb0fbc4b28d42afbe0d64c88c9f1836e7f8298e16a58a8d10dc.js">
+<link rel="modulepreload" href="/assets/@tiptap--extension-text-8545989163770341149d04acdd06c426765a283d29626bfa1633503873066326.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--commands-5bd8b8c341a064771de647813678c313bdf52d132211aec201b140907ce9b258.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--dropcursor-48fc3b82cc8eb5424f2fce76b029b3ae547c1c23f1bb9194663c130916c6e5ff.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--gapcursor-cc4b8a58f4a9409877d11a36ae7c0131f95fd9a7e789256488fc9e0fb08be03f.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--history-6e522edd00c920c0217ddf8704c94609e8c4eb2654ccaf786f95057bfac7acdd.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--keymap-4e081166dc9b0b77c42585982c6611d3cc4a52e7b8f2627d8bd385037bd22efa.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--model-638cfa1da8a158432879e6594955e8e7f621ee56c9809c7c3dbb612fb0ed775a.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--schema-list-5fb26cd1a3b9c72db87e370bee40de80ca3cae7378a44b1dd6252e4d43c75119.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--state-947d0edcdf18089d0d1253293d29dd46debd16d19265071d3ef95a3d117c7a27.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--transform-c6d13cadd02898fc1b44be89348b04908fa2a15b040763c101fada3b0f3f4013.js">
+<link rel="modulepreload" href="/assets/@tiptap--pm--view-9232d554c892fdcf31f2c1952c45c7d686366e7cd239527d68969a82da1a9931.js">
+<link rel="modulepreload" href="/assets/@tiptap--suggestion-d4a2496df0798dafac9678f081bbbdc8ae759ce0262dbec3acd0b6c82fe1c018.js">
+<link rel="modulepreload" href="/assets/linkifyjs-ab96b2cf94f5b8a9e45c1466bd146e0431ccb99e60eea8cb8b05e3f4b9613c68.js">
+<link rel="modulepreload" href="/assets/orderedmap-6d9c0bfb5679e534b5048536855c9e764807c1114867bc9226d2f1e2741d1050.js">
+<link rel="modulepreload" href="/assets/prosemirror-commands-02744d68b9da7dcd04646a97d597a7fa4db9a00c16f2311f81cea934b5c5312d.js">
+<link rel="modulepreload" href="/assets/prosemirror-dropcursor-d38da429c83d3c211fb4ad0ab4aefcf2ec0ba6c5336e2e713411f1758468e7b2.js">
+<link rel="modulepreload" href="/assets/prosemirror-gapcursor-869cd9a909ba5431ff7fda3bea7e7ea3e51349f3294d8e70656463a8869c55a4.js">
+<link rel="modulepreload" href="/assets/prosemirror-history-fc1f3ff9a617b243c1d2d86957016200660cd99932548ef80f50cedded1d5c8a.js">
+<link rel="modulepreload" href="/assets/prosemirror-keymap-6716e40519fb5b421e96fcaabd40d31d59ee6641f70984b6aaf46c96e311cb03.js">
+<link rel="modulepreload" href="/assets/prosemirror-model-54816837ab48b0c1cd39154edb8c5bc21fc503efe5f97c84ef5e9cfda4dcad2d.js">
+<link rel="modulepreload" href="/assets/prosemirror-schema-list-92e20efd8ab93b95f1e1ece514e6f4146f515253ee36c3c2e0e2184f292449d0.js">
+<link rel="modulepreload" href="/assets/prosemirror-state-4fa6ec51604b8da49d34a0ed8e3fe6deedc1cffc297cdd11de179a260eaaf3aa.js">
+<link rel="modulepreload" href="/assets/prosemirror-transform-c4c98adccb5d901e4bc677b288d2ecb553d1c0089b8a10ae5d9478cdd862923d.js">
+<link rel="modulepreload" href="/assets/prosemirror-view-e4b81089227fdd253a69b172f815f9a675187b98c6b9025c2dc7faaa8ec16f94.js">
+<link rel="modulepreload" href="/assets/rope-sequence-6b59386dc9a4df7939efcf0b0e57e733df885e20686c895a5bbce8950d2d03f6.js">
+<link rel="modulepreload" href="/assets/w3c-keyname-bb2ec36849bd240d06b703c5c45689cb643931adf77c06c4838f7e58137b7887.js">
+<link rel="modulepreload" href="/assets/controllers/accordion_controller-b9b9c92bff00d29a8ebc0a2a18ba1832a6b3ea974c3bd98e903ae92673caa712.js">
+<link rel="modulepreload" href="/assets/controllers/application-c4c2e1c8202586f87205411fdbd00c0d1286f1e6ee8173b07e6c87df00eba508.js">
+<link rel="modulepreload" href="/assets/controllers/button_proxy_controller-a83f8957baa743f1e2bb641b5eac099d4b2b627d8bdcbd4fa8f46a06a20a9bcb.js">
+<link rel="modulepreload" href="/assets/controllers/categories_swiper_controller-08ab84e976977f7af912d643c7cae8769b4c6f88e51ba2cfb79a62b9e103d844.js">
+<link rel="modulepreload" href="/assets/controllers/category_form_controller-fe6f1193bad9fe037a505c142e29172e21096c6a6fcd5736d4a213b4e5bc7b3d.js">
+<link rel="modulepreload" href="/assets/controllers/clipboard_controller-36f94d7d701608b38ecd66be852298d1d7ef2976da9fa42b006f61bc6604d08f.js">
+<link rel="modulepreload" href="/assets/controllers/community_category_controller-248474f6caa88536361c10457520f48d2d9fc68dfc0cafb3244306dd61b90ea3.js">
+<link rel="modulepreload" href="/assets/controllers/datepicker_controller-e0bb0c7393c1acd46bf3c2dfc1c4c3cc128bcc26d41b80fec3a11a9b8fb20735.js">
+<link rel="modulepreload" href="/assets/controllers/fade_in_controller-ab09bf217afc1bbf8161442bedc29c263b5b47de646a9933a2e0ec511a0bf3a6.js">
+<link rel="modulepreload" href="/assets/controllers/form_controller-aed5377b8b1556fa8581b77200d6b54b89fd0ff82b440706628e851804b4c5a1.js">
+<link rel="modulepreload" href="/assets/controllers/gate_content_controller-b5a9c5c27f1a82a38545bdec0135364f85b23d79bbe16a1f6d4f29d6eba80de6.js">
+<link rel="modulepreload" href="/assets/controllers/hide_element_controller-4c14a9cf8d833487e6e78ee6ae8ed98b9b809f9b373a3d44cfa8bc0607c84736.js">
+<link rel="modulepreload" href="/assets/controllers/index-2db729dddcc5b979110e98de4b6720f83f91a123172e87281d5a58410fc43806.js">
+<link rel="modulepreload" href="/assets/controllers/load_recaptcha_v2_controller-af3bc1055c11895b0fde9ed8431cb5d906998e32af169ac6cc786446f2ef1137.js">
+<link rel="modulepreload" href="/assets/controllers/lottie_player_controller-03d3adc9f4573723826afdb450e50d338a2d3dff12032371d2a18afec225b74c.js">
+<link rel="modulepreload" href="/assets/controllers/mobile_menu_controller-8c21621997a6afe80a48b5d51f43ef7ea415cc45afe5ee2d457a22819daa2da3.js">
+<link rel="modulepreload" href="/assets/controllers/modal_controller-44a87129d66de7084577963920ac6af73f04e5e85e0a152e23fa5f51a8473276.js">
+<link rel="modulepreload" href="/assets/controllers/prevent_leaving_page_controller-fa44409116a3d727424323afecaf2db0c9dc087d33c1d74cb735ef2d5dce8dba.js">
+<link rel="modulepreload" href="/assets/controllers/reset_form_controller-232a594cc559b006e5e0d2fbb3181e679503bb70e881d56faec405d9be61e46b.js">
+<link rel="modulepreload" href="/assets/controllers/reveal_controller-8fc8d2d4d363e0f1261d72117b9a2a7a183906bbca53471027f565a161d5097e.js">
+<link rel="modulepreload" href="/assets/controllers/scroll_anim_controller-dc5c3fbb3f089082031df8e1d5168716b44cec9f29180e8158f372d479cdd699.js">
+<link rel="modulepreload" href="/assets/controllers/scroll_to_controller-adc6832a5409921f8452f4d814bc0975a9d8fa6957ece92977d165eeab1f7755.js">
+<link rel="modulepreload" href="/assets/controllers/searchbar_controller-f6f773c04aabca8f31686b65b1edeafd78656154f7896a71b870fcc3ffe38747.js">
+<link rel="modulepreload" href="/assets/controllers/slim_select_controller-ca5bdf8f81f74905b118006c8115aeec3ec2372031240fe7990e9d257de80bf5.js">
+<link rel="modulepreload" href="/assets/controllers/swiper_controller-2e1533da144436c5e1eb8543184389fb504e9e069c3845f35f4ecf5ef2d80be3.js">
+<link rel="modulepreload" href="/assets/controllers/tiptap_controller-14aa2695d12b9ae937f6f8ed672f3ff1f8f9c846a97e500969ce2508b22c61b9.js">
+<link rel="modulepreload" href="/assets/controllers/toggle_hidden_controller-51e800c600fe0b303568c21f4afb0af2d045ff3d125917d23030e84694283204.js">
+<link rel="modulepreload" href="/assets/controllers/vote_controller-a288e79bb152127299fc599c288ca7b9ca85eb6735bf9dc33bbf9932b34ade39.js">
+<script type="module">import "application"</script>
+<link rel="alternate" type="text/markdown" href="https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto.md">
+
+</head>
+<body class='antialiased bg-grey-50'>
+<script>
+  analytics.ready(function() {
+    analytics.page({ "website_locale" : "fr" });
+
+
+  });
+
+  function trackPostMessage() {
+    analytics.ready(function() {
+      const newElement = document.querySelector('[data-track-post-message="true"]');
+      if (newElement) {
+        analytics.track("post_message");
+        newElement.setAttribute('data-track-post-message', 'false');
+      }
+    });
+  }
+
+  // Track post message when a new comment is added by turbo stream
+  document.addEventListener('turbo:after-stream-render', function() {
+    trackPostMessage();
+  });
+</script>
+
+<turbo-frame id="flash">
+</turbo-frame><div class='pt-96 lg:pt-0'>
+<div class='hidden lg:block'>
+<header class='nav fixed top-0 w-full z-1002 pt-16 px-20' id='nav'>
+<nav class='bg-primary-white rounded-card shadow-xs max-w-1200 mx-auto flex justify-between flex-wrap items-center px-20 py-8'>
+<div class='relative flex-1 flex items-center justify-between'>
+<div class='whitespace-nowrap mr-64'>
+<div class='relative list-none py-8' data-controller='reveal' data-reveal-hidden-class='hidden'>
+<button name="button" type="submit" class="dropdown-trigger dropdown-trigger--prominent" data-action="click-&gt;reveal#toggle click-&gt;reveal#hideOthers click@window-&gt;reveal#clickOutside"><div class='flex items-center justify-center rounded w-40 h-40 shrink-0 bg-blueberry-50'>
+<img class="w-15 h-15" src="/assets/icons/blueberry-291ed23134249e8e05ed7bc5de179654732f025c7d1b9abfa1551b1b26d4921b.svg" loading="lazy" />
+</div>
+<span class='whitespace-nowrap'>ClubQonto</span>
+<span class='flex text-primary-black'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none">
+<path d="M21.9719 7.995C21.712 7.995 21.4522 7.89507 21.2723 7.69519L15.9956 2.41849L10.6989 7.69519C10.2992 8.09494 9.67954 8.09494 9.27979 7.69519C8.88004 7.29544 8.88004 6.67583 9.27979 6.27608L15.276 0.299813C15.6758 -0.0999376 16.2954 -0.0999376 16.6952 0.299813L22.6914 6.29607C23.0912 6.69582 23.0912 7.31543 22.6914 7.71518C22.4915 7.91505 22.2317 8.01499 21.9918 8.01499L21.9719 7.995Z" fill="currentColor"></path>
+<path d="M21.9719 23.985C21.712 23.985 21.4522 24.0849 21.2723 24.2848L15.9956 29.5615L10.7189 24.2848C10.3191 23.8851 9.69953 23.8851 9.29978 24.2848C8.90003 24.6846 8.90003 25.3042 9.29978 25.7039L15.296 31.7002C15.6958 32.0999 16.3154 32.0999 16.7151 31.7002L22.7114 25.7039C23.1111 25.3042 23.1111 24.6846 22.7114 24.2848C22.5115 24.0849 22.2517 23.985 22.0118 23.985H21.9719Z" fill="currentColor"></path>
+</svg>
+</span>
+
+</button><ul class='submenu menu-list dropdown-menu reveal-fast hidden w-321 absolute mt-8 flex flex-col ml-0 list-none' data-reveal-target='item'>
+<li class='menu-heading'>Communautés</li>
+<li>
+<a class="menu-item" href="/fr"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none">
+<g clip-path="url(#clip0_1_480)">
+<path d="M16 2C16 2 16.07 2 16.08 2L29.94 14.57C29.94 14.57 30 14.65 30 14.71V29.81C30 29.91 29.92 29.99 29.82 29.99H2.18C2.08 29.99 2 29.91 2 29.81V14.71C2 14.66 2.02 14.61 2.11 14.53L15.88 2.04C15.88 2.04 15.95 2 16 2ZM16 0C15.49 0 14.99 0.18 14.58 0.53L0.76 13.06C0.28 13.47 0 14.08 0 14.72V29.82C0 31.03 0.98 32 2.18 32H29.82C31.03 32 32 31.02 32 29.82V14.72C32 14.08 31.72 13.48 31.24 13.06L17.42 0.53C17.01 0.18 16.51 0 16 0Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_1_480">
+<rect width="32" height="32" fill="currentColor"></rect>
+</clipPath>
+</defs>
+</svg>
+<div class='flex flex-col items-start'>
+<span>Accueil</span>
+<div class='menu-item__description'>Tout voir</div>
+</div>
+</a></li>
+<li>
+<a class="menu-item" href="/fr/finpal"><img class="w-16 h-16" src="/assets/icons/default_mint-09fb8e2468d3cf576ec6788afabadc97e51e07880248a74262e3af3115e78642.svg" loading="lazy" />
+<div class='flex flex-col items-start'>
+<span>Finpal</span>
+<div class='menu-item__description'>Forum Finance</div>
+</div>
+</a></li>
+<li>
+<a class="menu-item" href="/fr/strong-her"><img class="w-16 h-16" src="/assets/icons/default_plum-0919db2ebc1dcc8750a7cb2517f7e130020f57500831766d293da64e369d78cb.svg" loading="lazy" />
+<div class='flex flex-col items-start'>
+<span>StrongHer</span>
+<div class='menu-item__description'>Entrepreneuriat féminin</div>
+</div>
+</a></li>
+<li>
+<a class="menu-item" href="/fr/clubqonto"><img class="w-16 h-16" src="/assets/icons/default_blueberry-d01c9a10b6431d8cc7a102b99f2bb58524ae5c96f220861ae5033bd190729986.svg" loading="lazy" />
+<div class='flex flex-col items-start'>
+<span>ClubQonto</span>
+<div class='menu-item__description'>Communauté officielle Qonto</div>
+</div>
+</a></li>
+
+</ul>
+</div>
+</div>
+<div class='hidden lg:flex flex-1 justify-center px-24'>
+<form class="w-full lg:max-w-400" action="/fr/search" accept-charset="UTF-8" method="get"><div class='search-field'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" class="search-field__icon">
+<g clip-path="url(#clip0_1_333)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M31.7 29.92L23.4 21.6C25.18 19.36 26.24 16.54 26.24 13.48C26.24 6.21999 20.36 0.359985 13.12 0.359985C5.88 0.359985 0 6.21999 0 13.48C0 20.74 5.88 26.6 13.12 26.6C16.56 26.6 19.68 25.28 22.02 23.1L30.28 31.34C30.68 31.74 31.32 31.74 31.7 31.34C32.1 30.96 32.1 30.32 31.7 29.92ZM13.12 24.58C6.98 24.58 2.02 19.6 2.02 13.48C2.02 7.35999 6.98 2.37999 13.12 2.37999C19.26 2.37999 24.22 7.33999 24.22 13.48C24.22 19.62 19.26 24.58 13.12 24.58Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_1_333">
+<rect width="32" height="32" fill="currentColor"></rect>
+</clipPath>
+</defs>
+</svg>
+<input placeholder="Rechercher (5 caractères min)" class="search-field__input" type="text" name="query" id="query" />
+</div>
+</form>
+</div>
+<div class='transition-all translate-y-0 duration-200 overflow-visible top-0 z-10 p-0 bg-transparent h-full relative ease-[cubic-bezier(0.5, -0.01, 0, 1.005)]' id='nav-menu'>
+<ul class='flex flex-row justify-end items-center'>
+<!-- Only for desktop -->
+<div class='flex items-center gap-8'>
+<a class="btn btn--secondary" href="/fr/users/sign_in">Se connecter</a>
+</div>
+
+</ul>
+</div>
+</div>
+</nav>
+</header>
+
+</div>
+<div class='lg:hidden'>
+<header class='mobile-menu fixed top-0 left-0 z-1002 w-full pt-16 px-20' data-controller='mobile-menu'>
+<div class='bg-primary-white rounded-card shadow-xs p-16 flex justify-between items-center'>
+<span data-controller='reveal' data-reveal-hidden-class='hidden'>
+<div class='dropdown-trigger dropdown-trigger--prominent' data-action='click@window-&gt;reveal#clickOutside click-&gt;reveal#toggle click-&gt;reveal#hideOthers click-&gt;mobile-menu#closeMenu'>
+<div class='flex items-center justify-center rounded w-40 h-40 shrink-0 bg-blueberry-50'>
+<img class="w-15 h-15" src="/assets/icons/blueberry-291ed23134249e8e05ed7bc5de179654732f025c7d1b9abfa1551b1b26d4921b.svg" loading="lazy" />
+</div>
+<span class='whitespace-nowrap'>ClubQonto</span>
+<span class='flex text-primary-black'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none">
+<path d="M21.9719 7.995C21.712 7.995 21.4522 7.89507 21.2723 7.69519L15.9956 2.41849L10.6989 7.69519C10.2992 8.09494 9.67954 8.09494 9.27979 7.69519C8.88004 7.29544 8.88004 6.67583 9.27979 6.27608L15.276 0.299813C15.6758 -0.0999376 16.2954 -0.0999376 16.6952 0.299813L22.6914 6.29607C23.0912 6.69582 23.0912 7.31543 22.6914 7.71518C22.4915 7.91505 22.2317 8.01499 21.9918 8.01499L21.9719 7.995Z" fill="currentColor"></path>
+<path d="M21.9719 23.985C21.712 23.985 21.4522 24.0849 21.2723 24.2848L15.9956 29.5615L10.7189 24.2848C10.3191 23.8851 9.69953 23.8851 9.29978 24.2848C8.90003 24.6846 8.90003 25.3042 9.29978 25.7039L15.296 31.7002C15.6958 32.0999 16.3154 32.0999 16.7151 31.7002L22.7114 25.7039C23.1111 25.3042 23.1111 24.6846 22.7114 24.2848C22.5115 24.0849 22.2517 23.985 22.0118 23.985H21.9719Z" fill="currentColor"></path>
+</svg>
+</span>
+
+</div>
+<ul class='submenu menu-list dropdown-menu reveal-fast hidden w-260 absolute mt-8 flex flex-col list-none' data-reveal-target='item'>
+<li class='menu-heading'>Communautés</li>
+<li>
+<a class="menu-item" href="/fr"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none">
+<g clip-path="url(#clip0_1_480)">
+<path d="M16 2C16 2 16.07 2 16.08 2L29.94 14.57C29.94 14.57 30 14.65 30 14.71V29.81C30 29.91 29.92 29.99 29.82 29.99H2.18C2.08 29.99 2 29.91 2 29.81V14.71C2 14.66 2.02 14.61 2.11 14.53L15.88 2.04C15.88 2.04 15.95 2 16 2ZM16 0C15.49 0 14.99 0.18 14.58 0.53L0.76 13.06C0.28 13.47 0 14.08 0 14.72V29.82C0 31.03 0.98 32 2.18 32H29.82C31.03 32 32 31.02 32 29.82V14.72C32 14.08 31.72 13.48 31.24 13.06L17.42 0.53C17.01 0.18 16.51 0 16 0Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_1_480">
+<rect width="32" height="32" fill="currentColor"></rect>
+</clipPath>
+</defs>
+</svg>
+<div class='flex flex-col items-start'>
+<span>Accueil</span>
+<div class='menu-item__description'>Tout voir</div>
+</div>
+</a></li>
+<li>
+<a class="menu-item" href="/fr/finpal"><img class="w-16 h-16" src="/assets/icons/default_mint-09fb8e2468d3cf576ec6788afabadc97e51e07880248a74262e3af3115e78642.svg" loading="lazy" />
+<div class='flex flex-col items-start'>
+<span>Finpal</span>
+<div class='menu-item__description'>Forum Finance</div>
+</div>
+</a></li>
+<li>
+<a class="menu-item" href="/fr/strong-her"><img class="w-16 h-16" src="/assets/icons/default_plum-0919db2ebc1dcc8750a7cb2517f7e130020f57500831766d293da64e369d78cb.svg" loading="lazy" />
+<div class='flex flex-col items-start'>
+<span>StrongHer</span>
+<div class='menu-item__description'>Entrepreneuriat féminin</div>
+</div>
+</a></li>
+<li>
+<a class="menu-item" href="/fr/clubqonto"><img class="w-16 h-16" src="/assets/icons/default_blueberry-d01c9a10b6431d8cc7a102b99f2bb58524ae5c96f220861ae5033bd190729986.svg" loading="lazy" />
+<div class='flex flex-col items-start'>
+<span>ClubQonto</span>
+<div class='menu-item__description'>Communauté officielle Qonto</div>
+</div>
+</a></li>
+
+</ul>
+</span>
+<div class='hamburger' data-action='click-&gt;mobile-menu#toggleMenu click-&gt;reveal#hide' data-mobile-menu-target='hamburger'>
+<span class='line'></span>
+<span class='line'></span>
+</div>
+</div>
+<div class='menu-wrapper hidden fixed top-80 left-20 right-20 bottom-16 bg-primary-white rounded-card shadow-xs p-16' data-mobile-menu-target='menuWrapper'>
+<div class='list-wrapper h-full overflow-y-auto w-full'>
+<ul class='submenu flex flex-col gap-8 w-full'>
+<li class='mb-32 mt-16'>
+<form class="w-full lg:max-w-400" action="/fr/search" accept-charset="UTF-8" method="get"><div class='search-field'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" class="search-field__icon">
+<g clip-path="url(#clip0_1_333)">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M31.7 29.92L23.4 21.6C25.18 19.36 26.24 16.54 26.24 13.48C26.24 6.21999 20.36 0.359985 13.12 0.359985C5.88 0.359985 0 6.21999 0 13.48C0 20.74 5.88 26.6 13.12 26.6C16.56 26.6 19.68 25.28 22.02 23.1L30.28 31.34C30.68 31.74 31.32 31.74 31.7 31.34C32.1 30.96 32.1 30.32 31.7 29.92ZM13.12 24.58C6.98 24.58 2.02 19.6 2.02 13.48C2.02 7.35999 6.98 2.37999 13.12 2.37999C19.26 2.37999 24.22 7.33999 24.22 13.48C24.22 19.62 19.26 24.58 13.12 24.58Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_1_333">
+<rect width="32" height="32" fill="currentColor"></rect>
+</clipPath>
+</defs>
+</svg>
+<input placeholder="Rechercher (5 caractères min)" class="search-field__input" type="text" name="query" id="query" />
+</div>
+</form>
+</li>
+<div class='flex flex-col gap-32 w-full bg-primary-white'>
+<p class='text-14 leading-24 text-grey-600'>Inscrivez-vous ou connectez-vous pour continuer</p>
+<div class='flex flex-col gap-16'>
+<a class="flex items-center justify-center h-48 bg-grey-25 text-primary-black text-16 font-semibold rounded-16 w-full" href="/fr/users/sign_in">Se connecter</a>
+</div>
+<div class='flex flex-col gap-16'>
+<div class='flex flex-col gap-16' data-controller='button-proxy'>
+<a data-turbo="false" data-button-proxy-target="visibleLinkedinButton" class="btn btn--secondary btn--stretch w-full" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none">
+<path d="M0 1.719C0 0.7695 0.789 0 1.7625 0H22.2375C23.211 0 24 0.7695 24 1.719V22.281C24 23.2305 23.211 24 22.2375 24H1.7625C0.789 24 0 23.2305 0 22.281V1.719ZM7.4145 20.091V9.2535H3.813V20.091H7.4145ZM5.6145 7.773C6.87 7.773 7.6515 6.942 7.6515 5.901C7.629 4.8375 6.8715 4.029 5.6385 4.029C4.4055 4.029 3.6 4.839 3.6 5.901C3.6 6.942 4.3815 7.773 5.5905 7.773H5.6145ZM12.9765 20.091V14.0385C12.9765 13.7145 13.0005 13.3905 13.0965 13.1595C13.356 12.513 13.9485 11.8425 14.9445 11.8425C16.248 11.8425 16.7685 12.8355 16.7685 14.2935V20.091H20.37V13.875C20.37 10.545 18.594 8.997 16.224 8.997C14.313 8.997 13.4565 10.047 12.9765 10.7865V10.824H12.9525L12.9765 10.7865V9.2535H9.3765C9.4215 10.2705 9.3765 20.091 9.3765 20.091H12.9765Z" fill="#3275C4"></path>
+</svg>
+<span class='text-14 text-primary-black'>Se connecter avec LinkedIn</span>
+</a><div class='hidden'>
+<form class="button_to" method="post" action="/users/auth/linkedin?locale=fr"><button data-turbo="false" data-button-proxy-target="hiddenLinkedinButton" type="submit">Se connecter avec LinkedIn</button><input type="hidden" name="authenticity_token" value="8hUZmKZbmvXLsc16E1I09by_WGerU81V9qXcAYQbJZWhpOJ6c8qVdsgeNkjlFVFhkJrAuhbg2cr8GS_9Htadsw" /></form>
+</div>
+<a data-turbo="false" data-button-proxy-target="visibleGoogle_oauth2Button" class="btn btn--secondary btn--stretch w-full" href="#"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M17.64 9.20456C17.64 8.56637 17.5827 7.95274 17.4764 7.36365H9V10.845H13.8436C13.635 11.97 13.0009 12.9232 12.0477 13.5614V15.8196H14.9564C16.6582 14.2527 17.64 11.9455 17.64 9.20456Z" fill="#4285F4"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 18C11.43 18 13.4673 17.1941 14.9564 15.8195L12.0477 13.5614C11.2418 14.1014 10.2109 14.4204 9 14.4204C6.65591 14.4204 4.67182 12.8373 3.96409 10.71H0.957275V13.0418C2.43818 15.9832 5.48182 18 9 18Z" fill="#34A853"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M3.96409 10.71C3.78409 10.17 3.68182 9.59319 3.68182 9.00001C3.68182 8.40683 3.78409 7.83001 3.96409 7.29001V4.95819H0.957273C0.347727 6.17319 0 7.54774 0 9.00001C0 10.4523 0.347727 11.8268 0.957273 13.0418L3.96409 10.71Z" fill="#FBBC05"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9 3.57955C10.3214 3.57955 11.5077 4.03364 12.4405 4.92545L15.0218 2.34409C13.4632 0.891818 11.4259 0 9 0C5.48182 0 2.43818 2.01682 0.957275 4.95818L3.96409 7.29C4.67182 5.16273 6.65591 3.57955 9 3.57955Z" fill="#EA4335"></path>
+</svg>
+<span class='text-14 text-primary-black'>Se connecter avec Google</span>
+</a><div class='hidden'>
+<form class="button_to" method="post" action="/users/auth/google_oauth2?locale=fr"><button data-turbo="false" data-button-proxy-target="hiddenGoogle_oauth2Button" type="submit">Se connecter avec Google</button><input type="hidden" name="authenticity_token" value="v--YvBDNFX7pUmlTw8NMhPNjE6HeU_6-xEu3TLZDZRDhvie23ksR4BYfFI0RVRUpY_Wg-AtNvIBdBpznPghnPQ" /></form>
+</div>
+</div>
+
+</div>
+</div>
+
+</ul>
+</div>
+</div>
+</header>
+
+</div>
+<main class='max-w-1200 mx-auto px-20 my-24 lg:mt-128'>
+<div class='grid grid-cols-12 gap-x-24' data-controller='scroll-anim' data-user-status='visitor'>
+<div class='hidden lg:block col-span-3'>
+<div class='hidden lg:flex flex-col gap-8 rounded-card p-20 lg:overflow-y-auto lg:max-h-[calc(100vh-136px)]' id='sidebar'>
+<div class='flex gap-x-8 items-center py-4 px-8 hover:bg-grey-50 rounded'>
+<a class="flex items-center gap-x-8" data-turbo-frame="_top" href="/fr"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="size-16 flex-shrink-0">
+<g clip-path="url(#clip0_1_480)">
+<path d="M16 2C16 2 16.07 2 16.08 2L29.94 14.57C29.94 14.57 30 14.65 30 14.71V29.81C30 29.91 29.92 29.99 29.82 29.99H2.18C2.08 29.99 2 29.91 2 29.81V14.71C2 14.66 2.02 14.61 2.11 14.53L15.88 2.04C15.88 2.04 15.95 2 16 2ZM16 0C15.49 0 14.99 0.18 14.58 0.53L0.76 13.06C0.28 13.47 0 14.08 0 14.72V29.82C0 31.03 0.98 32 2.18 32H29.82C31.03 32 32 31.02 32 29.82V14.72C32 14.08 31.72 13.48 31.24 13.06L17.42 0.53C17.01 0.18 16.51 0 16 0Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_1_480">
+<rect width="32" height="32" fill="currentColor"></rect>
+</clipPath>
+</defs>
+</svg>
+<div class='text-14 leading-22 text-primary-black'>
+Accueil
+</div>
+</a></div>
+
+<div class='flex gap-x-8 items-center py-4 px-8 hover:bg-grey-50 rounded'>
+<a class="flex items-center gap-x-8" data-turbo-frame="_top" href="/fr/clubqonto"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="size-16 flex-shrink-0">
+<g clip-path="url(#clip0_1_363)">
+<path d="M24.015 18C27.3171 18 30.0188 20.7 30.0188 24C30.0188 25.08 29.7186 26.14 29.1582 27.08C28.858 27.58 28.798 28.18 28.9781 28.74L29.0782 29.06L28.738 28.94C28.5378 28.88 28.3177 28.84 28.0976 28.84C27.7373 28.84 27.3771 28.94 27.0769 29.12C26.1363 29.68 25.0757 29.98 23.995 29.98C20.6929 29.98 17.9912 27.28 17.9912 23.98C17.9912 20.68 20.6929 17.98 23.995 17.98M24.015 16C19.5922 16 16.01 19.58 16.01 24C16.01 28.42 19.5922 32 24.015 32C25.5159 32 26.9168 31.58 28.1176 30.86L31.4797 31.98H31.5997C31.8599 32 32.06 31.74 31.98 31.48L30.8593 28.12C31.5797 26.92 32 25.52 32 24.02C32 19.6 28.4178 16.02 23.995 16.02L24.015 16Z" fill="currentColor"></path>
+<path d="M12.0075 2C17.531 2 22.0138 6.48 22.0138 12V12.16C16.9506 13 13.0081 16.94 12.1676 22H12.0075C10.2064 22 8.42527 21.5 6.8843 20.58C6.5641 20.4 6.20388 20.3 5.86366 20.3C5.64353 20.3 5.4434 20.34 5.22326 20.4L2.82176 21.2L3.62226 18.8C3.80238 18.24 3.74234 17.64 3.44215 17.14C2.50156 15.58 2.02126 13.8 2.02126 12C2.00125 6.48 6.48405 2 12.0075 2ZM12.0075 0C5.38336 0 0 5.38 0 12C0 14.26 0.6404 16.36 1.72108 18.16L0.040025 23.2C-0.100063 23.6 0.220138 24 0.600375 24L0.8005 23.96L5.84365 22.28C7.64478 23.36 9.74609 24 12.0075 24C12.6879 24 13.3684 23.94 14.0088 23.84C14.0888 18.44 18.4515 14.1 23.8549 14C23.955 13.34 24.015 12.68 24.015 12C24.015 5.38 18.6316 0 12.0075 0Z" fill="currentColor"></path>
+</g>
+<defs>
+<clipPath id="clip0_1_363">
+<rect width="32" height="32" fill="currentColor"></rect>
+</clipPath>
+</defs>
+</svg>
+<div class='text-14 leading-22 text-primary-black'>
+Forum
+</div>
+<div class='bg-grey-100 rounded-full lg:rounded flex items-center justify-center px-6 py-4 text-12 leading-16'>
+62
+</div>
+</a></div>
+
+<a data-turbo-frame="_top" class="flex gap-x-8 items-center py-4 px-8 rounded hover:bg-grey-50" href="/fr/clubqonto/events"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="size-16 flex-shrink-0">
+<path d="M9.48591 17.24C10.3149 17.24 10.9868 16.5684 10.9868 15.74C10.9868 14.9116 10.3149 14.24 9.48591 14.24C8.65696 14.24 7.98497 14.9116 7.98497 15.74C7.98497 16.5684 8.65696 17.24 9.48591 17.24Z" fill="currentColor"></path>
+<path d="M17.4909 15.74C17.4909 16.5684 16.8189 17.24 15.99 17.24C15.161 17.24 14.489 16.5684 14.489 15.74C14.489 14.9116 15.161 14.24 15.99 14.24C16.8189 14.24 17.4909 14.9116 17.4909 15.74Z" fill="currentColor"></path>
+<path d="M22.494 17.24C23.323 17.24 23.995 16.5684 23.995 15.74C23.995 14.9116 23.323 14.24 22.494 14.24C21.6651 14.24 20.9931 14.9116 20.9931 15.74C20.9931 16.5684 21.6651 17.24 22.494 17.24Z" fill="currentColor"></path>
+<path d="M10.9868 22.24C10.9868 23.0684 10.3149 23.74 9.48591 23.74C8.65696 23.74 7.98497 23.0684 7.98497 22.24C7.98497 21.4116 8.65696 20.74 9.48591 20.74C10.3149 20.74 10.9868 21.4116 10.9868 22.24Z" fill="currentColor"></path>
+<path d="M15.99 23.74C16.8189 23.74 17.4909 23.0684 17.4909 22.24C17.4909 21.4116 16.8189 20.74 15.99 20.74C15.161 20.74 14.489 21.4116 14.489 22.24C14.489 23.0684 15.161 23.74 15.99 23.74Z" fill="currentColor"></path>
+<path d="M23.995 22.24C23.995 23.0684 23.323 23.74 22.494 23.74C21.6651 23.74 20.9931 23.0684 20.9931 22.24C20.9931 21.4116 21.6651 20.74 22.494 20.74C23.323 20.74 23.995 21.4116 23.995 22.24Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.9987 5H23.995V2C23.995 1.44 23.5547 1 22.9944 1C22.434 1 21.9937 1.44 21.9937 2V5H9.98624V2C9.98624 1.44 9.54597 1 8.98562 1C8.42526 1 7.98499 1.44 7.98499 2V5H2.00125C0.900563 5 0 5.88 0 7V29C0 30.1 0.900563 31 2.00125 31H29.9987C31.0994 31 32 30.1 32 29V7C32 5.88 31.0994 5 29.9987 5ZM29.9987 29H2.00125V7H7.98499V10C7.98499 10.54 8.44528 11 8.98562 11C9.52595 11 9.98624 10.54 9.98624 10V7H21.9937V10C21.9937 10.54 22.454 11 22.9944 11C23.5347 11 23.995 10.54 23.995 10V7H29.9987V29Z" fill="currentColor"></path>
+</svg>
+<div class='text-14 leading-22 text-primary-black'>
+Évènements
+</div>
+<div class='bg-grey-100 rounded-full lg:rounded flex items-center justify-center px-6 py-4 text-12 leading-16'>
+2
+</div>
+</a>
+
+<a data-turbo-frame="_top" class="flex gap-x-8 items-center py-4 px-8 rounded hover:bg-grey-50" href="/fr/members"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="size-16 flex-shrink-0">
+<path d="M27.73 20.66C25.11 18.6 22.09 17.32 18.95 16.84C16.99 16.54 14.99 16.54 13.03 16.84C9.90995 17.32 6.88995 18.6 4.24995 20.66C3.10995 21.56 2.44995 22.94 2.44995 24.4V29.84C2.44995 30.36 2.86995 30.8 3.40995 30.8H28.59C29.11 30.8 29.55 30.36 29.55 29.84V24.4C29.55 22.94 28.89 21.56 27.73 20.66ZM27.55 28.8H4.44995V24.4C4.44995 23.56 4.82995 22.76 5.48995 22.24C8.20995 20.12 11.39 18.92 14.63 18.66C15.07 18.62 15.51 18.6 15.95 18.6H16.03C16.47 18.6 16.91 18.62 17.35 18.66C20.59 18.92 23.77 20.12 26.49 22.24C27.17 22.76 27.55 23.56 27.55 24.4V28.8Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M9.30995 7.90001C9.30995 11.6 12.31 14.6 16.01 14.6C19.71 14.6 22.71 11.6 22.71 7.90001C22.71 4.20001 19.71 1.20001 16.01 1.20001C12.31 1.20001 9.30995 4.20001 9.30995 7.90001ZM11.31 7.90001C11.31 10.5 13.41 12.6 16.01 12.6C18.61 12.6 20.71 10.5 20.71 7.90001C20.71 5.30001 18.61 3.20001 16.01 3.20001C13.41 3.20001 11.31 5.30001 11.31 7.90001Z" fill="currentColor"></path>
+</svg>
+<div class='text-14 leading-22 text-primary-black'>
+Membres
+</div>
+<div class='bg-grey-100 rounded-full lg:rounded flex items-center justify-center px-6 py-4 text-12 leading-16'>
+764
+</div>
+</a>
+
+</div>
+
+<div class='mt-56'>
+<div class='actions px-16 py-8 bg-grey-50 mb-16 rounded-lg hidden'>
+</div>
+<h2 class='heading-subsection mb-24'>
+Sur le même thème
+</h2>
+<div class='flex flex-col divide-y divide-grey-200'>
+<div class='w-full py-12'>
+<a class="flex flex-col items-start gap-4" href="/fr/clubqonto/articles/signature-electronique-des-devis"><div class='body-prominent'>
+Signature électronique des devis
+</div>
+<div class='body-standard text-grey-600'>
+Hello, Qui fait ses devis sur Qonto ?Ça pourrait être intéressant d&#39;avoir une fonctionnalité qui permette de demander une signature électronique de (...)
+</div>
+</a></div>
+
+<div class='w-full py-12'>
+<a class="flex flex-col items-start gap-4" href="/fr/clubqonto/articles/votre-compte-pro-maintenant-remunere"><div class='body-prominent'>
+Votre compte pro, maintenant rémunéré 
+</div>
+<div class='body-standard text-grey-600'>
+Vous en avez marre de voir votre cash “dormir” sur votre compte pro ?Activez la Rémunération de compte Qonto, effectuez au moins 5 paiements éligibles (...)
+</div>
+</a></div>
+
+<div class='w-full py-12'>
+<a class="flex flex-col items-start gap-4" href="/fr/clubqonto/articles/relier-excel-et-qonto-en-temps-reel"><div class='body-prominent'>
+Relier Excel et Qonto en temps réel 🔌✨
+</div>
+<div class='body-standard text-grey-600'>
+Imaginez votre tableur Excel relié à votre compte Qonto en temps réel 💭. Un tableau de bord sur-mesure, vous permettant de suivre vos écarts de (...)
+</div>
+</a></div>
+
+</div>
+
+</div>
+
+</div>
+<div class='col-span-12 lg:col-span-8 lg:col-start-4'>
+<div class='col-span-12 w-full'>
+<div class='body-standard text-grey-600 mt-24 lg:mt-0' id='breadcrumbs'>
+<div class='hidden lg:flex lg:items-center lg:gap-8'>
+<a data-turbo-frame="_top" href="/fr">Qonto Community</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="w-12 h-12 flex-shrink-0">
+<path d="M23 15.9962C23 16.2562 22.9 16.5162 22.7 16.6962L10.72 28.6762C10.32 29.0762 9.7 29.0762 9.3 28.6762C8.9 28.2762 8.9 27.6562 9.3 27.2562L20.56 15.9962L9.32 4.71623C8.92 4.33623 8.92 3.69623 9.32 3.31623C9.72 2.93623 10.34 2.91623 10.72 3.31623L22.7 15.2962C22.9 15.4962 23 15.7562 23 15.9962Z" fill="currentColor"></path>
+</svg>
+<a data-turbo-frame="_top" href="/fr/clubqonto">ClubQonto</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="w-12 h-12 flex-shrink-0">
+<path d="M23 15.9962C23 16.2562 22.9 16.5162 22.7 16.6962L10.72 28.6762C10.32 29.0762 9.7 29.0762 9.3 28.6762C8.9 28.2762 8.9 27.6562 9.3 27.2562L20.56 15.9962L9.32 4.71623C8.92 4.33623 8.92 3.69623 9.32 3.31623C9.72 2.93623 10.34 2.91623 10.72 3.31623L22.7 15.2962C22.9 15.4962 23 15.7562 23 15.9962Z" fill="currentColor"></path>
+</svg>
+</div>
+<div class='flex items-center gap-8 lg:hidden'>
+<a data-turbo-frame="_top" href="/fr/clubqonto">ClubQonto</a>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="w-12 h-12 flex-shrink-0">
+<path d="M23 15.9962C23 16.2562 22.9 16.5162 22.7 16.6962L10.72 28.6762C10.32 29.0762 9.7 29.0762 9.3 28.6762C8.9 28.2762 8.9 27.6562 9.3 27.2562L20.56 15.9962L9.32 4.71623C8.92 4.33623 8.92 3.69623 9.32 3.31623C9.72 2.93623 10.34 2.91623 10.72 3.31623L22.7 15.2962C22.9 15.4962 23 15.7562 23 15.9962Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+
+</div>
+<div class='pt-20 lg:pt-32'>
+<h1 class='heading-page mb-24'>
+Devenir partenaire Qonto
+</h1>
+<div class='mb-24 flex items-center'></div>
+</div>
+<div class='bg-primary-white rounded-lg mb-32 min-h-500'>
+<div class='w-full'>
+<div id='topic_user_info'>
+<div class='p-16 bg-primary-white rounded-lg w-full'>
+<div class='flex flex-wrap items-center gap-8 mb-8'>
+<div class='avatar-user relative shrink-0'>
+<img alt="Alice_Paul avatar" loading="lazy" style="width: 32px; height: 32px" class="object-cover rounded-md " src="https://community.qonto.com/store/users/238/d036bd01a5a8a712f39b90566025c1ba.jpeg" />
+<a class="absolute h-full w-full top-0 left-0 bottom-0 bg-transparent z-1" data-turbo-frame="_top" href="/fr/members/alice_paul"></a>
+</div>
+
+<a class="body-prominent" data-turbo-frame="_top" href="/fr/members/alice_paul">Alice Paul</a>
+<p class='text-12 leading-16 rounded py-4 px-8 w-fit flex items-center' style='background-color: #093b75; color: #ffffff'>
+Équipe Qonto
+</p>
+
+<p class='text-12 leading-16 rounded py-4 px-8 w-fit flex items-center' style='background-color: #0d5563; color: #c8ffec'>
+Expert Finpal
+</p>
+
+<a target="_blank" rel="nofollow noopener" title="Voir le profil LinkedIn" class="flex items-center" href="https://www.linkedin.com/in/alicedubs/"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+<path d="M0 1.719C0 0.7695 0.789 0 1.7625 0H22.2375C23.211 0 24 0.7695 24 1.719V22.281C24 23.2305 23.211 24 22.2375 24H1.7625C0.789 24 0 23.2305 0 22.281V1.719ZM7.4145 20.091V9.2535H3.813V20.091H7.4145ZM5.6145 7.773C6.87 7.773 7.6515 6.942 7.6515 5.901C7.629 4.8375 6.8715 4.029 5.6385 4.029C4.4055 4.029 3.6 4.839 3.6 5.901C3.6 6.942 4.3815 7.773 5.5905 7.773H5.6145ZM12.9765 20.091V14.0385C12.9765 13.7145 13.0005 13.3905 13.0965 13.1595C13.356 12.513 13.9485 11.8425 14.9445 11.8425C16.248 11.8425 16.7685 12.8355 16.7685 14.2935V20.091H20.37V13.875C20.37 10.545 18.594 8.997 16.224 8.997C14.313 8.997 13.4565 10.047 12.9765 10.7865V10.824H12.9525L12.9765 10.7865V9.2535H9.3765C9.4215 10.2705 9.3765 20.091 9.3765 20.091H12.9765Z" fill="#3275C4"></path>
+</svg>
+</a></div>
+<div class='body-standard text-grey-600'>
+Community Expert @ Qonto
+</div>
+</div>
+
+</div>
+</div>
+<div class='tiptap-content-body py-0'>
+<h2>Vous souhaitez recommander Qonto ? Postulez à notre programme d'affiliation !</h2><p></p><h3>Les avantages du programme d'affiliation Qonto</h3><p>Nous aimons travailler avec des annonceurs influents, dans des univers très variés qui partagent notre vision de l'excellence du service. Nous sommes toujours à l’écoute de propositions de partenariats.</p><p></p><p><strong>Augmentez vos revenus</strong></p><ul>
+<li><p>Une commission à la finalisation de l’inscription en ligne sur Qonto</p></li>
+<li><p>Un bonus à l'activation du compte (premier virement entrant)</p></li>
+<li><p>Le montant des commissions varient en fonction des performances</p></li>
+</ul><p></p><p><strong>Boostez vos performances</strong></p><ul>
+<li><p>Prenez les derniers assets et bannières Qonto</p></li>
+<li><p>Recevez les news mensuelles sur Qonto ainsi que sur l'industrie de la fin-tech</p></li>
+<li><p>Accédez à une équipe dédiée pour vous aider à booster vos performances</p></li>
+</ul><p></p><p><strong>Aucune connaissance préalable requise</strong></p><ul>
+<li><p>Acquérez des compétences en affiliation avec l'aide des ressources Qonto</p></li>
+<li><p>Recevez des conseils étape par étape pour développer notre partenariat</p></li>
+<li><p>Découvrez les spécificités de Qonto et l'univers bancaire</p></li>
+</ul><p></p><h3>Comment postuler ?</h3><ol>
+<li><p>Contactez notre équipe : <a target="_blank" rel="noopener noreferrer nofollow" href="https://qonto.typeform.com/to/PB9Lqy">Postulez à notre programme</a>.</p></li>
+<li><p>Qonto prendra contact avec vous pour discuter des prochaines étapes de notre partenariat.</p></li>
+<li>
+<p>Recevez votre lien d'affiliation et tout les éléments nécessaires pour promouvoir Qonto.</p>
+<p>(Vous pouvez aussi commentez ce post pour nous indiquer que vous avez lancé la procédure ! Nous sommes toujours ravis de connaître nos affiliés et ambassadeurs.)</p>
+</li>
+</ol><p></p><h3>Besoin de plus d'informations ?</h3><p>Consultez notre page dédiée : <a target="_blank" rel="noopener noreferrer nofollow" href="https://qonto.com/fr/affiliate">https://qonto.com/fr/affiliate</a></p><p><img class="img-fluid" src="https://qonto.com/blog/images/asset/4619/image/a3707b7dfec81eac12e6173362bde242.png"></p>
+</div>
+<div class='flex flex-wrap items-center justify-between bg-primary-white rounded-lg px-16 pt-32 pb-16 mb-16'>
+<div class='flex flex-wrap items-center justify-between'>
+<div>
+<p class='mb-8 leading-24 text-14 font-bold'>Partager l&#39;article</p>
+<ul class='flex mb-16 lg:mb-0'>
+<li class='mr-16 list-none'>
+<a rel="noopener" target="_blank" href="https://www.facebook.com/sharer/sharer.php?u=https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto"><img loading="eager" width="24" height="24" alt="facebook icon" src="/assets/socials/facebook-5268b0b7e7a07b4f14f6bafc9bd16a1cb5c83274c8fb2047c173f1b9b757df91.svg" />
+</a></li>
+<li class='mr-16 list-none'>
+<a rel="noopener" target="_blank" href="https://twitter.com/intent/tweet?text=Devenir partenaire Qonto%20by%20Alice_Paul%20https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto%20via%20@getqonto"><img loading="eager" width="24" height="24" alt="twitter_x icon" src="/assets/socials/twitter_x-81363876dbcd8acc2537c0becae1e5358b9d141aef4ceb0ad1f27b15f9d544e2.svg" />
+</a></li>
+<li class='mr-16 list-none'>
+<a rel="noopener" target="_blank" href="https://www.linkedin.com/sharing/share-offsite/?url=https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto"><img loading="eager" width="24" height="24" alt="linkedin icon" src="/assets/socials/linkedin-b3ee1a196720e6a72f0854b45a380272d424fd7acb1c622094c6cf62547f8109.svg" />
+</a></li>
+<div class='hidden' data-clipboard-supported-class='inline' data-clipboard-url-value='https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto' data-controller='clipboard'>
+<a target="_blank" data-action="clipboard#copy" rel="noopener" href="#"><img class="w-24 mr-16 invert" alt="Copy" loading="eager" data-clipboard-target="icon" src="/assets/socials/copy-14454ac809a936f924358cbf7724b62a7305d0578a83c5f13ab4564adba6d9e2.svg" />
+<img class="w-24 mr-16 invert hidden" alt="Copy success" loading="eager" data-clipboard-target="success" src="/assets/socials/copy_success-92da59304c8faf8c63bc9dbe21b351164e4d42da6a80dc6e3250c9927c539e91.svg" />
+</a></div>
+</ul>
+</div>
+
+</div>
+<div class='flex items-center body-standard text-grey-600'>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" class="w-16 h-16 mr-8 text-grey-600 flex-shrink-0">
+<path d="M9.48591 17.24C10.3149 17.24 10.9868 16.5684 10.9868 15.74C10.9868 14.9116 10.3149 14.24 9.48591 14.24C8.65696 14.24 7.98497 14.9116 7.98497 15.74C7.98497 16.5684 8.65696 17.24 9.48591 17.24Z" fill="currentColor"></path>
+<path d="M17.4909 15.74C17.4909 16.5684 16.8189 17.24 15.99 17.24C15.161 17.24 14.489 16.5684 14.489 15.74C14.489 14.9116 15.161 14.24 15.99 14.24C16.8189 14.24 17.4909 14.9116 17.4909 15.74Z" fill="currentColor"></path>
+<path d="M22.494 17.24C23.323 17.24 23.995 16.5684 23.995 15.74C23.995 14.9116 23.323 14.24 22.494 14.24C21.6651 14.24 20.9931 14.9116 20.9931 15.74C20.9931 16.5684 21.6651 17.24 22.494 17.24Z" fill="currentColor"></path>
+<path d="M10.9868 22.24C10.9868 23.0684 10.3149 23.74 9.48591 23.74C8.65696 23.74 7.98497 23.0684 7.98497 22.24C7.98497 21.4116 8.65696 20.74 9.48591 20.74C10.3149 20.74 10.9868 21.4116 10.9868 22.24Z" fill="currentColor"></path>
+<path d="M15.99 23.74C16.8189 23.74 17.4909 23.0684 17.4909 22.24C17.4909 21.4116 16.8189 20.74 15.99 20.74C15.161 20.74 14.489 21.4116 14.489 22.24C14.489 23.0684 15.161 23.74 15.99 23.74Z" fill="currentColor"></path>
+<path d="M23.995 22.24C23.995 23.0684 23.323 23.74 22.494 23.74C21.6651 23.74 20.9931 23.0684 20.9931 22.24C20.9931 21.4116 21.6651 20.74 22.494 20.74C23.323 20.74 23.995 21.4116 23.995 22.24Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.9987 5H23.995V2C23.995 1.44 23.5547 1 22.9944 1C22.434 1 21.9937 1.44 21.9937 2V5H9.98624V2C9.98624 1.44 9.54597 1 8.98562 1C8.42526 1 7.98499 1.44 7.98499 2V5H2.00125C0.900563 5 0 5.88 0 7V29C0 30.1 0.900563 31 2.00125 31H29.9987C31.0994 31 32 30.1 32 29V7C32 5.88 31.0994 5 29.9987 5ZM29.9987 29H2.00125V7H7.98499V10C7.98499 10.54 8.44528 11 8.98562 11C9.52595 11 9.98624 10.54 9.98624 10V7H21.9937V10C21.9937 10.54 22.454 11 22.9944 11C23.5347 11 23.995 10.54 23.995 10V7H29.9987V29Z" fill="currentColor"></path>
+</svg>
+<div class='mt-4'>
+30/09/2025
+</div>
+</div>
+</div>
+</div>
+<turbo-frame id="topic_comments"><div class='comments' data-controller='scroll-to' data-scroll-to-offset-value='-200'>
+<div class='pb-16' data-turbo-permanent>
+<h3 class='heading-section' id='comments-count'>
+Commentaires (3)
+</h3>
+
+<div class='mt-16'>
+<div class='tabs'>
+<div class='tabs__list'>
+<a class="tab whitespace-nowrap" data-turbo-frame="topic_comments" href="/fr/clubqonto/articles/devenir-partenaire-qonto?sort_by=recents">Plus récents</a>
+<a class="tab whitespace-nowrap tab--selected" data-turbo-frame="topic_comments" href="/fr/clubqonto/articles/devenir-partenaire-qonto?sort_by=older">Plus anciens</a>
+</div>
+</div>
+
+</div>
+</div>
+<turbo-frame id='comments_for_8055'>
+<div class='comment py-16' data-track-post-message='false' id='comment_15921'>
+<div class='bg-primary-white rounded-lg w-full'>
+<div class='md:flex justify-between items-start overflow-x-hidden'>
+<div class='flex items-center justify-between w-full'>
+<turbo-frame id="comment_user_info_15921"><div class='p-16 bg-primary-white rounded-lg w-full'>
+<div class='flex flex-wrap items-center gap-8 mb-8'>
+<div class='avatar-user relative shrink-0'>
+<img alt="Youny avatar" loading="lazy" style="width: 32px; height: 32px" class="object-cover rounded-md " src="https://community.qonto.com/store/users/363/e6d2aa840982f599105f82db46abdcaf" />
+<a class="absolute h-full w-full top-0 left-0 bottom-0 bg-transparent z-1" data-turbo-frame="_top" href="/fr/members/youny"></a>
+</div>
+
+<a class="body-prominent" data-turbo-frame="_top" href="/fr/members/youny">Younès Younès</a>
+</div>
+<div class='body-standard text-grey-600'>
+Fondateur @ Indépendant
+</div>
+</div>
+
+</turbo-frame>
+
+</div>
+</div>
+<div class='w-full' id='edit_comment_15921'>
+<div class='tiptap-content-body py-0'>
+<p>Bonjour,</p><p>Ce programme est-il toujours d'actualité ? Si oui, qu'est-ce qui est attendu exactement, avez-vous des exemples à nous fournir ?</p><p></p><p>Merci</p>
+</div>
+</div>
+<div class='flex items-center justify-end px-16 pt-16 pb-16'>
+<div class='body-standard text-grey-600 flex items-center gap-8'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" class="text-grey-600 flex-shrink-0">
+<path d="M9.48591 17.24C10.3149 17.24 10.9868 16.5684 10.9868 15.74C10.9868 14.9116 10.3149 14.24 9.48591 14.24C8.65696 14.24 7.98497 14.9116 7.98497 15.74C7.98497 16.5684 8.65696 17.24 9.48591 17.24Z" fill="currentColor"></path>
+<path d="M17.4909 15.74C17.4909 16.5684 16.8189 17.24 15.99 17.24C15.161 17.24 14.489 16.5684 14.489 15.74C14.489 14.9116 15.161 14.24 15.99 14.24C16.8189 14.24 17.4909 14.9116 17.4909 15.74Z" fill="currentColor"></path>
+<path d="M22.494 17.24C23.323 17.24 23.995 16.5684 23.995 15.74C23.995 14.9116 23.323 14.24 22.494 14.24C21.6651 14.24 20.9931 14.9116 20.9931 15.74C20.9931 16.5684 21.6651 17.24 22.494 17.24Z" fill="currentColor"></path>
+<path d="M10.9868 22.24C10.9868 23.0684 10.3149 23.74 9.48591 23.74C8.65696 23.74 7.98497 23.0684 7.98497 22.24C7.98497 21.4116 8.65696 20.74 9.48591 20.74C10.3149 20.74 10.9868 21.4116 10.9868 22.24Z" fill="currentColor"></path>
+<path d="M15.99 23.74C16.8189 23.74 17.4909 23.0684 17.4909 22.24C17.4909 21.4116 16.8189 20.74 15.99 20.74C15.161 20.74 14.489 21.4116 14.489 22.24C14.489 23.0684 15.161 23.74 15.99 23.74Z" fill="currentColor"></path>
+<path d="M23.995 22.24C23.995 23.0684 23.323 23.74 22.494 23.74C21.6651 23.74 20.9931 23.0684 20.9931 22.24C20.9931 21.4116 21.6651 20.74 22.494 20.74C23.323 20.74 23.995 21.4116 23.995 22.24Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.9987 5H23.995V2C23.995 1.44 23.5547 1 22.9944 1C22.434 1 21.9937 1.44 21.9937 2V5H9.98624V2C9.98624 1.44 9.54597 1 8.98562 1C8.42526 1 7.98499 1.44 7.98499 2V5H2.00125C0.900563 5 0 5.88 0 7V29C0 30.1 0.900563 31 2.00125 31H29.9987C31.0994 31 32 30.1 32 29V7C32 5.88 31.0994 5 29.9987 5ZM29.9987 29H2.00125V7H7.98499V10C7.98499 10.54 8.44528 11 8.98562 11C9.52595 11 9.98624 10.54 9.98624 10V7H21.9937V10C21.9937 10.54 22.454 11 22.9944 11C23.5347 11 23.995 10.54 23.995 10V7H29.9987V29Z" fill="currentColor"></path>
+</svg>
+12/01/2026
+</div>
+</div>
+</div>
+</div>
+<div class='comment py-16' data-track-post-message='false' id='comment_16020'>
+<div class='bg-primary-white rounded-lg w-full'>
+<div class='md:flex justify-between items-start overflow-x-hidden'>
+<div class='flex items-center justify-between w-full'>
+<turbo-frame id="comment_user_info_16020"><div class='p-16 bg-primary-white rounded-lg w-full'>
+<div class='flex flex-wrap items-center gap-8 mb-8'>
+<div class='avatar-user relative shrink-0'>
+<img alt="Alice_Paul avatar" loading="lazy" style="width: 32px; height: 32px" class="object-cover rounded-md " src="https://community.qonto.com/store/users/238/d036bd01a5a8a712f39b90566025c1ba.jpeg" />
+<a class="absolute h-full w-full top-0 left-0 bottom-0 bg-transparent z-1" data-turbo-frame="_top" href="/fr/members/alice_paul"></a>
+</div>
+
+<a class="body-prominent" data-turbo-frame="_top" href="/fr/members/alice_paul">Alice Paul</a>
+<p class='text-12 leading-16 rounded py-4 px-8 w-fit flex items-center' style='background-color: #093b75; color: #ffffff'>
+Équipe Qonto
+</p>
+
+<p class='text-12 leading-16 rounded py-4 px-8 w-fit flex items-center' style='background-color: #0d5563; color: #c8ffec'>
+Expert Finpal
+</p>
+
+<a target="_blank" rel="nofollow noopener" title="Voir le profil LinkedIn" class="flex items-center" href="https://www.linkedin.com/in/alicedubs/"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+<path d="M0 1.719C0 0.7695 0.789 0 1.7625 0H22.2375C23.211 0 24 0.7695 24 1.719V22.281C24 23.2305 23.211 24 22.2375 24H1.7625C0.789 24 0 23.2305 0 22.281V1.719ZM7.4145 20.091V9.2535H3.813V20.091H7.4145ZM5.6145 7.773C6.87 7.773 7.6515 6.942 7.6515 5.901C7.629 4.8375 6.8715 4.029 5.6385 4.029C4.4055 4.029 3.6 4.839 3.6 5.901C3.6 6.942 4.3815 7.773 5.5905 7.773H5.6145ZM12.9765 20.091V14.0385C12.9765 13.7145 13.0005 13.3905 13.0965 13.1595C13.356 12.513 13.9485 11.8425 14.9445 11.8425C16.248 11.8425 16.7685 12.8355 16.7685 14.2935V20.091H20.37V13.875C20.37 10.545 18.594 8.997 16.224 8.997C14.313 8.997 13.4565 10.047 12.9765 10.7865V10.824H12.9525L12.9765 10.7865V9.2535H9.3765C9.4215 10.2705 9.3765 20.091 9.3765 20.091H12.9765Z" fill="#3275C4"></path>
+</svg>
+</a></div>
+<div class='body-standard text-grey-600'>
+Community Expert @ Qonto
+</div>
+</div>
+
+</turbo-frame>
+
+</div>
+</div>
+<div class='w-full' id='edit_comment_16020'>
+<div class='tiptap-content-body py-0'>
+<p>Bonjour <a href="/fr/members/youny" class="mention" target="_blank" rel="noopener noreferrer nofollow">@Younès </a> merci pour la question et l'intérêt pour notre programme d'affiliation ! Bien sûr le programme est toujours actif.</p><p></p><p>🎁 <strong>Processus</strong> : </p><p>Le programme d'affiliation est conçu pour les partenaires pros qui souhait<strong>ent recommander Qonto de manière régulière. </strong>Contrairement au parrainage "classique" ("recommender Qonto" dans l'app), tu bénéficies d'une commission dès que le compte est validé (pas besoin d'attendre une dépense) et d'outils de suivi via notre plateforme partenaire. Les commissions varient selon le forfait souscrit.</p><p></p><p><strong>Après votre candidature, voici comment ça se passe : </strong></p><ol>
+<li><p><strong>On étudie votre profil</strong> (audience, trafic, comment vous comptez intégrer Qonto)</p></li>
+<li><p><strong>Si vous êtes accepté</strong>, on vous recontacte pour vous inscrire sur la plateforme d'affiliation avec un media kit et un lien trackable personnalisé.</p></li>
+<li><p><strong>Ce qu'on attend de vous</strong> :</p></li>
+</ol><ul>
+<li><p>✅ Intégrer votre lien sur vos contenus (blog, comparateurs B2B, réseaux sociaux)</p></li>
+<li><p>❌ Pas de cashback, codes promo non validés, ou enchères sur notre marque</p></li>
+</ul><p></p><p><strong>Le meilleur exemple que je partage est celui de notre affilié et ambassadeur </strong><a href="/fr/members/baptistebca-ee127da7-68d5-4377-9fec-7458d2d06708" class="mention" target="_blank" rel="noopener noreferrer nofollow">@Baptiste Bca</a> :</p><p></p><iframe width="640" height="480" rel="1" src="https://www.youtube.com/embed/FD1tqEPuQ0Y?modestbranding=1&amp;rel=1"></iframe><p></p><p>📧 Des questions ? N'hésite pas à solliciter en direct <a target="_blank" rel="noopener noreferrer nofollow" href="mailto:affiliate@qonto.com"><strong>affiliate@qonto.com</strong></a></p>
+</div>
+</div>
+<div class='flex items-center justify-end px-16 pt-16 pb-16'>
+<div class='body-standard text-grey-600 flex items-center gap-8'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" class="text-grey-600 flex-shrink-0">
+<path d="M9.48591 17.24C10.3149 17.24 10.9868 16.5684 10.9868 15.74C10.9868 14.9116 10.3149 14.24 9.48591 14.24C8.65696 14.24 7.98497 14.9116 7.98497 15.74C7.98497 16.5684 8.65696 17.24 9.48591 17.24Z" fill="currentColor"></path>
+<path d="M17.4909 15.74C17.4909 16.5684 16.8189 17.24 15.99 17.24C15.161 17.24 14.489 16.5684 14.489 15.74C14.489 14.9116 15.161 14.24 15.99 14.24C16.8189 14.24 17.4909 14.9116 17.4909 15.74Z" fill="currentColor"></path>
+<path d="M22.494 17.24C23.323 17.24 23.995 16.5684 23.995 15.74C23.995 14.9116 23.323 14.24 22.494 14.24C21.6651 14.24 20.9931 14.9116 20.9931 15.74C20.9931 16.5684 21.6651 17.24 22.494 17.24Z" fill="currentColor"></path>
+<path d="M10.9868 22.24C10.9868 23.0684 10.3149 23.74 9.48591 23.74C8.65696 23.74 7.98497 23.0684 7.98497 22.24C7.98497 21.4116 8.65696 20.74 9.48591 20.74C10.3149 20.74 10.9868 21.4116 10.9868 22.24Z" fill="currentColor"></path>
+<path d="M15.99 23.74C16.8189 23.74 17.4909 23.0684 17.4909 22.24C17.4909 21.4116 16.8189 20.74 15.99 20.74C15.161 20.74 14.489 21.4116 14.489 22.24C14.489 23.0684 15.161 23.74 15.99 23.74Z" fill="currentColor"></path>
+<path d="M23.995 22.24C23.995 23.0684 23.323 23.74 22.494 23.74C21.6651 23.74 20.9931 23.0684 20.9931 22.24C20.9931 21.4116 21.6651 20.74 22.494 20.74C23.323 20.74 23.995 21.4116 23.995 22.24Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.9987 5H23.995V2C23.995 1.44 23.5547 1 22.9944 1C22.434 1 21.9937 1.44 21.9937 2V5H9.98624V2C9.98624 1.44 9.54597 1 8.98562 1C8.42526 1 7.98499 1.44 7.98499 2V5H2.00125C0.900563 5 0 5.88 0 7V29C0 30.1 0.900563 31 2.00125 31H29.9987C31.0994 31 32 30.1 32 29V7C32 5.88 31.0994 5 29.9987 5ZM29.9987 29H2.00125V7H7.98499V10C7.98499 10.54 8.44528 11 8.98562 11C9.52595 11 9.98624 10.54 9.98624 10V7H21.9937V10C21.9937 10.54 22.454 11 22.9944 11C23.5347 11 23.995 10.54 23.995 10V7H29.9987V29Z" fill="currentColor"></path>
+</svg>
+15/01/2026
+</div>
+</div>
+</div>
+</div>
+<div class='comment py-16' data-track-post-message='false' id='comment_16827'>
+<div class='bg-primary-white rounded-lg w-full'>
+<div class='md:flex justify-between items-start overflow-x-hidden'>
+<div class='flex items-center justify-between w-full'>
+<turbo-frame id="comment_user_info_16827"><div class='p-16 bg-primary-white rounded-lg w-full'>
+<div class='flex flex-wrap items-center gap-8 mb-8'>
+<div class='avatar-user relative shrink-0'>
+<img alt="Alice_Paul avatar" loading="lazy" style="width: 32px; height: 32px" class="object-cover rounded-md " src="https://community.qonto.com/store/users/238/d036bd01a5a8a712f39b90566025c1ba.jpeg" />
+<a class="absolute h-full w-full top-0 left-0 bottom-0 bg-transparent z-1" data-turbo-frame="_top" href="/fr/members/alice_paul"></a>
+</div>
+
+<a class="body-prominent" data-turbo-frame="_top" href="/fr/members/alice_paul">Alice Paul</a>
+<p class='text-12 leading-16 rounded py-4 px-8 w-fit flex items-center' style='background-color: #093b75; color: #ffffff'>
+Équipe Qonto
+</p>
+
+<p class='text-12 leading-16 rounded py-4 px-8 w-fit flex items-center' style='background-color: #0d5563; color: #c8ffec'>
+Expert Finpal
+</p>
+
+<a target="_blank" rel="nofollow noopener" title="Voir le profil LinkedIn" class="flex items-center" href="https://www.linkedin.com/in/alicedubs/"><svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none">
+<path d="M0 1.719C0 0.7695 0.789 0 1.7625 0H22.2375C23.211 0 24 0.7695 24 1.719V22.281C24 23.2305 23.211 24 22.2375 24H1.7625C0.789 24 0 23.2305 0 22.281V1.719ZM7.4145 20.091V9.2535H3.813V20.091H7.4145ZM5.6145 7.773C6.87 7.773 7.6515 6.942 7.6515 5.901C7.629 4.8375 6.8715 4.029 5.6385 4.029C4.4055 4.029 3.6 4.839 3.6 5.901C3.6 6.942 4.3815 7.773 5.5905 7.773H5.6145ZM12.9765 20.091V14.0385C12.9765 13.7145 13.0005 13.3905 13.0965 13.1595C13.356 12.513 13.9485 11.8425 14.9445 11.8425C16.248 11.8425 16.7685 12.8355 16.7685 14.2935V20.091H20.37V13.875C20.37 10.545 18.594 8.997 16.224 8.997C14.313 8.997 13.4565 10.047 12.9765 10.7865V10.824H12.9525L12.9765 10.7865V9.2535H9.3765C9.4215 10.2705 9.3765 20.091 9.3765 20.091H12.9765Z" fill="#3275C4"></path>
+</svg>
+</a></div>
+<div class='body-standard text-grey-600'>
+Community Expert @ Qonto
+</div>
+</div>
+
+</turbo-frame>
+
+</div>
+</div>
+<div class='w-full' id='edit_comment_16827'>
+<div class='tiptap-content-body py-0'>
+<p><a href="/fr/members/winnie-drive" class="mention" target="_blank" rel="noopener noreferrer nofollow">@Winnie Drive</a> je vous re-partage les éléments liés au programme d'Affiliation Qonto.</p><p>Au plaisir de vous voir lancer votre activité d'académie ! </p>
+</div>
+</div>
+<div class='flex items-center justify-end px-16 pt-16 pb-16'>
+<div class='body-standard text-grey-600 flex items-center gap-8'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" class="text-grey-600 flex-shrink-0">
+<path d="M9.48591 17.24C10.3149 17.24 10.9868 16.5684 10.9868 15.74C10.9868 14.9116 10.3149 14.24 9.48591 14.24C8.65696 14.24 7.98497 14.9116 7.98497 15.74C7.98497 16.5684 8.65696 17.24 9.48591 17.24Z" fill="currentColor"></path>
+<path d="M17.4909 15.74C17.4909 16.5684 16.8189 17.24 15.99 17.24C15.161 17.24 14.489 16.5684 14.489 15.74C14.489 14.9116 15.161 14.24 15.99 14.24C16.8189 14.24 17.4909 14.9116 17.4909 15.74Z" fill="currentColor"></path>
+<path d="M22.494 17.24C23.323 17.24 23.995 16.5684 23.995 15.74C23.995 14.9116 23.323 14.24 22.494 14.24C21.6651 14.24 20.9931 14.9116 20.9931 15.74C20.9931 16.5684 21.6651 17.24 22.494 17.24Z" fill="currentColor"></path>
+<path d="M10.9868 22.24C10.9868 23.0684 10.3149 23.74 9.48591 23.74C8.65696 23.74 7.98497 23.0684 7.98497 22.24C7.98497 21.4116 8.65696 20.74 9.48591 20.74C10.3149 20.74 10.9868 21.4116 10.9868 22.24Z" fill="currentColor"></path>
+<path d="M15.99 23.74C16.8189 23.74 17.4909 23.0684 17.4909 22.24C17.4909 21.4116 16.8189 20.74 15.99 20.74C15.161 20.74 14.489 21.4116 14.489 22.24C14.489 23.0684 15.161 23.74 15.99 23.74Z" fill="currentColor"></path>
+<path d="M23.995 22.24C23.995 23.0684 23.323 23.74 22.494 23.74C21.6651 23.74 20.9931 23.0684 20.9931 22.24C20.9931 21.4116 21.6651 20.74 22.494 20.74C23.323 20.74 23.995 21.4116 23.995 22.24Z" fill="currentColor"></path>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M29.9987 5H23.995V2C23.995 1.44 23.5547 1 22.9944 1C22.434 1 21.9937 1.44 21.9937 2V5H9.98624V2C9.98624 1.44 9.54597 1 8.98562 1C8.42526 1 7.98499 1.44 7.98499 2V5H2.00125C0.900563 5 0 5.88 0 7V29C0 30.1 0.900563 31 2.00125 31H29.9987C31.0994 31 32 30.1 32 29V7C32 5.88 31.0994 5 29.9987 5ZM29.9987 29H2.00125V7H7.98499V10C7.98499 10.54 8.44528 11 8.98562 11C9.52595 11 9.98624 10.54 9.98624 10V7H21.9937V10C21.9937 10.54 22.454 11 22.9944 11C23.5347 11 23.995 10.54 23.995 10V7H29.9987V29Z" fill="currentColor"></path>
+</svg>
+16/02/2026
+</div>
+</div>
+</div>
+</div>
+
+</turbo-frame>
+<div class='flex justify-end mt-16'>
+
+</div>
+<div id='comment-form-wrapper'>
+<a class="btn inline-flex " data-turbo-frame="_top" href="/fr/users/sign_in">Répondre</a>
+</div>
+
+</div>
+</turbo-frame><div class='lg:hidden'>
+<h2 class='heading-subsection mb-24'>
+Sur le même thème
+</h2>
+<div class='flex flex-col divide-y divide-grey-200'>
+<div class='w-full py-12'>
+<a class="flex flex-col items-start gap-4" href="/fr/clubqonto/articles/signature-electronique-des-devis"><div class='body-prominent'>
+Signature électronique des devis
+</div>
+<div class='body-standard text-grey-600'>
+Hello, Qui fait ses devis sur Qonto ?Ça pourrait être intéressant d&#39;avoir une fonctionnalité qui permette de demander une signature électronique de (...)
+</div>
+</a></div>
+
+<div class='w-full py-12'>
+<a class="flex flex-col items-start gap-4" href="/fr/clubqonto/articles/votre-compte-pro-maintenant-remunere"><div class='body-prominent'>
+Votre compte pro, maintenant rémunéré 
+</div>
+<div class='body-standard text-grey-600'>
+Vous en avez marre de voir votre cash “dormir” sur votre compte pro ?Activez la Rémunération de compte Qonto, effectuez au moins 5 paiements éligibles (...)
+</div>
+</a></div>
+
+<div class='w-full py-12'>
+<a class="flex flex-col items-start gap-4" href="/fr/clubqonto/articles/relier-excel-et-qonto-en-temps-reel"><div class='body-prominent'>
+Relier Excel et Qonto en temps réel 🔌✨
+</div>
+<div class='body-standard text-grey-600'>
+Imaginez votre tableur Excel relié à votre compte Qonto en temps réel 💭. Un tableau de bord sur-mesure, vous permettant de suivre vos écarts de (...)
+</div>
+</a></div>
+
+</div>
+
+</div>
+</div>
+</div>
+
+</main>
+<footer class='px-20 border-t border-grey-300' id='footer'>
+<div class='max-w-1200 mx-auto'>
+<div class='grid grid-cols-12 gap-x-24 lg:my-40'>
+<div class='col-span-12 lg:col-span-3 text-18 mb-14 lg:mb-0'>
+<div class='mt-32 lg:mt-0'>
+<svg xmlns="http://www.w3.org/2000/svg" width="153" height="43" viewBox="0 0 85 24" fill="none" class="footer-logo footer-logo">
+<path d="M43.6038 23.0908H46.8235V13.9998C46.8235 11.818 48.3873 10.0908 50.4111 10.0908C52.4349 10.0908 54.1828 11.7271 54.1828 13.9998V23.0908H57.6784V13.818C57.6784 9.90893 54.4587 6.90894 50.9631 6.90894C49.6752 6.90894 48.0193 7.36348 46.8235 8.99984V7.27257H43.6038V23.0908Z" fill="#1D1D1B"></path>
+<path d="M76.5369 6.90894C71.8453 6.90894 68.1656 10.6362 68.1656 15.2726C68.1656 19.9998 71.7533 23.4544 76.5369 23.4544C81.3204 23.4544 85.0001 19.9998 85.0001 15.2726C85.0001 10.6362 81.4124 6.90894 76.5369 6.90894ZM76.5369 20.1817C73.8691 20.1817 71.7533 17.9998 71.7533 15.2726C71.7533 12.3635 73.9611 10.2726 76.5369 10.2726C79.2966 10.2726 81.5044 12.3635 81.5044 15.2726C81.5044 17.9998 79.3886 20.1817 76.5369 20.1817Z" fill="#1D1D1B"></path>
+<path d="M67.6138 23.0907V19.7271C65.222 20.9089 62.9222 19.9998 62.9222 17.3635V10.4544H67.2458V7.27255H62.9222V3.18164H59.5186V16.818C59.5186 22.4544 63.3822 24.3635 67.6138 23.0907Z" fill="#1D1D1B"></path>
+<path d="M33.3008 6.90894C28.6092 6.90894 24.9296 10.6362 24.9296 15.2726C24.9296 19.9998 28.5172 23.4544 33.3008 23.4544C38.0843 23.4544 41.764 19.9998 41.764 15.2726C41.764 10.6362 38.1763 6.90894 33.3008 6.90894ZM33.3008 20.1817C30.633 20.1817 28.5172 17.9998 28.5172 15.2726C28.5172 12.3635 30.633 10.2726 33.3008 10.2726C36.0605 10.2726 38.2683 12.3635 38.2683 15.2726C38.2683 17.9998 36.0605 20.1817 33.3008 20.1817Z" fill="#1D1D1B"></path>
+<path d="M11.6829 0C5.05953 0 0 5 0 11.8182C0 18.3636 5.05953 23.5455 11.6829 23.5455C18.4903 23.5455 23.5498 18.3636 23.5498 11.9091C23.5498 5 18.4903 0 11.6829 0ZM11.6829 20C7.08334 20 3.67965 16.5455 3.67965 11.8182C3.67965 6.90909 7.08334 3.27273 11.6829 3.27273C16.3745 3.27273 19.7781 6.90909 19.7781 11.7273C19.7781 16.5455 16.3745 20 11.6829 20Z" fill="#1D1D1B"></path>
+<path d="M22.9978 24C16.3744 23.2727 12.1428 20 10.027 13.8182L13.3387 12.7273C14.9945 17.6364 18.1222 20.0909 23.3657 20.6364L22.9978 24Z" fill="#1D1D1B"></path>
+</svg>
+</div>
+</div>
+<div class='hidden lg:block lg:col-span-1'></div>
+<div class='col-span-12 lg:col-span-8'>
+<div class='grid grid-cols-12 text-14 lg:text-16' data-controller='accordion'>
+<div class='accordion-dropdown col-span-12 border-b border-grey-100 lg:border-none lg:col-span-3' data-accordion-target='accordion'>
+<div class='accordion-title my-16 flex items-center justify-between open' data-accordion-target='title' data-action='click-&gt;accordion#clickTitle'>
+<div class='span body-small-neutral'>
+Nos communautés
+</div>
+<div class='span lg:hidden'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" class="ml-3 accordion-arrow duration-500 ease-out">
+<path d="M16 22.98C15.74 22.98 15.48 22.88 15.3 22.68L3.32002 10.7C2.92002 10.32 2.92002 9.68 3.32002 9.3C3.72002 8.92 4.34002 8.9 4.72002 9.3L15.98 20.56L27.26 9.3C27.66 8.9 28.28 8.9 28.68 9.3C29.08 9.7 29.08 10.32 28.68 10.72L16.7 22.7C16.5 22.9 16.24 23 16 23V22.98Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+<div class='accordion-menu pl-16 lg:p-0 lg:block'>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a class="text-14 lg:text-16" href="/fr/finpal">Finpal</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a class="text-14 lg:text-16" href="/fr/strong-her">StrongHer</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a class="text-14 lg:text-16" href="/fr/clubqonto">ClubQonto</a>
+</div>
+</div>
+</div>
+<div class='accordion-dropdown col-span-12 border-b border-grey-100 lg:border-none lg:col-span-6' data-accordion-target='accordion'>
+<div class='accordion-title my-16 flex items-center justify-between open' data-accordion-target='title' data-action='click-&gt;accordion#clickTitle'>
+<div class='span body-small-neutral'>
+Discussions populaires
+</div>
+<div class='span lg:hidden'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" class="ml-3 accordion-arrow duration-500 ease-out">
+<path d="M16 22.98C15.74 22.98 15.48 22.88 15.3 22.68L3.32002 10.7C2.92002 10.32 2.92002 9.68 3.32002 9.3C3.72002 8.92 4.34002 8.9 4.72002 9.3L15.98 20.56L27.26 9.3C27.66 8.9 28.28 8.9 28.68 9.3C29.08 9.7 29.08 10.32 28.68 10.72L16.7 22.7C16.5 22.9 16.24 23 16 23V22.98Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+<div class='accordion-menu pl-16 lg:p-0 lg:block'>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a class="text-14 lg:text-16" href="/fr/strong-her/articles/dev-pro/bienvenue-sur-strongher-le-guide-pour-bien-demarrer">Bienvenue sur StrongHer : le guide pour bien dé...</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a class="text-14 lg:text-16" href="/fr/finpal/articles/carrieres-finance/bienvenue-sur-finpal-le-guide-pour-bien-demarrer">Bienvenue sur Finpal : le guide pour bien démarrer</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a class="text-14 lg:text-16" href="/fr/clubqonto/articles/actus-qonto/retour-d-experience-agregation-de-comptes-qonto">Retour d’expérience : Agrégation de Comptes Qonto</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a class="text-14 lg:text-16" href="/fr/finpal/articles/carrieres-finance/impact-de-l-ia-sur-les-carrieres-productivite">Impact de l&#39;IA sur les carrières/productivité</a>
+</div>
+</div>
+</div>
+<div class='accordion-dropdown col-span-12 border-b border-grey-100 lg:border-none lg:col-span-3' data-accordion-target='accordion'>
+<div class='accordion-title my-16 flex items-center justify-between open' data-accordion-target='title' data-action='click-&gt;accordion#clickTitle'>
+<div class='span body-small-neutral'>
+En savoir plus
+</div>
+<div class='span lg:hidden'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 32 32" fill="none" class="ml-3 accordion-arrow duration-500 ease-out">
+<path d="M16 22.98C15.74 22.98 15.48 22.88 15.3 22.68L3.32002 10.7C2.92002 10.32 2.92002 9.68 3.32002 9.3C3.72002 8.92 4.34002 8.9 4.72002 9.3L15.98 20.56L27.26 9.3C27.66 8.9 28.28 8.9 28.68 9.3C29.08 9.7 29.08 10.32 28.68 10.72L16.7 22.7C16.5 22.9 16.24 23 16 23V22.98Z" fill="currentColor"></path>
+</svg>
+</div>
+</div>
+<div class='accordion-menu pl-16 lg:p-0 lg:block'>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a target="_blank" class="text-14 lg:text-16" href="https://qonto.com/fr">Compte pro en ligne</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a target="_blank" class="text-14 lg:text-16" href="https://qonto.com/fr/blog">Blog</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a target="_blank" class="text-14 lg:text-16" href="https://qonto.com/fr/press">Newsroom</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a target="_blank" class="text-14 lg:text-16" href="https://qonto.com/fr/open-an-account">Ouvrir un compte</a>
+</div>
+<div class='pb-16 lg:pb-8 lg:text-16'>
+<a target="_blank" class="text-14 lg:text-16" href="https://qonto.com/fr/glossary">Glossaire finance</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class='text-12 leading-4 pt-32 pb-16 lg:border-t lg:border-grey-100'>
+<div class='flex justify-between items-center pb-16'>
+<div class='inline-block caption-small-slim leading-8'>
+<span class='pr-16'><a target="_blank" class="text-12" rel="noopener" href="https://legal.qonto.com/fr#template-wf2wgdzgo">Politique de confidentialité</a></span>
+<span class='pr-16'><a target="_blank" class="text-12" rel="noopener" href="https://legal.qonto.com/#terms-community-fr">Conditions générales d&#39;utilisation</a></span>
+<span class='pr-16'><a target="_blank" class="text-12" rel="noopener" href="https://legal.qonto.com/fr">Documents légaux Qonto</a></span>
+</div>
+<div class='hidden lg:block'>
+<div class='lang-switch-container group xl:mr-0 flex items-center lg:relative cursor-pointer h-auto py-16 relative' data-action='click@window-&gt;reveal#clickOutside keydown.esc-&gt;reveal#hide' data-controller='reveal'>
+<button name="button" type="submit" class="button-switcher flex gap-8 items-center justify-center mx-auto relative w-full" data-action="click-&gt;reveal#toggle"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" class="lazy rounded-full mr-4 lazy rounded-full mr-4">
+<g clip-path="url(#clip0)">
+<rect width="16" height="16" fill="white"></rect>
+<rect width="5.33333" height="16" fill="#1035BB"></rect>
+<rect x="5.3335" width="5.33333" height="16" fill="white"></rect>
+<rect x="10.6665" width="5.33333" height="16" fill="#E5283F"></rect>
+</g>
+<defs>
+<clipPath id="clip0">
+<rect width="16" height="16" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+<span class='uppercase text-18'>fr</span>
+<span><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 32 32" fill="none" class="langPicker ml-4 lg:block dropdown-chevron-icon flex-shrink-0" data-reveal-target="arrow">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.03642 15.9596C4.42695 15.569 5.06011 15.569 5.45064 15.9596L15.0769 25.5858V4C15.0769 3.44771 15.5246 3 16.0769 3C16.6291 3 17.0769 3.44771 17.0769 4V25.5858L26.7031 15.9596C27.0936 15.569 27.7268 15.569 28.1173 15.9596C28.5078 16.3501 28.5078 16.9832 28.1173 17.3738L16.784 28.7071C16.3934 29.0976 15.7603 29.0976 15.3698 28.7071L4.03642 17.3738C3.6459 16.9832 3.6459 16.3501 4.03642 15.9596Z" fill="currentColor"></path>
+</svg></span>
+</button><div class='lang-drop-switch border border-grey-100 absolute hidden m-auto p-24 block rounded-md flex flex-col justify-center bg-primary-white text-primary-black w-310 xl:w-340 shadow-light lg:bottom-36 lg:-right-14 top-auto' data-reveal-target='item' id='lang-drop-footer'>
+<p class='text-18 leading-24 mb-8'>
+Sélectionnez votre pays
+</p>
+<div class='text-14 leading-22 mb-16'>
+Découvrez nos communautés spécifiques à chaque pays dans la langue associée.
+</div>
+<div class='flex justify-between'>
+<ul class='w-1/2' style='list-style-type: none; padding: 0;'>
+<li class='mb-8 last:mb-0'>
+<div class='flex px-8 py-4 items-center w-fit'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" class="rounded-full rounded-full">
+<g clip-path="url(#clip0)">
+<rect width="16" height="16" fill="white"></rect>
+<rect width="5.33333" height="16" fill="#1035BB"></rect>
+<rect x="5.3335" width="5.33333" height="16" fill="white"></rect>
+<rect x="10.6665" width="5.33333" height="16" fill="#E5283F"></rect>
+</g>
+<defs>
+<clipPath id="clip0">
+<rect width="16" height="16" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+<div class='ml-8 text-14 leading-24 lg:leading-22 text-grey-500 no-darkmode'>
+France
+</div>
+</div>
+</li>
+</ul>
+<ul class='w-1/2' style='list-style-type: none; padding: 0;'>
+<li class='mb-8 last:mb-0'>
+<a class="flex px-8 py-4 items-center hover:bg-grey-50 hover:rounded w-fit" href="/it"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" class="rounded-full rounded-full">
+<g clip-path="url(#clip0)">
+<rect width="16" height="16" fill="white"></rect>
+<rect width="5.33333" height="16" fill="#2E951D"></rect>
+<rect x="5.3335" width="5.33333" height="16" fill="white"></rect>
+<rect x="10.6665" width="5.33333" height="16" fill="#E5283F"></rect>
+</g>
+<defs>
+<clipPath id="clip0">
+<rect width="16" height="16" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+<div class='ml-8 text-14 leading-24 lg:leading-22'>
+Italia
+</div>
+</a></li>
+</ul>
+</div>
+</div>
+</div>
+
+</div>
+</div>
+<div class='lg:hidden'>
+<div class='lang-switch-container group xl:mr-0 flex items-center lg:relative cursor-pointer h-auto py-16 relative' data-action='click@window-&gt;reveal#clickOutside keydown.esc-&gt;reveal#hide' data-controller='reveal'>
+<button name="button" type="submit" class="button-switcher flex gap-8 items-center justify-center mx-auto relative w-full" data-action="click-&gt;reveal#toggle"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" class="lazy rounded-full mr-4 lazy rounded-full mr-4">
+<g clip-path="url(#clip0)">
+<rect width="16" height="16" fill="white"></rect>
+<rect width="5.33333" height="16" fill="#1035BB"></rect>
+<rect x="5.3335" width="5.33333" height="16" fill="white"></rect>
+<rect x="10.6665" width="5.33333" height="16" fill="#E5283F"></rect>
+</g>
+<defs>
+<clipPath id="clip0">
+<rect width="16" height="16" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+<span class='uppercase text-18'>fr</span>
+<span><svg xmlns="http://www.w3.org/2000/svg" width="12" height="12" viewBox="0 0 32 32" fill="none" class="langPicker ml-4 lg:block dropdown-chevron-icon flex-shrink-0" data-reveal-target="arrow">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M4.03642 15.9596C4.42695 15.569 5.06011 15.569 5.45064 15.9596L15.0769 25.5858V4C15.0769 3.44771 15.5246 3 16.0769 3C16.6291 3 17.0769 3.44771 17.0769 4V25.5858L26.7031 15.9596C27.0936 15.569 27.7268 15.569 28.1173 15.9596C28.5078 16.3501 28.5078 16.9832 28.1173 17.3738L16.784 28.7071C16.3934 29.0976 15.7603 29.0976 15.3698 28.7071L4.03642 17.3738C3.6459 16.9832 3.6459 16.3501 4.03642 15.9596Z" fill="currentColor"></path>
+</svg></span>
+</button><div class='lang-drop-switch border border-grey-100 absolute hidden m-auto p-24 block rounded-md flex flex-col justify-center bg-primary-white text-primary-black w-310 xl:w-340 shadow-light lg:bottom-36 lg:-right-14 top-auto' data-reveal-target='item' id='lang-drop-footer'>
+<p class='text-18 leading-24 mb-8'>
+Sélectionnez votre pays
+</p>
+<div class='text-14 leading-22 mb-16'>
+Découvrez nos communautés spécifiques à chaque pays dans la langue associée.
+</div>
+<div class='flex justify-between'>
+<ul class='w-1/2' style='list-style-type: none; padding: 0;'>
+<li class='mb-8 last:mb-0'>
+<div class='flex px-8 py-4 items-center w-fit'>
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" class="rounded-full rounded-full">
+<g clip-path="url(#clip0)">
+<rect width="16" height="16" fill="white"></rect>
+<rect width="5.33333" height="16" fill="#1035BB"></rect>
+<rect x="5.3335" width="5.33333" height="16" fill="white"></rect>
+<rect x="10.6665" width="5.33333" height="16" fill="#E5283F"></rect>
+</g>
+<defs>
+<clipPath id="clip0">
+<rect width="16" height="16" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+<div class='ml-8 text-14 leading-24 lg:leading-22 text-grey-500 no-darkmode'>
+France
+</div>
+</div>
+</li>
+</ul>
+<ul class='w-1/2' style='list-style-type: none; padding: 0;'>
+<li class='mb-8 last:mb-0'>
+<a class="flex px-8 py-4 items-center hover:bg-grey-50 hover:rounded w-fit" href="/it"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16" fill="none" class="rounded-full rounded-full">
+<g clip-path="url(#clip0)">
+<rect width="16" height="16" fill="white"></rect>
+<rect width="5.33333" height="16" fill="#2E951D"></rect>
+<rect x="5.3335" width="5.33333" height="16" fill="white"></rect>
+<rect x="10.6665" width="5.33333" height="16" fill="#E5283F"></rect>
+</g>
+<defs>
+<clipPath id="clip0">
+<rect width="16" height="16" fill="white"></rect>
+</clipPath>
+</defs>
+</svg>
+<div class='ml-8 text-14 leading-24 lg:leading-22'>
+Italia
+</div>
+</a></li>
+</ul>
+</div>
+</div>
+</div>
+
+</div>
+<div class='mb-4 caption-small-slim'>
+Qonto SA, société anonyme au capital de €301.195,43, immatriculée au RCS de Paris sous le numéro 819 489 626, dont le siège social se situe 6 impasse Bonne Nouvelle, est un établissement de crédit agréé par la Banque centrale européenne et supervisé par l&#39;Autorité de Contrôle Prudentiel et de Résolution (ACPR), sous le numéro d&#39;enregistrement 16958.
+<br>
+<br>
+Qonto est également enregistré en qualité d’intermédiaire sous le numéro 18004091 auprès de l’ORIAS (Organisme pour le registre des intermédiaires en Assurances, plus de détails sur www.orias.fr).
+</div>
+</div>
+</div>
+</footer>
+
+</div>
+<script type='application/ld+json'>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "Qonto Community",
+      "@id": "https://community.qonto.com/fr#website",
+      "url": "https://community.qonto.com/fr",
+      "inLanguage": "fr",
+      "publisher": {
+        "@id": "https://community.qonto.com#organization"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://community.qonto.com/fr?search=search_term_string",
+        "query-input": "required name=search_term_string"
+      },
+      "hasPart": [
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Accueil",
+          "url": "https://community.qonto.com/fr"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Communautés",
+          "url": "https://community.qonto.com/fr/categories"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Évènements",
+          "url": "https://community.qonto.com/fr/events"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Annuaire des membres",
+          "url": "https://community.qonto.com/fr/members"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Groupes",
+          "url": "https://community.qonto.com/fr/groups"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Créer un compte",
+          "url": "https://community.qonto.com/fr/users/sign_up"
+        },
+        {
+          "@type": "SiteNavigationElement",
+          "name": "Se connecter",
+          "url": "https://community.qonto.com/fr/users/sign_in"
+        }
+      ]
+    },
+    {
+      "@type": "Brand",
+      "@id": "https://qonto.com#brand",
+      "name": "Qonto",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://qonto.com/blog/assets/logo-7d4cecd23c516a73d28522b73227cb8bdc80cbbe1d7c83d9228a7e0ab84a0852.svg",
+        "caption": "Qonto"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "Qonto",
+      "legalName": "Qonto SA",
+      "@id": "https://qonto.com#organization",
+      "numberOfEmployees": "\u003cspan class=\"translation_missing\" title=\"translation missing: frinterpolationsnumber_of_qontoers\"\u003eNumber Of Qontoers\u003c/span\u003e",
+      "description": "Qonto • La solution financière unique des entreprises et des indépendants. Nous mettons à disposition, en moins de 5 minutes, un compte pro moderne et complet, avec des cartes Mastercards pour gérer les finances de son business efficacement. Notre objectif est de renouveler le système traditionnel des comptes pros avec une technologie élaborée, des processes optimisés et un design élégant. En somme, nous révolutionnons le monde des comptes professionnels.",
+      "url": "https://qonto.com",
+      "knowsLanguage": [
+        "https://www.wikidata.org/wiki/Q150",
+        "https://www.wikidata.org/wiki/Q652"
+      ],
+      "knowsAbout": [
+        "https://www.wikidata.org/wiki/Q16319025",
+        "https://www.wikidata.org/wiki/Q837171",
+        "https://www.wikidata.org/wiki/Q7576280",
+        "https://www.wikidata.org/wiki/Q104636707",
+        "https://www.wikidata.org/wiki/Q7576277",
+        "https://www.wikidata.org/wiki/Q13426746",
+        "https://www.wikidata.org/wiki/Q4116214",
+        "https://www.wikidata.org/wiki/Q12653690",
+        "https://www.wikidata.org/wiki/Q10481245",
+        "https://www.wikidata.org/wiki/Q3707847",
+        "https://www.wikidata.org/wiki/Q215279",
+        "https://www.wikidata.org/wiki/Q6055890",
+        "https://www.wikidata.org/wiki/Q4112087",
+        "https://www.wikidata.org/wiki/Q12075810"
+      ],
+      "logo": {
+        "@type": "ImageObject",
+        "name": "Qonto Logo",
+        "url": "https://qonto.com/blog/assets/logo-7d4cecd23c516a73d28522b73227cb8bdc80cbbe1d7c83d9228a7e0ab84a0852.svg",
+        "caption": "Qonto",
+        "width": {
+          "@type": "QuantitativeValue",
+          "unitCode": "E37",
+          "value": "85"
+        },
+        "height": {
+          "@type": "QuantitativeValue",
+          "unitCode": "E37",
+          "value": "24"
+        }
+      },
+      "foundingDate": "2016-04-04",
+      "address": {
+        "streetAddress": "6 IMPASSE BONNE NOUVELLE",
+        "addressLocality": "Paris",
+        "addressRegion": "Ile-de-France",
+        "postalCode": "75010",
+        "addressCountry": "FR"
+      },
+      "founders": [
+        {
+          "@type": "Person",
+          "name": "Alexandre Prot"
+        },
+        {
+          "@type": "Person",
+          "name": "Steve Anavi"
+        }
+      ],
+      "sameAs": [
+        "https://www.facebook.com/getqonto",
+        "https://x.com/getqonto",
+        "https://www.linkedin.com/company/qonto",
+        "https://www.youtube.com/channel/UCW4la34_QYt52-5IvSK2qzg",
+        "https://www.instagram.com/qonto",
+        "https://dribbble.com/qonto",
+        "https://fr.wikipedia.org/wiki/Qonto",
+        "https://www.wikidata.org/wiki/Q56319259",
+        "https://www.crunchbase.com/organization/qonto"
+      ]
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto#webpage",
+      "url": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto",
+      "name": "Devenir partenaire Qonto",
+      "description": "Vous souhaitez recommander Qonto ? Postulez à notre programme d'affiliation !Les avantages du programme d'affiliation QontoNous aimons travailler avec des annonc",
+      "mainEntity": {
+        "@type": "DiscussionForumPosting",
+        "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto#discussionforumposting",
+        "url": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto",
+        "headline": "Devenir partenaire Qonto",
+        "description": "Vous souhaitez recommander Qonto ? Postulez à notre programme d'affiliation !Les avantages du programme d'affiliation QontoNous aimons travailler avec des annonc",
+        "articleSection": "ClubQonto",
+        "image": "https://qonto.com/blog/images/asset/4619/image/a3707b7dfec81eac12e6173362bde242.png",
+        "keywords": [
+          "ClubQonto"
+        ],
+        "author": {
+          "@type": "Person",
+          "@id": "https://community.qonto.com/fr/members/alice_paul#person",
+          "url": "https://community.qonto.com/fr/members/alice_paul",
+          "familyName": "Paul",
+          "givenName": "Alice",
+          "jobTitle": "Community Expert",
+          "description": "✨ Passionnée par l’animation de communautés, nous connectons les professionnel.les sur Qonto Community autour de l’entrepreneuriat, de la gestion financière, de ",
+          "nationality": "France",
+          "image": "https://community.qonto.com/store/users/238/d036bd01a5a8a712f39b90566025c1ba.jpeg",
+          "name": "Alice Paul",
+          "identifier": "alice_paul",
+          "alternateName": "Alice_Paul",
+          "interactionStatistic": [
+            {
+              "@type": "InteractionCounter",
+              "interactionType": "CommentAction",
+              "userInteractionCount": 132
+            },
+            {
+              "@type": "InteractionCounter",
+              "interactionType": "WriteAction",
+              "userInteractionCount": 70
+            }
+          ],
+          "worksFor": {
+            "@type": "Organization",
+            "name": "Qonto",
+            "url": ""
+          },
+          "sameAs": [
+            "https://www.linkedin.com/in/alicedubs/",
+            ""
+          ]
+        },
+        "datePublished": "2025-09-30T09:41:25+02:00",
+        "dateModified": "2026-02-16T12:17:28+01:00",
+        "contributor": [
+          {
+            "@type": "Person",
+            "@id": "https://community.qonto.com/fr/members/alice_paul#person",
+            "url": "https://community.qonto.com/fr/members/alice_paul",
+            "name": "Alice Paul"
+          },
+          {
+            "@type": "Person",
+            "@id": "https://community.qonto.com/fr/members/youny#person",
+            "url": "https://community.qonto.com/fr/members/youny",
+            "name": "Younès Younès"
+          }
+        ],
+        "text": "Vous souhaitez recommander Qonto ? Postulez à notre programme d'affiliation !Les avantages du programme d'affiliation QontoNous aimons travailler avec des annonceurs influents, dans des univers très variés qui partagent notre vision de l'excellence du service. Nous sommes toujours à l’écoute de propositions de partenariats.Augmentez vos revenusUne commission à la finalisation de l’inscription en ligne sur QontoUn bonus à l'activation du compte (premier virement entrant)Le montant des commissions varient en fonction des performancesBoostez vos performancesPrenez les derniers assets et bannières QontoRecevez les news mensuelles sur Qonto ainsi que sur l'industrie de la fin-techAccédez à une équipe dédiée pour vous aider à booster vos performancesAucune connaissance préalable requiseAcquérez des compétences en affiliation avec l'aide des ressources QontoRecevez des conseils étape par étape pour développer notre partenariatDécouvrez les spécificités de Qonto et l'univers bancaireComment postuler ?Contactez notre équipe : Postulez à notre programme.Qonto prendra contact avec vous pour discuter des prochaines étapes de notre partenariat.Recevez votre lien d'affiliation et tout les éléments nécessaires pour promouvoir Qonto.(Vous pouvez aussi commentez ce post pour nous indiquer que vous avez lancé la procédure ! Nous sommes toujours ravis de connaître nos affiliés et ambassadeurs.)Besoin de plus d'informations ?Consultez notre page dédiée : https://qonto.com/fr/affiliate",
+        "inLanguage": "fr",
+        "isPartOf": {
+          "@type": "WebPage",
+          "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto"
+        },
+        "interactionStatistic": [
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "ReadAction",
+            "userInteractionCount": 4758
+          },
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "JoinAction",
+            "userInteractionCount": 2
+          },
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "CommentAction",
+            "userInteractionCount": 3
+          }
+        ]
+      },
+      "inLanguage": "fr",
+      "isPartOf": {
+        "@type": "WebSite",
+        "@id": "https://community.qonto.com/"
+      },
+      "breadcrumb": {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@id": "https://community.qonto.com/",
+              "name": "Accueil"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@id": "https://community.qonto.com/fr/clubqonto",
+              "name": "ClubQonto"
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "item": {
+              "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto",
+              "name": "Devenir partenaire Qonto"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "@type": "Comment",
+      "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto#comment-16827",
+      "author": {
+        "@type": "Person",
+        "@id": "https://community.qonto.com/fr/members/alice_paul#person",
+        "url": "https://community.qonto.com/fr/members/alice_paul",
+        "familyName": "Paul",
+        "givenName": "Alice",
+        "jobTitle": "Community Expert",
+        "description": "✨ Passionnée par l’animation de communautés, nous connectons les professionnel.les sur Qonto Community autour de l’entrepreneuriat, de la gestion financière, de ",
+        "nationality": "France",
+        "image": "https://community.qonto.com/store/users/238/d036bd01a5a8a712f39b90566025c1ba.jpeg",
+        "name": "Alice Paul",
+        "identifier": "alice_paul",
+        "alternateName": "Alice_Paul",
+        "interactionStatistic": [
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "CommentAction",
+            "userInteractionCount": 132
+          },
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "WriteAction",
+            "userInteractionCount": 70
+          }
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Qonto",
+          "url": ""
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/alicedubs/",
+          ""
+        ]
+      },
+      "dateCreated": "2026-02-16T12:17:28+01:00",
+      "text": "@Winnie Drive je vous re-partage les éléments liés au programme d'Affiliation Qonto.Au plaisir de vous voir lancer votre activité d'académie ! ",
+      "identifier": "comment-16827",
+      "parentItem": {
+        "@type": "DiscussionForumPosting",
+        "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto#discussionforumposting"
+      }
+    },
+    {
+      "@type": "Comment",
+      "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto#comment-15921",
+      "author": {
+        "@type": "Person",
+        "@id": "https://community.qonto.com/fr/members/youny#person",
+        "url": "https://community.qonto.com/fr/members/youny",
+        "familyName": "Younès",
+        "givenName": "Younès",
+        "jobTitle": "Fondateur",
+        "description": null,
+        "nationality": "France",
+        "image": "https://community.qonto.com/store/users/363/e6d2aa840982f599105f82db46abdcaf",
+        "name": "Younès Younès",
+        "identifier": "youny",
+        "alternateName": "Youny",
+        "interactionStatistic": [
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "CommentAction",
+            "userInteractionCount": 28
+          },
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "WriteAction",
+            "userInteractionCount": 6
+          }
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Indépendant",
+          "url": null
+        },
+        "sameAs": []
+      },
+      "dateCreated": "2026-01-12T12:09:43+01:00",
+      "text": "Bonjour,Ce programme est-il toujours d'actualité ? Si oui, qu'est-ce qui est attendu exactement, avez-vous des exemples à nous fournir ?Merci",
+      "identifier": "comment-15921",
+      "parentItem": {
+        "@type": "DiscussionForumPosting",
+        "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto#discussionforumposting"
+      }
+    },
+    {
+      "@type": "Comment",
+      "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto#comment-16020",
+      "author": {
+        "@type": "Person",
+        "@id": "https://community.qonto.com/fr/members/alice_paul#person",
+        "url": "https://community.qonto.com/fr/members/alice_paul",
+        "familyName": "Paul",
+        "givenName": "Alice",
+        "jobTitle": "Community Expert",
+        "description": "✨ Passionnée par l’animation de communautés, nous connectons les professionnel.les sur Qonto Community autour de l’entrepreneuriat, de la gestion financière, de ",
+        "nationality": "France",
+        "image": "https://community.qonto.com/store/users/238/d036bd01a5a8a712f39b90566025c1ba.jpeg",
+        "name": "Alice Paul",
+        "identifier": "alice_paul",
+        "alternateName": "Alice_Paul",
+        "interactionStatistic": [
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "CommentAction",
+            "userInteractionCount": 132
+          },
+          {
+            "@type": "InteractionCounter",
+            "interactionType": "WriteAction",
+            "userInteractionCount": 70
+          }
+        ],
+        "worksFor": {
+          "@type": "Organization",
+          "name": "Qonto",
+          "url": ""
+        },
+        "sameAs": [
+          "https://www.linkedin.com/in/alicedubs/",
+          ""
+        ]
+      },
+      "dateCreated": "2026-01-15T11:00:15+01:00",
+      "text": "Bonjour @Younès  merci pour la question et l'intérêt pour notre programme d'affiliation ! Bien sûr le programme est toujours actif.🎁 Processus : Le programme d'affiliation est conçu pour les partenaires pros qui souhaitent recommander Qonto de manière régulière. Contrairement au parrainage \"classique\" (\"recommender Qonto\" dans l'app), tu bénéficies d'une commission dès que le compte est validé (pas besoin d'attendre une dépense) et d'outils de suivi via notre plateforme partenaire. Les commissions varient selon le forfait souscrit.Après votre candidature, voici comment ça se passe : On étudie votre profil (audience, trafic, comment vous comptez intégrer Qonto)Si vous êtes accepté, on vous recontacte pour vous inscrire sur la plateforme d'affiliation avec un media kit et un lien trackable personnalisé.Ce qu'on attend de vous :✅ Intégrer votre lien sur vos contenus (blog, comparateurs B2B, réseaux sociaux)❌ Pas de cashback, codes promo non validés, ou enchères sur notre marqueLe meilleur exemple que je partage est celui de notre affilié et ambassadeur @Baptiste Bca :📧 Des questions ? N'hésite pas à solliciter en direct affiliate@qonto.com",
+      "identifier": "comment-16020",
+      "parentItem": {
+        "@type": "DiscussionForumPosting",
+        "@id": "https://community.qonto.com/fr/clubqonto/articles/devenir-partenaire-qonto#discussionforumposting"
+      }
+    }
+  ]
+}
+</script>
+</body>
+</html>

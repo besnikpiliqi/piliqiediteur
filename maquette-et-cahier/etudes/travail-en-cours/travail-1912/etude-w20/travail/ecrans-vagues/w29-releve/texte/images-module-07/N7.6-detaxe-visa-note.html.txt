@@ -1,0 +1,98 @@
+Ticket
+Annotation de maquette · ne se code pas
+Nouveau · N7.6 · Après le visa : la vente est une exportation exonérée, la TVA est régularisée dans la déclaration du mois du visa ; « Rembourser la détaxe » et « Noter l'annulation » restent à portée.
+R72 · détaxe (D10) : un bordereau couvre un ou plusieurs tickets, avertissement jusqu'à 100,00 € TTC, visa au plus tard à la fin du troisième mois qui suit le mois du premier ticket.
+Données fixes · Ticket de détaxe du 29/11/2027 à 15:12 : « TK-MTR-2027-008171 » → « TK-MTR-2027-008124 », à chaque mention ; sa date ne change pas (documents-de-vente.md l. 27 ; documents-de-vente.md l. 35 ; donnees-fixes-des-images.md l. 146 (QM86, option a)).
+Données fixes · Second ticket du bordereau PABLO-2027-1182 : « TK-MTR-2027-008178 » → « TK-MTR-2027-008139 » (30/11/2027) ; sa date ne change pas (documents-de-vente.md l. 27 ; documents-de-vente.md l. 35 ; donnees-fixes-des-images.md l. 146 (QM86, option a)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+TK-MTR-2027-008124
+Ticket TK-MTR-2027-008124
+Télécharger le PDF
+Avoir
+Ticket
+Numéro
+TK-MTR-2027-008124
+Statut
+Payé
+Client
+Client comptoir
+Date
+29/11/2027 à 15:12
+Vendeur
+R. Diallo
+Règlement
+Carte bancaire · 218,90 €
+Lignes
+Article
+Quantité
+PU TTC
+TVA
+Total TTC
+Coque silicone Galaxy A15
+1
+19,90 €
+20 %
+19,90 €
+Smartphone Galaxy A15 128 Go
+1
+199,00 €
+20 %
+199,00 €
+Totaux
+Total HT
+182,42 €
+Total TVA
+36,48 €
+Total TTC
+218,90 €
+Détaxe
+Bordereau
+PABLO-2027-1182
+Tickets couverts
+TK-MTR-2027-008124, TK-MTR-2027-008139
+Total TTC (figé)
+447,90 €
+Visa noté le
+03/12/2027, par R. Diallo
+Vente
+Exportation exonérée (CIBS L. 213-12, 2°)
+Rembourser la détaxe
+Noter l'annulation

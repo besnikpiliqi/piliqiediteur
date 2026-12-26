@@ -1,0 +1,131 @@
+Déclaration du guichet unique · noter le dépôt
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.15 · fenêtre « Noter le dépôt » de la déclaration du guichet unique : la date du dépôt, le numéro de référence unique et l'attestation de dépôt (PDF) en pièce jointe, avec le code à 6 chiffres ; les montants se figent avec le dépôt (guichet-unique-oss.md l. 65 et l. 68).
+Ajout · notent le dépôt le propriétaire, l'expert-comptable déclaré qui voit la TVA de la société et, dans le dossier de son client, le chef de mission d'un cabinet lié qui la voit ; la note porte son jeton, s'inscrit au journal d'audit de la société et ne s'efface jamais ; une erreur se corrige par une nouvelle note, avec son motif, qui remplace celle qu'elle désigne (guichet-unique-oss.md l. 69, QW19-6).
+Données fixes · vue le 24/01/2028 ; numéro de référence unique FR/FR07005569900/Q4.2027 et nom du fichier de l'attestation inventés.
+Repris · la déclaration de W19b-2, sous la fenêtre ; la forme de la fenêtre, de N10.1-noter-une-ca3-tva-due.
+Ajout · le champ « Total à payer déclaré », prérempli du total préparé ; s'il diffère (ventes déclarées hors de PILIQI, erreur), l'écriture du dépôt naît au brouillard pour le comptable (guichet-unique-oss.md l. 68 et l. 82, QW20-2).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Guichet unique (OSS)
+La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.
+Trimestre 4e trimestre 2027 3e trimestre 2027 2e trimestre 2027
+À déposer Date limite le 31/01/2028
+Ventes du trimestre
+Pays
+Type
+Taux
+Base HT
+TVA des documents
+TVA du portail
+Allemagne
+Biens
+19 %
+1 862,40 €
+353,85 €
+353,86 €
+Belgique
+Biens
+21 %
+1 245,00 €
+261,45 €
+261,45 €
+Espagne
+Biens
+21 %
+540,00 €
+113,40 €
+113,40 €
+Italie
+Biens
+22 %
+410,00 €
+90,20 €
+90,20 €
+Luxembourg
+Biens
+17 %
+200,00 €
+34,00 €
+34,00 €
+Total
+4 257,40 €
+852,90 €
+852,91 €
+Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.
+Corrections des trimestres précédents
+Trimestre corrigé
+Pays
+TVA
+3e trimestre 2027
+Belgique
+− 10,50 €
+Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.
+À payer par pays
+Pays
+TVA du portail
+Corrections
+Total
+Allemagne
+353,86 €
+—
+353,86 €
+Belgique
+261,45 €
+− 10,50 €
+250,95 €
+Espagne
+113,40 €
+—
+113,40 €
+Italie
+90,20 €
+—
+90,20 €
+Luxembourg
+34,00 €
+—
+34,00 €
+Total à payer
+852,91 €
+− 10,50 €
+842,41 €
+Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n'est jamais négatif.
+Tant que son dépôt n'est pas noté, la déclaration se relit à chaque ouverture ; notée déposée, ses lignes et ses totaux se figent.
+Sans dépôt à la date limite, le service des impôts relance la société le 10e jour ; les pays des clients appliquent ensuite leurs pénalités, et des rappels restés sans dépôt ou sans paiement complet dans les dix jours, trois trimestres de suite, peuvent exclure la société du guichet pour deux ans.
+Noter le dépôt Télécharger (CSV) Télécharger (XLSX)
+Registre du trimestre, à garder dix ans : Télécharger le registre (CSV) · Télécharger le registre (XLSX)
+Noter le dépôt
+La déclaration du guichet unique se dépose sur impots.gouv.fr ; son dépôt se note ici, et ne s'efface jamais.
+Trimestre 4e trimestre 2027
+Total à payer préparé 842,41 €
+Date limite 31/01/2028
+Date du dépôt
+[CHAMP 24/01/2028]
+Numéro de référence unique
+[CHAMP FR/FR07005569900/Q4.2027]
+Le numéro que donne le portail au dépôt.
+Total à payer déclaré
+[CHAMP 842,41 €]
+Celui de l'attestation. S'il diffère du total préparé, votre comptable complète l'écriture.
+Attestation de dépôt (PDF)
+attestation-depot-OSS-T4-2027.pdf
+Code de votre application d'authentification
+[CHAMP 482 913]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Noter le dépôt

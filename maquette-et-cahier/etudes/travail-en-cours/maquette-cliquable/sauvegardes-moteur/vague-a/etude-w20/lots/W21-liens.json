@@ -1,0 +1,167 @@
+[
+ {
+  "page": "N11.5-balance-correction-en-cours",
+  "libelle": "Télécharger (PDF)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.5-balance-correction-en-cours",
+  "libelle": "CSV",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.5-balance-correction-en-cours",
+  "libelle": "XLSX",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.3-saisie-compte-nouvelle-subdivision",
+  "libelle": "Ouvrir ce compte",
+  "cible": "11:N11.3-saisie-compte-nouvelle-subdivision-apres"
+ },
+ {
+  "page": "N11.3-saisie-compte-nouvelle-subdivision",
+  "libelle": "Intitulé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-plan-de-comptes-de-la-societe",
+  "libelle": "Ouvrir une subdivision",
+  "cible": "11:N11.4-fenetre-ouvrir-une-subdivision"
+ },
+ {
+  "page": "N11.4-plan-de-comptes-de-la-societe",
+  "libelle": "Désigner une subdivision",
+  "cible": "11:N11.4-fenetre-designer-une-subdivision"
+ },
+ {
+  "page": "N11.4-plan-de-comptes-de-la-societe",
+  "libelle": "Rechercher un compte",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-plan-de-comptes-de-la-societe",
+  "libelle": "Archiver",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-plan-de-comptes-de-la-societe",
+  "libelle": "Changer l’intitulé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-plan-de-comptes-de-la-societe",
+  "libelle": "Supprimer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-fenetre-ouvrir-une-subdivision",
+  "libelle": "Numéro",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-fenetre-ouvrir-une-subdivision",
+  "libelle": "Intitulé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-fenetre-ouvrir-une-subdivision",
+  "libelle": "Ouvrir ce compte",
+  "cible": "11:N11.4-fenetre-ouvrir-une-subdivision-apres"
+ },
+ {
+  "page": "N11.4-fenetre-designer-une-subdivision",
+  "libelle": "Subdivision",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-fenetre-designer-une-subdivision",
+  "libelle": "À partir du",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-fenetre-designer-une-subdivision",
+  "libelle": "Désigner",
+  "cible": "11:N11.4-fenetre-designer-une-subdivision-apres"
+ },
+ {
+  "page": "N17.3-fenetre-composer-la-plaquette",
+  "libelle": "Détail du bilan et du compte de résultat avec l’exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.3-fenetre-composer-la-plaquette",
+  "libelle": "Soldes intermédiaires de gestion",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.3-fenetre-composer-la-plaquette",
+  "libelle": "Page de commentaires du cabinet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.3-fenetre-composer-la-plaquette",
+  "libelle": "Commentaires du cabinet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.3-fenetre-composer-la-plaquette",
+  "libelle": "Page précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.3-fenetre-composer-la-plaquette",
+  "libelle": "Page suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.3-fenetre-composer-la-plaquette",
+  "libelle": "Enregistrer la composition",
+  "cible": "17:N17.3-livrables-composer-et-attestation"
+ },
+ {
+  "page": "N16.7-modele-de-la-plaquette",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-modele-de-la-plaquette",
+  "libelle": "Modèle de la plaquette",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-la-plaquette",
+  "libelle": "Nom du cabinet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-la-plaquette",
+  "libelle": "Détail du bilan et du compte de résultat avec l’exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-la-plaquette",
+  "libelle": "Soldes intermédiaires de gestion",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-la-plaquette",
+  "libelle": "Page de commentaires du cabinet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-la-plaquette",
+  "libelle": "Enregistrer le modèle",
+  "cible": "16:N16.7-modele-de-la-plaquette-apres"
+ },
+ {
+  "page": "N16.7-plan-standard-du-cabinet",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N11.4-grand-livre",
+  "libelle": "Plan de comptes",
+  "cible": "11:N11.4-plan-de-comptes-de-la-societe"
+ }
+]

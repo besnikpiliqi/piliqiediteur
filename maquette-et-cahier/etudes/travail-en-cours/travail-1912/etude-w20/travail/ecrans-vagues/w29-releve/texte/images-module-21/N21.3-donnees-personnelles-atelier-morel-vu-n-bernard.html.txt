@@ -1,0 +1,61 @@
+Données personnelles · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Données personnelles · vue de N. Bernard : page « Données personnelles » de SAS Atelier Morel lue par N. Bernard, administrateur de tous les établissements : onglet « Demandes », aucune demande notée (donnees-personnelles.md l. 18 et l. 20).
+Ajout · « Données personnelles » de l'espace de la société s'ouvre au propriétaire et à l'administrateur de tous les établissements, qui notent une demande depuis la page (donnees-personnelles.md l. 18 et l. 20).
+Ajout · texte « Aucune demande. Quand une personne vous demande ses données, notez-la ici : PILIQI suit son échéance. » (donnees-personnelles.md l. 18 et l. 21).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NB N. Bernard Administrateur · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Données personnelles
+SAS Atelier Morel
+Noter une demande
+Demandes
+Registre des traitements
+Conservation
+Violations signalées
+Sous-traitants de PILIQI
+Contrat de sous-traitance
+Aucune demande. Quand une personne vous demande ses données, notez-la ici : PILIQI suit son échéance.

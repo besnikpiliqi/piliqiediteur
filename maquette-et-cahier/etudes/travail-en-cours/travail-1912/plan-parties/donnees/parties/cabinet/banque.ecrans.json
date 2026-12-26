@@ -1,0 +1,2280 @@
+{
+ "partie": "cabinet/banque",
+ "ecrans": [
+  {
+   "code": "F16.17",
+   "galerie": "Comptabilité du dossier · tenue par le cabinet · banque",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/F16.17-banque-etat-de-rapprochement.html",
+     "titre": "Comptabilité du dossier · tenue par le cabinet · banque"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Opérations bancaires",
+     "État de rapprochement"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Solde du relevé bancaire au 30/11/2027",
+      "49 885,18 €"
+     ],
+     [
+      "Opérations du relevé pas encore affectées (13)",
+      "−22 218,19 €"
+     ],
+     [
+      "Écritures du compte de banque absentes du relevé (0)",
+      "0,00 €"
+     ],
+     [
+      "Solde du compte 512000 « Banque » en comptabilité",
+      "27 666,99 €"
+     ],
+     [
+      "Écart",
+      "0,00 €"
+     ]
+    ],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Opérations bancairesÀ traiter16Affectées23Toutes39Valider les 11 propositions prêtesPRLV SEPA SCI DU COMMERCE LOYER DEC02/12 · Loyer mensuel",
+     "État de rapprochementSolde du relevé bancaire au 30/11/202749 885,18 €Opérations du relevé pas encore affectées (13)−22 218,19 €Écritures du"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · encaissements",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · écritures",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "À traiter 16",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Affectées 23",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Toutes 39",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Valider les 11 propositions prêtes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "N16.4 · Banque après validation · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Demander au client",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Afficher 8 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    },
+    {
+     "libelle": "Arrêter l’état au 30/11",
+     "sorte": "affiche",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/F16.17-banque-etat-de-rapprochement.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.4",
+   "galerie": "Banque du dossier · après la validation · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html",
+     "titre": "Banque du dossier · après la validation · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html",
+     "titre": "Comptabilité du dossier · tenue par le cabinet · banque"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Opérations bancaires",
+     "État de rapprochement"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Solde du relevé bancaire au 30/11/2027",
+      "49 885,18 €"
+     ],
+     [
+      "Opérations du relevé pas encore comptabilisées (2)",
+      "−1 678,32 €"
+     ],
+     [
+      "Chèques émis, pas encore débités (0)",
+      "0,00 €"
+     ],
+     [
+      "Solde du compte 512000 « Banque » en comptabilité",
+      "48 206,86 €"
+     ],
+     [
+      "Opérations du relevé pas encore comptabilisées (13)",
+      "−22 218,19 €"
+     ]
+    ],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Opérations bancairesÀ traiter5Rapprochées34Toutes39REMISE CB 29-30/11 (TPE BOUTIQUE)01/12 · Pièce reçue, à comptabiliser d’abord : Caisse de",
+     "État de rapprochementSolde du relevé bancaire au 30/11/202749 885,18 €Opérations du relevé pas encore comptabilisées (2)−1 678,32 €Chèques é",
+     "Opérations bancairesÀ traiter16Rapprochées23Toutes39Valider les 11 propositions prêtesPRLV SEPA SCI DU COMMERCE LOYER DEC02/12 · Loyer mensu",
+     "État de rapprochementSolde du relevé bancaire au 30/11/202749 885,18 €Opérations du relevé pas encore comptabilisées (13)−22 218,19 €Chèques"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · encaissements",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "À traiter 5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Rapprochées 34",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Toutes 39",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · pièce et questions",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N16.4 · Opération affectée · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Demander au client",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Afficher 2 de plus",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html"
+    },
+    {
+     "libelle": "Valider les 11 propositions prêtes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Banque du dossier · après la validation · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "N13.4 · Banque du dossier · après la validation · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.12",
+   "galerie": "Banque · règle du dossier créée · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.12-banque-regle-du-dossier-creee.html",
+     "titre": "Banque · règle du dossier créée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier.html",
+     "titre": "Règle du dossier · nouvelle · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-apres.html",
+     "titre": "Règle du dossier · enregistrée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-depuis-une-operation.html",
+     "titre": "Règle du dossier · depuis une opération · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-refus-version.html",
+     "titre": "Règle du dossier · version changée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier.html",
+     "titre": "Règles du dossier · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-refus.html",
+     "titre": "Règles du dossier · demande refusée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-vide.html",
+     "titre": "Règles du dossier · aucune règle · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-vue-par-ines.html",
+     "titre": "Règles du dossier · vue par la collaboratrice comptable · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Opérations bancaires",
+     "État de rapprochementiL’état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n’est pas encore compta",
+     "Compte d’attente 4711i« Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d’attente par dé",
+     "États arrêtés",
+     "Règles du dossier",
+     "Règles du cabinet"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Rang",
+       "Nom",
+       "Sens",
+       "Le libellé contient",
+       "Montant",
+       "Compte proposé",
+       "État"
+      ],
+      "lignes": 3,
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Rang",
+       "Nom",
+       "Sens",
+       "Le libellé contient",
+       "Montant",
+       "Compte proposé",
+       "État",
+       "Gestes"
+      ],
+      "lignes": 3,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Banque Exemple · compte courant · 512000Dernier relevé : 30/11/2027Règles de ce dossierAucun relevé ne couvre le 03/12/2027 pour le compte B",
+     "Ces règles passent avant celles du cabinet. Le chef de mission et le signataire du dossier les règlent.Nouvelle règle",
+     "Règles du dossierAucune règle pour ce dossier.",
+     "Règles du cabinetRéglées par le propriétaire du cabinet ; elles s’appliquent après celles du dossier.RangNomSensLe libellé contientMontantCo",
+     "Ces règles passent avant celles du cabinet. Le chef de mission et le signataire du dossier les règlent.Règle enregistrée : elle propose déso",
+     "Règles du dossierRangNomSensLe libellé contientMontantCompte proposéÉtatGestes1Loyer SCI Les CharpentiersDébitSCI LES CHARPENTIERS—613200 Lo",
+     "Ces règles passent avant celles du cabinet. Le chef de mission et le signataire du dossier les règlent.Votre rôle dans ce dossier ne permet ",
+     "Règles du dossierRangNomSensLe libellé contientMontantCompte proposéÉtat1Loyer SCI Les CharpentiersDébitSCI LES CHARPENTIERS—613200 Loyers i",
+     "Ces règles passent avant celles du cabinet. Le chef de mission et le signataire du dossier les règlent."
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouvelle règle du dossier 0427 SAS Atelier Morel",
+     "intitules": [
+      "Nouvelle règle du dossier 0427 SAS Atelier Morel"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom",
+       "type": "text",
+       "nom": "rd-nom"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "rd-sens",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Texte 1",
+       "type": "text",
+       "nom": "rd-t1"
+      },
+      {
+       "libelle": "Texte 2 (facultatif)",
+       "type": "text",
+       "nom": "rd-t2"
+      },
+      {
+       "libelle": "Texte 3 (facultatif)",
+       "type": "text",
+       "nom": "rd-t3"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "rd-mt",
+       "choix": [
+        "Aucun",
+        "Égal à",
+        "Entre… et…"
+       ]
+      },
+      {
+       "libelle": "Compte proposé",
+       "type": "text",
+       "nom": "rd-compte"
+      },
+      {
+       "libelle": "Compte auxiliaire",
+       "type": "text",
+       "nom": "rd-aux"
+      },
+      {
+       "libelle": "Libellé de l’écriture (facultatif)",
+       "type": "text",
+       "nom": "rd-lib"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 3, inventaire et extournes",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Règles de ce dossier",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "À traiter 10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Affectées 24",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe affecté",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Toutes 34",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Valider les 4 propositions prêtes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Demander au client",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Arrêter l’état au 30/11",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Classer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-banque-regle-du-dossier-creee.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier.html"
+    },
+    {
+     "libelle": "Nouvelle règle",
+     "sorte": "affiche",
+     "cible": "N16.12 · Règle du dossier · nouvelle · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · aucune règle · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier.html"
+    },
+    {
+     "libelle": "Enregistrer la règle",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règle du dossier · enregistrée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier.html"
+    },
+    {
+     "libelle": "Nouvelle règle",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règle du dossier · nouvelle · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Désactiver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-apres.html"
+    },
+    {
+     "libelle": "Créer une règle",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-depuis-une-operation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-depuis-une-operation.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-refus-version.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-refus-version.html"
+    },
+    {
+     "libelle": "Enregistrer la règle",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.12-fenetre-regle-du-dossier-refus-version.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règle du dossier · nouvelle · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-regles-du-dossier.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-regles-du-dossier.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.2 · Saisir une écriture · déséquilibrée",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-regles-du-dossier-refus.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-regles-du-dossier-refus.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-regles-du-dossier-refus.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-regles-du-dossier-refus.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.12-regles-du-dossier-refus.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.4",
+   "galerie": "Banque après validation · Inès B. · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.4-banque-apres-validation-proposition-affectation.html",
+     "titre": "Banque après validation · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html",
+     "titre": "Affecter une opération · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet-apres.html",
+     "titre": "Opération affectée · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet-apres-2.html",
+     "titre": "Opération mise en attente · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.4-operation-classee-attente-compte-4711-cote-cabin.html",
+     "titre": "Opération classée · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.4-releves-et-continuite.html",
+     "titre": "Relevés · continuité et états arrêtés"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Opérations bancaires",
+     "État de rapprochementiL’état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n’est pas encore compta",
+     "Compte d’attente 4711i« Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d’attente par dé",
+     "États arrêtés",
+     "SARL Hôtel des Tilleuls",
+     "Relevés importés du compte 512000",
+     "États de rapprochement arrêtés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Relevé",
+       "Fin",
+       "Solde de début",
+       "Solde de fin",
+       "État"
+      ],
+      "lignes": 8,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Banque Exemple · compte courant · 512000Dernier relevé : 30/11/2027Aucun relevé ne couvre le 03/12/2027 pour le compte Banque Exemple · comp",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "Banque Exemple · compte courant · 512000Dernier relevé : 31/10/2027Il manque un relevé entre le 30/04 et le 01/07 : son solde de début n’est"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Affecter une opération",
+     "intitules": [
+      "Affecter une opération"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Vers",
+        "Document",
+        "Montant"
+       ],
+       "lignes": 1,
+       "exemple": [
+        "",
+        "",
+        ""
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "",
+       "type": "input"
+      },
+      {
+       "libelle": "Motif de la mise en attente",
+       "type": "textarea",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · avant votre lien",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · préparée, vue par la collaboratrice comptable",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "À traiter 9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Affectées 25",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Toutes 34",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Valider les 3 propositions prêtes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "N16.4 · Banque après validation · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Demander au client",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Arrêter l’état au 30/11",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Classer",
+     "sorte": "mène à",
+     "cible": "N16.4 · Opération classée · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-banque-apres-validation-proposition-affectation.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "Affectées 24",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe affecté",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "N16.4 · Banque après validation · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N16.4 · Opération affectée · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "Mettre en attente",
+     "sorte": "mène à",
+     "cible": "N16.4 · Opération mise en attente · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html"
+    },
+    {
+     "libelle": "Classer",
+     "sorte": "affiche",
+     "cible": "N16.4 · Opération classée · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-operation-classee-attente-compte-4711-cote-cabin.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · société suspendue",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.16 · Lettre de mission · préparée · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Demander un relevé",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.4-releves-et-continuite.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.4",
+   "galerie": "Banque · non partagée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/R16.4-banque-non-partagee.html",
+     "titre": "Banque · non partagée"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.4-banque-tenue-dans-piliqi.html",
+     "titre": "Banque · tenue dans PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.4-banque-tenue-par-mon-cabinet.html",
+     "titre": "Banque · tenue par mon cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Hôtel des Tilleuls",
+     "Relevés",
+     "Pourquoi partager la banque ?",
+     "Relevés reçus en 2027",
+     "SARL Troc Multimédia",
+     "Opérations bancaires",
+     "État de rapprochementiL’état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n’est pas encore compta",
+     "SAS Atelier Morel",
+     "Compte d’attente 4711i« Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d’attente par dé",
+     "États arrêtés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "Relevé",
+       "État"
+      ],
+      "lignes": 11,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "Banque Exemple · compte courant · 512Dernier relevé : 30/11/2027Banque non partagéeLe relevé de novembre n’est pas arrivé : la banque ne peu",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "Banque Exemple · compte courant · BQ01Dernier relevé : 30/11/2027Les relevés sont ceux que la société importe et partage ; ni le cabinet ni ",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Banque Exemple · compte courant · 512000Dernier relevé : 30/11/2027Règles de ce dossierAucun relevé ne couvre le 03/12/2027 pour le compte B"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien insuffisant",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · cabinet non vérifié",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · société suspendue",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · dividendes décidés, payés et 2777 déposées",
+     "partie_cible": "cabinet/juridique",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.16 · Lettre de mission · préparée · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Proposer le partage",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Demander un relevé",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-non-partagee.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · collaboratrice comptable",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue dans PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "À traiter 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Affectées 18",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Toutes 24",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Valider les 3 propositions prêtes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "N16.4 · Banque après validation · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Arrêter l’état au 30/11",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Règles de ce dossier",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · vue par la collaboratrice comptable · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Affectées 24",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe affecté",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Demander au client",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Classer",
+     "sorte": "mène à",
+     "cible": "N16.4 · Opération classée · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.4-banque-tenue-par-mon-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "R23.2",
+   "galerie": "Banque du dossier : versement de Stripe affecté",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html",
+     "titre": "Banque du dossier : versement de Stripe affecté"
+    },
+    {
+     "chemin": "en-cours/images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html",
+     "titre": "Banque du dossier : versement de Stripe à affecter"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Opérations bancaires",
+     "État de rapprochementiL’état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n’est pas encore compta",
+     "Compte d’attente 4711i« Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d’attente par dé",
+     "États arrêtés"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Banque Exemple · compte courant · 512000Dernier relevé : 30/11/2027Aucun relevé ne couvre le 03/12/2027 pour le compte Banque Exemple · comp"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · préparée, vue par la collaboratrice comptable",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "À affecter 10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Affectées 24",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Toutes 34",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Valider les 4 propositions prêtes",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · validées et extourne",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Contre-passer l’affectation",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe à affecter",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Arrêter l’état au 30/11",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Classer",
+     "sorte": "mène à",
+     "cible": "N16.4 · Opération classée · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R23.1 · Ventes et achats : encaissements en ligne",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Valider les 5 propositions prêtes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "N16.4 · Banque après validation · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe affecté",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Affecter",
+     "sorte": "mène à",
+     "cible": "N16.4 · Opération affectée · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Demander au client",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Voir la pièce",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · pièce et questions",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Arrêter l’état au 30/11",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html"
+    }
+   ]
+  }
+ ]
+}

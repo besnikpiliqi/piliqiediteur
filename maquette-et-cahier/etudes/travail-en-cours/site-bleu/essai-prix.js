@@ -1,0 +1,7 @@
+// Vérifie le calcul de la page Abonnements contre la règle. node essai-prix.js
+const {chromium}=require('playwright');(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:900}});await p.goto('file://'+__dirname+'/site/SP8-abonnements.html');
+const R=await p.evaluate(()=>{const F={tva:8,cha:8,dev:8,com:15,cpt:15,chi:5,tre:5,sto:5},K=Object.keys(F),q=s=>document.querySelector(s),c=q('.calc');let n=0,E=[];const M=document.createElement('i');
+const lit=()=>{const s=getComputedStyle(c);return ['--euros','--centimes','--an-euros','--an-centimes'].map(v=>+s.getPropertyValue(v))};
+for(let m=0;m<256;m++)for(const [e,k,f,an] of [['0','0','0',0],['2','1','30',0],['1','3','80',1],['0','0','0',1],['5','10','480',1]]){K.forEach((x,i)=>q('#f-'+x).checked=!!(m>>i&1));q('#o-e').value=e;q('#o-c').value=k;q('#o-f').value=f;q(an?'#p-an':'#p-mois').checked=true;
+let s=13;K.forEach((x,i)=>{if((m>>i&1)||(x=='cha'&&((m&1)||(m>>3&1))))s+=F[x]});s=Math.min(79,s)+20*e+5*k+.2*f;const t=Math.round(s*(an?85:100));const at=[Math.floor(t/100),t%100,Math.floor(t*12/100),t*12%100];const a=lit();n++;if(a.join()!=at.join())E.push([m,e,k,f,an,a.join(),at.join()])}return [n,E.length,E.slice(0,4)]});console.log(JSON.stringify(R));
+await p.check('#f-tva',{force:true});await p.reload();for(const x of ['#f-tva','#f-cpt'])await p.check(x);await p.selectOption('#o-e','2');await p.selectOption('#o-f','30');await p.screenshot({path:'coup/sp8-a.png'});await b.close()})()

@@ -1,0 +1,240 @@
+"""Assemble les parties construites en UNE maquette cliquable publiable sous un seul lien (Artifact claude.ai).
+
+Une page en ligne ne peut pas tenir 2 800 fichiers : chaque partie devient un seul fichier compressé
+(`donnees/NN.json`, pages en gzip + base64), et la page d'entrée ouvre les pages dans le navigateur :
+adresse `#p-NN-i` (page i de la partie NN), `#partie-NN` (sommaire, à la carte de la partie).
+Les feuilles de style partagées (`sortie/styles/`) sont copiées une fois dans `styles/`.
+
+Usage :  python3 -I assembler.py <dossier de publication> [<NN> …]
+         sans NN : toutes les parties dont `verifier.py` a construit la sortie (parties/NN/sortie/index.html)
+Écrit :  <dossier>/page.html, manifeste.json, donnees/NN.json, styles/*.css, fichiers.json (liste pour `files`)
+"""
+import base64
+import gzip
+import html as htmllib
+import json
+import os
+import re
+import shutil
+import sys
+
+ICI = os.path.dirname(os.path.abspath(__file__))
+GAL = os.path.join(os.path.dirname(os.path.dirname(ICI)), 'maquette', 'maquette-et-cahier', 'en-cours')
+TITRES = {'1c': 'Partie 1 (suite) · menus selon les autorisations'}
+
+
+def lire(p):
+    with open(p, encoding='utf8') as f:
+        return f.read()
+
+
+def cle_tri(nn):
+    m = re.match(r'(\d+)(.*)', nn)
+    return (int(m.group(1)), m.group(2)) if m else (999, nn)
+
+
+def titre_partie(nn):
+    if nn in TITRES:
+        return TITRES[nn]
+    p = os.path.join(GAL, 'images-module-%s' % nn, 'index.html')
+    if os.path.isfile(p):
+        m = re.search(r'<h1[^>]*>(.*?)</h1>', lire(p), re.S)
+        if m:
+            t = re.sub(r'<[^>]+>', '', m.group(1))
+            return htmllib.unescape(re.sub(r'\s+', ' ', t)).strip()
+    return 'Partie %s' % nn
+
+
+def lire_index(nn):
+    """Ordre des écrans et des pages, titres et page « Commencer », depuis sortie/index.html (construire.py)."""
+    s = lire(os.path.join(ICI, 'parties', nn, 'sortie', 'index.html'))
+    m = re.search(r'<a class="go" href="([^"]+)\.html">Commencer</a>', s)
+    commencer = htmllib.unescape(m.group(1)) if m else None
+    pages = []
+    for c in re.finditer(r'<div class="card"><h3><span class="c">(.*?)</span> · (.*?)</h3><ul class="s">(.*?)</ul></div>', s, re.S):
+        code = htmllib.unescape(c.group(1))
+        for a in re.finditer(r'<li><a href="([^"]+)\.html">(.*?)</a></li>', c.group(3)):
+            pages.append([htmllib.unescape(a.group(1)), htmllib.unescape(a.group(2)), code])
+    if not pages:
+        raise SystemExit('Partie %s : index.html sans pages' % nn)
+    return pages, commencer
+
+
+CSS = """
+/* VOICE travail · IDEA un sommaire de classeur : chaque partie un intercalaire · PICTURE la grille des parties
+   COLOUR fond blanc, encre sombre, vert PILIQI, bleu des « Autre exemple » · TYPE système · LAYOUT titre, légende, grille */
+:root{--bg:#fff;--fg:#14202b;--mut:#5b6876;--card:#f6f8f7;--ln:#dde3ea;--ac:#0f6e56;--acbg:#e6f4ef;--warn:#b45309;--ex:#2563eb}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f151b;--fg:#e8edf2;--mut:#a3afbb;--card:#18212a;--ln:#2a3641;--ac:#5fd0ad;--acbg:#12342b;--warn:#f2a54a;--ex:#7aa7ff}}
+:root[data-theme="dark"]{--bg:#0f151b;--fg:#e8edf2;--mut:#a3afbb;--card:#18212a;--ln:#2a3641;--ac:#5fd0ad;--acbg:#12342b;--warn:#f2a54a;--ex:#7aa7ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+.w{max-width:1240px;margin:0 auto;padding:28px max(5vw,16px,env(safe-area-inset-right,0px)) 64px max(5vw,16px,env(safe-area-inset-left,0px))}
+h1{font-size:40px;line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+p{margin:6px 0}.m{color:var(--mut)}
+.chiffres{display:flex;flex-wrap:wrap;gap:8px 28px;margin:14px 0 6px}
+.chiffres b{display:block;font-size:28px;line-height:1.1}
+.leg{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:8px 18px;border-top:1px solid var(--ln);border-bottom:1px solid var(--ln);padding:12px 0;margin:16px 0 20px;font-size:14px}
+.leg span{display:inline-block;padding:2px 8px;border-radius:6px;margin-right:6px;font-weight:600}
+.k-l{background:var(--acbg);color:var(--fg)}.k-x{outline:2px dotted var(--ex);outline-offset:1px}
+.k-h{opacity:.45;border:1px solid var(--ln)}.k-d{outline:2px dashed var(--warn);outline-offset:1px}
+.parties{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:12px}
+.carte{background:var(--card);border:1px solid var(--ln);border-radius:12px;padding:14px 16px;min-width:0;display:flex;flex-direction:column;gap:6px;scroll-margin-top:16px}
+.carte:target{border-color:var(--ac);box-shadow:0 0 0 2px var(--ac)}
+.carte .n{font:700 13px/1 system-ui;color:var(--ac);letter-spacing:.02em}
+.carte h2{font-size:17px;line-height:1.25;margin:0}
+.go{align-self:flex-start;display:inline-block;margin-top:4px;padding:9px 16px;background:var(--ac);color:var(--bg);font-weight:700;border-radius:9px;text-decoration:none}
+details{font-size:14px}summary{cursor:pointer;color:var(--mut)}
+details ul{list-style:none;margin:8px 0 0;padding:0;max-height:320px;overflow:auto}
+details li{margin:0 0 4px}details a{color:var(--fg)}
+.attente{grid-column:1/-1;color:var(--mut);font-size:14px}
+#charge{position:fixed;left:50%;top:12px;transform:translateX(-50%);background:#0f172a;color:#fff;font:600 13px/1 system-ui;padding:9px 14px;border-radius:999px;z-index:2147483647}
+"""
+
+JS = r"""
+(function(){
+  var D = document, PM = null, cache = {}, accueil = D.documentElement, cur = null, jeton = 0;
+  function manifeste(){
+    if (!PM) PM = fetch('manifeste.json').then(function(r){ if (!r.ok) throw new Error('manifeste'); return r.json(); }).then(function(j){
+      j.idx = {}; Object.keys(j.parties).forEach(function(nn){ var t = {}; j.parties[nn].pages.forEach(function(p, i){ t[p[0]] = i; }); j.idx[nn] = t; });
+      return j; });
+    PM.catch(function(){ PM = null; });
+    return PM; }
+  function partie(nn){
+    if (!cache[nn]) cache[nn] = manifeste().then(function(m){ if (!m.parties[nn]) throw new Error('partie'); return fetch(m.parties[nn].fichier); }).then(function(r){ if (!r.ok) throw new Error('donnees'); return r.json(); }).then(function(j){
+      var s = atob(j.z), b = new Uint8Array(s.length); for (var k = 0; k < s.length; k++) b[k] = s.charCodeAt(k);
+      return new Response(new Blob([b]).stream().pipeThrough(new DecompressionStream('gzip'))).json(); });
+    cache[nn].catch(function(){ delete cache[nn]; });
+    return cache[nn];
+  }
+  var minuteur = null;
+  function bulle(t, ms){ clearTimeout(minuteur); var e = D.getElementById('charge'); if (!t){ if (e) e.remove(); return; } if (!e){ e = D.createElement('div'); e.id = 'charge'; (D.body || D.documentElement).appendChild(e); } e.textContent = t; if (ms) minuteur = setTimeout(function(){ bulle(''); }, ms); }
+  function remplacer(racine){
+    var th = D.documentElement.getAttribute('data-theme');
+    if (th) racine.setAttribute('data-theme', th); else racine.removeAttribute('data-theme');
+    D.replaceChild(racine, D.documentElement); }
+  function montrerAccueil(ancre){
+    cur = null; jeton++;
+    if (accueil && D.documentElement !== accueil) remplacer(accueil);
+    D.title = accueil ? (accueil.querySelector('title') || {}).textContent || D.title : D.title;
+    var c = ancre && D.getElementById(ancre); if (c) c.scrollIntoView(); else window.scrollTo(0, 0);
+  }
+  function montrerPage(nn, i){
+    var n = ++jeton; bulle('Ouverture…');
+    partie(nn).then(function(pages){
+      if (n !== jeton) return;
+      var h = pages[i]; if (h == null){ bulle('Cette page n’existe pas dans la maquette.', 3500); return; }
+      var doc = new DOMParser().parseFromString(h, 'text/html');
+      remplacer(D.importNode(doc.documentElement, true));
+      cur = { nn: nn, i: i }; window.scrollTo(0, 0);
+    }).catch(function(){ if (n === jeton) bulle('Cette page n’a pas pu s’ouvrir.', 3500); });
+  }
+  function route(){
+    var h = location.hash, m = /^#p-(.+)-(\d+)$/.exec(h);
+    if (m) return montrerPage(m[1], +m[2]);
+    m = /^#partie-(.+)$/.exec(h);
+    montrerAccueil(m ? 'partie-' + m[1] : null);
+  }
+  D.addEventListener('click', function(e){
+    var t = e.target; if (!t || !t.closest) return;
+    var s = D.getElementById('side'), hm = t.closest('.ham');
+    if (hm && s){ s.classList.toggle('open'); D.body.classList.toggle('nav-open'); return; }
+    if (t.closest('.scrim') && s){ s.classList.remove('open'); D.body.classList.remove('nav-open'); }
+    var a = t.closest('a'); if (!a) return;
+    var href = a.getAttribute('href'); if (!href) return;
+    if (/^(https?:|mailto:|tel:)/.test(href)) return;
+    if (href.charAt(0) === '#'){
+      if (/^#(p-|partie-)/.test(href)) return;
+      e.preventDefault(); var el = href.length > 1 && D.getElementById(href.slice(1)); if (el) el.scrollIntoView(); return;
+    }
+    e.preventDefault();
+    var m = /^(?:\.\.\/([^\/]+)\/)?([^\/#?]+)\.html$/.exec(href); if (!m) return;
+    var nn = m[1] || (cur && cur.nn), nom = m[2]; if (!nn) return;
+    if (nom === 'index' || nom === 'sommaire'){ location.hash = '#partie-' + nn; return; }
+    manifeste().then(function(j){ var i = j.idx[nn] && j.idx[nn][nom];
+      if (i != null) location.hash = '#p-' + nn + '-' + i;
+      else bulle(j.parties[nn] ? 'Cette page n’est pas dans la maquette.' : 'Cette partie n’est pas encore dans la maquette.', 2600); });
+  }, true);
+  function listes(){
+    manifeste().then(function(j){
+      accueil.querySelectorAll('details[data-nn]').forEach(function(d){
+        var nn = d.getAttribute('data-nn'), ul = d.querySelector('ul'), vu = {};
+        if (!j.parties[nn] || ul.childNodes.length) return;
+        j.parties[nn].pages.forEach(function(p, i){
+          var li = D.createElement('li'), a = D.createElement('a');
+          a.href = '#p-' + nn + '-' + i; a.textContent = (vu[p[2]] ? '' : p[2] + ' · ') + p[1]; vu[p[2]] = 1;
+          li.appendChild(a); ul.appendChild(li);
+        });
+      });
+    });
+  }
+  window.addEventListener('hashchange', route);
+  listes(); route();
+})();
+"""
+
+
+def main():
+    if len(sys.argv) < 2:
+        raise SystemExit('usage : python3 -I assembler.py <dossier> [<NN> …]')
+    dest = os.path.abspath(sys.argv[1])
+    parties = sys.argv[2:] or sorted([d for d in os.listdir(os.path.join(ICI, 'parties'))
+                                      if os.path.isfile(os.path.join(ICI, 'parties', d, 'sortie', 'index.html'))], key=cle_tri)
+    parties = sorted(parties, key=cle_tri)
+    if os.path.isdir(dest):
+        shutil.rmtree(dest)
+    os.makedirs(os.path.join(dest, 'donnees'))
+    os.makedirs(os.path.join(dest, 'styles'))
+    man = {'ordre': parties, 'parties': {}}
+    fichiers = ['manifeste.json']
+    n_pages = 0
+    for nn in parties:
+        src = os.path.join(ICI, 'parties', nn, 'sortie')
+        pages, commencer = lire_index(nn)
+        noms = [p[0] for p in pages]
+        htmls = [lire(os.path.join(src, n + '.html')) for n in noms]
+        z = gzip.compress(json.dumps(htmls, ensure_ascii=False).encode('utf8'), 9, mtime=0)
+        f = 'donnees/%s.json' % nn
+        with open(os.path.join(dest, f), 'w', encoding='utf8') as o:
+            json.dump({'partie': nn, 'z': base64.b64encode(z).decode('ascii')}, o)
+        fichiers.append(f)
+        for c in os.listdir(os.path.join(src, 'styles')):
+            q = os.path.join(dest, 'styles', c)
+            if not os.path.isfile(q):
+                shutil.copy2(os.path.join(src, 'styles', c), q)
+                fichiers.append('styles/' + c)
+        man['parties'][nn] = {'titre': titre_partie(nn), 'fichier': f, 'pages': pages,
+                              'commencer': noms.index(commencer) if commencer in noms else 0,
+                              'ecrans': len({p[2] for p in pages})}
+        n_pages += len(pages)
+    with open(os.path.join(dest, 'manifeste.json'), 'w', encoding='utf8') as o:
+        json.dump(man, o, ensure_ascii=False, separators=(',', ':'))
+    esc = htmllib.escape
+    cartes = []
+    for nn in parties:
+        p = man['parties'][nn]
+        cartes.append('<div class="carte" id="partie-%s"><span class="n">PARTIE %s</span><h2>%s</h2>'
+                      '<p class="m">%d écrans · %d pages</p><a class="go" href="#p-%s-%d">Commencer</a>'
+                      '<details data-nn="%s"><summary>Tous les écrans</summary><ul></ul></details></div>'
+                      % (esc(nn), esc(nn.upper()), esc(p['titre']), p['ecrans'], len(p['pages']), esc(nn), p['commencer'], esc(nn)))
+    page = ('<title>Maquette cliquable PILIQI</title>\n<meta name="claude:viewport-fit-sides" content="cover">\n<style>%s</style>\n'
+            '<div class="w"><h1>Maquette cliquable PILIQI</h1>'
+            '<p class="m">Les écrans dessinés et acceptés, reliés entre eux : chaque bouton mène à l’écran qui montre son résultat. '
+            'Les parties s’ajoutent à mesure qu’elles sont prêtes.</p>'
+            '<div class="chiffres"><div><b>%d</b><span class="m">parties prêtes</span></div><div><b>%d</b><span class="m">pages</span></div></div>'
+            '<div class="leg"><div><span class="k-l">Lien</span>mène à l’écran du résultat.</div>'
+            '<div><span class="k-x">Pointillés bleus</span>même écran, dessiné pour une autre société, un autre compte ou d’autres données d’exemple.</div>'
+            '<div><span class="k-h">Grisé</span>écran d’une autre partie, relié à la fin.</div>'
+            '<div><span class="k-d">Tirets orange</span>écran pas encore dessiné.</div></div>'
+            '<div class="parties">%s</div>'
+            '<p class="m" style="margin-top:18px">En bas de chaque page, « ← Index » revient ici ; le bouton « Précédent » du navigateur revient à la page d’avant.</p></div>\n'
+            '<script>%s</script>\n' % (CSS, len(parties), n_pages, '\n'.join(cartes), JS))
+    with open(os.path.join(dest, 'page.html'), 'w', encoding='utf8') as o:
+        o.write(page)
+    with open(os.path.join(dest, 'fichiers.json'), 'w', encoding='utf8') as o:
+        json.dump([{'path': f} for f in fichiers], o, ensure_ascii=False)
+    taille = sum(os.path.getsize(os.path.join(dest, f)) for f in fichiers) + os.path.getsize(os.path.join(dest, 'page.html'))
+    print('%s : %d parties, %d pages, %d fichiers, %.1f Mo' % (dest, len(parties), n_pages, len(fichiers) + 1, taille / 1e6))
+
+
+if __name__ == '__main__':
+    main()

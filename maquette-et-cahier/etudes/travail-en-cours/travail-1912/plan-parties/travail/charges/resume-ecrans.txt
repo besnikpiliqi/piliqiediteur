@@ -1,0 +1,387 @@
+===== F17.12 | F17.12-R14.2-charges-collaboratrice.html ; F17.12-R14.2-renvoyer-une-charge.html ; F17.12-E14.1-charges-expert-comptable.html ; F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html +1
+  INTIT: SAS Lebrun Mobile | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du trimestre après le report du crédit : 4e trimestre 2027 | Charges
+  TAB: Type | Janv.J | Févr.F | MarsM | Avr.A | MaiM | JuinJ | Juil.J | AoûtA | Sept.S | Oct.O | Nov.N | Déc.D
+  TAB: État | Type et date | Fournisseur et n° | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du trimestre | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '51 699,40 €'] ; ['TVA récupérée', '9 500,43 €'] ; ['À valider', '2'] ; ['Renvoyées à la société', '0'] ; ['TVA collectée', '14 312,00 €'] ; ['TVA déductible', '9 025,00 €'] ; ['TVA du mois (réelle)', '5 287,00 €'] ; ['TVA du mois (estimation)', '5 250,00 €'] ; ['À valider par le cabinet', '3'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: 0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces,  ; Charges validées en 202751 699,40 €Hors taxes · 116 charges validéesTV ; TVA collectée14 312,00 €ventes nettes des avoirs TVA déductible9 025,0 ; Charges validées en 202746 943,84 €Hors taxes · 92 charges validéesTVA ; TVA collectée1 277,11 €ventes nettes des avoirs TVA déductible1 426,00
+  FEN: Renvoyer la charge au client | champs: Un mot pour le client[textarea] | tab:  | termes: ['Charge', 'Transport de marchandises ·  ; ['Fournisseur', 'Fret Express (transitai ; ['TTC', '222,00 €']
+  BOUTONS: 60
+===== N17.12 | N17.12-modification-charge-formulaire-edition-apres.html ; N17.12-modification-charge-formulaire-edition.html ; N17.12-apercu-piece-charge.html ; N17.12-correction-charge-validee-formulaire-charge-edit-apres.html +5
+  INTIT: SAS Lebrun Mobile | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du trimestre après le report du crédit : 4e trimestre 2027 | Charges
+  TAB: Type | Janv.J | Févr.F | MarsM | Avr.A | MaiM | JuinJ | Juil.J | AoûtA | Sept.S | Oct.O | Nov.N | Déc.D
+  TAB: État | Type et date | Fournisseur et n° | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du trimestre | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '51 699,40 €'] ; ['TVA récupérée', '9 500,43 €'] ; ['À valider', '2'] ; ['Renvoyées à la société', '0'] ; ['TVA collectée', '14 312,00 €'] ; ['TVA déductible', '9 025,00 €'] ; ['TVA du mois (réelle)', '5 287,00 €'] ; ['TVA du mois (estimation)', '5 250,00 €'] ; ['À valider par le cabinet', '3'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: 0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces,  ; Charges validées en 202751 699,40 €Hors taxes · 116 charges validéesTV ; TVA collectée14 312,00 €ventes nettes des avoirs TVA déductible9 025,0 ; Charges validées en 202746 943,84 €Hors taxes · 92 charges validéesTVA ; TVA collectée1 277,11 €ventes nettes des avoirs TVA déductible1 426,00 ; Charges validées en 202746 843,84 €Hors taxes · 94 charges validéesTVA ; TVA collectée1 277,11 €ventes nettes des avoirs TVA déductible
+  FEN: Modifier la charge | champs: Fournisseur[text] ; N° de la pièce[text] ; Date de la pièce[text] ; Date de paiement[text] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposée[text] ; Note[text] | tab:  | termes: 
+  FEN: La pièce | champs:  | tab: Désignation | Qté | HT | TVA 20 % | TTC | termes: ['Type', 'Entretien d’un véhicule de tou ; ['Fournisseur', 'Garage du Port'] ; ['N° de la pièce', 'GP-27-3310'] ; ['Date de la pièce', '25/11/2027'] ; ['Établissement', 'Toute la société'] ; ['Mois de TVA', 'Novembre 2027 · à confi ; ['Saisie', 'du client · J. Masson'] ; ['HT', '355,00 €'] ; ['TVA',
+  FEN: Corriger avec un motif | champs: Motif* Obligatoire : il est inscrit au journal d’audit de la[textarea] ; Type de charge*[select] ; Fournisseur[text] ; N° de la pièce[text] ; Date de la pièce*[text] ; Mois de TVACelui de la charge corrigée.[text] ; Établissement concerné[select] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposéeToute la TVA de la ligne : un loyer d[text] | tab:  | termes: 
+  FEN: Écrire les chiffres de la pièce | champs: Type de charge*[select] ; Fournisseur[text] ; N° de la pièce[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéÀ confirmer au paiement : le comptable fi[text] ; Établissement concerné[select] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposéeVéhicule de tourisme : la TVA de son [text] ; Nature de la ligne[select] ; Note[textarea] | tab:  | termes: 
+  FEN: Supprimer la charge | champs:  | tab:  | termes: 
+  BOUTONS: 67
+===== R14.2 | R14.2-apercu-piece-charge.html ; R14.2-charges-assistante.html ; R14.2-charges-collaboratrice.html ; R14.2-charges-sans-report-du-credit.html +16
+  INTIT: SAS Lebrun Mobile | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du trimestre après le report du crédit : 4e trimestre 2027 | SAS Atelier Morel | TVA du mois après le report du crédit : Novembre 2027 | SAS Mobile Express | SAS Maison Ferrand
+  TAB: Type | Janv.J | Févr.F | MarsM | Avr.A | MaiM | JuinJ | Juil.J | AoûtA | Sept.S | Oct.O | Nov.N | Déc.D
+  TAB: État | Type et date | Fournisseur et n° | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du trimestre | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '51 699,40 €'] ; ['TVA récupérée', '9 500,43 €'] ; ['À valider', '2'] ; ['Renvoyées à la société', '0'] ; ['TVA collectée', '5 879,28 €'] ; ['TVA déductible', '4 614,80 €'] ; ['TVA du mois (réelle)', '1 264,48 €'] ; ['TVA du mois (estimation)', '1 227,48 €']
+  CARTES: 0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces,  ; Charges validées en 202751 699,40 €Hors taxes · 116 charges validéesTV ; TVA collectée5 879,28 €ventes nettes des avoirs TVA déductible4 614,80 ; 0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML ; Charges validées en 202738 214,80 €Hors taxes · 84 charges validéesTVA ; TVA collectée14 312,00 €ventes nettes des avoirs TVA déductible9 025,0 ; 0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Mont
+  FEN: La pièce | champs:  | tab: Désignation | HT | TVA 20 % | TTC | termes: ['Type', 'Transport de marchandises'] ; ['Fournisseur', 'Fret Express (transitai ; ['N° de la pièce', 'FE-27-4410'] ; ['Date de la pièce', '14/11/2027'] ; ['Établissement', 'Toute la société'] ; ['Mois de TVA', 'Novembre 2027 · à confi ; ['Origine', 'Plateforme agréée'] ; ['HT', '185,00 €'] ; ['TVA'
+  FEN: Ajouter une charge | champs: cdj-2711-0427.pdfGlissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*[select] ; FournisseurTexte libre, ou un fournisseur de la société ou d[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVAProposé depuis les dates, à confirmer au paiement[text] ; Établissement concerné[select] ; Fournisseur établi hors de France[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposéeProposée selon la nature de la ligne [text] ; Note[textarea] ; pr-2711-318.pdfGlissez-déposez vos fichiers ou Parcourir[file] ; fe-27-4502.pdfGlissez-déposez vos fichiers ou Parcourir[file] ; TVA déductibleProposée s | tab:  | termes: 
+  FEN: Transport de marchandises · novembre 2027 | champs:  | tab: État | Établissement | Fournisseur et n° | Date de la pièce | Origine | Pièce | HT | TVA | TTC | TVA déductible | Gestes | termes: 
+  FEN: Corriger avec un motif | champs: Motif* Obligatoire : il est inscrit au journal d’audit de la[textarea] ; Type de charge*[select] ; Fournisseur[text] ; N° de la pièce[text] ; Date de la pièce*[text] ; Mois de TVACelui de la charge corrigée.[text] ; Établissement concerné[select] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposéeToute la TVA de la ligne : un loyer d[text] | tab:  | termes: 
+  FEN: Supprimer la charge | champs:  | tab:  | termes: 
+  FEN: Renvoyer la charge au client | champs: Un mot pour le client[textarea] | tab:  | termes: ['Charge', 'Transport de marchandises ·  ; ['Fournisseur', 'Fret Express (transitai ; ['TTC', '222,00 €']
+  BOUTONS: 80
+===== C10.2 | C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*LoyerÉlectricitéGazEauTéléphone et internetAs[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [text] ; Établissement concerné[select] ; HT de la pièce[text] ; Taxe de la pièce (TGCA)[text] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposéeSans TVA : établissement hors des ter[text] ; Note[textarea] | tab:  | termes: 
+  BOUTONS: 33
+===== E10.1 | E10.1-ajouter-une-charge-article-283.html ; E10.1-ajouter-une-charge-bien-union.html ; E10.1-ajouter-une-charge-cadeau.html ; E10.1-ajouter-une-charge-carburant.html +13
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027 | TVA des charges | TVA du mois après le report du crédit : Septembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA | dont remboursement demandé
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €'] ; ['Part non récupérable', '3 412,50 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8 ; TVA collectée17 523,37 €ventes nettes des avoirsTVA déductible6 180,80 ; Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesÀ ; TVA collectée27 255,00 €ventes nettes des avoirsTVA déductible31 161,0
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [text] ; Établissement concerné[select] ; Autoliquidation Autoliquidation : la ligne se saisit HT ; sa[select] ; Fournisseur qui a opté pour les débits[checkbox] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposéeToute la TVA de la ligne : service si[text] ; Nature de la ligne[select] ; Note[textarea] ; Date de la livraison*Une  | tab:  | termes: 
+  BOUTONS: 57
+===== E10.2 | E10.2-ajouter-une-charge-etablissement.html ; E10.2-charges-etablissement-ferme.html ; E10.2-charges-etablissement-ligne-mixte.html +0
+  INTIT: Charges de l’établissement | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '34 700,00 €'] ; ['TVA récupérée', '6 940,00 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0'] ; ['TVA déductible', '621,00 €'] ; ['TVA déductible des charges à valider', '11,20 €'
+  CARTES: Charges validées en 202734 700,00 €Hors taxes · 32 charges validéesTVA ; TVA déductible621,00 €charges validées 621,00 € TVA déductible des cha ; Charges validées en 202734 700,00 €Hors taxes · 32 charges validéesTVA
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [text] ; Établissement concerné[select] ; Autoliquidation Autoliquidation : la ligne se saisit HT ; sa[select] ; Fournisseur qui a opté pour les débits[checkbox] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposéeToute la TVA de la ligne : logiciel d[text] ; Nature de la ligne[select] ; Note[textarea] | tab:  | termes: 
+  BOUTONS: 23
+===== E14.1 | E14.1-charges-expert-comptable.html ; E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html ; E14.1-fenetre-ajouter-une-charge-expert-comptable-declare.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du trimestre après le report du crédit : 4e trimestre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du trimestre | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '46 943,84 €'] ; ['TVA récupérée', '8 717,50 €'] ; ['À valider par le cabinet', '3'] ; ['Renvoyées par le cabinet', '0'] ; ['TVA collectée', '1 277,11 €'] ; ['TVA déductible', '1 426,00 €'] ; ['TVA du mois (réelle)', '-148,89 €'] ; ['TVA du mois (estimation)', '-244,89 €']
+  CARTES: Charges validées en 202746 943,84 €Hors taxes · 92 charges validéesTVA ; TVA collectée1 277,11 €ventes nettes des avoirs TVA déductible1 426,00
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[date] ; Date de paiement[date] ; Mois de TVAProposé depuis les dates, à confirmer au paiement[month] ; Établissement concerné[select] ; Fournisseur établi hors de France[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductibleProposée selon la nature de la ligne : toute l[text] ; Note[textarea] | tab:  | termes: 
+  BOUTONS: 25
+===== E20.6 | E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers.html ; E20.6-charges-lecture-d-une-piece-illisible-corriger.html +0
+  INTIT: Charges de l’établissement | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '34 700,00 €'] ; ['TVA récupérée', '6 940,00 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0'] ; ['TVA déductible', '621,00 €'] ; ['TVA déductible des charges à valider', '11,20 €'
+  CARTES: Charges validées en 202734 700,00 €Hors taxes · 32 charges validéesTVA ; TVA déductible621,00 €charges validées 621,00 € TVA déductible des cha
+  FEN: Pièce de la charge | champs:  | tab:  | termes: 
+  BOUTONS: 22
+===== E4.12 | E4.12-charges-fournisseur-de-la-societe.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[date] ; Date de paiement[date] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [month] ; Établissement concerné[select] ; Fournisseur établi hors de France[checkbox] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposée[text] ; Note[textarea] | tab:  | termes: 
+  BOUTONS: 27
+===== E9.7 | E9.7-charges-a-valider-d-une-facture-recue.html ; images-module-09-E9.7-ajouter-un-type-de-charge.html ; images-module-09-E9.7-supprimer-un-type-de-charge.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '6'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Ajouter un type de charge | champs: Nom du type[text] ; Type de PILIQI qu’il précise[select] | tab:  | termes: 
+  FEN: Supprimer un type de charge | champs:  | tab:  | termes: 
+  BOUTONS: 49
+===== F10.13 | F10.13-ajouter-une-charge-autoliquidation.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*LoyerÉlectricitéGazEauTéléphone et internetAs[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [text] ; Établissement concerné[select] ; Fournisseur établi hors de France[checkbox] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposée[text] ; Note[textarea] | tab:  | termes: 
+  BOUTONS: 34
+===== F10.5 | F10.5-charges-sans-les-remboursements.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  BOUTONS: 32
+===== F10.8 | F10.8-ajouter-une-charge-taux.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*LoyerÉlectricitéGazEauTéléphone et internetAs[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [text] ; Établissement concerné[select] ; Fournisseur établi hors de France[checkbox] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposée[text] ; Note[textarea] | tab:  | termes: 
+  BOUTONS: 34
+===== F10.9 | F10.9-ajouter-une-charge-nature-de-la-ligne.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*LoyerÉlectricitéGazEauTéléphone et internetAs[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [text] ; Établissement concerné[select] ; Fournisseur établi hors de France[checkbox] ; Nature de la ligne[select] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposée[text] ; Note[textarea] | tab:  | termes: 
+  BOUTONS: 34
+===== F14.10 | F14.10-tva-du-mois-votre-tableau-de-bord.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du trimestre après le report du crédit : 4e trimestre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du trimestre | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '46 943,84 €'] ; ['TVA récupérée', '8 717,50 €'] ; ['À valider par le cabinet', '3'] ; ['Renvoyées par le cabinet', '0'] ; ['TVA collectée', '1 277,11 €'] ; ['TVA déductible', '1 426,00 €'] ; ['TVA du mois (réelle)', '-148,89 €'] ; ['TVA du mois (estimation)', '-244,89 €']
+  CARTES: Charges validées en 202746 943,84 €Hors taxes · 92 charges validéesTVA ; TVA collectée1 277,11 €ventes nettes des avoirs TVA déductible1 426,00
+  BOUTONS: 25
+===== F14.9 | F14.9-types-de-charge-montres-au-comptable.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du trimestre après le report du crédit : 4e trimestre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du trimestre | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '46 943,84 €'] ; ['TVA récupérée', '8 717,50 €'] ; ['À valider par le cabinet', '3'] ; ['Renvoyées par le cabinet', '0'] ; ['TVA collectée', '1 277,11 €'] ; ['TVA déductible', '1 426,00 €'] ; ['TVA du mois (réelle)', '-148,89 €'] ; ['TVA du mois (estimation)', '-244,89 €']
+  CARTES: Charges validées en 202746 943,84 €Hors taxes · 92 charges validéesTVA ; TVA collectée1 277,11 €ventes nettes des avoirs TVA déductible1 426,00
+  BOUTONS: 25
+===== F20.2 | F20.2-E10.1-ajouter-une-charge-carburant-pieces.html ; F20.2-E10.2-ajouter-une-charge-etablissement-pieces.html ; F20.2-E4.12-charges-fournisseur-de-la-societe-pieces.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027 | Charges de l’établissement
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  TAB: État | Type et date | Fournisseur et n° | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €'] ; ['TVA déductible des charges à valider', '11,20 €'
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8 ; Charges validées en 202734 700,00 €Hors taxes · 32 charges validéesTVA ; TVA déductible621,00 €charges validées 621,00 € TVA déductible des cha
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par [file] ; Type de charge*LoyerÉlectricitéGazEauTéléphone et internetAs[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [text] ; Établissement concerné[select] ; Autoliquidation Autoliquidation : la ligne se saisit HT ; sa[select] ; Fournisseur qui a opté pour les débits[checkbox] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposée80 % de la TVA : gazole d’un véhicule[text] ; Nature  | tab:  | termes: 
+  BOUTONS: 29
+===== F20.6 | F20.6-N10.4-piece-deja-deposee-message.html ; F20.6-N10.4-remplacer-la-piece-ancienne-gardee.html +0
+  INTIT: Mes notes de frais | Mes notes
+  TAB: Date | Objet | Montant TTC | Pièce | État
+  CARTES: Mes notesDateObjetMontant TTCPièceÉtat02/12/2027Repas avec un client, 
+  FEN: Déposer une note de frais | champs: Date[text] ; Montant TTC[text] ; Objet[text] | tab:  | termes: 
+  FEN: Remplacer la pièce | champs: Date[text] ; Montant TTC[text] ; Objet[text] | tab:  | termes: 
+  BOUTONS: 6
+===== F20b.1 | F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces.html ; F20b.1-E10.1-ajouter-une-charge-article-283-pieces.html ; F20b.1-E10.1-ajouter-une-charge-bien-union-pieces.html ; F20b.1-E10.1-ajouter-une-charge-cadeau-pieces.html +10
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par [file] ; Type de charge*LoyerÉlectricitéGazEauTéléphone et internetAs[select] ; FournisseurTexte libre, ou un fournisseur de vos établisseme[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[text] ; Date de paiement[text] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [text] ; Établissement concerné[select] ; HT de la pièce[text] ; Taxe de la pièce (TGCA)[text] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposéeSans TVA : établissement hors des ter[text] ; Note[textarea] ; Autoliquidation Autoliquidation : la ligne se saisit HT ; | tab:  | termes: 
+  BOUTONS: 30
+===== F4.12 | F4.12-charges-aide-du-fournisseur.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Ajouter une charge | champs: Glissez-déposez vos fichiers ou Parcourir[file] ; Type de charge*LoyerÉlectricitéGazEauTéléphone et internetAs[select] ; FournisseurTexte libre, ou un fournisseur de la société ; au[text] ; N° de la pièceFacultatif pour un ticket.[text] ; Date de la pièce*[date] ; Date de paiement[date] ; Mois de TVA proposéCalculé par défaut depuis les dates ; le [month] ; Établissement concerné[select] ; Fournisseur établi hors de France[checkbox] ; Véhicule utilitaire (100 %)[checkbox] ; Taux*[select] ; HT[text] ; TVA[text] ; TTC[text] ; TVA déductible proposée[text] ; Note[textarea] | tab:  | termes: 
+  BOUTONS: 27
+===== N10.1 | N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge-apres.html ; N10.1-choix-mois-reprendre-ce-mois-ci-nouvelle-charge.html ; N10.1-confirmation-supprimer-charge-charge-valider-cha-apres.html ; N10.1-confirmation-supprimer-charge-charge-valider-cha.html +5
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '6'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '17 523,37 €'] ; ['TVA déductible', '6 180,80 €'] ; ['TVA du mois (réelle)', '11 342,57 €'] ; ['TVA du mois (estimation)', '11 322,73 €'] ; ['Part non récupérable', '3 412,50 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée17 523,37 €ventes nettes des avoirsTVA déductible6 180,80 ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8 ; Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Reprendre ce mois-ci | champs: Mois de la nouvelle charge[select] | tab:  | termes: 
+  FEN: Supprimer la charge | champs:  | tab:  | termes: 
+  FEN: Loyer · novembre 2027 | champs:  | tab: État | Établissement | Fournisseur et n° | Date de la pièce | Origine | Pièce | HT | TVA | TTC | TVA déductible | Gestes | termes: 
+  FEN: Corriger avec un motif | champs: Motif* Obligatoire : il est inscrit au journal d’audit de la[textarea] | tab:  | termes: 
+  FEN: La pièce | champs:  | tab: Désignation | Qté | HT | TVA 20 % | TTC | termes: ['Type', 'Fournitures'] ; ['Fournisseur', 'Boutique en ligne'] ; ['N° de la pièce', 'BL-77120'] ; ['Date de la pièce', '23/11/2027'] ; ['Établissement', 'Vincennes · Château'] ; ['Mois de TVA', 'Novembre 2027'] ; ['Saisie', 'du client · L. Fontaine'] ; ['HT', '108,25 €'] ; ['TVA', '21,65 € (20 %)'] 
+  FEN: Types de charge | champs: Loyer[checkbox] ; Électricité[checkbox] ; Gaz[checkbox] ; Eau[checkbox] ; Téléphone et internet[checkbox] ; Assurances[checkbox] ; Honoraires[checkbox] ; Entretien et réparations[checkbox] ; Fournitures[checkbox] ; Carburant[checkbox] ; Location d’un véhicule de tourisme[checkbox] ; Entretien d’un véhicule de tourisme[checkbox] ; Hébergement[checkbox] ; Repas et réceptions[checkbox] ; Cadeaux[checkbox] ; Transport de personnes[checkbox] ; Frais bancaires[checkbox] ; Publicité[checkbox] ; Transport de marchandises[checkbox] ; Sous-traitance[checkbox] ; Location de matériel[checkbox] ; Formation[checkbox] ; Abonnements et logiciels[checkbox] ; Autres[checkbox] | tab:  | termes: 
+  BOUTONS: 45
+===== N10.10 | N10.10-etat-annuel-des-trajets-sans-trajet.html ; N10.10-etat-annuel-des-trajets.html +0
+  INTIT: État annuel des trajets | Trajets de 2027 | Cumul de l’année
+  TAB: Date | Trajet | Kilomètres | Montant | État
+  CARTES: Trajets de 2027Année2027VéhiculeGE-418-KT · Peugeot 208Aucun trajet da ; Cumul de l’année4 800 km indemnisés hors de PILIQI3 052,80 €Ces kilomè ; Trajets de 2027Année2027VéhiculeGE-418-KT · Peugeot 208DateTrajetKilom ; Cumul de l’année4 800 km indemnisés hors de PILIQI3 052,80 €Dans PILIQ
+  BOUTONS: 1
+===== N10.11 | N10.11-trajet-dans-les-charges-refus-carte-grise.html ; N10.11-trajet-dans-les-charges-sans-trajet.html ; N10.11-trajet-dans-les-charges.html +0
+  INTIT: Charges | Charges de décembre 2027 | État du trajet | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: État | Type et date | Déposé par | Établissement | Montant | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Type[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['Part non récupérable', '3 412,50 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['Trajet', 'Montreuil – Reims, aller et retour, 32 ; ['Motif', 'Visite de clients professionnels'] ; ['Véhicule', 'Peugeot 208 · automobile, essence, 5 ; ['Kilomètres de 2027', '4 800 km déjà indemnisés h ; ['Barème', 'Automobiles de 5 CV, au dernier barème ; ['Montant', 'Calculé une seule fois, à la validati ; ['Carte grise', 'Aucune carte grise déposée pour c ; ['Déposé le', '03/12/2027 à 18:10'] ; ['TVA collectée', '17 523,37 €'] ; ['TVA déductible', '6 180,80 €'] ; ['TVA du mois (réelle)', '11 34
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée17 523,37 €ventes nettes des avoirsTVA déductible6 180,80
+  BOUTONS: 21
+===== N10.3 | N10.3-charges-societe-m-brunet-ferme-val-regime-agrico.html ; N10.3-charges-societe-s-carpentier-domaine-cedres-regi.html +0
+  INTIT: Charges | Charges de novembre 2027
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible
+  CARTES: Charges de novembre 2027ÉtatType et dateFournisseur et n°Établissement
+  BOUTONS: 0
+===== N10.4 | N10.4-aucune-note.html ; N10.4-deposer-une-note.html ; N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi-apres.html ; N10.4-fenetre-ajouter-trajet-deplacement-avec-mon-vehi.html +4
+  INTIT: Mes notes de frais | Mes notes
+  TAB: Date | Objet | Montant TTC | Pièce | État
+  CARTES: Mes notesVos notes de frais déposées ici vont à la société pour être r ; Mes notesDateObjetMontant TTCPièceÉtat02/12/2027Repas avec un client,  ; Mes notesDateObjetMontant TTCPièceÉtat02/12/2027Trajet Montreuil – Rei
+  FEN: Déposer une note de frais | champs: Date[text] ; Montant TTC[text] ; Objet[text] | tab:  | termes: 
+  FEN: Ajouter un trajet | champs: Véhicule[select] ; Date du trajet[text] ; Kilomètres[text] ; Départ[text] ; Arrivée[text] ; Motif[text] ; Aller et retour[checkbox] ; Kilomètres déjà indemnisés cette année hors de PILIQI[text] | tab:  | termes: 
+  FEN: Remplacer la pièce | champs: Date[text] ; Montant TTC[text] ; Objet[text] | tab:  | termes: 
+  BOUTONS: 8
+===== N10.6 | N10.6-charges-societe-vues-administrateur-selection-et.html +0
+  INTIT: Charges | Charges de novembre 2027
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible
+  CARTES: Charges de novembre 2027Établissements de votre accès : Montreuil · Cr
+  BOUTONS: 0
+===== N10.8 | N10.8-ajouter-un-trajet-premier-trajet.html ; N10.8-ajouter-un-trajet-refus-kilometres.html ; N10.8-ajouter-un-trajet.html +0
+  INTIT: Mes notes de frais | Mes notes
+  TAB: Date | Objet | Montant TTC | Pièce | État
+  CARTES: Mes notesDateObjetMontant TTCPièceÉtat02/12/2027Repas avec un client, 
+  FEN: Ajouter un trajet | champs: Véhicule[select] ; Date du trajet[text] ; Kilomètres[text] ; Départ[text] ; Arrivée[text] ; Motif[text] ; Aller et retour[checkbox] ; Kilomètres déjà indemnisés cette année hors de PILIQI[text] | tab:  | termes: 
+  BOUTONS: 2
+===== N10.9 | N10.9-fenetre-changer-l-adresse-de-contact-apres.html ; N10.9-fenetre-changer-l-adresse-de-contact.html ; N10.9-fenetre-changer-le-nom-apres.html ; N10.9-fenetre-changer-le-nom.html +3
+  INTIT: Votre profil | Votre compte | Votre nom | Adresse e-mail de contact (facultative) | Mot de passe | Double authentification | Mes véhicules
+  CHAMPS: Nom[text] ; Adresse e-mail de contact (facultative)[email]
+  CARTES: Votre compteNRN. RouxVendeurVotre identifiant de connexion61 847 302De ; Votre compteNRNadia RouxVendeurVotre identifiant de connexion61 847 30
+  FEN: Confirmer avec votre mot de passe | champs: Mot de passe actuel[password] | tab:  | termes: 
+  BOUTONS: 6
+===== N20.2 | N20.2-fenetre-types-charge-societe-liste-types-societe.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Types de charge | champs:  | tab:  | termes: 
+  BOUTONS: 24
+===== N20.6 | N20.6-email-compte-bancaire-a-confirmer.html ; N20.6-email-compte-bancaire-confirme.html ; N20.6-email-compte-bancaire-enregistre.html ; N20.6-email-compte-bancaire-refuse.html +6
+  INTIT: Charges de l’établissement | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '34 700,00 €'] ; ['TVA récupérée', '6 940,00 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0'] ; ['TVA déductible', '621,00 €'] ; ['TVA déductible des charges à valider', '11,20 €'
+  CARTES: Charges validées en 202734 700,00 €Hors taxes · 32 charges validéesTVA ; TVA déductible621,00 €charges validées 621,00 € TVA déductible des cha ; TVA déductible621,00 €charges validées 621,00 € TVA déductible des cha
+  FEN: Corriger avec un motif | champs: Motif obligatoire[textarea] | tab:  | termes: 
+  FEN: Supprimer la charge | champs:  | tab:  | termes: 
+  FEN: Écrire les chiffres | champs: Taux*[select] ; HT€[text] ; TVA€[text] ; TTC€[text] | tab:  | termes: ['Type', 'Carburant'] ; ['Fournisseur', 'Station du Canal'] ; ['N° de la pièce', 'SC-0091877'] ; ['Date de la pièce', '27/11/2027']
+  BOUTONS: 31
+===== N2b | N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres.html ; N2b-fenetre-ajouter-vehicule-profil-type-puissance-i.html +0
+  INTIT: Votre profil | Votre compte | Votre nom | Adresse e-mail de connexion | Mot de passe | Double authentification | Appareils de confiance | Vos appareils et connexions | Connectés maintenant | Vos 20 dernières connexions | Mes véhicules | Postes reconnus
+  CHAMPS: Nom[text] ; Adresse e-mail de connexion[email]
+  CARTES: Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 0
+  FEN: Ajouter un véhicule | champs: Type[select] ; Puissance administrative (CV)[text] ; Immatriculation[text] ; 100 % électrique[checkbox] | tab:  | termes: 
+  BOUTONS: 12
+===== N9.7 | N9.7-confirmation-supprimer-charge-valider-apres.html ; N9.7-confirmation-supprimer-charge-valider.html ; N9.7-lecture-piece-charge-ecran-lecture-pieces.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027 | La TVA du mois | TVA du mois après le report du crédit : Novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  TAB:  | TVA collectée | TVA déductible | TVA du mois | Crédit reporté de la période d | TVA à payer | Crédit de TVA à reporter
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select] ; Mois[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '5'] ; ['Renvoyées par le cabinet', '1'] ; ['TVA collectée', '16 619,37 €'] ; ['TVA déductible', '5 356,80 €'] ; ['TVA du mois (réelle)', '11 262,57 €'] ; ['TVA du mois (estimation)', '11 242,73 €']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT ; TVA collectée16 619,37 €ventes nettes des avoirs TVA déductible5 356,8
+  FEN: Supprimer la charge | champs:  | tab:  | termes: 
+  FEN: Pièce de la charge | champs:  | tab:  | termes: 
+  BOUTONS: 39
+===== X9.1 | X9.1-charge-loyer.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Nature de la ligne | Taux | HT | TVA | TTC | TVA déductible proposée | termes: 
+  BOUTONS: 25
+===== X9.10 | X9.10-charge-cadeaux.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Bénéficiaire et nature | Taux | HT | TVA | TTC | TVA déductible proposée | termes: 
+  BOUTONS: 25
+===== X9.2 | X9.2-charge-electricite.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Nature de la ligne | Taux | HT | TVA | TTC | TVA déductible proposée | termes: 
+  BOUTONS: 25
+===== X9.3 | X9.3-charge-telephone.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Nature de la ligne | Taux | HT | TVA | TTC | TVA déductible proposée | termes: 
+  BOUTONS: 25
+===== X9.4 | X9.4-charge-honoraires.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Nature de la ligne | Taux | HT | TVA | TTC | TVA déductible proposée | termes: 
+  BOUTONS: 25
+===== X9.5 | X9.5-charge-gazole.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Nature de la ligne | Taux | HT | TVA | TTC | TVA déductible proposée | termes: 
+  BOUTONS: 25
+===== X9.6 | X9.6-charge-hotel.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Nature de la ligne | Taux | HT | TVA | TTC | TVA déductible proposée | termes: 
+  BOUTONS: 25
+===== X9.7 | X9.7-charge-fournitures.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Nature de la ligne | Taux | HT | TVA | TTC | TVA déductible proposée | termes: 
+  BOUTONS: 25
+===== X9.8 | X9.8-charge-sous-traitance.html +0
+  INTIT: Charges | Ce qui est déjà saisi | Charges de novembre 2027
+  TAB: Type | Janv. | Févr. | Mars | Avr. | Mai | Juin | Juil. | Août | Sept. | Oct. | Nov. | Déc.
+  TAB: État | Type et date | Fournisseur et n° | Établissement | TTC | TVA déductible | Gestes
+  CHAMPS: Période[select] ; Vue[select] ; Établissement[select]
+  TERMES: ['Charges validées en 2027', '156 855,23 €'] ; ['TVA récupérée', '28 740,80 €'] ; ['À valider par le cabinet', '1'] ; ['Renvoyées par le cabinet', '0']
+  CARTES: Charges validées en 2027156 855,23 €Hors taxes · 164 charges validéesT
+  FEN: Charge à valider | champs:  | tab: Nature de la ligne | Taux | HT | TVA autoliquidée | TTC de la pièce | TVA déductible proposée | termes: 
+  BOUTONS: 25

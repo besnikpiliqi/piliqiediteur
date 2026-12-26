@@ -1,0 +1,42 @@
+ERREURS (41) :
+- proposition.json #6 (.claude/rules/commission-paiement-en-ligne.md:24) : « questions » doit être une liste de QW30-n
+- proposition.json #9 (.claude/rules/commission-paiement-en-ligne.md:29) : « questions » doit être une liste de QW30-n
+- proposition.json #10 (.claude/rules/commission-paiement-en-ligne.md:30) : « questions » doit être une liste de QW30-n
+- proposition.json #14 (.claude/rules/commission-paiement-en-ligne.md:34) : « questions » doit être une liste de QW30-n
+- proposition.json #15 (.claude/rules/commission-paiement-en-ligne.md:35) : « questions » doit être une liste de QW30-n
+- proposition.json #16 (.claude/rules/commission-paiement-en-ligne.md:37) : « questions » doit être une liste de QW30-n
+- proposition.json #17 (.claude/rules/commission-paiement-en-ligne.md:38) : « questions » doit être une liste de QW30-n
+- proposition.json #22 (.claude/rules/abonnements.md:50) : « questions » doit être une liste de QW30-n
+- proposition.json #23 (.claude/rules/abonnements.md:85) : « questions » doit être une liste de QW30-n
+- proposition.json #26 (.claude/rules/administration-de-l-editeur.md:30) : « questions » doit être une liste de QW30-n
+- proposition.json #31 (.claude/rules/administration-de-l-editeur.md:91) : « questions » doit être une liste de QW30-n
+- proposition.json #32 (.claude/rules/comptabilite-cloture-banque-et-tresorerie.md:37) : « questions » doit être une liste de QW30-n
+- proposition.json #33 (.claude/rules/comptabilite-cloture-banque-et-tresorerie.md:40) : « questions » doit être une liste de QW30-n
+- proposition.json #35 (.claude/rules/demandes-repetees.md:31) : « questions » doit être une liste de QW30-n
+- proposition.json #36 (.claude/rules/emails-audit-fichiers.md:49) : « questions » doit être une liste de QW30-n
+- proposition.json #41 (.claude/rules/integrations-et-paiement-en-ligne.md:48) : « questions » doit être une liste de QW30-n
+- proposition.json #43 (.claude/rules/isolation-et-lectures.md:42) : « questions » doit être une liste de QW30-n
+- proposition.json #45 (.claude/rules/isolation-et-lectures.md:81) : « questions » doit être une liste de QW30-n
+- proposition.json #47 (.claude/rules/lois-a-relire-suite.md:18) : « questions » doit être une liste de QW30-n
+- proposition.json #48 (.claude/rules/lois-a-relire-suite.md:20) : « questions » doit être une liste de QW30-n
+- proposition.json #52 (.claude/rules/tables-de-la-base.md:226) : « questions » doit être une liste de QW30-n
+- proposition.json #47 (.claude/rules/lois-a-relire-suite.md:18) : QW30-6 cité, sans sa question dans questions-lot1.md
+- proposition.json #6 (.claude/rules/commission-paiement-en-ligne.md:24) : QW30-6 cité, sans sa question dans questions-lot1.md
+- proposition.json #10 (.claude/rules/commission-paiement-en-ligne.md:30) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #15 (.claude/rules/commission-paiement-en-ligne.md:35) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #17 (.claude/rules/commission-paiement-en-ligne.md:38) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #22 (.claude/rules/abonnements.md:50) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #23 (.claude/rules/abonnements.md:85) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #26 (.claude/rules/administration-de-l-editeur.md:30) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #31 (.claude/rules/administration-de-l-editeur.md:91) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #32 (.claude/rules/comptabilite-cloture-banque-et-tresorerie.md:37) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #33 (.claude/rules/comptabilite-cloture-banque-et-tresorerie.md:40) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #35 (.claude/rules/demandes-repetees.md:31) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #36 (.claude/rules/emails-audit-fichiers.md:49) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #41 (.claude/rules/integrations-et-paiement-en-ligne.md:48) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #43 (.claude/rules/isolation-et-lectures.md:42) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #45 (.claude/rules/isolation-et-lectures.md:81) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #47 (.claude/rules/lois-a-relire-suite.md:18) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #48 (.claude/rules/lois-a-relire-suite.md:20) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #52 (.claude/rules/tables-de-la-base.md:226) : QW30-7 cité, sans sa question dans questions-lot1.md
+- proposition.json #9 (.claude/rules/commission-paiement-en-ligne.md:29) : QW30-7 cité, sans sa question dans questions-lot1.md

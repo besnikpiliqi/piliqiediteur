@@ -1,0 +1,4 @@
+partie 09-exemples : 27 pages (0 retirées écartées), 2759 éléments dont 0 notes ignorées
+  décidés mécaniquement : 881 (32 %) ; à décider : 1878 (68 %) en 62 gestes distincts
+  par règle : {"5": 174, "3": 684, "7": 23}
+  2.1 s

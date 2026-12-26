@@ -1,0 +1,507 @@
+{
+ "id": "ajouter-une-charge",
+ "titre": "Ajouter une charge",
+ "page": "Charges",
+ "partie": "societe/charges",
+ "moment": "fil",
+ "fonction": "Charges",
+ "seul": "Vous saisissez et vous validez.",
+ "avec": "Vous saisissez, votre comptable valide.",
+ "but": "Pour toute dépense de la société qui n’est pas une marchandise à revendre : loyer, électricité, téléphone, assurance, honoraires, carburant, publicité…",
+ "avant": [
+  "La facture ou le ticket, en PDF ou en photo",
+  "La date à laquelle vous avez payé, si c’est fait"
+ ],
+ "groupes": [
+  {
+   "t": "La pièce",
+   "champs": [
+    {
+     "c": "La pièce (PDF, JPEG ou PNG)",
+     "libre": true,
+     "q": "Déposez la facture entière, toutes ses pages, bien lisible. Vous pouvez enregistrer sans elle et l’ajouter plus tard.",
+     "o": "Le document reçu du fournisseur, par e-mail, dans son espace client ou en papier.",
+     "e": "facture-electricite-11.pdf",
+     "a": "Sans pièce, la charge ne se valide pas et sa TVA ne se récupère pas. Un relevé de banque ne remplace pas une facture."
+    },
+    {
+     "c": "Type de charge",
+     "q": "Choisissez ce que vous avez acheté. Le type donne tout seul le numéro de compte et la TVA proposée.",
+     "o": "La liste « Quel type choisir ? », plus bas.",
+     "e": "Électricité",
+     "a": "« Autres » ne sert que si aucun type ne convient."
+    },
+    {
+     "c": "Fournisseur",
+     "q": "Écrivez le nom de l’entreprise qui a fait la facture.",
+     "o": "En haut de la facture.",
+     "e": "Énergie Locale",
+     "a": "Écrivez-le toujours pareil : PILIQI repère ainsi une facture saisie deux fois."
+    },
+    {
+     "c": "N° de la pièce",
+     "q": "Recopiez le numéro de la facture. Laissez vide pour un ticket sans numéro.",
+     "o": "À côté des mots « Facture n° ».",
+     "e": "EL-11-MTR",
+     "a": "Ce n’est ni le numéro de client ni celui du contrat."
+    }
+   ]
+  },
+  {
+   "t": "Les dates",
+   "champs": [
+    {
+     "c": "Date de la pièce",
+     "q": "La date écrite sur la facture, même si vous la saisissez plus tard.",
+     "o": "En haut de la facture.",
+     "e": "06/11/2027",
+     "a": "Ne mettez pas la date du jour."
+    },
+    {
+     "c": "Date de paiement",
+     "q": "Le jour où l’argent est parti. Laissez vide si vous n’avez pas encore payé.",
+     "o": "Votre relevé de banque ou le ticket de carte.",
+     "e": "15/11/2027",
+     "a": "Pour un service (loyer, téléphone, honoraires…), c’est elle qui décide du mois où la TVA se récupère."
+    },
+    {
+     "c": "Mois de TVA proposé",
+     "q": "PILIQI le remplit. Celui qui valide peut le corriger ; un autre compte le lit seulement.",
+     "o": "Calculé d’après vos deux dates.",
+     "e": "Novembre 2027",
+     "a": "Pour un bien (fournitures, carburant…), c’est le mois de la facture."
+    },
+    {
+     "c": "Date de la livraison",
+     "q": "Ce champ apparaît pour un bien expédié d’un autre pays de l’Union : le jour où vous l’avez reçu.",
+     "o": "Le bon de livraison.",
+     "e": "18/11/2027",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Pour qui est la dépense",
+   "champs": [
+    {
+     "c": "Établissement concerné",
+     "q": "L’établissement qui profite de la dépense. « Toute la société » si elle sert à tous.",
+     "o": "L’adresse de livraison ou du contrat.",
+     "e": "Montreuil · Croix-de-Chavaux",
+     "a": "L’assurance ou le comptable de la société vont dans « Toute la société »."
+    }
+   ]
+  },
+  {
+   "t": "Les montants, une ligne par taux de TVA",
+   "champs": [
+    {
+     "c": "Taux",
+     "q": "Le taux de TVA de la ligne. Si la facture en a deux, choisissez « Ajouter un autre taux ».",
+     "o": "Le tableau de TVA, en bas de la facture.",
+     "e": "20 %",
+     "a": "Une assurance n’a pas de TVA : « 0 % ou sans TVA »."
+    },
+    {
+     "c": "HT",
+     "q": "Le montant hors taxes de cette ligne.",
+     "o": "« Total HT » de la facture.",
+     "e": "205,00",
+     "a": "Si la facture ne montre qu’un total TTC sans TVA, choisissez « 0 % ou sans TVA » et écrivez ce total."
+    },
+    {
+     "c": "TVA",
+     "q": "PILIQI la calcule. Corrigez-la seulement si la facture montre un autre montant.",
+     "o": "« Total TVA » de la facture.",
+     "e": "41,00",
+     "a": "Au-delà d’un centime d’écart, PILIQI vous demande de confirmer : relisez d’abord le taux."
+    },
+    {
+     "c": "TTC",
+     "q": "PILIQI le calcule. Il doit être égal au total de la facture.",
+     "o": "« Total TTC » ou « Net à payer ».",
+     "e": "246,00",
+     "a": "Différent ? Un taux ou une ligne manque."
+    },
+    {
+     "c": "TVA déductible proposée",
+     "q": "La part de TVA que la société récupère. PILIQI la propose et dit pourquoi, juste dessous.",
+     "o": "Calculée d’après la nature de la ligne.",
+     "e": "41,00",
+     "a": "Un compte qui ne valide pas la lit seulement."
+    },
+    {
+     "c": "Nature de la ligne",
+     "q": "Ne la changez que si la phrase sous la TVA déductible ne décrit pas votre achat.",
+     "o": "Le tableau « Quelle TVA se récupère ? », plus bas.",
+     "e": "Toute la TVA de la ligne",
+     "a": "C’est surtout utile pour une voiture, un hôtel ou un cadeau."
+    }
+   ]
+  },
+  {
+   "t": "Les cas particuliers",
+   "champs": [
+    {
+     "c": "Autoliquidation",
+     "q": "« Aucune » dans presque tous les cas. Choisissez un cas seulement si le fournisseur est à l’étranger, ou si la facture de travaux porte « Autoliquidation ».",
+     "o": "Le pays en haut de la facture et la mention en bas.",
+     "e": "Service d’un prestataire établi hors de France",
+     "a": "La facture arrive alors sans TVA : choisissez le taux français, PILIQI compte la TVA due et la TVA récupérée."
+    },
+    {
+     "c": "Fournisseur qui a opté pour les débits",
+     "q": "Cochez si la facture porte « Option pour le paiement de la taxe d’après les débits ».",
+     "o": "En bas de la facture.",
+     "e": "Non cochée",
+     "a": "Cochée, la TVA se récupère au mois de la facture, sans attendre le paiement."
+    },
+    {
+     "c": "Véhicule utilitaire (100 %)",
+     "q": "Pour une dépense de véhicule : cochez si le véhicule ne transporte que des marchandises.",
+     "o": "La carte grise dit combien il a de places ; un utilitaire n’a pas de sièges à l’arrière.",
+     "e": "Cochée pour un fourgon",
+     "a": "Un pick-up à deux rangs de places est une voiture de tourisme."
+    },
+    {
+     "c": "Bénéficiaire du cadeau",
+     "q": "Le nom de la personne ou de l’entreprise qui reçoit le cadeau.",
+     "o": "",
+     "e": "Garage Dumont",
+     "a": "Au-delà de 73 € TTC dans l’année pour la même personne, la TVA ne se récupère plus."
+    },
+    {
+     "c": "Immobilisation",
+     "q": "Cochez si vous gardez ce bien plusieurs années : machine, ordinateur, meuble, véhicule. Il s’amortit au lieu de compter en une fois.",
+     "o": "",
+     "e": "Cochée pour un présentoir à 1 200 € HT",
+     "a": "Un petit matériel, un meuble ou un logiciel de 500 € HT au plus peut rester une charge."
+    },
+    {
+     "c": "Immeuble",
+     "q": "Cochez avec « Immobilisation » si le bien est un local, un terrain ou de gros travaux.",
+     "o": "",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "Compte du bien",
+     "q": "Le compte qui dit ce qu’est le bien.",
+     "o": "« Quel compte choisir ? », dans « Enregistrer une immobilisation ».",
+     "e": "2184 · Mobilier",
+     "a": "Ce champ et les deux suivants paraissent quand « Immobilisation » est cochée. Il les faut pour valider."
+    },
+    {
+     "c": "Date de mise en service",
+     "q": "Le jour où vous commencez à vous servir du bien.",
+     "o": "Le jour de la livraison, le plus souvent.",
+     "e": "01/12/2027",
+     "a": "L’amortissement part de ce jour, pas de la date de la facture."
+    },
+    {
+     "c": "Durée d’amortissement (années)",
+     "q": "Le nombre d’années où le bien servira.",
+     "o": "« Combien d’années ? », dans « Enregistrer une immobilisation ».",
+     "e": "10",
+     "a": ""
+    },
+    {
+     "c": "Taxe de la pièce (TGCA)",
+     "q": "Établissement de Saint-Martin : la taxe écrite sur la facture, sous « HT de la pièce ». Elle sert seulement à l’état de la TGCA (la taxe de Saint-Martin).",
+     "o": "La facture du fournisseur.",
+     "e": "20,00 pour 500,00 HT",
+     "a": "Elle ne se récupère pas comme une TVA. La ligne se saisit « Sans TVA », taxe comprise : 520,00.",
+     "libre": true
+    },
+    {
+     "c": "Note",
+     "q": "Un mot pour vous ou pour votre comptable. Facultatif.",
+     "o": "",
+     "e": "Régularisation de l’hiver",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Quel type choisir ?",
+   "tete": [
+    "Votre dépense",
+    "Type",
+    "Compte"
+   ],
+   "lignes": [
+    [
+     "Loyer du local et ses charges",
+     "Loyer",
+     "6132"
+    ],
+    [
+     "Électricité, gaz, eau, essence",
+     "Électricité, Gaz, Eau, Carburant",
+     "6061"
+    ],
+    [
+     "Papier, produits d’entretien, petit outillage",
+     "Fournitures",
+     "606"
+    ],
+    [
+     "Téléphone, internet",
+     "Téléphone et internet",
+     "626"
+    ],
+    [
+     "Assurance du local, responsabilité civile",
+     "Assurances",
+     "616"
+    ],
+    [
+     "Comptable, avocat",
+     "Honoraires",
+     "6226"
+    ],
+    [
+     "Réparation du local ou d’une machine",
+     "Entretien et réparations",
+     "615"
+    ],
+    [
+     "Affiches, annonces, publicité en ligne",
+     "Publicité",
+     "623"
+    ],
+    [
+     "Logiciel par abonnement",
+     "Abonnements et logiciels",
+     "6511"
+    ],
+    [
+     "Restaurant avec un client",
+     "Repas et réceptions",
+     "625"
+    ],
+    [
+     "Train, avion, taxi",
+     "Transport de personnes",
+     "6251"
+    ],
+    [
+     "Hôtel",
+     "Hébergement",
+     "6256"
+    ],
+    [
+     "Frais de la banque",
+     "Frais bancaires",
+     "627"
+    ],
+    [
+     "Matières à transformer, ingrédients",
+     "Matières premières et fournitures",
+     "601"
+    ],
+    [
+     "CFE et autres taxes",
+     "Impôts et taxes",
+     "635"
+    ]
+   ]
+  },
+  {
+   "t": "Quelle TVA se récupère ?",
+   "tete": [
+    "Dépense",
+    "TVA récupérée"
+   ],
+   "lignes": [
+    [
+     "Loyer, énergie, téléphone, fournitures, honoraires, publicité",
+     "Toute"
+    ],
+    [
+     "Repas au restaurant pour l’activité",
+     "Toute, avec la facture"
+    ],
+    [
+     "Essence ou gazole d’une voiture de tourisme",
+     "80 %"
+    ],
+    [
+     "Achat, location ou entretien d’une voiture de tourisme",
+     "Aucune"
+    ],
+    [
+     "Véhicule utilitaire et son carburant",
+     "Toute"
+    ],
+    [
+     "Recharge électrique",
+     "Toute"
+    ],
+    [
+     "Hôtel du dirigeant ou d’un salarié",
+     "Aucune"
+    ],
+    [
+     "Train, avion, taxi",
+     "Aucune"
+    ],
+    [
+     "Assurance",
+     "Il n’y a pas de TVA"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Une facture d’électricité de 246 € TTC",
+   "champs": [
+    [
+     "Type de charge",
+     "Électricité"
+    ],
+    [
+     "Fournisseur",
+     "Énergie Locale"
+    ],
+    [
+     "Date de la pièce",
+     "06/11/2027"
+    ],
+    [
+     "Date de paiement",
+     "15/11/2027"
+    ],
+    [
+     "Établissement concerné",
+     "Montreuil · Croix-de-Chavaux"
+    ],
+    [
+     "Taux",
+     "20 %"
+    ],
+    [
+     "HT",
+     "205,00"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6061",
+     "Électricité",
+     "205,00",
+     ""
+    ],
+    [
+     "44566",
+     "TVA à récupérer",
+     "41,00",
+     ""
+    ],
+    [
+     "401",
+     "Fournisseur Énergie Locale",
+     "",
+     "246,00"
+    ]
+   ],
+   "note": "PILIQI passe cette écriture seul, quand la charge est validée."
+  },
+  {
+   "t": "60 € d’essence pour une voiture de tourisme",
+   "champs": [
+    [
+     "Type de charge",
+     "Carburant"
+    ],
+    [
+     "Véhicule utilitaire (100 %)",
+     "Non cochée"
+    ],
+    [
+     "Taux",
+     "20 %"
+    ],
+    [
+     "HT",
+     "50,00"
+    ]
+   ],
+   "ecriture": [
+    [
+     "6061",
+     "Carburant",
+     "52,00",
+     ""
+    ],
+    [
+     "44566",
+     "TVA à récupérer (80 % de 10 €)",
+     "8,00",
+     ""
+    ],
+    [
+     "401",
+     "Station du Canal",
+     "",
+     "60,00"
+    ]
+   ],
+   "note": "Les 2 € de TVA qui ne se récupèrent pas restent dans la dépense."
+  }
+ ],
+ "hors": [
+  [
+   "Établissement",
+   "filtre de la page"
+  ],
+  [
+   "Glissez-déposez",
+   "expliqué par « La pièce »"
+  ]
+ ],
+ "suite": [
+  "La charge est « Validée », ou « À valider » si votre comptable s’en charge.",
+  "Une charge validée ne se modifie plus : « Corriger » en crée une autre et annule la première.",
+  "Quand la banque montre le paiement, rapprochez-le de la charge dans « Banque »."
+ ],
+ "regles": [
+  "CHT12",
+  "CHT29",
+  "CHT30",
+  "CHT31",
+  "CHT32",
+  "CHT33",
+  "CHT34",
+  "CHT35",
+  "CHT36",
+  "CHT37",
+  "CHT38",
+  "CHT41",
+  "CHT46",
+  "CHT61",
+  "CHT62",
+  "CHT63",
+  "CHT64",
+  "CHT65",
+  "CHT67",
+  "CHT71",
+  "CHT74",
+  "CHT75",
+  "CHT77",
+  "CHT95",
+  "CCB63",
+  "TEX31",
+  "CHT96"
+ ],
+ "ecrans": [
+  "471",
+  "472",
+  "473",
+  "474",
+  "475"
+ ]
+}

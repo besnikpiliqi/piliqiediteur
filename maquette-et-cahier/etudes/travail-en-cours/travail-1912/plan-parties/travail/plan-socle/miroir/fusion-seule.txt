@@ -1,0 +1,33 @@
+ACTION	nom ajouté : piliqi_migrations · rôle · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : piliqi_app · rôle · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : piliqi_controle · rôle · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : ReglesDIsolation · registre · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : poser_le_contexte · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : retirer_le_contexte · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : ContexteDeLaBase::dansLaTransaction · action · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : sans_casse_ni_accents · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : forme_compacte · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : garde_ajout_seul · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : garde_colonnes_figees · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : fuseau_du_territoire · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : jour_de_l_etablissement · fonction de la base · commun/tables-de-la-base · L03 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : garde_auteur_de_l_etablissement · fonction de la base · commun/tables-de-la-base · L04 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : verrouiller_proprietaire_de_la_societe · fonction de la base · commun/tables-de-la-base · L04 · fixé (de commun/tables-de-la-base)
+ACTION	nom ajouté : EnregistrerJeton · action · commun/demandes-repetees · L08 · demandé (de commun/tables-de-la-base)
+ACTION	nom ajouté : InscrireAuJournal · action · commun/emails-audit-et-fichiers · L05 · demandé (de commun/tables-de-la-base)
+FORME	registre : CompterFacture sans lot
+FORME	registre : RegistreAEncaisser sans lot
+FORME	registre : RegistreAEncaisser : signature « nom à confirmer »
+FORME	registre : CompterPiece sans lot
+FORME	registre : CompterPiece : signature « nom à confirmer »
+FORME	registre : factures_chercher_par_nom sans lot
+FORME	registre : factures_chercher_par_nom (fonction de la base) : signature sans ses paramètres « (…) » en tête : « recherche par nom de client, index trigramme »
+FORME	registre : lien_actif_du_cabinet_pour_les_charges sans lot
+FORME	registre : lien_actif_du_cabinet_pour_les_charges (fonction de la base) : signature sans ses paramètres « (…) » en tête : « rôle du compte, équipe du dossier, cabinet vérifié et actif »
+FORME	registre : compte_dans_la_place sans lot
+FORME	registre : compte_dans_la_place (fonction de la base) : signature sans ses paramètres « (…) » en tête : « ajout d'un envoi à la place des documents (oui ou non) »
+1 partie(s) lue(s) ; 17 action(s), 11 défaut(s) de forme, 0 avis, 0 conflit(s)
+ÉCRIT	fusion/noms-partages.tsv
+ÉCRIT	fusion/tables-proposees.tsv
+ÉCRIT	fusion/index-demandes.tsv
+registres écrits dans /tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/plan-socle/miroir/fusion (découpage et clés non touchés)

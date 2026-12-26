@@ -1,0 +1,63 @@
+Fiche d'un fournisseur · vue d'un administrateur d'une sélection
+Annotation de maquette · ne se code pas
+Nouveau · N4.2 · La fiche vue par un administrateur d'une sélection d'établissements : le tableau « Achats par établissement » ne montre que les établissements de sa portée, et la phrase grise ne dit rien d'une écriture faite hors de sa portée.
+Note · la fiche a été créée dans un établissement hors de la portée de cet administrateur : la phrase grise ne dit alors ni cet établissement, ni son auteur, ni sa date ; elle ne dit que ce qui s'est passé dans sa portée ( catalogue.md ).
+Source · catalogue.md : la société crée, modifie, archive et restaure ses fournisseurs ; seule cette page archive et restaure.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Changé · L. Fontaine, « Administrateur · SAS Mobile Express » → A. Morel, « Administrateur · SAS Mobile Express », administrateur d'une sélection d'établissements (Montreuil · Croix-de-Chavaux et Vincennes · Château) coché « Gérer les fournisseurs de la société » : la bande de la page disait déjà un administrateur d'une sélection avec cette case, que L. Fontaine, administratrice de tous les établissements, n'a pas ; A. Morel est un compte que la base m01.js n'a pas : sa société, son rôle, sa portée et ses cases (« Gérer les fournisseurs de la société », « Charges : ajouter », « Paie », « Documents : télécharger les documents par période (ZIP ou CSV) ») sont ceux de donnees-fixes-des-images.md, section « Comptes que la base n'a pas » (comptes-et-equipe.md l. 37 ; isolation-et-lectures.md l. 60).
+Retiré · l'entrée « Cabinet comptable » du menu : « Mon cabinet » et ses pages s'ouvrent au propriétaire et à l'administrateur de tous les établissements, jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65).
+Retiré · l'entrée « Identité » du menu : elle ne se montre qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (ecrans.md l. 91).
+Retiré · l'entrée « Paramètres fiscaux » du menu : elle ne se montre qu'à l'administrateur de tous les établissements qui a l'autorisation « Paramètres de la société », jamais à un administrateur d'une sélection d'établissements (ecrans.md l. 91).
+Retiré · l'entrée « TVA » du menu : la TVA de la société ne se montre jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65 ; declaration-de-tva.md l. 22).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Morel Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Fournisseurs
+Charges
+Télécharger les documents
+Fournisseurs
+Distrimobile France
+Distrimobile France
+Modifier Archiver
+Nom
+Distrimobile France
+SIREN
+009 307 554
+SIRET
+009 307 554 87459
+N° de TVA
+FR60009307554
+Adresse
+12 rue de la Réunion, 75020 Paris
+Pays
+France métropolitaine
+Téléphone
+01 55 00 12 34
+E-mail
+[adresse masquée]
+Modifiée le 04/11/2027 dans Montreuil · Croix-de-Chavaux par H. Perrin.
+Achats par établissement
+Établissement
+Factures d'achat
+Avoirs fournisseur
+Total TTC
+Dernière facture
+Montreuil · Croix-de-Chavaux
+2
+0
+1 111,94 €
+13/11/2027
+Vincennes · Château
+1
+1
+286,20 €
+02/11/2027

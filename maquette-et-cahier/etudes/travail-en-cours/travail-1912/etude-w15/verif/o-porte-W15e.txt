@@ -1,0 +1,44 @@
+W15e : 7 pages ; 0 problèmes ; 4 avertissements ; base c34554af ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 12, filtre-couleur 0, identifiants 31, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W15)
+  à relire consigne non lue par le générateur, à vérifier à la main, l. 656 : « Facture Menuiserie Fabre » · rôle du texte non lu dans « Puce du dépôt « Facture Menuiserie Fabre » : `<span class="pastille pastille--accent"><span… · images-module-15/R15.1-echanges-question-close-et-fil-clos.html
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W15) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (3393), maquette-et-cahier/maquette/ (1)
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : etats 0 → 12
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 26 → 31
+  (37 phrases hors porte : voir le compte rendu)
+nsignes lues sans vérification possible) :
+  hors porte l. 563 : Ajoute `.marque` si elles manquent. [précision de la façon] · R17.1-tva-relance-envoyee.html
+  hors porte l. 564 : Compte : Paul R., chef de mission du dossier 0427, dans l'espace du cabinet, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · R17.1-tva-relance-envoyee.html
+  hors porte l. 565 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · R17.1-tva-relance-envoyee.html
+  hors porte l. 567 : Sous la question de J. [question J] · R17.1-tva-relance-envoyee.html
+  hors porte l. 568 : Refus du jour, dans le conteneur des gestes, après cette note : `<div class="gestes13"><span class="geste-refuse13"><sv… [Refus jour conteneur gestes] · R17.1-tva-relance-envoyee.html
+  hors porte l. 580 : Ajoute `.marque` si elles manquent. [précision de la façon] · N17.4-mon-temps-corrigee-retiree-facturee.html
+  hors porte l. 581 : Compte : Inès B., membre de Cabinet Exemple au rôle de collaborateur comptable, dans l'espace du cabinet, comme la page… [compte, scène ou données : la porte ne les vérifie pas] · N17.4-mon-temps-corrigee-retiree-facturee.html
+  hors porte l. 582 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N17.4-mon-temps-corrigee-retiree-facturee.html
+  hors porte l. 583 : Semaine, ligne « Saisie des factures de novembre » : `<div data-l="Note" role="cell">Saisie des factures de novembre</d… [Semaine] · N17.4-mon-temps-corrigee-retiree-facturee.html
+  hors porte l. 584 : Semaine, ligne « Rapprochement » : `<div data-l="Durée" role="cell"><b>1 h 15</b></div>` → `<div data-l="Durée" role="c… [Semaine] · N17.4-mon-temps-corrigee-retiree-facturee.html
+  hors porte l. 585 : Semaine, ligne « Bulletin de novembre » : `<div data-l="Durée" role="cell"><b>0 h 45</b></div><div data-l="Note" role="… [Semaine] · N17.4-mon-temps-corrigee-retiree-facturee.html
+  hors porte l. 599 : Ajoute `.marque` si elles manquent. [précision de la façon] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 600 : Compte : J. Masson, propriétaire de SARL Troc Multimédia, dans l'administration de la société, comme la page de départ. [compte, scène ou données : la porte ne les vérifie pas] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 601 : (sous la fenêtre, la page ne perd que ses deux boutons de modification) [intitulé de l’écran] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 606 : Retiré de la fenêtre : `<div class="champ"><label class="champ__libelle" for="cp-tit">Titulaire du compte</label>…`, en… [entier] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 607 : Retiré de la fenêtre : `<div class="champ"><label class="champ__libelle" for="cp-iban">IBAN</label>…`, en entier, avec … [entier] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 608 : Retiré de la fenêtre : `<div class="champ"><label class="champ__libelle" for="cp-bic">BIC</label>…`, en entier. [entier] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 609 : Retirée de la fenêtre : `<p class="muted small">PILIQI ne vérifie pas ce compte…`, en entier [entier] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 609 : la même phrase reste sur la page, sous la fenêtre. [phrase] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 611 : Puis l'alerte : `<div class="alerte alerte--info" role="note">…<div class="alerte__texte"><p>Le compte reste dans la li… [l'icône d'information alertes] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 613 : Pied : le bouton principal « Enregistrer le compte » → « Retirer le compte » [principal] · N17.8-retirer-un-compte-de-paiement-fenetre.html
+  hors porte l. 626 : Ajoute `.marque` si elles manquent. [précision de la façon] · N17.8-compte-de-paiement-retire.html
+  hors porte l. 627 : Compte : J. Masson, comme W15e-3. [compte, scène ou données : la porte ne les vérifie pas] · N17.8-compte-de-paiement-retire.html
+  hors porte l. 628 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N17.8-compte-de-paiement-retire.html
+  hors porte l. 642 : Ajoute `.marque` si elles manquent. [précision de la façon] · R15.1-echanges-question-close-et-fil-clos.html
+  hors porte l. 643 : Compte : Claire D., propriétaire du cabinet et signataire du dossier 0427, dans l'espace du cabinet, comme la page de d… [compte, scène ou données : la porte ne les vérifie pas] · R15.1-echanges-question-close-et-fil-clos.html
+  hors porte l. 644 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · R15.1-echanges-question-close-et-fil-clos.html
+  hors porte l. 647 : Retirée de l'écran : la demande `<article class="dem15 dem15--reponse">…` de la facture Martel, en entier, avec sa répo… [demande facture Martel entier réponse pièce jointe gestes] · R15.1-echanges-question-close-et-fil-clos.html
+  hors porte l. 649 : Liste des échanges déjà traités, en tête, une ligne dans le balisage de la ligne « Accord de la TVA d’octobre », avec l… [échanges déjà traités tête balisage puce type question] · R15.1-echanges-question-close-et-fil-clos.html
+  hors porte l. 650 : Liste des fils, ligne « Tickets de novembre » : `<span class="dernier">Inès B. : Merci, je termine novembre cette semai… [fils] · R15.1-echanges-question-close-et-fil-clos.html
+  hors porte l. 654 : Retirée de la carte du fil : la zone d'écriture `<div class="comp15">…`, en entier, avec « Écrire un message… », « Join… [zone d'écriture entier] · R15.1-echanges-question-close-et-fil-clos.html
+  hors porte l. 656 : Puce du dépôt « Facture Menuiserie Fabre » : `<span class="pastille pastille--accent"><span class="pastille__point"></s… [Puce dépôt] · R15.1-echanges-question-close-et-fil-clos.html
+  hors porte l. 553 (ligne du lot) : Données fixes communes :
+  hors porte l. 554 (ligne du lot) : - cabinet : Cabinet Exemple (SIREN 009 900 119) ; dossier 0427, SAS Atelier Morel, propriétaire J. Morel ; Paul R., chef de mission ; Inès B., au rôl…
+  hors porte l. 555 (ligne du lot) : - société des comptes de paiement des impôts : SARL Troc Multimédia (SIREN 006 679 310), propriétaire J. Masson ; ses comptes : « Compte courant · SA…
+  hors porte l. 556 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15e images-module-17 R17.1-tva-relance-envoyee…
+  hors porte l. 557 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W15e.md`, sept lignes (les cinq pages et les deux galeries).

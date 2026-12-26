@@ -1,0 +1,250 @@
+{
+ "partie": "site-public/mentions-legales",
+ "ecrans": [
+  {
+   "code": "N9",
+   "galerie": "Mentions légales",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N9-mentions-legales.html",
+     "titre": "Mentions légales"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mentions légales",
+     "L’éditeur",
+     "Nous joindre",
+     "L’hébergeur",
+     "Les autres pages",
+     "La langue",
+     "Dans cette page",
+     "Pages légales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aller au contenu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Ce que fait PILIQI",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Pour votre activité",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Facture électronique",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Abonnements",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Cabinets",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Inscrire ma société",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Menu",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Cabinets d’expertise comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Cookies et traceurs",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "L’éditeur",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Nous joindre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "L’hébergeur",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Les autres pages",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "La langue",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Conditions générales",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "« Cookies et traceurs »",
+     "sorte": "mène à",
+     "cible": "N12 · Cookies et traceurs",
+     "partie_cible": "site-public/cookies-et-traceurs",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Sécurité et données",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Avec votre comptable",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Commencer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "affiche",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N9-mentions-legales.html"
+    }
+   ]
+  }
+ ]
+}

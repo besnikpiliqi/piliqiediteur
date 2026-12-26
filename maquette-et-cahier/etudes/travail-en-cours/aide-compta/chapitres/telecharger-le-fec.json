@@ -1,0 +1,51 @@
+{
+ "id": "telecharger-le-fec",
+ "titre": "Télécharger le fichier des écritures",
+ "page": "Fichier des écritures",
+ "partie": "societe/fichier-des-ecritures",
+ "moment": "an",
+ "fonction": "Comptabilité",
+ "seul": "Vous, le propriétaire, produisez et téléchargez le fichier.",
+ "avec": "Votre expert-comptable a les mêmes droits. En « Tenue par mon expert-comptable », lui seul le produit, et vous pouvez le télécharger.",
+ "but": "Le FEC (fichier des écritures comptables) contient toutes les écritures d’un exercice clos. L’administration des impôts le demande en cas de contrôle.",
+ "avant": ["L’exercice clôturé", "Votre application d’authentification, sur votre téléphone, si vous devez produire le fichier"],
+ "etapes": [
+  "Ouvrez « Fichier des écritures » (menu du propriétaire).",
+  "Le FEC de l’exercice clos est là : « Télécharger le FEC ».",
+  "S’il n’existe pas encore, « Produire le FEC », puis tapez le code à 6 chiffres.",
+  "Choisissez « Télécharger la description (PDF) » et remettez les deux fichiers ensemble."
+ ],
+ "groupes": [
+  {"t": "Le FEC d’un exercice clos", "champs": [
+   {"c": "Télécharger le FEC", "libre": true, "q": "Donne le fichier déjà produit, toujours à l’identique.", "o": "La carte « Fichier ».", "e": "005569900FEC20271231.txt", "a": "Ne l’ouvrez pas pour le modifier : remettez-le tel quel."},
+   {"c": "Produire le FEC", "libre": true, "q": "Fabrique le fichier après des contrôles. Si un contrôle échoue, rien n’est produit et PILIQI dit quoi.", "o": "En haut de la page.", "e": "", "a": "Il se produit seulement pour un exercice clos."},
+   {"c": "Code de votre application d’authentification", "q": "Le code à 6 chiffres de votre téléphone. Il est exigé pour produire le FEC.", "o": "Votre application d’authentification.", "e": "6 chiffres", "a": ""},
+   {"c": "Produire à nouveau le FEC", "libre": true, "q": "Crée un nouveau fichier, gardé à côté de l’ancien. Seul le lettrage (liens entre paiements et factures) peut avoir changé.", "o": "Sous les contrôles.", "e": "", "a": "Gardez une trace du fichier déjà remis : ne le remplacez pas sans raison."},
+   {"c": "Télécharger la description (PDF)", "libre": true, "q": "Le document qui explique les champs, les journaux et les codes du fichier.", "o": "La carte « Description du FEC ».", "e": "Comptabilité tenue par PILIQI · description", "a": ""}
+  ]},
+  {"t": "Pendant l’année, avant la clôture", "champs": [
+   {"c": "Télécharger les écritures", "libre": true, "q": "Donne les écritures validées de l’exercice en cours. Ce n’est pas un FEC.", "o": "La carte « Écritures de l’exercice en cours ».", "e": "ecritures-exercice-en-cours.txt", "a": "Les brouillards (écritures pas encore validées) n’y sont pas."}
+  ]}
+ ],
+ "reperes": [
+  {"t": "Ce que la page donne", "tete": ["Votre exercice", "Ce que vous téléchargez"], "lignes": [
+   ["Clos, tenu dans PILIQI", "Le FEC, avec son nom légal"],
+   ["En cours", "Les « Écritures de l’exercice en cours »"],
+   ["Tenu hors de PILIQI", "Les « écritures de gestion », pour votre comptable : ce ne sont pas vos livres"],
+   ["Contrôle échoué", "Aucun fichier : la page dit où est le problème"]
+  ]},
+  {"t": "Avant de produire, PILIQI vérifie", "tete": ["Contrôle", "En clair"], "lignes": [
+   ["Chaque écriture est équilibrée", "Débit (gauche) égal au crédit (droite)"],
+   ["Les numéros se suivent par journal", "Aucun trou dans la numérotation"],
+   ["Les dates sont dans l’exercice", "Aucune date d’une autre année"],
+   ["Chaque ligne a sa pièce et son compte", "Rien sans justificatif ni rangement"],
+   ["Les totaux égalent la balance de clôture", "Rien ne manque au fichier"]
+  ]}
+ ],
+ "exemples": [
+  {"t": "Le FEC de Mobile Express pour 2027", "champs": [["Produire le FEC", "Exercice 2027, clos le 15/04/2028"], ["Télécharger le FEC", "005569900FEC20271231.txt"]], "note": "Le nom est fait du SIREN, de « FEC » et du dernier jour de l’exercice."}
+ ],
+ "suite": ["La page liste chaque production : sa date, son auteur et son empreinte (un code propre à ce fichier).", "Chaque production s’inscrit au journal d’audit.", "Gardez le fichier remis avec sa description."],
+ "regles": ["CPT13", "CPT14", "CPT17", "CPT18", "CPT71", "CPT72", "CPT74", "CPT75", "CPT76", "CCB45", "CNX33"],
+ "ecrans": ["871", "872", "873", "878"]
+}

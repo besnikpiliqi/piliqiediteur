@@ -1,0 +1,92 @@
+E-reporting du 02/12/2027
+Annotation de maquette · ne se code pas
+Ajout · E9.2 · Une journée dessinée avec en plus un export à 0 % (catégorie TNT1, motif « Exportation hors de l'Union européenne ») et une vente d'occasion sur la marge (TMA1, marge de 41,67 € HT et 8,33 € de TVA, mention « Régime particulier – Biens d'occasion ») : la colonne « Motif » n'est plus toujours « — », le total est recalculé (2 406,41 € HT, 451,30 € de TVA). Journée dessinée, les données de la maquette actuelle n'en ont pas.
+D6 · cahier 4, R87 · codes : catégories de l'e-reporting TLB1, TPS1, TNT1 et TMA1 ; motifs d'exonération en clair ; types de facture 380, 381, 384, 386 et 503 ; une table du site relie chaque nature à son code.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+02/12/2027
+E-reporting du 02/12/2027
+Journée
+Journée
+02/12/2027
+Numéro
+ER-MTR-2027-0051
+Statut
+Déposée
+Référence de dépôt
+SPDP-20271202-MTR-0051
+Déposée
+03/12/2027 à 00:05
+Aperçu de l'e-reporting (non transmis)
+Totaux journaliers
+Date
+Catégorie
+Taux
+Base HT
+TVA
+Motif
+02/12/2027
+TLB1
+20 %
+1 966,48 €
+393,33 €
+—
+02/12/2027
+TPS1
+20 %
+248,26 €
+49,64 €
+—
+02/12/2027
+TNT1
+0 %
+150,00 €
+0,00 €
+Exportation hors de l'Union européenne
+02/12/2027
+TMA1
+20 %
+41,67 €
+8,33 €
+Régime particulier – Biens d'occasion
+Total déclaré
+2 406,41 € HT · 451,30 € de TVA
+Contrôle
+Égal aux ventes aux particuliers de la clôture Z-MTR-2027-0258, moins leurs avoirs
+Encaissements des prestations de services
+561,60 €

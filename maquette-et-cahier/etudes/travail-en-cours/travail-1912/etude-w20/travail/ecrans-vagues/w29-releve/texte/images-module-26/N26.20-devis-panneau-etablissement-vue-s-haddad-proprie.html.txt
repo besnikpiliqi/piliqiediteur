@@ -1,0 +1,117 @@
+Devis · propriétaire · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Devis · propriétaire : l'écran « Devis » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux (comptes-et-equipe.md l. 35 ; ecrans.md l. 73).
+Ajout · l'établissement est celui de la session, Montreuil · Croix-de-Chavaux : la liste ne montre que ses lignes, jamais celles d'un autre établissement (isolation-et-lectures.md l. 28).
+Ajout · le propriétaire fait les devis, que « Je vends moi-même ici » soit cochée ou non (comptes-et-equipe.md l. 35).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+Nouveau devis N
+Devis 6 2 devis attendent une réponse
+À envoyer 1 1 brouillon
+Expirent sous 7 jours 1 205,90 € à relancer
+À transformer en facture 1 59,80 € acceptés
+Statut
+Tous
+Brouillon
+Envoyé
+Accepté
+Refusé
+Expiré
+Transformé en facture
+Expirent dans les 7 jours
+À transformer en facture
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Client ↕
+Statut ↕
+TTC ↕
+Validité ↕
+À faire
+Actions
+DEV-MTR-2027-000078
+Créé le 14/10/2027
+SAS Nettoyage Pro Est
+Transformé en facture
+223,90 €
+13/11/2027
+DEV-MTR-2027-000077
+Créé le 24/10/2027
+Place de marché en ligne
+Refusé
+248,80 €
+23/11/2027
+DEV-MTR-2027-000076
+Créé le 21/11/2027
+Éco-organisme (bonus réparation)
+Accepté
+59,80 €
+21/12/2027
+À transformer en facture
+DEV-MTR-2027-000075
+Créé le 07/11/2027
+Opérateur Mobile Exemple
+Envoyé
+205,90 €
+07/12/2027 encore 4 j
+Expire le 07/12/2027
+DEV-MTR-2027-000074
+Créé le 23/11/2027
+SAS Nettoyage Pro Est
+Envoyé
+488,80 €
+23/12/2027 encore 20 j
+Brouillon
+Créé le 02/12/2027
+Place de marché en ligne
+Brouillon
+78,61 €
+01/01/2028
+À envoyer
+Affichage de 1 à 6 sur 6 résultats Total TTC : 1 305,81 €
+Par page
+10
+25
+50
+100

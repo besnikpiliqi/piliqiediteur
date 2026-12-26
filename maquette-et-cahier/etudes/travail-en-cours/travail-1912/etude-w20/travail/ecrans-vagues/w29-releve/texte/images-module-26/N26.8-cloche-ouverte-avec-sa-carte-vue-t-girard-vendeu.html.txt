@@ -1,0 +1,55 @@
+Cloche ouverte avec sa carte · T. Girard · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Cloche ouverte avec sa carte, vue par T. Girard, vendeur de Vincennes · Château : une notification arrivée pendant que la page est ouverte glisse en carte, en haut à droite, sous la barre du haut (ecrans.md l. 48).
+Ajout · la carte porte l'icône, le titre, le texte, le bouton « Voir », une croix et la barre du temps qui reste ; elle reste 8 secondes et n'écrit rien sur la notification (ecrans.md l. 48).
+Ajout · le titre et le texte sont ceux d'une notification que la cloche de ce compte lui montre : « Devis à transformer » (tableau-de-bord.md l. 20).
+P PILIQI Établissement
+Rechercher Ctrl K
+TG T. Girard Vendeur · établissement Vincennes · Château
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Occasions
+Livre de police
+La société
+Identité et réglages fiscaux
+En lecture seule : seul le propriétaire de la société les change.
+Dénomination
+MOBILE EXPRESS
+SIREN
+005 569 900
+Forme juridique
+SAS
+Type d'activité
+Vente au détail et réparation de téléphones
+Immatriculation
+RCS Paris
+N° de TVA
+FR07005569900
+Siège
+112 rue Oberkampf, 75011 Paris
+Régime de TVA
+Réel normal, déclaration mensuelle (CA3)
+Mois de fin d'exercice
+Décembre
+Type de société
+Entreprise
+Code d'activité de l'établissement
+47.40Y · Commerce de détail d'équipements de l'information et de la communication
+Activités cochées
+Revente d'articles · Objets d'occasion
+Devis à transformer
+Un de vos devis acceptés attend d'être transformé en facture.
+Voir
+il y a 1 min

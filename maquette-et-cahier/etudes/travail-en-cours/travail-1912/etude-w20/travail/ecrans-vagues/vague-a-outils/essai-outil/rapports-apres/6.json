@@ -1,0 +1,31 @@
+{
+ "E12.1-nouveau-depot": [
+  "[light 1280] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[light 390] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[dark 1280] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[dark 1280] contraste : 2.62 « Parcourir » B ; 2.43 « 2027-833 » mono lp-on ; 2.82 « Ajouter » SPAN",
+  "[dark 390] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[dark 390] contraste : 2.62 « Parcourir » B ; 2.43 « 2027-833 » mono lp-on ; 2.82 « Ajouter » SPAN"
+ ],
+ "E12.1-nouveau-depot-estimation": [
+  "[light 1280] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[light 390] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[dark 1280] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[dark 1280] contraste : 2.62 « Parcourir » B ; 2.43 « 2027-833 » mono lp-on ; 2.82 « Ajouter » SPAN",
+  "[dark 390] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[dark 390] contraste : 2.62 « Parcourir » B ; 2.43 « 2027-833 » mono lp-on ; 2.82 « Ajouter » SPAN"
+ ],
+ "E12.6-a-faire-depots": [
+  "[light 1280] contraste : 4.41 « Urgent » fi-badge danger ; 3.07 « En attente » fi-badge warning ; 3.07 « En attente » fi-badge warning ; 3.07 « En attente » fi-badge warning",
+  "[light 390] élément hors de l'écran : db-pill gris | n",
+  "[light 390] contraste : 4.41 « Urgent » fi-badge danger ; 3.07 « En attente » fi-badge warning ; 3.07 « En attente » fi-badge warning ; 3.07 « En attente » fi-badge warning",
+  "[dark 1280] contraste : 3.20 « Vendredi 3 décembre 2027 » db-date",
+  "[dark 390] élément hors de l'écran : db-pill gris | n",
+  "[dark 390] contraste : 3.20 « Vendredi 3 décembre 2027 » db-date"
+ ],
+ "N12.1-cloture-livre-police-etablissement": [],
+ "N12.1-cloture-livre-police-etablissement-apres": [
+  "[light 390] élément hors de l'écran : lpfl-b | n | lpfl-b",
+  "[dark 390] élément hors de l'écran : lpfl-b | n | lpfl-b"
+ ]
+}

@@ -1,0 +1,835 @@
+===== E23.1-fiche-facture-contestation part Fiche d’une facture : paiement en ligne contesté
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button None None None | Lien de paiement
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+===== E23.1-fiche-facture-fenetre-lien-cree part Fiche d’une facture : lien créé
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button None None None | Lien de paiement
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main button None None None | Nouveau lien
+   main button None None None | Retirer le lien
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+   main button None None None | Fermer
+   main button None None None | Copier le lien
+   main button None None None | Fermer
+===== E23.1-fiche-facture-fenetre-nouveau-lien part Fiche d’une facture : fenêtre « Nouveau lien »
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button None None None | Lien de paiement
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main button None None None | Nouveau lien
+   main button None None None | Retirer le lien
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+   main button None None None | Fermer
+   main button None None None | Créer un nouveau lien
+   main button None None None | Annuler
+===== E23.1-fiche-facture-lien-devis-signe-hors-etablissement part Fiche d’une facture : lien refusé sous sept jours
+   main button None None None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button None None None | Lien de paiement
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button None None None | Fermer
+   main button None None None | Créer le lien
+   main button None None None | Fermer
+===== E23.1-fiche-facture-paiement-en-attente part Fiche d’une facture : paiement en ligne en attente
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button None None None | Lien de paiement
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main button None None None | Nouveau lien
+   main button None None None | Retirer le lien
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+===== E23.1-fiche-facture-paiement-en-ligne-recu part Fiche d’une facture : payée en ligne
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+===== E23.1-fiche-facture-remboursement-a-noter part Fiche d’une facture : remboursement à noter
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main button None None None | Noter le remboursement
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+===== E23.1-lien-de-paiement-refus-compte-non-branche part Lien de paiement refusé : compte non branché
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+   main button None None None | Fermer
+   main button None None None | Créer le lien
+   main button None None None | Fermer
+===== E23.1-lien-de-paiement-refus-devis part Lien de paiement refusé : devis
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"devis"} None | Devis
+   main button pdf None None | Télécharger le PDF
+   main button None None None | Nouvelle version
+   main button dvenv None None | Renvoyer par e-mail
+   main button dvacc None None | Accepter
+   main button dvref None None | Refuser
+   main button dvlien None None | Retirer le lien de réponse
+   main button None None None | Rappeler au client
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+   main button None None None | Fermer
+   main button None None None | Créer le lien
+   main button None None None | Fermer
+===== E23.1-lien-de-paiement-refus-rien-a-payer part Lien de paiement refusé : facture soldée
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+   main button None None None | Fermer
+   main button None None None | Créer le lien
+   main button None None None | Fermer
+===== E23.2-modele-envoi-payer-en-ligne part E-mail : envoi d’une facture avec « Payer en ligne »
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main button None None None | Fermer
+   main a None None # | Payer 295,10 € en ligne
+   main a None None # | Fermer
+===== E23.2-modele-relance-payer-en-ligne part E-mail : relance avec « Payer en ligne »
+   main div navclose None None | 
+   main button prx None None | Retirer le palier
+   main button prx None None | Retirer le palier
+   main button prx None None | Retirer le palier
+   main button pradd None None | Ajouter
+   main button None None None | Enregistrer
+   main button None None None | Fermer
+   main a None None # | Payer 129,00 € en ligne
+   main a None None # | Fermer
+===== E23.3-facture-envoyer-par-e-mail-lien part Envoyer par e-mail : joindre le lien de paiement
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main div mclose-bg None None | Envoyer par e-mail Le document part par e-mail, PDF en pièce jointe ; 
+   main button mclose None None | Fermer
+   main button None None None | Aperçu
+   main button None None None | Envoyer
+   main button mclose None None | Annuler
+===== E23.3-facture-relancer-lien part Relancer : joindre le lien de paiement
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button frel None None | Relancer
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f300"} None | Avoir
+   main div mclose-bg None None | Relancer Le client reçoit par e-mail, avec la facture, un rappel de ce
+   main button mclose None None | Fermer
+   main button None None None | Relancer
+   main button mclose None None | Annuler
+===== E23.6-menu-etablissement-paiement-en-ligne part Menu d’un établissement : « Paiement en ligne »
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button fenc None None | Encaisser
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+===== E23.7-affecter-versement-du-prestataire-attente part Affecter une opération : frais en attente
+   main a None None # | Importer un relevé
+   main a None None # | Télécharger
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | ACH-PAR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000097
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | AV-MTR-2027-000014
+   main a None None # | Affecter
+   main a None None # | AV-VIN-2027-000007
+   main a None None # | Affecter
+   main a None None # | AV-PAR-2027-000021
+   main a None None # | Affecter
+   main button None None None | Fermer
+   main a None None # | Ajouter une part
+   main a None None # | Mettre en attente
+   main a None None # | Annuler
+   main a None None # | Affecter
+===== E23.7-affecter-versement-du-prestataire-charge part Affecter une opération : frais vers la charge de Stripe
+   main a None None # | Importer un relevé
+   main a None None # | Télécharger
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | ACH-PAR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000097
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | AV-MTR-2027-000014
+   main a None None # | Affecter
+   main a None None # | AV-VIN-2027-000007
+   main a None None # | Affecter
+   main a None None # | AV-PAR-2027-000021
+   main a None None # | Affecter
+   main button None None None | Fermer
+   main a None None # | Ajouter une part
+   main a None None # | Annuler
+   main a None None # | Affecter
+===== E23.7-affecter-versement-du-prestataire-choix part Affecter une opération : versement de Stripe
+   main a None None # | Importer un relevé
+   main a None None # | Télécharger
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | ACH-PAR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000097
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | AV-MTR-2027-000014
+   main a None None # | Affecter
+   main a None None # | AV-VIN-2027-000007
+   main a None None # | Affecter
+   main a None None # | AV-PAR-2027-000021
+   main a None None # | Affecter
+   main button None None None | Fermer
+   main a None None # | Ajouter une part
+   main a None None # | Annuler
+   main a None None # | Affecter
+===== E23.7-banque-versements-du-prestataire part Banque : versements de Stripe
+   main a None None # | Importer un relevé
+   main a None None # | Télécharger
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | ACH-PAR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000097
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | AV-MTR-2027-000014
+   main a None None # | Affecter
+   main a None None # | AV-VIN-2027-000007
+   main a None None # | Affecter
+   main a None None # | AV-PAR-2027-000021
+   main a None None # | Affecter
+===== E23.8-rembourser-paiement-en-ligne part Rembourser : mode « Paiement en ligne »
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"avoirs"} None | Avoirs
+   main button pdf None None | Télécharger le PDF
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f225"} None | TK-MTR-2027-007556
+   main button None None None | Fermer
+   main a None None # | Annuler
+   main a None None # | Noter le remboursement
+===== E23.8-rembourser-prerempli-depuis-la-facture part Rembourser : prérempli depuis la facture
+   main div navclose None None | 
+   main button None None None | Fermer
+   main a None None # | Annuler
+   main a None None # | Noter le remboursement
+===== E23.9-a-faire-etablissement-proprietaire part « À faire » de l’établissement : propriétaire
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"devis","x":"new"} None | Nouveau devis
+   main button go {"v":"m","g":"MTR","t":"achats","x":"new"} None | Facture d’achat
+   main button umout None None | Déconnexion
+   main button bulle None None | En savoir plus : aujourd’hui
+   main button go {"v":"m","g":"MTR","t":"releves"} None | Les caisses
+   main button bulle None None | En savoir plus : le chiffre d’affaires
+   main button dbfilt None None | Tout 13
+   main button dbfilt None None | Urgent 2
+   main button dbfilt None None | En attente 8
+   main button dbfilt None None | Pour information 3
+   main button go {"v":"m","g":"MTR","t":"factures","f":"brouillon"} None | Émettre
+   main button go {"v":"m","g":"MTR","t":"devis","f":"transformer"} None | Facturer
+   main button go {"v":"m","g":"MTR","t":"achats","f":"brouillon"} None | Valider
+   main button go None None | Voir
+   main button go None None | Noter
+   main button go None None | Voir
+   main button go None None | Reconnecter
+   main button go {"v":"m","g":"MTR","t":"factures","f":"retard"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"devis","f":"expirent"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"achats","f":"piece"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"produits","f":"bas"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"avoirs"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"releves"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Toutes les factures
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f869"} None | TK-MTR-2027-008192
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f868"} None | TK-MTR-2027-008191
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f867"} None | TK-MTR-2027-008190
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f866"} None | TK-MTR-2027-008189
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f865"} None | TK-MTR-2027-008188
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f864"} None | TK-MTR-2027-008187
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f300"} None | FAC-MTR-2027-000391
+   main button go {"v":"m","g":"MTR","t":"factures","f":"encaisser"} None | Voir les factures à encaisser
+   main button go {"v":"m","g":"MTR","t":"produits","f":"bas"} None | Produits en stock bas
+   main button go {"v":"m","g":"MTR","t":"produits","x":"p9"} None | Carte microSD 128 Go
+   main button None None None | Voir les avoirs
+   main button grmvoir None None | Voir les chiffres
+===== E23.9-a-faire-etablissement-responsable part « À faire » de l’établissement : responsable
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"caisse"} None | Caisse
+   main button go {"v":"m","g":"MTR","t":"factures","x":"new"} None | Nouvelle facture
+   main button go {"v":"m","g":"MTR","t":"devis","x":"new"} None | Nouveau devis
+   main button go {"v":"m","g":"MTR","t":"achats","x":"new"} None | Facture d’achat
+   main button umout None None | Déconnexion
+   main button bulle None None | En savoir plus : aujourd’hui
+   main button go {"v":"m","g":"MTR","t":"releves"} None | Les caisses
+   main button bulle None None | En savoir plus : le chiffre d’affaires
+   main button dbfilt None None | Tout 12
+   main button dbfilt None None | Urgent 2
+   main button dbfilt None None | En attente 7
+   main button dbfilt None None | Pour information 3
+   main button go {"v":"m","g":"MTR","t":"factures","f":"brouillon"} None | Émettre
+   main button go {"v":"m","g":"MTR","t":"devis","f":"transformer"} None | Facturer
+   main button go {"v":"m","g":"MTR","t":"achats","f":"brouillon"} None | Valider
+   main button go None None | Voir
+   main button go None None | Noter
+   main button go None None | Voir
+   main button go {"v":"m","g":"MTR","t":"factures","f":"retard"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"devis","f":"expirent"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"achats","f":"piece"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"produits","f":"bas"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"avoirs"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"releves"} None | Voir
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Toutes les factures
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f869"} None | TK-MTR-2027-008192
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f868"} None | TK-MTR-2027-008191
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f867"} None | TK-MTR-2027-008190
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f866"} None | TK-MTR-2027-008189
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f865"} None | TK-MTR-2027-008188
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f864"} None | TK-MTR-2027-008187
+   main button go {"v":"m","g":"MTR","t":"factures","x":"f300"} None | FAC-MTR-2027-000391
+   main button go {"v":"m","g":"MTR","t":"factures","f":"encaisser"} None | Voir les factures à encaisser
+   main button go {"v":"m","g":"MTR","t":"produits","f":"bas"} None | Produits en stock bas
+   main button go {"v":"m","g":"MTR","t":"produits","x":"p9"} None | Carte microSD 128 Go
+   main button None None None | Voir les avoirs
+===== E23.9-a-faire-societe part « À faire » de la société : paiement en ligne
+   main div navclose None None | 
+   main button umout None None | Déconnexion
+   main a None None # | Voir la liste
+   main a None None # | Confirmer
+   main a None None # | Vérifié après appel
+   main a None None # | Ouvrir
+   main a None None # | Lire l’avis
+   main a None None # | Voir
+   main a None None # | Lire l’annonce
+   main button afgo {"v":"fin","t":"charges"} None | Corriger
+   main button m1nomannuler None None | Annuler la nomination
+   main button m1nomgarder None None | Garder
+   main button afgo {"v":"soc","t":"roles"} None | Voir
+   main a None None # | Affecter
+   main a None None # | Ouvrir
+   main a None None ../images-module-23/N23.5-integrations-proprietaire.html | Ouvrir
+   main a None None # | Voir
+   main button demcree None None | Créer ma démonstration
+   main button chcredgo None None | Modifier
+   main button chcredgo None None | Indiquer ou voir le crédit de TVA
+   main button grdesc None None | Descendre
+   main button grretire None None | Retirer
+   main button grvoir None None | Voir les chiffres
+   main button grmonte None None | Monter
+   main button grdesc None None | Descendre
+   main button grretire None None | Retirer
+   main button grvoir None None | Voir les chiffres
+   main button grmonte None None | Monter
+   main button grretire None None | Retirer
+   main button grvoir None None | Voir les chiffres
+   main button go {"v":"s","t":"cab"} None | Cabinet comptable : Cabinet Exemple
+   main button go {"v":"m","g":"PAR","t":"ventes"} None | 10
+   main button go {"v":"m","g":"PAR","t":"dash"} None | 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 p
+   main button go {"v":"m","g":"MTR","t":"ventes"} None | 10
+   main button go {"v":"m","g":"MTR","t":"dash"} None | 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 p
+   main button go {"v":"m","g":"VIN","t":"ventes"} None | 6
+   main button go {"v":"m","g":"VIN","t":"dash"} None | 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 p
+===== E23.10-menu-societe-integrations part Menu de la société : « Intégrations »
+   main div navclose None None | 
+   main button umout None None | Déconnexion
+   main a None None # | Voir la liste
+   main a None None # | Confirmer
+   main a None None # | Vérifié après appel
+   main a None None # | Ouvrir
+   main a None None # | Lire l’avis
+   main a None None # | Voir
+   main a None None # | Lire l’annonce
+   main button afgo {"v":"fin","t":"charges"} None | Corriger
+   main button m1nomannuler None None | Annuler la nomination
+   main button m1nomgarder None None | Garder
+   main button afgo {"v":"soc","t":"roles"} None | Voir
+   main button demcree None None | Créer ma démonstration
+   main button chcredgo None None | Modifier
+   main button chcredgo None None | Indiquer ou voir le crédit de TVA
+   main button grdesc None None | Descendre
+   main button grretire None None | Retirer
+   main button grvoir None None | Voir les chiffres
+   main button grmonte None None | Monter
+   main button grdesc None None | Descendre
+   main button grretire None None | Retirer
+   main button grvoir None None | Voir les chiffres
+   main button grmonte None None | Monter
+   main button grretire None None | Retirer
+   main button grvoir None None | Voir les chiffres
+   main button go {"v":"s","t":"cab"} None | Cabinet comptable : Cabinet Exemple
+   main button go {"v":"m","g":"PAR","t":"ventes"} None | 10
+   main button go {"v":"m","g":"PAR","t":"dash"} None | 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 p
+   main button go {"v":"m","g":"MTR","t":"ventes"} None | 10
+   main button go {"v":"m","g":"MTR","t":"dash"} None | 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 p
+   main button go {"v":"m","g":"VIN","t":"ventes"} None | 6
+   main button go {"v":"m","g":"VIN","t":"dash"} None | 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 p
+===== E23.11-journal-d-audit-paiement-en-ligne part Journal d’audit : paiement en ligne
+   main div navclose None None | 
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button go None None | Afficher
+   main button None None None | Afficher
+   main button go None None | Afficher
+   main button None None None | Afficher
+   main button go {"v":"soc","t":"audit","x":"a1e70dfe-f37e-4068-adbe-e27ecd6e8a7d"} None | Afficher
+   main button go {"v":"soc","t":"audit","x":"a8000215-a34b-449d-a030-4235d4dcc182"} None | Afficher
+   main button go None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button go None None | Afficher
+   main button go None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button None None None | Afficher
+   main button go None None | Afficher
+   main button go None None | Afficher
+   main button go None None | Afficher
+   main button lxpage None None | 1
+   main button lxpage None None | 2
+   main button lxpage None None | Suivant
+===== F23.1-cloture-du-jour-paiement-en-ligne orig Clôture du jour : ligne « Paiement en ligne »
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"clotures"} None | Clôtures de caisse
+   main button pdf None None | Télécharger le PDF
+===== F23.1-paiements-liste-filtre-paiement-en-ligne orig Liste des paiements : filtre « Paiement en ligne »
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"paiements","x":"new"} None | Nouveau paiement N
+   main button lxt None None | Paiements 8 392,40 € reçus
+   main button lxt None None | Aujourd’hui − 117,36 € 3 paiements
+   main button lxt None None | Espèces 0,00 € Aucun paiement
+   main button lxt None None | Contre-passations 1 1 correction
+   main button lxcols None None | Colonnes
+   main button lxtri None None | Reçu le ↓
+   main button lxtri None None | Client ↕
+   main button lxtri None None | Mode ↕
+   main button lxtri None None | Montant ↕
+   main button None None None | Clôture ↕
+   main button lxtri None None | Référence ↕
+   main button lxtri None None | Enregistré par ↕
+   main button go {"v":"m","g":"MTR","t":"paiements","x":"pa863"} None | Voir le paiement du 03/12/2027
+   main button go {"v":"m","g":"MTR","t":"paiements","x":"pa862"} None | Voir le paiement du 03/12/2027
+   main button go {"v":"m","g":"MTR","t":"paiements","x":"pa861"} None | Voir le paiement du 02/12/2027
+   main button go {"v":"m","g":"MTR","t":"paiements","x":"pa860"} None | Voir le paiement du 02/12/2027
+   main button go {"v":"m","g":"MTR","t":"paiements","x":"pa859"} None | Voir le paiement du 02/12/2027
+   main button go {"v":"m","g":"MTR","t":"paiements","x":"pa858"} None | Voir le paiement du 02/12/2027
+   main button lxpage None None | 1
+   main button lxpage None None | Suivant
+===== R23.1-ventes-et-achats-clotures-paiement-en-ligne orig Ventes et achats : clôtures avec paiement en ligne
+   main a None None # | Dossiers
+   main button None None None | Synthèse
+   main button None None None | Fiche
+   main button None None None | Pièces
+   main button None None None | Ventes et achats
+   main button None None None | Charges
+   main button None None None | Banque
+   main button None None None | Écritures
+   main button None None None | Comptes
+   main button None None None | TVA
+   main button None None None | Contrôles
+   main button None None None | Paie et DSN
+   main button None None None | Conseil et IS
+   main button None None None | Mission
+   main button None None None | Échanges
+   main a None None # | Exporter
+   main a None None # | Préparer le ZIP du mois
+===== R23.1-ventes-et-achats-encaissements-paiement-en-ligne orig Ventes et achats : encaissements en ligne
+   main a None None # | Dossiers
+   main button None None None | Synthèse
+   main button None None None | Fiche
+   main button None None None | Pièces
+   main button None None None | Ventes et achats
+   main button None None None | Charges
+   main button None None None | Banque
+   main button None None None | Écritures
+   main button None None None | Comptes
+   main button None None None | TVA
+   main button None None None | Contrôles
+   main button None None None | Conseil et IS
+   main button None None None | Mission
+   main button None None None | Échanges
+   main a None None # | Exporter
+   main a None None # | Préparer le ZIP du mois
+   main a None None # | Afficher les 42 lignes suivantes de la page
+===== R23.2-banque-versement-du-prestataire-a-affecter orig Banque du dossier : versement de Stripe à affecter
+   main a None None # | Dossiers
+   main button None None None | Synthèse
+   main button None None None | Fiche
+   main button None None None | Pièces
+   main button None None None | Ventes et achats
+   main button None None None | Charges
+   main button None None None | Banque
+   main button None None None | Écritures
+   main button None None None | Comptes
+   main button None None None | TVA
+   main button None None None | Contrôles
+   main button None None None | Conseil et IS
+   main button None None None | Mission
+   main button None None None | Échanges
+   main button None None None | À traiter 11
+   main button None None None | Affectées 24
+   main button None None None | Toutes 35
+   main a None None # | Valider les 5 propositions prêtes
+   main a None None # | Valider
+   main a None None # | Affecter
+   main a None None # | Valider
+   main a None None # | Affecter
+   main a None None # | Valider
+   main a None None # | Affecter
+   main a None None # | Voir la pièce
+   main a None None # | Demander au client
+   main a None None # | Affecter
+   main a None None # | Voir la pièce
+   main a None None # | Valider
+   main a None None # | Affecter
+   main a None None # | Valider
+   main a None None # | Affecter
+   main a None None # | Voir la pièce
+   main a None None # | Voir la pièce
+   main a None None # | Voir la pièce
+   main a None None # | Arrêter l’état au 30/11
+   main a None None # | Classer
+   main a None None # | Classer
+   main a None None # | Ouvrir
+   main a None None # | Ouvrir
+===== R23.2-banque-versement-du-prestataire-affecte orig Banque du dossier : versement de Stripe affecté
+   main a None None # | Dossiers
+   main button None None None | Synthèse
+   main button None None None | Fiche
+   main button None None None | Pièces
+   main button None None None | Ventes et achats
+   main button None None None | Charges
+   main button None None None | Banque
+   main button None None None | Écritures
+   main button None None None | Comptes
+   main button None None None | TVA
+   main button None None None | Contrôles
+   main button None None None | Conseil et IS
+   main button None None None | Mission
+   main button None None None | Échanges
+   main button None None None | À traiter 10
+   main button None None None | Affectées 24
+   main button None None None | Toutes 34
+   main a None None # | Valider les 4 propositions prêtes
+   main a None None # | Contre-passer l’affectation
+   main a None None # | Arrêter l’état au 30/11
+   main a None None # | Classer
+   main a None None # | Classer
+   main a None None # | Ouvrir
+   main a None None # | Ouvrir
+===== N23.1-compte-a-reconnecter part Paiement en ligne : compte à reconnecter
+   main div navclose None None | 
+   main a None None N23.5-integrations-proprietaire.html | Ouvrir Intégrations
+===== N23.1-compte-branche part Paiement en ligne : compte connecté
+   main div navclose None None | 
+   main a None None N23.5-integrations-proprietaire.html | Ouvrir Intégrations
+===== N23.1-compte-coupe part Paiement en ligne : compte coupé
+   main div navclose None None | 
+   main a None None N23.5-integrations-proprietaire.html | Ouvrir Intégrations
+===== N23.1-compte-coupe-d-office part Paiement en ligne : compte coupé à la fermeture
+   main div navclose None None | 
+===== N23.1-compte-en-attente-de-verification part Paiement en ligne : à compléter chez Stripe
+   main div navclose None None | 
+   main a None None N23.5-integrations-proprietaire.html | Ouvrir Intégrations
+===== N23.1-compte-en-erreur part Paiement en ligne : compte en erreur
+   main div navclose None None | 
+   main a None None N23.5-integrations-proprietaire.html | Ouvrir Intégrations
+===== N23.1-compte-non-branche part Paiement en ligne : compte non connecté
+   main div navclose None None | 
+   main a None None N23.5-integrations-proprietaire.html | Ouvrir Intégrations
+===== N23.1-compte-vue-du-responsable orig Paiement en ligne : vue du responsable
+   main div navclose None None | 
+===== N23.7-page-introuvable part Page introuvable
+   main div navclose None None | 
+===== N23.7-page-non-ouverte-a-votre-compte part Paiement en ligne : page non ouverte
+   main div navclose None None | 
+===== N23.1-compte-debranche orig Paiement en ligne : compte débranché
+   main div navclose None None | 
+   main a None None N23.5-integrations-proprietaire.html | Ouvrir Intégrations
+===== N23.8-compte-de-la-societe-non-branche orig Compte Stripe de la société : non connecté
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+   main a None None # | Connecter votre compte Stripe
+===== N23.8-fenetre-brancher-le-compte-de-la-societe orig Connecter votre compte Stripe : fenêtre
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+   main a None None # | Connecter votre compte Stripe
+   main button None None None | Fermer
+   main a None None # | Annuler
+   main a None None # | Continuer vers Stripe
+===== N23.8-compte-de-la-societe-branche orig Compte Stripe de la société : connecté
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+   main a None None # | Couper le compte
+   main a None None # | Connecter un autre compte
+   main a None None # | Connecter un autre compte
+   main a None None N23.12-compte-d-un-etablissement.html | Ouvrir
+   main a None None # | Ouvrir
+   main a None None # | Ouvrir
+===== N23.8-fenetre-couper-le-compte-de-la-societe orig Couper le compte : fenêtre
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+   main a None None # | Couper le compte
+   main a None None # | Connecter un autre compte
+   main a None None # | Connecter un autre compte
+   main a None None N23.12-compte-d-un-etablissement.html | Ouvrir
+   main a None None # | Ouvrir
+   main a None None # | Ouvrir
+   main button None None None | Fermer
+   main a None None # | Annuler
+   main a None None # | Couper
+===== N23.8-fenetre-double-authentification orig Compte Stripe de la société : double authentification
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+   main a None None # | Connecter votre compte Stripe
+   main button None None None | Fermer
+   main a None None # | Annuler
+   main a None None # | Confirmer
+===== N23.8-compte-de-la-societe-poste-reconnu orig Compte Stripe de la société : poste reconnu
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+===== N23.9-paiement-en-ligne-compte-de-la-societe orig Paiement en ligne : compte de la société
+   main div navclose None None | 
+   main a None None N23.5-integrations-proprietaire.html | Ouvrir Intégrations
+===== N23.10-banque-versement-du-compte-de-la-societe orig Banque : versement du compte Stripe de la société
+   main a None None # | Importer un relevé
+   main a None None # | Télécharger
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | ACH-PAR-2027-000098
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | ACH-MTR-2027-000097
+   main button None None None | Contre-passer l’affectation
+   main a None None # | Affecter
+   main a None None # | Affecter
+   main a None None # | AV-MTR-2027-000014
+   main a None None # | Affecter
+   main a None None # | AV-VIN-2027-000007
+   main a None None # | Affecter
+   main a None None # | AV-PAR-2027-000021
+   main a None None # | Affecter
+===== N23.11-confirmer-le-compte-stripe orig Retour de Stripe : confirmer le compte
+   main div navclose None None | 
+   main button None None None | Confirmer
+   main a None None # | Ce n’est pas le bon compte
+===== N23.11-confirmer-le-compte-stripe-nom-different orig Retour de Stripe : nom lu différent
+   main div navclose None None | 
+   main button None None None | Confirmer
+   main a None None # | Ce n’est pas le bon compte
+===== N23.11-compte-stripe-refuse orig Retour de Stripe : compte refusé
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+   main a None None # | Connecter votre compte Stripe
+===== N23.11-connexion-n-a-pas-abouti orig Retour de Stripe : connexion qui n’a pas abouti
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+   main a None None # | Connecter votre compte Stripe
+===== N23.12-compte-d-un-etablissement orig Compte Stripe d’un établissement : connecté
+   main div navclose None None | 
+   main button None None None | Compte
+   main button None None None | Notifications
+   main button None None None | Versements
+   main a None None # | Couper le compte
+===== N23.13-contre-passer-un-paiement-en-ligne orig Contre-passer un paiement en ligne : la fiche
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main button pacp None None | Contre-passer
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+===== N23.13-contre-passer-un-paiement-en-ligne-fenetre orig Contre-passer un paiement en ligne : la fenêtre
+   main div navclose None None | 
+   main button go {"v":"m","g":"MTR","t":"factures"} None | Factures
+   main button pdf None None | Télécharger le PDF
+   main button fenv None None | Envoyer par e-mail
+   main button go {"v":"m","g":"MTR","t":"avoirs","x":"new","doc":"f669"} None | Avoir
+   main button pacp None None | Contre-passer
+   main button pacp None None | Contre-passer
+   main a None None # | Voir le message envoyé
+   main a None None # | Voir le message envoyé
+   main button None None None | Fermer
+   main a None None # | Annuler
+   main a None None # | Contre-passer
+===== N23.3-page-du-prestataire orig Page de Stripe
+   main a None None # | Payer 177,06 €
+===== N23.3-page-publique-a-payer orig Lien de paiement : à payer
+   main button None None None | Accepter
+   main button None None None | Refuser
+   main a None None # | En savoir plus sur ces traceurs
+   main a None None # | Payer 177,06 € sur la page de Stripe
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-traceurs-refuses orig Lien de paiement : traceurs refusés
+   main a None None # | Payer 177,06 € sur la page de Stripe
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-traceurs-acceptes orig Lien de paiement : traceurs acceptés
+   main a None None # | Payer 177,06 € sur la page de Stripe
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-en-attente orig Lien de paiement : paiement en attente
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-expiree orig Lien de paiement : lien expiré
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-indisponible orig Lien de paiement : paiement indisponible
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-introuvable orig Lien de paiement : lien introuvable
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-payee orig Lien de paiement : facture payée
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-reglee-autrement orig Lien de paiement : facture réglée autrement
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.3-page-publique-sept-jours orig Lien de paiement : devis signé hors de l’établissement
+   main a None None # | Mentions légales
+   main a None None # | Politique de confidentialité
+   main a None None # | Conditions générales d’utilisation
+   main a None None # | Aide
+===== N23.4-retour-en-attente orig Retour de Stripe : paiement en attente
+===== N23.4-retour-refuse orig Retour de Stripe : paiement non fait
+===== N23.4-retour-reussi orig Retour de Stripe : paiement réussi
+===== N23.5-integrations-administrateur orig Intégrations : vue d’un administrateur
+   main a None None # | Ouvrir
+   main a None None # | Ouvrir
+===== N23.5-integrations-proprietaire orig Intégrations : vue du propriétaire
+   main a None None N23.8-compte-de-la-societe-branche.html | Ouvrir
+   main a None None N23.12-compte-d-un-etablissement.html | Ouvrir
+   main a None None # | Ouvrir
+   main a None None # | Ouvrir
+   main a None None # | Ouvrir
+   main a None None # | Ouvrir
+===== EM23.1-email-paiement-en-ligne-conteste orig E-mail : paiement en ligne contesté
+   main a None None # | Ouvrir la facture
+===== EM23.2-email-compte-a-reconnecter orig E-mail : compte à reconnecter
+   main a None None # | Reconnecter
+===== EM23.3-email-alerte-de-securite-branche orig E-mail : alerte de sécurité, compte connecté
+   main a None None # | Ouvrir « Intégrations »
+===== EM23.3-email-alerte-de-securite-coupe orig E-mail : alerte de sécurité, compte coupé
+   main a None None # | Ouvrir « Intégrations »
+===== EM23.3-email-alerte-de-securite-debranche orig E-mail : alerte de sécurité, compte débranché
+   main a None None # | Ouvrir « Intégrations »

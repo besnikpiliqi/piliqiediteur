@@ -1,0 +1,6 @@
+avant 1871 jetons, après 1974 ; disparus 5 ; nouveaux 108
+DISPARU code $fillable = ['etablissement_id', 'type', 'type_de_la_societe_id', 'fournisseur', 'fournisseur_id', 'numero_piece', 'date_piece', 'date_paiement', 'date_livraison', 'mois_tva', 'autoliquidation', 'fournisseur_opte_debits', 'note', 'ttc_annonce', 'motif_correction', 'motif_renvoi']
+DISPARU code $fillable = ['nature', 'affectation', 'taux', 'sans_tva', 'ht', 'taxe_de_la_piece', 'tva', 'tva_deductible', 'immobilisation', 'immeuble', 'beneficiaire', 'nature_article']
+DISPARU code EcrireAuJournalAudit
+DISPARU code FonctionPrise
+DISPARU code JetonDeDemande

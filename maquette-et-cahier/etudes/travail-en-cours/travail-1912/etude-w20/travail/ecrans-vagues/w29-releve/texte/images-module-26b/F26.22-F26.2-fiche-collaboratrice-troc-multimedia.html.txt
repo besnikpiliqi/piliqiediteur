@@ -1,0 +1,145 @@
+Fiche d'une collaboratrice : code d'activité de Troc Multimédia
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · ajoutés depuis l'écran d'origine : « DSN de décembre » et « TVA de décembre (CA3) » planifiées dans « Prochaines obligations », et la phrase sur l'équipe du dossier (equipe-du-cabinet.md l. 61).
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Correction proposée · Fiche d'une collaboratrice du cabinet, page F18.2 (R16.2) : le libellé ou le code d'activité faussé (un mot du vocabulaire avait pu réécrire le libellé officiel, par exemple « … en établissement ») est remplacé par un code de la NAF 2025 et son libellé officiel exact. Écran dessiné par Claude en partie 18.
+Données fixes · « 47.79Z · Commerce de détail de biens d'occasion en établissement » devient « 47.79H · Commerce de détail d'autres biens d'occasion » : le remplacement d'un mot du vocabulaire avait réécrit un libellé officiel de la NAF rév. 2 ; la démonstration prend un code de la NAF 2025 avec son libellé exact, lu dans le fichier de l'INSEE (demonstration.md l. 37).
+Écran touché · le reste de l'écran est gardé : même contenu, à la disposition de l'écran du modèle.
+Changé · chef de mission du dossier 0655 : Paul R. ; une personne n'a qu'un rôle par dossier (equipe-du-cabinet.md l. 25) (F26.22).
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+F26.2 · libellé faussé de la page images-module-18/F18.2-R16.2-fiche-collaboratrice ; l'image la plus récente de cet écran est prise.
+Q26.9, question ouverte · le cas réel d'un code de la NAF rév. 2 n'est pas tranché (question ouverte).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Journaux de la fiche : « VT Ventes · AC Achats · CH Charges · BQ Banque · OD Opérations diverses · IN Inventaire » devient « VT-NTE Ventes · AC-NTE Achats · CA-ESP-NTE, CA-CB-NTE… Caisse par mode · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux » : ce sont les journaux de la comptabilité de la société, tenue dans PILIQI (comptabilite.md l. 50 ; maquette/demo/fictif/m01.js l. 100 ; donnees-fixes-des-images.md l. 90).
+Retiré · le montant « 1 846 € » de l'échéance « CFE 2027 (solde) » (« Avis dans l'espace professionnel · prélèvement à l'échéance ») : une échéance ne porte un montant que d'une déclaration préparée, copiée ou notée, ou d'un calcul d'acompte d'impôt sur les sociétés que le cabinet a remis ; PILIQI n'estime pas la CFE ; la ligne garde son intitulé, sa date, son texte et son état, sans montant (production-comptable-du-cabinet.md l. 31 ; comptabilite.md l. 104).
+Changé · Lien avec le client : « Invitation du cabinet acceptée · demandé par Claire D. · accepté par le propriétaire de la société » → « Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la société » : la société était déjà inscrite (0427 validée le 02/01/2027, liée le 11/01 ; Troc inscrite le 01/02, validée le 03/02) ; l'invitation d'un SIREN déjà pris devient une demande de rattachement, et seule l'invitation d'un SIREN libre vaut validation (cabinets.md l. 76, l. 78 et l. 80 ; m01.js l. 50, l. 54 et l. 74).
+Changé · Barre des onglets du dossier 0655, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Comptabilité · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · Fiche du dossier 0655 : « Comptes annuels et liasse CD Claire D. Signataire » → « Comptes annuels et liasse Paie et DSN (2 salariés) CD Claire D. Signataire » ; « IB Inès B. Collaboratrice comptable Social » → « IB Inès B. Collaboratrice comptable SV Sarah V. Gestionnaire de paie Social » ; « Paie Prestataire de paie : le cabinet comptabilise » → « Paie Tenue par le cabinet · Sarah V., gestionnaire de paie » (donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 137 (QM84, option a)).
+Données fixes · En-tête du dossier 0655 : « 2 salariés CD PR IB Lié depuis le 01/02/2027 » → « 2 salariés CD PR IB SV Lié depuis le 01/02/2027 » (même pile que N18.1-cabinet-deposer-les-pieces-de-paie) (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · Écran du cabinet, où « votre » désigne le membre et non le client : « télétransmise après votre accord » → « télétransmise après l'accord du client », à chaque ligne de CA3 (equipe-du-cabinet.md l. 30).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Lié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Fiche du dossier
+Identité, régimes, mission et dossier permanent, tenus à jour par l'annuaire des entreprises, la liaison Piliqi et les règles 2027.4.
+Identité
+i
+Identité légale et réglages fiscaux communs d'un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ; ceux d'un dossier non lié se saisissent.
+Dénomination SARL Troc Multimédia
+Forme SARL au capital de 8 000 €
+SIREN 006 679 310
+Activité 47.79H · Commerce de détail d'autres biens d'occasion
+Siège 7 rue Talensac, Nantes
+Dirigeant J. Masson, gérant
+Associés J. Masson (100 %)
+Établissements Nantes · Talensac
+Fiscalité
+Régime Impôt sur les sociétés · BIC
+TVA CA3 trimestrielle · échéance le 19 du mois
+Exercice 01/01/2027 – 31/12/2027
+Déclaration annuelle Liasse 2065 et annexes
+Crédit de TVA de départ 600,00 € · à vérifier
+Régime de la marge Dépôt-vente
+Mission et équipe
+Tenue de la comptabilité et TVA
+Livre de police et registre des dépôts contrôlés chaque mois
+Comptes annuels et liasse
+Paie et DSN (2 salariés)
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Gestionnaire de paie
+L'équipe donne l'accès à ce client : le propriétaire du cabinet la compose.
+Social
+Effectif 2 salariés
+Paie Tenue par le cabinet · Sarah V., gestionnaire de paie
+DSN Mensuelle, le 15
+Lien avec le client
+Relié depuis le 01/02/2027
+Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la société · lu le 03/12/2027
+Les huit cases que la société a cochées
+[CASE cochee grisee] Factures : voir toutes celles de l'établissement
+[CASE cochee grisee] Paiements : voir
+[CASE cochee grisee] Avoirs : voir
+[CASE cochee grisee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee grisee] Factures d'achat : voir
+[CASE cochee grisee] Avoirs fournisseur : voir
+[CASE cochee grisee] Charges : voir, ajouter, saisir et valider
+[CASE cochee grisee] Documents : télécharger les documents par période (ZIP ou CSV)
+Établissements ouverts : 1
+Les cinq partages
+Banque en lecture seule Justificatifs déposés Factures électroniques reçues Paie Juridique : non partagé
+Mettre fin au lien
+Dossier permanent
+6/6
+Statuts à jour
+Extrait Kbis de moins de trois mois
+Lettre de mission signée
+Mandat de télétransmission (EDI)
+Mandat SEPA et relevé d'identité bancaire
+Registre des dépôts à jour
+Prochaines obligations
+15 déc. 0427 DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien 13 463 € Dans 12 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+21 déc. 0427 TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après l'accord du client 6 464 € Dans 18 jours
+17 janv. 2028 0427 DSN de décembre Déposée par le cabinet (le 15 tombe un samedi) Planifié
+21 janv. 2028 0427 TVA de décembre (CA3) Préparée par le cabinet Planifié
+Comptabilité
+Exercice 2027 · du 01/01/2027 au 31/12/2027 Ouvert · dernier mois figé : octobre
+Exercice 2026 Clos le 20/02/2027
+Tenue Tenue dans PILIQI
+Plan de comptes Plan de la société, tenu par PILIQI
+Journaux VT-NTE Ventes · AC-NTE Achats · CA-ESP-NTE, CA-CB-NTE… Caisse par mode · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux
+Banques
+Compte principal Banque Exemple · IBAN FR76 •••• •••• •••• 4471 8
+Entrée des relevés Partagés par la société (banque en lecture seule)
+Dernier relevé 30/11/2027
+Relevé manquant aucun

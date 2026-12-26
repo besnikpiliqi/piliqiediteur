@@ -1,0 +1,97 @@
+Banque · tenue par mon cabinet
+Annotation de maquette · ne se code pas
+Modernisé · Banque du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vue par Inès B., collaboratrice comptable (115).
+Changé · « Rapprochées » devient « Affectées » ; « Affecter » propose « Mettre en attente » avec un motif écrit et jamais le compte 471000 par défaut (F16.12 ; D2).
+Changé · l'état de rapprochement devient daté et rattaché au relevé du 30/11/2027 (écart 0,00 € : 93 488,17 − 19 302,51 − 1 260,00 = 72 925,66 €, solde du 512) ; l'encadré « En clair » devient une bulle « i » et reste en phrase sous les chiffres (F16.17).
+Ajout · le choix du compte bancaire avec « Dernier relevé : 30/11/2027 » et le message « Aucun relevé ne couvre le 03/12/2027 pour le compte … » ; « Arrêter l'état au 30/11 » et la liste des états arrêtés (comptabilite.md l. 90 ; M16.15, M16.21, M16.22).
+Ajout · le compte d'attente 4711 et ses opérations, avec l'entrée « 2 opérations bancaires d'octobre ou d'avant attendent encore leur compte » (D2, F16.12) ; les gestes selon le rôle (equipe-du-cabinet.md l. 41).
+Ajout · pour un dossier non lié ou une banque non partagée, « Importer un relevé » (N16.4) : page « banque non partagée ».
+Retiré · le bandeau « Écran proposé par le cahier des charges » (F16.1) ; rien d'autre : « Valider les 4 propositions prêtes », « Valider », « Affecter », « Voir la pièce », « Demander au client » et les propositions de compte, de règle et de lettrage se gardent.
+D2 · le compte d'attente 4711 se solde avant la clôture ; l'état de rapprochement et le compte d'attente sont dessinés ensemble sur cette page.
+D3 · rapprochement et lettrage sont des pratiques, non des obligations : l'état est arrêté et expliqué, pas imposé.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Banque Exemple · compte courant · 512 Dernier relevé : 30/11/2027
+Aucun relevé ne couvre le 03/12/2027 pour le compte Banque Exemple · compte courant. L'état de rapprochement se fait au 30/11/2027, date du dernier relevé.
+Opérations bancaires
+À traiter 10
+Affectées 24
+Toutes 34
+Valider les 4 propositions prêtes
+01/12 · PRLV SEPA SCI LES CHARPENTIERS LOYER DEC · −3 120,00 € Loyer mensuel (bail, quittance de décembre) → 613200 Loyers immobiliers Valider Affecter
+30/11 · FRAIS TENUE DE COMPTE NOVEMBRE · −18,00 € Frais bancaires (règle habituelle) → 627000 Services bancaires Valider Affecter
+29/11 · PRLV SEPA TELECOM PRO TP-11-2027 · −95,99 € Pièce reçue, à comptabiliser d'abord : Télécom Pro TP-11-2027 Voir la pièce
+26/11 · CB MARKETPLACE PRO 25/11 · −642,50 € Aucune facture ni pièce correspondante Demander au client Affecter
+26/11 · CB OUTILLAGE PRO LYON 24/11 · −7 776,00 € Pièce reçue, à comptabiliser d'abord : Outillage Pro Lyon OPL-77812 Voir la pièce
+26/11 · VIR SEPA AGENCE LUMEN F2027-0201 · +14 880,00 € Facture F2027-0201 · Agence Lumen : lettrage automatique Valider Affecter
+26/11 · VIR SEPA PHARMACIE DES HALLES F2027-0206 · +13 560,00 € Facture F2027-0206 · Pharmacie des Halles : lettrage automatique Valider Affecter
+24/11 · CB RESTAURANT L'ETABLI 23/11 · −104,00 € Pièce reçue, à comptabiliser d'abord : Restaurant L'Établi NE-2311-118 Voir la pièce
+22/11 · CB STATION DU PONT 21/11 · −126,00 € Pièce reçue, à comptabiliser d'abord : Station du Pont T-221127-0457 Voir la pièce
+18/11 · PRLV SEPA ENERGIE LOCALE EL-2027-118843 · −375,00 € Pièce reçue, à comptabiliser d'abord : Énergie Locale EL-2027-118843 Voir la pièce
+Affichage de 1 à 10 sur 10 opérations à traiter · 50 par page
+État de rapprochement
+i
+L'état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n'est pas encore comptabilisé, moins les chèques émis non débités, est le solde du compte 512. L'écart d'un état correct est nul ; sinon il s'explique par écrit.
+Solde du relevé bancaire au 30/11/2027 93 488,17 €
+Opérations du relevé pas encore comptabilisées (9) −19 302,51 €
+Chèques émis, pas encore débités (1) −1 260,00 €
+Solde du compte 512 « Banque » en comptabilité 72 925,66 €
+Écart inexpliqué 0,00 €
+En clair : le relevé et la comptabilité concordent ; la différence vient seulement des opérations encore à affecter et des chèques émis, pas encore encaissés.
+Arrêter l'état au 30/11
+Compte d'attente 4711
+i
+« Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d'attente par défaut. Le compte 4711 se solde avant la clôture : « Le compte 4711 n'est pas soldé : [n] opérations à classer avant la clôture. »
+26/11 · CB MARKETPLACE PRO 25/11 · −642,50 € Motif : en attente de la facture du fournisseur Classer
+14/10 · VIR SEPA M. DURAND · +480,00 € Motif : en attente de l'avis de virement du client Classer
+2 opérations bancaires d'octobre ou d'avant attendent encore leur compte : elles se soldent avant la clôture.
+États arrêtés
+État au 31/10/2027 · écart 0,00 € Arrêté par Inès B. le 02/11/2027 · relevé d'octobre Ouvrir
+État au 30/09/2027 · écart 0,00 € Arrêté par Inès B. le 04/10/2027 · relevé de septembre Ouvrir

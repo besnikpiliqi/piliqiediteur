@@ -1,0 +1,11 @@
+serveur 200
+tout code 0 ; erreurs aucune
+1054 pages à fenêtre
+fenetres code 0 : erreurs aucune
+menu code 0 : erreurs JS 0 []
+gestes code 0 : TOTAL {"réagit":181,"rien":118,"introuvable":81,"erreur":0} erreurs JS 0 []
+entete code 0 : erreurs JS 0 []
+liste voile 1 : FileNotFoundError: [Errno 2] No such file or directory: '/tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/essai-v23/liens-voile-liste.json/manifeste.json'
+liens dans le voile (essai.html) code 1 : Node.js v22.23.5
+liens dans le voile (page.html) code 1 : Node.js v22.23.5
+fin des essais

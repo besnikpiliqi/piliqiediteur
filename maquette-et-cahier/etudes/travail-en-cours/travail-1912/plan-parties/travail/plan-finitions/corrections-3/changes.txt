@@ -1,0 +1,14 @@
+1c1
+< 1d5b74d8788a9b180ead2a9e6279367c  ./CONSIGNES.md
+---
+> 5c436a2d91e0f0886c89a21567ca5add  ./CONSIGNES.md
+328c328
+< e235654c410b4fc7f599c7c3cd458309  ./outils/assembler.py
+---
+> 5bf32725d932aa4dd94a70ae886d1393  ./outils/assembler.py
+7268a7269
+> c238afb0335ae4eeb3a7b7a70f7d3dce  ./travail/plan-finitions/corrections-3.md
+9661c9662
+< 773fc0a9baa1f40f4d0913b02cff1e09  ./travail/plan-socle/a-realigner.md
+---
+> 39ea82387ed20f21ec30b61def53087b  ./travail/plan-socle/a-realigner.md

@@ -1,0 +1,335 @@
+{
+ "id": "cloturer-l-exercice",
+ "titre": "Clôturer l’exercice",
+ "page": "Clôture de l’exercice",
+ "partie": "societe/cloture-de-l-exercice",
+ "moment": "an",
+ "fonction": "Comptabilité",
+ "seul": "Vous suivez les six étapes, puis vous clôturez.",
+ "avec": "En « Tenue par mon expert-comptable », lui seul clôture. Sinon, vous ou lui. S’il présente vos comptes, la clôture attend qu’il ait terminé.",
+ "but": "Quand l’exercice (votre année comptable) est terminé et vérifié. La clôture fige l’année pour toujours et ouvre la suivante.",
+ "avant": [
+  "Vos relevés de banque jusqu’au dernier jour de l’exercice",
+  "Le comptage de votre stock",
+  "Société à l’impôt sur les sociétés : l’impôt de l’année",
+  "Votre nombre moyen de salariés",
+  "Votre application d’authentification, sur votre téléphone"
+ ],
+ "etapes": [
+  "Ouvrez « Clôture de l’exercice » : la page montre six étapes et leur état. « Étape suivante », en haut, sert à avancer.",
+  "Étape 1 : tous les mois figés (fermés), aucun brouillard (écriture pas encore validée). « Voir les écritures ».",
+  "Étape 2 : toutes les opérations de banque classées. Le compte 4711 (compte d’attente) doit être à zéro. « Voir la banque ».",
+  "Étape 3 : validez les travaux d’inventaire (stock, usure du matériel, factures à cheval). Validez en dernier la ligne « Impôt sur les sociétés ».",
+  "Étape 4 : la balance (la liste des comptes et de leurs soldes) doit avoir des totaux égaux.",
+  "Étape 5 : sur « Comptes annuels et liasse », vérifiez les chiffres, puis « Arrêter les comptes ». En profession libérale, c’est « Préparer la 2035 ».",
+  "Toujours sur cette page, « Préparer la liasse », puis téléchargez-la.",
+  "Étape 6 : « Clôturer l’exercice », et tapez le code à 6 chiffres.",
+  "Déposez la liasse hors de PILIQI, puis notez-la dans « Impôts et taxes », « Noter un dépôt »."
+ ],
+ "groupes": [
+  {
+   "t": "Avant de clôturer",
+   "champs": [
+    {
+     "c": "Je clôture sans état de rapprochement justifié pour",
+     "q": "Une case par compte dont la banque n’est pas prouvée : relevé manquant, ou écart sans explication. Cochez-la seulement si vous l’acceptez.",
+     "o": "La carte « États de rapprochement », au dernier jour de l’exercice.",
+     "e": "Cochée pour Banque 2, sans relevé au 31/12/2027",
+     "a": "Importez d’abord le relevé manquant. Votre confirmation est gardée dans le journal d’audit."
+    }
+   ]
+  },
+  {
+   "t": "Les comptes annuels (bilan, résultat, annexe)",
+   "champs": [
+    {
+     "c": "Nombre moyen de salariés",
+     "libre": true,
+     "q": "PILIQI ne le connaît pas. Il sert à classer votre société : micro, petite, moyenne ou grande entreprise.",
+     "o": "Votre paie.",
+     "e": "12",
+     "a": ""
+    },
+    {
+     "c": "Les cases « à saisir »",
+     "libre": true,
+     "q": "Ce que PILIQI ne connaît pas, par exemple les chiffres de l’année d’avant. Complétez aussi l’annexe (texte qui explique).",
+     "o": "Vos comptes de l’année précédente.",
+     "e": "Effectif moyen",
+     "a": "Vérifiez tout avant d’arrêter les comptes."
+    },
+    {
+     "c": "Montant de 2026",
+     "q": "Le chiffre de l’année d’avant, ligne par ligne : la loi demande les deux années côte à côte. Puis « Enregistrer les cases ».",
+     "o": "Le bilan et le compte de résultat de l’année précédente.",
+     "e": "Capital et réserves : 76 431,21 €",
+     "a": "Pour une première année d’activité, laissez vide."
+    },
+    {
+     "c": "Arrêter les comptes",
+     "libre": true,
+     "q": "Fige le bilan (ce que la société possède et doit), le compte de résultat (gains et pertes) et l’annexe.",
+     "o": "Le bouton en haut de « Comptes annuels et liasse ».",
+     "e": "",
+     "a": "Vérifiez d’abord que l’impôt sur les sociétés y figure (compte 695). Ensuite, rien ne change : une erreur se corrige l’année suivante."
+    },
+    {
+     "c": "Préparer la liasse",
+     "libre": true,
+     "q": "Prépare la liasse fiscale (les formulaires de votre résultat pour les impôts), après l’arrêté des comptes. Complétez les cases « à saisir ».",
+     "o": "Le bouton en haut de « Comptes annuels et liasse ».",
+     "e": "Liasse fiscale de 2027",
+     "a": "PILIQI ne l’envoie jamais aux impôts. Faites relire votre première liasse par un expert-comptable."
+    }
+   ]
+  },
+  {
+   "t": "La clôture définitive",
+   "champs": [
+    {
+     "c": "Code de votre application d’authentification",
+     "q": "Le code à 6 chiffres affiché sur votre téléphone. Il est exigé pour clôturer.",
+     "o": "Votre application d’authentification.",
+     "e": "6 chiffres",
+     "a": "Après « Clôturer l’exercice », les écritures, le FEC et les comptes de l’année ne changent plus."
+    }
+   ]
+  },
+  {
+   "t": "Noter le dépôt de la liasse, après l’avoir envoyée",
+   "champs": [
+    {
+     "c": "Nature",
+     "libre": true,
+     "q": "Ce que vous avez déposé.",
+     "o": "La liste de la fenêtre « Noter un dépôt ».",
+     "e": "Liasse fiscale 2027 (2065 et annexes)",
+     "a": ""
+    },
+    {
+     "c": "Date du dépôt",
+     "q": "Le jour où le fichier est parti aux impôts.",
+     "o": "L’accusé de réception.",
+     "e": "02/05/2028",
+     "a": "Notez-le seulement après l’envoi réel."
+    },
+    {
+     "c": "Accusé ou récépissé",
+     "libre": true,
+     "q": "Joignez la preuve du dépôt, en pièce jointe.",
+     "o": "L’espace des impôts, ou votre intermédiaire.",
+     "e": "accuse-liasse-2027.pdf",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Pourquoi la clôture est bloquée ?",
+   "tete": [
+    "Ce que vous voyez",
+    "Que faire"
+   ],
+   "lignes": [
+    [
+     "« Décembre n’est pas figé. » ou un brouillard reste",
+     "Dans « Écritures », validez les brouillards, puis figez le mois."
+    ],
+    [
+     "« Le compte 4711 n’est pas soldé : … opérations à classer avant la clôture. »",
+     "Dans « Banque », classez chaque opération en attente."
+    ],
+    [
+     "Un travail d’inventaire reste « À faire »",
+     "Validez-le, ou marquez-le « Sans objet » quand PILIQI le permet."
+    ],
+    [
+     "La balance n’est pas contrôlée",
+     "Ouvrez « Balance » et vérifiez les totaux."
+    ],
+    [
+     "Les comptes annuels ne sont pas arrêtés",
+     "Arrêtez-les avant de clôturer."
+    ],
+    [
+     "« La clôture attend que votre comptable ait terminé. »",
+     "Votre cabinet prépare vos comptes. Écrivez-lui dans « Échanges » : la clôture se débloque quand il a fini."
+    ],
+    [
+     "Exercice « Tenue hors de PILIQI »",
+     "PILIQI ne clôture rien. La clôture se fait chez votre comptable."
+    ],
+    [
+     "Aucun bouton « Clôturer »",
+     "Vous lisez seulement. Le propriétaire ou l’expert-comptable clôture."
+    ]
+   ]
+  },
+  {
+   "t": "Ce qui ne bloque pas",
+   "tete": [
+    "Situation",
+    "Effet"
+   ],
+   "lignes": [
+    [
+     "Un relevé de banque manque, ou un écart reste",
+     "La case de confirmation à cocher"
+    ],
+    [
+     "Une ligne lettrée en partie (paiement partiel relié)",
+     "Rien à faire"
+    ],
+    [
+     "Des lignes non lettrées (paiements pas encore reliés)",
+     "La page les montre : vérifiez-les"
+    ]
+   ]
+  },
+  {
+   "t": "Ce qui se passe après la clôture",
+   "tete": [
+    "Quoi",
+    "En clair"
+   ],
+   "lignes": [
+    [
+     "À-nouveaux",
+     "Les soldes sont reportés au premier jour de l’année suivante."
+    ],
+    [
+     "Résultat",
+     "Bénéfice au compte 120, perte au compte 129, jusqu’à la décision des associés."
+    ],
+    [
+     "Écritures à cheval (408, 418, 486, 487)",
+     "Extournez-les au premier jour de l’année suivante, dans « Écritures »."
+    ],
+    [
+     "Entreprise individuelle",
+     "Pas d’associés : le résultat (120 ou 129) passe au compte 101 « Capital », par une écriture que vous saisissez."
+    ],
+    [
+     "FEC",
+     "Le fichier des écritures de l’année est produit."
+    ],
+    [
+     "Erreur découverte",
+     "Elle se corrige dans l’exercice suivant."
+    ],
+    [
+     "Approbation des comptes",
+     "Voir « Approuver les comptes et verser un dividende »."
+    ]
+   ]
+  },
+  {
+   "t": "Déposer la liasse, hors de PILIQI",
+   "tete": [
+    "Votre cas",
+    "Où et quand"
+   ],
+   "lignes": [
+    [
+     "Régime réel simplifié",
+     "Votre espace professionnel des impôts, ou un partenaire EDI (intermédiaire qui transmet le fichier)"
+    ],
+    [
+     "Régime réel normal",
+     "Un partenaire EDI seulement, votre expert-comptable par exemple"
+    ],
+    [
+     "Exercice terminé le 31 décembre",
+     "Début mai : la date exacte est dans « Impôts et taxes »"
+    ],
+    [
+     "Autre date de fin, impôt sur les sociétés",
+     "Dans les trois mois qui suivent la fin de l’exercice"
+    ]
+   ]
+  },
+  {
+   "t": "Quand prendre un expert-comptable ?",
+   "tete": [
+    "Votre cas",
+    "Conseil"
+   ],
+   "lignes": [
+    [
+     "Première clôture ou première liasse",
+     "Faites tout relire avant « Arrêter les comptes »"
+    ],
+    [
+     "Régime réel normal",
+     "Il faut un partenaire EDI pour la liasse : souvent lui"
+    ],
+    [
+     "Salariés, emprunt, provision, bien vendu",
+     "Demandez un avis sur ces écritures"
+    ],
+    [
+     "Société qui en détient une autre, groupe",
+     "Confiez-lui la clôture"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "L’exercice 2027 de Mobile Express",
+   "champs": [
+    [
+     "Nombre moyen de salariés",
+     "12"
+    ],
+    [
+     "Nature",
+     "Liasse fiscale 2027 (2065 et annexes)"
+    ],
+    [
+     "Date du dépôt",
+     "02/05/2028"
+    ]
+   ],
+   "note": "Comptes arrêtés le 12/04/2028, exercice clos le 15/04/2028, puis liasse déposée le 02/05/2028, avant la date légale du 03/05/2028."
+  }
+ ],
+ "suite": [
+  "L’exercice affiche « Clos ». Téléchargez le FEC et gardez-le.",
+  "Déposez la liasse, puis notez le dépôt : l’échéance passe « faite ».",
+  "Pour une société avec des associés, approuvez ensuite les comptes."
+ ],
+ "regles": [
+  "CCB13",
+  "CCB14",
+  "CCB15",
+  "CCB21",
+  "CCB22",
+  "CCB23",
+  "CCB29",
+  "CCB40",
+  "CCB43",
+  "CCB46",
+  "CCB47",
+  "CPT17",
+  "CPT18",
+  "CPT19",
+  "CPT33",
+  "CNX33",
+  "PRO34",
+  "MET54",
+  "CCB62",
+  "CCB66"
+ ],
+ "ecrans": [
+  "842",
+  "843",
+  "845",
+  "847",
+  "849",
+  "852",
+  "857",
+  "670"
+ ]
+}

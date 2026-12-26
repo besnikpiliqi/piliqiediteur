@@ -1,0 +1,117 @@
+Fiche d'une facture d'achat : origine corrigée
+Annotation de maquette · ne se code pas
+Correction proposée · Maquette actuelle : la fiche de la facture d'achat ACH-MTR-2027-000087 ; la ligne « Source » se lit « Reçue par la plateforme agréée ».
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Changé · ligne « Source » : « Récupérée automatiquement (API) » (app-etab2.js, ligne 304, affichée à la ligne 346) devient « Reçue par la plateforme agréée » (api-et-webhooks.md l. 32).
+D3 · une facture ou un achat de l'API suit les règles de l'écran ; l'API ne remplace jamais la plateforme agréée (api-et-webhooks.md l. 32 ; api-et-webhooks.md l. 32).
+Données fixes · écran de la maquette actuelle ; « Saisie par l'API » est réservé à un achat saisi par l'API v1 (E22.7).
+Correction · Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · à la fin de la bande, une ligne dit que l'éditeur ne retient pas l'API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d'avant disent de l'API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l'écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d'avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000087
+Facture d'achat ACH-MTR-2027-000087
+Créer un avoir fournisseur
+Facture d'achat
+Numéro
+ACH-MTR-2027-000087
+Statut
+Validée
+Source
+Reçue par la plateforme agréée
+Fournisseur
+Accessoires Pro Distribution
+N° de facture du fournisseur
+EI-92276
+Date de la facture du fournisseur
+01/11/2027
+Validée le
+03/11/2027
+Pièce du fournisseur
+Reçue avec la facture électronique
+Saisie par
+H. Perrin
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Actions
+CHG-USBC20
+Chargeur USB-C 20 W
+14
+12,87 €
+20 %
+180,18 €
+Retourner ce produit
+CAB-USBC1
+Câble USB-C 1 m
+11
+5,48 €
+20 %
+60,28 €
+Retourner ce produit
+ECO-BT
+Écouteurs Bluetooth
+12
+20,62 €
+20 %
+247,44 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+487,90 €
+97,59 €
+Totaux
+Total HT
+487,90 €
+Total TVA
+97,59 €
+Total TTC
+585,49 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+585,49 €

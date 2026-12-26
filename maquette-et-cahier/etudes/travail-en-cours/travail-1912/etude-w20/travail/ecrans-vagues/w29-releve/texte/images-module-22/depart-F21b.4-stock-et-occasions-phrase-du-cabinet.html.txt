@@ -1,0 +1,111 @@
+Stock et occasions
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Stock et occasions
+Chaque objet d'occasion, du rachat à la vente : registre, livre de police et TVA sur marge. Le cabinet contrôle ces registres chaque mois.
+Registre des objets 18
+Livre de police 1
+TVA sur marge
+En stock
+18
+5 900 € au prix d'achat
+Vendus en novembre (marge)
+23
+Marge HT : 1 957 €
+TVA sur marge de novembre
+391,34 €
+Marge TTC × 20/120
+En stock depuis plus de 90 jours
+1
+Dépréciation à étudier
+Registre des objets
+Tous 46
+En stock 18
+Vendus 26
+Objet
+Origine
+Acheté
+Régime
+Statut
+Prix de vente
+TVA sur marge
+Galaxy A53 · 128 Go · bleu Grade B IMEI 354670111679272
+Particulier · livre de police n° 2027-146
+19/11 110,00 €
+TVA sur marge
+Vendu le 30/11 Dans l'établissement
+179,00 €
+11,50 €
+iPhone XR · 64 Go · rouge Grade C IMEI 353912115816703
+Particulier · livre de police n° 2027-150
+30/11 90,00 €
+TVA sur marge
+En stock depuis 3 jours
+—
+—
+Galaxy A52s · 128 Go · noir Grade B IMEI 353912114465593
+Particulier · livre de police n° 2027-138
+30/10 95,00 €
+TVA sur marge
+Vendu le 29/11 Dans l'établissement
+169,00 €
+12,33 €
+Galaxy S22 · 128 Go · vert Grade A IMEI 354670110607464
+Particulier · livre de police n° 2027-149
+29/11 260,00 €
+TVA sur marge
+En stock depuis 4 jours
+—
+—
+Pixel 7 · 128 Go · obsidienne Grade A IMEI 352086140178610
+Particulier · livre de police n° 2027-144
+12/11 230,00 €
+TVA sur marge
+Vendu le 28/11 En ligne
+349,00 €
+19,83 €
+Xiaomi 12 · 256 Go · gris Grade B IMEI 359094144285772
+Particulier · livre de police n° 2027-136
+26/10 160,00 €
+TVA sur marge
+Vendu le 27/11 Dans l'établissement
+249,00 €
+14,83 €
+iPad (9e génération) · 64 Go · Wi-Fi Grade B IMEI 354670115645634
+Particulier · livre de police n° 2027-148
+27/11 170,00 €
+TVA sur marge
+En stock depuis 6 jours
+—
+—
+En clair Chaque téléphone ou objet d'occasion a sa ligne, du rachat à la vente, avec son numéro IMEI ou de série. À la vente, la caisse calcule la TVA sur la marge de l'objet et la transmet dans le Z.

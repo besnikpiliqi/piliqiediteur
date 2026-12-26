@@ -1,0 +1,4 @@
+partie 18 : 115 pages (0 retirées écartées), 4864 éléments dont 0 notes ignorées
+  décidés mécaniquement : 3606 (74 %) ; à décider : 1258 (26 %) en 141 gestes distincts
+  par règle : {"5": 566, "3": 2616, "7": 333, "2": 59, "6": 4, "4": 28}
+  6.3 s

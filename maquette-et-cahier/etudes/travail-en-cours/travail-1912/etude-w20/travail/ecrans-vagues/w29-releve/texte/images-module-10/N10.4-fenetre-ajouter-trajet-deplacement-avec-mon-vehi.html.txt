@@ -1,0 +1,68 @@
+Ajouter un trajet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Mes notes de frais · ajouter un trajet : fenêtre « Ajouter un trajet » : véhicule, date, kilomètres, départ, arrivée, motif, aller et retour, kilomètres déjà indemnisés cette année hors de PILIQI (charges-et-tva.md l. 50–54).
+Ajout · le trajet se dépose comme une note de frais, avec le véhicule de « Mes véhicules » ; avant son premier trajet de l'année, le compte saisit les kilomètres déjà indemnisés hors de PILIQI, figés ensuite (charges-et-tva.md l. 50 et l. 52).
+Ajout · avant sa validation, le trajet ne montre aucun montant, seulement « Estimation, calculée à la validation » (charges-et-tva.md l. 53).
+P PILIQI Établissement
+Rechercher Ctrl K
+NR N. Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Mes notes de frais
+Montreuil · Croix-de-Chavaux
+Déposer une note de frais Ajouter un trajet
+Mes notes
+Date
+Objet
+Montant TTC
+Pièce
+État
+02/12/2027
+Repas avec un client, Lyon
+48,60 €
+ticket-restaurant-0212.pdf
+À valider
+28/11/2027
+Billet de train Paris-Lyon
+La date du voyage ne figure pas sur la pièce.
+86,00 €
+billet-train-2811.pdf
+Renvoyée Remplacer la pièce
+25/11/2027
+Parking de la gare de Lyon
+14,50 €
+parking-2511.jpg
+À valider
+12/11/2027
+Taxi aéroport
+52,00 €
+taxi-1211.pdf
+À valider
+Ajouter un trajet
+Montreuil · Croix-de-Chavaux
+Véhicule
+Peugeot 208 · 5 CV · GE-418-KT
+Date du trajet
+[CHAMP 02/12/2027]
+Kilomètres
+[CHAMP 320]
+Départ
+[CHAMP Montreuil]
+Arrivée
+[CHAMP Reims]
+Motif
+[CHAMP Visite de clients professionnels]
+[CASE cochee] Aller et retour
+Kilomètres déjà indemnisés cette année hors de PILIQI
+[CHAMP 4 800]
+Avant votre premier trajet de 2027 pour ce véhicule : saisis une seule fois, ils ne changent plus ensuite.
+Estimation, calculée à la validation
+320 km, aller et retour, au barème des automobiles de 5 CV, sur le cumul de 2027 de GE-418-KT.
+Annuler Déposer le trajet

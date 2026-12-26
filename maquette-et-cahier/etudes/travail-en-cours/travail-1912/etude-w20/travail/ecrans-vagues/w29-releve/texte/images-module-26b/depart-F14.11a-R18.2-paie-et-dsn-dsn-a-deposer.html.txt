@@ -1,0 +1,168 @@
+Paie et DSN · DSN de novembre à déposer
+Annotation de maquette · ne se code pas
+Modernisé · Onglet « Paie et DSN » (222) du dossier 0427 Atelier Morel, vu par Sarah V., gestionnaire de paie ; les dossiers 224 et le suivant ont la même fonction.
+Changé · « Bulletins publiés le 26/11 » devient « Pièces de paie déposées le 26/11 par [nom] » : PILIQI ne calcule aucun bulletin et n'en remet aucun ; le dépôt remplace le « Calculer » et le « Publier » (D1 ; missions-du-cabinet.md l. 19).
+Changé · « Déposer la DSN » devient « Noter le dépôt de la DSN » : la DSN se dépose hors de PILIQI et se note avec sa date et son compte rendu, au titre du mandat du signataire (D2 ; missions-du-cabinet.md l. 28 ; missions-du-cabinet.md l. 30).
+Changé · « Prélevé le 15/12 » devient « Total que les organismes prélèvent d'après la DSN » : PILIQI ne paie rien et ne déplace aucun fonds (D2 ; missions-du-cabinet.md l. 29).
+Changé · « Relancer J. Morel » devient « Demander les variables à J. Morel » par l'échange « Paie » ; la ligne « bulletins prêts le 23/12, virements le 29/12 » disparaît (D3 ; missions-du-cabinet.md l. 23).
+Changé · les salariés se nomment par leur prénom et l'initiale de leur nom, sans numéro, adresse ni motif d'absence (D3 ; missions-du-cabinet.md l. 23).
+Ajout · la ligne « Votre rôle dans ce dossier » et l'état de la DSN : « à déposer », « déposée » ou « rejetée » (D2 ; missions-du-cabinet.md l. 27).
+Ajout · l'historique des DSN des douze derniers mois, chacune avec son compte rendu (D2 ; missions-du-cabinet.md l. 27).
+Ajout · l'onglet n'est offert qu'au gestionnaire de paie et au signataire, quand la lettre de mission prévoit la paie et que le client la partage (F18.3 ; missions-du-cabinet.md l. 15).
+Retiré · « Bulletins publiés » et « Publier » : aucun bulletin ne se publie ni ne se remet depuis PILIQI (D1 ; missions-du-cabinet.md l. 19).
+Ajout · l'entrée de l'« À faire » « DSN de novembre à déposer avant le 15/12 », au gestionnaire de paie et au signataire « au lieu du chef de mission » ; elle s'arrête quand le dépôt est noté (D2 ; tableau-de-bord.md l. 50).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+F18.2 · la DSN de novembre est à déposer avant le 15/12/2027, ni « prête à déposer » par le chef de mission, ni déposée par PILIQI.
+D1 · PILIQI ne calcule aucune paie.
+D2 · la DSN se note ; elle ne part pas de PILIQI.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Assistante Gestionnaire de paie dépose les pièces de paie et note les DSN · saisit au brouillard, pose des questions
+À faire
+DSN de novembre à déposer avant le 15/12 Atelier Morel · gestionnaire de paie et signataire du dossier ; l'entrée s'arrête quand le dépôt est noté À faire
+Salariés 7 au journal de paie de novembre
+Brut de novembre 22 970,00 € repris du journal de paie
+Net du mois 17 144,23 € repris du journal de paie
+Charges patronales 7 637,00 € au dépôt du journal
+DSN de novembre · échéance le 15/12/2027
+i
+La DSN est due le 15 du mois suivant ; le 5 pour un employeur d'au moins cinquante salariés qui paie dans le mois du travail. Une échéance qui tombe un jour non ouvré passe au jour ouvrable suivant.
+État À déposer avant le 15/12/2027
+Cotisations Urssaf 9 473,24 €
+Retraite complémentaire et prévoyance 3 187,16 €
+Prélèvement à la source 802,37 €
+Total que les organismes prélèvent d'après la DSN 13 462,77 €
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.
+Le canal par lequel une DSN partirait de PILIQI n'est pas encore choisi : la DSN se dépose hors de PILIQI, sur net-entreprises, et se note ici.
+Noter le dépôt de la DSN
+Décembre 2027 : variables
+En attente des variables de décembre : le propriétaire les envoie par l'échange « Paie » : primes, heures supplémentaires, absences, entrée et sortie, salarié par salarié.
+N'indiquez jamais le motif médical d'une absence ni ne joignez de certificat.
+Demander les variables à J. Morel Ouvrir l'échange « Paie »
+Pièces de paie de novembre 2027 · déposées le 26/11/2027
+i
+Le journal de paie se fait dans le logiciel du cabinet, de l'expert-comptable ou du prestataire de la société ; ses pièces se déposent ici, avec les montants de chaque salarié.
+Pièces déposées le 26/11/2027 par Sarah V. Les montants ci-dessous sont repris du journal de paie : PILIQI ne calcule aucun bulletin et n'en remet aucun à un salarié.
+7 bulletins de paie · PDF remis aux salariés par l'employeur, hors de PILIQI
+Journal de paie de novembre 2027 · PDF d'où sont repris les montants de chaque salarié
+Fichier de la DSN de novembre · compte rendu pièces de la DSN
+Salarié Brut Cotisations salariales Prélèvement à la source Net versé
+Julien M. Président (assimilé salarié)
+6 000,00 €
+1 290,00 €
+478,33 €
+4 231,67 €
+Ouvrir
+Louis G. Chef d'atelier · CDI
+3 650,00 €
+803,00 €
+150,50 €
+2 696,50 €
+Ouvrir
+Thomas B. Menuisier · CDI
+2 900,00 €
+638,00 €
+56,27 €
+2 205,73 €
+Ouvrir
+Karim D. Menuisier · CDI
+2 430,00 €
+534,60 €
+0,00 €
+1 895,40 €
+Ouvrir
+Mélanie P. Menuisière poseuse · CDI
+2 900,00 €
+638,00 €
+75,03 €
+2 186,97 €
+Ouvrir
+Nicolas F. Poseur · CDI
+2 750,00 €
+605,00 €
+42,24 €
+2 102,76 €
+Ouvrir
+Chloé R. Assistante · CDI 80 %
+2 340,00 €
+514,80 €
+0,00 €
+1 825,20 €
+Ouvrir
+Total
+22 970,00 €
+5 023,40 €
+802,37 €
+17 144,23 €
+Déposer les pièces de paie
+DSN des mois passés
+Mois État Compte rendu
+octobre 2027
+Déposée le 12/11/2027
+Ouvrir le compte rendu
+septembre 2027
+Déposée le 12/10/2027
+Ouvrir le compte rendu
+août 2027
+Déposée le 10/09/2027
+Ouvrir le compte rendu
+juillet 2027
+Déposée le 12/08/2027
+Ouvrir le compte rendu
+juin 2027
+Déposée le 12/07/2027
+Ouvrir le compte rendu
+mai 2027
+Déposée le 11/06/2027
+Ouvrir le compte rendu
+avril 2027
+Déposée le 12/05/2027
+Ouvrir le compte rendu
+mars 2027
+Déposée le 12/04/2027
+Ouvrir le compte rendu
+février 2027
+Déposée le 12/03/2027
+Ouvrir le compte rendu
+janvier 2027
+Déposée le 12/02/2027
+Ouvrir le compte rendu

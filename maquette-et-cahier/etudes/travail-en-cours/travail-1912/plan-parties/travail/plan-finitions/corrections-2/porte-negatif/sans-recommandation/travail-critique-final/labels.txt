@@ -1,0 +1,188 @@
+===== cab 29
+    '0388 Dr A. K.' 2
+    '0427 Atelier Morel' 5
+    '0512 Hôtel des Tilleuls' 4
+    '0633 Lebrun Mobile' 4
+    '0641 Mobile Express' 5
+    '0655 Troc Multimédia' 4
+    '0702 Maison Ferrand' 5
+    '0719 Boulangerie des Quais' 1
+    '0731 Café Rivoli' 3
+    'Abonnement' 1
+    'Accueil' 6
+    'Assistance de PILIQI' 1
+    'Données personnelles' 1
+    'Dossiers' 6
+    'Honoraires à facturer' 2
+    'Identité du cabinet' 6
+    'Journal des dossiers' 6
+    'Journal d’audit' 1
+    'Juridique' 3
+    'Membres et équipes' 6
+    'Messagerie' 6
+    'Mon temps' 3
+    'Nouveau dossier' 1
+    'Portefeuille' 6
+    'Règles fiscales 2027.4 Veille et mises à jour' 6
+    'Télécharger les documents' 6
+    'Veille et mises à jour' 6
+    'Vérification' 6
+    'Échéancier' 6
+===== cab#first 1
+    'CA Cabinet Exemple SIREN 009 900 119' 6
+===== etab 38
+    'Attestations d’assurance' 1
+    'Avoirs' 25
+    'Avoirs fournisseur' 21
+    'Caisse' 24
+    'Caisse sécurisée' 22
+    'Chantiers' 1
+    'Charges de l’établissement' 12
+    'Clients' 29
+    'Clôtures de caisse' 22
+    'Contrats de location' 1
+    'Coordonnées' 21
+    'Devis' 29
+    'Données personnelles' 3
+    'E-reporting' 22
+    'Factures' 29
+    'Factures d’achat' 22
+    'Factures et devis' 21
+    'Fournisseurs' 21
+    'Inventaire d’ouverture' 21
+    'La société' 25
+    'Les caisses' 22
+    'Livre de police' 12
+    'Ma caisse' 3
+    'Mes notes de frais' 5
+    'Paiement en ligne' 3
+    'Paiements' 29
+    'Postes reconnus' 20
+    'Prix de vente' 20
+    'Produits' 25
+    'Relances' 21
+    'Retenues à encaisser' 1
+    'Réglages de la caisse' 3
+    'Services' 25
+    'Séjours en cours' 1
+    'Tableau de bord' 29
+    'Taxe de séjour' 1
+    'Télécharger les documents' 19
+    'Équipe de l’établissement' 22
+===== etab#first 17
+    'AJ Ajaccio · Cours Napoléon MOBILE EXPRESS · AJA' 1
+    'CA Cabinet Exemple · Lyon 2e CABINET EXEMPLE · CAB' 1
+    'CA Cayenne · Centre MOBILE EXPRESS · CAY' 1
+    'FD Fort-de-France · Martinique MAISON FERRAND · FDF' 1
+    'LO Lorient · Location MOBILE EXPRESS · LOR' 1
+    'LY Lyon 3e · Guillotière LEBRUN MOBILE · LYN' 1
+    'LY Lyon · Les Halles MAISON FERRAND · LYO' 3
+    'LY Lyon · Presqu’île MOBILE EXPRESS · LYP' 1
+    'MA Marigot · Rue de la République MOBILE EXPRESS · MAR' 1
+    'MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR' 9
+    'NC Nantes · Commerce MOBILE EXPRESS · NCO' 1
+    'NT Nantes · Talensac TROC MULTIMÉDIA · NTE' 2
+    'PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR' 2
+    'RR Rennes · Rénovation MOBILE EXPRESS · RRN' 1
+    'SD Saint-Denis · Centre MOBILE EXPRESS · SDE' 1
+    'VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO' 1
+    'VI Vincennes · Château MOBILE EXPRESS · VIN' 1
+===== soc 72
+    'Abonnement' 12
+    'Abonnements' 2
+    'Achats et dépenses' 12
+    'Après votre départ' 1
+    'Assistance de PILIQI' 5
+    'Associés et dividendes' 13
+    'Attestations' 2
+    'Balance' 11
+    'Banque' 13
+    'Bonjour' 3
+    'Cabinet comptable' 19
+    'Charges' 42
+    'Clôture de l’exercice' 13
+    'Comptabilité' 17
+    'Comptes' 40
+    'Contrôles' 8
+    'Documents' 14
+    'Données personnelles' 13
+    'Déclarations' 14
+    'Déconnexion' 2
+    'Facture électronique' 10
+    'Fichier des écritures' 7
+    'Fournisseurs' 11
+    'Grand livre' 11
+    'Identité' 36
+    'Immobilisations' 11
+    'Impôts et taxes' 13
+    'Intégrations' 14
+    'Journal de l’éditeur' 2
+    'Journal d’audit' 23
+    'Journaux du système' 1
+    'Juridique' 14
+    'Justificatifs' 3
+    'La société' 3
+    'Le dossier vu par le cabinet' 14
+    'Les caisses' 40
+    'Lettrage' 11
+    'Liaison et partage' 14
+    'Livre des recettes' 1
+    'Maintenances' 1
+    'Messages' 14
+    'Mission et honoraires' 14
+    'Opérateurs' 1
+    'Ouvertures' 1
+    'Ouvertures 1' 1
+    'Paie' 5
+    'Paramètres fiscaux' 37
+    'Pièces' 3
+    'Recettes' 12
+    'Registre des achats' 1
+    'Règles fiscales 2027.4 Veille et mises à jour' 16
+    'Récupérations' 1
+    'Récupérations 1' 1
+    'Rémunérations' 13
+    'Sociétés' 2
+    'Statistiques' 1
+    'Stock et occasions' 4
+    'TVA' 40
+    'Tableau de bord' 42
+    'Tenue de l’exercice' 11
+    'Trésorerie' 11
+    'Télécharger les documents' 41
+    'Ventes' 12
+    'Ventes et achats' 3
+    'Violations et demandes' 2
+    'Vue d’ensemble' 14
+    'Vérification' 39
+    'À traiter' 1
+    'À traiter 7' 1
+    'Échanges' 3
+    'Écritures' 11
+    'Établissements' 40
+===== soc#first 25
+    'AT ATELIER COLIN SIREN 005 123 468' 1
+    'AT ATELIER LEMOINE SIREN 008 123 465' 1
+    'AT ATELIER MOREL SIREN 001 122 332' 4
+    'AT ATELIER REY SIREN 005 123 450' 1
+    'BD BRASSERIE DU QUAI SIREN 006 371 298' 2
+    'BQ BOULANGERIE DES QUAIS SIREN 004 981 270' 2
+    'BR BRASSERIE DU QUAI SIREN 006 371 298' 2
+    'CA Cabinet Exemple SIREN 009 900 119' 1
+    'DO DOMAINE DES CÈDRES SIREN 004 298 196' 1
+    'FE FERME DU VAL SIREN 003 728 474' 1
+    'GA GARAGE LAMBERT SIREN 009 324 625' 1
+    'GL GARAGE LAMBERT SIREN 009 324 625' 1
+    'HO HOTEL DES TILLEULS SIREN 002 233 443' 1
+    'LE LEBRUN MOBILE SIREN 004 459 954' 1
+    'LI LIBRAIRIE VASSEUR SIREN 009 214 891' 1
+    'LR LOGISTIQUE RIVAGE SIREN 812 604 337' 1
+    'LV LIBRAIRIE VASSEUR SIREN 009 214 891' 1
+    'MA MAISON FERRAND SIREN 007 788 995' 3
+    'MO MOBILE EXPRESS SIREN 005 569 900' 11
+    'NP EI NADIA PERRET SIREN 005 739 255' 1
+    'OA Opérateur A Administrateur de l’éditeur' 1
+    'OB Opérateur B Opérateur' 1
+    'SE SOCIÉTÉ EFFACÉE SIREN 006 679 310' 1
+    'ST STUDIO MARCHAL SIREN 009 245 630' 1
+    'TR TROC MULTIMÉDIA SIREN 006 679 310' 3

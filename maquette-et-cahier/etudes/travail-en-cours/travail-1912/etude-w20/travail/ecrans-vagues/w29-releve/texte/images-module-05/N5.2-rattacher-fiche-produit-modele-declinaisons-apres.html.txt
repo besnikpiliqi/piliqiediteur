@@ -1,0 +1,186 @@
+Produit · fiche rattachée à un modèle · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Produit · fiche rattachée à un modèle : la fiche de SD-128 après « Rattacher » : le champ « Modèle » dit « Carte microSD » (catalogue.md l. 52).
+Ajout · rattacher une fiche à un modèle ne change rien de ses documents ni de son stock (catalogue.md l. 52).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Carte microSD 128 Go
+Carte microSD 128 Go
+Modifier
+Fiche rattachée. Le produit SD-128 fait partie du modèle « Carte microSD » : ses documents et son stock ne changent pas.
+Produit
+Référence
+SD-128
+Code-barres
+2714165906104
+Nom
+Carte microSD 128 Go
+Taille
+—
+Couleur
+—
+Modèle
+Carte microSD
+Prix de vente TTC
+19,90 €
+Taux de TVA
+20 %
+Fournisseur
+Caisse Pro Solutions
+CMUP HT
+9,78 €
+Stock actuel
+1 Stock bas
+Seuil d'alerte
+3
+Mouvements
+Achats
+Prix
+Mouvements de stock
+Date
+Document
+Quantité
+Auteur
+Quantité après
+Coût unitaire
+Valeur après
+03/12/2027
+Ticket TK-MTR-2027-008192
+-2
+R. Diallo
+1
+9,7800 €
+9,78 €
+03/12/2027
+Ticket TK-MTR-2027-008191
+-1
+H. Perrin
+3
+9,7800 €
+29,34 €
+02/12/2027
+Ticket TK-MTR-2027-008188
+-2
+H. Perrin
+4
+9,7800 €
+39,12 €
+02/12/2027
+Ticket TK-MTR-2027-008184
+-2
+H. Perrin
+6
+9,7800 €
+58,68 €
+02/12/2027
+Ticket TK-MTR-2027-008173
+-1
+R. Diallo
+8
+9,7800 €
+78,24 €
+01/12/2027
+Ticket TK-MTR-2027-008162
+-2
+H. Perrin
+9
+9,7800 €
+88,02 €
+30/11/2027
+Ticket TK-MTR-2027-008140
+-2
+R. Diallo
+11
+9,7800 €
+107,58 €
+30/11/2027
+Ticket TK-MTR-2027-008137
+-2
+H. Perrin
+13
+9,7800 €
+127,14 €
+30/11/2027
+Ticket TK-MTR-2027-008135
+-2
+R. Diallo
+15
+9,7800 €
+146,70 €
+30/11/2027
+Ticket TK-MTR-2027-008134
+-2
+H. Perrin
+17
+9,7800 €
+166,26 €
+30/11/2027
+Ticket TK-MTR-2027-008133
+-2
+R. Diallo
+19
+9,7800 €
+185,82 €
+27/11/2027
+Ticket TK-MTR-2027-008108
+-2
+R. Diallo
+21
+9,7800 €
+205,38 €
+27/11/2027
+Ticket TK-MTR-2027-008107
+-2
+H. Perrin
+23
+9,7800 €
+224,94 €
+27/11/2027
+Ticket TK-MTR-2027-008106
+-2
+R. Diallo
+25
+9,7800 €
+244,50 €
+27/11/2027
+Ticket TK-MTR-2027-008105
+-2
+H. Perrin
+27
+9,7800 €
+264,06 €

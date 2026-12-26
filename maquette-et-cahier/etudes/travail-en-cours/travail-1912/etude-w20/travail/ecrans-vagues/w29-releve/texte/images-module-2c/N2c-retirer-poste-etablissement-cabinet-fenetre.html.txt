@@ -1,0 +1,57 @@
+Retirer un poste · établissement d'un cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Retirer le poste « Poste du cabinet » ? » d'un établissement du cabinet : elle dit que les sessions ouvertes depuis ce poste se ferment, sauf celle de qui retire (connexion-et-securite.md l. 77).
+Ajout · « Retirer » est toujours permis, même dans un établissement en lecture seule ; la fenêtre ne dit ni combien de sessions se ferment ni lesquelles (connexion-et-securite.md l. 77 et l. 78).
+Retiré · la phrase sur les comptes dont le mot de passe est encore leur identifiant : un membre du cabinet n'ouvre jamais son compte avec son identifiant (connexion-et-securite.md l. 74).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple · Lyon 2e CABINET EXEMPLE · CAB
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Factures d'achat
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Relances
+Postes reconnus
+Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés.
+Reconnaître ce navigateur
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Poste du cabinet Actif
+Claire D.
+12/03/2027
+03/12/2027
+—
+Retirer
+Affichage de 1 à 1 sur 1 résultat
+Retirer le poste « Poste du cabinet » ?
+[CHAMP x]
+Les sessions ouvertes depuis ce poste se ferment, sauf la vôtre.
+Confirmer
+Annuler

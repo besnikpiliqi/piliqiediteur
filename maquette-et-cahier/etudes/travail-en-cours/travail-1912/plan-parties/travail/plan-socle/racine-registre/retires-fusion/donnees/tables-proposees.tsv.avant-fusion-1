@@ -1,0 +1,20 @@
+# table	niveau	partie	etat	proposee_par	demandee_par	regle	source
+attestations_assurance	Société	societe/identite	demandée		etablissement/factures, etablissement/tableau-de-bord	hebergement-chantiers-location.md:92	tâche 3 (critique B4) : etablissement/factures, etablissement/tableau-de-bord
+attestations_assurance_etablissements	Établissement	societe/identite	demandée		etablissement/factures, etablissement/tableau-de-bord	hebergement-chantiers-location.md:92	tâche 3 (critique B4) : etablissement/factures, etablissement/tableau-de-bord ; niveau réglé (a-realigner.md)
+chantiers	Établissement	etablissement/chantiers	demandée		etablissement/factures	hebergement-chantiers-location.md:66	tâche 3 (critique B4) : etablissement/factures
+contrats_depot	Établissement	etablissement/livre-de-police	demandée		etablissement/tableau-de-bord	livre-de-police-et-occasion.md:82	tâche 3 (critique B4) : etablissement/tableau-de-bord
+contrats_location	Établissement	etablissement/contrats-de-location	demandée		etablissement/tableau-de-bord	hebergement-chantiers-location.md:113	tâche 3 (critique B4) : etablissement/tableau-de-bord
+depots_garantie	Établissement	etablissement/contrats-de-location	demandée		etablissement/tableau-de-bord	hebergement-chantiers-location.md:102	tâche 3 (critique B4) : etablissement/tableau-de-bord
+ecritures_de_la_societe	Société	societe/ecritures	demandée		societe/charges	comptabilite.md:26	tâche 3 (critique B4) : societe/charges
+etats_preuve_facture	Établissement	etablissement/factures	demandée		etablissement/tableau-de-bord	territoires-et-ventes-hors-de-france.md:97	tâche 3 (critique B4) : etablissement/tableau-de-bord
+factures_recues	Société	societe/facture-electronique	demandée		societe/charges	facture-electronique.md:50	tâche 3 (critique B4) : societe/charges
+fins_exercice	Société	societe/parametres-fiscaux	demandée		etablissement/tableau-de-bord	caisse-et-clotures.md:95	tâche 3 (critique B4) : etablissement/tableau-de-bord ; proposée à etablissement/clotures-de-caisse, propriétaire réglé (a-realigner.md)
+hebergements	Établissement	etablissement/taxe-de-sejour	demandée		etablissement/factures	hebergement-chantiers-location.md:38	tâche 3 (critique B4) : etablissement/factures
+immobilisations_de_la_societe	Société	societe/immobilisations	demandée		societe/charges	comptabilite-cloture-banque-et-tresorerie.md:33	tâche 3 (critique B4) : societe/charges
+oppositions_retenue	Établissement	etablissement/chantiers	demandée		etablissement/tableau-de-bord	hebergement-chantiers-location.md:99	tâche 3 (critique B4) : etablissement/tableau-de-bord
+periodes_taxe_sejour	Établissement	etablissement/taxe-de-sejour	demandée		etablissement/tableau-de-bord	hebergement-chantiers-location.md:44	tâche 3 (critique B4) : etablissement/tableau-de-bord
+preparations_modele_repete	Établissement	etablissement/factures	demandée		etablissement/tableau-de-bord	tableau-de-bord.md:22	tâche 3 (critique B4) : etablissement/tableau-de-bord
+prorata_deduction	Société	societe/credit-de-tva-et-prorata	demandée		societe/charges	prorata-et-credit-de-tva.md:21	tâche 3 (critique B4) : societe/charges
+remboursements_detaxe	Établissement	etablissement/avoirs	demandée		etablissement/factures	paiements-et-avoirs.md:66	tâche 3 (critique B4) : etablissement/factures ; proposée à etablissement/paiements, propriétaire réglé (a-realigner.md)
+reversements_taxe_sejour	Établissement	etablissement/taxe-de-sejour	demandée		etablissement/tableau-de-bord	hebergement-chantiers-location.md:47	tâche 3 (critique B4) : etablissement/tableau-de-bord
+sejours	Établissement	etablissement/sejours-en-cours	demandée		etablissement/factures	hebergement-chantiers-location.md:54	tâche 3 (critique B4) : etablissement/factures

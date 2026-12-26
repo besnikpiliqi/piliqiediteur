@@ -1,0 +1,1723 @@
+{
+ "partie": "07",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N7.1-lien-devis-professionnel",
+   "index": 0,
+   "libelle": "Vérifier ma réponse",
+   "cible": "N7.1-lien-devis-recapitulatif",
+   "raison": "devis d'un autre client que celui du récapitulatif dessiné (DEV-MTR-2027-000079, Camille Roux) : même écran, autres données"
+  },
+  {
+   "page": "N7.1-lien-devis-professionnel",
+   "index": 1,
+   "libelle": "Refuser le devis",
+   "cible": "N7.1-lien-devis-refuse",
+   "raison": "refus d'un autre devis que celui de l'écran « refus enregistré » : même écran, autres données"
+  },
+  {
+   "page": "N7.1-retractation-formulaire",
+   "index": 1,
+   "libelle": "Revenir au devis",
+   "cible": "N7.1-retractation-en-ligne",
+   "raison": "retour à la page du devis accepté, avec « Renoncer au contrat ici » (page d'où l'on vient)"
+  },
+  {
+   "page": "N7.1-retractation-adresse-invalide",
+   "index": 1,
+   "libelle": "Revenir au devis",
+   "cible": "N7.1-retractation-en-ligne",
+   "raison": "retour à la page du devis accepté, avec « Renoncer au contrat ici » (page d'où l'on vient)"
+  },
+  {
+   "page": "N7.1-retractation-pas-de-droit",
+   "index": 0,
+   "libelle": "Vérifier ma réponse",
+   "cible": "N7.1-lien-devis-recapitulatif",
+   "raison": "devis d'un autre client que celui du récapitulatif dessiné (DEV-MTR-2027-000079, Camille Roux) : même écran, autres données"
+  },
+  {
+   "page": "N7.1-retractation-pas-de-droit",
+   "index": 1,
+   "libelle": "Refuser le devis",
+   "cible": "N7.1-lien-devis-refuse",
+   "raison": "refus d'un autre devis que celui de l'écran « refus enregistré » : même écran, autres données"
+  },
+  {
+   "page": "N7.2-envois",
+   "index": 32,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-rappel-d-un-devis",
+   "raison": "rappel de DEV-MTR-2027-000072 : l'aperçu de l'e-mail de rappel (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.2-envois",
+   "index": 34,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi refusé : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.2-envois",
+   "index": 36,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi en échec : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.2-envois",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi de DEV-MTR-2027-000079 : l'aperçu de l'e-mail d'envoi d'un devis (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.2-apercu-pdf-avoir",
+   "index": 37,
+   "libelle": "Voir le PDF envoyé",
+   "cible": "E7.1-devis-colonne-envoi",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.2-envois-en-echec",
+   "index": 32,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi refusé : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.2-envois-en-echec",
+   "index": 34,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi en échec : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.2-envois-plafond-atteint",
+   "index": 33,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-rappel-d-un-devis",
+   "raison": "rappel de DEV-MTR-2027-000072 : l'aperçu de l'e-mail de rappel (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.2-envois-lecture-seule",
+   "index": 32,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-rappel-d-un-devis",
+   "raison": "rappel de DEV-MTR-2027-000072 : l'aperçu de l'e-mail de rappel (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.2-envois-lecture-seule",
+   "index": 34,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi refusé : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.2-envois-lecture-seule",
+   "index": 36,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi en échec : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.2-envois-lecture-seule",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi de DEV-MTR-2027-000079 : l'aperçu de l'e-mail d'envoi d'un devis (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-un-devis",
+   "index": 35,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-un-devis",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-un-devis",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-rappel-d-un-devis",
+   "index": 35,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "N7.3-modele-rappel-d-un-devis",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-rappel-d-un-devis",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-confirmation-d-acceptation",
+   "index": 32,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-rappel-d-un-devis",
+   "raison": "rappel de DEV-MTR-2027-000072 : l'aperçu de l'e-mail de rappel (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.3-modele-confirmation-d-acceptation",
+   "index": 34,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi refusé : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.3-modele-confirmation-d-acceptation",
+   "index": 36,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi en échec : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.3-modele-confirmation-d-acceptation",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi de DEV-MTR-2027-000079 : l'aperçu de l'e-mail d'envoi d'un devis (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-une-facture",
+   "index": 34,
+   "libelle": "Encaisser",
+   "cible": "E7.6-facture-encaisser-refuse-sept-jours",
+   "raison": "la fenêtre « Encaisser » ; la facture dessinée est celle d'un devis signé hors de l'établissement : autres données"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-une-facture",
+   "index": 36,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-une-facture",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.6-fiche-facture-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-une-facture",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E7.6-fiche-facture-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-un-avoir",
+   "index": 32,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-rappel-d-un-devis",
+   "raison": "rappel de DEV-MTR-2027-000072 : l'aperçu de l'e-mail de rappel (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-un-avoir",
+   "index": 34,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi refusé : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-un-avoir",
+   "index": 36,
+   "libelle": "Renvoyer",
+   "cible": "N7.2-envois",
+   "raison": "« Renvoyer » un envoi en échec : la liste des envois (avec le nouvel envoi), même écran"
+  },
+  {
+   "page": "N7.3-modele-envoi-d-un-avoir",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi de DEV-MTR-2027-000079 : l'aperçu de l'e-mail d'envoi d'un devis (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "N7.3-modele-relance-cheque-rejete",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E7.5-relances-apres-cheque-impaye",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-relance-cheque-rejete",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.5-relances-apres-cheque-impaye",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-relance-particulier",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E7.5-relances-texte-des-paliers",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.3-modele-relance-particulier",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.5-relances-texte-des-paliers",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.4-preuves-intracommunautaire-incomplete",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-export-a-fournir",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-export-en-retard",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-intracommunautaire-prouvee",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-export-prouve",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-etablie-par-le-client",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-preuve-annulee",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-saint-martin",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-lecture-seule",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-preuves-sans-autorisation",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-noter-une-preuve",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-noter-une-preuve-deja-notee",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-noter-une-preuve-date-future",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-noter-une-preuve-export",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-noter-une-preuve-export",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "N7.4-preuves-export-a-fournir",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.4-noter-une-preuve-export",
+   "index": 39,
+   "libelle": "Annuler",
+   "cible": "N7.4-preuves-export-a-fournir",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.4-annuler-la-preuve",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-annuler-la-preuve-sans-motif",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.4-modele-de-declaration-de-l-acquereur",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.6-detaxe-noter-le-bordereau",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-noter-le-bordereau",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-bordereau-deja-note",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-bordereau-deja-note",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-bordereau-sous-le-seuil",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-bordereau-sous-le-seuil",
+   "index": 37,
+   "libelle": "Noter",
+   "cible": "N7.6-detaxe-bordereau-note",
+   "raison": "avertissement du seuil lu : le bordereau est noté (fiche « en attente du visa »)"
+  },
+  {
+   "page": "N7.6-detaxe-bordereau-sous-le-seuil",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-visa-hors-delai",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N7.6-detaxe-sans-visa-dans-le-delai",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-visa-hors-delai",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "N7.6-detaxe-sans-visa-dans-le-delai",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-avoir-emis",
+   "index": 35,
+   "libelle": "Noter l’annulation",
+   "cible": "N7.6-detaxe-noter-l-annulation",
+   "raison": "la fenêtre « Noter l'annulation du bordereau » (dessinée pour le ticket au visa noté)"
+  },
+  {
+   "page": "N7.6-detaxe-noter-l-annulation",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "N7.6-detaxe-visa-note",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.6-detaxe-noter-l-annulation",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "N7.6-detaxe-visa-note",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente",
+   "index": 36,
+   "libelle": "Noter une preuve",
+   "cible": "N7.4-noter-une-preuve-export",
+   "raison": "la fenêtre « Noter une preuve » d'un export (liste de l'export)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "N7.4-preuves-export-en-retard",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N7.4-preuves-export-en-retard",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente-tva-en-plus",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente-tva-en-plus",
+   "index": 36,
+   "libelle": "Noter une preuve",
+   "cible": "N7.4-noter-une-preuve-export",
+   "raison": "la fenêtre « Noter une preuve » d'un export (liste de l'export)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente-tva-en-plus",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "N7.4-preuves-export-en-retard",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente-tva-en-plus",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N7.4-preuves-export-en-retard",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente-preuve-notee",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente-preuve-notee",
+   "index": 36,
+   "libelle": "Noter une preuve",
+   "cible": "N7.4-noter-une-preuve-export",
+   "raison": "la fenêtre « Noter une preuve » d'un export (liste de l'export)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente-preuve-notee",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "N7.4-preuves-export-en-retard",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.7-regulariser-la-vente-preuve-notee",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "N7.4-preuves-export-en-retard",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.7-vente-deja-regularisee",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "N7.14-creer-facture-vente-a-distance-taux-du-pays",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "F7.1-creer-facture-natures-et-mentions",
+   "raison": "la facture créée puis un formulaire vierge : le formulaire « Créer Facture »"
+  },
+  {
+   "page": "N7.14-fiche-facture-vente-a-distance-taux-du-pays",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture"
+  },
+  {
+   "page": "N7.15-declaration-oss-en-retard",
+   "index": 17,
+   "libelle": "Noter le dépôt",
+   "cible": "N7.15-declaration-oss-noter-le-depot",
+   "raison": "ouvre la fenêtre « Noter le dépôt » de la même déclaration (dessinée un autre jour)"
+  },
+  {
+   "page": "E7.1-devis-colonne-envoi",
+   "index": 33,
+   "libelle": "Nouveau devis N",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le formulaire « Créer Devis » (même compte)"
+  },
+  {
+   "page": "E7.1-devis-colonne-envoi",
+   "index": 45,
+   "libelle": "Voir DEV-MTR-2027-000082",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé qui remplace le DEV-…074 : fiche d'un devis envoyé (dessinée pour DEV-…074)"
+  },
+  {
+   "page": "E7.1-devis-colonne-envoi",
+   "index": 46,
+   "libelle": "Voir DEV-MTR-2027-000074",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis remplacé : la fiche d'un devis envoyé (dessinée pour DEV-…074, avec ses envois)"
+  },
+  {
+   "page": "E7.1-devis-colonne-envoi",
+   "index": 48,
+   "libelle": "Voir DEV-MTR-2027-000072",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé à Opérateur Mobile Exemple : la fiche d'un devis envoyé (autres données)"
+  },
+  {
+   "page": "E7.1-devis-filtres-retracte-et-hors-etablissement",
+   "index": 33,
+   "libelle": "Nouveau devis N",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le formulaire « Créer Devis » (même compte)"
+  },
+  {
+   "page": "E7.1-devis-filtres-retracte-et-hors-etablissement",
+   "index": 44,
+   "libelle": "Voir DEV-MTR-2027-000082",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé qui remplace le DEV-…074 : fiche d'un devis envoyé (dessinée pour DEV-…074)"
+  },
+  {
+   "page": "E7.1-devis-filtres-retracte-et-hors-etablissement",
+   "index": 45,
+   "libelle": "Voir DEV-MTR-2027-000074",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis remplacé : la fiche d'un devis envoyé (dessinée pour DEV-…074, avec ses envois)"
+  },
+  {
+   "page": "E7.1-devis-filtres-retracte-et-hors-etablissement",
+   "index": 47,
+   "libelle": "Voir DEV-MTR-2027-000072",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé à Opérateur Mobile Exemple : la fiche d'un devis envoyé (autres données)"
+  },
+  {
+   "page": "E7.1-devis-etat-retracte",
+   "index": 33,
+   "libelle": "Nouveau devis N",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le formulaire « Créer Devis » (même compte)"
+  },
+  {
+   "page": "E7.1-devis-etat-retracte",
+   "index": 44,
+   "libelle": "Voir DEV-MTR-2027-000082",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé qui remplace le DEV-…074 : fiche d'un devis envoyé (dessinée pour DEV-…074)"
+  },
+  {
+   "page": "E7.1-devis-etat-retracte",
+   "index": 46,
+   "libelle": "Voir DEV-MTR-2027-000074",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis remplacé : la fiche d'un devis envoyé (dessinée pour DEV-…074, avec ses envois)"
+  },
+  {
+   "page": "E7.1-devis-etat-retracte",
+   "index": 48,
+   "libelle": "Voir DEV-MTR-2027-000072",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé à Opérateur Mobile Exemple : la fiche d'un devis envoyé (autres données)"
+  },
+  {
+   "page": "E7.1-devis-nouvelle-version-remplace",
+   "index": 33,
+   "libelle": "Nouveau devis N",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le formulaire « Créer Devis » (même compte)"
+  },
+  {
+   "page": "E7.1-devis-nouvelle-version-remplace",
+   "index": 44,
+   "libelle": "Voir DEV-MTR-2027-000082",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé qui remplace le DEV-…074 : fiche d'un devis envoyé (dessinée pour DEV-…074)"
+  },
+  {
+   "page": "E7.1-devis-nouvelle-version-remplace",
+   "index": 45,
+   "libelle": "Voir DEV-MTR-2027-000074",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis remplacé : la fiche d'un devis envoyé (dessinée pour DEV-…074, avec ses envois)"
+  },
+  {
+   "page": "E7.1-devis-nouvelle-version-remplace",
+   "index": 47,
+   "libelle": "Voir DEV-MTR-2027-000072",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé à Opérateur Mobile Exemple : la fiche d'un devis envoyé (autres données)"
+  },
+  {
+   "page": "E7.2-fiche-devis-brouillon",
+   "index": 34,
+   "libelle": "Modifier",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "modifier un brouillon : le formulaire « Créer Devis » prérempli (même écran, autres données)"
+  },
+  {
+   "page": "E7.2-fiche-devis-brouillon",
+   "index": 36,
+   "libelle": "Émettre",
+   "cible": "E7.3-devis-mediateur-manquant",
+   "raison": "la fenêtre « Émettre le devis » (confirmation)"
+  },
+  {
+   "page": "E7.2-fiche-devis-envoye-envois",
+   "index": 36,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "E7.2-devis-rappeler-au-client",
+   "index": 35,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "E7.2-devis-rappeler-au-client",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-rappeler-au-client",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-retirer-le-lien-confirmation",
+   "index": 35,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "E7.2-devis-retirer-le-lien-confirmation",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-retirer-le-lien-confirmation",
+   "index": 41,
+   "libelle": "Confirmer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "le lien retiré : la fiche du devis (dessinée avec le lien actif)"
+  },
+  {
+   "page": "E7.2-devis-retirer-le-lien-confirmation",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-modifier-confirmation",
+   "index": 35,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "E7.2-devis-modifier-confirmation",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-modifier-confirmation",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+   "index": 38,
+   "libelle": "Envoyer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "l'e-mail envoyé : la fiche du document avec sa section « Envois »"
+  },
+  {
+   "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+   "index": 39,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-fiche-devis-accepte-retractation",
+   "index": 34,
+   "libelle": "Transformer en facture",
+   "cible": "E7.6-fiche-facture-devis-signe-hors-etablissement",
+   "raison": "la facture tirée du devis : la fiche d'une facture née d'un devis (autres données)"
+  },
+  {
+   "page": "E7.2-fiche-devis-accepte-retractation",
+   "index": 38,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi du 29/11/2027 à Camille Roux : l'aperçu de l'e-mail d'envoi d'un devis (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "E7.2-devis-noter-une-retractation",
+   "index": 34,
+   "libelle": "Transformer en facture",
+   "cible": "E7.6-fiche-facture-devis-signe-hors-etablissement",
+   "raison": "la facture tirée du devis : la fiche d'une facture née d'un devis (autres données)"
+  },
+  {
+   "page": "E7.2-devis-noter-une-retractation",
+   "index": 37,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi du 29/11/2027 à Camille Roux : l'aperçu de l'e-mail d'envoi d'un devis (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "E7.2-devis-noter-une-retractation",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-accepte-retractation",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-noter-une-retractation",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-accepte-retractation",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-fiche-devis-retracte",
+   "index": 35,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi du 29/11/2027 à Camille Roux : l'aperçu de l'e-mail d'envoi d'un devis (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "E7.2-fiche-devis-accepte-envois",
+   "index": 35,
+   "libelle": "Transformer en facture",
+   "cible": "E7.6-fiche-facture-devis-signe-hors-etablissement",
+   "raison": "la facture tirée du devis accepté : la fiche d'une facture née d'un devis (autres données)"
+  },
+  {
+   "page": "E7.2-fiche-devis-accepte-envois",
+   "index": 37,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-confirmation-d-acceptation",
+   "raison": "confirmation d'acceptation du devis d'Éco-organisme : même e-mail, autres données (aperçu dessiné pour DEV-…079)"
+  },
+  {
+   "page": "E7.2-fiche-devis-accepte-envois",
+   "index": 38,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi du devis d'Éco-organisme : même e-mail, autres données"
+  },
+  {
+   "page": "E7.2-devis-retractation-en-ligne-recue",
+   "index": 35,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-un-devis",
+   "raison": "envoi du 29/11/2027 à Camille Roux : l'aperçu de l'e-mail d'envoi d'un devis (dessiné pour DEV-…074)"
+  },
+  {
+   "page": "E7.3-creer-devis-particulier-execution-et-validite",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "E7.3-creer-devis-signe-hors-de-l-etablissement",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "E7.3-creer-devis-signe-hors-de-l-etablissement",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le devis créé puis un formulaire vierge : le formulaire « Créer Devis »"
+  },
+  {
+   "page": "E7.3-creer-devis-intervention-urgente",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "E7.3-creer-devis-intervention-urgente",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le devis créé puis un formulaire vierge : le formulaire « Créer Devis »"
+  },
+  {
+   "page": "E7.3-devis-mediateur-manquant",
+   "index": 34,
+   "libelle": "Modifier",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "modifier un brouillon : le formulaire « Créer Devis » prérempli (même écran, autres données)"
+  },
+  {
+   "page": "E7.3-devis-mediateur-manquant",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.3-devis-mediateur-manquant",
+   "index": 37,
+   "libelle": "Émettre",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "le devis émis : sa fiche de devis envoyé (même écran, autres données ; l'état « émis, à envoyer » n'est pas dessiné)"
+  },
+  {
+   "page": "E7.3-devis-mediateur-manquant",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.3-creer-devis-pas-de-droit-de-retractation",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "E7.3-creer-devis-pas-de-droit-de-retractation",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le devis créé puis un formulaire vierge : le formulaire « Créer Devis »"
+  },
+  {
+   "page": "E7.3-creer-devis-professionnel-protege",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "E7.3-creer-devis-professionnel-protege",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le devis créé puis un formulaire vierge : le formulaire « Créer Devis »"
+  },
+  {
+   "page": "E7.5-relances-texte-des-paliers",
+   "index": 40,
+   "libelle": "Voir les relances parties",
+   "cible": "N7.2-envois",
+   "raison": "la liste des envois, filtre « Relances » : la page « Envois »"
+  },
+  {
+   "page": "E7.5-relances-entite-publique",
+   "index": 37,
+   "libelle": "Aperçu",
+   "cible": "N7.3-modele-relance-particulier",
+   "raison": "aperçu de l'e-mail de relance : la fenêtre « relance à un particulier »"
+  },
+  {
+   "page": "E7.5-relances-entite-publique",
+   "index": 38,
+   "libelle": "Aperçu",
+   "cible": "N7.3-modele-relance-particulier",
+   "raison": "aperçu de l'e-mail de relance : la fenêtre « relance à un particulier »"
+  },
+  {
+   "page": "E7.6-fiche-facture-devis-signe-hors-etablissement",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "E7.6-facture-encaisser-refuse-sept-jours",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "E7.6-facture-encaisser-intervention-urgente",
+   "index": 33,
+   "libelle": "Encaisser",
+   "cible": "E7.6-facture-encaisser-refuse-sept-jours",
+   "raison": "la fenêtre « Encaisser » : refusée pendant sept jours pour une facture née d'un devis signé hors de l'établissement"
+  },
+  {
+   "page": "E7.6-facture-encaisser-intervention-urgente",
+   "index": 35,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "E7.6-facture-encaisser-intervention-urgente",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E7.6-fiche-facture-devis-signe-hors-etablissement",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.6-facture-encaisser-intervention-urgente",
+   "index": 39,
+   "libelle": "Encaisser",
+   "cible": "E7.6-fiche-facture-envois",
+   "raison": "encaissement permis (intervention urgente) : la facture payée avec son reçu de paiement dans « Envois » (autre facture)"
+  },
+  {
+   "page": "E7.6-facture-encaisser-intervention-urgente",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E7.6-fiche-facture-devis-signe-hors-etablissement",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.6-fiche-facture-envois",
+   "index": 34,
+   "libelle": "Encaisser",
+   "cible": "E7.6-facture-encaisser-refuse-sept-jours",
+   "raison": "la fenêtre « Encaisser » ; la facture dessinée est celle d'un devis signé hors de l'établissement : autres données"
+  },
+  {
+   "page": "E7.6-fiche-facture-envois",
+   "index": 40,
+   "libelle": "Voir le message envoyé",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "e-mail du reçu de paiement : le seul aperçu d'e-mail de facture dessiné est celui du premier envoi"
+  },
+  {
+   "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "index": 34,
+   "libelle": "Encaisser",
+   "cible": "E7.6-facture-encaisser-refuse-sept-jours",
+   "raison": "la fenêtre « Encaisser » ; la facture dessinée est celle d'un devis signé hors de l'établissement : autres données"
+  },
+  {
+   "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E7.6-fiche-facture-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "index": 43,
+   "libelle": "Envoyer",
+   "cible": "E7.6-fiche-facture-envois",
+   "raison": "l'e-mail envoyé : la fiche du document avec sa section « Envois »"
+  },
+  {
+   "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "index": 44,
+   "libelle": "Annuler",
+   "cible": "E7.6-fiche-facture-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.6-facture-envoyer-prefere-le-papier",
+   "index": 33,
+   "libelle": "Encaisser",
+   "cible": "E7.6-facture-encaisser-refuse-sept-jours",
+   "raison": "la fenêtre « Encaisser » ; la facture dessinée est celle d'un devis signé hors de l'établissement : autres données"
+  },
+  {
+   "page": "E7.6-facture-envoyer-prefere-le-papier",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E7.6-fiche-facture-devis-signe-hors-etablissement",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.6-facture-envoyer-prefere-le-papier",
+   "index": 39,
+   "libelle": "Envoyer",
+   "cible": "E7.6-fiche-facture-envois",
+   "raison": "l'e-mail envoyé : la fiche du document avec sa section « Envois »"
+  },
+  {
+   "page": "E7.6-facture-envoyer-prefere-le-papier",
+   "index": 40,
+   "libelle": "Annuler",
+   "cible": "E7.6-fiche-facture-devis-signe-hors-etablissement",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.7-avoir-envoyer-par-e-mail",
+   "index": 37,
+   "libelle": "Envoyer",
+   "cible": "E7.7-fiche-avoir-envois",
+   "raison": "l'e-mail envoyé : la fiche du document avec sa section « Envois »"
+  },
+  {
+   "page": "E7.7-avoir-prefere-le-papier",
+   "index": 37,
+   "libelle": "Envoyer",
+   "cible": "E7.7-fiche-avoir-envois",
+   "raison": "l'e-mail envoyé : la fiche du document avec sa section « Envois »"
+  },
+  {
+   "page": "E7.8-creer-facture-livraison-enlevee-par-le-client",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "N7.4-preuves-intracommunautaire-incomplete",
+   "raison": "la facture créée : sa fiche (autres données que le formulaire)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 35,
+   "libelle": "Nouveau devis",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le formulaire « Créer Devis » (même compte)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "E7.1-devis-colonne-envoi",
+   "raison": "devis accepté à transformer en facture : la liste des devis (filtre non dessiné)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 58,
+   "libelle": "TK-MTR-2027-008192",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 59,
+   "libelle": "TK-MTR-2027-008191",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 60,
+   "libelle": "TK-MTR-2027-008190",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 61,
+   "libelle": "TK-MTR-2027-008189",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 62,
+   "libelle": "TK-MTR-2027-008188",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 63,
+   "libelle": "TK-MTR-2027-008187",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-a-faire",
+   "index": 64,
+   "libelle": "FAC-MTR-2027-000391",
+   "cible": "N7.4-preuves-intracommunautaire-incomplete",
+   "raison": "une facture des dernières ventes : la fiche d'une facture (autres données ; la fiche dessinée la plus proche porte la section « Preuves »)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 35,
+   "libelle": "Nouveau devis",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le formulaire « Créer Devis » (même compte)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "E7.1-devis-colonne-envoi",
+   "raison": "devis accepté à transformer en facture : la liste des devis (filtre non dessiné)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 56,
+   "libelle": "TK-MTR-2027-008192",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 57,
+   "libelle": "TK-MTR-2027-008191",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 58,
+   "libelle": "TK-MTR-2027-008190",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 59,
+   "libelle": "TK-MTR-2027-008189",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 60,
+   "libelle": "TK-MTR-2027-008188",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 61,
+   "libelle": "TK-MTR-2027-008187",
+   "cible": "N7.6-detaxe-aucun-bordereau",
+   "raison": "un ticket des dernières ventes : la fiche d'un ticket (dessinée pour un ticket à détaxe)"
+  },
+  {
+   "page": "E7.9-a-faire-rendre-ce-qui-a-ete-recu",
+   "index": 62,
+   "libelle": "FAC-MTR-2027-000391",
+   "cible": "N7.4-preuves-intracommunautaire-incomplete",
+   "raison": "une facture des dernières ventes : la fiche d'une facture (autres données ; la fiche dessinée la plus proche porte la section « Preuves »)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-de-la-societe-a-faire",
+   "index": 32,
+   "libelle": "Voir",
+   "cible": "N7.5-preuves-et-visas-a-suivre",
+   "raison": "ventes exonérées en attente de preuve ou de visa : la page « Preuves et visas à suivre » (dessinée pour l'établissement de Montreuil)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-de-la-societe-a-faire",
+   "index": 47,
+   "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €)",
+   "cible": "E7.9-tableau-de-bord-a-faire",
+   "raison": "carte d'un établissement : le tableau de bord d'un établissement (autre compte d'exemple du même côté)"
+  },
+  {
+   "page": "E7.9-tableau-de-bord-de-la-societe-a-faire",
+   "index": 49,
+   "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €)",
+   "cible": "E7.9-tableau-de-bord-a-faire",
+   "raison": "carte de l'établissement de Montreuil : son tableau de bord (autre compte d'exemple du même côté)"
+  },
+  {
+   "page": "E7.2-devis-noter-le-refus",
+   "index": 35,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "E7.2-devis-noter-le-refus",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "E7.2-devis-noter-le-refus",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "F7.1-creer-devis-natures-et-mentions",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "F7.1-creer-devis-natures-et-mentions",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le devis créé puis un formulaire vierge : le formulaire « Créer Devis »"
+  },
+  {
+   "page": "F7.1-creer-facture-natures-et-mentions",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F7.7-fiche-facture-nature-de-l-operation",
+   "raison": "la facture créée : sa fiche (autres données que le formulaire)"
+  },
+  {
+   "page": "F7.2-creer-facture-pays-ou-territoire",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F7.7-fiche-facture-nature-de-l-operation",
+   "raison": "la facture créée : sa fiche (autres données que le formulaire)"
+  },
+  {
+   "page": "F7.3-creer-devis-depannage-gratuit",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "F7.3-creer-devis-depannage-gratuit",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le devis créé puis un formulaire vierge : le formulaire « Créer Devis »"
+  },
+  {
+   "page": "F7.3-creer-devis-depannage-payant",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "F7.3-creer-devis-depannage-payant",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le devis créé puis un formulaire vierge : le formulaire « Créer Devis »"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation",
+   "index": 35,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation",
+   "index": 40,
+   "libelle": "Noter l’acceptation",
+   "cible": "E7.2-fiche-devis-accepte-envois",
+   "raison": "l'acceptation notée : la fiche d'un devis accepté (autres données)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation",
+   "index": 41,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-hors-etablissement",
+   "index": 34,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-hors-etablissement",
+   "index": 36,
+   "libelle": "Noter le refus",
+   "cible": "E7.2-devis-noter-le-refus",
+   "raison": "la fenêtre « Noter le refus » (une autre variante de la fenêtre « Noter l'acceptation » est ouverte ici)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-hors-etablissement",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-hors-etablissement",
+   "index": 38,
+   "libelle": "Noter l’acceptation",
+   "cible": "E7.2-fiche-devis-accepte-retractation",
+   "raison": "devis signé hors de l'établissement noté accepté : la fiche du devis accepté avec son délai de rétractation (autres données)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-hors-etablissement",
+   "index": 39,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-validite-passee",
+   "index": 34,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-validite-passee",
+   "index": 36,
+   "libelle": "Noter le refus",
+   "cible": "E7.2-devis-noter-le-refus",
+   "raison": "la fenêtre « Noter le refus » (une autre variante de la fenêtre « Noter l'acceptation » est ouverte ici)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-validite-passee",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-validite-passee",
+   "index": 39,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-plus-de-1500",
+   "index": 34,
+   "libelle": "Renvoyer par e-mail",
+   "cible": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "raison": "la fenêtre « Envoyer par e-mail » du devis (objet, aperçu, copie)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-plus-de-1500",
+   "index": 36,
+   "libelle": "Noter le refus",
+   "cible": "E7.2-devis-noter-le-refus",
+   "raison": "la fenêtre « Noter le refus » (une autre variante de la fenêtre « Noter l'acceptation » est ouverte ici)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-plus-de-1500",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Fermer » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-plus-de-1500",
+   "index": 38,
+   "libelle": "Noter l’acceptation",
+   "cible": "E7.2-fiche-devis-accepte-envois",
+   "raison": "avertissement lu, l'acceptation est notée : la fiche d'un devis accepté (autres données)"
+  },
+  {
+   "page": "F7.4-devis-noter-l-acceptation-plus-de-1500",
+   "index": 39,
+   "libelle": "Annuler",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "« Annuler » de la fenêtre : la page sous la fenêtre, état le plus proche dessiné (le fond sans fenêtre n'a pas sa page)"
+  },
+  {
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 30,
+   "libelle": "Aperçu",
+   "cible": "N7.3-modele-relance-particulier",
+   "raison": "aperçu de l'e-mail de relance : la fenêtre « relance à un particulier »"
+  },
+  {
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 31,
+   "libelle": "Aperçu",
+   "cible": "N7.3-modele-relance-particulier",
+   "raison": "aperçu de l'e-mail de relance : la fenêtre « relance à un particulier »"
+  },
+  {
+   "page": "N7.5-relances-vu-observateur-etablissement-c-morel-le",
+   "index": 32,
+   "libelle": "Aperçu",
+   "cible": "N7.3-modele-relance-particulier",
+   "raison": "aperçu de l'e-mail de relance : la fenêtre « relance à un particulier »"
+  },
+  {
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 40,
+   "libelle": "Voir AV-MTR-2027-000035",
+   "cible": "E7.7-fiche-avoir-retractation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 41,
+   "libelle": "Voir AV-MTR-2027-000034",
+   "cible": "E7.7-fiche-avoir-retractation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-avoirs-vu-observateur-etablissement-c-morel-lect",
+   "index": 42,
+   "libelle": "Voir AV-MTR-2027-000033",
+   "cible": "E7.7-fiche-avoir-retractation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 35,
+   "libelle": "Factures 12",
+   "cible": "E7.4-factures-et-devis-validite-et-conditions",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 36,
+   "libelle": "Tickets 860",
+   "cible": "N7.6-detaxe-bordereau-note",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 47,
+   "libelle": "Voir TK-MTR-2027-008192",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 48,
+   "libelle": "Voir TK-MTR-2027-008191",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 49,
+   "libelle": "Voir TK-MTR-2027-008190",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 50,
+   "libelle": "Voir TK-MTR-2027-008189",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 51,
+   "libelle": "Voir TK-MTR-2027-008188",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-factures-vu-observateur-etablissement-c-morel-le",
+   "index": 52,
+   "libelle": "Voir TK-MTR-2027-008187",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 35,
+   "libelle": "TK-MTR-2027-008192",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 36,
+   "libelle": "TK-MTR-2027-008191",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 37,
+   "libelle": "TK-MTR-2027-008190",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 38,
+   "libelle": "TK-MTR-2027-008189",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 39,
+   "libelle": "TK-MTR-2027-008188",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N7.5-tableau-bord-etablissement-vu-observateur-etabli",
+   "index": 40,
+   "libelle": "TK-MTR-2027-008187",
+   "cible": "N7.3-modele-envoi-d-une-facture",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F7.7-fiche-facture-nature-de-l-operation",
+   "index": 34,
+   "libelle": "Envoyer par e-mail",
+   "cible": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+   "raison": "la fenêtre « Envoyer par e-mail » d'une facture (premier envoi à un client) ; autre facture que celle dessinée"
+  },
+  {
+   "page": "F7.8-devis-tuile-a-relancer",
+   "index": 33,
+   "libelle": "Nouveau devis N",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le formulaire « Créer Devis » (même compte)"
+  },
+  {
+   "page": "F7.8-devis-tuile-a-relancer",
+   "index": 44,
+   "libelle": "Voir DEV-MTR-2027-000082",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé qui remplace le DEV-…074 : fiche d'un devis envoyé (dessinée pour DEV-…074)"
+  },
+  {
+   "page": "F7.8-devis-tuile-a-relancer",
+   "index": 45,
+   "libelle": "Voir DEV-MTR-2027-000074",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis remplacé : la fiche d'un devis envoyé (dessinée pour DEV-…074, avec ses envois)"
+  },
+  {
+   "page": "F7.8-devis-tuile-a-relancer",
+   "index": 47,
+   "libelle": "Voir DEV-MTR-2027-000072",
+   "cible": "E7.2-fiche-devis-envoye-envois",
+   "raison": "devis envoyé à Opérateur Mobile Exemple : la fiche d'un devis envoyé (autres données)"
+  },
+  {
+   "page": "F7.10-creer-devis-natures-par-territoire",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "E7.2-fiche-devis-brouillon",
+   "raison": "le devis créé : sa fiche de brouillon (autre client et autres lignes que ceux du formulaire)"
+  },
+  {
+   "page": "F7.10-creer-devis-natures-par-territoire",
+   "index": 40,
+   "libelle": "Créer & Ajouter un autre",
+   "cible": "E7.3-creer-devis-particulier-execution-et-validite",
+   "raison": "le devis créé puis un formulaire vierge : le formulaire « Créer Devis »"
+  }
+ ]
+}

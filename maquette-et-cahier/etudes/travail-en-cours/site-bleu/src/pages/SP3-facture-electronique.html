@@ -1,0 +1,48 @@
+Facture électronique | Vos factures électroniques reçues et émises par une plateforme agréée, à l’adresse de chacun de vos établissements.
+<style>
+.route{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(40px,.45fr) auto minmax(40px,.45fr) minmax(0,1.25fr);align-items:center;margin-top:clamp(40px,5vw,66px)}
+.route .trait{height:6px;background:var(--soleil);position:relative}.route .trait::after{content:"";position:absolute;right:-2px;top:50%;width:16px;height:16px;border:solid var(--soleil);border-width:6px 6px 0 0;translate:0 -50%;rotate:45deg}
+.noeud{width:clamp(150px,16vw,196px);aspect-ratio:1;border-radius:50%;background:#1e1b4b;color:#fff;display:grid;place-content:center;justify-items:center;text-align:center;gap:8px;font:740 19px/1.15 var(--titre);padding:18px}.noeud svg{width:38px;height:38px;color:var(--soleil)}
+.route .adresses li{display:flex;align-items:center;gap:12px;padding:11px 12px;border-radius:14px;color:#55537a}.route .adresses li b{color:#15133b;display:block;font-weight:660}.route .adresses li>svg{flex:none;width:24px;height:24px;color:#a5a3cf}.route .adresses .ici{background:#e0e7ff}.route .adresses .ici>svg{color:#4f46e5}.route .adresses .puce{margin-left:auto}
+.concerne{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:28px 70px;align-items:center}.concerne fieldset{border:0;padding:0;margin:0;display:grid;gap:12px}.concerne label{display:flex;align-items:center;gap:14px;padding:19px 22px;border-radius:18px;background:var(--surface);box-shadow:inset 0 0 0 2px var(--bord);color:var(--encre);font-weight:640;font-size:18px;cursor:pointer}.concerne label:has(:checked){box-shadow:inset 0 0 0 3px var(--bleu)}.concerne label:has(:focus-visible){outline:3px solid var(--soleil);outline-offset:3px}.concerne input{width:22px;height:22px;accent-color:var(--bleu);margin:0}
+.concerne .rep{display:none;border-radius:18px;padding:19px 22px;background:var(--bleu);color:#fff;font-weight:540}.concerne:has(#c-oui:checked) .r-oui,.concerne:has(#c-non:checked) .r-non{display:block}.concerne .rep a{color:#fff}
+.deux-dates{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:44px}.deux-dates>li{border-radius:28px;background:#2a2766;padding:clamp(26px,3.2vw,44px);display:grid;gap:12px;align-content:start}.deux-dates time{font:800 clamp(30px,3.9vw,50px)/1.02 var(--titre);letter-spacing:-.03em;color:var(--soleil);display:block;margin-bottom:8px}.deux-dates h3{color:#fff}.deux-dates .plus-tard{background:var(--bleu);color:#eef0ff}
+.rond-seul svg{width:64px;height:64px;padding:15px;border-radius:19px;background:var(--bleu);color:#fff;margin-bottom:18px}
+.attri{margin:auto clamp(24px,2.9vw,38px) clamp(24px,2.9vw,38px)}.attri .rang{padding:11px 0}
+.mots{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:40px}.mots div{border-top:4px solid var(--bleu);padding-top:18px}.mots dt{font:740 22px/1.15 var(--titre);color:var(--encre);margin-bottom:8px}.mots dd{margin:0}
+@media (max-width:1000px){.route{grid-template-columns:minmax(0,1fr);justify-items:center}.route>.feuille{width:100%;max-width:520px}.route .trait{width:6px;height:44px}.route .trait::after{right:50%;top:auto;bottom:0;translate:50% 0;rotate:135deg}.concerne,.deux-dates,.mots{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="haut page"><div class="cadre">
+<h1 style="max-width:20ch">Vos factures électroniques, reçues et émises pour vous</h1>
+<p>Vous connectez la plateforme agréée une seule fois. Chaque établissement a ensuite son adresse, et chaque facture arrive au bon endroit.</p>
+<div class="route">
+<div class="feuille"><div class="t"><span>Distrimobile France</span><span class="puce vide">Facture</span></div><div class="rang"><b>Chargeur USB-C 20 W</b><em>100 × 5,50 €</em></div><div class="rang"><b>Total hors taxes</b><em>550,00 €</em></div><small>Pour : Montreuil · Croix-de-Chavaux</small></div>
+<div class="trait" aria-hidden="true"></div>
+<div class="noeud">[[i:nuage]]<span>Plateforme agréée</span></div>
+<div class="trait" aria-hidden="true"></div>
+<div class="feuille"><div class="t"><span>Vos établissements</span></div><ul class="adresses"><li class="ici">[[i:boutique]]<span><b>Montreuil · Croix-de-Chavaux</b>Revente d’articles</span><span class="puce or">Reçue</span></li><li>[[i:couvert]]<span><b>Lyon · Presqu’île</b>Restauration</span></li><li>[[i:lit]]<span><b>Vannes · Hôtel du Golfe</b>Hébergement</span></li></ul></div>
+</div></div></section>
+
+<section class="bande teinte" id="concerne"><div class="cadre concerne"><div><h2>Suis-je concerné ?</h2><p class="chapeau">Avez-vous un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion ?</p></div>
+<fieldset><legend class="cache">Vos établissements</legend><label><input type="radio" name="c" id="c-oui">Oui, au moins un</label><label><input type="radio" name="c" id="c-non">Non, seulement ailleurs</label>
+<p class="rep r-oui">Oui, la loi vous concerne : vous devez déjà pouvoir recevoir vos factures électroniques, et PILIQI les reçoit pour chacun de ces établissements.</p><p class="rep r-non">Cette obligation ne vous concerne pas. PILIQI reçoit quand même les factures électroniques qu’on vous adresse.</p></fieldset></div></section>
+
+<section class="bande nuit" id="loi"><div class="cadre"><h2>Deux dates, et PILIQI est prêt pour les deux</h2>
+<ul class="deux-dates"><li><time datetime="2026-09-01">1er septembre 2026</time><h3>Recevoir</h3><p>Toute entreprise qui a un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion doit pouvoir recevoir des factures électroniques.</p><p>Les grandes entreprises et les entreprises de taille intermédiaire émettent aussi depuis ce jour.</p></li>
+<li class="plus-tard"><time datetime="2027-09-01">1er septembre 2027</time><h3>Émettre</h3><p>Les PME et les microentreprises émettent elles aussi leurs factures électroniques par une plateforme agréée.</p><p>Dans PILIQI, vous émettez votre facture comme d’habitude : elle part par ce chemin.</p></li></ul></div></section>
+
+<section class="bande" id="fait"><div class="cadre">
+<div class="titre-section"><h2>Ce que PILIQI fait à votre place</h2></div>
+<div class="mosaique">
+<article class="piece l7 plein"><div><h3>L’e-reporting part de lui-même</h3><p>Ventes aux particuliers de chaque journée, encaissements de vos services, ventes à des professionnels établis hors de France. À la clôture du jour, vous lisez en français ce qui sera déclaré.</p></div><div class="vue"><div class="ecran">[[img:ereporting|1800|1125|L’e-reporting d’un établissement : chaque journée déposée à la plateforme agréée]]</div></div></article>
+<article class="piece l5"><div><h3>Aucune facture ne se perd</h3><p>Elle va d’elle-même au bon établissement. Quand le destinataire n’est pas certain, elle attend dans « À attribuer » et le propriétaire est prévenu.</p></div><div class="feuille attri"><div class="t"><span>À attribuer</span><span class="puce or">1</span></div><div class="rang"><span><b>Facture reçue le 02/12/2027</b><small>Établissement à choisir</small></span><span class="faux-bouton">Attribuer</span></div></div></article>
+<article class="piece l5"><div><div class="rond-seul">[[i:eclair]]</div><h3>Une panne ne double rien</h3><p>Une transmission coupée reprend d’elle-même, sans jamais déposer deux fois la même facture.</p></div></article>
+<article class="piece l7 plein" style="background:#312e81"><div><h3>La facture reçue devient un achat</h3><p>Une facture de marchandises s’importe en brouillon. Vous vérifiez, vous validez, le stock se remplit.</p><a class="fleche" style="color:#fff" href="SP2-ce-que-fait-piliqi.html#recue">La suite, du stock à la TVA[[i:droite]]</a></div><div class="vue"><div class="ecran">[[img:recue|2000|1274|Une facture reçue d’un fournisseur, devenue un brouillon d’achat]]</div></div></article>
+</div></div></section>
+
+<section class="bande serre" id="vous"><div class="cadre"><div class="franc"><h2>Ce qui reste à votre main</h2><ul><li>[[i:courrier]]<span>Une facture à un client public se dépose sur Chorus Pro. PILIQI vous le dit au moment de l’émettre.</span></li><li>[[i:non]]<span>Un établissement de Guyane, de Mayotte, de Saint-Martin, de Saint-Barthélemy ou de Saint-Pierre-et-Miquelon ne transmet pas ses ventes : il remet ses factures à ses clients.</span></li></ul></div></div></section>
+
+<section class="bande teinte" id="mots"><div class="cadre"><h2>Trois mots à connaître</h2>
+<dl class="mots"><div><dt>Plateforme agréée</dt><dd>Le service, agréé par l’administration, par lequel passent l’émission et la réception de vos factures électroniques.</dd></div><div><dt>Factur-X</dt><dd>Le format du fichier de facture que PILIQI envoie à la plateforme agréée.</dd></div><div><dt>E-reporting</dt><dd>La déclaration à l’administration de ce qui n’est pas une facture électronique : ventes aux particuliers, encaissements de services, ventes à des professionnels établis hors de France.</dd></div></dl>
+<p class="note" style="margin-top:36px;max-width:78ch">La plateforme agréée de PILIQI est SUPER PDP. Vous le vérifiez sur <a href="https://www.impots.gouv.fr/je-consulte-la-liste-des-plateformes-agreees" rel="noopener">la liste officielle d’impots.gouv.fr</a>.</p></div></section>
+[[appel:Commencez par 14 jours gratuits|Sans carte bancaire et sans engagement. Dès votre inscription, la démonstration du logiciel vous montre en détail comment il fonctionne, et vous préparez votre espace.]]

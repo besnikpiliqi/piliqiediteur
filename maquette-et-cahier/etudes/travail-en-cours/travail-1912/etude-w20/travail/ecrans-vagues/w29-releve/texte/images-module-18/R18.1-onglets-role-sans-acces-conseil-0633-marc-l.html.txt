@@ -1,0 +1,53 @@
+Conseil et IS · 0633 · Marc L. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Conseil et IS · 0633 · Marc L. · page refusée : l'onglet « Conseil et IS » du dossier 0633 Lebrun Mobile, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client (missions-du-cabinet.md l. 15).
+Ajout · « Cette page n'est pas ouverte à votre compte. » : à un rôle qui ne lit pas la mission, la page ne dit que cette phrase, sans rien lire du client (missions-du-cabinet.md l. 15 ; ecrans.md l. 71).
+Ajout · « Conseil et IS » ne s'ouvre qu'aux rôles qui tiennent la comptabilité du dossier : signataire, chef de mission, collaborateur comptable et assistant (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 et l. 42).
+Ajout · La ligne « Votre rôle dans ce dossier » (equipe-du-cabinet.md l. 48).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+ML Marc L. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Lié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Juriste tient la vie sociale : décisions, distributions, formalités
+Cette page n'est pas ouverte à votre compte.

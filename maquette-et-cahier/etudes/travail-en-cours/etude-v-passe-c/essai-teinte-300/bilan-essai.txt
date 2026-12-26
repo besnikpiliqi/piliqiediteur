@@ -1,0 +1,24 @@
+essai de la passe C : 10 pages ; alertes « contraste » après la passe : 0 ; alertes nouvelles d’une autre sorte : 0 ; pages sans rapport de capture : 0 []
+images-module-04/F4.11-client-numero-xi-et-grece.html : contraste 4 → 0 ; autres alertes 2 → 2
+    avant  [light 1280] contraste : 4.32 « Ses identifiants et son adresse dès la c » SMALL
+    avant  [light 390] contraste : 4.32 « Ses identifiants et son adresse dès la c » SMALL
+    avant  [dark 1280] contraste : 3.67 « * » req ; 3.67 « * » req ; 3.67 « * » req
+    avant  [dark 390] contraste : 3.67 « * » req ; 3.67 « * » req ; 3.67 « * » req
+images-module-04/F4.7-client-modifier-selon-l-autorisation.html : contraste 2 → 0 ; autres alertes 2 → 2
+    avant  [dark 1280] contraste : 3.20 « Synthèse » on ; 2.82 « compta@sasnettoyagepr.example » A
+    avant  [dark 390] contraste : 3.20 « Synthèse » on ; 2.82 « compta@sasnettoyagepr.example » A
+images-module-06/F6.6-paiement-tous-les-clients.html : contraste 2 → 0 ; autres alertes 2 → 2
+    avant  [dark 1280] contraste : 3.67 « * » SUP
+    avant  [dark 390] contraste : 3.67 « * » SUP
+images-module-07/F7.9-factures-et-devis-delai-fin-de-mois-trop-long.html : contraste 0 → 0 ; autres alertes 2 → 2
+images-module-08/C8.7-sejour-refuse-sans-motif.html : contraste 0 → 0 ; autres alertes 0 → 0
+images-module-19/N19.7-import-inventaire-apercu.html : contraste 1 → 0 ; autres alertes 0 → 0
+    avant  [dark 1280] contraste : 4.23 « Référence déjà sur un produit de l’établ » apercu__raison ; 4.23 « Code-barres déjà sur un produit de l’éta » apercu__raison
+images-module-1d/images-module-04-E4.8-nouveau-fournisseur-siren-de-la-societe.html : contraste 0 → 0 ; autres alertes 2 → 2
+images-module-1d/images-module-23-N23.1-versements.html : contraste 0 → 0 ; autres alertes 4 → 4
+images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html : contraste 0 → 0 ; autres alertes 0 → 0
+images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html : contraste 4 → 0 ; autres alertes 2 → 2
+    avant  [light 1280] contraste : 3.77 « D’où viennent ces informations ? » SUMMARY ; 3.77 « Nouveau rachat » b p ; 4.39 « 24 » n ; 4.39 « 0 » n
+    avant  [light 390] contraste : 3.77 « D’où viennent ces informations ? » SUMMARY ; 3.77 « Nouveau rachat » b p ; 4.39 « 24 » n ; 4.39 « 0 » n
+    avant  [dark 1280] contraste : 1.05 « Lyon 3e · Guillotière » B ; 2.41 « 24 lignes » SMALL
+    avant  [dark 390] contraste : 1.05 « Lyon 3e · Guillotière » B ; 2.41 « 24 lignes » SMALL

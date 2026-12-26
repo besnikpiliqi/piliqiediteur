@@ -1,0 +1,177 @@
+Grand livre du compte 411 (PDF) · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Grand livre · PDF du compte 411 : le PDF produit par « Télécharger » dans la fenêtre du grand livre, lu dans une fenêtre : solde d'ouverture, lignes, totaux de la période, centralisation par mois (comptabilite.md l. 35).
+Ajout · le grand livre s'édite en PDF, chaque journal centralisé par mois et par compte ; la centralisation est une édition, jamais une écriture (comptabilite.md l. 35).
+Ajout · solde d'ouverture de la période, lignes et totaux (comptabilite.md l. 36).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Grand livre
+Télécharger (PDF) CSV XLSX
+Compte et période
+Compte
+[CHAMP 411]
+Clients
+Compte auxiliaire facultatif
+[CHAMP OPEX · Opérateur Mobile Exemple]
+Du
+[CHAMP 01/11/2027]
+Au
+[CHAMP 03/12/2027]
+Établissement
+Toute la société
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+411 · Clients
+i
+Le solde d'ouverture est celui de la veille du premier jour de la période, à-nouveaux compris ; la lettre est celle du lettrage du compte.
+Date
+Numéro
+Pièce
+Libellé
+Débit
+Crédit
+Solde
+Lettre
+Solde d'ouverture
+1 409,20 D
+02/11/2027
+VT-PAR 000302
+FAC-PAR-2027-000301
+Facture FAC-PAR-2027-000301 · Opérateur Mobile Exemple
+3 000,00
+–
+4 409,20 D
+–
+04/11/2027
+VT-VIN 000244
+FAC-VIN-2027-000243
+Facture FAC-VIN-2027-000243 · Opérateur Mobile Exemple
+205,25
+–
+4 614,45 D
+EA
+04/11/2027
+CA-CB-VIN 000057
+PAI-VIN-2027-000236
+Paiement de FAC-VIN-2027-000236 par carte bancaire · Opérateur Mobile Exemple
+–
+56,00
+4 558,45 D
+DX
+05/11/2027
+VT-PAR 000305
+FAC-PAR-2027-000304
+Facture FAC-PAR-2027-000304 · Opérateur Mobile Exemple
+172,72
+–
+4 731,17 D
+DZ
+10/11/2027
+VT-PAR 000309
+FAC-PAR-2027-000308
+Facture FAC-PAR-2027-000308 · Opérateur Mobile Exemple
+263,59
+–
+4 994,76 D
+DY
+12/11/2027
+VT-PAR 000311
+FAC-PAR-2027-000310
+Facture FAC-PAR-2027-000310 · Opérateur Mobile Exemple
+361,24
+–
+5 356,00 D
+EF
+Totaux de la période
+5 508,79
+2 564,79
+4 353,20 D
+Lignes 1 à 6 sur 24 · les totaux sont ceux de toute la période, la page ne montre qu'une partie des lignes.
+Grand livre · 411 Clients
+Opérateur Mobile Exemple · du 01/11/2027 au 03/12/2027 · PDF
+SAS Mobile Express SIREN 005 569 900 · toute la société
+Grand livre Du 01/11/2027 au 03/12/2027
+411 · Clients
+Compte auxiliaire OPEX · Opérateur Mobile Exemple · centralisé par mois
+Date
+Numéro
+Pièce
+Libellé
+Débit
+Crédit
+Solde
+Lettre
+Solde d'ouverture
+1 409,20 D
+02/11/2027
+VT-PAR 000302
+FAC-PAR-2027-000301
+Facture FAC-PAR-2027-000301 · Opérateur Mobile Exemple
+3 000,00
+4 409,20 D
+04/11/2027
+VT-VIN 000244
+FAC-VIN-2027-000243
+Facture FAC-VIN-2027-000243 · Opérateur Mobile Exemple
+205,25
+4 614,45 D
+EA
+04/11/2027
+CA-CB-VIN 000057
+PAI-VIN-2027-000236
+Paiement de FAC-VIN-2027-000236 par carte bancaire · Opérateur Mobile Exemple
+56,00
+4 558,45 D
+DX
+05/11/2027
+VT-PAR 000305
+FAC-PAR-2027-000304
+Facture FAC-PAR-2027-000304 · Opérateur Mobile Exemple
+172,72
+4 731,17 D
+DZ
+10/11/2027
+VT-PAR 000309
+FAC-PAR-2027-000308
+Facture FAC-PAR-2027-000308 · Opérateur Mobile Exemple
+263,59
+4 994,76 D
+DY
+12/11/2027
+VT-PAR 000311
+FAC-PAR-2027-000310
+Facture FAC-PAR-2027-000310 · Opérateur Mobile Exemple
+361,24
+5 356,00 D
+EF
+Totaux de la période
+5 508,79
+2 564,79
+4 353,20 D
+Lignes 1 à 6 sur 24 · les totaux sont ceux de toute la période · page 1 · Édition tirée des écritures validées : la centralisation par mois n'est pas une écriture.
+Fermer

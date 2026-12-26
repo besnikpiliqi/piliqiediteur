@@ -1,0 +1,2 @@
+const { chromium } = require('playwright');
+(async()=>{const b=await chromium.launch();for(const f of process.argv.slice(2)){const p=await b.newPage({viewport:{width:1280,height:900}});await p.goto('file://'+f);await p.waitForTimeout(200);const el=await p.$('main')||await p.$('#app');const n=f.split('/').pop().replace('.html','');await el.screenshot({path:__dirname+'/pages/1d__'+n+'.png'});console.log(n, await p.evaluate(()=>(document.querySelector('main')||document.body).innerText.replace(/\s+/g,' ').slice(0,500)));await p.close();}await b.close();})();

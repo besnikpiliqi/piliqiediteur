@@ -1,0 +1,76 @@
+Attestation de l'éditeur : version majeure et signataire
+Annotation de maquette · ne se code pas
+Ajout · Attestation de l'éditeur d'un établissement, vue par S. Haddad, propriétaire : la version majeure, la date d'acquisition, le représentant légal qui l'établit, la liste des attestations. Écran de la partie 6 (N6.7, de Claude).
+Ajout · « Version majeure : 1 (versions 1.x) », « Date d'acquisition », « Établie par [nom], représentant légal de [éditeur] » (administration-de-l-editeur.md l. 64).
+Ajout · la liste des attestations de l'établissement, une par version majeure, l'ancienne téléchargeable (administration-de-l-editeur.md l. 64).
+Écran touché · N6.7 (partie 6, de Claude) : « Version de PILIQI 1.4.0 » devient une ligne fausse sous la règle d'aujourd'hui ; sa correction est dans F25.10.
+D7 · une attestation par établissement et par version majeure, au nom du représentant légal de l'éditeur (administration-de-l-editeur.md l. 64).
+Données fixes · date d'acquisition d'exemple ; « Version majeure 2 » montrée « À venir ».
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Attestation
+Attestation de la caisse sécurisée
+Attestation individuelle de l'éditeur
+Établissement Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Version de PILIQI 1.4.0
+Établie le 15/01/2027
+Version majeure 1 (versions 1.x)
+Date d'acquisition 12/03/2027
+Établie par [nom], représentant légal de [Dénomination de l'éditeur]
+Télécharger l'attestation (PDF)
+Attestations de cet établissement
+Version majeure
+Date d'acquisition
+Établie le
+2 (versions 2.x)
+–
+À venir
+1 (versions 1.x)
+12/03/2027
+15/01/2027
+Télécharger l'attestation (PDF)
+Volet 2 · signature du représentant légal
+Signataire S. Haddad, représentant légal
+État À signer
+Votre mot de passe
+[CHAMP ]
+Il est redemandé pour signer.
+Signer le volet 2
+Ce que dit la loi
+L'obligation de la caisse sécurisée est celle de l'art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve par l'attestation est celle des art. 286, I, 3° bis et 1770 duodecies du CGI, dans leur rédaction issue de la loi n° 2026-103 du 19/02/2026 et, pour l'art. 286, de la loi n° 2026-534 du 25/06/2026.

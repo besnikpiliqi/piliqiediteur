@@ -1,0 +1,69 @@
+Nouveau service
+Annotation de maquette · ne se code pas
+Ajout · E4.6 · Le formulaire d'un service vu par un compte qui n'a pas « Accorder des remises et fixer le prix d'un service » : le prix de référence se lit sans se changer ; l'aide des frais accessoires dit les plusieurs taux.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · décision de l'éditeur du 10/12/2026 : « Services : modifier » règle le service, « Remises et prix » son prix de référence.
+Q4.7 , choix par défaut a : une quantité entière ; le service se vend à l'unité choisie sur sa fiche (« le quart d'heure », « l'heure »), imprimée sur la ligne.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Créer
+Nouveau service
+[CHAMP ]
+Nom * [CHAMP ]
+[CASE cochee] Proposé à la caisse
+Éteint, le service n'est plus proposé aux ventes ; il reste sur ses anciens documents.
+[CASE] Frais de livraison ou accessoires : port, emballage, assurance
+Facturés avec des biens, ils suivent le taux de TVA de ces biens (plusieurs taux : la part de chacun) ; seuls, le taux choisi ici.
+Où ce service est-il taxé ? *
+Règle générale : le siège du client
+Le lieu d'exécution : immeuble, restauration, manifestations, transport de personnes
+Il décide du lieu de la prestation, donc de la TVA. « Travaux dans un logement » n'existe que dans un établissement « Chantiers », « Opération métier » que pour une société dont la profession est déclarée.
+[CASE] Service électronique, de télécommunication ou de radiodiffusion
+Taxé au lieu du client, particulier compris, dans l'Union.
+[CASE] Prestation immatérielle
+Conseil, ingénierie, publicité… : taxée au siège du client professionnel.
+Prix de référence TTC [CHAMP 45,00] € Le prix de référence se règle avec « Accorder des remises et fixer le prix d'un service » : vous le lisez sans le changer.
+TVA % du prix de référence
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+Unité [CHAMP l'heure] L'unité de la quantité, imprimée sur la ligne : « l'heure », « le quart d'heure », « la pièce ».
+Créer
+Annuler

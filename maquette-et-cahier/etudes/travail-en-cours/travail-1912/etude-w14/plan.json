@@ -1,0 +1,2194 @@
+{
+ "source": "/tmp/claude-0/s/776445562285/scratchpad/etude-w14/consignes-w14.md",
+ "sha256": "fc6e6bcf1e3c33560e0b849a53cb0c653c9a04a141e48742b90e6fbad4b99928",
+ "genere_le": "2026-12-20T03:14:26Z",
+ "base": "317abf30",
+ "ordre_des_lots": [
+  "W14a",
+  "W14b"
+ ],
+ "titres_des_lots": {
+  "W14a": "Un écran nouveau, façon nouveau : l'étape 2 de la page publique de l'invitation d'un cabinet, quand la personne a choisi une autre formule que la Complète. Puis la galerie de la partie 13, dont le sommaire ne change pas (il a déjà N13.5).",
+  "W14b": "Quatre écrans nouveaux, façon nouveau : l'« À faire » du propriétaire d'une société validée sans la Complète, dont l'invitation de son cabinet est en attente ; la fenêtre où il la refuse ; la fenêtre « Changer votre formule et vos options » où il prend la Complète, qui fait naître le lien ; la page « Dossiers » du cabinet, qui voit l'invitation en attente. Puis la galerie de la partie 24."
+ },
+ "lots": {
+  "W14a": [
+   {
+    "lot": "W14a",
+    "id": "W14a-1",
+    "titre_section": "L'invitation, étape 2 : votre abonnement commence, sans la Complète",
+    "ligne": 99,
+    "page": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html",
+    "facon": "nouveau",
+    "depart": "images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html",
+    "origine": null,
+    "source": null,
+    "compte": "la personne invitée, pas encore connectée, qui a choisi l'Étendue à l'étape 1.",
+    "title": {
+     "texte": "Invitation de votre cabinet · votre abonnement commence sans la Complète",
+     "ligne": 103
+    },
+    "sans_bande": false,
+    "marques_css": [
+     "marque",
+     "marque--nouveau"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N13.5 · étape 2 de l’invitation avec une autre formule que la Complète, ici l’Étendue : « Accepter l’invitation » valide la société et commence l’abonnement, sans lien ; l’invitation passe « En attente », sans expiration, jusqu’à ce que la société prenne la Complète, que son propriétaire la refuse ou que le cabinet la retire (cabinets.md l. 52 ; abonnements-formules.md l. 28 ; cabinets.md l. 45).",
+      "ligne": 117
+     },
+     {
+      "li": "<b>Changé</b> · « Votre lien avec Cabinet Exemple naît en même temps. » → « Le lien avec un cabinet est dans la Complète : l’invitation de Cabinet Exemple reste en attente, sans date de fin, jusqu’à ce que vous preniez la Complète, que vous la refusiez ou que Cabinet Exemple la retire. » : le lien ne vaut que dans la Complète du client (cabinets.md l. 52 ; cabinets.md l. 97 ; abonnements-formules.md l. 23).",
+      "ligne": 118
+     },
+     {
+      "li": "<b>Changé</b> · « Formule Complète, payée chaque mois » → « Formule Étendue, payée chaque mois », avec la rangée de la formule, le total et la première facture de l’Étendue ; les établissements, les comptes et les factures comptés dès ce jour ne changent pas (abonnements-formules.md l. 19 ; abonnements-formules.md l. 33 ; abonnements.md l. 33).",
+      "ligne": 119
+     },
+     {
+      "li": "<b>Données fixes</b> · Étendue 45,00 € HT + Villeurbanne 20,00 € HT = 65,00 € HT (78,00 € TTC) par mois ; du 06/12 au 31/12, 26 jours sur 31, chaque ligne arrondie une fois : 37,74 € + 16,77 € = 54,51 € HT, TVA 10,90 €, 65,41 € TTC (abonnements.md l. 30 ; abonnements.md l. 45).",
+      "ligne": 120
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "PILIQI · partie 13 · page publique de l’invitation d’un cabinet, étape 2 : votre abonnement commence.",
+      "ligne": 106,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "PILIQI · partie 13 · page publique de l’invitation d’un cabinet, étape 2 : votre abonnement commence, sans la Complète.",
+      "ligne": 106,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre lien avec Cabinet Exemple naît en même temps.",
+      "ligne": 107,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Le lien avec un cabinet est dans la Complète : l’invitation de Cabinet Exemple reste en attente, sans date de fin, jusqu’à ce que vous preniez la Complète, que vous la refusiez ou que Cabinet Exemple la retire.",
+      "ligne": 107,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "En acceptant aujourd’hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, validée sans courrier recommandé : l’invitation de Cabinet Exemple en tient lieu.",
+      "ligne": 107,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Formule Complète, payée chaque mois",
+      "ligne": 109,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Formule Étendue, payée chaque mois",
+      "ligne": 109,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<li><span>Formule Complète</span> <b>79,00 € HT (94,80 € TTC) par mois</b></li>",
+      "ligne": 110,
+      "mode": "un",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<li><span>Formule Étendue</span> <b>45,00 € HT (54,00 € TTC) par mois</b></li>",
+      "ligne": 110,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "present",
+      "texte": "Total",
+      "ligne": 111,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "99,00 € HT (118,80 € TTC) par mois",
+      "ligne": 111,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "65,00 € HT (78,00 € TTC) par mois",
+      "ligne": 111,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Première facture",
+      "ligne": 112,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "01/01/2028, pour les jours du 06/12 au 31/12 : 83,03 € HT (99,64 € TTC)",
+      "ligne": 112,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "01/01/2028, pour les jours du 06/12 au 31/12 : 54,51 € HT (65,41 € TTC)",
+      "ligne": 112,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Établissement en plus · Boulangerie des Quais · Villeurbanne",
+      "ligne": 113,
+      "regle": "texte seul en tête de proposition"
+     },
+     {
+      "quoi": "present",
+      "texte": "Établissements comptés dès ce jour",
+      "ligne": 113,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Comptes comptés dès ce jour",
+      "ligne": 113,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Factures par mois",
+      "ligne": 113,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Ajoutez un moyen de paiement avant le 15/01/2028.",
+      "ligne": 113,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Formule Complète",
+      "ligne": 114,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Accepter l’invitation",
+      "ligne": 115,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Retour",
+      "ligne": 115,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Refuser l’invitation",
+      "ligne": 115,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 103,
+      "texte": "Ajoute `.marque` si elles manquent.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 104,
+      "texte": "Compte : la personne invitée, pas encore connectée, qui a choisi l'Étendue à l'étape 1.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 105,
+      "texte": "(le reste de la page de départ ne change pas)",
+      "mots": "intitulé de l’écran"
+     },
+     {
+      "ligne": 107,
+      "texte": "la phrase d'avant, « En acceptant aujourd’hui, le 06/12/2027, vous devenez propriétaire de SARL Boulangerie des Quais, validée sans courrier recommandé : l’invitation de Cabinet Exemple en tient lieu. », reste.",
+      "mots": "phrase"
+     },
+     {
+      "ligne": 113,
+      "texte": "« Établissement en plus · Boulangerie des Quais · Villeurbanne », « Établissements comptés dès ce jour », « Comptes comptés dès ce jour », « Factures par mois » et « Ajoutez un moyen de paiement avant le 15/01/2028. » restent, avec leurs valeurs.",
+      "mots": "valeurs"
+     },
+     {
+      "ligne": 115,
+      "texte": "Boutons : « Accepter l’invitation » (principal), « Retour » et « Refuser l’invitation » (secondaires) restent.",
+      "mots": "principal secondaires"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W14a",
+    "id": "W14a-2",
+    "titre_section": "Galerie de la partie 13",
+    "ligne": 122,
+    "page": "images-module-13/index.html",
+    "facon": "galerie",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "71 écrans",
+      "ligne": 125,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "72 écrans",
+      "ligne": 125,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "(284 images",
+      "ligne": 125,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "(288 images",
+      "ligne": 125,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "32 écrans nouveaux",
+      "ligne": 125,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "33 écrans nouveaux",
+      "ligne": 125,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "l’abonnement qui commence, et ses trois refus.",
+      "ligne": 126,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "l’abonnement qui commence, avec la Complète ou sans elle, et ses trois refus.",
+      "ligne": 126,
+      "regle": "côté « b » de « a » → « b »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [],
+    "cible_h3": [
+     "sec-N13.5"
+    ],
+    "galerie": {
+     "sommaire": [],
+     "titres": [],
+     "cartes": [
+      {
+       "nom": "N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete",
+       "titre": "Invitation · abonnement sans la Complète",
+       "etiquette": "Nouvel écran",
+       "phrase": "Invitation acceptée avec une autre formule que la Complète : la société est validée sans lien, et l’invitation reste en attente.",
+       "h3": null,
+       "ligne": 127
+      }
+     ],
+     "apres_cartes_de": "N13.5",
+     "avant": {
+      "texte": "Q13.4 · Rappel du secret professionnel — Montré une fois à chaque membre, juste après la mise en service de sa double authentification."
+     },
+     "ligne": 127
+    },
+    "bande_incomplete": false,
+    "marque": null
+   }
+  ],
+  "W14b": [
+   {
+    "lot": "W14b",
+    "id": "W14b-1",
+    "titre_section": "« À faire » du propriétaire : Cabinet Exemple attend votre lien",
+    "ligne": 144,
+    "page": "images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html",
+    "facon": "nouveau",
+    "depart": "images-module-24/N24.12-a-faire-nombre-de-factures.html",
+    "origine": null,
+    "source": null,
+    "compte": "E. Collin, propriétaire de SARL Boulangerie des Quais, dans l'espace de la société (tableau de bord).",
+    "title": {
+     "texte": "À faire : Cabinet Exemple attend votre lien",
+     "ligne": 148
+    },
+    "sans_bande": false,
+    "marques_css": [
+     "marque",
+     "marque--nouveau"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N24.14 · « À faire » du propriétaire, dans l’espace d’une société validée sans la Complète, dont l’invitation de son cabinet est « En attente » : « Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète. », avec « Changer votre formule et vos options » (cabinets.md l. 52 ; tableau-de-bord.md l. 59 ; abonnements-formules.md l. 28).",
+      "ligne": 163
+     },
+     {
+      "li": "<b>Ajout</b> · l’entrée ne se montre qu’au propriétaire, dans l’espace de la société, jamais dans un établissement ; elle s’arrête quand l’invitation prend fin ou devient le lien ; chaque bouton suit la garde de son geste, que seul le propriétaire fait (cabinets.md l. 52 ; cabinets.md l. 59 ; tableau-de-bord.md l. 59 ; abonnements-formules.md l. 43).",
+      "ligne": 164
+     },
+     {
+      "li": "<b>Ajout</b> · « Refuser l’invitation », second bouton de l’entrée : le propriétaire refuse l’invitation depuis son espace (cabinets.md l. 52 ; QW14-1, option a).",
+      "ligne": 165
+     },
+     {
+      "li": "<b>Changé</b> · « Pour information » → « En attente » : l’entrée attend un geste du propriétaire (tableau-de-bord.md l. 24 ; tableau-de-bord.md l. 17 ; QW14-3, option a).",
+      "ligne": 166
+     },
+     {
+      "li": "<b>Retiré</b> · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cabinet » ne sont que dans la Complète, et le menu ne montre que les entrées de la formule en vigueur (abonnements-formules.md l. 30 ; abonnements-formules.md l. 23 ; nouveau-piliqi.md l. 35).",
+      "ligne": 167
+     },
+     {
+      "li": "<b>Données fixes</b> · SARL Boulangerie des Quais, SIREN 004 981 270, invitée par Cabinet Exemple, validée le 06/12/2027 à l’acceptation, avec l’Étendue, payée chaque mois ; son propriétaire, E. Collin, est inventé.",
+      "ligne": 168
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"av av-soc\" title=\"S. Renaud · Propriétaire · SARL Hôtel des Tilleuls\">SR</span><span class=\"who-t\"><b>S. Renaud</b><small>Propriétaire · SARL Hôtel des Tilleuls</small></span>",
+      "ligne": 151,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"av av-soc\" title=\"E. Collin · Propriétaire · SARL Boulangerie des Quais\">EC</span><span class=\"who-t\"><b>E. Collin</b><small>Propriétaire · SARL Boulangerie des Quais</small></span>",
+      "ligne": 151,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"tav\">HO</span><span style=\"min-width:0\"><b>HOTEL DES TILLEULS</b><small>SIREN 002 233 443</small></span>",
+      "ligne": 152,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"tav\">BQ</span><span style=\"min-width:0\"><b>BOULANGERIE DES QUAIS</b><small>SIREN 004 981 270</small></span>",
+      "ligne": 152,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<h1>HOTEL DES TILLEULS</h1>",
+      "ligne": 153,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<h1>BOULANGERIE DES QUAIS</h1>",
+      "ligne": 153,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"av av-soc\" title=\"S. Renaud · Propriétaire · SARL Hôtel des Tilleuls\">SR</span><div class=\"t\"><h2>Bonjour S. Renaud</h2><p>Propriétaire de HOTEL DES TILLEULS</p></div>",
+      "ligne": 154,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"av av-soc\" title=\"E. Collin · Propriétaire · SARL Boulangerie des Quais\">EC</span><div class=\"t\"><h2>Bonjour E. Collin</h2><p>Propriétaire de BOULANGERIE DES QUAIS</p></div>",
+      "ligne": 154,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "parti",
+      "texte": "S. Renaud",
+      "ligne": 155,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "HOTEL DES TILLEULS",
+      "ligne": 155,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Hôtel des Tilleuls",
+      "ligne": 155,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "002 233 443",
+      "ligne": 155,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Cabinet comptable",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Mon cabinet",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Vue d’ensemble",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Messages",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Documents",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Comptabilité",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Déclarations",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Juridique",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Mission et honoraires",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Le dossier vu par le cabinet",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Liaison et partage",
+      "ligne": 156,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "Charges",
+      "ligne": 156,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "TVA",
+      "ligne": 156,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Données personnelles",
+      "ligne": 156,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Intégrations",
+      "ligne": 156,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"ajout ajout--bas\" data-etiquette=\"Ajout\"><div class=\"liste-cartes\">",
+      "ligne": 158,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"liste-cartes\">",
+      "ligne": 158,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"pastille pastille--info\"><span class=\"pastille__point\"></span>Pour information</span>",
+      "ligne": 159,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"pastille pastille--attention\"><span class=\"pastille__point\"></span>En attente</span>",
+      "ligne": 159,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<p class=\"carte-afaire__texte\"><b>Abonnement</b> · 16 factures sur les 20 de votre forfait ce mois-ci.</p><p class=\"carte-afaire__precision\">Au-delà, 0,30 € HT la facture.</p>",
+      "ligne": 160,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<p class=\"carte-afaire__texte\"><b>Abonnement</b> · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète.</p><p class=\"carte-afaire__precision\">Avec la Complète, l’invitation de Cabinet Exemple devient votre lien ; vous pouvez aussi la refuser.</p>",
+      "ligne": 160,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"carte-afaire__actions\"><a class=\"bouton bouton--principal bouton--petit\" href=\"#\">Voir mon abonnement</a><a class=\"bouton bouton--secondaire bouton--petit\" href=\"#\">Prendre plus de factures</a></div>",
+      "ligne": 161,
+      "mode": "un",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"carte-afaire__actions\"><a class=\"bouton bouton--principal bouton--petit\" href=\"#\">Changer votre formule et vos options</a><a class=\"bouton bouton--secondaire bouton--petit\" href=\"#\">Refuser l’invitation</a></div>",
+      "ligne": 161,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Pour information",
+      "mode": "un",
+      "n": 1,
+      "ligne": 166,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "En attente",
+      "ligne": 166,
+      "regle": "ligne « Changé · … » de la bande"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 148,
+      "texte": "Ajoute `.marque` si elles manquent.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 149,
+      "texte": "Compte : E. Collin, propriétaire de SARL Boulangerie des Quais, dans l'espace de la société (tableau de bord).",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 150,
+      "texte": "(le reste de la page de départ ne change pas)",
+      "mots": "intitulé de l’écran"
+     },
+     {
+      "ligne": 156,
+      "texte": "Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Messages », « Documents », « Comptabilité », « Déclarations », « Juridique », « Mission et honoraires », « Le dossier vu par le cabinet » et « Liaison et partage ».",
+      "mots": "neuf entrées"
+     },
+     {
+      "ligne": 156,
+      "texte": "Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent.",
+      "mots": "autres entrées menu comprises"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W14b",
+    "id": "W14b-2",
+    "titre_section": "Fenêtre « Refuser l'invitation », ouverte depuis l'« À faire »",
+    "ligne": 170,
+    "page": "images-module-24/N24.14-refuser-l-invitation-fenetre.html",
+    "facon": "nouveau",
+    "depart": "images-module-24/N24.12-a-faire-nombre-de-factures.html",
+    "origine": null,
+    "source": null,
+    "compte": "E. Collin, propriétaire, comme W14b-1.",
+    "title": {
+     "texte": "Refuser l’invitation de Cabinet Exemple",
+     "ligne": 174
+    },
+    "sans_bande": false,
+    "marques_css": [
+     "marque",
+     "marque--nouveau"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N24.14 · fenêtre « Refuser l’invitation », ouverte par le second bouton de l’entrée « Cabinet Exemple attend votre lien » : le propriétaire seul refuse, depuis son espace, l’invitation « En attente » de son cabinet (cabinets.md l. 52 ; cabinets.md l. 59 ; QW14-1, option a).",
+      "ligne": 199
+     },
+     {
+      "li": "<b>Ajout</b> · la fenêtre montre le cabinet, son inscription à l’Ordre vérifiée, les établissements que l’invitation ouvre et les cases et partages proposés : toutes les cases sauf le téléchargement des documents par période, aucun partage (isolation-cabinets.md l. 47 ; cabinet-hors-des-etablissements.md l. 16 ; cabinets.md l. 58 ; QW14-2, option a).",
+      "ligne": 200
+     },
+     {
+      "li": "<b>Ajout</b> · le code de la double authentification, redemandé même sur un appareil de confiance ; le refus porte son jeton et s’inscrit au journal d’audit de la société et à celui du cabinet (connexion-et-securite.md l. 33 ; connexion-et-securite.md l. 47 ; demandes-repetees.md l. 23 ; emails-audit-fichiers.md l. 44).",
+      "ligne": 201
+     },
+     {
+      "li": "<b>Ajout</b> · après le refus, l’entrée de l’« À faire » s’arrête ; le cabinet voit l’invitation « Refusée » et ne renouvelle son invitation à cette société que 7 × 24 heures après ; l’invitation refusée s’efface 7 jours après sa fin (tableau-de-bord.md l. 59 ; cabinets.md l. 96 ; conservation-et-effacements.md l. 30 ; QW14-7, option a).",
+      "ligne": 202
+     },
+     {
+      "li": "<b>Retiré</b> · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cabinet » ne sont que dans la Complète, et le menu ne montre que les entrées de la formule en vigueur (abonnements-formules.md l. 30 ; abonnements-formules.md l. 23 ; nouveau-piliqi.md l. 35).",
+      "ligne": 203
+     },
+     {
+      "li": "<b>Données fixes</b> · Cabinet Exemple, SIREN 009 900 119, n° 14-0042871 à l’Ordre, invite SARL Boulangerie des Quais et ses deux établissements ; son propriétaire, E. Collin, est inventé.",
+      "ligne": 204
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"av av-soc\" title=\"S. Renaud · Propriétaire · SARL Hôtel des Tilleuls\">SR</span><span class=\"who-t\"><b>S. Renaud</b><small>Propriétaire · SARL Hôtel des Tilleuls</small></span>",
+      "ligne": 177,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"av av-soc\" title=\"E. Collin · Propriétaire · SARL Boulangerie des Quais\">EC</span><span class=\"who-t\"><b>E. Collin</b><small>Propriétaire · SARL Boulangerie des Quais</small></span>",
+      "ligne": 177,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"tav\">HO</span><span style=\"min-width:0\"><b>HOTEL DES TILLEULS</b><small>SIREN 002 233 443</small></span>",
+      "ligne": 178,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"tav\">BQ</span><span style=\"min-width:0\"><b>BOULANGERIE DES QUAIS</b><small>SIREN 004 981 270</small></span>",
+      "ligne": 178,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<h1>HOTEL DES TILLEULS</h1>",
+      "ligne": 179,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<h1>BOULANGERIE DES QUAIS</h1>",
+      "ligne": 179,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"av av-soc\" title=\"S. Renaud · Propriétaire · SARL Hôtel des Tilleuls\">SR</span><div class=\"t\"><h2>Bonjour S. Renaud</h2><p>Propriétaire de HOTEL DES TILLEULS</p></div>",
+      "ligne": 180,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"av av-soc\" title=\"E. Collin · Propriétaire · SARL Boulangerie des Quais\">EC</span><div class=\"t\"><h2>Bonjour E. Collin</h2><p>Propriétaire de BOULANGERIE DES QUAIS</p></div>",
+      "ligne": 180,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "parti",
+      "texte": "S. Renaud",
+      "ligne": 181,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "HOTEL DES TILLEULS",
+      "ligne": 181,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Hôtel des Tilleuls",
+      "ligne": 181,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "002 233 443",
+      "ligne": 181,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Cabinet comptable",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Mon cabinet",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Vue d’ensemble",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Messages",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Documents",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Comptabilité",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Déclarations",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Juridique",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Mission et honoraires",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Le dossier vu par le cabinet",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Liaison et partage",
+      "ligne": 182,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "Charges",
+      "ligne": 182,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "TVA",
+      "ligne": 182,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Données personnelles",
+      "ligne": 182,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Intégrations",
+      "ligne": 182,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"ajout ajout--bas\" data-etiquette=\"Ajout\"><div class=\"liste-cartes\">",
+      "ligne": 184,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"liste-cartes\">",
+      "ligne": 184,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"pastille pastille--info\"><span class=\"pastille__point\"></span>Pour information</span>",
+      "ligne": 185,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"pastille pastille--attention\"><span class=\"pastille__point\"></span>En attente</span>",
+      "ligne": 185,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<p class=\"carte-afaire__texte\"><b>Abonnement</b> · 16 factures sur les 20 de votre forfait ce mois-ci.</p><p class=\"carte-afaire__precision\">Au-delà, 0,30 € HT la facture.</p>",
+      "ligne": 186,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<p class=\"carte-afaire__texte\"><b>Abonnement</b> · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète.</p><p class=\"carte-afaire__precision\">Avec la Complète, l’invitation de Cabinet Exemple devient votre lien ; vous pouvez aussi la refuser.</p>",
+      "ligne": 186,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"carte-afaire__actions\"><a class=\"bouton bouton--principal bouton--petit\" href=\"#\">Voir mon abonnement</a><a class=\"bouton bouton--secondaire bouton--petit\" href=\"#\">Prendre plus de factures</a></div>",
+      "ligne": 187,
+      "mode": "un",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"carte-afaire__actions\"><a class=\"bouton bouton--principal bouton--petit\" href=\"#\">Changer votre formule et vos options</a><a class=\"bouton bouton--secondaire bouton--petit\" href=\"#\">Refuser l’invitation</a></div>",
+      "ligne": 187,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "</main></div><div class=\"voile voile--centre\"><section aria-labelledby=\"titre-fenetre\" aria-modal=\"true\" class=\"fenetre\" role=\"dialog\">",
+      "ligne": 188,
+      "regle": "code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"fenetre__icone\"><svg aria-hidden=\"true\" class=\"i\" fill=\"none\" height=\"22\" stroke=\"currentColor\" stroke-linecap=\"round\" stroke-linejoin=\"round\" stroke-width=\"1.5\" viewbox=\"0 0 24 24\" width=\"22\"><circle cx=\"12\" cy=\"12\" r=\"9\"></circle><path d=\"M12 7.5v5.25M12 16.25h.01\" stroke-width=\"2\"></path></svg></span>",
+      "ligne": 189,
+      "regle": "code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Refuser l’invitation de Cabinet Exemple",
+      "ligne": 190,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "SARL Boulangerie des Quais",
+      "ligne": 190,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Cabinet Exemple a invité votre société sur PILIQI ; elle est validée, et son invitation attend que vous preniez la Complète.",
+      "ligne": 191,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "conteneur",
+      "classe": "p21-sous",
+      "textes": [
+       "Cabinet Exemple a invité votre société sur PILIQI ; elle est validée, et son invitation attend que vous preniez la Complète."
+      ],
+      "ligne": 191,
+      "regle": "textes « dans `.classe` »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Cabinet · Cabinet Exemple · SIREN 009 900 119 · Lyon",
+      "ligne": 192,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Inscription à l’Ordre · n° 14-0042871 · vérifiée",
+      "ligne": 192,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Établissements qu’elle ouvre · Boulangerie des Quais · Lyon 2e, Boulangerie des Quais · Villeurbanne",
+      "ligne": 192,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Autorisations proposées · 7 sur 8 : toutes sauf le téléchargement des documents par période",
+      "ligne": 192,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Partages proposés · aucun",
+      "ligne": 192,
+      "regle": "suite d’une liste (« , », « et », « puis », « · », « = »)"
+     },
+     {
+      "quoi": "conteneur",
+      "classe": "liste-donnees",
+      "textes": [
+       "Cabinet · Cabinet Exemple · SIREN 009 900 119 · Lyon",
+       "Inscription à l’Ordre · n° 14-0042871 · vérifiée",
+       "Établissements qu’elle ouvre · Boulangerie des Quais · Lyon 2e, Boulangerie des Quais · Villeurbanne",
+       "Autorisations proposées · 7 sur 8 : toutes sauf le téléchargement des documents par période",
+       "Partages proposés · aucun"
+      ],
+      "ligne": 192,
+      "regle": "textes « dans `.classe` »"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<li><span>Cabinet</span> <b>Cabinet Exemple · SIREN <span class=\"nombre-fixe\">009 900 119</span> · Lyon</b></li>",
+      "ligne": 193,
+      "regle": "code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)"
+     },
+     {
+      "quoi": "present",
+      "texte": "Refusée, l’invitation prend fin et aucun lien n’en naît. Votre formule et votre abonnement ne changent pas.",
+      "ligne": 194,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "conteneur",
+      "classe": "alerte--info",
+      "textes": [
+       "Refusée, l’invitation prend fin et aucun lien n’en naît. Votre formule et votre abonnement ne changent pas."
+      ],
+      "ligne": 194,
+      "regle": "textes « dans `.classe` »"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"ajout ajout--sans-marge\" data-etiquette=\"Ajout\"><div class=\"alerte alerte--info\" role=\"alert\">",
+      "ligne": 195,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"alerte alerte--info\" role=\"alert\">",
+      "ligne": 195,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "present",
+      "texte": "Code de votre application d’authentification",
+      "ligne": 196,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "482 917",
+      "ligne": 196,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Confirmez le refus avec le code à 6 chiffres : il est demandé même sur un appareil de confiance.",
+      "ligne": 196,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<a class=\"bouton bouton--secondaire\" href=\"#\">Annuler</a><a class=\"bouton bouton--danger\" href=\"#\">Refuser l’invitation</a>",
+      "ligne": 197,
+      "regle": "code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 174,
+      "texte": "Ajoute `.marque` si elles manquent.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 175,
+      "texte": "Compte : E. Collin, propriétaire, comme W14b-1.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 176,
+      "texte": "(le reste de la page de départ ne change pas)",
+      "mots": "intitulé de l’écran"
+     },
+     {
+      "ligne": 182,
+      "texte": "Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Messages », « Documents », « Comptabilité », « Déclarations », « Juridique », « Mission et honoraires », « Le dossier vu par le cabinet » et « Liaison et partage ».",
+      "mots": "neuf entrées"
+     },
+     {
+      "ligne": 182,
+      "texte": "Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent.",
+      "mots": "autres entrées menu comprises"
+     },
+     {
+      "ligne": 188,
+      "texte": "Fenêtre, juste après la zone principale, comme celle de `images-module-24/E24.5-fermer-un-etablissement-fenetre.html` : `</main></div><div class=\"voile voile--centre\"><section aria-labelledby=\"titre-fenetre\" aria-modal=\"true\" class=\"fenetre\" role=\"dialog\">`",
+      "mots": "zone principale comme"
+     },
+     {
+      "ligne": 188,
+      "texte": "elle reprend la tête, le corps et le pied de la fenêtre de E24.5, avec ces seuls contenus, dans cet ordre :",
+      "mots": "elle reprend tête corps pied E24 5 seuls contenus cet ordre"
+     },
+     {
+      "ligne": 193,
+      "texte": "chaque rangée s'écrit comme celles de N13.5, la première ainsi : `<li><span>Cabinet</span> <b>Cabinet Exemple · SIREN <span class=\"nombre-fixe\">009 900 119</span> · Lyon</b></li>`",
+      "mots": "chaque s'écrit comme celles N13 5 première ainsi"
+     },
+     {
+      "ligne": 194,
+      "texte": "texte de l'alerte : « Refusée, l’invitation prend fin et aucun lien n’en naît. Votre formule et votre abonnement ne changent pas. » dans `.alerte--info`, l'alerte recopiée de E24.5 avec son icône, sans le cadre d'ajout qui l'entoure dans E24.5",
+      "mots": "l'alerte recopiée E24 5 icône sans cadre l'entoure E24 5"
+     },
+     {
+      "ligne": 195,
+      "texte": "début de l'alerte, dont le cadre d'ajout de E24.5 se retire avec sa balise de fin : `<div class=\"ajout ajout--sans-marge\" data-etiquette=\"Ajout\"><div class=\"alerte alerte--info\" role=\"alert\">` → `<div class=\"alerte alerte--info\" role=\"alert\">`",
+      "mots": "début l'alerte cadre E24 5 balise fin"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W14b",
+    "id": "W14b-3",
+    "titre_section": "« Changer votre formule et vos options » : la Complète prise depuis l'« À faire »",
+    "ligne": 206,
+    "page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html",
+    "facon": "nouveau",
+    "depart": "images-module-24/N24.12-a-faire-nombre-de-factures.html",
+    "origine": null,
+    "source": null,
+    "compte": "E. Collin, propriétaire, comme W14b-1.",
+    "title": {
+     "texte": "Changer votre formule : prendre la Complète",
+     "ligne": 210
+    },
+    "sans_bande": false,
+    "marques_css": [
+     "marque",
+     "marque--nouveau"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N24.14 · « Changer votre formule et vos options », ouverte par le premier bouton de l’entrée « Cabinet Exemple attend votre lien », la Complète choisie : en enregistrant, la société prend la Complète et son invitation « En attente » devient le lien (cabinets.md l. 52 ; abonnements-formules.md l. 28 ; cabinets.md l. 35).",
+      "ligne": 239
+     },
+     {
+      "li": "<b>Ajout</b> · l’alerte dit que le lien naît dans le même geste, avec les établissements et les autorisations de l’invitation, que le propriétaire règle ensuite ; il en va de même quelle que soit la page d’où la fenêtre s’ouvre (cabinets.md l. 52 ; cabinets.md l. 62 ; QW14-2, option a).",
+      "ligne": 240
+     },
+     {
+      "li": "<b>Ajout</b> · « Dès aujourd’hui » : une hausse prend effet le jour même, et ce jour compte à la Complète ; le mois a une ligne par formule (abonnements-formules.md l. 42 ; abonnements.md l. 46).",
+      "ligne": 241
+     },
+     {
+      "li": "<b>Ajout</b> · les options de SARL Boulangerie des Quais : 2 établissements, dont 1 compris ; 3 comptes, ceux compris, le nombre ne descendant jamais sous eux ; 20 factures ; l’aide des factures dit la règle des options : par 10, de 30 à 490 en plus, sur devis au-delà, 0,30 € HT chaque facture au-delà du nombre du mois (abonnements-formules.md l. 33 ; abonnements-formules.md l. 37 ; abonnements-formules.md l. 19).",
+      "ligne": 242
+     },
+     {
+      "li": "<b>Ajout</b> · le code de la double authentification, redemandé même sur un appareil de confiance, jamais depuis un poste reconnu ; l’aide ne parle plus d’un mot de passe à la place du code, le propriétaire ayant toujours la double authentification ; le changement porte son jeton, s’inscrit au journal d’audit de la société, avec l’avant et l’après, et à celui du cabinet pour le lien qui naît, et un e-mail le confirme au propriétaire (abonnements-formules.md l. 43 ; connexion-et-securite.md l. 33 ; connexion-et-securite.md l. 47 ; demandes-repetees.md l. 23 ; emails-audit-fichiers.md l. 44 ; comptes-et-equipe.md l. 101).",
+      "ligne": 243
+     },
+     {
+      "li": "<b>Ajout</b> · la fenêtre envoie l’invitation qu’elle a lue ; l’enregistrement verrouille d’abord la ligne de la société et relit l’invitation : si elle n’est plus « En attente », rien ne s’écrit (cabinets.md l. 42 ; QW14-4, option a).",
+      "ligne": 244
+     },
+     {
+      "li": "<b>Retiré</b> · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cabinet » ne sont que dans la Complète, et le menu ne montre que les entrées de la formule en vigueur (abonnements-formules.md l. 30 ; abonnements-formules.md l. 23 ; nouveau-piliqi.md l. 35).",
+      "ligne": 245
+     },
+     {
+      "li": "<b>Données fixes</b> · Étendue 45 € HT + Villeurbanne 20 € HT = 65,00 € HT par mois ; Complète 79 € HT + 20 € HT = 99,00 € HT (118,80 € TTC) par mois ; son propriétaire, E. Collin, est inventé.",
+      "ligne": 246
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"av av-soc\" title=\"S. Renaud · Propriétaire · SARL Hôtel des Tilleuls\">SR</span><span class=\"who-t\"><b>S. Renaud</b><small>Propriétaire · SARL Hôtel des Tilleuls</small></span>",
+      "ligne": 213,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"av av-soc\" title=\"E. Collin · Propriétaire · SARL Boulangerie des Quais\">EC</span><span class=\"who-t\"><b>E. Collin</b><small>Propriétaire · SARL Boulangerie des Quais</small></span>",
+      "ligne": 213,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"tav\">HO</span><span style=\"min-width:0\"><b>HOTEL DES TILLEULS</b><small>SIREN 002 233 443</small></span>",
+      "ligne": 214,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"tav\">BQ</span><span style=\"min-width:0\"><b>BOULANGERIE DES QUAIS</b><small>SIREN 004 981 270</small></span>",
+      "ligne": 214,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<h1>HOTEL DES TILLEULS</h1>",
+      "ligne": 215,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<h1>BOULANGERIE DES QUAIS</h1>",
+      "ligne": 215,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"av av-soc\" title=\"S. Renaud · Propriétaire · SARL Hôtel des Tilleuls\">SR</span><div class=\"t\"><h2>Bonjour S. Renaud</h2><p>Propriétaire de HOTEL DES TILLEULS</p></div>",
+      "ligne": 216,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"av av-soc\" title=\"E. Collin · Propriétaire · SARL Boulangerie des Quais\">EC</span><div class=\"t\"><h2>Bonjour E. Collin</h2><p>Propriétaire de BOULANGERIE DES QUAIS</p></div>",
+      "ligne": 216,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "parti",
+      "texte": "S. Renaud",
+      "ligne": 217,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "HOTEL DES TILLEULS",
+      "ligne": 217,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Hôtel des Tilleuls",
+      "ligne": 217,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "002 233 443",
+      "ligne": 217,
+      "regle": "proposition « Retiré : … »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Cabinet comptable",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Mon cabinet",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "parti",
+      "texte": "Vue d’ensemble",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Messages",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Documents",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Comptabilité",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Déclarations",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Juridique",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Mission et honoraires",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Le dossier vu par le cabinet",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "parti",
+      "texte": "Liaison et partage",
+      "ligne": 218,
+      "regle": "après le verbe « retire »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "Charges",
+      "ligne": 218,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "TVA",
+      "ligne": 218,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Données personnelles",
+      "ligne": 218,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Intégrations",
+      "ligne": 218,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"ajout ajout--bas\" data-etiquette=\"Ajout\"><div class=\"liste-cartes\">",
+      "ligne": 220,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"liste-cartes\">",
+      "ligne": 220,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"pastille pastille--info\"><span class=\"pastille__point\"></span>Pour information</span>",
+      "ligne": 221,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"pastille pastille--attention\"><span class=\"pastille__point\"></span>En attente</span>",
+      "ligne": 221,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<p class=\"carte-afaire__texte\"><b>Abonnement</b> · 16 factures sur les 20 de votre forfait ce mois-ci.</p><p class=\"carte-afaire__precision\">Au-delà, 0,30 € HT la facture.</p>",
+      "ligne": 222,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<p class=\"carte-afaire__texte\"><b>Abonnement</b> · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète.</p><p class=\"carte-afaire__precision\">Avec la Complète, l’invitation de Cabinet Exemple devient votre lien ; vous pouvez aussi la refuser.</p>",
+      "ligne": 222,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<div class=\"carte-afaire__actions\"><a class=\"bouton bouton--principal bouton--petit\" href=\"#\">Voir mon abonnement</a><a class=\"bouton bouton--secondaire bouton--petit\" href=\"#\">Prendre plus de factures</a></div>",
+      "ligne": 223,
+      "mode": "un",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<div class=\"carte-afaire__actions\"><a class=\"bouton bouton--principal bouton--petit\" href=\"#\">Changer votre formule et vos options</a><a class=\"bouton bouton--secondaire bouton--petit\" href=\"#\">Refuser l’invitation</a></div>",
+      "ligne": 223,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "present",
+      "texte": "Changer votre formule et vos options",
+      "ligne": 224,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "</main></div><div class=\"voile voile--centre\"><section aria-labelledby=\"titre-fenetre\" aria-modal=\"true\" class=\"fenetre fenetre--large\" role=\"dialog\">",
+      "ligne": 224,
+      "regle": "code après « : » ou « `…`, qui reste » (« … » : n’importe quel code)"
+     },
+     {
+      "quoi": "parti",
+      "texte": "SAS Mobile Express",
+      "ligne": 225,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "SARL Boulangerie des Quais",
+      "ligne": 225,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<label class=\"p24-radio p24-radio--on\"><input checked=\"\" name=\"formule\" type=\"radio\"/> <span><b>Étendue 45 € HT</b>",
+      "ligne": 226,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<label class=\"p24-radio\"><input name=\"formule\" type=\"radio\"/> <span><b>Étendue 45 € HT · votre formule</b>",
+      "ligne": 226,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<label class=\"p24-radio\"><input name=\"formule\" type=\"radio\"/> <span><b>Complète 79 € HT · votre formule</b>",
+      "ligne": 227,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<label class=\"p24-radio p24-radio--on\"><input checked=\"\" name=\"formule\" type=\"radio\"/> <span><b>Complète 79 € HT</b>",
+      "ligne": 227,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "parti",
+      "texte": "5, dont 1 compris : ils suivent vos établissements ouverts",
+      "ligne": 228,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "2, dont 1 compris : ils suivent vos établissements ouverts",
+      "ligne": 228,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "13, dont 3 compris : ils suivent votre équipe",
+      "ligne": 229,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "3, dont 3 compris : ils suivent votre équipe",
+      "ligne": 229,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "200 (inchangé)",
+      "ligne": 230,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "20 (inchangé)",
+      "ligne": 230,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Par dizaine, de 30 à 490 par mois : 20 comprises, 0,20 € HT chacune en plus ; 500 ou plus, sur devis.",
+      "ligne": 231,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "20 comprises ; en plus, par 10, de 30 à 490 par mois, 0,20 € HT chacune ; au-delà de 490 en plus, sur devis ; chaque facture au-delà du nombre du mois, 0,30 € HT.",
+      "ligne": 231,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Dès le 01/01/2028 : 211,00 € HT par mois (246,90 € TTC), au lieu de 245,00 € HT.",
+      "ligne": 232,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Dès aujourd’hui : 99,00 € HT par mois (118,80 € TTC), au lieu de 65,00 € HT.",
+      "ligne": 232,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Ce jour-là, votre lien avec Cabinet Exemple prend fin ; votre comptabilité générale passe en lecture seule : elle se lit, se télécharge et s’exporte, et vos écritures s’exportent toujours au format du FEC ; le paiement de vos factures par un lien s’arrête. Rien ne s’efface.",
+      "ligne": 233,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "En enregistrant, vous prenez la Complète, et l’invitation de Cabinet Exemple devient votre lien, dans le même geste.",
+      "ligne": 233,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Votre déclaration de TVA (CA3) reste préparée ; c’est vous qui la déposez.",
+      "ligne": 234,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Le lien ouvre à Cabinet Exemple vos établissements Boulangerie des Quais · Lyon 2e et Boulangerie des Quais · Villeurbanne, avec toutes les autorisations sauf le téléchargement des documents par période, et aucun partage : vous les réglez ensuite à tout moment.",
+      "ligne": 234,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Confirmez l’enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.",
+      "ligne": 235,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Confirmez l’enregistrement avec le code à 6 chiffres : il est demandé même sur un appareil de confiance.",
+      "ligne": 235,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Code de votre application d’authentification",
+      "ligne": 236,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "482 917",
+      "ligne": 236,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Une baisse prend effet le 1er du mois suivant ; vous pouvez l’annuler jusque-là.",
+      "ligne": 236,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Simple 13 € HT",
+      "ligne": 236,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Essentielle 25 € HT",
+      "ligne": 236,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Annuler",
+      "ligne": 236,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Enregistrer le changement",
+      "ligne": 236,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Chaque formule a tout ce qu’a celle d’en dessous. Une hausse prend effet le jour même.",
+      "ligne": 237,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 210,
+      "texte": "Ajoute `.marque` si elles manquent.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 211,
+      "texte": "Compte : E. Collin, propriétaire, comme W14b-1.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 212,
+      "texte": "(le reste de la page de départ ne change pas)",
+      "mots": "intitulé de l’écran"
+     },
+     {
+      "ligne": 218,
+      "texte": "Menu : retire l’entrée « Cabinet comptable », le titre « Mon cabinet » et ses neuf entrées « Vue d’ensemble », « Messages », « Documents », « Comptabilité », « Déclarations », « Juridique », « Mission et honoraires », « Le dossier vu par le cabinet » et « Liaison et partage ».",
+      "mots": "neuf entrées"
+     },
+     {
+      "ligne": 218,
+      "texte": "Les autres entrées du menu, « Charges », « TVA », « Données personnelles » et « Intégrations » comprises, restent.",
+      "mots": "autres entrées menu comprises"
+     },
+     {
+      "ligne": 224,
+      "texte": "Fenêtre : recopie de `images-module-24/N24.10-changer-votre-formule-sous-la-complete.html` sa fenêtre « Changer votre formule et vos options », voile et icônes compris, juste après la zone principale, comme dans cette page : `</main></div><div class=\"voile voile--centre\"><section aria-labelledby=\"titre-fenetre\" aria-modal=\"true\" class=\"fenetre fenetre--large\" role=\"dialog\">`",
+      "mots": "voile icônes compris zone principale comme"
+     },
+     {
+      "ligne": 233,
+      "texte": "premier paragraphe de l'alerte, qui garde sa classe et son icône : « Ce jour-là, votre lien avec Cabinet Exemple prend fin ; votre comptabilité générale passe en lecture seule : elle se lit, se télécharge et s’exporte, et vos écritures s’exportent toujours au format du FEC ; le paiement de vos factures par un lien s’arrête. Rien ne s’efface. » → « En enregistrant, vous prenez la Complète, et l’invitation de Cabinet Exemple devient votre lien, dans le même geste. »",
+      "mots": "premier l'alerte garde classe icône"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W14b",
+    "id": "W14b-4",
+    "titre_section": "Page « Dossiers » du cabinet : l'invitation en attente",
+    "ligne": 248,
+    "page": "images-module-24/N24.14-dossiers-invitation-en-attente.html",
+    "facon": "nouveau",
+    "depart": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+    "origine": null,
+    "source": null,
+    "compte": "Claire D., propriétaire du cabinet, comme la page de départ.",
+    "title": {
+     "texte": "Dossiers : invitation en attente",
+     "ligne": 252
+    },
+    "sans_bande": false,
+    "marques_css": [
+     "marque",
+     "marque--nouveau"
+    ],
+    "bande": [
+     {
+      "li": "<b class=\"marque marque--nouveau\">Nouvel écran</b> · N24.14 · page « Dossiers » du cabinet, vue par Claire D., propriétaire du cabinet : l’invitation acceptée par une société qui n’a pas pris la Complète se montre « En attente », sans la raison et sans date de fin (cabinets.md l. 46 ; cabinets.md l. 52 ; abonnements-formules.md l. 28).",
+      "ligne": 263
+     },
+     {
+      "li": "<b>Changé</b> · « Envoyée » → « En attente » : l’invitation « En attente » n’expire pas ; « jusqu’au 05/12/2027 » et « expire dans 2 jours » partent de sa rangée (cabinets.md l. 45 ; cabinets.md l. 46).",
+      "ligne": 264
+     },
+     {
+      "li": "<b>Changé</b> · « Invitation envoyée le 28/11/2027 · expire le 05/12/2027 » → « Invitation envoyée le 28/11/2027 · En attente » : le dossier reste en invitation tant qu’aucun lien n’est né (equipe-du-cabinet.md l. 61 ; cabinets.md l. 46).",
+      "ligne": 265
+     },
+     {
+      "li": "<b>Ajout</b> · « Retirer » reste sur l’invitation « En attente » : le propriétaire du cabinet la retire tant qu’aucun lien n’en est né ; retirée, elle s’efface 48 heures après sa fin (cabinets.md l. 43 ; cabinets.md l. 45 ; cabinets.md l. 52 ; conservation-et-effacements.md l. 30).",
+      "ligne": 266
+     },
+     {
+      "li": "<b>Changé</b> · « Les entreprises pas encore inscrites que votre cabinet a invitées à PILIQI. » → « Les entreprises que votre cabinet a invitées à PILIQI quand elles n’y étaient pas encore inscrites. » : une invitation « En attente » vise une société désormais inscrite (cabinets.md l. 52).",
+      "ligne": 267
+     },
+     {
+      "li": "<b>Données fixes</b> · page du 03/12/2027 ; invitation de SARL Boulangerie des Quais envoyée le 28/11/2027, acceptée avec une autre formule que la Complète ; rien ne dit au cabinet laquelle (cabinets.md l. 46).",
+      "ligne": 268
+     }
+    ],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "Invitation envoyée le 28/11/2027 · expire le 05/12/2027",
+      "ligne": 255,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "un",
+      "n": 1
+     },
+     {
+      "quoi": "present",
+      "texte": "Invitation envoyée le 28/11/2027 · En attente",
+      "ligne": 255,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Invitation envoyée",
+      "ligne": 255,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Signataire",
+      "ligne": 255,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Invitations envoyées",
+      "ligne": 256,
+      "regle": "texte d’un élément nommé (titre, bouton, case, aide, lien, ligne, rangée…) ou après « : »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Les entreprises pas encore inscrites que votre cabinet a invitées à PILIQI.",
+      "ligne": 256,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "Les entreprises que votre cabinet a invitées à PILIQI quand elles n’y étaient pas encore inscrites.",
+      "ligne": 256,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Vous en envoyez au plus 50 par jour, invitations et demandes comprises.",
+      "ligne": 256,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span><b>SARL Boulangerie des Quais</b> · jusqu’au 05/12/2027</span>",
+      "ligne": 258,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span><b>SARL Boulangerie des Quais</b></span>",
+      "ligne": 258,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "SIREN <span class=\"nombre-fixe\">004 981 270</span> · envoyée le 28/11/2027 · expire dans 2 jours",
+      "ligne": 259,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "SIREN <span class=\"nombre-fixe\">004 981 270</span> · envoyée le 28/11/2027",
+      "ligne": 259,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_parti",
+      "texte": "<span class=\"pastille pastille--info\"><span class=\"pastille__point\"></span>Envoyée</span>",
+      "ligne": 260,
+      "mode": "tous",
+      "n": 1,
+      "regle": "côté « a » de `a` → `b`"
+     },
+     {
+      "quoi": "balisage_present",
+      "texte": "<span class=\"pastille pastille--attention\"><span class=\"pastille__point\"></span>En attente</span>",
+      "ligne": 260,
+      "regle": "côté « b » de `a` → `b`"
+     },
+     {
+      "quoi": "present",
+      "texte": "Retirer",
+      "ligne": 260,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Garage Dubois",
+      "ligne": 261,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Atelier du Port",
+      "ligne": 261,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Atelier Berthier",
+      "ligne": 261,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "present",
+      "texte": "Garage Lemoine",
+      "ligne": 261,
+      "regle": "proposition « … reste », « … restent », « … ne changent pas », « Rien d’autre ne change : … »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "Envoyée",
+      "mode": "un",
+      "n": 1,
+      "ligne": 264,
+      "regle": "ligne « Changé · … » de la bande"
+     },
+     {
+      "quoi": "present",
+      "texte": "En attente",
+      "ligne": 264,
+      "regle": "ligne « Changé · … » de la bande"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [
+     {
+      "ligne": 252,
+      "texte": "Ajoute `.marque` si elles manquent.",
+      "mots": "précision de la façon"
+     },
+     {
+      "ligne": 253,
+      "texte": "Compte : Claire D., propriétaire du cabinet, comme la page de départ.",
+      "mots": "compte, scène ou données : la porte ne les vérifie pas"
+     },
+     {
+      "ligne": 254,
+      "texte": "(le reste de la page de départ ne change pas)",
+      "mots": "intitulé de l’écran"
+     },
+     {
+      "ligne": 255,
+      "texte": "sa pastille « Invitation envoyée » et son rôle « Signataire » restent.",
+      "mots": "pastille rôle"
+     },
+     {
+      "ligne": 256,
+      "texte": "la phrase qui suit, « Vous en envoyez au plus 50 par jour, invitations et demandes comprises. », reste.",
+      "mots": "phrase suit"
+     },
+     {
+      "ligne": 260,
+      "texte": "le bouton « Retirer » reste, à sa droite.",
+      "mots": "droite"
+     }
+    ],
+    "bande_incomplete": false,
+    "marque": "nouveau"
+   },
+   {
+    "lot": "W14b",
+    "id": "W14b-5",
+    "titre_section": "Galerie de la partie 24",
+    "ligne": 270,
+    "page": "images-module-24/index.html",
+    "facon": "galerie",
+    "depart": null,
+    "origine": null,
+    "source": null,
+    "compte": null,
+    "title": null,
+    "sans_bande": false,
+    "marques_css": [],
+    "bande": [],
+    "verifs": [
+     {
+      "quoi": "parti",
+      "texte": "114 pages",
+      "ligne": 273,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "118 pages",
+      "ligne": 273,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "(456 images",
+      "ligne": 273,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "(472 images",
+      "ligne": 273,
+      "regle": "côté « b » de « a » → « b »"
+     },
+     {
+      "quoi": "parti",
+      "texte": "84 écrans nouveaux",
+      "ligne": 273,
+      "regle": "côté « a » de « a » → « b »",
+      "mode": "tous",
+      "n": null
+     },
+     {
+      "quoi": "present",
+      "texte": "88 écrans nouveaux",
+      "ligne": 273,
+      "regle": "côté « b » de « a » → « b »"
+     }
+    ],
+    "non_lus": [],
+    "non_verifies": [],
+    "galerie": {
+     "sommaire": [
+      {
+       "li": "<li><a href=\"#sec-N-N24.14\">N24.14 · Invitation en attente de la Complète</a></li>",
+       "apres": "N24.13 · Passer à l’année, revenir au mois",
+       "ligne": 274
+      }
+     ],
+     "titres": [
+      {
+       "id": "sec-N-N24.14",
+       "texte": "N24.14 · Invitation en attente de la Complète : La carte du propriétaire, le refus de l’invitation, la Complète prise depuis la carte, qui fait naître le lien, et l’invitation en attente vue par le cabinet.",
+       "ligne": 275
+      }
+     ],
+     "cartes": [
+      {
+       "nom": "N24.14-a-faire-cabinet-attend-votre-lien",
+       "titre": "Cabinet Exemple attend votre lien",
+       "etiquette": "Nouvel écran",
+       "phrase": "Le propriétaire d’une société validée sans la Complète voit que son cabinet attend le lien.",
+       "h3": "sec-N-N24.14",
+       "ligne": 276
+      },
+      {
+       "nom": "N24.14-refuser-l-invitation-fenetre",
+       "titre": "Refuser l’invitation",
+       "etiquette": "Nouvel écran",
+       "phrase": "La fenêtre où le propriétaire refuse l’invitation en attente de son cabinet.",
+       "h3": "sec-N-N24.14",
+       "ligne": 277
+      },
+      {
+       "nom": "N24.14-changer-votre-formule-prendre-la-complete",
+       "titre": "Prendre la Complète",
+       "etiquette": "Nouvel écran",
+       "phrase": "La Complète prise depuis la carte : l’invitation en attente devient le lien, dans le même geste.",
+       "h3": "sec-N-N24.14",
+       "ligne": 278
+      },
+      {
+       "nom": "N24.14-dossiers-invitation-en-attente",
+       "titre": "Dossiers : invitation en attente",
+       "etiquette": "Nouvel écran",
+       "phrase": "La page des dossiers du cabinet : l’invitation acceptée sans la Complète est en attente, sans date de fin.",
+       "h3": "sec-N-N24.14",
+       "ligne": 279
+      }
+     ],
+     "apres_cartes_de": "N24.13",
+     "avant": {
+      "texte": "EM24.1 · E-mail : Votre facture : Prélèvement SEPA et carte."
+     },
+     "ligne": 275,
+     "texte_du_lien": "Ouvrir la page",
+     "figures": 4
+    },
+    "bande_incomplete": false,
+    "marque": null
+   }
+  ]
+ },
+ "notes_des_lots": {
+  "W14a": [
+   {
+    "ligne": 93,
+    "texte": "Données fixes communes (de `images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html`, sauf mention) :",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 94,
+    "texte": "- cabinet qui invite : Cabinet Exemple ; entreprise invitée : SARL Boulangerie des Quais, SIREN 004 981 270, ses deux établissements « Boulangerie des Quais · Lyon 2e » (compris dans la formule) et « Boulangerie des Quais · Villeurbanne » (en plus) ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 95,
+    "texte": "- acceptation le 06/12/2027 ; formule choisie à l'étape 1 : l'Étendue, 45 € HT par mois, payée chaque mois, sans compte ni facture en plus.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 96,
+    "texte": "- Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W14a images-module-13 N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete`",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 97,
+    "texte": "- LISEZMOI : `images-module-1d/LISEZMOI-ECH-W14a.md`, deux lignes (la page et la galerie).",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   }
+  ],
+  "W14b": [
+   {
+    "ligne": 135,
+    "texte": "Données fixes communes :",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 136,
+    "texte": "- société : SARL Boulangerie des Quais, SIREN 004 981 270 ; établissements « Boulangerie des Quais · Lyon 2e » (compris) et « Boulangerie des Quais · Villeurbanne » (en plus) ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 137,
+    "texte": "- invitée par Cabinet Exemple (SIREN 009 900 119, Lyon, inscrit à l'Ordre sous le n° 14-0042871, vérifié) ; validée le 06/12/2027, à l'acceptation, avec l'Étendue, payée chaque mois, sans compte ni facture en plus : 65,00 € HT par mois ; avec la Complète, 99,00 € HT (118,80 € TTC) ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 138,
+    "texte": "- propriétaire (inventé, compte que la base n'a pas) : E. Collin, initiales EC ;",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 139,
+    "texte": "- page « Dossiers » du cabinet (W14b-4) : comme sa page de départ, au 03/12/2027, l'invitation envoyée le 28/11/2027.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 140,
+    "texte": "- Pages W14b-1 à W14b-3 : même tableau de bord, partie « À faire », changé de la même façon ; W14b-2 et W14b-3 y ajoutent chacune une fenêtre.",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 141,
+    "texte": "- Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W14b images-module-24 N24.14-a-faire-cabinet-attend-votre-lien N24.14-refuser-l-invitation-fenetre N24.14-changer-votre-formule-prendre-la-complete N24.14-dossiers-invitation-en-attente`",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   },
+   {
+    "ligne": 142,
+    "texte": "- LISEZMOI : `images-module-1d/LISEZMOI-ECH-W14b.md`, cinq lignes (les quatre pages et la galerie).",
+    "raison": "ligne du lot, hors des pages : non vérifiée"
+   }
+  ]
+ },
+ "facons_des_lots": {},
+ "pages_sans_bande": [],
+ "regles_marques": {
+  "marque": ".marque{display:inline-block;padding:0 9px;border-radius:999px;box-shadow:inset 0 0 0 1.5px currentColor;white-space:nowrap}",
+  "nouveau": ".marque--nouveau{color:var(--m1-accent-texte)}",
+  "ajout": ".marque--ajout{color:var(--m1-inf-texte)}",
+  "correction": ".marque--correction{color:var(--m1-att-texte)}"
+ },
+ "en_tete_lisezmoi": "| Dossier | Page | Compte | Façon | Ce qui change | Règles |"
+}

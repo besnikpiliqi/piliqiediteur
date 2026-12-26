@@ -1,0 +1,72 @@
+{
+ "N9.4-importer-en-charge-type": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-contester-la-facture": [],
+ "N9.4-facture-recue-a-traiter": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-achat-valide": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-charge": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-en-litige": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-importee": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-facture-recue-refusee": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "N9.4-refuser-la-facture": [],
+ "N9.4-refuser-sans-motif": [],
+ "images-module-09-N9.4-contester-la-facture": [],
+ "images-module-09-N9.4-facture-recue-a-traiter": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-achat-valide": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-charge": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-en-litige": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-importee": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-facture-recue-refusee": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-09-N9.4-refuser-la-facture": [],
+ "images-module-09-N9.4-refuser-sans-motif": [],
+ "images-module-20-E20.8-facture-recue-compte-de-paiement": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-20-F20.5-N9.4-facture-recue-a-traiter-document-lu": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "F20.5-N9.4-facture-recue-a-traiter-document-lu": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ]
+}

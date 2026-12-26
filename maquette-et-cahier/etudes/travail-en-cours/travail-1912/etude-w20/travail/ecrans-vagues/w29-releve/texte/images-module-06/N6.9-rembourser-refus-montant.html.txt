@@ -1,0 +1,116 @@
+Rembourser
+Annotation de maquette · ne se code pas
+Q6.1 , décision de l'éditeur du 12/12/2026 : le geste « Rembourser » note un remboursement, signé et compté à part dans le relevé de caisse et la clôture ; il n'est plus limité aux cas de la loi.
+Nouveau · N6.9 · Un montant au-delà du crédit qui reste : refus, sous le champ ; jamais plus que le crédit.
+C1 · décision de l'éditeur du 12/12/2026 : une facture corrigée donne un avoir que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit ; PILIQI note le remboursement, avec son mode, sa date, son montant et sa référence, sans faire aucune opération de banque et sans rembourser rien lui-même (paiements-et-avoirs.md, « Retours et remboursements »).
+R60 · jour de réception d'un paiement (D4) : chèque remis ou arrivé par la poste, carte le jour de l'opération, virement le jour du crédit ; une contre-passation porte un motif d'une liste et la date du rejet.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoirs
+AV-MTR-2027-000033
+Avoir AV-MTR-2027-000033
+Télécharger le PDF
+Avoir
+Numéro
+AV-MTR-2027-000033
+Documents crédités
+TK-MTR-2027-007556
+Émis le
+20/10/2027
+Émis par
+R. Diallo
+Motif
+Article défectueux
+Client
+Client comptoir
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+SMS-A15
+Smartphone Galaxy A15 128 Go
+1
+165,83 €
+199,00 €
+—
+20 %
+165,83 €
+33,17 €
+199,00 €
+Totaux
+Total HT
+165,83 €
+Total TVA
+33,17 €
+Total TTC
+199,00 €
+Reste sur le bon d'avoir
+199,00 €
+Crédit appliqué
+Le bon d'avoir n'a pas encore servi : son numéro règle une prochaine vente à la caisse.
+Rembourser
+Avoir AV-MTR-2027-000033 · Client comptoir
+Avoir AV-MTR-2027-000033
+Crédit qui reste 199,00 €
+Moyen du paiement d'origine Carte bancaire
+PILIQI ne rembourse rien : vous rendez l'argent à votre client hors de PILIQI, puis vous le notez ici.
+Montant (€)
+[CHAMP 250,00]
+Le remboursement ne dépasse pas le crédit qui reste : 199,00 €.
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Paiement en ligne
+Le mode du paiement d'origine est proposé.
+Date du remboursement
+[CHAMP 03/12/2027]
+Le jour où l'argent est rendu : pas avant l'avoir, pas après aujourd'hui.
+Référence facultatif
+[CHAMP ]
+Numéro du virement, du chèque ou de l'opération.
+Annuler Noter le remboursement

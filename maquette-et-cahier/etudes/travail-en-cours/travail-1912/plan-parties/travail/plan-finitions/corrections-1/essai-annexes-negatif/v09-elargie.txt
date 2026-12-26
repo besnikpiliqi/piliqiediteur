@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "/tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/plan-finitions/corrections-1/essai-annexes-negatif/essai_annexes_copie.py", line 56, in <module>
+    assert liste_sql(d3[3 + 8], 'c.relname') == cles_texte, liste_sql(d3[3 + 8], 'c.relname')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'job_batches', 'sessions', 'cache', 'cache_locks', 'password_reset_tokens'}

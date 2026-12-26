@@ -1,0 +1,250 @@
+Comptabilité
+Annotation de maquette · ne se code pas
+Ajout · E11.6 · L'écran « Comptabilité » (093) avec la carte « Tenue de l'exercice » en tête, l'exercice 2027 « Tenue dans PILIQI » et ses deux gestes ; le sous-titre dit « Tenue dans PILIQI ». L'écran se range sous « Finances » dans l'espace de la société et non sous « Mon cabinet » ; son menu n'est pas redessiné ici.
+Ajout · E11.6 · les tuiles, le chiffre d'affaires par mois et le compte de résultat gardent l'aspect de la maquette ; leurs chiffres sont ceux des écritures de la société, lus des soldes du jour. « Tenue par le cabinet » n'est pas dessinée ici (partie 16).
+D1 · cahier 4, R94 · écritures : une écriture enregistrée n'est jamais modifiée ni supprimée, numérotée sans trou par journal et par exercice ; une écriture saisie naît au brouillard, validée elle ne change plus et se corrige par une extourne ; chaque mois se fige d'un geste ou de lui-même au plus tard le dernier jour du mois qui le suit ; une opération d'un mois figé prend le premier jour du mois ouvert.
+D8 · cahier 4, R101 · bilan d'ouverture : le premier exercice tenu dans PILIQI s'ouvre par un bilan égal au bilan de clôture précédent, importé d'un FEC ou d'une balance, ou saisi ; équilibré ; il donne l'écriture d'à-nouveaux (journal AN ) ; les comptes de tiers gardent leurs auxiliaires.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Comptabilité
+Tenue dans PILIQI, consultable par vous à tout moment. Les chiffres se mettent à jour à chaque écriture.
+Tenue de l'exercice
+Exercice du 01/01/2027 au 31/12/2027 Tenue dans PILIQI
+Les écritures, le grand livre, la balance et la clôture se tiennent ici ; le FEC se produit à la clôture.
+Voir les écritures
+Changer la tenue
+Chiffre d'affaires 2027
+1 324 268 €
+De janvier à novembre
+Résultat provisoire
+171 462 €
+Trésorerie
+171 324 €
+Banque et caisse
+Clients à encaisser
+9 624 €
+Fournisseurs à payer
+17 567 €
+Chiffre d'affaires par mois
+0
+50 k€
+100 k€
+150 k€
+janv. J
+févr. F
+mars M
+avr. A
+mai M
+juin J
+juil. J
+août A
+sept. S
+oct. O
+86,02 k€
+nov. N
+déc. D
+Voir le tableau
+Mois
+2027
+janvier
+112 983,75 €
+février
+107 383,17 €
+mars
+115 644,83 €
+avril
+115 943,58 €
+mai
+124 954,09 €
+juin
+124 694,16 €
+juillet
+133 744,50 €
+août
+122 354,50 €
+septembre
+148 734,58 €
+octobre
+131 814,25 €
+novembre
+86 016,93 €
+décembre
+—
+Compte de résultat simplifié au 30/11
+Chiffre d'affaires Vos ventes hors taxes de janvier à novembre.
+1 324 268,34 €
+− Achats consommés Bois, panneaux, quincaillerie, petit matériel.
+746 055,00 €
+− Services extérieurs Loyers, crédit-bail, honoraires, assurances, télécoms.
+146 630,23 €
+− Salaires et charges sociales
+256 326,00 €
+− Charges financières Intérêts des emprunts.
+1 725,41 €
+Résultat provisoire Avant amortissements, écritures d'inventaire et impôt sur les sociétés.
+171 461,70 €
+Clients en retard de paiement
+Client
+Facture
+Montant
+Retard
+Opérateur Mobile Exemple
+AF-OPE-10-2027
+3 000,00 €
+8 jours
+Dernières écritures de la société
+30/11 BQ Salaires de novembre (virements) Comptabilisée 15 565,64 €
+Compte
+Intitulé
+Débit
+Crédit
+421000
+Personnel, rémunérations dues
+15 565,64 €
+512000
+Banque
+15 565,64 €
+30/11 PA Paie de novembre 2027 · journal de paie du prestataire (7 salariés, primes de fin d'année) Comptabilisée 24 276,00 €
+Compte
+Intitulé
+Débit
+Crédit
+641100
+Salaires
+20 400,00 €
+645100
+Cotisations Urssaf
+3 100,80 €
+645300
+Cotisations de retraite complémentaire
+775,20 €
+421000
+Personnel, rémunérations dues
+15 565,64 €
+431000
+Urssaf
+6 242,40 €
+437100
+Retraite complémentaire et prévoyance
+2 121,60 €
+442100
+Prélèvement à la source
+346,36 €
+26/11 BQ Règlement Reconditionneur Atlantique RA-27-1104 Comptabilisée 3 020,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Reconditionneur Atlantique lettré AK
+3 020,00 €
+512000
+Banque
+3 020,00 €
+26/11 AC Rachat à un particulier · livre de police n° 2027-315 · Smartphone iPhone 12 · 128 Go · graphite Facture émise dans Piliqi par la société 230,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+230,00 €
+530000
+Caisse
+230,00 €
+26/11 AC Rachat à un particulier · livre de police n° 2027-306 · Smartphone iPad 9e génération · 64 Go · violet Facture émise dans Piliqi par la société 150,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+150,00 €
+530000
+Caisse
+150,00 €
+25/11 BQ Prélèvement honoraires Cabinet Exemple Comptabilisée 1 320,00 €
+Compte
+Intitulé
+Débit
+Crédit
+401000
+Fournisseurs · Cabinet Exemple lettré AJ
+1 320,00 €
+512000
+Banque
+1 320,00 €
+22/11 BQ Remise carte bancaire du Z n°3 · Vincennes · Château Comptabilisée 7 628,70 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+7 628,70 €
+511500
+Cartes bancaires à encaisser
+7 628,70 €
+22/11 BQ Remise carte bancaire du Z n°3 · Montreuil · Croix-de-Chavaux Comptabilisée 9 765,84 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+9 765,84 €
+511500
+Cartes bancaires à encaisser
+9 765,84 €
+22/11 BQ Remise carte bancaire du Z n°3 · Paris 11e · Oberkampf Comptabilisée 12 947,37 €
+Compte
+Intitulé
+Débit
+Crédit
+512000
+Banque
+12 947,37 €
+511500
+Cartes bancaires à encaisser
+12 947,37 €
+21/11 AC Rachat à un particulier · livre de police n° 2027-314 · Smartphone Galaxy S22 · 256 Go · graphite Facture émise dans Piliqi par la société 250,00 €
+Compte
+Intitulé
+Débit
+Crédit
+607400
+Achats de téléphones d'occasion (régime de la marge)
+250,00 €
+530000
+Caisse
+250,00 €

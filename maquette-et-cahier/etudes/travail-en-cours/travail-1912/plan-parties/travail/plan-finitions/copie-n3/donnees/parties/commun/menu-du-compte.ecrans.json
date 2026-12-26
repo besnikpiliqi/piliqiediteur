@@ -1,0 +1,1817 @@
+{
+ "partie": "commun/menu-du-compte",
+ "ecrans": [
+  {
+   "code": "E14.1",
+   "galerie": "E14.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html",
+     "titre": "Menu du compte · expert-comptable déclaré · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Charges",
+     "Ce qui est déjà saisi",
+     "Charges de novembre 2027",
+     "La TVA du mois",
+     "TVA du trimestre après le report du crédit : 4e trimestre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Type",
+       "Janv.",
+       "Févr.",
+       "Mars",
+       "Avr.",
+       "Mai",
+       "Juin",
+       "Juil.",
+       "Août",
+       "Sept.",
+       "Oct.",
+       "Nov.",
+       "Déc."
+      ],
+      "exemple": [
+       "Loyer",
+       "✓",
+       "✓",
+       "✓",
+       "✓",
+       "✓",
+       "✓",
+       "✓",
+       "✓",
+       "✓",
+       "✓",
+       "✓",
+       "·"
+      ]
+     },
+     {
+      "colonnes": [
+       "État",
+       "Type et date",
+       "Fournisseur et n°",
+       "Établissement",
+       "TTC",
+       "TVA déductible",
+       "Gestes"
+      ],
+      "exemple": [
+       "✓ValidéeValidée par le cabinet",
+       "LoyerPièce du 01/11/2027",
+       "SCI TalensacN° LOY-11Plateforme agréée",
+       "Nantes · Talensac",
+       "2 520,00 €",
+       "420,00 €",
+       "Corriger"
+      ]
+     },
+     {
+      "colonnes": [
+       "",
+       "TVA collectée",
+       "TVA déductible",
+       "TVA du trimestre",
+       "Crédit reporté de la période d’avant",
+       "TVA à payer",
+       "Crédit de TVA à reporter"
+      ],
+      "exemple": [
+       "Réelle",
+       "5 298,00 €",
+       "3 387,59 €",
+       "1 910,41 €",
+       "600,00 €",
+       "1 310,41 €",
+       "0,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "nom": "per",
+      "choix": [
+       "Année 2027",
+       "Année 2026"
+      ]
+     },
+     {
+      "libelle": "Vue",
+      "type": "select",
+      "nom": "vue",
+      "choix": [
+       "Toutes les charges",
+       "À valider",
+       "Renvoyées au client"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "nom": "mg",
+      "choix": [
+       "Toute la société et tous les établissements",
+       "Toute la société seulement",
+       "Nantes · Talensac"
+      ]
+     },
+     {
+      "libelle": "Mois",
+      "type": "select",
+      "nom": "tvm",
+      "choix": [
+       "Janvier 2027",
+       "Février 2027",
+       "Mars 2027",
+       "Avril 2027",
+       "Mai 2027",
+       "Juin 2027",
+       "Juillet 2027",
+       "Août 2027",
+       "Septembre 2027",
+       "Octobre 2027",
+       "Novembre 2027",
+       "Décembre 2027"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Charges validées en 2027",
+      "46 943,84 €"
+     ],
+     [
+      "TVA récupérée",
+      "8 717,50 €"
+     ],
+     [
+      "À valider par le cabinet",
+      "3"
+     ],
+     [
+      "Renvoyées par le cabinet",
+      "0"
+     ],
+     [
+      "TVA collectée",
+      "1 277,11 €"
+     ],
+     [
+      "TVA déductible",
+      "1 426,00 €"
+     ],
+     [
+      "TVA du mois (réelle)",
+      "-148,89 €"
+     ],
+     [
+      "TVA du mois (estimation)",
+      "-244,89 €"
+     ]
+    ],
+    "cartes": [
+     "Charges validées en 202746 943,84 €Hors taxes · 92 charges validéesTVA récupérée8 717,50 €Sur les charges validéesÀ valider par le cabinet3D",
+     "TVA collectée1 277,11 €ventes nettes des avoirs TVA déductible1 426,00 €achats 876,00 € + charges validées 550,00 € TVA du mois (réelle)-148"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "!",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Août",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Avr.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Déc.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Févr.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Informations légales",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Janv.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Juil.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Juin",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Mai",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Mars",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Nov.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Oct.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Sept.",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Thème clair ou sombre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Voir les charges à valider",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "✓",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Ajouter un type",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Types de charge",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Ajouter une charge",
+     "sorte": "mène à",
+     "cible": "E14.1 · Ajouter une charge · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "F17.12 · Charges · expert-comptable déclaré · correction",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "mène à",
+     "cible": "E14.3 · Télécharger les documents · état du stock",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "E14.1 · Charges · expert-comptable déclaré",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "·",
+     "sorte": "mène à",
+     "cible": "E14.1 · Ajouter une charge · expert-comptable déclaré · PILIQI",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.1",
+   "galerie": "E26.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.1-menu-du-compte-etablissement-ferme.html",
+     "titre": "Menu du compte du panneau d’un établissement : fermé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/E26.1-menu-du-compte-etablissement-informations-legales.html",
+     "titre": "Menu du compte du panneau d’un établissement : informations légales",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/E26.1-menu-du-compte-etablissement-ouvert.html",
+     "titre": "Menu du compte du panneau d’un établissement : ouvert",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "Bonjour H. Perrin",
+     "Aujourd’hui",
+     "Chiffre d’affaires",
+     "À faire",
+     "Dernières ventes",
+     "Factures à encaisser",
+     "Stock à surveiller"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affairesCette semaine depuis lundi7 585,03 € HT 9 102,05 € TTC · 70 factures↓-12 % (en baisse de 12 %) vs semaine dernière, mêmes ",
+     "À faireTout9Urgent1En attente5Pour information3UrgentFactures1 facture en retard de paiementVoirEn attenteFactures2 brouillons de facture à ",
+     "Dernières ventesToutes les facturesTK-MTR-2027-008192Client comptoir · Aujourd’hui à 09:07 · R. Diallo39,80 €PayéeTK-MTR-2027-008191Client c",
+     "Factures à encaisser7 727,32 €restant dû 7 factures, dont 1 en retard (1 353,20 €) En retard 1 353,20 €À échoir 6 374,12 €FAC-MTR-2027-00039",
+     "Stock à surveillerProduits en stock basCarte microSD 128 GoSD-1281seuil 3"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "En attente5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "En savoir plus : aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "En savoir plus : le chiffre d’affaires",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Informations légales",
+     "sorte": "affiche",
+     "cible": "E26.1 · Menu du compte du panneau d’un établissement : ouvert",
+     "partie_cible": "commun/ecrans-et-gestes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-informations-legales.html"
+    },
+    {
+     "libelle": "Pour information3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Thème clair ou sombre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-informations-legales.html"
+    },
+    {
+     "libelle": "Tout9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Urgent1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "E21.5 · Aide et contact : exercer mes droits",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-informations-legales.html"
+    },
+    {
+     "libelle": "Caisse",
+     "sorte": "mène à",
+     "cible": "N26.2 · Caisse : 15 minutes avant la maintenance",
+     "partie_cible": "etablissement/caisse",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Carte microSD 128 Go",
+     "sorte": "mène à",
+     "cible": "E5.2 · Carte microSD 128 Go",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-informations-legales.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "FAC-MTR-2027-000391",
+     "sorte": "mène à",
+     "cible": "E6.3 · Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Facture d’achat",
+     "sorte": "mène à",
+     "cible": "E4.11 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Les caisses",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-informations-legales.html"
+    },
+    {
+     "libelle": "Nouveau devis",
+     "sorte": "mène à",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Nouvelle facture",
+     "sorte": "mène à",
+     "cible": "E4.10 · Créer Facture · adresse du client, livraison, référence",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-informations-legales.html"
+    },
+    {
+     "libelle": "Produits en stock bas",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "TK-MTR-2027-008192",
+     "sorte": "mène à",
+     "cible": "E6.3 · Ticket",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Toutes les factures",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Devis » sur téléphone, en cartes",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures d’achat » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Produits » sur téléphone, en cartes",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Avoirs » sur téléphone, en cartes",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Les caisses » sur téléphone, en cartes",
+     "partie_cible": "etablissement/caisses-et-clotures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Voir les factures à encaisser",
+     "sorte": "mène à",
+     "cible": "E26.5 · « Factures » sur téléphone, en cartes",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-ferme.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : le formulaire de demande",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.1-menu-du-compte-etablissement-informations-legales.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.2",
+   "galerie": "E26.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.2-menu-du-compte-societe-informations-legales.html",
+     "titre": "Menu du compte de l’espace de la société : informations légales",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/E26.2-menu-du-compte-societe-ouvert.html",
+     "titre": "Menu du compte de l’espace de la société : ouvert",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "Ma démonstration",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Cabinet comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes et achats HT par moisChiffre d’affaires HT par anMarge brute H",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté",
+       "Valeur du stock au coût moyen"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Aires"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires HT par moisBarresLignesAiresLes ventes HT émises, moins les avoirs émis, mois par mois.0 €74 367 €148 735 €Janv. · CA HT "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Informations légales",
+     "sorte": "affiche",
+     "cible": "E26.2 · Menu du compte de l’espace de la société : ouvert",
+     "partie_cible": "commun/ecrans-et-gestes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Thème clair ou sombre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "E21.5 · Aide et contact : exercer mes droits",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Annuler la nomination",
+     "sorte": "mène à",
+     "cible": "N26.2 · Nomination annulée · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Cabinet comptable : Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Cabinet comptable · PILIQI",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Garder",
+     "sorte": "mène à",
+     "cible": "N26.2 · Nomination gardée · S. Haddad · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : le formulaire de demande",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html"
+    }
+   ]
+  },
+  {
+   "code": "F26.20",
+   "galerie": "F26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+     "titre": "Menu du compte du panneau d’un établissement : entrées de la société retirées (administrateur)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+     "titre": "Menu du compte du panneau d’un établissement : entrées de la société retirées (propriétaire)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "Bonjour L. Fontaine",
+     "Aujourd’hui",
+     "Chiffre d’affaires",
+     "À faire",
+     "Dernières ventes",
+     "Factures à encaisser",
+     "Stock à surveiller",
+     "Chiffre d’affaires HT par mois",
+     "Bonjour S. Haddad"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affairesCette semaine depuis lundi7 585,03 € HT 9 102,05 € TTC · 70 factures↓-12 % (en baisse de 12 %) vs semaine dernière, mêmes ",
+     "À faireTout9Urgent1En attente5Pour information3UrgentFactures1 facture en retard de paiementVoirEn attenteFactures2 brouillons de facture à ",
+     "Dernières ventesToutes les facturesTK-MTR-2027-008192Client comptoir · Aujourd’hui à 09:07 · R. Diallo39,80 €PayéeTK-MTR-2027-008191Client c",
+     "Factures à encaisser7 727,32 €restant dû 7 factures, dont 1 en retard (1 353,20 €) En retard 1 353,20 €À échoir 6 374,12 €FAC-MTR-2027-00039",
+     "Stock à surveillerProduits en stock basCarte microSD 128 GoSD-1281seuil 3",
+     "Chiffre d’affaires HT par moisBarresLignes Les ventes HT émises, moins les avoirs émis, mois par mois, dans cet établissement. Sur 12 mois :"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    },
+    {
+     "libelle": "En attente5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    },
+    {
+     "libelle": "En savoir plus : aujourd’hui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    },
+    {
+     "libelle": "En savoir plus : le chiffre d’affaires",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    },
+    {
+     "libelle": "Pour information3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    },
+    {
+     "libelle": "Thème clair ou sombre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    },
+    {
+     "libelle": "Tout9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    },
+    {
+     "libelle": "Urgent1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.2",
+   "galerie": "F26.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet.html",
+     "titre": "Menu du compte · membre du cabinet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort.html",
+     "titre": "Menu du compte · P. Lucien, responsable · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet.html",
+     "titre": "Menu du compte · Paul R., membre du cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Troc Multimédia",
+     "Fiche du dossier",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec «",
+     "Fiscalité",
+     "Mission et équipe",
+     "Social",
+     "Lien avec le client",
+     "Dossier permanent",
+     "Prochaines obligations",
+     "Comptabilité",
+     "Banques",
+     "Tableau de bord",
+     "SAS Atelier Morel"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Factures : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Paiements : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Clôtures de caisse : voir toutes celles de l’établissement",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Factures d’achat : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Avoirs fournisseur : voir",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Charges : voir, ajouter, saisir et valider",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Documents : télécharger les documents par période (ZIP ou CSV)",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "IdentitéiIdentité légale et réglages fiscaux communs d’un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 trimestrielle · échéance le 19 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleL",
+     "Mission et équipeTenue de la comptabilité et TVALivre de police et registre des dépôts contrôlés chaque moisComptes annuels et liassePaie et",
+     "SocialEffectif2 salariésPaieTenue par le cabinet · Sarah V., gestionnaire de paieDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 01/02/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent6/6Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "Prochaines obligations15déc.0427 DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien13 463 €Dans 12 jours1",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue dans PI",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésPartagés par la société (banque en lecture seule)De",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "FiscalitéRégimeImpôt sur les sociétés · BICTVACA3 mensuelle · échéance le 21 du moisExercice01/01/2027 – 31/12/2027Déclaration annuelleLiass",
+     "Mission et équipePrésentation des comptes annuelsPaie et DSN (7 salariés)Juridique annuelHonoraires890 € HT par mois (comptabilité, paie, ju",
+     "SocialEffectif7 salariésPaiePièces de paie et DSN : lues par le gestionnaire de paie et le signataireDSNMensuelle, le 15",
+     "Lien avec le clientRelié depuis le 11/01/2027Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la ",
+     "Dossier permanent5/5Statuts à jourExtrait Kbis de moins de trois moisLettre de mission signéeMandat de télétransmission (EDI)Mandat SEPA et ",
+     "ComptabilitéExercice 2027 · du 01/01/2027 au 31/12/2027Ouvert · dernier mois figé : octobreExercice 2026Clos le 20/02/2027TenueTenue par mon",
+     "BanquesCompte principalBanque Exemple · IBAN FR76 •••• •••• •••• 4471 8Entrée des relevésImportés par le cabinet · « Importer un relevé » (N"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N26.21",
+   "galerie": "N26.21",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.21-menu-compte-ouvert-vu-operateur-editeur.html",
+     "titre": "Menu du compte · opérateur de l’éditeur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "À traiter",
+     "Alertes",
+     "Aujourd’hui"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À traiterOuvrir « À traiter »2Codes saisiscourriers recommandés1Pièces à examinerdépôts de pièces1Oppositionsse terminent dans 24 heures3Ges",
+     "AlertesChaque alerte nomme la société ; le lien passe par son uuid.Ticket Z non signéSARL Atelier Nord · 3f6b36bb-1b31-43da… · journée du 02",
+     "Aujourd’huiOuvrir les statistiques1 482Ticketshier, 02/12/2027214Factureshiermoins de 10Avoirshier41Sociétés validéesdont 3 cabinetsDes comp"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N26.8",
+   "galerie": "E26.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon.html",
+     "titre": "Menu du compte · responsable de Lyon · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes.html",
+     "titre": "Menu du compte · vendeur de Vincennes · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "La société",
+     "Identité et réglages fiscaux"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "Dénomination",
+      "MAISON FERRAND"
+     ],
+     [
+      "SIREN",
+      "007 788 995"
+     ],
+     [
+      "Forme juridique",
+      "SAS"
+     ],
+     [
+      "Type d’activité",
+      "Épicerie fine et cave"
+     ],
+     [
+      "Immatriculation",
+      "RCS Lyon"
+     ],
+     [
+      "N° de TVA",
+      "FR85007788995"
+     ],
+     [
+      "Siège",
+      "102 cours Lafayette, 69003 Lyon"
+     ],
+     [
+      "Régime de TVA",
+      "Réel normal, déclaration mensuelle (CA3)"
+     ],
+     [
+      "Mois de fin d’exercice",
+      "Décembre"
+     ],
+     [
+      "Type de société",
+      "Entreprise"
+     ],
+     [
+      "Code d’activité de l’établissement",
+      "47.27H · Commerce de détail spécialisé d’autres produits d’épicerie et d’autres "
+     ],
+     [
+      "Activités cochées",
+      "Revente d’articles"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "R26.1",
+   "galerie": "R26.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html",
+     "titre": "Menu du compte du cabinet : informations légales",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/R26.1-menu-du-compte-du-cabinet-ouvert.html",
+     "titre": "Menu du compte du cabinet : ouvert",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accueil",
+     "Votre société",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’éc",
+     "Mes signatures",
+     "Échéances à venir",
+     "Activité récente",
+     "Vos clients"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "SIREN",
+       "État de la société",
+       "Fin d’exercice",
+       "Établissements",
+       "Factures à encaisser",
+       "Charges",
+       "Lié depuis",
+       "Mon rôle",
+       ""
+      ],
+      "exemple": [
+       "0427SAS Atelier Morel",
+       "001 122 332",
+       "Active",
+       "Décembre",
+       "1",
+       "—",
+       "5 charges à valider",
+       "11/01/2027",
+       "Signataire",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos étapes : les huit sont faites8 sur 8Afficher",
+     "Votre sociétéOuvrir l’administration de la société2 à faire dans l’administration de Cabinet Exemple, dont 1 urgente",
+     "À faireiCalculé à l’affichage à partir de l’état des dossiers : une action faite disparaît de la liste.Chaque ligne d’échange mène à l’ongle",
+     "Mes signatures2 lettres de mission à signer0512 · 0633Ouvrir1 clôture définitive à faire0655 · exercice 2027 · après l’arrêté des comptesOuv",
+     "Vos clients9 dossiersTous9Liés6Non liés1Invitations envoyées1Liens terminés1Établissement de facturation : tousDossierSIRENÉtat de la sociét"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "En attente23",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Informations légales",
+     "sorte": "affiche",
+     "cible": "R26.1 · Menu du compte du cabinet : ouvert",
+     "partie_cible": "commun/ecrans-et-gestes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Pour information15",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Thème clair ou sombre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Tout47",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Urgent9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "R13.1 · Accueil du cabinet · étapes dépliées · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "E21.5 · Aide et contact : exercer mes droits",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ajouter un moyen de paiement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : un cabinet",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Cabinet Exemple · Lyon 2e",
+     "sorte": "mène à",
+     "cible": "N26.1 · Panneau d’un établissement du cabinet · PILIQI",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Fermer l’accès",
+     "sorte": "mène à",
+     "cible": "R25.2 · Menu du cabinet : Assistance de PILIQI et opposition",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Je m’oppose",
+     "sorte": "mène à",
+     "cible": "E25.4 · Plus de code : les étapes de la récupération",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Noter la date",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · trimestrielle, marge et ventes dans l’Union",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · non partagée",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N26.1 · Revue annuelle de la vigilance · dossier 0427 · PILIQI",
+     "partie_cible": "cabinet/accueil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir les échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Ouvrir l’administration de la société",
+     "sorte": "mène à",
+     "cible": "N25.2 · Administration de la société du cabinet · Claire D. · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Voir la fiche",
+     "sorte": "mène à",
+     "cible": "N13.1 · Déclarer la qualité d’un membre",
+     "partie_cible": "cabinet/equipe",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Échéancier",
+     "sorte": "mène à",
+     "cible": "F3.15 · Échéancier",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : le formulaire de demande",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/R26.1-menu-du-compte-du-cabinet-informations-legales.html"
+    }
+   ]
+  }
+ ]
+}

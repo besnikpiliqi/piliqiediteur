@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000054491448</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/54/49/14/LEGIARTI000054491448.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R223-4</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-08-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807108">Partie réglementaire nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807186">Livre II : FORMATION ET EXÉCUTION DES CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807232">Titre II : RÈGLES DE FORMATION ET D'EXÉCUTION DE CERTAINS CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2026-08-11" id="LEGISCTA000032807254">Chapitre III : Opposition au démarchage téléphonique</TITRE_TM>
+<TITRE_TM debut="2026-08-11" fin="2999-01-01" id="LEGISCTA000054491445">Chapitre III : Consentement au démarchage téléphonique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-01" etat="MODIFIE" fin="2026-08-11" id="LEGIARTI000032807262" num="R223-4" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-08-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000054491448" num="R223-4" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 5 du décret n° 2026-662 du 23 juillet 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 11 août 2026.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Pour l'application du cinquième alinéa de l'article L. 223-1, n'est pas considéré comme une prospection commerciale par voie téléphonique relative aux produits et services mentionnés à cet alinéa, l'appel d'un consommateur par un professionnel en vue de répondre à une demande d'information émanant de ce consommateur, sous réserve du respect des conditions suivantes :<br/>
+<br/> 1° Le professionnel peut justifier de la réalité de la demande d'information du consommateur ;<br/>
+<br/> 2° L'appel est passé dans les cinq jours ouvrables suivant la demande du consommateur ;<br/>
+<br/> 3° L'objet de l'appel ne concerne que les biens ou services pour lesquels le consommateur a demandé à être appelé.<br/>
+<br/> Le professionnel conserve et archive sous format numérique ces justifications pendant une période de trois ans à compter de la date de la demande d'information du consommateur. Il peut les conserver au-delà de cette période pour une durée n'excédant pas celle liée à l'exercice ou à la défense de ses droits en justice.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032797752" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n°2016-884 du 29 juin 2016 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000054483939" datesignatexte="2026-07-23" id="LEGIARTI000054487743" naturetexte="DECRET" nortexte="PMEC2613897D" num="2" numtexte="2026-662" sens="cible" typelien="MODIFIE">Décret n°2026-662 du 23 juillet 2026 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032221443" naturetexte="CODE" nortexte="" num="L223-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L223-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000030617411" naturetexte="CODE" nortexte="" num="R121-7-3" numtexte="" sens="source" typelien="CONCORDANCE">Code de la consommation - art. R121-7-3 (Ab)</LIEN>
+</LIENS>
+</ARTICLE>

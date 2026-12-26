@@ -1,0 +1,26 @@
+{
+ "PR1-postes-reconnus-bulle": [
+  "[light 1280] texte coupé ? fi-ta:922>920",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[dark 1280] texte coupé ? fi-ta:922>920",
+  "[dark 390] texte coupé ? fi-ta:360>358"
+ ],
+ "PR1-postes-reconnus-proprietaire": [
+  "[light 1280] texte coupé ? fi-ta:922>920",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[dark 1280] texte coupé ? fi-ta:922>920",
+  "[dark 390] texte coupé ? fi-ta:360>358"
+ ],
+ "PR5-lecture-seule-cede": [
+  "[light 1280] texte coupé ? fi-ta:922>920",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[dark 1280] texte coupé ? fi-ta:922>920",
+  "[dark 390] texte coupé ? fi-ta:360>358"
+ ],
+ "PR5-lecture-seule-suspendu": [
+  "[light 1280] texte coupé ? fi-ta:922>920",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[dark 1280] texte coupé ? fi-ta:922>920",
+  "[dark 390] texte coupé ? fi-ta:360>358"
+ ]
+}

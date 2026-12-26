@@ -1,0 +1,47 @@
+[
+ {
+  "page": "N11.12-apercu-pdf-description-comptabilite-description",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.4-apercu-pdf-grand-livre-compte-apres-telecharger",
+  "libelle": "Fermer",
+  "cible": "11:N11.4-grand-livre"
+ },
+ {
+  "page": "N11.7-fichier-liste-operations-banque-societe-telechar",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx",
+  "libelle": "Télécharger",
+  "cible": "11:N11.5-fenetre-telecharger-balance-pdf-csv-xlsx-apres"
+ },
+ {
+  "page": "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx",
+  "libelle": "PDF",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx",
+  "libelle": "CSV",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.5-fenetre-telecharger-balance-pdf-csv-xlsx",
+  "libelle": "XLSX",
+  "cible": "affichage"
+ }
+]

@@ -1,0 +1,1128 @@
+{
+ "sorte": "stripe",
+ "commit": "9d3c173b",
+ "erreurs": [
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+   "ecran": "value : « …Versement du prestataire de paiement en ligne… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "value",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+   "ecran": "value : « …Motif : Frais du prestataire, facture attendue… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "value",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+   "ecran": "<title> : « …Affecter une opération : frais vers la charge du prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+   "ecran": "description : « …roposée de l’écran « Affecter une opération : frais vers la charge du prestataire », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+   "ecran": "value : « …Versement du prestataire de paiement en ligne… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "value",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+   "ecran": "value : « …Frais du prestataire de paiement… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "value",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+   "ecran": "<title> : « …Affecter une opération : versement du prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+   "ecran": "description : « …3 · image proposée de l’écran « Affecter une opération : versement du prestataire », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+   "ecran": "écran : « …libellé, parmi les seuls documents de la société et les versements du prestataire de ses établissements. Même montant · versement VERS-7Q2F-1202 · Mobi… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
+   "ecran": "<title> : « …Banque : versements du prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
+   "ecran": "description : « …LIQI · partie 23 · image proposée de l’écran « Banque : versements du prestataire », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-branche.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-coupe.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-en-erreur.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-non-branche.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-poste-reconnu.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.1-compte-societe-suspendue.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.6-fenetre-changer-le-secret.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.6-fenetre-couper-le-compte.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-1d/images-module-23-N23.6-fenetre-double-authentification.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-a-reconnecter.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-branche.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-coupe-d-office.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-coupe.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-en-attente-de-verification.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-en-erreur.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-non-branche.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-poste-reconnu.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-societe-suspendue.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.1-compte-vue-du-responsable.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.3-page-du-prestataire.html",
+   "ecran": "<title> : « …Page du prestataire de paiement (fictif)… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.3-page-du-prestataire.html",
+   "ecran": "description : « …PILIQI · partie 23 · image proposée de l’écran « Page du prestataire de paiement (fictif) », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.4-retour-en-attente.html",
+   "ecran": "<title> : « …Retour du prestataire : paiement en attente… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.4-retour-en-attente.html",
+   "ecran": "description : « …PILIQI · partie 23 · image proposée de l’écran « Retour du prestataire : paiement en attente », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.4-retour-refuse.html",
+   "ecran": "<title> : « …Retour du prestataire : paiement non fait… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.4-retour-refuse.html",
+   "ecran": "description : « …PILIQI · partie 23 · image proposée de l’écran « Retour du prestataire : paiement non fait », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.4-retour-reussi.html",
+   "ecran": "<title> : « …Retour du prestataire : paiement réussi… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.4-retour-reussi.html",
+   "ecran": "description : « …PILIQI · partie 23 · image proposée de l’écran « Retour du prestataire : paiement réussi », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.6-fenetre-brancher-le-compte.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.6-fenetre-changer-le-secret.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.6-fenetre-couper-le-compte.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/N23.6-fenetre-double-authentification.html",
+   "ecran": "aria-label : « …Compte chez le prestataire… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "aria-label",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html",
+   "ecran": "<title> : « …Banque du dossier : versement du prestataire à affecter… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html",
+   "ecran": "description : « …tie 23 · image proposée de l’écran « Banque du dossier : versement du prestataire à affecter », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
+   "ecran": "<title> : « …Banque du dossier : versement du prestataire affecté… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
+   "ecran": "description : « …tie 23 · image proposée de l’écran « Banque du dossier : versement du prestataire affecté », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
+   "ecran": "écran : « …R SEPA Stripe · VERS-5N8M-1202 · +1 391,46 € Affectée au versement du prestataire de paiement en ligne · Atelier Morel · Grands Champs · VERS-5N8M-1202… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : frais vers la charge du prestataire, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : frais vers la charge du prestataire, sombre, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : frais vers la charge du prestataire, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : frais vers la charge du prestataire, sombre, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : frais vers la charge du prestataire, Tel qu’il est, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : frais vers la charge du prestataire, Tel qu’il est, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : versement du prestataire, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : versement du prestataire, sombre, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : versement du prestataire, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : versement du prestataire, sombre, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : versement du prestataire, Tel qu’il est, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Affecter une opération : versement du prestataire, Tel qu’il est, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque : versements du prestataire, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque : versements du prestataire, sombre, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque : versements du prestataire, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque : versements du prestataire, sombre, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque : versements du prestataire, Tel qu’il est, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque : versements du prestataire, Tel qu’il est, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire à affecter, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire à affecter, sombre, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire à affecter, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire à affecter, sombre, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire à affecter, Tel qu’il est, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire à affecter, Tel qu’il est, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire affecté, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire affecté, sombre, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire affecté, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire affecté, sombre, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire affecté, Tel qu’il est, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Banque du dossier : versement du prestataire affecté, Tel qu’il est, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement en attente, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement en attente, sombre, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement en attente, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement en attente, sombre, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement non fait, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement non fait, sombre, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement non fait, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement non fait, sombre, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement réussi, clair, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement réussi, sombre, 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement réussi, clair, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "alt : « …Retour du prestataire : paiement réussi, sombre, 390 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "alt",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « … N23.3 · Page publique du lien de paiement N23.4 · Pages de retour du prestataire N23.5 · Page « Intégrations » de la société N23.6 · Fenêtres du compt… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …1-fiche-facture-remboursement-a-noter Le remboursement signalé par le prestataire : la ligne « à noter », « Noter le remboursement » et l’alerte sans a… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …que » de la société et « Affecter une opération » : Les versements du prestataire à affecter et les paiements pas encore versés. Affecter une opération… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …te Ajout E23.7-affecter-versement-du-prestataire-attente Les frais du prestataire mis en attente en 4711, motif « Frais du prestataire, facture attendu… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …nte Les frais du prestataire mis en attente en 4711, motif « Frais du prestataire, facture attendue ». Ouvrir la page Clair · 1280 px Sombre · 1280 px … »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …80 px Clair · 390 px Affecter une opération : frais vers la charge du prestataire Ajout E23.7-affecter-versement-du-prestataire-charge Les parts rempli… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …-versement-du-prestataire-charge Les parts remplies d’un versement du prestataire, les frais vers la charge saisie. Ouvrir la page Clair · 1280 px Somb… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « … Clair · 1280 px Clair · 390 px Affecter une opération : versement du prestataire Ajout E23.7-affecter-versement-du-prestataire-choix La part « Verseme… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « … E23.7-affecter-versement-du-prestataire-choix La part « Versement du prestataire de paiement en ligne » et la proposition « même montant ». Ouvrir la … »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …estataire-choix Clair · 1280 px Clair · 390 px Banque : versements du prestataire Ajout E23.7-banque-versements-du-prestataire Les versements du presta… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …ataire Ajout E23.7-banque-versements-du-prestataire Les versements du prestataire à affecter et les paiements en ligne pas encore versés, dans « Banque… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …280 px Clair · 390 px R23.2 · « Banque » du dossier : Le versement du prestataire proposé à l’affectation, puis affecté. Banque du dossier : versement … »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …oposé à l’affectation, puis affecté. Banque du dossier : versement du prestataire à affecter Modernisé R23.2-banque-versement-du-prestataire-a-affecter… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …nisé R23.2-banque-versement-du-prestataire-a-affecter Le versement du prestataire proposé à l’affectation dans la banque d’un dossier tenu par le cabin… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …ecter Clair · 1280 px Clair · 390 px Banque du dossier : versement du prestataire affecté Modernisé R23.2-banque-versement-du-prestataire-affecte L’opé… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …rsement-du-prestataire-affecte L’opération affectée à un versement du prestataire, avec ses parts, dans la banque d’un dossier. Ouvrir la page Clair · … »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …ter Nouvel écran N23.1-compte-a-reconnecter La carte « Compte chez le prestataire » : compte à reconnecter. Ouvrir la page Clair · 1280 px Sombre · 128… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …e branché Nouvel écran N23.1-compte-branche La carte « Compte chez le prestataire » : compte branché. Ouvrir la page Clair · 1280 px Sombre · 1280 px C… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …ompte coupé Nouvel écran N23.1-compte-coupe La carte « Compte chez le prestataire » : compte coupé. Ouvrir la page Clair · 1280 px Sombre · 1280 px Cla… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …ran N23.1-compte-en-attente-de-verification La carte « Compte chez le prestataire » : en attente de vérification. Ouvrir la page Clair · 1280 px Sombre… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « … erreur Nouvel écran N23.1-compte-en-erreur La carte « Compte chez le prestataire » : compte en erreur. Ouvrir la page Clair · 1280 px Sombre · 1280 px… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …anché Nouvel écran N23.1-compte-non-branche La carte « Compte chez le prestataire » : compte non branché. Ouvrir la page Clair · 1280 px Sombre · 1280 … »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …e · 1280 px Clair · 390 px Sombre · 390 px N23.4 · Pages de retour du prestataire : Paiement réussi, en attente, non fait. Retour du prestataire : paie… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …our du prestataire : Paiement réussi, en attente, non fait. Retour du prestataire : paiement en attente Nouvel écran N23.4-retour-en-attente Le retour … »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …r · 1280 px Sombre · 1280 px Clair · 390 px Sombre · 390 px Retour du prestataire : paiement non fait Nouvel écran N23.4-retour-refuse Le retour d’un p… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-23/index.html",
+   "ecran": "écran : « …r · 1280 px Sombre · 1280 px Clair · 390 px Sombre · 390 px Retour du prestataire : paiement réussi Nouvel écran N23.4-retour-reussi Le retour après un… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html",
+   "ecran": "<title> : « …Banque du dossier : versement du prestataire affecté… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "<title>",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html",
+   "ecran": "description : « …tie 23 · image proposée de l’écran « Banque du dossier : versement du prestataire affecté », à accepter par l’éditeur.… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "description",
+   "mot": "prestataire"
+  },
+  {
+   "page": "images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html",
+   "ecran": "écran : « …R SEPA Stripe · VERS-5N8M-1202 · +1 391,46 € Affectée au versement du prestataire de paiement en ligne · Atelier Morel · Grands Champs · VERS-5N8M-1202… »",
+   "attendu": "Stripe (ou un texte qui ne nomme pas le prestataire autrement)",
+   "source": "integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté : « le prestataire », c’est Stripe) et l. 28 (les écrans nomment le prestataire)",
+   "genre": "Stripe sous un autre nom",
+   "ou": "écran",
+   "mot": "prestataire"
+  }
+ ],
+ "nombre": 124,
+ "couvertes_par_exception": [],
+ "notes": [
+  "2990 pages lues (suivies, copies identiques, galeries)",
+  "252 emplois gardés dans un autre sens : TVA des services, abonnement de PILIQI (Q24.4), envoi des e-mails, intitulé d’un compte du plan standard du cabinet, paie, vente (travaux d’urgence)"
+ ]
+}

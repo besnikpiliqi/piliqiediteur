@@ -1,0 +1,6 @@
+initdb=0
+demarrage=0
+psql=0
+arret=0
+noms_tronques_journal_serveur=0
+effacement=0 (/dev/shm/pg-socle-s1NecM)

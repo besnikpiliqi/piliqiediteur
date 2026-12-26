@@ -1,0 +1,4 @@
+alertes nouvelles (absentes avant l’outil) : 0
+alertes que la porte refuse (toutes déjà là avant) : 10 ['W29d-C19', 'W29d-C21', 'W29d-C22', 'W29h-C6', 'W29h-C7', 'W29i-C16', 'W29i-C18', 'W29i-C20', 'W29j-C3', 'W29j-C5']
+seulement « texte coupé ? » déjà là : 71
+aucune alerte retenue : 24 {'W29a': 6, 'W29b': 2, 'W29e': 1, 'W29g': 6, 'W29h': 5, 'W29i': 4}

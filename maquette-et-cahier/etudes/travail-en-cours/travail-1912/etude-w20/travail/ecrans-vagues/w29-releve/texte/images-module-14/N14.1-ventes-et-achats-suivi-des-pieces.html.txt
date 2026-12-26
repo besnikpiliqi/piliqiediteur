@@ -1,0 +1,108 @@
+Ventes et achats · suivi des pièces
+Annotation de maquette · ne se code pas
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Corrigé le 20/12/2026 · disposition de l'écran d'origine reprise (onglets d'état avec leur nombre, puces de type, pièces en cartes rangées par jour, « Traitée » et « Question » sur chaque pièce, « Tout sélectionner ») avec tout ce que l'écran modernisé y avait ajouté (exercice et mois, code du journal, papier, réponse reçue, pièce nouvelle d'un mois déjà traité, gestes sur les pièces choisies) (cabinet-hors-des-etablissements.md l. 23).
+Nouvel écran · Suivi des pièces de l'espace de l'expert-comptable déclaré (même suivi que R14.1-suivi-des-pieces).
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Q14.3, recommandation appliquée (a) · au rattachement, le suivi et les questions continuent tels quels ; un nouveau lien ou une nouvelle déclaration, hors rattachement, part de pièces toutes « À traiter », sauf celles des exercices clos à sa naissance, qui se lisent « Traitée », avec « Avant votre lien » (cabinets.md, ligne 36).
+Règle · une question reste « Question » même après la réponse, avec « réponse reçue » (cabinets.md, ligne 30).
+F14.7 · les encaissements sont dans le suivi.
+D1 · paiement d'un rachat et règlement d'un déposant sous « Factures d'achat », avec leur papier.
+Retiré · l'entrée « Factures reçues » du menu de Jean P., expert-comptable déclaré : il n'a pas d'entrée « Factures reçues », les factures électroniques reçues que la société lui partage se lisent dans « Ventes et achats » et, quand il tient la comptabilité, dans « Pièces » (ecrans.md l. 97 ; facture-electronique.md l. 37).
+Changé · « Paie » → « Rémunérations » : sous le partage « paie », l'expert-comptable déclaré ouvre « Rémunérations » (cabinets.md l. 107).
+Changé · « Juridique » → « Associés et dividendes » : sous le partage « juridique », l'expert-comptable déclaré ouvre « Associés et dividendes » (cabinets.md l. 107).
+Changé · Ticket de novembre de Nantes · Talensac : « T-NTE-2027-2041 » → « TK-NTE-2027-008041 », pris entre le premier ticket de novembre (TK-NTE-2027-007751, 01/11/2027) et ceux du 02/12/2027 (TK-NTE-2027-008138) (documents-de-vente.md l. 27 ; documents-de-vente.md l. 29 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 144).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · suivi des pièces de novembre 2027
+Journaux
+Mois par mois
+Suivi des pièces
+Suivi des pièces · novembre 2027
+À traiter 3
+Questions au client 1
+Traitées 2
+Toutes 6
+Toutes
+Ventes
+Achats
+Avoirs
+Encaissements
+Journées de caisse
+Tout sélectionner
+Aucune pièce sélectionnée
+Marquer traitées
+Remettre à traiter
+Poser une question
+Mardi 23 novembre 2027
+[CASE]
+Encaissement
+TK-NTE-2027-008041
+Nantes · Talensac · Ventes au comptoir · CA-CB-NTE
+189,00 € TTC Traitée
+Remettre à traiter
+Question
+Lundi 8 novembre 2027
+[CASE]
+Règlement du déposant
+DV-NTE-2027-0031
+Nantes · Talensac · Étienne Gaillard · CA-VIR-NTE
+Papier lu
+360,00 € TTC À traiter
+Traitée
+Question
+Vendredi 5 novembre 2027
+[CASE]
+Rachat
+RB-NTE-2027-0415
+Nantes · Talensac · Anaïs Bonnet · AC-NTE
+Papier manquant
+98,00 € TTC À traiter
+Traitée
+Question
+Mercredi 3 novembre 2027
+[CASE]
+Facture d'achat
+F-2027-0988
+Nantes · Talensac · Distrib. Électro Ouest · AC-NTE
+Réponse reçue le 02/12
+2 208,00 € TTC Question au client
+Traitée
+Mardi 2 novembre 2027
+[CASE]
+Rachat
+RB-NTE-2027-0412
+Nantes · Talensac · Léa Dupuy · AC-NTE
+Papier lu
+210,00 € TTC Traitée
+Remettre à traiter
+Question
+[CASE]
+Paiement du rachat
+RB-NTE-2027-0412
+Nantes · Talensac · Léa Dupuy · CA-ESP-NTE
+Papier lu
+210,00 € TTC À traiter
+Traitée
+Question

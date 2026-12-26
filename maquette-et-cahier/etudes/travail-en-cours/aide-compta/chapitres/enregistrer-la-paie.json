@@ -1,0 +1,399 @@
+{
+ "id": "enregistrer-la-paie",
+ "titre": "Enregistrer la paie",
+ "page": "Rémunérations",
+ "partie": "societe/remunerations",
+ "moment": "impots",
+ "fonction": "",
+ "seul": "La paie se calcule hors de PILIQI. Vous déposez les pièces, notez la DSN (déclaration sociale) et saisissez l’écriture.",
+ "avec": "Le comptable, avec le partage « paie », peut déposer les pièces et noter la DSN.",
+ "but": "Chaque mois, pour chaque établissement qui emploie, dès que les bulletins sont faits. La DSN est la déclaration sociale mensuelle.",
+ "avant": [
+  "Les bulletins de paie (PDF)",
+  "Le journal de paie (PDF) : le récapitulatif de la paie du mois",
+  "Le fichier de la DSN et, une fois déposée, son compte rendu"
+ ],
+ "etapes": [
+  "Faites les bulletins hors de PILIQI et remettez-les aux salariés.",
+  "Dans « Rémunérations », déposez les pièces du mois.",
+  "Déposez la DSN hors de PILIQI, puis « Noter le dépôt de la DSN ».",
+  "Avec « Comptabilité », saisissez l’écriture de paie dans « Écritures », puis « Valider ».",
+  "Dans « Banque », classez chaque paiement sur « Compte » : 421 pour les salaires, 431, 437 et 4421 pour les organismes."
+ ],
+ "groupes": [
+  {
+   "t": "Déposer les pièces de paie du mois",
+   "champs": [
+    {
+     "c": "Établissement employeur",
+     "q": "L’établissement où travaillent ces salariés.",
+     "o": "Les bulletins portent son SIRET.",
+     "e": "Troc Multimédia · SIRET 00667931000018",
+     "a": ""
+    },
+    {
+     "c": "Mois",
+     "q": "Le mois de la paie.",
+     "o": "Les bulletins.",
+     "e": "Novembre 2027",
+     "a": ""
+    },
+    {
+     "c": "Bulletins de paie (PDF)",
+     "q": "Un fichier par salarié, ou un seul fichier pour tous.",
+     "o": "Le logiciel de paie de votre prestataire.",
+     "e": "bulletins-2027-11.pdf",
+     "a": "PILIQI ne les envoie pas aux salariés : remettez-les vous-même."
+    },
+    {
+     "c": "Journal de paie (PDF)",
+     "q": "Le récapitulatif du mois.",
+     "o": "Le logiciel de paie.",
+     "e": "journal-de-paie-2027-11.pdf",
+     "a": ""
+    },
+    {
+     "c": "Fichier de la DSN",
+     "q": "Le fichier préparé pour la déclaration sociale.",
+     "o": "Le logiciel de paie.",
+     "e": "dsn-2027-11.xml",
+     "a": ""
+    },
+    {
+     "c": "Compte rendu de la DSN",
+     "q": "La réponse qui suit le dépôt. Laissez vide si la DSN n’est pas encore déposée.",
+     "o": "Le site de dépôt de la DSN.",
+     "e": "",
+     "a": ""
+    },
+    {
+     "c": "Les lignes des salariés",
+     "libre": true,
+     "q": "Pour chacun : nom, poste, brut, cotisations salariales, prélèvement à la source, net versé. Un tableur s’importe aussi.",
+     "o": "Le journal de paie.",
+     "e": "Hugo B. : 2 200,00 · 484,00 · 40,00 · 1 676,00",
+     "a": "N’écrivez jamais le numéro de sécurité sociale."
+    },
+    {
+     "c": "Cotisations patronales du mois (€)",
+     "q": "Le total des cotisations que paie l’employeur.",
+     "o": "Le journal de paie.",
+     "e": "817,00",
+     "a": ""
+    },
+    {
+     "c": "Déposer",
+     "libre": true,
+     "q": "Enregistre les pièces. Un nouveau dépôt du même mois remplace l’ancien, qui reste lisible.",
+     "o": "",
+     "e": "",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Noter le dépôt de la DSN",
+   "champs": [
+    {
+     "c": "Mois",
+     "q": "Le mois de la DSN déposée.",
+     "o": "Le compte rendu.",
+     "e": "Novembre 2027",
+     "a": ""
+    },
+    {
+     "c": "Établissement employeur",
+     "q": "Celui de la DSN.",
+     "o": "Le compte rendu.",
+     "e": "Troc Multimédia · SIRET 00667931000018",
+     "a": ""
+    },
+    {
+     "c": "Date du dépôt",
+     "q": "Le jour où la DSN a été déposée, un jour ouvré.",
+     "o": "Le compte rendu.",
+     "e": "13/12/2027",
+     "a": ""
+    },
+    {
+     "c": "Compte rendu (pièce jointe)",
+     "q": "Joignez la réponse du dépôt.",
+     "o": "Le site de dépôt de la DSN.",
+     "e": "compte-rendu-dsn-2027-11.pdf",
+     "a": ""
+    },
+    {
+     "c": "État",
+     "q": "« Déposée », ou « Rejetée » avec son motif.",
+     "o": "Le compte rendu.",
+     "e": "Déposée",
+     "a": "Une DSN rejetée redevient à déposer."
+    },
+    {
+     "c": "Motif du rejet",
+     "q": "Seulement quand l’état est « Rejetée » : ce que dit la réponse.",
+     "o": "Le compte rendu.",
+     "e": "Vide",
+     "a": "Corrigez la DSN, déposez-la de nouveau, puis notez ce dépôt."
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "libre": true,
+     "q": "Le code à 6 chiffres affiché sur votre téléphone. Il confirme l’enregistrement.",
+     "o": "Votre application d’authentification.",
+     "e": "482 913",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "L’écriture de paie",
+   "champs": [
+    {
+     "c": "Saisir une écriture",
+     "libre": true,
+     "q": "Dans « Écritures », recopiez le journal de paie et joignez-le comme pièce. L’écriture reste un brouillon jusqu’à « Valider ».",
+     "o": "Le journal de paie.",
+     "e": "Voir l’exemple plus bas.",
+     "a": "PILIQI ne la passe jamais seul. Il faut la fonction « Comptabilité »."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Du journal de paie aux comptes",
+   "tete": [
+    "Colonne du journal",
+    "Compte",
+    "Côté"
+   ],
+   "lignes": [
+    [
+     "Salaires bruts",
+     "641",
+     "débit (gauche)"
+    ],
+    [
+     "Cotisations patronales",
+     "645",
+     "débit (gauche)"
+    ],
+    [
+     "Net à payer aux salariés",
+     "421",
+     "crédit (droite)"
+    ],
+    [
+     "Cotisations Urssaf, salariales et patronales",
+     "431",
+     "crédit (droite)"
+    ],
+    [
+     "Retraite complémentaire et prévoyance",
+     "437",
+     "crédit (droite)"
+    ],
+    [
+     "Prélèvement à la source",
+     "4421",
+     "crédit (droite)"
+    ]
+   ]
+  },
+  {
+   "t": "Quand la DSN est-elle due ?",
+   "tete": [
+    "Employeur",
+    "Au plus tard le"
+   ],
+   "lignes": [
+    [
+     "Au moins 50 salariés, payés pendant le mois travaillé",
+     "5 du mois suivant"
+    ],
+    [
+     "Les autres",
+     "15 du mois suivant"
+    ],
+    [
+     "Jour férié ou non ouvré",
+     "Le jour ouvrable suivant"
+    ],
+    [
+     "Aucun salaire ce mois-là",
+     "Elle se dépose quand même."
+    ]
+   ]
+  },
+  {
+   "t": "Qui fait quoi",
+   "tete": [
+    "Tâche",
+    "Sans comptable",
+    "Avec un comptable"
+   ],
+   "lignes": [
+    [
+     "Faire les bulletins",
+     "Hors de PILIQI",
+     "Hors de PILIQI, par le cabinet ou un prestataire"
+    ],
+    [
+     "Remettre les bulletins aux salariés",
+     "Vous",
+     "Vous"
+    ],
+    [
+     "Déposer les pièces dans PILIQI",
+     "Vous",
+     "Vous, ou le comptable avec le partage « paie »"
+    ],
+    [
+     "Déposer la DSN",
+     "Vous, hors de PILIQI",
+     "Le comptable, hors de PILIQI, ou vous"
+    ],
+    [
+     "Noter le dépôt de la DSN",
+     "Vous",
+     "Vous, ou le comptable avec le partage « paie »"
+    ],
+    [
+     "Saisir l’écriture de paie",
+     "Vous",
+     "Vous ou lui en « Tenue dans PILIQI » ; lui seul en tenue par lui"
+    ],
+    [
+     "Primes, heures, absences du mois",
+     "À donner à qui fait la paie",
+     "Échange « Paie » avec le comptable"
+    ]
+   ]
+  },
+  {
+   "t": "Qui paie quoi",
+   "tete": [
+    "Somme",
+    "Comment"
+   ],
+   "lignes": [
+    [
+     "Net des salariés",
+     "Vous le virez vous-même. En banque : compte 421."
+    ],
+    [
+     "Cotisations et prélèvement à la source",
+     "Les organismes les prélèvent, d’après la DSN. En banque : comptes 431, 437 et 4421."
+    ],
+    [
+     "PILIQI",
+     "Ne paie rien et ne déplace aucun argent."
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "La paie de novembre 2027 de Troc Multimédia",
+   "champs": [
+    [
+     "Établissement employeur",
+     "Troc Multimédia · SIRET 00667931000018"
+    ],
+    [
+     "Mois",
+     "Novembre 2027"
+    ],
+    [
+     "Cotisations patronales du mois (€)",
+     "817,00"
+    ]
+   ],
+   "ecriture": [
+    [
+     "641",
+     "Salaires bruts",
+     "4 300,00",
+     ""
+    ],
+    [
+     "645",
+     "Cotisations patronales",
+     "817,00",
+     ""
+    ],
+    [
+     "421",
+     "Net dû aux salariés",
+     "",
+     "3 281,00"
+    ],
+    [
+     "431",
+     "Urssaf",
+     "",
+     "1 315,80"
+    ],
+    [
+     "437",
+     "Autres organismes sociaux (retraite, prévoyance)",
+     "",
+     "447,20"
+    ],
+    [
+     "4421",
+     "Prélèvement à la source",
+     "",
+     "73,00"
+    ]
+   ],
+   "note": "La DSN porte 1 836 € : 946 de cotisations salariales, 817 patronales, 73 de prélèvement."
+  },
+  {
+   "t": "La date de la DSN de novembre",
+   "champs": [
+    [
+     "Date du dépôt",
+     "13/12/2027"
+    ],
+    [
+     "État",
+     "Déposée"
+    ]
+   ],
+   "note": "Elle était due le 15/12/2027 au plus tard."
+  }
+ ],
+ "suite": [
+  "Les montants déposés ne se recalculent jamais.",
+  "Une DSN passée sans dépôt noté apparaît dans « À faire ».",
+  "Les pièces de paie se gardent dix ans.",
+  "Pour un salarié qui demande ses pièces, préparez le ZIP depuis « Rémunérations »."
+ ],
+ "regles": [
+  "MIS19",
+  "MIS20",
+  "MIS21",
+  "MIS22",
+  "MIS23",
+  "MIS25",
+  "MIS26",
+  "MIS27",
+  "MIS28",
+  "MIS29",
+  "MIS30",
+  "CEQ70",
+  "CEQ71",
+  "CPT17",
+  "CPT19",
+  "CPT27",
+  "CPT28",
+  "AFO23"
+ ],
+ "ecrans": [
+  "816",
+  "823",
+  "824"
+ ]
+}

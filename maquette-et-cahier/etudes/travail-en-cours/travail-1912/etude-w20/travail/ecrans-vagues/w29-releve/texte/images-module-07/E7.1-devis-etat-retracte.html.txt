@@ -1,0 +1,116 @@
+Devis
+Annotation de maquette · ne se code pas
+Ajout · E7.1 · Un devis accepté puis rétracté par un client particulier : l'état « Rétracté » ; il ne se transforme plus en facture.
+R66 · rétractation d'un particulier (D4) : quatorze jours, formulaire type, demande de commencer avant la fin du délai ; « Rétracté » quand la rétractation est notée. La fonctionnalité « Renoncer au contrat ici » n'est pas installée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+Nouveau devis N
+Devis 6 2 devis attendent une réponse
+À envoyer 1 1 brouillon
+Expirent sous 7 jours 1 205,90 € à relancer
+À transformer en facture 1 59,80 € acceptés
+Statut
+Tous
+Brouillon
+Envoyé
+Accepté
+Refusé
+Expiré
+Transformé en facture
+Expirent dans les 7 jours
+À transformer en facture
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Colonnes
+Numéro ↕
+Client ↕
+Statut ↕
+TTC ↕
+Validité ↕
+À faire
+Actions
+DEV-MTR-2027-000078
+Créé le 14/10/2027
+SAS Nettoyage Pro Est
+Transformé en facture
+223,90 €
+13/11/2027
+DEV-MTR-2027-000077
+Créé le 24/10/2027
+Place de marché en ligne
+Refusé
+248,80 €
+23/11/2027
+DEV-MTR-2027-000076
+Créé le 21/11/2027
+Éco-organisme (bonus réparation)
+Rétracté
+59,80 €
+21/12/2027
+DEV-MTR-2027-000075
+Créé le 07/11/2027
+Opérateur Mobile Exemple
+Envoyé
+205,90 €
+07/12/2027 encore 4 j
+Expire le 07/12/2027
+DEV-MTR-2027-000074
+Créé le 23/11/2027
+SAS Nettoyage Pro Est
+Envoyé
+488,80 €
+23/12/2027 encore 20 j
+Brouillon
+Créé le 02/12/2027
+Place de marché en ligne
+Brouillon
+78,61 €
+01/01/2028
+À envoyer
+Affichage de 1 à 6 sur 6 résultats Total TTC : 1 305,81 €
+Par page
+10
+25
+50
+100

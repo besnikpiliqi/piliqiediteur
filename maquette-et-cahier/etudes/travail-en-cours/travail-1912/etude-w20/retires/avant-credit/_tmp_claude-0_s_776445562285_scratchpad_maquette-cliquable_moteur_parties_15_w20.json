@@ -1,0 +1,1628 @@
+{
+ "partie": "15",
+ "entrees": [
+  {
+   "decision": "page",
+   "cible": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "raison": "W20 : écran dessiné (E132, W20a)",
+   "w20": "W20a",
+   "page": "E15.3-090-fil-paie",
+   "index": 52,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "raison": "W20 : écran dessiné (E132, W20a)",
+   "w20": "W20a",
+   "page": "E15.3-090-fil-vide",
+   "index": 52,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "raison": "W20 : écran dessiné (E132, W20a)",
+   "w20": "W20a",
+   "page": "E15.3-090-messages",
+   "index": 52,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "raison": "W20 : écran dessiné (E132, W20a)",
+   "w20": "W20a",
+   "page": "N15.4-mon-expert-comptable-messages",
+   "index": 21,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.3-090-fil-paie",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20a",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "index": 54,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.3-090-fil-paie",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20a",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "index": 55,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "index": 56,
+   "libelle": "Créer le fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "raison": "W20 : écran dessiné par W20",
+   "w20": "W20a",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "index": 52,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.3-090-messages",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20a",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "index": 53,
+   "libelle": "Envoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "raison": "W20 : écran dessiné par W20",
+   "w20": "W20a",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+   "index": 52,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.3-090-messages",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20a",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+   "index": 53,
+   "libelle": "Envoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 62,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 63,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 64,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 65,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 66,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 67,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 68,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-depots-retirer",
+   "index": 60,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-depots-retirer",
+   "index": 61,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-depots-retirer",
+   "index": 62,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-depots-retirer",
+   "index": 63,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-depots-retirer",
+   "index": 64,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-depots-retirer",
+   "index": 65,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : écran dessiné (E041, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-depots-retirer",
+   "index": 66,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.4-091-copie-des-echanges",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20a",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 69,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.4-091-copie-des-echanges",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20a",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 70,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 : écran dessiné (E077, W20a)",
+   "w20": "W20a",
+   "page": "E15.2-089-a-faire",
+   "index": 54,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 : écran dessiné (E077, W20a)",
+   "w20": "W20a",
+   "page": "N15.3-repondre",
+   "index": 53,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 : écran dessiné (E077, W20a)",
+   "w20": "W20a",
+   "page": "N15.3-repondre-controle",
+   "index": 53,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 : écran dessiné (E077, W20a)",
+   "w20": "W20a",
+   "page": "N15.3-repondre-envoyee",
+   "index": 53,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 : écran dessiné (E077, W20a)",
+   "w20": "W20a",
+   "page": "N15.3-repondre-fichiers",
+   "index": 53,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 : écran dessiné (E077, W20a)",
+   "w20": "W20a",
+   "page": "N15.3-repondre-photos",
+   "index": 53,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 : écran dessiné (E077, W20a)",
+   "w20": "W20a",
+   "page": "N15.3-repondre-refus-fichiers",
+   "index": 53,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 : écran dessiné (E077, W20a)",
+   "w20": "W20a",
+   "page": "N15.3-repondre-sans-document",
+   "index": 53,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.2-089-a-faire",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20a",
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 60,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.2-089-a-faire",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20a",
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 62,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:F17.22-F15.6-098-poser-une-question",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 61,
+   "libelle": "Poser une question au cabinet",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 63,
+   "libelle": "Signer la lettre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "raison": "W20 : écran dessiné (E133, W20a)",
+   "w20": "W20a",
+   "page": "E15.7-075-administrateur",
+   "index": 17,
+   "libelle": "Documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "raison": "W20 : écran dessiné (E133, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-088-administrateur",
+   "index": 17,
+   "libelle": "Documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "raison": "W20 : écran dessiné (E133, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-089-administrateur",
+   "index": 17,
+   "libelle": "Documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "raison": "W20 : écran dessiné (E133, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-090-administrateur",
+   "index": 17,
+   "libelle": "Documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "index": 27,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "index": 28,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "index": 29,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "index": 30,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "index": 31,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-documents-mon-cabinet-vus-administrateur-fontain",
+   "index": 32,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "raison": "W20 : écran dessiné (E134, W20a)",
+   "w20": "W20a",
+   "page": "E15.7-075-administrateur",
+   "index": 22,
+   "libelle": "Le dossier vu par le cabinet",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "raison": "W20 : écran dessiné (E134, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-088-administrateur",
+   "index": 22,
+   "libelle": "Le dossier vu par le cabinet",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "raison": "W20 : écran dessiné (E134, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-089-administrateur",
+   "index": 22,
+   "libelle": "Le dossier vu par le cabinet",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "raison": "W20 : écran dessiné (E134, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-090-administrateur",
+   "index": 22,
+   "libelle": "Le dossier vu par le cabinet",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 25,
+   "libelle": "Synthèse",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 26,
+   "libelle": "Fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 27,
+   "libelle": "Pièces",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:R14.2-charges-sans-report-du-credit",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 28,
+   "libelle": "Charges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 29,
+   "libelle": "Banque",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.5-ecritures-brouillards",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 30,
+   "libelle": "Écritures",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.6-comptes-balance",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 31,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.1-tva-a-preparer",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 32,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.2-controles",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 33,
+   "libelle": "Contrôles",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.3-juridique-comptes-approuves",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 34,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F15.7-098-echanges-lecture-seule",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-dossier-vu-cabinet-vu-fontaine-administrateur",
+   "index": 35,
+   "libelle": "Échanges",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "raison": "W20 : écran dessiné (E168, W20a)",
+   "w20": "W20a",
+   "page": "R15.1-echanges-membre-retire",
+   "index": 13,
+   "libelle": "Messagerie",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "raison": "W20 : écran dessiné (E168, W20a)",
+   "w20": "W20a",
+   "page": "R15.1-echanges-sans-paie",
+   "index": 13,
+   "libelle": "Messagerie",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "raison": "W20 : écran dessiné (E168, W20a)",
+   "w20": "W20a",
+   "page": "R15.2-a-faire-borne-au-role",
+   "index": 13,
+   "libelle": "Messagerie",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.3-nouveau-fil",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "index": 25,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "index": 26,
+   "libelle": "Tous 8",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "index": 27,
+   "libelle": "Non lus 5",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "index": 28,
+   "libelle": "Mes dossiers 8",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "index": 29,
+   "libelle": "Clore le fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "index": 30,
+   "libelle": "Joindre des fichiers",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.3-messagerie",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "index": 31,
+   "libelle": "Envoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "raison": "W20 : écran dessiné (E169, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 60,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "raison": "W20 : écran dessiné (E169, W20a)",
+   "w20": "W20a",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 61,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "raison": "W20 : écran dessiné (E169, W20a)",
+   "w20": "W20a",
+   "page": "N15.4-mon-expert-comptable-documents",
+   "index": 23,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.4-091-copie-des-echanges",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20a",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 69,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.4-091-copie-des-echanges",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20a",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 70,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.1-messagerie-cabinet-vue-marc",
+   "raison": "W20 : écran dessiné (E283, W20a)",
+   "w20": "W20a",
+   "page": "R15.1-echanges-consultation",
+   "index": 13,
+   "libelle": "Messagerie",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.3-nouveau-fil",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-marc",
+   "index": 22,
+   "libelle": "Nouveau fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-marc",
+   "index": 23,
+   "libelle": "Tous 6",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-marc",
+   "index": 24,
+   "libelle": "Non lus 4",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-marc",
+   "index": 25,
+   "libelle": "Mes dossiers 6",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.1-echanges-du-dossier",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-marc",
+   "index": 26,
+   "libelle": "Clore le fil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.1-joindre-des-fichiers",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-marc",
+   "index": 27,
+   "libelle": "Joindre des fichiers",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.3-messagerie",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.1-messagerie-cabinet-vue-marc",
+   "index": 28,
+   "libelle": "Envoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+   "raison": "W20 : écran dessiné (E284, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-098-administrateur",
+   "index": 33,
+   "libelle": "Vue d’ensemble",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F15.7-089-administrateur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+   "index": 45,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F15.7-089-administrateur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+   "index": 46,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F15.7-089-administrateur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+   "index": 47,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F15.7-089-administrateur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+   "index": 48,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F15.7-089-administrateur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+   "index": 49,
+   "libelle": "Voir les 5 en attente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "03:E3.12-declarations-cabinet-exercice-2026",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr",
+   "index": 50,
+   "libelle": "Mes déclarations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-messages-mon-cabinet-vus-r-lambert-administrateu",
+   "raison": "W20 : écran dessiné (E285, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-098-administrateur",
+   "index": 34,
+   "libelle": "Messages",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "raison": "W20 : écran dessiné (E286, W20a)",
+   "w20": "W20a",
+   "page": "F15.7-098-administrateur",
+   "index": 35,
+   "libelle": "Documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 50,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 : lien du lot",
+   "w20": "W20a",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 51,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.1-accueil-proprietaire-etapes-depliees",
+   "raison": "W20 : écran dessiné (E902, W20r)",
+   "w20": "W20r",
+   "page": "R15.2-a-faire-du-cabinet",
+   "index": 28,
+   "libelle": "Afficher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "raison": "W20 suite : écran dessiné (E077, W20a)",
+   "w20": "suite",
+   "page": "N15.2-signature-lettre-mission-proprietaire-client-lec",
+   "index": 54,
+   "libelle": "Lire et signer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "raison": "W20 suite : écran dessiné (E169, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 60,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "raison": "W20 suite : écran dessiné (E169, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 61,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 62,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 63,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 64,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 65,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 66,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 67,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 68,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "raison": "W20 suite : écran dessiné (E169, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 60,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "raison": "W20 suite : écran dessiné (E169, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 61,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 62,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 63,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 64,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 65,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 66,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 67,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 68,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 52,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 53,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 54,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 55,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 56,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 57,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "raison": "W20 suite : écran dessiné (E041, W20a)",
+   "w20": "suite",
+   "page": "N15.7-documents-mon-cabinet-vus-r-lambert-administrate",
+   "index": 58,
+   "libelle": "Ouvrir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N15.2-nouvelle-demande-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N15.1-echanges-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N15.1-echanges-sans-echange",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-cabinet-non-verifie",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-proprietaire-en-lecture",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-nouveau-fil",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-annuler-une-demande",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-borne-au-role",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "N15.1-messagerie-cabinet-vue-paul-r-chef-mission",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-passer-en-paie",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "E15.4-091-copie-des-echanges",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-lien-termine",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "F15.7-098-echanges-lecture-seule",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-du-dossier",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "N15.2-nouvelle-demande",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "E15.1-088-cabinet-non-verifie",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "F15.11-090-phrase-d-en-tete",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.3-nouveau-fil",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-sans-echange",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "N15.2-nouvelle-demande-refus",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "E15.3-090-messages",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "E15.3-090-fil-paie",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-question-close-et-fil-clos",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "E15.4-091-depots-retirer",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-joindre-des-fichiers",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "F15.6-098-poser-une-question",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "N15.2-nouvelle-demande-plusieurs-pieces",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "N15.4-visionneuse-copie-figee-echanges-pdf-remise-fin",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "N15.4-visionneuse-document-remis-cabinet-pdf-bulletins",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-redemander",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-borne-au-role",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-membre-retire",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.3-messagerie",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "E15.3-090-fil-vide",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-borne-au-role",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-sans-paie",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.3-messagerie-cabinet-non-verifie",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E15.7-075-mon-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Tableau de bord » qui la suit",
+   "w20": "manuel",
+   "page": "E15.1-088-vue-d-ensemble",
+   "index": 4,
+   "libelle": "AT ATELIER MOREL SIREN 001 122 332",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R15.2-a-faire-du-cabinet",
+   "raison": "W20 manuel : carte en haut du menu : la page de l’entrée « Accueil » qui la suit",
+   "w20": "manuel",
+   "page": "R15.1-echanges-dossier-non-relie",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  }
+ ]
+}

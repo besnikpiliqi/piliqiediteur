@@ -1,0 +1,12 @@
+[
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Types de charge",
+  "cible": "10:N10.1-fenetre-types-charge-types-habituels-coches-type"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Ajouter un type",
+  "cible": "09:E9.7-ajouter-un-type-de-charge"
+ }
+]

@@ -1,0 +1,126 @@
+Devis
+Annotation de maquette · ne se code pas
+C3 · décision de l'éditeur du 10/12/2026 : après l'acceptation en ligne d'un particulier, le lien reste ouvert pour la seule rétractation jusqu'à la fin de son délai (devis.md). Code de la consommation, L. 221-21 et D. 221-5.
+Ajout · E7.2 · La rétractation faite par le client sur le lien : « Rétractation reçue le 03/12/2027 à 16:20 » ; le devis est « Rétracté » sans geste de l'établissement, qui en est prévenu.
+R66 · rétractation d'un particulier (D4) : quatorze jours, formulaire type, demande de commencer avant la fin du délai ; « Rétracté » quand la rétractation est notée. La fonctionnalité « Renoncer au contrat ici » n'est pas installée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Devis
+DEV-MTR-2027-000079
+Devis DEV-MTR-2027-000079
+Télécharger le PDF
+Rétractation reçue le 03/12/2027 à 16:20. Faite par le client sur le lien du devis : un accusé de réception lui est parti à [adresse masquée].
+Devis
+Numéro
+DEV-MTR-2027-000079
+Statut
+Rétracté
+Client
+Camille Roux
+Dernier envoi le
+29/11/2027
+Valide jusqu'au
+29/12/2027
+Accepté le
+03/12/2027 · Camille Roux · ACC-MTR-2027-0005
+Transformé en facture
+FAC-MTR-2027-000414
+Transformation en facture
+Un compte autorisé à vendre transforme le devis en facture.
+Envois
+Date et heure
+Nature
+Destinataire
+État
+03/12/2027 à 09:41
+Confirmation d'acceptation
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+29/11/2027 à 15:20
+Envoi
+[adresse masquée]
+Envoyé
+Voir le message envoyé
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+ECR-A15
+Écran de remplacement Galaxy A15
+1
+65,83 €
+79,00 €
+—
+20 %
+65,83 €
+13,17 €
+79,00 €
+Service
+Pose et main d'œuvre
+1
+32,50 €
+39,00 €
+—
+20 %
+32,50 €
+6,50 €
+39,00 €
+FILM-A15
+Film de protection écran
+1
+12,42 €
+14,90 €
+—
+20 %
+12,42 €
+2,48 €
+14,90 €
+Totaux et règlement
+Total HT
+110,75 €
+Total TVA
+22,15 €
+Total TTC
+132,90 €

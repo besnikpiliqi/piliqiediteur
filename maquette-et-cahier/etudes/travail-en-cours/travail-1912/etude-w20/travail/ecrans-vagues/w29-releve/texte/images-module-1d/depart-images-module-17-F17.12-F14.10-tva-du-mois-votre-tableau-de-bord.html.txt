@@ -1,0 +1,304 @@
+Charges · TVA du mois, « votre tableau de bord » · correction
+Annotation de maquette · ne se code pas
+Correction proposée · Page « F14.10-tva-du-mois-votre-tableau-de-bord » de la partie 14, corrigée : ce que la règle citée exige. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · « CE-2027-11-0655 » devient « FAC-LYS-2027-000291 » : la facture d'honoraires est une facture ordinaire de l'établissement de facturation du cabinet, dans sa série « FAC », jamais numérotée par dossier (F17.12 ; D5 ; cabinets.md l. 56).
+F17.12 · la numérotation par dossier « CE-AAAA-MM-NNNN » n'est pas celle d'une facture de l'établissement : le numéro est celui de sa série.
+Données fixes · le numéro FAC-LYS-2027-000290 est fictif, dans la série de décembre.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Charges
+Charges validées en 2027
+46 943,84 €
+Hors taxes · 92 charges validées
+TVA récupérée
+8 717,50 €
+Sur les charges validées
+À valider par le cabinet
+3
+Déposées par la société
+Renvoyées par le cabinet
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Établissement
+Toute la société et tous les établissements
+Toute la société seulement
+Nantes · Talensac
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Assurances
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Véhicule de tourisme (achat, location, entretien)
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Abonnements et logiciels
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Autres
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+Établissement
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 01/11/2027
+SCI Talensac N° LOY-11 Plateforme agréée
+Nantes · Talensac
+2 520,00 €
+420,00 €
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° FAC-LYS-2027-000291 Plateforme agréée
+Toute la société
+780,00 €
+130,00 €
+! À valider
+Véhicule de tourisme (achat, location, entretien) Pièce du 25/11/2027
+Garage du Port N° GP-27-3310 Saisie du client · J. Masson
+Toute la société
+426,00 €
+0,00 € sur 71,00 €
+Écrire les chiffres
+! À valider
+Publicité Pièce du 22/11/2027
+Régie Pub Ouest N° RPO-2027-1187 Plateforme agréée
+Toute la société
+576,00 €
+96,00 €
+Écrire les chiffres
+! À valider
+Autres Pièce du 30/11/2027
+Place de marché en ligne (Irlande) N° PDM-COM-11-2027-TM · établi hors de France Saisie du client · J. Masson
+Toute la société
+412,80 €
+82,56 €
+Écrire les chiffres
+Total du mois
+4 714,80 €
+728,56 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+1 277,11 €
+ventes nettes des avoirs
+TVA déductible
+1 426,00 €
+achats 876,00 € + charges validées 550,00 €
+TVA du mois (réelle)
+-148,89 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+-244,89 €
+avec 178,56 € de TVA de charges à valider
+TVA du trimestre après le report du crédit : 4e trimestre 2027
+TVA collectée
+TVA déductible
+TVA du trimestre
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+5 298,00 €
+3 387,59 €
+1 910,41 €
+600,00 €
+1 310,41 €
+0,00 €
+Estimation, avec les charges à valider
+5 380,56 €
+3 566,15 €
+1 814,41 €
+600,00 €
+1 214,41 €
+0,00 €
+TVA du trimestre 1 910,41 € − crédit reporté 600,00 € = 1 310,41 € à payer.
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.

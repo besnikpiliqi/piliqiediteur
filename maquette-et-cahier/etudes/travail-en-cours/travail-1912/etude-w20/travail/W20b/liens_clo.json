@@ -1,0 +1,42 @@
+[
+ {
+  "page": "N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+  "libelle": "Voir",
+  "cible": "25:N25.11-ouvertures-liste"
+ },
+ {
+  "page": "N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite",
+  "libelle": "Fermer la notification",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.8-cloche-ouverte-avec-sa-carte-vue-m-joseph-respon",
+  "libelle": "Voir",
+  "cible": "07:E7.1-devis-colonne-envoi"
+ },
+ {
+  "page": "N26.8-cloche-ouverte-avec-sa-carte-vue-m-joseph-respon",
+  "libelle": "Fermer la notification",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.8-cloche-ouverte-avec-sa-carte-vue-t-girard-vendeu",
+  "libelle": "Voir",
+  "cible": "07:E7.1-devis-colonne-envoi"
+ },
+ {
+  "page": "N26.8-cloche-ouverte-avec-sa-carte-vue-t-girard-vendeu",
+  "libelle": "Fermer la notification",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+  "libelle": "Voir",
+  "cible": "15:R15.1-echanges-du-dossier"
+ },
+ {
+  "page": "N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c",
+  "libelle": "Fermer la notification",
+  "cible": "depart"
+ }
+]

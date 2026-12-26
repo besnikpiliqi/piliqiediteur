@@ -1,0 +1,54 @@
+Dossier 0731 · lien terminé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Dossier 0731 · collaboratrice comptable : la fiche du dossier 0731 SARL Café Rivoli, au lien terminé, vue par Inès B. : en lecture, sans plus aucun accès aux pièces du client (equipe-du-cabinet.md l. 72).
+Ajout · la ligne « Mon rôle » : chaque membre voit son rôle sur chacun de ses dossiers (equipe-du-cabinet.md l. 47 et l. 48).
+Ajout · la date de fin de la relation se lit : seuls le propriétaire et le signataire du dossier la notent, d'où ni « Noter la date » ni « Composer l'équipe » (equipe-du-cabinet.md l. 76 ; equipe-du-cabinet.md l. 16 et l. 59).
+Ajout · l'équipe reste au cabinet à la fin du lien : le dossier garde ses travaux et ses livrables, en lecture (equipe-du-cabinet.md l. 72).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+SARL Café Rivoli
+Dossier 0731 · SIREN 009 663 345
+Lien terminé
+Le lien avec ce client a pris fin le 30/11/2027, à son initiative
+Le dossier reste au cabinet, en lecture : ses travaux et ses livrables. Il n'ouvre plus aucune pièce ni aucun partage du client.
+Le dossier
+État
+Lien terminé
+Mon rôle
+Collaboratrice comptable
+SIREN
+009 663 345
+Établissement de facturation
+Cabinet Exemple · Lyon 2e (siège)
+Activité
+Café-restaurant · 5 salariés
+Fin de la relation avec le client
+30/11/2027 Le client a mis fin au lien. La vigilance du dossier se garde cinq ans après cette date, puis s'efface.
+Équipe du dossier
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable

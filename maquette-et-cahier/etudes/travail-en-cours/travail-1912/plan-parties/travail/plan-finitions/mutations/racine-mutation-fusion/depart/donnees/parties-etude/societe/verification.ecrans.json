@@ -1,0 +1,1539 @@
+{
+ "partie": "societe/verification",
+ "ecrans": [
+  {
+   "code": "E24.1",
+   "galerie": "E24.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/E24.1-verification-validee-abonnement-administrateur.html",
+     "titre": "Vérification de la société, validée : « Votre abonnement commence », administrateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/E24.1-verification-validee-abonnement-proprietaire.html",
+     "titre": "Vérification de la société, validée : « Votre abonnement commence », propriétaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Votre courrier",
+     "Ce que la validation ouvre",
+     "Votre abonnement commence"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre courrierInscription confirmée03/12/2027 à 09:41Courrier recommandé envoyé03/12/2027Remis au représentant légal06/12/2027Code saisi : s",
+     "Votre abonnement commenceDepuis le 06/12/2027, PILIQI compte vos établissements ouverts : 49,00 € HT (58,80 € TTC) par établissement et par "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Lire les conditions de l’abonnement",
+     "sorte": "mène à",
+     "cible": "E24.9 · Conditions générales : la partie « Abonnement »",
+     "partie_cible": "societe/abonnement",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/E24.1-verification-validee-abonnement-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.15",
+   "galerie": "E9.15",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/E9.15-verification-connexion-a-la-plateforme.html",
+     "titre": "Vérification de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Où en est votre société"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.15-verification-connexion-a-la-plateforme.html"
+    }
+   ]
+  },
+  {
+   "code": "K1",
+   "galerie": "Le code du courrier recommandé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/K1-code-saisie.html",
+     "titre": "Saisir le code du courrier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Saisir le code du courrier"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text",
+      "nom": "siren"
+     },
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code"
+     },
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir le code du courrierSaisissez le SIREN et le code imprimés sur le courrier recommandé. La personne qui saisit ce code devient propriét"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    },
+    {
+     "libelle": "Me connecter pour demander un nouveau courrier",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "V3 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K1-code-saisie.html"
+    }
+   ]
+  },
+  {
+   "code": "K2",
+   "galerie": "Le code du courrier recommandé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/K2-code-faux.html",
+     "titre": "Code du courrier refusé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Saisir le code du courrier"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text",
+      "nom": "siren"
+     },
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code"
+     },
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir le code du courrierSaisissez le SIREN et le code imprimés sur le courrier recommandé. La personne qui saisit ce code devient propriét"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "K2 · Code du courrier refusé",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    },
+    {
+     "libelle": "Me connecter pour demander un nouveau courrier",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K2-code-faux.html"
+    }
+   ]
+  },
+  {
+   "code": "K3",
+   "galerie": "Le code du courrier recommandé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/K3-code-trop-de-saisies.html",
+     "titre": "Trop de saisies",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Saisir le code du courrier"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text",
+      "nom": "siren"
+     },
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code"
+     },
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir le code du courrierSaisissez le SIREN et le code imprimés sur le courrier recommandé. La personne qui saisit ce code devient propriét"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "K3 · Trop de saisies",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    },
+    {
+     "libelle": "Me connecter pour demander un nouveau courrier",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K3-code-trop-de-saisies.html"
+    }
+   ]
+  },
+  {
+   "code": "K4",
+   "galerie": "Le code du courrier recommandé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/K4-code-mot-de-passe.html",
+     "titre": "Mot de passe de l’inscription",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Saisir le code du courrier"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text",
+      "nom": "siren"
+     },
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code"
+     },
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Confirmation du mot de passe (si vous le choisissez maintenant)",
+      "type": "password",
+      "nom": "mdp2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir le code du courrierSaisissez le SIREN et le code imprimés sur le courrier recommandé. La personne qui saisit ce code devient propriét"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "K4 · Mot de passe de l’inscription",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    },
+    {
+     "libelle": "Me connecter pour demander un nouveau courrier",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K4-code-mot-de-passe.html"
+    }
+   ]
+  },
+  {
+   "code": "K5",
+   "galerie": "Le code du courrier recommandé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/K5-code-validation-impossible.html",
+     "titre": "Validation impossible",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Saisir le code du courrier"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text",
+      "nom": "siren"
+     },
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code"
+     },
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir le code du courrierSaisissez le SIREN et le code imprimés sur le courrier recommandé. La personne qui saisit ce code devient propriét"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "K5 · Validation impossible",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    },
+    {
+     "libelle": "Me connecter pour demander un nouveau courrier",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K5-code-validation-impossible.html"
+    }
+   ]
+  },
+  {
+   "code": "K6",
+   "galerie": "Le code du courrier recommandé",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/K6-code-procedure-editeur.html",
+     "titre": "Code d’une procédure de l’éditeur",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Saisir le code du courrier"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN",
+      "type": "text",
+      "nom": "siren"
+     },
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir le code du courrierObjet du courrier : récupération de l’accès du propriétaire. Saisissez le SIREN et le code imprimés sur le courrie"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Valider",
+     "sorte": "affiche",
+     "cible": "K6 · Code d’une procédure de l’éditeur",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/K6-code-procedure-editeur.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K6-code-procedure-editeur.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K6-code-procedure-editeur.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K6-code-procedure-editeur.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K6-code-procedure-editeur.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K6-code-procedure-editeur.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/K6-code-procedure-editeur.html"
+    }
+   ]
+  },
+  {
+   "code": "L3",
+   "galerie": "Lien avec un SIREN et vérification de la société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/L3-lien-adresse-introuvable.html",
+     "titre": "Confirmez votre inscription · courrier impossible",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Confirmez votre inscription",
+     "Votre activité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Entreprise",
+      "type": "radio",
+      "nom": "ctype"
+     },
+     {
+      "libelle": "Cabinet d’expertise comptable",
+      "type": "radio",
+      "nom": "ctype"
+     },
+     {
+      "libelle": "J’ai compris que ce type d’activité ne pourra plus changer.",
+      "type": "checkbox",
+      "nom": "ok"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Confirmez votre inscriptionRelisez : à la confirmation, votre société et votre compte sont créés.SociétéBRASSERIE DU QUAI SAS · SIREN 006 37"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Confirmer",
+     "sorte": "affiche",
+     "cible": "L3 · Confirmez votre inscription · courrier impossible",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "A3 · Inscription · le propriétaire",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "L1 · Votre lien · établissements",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "L2 · Votre lien · votre vente",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "mène à",
+     "cible": "L2 · Votre lien · votre vente",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/L3-lien-adresse-introuvable.html"
+    }
+   ]
+  },
+  {
+   "code": "N8",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N8-courrier-recommande.html",
+     "titre": "Le courrier recommandé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "V2",
+   "galerie": "Le courrier recommandé, côté société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/V2-verification-attente.html",
+     "titre": "Vérification de la société",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/V2-verification-attente-diffusion-partielle.html",
+     "titre": "Vérification de la société · diffusion partielle",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/V2-verification-courrier-impossible.html",
+     "titre": "Vérification de la société · courrier impossible",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Où en est votre courrier",
+     "Destinataire du courrier",
+     "Saisir le code",
+     "Contrôle des établissements",
+     "Le courrier n’arrive pas ?",
+     "Courrier recommandé",
+     "Des pièces pour l’éditeur"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code-app"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Où en est votre courrierInscription confirmée03/12/2027 à 09:41Courrier recommandé envoyé03/12/2027 · au nom du représentant légalRemise con",
+     "Où en est votre courrierInscription confirmée03/12/2027 à 09:41Aucun courrier envoyéAucune adresse lisible au registreDépôt de piècesPossibl"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "affiche",
+     "cible": "V7 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2b/V2-verification-courrier-impossible.html"
+    },
+    {
+     "libelle": "Revérifier auprès de l’INSEE",
+     "sorte": "affiche",
+     "cible": "V2 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/V2-verification-attente.html"
+    },
+    {
+     "libelle": "Demander un nouveau courrier",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2/V2-verification-attente.html"
+    },
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2/V2-verification-attente.html"
+    },
+    {
+     "libelle": "Valider",
+     "sorte": "mène à",
+     "cible": "V3 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/V2-verification-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "V3",
+   "galerie": "Le courrier recommandé, côté société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/V3-verification-valide.html",
+     "titre": "Vérification de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Votre courrier",
+     "Ce que la validation ouvre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre courrierInscription confirmée03/12/2027 à 09:41Courrier recommandé envoyé03/12/2027Remis au représentant légal06/12/2027Code saisi : s"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "V4",
+   "galerie": "Le courrier recommandé, côté société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/V4-verification-expire-bientot.html",
+     "titre": "Vérification de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Où en est votre courrier",
+     "Saisir le code",
+     "Le courrier n’arrive pas ?"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code-app"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Où en est votre courrierInscription confirmée05/11/2027Courrier recommandé envoyé05/11/2027Code non saisiIl vaut jusqu’au 05/12/2027, dans 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Demander un nouveau courrier",
+     "sorte": "affiche",
+     "cible": "V5 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2/V4-verification-expire-bientot.html"
+    },
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2/V4-verification-expire-bientot.html"
+    }
+   ]
+  },
+  {
+   "code": "V5",
+   "galerie": "Le courrier recommandé, côté société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/V5-nouveau-courrier.html",
+     "titre": "Vérification de la société",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/V5-nouveau-courrier-diffusion-partielle.html",
+     "titre": "Nouveau courrier recommandé · diffusion partielle",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Où en est votre courrier",
+     "Saisir le code",
+     "Le courrier n’arrive pas ?"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code-app"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Où en est votre courrierInscription confirmée05/11/2027Courrier recommandé envoyé05/11/2027Code non saisiIl vaut jusqu’au 05/12/2027, dans 2"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Demander un nouveau courrier",
+     "intitules": [
+      "Demander un nouveau courrier",
+      "Destinataire du courrier"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": [
+      "Destinataire du courrierÉtienne GarnierPrésident de la SAS Brasserie du Quai8 quai des Tonneliers33000 BordeauxNom lu au registre national d",
+      "Destinataire du courrierNadia PerretRennesCe SIREN est en diffusion partielle : seuls le nom et la commune s’affichent, jamais la voie. Remi"
+     ]
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Demander un nouveau courrier",
+     "sorte": "affiche",
+     "cible": "V5 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/V5-nouveau-courrier.html"
+    },
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2/V5-nouveau-courrier.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "V4 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-2/V5-nouveau-courrier.html"
+    },
+    {
+     "libelle": "Envoyer un nouveau courrier",
+     "sorte": "affiche",
+     "cible": "V6 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-2/V5-nouveau-courrier.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "V4 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-2/V5-nouveau-courrier.html"
+    }
+   ]
+  },
+  {
+   "code": "V6",
+   "galerie": "Le courrier recommandé, côté société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/V6-courrier-epuise.html",
+     "titre": "Vérification de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Où en est votre courrier",
+     "Saisir le code",
+     "Le courrier n’arrive pas ?"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code-app"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Où en est votre courrierPremier courrier envoyé30/10/2027 · son code ne vaut plusNouveau courrier envoyé15/11/2027 · le seul permisCode non "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "affiche",
+     "cible": "V7 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-2/V6-courrier-epuise.html"
+    }
+   ]
+  },
+  {
+   "code": "V7",
+   "galerie": "Le courrier recommandé, côté société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/V7-depot-de-pieces.html",
+     "titre": "Vérification de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Où en est votre courrier",
+     "Saisir le code",
+     "Le courrier n’arrive pas ?"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code-app"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Où en est votre courrierPremier courrier envoyé30/10/2027 · son code ne vaut plusNouveau courrier envoyé15/11/2027 · le seul permisCode non "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer des pièces pour l’éditeur",
+     "intitules": [
+      "Déposer des pièces pour l’éditeur",
+      "Pièce"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Extrait Kbis ou extrait du registre national des entreprises",
+       "type": "radio",
+       "nom": "piece"
+      },
+      {
+       "libelle": "Pièce d’identité du représentant légal",
+       "type": "radio",
+       "nom": "piece"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "affiche",
+     "cible": "V7 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/V7-depot-de-pieces.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "V6 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-2/V7-depot-de-pieces.html"
+    },
+    {
+     "libelle": "Déposer la pièce",
+     "sorte": "affiche",
+     "cible": "V8 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-2/V7-depot-de-pieces.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "V6 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-2/V7-depot-de-pieces.html"
+    }
+   ]
+  },
+  {
+   "code": "V8",
+   "galerie": "Le courrier recommandé, côté société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/V8-piece-deposee.html",
+     "titre": "Vérification de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Où en est votre dossier",
+     "Saisir le code",
+     "Le courrier n’arrive pas ?"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code du courrier (XXXX-XXXX-XXXX)",
+      "type": "text",
+      "nom": "code-app"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Où en est votre dossierNouveau courrier envoyé15/11/2027Pièce déposée03/12/2027 · extrait KbisL’éditeur traite votre casIl vous écrit : seul"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déposer des pièces pour l’éditeur",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2/V8-piece-deposee.html"
+    }
+   ]
+  },
+  {
+   "code": "VS1",
+   "galerie": "Vérification de la société (7 bis.3)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2c/VS1-verification-administrateur-attente.html",
+     "titre": "Vérification de la société · administrateur · en attente du code",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/VS1-verification-administrateur-courrier-epuise.html",
+     "titre": "Vérification de la société · administrateur · dernier courrier envoyé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/VS1-verification-administrateur-expire-bientot.html",
+     "titre": "Vérification de la société · administrateur · code qui expire bientôt",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/VS1-verification-administrateur-piece-deposee.html",
+     "titre": "Vérification de la société · administrateur · pièces déposées",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2c/VS1-verification-administrateur-valide.html",
+     "titre": "Vérification de la société · administrateur · validée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Où en est votre courrier",
+     "Destinataire du courrier",
+     "Contrôle des établissements",
+     "Le courrier n’arrive pas ?",
+     "Où en est votre dossier",
+     "Votre courrier",
+     "Ce que la validation ouvre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Où en est votre courrierInscription confirmée03/12/2027 à 09:41Courrier recommandé envoyé03/12/2027 · au nom du représentant légalRemise con",
+     "Où en est votre courrierPremier courrier envoyé30/10/2027 · son code ne vaut plusNouveau courrier envoyé15/11/2027 · le seul permisCode non ",
+     "Où en est votre courrierInscription confirmée05/11/2027Courrier recommandé envoyé05/11/2027Code non saisiIl vaut jusqu’au 05/12/2027, dans 2",
+     "Où en est votre dossierNouveau courrier envoyé15/11/2027Pièce déposée03/12/2027 · extrait KbisL’éditeur traite votre casIl vous écrit : seul",
+     "Votre courrierInscription confirmée03/12/2027 à 09:41Courrier recommandé envoyé03/12/2027Remis au représentant légal06/12/2027Code saisi : s"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Revérifier auprès de l’INSEE",
+     "sorte": "affiche",
+     "cible": "VS1 · Vérification de la société · administrateur · en attente du code",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2c/VS1-verification-administrateur-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "VS2",
+   "galerie": "Vérification de la société (7 bis.3)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2c/VS2-verification-invitation-cabinet.html",
+     "titre": "Vérification de la société · validée par l’invitation d’un cabinet",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Votre inscription",
+     "Ce que la validation ouvre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre inscriptionInvitation de Cabinet Exemple reçue01/12/2027Société inscrite et validée par l’invitation02/12/2027 à 14:05Ce que la valida"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "VS3",
+   "galerie": "Vérification de la société (7 bis.3)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2c/VS3-verification-propriete-transmise.html",
+     "titre": "Vérification de la société · propriété transmise",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérification de la société",
+     "Votre courrier",
+     "Ce que la validation ouvre"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre courrierInscription confirmée03/12/2027 à 09:41Courrier recommandé envoyé03/12/2027Remis au représentant légal06/12/2027Code saisi : s"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,1931 @@
+{
+ "partie": "cabinet/mission",
+ "ecrans": [
+  {
+   "code": "F18.6",
+   "galerie": "F18.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+     "titre": "Lettre de mission · signer pour le cabinet · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Lettre de mission 2028",
+     "Le modèle du cabinet",
+     "Préalables du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Le modèle du cabinetIdentité du cabinet et mention du tableau de l’Ordre de LyonCabinet Exemple · SIREN 009 900 119 · tableau de l’Ordre de ",
+     "Préalables du dossierIdentification du clientEnregistrée le 28/11/2027 par Claire D.FaiteNiveau de risqueStandard · enregistré le 28/11/2027"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Signer pour le cabinet",
+     "intitules": [
+      "Signer pour le cabinet"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [
+      [
+       "Lettre",
+       "Lettre de mission 2028 · version 1"
+      ],
+      [
+       "Signataire",
+       "Claire D., expert-comptable, tableau de l’Ordre de Lyon, n° 14-0042871"
+      ],
+      [
+       "Préalables",
+       "Identification, niveau de risque et article 163 enregistrés"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation remise au client",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · le client ne partage pas sa paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Signer la lettre",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.16",
+   "galerie": "N17.16",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html",
+     "titre": "Lettre de mission · préparée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html",
+     "titre": "Préparer la lettre · première lettre · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-refus.html",
+     "titre": "Préparer la lettre · aucune mission · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-sans-modele.html",
+     "titre": "Préparer la lettre · sans modèle · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission.html",
+     "titre": "Préparer la lettre · nouvelle version · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Lettre de mission 2028",
+     "D’après le modèle « Présentation et paie » du 01/12/2027",
+     "Préalables du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "D’après le modèle « Présentation et paie » du 01/12/2027Les textes de la version du modèle en vigueur, copiés dans la lettre : ils s’y chang",
+     "Préalables du dossierIdentification du clientEnregistrée le 28/11/2027 par Claire D.FaiteNiveau de risqueFaible · Vigilance standard · enreg"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Préparer la lettre de mission",
+     "intitules": [
+      "Préparer la lettre de mission"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Modèle de lettre de mission",
+       "type": "select",
+       "nom": "p-modele",
+       "choix": [
+        "Présentation et paie · version du 01/12/2027",
+        "Tenue et déclarations · version du 15/11/2027"
+       ]
+      },
+      {
+       "libelle": "Tenue de la comptabilité",
+       "type": "checkbox",
+       "nom": "p-m0"
+      },
+      {
+       "libelle": "Présentation des comptes annuels",
+       "type": "checkbox",
+       "nom": "p-m1"
+      },
+      {
+       "libelle": "Déclarations fiscales",
+       "type": "checkbox",
+       "nom": "p-m2"
+      },
+      {
+       "libelle": "Paie et DSN",
+       "type": "checkbox",
+       "nom": "p-m3"
+      },
+      {
+       "libelle": "Juridique annuel",
+       "type": "checkbox",
+       "nom": "p-m4"
+      },
+      {
+       "libelle": "Conseil",
+       "type": "checkbox",
+       "nom": "p-m5"
+      },
+      {
+       "libelle": "Partir de la version du 03/12/2027Les textes déjà écrits dans la version précédente sont repris.",
+       "type": "radio",
+       "nom": "p-base"
+      },
+      {
+       "libelle": "Repartir du modèleLes textes du modèle en vigueur y sont recopiés ; ce que remplit le dossier reste.",
+       "type": "radio",
+       "nom": "p-base"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Enregistrer le brouillon",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Repartir du modèle",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Signer pour le cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · case fermée",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · modèle et rubriques",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · modèle et rubriques",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html"
+    },
+    {
+     "libelle": "Préparer la lettre",
+     "sorte": "affiche",
+     "cible": "N17.16 · Lettre de mission · préparée · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html"
+    },
+    {
+     "libelle": "Préparer la lettre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-refus.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.4",
+   "galerie": "N17.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.4-temps-passe-du-dossier-par-membre.html",
+     "titre": "Temps passé · dossier par membre",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Temps passé · dossier 0427",
+     "Par membre, par mission et par mois"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Membre",
+       "Mission",
+       "Temps de l’exercice",
+       "Novembre"
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Par membre, par mission et par moisMembreMissionTemps de l’exerciceNovembrePaul R.Comptabilité31,2 h2,8 hInès B.Comptabilité52,0 h4,7 hSarah"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · case fermée",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-temps-passe-du-dossier-par-membre.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.6",
+   "galerie": "N17.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html",
+     "titre": "Lettre de mission · déposer hors de PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html",
+     "titre": "Lettre de mission · envoyer et versions",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html",
+     "titre": "Lettre de mission · modèle et rubriques",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+     "titre": "Lettre de mission · signer pour le cabinet",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dr A. K., médecin",
+     "Lettre de mission 2028",
+     "Lettre signée hors de PILIQI",
+     "SAS Atelier Morel",
+     "Lettre signée par le cabinet",
+     "Versions",
+     "D’après le modèle « Présentation et paie » du 01/12/2027",
+     "Préalables du dossier",
+     "Le modèle du cabinet"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388Dr A. K., médecinMédecin généraliste, secteur 1 · sans salariéCDPR",
+     "Lettre signée hors de PILIQILettre 2027Le client n’est pas sur PILIQI : il signe hors de PILIQI.À déposerDéposer la lettre signée hors de PI",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Lettre signée par le cabinetVersion 2Signée le 02/12/2027 à 16:20 par Claire D., expert-comptable, n° d’inscription 14-0042871, tableau de l",
+     "VersionsVersion 2Signée par le cabinet le 02/12/2027En coursVersion 1Brouillon du 28/11/2027RemplacéeLettre 2027Signée des deux côtés le 12/",
+     "D’après le modèle « Présentation et paie » du 01/12/2027Les textes de la version du modèle en vigueur, copiés dans la lettre : ils s’y chang",
+     "Préalables du dossierIdentification du clientEnregistrée le 28/11/2027 par Claire D.FaiteNiveau de risqueFaible · Vigilance standard · enreg",
+     "Le modèle du cabinetIdentité du cabinet et mention du tableau de l’Ordre de LyonCabinet Exemple · SIREN 009 900 119 · tableau de l’Ordre de ",
+     "Préalables du dossierIdentification du clientEnregistrée le 28/11/2027 par Claire D.FaiteNiveau de risqueStandard · enregistré le 28/11/2027"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer la lettre signée hors de PILIQI",
+     "intitules": [
+      "Déposer la lettre signée hors de PILIQI"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de signature du client",
+       "type": "text"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Signer pour le cabinet",
+     "intitules": [
+      "Signer pour le cabinet"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [
+      [
+       "Lettre",
+       "Lettre de mission 2028 · version 1"
+      ],
+      [
+       "Signataire",
+       "Claire D., expert-comptable, tableau de l’Ordre de Lyon, n° 14-0042871"
+      ],
+      [
+       "Préalables",
+       "Identification, niveau de risque et article 163 enregistrés"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Déposer la lettre signée hors de PILIQI",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · déposer hors de PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Enregistrer le brouillon",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · modèle et rubriques",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html"
+    },
+    {
+     "libelle": "Envoyer au client",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Repartir du modèle",
+     "sorte": "affiche",
+     "cible": "N17.16 · Préparer la lettre · nouvelle version · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html"
+    },
+    {
+     "libelle": "Signer pour le cabinet",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · déposée et notée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · client non lié",
+     "partie_cible": "cabinet/declaration",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "mène à",
+     "cible": "R16.4 · Recettes et dépenses · client non lié (BNC)",
+     "partie_cible": "cabinet/recettes-et-depenses",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "F17.20 · Synthèse · client non lié (BNC) · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · case fermée",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · non relié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Déposer la lettre",
+     "sorte": "affiche",
+     "cible": "R17.4 · Mission · signée hors de PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Signer la lettre",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · envoyer et versions",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "F17.20 · Synthèse · client non lié (BNC) · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "F17.20 · Synthèse · client non lié (BNC) · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html"
+    }
+   ]
+  },
+  {
+   "code": "R17.4",
+   "galerie": "R17.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/R17.4-mission-chef-de-mission.html",
+     "titre": "Mission · chef de mission",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.4-mission-collaboratrice-son-temps.html",
+     "titre": "Mission · collaboratrice comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.4-mission-lettre-non-signee.html",
+     "titre": "Mission · lettre non signée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.4-mission-signataire-lettre-a-signer.html",
+     "titre": "Mission · signataire, lettre à signer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+     "titre": "Mission · signée hors de PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.4-mission-temps-au-dela-du-budget.html",
+     "titre": "Mission · temps au-delà du budget",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Lettre de mission",
+     "Lettre de mission 2028",
+     "Temps passé en 2027",
+     "Honoraires facturés",
+     "SAS Mobile Express",
+     "Lettre de mission 2027",
+     "Dr A. K., médecin"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Mois",
+       "Montant HT",
+       "État"
+      ],
+      "exemple": [
+       "FAC-CAB-2027-000289",
+       "novembre",
+       "890,00 €",
+       "Restant dû1 068,00 € · échéance 25/12"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Lettre de missionPrésentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuelHonoraires890,00 € HT par mois (comptabilité, paie",
+     "Lettre de mission 2028Signée par le cabinetCabinet Exemple (Claire D.)expert-comptable, n° d’inscription 14-0042871, tableau de l’Ordre de L",
+     "Temps passé en 2027118,4 hsur 142 h budgétées83 %Par missionPrésentation des comptes annuels81,5 hPaie et DSN25,9 hJuridique annuel11 hPar m",
+     "Honoraires facturés11 factures de 890,00 € HT : 9 790,00 € HT depuis janvier, dont 890,00 € HT restant dû (1 facture).FactureMoisMontant HTÉ",
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "Lettre de missionPrésentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuelHonoraires1 100,00 € HT par mois (comptabilité, pa",
+     "Lettre de mission 2027Cabinet Exemple (Claire D.)expert-comptable, n° d’inscription 14-0042871Signée le 12/01/2027Le clientÀ signerLettre de",
+     "Lettre de mission 2028BrouillonCabinet Exemple (Claire D.)À signerLe clientÀ envoyerBrouillon, version 1 : le modèle du cabinet, rubriques r",
+     "0388Dr A. K., médecinMédecin généraliste, secteur 1 · sans salariéCDPR",
+     "Lettre de missionDéclaration 2035 des revenusComptabilité de recettes et dépensesHonoraires220,00 € HT par mois (recettes et dépenses, décla",
+     "Temps passé en 2027148,5 hsur 142 h budgétées100 %Le temps passé de l’exercice 2027 dépasse le budget de la lettre de mission : 148,5 h sur "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-lettre-non-signee.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-lettre-non-signee.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-lettre-non-signee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-lettre-non-signee.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-lettre-non-signee.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    },
+    {
+     "libelle": "Signer pour le cabinet",
+     "sorte": "affiche",
+     "cible": "N17.6 · Lettre de mission · signer pour le cabinet",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-lettre-non-signee.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-lettre-non-signee.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · dossier sans signataire",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "F17.12 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-collaboratrice-son-temps.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · étape 1, contrôles bloquants",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "mène à",
+     "cible": "N17.3 · Livrables · client non lié",
+     "partie_cible": "cabinet/declaration",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · propriétaire sans rôle de paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-lettre-non-signee.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-collaboratrice-son-temps.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "mène à",
+     "cible": "R16.4 · Recettes et dépenses · client non lié (BNC)",
+     "partie_cible": "cabinet/recettes-et-depenses",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "Rédiger",
+     "sorte": "mène à",
+     "cible": "N17.6 · Lettre de mission · modèle et rubriques",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    },
+    {
+     "libelle": "Saisir mon temps",
+     "sorte": "mène à",
+     "cible": "N17.4 · Mon temps · saisie et semaine",
+     "partie_cible": "cabinet/mon-temps",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-collaboratrice-son-temps.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "Q16.2 · Question ouverte · tuiles et graphique de la synthèse",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-collaboratrice-son-temps.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "F17.20 · Synthèse · client non lié (BNC) · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signee-hors-de-piliqi.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "F17.12 · Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-chef-de-mission.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-collaboratrice-son-temps.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.4-mission-signataire-lettre-a-signer.html"
+    }
+   ]
+  },
+  {
+   "code": "E17.2",
+   "galerie": "E17.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes.html",
+     "titre": "Mission et honoraires · lettre signée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre.html",
+     "titre": "Mission et honoraires · ajouts",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mission et honoraires",
+     "Votre lettre de mission",
+     "Lettre de mission 2028",
+     "Qui fait quoi",
+     "Le cabinet",
+     "Vous",
+     "Temps passé sur votre dossier",
+     "Votre équipe",
+     "Vos factures d’honoraires"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Mois",
+       "Montant TTC",
+       ""
+      ],
+      "exemple": [
+       "CE-2027-11-0427",
+       "novembre",
+       "1 068,00 €",
+       "Prélevée le 25"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre lettre de missionPrésentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuelHonoraires890 € HT par mois (comptabilité, p",
+     "Lettre de mission 2028Cabinet Exemple (Claire D.)Signée 02/12 à 16:20J. Morel, gérant de SAS Atelier MorelSignée le 03/12/2027 à 10:41Signée",
+     "Qui fait quoi Le cabinetComptabilité et rapprochement bancaireTVA mensuelle (CA3), déposée après votre accordBulletins de paie et DSNComptes",
+     "Temps passé sur votre dossierTotal 2027118,4 h sur 142 h budgétéesPrésentation des comptes annuels81,5 hPaie et DSN25,9 hJuridique annuel11 ",
+     "Votre équipeCDClaire D.Expert-comptable signataire · propriétaire du cabinetInscrite au tableau de l’Ordre de Lyon, n° 14-0042871PRPaul R.Ch",
+     "Vos factures d’honorairesFactureMoisMontant TTCCE-2027-11-0427novembre1 068,00 €Prélevée le 25CE-2027-10-0427octobre1 068,00 €Prélevée le 25",
+     "Lettre de mission 2028Cabinet Exemple (Claire D.)Signée 02/12 à 16:20Le clientEn attenteLire et signer"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes.html"
+    }
+   ]
+  },
+  {
+   "code": "F17.10",
+   "galerie": "F17.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.10-F17.22-097-mission-et-honoraires-equipe.html",
+     "titre": "Mission et honoraires (097) · équipe et signature",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mission et honoraires",
+     "Votre lettre de mission",
+     "Lettre de mission 2028",
+     "Qui fait quoi",
+     "Le cabinet",
+     "Vous",
+     "Votre équipe",
+     "Vos factures d’honoraires"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Mois",
+       "Montant TTC",
+       ""
+      ],
+      "exemple": [
+       "FAC-CAB-2027-000289",
+       "novembre",
+       "1 068,00 €",
+       "Restant dû"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre lettre de missionPrésentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuelHonoraires890 € HT par mois (comptabilité, p",
+     "Lettre de mission 2028Claire D., expert-comptable, tableau de l’Ordre de Lyon, n° 14-0042871Signée 02/12 à 16:20Le clientEn attenteLire et s",
+     "Qui fait quoi Le cabinetComptabilité et rapprochement bancaireTVA mensuelle (CA3), déposée après votre accordBulletins de paie et DSNComptes",
+     "Votre équipeCDClaire D.Expert-comptable signataire · propriétaire du cabinet · inscrite au tableau de l’Ordre de Lyon, n° 14-0042871PRPaul R",
+     "Vos factures d’honorairesFactureMoisMontant TTCFAC-CAB-2027-000289novembre1 068,00 €Restant dûFAC-CAB-2027-000262octobre1 068,00 €Payée le 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.10-F17.22-097-mission-et-honoraires-equipe.html"
+    }
+   ]
+  },
+  {
+   "code": "F17.12",
+   "galerie": "F17.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.12-F17.13-097-mission-et-honoraires-factures.html",
+     "titre": "Mission et honoraires (097) · factures d’honoraires",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mission et honoraires",
+     "Votre lettre de mission",
+     "Lettre de mission 2028",
+     "Qui fait quoi",
+     "Le cabinet",
+     "Vous",
+     "Votre équipe",
+     "Vos factures d’honoraires"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Mois",
+       "Montant TTC",
+       ""
+      ],
+      "exemple": [
+       "FAC-CAB-2027-000289",
+       "novembre",
+       "1 068,00 €",
+       "Restant dû"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre lettre de missionPrésentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuelHonoraires890 € HT par mois (comptabilité, p",
+     "Lettre de mission 2028Cabinet Exemple (Claire D.)Signée 02/12 à 16:20Le clientEn attenteLire et signer",
+     "Qui fait quoi Le cabinetComptabilité et rapprochement bancaireTVA mensuelle (CA3), déposée après votre accordBulletins de paie et DSNComptes",
+     "Votre équipeCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice comptableSVSarah",
+     "Vos factures d’honorairesFactureMoisMontant TTCFAC-CAB-2027-000289novembre1 068,00 €Restant dûFAC-CAB-2027-000262octobre1 068,00 €Payée le 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.12-F17.13-097-mission-et-honoraires-factures.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.7",
+   "galerie": "N17.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.7-lecture-pdf-lettre-mission-version-2.html",
+     "titre": "Lettre de mission · lecture du PDF · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.7-lettre-de-mission-lecture-par-un-administrateur.html",
+     "titre": "Lettre de mission · lecture par un administrateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.7-lettre-de-mission-signature-du-client.html",
+     "titre": "Lettre de mission · signature du client",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mission et honoraires",
+     "Votre lettre de mission",
+     "Lettre de mission 2028",
+     "Qui fait quoi",
+     "Le cabinet",
+     "Vous",
+     "Votre équipe",
+     "Vos factures d’honoraires"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Mois",
+       "Montant TTC",
+       ""
+      ],
+      "exemple": [
+       "FAC-CAB-2027-000289",
+       "novembre",
+       "1 068,00 €",
+       "Restant dû"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre lettre de missionPrésentation des comptes annuelsPaie et DSN (7 bulletins)Juridique annuelHonoraires890 € HT par mois (comptabilité, p",
+     "Lettre de mission 2028Cabinet Exemple (Claire D.)Signée 02/12 à 16:20Le clientEn attenteLire et signer",
+     "Qui fait quoi Le cabinetComptabilité et rapprochement bancaireTVA mensuelle (CA3), déposée après votre accordBulletins de paie et DSNComptes",
+     "Votre équipeCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice comptableSVSarah",
+     "Vos factures d’honorairesFactureMoisMontant TTCFAC-CAB-2027-000289novembre1 068,00 €Restant dûFAC-CAB-2027-000262octobre1 068,00 €Payée le 2"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Lire la lettre de mission",
+     "intitules": [
+      "Lire la lettre de mission",
+      "Cabinet Exemple"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Signer la lettre de mission 2028",
+     "intitules": [
+      "Signer la lettre de mission 2028"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre nom",
+       "type": "text",
+       "nom": "sig-nom"
+      },
+      {
+       "libelle": "Votre qualité",
+       "type": "text",
+       "nom": "sig-qualite"
+      },
+      {
+       "libelle": "J’ai lu la lettre de mission et je l’accepte au nom de SAS Atelier Morel.",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "N9.1",
+   "galerie": "N9.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09-exemples/N9.1-mission-honoraires-societe-vu-proprietaire.html",
+     "titre": "Mission et honoraires · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mission et honoraires",
+     "Votre lettre de mission",
+     "Votre équipe",
+     "Qui fait quoi",
+     "Le cabinet",
+     "Vous",
+     "Temps passé sur votre dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre lettre de missionPrésentation des comptes annuelsPaie et DSNHonorairesAu temps passé, 92,00 € HT de l’heureLettre 2027Signée des deux ",
+     "Votre équipePRPaul R.Expert-comptable signataireCDClaire D.Chef de mission · propriétaire du cabinetIBInès B.Collaboratrice comptableSVSarah",
+     "Qui fait quoi Le cabinetComptabilité et rapprochement bancaireTVA mensuelle (CA3), déposée après votre accordBulletins de paie et DSNComptes",
+     "Temps passé sur votre dossierNovembre 20276,5 hLe cabinet ne vous montre que les totaux par mission et par mois, jamais le détail par membre"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N15.2",
+   "galerie": "E15.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html",
+     "titre": "À faire de Mon cabinet · signer la lettre de mission · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "À faire",
+     "Avenant au crédit-bail du fourgon",
+     "Lettre de mission 2028 à signer",
+     "Relevé de novembre du compte Crédit Mutuel",
+     "Pièce n° 2027-1184 · Martel Bois",
+     "Absence de M. Perrin du 15 au 19 novembre",
+     "Déjà traité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea",
+      "nom": "tx"
+     },
+     {
+      "libelle": "Joindre un fichier",
+      "type": "file",
+      "nom": "file"
+     },
+     {
+      "libelle": "Joindre l’exemple « avenant-credit-bail-fourgon.pdf »",
+      "type": "checkbox",
+      "nom": "sample"
+     },
+     {
+      "libelle": "Votre réponse",
+      "type": "textarea"
+     },
+     {
+      "libelle": "Joindre des fichiers",
+      "type": "file"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "QuestionAvant le 10/12IB Inès B. · 30/11 à 11:05 Avenant au crédit-bail du fourgonBonjour, Loc'Utilitaires a modifié le loyer en octobre. Po",
+     "SignatureAvant le 17/12CD Claire D. · 02/12 à 16:20 Lettre de mission 2028 à signerVotre lettre de mission est renouvelée pour 2028. Nouveau",
+     "Justificatif bancaireEn retard · 01/12Relancé le 03/12/2027PR Paul R. · 24/11 à 09:30Relevé de novembre du compte Crédit MutuelLe relevé de ",
+     "Question sur une pièceAvant le 08/12IB Inès B. · 01/12 à 15:20Pièce n° 2027-1184 · Martel BoisLa TVA de la pose est à 10 % sur la facture : ",
+     "Question PaieAvant le 08/12SV Sarah V. · 01/12 à 09:20Absence de M. Perrin du 15 au 19 novembreMerci de confirmer les dates pour le bulletin",
+     "Déjà traitéAccord de la TVA d’octobreAccord TVA · demandé par Paul R. le 08/11/2027TraitéePartage du compte Crédit MutuelPartage bancaire · "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Lire et signer la lettre de mission 2028",
+     "intitules": [
+      "Lire et signer la lettre de mission 2028",
+      "Le client",
+      "Missions et ce qu’elles comprennent",
+      "Droits et obligations de chacun",
+      "Règles professionnelles",
+      "Mandat",
+      "Durée et renouvellement",
+      "Honoraires",
+      "Paie"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre nom",
+       "type": "text",
+       "nom": "sig-nom"
+      },
+      {
+       "libelle": "Votre qualité",
+       "type": "text",
+       "nom": "sig-qualite"
+      },
+      {
+       "libelle": "J’ai lu la lettre de mission et je l’accepte au nom de SAS Atelier Morel.",
+       "type": "checkbox",
+       "nom": "sig"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html"
+    },
+    {
+     "libelle": "Lire et signer",
+     "sorte": "affiche",
+     "cible": "N15.2 · À faire de Mon cabinet · signer la lettre de mission · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html"
+    },
+    {
+     "libelle": "Voir tout",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E15.2 · À faire · Mon cabinet",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E15.2 · À faire · Mon cabinet",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html"
+    },
+    {
+     "libelle": "Poser une question au cabinet",
+     "sorte": "mène à",
+     "cible": "F17.22 · Poser une question sur cet écran · correction",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html"
+    },
+    {
+     "libelle": "Signer la lettre",
+     "sorte": "mène à",
+     "cible": "E17.2 · Mission et honoraires · lettre signée",
+     "partie_cible": "cabinet/mission",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-15/N15.2-signature-lettre-mission-proprietaire-client-lec.html"
+    }
+   ]
+  }
+ ]
+}

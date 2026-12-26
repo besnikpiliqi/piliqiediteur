@@ -1,0 +1,1456 @@
+{
+ "partie": "cabinet/comptes",
+ "ecrans": [
+  {
+   "code": "N13.4",
+   "galerie": "Comptabilité du dossier · tenue par le cabinet · comptes",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html",
+     "titre": "Comptabilité du dossier · tenue par le cabinet · comptes"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Comptes",
+     "Balance générale au 03/12/2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Total débit",
+       "Total crédit",
+       "Solde débiteur",
+       "Solde créditeur"
+      ],
+      "lignes": 14,
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "ComptesBalanceGrand livreClientsFournisseursBalance générale au 03/12/2027CompteIntituléTotal débitTotal créditSolde débiteurSolde créditeur"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · encaissements",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · contrôles · correction",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "Fournisseurs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    },
+    {
+     "libelle": "401000",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.3",
+   "galerie": "Lettrage · balance âgée et relance",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.3-balance-agee-et-relance.html",
+     "titre": "Lettrage · balance âgée et relance"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-lettrage-partiel.html",
+     "titre": "Lettrage · lettrage partiel"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-lettrage-total.html",
+     "titre": "Lettrage · lettrage total"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Balance âgée du compte 411000 Clients au 03/12/2027",
+     "Compte de tiers",
+     "Lignes non lettrées",
+     "Propositions de PILIQI",
+     "Lignes lettréesiPILIQI lettre de lui-même une facture et les paiements ou avoirs qui la soldent, au nom de « PILIQI » ; "
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Tiers",
+       "0 à 30 jours",
+       "31 à 60 jours",
+       "61 à 90 jours",
+       "Plus de 90 jours",
+       "Total"
+      ],
+      "lignes": 6,
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "",
+       "Date",
+       "Numéro",
+       "Libellé",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 4,
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Choisir la ligne",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "BalanceGrand livreClientsFournisseursLettrageÉditionsBalance âgée du compte 411000 Clients au 03/12/2027Tiers0 à 30 jours31 à 60 jours61 à 9",
+     "BalanceGrand livreClientsFournisseursLettrageÉditionsCompte de tiersCompte : 411000 ClientsAuxiliaire : tousLignes non lettréesDateNuméroLib"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Demander à la société de relancer",
+     "intitules": [
+      "Demander à la société de relancer"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre question à la société",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · avant votre lien",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · grand livre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Fournisseurs",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · fournisseurs",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Éditions",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions du dossier",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Demander à la société de relancer",
+     "sorte": "affiche",
+     "cible": "N16.3 · Lettrage · balance âgée et relance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Lettrer",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage total",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · clients",
+     "partie_cible": "cabinet/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · clients",
+     "partie_cible": "cabinet/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Envoyer la question à la société",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.3-balance-agee-et-relance.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-partiel.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · préparée, vue par la collaboratrice comptable",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · balance âgée et relance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Délettrer",
+     "sorte": "affiche",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Proposer",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage total",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-partiel.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-partiel.html"
+    },
+    {
+     "libelle": "Lettrer",
+     "sorte": "affiche",
+     "cible": "N16.3 · Lettrage · lettrage total",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-total.html"
+    },
+    {
+     "libelle": "Délettrer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-total.html"
+    },
+    {
+     "libelle": "Proposer",
+     "sorte": "affiche",
+     "cible": "N16.3 · Lettrage · lettrage total",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-lettrage-total.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.5",
+   "galerie": "Éditions · livre-journal de novembre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.5-edition-livre-journal.html",
+     "titre": "Éditions · livre-journal de novembre"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-editions-du-dossier.html",
+     "titre": "Éditions du dossier"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel.html",
+     "titre": "Édition de la balance âgée · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres.html",
+     "titre": "balance-agee-clients-2027.pdf · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-meme-modele-que-celle-li.html",
+     "titre": "Édition de la balance · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres.html",
+     "titre": "balance-2027.pdf · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-centralisateur-mensuel-meme-mode.html",
+     "titre": "Édition du centralisateur mensuel · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres.html",
+     "titre": "centralisateur-mensuel-novembre-2027.pdf · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-grand-livre-meme-modele-que-cell.html",
+     "titre": "Édition du grand livre · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres.html",
+     "titre": "grand-livre-novembre-2027.pdf · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.5-fichier-pdf-livre-journal-novembre-telechargemen.html",
+     "titre": "livre-journal-novembre-2027.pdf · Inès B. · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Éditions du dossier",
+     "Dernières éditions"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "BalanceGrand livreClientsFournisseursLettrageÉditionsÉditions du dossierExercice 2027Du01/11/2027au30/11/2027Livre-journalChaque journal, ce"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Édition du livre-journal",
+     "intitules": [
+      "Édition du livre-journal"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Journal",
+        "Mois",
+        "Débit",
+        "Crédit"
+       ],
+       "lignes": 5,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Édition de la balance âgée",
+     "intitules": [
+      "Édition de la balance âgée"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Tiers",
+        "0 à 30 jours",
+        "31 à 60 jours",
+        "61 à 90 jours",
+        "Plus de 90 jours",
+        "Total"
+       ],
+       "lignes": 6,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "balance-agee-clients-2027.pdf",
+     "intitules": [
+      "balance-agee-clients-2027.pdf",
+      "Balance âgée · 411000 Clients"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Tiers",
+        "0 à 30 jours",
+        "31 à 60 jours",
+        "61 à 90 jours",
+        "Plus de 90 jours",
+        "Total"
+       ],
+       "lignes": 6,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Édition de la balance",
+     "intitules": [
+      "Édition de la balance"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Intitulé",
+        "Ouverture débit",
+        "Ouverture crédit",
+        "Mouvements débit",
+        "Mouvements crédit",
+        "Solde débiteur",
+        "Solde créditeur"
+       ],
+       "lignes": 4,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "balance-2027.pdf",
+     "intitules": [
+      "balance-2027.pdf",
+      "Balance générale"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Compte",
+        "Intitulé",
+        "Ouverture débit",
+        "Ouverture crédit",
+        "Mouvements débit",
+        "Mouvements crédit",
+        "Solde débiteur",
+        "Solde créditeur"
+       ],
+       "lignes": 4,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Édition du centralisateur mensuel",
+     "intitules": [
+      "Édition du centralisateur mensuel"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Journal",
+        "Mois",
+        "Débit",
+        "Crédit"
+       ],
+       "lignes": 5,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "centralisateur-mensuel-novembre-2027.pdf",
+     "intitules": [
+      "centralisateur-mensuel-novembre-2027.pdf",
+      "Centralisateur mensuel"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Journal",
+        "Mois",
+        "Débit",
+        "Crédit"
+       ],
+       "lignes": 5,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Édition du grand livre",
+     "intitules": [
+      "Édition du grand livre"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Date",
+        "Journal",
+        "Libellé",
+        "Débit",
+        "Crédit",
+        "Solde créditeur"
+       ],
+       "lignes": 3,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "grand-livre-novembre-2027.pdf",
+     "intitules": [
+      "grand-livre-novembre-2027.pdf",
+      "Grand livre · 164000 Emprunts auprès des établissements de crédit"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Date",
+        "Journal",
+        "Libellé",
+        "Débit",
+        "Crédit",
+        "Solde créditeur"
+       ],
+       "lignes": 3,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "livre-journal-novembre-2027.pdf",
+     "intitules": [
+      "livre-journal-novembre-2027.pdf",
+      "Livre-journal · centralisateur par journal"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Journal",
+        "Mois",
+        "Débit",
+        "Crédit"
+       ],
+       "lignes": 5,
+       "exemple": []
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · avant votre lien",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · grand livre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · clients",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Fournisseurs",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · fournisseurs",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Éditions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "affiche",
+     "cible": "N16.5 · Éditions · livre-journal de novembre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Tableur",
+     "sorte": "affiche",
+     "cible": "N16.5 · Éditions · livre-journal de novembre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Tableur",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions du dossier",
+     "partie_cible": "cabinet/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions du dossier",
+     "partie_cible": "cabinet/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "N16.5 · balance-agee-clients-2027.pdf · Inès B. · PILIQI",
+     "partie_cible": "cabinet/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.5-edition-livre-journal.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-editions-du-dossier.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · préparée, vue par la collaboratrice comptable",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-editions-du-dossier.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-editions-du-dossier.html"
+    },
+    {
+     "libelle": "PDF",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions · livre-journal de novembre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-editions-du-dossier.html"
+    },
+    {
+     "libelle": "Tableur",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions · livre-journal de novembre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-editions-du-dossier.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.6",
+   "galerie": "Comptes · balance",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/R16.6-comptes-balance.html",
+     "titre": "Comptes · balance"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.6-comptes-clients.html",
+     "titre": "Comptes · clients"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.6-comptes-fournisseurs.html",
+     "titre": "Comptes · fournisseurs"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.6-comptes-grand-livre.html",
+     "titre": "Comptes · grand livre"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.6-comptes-grand-livre-sans-mouvement.html",
+     "titre": "Comptes · grand livre sans mouvement"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Balance générale du 01/01/2027 au 03/12/2027",
+     "Totaux de la balance (tous les comptes)",
+     "Balance âgée des clients au 03/12/2027",
+     "Balance âgée des fournisseurs au 03/12/2027",
+     "Grand livre · 164000 Emprunts auprès des établissements de crédit",
+     "Grand livre · 218300 Matériel de bureau et informatique"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Ouverture débit",
+       "Ouverture crédit",
+       "Mouvements débit",
+       "Mouvements crédit",
+       "Solde débiteur",
+       "Solde créditeur"
+      ],
+      "lignes": 11,
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Tiers",
+       "0 à 30 jours",
+       "31 à 60 jours",
+       "61 à 90 jours",
+       "Plus de 90 jours",
+       "Total"
+      ],
+      "lignes": 7,
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Journal",
+       "Libellé",
+       "Débit",
+       "Crédit",
+       "Solde créditeur"
+      ],
+      "lignes": 12,
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un compte",
+      "type": "search"
+     },
+     {
+      "libelle": "Rechercher une écriture",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "BalanceGrand livreClientsFournisseursLettrageÉditionsExercice 2027Du01/01/2027au03/12/2027Compte d’attente 4711 non soldé2 opérations bancai",
+     "BalanceGrand livreClientsFournisseursLettrageÉditionsExercice 2027Du01/01/2027au03/12/2027Balance âgée des clients au 03/12/2027Tiers0 à 30 ",
+     "BalanceGrand livreClientsFournisseursLettrageÉditionsExercice 2027Du01/01/2027au03/12/2027Balance âgée des fournisseurs au 03/12/2027Tiers0 ",
+     "BalanceGrand livreClientsFournisseursLettrageÉditionsExercice 2027Du01/01/2027au03/12/2027Grand livre · 164000 Emprunts auprès des établisse",
+     "BalanceGrand livreClientsFournisseursLettrageÉditionsExercice 2027Du01/01/2027au03/12/2027Grand livre · 218300 Matériel de bureau et informa"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue par mon cabinet",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · avant votre lien",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · préparée, vue par la collaboratrice comptable",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · grand livre",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · clients",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Fournisseurs",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · fournisseurs",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Lettrage",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Éditions",
+     "sorte": "mène à",
+     "cible": "N16.5 · Éditions du dossier",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-balance.html"
+    },
+    {
+     "libelle": "Balance",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-clients.html"
+    },
+    {
+     "libelle": "Clients",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-clients.html"
+    },
+    {
+     "libelle": "Demander à la société de relancer",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · balance âgée et relance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-clients.html"
+    },
+    {
+     "libelle": "Fournisseurs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-fournisseurs.html"
+    },
+    {
+     "libelle": "Lettrer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-fournisseurs.html"
+    },
+    {
+     "libelle": "Grand livre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.6-comptes-grand-livre.html"
+    }
+   ]
+  }
+ ]
+}

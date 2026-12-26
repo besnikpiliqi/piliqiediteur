@@ -1,0 +1,86 @@
+Ventes en attente
+Annotation de maquette · ne se code pas
+Q6.3 , recommandation appliquée (a) : un panier mis en attente avec un nom libre, repris d'un clic, abandonné à la clôture du jour.
+Nouveau · N6.11 · Un panier repris au même moment sur un autre poste : « Ce panier vient d'être repris sur un autre poste. » ; un seul poste le garde, jamais de doublon.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Smartphone Redmi Note 13] Référence : SMS-RN13
+Quantite * [CHAMP 5]
+PU HT [CHAMP 190.83]
+PU TTC * [CHAMP 229.00]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 954,17 € · TVA 190,83 € · Total TTC 1 145,00 €
+Règlement
+Total à payer 1 145,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 1145,00] €
+Ajouter un mode de paiement
+Encaisser
+Ventes en attente
+2 paniers de l'établissement
+Ce panier vient d'être repris sur un autre poste.
+Mme Roux, écran à réparer
+R. Diallo · 09:41 · 2 articles 74,90 €
+Reprendre
+M. Bernard, accessoires
+H. Perrin · 09:52 · 3 articles 62,70 €
+Reprendre
+Abandonner un panier
+Un panier en attente ne réserve aucun stock et ne fige aucun prix : repris, il relit les fiches. À la clôture du jour, chaque panier encore en attente est abandonné et inscrit au journal des événements.
+Fermer

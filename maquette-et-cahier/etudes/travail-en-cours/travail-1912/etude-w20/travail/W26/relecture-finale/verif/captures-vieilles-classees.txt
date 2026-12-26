@@ -1,0 +1,42 @@
+Counter({'onglets (et menu) seuls': 263, 'bande seule': 35, 'autre changement du corps': 28})
+== onglets (et menu) seuls 263
+    images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html
+    images-module-03/F3.15-dossier-fiche-echeance-vers-le.html
+    images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html
+    images-module-13/N13.4-comptabilite-assistant-brouillard.html
+    images-module-13/N13.4-comptabilite-double-authentification.html
+== bande seule 35
+    images-module-13/N13.4-comptabilite-lien-termine.html
+    images-module-14/N14.4-lien-sans-tous-les-etablissements.html
+    images-module-15/N15.2-nouvelle-demande-plusieurs-pieces.html
+    images-module-15/N15.2-nouvelle-demande-refus.html
+    images-module-15/N15.2-nouvelle-demande.html
+== autre changement du corps 28
+    images-module-16/F16.16-comptabilite-assistant.html
+    images-module-16/F16.16-comptabilite-sans-signataire.html
+    images-module-16/F16.16-comptabilite-tenue-dans-piliqi.html
+    images-module-16/F16.17-banque-etat-de-rapprochement.html
+    images-module-19/E19.13-etat-du-stock-cabinet.html
+    images-module-19/N19.1-comptages-et-casses-cabinet.html
+    images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html
+    images-module-20/F20.1-R15.1-joindre-des-fichiers-trop-lourd.html
+    images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html
+    images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html
+    images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html
+    images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html
+    images-module-21/N21.11-pieces-d-un-salarie-inconnu-cabinet.html
+    images-module-21/N21.11-pieces-d-un-salarie-preparation-cabinet.html
+    images-module-21/N21.11-pieces-d-un-salarie-saisie-cabinet.html
+    images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html
+    images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html
+    images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html
+    images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html
+    images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html
+    images-module-23/R23.2-banque-versement-du-prestataire-affecte.html
+    images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html
+    images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html
+    images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html
+    images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html
+    images-module-26b/F14.11a-F26.2-fiche-chef-de-mission-atelier-morel.html
+    images-module-26b/F14.11a-R23.2-banque-versement-du-prestataire-affecte.html
+    images-module-26b/F26.22-F26.2-fiche-collaboratrice-troc-multimedia.html

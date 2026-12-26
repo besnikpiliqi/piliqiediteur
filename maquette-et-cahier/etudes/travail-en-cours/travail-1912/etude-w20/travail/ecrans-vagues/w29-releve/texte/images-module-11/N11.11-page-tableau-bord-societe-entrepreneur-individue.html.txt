@@ -1,0 +1,31 @@
+Tableau de bord · entrepreneur individuel · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Tableau de bord · Atelier Colin : la page « Tableau de bord » de P. Colin, propriétaire de l'entreprise individuelle Atelier Colin : « Bonjour P. Colin », le rôle de la personne, puis son « À faire » (rien en attente) (tableau-de-bord.md l. 15).
+Ajout · « À faire » : ce que la personne peut faire elle-même, avec le bouton du geste ; ici rien n'attend, la phrase « Rien à faire pour le moment. » le dit (tableau-de-bord.md l. 16).
+Ajout · le menu de P. Colin est celui de la page de départ ; « Tableau de bord » est l'entrée allumée, « Clôture de l'exercice » est éteinte (tableau-de-bord.md l. 16).
+Ajout · page dessinée au plus simple : sans l'« À surveiller », ni chiffre clé, ni graphique, que la règle prévoit dans l'établissement et que cette entreprise, sans nom d'établissement ni vente à la caisse dessinée, ne montre pas ici (tableau-de-bord.md l. 17).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+PC P. Colin Propriétaire · EI Atelier Colin
+AT ATELIER COLIN SIREN 005 123 468
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Clôture de l'exercice
+Télécharger les documents
+Journal d'audit
+ATELIER COLIN
+PC
+Bonjour P. Colin
+Propriétaire de ATELIER COLIN
+À faire
+Rien à faire pour le moment.

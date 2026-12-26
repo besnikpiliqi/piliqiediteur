@@ -1,0 +1,76 @@
+Rembourser : prérempli depuis la facture
+Annotation de maquette · ne se code pas
+Ajout · Fenêtre « Rembourser » ouverte par « Noter le remboursement » sur la facture FAC-MTR-2027-000394, après l'avoir AV-MTR-2027-000036 : tous les champs arrivent préremplis.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · mode « Paiement en ligne », date 03/12/2027, montant 177,06 € et référence du prestataire préremplis ; chaque champ reste modifiable (integrations-et-paiement-en-ligne.md l. 44).
+Ajout · bandeau qui dit d'où vient la fenêtre, et bulle « Le remboursement d'un paiement en ligne se fait dans votre compte chez Prestataire de paiement (fictif), puis se note ici. »
+Données fixes · le crédit, le moyen d'origine et la référence sont ceux de l'avoir AV-MTR-2027-000036, pas ceux de l'avoir de N6.9 (paiements-et-avoirs.md l. 60).
+D3 · rien ne s'enregistre tant que le compte autorisé n'a pas cliqué « Noter le remboursement » ; l'avoir doit exister avant (integrations-et-paiement-en-ligne.md l. 44).
+Données fixes · l'avoir AV-MTR-2027-000036 (177,06 €) est inventé, il fait suite à la facture de E23.1 ; la page derrière la fenêtre est réduite à l'avoir.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Avoir AV-MTR-2027-000036
+Avoir
+Facture d'origine FAC-MTR-2027-000394
+Client SAS Nettoyage Pro Est
+Émis le 03/12/2027
+Total 177,06 €
+Rembourser
+Avoir AV-MTR-2027-000036 · SAS Nettoyage Pro Est
+Avoir AV-MTR-2027-000036
+Crédit qui reste 177,06 €
+Moyen du paiement d'origine Paiement en ligne
+Ouverte depuis « Noter le remboursement » de la facture FAC-MTR-2027-000394 : le prestataire a signalé le remboursement du 03/12/2027. Chaque champ reste modifiable.
+PILIQI ne rembourse rien : vous rendez l'argent à votre client hors de PILIQI, puis vous le notez ici.
+Montant (€)
+[CHAMP 177,06]
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Paiement en ligne
+Prérempli : le mode du paiement d'origine.
+i
+Le remboursement d'un paiement en ligne se fait dans votre compte chez Prestataire de paiement (fictif), puis se note ici.
+Date du remboursement
+[CHAMP 03/12/2027]
+Prérempli : le jour où Prestataire de paiement (fictif) dit avoir rendu l'argent.
+Référence facultatif
+[CHAMP PS-7Q2F-0A91-R1]
+Référence du remboursement chez Prestataire de paiement (fictif).
+Annuler Noter le remboursement

@@ -1,0 +1,86 @@
+Messagerie · nouveau fil
+Annotation de maquette · ne se code pas
+Ajout · fenêtre « Nouveau fil » de la messagerie : le dossier d'abord, puis le sujet et le premier message.
+Changé · 218 écrivait dans « la conversation du dossier » choisi à gauche ; le dossier se choisit maintenant dans la fenêtre, parmi les dossiers liés de l'équipe de la personne.
+D2 · Ajout · la case « Concerne la paie » n'est offerte qu'au gestionnaire de paie et au signataire du dossier choisi.
+D3 · Ajout · fichiers : voir la page « Joindre des fichiers ».
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Messagerie
+Les messages sont rattachés au dossier : l'équipe du dossier les voit, le client les retrouve dans « Mon cabinet ».
+Cabinet actif
+Fils
+Nouveau fil
+Tous 7
+Non lus 4
+Mes dossiers 7
+Dossier : tous
+[CHAMP ]
+IB Tickets de novembre 0427 · Atelier Morel Inès B. : Merci, je termine novembre cette semaine… 30/11
+1
+JM Chèque Menuiserie Fabre 0427 · Atelier Morel J. Morel : Le chèque est parti ce matin. 29/11
+1
+IB Acompte d'impôt sur les sociétés 0512 · Hôtel des Tilleuls Inès B. : Le n° 4 est à payer avant le 15/12. 29/11
+IB Partage du compte en lecture seule 0512 · Hôtel des Tilleuls Inès B. : Vous pouvez aussi partager votre compte en lecture seule… 28/11
+PR Z de caisse de fin novembre 0641 · Mobile Express Paul R. : Merci. Les 6 Z de fin novembre sont arrivés par la caisse… 01/12
+1
+IB Déclaration du 3e trimestre 0655 · Troc Multimédia Inès B. : Nous le vérifions avec la déclaration du 3e trimestre… 30/11
+IB TVA du dîner de dégustation 0702 · Maison Ferrand Inès B. : À 150 € TTC par chef, la TVA n'est pas récupérable… 30/11
+1
+Fil ouvert
+Clore le fil
+Fil Ouvert 0427 · Atelier Morel
+Tickets de novembre
+JM
+J. Morel Client 29/11/2027 à 18:02
+J'ai déposé mes tickets de novembre : trois photos. Le troisième est un peu sombre.
+ticket-01.jpg 1,8 Mo ticket-02.jpg 1,6 Mo ticket-03.jpg 1,9 Mo
+IB
+Inès B. 30/11/2027 à 08:47
+Merci, je termine novembre cette semaine. Pouvez-vous me redonner le troisième sans reflet ?
+Écrire un message…
+Joindre des fichiers
+Envoyer
+Nouveau fil
+Messagerie du cabinet
+Dossier
+0427 · SAS Atelier Morel
+Seuls les dossiers de votre équipe, liés à leur client, sont proposés.
+Sujet
+[CHAMP Facture Martel : acompte du 20/11]
+Le sujet est obligatoire.
+Premier message
+Bonjour, pouvez-vous me renvoyer le relevé qui montre le virement de l'acompte ?
+Joindre des fichiers
+[CASE] Concerne la paie Offerte au gestionnaire de paie et au signataire du dossier ; la marque ne s'enlève jamais.
+Annuler Créer le fil

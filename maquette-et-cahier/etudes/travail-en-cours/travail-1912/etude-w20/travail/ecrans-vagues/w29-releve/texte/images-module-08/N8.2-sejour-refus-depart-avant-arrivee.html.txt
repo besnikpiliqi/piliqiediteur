@@ -1,0 +1,92 @@
+Caisse
+Annotation de maquette · ne se code pas
+Nouveau · N8.2 · Un départ au 02/12/2027 pour une arrivée au 03/12/2027 : refusé sous le champ ; aucune nuit ne se calcule.
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d'hébergement.
+Changé · avatar du sélecteur « VH » → « VG » (Vannes · Hôtel du Golfe : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Aucun article. Scannez un code-barres, ou cliquez sur « Ajouter un produit » ou « Ajouter un service ».
+Ajouter un produit
+Ajouter un service
+Règlement
+Total à payer 0,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser
+Séjour
+Hôtel du Golfe · 03/12/2027 au 02/12/2027
+Hébergement
+Hôtel du Golfe
+Meublé Les Remparts
+Meublé Les Goélands
+Chambre d'hôtes La Vigie
+Arrivée
+[CHAMP 03/12/2027]
+Départ
+[CHAMP 02/12/2027]
+Le départ est après l'arrivée : choisissez une date de départ plus tardive.
+Personnes
+[CHAMP 3]
+Prix de la nuitée TTC (€)
+[CHAMP 0,00]
+Exonérés et non assujettis
+Mineurs [CHAMP 1]
+Saisonniers employés dans la commune [CHAMP 0]
+Hébergement d'urgence ou relogement temporaire [CHAMP 0]
+Loyer sous le seuil de la commune [CHAMP 0]
+Domicilié dans la commune [CHAMP 0]
+[CASE] Taxe collectée par la plateforme Le document n'a alors pas de ligne « Taxe de séjour » et l'état liste ce séjour à part.
+Hébergement TTC 0,00 €
+Taxe de séjour (hors TVA) 0,00 €
+Total à payer 0,00 €
+Annuler Valider le séjour

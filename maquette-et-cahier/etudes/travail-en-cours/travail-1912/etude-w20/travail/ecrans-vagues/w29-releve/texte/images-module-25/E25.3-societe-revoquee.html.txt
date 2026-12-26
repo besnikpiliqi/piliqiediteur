@@ -1,0 +1,41 @@
+Société révoquée
+Annotation de maquette · ne se code pas
+Ajout · Société révoquée, vue par H. Morel, propriétaire : la variante « Révoquée » de la société résiliée (E24.3). Aucune autre société n'est nommée.
+Ajout · pastille « Révoquée le JJ/MM/AAAA » et bandeau « Votre société est révoquée : son SIREN n'était pas le vôtre. Vos documents restent consultables et téléchargeables pendant leur durée légale. » avec « Contacter l'éditeur » (societe-et-etablissements.md l. 18).
+Changé · la pastille « Résiliée le … » et le bandeau gris de la société résiliée deviennent ceux de la révocation (societe-et-etablissements.md l. 18).
+Retiré · « Réactiver l'abonnement » (E24.3) : une société révoquée ne se réactive pas (abonnements.md l. 73).
+D9 · ni le nom ni le SIREN d'une autre société ne s'affichent (administration-de-l-editeur.md l. 59).
+Données fixes · même société et mêmes cartes que E24.3 ; date de révocation d'exemple.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+HM H. Morel Propriétaire · SARL Atelier Morel
+AM ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Tableau de bord
+Atelier Morel · SIREN 001 122 332
+Révoquée le 03/12/2027
+Votre société est révoquée
+Son SIREN n'était pas le vôtre. Vos documents restent consultables et téléchargeables pendant leur durée légale.
+Contacter l'éditeur
+Télécharger vos documents
+Tous vos documents restent téléchargeables, période par période.
+Télécharger les documents
+Vos factures de PILIQI
+58,80 € TTC restent dus : votre départ et vos téléchargements n'en dépendent pas.
+Dernière facture : H3M8WQ5R2NXV7D4P-000011 du 01/12/2027, échéance le 15/12/2027.
+Voir les factures de PILIQI
+Vos factures d'achat
+La réception des factures électroniques reste obligatoire. Désignez une autre plateforme agréée : jusqu'au 30/11/2028 au plus tard, PILIQI continue de recevoir vos factures, en lecture seule.
+Ouvrir « Après votre départ »

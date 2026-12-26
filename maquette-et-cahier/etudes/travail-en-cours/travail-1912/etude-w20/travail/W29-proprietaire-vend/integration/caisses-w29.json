@@ -1,0 +1,1260 @@
+{
+ "03": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Fort-de-France · Martinique vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F3.14-nouveau-produit-taux-des-dom",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "06": [
+  {
+   "decision": "hors",
+   "raison": "W29 : menu du vendeur, relié par relier.py comme sur ses autres pages",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 11,
+   "libelle": "Avoirs"
+  },
+  {
+   "decision": "hors",
+   "raison": "W29 : menu du vendeur, relié par relier.py comme sur ses autres pages",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 12,
+   "libelle": "Paiements"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Ma caisse » de l’établissement de Montreuil · Croix-de-Chavaux vue par R. Diallo, vendeur",
+   "raison": "W29 : aucune page « Ma caisse » de ce compte",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F6.10-fiche-ticket-sans-bouton-avoir",
+   "index": 13,
+   "libelle": "Ma caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "raison": "W29 : menu « Factures » : relié par relier.py à une page du même compte (F6.10 est maintenant vue par un vendeur)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+   "index": 10,
+   "libelle": "Factures"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "raison": "W29 : menu « Factures » : relié par relier.py à une page du même compte (F6.10 est maintenant vue par un vendeur)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+   "index": 10,
+   "libelle": "Factures"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "raison": "W29 : menu « Factures » : relié par relier.py à une page du même compte (F6.10 est maintenant vue par un vendeur)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+   "index": 10,
+   "libelle": "Factures"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "raison": "W29 : menu « Factures » : relié par relier.py à une page du même compte (F6.10 est maintenant vue par un vendeur)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+   "index": 10,
+   "libelle": "Factures"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "raison": "W29 : menu « Factures » : relié par relier.py à une page du même compte (F6.10 est maintenant vue par un vendeur)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-caisses-etablissement-montreuil-vu-s-haddad-prop",
+   "index": 10,
+   "libelle": "Factures"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "raison": "W29 : menu « Factures » : relié par relier.py à une page du même compte (F6.10 est maintenant vue par un vendeur)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+   "index": 10,
+   "libelle": "Factures"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "raison": "W29 : menu « Factures » : relié par relier.py à une page du même compte (F6.10 est maintenant vue par un vendeur)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+   "index": 10,
+   "libelle": "Factures"
+  }
+ ],
+ "09": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-facture-recue-a-traiter",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-facture-recue-charge",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-importer-en-charge-type",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-facture-recue-importee",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-facture-recue-achat-valide",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-facture-recue-refusee",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-facture-recue-en-litige",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-refuser-la-facture",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-refuser-sans-motif",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.4-contester-la-facture",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "09-exemples": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.0-factures-recues-exemples",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.1-facture-recue-loyer",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.2-facture-recue-electricite",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.2-facture-recue-electricite-en-litige",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.3-facture-recue-telephone",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.5-facture-recue-gazole",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.6-facture-recue-hotel",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.7-facture-recue-fournitures",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.7-facture-recue-fournitures-doublon",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.7-refuser-doublon",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Rennes · Rénovation vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.8-facture-recue-sous-traitance",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:E8.3-facture-chantier-situation",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (créer une facture d’un chantier)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 34,
+   "libelle": "Nouvelle facture"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:E8.2-devis-chantier",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (créer un devis de chantier)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 35,
+   "libelle": "Nouveau devis"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Nouvelle facture d’achat » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 36,
+   "libelle": "Facture d’achat"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Les caisses » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 39,
+   "libelle": "Les caisses"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:E8.4-fiche-facture-retenue-echue",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (facture en retard)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 46,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Factures » en brouillon de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 47,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Liste des « Devis » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 48,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Liste des « Devis » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 49,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "X9.8-facture-recue-sous-traitance",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (facture d’achat reçue)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 50,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "page",
+   "cible": "X9.8-facture-recue-sous-traitance",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (facture d’achat reçue)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 51,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Produits » en stock bas de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 52,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:E8.4-fiche-avoir-situation",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (fiche d’un avoir)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 53,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Les caisses » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 54,
+   "libelle": "Voir"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:E8.4-fiche-facture-chantier",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (fiche d’une facture d’un chantier)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 55,
+   "libelle": "Toutes les factures"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche du ticket TK-RRN-2027-008192 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 56,
+   "libelle": "TK-RRN-2027-008192"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche du ticket TK-RRN-2027-008191 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 57,
+   "libelle": "TK-RRN-2027-008191"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche du ticket TK-RRN-2027-008190 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 58,
+   "libelle": "TK-RRN-2027-008190"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche du ticket TK-RRN-2027-008189 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 59,
+   "libelle": "TK-RRN-2027-008189"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche du ticket TK-RRN-2027-008188 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 60,
+   "libelle": "TK-RRN-2027-008188"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche du ticket TK-RRN-2027-008187 de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 61,
+   "libelle": "TK-RRN-2027-008187"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:E8.4-fiche-facture-chantier",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (fiche d’une facture d’un chantier)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 63,
+   "libelle": "FAC-RRN-2027-000391"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "08:E8.4-fiche-facture-retenue-echue",
+   "au_plus_proche": true,
+   "raison": "W29 : Rennes : la page de Rennes la plus proche (facture avec un montant à encaisser)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 64,
+   "libelle": "Voir les factures à encaisser"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Produits » en stock bas de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 65,
+   "libelle": "Produits en stock bas"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fiche « Carte microSD 128 Go » de Rennes · Rénovation, vu par S. Haddad, propriétaire",
+   "raison": "W29 : aucun écran de Rennes pour ce geste ; jamais la page de Montreuil",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 66,
+   "libelle": "Carte microSD 128 Go"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Rennes · Rénovation vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Rennes · Rénovation vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N9.8-ecran-rr-rennes-renovation-mobile-express-rrn-me",
+   "index": 33,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.9-facture-recue-transport",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.9-achat-rattache-transport",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "X9.10-facture-recue-cadeaux",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "1": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "B-equipe",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-suspendre-compte-etablissement-confirmation",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-retirer-compte-societe-confirmation",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-retirer-compte-societe-confirmation-apres",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "B-autorisations-vendeur",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "B-autorisations-observateur",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Vincennes · Château vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Vincennes · Château vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-reactiver-compte-suspendu-confirmation",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Vincennes · Château vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "11": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E11.1-tableau-de-bord-du-proprietaire",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E11.1-tableau-de-bord-du-proprietaire",
+   "index": 32,
+   "libelle": "Caisse"
+  }
+ ],
+ "12": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.1-nouveau-depot",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N12.1-cloture-livre-police-etablissement-apres",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.1-nouveau-depot-estimation",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.6-a-faire-depots",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Nantes · Talensac vu par J. Masson, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E12.6-a-faire-depots",
+   "index": 32,
+   "libelle": "Caisse"
+  }
+ ],
+ "1b": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "20": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E20.8-facture-recue-compte-de-paiement",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F20.5-N9.4-facture-recue-a-traiter-document-lu",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "20b": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F20b.3-X9.9-achat-rattache-transport-piece-ouvrable",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "23": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E23.6-menu-etablissement-paiement-en-ligne",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 32,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.9-facture-reference-et-adresses",
+   "raison": "W29 : « Nouvelle facture » : créer une facture à Montreuil, comme sur le tableau de bord (E11.1)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 33,
+   "libelle": "Nouvelle facture"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N23.7-page-introuvable",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "26": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F26.20-menu-du-compte-panneau-proprietaire",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "F26.20-menu-du-compte-panneau-proprietaire",
+   "index": 32,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-livre-police-panneau-etablissement-vue-s-haddad",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-paiements-panneau-etablissement-vue-s-haddad-pro",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "06:E6.11-paiement-titres-restaurant-et-bulle",
+   "raison": "W29 : « Nouveau paiement » : créer un paiement à Montreuil, comme sur la liste des paiements (N6.10)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-paiements-panneau-etablissement-vue-s-haddad-pro",
+   "index": 32,
+   "libelle": "Nouveau paiement N"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-societe-panneau-etablissement-vue-s-haddad-propr",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-inventaire-ouverture-panneau-etablissement-vue-s",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-services-panneau-etablissement-vue-s-haddad-prop",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N26.20-clients-panneau-etablissement-vue-s-haddad-propr",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "2c": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "PR1-postes-reconnus-bulle",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "PR1-postes-reconnus-proprietaire",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "PR5-lecture-seule-cede",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "PR5-lecture-seule-suspendu",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ],
+ "roles": [
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "REF-6-menu-proprietaire-panneau-de-montreuil",
+   "index": 7,
+   "libelle": "Caisse"
+  }
+ ]
+}

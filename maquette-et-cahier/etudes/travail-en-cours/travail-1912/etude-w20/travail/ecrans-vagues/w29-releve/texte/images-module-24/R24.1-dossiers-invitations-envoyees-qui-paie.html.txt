@@ -1,0 +1,140 @@
+Dossiers : invitations envoyées, qui paie
+Annotation de maquette · ne se code pas
+Modernisé · Page « Dossiers » du cabinet, vue par Claire D., signataire : la même phrase sous « Invitations envoyées ».
+Ajout · « Votre client paie son propre abonnement à PILIQI, dès la validation de sa société. » sous « Invitations envoyées » (cabinets.md l. 120).
+Q24.3, recommandation appliquée (a) · aucune colonne « Abonnement », aucune case ni aucun onglet de paiement pour les clients : le cabinet ne paie pour aucun client (cabinets.md l. 120).
+Données fixes · les neuf dossiers du cabinet viennent de R13.3.
+Données fixes · le SIREN du Garage Lemoine devient 005 273 404, avec sa clé juste (demonstration.md l. 35).
+Changé · rôle du dossier 0655 : « Signataire » seul, Paul R. étant chef de mission ; une personne n'a qu'un rôle par dossier (equipe-du-cabinet.md l. 25) (F26.22).
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Données fixes · la pastille d'équipe du dossier 0731 compte Paul R. et Inès B. : CD, PR, IB comme l'équipe du dossier au lien terminé (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · « lié depuis le 05/01/2027 » devient « lié depuis le 06/01/2027 » : la société n'existe que le 06/01/2027, et le lien du dossier 0641 (SAS Mobile Express) naît le jour de sa création, comme ceux de 0702 et de 0655 (cabinets.md l. 79 ; donnees-fixes-des-images.md l. 111 ; m01.js l. 70 et l. 221 ; QM61, option a).
+Changé · « lié depuis le 08/01/2027 » devient « lié depuis le 10/01/2027 » : la société SAS Lebrun Mobile n'existe que le 10/01/2027, et le lien du dossier 0633 naît le jour de sa création, validée le 12/01/2027 (cabinets.md l. 79 ; donnees-fixes-des-images.md l. 113 ; m01.js l. 66 et l. 221 ; QM61, option a).
+Données fixes · Ligne du dossier 0702 (SAS Maison Ferrand) dans la liste des dossiers : « 007 788 995 · 2 établissements ouverts » devient « 007 788 995 · 5 établissements ouverts » : en « Tenue par mon cabinet », le lien ouvre tous les établissements de la société (Lyon · Les Halles, Fort-de-France, Marigot, Gustavia, Saint-Pierre) ; l'ancien nombre ne vaut plus (donnees-fixes-des-images.md l. 102 ; comptabilite.md l. 16 ; maquette/demo/fictif/m01.js l. 101 à l. 105).
+Données fixes · Ligne du dossier 0512 (SARL Hôtel des Tilleuls) dans la liste des dossiers : « 002 233 443 · 2 établissements ouverts » devient « 002 233 443 · 1 établissement ouvert » : la société n'a qu'un établissement, Hôtel des Tilleuls (HTL) ; l'ancien nombre ne vaut plus (maquette/demo/fictif/m01.js l. 94).
+Données fixes · Listes des dossiers : ligne de 0641 « PR CD IB ML 128 h sur 150 h » → « PR CD IB ML SV 128 h sur 150 h » ; ligne de 0655 « CD PR IB 61 h sur 80 h » → « CD PR IB SV 61 h sur 80 h » (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Données fixes · Ligne de 0702 : « dans 12 jours PR IB ML 104 h sur 130 h » → « dans 12 jours PR IB ML SV 104 h sur 130 h », comme sur R13.3 (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 123).
+Changé · « SIREN 402 118 530 » → « SIREN 004 021 192 » (SIREN fictif d'Atelier du Port (donnees-fixes-des-images.md l. 167)) (catalogue.md l. 20 (clé de Luhn du SIREN, et du SIRET) ; demonstration.md l. 33 et l. 35 (chaque numéro avec sa clé juste) ; donnees-fixes-des-images.md l. 167).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « Votre client paie son propre abonnement à PILIQI, dès la validation de sa société ; le lien avec votre cabinet est dans la formule Complète, que PILIQI lui propose d'office. » ; rien ne dit au cabinet la formule que le client choisit (abonnements-formules.md l. 51 ; l. 66 ; QM164)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers
+9 dossiers suivis par le cabinet · un clic ouvre le dossier.
+Nouveau dossier
+Tous 9
+Liés 6
+Non liés 1
+Invitations envoyées 1
+Liens terminés 1
+Établissement de facturation : tous
+[CHAMP ]
+Dossier État et mon rôle Pièces du mois TVA et prochaine échéance Équipe
+0427 SAS Atelier Morel SIREN 001 122 332 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 11/01/2027
+Lié Signataire
+94 pièces en novembre · 60 % traitées 30 à traiter · 8 question · 56 traitée
+À préparer mensuelle (CA3) 15 déc. · DSN de novembre et cotisations sociales · dans 12 jours
+CD PR IB SV ML 118,5 h sur 142 h
+Ouvrir
+0512 SARL Hôtel des Tilleuls SIREN 002 233 443 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 15/03/2027
+Lié Signataire
+100 pièces en novembre · 23 % traitées 61 à traiter · 16 question · 23 traitée
+À préparer mensuelle (CA3) 15 déc. · Acompte d'impôt sur les sociétés n°4 · dans 12 jours
+CD PR IB ML 171 h sur 196 h
+Ouvrir
+0388 Dr A. K., médecin SIREN 003 344 553 · aucun établissement ouvert
+Demande de lien reçue le 01/12/2027
+Demande reçue Signataire
+—
+Exonérée soins médicaux 15 déc. · CFE 2027 (solde) · dans 12 jours
+CD PR 3,5 h sur 24 h
+Ouvrir
+0633 SAS Lebrun Mobile SIREN 004 459 954 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 10/01/2027
+Lié Signataire
+108 pièces en novembre · 76 % traitées 20 à traiter · 6 question · 82 traitée
+T4 en cours trimestrielle · CA3 en janvier 10 déc. · Remboursement des bonus réparation de novembre · dans 7 jours
+CD PR IB ML 81 h sur 96 h
+Ouvrir
+0641 SAS Mobile Express SIREN 005 569 900 · 3 établissements ouverts
+Fin d'exercice décembre · lié depuis le 06/01/2027
+Lié Chef de mission
+120 pièces en novembre · 58 % traitées 38 à traiter · 12 question · 70 traitée
+À préparer mensuelle (CA3) 10 déc. · Remboursement des bonus réparation de novembre · dans 7 jours
+PR CD IB ML SV 128 h sur 150 h
+Ouvrir
+0655 SARL Troc Multimédia SIREN 006 679 310 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 01/02/2027
+Lié Signataire
+64 pièces en novembre · 78 % traitées 11 à traiter · 3 question · 50 traitée
+T4 en cours trimestrielle · CA3 en janvier 10 déc. · Remboursement aux déposants (objets vendus en novembre) · dans 7 jours
+CD PR IB SV 61 h sur 80 h
+Ouvrir
+0702 SAS Maison Ferrand SIREN 007 788 995 · 5 établissements ouverts
+Fin d'exercice décembre · lié depuis le 04/01/2027
+Lié Propriétaire
+83 pièces en novembre · 53 % traitées 32 à traiter · 7 question · 44 traitée
+À préparer mensuelle (CA3) 15 déc. · DSN de novembre et cotisations sociales · dans 12 jours
+PR IB ML SV 104 h sur 130 h
+Ouvrir
+0719 SARL Boulangerie des Quais SIREN 004 981 270
+Invitation envoyée le 28/11/2027 · expire le 05/12/2027
+Invitation envoyée Signataire
+—
+—
+CD —
+Ouvrir
+0731 SARL Café Rivoli SIREN 009 663 345
+Lien terminé le 30/11/2027 à l'initiative du client
+Lien terminé Signataire
+—
+—
+CD PR IB
+Ouvrir
+Affichage de 1 à 9 sur 9 dossiers · 50 par page.
+Invitations et demandes
+Demandes reçues des clients
+Les entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jours.
+Dr A. K., médecin · Lyon SIREN 003 344 553 · reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser
+Invitations envoyées
+Les entreprises pas encore inscrites que votre cabinet a invitées à PILIQI. Vous en envoyez au plus 50 par jour, invitations et demandes comprises.
+Votre client paie son propre abonnement à PILIQI, dès la validation de sa société ; le lien avec votre cabinet est dans la formule Complète, que PILIQI lui propose d'office.
+SARL Boulangerie des Quais · jusqu'au 05/12/2027 SIREN 004 981 270 · envoyée le 28/11/2027 · expire dans 2 jours Envoyée Retirer
+Garage Dubois SIREN 003 506 474 · envoyée le 18/11/2027 Non activée Retirer
+Atelier du Port SIREN 004 021 192 · refusée le 27/11/2027 · vous pourrez l'inviter de nouveau à partir du 04/12/2027 Refusée
+Atelier Berthier SIREN 001 929 116 · envoyée le 12/11/2027 Close
+Garage Lemoine SIREN 005 273 404 · expirée le 20/11/2027 Expirée
+Demandes de rattachement envoyées
+Cabinet Voisin · demande de rattachement envoyée le 30/11/2027 Votre demande attend l'acceptation du client. Retirer

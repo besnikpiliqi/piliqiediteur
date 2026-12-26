@@ -1,0 +1,43 @@
+Impôts et taxes
+Annotation de maquette · ne se code pas
+Q10.3 , recommandation appliquée (a) : « Trésorerie » ne montre que ce que PILIQI tient (solde de la banque, espèces des caisses, factures à encaisser, TVA estimée, échéances connues) et « Impôts et taxes » que les échéances notées par la société ou remises par le cabinet lié ; l'impôt sur les sociétés et la CFE passent aux missions du cabinet (règle : comptabilite.md ).
+Ajout · E10.5 · Avec un cabinet lié, une échéance remise par lui (acompte d'impôt sur les sociétés n°4, 2 850 €) s'ajoute à la CA3 ; la société n'y voit que titre, date, montant et pièce.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Impôts et taxes
+Les échéances que PILIQI tient.
+Échéances fiscales
+Noter une échéance
+15 déc. Acompte d'impôt sur les sociétés n°4 Échéance remise par le cabinet lié · avis-acompte-4.pdf 2 850 € Dans 12 jours
+20 déc. TVA de novembre (CA3) Vers le 20/12/2027, à la date de votre espace professionnel · estimation préparée par le cabinet, télétransmise après votre accord 11 342 € Estimation
+PILIQI ne montre ici que les échéances qu'il tient : celles que la société note et celles que son cabinet lié remet.

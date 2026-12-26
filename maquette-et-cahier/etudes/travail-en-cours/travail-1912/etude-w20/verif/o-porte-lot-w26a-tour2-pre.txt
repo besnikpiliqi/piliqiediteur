@@ -1,0 +1,32 @@
+Porte W26a : 302 barres changées (575 onglets) sur 302 attendues ; 0 lignes de bande fausses restantes ; 56 pages nouvelles attendues
+avertissement : images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles.html : page corrigée aussi par W26b ; barre et bande d’onglets.py gardées
+avertissement : images-module-16/F16.17-controles-ecart-du-rapprochement.html : page corrigée aussi par W26b ; barre et bande d’onglets.py gardées
+avertissement : images-module-17/F17.7-F16.17-controles-ecart-du-rapprochement.html : page corrigée aussi par W26b ; barre et bande d’onglets.py gardées
+avertissement : images-module-17/F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles.html : page corrigée aussi par W26b ; barre et bande d’onglets.py gardées
+avertissement : images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-controles.html : autre changement que les onglets et la bande (page aussi corrigée par W26b)
+avertissement : images-module-16/F16.17-controles-ecart-du-rapprochement.html : autre changement que les onglets et la bande (page aussi corrigée par W26b)
+avertissement : images-module-17/F17.7-F16.17-controles-ecart-du-rapprochement.html : autre changement que les onglets et la bande (page aussi corrigée par W26b)
+avertissement : images-module-17/F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles.html : autre changement que les onglets et la bande (page aussi corrigée par W26b)
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/F3.15-a-traiter-echeance-vers-le-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/F3.15-a-traiter-echeance-vers-le-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/F3.15-a-traiter-echeance-vers-le-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/F3.15-a-traiter-echeance-vers-le-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare.html
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/R3.5-menu-du-cabinet-version-des-regles-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/R3.5-menu-du-cabinet-version-des-regles-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/R3.5-menu-du-cabinet-version-des-regles-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/R3.5-menu-du-cabinet-version-des-regles-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres-clair-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres-clair-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres-sombre-1280.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres-sombre-390.webp
+avertissement : fichier suivi changé hors du lot (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-clair-1280.webp
+0 problème, 312 avertissements

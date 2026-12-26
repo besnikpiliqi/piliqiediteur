@@ -1,0 +1,105 @@
+Céder l'établissement · nom et mot de passe
+Annotation de maquette · ne se code pas
+Correction proposée · Fenêtre « Céder l'établissement » de la partie 9 : les champs de la règle manquent. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · ajout des champs « Retapez le nom de l'établissement : Vincennes · Château » et « Votre mot de passe », tels que A.m1ceder les a dans le code de la maquette (app-m1.js) (societe-et-etablissements.md l. 26) : le nom se compare tel qu'il est écrit, majuscules et accents compris.
+Retiré · rien.
+F19.1 · l'image de la partie 9 n'a ni l'un ni l'autre : une cession est définitive, la règle demande le nom retapé et le mot de passe redemandé.
+Données fixes · numéros et codes d'exemple corrigés (code d'activité).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Établissements
+SAS Mobile Express · SIREN 005 569 900
+[CHAMP ]
+Créer un établissement
+Ouverts 3 sur 3 établissements
+Fermés 0 temporairement ou définitivement
+Territoires 1 dont 0 sans TVA
+Répertoire Sirene 3 sur 3 ouverts vérifiés
+Tout 3
+Ouverts 3
+Fermés 0
+Métropole 3
+PAR
+Paris 11e · Oberkampf
+Paris · 75111
+Ouvert Métropole Établissement principal
+SIRET 005 569 900 00011
+Code d'activité 47.40Y NAF 2025
+Adresse de réception 005569900_00556990000011
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+MTR
+Montreuil · Croix-de-Chavaux
+Montreuil · 93048
+Ouvert Métropole
+SIRET 005 569 900 00029
+Code d'activité 95.10Y NAF 2025
+Adresse de réception 005569900_00556990000029
+À l'annuaire Inscrite
+Revente d'articles
+2 membres de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+VIN
+Vincennes · Château
+Vincennes · 94080
+Ouvert Métropole
+SIRET 005 569 900 00037
+Code d'activité 47.40Y NAF 2025
+Adresse de réception 005569900_00556990000037
+À l'annuaire Inscrite
+Revente d'articles Objets d'occasion
+1 membre de l'équipe Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+Aucun établissement ne correspond.
+Céder l'établissement
+Vincennes · Château
+Son adresse de réception sera retirée de l'annuaire.
+Vincennes · Château est fermé pour cession : ses ventes, ses factures reçues et ses documents restent lisibles dans la société, et plus rien ne lui est adressé par la plateforme.
+Retapez le nom de l'établissement : Vincennes · Château
+[CHAMP ]
+Votre mot de passe
+[CHAMP ]
+Annuler Céder l'établissement

@@ -1,0 +1,10 @@
+[
+ {
+  "fichier": "CLAUDE.md",
+  "ligne": 48,
+  "avant": "| Cabinets d'expertise comptable et expert-comptable déclaré, PILIQI gratuit, sans condition ni limite, hors la commission de chaque paiement en ligne, ce que voit un cabinet (seules les fonctions qui lui servent, jamais de caisse) | `cabinets.md` |",
+  "apres": "| Autre | `x.md` |\n| Encore | `y.md` |",
+  "raison": "essai",
+  "questions": []
+ }
+]

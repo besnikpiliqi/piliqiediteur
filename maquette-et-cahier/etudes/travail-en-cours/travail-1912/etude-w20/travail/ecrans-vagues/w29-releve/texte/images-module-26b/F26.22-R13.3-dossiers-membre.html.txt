@@ -1,0 +1,102 @@
+Dossiers · membre
+Annotation de maquette · ne se code pas
+Modernisé · liste des dossiers vue par un membre (Inès B., collaboratrice comptable) : ses 7 dossiers seulement.
+F13.11 · Retiré · « Nouveau client » et le bloc « Invitations et demandes » : règles equipe-du-cabinet.md l. 55 (seul le propriétaire crée un dossier) et cabinets.md l. 69 (seul le propriétaire invite et demande) ; une ligne grise le dit.
+F13.13 · Retiré · les heures par dossier : Inès B. n'est ni signataire ni chef de mission.
+Changé · les dossiers hors de son équipe (Dr A. K., Boulangerie des Quais) n'apparaissent nulle part, ni dans le menu (equipe-du-cabinet.md l. 44).
+Changé · le reste comme pour le propriétaire (voir « Dossiers · propriétaire »).
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Données fixes · 0731 Café Rivoli, au lien terminé, entre dans la liste d'Inès B. (« Collaboratrice comptable », sans pièce ni échéance : plus aucun accès aux pièces, equipe-du-cabinet.md l. 66) : 7 dossiers, la pastille d'équipe de 0731 compte CD, PR, IB (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Lien de SAS Mobile Express avec Cabinet Exemple (dossier 0641) : « 05/01/2027 » devient « 06/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 111 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 70 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Lien de SAS Lebrun Mobile avec Cabinet Exemple (dossier 0633) : « 08/01/2027 » devient « 10/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 113 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 66 et l. 221 ; nouveau-piliqi.md l. 34).
+Données fixes · Ligne du dossier 0702 dans la liste des dossiers : « 007 788 995 · 2 établissements ouverts » → « 007 788 995 · 5 établissements ouverts » : en « Tenue par mon cabinet », le lien ouvre tous les établissements de la société (Lyon · Les Halles, Fort-de-France, Marigot, Gustavia, Saint-Pierre) (m01.js l. 101 à l. 105 ; comptabilite.md l. 16 ; donnees-fixes-des-images.md l. 102).
+Données fixes · Ligne du dossier 0512 dans la liste des dossiers : « 002 233 443 · 2 établissements ouverts » → « 002 233 443 · 1 établissement ouvert » : SARL Hôtel des Tilleuls n'a qu'un établissement, Hôtel des Tilleuls (HTL) (m01.js l. 94).
+Données fixes · Ligne de 0702 : « DSN de novembre et cotisations sociales · dans 12 jours PR IB ML Ouvrir » → « DSN de novembre et cotisations sociales · dans 12 jours PR IB ML SV Ouvrir » (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Données fixes · Liste des dossiers d'un membre : ligne de 0641 « dans 7 jours PR CD IB ML Ouvrir 0655 » → « dans 7 jours PR CD IB ML SV Ouvrir 0655 » ; ligne de 0655 « dans 7 jours CD PR IB Ouvrir 0702 » → « dans 7 jours CD PR IB SV Ouvrir 0702 » (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers
+7 dossiers dont vous faites partie de l'équipe.
+Tous 7
+Liés 6
+Établissement de facturation : tous
+[CHAMP ]
+Dossier État et mon rôle Pièces du mois TVA et prochaine échéance Équipe
+0427 SAS Atelier Morel SIREN 001 122 332 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 11/01/2027
+Lié Collaboratrice comptable
+94 pièces en novembre · 60 % traitées 30 à traiter · 8 question · 56 traitée
+À préparer mensuelle (CA3) 15 déc. · DSN de novembre et cotisations sociales · dans 12 jours
+CD PR IB SV ML
+Ouvrir
+0512 SARL Hôtel des Tilleuls SIREN 002 233 443 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 15/03/2027
+Lié Collaboratrice comptable
+100 pièces en novembre · 23 % traitées 61 à traiter · 16 question · 23 traitée
+À préparer mensuelle (CA3) 15 déc. · Acompte d'impôt sur les sociétés n°4 · dans 12 jours
+CD PR IB ML
+Ouvrir
+0633 SAS Lebrun Mobile SIREN 004 459 954 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 10/01/2027
+Lié Collaboratrice comptable
+108 pièces en novembre · 76 % traitées 20 à traiter · 6 question · 82 traitée
+T4 en cours trimestrielle · CA3 en janvier 10 déc. · Remboursement des bonus réparation de novembre · dans 7 jours
+CD PR IB ML
+Ouvrir
+0641 SAS Mobile Express SIREN 005 569 900 · 3 établissements ouverts
+Fin d'exercice décembre · lié depuis le 06/01/2027
+Lié Collaboratrice comptable
+120 pièces en novembre · 58 % traitées 38 à traiter · 12 question · 70 traitée
+À préparer mensuelle (CA3) 10 déc. · Remboursement des bonus réparation de novembre · dans 7 jours
+PR CD IB ML SV
+Ouvrir
+0655 SARL Troc Multimédia SIREN 006 679 310 · 1 établissement ouvert
+Fin d'exercice décembre · lié depuis le 01/02/2027
+Lié Collaboratrice comptable
+64 pièces en novembre · 78 % traitées 11 à traiter · 3 question · 50 traitée
+T4 en cours trimestrielle · CA3 en janvier 10 déc. · Remboursement aux déposants (objets vendus en novembre) · dans 7 jours
+CD PR IB SV
+Ouvrir
+0702 SAS Maison Ferrand SIREN 007 788 995 · 5 établissements ouverts
+Fin d'exercice décembre · lié depuis le 04/01/2027
+Lié Collaboratrice comptable
+83 pièces en novembre · 53 % traitées 32 à traiter · 7 question · 44 traitée
+À préparer mensuelle (CA3) 15 déc. · DSN de novembre et cotisations sociales · dans 12 jours
+PR IB ML SV
+Ouvrir
+0731 SARL Café Rivoli SIREN 009 663 345
+Lien terminé le 30/11/2027 à l'initiative du client
+Lien terminé Collaboratrice comptable
+—
+—
+CD PR IB
+Ouvrir
+Affichage de 1 à 7 sur 7 dossiers.
+Les invitations, les demandes de lien et la création d'un dossier sont au propriétaire du cabinet.

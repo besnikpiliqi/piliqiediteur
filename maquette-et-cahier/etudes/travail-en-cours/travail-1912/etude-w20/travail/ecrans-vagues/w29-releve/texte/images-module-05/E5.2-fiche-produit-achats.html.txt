@@ -1,0 +1,88 @@
+Support voiture magnétique
+Annotation de maquette · ne se code pas
+Ajout · E5.2 · L'onglet « Achats » : chaque ligne d'achat validée du produit (date, fournisseur, achat, quantité, PU HT net, coût d'entrée) et ce qui en a été retourné.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : le coût moyen, la valeur et le seuil ne se montrent qu'à qui a « Produits : voir la valeur totale du stock » ; le stock bouge seulement par les mouvements du grand livre.
+R50 · coût d'entrée d'un produit : prix HT net de remises et d'escompte, plus les frais d'approche, plus la TVA qu'on ne récupère pas ; coût moyen pondéré arrondi au dix-millième d'euro.
+Note · le fournisseur de la fiche (« Télécom Pro ») est une donnée de la maquette actuelle ; F5.2 propose qu'il soit celui du dernier achat validé.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Support voiture magnétique
+Support voiture magnétique
+Modifier
+Produit
+Référence
+SUP-VOIT
+Code-barres
+2714233016582
+Nom
+Support voiture magnétique
+Taille
+—
+Couleur
+—
+Prix de vente TTC
+19,90 €
+Taux de TVA
+20 %
+Fournisseur
+Télécom Pro
+CMUP HT
+9,12 €
+Stock actuel
+10 En stock
+Seuil d'alerte
+3
+Mouvements
+Achats
+Prix
+Achats
+Date
+Fournisseur
+Achat
+Quantité
+PU HT net
+Coût d'entrée
+Retourné
+22/11/2027
+Reconditionneur Atlantique
+ACH-MTR-2027-000089
+17
+9,1200 €
+9,1200 €
+—

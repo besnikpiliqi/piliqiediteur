@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/facture-electronique",
+ "ecrans": [
+  {
+   "code": "SP3",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP3-facture-electronique.html",
+     "titre": "PILIQI · Facture électronique",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,101 @@
+Ventes et achats · ticket ouvert
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · la fenêtre de la pièce suit la disposition de l'écran d'origine (cabinet-hors-des-etablissements.md l. 23).
+Modernisé · Un ticket de caisse ouvert en lecture depuis la liste d'une clôture (nouvelle fenêtre de l'écran 159).
+F14.2 · le ticket s'ouvre comme une facture : lignes, mode de paiement, TVA et PDF, sans rien modifier ; l'ancienne image montrait seulement le nombre de tickets.
+Ajout · bouton « Télécharger le PDF » du ticket ; il est relu avec les droits du membre à chaque ouverture (D2).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Lien de SAS Mobile Express avec Cabinet Exemple (dossier 0641) : « 05/01/2027 » devient « 06/01/2027 », jour de la création de la société ; l'ancienne date ne vaut plus (donnees-fixes-des-images.md l. 111 ; cabinets.md l. 79 ; maquette/demo/fictif/m01.js l. 70 et l. 221 ; nouveau-piliqi.md l. 34).
+Changé · Rôle de Claire D. dans 0641, où elle est cheffe de mission : « Signataire marque les pièces, valide les charges, prépare le ZIP » → « Chef de mission marque les pièces, valide les charges, prépare le ZIP » ; barre du dossier : « Contrôles Juridique Conseil et IS » → « Contrôles Paie et DSN Conseil et IS » (propriétaire du cabinet sans rôle de paie : totaux du mois et état des DSN) (missions-du-cabinet.md l. 15 ; equipe-du-cabinet.md l. 25 ; equipe-du-cabinet.md l. 45 ; donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81).
+Données fixes · En-tête du dossier 0641 : « 7 salariés PR CD IB ML Espace relié depuis le 06/01/2027 » → « 7 salariés PR CD IB ML SV Espace relié depuis le 06/01/2027 » (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · « Ticket T-PAR-2027-5101 Clôture Z-PAR-2027-0301 » → « Ticket TK-PAR-2027-008971 Clôture Z-PAR-2027-000228 » (Z du 02/11/2027) ; « Ticket T-PAR-2027-5101 02/11/2027 à 09:12 » → « Ticket TK-PAR-2027-008971 02/11/2027 à 09:12 » (documents-de-vente.md l. 27 ; documents-de-vente.md l. 29 ; documents-de-vente.md l. 33 ; donnees-fixes-des-images.md l. 144 ; documents-de-vente.md l. 32 ; donnees-fixes-des-images.md l. 112).
+Données fixes · Le ticket ouvert, montré à 24,90 € au journal des clôtures : « Coque de protection × 1 19,90 € Chargeur 20 W × 1 24,90 € Total TTC 44,80 € dont TVA 20 % : 7,47 € » → « Chargeur 20 W × 1 24,90 € Total TTC 24,90 € dont TVA 20 % : 4,15 € » (donnees-fixes-des-images.md l. 144).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · Barre des onglets du dossier 0641, vue par Claire D., propriétaire du cabinet, chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » ne montre que les totaux du mois et l'état des DSN ; « Juridique » se lit sans aucun geste ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0641
+0641
+SAS Mobile Express
+3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés
+PR CD IB ML SV
+Espace relié depuis le 06/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Chef de mission marque les pièces, valide les charges, prépare le ZIP
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 23
+Ticket TK-PAR-2027-008971
+Clôture Z-PAR-2027-000228 · lecture seule
+SAS MOBILE EXPRESS
+Paris 11e · Oberkampf
+112 rue Oberkampf, 75011 Paris
+Ticket
+TK-PAR-2027-008971
+Le 02/11/2027 à 09:12
+Réf.
+Article
+Qté
+PU TTC
+TVA
+Total TTC
+CHG-USBC20
+Chargeur 20 W
+1
+24,90 €
+20 %
+24,90 €
+Mode de paiement Espèces
+Taux
+Base HT
+TVA
+20 %
+20,75 €
+4,15 €
+Total HT 20,75 €
+TVA 4,15 €
+Total TTC 24,90 €
+Lecture seule : la pièce est telle que l'établissement l'a émise ou reçue.
+Télécharger le PDF Fermer

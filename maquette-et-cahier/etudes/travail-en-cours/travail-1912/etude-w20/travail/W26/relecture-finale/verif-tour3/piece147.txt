@@ -1,0 +1,57 @@
+images-module-05/E5.4-liste-achats-lecture-seule.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-05/E5.4-liste-achats.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-05/E5.6-fiche-achat.html {'Manquante': 1} False
+images-module-05/F5.18-brouillon-chez-un-grossiste.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-05/F5.8-avoir-numero-facultatif.html {'Manquante': 1} False
+images-module-05/N5.10-noter-le-paiement-apres.html {'Manquante': 1} False
+images-module-05/N5.10-noter-le-paiement-refus-date.html {'Manquante': 1} False
+images-module-05/N5.10-noter-le-paiement-vide.html {'Manquante': 1} False
+images-module-05/N5.10-noter-le-paiement.html {'Manquante': 1} False
+images-module-05/N5.4-douane-avoir-deja.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-05/N5.4-douane-lecture-seule.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-05/N5.4-douane.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-05/N5.6-regulariser-autre-motif.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-05/N5.6-regulariser-choix.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-08/N8.5-nouvelle-situation-certification-manquante.html {'Manquante': 1} False
+images-module-09/E9.6-factures-d-achat-origine.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-14/N14.1-ventes-et-achats-journaux.html {'Manquante': 3} False
+images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html {'Manquante': 3} False
+images-module-14/R14.1-fenetre-facture-d-achat.html {'Manquante': 3} False
+images-module-14/R14.1-fenetre-piece-en-question.html {'Manquante': 3} False
+images-module-14/R14.1-fenetre-rachat.html {'Manquante': 3} False
+images-module-14/R14.1-journal-achats.html {'Manquante': 3} False
+images-module-14/R14.4-aucun-dossier.html {'Manquante': 1} False
+images-module-14/R14.4-clients-du-membre.html {'Manquante': 1} False
+images-module-14/R14.4-telecharger-les-documents.html {'Manquante': 1} False
+images-module-15/E15.6-018-factures-d-achat-puce-du-comptable.html {'Pièce manquante N>0': ['1']} False
+images-module-1d/images-module-05-E5.4-liste-achats-lecture-seule.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-1d/images-module-05-E5.4-liste-achats.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-1d/images-module-05-E5.6-fiche-achat.html {'Manquante': 1} False
+images-module-1d/images-module-09-E9.6-factures-d-achat-origine.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-1d/images-module-14-N14.1-ventes-et-achats-journaux.html {'Manquante': 3} False
+images-module-1d/images-module-15-E15.6-018-factures-d-achat-puce-du-comptable.html {'Pièce manquante N>0': ['1']} False
+images-module-1d/images-module-20-E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html {'Manquante': 1} False
+images-module-1d/images-module-26-E26.5-liste-achats-telephone.html {'Pièce manquante N>0': ['1']} False
+images-module-20/E20.3-fiche-avoir-fournisseur-piece-et-documents-joints.html {'Manquante': 1} False
+images-module-20/F20.8-E5.6-fiche-achat-bandeau-comptable.html {'Manquante': 1} False
+images-module-20/F20.8-E5.6-fiche-achat-bandeau-sans-comptable.html {'Manquante': 1} False
+images-module-20/N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page.html {'Manquante': 1} False
+images-module-20/N20.2-fiche-achat-piece-manquante-et-documents-joints.html {'Manquante': 2} False
+images-module-20/N20.8-fenetre-noter-paiement-facture-achat-apres.html {'Manquante': 1} False
+images-module-20/N20.8-fenetre-noter-paiement-facture-achat.html {'Manquante': 1} False
+images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html {'piece manquante (livre)': 1, 'onglet Livre de police N': ['1']} True
+images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html {'piece manquante (livre)': 1} False
+images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html {'piece manquante (livre)': 1} False
+images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html {'piece manquante (livre)': 1, 'onglet Livre de police N': ['1']} True
+images-module-21/N21.1-cloture-livre-police-etablissement.html {'onglet Livre de police N': ['1']} True
+images-module-22/E22.7-E9.6-factures-d-achat-saisie-par-l-api.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-22/F21b.3-livre-de-police-phrase-du-cabinet.html {'onglet Livre de police N': ['1']} True
+images-module-22/F21b.4-stock-et-occasions-phrase-du-cabinet.html {'onglet Livre de police N': ['1']} False
+images-module-22/F22.1-E9.6-factures-d-achat-recue-par-la-plateforme-agreee.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-22/F22.1-liste-d-achats-de-l-etablissement-origine.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-22/N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph.html {'onglet Livre de police N': ['1']} True
+images-module-22/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html {'onglet Livre de police N': ['1']} True
+images-module-22/N21b.3-cloture-livre-police-etablissement-confirmation.html {'onglet Livre de police N': ['1']} True
+images-module-26/E26.5-liste-achats-telephone.html {'Pièce manquante N>0': ['1']} False
+images-module-26/N26.20-factures-achat-panneau-etablissement-vue-fontain.html {'Pièce manquante N>0': ['1', '1']} False
+images-module-26b/F26.22-R14.4-clients-du-membre.html {'Manquante': 1} False

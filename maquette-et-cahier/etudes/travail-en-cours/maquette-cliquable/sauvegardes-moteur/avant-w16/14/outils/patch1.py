@@ -1,0 +1,5 @@
+s=open('gen.py').read()
+s=s.replace("m = re.sub(r'\\s+', ' ', l).strip()","m = re.sub(r'\\s+', ' ', re.sub(r'\\d+', '', l)).strip()")
+extra = open('extra.txt').read()
+s=s.replace("        inconnus.append((p, e['i'], lab, z, da))\n", extra,1)
+open('gen.py','w').write(s)

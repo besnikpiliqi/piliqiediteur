@@ -1,0 +1,80 @@
+Palette Ctrl K · responsable de Lyon · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Palette Ctrl K · responsable de Lyon : la palette « Rechercher, aller à… » ouverte au-dessus de la page, avec les écrans permis à M. Joseph, responsable de Lyon · Les Halles (ecrans.md l. 69 ; isolation-et-lectures.md l. 29).
+Ajout · la liste est groupée comme le menu de l'établissement de la session, avec son nom : elle ne nomme aucun autre établissement ni aucune autre société, et ne cherche aucune fiche (isolation-et-lectures.md l. 29 ; ecrans.md l. 69).
+Ajout · elle s'ouvre par « Rechercher » ou Ctrl K, sans appel au serveur ; les écrans que le compte n'a pas ne sont pas dans la liste, la première ligne est choisie (ecrans.md l. 69).
+P PILIQI Établissement
+Rechercher Ctrl K
+MJ M. Joseph Responsable de l'établissement Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+La société
+Identité et réglages fiscaux
+En lecture seule : seul le propriétaire de la société les change.
+Dénomination
+MAISON FERRAND
+SIREN
+007 788 995
+Forme juridique
+SAS
+Type d'activité
+Épicerie fine et cave
+Immatriculation
+RCS Lyon
+N° de TVA
+FR85007788995
+Siège
+102 cours Lafayette, 69003 Lyon
+Régime de TVA
+Réel normal, déclaration mensuelle (CA3)
+Mois de fin d'exercice
+Décembre
+Type de société
+Entreprise
+Code d'activité de l'établissement
+47.27H · Commerce de détail spécialisé d'autres produits d'épicerie et d'autres produits alimentaires n.c.a.
+Activités cochées
+Revente d'articles
+Rechercher, aller à…
+[CHAMP ]
+Tableau de bord Lyon · Les Halles
+Charges de l'établissement Lyon · Les Halles
+La société Lyon · Les Halles
+Caisse Ventes · Lyon · Les Halles
+Clients Ventes · Lyon · Les Halles
+Devis Ventes · Lyon · Les Halles
+Factures Ventes · Lyon · Les Halles
+Avoirs Ventes · Lyon · Les Halles
+Paiements Ventes · Lyon · Les Halles
+Les caisses Ventes · Lyon · Les Halles
+Clôtures de caisse Ventes · Lyon · Les Halles
+E-reporting Ventes · Lyon · Les Halles

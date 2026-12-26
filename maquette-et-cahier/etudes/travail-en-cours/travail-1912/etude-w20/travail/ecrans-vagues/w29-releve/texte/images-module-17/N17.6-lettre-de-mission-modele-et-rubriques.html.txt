@@ -1,0 +1,96 @@
+Lettre de mission · modèle et rubriques
+Annotation de maquette · ne se code pas
+Corrigé le 20/12/2026 · le titre dit le modèle suivi (« D'après le modèle « Présentation et paie » du 01/12/2027 ») ; s'ajoutent les rubriques de NP 2300, A4 qui manquaient (responsabilités de chacun, limites des diligences, responsabilité de l'entité sur les informations, conclusion par une attestation) et les conditions générales ; « Repartir du modèle » recopie dans la lettre les textes du modèle en vigueur ; le niveau de risque dit « Faible · Vigilance standard » (methodes-du-cabinet.md l. 57 à 61 ; equipe-du-cabinet.md l. 30 et l. 67).
+Nouvel écran · Rédaction de la lettre de mission 2028 du dossier 0427, vue par Claire D., signataire : le modèle du cabinet, rubriques par rubrique.
+Ajout · les rubriques du modèle (identité, tableau de l'Ordre, client, missions, droits et obligations, règles de l'Ordre, mandat et télétransmission, durée, honoraires et budget, article 163, article 28 du RGPD, et pour la présentation des comptes nature et objectif, responsabilités de chacun, limites des diligences, responsabilité de l'entité sur les informations, conclusion par une attestation, référentiel, répartition, fraudes, puis les conditions générales) ; les champs vides signalés avant la signature (equipe-du-cabinet.md l. 67).
+Ajout · les préalables : identification du client, niveau de risque et case de l'article 163, enregistrés avant la signature (equipe-du-cabinet.md l. 30 et l. 66).
+D4 · sans les deux signatures, ni télétransmission ni attestation.
+Données fixes · le brouillon est la version 1 ; la lettre signée de la maquette est la version 2.
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · « SIREN 009 900 028 » → « SIREN 001 122 332 » (SIREN de SAS Atelier Morel, dossier 0427) (registre.json, société 0427 (m01.js, numeros-fictifs.json)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Lettre de mission 2028
+D'après le modèle « Présentation et paie » du 01/12/2027
+Les textes de la version du modèle en vigueur, copiés dans la lettre : ils s'y changent tant qu'elle n'est pas signée. Un champ vide se signale avant la signature.
+Identité du cabinet et mention du tableau de l'Ordre de Lyon Cabinet Exemple · SIREN 009 900 119 · tableau de l'Ordre de Lyon Remplie
+Client SAS Atelier Morel · SIREN 001 122 332 Remplie
+Missions Présentation des comptes annuels · paie et DSN · juridique annuel Remplie
+Droits et obligations Pièces à fournir avant le 10 du mois ; délais de réponse Remplie
+Règles professionnelles de l'Ordre Renvoi au règlement intérieur Remplie
+Mandat de télétransmission CA3 par [partenaire EDI], après l'accord du client, avec leur télérèglement Remplie
+Déclarations déposées hors de PILIQI Liasse fiscale, déclaration de résultats Remplie
+Durée et renouvellement Un an, renouvelable par tacite reconduction Remplie
+Honoraires et budget de temps 890,00 € HT par mois · budget de 142 h Remplie
+Article 163 Case de l'article 163 : cochée Remplie
+Clauses de l'article 28 du RGPD (paie) Instructions, confidentialité, sécurité, sous-traitant ultérieur, sort des données Remplie
+Nature et objectif de la mission de présentation À remplir avant la signature. Vide
+Responsabilités de chacun Le client et le cabinet répondent chacun de leurs travaux ; renvoi au code de déontologie et à la norme Remplie
+Limites des diligences Ni contrôle de la réalité et de l'exhaustivité des opérations, ni inventaires physiques, ni appréciation du contrôle interne Remplie
+Responsabilité de l'entité sur les informations L'entité répond de la fiabilité, de l'exhaustivité et de l'exactitude des informations fournies Remplie
+Conclusion par une attestation Attestation sur la cohérence et la vraisemblance des comptes Remplie
+Conditions générales Conditions générales du cabinet, version du modèle Remplie
+Référentiel comptable Plan comptable général Remplie
+Répartition des tâches Le client tient ses pièces ; le cabinet établit les comptes Remplie
+Mission non destinée à déceler les fraudes Mention portée Remplie
+Préalables du dossier
+Identification du client Enregistrée le 28/11/2027 par Claire D. Faite
+Niveau de risque Faible · Vigilance standard · enregistré le 28/11/2027 Fait
+Case de l'article 163 Cochée par Claire D. Faite
+La lettre ne peut pas être signée : 1 champ reste vide (« Nature et objectif de la mission de présentation »).
+Signer pour le cabinet Enregistrer le brouillon Repartir du modèle

@@ -1,0 +1,658 @@
+PILIQI · Abonnements
+Aller au contenu
+Cabinets d’expertise comptableSe connecter
+PPILIQICe que fait PILIQIPour votre activitéFacture électroniqueCaisse sécuriséeAbonnements
+Inscrire ma sociétéEssayer la démonstrationMenuCe que fait PILIQIPour votre activitéFacture électroniqueCaisse sécuriséeAbonnementsCabinets d’expertise comptableSe connecter
+Inscrire ma société
+Annotation de maquette · ne se code pas
+Décision de l’éditeur du 16/12/2026 : il garde l’exemple 1, quatre formules : la Simple, l’Essentielle, l’Étendue et la Complète ; les exemples 2 et 3 sont écartés.
+Demandes de l’éditeur du 16/12/2026 : chaque formule garde son prix, avec 1 établissement, ses comptes et 20 factures par mois compris, les mêmes 20 dans chaque formule ; des options à cocher ajoutent chacune leur ligne : les établissements en plus (20 € HT chacun), les comptes en plus, membres de toute la société (5 € HT chacun), les factures en plus, leur nombre choisi selon le besoin (0,20 € HT chacune) ; au-delà du nombre choisi, 0,30 € HT la facture ; le total de chaque formule s’affiche en direct sur sa carte ; prix HT seulement, la TVA au moment du paiement ; factures comptées pour toute la société, émises ou reçues ; 500 factures ou plus par mois : sur devis. 1 compte compris dans la Simple, 3 au plus dans les autres formules, 2 dans l’Essentielle (décision du 17/12/2026) ; la TVA en temps réel dans l’Étendue et la Complète, le comptable dans la Complète ; les charges et leur tableau dans l’Étendue, le propriétaire les validant lui-même, et dans la Complète, où le comptable les valide.
+Activation d’elle-même : la formule active est la moins chère, parmi celle choisie et celles du dessus, qui a tout ce qui est coché dans « Ce qu’il vous faut », toutes les options comptées ; à prix égal, la plus haute. Les options coûtent pareil dans chaque formule et les établissements et les factures coûtent pareil dans chaque formule : seuls les comptes compris peuvent faire passer une formule plus haute par le prix. Cela n’arrive jamais : une formule plus haute s’active par ce qui est coché.
+Décision de l’éditeur du 16/12/2026 : tout ce qui est choisi à la validation est un forfait payé chaque mois : la formule, les établissements, les comptes et le nombre de factures, même si la société en fait moins ; chaque facture au-delà du nombre choisi, 20 sans l’option, coûte 0,30 € HT, comptée à la fin du mois. abonnements.md l. 28 (0,20 € HT au-delà de la limite, sans jamais dépasser la formule du dessus) est à changer. Le nombre de factures se change après la validation : monter prend effet le jour même, pour le mois en cours ; baisser, au mois suivant (accord de l’éditeur du 16/12/2026).
+Décision de l’éditeur du 17/12/2026 : l’Essentielle a 2 comptes compris, et non 3 ; le nombre de comptes ne descend jamais sous les comptes compris dans la formule active ; les factures en plus se prennent par 10, de 30 à 490 par mois, 500 et plus sur devis, et un nombre tapé entre deux dizaines monte à la dizaine du dessus. Les cases de « Ce qu’il vous faut » que contient la formule active se colorent en vert sans se cocher : on voit ce qui vient avec ce qu’on a coché.
+Comptes : 1 compris dans la Simple, 2 dans l’Essentielle, 3 dans chaque autre formule, 5 € HT chaque compte en plus ; un membre compte une fois pour toute la société, quel que soit le nombre de ses établissements ; ni le cabinet lié ni l’expert-comptable déclaré ne comptent. La page « Abonnements » (SP8) dit aujourd’hui « Comptes et caisses sans limite ».
+Listes : ce que fait PILIQI, relevé sur les pages du site public Vendre et encaisser, Acheter et stocker, Facture électronique, Comptabilité et Votre activité (SP2 à SP5, SP13), sur abonnements.md l. 26 et 33 et sur devis.md ; « Transformer un devis accepté en facture » est une ligne à part (devis.md l. 69 et 70).
+Décision de l’éditeur du 17/12/2026 : les devis sont dans chaque formule, Simple comprise, comme dans le forfait de la page « à la carte » : faire, émettre (remis en main propre, imprimé ou envoyé hors de PILIQI), suivre, transformer en facture, l’accord noté par l’établissement (devis.md l. 27, 53, 70). Les devis signés en ligne (« Envoyer par e-mail », le lien et l’acceptation en ligne, l. 37 à 51, et le contrat de location accepté par le même lien) n’y sont pas : l’Essentielle les ajoute. La Complète garde le comptable et le paiement par lien. Les devis restent ainsi dans chaque formule, comme le veut abonnements.md l. 26 (« toute autre fonction est dans chaque formule ») ; les devis signés en ligne, que cette ligne y met aussi, passent dans l’Essentielle et au-dessus : l. 26 est à changer. La page des trois exemples garde les formules du 16/12/2026.
+« Sans comptable » contredit abonnements.md l. 42 (la formule ne change jamais ce que lit le cabinet) : à trancher.
+Charges : l’Étendue a la page « Charges », son tableau « type de charge × mois », sa liste, ses exports PDF et Excel, les notes de frais, les indemnités kilométriques et « Importer en charge » ; le propriétaire y valide lui-même, comme quand aucun comptable ne valide (charges-et-tva.md l. 17) ; dans la Complète, le cabinet lié ou l’expert-comptable déclaré valide. La TVA déductible des charges entre ainsi dans la TVA en temps réel et la CA3 de l’Étendue, et les charges validées dans les semaines à venir de sa « Trésorerie ».
+Décision de l’éditeur du 16/12/2026 : les indemnités kilométriques vont avec les charges, dans la même formule, l’Étendue et la Complète, une indemnité étant une charge (charges-et-tva.md l. 50) ; abonnements.md l. 33, qui les met dans chaque formule, est à changer. Sans charges, la Simple et l’Essentielle n’ont ni notes de frais, ni indemnités kilométriques, ni « Importer en charge » (facture-electronique.md l. 46).
+La « Trésorerie » ne va pas avec le comptable : c’est la page de pilotage de la société, pour qui voit ses finances, avec ce que PILIQI tient (comptabilite.md l. 104 à 110) ; elle reste dans l’Étendue, avec la TVA estimée.
+Décision de l’éditeur du 17/12/2026 : payer chaque mois ou à l’année ; à l’année, 15 % de moins sur tout le prix : la formule ou le forfait et ses fonctions, les établissements, les comptes et les factures choisies, 12 mois payés d’avance. Sur les deux modèles. abonnements.md l. 38 (« Aucune remise à l’année ») et l. 53 (une facture par mois, pour le mois écoulé) sont à changer.
+Décision de l’éditeur du 17/12/2026 : à l’année aussi, les factures au-delà du nombre choisi restent à 0,30 € HT, comptées et payées chaque mois, sans remise.
+Décision de l’éditeur du 17/12/2026 : à l’année, rien n’est remboursé. Baisser (une formule, une fonction, des établissements, des comptes, des factures) ou résilier en cours d’année prend donc effet à la fin de l’année payée ; tout reste ouvert jusque-là. Chaque mois, rien ne change. abonnements.md l. 87 (résiliation à tout moment, à la fin du jour choisi, les jours comptés s’arrêtant ce jour-là) est à changer pour l’année ; les conditions générales (N11) doivent le dire avant le paiement. L’abonnement étant pris par un professionnel pour son activité, rien ne l’interdit (abonnements.md l. 88).
+Décision de l’éditeur du 17/12/2026 : en cours d’année, monter (une formule, une fonction, des établissements, des comptes, des factures) prend effet le jour même et se paie pour les jours qui restent de l’année, avec ses 15 % de moins.
+L’acompte désigne toujours le devis qu’il paie (documents-de-vente.md l. 108) et le chantier part d’un devis accepté (hebergement-chantiers-location.md l. 65) : les devis étant dans chaque formule (décision du 17/12/2026), les acomptes et les chantiers y sont aussi.
+Décision de l’éditeur du 18/12/2026 : la comptabilité n’est pas dans la base : ni dans la Simple, ni dans le forfait de la page « à la carte ». Elle est dans la Complète seule, avec le comptable et le paiement par lien ; à la carte, « Comptabilité » est une fonction à part, à 15 € HT par mois (proposés : l’Essentielle et 12 € ; l’éditeur choisit la Complète et 15 €). Ses lignes : la comptabilité générale (écritures, lettrage, rapprochement bancaire, grand livre, balance), les immobilisations, la clôture, les comptes annuels et la liasse fiscale, le FEC. Le régime de TVA reste dans la base, dans « Vendre » : chaque facture en dépend. Sans elle, l’exercice est « Tenue hors de PILIQI par mon expert-comptable » (comptabilite.md l. 17) : les écritures se font toujours (l. 37) et s’exportent au format du FEC, sans le nom légal d’un FEC ; la TVA en temps réel, la CA3, les charges et la « Trésorerie » de l’Étendue marchent donc sans elle. Avec elle : « Tenue dans PILIQI », ou « Tenue par mon cabinet » avec le comptable. Le micro-entrepreneur garde son livre des recettes dans la base (l. 89). comptabilite.md l. 12 (« PILIQI tient toute la comptabilité générale de chaque société ») et abonnements.md l. 26 sont à changer.
+À confirmer : les relances dans chaque formule, Simple comprise.
+Les choix ne changent que l’affichage, sans appel au serveur ; la Simple est choisie et rien n’est coché d’office ; les images montrent « Des devis signés en ligne » coché, 3 établissements, 6 comptes et 100 factures.
+Abonnements · quatre formules
+La Simple à 13 € HT par mois pour votre société, avec 20 factures.
+Chaque formule a son prix, avec un établissement, ses comptes, 20 factures par mois et vos devis compris. Il vous en faut plus ? Cochez vos options sous les formules : des établissements, des comptes, des factures. Chaque option ajoute sa ligne, et le total de chaque formule s’affiche, hors taxes.
+Votre prix
+Le prix de votre formule ; plus vos options : chaque autre établissement, 20 € HT par mois ; chaque autre compte, 5 € HT par mois ; chaque autre facture, 0,20 € HT, par 10. Ce que vous choisissez est un forfait, payé chaque mois, ou à l’année avec 15 % de moins sur tout. Tous les prix sont hors taxes : la TVA s’ajoute au moment du paiement.
+Vos comptes
+Un compte est compris dans la Simple, deux dans l’Essentielle, trois dans chaque autre formule. Un compte par membre de votre société : il compte une fois, même s’il travaille dans plusieurs de vos établissements. Les comptes de votre cabinet comptable ne comptent pas.
+Vos factures
+20 factures par mois sont comprises dans chaque formule, émises ou reçues, pour toute votre société. Il vous en faut plus ? Ajoutez-en par 10 : chaque autre facture coûte 0,20 € HT, soit 2 € HT les 10, dans chaque formule, au forfait. Au-delà de votre nombre, chaque facture coûte 0,30 € HT. Plus de factures : tout de suite ; moins : au mois suivant. Rien ne s’arrête, ni vos factures ni leur réception. 500 factures ou plus par mois : nous vous faisons un devis.
+Dans chaque formule
+Vendre
+Factures avec les mentions de la loi, calculées une seule fois, ligne par ligne
+Votre régime de TVA suivi, avec sa date d’effet
+Avoirs : une erreur se corrige par un avoir, laissé en crédit ou remboursé
+Factures répétées, bons de commande et bons de livraison
+Votre logo sur vos documents
+Vos factures envoyées par e-mail, gardées dix ans avec leur état de remise
+Relances de vos factures impayées, chacune à son délai
+Devis
+Créer vos devis et les émettre : remis en main propre, imprimés ou envoyés par vous
+Noter l’accord ou le refus de votre client
+Transformer un devis accepté en facture, en un geste
+Les acomptes de vos devis, déduits de la facture finale
+Le devis de dépannage et le devis signé chez le client, avec le droit de rétractation
+Chantiers : situations, retenue de garantie, réception
+Encaisser
+Caisse sécurisée : ticket Z chaque jour, clôtures du mois et de l’exercice, attestation de l’éditeur
+Autant de caisses que vous voulez
+Espèces, carte, chèque, virement, titre-restaurant, chèque-vacances, en un ou plusieurs modes
+Vos produits trouvés par leur nom ou leur code-barres scanné
+Un ticket payé transformé en facture en un geste
+Retours : avoir imputé, bon d’avoir ou remboursement noté
+Acheter et stocker
+Clients, produits et leurs variantes, fournisseurs
+Commandes à vos fournisseurs
+Factures d’achat avec la pièce du fournisseur : le stock naît de vos achats validés
+Facture reçue par la plateforme importée en brouillon d’achat
+Marchandise reçue avant sa facture
+Factures saisies deux fois et comptes bancaires de fournisseur à confirmer, signalés
+Prix de vente tiré du coût d’achat et de votre barème, arrondi ; étiquettes
+Alerte quand une remise passe sous le prix d’achat
+Inventaire, casse, état du stock à une date, en PDF et en Excel
+Facture électronique
+Réception de vos factures électroniques, à l’adresse de chaque établissement, jamais bloquée
+Émission de vos factures par la plateforme agréée
+E-reporting de vos ventes et de vos encaissements, chaque jour
+Factures reçues rangées dans leur établissement, ou « À attribuer »
+Équipe et établissements
+Un compte par personne, ses droits cochés un par un, établissement par établissement
+Comptes sans e-mail : identifiant de 8 chiffres, poste reconnu
+Chaque établissement chez lui : sa caisse, son stock, sa numérotation
+L’« À faire » de la société
+Double authentification et alertes de sécurité
+Votre activité
+Revente : détaxe, ventes hors de France et dans l’Union, numéro de TVA vérifié
+Objets d’occasion : livre de police, TVA sur la marge
+Restauration : sur place ou à emporter, tables ouvertes, menus
+Hébergement : taxe de séjour, son état et son reversement
+Location : contrats à durée, dépôts de garantie
+Soins, enseignement : exonérations avec leur motif, débours
+Micro-entrepreneur et franchise en base : livre des recettes, plafonds suivis
+Agriculture : liste des encaissements pour votre remboursement forfaitaire
+Corse et outre-mer : leur TVA, l’heure locale, la TGCA, la taxe de séjour
+Garder
+Vos documents par période, en PDF ou en CSV
+Pièces en PDF ou en photo, jusqu’à dix fichiers chacune
+Journal d’audit de la société
+Courrier recommandé de la vérification de la société
+Export complet au départ
+Annotation de maquette · ne se code pas
+Quatre formules : chacune garde tout ce qu’a celle d’en dessous ; les devis sont dans chaque formule ; l’Essentielle ajoute les devis signés en ligne ; l’Étendue ajoute la TVA en temps réel, les charges, validées par vous-même, les chiffres clés, la « Trésorerie », le stock bas et la fidélité ; la Complète ajoute la comptabilité générale, le comptable, qui valide vos charges, et le paiement par lien.
+Par le prix : avec les mêmes options, aucune formule plus haute ne revient au même prix ou moins ; une formule plus haute s’active par ce qui est coché.
+Ce qui vous reste avec les 20 factures comprises, pour une société d’un établissement, sans option (0,15 € par facture, 4,50 € d’e-reporting au pire) : Simple 5,50 € (42 %), Essentielle 17,50 € (70 %), Étendue 37,50 € (83 %), Complète 71,50 € (91 %).
+Les 20 factures comprises et l’option des factures sont les mêmes dans chaque formule : on monte de formule pour les fonctions et les comptes compris, jamais pour les factures ; le plafond « jamais plus que la formule du dessus » (abonnements.md l. 28) ne joue donc plus.
+Les quatre formules
+Un pas à chaque formule
+Quatre formules : chacune garde tout ce qu’a celle d’en dessous et ajoute ses fonctions.
+1 compte compris
+Simple
+13 € HT
+par mois pour votre société
+Votre total par mois13,00 € HT
+Choisir la SimpleFormule choisie
+1 établissement compris
+1 compte compris
+20 factures par mois comprises
+Tout ce qui est « dans chaque formule » : vente, devis, caisse, achats et stock, facture électronique, équipe, votre activité, vos documents
+Sans devis signé en ligne
+Sans comptabilité générale ni liasse fiscale
+Sans comptable dans PILIQI : vous lui donnez vos documents et vos écritures exportées
+Sans TVA en temps réel : la TVA reste sur chaque document
+Sans charges ni notes de frais
+Sans chiffres clés ni graphiques
+Sans « Trésorerie »
+Sans stock bas ni remise de fidélité
+Sans paiement de vos factures par un lien2 comptes compris
+Essentielle
+25 € HT
+par mois pour votre société
+Votre total par mois25,00 € HT
+Choisir l’EssentielleFormule choisie
+1 établissement compris
+2 comptes compris
+20 factures par mois comprises
+Tout de la Simple, plus :
+Devis en ligne
+Vos devis envoyés par e-mail, avec leur lien
+Votre client accepte et signe son devis en ligne : son nom tapé et « Bon pour accord »
+Vos contrats de location acceptés par le même lien
+Sans comptabilité générale ni liasse fiscale
+Sans comptable dans PILIQI : vous lui donnez vos documents et vos écritures exportées
+Sans TVA en temps réel : la TVA reste sur chaque document
+Sans charges ni notes de frais
+Sans chiffres clés ni graphiques
+Sans « Trésorerie »
+Sans stock bas ni remise de fidélité
+Sans paiement de vos factures par un lien3 comptes compris
+Étendue
+45 € HT
+par mois pour votre société
+Votre total par mois45,00 € HT
+Choisir l’ÉtendueFormule choisie
+1 établissement compris
+3 comptes compris
+20 factures par mois comprises
+Tout de l’Essentielle, plus :
+TVA en temps réel
+La TVA de chaque mois en temps réel, estimée jusqu’à votre déclaration
+Votre crédit de TVA suivi et reporté
+Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par votre cabinet après votre accord ou par vous
+Charges
+La page « Charges » : chaque charge avec sa pièce, sa TVA déductible proposée selon la loi
+Le tableau de vos charges, type de charge par mois, et leur liste du mois
+Vos charges en PDF et en Excel : le tableau, la liste, la TVA de chaque mois
+Vous validez vous-même vos charges
+Notes de frais : chaque compte autorisé dépose les siennes
+Indemnités kilométriques : les trajets avec un véhicule personnel, calculés au barème
+Une facture reçue de frais importée en charge
+Chiffres clés
+Vos chiffres clés et vos graphiques, comparés à l’année précédente
+Votre marge brute et vos meilleurs produits, par établissement ou pour tous
+Trésorerie
+« Trésorerie » : banque, espèces, factures à encaisser, TVA estimée
+Les semaines à venir de votre trésorerie
+Stock et fidélité
+Quantités à commander proposées depuis le stock bas
+Remise de fidélité pour vos clients
+Sans comptabilité générale ni liasse fiscale
+Sans comptable dans PILIQI : vous lui donnez vos documents et vos écritures exportées
+Sans paiement de vos factures par un lien3 comptes compris
+Complète
+79 € HT
+par mois pour votre société
+Votre total par mois79,00 € HT
+Choisir la ComplèteFormule choisie
+1 établissement compris
+3 comptes compris
+20 factures par mois comprises
+Tout de l’Étendue, plus :
+Comptabilité
+Comptabilité générale : écritures faites d’elles-mêmes, lettrage, rapprochement bancaire, grand livre, balance
+Immobilisations, clôture, comptes annuels et liasse fiscale, préparés pour votre dépôt
+Fichier des écritures comptables (FEC)
+Votre comptable
+Votre cabinet d’expertise comptable lié, ou votre expert-comptable déclaré
+Ce qu’il voit, choisi par vous : vos établissements, vos partages
+Vous écrivez à votre comptable quand vous voulez, dans PILIQI : un fil de messages par sujet
+Ses questions sur une pièce s’affichent sur la pièce : vous y répondez par un texte ou une pièce jointe
+Ses demandes de documents, avec leur date : vous déposez le document, ou répondez « Je n’ai pas ce document »
+Chaque question, demande ou message de votre comptable prévient tout de suite vos comptes qui peuvent y répondre : par la cloche de PILIQI et par e-mail
+Ce qui attend votre réponse est dans votre « À faire », « En retard » après sa date
+Tous vos échanges gardés dix ans ; à la fin du lien, vous en recevez la copie en PDF
+Votre comptable valide vos charges à votre place
+« Mon cabinet » : écritures, révision, livrables, échéances, lettre de mission
+Paiement par lien
+Le paiement de vos factures par carte, avec un lien (Apple Pay et Google Pay compris), avec Stripe
+Vos options
+Cochez ce qu’il vous faut : la formule qui a tout ce que vous avez coché s’active d’elle-même, au prix le plus bas. Une case en vert, sans coche, est déjà dans votre formule. Chaque option ajoute sa ligne à votre prix, et le total de chaque formule s’affiche sur sa carte.
+Votre paiement
+ Chaque mois
+ À l’année : 15 % de moins sur tout
+Ce qu’il vous faut
+ Des devis signés en ligne : déjà dans votre formule
+ La comptabilité générale : déjà dans votre formule
+ Votre comptable dans PILIQI : déjà dans votre formule
+ La TVA en temps réel : déjà dans votre formule
+ Vos charges et notes de frais : déjà dans votre formule
+ Vos chiffres clés et graphiques : déjà dans votre formule
+ La « Trésorerie » : déjà dans votre formule
+ Le stock bas et la fidélité : déjà dans votre formule
+ Le paiement par lien : déjà dans votre formule
+ Des établissements en plus
+Vos établissements, en tout
+−
++
+Un établissement est compris dans chaque formule ; chaque autre : 20 € HT par mois.
+ Des comptes en plus
+Vos comptes, en tout : chaque membre de votre société compte une fois, dans tous vos établissements
+−
++
+Comptes compris : 1 dans la Simple, 2 dans l’Essentielle, 3 dans l’Étendue, 3 dans la Complète ; chaque autre : 5 € HT par mois. Votre nombre ne descend jamais sous les comptes compris dans votre formule.
+ Des factures en plus
+Vos factures par mois, en tout, par 10 : émises ou reçues, pour toute votre société
+−
++
+20 factures sont comprises dans chaque formule ; les autres se prennent par 10, à 0,20 € HT chacune, soit 2 € HT les 10. Au-delà de votre nombre : 0,30 € HT la facture. 500 factures ou plus par mois : sur devis.
+Votre prix avec la Simple
+Formule Simple13,00 € HT
+Votre prix par mois13,00 € HT
+Au-delà de 20 factures par mois : 0,30 € HT la facture.
+Ce que vous choisissez est un forfait : votre formule, vos établissements, vos comptes et votre nombre de factures se paient chaque mois, ou à l’année avec 15 % de moins sur tout, même si vous faites moins de factures. Vos factures se comptent à la fin du mois : chacune au-delà de votre nombre coûte 0,30 € HT, et rien ne s’arrête, ni vos factures ni leur réception. Votre nombre de factures se change quand vous voulez : plus, tout de suite ; moins, au mois suivant. À l’année, vos 12 mois sont payés d’avance et ne sont pas remboursés : ce que vous ajoutez est là tout de suite et se paie pour les jours qui restent de l’année, avec 15 % de moins ; ce que vous retirez, ou votre arrêt, prend effet à la fin de l’année payée ; tout reste ouvert jusque-là. Tous les prix sont hors taxes : la TVA s’ajoute au moment du paiement. Ces choix ne changent que l’affichage : rien n’est envoyé.
+500 factures ou plus par mois pour votre société ? Nous vous faisons un devis : votre prix, votre limite, vos fonctions.Demander un devis
+Les formules, ligne par ligne
+Simple
+Essentielle
+Étendue
+Complète
+Prix par mois
+13 € HT
+25 € HT
+45 € HT
+79 € HT
+Établissement compris
+1
+1
+1
+1
+Comptes compris
+1
+2
+3
+3
+Factures par mois comprises, émises ou reçues, pour toute la société
+20
+20
+20
+20
+Option : chaque facture en plus, par 10, au forfait
+0,20 € HT
+0,20 € HT
+0,20 € HT
+0,20 € HT
+Chaque facture au-delà de votre nombre
+0,30 € HT
+0,30 € HT
+0,30 € HT
+0,30 € HT
+Option : chaque établissement en plus
+20,00 € HT
+20,00 € HT
+20,00 € HT
+20,00 € HT
+Option : chaque compte en plus
+5,00 € HT
+5,00 € HT
+5,00 € HT
+5,00 € HT
+Payé à l’année, sur tout votre prix
+15 % de moins
+15 % de moins
+15 % de moins
+15 % de moins
+500 factures ou plus par mois
+Sur devis
+Sur devis
+Sur devis
+Sur devis
+E-reporting de votre caisse, chaque jour
+Compris
+Compris
+Compris
+Compris
+Tout ce qui est « dans chaque formule »
+Oui
+Oui
+Oui
+Oui
+Devis en ligne
+Vos devis envoyés par e-mail, avec leur lien
+Non
+Oui
+Oui
+Oui
+Votre client accepte et signe son devis en ligne : son nom tapé et « Bon pour accord »
+Non
+Oui
+Oui
+Oui
+Vos contrats de location acceptés par le même lien
+Non
+Oui
+Oui
+Oui
+Comptabilité
+Comptabilité générale : écritures faites d’elles-mêmes, lettrage, rapprochement bancaire, grand livre, balance
+Non
+Non
+Non
+Oui
+Immobilisations, clôture, comptes annuels et liasse fiscale, préparés pour votre dépôt
+Non
+Non
+Non
+Oui
+Fichier des écritures comptables (FEC)
+Non
+Non
+Non
+Oui
+Votre comptable
+Votre cabinet d’expertise comptable lié, ou votre expert-comptable déclaré
+Non
+Non
+Non
+Oui
+Ce qu’il voit, choisi par vous : vos établissements, vos partages
+Non
+Non
+Non
+Oui
+Vous écrivez à votre comptable quand vous voulez, dans PILIQI : un fil de messages par sujet
+Non
+Non
+Non
+Oui
+Ses questions sur une pièce s’affichent sur la pièce : vous y répondez par un texte ou une pièce jointe
+Non
+Non
+Non
+Oui
+Ses demandes de documents, avec leur date : vous déposez le document, ou répondez « Je n’ai pas ce document »
+Non
+Non
+Non
+Oui
+Chaque question, demande ou message de votre comptable prévient tout de suite vos comptes qui peuvent y répondre : par la cloche de PILIQI et par e-mail
+Non
+Non
+Non
+Oui
+Ce qui attend votre réponse est dans votre « À faire », « En retard » après sa date
+Non
+Non
+Non
+Oui
+Tous vos échanges gardés dix ans ; à la fin du lien, vous en recevez la copie en PDF
+Non
+Non
+Non
+Oui
+Votre comptable valide vos charges à votre place
+Non
+Non
+Non
+Oui
+« Mon cabinet » : écritures, révision, livrables, échéances, lettre de mission
+Non
+Non
+Non
+Oui
+TVA en temps réel
+La TVA de chaque mois en temps réel, estimée jusqu’à votre déclaration
+Non
+Non
+Oui
+Oui
+Votre crédit de TVA suivi et reporté
+Non
+Non
+Oui
+Oui
+Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par votre cabinet après votre accord ou par vous
+Non
+Non
+Oui
+Oui
+Charges
+La page « Charges » : chaque charge avec sa pièce, sa TVA déductible proposée selon la loi
+Non
+Non
+Oui
+Oui
+Le tableau de vos charges, type de charge par mois, et leur liste du mois
+Non
+Non
+Oui
+Oui
+Vos charges en PDF et en Excel : le tableau, la liste, la TVA de chaque mois
+Non
+Non
+Oui
+Oui
+Vous validez vous-même vos charges
+Non
+Non
+Oui
+Oui
+Notes de frais : chaque compte autorisé dépose les siennes
+Non
+Non
+Oui
+Oui
+Indemnités kilométriques : les trajets avec un véhicule personnel, calculés au barème
+Non
+Non
+Oui
+Oui
+Une facture reçue de frais importée en charge
+Non
+Non
+Oui
+Oui
+Chiffres clés
+Vos chiffres clés et vos graphiques, comparés à l’année précédente
+Non
+Non
+Oui
+Oui
+Votre marge brute et vos meilleurs produits, par établissement ou pour tous
+Non
+Non
+Oui
+Oui
+Trésorerie
+« Trésorerie » : banque, espèces, factures à encaisser, TVA estimée
+Non
+Non
+Oui
+Oui
+Les semaines à venir de votre trésorerie
+Non
+Non
+Oui
+Oui
+Stock et fidélité
+Quantités à commander proposées depuis le stock bas
+Non
+Non
+Oui
+Oui
+Remise de fidélité pour vos clients
+Non
+Non
+Oui
+Oui
+Paiement par lien
+Le paiement de vos factures par carte, avec un lien (Apple Pay et Google Pay compris), avec Stripe
+Non
+Non
+Non
+Oui
+Note de travail · ne va pas sur le site
+Relevé le 16/12/2026 sur les pages publiques des tarifs, sans compte ni demande de devis ; plus de cent plateformes sont agréées : ce relevé n’en lit qu’une dizaine.
+Seules WeInvoice et B2Brouter (Basic) écrivent que les factures reçues comptent ; FactPulse ne compte que les émises ; SUPER PDP et Iopole ne l’écrivent pas : leur réponse écrite reste à demander.
+Vos 0,15 € par facture sont le prix de WeInvoice pour un éditeur, qui compte aussi les factures reçues : les 20 factures comprises et l’option des factures comptent donc les factures émises et reçues ensemble.
+Recherche sur chaque formule des quatre formules, de 1 à 200 établissements et de 0 à 499 factures par mois : le plus petit reste est 5,50 € (Simple, 1 établissement, 20 factures) ; il n’est jamais négatif, et les options ne le baissent jamais : une facture en plus laisse 0,05 €, une facture au-delà du nombre choisi 0,15 €, un établissement en plus 15,50 €, un compte en plus 5,00 €. Payé à l’année, 15 % de moins sur tout : le plus petit reste est 3,55 € (Simple, 1 établissement, 20 factures) ; 10 factures en plus, 1,70 € HT, ne laissent plus que 0,20 €, soit 0,02 € la facture ; les factures au-delà du nombre choisi gardent leurs 0,30 € HT, payées chaque mois.
+Plateformes agréées
+Ce que comptent les plateformes, ce qu’il vous reste
+Les plateformes ne comptent pas toutes de la même façon : certaines comptent les factures reçues avec les émises, d’autres seulement les émises, d’autres ne le disent pas.
+Plateforme
+Ce qu’elle compte
+Factures reçues comptées ?
+E-reporting
+Prix publiés
+WeInvoicePlateforme agréée
+Des documents par mois : « 15 documents par mois inclus en émission + réception » ; son calculateur additionne factures émises et reçues.
+Oui, écrit
+Inclus, sans surcoût
+Free 0 € jusqu’à 15 documents ; Pro 29 € jusqu’à 250 ; Business 39 € jusqu’à 500. Pour un éditeur (marque grise) : 200 € HT par mois, plus 0,15 € HT par document jusqu’à 10 000 par mois, 0,10 € jusqu’à 100 000, 0,05 € au-delà.
+SUPER PDPPlateforme agréée
+Des factures par mois : un compte gratuit pour « envoyer et recevoir » jusqu’à 1 000 factures ; au-delà, à la facture.
+Pas écrit ; « envoyer et recevoir » sous la même limite le laisse penser
+Une journée de caisse compte comme une facture
+Compte gratuit jusqu’à 1 000 factures par mois ; pour un logiciel relié (marque grise) : 0,01 € HT par facture jusqu’à 10 000, 0,005 € jusqu’à 100 000, 0,0025 € au-delà ; vérification de l’entreprise 2 € HT.
+FactPulsePas une plateforme agréée : solution compatible, reliée à une plateforme
+Les factures émises : « Comptez le nombre de factures que vous émettez par mois ».
+Non, seules les émises
+Non dit
+À l’unité 0,50 € ; Starter 29 € pour 500 factures, puis 0,10 € ; Pro 149 € pour 5 000, puis 0,05 € ; Business 699 € pour 50 000, puis 0,02 €.
+IopolePlateforme agréée
+Des « documents » par mois (5 000 = « 5 000 factures inclues »), en émission et en réception, sans règle écrite.
+Pas écrit
+Compris dans chaque offre
+Starter 5 000 documents par mois, Business 10 000, Enterprise au-delà ; prix sur devis seulement.
+B2BrouterPlateforme de facture électronique
+Basic : « les transactions incluent les factures envoyées et les factures reçues » (24 par an).
+Oui, écrit (Basic)
+Non relevé
+Basic gratuit, 24 transactions par an ; Professional 110 € par an et Business 300 € par an, envois et réceptions sans limite.
+Fiducial FaciliaPlateforme de facture électronique
+Chaque facture électronique reçue se paie à part.
+Oui : « + 0,15 € HT/facture électronique reçue »
+Non relevé
+Abonnement, plus 0,15 € HT par facture reçue.
+Ce qu’il vous reste par mois avec les 20 factures comprises, pour une société d’un établissement
+Hypothèses : 0,15 € HT par facture émise ou reçue ; l’e-reporting de la caisse compté au pire comme une facture par jour et par établissement, 30 jours, soit 4,50 € HT (WeInvoice le dit compris sans surcoût). Ce reste paie aussi l’hébergement, le prélèvement, le support et l’abonnement de la plateforme pour un éditeur (200 € HT par mois chez WeInvoice, 2 € par société à 100 sociétés).
+Formule ou option
+Prix HT
+Factures
+Factures à 0,15 €
+E-reporting au pire
+Il vous reste
+Part du prix
+Simple
+13,00 €
+20
+3,00 €
+4,50 €
+5,50 €
+42 %
+Essentielle
+25,00 €
+20
+3,00 €
+4,50 €
+17,50 €
+70 %
+Étendue
+45,00 €
+20
+3,00 €
+4,50 €
+37,50 €
+83 %
+Complète
+79,00 €
+20
+3,00 €
+4,50 €
+71,50 €
+91 %
+Option : chaque facture en plus, au forfait
+0,20 €
+1
+0,15 €
+—
+0,05 €
+25 %
+Chaque facture au-delà du nombre choisi
+0,30 €
+1
+0,15 €
+—
+0,15 €
+50 %
+Option : chaque établissement en plus
+20,00 €
+—
+—
+4,50 €
+15,50 €
+78 %
+Option : chaque compte en plussans passage par la plateforme
+5,00 €
+—
+—
+—
+5,00 €
+100 %
+Simplepayé à l’année, 15 % de moins
+11,05 €
+20
+3,00 €
+4,50 €
+3,55 €
+32 %
+Essentiellepayé à l’année, 15 % de moins
+21,25 €
+20
+3,00 €
+4,50 €
+13,75 €
+65 %
+Étenduepayé à l’année, 15 % de moins
+38,25 €
+20
+3,00 €
+4,50 €
+30,75 €
+80 %
+Complètepayé à l’année, 15 % de moins
+67,15 €
+20
+3,00 €
+4,50 €
+59,65 €
+89 %
+Option : chaque facture en plus, au forfaitpayé à l’année, 15 % de moins
+1,70 €
+10
+1,50 €
+—
+0,20 €
+12 %
+Option : chaque établissement en pluspayé à l’année, 15 % de moins
+17,00 €
+—
+—
+4,50 €
+12,50 €
+74 %
+Option : chaque compte en pluspayé à l’année, 15 % de moins
+4,25 €
+—
+—
+—
+4,25 €
+100 %
+Ce que je recommande
+Les factures émises et les factures reçues comptent ensemble, comme chez WeInvoice : chacune vous coûte 0,15 €. La réception n’est jamais bloquée : une facture reçue au-delà du nombre choisi se paie 0,30 € HT, comme une émise.
+Le prix des options
+Chaque facture en plus vous coûte 0,15 € : à 0,20 € HT, il vous en reste 0,05 € ; au-delà du nombre choisi, à 0,30 € HT, il vous en reste 0,15 €. Chaque établissement vous coûte au pire 4,50 € d’e-reporting par mois : à 20 € HT, il vous en reste 15,50 €. Un compte ne passe pas par la plateforme : ses 5 € HT vous restent, hors hébergement. Payé à l’année, 15 % de moins : chaque facture en plus, 0,17 € HT, vous laisse 0,02 € ; chaque établissement, 17 € HT, 12,50 € ; chaque compte, 4,25 €.
+À trancher : avoirs et acomptes
+Un avoir et une facture d’acompte passent aussi par la plateforme et vous coûtent 0,15 € chacun. Aujourd’hui, ils ne comptent jamais (abonnements.md) : les compter garde votre marge ; ne pas les compter rend la correction gratuite pour le client.
+PPILIQI
+Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway.
+Ce site ne charge rien d'un autre site et ne mesure pas votre visite ; il n'a pas de bandeau de cookies, car il ne pose que des témoins exemptés de consentement, listés dans « Cookies et traceurs ».
+Fondé sur les lois en vigueur, suivies à leur date.
+Pages du site
+Sécurité et données
+Avec votre comptable
+Commencer
+Aide et contact
+Démonstration
+État du service
+Pages légales
+Mentions légales
+Politique de confidentialité
+Conditions générales
+Cookies et traceurs
+Texte à jour au 03/12/2027.

@@ -1,0 +1,12 @@
+Double authentification · vous n'avez plus de code (responsable)
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N1 · écran D6, atteint par « Je n'ai plus de code » de D3, après le mot de passe : la personne est déjà identifiée. Texte pour un administrateur, un responsable, un vendeur ou un observateur (M20, M25).
+Q1 , choix par défaut a : la double authentification est obligatoire pour le propriétaire et pour tout administrateur ; facultative, mais proposée, pour les autres rôles.
+P PILIQI
+Vous n'avez plus de code
+MJ M. Joseph
+Responsable · SAS Maison Ferrand
+Demandez à la personne qui gère votre compte de vous redonner l'accès : votre double authentification sera remise à zéro, puis vous la mettrez de nouveau en service.
+Revenir au code de l'application Annuler la connexion
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

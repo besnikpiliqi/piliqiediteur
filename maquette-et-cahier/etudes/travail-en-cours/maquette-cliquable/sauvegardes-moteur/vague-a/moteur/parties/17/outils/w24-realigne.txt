@@ -1,0 +1,102 @@
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #41 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #43 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #45 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #47 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #49 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #51 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #56 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #58 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #41 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #43 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #45 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #47 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #49 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #51 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #56 « Pièce » (page)
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #58 « Pièce » (page)
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #42 -> #186 « Corriger »
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #44 -> #187 « Corriger »
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #46 -> #188 « Corriger »
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #48 -> #189 « Corriger »
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #50 -> #190 « Corriger »
+w20.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #57 « Corriger » (page)
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #42 -> #186 « Corriger »
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #44 -> #187 « Corriger »
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #46 -> #188 « Corriger »
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #48 -> #189 « Corriger »
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #50 -> #190 « Corriger »
+w20.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #57 « Corriger » (page)
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #54 -> #195 « Supprimer »
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #61 -> #201 « Supprimer »
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #54 -> #195 « Supprimer »
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #61 -> #201 « Supprimer »
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #52 -> #193 « Modifier »
+w20.json : déplacée : F17.12-R14.2-charges-collaboratrice #59 -> #199 « Modifier »
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #52 -> #193 « Modifier »
+w20.json : déplacée : F17.12-R14.2-renvoyer-une-charge #59 -> #199 « Modifier »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #66 -> #204 « Enregistrer »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #65 -> #203 « Annuler »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #64 -> #202 « Fermer »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #55 -> #198 « Valider »
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #62 « Valider » (page)
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #42 -> #186 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #44 -> #187 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #46 -> #188 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #48 -> #189 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #50 -> #190 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #52 -> #193 « Modifier »
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #57 « Corriger » (page)
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #59 -> #199 « Modifier »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #55 -> #198 « Valider »
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #62 « Valider » (page)
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #42 -> #186 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #44 -> #187 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #46 -> #188 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #48 -> #189 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #50 -> #190 « Corriger »
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #52 -> #193 « Modifier »
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #57 « Corriger » (page)
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #59 -> #199 « Modifier »
+w20.json : déplacée : R17.1-tva-teletransmise #40 -> #41 « Télécharger le compte rendu du partenaire EDI »
+w20.json : déplacée : R17.1-tva-remplace-un-depot #40 -> #41 « Télécharger les deux dépôts »
+w20.json : déplacée : R17.1-tva-dossier-non-lie #51 -> #52 « Télécharger la CA3 »
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #41 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #43 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #45 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #47 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #49 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #51 « Pièce » (page)
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #54 -> #195 « Supprimer »
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #56 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition #58 « Pièce » (page)
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition #61 -> #201 « Supprimer »
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #41 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #43 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #45 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #47 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #49 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #51 « Pièce » (page)
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #54 -> #195 « Supprimer »
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #56 « Pièce » (page)
+w20.json : retirée (élément disparu) : N17.12-modification-charge-formulaire-edition-apres #58 « Pièce » (page)
+w20.json : déplacée : N17.12-modification-charge-formulaire-edition-apres #61 -> #201 « Supprimer »
+decisions.json : déplacée : R17.1-tva-a-preparer #41 -> #42 « Voir les charges à valider »
+decisions.json : déplacée : R17.1-tva-collaboratrice-prepare-sans-valider #39 -> #40 « Recalculer »
+decisions.json : déplacée : R17.1-tva-preparee #41 -> #42 « Recalculer »
+decisions.json : déplacée : R17.1-tva-sans-chef-de-mission #46 -> #47 « Recalculer »
+decisions.json : déplacée : R17.1-tva-sans-signataire #40 -> #41 « Recalculer »
+decisions.json : déplacée : R17.1-tva-dossier-non-lie #50 -> #51 « Noter le dépôt »
+decisions.json : déplacée : R17.1-tva-noter-le-depot #50 -> #51 « Noter le dépôt »
+decisions.json : retirée (élément disparu) : R17.2-revision-cycles-et-visas #39 « Viser au niveau 2 » (page)
+decisions.json : déplacée : F17.12-R14.2-charges-collaboratrice #55 -> #198 « Valider »
+decisions.json : retirée (élément disparu) : F17.12-R14.2-charges-collaboratrice #62 « Valider » (page)
+decisions.json : déplacée : F17.12-R14.2-renvoyer-une-charge #55 -> #198 « Valider »
+decisions.json : retirée (élément disparu) : F17.12-R14.2-renvoyer-une-charge #62 « Valider » (page)
+decisions.json : déplacée : R17.1-tva-envoyee-pour-accord #41 -> #42 « Relancer le client »
+règle retirée (clé disparue de l’inventaire) : contenu|préparer la déclaration| (page)
+règle retirée (clé disparue de l’inventaire) : contenu|indiquer le crédit de tva| (page)
+règle retirée (clé disparue de l’inventaire) : contenu|valider et envoyer au client| (page)
+règle retirée (clé disparue de l’inventaire) : contenu|télétransmettre| (page)
+règle retirée (clé disparue de l’inventaire) : contenu|ajouter une charge| (hors)
+règle retirée (clé disparue de l’inventaire) : contenu|pièce| (a_dessiner)
+règle retirée (clé disparue de l’inventaire) : contenu|supprimer| (a_dessiner)

@@ -1,0 +1,71 @@
+Paiement en ligne : versements
+Annotation de maquette · ne se code pas
+Nouvel écran · Onglet « Versements » : la référence, la date, le net, les frais et l'état de l'affectation de chaque versement du prestataire.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · onglet « Versements » : référence, date, net versé, frais et état de l'affectation à une opération de banque ; ni le client ni la facture (integrations-et-paiement-en-ligne.md l. 45 ; integrations-et-paiement-en-ligne.md l. 63).
+D4 · un versement s'affecte à une opération de banque de même montant, dans « Banque » (E23.7).
+Données fixes · les trois versements sont inventés ; VERS-7Q2F-1202 est celui de E23.7 (1 391,46 €, frais 28,60 €).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+Vos clients paient vos factures en ligne, par carte, depuis leur banque ou par PayPal. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Prestataire de paiement (fictif) : PILIQI ne le touche jamais et ne prend rien dessus. Prestataire de paiement (fictif) vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+Compte
+Notifications
+Versements
+Ce que Prestataire de paiement (fictif) vous a versé sur votre banque : un versement par ligne, avec ses frais et son affectation dans la comptabilité.
+Référence
+Date
+Net versé
+Frais
+Affectation à la banque
+VERS-7Q2F-1202
+02/12/2027
+1 391,46 €
+28,60 €
+À affecter
+VERS-7Q2F-1125
+25/11/2027
+842,17 €
+19,30 €
+Affecté le 26/11/2027
+VERS-7Q2F-1118
+18/11/2027
+515,00 €
+11,80 €
+Affecté le 19/11/2027

@@ -1,0 +1,76 @@
+Supprimer un brouillard · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Écritures · supprimer un brouillard : la confirmation ouverte par « Supprimer » sur un brouillard : sa pièce, sa date, son libellé et son montant, « Annuler » et « Supprimer le brouillard » (comptabilite.md l. 27).
+Ajout · un brouillard se supprime par son auteur ; la suppression s'inscrit au journal d'audit de la société (comptabilite.md l. 27).
+Ajout · aucun code ni jeton : un brouillard se modifie ou se supprime sans jeton, protégé par son état ; une écriture validée ne se supprime jamais (demandes-repetees.md l. 20 ; comptabilite.md l. 24).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Écritures
+Saisir une écriture
+3 brouillards en novembre : validez-les ou supprimez-les avant de figer le mois.
+Brouillards de novembre
+Brouillard
+Pièce
+Date
+Libellé
+Débit
+Crédit
+Gestes
+BRO-2027-011
+24/11/2027
+Prorata de l'assurance du quatrième trimestre Journal OD
+253,33
+253,33
+Valider
+Modifier
+Supprimer
+BRO-2027-012
+29/11/2027
+Reclassement des frais postaux de novembre Journal OD
+81,20
+81,20
+Valider
+Modifier
+Supprimer
+BRO-2027-013
+30/11/2027
+Écart de caisse de Montreuil du 27/11 Journal OD · Montreuil · Croix-de-Chavaux
+12,40
+12,40
+Valider
+Modifier
+Supprimer
+Un brouillard n'entre ni dans un état ni dans le FEC : il se valide pour devenir une écriture numérotée.
+Supprimer le brouillard
+BRO-2027-011 · journal OD · novembre 2027
+Le brouillard BRO-2027-011 sera supprimé : il disparaît de la liste et n'entre dans aucun état.
+Pièce BRO-2027-011
+Date 24/11/2027
+Libellé Prorata de l'assurance du quatrième trimestre
+Montant 253,33 €
+La suppression s'inscrit au journal d'audit de la société. Une écriture validée, elle, ne se supprime jamais : elle se corrige par une extourne.
+Annuler Supprimer le brouillard

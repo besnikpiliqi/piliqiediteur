@@ -1,0 +1,18 @@
+Double authentification · attente (code de secours)
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N2 · écran D7 sur la mise en page de D3 (code de secours) : même alerte, même décompte (M27).
+P PILIQI
+Un code de secours
+Saisissez un des codes de secours gardés lors de l'activation de la double authentification.
+CF C. Ferrand
+Propriétaire · SAS Maison Ferrand
+Trop d'essais manqués : patientez 2 minutes avant de réessayer. Votre compte n'est pas bloqué.
+1:42
+Réessayez dans 1 minute 42
+Le décompte tourne dans votre navigateur ; la durée double à chaque série de 5 essais manqués.
+Code de secours
+[CHAMP T4KD-9WQ2]
+Vérifier
+Revenir au code de l'application · Je n'ai plus de code
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

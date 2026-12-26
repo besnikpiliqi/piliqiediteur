@@ -1,0 +1,80 @@
+cellules 96 clés 32
+   ('contenu', 'autre-exemple') 23
+   ('contenu', 'existante') 15
+   ('lien-termine', 'existante') 1
+   ('lien-termine', 'nouvelle') 1
+   ('mission-non-prevue', 'existante') 3
+   ('mission-non-prevue', 'nouvelle') 3
+   ('proprietaire', 'existante') 1
+   ('proprietaire', 'nouvelle') 3
+   ('refus-role', 'nouvelle') 46
+pages nouvelles 53 Counter({'refus-role': 46, 'proprietaire': 3, 'mission-non-prevue': 3, 'lien-termine': 1})
+    R18.1-onglets-proprietaire-paie-0702-claire-d | [] | modèle R18.2-paie-et-dsn-proprietaire-sans-role.html | 7
+    R18.1-onglets-proprietaire-juridique-0702-claire-d | [] | modèle R18.3-juridique-delai-passe.html | 7
+    R18.1-onglets-sans-mission-conseil-0702-claire-d | [] | modèle R18.1-onglets-lettre-de-mission-sans-conseil.html | 7
+    R18.1-onglets-role-sans-acces-paie-0633-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 37
+    R18.1-onglets-role-sans-acces-juridique-0633-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 37
+    R18.1-onglets-role-sans-acces-juridique-0427-sarah-v | ['Assistante', 'Gestionnaire de paie'] | modèle R14.2-role-sans-acces.html | 24
+    R18.1-onglets-role-sans-acces-paie-0633-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 18
+    R18.1-onglets-role-sans-acces-juridique-0633-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 18
+    R18.1-onglets-role-sans-acces-paie-0512-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 3
+    R18.1-onglets-role-sans-acces-juridique-0512-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 3
+    R18.1-onglets-lien-termine-paie-0731-claire-d | ['Signataire'] | modèle R18.1-onglets-lien-termine.html | 0
+    R18.1-onglets-role-sans-acces-paie-0702-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 21
+    R18.1-onglets-role-sans-acces-juridique-0702-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 21
+    R18.1-onglets-role-sans-acces-paie-0512-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 3
+    R18.1-onglets-role-sans-acces-juridique-0512-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 3
+    R18.1-onglets-role-sans-acces-paie-0655-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 31
+    R18.1-onglets-role-sans-acces-juridique-0655-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 31
+    R18.1-onglets-proprietaire-juridique-0641-claire-d | ['Chef de mission'] | modèle R18.3-juridique-comptes-a-approuver.html | 6
+    R18.1-onglets-role-sans-acces-paie-0633-marc-l | ['Juriste'] | modèle R14.2-role-sans-acces.html | 2
+    R18.1-onglets-role-sans-acces-conseil-0633-marc-l | ['Juriste'] | modèle R14.2-role-sans-acces.html | 2
+    R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation | ['Consultation'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation | ['Consultation'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation | ['Consultation'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-paie-0427-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 73
+    R18.1-onglets-role-sans-acces-juridique-0427-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 73
+    R18.1-onglets-sans-mission-juridique-0633-claire-d | ['Signataire'] | modèle R18.1-onglets-lettre-de-mission-sans-juridique.html | 0
+    R18.1-onglets-role-sans-acces-paie-0731-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-juridique-0731-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-paie-0702-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-juridique-0702-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-sans-mission-conseil-0702-ines-b | ['Collaboratrice comptable'] | modèle R18.1-onglets-lettre-de-mission-sans-conseil.html | 1
+    R18.1-onglets-role-sans-acces-paie-0641-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-juridique-0641-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-paie-0655-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-juridique-0655-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-paie-0427-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 46
+    R18.1-onglets-role-sans-acces-juridique-0427-ines-b | ['Collaboratrice comptable'] | modèle R14.2-role-sans-acces.html | 46
+    R18.1-onglets-role-sans-acces-paie-0731-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 2
+    R18.1-onglets-role-sans-acces-juridique-0731-paul-r | ['Chef de mission'] | modèle R14.2-role-sans-acces.html | 2
+    R18.1-onglets-role-sans-acces-juridique-0655-sarah-v | ['Gestionnaire de paie'] | modèle R14.2-role-sans-acces.html | 7
+    R18.1-onglets-role-sans-acces-conseil-0655-sarah-v | ['Gestionnaire de paie'] | modèle R14.2-role-sans-acces.html | 7
+    R18.1-onglets-role-sans-acces-juridique-0702-sarah-v | ['Gestionnaire de paie'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-conseil-0702-sarah-v | ['Gestionnaire de paie'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-paie-0641-marc-l | ['Juriste'] | modèle R14.2-role-sans-acces.html | 3
+    R18.1-onglets-role-sans-acces-conseil-0641-marc-l | ['Juriste'] | modèle R14.2-role-sans-acces.html | 3
+    R18.1-onglets-role-sans-acces-paie-0702-marc-l | ['Juriste'] | modèle R14.2-role-sans-acces.html | 2
+    R18.1-onglets-role-sans-acces-conseil-0702-marc-l | ['Juriste'] | modèle R14.2-role-sans-acces.html | 2
+    R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste | ['Juriste'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste | ['Juriste'] | modèle R14.2-role-sans-acces.html | 1
+    R18.1-onglets-role-sans-acces-juridique-0641-sarah-v | ['Gestionnaire de paie'] | modèle R14.2-role-sans-acces.html | 8
+    R18.1-onglets-role-sans-acces-conseil-0641-sarah-v | ['Gestionnaire de paie'] | modèle R14.2-role-sans-acces.html | 8
+    R18.1-onglets-role-sans-acces-paie-0427-marc-l | ['Juriste'] | modèle R14.2-role-sans-acces.html | 2
+    R18.1-onglets-role-sans-acces-conseil-0427-marc-l | ['Juriste'] | modèle R14.2-role-sans-acces.html | 2
+doutes 15
+    Claire D. Signataire 0731 « Conseil et IS » : mission ou partage inconnu (aucune page) : page la plus proche, doute → 18:R18.1-conseil-et-is-dossier-non-lie
+    Paul R. Signataire 0641 « Conseil et IS » : mission ou partage inconnu (aucune page ne dit le conseil de 0641) : page la plus proche, doute → 18:R18.1-conseil-et-is-dispense-du-4e-acompte
+    Claire D. Signataire 0655 « Juridique » : mission ou partage inconnu (la fiche R16.2-fiche-collaboratrice ne le nomme pas ; le portefeuille R18.4 le liste) : page la plus proche, doute → 18:R18.3-juridique-associe-unique-dirigeant
+    Claire D. Signataire 0655 « Conseil et IS » : mission ou partage inconnu (aucune page ne dit le conseil de 0655) : page la plus proche, doute → 18:R18.1-conseil-et-is-estimation-remise
+    Inès B. Collaboratrice comptable 0655 « Conseil et IS » : mission ou partage inconnu (aucune page ne dit le conseil de 0655) : page la plus proche, doute → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice
+    Claire D. Chef de mission 0641 « Conseil et IS » : mission ou partage inconnu (aucune page ne dit le conseil de 0641) : page la plus proche, doute → 18:R18.1-conseil-et-is-estimation-remise
+    Marc L. Juriste 0633 « Juridique » : R18.1-onglets-lettre-de-mission-sans-juridique (le portefeuille R18.4 le liste : doute) → 18:R18.1-onglets-lettre-de-mission-sans-juridique
+    Claire D. Signataire 0633 « Juridique » : R18.1-onglets-lettre-de-mission-sans-juridique (le portefeuille R18.4 le liste : doute) → 18:R18.1-onglets-sans-mission-juridique-0633-claire-d
+    Inès B. Collaboratrice comptable 0731 « Conseil et IS » : mission ou partage inconnu (aucune page) : page la plus proche, doute → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice
+    Inès B. Collaboratrice comptable 0641 « Conseil et IS » : mission ou partage inconnu (aucune page ne dit le conseil de 0641) : page la plus proche, doute → 18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice
+    Paul R. Chef de mission 0655 « Conseil et IS » : mission ou partage inconnu (aucune page ne dit le conseil de 0655) : page la plus proche, doute → 18:R18.1-conseil-et-is-dispense-du-4e-acompte
+    Claire D. Signataire 0512 « Paie et DSN » : mission ou partage inconnu (aucune page ne dit la paie de 0512) : page la plus proche, doute → 18:R18.2-paie-et-dsn-dsn-deposee
+    Claire D. Signataire 0719 « Paie et DSN » : mission ou partage inconnu (aucune page) : page la plus proche, doute → 18:R18.2-paie-et-dsn-dsn-deposee
+    Claire D. Signataire 0719 « Juridique » : mission ou partage inconnu (aucune page) : page la plus proche, doute → 18:R18.3-juridique-associe-unique-dirigeant
+    Paul R. Chef de mission 0731 « Conseil et IS » : mission ou partage inconnu (aucune page) : page la plus proche, doute → 18:R18.1-conseil-et-is-dispense-du-4e-acompte

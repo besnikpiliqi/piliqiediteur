@@ -1,0 +1,56 @@
+Vérification de la société, validée : « Votre abonnement commence », administrateur
+Annotation de maquette · ne se code pas
+Ajout · Même page vue par M. Bailly, administrateur de tous les établissements : la carte est la même, sans le bouton du moyen de paiement.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · carte « Votre abonnement commence » sous « Ce que la validation ouvre » : « Depuis le 06/12/2027, PILIQI compte vos établissements ouverts : 49,00 € HT (58,80 € TTC) par établissement et par mois, au jour près. » (abonnements.md l. 29).
+Ajout · « Établissements comptés aujourd'hui : 2 » avec leur nom et leur code, et « Première facture le 01/01/2028, pour les jours du 06/12 au 31/12 » (abonnements.md l. 25).
+Ajout · « Ajoutez un moyen de paiement avant le 15/01/2028. » ; le bouton « Ajouter un moyen de paiement » ouvre la fenêtre de N24.3 et n'est montré qu'au propriétaire, jamais depuis un poste reconnu (abonnements.md l. 32).
+Ajout · liens « Voir votre abonnement » (N24.1) et « Lire les conditions de l'abonnement » (le PDF de la version acceptée) (abonnements.md l. 29).
+Q24.2, recommandation appliquée (a) · rien n'est facturé avant la validation : l'abonnement commence à la validation, sans période d'essai (abonnements.md l. 23).
+Données fixes · Brasserie du Quai (SIREN 006 371 298, É. Garnier) est la société de V3 ; ses deux établissements sont ceux de V1 ; leurs noms et codes (Brasserie du Quai BRA, Le Petit Quai PQU) sont inventés ; le reste de la page est celui de V3.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Retiré · « Cabinet comptable » : désigner, déclarer, régler et mettre fin au lien n'est qu'au propriétaire ; l'administrateur de tous les établissements lit « Mon cabinet » (ecrans.md l. 103 ; cabinets.md l. 83).
+Changé · avatar du sélecteur « BD » → « BR » (BRASSERIE DU QUAI : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « Depuis le 06/12/2027, votre abonnement compte la formule Complète, payée chaque mois : 99,00 € HT (118,80 € TTC) par mois, avec 2 établissements, dont 1 compris, 3 comptes et 20 factures par mois. » (abonnements-formules.md l. 52 ; l. 21, l. 25, l. 27, l. 28 ; QM181)
+Changé · « Établissements aujourd'hui 2, dont 1 compris dans la formule » (abonnements-formules.md l. 29)
+Changé · « Première facture 01/01/2028, pour les jours du 06/12 au 31/12 : 83,03 € HT (99,64 € TTC) » (abonnements-formules.md l. 49, l. 52, l. 53)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+MB M. Bailly Administrateur de tous les établissements
+Votre société est validée
+Les ventes, factures et encaissements réels sont ouverts dans vos établissements.
+BR BRASSERIE DU QUAI SIREN 006 371 298
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Vérification de la société
+Brasserie du Quai · SIREN 006 371 298
+Validée le 06/12/2027
+Votre courrier
+Inscription confirmée 03/12/2027 à 09:41
+Courrier recommandé envoyé 03/12/2027
+Remis au représentant légal 06/12/2027
+Code saisi : société validée 06/12/2027 à 10:12 · par É. Garnier
+Ce que la validation ouvre
+Les tickets, factures, avoirs, paiements et devis numérotés de vos établissements.
+Le PDF des documents et leur envoi par e-mail aux clients.
+La signature des attestations dans l'application, réservée à vous.
+Votre abonnement commence
+Depuis le 06/12/2027, votre abonnement compte la formule Complète, payée chaque mois : 99,00 € HT (118,80 € TTC) par mois, avec 2 établissements, dont 1 compris, 3 comptes et 20 factures par mois.
+Établissements aujourd'hui 2, dont 1 compris dans la formule
+Brasserie du Quai BRA
+Le Petit Quai PQU
+Première facture 01/01/2028, pour les jours du 06/12 au 31/12 : 83,03 € HT (99,64 € TTC)
+Ajoutez un moyen de paiement avant le 15/01/2028.
+Voir votre abonnement Lire les conditions de l'abonnement

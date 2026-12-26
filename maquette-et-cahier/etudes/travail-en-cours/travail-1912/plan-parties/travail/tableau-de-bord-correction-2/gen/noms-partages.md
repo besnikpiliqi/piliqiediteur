@@ -1,0 +1,26 @@
+- `TableDeTotaux` · contrat · fourni
+- `RegistreDesTotaux` · registre · fourni
+- `EtatDesTotaux` · lecture · fourni
+- `CompteursDesListes` · composant · fourni
+- `SourceDeLAFaire` · contrat · fourni
+- `TvaDeLaPeriode` · lecture · pris à societe/tva
+- `totaux_ventes_jour` · table de totaux · pris à etablissement/factures
+- `totaux_ventes_taux_jour` · table de totaux · pris à etablissement/factures
+- `totaux_produits_jour` · table de totaux · pris à etablissement/factures
+- `totaux_clients_jour` · table de totaux · pris à etablissement/factures
+- `totaux_encaissements_jour` · table de totaux · pris à etablissement/paiements
+- `totaux_a_encaisser` · table de totaux · pris à etablissement/paiements
+- `totaux_achats_jour` · table de totaux · pris à etablissement/factures-d-achat
+- `totaux_stock_jour` · table de totaux · pris à etablissement/produits
+- `totaux_avoirs_ouverts` · table de totaux · pris à etablissement/avoirs
+- `PreferencesDuTableauDeBord` · action · pris à societe/tableau-de-bord
+- `AnonymiserLesFiches` · action · pris à etablissement/clients
+- `FichesAAnonymiser` · lecture · pris à etablissement/clients
+- `DernieresVentes` · lecture · pris à etablissement/factures
+- `FacturesAEncaisser` · lecture · pris à etablissement/factures
+- `PreuvesEtVisasASuivre` · lecture · pris à etablissement/factures
+- `StockASurveiller` · lecture · pris à etablissement/produits
+- `CaissesOuvertes` · lecture · pris à etablissement/les-caisses
+- `LignesDesAchatsValides` · lecture · pris à etablissement/factures-d-achat
+- `QuestionsDesPieces` · lecture · pris à cabinet/ventes-et-achats
+- `GardeDesFonctions` · garde · pris à societe/fonctions-et-options

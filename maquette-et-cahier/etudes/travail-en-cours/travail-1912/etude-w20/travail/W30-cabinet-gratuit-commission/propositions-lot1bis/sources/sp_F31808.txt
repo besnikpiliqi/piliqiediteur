@@ -1,0 +1,427 @@
+Mentions obligatoires sur une facture | Service Public Entreprendre
+Javascript est desactivé dans votre navigateur.
+Contenu
+Menu
+Recherche
+Pied de page
+République
+Française
+recherche
+menu
+Accéder au site pour les particuliers
+Fermer
+Recherche
+Rechercher sur le site
+Sélectionnez une commune dans la liste des suggestions
+Une erreur est survenue pendant la recherche, merci de réessayer.
+Nouveau
+Filtrer les contenus pour
+toutes les formes juridiquesles micro-entrepreneurs
+les entrepreneurs individuels (EI)
+les sociétés
+Fermer
+Accueil
+Actualités
+Gestion de l’entreprise
+Baux
+Comptabilité - Facturation
+Difficultés financières
+Environnement
+Financement
+Fiscalité
+Fonctionnement de l’entreprise
+Voir toute la gestion de l’entreprise
+Étapes de vie
+Je crée
+Je reprends
+Je transmets
+Je clos
+Secteurs d’activité
+Activités de services
+Agriculture
+Arts et culture
+BTP - Bâtiment et travaux publics
+Commerce
+Juridique et financier
+Tourisme - Restauration
+Voir tous les secteurs d’activité
+Démarches
+Démarches en ligne
+Formulaires Cerfa
+Boîte à outils
+Simulateurs de situation et calcul
+Modèles de document
+Annuaire des entreprises
+Autres outils pratiques
+Fermer
+La page que vous consultez ne concerne pas les micro-entrepreneurs
+"Mentions obligatoires sur une facture"
+ne concerne que
+Rester sur la page
+Voir les contenus pour les micro-entrepreneurs
+Voir le fil d'ariane
+Accueil
+Comptabilité - Facturation
+Documents commerciaux (factures, devis, CGV)
+Mentions obligatoires sur une facture
+Ajouter à mes favoris
+Focus
+FR - FrançaisFR - Français
+EN - English
+Partager la page
+Facebook
+X
+Linkedin
+Courriel
+Copier le lien
+Lien copié
+FermerCe sujet vous intéresse ?
+Ajoutez cette page à vos favoris et recevez un courriel
+dès que l’information « Mentions obligatoires sur une facture » est mise à jour.
+Ajouter à mes favoris
+FermerCe sujet a été ajouté à vos favoris
+Vous recevrez un courriel dès que la page «
+Mentions obligatoires sur une facture
+» sera mise à jour.
+Vous pouvez à tout moment supprimer votre abonnement dans
+mon compte > mes alertes
+Votre abonnement n’a pas pu être pris en compte.
+Vous devez vous connecter à votre espace personnel afin de vous abonner à la mise à jour de cette page.
+Pour vous abonner aux mises à jour des pages Service Public, vous devez activer votre
+espace personnel.
+Vous serez alerté(e) par courriel dès que la page « Mentions obligatoires sur une facture » sera mise à jour significativement.
+ACTIVER MON ESPACE PERSONNEL
+Mentions obligatoires sur une facture
+Vérifié le 11 août 2026 - Entreprendre Service Public / Direction de l'information légale et administrative (Premier ministre)
+La facture est un document écrit qui détaille la vente d’une marchandise ou la réalisation d’une prestation de service. Elle sert de preuve commerciale et précise ce que le client doit payer. Pour être valable, elle doit comporter un certain nombre de mentions obligatoires, ainsi que certaines mentions particulières selon les cas.
+Tout déplier
+Quelles sont les mentions obligatoires sur une facture ?
+Pour être conforme aux règles de facturation, une facture doit obligatoirement comporter les mentions suivantes, que le client soit un particulier, un professionnel ou une entité publique :
+Tableau - Mentions générales obligatoires pour toutes les facturesMentions obligatoires
+Précisions
+Date de l’émission de la facture
+Date à laquelle la facture est émise
+Numéro unique de la facture
+Numéro unique à chaque facture, basé sur une séquence chronologique et continue
+Date de la vente ou de la prestation de services
+Jour effectif de la livraison ou de la fin d’exécution de la prestation (ou date à laquelle est versé l’acompte)
+Identité du vendeur ou du prestataire de services
+Si l'entreprise est un entrepreneur individuel :
+nom et prénom de l’entrepreneur individuel précédé ou suivi de la mention « Entrepreneur individuel ou EI »
+adresse
+numéro Siren
+Si l'entreprise est une société :
+Dénomination sociale d'une société
+numéro Siren
+Adresse du siège social
+Mention de la forme juridique (EURL, SARL, SA, SNC, SAS) et du montant du capital social
+Attention : si l'entreprise est en cours d'immatriculation, la facture doit être établie au nom de la société, avec la mention « Siret en cours d'attribution », et non au nom du créateur, sous peine de rejet de la déduction de la TVA.
+L’adresse de facturation doit apparaître sur la facture si elle est distincte de celle du siège social.
+Identité de l’acheteur ou du client
+Si le client est une entreprise : nom de l’entreprise (nom complet si entrepreneur individuel ou dénomination sociale si société)
+Si le client est un particulier : nom complet, adresse du client (sauf opposition pour un particulier) et adresse de facturation (si différente de celle du client)
+Numéro du bon de commande
+Lorsqu’il a préalablement été établi par l’acheteur
+Numéro individuel d’identification à la TVA: titleContent du vendeur (ainsi que celui du du client professionnel s’il est redevable de la TVA)
+Sauf pour les factures d’un montant total HT: titleContent inférieur ou égal à 150 €
+Désignation du produit ou de la prestation
+Nature, marque, référence des produits
+Si prestation : matériaux fournis et main d’oeuvre
+Décompte détaillé de chaque prestation et produit fourni
+Quantité, dénomination précise, prix unitaire HT, taux de TVA applicable (ou mention du bénéfice d’exonération de TVA, le cas échéant)
+Somme totale HT: titleContent et TTC: titleContent à payer
+Préciser la majoration éventuelle de prix (frais de transport ou d’emballage par exemple)
+Réduction de prix
+Rabais, ristourne, ou remise acquise à la date de la vente ou de la prestation de service et directement liée à cette opération, à l'exclusion des escomptes non prévus sur la facture
+Date à laquelle le règlement doit intervenir
+Il faut également mentionner les conditions d'escompte: titleContent en cas de paiement anticipé. En cas d'absence d'escompte, mentionner sur la facture « Escompte pour paiement anticipé : néant »
+Taux de pénalités de retard
+En cas de non-paiement à la date de règlement (les pénalités de retard sont exigibles sans qu’un rappel soit nécessaire)
+Mention de l’indemnité forfaitaire de 40 €
+Pour frais de recouvrement, en cas de retard de paiement : ne peut être réclamée que par un client professionnel
+Lorsque la facture est adressée à un particulier, elle doit mentionner l’existence et la durée de la garantie légale de conformité d’au moins 2 ans.
+La mention concerne les biens vendus appartenant à l’une des catégories suivantes : appareils électroménagers, équipements informatiques, produits électroniques grand public, appareils de téléphonie, appareils photographiques, appareils dotés d’un moteur électrique ou thermique, destinés au bricolage ou au jardinage, jeux et jouets y compris consoles de jeux vidéos, articles de sport, montres et produits d’horlogerie, articles d’éclairage et luminaires, lunettes de protection solaire et éléments d’ameublement.
+Attention
+Dans le cadre de la mise en place progressive de la facture électronique à compter du 1er septembre 2026, de nouvelles mentions obligatoires doivent figurer sur les factures.
+Cette obligation concerne d’abord les grandes entreprises et les ETI: titleContent, puis s’étendra aux PME: titleContent et micro-entreprises à partir du 1er septembre 2027.
+Les 4 nouvelles mentions obligatoires sont les suivantes :
+Numéro Siren: titleContent du client, lorsqu’il s’agit d’une entreprise
+Adresse de livraison des biens, si elle est différente de l’adresse du client
+Nature des opérations facturées, précisant s’il s’agit de livraisons de biens, de prestations de services, ou une combinaison des deux
+Mention « Option pour le paiement de la taxe d’après les débits » si le prestataire a opté pour le paiement de la taxe d’après les débits: titleContent
+Généralisation de la facturation électronique
+En savoir plus
+Références juridiques
+Code de commerce : article L441-9
+Mentions obligatoires dans une facture
+Code général des impôts, annexe II : article 242 nonies A
+Mentions obligatoires dans une facture (assujettis à la TVA)
+Décret n°2021-609 du 18 mai 2021 relatif à la mention de l'existence et de la durée de la garantie légale de conformité sur les facture de certaines catégories de biens
+Mention de l’existence et de la durée de la garantie légale de conformité (particulier)
+LOI n°2023-1322 du 29 décembre 2023 de finances pour 2024 : article 91
+Dates d’entrée en vigueur de la réforme sur la facturation électronique
+Code de commerce : article R526-27
+Dénomination EI (entrepreneur individuel)
+Quelles sont les mentions particulières sur une facture ?
+Des mentions particulières s'ajoutent aux mentions obligatoires dans certains cas :
+Tableau - Mentions particulièresCas d’application
+Mentions particulières
+Si le vendeur ou prestataire est membre d'un centre de gestion ou d'une association agréée
+« Membre d'une association agréée: titleContent, le règlement par chèque et carte bancaire est accepté »
+Si le vendeur est soumis au régime de franchise en base de TVA
+« TVA non applicable, art. 293 B du code général des impôts »
+Si l’acquéreur ou le preneur est redevable de la TVA
+« Auto-liquidation »
+En cas d’achats de produits ou d’équipements électroniques ou de meubles
+Éco-participation DEEE: titleContent
+En cas d’acquisition d’un support d’enregistrement
+Rémunération pour copie privée (RCP)
+Si le client produit lui-même la facture à la place du vendeur ou du prestataire
+Auto-facturation: titleContent
+En cas d’activité artisanale
+Indiquer les références de son contrat d’assurance professionnelle, les coordonnées de l’assureur et du garant ainsi que la couverture géographique du contrat ou de la garantie
+Références juridiques
+Code général des impôts : article 293 B
+TVA non applicable
+Code de l'artisanat : article L132-1
+Code de l'artisanat : article R132-1
+Qui peut m'aider ?
+Le Service Public Conseillers entreprises
+Vous avez un projet, une difficulté, une question du quotidien ?
+Simple et gratuit : vous êtes rappelé(e) dans les 5 jours par LE conseiller qui peut vous aider.
+Échanger avec un conseiller
+Textes de loi et références
+Code de l'artisanat : article L132-1
+Mention de l'assurance professionnelle (entreprise exerçant une activité artisanale)
+Code de l'artisanat : article R132-1
+Mentions obligatoires (entreprise exerçant une activité artisanale)
+Code général des impôts, annexe II : article 242 nonies A
+Mentions obligatoires sur une facture
+Code général des impôts : articles 289-0 et 289
+Règles de facturation
+Code de commerce : article L441-9
+Règles de facturation
+Code de commerce : articles D123-235 à D123-236
+Numéro unique d'identification des entreprises
+Code de commerce : article R526-27
+Dénomination EI (entrepreneur individuel)
+Instruction du 22 février 2017 sur le développement de la facturation électronique (PDF - 499.9 KB)
+Modalités de traitement des factures électroniques reçues et émises
+Bofip-impôts n° BOI-TVA-DECLA-30-20-20 : TVA - Mentions à porter sur les factures
+Mentions à porter sur les factures
+LOI n°2023-1322 du 29 décembre 2023 de finances pour 2024 : article 91
+Dates d’entrée en vigueur de la réforme sur la facturation électronique
+Décret n°2021-609 du 18 mai 2021 relatif à la mention de l'existence et de la durée de la garantie légale de conformité sur les facture de certaines catégories de biens
+Mention de l’existence et de la durée de la garantie légale de conformité (particulier)
+Services en ligne et formulaires
+Annuaire des entreprises : rechercher toutes les informations d'une entreprise
+Service en ligne
+Portail Chorus Pro
+Service en ligne
+Consulter l’annuaire de la facturation électronique
+Outil de recherche
+Modèles de factures à adresser à un client professionnel
+Modèle de document
+Vérifier un numéro de TVA intracommunautaire (VIES)
+Service en ligne
+Questions ? Réponses !
+Quels sont les numéros d'identification d'une entreprise ?
+Quels sont les délais de conservation des documents pour les entreprises ?
+Comment se mettre en conformité avec l’obligation de facturation électronique ?
+Comment calculer un prix hors taxes à partir d'un prix toutes taxes comprises ?
+Voir aussi
+Documents commerciaux (factures, devis, CGV)
+Tout savoir sur la facturation
+Délais de paiement entre professionnels et pénalités de retard
+Devis obligatoire : activités concernées
+Auto-entrepreneur : comment faire pour rédiger une facture ?
+Urssaf
+BPIFrance Création : Facturation
+Bpifrance Création
+Cette page vous a-t-elle été utile ?
+1Pas du toutCette page ne pas m'a pas du tout été utile
+2Un peuCette page m'a été un peu utile
+3MoyenCette page m'a été moyennement utile
+4BeaucoupCette page m'a été très utile
+5Parfait !Cette page m'a été parfaitement utile
+Cette page vous a-t-elle été utile ?
+1
+2
+3
+4
+5
+Pas du tout
+Un peu
+Moyen
+Beaucoup
+Parfait !
+L’équipe Service Public Entreprendre vous
+remercie
+Je vais sur la page d’accueil
+Masquer le message
+Vous avez noté 1 sur 5 :
+Pas du tout
+Vous avez noté 2 sur 5 :
+Un
+peu
+Vous avez noté 3 sur 5 :
+Moyen
+Vous avez noté 4 sur 5 :
+Beaucoup
+Vous avez noté 5 sur 5 :
+Parfait !
+Je fais une remarque sur cette page
+L’équipe Service Public Entreprendre vous
+remercie pour vos remarques utiles à l'amélioration du site.
+Pour des raisons de sécurité, nous ne pouvons valider ce formulaire suite à une trop longue période
+d’inactivité. Merci de recharger la page si vous souhaitez le soumettre à nouveau.
+Une erreur technique s'est produite. Merci de réessayer ultérieurement.
+Vos remarques pour améliorer
+la page
+La page est-elle facile à comprendre ?
+Pas du tout
+Moyen
+Parfait !
+L’information a-t-elle été utile ?
+Pas du tout
+Moyen
+Parfait !
+Avez-vous rencontré une difficulté ?
+Non
+Je ne suis pas satisfait(e) de
+cette
+réglementation
+Cette page ne correspond pas à ma
+situation
+Il manque des informations
+(préciser lesquelles)
+Les informations ne sont pas
+claires (préciser
+lesquelles)
+Il y a une erreur dans la
+page (préciser
+laquelle)
+Avez-vous des suggestions pour améliorer la page ?
+Je suggère une modification à une rédactrice ou un rédacteur
+Service Public EntreprendreSaisie complémentaire requise – affichage automatique
+Les informations demandées sont obligatoires.
+Les réponses apportées par Service Public sont rédigées en français. Nous vous invitons également à nous écrire en français.
+Des exemples nous permettent d’améliorer les pages plus facilement : « Je n’ai pas compris la partie
+sur... », « Je cherchais des informations plus précises/plus claires sur... ».
+Votre suggestion
+Ne mentionnez pas de données personnelles (nom, adresse, numéros de téléphone, numéro de sécurité sociale, numéro fiscal, lieu et date de naissance...) à l'exception, bien sûr, de votre adresse de messagerie.1000 caractères restants
+Comment pouvons-nous vous répondre ?
+Votre adresse électronique
+Exemple : nom@exemple.com
+Protection des données personnelles
+Les informations recueillies à partir de ce formulaire sont traitées par la DILA pour répondre à
+votre demande. Pour connaitre et exercer vos droits, veuillez consulter la rubrique données personnelles et sécurité.
+Envoyer vos remarques
+TVA :
+Taxe sur la valeur ajoutée
+HT :
+Hors taxes
+TTC :
+Toutes taxes comprises
+ETI :
+Entreprise de taille intermédiaire
+PME :
+Petite et moyenne entreprise
+DEEE :
+Déchets d'équipements électriques et électroniques
+Opération de crédit à court terme qui consiste à acheter, avant son échéance, une dette à celui à qui celle-ci est due
+Acronyme de Système d'identification du répertoire des entreprises. Le numéro de Siren est l’identifiant unique d'une entreprise, composé de 9 chiffres.
+Lorsque la TVA collectée est exigible à compter de la date d'émission de la facture
+Une association agréée dispose d'un numéro d'agrément qui est différent de ses numéros d'immatriculation. L'agrément lui permet notamment d'employer du personnel sous certaines conditions, et de bénéficier de subventions publiques ou d'augmenter sa capacité juridique.
+Mécanisme par lequel le client établit une facture au nom du vendeur ou du prestataire, avec son accord préalable.
+TVA :
+Taxe sur la valeur ajoutée
+HT :
+Hors taxes
+TTC :
+Toutes taxes comprises
+ETI :
+Entreprise de taille intermédiaire
+PME :
+Petite et moyenne entreprise
+DEEE :
+Déchets d'équipements électriques et électroniques
+Recevoir la lettre Bercy infos Entreprises
+en partenariat avec Entreprendre Service Public
+Chaque semaine, les dernières actualités fiscales, comptables, RH
+et financières utiles à la gestion de votre activité - abonnement gratuit
+S’abonner
+Voir
+toutes les lettres
+Suivez-nous
+sur les réseaux sociaux
+Facebook
+TikTok
+Linkedin
+Instagram
+YouTube
+Gestion de l'entreprise
+Baux
+Comptabilité - Facturation
+Difficultés financières
+Environnement
+Financement
+Fiscalité
+Fonctionnement de l'entreprise
+Pratiques commerciales
+Ressources humaines
+Étapes de vie
+Je crée
+Je reprends
+Je transmets
+Je clos
+Secteurs d'activité
+Activités de services
+Agriculture
+Arts et culture
+BTP - Bâtiment et Travaux Publics
+Commerce
+Juridique et financier
+Tourisme - Restauration
+Transports
+Urbanisme
+Démarches et outils
+Démarches en ligne
+Formulaires administratifs (cerfas)
+Simulateurs
+Modèles de document
+Outils de recherche
+Annuaire de l'administration
+Nous connaître
+Politique éditoriale
+Service Public Entreprendre en chiffres
+Mise à disposition des données (open data)
+Vous êtes journaliste ?
+Aide
+Une question ?
+République
+Française
+Le site officiel d’information administrative pour les entreprises.
+Retrouvez toutes les informations et démarches administratives
+nécessaires à la création, à la gestion et au développement de votre entreprise.
+legifrance.gouv.fr
+info.gouv.fr
+service-public.gouv.fr
+data.gouv.fr
+Nos partenaires
+Plan du site
+Accessibilité : totalement conforme
+Accessibilité des services en ligne
+Mentions légales
+Données personnelles et sécurité
+Conditions générales d'utilisation
+Gestion des cookies
+Paramètres d'affichage
+Fermer
+Paramètres d’affichage
+Choisissez un thème pour personnaliser l’apparence du site.
+Thème clair
+Thème sombre
+Système
+Utilise les paramètres système.
+Sauf mention contraire, tous les contenus de ce site sont sous licence etalab-2.0

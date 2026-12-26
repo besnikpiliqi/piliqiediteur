@@ -1,0 +1,73 @@
+Clôture · révision sans objet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Clôture · révision sans objet : l'étape 5 « Révision visée » d'un dossier dont la lettre de mission signée ne prévoit pas la présentation des comptes, vue par Claire D., signataire : « Sans objet », la clôture n'attend pas la révision (methodes-du-cabinet.md l. 54 ; production-comptable-du-cabinet.md l. 36).
+Ajout · le pas à pas : étapes 1 à 4 « Fait », étape 5 « Sans objet », étape 6 à faire (methodes-du-cabinet.md l. 54).
+Ajout · « Ouvrir la révision » : la révision reste possible, elle ne bloque rien ; « Étape suivante » mène à la clôture définitive (methodes-du-cabinet.md l. 54 ; production-comptable-du-cabinet.md l. 36).
+Données fixes · dossier 0633 SAS Lebrun Mobile : sa lettre de mission signée prévoit la tenue de la comptabilité et les déclarations, sans présentation des comptes ni paie (donnees-fixes-des-images.md, « W22b · mission sans présentation »).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Lié depuis le 10/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Clôture de l'exercice 2027
+Dossier 0633 Lebrun Mobile · exercice du 01/01/2027 au 31/12/2027 · six étapes, dans l'ordre.
+Les six étapes
+1 Contrôles bloquants Fait
+2 Rapprochements et lettrages Fait
+3 Inventaire et extournes Fait
+4 Comptes arrêtés Fait
+5 Révision visée Sans objet
+6 Clôture définitive
+5 · Révision visée
+Sans objet : la lettre de mission signée de ce dossier ne prévoit pas la présentation des comptes ; la clôture n'attend pas la révision.
+Révision de l'exercice 2027 Sans objet Ouvrir la révision
+Étape précédente Étape suivante

@@ -1,0 +1,139 @@
+Lettre de mission · lecture du PDF · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Lettre de mission · lecture du PDF : la lettre de mission (PDF, version 2) lue dans une fenêtre : identité du cabinet avec le tableau de l'Ordre et son numéro, missions, honoraires, mandat de télétransmission, droits et obligations, durée et renouvellement (equipe-du-cabinet.md l. 67).
+Ajout · pour la présentation des comptes : nature et objectif, référentiel, répartition des travaux, mention qu'elle ne vise pas à déceler les fraudes ; pour la paie, les clauses de l'article 28 du RGPD (equipe-du-cabinet.md l. 67).
+Ajout · le téléchargement n'est pas un écran : la fenêtre en montre le contenu ; « [partenaire EDI] » est la convention de la maquette (equipe-du-cabinet.md l. 67).
+Changé · « Comptable au quotidien » sous Inès B. devient « Collaboratrice comptable » : c'est le nom de son rôle dans le dossier (equipe-du-cabinet.md l. 25).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Mission et honoraires
+Ce que le cabinet fait pour vous, ce qu'il attend de vous, et ce que cela coûte.
+Votre lettre de mission
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Honoraires 890 € HT par mois (comptabilité, paie, juridique)
+Lettre 2027 Signée le 12/01/2027
+Lettre de mission 2028
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+Le client En attente
+Lire et signer
+Qui fait quoi
+Le cabinet
+Comptabilité et rapprochement bancaire
+TVA mensuelle (CA3), déposée après votre accord
+Bulletins de paie et DSN
+Comptes annuels, liasse fiscale, impôt sur les sociétés
+Approbation des comptes et dépôt au greffe
+Vous
+Émettre vos factures dans Piliqi (envoyées par la plateforme agréée)
+Déposer ou photographier les justificatifs papier
+Envoyer les variables de paie avant le 20 du mois
+Répondre aux demandes du cabinet dans « À faire »
+Donner votre accord sur chaque déclaration de TVA
+Votre équipe
+CD Claire D. Expert-comptable signataire · propriétaire du cabinet
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Gestionnaire de paie
+ML Marc L. Juriste
+Vos factures d'honoraires
+Facture
+Mois
+Montant TTC
+FAC-CAB-2027-000289
+novembre
+1 068,00 €
+Restant dû
+FAC-CAB-2027-000262
+octobre
+1 068,00 €
+Payée le 26/11
+FAC-CAB-2027-000236
+septembre
+1 068,00 €
+Payée le 26/10
+FAC-CAB-2027-000209
+août
+1 068,00 €
+Payée le 26/09
+FAC-CAB-2027-000183
+juillet
+1 068,00 €
+Payée le 26/08
+Lire la lettre de mission
+Cabinet Exemple · SAS Atelier Morel · version 2
+lettre-de-mission-2028-v2.pdf · version 2 · 3 pages
+Cabinet Exemple
+Expert-comptable · Claire D., tableau de l'Ordre de Lyon, n° 14-0042871 · SIREN 009 900 119
+Lettre de mission 2028
+Version 2 · du 02/12/2027
+Client
+SAS Atelier Morel · SIREN 001 122 332
+1. Missions
+Présentation des comptes annuels ; paie et DSN (7 bulletins) ; juridique annuel. Pour la présentation des comptes, la mission a pour nature et pour objectif d'établir les comptes annuels sur la base des éléments fournis ; le référentiel est le plan comptable général ; la répartition des travaux est celle de la mission. Elle ne vise pas à déceler les fraudes.
+2. Honoraires
+890,00 € HT par mois, facturés dans la série « FAC » de Cabinet Exemple · Lyon 2e.
+3. Mandat de télétransmission
+Le cabinet télétransmet les CA3 de la société par [partenaire EDI], après son accord pour chacune, avec le télérèglement qu'elle choisit. Aucun identifiant ni mot de passe de votre espace professionnel n'est demandé.
+4. Droits et obligations
+Les droits et les obligations de chaque partie sont ceux des règles professionnelles de l'Ordre des experts-comptables, auxquelles la lettre renvoie. Les clauses de l'article 28 du RGPD s'appliquent à la paie.
+5. Durée et renouvellement
+Une année civile, renouvelée par tacite reconduction, sauf dénonciation selon les règles professionnelles.
+6. Déclaration de l'article 163
+☑ Ce client n'avait pas d'autre expert-comptable (décret n° 2012-432, art. 163), case cochée par le cabinet avant sa signature.
+Signée par le cabinet le 02/12/2027 à 16:20 par Claire D., expert-comptable, tableau de l'Ordre de Lyon, n° 14-0042871.
+Fermer

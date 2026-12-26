@@ -1,0 +1,371 @@
+[0.20] factures.donnees-2.md :: "app/domain/facturation//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.20] factures.donnees-3.md :: "app/domain/facturation//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.20] factures.donnees.md :: "app/domain/facturation//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.20] factures.ecrans.md :: "app/domain/facturation//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.20] factures.md :: "app/domain/facturation//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.donnees-2.md :: "app/filament/app//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.donnees-2.md :: "app/policies/*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'policies', 'transportpar']
+
+[0.21] factures.donnees-2.md :: "tests//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.donnees-3.md :: "app/filament/app//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.donnees-3.md :: "app/policies/*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'policies', 'transportpar']
+
+[0.21] factures.donnees-3.md :: "tests//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.donnees.md :: "app/filament/app//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.donnees.md :: "app/policies/*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'policies', 'transportpar']
+
+[0.21] factures.donnees.md :: "tests//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.ecrans.md :: "app/filament/app//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.ecrans.md :: "app/policies/*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'policies', 'transportpar']
+
+[0.21] factures.ecrans.md :: "tests//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.md :: "app/filament/app//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.21] factures.md :: "app/policies/*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'policies', 'transportpar']
+
+[0.21] factures.md :: "tests//*{facture,modelerepete,bondelivraison,preuve,detaxe,bordereau,regularisation,natureoperation,categorieoperation,transportpar,sequencedocument,identitedelasociete,transmission}*"
+   ≈ à lire aussi : commun/isolation, commun/developpement-et-securite, commun/ecrans-et-gestes, commun/vitesse-et-tables-de-totaux, commun/emails-audit-et-fichiers, commun/conservation, commun/outillage, commun/organisation, commun/documents-de-vente, co
+   mots absents partout : ['bondelivraison', 'identitedelasociete', 'transportpar']
+
+[0.25] factures.md :: recommandation (a) : les ajouter (annexe factures.donnees.md)
+   ≈ annexes : factures.ecrans.md (écrans en bref, fonctions et forfait, droits, 59 familles de boutons : effet, droit, écriture, jeton, journal d'audit), factures.ecrans-2.md (les 47 écrans et leurs boutons, écarts de la maquette, tests en navigateur), f
+   mots absents partout : ['recommandation']
+
+[0.33] factures.donnees-2.md :: "database/migrations/*_create_annulations_bordereau_detaxe_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_bordereau_detaxe_table.php']
+
+[0.33] factures.donnees-2.md :: "database/migrations/*_create_annulations_preuve_operation_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_preuve_operation_table.php']
+
+[0.33] factures.donnees-2.md :: "database/migrations/*_create_totaux_clients_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_clients_jour_table.php']
+
+[0.33] factures.donnees-2.md :: "database/migrations/*_create_totaux_produits_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_produits_jour_table.php']
+
+[0.33] factures.donnees-2.md :: "database/migrations/*_create_totaux_ventes_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_jour_table.php']
+
+[0.33] factures.donnees-2.md :: "database/migrations/*_create_totaux_ventes_taux_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_taux_jour_table.php']
+
+[0.33] factures.donnees-2.md :: "resources/views//*facture*"
+   ≈ à la 21e facture d'une société au forfait, l'émission passe
+   mots absents partout : ['resources', 'views']
+
+[0.33] factures.donnees-3.md :: "database/migrations/*_create_annulations_bordereau_detaxe_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_bordereau_detaxe_table.php']
+
+[0.33] factures.donnees-3.md :: "database/migrations/*_create_annulations_preuve_operation_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_preuve_operation_table.php']
+
+[0.33] factures.donnees-3.md :: "database/migrations/*_create_totaux_clients_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_clients_jour_table.php']
+
+[0.33] factures.donnees-3.md :: "database/migrations/*_create_totaux_produits_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_produits_jour_table.php']
+
+[0.33] factures.donnees-3.md :: "database/migrations/*_create_totaux_ventes_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_jour_table.php']
+
+[0.33] factures.donnees-3.md :: "database/migrations/*_create_totaux_ventes_taux_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_taux_jour_table.php']
+
+[0.33] factures.donnees-3.md :: "resources/views//*facture*"
+   ≈ à la 21e facture d'une société au forfait, l'émission passe
+   mots absents partout : ['resources', 'views']
+
+[0.33] factures.donnees.md :: "database/migrations/*_create_annulations_bordereau_detaxe_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_bordereau_detaxe_table.php']
+
+[0.33] factures.donnees.md :: "database/migrations/*_create_annulations_preuve_operation_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_preuve_operation_table.php']
+
+[0.33] factures.donnees.md :: "database/migrations/*_create_totaux_clients_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_clients_jour_table.php']
+
+[0.33] factures.donnees.md :: "database/migrations/*_create_totaux_produits_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_produits_jour_table.php']
+
+[0.33] factures.donnees.md :: "database/migrations/*_create_totaux_ventes_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_jour_table.php']
+
+[0.33] factures.donnees.md :: "database/migrations/*_create_totaux_ventes_taux_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_taux_jour_table.php']
+
+[0.33] factures.donnees.md :: "resources/views//*facture*"
+   ≈ à la 21e facture d'une société au forfait, l'émission passe
+   mots absents partout : ['resources', 'views']
+
+[0.33] factures.ecrans.md :: "database/migrations/*_create_annulations_bordereau_detaxe_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_bordereau_detaxe_table.php']
+
+[0.33] factures.ecrans.md :: "database/migrations/*_create_annulations_preuve_operation_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_preuve_operation_table.php']
+
+[0.33] factures.ecrans.md :: "database/migrations/*_create_totaux_clients_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_clients_jour_table.php']
+
+[0.33] factures.ecrans.md :: "database/migrations/*_create_totaux_produits_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_produits_jour_table.php']
+
+[0.33] factures.ecrans.md :: "database/migrations/*_create_totaux_ventes_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_jour_table.php']
+
+[0.33] factures.ecrans.md :: "database/migrations/*_create_totaux_ventes_taux_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_taux_jour_table.php']
+
+[0.33] factures.ecrans.md :: "resources/views//*facture*"
+   ≈ à la 21e facture d'une société au forfait, l'émission passe
+   mots absents partout : ['resources', 'views']
+
+[0.33] factures.ecrans.md :: boutons non dessinés : section 9)
+   ≈ annexes : factures.ecrans.md (écrans en bref, fonctions et forfait, droits, 59 familles de boutons : effet, droit, écriture, jeton, journal d'audit), factures.ecrans-2.md (les 47 écrans et leurs boutons, écarts de la maquette, tests en navigateur), f
+   mots absents partout : ['dessinés']
+
+[0.33] factures.md :: "database/migrations/*_create_annulations_bordereau_detaxe_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_bordereau_detaxe_table.php']
+
+[0.33] factures.md :: "database/migrations/*_create_annulations_preuve_operation_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_annulations_preuve_operation_table.php']
+
+[0.33] factures.md :: "database/migrations/*_create_totaux_clients_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_clients_jour_table.php']
+
+[0.33] factures.md :: "database/migrations/*_create_totaux_produits_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_produits_jour_table.php']
+
+[0.33] factures.md :: "database/migrations/*_create_totaux_ventes_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_jour_table.php']
+
+[0.33] factures.md :: "database/migrations/*_create_totaux_ventes_taux_jour_table.php"
+   ≈ adaptés en l01 (« magasin » devient « établissement ») : les autres fichiers de la liste, dont les actions, les modèles bordereaudetaxe, preuveoperation, sequencedocument, visadetaxe, facturepolicy.php, les migrations et les tests de tests/feature/fa
+   mots absents partout : ['_create_totaux_ventes_taux_jour_table.php']
+
+[0.33] factures.md :: "resources/views//*facture*"
+   ≈ à la 21e facture d'une société au forfait, l'émission passe
+   mots absents partout : ['resources', 'views']
+
+[0.33] factures.md :: cibles fausses de la maquette : « voir <n°> » de n7.5 vers l'aperçu d'un e-mail, « encaisser » de e12.6 vers l'écran de l'occasion
+   ≈ la cible « aperçu de l'e-mail » de n7.5 est un écart de la maquette (factures.ecrans-2.md, n7.5) : le code ouvre la fiche (ecrans.md:35)
+   mots absents partout : ['cibles', 'fausses']
+
+[0.33] factures.md :: tables du modèle répété : absentes de cahier/2 et de tables-par-partie.tsv (cahier/5 l98)
+   ≈ ### n6.14 · modèle répété : nouveau, refus du prix, suspendu, arrêter et après
+   mots absents partout : ['absentes', 'partie.tsv']
+
+[0.33] factures.md :: taux à trancher par l'éditeur
+   ≈ taux en centièmes de point smallint (2000 = 20 %, 55 = 0,55 %)
+   mots absents partout : ['trancher']
+
+[0.36] factures.donnees-3.md :: la part d'un avoir qui va sur total_credite et celle qui éteint la retenue (retenue_payee ou une colonne à part) se décident avec etablissement/avoirs et la partie des chantiers
+   ≈ reporterreglement action (facture, payé, crédité, retenue payée ou créditée) : écrit total_paye, total_credite, restant_du, retenue_payee, retenue_creditee et statut, dans la transaction du paiement, de la contre-passation ou de l'avoir etablissement
+   mots absents partout : ['décident']
+
+[0.36] factures.md :: compte des factures du jour : la table n'a ni nom ni partie (abonnements-formules.md:40, vitesse-et-tables-de-totaux.md:18, cahier/5 l21 et l91)
+   ≈ statistiques_documents_par_jour fonction de la base (date, date) : nombres de documents par jour pour l'espace de l'éditeur, 366 jours au plus, sans montant etablissement/factures l21 fixé vitesse-et-tables-de-totaux.md:96
+   mots absents partout : ['formules.md:40']
+
+[0.38] factures.md :: recommandation (a) : l'ajouter aux lectures permises, par la seule garde commune, qui rend oui ou non
+   ≈ « devis en ligne » garde l'envoi du devis, geste de etablissement/devis qu'aucun bouton d'ici ne fait : factures.ecrans.md, « fonctions et forfait ») se lit dans l'établissement par la garde commune, qui ne rend que oui ou non pour ce jour (abonnemen
+   mots absents partout : ['recommandation']
+
+[0.38] factures.md :: recommandation (a) : un seul écran avec ces onglets, n26.5 étant sa largeur de 390
+   ≈ le code suit la section 9, point 22 du fichier principal (option a : un seul écran, ces quatre onglets aux deux largeurs, en cartes sur un téléphone, ecrans.md:36)
+   mots absents partout : ['recommandation']
+
+[0.38] factures.md :: remboursement de la détaxe (x4) : jeton et journal d'audit dits (territoires-et-ventes-hors-de-france.md:107), table et partie non dites
+   ≈ jeton : territoires-et-ventes-hors-de-france.md:107)
+   mots absents partout : ['dites']
+
+[0.40] factures.donnees-3.md :: tris d'un vendeur sans facture.view_toutes : seuls l'ordre par défaut et « à émettre » ont un index qui commence par le vendeur
+   ≈ tris d'un vendeur sans facture.view_toutes (tables-de-la-base.md:101) : factures_vendeur_tri_numero_idx, factures_vendeur_tri_client_idx (client_nom_recherche), factures_vendeur_tri_statut_idx, factures_vendeur_tri_ttc_idx (total_ttc), factures_vende
+   mots absents partout : ['commence']
+
+[0.41] factures.donnees-3.md :: compte des factures : écrit par compterfacture de societe/fonctions-et-options (option a du point 1 du fichier principal), qui reçoit facture_rectifiee_id et facture_remplacee_id pour exclure les factures qui en remplacent une
+   ≈ aucun déclencheur n'écrit le compte des factures : l'émission appelle compterfacture de societe/fonctions-et-options (factures.donnees-3.md, « compte des factures »)
+   mots absents partout : ['exclure']
+
+[0.42] factures.donnees-3.md :: écrans f7.7, n7.4 et n7.7 : la fiche d'une facture payée à un professionnel (sunrise trading ltd, handyteile berlin gmbh) montre « échéance — », quand documents-de-vente.md:105 veut une échéance sur toute facture à un professionnel et que factures_echeance_d_un_professionnel l'exige : la fiche codée montrera la date enregistrée
+   ≈ écart de la maquette : la fiche d'une facture payée à un professionnel (sunrise trading ltd, handyteile berlin gmbh) montre « échéance — »
+   mots absents partout : ['codée', 'montrera']
+
+[0.43] factures.donnees-3.md :: recommandation (a) : societe/cabinet-comptable, cabinet/dossiers et cabinet/membres-et-equipes les nomment, avec les politiques du rôle des migrations sur leurs tables
+   ≈ les tables du cabinet qu'elles lisent ont leurs politiques du rôle des migrations, limitées au cabinet du contexte, posées par leurs parties (section 9, point 17)
+   mots absents partout : ['recommandation']
+
+[0.43] factures.donnees-3.md :: tables absentes de parties.json (point ouvert 2 du fichier principal)
+   ≈ décision de l'éditeur à écrire dans les règles : section 9, point 21 du fichier principal
+   mots absents partout : ['absentes']
+
+[0.44] factures.md :: recommandation (a) : totaux_factures_jour (établissement, jour) et sa ligne de société pour une facture reçue « à attribuer », à societe/fonctions-et-options, écrite par son action dans la transaction d'émission
+   ≈ « paiement par lien » (abonnements-formules.md:26) : « lien de paiement » (k1) et ses gestes appellent gardedesfonctions de societe/fonctions-et-options, qui rend oui ou non pour ce jour dans la transaction du geste, seule lecture des fonctions depui
+   mots absents partout : ['attribuer', 'recommandation']
+
+[0.46] factures.donnees-3.md :: les tris numéro, client, statut, ttc, reste dû, échéance et transmission trieraient ses lignes en mémoire, ce que tables-de-la-base.md:101 refuse
+   ≈ l3 : client↕, créée par↕, numéro↕, reste dû↕, statut↕, ttc↕, transmission↕, échéance↕
+   mots absents partout : ['trieraient']
+
+[0.48] factures.md :: brouillon : documents-de-vente.md:25 et :121 veulent un brouillon saisi à la main, que « créer » enregistre sans l'émettre, mais aucune image ne montre « émettre », « émettre et encaisser », « modifier » ni « supprimer le brouillon » sur un brouillon, et les notes de e8.3 et e4.10 font de « créer » l'émission
+   ≈ « créer » n'enregistre qu'un brouillon (creerfactureaction), sans numéro, ni montant de ligne, ni total, ni compte, calculé une seule fois à son émission (documents-de-vente.md:25, :121) par « émettre » ou « émettre et encaisser » (viewfacture), que 
+   mots absents partout : ['veulent']
+
+[0.50] factures.donnees-2.md :: pièce : la colonne « pièce » de n7.4 (fichier déposé) n'a pas de colonne ici : le lien vers fichiers_recus (commun/emails-audit-et-fichiers) : section 9, point 5
+   ≈ pièce : la colonne « pièce » de n7.4 (fichier déposé, territoires-et-ventes-hors-de-france.md:96) va dans la table proposée pieces_preuve_operation (section 9, point 3), contrôlée comme tout fichier reçu et comptée par compte_dans_la_place
+   mots absents partout : ['fichiers_recus']
+
+[0.50] factures.donnees-3.md :: bordereaux_detaxe.facture_id retiré de la migration existante
+   ≈ migration existante 2026_10_02_100017_create_sequences_documents_table.php, à changer (cahier/2)
+   mots absents partout : ['bordereaux_detaxe.facture_id']
+
+[0.50] factures.donnees-3.md :: recommandation (a) : les index (etablissement_id, cree_par, x, id) de ces sept tris
+   ≈ factures : les sept index des tris d'un vendeur (tables-de-la-base.md:101), lus sans tri, page suivante par curseur comprise
+   mots absents partout : ['recommandation']
+
+[0.50] factures.donnees-3.md :: ses autres tris n'ont pas d'index qui commence par le vendeur (point 16)
+   ≈ factures : les sept index des tris d'un vendeur (tables-de-la-base.md:101), lus sans tri, page suivante par curseur comprise
+   mots absents partout : ['commence']
+
+[0.50] factures.donnees-3.md :: écritures de la comptabilité
+   ≈ émission (avec la fonction « comptabilité », comptabilite.md:26)
+   mots absents partout : ['écritures']
+
+[0.50] factures.md :: fonctions prises et jour compté lus depuis un établissement : ni isolation-et-lectures.md:42 ni abonnements.md:87–98 ne citent cette lecture
+   ≈ cette lecture de fonctions_societe (donnée de la société, isolation-et-lectures.md:42) depuis un établissement est celle que abonnements-formules.md:31 et :55 donnent à la garde commune (gardedesfonctions), qui n'y montre que « ajoutez-la dans l'espa
+   mots absents partout : ['abonnements.md:87', 'citent']
+
+[0.50] factures.md :: recommandation (a) : dessiner ces boutons et faire accepter l'image avant de les coder
+   ≈ chaque écart de la maquette se lit à côté de son écran, sous la forme « écart de la maquette : … » : le code suit la règle citée, et l'image est à refaire accepter avant que ses boutons se codent
+   mots absents partout : ['coder', 'dessiner', 'recommandation']
+
+[0.55] factures.donnees.md :: le sql de ces fiches (tables, contraintes, déclencheurs, politiques, droits, index et requêtes d'app:verifier-isolation) a été essayé sur une base postgresql 18 jetable : script plan-parties/travail/essai-factures.sql, sortie plan-parties/travail/essai-factures.sortie.txt (toutes les instructions passent, 73 refus attendus, 74 égalités vérifiées, dont les requêtes d'app:verifier-isolation, plans relevés sous la sécurité des lignes, ceux des fonctions par auto_explain)
+   ≈ le sql de ces fiches (tables, contraintes, déclencheurs, politiques, droits, index, fonctions et requêtes d'app:verifier-isolation) est essayé sur une grappe postgresql 18 neuve, en mémoire (/dev/shm, port 55112), arrêtée et effacée après l'essai : s
+   mots absents partout : ['instructions', 'vérifiées', 'égalités']
+
+[0.56] factures.donnees-3.md :: tables des chantiers, situations, séjours, hébergements et attestations d'assurance, absentes de parties.json
+   ≈ chantiers, séjours, hébergements, attestations d'assurance
+   mots absents partout : ['absentes']
+
+[0.56] factures.md :: recommandation (a) : remboursement écrit par etablissement/paiements, visant le bordereau par (etablissement_id, bordereau_id)
+   ≈ proposition : remboursements_detaxe à etablissement/paiements, par rembourserladetaxe, visant le bordereau par (etablissement_id, bordereau_detaxe_id)
+   mots absents partout : ['bordereau_id', 'recommandation']
+
+[0.56] factures.md :: recommandation (a) : modeles_repetes, lignes_modele_repete, preparations_modele_repete (unique (etablissement_id, modele_repete_id, date_prevue)), à cette partie, belongstoetablissement, clés composées, dans app:verifier-isolation
+   ≈ proposition : modeles_repetes, lignes_modele_repete, preparations_modele_repete (unique (etablissement_id, modele_repete_id, date_prevue)), visée par factures.preparation_modele_repete_id, à cette partie, au lot l98
+   mots absents partout : ['recommandation']
+
+[0.60] factures.md :: ces boutons ne sont pas dessinés : section 9, point 4
+   ≈ les valeurs de nature sont une proposition, à confirmer avec declaration-de-tva et facture-electronique : section 9, point 15
+   mots absents partout : ['dessinés']
+
+[0.60] factures.md :: recommandation (a) : les exclure par un motif plus étroit
+   ≈ proposition : un motif plus étroit au découpage
+   mots absents partout : ['exclure', 'recommandation']
+
+[0.62] factures.md :: 53 viennent de pages d'autres parties) sont dans l'annexe factures.ecrans.md, rangés en 59 familles (effet, droit, écriture, jeton, journal d'audit)
+   ≈ annexes : factures.ecrans.md (écrans en bref, fonctions et forfait, droits, 59 familles de boutons : effet, droit, écriture, jeton, journal d'audit), factures.ecrans-2.md (les 47 écrans et leurs boutons, écarts de la maquette, tests en navigateur), f
+   mots absents partout : ['rangés']
+
+[0.64] factures.donnees.md :: les autres noms de ces fichiers (prendreunnumero, calculervente, reporterreglement, notertransmission, noterunepreuve, registredestotaux de cette partie
+   ≈ les noms qu'une autre partie appelle ici (creerfactureaction, emettrefactureaction, prendreunnumero, calculervente, reporterreglement, notertransmission, ajouterauxtotauxdesventes, lirelestotauxdesventes…) et ceux que cette partie prend à une autre (
+   mots absents partout : ['noterunepreuve']
+
+[0.67] factures.donnees.md :: factures_retenue_payee_bornee (0 ≤ payée ≤ retenue_garantie)
+   ≈ « payée hors retenue » calculé : statut = 'payee' et retenue_payee < retenue_garantie
+   mots absents partout : ['factures_retenue_payee_bornee']
+
+[0.67] factures.md :: recommandation (a) : taux normal à 1 000,00 €
+   ≈ réparation à 999,99 € ttc au taux réduit, à 1 000,00 € sans certification au taux normal (hebergement-chantiers-location.md:88), travaux d'urgence à 10 %, attestation du client (prix-et-tva.md:64)
+   mots absents partout : ['recommandation']
+
+[0.69] factures.md :: le compte des factures (abonnements-formules.md:39) s'écrit dans la transaction d'émission, sous le verrou de la série, dans une table de totaux par jour de l'établissement (abonnements-formules.md:40
+   ≈ le compte des factures (abonnements-formules.md:39, :40) s'écrit par compterfacture dans la transaction d'émission, sous le verrou de la série
+   mots absents partout : ['formules.md:40']
+
+[0.69] factures.donnees-3.md :: recommandation (a) : factures_recherche_par_nom for select to piliqi_migrations using (true), la fonction filtrant elle-même l'établissement du contexte (essayé)
+   ≈ (a), appliquée et essayée : factures_recherche_par_nom using (true), la fonction filtrant elle-même l'établissement du contexte
+   mots absents partout : ['recommandation']
+
+[0.70] factures.donnees-3.md :: recommandation (a) : les ajouter aux pièces de ces deux lectures (le cabinet par une fonction de la base), si l'éditeur le veut
+   ≈ (b) : les ajouter aux pièces de ces deux lectures (le cabinet par une fonction de la base)
+   mots absents partout : ['recommandation']

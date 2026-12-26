@@ -1,0 +1,47 @@
+[
+ {
+  "page": "N11.17-page-grand-livre-menu-entrepreneur-individuel-bn",
+  "libelle": "Télécharger (PDF)",
+  "cible": "11:N11.4-grand-livre-telecharger"
+ },
+ {
+  "page": "N11.17-page-grand-livre-menu-entrepreneur-individuel-bn",
+  "libelle": "CSV",
+  "cible": "11:N11.4-grand-livre-telecharger"
+ },
+ {
+  "page": "N11.17-page-grand-livre-menu-entrepreneur-individuel-bn",
+  "libelle": "XLSX",
+  "cible": "11:N11.4-grand-livre-telecharger"
+ },
+ {
+  "page": "N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m",
+  "libelle": "Lettrer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m",
+  "libelle": "Délettrer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m",
+  "libelle": "Proposer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-lettrage-menu-entrepreneur-individuel-bnc-m",
+  "libelle": "Choisir la ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.17-page-fichier-ecritures-menu-entrepreneur-individ",
+  "libelle": "Télécharger la description (PDF)",
+  "cible": "11:N11.12-apercu-pdf-description-comptabilite-description"
+ },
+ {
+  "page": "N11.17-page-fichier-ecritures-menu-entrepreneur-individ",
+  "libelle": "Télécharger les écritures",
+  "cible": "affichage"
+ }
+]

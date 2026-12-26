@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2c-reconnaitre-ce-navigateur-etablissement-cabinet",
+  "libelle": "Reconnaître",
+  "cible": "2c:N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres"
+ }
+]

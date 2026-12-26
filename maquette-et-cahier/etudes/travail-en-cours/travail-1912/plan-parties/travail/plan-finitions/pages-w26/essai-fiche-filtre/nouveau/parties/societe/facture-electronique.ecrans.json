@@ -1,0 +1,1321 @@
+{
+ "partie": "societe/facture-electronique",
+ "ecrans": [
+  {
+   "code": "C9.3",
+   "galerie": "C9.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/C9.3-tout-rattraper.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture électronique",
+     "Factures émises avant la connexion",
+     "Périodes d’e-reporting dues depuis la date de l’obligation"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Facture",
+       "Émise le",
+       "TTC",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "Montreuil · Croix-de-Chavaux",
+       "FAC-MTR-2027-000384SAS Nettoyage Pro Est",
+       "08/09/2027",
+       "1 184,40 €",
+       "Non transmiseémise avant la connexion",
+       "Transmettre"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ce qu’elle transmet",
+       "Échéance",
+       "Montant",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "01/09/2027 au 10/09/2027",
+       "Transactions",
+       "20/09/2027",
+       "31 050,60 € HT · 6 210,12 € TVA",
+       "En retardavant la connexion",
+       "Transmettre"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Factures émises avant la connexionFactures à transmettre5TTC de ces factures7 379,00 €Émises du08/09/2027 au 27/09/2027Tout transmettreiUne ",
+     "Périodes d’e-reporting dues depuis la date de l’obligationPériodes à rattraper4Depuis01/09/2027Dernière échéance10/10/2027Tout rattraperiUne"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Tout rattraper",
+     "intitules": [
+      "Tout rattraper"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Tout rattraper",
+     "sorte": "affiche",
+     "cible": "C9.3 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html"
+    },
+    {
+     "libelle": "Tout transmettre",
+     "sorte": "affiche",
+     "cible": "N9.8 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html"
+    },
+    {
+     "libelle": "Tout transmettre",
+     "sorte": "mène à",
+     "cible": "N9.8 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/C9.3-tout-rattraper.html"
+    },
+    {
+     "libelle": "Transmettre",
+     "sorte": "mène à",
+     "cible": "N9.8 · À rattraper · facture transmise · PILIQI",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/C9.3-a-rattraper-periodes-depuis-l-obligation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "C9.3 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/C9.3-tout-rattraper.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "C9.3 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/C9.3-tout-rattraper.html"
+    },
+    {
+     "libelle": "Tout rattrapre (9)",
+     "sorte": "affiche",
+     "cible": "N9.8 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-09/C9.3-tout-rattraper.html"
+    }
+   ]
+  },
+  {
+   "code": "E24.7",
+   "galerie": "E24.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html",
+     "titre": "« À attribuer » : importer la facture de PILIQI en charge",
+     "etat": "sans original (dossier 1d)"
+    },
+    {
+     "chemin": "en-cours/images-module-24/E24.7-a-attribuer-facture-de-piliqi.html",
+     "titre": "« À attribuer » : la facture de PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/E24.7-a-attribuer-importer-en-charge-de-toute-la-societe.html",
+     "titre": "« À attribuer » : importer en charge de toute la société",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/E24.7-a-attribuer-sans-le-bouton.html",
+     "titre": "« À attribuer » : sans le bouton",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture électronique"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Date",
+       "TTC",
+       "Adresse reçue",
+       "Pourquoi",
+       ""
+      ],
+      "exemple": [
+       "[Dénomination de l’éditeur]K7Q2XD9M4PTH8WRC-000012",
+       "01/12/2027",
+       "308,12 €",
+       "005569900",
+       "Adressée au seul SIREN de la société.",
+       "Attribuer àOuvrirImporter en charge de toute la société"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Importer en charge de toute la société",
+     "intitules": [
+      "Importer en charge de toute la société"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Type de la charge",
+       "type": "select",
+       "choix": [
+        "Matières premières et fournitures",
+        "Autres approvisionnements",
+        "Sous-traitance",
+        "Fournitures",
+        "Électricité",
+        "Gaz",
+        "Eau",
+        "Carburant",
+        "Loyer",
+        "Location de matériel",
+        "Location d’un véhicule de tourisme",
+        "Entretien et réparations"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Attribuer à",
+     "sorte": "affiche",
+     "cible": "N9.5 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/E24.7-a-attribuer-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Importer en charge de toute la société",
+     "sorte": "affiche",
+     "cible": "E24.7 · « À attribuer » : importer la facture de PILIQI en charge",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Attribuer à",
+     "sorte": "mène à",
+     "cible": "N9.5 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N9.5 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E24.7 · « À attribuer » : la facture de PILIQI",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E24.7 · « À attribuer » : la facture de PILIQI",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Importer en charge",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-1d/images-module-24-E24.7-importer-en-charge-facture-de-piliqi.html"
+    }
+   ]
+  },
+  {
+   "code": "N9.1",
+   "galerie": "N9.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/N9.1-ajouter-un-code-de-routage.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-connecter-mot-de-passe-incorrect.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-connecter.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-declarer-la-taille.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-adresse-retiree.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-connectee.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-deconnectee.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-en-attente-de-l-accord.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-hors-territoires-de-la-tva.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-lecture-seule.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-ne-repond-pas.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-non-connectee.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.1-plateforme-societe-non-validee.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture électronique",
+     "Connexion",
+     "Obligation",
+     "Adresses de l’annuaire"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "Adresse de réception",
+       "Codes de routage",
+       "État"
+      ],
+      "exemple": [
+       "Montreuil · Croix-de-Chavaux",
+       "005 569 900 00029",
+       "005569900_00556990000029",
+       "COMPTA-MTR",
+       "Inscrite"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ConnexionConnectéePlateforme agrééeSUPER PDPConnectée depuis30/09/2027Accord formeln° 005569900_004458261_20270929_0001 · signé le 29/09/202",
+     "ObligationiUne facture qui n’est pas émise sous forme électronique coûte 50 € par facture, au plus 15 000 € par année civile ; une transmiss",
+     "Adresses de l’annuaireÉtablissementSIRETAdresse de réceptionCodes de routageÉtatMontreuil · Croix-de-Chavaux005 569 900 00029005569900_00556",
+     "ConnexionNon connectéePlateforme agrééeAucuneAdresse principale005569900 (SIREN)Connecter",
+     "ConnexionDéconnectéePlateforme agrééeAucuneDéconnectée le02/12/2027Accord formeln° 005569900_004458261_20270929_0001 · signé le 29/09/2027Fi",
+     "ConnexionEn attente de l’accord formelPlateforme agrééeSUPER PDPConnexion commencée le28/09/2027Accord formelPas encore signé chez SUPER PDP",
+     "ObligationVotre société n’est pas tenue d’émettre par une plateforme agréée : ses établissements sont hors des territoires de la TVA.Elle re"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter un code de routage",
+     "intitules": [
+      "Ajouter un code de routage"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Établissement",
+       "type": "text",
+       "nom": "rt-etab"
+      },
+      {
+       "libelle": "Code de routage",
+       "type": "text",
+       "nom": "rt-code"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Connecter la plateforme agréée",
+     "intitules": [
+      "Connecter la plateforme agréée"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Déclarer la taille de l’entreprise",
+     "intitules": [
+      "Déclarer la taille de l’entreprise"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Taille de l’entreprise",
+       "type": "select",
+       "nom": "taille",
+       "choix": [
+        "Choisir la taille",
+        "Grande entreprise ou ETI",
+        "PME ou microentreprise"
+       ]
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Ajouter un code de routage",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-09/N9.1-ajouter-un-code-de-routage.html"
+    },
+    {
+     "libelle": "Connecter",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.1-connecter-mot-de-passe-incorrect.html"
+    },
+    {
+     "libelle": "Déclarer la taille",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-09/N9.1-declarer-la-taille.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "affiche",
+     "cible": "N9.2 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/N9.1-plateforme-adresse-retiree.html"
+    },
+    {
+     "libelle": "Reprendre l’accord formel",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.1-plateforme-en-attente-de-l-accord.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.1-ajouter-un-code-de-routage.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "mène à",
+     "cible": "N9.2 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/N9.1-ajouter-un-code-de-routage.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.1-connecter-mot-de-passe-incorrect.html"
+    },
+    {
+     "libelle": "Ajouter le code",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.1-ajouter-un-code-de-routage.html"
+    },
+    {
+     "libelle": "Aller chez SUPER PDP",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.1-connecter.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.1-ajouter-un-code-de-routage.html"
+    },
+    {
+     "libelle": "Déclarer",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.1-declarer-la-taille.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.1-ajouter-un-code-de-routage.html"
+    },
+    {
+     "libelle": "Aller chez SUPER PDP",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-09/N9.1-connecter-mot-de-passe-incorrect.html"
+    }
+   ]
+  },
+  {
+   "code": "N9.2",
+   "galerie": "N9.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/N9.2-deconnecter-la-plateforme.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.2-deconnecter-mot-de-passe-incorrect.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.2-deconnecter-nom-incorrect.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture électronique",
+     "Connexion",
+     "Obligation",
+     "Adresses de l’annuaire"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "Adresse de réception",
+       "Codes de routage",
+       "État"
+      ],
+      "exemple": [
+       "Montreuil · Croix-de-Chavaux",
+       "005 569 900 00029",
+       "005569900_00556990000029",
+       "COMPTA-MTR",
+       "Inscrite"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ConnexionConnectéePlateforme agrééeSUPER PDPConnectée depuis30/09/2027Accord formeln° 005569900_004458261_20270929_0001 · signé le 29/09/202",
+     "ObligationiUne facture qui n’est pas émise sous forme électronique coûte 50 € par facture, au plus 15 000 € par année civile ; une transmiss",
+     "Adresses de l’annuaireÉtablissementSIRETAdresse de réceptionCodes de routageÉtatMontreuil · Croix-de-Chavaux005 569 900 00029005569900_00556"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déconnecter la plateforme agréée",
+     "intitules": [
+      "Déconnecter la plateforme agréée"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Retapez le nom de la société",
+       "type": "text",
+       "nom": "dc-nom"
+      },
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Déconnecter",
+     "sorte": "affiche",
+     "cible": "N9.2 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-09/N9.2-deconnecter-la-plateforme.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.2-deconnecter-la-plateforme.html"
+    },
+    {
+     "libelle": "Ajouter un code de routage",
+     "sorte": "mène à",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/N9.2-deconnecter-la-plateforme.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.2-deconnecter-la-plateforme.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-09/N9.2-deconnecter-la-plateforme.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-09/N9.2-deconnecter-la-plateforme.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-09/N9.2-deconnecter-la-plateforme.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-09/N9.2-deconnecter-mot-de-passe-incorrect.html"
+    }
+   ]
+  },
+  {
+   "code": "N9.5",
+   "galerie": "N9.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/N9.5-a-attribuer-vide.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.5-a-attribuer.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.5-attribuer.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture électronique"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Date",
+       "TTC",
+       "Adresse reçue",
+       "Pourquoi",
+       ""
+      ],
+      "exemple": [
+       "Distrimobile FranceDM-2027-118511",
+       "03/12/2027",
+       "705,60 €",
+       "005569900",
+       "Adressée au seul SIREN de la société.",
+       "Attribuer àOuvrir"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Toutes les factures reçues ont trouvé leur établissement."
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Attribuer la facture reçue",
+     "intitules": [
+      "Attribuer la facture reçue"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Attribuer à l’établissement",
+       "type": "select",
+       "nom": "att-etab",
+       "choix": [
+        "Choisir un établissement",
+        "Montreuil · Croix-de-Chavaux",
+        "Lyon · Presqu’île",
+        "Vannes · Hôtel du Golfe",
+        "Rennes · Rénovation",
+        "Lorient · Location"
+       ]
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Attribuer à",
+     "sorte": "affiche",
+     "cible": "N9.5 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.5-a-attribuer.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N9.4 · Factures d’achat · onglet « Reçues »",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/N9.5-a-attribuer.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N9.5 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.5-attribuer.html"
+    },
+    {
+     "libelle": "Attribuer",
+     "sorte": "affiche",
+     "cible": "N9.5 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.5-attribuer.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N9.5 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.5-attribuer.html"
+    }
+   ]
+  },
+  {
+   "code": "N9.6",
+   "galerie": "N9.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/N9.6-accuse-reception-periode-e-reporting-fichier.html",
+     "titre": "Accusé de réception · période d’e-reporting · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.6-e-reporting-activite-exoneree.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.6-e-reporting-attente-de-la-cloture.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.6-e-reporting-detail-de-la-periode.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.6-e-reporting-paiements.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.6-e-reporting-periode-en-retard.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.6-e-reporting-periode-rejetee.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.6-e-reporting-transactions.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.6-rectifier-la-periode.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture électronique",
+     "Période du 21/11/2027 au 30/11/2027",
+     "Par catégorie et par taux",
+     "Par établissement",
+     "Novembre 2027, par taux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Catégorie",
+       "Taux",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "TLB1 · Livraisons de biens soumises à la TVA",
+       "5,5 %",
+       "4 315,99 €",
+       "237,75 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Établissement",
+       "Journées",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "Montreuil · Croix-de-Chavaux",
+       "8",
+       "10 532,50 €",
+       "2 106,55 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Échéance",
+       "Base HT",
+       "TVA",
+       "État",
+       "Transmission",
+       ""
+      ],
+      "exemple": [
+       "01/12/2027 au 10/12/2027",
+       "20/12/2027",
+       "11 651,84 €",
+       "1 852,93 €",
+       "Ouverte",
+       "—",
+       "Voir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Échéance",
+       "Encaissé TTC",
+       "dont TVA",
+       "État",
+       "Transmission",
+       ""
+      ],
+      "exemple": [
+       "01/12/2027 au 31/12/2027",
+       "10/01/2028",
+       "5 462,72 €",
+       "720,50 €",
+       "Ouverte",
+       "—",
+       "Voir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Encaissé TTC",
+       "dont TVA"
+      ],
+      "exemple": [
+       "10 %",
+       "26 793,58 €",
+       "2 435,78 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Période du 21/11/2027 au 30/11/2027Période21/11/2027 au 30/11/2027Échéance10/12/2027ÉtatDéposéeNuméro de transmissionTR-005569900-20271130-T",
+     "Votre société ne fait que des opérations exonérées : rien ne se transmet.",
+     "Novembre 2027, par tauxTauxEncaissé TTCdont TVA10 %26 793,58 €2 435,78 €20 %26 849,64 €4 474,91 €Total de novembre 202753 643,22 €6 910,69 €"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Accusé de réception · Période du 21/11/2027 au 30/11/2027",
+     "intitules": [
+      "Accusé de réception · Période du 21/11/2027 au 30/11/2027",
+      "Accusé de réception · e-reporting"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Période"
+       ],
+       "exemple": [
+        "Période",
+        "du 21/11/2027 au 30/11/2027"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Rectifier la période",
+     "intitules": [
+      "Rectifier la période"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger l’accusé",
+     "sorte": "affiche",
+     "cible": "N9.6 · Accusé de réception · période d’e-reporting · PILIQI",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-09/N9.6-accuse-reception-periode-e-reporting-fichier.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "affiche",
+     "cible": "N9.6 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N9.6 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.6-rectifier-la-periode.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N9.6 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.6-accuse-reception-periode-e-reporting-fichier.html"
+    },
+    {
+     "libelle": "Transmettre la rectification",
+     "sorte": "affiche",
+     "cible": "N9.6 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.6-rectifier-la-periode.html"
+    }
+   ]
+  },
+  {
+   "code": "N9.8",
+   "galerie": "N9.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/N9.8-a-rattraper-non-connectee.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.8-a-rattraper-vide.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.8-a-rattraper.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.8-facture-ou-periode-rattrapee-ligne-passe-transmi.html",
+     "titre": "À rattraper · facture transmise · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-09/N9.8-tout-transmettre.html",
+     "titre": "Facture électronique",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture électronique",
+     "Factures émises avant la connexion",
+     "Périodes d’e-reporting dues depuis la date de l’obligation"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Facture",
+       "Émise le",
+       "TTC",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "Montreuil · Croix-de-Chavaux",
+       "FAC-MTR-2027-000384SAS Nettoyage Pro Est",
+       "08/09/2027",
+       "1 184,40 €",
+       "Non transmiseémise avant la connexion",
+       "Transmettre"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ce qu’elle transmet",
+       "Échéance",
+       "Montant",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "01/09/2027 au 10/09/2027",
+       "Transactions",
+       "20/09/2027",
+       "31 050,60 € HT · 6 210,12 € TVA",
+       "En retardavant la connexion",
+       "Transmettre"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Connectez d’abord la société.Connecter",
+     "Tout ce que PILIQI tient depuis le 01/09/2027 est transmis.",
+     "Factures émises avant la connexionFactures à transmettre5TTC de ces factures7 379,00 €Émises du08/09/2027 au 27/09/2027Tout transmettreiUne ",
+     "Périodes d’e-reporting dues depuis la date de l’obligationPériodes à rattraper4Depuis01/09/2027Dernière échéance10/10/2027Tout rattraperiUne",
+     "Factures émises avant la connexionFactures à transmettre4TTC de ces factures6 194,60 €Émises du14/09/2027 au 27/09/2027Tout transmettreiUne "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Tout transmettre",
+     "intitules": [
+      "Tout transmettre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Connecter",
+     "sorte": "affiche",
+     "cible": "N9.1 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/N9.8-a-rattraper-non-connectee.html"
+    },
+    {
+     "libelle": "Tout rattraper",
+     "sorte": "affiche",
+     "cible": "C9.3 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-09/N9.8-a-rattraper.html"
+    },
+    {
+     "libelle": "Tout transmettre",
+     "sorte": "affiche",
+     "cible": "N9.8 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.8-a-rattraper.html"
+    },
+    {
+     "libelle": "Transmettre",
+     "sorte": "affiche",
+     "cible": "N9.8 · À rattraper · facture transmise · PILIQI",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.8-a-rattraper.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/N9.8-a-rattraper.html"
+    },
+    {
+     "libelle": "Tout rattraper",
+     "sorte": "mène à",
+     "cible": "C9.3 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-09/N9.8-tout-transmettre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N9.8 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.8-tout-transmettre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N9.8 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.8-tout-transmettre.html"
+    },
+    {
+     "libelle": "Transmettre 5 factures",
+     "sorte": "affiche",
+     "cible": "N9.8 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-09/N9.8-tout-transmettre.html"
+    }
+   ]
+  }
+ ]
+}

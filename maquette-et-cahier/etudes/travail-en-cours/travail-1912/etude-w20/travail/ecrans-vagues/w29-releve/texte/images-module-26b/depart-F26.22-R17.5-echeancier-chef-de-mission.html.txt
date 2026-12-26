@@ -1,0 +1,62 @@
+Échéancier · chef de mission
+Annotation de maquette · ne se code pas
+Modernisé · Échéancier (217), vu par Paul R., chef de mission : les échéances fiscales de ses six dossiers pour les vingt jours à venir ; la liste des 86 (068) a la même adresse.
+Changé · le sous-titre devient « Les échéances des dossiers où vous avez un rôle, d'après le calendrier fiscal 2027 lu le 01/12/2027 ; une date pas encore publiée est à confirmer. » au lieu de « calculées selon les règles 2027 » (F17.19 ; D3).
+Changé · vingt jours par page, avec « Vingt jours précédents » et « Vingt jours suivants », les échéances passées sans dépôt en tête, au lieu de sept mois et 53 lignes (F17.21 ; developpement.md l. 61).
+Changé · la CA3 dit « vers le JJ » et son état (à préparer, en attente d'accord, rejetée, déposée) ; « télétransmise après votre accord » devient « en attente de l'accord de [client] » ; « à confirmer avec le cabinet » devient « à décider par le cabinet » (F17.2, F17.16).
+Changé · les montants : seulement ceux d'une déclaration préparée, copiée ou notée, ou calculés et remis par le cabinet (le relevé d'acompte, la CA3 préparée) ; plus d'« Estimation à date » ni de montant de CFE (F17.18 ; D3).
+Changé · les lignes suivent les rôles du membre : le fiscal aux rôles comptables, la paie au gestionnaire de paie, le juridique au juriste, jamais son prénom (F17.24 ; equipe-du-cabinet.md l. 45).
+Ajout · en tête, les files du membre : « 3 CA3 à préparer · 1 en attente d'accord · 0 rejetée · 1 échéance passée » ; « [Déclaration] de [période] : l'échéance du JJ/MM est passée et aucun dépôt n'est enregistré » ; les filtres « Dossier » et « Rôle » ; « Ouvrir le dossier » sur chaque ligne.
+Retiré · les lignes de gestion des établissements du client (« Remboursement des bonus réparation », « Reversement aux déposants ») que rien n'ouvre au cabinet, et l'e-reporting, que seuls les rôles qui préparent la TVA gardent, comme N14.4 le montre (F17.17 ; isolation-cabinets.md l. 51).
+D3 · une date lue dans le calendrier fiscal publié ; sans calendrier publié, « à confirmer ».
+Données fixes · le dossier 0702 n'a pas de signataire : la CA3 d'octobre n'y a pas été déposée, ce qui montre l'échéance passée sans dépôt.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Échéancier
+Mes échéances
+Échéancier
+Les échéances des dossiers où vous avez un rôle, d'après le calendrier fiscal 2027 lu le 01/12/2027 ; une date pas encore publiée est à confirmer.
+CA3 à préparer 3 Mes dossiers
+En attente d'accord 1 CA3 envoyées au client
+Rejetées 0 À reprendre
+Échéances passées 1 Sans dépôt enregistré
+Toutes 10
+Fiscal 10
+Dossier : tous mes dossiers Rôle : Chef de mission
+Échéances passées
+24 nov. 0702 CA3 d'octobre 2027 CA3 d'octobre 2027 : l'échéance du 24/11/2027 est passée et aucun dépôt n'est enregistré. · Ouvrir le dossier Passée sans dépôt
+Décembre 2027
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Relevé calculé et remis par le cabinet le 01/12/2027 · payé et déposé hors de PILIQI, à noter · Ouvrir le dossier À faire 3 470,00 €
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · Ouvrir le dossier À faire
+15 déc. 0512 Acompte d'impôt sur les sociétés n°4 Relevé calculé et remis par le cabinet le 01/12/2027 · payé et déposé hors de PILIQI, à noter · Ouvrir le dossier À faire 3 942,00 €
+15 déc. 0388 CFE 2027 (solde) Avis dans l'espace professionnel · Ouvrir le dossier À faire
+15 déc. 0633 Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à décider par le cabinet) · Ouvrir le dossier À faire
+17 déc. 0512 TVA de novembre (CA3), vers le 17 Préparée le 10/12/2027 · en attente de l'accord de l'Hôtel des Tilleuls · Ouvrir le dossier En attente d'accord 249 €
+20 déc. 0641 TVA de novembre (CA3), vers le 20 À préparer · Ouvrir le dossier À préparer
+21 déc. 0427 TVA de novembre (CA3), vers le 21 À préparer · Ouvrir le dossier À préparer
+24 déc. 0702 TVA de novembre (CA3), vers le 24 À préparer · dossier sans signataire : ni envoi ni télétransmission · Ouvrir le dossier À préparer
+Vingt jours précédents Vingt jours suivants

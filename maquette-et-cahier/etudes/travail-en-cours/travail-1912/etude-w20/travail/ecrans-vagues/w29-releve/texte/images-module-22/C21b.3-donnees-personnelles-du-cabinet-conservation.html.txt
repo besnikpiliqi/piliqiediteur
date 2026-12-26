@@ -1,0 +1,80 @@
+Données personnelles du cabinet : conservation
+Annotation de maquette · ne se code pas
+Ajout · C21b.3 · l'onglet « Conservation » de la page « Données personnelles » de l'espace du cabinet (Claire D., propriétaire), que la partie 21 n'a pas dessiné : la vigilance anti-blanchiment se garde cinq ans après la fin de la relation.
+Ajout · onglet « Conservation » du cabinet : chaque donnée du cabinet avec sa durée et son motif, dont la ligne « Vigilance anti-blanchiment d'un dossier : cinq ans après la fin de la relation » (caisse-et-clotures.md l. 128 ; donnees-personnelles.md l. 26).
+Ajout · « Vigilance anti-blanchiment : fin de relation » : la date notée dans le dossier et le jour où la vigilance s'efface ; le reste du dossier garde ses dix ans (equipe-du-cabinet.md l. 70).
+Ajout · l'onglet ne parle que des données du cabinet : aucune demande ni donnée d'une société cliente (donnees-personnelles.md l. 20).
+Données fixes · le dossier « 0652 Atelier du Marais » et la fin de relation du 30/11/2027 sont inventés (cinq ans : 30/11/2032) ; les motifs de la colonne « Pourquoi » sont écrits par Claude d'après les règles citées, à relire ; la page « Données personnelles » du cabinet et son onglet « Demandes » sont ceux de N21.1 (version du cabinet).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Données personnelles
+Cabinet Exemple · données du cabinet
+Demandes
+Registre des traitements
+Conservation
+Violations signalées
+Sous-traitants de PILIQI
+Contrat de sous-traitance
+Combien de temps PILIQI garde chaque donnée de votre cabinet
+Ces durées sont celles de la liste fermée des effacements : rien d'autre ne s'efface, et rien ne se garde plus longtemps. Les données de vos clients ne sont pas dans cette liste : elles sont celles de chaque société cliente.
+Donnée
+Durée
+Pourquoi
+Dossiers, exercices, écritures, équipes, rôles et leur historique
+Dix ans
+Obligation comptable et fiscale, sans purge, même après la fin du lien ou le retrait d'un membre
+Vigilance anti-blanchiment d'un dossier : identification du client et de son bénéficiaire effectif, niveau de risque, revues, décisions
+Cinq ans après la fin de la relation
+Code monétaire et financier, L. 561-12 ; la fin de la relation est la date que le propriétaire ou le signataire note dans le dossier ; le reste du dossier garde ses dix ans
+Adresse IP et navigateur
+Un an
+Sécurité du compte
+Demandes des personnes sur les données du cabinet et leurs réponses
+Cinq ans après la réponse
+Code civil, art. 2224
+Export d'une personne
+Sept jours
+Remis à la personne, puis effacé
+Vérification du cabinet
+La relation, puis cinq ans
+Preuves de la vérification
+Vigilance anti-blanchiment : fin de relation
+Quand un client part ou qu'une mission est refusée, notez la date de fin de la relation dans son dossier : la vigilance de ce dossier s'efface cinq ans plus tard, par une seule fonction inscrite au journal d'audit du cabinet.
+Dossier
+Fin de la relation
+La vigilance s'efface le
+0652 Atelier du Marais
+30/11/2027
+30/11/2032

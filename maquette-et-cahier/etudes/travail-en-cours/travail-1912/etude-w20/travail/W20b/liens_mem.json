@@ -1,0 +1,62 @@
+[
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+  "libelle": "Votre profil",
+  "cible": "2:P1-profil-proprietaire"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+  "libelle": "Aide et contact",
+  "cible": "2b:N13-aide-et-contact-recuperation"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+  "libelle": "Écrire à l’éditeur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+  "libelle": "Informations légales",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+  "libelle": "Thème clair ou sombre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet",
+  "libelle": "Déconnexion",
+  "cible": "2:C1-connexion"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort",
+  "libelle": "Votre profil",
+  "cible": "2:P1-profil-proprietaire"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort",
+  "libelle": "Aide et contact",
+  "cible": "2b:N13-aide-et-contact-recuperation"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort",
+  "libelle": "Écrire à l’éditeur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort",
+  "libelle": "Informations légales",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort",
+  "libelle": "Thème clair ou sombre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort",
+  "libelle": "Déconnexion",
+  "cible": "2:C1-connexion"
+ }
+]

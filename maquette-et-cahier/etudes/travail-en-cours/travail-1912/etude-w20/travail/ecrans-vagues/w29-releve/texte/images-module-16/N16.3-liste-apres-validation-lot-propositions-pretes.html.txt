@@ -1,0 +1,98 @@
+Liste après la validation du lot · Inès B. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · pièces du dossier 0427 Atelier Morel, vues par Inès B., une fois « Valider les 12 propositions prêtes » faite : la barre des 12 propositions du journal des ventes de novembre 2027 laisse place au bandeau de réussite ; les 7 pièces à traiter ne changent pas (production-comptable-du-cabinet.md l. 24).
+Ajout · la validation d'un lot porte son jeton unique, lié à son contenu, et s'inscrit au journal d'audit du cabinet (demandes-repetees.md l. 20 ; production-comptable-du-cabinet.md l. 24).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+À traiter 7
+Comptabilisées 0
+Rejetées 0
+Toutes 7
+Mois : novembre 2027
+[CHAMP ]
+12 propositions validées : les 12 écritures du journal des ventes de novembre 2027 sont enregistrées d'un seul geste, chacune avec sa pièce ; le lot porte un jeton unique, lié à son contenu.
+Pièces
+Scierie Durand AV-27-0091 30/11 · Facture électronique −312,00 € Avoir
+Télécom Pro TP-11-2027 28/11 · Facture électronique 95,99 €
+Outillage Pro Lyon OPL-77812 24/11 · Facture électronique 7 776,00 € Immobilisation
+Restaurant L'Établi NE-2311-118 23/11 · Photo (application mobile) 104,00 € Commentaire
+Station du Pont T-221127-0457 21/11 · Photo (application mobile) 126,00 € Lecture 88 %
+Scierie Durand SD-27-1184 04/11 · Déposée par le client 3 744,00 € Doublon
+Énergie Locale EL-2027-118843 03/11 · Facture électronique 375,00 €
+Pièce sélectionnée
+Scierie Durand · AVOIR n° AV-27-0091
+Date 30/11/2027 · échéance 04/12/2027
+Client SAS Atelier Morel
+Désignation Avoir : planches de chêne retournées (défaut de séchage)
+Total HT −260,00 €
+TVA 20 % −52,00 €
+Total TTC −312,00 €
+Données structurées reçues de la plateforme agréée : rien à lire ni à ressaisir.
+Écriture proposée · journal des charges (CH)
+Compte Libellé du compte Débit Crédit
+401000
+Fournisseurs Scierie Durand
+312,00 €
+–
+601000
+Achats de matières premières
+–
+260,00 €
+445660
+TVA déductible sur biens et services
+–
+52,00 €
+Totaux
+312,00 €
+312,00 €
+Équilibrée : débit et crédit de 312,00 €, conforme au total du document.
+Valider l'écriture Rejeter Poser une question Rapprocher aussi l'opération bancaire

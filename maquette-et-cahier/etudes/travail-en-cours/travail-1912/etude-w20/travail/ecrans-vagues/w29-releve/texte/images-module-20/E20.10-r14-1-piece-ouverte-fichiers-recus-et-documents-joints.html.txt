@@ -1,0 +1,110 @@
+Pièce ouverte d'un cabinet : fichiers reçus et documents joints
+Annotation de maquette · ne se code pas
+Ajout · Pièce ouverte du comptable d'un cabinet lié (R14.1, partie 14, modernisée) : une facture d'achat avec ses fichiers reçus, ses documents joints et le motif de sa question. Seul ce qui est encadré est nouveau.
+Données fixes · la pièce ouverte est une facture d'achat (F-2027-0988, Distrib. Électro Ouest, Nantes · Talensac) et non le rachat de l'image d'origine : seuls les achats, les avoirs fournisseur et les charges ont des fichiers reçus et des documents joints (achats-et-stock.md l. 30 ; charges-et-tva.md l. 30) ; le rachat du livre de police s'ouvre comme avant, rien n'y change.
+Ajout · le bloc « Fichiers reçus » : chaque fichier, son type, sa taille, « Télécharger » (copie nettoyée ou fichier reçu, en pièce jointe) ; un fichier « Bloqué » le dit (isolation-cabinets.md l. 24).
+Ajout · le bloc « Documents joints » (Q20.8, recommandation appliquée (a) ; isolation-cabinets.md l. 24).
+Ajout · « Poser une question » demande un motif : « Pièce illisible », « Pièce incomplète (pages manquantes) », « Ce n'est pas la facture de cet achat » ou « Autre » (echanges-cabinet-client.md l. 24).
+Q20.8, recommandation appliquée (a) · le comptable lit chacun de ces fichiers avec l'achat, sous la même case, et ils entrent dans le ZIP du mois (isolation-cabinets.md l. 24 ; emails-audit-fichiers.md l. 73).
+D1 · les documents joints sont des fichiers reçus de la piste d'audit : dix ans avec l'achat (achats-et-stock.md l. 32).
+IL20.2 · le comptable ne lit jamais un contact, un compte ni un document de fiche de fournisseur, et n'écrit rien de cette partie (isolation-cabinets.md l. 24).
+Données fixes · facture F-2027-0988 du 03/11/2027 de la partie 14 (1 840,00 € HT, 2 208,00 € TTC) ; fichiers et question inventés.
+Données fixes · la pastille d'équipe du dossier 0655 compte Paul R. : CD, PR, IB comme l'équipe du dossier (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Barre des onglets du dossier 0655, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » mène à la page de la mission. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête du dossier 0655 : « 2 salariés CD PR IB Espace relié depuis le 01/02/2027 » → « 2 salariés CD PR IB SV Espace relié depuis le 01/02/2027 » (donnees-fixes-des-images.md l. 66 ; donnees-fixes-des-images.md l. 81 ; donnees-fixes-des-images.md l. 137).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Espace relié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 4
+Facture d'achat n° F-2027-0988
+Distrib. Électro Ouest · novembre 2027 · lecture avec la pièce
+Facture n° F-2027-0988 03/11/2027 · Distrib. Électro Ouest · Nantes · Talensac
+Consoles et manettes 1 840,00 €
+TVA 20 % 368,00 €
+Total TTC 2 208,00 €
+Fichiers reçus
+1 · facture-F-2027-0988.pdf
+Accepté
+PDF · 356 Ko · reçu le 03/11/2027 à 15:20 par H. Perrin
+Télécharger
+2 · IMG_1980.jpg
+Accepté
+Copie nettoyée de IMG_1980.HEIC · reçu le 03/11/2027 à 15:21 par H. Perrin
+Télécharger
+3 · facture-F-2027-0988-page-3.jpg
+Bloquée
+JPEG · 1,6 Mo · reçu le 03/11/2027 à 15:21 par H. Perrin
+Le contrôle des fichiers a bloqué ce fichier : il ne se télécharge plus. Demandez une nouvelle copie à votre fournisseur.
+Télécharger
+Documents joints
+bon-de-livraison-BL-5521.pdf
+Accepté
+Bon de livraison · PDF · 201 Ko · reçu le 03/11/2027 à 15:24 par H. Perrin
+Télécharger
+Journal
+AC-NTE
+Montant
+2 208,00 €
+Suivi
+À traiter
+Questions et réponses
+IB Vous · 03/12 à 10:12 La page 3 est coupée en bas. Pouvez-vous envoyer une copie lisible ?
+Motif de la question
+Pièce illisible
+Pièce incomplète (pages manquantes)
+Ce n'est pas la facture de cet achat
+Autre
+Votre question
+[CHAMP ]
+Le client la lit dans son espace ; elle ne s'efface pas.
+Remettre à traiter Poser une question Marquer traitée

@@ -1,0 +1,141 @@
+Fiche d'un ticket
+Annotation de maquette · ne se code pas
+Ajout · E8.4 · Sur la fiche d'un ticket d'hôtel payé : la section « Séjour » relit l'hébergement, les dates, les personnes et la taxe de séjour payée avec le ticket (2,97 €, hors TVA) ; 297,00 € TTC de nuitée et de petit-déjeuner à 10 %.
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d'hébergement.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+TK-VGO-2027-005198
+Ticket TK-VGO-2027-005198
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+TK-VGO-2027-005198
+Statut
+Payée
+Client
+Mme Claire Lemoine
+Émise le
+30/11/2027 à 10:12
+Créée par
+R. Diallo
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+NUIT-GOLFE
+Nuitée · Hôtel du Golfe
+3
+86,36 €
+95,00 €
+—
+10 %
+259,09 €
+25,91 €
+285,00 €
+PDJ
+Petit-déjeuner · Sur place
+1
+10,91 €
+12,00 €
+—
+10 %
+10,91 €
+1,09 €
+12,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+10 %
+270,00 €
+27,00 €
+Totaux et règlement
+Total HT
+270,00 €
+Total TVA
+27,00 €
+Total TTC
+297,00 €
+Taxe de séjour (hors TVA)
+2,97 €
+Payé
+299,97 €
+Restant dû
+0,00 €
+Séjour
+Hébergement
+Hôtel du Golfe
+Arrivée
+27/11/2027
+Départ
+30/11/2027
+Nuits
+3
+Personnes
+1
+Taxe de séjour
+2,97 € · payée avec le ticket
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+30/11/2027
+Carte bancaire
+299,97 €
+—
+Imprimé sur le document
+Contre-passer

@@ -1,0 +1,18 @@
+ERREURS dans decisions.json :
+   elements[376] : index 39 hors limites pour N11.9-valider-le-stock
+   elements[377] : index 39 hors limites pour N11.9-valider-une-charge-constatee-d-avance
+   elements[400] : le libellé « 4674 » ne correspond plus à « 4684 » (N11.5-balance #50) : relancer inventaire.py et relire
+   elements[428] : le libellé « 4674 » ne correspond plus à « 4684 » (N11.5-balance-un-etablissement #35) : relancer inventaire.py et relire
+   elements[459] : le libellé « 4674 » ne correspond plus à « 4684 » (N11.5-balance-ecart #50) : relancer inventaire.py et relire
+   elements[549] : index 39 hors limites pour N11.9-ajouter-un-travail
+   elements[670] : le libellé « Indiquer ou voir le crédit de TVA » ne correspond plus à « Descendre » (E11.5-accueil-de-la-societe #37) : relancer inventaire.py et relire
+   elements[671] : le libellé « Indiquer ou voir le crédit de TVA » ne correspond plus à « Descendre » (E11.5-accueil-de-la-societe-fin-d-annee #38) : relancer inventaire.py et relire
+   elements[672] : le libellé « Indiquer ou voir le crédit de TVA » ne correspond plus à « Descendre » (F11.6-achats-ht-du-mois #34) : relancer inventaire.py et relire
+   elements[690] : index 34 hors limites pour N11.9-travaux-d-inventaire
+   elements[691] : index 33 hors limites pour N11.9-travaux-d-inventaire
+   elements[693] : le libellé « Sans objet » ne correspond plus à « Annuler » (N11.9-valider-le-stock #33) : relancer inventaire.py et relire
+   elements[694] : le libellé « Valider » ne correspond plus à « Ajouter le travail » (N11.9-valider-une-charge-constatee-d-avance #34) : relancer inventaire.py et relire
+   elements[695] : le libellé « Sans objet » ne correspond plus à « Annuler » (N11.9-valider-une-charge-constatee-d-avance #33) : relancer inventaire.py et relire
+   elements[696] : le libellé « Valider » ne correspond plus à « Ajouter le travail » (N11.9-ajouter-un-travail #34) : relancer inventaire.py et relire
+   elements[697] : le libellé « Sans objet » ne correspond plus à « Annuler » (N11.9-ajouter-un-travail #33) : relancer inventaire.py et relire
+   regles[89] : clé « contenu|créer ma démonstration|demcree » inconnue de l'inventaire

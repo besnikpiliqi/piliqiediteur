@@ -1,0 +1,66 @@
+Régime de TVA enregistré · administration de la société du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Régime de TVA enregistré : les paramètres fiscaux de Cabinet Exemple après l'enregistrement du régime : le réel normal, déclaration trimestrielle (CA3), à compter du 01/01/2027, le bandeau de réussite à la place de l'alerte et de la carte « À faire » ; l'étape « Choisir le régime de TVA » est cochée dans la liste d'étapes du propriétaire, à l'accueil du cabinet (societe-et-etablissements.md l. 57 à 60 ; tva-exigible-et-regimes.md l. 59).
+Ajout · l'alerte et la carte « À faire » « Choisir le régime de TVA de la société » ont disparu : le régime est choisi, et ses ventes n'y sont plus refusées (societe-et-etablissements.md l. 59 et l. 60).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple SIREN 009 900 119
+Tableau de bord
+Comptes
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Intégrations
+Règles fiscales 2027.4 Veille et mises à jour
+Paramètres fiscaux de la société
+Régime de TVA enregistré : réel normal, déclaration trimestrielle (CA3), à compter du 01/01/2027.
+Régime de TVA *
+— Choisir —
+Réel normal, déclaration mensuelle (CA3)
+Réel normal, déclaration trimestrielle (CA3)
+Franchise en base de TVA
+Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d'affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l'année précédente et 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n'existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l'e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.
+[CASE] Option pour les débits
+Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d'après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises.
+Mois de fin d'exercice *
+Janvier
+Février
+Mars
+Avril
+Mai
+Juin
+Juillet
+Août
+Septembre
+Octobre
+Novembre
+Décembre
+Verrouillé depuis la première vente de l'un de vos établissements.
+[CASE] La société est membre d'un assujetti unique (groupe TVA, art. 256 C du CGI)
+PILIQI ne gère pas encore les sociétés membres d'un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n'est possible.
+Enregistrer

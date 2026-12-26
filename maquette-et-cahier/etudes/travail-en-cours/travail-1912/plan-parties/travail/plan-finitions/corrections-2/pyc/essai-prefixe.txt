@@ -1,0 +1,4 @@
+== outil (ligne 40 gardée)
+== témoin (sans la ligne 40)
+pyc/prefixe-temoin/tmp/claude-0/s/776445562285/scratchpad/historique/parties/outils/base_ecrans.cpython-313.pyc
+== écrit dans historique/ et maquette-cliquable/ depuis repere-2

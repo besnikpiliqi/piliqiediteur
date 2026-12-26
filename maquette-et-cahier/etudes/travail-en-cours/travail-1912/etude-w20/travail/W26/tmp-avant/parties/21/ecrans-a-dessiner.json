@@ -1,0 +1,246 @@
+{
+ "partie": "21",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "E21.4-donnees-personnelles-du-client-anonymisation-refusee",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-donnees-personnelles-du-client-anonymisation-refusee",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-anonymiser",
+   "index": 38,
+   "libelle": "Noter une demande",
+   "cible": "E21.4-fiche-client-noter-une-demande",
+   "raison": "depuis la fiche d’un entrepreneur individuel : la fenêtre « Noter une demande » dessinée sur la fiche d’un autre client du même établissement"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-anonymiser",
+   "index": 39,
+   "libelle": "Limiter l’utilisation",
+   "cible": "E21.4-fiche-client-limiter-l-utilisation",
+   "raison": "menu « ⋯ » : la fenêtre « Limiter l’utilisation » (dessinée sur la fiche de Camille Roux)"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-menu",
+   "index": 38,
+   "libelle": "Noter une demande",
+   "cible": "E21.4-fiche-client-noter-une-demande",
+   "raison": "depuis la fiche d’un entrepreneur individuel : la fenêtre « Noter une demande » dessinée sur la fiche d’un autre client du même établissement"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-menu",
+   "index": 39,
+   "libelle": "Limiter l’utilisation",
+   "cible": "E21.4-fiche-client-limiter-l-utilisation",
+   "raison": "menu « ⋯ » : la fenêtre « Limiter l’utilisation » (dessinée sur la fiche de Camille Roux)"
+  },
+  {
+   "page": "E21.4-fiche-client-limiter-l-utilisation",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-limiter-l-utilisation",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "annuler : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-noter-une-demande",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-noter-une-demande",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "annuler : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 81,
+   "libelle": "Fermer",
+   "cible": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "raison": "fermer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 82,
+   "libelle": "Annuler",
+   "cible": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "raison": "annuler : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 83,
+   "libelle": "Enregistrer",
+   "cible": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "raison": "enregistrer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 141,
+   "libelle": "Fermer",
+   "cible": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "raison": "fermer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 142,
+   "libelle": "Annuler",
+   "cible": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "raison": "annuler : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 143,
+   "libelle": "Enregistrer",
+   "cible": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "raison": "enregistrer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 134,
+   "libelle": "Fermer",
+   "cible": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "raison": "fermer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 135,
+   "libelle": "Annuler",
+   "cible": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "raison": "annuler : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 136,
+   "libelle": "Enregistrer",
+   "cible": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "raison": "enregistrer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 41,
+   "libelle": "Ouvrir",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "DSN de novembre à déposer (dossier 0427) : l’onglet « Paie et DSN » d’un dossier, dessiné pour Sarah V. (même côté, autre compte et autre dossier)"
+  },
+  {
+   "page": "N21.2-noter-une-demande-reception-le-31-janvier-2028",
+   "index": 32,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.2-noter-une-demande-remplie",
+   "index": 32,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.2-noter-une-demande-transmise-par-piliqi",
+   "index": 32,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.3-demande-refusee",
+   "index": 20,
+   "libelle": "Voir la réponse",
+   "cible": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "raison": "demande refusée : la réponse avec ses motifs ; seul le PDF « faite en partie » (données gardées, motif, terme) est dessiné, c’est le plus proche"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 23,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite",
+   "raison": "fermer : la fiche sous la fenêtre de la demande faite"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 24,
+   "libelle": "Annuler",
+   "cible": "N21.3-demande-faite",
+   "raison": "annuler : la fiche de la demande faite sous la fenêtre"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 25,
+   "libelle": "Envoyer au cabinet",
+   "cible": "N21.3-demande-faite",
+   "raison": "demande transmise au cabinet : la fiche de la demande sous la fenêtre (demande faite, avec « Voir la réponse »)"
+  },
+  {
+   "page": "N21.3-prolonger-refuse-apres-l-echeance",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-echeance-passee",
+   "raison": "fermer le refus : la fiche d’une demande dont l’échéance est passée"
+  },
+  {
+   "page": "N21.3-prolonger-refuse-apres-l-echeance",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-echeance-passee",
+   "raison": "fermer le refus : la fiche d’une demande dont l’échéance est passée"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "index": 26,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande sous l’aperçu"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande sous l’aperçu"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "index": 22,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite-en-partie",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande faite en partie"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "index": 23,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite-en-partie",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande faite en partie"
+  },
+  {
+   "page": "N21.9-pdf-attestation-de-depart",
+   "index": 29,
+   "libelle": "Enregistrer mon choix",
+   "cible": "N21.8-apres-votre-depart-export-pret",
+   "raison": "choix enregistré : l’écran d’une société résiliée avec l’export prêt (la page sous l’aperçu)"
+  }
+ ]
+}

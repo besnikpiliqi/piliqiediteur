@@ -1,0 +1,17 @@
+Retenue par paiement a 0,20 EUR HT : {200: 24, 85: 22, 0: 20}
+taux 20.0 % retenue 24 : sans HT exact 0/100000 (0.00 %), premiers [], ecart max TVA(TTC) - arrondi(HT x taux) = 0 c, |TVA - HT x taux| max = 0.0 c
+taux 8.5 % retenue 22 : sans HT exact 7834/100000 (7.83 %), premiers [9, 20, 27, 38, 56, 67, 85, 103], ecart max TVA(TTC) - arrondi(HT x taux) = 1 c, |TVA - HT x taux| max = 0.54 c
+taux 0.0 % retenue 20 : sans HT exact 0/100000 (0.00 %), premiers [], ecart max TVA(TTC) - arrondi(HT x taux) = 0 c, |TVA - HT x taux| max = 0.0 c
+taux 20.0 %, prix 1..100 c, n 1..5000 : cas sans HT exact 66660/500000, ecart max 1 c ; prix dont la retenue depasse HT x (1+t) : 80/100 ; exemples [(14, 17), (19, 23), (20, 24)]
+taux 8.5 %, prix 1..100 c, n 1..5000 : cas sans HT exact 37035/500000, ecart max 1 c ; prix dont la retenue depasse HT x (1+t) : 100/100 ; exemples [(14, 16), (19, 21), (20, 22)]
+Tout total TTC de 0,01 a 2 999,99 EUR : ecart max 1 c
+n=1 total=22 HT=20 TVA=2 somme lignes=20 valeurs=[20] PU=0.202765 n x PU arrondi=20
+n=9 total=198 HT=182 TVA=16 somme lignes=182 valeurs=[20, 21] PU=0.202765 n x PU arrondi=182
+n=100 total=2200 HT=2028 TVA=172 somme lignes=2028 valeurs=[20, 21] PU=0.202765 n x PU arrondi=2028
+n=1234 total=27148 HT=25021 TVA=2127 somme lignes=25021 valeurs=[20, 21] PU=0.202765 n x PU arrondi=25021
+taux 8.5 % : n x PU(6 dec.) = HT arrondi jusqu'a n = 999
+taux 20.0 % : n x PU(6 dec.) = HT arrondi jusqu'a n = >= 2000000
+taux 8.5 % retenue 22 : 1567 totaux sans HT exact sur 20000, impossibles a partager en deux : 0
+taux 8.5 % retenue 21 : 1290 totaux sans HT exact sur 20000, impossibles a partager en deux : 0
+taux 8.5 % retenue 16 : 1567 totaux sans HT exact sur 20000, impossibles a partager en deux : 0
+taux 20.0 % retenue 17 : 3333 totaux sans HT exact sur 20000, impossibles a partager en deux : 0

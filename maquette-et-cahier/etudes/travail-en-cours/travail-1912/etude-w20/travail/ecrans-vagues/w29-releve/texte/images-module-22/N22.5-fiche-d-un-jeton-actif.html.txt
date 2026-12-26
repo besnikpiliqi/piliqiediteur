@@ -1,0 +1,126 @@
+Fiche d'un jeton actif
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.5 · un jeton actif, lu par le propriétaire : cases, appels réussis, refusés et limite atteinte.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · fiche d'un jeton : nom, préfixe (« pq1_3f9c… »), portée, créé par et le, durée choisie, expire le, dernière utilisation, pastille d'état (api-et-webhooks.md l. 24 ; api-et-webhooks.md l. 26).
+Ajout · tableau des cases en lecture seule, avec « Les cases ne changent pas : pour d'autres droits, créez un autre jeton. » (api-et-webhooks.md l. 25).
+Ajout · journal « Appels » : les 50 derniers (instant, méthode, route, ressource, code, durée), filtres par code, « Limite atteinte [n] fois aujourd'hui » ; jamais le corps ni la réponse, gardés un an (api-et-webhooks.md l. 43 ; api-et-webhooks.md l. 44).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Q22.3, recommandation appliquée (a) · le journal des appels et celui des envois se lisent par leur créateur et par le propriétaire ; l'administrateur ne voit que ses jetons et ses adresses (api-et-webhooks.md l. 44).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+Boutique en ligne
+Jeton de l'API · SAS Mobile Express
+Retour à la liste
+Boutique en ligne
+Actif
+Préfixe pq1_3f9c…
+Portée Montreuil · Croix-de-Chavaux
+Créé par L. Fontaine le 03/11/2027
+Durée choisie 180 jours
+Expire le 01/05/2028
+Dernière utilisation 03/12/2027 à 09:07
+Révoquer
+Cases
+Ressource
+Lire
+Écrire
+Clients
+[CASE cochee grisee]
+[CASE cochee grisee]
+Produits et services
+[CASE cochee grisee]
+[CASE grisee]
+Devis
+[CASE cochee grisee]
+[CASE cochee grisee]
+Factures
+[CASE cochee grisee]
+[CASE cochee grisee]
+Avoirs
+[CASE cochee grisee]
+[CASE grisee]
+Paiements
+[CASE cochee grisee]
+[CASE cochee grisee]
+Les cases ne changent pas : pour d'autres droits, créez un autre jeton.
+Appels
+Tous
+Réussis
+Refusés
+Limite atteinte
+Limite atteinte 2 fois aujourd'hui. Le plafond est de 60 appels par minute pour ce jeton.
+Instant
+Méthode
+Route
+Ressource
+Code
+Durée
+03/12/2027 09:07
+POST
+/factures/{uuid}/emission
+Facture FAC-MTR-2027-000412
+201
+184 ms
+03/12/2027 09:06
+POST
+/factures
+Facture FAC-MTR-2027-000412
+201
+221 ms
+03/12/2027 09:06
+GET
+/clients/{uuid}
+Client 1c4e8a07…
+200
+41 ms
+03/12/2027 08:42
+GET
+/factures
+Liste, 25 lignes
+429
+4 ms
+03/12/2027 08:41
+GET
+/factures
+Liste, 25 lignes
+429
+4 ms
+03/12/2027 08:12
+POST
+/paiements
+Facture FAC-MTR-2027-000409
+422
+88 ms
+02/12/2027 17:20
+GET
+/produits
+Liste, 100 lignes
+200
+57 ms
+02/12/2027 17:19
+POST
+/factures
+Aucune
+403
+12 ms
+Les 50 derniers appels, gardés un an : jamais le corps, la réponse ni le jeton. L'adresse IP de chaque appel se lit sur un clic.

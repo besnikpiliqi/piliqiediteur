@@ -1,0 +1,85 @@
+Correction de l'adresse d'une personne de l'expert-comptable déclaré · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Correction de l'adresse d'une personne de l'expert-comptable déclaré : la correction de l'adresse e-mail d'une personne qui n'a pas encore choisi son mot de passe, avec le code du propriétaire (cabinets.md l. 87 ; cabinets.md l. 86).
+Ajout · le code de double authentification du propriétaire : « Chaque geste ci-dessus demande votre code de double authentification » (cabinets.md l. 87).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Cabinet comptable
+Établissements que voit votre expert-comptable déclaré *
+[CHAMP tous] Tous les établissements, présents et futurs
+[CHAMP selection] Seulement les établissements cochés ci-dessous
+Consulter
+[CASE cochee] Factures : voir toutes celles de l'établissement
+[CASE cochee] Paiements : voir
+[CASE cochee] Avoirs : voir
+[CASE cochee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE cochee] Factures d'achat : voir
+[CASE cochee] Avoirs fournisseur : voir
+[CASE cochee] Charges : voir, ajouter, saisir et valider
+Téléchargement des documents par période
+[CASE] Documents : télécharger les documents par période (ZIP ou CSV)
+Jamais accordé par défaut : vous seul le cochez. Votre expert-comptable n'y reçoit que les documents que ses autres autorisations lui laissent voir.
+Votre expert-comptable ne voit que les pièces comptables de vos établissements : jamais vos clients, vos fournisseurs ni vos produits, ni la vente, la caisse, les comptes ou les réglages de la société.
+Enregistrer
+Déclarer votre expert-comptable
+Votre expert-comptable n'a pas encore d'espace PILIQI ? Déclarez-le par le SIREN de son cabinet : PILIQI crée un compte pour chaque personne que vous nommez, qui choisit son mot de passe par un lien valable 7 jours envoyé à son adresse professionnelle. Le jour où son cabinet ouvre son espace et est vérifié, il est relié à votre société avec les mêmes autorisations, et ces comptes se ferment.
+Déclarer un autre expert-comptable
+Expert-comptable déclaré : Cabinet Voisin
+SIREN 007 479 900 · déclaré le 15/02/2027. Il lit ce que vous lui ouvrez ci-dessus ; vous déclarez ici chaque personne qui se connecte à votre espace pour lui.
+HM
+Hélène M. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Lien envoyé le 02/12/2027, expire le 09/12/2027
+Envoyer un nouveau lien
+Corriger l'adresse
+Retirer
+JP
+Jean P. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Actif
+Suspendre
+Retirer
+CT
+Camille T. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Suspendu
+Réactiver
+Retirer
+YG
+Yann G. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Retiré
+Réintégrer
+SL
+Sophie L. [adresse masquée] · Qualité non vérifiée par PILIQI.
+Lien expiré
+Envoyer un nouveau lien
+Retirer
+Ajouter une personne
+Rappel : la double authentification est proposée à chaque personne, et exigée pour clôturer ou produire le FEC. Chaque geste ci-dessus demande votre code de double authentification.
+Désigner votre cabinet
+Cherchez un cabinet d'expertise comptable vérifié par son SIREN ou par son nom.
+[CHAMP ]
+Votre expert-comptable n'est pas encore sur PILIQI ?
+L'inviter à créer son espace
+Corriger l'adresse
+Cabinet Voisin · expert-comptable déclaré
+Hélène M. n'a pas encore choisi son mot de passe.
+Adresse e-mail
+[CHAMP [adresse masquée]]
+PILIQI envoie à cette adresse un lien valable 7 jours, où la personne choisit son mot de passe.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez la correction avec le code à 6 chiffres.
+Annuler Corriger et envoyer le lien

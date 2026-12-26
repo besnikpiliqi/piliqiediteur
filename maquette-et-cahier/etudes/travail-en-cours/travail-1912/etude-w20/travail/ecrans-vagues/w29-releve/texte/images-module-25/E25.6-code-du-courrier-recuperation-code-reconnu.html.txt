@@ -1,0 +1,19 @@
+Page du code : récupération, code reconnu
+Annotation de maquette · ne se code pas
+Ajout · Page du code du courrier, après un code juste pour une récupération de l'accès du propriétaire : l'opposition de sept jours est annoncée.
+Changé · pour la récupération et le transfert forcé, le message après un code juste dit que le propriétaire et les administrateurs sont prévenus et jusqu'à quand ils peuvent s'opposer (administration-de-l-editeur.md l. 48).
+Ajout · un code faux ou périmé garde le message d'aujourd'hui, sans rien dire de la société (administration-de-l-editeur.md l. 47).
+Écran touché · page du code de la partie 2 (K6, de Claude) : gardée telle quelle ; seul le message après un code juste de ces deux procédures change.
+D4 · le code saisi ne connecte personne ; sept jours d'opposition précèdent la décision (administration-de-l-editeur.md l. 47 et l. 48).
+Données fixes · date d'opposition ancrée au vendredi 03/12/2027 dans l'exemple de N25.9.
+P PILIQI
+Déjà inscrit ? Se connecter
+Saisir le code du courrier
+Objet du courrier : récupération de l'accès du propriétaire. Saisissez le SIREN et le code imprimés sur le courrier recommandé : l'éditeur poursuit ensuite la procédure et vous contacte.
+Le code est reconnu. Le propriétaire et les administrateurs de la société sont prévenus ; sans opposition avant le 09/12/2027 à 14 h, l'éditeur termine la procédure et vous écrit.
+SIREN
+[CHAMP 007 788 995]
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP ]
+Valider
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

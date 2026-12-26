@@ -1,0 +1,70 @@
+Cloche ouverte avec sa carte · M. Joseph · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Cloche ouverte avec sa carte, vue par M. Joseph, responsable de Lyon · Les Halles : une notification arrivée pendant que la page est ouverte glisse en carte, en haut à droite, sous la barre du haut (ecrans.md l. 48).
+Ajout · la carte porte l'icône, le titre, le texte, le bouton « Voir », une croix et la barre du temps qui reste ; elle reste 8 secondes et n'écrit rien sur la notification (ecrans.md l. 48).
+Ajout · le titre et le texte sont ceux d'une notification que la cloche de ce compte lui montre : « Devis à transformer » (tableau-de-bord.md l. 20).
+P PILIQI Établissement
+Rechercher Ctrl K
+MJ M. Joseph Responsable de l'établissement Lyon · Les Halles
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+La société
+Identité et réglages fiscaux
+En lecture seule : seul le propriétaire de la société les change.
+Dénomination
+MAISON FERRAND
+SIREN
+007 788 995
+Forme juridique
+SAS
+Type d'activité
+Épicerie fine et cave
+Immatriculation
+RCS Lyon
+N° de TVA
+FR85007788995
+Siège
+102 cours Lafayette, 69003 Lyon
+Régime de TVA
+Réel normal, déclaration mensuelle (CA3)
+Mois de fin d'exercice
+Décembre
+Type de société
+Entreprise
+Code d'activité de l'établissement
+47.27H · Commerce de détail spécialisé d'autres produits d'épicerie et d'autres produits alimentaires n.c.a.
+Activités cochées
+Revente d'articles
+Devis à transformer
+Un devis accepté attend d'être transformé en facture.
+Voir
+il y a 1 min

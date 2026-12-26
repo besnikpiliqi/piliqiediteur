@@ -1,0 +1,68 @@
+Imprimante d'étiquettes
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.8 · La fiche de « Imprimante d'étiquettes », née d'une charge validée le 12/05/2027 (CHG-2027-00036) : la charge d'origine est nommée et ouvre la charge ; le plan commence en 2027 au prorata de la mise en service.
+D2 · cahier 4, R95 · écritures générées : une par facture, avoir, paiement, remboursement noté, facture d'achat, charge, déclaration de TVA et affectation bancaire, les tickets par clôture du jour ; leurs comptes sont ceux de la liste datée de PILIQI ( 445711… , 44585 , 4674 …) ; une règle qui change ne touche aucune écriture enregistrée.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Imprimante d'étiquettes
+Retour à la liste
+Imprimante d'étiquettes
+En cours
+Immobilisation Imprimante d'étiquettes
+Établissement Montreuil · Croix-de-Chavaux
+Compte 2183 · Matériel de bureau et matériel informatique
+Mise en service 12/05/2027
+Valeur HT 1 290,00 €
+Charge d'origine CHG-2027-00036 · validée le 12/05/2027
+Plan d'amortissement
+Année
+Dotation
+Cumul
+Valeur nette
+2027 · en cours
+273,52 €
+273,52 €
+1 016,48 €
+2028
+430,00 €
+703,52 €
+586,48 €
+2029
+430,00 €
+1 133,52 €
+156,48 €
+2030
+156,48 €
+1 290,00 €
+–
+Total
+1 290,00 €
+–
+–

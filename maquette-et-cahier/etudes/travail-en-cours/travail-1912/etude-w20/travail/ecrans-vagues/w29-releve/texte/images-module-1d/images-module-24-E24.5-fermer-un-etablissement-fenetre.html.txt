@@ -1,0 +1,132 @@
+Fermer un établissement : fenêtre
+Annotation de maquette · ne se code pas
+Ajout · Fenêtre « Fermer l'établissement » ouverte depuis le menu « Autres gestes » de Marigot : la phrase sur son abonnement.
+Ajout · « Son abonnement s'arrête ce jour : le 03/12/2027 est le dernier jour compté. » ; un établissement fermé n'est plus compté dès le lendemain (abonnements.md l. 25).
+Doute · la maquette n'a aucune image de cette fenêtre : son cadre (choix temporaire ou cessation, mot de passe) est dessiné ici d'après la règle de la fermeture (societe-et-etablissements.md l. 21) ; seule la phrase est l'ajout demandé.
+Données fixes · Marigot est un établissement de A ; la date du jour est le vendredi 03/12/2027.
+Données fixes · numéros et codes d'exemple corrigés (code d'activité).
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Changé · pastille « Ouvert », en vert → en bleu, sa couleur dans tout PILIQI (pas encore clos) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · filtre « <span class="filtre__point filtre__point--ok"></span>Ouverts » → « <span class="filtre__point filtre__point--info"></span>Ouverts » ; tuile « Ouverts » : « chiffre__icone chiffre__icone--ok » → « chiffre__icone chiffre__icone--info » ; règle ajoutée au style quand elle manque : « .filtre__point--info{background:var(--m1-inf-point)} » (l'état « Ouvert » est bleu, comme les pastilles des cartes) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94)).
+Changé · « Il n'est plus compté dans votre abonnement après ce jour : » (abonnements-formules.md l. 29 ; abonnements.md l. 20)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Retiré · « Sans double authentification, PILIQI demande votre mot de passe. » : aucune règle ne remplace le code par le mot de passe ; la double authentification est obligatoire pour le propriétaire, l'administrateur et tout compte d'un cabinet, et un geste qui l'exige se refuse sans elle avec « Ce geste demande la double authentification : activez-la. » (connexion-et-securite.md l. 33 et l. 45).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissements
+SAS Maison Ferrand · SIREN 007 788 995
+[CHAMP ] /
+Créer un établissement N
+Ouverts 4 sur 5 établissements
+Fermés 1 temporairement
+Territoires 5 dont 3 sans TVA
+Répertoire Sirene 4 sur 4 ouverts vérifiés
+Tout 5
+Ouverts 4
+Fermés 1
+Métropole 1
+Martinique 1
+Saint-Martin 1
+Saint-Barthélemy 1
+Saint-Pierre-et-Miquelon 1
+LYO
+Lyon · Les Halles
+Lyon 3e · 69383
+Ouvert Métropole Établissement principal
+SIRET 007 788 995 00012
+Code d'activité 47.27H NAF 2025
+Revente d'articles
+3 comptes Sirene vérifié
+Gérer
+Changer de SIRET
+Fermer l'établissement
+Céder l'établissement
+FDF
+Fort-de-France · Martinique
+Fort-de-France · 97209
+Ouvert Martinique
+SIRET 007 788 995 00020
+Code d'activité 47.27H NAF 2025
+Revente d'articles
+2 comptes Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+MAR
+Marigot · Boutique et location de voitures
+Marigot · 97801
+Ouvert Saint-Martin
+SIRET 007 788 995 00046
+Code d'activité 47.78H NAF 2025
+Revente d'articles Location
+Aucun compte Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+GUS
+Gustavia · Hôtel
+Gustavia · 97701
+Fermé temporairement Saint-Barthélemy
+SIRET 007 788 995 00061
+Code d'activité 55.10Y NAF 2025
+Hébergement
+Aucun compte Fermé le 24/10/2027
+Gérer
+Rouvrir l'établissement
+Céder l'établissement
+SPM
+Saint-Pierre · Gîte
+Saint-Pierre · 97502
+Ouvert Saint-Pierre-et-Miquelon
+SIRET 007 788 995 00079
+Code d'activité 55.20Y NAF 2025
+Hébergement
+Aucun compte Sirene vérifié
+Gérer
+Changer de SIRET
+Indiquer comme principal
+Fermer l'établissement
+Céder l'établissement
+Fermer l'établissement
+Marigot · Boutique et location de voitures
+Marigot · Boutique et location de voitures · MAR.
+[CHAMP ] Fermeture temporaire · L'établissement se rouvre quand vous le décidez.
+[CHAMP ] Cessation d'activité · L'établissement ferme pour toujours.
+Il n'est plus compté dans votre abonnement après ce jour : le 03/12/2027 est le dernier jour compté.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Annuler Fermer l'établissement

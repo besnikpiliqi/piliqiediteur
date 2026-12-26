@@ -1,0 +1,128 @@
+Révoquer un jeton
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.6 · la fenêtre qui demande de révoquer un jeton, depuis sa fiche.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · « Révoquer « Boutique en ligne » ? L'outil qui s'en sert recevra aussitôt un refus. Cela ne se défait pas. » avec « Annuler » et « Révoquer » (étude 22, N22.6 ; api-et-webhooks.md l. 27).
+Ajout · un jeton révoqué ne revit jamais ; son créateur et le propriétaire peuvent le révoquer (api-et-webhooks.md l. 27).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · le texte de la fenêtre vient de l'étude 22 ; il suit la règle citée : à relire.
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+Boutique en ligne
+Jeton de l'API · SAS Mobile Express
+Retour à la liste
+Boutique en ligne
+Actif
+Préfixe pq1_3f9c…
+Portée Montreuil · Croix-de-Chavaux
+Créé par L. Fontaine le 03/11/2027
+Durée choisie 180 jours
+Expire le 01/05/2028
+Dernière utilisation 03/12/2027 à 09:07
+Révoquer
+Cases
+Ressource
+Lire
+Écrire
+Clients
+[CASE cochee grisee]
+[CASE cochee grisee]
+Produits et services
+[CASE cochee grisee]
+[CASE grisee]
+Devis
+[CASE cochee grisee]
+[CASE cochee grisee]
+Factures
+[CASE cochee grisee]
+[CASE cochee grisee]
+Avoirs
+[CASE cochee grisee]
+[CASE grisee]
+Paiements
+[CASE cochee grisee]
+[CASE cochee grisee]
+Les cases ne changent pas : pour d'autres droits, créez un autre jeton.
+Appels
+Tous
+Réussis
+Refusés
+Limite atteinte
+Instant
+Méthode
+Route
+Ressource
+Code
+Durée
+03/12/2027 09:07
+POST
+/factures/{uuid}/emission
+Facture FAC-MTR-2027-000412
+201
+184 ms
+03/12/2027 09:06
+POST
+/factures
+Facture FAC-MTR-2027-000412
+201
+221 ms
+03/12/2027 09:06
+GET
+/clients/{uuid}
+Client 1c4e8a07…
+200
+41 ms
+03/12/2027 08:42
+GET
+/factures
+Liste, 25 lignes
+429
+4 ms
+03/12/2027 08:41
+GET
+/factures
+Liste, 25 lignes
+429
+4 ms
+03/12/2027 08:12
+POST
+/paiements
+Facture FAC-MTR-2027-000409
+422
+88 ms
+02/12/2027 17:20
+GET
+/produits
+Liste, 100 lignes
+200
+57 ms
+02/12/2027 17:19
+POST
+/factures
+Aucune
+403
+12 ms
+Les 50 derniers appels, gardés un an : jamais le corps, la réponse ni le jeton. L'adresse IP de chaque appel se lit sur un clic.
+Révoquer ce jeton
+Boutique en ligne · Montreuil · Croix-de-Chavaux
+Révoquer « Boutique en ligne » ? L'outil qui s'en sert recevra aussitôt un refus. Cela ne se défait pas.
+Annuler Révoquer

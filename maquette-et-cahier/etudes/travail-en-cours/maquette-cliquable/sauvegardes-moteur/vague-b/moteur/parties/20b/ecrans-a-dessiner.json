@@ -1,0 +1,344 @@
+{
+ "partie": "20b",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 1,
+ "ecrans": [
+  {
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "F20b.3-X9.9-achat-rattache-transport-piece-ouvrable",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "F20b.2-E12.6-facture-achat-lot-piece",
+   "index": 36,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E12.6-facture-achat-lot-refus-piece",
+   "index": 36,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E4.11-nouvelle-facture-d-achat-fournisseur-archive-piece",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E4.11-nouvelle-facture-d-achat-fournisseur-piece",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-acquisition-ue-piece",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni",
+   "index": 6,
+   "libelle": "Charges de l’établissement",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "cible": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni-apres",
+   "index": 6,
+   "libelle": "Charges de l’établissement",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni-apres",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "cible": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F20b.2-E5.5-code-barres-piece",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-creer-produit-piece",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-creer-produit-piece",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "F20b.2-E5.5-code-barres-piece",
+   "raison": "« Fermer » : la saisie sous la fenêtre « Créer un produit » (même compte, état dessiné au plus proche)"
+  },
+  {
+   "page": "F20b.2-E5.5-creer-produit-piece",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "F20b.2-E5.5-code-barres-piece",
+   "raison": "« Annuler » : la saisie sous la fenêtre « Créer un produit » (même compte, état dessiné au plus proche)"
+  },
+  {
+   "page": "F20b.2-E5.5-creer-produit-prix-impose-piece",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-creer-produit-prix-impose-piece",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "F20b.2-E5.5-code-barres-piece",
+   "raison": "« Fermer » : la saisie sous la fenêtre « Créer un produit » (même compte, état dessiné au plus proche)"
+  },
+  {
+   "page": "F20b.2-E5.5-creer-produit-prix-impose-piece",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "F20b.2-E5.5-code-barres-piece",
+   "raison": "« Annuler » : la saisie sous la fenêtre « Créer un produit » (même compte, état dessiné au plus proche)"
+  },
+  {
+   "page": "F20b.2-E5.5-doublon-averti-piece",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-doublon-refuse-piece",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-escompte-franchise-piece",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-facture-a-recevoir-piece",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-importation-usd-piece",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-mentions-et-refus-piece",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-totaux-tva-a-verifier-piece",
+   "index": 40,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-E5.5-tva-a-la-main-piece",
+   "index": 39,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-F5.17-escompte-cout-d-entree-piece",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.2-F5.7-tva-par-taux-piece",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "créer l'achat : sa fiche, même écran « Fiche d'une facture d'achat » dessiné dans cette partie pour le même compte (H. Perrin), avec d'autres données d'exemple : la pièce du fournisseur s'y télécharge"
+  },
+  {
+   "page": "F20b.3-N5.5-frais-deja-rattachee-piece-ouvrable",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "« Fermer » : la fiche de l'achat sous la fenêtre « Rattacher des frais » (même compte)"
+  },
+  {
+   "page": "F20b.3-N5.5-frais-deja-rattachee-piece-ouvrable",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "F20b.3-E5.6-fiche-achat-frais-piece-ouvrable",
+   "raison": "« Annuler » : la fiche de l'achat sous la fenêtre « Rattacher des frais » (même compte)"
+  },
+  {
+   "page": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "index": 229,
+   "libelle": "Supprimer",
+   "cible": "N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres",
+   "index": 228,
+   "libelle": "Supprimer",
+   "cible": "N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.6-confirmation-suppression-charge-valider",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.6-confirmation-suppression-charge-valider-apres",
+   "index": 214,
+   "libelle": "·",
+   "cible": "F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 29,
+   "libelle": "Types de charge",
+   "cible": "F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 225,
+   "libelle": "Écrire les chiffres",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 226,
+   "libelle": "Supprimer",
+   "cible": "N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 228,
+   "libelle": "Écrire les chiffres",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 229,
+   "libelle": "Supprimer",
+   "cible": "N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 231,
+   "libelle": "Écrire les chiffres",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 232,
+   "libelle": "Supprimer",
+   "cible": "N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 234,
+   "libelle": "Écrire les chiffres",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 235,
+   "libelle": "Supprimer",
+   "cible": "N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 237,
+   "libelle": "Écrire les chiffres",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 238,
+   "libelle": "Supprimer",
+   "cible": "N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 240,
+   "libelle": "Écrire les chiffres",
+   "cible": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "index": 241,
+   "libelle": "Supprimer",
+   "cible": "N20.6-confirmation-suppression-charge-valider",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  }
+ ]
+}

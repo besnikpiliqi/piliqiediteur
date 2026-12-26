@@ -1,0 +1,103 @@
+{
+ "partie": "site-public/aide",
+ "ecrans": [
+  {
+   "code": "SP14",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP14-aide.html",
+     "titre": "PILIQI · Aide",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/site-public/SP14-aide-page-introuvable.html",
+     "titre": "PILIQI · Aide",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/site-public/SP14-aide-recherche-sans-reponse.html",
+     "titre": "PILIQI · Aide",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Aide",
+     "Page introuvable.",
+     "Aucune page ne répond à “xyz”."
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Rechercher dans l’aide",
+      "type": "search",
+      "nom": "q"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "SP15",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP15-aide-emettre-les-factures-repetees.html",
+     "titre": "PILIQI · Émettre les factures répétées",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Émettre les factures répétées",
+     "Du modèle à la facture émise",
+     "Créez le modèle répété",
+     "Choisissez la période de la prestation",
+     "Relisez le brouillon",
+     "Émettez depuis « À émettre »",
+     "Suspendre, arrêter, revoir",
+     "Écrivez à l’éditeur"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "SP16",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP16-aide-enregistrer-un-paiement-recu.html",
+     "titre": "PILIQI · Enregistrer un paiement reçu",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Enregistrer un paiement reçu",
+     "Du paiement reçu à son enregistrement",
+     "Choisissez le mode",
+     "Indiquez la date de réception",
+     "Restez dans les bornes",
+     "Imputez le paiement",
+     "La date, les espèces, les corrections",
+     "Écrivez à l’éditeur"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

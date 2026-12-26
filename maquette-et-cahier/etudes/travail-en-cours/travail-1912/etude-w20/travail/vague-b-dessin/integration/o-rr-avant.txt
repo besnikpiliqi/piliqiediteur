@@ -1,0 +1,3 @@
+23 : RÉSULTAT : OK
+24 : 
+25 : RÉSULTAT : OK

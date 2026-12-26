@@ -1,0 +1,121 @@
+{
+ "sorte": "compteurs",
+ "commit": "9d3c173b",
+ "erreurs": [
+  {
+   "page": "images-module-06/E6.6-releves-journee-cloturee.html",
+   "ecran": "Affichage de 1 à 14 sur 14 ; lignes montrées : 2",
+   "attendu": "14 lignes montrées (de 1 à 14)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-06/F6.12-factures-sans-encadre-propose.html",
+   "ecran": "« Tout » 872 ; Affichage de 1 à 8 sur 8",
+   "attendu": "l’onglet actif compte les lignes de la liste : 8",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "onglet"
+  },
+  {
+   "page": "images-module-06/F6.14-ma-caisse-fermee-automatiquement.html",
+   "ecran": "Affichage de 1 à 7 sur 7 ; lignes montrées : 4",
+   "attendu": "7 lignes montrées (de 1 à 7)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-06/F6.8-ma-caisse-fermer-ma-caisse.html",
+   "ecran": "Affichage de 1 à 7 sur 7 ; lignes montrées : 3",
+   "attendu": "7 lignes montrées (de 1 à 7)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-06/N6.10-compter-la-caisse-sans-ecart.html",
+   "ecran": "Affichage de 1 à 14 sur 14 ; lignes montrées : 6",
+   "attendu": "14 lignes montrées (de 1 à 14)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-06/N6.10-compter-la-caisse.html",
+   "ecran": "Affichage de 1 à 14 sur 14 ; lignes montrées : 6",
+   "attendu": "14 lignes montrées (de 1 à 14)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-lecture-seule.html",
+   "ecran": "« Tout » 872 ; Affichage de 1 à 6 sur 6",
+   "attendu": "l’onglet actif compte les lignes de la liste : 6",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "onglet"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html",
+   "ecran": "« Tout » 872 ; Affichage de 1 à 6 sur 6",
+   "attendu": "l’onglet actif compte les lignes de la liste : 6",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "onglet"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.2-factures-puces-transforme-et-cheque-impaye.html",
+   "ecran": "« Tout » 872 ; Affichage de 1 à 8 sur 8",
+   "attendu": "l’onglet actif compte les lignes de la liste : 8",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "onglet"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-ma-caisse-especes-a-part.html",
+   "ecran": "Affichage de 1 à 7 sur 7 ; lignes montrées : 4",
+   "attendu": "7 lignes montrées (de 1 à 7)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-releves-compter-et-ecart.html",
+   "ecran": "Affichage de 1 à 14 sur 14 ; lignes montrées : 5",
+   "attendu": "14 lignes montrées (de 1 à 14)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-releves-especes-a-part.html",
+   "ecran": "Affichage de 1 à 14 sur 14 ; lignes montrées : 5",
+   "attendu": "14 lignes montrées (de 1 à 14)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.6-releves-lecture-seule.html",
+   "ecran": "Affichage de 1 à 14 sur 14 ; lignes montrées : 4",
+   "attendu": "14 lignes montrées (de 1 à 14)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.8-registre-attestation-et-archives.html",
+   "ecran": "Affichage de 1 à 100 sur 100 ; lignes montrées : 6",
+   "attendu": "100 lignes montrées (de 1 à 100)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.8-registre-chaine-rompue.html",
+   "ecran": "Affichage de 1 à 100 sur 100 ; lignes montrées : 6",
+   "attendu": "100 lignes montrées (de 1 à 100)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.9-releves-location.html",
+   "ecran": "Affichage de 1 à 14 sur 14 ; lignes montrées : 8",
+   "attendu": "14 lignes montrées (de 1 à 14)",
+   "source": "nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux et ordre des listes) ; pied « Affichage de … » de la maquette",
+   "genre": "pied"
+  }
+ ],
+ "nombre": 16,
+ "couvertes_par_exception": [],
+ "notes": []
+}

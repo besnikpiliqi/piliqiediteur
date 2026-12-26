@@ -1,0 +1,18 @@
+17 plans déclarés lus, 17 plans imprimés
+OK | vendeur : tri Numéro | factures_vendeur_tri_numero_idx | -> Index Only Scan using factures_vendeur_tri_numero_idx on factures | Sort=False
+OK | vendeur : tri Client (sens inverse) | factures_vendeur_tri_client_idx | -> Index Only Scan Backward using factures_vendeur_tri_client_idx on factures | Sort=False
+OK | vendeur : tri Statut | factures_vendeur_tri_statut_idx | -> Index Only Scan using factures_vendeur_tri_statut_idx on factures | Sort=False
+OK | vendeur : tri TTC | factures_vendeur_tri_ttc_idx | -> Index Only Scan Backward using factures_vendeur_tri_ttc_idx on factures | Sort=False
+OK | vendeur : tri Reste dû | factures_vendeur_tri_restant_du_idx | -> Index Only Scan using factures_vendeur_tri_restant_du_idx on factures | Sort=False
+OK | vendeur : tri Échéance | factures_vendeur_tri_echeance_idx | -> Index Only Scan using factures_vendeur_tri_echeance_idx on factures | Sort=False
+OK | vendeur : tri Transmission | factures_vendeur_tri_transmission_idx | -> Index Only Scan using factures_vendeur_tri_transmission_idx on factures | Sort=False
+OK | vendeur : page suivante par curseur | factures_vendeur_tri_ttc_idx | -> Index Only Scan Backward using factures_vendeur_tri_ttc_idx on factures | Sort=False
+OK | toute l'équipe : tri TTC | factures_tri_ttc_idx | -> Index Only Scan Backward using factures_tri_ttc_idx on factures | Sort=False
+OK | toute l'équipe : ordre par défaut | factures_liste_idx | -> Index Only Scan using factures_liste_idx on factures | Sort=False
+OK | vendeur : ordre par défaut | factures_vendeur_idx | -> Index Only Scan using factures_vendeur_idx on factures | Sort=False
+OK | vendeur : « À émettre » | factures_brouillons_vendeur_idx | -> Index Only Scan using factures_brouillons_vendeur_idx on factures | Sort=False
+OK | DernieresVentes : six derniers documents émis de l'établissement, brou | factures_liste_idx | -> Index Only Scan using factures_liste_idx on factures | Sort=False
+OK | DernieresVentes : d'un vendeur (400 brouillons et 3 000 émises) | factures_vendeur_idx | -> Index Only Scan using factures_vendeur_idx on factures | Sort=False
+OK | FacturesAEncaisser : cinq premières de l'établissement par échéance | factures_a_encaisser_idx | -> Index Only Scan using factures_a_encaisser_idx on factures | Sort=False
+OK | FacturesAEncaisser : d'un vendeur, sur l'index partiel des siennes enc | factures_a_encaisser_vendeur_idx | -> Index Only Scan using factures_a_encaisser_vendeur_idx on factures | Sort=False
+OK | PreuvesEtVisasASuivre : bordereaux dont le visa approche, sans visa ni | bordereaux_detaxe_a_viser_idx | -> Index Only Scan using bordereaux_detaxe_a_viser_idx on bordereaux_detaxe b / -> Seq Scan on visas_detaxe v / -> Seq Scan on annulations_bordereau_detaxe a | Sort=False

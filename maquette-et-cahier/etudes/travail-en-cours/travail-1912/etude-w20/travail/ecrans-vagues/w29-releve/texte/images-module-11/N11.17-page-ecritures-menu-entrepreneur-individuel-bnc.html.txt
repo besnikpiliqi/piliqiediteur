@@ -1,0 +1,125 @@
+Écritures · entrepreneur individuel au BNC · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Écritures : les écritures validées de novembre 2027 d'EI Studio Marchal, vues par A. Marchal, propriétaire : le bandeau des mois, les filtres, la liste dont la première écriture est dépliée sur ses lignes (comptabilite.md l. 19).
+Ajout · une écriture enregistrée n'est jamais modifiée ni supprimée, numérotée sans trou par journal et par exercice ; chaque mois se fige d'un geste ou de lui-même au plus tard le dernier jour du mois qui suit (comptabilite.md l. 32).
+Ajout · les écritures générées : une par charge, une par affectation bancaire, une par clôture du jour pour les ventes en espèces ; ce sont celles dont le livre-journal des recettes et des dépenses tire ses lignes (comptabilite.md l. 98).
+Ajout · le livre-journal s'édite en PDF, centralisé par journal (comptabilite.md l. 35).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Écritures
+Saisir une écriture Figer novembre Télécharger le livre-journal
+Mois de l'exercice 2027
+Janv. Figé
+Févr. Figé
+Mars Figé
+Avr. Figé
+Mai Figé
+Juin Figé
+Juil. Figé
+Août Figé
+Sept. Figé
+Oct. Figé
+Nov. Ouvert
+Déc. Ouvert
+Écritures
+Tous les journaux VT-STU CA-ESP-STU CH BQ01 OD
+Toutes Brouillards Validées Extournées Mois : Novembre 2027
+Numéro
+Date
+Pièce
+Libellé
+Débit
+Crédit
+État
+BQ01 000044
+28/11/2027
+PRLV-00011
+Règlement de CHG-2027-00013 · Adobe Systems Banque 1
+71,99
+71,99
+Validée
+Compte
+Intitulé
+Débit
+Crédit
+Lettre
+401
+Fournisseurs · Adobe Systems
+71,99
+–
+AB
+512
+Banque
+–
+71,99
+–
+Total de l'écriture
+71,99
+71,99
+CH 000013
+28/11/2027
+CHG-2027-00013
+Abonnement au logiciel de novembre · Adobe Systems Charges
+71,99
+71,99
+Validée
+CA-ESP-STU 000007
+20/11/2027
+TZ-STU-2027-000019
+Clôture du jour du 20/11/2027 · 3 ventes en espèces Caisse · espèces
+120,00
+120,00
+Validée
+BQ01 000043
+15/11/2027
+CHQ-00004
+Remise du chèque de Mme Caradec · FAC-STU-2027-000030 Banque 1
+450,00
+450,00
+Validée
+BQ01 000042
+08/11/2027
+CB-00007
+Règlement de CHG-2027-00012 · Imprimerie Lenoir Banque 1
+86,40
+86,40
+Validée
+CH 000012
+08/11/2027
+CHG-2027-00012
+Épreuves couleur · Imprimerie Lenoir Charges
+86,40
+86,40
+Validée
+BQ01 000041
+03/11/2027
+VIR-00031
+Règlement de FAC-STU-2027-000029 · Éditions du Phare Banque 1
+1 200,00
+1 200,00
+Validée
+Lignes 1 à 7 sur 7 · le livre-journal du mois se télécharge en PDF, centralisé par journal.

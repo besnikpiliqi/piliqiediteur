@@ -1,0 +1,160 @@
+Joindre des fichiers : ajouter une page à une pièce validée
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Ajouter une page » d'une pièce déjà validée : rien ne se retire après la validation.
+Ajout · les quatre fichiers validés se lisent et se téléchargent, sans « Retirer » ni « Remplacer » ; la page ajoutée garde son « Retirer » tant que la fenêtre n'est pas envoyée (achats-et-stock.md l. 30).
+Ajout · « Ajouter 1 fichier » : la page se range après les autres, sans rien recalculer (paiements-et-avoirs.md l. 95).
+D2 · une pièce compte jusqu'à dix fichiers dans leur ordre ; l'original se garde avec sa copie d'affichage ; une facture papier se range dans un PDF sans traitement de l'image (achats-et-stock.md l. 30).
+Q20.2, recommandation appliquée (a) · 10 Mo par fichier et dix fichiers par envoi, refusés dans le navigateur sans appeler le serveur (emails-audit-fichiers.md l. 95).
+Données fixes · noms de fichiers, tailles et heures inventés ; empreinte « 9f2c…a41b » inventée ; F-2027-0398 et Restaurant Le Comptoir inventés.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000088
+Facture d'achat ACH-MTR-2027-000088
+Rattacher des frais
+Modifier
+Créer un avoir fournisseur
+Joindre la pièce
+Pièce du fournisseur manquante. Joignez le PDF ou la photo de la facture reçue : votre cabinet comptable en a besoin pour la déduction de la TVA.
+Facture d'achat
+Numéro
+ACH-MTR-2027-000088
+Statut
+Validée
+Source
+Saisie manuelle
+Fournisseur
+Mobilteile Großhandel GmbH
+N° de facture du fournisseur
+F93283
+Date de la facture du fournisseur
+13/11/2027
+Validée le
+15/11/2027
+Pièce du fournisseur
+Manquante
+Saisie par
+H. Perrin
+Nature
+Acquisition intracommunautaire
+Date de livraison
+12/11/2027
+Monnaie
+Euro
+Identité du fournisseur
+Mobilteile Großhandel GmbH
+Hauptstraße 12, 80331 München · TVA DE812345674
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+Coût d'entrée
+TVA
+Total HT
+Actions
+ECO-BT
+Écouteurs Bluetooth
+Retourné : 3 sur 11 · avoir AVF-MTR-2027-000009
+11
+20,62 €
+20,62 €
+20 %
+226,82 €
+Retourner ce produit
+BAT-EXT10
+Batterie externe 10 000 mAh
+14
+14,45 €
+14,45 €
+20 %
+202,30 €
+Retourner ce produit
+SMS-A15
+Smartphone Galaxy A15 128 Go
+5
+99,50 €
+99,50 €
+20 %
+497,50 €
+Retourner ce produit
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+926,62 €
+185,32 €
+Totaux
+Total HT
+926,62 €
+Total TVA
+185,32 €
+Total TTC
+1 111,94 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+1 037,71 €
+Ajouter une page
+Pièce du fournisseur · facture d'achat F-2027-0412 · Montreuil · Croix-de-Chavaux
+Glissez vos fichiers ici ou Parcourir · Prendre une photo PDF, JPEG, PNG ou photo d'iPhone · 10 Mo au plus par fichier · dix fichiers au plus
+PDF, JPEG, PNG ou photo d'iPhone, 10 Mo au plus par fichier, dix fichiers au plus.
+La pièce est validée : ses quatre fichiers restent tels quels et ne se retirent plus. Ce que vous ajoutez se range après eux.
+1 · facture-F93283.pdf
+Accepté
+PDF · 412 Ko · reçu le 15/11/2027 à 14:02
+Télécharger
+2 · IMG_2041.jpg
+Accepté
+Copie nettoyée de IMG_2041.HEIC · reçu le 15/11/2027 à 14:03
+Télécharger
+3 · facture-F93283-page-2.jpg
+Accepté
+JPEG · 1,8 Mo · reçu le 15/11/2027 à 14:03
+Télécharger
+4 · facture-F93283-page-3.jpg
+Accepté
+JPEG · 1,5 Mo · reçu le 15/11/2027 à 14:04
+Télécharger
+5 · facture-F93283-page-4.jpg
+Accepté
+JPEG · 1,6 Mo · envoyé à 10:51, accepté
+Retirer
+Fermer Ajouter 1 fichier

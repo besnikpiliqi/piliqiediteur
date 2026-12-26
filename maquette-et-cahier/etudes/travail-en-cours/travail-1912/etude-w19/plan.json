@@ -1,0 +1,1741 @@
+{
+ "consignes": "/tmp/claude-0/s/776445562285/scratchpad/etude-w19/consignes-w19.md",
+ "sha256": "b3183338dbb21120a8ff362157496e50698cf0a0b1524acdeb1a9af7dcd014b9",
+ "base": "HEAD",
+ "lots": {
+  "W19a": {
+   "pages": {
+    "images-module-07/N7.8-ventes-a-distance-seuil-depasse.html": {
+     "facon": "claude",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.8-ventes-a-distance-seuil-depasse.html",
+     "sections": [
+      "W19a-1"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<p class=\"phrase-grise\">Toute vente à distance est refusée jusqu’au 31/12/2027.</p>",
+       "<p class=\"phrase-grise\">Toute vente à distance est refusée jusqu’au 31/12/2027, sauf inscription de la société au guichet unique (OSS).</p>",
+       "W19a-1"
+      ],
+      [
+       "texte",
+       "Toute vente à distance est refusée jusqu’au 31/12/2027.",
+       "Toute vente à distance est refusée jusqu’au 31/12/2027, sauf inscription de la société au guichet unique (OSS).",
+       "W19a-1"
+      ],
+      [
+       "html",
+       "<div style=\"margin-top:12px\"></div></section><p class=\"phrase-grise\">PILIQI additionne",
+       "<div style=\"margin-top:12px\"></div></section><section class=\"carte\"><div class=\"carte__tete\"><h2 class=\"carte__titre\">Guichet unique (OSS)</h2><span class=\"pastille pastille--neutre pastille--petite\">Pas inscrite</span></div><p style=\"margin:0 0 8px\">La société s’inscrit sur impots.gouv.fr, dans son espace professionnel ; le propriétaire note ensuite ici la date de sa demande et sa date d’effet.</p><p class=\"phrase-grise\" style=\"margin:0\">Inscrite, la société vend à distance au taux du pays du client, même sous le seuil, pour l’année de sa demande d’inscription et les deux suivantes au moins.</p><div style=\"margin-top:12px\"><a class=\"bouton bouton--principal\" href=\"#\">Noter l’inscription</a></div></section><p class=\"phrase-grise\">PILIQI additionne",
+       "W19a-1"
+      ],
+      [
+       "ajout",
+       "Pas inscrite",
+       "W19a-1"
+      ],
+      [
+       "ajout",
+       "Noter l’inscription",
+       "W19a-1"
+      ],
+      [
+       "html",
+       "déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.</p>",
+       "déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.</p>",
+       "W19a-1"
+      ],
+      [
+       "texte",
+       "déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.",
+       "déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.",
+       "W19a-1"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · « Toute vente à distance est refusée jusqu’au 31/12/2027. » → « …, sauf inscription de la société au guichet unique (OSS). » : de la date d’effet de l’inscription, la vente à distance n’est plus refusée pour le seuil et se taxe au taux du pays du client ; le cumul reste montré (guichet-unique-oss.md l. 22 et l. 23 ; territoires-et-ventes-hors-de-france.md l. 71).</li>",
+      "<li><b>Ajout</b> · carte « Guichet unique (OSS) », « Pas inscrite » : la société s’inscrit sur impots.gouv.fr, jamais par PILIQI ; « Noter l’inscription » ne se montre qu’au propriétaire ; la carte est sur la page dans chacun de ses états, seuil dépassé ou non, une société pouvant s’inscrire sous le seuil (guichet-unique-oss.md l. 20, l. 22 et l. 86).</li>",
+      "<li><b>Changé</b> · « …, que PILIQI ne dépose pas. » → « … : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr. » ; la limite connue « guichet unique OSS des ventes à distance » ne vaut plus, hors le régime hors Union, le régime de l’importation (IOSS) et l’immatriculation dans un autre pays de l’Union (guichet-unique-oss.md l. 17 et l. 58 ; activites-et-limites.md l. 54).</li>"
+     ],
+     "bande_base": 5
+    },
+    "images-module-07/N7.8-ventes-a-distance-noter-l-inscription.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.8-ventes-a-distance-seuil-depasse.html",
+     "titre": "Ventes à distance dans l’Union · noter l’inscription au guichet unique",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.8-ventes-a-distance-seuil-depasse.html",
+     "sections": [
+      "W19a-2"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<p class=\"phrase-grise\">Toute vente à distance est refusée jusqu’au 31/12/2027.</p>",
+       "<p class=\"phrase-grise\">Toute vente à distance est refusée jusqu’au 31/12/2027, sauf inscription de la société au guichet unique (OSS).</p>",
+       "W19a-2"
+      ],
+      [
+       "texte",
+       "Toute vente à distance est refusée jusqu’au 31/12/2027.",
+       "Toute vente à distance est refusée jusqu’au 31/12/2027, sauf inscription de la société au guichet unique (OSS).",
+       "W19a-2"
+      ],
+      [
+       "html",
+       "<div style=\"margin-top:12px\"></div></section><p class=\"phrase-grise\">PILIQI additionne",
+       "<div style=\"margin-top:12px\"></div></section><section class=\"carte\"><div class=\"carte__tete\"><h2 class=\"carte__titre\">Guichet unique (OSS)</h2><span class=\"pastille pastille--neutre pastille--petite\">Pas inscrite</span></div><p style=\"margin:0 0 8px\">La société s’inscrit sur impots.gouv.fr, dans son espace professionnel ; le propriétaire note ensuite ici la date de sa demande et sa date d’effet.</p><p class=\"phrase-grise\" style=\"margin:0\">Inscrite, la société vend à distance au taux du pays du client, même sous le seuil, pour l’année de sa demande d’inscription et les deux suivantes au moins.</p><div style=\"margin-top:12px\"><a class=\"bouton bouton--principal\" href=\"#\">Noter l’inscription</a></div></section><p class=\"phrase-grise\">PILIQI additionne",
+       "W19a-2"
+      ],
+      [
+       "ajout",
+       "Pas inscrite",
+       "W19a-2"
+      ],
+      [
+       "ajout",
+       "Noter l’inscription",
+       "W19a-2"
+      ],
+      [
+       "html",
+       "déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.</p>",
+       "déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.</p>",
+       "W19a-2"
+      ],
+      [
+       "texte",
+       "déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.",
+       "déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.",
+       "W19a-2"
+      ],
+      [
+       "html",
+       "</main></div></div></body>",
+       "</main></div><div class=\"voile voile--centre\"><section class=\"fenetre\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"titre-fenetre\"><div class=\"fenetre__tete\"><span class=\"fenetre__icone\"><svg class=\"i\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"/></svg></span><div class=\"fenetre__titres\"><h2 class=\"fenetre__titre\" id=\"titre-fenetre\">Noter l’inscription au guichet unique</h2><p class=\"fenetre__sous-titre\">La société s’inscrit sur impots.gouv.fr ; son inscription se note ici, et ne s’efface jamais.</p></div><button type=\"button\" class=\"bouton-fermer\" aria-label=\"Fermer\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18 18 6M6 6l12 12\"/></svg></button></div><div class=\"fenetre__corps\"><div class=\"lectures\"><div class=\"lecture\"><span class=\"lecture__libelle\">Société</span><span class=\"lecture__valeur\">SAS Mobile Express</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Numéro de TVA</span><span class=\"lecture__valeur\">FR07005569900</span></div></div><div class=\"grille-champs\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-demande\">Date de la demande</label><input class=\"champ__saisie\" id=\"oss-demande\" name=\"oss-demande\" type=\"text\" value=\"08/01/2027\"></div><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-effet\">Date d’effet</label><select class=\"champ__saisie champ__saisie--liste\" id=\"oss-effet\" name=\"oss-effet\" aria-describedby=\"oss-effet-aide\"><option selected>01/04/2027, premier jour du trimestre qui suit la demande</option><option>Jour de la première vente au guichet</option></select><p class=\"champ__aide\" id=\"oss-effet-aide\">Le premier jour du trimestre qui suit votre demande, ou le jour de votre première vente au guichet si vous avez demandé l’inscription au plus tard le 10 du mois suivant.</p></div></div><div class=\"alerte alerte--info\" role=\"status\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5.25M12 7.75h.01\" stroke-width=\"2\"/></svg><div class=\"alerte__texte\"><p>Dès le 01/04/2027, toute vente à distance de la société se taxe au taux du pays du client, même sous le seuil, jusqu’au 31/12/2029 au moins.</p></div></div><div class=\"confirmation\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z\"/></svg><div class=\"confirmation__corps\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"confirmation\">Code de votre application d’authentification</label><input class=\"champ__saisie champ__saisie--chiffres\" id=\"confirmation\" name=\"confirmation\" type=\"text\" value=\"482 913\" inputmode=\"numeric\" placeholder=\"000 000\" aria-describedby=\"confirmation-aide\"><p class=\"champ__aide\" id=\"confirmation-aide\">Confirmez l’enregistrement avec le code à 6 chiffres.</p></div></div></div></div><div class=\"fenetre__pied\"><a class=\"bouton bouton--secondaire\" href=\"#\">Annuler</a><a class=\"bouton bouton--principal\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m4.5 12.75 6 6 9-13.5\"/></svg>Noter l’inscription</a></div></section></div></div></body>",
+       "W19a-2"
+      ],
+      [
+       "ajout",
+       "Noter l’inscription au guichet unique",
+       "W19a-2"
+      ],
+      [
+       "ajout",
+       "Dès le 01/04/2027, toute vente à distance de la société se taxe au taux du pays du client, même sous le seuil, jusqu’au 31/12/2029 au moins.",
+       "W19a-2"
+      ],
+      [
+       "html",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}.lecture{display:grid;gap:2px;min-width:0}.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}",
+       "W19a-2"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.8 · fenêtre « Noter l’inscription au guichet unique », ouverte par « Noter l’inscription », au propriétaire seul : la date de la demande et la date d’effet, avec le code à 6 chiffres ; la note porte son jeton, s’inscrit au journal d’audit de la société et au journal des événements de chaque établissement de la métropole et de la Corse, et ne s’efface jamais (guichet-unique-oss.md l. 20).</li>",
+      "<li><b>Ajout</b> · la date d’effet est le premier jour du trimestre civil qui suit la demande, ou le jour de la première vente au guichet quand la demande est faite au plus tard le 10 du mois qui suit cette vente ; toute autre date est refusée par le message de la règle (guichet-unique-oss.md l. 21).</li>",
+      "<li><b>Ajout</b> · l’inscription vaut renonciation à la qualité de petit vendeur à distance, pour l’année de la demande d’inscription et les deux années civiles suivantes, puis de deux ans en deux ans sauf dénonciation : de sa date d’effet, la vente se taxe au taux du pays du client, même sous le seuil ; une note faite par erreur s’annule, avec son motif, tant qu’aucune ligne n’a été taxée au guichet (guichet-unique-oss.md l. 22 et l. 25).</li>",
+      "<li><b>Données fixes</b> · vue le 08/01/2027, jour de la validation de SAS Mobile Express et de la case cochée pour 2026 : demande du 08/01/2027, date d’effet le 01/04/2027 ; numéro de TVA FR07005569900 (donnees-fixes-des-images.md l. 111 et l. 142).</li>",
+      "<li><b>Repris</b> · la page de N7.8-ventes-a-distance-seuil-depasse, avec les changements de W19a-1, sous la fenêtre ; la forme de la fenêtre, de N10.1-noter-une-ca3-tva-due.</li>"
+     ]
+    },
+    "images-module-07/N7.8-ventes-a-distance-inscrite-au-guichet-unique.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.8-ventes-a-distance-seuil-depasse.html",
+     "titre": "Ventes à distance dans l’Union · inscrite au guichet unique",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.8-ventes-a-distance-seuil-depasse.html",
+     "sections": [
+      "W19a-3"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<p class=\"phrase-grise\">Toute vente à distance est refusée jusqu’au 31/12/2027.</p>",
+       "<p class=\"phrase-grise\">Seuil dépassé en 2026 : la société vend à distance par le guichet unique (OSS).</p>",
+       "W19a-3"
+      ],
+      [
+       "retire",
+       [
+        "Toute vente à distance est refusée jusqu’au 31/12/2027."
+       ],
+       "W19a-3"
+      ],
+      [
+       "ajout",
+       "Seuil dépassé en 2026 : la société vend à distance par le guichet unique (OSS).",
+       "W19a-3"
+      ],
+      [
+       "html",
+       "<p class=\"chiffre__valeur\" style=\"margin:0\">0,00 € <span class=\"phrase-grise\" style=\"display:inline\">HT</span></p><div class=\"jauge jauge--ok\" role=\"img\" aria-label=\"0,00 € sur 10 000,00 € HT\"><div class=\"jauge__rempli\" style=\"width:0%\"></div>",
+       "<p class=\"chiffre__valeur\" style=\"margin:0\">5 345,00 € <span class=\"phrase-grise\" style=\"display:inline\">HT</span></p><div class=\"jauge jauge--ok\" role=\"img\" aria-label=\"5 345,00 € sur 10 000,00 € HT\"><div class=\"jauge__rempli\" style=\"width:53%\"></div>",
+       "W19a-3"
+      ],
+      [
+       "html",
+       "<p class=\"phrase-grise\">Aucune vente à distance depuis le 1er janvier.</p>",
+       "<p class=\"phrase-grise\">Sous le seuil de 10 000 € : inscrite, la société vend quand même au taux du pays du client.</p>",
+       "W19a-3"
+      ],
+      [
+       "texte",
+       "Aucune vente à distance depuis le 1er janvier.",
+       "Sous le seuil de 10 000 € : inscrite, la société vend quand même au taux du pays du client.",
+       "W19a-3"
+      ],
+      [
+       "html",
+       "<input type=\"checkbox\" checked>",
+       "<input type=\"checkbox\" checked disabled>",
+       "W19a-3"
+      ],
+      [
+       "html",
+       "pour l’année 2026.</p><div style=\"margin-top:12px\"></div></section><p class=\"phrase-grise\">PILIQI additionne",
+       "pour l’année 2026.</p><p class=\"phrase-grise\" style=\"margin:8px 0 0\">Tant que la société est inscrite au guichet unique, la case ne se demande plus.</p></section><section class=\"carte\"><div class=\"carte__tete\"><h2 class=\"carte__titre\">Guichet unique (OSS)</h2><span class=\"pastille pastille--ok pastille--petite\">Inscrite</span></div><div class=\"lectures\"><div class=\"lecture\"><span class=\"lecture__libelle\">Date d’effet</span><span class=\"lecture__valeur\">01/04/2027</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Demande</span><span class=\"lecture__valeur\">08/01/2027</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Notée</span><span class=\"lecture__valeur\">le 08/01/2027 par S. Haddad</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Numéro de TVA</span><span class=\"lecture__valeur\">FR07005569900</span></div></div><p class=\"phrase-grise\" style=\"margin:12px 0 0\">La société vend à distance au taux du pays du client ; PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.</p><div class=\"ligne-etat\" style=\"margin-top:12px\"><a class=\"bouton bouton--secondaire\" href=\"#\">Déclarations du guichet unique</a><a class=\"bouton bouton--secondaire\" href=\"#\">Noter la fin de l’inscription</a></div></section><p class=\"phrase-grise\">PILIQI additionne",
+       "W19a-3"
+      ],
+      [
+       "ajout",
+       "Tant que la société est inscrite au guichet unique, la case ne se demande plus.",
+       "W19a-3"
+      ],
+      [
+       "ajout",
+       "le 08/01/2027 par S. Haddad",
+       "W19a-3"
+      ],
+      [
+       "ajout",
+       "Noter la fin de l’inscription",
+       "W19a-3"
+      ],
+      [
+       "html",
+       "déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.</p>",
+       "déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.</p>",
+       "W19a-3"
+      ],
+      [
+       "texte",
+       "déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.",
+       "déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.",
+       "W19a-3"
+      ],
+      [
+       "html",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}.lecture{display:grid;gap:2px;min-width:0}.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}",
+       "W19a-3"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.8 · la société inscrite au guichet unique depuis le 01/04/2027 : la carte « Guichet unique (OSS) » dit « Inscrite », la date d’effet, la demande, qui l’a notée et quand, et le numéro de TVA ; « Déclarations du guichet unique » mène à la page des déclarations (guichet-unique-oss.md l. 20, l. 86 et l. 90).</li>",
+      "<li><b>Changé</b> · de la date d’effet, la vente à distance n’est plus refusée pour le seuil, même dépassé l’année précédente : la phrase du refus de 2026 part ; le cumul de 2027 reste montré, sous le seuil, et la société vend quand même au taux du pays du client (guichet-unique-oss.md l. 22 et l. 23).</li>",
+      "<li><b>Changé</b> · la case du dépassement ne se demande plus tant que dure l’inscription ; celle cochée le 08/01/2027 reste lisible, sans geste (guichet-unique-oss.md l. 23, QW19-4 ; territoires-et-ventes-hors-de-france.md l. 71).</li>",
+      "<li><b>Ajout</b> · « Noter la fin de l’inscription » ne se montre qu’au propriétaire ; les autres lecteurs de la page « TVA » lisent la carte sans geste (guichet-unique-oss.md l. 28 et l. 86).</li>",
+      "<li><b>Données fixes</b> · vue le 03/12/2027 : 5 345,00 € de ventes à distance en 2027, dont 2 225,00 € au 3e trimestre et 3 120,00 € depuis le 1er octobre ; inscription notée le 08/01/2027 par S. Haddad, propriétaire.</li>",
+      "<li><b>Repris</b> · la page de N7.8-ventes-a-distance-seuil-depasse ; les règles CSS des lectures, de N10.1-noter-une-ca3-tva-due.</li>"
+     ]
+    },
+    "images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.8-ventes-a-distance-seuil-depasse.html",
+     "titre": "Ventes à distance dans l’Union · noter la fin de l’inscription",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.8-ventes-a-distance-seuil-depasse.html",
+     "sections": [
+      "W19a-4"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<p class=\"phrase-grise\">Toute vente à distance est refusée jusqu’au 31/12/2027.</p>",
+       "<p class=\"phrase-grise\">Seuil dépassé en 2026 : la société vend à distance par le guichet unique (OSS).</p>",
+       "W19a-4"
+      ],
+      [
+       "retire",
+       [
+        "Toute vente à distance est refusée jusqu’au 31/12/2027."
+       ],
+       "W19a-4"
+      ],
+      [
+       "ajout",
+       "Seuil dépassé en 2026 : la société vend à distance par le guichet unique (OSS).",
+       "W19a-4"
+      ],
+      [
+       "html",
+       "<p class=\"chiffre__valeur\" style=\"margin:0\">0,00 € <span class=\"phrase-grise\" style=\"display:inline\">HT</span></p><div class=\"jauge jauge--ok\" role=\"img\" aria-label=\"0,00 € sur 10 000,00 € HT\"><div class=\"jauge__rempli\" style=\"width:0%\"></div>",
+       "<p class=\"chiffre__valeur\" style=\"margin:0\">5 345,00 € <span class=\"phrase-grise\" style=\"display:inline\">HT</span></p><div class=\"jauge jauge--ok\" role=\"img\" aria-label=\"5 345,00 € sur 10 000,00 € HT\"><div class=\"jauge__rempli\" style=\"width:53%\"></div>",
+       "W19a-4"
+      ],
+      [
+       "html",
+       "<p class=\"phrase-grise\">Aucune vente à distance depuis le 1er janvier.</p>",
+       "<p class=\"phrase-grise\">Sous le seuil de 10 000 € : inscrite, la société vend quand même au taux du pays du client.</p>",
+       "W19a-4"
+      ],
+      [
+       "texte",
+       "Aucune vente à distance depuis le 1er janvier.",
+       "Sous le seuil de 10 000 € : inscrite, la société vend quand même au taux du pays du client.",
+       "W19a-4"
+      ],
+      [
+       "html",
+       "<input type=\"checkbox\" checked>",
+       "<input type=\"checkbox\" checked disabled>",
+       "W19a-4"
+      ],
+      [
+       "html",
+       "pour l’année 2026.</p><div style=\"margin-top:12px\"></div></section><p class=\"phrase-grise\">PILIQI additionne",
+       "pour l’année 2026.</p><p class=\"phrase-grise\" style=\"margin:8px 0 0\">Tant que la société est inscrite au guichet unique, la case ne se demande plus.</p></section><section class=\"carte\"><div class=\"carte__tete\"><h2 class=\"carte__titre\">Guichet unique (OSS)</h2><span class=\"pastille pastille--ok pastille--petite\">Inscrite</span></div><div class=\"lectures\"><div class=\"lecture\"><span class=\"lecture__libelle\">Date d’effet</span><span class=\"lecture__valeur\">01/04/2027</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Demande</span><span class=\"lecture__valeur\">08/01/2027</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Notée</span><span class=\"lecture__valeur\">le 08/01/2027 par S. Haddad</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Numéro de TVA</span><span class=\"lecture__valeur\">FR07005569900</span></div></div><p class=\"phrase-grise\" style=\"margin:12px 0 0\">La société vend à distance au taux du pays du client ; PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.</p><div class=\"ligne-etat\" style=\"margin-top:12px\"><a class=\"bouton bouton--secondaire\" href=\"#\">Déclarations du guichet unique</a><a class=\"bouton bouton--secondaire\" href=\"#\">Noter la fin de l’inscription</a></div></section><p class=\"phrase-grise\">PILIQI additionne",
+       "W19a-4"
+      ],
+      [
+       "ajout",
+       "Tant que la société est inscrite au guichet unique, la case ne se demande plus.",
+       "W19a-4"
+      ],
+      [
+       "ajout",
+       "le 08/01/2027 par S. Haddad",
+       "W19a-4"
+      ],
+      [
+       "ajout",
+       "Noter la fin de l’inscription",
+       "W19a-4"
+      ],
+      [
+       "html",
+       "déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.</p>",
+       "déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.</p>",
+       "W19a-4"
+      ],
+      [
+       "texte",
+       "déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.",
+       "déclarée par le guichet unique (OSS) : PILIQI prépare la déclaration de chaque trimestre, que la société dépose sur impots.gouv.fr.",
+       "W19a-4"
+      ],
+      [
+       "html",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}.lecture{display:grid;gap:2px;min-width:0}.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}",
+       "W19a-4"
+      ],
+      [
+       "html",
+       "</main></div></div></body>",
+       "</main></div><div class=\"voile voile--centre\"><section class=\"fenetre\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"titre-fenetre\"><div class=\"fenetre__tete\"><span class=\"fenetre__icone\"><svg class=\"i\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"/></svg></span><div class=\"fenetre__titres\"><h2 class=\"fenetre__titre\" id=\"titre-fenetre\">Noter la fin de l’inscription</h2><p class=\"fenetre__sous-titre\">La sortie se demande sur impots.gouv.fr ; la fin de l’inscription se note ici, et ne s’efface jamais.</p></div><button type=\"button\" class=\"bouton-fermer\" aria-label=\"Fermer\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18 18 6M6 6l12 12\"/></svg></button></div><div class=\"fenetre__corps\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-motif\">Motif</label><select class=\"champ__saisie champ__saisie--liste\" id=\"oss-motif\" name=\"oss-motif\" aria-describedby=\"oss-motif-aide\"><option selected>Sortie demandée</option><option>Exclusion par l’administration</option></select><p class=\"champ__aide\" id=\"oss-motif-aide\">Une sortie se demande au moins 15 jours avant la fin d’un trimestre.</p></div><div class=\"grille-champs\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-fin-demande\">Date de la demande</label><input class=\"champ__saisie\" id=\"oss-fin-demande\" name=\"oss-fin-demande\" type=\"text\" value=\"03/12/2027\"></div><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-fin-effet\">Date d’effet</label><input class=\"champ__saisie\" id=\"oss-fin-effet\" name=\"oss-fin-effet\" type=\"text\" value=\"01/01/2028\" aria-describedby=\"oss-fin-effet-aide\"><p class=\"champ__aide\" id=\"oss-fin-effet-aide\">Toujours le premier jour d’un trimestre civil.</p></div></div><div class=\"alerte alerte--info\" role=\"status\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 11v5.25M12 7.75h.01\" stroke-width=\"2\"/></svg><div class=\"alerte__texte\"><p>Dès le 01/01/2028, la vente à distance ne se fait plus dans PILIQI : l’option de l’inscription court jusqu’au 31/12/2029 au moins, puis de deux ans en deux ans sauf dénonciation. La déclaration du 4e trimestre 2027 reste due.</p></div></div><div class=\"confirmation\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z\"/></svg><div class=\"confirmation__corps\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"confirmation\">Code de votre application d’authentification</label><input class=\"champ__saisie champ__saisie--chiffres\" id=\"confirmation\" name=\"confirmation\" type=\"text\" value=\"482 913\" inputmode=\"numeric\" placeholder=\"000 000\" aria-describedby=\"confirmation-aide\"><p class=\"champ__aide\" id=\"confirmation-aide\">Confirmez l’enregistrement avec le code à 6 chiffres.</p></div></div></div></div><div class=\"fenetre__pied\"><a class=\"bouton bouton--secondaire\" href=\"#\">Annuler</a><a class=\"bouton bouton--principal\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m4.5 12.75 6 6 9-13.5\"/></svg>Noter la fin</a></div></section></div></div></body>",
+       "W19a-4"
+      ],
+      [
+       "ajout",
+       "Noter la fin de l’inscription",
+       "W19a-4"
+      ],
+      [
+       "ajout",
+       "Une sortie se demande au moins 15 jours avant la fin d’un trimestre.",
+       "W19a-4"
+      ],
+      [
+       "ajout",
+       "Dès le 01/01/2028, la vente à distance ne se fait plus dans PILIQI : l’option de l’inscription court jusqu’au 31/12/2029 au moins, puis de deux ans en deux ans sauf dénonciation. La déclaration du 4e trimestre 2027 reste due.",
+       "W19a-4"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.8 · fenêtre « Noter la fin de l’inscription », ouverte par son bouton, au propriétaire seul : le motif, « Sortie demandée » ou « Exclusion par l’administration », la date de la demande et la date d’effet, toujours le premier jour d’un trimestre civil, avec le code à 6 chiffres ; la note porte son jeton et ne s’efface jamais (guichet-unique-oss.md l. 20 et l. 28).</li>",
+      "<li><b>Ajout</b> · après la fin, la vente à distance est refusée par « La société n’est plus inscrite au guichet unique (OSS) : cette vente à distance ne peut pas se faire dans PILIQI. » ; l’option de l’inscription court encore, et PILIQI ne note pas sa dénonciation ; une nouvelle inscription notée lève le refus ; la déclaration du dernier trimestre inscrit reste due (guichet-unique-oss.md l. 22, l. 29 et l. 31, QW19-7).</li>",
+      "<li><b>Ajout</b> · une exclusion pour manquements répétés porte en plus la date jusqu’à laquelle la société ne peut se réinscrire, deux ans après son effet ; PILIQI refuse d’ici là toute nouvelle note d’inscription (guichet-unique-oss.md l. 30).</li>",
+      "<li><b>Données fixes</b> · vue le 03/12/2027 : sortie demandée sur impots.gouv.fr le 03/12/2027, plus de 15 jours avant la fin du 4e trimestre, effet le 01/01/2028 ; inscription du 01/04/2027, option jusqu’au 31/12/2029 au moins, l’année de la demande d’inscription et les deux suivantes.</li>",
+      "<li><b>Repris</b> · la page de la société inscrite, celle de W19a-3, sous la fenêtre ; la forme de la fenêtre, de N10.1-noter-une-ca3-tva-due.</li>"
+     ]
+    },
+    "images-module-07/N7.14-creer-facture-vente-a-distance-taux-du-pays.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+     "titre": "Créer Facture · vente à distance au taux de la Belgique",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+     "sections": [
+      "W19a-5"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<span>Atelier Mobile Bruxelles SRL</span>",
+       "<span>J. Peeters</span>",
+       "W19a-5"
+      ],
+      [
+       "retire",
+       [
+        "Atelier Mobile Bruxelles SRL"
+       ],
+       "W19a-5"
+      ],
+      [
+       "html",
+       "<option selected=\"\" value=\"livraison_intracommunautaire\">Livraison intracommunautaire à un professionnel</option>",
+       "<option value=\"livraison_intracommunautaire\">Livraison intracommunautaire à un professionnel</option><option selected=\"\" value=\"vente_a_distance_ue\">Vente à distance dans l’Union</option>",
+       "W19a-5"
+      ],
+      [
+       "html",
+       "name=\"liv_adr\" type=\"text\" value=\"Rue Haute 120\"/>",
+       "name=\"liv_adr\" type=\"text\" value=\"Rue de la Station 14\"/>",
+       "W19a-5"
+      ],
+      [
+       "html",
+       "name=\"liv_cp\" type=\"text\" value=\"1000\"/>",
+       "name=\"liv_cp\" type=\"text\" value=\"4000\"/>",
+       "W19a-5"
+      ],
+      [
+       "html",
+       "name=\"liv_ville\" type=\"text\" value=\"Bruxelles\"/>",
+       "name=\"liv_ville\" type=\"text\" value=\"Liège\"/>",
+       "W19a-5"
+      ],
+      [
+       "html",
+       "<input name=\"liv_tr\" type=\"radio\" value=\"etablissement\"/>",
+       "<input checked=\"\" name=\"liv_tr\" type=\"radio\" value=\"etablissement\"/>",
+       "W19a-5"
+      ],
+      [
+       "html",
+       "<input checked=\"\" name=\"liv_tr\" type=\"radio\" value=\"acquereur\"/>",
+       "<input name=\"liv_tr\" type=\"radio\" value=\"acquereur\"/>",
+       "W19a-5"
+      ],
+      [
+       "html",
+       "<span class=\"hp\">Mention : « Exonération de TVA, article 262 ter I du CGI ». Des biens livrés dans un autre État membre à un professionnel dont le n° de TVA de cet État est valide sur VIES le jour de l’émission, avec l’adresse et la date de livraison.</span>",
+       "<span class=\"hp\">Des biens expédiés par l’établissement ou pour son compte à un particulier d’un autre pays de l’Union. La société est inscrite au guichet unique (OSS) : la TVA est celle du pays du client.</span>",
+       "W19a-5"
+      ],
+      [
+       "ajout",
+       "La société est inscrite au guichet unique (OSS) : la TVA est celle du pays du client.",
+       "W19a-5"
+      ],
+      [
+       "html",
+       "<ul class=\"pv-rep\" data-repeteur=\"fact:new\"></ul>",
+       "<ul class=\"pv-rep\" data-repeteur=\"fact:new\"><li class=\"pv-item\" data-ligne=\"0\"><div class=\"pv-item-h\"><span class=\"pv-lab\">Produit</span><span class=\"pv-sp\"></span></div><div class=\"pv-grid\"><div class=\"fi-fld pv-c\" style=\"--span:4\"><span class=\"lb\">Produit</span><span class=\"fi-in dis\"><input disabled=\"\" type=\"text\" value=\"Écouteurs Bluetooth\"/></span><span class=\"hp\">ECO-BT</span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">Quantité<sup aria-hidden=\"true\">*</sup></span><span class=\"fi-in\"><input aria-label=\"Quantité\" type=\"number\" value=\"1\"/></span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">PU HT</span><span class=\"fi-in dis\"><input disabled=\"\" type=\"number\" value=\"33.25\"/></span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">PU TTC<sup aria-hidden=\"true\">*</sup></span><span class=\"fi-in\"><input aria-label=\"PU TTC\" type=\"number\" value=\"40.23\"/></span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">TVA %</span><span class=\"fi-in\"><select aria-label=\"TVA %\"><option selected=\"\">21 %</option><option>12 %</option><option>6 %</option><option>0 %</option></select></span><span class=\"hp\">Taux de la Belgique</span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">Remise %</span><span class=\"fi-in\"><input type=\"number\" value=\"0\"/></span></div></div></li><li class=\"pv-item\" data-ligne=\"1\"><div class=\"pv-item-h\"><span class=\"pv-lab\">Produit</span><span class=\"pv-sp\"></span></div><div class=\"pv-grid\"><div class=\"fi-fld pv-c\" style=\"--span:4\"><span class=\"lb\">Produit</span><span class=\"fi-in dis\"><input disabled=\"\" type=\"text\" value=\"Coque silicone iPhone 15\"/></span><span class=\"hp\">COQ-IP15</span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">Quantité<sup aria-hidden=\"true\">*</sup></span><span class=\"fi-in\"><input aria-label=\"Quantité\" type=\"number\" value=\"1\"/></span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">PU HT</span><span class=\"fi-in dis\"><input disabled=\"\" type=\"number\" value=\"16.58\"/></span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">PU TTC<sup aria-hidden=\"true\">*</sup></span><span class=\"fi-in\"><input aria-label=\"PU TTC\" type=\"number\" value=\"20.06\"/></span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">TVA %</span><span class=\"fi-in\"><select aria-label=\"TVA %\"><option selected=\"\">21 %</option><option>12 %</option><option>6 %</option><option>0 %</option></select></span><span class=\"hp\">Taux de la Belgique</span></div><div class=\"fi-fld pv-c\" style=\"--span:1\"><span class=\"lb\">Remise %</span><span class=\"fi-in\"><input type=\"number\" value=\"0\"/></span></div></div></li></ul>",
+       "W19a-5"
+      ],
+      [
+       "ajout",
+       "ECO-BT",
+       "W19a-5"
+      ],
+      [
+       "ajout",
+       "COQ-IP15",
+       "W19a-5"
+      ],
+      [
+       "ajout",
+       "Taux de la Belgique",
+       "W19a-5"
+      ],
+      [
+       "texte",
+       "Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €",
+       "Total HT 49,83 € · TVA 10,46 € · Total TTC 60,29 €",
+       "W19a-5"
+      ],
+      [
+       "html",
+       "<div class=\"fi-ro\">Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €</div>",
+       "<div class=\"fi-ro\">Total HT 49,83 € · TVA 10,46 € · Total TTC 60,29 €</div>",
+       "W19a-5"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.14 · « Créer Facture » d’une vente à distance dans l’Union, la société inscrite au guichet unique : nature « Vente à distance dans l’Union », biens expédiés par l’établissement à un particulier de Belgique ; chaque ligne propose les taux de la Belgique en vigueur à la date de l’opération, son taux normal, 21 %, choisi d’office, que l’établissement change ; la ligne garde le taux choisi (guichet-unique-oss.md l. 15, l. 35 et l. 44).</li>",
+      "<li><b>Ajout</b> · le prix hors taxe de la vente en France se garde : Écouteurs Bluetooth, 39,90 € TTC en France, PU HT 33,25 €, PU TTC 40,23 € à 21 % ; Coque silicone iPhone 15, 19,90 € TTC en France, PU HT 16,58 €, PU TTC 20,06 € ; la ligne se calcule ensuite comme toute ligne (guichet-unique-oss.md l. 39 et l. 40, QW19-5).</li>",
+      "<li><b>Ajout</b> · les taux de chaque pays viennent d’un référentiel du site, lu dans la base TEDB de la Commission européenne ; un pays sans taux en vigueur connu à cette date refuse la vente : « Les taux de TVA de [pays] à cette date ne sont pas encore dans PILIQI : écrivez à l’éditeur. » (guichet-unique-oss.md l. 34 et l. 36, QW19-1).</li>",
+      "<li><b>Ajout</b> · l’établissement ne voit que ses lignes, leur taux et leur pays, jamais un cumul, une déclaration ni l’inscription (guichet-unique-oss.md l. 86).</li>",
+      "<li><b>Données fixes</b> · vue le 01/12/2027 par H. Perrin, à Montreuil · Croix-de-Chavaux ; client J. Peeters, particulier, Rue de la Station 14, 4000 Liège (Belgique), inventé ; taux de la Belgique de la base TEDB, relus le 20/12/2026 : 21 %, 12 %, 6 % et 0 %.</li>",
+      "<li><b>Repris</b> · la page « Créer Facture » de F7.2-creer-facture-pays-ou-territoire, ses champs de livraison et ses boutons ; la forme d’une ligne, de images-module-08/E8.3-facture-meuble.</li>"
+     ]
+    },
+    "images-module-07/N7.14-creer-facture-vente-a-distance-refusee.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+     "titre": "Créer Facture · vente à distance refusée",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/F7.2-creer-facture-pays-ou-territoire.html",
+     "sections": [
+      "W19a-6"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<span>Atelier Mobile Bruxelles SRL</span>",
+       "<span>J. Peeters</span>",
+       "W19a-6"
+      ],
+      [
+       "retire",
+       [
+        "Atelier Mobile Bruxelles SRL"
+       ],
+       "W19a-6"
+      ],
+      [
+       "html",
+       "<option selected=\"\" value=\"livraison_intracommunautaire\">Livraison intracommunautaire à un professionnel</option>",
+       "<option value=\"livraison_intracommunautaire\">Livraison intracommunautaire à un professionnel</option><option selected=\"\" value=\"vente_a_distance_ue\">Vente à distance dans l’Union</option>",
+       "W19a-6"
+      ],
+      [
+       "html",
+       "name=\"liv_adr\" type=\"text\" value=\"Rue Haute 120\"/>",
+       "name=\"liv_adr\" type=\"text\" value=\"Rue de la Station 14\"/>",
+       "W19a-6"
+      ],
+      [
+       "html",
+       "name=\"liv_cp\" type=\"text\" value=\"1000\"/>",
+       "name=\"liv_cp\" type=\"text\" value=\"4000\"/>",
+       "W19a-6"
+      ],
+      [
+       "html",
+       "name=\"liv_ville\" type=\"text\" value=\"Bruxelles\"/>",
+       "name=\"liv_ville\" type=\"text\" value=\"Liège\"/>",
+       "W19a-6"
+      ],
+      [
+       "html",
+       "<input name=\"liv_tr\" type=\"radio\" value=\"etablissement\"/>",
+       "<input checked=\"\" name=\"liv_tr\" type=\"radio\" value=\"etablissement\"/>",
+       "W19a-6"
+      ],
+      [
+       "html",
+       "<input checked=\"\" name=\"liv_tr\" type=\"radio\" value=\"acquereur\"/>",
+       "<input name=\"liv_tr\" type=\"radio\" value=\"acquereur\"/>",
+       "W19a-6"
+      ],
+      [
+       "html",
+       "<span class=\"hp\">Mention : « Exonération de TVA, article 262 ter I du CGI ». Des biens livrés dans un autre État membre à un professionnel dont le n° de TVA de cet État est valide sur VIES le jour de l’émission, avec l’adresse et la date de livraison.</span>",
+       "<span class=\"hp\">Des biens expédiés par l’établissement ou pour son compte à un particulier d’un autre pays de l’Union : TVA française tant que la société reste sous le seuil de 10 000 € HT des ventes à distance, TVA du pays du client au-delà.</span>",
+       "W19a-6"
+      ],
+      [
+       "html",
+       "<form class=\"fi-form pg-stack\" data-f=\"pvcree\" novalidate=\"\"><input name=\"kind\" type=\"hidden\" value=\"facture\"/>",
+       "<form class=\"fi-form pg-stack\" data-f=\"pvcree\" novalidate=\"\"><input name=\"kind\" type=\"hidden\" value=\"facture\"/><div class=\"alerte alerte--danger\" role=\"alert\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7.5v5.25M12 16.25h.01\" stroke-width=\"2\"/></svg><div class=\"alerte__texte\"><p>La société a dépassé le seuil des ventes à distance dans l’Union : cette vente se taxe dans le pays du client, par le guichet unique (OSS). Le propriétaire doit inscrire la société sur impots.gouv.fr, puis le noter dans PILIQI.</p></div></div>",
+       "W19a-6"
+      ],
+      [
+       "ajout",
+       "La société a dépassé le seuil des ventes à distance dans l’Union : cette vente se taxe dans le pays du client, par le guichet unique (OSS). Le propriétaire doit inscrire la société sur impots.gouv.fr, puis le noter dans PILIQI.",
+       "W19a-6"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.14 · « Créer Facture » d’une vente à distance refusée : la société a dépassé le seuil et n’est pas inscrite au guichet unique ; dans l’établissement, le refus ne donne ni montant ni autre établissement (guichet-unique-oss.md l. 87 ; territoires-et-ventes-hors-de-france.md l. 71 et l. 74).</li>",
+      "<li><b>Ajout</b> · l’alerte se lit en tête du formulaire ; dès que l’inscription est notée, de sa date d’effet, la même vente se fait au taux du pays du client (guichet-unique-oss.md l. 23 et l. 87).</li>",
+      "<li><b>Données fixes</b> · SAS Mobile Express pas inscrite au guichet unique, seuil dépassé en 2026, comme N7.8-ventes-a-distance-seuil-depasse ; client J. Peeters, particulier de Liège (Belgique), inventé.</li>",
+      "<li><b>Repris</b> · la page « Créer Facture » de F7.2-creer-facture-pays-ou-territoire.</li>"
+     ]
+    },
+    "images-module-07/N7.14-fiche-facture-vente-a-distance-taux-du-pays.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/F7.7-fiche-facture-nature-de-l-operation.html",
+     "titre": "Facture · vente à distance au taux de la Belgique",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/F7.7-fiche-facture-nature-de-l-operation.html",
+     "sections": [
+      "W19a-7"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<span>FAC-MTR-2027-000399</span></nav><h1>Facture FAC-MTR-2027-000399</h1>",
+       "<span>FAC-MTR-2027-000402</span></nav><h1>Facture FAC-MTR-2027-000402</h1>",
+       "W19a-7"
+      ],
+      [
+       "html",
+       "<div><dt>Numéro</dt><dd>FAC-MTR-2027-000399</dd></div>",
+       "<div><dt>Numéro</dt><dd>FAC-MTR-2027-000402</dd></div>",
+       "W19a-7"
+      ],
+      [
+       "retire",
+       [
+        "FAC-MTR-2027-000399"
+       ],
+       "W19a-7"
+      ],
+      [
+       "html",
+       "<dd>Sunrise Trading Ltd · Royaume-Uni</dd>",
+       "<dd>J. Peeters · Belgique</dd>",
+       "W19a-7"
+      ],
+      [
+       "html",
+       "<dd>30/11/2027 à 10:40</dd>",
+       "<dd>01/12/2027 à 15:12</dd>",
+       "W19a-7"
+      ],
+      [
+       "html",
+       "<dd><span class=\"correction correction--ligne\" data-etiquette=\"Correction proposée\" style=\"display:block\">Export vers un territoire tiers expédié par l’établissement</span></dd>",
+       "<dd>Vente à distance dans l’Union</dd>",
+       "W19a-7"
+      ],
+      [
+       "retire",
+       [
+        "Sunrise Trading Ltd",
+        "Export vers un territoire tiers expédié par l’établissement"
+       ],
+       "W19a-7"
+      ],
+      [
+       "html",
+       "<tbody><tr><td class=\"\">ECR-A15</td><td class=\"\">Écran de remplacement Galaxy A15</td><td class=\"r\">10</td><td class=\"r\">60,00 €</td><td class=\"r\">60,00 €</td><td class=\"r\">—</td><td class=\"r\">0 %</td><td class=\"r\">600,00 €</td><td class=\"r\">0,00 €</td><td class=\"r\">600,00 €</td></tr></tbody>",
+       "<tbody><tr><td class=\"\">ECO-BT</td><td class=\"\">Écouteurs Bluetooth</td><td class=\"r\">1</td><td class=\"r\">33,25 €</td><td class=\"r\">40,23 €</td><td class=\"r\">—</td><td class=\"r\">21 % · Belgique</td><td class=\"r\">33,25 €</td><td class=\"r\">6,98 €</td><td class=\"r\">40,23 €</td></tr><tr><td class=\"\">COQ-IP15</td><td class=\"\">Coque silicone iPhone 15</td><td class=\"r\">1</td><td class=\"r\">16,58 €</td><td class=\"r\">20,06 €</td><td class=\"r\">—</td><td class=\"r\">21 % · Belgique</td><td class=\"r\">16,58 €</td><td class=\"r\">3,48 €</td><td class=\"r\">20,06 €</td></tr></tbody>",
+       "W19a-7"
+      ],
+      [
+       "retire",
+       [
+        "Écran de remplacement Galaxy A15"
+       ],
+       "W19a-7"
+      ],
+      [
+       "html_retire",
+       "<section class=\"fi-sec\"><div class=\"sh2\"><div class=\"tt\"><h3>Mentions</h3></div></div><div class=\"sb\"><p style=\"margin:0\">Livraison exonérée de TVA : article 262 ter, I du CGI.</p></div></section>",
+       "W19a-7"
+      ],
+      [
+       "retire",
+       [
+        "Livraison exonérée de TVA : article 262 ter, I du CGI."
+       ],
+       "W19a-7"
+      ],
+      [
+       "html",
+       "<tbody><tr><td class=\"\">0 %</td><td class=\"r\">600,00 €</td><td class=\"r\">0,00 €</td></tr></tbody>",
+       "<tbody><tr><td class=\"\">21 % · Belgique</td><td class=\"r\">49,83 €</td><td class=\"r\">10,46 €</td></tr></tbody>",
+       "W19a-7"
+      ],
+      [
+       "html",
+       "<div><dt>Total HT</dt><dd>600,00 €</dd></div><div><dt>Total TVA</dt><dd>0,00 €</dd></div><div><dt>Total TTC</dt><dd><b>600,00 €</b></dd></div>",
+       "<div><dt>Total HT</dt><dd>49,83 €</dd></div><div><dt>Total TVA</dt><dd>10,46 €</dd></div><div><dt>Total TTC</dt><dd><b>60,29 €</b></dd></div>",
+       "W19a-7"
+      ],
+      [
+       "retire",
+       [
+        "600,00 €"
+       ],
+       "W19a-7"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.14 · fiche d’une facture de vente à distance dans l’Union, au taux de la Belgique : chaque ligne garde le pays et le taux choisis, jamais recalculés ; « TVA par taux » sépare le taux de chaque pays (guichet-unique-oss.md l. 35 et l. 39).</li>",
+      "<li><b>Ajout</b> · la facture suit les règles françaises, sans mention propre au guichet : la section « Mentions » de l’export part ; le pays s’imprime avec l’adresse du client (guichet-unique-oss.md l. 46).</li>",
+      "<li><b>Ajout</b> · la ligne entre dans la déclaration du trimestre où sa TVA devient exigible, à la livraison du bien ou à l’acompte reçu avant ; un avoir garde le pays et le taux de la ligne qu’il corrige (guichet-unique-oss.md l. 49 et l. 53).</li>",
+      "<li><b>Données fixes</b> · FAC-MTR-2027-000402 du 01/12/2027 à 15:12, l’une des factures 000400 à 000407 que la série ne montrait pas (donnees-fixes-des-images.md l. 124), payée ; J. Peeters, particulier de Liège (Belgique), inventé ; Écouteurs Bluetooth (ECO-BT) et Coque silicone iPhone 15 (COQ-IP15), aux prix de Montreuil, 39,90 € et 19,90 € TTC en France.</li>",
+      "<li><b>Repris</b> · la fiche de la facture de F7.7-fiche-facture-nature-de-l-operation.</li>"
+     ]
+    },
+    "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html": {
+     "facon": "ajout-a-part",
+     "depart": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html",
+     "titre": "TVA de la société · guichet unique (OSS)",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union.html",
+     "sections": [
+      "W19a-8"
+     ],
+     "verifs": [
+      [
+       "html",
+       "pour votre état récapitulatif. PILIQI ne dépose rien : vous le déposez sur le site des douanes.</p>",
+       "pour votre état récapitulatif. PILIQI ne dépose rien : vous le déposez sur le site des douanes.</p><p style=\"margin:0 0 10px\">La société est inscrite au guichet unique (OSS) : ses ventes à distance et ses services électroniques à des particuliers de l’Union se déclarent chaque trimestre. PILIQI prépare la déclaration, que vous déposez sur impots.gouv.fr.</p>",
+       "W19a-8"
+      ],
+      [
+       "html",
+       "<a class=\"lien-action\" href=\"#\">Ventes à distance dans l’Union</a></p></div></section>",
+       "<a class=\"lien-action\" href=\"#\">Ventes à distance dans l’Union</a><a class=\"lien-action\" href=\"#\">Guichet unique (OSS)</a></p></div></section>",
+       "W19a-8"
+      ],
+      [
+       "ajout",
+       "Guichet unique (OSS)",
+       "W19a-8"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--ajout\">Ajout</b> · <b>E7.9</b> · la page TVA de la société mène aussi à la page « Guichet unique (OSS) », là où la formule a la page « TVA » ; elle se trouve aussi depuis « Ventes à distance dans l’Union » (guichet-unique-oss.md l. 90, QW19-2).</li>",
+      "<li><b>Ajout</b> · la phrase dit l’inscription de la société ; la page du guichet et ses déclarations ont les lecteurs de la page « TVA » (guichet-unique-oss.md l. 58 et l. 86).</li>",
+      "<li><b>Ajout</b> · sur la CA3, la base des ventes à distance du guichet va en ligne E3, celle des services du guichet en ligne E2, les avoirs des unes et des autres en ligne F8, sans TVA ; la TVA des achats se déduit toujours sur la CA3, jamais au guichet (guichet-unique-oss.md l. 83 et l. 95).</li>",
+      "<li><b>Repris</b> · la page TVA de la société de images-module-07-E7.9-tva-de-la-societe-ventes-dans-l-union, avec les corrections que dit sa bande.</li>"
+     ]
+    }
+   },
+   "sections": [
+    "W19a-1",
+    "W19a-2",
+    "W19a-3",
+    "W19a-4",
+    "W19a-5",
+    "W19a-6",
+    "W19a-7",
+    "W19a-8"
+   ]
+  },
+  "W19b": {
+   "pages": {
+    "images-module-07/N7.15-guichet-unique-oss.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "titre": "Guichet unique (OSS)",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "sections": [
+      "W19b-1"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<h1 class=\"titre-nu\">Ventes dans l’Union</h1>",
+       "<h1 class=\"titre-nu\">Guichet unique (OSS)</h1>",
+       "W19b-1"
+      ],
+      [
+       "html",
+       "<p class=\"entete-page__sous-titre\">La liste du mois, par numéro de TVA du client, tous les établissements de la société réunis.</p>",
+       "<p class=\"entete-page__sous-titre\">Les déclarations de chaque trimestre, tous les établissements de la société réunis : PILIQI les prépare, la société les dépose sur impots.gouv.fr.</p>",
+       "W19b-1"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Mois</b></span><span class=\"pastille pastille--info pastille--petite\">Novembre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Octobre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Septembre 2027</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Livraisons intracommunautaires</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">DE812345676</td><td class=\"\" data-l=\"Client\">Handyteile Berlin GmbH</td><td class=\"num\" data-l=\"Montant HT du mois\">600,00 €</td><td class=\"num\" data-l=\"Régularisations\">− 120,00 €</td><td class=\"num\" data-l=\"Net\">480,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">NL123456782B01</td><td class=\"\" data-l=\"Client\">Parts Utrecht BV</td><td class=\"num\" data-l=\"Montant HT du mois\">1 450,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">1 450,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">XI123456789</td><td class=\"\" data-l=\"Client\">Belfast Parts Ltd</td><td class=\"num\" data-l=\"Montant HT du mois\">820,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">820,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>2 870,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>− 120,00 €</b></td><td class=\"num\" data-l=\"Net\"><b>2 750,00 €</b></td></tr></tbody></table></div></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Services autoliquidés par le client</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">ESB12345674</td><td class=\"\" data-l=\"Client\">Soluciones Digitales SL</td><td class=\"num\" data-l=\"Montant HT du mois\">380,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">380,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">EL001234569</td><td class=\"\" data-l=\"Client\">Aegean Repairs AE</td><td class=\"num\" data-l=\"Montant HT du mois\">215,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">215,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>595,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>—</b></td><td class=\"num\" data-l=\"Net\"><b>595,00 €</b></td></tr></tbody></table></div></section><p class=\"phrase-grise\">PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique.</p><div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div>",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"pastille pastille--ok pastille--petite\"><span class=\"pastille__point\"></span>Inscrite depuis le 01/04/2027</span><span class=\"phrase-grise\" style=\"display:inline\">Numéro de TVA FR07005569900</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Déclarations</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Trimestre</th><th class=\"\">Date limite</th><th class=\"\">État</th><th class=\"num\">TVA à payer</th><th class=\"\">Déposée le</th><th class=\"\">Payée le</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Trimestre\">4e trimestre 2027</td><td class=\"\" data-l=\"Date limite\">31/01/2028</td><td class=\"\" data-l=\"État\"><span class=\"pastille pastille--info pastille--petite\"><span class=\"pastille__point\"></span>En cours</span></td><td class=\"num\" data-l=\"TVA à payer\">—</td><td class=\"\" data-l=\"Déposée le\">—</td><td class=\"\" data-l=\"Payée le\">—</td></tr><tr class=\"\"><td class=\"\" data-l=\"Trimestre\">3e trimestre 2027</td><td class=\"\" data-l=\"Date limite\">31/10/2027</td><td class=\"\" data-l=\"État\"><span class=\"pastille pastille--ok pastille--petite\"><span class=\"pastille__point\"></span>Payée</span></td><td class=\"num\" data-l=\"TVA à payer\">446,25 €</td><td class=\"\" data-l=\"Déposée le\">27/10/2027</td><td class=\"\" data-l=\"Payée le\">27/10/2027</td></tr><tr class=\"\"><td class=\"\" data-l=\"Trimestre\">2e trimestre 2027</td><td class=\"\" data-l=\"Date limite\">31/07/2027</td><td class=\"\" data-l=\"État\"><span class=\"pastille pastille--ok pastille--petite\"><span class=\"pastille__point\"></span>Néant · déposée</span></td><td class=\"num\" data-l=\"TVA à payer\">0,00 €</td><td class=\"\" data-l=\"Déposée le\">27/07/2027</td><td class=\"\" data-l=\"Payée le\">—</td></tr></tbody></table></div></section><p class=\"phrase-grise\">Une déclaration se dépose et se paie sur impots.gouv.fr ; son dépôt et son paiement se notent ici. PILIQI ne transmet ni ne paie rien.</p>",
+       "W19b-1"
+      ],
+      [
+       "retire",
+       [
+        "Livraisons intracommunautaires",
+        "Services autoliquidés par le client",
+        "Handyteile Berlin GmbH",
+        "Novembre 2027",
+        "Télécharger (CSV)",
+        "Télécharger (XLSX)"
+       ],
+       "W19b-1"
+      ],
+      [
+       "ajout",
+       "Inscrite depuis le 01/04/2027",
+       "W19b-1"
+      ],
+      [
+       "ajout",
+       "Néant · déposée",
+       "W19b-1"
+      ],
+      [
+       "ajout",
+       "446,25 €",
+       "W19b-1"
+      ],
+      [
+       "ajout",
+       "PILIQI ne transmet ni ne paie rien.",
+       "W19b-1"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.15 · page « Guichet unique (OSS) » de l’espace de la société : l’inscription et ses déclarations, une par trimestre civil d’inscription, avec la date limite, l’état, la TVA à payer, la date du dépôt et celle du paiement notés ; chaque ligne ouvre sa déclaration (guichet-unique-oss.md l. 58, l. 59 et l. 70).</li>",
+      "<li><b>Ajout</b> · états : « En cours » pour le trimestre pas fini, « À déposer », « Déposée · reste à payer », « Payée », « Néant · déposée » pour un trimestre sans ligne ni correction, « En retard » ; PILIQI ne transmet ni ne paie rien (guichet-unique-oss.md l. 63, l. 70 et l. 71).</li>",
+      "<li><b>Ajout</b> · la page a les lecteurs de la page « TVA » ; elle se trouve depuis « Ventes à distance dans l’Union » et, là où la formule l’a, depuis la page « TVA » ; une société suspendue, résiliée ou révoquée n’en prépare plus et garde les anciennes lisibles (guichet-unique-oss.md l. 86, l. 90 et l. 92).</li>",
+      "<li><b>Données fixes</b> · vue le 03/12/2027 ; SAS Mobile Express inscrite depuis le 01/04/2027 ; 2e trimestre 2027 néant, déposée le 27/07/2027 ; 3e trimestre 2027 : 446,25 € déposés et payés le 27/10/2027.</li>",
+      "<li><b>Repris</b> · l’en-tête, le menu et la forme de la liste de N7.9-ventes-dans-l-union.</li>"
+     ]
+    },
+    "images-module-07/N7.15-declaration-oss-prete.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "titre": "Déclaration du guichet unique · à déposer",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "sections": [
+      "W19b-2"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<h1 class=\"titre-nu\">Ventes dans l’Union</h1>",
+       "<h1 class=\"titre-nu\">Guichet unique (OSS)</h1>",
+       "W19b-2"
+      ],
+      [
+       "html",
+       "<p class=\"entete-page__sous-titre\">La liste du mois, par numéro de TVA du client, tous les établissements de la société réunis.</p>",
+       "<p class=\"entete-page__sous-titre\">La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.</p>",
+       "W19b-2"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Mois</b></span><span class=\"pastille pastille--info pastille--petite\">Novembre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Octobre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Septembre 2027</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Livraisons intracommunautaires</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">DE812345676</td><td class=\"\" data-l=\"Client\">Handyteile Berlin GmbH</td><td class=\"num\" data-l=\"Montant HT du mois\">600,00 €</td><td class=\"num\" data-l=\"Régularisations\">− 120,00 €</td><td class=\"num\" data-l=\"Net\">480,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">NL123456782B01</td><td class=\"\" data-l=\"Client\">Parts Utrecht BV</td><td class=\"num\" data-l=\"Montant HT du mois\">1 450,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">1 450,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">XI123456789</td><td class=\"\" data-l=\"Client\">Belfast Parts Ltd</td><td class=\"num\" data-l=\"Montant HT du mois\">820,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">820,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>2 870,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>− 120,00 €</b></td><td class=\"num\" data-l=\"Net\"><b>2 750,00 €</b></td></tr></tbody></table></div></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Services autoliquidés par le client</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">ESB12345674</td><td class=\"\" data-l=\"Client\">Soluciones Digitales SL</td><td class=\"num\" data-l=\"Montant HT du mois\">380,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">380,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">EL001234569</td><td class=\"\" data-l=\"Client\">Aegean Repairs AE</td><td class=\"num\" data-l=\"Montant HT du mois\">215,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">215,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>595,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>—</b></td><td class=\"num\" data-l=\"Net\"><b>595,00 €</b></td></tr></tbody></table></div></section><p class=\"phrase-grise\">PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique.</p>",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Trimestre</b></span><span class=\"pastille pastille--info pastille--petite\">4e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">3e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">2e trimestre 2027</span></div><div class=\"ligne-etat\" style=\"margin:0 0 14px\"><span class=\"pastille pastille--attention pastille--petite\"><span class=\"pastille__point\"></span>À déposer</span><span class=\"phrase-grise\" style=\"display:inline\">Date limite le 31/01/2028</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Ventes du trimestre</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"\">Type</th><th class=\"num\">Taux</th><th class=\"num\">Base HT</th><th class=\"num\">TVA des documents</th><th class=\"num\">TVA du portail</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">19 %</td><td class=\"num\" data-l=\"Base HT\">1 862,40 €</td><td class=\"num\" data-l=\"TVA des documents\">353,85 €</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">1 245,00 €</td><td class=\"num\" data-l=\"TVA des documents\">261,45 €</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">540,00 €</td><td class=\"num\" data-l=\"TVA des documents\">113,40 €</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">22 %</td><td class=\"num\" data-l=\"Base HT\">410,00 €</td><td class=\"num\" data-l=\"TVA des documents\">90,20 €</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">17 %</td><td class=\"num\" data-l=\"Base HT\">200,00 €</td><td class=\"num\" data-l=\"TVA des documents\">34,00 €</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total</b></td><td class=\"\" data-l=\"Type\"></td><td class=\"num\" data-l=\"Taux\"></td><td class=\"num\" data-l=\"Base HT\"><b>4 257,40 €</b></td><td class=\"num\" data-l=\"TVA des documents\"><b>852,90 €</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Corrections des trimestres précédents</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Trimestre corrigé</th><th class=\"\">Pays</th><th class=\"num\">TVA</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Trimestre corrigé\">3e trimestre 2027</td><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA\">− 10,50 €</td></tr></tbody></table></div><p class=\"phrase-grise\">Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>À payer par pays</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"num\">TVA du portail</th><th class=\"num\">Corrections</th><th class=\"num\">Total</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td><td class=\"num\" data-l=\"Corrections\">− 10,50 €</td><td class=\"num\" data-l=\"Total\">250,95 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total à payer</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td><td class=\"num\" data-l=\"Corrections\"><b>− 10,50 €</b></td><td class=\"num\" data-l=\"Total\"><b>842,41 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n’est jamais négatif.</p></section><p class=\"phrase-grise\">Tant que son dépôt n’est pas noté, la déclaration se relit à chaque ouverture ; notée déposée, ses lignes et ses totaux se figent.</p><p class=\"phrase-grise\">Sans dépôt à la date limite, le service des impôts relance la société le 10e jour ; les pays des clients appliquent ensuite leurs pénalités, et des rappels restés sans dépôt ou sans paiement complet dans les dix jours, trois trimestres de suite, peuvent exclure la société du guichet pour deux ans.</p>",
+       "W19b-2"
+      ],
+      [
+       "retire",
+       [
+        "Livraisons intracommunautaires",
+        "Services autoliquidés par le client",
+        "Handyteile Berlin GmbH",
+        "Novembre 2027",
+        "PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique."
+       ],
+       "W19b-2"
+      ],
+      [
+       "ajout",
+       "Guichet unique (OSS)",
+       "W19b-2"
+      ],
+      [
+       "ajout",
+       "Ventes du trimestre",
+       "W19b-2"
+      ],
+      [
+       "ajout",
+       "4 257,40 €",
+       "W19b-2"
+      ],
+      [
+       "ajout",
+       "Corrections des trimestres précédents",
+       "W19b-2"
+      ],
+      [
+       "ajout",
+       "842,41 €",
+       "W19b-2"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div>",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--principal\" href=\"#\">Noter le dépôt</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div><p class=\"phrase-grise\">Registre du trimestre, à garder dix ans : <a class=\"lien-action\" href=\"#\">Télécharger le registre (CSV)</a> · <a class=\"lien-action\" href=\"#\">Télécharger le registre (XLSX)</a></p>",
+       "W19b-2"
+      ],
+      [
+       "ajout",
+       "Noter le dépôt",
+       "W19b-2"
+      ],
+      [
+       "ajout",
+       "Télécharger le registre (CSV)",
+       "W19b-2"
+      ],
+      [
+       "html",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}.lecture{display:grid;gap:2px;min-width:0}.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}",
+       "W19b-2"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.15 · déclaration du guichet unique du 4e trimestre 2027, « À déposer » : PILIQI la prépare et ne la transmet jamais ; la société la dépose sur impots.gouv.fr, puis note son dépôt ; date limite le dernier jour du mois qui suit le trimestre (guichet-unique-oss.md l. 58 et l. 59).</li>",
+      "<li><b>Ajout</b> · lignes : une par pays, type et taux, avec la base hors taxe, la TVA enregistrée des documents et la TVA du portail, base × taux arrondie au centime, côte à côte, avec la phrase qui dit pourquoi ; avoirs du trimestre sur des lignes du même trimestre déduits ; lues dans les tables de totaux (guichet-unique-oss.md l. 60).</li>",
+      "<li><b>Ajout</b> · corrections : une par trimestre corrigé et par pays, du montant de TVA, sans taux, dans les trois ans qui suivent la date limite du trimestre corrigé ; totaux par pays, jamais compensés entre pays, le total à payer jamais négatif (guichet-unique-oss.md l. 54, l. 55, l. 61 et l. 62).</li>",
+      "<li><b>Ajout</b> · « Télécharger (CSV) » et « Télécharger (XLSX) » donnent les lignes, les corrections et les totaux, à recopier sur le portail ; le registre du trimestre se télécharge à part (guichet-unique-oss.md l. 64 et l. 78).</li>",
+      "<li><b>Ajout</b> · avant son dépôt noté, la déclaration se relit à chaque ouverture ; la page rappelle la relance du 10e jour, les pénalités des pays et l’exclusion possible après trois rappels de suite restés sans dépôt ou sans paiement complet (guichet-unique-oss.md l. 65 et l. 75).</li>",
+      "<li><b>Données fixes</b> · vue le 10/01/2028, après la fin du trimestre ; 4e trimestre 2027 de SAS Mobile Express : Allemagne 19 %, base 1 862,40 €, TVA des documents 353,85 €, du portail 353,86 € ; Belgique 21 %, 1 245,00 €, 261,45 € ; Espagne 21 %, 540,00 €, 113,40 € ; Italie 22 %, 410,00 €, 90,20 € ; Luxembourg 17 %, 200,00 €, 34,00 € ; correction du 3e trimestre 2027 pour la Belgique, − 10,50 € (avoir) ; total à payer 842,41 €.</li>",
+      "<li><b>Repris</b> · l’en-tête, le menu, la forme des listes et les boutons « Télécharger » de N7.9-ventes-dans-l-union.</li>"
+     ]
+    },
+    "images-module-07/N7.15-declaration-oss-noter-le-depot.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "titre": "Déclaration du guichet unique · noter le dépôt",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "sections": [
+      "W19b-3"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<h1 class=\"titre-nu\">Ventes dans l’Union</h1>",
+       "<h1 class=\"titre-nu\">Guichet unique (OSS)</h1>",
+       "W19b-3"
+      ],
+      [
+       "html",
+       "<p class=\"entete-page__sous-titre\">La liste du mois, par numéro de TVA du client, tous les établissements de la société réunis.</p>",
+       "<p class=\"entete-page__sous-titre\">La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.</p>",
+       "W19b-3"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Mois</b></span><span class=\"pastille pastille--info pastille--petite\">Novembre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Octobre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Septembre 2027</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Livraisons intracommunautaires</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">DE812345676</td><td class=\"\" data-l=\"Client\">Handyteile Berlin GmbH</td><td class=\"num\" data-l=\"Montant HT du mois\">600,00 €</td><td class=\"num\" data-l=\"Régularisations\">− 120,00 €</td><td class=\"num\" data-l=\"Net\">480,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">NL123456782B01</td><td class=\"\" data-l=\"Client\">Parts Utrecht BV</td><td class=\"num\" data-l=\"Montant HT du mois\">1 450,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">1 450,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">XI123456789</td><td class=\"\" data-l=\"Client\">Belfast Parts Ltd</td><td class=\"num\" data-l=\"Montant HT du mois\">820,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">820,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>2 870,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>− 120,00 €</b></td><td class=\"num\" data-l=\"Net\"><b>2 750,00 €</b></td></tr></tbody></table></div></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Services autoliquidés par le client</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">ESB12345674</td><td class=\"\" data-l=\"Client\">Soluciones Digitales SL</td><td class=\"num\" data-l=\"Montant HT du mois\">380,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">380,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">EL001234569</td><td class=\"\" data-l=\"Client\">Aegean Repairs AE</td><td class=\"num\" data-l=\"Montant HT du mois\">215,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">215,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>595,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>—</b></td><td class=\"num\" data-l=\"Net\"><b>595,00 €</b></td></tr></tbody></table></div></section><p class=\"phrase-grise\">PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique.</p>",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Trimestre</b></span><span class=\"pastille pastille--info pastille--petite\">4e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">3e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">2e trimestre 2027</span></div><div class=\"ligne-etat\" style=\"margin:0 0 14px\"><span class=\"pastille pastille--attention pastille--petite\"><span class=\"pastille__point\"></span>À déposer</span><span class=\"phrase-grise\" style=\"display:inline\">Date limite le 31/01/2028</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Ventes du trimestre</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"\">Type</th><th class=\"num\">Taux</th><th class=\"num\">Base HT</th><th class=\"num\">TVA des documents</th><th class=\"num\">TVA du portail</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">19 %</td><td class=\"num\" data-l=\"Base HT\">1 862,40 €</td><td class=\"num\" data-l=\"TVA des documents\">353,85 €</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">1 245,00 €</td><td class=\"num\" data-l=\"TVA des documents\">261,45 €</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">540,00 €</td><td class=\"num\" data-l=\"TVA des documents\">113,40 €</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">22 %</td><td class=\"num\" data-l=\"Base HT\">410,00 €</td><td class=\"num\" data-l=\"TVA des documents\">90,20 €</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">17 %</td><td class=\"num\" data-l=\"Base HT\">200,00 €</td><td class=\"num\" data-l=\"TVA des documents\">34,00 €</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total</b></td><td class=\"\" data-l=\"Type\"></td><td class=\"num\" data-l=\"Taux\"></td><td class=\"num\" data-l=\"Base HT\"><b>4 257,40 €</b></td><td class=\"num\" data-l=\"TVA des documents\"><b>852,90 €</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Corrections des trimestres précédents</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Trimestre corrigé</th><th class=\"\">Pays</th><th class=\"num\">TVA</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Trimestre corrigé\">3e trimestre 2027</td><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA\">− 10,50 €</td></tr></tbody></table></div><p class=\"phrase-grise\">Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>À payer par pays</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"num\">TVA du portail</th><th class=\"num\">Corrections</th><th class=\"num\">Total</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td><td class=\"num\" data-l=\"Corrections\">− 10,50 €</td><td class=\"num\" data-l=\"Total\">250,95 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total à payer</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td><td class=\"num\" data-l=\"Corrections\"><b>− 10,50 €</b></td><td class=\"num\" data-l=\"Total\"><b>842,41 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n’est jamais négatif.</p></section><p class=\"phrase-grise\">Tant que son dépôt n’est pas noté, la déclaration se relit à chaque ouverture ; notée déposée, ses lignes et ses totaux se figent.</p><p class=\"phrase-grise\">Sans dépôt à la date limite, le service des impôts relance la société le 10e jour ; les pays des clients appliquent ensuite leurs pénalités, et des rappels restés sans dépôt ou sans paiement complet dans les dix jours, trois trimestres de suite, peuvent exclure la société du guichet pour deux ans.</p>",
+       "W19b-3"
+      ],
+      [
+       "retire",
+       [
+        "Livraisons intracommunautaires",
+        "Services autoliquidés par le client",
+        "Handyteile Berlin GmbH",
+        "Novembre 2027",
+        "PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique."
+       ],
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "Guichet unique (OSS)",
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "Ventes du trimestre",
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "4 257,40 €",
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "Corrections des trimestres précédents",
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "842,41 €",
+       "W19b-3"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div>",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--principal\" href=\"#\">Noter le dépôt</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div><p class=\"phrase-grise\">Registre du trimestre, à garder dix ans : <a class=\"lien-action\" href=\"#\">Télécharger le registre (CSV)</a> · <a class=\"lien-action\" href=\"#\">Télécharger le registre (XLSX)</a></p>",
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "Noter le dépôt",
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "Télécharger le registre (CSV)",
+       "W19b-3"
+      ],
+      [
+       "html",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}.lecture{display:grid;gap:2px;min-width:0}.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}",
+       "W19b-3"
+      ],
+      [
+       "html",
+       "</main></div></div></body>",
+       "</main></div><div class=\"voile voile--centre\"><section class=\"fenetre\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"titre-fenetre\"><div class=\"fenetre__tete\"><span class=\"fenetre__icone\"><svg class=\"i\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"/></svg></span><div class=\"fenetre__titres\"><h2 class=\"fenetre__titre\" id=\"titre-fenetre\">Noter le dépôt</h2><p class=\"fenetre__sous-titre\">La déclaration du guichet unique se dépose sur impots.gouv.fr ; son dépôt se note ici, et ne s’efface jamais.</p></div><button type=\"button\" class=\"bouton-fermer\" aria-label=\"Fermer\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18 18 6M6 6l12 12\"/></svg></button></div><div class=\"fenetre__corps\"><div class=\"lectures\"><div class=\"lecture\"><span class=\"lecture__libelle\">Trimestre</span><span class=\"lecture__valeur\">4e trimestre 2027</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Total à payer</span><span class=\"lecture__valeur\">842,41 €</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Date limite</span><span class=\"lecture__valeur\">31/01/2028</span></div></div><div class=\"grille-champs\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-depot-date\">Date du dépôt</label><input class=\"champ__saisie\" id=\"oss-depot-date\" name=\"oss-depot-date\" type=\"text\" value=\"24/01/2028\"></div><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-depot-ref\">Numéro de référence unique</label><input class=\"champ__saisie\" id=\"oss-depot-ref\" name=\"oss-depot-ref\" type=\"text\" value=\"FR/FR07005569900/Q4.2027\" aria-describedby=\"oss-depot-ref-aide\"><p class=\"champ__aide\" id=\"oss-depot-ref-aide\">Le numéro que donne le portail au dépôt.</p></div></div><div class=\"depot\"><svg class=\"i\" width=\"28\" height=\"28\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5m-13.5-9L12 3m0 0 4.5 4.5M12 3v13.5\"/></svg><p class=\"depot__titre\">Attestation de dépôt (PDF)</p><p class=\"depot__aide\">attestation-depot-OSS-T4-2027.pdf</p></div><div class=\"confirmation\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z\"/></svg><div class=\"confirmation__corps\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"confirmation\">Code de votre application d’authentification</label><input class=\"champ__saisie champ__saisie--chiffres\" id=\"confirmation\" name=\"confirmation\" type=\"text\" value=\"482 913\" inputmode=\"numeric\" placeholder=\"000 000\" aria-describedby=\"confirmation-aide\"><p class=\"champ__aide\" id=\"confirmation-aide\">Confirmez l’enregistrement avec le code à 6 chiffres.</p></div></div></div></div><div class=\"fenetre__pied\"><a class=\"bouton bouton--secondaire\" href=\"#\">Annuler</a><a class=\"bouton bouton--principal\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m4.5 12.75 6 6 9-13.5\"/></svg>Noter le dépôt</a></div></section></div></div></body>",
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "Le numéro que donne le portail au dépôt.",
+       "W19b-3"
+      ],
+      [
+       "ajout",
+       "Attestation de dépôt (PDF)",
+       "W19b-3"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.15 · fenêtre « Noter le dépôt » de la déclaration du guichet unique : la date du dépôt, le numéro de référence unique et l’attestation de dépôt (PDF) en pièce jointe, avec le code à 6 chiffres ; les montants se figent avec le dépôt (guichet-unique-oss.md l. 65 et l. 68).</li>",
+      "<li><b>Ajout</b> · notent le dépôt le propriétaire, l’expert-comptable déclaré qui voit la TVA de la société et, dans le dossier de son client, le chef de mission d’un cabinet lié qui la voit ; la note porte son jeton, s’inscrit au journal d’audit de la société et ne s’efface jamais ; une erreur se corrige par une nouvelle note du même trimestre, avec un motif, la dernière valant (guichet-unique-oss.md l. 69, QW19-6).</li>",
+      "<li><b>Données fixes</b> · vue le 24/01/2028 ; numéro de référence unique FR/FR07005569900/Q4.2027 et nom du fichier de l’attestation inventés.</li>",
+      "<li><b>Repris</b> · la déclaration de W19b-2, sous la fenêtre ; la forme de la fenêtre, de N10.1-noter-une-ca3-tva-due.</li>"
+     ]
+    },
+    "images-module-07/N7.15-declaration-oss-deposee.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "titre": "Déclaration du guichet unique · déposée, reste à payer",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "sections": [
+      "W19b-4"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<h1 class=\"titre-nu\">Ventes dans l’Union</h1>",
+       "<h1 class=\"titre-nu\">Guichet unique (OSS)</h1>",
+       "W19b-4"
+      ],
+      [
+       "html",
+       "<p class=\"entete-page__sous-titre\">La liste du mois, par numéro de TVA du client, tous les établissements de la société réunis.</p>",
+       "<p class=\"entete-page__sous-titre\">La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.</p>",
+       "W19b-4"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Mois</b></span><span class=\"pastille pastille--info pastille--petite\">Novembre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Octobre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Septembre 2027</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Livraisons intracommunautaires</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">DE812345676</td><td class=\"\" data-l=\"Client\">Handyteile Berlin GmbH</td><td class=\"num\" data-l=\"Montant HT du mois\">600,00 €</td><td class=\"num\" data-l=\"Régularisations\">− 120,00 €</td><td class=\"num\" data-l=\"Net\">480,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">NL123456782B01</td><td class=\"\" data-l=\"Client\">Parts Utrecht BV</td><td class=\"num\" data-l=\"Montant HT du mois\">1 450,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">1 450,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">XI123456789</td><td class=\"\" data-l=\"Client\">Belfast Parts Ltd</td><td class=\"num\" data-l=\"Montant HT du mois\">820,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">820,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>2 870,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>− 120,00 €</b></td><td class=\"num\" data-l=\"Net\"><b>2 750,00 €</b></td></tr></tbody></table></div></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Services autoliquidés par le client</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">ESB12345674</td><td class=\"\" data-l=\"Client\">Soluciones Digitales SL</td><td class=\"num\" data-l=\"Montant HT du mois\">380,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">380,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">EL001234569</td><td class=\"\" data-l=\"Client\">Aegean Repairs AE</td><td class=\"num\" data-l=\"Montant HT du mois\">215,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">215,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>595,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>—</b></td><td class=\"num\" data-l=\"Net\"><b>595,00 €</b></td></tr></tbody></table></div></section><p class=\"phrase-grise\">PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique.</p>",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Trimestre</b></span><span class=\"pastille pastille--info pastille--petite\">4e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">3e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">2e trimestre 2027</span></div><div class=\"ligne-etat\" style=\"margin:0 0 14px\"><span class=\"pastille pastille--attention pastille--petite\"><span class=\"pastille__point\"></span>Déposée · reste à payer 842,41 €</span><span class=\"phrase-grise\" style=\"display:inline\">Date limite le 31/01/2028</span></div><div class=\"lectures\" style=\"margin:0 0 14px\"><div class=\"lecture\"><span class=\"lecture__libelle\">Déposée le</span><span class=\"lecture__valeur\">24/01/2028</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Numéro de référence unique</span><span class=\"lecture__valeur\">FR/FR07005569900/Q4.2027</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Notée</span><span class=\"lecture__valeur\">le 24/01/2028 par S. Haddad</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Attestation de dépôt</span><span class=\"lecture__valeur\"><a class=\"lien-action\" href=\"#\">attestation-depot-OSS-T4-2027.pdf</a></span></div></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Ventes du trimestre</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"\">Type</th><th class=\"num\">Taux</th><th class=\"num\">Base HT</th><th class=\"num\">TVA des documents</th><th class=\"num\">TVA du portail</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">19 %</td><td class=\"num\" data-l=\"Base HT\">1 862,40 €</td><td class=\"num\" data-l=\"TVA des documents\">353,85 €</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">1 245,00 €</td><td class=\"num\" data-l=\"TVA des documents\">261,45 €</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">540,00 €</td><td class=\"num\" data-l=\"TVA des documents\">113,40 €</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">22 %</td><td class=\"num\" data-l=\"Base HT\">410,00 €</td><td class=\"num\" data-l=\"TVA des documents\">90,20 €</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">17 %</td><td class=\"num\" data-l=\"Base HT\">200,00 €</td><td class=\"num\" data-l=\"TVA des documents\">34,00 €</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total</b></td><td class=\"\" data-l=\"Type\"></td><td class=\"num\" data-l=\"Taux\"></td><td class=\"num\" data-l=\"Base HT\"><b>4 257,40 €</b></td><td class=\"num\" data-l=\"TVA des documents\"><b>852,90 €</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Corrections des trimestres précédents</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Trimestre corrigé</th><th class=\"\">Pays</th><th class=\"num\">TVA</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Trimestre corrigé\">3e trimestre 2027</td><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA\">− 10,50 €</td></tr></tbody></table></div><p class=\"phrase-grise\">Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>À payer par pays</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"num\">TVA du portail</th><th class=\"num\">Corrections</th><th class=\"num\">Total</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td><td class=\"num\" data-l=\"Corrections\">− 10,50 €</td><td class=\"num\" data-l=\"Total\">250,95 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total à payer</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td><td class=\"num\" data-l=\"Corrections\"><b>− 10,50 €</b></td><td class=\"num\" data-l=\"Total\"><b>842,41 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n’est jamais négatif.</p></section><p class=\"phrase-grise\">Notée déposée : ses lignes et ses totaux sont figés.</p><p class=\"phrase-grise\">Le paiement se fait par virement, hors de PILIQI, avec pour référence le numéro de la déclaration ; il se note ici une fois fait.</p>",
+       "W19b-4"
+      ],
+      [
+       "retire",
+       [
+        "Livraisons intracommunautaires",
+        "Services autoliquidés par le client",
+        "Handyteile Berlin GmbH",
+        "Novembre 2027",
+        "PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique."
+       ],
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "Guichet unique (OSS)",
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "Ventes du trimestre",
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "4 257,40 €",
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "Corrections des trimestres précédents",
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "842,41 €",
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "FR/FR07005569900/Q4.2027",
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "Déposée · reste à payer 842,41 €",
+       "W19b-4"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div>",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--principal\" href=\"#\">Noter le paiement</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div><p class=\"phrase-grise\">Registre du trimestre, à garder dix ans : <a class=\"lien-action\" href=\"#\">Télécharger le registre (CSV)</a> · <a class=\"lien-action\" href=\"#\">Télécharger le registre (XLSX)</a></p>",
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "Noter le paiement",
+       "W19b-4"
+      ],
+      [
+       "ajout",
+       "Télécharger le registre (CSV)",
+       "W19b-4"
+      ],
+      [
+       "html",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}.lecture{display:grid;gap:2px;min-width:0}.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}",
+       "W19b-4"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.15 · déclaration du 4e trimestre 2027 notée déposée : « Déposée · reste à payer 842,41 € », la date du dépôt, le numéro de référence unique, qui l’a notée et l’attestation de dépôt ; ses lignes et ses totaux sont figés (guichet-unique-oss.md l. 65, l. 68 et l. 70).</li>",
+      "<li><b>Ajout</b> · le paiement se fait par virement, hors de PILIQI, avec pour référence le numéro de la déclaration ; « Noter le paiement » ouvre sa note ; PILIQI ne paie rien, ne lit aucun compte et ne calcule ni pénalité ni intérêt (guichet-unique-oss.md l. 68 et l. 71).</li>",
+      "<li><b>Ajout</b> · lignes : une par pays, type et taux, avec la base hors taxe, la TVA enregistrée des documents et la TVA du portail, base × taux arrondie au centime, côte à côte, avec la phrase qui dit pourquoi ; avoirs du trimestre sur des lignes du même trimestre déduits ; lues dans les tables de totaux (guichet-unique-oss.md l. 60).</li>",
+      "<li><b>Ajout</b> · corrections : une par trimestre corrigé et par pays, du montant de TVA, sans taux, dans les trois ans qui suivent la date limite du trimestre corrigé ; totaux par pays, jamais compensés entre pays, le total à payer jamais négatif (guichet-unique-oss.md l. 54, l. 55, l. 61 et l. 62).</li>",
+      "<li><b>Ajout</b> · « Télécharger (CSV) » et « Télécharger (XLSX) » donnent les lignes, les corrections et les totaux, à recopier sur le portail ; le registre du trimestre se télécharge à part (guichet-unique-oss.md l. 64 et l. 78).</li>",
+      "<li><b>Données fixes</b> · vue le 24/01/2028 ; 4e trimestre 2027 de SAS Mobile Express : Allemagne 19 %, base 1 862,40 €, TVA des documents 353,85 €, du portail 353,86 € ; Belgique 21 %, 1 245,00 €, 261,45 € ; Espagne 21 %, 540,00 €, 113,40 € ; Italie 22 %, 410,00 €, 90,20 € ; Luxembourg 17 %, 200,00 €, 34,00 € ; correction du 3e trimestre 2027 pour la Belgique, − 10,50 € (avoir) ; total à payer 842,41 € ; dépôt noté le 24/01/2028 par S. Haddad.</li>",
+      "<li><b>Repris</b> · l’en-tête, le menu, la forme des listes et les boutons « Télécharger » de N7.9-ventes-dans-l-union ; les règles CSS des lectures, de N10.1-noter-une-ca3-tva-due.</li>"
+     ]
+    },
+    "images-module-07/N7.15-declaration-oss-noter-le-paiement.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "titre": "Déclaration du guichet unique · noter le paiement",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "sections": [
+      "W19b-5"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<h1 class=\"titre-nu\">Ventes dans l’Union</h1>",
+       "<h1 class=\"titre-nu\">Guichet unique (OSS)</h1>",
+       "W19b-5"
+      ],
+      [
+       "html",
+       "<p class=\"entete-page__sous-titre\">La liste du mois, par numéro de TVA du client, tous les établissements de la société réunis.</p>",
+       "<p class=\"entete-page__sous-titre\">La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.</p>",
+       "W19b-5"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Mois</b></span><span class=\"pastille pastille--info pastille--petite\">Novembre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Octobre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Septembre 2027</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Livraisons intracommunautaires</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">DE812345676</td><td class=\"\" data-l=\"Client\">Handyteile Berlin GmbH</td><td class=\"num\" data-l=\"Montant HT du mois\">600,00 €</td><td class=\"num\" data-l=\"Régularisations\">− 120,00 €</td><td class=\"num\" data-l=\"Net\">480,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">NL123456782B01</td><td class=\"\" data-l=\"Client\">Parts Utrecht BV</td><td class=\"num\" data-l=\"Montant HT du mois\">1 450,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">1 450,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">XI123456789</td><td class=\"\" data-l=\"Client\">Belfast Parts Ltd</td><td class=\"num\" data-l=\"Montant HT du mois\">820,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">820,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>2 870,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>− 120,00 €</b></td><td class=\"num\" data-l=\"Net\"><b>2 750,00 €</b></td></tr></tbody></table></div></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Services autoliquidés par le client</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">ESB12345674</td><td class=\"\" data-l=\"Client\">Soluciones Digitales SL</td><td class=\"num\" data-l=\"Montant HT du mois\">380,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">380,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">EL001234569</td><td class=\"\" data-l=\"Client\">Aegean Repairs AE</td><td class=\"num\" data-l=\"Montant HT du mois\">215,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">215,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>595,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>—</b></td><td class=\"num\" data-l=\"Net\"><b>595,00 €</b></td></tr></tbody></table></div></section><p class=\"phrase-grise\">PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique.</p>",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Trimestre</b></span><span class=\"pastille pastille--info pastille--petite\">4e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">3e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">2e trimestre 2027</span></div><div class=\"ligne-etat\" style=\"margin:0 0 14px\"><span class=\"pastille pastille--attention pastille--petite\"><span class=\"pastille__point\"></span>Déposée · reste à payer 842,41 €</span><span class=\"phrase-grise\" style=\"display:inline\">Date limite le 31/01/2028</span></div><div class=\"lectures\" style=\"margin:0 0 14px\"><div class=\"lecture\"><span class=\"lecture__libelle\">Déposée le</span><span class=\"lecture__valeur\">24/01/2028</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Numéro de référence unique</span><span class=\"lecture__valeur\">FR/FR07005569900/Q4.2027</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Notée</span><span class=\"lecture__valeur\">le 24/01/2028 par S. Haddad</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Attestation de dépôt</span><span class=\"lecture__valeur\"><a class=\"lien-action\" href=\"#\">attestation-depot-OSS-T4-2027.pdf</a></span></div></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Ventes du trimestre</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"\">Type</th><th class=\"num\">Taux</th><th class=\"num\">Base HT</th><th class=\"num\">TVA des documents</th><th class=\"num\">TVA du portail</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">19 %</td><td class=\"num\" data-l=\"Base HT\">1 862,40 €</td><td class=\"num\" data-l=\"TVA des documents\">353,85 €</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">1 245,00 €</td><td class=\"num\" data-l=\"TVA des documents\">261,45 €</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">540,00 €</td><td class=\"num\" data-l=\"TVA des documents\">113,40 €</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">22 %</td><td class=\"num\" data-l=\"Base HT\">410,00 €</td><td class=\"num\" data-l=\"TVA des documents\">90,20 €</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">17 %</td><td class=\"num\" data-l=\"Base HT\">200,00 €</td><td class=\"num\" data-l=\"TVA des documents\">34,00 €</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total</b></td><td class=\"\" data-l=\"Type\"></td><td class=\"num\" data-l=\"Taux\"></td><td class=\"num\" data-l=\"Base HT\"><b>4 257,40 €</b></td><td class=\"num\" data-l=\"TVA des documents\"><b>852,90 €</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Corrections des trimestres précédents</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Trimestre corrigé</th><th class=\"\">Pays</th><th class=\"num\">TVA</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Trimestre corrigé\">3e trimestre 2027</td><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA\">− 10,50 €</td></tr></tbody></table></div><p class=\"phrase-grise\">Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>À payer par pays</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"num\">TVA du portail</th><th class=\"num\">Corrections</th><th class=\"num\">Total</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td><td class=\"num\" data-l=\"Corrections\">− 10,50 €</td><td class=\"num\" data-l=\"Total\">250,95 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total à payer</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td><td class=\"num\" data-l=\"Corrections\"><b>− 10,50 €</b></td><td class=\"num\" data-l=\"Total\"><b>842,41 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n’est jamais négatif.</p></section><p class=\"phrase-grise\">Notée déposée : ses lignes et ses totaux sont figés.</p><p class=\"phrase-grise\">Le paiement se fait par virement, hors de PILIQI, avec pour référence le numéro de la déclaration ; il se note ici une fois fait.</p>",
+       "W19b-5"
+      ],
+      [
+       "retire",
+       [
+        "Livraisons intracommunautaires",
+        "Services autoliquidés par le client",
+        "Handyteile Berlin GmbH",
+        "Novembre 2027",
+        "PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique."
+       ],
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "Guichet unique (OSS)",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "Ventes du trimestre",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "4 257,40 €",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "Corrections des trimestres précédents",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "842,41 €",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "FR/FR07005569900/Q4.2027",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "Déposée · reste à payer 842,41 €",
+       "W19b-5"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div>",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--principal\" href=\"#\">Noter le paiement</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div><p class=\"phrase-grise\">Registre du trimestre, à garder dix ans : <a class=\"lien-action\" href=\"#\">Télécharger le registre (CSV)</a> · <a class=\"lien-action\" href=\"#\">Télécharger le registre (XLSX)</a></p>",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "Noter le paiement",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "Télécharger le registre (CSV)",
+       "W19b-5"
+      ],
+      [
+       "html",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}.lecture{display:grid;gap:2px;min-width:0}.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}",
+       "W19b-5"
+      ],
+      [
+       "html",
+       "</main></div></div></body>",
+       "</main></div><div class=\"voile voile--centre\"><section class=\"fenetre\" role=\"dialog\" aria-modal=\"true\" aria-labelledby=\"titre-fenetre\"><div class=\"fenetre__tete\"><span class=\"fenetre__icone\"><svg class=\"i\" width=\"22\" height=\"22\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M19.5 14.25v-2.625a3.375 3.375 0 0 0-3.375-3.375h-1.5A1.125 1.125 0 0 1 13.5 7.125v-1.5a3.375 3.375 0 0 0-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 0 0-9-9Z\"/></svg></span><div class=\"fenetre__titres\"><h2 class=\"fenetre__titre\" id=\"titre-fenetre\">Noter le paiement</h2><p class=\"fenetre__sous-titre\">Le paiement se fait par virement, hors de PILIQI ; il se note ici, et ne s’efface jamais.</p></div><button type=\"button\" class=\"bouton-fermer\" aria-label=\"Fermer\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M6 18 18 6M6 6l12 12\"/></svg></button></div><div class=\"fenetre__corps\"><div class=\"lectures\"><div class=\"lecture\"><span class=\"lecture__libelle\">Trimestre</span><span class=\"lecture__valeur\">4e trimestre 2027</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Déposée le</span><span class=\"lecture__valeur\">24/01/2028</span></div><div class=\"lecture\"><span class=\"lecture__libelle\">Reste à payer</span><span class=\"lecture__valeur\">842,41 €</span></div></div><div class=\"grille-champs\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-paie-date\">Date du paiement</label><input class=\"champ__saisie\" id=\"oss-paie-date\" name=\"oss-paie-date\" type=\"text\" value=\"25/01/2028\"></div><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-paie-montant\">Montant</label><input class=\"champ__saisie\" id=\"oss-paie-montant\" name=\"oss-paie-montant\" type=\"text\" value=\"842,41\"></div></div><div class=\"champ\"><label class=\"champ__libelle\" for=\"oss-paie-ref\">Référence du virement</label><input class=\"champ__saisie\" id=\"oss-paie-ref\" name=\"oss-paie-ref\" type=\"text\" value=\"FR/FR07005569900/Q4.2027\" aria-describedby=\"oss-paie-ref-aide\"><p class=\"champ__aide\" id=\"oss-paie-ref-aide\">Elle cite le numéro de référence unique de la déclaration.</p></div><div class=\"confirmation\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M16.5 10.5V6.75a4.5 4.5 0 1 0-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 0 0 2.25-2.25v-6.75a2.25 2.25 0 0 0-2.25-2.25H6.75a2.25 2.25 0 0 0-2.25 2.25v6.75a2.25 2.25 0 0 0 2.25 2.25Z\"/></svg><div class=\"confirmation__corps\"><div class=\"champ\"><label class=\"champ__libelle\" for=\"confirmation\">Code de votre application d’authentification</label><input class=\"champ__saisie champ__saisie--chiffres\" id=\"confirmation\" name=\"confirmation\" type=\"text\" value=\"482 913\" inputmode=\"numeric\" placeholder=\"000 000\" aria-describedby=\"confirmation-aide\"><p class=\"champ__aide\" id=\"confirmation-aide\">Confirmez l’enregistrement avec le code à 6 chiffres.</p></div></div></div></div><div class=\"fenetre__pied\"><a class=\"bouton bouton--secondaire\" href=\"#\">Annuler</a><a class=\"bouton bouton--principal\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m4.5 12.75 6 6 9-13.5\"/></svg>Noter le paiement</a></div></section></div></div></body>",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "Référence du virement",
+       "W19b-5"
+      ],
+      [
+       "ajout",
+       "Elle cite le numéro de référence unique de la déclaration.",
+       "W19b-5"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.15 · fenêtre « Noter le paiement » : sa date, son montant et la référence de son virement, qui cite le numéro de référence unique, avec le code à 6 chiffres ; un paiement partiel laisse « reste à payer » ; la note porte son jeton et ne s’efface jamais (guichet-unique-oss.md l. 68, l. 69 et l. 70).</li>",
+      "<li><b>Ajout</b> · la TVA du guichet, créditée au compte 44575 « TVA due au guichet unique (OSS) », se solde contre la banque au paiement noté ; l’écart entre la TVA des documents et celle du portail va en 658 ou en 758, dans l’écriture de la déclaration (guichet-unique-oss.md l. 82, QW19-3).</li>",
+      "<li><b>Données fixes</b> · vue le 25/01/2028 ; virement de 842,41 € du 25/01/2028.</li>",
+      "<li><b>Repris</b> · la déclaration de W19b-4, sous la fenêtre ; la forme de la fenêtre, de N10.1-noter-une-ca3-tva-due.</li>"
+     ]
+    },
+    "images-module-07/N7.15-declaration-oss-en-retard.html": {
+     "facon": "nouveau",
+     "depart": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "titre": "Déclaration du guichet unique · en retard",
+     "compte": "S. Haddad, propriétaire de SAS Mobile Express, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-07/N7.9-ventes-dans-l-union.html",
+     "sections": [
+      "W19b-6"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<h1 class=\"titre-nu\">Ventes dans l’Union</h1>",
+       "<h1 class=\"titre-nu\">Guichet unique (OSS)</h1>",
+       "W19b-6"
+      ],
+      [
+       "html",
+       "<p class=\"entete-page__sous-titre\">La liste du mois, par numéro de TVA du client, tous les établissements de la société réunis.</p>",
+       "<p class=\"entete-page__sous-titre\">La déclaration de chaque trimestre, tous les établissements de la société réunis : PILIQI la prépare, la société la dépose sur impots.gouv.fr.</p>",
+       "W19b-6"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Mois</b></span><span class=\"pastille pastille--info pastille--petite\">Novembre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Octobre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">Septembre 2027</span></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Livraisons intracommunautaires</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">DE812345676</td><td class=\"\" data-l=\"Client\">Handyteile Berlin GmbH</td><td class=\"num\" data-l=\"Montant HT du mois\">600,00 €</td><td class=\"num\" data-l=\"Régularisations\">− 120,00 €</td><td class=\"num\" data-l=\"Net\">480,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">NL123456782B01</td><td class=\"\" data-l=\"Client\">Parts Utrecht BV</td><td class=\"num\" data-l=\"Montant HT du mois\">1 450,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">1 450,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">XI123456789</td><td class=\"\" data-l=\"Client\">Belfast Parts Ltd</td><td class=\"num\" data-l=\"Montant HT du mois\">820,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">820,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>2 870,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>− 120,00 €</b></td><td class=\"num\" data-l=\"Net\"><b>2 750,00 €</b></td></tr></tbody></table></div></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Services autoliquidés par le client</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">N° de TVA du client</th><th class=\"\">Client</th><th class=\"num\">Montant HT du mois</th><th class=\"num\">Régularisations</th><th class=\"num\">Net</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">ESB12345674</td><td class=\"\" data-l=\"Client\">Soluciones Digitales SL</td><td class=\"num\" data-l=\"Montant HT du mois\">380,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">380,00 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"N° de TVA du client\">EL001234569</td><td class=\"\" data-l=\"Client\">Aegean Repairs AE</td><td class=\"num\" data-l=\"Montant HT du mois\">215,00 €</td><td class=\"num\" data-l=\"Régularisations\">—</td><td class=\"num\" data-l=\"Net\">215,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"N° de TVA du client\"><b>Total</b></td><td class=\"\" data-l=\"Client\"></td><td class=\"num\" data-l=\"Montant HT du mois\"><b>595,00 €</b></td><td class=\"num\" data-l=\"Régularisations\"><b>—</b></td><td class=\"num\" data-l=\"Net\"><b>595,00 €</b></td></tr></tbody></table></div></section><p class=\"phrase-grise\">PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique.</p>",
+       "<div class=\"ligne-etat\" style=\"margin:4px 0 14px\"><span class=\"lb\"><b>Trimestre</b></span><span class=\"pastille pastille--info pastille--petite\">4e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">3e trimestre 2027</span><span class=\"pastille pastille--neutre pastille--petite\">2e trimestre 2027</span></div><div class=\"ligne-etat\" style=\"margin:0 0 14px\"><span class=\"pastille pastille--danger pastille--petite\"><span class=\"pastille__point\"></span>En retard</span><span class=\"phrase-grise\" style=\"display:inline\">Date limite le 31/01/2028</span></div><div class=\"alerte alerte--danger\" role=\"alert\"><svg class=\"i\" width=\"20\" height=\"20\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M12 7.5v5.25M12 16.25h.01\" stroke-width=\"2\"/></svg><div class=\"alerte__texte\"><p>Déclaration du guichet unique (OSS) du 4e trimestre 2027 non déposée, date limite le 31/01/2028 : déposez-la sur impots.gouv.fr, puis notez son dépôt.</p></div></div><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Ventes du trimestre</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"\">Type</th><th class=\"num\">Taux</th><th class=\"num\">Base HT</th><th class=\"num\">TVA des documents</th><th class=\"num\">TVA du portail</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">19 %</td><td class=\"num\" data-l=\"Base HT\">1 862,40 €</td><td class=\"num\" data-l=\"TVA des documents\">353,85 €</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">1 245,00 €</td><td class=\"num\" data-l=\"TVA des documents\">261,45 €</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">21 %</td><td class=\"num\" data-l=\"Base HT\">540,00 €</td><td class=\"num\" data-l=\"TVA des documents\">113,40 €</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">22 %</td><td class=\"num\" data-l=\"Base HT\">410,00 €</td><td class=\"num\" data-l=\"TVA des documents\">90,20 €</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"\" data-l=\"Type\">Biens</td><td class=\"num\" data-l=\"Taux\">17 %</td><td class=\"num\" data-l=\"Base HT\">200,00 €</td><td class=\"num\" data-l=\"TVA des documents\">34,00 €</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total</b></td><td class=\"\" data-l=\"Type\"></td><td class=\"num\" data-l=\"Taux\"></td><td class=\"num\" data-l=\"Base HT\"><b>4 257,40 €</b></td><td class=\"num\" data-l=\"TVA des documents\"><b>852,90 €</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Le portail calcule la TVA : la base multipliée par le taux, arrondie au centime. Elle peut différer de quelques centimes de celle de vos documents, calculée ligne par ligne.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>Corrections des trimestres précédents</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Trimestre corrigé</th><th class=\"\">Pays</th><th class=\"num\">TVA</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Trimestre corrigé\">3e trimestre 2027</td><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA\">− 10,50 €</td></tr></tbody></table></div><p class=\"phrase-grise\">Un avoir émis après le trimestre de sa ligne, déclaré ou non, corrige ce trimestre, pour son pays, du montant de sa TVA, dans les trois ans qui suivent sa date limite.</p></section><section class=\"groupe-suivi\"><div class=\"groupe-suivi__tete\"><h2>À payer par pays</h2></div><div class=\"apercu \"><table class=\"apercu__table\"><thead><tr><th class=\"\">Pays</th><th class=\"num\">TVA du portail</th><th class=\"num\">Corrections</th><th class=\"num\">Total</th></tr></thead><tbody><tr class=\"\"><td class=\"\" data-l=\"Pays\">Allemagne</td><td class=\"num\" data-l=\"TVA du portail\">353,86 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">353,86 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Belgique</td><td class=\"num\" data-l=\"TVA du portail\">261,45 €</td><td class=\"num\" data-l=\"Corrections\">− 10,50 €</td><td class=\"num\" data-l=\"Total\">250,95 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Espagne</td><td class=\"num\" data-l=\"TVA du portail\">113,40 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">113,40 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Italie</td><td class=\"num\" data-l=\"TVA du portail\">90,20 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">90,20 €</td></tr><tr class=\"\"><td class=\"\" data-l=\"Pays\">Luxembourg</td><td class=\"num\" data-l=\"TVA du portail\">34,00 €</td><td class=\"num\" data-l=\"Corrections\">—</td><td class=\"num\" data-l=\"Total\">34,00 €</td></tr><tr class=\"apercu__ligne--grise\"><td class=\"\" data-l=\"Pays\"><b>Total à payer</b></td><td class=\"num\" data-l=\"TVA du portail\"><b>852,91 €</b></td><td class=\"num\" data-l=\"Corrections\"><b>− 10,50 €</b></td><td class=\"num\" data-l=\"Total\"><b>842,41 €</b></td></tr></tbody></table></div><p class=\"phrase-grise\">Un pays ne se compense jamais avec un autre : un total négatif est remboursé par ce pays après le dépôt. Le total à payer n’est jamais négatif.</p></section><p class=\"phrase-grise\">Tant que son dépôt n’est pas noté, la déclaration se relit à chaque ouverture ; notée déposée, ses lignes et ses totaux se figent.</p><p class=\"phrase-grise\">Sans dépôt à la date limite, le service des impôts relance la société le 10e jour ; les pays des clients appliquent ensuite leurs pénalités, et des rappels restés sans dépôt ou sans paiement complet dans les dix jours, trois trimestres de suite, peuvent exclure la société du guichet pour deux ans.</p>",
+       "W19b-6"
+      ],
+      [
+       "retire",
+       [
+        "Livraisons intracommunautaires",
+        "Services autoliquidés par le client",
+        "Handyteile Berlin GmbH",
+        "Novembre 2027",
+        "PILIQI prépare cette liste ; il ne dépose ni l’état récapitulatif ni la déclaration statistique."
+       ],
+       "W19b-6"
+      ],
+      [
+       "ajout",
+       "Guichet unique (OSS)",
+       "W19b-6"
+      ],
+      [
+       "ajout",
+       "Ventes du trimestre",
+       "W19b-6"
+      ],
+      [
+       "ajout",
+       "4 257,40 €",
+       "W19b-6"
+      ],
+      [
+       "ajout",
+       "Corrections des trimestres précédents",
+       "W19b-6"
+      ],
+      [
+       "ajout",
+       "842,41 €",
+       "W19b-6"
+      ],
+      [
+       "ajout",
+       "Déclaration du guichet unique (OSS) du 4e trimestre 2027 non déposée, date limite le 31/01/2028 : déposez-la sur impots.gouv.fr, puis notez son dépôt.",
+       "W19b-6"
+      ],
+      [
+       "html",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div>",
+       "<div class=\"ligne-etat\" style=\"margin:14px 0\"><a class=\"bouton bouton--principal\" href=\"#\">Noter le dépôt</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (CSV)</a><a class=\"bouton bouton--secondaire\" href=\"#\"><svg class=\"i\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 16.5v2.25A2.25 2.25 0 0 0 5.25 21h13.5A2.25 2.25 0 0 0 21 18.75V16.5M16.5 12 12 16.5m0 0L7.5 12m4.5 4.5V3\"/></svg>Télécharger (XLSX)</a></div><p class=\"phrase-grise\">Registre du trimestre, à garder dix ans : <a class=\"lien-action\" href=\"#\">Télécharger le registre (CSV)</a> · <a class=\"lien-action\" href=\"#\">Télécharger le registre (XLSX)</a></p>",
+       "W19b-6"
+      ],
+      [
+       "ajout",
+       "Noter le dépôt",
+       "W19b-6"
+      ],
+      [
+       "ajout",
+       "Télécharger le registre (CSV)",
+       "W19b-6"
+      ],
+      [
+       "html",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}",
+       ".grille-champs{display:grid;grid-template-columns:1fr 1fr;gap:16px}.lectures{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px 20px}.lecture{display:grid;gap:2px;min-width:0}.lecture__libelle{font-size:12px;line-height:18px;letter-spacing:.04em;text-transform:uppercase;color:var(--tx2)}.lecture__valeur{font-size:15px;line-height:22px;font-weight:600;color:var(--tx);font-variant-numeric:tabular-nums}",
+       "W19b-6"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N7.15 · déclaration du 4e trimestre 2027 « En retard », date limite passée sans dépôt noté : l’alerte rouge dit le texte de la ligne de l’« À faire » de l’espace de la société, qui le dit dès le lendemain de la date limite à qui voit la TVA de la société, de même pour un reste à payer (guichet-unique-oss.md l. 70 et l. 74).</li>",
+      "<li><b>Ajout</b> · la page rappelle la relance du 10e jour, les pénalités des pays des clients et l’exclusion possible après trois rappels de suite restés sans dépôt ou sans paiement complet (guichet-unique-oss.md l. 75).</li>",
+      "<li><b>Ajout</b> · lignes : une par pays, type et taux, avec la base hors taxe, la TVA enregistrée des documents et la TVA du portail, base × taux arrondie au centime, côte à côte, avec la phrase qui dit pourquoi ; avoirs du trimestre sur des lignes du même trimestre déduits ; lues dans les tables de totaux (guichet-unique-oss.md l. 60).</li>",
+      "<li><b>Ajout</b> · corrections : une par trimestre corrigé et par pays, du montant de TVA, sans taux, dans les trois ans qui suivent la date limite du trimestre corrigé ; totaux par pays, jamais compensés entre pays, le total à payer jamais négatif (guichet-unique-oss.md l. 54, l. 55, l. 61 et l. 62).</li>",
+      "<li><b>Ajout</b> · « Télécharger (CSV) » et « Télécharger (XLSX) » donnent les lignes, les corrections et les totaux, à recopier sur le portail ; le registre du trimestre se télécharge à part (guichet-unique-oss.md l. 64 et l. 78).</li>",
+      "<li><b>Données fixes</b> · vue le 03/02/2028 ; 4e trimestre 2027 de SAS Mobile Express : Allemagne 19 %, base 1 862,40 €, TVA des documents 353,85 €, du portail 353,86 € ; Belgique 21 %, 1 245,00 €, 261,45 € ; Espagne 21 %, 540,00 €, 113,40 € ; Italie 22 %, 410,00 €, 90,20 € ; Luxembourg 17 %, 200,00 €, 34,00 € ; correction du 3e trimestre 2027 pour la Belgique, − 10,50 € (avoir) ; total à payer 842,41 € ; aucun dépôt noté.</li>",
+      "<li><b>Repris</b> · l’en-tête, le menu, la forme des listes et les boutons « Télécharger » de N7.9-ventes-dans-l-union.</li>"
+     ]
+    },
+    "images-module-07/index.html": {
+     "facon": "galerie",
+     "mods": [],
+     "texte_base_de": "images-module-07/index.html",
+     "sections": [
+      "W19b-7"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<p class=\"chapeau\">137 écrans,",
+       "<p class=\"chapeau\">149 écrans,",
+       "W19b-7"
+      ],
+      [
+       "html",
+       "(548 images,",
+       "(596 images,",
+       "W19b-7"
+      ],
+      [
+       "html",
+       ": 75 écrans nouveaux,",
+       ": 87 écrans nouveaux,",
+       "W19b-7"
+      ],
+      [
+       "texte",
+       "137 écrans",
+       "149 écrans",
+       "W19b-7"
+      ],
+      [
+       "texte",
+       "548 images",
+       "596 images",
+       "W19b-7"
+      ],
+      [
+       "texte",
+       "75 écrans nouveaux",
+       "87 écrans nouveaux",
+       "W19b-7"
+      ],
+      [
+       "html",
+       "l’approche, le dépassement et la lecture seule.</h3>",
+       "l’approche, le dépassement, la lecture seule et l’inscription au guichet unique (OSS).</h3>",
+       "W19b-7"
+      ],
+      [
+       "html",
+       "toute vente à distance est refusée jusqu’au 31/12/2027 ; la case est cochée",
+       "toute vente à distance est refusée jusqu’au 31/12/2027, sauf inscription au guichet unique (OSS) ; la case est cochée",
+       "W19b-7"
+      ],
+      [
+       "texte",
+       "l’approche, le dépassement et la lecture seule.",
+       "l’approche, le dépassement, la lecture seule et l’inscription au guichet unique (OSS).",
+       "W19b-7"
+      ],
+      [
+       "texte",
+       "toute vente à distance est refusée jusqu’au 31/12/2027 ; la case est cochée",
+       "toute vente à distance est refusée jusqu’au 31/12/2027, sauf inscription au guichet unique (OSS) ; la case est cochée",
+       "W19b-7"
+      ],
+      [
+       "html",
+       "<li><a href=\"#sec-N7.9\">N7.9 · Ventes dans l’Union</a></li>",
+       "<li><a href=\"#sec-N7.9\">N7.9 · Ventes dans l’Union</a></li><li><a href=\"#sec-N7.14\">N7.14 · Vente à distance au taux du pays du client</a></li><li><a href=\"#sec-N7.15\">N7.15 · Guichet unique (OSS)</a></li>",
+       "W19b-7"
+      ],
+      [
+       "html",
+       "<h3 id=\"sec-N7.9\" style=\"margin:28px 0 0;font-size:16px;color:var(--texte-2)\">",
+       "<section class=\"ecran\" id=\"N7.8-ventes-a-distance-noter-l-inscription\"><div class=\"ecran__tete\"><h3>Ventes à distance dans l’Union · noter l’inscription au guichet unique</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.8-ventes-a-distance-noter-l-inscription</span></div><p>La fenêtre « Noter l’inscription au guichet unique », au propriétaire seul : la date de la demande et la date d’effet, avec le code à 6 chiffres. <a href=\"N7.8-ventes-a-distance-noter-l-inscription.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-noter-l-inscription-clair-1280.webp\" alt=\"Ventes à distance dans l’Union · noter l’inscription au guichet unique, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-noter-l-inscription-sombre-1280.webp\" alt=\"Ventes à distance dans l’Union · noter l’inscription au guichet unique, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-noter-l-inscription-clair-390.webp\" alt=\"Ventes à distance dans l’Union · noter l’inscription au guichet unique, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-noter-l-inscription-sombre-390.webp\" alt=\"Ventes à distance dans l’Union · noter l’inscription au guichet unique, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.8-ventes-a-distance-inscrite-au-guichet-unique\"><div class=\"ecran__tete\"><h3>Ventes à distance dans l’Union · inscrite au guichet unique</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.8-ventes-a-distance-inscrite-au-guichet-unique</span></div><p>La société inscrite depuis le 01/04/2027 vend au taux du pays du client, même sous le seuil ; la case ne se demande plus. <a href=\"N7.8-ventes-a-distance-inscrite-au-guichet-unique.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-inscrite-au-guichet-unique-clair-1280.webp\" alt=\"Ventes à distance dans l’Union · inscrite au guichet unique, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-inscrite-au-guichet-unique-sombre-1280.webp\" alt=\"Ventes à distance dans l’Union · inscrite au guichet unique, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-inscrite-au-guichet-unique-clair-390.webp\" alt=\"Ventes à distance dans l’Union · inscrite au guichet unique, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-inscrite-au-guichet-unique-sombre-390.webp\" alt=\"Ventes à distance dans l’Union · inscrite au guichet unique, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.8-ventes-a-distance-noter-la-fin-de-l-inscription\"><div class=\"ecran__tete\"><h3>Ventes à distance dans l’Union · noter la fin de l’inscription</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.8-ventes-a-distance-noter-la-fin-de-l-inscription</span></div><p>La sortie ou l’exclusion, avec sa date d’effet, premier jour d’un trimestre ; la vente à distance reprend ensuite la règle du seuil. <a href=\"N7.8-ventes-a-distance-noter-la-fin-de-l-inscription.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-clair-1280.webp\" alt=\"Ventes à distance dans l’Union · noter la fin de l’inscription, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-sombre-1280.webp\" alt=\"Ventes à distance dans l’Union · noter la fin de l’inscription, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-clair-390.webp\" alt=\"Ventes à distance dans l’Union · noter la fin de l’inscription, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-sombre-390.webp\" alt=\"Ventes à distance dans l’Union · noter la fin de l’inscription, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><h3 id=\"sec-N7.9\" style=\"margin:28px 0 0;font-size:16px;color:var(--texte-2)\">",
+       "W19b-7"
+      ],
+      [
+       "html",
+       "<h2 class=\"groupe\">Ajouts aux écrans existants</h2>",
+       "<h3 id=\"sec-N7.14\" style=\"margin:28px 0 0;font-size:16px;color:var(--texte-2)\">N7.14 · Vente à distance au taux du pays du client — La création et la fiche d’une facture de vente à distance, au taux du pays du client, et le refus faute d’inscription.</h3><section class=\"ecran\" id=\"N7.14-creer-facture-vente-a-distance-taux-du-pays\"><div class=\"ecran__tete\"><h3>Créer Facture · vente à distance au taux de la Belgique</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.14-creer-facture-vente-a-distance-taux-du-pays</span></div><p>Chaque ligne propose les taux du pays du client, son taux normal choisi d’office ; le prix hors taxe de la vente en France se garde. <a href=\"N7.14-creer-facture-vente-a-distance-taux-du-pays.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.14-creer-facture-vente-a-distance-taux-du-pays-clair-1280.webp\" alt=\"Créer Facture · vente à distance au taux de la Belgique, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.14-creer-facture-vente-a-distance-taux-du-pays-sombre-1280.webp\" alt=\"Créer Facture · vente à distance au taux de la Belgique, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.14-creer-facture-vente-a-distance-taux-du-pays-clair-390.webp\" alt=\"Créer Facture · vente à distance au taux de la Belgique, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.14-creer-facture-vente-a-distance-taux-du-pays-sombre-390.webp\" alt=\"Créer Facture · vente à distance au taux de la Belgique, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.14-creer-facture-vente-a-distance-refusee\"><div class=\"ecran__tete\"><h3>Créer Facture · vente à distance refusée</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.14-creer-facture-vente-a-distance-refusee</span></div><p>Seuil dépassé, société pas inscrite au guichet unique : la vente est refusée, sans montant ni autre établissement. <a href=\"N7.14-creer-facture-vente-a-distance-refusee.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.14-creer-facture-vente-a-distance-refusee-clair-1280.webp\" alt=\"Créer Facture · vente à distance refusée, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.14-creer-facture-vente-a-distance-refusee-sombre-1280.webp\" alt=\"Créer Facture · vente à distance refusée, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.14-creer-facture-vente-a-distance-refusee-clair-390.webp\" alt=\"Créer Facture · vente à distance refusée, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.14-creer-facture-vente-a-distance-refusee-sombre-390.webp\" alt=\"Créer Facture · vente à distance refusée, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.14-fiche-facture-vente-a-distance-taux-du-pays\"><div class=\"ecran__tete\"><h3>Fiche d’une facture · vente à distance au taux de la Belgique</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.14-fiche-facture-vente-a-distance-taux-du-pays</span></div><p>Chaque ligne garde le pays et le taux choisis ; « TVA par taux » sépare le taux de chaque pays. <a href=\"N7.14-fiche-facture-vente-a-distance-taux-du-pays.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.14-fiche-facture-vente-a-distance-taux-du-pays-clair-1280.webp\" alt=\"Fiche d’une facture · vente à distance au taux de la Belgique, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.14-fiche-facture-vente-a-distance-taux-du-pays-sombre-1280.webp\" alt=\"Fiche d’une facture · vente à distance au taux de la Belgique, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.14-fiche-facture-vente-a-distance-taux-du-pays-clair-390.webp\" alt=\"Fiche d’une facture · vente à distance au taux de la Belgique, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.14-fiche-facture-vente-a-distance-taux-du-pays-sombre-390.webp\" alt=\"Fiche d’une facture · vente à distance au taux de la Belgique, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><h3 id=\"sec-N7.15\" style=\"margin:28px 0 0;font-size:16px;color:var(--texte-2)\">N7.15 · Guichet unique (OSS) — Les déclarations de chaque trimestre, préparées par PILIQI, leur dépôt et leur paiement notés, et le retard.</h3><section class=\"ecran\" id=\"N7.15-guichet-unique-oss\"><div class=\"ecran__tete\"><h3>Guichet unique (OSS) · déclarations</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.15-guichet-unique-oss</span></div><p>Les déclarations de chaque trimestre, avec leur date limite, leur état, la TVA à payer, leur dépôt et leur paiement. <a href=\"N7.15-guichet-unique-oss.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.15-guichet-unique-oss-clair-1280.webp\" alt=\"Guichet unique (OSS) · déclarations, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-guichet-unique-oss-sombre-1280.webp\" alt=\"Guichet unique (OSS) · déclarations, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.15-guichet-unique-oss-clair-390.webp\" alt=\"Guichet unique (OSS) · déclarations, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-guichet-unique-oss-sombre-390.webp\" alt=\"Guichet unique (OSS) · déclarations, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.15-declaration-oss-prete\"><div class=\"ecran__tete\"><h3>Déclaration du guichet unique · à déposer</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.15-declaration-oss-prete</span></div><p>Les lignes par pays, type et taux, la TVA des documents et celle du portail, les corrections et le total à payer par pays. <a href=\"N7.15-declaration-oss-prete.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-prete-clair-1280.webp\" alt=\"Déclaration du guichet unique · à déposer, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-prete-sombre-1280.webp\" alt=\"Déclaration du guichet unique · à déposer, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-prete-clair-390.webp\" alt=\"Déclaration du guichet unique · à déposer, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-prete-sombre-390.webp\" alt=\"Déclaration du guichet unique · à déposer, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.15-declaration-oss-noter-le-depot\"><div class=\"ecran__tete\"><h3>Déclaration du guichet unique · noter le dépôt</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.15-declaration-oss-noter-le-depot</span></div><p>La date du dépôt, le numéro de référence unique et l’attestation de dépôt, avec le code à 6 chiffres. <a href=\"N7.15-declaration-oss-noter-le-depot.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-noter-le-depot-clair-1280.webp\" alt=\"Déclaration du guichet unique · noter le dépôt, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-noter-le-depot-sombre-1280.webp\" alt=\"Déclaration du guichet unique · noter le dépôt, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-noter-le-depot-clair-390.webp\" alt=\"Déclaration du guichet unique · noter le dépôt, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-noter-le-depot-sombre-390.webp\" alt=\"Déclaration du guichet unique · noter le dépôt, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.15-declaration-oss-deposee\"><div class=\"ecran__tete\"><h3>Déclaration du guichet unique · déposée, reste à payer</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.15-declaration-oss-deposee</span></div><p>Notée déposée, la déclaration se fige ; le paiement par virement reste à noter. <a href=\"N7.15-declaration-oss-deposee.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-deposee-clair-1280.webp\" alt=\"Déclaration du guichet unique · déposée, reste à payer, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-deposee-sombre-1280.webp\" alt=\"Déclaration du guichet unique · déposée, reste à payer, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-deposee-clair-390.webp\" alt=\"Déclaration du guichet unique · déposée, reste à payer, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-deposee-sombre-390.webp\" alt=\"Déclaration du guichet unique · déposée, reste à payer, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.15-declaration-oss-noter-le-paiement\"><div class=\"ecran__tete\"><h3>Déclaration du guichet unique · noter le paiement</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.15-declaration-oss-noter-le-paiement</span></div><p>La date, le montant et la référence du virement, qui cite le numéro de la déclaration. <a href=\"N7.15-declaration-oss-noter-le-paiement.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-noter-le-paiement-clair-1280.webp\" alt=\"Déclaration du guichet unique · noter le paiement, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-noter-le-paiement-sombre-1280.webp\" alt=\"Déclaration du guichet unique · noter le paiement, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-noter-le-paiement-clair-390.webp\" alt=\"Déclaration du guichet unique · noter le paiement, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-noter-le-paiement-sombre-390.webp\" alt=\"Déclaration du guichet unique · noter le paiement, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"ecran\" id=\"N7.15-declaration-oss-en-retard\"><div class=\"ecran__tete\"><h3>Déclaration du guichet unique · en retard</h3><span class=\"etiquette\">Nouveau</span><span class=\"fichier\">N7.15-declaration-oss-en-retard</span></div><p>Date limite passée sans dépôt noté : en rouge, avec le rappel de la relance et des pénalités. <a href=\"N7.15-declaration-oss-en-retard.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-en-retard-clair-1280.webp\" alt=\"Déclaration du guichet unique · en retard, mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-en-retard-sombre-1280.webp\" alt=\"Déclaration du guichet unique · en retard, mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-en-retard-clair-390.webp\" alt=\"Déclaration du guichet unique · en retard, mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N7.15-declaration-oss-en-retard-sombre-390.webp\" alt=\"Déclaration du guichet unique · en retard, mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><h2 class=\"groupe\">Ajouts aux écrans existants</h2>",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.8-ventes-a-distance-noter-l-inscription\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.8-ventes-a-distance-noter-l-inscription-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.8-ventes-a-distance-inscrite-au-guichet-unique\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.8-ventes-a-distance-inscrite-au-guichet-unique-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.8-ventes-a-distance-noter-la-fin-de-l-inscription\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.8-ventes-a-distance-noter-la-fin-de-l-inscription-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.14-creer-facture-vente-a-distance-taux-du-pays\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.14-creer-facture-vente-a-distance-taux-du-pays-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.14-creer-facture-vente-a-distance-refusee\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.14-creer-facture-vente-a-distance-refusee-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.14-fiche-facture-vente-a-distance-taux-du-pays\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.14-fiche-facture-vente-a-distance-taux-du-pays-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.15-guichet-unique-oss\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.15-guichet-unique-oss-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.15-declaration-oss-prete\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.15-declaration-oss-prete-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.15-declaration-oss-noter-le-depot\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.15-declaration-oss-noter-le-depot-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.15-declaration-oss-deposee\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.15-declaration-oss-deposee-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.15-declaration-oss-noter-le-paiement\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.15-declaration-oss-noter-le-paiement-sombre-390.webp\"",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N7.15-declaration-oss-en-retard\">",
+       "W19b-7"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N7.15-declaration-oss-en-retard-sombre-390.webp\"",
+       "W19b-7"
+      ]
+     ],
+     "bande": []
+    }
+   },
+   "sections": [
+    "W19b-1",
+    "W19b-2",
+    "W19b-3",
+    "W19b-4",
+    "W19b-5",
+    "W19b-6",
+    "W19b-7"
+   ]
+  },
+  "W19c": {
+   "pages": {
+    "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html": {
+     "facon": "cabinet",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+     "sections": [
+      "W19c-1"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<span class=\"chip info s\">Exportations</span></div></section>",
+       "<span class=\"chip info s\">Exportations</span><span class=\"chip info s\">Guichet unique (OSS)</span></div></section>",
+       "W19c-1"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · la pastille « Guichet unique (OSS) » revient dans les réglages fiscaux de 0702 : PILIQI tient le guichet unique, déclaration préparée dans PILIQI et déposée sur impots.gouv.fr ; la ligne « Retiré » d’avant (QM47) ne vaut plus ; la mission « Déclarations OSS trimestrielles » reste (guichet-unique-oss.md l. 58 et l. 88).</li>",
+      "<li><b>Ajout</b> · le cabinet lié qui voit la TVA de la société lit la déclaration du guichet dans l’onglet « TVA » du dossier, et ses échéances dans celles du dossier ; dans le dossier, son chef de mission note le dépôt et le paiement (guichet-unique-oss.md l. 69 et l. 88, QW19-6).</li>"
+     ],
+     "bande_base": 24
+    },
+    "images-module-03/E3.13-echeancier-sans-jour-de-depot.html": {
+     "facon": "cabinet",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html",
+     "sections": [
+      "W19c-2"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<b>Taxe de séjour du 4e trimestre</b><small>Reversement à la commune (selon sa délibération)</small></span><span class=\"ea\"><span class=\"chip\">Planifié</span></span></li></ul></section><section class=\"card\"><div class=\"ch\"><h3>Mai 2028</h3>",
+       "<b>Taxe de séjour du 4e trimestre</b><small>Reversement à la commune (selon sa délibération)</small></span><span class=\"ea\"><span class=\"chip\">Planifié</span></span></li><li><span class=\"edt\"><b>31</b><small>janv. 2028</small></span><span class=\"et\"><span class=\"dc c-g\" title=\"SAS Maison Ferrand\">0702</span> <b>Déclaration OSS du 4e trimestre 2027</b><small>Guichet unique · préparée dans PILIQI, déposée sur impots.gouv.fr et payée par virement</small></span><span class=\"ea\"><span class=\"chip\">Planifié</span></span></li></ul></section><section class=\"card\"><div class=\"ch\"><h3>Mai 2028</h3>",
+       "W19c-2"
+      ],
+      [
+       "ajout",
+       "Déclaration OSS du 4e trimestre 2027",
+       "W19c-2"
+      ],
+      [
+       "html",
+       "<button class=\"fc on\" data-a=\"go\" data-r='{\"v\":\"ech\",\"f\":\"all\"}'>Toutes <span>52</span></button>",
+       "<button class=\"fc on\" data-a=\"go\" data-r='{\"v\":\"ech\",\"f\":\"all\"}'>Toutes <span>53</span></button>",
+       "W19c-2"
+      ],
+      [
+       "html",
+       "<button class=\"fc\" data-a=\"go\" data-r='{\"v\":\"ech\",\"f\":\"Fiscal\"}'>Fiscal <span>36</span></button>",
+       "<button class=\"fc\" data-a=\"go\" data-r='{\"v\":\"ech\",\"f\":\"Fiscal\"}'>Fiscal <span>37</span></button>",
+       "W19c-2"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · l’échéance du 31/01/2028 de 0702, « Déclaration OSS du 4e trimestre 2027 », revient, sans montant : PILIQI prépare la déclaration du guichet, que le cabinet dépose sur impots.gouv.fr ; la ligne « Retiré » d’avant (QM47) ne vaut plus ; « Toutes 52 » → « Toutes 53 », « Fiscal 36 » → « Fiscal 37 » (guichet-unique-oss.md l. 58, l. 59 et l. 88).</li>",
+      "<li><b>Ajout</b> · la date limite est le dernier jour du mois qui suit le trimestre, lue au calendrier fiscal de l’année (guichet-unique-oss.md l. 59).</li>"
+     ],
+     "bande_base": 25
+    },
+    "images-module-14/N14.5-guichet-unique-oss-cabinet.html": {
+     "facon": "nouveau",
+     "depart": "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+     "titre": "TVA · guichet unique (OSS)",
+     "compte": "Inès B., collaboratrice comptable du cabinet, dans le dossier 0633, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+     "sections": [
+      "W19c-3"
+     ],
+     "verifs": [
+      [
+       "html",
+       "Livraison intracommunautaire, exonérée</div></div></div></section>",
+       "Livraison intracommunautaire, exonérée</div></div></div></section><section class=\"carte\"><div class=\"carte__tete\"><h2 class=\"carte__titre\">Guichet unique (OSS)</h2></div><p class=\"petit13\">Inscrite au guichet unique depuis le 01/07/2027 : ses ventes à distance dans l’Union se déclarent chaque trimestre.</p><div class=\"tab13 tab14\" style=\"--cols:minmax(0,1fr) 110px minmax(0,1fr) minmax(0,1.3fr)\" role=\"table\"><div class=\"tab13__tete\" role=\"row\"><span role=\"columnheader\">Trimestre</span><span role=\"columnheader\">Date limite</span><span role=\"columnheader\" class=\"r\">TVA à payer</span><span role=\"columnheader\">État</span></div><div class=\"tab13__ligne\" role=\"row\"><div data-l=\"Trimestre\" role=\"cell\">4e trimestre 2027</div><div data-l=\"Date limite\" role=\"cell\">31/01/2028</div><div data-l=\"TVA à payer\" role=\"cell\"><span class=\"monnaie14\">—</span></div><div data-l=\"État\" role=\"cell\"><span class=\"pastille pastille--info\"><span class=\"pastille__point\"></span>En cours</span></div></div><div class=\"tab13__ligne\" role=\"row\"><div data-l=\"Trimestre\" role=\"cell\">3e trimestre 2027</div><div data-l=\"Date limite\" role=\"cell\">31/10/2027</div><div data-l=\"TVA à payer\" role=\"cell\"><span class=\"monnaie14\">461,60 €</span></div><div data-l=\"État\" role=\"cell\"><span class=\"pastille pastille--ok\"><span class=\"pastille__point\"></span>Payée le 28/10/2027</span></div></div></div><div class=\"tab13 tab14\" style=\"--cols:minmax(0,1fr) 90px minmax(0,1fr) minmax(0,1fr)\" role=\"table\"><div class=\"tab13__tete\" role=\"row\"><span role=\"columnheader\">3e trimestre 2027</span><span role=\"columnheader\">Taux</span><span role=\"columnheader\" class=\"r\">Base HT</span><span role=\"columnheader\" class=\"r\">TVA</span></div><div class=\"tab13__ligne\" role=\"row\"><div data-l=\"3e trimestre 2027\" role=\"cell\">Allemagne</div><div data-l=\"Taux\" role=\"cell\">19 %</div><div data-l=\"Base HT\" role=\"cell\"><span class=\"monnaie14\">860,00 €</span></div><div data-l=\"TVA\" role=\"cell\"><span class=\"monnaie14\">163,40 €</span></div></div><div class=\"tab13__ligne\" role=\"row\"><div data-l=\"3e trimestre 2027\" role=\"cell\">Belgique</div><div data-l=\"Taux\" role=\"cell\">21 %</div><div data-l=\"Base HT\" role=\"cell\"><span class=\"monnaie14\">1 420,00 €</span></div><div data-l=\"TVA\" role=\"cell\"><span class=\"monnaie14\">298,20 €</span></div></div></div><p class=\"petit13\">PILIQI prépare la déclaration de chaque trimestre ; elle se dépose sur impots.gouv.fr et se paie par virement. Le chef de mission du dossier note son dépôt et son paiement, avec la double authentification.</p></section>",
+       "W19c-3"
+      ],
+      [
+       "ajout",
+       "Inscrite au guichet unique depuis le 01/07/2027 : ses ventes à distance dans l’Union se déclarent chaque trimestre.",
+       "W19c-3"
+      ],
+      [
+       "ajout",
+       "Payée le 28/10/2027",
+       "W19c-3"
+      ],
+      [
+       "ajout",
+       "Le chef de mission du dossier note son dépôt et son paiement, avec la double authentification.",
+       "W19c-3"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--nouveau\">Nouvel écran</b> · N14.5 · onglet « TVA » du dossier 0633, vu par Inès B., collaboratrice comptable : la société, inscrite au guichet unique, a ses déclarations par trimestre, avec la date limite, la TVA à payer et l’état, et le détail par pays du dernier trimestre déclaré (guichet-unique-oss.md l. 60, l. 70 et l. 88).</li>",
+      "<li><b>Ajout</b> · le dépôt et le paiement se notent par le chef de mission d’un cabinet lié qui voit la TVA de la société, dans le dossier, avec la double authentification ; une collaboratrice les lit sans geste (guichet-unique-oss.md l. 69, QW19-6).</li>",
+      "<li><b>Données fixes</b> · 0633 SAS Lebrun Mobile inscrite au guichet unique depuis le 01/07/2027 ; 3e trimestre 2027 : Allemagne 19 %, base 860,00 €, TVA 163,40 € ; Belgique 21 %, base 1 420,00 €, TVA 298,20 € ; 461,60 € payés le 28/10/2027 ; 4e trimestre en cours au 03/12/2027.</li>",
+      "<li><b>Repris</b> · l’en-tête du dossier, les onglets, les deux cartes et leur forme de N14.4-ventes-dans-l-union-et-e-reporting-cabinet.</li>"
+     ]
+    },
+    "images-module-14/index.html": {
+     "facon": "galerie",
+     "mods": [],
+     "texte_base_de": "images-module-14/index.html",
+     "sections": [
+      "W19c-4"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<p class=\"chapeau\">56 pages,",
+       "<p class=\"chapeau\">57 pages,",
+       "W19c-4"
+      ],
+      [
+       "html",
+       "(224 images,",
+       "(228 images,",
+       "W19c-4"
+      ],
+      [
+       "html",
+       ", 15 écrans nouveaux.",
+       ", 16 écrans nouveaux.",
+       "W19c-4"
+      ],
+      [
+       "texte",
+       "56 pages",
+       "57 pages",
+       "W19c-4"
+      ],
+      [
+       "texte",
+       "224 images",
+       "228 images",
+       "W19c-4"
+      ],
+      [
+       "texte",
+       "15 écrans nouveaux",
+       "16 écrans nouveaux",
+       "W19c-4"
+      ],
+      [
+       "html",
+       "<li><a href=\"#sec-N14.4\">N14.4 · TVA sur la marge, ventes dans l’Union, e-reporting</a></li>",
+       "<li><a href=\"#sec-N14.4\">N14.4 · TVA sur la marge, ventes dans l’Union, e-reporting</a></li><li><a href=\"#sec-N14.5\">N14.5 · Guichet unique (OSS)</a></li>",
+       "W19c-4"
+      ],
+      [
+       "html",
+       "<section class=\"departs\">",
+       "<h3 id=\"sec-N14.5\" style=\"margin:28px 0 0;font-size:16px;color:var(--texte-2)\">N14.5 · Guichet unique (OSS) — Les déclarations du guichet dans l’onglet « TVA » du dossier.</h3><section class=\"ecran\" id=\"N14.5-guichet-unique-oss-cabinet\"><div class=\"ecran__tete\"><h3>TVA · guichet unique (OSS)</h3><span class=\"etiquette\">Nouvel écran</span><span class=\"fichier\">N14.5-guichet-unique-oss-cabinet</span></div><p>Les déclarations du guichet par trimestre, et le détail par pays du dernier trimestre déclaré ; le chef de mission note le dépôt et le paiement. <a href=\"N14.5-guichet-unique-oss-cabinet.html\">Ouvrir la page</a></p><div class=\"grille\"><figure><div class=\"cadre\"><img src=\"N14.5-guichet-unique-oss-cabinet-clair-1280.webp\" alt=\"TVA · guichet unique (OSS), mode clair, 1280 px\"></div><figcaption>Clair · 1280 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N14.5-guichet-unique-oss-cabinet-sombre-1280.webp\" alt=\"TVA · guichet unique (OSS), mode sombre, 1280 px\"></div><figcaption>Sombre · 1280 px</figcaption></figure></div><div class=\"grille grille--telephone\"><figure><div class=\"cadre\"><img src=\"N14.5-guichet-unique-oss-cabinet-clair-390.webp\" alt=\"TVA · guichet unique (OSS), mode clair, 390 px\"></div><figcaption>Clair · 390 px</figcaption></figure><figure><div class=\"cadre\"><img src=\"N14.5-guichet-unique-oss-cabinet-sombre-390.webp\" alt=\"TVA · guichet unique (OSS), mode sombre, 390 px\"></div><figcaption>Sombre · 390 px</figcaption></figure></div></section><section class=\"departs\">",
+       "W19c-4"
+      ],
+      [
+       "html_ajout",
+       "<section class=\"ecran\" id=\"N14.5-guichet-unique-oss-cabinet\">",
+       "W19c-4"
+      ],
+      [
+       "html_ajout",
+       "<img src=\"N14.5-guichet-unique-oss-cabinet-sombre-390.webp\"",
+       "W19c-4"
+      ]
+     ],
+     "bande": []
+    }
+   },
+   "sections": [
+    "W19c-1",
+    "W19c-2",
+    "W19c-3",
+    "W19c-4"
+   ]
+  }
+ }
+}

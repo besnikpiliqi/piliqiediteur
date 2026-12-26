@@ -1,0 +1,5 @@
+const { chromium } = require('playwright'); const path=require('path');
+(async()=>{const b=await chromium.launch({channel:'chromium',args:['--lang=fr-FR']});
+for(const f of process.argv.slice(2)){for(const w of [1280,390]){const p=await (await b.newContext({viewport:{width:w,height:900},locale:'fr-FR'})).newPage();await p.goto('file://'+path.resolve(f));await p.evaluate(()=>document.fonts.ready);
+console.log(path.basename(f),w,JSON.stringify(await p.evaluate(()=>{const g=s=>{const e=document.querySelector(s);if(!e)return null;const r=e.getBoundingClientRect();return [Math.round(r.top+scrollY),Math.round(r.height),getComputedStyle(e).position]};return {sh:document.documentElement.scrollHeight,app:g('#app'),voile:g('.voile'),fen:g('.voile > *'),parent:document.querySelector('.voile')?.parentElement.tagName+'#'+document.querySelector('.voile')?.parentElement.id,main:g('main'),wrap:getComputedStyle(document.querySelector('#app')||document.body).minHeight,dirs:[...document.body.children].map(e=>e.tagName+'.'+e.className+'#'+e.id+':'+Math.round(e.getBoundingClientRect().height))}})));}}
+await b.close();})();

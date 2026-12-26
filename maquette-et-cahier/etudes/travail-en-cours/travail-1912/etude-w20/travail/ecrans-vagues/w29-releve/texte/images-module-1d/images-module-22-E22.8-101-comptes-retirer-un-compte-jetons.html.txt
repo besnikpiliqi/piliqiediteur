@@ -1,0 +1,80 @@
+Comptes et rôles : retirer un compte qui a des jetons
+Annotation de maquette · ne se code pas
+Ajout · 101 « Comptes et rôles » : la fenêtre « Retirer » de H. Perrin s'enrichit d'une phrase quand le compte a des jetons de l'API ou des adresses de webhook.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · phrase « Ses [n] jetons de l'API seront révoqués et ses [n] adresses de webhook désactivées. Les outils qui s'en servent s'arrêteront. », quand le compte a des jetons ou des adresses (api-et-webhooks.md l. 27 ; api-et-webhooks.md l. 51).
+Données fixes · le compte H. Perrin a 3 jetons et 2 adresses dans cet exemple (inventé) ; un responsable ne crée jamais un jeton : cette fenêtre ne montre la phrase que si le compte en a ou a eu une adresse. La suspension ou le retrait ferme aussitôt les sessions et révoque les jetons.
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · cellule « Autorisations » de la ligne Montreuil · Croix-de-Chavaux de H. Perrin : « Tous les droits de l'établissement, sans case », puis les deux cases que le propriétaire lui a cochées, « Documents : télécharger les documents par période (ZIP ou CSV) » et « Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider) », dans un cadre « Ajout » (donnees-fixes-des-images.md, « Comptes » ; comptes-et-equipe.md l. 50 et l. 58).
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Comptes
+H. Perrin
+H. Perrin
+Rôle et autorisations
+Redonner l'accès
+Changer de rôle
+Suspendre
+Retirer de la société
+Équipe de l'établissement
+Nom
+H. Perrin
+Identifiant de connexion
+26581430
+Adresse e-mail de contact
+Non renseignée
+Rôle dans la société
+Responsable
+Statut
+Actif
+Mot de passe
+Choisi par la personne
+Dernière connexion
+aujourd'hui à 09:02
+Établissement
+Établissement
+Rôle
+Autorisations
+Nomination
+Montreuil · Croix-de-Chavaux
+Responsable
+Tous les droits de l'établissement, sans case
+Documents : télécharger les documents par période (ZIP ou CSV)
+Charges : ajouter (déposer leurs pièces et écrire leurs chiffres, sans les valider)
+Nommé par S. Haddad
+Retirer de la société
+H. Perrin
+Ses 3 jetons de l'API seront révoqués et ses 2 adresses de webhook désactivées. Les outils qui s'en servent s'arrêteront.
+[CHAMP 28f584fa-5f56-4e00-b152-407e3aee083e] [CHAMP 34d49e79-8ed5-4b6d-a144-8361d649e5fc]
+Annuler
+Retirer de la société

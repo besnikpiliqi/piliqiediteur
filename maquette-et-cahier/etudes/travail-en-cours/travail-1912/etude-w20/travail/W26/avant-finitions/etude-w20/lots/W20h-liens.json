@@ -1,0 +1,327 @@
+[
+ {
+  "page": "N18.2-apercu-compte-rendu-dsn-pdf",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.3-apercu-document-juridique-depose-recepisse-depot",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.1-apercu-piece-paie-deposee-bulletins-journal-paie",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.2-fenetre-noter-formalite-cote-societe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.2-fenetre-noter-formalite-cote-societe",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.2-fenetre-noter-formalite-cote-societe",
+  "libelle": "Noter la formalité",
+  "cible": "18:N18.2-fenetre-noter-formalite-cote-societe-apres"
+ },
+ {
+  "page": "N18.2-fenetre-noter-formalite-cote-societe-apres",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+  "libelle": "État",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.7-fenetre-noter-echeance-foyer-fiscal",
+  "libelle": "Noter l’échéance",
+  "cible": "18:N18.7-fenetre-noter-echeance-foyer-fiscal-apres"
+ },
+ {
+  "page": "N18.7-notes-foyer-fiscal-cours-modification",
+  "libelle": "Enregistrer les notes",
+  "cible": "18:N18.7-notes-foyer-fiscal-cours-modification-apres"
+ },
+ {
+  "page": "N18.7-notes-foyer-fiscal-cours-modification",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.7-notes-foyer-fiscal-cours-modification",
+  "libelle": "Notes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.1-notes-conseil-cours-modification",
+  "libelle": "Enregistrer les notes",
+  "cible": "18:N18.1-notes-conseil-cours-modification-apres"
+ },
+ {
+  "page": "N18.1-notes-conseil-cours-modification",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.1-notes-conseil-cours-modification",
+  "libelle": "Notes de conseil",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.4-reglages-juridiques-societe-modification-associe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.4-reglages-juridiques-societe-modification-associe",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.4-reglages-juridiques-societe-modification-associe",
+  "libelle": "Associé unique",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.4-reglages-juridiques-societe-modification-associe",
+  "libelle": "L’associé unique est le seul dirigeant (président ou gérant)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.4-reglages-juridiques-societe-modification-associe",
+  "libelle": "La consultation écrite ou l’acte signé de tous les associés est prévu par les statuts",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.4-reglages-juridiques-societe-modification-associe",
+  "libelle": "Enregistrer les réglages",
+  "cible": "18:N18.4-reglages-juridiques-societe-modification-associe-apres"
+ },
+ {
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "libelle": "Reprendre l’identité légale",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "libelle": "Niveau de risque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "libelle": "Personne politiquement exposée ou pays listé",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "libelle": "Décision",
+  "cible": "affichage"
+ },
+ {
+  "page": "N18.2-revue-annuelle-vigilance-dossier",
+  "libelle": "Enregistrer la revue",
+  "cible": "18:N18.2-revue-annuelle-vigilance-dossier-apres"
+ },
+ {
+  "page": "N18.6-fenetre-noter-distribution-vue-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.6-fenetre-noter-distribution-vue-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.6-fenetre-noter-distribution-vue-expert-comptable",
+  "libelle": "Noter la distribution",
+  "cible": "18:N18.6-expert-comptable-distribution-et-2777"
+ },
+ {
+  "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+  "libelle": "Déposer la décision",
+  "cible": "18:N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres"
+ },
+ {
+  "page": "N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+  "libelle": "Noter",
+  "cible": "18:N18.6-fenetre-noter-paiement-2777-vue-expert-comptable-apres"
+ },
+ {
+  "page": "N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+  "libelle": "Envoyer la demande",
+  "cible": "18:N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres"
+ },
+ {
+  "page": "N18.3-ecriture-affectation-distribution-proposee-vue-s",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.3-ecriture-affectation-distribution-proposee-vue-s",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N18.3-ecriture-affectation-distribution-proposee-vue-s",
+  "libelle": "Saisir au brouillard",
+  "cible": "18:N18.3-ecriture-affectation-distribution-proposee-vue-s-apres"
+ },
+ {
+  "page": "N18.3-juridique-espace-jm-j-masson-proprietaire-sarl-t",
+  "libelle": "Ouvrir la décision",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.3-juridique-espace-jm-j-masson-proprietaire-sarl-t",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.3-juridique-espace-jm-j-masson-proprietaire-sarl-t",
+  "libelle": "Noter une formalité",
+  "cible": "18:N18.2-fenetre-noter-formalite-cote-societe"
+ },
+ {
+  "page": "N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h",
+  "libelle": "Ouvrir la décision",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h",
+  "libelle": "Noter une formalité",
+  "cible": "18:N18.2-fenetre-noter-formalite-cote-societe"
+ },
+ {
+  "page": "N18.3-juridique-espace-nb-n-bernard-administrateur-sas",
+  "libelle": "Ouvrir la décision",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.3-juridique-espace-nb-n-bernard-administrateur-sas",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.9-juridique-espace-rl-r-lambert-administrateur-tou",
+  "libelle": "Ouvrir la décision",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.9-juridique-espace-rl-r-lambert-administrateur-tou",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.4-juridique-espace-cp-c-perrin-administrateur-sarl",
+  "libelle": "Ouvrir la décision",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.4-juridique-espace-cp-c-perrin-administrateur-sarl",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.3-apercu-document-juridique-depose-recepisse-depot"
+ },
+ {
+  "page": "N18.4-paie-espace-jm-j-masson-proprietaire-sarl-troc-m",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.1-apercu-piece-paie-deposee-bulletins-journal-paie"
+ },
+ {
+  "page": "N18.4-paie-espace-jm-j-masson-proprietaire-sarl-troc-m",
+  "libelle": "Ouvrir l’échange « Paie »",
+  "cible": "18:N18.4-societe-variables-du-mois"
+ },
+ {
+  "page": "N18.4-paie-espace-jm-j-masson-proprietaire-sarl-troc-m",
+  "libelle": "Déposer les pièces de paie",
+  "cible": "18:N18.1-societe-deposer-les-pieces-de-paie"
+ },
+ {
+  "page": "N18.4-paie-espace-jm-j-masson-proprietaire-sarl-troc-m",
+  "libelle": "Noter le dépôt de la DSN",
+  "cible": "18:N18.2-societe-noter-le-depot-de-la-dsn"
+ },
+ {
+  "page": "N18.4-paie-espace-cp-c-perrin-administrateur-sarl-troc",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.1-apercu-piece-paie-deposee-bulletins-journal-paie"
+ },
+ {
+  "page": "N18.4-paie-espace-cp-c-perrin-administrateur-sarl-troc",
+  "libelle": "Ouvrir l’échange « Paie »",
+  "cible": "18:N18.4-societe-compte-paie-en-lecture-seule"
+ },
+ {
+  "page": "N18.9-paie-espace-rl-r-lambert-administrateur-tous-eta",
+  "libelle": "Ouvrir",
+  "cible": "18:N18.1-apercu-piece-paie-deposee-bulletins-journal-paie"
+ }
+]

@@ -1,0 +1,136 @@
+Fenêtre modifier le fournisseur de la société · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Modifier le fournisseur de la société : la fenêtre qui s'ouvre depuis « Modifier » sur la fiche d'un fournisseur, avec les champs de « Nouveau fournisseur » préremplis ; un fournisseur archivé reste modifiable dans l'espace de la société (catalogue.md l. 90).
+Ajout · la modification vaut pour toute la société et s'inscrit au journal d'audit (catalogue.md l. 85).
+Ajout · le SIRET est unique dans la société : un SIRET déjà pris est refusé (catalogue.md l. 91 et l. 94).
+Ajout · le contact et sa fonction sont facultatifs, 100 caractères au plus ; le compte bancaire et les documents se changent depuis leurs propres blocs (catalogue.md l. 99 à l. 105).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Distrimobile France
+Distrimobile France Archivé
+Modifier Restaurer
+Ce fournisseur n'est plus proposé dans vos établissements.
+Nom
+Distrimobile France
+SIREN
+009 307 554
+SIRET
+009 307 554 87459
+N° de TVA
+FR60009307554
+Adresse
+12 rue de la Réunion, 75020 Paris
+Pays
+France métropolitaine
+Téléphone
+01 55 00 12 34
+E-mail
+[adresse masquée]
+Contact Nadia Weber · Responsable commerciale
+Appeler Écrire
+Créée le 12/03/2027 dans La société par N. Lebrun · modifiée le 04/11/2027 dans Vincennes · Château par T. Girard.
+Compte bancaire
+Compte en cours
+Titulaire DISTRIMOBILE FRANCE SAS
+BIC ZZZZFRPPXXX
+Depuis le 12/03/2027
+Enregistré par · confirmé par N. Lebrun · S. Haddad
+IBAN •••• 8945 Afficher l'IBAN
+PILIQI ne vérifie pas ce compte et ne fait aucun virement : votre banque vérifiera, à chaque virement, que le nom du titulaire correspond à l'IBAN. Écrivez le titulaire exactement comme sur le RIB.
+Comparer un IBAN Changer de compte
+Historique des comptes
+12/03/2027 14:20 Compte •••• 8945 enregistré par N. Lebrun, confirmé par S. Haddad le 12/03/2027
+Un compte remplacé ou refusé se garde dix ans : ses quatre derniers caractères, son titulaire et ses dates.
+Achats par établissement
+Établissement
+Factures d'achat
+Avoirs fournisseur
+Total TTC
+Dernière facture
+Montreuil · Croix-de-Chavaux
+2
+0
+1 111,94 €
+13/11/2027
+Vincennes · Château
+1
+1
+286,20 €
+02/11/2027
+Paris 11e · Oberkampf
+1
+0
+370,36 €
+18/10/2027
+Documents
+RIB-distrimobile-2027.pdf
+RIB
+RIB · PDF · 88 Ko · ajouté le 12/03/2027 à 14:18 par N. Lebrun
+Télécharger Retirer
+attestation-urssaf-2027.pdf
+Attestation
+Attestation · PDF · 210 Ko · ajouté le 02/07/2027 à 09:02 par S. Haddad
+Télécharger Retirer
+conditions-generales-2027.pdf
+Conditions générales
+Conditions générales · PDF · 1,4 Mo · ajouté le 12/03/2027 à 14:21 par N. Lebrun
+Télécharger Retirer
+Ajouter un document
+Le téléchargement du RIB s'inscrit au journal d'audit comme « IBAN affiché », puisqu'il montre l'IBAN entier. Un document retiré reste gardé, marqué « Retiré » : il ne s'efface pas avant dix ans.
+Modifier le fournisseur
+Distrimobile France · la fiche sert à toute la société
+Pays ou territoire
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Un fournisseur établi en France a son SIREN ; hors de France ou à Monaco, son n° de TVA ou un autre identifiant, sans SIREN.
+Nom du fournisseur
+[CHAMP Distrimobile France]
+SIREN
+[CHAMP 009307554]
+SIRET facultatif
+[CHAMP 00930755487459]
+N° de TVA facultatif
+[CHAMP FR60009307554]
+Adresse facultatif
+[CHAMP 12 rue de la Réunion]
+Code postal et ville facultatif
+[CHAMP 75020 Paris]
+Téléphone facultatif
+[CHAMP 01 55 00 12 40]
+E-mail facultatif
+[CHAMP [adresse masquée]]
+Contact facultatif
+[CHAMP Nadia Weber]
+Fonction facultatif
+[CHAMP Responsable commerciale]
+Annuler Enregistrer

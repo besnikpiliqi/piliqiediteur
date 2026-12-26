@@ -1,0 +1,841 @@
+{
+ "partie": "26b",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "N16.10-refus-demande-lien-dr-k",
+   "index": 5,
+   "libelle": "Accueil",
+   "cible": "F26.22-R13.1-accueil-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.10-refus-demande-lien-dr-k",
+   "index": 6,
+   "libelle": "Dossiers",
+   "cible": "F26.22-R13.3-dossiers-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.10-refus-demande-lien-dr-k",
+   "index": 37,
+   "libelle": "Refuser",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.10-refus-demande-lien-dr-k-apres",
+   "index": 5,
+   "libelle": "Accueil",
+   "cible": "F26.22-R13.1-accueil-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N16.10-refus-demande-lien-dr-k-apres",
+   "index": 6,
+   "libelle": "Dossiers",
+   "cible": "F26.22-R13.3-dossiers-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F26.22-R13.4-equipes-des-dossiers",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0427 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.4-equipes-des-dossiers",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0512 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.4-equipes-des-dossiers",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0388 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.4-equipes-des-dossiers",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0633 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.4-equipes-des-dossiers",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0641 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.4-equipes-des-dossiers",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0655 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.4-equipes-des-dossiers",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0719 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.4-equipes-des-dossiers",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0731 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.4-membres",
+   "index": 34,
+   "libelle": "Fiche",
+   "cible": "F26.22-N13.1-fiche-d-un-membre",
+   "raison": "fiche d'un autre membre : seule fiche de membre dessinée (Paul R.), au plus proche"
+  },
+  {
+   "page": "F26.22-R13.4-membres",
+   "index": 36,
+   "libelle": "Fiche",
+   "cible": "F26.22-N13.1-fiche-d-un-membre",
+   "raison": "fiche d'un autre membre : seule fiche de membre dessinée (Paul R.), au plus proche"
+  },
+  {
+   "page": "F26.22-R13.4-membres",
+   "index": 37,
+   "libelle": "Fiche",
+   "cible": "F26.22-N13.1-fiche-d-un-membre",
+   "raison": "fiche d'un autre membre : seule fiche de membre dessinée (Paul R.), au plus proche"
+  },
+  {
+   "page": "F26.22-R13.4-membres",
+   "index": 38,
+   "libelle": "Fiche",
+   "cible": "F26.22-N13.1-fiche-d-un-membre",
+   "raison": "fiche d'un autre membre : seule fiche de membre dessinée (Paul R.), au plus proche"
+  },
+  {
+   "page": "F26.22-R13.4-membres",
+   "index": 39,
+   "libelle": "Fiche",
+   "cible": "F26.22-N13.1-fiche-d-un-membre",
+   "raison": "fiche d'un autre membre : seule fiche de membre dessinée (Paul R.), au plus proche"
+  },
+  {
+   "page": "F26.22-R13.4-membres",
+   "index": 40,
+   "libelle": "Fiche",
+   "cible": "F26.22-N13.1-fiche-d-un-membre",
+   "raison": "fiche d'un autre membre : seule fiche de membre dessinée (Paul R.), au plus proche"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0427 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0512 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0388 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0633 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0641 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 36,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0655 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 38,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0719 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 39,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0731 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "F26.22-R13.4-equipes-des-dossiers",
+   "raison": "fermer la fenêtre : la liste des équipes des dossiers qui est dessous"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 43,
+   "libelle": "Annuler",
+   "cible": "F26.22-R13.4-equipes-des-dossiers",
+   "raison": "annuler : la liste des équipes des dossiers qui est dessous"
+  },
+  {
+   "page": "F26.22-N13.2-equipe-du-dossier",
+   "index": 44,
+   "libelle": "Enregistrer l’équipe",
+   "cible": "F26.22-R13.4-equipes-des-dossiers",
+   "raison": "équipe enregistrée : la liste des équipes des dossiers (Maison Ferrand n'y est plus sans signataire, au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 41,
+   "libelle": "Ouvrir",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "inviter le Dr A. K. à relier son espace : dossier 0388 non relié (seule page de ce dossier dans la partie)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 42,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0655 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 54,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0633 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 55,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0641 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 56,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0655 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 57,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0702 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 66,
+   "libelle": "Voir la fiche",
+   "cible": "F26.22-N13.1-fiche-d-un-membre",
+   "raison": "fiche de Sarah V. : seule fiche de membre dessinée (Paul R.), au plus proche"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 68,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0512 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 69,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0641 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 70,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0702 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.1-accueil-proprietaire",
+   "index": 104,
+   "libelle": "Ouvrir",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "ouvre le dossier 0388 : seule page du dossier 0388 dessinée dans la partie (onglet Échanges, client non relié) : au plus proche"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier",
+   "index": 6,
+   "libelle": "Dossiers",
+   "cible": "F26.22-R13.3-dossiers-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier",
+   "index": 17,
+   "libelle": "0388 Dr A. K.",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier",
+   "index": 30,
+   "libelle": "Ouvrir l’administration de la société",
+   "cible": "N26.22-administration-societe-cabinet-page-comptes",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier",
+   "index": 63,
+   "libelle": "Refuser",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier",
+   "index": 78,
+   "libelle": "Noter la date",
+   "cible": "N26.22-noter-date-fin-relation-avec-client",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+   "index": 6,
+   "libelle": "Dossiers",
+   "cible": "F26.22-R13.3-dossiers-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+   "index": 17,
+   "libelle": "0388 Dr A. K.",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+   "index": 30,
+   "libelle": "Ouvrir l’administration de la société",
+   "cible": "N26.22-administration-societe-cabinet-page-comptes",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+   "index": 63,
+   "libelle": "Refuser",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-revue-annuelle-vigilance-dossier-apres",
+   "index": 78,
+   "libelle": "Noter la date",
+   "cible": "N26.22-noter-date-fin-relation-avec-client",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-noter-date-fin-relation-avec-client",
+   "index": 6,
+   "libelle": "Dossiers",
+   "cible": "F26.22-R13.3-dossiers-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-noter-date-fin-relation-avec-client",
+   "index": 17,
+   "libelle": "0388 Dr A. K.",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-noter-date-fin-relation-avec-client",
+   "index": 30,
+   "libelle": "Ouvrir l’administration de la société",
+   "cible": "N26.22-administration-societe-cabinet-page-comptes",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-noter-date-fin-relation-avec-client",
+   "index": 63,
+   "libelle": "Refuser",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+   "index": 6,
+   "libelle": "Dossiers",
+   "cible": "F26.22-R13.3-dossiers-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+   "index": 17,
+   "libelle": "0388 Dr A. K.",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+   "index": 30,
+   "libelle": "Ouvrir l’administration de la société",
+   "cible": "N26.22-administration-societe-cabinet-page-comptes",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-noter-date-fin-relation-avec-client-apres",
+   "index": 63,
+   "libelle": "Refuser",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F26.22-R13.3-dossiers-proprietaire",
+   "index": 36,
+   "libelle": "Ouvrir",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "ouvre le dossier 0388 : seule page du dossier 0388 dessinée dans la partie (onglet Échanges, client non relié) : au plus proche"
+  },
+  {
+   "page": "F26.22-R13.3-dossiers-proprietaire",
+   "index": 42,
+   "libelle": "Ouvrir",
+   "cible": "F26.22-R15.1-echanges-lien-termine",
+   "raison": "ouvre le dossier 0731 : dossier au lien terminé : page « Échanges au lien terminé » de Claire D. (l'entrée de menu mène à « Équipe du dossier » ; onglet Échanges : au plus proche)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+   "index": 5,
+   "libelle": "Accueil",
+   "cible": "F26.22-R13.1-accueil-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+   "index": 17,
+   "libelle": "0388 Dr A. K.",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+   "index": 44,
+   "libelle": "Refuser",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+   "index": 45,
+   "libelle": "Retirer",
+   "cible": "F26.22-N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+   "index": 46,
+   "libelle": "Retirer",
+   "cible": "F26.22-N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+   "index": 47,
+   "libelle": "Retirer",
+   "cible": "F26.22-N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres",
+   "index": 5,
+   "libelle": "Accueil",
+   "cible": "F26.22-R13.1-accueil-proprietaire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres",
+   "index": 17,
+   "libelle": "0388 Dr A. K.",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres",
+   "index": 44,
+   "libelle": "Refuser",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres",
+   "index": 45,
+   "libelle": "Retirer",
+   "cible": "F26.22-N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres",
+   "index": 46,
+   "libelle": "Retirer",
+   "cible": "F26.22-N13.3-retirer-un-membre",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F26.22-N18.1-cabinet-le-depot-remplace-le-precedent",
+   "index": 46,
+   "libelle": "Fermer",
+   "cible": "F14.11a-R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "fermer : Paie et DSN du dossier, non dessiné sans fenêtre pour 0655 ; au plus proche, celui de 0427 vu par Sarah V."
+  },
+  {
+   "page": "F26.22-N18.1-cabinet-le-depot-remplace-le-precedent",
+   "index": 47,
+   "libelle": "Annuler",
+   "cible": "F14.11a-R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "annuler : Paie et DSN du dossier, au plus proche (celui de 0427 vu par Sarah V.)"
+  },
+  {
+   "page": "F26.22-N18.1-cabinet-le-depot-remplace-le-precedent",
+   "index": 48,
+   "libelle": "Déposer en remplaçant le précédent",
+   "cible": "F14.11a-R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "dépôt des pièces de paie validé : Paie et DSN du dossier, au plus proche (celui de 0427 vu par Sarah V.)"
+  },
+  {
+   "page": "F26.22-N13.1-fiche-d-un-membre",
+   "index": 30,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0427 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.1-fiche-d-un-membre",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0512 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.1-fiche-d-un-membre",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0388 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.1-fiche-d-un-membre",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0633 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.1-fiche-d-un-membre",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0641 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.1-fiche-d-un-membre",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0655 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.1-fiche-d-un-membre",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0731 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.3-retirer-un-membre",
+   "index": 30,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0427 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.3-retirer-un-membre",
+   "index": 31,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0512 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.3-retirer-un-membre",
+   "index": 32,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0388 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.3-retirer-un-membre",
+   "index": 33,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0633 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.3-retirer-un-membre",
+   "index": 34,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0641 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.3-retirer-un-membre",
+   "index": 35,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0655 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-N13.3-retirer-un-membre",
+   "index": 37,
+   "libelle": "Équipe du dossier",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "équipe du dossier 0731 : fenêtre « Équipe du dossier » dessinée pour 0702 (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 45,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0633 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 46,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0641 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 47,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0655 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 48,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0702 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 54,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0512 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 55,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0641 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 56,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0702 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 57,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0655 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.2-accueil-chef-de-mission",
+   "index": 73,
+   "libelle": "Ouvrir",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "ouvre le dossier 0388 : seule page du dossier 0388 dessinée dans la partie (onglet Échanges, client non relié) : au plus proche"
+  },
+  {
+   "page": "F26.22-R15.2-a-faire-borne-au-role",
+   "index": 45,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0633 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R15.2-a-faire-borne-au-role",
+   "index": 46,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0641 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R15.2-a-faire-borne-au-role",
+   "index": 47,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0655 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R15.2-a-faire-borne-au-role",
+   "index": 48,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "opérations bancaires du dossier 0702 : Banque du dossier 0427 vue par Inès B. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R15.2-a-faire-borne-au-role",
+   "index": 54,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0512 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R15.2-a-faire-borne-au-role",
+   "index": 55,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0641 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R15.2-a-faire-borne-au-role",
+   "index": 56,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0702 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R15.2-a-faire-borne-au-role",
+   "index": 57,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R17.1-tva-preparee",
+   "raison": "TVA du dossier 0655 : page TVA du dossier 0427 vue par Paul R. (autre dossier : au plus proche)"
+  },
+  {
+   "page": "F26.22-R16.7-journal-des-dossiers-membre",
+   "index": 27,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "raison": "ligne du journal « opérations bancaires affectées » : Banque du dossier 0427, vue par Inès B."
+  },
+  {
+   "page": "F26.22-R16.7-journal-des-dossiers-membre",
+   "index": 30,
+   "libelle": "Ouvrir",
+   "cible": "F14.11a-R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "ligne du journal « DSN préparée » : Paie et DSN du dossier 0427, vue par Sarah V."
+  },
+  {
+   "page": "F26.22-R17.5-echeancier-chef-de-mission",
+   "index": 31,
+   "libelle": "Ouvrir le dossier",
+   "cible": "F16.10-echanges-dossier-non-relie",
+   "raison": "échéance du dossier 0388 : seule page du dossier 0388 dessinée dans la partie (onglet Échanges, client non relié) : au plus proche"
+  },
+  {
+   "page": "F26.22-R17.5-echeancier-chef-de-mission",
+   "index": 37,
+   "libelle": "Vingt jours précédents",
+   "cible": "F26.22-R17.5-echeancier-chef-de-mission",
+   "raison": "autre fenêtre de vingt jours de l'échéancier : seule fenêtre dessinée (au plus proche)"
+  },
+  {
+   "page": "F26.22-R17.5-echeancier-chef-de-mission",
+   "index": 38,
+   "libelle": "Vingt jours suivants",
+   "cible": "F26.22-R17.5-echeancier-chef-de-mission",
+   "raison": "autre fenêtre de vingt jours de l'échéancier : seule fenêtre dessinée (au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.3-dossiers-membre",
+   "index": 32,
+   "libelle": "Ouvrir",
+   "cible": "F26.22-R15.1-echanges-lien-termine",
+   "raison": "ouvre le dossier 0731 : dossier au lien terminé : page « Échanges au lien terminé » de Claire D. (l'entrée de menu mène à « Équipe du dossier » ; onglet Échanges : au plus proche)"
+  },
+  {
+   "page": "F26.22-R13.3-dossier-lien-termine",
+   "index": 29,
+   "libelle": "Composer l’équipe",
+   "cible": "F26.22-N13.2-equipe-du-dossier",
+   "raison": "composer l'équipe du dossier 0731 : fenêtre « Équipe du dossier » dessinée pour 0702 (au plus proche)"
+  },
+  {
+   "page": "F26.22-R14.1-mois-par-mois",
+   "index": 46,
+   "libelle": "89 factures 17 842,16 € HT",
+   "cible": "14:R14.1-fenetre-cloture-de-caisse",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-mois-par-mois (#44) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F26.22-R14.1-mois-par-mois",
+   "index": 47,
+   "libelle": "69 tickets sur 26 journées 23 806,40 € HT",
+   "cible": "14:R14.1-fenetre-cloture-de-caisse",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-mois-par-mois (#45) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F26.22-R14.1-mois-par-mois",
+   "index": 48,
+   "libelle": "5 avoirs clients −349,90 € HT",
+   "cible": "14:R14.1-fenetre-cloture-de-caisse",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-mois-par-mois (#46) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F14.11a-R17.1-tva-preparee",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "17:F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 17:R17.1-tva-preparee (#39) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F14.11a-R23.2-banque-versement-du-prestataire-affecte",
+   "index": 27,
+   "libelle": "Ventes et achats",
+   "cible": "F26.22-R14.1-mois-par-mois",
+   "raison": "onglet Ventes et achats : page « mois par mois » vue par Inès B. (dossier 0633 : au plus proche)"
+  },
+  {
+   "page": "F18.19-saisie-ecriture-de-paie",
+   "index": 37,
+   "libelle": "Annuler",
+   "cible": "F18.19-R18.2-paie-et-dsn-dsn-a-deposer",
+   "raison": "annuler la saisie : retour à Paie et DSN du dossier 0427"
+  }
+ ]
+}

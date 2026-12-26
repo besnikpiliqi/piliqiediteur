@@ -1,0 +1,443 @@
+{
+ "partie": "societe/impots-et-taxes",
+ "ecrans": [
+  {
+   "code": "E10.5",
+   "galerie": "E10.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/E10.5-impots-et-taxes-cabinet.html",
+     "titre": "Impôts et taxes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/E10.5-impots-et-taxes.html",
+     "titre": "Impôts et taxes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/E10.5-noter-une-echeance.html",
+     "titre": "Impôts et taxes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Impôts et taxes",
+     "Échéances fiscales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Échéances fiscalesNoter une échéance15déc.Acompte d’impôt sur les sociétés n°4Échéance remise par le cabinet lié · avis-acompte-4.pdf2 850 €",
+     "Échéances fiscalesNoter une échéance15déc.CFE 2027 (solde)Échéance notée par la société · avis-cfe-2027.pdf2 940 €Notée20déc.TVA de novembre"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter une échéance",
+     "intitules": [
+      "Noter une échéance"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Titre",
+       "type": "text",
+       "nom": "ech-titre"
+      },
+      {
+       "libelle": "Date",
+       "type": "text",
+       "nom": "ech-date"
+      },
+      {
+       "libelle": "Montant facultatif",
+       "type": "text",
+       "nom": "ech-montant"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/E10.5-impots-et-taxes-cabinet.html"
+    },
+    {
+     "libelle": "Noter une échéance",
+     "sorte": "affiche",
+     "cible": "E10.5 · Impôts et taxes",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/E10.5-impots-et-taxes-cabinet.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E10.5 · Impôts et taxes",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/E10.5-noter-une-echeance.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E10.5 · Impôts et taxes",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/E10.5-noter-une-echeance.html"
+    },
+    {
+     "libelle": "Noter l’échéance",
+     "sorte": "affiche",
+     "cible": "E10.5 · Impôts et taxes",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-10/E10.5-noter-une-echeance.html"
+    }
+   ]
+  },
+  {
+   "code": "F10.12",
+   "galerie": "F10.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/F10.12-impots-et-taxes-quatrieme-acompte.html",
+     "titre": "Impôts et taxes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Impôts et taxes",
+     "Impôt sur les sociétés 2027",
+     "Échéances fiscales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Impôt sur les sociétés 2027Estimation de Cabinet Exemple du 30/11/202737 887 €Bénéfice fiscal estimé168 549 €Acomptes déjà versés8 550 €4e a",
+     "Échéances fiscales10déc.E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des Z d"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/F10.12-impots-et-taxes-quatrieme-acompte.html"
+    }
+   ]
+  },
+  {
+   "code": "F17.20",
+   "galerie": "F17.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.20-083-impots-et-taxes-troc-multimedia.html",
+     "titre": "Impôts et taxes (083) · Troc Multimédia",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.20-083-impots-et-taxes.html",
+     "titre": "Impôts et taxes (083)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Impôts et taxes",
+     "Impôt sur les sociétés 2027",
+     "Échéances fiscales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Impôt sur les sociétés 2027Estimation de Cabinet Exemple du 02/12/20271 133 €Acomptes déjà versés1 830 €En clairEstimation de Cabinet Exempl",
+     "Échéances fiscales10déc.E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des Z d",
+     "Impôt sur les sociétés 2027Estimation au 30/1111 210 €Bénéfice fiscal estimé61 839 €Acomptes déjà versés10 410 €4e acompte du 15/12800 €En c",
+     "Échéances fiscales15déc.Acompte d’impôt sur les sociétés n°4Paiement en ligne préparé par le cabinet3 470 €Dans 12 jours15déc.CFE 2027 (sold"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.20-083-impots-et-taxes-troc-multimedia.html"
+    }
+   ]
+  },
+  {
+   "code": "F18.8",
+   "galerie": "F18.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/F18.8-F17.20-083-impots-et-taxes-troc-multimedia.html",
+     "titre": "Impôts et taxes (083) · Troc Multimédia · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.8-F17.20-083-impots-et-taxes.html",
+     "titre": "Impôts et taxes (083) · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.8-N17.10-impots-et-taxes-expert-comptable-declare.html",
+     "titre": "Impôts et taxes · expert-comptable déclaré · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Impôts et taxes",
+     "Impôt sur les sociétés 2027",
+     "Échéances fiscales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Impôt sur les sociétés 2027Estimation de Cabinet Exemple du 02/12/20271 133 €Acomptes déjà versés1 830 €En clairEstimation de Cabinet Exempl",
+     "Échéances fiscales10déc.E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des Z d",
+     "Impôt sur les sociétés 2027Estimation de Cabinet Exemple du 02/12/202711 210 €Bénéfice fiscal estimé61 839 €Acomptes déjà versés10 410 €4e a",
+     "Échéances fiscales15déc.Acompte d’impôt sur les sociétés n°4Paiement en ligne préparé par le cabinet3 470 €Dans 12 jours15déc.CFE 2027 (sold",
+     "Impôt sur les sociétés 2027Estimation de Jean P., expert-comptable déclaré, du 02/12/20271 133 €Acomptes déjà versés1 830 €En clairEstimatio"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.8-F17.20-083-impots-et-taxes-troc-multimedia.html"
+    },
+    {
+     "libelle": "Noter un dépôt",
+     "sorte": "mène à",
+     "cible": "N17.10 · Noter un dépôt · expert-comptable déclaré",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.8-N17.10-impots-et-taxes-expert-comptable-declare.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.10",
+   "galerie": "N17.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.10-impots-et-taxes-depot-note.html",
+     "titre": "Impôts et taxes · dépôt noté",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.10-impots-et-taxes-expert-comptable-declare.html",
+     "titre": "Impôts et taxes · expert-comptable déclaré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.10-impots-et-taxes-noter-un-depot-proprietaire.html",
+     "titre": "Impôts et taxes · noter un dépôt, propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html",
+     "titre": "Noter un dépôt · propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+     "titre": "Noter un dépôt · expert-comptable déclaré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html",
+     "titre": "Impôts et taxes · dépôt noté · PILIQI",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Impôts et taxes",
+     "Impôt sur les sociétés 2027",
+     "Échéances fiscales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Impôt sur les sociétés 2027Estimation de Cabinet Exemple du 02/12/20271 133 €Acomptes déjà versés1 830 €En clairEstimation de Cabinet Exempl",
+     "Échéances fiscales10déc.E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des Z d",
+     "Impôt sur les sociétés 2027Estimation de Jean P., expert-comptable déclaré, du 02/12/20271 133 €Acomptes déjà versés1 830 €En clairEstimatio"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter un dépôt",
+     "intitules": [
+      "Noter un dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "choix": [
+        "Liasse fiscale 2027 (2065 et annexes)",
+        "Déclaration de résultats (2031 ou 2035)",
+        "Comptes déposés au greffe"
+       ]
+      },
+      {
+       "libelle": "Date du dépôt",
+       "type": "text",
+       "nom": "dp-dt"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.10-impots-et-taxes-depot-note.html"
+    },
+    {
+     "libelle": "Noter un dépôt",
+     "sorte": "affiche",
+     "cible": "N17.10 · Noter un dépôt · propriétaire",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.10-impots-et-taxes-depot-note.html"
+    },
+    {
+     "libelle": "Noter un dépôt",
+     "sorte": "mène à",
+     "cible": "N17.10 · Noter un dépôt · expert-comptable déclaré",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.10-impots-et-taxes-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N17.10 · Impôts et taxes · noter un dépôt, propriétaire",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html"
+    },
+    {
+     "libelle": "Enregistrer le dépôt",
+     "sorte": "affiche",
+     "cible": "N17.10 · Impôts et taxes · dépôt noté",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.10 · Impôts et taxes · noter un dépôt, propriétaire",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html"
+    },
+    {
+     "libelle": "Noter un dépôt",
+     "sorte": "affiche",
+     "cible": "N17.10 · Noter un dépôt · expert-comptable déclaré",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Enregistrer le dépôt",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N17.10 · Impôts et taxes · expert-comptable déclaré",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N17.10 · Impôts et taxes · expert-comptable déclaré",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Noter un dépôt",
+     "sorte": "affiche",
+     "cible": "N17.10 · Noter un dépôt · expert-comptable déclaré",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html"
+    }
+   ]
+  }
+ ]
+}

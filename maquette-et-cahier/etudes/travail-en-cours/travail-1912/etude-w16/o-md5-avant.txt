@@ -1,0 +1,7 @@
+c0c8eccb73e48f327f193dc1cd5a0065  parts/W16a.md
+692408f1dd7f10d5dd7b11702dc88b2d  parts/W16b.md
+235bbff54099e9b56a0cc3e9611401fa  parts/W16c.md
+342126197dafb950bea99ff16281cbbb  parts/W16d.md
+1c94e5d58f6aa3cf1c4f10208cc79ff7  parts/W16e.md
+f7e88fec1753962ed07cae6f5ec06522  parts/W16f.md
+641100e476923c6cc074f4ad71d2e609  parts/W16g.md

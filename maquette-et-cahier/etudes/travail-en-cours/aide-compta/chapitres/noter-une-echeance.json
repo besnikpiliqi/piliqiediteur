@@ -1,0 +1,246 @@
+{
+ "id": "noter-une-echeance",
+ "titre": "Noter une échéance ou un dépôt",
+ "page": "Impôts et taxes",
+ "partie": "societe/impots-et-taxes",
+ "moment": "impots",
+ "fonction": "",
+ "seul": "Vous notez vos échéances et vos dépôts.",
+ "avec": "Vous et votre comptable lisez les mêmes échéances. Chacun note celles qu’il suit et les dépôts qu’il fait.",
+ "but": "Pour suivre une date que PILIQI ne crée pas (CFE, autre taxe). Ou pour dire qu’une liasse ou des comptes sont déposés.",
+ "avant": [
+  "L’avis (la lettre des impôts) pour une échéance",
+  "L’accusé ou le récépissé pour un dépôt"
+ ],
+ "etapes": [
+  "Ouvrez « Impôts et taxes » et lisez la liste des échéances.",
+  "Pour une date à suivre : « Noter une échéance ».",
+  "Pour un dépôt fait : « Noter un dépôt ».",
+  "Confirmez avec le code à 6 chiffres."
+ ],
+ "groupes": [
+  {
+   "t": "Noter une échéance",
+   "champs": [
+    {
+     "c": "Titre",
+     "q": "Le nom de ce qu’il faut faire ou payer.",
+     "o": "L’avis reçu.",
+     "e": "CFE 2027 (solde)",
+     "a": "La taxe sur les salaires n’a pas d’avis : c’est à vous de la calculer et de la déclarer."
+    },
+    {
+     "c": "Date",
+     "q": "La date limite.",
+     "o": "L’avis reçu.",
+     "e": "15/12/2027",
+     "a": ""
+    },
+    {
+     "c": "Montant facultatif",
+     "q": "Le montant à payer, s’il est connu. Laissez vide sinon.",
+     "o": "L’avis reçu.",
+     "e": "2 940,00",
+     "a": ""
+    },
+    {
+     "c": "Pièce (PDF)",
+     "libre": true,
+     "q": "Joignez l’avis en PDF.",
+     "o": "Votre espace professionnel des impôts.",
+     "e": "avis-cfe-2027.pdf",
+     "a": ""
+    },
+    {
+     "c": "Code de votre application d’authentification",
+     "libre": true,
+     "q": "Le code à 6 chiffres affiché sur votre téléphone. Il confirme l’enregistrement.",
+     "o": "Votre application d’authentification.",
+     "e": "482 913",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Noter un dépôt",
+   "champs": [
+    {
+     "c": "Nature",
+     "libre": true,
+     "q": "Choisissez : liasse fiscale, déclaration de résultats (2031 ou 2035) ou comptes déposés au greffe.",
+     "o": "Ce que vous venez de déposer.",
+     "e": "Liasse fiscale 2027 (2065 et annexes)",
+     "a": "La TVA et la DSN se notent ailleurs."
+    },
+    {
+     "c": "Date du dépôt",
+     "q": "Le jour où vous avez envoyé ou remis le document.",
+     "o": "L’accusé ou le récépissé.",
+     "e": "02/05/2028",
+     "a": ""
+    },
+    {
+     "c": "Accusé ou récépissé",
+     "libre": true,
+     "q": "Le document qui prouve le dépôt, en pièce jointe.",
+     "o": "Le site des impôts ou le greffe.",
+     "e": "accuse-liasse-2027-troc.pdf",
+     "a": ""
+    },
+    {
+     "c": "Enregistrer le dépôt",
+     "libre": true,
+     "q": "La note marque l’échéance « faite » et arrête le rappel.",
+     "o": "",
+     "e": "",
+     "a": "PILIQI ne transmet pas la liasse : déposez-la d’abord par votre propre voie."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Que noter, et où ?",
+   "tete": [
+    "Votre cas",
+    "Où aller"
+   ],
+   "lignes": [
+    [
+     "CFE, autre taxe, date à suivre",
+     "« Noter une échéance »"
+    ],
+    [
+     "Liasse fiscale (tableaux de résultats) ou résultats déposés",
+     "« Noter un dépôt »"
+    ],
+    [
+     "Comptes déposés au greffe",
+     "« Noter un dépôt » : c’est lui qui arrête le rappel"
+    ],
+    [
+     "CA3 (TVA) déposée",
+     "« TVA », puis « Noter une CA3 »"
+    ],
+    [
+     "DSN (paie) déposée",
+     "« Rémunérations »"
+    ],
+    [
+     "Guichet unique",
+     "« Noter le dépôt » sur sa page"
+    ]
+   ]
+  },
+  {
+   "t": "Les grandes dates des sociétés à l’impôt sur les sociétés",
+   "tete": [
+    "À faire",
+    "Au plus tard"
+   ],
+   "lignes": [
+    [
+     "Liasse et déclaration de résultat",
+     "3 mois après la clôture ; au 31/12 : 2e jour ouvré après le 1er mai."
+    ],
+    [
+     "Acomptes d’impôt",
+     "15 mars, 15 juin, 15 septembre, 15 décembre."
+    ],
+    [
+     "Solde de l’impôt",
+     "15 du 4e mois après la clôture ; 15 mai pour un 31/12."
+    ],
+    [
+     "Délais en ligne et week-ends",
+     "Lisez le calendrier publié par les impôts."
+    ]
+   ]
+  },
+  {
+   "t": "La CFE (cotisation foncière des entreprises)",
+   "tete": [
+    "Question",
+    "Réponse"
+   ],
+   "lignes": [
+    [
+     "Qui la calcule ?",
+     "Les impôts. PILIQI ne l’estime pas."
+    ],
+    [
+     "Combien d’avis ?",
+     "Un par commune où la société a un établissement."
+    ],
+    [
+     "Où les lire ?",
+     "Dans votre espace professionnel des impôts."
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "La CFE 2027",
+   "champs": [
+    [
+     "Titre",
+     "CFE 2027 (solde)"
+    ],
+    [
+     "Date",
+     "15/12/2027"
+    ],
+    [
+     "Montant facultatif",
+     "2 940,00"
+    ],
+    [
+     "Pièce (PDF)",
+     "avis-cfe-2027.pdf"
+    ]
+   ],
+   "note": "La liste affiche « Échéance notée par la société », avec sa pièce."
+  },
+  {
+   "t": "La liasse d’une société, déposée hors de PILIQI",
+   "champs": [
+    [
+     "Nature",
+     "Liasse fiscale 2027 (2065 et annexes)"
+    ],
+    [
+     "Date du dépôt",
+     "02/05/2028"
+    ],
+    [
+     "Accusé ou récépissé",
+     "accuse-liasse-2027-troc.pdf"
+    ]
+   ],
+   "note": "L’échéance du 03/05/2028 devient « faite »."
+  }
+ ],
+ "suite": [
+  "Chaque échéance montre qui l’a notée.",
+  "Une échéance passée sans dépôt apparaît dans « À faire ».",
+  "Payez vos taxes hors de PILIQI : PILIQI ne déplace aucun argent."
+ ],
+ "regles": [
+  "CCB51",
+  "CCB52",
+  "PRO31",
+  "PRO32",
+  "PRO33",
+  "PRO34",
+  "PRO39",
+  "CCB23",
+  "DTV30",
+  "CCB18"
+ ],
+ "ecrans": [
+  "671",
+  "673",
+  "670"
+ ]
+}

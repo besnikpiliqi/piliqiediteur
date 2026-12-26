@@ -1,0 +1,626 @@
+{
+ "fichier": "abonnements-formules.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:15",
+   "S": [
+    "S173"
+   ],
+   "disparait": "« abonnements.md garde l'abonnement, les factures de PILIQI, le paiement, l'impayé, la résiliation et les lectures permises », complété par ce qu'il garde après le partage"
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S173"
+   ],
+   "disparait": "le mécanisme « la ligne remplacée reste écrite, pour que ses renvois ne bougent pas, mais elle ne vaut plus » (décision de Claude du 19/12/2026) : chaque ligne remplacée est réécrite à sa place"
+  },
+  {
+   "ligne": 18,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S173"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 20,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 21,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:19",
+   "S": [
+    "S106",
+    "S138"
+   ],
+   "disparait": "« Elle remplace abonnements.md l. 25 et l. 26. »"
+  },
+  {
+   "ligne": 22,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:20",
+   "S": [
+    "S141",
+    "S067"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:22",
+   "S": [
+    "S046"
+   ],
+   "disparait": "« CA3 préparée et déposée par la société »"
+  },
+  {
+   "ligne": 25,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:23",
+   "S": [
+    "S067"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 26,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:32",
+   "S": [
+    "S174"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 27,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:33",
+   "S": [
+    "S097",
+    "S108"
+   ],
+   "disparait": "« Elle remplace abonnements.md l. 28. »"
+  },
+  {
+   "ligne": 28,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 29,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:36",
+   "S": [
+    "S136",
+    "S103"
+   ],
+   "disparait": "« l'établissement compris est celui du siège s'il est ouvert, sinon le plus ancien établissement ouvert », précisé jour par jour ; « un établissement suspendu par l'éditeur pour faute garde sa place, compris ou en plus » (S103, décision de l'éditeur : aucun jour de suspension ne compte)"
+  },
+  {
+   "ligne": 30,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:37",
+   "S": [
+    "S138"
+   ],
+   "disparait": "« chaque membre non retiré » (les administrateurs comptent aussi) ; « une fois pour toute la société » précisé : une personne qui a deux comptes compte deux fois ; « le propriétaire » et « actif ou suspendu » (décision de l'éditeur du 19/12/2026, S138 : le propriétaire ne compte pas, seul ce qui est actif compte ; elle remplace sur ces deux points la décision de l'éditeur du 16/12/2026)"
+  },
+  {
+   "ligne": 31,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:39",
+   "S": [
+    "S107",
+    "S137"
+   ],
+   "disparait": "« Elle remplace abonnements.md l. 27. »"
+  },
+  {
+   "ligne": 32,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:40",
+   "S": [
+    "S109"
+   ],
+   "disparait": "« Elle remplace abonnements.md l. 29. »"
+  },
+  {
+   "ligne": 33,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:41",
+   "S": [
+    "S110",
+    "S098"
+   ],
+   "disparait": "« Prendre plus de factures » montré à l'administrateur ; « Elle remplace abonnements.md l. 30. »"
+  },
+  {
+   "ligne": 34,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:42",
+   "S": [
+    "S111",
+    "S131"
+   ],
+   "disparait": "« comme il résilie (voir « Paiement ») » (le nom de la société retapé ne se demande pas) ; « Elle remplace abonnements.md l. 31. »"
+  },
+  {
+   "ligne": 35,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:44",
+   "S": [
+    "S112",
+    "S066",
+    "S140"
+   ],
+   "disparait": "« le lien du cabinet finit le jour de la baisse » (il finit le jour où la baisse prend effet) ; « Elle remplace abonnements.md l. 32. »"
+  },
+  {
+   "ligne": 36,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:24",
+   "S": [
+    "S113"
+   ],
+   "disparait": "« Elle remplace abonnements.md l. 33. »"
+  },
+  {
+   "ligne": 37,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:47",
+   "S": [
+    "S114"
+   ],
+   "disparait": "« Elle remplace abonnements.md l. 36. »"
+  },
+  {
+   "ligne": 38,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:25",
+   "S": [
+    "S115"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 39,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:48",
+   "S": [
+    "S116",
+    "S100",
+    "S097"
+   ],
+   "disparait": "« Elle remplace abonnements.md l. 38. »"
+  },
+  {
+   "ligne": 40,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:49",
+   "S": [
+    "S160"
+   ],
+   "disparait": "« trente jours avant »"
+  },
+  {
+   "ligne": 41,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:50",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 42,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:30",
+   "S": [
+    "S174"
+   ],
+   "disparait": "« formule active »"
+  },
+  {
+   "ligne": 43,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S173"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 44,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S173"
+   ],
+   "disparait": "le titre « Ce qui change dans « Abonnements », « Cabinets » et « Activités et limites » » : ses lignes sont rangées à leur place, dans l'un des deux fichiers"
+  },
+  {
+   "ligne": 45,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S173"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 46,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:15",
+   "S": [
+    "S104"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:20",
+   "S": [
+    "S096"
+   ],
+   "disparait": "« chaque mois, abonnements.md l. 20 s'applique telle quelle »"
+  },
+  {
+   "ligne": 48,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:24",
+   "S": [
+    "S105"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:30",
+   "S": [
+    "S096"
+   ],
+   "disparait": "« pour la formule, les comptes et les factures, un jour compte quand la société n'est ni suspendue ni résiliée » : il faut aussi un établissement ouvert ce jour-là (ou, pour un cabinet, un lien actif)"
+  },
+  {
+   "ligne": 50,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:27",
+   "S": [
+    "S117"
+   ],
+   "disparait": "« Elle remplace abonnements.md l. 41. »"
+  },
+  {
+   "ligne": 51,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:28",
+   "S": [
+    "S117",
+    "S095"
+   ],
+   "disparait": "« garde l'invitation « En attente » chez lui […] jusqu'à ce qu'elle prenne la Complète » sans expiration ni parcours (le parcours est dans « Cabinets d'expertise comptable ») ; « Elle remplace abonnements.md l. 42. »"
+  },
+  {
+   "ligne": 52,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:33",
+   "S": [
+    "S118"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:43",
+   "S": [
+    "S120"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 54,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:44",
+   "S": [
+    "S120"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 55,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:45",
+   "S": [
+    "S121"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 56,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:46",
+   "S": [
+    "S122"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:49",
+   "S": [
+    "S123"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 58,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:51",
+   "S": [
+    "S124"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 59,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:54",
+   "S": [
+    "S125"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 60,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:52",
+   "S": [
+    "S103"
+   ],
+   "disparait": "« ou la suspension » dans le remboursement sans faute, dit désormais dans « Abonnements » avec le motif de faute"
+  },
+  {
+   "ligne": 61,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:78",
+   "S": [
+    "S100"
+   ],
+   "disparait": "« d'ici là, l'export et le départ se font quand le propriétaire veut » : l'export se demande à tout moment, le départ ne s'ouvre qu'une fois la résiliation prise effet ; à l'année, la résiliation peut prendre effet plus tôt, au jour choisi"
+  },
+  {
+   "ligne": 62,
+   "etat": "inchangée",
+   "nouvelle": "abonnements-formules.md:53",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 63,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:81",
+   "S": [
+    "S094"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 64,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:34",
+   "S": [
+    "S097",
+    "S133"
+   ],
+   "disparait": "« au plus 490 factures en plus »"
+  },
+  {
+   "ligne": 65,
+   "etat": "supprimée",
+   "nouvelle": "abonnements.md:92",
+   "S": [
+    "S127"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:28",
+   "S": [
+    "S129",
+    "S095"
+   ],
+   "disparait": "rien : la ligne redisait la ligne du cabinet lié dans la Complète et celle de la formule d'un cabinet ; l'abonnement d'un cabinet s'écrit dans cabinets.md, « L'abonnement d'un cabinet » (S129, autre groupe)"
+  },
+  {
+   "ligne": 67,
+   "etat": "supprimée",
+   "nouvelle": null,
+   "S": [
+    "S130"
+   ],
+   "disparait": "rien : la règle passe dans activites-et-limites.md, « Ce qu'a tout établissement, sans case », réécrite par S130 (autre groupe), avec sa mention (décision de l'éditeur du 16/12/2026)"
+  }
+ ],
+ "nouvelles_sans_ancienne": [
+  {
+   "nouvelle": "abonnements-formules.md:29",
+   "S": [
+    "S184",
+    "S095"
+   ]
+  },
+  {
+   "nouvelle": "abonnements-formules.md:31",
+   "S": [
+    "S132"
+   ]
+  },
+  {
+   "nouvelle": "abonnements-formules.md:38",
+   "S": [
+    "S138"
+   ],
+   "disparait": "« ceux d'un établissement fermé temporairement comptent » (décision de l'éditeur du 19/12/2026, S138 : un établissement fermé ou cédé ne compte pas)"
+  },
+  {
+   "nouvelle": "abonnements-formules.md:43",
+   "S": [
+    "S131"
+   ]
+  },
+  {
+   "nouvelle": "abonnements-formules.md:45",
+   "S": [
+    "S140"
+   ]
+  },
+  {
+   "nouvelle": "abonnements-formules.md:46",
+   "S": [
+    "S207"
+   ]
+  },
+  {
+   "nouvelle": "abonnements-formules.md:51",
+   "S": [
+    "S139"
+   ]
+  }
+ ]
+}

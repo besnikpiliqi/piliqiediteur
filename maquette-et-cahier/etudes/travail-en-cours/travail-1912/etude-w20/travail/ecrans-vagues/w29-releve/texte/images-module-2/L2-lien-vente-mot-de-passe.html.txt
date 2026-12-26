@@ -1,0 +1,22 @@
+Votre lien · mot de passe incorrect
+P PILIQI
+Votre demande
+Après votre e-mail
+Activité
+Entreprise
+Propriétaire
+Établissements
+5 Votre vente
+6 Confirmation
+Étape 5 sur 6 Après votre e-mail
+Votre vente
+Votre vente
+Vendez-vous vous-même dans vos établissements ? Vous pourrez le changer plus tard, un établissement après l'autre.
+Je vends moi-même ici
+[CASE cochee] Brasserie du Quai 8 quai des Tonneliers, 33000 Bordeaux
+[CASE] Cave du Quai 14 rue des Tonneliers, 33000 Bordeaux
+Votre mot de passe
+[CHAMP ••••••••]
+Le mot de passe est incorrect.
+Retour Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

@@ -1,0 +1,136 @@
+Carte microSD 128 Go
+Annotation de maquette · ne se code pas
+Correction proposée · E5.2 · Sur cet écran, 1 couleur est sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : pastille orange 3,07:1. Proposé : pastille orange 4,84:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Ajout · E5.2 · Un vendeur : la fiche et ses onglets, sans coût moyen, sans seuil de revente à perte, sans valeur ; les mouvements montrent seulement l'auteur et la quantité après.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md : le coût moyen, la valeur et le seuil ne se montrent qu'à qui a « Produits : voir la valeur totale du stock » ; le stock bouge seulement par les mouvements du grand livre.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · lignes des tickets dans l'ordre de leurs numéros, du plus récent au plus ancien, avec les auteurs des tickets du tableau de bord (fiche sans valeur : colonnes Date, Document, Quantité, Auteur, Quantité après), ligne par ligne : « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · R. Diallo · 1 » → « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · R. Diallo · 1 » ; « 03/12/2027 · Ticket TK-MTR-2027-008192 · -2 · H. Perrin · 2 » → « 03/12/2027 · Ticket TK-MTR-2027-008191 · -1 · H. Perrin · 3 » ; « 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 4 » → « 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · H. Perrin · 4 » ; « 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 5 » → « 02/12/2027 · Ticket TK-MTR-2027-008184 · -2 · H. Perrin · 6 » ; « 02/12/2027 · Ticket TK-MTR-2027-008188 · -2 · R. Diallo · 7 » → « 02/12/2027 · Ticket TK-MTR-2027-008173 · -1 · R. Diallo · 8 » ; « 30/11/2027 · Ticket TK-MTR-2027-008133 · -2 · R. Diallo · 11 » → « 30/11/2027 · Ticket TK-MTR-2027-008140 · -2 · R. Diallo · 11 » ; « 30/11/2027 · Ticket TK-MTR-2027-008134 · -2 · H. Perrin · 13 » → « 30/11/2027 · Ticket TK-MTR-2027-008137 · -2 · H. Perrin · 13 » ; « 30/11/2027 · Ticket TK-MTR-2027-008137 · -2 · H. Perrin · 17 » → « 30/11/2027 · Ticket TK-MTR-2027-008134 · -2 · H. Perrin · 17 » ; « 30/11/2027 · Ticket TK-MTR-2027-008140 · -2 · R. Diallo · 19 » → « 30/11/2027 · Ticket TK-MTR-2027-008133 · -2 · R. Diallo · 19 » ; « 27/11/2027 · Ticket TK-MTR-2027-008105 · -2 · H. Perrin · 21 » → « 27/11/2027 · Ticket TK-MTR-2027-008108 · -2 · R. Diallo · 21 » ; « 27/11/2027 · Ticket TK-MTR-2027-008106 · -2 · R. Diallo · 23 » → « 27/11/2027 · Ticket TK-MTR-2027-008107 · -2 · H. Perrin · 23 » ; « 27/11/2027 · Ticket TK-MTR-2027-008107 · -2 · H. Perrin · 25 » → « 27/11/2027 · Ticket TK-MTR-2027-008106 · -2 · R. Diallo · 25 » ; « 27/11/2027 · Ticket TK-MTR-2027-008108 · -2 · R. Diallo · 27 » → « 27/11/2027 · Ticket TK-MTR-2027-008105 · -2 · H. Perrin · 27 » ; quantité après recalculée de bas en haut depuis la ligne du 01/12/2027 (9, qui ne change pas) ; chaque ticket garde son auteur sauf ceux que le tableau de bord de Montreuil donne (les 02 et 03/12/2027) ; les autres colonnes restent à leur ligne ; « Stock actuel 1 » ne change pas ; le « 32 » de la ligne du don du 09/11/2027 est juste (donnees-fixes-des-images.md l. 194) (documents-de-vente.md l. 27 et l. 29 (série des tickets continue, dans l'ordre de leur émission) ; nouveau-piliqi.md l. 35 (zéro erreur : compteurs, totaux, ordre des listes) ; tableau de bord de Montreuil (TK-MTR-2027-008191 à 09:03 par H. Perrin, 19,90 € ; 008192 à 09:07 par R. Diallo, 39,80 € ; 008188 le 02/12/2027 à 17:54 par H. Perrin, 39,80 €)).
+Ajout · sous « Couleur — », la ligne « Modèle — », sans lien (Carte microSD 128 Go n'a ni taille, ni couleur, ni modèle ; R. Diallo, vendeur, ne modifie pas les fiches de produit) (catalogue.md l. 52 (le modèle se gère par qui crée et modifie les fiches de produit))
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Produits
+Carte microSD 128 Go
+Carte microSD 128 Go
+Produit
+Référence
+SD-128
+Code-barres
+2714165906104
+Nom
+Carte microSD 128 Go
+Taille
+—
+Couleur
+—
+Modèle
+—
+Prix de vente TTC
+19,90 €
+Taux de TVA
+20 %
+Fournisseur
+Caisse Pro Solutions
+Stock actuel
+1 Stock bas
+Seuil d'alerte
+3
+Mouvements
+Achats
+Prix
+Mouvements de stock
+Date
+Document
+Quantité
+Auteur
+Quantité après
+03/12/2027
+Ticket TK-MTR-2027-008192
+-2
+R. Diallo
+1
+03/12/2027
+Ticket TK-MTR-2027-008191
+-1
+H. Perrin
+3
+02/12/2027
+Ticket TK-MTR-2027-008188
+-2
+H. Perrin
+4
+02/12/2027
+Ticket TK-MTR-2027-008184
+-2
+H. Perrin
+6
+02/12/2027
+Ticket TK-MTR-2027-008173
+-1
+R. Diallo
+8
+01/12/2027
+Ticket TK-MTR-2027-008162
+-2
+H. Perrin
+9
+30/11/2027
+Ticket TK-MTR-2027-008140
+-2
+R. Diallo
+11
+30/11/2027
+Ticket TK-MTR-2027-008137
+-2
+H. Perrin
+13
+30/11/2027
+Ticket TK-MTR-2027-008135
+-2
+R. Diallo
+15
+30/11/2027
+Ticket TK-MTR-2027-008134
+-2
+H. Perrin
+17
+30/11/2027
+Ticket TK-MTR-2027-008133
+-2
+R. Diallo
+19
+27/11/2027
+Ticket TK-MTR-2027-008108
+-2
+R. Diallo
+21
+27/11/2027
+Ticket TK-MTR-2027-008107
+-2
+H. Perrin
+23
+27/11/2027
+Ticket TK-MTR-2027-008106
+-2
+R. Diallo
+25
+27/11/2027
+Ticket TK-MTR-2027-008105
+-2
+H. Perrin
+27

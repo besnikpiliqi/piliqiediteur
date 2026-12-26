@@ -1,0 +1,65 @@
+À traiter retiré : où va son contenu
+Annotation de maquette · ne se code pas
+Changé · « Programmer l'approbation des comptes 2027 » : 5 dossiers et cinq lignes « Pour information », sans 0633 Lebrun Mobile, dont la lettre de mission ne prévoit pas le juridique, selon QW26a-1 (décision de Claude, option recommandée) ; « À traiter » (216) avait donc 29 lignes, dont 10 « À planifier » (« Tous 29 ») ; l'échéance « 0633 Approbation des comptes 2027 » reste à l'échéancier (missions-du-cabinet.md l. 15 ; production-comptable-du-cabinet.md l. 31).
+Retiré · 216 « À traiter » et son entrée de menu « À traiter » : l'écran se fond dans l'« À faire » de l'accueil du cabinet.
+Retiré · l'écran 216 (29 lignes : Urgent 4, Cette semaine 15, À planifier 10) et l'entrée de menu « À traiter » : règle tableau-de-bord.md, l. 31 (« le tableau de bord est le seul endroit où se rassemble ce qui reste à faire ») ; Q15.2, recommandation appliquée (a).
+Changé · aucune fonctionnalité de 216 n'est perdue : chaque ligne et chaque geste a sa place dans l'« À faire » (tableau ci-dessous ; page « À faire du cabinet »).
+F15.1 · Retiré · le bandeau « Écran proposé ».
+F15.4 · Changé · les lignes sont bornées à l'équipe du dossier (216 les montrait à tout membre) ; le propriétaire voit tous les dossiers.
+Note · cette page est une explication de maquette : le logiciel n'a pas d'écran « À traiter » ; une adresse « À traiter » mène à l'accueil.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+« À traiter » n'existe plus
+Cabinet Exemple · SIREN 009 900 119 · vendredi 3 décembre 2027
+Cabinet actif
+Son contenu est dans l'« À faire » de l'accueil
+Une seule page rassemble ce qui reste à faire : les 29 lignes de « À traiter » y sont, avec les échanges des dossiers.
+Où va chaque partie de « À traiter »
+29 lignes
+Bandeau « Écran proposé » Retiré (F15.1 ; ecrans.md, l. 19).
+Titre « À traiter » et sa phrase « Calculé en direct à partir de l'état des dossiers : une action faite disparaît de la liste. » Titre « À faire » ; la phrase passe dans la bulle « i » de la carte.
+Puces par dossier avec leur nombre (« Tous 29 », « Atelier Morel 5 », …) Filtre par dossier de l'« À faire », avec leur nombre, sans appel au serveur.
+Groupes « Urgent » (4), « Cette semaine » (15), « À planifier » (10) Filtres « Urgent », « En attente » et « Pour information » (tableau-de-bord.md, l. 22).
+« Déposer la DSN de novembre (échéance 15/12) » (0427) Ligne « Urgent » de l'« À faire », pour le gestionnaire de paie et le signataire.
+« Réponse reçue : Z de caisse du 22 au 30 novembre » (0512) Ligne « 1 réponse reçue · Hôtel des Tilleuls », qui mène à l'onglet « Échanges » filtré.
+« Inviter le Dr A. K. à relier son espace Piliqi (relevés manquants) » (0388) Ligne « Urgent » ; « Piliqi » s'écrit « PILIQI ».
+« Crédit de TVA de départ à vérifier (600,00 € saisis par J. Masson) » (0655) Ligne « Urgent » sans montant ni auteur (F13.5).
+« N pièces à comptabiliser » (6 dossiers, 50 pièces) Six lignes « N pièces à traiter · [dossier] » (« En attente ») et la tuile « Pièces à traiter ».
+« N opérations bancaires à rapprocher » (5 dossiers, 67 opérations) Cinq lignes « N opérations bancaires à affecter · [dossier] » et la tuile « Opérations à affecter ».
+« N charges à valider (déposées par la société) » (4 dossiers) Quatre lignes « N charges à valider · [dossier] », pour les rôles qui valident les charges.
+« Préparer la TVA de novembre » (4 dossiers) et « Proposer le partage de la banque » (0512) Cinq lignes « Pour information » ; l'échéance se lit aussi dans « Échéancier ».
+« Programmer l'approbation des comptes 2027 » (5 dossiers) Cinq lignes « Pour information ».
+« Ouvrir » sur chaque ligne Gardé : « Ouvrir », ou le geste propre de la ligne (« Accepter », « Composer l'équipe »).
+« Rien à traiter. Tout est à jour. » Gardé tel quel quand la liste ou son filtre est vide.
+(nouveau, jamais dans 216) Les échanges : réponses reçues, demandes en retard, dépôts nouveaux, fils non lus, par dossier (R15.1).
+Ouvrir l'« À faire » de l'accueil

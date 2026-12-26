@@ -1,0 +1,278 @@
+Télécharger les documents · société
+Annotation de maquette · ne se code pas
+Ajout · Écran « Télécharger les documents » de la société, complété.
+Ajout · la case « Fiches de stock » après « État du stock à une date » : chaque fiche de comptage, de casse et de transfert validée de la période, en PDF avec ses pièces jointes, jamais un brouillon (emails-audit-fichiers.md l. 60).
+Ajout · même case dans l'espace de la société, pour un établissement qui a coché « Revente d'articles » (emails-audit-fichiers.md l. 60) ; et seulement à qui voit la valeur du stock, le PDF d'une fiche portant coûts et TVA (emails-audit-fichiers.md l. 60) : l'image est celle d'un compte qui la voit ; sans cette autorisation, la case manque.
+Changé · rien : les autres cases, la période et la liste sont celles de la partie 11.
+Retiré · rien.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Télécharger les documents
+Période et documents
+Du [CHAMP 2027-11-01]
+Au [CHAMP 2027-11-30]
+Ce mois
+Mois dernier
+Trimestre en cours
+Trimestre dernier
+Exercice en cours
+Exercice précédent
+Les jours sont ceux du calendrier de chaque établissement : le jour d'émission d'une vente ou d'un avoir, la date de la facture du fournisseur d'un achat, la journée d'une clôture, le jour d'enregistrement d'un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie.
+Types de documents
+[CASE cochee] Ventes (factures et tickets)
+[CASE cochee] Avoirs des clients
+[CASE cochee] Factures d'achat
+[CASE cochee] Avoirs fournisseur
+[CASE cochee] Clôtures du jour (tickets Z)
+[CASE cochee] Relevé des encaissements une ligne par remboursement, en négatif, avec son mode et « À rapprocher » ou « Rapproché »
+[CASE cochee] Charges (pièces)
+[CASE] État du stock à une date
+[CASE] Fiches de stock chaque fiche de comptage, de casse et de transfert validée de la période, en PDF avec ses pièces jointes
+[CASE] État de la taxe de séjour
+Origine des factures d'achat et des avoirs fournisseurs
+[CHAMP toutes] Toutes
+[CHAMP manuelle] Saisie manuelle
+[CHAMP auto] Reçues automatiquement
+[CASE] Seulement ceux dont la pièce du fournisseur manque
+Charges
+[CHAMP validees] Seulement les charges validées
+[CHAMP toutes] Toutes les charges, quel que soit leur état
+Établissements
+[CASE cochee] Toute la société (charges sans établissement)
+[CASE cochee] Paris 11e · Oberkampf (PAR)
+[CASE cochee] Montreuil · Croix-de-Chavaux (MTR)
+[CASE cochee] Vincennes · Château (VIN)
+Documents trouvés : 1482
+Tout sélectionner
+Tout désélectionner
+Choisir
+Type
+Établissement
+Numéro
+Date
+Tiers
+TTC
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Montreuil · Croix-de-Chavaux
+ACH-MTR-2027-000087
+01/11/2027
+Accessoires Pro Distribution
+585,49 €
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Paris 11e · Oberkampf
+ACH-PAR-2027-000085
+01/11/2027
+Accessoires Pro Distribution
+464,01 €
+[CASE]
+Facture d'achat (Reçue automatiquement)
+Vincennes · Château
+ACH-VIN-2027-000083
+01/11/2027
+Accessoires Pro Distribution
+293,82 €
+[CASE]
+Charge
+Pièce manquante
+Montreuil · Croix-de-Chavaux
+LOY-11-MTR
+01/11/2027
+Foncière de l'Est
+3 480,00 €
+[CASE]
+Charge
+Pièce manquante
+Paris 11e · Oberkampf
+LOY-11-PAR
+01/11/2027
+SCI Oberkampf
+5 040,00 €
+[CASE]
+Charge
+Pièce manquante
+Vincennes · Château
+LOY-11-VIN
+01/11/2027
+SCI du Château
+3 960,00 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007736
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007737
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007738
+01/11/2027
+Client comptoir
+59,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007739
+01/11/2027
+Client comptoir
+39,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007740
+01/11/2027
+Client comptoir
+99,60 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007741
+01/11/2027
+Client comptoir
+89,60 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007742
+01/11/2027
+Client comptoir
+487,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007743
+01/11/2027
+Client comptoir
+29,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007744
+01/11/2027
+Client comptoir
+497,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007745
+01/11/2027
+Client comptoir
+89,60 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007746
+01/11/2027
+Client comptoir
+483,80 €
+[CASE]
+Vente
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-007747
+01/11/2027
+Client comptoir
+458,00 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008929
+01/11/2027
+Client comptoir
+79,80 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008930
+01/11/2027
+Client comptoir
+69,00 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008931
+01/11/2027
+Client comptoir
+6,90 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008932
+01/11/2027
+Client comptoir
+204,00 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008933
+01/11/2027
+Client comptoir
+108,90 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008934
+01/11/2027
+Client comptoir
+91,41 €
+[CASE]
+Vente
+Paris 11e · Oberkampf
+TK-PAR-2027-008935
+01/11/2027
+Client comptoir
+54,80 €
+Page précédente
+Page 1 sur 60
+Page suivante
+Sélection : 0 document, 0,00 € TTC
+Format et téléchargement
+[CHAMP zip] PDF (ZIP)
+[CHAMP csv] Récapitulatif (CSV)
+Télécharger
+Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul.
+Vos téléchargements des sept derniers jours
+Aucun téléchargement.
+Comptabilité
+Exercice du 01/01/2027 au 31/12/2027 · Tenue dans PILIQI
+Fichier des écritures
+Description de la comptabilité (PDF)
+Le FEC se produit pour un exercice clos ; il n'entre pas dans les documents de la période. Pour un exercice tenu hors de PILIQI, les écritures de gestion se téléchargent ici, au format du FEC, sans son nom légal.

@@ -1,0 +1,32 @@
+0 3641
+250 3641
+500 3641
+750 3641
+1000 3641
+1250 3641
+1500 3641
+1750 3641
+2000 3641
+2250 3641
+2500 3641
+2750 3641
+3000 3641
+3250 3641
+3500 3641
+3641 écrans relevés (dont 78 pages hors du relevé, clé « ecrans_hors_releve »), 0 illisibles, 167 sans tableau, champ, terme, carte ni fenêtre
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.1-email-jeton-qui-expire-14-jours.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.1-email-jeton-qui-expire-3-jours.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.2-email-webhook-desactive.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.3-email-alerte-un-jeton-a-ete-cree.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.4-email-jeton-revoque.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.1-api-et-webhooks-aucun-jeton.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.1-api-et-webhooks-conditions.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-creer-un-client.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-limite-atteinte.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-lister-les-factures.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-paiement-en-especes-refuse.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-simuler-un-webhook.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.2-api-et-webhooks-etablissement-aucun-jeton.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.2-api-et-webhooks-etablissement-responsable.html
+SANS DONNÉE RELEVÉE	en-cours/images-modul

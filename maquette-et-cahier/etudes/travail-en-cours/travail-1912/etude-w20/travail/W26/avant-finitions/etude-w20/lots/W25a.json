@@ -1,0 +1,146 @@
+{
+ "lot": "W25a",
+ "ecrans": [
+  {
+   "id": "W25a-1",
+   "ecran": "Fenêtre « Ajouter une charge » dans le dossier du client, vue par la collaboratrice comptable : pièce (jusqu'à dix fichiers), type, mois, établissement ou « Toute la société », fournisseur, numéro, lignes HT/TVA/TTC ; remplie d'un exemple (type et mois comme après un clic sur une case vide). Bouton principal « Ajouter » : la charge naît validée (qui valide, avec chiffres et pièce).",
+   "page_nouvelle": "R14.2-fenetre-ajouter-une-charge",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-collaboratrice",
+    "chemin": "images-module-14/R14.2-charges-collaboratrice.html",
+    "compte": "Inès B., membre du cabinet, collaboratrice comptable du dossier 0633 SAS Lebrun Mobile",
+    "libelle": "Ajouter une charge",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 12, l. 19, l. 20, l. 25, l. 28 à l. 31 : un clic sur une case vide ou sur « Ajouter une charge » ajoute une charge, pour qui peut en ajouter ; le cabinet lié ajoute, et sa charge naît validée quand il peut valider",
+   "modeles_vus_par_un_autre_compte": [
+    "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+    "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres"
+   ],
+   "autres_boutons": [
+    "les cases vides « · » de « Ce qui est déjà saisi »"
+   ]
+  },
+  {
+   "id": "W25a-2",
+   "ecran": "La même fenêtre « Ajouter une charge », vue par l'assistante : même contenu ; la charge ajoutée naît « à valider » (l'assistant saisit sans valider).",
+   "page_nouvelle": "R14.2-fenetre-ajouter-une-charge-assistante",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-assistante",
+    "chemin": "images-module-14/R14.2-charges-assistante.html",
+    "compte": "Sarah V., membre du cabinet, assistante du dossier",
+    "libelle": "Ajouter une charge",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 20 : l'assistant saisit sans valider (sa charge est « à valider »)",
+   "modeles_vus_par_un_autre_compte": [
+    "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+   ],
+   "autres_boutons": [
+    "les cases vides « · »"
+   ]
+  },
+  {
+   "id": "W25a-3",
+   "ecran": "La même fenêtre « Ajouter une charge », vue par le chef de mission d'un dossier sans signataire valable : la charge ajoutée naît « à valider », aucune charge du dossier ne se validant sans signataire valable.",
+   "page_nouvelle": "R14.2-fenetre-ajouter-une-charge-sans-signataire",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-sans-signataire",
+    "chemin": "images-module-14/R14.2-charges-sans-signataire.html",
+    "compte": "Paul R., membre du cabinet, chef de mission du dossier (sans signataire valable)",
+    "libelle": "Ajouter une charge",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 20 : sans signataire valable, aucune charge du dossier ne se valide",
+   "modeles_vus_par_un_autre_compte": [
+    "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+   ],
+   "autres_boutons": [
+    "les cases vides « · »"
+   ]
+  },
+  {
+   "id": "W25a-4",
+   "ecran": "La même fenêtre « Ajouter une charge », vue par le signataire du dossier : la charge ajoutée, avec ses chiffres et sa pièce, naît validée.",
+   "page_nouvelle": "R14.2-fenetre-ajouter-une-charge-signataire",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-sans-report-du-credit",
+    "chemin": "images-module-14/R14.2-charges-sans-report-du-credit.html",
+    "compte": "Paul R., membre du cabinet, signataire du dossier",
+    "libelle": "Ajouter une charge",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 19 et l. 20 : le signataire valide ; une charge qu'ajoute, avec ses chiffres et sa pièce, qui peut la valider naît validée",
+   "modeles_vus_par_un_autre_compte": [
+    "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+   ],
+   "autres_boutons": [
+    "les cases vides « · »"
+   ]
+  },
+  {
+   "id": "W25a-5",
+   "ecran": "Fenêtre « Corriger » une charge validée, vue par la collaboratrice : motif obligatoire, nouveaux chiffres ; « Corriger » crée une extourne et une charge nouvelle, liées à elle, au mois de TVA de la charge ou au mois en cours si ce mois est déjà déclaré.",
+   "page_nouvelle": "R14.2-fenetre-corriger-une-charge",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-collaboratrice",
+    "chemin": "images-module-14/R14.2-charges-collaboratrice.html",
+    "compte": "Inès B., membre du cabinet, collaboratrice comptable du dossier 0633 SAS Lebrun Mobile",
+    "libelle": "Corriger",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 46 : « Corriger », par qui valide et avec un motif, crée une extourne et une charge nouvelle",
+   "modeles_vus_par_un_autre_compte": [
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit",
+    "17:N17.12-correction-charge-validee-formulaire-charge-edit-apres"
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "W25a-6",
+   "ecran": "Lecture de la pièce d'une charge (la facture du fournisseur FE-27-4410), vue par la collaboratrice, dans une fenêtre de lecture.",
+   "page_nouvelle": "R14.2-apercu-piece-charge",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-collaboratrice",
+    "chemin": "images-module-14/R14.2-charges-collaboratrice.html",
+    "compte": "Inès B., membre du cabinet, collaboratrice comptable du dossier 0633 SAS Lebrun Mobile",
+    "libelle": "Voir la pièce : FE-27-4410.xml",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 20 et l. 29 : le cabinet lié voit les charges et leur pièce (sauf la pièce d'une facture de PILIQI qui nomme des établissements qu'il ne voit pas)",
+   "modeles_vus_par_un_autre_compte": [
+    "17:N17.12-apercu-piece-charge"
+   ],
+   "autres_boutons": [
+    "« Voir la pièce : marketplace-commissions-novembre-2027.pdf » (même fenêtre, autre pièce : non dessinée, elle mène ici aussi)"
+   ]
+  },
+  {
+   "id": "W25a-7",
+   "ecran": "Confirmation « Supprimer la charge » d'une charge à valider, vue par la collaboratrice (qui valide) : « Annuler » et « Supprimer » ; après, la charge n'est plus dans la liste.",
+   "page_nouvelle": "R14.2-fenetre-supprimer-une-charge",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-collaboratrice",
+    "chemin": "images-module-14/R14.2-charges-collaboratrice.html",
+    "compte": "Inès B., membre du cabinet, collaboratrice comptable du dossier 0633 SAS Lebrun Mobile",
+    "libelle": "Supprimer",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 46 : avant la validation, qui l'a déposée ou qui valide la supprime",
+   "modeles_vus_par_un_autre_compte": [
+    "17:N17.12-suppression-charge-confirmation",
+    "17:N17.12-suppression-charge-confirmation-apres"
+   ],
+   "autres_boutons": [
+    "« Supprimer » dans la fenêtre R14.2-fenetre-charges-d-une-case"
+   ]
+  }
+ ]
+}

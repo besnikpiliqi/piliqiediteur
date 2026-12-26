@@ -1,0 +1,198 @@
+B01 Aujourd hui : ventes du jour de toute l equipe (totaux_ventes_jour, unicité)
+    scans: Index Scan using totaux_ventes_jour_cle_unique (8x1)
+    retirés: 0 ; tampons (premier): hit=8 ; temps: 0.062 ms
+B02 Aujourd hui : ventes du jour d un vendeur (« Mes ventes »)
+    scans: Index Scan using totaux_ventes_jour_vendeur_idx (1x1)
+    retirés: 0 ; tampons (premier): hit=4 ; temps: 0.152 ms
+B03 Aujourd hui : encaissé et remboursé par mode, dépôts (totaux_encaissements_jour)
+    scans: Index Scan using totaux_encaissements_jour_cle_unique (24x1)
+    retirés: 0 ; tampons (premier): hit=13 ; temps: 0.090 ms
+B04 Aujourd hui : encaissé d un vendeur
+    scans: Index Scan using totaux_encaissements_jour_cle_unique (3x1)
+    retirés: 0 ; tampons (premier): hit=4 ; temps: 0.033 ms
+B05 État des caisses : dernier relevé de chaque vendeur affecté (LATERAL LIMIT 1), puis vente o
+    scans: Index Scan using affectations_unique (8x1); Index Only Scan using clotures_caisse_personnelles_derniere_idx (1x8); Index Only Scan using factures_vendeur_idx (1x8); Index Only Scan using paiements_vendeur_idx (1x8)
+    retirés: 3944,1875 ; tampons (premier): hit=66 read=480 ; temps: 7.418 ms
+B05b (à éviter) dernier relevé par DISTINCT ON : relit tout l historique
+    scans: Index Only Scan using clotures_caisse_personnelles_derniere_idx (9945x1)
+    retirés: 0 ; tampons (premier): hit=80 read=8 ; temps: 1.556 ms
+B05c Caisse fermée (vendeur 8, relevé après toutes ses ventes), forme de B05 : la condition de 
+    scans: Index Only Scan using affectations_unique (1x1); Index Only Scan using clotures_caisse_personnelles_derniere_idx (1x1); Index Only Scan using factures_vendeur_idx (0x1); Index Only Scan using paiements_vendeur_idx (0x1)
+    retirés: 31287,15000 ; tampons (premier): hit=484 ; temps: 4.129 ms
+B05d Caisse fermée, forme retenue : date comparée sans coalesce, cas sans relevé à part
+    scans: Index Scan using affectations_unique (8x1); Index Only Scan using clotures_caisse_personnelles_derniere_idx (1x8); Index Only Scan using factures_vendeur_idx (1x8); Index Only Scan using paiements_vendeur_idx (1x8)
+    retirés: 0 ; tampons (premier): hit=78 ; temps: 0.225 ms
+B06 CA de la semaine, du mois, de l année et leurs écarts, d une lecture (année précédente comp
+    scans: Bitmap Index Scan on totaux_ventes_jour_cle_unique (5768x1)
+    retirés: 0 ; tampons (premier): hit=437 ; temps: 2.260 ms
+B07 « Mes ventes » d un vendeur : semaine, mois, année (totaux_ventes_jour_vendeur_idx)
+    scans: Bitmap Index Scan on totaux_ventes_jour_vendeur_idx (721x1)
+    retirés: 0 ; tampons (premier): hit=391 ; temps: 0.715 ms
+B08 Dernières ventes (six) : documents émis seulement (date_emission IS NOT NULL sur factures_l
+    scans: Index Scan using factures_liste_idx (6x1)
+    retirés: 0 ; tampons (premier): hit=1 read=3 ; temps: 0.091 ms
+B08b (à éviter) dernières ventes filtrées par numero IS NOT NULL : parcourt d abord les brouill
+    scans: Index Scan using factures_liste_idx (6x1)
+    retirés: 300 ; tampons (premier): hit=10 read=1 ; temps: 0.092 ms
+B09 Dernières ventes d un vendeur (factures_vendeur_idx)
+    scans: Index Scan using factures_vendeur_idx (6x1)
+    retirés: 0 ; tampons (premier): hit=5 ; temps: 0.063 ms
+B10 Factures à encaisser : nombre, restant dû, en retard, contre-passé (totaux_a_encaisser par 
+    scans: Bitmap Index Scan on totaux_a_encaisser_cle_unique (11616x1)
+    retirés: 0 ; tampons (premier): hit=626 ; temps: 3.404 ms
+B10b Factures à encaisser par l index partiel proposé (lignes non soldées seulement)
+    scans: Index Only Scan using totaux_a_encaisser_ouverts_idx (677x1)
+    retirés: 0 ; tampons (premier): hit=1 read=8 ; temps: 0.161 ms
+B11 Factures à encaisser d un vendeur (index partiel proposé, vendeur en INCLUDE)
+    scans: Index Only Scan using totaux_a_encaisser_ouverts_idx (83x1)
+    retirés: 594 ; tampons (premier): hit=9 ; temps: 0.185 ms
+B12 Lignes des factures à encaisser (cinq premières par échéance, factures_a_encaisser_idx)
+    scans: Index Scan using factures_a_encaisser_idx (5x1)
+    retirés: 0 ; tampons (premier): hit=5 read=2 ; temps: 0.074 ms
+B13 Lignes des factures à encaisser d un vendeur (factures_a_encaisser_idx, filtre sur cree_par
+    scans: Index Scan using factures_a_encaisser_idx (5x1)
+    retirés: 29 ; tampons (premier): hit=36 ; temps: 0.076 ms
+B13b Factures à encaisser d un compte sans facture ouverte (14) par factures_a_encaisser_idx : 
+    scans: Index Scan using factures_vendeur_idx (0x1)
+    retirés: 0 ; tampons (premier): hit=2 read=1 ; temps: 0.072 ms
+B13c Même lecture par l index proposé factures_a_encaisser_vendeur_idx
+    scans: Index Scan using factures_a_encaisser_vendeur_idx (0x1)
+    retirés: 0 ; tampons (premier): hit=26 read=1 ; temps: 0.078 ms
+B13d Lignes à encaisser du vendeur 3 par l index proposé
+    scans: Index Scan using factures_a_encaisser_vendeur_idx (5x1)
+    retirés: 0 ; tampons (premier): hit=6 read=1 ; temps: 0.096 ms
+B14 Retenues à encaisser, part échue (E5, établissement « Chantiers »)
+    scans: Index Only Scan using totaux_a_encaisser_ouverts_idx (333x1)
+    retirés: 0 ; tampons (premier): hit=2 read=4 ; temps: 0.161 ms
+B15 Stock à surveiller : valeur du stock (dernière ligne au plus tard ce jour)
+    scans: Index Scan Backward using totaux_stock_jour_cle_unique (1x1)
+    retirés: 0 ; tampons (premier): hit=3 ; temps: 0.040 ms
+B16 Stock à surveiller : sous le seuil et en rupture, comptés (produits_stock_a_surveiller_idx 
+    scans: Index Only Scan using produits_stock_a_surveiller_idx (218x1)
+    retirés: 0 ; tampons (premier): hit=2 ; temps: 0.099 ms
+B16b (à éviter) en rupture sans répéter le prédicat : l index partiel ne sert pas
+    scans: Bitmap Index Scan on produits_inventaire_idx (18200x1)
+    retirés: 18182 ; tampons (premier): hit=453 ; temps: 3.003 ms
+B17 Stock à surveiller : liste (cinq produits les plus bas)
+    scans: Index Scan using produits_stock_a_surveiller_idx (19x1)
+    retirés: 0 ; tampons (premier): hit=20 ; temps: 0.072 ms
+B18 Avoirs non utilisés : nombre et montant (unicité : relit les bons soldés)
+    scans: Index Scan using totaux_avoirs_ouverts_client_unique (6000x1)
+    retirés: 0 ; tampons (premier): hit=206 ; temps: 1.119 ms
+B18b Avoirs non utilisés par l index partiel proposé
+    scans: Index Only Scan using totaux_avoirs_ouverts_restants_idx (200x1)
+    retirés: 0 ; tampons (premier): hit=1 read=2 ; temps: 0.085 ms
+B19 En-tête : établissement, société, régime de TVA au jour
+    scans: Index Scan using regimes_tva_societe_date_idx (1x1); Index Scan using etablissements_pkey (1x1); Index Scan using societes_pkey (1x1)
+    retirés: 0 ; tampons (premier): hit=9 ; temps: 0.062 ms
+B20 Préférences du compte pour cet écran (unicité societe_id, user_id, ecran)
+    scans: Index Scan using preferences_tableau_de_bord_unique (1x1)
+    retirés: 0 ; tampons (premier): hit=4 ; temps: 0.038 ms
+B21 Fin de l exercice en cours et précédent (table proposée fins_exercice, deux dernières ligne
+    scans: Index Scan using fins_exercice_lecture_idx (2x1)
+    retirés: 0 ; tampons (premier): hit=3 ; temps: 0.031 ms
+B22 Message de 30 jours et « Contrôle échoué » : dernière reprise de chaque table de la page (t
+    scans: Index Scan using reprises_totaux_lecture_idx (1x5)
+    retirés: 0 ; tampons (premier): hit=14 ; temps: 0.113 ms
+G01 Ouverture des graphiques : ventes par mois sur toutes les périodes du menu et l année précé
+    scans: Bitmap Index Scan on totaux_ventes_jour_cle_unique (8696x1)
+    retirés: 0 ; tampons (premier): hit=657 ; temps: 9.531 ms
+G02 Par taux
+    scans: Bitmap Index Scan on totaux_ventes_taux_jour_nature_idx (8696x1)
+    retirés: 0 ; tampons (premier): hit=597 ; temps: 5.779 ms
+G03 Encaissements par mode, remboursements à part
+    scans: Bitmap Index Scan on totaux_encaissements_jour_cle_unique (26088x1)
+    retirés: 0 ; tampons (premier): hit=1633 ; temps: 14.540 ms
+G04 Achats et meilleurs fournisseurs
+    scans: Bitmap Index Scan on totaux_achats_jour_cle_unique (10870x1)
+    retirés: 0 ; tampons (premier): hit=633 ; temps: 5.200 ms
+G05 Meilleurs produits (par mois et produit, pour chaque période du menu)
+    scans: Bitmap Index Scan on totaux_produits_jour_cle_unique (108700x1)
+    retirés: 0 ; tampons (premier): hit=3424 ; temps: 149.623 ms
+G06 Meilleurs clients
+    scans: Bitmap Index Scan on totaux_clients_jour_cle_unique (32610x1)
+    retirés: 0 ; tampons (premier): hit=1799 ; temps: 25.740 ms
+G07 Valeur du stock : dernière ligne avant la période, puis lignes de la période
+    scans: Index Scan Backward using totaux_stock_jour_cle_unique (1x1); Bitmap Index Scan on totaux_stock_jour_cle_unique (931x1)
+    retirés: 0 ; tampons (premier): hit=40 ; temps: 0.394 ms
+G08 Factures à encaisser par ancienneté (index partiel proposé)
+    scans: Index Only Scan using totaux_a_encaisser_ouverts_idx (677x1)
+    retirés: 0 ; tampons (premier): hit=9 ; temps: 0.283 ms
+G09 Écart des prix d achat sur 12 mois : achats validés de la période puis leurs lignes
+    scans: Bitmap Index Scan on lignes_achat_facture_idx (240000x1); Bitmap Index Scan on factures_achat_validees_idx (7962x3)
+    retirés: 0 ; tampons (premier): hit=5501 ; temps: 47.093 ms
+G05b Meilleurs produits : dix premiers de chaque période du menu et de sa comparaison (tableau-
+    scans: Index Scan using totaux_produits_jour_cle_unique (32530x10)
+    retirés: 0 ; tampons (premier): hit=10550 ; temps: 954.994 ms
+G05c Meilleurs produits : une seule lecture découpée en tranches disjointes aux bornes des péri
+    scans: Bitmap Index Scan on totaux_produits_jour_cle_unique (108700x1)
+    retirés: 0 ; tampons (premier): hit=3424 ; temps: 1340.361 ms
+G09b Écart des prix d achat : les achats validés de la période, puis leurs seules lignes par la
+    scans: Index Scan using lignes_achat_facture_idx (63696x1); Bitmap Index Scan on factures_achat_validees_idx (7962x1)
+    retirés: 0 ; tampons (premier): hit=64089 ; temps: 26.982 ms
+G09c Écart des prix d achat d un mois (le mois choisi) par la même forme
+    scans: Index Scan using lignes_achat_facture_idx (3280x1); Bitmap Index Scan on factures_achat_validees_idx (410x1)
+    retirés: 0 ; tampons (premier): hit=3306 ; temps: 1.183 ms
+B11c Index de totaux_a_encaisser avec le vendeur dans la clé (saut de PostgreSQL 18 pour l étab
+    scans: Index Only Scan using totaux_a_encaisser_ouverts_idx (83x1)
+    retirés: 0 ; tampons (premier): hit=1 read=3 ; temps: 0.105 ms
+B10c Établissement entier, même index
+    scans: Index Only Scan using totaux_a_encaisser_ouverts_idx (677x1)
+    retirés: 0 ; tampons (premier): hit=4 read=4 ; temps: 0.199 ms
+F01 À faire : factures en retard de paiement (index partiel proposé de totaux_a_encaisser)
+    scans: Index Only Scan using totaux_a_encaisser_ouverts_idx (429x1)
+    retirés: 0 ; tampons (premier): hit=8 ; temps: 0.151 ms
+F02 À faire : brouillons de facture de l établissement (factures_brouillons_idx), compte et les
+    scans: Index Only Scan using factures_brouillons_vendeur_idx (300x1); Index Scan using factures_brouillons_idx (2x1)
+    retirés: 0 ; tampons (premier): hit=5 ; temps: 0.104,0.046 ms
+F03 À faire : brouillons de facture d un vendeur (factures_brouillons_vendeur_idx)
+    scans: Index Only Scan using factures_brouillons_vendeur_idx (38x1)
+    retirés: 0 ; tampons (premier): hit=3 ; temps: 0.049 ms
+F04 À faire : devis brouillons, envoyés à 7 jours de leur fin, acceptés (devis_a_suivre_idx pro
+    scans: Bitmap Index Scan on devis_a_suivre_idx (50x1); Bitmap Index Scan on devis_a_suivre_idx (0x1)
+    retirés: 0 ; tampons (premier): hit=7 ; temps: 0.224 ms
+F05 À faire : brouillons de facture d achat (factures_achat_brouillons_idx proposé) et achats s
+    scans: Index Only Scan using factures_achat_brouillons_idx (20x1); Index Only Scan using factures_achat_sans_piece_idx (14x1)
+    retirés: 0 ; tampons (premier): hit=2 ; temps: 0.047,0.040 ms
+F06 À faire : fiches de stock en brouillon, dons sans attestation, dernier inventaire complet, 
+    scans: Index Only Scan using fiches_stock_brouillons_idx (10x1); Index Only Scan using fiches_stock_dons_idx (4x1); Index Only Scan using fiches_stock_inventaire_idx (1x1); Index Only Scan using totaux_stock_jour_cle_unique (1x1)
+    retirés: 0 ; tampons (premier): hit=10 ; temps: 0.151 ms
+F07 À faire : modèle répété, taxe de séjour, attestation, dépôt de garantie, dépôt-vente, oppos
+    scans: 
+    retirés: 0 ; tampons (premier): - ; temps: - ms
+F08 À faire : questions du comptable du panneau (index de vitesse-et-tables-de-totaux.md:45, li
+    scans: Index Only Scan using questions_pieces_etablissement_idx (15x1)
+    retirés: 0 ; tampons (premier): hit=3 ; temps: 0.055 ms
+F08b Même lecture avec le seul index de vitesse-et-tables-de-totaux.md:45 (lien_id au milieu)
+    scans: Index Scan using questions_pieces_ouvertes_idx (15x1)
+    retirés: 0 ; tampons (premier): hit=9 ; temps: 0.071 ms
+F09 À faire et N7.5 : preuves à fournir ou incomplètes, à régulariser (etats_preuve_facture pro
+    scans: Index Only Scan using etats_preuve_facture_a_suivre_idx (169x1)
+    retirés: 0 ; tampons (premier): hit=2 ; temps: 0.083 ms
+F10 À faire et N7.5 : bordereaux dont le visa approche (bordereaux_detaxe_a_viser_idx, sans vis
+    scans: Index Scan using bordereaux_detaxe_a_viser_idx (0x1)
+    retirés: 0 ; tampons (premier): hit=2 ; temps: 0.052 ms
+F11 À faire : factures émises rejetées, refusées ou non transmises (factures.etat_transmission,
+    scans: Index Only Scan using factures_tri_transmission_idx (17x1)
+    retirés: 0 ; tampons (premier): hit=1 read=3 ; temps: 0.075 ms
+F12 À faire : paiement par lien : contestations, remboursements à noter ou en échec, trop-perçu
+    scans: Index Only Scan using paiements_en_ligne_contestes_idx (4x1); Index Only Scan using remboursements_signales_a_noter_idx (5x1); Index Scan using remboursements_signales_a_noter_idx (2x1); Index Only Scan using factures_tri_restant_du_idx (5x1)
+    retirés: 3 ; tampons (premier): hit=11 read=3 ; temps: 0.144 ms
+F13 À faire du responsable : demandes ouvertes notées depuis une fiche de l établissement (dema
+    scans: Bitmap Index Scan on demandes_personnes_etablissement_idx (1600x1)
+    retirés: 1598 ; tampons (premier): hit=42 ; temps: 0.427 ms
+F13b Même lecture par l index partiel proposé (demandes ouvertes, établissement en clé)
+    scans: Bitmap Index Scan on demandes_personnes_ouvertes_etablissement_idx (2x1)
+    retirés: 0 ; tampons (premier): hit=1 read=2 ; temps: 0.056 ms
+F14 À faire et N4.6 : fiches de particuliers à anonymiser (inactives depuis 3 ans), compte et p
+    scans: Index Only Scan using clients_a_anonymiser_idx (29981x1); Index Scan using clients_a_anonymiser_idx (51x1); Index Only Scan using factures_client_idx (84x50)
+    retirés: 0 ; tampons (premier): hit=117 ; temps: 3.464,0.989 ms
+F15 À faire : anonymisation devenue possible (colonne proposée anonymisation_refusee_le), sans 
+    scans: Index Scan using clients_anonymisation_refusee_idx (6x1); Index Scan using factures_client_idx (0x6); Index Scan using devis_a_suivre_idx (70x6)
+    retirés: 420 ; tampons (premier): hit=61 ; temps: 0.200 ms
+F16 À faire : régime de TVA à choisir (aucune ligne de la société)
+    scans: Index Only Scan using regimes_tva_societe_date_idx (1x1)
+    retirés: 0 ; tampons (premier): hit=3 ; temps: 0.061 ms
+N15.5 Questions de votre comptable : liste des questions ouvertes du panneau (seul l index de v
+    scans: Index Scan using questions_pieces_ouvertes_idx (15x1)
+    retirés: 0 ; tampons (premier): hit=9 ; temps: 0.066 ms

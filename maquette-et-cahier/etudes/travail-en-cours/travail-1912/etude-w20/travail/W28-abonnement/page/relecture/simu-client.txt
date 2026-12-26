@@ -1,0 +1,37 @@
+OK fonctions=[] etab=1 comptes=1 factures=20 → total « 28,00 € HT » 3 mois « Rien à payer »  ; attendu 28.00 / 0.00 (somme 28) ; charges=false dis=null comptable=true
+     Forfait 13,00 € HT | Votre comptable 15,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[graph] etab=1 comptes=1 factures=20 → total « 33,00 € HT » 3 mois « Rien à payer »  ; attendu 33.00 / 0.00 (somme 33) ; charges=false dis=null comptable=true
+     Forfait 13,00 € HT | Chiffres clés 5,00 € HT | Votre comptable 15,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[tva] etab=1 comptes=1 factures=20 → total « 44,00 € HT » 3 mois « Rien à payer »  ; attendu 44.00 / 0.00 (somme 44) ; charges=true dis=true comptable=true
+     Forfait 13,00 € HT | TVA en temps réel 8,00 € HT | Charges 8,00 € HT | Votre comptable 15,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[compta] etab=1 comptes=1 factures=20 → total « 51,00 € HT » 3 mois « Rien à payer »  ; attendu 51.00 / 0.00 (somme 51) ; charges=true dis=true comptable=true
+     Forfait 13,00 € HT | Charges 8,00 € HT | Comptabilité 15,00 € HT | Votre comptable 15,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[tva,compta] etab=1 comptes=1 factures=20 → total « 59,00 € HT » 3 mois « Rien à payer »  ; attendu 59.00 / 0.00 (somme 59) ; charges=true dis=true comptable=true
+     Forfait 13,00 € HT | TVA en temps réel 8,00 € HT | Charges 8,00 € HT | Comptabilité 15,00 € HT | Votre comptable 15,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[stripe,compta,tva] etab=1 comptes=1 factures=20 → total « 79,00 € HT » 3 mois « Rien à payer »  ; attendu 79.00 / 0.00 (somme 79) ; charges=true dis=true comptable=true
+     Forfait 13,00 € HT | TVA en temps réel 8,00 € HT | Charges 8,00 € HT | Comptabilité 15,00 € HT | Votre comptable 15,00 € HT | Paiement par lien 20,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[stripe,compta,tva,graph] etab=1 comptes=1 factures=20 → total « 79,00 € HT » 3 mois « Rien à payer » Le plafond de 79 € vaut pour le forfait et les 6 fonctions. ; attendu 79.00 / 0.00 (somme 84) ; charges=true dis=true comptable=true
+     Forfait 13,00 € HT | TVA en temps réel 8,00 € HT | Charges 8,00 € HT | Chiffres clés 5,00 € HT | Comptabilité 15,00 € HT | Votre comptable 15,00 € HT | Paiement par lien 20,00 € HT | Plafond du forfait et des fonctions : 79 € −5,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[tva,charges,graph,treso,stock,signature,compta,comptable,stripe] etab=1 comptes=1 factures=20 → total « 79,00 € HT » 3 mois « Rien à payer » Le plafond de 79 € vaut pour le forfait et les 9 fonctions. ; attendu 79.00 / 0.00 (somme 102) ; charges=true dis=true comptable=true
+     Forfait 13,00 € HT | TVA en temps réel 8,00 € HT | Charges 8,00 € HT | Chiffres clés 5,00 € HT | Trésorerie 5,00 € HT | Stockage 5,00 € HT | Devis en ligne 8,00 € HT | Comptabilité 15,00 € HT | Votre comptable 15,00 € HT | Paiement par lien 20,00 € HT | Plafond du forfait et des fonctions : 79 € −23,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[tva,charges,graph,treso,stock,signature,compta,comptable,stripe] etab=2 comptes=3 factures=50 → total « 115,00 € HT » 3 mois « 36,00 € HT par mois » Le plafond de 79 € vaut pour le forfait et les 9 fonctions. ; attendu 115.00 / 36.00 (somme 102) ; charges=true dis=true comptable=true
+     Forfait 13,00 € HT | TVA en temps réel 8,00 € HT | Charges 8,00 € HT | Chiffres clés 5,00 € HT | Trésorerie 5,00 € HT | Stockage 5,00 € HT | Devis en ligne 8,00 € HT | Comptabilité 15,00 € HT | Votre comptable 15,00 € HT | Paiement par lien 20,00 € HT | Plafond du forfait et des fonctions : 79 € −23,00 € HT | 1 établissement en plus à 20 € 20,00 € HT | 2 comptes en plus à 5 € 10,00 € HT | 50 factures par mois avec l’option de 30 en plus, à 0,20 € 6,00 € HT
+OK fonctions=[] etab=2 comptes=1 factures=20 → total « 48,00 € HT » 3 mois « 20,00 € HT par mois »  ; attendu 48.00 / 20.00 (somme 28) ; charges=false dis=null comptable=true
+     Forfait 13,00 € HT | Votre comptable 15,00 € HT | 1 établissement en plus à 20 € 20,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[] etab=1 comptes=2 factures=20 → total « 33,00 € HT » 3 mois « 5,00 € HT par mois »  ; attendu 33.00 / 5.00 (somme 28) ; charges=false dis=null comptable=true
+     Forfait 13,00 € HT | Votre comptable 15,00 € HT | 1 compte en plus à 5 € 5,00 € HT | 20 factures par mois 20 comprises compris
+OK fonctions=[] etab=1 comptes=1 factures=21 → total « 28,30 € HT » 3 mois « 0,30 € HT par mois »  ; attendu 28.30 / 0.30 (somme 28) ; charges=false dis=null comptable=true
+     Forfait 13,00 € HT | Votre comptable 15,00 € HT | 21 factures par mois sans option : 1 au-delà de 20, à 0,30 € 0,30 € HT
+OK fonctions=[] etab=1 comptes=1 factures=500 → total « 124,00 € HT » 3 mois « 96,00 € HT par mois »  ; attendu 124.00 / 96.00 (somme 28) ; charges=false dis=null comptable=true
+     Forfait 13,00 € HT | Votre comptable 15,00 € HT | 500 factures par mois avec l’option de 480 en plus, à 0,20 € 96,00 € HT
+OK fonctions=[] etab=1 comptes=1 factures=501 → total « Sur devis » 3 mois « Sur devis » Plus de 500 factures par mois : nous lui faisons un devis. ; attendu devis (somme NaN) ; charges=false dis=null comptable=true
+     Forfait 13,00 € HT | Votre comptable 15,00 € HT | 501 factures par mois plus de 500 par mois sur devis
+OK fonctions=[tva,charges,graph,treso,stock,signature,compta,comptable,stripe] etab=1 comptes=1 factures=51 → total « 87,00 € HT » 3 mois « 8,00 € HT par mois » Le plafond de 79 € vaut pour le forfait et les 9 fonctions. ; attendu 87.00 / 8.00 (somme 102) ; charges=true dis=true comptable=true
+     Forfait 13,00 € HT | TVA en temps réel 8,00 € HT | Charges 8,00 € HT | Chiffres clés 5,00 € HT | Trésorerie 5,00 € HT | Stockage 5,00 € HT | Devis en ligne 8,00 € HT | Comptabilité 15,00 € HT | Votre comptable 15,00 € HT | Paiement par lien 20,00 € HT | Plafond du forfait et des fonctions : 79 € −23,00 € HT | 51 factures par mois avec l’option de 40 en plus, à 0,20 € 8,00 € HT
+OK fonctions=[signature,stock,treso,graph,stripe] etab=1 comptes=1 factures=20 → total « 71,00 € HT » 3 mois « Rien à payer »  ; attendu 71.00 / 0.00 (somme 71) ; charges=false dis=null comptable=true
+     Forfait 13,00 € HT | Chiffres clés 5,00 € HT | Trésorerie 5,00 € HT | Stockage 5,00 € HT | Devis en ligne 8,00 € HT | Votre comptable 15,00 € HT | Paiement par lien 20,00 € HT | 20 factures par mois 20 comprises compris
+Charges à la main, puis TVA cochée et décochée : charges=true total=36,00 € HT (attendu true, 36,00)
+Charges imposée par TVA, clic sur Charges : charges=true total=44,00 € HT (attendu true, 44,00)
+Clic sur Votre comptable : comptable=true total=28,00 € HT (attendu true, 28,00)
+OK 16 KO 0
+Erreurs [] Requêtes []

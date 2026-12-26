@@ -1,0 +1,69 @@
+Crédit de TVA de départ enregistré · administration de la société du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Crédit de TVA de départ enregistré : le tableau de bord de l'administration de la société de Cabinet Exemple après l'indication du crédit de TVA de départ : le bandeau de réussite, la ligne « Saisir » sortie de l'« À faire », le message qui dit l'état du crédit (prorata-et-credit-de-tva.md l. 36 et l. 45 ; declaration-de-tva.md l. 19).
+Ajout · l'état du crédit se lit à chaque affichage : saisi par le propriétaire d'une société sans comptable, il est « non vérifié par un comptable » ; la TVA à payer reste une estimation tant qu'un comptable ne l'a pas confirmé (prorata-et-credit-de-tva.md l. 41 et l. 45).
+Ajout · l'étape « Votre TVA avant PILIQI : avez-vous un crédit de TVA ? » est cochée dans la liste d'étapes du propriétaire, à l'accueil du cabinet (declaration-de-tva.md l. 19).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple SIREN 009 900 119
+Tableau de bord
+Comptes
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Intégrations
+Règles fiscales 2027.4 Veille et mises à jour
+Votre crédit de TVA de départ est enregistré : il est non vérifié par un comptable.
+Cabinet Exemple
+CD
+Bonjour Claire D.
+Propriétaire de Cabinet Exemple
+Déconnexion
+À faire
+Urgent Facture électronique
+Votre société doit émettre ses factures par une plateforme agréée depuis le 01/09/2027 : connectez-la.
+Connecter
+Pour information Équipe
+1 compte a encore son identifiant pour mot de passe : il n'ouvre son compte que depuis un poste reconnu de l'établissement.
+Voir
+Votre crédit de TVA de départ est non vérifié par un comptable
+Vous avez indiqué −250,00 € pour votre déclaration du 3e trimestre 2027. Tant qu'un comptable ne l'a pas confirmé, la TVA à payer reste une estimation.
+Modifier mon crédit de TVA
+Vérification de la société
+Votre société est validée.
+SIREN : 009900119
+Vos établissements
+Établissement
+SIRET
+État
+Cabinet Exemple · Lyon 2e
+00990011900016 · établissement vérifié
+Ouvert
+Cabinet Exemple · Lyon 7e
+00990011900024 · établissement vérifié
+Ouvert

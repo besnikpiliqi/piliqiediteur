@@ -1,0 +1,17 @@
+Choisir son mot de passe
+P PILIQI Établissement
+1
+MJ M. Joseph Responsable · Lyon · Les Halles
+Choisissez votre mot de passe
+Votre mot de passe est encore votre identifiant : avec les droits de votre compte, choisissez-en un à vous, que vous seul connaîtrez.
+Vous êtes connecté pour la première fois. Choisissez votre propre mot de passe dans votre profil.
+Votre nouveau mot de passe
+[CHAMP ••••••••••]
+Au moins 8 caractères ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres.
+Confirmez-le
+[CHAMP ••••••••••]
+Au moins 8 caractères
+Pas un seul caractère répété
+Pas une suite de chiffres
+Choisir mon mot de passe
+Me déconnecter

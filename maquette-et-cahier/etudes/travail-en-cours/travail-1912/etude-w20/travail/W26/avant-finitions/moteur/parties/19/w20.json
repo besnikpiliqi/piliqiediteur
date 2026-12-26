@@ -1,0 +1,3330 @@
+{
+ "partie": "19",
+ "entrees": [
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "index": 33,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "index": 34,
+   "libelle": "Comptages et casses",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.4-liste-inventaires-apres-vente",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "index": 24,
+   "libelle": "Inventaire d’ouverture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits-sans-valeur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "index": 17,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-comptages-et-casses-sans-valeur",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "index": 18,
+   "libelle": "Comptages et casses",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "index": 15,
+   "libelle": "Services",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-comptages-et-casses-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "index": 43,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-comptages-et-casses-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "index": 44,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "index": 4,
+   "libelle": "CA Cabinet Exemple SIREN 009 900 119",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "index": 22,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "index": 23,
+   "libelle": "Dossiers",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-comptages-et-casses-expert-comptable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "index": 17,
+   "libelle": "Comptages et casses de l’exercice",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "index": 4,
+   "libelle": "TR TROC MULTIMÉDIA SIREN 006 679 310",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.3-telecharger-etat-du-stock",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "index": 14,
+   "libelle": "Télécharger les documents",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.4-don-valide-dont-attestation-beneficiaire-est-joi",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.4-don-valide-dont-attestation-beneficiaire-est-joi",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.4-liste-inventaires-apres-vente",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.4-don-valide-dont-attestation-beneficiaire-est-joi",
+   "index": 24,
+   "libelle": "Inventaire d’ouverture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.4-don-valide-dont-attestation-beneficiaire-est-joi",
+   "index": 33,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-comptages-et-casses",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N19.4-don-valide-dont-attestation-beneficiaire-est-joi",
+   "index": 34,
+   "libelle": "Comptages et casses",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W25e",
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 33,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.11-fichier-refuse-modele",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W25e",
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 34,
+   "libelle": "Archiver le modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W25e",
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 35,
+   "libelle": "Détacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W25e",
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 36,
+   "libelle": "Détacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "E19.2-fiche-produit-mouvements",
+   "index": 39,
+   "libelle": "Casse n° CAS-MTR-2027-0002 · Destruction",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "E19.2-fiche-produit-sans-valeur",
+   "index": 21,
+   "libelle": "Comptage n° CMP-MTR-2027-0002 (écart −1)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "E19.2-fiche-produit-sans-valeur",
+   "index": 22,
+   "libelle": "Casse n° CAS-MTR-2027-0002 · Destruction",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "E19.2-fiche-produit-sans-valeur",
+   "index": 23,
+   "libelle": "Don n° CAS-MTR-2027-0001",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "candidats_hors": [
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante",
+    "04:E4.10-creer-facture-entite-publique",
+    "04:E4.10-creer-facture-vies-indisponible"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire",
+   "index": 45,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "candidats_hors": [
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante",
+    "04:E4.10-creer-facture-entite-publique",
+    "04:E4.10-creer-facture-vies-indisponible"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire",
+   "index": 46,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire",
+   "index": 47,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire",
+   "index": 48,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "E19.5-a-faire",
+   "index": 49,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "E19.5-a-faire",
+   "index": 50,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire",
+   "index": 54,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "candidats_hors": [
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante",
+    "04:E4.10-creer-facture-entite-publique",
+    "04:E4.10-creer-facture-vies-indisponible"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 45,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "candidats_hors": [
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante",
+    "04:E4.10-creer-facture-entite-publique",
+    "04:E4.10-creer-facture-vies-indisponible"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 46,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 47,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 48,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 49,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 50,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-onze-mois",
+   "index": 52,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "candidats_hors": [
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante",
+    "04:E4.10-creer-facture-entite-publique",
+    "04:E4.10-creer-facture-vies-indisponible"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 45,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "04:E4.10-creer-facture-adresse-et-reference",
+   "candidats_hors": [
+    "04:E4.10-creer-facture-adresse-et-reference",
+    "04:E4.10-creer-facture-adresse-manquante",
+    "04:E4.10-creer-facture-entite-publique",
+    "04:E4.10-creer-facture-vies-indisponible"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 47,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 48,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "07:E7.1-devis-colonne-envoi",
+   "candidats_hors": [
+    "07:E7.1-devis-colonne-envoi",
+    "07:E7.1-devis-etat-retracte",
+    "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+    "07:E7.1-devis-nouvelle-version-remplace"
+   ],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 49,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 50,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 51,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "E19.5-a-faire-inventaire-douze-mois",
+   "index": 52,
+   "libelle": "Voir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 29,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 30,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 38,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 42,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N9.8-chiffres-detailles-graphique-tableau-bord",
+   "raison": "W20 : écran dessiné (E007, W20j)",
+   "w20": "W20j",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 45,
+   "libelle": "Voir les chiffres",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "raison": "W20 : écran dessiné (E086, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 44,
+   "libelle": "CAS-MTR-2027-0005",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "raison": "W20 : écran dessiné (E086, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 45,
+   "libelle": "CAS-MTR-2027-0004",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "raison": "W20 : écran dessiné (E086, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 46,
+   "libelle": "CAS-MTR-2027-0003",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "raison": "W20 : écran dessiné (E086, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 47,
+   "libelle": "CMP-MTR-2027-0002",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "raison": "W20 : écran dessiné (E086, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 48,
+   "libelle": "CAS-MTR-2027-0002",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "raison": "W20 : écran dessiné (E086, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 49,
+   "libelle": "CAS-MTR-2027-0001",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "raison": "W20 : écran dessiné (E086, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 50,
+   "libelle": "CMP-MTR-2027-0001",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "raison": "W20 : écran dessiné (E087, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 17,
+   "libelle": "CAS-MTR-2027-0005",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "raison": "W20 : écran dessiné (E087, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 18,
+   "libelle": "CAS-MTR-2027-0004",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "raison": "W20 : écran dessiné (E087, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 19,
+   "libelle": "CAS-MTR-2027-0003",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "raison": "W20 : écran dessiné (E087, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 20,
+   "libelle": "CMP-MTR-2027-0002",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "raison": "W20 : écran dessiné (E087, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 21,
+   "libelle": "CAS-MTR-2027-0002",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "raison": "W20 : écran dessiné (E087, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 22,
+   "libelle": "CAS-MTR-2027-0001",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "raison": "W20 : écran dessiné (E087, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 23,
+   "libelle": "CMP-MTR-2027-0001",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses",
+   "index": 36,
+   "libelle": "CAS-MTR-2027-0005",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses",
+   "index": 37,
+   "libelle": "CAS-MTR-2027-0004",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses",
+   "index": 40,
+   "libelle": "CAS-MTR-2027-0002",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-sans-valeur",
+   "index": 20,
+   "libelle": "CAS-MTR-2027-0005",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-sans-valeur",
+   "index": 21,
+   "libelle": "CAS-MTR-2027-0004",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-sans-valeur",
+   "index": 22,
+   "libelle": "CAS-MTR-2027-0003",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-sans-valeur",
+   "index": 23,
+   "libelle": "CMP-MTR-2027-0002",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-sans-valeur",
+   "index": 24,
+   "libelle": "CAS-MTR-2027-0002",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-sans-valeur",
+   "index": 25,
+   "libelle": "CAS-MTR-2027-0001",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-sans-valeur",
+   "index": 26,
+   "libelle": "CMP-MTR-2027-0001",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-lecture-seule",
+   "index": 34,
+   "libelle": "CAS-MTR-2027-0005",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-lecture-seule",
+   "index": 35,
+   "libelle": "CAS-MTR-2027-0004",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.1-comptages-et-casses-lecture-seule",
+   "index": 38,
+   "libelle": "CAS-MTR-2027-0002",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "raison": "W20 : écran dessiné (E053, W20p)",
+   "w20": "W20p",
+   "page": "N19.3-valider-comptage-sans-valeur",
+   "index": 21,
+   "libelle": "Valider le comptage",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.4-casse-destruction-avec-piece",
+   "index": 38,
+   "libelle": "Valider la fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.4-casse-destruction-invendu-neuf",
+   "index": 38,
+   "libelle": "Valider la fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.4-casse-vol-sans-plainte",
+   "index": 38,
+   "libelle": "Valider la fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.4-casse-vol-avec-plainte",
+   "index": 38,
+   "libelle": "Valider la fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.4-casse-perte",
+   "index": 38,
+   "libelle": "Valider la fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.4-casse-sans-valeur",
+   "index": 22,
+   "libelle": "Valider la fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "raison": "W20 : écran dessiné (E043, W20p)",
+   "w20": "W20p",
+   "page": "N19.4-casse-objet-occasion",
+   "index": 38,
+   "libelle": "Valider la fiche",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.4-don-valide-dont-attestation-beneficiaire-est-joi",
+   "raison": "W20 : écran dessiné (E324, W20p)",
+   "w20": "W20p",
+   "page": "N19.4-don-valide-attestation-attendue",
+   "index": 35,
+   "libelle": "Joindre l’attestation",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.4-liste-inventaires-apres-vente",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.12-etat-du-stock",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 36,
+   "libelle": "État du stock à une date",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 37,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 38,
+   "libelle": "Nouveau produit N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 45,
+   "libelle": "Dernière vente ↕",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 47,
+   "libelle": "Voir Coque cuir iPhone 15",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 48,
+   "libelle": "Voir Coque cuir iPhone 15 Noir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 49,
+   "libelle": "Voir Coque cuir iPhone 15 Marron",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 50,
+   "libelle": "Voir Coque cuir iPhone 15 Bleu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.4-liste-inventaires-apres-vente",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.12-etat-du-stock",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 36,
+   "libelle": "État du stock à une date",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 37,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 38,
+   "libelle": "Nouveau produit N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 45,
+   "libelle": "Dernière vente ↕",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 47,
+   "libelle": "Voir Coque cuir iPhone 15",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 48,
+   "libelle": "Voir Coque cuir iPhone 15 Noir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 49,
+   "libelle": "Voir Coque cuir iPhone 15 Marron",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 50,
+   "libelle": "Voir Coque cuir iPhone 15 Bleu",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 4,
+   "libelle": "MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.4-liste-inventaires-avant-vente",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 24,
+   "libelle": "Inventaire d’ouverture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.4-liste-inventaires-apres-vente",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 33,
+   "libelle": "Nouvel article fabriqué",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.12-etat-du-stock",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 36,
+   "libelle": "État du stock à une date",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 37,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 38,
+   "libelle": "Nouveau produit N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 49,
+   "libelle": "Dernière vente ↕",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 51,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 52,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 53,
+   "libelle": "Voir Câble USB-C 1 m",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 54,
+   "libelle": "Modifier Câble USB-C 1 m",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 55,
+   "libelle": "Voir Carte microSD 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 56,
+   "libelle": "Modifier Carte microSD 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 57,
+   "libelle": "Voir Chargeur USB-C 20 W",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 58,
+   "libelle": "Modifier Chargeur USB-C 20 W",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 59,
+   "libelle": "Voir Coque silicone iPhone 15",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 60,
+   "libelle": "Modifier Coque silicone iPhone 15",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 61,
+   "libelle": "Voir Écouteurs Bluetooth",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 62,
+   "libelle": "Modifier Écouteurs Bluetooth",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 63,
+   "libelle": "Voir Smartphone Galaxy A15 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 64,
+   "libelle": "Modifier Smartphone Galaxy A15 128 Go",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 65,
+   "libelle": "Voir Smartphone Redmi Note 13",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 66,
+   "libelle": "Modifier Smartphone Redmi Note 13",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 67,
+   "libelle": "Voir Support voiture magnétique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 68,
+   "libelle": "Modifier Support voiture magnétique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 69,
+   "libelle": "Voir Verre trempé iPhone 15",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 70,
+   "libelle": "Modifier Verre trempé iPhone 15",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 71,
+   "libelle": "Voir Batterie externe 10 000 mAh",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 72,
+   "libelle": "Modifier Batterie externe 10 000 mAh",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele",
+   "index": 33,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.11-fichier-refuse-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele",
+   "index": 34,
+   "libelle": "Archiver le modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele",
+   "index": 35,
+   "libelle": "Détacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele",
+   "index": 36,
+   "libelle": "Détacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele",
+   "index": 37,
+   "libelle": "Détacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 33,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.11-fichier-refuse-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 34,
+   "libelle": "Archiver le modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele-vide",
+   "index": 33,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.11-fichier-refuse-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.12-fiche-modele-vide",
+   "index": 35,
+   "libelle": "Créer le modèle",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 33,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 35,
+   "libelle": "Saisir en grille",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 39,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 40,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 41,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 42,
+   "libelle": "Ajouter à la facture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 33,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 35,
+   "libelle": "Saisir en grille",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 39,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 40,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 41,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 42,
+   "libelle": "Ajouter à la facture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 33,
+   "libelle": "Factures d’achat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 35,
+   "libelle": "Saisir en grille",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 39,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 40,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 41,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.13-saisie-en-grille-achat",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 42,
+   "libelle": "Ajouter à la facture",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 35,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits-menu-ouvert",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 37,
+   "libelle": "Nouveau client",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 42,
+   "libelle": "Ajouter un produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.7-services",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 43,
+   "libelle": "Ajouter un service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "candidats_hors": [],
+   "raison": "W20 : laissé hors de la partie (relier.py)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 45,
+   "libelle": "Encaisser",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 46,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 47,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-detacher-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 48,
+   "libelle": "Choisir Marron",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 35,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits-menu-ouvert",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 37,
+   "libelle": "Nouveau client",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 39,
+   "libelle": "Ajouter un produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.7-services",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 40,
+   "libelle": "Ajouter un service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 43,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 44,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.11-produits-groupes-par-modele",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.5-a-faire",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 33,
+   "libelle": "Mettre en attente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.3-modification-produit",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 35,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.1-produits-menu-ouvert",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 37,
+   "libelle": "Nouveau client",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.2-fiche-produit-mouvements",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 39,
+   "libelle": "Ajouter un produit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E19.7-services",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 40,
+   "libelle": "Ajouter un service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 43,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N19.12-fiche-modele-vide",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 44,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : « Nouveau modèle » ouvre le formulaire « Nouveau modèle » (nom, référence, catégorie), dessiné pour un autre responsable d’établissement (catalogue.md l. 52)",
+   "w20": "W25-agents",
+   "page": "E19.1-produits",
+   "index": 37,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau",
+   "cible": "N19.12-fiche-modele-vide",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : « Nouveau modèle » ouvre le formulaire « Nouveau modèle » (nom, référence, catégorie), dessiné pour un autre responsable d’établissement (catalogue.md l. 52)",
+   "w20": "W25-agents",
+   "page": "E19.1-produits-menu-ouvert",
+   "index": 42,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau",
+   "cible": "N19.12-fiche-modele-vide",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : « Nouveau modèle » ouvre le formulaire « Nouveau modèle » (nom, référence, catégorie), dessiné pour un autre responsable d’établissement (catalogue.md l. 52)",
+   "w20": "W25-agents",
+   "page": "E19.1-produits-aucun-inventaire",
+   "index": 37,
+   "libelle": "Nouveau modèle",
+   "w16": "nouveau",
+   "cible": "N19.12-fiche-modele-vide",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : télécharge un export de la liste (CSV ou Excel) : un fichier, aucun écran de plus, comme sur la page jumelle E19.1-produits",
+   "w20": "W25-agents",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 35,
+   "libelle": "Exporter (CSV ou Excel)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : télécharge un export de la liste (CSV ou Excel) : un fichier, aucun écran de plus, comme sur la page jumelle E19.1-produits",
+   "w20": "W25-agents",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 35,
+   "libelle": "Exporter (CSV ou Excel)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : « Rattacher » dans la fenêtre dont la page montre déjà le refus (« Ce modèle a déjà une déclinaison Noir ») : avec les mêmes choix, le geste redonne ce même refus, sans autre écran (catalogue.md l. 52)",
+   "w20": "W25-agents",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 53,
+   "libelle": "Rattacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : « Détacher » une déclinaison ouvre la fenêtre de confirmation, déjà ouverte sur cette page (pour la déclinaison Bleu) : même fenêtre, autre ligne, aucun écran de plus",
+   "w20": "W25-agents",
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 35,
+   "libelle": "Détacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : « Détacher » une déclinaison ouvre la fenêtre de confirmation, déjà ouverte sur cette page (pour la déclinaison Bleu) : même fenêtre, autre ligne, aucun écran de plus",
+   "w20": "W25-agents",
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 36,
+   "libelle": "Détacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : « Détacher » une déclinaison ouvre la fenêtre de confirmation, déjà ouverte sur cette page (pour la déclinaison Bleu) : même fenêtre, autre ligne, aucun écran de plus",
+   "w20": "W25-agents",
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 37,
+   "libelle": "Détacher",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Reprendre une commande » ouvre le choix d’une commande du fournisseur dans la saisie de la facture d’achat, comme sur les autres pages de saisie d’une facture d’achat (achats-et-stock.md l. 113 : la commande au fournisseur)",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "w16": "nouveau",
+   "cible_hors": "05:N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : « Ajouter le lot » ajoute la ligne du lot d’occasion dans la saisie de la facture : change la page seulement, comme sur les pages jumelles",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 37,
+   "libelle": "Ajouter le lot",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Créer » dans la saisie encore vide (ni fournisseur, ni numéro de facture du fournisseur, ni ligne) est refusé : le refus « numéro et date de la facture du fournisseur exigés » est dessiné pour un autre responsable d’établissement",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 38,
+   "libelle": "Créer",
+   "w16": "nouveau",
+   "cible_hors": "05:E5.5-mentions-et-refus",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Reprendre une commande » ouvre le choix d’une commande du fournisseur dans la saisie de la facture d’achat, comme sur les autres pages de saisie d’une facture d’achat (achats-et-stock.md l. 113 : la commande au fournisseur)",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "w16": "nouveau",
+   "cible_hors": "05:N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : « Ajouter le lot » ajoute la ligne du lot d’occasion dans la saisie de la facture : change la page seulement, comme sur les pages jumelles",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 37,
+   "libelle": "Ajouter le lot",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Créer » dans la saisie encore vide (ni fournisseur, ni numéro de facture du fournisseur, ni ligne) est refusé : le refus « numéro et date de la facture du fournisseur exigés » est dessiné pour un autre responsable d’établissement",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 38,
+   "libelle": "Créer",
+   "w16": "nouveau",
+   "cible_hors": "05:E5.5-mentions-et-refus",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Reprendre une commande » ouvre le choix d’une commande du fournisseur dans la saisie de la facture d’achat, comme sur les autres pages de saisie d’une facture d’achat (achats-et-stock.md l. 113 : la commande au fournisseur)",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 34,
+   "libelle": "Reprendre une commande",
+   "w16": "nouveau",
+   "cible_hors": "05:N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : « Ajouter le lot » ajoute la ligne du lot d’occasion dans la saisie de la facture : change la page seulement, comme sur les pages jumelles",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 37,
+   "libelle": "Ajouter le lot",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Créer » dans la saisie encore vide (ni fournisseur, ni numéro de facture du fournisseur, ni ligne) est refusé : le refus « numéro et date de la facture du fournisseur exigés » est dessiné pour un autre responsable d’établissement",
+   "w20": "W25-agents",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 38,
+   "libelle": "Créer",
+   "w16": "nouveau",
+   "cible_hors": "05:E5.5-mentions-et-refus",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Retour d’un ticket » ouvre la fenêtre « Retrouver un ticket » de la caisse, dessinée pour un autre responsable d’établissement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 34,
+   "libelle": "Retour d’un ticket",
+   "w16": "nouveau",
+   "cible_hors": "06:N6.2-retrouver-un-ticket",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : choix ou recherche du client dans la vente en cours : s’ouvre sur place, change l’écran de la vente seulement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 36,
+   "libelle": "Client comptoir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : choix ou recherche du client dans la vente en cours : s’ouvre sur place, change l’écran de la vente seulement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 38,
+   "libelle": "Chercher un client",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : ajoute, retire ou déplace une ligne du formulaire de la vente : affichage seul, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 39,
+   "libelle": "Déplacer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : ajoute, retire ou déplace une ligne du formulaire de la vente : affichage seul, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 40,
+   "libelle": "Supprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : ajoute, retire ou déplace une ligne du formulaire de la vente : affichage seul, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 44,
+   "libelle": "Ajouter un mode de paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Retour d’un ticket » ouvre la fenêtre « Retrouver un ticket » de la caisse, dessinée pour un autre responsable d’établissement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 34,
+   "libelle": "Retour d’un ticket",
+   "w16": "nouveau",
+   "cible_hors": "06:N6.2-retrouver-un-ticket",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : choix ou recherche du client dans la vente en cours : s’ouvre sur place, change l’écran de la vente seulement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 36,
+   "libelle": "Client comptoir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : choix ou recherche du client dans la vente en cours : s’ouvre sur place, change l’écran de la vente seulement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 38,
+   "libelle": "Chercher un client",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : ajoute, retire ou déplace une ligne du formulaire de la vente : affichage seul, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 41,
+   "libelle": "Ajouter un mode de paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : « Retour d’un ticket » ouvre la fenêtre « Retrouver un ticket » de la caisse, dessinée pour un autre responsable d’établissement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 34,
+   "libelle": "Retour d’un ticket",
+   "w16": "nouveau",
+   "cible_hors": "06:N6.2-retrouver-un-ticket",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : choix ou recherche du client dans la vente en cours : s’ouvre sur place, change l’écran de la vente seulement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 36,
+   "libelle": "Client comptoir",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : choix ou recherche du client dans la vente en cours : s’ouvre sur place, change l’écran de la vente seulement, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 38,
+   "libelle": "Chercher un client",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : ajoute, retire ou déplace une ligne du formulaire de la vente : affichage seul, comme sur les autres pages de caisse",
+   "w20": "W25-agents",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 41,
+   "libelle": "Ajouter un mode de paiement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : pied du menu « Veille et mises à jour » de l’expert-comptable déclaré (ecrans.md l. 90)",
+   "w20": "W25-manuel",
+   "page": "E19.13-etat-du-stock-expert-comptable",
+   "index": 16,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w16": "nouveau",
+   "cible_hors": "03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : pied du menu « Veille et mises à jour » de l’expert-comptable déclaré (ecrans.md l. 90)",
+   "w20": "W25-manuel",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 16,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w16": "nouveau",
+   "cible_hors": "03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : pied du menu « Veille et mises à jour » de l’expert-comptable déclaré (ecrans.md l. 90)",
+   "w20": "W25-manuel",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "index": 16,
+   "libelle": "Règles fiscales 2027.4 Veille et mises à jour",
+   "w16": "nouveau",
+   "cible_hors": "03:N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : la déclinaison détachée du modèle (lot W25e)",
+   "w20": "W25-manuel",
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 40,
+   "libelle": "Détacher",
+   "w16": "nouveau",
+   "cible": "N19.12-fiche-modele-detacher-apres"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.11-produits-groupes-par-modele",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.11-produits-groupes-par-modele-refus-deja-dans-le-modele",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.12-fiche-modele",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.12-fiche-modele-detacher",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.12-fiche-modele-vide",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.13-saisie-en-grille-achat",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.13-saisie-en-grille-achat-refus-quantite",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.13-saisie-en-grille-achat-vide",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-recherche",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 manuel : entrée de menu dont aucune page n’est dessinée pour ce compte : relier.py la relie à la page du même rôle ou du même côté",
+   "w20": "manuel",
+   "page": "N19.14-choix-de-la-declinaison-a-la-caisse-refus-sans-stock",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-repris-apres-erreur",
+   "index": 51,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-repris-apres-erreur",
+   "index": 56,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-repris-apres-erreur",
+   "index": 61,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-repris-apres-erreur",
+   "index": 70,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-repris-apres-erreur",
+   "index": 79,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-repris-apres-erreur",
+   "index": 84,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-repris-apres-erreur",
+   "index": 89,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-repris-apres-erreur",
+   "index": 94,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E19.13-etat-du-stock-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N19.1-comptages-et-casses-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-trop-gros",
+   "index": 51,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-trop-gros",
+   "index": 56,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-trop-gros",
+   "index": 61,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-trop-gros",
+   "index": 70,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-trop-gros",
+   "index": 79,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-trop-gros",
+   "index": 84,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-trop-gros",
+   "index": 89,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-trop-gros",
+   "index": 94,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-resultat",
+   "index": 51,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-resultat",
+   "index": 56,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-resultat",
+   "index": 61,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-resultat",
+   "index": 70,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-resultat",
+   "index": 79,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-resultat",
+   "index": 84,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-resultat",
+   "index": 89,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-resultat",
+   "index": 94,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier",
+   "index": 51,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier",
+   "index": 56,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier",
+   "index": 61,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier",
+   "index": 70,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier",
+   "index": 79,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier",
+   "index": 84,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier",
+   "index": 89,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier",
+   "index": 94,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-deja-importe",
+   "index": 51,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-deja-importe",
+   "index": 56,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-deja-importe",
+   "index": 61,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-deja-importe",
+   "index": 70,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-deja-importe",
+   "index": 79,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-deja-importe",
+   "index": 84,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-deja-importe",
+   "index": 89,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-deja-importe",
+   "index": 94,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-modele",
+   "index": 51,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-modele",
+   "index": 56,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-modele",
+   "index": 61,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-modele",
+   "index": 70,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-modele",
+   "index": 79,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-modele",
+   "index": 84,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-modele",
+   "index": 89,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-fichier-refuse-modele",
+   "index": 94,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier-autre-entreprise",
+   "index": 51,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier-autre-entreprise",
+   "index": 56,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier-autre-entreprise",
+   "index": 61,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier-autre-entreprise",
+   "index": 70,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier-autre-entreprise",
+   "index": 79,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier-autre-entreprise",
+   "index": 84,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier-autre-entreprise",
+   "index": 89,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-clients-fichier-autre-entreprise",
+   "index": 94,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-en-cours",
+   "index": 51,
+   "libelle": "achats@ateliermobile.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-en-cours",
+   "index": 56,
+   "libelle": "camille.roux@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-en-cours",
+   "index": 61,
+   "libelle": "compta@ecoorganismebo.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-en-cours",
+   "index": 70,
+   "libelle": "lou.garnier@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-en-cours",
+   "index": 79,
+   "libelle": "compta@operateurmobil.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-en-cours",
+   "index": 84,
+   "libelle": "compta@placedemarchee.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-en-cours",
+   "index": 89,
+   "libelle": "sacha.bernard@courriel.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "sans_effet",
+   "raison": "W20 manuel : adresse e-mail : ouvre la messagerie de l’appareil, hors de PILIQI, sans écran de PILIQI",
+   "w20": "manuel",
+   "page": "E19.11-en-cours",
+   "index": 94,
+   "libelle": "compta@sasnettoyagepr.example",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : achats-et-stock.md, comptages : la fiche de comptage en brouillon, même compte (H. Perrin)",
+   "w20": "W25-agents",
+   "page": "E19.5-a-faire",
+   "index": 51,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible": "N19.2-fiche-comptage-brouillon"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : achats-et-stock.md, casses : la fiche de casse en brouillon (motif à choisir), même compte",
+   "w20": "W25-agents",
+   "page": "E19.5-a-faire",
+   "index": 52,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible": "N19.4-casse-motif-vide",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : don CAS-MTR-2027-0003 : sa fiche, attestation attendue, comme le lien de N19.1-comptages-et-casses",
+   "w20": "W25-agents",
+   "page": "E19.5-a-faire",
+   "index": 53,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible": "N19.4-don-valide-attestation-attendue"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : documents-de-vente.md, médiateur de la consommation : identité de la société, même compte (S. Haddad)",
+   "w20": "W25-agents",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 31,
+   "libelle": "Indiquer",
+   "w16": "nouveau",
+   "cible_hors": "07:E7.9-identite-de-la-societe-mediateur"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : territoires-et-ventes-hors-de-france.md, preuves d’exonération : page « Preuves et visas à suivre » (autre compte de la société)",
+   "w20": "W25-agents",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 32,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "07:N7.5-preuves-et-visas-a-suivre",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : don sans attestation : fiche du don, attestation attendue (autre établissement : autre exemple)",
+   "w20": "W25-agents",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 33,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible": "N19.4-don-valide-attestation-attendue",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : état récapitulatif des ventes dans l’Union : page « Ventes dans l’Union », même compte (S. Haddad)",
+   "w20": "W25-agents",
+   "page": "E19.5-a-faire-comptable-don",
+   "index": 34,
+   "libelle": "Voir",
+   "w16": "nouveau",
+   "cible_hors": "07:N7.9-ventes-dans-l-union"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : « Exporter (CSV ou Excel) » : téléchargement d’un fichier, bulle « Fichier téléchargé. »",
+   "w20": "W25-agents",
+   "page": "N19.11-produits-groupes-par-modele-vide",
+   "index": 35,
+   "libelle": "Exporter (CSV ou Excel)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "W25 : carte de l’établissement en tête du menu : comme la même carte de N19.12-fiche-modele",
+   "w20": "W25-agents",
+   "page": "N19.12-fiche-modele-detacher-apres",
+   "index": 4,
+   "libelle": "PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR",
+   "w16": "nouveau",
+   "cible_hors": "11:E11.1-tableau-de-bord-d-un-etablissement",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : « Annuler » d’un nouveau modèle : retour aux produits groupés par modèle, même compte (K. Benali)",
+   "w20": "W25-agents",
+   "page": "N19.12-fiche-modele-vide",
+   "index": 34,
+   "libelle": "Annuler",
+   "w16": "nouveau",
+   "cible": "N19.11-produits-groupes-par-modele"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "E19.13-etat-du-stock-cabinet",
+   "index": 34,
+   "libelle": "Paie et DSN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0633-ines-b",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "E19.13-etat-du-stock-cabinet",
+   "index": 35,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 34,
+   "libelle": "Paie et DSN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0633-ines-b",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N19.1-comptages-et-casses-cabinet",
+   "index": 35,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-paie-0633-ines-b",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "index": 34,
+   "libelle": "Paie et DSN",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "18:R18.1-onglets-role-sans-acces-juridique-0633-ines-b",
+   "raison": "W24 : lien posé par le lot W26a sur la page corrigée",
+   "w20": "corrigees",
+   "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "index": 35,
+   "libelle": "Juridique",
+   "w16": "nouveau"
+  }
+ ]
+}

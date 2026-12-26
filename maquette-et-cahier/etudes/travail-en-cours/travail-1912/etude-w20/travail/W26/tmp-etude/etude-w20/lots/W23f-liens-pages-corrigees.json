@@ -1,0 +1,662 @@
+[
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, novembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Loyer, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, novembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Électricité, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, novembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Téléphone et internet, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, novembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Assurances, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, novembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Honoraires, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, novembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Fournitures, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, novembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Frais bancaires, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, novembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Publicité, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, novembre 2027 : À valider",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Transport de marchandises, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, novembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Abonnements et logiciels, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, janvier 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, février 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, mars 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, avril 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, mai 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, juin 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, juillet 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, août 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, septembre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, octobre 2027 : Validée",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, novembre 2027 : À valider",
+  "cible": "14:R14.2-fenetre-charges-d-une-case"
+ },
+ {
+  "page": "R14.2-charges-collaboratrice",
+  "libelle": "Autres, décembre 2027 : rien de saisi, ajouter une charge",
+  "cible": "14:E14.1-fenetre-ajouter-une-charge-expert-comptable-declare"
+ }
+]

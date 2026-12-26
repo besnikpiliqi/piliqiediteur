@@ -1,0 +1,6 @@
+tout 0
+956 pages à fenêtre
+fen 0
+entete 0
+menu 0
+gestes 0

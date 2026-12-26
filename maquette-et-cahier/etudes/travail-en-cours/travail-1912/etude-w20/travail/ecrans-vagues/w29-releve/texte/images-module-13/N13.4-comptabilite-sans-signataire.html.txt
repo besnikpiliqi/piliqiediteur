@@ -1,0 +1,109 @@
+Comptabilité du dossier · sans signataire
+Annotation de maquette · ne se code pas
+Nouvel écran · comptabilité d'un dossier sans signataire (Maison Ferrand), vue par le chef de mission.
+Ajout · bannière « Ce dossier n'a pas de signataire » (N13.2) ; la validation, la clôture et le FEC sont refusés, marqués d'un cadenas ; la saisie en brouillard reste permise. (règle : equipe-du-cabinet.md l. 32).
+Ajout · le chef de mission lit « Demandez au propriétaire du cabinet de désigner un signataire. » dans la bannière du dossier. (règle : equipe-du-cabinet.md l. 32).
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · le dossier 0702 SAS Maison Ferrand est en « Tenue par mon cabinet », comme R16.1-synthese-sans-signataire (QM51, option a) : « Tenue dans PILIQI · Vous tenez la comptabilité de la société, dans son propre grand livre. » devient « Tenue par mon cabinet · Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société. » ; « Espace relié depuis le 04/01/2027 » devient « Lié depuis le 04/01/2027 » ; les onglets sont ceux de R16.1 : « Comptabilité » devient « Écritures » et « Comptes », « Stock et occasions » part ; le bandeau « Ce dossier n'a pas de signataire », le rôle de chef de mission et les cadenas de « Valider », « Clôturer l'exercice » et « Produire le FEC » restent (comptabilite.md l. 16 ; production-comptable-du-cabinet.md l. 16 ; equipe-du-cabinet.md l. 32 ; donnees-fixes-des-images.md l. 102).
+Changé · les écritures de Lebrun Mobile (« Z de caisse du 15 au 21/11 (boutique et atelier) », « Paie (3 salariés) », les honoraires de 0633, « 138 écritures · 2 024 418,73 € au débit ») ne valent plus pour cette page : elle montre celles de 0702 au 03/12/2027 ; journaux « Tous les journaux · VT-LYO, VT-FDF · Ventes · AC-LYO, AC-FDF · Achats · CA-ESP-LYO, CA-CB-LYO… · Caisse par mode · CH · Charges · BQ01 · Banque · TV · TVA · OD · Opérations diverses · IN · Inventaire · AN · À-nouveaux » ; « Toutes 164 · Brouillards 1 · Validées 163 · Extournées 0 » ; « 164 écritures · 1 386 902,57 € au débit · 1 brouillard » ; quatre écritures : le brouillon n° 77 de Paul R. (reclassement des frais de transport, 624100 et 607000, 480,00 €), la vente FAC-LYO-2027-000812 du 29/11 (Traiteur Bellecour, 1 266,00 €), les honoraires de novembre FAC-CAB-2027-000292 du 18/11 (936,00 €) et la facture d'achat DTD-2027-118 du 16/11 (Domaine des Terres Dorées, 3 600,00 €), les trois « Proposée par PILIQI, validée par Inès B. » ; « Afficher 160 de plus » : sans signataire, la seule écriture d'après la perte du signataire est un brouillard, les validées de novembre sont d'avant (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 20 ; comptabilite.md l. 26 ; comptabilite.md l. 50 ; maquette/demo/fictif/m01.js l. 101 et l. 102 ; donnees-fixes-des-images.md l. 102).
+Données fixes · dossier 0702 Maison Ferrand en « Tenue par mon cabinet », sans signataire au 03/12/2027 : 164 écritures, 1 386 902,57 € au débit, 1 brouillard, 163 validées, aucune extourne ; honoraires de novembre FAC-CAB-2027-000292 du 18/11/2027 (780,00 € HT, 156,00 € de TVA, 936,00 € TTC) (donnees-fixes-des-images.md l. 102).
+Données fixes · Avatars de l'équipe du dossier 0702 : « PR IB ML » → « PR IB ML SV » : Sarah V. est la gestionnaire de paie du dossier, dont la lettre de mission prévoit la paie (QM72, option a ; R13.4, N18.2-cabinet-dossier-sans-signataire) (donnees-fixes-des-images.md l. 123 ; donnees-fixes-des-images.md l. 66 et l. 81 ; equipe-du-cabinet.md l. 25).
+Changé · Barre des onglets du dossier 0702, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » dit que la lettre de mission ne le prévoit pas. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Données fixes · En-tête de 0702 : « Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés » → « Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés » (donnees-fixes-des-images.md l. 123 ; m01.js l. 101 à l. 105).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Lié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Ce dossier n'a pas de signataire
+Seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles : ni validation, ni clôture, ni FEC.
+Écritures
+Écritures
+Saisir une écriture
+Grand livre
+Balance
+Lettrage
+Affecter une opération
+Immobilisations
+Travaux d'inventaire
+Clôture de l'exercice
+Comptes annuels et liasse
+Fichier des écritures
+Exercice Exercice 2027 · du 01/01/2027 au 31/12/2027
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Ouvert Déc. Ouvert
+Tous les journaux
+VT-LYO, VT-FDF · Ventes
+AC-LYO, AC-FDF · Achats
+CA-ESP-LYO, CA-CB-LYO… · Caisse par mode
+CH · Charges
+BQ01 · Banque
+TV · TVA
+OD · Opérations diverses
+IN · Inventaire
+AN · À-nouveaux
+Toutes 164
+Brouillards 1
+Validées 163
+Extournées 0
+[CHAMP ]
+Saisir au brouillard Télécharger le livre-journal Valider Clôturer l'exercice Produire le FEC
+164 écritures · 1 386 902,57 € au débit · 1 brouillard. Cliquez sur une écriture pour voir ses lignes.
+03/12 OD Reclassement des frais de transport de novembre brouillon n° 77 · Paul R., Cabinet Exemple Brouillard 480,00 €
+624100 Transports sur achats 480,00 €
+607000 Achats de marchandises 480,00 €
+29/11 VT-LYO Facture FAC-LYO-2027-000812 · Traiteur Bellecour Proposée par PILIQI, validée par Inès B. Validée 1 266,00 €
+18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) FAC-CAB-2027-000292 · Proposée par PILIQI, validée par Inès B. Validée 936,00 €
+622600 Honoraires 780,00 €
+445660 TVA déductible sur autres biens et services 156,00 €
+401000 Fournisseurs · Cabinet Exemple 936,00 €
+16/11 AC-LYO Facture Domaine des Terres Dorées · DTD-2027-118 Proposée par PILIQI, validée par Inès B. Validée 3 600,00 €
+Afficher 160 de plus

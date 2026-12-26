@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+  "libelle": "Enregistrer la correction",
+  "cible": "17:N17.4-mon-temps-corrigee-retiree-facturee"
+ },
+ {
+  "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

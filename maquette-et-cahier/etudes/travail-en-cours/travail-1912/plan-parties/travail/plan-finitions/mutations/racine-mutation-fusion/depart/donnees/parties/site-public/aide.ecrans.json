@@ -1,0 +1,75 @@
+{
+ "partie": "site-public/aide",
+ "ecrans": [
+  {
+   "code": "SP14",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP14-aide.html",
+     "titre": "PILIQI · Aide",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/site-public/SP14-aide-page-introuvable.html",
+     "titre": "PILIQI · Aide",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/site-public/SP14-aide-recherche-sans-reponse.html",
+     "titre": "PILIQI · Aide",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "SP15",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP15-aide-emettre-les-factures-repetees.html",
+     "titre": "PILIQI · Émettre les factures répétées",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "SP16",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP16-aide-enregistrer-un-paiement-recu.html",
+     "titre": "PILIQI · Enregistrer un paiement reçu",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

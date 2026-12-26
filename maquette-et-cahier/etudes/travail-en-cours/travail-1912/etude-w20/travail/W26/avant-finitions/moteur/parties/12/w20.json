@@ -1,0 +1,1187 @@
+{
+ "partie": "12",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-annulation-nomination-administrateur",
+   "raison": "W20 : écran dessiné (E013, W20j)",
+   "w20": "W20j",
+   "page": "E12.6-a-faire-demenagement",
+   "index": 30,
+   "libelle": "Annuler la nomination",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N5.9-nomination-administrateur-gardee",
+   "raison": "W20 : écran dessiné (E014, W20j)",
+   "w20": "W20j",
+   "page": "E12.6-a-faire-demenagement",
+   "index": 31,
+   "libelle": "Garder",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-livre",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-livre-vendeur-autorise",
+   "index": 18,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-fiche-rachat",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-mention-correction",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-etiquette",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-fin-inscription",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-consultations",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-presenter-le-livre",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-demenagement",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-metaux",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "C12.1-nouveau-rachat-personne-morale",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "C12.1-ligne-du-livre",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-achat",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-reprise",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-don",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-mineur",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-matiere",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-rachat-etat-neuf",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-bon-de-rachat",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-bon-de-rachat-mineur",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-livre-societe",
+   "index": 31,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-livre-societe",
+   "index": 37,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-ouvrir-un-livre",
+   "index": 35,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-avant-recepisse",
+   "index": 35,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "C12.8-fiche-d-un-rachat",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.1-controle-du-cabinet",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.1-fiche-controle",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.2-piece-manquante",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.3-copie-de-la-piece",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.3-fiche-et-bon",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.4-imei",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.5-plafond-du-lot",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.6-partage-du-prix",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.6-lot-heterogene",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.7-vendeur-autorise",
+   "index": 18,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : écran dessiné (E010, W20n)",
+   "w20": "W20n",
+   "page": "F12.8-conservation",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-livre",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 85,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-livre",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 86,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 87,
+   "libelle": "Imprimer le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-nouveau-rachat-achat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 36,
+   "libelle": "Nouveau rachat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 48,
+   "libelle": "MTR-085",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 50,
+   "libelle": "Fiche du rachat n° MTR-085",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 51,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 52,
+   "libelle": "MTR-084",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 54,
+   "libelle": "Fiche du rachat n° MTR-084",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 55,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 56,
+   "libelle": "MTR-083",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 58,
+   "libelle": "Fiche du rachat n° MTR-083",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 59,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 60,
+   "libelle": "MTR-082",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 62,
+   "libelle": "Fiche du rachat n° MTR-082",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 63,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 64,
+   "libelle": "MTR-081",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 66,
+   "libelle": "Fiche du rachat n° MTR-081",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 67,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 68,
+   "libelle": "MTR-080",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 70,
+   "libelle": "Fiche du rachat n° MTR-080",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 71,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 72,
+   "libelle": "MTR-079",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 74,
+   "libelle": "Fiche du rachat n° MTR-079",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 75,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 76,
+   "libelle": "MTR-078",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 78,
+   "libelle": "Fiche du rachat n° MTR-078",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 79,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 80,
+   "libelle": "MTR-077",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-fiche-rachat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 82,
+   "libelle": "Fiche du rachat n° MTR-077",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-etiquette",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 83,
+   "libelle": "Imprimer l’étiquette",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-depot",
+   "index": 37,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.1-nouveau-depot-estimation",
+   "index": 37,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-livre-societe",
+   "index": 43,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-ouvrir-un-livre",
+   "index": 41,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 : écran dessiné (E115, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-avant-recepisse",
+   "index": 41,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-nouveau-depot",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 125,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-nouveau-depot",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 126,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 127,
+   "libelle": "Clore le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-nouveau-depot",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 35,
+   "libelle": "Nouveau rachat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "E12.6-caisse-reprise",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "E12.6-caisse-reprise-deja-utilisee",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "E12.6-caisse-prix-total",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "E12.6-caisse-detaxe",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.6-caisse-apres-abandon-vente",
+   "raison": "W20 : écran dessiné (E116, W20n)",
+   "w20": "W20n",
+   "page": "F12.9-caisse",
+   "index": 34,
+   "libelle": "Abandonner la vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.2-historique-recepisses-declaration-prealable",
+   "raison": "W20 : écran dessiné (E277, W20n)",
+   "w20": "W20n",
+   "page": "E12.2-livre-societe",
+   "index": 33,
+   "libelle": "Voir l’historique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.2-livre-societe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 72,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.2-livre-societe",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 74,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 31,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 37,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 73,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E12.1-nouveau-rachat-achat",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20n",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 41,
+   "libelle": "Nouveau rachat",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-mis-atelier",
+   "raison": "W20 : écran dessiné (E278, W20n)",
+   "w20": "W20n",
+   "page": "E12.3-registre-des-objets",
+   "index": 40,
+   "libelle": "Mettre en atelier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-reserve",
+   "raison": "W20 : écran dessiné (E279, W20n)",
+   "w20": "W20n",
+   "page": "E12.3-registre-des-objets",
+   "index": 41,
+   "libelle": "Réserver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-remis-vente",
+   "raison": "W20 : écran dessiné (E280, W20n)",
+   "w20": "W20n",
+   "page": "E12.3-registre-des-objets",
+   "index": 42,
+   "libelle": "Remettre en vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "10:N10.3-fenetre-modifier-credit-tva-depart",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 10:E10.3-tva-lignes-de-la-ca3 (#27)",
+   "w20": "W25-jumeau",
+   "page": "E12.6-limites-occasion",
+   "index": 28,
+   "libelle": "Modifier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-1",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 08:E8.8-creation-limites-connues (#21)",
+   "w20": "W25-jumeau",
+   "page": "E12.6-limites-occasion",
+   "index": 31,
+   "libelle": "Retour",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-3",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 08:E8.8-creation-limites-connues (#22)",
+   "w20": "W25-jumeau",
+   "page": "E12.6-limites-occasion",
+   "index": 32,
+   "libelle": "Continuer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-depot-vente",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-depot-vente-echeance",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-depot-vente-vide",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-regler-le-deposant",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-regler-le-deposant-trop",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-prolonger",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-rendre-lobjet",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-contrat-de-depot",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "E12.4-restitution",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "raison": "W25 : l’onglet « Livre de police » de « Stock et occasions » ouvre le livre de l’espace de la société, dessiné pour un autre propriétaire de société (livre-de-police-et-occasion.md l. 22 : le propriétaire lit le livre avec les identités)",
+   "w20": "W25-agents",
+   "page": "F12.12-depot-vente",
+   "index": 29,
+   "libelle": "Livre de police",
+   "w16": "nouveau",
+   "cible": "E12.2-livre-societe",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "raison": "W20 suite : écran dessiné (E010, W20n)",
+   "w20": "suite",
+   "page": "N12.1-apercu-fichier-recepisse-declaration-prealable",
+   "index": 33,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 suite : écran dessiné (E115, W20n)",
+   "w20": "suite",
+   "page": "N12.1-cloture-livre-police-etablissement",
+   "index": 37,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.2-historique-recepisses-declaration-prealable",
+   "raison": "W20 suite : écran dessiné (E277, W20n)",
+   "w20": "suite",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 33,
+   "libelle": "Voir l’historique",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.1-cloture-livre-police-etablissement",
+   "raison": "W20 suite : écran dessiné (E115, W20n)",
+   "w20": "suite",
+   "page": "N12.2-historique-recepisses-declaration-prealable",
+   "index": 43,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-mis-atelier",
+   "raison": "W20 suite : écran dessiné (E278, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-remis-vente",
+   "index": 40,
+   "libelle": "Mettre en atelier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-reserve",
+   "raison": "W20 suite : écran dessiné (E279, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-remis-vente",
+   "index": 41,
+   "libelle": "Réserver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-remis-vente",
+   "raison": "W20 suite : écran dessiné (E280, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-remis-vente",
+   "index": 42,
+   "libelle": "Remettre en vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-mis-atelier",
+   "raison": "W20 suite : écran dessiné (E278, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-reserve",
+   "index": 40,
+   "libelle": "Mettre en atelier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-remis-vente",
+   "raison": "W20 suite : écran dessiné (E280, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-reserve",
+   "index": 41,
+   "libelle": "Remettre en vente",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-reserve",
+   "raison": "W20 suite : écran dessiné (E279, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-mis-atelier",
+   "index": 40,
+   "libelle": "Réserver",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N12.3-registre-objets-objet-remis-vente",
+   "raison": "W20 suite : écran dessiné (E280, W20n)",
+   "w20": "suite",
+   "page": "N12.3-registre-objets-objet-mis-atelier",
+   "index": 41,
+   "libelle": "Remettre en vente",
+   "w16": "nouveau"
+  }
+ ]
+}

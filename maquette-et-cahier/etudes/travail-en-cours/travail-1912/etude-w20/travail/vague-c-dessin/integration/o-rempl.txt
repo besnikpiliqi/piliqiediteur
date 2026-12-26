@@ -1,0 +1,17 @@
+268 Counter({'table': 253, 'aucune': 8, 'fixée': 6, 'proche': 1})
+fixée ('03', 'R3.5-menu-du-cabinet-version-des-regles') -> ('26b', 'F26.22-R13.1-accueil-proprietaire') | table: images-module-1d/REF-11-menu-proprietaire-espace-du-cabinet.html
+fixée ('13', 'R13.1-accueil-proprietaire') -> ('26b', 'F26.22-R13.1-accueil-proprietaire') | table: 
+fixée ('13', 'R13.3-dossiers-proprietaire') -> ('26b', 'F26.22-R13.3-dossiers-proprietaire') | table: 
+aucune ('14', 'R14.3-stock-et-occasions-retire') -> None | table: 
+fixée ('15', 'R15.1-echanges-consultation') -> ('15', 'R15.1-echanges-du-dossier') | table: 
+proche ('21', 'F21.1-198-livre-de-police-completer-la-piece-d-identite') -> ('21', 'F21.1-202-livre-de-police-completer-la-piece-d-identite') | table: 
+fixée ('21', 'R21.1-menu-du-cabinet-donnees-personnelles') -> ('26b', 'F26.22-R13.1-accueil-proprietaire') | table: images-module-1d/REF-11-menu-proprietaire-espace-du-cabinet.html
+aucune ('22', 'E22.9-tableau-de-bord-d-un-etablissement-a-faire') -> None | table: 
+fixée ('25', 'R25.2-menu-du-cabinet-assistance-de-piliqi') -> ('26b', 'F26.22-R13.1-accueil-proprietaire') | table: images-module-1d/REF-11-menu-proprietaire-espace-du-cabinet.html
+aucune ('2c', 'N2c-reconnaitre-ce-navigateur-etablissement-cabinet') -> None | table: images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html
+aucune ('2c', 'N2c-reconnaitre-ce-navigateur-etablissement-cabinet-apres') -> None | table: images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html
+aucune ('2c', 'N2c-retirer-poste-etablissement-cabinet-fenetre') -> None | table: images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html
+aucune ('2c', 'N2c-retirer-poste-etablissement-cabinet-fenetre-apres') -> None | table: images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html
+aucune ('2c', 'PR6-postes-reconnus-etablissement-cabinet') -> None | table: images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html
+aucune ('roles', 'REF-2-menu-proprietaire-espace-client-propose') -> None | table: images-module-1d/REF-1-menu-proprietaire-espace-de-la-societe.html
+neuves [('13', 'WC5-noter-le-refus-de-la-mission'), ('17', 'WC7-ajouter-des-honoraires'), ('17', 'WC8-rentabilite-des-dossiers'), ('17', 'WC9-repartir-une-provision-non-imputee'), ('18', 'WC6-foyer-fiscal-changer-le-dossier-de-rattachement'), ('24', 'WC10-email-depart-du-cabinet'), ('24', 'WC11-avis-du-depart-chez-le-client'), ('24', 'WC12-date-du-depart-la-ou-un-lien-naitrait'), ('24', 'WC13-reactivation-refusee-depart-en-cours'), ('26', 'WC1-etablissement-du-cabinet-vu-par-un-membre-qui-facture'), ('26', 'WC2-equipe-de-l-etablissement-du-cabinet'), ('26', 'WC3-nouveau-client-depuis-un-dossier'), ('26', 'WC4-facture-refusee-client-non-lie')]

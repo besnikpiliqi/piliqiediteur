@@ -1,0 +1,207 @@
+{
+ "id": "traiter-les-pieces",
+ "titre": "Traiter les pièces du mois",
+ "page": "Pièces",
+ "partie": "societe/pieces",
+ "moment": "mois",
+ "fonction": "Comptabilité",
+ "seul": "Vous traitez chaque pièce jusqu’à ce que « À traiter » affiche 0.",
+ "avec": "En « Tenue par mon expert-comptable », il le fait dans son espace.",
+ "but": "Vos ventes, vos paiements et vos achats sont déjà en comptabilité. Cette page montre seulement ce qui attend un geste de vous : une facture reçue, ou un écart de caisse.",
+ "avant": [
+  "Le relevé de banque du mois, déjà importé",
+  "Vos charges du mois, déjà saisies"
+ ],
+ "etapes": [
+  "Ouvrez « Pièces ». L’onglet « À traiter » montre le nombre de pièces qui attendent.",
+  "Choisissez une pièce, à gauche. PILIQI montre la facture et l’écriture qu’il propose, à droite.",
+  "Choisissez le bon bouton. Le tableau plus bas vous guide.",
+  "Recommencez jusqu’à 0, puis figez le mois dans « Écritures »."
+ ],
+ "groupes": [
+  {
+   "t": "Une facture reçue par voie électronique",
+   "champs": [
+    {
+     "c": "Créer une charge",
+     "libre": true,
+     "q": "La facture n’est nulle part encore : PILIQI fait la charge et son écriture.",
+     "o": "Le bouton sous l’écriture proposée.",
+     "e": "Clim Services · 360,00 €",
+     "a": "Vérifiez le compte proposé, ici 615 (entretien et réparations)."
+    },
+    {
+     "c": "Joindre à une écriture",
+     "libre": true,
+     "q": "Vous aviez déjà saisi l’écriture à la main, sans sa pièce. Choisissez-la, puis « Joindre la pièce ».",
+     "o": "La liste des écritures marquées « Pièce à indiquer ».",
+     "e": "29/11/2027 · Charges de copropriété · 360,00 €",
+     "a": "Ne créez pas aussi une charge : la dépense compterait deux fois. La facture porte une TVA ? Supprimez ce brouillard, puis « Créer une charge »."
+    },
+    {
+     "c": "Joindre à une opération de banque",
+     "libre": true,
+     "q": "La dépense est déjà classée dans « Banque ». Choisissez l’opération, puis « Joindre la pièce ».",
+     "o": "PILIQI montre d’abord les opérations du même montant.",
+     "e": "01/12/2027 · PRLV SEPA SYNDIC DES ARCADES · − 360,00 €",
+     "a": "Même montant ne veut pas dire même facture : lisez le nom."
+    },
+    {
+     "c": "Motif",
+     "libre": true,
+     "q": "Pour « Classer sans écriture » : pourquoi cette pièce ne va pas en comptabilité.",
+     "o": "Ce que vous voyez sur la pièce.",
+     "e": "Facture reçue en double",
+     "a": "Obligatoire. La pièce reste rangée dans « Classées »."
+    }
+   ]
+  },
+  {
+   "t": "Un écart de comptage de caisse",
+   "champs": [
+    {
+     "c": "Saisir l’écriture",
+     "libre": true,
+     "q": "La caisse comptée n’est pas égale à la caisse calculée. PILIQI prépare l’écriture de la différence, avec le comptage comme pièce.",
+     "o": "La ligne « Écart de comptage ».",
+     "e": "Paris 11e · Oberkampf : il manque 5,00 €",
+     "a": "Cherchez d’abord l’erreur : un billet oublié, un rendu faux."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Quel bouton choisir ?",
+   "tete": [
+    "Ce que vous avez",
+    "Le bouton"
+   ],
+   "lignes": [
+    [
+     "Une facture de frais, rien de saisi",
+     "« Créer une charge »"
+    ],
+    [
+     "Une écriture déjà saisie, sans pièce, pour une facture sans TVA",
+     "« Joindre à une écriture »"
+    ],
+    [
+     "Une ligne de banque déjà classée, pour une facture sans TVA",
+     "« Joindre à une opération de banque »"
+    ],
+    [
+     "Une facture en double, une publicité",
+     "« Classer sans écriture »"
+    ],
+    [
+     "Une facture de marchandises à revendre",
+     "Dans l’établissement : « Factures d’achat », « Reçues »"
+    ]
+   ]
+  },
+  {
+   "t": "Ce que cette page ne montre pas",
+   "tete": [
+    "Document",
+    "Pourquoi"
+   ],
+   "lignes": [
+    [
+     "Factures, tickets, avoirs",
+     "Leur écriture est déjà faite"
+    ],
+    [
+     "Paiements et clôtures de caisse",
+     "Leur écriture est déjà faite"
+    ],
+    [
+     "Charges validées et factures d’achat",
+     "Leur écriture est déjà faite"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "La facture de Clim Services, 360,00 €, avec « Créer une charge »",
+   "champs": [
+    [
+     "Date",
+     "29/11/2027"
+    ],
+    [
+     "Total HT",
+     "300,00 €"
+    ],
+    [
+     "TVA 20 %",
+     "60,00 €"
+    ],
+    [
+     "Total TTC",
+     "360,00 €"
+    ]
+   ],
+   "ecriture": [
+    [
+     "615",
+     "Entretien et réparations",
+     "300,00",
+     ""
+    ],
+    [
+     "44566",
+     "TVA déductible sur autres biens et services",
+     "60,00",
+     ""
+    ],
+    [
+     "401",
+     "Fournisseur Clim Services",
+     "",
+     "360,00"
+    ]
+   ],
+   "note": "Quand le prélèvement arrive à la banque, vous le classez sur cette charge."
+  },
+  {
+   "t": "Il manque 5,00 € dans la caisse",
+   "champs": [
+    [
+     "Pièce",
+     "Le comptage du 29/11/2027"
+    ]
+   ],
+   "ecriture": [
+    [
+     "658",
+     "Charges diverses de gestion courante",
+     "5,00",
+     ""
+    ],
+    [
+     "530",
+     "Caisse",
+     "",
+     "5,00"
+    ]
+   ],
+   "note": "S’il y a 5,00 € de trop, c’est l’inverse : 530 au débit, 758 au crédit."
+  }
+ ],
+ "hors": [],
+ "suite": [
+  "La pièce passe dans « Classées ».",
+  "L’écriture apparaît dans « Écritures », avec sa pièce.",
+  "Quand tout est à 0, le mois peut se figer."
+ ],
+ "regles": [
+  "CPT23",
+  "FEL45",
+  "CCB36",
+  "CPT59",
+  "CPT27"
+ ],
+ "ecrans": []
+}

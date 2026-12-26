@@ -1,0 +1,4 @@
+partie 1c : 54 pages (3 retirées écartées), 1390 éléments dont 0 notes ignorées
+  décidés mécaniquement : 943 (68 %) ; à décider : 447 (32 %) en 158 gestes distincts
+  par règle : {"5": 177, "3": 737, "4": 2, "6": 4, "7": 23}
+  1.6 s

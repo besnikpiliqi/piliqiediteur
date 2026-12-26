@@ -1,0 +1,56 @@
+Rémunérations · paie faite par le cabinet
+Annotation de maquette · ne se code pas
+Ajout · 084 « Rémunérations » d'Atelier Morel, vu par J. Morel : l'encart « Paie faite par le cabinet » se garde ; les totaux du mois s'ajoutent en liseré.
+Ajout · les totaux de novembre repris du journal de paie déposé par le cabinet, et l'état de la DSN (D1 ; missions-du-cabinet.md l. 20).
+Ajout · la page ne s'ouvre qu'au propriétaire et à l'administrateur de tous les établissements qui ont « Paie » (F18.12 ; comptes-et-equipe.md l. 66).
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Rémunérations
+La paie est faite par le cabinet.
+Paie faite par le cabinet
+Bulletins, DSN et variables du mois sont dans « Mon cabinet › Paie ».
+Ouvrir la paie
+Novembre 2027
+Salariés 7
+Brut de novembre 22 970,00 €
+Net versé 17 144,23 €
+Cotisations patronales 7 637,00 €
+Totaux repris du journal de paie déposé le 26/11/2027 par Sarah V. ; les montants de chaque salarié sont sous « Mon cabinet › Paie ».
+DSN de novembre à déposer avant le 15/12/2027
+Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la société, d'après la DSN : PILIQI ne paie rien et ne déplace aucun fonds.

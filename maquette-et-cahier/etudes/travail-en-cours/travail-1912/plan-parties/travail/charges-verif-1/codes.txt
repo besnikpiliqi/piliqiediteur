@@ -1,0 +1,2 @@
+premier lancement (grappe en SQL_ASCII, locale C, hors outillage.md:40) : initdb=0 start=0 psql=3 (R1 échoue : translate() octet par octet) arret=0 efface=0
+second lancement (UTF8, C.UTF-8, comme outillage.md:40 et la grappe du correcteur) : initdb=0 start=0 psql=0 ; complement EXPLAIN place : psql=0 ; arret=0 efface=0

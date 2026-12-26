@@ -1,0 +1,4 @@
+serveur PID 18517
+1043 pages à fenêtre
+fenetres : erreurs aucune
+fin

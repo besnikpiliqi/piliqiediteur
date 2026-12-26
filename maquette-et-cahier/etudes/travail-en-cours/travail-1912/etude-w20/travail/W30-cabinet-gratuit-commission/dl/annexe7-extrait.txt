@@ -1,0 +1,25 @@
+Source : https://www.impots.gouv.fr/sites/default/files/media/1_metier/2_professionnel/EV/2_gestion/290_facturation_electronique/specification_externes_b2b/specifications-externes-fe_v3.3.zip
+Page qui le publie : impots.gouv.fr, « Spécifications externes et normes AFNOR » (facturation électronique).
+Fichier de l'archive : « 2- Annexes_v3.3/20261218_Annexe 7 - Règles de gestion - V2.0.xlsx » (daté du 18/12/2026 dans son nom), copié ici sous annexe7-regles-de-gestion-v2.0.xlsx.
+Extrait lu par openpyxl, cellules recopiées telles quelles.
+
+Feuille « RG Norme EN16931 + EXTCTCFR » :
+  ID : BR-CO-17
+  Description : Montant de la TVA pour chaque type de TVA (BT-117) = Base d'imposition du type de TVA (BT-116) x (Taux de type de TVA (BT-119) / 100), arrondi à deux décimales.
+  Cible / contexte : Ventilation de la TVA
+  Terme métier/ groupe : BT-117
+  Flux applicable au F1 : X
+
+Feuille « Règles de gestion » :
+  Titre : Cohérence montants de TVA
+  ID Règle de gestion : G1.53
+  Libellé : Le montant total hors TVA des factures (TT-51) ou des transactions (TT-82) doit être égal à la somme des montants de base d'imposition du type de TVA (TT-54 / TT-87). Une tolérance de 1 centime sera possible pour éviter les problèmes d'arrondi. Le montant total de TVA des factures (TT-52) ou des transactions (TT-83) doit être égal à la somme des totaux de TVA par taux (TT-55 / TT-88)*. Une tolérance de 1 centime sera possible pour éviter les problèmes d'arrondi. 
+
+*Applicable uniquement si la devise de la facture (TT-22) ou des transactions (TT-78) est l’EURO.
+  RG applicable au F1 : 
+  RG applicable au F6 : 
+  RG applicable au F6 entrant : 
+  RG applicable au F6 sortant : 
+  RG applicable au F10 : X
+  RG applicable au F13 : 
+  RG applicable au F14 : 

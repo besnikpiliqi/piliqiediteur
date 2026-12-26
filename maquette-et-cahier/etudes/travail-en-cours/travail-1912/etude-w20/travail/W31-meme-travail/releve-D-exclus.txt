@@ -1,0 +1,10 @@
+Lignes relevées par grep_D.py et non reprises dans releve-D.tsv
+cabinets.md:60	liste des droits jamais accordés (fiches, vente, caisse) : pas de comptabilité ni de tenue
+organisation-du-travail.md:47	sauvegarde des copies de travail Git : sans rapport avec la comptabilité
+Lignes relues hors motifs et non reprises
+isolation-cabinets.md:29	paie et juridique, lignes de la société : pas de comptabilité ni de tenue
+production-comptable-du-cabinet.md:32	états et montants des échéances : pas d'écriture ; échéances traitées par le relevé B et la ligne 31
+production-comptable-du-cabinet.md:33	rappel et remise des échéances : pas d'écriture ; relevé B
+equipe-du-cabinet.md:47	lecture par rôle : pas de comptabilité à part
+equipe-du-cabinet.md:75	conservation des échanges : relevés des échanges
+equipe-du-cabinet.md:76	vigilance anti-blanchiment : outil du cabinet sans écriture

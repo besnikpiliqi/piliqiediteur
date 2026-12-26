@@ -1,0 +1,63 @@
+Postes reconnus · propriétaire · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Postes reconnus · propriétaire : l'écran « Postes reconnus » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux (connexion-et-securite.md l. 76 ; ecrans.md l. 73).
+Ajout · l'établissement est celui de la session, Montreuil · Croix-de-Chavaux : la liste ne montre que ses lignes, jamais celles d'un autre établissement (isolation-et-lectures.md l. 28).
+Ajout · le propriétaire reconnaît et retire les postes d'un établissement ; « Retirer » n'est proposé que sur un poste encore reconnu (connexion-et-securite.md l. 76).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Postes reconnus
+Un compte dont le mot de passe est encore son identifiant ne s'ouvre que sur un poste reconnu de l'établissement.
+Poste
+Ce navigateur
+Reconnu par
+Le
+Retiré
+Actions
+Caisse 1
+H. Perrin
+12/01/2027
+—
+Retirer
+Comptoir arrière
+H. Perrin
+01/02/2027
+—
+Retirer
+Ancienne tablette
+S. Haddad
+12/01/2027
+30/06/2027
+Affichage de 1 à 3 sur 3 résultats

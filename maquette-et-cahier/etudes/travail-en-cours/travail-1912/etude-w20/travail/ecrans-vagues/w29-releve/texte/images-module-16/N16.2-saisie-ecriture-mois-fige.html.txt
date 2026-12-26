@@ -1,0 +1,101 @@
+Saisir une écriture · mois figé
+Annotation de maquette · ne se code pas
+Nouvel écran · Saisir une écriture du dossier 0427 dont la date tombe dans un mois figé : elle s'enregistrera au premier jour du premier mois ouvert (comptabilite.md l. 33).
+Ajout · cet écran n'existe pas : la saisie d'une écriture du dossier d'un cabinet lié, la même fenêtre que « Saisir une écriture » de la société (N11.3), au style de l'espace du cabinet ; ses totaux et son écart se calculent dans la page, sans appel au serveur.
+Ajout · la pièce de l'écriture se choisit : un document de PILIQI, un fichier reçu, une opération bancaire ou une pièce interne que PILIQI numérote sans trou par exercice (« PI-2027-0001 ») ; l'écriture porte son auteur « [nom], Cabinet Exemple » (comptabilite.md l. 29).
+Ajout · « Le mois de septembre est figé : l'écriture s'enregistrera au 01/11/2027, avec sa date d'origine. » : la date d'origine reste dans la pièce (PieceDate) et dans le libellé (« Opération du 15/09/2027 »).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » d'Inès B. compte aussi 0731 Café Rivoli (lien terminé), dossier où elle est collaboratrice comptable d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Journaux du dossier 0427, ceux de la règle (mêmes règles que la société ; propositions bâties par ses règles de génération, qui donnent son journal à chaque écriture) : « VT » → « VT-ATM » (« VT 000214 » → « VT-ATM 000214 »), « AC » → « AC-ATM » (« AC 000118 » → « AC-ATM 000118 ») ; « OD » et « AN » restent. Les comptes de six chiffres restent : plan standard du cabinet (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25 ; comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 91).
+Changé · Ligne de l'écriture de Quincaillerie Martel : « 29/11 AC-ATM Facture Quincaillerie Martel QM-5631 AC-ATM 000118 · facture électronique reçue · Inès B., Cabinet Exemple Validée 223,80 € » devient « 09/11 CH Charge Quincaillerie Martel QM-5631 CH 000049 · charge · Proposée par PILIQI, validée par Paul R. Validée 223,80 € » ; la ligne passe à sa place dans l'ordre des dates (sous la facture de vente, plus récente). La date d'une écriture générée est celle de son document, ici la pièce du 09/11/2027 ; la partie de la ligne de cette bande qui donne « AC » → « AC-ATM » (« AC 000118 » → « AC-ATM 000118 ») ne vaut plus : Atelier Morel · Grands Champs n'a pas de journal AC-ATM (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 ; QM46, option a ; comptabilite.md l. 25 ; production-comptable-du-cabinet.md l. 23).
+Changé · Forme des numéros de facture d'Atelier Morel · Grands Champs : « F2027-0214 » devient « FAC-ATM-2027-000214 » (titre de la ligne de la facture de vente) et « F2027-0199 » devient « FAC-ATM-2027-000199 » (libellés des deux lignes de l'écart de règlement client de 1,20 €, dans la fenêtre de saisie) (documents-de-vente.md l. 27, l. 28, l. 33 et l. 37).
+Données fixes · Date de la facture FAC-ATM-2027-000214 (Crèche Les Lutins, 4 980,00 €) : « 30/11 VT-ATM Facture F2027-0214 » devient « 02/12 VT-ATM Facture FAC-ATM-2027-000214 » (date de R16.5, R16.6, N16.3 et des pages du plan Q), la ligne restant la première dans l'ordre des dates ; et sur la même ligne « Générée par PILIQI » devient « Proposée par PILIQI, validée par Inès B. » : en « Tenue par mon cabinet », un rôle du cabinet valide chaque proposition ; les lignes de cette bande qui la datent du 30/11 ne valent plus (donnees-fixes-des-images.md l. 122 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Écritures
+Journal : tous Mois : tous État : tous
+[CHAMP ]
+Nouvelle écriture
+117 écritures · 4 348 431,41 € au débit · 3 brouillards
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Ouvert Déc. Ouvert
+Figer novembre
+02/12 VT-ATM Facture FAC-ATM-2027-000214 · Crèche Les Lutins VT-ATM 000214 · facture · Proposée par PILIQI, validée par Inès B. Validée 4 980,00 €
+09/11 CH Charge Quincaillerie Martel QM-5631 CH 000049 · charge · Proposée par PILIQI, validée par Paul R. Validée 223,80 €
+Saisir une écriture
+Opération diverse · Atelier Morel
+Journal OD · Opérations diverses
+Jamais un journal de documents.
+Date
+[CHAMP 15/09/2027]
+Une date dans un exercice ouvert.
+Pièce Pièce interne PI-2027-0001
+Régularisation d'un loyer de septembre · libellé et calcul joints.
+Compte Auxiliaire Libellé Débit Crédit
+658000
+–
+Écart de règlement client · FAC-ATM-2027-000199
+1,20 €
+–
+411000
+Cabinet Dubois
+Écart de règlement client · FAC-ATM-2027-000199
+–
+1,20 €
+Total des débits 1,20 €
+Total des crédits 1,20 €
+Écart 0,00 €
+Le mois de septembre est figé : l'écriture s'enregistrera au 01/11/2027, avec sa date d'origine.
+Les totaux et l'écart se calculent dans la page, sans appel au serveur. Chaque geste porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Enregistrer au brouillard Valider

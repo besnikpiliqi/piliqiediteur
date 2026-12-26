@@ -1,0 +1,198 @@
+Rôle et autorisations : vendeur d'un établissement « Objets d'occasion »
+Annotation de maquette · ne se code pas
+Données fixes · fenêtre « Rôle et autorisations » de T. Girard, ligne « Avoirs » : « Voir » est cochée par le propriétaire, en plus du modèle du vendeur, et le compteur passe à « 18 sur 49 cochées » (donnees-fixes-des-images.md, « Comptes » ; comptes-et-equipe.md l. 55 et l. 56).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change ; la fenêtre ouverte est posée sous la bande, qu'elle ne recouvre plus (ecrans.md l. 64 : chaque fenêtre se lit) (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Équipe de l'établissement
+Les comptes de cet établissement. Un compte ne vaut que pour un établissement : une personne qui travaille dans plusieurs établissements a un compte dans chacun.
+Créer un compte N
+[CHAMP ] /
+Nom
+Identifiant
+Rôle
+Statut
+À surveiller
+Actions
+T. Girard
+90437215
+Vendeur
+Actif
+—
+Rôle et autorisations
+Nommer responsable
+Redonner l'accès
+Suspendre
+Retirer de l'établissement
+E. Caron
+62905318
+Observateur
+Suspendu
+—
+Rôle et autorisations
+Réactiver
+Retirer de l'établissement
+Affichage de 1 à 2 sur 2 résultats
+Rôle et autorisations · T. Girard
+[CHAMP m41d]
+Rôle *
+[CHAMP vend] Vendeur Vend et encaisse avec sa caisse personnelle ; ne voit que ses factures.
+[CHAMP obs] Observateur Consulte les fiches et les documents, sans rien vendre.
+[CHAMP resp] Responsable Tous les droits de l'établissement, sans case.
+Un responsable a toutes les autorisations de son établissement, sans case : la vente, les remises et les prix, les avoirs, les achats, le stock, la caisse et les clôtures, les paramètres et l'équipe de l'établissement. Jamais celles de la société. Seules les cases réservées au propriétaire se cochent pour lui.
+[CHAMP ]
+18 sur 49 cochées
+Modèle Vendeur
+Revenir au modèle
+Le rôle choisi les a précochées : cochez ou décochez ce que cette personne peut voir et faire dans cet établissement. Un point bleu marque une case du modèle du rôle.
+Domaine
+Tout cocher
+Tout décocher
+Voir
+Créer
+Modifier
+Archiver
+Autres gestes
+[CASE] Clients
+[CASE cochee] Clients : voir Voir
+[CASE cochee] Clients : créer Créer
+[CASE cochee] Clients : modifier Modifier
+[CASE] Clients : archiver et restaurer Archiver
+[CASE cochee] Devis
+[CASE cochee] Devis : voir Voir
+[CASE cochee] Devis : créer Créer
+[CASE cochee] Devis : modifier, et supprimer un brouillon jamais envoyé Modifier
+Modifier, supprimer un brouillon
+·
+[CASE cochee] Envoyer
+[CASE] Factures
+[CASE cochee] Factures : voir (les siennes) Voir
+Les siennes
+·
+·
+·
+[CASE] Celles de toute l'équipe
+[CASE cochee] Envoyer et relancer
+[CASE cochee] Preuves d'exonération, détaxe
+[CASE] Paiements
+[CASE cochee] Paiements : voir Voir
+·
+·
+·
+[CASE] Contre-passer
+[CASE] Avoirs
+[CASE cochee] Avoirs : voir Voir
+[CASE] Avoirs : créer Créer
+·
+·
+[CASE] Envoyer
+[CASE] Clôtures de caisse
+[CASE] Clôture de caisse : voir (les siennes) Voir
+Les siennes
+·
+·
+·
+[CASE] Celles de toute l'équipe
+[CASE] Clôturer la journée
+[CASE] Caisse sécurisée
+[CASE] Caisse sécurisée : consulter le registre et exporter le journal des événements Voir
+Consulter, exporter
+·
+·
+·
+[CASE] Produits et stock
+[CASE cochee] Produits : voir Voir
+[CASE] Produits : créer Créer
+[CASE] Produits : modifier Modifier
+[CASE] Produits : archiver et restaurer Archiver
+[CASE] Gérer le stock
+[CASE] Valeur du stock
+[CASE] Services
+[CASE cochee] Services : voir Voir
+[CASE] Services : créer Créer
+[CASE] Services : modifier Modifier
+·
+[CASE] Fournisseurs
+[CASE] Fournisseurs : voir Voir
+[CASE] Fournisseurs : créer Créer
+[CASE] Fournisseurs : modifier Modifier
+[CASE] Fournisseurs : archiver et restaurer Archiver
+[CASE] Factures d'achat
+[CASE] Factures d'achat : voir Voir
+[CASE] Factures d'achat : créer Créer
+·
+·
+[CASE] Valider
+[CASE] Avoirs fournisseur
+[CASE] Avoirs fournisseur : voir Voir
+[CASE] Avoirs fournisseur : créer Créer
+·
+·
+[CASE] Articles fabriqués
+·
+·
+·
+·
+[CASE] Créer et modifier
+[CASE cochee] Charges
+·
+·
+·
+·
+[CASE cochee] Déposer mes notes de frais
+[CASE] Prix et réglages
+·
+·
+·
+·
+[CASE] Remises et prix d'un service
+[CASE] Barème des prix de vente
+[CASE] Relances automatiques
+[CASE] Paramètres de l'établissement
+Aucune autorisation ne correspond à cette recherche.
+Vente Créer et émettre un ticket ou une facture, enregistrer un encaissement, vendre sans stock : cette personne aura sa caisse personnelle.
+[CASE cochee] Créer un ticket ou une facture
+[CASE cochee] Émettre
+[CASE cochee] Enregistrer un encaissement
+[CASE] Vendre sans stock
+Réservées au propriétaire Vous seul les cochez, compte par compte : jamais précochées, pas même pour un responsable. Les graphiques et l'ajout des charges ne se cochent qu'à un responsable ou à un administrateur.
+[CASE] Télécharger les documents par période
+[CASE] Voir les graphiques
+[CASE] Ajouter des charges
+Le rôle n'est qu'un modèle qui précoche des autorisations. Seuls le propriétaire et les administrateurs qui en ont l'autorisation nomment un responsable.
+Enregistrer
+Annuler

@@ -1,0 +1,49 @@
+Vérification · administrateur · nouveau courrier demandé
+Annotation de maquette · ne se code pas
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Données fixes · l'en-tête « LF L. Fontaine Administrateur, tous les établissements · Mobile Express » devient « … · SAS Mobile Express » (infobulle comprise), et la pastille du menu « MOBILE EXPRESS SIREN 839 204 517 » devient « MOBILE EXPRESS SIREN 005 569 900 », le SIREN de SAS Mobile Express dans la base (maquette/demo/fictif/m01.js l. 69 ; nouveau-piliqi.md l. 34 ; QM30, option a).
+Données fixes · le courrier va au représentant légal de SAS Mobile Express, S. Haddad, au siège, 112 rue Oberkampf, 75011 Paris : « Étienne Garnier, représentant légal » devient « S. Haddad, représentant légal » et « 12 rue de la Paix, 75002 Paris » devient « 112 rue Oberkampf, 75011 Paris » (maquette/demo/fictif/m01.js l. 70 ; donnees-fixes-des-images.md l. 87 ; nouveau-piliqi.md l. 34). La page montre un état illustratif d'avant la validation du 08/01/2027, dates comprises, avec le groupe « Mon cabinet », qu'un lien avec un cabinet peut précéder (cabinets.md l. 81 ; QM35, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Vérification de la société
+Où en est votre société
+Un nouveau courrier recommandé est parti le 15/11/2027 ; le premier (parti le 30/10/2027) ne vaut plus. Le code du nouveau vaut jusqu'au 15/12/2027. Aucun autre courrier ne peut être demandé.
+Destinataire du courrier
+Destinataire
+S. Haddad, représentant légal
+Adresse du siège
+112 rue Oberkampf, 75011 Paris
+Le courrier n'arrive pas ?
+Un nouveau courrier recommandé Déjà demandé
+Un seul peut être demandé, au plus tôt 15 jours après le premier : le premier code ne vaut plus.
+Des pièces pour l'éditeur Possible
+L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.

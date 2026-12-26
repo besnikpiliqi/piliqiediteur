@@ -1,0 +1,57 @@
+Imprimer un bon de livraison
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre “Imprimer un bon de livraison” de FAC-MTR-2027-000394 ; état “refus”
+Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « refus » ; à 390 px : liste (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l'aperçu des étiquettes (documents-de-vente.md l. 129)
+Ajout · textes de cet état : « Au plus 10, la quantité de la facture » (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+FAC-MTR-2027-000394
+Imprimer un bon de livraison
+Imprimer un bon de livraison
+Imprimer
+Document d'origine
+Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est · 19/11/2027 Adresse de livraison : celle de la fiche, 34 rue du Commerce, 93100 Montreuil
+Biens à livrer
+Câble USB-C 1 m CAB-USBC1 · sur la facture : 10
+Quantité
+[CHAMP 12]
+Coque silicone iPhone 15 COQ-IP15 · sur la facture : 8
+Quantité
+[CHAMP 8]
+Au plus 10, la quantité de la facture
+Chaque quantité se modifie à l'écran, jamais au-delà de celle de la facture. L'impression se fait depuis le navigateur, sans appel au serveur : le bon n'a ni numéro ni valeur de facture, et rien ne s'en garde.

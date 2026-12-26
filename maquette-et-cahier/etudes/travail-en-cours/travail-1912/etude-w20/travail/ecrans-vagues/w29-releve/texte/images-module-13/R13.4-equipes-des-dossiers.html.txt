@@ -1,0 +1,144 @@
+Membres et équipes · équipes des dossiers
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · disposition de l'écran du modèle reprise (maquette unique), avec tout ce que l'écran modernisé y avait ajouté et ce que les règles y changent (nouveau-piliqi.md l. 19).
+Modernisé · les équipes des dossiers : « Affectation des dossiers » de 219 devient l'onglet « Équipes des dossiers ».
+F13.10 · Changé · colonnes « Expert-comptable signataire / Chef de mission / Comptable au quotidien / Gestionnaire de paie / Juriste / Accès au dossier » deviennent une colonne par rôle : « Signataire / Chef de mission / Collaborateur comptable / Assistant / Consultation / Gestionnaire de paie / Juriste » ; « Comptable au quotidien » devient « Collaborateur comptable » et « Accès au dossier » devient « Consultation » (equipe-du-cabinet.md l. 25).
+F13.18 · Changé · l'équipe est celle que le propriétaire a composée : le propriétaire n'est plus signataire d'office de chaque dossier ni chef de mission par défaut ; un dossier peut n'avoir aucun signataire, ce que la bannière dit.
+Ajout · bannière « Sans signataire » ; « Équipe du dossier » ouvre la fenêtre de composition (N13.2). (règle : equipe-du-cabinet.md l. 32).
+Changé · la note « En clair » (ce que le client voit dans « Mon cabinet ») reste, avec la qualité vérifiée du signataire.
+Retiré · la matrice « Droits par personne » de 219 : les droits suivent le rôle de la personne dans chaque dossier et le menu est le même pour chaque membre (equipe-du-cabinet.md l. 25 et l. 36 à l. 41 ; ecrans.md l. 100) ; le reste est repris : les sept lignes de 219 sont reprises ; Boulangerie des Quais et Café Rivoli y ont leur ligne comme dossiers du menu.
+Changé · chef de mission du dossier 0655 : Paul R. ; une personne n'a qu'un rôle par dossier (equipe-du-cabinet.md l. 25) (F26.22).
+Changé · l'équipe du dossier 0731 au lien terminé reste au cabinet (equipe-du-cabinet.md l. 66) (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · Sarah V. s'ajoute dans la colonne « Gestionnaire de paie » des dossiers 0641 Mobile Express, 0655 Troc Multimédia et 0702 Maison Ferrand, comme sur 0427 Atelier Morel : ces quatre dossiers ont la paie dans leur lettre de mission, et la gestionnaire de paie s'ajoute au rôle de dossier de son titulaire (equipe-du-cabinet.md l. 25 ; missions-du-cabinet.md l. 15 ; QM18, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Membres et équipes
+Cabinet Exemple · SIREN 009 900 119
+Nouveau membre
+Membres 7
+Équipes des dossiers 9
+Un dossier est sans signataire
+Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. Composez son équipe.
+Affectation des dossiers
+Dossier
+Signataire
+Chef de mission
+Collaborateur comptable
+Assistant
+Consultation
+Gestionnaire de paie
+Juriste
+Équipe du dossier
+0427 SAS Atelier Morel Dossier lié
+CD Claire D.
+PR Paul R.
+IB Inès B.
+SV Sarah V.
+—
+SV Sarah V.
+ML Marc L.
+Équipe du dossier
+0512 SARL Hôtel des Tilleuls Dossier lié
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+—
+—
+ML Marc L.
+Équipe du dossier
+0388 Dr A. K., médecin Demande de lien reçue
+CD Claire D.
+PR Paul R.
+—
+—
+—
+—
+—
+Équipe du dossier
+0633 SAS Lebrun Mobile Dossier lié
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+—
+—
+ML Marc L.
+Équipe du dossier
+0641 SAS Mobile Express Dossier lié
+PR Paul R.
+CD Claire D.
+IB Inès B.
+—
+—
+SV Sarah V.
+ML Marc L.
+Équipe du dossier
+0655 SARL Troc Multimédia Dossier lié
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+—
+SV Sarah V.
+—
+Équipe du dossier
+0702 SAS Maison Ferrand Dossier lié
+Sans signataire
+PR Paul R.
+IB Inès B.
+—
+—
+SV Sarah V.
+ML Marc L.
+Équipe du dossier
+0719 SARL Boulangerie des Quais Invitation envoyée
+CD Claire D.
+—
+—
+—
+—
+—
+—
+Équipe du dossier
+0731 SARL Café Rivoli Lien terminé
+CD Claire D.
+PR Paul R.
+IB Inès B.
+—
+—
+—
+—
+Équipe du dossier
+En clair Le client voit dans « Mon cabinet » les personnes affectées à son dossier et leur rôle, avec la qualité vérifiée du signataire. Il ne voit jamais les droits internes ni le temps passé par personne.

@@ -1,0 +1,93 @@
+Données personnelles du client · confirmer l'anonymisation
+Annotation de maquette · ne se code pas
+Nouveau · N4.5 · Le geste « Anonymiser la fiche » demande une confirmation : la phrase dit que cela ne se défait pas.
+D6 · le propriétaire de la société, responsable du traitement, répond de ces données : les documents émis se gardent dix ans avec le nom et l'adresse figés, seule la fiche s'anonymise.
+Q4.6 , choix par défaut a : l'anonymisation est proposée, la société confirme : une fiche de particulier sans document, paiement ni modification depuis 3 ans entre dans « Fiches à anonymiser » de l'« À faire » ; le même geste sert à la demande d'un client.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+CR
+Clients
+Afficher
+Camille Roux
+Particulier Montreuil Client depuis le 06/11/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Facturé en 2027 0,00 € 0 facture émise
+À encaisser 0,00 € Tout est réglé
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat — Aucune facture pour l'instant
+Synthèse
+Fiche
+Documents 0
+À encaisser
+Rien à encaisser : toutes ses factures sont réglées.
+Activité récente
+Aucune opération : ses factures, devis, avoirs et paiements apparaîtront ici.
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+06 97 81 82 83
+Adresse
+21 avenue de la République
+93100 Montreuil
+Pays
+FR
+Paiement
+Délai de paiement
+Délai par défaut de l'établissement (30 jours)
+Mode de paiement préféré
+Carte bancaire
+Données personnelles du client
+Camille Roux · fiche du client
+Fiche
+Camille Roux · adresse, téléphone, e-mail
+Documents émis
+6 (4 factures, 2 tickets)
+Dernière activité
+19/11/2027
+Les documents émis se gardent dix ans, avec son nom et son adresse.
+Anonymiser la fiche
+i
+L'anonymisation ne touche que la fiche : les documents déjà émis ne changent jamais.
+Le nom, les adresses, le téléphone, l'e-mail et les notes s'effacent ; la fiche devient « Client anonymisé » et garde ses documents. Cela ne se défait pas.
+Anonymiser la fiche de Camille Roux ? Ce geste ne se défait pas.
+Annuler Anonymiser la fiche

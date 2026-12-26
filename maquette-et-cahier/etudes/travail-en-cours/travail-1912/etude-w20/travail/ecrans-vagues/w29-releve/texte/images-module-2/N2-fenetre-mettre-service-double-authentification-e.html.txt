@@ -1,0 +1,64 @@
+Double authentification · expert-comptable · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Mettre en service la double authentification : fenêtre ouverte depuis le profil de S. Marchetti, expert-comptable de la société : application, QR code, premier code (connexion-et-securite.md l. 36).
+Ajout · la mise en service demande le mot de passe actuel, avec le premier code de l'application (connexion-et-securite.md l. 36).
+Ajout · codes à six chiffres valables 30 secondes (TOTP) ; proposée aux comptes d'une société, hors le propriétaire et les administrateurs, pour qui elle est obligatoire (connexion-et-securite.md l. 33).
+Données fixes · la clé et le QR code sont de démonstration : ils ne relient aucun compte.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SM S. Marchetti Expert-comptable · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Votre profil
+Expert-comptable de la société · SAS Maison Ferrand
+Votre compte
+SM
+S. Marchetti
+Expert-comptable
+Votre identifiant de connexion 58 204 917
+Dernière connexion 01/12/2027 à 09:12
+Votre nom
+Nom
+[CHAMP S. Marchetti]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail professionnelle
+Adresse e-mail professionnelle
+[CHAMP [adresse masquée]]
+Le propriétaire de la société vous envoie à cette adresse un nouveau lien quand il vous redonne l'accès ; elle ne sert pas à vous connecter. Une nouvelle adresse vaut une fois confirmée par le lien qui lui est envoyé.
+Enregistrer
+Mot de passe
+Votre mot de passe Modifié le 12/10/2027. Au moins 8 caractères ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres.
+Changer le mot de passe
+Double authentification
+Double authentification : non activée Proposée à tout compte. Elle est exigée pour donner l'accord sur une déclaration de TVA et pour gérer le lien avec un cabinet.
+Mettre en service
+Mettre en service la double authentification
+Compte S. Marchetti
+Installez une application d'authentification
+FreeOTP, Aegis, Google Authenticator, Microsoft Authenticator : toute application de codes à usage unique convient.
+Scannez ce QR code
+Ou saisissez la clé ci-dessous, si votre application ne lit pas le QR code.
+Clé à saisir à la main JBSW Y3DP EHPK 3PXP
+Saisissez le code à six chiffres
+Celui que l'application affiche maintenant : il confirme que le réglage est bon.
+Code à six chiffres
+[CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ] [CHAMP ]
+Mot de passe actuel
+[CHAMP ••••••••]
+Annuler Activer

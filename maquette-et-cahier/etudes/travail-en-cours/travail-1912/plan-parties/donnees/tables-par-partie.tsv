@@ -1,0 +1,367 @@
+table	partie	niveau	état	source
+abonnements	societe/abonnement	Société	nouvelle	cahier/2
+actions_traitees	commun/demandes-repetees	Établissement	à changer	cahier/2
+actions_traitees_de_la_societe	retirée	Société	existe	cahier/2
+actions_traitees_editeur	commun/demandes-repetees	Site (globale)	nouvelle	cahier/2
+actions_traitees_societe	commun/demandes-repetees	Société	nouvelle	plan : demandes-repetees.md:19
+adresses_reception_pdp	societe/facture-electronique	Établissement	nouvelle	cahier/2
+adresses_webhooks	retirée	Société	nouvelle	cahier/2
+affectations	etablissement/equipe-de-l-etablissement	Société	à changer	cahier/2
+annuites_amortissement	societe/immobilisations	Cabinet (société du cabinet)	nouvelle	cahier/2
+annulations_bordereau_detaxe	réunie (bordereaux_detaxe)	Établissement	nouvelle	cahier/2
+annulations_preuve_operation	réunie (preuves_operation)	Établissement	nouvelle	cahier/2
+appareils_de_confiance	acces/connexion	Société	nouvelle	plan : connexion-et-securite.md:47
+appels_api	retirée	Société	nouvelle	cahier/2
+archives_fiscales	etablissement/caisse-securisee	Établissement	nouvelle	cahier/2
+associes	societe/associes-et-dividendes	Société	nouvelle	cahier/2
+attestations	cabinet/conseil-et-is	Cabinet (société du cabinet)	nouvelle	cahier/2
+attestations_assurance	etablissement/attestations-d-assurance	Société	nouvelle	plan : hebergement-chantiers-location.md:92
+attestations_assurance_etablissements	etablissement/attestations-d-assurance	Établissement	nouvelle	plan : hebergement-chantiers-location.md:92
+attestations_editeur	editeur/attestations	Établissement	nouvelle	cahier/2
+autorisations_affectations	etablissement/equipe-de-l-etablissement	Dérivée	à changer	cahier/2
+autorisations_cabinet	societe/cabinet-comptable	Lien (société cliente)	à changer	cahier/2
+autorisations_jetons_api	retirée	Société	nouvelle	cahier/2
+autorisations_societe	societe/comptes	Société	existe	cahier/2
+avoir_allocations	réunie (paiement_allocations)	Établissement	à changer	cahier/2
+avoirs	etablissement/avoirs	Établissement	à changer	cahier/2
+avoirs_fournisseur	etablissement/avoirs-fournisseur	Établissement	à changer	cahier/2
+baremes_kilometriques	societe/charges	Site	nouvelle	plan : outillage.md:60
+beneficiaires_effectifs	cabinet/identification-du-client	Cabinet (société du cabinet)	nouvelle	cahier/2
+biens_immobiliers	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+bilans_ouverture	societe/tenue-de-l-exercice	Société	nouvelle	plan : comptabilite-cloture-banque-et-tresorerie.md:24
+bordereaux_detaxe	etablissement/factures	Établissement	existe	cahier/2
+bulletins_paie	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+ca3_societe	réunie (declarations_fiscales)	Société	nouvelle	cahier/2
+cabinets	cabinet/verification	Cabinet (société du cabinet)	existe	cahier/2
+cache	technique (commun/outillage)	Technique	existe	cahier/2
+cache_locks	technique (commun/outillage)	Technique	existe	cahier/2
+calendrier_fiscal	societe/impots-et-taxes	Site	nouvelle	plan : outillage.md:59
+cases_formulaires	cabinet/conseil-et-is	Site (globale)	nouvelle	cahier/2
+categories_produits	etablissement/produits	Établissement	nouvelle	cahier/2
+changements_fin_exercice	editeur/a-traiter	Société	existe	cahier/2
+chantiers	etablissement/chantiers	Établissement	nouvelle	plan : hebergement-chantiers-location.md:66
+charges	societe/charges	Société	à changer	cahier/2
+chronologies_controle	cabinet/conseil-et-is	Cabinet (société du cabinet)	nouvelle	cahier/2
+cles_securite_editeur	editeur/connexion	Site (globale)	nouvelle	cahier/2
+clients	etablissement/clients	Établissement	à changer	cahier/2
+clotures_caisse	etablissement/clotures-de-caisse	Établissement	à changer	cahier/2
+clotures_caisse_personnelles	etablissement/les-caisses	Établissement	à changer	cahier/2
+clotures_caisse_personnelles_factures	réunie (clotures_caisse_personnelles_paiements)	Établissement	existe	cahier/2
+clotures_caisse_personnelles_paiements	etablissement/les-caisses	Établissement	à changer	cahier/2
+clotures_caisse_personnelles_rachats	réunie (clotures_caisse_personnelles_paiements)	Établissement	nouvelle	cahier/2
+clotures_exercice_dossier	réunie (exercices_dossier)	Cabinet (société du cabinet)	nouvelle	cahier/2
+clotures_periodes	etablissement/clotures-de-caisse	Établissement	nouvelle	cahier/2
+codes_confirmation	societe/verification	Société	à changer	cahier/2
+codes_de_secours	acces/connexion	Société	nouvelle	cahier/2
+codes_du_site	commun/veille-et-mises-a-jour	Site	nouvelle	plan : outillage.md:58
+commandes_fournisseur	etablissement/commandes-aux-fournisseurs	Établissement	nouvelle	plan : achats-et-stock.md:113
+commissions_mois	editeur/abonnements	Société	nouvelle	plan : commission-paiement-en-ligne.md:29
+commissions_paiement_en_ligne	etablissement/lien-de-paiement	Établissement	nouvelle	plan : commission-paiement-en-ligne.md:29
+comptes_annuels	societe/cloture-de-l-exercice	Société	nouvelle	plan : comptabilite-cloture-banque-et-tresorerie.md:12
+comptes_bancaires_dossier	réunie (comptes_bancaires_societe)	Cabinet (société du cabinet)	nouvelle	cahier/2
+comptes_bancaires_societe	societe/banque	Société	nouvelle	cahier/2
+comptes_dossier	societe/comptabilite	Cabinet (société du cabinet)	nouvelle	cahier/2
+comptes_expert_comptable	réunie (users)	Lien (société cliente)	à changer	cahier/2
+comptes_paiement_en_ligne	societe/integrations	Établissement	nouvelle	cahier/2
+connexions_bancaires	retirée	Société	nouvelle	cahier/2
+connexions_pdp	societe/facture-electronique	Société	à changer	cahier/2
+connexions_stripe_en_cours	societe/integrations	Société	nouvelle	règles : integrations-et-paiement-en-ligne.md:24 vitesse-et-tables-de-totaux.md:84
+consultations_livre	etablissement/livre-de-police	Établissement	nouvelle	plan : livre-de-police-et-occasion.md:21
+consultations_vies	etablissement/clients	Établissement	existe	cahier/2
+contrats_depot	etablissement/livre-de-police	Établissement	nouvelle	plan : livre-de-police-et-occasion.md:82
+contrats_location	etablissement/contrats-de-location	Établissement	nouvelle	plan : hebergement-chantiers-location.md:111
+contrats_travail	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+controles_revision	cabinet/controles	Cabinet (société du cabinet)	nouvelle	cahier/2
+conventions_collectives	retirée	Site (globale)	nouvelle	cahier/2
+correspondances_liasse	réunie (cases_formulaires)	Site (globale)	nouvelle	cahier/2
+correspondances_liasse_cabinet	cabinet/conseil-et-is	Cabinet (société du cabinet)	nouvelle	cahier/2
+credits_de_tva	societe/credit-de-tva-et-prorata	Société	existe	cahier/2
+cycles_revision	cabinet/methodes-du-cabinet	Cabinet (société du cabinet)	nouvelle	cahier/2
+decisions_associes	societe/associes-et-dividendes	Société	nouvelle	cahier/2
+declarations_fiscales	societe/declaration-ca3	Cabinet (société du cabinet)	nouvelle	cahier/2
+declarations_prealables	societe/stock-et-occasions	Société	nouvelle	cahier/2
+declarations_sociales	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+demandes_declaration	réunie (demandes_documents)	Lien (société cliente)	nouvelle	cahier/2
+demandes_documents	cabinet/echanges	Cabinet (société du cabinet)	nouvelle	cahier/2
+demandes_inscription	acces/inscription	Site (globale)	existe	cahier/2
+demandes_personnes	societe/donnees-personnelles	Société	nouvelle	cahier/2
+demandes_recuperation	editeur/recuperations	Site (globale)	nouvelle	cahier/2
+demonstration.comptes_du_bandeau	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-demonstration)
+demonstration.courriels_de_la_demonstration	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-demonstration)
+demonstrations	retirée	Supprimée (cahier/2, 0-tables-supprimees.md)	existe	migration existante
+designations_comptes	societe/comptabilite	Société	nouvelle	plan : comptabilite-cloture-banque-et-tresorerie.md:59
+devis	etablissement/devis	Établissement	à changer	cahier/2
+distributions	societe/associes-et-dividendes	Société	nouvelle	cahier/2
+documentation_comptable	societe/comptabilite	Société	nouvelle	plan : comptabilite.md:77
+documents_remis	cabinet/echanges	Lien (société cliente)	nouvelle	cahier/2
+dossiers_cabinet	cabinet/dossiers	Cabinet (société du cabinet)	nouvelle	cahier/2
+doubles_authentifications	réunie (users)	Société	nouvelle	cahier/2
+dsn_societe	societe/remunerations	Société	nouvelle	cahier/2
+ecarts_sirene	societe/verification	Société	existe	cahier/2
+echanges_interfaces	societe/verification	Société	nouvelle	cahier/2
+echeances_dossier	societe/impots-et-taxes	Cabinet (société du cabinet)	nouvelle	cahier/2
+ecritures	societe/ecritures	Cabinet (société du cabinet)	nouvelle	cahier/2
+engagements_clients	etablissement/clients	Établissement	nouvelle	plan : catalogue.md:30
+enregistrements_fiscaux	etablissement/caisse-securisee	Établissement	existe	cahier/2
+envois_documents	etablissement/relances	Établissement	à changer	cahier/2
+envois_webhooks	retirée	Société	nouvelle	cahier/2
+equipes_dossier	cabinet/membres-et-equipes	Cabinet (société du cabinet)	à changer	cahier/2
+estimations_is	societe/impots-et-taxes	Cabinet (société du cabinet)	nouvelle	cahier/2
+estimations_is_societe	réunie (estimations_is)	Société	nouvelle	cahier/2
+etablissements	societe/etablissements	Société	à changer	cahier/2
+etablissements_cabinet	societe/cabinet-comptable	Lien (société cliente)	existe	cahier/2
+etablissements_facturation_dossier	cabinet/mission	Société	nouvelle	plan : equipe-du-cabinet.md:64
+etats_preuve_facture	etablissement/factures	Établissement	nouvelle	plan : territoires-et-ventes-hors-de-france.md:97
+evenements_transmission_pdp	societe/facture-electronique	Dérivée	existe	cahier/2
+exercices_dossier	societe/tenue-de-l-exercice	Cabinet (société du cabinet)	nouvelle	cahier/2
+exports_personnes	societe/donnees-personnelles	Société	nouvelle	cahier/2
+factures	etablissement/factures	Établissement	à changer	cahier/2
+factures_achat	etablissement/factures-d-achat	Établissement	à changer	cahier/2
+factures_editeur	editeur/abonnements	Société	nouvelle	cahier/2
+failed_jobs	technique (commun/outillage)	Technique	existe	cahier/2
+fec_generes	societe/fichier-des-ecritures	Cabinet (société du cabinet)	nouvelle	cahier/2
+feuilles_travail	cabinet/controles	Cabinet (société du cabinet)	nouvelle	cahier/2
+fiches_stock	etablissement/produits	Établissement	nouvelle	cahier/2
+fichiers_en_controle	etablissement/factures-d-achat	Établissement	nouvelle	cahier/2
+fichiers_en_controle_societe	societe/charges	Société	nouvelle	cahier/2
+fils_declaration	réunie (fils_messages)	Lien (société cliente)	nouvelle	cahier/2
+fils_messages	cabinet/echanges	Cabinet (société du cabinet)	nouvelle	cahier/2
+fonctions_societe	societe/fonctions-et-options	Société	nouvelle	règles : abonnements-formules.md:55 tables-de-la-base.md:226 isolation-cabinets.md:33
+fonds_dedies	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+formalites	societe/associes-et-dividendes	Cabinet (société du cabinet)	nouvelle	cahier/2
+formulaires_fiscaux	cabinet/conseil-et-is	Site (globale)	nouvelle	cahier/2
+formules_abonnement	retirée	Site (globale)	nouvelle	cahier/2
+fournisseurs	societe/fournisseurs	Société	à changer	cahier/2
+foyers_fiscaux	cabinet/foyer-fiscal	Cabinet (société du cabinet)	nouvelle	cahier/2
+frais_approche_achat	réunie (factures_achat)	Établissement	nouvelle	cahier/2
+gestes_a_deux	editeur/a-traiter	Site (globale)	nouvelle	cahier/2
+hebergements	etablissement/taxe-de-sejour	Établissement	nouvelle	plan : hebergement-chantiers-location.md:38
+honoraires_a_facturer	cabinet/honoraires-a-facturer	Cabinet (société du cabinet)	nouvelle	cahier/2
+honoraires_dossier	cabinet/mission	Cabinet (société du cabinet)	nouvelle	cahier/2
+identifiants	réunie (users)	Société	existe	cahier/2
+immobilisations	societe/immobilisations	Cabinet (société du cabinet)	nouvelle	cahier/2
+imports_ecritures	societe/ecritures	Cabinet (société du cabinet)	nouvelle	cahier/2
+imports_fichiers	etablissement/inventaire-d-ouverture	Établissement	nouvelle	cahier/2
+imports_fournisseurs	societe/fournisseurs	Société	nouvelle	cahier/2
+inscriptions_oss	societe/guichet-unique-oss	Société	nouvelle	plan : guichet-unique-oss.md:19
+inventaires_ouverture	etablissement/inventaire-d-ouverture	Établissement	à changer	cahier/2
+invitations_cabinet	cabinet/inviter-le-client	Cabinet (société du cabinet)	à changer	cahier/2
+invitations_cabinet_etablissements	réunie (invitations_cabinet)	Cabinet (société du cabinet)	nouvelle	cahier/2
+jetons_api	retirée	Société	nouvelle	cahier/2
+job_batches	réunie (aucune donnée à garder)	Technique	existe	cahier/2
+jobs	technique (commun/outillage)	Technique	existe	cahier/2
+journal_audit	commun/emails-audit-et-fichiers	Société	à changer	cahier/2
+journal_editeur	editeur/journal-de-l-editeur	Site (globale)	nouvelle	cahier/2
+journaux_dossier	societe/comptabilite	Cabinet (société du cabinet)	nouvelle	cahier/2
+journaux_systeme	editeur/journaux-du-systeme	Site (globale)	nouvelle	cahier/2
+kilometres_hors_piliqi	réunie (trajets)	Société	nouvelle	plan : charges-et-tva.md:52
+lectures_fils	cabinet/echanges	Société	nouvelle	cahier/2
+lectures_ouverture	editeur/ouvertures	Société	nouvelle	cahier/2
+lettrages	societe/lettrage	Cabinet (société du cabinet)	nouvelle	cahier/2
+lettres_mission	cabinet/mission	Cabinet (société du cabinet)	nouvelle	cahier/2
+liens_cabinet	societe/cabinet-comptable	Lien (société cliente)	à changer	cahier/2
+liens_des_devis	etablissement/lien-du-devis	Établissement	à changer	cahier/2
+liens_paiement	etablissement/lien-de-paiement	Établissement	nouvelle	cahier/2
+lignes_a_lettrer	societe/lettrage	Société (ou Cabinet pour un dossier)	nouvelle	règles : vitesse-et-tables-de-totaux.md:18 vitesse-et-tables-de-totaux.md:72
+lignes_achat	etablissement/factures-d-achat	Établissement	à changer	cahier/2
+lignes_avoir	etablissement/avoirs	Établissement	à changer	cahier/2
+lignes_avoir_fournisseur	etablissement/avoirs-fournisseur	Établissement	à changer	cahier/2
+lignes_bulletin	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+lignes_commande	etablissement/commandes-aux-fournisseurs	Établissement	nouvelle	plan : achats-et-stock.md:113
+lignes_de_charge	societe/charges	Société	existe	cahier/2
+lignes_devis	etablissement/devis	Établissement	à changer	cahier/2
+lignes_distribution	societe/associes-et-dividendes	Société	nouvelle	cahier/2
+lignes_ecriture	societe/ecritures	Cabinet (société du cabinet)	nouvelle	cahier/2
+lignes_facture	etablissement/factures	Établissement	à changer	cahier/2
+lignes_facture_editeur	editeur/abonnements	Société	nouvelle	cahier/2
+lignes_fiche_stock	etablissement/produits	Établissement	nouvelle	cahier/2
+lignes_import_fichier	etablissement/inventaire-d-ouverture	Établissement	nouvelle	cahier/2
+lignes_import_fournisseurs	societe/fournisseurs	Société	nouvelle	cahier/2
+lignes_inventaire_ouverture	etablissement/inventaire-d-ouverture	Établissement	à changer	cahier/2
+lignes_lettrage	societe/lettrage	Cabinet (société du cabinet)	nouvelle	cahier/2
+lignes_modele_repete	etablissement/factures	Établissement	nouvelle	plan : documents-de-vente.md:117
+lignes_paie_mois	societe/remunerations	Société	nouvelle	cahier/2
+lignes_recu_paiement	etablissement/paiements	Établissement	à changer	cahier/2
+lignes_sejour	etablissement/sejours-en-cours	Établissement	nouvelle	plan : hebergement-chantiers-location.md:55
+livres_police	etablissement/livre-de-police	Établissement	nouvelle	cahier/2
+maintenances	editeur/maintenances	Site (globale)	nouvelle	cahier/2
+membres_foyer	cabinet/foyer-fiscal	Cabinet (société du cabinet)	nouvelle	cahier/2
+mentions_rachat	etablissement/livre-de-police	Établissement	nouvelle	cahier/2
+messages	cabinet/echanges	Cabinet (société du cabinet)	nouvelle	cahier/2
+messages_declaration	réunie (messages)	Lien (société cliente)	nouvelle	cahier/2
+messages_vers_la_demonstration	retirée	Supprimée (cahier/2, 0-tables-supprimees.md)	existe	migration existante
+migrations	technique (commun/outillage)	Technique	Laravel	Laravel
+missions_dossier	cabinet/mission	Cabinet (société du cabinet)	nouvelle	cahier/2
+modeles_attestation_editeur	editeur/attestations	Site (globale)	nouvelle	cahier/2
+modeles_de_mentions	etablissement/chantiers	Site	nouvelle	plan : hebergement-chantiers-location.md:81
+modeles_ecriture	cabinet/methodes-du-cabinet	Cabinet (société du cabinet)	nouvelle	cahier/2
+modeles_lettre_mission	cabinet/methodes-du-cabinet	Société	nouvelle	plan : methodes-du-cabinet.md:57
+modeles_repetes	etablissement/factures	Établissement	nouvelle	plan : documents-de-vente.md:117
+mouvements_stock	etablissement/produits	Établissement	à changer	cahier/2
+mouvements_titres	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+moyens_paiement_abonnement	societe/abonnement	Société	nouvelle	cahier/2
+notifications	commun/cloche	Société	à changer	cahier/2
+objets_rachetes	etablissement/livre-de-police	Établissement	nouvelle	cahier/2
+operateurs_editeur	editeur/operateurs	Site (globale)	nouvelle	cahier/2
+operations_bancaires	societe/banque	Société	nouvelle	cahier/2
+operations_bancaires_dossier	réunie (operations_bancaires)	Cabinet (société du cabinet)	nouvelle	cahier/2
+operations_juridiques	cabinet/juridique	Cabinet (société du cabinet)	nouvelle	cahier/2
+ouvertures_editeur	editeur/ouvertures	Société	nouvelle	cahier/2
+paiement_allocations	etablissement/paiements	Établissement	à changer	cahier/2
+paiements	etablissement/paiements	Établissement	à changer	cahier/2
+paiements_en_ligne	etablissement/paiement-en-ligne	Établissement	nouvelle	cahier/2
+paiements_en_ligne_a_verser	réunie (paiements_en_ligne)	Établissement	nouvelle	règles : vitesse-et-tables-de-totaux.md:85
+paiements_factures_editeur	editeur/abonnements	Société	nouvelle	cahier/2
+paiements_sous_mandat	cabinet/mission	Cabinet (société du cabinet)	nouvelle	cahier/2
+paniers_caisse	etablissement/caisse	Établissement	existe	cahier/2
+parametres_fiscaux_dossier	réunie (aucune donnée à garder)	Cabinet (société du cabinet)	nouvelle	cahier/2
+parametres_paie	retirée	Site (globale)	nouvelle	cahier/2
+partages_dossier	réunie (autorisations_cabinet)	Lien (société cliente)	nouvelle	cahier/2
+password_reset_tokens	réunie (users)	Technique	existe	cahier/2
+pcg_comptes	societe/grand-livre-et-balance	Site (globale)	nouvelle	cahier/2
+perimetres_consolidation	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+periodes_activite	societe/etablissements	Établissement	à changer	cahier/2
+periodes_comptables	societe/ecritures	Cabinet (société du cabinet)	nouvelle	cahier/2
+periodes_taxe_sejour	etablissement/taxe-de-sejour	Établissement	nouvelle	plan : hebergement-chantiers-location.md:44
+pieces_bordereau_detaxe	réunie (pieces_fiche_stock)	Établissement	nouvelle	plan : territoires-et-ventes-hors-de-france.md:96
+pieces_de_charge	societe/charges	Société	à changer	cahier/2
+pieces_declaration_prealable	réunie (declarations_prealables)	Société	nouvelle	cahier/2
+pieces_demande_recuperation	editeur/recuperations	Site (globale)	nouvelle	cahier/2
+pieces_deposees	cabinet/echanges	Lien (société cliente)	nouvelle	cahier/2
+pieces_dossier	cabinet/pieces	Cabinet (société du cabinet)	nouvelle	cahier/2
+pieces_fiche_stock	etablissement/produits	Établissement	nouvelle	cahier/2
+pieces_fournisseur	etablissement/factures-d-achat	Établissement	à changer	cahier/2
+pieces_internes	societe/ecritures	Société	nouvelle	plan : comptabilite.md:30
+pieces_jointes_cabinet	réunie (pieces_deposees)	Cabinet (société du cabinet)	nouvelle	cahier/2
+pieces_jointes_fournisseurs	societe/fournisseurs	Société	nouvelle	cahier/2
+pieces_paie	societe/remunerations	Société	nouvelle	cahier/2
+pieces_preuve_operation	réunie (pieces_fiche_stock)	Établissement	nouvelle	plan : territoires-et-ventes-hors-de-france.md:96
+pieces_rachat	etablissement/livre-de-police	Établissement	nouvelle	cahier/2
+pieces_verification	societe/verification	Société	existe	cahier/2
+place_documents	societe/abonnement	Société	nouvelle	règles : vitesse-et-tables-de-totaux.md:97 place-des-documents.md:16 tables-de-la-base.md:226
+plaquettes	cabinet/conseil-et-is	Cabinet (société du cabinet)	nouvelle	cahier/2
+points_en_suspens	cabinet/controles	Cabinet (société du cabinet)	nouvelle	cahier/2
+postes_reconnus	etablissement/postes-reconnus	Établissement	à changer	cahier/2
+preferences_tableau_de_bord	réunie (users)	Société	à changer	cahier/2
+preparations_modele_repete	etablissement/factures	Établissement	nouvelle	plan : documents-de-vente.md:119
+presentations_livre	etablissement/livre-de-police	Établissement	nouvelle	cahier/2
+preuves_operation	etablissement/factures	Établissement	à changer	cahier/2
+prix_de_vente	etablissement/produits	Établissement	nouvelle	plan : catalogue.md:54
+produits	etablissement/produits	Établissement	à changer	cahier/2
+propositions_ecriture	réunie (aucune donnée à garder)	Cabinet (société du cabinet)	nouvelle	cahier/2
+prorata_deduction	societe/credit-de-tva-et-prorata	Société	nouvelle	plan : prorata-et-credit-de-tva.md:18
+qualites_membres_cabinet	cabinet/membres-et-equipes	Société	nouvelle	plan : equipe-du-cabinet.md:23
+questions_dossier	cabinet/echanges	Cabinet (société du cabinet)	nouvelle	cahier/2
+questions_dossier_declaration	réunie (questions_dossier)	Lien (société cliente)	nouvelle	cahier/2
+questions_pieces	cabinet/ventes-et-achats	Lien (société cliente)	nouvelle	cahier/2
+quotes_parts	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+rachats	etablissement/livre-de-police	Établissement	nouvelle	cahier/2
+rapprochements_bancaires	societe/banque	Cabinet (société du cabinet)	nouvelle	cahier/2
+recuperations_propriete	editeur/recuperations	Société	nouvelle	cahier/2
+recus_paiement	etablissement/paiements	Établissement	existe	cahier/2
+referentiel_autorisations_cabinet	réunie (referentiel_autorisations_etablissement)	Site (globale)	nouvelle	cahier/2
+referentiel_autorisations_etablissement	etablissement/equipe-de-l-etablissement	Site (globale)	à changer	cahier/2
+referentiel_autorisations_societe	réunie (referentiel_autorisations_etablissement)	Site (globale)	à changer	cahier/2
+referentiel_partages_dossier	réunie (referentiel_autorisations_etablissement)	Site (globale)	nouvelle	cahier/2
+regimes_tva_societe	societe/parametres-fiscaux	Société	nouvelle	cahier/2
+registre.archives	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.cache	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.cache_locks	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.copies	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.failed_jobs	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.job_batches	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.jobs	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.liens	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.messages_recus	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.modeles	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registre.temoins	retirée	Autre base (supprimée, cahier/2, 0-tables-supprimees.md)	existe	migration existante (database/migrations-registre)
+registres_juridiques	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+reglages_abonnement	societe/fonctions-et-options	Société	nouvelle	règles : abonnements-formules.md:55 tables-de-la-base.md:226
+reglages_cabinet	cabinet/methodes-du-cabinet	Société	nouvelle	plan : equipe-du-cabinet.md:51
+reglages_dates	etablissement/reglages-de-la-caisse	Établissement	nouvelle	plan : caisse-et-clotures.md:26
+reglages_missions_societe	societe/associes-et-dividendes	Société	nouvelle	cahier/2
+regles_affectation	cabinet/methodes-du-cabinet	Cabinet (société du cabinet)	nouvelle	cahier/2
+regularisations_detaxe	réunie (bordereaux_detaxe)	Établissement	nouvelle	plan : territoires-et-ventes-hors-de-france.md:106
+relances_factures_editeur	editeur/abonnements	Société	nouvelle	cahier/2
+releves_bancaires	societe/banque	Cabinet (société du cabinet)	nouvelle	cahier/2
+remboursements_commissions	editeur/abonnements	Société	nouvelle	plan : commission-paiement-en-ligne.md:30
+remboursements_credit_tva	societe/credit-de-tva-et-prorata	Société	nouvelle	cahier/2
+remboursements_signales	etablissement/paiement-en-ligne	Établissement	nouvelle	cahier/2
+reponses_des_devis	réunie (liens_des_devis)	Établissement	existe	cahier/2
+reprises_totaux	etablissement/tableau-de-bord	Établissement	nouvelle	plan : vitesse-et-tables-de-totaux.md:19
+reprises_totaux_societe	etablissement/tableau-de-bord	Société	nouvelle	plan : vitesse-et-tables-de-totaux.md:18
+revenus_foyer	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+revisions_cycle	cabinet/controles	Cabinet (société du cabinet)	nouvelle	cahier/2
+rib_fournisseurs	societe/fournisseurs	Société	nouvelle	cahier/2
+salaries	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+sejours	etablissement/sejours-en-cours	Établissement	nouvelle	plan : hebergement-chantiers-location.md:54
+sequences_documents	etablissement/factures	Établissement	existe	cahier/2
+series_factures_editeur	editeur/abonnements	Société	nouvelle	cahier/2
+services	etablissement/services	Établissement	à changer	cahier/2
+sessions	technique (acces/connexion)	Technique	existe	cahier/2
+sessions_editeur	editeur/connexion	Technique	nouvelle	cahier/2
+signatures_electroniques	retirée	Cabinet (société du cabinet)	nouvelle	cahier/2
+sirets_etablissements	societe/etablissements	Société	existe	cahier/2
+site_de_la_base	retirée	Supprimée (cahier/2, 0-tables-supprimees.md)	existe	migration existante
+societes	societe/identite	Racine	à changer	cahier/2
+soldes_comptes_dossier_jour	réunie (soldes_comptes_jour)	Cabinet (société du cabinet)	nouvelle	règles : vitesse-et-tables-de-totaux.md:42 vitesse-et-tables-de-totaux.md:70
+soldes_comptes_jour	societe/ecritures	Établissement	nouvelle	règles : isolation-cabinets.md:30 vitesse-et-tables-de-totaux.md:42 vitesse-et-tables-de-totaux.md:69 vitesse-et-tables-de-totaux.md:76
+sous_traitants_ulterieurs	site-public/sous-traitance	Site (globale)	nouvelle	cahier/2
+suivis_pieces_cabinet	cabinet/ventes-et-achats	Lien et établissement (société cliente)	nouvelle	cahier/2
+suspensions_societe	editeur/societes	Société	nouvelle	cahier/2
+taches_dossier	cabinet/echeancier	Cabinet (société du cabinet)	nouvelle	cahier/2
+tarifs_abonnement	editeur/abonnements	Site (globale)	nouvelle	règles : abonnements-formules.md:55 tables-de-la-base.md:226
+tarifs_fonctions	réunie (tarifs_abonnement)	Site (globale)	nouvelle	règles : abonnements-formules.md:55 tables-de-la-base.md:226
+tarifs_propres	editeur/societes	Société	nouvelle	règles : abonnements-formules.md:55 tables-de-la-base.md:226
+tarifs_taxe_sejour	etablissement/taxe-de-sejour	Établissement	nouvelle	plan : hebergement-chantiers-location.md:24
+taux_avoirs_fournisseur	réunie (taux_factures_achat)	Établissement	à changer	cahier/2
+taux_factures_achat	etablissement/factures-d-achat	Établissement	à changer	cahier/2
+taux_tva_territoires	societe/parametres-fiscaux	Site (globale)	nouvelle	cahier/2
+taxe_de_sejour_du_site	etablissement/taxe-de-sejour	Site	nouvelle	plan : hebergement-chantiers-location.md:26
+telechargements_documents	etablissement/telecharger-les-documents	Société	à changer	cahier/2
+temps_passes	cabinet/mon-temps	Cabinet (société du cabinet)	nouvelle	cahier/2
+tetes_journal_audit	commun/emails-audit-et-fichiers	Société	existe	cahier/2
+tetes_journal_editeur	editeur/journal-de-l-editeur	Site (globale)	nouvelle	cahier/2
+tetes_registre_fiscal	etablissement/caisse-securisee	Établissement	existe	cahier/2
+tickets_bordereau_detaxe	etablissement/factures	Établissement	nouvelle	plan : territoires-et-ventes-hors-de-france.md:103
+tiers_dossier	societe/comptabilite	Cabinet (société du cabinet)	nouvelle	cahier/2
+totaux_a_encaisser	etablissement/paiements	Établissement	nouvelle	règles : comptabilite-cloture-banque-et-tresorerie.md:50 isolation-cabinets.md:40 isolation-espace-de-la-societe.md:42 isolation-espace-de-la-societe.md:73 vitesse-et-tables-de-totaux.md:34 vitesse-et-tables-de-totaux.md:42 vitesse-et-tables-de-totaux.md:94
+totaux_a_payer	etablissement/factures-d-achat	Établissement	nouvelle	règles : comptabilite-cloture-banque-et-tresorerie.md:50 isolation-espace-de-la-societe.md:73 prix-et-tva-des-achats.md:22
+totaux_achats_jour	etablissement/factures-d-achat	Établissement	nouvelle	règles : vitesse-et-tables-de-totaux.md:28 vitesse-et-tables-de-totaux.md:50 vitesse-et-tables-de-totaux.md:94
+totaux_ajustements_stock_jour	etablissement/produits	Établissement	nouvelle	cahier/2
+totaux_avoirs_ouverts	etablissement/avoirs	Établissement	nouvelle	règles : vitesse-et-tables-de-totaux.md:35 vitesse-et-tables-de-totaux.md:94
+totaux_clients_jour	etablissement/factures	Établissement	nouvelle	règles : catalogue.md:83 vitesse-et-tables-de-totaux.md:27 vitesse-et-tables-de-totaux.md:94
+totaux_depots_jour	societe/stock-et-occasions	Établissement	nouvelle	règles : vitesse-et-tables-de-totaux.md:33 vitesse-et-tables-de-totaux.md:95
+totaux_encaissements_jour	etablissement/paiements	Établissement	nouvelle	règles : vitesse-et-tables-de-totaux.md:26 vitesse-et-tables-de-totaux.md:50 vitesse-et-tables-de-totaux.md:83 vitesse-et-tables-de-totaux.md:94
+totaux_factures_jour	societe/fonctions-et-options	Établissement (ou Société pour une facture reçue « À attribuer »)	nouvelle	plan : vitesse-et-tables-de-totaux.md:18
+totaux_paie_mois	societe/remunerations	Société	nouvelle	cahier/2
+totaux_pieces_jour	etablissement/factures-d-achat	Établissement	nouvelle	règles : comptabilite.md:23 isolation-cabinets.md:34 isolation-espace-de-la-societe.md:42 vitesse-et-tables-de-totaux.md:37 vitesse-et-tables-de-totaux.md:51
+totaux_produits_jour	etablissement/factures	Établissement	nouvelle	règles : achats-et-stock.md:113 vitesse-et-tables-de-totaux.md:27 vitesse-et-tables-de-totaux.md:94
+totaux_stock_jour	etablissement/produits	Établissement	nouvelle	règles : vitesse-et-tables-de-totaux.md:30 vitesse-et-tables-de-totaux.md:50 vitesse-et-tables-de-totaux.md:59 vitesse-et-tables-de-totaux.md:94 vitesse-et-tables-de-totaux.md:95
+totaux_temps_jour	cabinet/mon-temps	Cabinet (société du cabinet)	nouvelle	règles : vitesse-et-tables-de-totaux.md:18 vitesse-et-tables-de-totaux.md:39 vitesse-et-tables-de-totaux.md:42
+totaux_ventes_jour	etablissement/factures	Établissement	nouvelle	règles : administration-de-l-editeur.md:69 tableau-de-bord.md:79 vitesse-et-tables-de-totaux.md:22 vitesse-et-tables-de-totaux.md:94 vitesse-et-tables-de-totaux.md:96
+totaux_ventes_taux_jour	etablissement/factures	Établissement	nouvelle	règles : vitesse-et-tables-de-totaux.md:24 vitesse-et-tables-de-totaux.md:50 vitesse-et-tables-de-totaux.md:94 vitesse-et-tables-de-totaux.md:95
+traces_audit	commun/emails-audit-et-fichiers	Société	à changer	cahier/2
+traces_evenements	etablissement/caisse-securisee	Établissement	existe	cahier/2
+trajets	societe/charges	Société	nouvelle	plan : charges-et-tva.md:52
+transmissions_edi	cabinet/echeancier	Cabinet (société du cabinet)	nouvelle	cahier/2
+transmissions_pdp	societe/facture-electronique	Établissement	à changer	cahier/2
+transmissions_propriete	societe/comptes	Société	à changer	cahier/2
+travaux_conseil	cabinet/conseil-et-is	Cabinet (société du cabinet)	nouvelle	cahier/2
+travaux_inventaire	societe/cloture-de-l-exercice	Cabinet (société du cabinet)	nouvelle	cahier/2
+tva_collectee_des_cadeaux	societe/charges	Société	nouvelle	plan : charges-et-tva.md:73
+types_de_charge_de_la_societe	societe/charges	Société	existe	cahier/2
+types_de_charge_piliqi	societe/charges	Site	nouvelle	plan : comptabilite.md:49
+unites_produits	etablissement/produits	Établissement	nouvelle	cahier/2
+users	societe/comptes	Société	à changer	cahier/2
+valeurs_declaration	societe/declaration-ca3	Cabinet (société du cabinet)	nouvelle	cahier/2
+variables_paie	cabinet/echanges	Lien (société cliente)	nouvelle	cahier/2
+vehicules_personnels	societe/charges	Société	nouvelle	plan : charges-et-tva.md:51
+verifications_societe	societe/verification	Société	existe	cahier/2
+versements_prestataire	etablissement/paiement-en-ligne	Établissement	nouvelle	cahier/2
+versions_des_regles	commun/veille-et-mises-a-jour	Site (globale)	nouvelle	cahier/2
+vigilances_lcbft	cabinet/identification-du-client	Cabinet (société du cabinet)	nouvelle	cahier/2
+violations_editeur	editeur/violations-et-demandes	Site (globale)	nouvelle	cahier/2
+violations_signalees	societe/donnees-personnelles	Société	nouvelle	cahier/2
+visas_detaxe	réunie (bordereaux_detaxe)	Établissement	à changer	cahier/2
+visas_revision	cabinet/controles	Cabinet (société du cabinet)	nouvelle	cahier/2

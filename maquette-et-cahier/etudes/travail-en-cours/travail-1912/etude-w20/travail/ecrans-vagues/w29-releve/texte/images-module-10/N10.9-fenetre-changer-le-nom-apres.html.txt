@@ -1,0 +1,52 @@
+Nom changé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Profil de N. Roux après le changement de nom : le nom « Nadia Roux » dans l'en-tête, la carte « Votre compte » et le champ, bandeau de réussite (connexion-et-securite.md l. 53).
+Ajout · « Un changement de nom ne réécrit aucun document déjà émis. » dit au bandeau comme sous le champ (connexion-et-securite.md l. 53).
+P PILIQI Établissement
+Rechercher Ctrl K
+NR Nadia Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Votre nom est changé. Un changement de nom ne réécrit aucun document déjà émis.
+Votre profil
+Vendeur · Montreuil · Croix-de-Chavaux
+Votre compte
+NR
+Nadia Roux
+Vendeur
+Votre identifiant de connexion 61 847 302
+Dernière connexion 03/12/2027 à 18:05
+Votre nom
+Nom
+[CHAMP Nadia Roux]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail de contact (facultative)
+Adresse e-mail de contact (facultative)
+[CHAMP ]
+Un simple contact : elle ne sert ni à vous connecter, ni à retrouver votre accès, que vous redonne la personne qui gère votre compte.
+Enregistrer
+Mot de passe
+Votre mot de passe est encore votre identifiant : toute personne qui le connaît peut se connecter à votre place. Choisissez-en un à vous ci-dessous.
+Votre mot de passe Encore votre identifiant.
+Changer le mot de passe
+Double authentification
+Double authentification : non activée Proposée à tout compte. Elle est exigée pour donner l'accord sur une déclaration de TVA et pour gérer le lien avec un cabinet.
+Mettre en service
+Mes véhicules
+Peugeot 208
+Actif
+Type Automobile
+Puissance administrative 5 CV
+Motorisation Non électrique
+Immatriculation GE-418-KT
+Carte grise carte-grise-208.pdf
+Déposée le 03/12/2027. Elle est exigée pour valider un trajet et se joint à chacun d'eux.
+Remplacer

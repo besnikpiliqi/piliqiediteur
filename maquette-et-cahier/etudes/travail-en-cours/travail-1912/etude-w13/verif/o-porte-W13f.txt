@@ -1,0 +1,13 @@
+W13f : 3 pages ; 0 problèmes ; 4 avertissements ; base f6f8bcbb ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 0, filtre-couleur 0, identifiants 23, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W13)
+  à relire capture : 6 alerte(s) hors contraste (non bloquantes, comme porte W) : images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html (W13f-2) : [light 1280] texte coupé ? SMALL:335>210 | B:201>192 | fi-ta:874>872 / [light 390] texte coupé ? fi-ta:312>310 / [light 390] élément hors de l'écran : pg-t | THEAD | TR / [dark 1280] texte coupé ? SM…
+  à relire repère « Paiement 02/12/2027 Paiement en ligne 177,06 € PS-7Q2F-0A91 REC-MTR-00671 » absent de l’écran (consignes l. 482) : images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html (W13f-2)
+  à relire données fixes : 1 ligne(s) « États illustratifs du lot W13 » ajoutée(s) à la fin
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W13) : maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (2313), maquette-et-cahier/maquette/ (1)
+  Ce que la porte ne vérifie pas (phrases des consignes lues sans vérification possible) :
+  hors porte l. 479 : Compte : H. Perrin, Responsable de l'établissement Montreuil · Croix-de-Chavaux (SAS Mobile Express), comme la page de … [compte, scène ou données : la porte ne les vérifie pas] · images-module-23-E23.1-fiche-facture-trop-percu.html
+  hors porte l. 480 : Scène : le lien de paiement de FAC-MTR-2027-000394 est ouvert le 02/12/2027 à 14:01 pour 295,10 € ; à 14:03, H. Perrin … [compte, scène ou données : la porte ne les vérifie pas] · images-module-23-E23.1-fiche-facture-trop-percu.html
+  hors porte l. 481 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · images-module-23-E23.1-fiche-facture-trop-percu.html
+  hors porte l. 482 : « Paiements reçus », ligne « Paiement 02/12/2027 Paiement en ligne 177,06 € PS-7Q2F-0A91 REC-MTR-00671 » : sous le mont… [montant imputé] · images-module-23-E23.1-fiche-facture-trop-percu.html
+  hors porte l. 484 : Bloc nouveau « Trop-perçu », sous « Paiements reçus », dans l'aspect d'une carte d'information de la page : [l'aspect d'information] · images-module-23-E23.1-fiche-facture-trop-percu.html
+  hors porte l. 487 : bouton « Rembourser » (secondaire). [secondaire] · images-module-23-E23.1-fiche-facture-trop-percu.html
+  hors porte l. 489 : « Envois » : la rangée « 27/11/2027 à 14:05 Reçu de paiement … » devient « 02/12/2027 à 14:03 Reçu de paiement … » (mêm… [destinataire état] · images-module-23-E23.1-fiche-facture-trop-percu.html

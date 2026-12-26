@@ -1,0 +1,153 @@
+Balayage indépendant du relevé : 4805 pages HTML lues (hors depart-*)
+
+== menu : 184 page(s) ; A 135, API-refusée 1, B-avec-W29 36, C-avec-W29 2, figée 2, retirée 8
+  -- API-refusée
+     images-module-22/N22.2-api-et-webhooks-etablissement-webhooks.html : page de l’API refusée, lot à part (questions.md Q2) ; Propriétaire · SAS Mobile Express
+  -- B-avec-W29
+     images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-compte-branche.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-compte-coupe.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-compte-en-erreur.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-compte-non-branche.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-compte-poste-reconnu.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-compte-societe-suspendue.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.1-versements.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.2-notifications-vide.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.2-notifications.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.6-fenetre-changer-le-secret.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.6-fenetre-couper-le-compte.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-1d/images-module-23-N23.6-fenetre-double-authentification.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-a-reconnecter.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-branche.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-coupe-d-office.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-coupe.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-debranche.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-en-attente-de-verification.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-en-erreur.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-non-branche.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-poste-reconnu.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-compte-societe-suspendue.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.1-versements.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.2-notifications-vide.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.2-notifications.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.6-fenetre-brancher-le-compte.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.6-fenetre-changer-le-secret.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.6-fenetre-couper-le-compte.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.6-fenetre-double-authentification.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+     images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html : vague B (W29, W30-lot1) ; Propriétaire · SAS Mobile Express
+  -- C-avec-W29
+     images-module-1d/images-module-09-exemples-X9.4-facture-recue-honoraires.html : vague C (W28, W29) ; Propriétaire · SAS Mobile Express
+     images-module-09-exemples/X9.4-facture-recue-honoraires.html : vague C (W28, W29) ; Propriétaire · SAS Mobile Express
+  -- figée
+     images-remises-p1-p2/B-autorisations-vendeur-occasion.html : variante figée de W29d ; Propriétaire · SAS Mobile Express
+     images-module-23/E23.9-a-faire-etablissement-proprietaire.html : variante figée de W29i ; Propriétaire · SAS Mobile Express
+  -- retirée
+     images-module-1/B-cocher-je-vends.html : page retirée par W29 ; Propriétaire · SAS Maison Ferrand
+     images-module-1/C2-refus-mot-de-passe.html : page retirée par W29 ; Propriétaire · SAS Maison Ferrand
+     images-module-1d/images-remises-p1-p2-B-cocher-je-vends.html : page retirée par W29 ; Propriétaire · SAS Maison Ferrand
+     images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte.html : page retirée par W29 ; Propriétaire · SAS Maison Ferrand
+     images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe.html : page retirée par W29 ; Propriétaire · SAS Maison Ferrand
+     images-remises-p1-p2/B-cocher-je-vends.html : page retirée par W29 ; Propriétaire · SAS Maison Ferrand
+     images-remises-p1-p2/C1-refus-caisse-ouverte.html : page retirée par W29 ; Propriétaire · SAS Maison Ferrand
+     images-remises-p1-p2/C2-refus-mot-de-passe.html : page retirée par W29 ; Propriétaire · SAS Maison Ferrand
+== case : 218 page(s) ; A 129, B-avec-W29 37, C-avec-W29 8, figée 25, retirée 16, retirée-W28 3
+  -- B-avec-W29
+     images-module-24/E24.5-creation-derniere-etape-apres-la-validation.html : vague B (W29, carte)
+     site-public/SP2-ce-que-fait-piliqi.html : vague B (carte, W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-branche.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-coupe.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-en-erreur.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-non-branche.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-poste-reconnu.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-compte-societe-suspendue.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.1-versements.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.2-notifications-vide.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.2-notifications.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.6-fenetre-brancher-le-compte.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.6-fenetre-brancher-titulaire-refuse.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.6-fenetre-changer-le-secret.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.6-fenetre-couper-le-compte.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-23-N23.6-fenetre-double-authentification.html : vague B (W29, W30-lot1)
+     images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html : vague B (W29, carte)
+     images-module-23/N23.1-compte-a-reconnecter.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-compte-branche.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-compte-coupe-d-office.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-compte-coupe.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-compte-en-attente-de-verification.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-compte-en-erreur.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-compte-non-branche.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-compte-poste-reconnu.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-compte-societe-suspendue.html : vague B (W29, W30-lot1)
+     images-module-23/N23.1-versements.html : vague B (W29, W30-lot1)
+     images-module-23/N23.2-notifications-vide.html : vague B (W29, W30-lot1)
+     images-module-23/N23.2-notifications.html : vague B (W29, W30-lot1)
+     images-module-23/N23.6-fenetre-brancher-le-compte.html : vague B (W29, W30-lot1)
+     images-module-23/N23.6-fenetre-brancher-titulaire-refuse.html : vague B (W29, W30-lot1)
+     images-module-23/N23.6-fenetre-changer-le-secret.html : vague B (W29, W30-lot1)
+     images-module-23/N23.6-fenetre-couper-le-compte.html : vague B (W29, W30-lot1)
+     images-module-23/N23.6-fenetre-double-authentification.html : vague B (W29, W30-lot1)
+  -- C-avec-W29
+     images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html : vague C (W28, W29, W30-lot2)
+     images-module-1d/images-module-04-E4.3-fiche-client-reprendre-l-identite.html : vague C (W28, W29)
+     images-module-1d/images-module-09-exemples-X9.4-facture-recue-honoraires.html : vague C (W28, W29)
+     images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html : vague C (W28, W29, W30-lot2)
+     images-module-1d/images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre.html : vague C (W28, W29, W30-lot2)
+     images-module-17/N17.5-honoraires-emettre-une-facture.html : vague C (W28, W29, W30-lot2)
+     images-module-17/N17.5-honoraires-lecture-sans-droit-de-vendre.html : vague C (W28, W29, W30-lot2)
+     images-module-09-exemples/X9.4-facture-recue-honoraires.html : vague C (W28, W29)
+  -- figée
+     images-module-12/E12.6-limites-occasion.html : variante figée de W29c
+     images-module-2/T1-transmission-proposition.html : variante figée de W29f
+     images-module-2/T2-transmission-refus.html : variante figée de W29f
+     images-module-2/T3-transmission-acceptee.html : variante figée de W29f
+     images-module-2/T5-transmission-adresse-changee.html : variante figée de W29f
+     images-module-2/T5-transmission-adresse-prise.html : variante figée de W29f
+     images-module-2/T5-transmission-mot-de-passe.html : variante figée de W29f
+     images-module-2/T6-transmission-mot-de-passe-identifiant.html : variante figée de W29f
+     images-module-2/T7-transmission-caisse-ouverte.html : variante figée de W29f
+     images-module-1/A-creation-bulle.html : variante figée de W29c
+     images-module-1/A-creation-etape-1.html : variante figée de W29c
+     images-module-1/A-creation-etape-4.html : variante figée de W29c
+     images-module-1/A-creation-guyane.html : variante figée de W29c
+     images-module-1/A-creation.html : variante figée de W29c
+     images-module-1/A-modification-decocher-occasion.html : variante figée de W29c
+     images-module-1/A-modification-decocher-revente.html : variante figée de W29c
+     images-module-1/A-modification.html : variante figée de W29c
+     images-module-1/C3-refus-activite-utilisee.html : variante figée de W29c
+     images-module-1/C4-refus-occasion-sans-revente.html : variante figée de W29c
+     images-module-24/E24.5-creation-derniere-etape-avant-la-validation.html : variante figée de W29c
+     images-remises-p1-p2/A-creation-bulle.html : variante figée de W29c
+     images-remises-p1-p2/A-creation-etape-1.html : variante figée de W29c
+     images-remises-p1-p2/A-creation-etape-4.html : variante figée de W29c
+     images-remises-p1-p2/A-creation.html : variante figée de W29c
+     images-remises-p1-p2/C4-refus-occasion-sans-revente.html : variante figée de W29c
+  -- retirée
+     images-module-2/L2-lien-vente-mot-de-passe.html : page retirée par W29
+     images-module-2/L2-lien-vente.html : page retirée par W29
+     images-module-1/A-creation-etape-3.html : page retirée par W29
+     images-module-1/B-cocher-je-vends.html : page retirée par W29
+     images-module-1/C1-refus-caisse-ouverte.html : page retirée par W29
+     images-module-1/C2-refus-mot-de-passe.html : page retirée par W29
+     images-module-1d/images-module-1-A-creation-etape-3.html : page retirée par W29
+     images-module-1d/images-remises-p1-p2-A-creation-etape-3.html : page retirée par W29
+     images-module-1d/images-remises-p1-p2-B-cocher-je-vends.html : page retirée par W29
+     images-module-1d/images-remises-p1-p2-C1-refus-caisse-ouverte.html : page retirée par W29
+     images-module-1d/images-remises-p1-p2-C2-refus-mot-de-passe.html : page retirée par W29
+     images-module-22/N22.3-creer-un-jeton-proprietaire-sans-vente.html : page retirée par W29
+     images-remises-p1-p2/A-creation-etape-3.html : page retirée par W29
+     images-remises-p1-p2/B-cocher-je-vends.html : page retirée par W29
+     images-remises-p1-p2/C1-refus-caisse-ouverte.html : page retirée par W29
+     images-remises-p1-p2/C2-refus-mot-de-passe.html : page retirée par W29
+  -- retirée-W28
+     images-module-2c/PR6-postes-reconnus-etablissement-cabinet.html : page retirée par W28
+     images-module-1d/images-module-2c-PR6-postes-reconnus-etablissement-cabinet.html : page retirée par W28
+     images-module-1d/images-remises-p1-p2-PR6-postes-reconnus-etablissement-cabinet.html : page retirée par W28
+== pages avec « Ventes » sans « Caisse » en tête et sans compte lisible : 0

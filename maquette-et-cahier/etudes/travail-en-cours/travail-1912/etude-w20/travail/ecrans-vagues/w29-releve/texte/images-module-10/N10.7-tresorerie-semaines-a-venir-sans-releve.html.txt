@@ -1,0 +1,33 @@
+Trésorerie, semaines à venir (sans relevé)
+Annotation de maquette · ne se code pas
+Nouvel écran · onglet “Semaines à venir” de la “Trésorerie” de SAS Mobile Express ; état “vide”
+Ajout · nouvel écran : onglet « Semaines à venir » de la « Trésorerie » de SAS Mobile Express ; état « vide » ; à 390 px : une carte par semaine (Z160, Z165 ou Z167 du plan W) (comptabilite.md l. 106 ; donnees-fixes l. 178, précisée par la ligne proposée K23 ; QM139 a ; QM147 a)
+Ajout · l'onglet « Semaines à venir », que ce plan ajoute à la page de départ (E10.4), est ouvert (Z161 du plan W) (comptabilite.md l. 106 ; donnees-fixes l. 178, précisée par la ligne proposée K23 ; QM139 a ; QM147 a)
+Retiré · « Banque » ; « Caisses » ; « Cartes en cours » ; « Sorties connues sous 45 jours » ; « À encaisser et à payer » ; « Les échéances que PILIQI connaît » → (le contenu de l'onglet « Aujourd'hui » (Z162 du plan W)) (comptabilite.md l. 106 ; donnees-fixes l. 178, précisée par la ligne proposée K23 ; QM139 a ; QM147 a)
+Ajout · textes de cet état : « Semaines à venir » ; « Importez un relevé pour voir les semaines à venir. » ; « Importer un relevé » (Z163 du plan W) (comptabilite.md l. 106 ; donnees-fixes l. 178, précisée par la ligne proposée K23 ; QM139 a ; QM147 a)
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Finances
+Trésorerie
+Trésorerie
+Ce que la société a, ce qu'elle doit encaisser et payer, et les grosses sorties à venir.
+Aujourd'hui
+Semaines à venir
+Semaines à venir
+Importez un relevé pour voir les semaines à venir.
+Importer un relevé
+En clair Les montants viennent des relevés que la société importe et des documents de ses établissements, lus dans leurs tables de totaux.

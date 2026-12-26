@@ -1,0 +1,511 @@
+{
+  "lot": "W28",
+  "objet": "Ce dont un cabinet d'expertise comptable a besoin dans PILIQI : seuls les écrans qui lui vont, jamais de caisse",
+  "portee": "Établissements, espace de la société et espace du cabinet d'une société de type « Cabinet d'expertise comptable ». Ce que le cabinet lit chez ses clients dans un dossier ne change pas.",
+  "fonctions": [
+    {
+      "fonction": "Caisse au comptoir (caisse, caisse personnelle, fond de caisse, comptage, vente en attente, tables, impression du ticket)",
+      "decision": "ne pas proposer",
+      "comment": "Ni entrée « Caisse », ni caisse personnelle, ni fond, ni comptage dans un établissement du cabinet ; la base refuse toute caisse dans un établissement d'une société de type cabinet ; jamais proposée à la validation ni dans les réglages (décision de l'éditeur). Ni la case « Caisse au comptoir » du lot W27, ni l'« À faire » « n'a pas de caisse », ni « Activer la caisse » ne se montrent à un cabinet.",
+      "regles": [
+        "caisse-et-clotures.md:17",
+        "caisse-et-clotures.md:18",
+        "activites-et-limites.md:37",
+        "cabinets.md:24",
+        "inscription-et-verification.md:67"
+      ],
+      "loi": "Aucune loi n'impose une caisse de comptoir ; CGI, art. 286, I, 3° bis, n'impose que la sécurisation de la fonction d'encaissement (BOI-TVA-DECLA-30-10-30, § 40)."
+    },
+    {
+      "fonction": "« Les caisses » (relevés), dans l'établissement et dans l'espace de la société",
+      "decision": "ne pas proposer",
+      "comment": "Sans caisse, il n'y a pas de relevé : l'entrée disparaît des deux menus (REF-13 et REF-14).",
+      "regles": [
+        "ecrans.md:101",
+        "ecrans.md:102"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Réglages de la caisse",
+      "decision": "ne pas proposer",
+      "comment": "Entrée retirée du menu de l'établissement du cabinet.",
+      "regles": [
+        "caisse-et-clotures.md:17"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Tickets et ticket transformé en facture",
+      "decision": "ne pas proposer",
+      "comment": "Une mission se facture toujours : la facture d'honoraires est une facture ordinaire de la série FAC ; la base refuse un ticket dans un établissement du cabinet.",
+      "regles": [
+        "production-comptable-du-cabinet.md:29",
+        "caisse-et-clotures.md:17"
+      ],
+      "loi": "Une prestation à un professionnel donne lieu à facture (CGI, art. 289, I)."
+    },
+    {
+      "fonction": "Registre sécurisé et clôtures (« Caisse sécurisée », « Clôtures de caisse »)",
+      "decision": "adapter",
+      "comment": "Garder le registre signé (factures, avoirs, paiements, événements) et les clôtures automatiques du jour, du mois et de l'année, en lecture, sans comptage, sans clôture à la main ni ticket Z à imprimer, sous le nom que le lot W27 donne à un établissement sans caisse.",
+      "regles": [
+        "caisse-et-clotures.md:17",
+        "inscription-et-verification.md:72"
+      ],
+      "loi": "CGI, art. 286, I, 3° bis ; BOI-TVA-DECLA-30-10-30, § 10 et 40 : un cabinet qui enregistre le paiement d'un client particulier entre dans le champ, quel que soit le mode de paiement."
+    },
+    {
+      "fonction": "Paiement en espèces",
+      "decision": "adapter",
+      "comment": "Aujourd'hui une espèce exige la caisse personnelle ouverte de qui la note. Recommandé : l'espèce se note sur la facture, comme un chèque, dans la limite légale, et entre dans la clôture automatique du jour, comme le propose le lot W27 pour tout établissement sans caisse (« Hors des caisses ») (question Q1).",
+      "regles": [
+        "caisse-et-clotures.md:119"
+      ],
+      "loi": "CMF, L. 112-6 et D. 112-3 (1 000 € pour un débiteur domicilié en France) ; C. pén., R. 642-3 (refuser des billets ayant cours légal est une contravention, sauf motif légitime)."
+    },
+    {
+      "fonction": "Factures d'honoraires",
+      "decision": "garder",
+      "comment": "Facture ordinaire préremplie par « Honoraires à facturer », avec la mention de l'Ordre, le numéro d'inscription et l'assureur, transmise par la plateforme agréée ; logo et lignes exonérées gardés.",
+      "regles": [
+        "production-comptable-du-cabinet.md:28",
+        "production-comptable-du-cabinet.md:29",
+        "cabinets.md:28"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 18 ; décret n° 2012-432, art. 154 (repris des règles, non relu)."
+    },
+    {
+      "fonction": "Honoraires à facturer et honoraires complémentaires",
+      "decision": "adapter",
+      "comment": "Un honoraire de résultat (honoraire complémentaire lié à la réalisation d'un objectif fixé à l'avance) ne se propose ni ne se facture sur une mission de tenue, de révision ou d'attestation des comptes, ni sur une mission qui fixe l'assiette fiscale ou sociale du client ; un travail en plus, convenu par écrit, reste un honoraire de diligence et se facture toujours. Les règles disent « honoraires complémentaires » sans cette différence.",
+      "regles": [
+        "production-comptable-du-cabinet.md:28",
+        "equipe-du-cabinet.md:67"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 24, 4e alinéa (version en vigueur au 10/01/2022, à relire avant le code)."
+    },
+    {
+      "fonction": "Devis",
+      "decision": "ne pas proposer",
+      "comment": "La lettre de mission du dossier fixe les honoraires par écrit avant la mission ; un devis ferait un second accord. Le médiateur de la consommation d'un client particulier va sur sa lettre de mission (question Q2).",
+      "regles": [
+        "equipe-du-cabinet.md:67",
+        "devis.md:32",
+        "devis.md:36",
+        "abonnements-formules.md:21"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 24, 3e alinéa ; décret n° 2012-432, art. 151 (repris des règles, non relu) ; code de la consommation, L. 616-1."
+    },
+    {
+      "fonction": "Acomptes",
+      "decision": "adapter",
+      "comment": "Un acompte désigne toujours le devis qu'il paie ; sans devis (question Q2), la provision sur honoraires désigne la lettre de mission du dossier, se propose dans « Honoraires à facturer » et donne une facture d'acompte (un reçu d'acompte à un particulier) que la facture de la période déduit.",
+      "regles": [
+        "documents-de-vente.md:109",
+        "activites-et-limites.md:36"
+      ],
+      "loi": "CGI, art. 289, I, 1, c."
+    },
+    {
+      "fonction": "Avoirs",
+      "decision": "garder",
+      "comment": "L'avoir reste en crédit ou se rembourse ; pas de bon d'avoir de comptoir, qui sert à la caisse.",
+      "regles": [
+        "paiements-et-avoirs.md:60"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Paiements et relances",
+      "decision": "garder",
+      "comment": "Une facture impayée se relance comme toute facture ; le prélèvement des honoraires se fait hors de PILIQI et se note ; aucun geste ne lie un accès ou une remise au paiement.",
+      "regles": [
+        "production-comptable-du-cabinet.md:30",
+        "cabinets.md:71"
+      ],
+      "loi": "Décret n° 2012-432, art. 168 (repris des règles, non relu)."
+    },
+    {
+      "fonction": "Factures récurrentes",
+      "decision": "ne pas proposer",
+      "comment": "« Honoraires à facturer » propose déjà le forfait de chaque période depuis la lettre de mission : une facture récurrente facturerait deux fois.",
+      "regles": [
+        "abonnements-formules.md:24",
+        "production-comptable-du-cabinet.md:28"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Débours",
+      "decision": "garder",
+      "comment": "Frais de greffe, d'annonce légale ou de formalité avancés pour le client, refacturés sans TVA.",
+      "regles": [
+        "activites-et-limites.md:37",
+        "prix-et-tva.md:80"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Ventes hors de France",
+      "decision": "garder",
+      "comment": "Pour les services seulement (prestation à un professionnel d'un autre pays de l'Union, autoliquidée par lui) ; jamais de livraison de biens.",
+      "regles": [
+        "activites-et-limites.md:39"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Remise de fidélité, variantes, bon de livraison",
+      "decision": "ne pas proposer",
+      "comment": "Fonctions de la vente d'articles au comptoir, sans objet pour un cabinet.",
+      "regles": [
+        "abonnements-formules.md:24",
+        "catalogue.md:83"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Chantiers",
+      "decision": "ne pas proposer",
+      "comment": "Case d'activité retirée pour un cabinet ; la base la refuse.",
+      "regles": [
+        "activites-et-limites.md:32"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 3e alinéa : activité sans lien avec la profession."
+    },
+    {
+      "fonction": "Location",
+      "decision": "ne pas proposer",
+      "comment": "Case d'activité retirée ; les dépôts de garantie feraient garder au cabinet des fonds pour un tiers.",
+      "regles": [
+        "activites-et-limites.md:33"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 3e et 4e alinéas."
+    },
+    {
+      "fonction": "Hébergement",
+      "decision": "ne pas proposer",
+      "comment": "Case d'activité retirée ; la base la refuse.",
+      "regles": [
+        "activites-et-limites.md:31"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 3e alinéa."
+    },
+    {
+      "fonction": "Restauration",
+      "decision": "ne pas proposer",
+      "comment": "Case d'activité retirée ; la base la refuse.",
+      "regles": [
+        "activites-et-limites.md:30"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 3e alinéa."
+    },
+    {
+      "fonction": "Livre de police et objets d'occasion",
+      "decision": "ne pas proposer",
+      "comment": "Case d'activité retirée avec « Revente d'articles », qu'elle exige.",
+      "regles": [
+        "activites-et-limites.md:29"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 3e alinéa."
+    },
+    {
+      "fonction": "Stock et achats de marchandises (produits suivis, factures d'achat, avoirs fournisseur, inventaire, comptage et casse, bon de commande, alertes de stock, quantités proposées)",
+      "decision": "ne pas proposer",
+      "comment": "Un établissement sans « Revente d'articles » ne les a déjà pas ; « Revente d'articles » n'est pas proposée au cabinet (question Q5).",
+      "regles": [
+        "activites-et-limites.md:44",
+        "achats-et-stock.md:21",
+        "emails-audit-fichiers.md:20"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 3e alinéa ; norme sur les activités commerciales agréée par l'arrêté du 12/03/2021 (source seconde)."
+    },
+    {
+      "fonction": "Activités de l'établissement du cabinet (les six cases)",
+      "decision": "ne pas proposer",
+      "comment": "Aucune case : la création d'un établissement du cabinet n'en montre pas, et la base refuse toute activité dans une société de type cabinet (question Q5).",
+      "regles": [
+        "activites-et-limites.md:18",
+        "cabinets.md:24",
+        "inscription-et-verification.md:71"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 3e alinéa : activité commerciale permise seulement à titre accessoire, aux conditions de la norme agréée par l'arrêté du 12/03/2021."
+    },
+    {
+      "fonction": "Catalogue : produits et articles fabriqués",
+      "decision": "ne pas proposer",
+      "comment": "Un cabinet ne fabrique ni ne prépare de bien : ni entrée « Produits », ni autorisation « Articles fabriqués : créer et modifier ».",
+      "regles": [
+        "comptes-et-equipe.md:60",
+        "activites-et-limites.md:35"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Catalogue : services (missions)",
+      "decision": "adapter",
+      "comment": "Les services sont les missions du cabinet ; « Prestation immatérielle » est cochée d'office sur la fiche ; « Honoraires à facturer » choisit le service de chaque ligne.",
+      "regles": [
+        "catalogue.md:57",
+        "catalogue.md:59"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Clients",
+      "decision": "adapter",
+      "comment": "La fiche naît du dossier, depuis sa lettre de mission ; « Nouveau client » propose d'abord « Depuis un dossier », la saisie à la main restant pour un client qui n'est pas sur PILIQI.",
+      "regles": [
+        "cabinets.md:26",
+        "equipe-du-cabinet.md:65"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Fournisseurs (espace de la société)",
+      "decision": "adapter",
+      "comment": "Les fiches servent aux charges et aux factures reçues ; la page ne montre pas les colonnes d'achats validés et d'avoirs fournisseur, toujours vides pour un cabinet.",
+      "regles": [
+        "catalogue.md:89",
+        "activites-et-limites.md:44"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "« Achats et dépenses » (espace de la société)",
+      "decision": "ne pas proposer",
+      "comment": "Un cabinet n'a pas de facture d'achat : l'écran ne serait qu'une copie de « Charges ».",
+      "regles": [
+        "activites-et-limites.md:44",
+        "ecrans.md:102"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Paiement en ligne (lien Stripe)",
+      "decision": "garder",
+      "comment": "Dans la Complète ; ce sont les honoraires du cabinet, jamais les fonds d'un client.",
+      "regles": [
+        "integrations-et-paiement-en-ligne.md:34",
+        "abonnements-formules.md:23"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 4e alinéa (vise les fonds des clients, pas les honoraires)."
+    },
+    {
+      "fonction": "Facture électronique et factures reçues",
+      "decision": "garder",
+      "comment": "Le cabinet émet et reçoit par la plateforme ; « Factures d'achat » réduite à « Reçues » ; une facture de frais s'importe en charge dans l'Étendue et la Complète.",
+      "regles": [
+        "facture-electronique.md:14",
+        "ecrans.md:101"
+      ],
+      "loi": "CGI, art. 289 bis."
+    },
+    {
+      "fonction": "E-reporting",
+      "decision": "garder",
+      "comment": "Paiements des clients particuliers et services hors de France.",
+      "regles": [
+        "inscription-et-verification.md:72"
+      ],
+      "loi": "CGI, art. 290 et 290 A (e-reporting), sans relecture dans ce lot."
+    },
+    {
+      "fonction": "Charges, notes de frais et indemnités kilométriques",
+      "decision": "garder",
+      "comment": "Dans l'Étendue et la Complète ; les indemnités kilométriques servent aux collaborateurs qui vont chez les clients ; le propriétaire valide, faute de comptable lié.",
+      "regles": [
+        "charges-et-tva.md:12",
+        "charges-et-tva.md:17",
+        "comptes-et-equipe.md:59"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "TVA (page TVA, CA3 notée)",
+      "decision": "garder",
+      "comment": "Dans l'Étendue et la Complète ; le cabinet note sa propre CA3, déposée hors de PILIQI.",
+      "regles": [
+        "abonnements-formules.md:22"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Trésorerie et banque",
+      "decision": "adapter",
+      "comment": "Sans caisse, la ligne « espèces des caisses » devient les espèces notées et pas encore remises en banque, ou disparaît selon la question Q1.",
+      "regles": [
+        "comptabilite-cloture-banque-et-tresorerie.md:49"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Comptabilité du cabinet lui-même",
+      "decision": "adapter",
+      "comment": "Le propriétaire seul la tient dans la Complète ; pas de « Tenue par mon cabinet » ; « Tenue hors de PILIQI par mon expert-comptable » se dit « Tenue hors de PILIQI » ; un dossier au SIREN du cabinet est refusé (question Q4).",
+      "regles": [
+        "comptabilite.md:13",
+        "comptabilite.md:15",
+        "comptabilite.md:18",
+        "cabinets.md:41",
+        "cabinets.md:74",
+        "ecrans.md:102"
+      ],
+      "loi": "Ordonnance n° 45-2138, art. 22, 5e alinéa : pas de travaux comptables pour une entreprise où le professionnel a des intérêts substantiels."
+    },
+    {
+      "fonction": "Rémunérations, associés et dividendes",
+      "decision": "garder",
+      "comment": "Le cabinet a des salariés et des associés comme toute société ; il dépose ses pièces de paie et note ses DSN lui-même.",
+      "regles": [
+        "ecrans.md:102"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Équipe de l'établissement et autorisations",
+      "decision": "adapter",
+      "comment": "Propriétaire et membres du cabinet seulement ; la fenêtre ne montre que les autorisations qui ont un objet (clients, factures, avoirs, paiements, relances, services, factures reçues, notes de frais, téléchargements), jamais celles de la caisse, de la vente sans stock, du bon d'avoir, des articles ni des postes reconnus ; rien de précoché.",
+      "regles": [
+        "equipe-du-cabinet.md:15",
+        "activites-et-limites.md:43",
+        "equipe-du-cabinet.md:58"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Vendeurs et « Je vends moi-même ici »",
+      "decision": "adapter",
+      "comment": "Pas de vendeur dans un cabinet ; la case du propriétaire se dit « J'émets les factures d'honoraires ici » et ne donne aucune caisse personnelle ; le tableau des vendeurs ne se montre pas (question Q3).",
+      "regles": [
+        "comptes-et-equipe.md:33",
+        "cabinets.md:25",
+        "tableau-de-bord.md:13"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Postes reconnus",
+      "decision": "ne pas proposer",
+      "comment": "Un poste reconnu ne sert qu'aux comptes dont le mot de passe est l'identifiant ; un membre du cabinet ne s'en sert jamais et le propriétaire a son mot de passe. L'« À faire » de l'écran N25.2 qui en parle contredit la règle et se retire.",
+      "regles": [
+        "connexion-et-securite.md:74",
+        "connexion-et-securite.md:76"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Abonnement : formule et options du cabinet",
+      "decision": "adapter",
+      "comment": "Jamais d'option « Caisses » (lot W27) ; la fenêtre « Changer votre formule et vos options » dit ce que chaque formule apporte à un cabinet ; l'Essentielle ne se propose pas à un cabinet si le devis ne lui est pas proposé (question Q2) ; établissements, comptes (chaque membre) et factures en plus restent.",
+      "regles": [
+        "abonnements-formules.md:19",
+        "abonnements-formules.md:27",
+        "abonnements-formules.md:33",
+        "abonnements-formules.md:37",
+        "abonnements.md:20",
+        "abonnements.md:28",
+        "cabinets.md:97"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Page publique des abonnements et page « Cabinets d'expertise comptable » (SP6)",
+      "decision": "adapter",
+      "comment": "Pages qui ne servent qu'à montrer : SP6 dit en une phrase qu'un cabinet facture ses honoraires sans caisse ; la page des formules dit que l'option « Caisses » ne concerne pas les cabinets.",
+      "regles": [
+        "abonnements-formules.md:27"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Journal d'audit",
+      "decision": "garder",
+      "comment": "Dans l'espace du cabinet, au propriétaire.",
+      "regles": [
+        "emails-audit-fichiers.md:44",
+        "ecrans.md:102"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Données personnelles",
+      "decision": "garder",
+      "comment": "Dans l'espace du cabinet ; dans l'établissement, les demandes des clients particuliers.",
+      "regles": [
+        "donnees-personnelles.md:20"
+      ],
+      "loi": "RGPD, art. 15 à 22."
+    },
+    {
+      "fonction": "Tableau de bord de l'établissement du cabinet (N26.1)",
+      "decision": "adapter",
+      "comment": "Retirer « Panier moyen », la carte « Caisses », le compte des tickets et « Nouveau devis » ; montrer honoraires facturés, encaissé, à encaisser et en retard ; bouton « Nouvelle facture ».",
+      "regles": [
+        "tableau-de-bord.md:17",
+        "tableau-de-bord.md:33"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Chiffres clés et graphiques",
+      "decision": "adapter",
+      "comment": "Seuls ceux des factures (chiffre d'affaires HT par mois, encaissé, à encaisser, meilleurs clients pour qui voit les fiches) ; jamais ceux des tickets, des heures, des produits, du stock ni de la marge ; la rentabilité par dossier reste dans l'espace du cabinet.",
+      "regles": [
+        "tableau-de-bord.md:84",
+        "equipe-du-cabinet.md:43"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "« À faire »",
+      "decision": "adapter",
+      "comment": "Sans entrée de caisse, de stock ni de poste reconnu ; garder factures en retard, brouillons, avoirs non utilisés, facture électronique et vérification ; le bloc « Votre société » de l'accueil du cabinet reste.",
+      "regles": [
+        "tableau-de-bord.md:17",
+        "tableau-de-bord.md:90"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Cloche",
+      "decision": "garder",
+      "comment": "Notifications de l'établissement et du cabinet, sans notification de caisse.",
+      "regles": [
+        "ecrans.md:48"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Téléchargement des documents par période",
+      "decision": "garder",
+      "comment": "Factures, avoirs, paiements, registre et clôtures ; jamais de tickets.",
+      "regles": [
+        "emails-audit-fichiers.md:55"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Export complet et départ",
+      "decision": "garder",
+      "comment": "La réversibilité nomme déjà le cabinet ; dossiers et vigilance suivent leurs propres durées.",
+      "regles": [
+        "outillage.md:76",
+        "donnees-personnelles.md:49"
+      ],
+      "loi": ""
+    },
+    {
+      "fonction": "Lecture de la caisse et du stock d'un client dans un dossier (« Ventes et achats », clôtures, journées de caisse, état du stock, comptages et casses)",
+      "decision": "garder",
+      "comment": "« Jamais de caisse » ne vaut que pour les établissements du cabinet lui-même : ce que le cabinet lit chez ses clients ne change pas (écrans E19.13, N14.2, N19.1 compris).",
+      "regles": [
+        "cabinet-hors-des-etablissements.md:15",
+        "cabinet-hors-des-etablissements.md:18",
+        "isolation-cabinets.md:23"
+      ],
+      "loi": ""
+    }
+  ]
+}

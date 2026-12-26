@@ -1,0 +1,76 @@
+Créer un établissement
+Annotation de maquette · ne se code pas
+Ajout · E12.6 · La création d'un établissement, à l'étape des activités, quand « Objets d'occasion » est cochée : une carte « Limites connues » dit ce que PILIQI ne fait pas dans un établissement qui tient un livre de police, avec les articles de loi (code de commerce, L. 834-1 et L. 834-6) ; le même texte est dans l'aide du livre.
+Ajout · E12.6 · l'établissement du cas est « Boutique Nation » (Paris 12e), l'un des deux établissements du répertoire Sirene que la démonstration propose encore de créer ; un autre texte se lit à la place avec une autre case.
+D15 · R118 · limites connues d'un établissement « Objets d'occasion » (code de commerce, L. 834-1 et L. 834-6) ; une vente de 10 000 € ou plus fait dire, sans bloquer, de vérifier ses obligations contre le blanchiment.
+Données fixes · numéros et codes d'exemple corrigés (code d'activité).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Établissements Créer
+Créer un établissement
+Répertoire Sirene Boutique Nation · BER
+2 Activités Ce qu'il fait
+3 Votre vente Je vends moi-même ici
+4 Récapitulatif Vérifier et créer
+Étape 2 sur 4 Activités Ensuite : Votre vente
+BER
+Boutique Nation
+21 place de la Nation, 75012 Paris · SIRET 005 569 900 00045
+Métropole 47.40Y
+Modifier
+Activités de l'établissement
+i
+Chaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l'établissement.
+Une case ne se décoche plus dès qu'un document de l'établissement en dépend.
+Proposées d'après le code d'activité 47.40Y
+2 cochées
+[CASE cochee] Revente d'articles Stock, achats, inventaire Proposée
+[CASE cochee] Objets d'occasion Livre de police, rachats Avec Revente d'articles
+[CASE] Restauration Sur place ou à emporter
+[CASE] Hébergement Nuitées, taxe de séjour
+[CASE] Chantiers Situations, retenue de garantie
+[CASE] Location Contrats, dépôts de garantie
+Dans tout établissement
+i
+Sans case : services, articles fabriqués ou préparés par l'entreprise (sans stock), devis, acomptes, factures, avoirs, paiements, relances, caisse sécurisée et clôtures, charges, équipe, facture électronique et e-reporting.
+Services Articles fabriqués Devis et factures Caisse et clôtures Charges Facture électronique
+Limites connues · Objets d'occasion
+PILIQI tient le livre de police et calcule la TVA sur la marge ; il ne fait pas, dans cet établissement :
+Le registre des achats, ventes, réceptions et livraisons de qui détient de l'or, de l'argent ou du platine pour sa profession, et ses déclarations à la douane (code de commerce, L. 834-1 et L. 834-6).
+L'or d'investissement et la revente d'or ou de débris de métaux précieux à un affineur.
+La vigilance contre le blanchiment des professions de l'article L. 561-2 du code monétaire et financier (identification, déclaration de soupçon, gel des avoirs) : PILIQI garde l'identité relevée au livre et les documents, sans rien évaluer ni déclarer.
+Les véhicules d'occasion, les armes et munitions, le registre de l'organisateur d'une manifestation (code pénal, 321-7), la vérification d'un IMEI déclaré volé et le certificat qu'un acheteur d'une œuvre d'art ou d'un objet de collection peut demander.
+Une vente de 10 000 € ou plus fait dire, sans bloquer : « Vente de 10 000 € ou plus : vérifiez vos obligations contre le blanchiment (code monétaire et financier, L. 561-2). »
+Étape 2 sur 4
+Retour
+Continuer

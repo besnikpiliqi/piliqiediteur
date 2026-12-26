@@ -1,0 +1,18 @@
+== sequences_documents: origine 10 colonnes, actuel 10
+== factures: origine 99 colonnes, actuel 100
+   NOUVELLE retenue_creditee | | retenue_creditee | bigint | 0 | `factures_retenue_bornee` | part de la retenue éteinte par un avoir, hors `total_credite` (section 9, point 12, option a, essa
+   PUCE (tête) DISPARUE - `factures_auteur` (BEFORE INSERT, `garde_auteur_de_l_etabl
+== lignes_facture: origine 41 colonnes, actuel 41
+== preuves_operation: origine 7 colonnes, actuel 7
+== annulations_preuve_operation: origine 4 colonnes, actuel 4
+== bordereaux_detaxe: origine 7 colonnes, actuel 7
+== tickets_bordereau_detaxe: origine 0 colonnes, actuel 0
+   PUCE (tête) DISPARUE - Absente de parties.json (`factures.donnees-3.md`, point 2)
+== annulations_bordereau_detaxe: origine 5 colonnes, actuel 5
+== visas_detaxe: origine 4 colonnes, actuel 4
+== totaux_ventes_jour: origine 15 colonnes, actuel 15
+   PUCE (tête) DISPARUE - Modèle `TotalVentesJour`, `BelongsToEtablissement`, `$fill
+== totaux_ventes_taux_jour: origine 16 colonnes, actuel 16
+   PUCE (tête) DISPARUE - RLS, droits, modèle (`TotalVentesTauxJour`, `$fillable = [
+== totaux_produits_jour: origine 9 colonnes, actuel 9
+== totaux_clients_jour: origine 7 colonnes, actuel 7

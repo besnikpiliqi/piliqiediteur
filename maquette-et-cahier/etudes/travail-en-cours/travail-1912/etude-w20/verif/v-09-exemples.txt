@@ -1,0 +1,27 @@
+partie 09-exemples · pages construites : 27 (index compris : 28)
+  éléments cliquables contrôlés : 2759 ; décisions : 862 mécaniques, 1809 par règle, 79 par élément, 9 à décider
+  marques : a-decider 9, affichage 193, hors 131, lien 107, lien-exemple 15, lien-partie 2301, manque 3
+  entrées de menu reliées à une autre partie : 2301
+  atteignables depuis index.html : 28 / 28
+  atteignables depuis « Commencer » par les seuls liens des pages : 24 / 27
+
+ERREURS (19) :
+   reliure : X9.1-charge-loyer #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.2-charge-electricite #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.3-charge-telephone #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.4-charge-honoraires #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.5-charge-gazole #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.6-charge-hotel #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.7-charge-fournitures #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.8-facture-recue-sous-traitance #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.8-charge-sous-traitance #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   reliure : X9.10-charge-cadeaux #5 « Tableau de bord » n'est pas un élément « hors » (relancer relier.py)
+   X9.1-charge-loyer #5 « Tableau de bord » : encore à décider
+   X9.2-charge-electricite #5 « Tableau de bord » : encore à décider
+   X9.3-charge-telephone #5 « Tableau de bord » : encore à décider
+   X9.4-charge-honoraires #5 « Tableau de bord » : encore à décider
+   X9.5-charge-gazole #5 « Tableau de bord » : encore à décider
+   X9.6-charge-hotel #5 « Tableau de bord » : encore à décider
+   X9.7-charge-fournitures #5 « Tableau de bord » : encore à décider
+   X9.8-charge-sous-traitance #5 « Tableau de bord » : encore à décider
+   X9.10-charge-cadeaux #5 « Tableau de bord » : encore à décider

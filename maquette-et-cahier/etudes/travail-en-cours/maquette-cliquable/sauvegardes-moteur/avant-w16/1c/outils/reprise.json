@@ -1,0 +1,1978 @@
+{
+ "images-module-2-P10-profil-expert-comptable|20": {
+  "lib": "Enregistrer",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "P10-profil-expert-comptable",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "l’enregistrement se fait sur place : le profil reste affiché (la notification « Profil enregistré » est celle de P3-profil-adresse-lien-envoye)",
+   "source": "element"
+  }
+ },
+ "images-module-2-P10-profil-expert-comptable|21": {
+  "lib": "Enregistrer",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "P10-profil-expert-comptable",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "l’enregistrement se fait sur place : le profil reste affiché (la notification « Profil enregistré » est celle de P3-profil-adresse-lien-envoye)",
+   "source": "element"
+  }
+ },
+ "images-module-2-P10-profil-expert-comptable|22": {
+  "lib": "Changer le mot de passe",
+  "mm": "2",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Fenêtre « Changer le mot de passe » de l’expert-comptable déclaré (S. Marchetti)",
+   "au_plus_proche": null,
+   "motif": "la fenêtre est dessinée pour le propriétaire (P4) ; le compte de l’expert-comptable est du côté du cabinet : un lien de contenu ne passe pas à un compte de société",
+   "source": "element"
+  }
+ },
+ "images-module-2-P10-profil-expert-comptable|23": {
+  "lib": "Mettre en service",
+  "mm": "2",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Fenêtre « Mettre en service la double authentification » de l’expert-comptable déclaré (S. Marchetti)",
+   "au_plus_proche": null,
+   "motif": "la fenêtre est dessinée pour le propriétaire (P5) ; le compte de l’expert-comptable est du côté du cabinet : un lien de contenu ne passe pas à un compte de société",
+   "source": "element"
+  }
+ },
+ "images-module-2-T1-transmission-proposition|15": {
+  "lib": "Afficher le mot de passe",
+  "mm": "2",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "œil du champ du mot de passe : change seulement l’affichage",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T1-transmission-proposition|16": {
+  "lib": "Refuser la proposition",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T2-transmission-refus",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la fenêtre de refus",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T1-transmission-proposition|17": {
+  "lib": "Accepter la propriété",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T3-transmission-acceptee",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la propriété est acceptée (même personne, devenue propriétaire : autre compte d’exemple du même côté)",
+   "source": "element"
+  }
+ },
+ "images-module-2-T2-transmission-refus|15": {
+  "lib": "Afficher le mot de passe",
+  "mm": "2",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "œil du champ du mot de passe : change seulement l’affichage",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T2-transmission-refus|16": {
+  "lib": "Refuser la proposition",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T2-transmission-refus",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la fenêtre de refus",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T2-transmission-refus|17": {
+  "lib": "Accepter la propriété",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T3-transmission-acceptee",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la propriété est acceptée (même personne, devenue propriétaire : autre compte d’exemple du même côté)",
+   "source": "element"
+  }
+ },
+ "images-module-2-T2-transmission-refus|20": {
+  "lib": "Refuser la proposition",
+  "mm": "2",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "24:E24.6-a-faire-vue-de-l-administrateur",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la proposition est refusée, rien ne change : l’administrateur retrouve son espace, tableau de bord du même compte (L. Fontaine), partie 24",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T5-transmission-adresse-changee|15": {
+  "lib": "Afficher le mot de passe",
+  "mm": "2",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "œil du champ du mot de passe : change seulement l’affichage",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T5-transmission-adresse-changee|16": {
+  "lib": "Refuser la proposition",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T2-transmission-refus",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la fenêtre de refus",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T5-transmission-adresse-prise|15": {
+  "lib": "Afficher le mot de passe",
+  "mm": "2",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "œil du champ du mot de passe : change seulement l’affichage",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T5-transmission-adresse-prise|16": {
+  "lib": "Refuser la proposition",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T2-transmission-refus",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la fenêtre de refus",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T5-transmission-mot-de-passe|15": {
+  "lib": "Afficher le mot de passe",
+  "mm": "2",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "œil du champ du mot de passe : change seulement l’affichage",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T5-transmission-mot-de-passe|16": {
+  "lib": "Refuser la proposition",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T2-transmission-refus",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la fenêtre de refus",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T5-transmission-mot-de-passe|17": {
+  "lib": "Accepter la propriété",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T5-transmission-mot-de-passe",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "le mot de passe est refusé : le refus reste affiché",
+   "source": "element"
+  }
+ },
+ "images-module-2-T6-transmission-mot-de-passe-identifiant|15": {
+  "lib": "Afficher le mot de passe",
+  "mm": "2",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "œil du champ du mot de passe : change seulement l’affichage",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T6-transmission-mot-de-passe-identifiant|16": {
+  "lib": "Refuser la proposition",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T2-transmission-refus",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la fenêtre de refus",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T7-transmission-caisse-ouverte|15": {
+  "lib": "Afficher le mot de passe",
+  "mm": "2",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "œil du champ du mot de passe : change seulement l’affichage",
+   "source": "regle"
+  }
+ },
+ "images-module-2-T7-transmission-caisse-ouverte|16": {
+  "lib": "Refuser la proposition",
+  "mm": "2",
+  "f": {
+   "action": "page",
+   "cible": "T2-transmission-refus",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "la fenêtre de refus",
+   "source": "regle"
+  }
+ },
+ "images-module-2b-P10-profil-expert-comptable-v2|20": {
+  "lib": "Enregistrer",
+  "mm": "2b",
+  "f": {
+   "action": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "l’enregistrement se fait sur place : le profil reste affiché",
+   "source": "element"
+  }
+ },
+ "images-module-2b-P10-profil-expert-comptable-v2|21": {
+  "lib": "Enregistrer",
+  "mm": "2b",
+  "f": {
+   "action": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "l’enregistrement se fait sur place : le profil reste affiché",
+   "source": "element"
+  }
+ },
+ "images-module-2b-P10-profil-expert-comptable-v2|22": {
+  "lib": "Changer le mot de passe",
+  "mm": "2b",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Fenêtre « Changer le mot de passe » de l’expert-comptable déclaré (S. Marchetti)",
+   "au_plus_proche": null,
+   "motif": "la fenêtre est dessinée pour le propriétaire (P4) ; le compte de l’expert-comptable est du côté du cabinet : un lien de contenu ne passe pas à un compte de société",
+   "source": "element"
+  }
+ },
+ "images-module-2b-P10-profil-expert-comptable-v2|23": {
+  "lib": "Mettre en service",
+  "mm": "2b",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Fenêtre « Mettre en service la double authentification » de l’expert-comptable déclaré (S. Marchetti)",
+   "au_plus_proche": null,
+   "motif": "la fenêtre est dessinée pour le propriétaire (P5) ; le compte de l’expert-comptable est du côté du cabinet : un lien de contenu ne passe pas à un compte de société",
+   "source": "element"
+  }
+ },
+ "images-module-2b-P10-profil-expert-comptable-v2|24": {
+  "lib": "Télécharger mes données",
+  "mm": "2b",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Fenêtre « Télécharger mes données » de l’expert-comptable déclaré (S. Marchetti)",
+   "au_plus_proche": null,
+   "motif": "la fenêtre est dessinée pour le propriétaire (P16) ; le compte de l’expert-comptable est du côté du cabinet : un lien de contenu ne passe pas à un compte de société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|13": {
+  "lib": "Exporter",
+  "mm": "04",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "télécharge un export : un fichier, aucun autre écran dessiné",
+   "source": "regle"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|14": {
+  "lib": "Nouveau fournisseur",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.1-nouveau-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "nouveau fournisseur : la fenêtre « Nouveau fournisseur » de la page de la société",
+   "source": "regle"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|21": {
+  "lib": "Fournisseur ↕",
+  "mm": "04",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "source": "regle"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|22": {
+  "lib": "SIREN ↕",
+  "mm": "04",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "source": "regle"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|23": {
+  "lib": "N° de TVA ↕",
+  "mm": "04",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "source": "regle"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|24": {
+  "lib": "Créée dans ↕",
+  "mm": "04",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "source": "regle"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|25": {
+  "lib": "Achats de l’année ↕",
+  "mm": "04",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "tri de la liste : ne change que l’affichage, n’appelle pas le serveur",
+   "source": "regle"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|27": {
+  "lib": "Voir",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|28": {
+  "lib": "Modifier",
+  "mm": "04",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|29": {
+  "lib": "Archiver",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver : la fenêtre « Archiver un fournisseur »",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|31": {
+  "lib": "Voir",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|32": {
+  "lib": "Modifier",
+  "mm": "04",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|33": {
+  "lib": "Archiver",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver : la fenêtre « Archiver un fournisseur »",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|35": {
+  "lib": "Voir",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|36": {
+  "lib": "Modifier",
+  "mm": "04",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|37": {
+  "lib": "Archiver",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver : la fenêtre « Archiver un fournisseur »",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|39": {
+  "lib": "Voir",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|40": {
+  "lib": "Modifier",
+  "mm": "04",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|41": {
+  "lib": "Archiver",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver : la fenêtre « Archiver un fournisseur »",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|43": {
+  "lib": "Voir",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|44": {
+  "lib": "Modifier",
+  "mm": "04",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|45": {
+  "lib": "Archiver",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver : la fenêtre « Archiver un fournisseur »",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|47": {
+  "lib": "Voir",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|48": {
+  "lib": "Modifier",
+  "mm": "04",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|49": {
+  "lib": "Archiver",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver : la fenêtre « Archiver un fournisseur »",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|51": {
+  "lib": "Voir",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-fiche-fournisseur-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d’un fournisseur de la société : la fiche dessinée (Distrimobile France), même écran avec les données d’un autre fournisseur",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|52": {
+  "lib": "Modifier",
+  "mm": "04",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.1-fournisseurs-de-la-societe-administrateur|53": {
+  "lib": "Archiver",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver : la fenêtre « Archiver un fournisseur »",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.2-fiche-fournisseur-administrateur|13": {
+  "lib": "Fournisseurs",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.1-fournisseurs-de-la-societe-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "retour à la liste des fournisseurs de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.2-fiche-fournisseur-administrateur|14": {
+  "lib": "Modifier",
+  "mm": "04",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Modification d’un fournisseur de la société (formulaire rempli)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre le formulaire de modification d’un fournisseur de la société",
+   "source": "element"
+  }
+ },
+ "images-module-04-N4.2-fiche-fournisseur-administrateur|15": {
+  "lib": "Archiver",
+  "mm": "04",
+  "f": {
+   "action": "page",
+   "cible": "N4.2-archiver-un-fournisseur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver : la fenêtre « Archiver un fournisseur »",
+   "source": "element"
+  }
+ },
+ "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur|13": {
+  "lib": "Déconnexion",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "2b:C1-connexion-v2",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "déconnexion : la page de connexion, partie 02",
+   "source": "regle"
+  }
+ },
+ "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur|16": {
+  "lib": "Créer ma démonstration",
+  "mm": "11",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Création de la démonstration de la société",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre la démonstration créée (partie 26 : seulement la carte retirée)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur|19": {
+  "lib": "Voir les chiffres",
+  "mm": "11",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "« Voir les chiffres » ouvre ou ferme le tableau des chiffres d'un graphique : geste d'affichage, la page contient déjà ce qu'il montre (ecrans.md)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur|22": {
+  "lib": "Voir les chiffres",
+  "mm": "11",
+  "f": {
+   "action": "affichage",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "« Voir les chiffres » ouvre ou ferme le tableau des chiffres d'un graphique : geste d'affichage, la page contient déjà ce qu'il montre (ecrans.md)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur|23": {
+  "lib": "10",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.6-ventes-documents",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "chiffre de ventes d'un établissement : les ventes de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-F11.4-graphiques-et-tva-d-un-administrateur|25": {
+  "lib": "6",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.6-ventes-documents",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "chiffre de ventes d'un établissement : les ventes de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.1-lecture-seule|23": {
+  "lib": "Télécharger la description (PDF)",
+  "mm": "11",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Aperçu du PDF de la description de la comptabilité (description du FEC)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre cet aperçu de PDF",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.11-lecture-seule|22": {
+  "lib": "Télécharger (PDF)",
+  "mm": "11",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Aperçu du PDF des comptes annuels arrêtés",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre cet aperçu de PDF",
+   "source": "element"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|22": {
+  "lib": "Télécharger le livre-journal",
+  "mm": "11",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Aperçu du PDF du livre-journal de la société",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre cet aperçu de PDF",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|23": {
+  "lib": "REL-BQ01-20271203",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|24": {
+  "lib": "CHG-2027-00084",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:E10.1-charges-entete-et-tva-du-mois",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "charge de la société : écran des charges, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|25": {
+  "lib": "VIR-00083",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|26": {
+  "lib": "VIR-00082",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|27": {
+  "lib": "VIR-00081",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|28": {
+  "lib": "VIR-00080",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|29": {
+  "lib": "VIR-00079",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.2-lecture-seule|30": {
+  "lib": "ACH-VIN-2027-000101",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "05:E5.6-fiche-achat",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une facture d'achat : écran de la partie 05",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|22": {
+  "lib": "Télécharger (PDF)",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.4-grand-livre-telecharger",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "Télécharger (PDF) : la fenêtre « Télécharger » du grand livre, dessinée pour S. Haddad (même écran, autre compte d'exemple du même côté)",
+   "source": "element"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|23": {
+  "lib": "CSV",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.4-grand-livre-telecharger",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "CSV : la fenêtre « Télécharger » du grand livre, dessinée pour S. Haddad (même écran, autre compte d'exemple du même côté)",
+   "source": "element"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|24": {
+  "lib": "XLSX",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.4-grand-livre-telecharger",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "XLSX : la fenêtre « Télécharger » du grand livre, dessinée pour S. Haddad (même écran, autre compte d'exemple du même côté)",
+   "source": "element"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|26": {
+  "lib": "VIR-PAR-2027-000089",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "element"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|27": {
+  "lib": "VIR-PAIE-10",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "element"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|28": {
+  "lib": "VIR-MTR-2027-000089",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "element"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|29": {
+  "lib": "VIR-00072",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|30": {
+  "lib": "VIR-00073",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|31": {
+  "lib": "VIR-00074",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|32": {
+  "lib": "VIR-00075",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.4-grand-livre-administrateur|33": {
+  "lib": "VIR-00076",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "10:N10.5-banque-comptes-et-operations",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "règlement ou relevé de banque : la banque de la société, partie 10",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.7-banque-lecture-seule|23": {
+  "lib": "Télécharger",
+  "mm": "11",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Fichier de la liste des opérations de la banque de la société (téléchargement)",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre ce fichier",
+   "source": "element"
+  }
+ },
+ "images-module-11-N11.7-banque-lecture-seule|24": {
+  "lib": "ACH-MTR-2027-000098",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "05:E5.6-fiche-achat",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une facture d'achat : écran de la partie 05",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.7-banque-lecture-seule|25": {
+  "lib": "ACH-PAR-2027-000098",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "05:E5.6-fiche-achat",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une facture d'achat : écran de la partie 05",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.7-banque-lecture-seule|26": {
+  "lib": "ACH-MTR-2027-000097",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "05:E5.6-fiche-achat",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une facture d'achat : écran de la partie 05",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.7-banque-lecture-seule|28": {
+  "lib": "AV-MTR-2027-000014",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "06:E6.4-fiche-avoir-rembourser",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'un avoir : écran de la partie 06",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.7-banque-lecture-seule|29": {
+  "lib": "AV-VIN-2027-000007",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "06:E6.4-fiche-avoir-rembourser",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'un avoir : écran de la partie 06",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.7-banque-lecture-seule|30": {
+  "lib": "AV-PAR-2027-000021",
+  "mm": "11",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "06:E6.4-fiche-avoir-rembourser",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'un avoir : écran de la partie 06",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.8-immobilisations-administrateur|22": {
+  "lib": "Télécharger le tableau des immobilisations",
+  "mm": "11",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Aperçu du PDF du tableau des immobilisations et des amortissements",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre cet aperçu de PDF",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.8-immobilisations-administrateur|24": {
+  "lib": "Postes de caisse · Paris 11e",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.8-immobilisation-fiche",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une immobilisation : seule la fiche du « Serveur et sauvegarde » est dessinée (même écran, autre immobilisation)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.8-immobilisations-administrateur|25": {
+  "lib": "Postes de caisse · Montreuil",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.8-immobilisation-fiche",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une immobilisation : seule la fiche du « Serveur et sauvegarde » est dessinée (même écran, autre immobilisation)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.8-immobilisations-administrateur|26": {
+  "lib": "Serveur et sauvegarde",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.8-immobilisation-fiche",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une immobilisation : seule la fiche du « Serveur et sauvegarde » est dessinée (même écran, autre immobilisation)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.8-immobilisations-administrateur|27": {
+  "lib": "Agencement de l’établissement de Vincennes",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.8-immobilisation-fiche",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une immobilisation : seule la fiche du « Serveur et sauvegarde » est dessinée (même écran, autre immobilisation)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.8-immobilisations-administrateur|28": {
+  "lib": "Vitrines et mobilier · Montreuil",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.8-immobilisation-fiche",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une immobilisation : seule la fiche du « Serveur et sauvegarde » est dessinée (même écran, autre immobilisation)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.8-immobilisations-administrateur|29": {
+  "lib": "Banc de réparation et outillage",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.8-immobilisation-fiche",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche d'une immobilisation : seule la fiche du « Serveur et sauvegarde » est dessinée (même écran, autre immobilisation)",
+   "source": "regle"
+  }
+ },
+ "images-module-11-N11.8-immobilisations-administrateur|30": {
+  "lib": "Imprimante d’étiquettes",
+  "mm": "11",
+  "f": {
+   "action": "page",
+   "cible": "N11.8-immobilisation-imprimante",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "fiche de l'imprimante d'étiquettes : la charge déclarée en immobilisation",
+   "source": "regle"
+  }
+ },
+ "images-module-17-F17.22-F15.7-098-administrateur|58": {
+  "lib": "Voir tous les contrôles",
+  "mm": "17",
+  "f": {
+   "action": "page",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "contrôles de la comptabilité de la société : même écran dessiné pour un autre compte de société (Masson)",
+   "source": "regle"
+  }
+ },
+ "images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur|46": {
+  "lib": "Fermer",
+  "mm": "17",
+  "f": {
+   "action": "page",
+   "cible": "F17.12-F17.13-097-mission-et-honoraires-factures",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": true,
+   "motif": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)",
+   "source": "element"
+  }
+ },
+ "images-module-17-N17.7-lettre-de-mission-lecture-par-un-administrateur|47": {
+  "lib": "Fermer",
+  "mm": "17",
+  "f": {
+   "action": "page",
+   "cible": "F17.12-F17.13-097-mission-et-honoraires-factures",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": true,
+   "motif": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)",
+   "source": "element"
+  }
+ },
+ "images-module-18-F18.9-F17.22-F15.7-098-administrateur|58": {
+  "lib": "Voir tous les contrôles",
+  "mm": "18",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "route d'écran sans page exacte (objet précis ou état non dessiné)",
+   "source": "a_decider"
+  }
+ },
+ "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur|13": {
+  "lib": "Fournisseurs",
+  "mm": "20",
+  "f": {
+   "action": "page",
+   "cible": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "lien « Fournisseurs » : la liste des fournisseurs de la société (S. Haddad) ; autre compte d'exemple du même côté",
+   "source": "element"
+  }
+ },
+ "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur|14": {
+  "lib": "Modifier",
+  "mm": "20",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Fenêtre « Modifier le fournisseur » de la société",
+   "au_plus_proche": null,
+   "motif": "aucune page ne montre la modification d'une fiche fournisseur ; la fenêtre « Nouveau fournisseur » en donne les champs (catalogue.md)",
+   "source": "element"
+  }
+ },
+ "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur|15": {
+  "lib": "Archiver",
+  "mm": "20",
+  "f": {
+   "action": "page",
+   "cible": "E20.5-fiche-fournisseur-archivee-compte-et-documents",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "archiver Distrimobile France : la fiche archivée du même fournisseur, même compte (S. Haddad)",
+   "source": "element"
+  }
+ },
+ "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur|16": {
+  "lib": "Afficher l’IBAN",
+  "mm": "20",
+  "f": {
+   "action": "page",
+   "cible": "N20.3-compte-bancaire-iban-affiche",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": true,
+   "motif": "afficher l'IBAN entier : la fiche avec l'IBAN affiché et copiable (S. Haddad)",
+   "source": "element"
+  }
+ },
+ "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur|17": {
+  "lib": "Comparer un IBAN",
+  "mm": "20",
+  "f": {
+   "action": "page",
+   "cible": "N20.3-comparer-un-iban-c-est-le-compte",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": true,
+   "motif": "comparer un IBAN : la fenêtre de comparaison (état « c'est le compte enregistré » dessiné, même compte)",
+   "source": "element"
+  }
+ },
+ "images-module-20-N20.3-compte-bancaire-a-confirmer-administrateur|18": {
+  "lib": "Changer de compte",
+  "mm": "20",
+  "f": {
+   "action": "page",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": true,
+   "motif": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)",
+   "source": "element"
+  }
+ },
+ "images-module-23-N23.5-integrations-administrateur|18": {
+  "lib": "Ouvrir",
+  "mm": "23",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "09:N9.1-plateforme-connectee",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "ligne « Plateforme agréée » : l'onglet « Plateforme » de la facture électronique, dessiné en partie 09",
+   "source": "element"
+  }
+ },
+ "images-module-23-N23.5-integrations-administrateur|19": {
+  "lib": "Ouvrir",
+  "mm": "23",
+  "f": {
+   "action": "page",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "ligne « Banque » : la page « Banque » dessinée dans la partie pour le propriétaire (S. Haddad, même société), même écran : autre exemple",
+   "source": "element"
+  }
+ },
+ "images-module-24-E24.1-verification-validee-abonnement-administrateur|15": {
+  "lib": "Voir votre abonnement",
+  "mm": "24",
+  "f": {
+   "action": "page",
+   "cible": "N24.1-abonnement-vue-de-l-administrateur",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "même page « Abonnement » en lecture seule dessinée pour un autre administrateur (L. Fontaine, SAS Mobile Express) : autre exemple",
+   "source": "element"
+  }
+ },
+ "images-module-24-E24.1-verification-validee-abonnement-administrateur|16": {
+  "lib": "Lire les conditions de l’abonnement",
+  "mm": "24",
+  "f": {
+   "action": "page",
+   "cible": "E24.9-conditions-generales-abonnement",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "page publique « Conditions générales : la partie Abonnement »",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur|15": {
+  "lib": "Contacter l’éditeur",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "25:E25.5-aide-et-contact-formulaire",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "« Aide et contact » : formulaire d'une demande à l'éditeur, partie 25",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|27": {
+  "lib": "Déconnexion",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "2:C1-connexion",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "après la déconnexion, l'écran de connexion (partie 2)",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|28": {
+  "lib": "Voir la liste",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "05:N5.9-achats-a-verifier-liste",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Achats à vérifier » : la liste des paires, partie 05",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|29": {
+  "lib": "Confirmer",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "20:N20.3-compte-bancaire-a-confirmer-proprietaire",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Compte bancaire à confirmer » : écran du propriétaire, partie 20",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|30": {
+  "lib": "Vérifié après appel",
+  "mm": "24",
+  "f": {
+   "action": "a_dessiner",
+   "cible": null,
+   "cible_hors": null,
+   "ecran": "Confirmation « vérifié après appel » d’une alerte",
+   "au_plus_proche": null,
+   "motif": "aucune page dessinée ne montre ce résultat (même décision qu'en partie 23)",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|31": {
+  "lib": "Ouvrir",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "21:N21.1-donnees-personnelles-demandes-ouvertes",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Données personnelles · demandes ouvertes » : page des demandes, partie 21",
+   "source": "element"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|32": {
+  "lib": "Lire l’avis",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "21:N21.7-avis-de-violation-non-lu",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Violation de données signalée » : l'avis non lu, partie 21",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|33": {
+  "lib": "Voir",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "21:N21.6-effacer-un-exercice",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Exercice clos depuis dix ans » : conservation et effacement d'un exercice, partie 21 (candidat à relire)",
+   "source": "element"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|34": {
+  "lib": "Lire l’annonce",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "21:N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Nouveau sous-traitant » : annonce, partie 21",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|37": {
+  "lib": "Affecter",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "23:E23.7-affecter-versement-du-prestataire-choix",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Banque · versements de Stripe à affecter » : fenêtre d'affectation, partie 23",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|38": {
+  "lib": "Ouvrir",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "23:N23.1-compte-en-attente-de-verification",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Paiement en ligne » : page du paiement en ligne, partie 23 (candidat à relire)",
+   "source": "element"
+  }
+ },
+ "images-module-24-E24.6-a-faire-vue-de-l-administrateur|39": {
+  "lib": "Voir",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "23:E23.11-journal-d-audit-paiement-en-ligne",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "carte « Notification de Stripe gardée » : journal d'audit du paiement en ligne, partie 23 (candidat à relire)",
+   "source": "element"
+  }
+ },
+ "images-module-24-E24.7-a-attribuer-sans-le-bouton|13": {
+  "lib": "Attribuer à",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "09:N9.5-attribuer",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "bouton « Attribuer à » : la fenêtre d'attribution, partie 09",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.7-a-attribuer-sans-le-bouton|14": {
+  "lib": "Ouvrir",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "09:N9.5-a-attribuer",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "ouvrir la facture reçue : écran de la facture électronique, partie 09 (candidat à relire)",
+   "source": "element"
+  }
+ },
+ "images-module-24-E24.7-a-attribuer-sans-le-bouton|15": {
+  "lib": "Attribuer à",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "09:N9.5-attribuer",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "bouton « Attribuer à » : la fenêtre d'attribution, partie 09",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.7-a-attribuer-sans-le-bouton|16": {
+  "lib": "Ouvrir",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "09:N9.5-a-attribuer",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "ouvrir la facture reçue : écran de la facture électronique, partie 09 (candidat à relire)",
+   "source": "element"
+  }
+ },
+ "images-module-24-E24.7-a-attribuer-sans-le-bouton|17": {
+  "lib": "Attribuer à",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "09:N9.5-attribuer",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "bouton « Attribuer à » : la fenêtre d'attribution, partie 09",
+   "source": "regle"
+  }
+ },
+ "images-module-24-E24.7-a-attribuer-sans-le-bouton|18": {
+  "lib": "Ouvrir",
+  "mm": "24",
+  "f": {
+   "action": "hors",
+   "cible": null,
+   "cible_hors": "09:N9.5-a-attribuer",
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "ouvrir la facture reçue : écran de la facture électronique, partie 09 (candidat à relire)",
+   "source": "element"
+  }
+ },
+ "images-module-24-N24.1-abonnement-vue-de-l-administrateur|20": {
+  "lib": "Voir les factures de PILIQI",
+  "mm": "24",
+  "f": {
+   "action": "page",
+   "cible": "N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "même onglet « Factures de PILIQI » dessiné pour S. Haddad (SAS Mobile Express, avec factures, avoir et reste dû) : autre exemple",
+   "source": "element"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|27": {
+  "lib": "Déconnexion",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|28": {
+  "lib": "Je m’oppose",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|29": {
+  "lib": "Répondre à l’éditeur",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|30": {
+  "lib": "Ouvrir l’attestation",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|31": {
+  "lib": "Ajouter un moyen de paiement",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|32": {
+  "lib": "Changer la carte",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|33": {
+  "lib": "Ajouter un moyen de paiement",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|34": {
+  "lib": "Voir la liste",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|35": {
+  "lib": "Confirmer",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|36": {
+  "lib": "Vérifié après appel",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|37": {
+  "lib": "Ouvrir",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|38": {
+  "lib": "Lire l’avis",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|39": {
+  "lib": "Voir",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|40": {
+  "lib": "Lire l’annonce",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|43": {
+  "lib": "Affecter",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|44": {
+  "lib": "Ouvrir",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-E25.8-a-faire-actes-de-l-editeur-administrateur|45": {
+  "lib": "Voir",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ },
+ "images-module-25-N25.20-opposition-en-cours-administrateur|18": {
+  "lib": "Je m’oppose",
+  "mm": "25",
+  "f": {
+   "action": null,
+   "cible": null,
+   "cible_hors": null,
+   "ecran": null,
+   "au_plus_proche": null,
+   "motif": "résultat à nommer",
+   "source": "a_decider"
+  }
+ }
+}

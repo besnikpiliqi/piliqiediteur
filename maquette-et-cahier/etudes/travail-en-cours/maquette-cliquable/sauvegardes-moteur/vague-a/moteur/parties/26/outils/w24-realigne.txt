@@ -1,0 +1,139 @@
+w20.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #105 -> #112 « Administration de la société »
+w20.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #105 -> #112 « Administration de la société »
+w20.json : déplacée : N26.4-connexion-cabinet-perdue #33 -> #32 « Ouvrir l’administration de la société »
+w20.json : déplacée : N26.4-connexion-cabinet-perdue #88 -> #80 « Ouvrir »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #104 -> #111 « Fermer »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #105 -> #112 « Annuler »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #106 -> #113 « Enregistrer la revue »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #95 -> #98 « Ouvrir »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #96 -> #99 « Ouvrir »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #97 -> #101 « Ouvrir »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #98 -> #103 « Ouvrir »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #99 -> #106 « Ouvrir »
+w20.json : retirée (élément disparu) : N26.1-revue-annuelle-vigilance-dossier-cabinet #100 « Ouvrir » (hors)
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #101 -> #108 « Ouvrir »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #102 -> #109 « Ouvrir »
+w20.json : déplacée : N26.1-revue-annuelle-vigilance-dossier-cabinet #103 -> #110 « Ouvrir »
+w20.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #106 -> #113 « Cabinet Exemple · Lyon 2e »
+w20.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #107 -> #114 « Cabinet Exemple · Lyon 7e »
+w20.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #106 -> #113 « Cabinet Exemple · Lyon 2e »
+w20.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #107 -> #114 « Cabinet Exemple · Lyon 7e »
+w20.json : déplacée : N26.4-connexion-cabinet-perdue #32 -> #31 « Afficher »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #105 -> #112 « Fermer la notification »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #105 -> #112 « Fermer la notification »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #107 -> #114 « Fermer la notification »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #109 -> #116 « Fermer la notification »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #105 -> #112 « Fermer la notification »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #111 -> #118 « Informations légales »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #111 -> #118 « Informations légales »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #95 -> #98 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #96 -> #99 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #97 -> #101 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #98 -> #103 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #99 -> #106 « Ouvrir »
+decisions.json : retirée (élément disparu) : R26.1-menu-du-compte-du-cabinet-informations-legales #100 « Ouvrir » (hors)
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #101 -> #108 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #102 -> #109 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-informations-legales #103 -> #110 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #95 -> #98 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #96 -> #99 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #97 -> #101 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #98 -> #103 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #99 -> #106 « Ouvrir »
+decisions.json : retirée (élément disparu) : R26.1-menu-du-compte-du-cabinet-ouvert #100 « Ouvrir » (hors)
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #101 -> #108 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #102 -> #109 « Ouvrir »
+decisions.json : déplacée : R26.1-menu-du-compte-du-cabinet-ouvert #103 -> #110 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #95 -> #98 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #96 -> #99 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #97 -> #101 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #98 -> #103 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #99 -> #106 « Ouvrir »
+decisions.json : retirée (élément disparu) : R26.2-carte-de-notification-cabinet-ouverture-de-session #100 « Ouvrir » (hors)
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #101 -> #108 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #102 -> #109 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #103 -> #110 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #95 -> #98 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #96 -> #99 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #97 -> #101 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #98 -> #103 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #99 -> #106 « Ouvrir »
+decisions.json : retirée (élément disparu) : R26.2-carte-de-notification-cabinet-trois-cartes #100 « Ouvrir » (hors)
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #101 -> #108 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #102 -> #109 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #103 -> #110 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #95 -> #98 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #96 -> #99 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #97 -> #101 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #98 -> #103 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #99 -> #106 « Ouvrir »
+decisions.json : retirée (élément disparu) : R26.2-carte-de-notification-cabinet-une-carte #100 « Ouvrir » (hors)
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #101 -> #108 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #102 -> #109 « Ouvrir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #103 -> #110 « Ouvrir »
+decisions.json : déplacée : N26.2-maintenance-bandeau-cabinet #95 -> #108 « Ouvrir »
+decisions.json : déplacée : N26.2-maintenance-bandeau-cabinet #96 -> #109 « Ouvrir »
+decisions.json : déplacée : N26.2-maintenance-bandeau-cabinet #97 -> #110 « Ouvrir »
+decisions.json : retirée (élément disparu) : N26.2-maintenance-bandeau-cabinet #98 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.2-maintenance-bandeau-cabinet #99 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.2-maintenance-bandeau-cabinet #100 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.2-maintenance-bandeau-cabinet #101 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.2-maintenance-bandeau-cabinet #102 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.2-maintenance-bandeau-cabinet #103 « Ouvrir » (hors)
+decisions.json : déplacée : N26.3-trop-de-demandes-cabinet #95 -> #108 « Ouvrir »
+decisions.json : déplacée : N26.3-trop-de-demandes-cabinet #96 -> #109 « Ouvrir »
+decisions.json : déplacée : N26.3-trop-de-demandes-cabinet #97 -> #110 « Ouvrir »
+decisions.json : retirée (élément disparu) : N26.3-trop-de-demandes-cabinet #98 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.3-trop-de-demandes-cabinet #99 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.3-trop-de-demandes-cabinet #100 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.3-trop-de-demandes-cabinet #101 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.3-trop-de-demandes-cabinet #102 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.3-trop-de-demandes-cabinet #103 « Ouvrir » (hors)
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #46 -> #42 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #47 -> #43 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #48 -> #44 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #53 -> #48 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #54 -> #49 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #55 -> #50 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #56 -> #51 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #57 -> #52 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #58 -> #53 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #59 -> #54 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #60 -> #55 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #61 -> #56 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #62 -> #57 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #63 -> #58 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #64 -> #59 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #65 -> #60 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #66 -> #61 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #67 -> #62 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #70 -> #63 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #71 -> #64 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #73 -> #66 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #74 -> #67 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #75 -> #68 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #76 -> #69 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #77 -> #70 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #78 -> #71 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #79 -> #72 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #80 -> #73 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #81 -> #74 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #82 -> #75 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #83 -> #76 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #85 -> #77 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #86 -> #78 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #87 -> #79 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #95 -> #100 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #96 -> #101 « Ouvrir »
+decisions.json : déplacée : N26.4-connexion-cabinet-perdue #97 -> #102 « Ouvrir »
+decisions.json : retirée (élément disparu) : N26.4-connexion-cabinet-perdue #98 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.4-connexion-cabinet-perdue #99 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.4-connexion-cabinet-perdue #100 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.4-connexion-cabinet-perdue #101 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.4-connexion-cabinet-perdue #102 « Ouvrir » (hors)
+decisions.json : retirée (élément disparu) : N26.4-connexion-cabinet-perdue #103 « Ouvrir » (hors)
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-ouverture-de-session #104 -> #111 « Voir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #104 -> #111 « Voir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #106 -> #113 « Voir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-trois-cartes #108 -> #115 « Voir »
+decisions.json : déplacée : R26.2-carte-de-notification-cabinet-une-carte #104 -> #111 « Voir »

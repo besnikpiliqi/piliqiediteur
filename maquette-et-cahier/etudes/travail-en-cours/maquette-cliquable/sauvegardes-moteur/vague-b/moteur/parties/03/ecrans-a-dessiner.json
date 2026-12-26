@@ -1,0 +1,834 @@
+{
+ "partie": "03",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 1,
+ "ecrans": [
+  {
+   "ecran": "« Caisse » de l’établissement de Fort-de-France · Martinique vu par C. Ferrand, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "F3.14-nouveau-produit-taux-des-dom",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "N3.1-regime-de-tva",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-regime-non-choisi",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime pas encore choisi, sous la fenêtre du premier choix"
+  },
+  {
+   "page": "N3.1-regime-de-tva",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-regime-non-choisi",
+   "raison": "annuler : Paramètres fiscaux au régime pas encore choisi, sous la fenêtre du premier choix"
+  },
+  {
+   "page": "N3.1-regime-de-tva",
+   "index": 37,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-franchise",
+   "index": 37,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.1-regime-de-tva-simplifie-agricole",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-simplifie-agricole",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-simplifie-agricole",
+   "index": 36,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-remboursement-forfaitaire",
+   "index": 36,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime « Activité exonérée », sous la fenêtre"
+  },
+  {
+   "page": "N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "annuler : Paramètres fiscaux au régime « Activité exonérée », sous la fenêtre"
+  },
+  {
+   "page": "N3.1-regime-de-tva-activite-exoneree",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime « Activité exonérée », sous la fenêtre"
+  },
+  {
+   "page": "N3.1-regime-de-tva-activite-exoneree",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "annuler : Paramètres fiscaux au régime « Activité exonérée », sous la fenêtre"
+  },
+  {
+   "page": "N3.1-regime-de-tva-activite-exoneree",
+   "index": 37,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "régime « Activité exonérée » enregistré : les réglages fiscaux avec le motif et sans rythme"
+  },
+  {
+   "page": "N3.1-regime-de-tva-refus-date",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-refus-date",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-refus-date-documents",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-refus-date-documents",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-option-pour-la-tva",
+   "index": 37,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.1-regime-de-tva-deja-prevu",
+   "index": 38,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.1-regime-de-tva-concurrence",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.1-regime-de-tva-concurrence",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "annuler : Paramètres fiscaux au régime en vigueur, sous la fenêtre (l'état exact sous cette fenêtre n'est pas dessiné)"
+  },
+  {
+   "page": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "index": 31,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.2-rythme-de-la-ca3-passage-d-office",
+   "index": 31,
+   "libelle": "Passer au mensuel",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.2-rythme-de-la-ca3-retour-trimestriel",
+   "index": 31,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.3-option-pour-les-debits-opter",
+   "index": 31,
+   "libelle": "Opter",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.3-option-pour-les-debits-renoncer",
+   "index": 31,
+   "libelle": "Renoncer à l’option",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration",
+   "index": 30,
+   "libelle": "Retirer",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "retirer un motif tant qu'un document émis le porte : le refus dessiné"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration",
+   "index": 35,
+   "libelle": "Déclarer",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "motif déclaré : la liste des motifs de la société"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration-societe-mixte",
+   "index": 30,
+   "libelle": "Retirer",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "retirer un motif tant qu'un document émis le porte : le refus dessiné"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration-societe-mixte",
+   "index": 36,
+   "libelle": "Déclarer",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "motif déclaré : la liste des motifs de la société"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration-vide",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime « Activité exonérée » : l'écran sous la fenêtre des motifs"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration-vide",
+   "index": 33,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-activite-exoneree",
+   "raison": "fermer la fenêtre : Paramètres fiscaux au régime « Activité exonérée » : l'écran sous la fenêtre des motifs"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration-vide",
+   "index": 34,
+   "libelle": "Déclarer",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "motif déclaré : la liste des motifs de la société"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "index": 30,
+   "libelle": "Retirer",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "le refus reste affiché"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "index": 32,
+   "libelle": "Retirer",
+   "cible": "N3.4-motifs-d-exoneration-retrait-refuse",
+   "raison": "le refus reste affiché"
+  },
+  {
+   "page": "N3.4-motifs-d-exoneration-dernier-motif",
+   "index": 30,
+   "libelle": "Retirer",
+   "cible": "N3.4-motifs-d-exoneration-dernier-motif",
+   "raison": "le refus reste affiché"
+  },
+  {
+   "page": "N3.5-franchise-en-base-certifier",
+   "index": 20,
+   "libelle": "Fermer",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "fermer la fenêtre : la page « Franchise en base » sous la fenêtre"
+  },
+  {
+   "page": "N3.5-franchise-en-base-certifier",
+   "index": 21,
+   "libelle": "Annuler",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "annuler : la page « Franchise en base » sous la fenêtre"
+  },
+  {
+   "page": "N3.5-franchise-en-base-certifier",
+   "index": 22,
+   "libelle": "Certifier",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "certification inscrite : la page « Franchise en base »"
+  },
+  {
+   "page": "N3.5-franchise-en-base-signaler-annee-en-cours",
+   "index": 20,
+   "libelle": "Fermer",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "fermer la fenêtre : la page « Franchise en base » sous la fenêtre"
+  },
+  {
+   "page": "N3.5-franchise-en-base-signaler-annee-en-cours",
+   "index": 21,
+   "libelle": "Annuler",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "annuler : la page « Franchise en base » sous la fenêtre"
+  },
+  {
+   "page": "N3.5-franchise-en-base-signaler-annee-en-cours",
+   "index": 22,
+   "libelle": "Signaler",
+   "cible": "N3.5-franchise-en-base-finie",
+   "raison": "dépassement signalé : la franchise a pris fin, page « franchise finie »"
+  },
+  {
+   "page": "N3.5-franchise-en-base-signaler-annee-precedente",
+   "index": 20,
+   "libelle": "Fermer",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "fermer la fenêtre : la page « Franchise en base » sous la fenêtre"
+  },
+  {
+   "page": "N3.5-franchise-en-base-signaler-annee-precedente",
+   "index": 21,
+   "libelle": "Annuler",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "annuler : la page « Franchise en base » sous la fenêtre"
+  },
+  {
+   "page": "N3.5-franchise-en-base-signaler-annee-precedente",
+   "index": 22,
+   "libelle": "Signaler",
+   "cible": "N3.5-franchise-en-base-finie",
+   "raison": "dépassement signalé : la franchise a pris fin, page « franchise finie »"
+  },
+  {
+   "page": "N3.5-franchise-en-base-ma-profession",
+   "index": 20,
+   "libelle": "Fermer",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "fermer la fenêtre : la page « Franchise en base » sous la fenêtre"
+  },
+  {
+   "page": "N3.5-franchise-en-base-ma-profession",
+   "index": 21,
+   "libelle": "Annuler",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "annuler : la page « Franchise en base » sous la fenêtre"
+  },
+  {
+   "page": "N3.5-franchise-en-base-ma-profession",
+   "index": 22,
+   "libelle": "Enregistrer",
+   "cible": "N3.5-franchise-en-base-profession",
+   "raison": "profession enregistrée : les plafonds de L. 233-10"
+  },
+  {
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "raison": "fermer la fenêtre : Paramètres fiscaux d'une société avec un établissement à Saint-Martin, sous la fenêtre (autre société d'exemple)"
+  },
+  {
+   "page": "N3.6-tgca-de-saint-martin",
+   "index": 33,
+   "libelle": "Fermer",
+   "cible": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "raison": "fermer la fenêtre : Paramètres fiscaux d'une société avec un établissement à Saint-Martin, sous la fenêtre (autre société d'exemple)"
+  },
+  {
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "fermer la fenêtre : la fenêtre « TGCA » avec ses trois réglages, sous le changement d'une ligne"
+  },
+  {
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 31,
+   "libelle": "Annuler",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "abandon du changement d'une ligne : les trois réglages de la TGCA"
+  },
+  {
+   "page": "N3.6-tgca-de-saint-martin-changer",
+   "index": 32,
+   "libelle": "Enregistrer",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "ligne enregistrée : les trois réglages de la TGCA"
+  },
+  {
+   "page": "N3.7-historique-des-reglages-fiscaux-corriger",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "fermer la fenêtre : la page « Historique » sous la fenêtre"
+  },
+  {
+   "page": "N3.7-historique-des-reglages-fiscaux-corriger",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "fermer la fenêtre : la page « Historique » sous la fenêtre"
+  },
+  {
+   "page": "N3.7-historique-des-reglages-fiscaux-corriger",
+   "index": 30,
+   "libelle": "Annuler cette saisie",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "saisie annulée : la frise avec la marque « Annulée »"
+  },
+  {
+   "page": "N3.7-historique-des-reglages-fiscaux-refus",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "fermer la fenêtre : la page « Historique » sous la fenêtre"
+  },
+  {
+   "page": "N3.7-historique-des-reglages-fiscaux-refus",
+   "index": 29,
+   "libelle": "Fermer",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "fermer la fenêtre : la page « Historique » sous la fenêtre"
+  },
+  {
+   "page": "N3.8-fin-de-l-exercice-en-cours",
+   "index": 30,
+   "libelle": "Confirmer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fin de l'exercice confirmée : « Paramètres fiscaux » avec la fin d'exercice en cours"
+  },
+  {
+   "page": "N3.8-fin-de-l-exercice-en-cours-premier-exercice",
+   "index": 30,
+   "libelle": "Confirmer",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "fin de l'exercice confirmée : « Paramètres fiscaux » avec la fin d'exercice en cours"
+  },
+  {
+   "page": "N3.8-fin-de-l-exercice-en-cours-quatre-dates",
+   "index": 30,
+   "libelle": "Confirmer",
+   "cible": "E3.1-parametres-fiscaux-exercice-2026-simplifie",
+   "raison": "fin d'exercice enregistrée : le message des quatre dates, comme le dit la page"
+  },
+  {
+   "page": "N3.10-assujetti-unique-entree",
+   "index": 30,
+   "libelle": "Enregistrer l’entrée",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.10-assujetti-unique-sortie",
+   "index": 30,
+   "libelle": "Enregistrer la sortie",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "réglage enregistré : « Paramètres fiscaux » avec « Depuis le … » et « À venir : … »"
+  },
+  {
+   "page": "N3.11-documents-a-verifier-franchise",
+   "index": 31,
+   "libelle": "C’est vérifié",
+   "cible": "E3.8-a-faire-regimes-et-exercice",
+   "raison": "documents vérifiés : le tableau de bord sans la carte « documents à vérifier »"
+  },
+  {
+   "page": "N3.11-documents-a-verifier-loi-retroactive",
+   "index": 31,
+   "libelle": "C’est vérifié",
+   "cible": "E3.8-a-faire-regimes-et-exercice",
+   "raison": "documents vérifiés : le tableau de bord sans la carte « documents à vérifier »"
+  },
+  {
+   "page": "N3.11-documents-a-verifier-assujetti-unique",
+   "index": 31,
+   "libelle": "C’est vérifié",
+   "cible": "E3.8-a-faire-regimes-et-exercice",
+   "raison": "documents vérifiés : le tableau de bord sans la carte « documents à vérifier »"
+  },
+  {
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 20,
+   "libelle": "Changer",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "changer le régime : la fenêtre « Régime de TVA » (même écran pour une autre société d'exemple)"
+  },
+  {
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 21,
+   "libelle": "Changer le rythme",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "changer le rythme de la CA3 : la fenêtre « Rythme de la CA3 » (autre société d'exemple)"
+  },
+  {
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 23,
+   "libelle": "Confirmer la date",
+   "cible": "N3.8-fin-de-l-exercice-en-cours",
+   "raison": "confirmer la fin d'exercice : la fenêtre dédiée (autre société d'exemple)"
+  },
+  {
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 24,
+   "libelle": "Motifs d’exonération",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "la page des motifs d'exonération (autre société d'exemple)"
+  },
+  {
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 25,
+   "libelle": "Franchise en base",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "la page « Franchise en base » (autre société d'exemple)"
+  },
+  {
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 26,
+   "libelle": "Historique des réglages",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "la page « Historique des réglages fiscaux » (autre société d'exemple)"
+  },
+  {
+   "page": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "index": 31,
+   "libelle": "Enregistrer",
+   "cible": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "raison": "régime ajouté : Paramètres fiscaux de la société"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 28,
+   "libelle": "Changer le rythme",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "changer le rythme de la CA3 : la fenêtre « Rythme de la CA3 »"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 30,
+   "libelle": "Confirmer la date",
+   "cible": "N3.8-fin-de-l-exercice-en-cours",
+   "raison": "confirmer la fin d'exercice : la fenêtre dédiée (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 31,
+   "libelle": "Motifs d’exonération",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "la page des motifs d'exonération"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 32,
+   "libelle": "Franchise en base",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "la page « Franchise en base » (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 33,
+   "libelle": "Historique des réglages",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "la page « Historique des réglages fiscaux » (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-ajouts",
+   "index": 34,
+   "libelle": "Enregistrer",
+   "cible": "N3.3-option-pour-les-debits-renoncer",
+   "raison": "option pour les débits active depuis le 01/07/2027 : « Enregistrer » ouvre la fenêtre datée de la renonciation"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 27,
+   "libelle": "Changer",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "changer le régime : la fenêtre « Régime de TVA »"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 28,
+   "libelle": "Changer le rythme",
+   "cible": "N3.2-rythme-de-la-ca3-retour-trimestriel",
+   "raison": "changer le rythme de la CA3 d'un rythme mensuel déjà en vigueur : la fenêtre du retour au trimestriel"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 30,
+   "libelle": "Confirmer la date",
+   "cible": "N3.8-fin-de-l-exercice-en-cours",
+   "raison": "confirmer la fin d'exercice : la fenêtre dédiée (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 32,
+   "libelle": "Franchise en base",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "la page « Franchise en base » (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 33,
+   "libelle": "TGCA de Saint-Martin",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "TGCA de Saint-Martin : sa fenêtre, dessinée pour une autre société d'exemple (Maison Ferrand)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 34,
+   "libelle": "Historique des réglages",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "la page « Historique des réglages fiscaux » (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "index": 36,
+   "libelle": "Enregistrer",
+   "cible": "N3.3-option-pour-les-debits-opter",
+   "raison": "« Enregistrer » ouvre la fenêtre datée de l'option pour les débits (interrupteur)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 20,
+   "libelle": "Changer",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "changer le régime : la fenêtre « Régime de TVA » (même écran pour une autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 21,
+   "libelle": "Changer le rythme",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "changer le rythme de la CA3 : la fenêtre « Rythme de la CA3 » (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 23,
+   "libelle": "Confirmer la date",
+   "cible": "N3.8-fin-de-l-exercice-en-cours",
+   "raison": "confirmer la fin d'exercice : la fenêtre dédiée (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 24,
+   "libelle": "Motifs d’exonération",
+   "cible": "N3.4-motifs-d-exoneration",
+   "raison": "la page des motifs d'exonération (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 25,
+   "libelle": "Franchise en base",
+   "cible": "N3.5-franchise-en-base",
+   "raison": "la page « Franchise en base » (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 26,
+   "libelle": "Historique des réglages",
+   "cible": "N3.7-historique-des-reglages-fiscaux",
+   "raison": "la page « Historique des réglages fiscaux » (autre société d'exemple)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-micro-entrepreneur",
+   "index": 28,
+   "libelle": "Enregistrer",
+   "cible": "N3.12-fenetre-regime-d-imposition-des-benefices",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage (régime d'imposition des bénéfices)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-regime-non-choisi",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage changé (F3.5)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-societe-non-validee",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage changé (F3.5)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-exercice-2026-simplifie",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "cible": "N3.10-assujetti-unique-entree",
+   "raison": "« Enregistrer » ouvre la fenêtre datée de l'entrée dans un assujetti unique (case cochée)"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-activite-exoneree",
+   "index": 27,
+   "libelle": "Changer",
+   "cible": "N3.1-regime-de-tva-activite-exoneree",
+   "raison": "changer le régime : la fenêtre « Régime de TVA » à l'activité exonérée"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-activite-exoneree",
+   "index": 28,
+   "libelle": "Motifs d’exonération",
+   "cible": "N3.4-motifs-d-exoneration-dernier-motif",
+   "raison": "régime « Activité exonérée » avec un motif : la liste dont le dernier motif ne se retire pas"
+  },
+  {
+   "page": "E3.1-parametres-fiscaux-activite-exoneree",
+   "index": 29,
+   "libelle": "Enregistrer",
+   "cible": "N3.1-regime-de-tva-activite-exoneree",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage changé"
+  },
+  {
+   "page": "E3.5-menu-de-la-societe-version-des-regles",
+   "index": 31,
+   "libelle": "Choisir le régime de TVA",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "étape « Choisir le régime de TVA » : « Paramètres fiscaux » avec le régime choisi (même compte)"
+  },
+  {
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "index": 31,
+   "libelle": "Choisir le régime de TVA",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "étape « Choisir le régime de TVA » : « Paramètres fiscaux » avec le régime choisi (même compte)"
+  },
+  {
+   "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+   "index": 30,
+   "libelle": "Choisir le régime de TVA",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "étape « Choisir le régime de TVA » : « Paramètres fiscaux » avec le régime choisi (même compte)"
+  },
+  {
+   "page": "R3.5-menu-du-cabinet-version-des-regles",
+   "index": 47,
+   "libelle": "Ouvrir",
+   "cible": "13:R13.3-dossier-equipe-proposee",
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#41), accueil du cabinet en fond : inviter le Dr A. K. : la fiche de son dossier (même compte, sans la fenêtre d’invitation dessinée pour lui)"
+  },
+  {
+   "page": "R3.5-menu-du-cabinet-version-des-regles",
+   "index": 71,
+   "libelle": "Ouvrir",
+   "cible": "13:R13.3-inviter-sur-piliqi",
+   "raison": "W24 : comme l’élément pareil de R13.1-accueil-proprietaire (#65), accueil du cabinet en fond : invitation non activée de Garage Dubois : même fenêtre « Inviter sur PILIQI » que celle de la Boulangerie des Quais (autre dossier)"
+  },
+  {
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 29,
+   "libelle": "Saisir",
+   "cible": "N3.6-tgca-de-saint-martin",
+   "raison": "carte « Saisir le numéro TGCA » : la fenêtre « TGCA de Saint-Martin », dessinée pour une autre société d'exemple (Maison Ferrand)"
+  },
+  {
+   "page": "E3.8-a-faire-regimes-et-exercice",
+   "index": 34,
+   "libelle": "Choisir le régime de TVA",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "étape « Choisir le régime de TVA » : « Paramètres fiscaux » avec le régime choisi (même compte)"
+  },
+  {
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 30,
+   "libelle": "C’est vérifié",
+   "cible": "E3.8-a-faire-regimes-et-exercice",
+   "raison": "documents vérifiés : le tableau de bord sans cette carte (état dessiné le plus proche)"
+  },
+  {
+   "page": "E3.8-a-faire-franchise-documents-et-versions",
+   "index": 34,
+   "libelle": "Choisir le régime de TVA",
+   "cible": "E3.1-parametres-fiscaux-ajouts",
+   "raison": "étape « Choisir le régime de TVA » : « Paramètres fiscaux » avec le régime choisi (même compte)"
+  },
+  {
+   "page": "F3.1-parametres-fiscaux-cinq-regimes-et-rythme",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "cible": "N3.2-rythme-de-la-ca3-option-mensuel",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du rythme de la CA3, réglage à part (F3.1)"
+  },
+  {
+   "page": "F3.2-parametres-fiscaux-mentions-du-cibs",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "cible": "N3.10-assujetti-unique-sortie",
+   "raison": "« Enregistrer » ouvre la fenêtre datée de l'assujetti unique (F3.2)"
+  },
+  {
+   "page": "F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "cible": "N3.1-regime-de-tva",
+   "raison": "« Enregistrer » ouvre la fenêtre datée du réglage changé (F3.5)"
+  },
+  {
+   "page": "F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee",
+   "index": 27,
+   "libelle": "Enregistrer",
+   "cible": "N3.3-option-pour-les-debits-opter",
+   "raison": "« Enregistrer » et les interrupteurs ouvrent la fenêtre datée de chaque réglage changé (F3.5) : ici l'option pour les débits"
+  }
+ ]
+}

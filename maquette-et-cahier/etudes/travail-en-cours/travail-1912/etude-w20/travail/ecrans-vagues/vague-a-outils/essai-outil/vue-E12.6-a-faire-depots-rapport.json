@@ -1,0 +1,10 @@
+{
+ "E12.6-a-faire-depots": [
+  "[light 1280] contraste : 4.41 « Urgent » fi-badge danger ; 3.07 « En attente » fi-badge warning ; 3.07 « En attente » fi-badge warning ; 3.07 « En attente » fi-badge warning",
+  "[light 390] élément hors de l'écran : db-pill gris | n",
+  "[light 390] contraste : 4.41 « Urgent » fi-badge danger ; 3.07 « En attente » fi-badge warning ; 3.07 « En attente » fi-badge warning ; 3.07 « En attente » fi-badge warning",
+  "[dark 1280] contraste : 3.20 « Vendredi 3 décembre 2027 » db-date",
+  "[dark 390] élément hors de l'écran : db-pill gris | n",
+  "[dark 390] contraste : 3.20 « Vendredi 3 décembre 2027 » db-date"
+ ]
+}

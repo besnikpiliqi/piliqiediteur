@@ -1,0 +1,1117 @@
+[
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "1:N1-reactiver-compte-suspendu-confirmation-apres | r6 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "",
+  "actif": [
+   "Tout 2"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "1:N1-reactiver-compte-suspendu-confirmation-apres | r6 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "../11/E11.1-tableau-de-bord-du-proprietaire.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "11:E11.1-tableau-de-bord-du-proprietaire | r6 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "1b:N1.3-equipe-etablissement-apres-redonner-acces-vidal | r6 C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/E26.11-palette-ouverte.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "actif": [
+   "Tout 3"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "1b:N1.3-equipe-etablissement-apres-redonner-acces-vidal | r6 C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "../11/E11.1-tableau-de-bord-du-proprietaire.html",
+   "cls": "ni essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "11:E11.1-tableau-de-bord-du-proprietaire | r6 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "1b:N1.1-liste-etablissements-apres-changement-etablissem | r1 C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "actif": [
+   "Tout 5"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "1b:N1.1-liste-etablissements-apres-changement-etablissem | r1 C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "../03/E3.8-a-faire-regimes-et-exercice.html",
+   "cls": "ni essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "03:E3.8-a-faire-regimes-et-exercice | r1 N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "1b:N1.2-liste-etablissements-apres-changement-siret-lyon | r1 C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "actif": [
+   "Tout 5"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "1b:N1.2-liste-etablissements-apres-changement-siret-lyon | r1 C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "../03/E3.8-a-faire-regimes-et-exercice.html",
+   "cls": "ni essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "03:E3.8-a-faire-regimes-et-exercice | r1 N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "2:N2-profil-apres-retrait-appareil-confiance-ligne-di | r1 C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "2:N2-profil-apres-retrait-appareil-confiance-ligne-di | r1 C. Ferrand Propriétaire · SAS Maison Ferrand",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "../03/E3.8-a-faire-regimes-et-exercice.html",
+   "cls": "ni essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "03:E3.8-a-faire-regimes-et-exercice | r1 N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "04:N4.7-modification-service-formulaire-nouveau-service | r8 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/E26.11-palette-ouverte.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "04:N4.7-modification-service-formulaire-nouveau-service | r8 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "E4.1-a-faire-fiches-a-anonymiser.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "04:E4.1-a-faire-fiches-a-anonymiser | r8 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "07:N7.6-fiche-ticket-annulation-bordereau-notee | r8 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/E26.11-palette-ouverte.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "07:N7.6-fiche-ticket-annulation-bordereau-notee | r8 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "E7.9-tableau-de-bord-a-faire.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "07:E7.9-tableau-de-bord-a-faire | r8 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "11:N11.9-liste-travaux-inventaire-apres-marquer-sans-obje | r1 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour S. Haddad · propriétaire · SAS Mobile Express",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "11:N11.9-liste-travaux-inventaire-apres-marquer-sans-obje | r1 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "E11.5-accueil-de-la-societe.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "11:E11.5-accueil-de-la-societe | r1 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour S. Haddad · propriétaire · SAS Mobile Express",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "11:N11.9-travail-inventaire-repris-sans-objet-faire-avant | r1 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour S. Haddad · propriétaire · SAS Mobile Express",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "11:N11.9-travail-inventaire-repris-sans-objet-faire-avant | r1 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "E11.5-accueil-de-la-societe.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "11:E11.5-accueil-de-la-societe | r1 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour S. Haddad · propriétaire · SAS Mobile Express",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "13:N13.2-reintegration-personne-retiree-expert-comptable-apres | r1 J. Masson Propriétaire · SARL Troc Multimédia",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour J. Masson Propriétaire · SARL Troc Multimédia",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "13:N13.2-reactivation-personne-expert-comptable-declare-c-apres | r1 J. Masson Propriétaire · SARL Troc Multimédia",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour J. Masson Propriétaire · SARL Troc Multimédia",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "13:N13.2-suspension-personne-expert-comptable-declare-con-apres | r1 J. Masson Propriétaire · SARL Troc Multimédia",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour J. Masson Propriétaire · SARL Troc Multimédia",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "13:N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres | r1 J. Masson Propriétaire · SARL Troc Multimédia",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour J. Masson Propriétaire · SARL Troc Multimédia",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "13:N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres | r1 J. Masson Propriétaire · SARL Troc Multimédia",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour J. Masson Propriétaire · SARL Troc Multimédia",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "13:N13.2-retrait-personne-expert-comptable-declare-confir-apres | r1 J. Masson Propriétaire · SARL Troc Multimédia",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour J. Masson Propriétaire · SARL Troc Multimédia",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "13:N13.2-page-cabinet-comptable-apres-designation-autre-c | r1 N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour N. Lebrun Propriétaire · SAS Lebrun Mobile",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "13:N13.1-fenetre-redonner-acces-membre-presence-membre-apres | r11 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c | r11 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "17:N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de | r11 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c | r11 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Accueil (menu)",
+  "depart": "17:N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de | r11 ",
+  "role_depart": "r6",
+  "element": "Accueil",
+  "info": {
+   "tag": "A",
+   "href": "../13/R13.1-accueil-proprietaire-etapes-depliees.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:R13.1-accueil-proprietaire-etapes-depliees | r11 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [
+   "Tout43",
+   "Tous9"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Dossiers (menu)",
+  "depart": "17:N17.12-fec-produit-dossier-telechargement-etat-fec-prod | r12 ",
+  "role_depart": "r6",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-pr-paul-r.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.2-page-dossiers-vue-pr-paul-r | r12 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Tous8"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse (onglet)",
+  "depart": "17:N17.12-fec-produit-dossier-telechargement-etat-fec-prod | r12 ",
+  "role_depart": "r6",
+  "element": "Synthèse",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Synthèse",
+   "Écritures",
+   "Tous les journaux"
+  ],
+  "attendu": "sur place (affichage)",
+  "erreurs_js": []
+ },
+ {
+  "code": "Dossiers (menu)",
+  "depart": "17:N17.12-mois-novembre-fige-confirmation-etat-fige | r12 ",
+  "role_depart": "r6",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-pr-paul-r.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.2-page-dossiers-vue-pr-paul-r | r12 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Tous8"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse (onglet)",
+  "depart": "17:N17.12-mois-novembre-fige-confirmation-etat-fige | r12 ",
+  "role_depart": "r6",
+  "element": "Synthèse",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Synthèse",
+   "Écritures",
+   "Tous les journaux"
+  ],
+  "attendu": "sur place (affichage)",
+  "erreurs_js": []
+ },
+ {
+  "code": "Dossiers (menu)",
+  "depart": "17:N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres | r12 ",
+  "role_depart": "r6",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-pr-paul-r.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.2-page-dossiers-vue-pr-paul-r | r12 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Tous8"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse (onglet)",
+  "depart": "17:N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres | r12 ",
+  "role_depart": "r6",
+  "element": "Synthèse",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Synthèse",
+   "Écritures",
+   "Tous les journaux"
+  ],
+  "attendu": "sur place (affichage)",
+  "erreurs_js": []
+ },
+ {
+  "code": "Dossiers (menu)",
+  "depart": "17:N17.12-fec-produit-remis-societe-etat-fec-remis | r12 ",
+  "role_depart": "r6",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-pr-paul-r.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.2-page-dossiers-vue-pr-paul-r | r12 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Tous8"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse (onglet)",
+  "depart": "17:N17.12-fec-produit-remis-societe-etat-fec-remis | r12 ",
+  "role_depart": "r6",
+  "element": "Synthèse",
+  "info": {
+   "tag": "BUTTON",
+   "href": null,
+   "cls": "filtre",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Paul R. · chef de mission · espace du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "sur place (affichage)",
+  "erreurs_js": []
+ },
+ {
+  "code": "Dossiers (menu)",
+  "depart": "18:R18.1-onglets-role-sans-acces-conseil-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r6",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.2-page-dossiers-vue-sv-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "Tous4"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse (onglet)",
+  "depart": "18:R18.1-onglets-role-sans-acces-conseil-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r6",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Dossiers (menu)",
+  "depart": "18:R18.1-onglets-role-sans-acces-juridique-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r6",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.2-page-dossiers-vue-sv-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "Tous4"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse (onglet)",
+  "depart": "18:R18.1-onglets-role-sans-acces-juridique-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r6",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Dossiers (menu)",
+  "depart": "18:R18.1-onglets-paie-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r6",
+  "element": "Dossiers",
+  "info": {
+   "tag": "A",
+   "href": "../13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:N13.2-page-dossiers-vue-sv-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Sarah V. Membre du cabinet",
+  "actif": [
+   "Tous4"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Synthèse (onglet)",
+  "depart": "18:R18.1-onglets-paie-0702-sarah-v | r12 Sarah V. Membre du cabinet",
+  "role_depart": "r6",
+  "element": "Synthèse",
+  "info": {
+   "tag": "A",
+   "href": "../16/N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+   "cls": "filtre essai-b essai-exemple",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b | r12 Inès B. Membre du cabinet",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Inès B. Membre du cabinet",
+  "actif": [
+   "Synthèse"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "20:N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres | r8 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/E26.11-palette-ouverte.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "20:N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres | r8 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "../11/E11.1-tableau-de-bord-d-un-etablissement.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "11:E11.1-tableau-de-bord-d-un-etablissement | r8 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "20:N20.1-fil-comptable-clos | r11 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c | r11 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Accueil (menu)",
+  "depart": "20:N20.1-fil-comptable-clos | r11 ",
+  "role_depart": "r6",
+  "element": "Accueil",
+  "info": {
+   "tag": "A",
+   "href": "../13/R13.1-accueil-proprietaire-etapes-depliees.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:R13.1-accueil-proprietaire-etapes-depliees | r11 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [
+   "Tout43",
+   "Tous9"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "20:N20.1-relance-envoyee-demande-comptable | r11 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c | r11 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Accueil (menu)",
+  "depart": "20:N20.1-relance-envoyee-demande-comptable | r11 ",
+  "role_depart": "r6",
+  "element": "Accueil",
+  "info": {
+   "tag": "A",
+   "href": "../13/R13.1-accueil-proprietaire-etapes-depliees.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "13:R13.1-accueil-proprietaire-etapes-depliees | r11 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour Claire D. · propriétaire du cabinet · espace du cabinet",
+  "actif": [
+   "Tout43",
+   "Tous9"
+  ],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres | r8 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/E26.11-palette-ouverte.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres | r8 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "../11/E11.1-tableau-de-bord-d-un-etablissement.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "11:E11.1-tableau-de-bord-d-un-etablissement | r8 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "20b:N20.6-confirmation-suppression-charge-valider-apres | r8 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/E26.11-palette-ouverte.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "20b:N20.6-confirmation-suppression-charge-valider-apres | r8 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "../11/E11.1-tableau-de-bord-d-un-etablissement.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "11:E11.1-tableau-de-bord-d-un-etablissement | r8 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "23:N23.1-fiche-facture-avec-lien-retire-section-paiement | r8 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/E26.11-palette-ouverte.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "23:N23.1-fiche-facture-avec-lien-retire-section-paiement | r8 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "E23.9-a-faire-etablissement-responsable.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "23:E23.9-a-faire-etablissement-responsable | r8 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour H. Perrin · responsable · Montreuil",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Rechercher (en-tête)",
+  "depart": "23:N23.7-banque-societe-apres-affectation-versement-strip | r1 ",
+  "role_depart": "r6",
+  "element": "null",
+  "info": {
+   "tag": "A",
+   "href": "../26/N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire.html",
+   "cls": "srch essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "AUCUN CHANGEMENT",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour S. Haddad · propriétaire · SAS Mobile Express",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ },
+ {
+  "code": "Tableau de bord (menu)",
+  "depart": "23:N23.7-banque-societe-apres-affectation-versement-strip | r1 ",
+  "role_depart": "r6",
+  "element": "Tableau de bord",
+  "info": {
+   "tag": "A",
+   "href": "E23.9-a-faire-societe.html",
+   "cls": "ni essai-b",
+   "titre": null
+  },
+  "clic": "ok",
+  "arrivee": "23:E23.9-a-faire-societe | r1 ",
+  "role_arrivee": "r6",
+  "autre_exemple": "Écran dessiné pour S. Haddad · propriétaire · SAS Mobile Express",
+  "actif": [],
+  "attendu": "ailleurs",
+  "erreurs_js": []
+ }
+]

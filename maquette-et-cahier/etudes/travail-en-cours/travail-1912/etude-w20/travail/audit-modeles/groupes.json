@@ -1,0 +1,311 @@
+{
+"accueil-c-209": [
+"13__R13.1-accueil-cabinet-non-actif",
+"13__R13.1-accueil-cabinet-suspendu",
+"13__R13.1-accueil-proprietaire",
+"13__R13.1-accueil-proprietaire-etapes-depliees",
+"13__R13.1-accueil-sans-dossier",
+"13__R13.2-accueil-assistante-paie",
+"13__R13.2-accueil-chef-de-mission",
+"13__R13.2-accueil-membre-sans-role",
+"24__R24.2-accueil-du-cabinet-espace-du-cabinet",
+"24__R24.2-accueil-du-cabinet-menu-et-a-faire",
+"26b__F26.22-R13.1-accueil-proprietaire",
+"26b__F26.22-R13.2-accueil-chef-de-mission"
+],
+"collaborateurs-210": [
+"13__R13.4-membres",
+"13__R13.4-membres-avis-quinze-fois",
+"13__R13.4-membres-vue-membre",
+"13__R13.4-nouveau-membre",
+"26b__F26.22-R13.4-membres"
+],
+"equipe-droits-219": [
+"13__R13.4-designer-responsable",
+"13__R13.4-equipes-des-dossiers",
+"26b__F26.22-R13.4-equipes-des-dossiers"
+],
+"verification-211": [
+"1d__images-module-2d-VC7-membre-a-declarer",
+"1d__images-module-2d-VC7-membre-verifiee"
+],
+"identite-212": [
+"13__R13.5-identite-du-cabinet",
+"13__R13.5-identite-du-cabinet-membre"
+],
+"clients-213": [
+"13__R13.3-dossiers-membre",
+"13__R13.3-dossiers-proprietaire",
+"13__R13.3-dossiers-vide",
+"13__R13.3-inviter-limite-du-jour",
+"13__R13.3-inviter-sur-piliqi",
+"13__R13.3-mettre-fin-au-lien",
+"13__R13.3-nouveau-dossier",
+"24__R24.1-dossiers-invitations-envoyees-qui-paie",
+"24__R24.1-inviter-sur-piliqi-qui-paie",
+"26b__F26.22-R13.3-dossiers-membre",
+"26b__F26.22-R13.3-dossiers-proprietaire"
+],
+"telecharger-214": [
+"14__R14.4-aucun-dossier",
+"14__R14.4-clients-du-membre",
+"14__R14.4-telechargement-pret-et-expire",
+"14__R14.4-telecharger-les-documents",
+"26b__F26.22-R14.4-clients-du-membre"
+],
+"journal-audit-215": [
+"13__R13.6-journal-d-audit",
+"13__R13.6-journal-d-audit-periode-vide",
+"25__R25.1-journal-du-cabinet-actes-de-l-editeur"
+],
+"a-traiter-216": [
+"15__R15.2-a-faire-borne-au-role",
+"15__R15.2-a-faire-du-cabinet",
+"15__R15.2-a-faire-filtre-par-dossier",
+"15__R15.2-a-faire-vide",
+"15__R15.2-a-traiter-retire",
+"26b__F26.22-R15.2-a-faire-borne-au-role"
+],
+"echeancier-217": [
+"17__R17.5-echeancier-chef-de-mission",
+"17__R17.5-echeancier-dates-2028-a-confirmer",
+"17__R17.5-echeancier-etats-et-natures",
+"17__R17.5-echeancier-gestionnaire-de-paie",
+"17__R17.5-echeancier-juriste",
+"26b__F26.22-R17.5-echeancier-chef-de-mission"
+],
+"messagerie-218": [
+"15__R15.3-messagerie",
+"15__R15.3-messagerie-cabinet-non-verifie",
+"15__R15.3-messagerie-gestionnaire-de-paie",
+"15__R15.3-messagerie-vide",
+"15__R15.3-nouveau-fil"
+],
+"journal-dossiers-221": [
+"16__R16.7-journal-des-dossiers-membre",
+"16__R16.7-journal-des-dossiers-periode-vide",
+"16__R16.7-journal-des-dossiers-proprietaire",
+"26b__F26.22-R16.7-journal-des-dossiers-membre"
+],
+"juridique-229": [
+"18__R18.4-juridique-portefeuille-juriste",
+"18__R18.4-juridique-portefeuille-signataire",
+"26b__F26.22-R18.4-juridique-portefeuille-signataire"
+],
+"dos-synthese": [
+"16__R16.1-synthese-a-faire-de-la-comptabilite",
+"16__R16.1-synthese-client-non-lie",
+"16__R16.1-synthese-lien-insuffisant",
+"16__R16.1-synthese-lien-termine",
+"16__R16.1-synthese-sans-signataire",
+"16__R16.1-synthese-societe-suspendue",
+"16__R16.1-synthese-tenue-dans-piliqi",
+"16__R16.1-synthese-tenue-hors-de-piliqi",
+"16__R16.1-synthese-tenue-par-mon-cabinet",
+"26b__F14.11a-R16.1-synthese-tenue-par-mon-cabinet",
+"26b__F26.22-R16.1-synthese-tenue-dans-piliqi"
+],
+"dos-fiche": [
+"13__R13.3-dossier-equipe-proposee",
+"13__R13.3-dossier-lien-termine",
+"16__R16.2-fiche-chef-de-mission",
+"16__R16.2-fiche-collaboratrice",
+"26b__F26.22-R13.3-dossier-lien-termine",
+"26b__F26.22-R16.2-fiche-chef-de-mission"
+],
+"dos-pieces": [
+"16__R16.3-pieces-assistante",
+"16__R16.3-pieces-sans-signataire",
+"16__R16.3-pieces-tenue-dans-piliqi",
+"16__R16.3-pieces-tenue-par-mon-cabinet"
+],
+"dos-banque": [
+"13__N13.4-comptabilite-tenue-par-le-cabinet-banque",
+"16__R16.4-banque-non-partagee",
+"16__R16.4-banque-tenue-dans-piliqi",
+"16__R16.4-banque-tenue-par-mon-cabinet",
+"16__R16.4-recettes-et-depenses",
+"23__R23.2-banque-versement-du-prestataire-a-affecter",
+"23__R23.2-banque-versement-du-prestataire-affecte"
+],
+"dos-ecritures": [
+"13__N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+"16__R16.5-ecritures-brouillards",
+"16__R16.5-ecritures-copie-au-rattachement",
+"16__R16.5-ecritures-exercice-clos",
+"16__R16.5-ecritures-validees-et-extourne"
+],
+"dos-comptes": [
+"13__N13.4-comptabilite-tenue-par-le-cabinet-comptes",
+"16__R16.6-comptes-balance",
+"16__R16.6-comptes-clients",
+"16__R16.6-comptes-fournisseurs",
+"16__R16.6-comptes-grand-livre",
+"16__R16.6-comptes-grand-livre-sans-mouvement"
+],
+"dos-tva": [
+"17__N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+"17__R17.1-tva-a-preparer",
+"17__R17.1-tva-accord-donne",
+"17__R17.1-tva-collaboratrice-prepare-sans-valider",
+"17__R17.1-tva-dossier-non-lie",
+"17__R17.1-tva-envoyee-pour-accord",
+"17__R17.1-tva-lettre-de-mission-non-signee",
+"17__R17.1-tva-lien-partiel",
+"17__R17.1-tva-lien-termine",
+"17__R17.1-tva-noter-le-depot",
+"17__R17.1-tva-preparee",
+"17__R17.1-tva-rectificative-a-la-baisse",
+"17__R17.1-tva-rectificative-apres-la-date-limite",
+"17__R17.1-tva-rejetee",
+"17__R17.1-tva-rejetee-apres-l-echeance",
+"17__R17.1-tva-relance-envoyee",
+"17__R17.1-tva-remplace-un-depot",
+"17__R17.1-tva-sans-chef-de-mission",
+"17__R17.1-tva-sans-signataire",
+"17__R17.1-tva-societe-suspendue",
+"17__R17.1-tva-teletransmise",
+"17__R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+"26b__F14.11a-R17.1-tva-preparee",
+"26b__F26.22-R17.1-tva-lien-termine"
+],
+"dos-controles": [
+"13__N13.4-comptabilite-tenue-par-le-cabinet-controles",
+"17__R17.2-controles",
+"17__R17.2-controles-assistante-lecture",
+"17__R17.2-controles-collaboratrice-comptable",
+"17__R17.2-controles-dossier-bnc",
+"17__R17.2-controles-exercice-clos",
+"17__R17.2-revision-cycles-et-visas"
+],
+"dos-declaration-2035": [
+"17__R17.3-declaration-2035-a-preparer",
+"17__R17.3-declaration-2035-deposee-et-notee",
+"17__R17.3-declaration-2035-noter-le-depot",
+"17__R17.3-declaration-2035-preparee"
+],
+"dos-mission": [
+"17__R17.4-mission-chef-de-mission",
+"17__R17.4-mission-collaboratrice-son-temps",
+"17__R17.4-mission-lettre-non-signee",
+"17__R17.4-mission-signataire-lettre-a-signer",
+"17__R17.4-mission-signee-hors-de-piliqi",
+"17__R17.4-mission-temps-au-dela-du-budget"
+],
+"dos-echanges": [
+"15__R15.1-annuler-une-demande",
+"15__R15.1-echanges-cabinet-non-verifie",
+"15__R15.1-echanges-consultation",
+"15__R15.1-echanges-dossier-non-relie",
+"15__R15.1-echanges-du-dossier",
+"15__R15.1-echanges-gestionnaire-de-paie",
+"15__R15.1-echanges-lien-termine",
+"15__R15.1-echanges-membre-retire",
+"15__R15.1-echanges-proprietaire-en-lecture",
+"15__R15.1-echanges-question-close-et-fil-clos",
+"15__R15.1-echanges-sans-echange",
+"15__R15.1-echanges-sans-paie",
+"15__R15.1-joindre-des-fichiers",
+"15__R15.1-nouveau-fil",
+"15__R15.1-passer-en-paie",
+"15__R15.1-redemander",
+"26b__F16.10-echanges-dossier-non-relie",
+"26b__F26.22-R15.1-echanges-lien-termine"
+],
+"dos-conseil": [
+"18__R18.1-conseil-et-is-dispense-du-4e-acompte",
+"18__R18.1-conseil-et-is-dossier-non-lie",
+"18__R18.1-conseil-et-is-estimation-preparee",
+"18__R18.1-conseil-et-is-estimation-remise",
+"18__R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice",
+"18__R18.1-conseil-et-is-taux-normal-conditions-non-cochees",
+"18__R18.1-onglets-dossier-sans-signataire",
+"18__R18.1-onglets-lettre-de-mission-sans-conseil",
+"18__R18.1-onglets-lettre-de-mission-sans-juridique",
+"18__R18.1-onglets-lettre-de-mission-sans-paie",
+"18__R18.1-onglets-lien-termine",
+"18__R18.1-onglets-partage-ferme-juridique",
+"18__R18.1-onglets-partage-ferme-paie",
+"18__R18.1-onglets-sans-role-page-introuvable",
+"18__R18.1-onglets-societe-suspendue"
+],
+"dos-paie": [
+"18__R18.2-paie-et-dsn-aucune-paie",
+"18__R18.2-paie-et-dsn-depot-remplace",
+"18__R18.2-paie-et-dsn-dsn-a-deposer",
+"18__R18.2-paie-et-dsn-dsn-deposee",
+"18__R18.2-paie-et-dsn-dsn-rejetee",
+"18__R18.2-paie-et-dsn-etablissements-employeurs",
+"18__R18.2-paie-et-dsn-proprietaire-sans-role",
+"21__R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+"21__R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret",
+"26b__F14.11a-R18.2-paie-et-dsn-dsn-a-deposer",
+"26b__F18.19-R18.2-paie-et-dsn-dsn-a-deposer"
+],
+"dos-juridique": [
+"18__R18.3-juridique-associe-unique-dirigeant",
+"18__R18.3-juridique-comptes-a-approuver",
+"18__R18.3-juridique-comptes-approuves",
+"18__R18.3-juridique-delai-passe",
+"18__R18.3-juridique-distribution",
+"18__R18.3-juridique-fenetre-distribution",
+"18__R18.3-juridique-fenetre-formalite",
+"18__R18.3-juridique-fenetre-programmer"
+],
+"dos-charges": [
+"14__R14.2-charges-assistante",
+"14__R14.2-charges-collaboratrice",
+"14__R14.2-charges-sans-report-du-credit",
+"14__R14.2-charges-sans-signataire",
+"14__R14.2-renvoyer-une-charge",
+"14__R14.2-role-sans-acces",
+"17__F17.12-R14.2-charges-collaboratrice",
+"17__F17.12-R14.2-renvoyer-une-charge"
+],
+"accueil-portefeuille-110": [
+"13__R13.1-accueil-cabinet-non-actif",
+"13__R13.1-accueil-cabinet-suspendu",
+"13__R13.1-accueil-proprietaire",
+"13__R13.1-accueil-proprietaire-etapes-depliees",
+"13__R13.1-accueil-sans-dossier",
+"13__R13.2-accueil-assistante-paie",
+"13__R13.2-accueil-chef-de-mission",
+"13__R13.2-accueil-membre-sans-role",
+"24__R24.2-accueil-du-cabinet-espace-du-cabinet",
+"24__R24.2-accueil-du-cabinet-menu-et-a-faire",
+"26b__F26.22-R13.1-accueil-proprietaire",
+"26b__F26.22-R13.2-accueil-chef-de-mission"
+],
+"menu-cabinet": [
+"1d__REF-11-menu-proprietaire-espace-du-cabinet",
+"1d__REF-12-menu-membre-chef-de-mission-espace-du-cabinet",
+"21__R21.1-menu-du-cabinet-donnees-personnelles",
+"22__R22.1-menu-du-cabinet-api-et-webhooks",
+"25__R25.2-menu-du-cabinet-assistance-de-piliqi",
+"24__R24.2-accueil-du-cabinet-menu-et-a-faire"
+],
+"menu-du-compte": [
+"26__R26.1-menu-du-compte-du-cabinet-informations-legales",
+"26__R26.1-menu-du-compte-du-cabinet-ouvert"
+],
+"cloche": [
+"26__R26.2-carte-de-notification-cabinet-ouverture-de-session",
+"26__R26.2-carte-de-notification-cabinet-trois-cartes",
+"26__R26.2-carte-de-notification-cabinet-une-carte"
+],
+"soc-charges": [
+"17__F17.12-E14.1-charges-expert-comptable",
+"17__F17.12-F14.10-tva-du-mois-votre-tableau-de-bord",
+"17__F17.12-F14.9-types-de-charge-montres-au-comptable"
+],
+"soc-tva": [
+"17__F17.4-E14.2-noter-une-ca3",
+"17__F17.4-E14.2-tva-credit-a-verifier",
+"17__N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+"17__N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres",
+"17__N17.8-accord-sur-la-ca3-compte-et-montant",
+"17__N17.8-accord-sur-la-ca3-paiement-partiel",
+"17__N17.8-accord-sur-la-ca3-sans-compte",
+"17__N17.8-accord-sur-une-rectificative-a-la-baisse"
+]
+}

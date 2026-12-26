@@ -1,0 +1,65 @@
+W2 : 32 pages ; 63 problèmes ; 1 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W2/rapport-cumule.json (page images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html
+  PROBLÈME images-module-1d/images-module-07-E7.4-factures-et-devis-validite-et-conditions.html : ligne de bande du plan absente (champ « bande ») : Ajout · avant « Enregistrer », le bloc « Logo » : « Aucun logo », le bouton « Déposer un logo » et l’aide « PN
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.6-fiche-facture-envois-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.6-fiche-facture-envois-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.6-fiche-facture-envois-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.6-fiche-facture-envois-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W2/rapport-cumule.json (page images-module-1d/images-module-07-E7.6-fiche-facture-envois.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-07-E7.6-fiche-facture-envois.html
+  PROBLÈME images-module-1d/images-module-07-E7.6-fiche-facture-envois.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail » (documents-de-vente.md l. 129 ; d
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W2/rapport-cumule.json (page images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html
+  PROBLÈME images-module-1d/images-module-07-E7.2-fiche-devis-accepte-envois.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté porte deux 
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi-clair-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi-sombre-1280.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi-clair-390.webp
+  PROBLÈME image absente /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W2/rapport-cumule.json (page images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html
+  PROBLÈME images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Imprimer un bon de livraison » après « Envoyer par e-mail » (documents-de-vente.md l. 129 ; d
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/maquette/maquette-et-cahier/en-cours/images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation-sombre-390.webp
+  PROBLÈME rapport de capture absent : dessin-1d/ECH-W2/rapport-cumule.json (page images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation.html)
+  PROBLÈME bande : aucune ligne nouvelle images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation.html
+  PROBLÈME images-module-1d/images-module-07-E7.2-fiche-devis-accepte-retractation.html : ligne de bande du plan absente (champ « bande ») : Ajout · bouton « Imprimer un bon de livraison » après « Transformer en facture » (le devis accepté DEV-MTR-202
+  PROBLÈME absente images-module-05/N5.13-proposer-depuis-le-stock-bas-vide.html
+  PROBLÈME absente images-module-05/N5.13-proposer-depuis-le-stock-bas.html
+  PROBLÈME absente images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html
+  PROBLÈME absente images-module-05/N5.14-commande-brouillon.html
+  PROBLÈME absente images-module-05/N5.14-commande.html
+  PROBLÈME absente images-module-05/N5.14-commande-refus-annuler.html
+  PROBLÈME absente images-module-05/N5.15-reprendre-une-commande-vide.html
+  PROBLÈME absente images-module-05/N5.15-reprendre-une-commande.html
+  PROBLÈME absente images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html
+  PROBLÈME absente images-module-06/N6.13-modeles-repetes-vide.html
+  PROBLÈME absente images-module-06/N6.13-modeles-repetes.html
+  PROBLÈME absente images-module-06/N6.13-modeles-repetes-vendeur.html
+  PROBLÈME absente images-module-06/N6.14-modele-repete-nouveau.html
+  PROBLÈME absente images-module-06/N6.14-modele-repete.html
+  PROBLÈME absente images-module-06/N6.14-modele-repete-refus-prix.html
+  PROBLÈME absente images-module-06/N6.15-a-emettre-vide.html
+  PROBLÈME absente images-module-06/N6.15-a-emettre.html
+  PROBLÈME absente images-module-06/N6.15-a-emettre-refus-prix-fixe.html
+  PROBLÈME absente images-module-07/N7.10-logo-vide.html
+  PROBLÈME absente images-module-07/N7.10-logo.html
+  PROBLÈME absente images-module-07/N7.10-logo-refus-svg.html
+  PROBLÈME absente images-module-07/N7.11-apercu-du-pdf-avec-le-logo-sans-logo.html
+  PROBLÈME absente images-module-07/N7.11-apercu-du-pdf-avec-le-logo.html
+  PROBLÈME absente images-module-07/N7.12-imprimer-un-bon-de-livraison-sans-bien.html
+  PROBLÈME absente images-module-07/N7.12-imprimer-un-bon-de-livraison.html
+  PROBLÈME absente images-module-07/N7.12-imprimer-un-bon-de-livraison-refus-quantite.html
+  PROBLÈME absente images-module-07/N7.13-bon-de-livraison-imprime.html
+  PROBLÈME LISEZMOI absent : images-module-1d/LISEZMOI-ECH-W2.md
+  à relire fichiers changés des lots AB1 (159), AB2 (151), AB3 (135), dessinés en même temps (leur porte les vérifie)

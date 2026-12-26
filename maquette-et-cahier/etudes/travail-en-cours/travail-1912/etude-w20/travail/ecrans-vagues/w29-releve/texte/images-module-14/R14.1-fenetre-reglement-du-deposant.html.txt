@@ -1,0 +1,170 @@
+Règlement du déposant · fenêtre de lecture · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Règlement du déposant DV-NTE-2027-0031 (Étienne Gaillard), vu par Inès B., collaboratrice comptable : le numéro de la carte du suivi des pièces ouvre en lecture la facture du dépôt-vente, au nom du déposant tel qu'il est écrit, avec son contrat de dépôt signé et, sous la même case, le règlement : montant, mode, date et référence (cabinet-hors-des-etablissements.md l. 20).
+Note · le fond n'a plus le bandeau « Question envoyée au client. » : la fenêtre s'ouvre depuis le suivi des pièces, pas juste après l'envoi d'une question ; la question du 03/12 sur une autre pièce reste à sa ligne (cabinet-hors-des-etablissements.md l. 20).
+Ajout · ni le numéro de la pièce d'identité du déposant, ni rien du livre de police ; réglé par virement, sans caisse ni clôture (cabinet-hors-des-etablissements.md l. 19 et l. 20).
+Ajout · la pièce est « À traiter » : « Marquer traitée » et « Poser une question » (cabinet-hors-des-etablissements.md l. 23).
+Données fixes · choisis pour l'exemple : l'objet (montre connectée d'occasion), la date de signature du contrat (14/10/2027) et la référence du virement « — » ; le n° 31 suit le « dépôt n° 32 » de DV-NTE-2027-0032.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés
+CD PR IB SV
+Espace relié depuis le 01/02/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Collaborateur comptable marque les pièces, valide les charges
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 3
+Exercice 2027
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Suivi des pièces · novembre 2027
+À traiter 3
+Questions au client 2
+Traitées 2
+Toutes 7
+Toutes
+Ventes
+Achats
+Avoirs
+Encaissements
+Journées de caisse
+Tout sélectionner
+3 pièces sélectionnées
+Marquer traitées
+Remettre à traiter
+Poser une question
+Mardi 23 novembre 2027
+[CASE]
+Encaissement
+TK-NTE-2027-008041
+Nantes · Talensac · Ventes au comptoir · CA-CB-NTE
+189,00 € TTC Traitée
+Remettre à traiter
+Question
+Vendredi 12 novembre 2027
+[CASE]
+Facture d'achat
+F-2027-1011
+Nantes · Talensac · Câbles et Co · AC-NTE
+Pièce nouvelle d'un mois déjà traité · ajoutée après le 25/11
+Question posée le 03/12 : « Pouvez-vous nous envoyer le bon de livraison de cette facture ? » · Réponse attendue le 10/12
+504,00 € TTC Question au client
+Traitée
+Lundi 8 novembre 2027
+[CASE cochee]
+Règlement du déposant
+DV-NTE-2027-0031
+Nantes · Talensac · Étienne Gaillard · CA-VIR-NTE
+Papier lu
+360,00 € TTC À traiter
+Traitée
+Question
+Vendredi 5 novembre 2027
+[CASE cochee]
+Rachat
+RB-NTE-2027-0415
+Nantes · Talensac · Anaïs Bonnet · AC-NTE
+Papier manquant
+98,00 € TTC À traiter
+Traitée
+Question
+Mercredi 3 novembre 2027
+[CASE]
+Facture d'achat
+F-2027-0988
+Nantes · Talensac · Distrib. Électro Ouest · AC-NTE
+Réponse reçue le 02/12
+2 208,00 € TTC Question au client
+Traitée
+Mardi 2 novembre 2027
+[CASE]
+Rachat
+RB-NTE-2027-0412
+Nantes · Talensac · Léa Dupuy · AC-NTE
+Papier lu
+210,00 € TTC Traitée
+Remettre à traiter
+Question
+[CASE cochee]
+Paiement du rachat
+RB-NTE-2027-0412
+Nantes · Talensac · Léa Dupuy · CA-ESP-NTE
+Papier lu
+210,00 € TTC À traiter
+Traitée
+Question
+Un paiement de rachat et un règlement de déposant se lisent ici, sous « Factures d'achat », avec le papier du rachat ou du dépôt.
+Règlement du déposant n° DV-NTE-2027-0031
+Journal CA-VIR-NTE · lecture avec la pièce d'achat
+TROC MULTIMÉDIA
+Nantes · Talensac
+7 rue Talensac, 44000 Nantes
+Règlement d'un déposant
+DV-NTE-2027-0031
+Du 08/11/2027
+Déposant, tel qu'écrit sur la pièce Étienne Gaillard
+Pièce d'achat · facture du dépôt-vente
+Désignation
+Qté
+Prix d'achat
+TVA
+Montre connectée d'occasion
+1
+360,00 €
+—
+Total payé 360,00 €
+Contrat de dépôt n° 31
+Signé par le déposant · 14/10/2027
+Règlement noté sous la même case
+Montant
+360,00 €
+Mode
+Virement
+Date
+08/11/2027
+Référence
+—
+À traiter Lecture seule : la pièce est telle que l'établissement l'a émise ou reçue.
+Marquer traitée Poser une question Fermer

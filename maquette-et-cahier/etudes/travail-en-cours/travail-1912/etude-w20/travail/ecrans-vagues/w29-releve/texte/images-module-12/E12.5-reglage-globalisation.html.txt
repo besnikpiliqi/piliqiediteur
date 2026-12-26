@@ -1,0 +1,67 @@
+Paramètres fiscaux
+Annotation de maquette · ne se code pas
+Ajout · E12.5 · Les paramètres fiscaux de la société (propriétaire ou administrateur qui modifie les réglages fiscaux) : le bloc « Globalisation de la marge », avec l'historique des réglages datés (en ajout seul) et le geste « Ajouter un réglage daté ».
+Ajout · E12.5 · chaque réglage s'inscrit au journal d'audit, avec son auteur et sa date d'effet.
+D14 · R117 · globalisation : réglage de toute la société, dans ses réglages fiscaux ; relevé par taux sur la période de la CA3 ; un excédent d'achats ne donne jamais de restitution ; lu par qui voit la TVA de la société.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Paramètres fiscaux de la société
+Régime de TVA *
+Réel normal, déclaration mensuelle (CA3)
+Réel normal, déclaration trimestrielle (CA3)
+Franchise en base de TVA
+Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d'affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l'année précédente et 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n'existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l'e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.
+[CASE] Option pour les débits
+Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d'après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises.
+Mois de fin d'exercice *
+Janvier
+Février
+Mars
+Avril
+Mai
+Juin
+Juillet
+Août
+Septembre
+Octobre
+Novembre
+Décembre
+Verrouillé depuis la première vente de l'un de vos établissements.
+[CASE] La société est membre d'un assujetti unique (groupe TVA, art. 256 C du CGI)
+PILIQI ne gère pas encore les sociétés membres d'un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n'est possible.
+Enregistrer
+Globalisation de la marge
+Réglage facultatif de toute la société, pour tous ses objets sur la marge : la TVA se calcule à la clôture de chaque période de déclaration, par un relevé numéroté, sur l'ensemble des ventes et des achats de la période. Il prend effet le premier jour d'une période de déclaration.
+Globaliser la marge · depuis le 01/12/2027 · noté le 20/11/2027 par S. Haddad
+Ajouter un réglage daté
+Un réglage se note sans jamais s'effacer : un nouveau réglage, avec sa date d'effet, remplace le précédent pour l'avenir.

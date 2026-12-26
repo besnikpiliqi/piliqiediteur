@@ -1,0 +1,23 @@
+plan.json : 213 pages (130 changées, 83 nouvelles), 331 changements, 15 questions
+W1 : 35 pages
+W1b : 32 pages
+W2 : 32 pages
+W3 : 33 pages
+W4 : 30 pages
+W5 : 33 pages
+W6 : 18 pages
+QM140 : 5 changements liés
+QM141 : 28 changements liés
+QM142 : 11 changements liés
+QM143 : 11 changements liés
+QM144 : 3 changements liés
+QM145 : 1 changements liés
+QM146 : 4 changements liés
+QM147 : 2 changements liés
+QM148 : 0 changements liés
+QM149 : 2 changements liés
+QM150 : 2 changements liés
+QM151 : 5 changements liés
+QM152 : 0 changements liés
+QM153 : 2 changements liés
+QM154 : 1 changements liés

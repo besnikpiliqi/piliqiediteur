@@ -1,0 +1,60 @@
+{
+ "partie": "site-public/securite-et-donnees",
+ "ecrans": [
+  {
+   "code": "SP7",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP7-securite-et-donnees.html",
+     "titre": "PILIQI · Sécurité et données",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vos données sont en France, vos documents se gardent dix ans, et vous pouvez toujours partir avec.",
+     "Hébergées en France, sauvegardées ailleurs",
+     "L’hébergement",
+     "Après une panne",
+     "Vous, et l’éditeur seulement par un moyen tracé",
+     "Chaque société est isolée",
+     "La double authentification",
+     "Qui doit l’activer",
+     "À chaque connexion",
+     "Vos appareils",
+     "Un appareil jamais vu",
+     "Un e-mail vous prévient",
+     "Un journal d’audit chaîné et protégé",
+     "Dix ans, même après la fin de l’abonnement",
+     "Les données de vos clients",
+     "Le contrat et les sous-traitants",
+     "Une demande d’un de vos clients",
+     "Vous partez avec tout",
+     "Les pages légales, à un clic",
+     "Essayez PILIQI sans inscription."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "L’hébergementVos données et leurs sauvegardes sont hébergées en France, chez Scaleway, chiffrées en transit (TLS 1.2 au moins) et au repos (",
+     "Chaque société est isoléeChaque société est isolée des autres, et l’éditeur n’accède aux données de votre société que par un moyen prévu pou",
+     "La double authentificationLa double authentification se met en service avec l’application de votre choix et dix codes de secours, et se rede",
+     "Qui doit l’activerLa double authentification est obligatoire pour le propriétaire et les administrateurs.",
+     "À chaque connexionÀ chaque connexion, vous voyez la date de la précédente ; un compte suspendu ou retiré est déconnecté aussitôt, partout, e",
+     "Vos appareilsVotre profil montre les appareils connectés à votre compte et vos dernières connexions ; un clic déconnecte tous les autres app",
+     "Un appareil jamais vuUne connexion depuis un appareil jamais vu ? PILIQI vous prévient par e-mail.",
+     "Un e-mail vous prévientUn e-mail vous prévient, à votre adresse si votre compte en a une, quand votre compte se connecte depuis un appareil ",
+     "Un journal d’audit chaîné et protégéLes opérations importantes s’inscrivent à un journal d’audit chaîné et protégé, que seul le propriétaire",
+     "Vos documents, registres et journaux se gardent dix ans, sans aucune purge, même après la fin de votre abonnement, et une société résiliée g",
+     "Le contrat et les sous-traitantsLe contrat de sous-traitance des données personnelles s’accepte avec les conditions générales ; la liste des",
+     "Une demande d’un de vos clientsUne demande d’un de vos clients sur ses données (accès, rectification, effacement…) se note dans « Données pe",
+     "Vous partez ? PILIQI vous livre l’export complet de vos données dans les 30 jours, avec les archives signées de chaque caisse, puis une atte"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

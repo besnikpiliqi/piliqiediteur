@@ -1,0 +1,87 @@
+Nouveau paiement · paiement en ligne grisé, sans compte Stripe connecté
+Annotation de maquette · ne se code pas
+Ajout · E6.11 · dans la Complète, sans compte Stripe connecté, le mode « Paiement en ligne » se montre grisé, avec la phrase qui dit pourquoi ; hors de la Complète, il ne se montre pas (integrations-et-paiement-en-ligne.md l. 34, QW17-6).
+Données fixes · la société a la Complète et n'a pas encore connecté son compte Stripe ; seul le propriétaire le connecte (integrations-et-paiement-en-ligne.md l. 24).
+Repris · l'en-tête, le menu, la page « Nouveau paiement » et ses cadres « Ajout » de images-module-06-E6.11-paiement-titres-restaurant-et-bulle, avec les corrections que dit sa bande.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Créer
+Nouveau paiement
+Encaisser un acompte
+Paiement
+Client *
+Choisir
+Place de marché en ligne
+SAS Nettoyage Pro Est
+Opérateur Mobile Exemple
+Éco-organisme (bonus réparation)
+Atelier Mobile Bruxelles SRL
+Mode de paiement *
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Titres-restaurant
+Chèques-vacances
+Paiement en ligne
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Titres-restaurant
+Chèques-vacances
+Paiement en ligne
+Le paiement en ligne demande un compte Stripe connecté : le propriétaire le connecte dans « Intégrations ».
+Montant reçu * [CHAMP 177,06] €
+Référence [CHAMP ]
+Reçu le [CHAMP 2027-12-03] Chèque : le jour où il vous est remis, ou celui où il arrive par la poste. En savoir plus
+Notes
+Imputation
+Répartissez ce paiement sur une ou plusieurs factures du client : le montant reçu est égal au total imputé.
+Facture
+Échéance
+Reste dû
+Imputé
+FAC-MTR-2027-000394
+03/01/2028
+177,06 €
+[CHAMP 177,06]
+Créer
+Annuler

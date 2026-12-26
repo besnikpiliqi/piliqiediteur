@@ -1,0 +1,68 @@
+OK   départ : A à E vides avant tout dessin (0 ligne(s))
+OK   juste : aucune ligne en A à E pour SP3 et EM24.17
+OK   juste, à dessiner : SP3 et EM24.17 ne sont plus « à dessiner »
+OK   sans-ligne-change : attendu trouvé : WBj-C7 : la bande n.a pas de nouvelle ligne « Changé »
+OK   ppl-20 : attendu trouvé : WBj-C7 : « Paiement par lien » vendu à 20 €
+OK   ppl-case : attendu trouvé : WBj-C7 : « Paiement par lien » avec une case à cocher
+OK   neuf-fonctions : attendu trouvé : WBj-C7 : « neuf fonctions » reste à l.écran
+OK   moi-meme-attribut : attendu trouvé : WBj-C7 : « moi-même ici » reste dans le HTML
+OK   bulle-mauvais-prix : attendu trouvé : WBj-C7 : bulle « Paiement par lien » à 0,30 €
+OK   bulle-du-releve : attendu trouvé : WBj-C7 : texte de bulle du relevé
+OK   citation-morte : attendu trouvé : WBj-C7 : « developpement.md l. 35 » est encore dans la bande; WBj-C7 : cite developpement.md l. 35, ligne vide
+OK   ecran-copie-du-modele : attendu trouvé : WBd EM-C1 : écran nouveau identique à son modèle
+OK   ecran-sans-nouvel-ecran : attendu trouvé : WBd EM-C1 : la bande ne commence pas par la ligne « Nouvel écran »
+OK   ecran-formule : attendu trouvé : WBd EM-C1 : ancien nom de formule à l.écran : « Votre formule »
+OK   page-formule : attendu trouvé : WBj-C7 : ancien nom de formule à l.écran : « l'Étendue »
+OK   page-prix-entier : attendu trouvé : WBj-C7 : montant 45,00 nouveau sur la page
+OK   b-formule-sans-consigne : attendu trouvé : WBj-C7 : texte à changer sans consigne, ancien nom de formule : « ….*l'Étendue
+OK   b-prix-sans-consigne : attendu trouvé : WBj-C7 : texte à changer sans consigne, prix « 25 € HT » ni des règles
+OK   magasin : attendu trouvé : SP3-facture-electronique : le mot « magasin » à l.écran
+OK   citation-hors-bande : attendu trouvé : SP3-facture-electronique : citation de règle ou de question à l.écran
+OK   images-vieilles : attendu trouvé : SP3-facture-electronique : image clair-1280 plus vieille que la page
+OK   page-identique : attendu trouvé : WBj-C7 : page identique à sa copie avant
+OK   ecran-texte-manquant : attendu trouvé : WBd EM-C1 : « Ajouter « Stockage » » n.est pas sur l.écran nouveau
+OK   ecran-montant-invente : attendu trouvé : WBd EM-C1 : montant 12,34 sur l.écran nouveau
+OK   ecran-sans-bande-citee : attendu trouvé : WBd EM-C1 : la bande ne cite pas la règle de l.écran
+OK   menu-sans-caisse : attendu trouvé : WBf\-C1 : menu différent du menu cible; WBf\-C1 : « Caisse » n.est pas en tête de « Ventes »
+OK   figee-changee : attendu trouvé : WBb\-C2 : la variante figée .* a changé
+OK   b-formule-consigne : attendu trouvé : WBa-C5 : consigne qui montre un ancien nom de formule : « Formule Essentielle »
+OK   b-ppl-20-consigne : attendu trouvé : WBb-C7 : consigne qui vend « Paiement par lien » à 20 €
+OK   b-commission-page-societe : attendu trouvé : WBa-C5 : texte de la page « Paiement en ligne » sur images-module-24/N24\.1-abonnement-actif\.html
+OK   b-commission-autre-page : attendu trouvé : WBg-C8 : texte de la page « Paiement en ligne » sur images-module-23/N23\.11-compte-stripe-refuse\.html
+OK   b-case-ailleurs : attendu trouvé : WBf-C4 : case de la commission sur images-module-23/N23\.1-compte-branche\.html
+OK   b-bulle-ailleurs : attendu trouvé : WBf-C4 : texte de la bulle de la commission sur images-module-23/N23\.1-compte-branche\.html
+OK   b-commission-page-du-lien : attendu trouvé : WBf W30-ESSAI-LIEN : la commission sur images-module-23/E23\.3-essai-page-du-lien\.html
+OK   b-place-texte-faux : attendu trouvé : WBi W30-FIN-STOCKAGE : texte de la place ou de la fin du lien qui n.est pas celui de sa règle
+OK   b-citation-morte-oubliee : attendu trouvé : WBa-C5 : citation morte « api-et-webhooks\.md l\. 21 » de la bande, que l.entrée ne remplace pas
+OK   b-citation-juste-morte : attendu trouvé : WBa-C5 : cite api-et-webhooks\.md l\. 99, au-delà de sa fin
+OK   b-citation-dite-morte-vivante : attendu trouvé : WBa-C5 : « abonnements-formules\.md l\. 19 » donnée comme citation morte, mais vivante
+OK   a-recalcul-plafond : attendu trouvé : recalcul : ME-PRIX-FICTIF, ht 250,00 € dans calculs-vague-b\.json, 258,00 € au recalcul
+OK   a-recalcul-annee : attendu trouvé : recalcul : HT-ANNEE, par_mois 67,00 € dans calculs-vague-b\.json, 67,15 € au recalcul
+OK   a-recalcul-versement : attendu trouvé : recalcul : VERS-7Q2F-1202, versement « frais_de_stripe » 28,60 €, 27,16 € au recalcul
+OK   b-place-panneau : attendu trouvé : WBi-C11 : la place dans le panneau d.un établissement \(« Il reste 0 Mo »\)
+OK   b-place-inclus : attendu trouvé : WBa W30-PLACE-PLEINE : texte de la place ou de la fin du lien qui n.est pas celui de sa règle : « 1,2 Go utilisés sur 1 Go inclus »
+OK   b-place-negative : attendu trouvé : WBa W30-PLACE-PLEINE : place négative « -0,2 Go »
+OK   b-lr-bulle : attendu trouvé : WBb-C8 : commission montrée à Logistique Rivage
+OK   b-lr-place : attendu trouvé : WBa-C11 : « 1 Go compris » pour Logistique Rivage, dont le forfait propre comprend 5 Go
+OK   b-fiche-montant : attendu trouvé : WBh-C11 : montant ou place utilisée sur la fiche d.une société vue par l.éditeur
+OK   b-plafond-faux : attendu trouvé : WBa-C9 : « Plafond de 78 € HT par mois » : le plafond de la règle est 79 € HT
+OK   b-490 : attendu trouvé : WBh-C8 : nombre de factures d.avant la carte « 490 »
+OK   b-ht-mois : attendu trouvé : WBa-C13 : société payée à l.année, factures comptées au mois
+OK   b-ht-annee-faux : attendu trouvé : WBa-C13 : nombre de l.année 250
+OK   b-glissee : attendu trouvé : WBi-C11 : bande, « .*abonnements-formules\.md l\. 36 \(le bon de commande.* » : abonnements-formules\.md l\. 36 ne dit pas le bon de commande
+OK   b-l91-oublie : attendu trouvé : WBh W30-A-TRAITER : cite administration-de-l-editeur\.md l\. 91 sans faire montrer « Vérifiez-les
+OK   b-remise-oubliee : attendu trouvé : WBc W30-PDF-HAUSSE-TAUX : cas ME-COM-HAUSSE, remise d.une hausse du taux, sans « Remise d'une hausse du taux »
+OK   b-panneau-sans-manquer : attendu trouvé : WBi C23 : écran du panneau d.un établissement sans « doit_manquer »
+OK   b-citation-titre : attendu trouvé : WBi-C3 : cite guichet-unique-oss\.md l\. 12, un titre
+OK   a-recalcul-ht-annee : attendu trouvé : recalcul : HT-FACTURES-ANNEE, « nombre_de_l_annee_apres » 300, 305 au recalcul
+OK   a-recalcul-toutes : attendu trouvé : recalcul : COM-NOV-TOUTES, ttc 19,28 € dans calculs-vague-b\.json, 19,25 € au recalcul
+OK   a-recalcul-remise : attendu trouvé : recalcul : ME-COM-HAUSSE, remise 0,02 €, 0,01 € au recalcul
+OK   copies-justes : A à E vides avec les copies telles quelles des lots et des calculs (0 ligne(s))
+OK   c23-juste : aucune ligne de la place du panneau pour C23 sans chiffre
+OK   c23-chiffres : attendu trouvé : WBi C23 : la place dans le panneau d.un établissement \(« Il reste 2,1 Mo »\); WBi C23 : « Il reste » est sur l.écran, qui ne doit pas le montrer
+OK   retrait-documents : D signale l'index du module 05 et la ligne 18 du LISEZMOI-ECH-W2
+OK   retrait-F : F à 0 quand la page est absente
+OK   sans-rapport : E signale le rapport absent
+OK   lot-inconnu : code 2
+0 échec(s)
+exit 0

@@ -1,0 +1,420 @@
+{
+ "consignes": "/tmp/claude-0/s/776445562285/scratchpad/etude-w18/consignes-w18.md",
+ "sha256": "1fba21bd2b1eeef9dc8d8fa6771a3d054952f73a288e63e807bdafbc74926332",
+ "base": "HEAD",
+ "lots": {
+  "W18a": {
+   "pages": {
+    "images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html": {
+     "facon": "part",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-06-E6.11-paiement-en-ligne-envoyer-par-e-mail.html",
+     "sections": [
+      "W18a-1"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<li><span>Pièces jointes</span><span>FAC-MTR-2027-000394.pdf et le QR code du lien, en image</span></li>",
+       "<li><span>Pièce jointe</span><span>Le QR code du lien, en image</span></li>",
+       "W18a-1"
+      ],
+      [
+       "retire",
+       [
+        "FAC-MTR-2027-000394.pdf et le QR code du lien, en image"
+       ],
+       "W18a-1"
+      ],
+      [
+       "ajout",
+       "Le QR code du lien, en image",
+       "W18a-1"
+      ],
+      [
+       "html",
+       "<p class=\"fi-desc\">L’e-mail compte comme un envoi de la facture : il se garde avec ses pièces jointes, sur la fiche de la facture.</p>",
+       "<p class=\"fi-desc\">La facture est déjà partie au client le 19/11/2027 : son PDF ne se joint pas.</p><p class=\"fi-desc\">L’e-mail se garde dans les envois de la facture, avec son QR code. Dès que Stripe confirme le paiement, PILIQI envoie au client, à cette adresse, le reçu du paiement en PDF.</p>",
+       "W18a-1"
+      ],
+      [
+       "retire",
+       [
+        "L’e-mail compte comme un envoi de la facture : il se garde avec ses pièces jointes, sur la fiche de la facture."
+       ],
+       "W18a-1"
+      ],
+      [
+       "ajout",
+       "La facture est déjà partie au client le 19/11/2027 : son PDF ne se joint pas.",
+       "W18a-1"
+      ],
+      [
+       "ajout",
+       "Dès que Stripe confirme le paiement, PILIQI envoie au client, à cette adresse, le reçu du paiement en PDF.",
+       "W18a-1"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · pièces jointes : « FAC-MTR-2027-000394.pdf et le QR code du lien, en image » → « Le QR code du lien, en image » : la facture est déjà partie au client le 19/11/2027, avec son lien ; l’e-mail du lien ne joint le PDF de la facture, et ne compte alors comme son envoi, que si elle n’est encore partie au client ni par e-mail ni par la plateforme agréée et que le client n’a pas demandé ses factures sur papier, car la facture se remet dès la vente, jamais après le paiement ; la ligne « Ajout » d’avant qui dit le PDF joint ne vaut plus (integrations-et-paiement-en-ligne.md l. 34, QW17-4).</li>",
+      "<li><b>Changé</b> · « L’e-mail compte comme un envoi de la facture… » → l’e-mail sans PDF se garde dans les envois de la facture, envoi de nature « lien de paiement », sous le jeton de l’envoi ; dès que Stripe confirme le paiement, PILIQI envoie de lui-même au client, à cette adresse, le reçu du paiement en PDF (integrations-et-paiement-en-ligne.md l. 34, QW17-4 ; demandes-repetees.md l. 31 ; emails-audit-fichiers.md l. 26).</li>"
+     ],
+     "bande_base": 3
+    },
+    "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html": {
+     "facon": "part",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-23-E23.1-message-envoye-payer-en-ligne.html",
+     "sections": [
+      "W18a-2"
+     ],
+     "verifs": [
+      [
+       "html",
+       "ou scannez le QR code joint avec l’appareil photo de votre téléphone. La facture est jointe en PDF. Mobile Express · Montreuil · Croix-de-Chavaux</p>",
+       "ou scannez le QR code joint avec l’appareil photo de votre téléphone. Dès que votre paiement est confirmé, son reçu vous est envoyé à cette adresse. Mobile Express · Montreuil · Croix-de-Chavaux</p>",
+       "W18a-2"
+      ],
+      [
+       "retire",
+       [
+        "La facture est jointe en PDF."
+       ],
+       "W18a-2"
+      ],
+      [
+       "ajout",
+       "Dès que votre paiement est confirmé, son reçu vous est envoyé à cette adresse.",
+       "W18a-2"
+      ],
+      [
+       "html",
+       "<p class=\"fi-desc\">Pièces jointes</p><p>FAC-MTR-2027-000394.pdf · QR-FAC-MTR-2027-000394.png</p><p class=\"fi-desc\">Empreintes SHA-256 des pièces jointes</p><p><code class=\"pg-code\">89769f5e45fb88b799e28e4574f749d4f719ef1997685febdcc6ba7b9bfb3b72</code></p><p><code class=\"pg-code\">7ade911512feb2e4d66d2e02b9214bd10123e10de02695a02a3a460e33420813</code></p>",
+       "<p class=\"fi-desc\">Pièce jointe</p><p>QR-FAC-MTR-2027-000394.png</p><p class=\"fi-desc\">Empreinte SHA-256 de la pièce jointe</p><p><code class=\"pg-code\">7ade911512feb2e4d66d2e02b9214bd10123e10de02695a02a3a460e33420813</code></p>",
+       "W18a-2"
+      ],
+      [
+       "retire",
+       [
+        "FAC-MTR-2027-000394.pdf · QR-FAC-MTR-2027-000394.png",
+        "89769f5e45fb88b799e28e4574f749d4f719ef1997685febdcc6ba7b9bfb3b72"
+       ],
+       "W18a-2"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · la facture est déjà partie au client le 19/11/2027 (rangée « Facture, premier envoi » des « Envois ») : l’e-mail du lien ne joint plus son PDF, seulement le QR code du lien, avec son empreinte SHA-256 ; « La facture est jointe en PDF. » → « Dès que votre paiement est confirmé, son reçu vous est envoyé à cette adresse. » ; les lignes d’avant qui disent le PDF de la facture joint ne valent plus (integrations-et-paiement-en-ligne.md l. 34, QW17-4).</li>",
+      "<li><b>Changé</b> · sans PDF, l’envoi est de nature « lien de paiement » : il ne compte pas comme un envoi de la facture, se garde dans ses envois et porte le jeton de l’envoi (integrations-et-paiement-en-ligne.md l. 34 ; demandes-repetees.md l. 31, QW17-4 ; emails-audit-fichiers.md l. 26).</li>"
+     ],
+     "bande_base": 4
+    },
+    "images-module-1d/images-module-23-E23.1-message-envoye-recu-paiement-en-ligne.html": {
+     "facon": "ajout-a-part",
+     "depart": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html",
+     "titre": "Fiche d’une facture payée en ligne : reçu envoyé de lui-même",
+     "compte": "H. Perrin, responsable de l’établissement Montreuil · Croix-de-Chavaux, comme la page de départ",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html",
+     "sections": [
+      "W18a-3"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<tbody><tr><td class=\"\">27/11/2027 à 14:05</td><td class=\"\">Reçu de paiement</td>",
+       "<tbody><tr><td class=\"\">02/12/2027 à 14:06</td><td class=\"\">Reçu de paiement, envoi automatique</td><td class=\"\">compta@sasnettoyagepr.example</td><td class=\"\"><span class=\"pastille pastille--ok pastille--petite\">Remis au serveur du destinataire</span></td><td class=\"\"><a class=\"lien-action\" href=\"#\">Voir le message envoyé</a></td></tr><tr><td class=\"\">27/11/2027 à 14:05</td><td class=\"\">Reçu de paiement</td>",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<div aria-label=\"Message envoyé\" aria-modal=\"true\" class=\"mod fi-mod w2\" role=\"dialog\">",
+       "W18a-3"
+      ],
+      [
+       "ajout",
+       "Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<li><span>Envoyé le</span><span>02/12/2027 à 14:06</span></li>",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<li><span>Envoyé par</span><span>Montreuil · Croix-de-Chavaux, envoi automatique</span></li>",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<li><span>Destinataire</span><span>compta@sasnettoyagepr.example</span></li>",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<li><span>Objet</span><span>Paiement reçu : facture FAC-MTR-2027-000394</span></li>",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<li><span>État de remise</span><span>Remis au serveur du destinataire</span></li>",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<p>Bonjour, nous avons bien reçu votre paiement en ligne de 177,06 € du 02/12/2027 sur la facture FAC-MTR-2027-000394, qui est maintenant payée. Vous trouverez ci-joint le reçu de ce paiement. Mobile Express · Montreuil · Croix-de-Chavaux</p>",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<p class=\"fi-desc\">Pièce jointe</p><p>RP-MTR-2027-000002.pdf</p><p class=\"fi-desc\">Empreinte SHA-256 de la pièce jointe</p><p><code class=\"pg-code\">ea0cae424a9cdfe44c2f0b3d6c9932361d2046ed5e2c7ee9bc919b612519d48d</code></p>",
+       "W18a-3"
+      ],
+      [
+       "html_ajout",
+       "<code class=\"pg-code\">20271202140611.6c2f9e14@envoi.piliqi.example</code>",
+       "W18a-3"
+      ]
+     ],
+     "bande": [
+      "<li><b class=\"marque marque--ajout\">Ajout</b> · E23.1 · dès que Stripe confirme le paiement d’un lien parti par e-mail, PILIQI envoie de lui-même, à la dernière adresse où ce lien est parti, « Paiement reçu : facture FAC-MTR-2027-000394 », avec le reçu du paiement en PDF, au nom de l’établissement, sans membre ; l’envoi se garde dans les « Envois » de la facture, avec « Voir le message envoyé » (integrations-et-paiement-en-ligne.md l. 34, QW17-4 ; emails-audit-fichiers.md l. 26).</li>",
+      "<li><b>Ajout</b> · l’envoi porte le jeton du paiement, l’identifiant de l’événement de Stripe, et ne part qu’une fois ; il compte dans le plafond de l’établissement et, s’il l’atteindrait, part l’heure suivante ; un lien payé sur place, sans e-mail, n’envoie rien de lui-même (demandes-repetees.md l. 31 ; emails-audit-fichiers.md l. 16 ; integrations-et-paiement-en-ligne.md l. 34, QW17-4).</li>",
+      "<li><b>Données fixes</b> · le lien est parti avec l’e-mail de la facture du 19/11/2027 à compta@sasnettoyagepr.example ; passage « Reçu » le 02/12/2027 à 14:05, reçu RP-MTR-2027-000002 envoyé à 14:06 ; empreinte et identifiant du message inventés.</li>",
+      "<li><b>Repris</b> · la fiche de la facture payée en ligne de images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu ; la fenêtre « Message envoyé » de images-module-23-E23.1-message-envoye-recu-de-paiement.</li>"
+     ]
+    },
+    "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html": {
+     "facon": "part",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html",
+     "sections": [
+      "W18a-4"
+     ],
+     "verifs": [
+      [
+       "texte",
+       "Période d’e-reporting du 01/12 au 10/12 à transmettre avant le 20/12.",
+       "Période d’e-reporting du 01/12 au 10/12 transmise le 11/12, sans réponse de la plateforme, échéance le 20/12 : PILIQI la suit, rien à faire de votre côté.",
+       "W18a-4"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · la ligne de l’e-reporting dit sa cause et ce qu’il y a à faire, jamais « à transmettre » : la transmission se fait d’elle-même, chaque journée close partant à la plateforme agréée, et la ligne ne s’affiche que trois jours avant l’échéance d’une période qui n’est pas acceptée ; ici, la période est partie le 11/12 sans réponse de la plateforme ; les mots d’avant « la période d’e-reporting à transmettre avec sa date limite » ne valent plus (tableau-de-bord.md l. 63, QW18-1 ; facture-electronique.md l. 101 et l. 107).</li>"
+     ],
+     "bande_base": 13
+    },
+    "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html": {
+     "facon": "part",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html",
+     "sections": [
+      "W18a-5"
+     ],
+     "verifs": [
+      [
+       "texte",
+       "Période d’e-reporting du 01/12 au 10/12 à transmettre avant le 20/12.",
+       "Période d’e-reporting du 01/12 au 10/12 transmise le 11/12, sans réponse de la plateforme, échéance le 20/12 : PILIQI la suit, rien à faire de votre côté.",
+       "W18a-5"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · la ligne de l’e-reporting dit sa cause et ce qu’il y a à faire, jamais « à transmettre » : la transmission se fait d’elle-même, chaque journée close partant à la plateforme agréée, et la ligne ne s’affiche que trois jours avant l’échéance d’une période qui n’est pas acceptée ; ici, la période est partie le 11/12 sans réponse de la plateforme (tableau-de-bord.md l. 63, QW18-1 ; facture-electronique.md l. 101 et l. 107).</li>"
+     ],
+     "bande_base": 5
+    },
+    "images-module-09/N9.6-e-reporting-periode-en-retard.html": {
+     "facon": "claude",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-09/N9.6-e-reporting-periode-en-retard.html",
+     "sections": [
+      "W18a-6"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<span class=\"pastille pastille--danger pastille--petite\"><span class=\"pastille__point\"></span>En retard</span><span class=\"apercu__raison\">En attente de la clôture du 14/11/2027</span></span></td><td class=\"\" data-l=\"Transmission\">—</td>",
+       "<span class=\"pastille pastille--ok pastille--petite\"><span class=\"pastille__point\"></span>Déposée</span><span class=\"apercu__raison\">sans réponse de la plateforme</span></span></td><td class=\"\" data-l=\"Transmission\"><span class=\"apercu__cell\"><span class=\"nombre-fixe\">TR-005569900-20271120-T1</span><span class=\"apercu__raison\">le 21/11/2027</span></span></td>",
+       "W18a-6"
+      ],
+      [
+       "retire",
+       [
+        "En attente de la clôture du 14/11/2027",
+        "En retard"
+       ],
+       "W18a-6"
+      ],
+      [
+       "ajout",
+       "TR-005569900-20271120-T1",
+       "W18a-6"
+      ],
+      [
+       "texte",
+       "Période d’e-reporting du 11/11 au 20/11 à transmettre avant le 30/11.",
+       "Période d’e-reporting du 11/11 au 20/11 transmise le 21/11, sans réponse de la plateforme, échéance le 30/11 : PILIQI la suit, rien à faire de votre côté.",
+       "W18a-6"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · la période du 11/11 au 20/11 n’attend plus la clôture du 14/11/2027 : la clôture automatique clôt chaque journée passé son minuit et rattrape les journées manquées, si bien qu’aucune période n’attend une clôture à son échéance ; « En retard · En attente de la clôture du 14/11/2027 » → « Déposée · sans réponse de la plateforme », partie le 21/11/2027 (TR-005569900-20271120-T1) et sans réponse à son échéance du 30/11 (caisse-et-clotures.md l. 47 ; facture-electronique.md l. 101 et l. 107).</li>",
+      "<li><b>Changé</b> · la ligne de l’« À faire », en rouge dès le lendemain de l’échéance avec le rappel de la sanction, dit sa cause, jamais « à transmettre » : « Période d’e-reporting du 11/11 au 20/11 transmise le 21/11, sans réponse de la plateforme, échéance le 30/11 : PILIQI la suit, rien à faire de votre côté. » ; la ligne « Nouveau » d’avant, qui dit l’état « En retard » et la ligne « à transmettre », ne vaut plus ; l’état « En retard » ne se lit que dans « À rattraper », pour une société connectée après la date de son obligation (tableau-de-bord.md l. 63, QW18-1 ; facture-electronique.md l. 100).</li>"
+     ],
+     "bande_base": 11
+    },
+    "images-module-09/N9.6-e-reporting-periode-rejetee.html": {
+     "facon": "claude",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-09/N9.6-e-reporting-periode-rejetee.html",
+     "sections": [
+      "W18a-7"
+     ],
+     "verifs": [
+      [
+       "texte",
+       "Période d’e-reporting du 11/11 au 20/11 à transmettre avant le 30/11.",
+       "Période d’e-reporting du 11/11 au 20/11 rejetée par la plateforme, échéance le 30/11 : rectifiez-la.",
+       "W18a-7"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · la ligne de l’« À faire » dit sa cause, jamais « à transmettre » : « Période d’e-reporting du 11/11 au 20/11 rejetée par la plateforme, échéance le 30/11 : rectifiez-la. », en rouge, l’échéance étant dépassée, avec le rappel de la sanction (tableau-de-bord.md l. 63, QW18-1 ; facture-electronique.md l. 107).</li>"
+     ],
+     "bande_base": 10
+    },
+    "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html": {
+     "facon": "cabinet",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+     "sections": [
+      "W18a-8"
+     ],
+     "verifs": [
+      [
+       "texte",
+       "À transmettre avant le 10/12",
+       "Pas encore transmise · échéance le 10/12",
+       "W18a-8"
+      ],
+      [
+       "html",
+       "<span class=\"pastille pastille--attention\"><span class=\"pastille__point\"></span>À transmettre avant le 10/12</span>",
+       "<span class=\"pastille pastille--info\"><span class=\"pastille__point\"></span>Pas encore transmise · échéance le 10/12</span>",
+       "W18a-8"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · « À transmettre avant le 10/12 » → « Pas encore transmise · échéance le 10/12 », en bleu au lieu de l’orange : la période se transmet d’elle-même, chaque journée close partant à la plateforme agréée ; rien ne se transmet à la main ni n’est à faire (facture-electronique.md l. 101 et l. 107, QW18-1 ; ecrans.md l. 65).</li>"
+     ],
+     "bande_base": 9
+    },
+    "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html": {
+     "facon": "claude",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html",
+     "sections": [
+      "W18a-8"
+     ],
+     "verifs": [
+      [
+       "texte",
+       "À transmettre avant le 10/12",
+       "Pas encore transmise · échéance le 10/12",
+       "W18a-8"
+      ],
+      [
+       "html",
+       "<span class=\"chip warn s\">À transmettre avant le 10/12</span>",
+       "<span class=\"chip info s\">Pas encore transmise · échéance le 10/12</span>",
+       "W18a-8"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · « À transmettre avant le 10/12 » → « Pas encore transmise · échéance le 10/12 », en bleu au lieu de l’orange : la période se transmet d’elle-même, chaque journée close partant à la plateforme agréée ; rien ne se transmet à la main ni n’est à faire (facture-electronique.md l. 101 et l. 107, QW18-1 ; ecrans.md l. 65).</li>"
+     ],
+     "bande_base": 9
+    },
+    "images-module-1d/images-module-14-N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html": {
+     "facon": "copie",
+     "source": "images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html",
+     "mods": [],
+     "texte_base_de": "images-module-1d/images-module-14-N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html",
+     "sections": [
+      "W18a-8"
+     ],
+     "verifs": [
+      [
+       "texte",
+       "À transmettre avant le 10/12",
+       "Pas encore transmise · échéance le 10/12",
+       "W18a-8"
+      ],
+      [
+       "html",
+       "<span class=\"chip warn s\">À transmettre avant le 10/12</span>",
+       "<span class=\"chip info s\">Pas encore transmise · échéance le 10/12</span>",
+       "W18a-8"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · « À transmettre avant le 10/12 » → « Pas encore transmise · échéance le 10/12 », en bleu au lieu de l’orange : la période se transmet d’elle-même, chaque journée close partant à la plateforme agréée ; rien ne se transmet à la main ni n’est à faire (facture-electronique.md l. 101 et l. 107, QW18-1 ; ecrans.md l. 65).</li>"
+     ],
+     "bande_base": 9
+    },
+    "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html": {
+     "facon": "claude",
+     "source": null,
+     "mods": [],
+     "texte_base_de": "images-module-09/N9.6-e-reporting-attente-de-la-cloture.html",
+     "sections": [
+      "W18a-9"
+     ],
+     "verifs": [
+      [
+       "html",
+       "<span class=\"pastille pastille--attention pastille--petite\"><span class=\"pastille__point\"></span>À transmettre</span>",
+       "<span class=\"pastille pastille--info pastille--petite\"><span class=\"pastille__point\"></span>Pas encore transmise</span>",
+       "W18a-9"
+      ],
+      [
+       "retire",
+       [
+        "À transmettre"
+       ],
+       "W18a-9"
+      ],
+      [
+       "ajout",
+       "Pas encore transmise",
+       "W18a-9"
+      ]
+     ],
+     "bande": [
+      "<li><b>Changé</b> · « À transmettre » → « Pas encore transmise », en bleu au lieu de l’orange, rien n’étant à faire : la période se transmet d’elle-même dès que toutes ses journées sont closes, la clôture automatique clôturant chaque journée passé son minuit, à l’heure de son territoire ; elle attend ici la clôture du 30/11 dans un établissement, son échéance du 10/12 se lisant dans sa colonne ; la ligne « Nouveau » d’avant qui dit « À transmettre » ne vaut plus (facture-electronique.md l. 101 et l. 107, QW18-1 ; caisse-et-clotures.md l. 47 ; ecrans.md l. 65).</li>"
+     ],
+     "bande_base": 9
+    }
+   },
+   "sections": [
+    "W18a-1",
+    "W18a-2",
+    "W18a-3",
+    "W18a-4",
+    "W18a-5",
+    "W18a-6",
+    "W18a-7",
+    "W18a-8",
+    "W18a-9"
+   ]
+  }
+ }
+}

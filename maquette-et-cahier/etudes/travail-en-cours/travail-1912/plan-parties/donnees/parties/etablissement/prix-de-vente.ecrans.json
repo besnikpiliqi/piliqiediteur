@@ -1,0 +1,996 @@
+{
+ "partie": "etablissement/prix-de-vente",
+ "ecrans": [
+  {
+   "code": "E5.9",
+   "galerie": "Prix de vente",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html",
+     "titre": "Prix de vente"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.9-prix-de-vente.html",
+     "titre": "Prix de vente"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-05-E5.9-prix-de-vente-lecture-seule.html",
+     "titre": "Prix de vente"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Prix de vente",
+     "Calculer automatiquement le prix de vente",
+     "Bénéfice selon le prix d’achat",
+     "Arrondir le prix de vente",
+     "Formule d’arrondi",
+     "Essayer le barème",
+     "Remise de fidélité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Calculer automatiquement le prix de vente",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 1",
+      "type": "input",
+      "nom": "s0"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 1",
+      "type": "input",
+      "nom": "b0"
+     },
+     {
+      "libelle": "Mots-clés, ligne 1",
+      "type": "input",
+      "nom": "m0"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 2",
+      "type": "input",
+      "nom": "s1"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 2",
+      "type": "input",
+      "nom": "b1"
+     },
+     {
+      "libelle": "Mots-clés, ligne 2",
+      "type": "input",
+      "nom": "m1"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 3",
+      "type": "input",
+      "nom": "s2"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 3",
+      "type": "input",
+      "nom": "b2"
+     },
+     {
+      "libelle": "Mots-clés, ligne 3",
+      "type": "input",
+      "nom": "m2"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 4",
+      "type": "input",
+      "nom": "s3"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 4",
+      "type": "input",
+      "nom": "b3"
+     },
+     {
+      "libelle": "Mots-clés, ligne 4",
+      "type": "input",
+      "nom": "m3"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 5",
+      "type": "input",
+      "nom": "s4"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 5",
+      "type": "input",
+      "nom": "b4"
+     },
+     {
+      "libelle": "Mots-clés, ligne 5",
+      "type": "input",
+      "nom": "m4"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 6",
+      "type": "input",
+      "nom": "s5"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 6",
+      "type": "input",
+      "nom": "b5"
+     },
+     {
+      "libelle": "Mots-clés, ligne 6",
+      "type": "input",
+      "nom": "m5"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 7",
+      "type": "input",
+      "nom": "s6"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 7",
+      "type": "input",
+      "nom": "b6"
+     },
+     {
+      "libelle": "Mots-clés, ligne 7",
+      "type": "input",
+      "nom": "m6"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 8",
+      "type": "input",
+      "nom": "s7"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 8",
+      "type": "input",
+      "nom": "b7"
+     },
+     {
+      "libelle": "Mots-clés, ligne 8",
+      "type": "input",
+      "nom": "m7"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 9",
+      "type": "input",
+      "nom": "s8"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 9",
+      "type": "input",
+      "nom": "b8"
+     },
+     {
+      "libelle": "Mots-clés, ligne 9",
+      "type": "input",
+      "nom": "m8"
+     },
+     {
+      "libelle": "Bénéfice au-delà de la dernière ligne",
+      "type": "input",
+      "nom": "au"
+     },
+     {
+      "libelle": "Arrondir le prix de vente",
+      "type": "checkbox",
+      "nom": "arrondi"
+     },
+     {
+      "libelle": "Un prix en 977,60 €79 €74,00 €69 €134,40 €129 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "L’euro le plus proche18,40 €18 €18,50 €19 €24,60 €25 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "Le multiple de 5 € le plus proche11,00 €10 €12,50 €15 €23,00 €25 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "Nom du produit",
+      "type": "input"
+     },
+     {
+      "libelle": "Prix d’achat HT€",
+      "type": "input"
+     },
+     {
+      "libelle": "TVA",
+      "type": "select",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     },
+     {
+      "libelle": "Seuil€ HT",
+      "type": "text",
+      "nom": "fid-seuil"
+     },
+     {
+      "libelle": "Remise%",
+      "type": "text",
+      "nom": "fid-pct"
+     },
+     {
+      "libelle": "Seuil€ HT",
+      "type": "text",
+      "nom": "fidseuil"
+     },
+     {
+      "libelle": "Remise%",
+      "type": "text",
+      "nom": "fidpct"
+     }
+    ],
+    "termes": [
+     [
+      "Mot-clé trouvé",
+      "Aucun"
+     ],
+     [
+      "Prix d’achat HT",
+      "18,7497 €"
+     ],
+     [
+      "Bénéfice, ligne « moins de 50 € »",
+      "+ 0,00 €"
+     ],
+     [
+      "TVA à 20 %",
+      "+ 3,74994 €"
+     ],
+     [
+      "Prix calculé TTC",
+      "22,49964 €"
+     ],
+     [
+      "Seuil de revente à perte",
+      "22,50 € TTC"
+     ],
+     [
+      "Pour une denrée alimentaire",
+      "24,75 € TTC"
+     ],
+     [
+      "Coefficient des denrées alimentaires",
+      "× 1,10"
+     ],
+     [
+      "Bénéfice, ligne « moins de 5 € »",
+      "+ 12,00 €"
+     ]
+    ],
+    "cartes": [
+     "Calculer automatiquement le prix de venteÀ la validation d’une facture d’achat, le prix de vente d’un nouveau produit est proposé d’après so",
+     "Bénéfice selon le prix d’achatSans mot-clé, la ligne vaut pour tous les produits. Avec un mot, elle passe d’abord, pour les produits dont le",
+     "Arrondir le prix de venteLe prix calculé devient un prix rond, avec la formule que vous choisissez.Formule d’arrondiUn prix en 977,60 €79 €7",
+     "Essayer le barèmeLe prix obtenu avec vos réglages ci-dessus. Rien ne s’enregistre.Nom du produitPrix d’achat HT€TVA20 %10 %5,5 %2,1 %0 %Essa"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Ajouter une ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Retirer la ligne 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé coque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé étui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé montre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Essayer le barème",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E5.9 · Prix de vente",
+     "partie_cible": "etablissement/prix-de-vente",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Essayer le barème",
+     "sorte": "mène à",
+     "cible": "E5.9 · Prix de vente",
+     "partie_cible": "etablissement/prix-de-vente",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-prix-de-vente.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-05-E5.9-prix-de-vente-lecture-seule.html"
+    }
+   ]
+  },
+  {
+   "code": "F5.6",
+   "galerie": "Prix de vente",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/F5.6-formules-d-arrondi.html",
+     "titre": "Prix de vente"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Prix de vente",
+     "Calculer automatiquement le prix de vente",
+     "Bénéfice selon le prix d’achat",
+     "Arrondir le prix de vente",
+     "Formule d’arrondi",
+     "Essayer le barème"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Calculer automatiquement le prix de vente",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 1",
+      "type": "input",
+      "nom": "s0"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 1",
+      "type": "input",
+      "nom": "b0"
+     },
+     {
+      "libelle": "Mots-clés, ligne 1",
+      "type": "input",
+      "nom": "m0"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 2",
+      "type": "input",
+      "nom": "s1"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 2",
+      "type": "input",
+      "nom": "b1"
+     },
+     {
+      "libelle": "Mots-clés, ligne 2",
+      "type": "input",
+      "nom": "m1"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 3",
+      "type": "input",
+      "nom": "s2"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 3",
+      "type": "input",
+      "nom": "b2"
+     },
+     {
+      "libelle": "Mots-clés, ligne 3",
+      "type": "input",
+      "nom": "m2"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 4",
+      "type": "input",
+      "nom": "s3"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 4",
+      "type": "input",
+      "nom": "b3"
+     },
+     {
+      "libelle": "Mots-clés, ligne 4",
+      "type": "input",
+      "nom": "m3"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 5",
+      "type": "input",
+      "nom": "s4"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 5",
+      "type": "input",
+      "nom": "b4"
+     },
+     {
+      "libelle": "Mots-clés, ligne 5",
+      "type": "input",
+      "nom": "m4"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 6",
+      "type": "input",
+      "nom": "s5"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 6",
+      "type": "input",
+      "nom": "b5"
+     },
+     {
+      "libelle": "Mots-clés, ligne 6",
+      "type": "input",
+      "nom": "m5"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 7",
+      "type": "input",
+      "nom": "s6"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 7",
+      "type": "input",
+      "nom": "b6"
+     },
+     {
+      "libelle": "Mots-clés, ligne 7",
+      "type": "input",
+      "nom": "m6"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 8",
+      "type": "input",
+      "nom": "s7"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 8",
+      "type": "input",
+      "nom": "b7"
+     },
+     {
+      "libelle": "Mots-clés, ligne 8",
+      "type": "input",
+      "nom": "m7"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 9",
+      "type": "input",
+      "nom": "s8"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 9",
+      "type": "input",
+      "nom": "b8"
+     },
+     {
+      "libelle": "Mots-clés, ligne 9",
+      "type": "input",
+      "nom": "m8"
+     },
+     {
+      "libelle": "Bénéfice au-delà de la dernière ligne",
+      "type": "input",
+      "nom": "au"
+     },
+     {
+      "libelle": "Arrondir le prix de vente",
+      "type": "checkbox",
+      "nom": "arrondi"
+     },
+     {
+      "libelle": "Un prix en 977,60 €79 €74,00 €69 €134,40 €129 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "L’euro le plus proche18,40 €18 €18,50 €19 €24,60 €25 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "Le multiple de 5 € le plus proche11,00 €10 €12,50 €15 €23,00 €25 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "Nom du produit",
+      "type": "input"
+     },
+     {
+      "libelle": "Prix d’achat HT€",
+      "type": "input"
+     },
+     {
+      "libelle": "TVA",
+      "type": "select",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Mot-clé trouvé",
+      "coque"
+     ],
+     [
+      "Prix d’achat HT",
+      "4,00 €"
+     ],
+     [
+      "Bénéfice, ligne « moins de 5 € »",
+      "+ 12,00 €"
+     ],
+     [
+      "TVA à 20 %",
+      "+ 3,20 €"
+     ],
+     [
+      "Prix calculé TTC",
+      "19,20 €"
+     ],
+     [
+      "Seuil de revente à perte",
+      "4,80 € TTC"
+     ],
+     [
+      "Pour une denrée alimentaire",
+      "5,28 € TTC"
+     ],
+     [
+      "Coefficient des denrées alimentaires",
+      "× 1,10"
+     ]
+    ],
+    "cartes": [
+     "Calculer automatiquement le prix de venteÀ la validation d’une facture d’achat, le prix de vente d’un nouveau produit est proposé d’après so",
+     "Bénéfice selon le prix d’achatSans mot-clé, la ligne vaut pour tous les produits. Avec un mot, elle passe d’abord, pour les produits dont le",
+     "Arrondir le prix de venteLe prix calculé devient un prix rond, avec la formule que vous choisissez.Formule d’arrondiUn prix en 977,60 €79 €7",
+     "Essayer le barèmeLe prix obtenu avec vos réglages ci-dessus. Rien ne s’enregistre.Nom du produitPrix d’achat HT€TVA20 %10 %5,5 %2,1 %0 %Essa"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Ajouter une ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Retirer la ligne 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé coque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé étui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé montre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Essayer le barème",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "F5.6 · Prix de vente",
+     "partie_cible": "etablissement/prix-de-vente",
+     "zone": "page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "Prix de vente vu par S. Haddad · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html",
+     "titre": "Prix de vente vu par S. Haddad · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Prix de vente",
+     "Calculer automatiquement le prix de vente",
+     "Bénéfice selon le prix d’achat",
+     "Arrondir le prix de vente",
+     "Formule d’arrondi",
+     "Essayer le barème"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Calculer automatiquement le prix de vente",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 1",
+      "type": "input",
+      "nom": "s0"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 1",
+      "type": "input",
+      "nom": "b0"
+     },
+     {
+      "libelle": "Mots-clés, ligne 1",
+      "type": "input",
+      "nom": "m0"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 2",
+      "type": "input",
+      "nom": "s1"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 2",
+      "type": "input",
+      "nom": "b1"
+     },
+     {
+      "libelle": "Mots-clés, ligne 2",
+      "type": "input",
+      "nom": "m1"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 3",
+      "type": "input",
+      "nom": "s2"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 3",
+      "type": "input",
+      "nom": "b2"
+     },
+     {
+      "libelle": "Mots-clés, ligne 3",
+      "type": "input",
+      "nom": "m2"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 4",
+      "type": "input",
+      "nom": "s3"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 4",
+      "type": "input",
+      "nom": "b3"
+     },
+     {
+      "libelle": "Mots-clés, ligne 4",
+      "type": "input",
+      "nom": "m3"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 5",
+      "type": "input",
+      "nom": "s4"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 5",
+      "type": "input",
+      "nom": "b4"
+     },
+     {
+      "libelle": "Mots-clés, ligne 5",
+      "type": "input",
+      "nom": "m4"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 6",
+      "type": "input",
+      "nom": "s5"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 6",
+      "type": "input",
+      "nom": "b5"
+     },
+     {
+      "libelle": "Mots-clés, ligne 6",
+      "type": "input",
+      "nom": "m5"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 7",
+      "type": "input",
+      "nom": "s6"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 7",
+      "type": "input",
+      "nom": "b6"
+     },
+     {
+      "libelle": "Mots-clés, ligne 7",
+      "type": "input",
+      "nom": "m6"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 8",
+      "type": "input",
+      "nom": "s7"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 8",
+      "type": "input",
+      "nom": "b7"
+     },
+     {
+      "libelle": "Mots-clés, ligne 8",
+      "type": "input",
+      "nom": "m7"
+     },
+     {
+      "libelle": "Prix d’achat HT inférieur à, ligne 9",
+      "type": "input",
+      "nom": "s8"
+     },
+     {
+      "libelle": "Bénéfice ajouté, ligne 9",
+      "type": "input",
+      "nom": "b8"
+     },
+     {
+      "libelle": "Mots-clés, ligne 9",
+      "type": "input",
+      "nom": "m8"
+     },
+     {
+      "libelle": "Bénéfice au-delà de la dernière ligne",
+      "type": "input",
+      "nom": "au"
+     },
+     {
+      "libelle": "Arrondir le prix de vente",
+      "type": "checkbox",
+      "nom": "arrondi"
+     },
+     {
+      "libelle": "Un prix en 977,60 €79 €74,00 €69 €134,40 €129 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "L’euro le plus proche18,40 €18 €18,50 €19 €24,60 €25 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "Le multiple de 5 € le plus proche11,00 €10 €12,50 €15 €23,00 €25 €",
+      "type": "radio",
+      "nom": "formule"
+     },
+     {
+      "libelle": "Nom du produit",
+      "type": "input"
+     },
+     {
+      "libelle": "Prix d’achat HT€",
+      "type": "input"
+     },
+     {
+      "libelle": "TVA",
+      "type": "select",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Mot-clé trouvé",
+      "coque"
+     ],
+     [
+      "Prix d’achat HT",
+      "4,00 €"
+     ],
+     [
+      "Bénéfice, ligne « moins de 5 € »",
+      "+ 12,00 €"
+     ],
+     [
+      "TVA à 20 %",
+      "+ 3,20 €"
+     ],
+     [
+      "Prix calculé TTC",
+      "19,20 €"
+     ],
+     [
+      "Seuil de revente à perte",
+      "4,80 € TTC"
+     ],
+     [
+      "Pour une denrée alimentaire",
+      "5,28 € TTC"
+     ],
+     [
+      "Coefficient des denrées alimentaires",
+      "× 1,10"
+     ]
+    ],
+    "cartes": [
+     "Calculer automatiquement le prix de venteÀ la validation d’une facture d’achat, le prix de vente d’un nouveau produit est proposé d’après so",
+     "Bénéfice selon le prix d’achatSans mot-clé, la ligne vaut pour tous les produits. Avec un mot, elle passe d’abord, pour les produits dont le",
+     "Arrondir le prix de venteLe prix calculé devient un prix rond, avec la formule que vous choisissez.Formule d’arrondiUn prix en 977,60 €79 €7",
+     "Essayer le barèmeLe prix obtenu avec vos réglages ci-dessus. Rien ne s’enregistre.Nom du produitPrix d’achat HT€TVA20 %10 %5,5 %2,1 %0 %Essa"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Ajouter une ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Retirer la ligne 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé coque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé étui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Retirer le mot-clé montre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Essayer le barème",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    }
+   ]
+  }
+ ]
+}

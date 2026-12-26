@@ -1,0 +1,277 @@
+[
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Tableau de bord",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Cabinet comptable",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Comptes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Vérification",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Identité",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Établissements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Paramètres fiscaux",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Les caisses",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Charges",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Télécharger les documents",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "libelle": "Journal d’audit",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Accueil",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Membres et équipes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Identité du cabinet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Vérification",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Télécharger les documents",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Portefeuille",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Échéancier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Messagerie",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Veille et mises à jour",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "libelle": "Journal des dossiers",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Tableau de bord",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "La société",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Clients",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Devis",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Factures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Avoirs",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Paiements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Les caisses",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Clôtures de caisse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "E-reporting",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Caisse sécurisée",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "libelle": "Télécharger les documents",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Un écran…",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Tableau de bord",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "La société",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Caisse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Clients",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Devis",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Factures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Avoirs",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Paiements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Les caisses",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Clôtures de caisse",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "E-reporting",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "libelle": "Caisse sécurisée",
+  "cible": "affichage"
+ }
+]

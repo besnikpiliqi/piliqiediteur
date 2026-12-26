@@ -1,0 +1,18 @@
+78 page(s) hors relevé, 61 page(s) construite(s) lue(s), 258 ligne(s), 17 sans page construite → /tmp/claude-0/s/776445562285/scratchpad/plan-parties/travail/plan-finitions/corrections-2/pyc/racine/donnees/boutons-hors-releve.tsv
+  sans page construite : en-cours/site-public/SP1-accueil.html
+  sans page construite : en-cours/site-public/SP2-ce-que-fait-piliqi.html
+  sans page construite : en-cours/site-public/SP3-facture-electronique.html
+  sans page construite : en-cours/site-public/SP4-caisse-securisee.html
+  sans page construite : en-cours/site-public/SP5-pour-votre-activite.html
+  sans page construite : en-cours/site-public/SP6-cabinets.html
+  sans page construite : en-cours/site-public/SP7-securite-et-donnees.html
+  sans page construite : en-cours/site-public/SP8-abonnements.html
+  sans page construite : en-cours/site-public/SP9-commencer.html
+  sans page construite : en-cours/site-public/SP10-aide-et-contact.html
+  sans page construite : en-cours/site-public/SP11-demonstration.html
+  sans page construite : en-cours/site-public/SP13-avec-votre-comptable.html
+  sans page construite : en-cours/site-public/SP14-aide.html
+  sans page construite : en-cours/site-public/SP14-aide-page-introuvable.html
+  sans page construite : en-cours/site-public/SP14-aide-recherche-sans-reponse.html
+  sans page construite : en-cours/site-public/SP15-aide-emettre-les-factures-repetees.html
+  sans page construite : en-cours/site-public/SP16-aide-enregistrer-un-paiement-recu.html

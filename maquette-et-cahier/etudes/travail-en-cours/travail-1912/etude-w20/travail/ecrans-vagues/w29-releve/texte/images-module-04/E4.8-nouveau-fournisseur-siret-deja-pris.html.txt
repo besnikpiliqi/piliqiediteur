@@ -1,0 +1,74 @@
+Nouveau fournisseur · SIRET déjà pris dans la société
+Annotation de maquette · ne se code pas
+Ajout · E4.8 · Le refus d'un SIRET déjà porté par un autre fournisseur de la société, vu d'un établissement : le message demande à la société de le restaurer et ne nomme rien d'autre.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Note · dans l'espace de la société, le même refus dit « affichez les fournisseurs archivés pour le restaurer » (N4.1).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Fournisseurs
+Créer
+Nouveau fournisseur
+[CHAMP ]
+Nom * [CHAMP Papeterie du Marais SARL]
+SIREN * [CHAMP 001116979] 9 chiffres : exigé pour un fournisseur établi en France.
+SIRET [CHAMP 00111697906894] Facultatif : 14 chiffres, qui commencent par le SIREN. Ce SIRET est déjà celui d'un autre fournisseur de la société, peut-être archivé : demandez à la société de le restaurer.
+N° TVA [CHAMP ]
+Adresse [CHAMP ]
+Complément d'adresse [CHAMP ]
+Code postal [CHAMP ]
+Ville [CHAMP ]
+Pays ou territoire
+France métropolitaine
+Guadeloupe
+Martinique
+Guyane
+La Réunion
+Mayotte
+Saint-Martin
+Saint-Barthélemy
+Saint-Pierre-et-Miquelon
+Monaco
+Allemagne (DE)
+Belgique (BE)
+Espagne (ES)
+Italie (IT)
+Pays-Bas (NL)
+Hors de France ou à Monaco : le n° de TVA ou un autre identifiant, sans SIREN.
+Téléphone [CHAMP ]
+E-mail [CHAMP ]
+Créer
+Annuler

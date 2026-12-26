@@ -1,0 +1,1143 @@
+{
+ "partie": "1b",
+ "commencer": "E1.1-journal-d-audit-periode-et-export",
+ "regles": [
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|établissements",
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "liste des établissements de SAS Mobile Express : dessinée en partie 09 (même compte S. Haddad)"
+  },
+  {
+   "cle": "menu|CL C. Lemoine Administrateur · SAS Mobile Express|établissements",
+   "decision": "hors",
+   "cible_hors": "09:E9.12-etablissements-adresse-de-reception",
+   "raison": "liste des établissements de SAS Mobile Express : dessinée en partie 09 (compte de S. Haddad ; aucune page pour C. Lemoine)"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|identité",
+   "decision": "page",
+   "cible": "E1.2-identite-societe-en-liquidation",
+   "raison": "Identité de la société de S. Haddad : l'état de départ de la page de la partie (case « Société en liquidation » décochée)"
+  },
+  {
+   "cle": "menu|SH S. Haddad Propriétaire · SAS Mobile Express|journal d’audit",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-periode-et-export",
+   "raison": "Journal d'audit de S. Haddad : l'état de départ (période et export, menu fermé)"
+  },
+  {
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|identité",
+   "decision": "hors",
+   "cible_hors": "07:E7.9-identite-de-la-societe-mediateur",
+   "raison": "Identité de la société : aucune page de C. Ferrand dans la partie ; écran dessiné en partie 07 pour S. Haddad"
+  },
+  {
+   "cle": "menu|CF C. Ferrand Propriétaire · SAS Maison Ferrand|journal d’audit",
+   "decision": "hors",
+   "cible_hors": "09:E9.11-journal-d-audit-facture-electronique",
+   "raison": "Journal d'audit : aucune page de C. Ferrand dans la partie ; écran dessiné en partie 09 pour S. Haddad (le journal de la partie 1b est celui de S. Haddad)"
+  },
+  {
+   "cle": "contenu|changer de siret|etabsiret",
+   "decision": "a_dessiner",
+   "ecran": "Changer le SIRET d'un établissement (déménagement), contrôlé au répertoire Sirene",
+   "raison": "aucune page d'aucune partie ne montre ce geste (même écran à dessiner qu'en partie 1)"
+  },
+  {
+   "cle": "contenu|ne plus l’indiquer comme établissement principal|etabprinc",
+   "decision": "a_dessiner",
+   "ecran": "Ne plus indiquer l'établissement comme principal (confirmation)",
+   "raison": "aucune page ne montre ce geste ni son résultat"
+  },
+  {
+   "cle": "contenu|fermer l’établissement|etabferme",
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "raison": "fenêtre « Fermer un établissement » de la Maison Ferrand, partie 24"
+  },
+  {
+   "cle": "contenu|céder l’établissement|etabcede",
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (autre société d'exemple)"
+  },
+  {
+   "cle": "contenu|annuler|go",
+   "decision": "hors",
+   "cible_hors": "1:A-etablissements",
+   "raison": "Annuler la modification de la fiche : la liste des établissements, dessinée en partie 1 (même compte)"
+  },
+  {
+   "cle": "contenu|enregistrer|",
+   "decision": "page",
+   "cible": "E1.2-identite-societe-en-liquidation",
+   "raison": "Enregistrer la case « Société en liquidation » : on reste sur l'Identité (message de confirmation non dessiné)"
+  }
+ ],
+ "elements": [
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 28,
+   "libelle": "CSV",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export CSV de la période : « En préparation », fichier préparé en file, lien de sept jours"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 29,
+   "libelle": "XLSX",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export XLSX de la période : « En préparation »"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 35,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:E9.3-fiche-facture-rejetee",
+   "raison": "ligne « Facture rejetée redéposée » (Montreuil, L. Fontaine) : la fiche de la facture rejetée, partie 09 (l'« Afficher » est au bout de sa ligne)"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.6-e-reporting-detail-de-la-periode",
+   "raison": "ligne « Période d'e-reporting rectifiée » : le détail de la période d'e-reporting, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-periode-et-export",
+   "raison": "ligne « Connexion depuis « Qui regarde » (09:12) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 43,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-periode-et-export",
+   "raison": "ligne « Connexion depuis « Qui regarde » (08:58) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 44,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-periode-et-export",
+   "raison": "ligne « Connexion · Ordinateur · Windows (08:15) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 45,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-en-litige",
+   "raison": "ligne « Facture reçue contestée » : la fiche de la facture reçue en litige, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 51,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-refusee",
+   "raison": "ligne « Facture reçue refusée » : la fiche de la facture reçue refusée, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 28,
+   "libelle": "CSV",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export CSV de la période : « En préparation », fichier préparé en file, lien de sept jours"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 29,
+   "libelle": "XLSX",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export XLSX de la période : « En préparation »"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 35,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:E9.3-fiche-facture-rejetee",
+   "raison": "ligne « Facture rejetée redéposée » (Montreuil, L. Fontaine) : la fiche de la facture rejetée, partie 09 (l'« Afficher » est au bout de sa ligne)"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.6-e-reporting-detail-de-la-periode",
+   "raison": "ligne « Période d'e-reporting rectifiée » : le détail de la période d'e-reporting, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-menu-d-export",
+   "raison": "ligne « Connexion depuis « Qui regarde » (09:12) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 43,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-menu-d-export",
+   "raison": "ligne « Connexion depuis « Qui regarde » (08:58) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 44,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-menu-d-export",
+   "raison": "ligne « Connexion · Ordinateur · Windows (08:15) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 45,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-en-litige",
+   "raison": "ligne « Facture reçue contestée » : la fiche de la facture reçue en litige, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 51,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-refusee",
+   "raison": "ligne « Facture reçue refusée » : la fiche de la facture reçue refusée, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 28,
+   "libelle": "CSV",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export déjà en préparation : on reste sur cet état"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 29,
+   "libelle": "XLSX",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "export déjà en préparation : on reste sur cet état"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 35,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:E9.3-fiche-facture-rejetee",
+   "raison": "ligne « Facture rejetée redéposée » (Montreuil, L. Fontaine) : la fiche de la facture rejetée, partie 09 (l'« Afficher » est au bout de sa ligne)"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 37,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.6-e-reporting-detail-de-la-periode",
+   "raison": "ligne « Période d'e-reporting rectifiée » : le détail de la période d'e-reporting, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 41,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "ligne « Connexion depuis « Qui regarde » (09:12) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 43,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "ligne « Connexion depuis « Qui regarde » (08:58) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 44,
+   "libelle": "Afficher",
+   "decision": "page",
+   "cible": "E1.1-journal-d-audit-export-en-preparation",
+   "raison": "ligne « Connexion · Ordinateur · Windows (08:15) » : l'entrée visée est dans ce même journal (route d'audit avec identifiant), sa vue détaillée n'est pas dessinée à part"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 45,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-en-litige",
+   "raison": "ligne « Facture reçue contestée » : la fiche de la facture reçue en litige, partie 09"
+  },
+  {
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 51,
+   "libelle": "Afficher",
+   "decision": "hors",
+   "cible_hors": "09:N9.4-facture-recue-refusee",
+   "raison": "ligne « Facture reçue refusée » : la fiche de la facture reçue refusée, partie 09"
+  },
+  {
+   "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "index": 32,
+   "libelle": "Enregistrer les activités",
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "Enregistrer les activités : on reste sur la fiche (message de confirmation non dessiné)"
+  },
+  {
+   "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "index": 33,
+   "libelle": "Sauvegarder les modifications",
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "Sauvegarder les modifications de la fiche : on reste sur la fiche (message non dessiné)"
+  },
+  {
+   "page": "F1.4-a-modification",
+   "index": 32,
+   "libelle": "Enregistrer les activités",
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "Enregistrer les activités : on reste sur la fiche (message de confirmation non dessiné)"
+  },
+  {
+   "page": "F1.4-a-modification",
+   "index": 33,
+   "libelle": "Sauvegarder les modifications",
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "Sauvegarder les modifications de la fiche : on reste sur la fiche (message non dessiné)"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 33,
+   "libelle": "Retour d’un ticket",
+   "decision": "hors",
+   "cible_hors": "06:E6.10-avoir-motif-en-liste",
+   "raison": "« Retour d'un ticket » ouvre un nouvel avoir : écran dessiné en partie 06"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 34,
+   "libelle": "Client comptoir",
+   "decision": "affichage",
+   "raison": "liste de choix du client : change l'affichage de la caisse"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 35,
+   "libelle": "Nouveau client",
+   "decision": "hors",
+   "cible_hors": "04:E4.2-creer-client-particulier",
+   "raison": "création d'un client depuis la caisse : écran dessiné en partie 04"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 36,
+   "libelle": "Chercher un client",
+   "decision": "affichage",
+   "raison": "champ de recherche d'un client : change l'affichage"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 37,
+   "libelle": "Ajouter un produit",
+   "decision": "affichage",
+   "raison": "ajoute une ligne de saisie à la caisse : affichage"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 38,
+   "libelle": "Ajouter un service",
+   "decision": "affichage",
+   "raison": "ajoute une ligne de saisie à la caisse : affichage"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 39,
+   "libelle": "Ajouter un mode de paiement",
+   "decision": "affichage",
+   "raison": "ajoute une ligne de règlement : affichage"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 41,
+   "libelle": "Fermer",
+   "decision": "hors",
+   "cible_hors": "05:E5.10-caisse-contributions-et-avertissements",
+   "raison": "fermer l'aperçu du ticket : la caisse, dessinée sous la fenêtre en partie 05 (aucune page de la partie ne la montre sans fenêtre)"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 42,
+   "libelle": "Fermer",
+   "decision": "hors",
+   "cible_hors": "05:E5.10-caisse-contributions-et-avertissements",
+   "raison": "fermer l'aperçu du ticket : la caisse, partie 05"
+  },
+  {
+   "page": "E1.2-facture-mention-liquidation",
+   "index": 43,
+   "libelle": "Imprimer",
+   "decision": "affichage",
+   "raison": "impression du ticket par le navigateur : aucun écran de PILIQI"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 3,
+   "libelle": "Afficher le mot de passe",
+   "decision": "affichage",
+   "raison": "œil du champ : affichage"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 4,
+   "libelle": "Afficher le mot de passe",
+   "decision": "affichage",
+   "raison": "œil du champ : affichage"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 6,
+   "libelle": "politique de confidentialité",
+   "decision": "hors",
+   "cible_hors": "21:E21.6-n10-politique-de-confidentialite-donnees-personnelles",
+   "raison": "lien vers la politique de confidentialité, dessinée en partie 21"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 7,
+   "libelle": "Choisir mon mot de passe",
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-de-lyon",
+   "raison": "mot de passe choisi : le tableau de bord de Lyon de M. Joseph, partie 11 (même compte)"
+  },
+  {
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 8,
+   "libelle": "Me déconnecter",
+   "decision": "hors",
+   "cible_hors": "2:C1-connexion",
+   "raison": "déconnexion : la page de connexion, partie 2"
+  },
+  {
+   "page": "F1.1-menu-espace-client-administrateur",
+   "index": 19,
+   "libelle": "Préparer les pièces d’un salarié",
+   "decision": "hors",
+   "cible_hors": "21:E21.3-084-remunerations-pieces-d-un-salarie-fenetre",
+   "raison": "fenêtre « Pièces d'un salarié », dessinée en partie 21 pour une autre société d'exemple"
+  },
+  {
+   "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "index": 27,
+   "libelle": "Établissements",
+   "decision": "hors",
+   "raison": "« Établissements » : la liste des établissements de C. Ferrand, dessinée en partie 1 (même compte) ; avant : l'autre fiche de Lyon (décision mécanique devenue ambiguë avec N1.1 et N1.2 qui portent la même entrée de menu)",
+   "lot": "W15",
+   "cible_hors": "1:A-etablissements"
+  },
+  {
+   "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "index": 28,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » de Lyon · Les Halles (SIRET 007 788 995 00012) : la fenêtre « Changer de SIRET » de la liste, dessinée pour Lyon (lot W15) ; avant : à dessiner",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret"
+  },
+  {
+   "page": "F1.4-a-modification",
+   "index": 27,
+   "libelle": "Établissements",
+   "decision": "hors",
+   "raison": "« Établissements » : la liste des établissements de C. Ferrand, dessinée en partie 1 (même compte) ; avant : l'autre fiche de Lyon (décision mécanique devenue ambiguë avec N1.1 et N1.2 qui portent la même entrée de menu)",
+   "lot": "W15",
+   "cible_hors": "1:A-etablissements"
+  },
+  {
+   "page": "F1.4-a-modification",
+   "index": 28,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » de Lyon · Les Halles (SIRET 007 788 995 00012) : la fenêtre « Changer de SIRET » de la liste, dessinée pour Lyon (lot W15) ; avant : à dessiner",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 26,
+   "libelle": "Créer un établissement N",
+   "decision": "hors",
+   "raison": "« Créer un établissement » : l'étape 1 de la création, partie 1 (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:A-creation-etape-1"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 35,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » Lyon · Les Halles : sa fiche (F1.4, même compte, même établissement)",
+   "lot": "W15",
+   "cible": "F1.4-a-modification"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 40,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "lot": "W15",
+   "cible": "F1.4-a-modification",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 46,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "lot": "W15",
+   "cible": "F1.4-a-modification",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 52,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "lot": "W15",
+   "cible": "F1.4-a-modification",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 56,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "lot": "W15",
+   "cible": "F1.4-a-modification",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 37,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » Lyon · Les Halles : la fenêtre « Changer de SIRET »",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 42,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 48,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 58,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 43,
+   "libelle": "Indiquer comme principal",
+   "decision": "page",
+   "raison": "« Indiquer comme principal » Fort-de-France · Martinique : la fenêtre « Indiquer comme établissement principal »",
+   "lot": "W15",
+   "cible": "N1.1-etablissements-indiquer-comme-principal"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 49,
+   "libelle": "Indiquer comme principal",
+   "decision": "page",
+   "raison": "« Indiquer comme principal » un autre établissement : même fenêtre, dessinée pour Fort-de-France (autres données)",
+   "lot": "W15",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 59,
+   "libelle": "Indiquer comme principal",
+   "decision": "page",
+   "raison": "« Indiquer comme principal » un autre établissement : même fenêtre, dessinée pour Fort-de-France (autres données)",
+   "lot": "W15",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 38,
+   "libelle": "Fermer l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Fermer un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 44,
+   "libelle": "Fermer l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Fermer un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 50,
+   "libelle": "Fermer l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Fermer un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 60,
+   "libelle": "Fermer l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Fermer un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 39,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 45,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 51,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 55,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 61,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 54,
+   "libelle": "Rouvrir l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Rouvrir un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-rouvrir-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 62,
+   "libelle": "Fermer",
+   "decision": "hors",
+   "raison": "« Fermer » : la liste des établissements sous la fenêtre, dessinée en partie 1 (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:A-etablissements"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 63,
+   "libelle": "Annuler",
+   "decision": "hors",
+   "raison": "« Annuler » : la liste des établissements sous la fenêtre, dessinée en partie 1 (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:A-etablissements"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 26,
+   "libelle": "Créer un établissement N",
+   "decision": "hors",
+   "raison": "« Créer un établissement » : l'étape 1 de la création, partie 1 (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:A-creation-etape-1"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 35,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » Lyon · Les Halles : sa fiche (F1.4, même compte, même établissement)",
+   "lot": "W15",
+   "cible": "F1.4-a-modification"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 40,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "lot": "W15",
+   "cible": "F1.4-a-modification",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 46,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "lot": "W15",
+   "cible": "F1.4-a-modification",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 52,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "lot": "W15",
+   "cible": "F1.4-a-modification",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 56,
+   "libelle": "Gérer",
+   "decision": "page",
+   "raison": "« Gérer » un autre établissement : la fiche de Lyon, même écran avec d'autres données",
+   "lot": "W15",
+   "cible": "F1.4-a-modification",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 37,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » Lyon · Les Halles : la fenêtre « Changer de SIRET »",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 42,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 48,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 58,
+   "libelle": "Changer de SIRET",
+   "decision": "page",
+   "raison": "« Changer de SIRET » d'un autre établissement : même fenêtre, dessinée pour Lyon (autres données)",
+   "lot": "W15",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 43,
+   "libelle": "Indiquer comme principal",
+   "decision": "page",
+   "raison": "« Indiquer comme principal » Fort-de-France · Martinique : la fenêtre « Indiquer comme établissement principal »",
+   "lot": "W15",
+   "cible": "N1.1-etablissements-indiquer-comme-principal"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 49,
+   "libelle": "Indiquer comme principal",
+   "decision": "page",
+   "raison": "« Indiquer comme principal » un autre établissement : même fenêtre, dessinée pour Fort-de-France (autres données)",
+   "lot": "W15",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 59,
+   "libelle": "Indiquer comme principal",
+   "decision": "page",
+   "raison": "« Indiquer comme principal » un autre établissement : même fenêtre, dessinée pour Fort-de-France (autres données)",
+   "lot": "W15",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 38,
+   "libelle": "Fermer l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Fermer un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 44,
+   "libelle": "Fermer l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Fermer un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 50,
+   "libelle": "Fermer l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Fermer un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 60,
+   "libelle": "Fermer l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Fermer un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 39,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 45,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 51,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 55,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 61,
+   "libelle": "Céder l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Céder l'établissement », partie 19 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "19:E19.9-ceder-etablissement"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 54,
+   "libelle": "Rouvrir l’établissement",
+   "decision": "hors",
+   "raison": "fenêtre « Rouvrir un établissement », partie 24 (même décision que sur la liste de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "24:E24.5-rouvrir-un-etablissement-fenetre"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 62,
+   "libelle": "Fermer",
+   "decision": "hors",
+   "raison": "« Fermer » : la liste des établissements sous la fenêtre, dessinée en partie 1 (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:A-etablissements"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 63,
+   "libelle": "Annuler",
+   "decision": "hors",
+   "raison": "« Annuler » : la liste des établissements sous la fenêtre, dessinée en partie 1 (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:A-etablissements"
+  },
+  {
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 64,
+   "libelle": "Indiquer comme principal",
+   "decision": "a_dessiner",
+   "raison": "aucune page ne montre la liste après le changement ; l'annotation de N1.1 dit le résultat et son audit : manque pour la maquette seulement",
+   "lot": "W15",
+   "ecran": "Liste des établissements après le changement d'établissement principal (Fort-de-France · Martinique devient principal à la place de Lyon · Les Halles)"
+  },
+  {
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 64,
+   "libelle": "Changer de SIRET",
+   "decision": "a_dessiner",
+   "raison": "aucune page ne montre la liste après le changement ; l'annotation de N1.2 dit le résultat : manque pour la maquette seulement",
+   "lot": "W15",
+   "ecran": "Liste des établissements après le changement de SIRET de Lyon · Les Halles (nouveau SIRET 007 788 995 00038, même établissement, même historique)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 4,
+   "libelle": "LY Lyon · Les Halles MAISON FERRAND · LYO",
+   "decision": "hors",
+   "raison": "carte de l'établissement Lyon · Les Halles : son tableau de bord, partie 11 (même décision que sur l'équipe de la partie 1)",
+   "lot": "W15",
+   "cible_hors": "11:E11.1-tableau-de-bord-de-lyon"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 30,
+   "libelle": "Créer un compte N",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre la création d'un compte",
+   "lot": "W15",
+   "ecran": "Créer un compte dans l'établissement (rôle, identifiant, premier mot de passe)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 38,
+   "libelle": "Rôle et autorisations",
+   "decision": "hors",
+   "raison": "« Rôle et autorisations » : la fenêtre dessinée en partie 1 pour ce rôle (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:B-autorisations-vendeur"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "decision": "hors",
+   "raison": "« Rôle et autorisations » : la fenêtre dessinée en partie 1 pour ce rôle (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:B-autorisations-vendeur"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 49,
+   "libelle": "Rôle et autorisations",
+   "decision": "hors",
+   "raison": "« Rôle et autorisations » : la fenêtre dessinée en partie 1 pour ce rôle (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:B-autorisations-observateur"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 52,
+   "libelle": "Redonner l’accès",
+   "decision": "page",
+   "raison": "« Redonner l'accès » A. Vidal : la fenêtre déjà ouverte",
+   "lot": "W15",
+   "cible": "N1.3-equipe-redonner-l-acces"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 40,
+   "libelle": "Redonner l’accès",
+   "decision": "page",
+   "raison": "« Redonner l'accès » à un autre compte : même fenêtre, dessinée pour A. Vidal (autres données)",
+   "lot": "W15",
+   "cible": "N1.3-equipe-redonner-l-acces",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 46,
+   "libelle": "Redonner l’accès",
+   "decision": "page",
+   "raison": "« Redonner l'accès » à un autre compte : même fenêtre, dessinée pour A. Vidal (autres données)",
+   "lot": "W15",
+   "cible": "N1.3-equipe-redonner-l-acces",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 41,
+   "libelle": "Suspendre",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre la suspension",
+   "lot": "W15",
+   "ecran": "Suspendre un compte de l'établissement (confirmation)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 47,
+   "libelle": "Suspendre",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre la suspension",
+   "lot": "W15",
+   "ecran": "Suspendre un compte de l'établissement (confirmation)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 53,
+   "libelle": "Suspendre",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre la suspension",
+   "lot": "W15",
+   "ecran": "Suspendre un compte de l'établissement (confirmation)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 42,
+   "libelle": "Retirer de la société",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre le retrait",
+   "lot": "W15",
+   "ecran": "Retirer un compte de la société (confirmation)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 48,
+   "libelle": "Retirer de la société",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre le retrait",
+   "lot": "W15",
+   "ecran": "Retirer un compte de la société (confirmation)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 54,
+   "libelle": "Retirer de la société",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre le retrait",
+   "lot": "W15",
+   "ecran": "Retirer un compte de la société (confirmation)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 45,
+   "libelle": "Nommer responsable",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre la nomination",
+   "lot": "W15",
+   "ecran": "Nommer responsable un vendeur ou un observateur (confirmation)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 51,
+   "libelle": "Nommer responsable",
+   "decision": "a_dessiner",
+   "raison": "même geste que sur l'équipe de la partie 1 : aucune page ne montre la nomination",
+   "lot": "W15",
+   "ecran": "Nommer responsable un vendeur ou un observateur (confirmation)"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 55,
+   "libelle": "Fermer",
+   "decision": "hors",
+   "raison": "« Fermer » : l'équipe de l'établissement sous la fenêtre, dessinée en partie 1 (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:B-equipe"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 56,
+   "libelle": "Annuler",
+   "decision": "hors",
+   "raison": "« Annuler » : l'équipe de l'établissement sous la fenêtre, dessinée en partie 1 (même compte)",
+   "lot": "W15",
+   "cible_hors": "1:B-equipe"
+  },
+  {
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 57,
+   "libelle": "Redonner l’accès",
+   "decision": "a_dessiner",
+   "raison": "aucune page ne montre l'équipe après le geste ; l'annotation de N1.3 dit le résultat : manque pour la maquette seulement",
+   "lot": "W15",
+   "ecran": "Équipe de l'établissement après « Redonner l'accès » à A. Vidal (accès redonné, message de confirmation)"
+  }
+ ]
+}

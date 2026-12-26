@@ -1,0 +1,80 @@
+Le dossier vu par le cabinet · administrateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Le dossier vu par le cabinet : l'entrée « Le dossier vu par le cabinet » ouverte par L. Fontaine, administrateur de tous les établissements de SAS Mobile Express : la vue miroir du dossier 0641, en lecture seule, onglet « Synthèse » (cabinet-hors-des-etablissements.md l. 39 ; comptes-et-equipe.md l. 66).
+Ajout · la barre des onglets n'a pas « Paie et DSN » : ce compte n'a pas l'autorisation « Paie » (cabinet-hors-des-etablissements.md l. 39 ; comptes-et-equipe.md l. 66).
+Ajout · « Seul le propriétaire écrit au cabinet. » : l'administrateur lit, aucun bouton de dépôt ni de réponse (comptes-et-equipe.md l. 66).
+Changé · « Comptable au quotidien » sous Inès B. devient « Collaboratrice comptable » : c'est le nom de son rôle dans le dossier (equipe-du-cabinet.md l. 25).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur, tous les établissements · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mon cabinet › Le dossier vu par le cabinet
+0641
+SAS Mobile Express
+Les écrans de votre comptable, à l'identique. Vous lisez tout ; vous agissez seulement là où le cabinet attend une réponse.
+Seul le propriétaire écrit au cabinet.
+Lecture seule · même dossier, mêmes chiffres, au même instant que Paul R. et Inès B.
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Échanges
+Chiffre d'affaires 2027
+1 324 268 €
+De janvier à novembre
+Résultat provisoire
+171 462 €
+Avant amortissements et impôt
+Trésorerie
+171 324 €
+Banque et caisse au 30/11
+Avancement de novembre
+58 %
+Pièces et factures 33 / 46 traitées
+Banque 33 / 51 opérations rapprochées
+TVA de novembre À préparer
+Novembre est en cours de traitement : ce suivi se met à jour à chaque action du cabinet.
+Prochaines échéances
+10 déc. Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l'éco-organisme Dans 7 jours
+15 déc. DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien et ne déplace aucun fonds 8 710 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 2 850 € Dans 12 jours
+15 déc. CFE 2027 (solde) Un avis par commune d'implantation · prélèvement à l'échéance Dans 12 jours
+Équipe du dossier
+PR Paul R. Expert-comptable signataire
+CD Claire D. Cheffe de mission · propriétaire du cabinet
+IB Inès B. Collaboratrice comptable
+ML Marc L. Juriste
+SV Sarah V. Gestionnaire de paie
+Paie tenue par le cabinet, comptabilisée chaque mois par lui.
+Activité sur le dossier
+PR Paul R. a télétransmis la TVA d'octobre : acceptée par la DGFiP 16/11 à 09:40
+IB Inès B. a comptabilisé les Z du 1er au 21 novembre des 3 boutiques 01/12 à 16:30
+PR Paul R. a renvoyé au client la facture « casque audio » (au nom d'un particulier) 29/11 à 10:05
+En clair Vous voyez ici chaque action faite sur votre dossier, par le cabinet comme par vous.

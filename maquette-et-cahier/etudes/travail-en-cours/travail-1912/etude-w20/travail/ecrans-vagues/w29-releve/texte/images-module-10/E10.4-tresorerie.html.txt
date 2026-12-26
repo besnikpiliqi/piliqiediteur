@@ -1,0 +1,42 @@
+Trésorerie
+Annotation de maquette · ne se code pas
+Q10.3 , recommandation appliquée (a) : « Trésorerie » ne montre que ce que PILIQI tient (solde de la banque, espèces des caisses, factures à encaisser, TVA estimée, échéances connues) et « Impôts et taxes » que les échéances notées par la société ou remises par le cabinet lié ; l'impôt sur les sociétés et la CFE passent aux missions du cabinet (règle : comptabilite.md ).
+Ajout · E10.4 · Selon Q10.3 a, « Trésorerie » ne garde que ce que PILIQI tient : le solde de la banque au dernier relevé (N10.5), les espèces des caisses, les factures à encaisser et les fournisseurs à payer des établissements de la portée, la TVA estimée (la même estimation que la page TVA) et les échéances connues (CA3) ; plus de salaires ni de recharges, qui venaient de la comptabilité du cabinet.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Trésorerie
+Ce que la société a, ce qu'elle doit encaisser et payer, et les grosses sorties à venir.
+Banque
+198 490 €
+Solde au dernier relevé, le 02/12/2027
+Caisses
+3 284 €
+Espèces des caisses à déposer
+Cartes en cours
+0 €
+Remises de carte bancaire non encore créditées
+Sorties connues sous 45 jours
+13 863 €
+2 échéances connues
+À encaisser et à payer
+Clients professionnels à encaisser 9 624,00 €
+Fournisseurs à payer 17 566,80 €
+TVA de novembre (estimation) 10 922,73 €
+Les échéances que PILIQI connaît
+15 déc. CFE 2027 (solde) Échéance notée par la société · avis-cfe-2027.pdf 2 940 € Notée
+20 déc. TVA de novembre (CA3) Vers le 20/12/2027, à la date de votre espace professionnel · estimation, déclarée par vous hors de PILIQI puis notée 10 922,73 € À noter
+En clair Les montants viennent des relevés que la société importe et des documents de ses établissements, lus dans leurs tables de totaux.

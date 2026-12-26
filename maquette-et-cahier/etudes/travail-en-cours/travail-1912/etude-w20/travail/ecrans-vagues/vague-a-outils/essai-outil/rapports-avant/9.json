@@ -1,0 +1,73 @@
+{
+ "images-module-12-E12.1-nouveau-depot-estimation": [
+  "[light 1280] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[light 390] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[dark 1280] texte coupé ? INPUT:265>20 | INPUT:254>20",
+  "[dark 390] texte coupé ? INPUT:265>20 | INPUT:254>20"
+ ],
+ "images-module-12-E12.6-a-faire-depots": [
+  "[light 390] élément hors de l'écran : db-pill gris | n",
+  "[dark 390] élément hors de l'écran : db-pill gris | n"
+ ],
+ "images-module-20-E20.8-facture-recue-compte-de-paiement": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-20-F20.5-N9.4-facture-recue-a-traiter-document-lu": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-20b-F20b.3-X9.9-achat-rattache-transport-piece-ouvrable": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : pg-t | THEAD | TR",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : pg-t | THEAD | TR"
+ ],
+ "images-module-23-E23.9-a-faire-etablissement-proprietaire": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[light 390] élément hors de l'écran : db-pill gris | n",
+  "[dark 1280] texte coupé ? B:201>192",
+  "[dark 390] élément hors de l'écran : db-pill gris | n"
+ ],
+ "images-module-23-N23.7-page-introuvable": [
+  "[light 1280] texte coupé ? B:201>192",
+  "[dark 1280] texte coupé ? B:201>192"
+ ],
+ "images-module-2b-A3-inscription-anti-robot-en-cours": [],
+ "images-remises-p1-p2-B-autorisations-observateur": [
+  "[light 1280] texte coupé ? fi-ta:922>920",
+  "[light 1280] élément hors de l'écran : TABLE | THEAD | TR",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? fi-ta:922>920",
+  "[dark 1280] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 390] texte coupé ? fi-ta:360>358",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "images-remises-p1-p2-B-autorisations-vendeur": [
+  "[light 1280] texte coupé ? fi-ta:922>920",
+  "[light 1280] élément hors de l'écran : TABLE | THEAD | TR",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? fi-ta:922>920",
+  "[dark 1280] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 390] texte coupé ? fi-ta:360>358",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "images-remises-p1-p2-B-autorisations-vendeur-occasion": [
+  "[light 1280] texte coupé ? fi-ta:922>920",
+  "[light 1280] élément hors de l'écran : TABLE | THEAD | TR",
+  "[light 390] texte coupé ? fi-ta:360>358",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? fi-ta:922>920",
+  "[dark 1280] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 390] texte coupé ? fi-ta:360>358",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "images-remises-p1-p2-PR1-postes-reconnus-bulle": [
+  "[light 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[light 390] texte coupé ? fi-ta cartes-tel:360>358",
+  "[dark 1280] texte coupé ? fi-ta cartes-tel:922>920",
+  "[dark 390] texte coupé ? fi-ta cartes-tel:360>358"
+ ]
+}

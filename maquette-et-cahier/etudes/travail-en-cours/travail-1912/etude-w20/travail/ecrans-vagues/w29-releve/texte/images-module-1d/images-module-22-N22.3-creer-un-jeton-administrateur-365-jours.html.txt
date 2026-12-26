@@ -1,0 +1,131 @@
+Créer un jeton : un administrateur, 365 jours
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.3 · le jeton suivant : pas de case des conditions ; la durée de 365 jours donne l'expiration du 02/12/2028.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · fenêtre « Créer un jeton » : nom (100 caractères au plus), portée, durée de 30, 90 (par défaut), 180 ou 365 jours avec la date d'expiration calculée en direct sans appel au serveur (api-et-webhooks.md l. 24).
+Ajout · tableau des cases : « Lire » et « Écrire » par ressource ; « Écrire » absent des ressources en lecture seule (tickets, clôtures, charges, stock, établissements) (api-et-webhooks.md l. 25 ; api-et-webhooks.md l. 31).
+Changé · la date d'expiration suit la durée choisie : 30 jours le 02/01/2028, 90 jours le 02/03/2028, 180 jours le 31/05/2028, 365 jours le 02/12/2028 (api-et-webhooks.md l. 24).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+Retiré · l'entrée « Journal d'audit » du menu : consulter le journal d'audit est réservé au propriétaire (comptes-et-equipe.md l. 91 ; ecrans.md l. 90) (F1.1).
+Retiré · l'entrée « Fournisseurs » du menu : elle ne s'ouvre qu'au propriétaire et à l'administrateur coché « Gérer les fournisseurs de la société », case que L. Fontaine, administratrice de tous les établissements, n'a pas (ecrans.md l. 90 ; isolation-et-lectures.md l. 60).
+Retiré · « Cabinet comptable » : désigner, déclarer, régler et mettre fin au lien n'est qu'au propriétaire ; l'administrateur de tous les établissements lit « Mon cabinet » (ecrans.md l. 103 ; cabinets.md l. 83).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Données personnelles
+API et webhooks
+API et webhooks
+Un jeton permet à un outil (site de vente, logiciel de gestion) de lire ou d'écrire dans PILIQI à votre nom. Un webhook prévient cet outil quand un document change.
+Documentation de l'API Créer un jeton
+Jetons
+Webhooks
+Conditions d'utilisation
+Jetons actifs 2 dont 1 près d'expirer
+Adresses de webhook 1 1 en échec
+Appels aujourd'hui 412 2 refusés par la limite
+Tous
+Actifs
+Près d'expirer
+Expirés
+Révoqués
+Jeton
+Portée
+Créé par
+Expire le
+Dernière utilisation
+État
+Boutique en ligne
+pq1_3f9c… · Clients, devis, factures, paiements
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+01/05/2028
+03/12/2027 à 09:07
+Actif
+Tableau de stock
+pq1_d418… · Produits et services, stock
+Vincennes · Château
+L. Fontaine
+17/12/2027
+03/12/2027 à 06:00
+Expire le 17/12/2027
+La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat.
+i
+PILIQI ne couvre que ce qui est enregistré dans PILIQI et n'écrit jamais qu'un outil est « dispensé » ni « conforme » (BOI-TVA-DECLA-30-10-30, § 40 et 280).
+Créer un jeton
+L'outil agira à votre nom, avec les seules cases que vous cochez.
+Nom du jeton
+Export des stocks
+100 caractères au plus. Il sert à retrouver l'outil.
+Portée
+Toute la société Paris 11e · Oberkampf Montreuil · Croix-de-Chavaux Vincennes · Château
+Un jeton de la société demande l'accès à tous les établissements ; il agit dans un établissement à la fois.
+Durée
+30 jours 90 jours 180 jours 365 jours
+Expire le 02/12/2028 (heure de Paris). Un jeton ne se prolonge jamais : vous en créerez un autre.
+Ce que l'outil peut faire
+Ressource
+Lire
+Écrire
+Clients
+[CASE]
+[CASE]
+Produits et services
+[CASE cochee]
+[CASE]
+Fournisseurs
+[CASE]
+[CASE]
+Devis
+[CASE]
+[CASE]
+Factures
+[CASE]
+[CASE]
+Avoirs
+[CASE]
+[CASE]
+Paiements
+[CASE]
+[CASE]
+Factures d'achat
+[CASE]
+[CASE]
+Avoirs fournisseur
+[CASE]
+[CASE]
+Téléchargements des documents
+[CASE]
+[CASE]
+Tickets
+[CASE]
+—
+Clôtures de caisse
+[CASE]
+—
+Charges
+[CASE]
+—
+Stock
+[CASE cochee]
+—
+Établissements
+[CASE]
+—
+Les paiements en espèces et les tickets ne passent pas par l'API.
+Code de votre application d'authentification
+[CHAMP 482 913]
+Confirmez l'enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.
+Annuler Créer le jeton

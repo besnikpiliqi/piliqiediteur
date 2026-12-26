@@ -1,0 +1,85 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E5.10 · Une vente avec trois lignes : « dont éco-contribution » et « dont copie privée » sous la ligne (comprises dans le prix, jamais réduites par une remise), l'avertissement de vente sans stock et celui d'une remise sous le prix d'achat.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+R56 · éco-contribution DEEE et copie privée comprises dans le prix : deux champs facultatifs de la fiche, montrés « dont … » sous la ligne ; une remise ne les réduit pas.
+R54 · seuil de revente à perte : coût d'entrée × (1 + taux de TVA), arrondi au centime supérieur, × 1,10 pour une denrée alimentaire jusqu'au 15/04/2028 ; le barème ne propose jamais moins.
+Source · achats-et-stock.md : la vente sans stock est permise à qui en a le droit, avec un avertissement qui se renouvelle si le stock a encore baissé ; prix-et-tva.md : éco-contribution et copie privée.
+Note · les lignes de la vente et le total sont ceux d'une vente en cours (partie 6) ; seuls les sous-textes « dont… » et les deux avertissements viennent de la partie 5.
+Note · la caisse d'un établissement « Restauration » montre sur chaque ligne son taux selon « Sur place » ou « À emporter » (E5.10 se limite ici à un établissement de commerce).
+Q5.7 , choix par défaut a : avertissement sans refus pour une remise sous le prix d'achat.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Quantité
+PU TTC
+Total TTC
+Batterie externe 10 000 mAh dont éco-contribution 0,20 €
+1
+24,90 €
+24,90 €
+Carte microSD 128 Go dont copie privée 0,40 €
+2
+19,90 €
+39,80 €
+Support voiture magnétique remise de 3,00 €
+1
+10,00 €
+10,00 €
+Carte microSD 128 Go : il en reste 1, la vente en demande 2. Vous pouvez continuer : le stock passera à −1 et un avertissement vous le rappellera.
+Ce prix est sous votre prix d'achat : la revente à perte est interdite, sauf exceptions (fin de série, cessation d'activité…).
+Ajouter un produit
+Ajouter un service
+Règlement
+Total à payer 74,70 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser

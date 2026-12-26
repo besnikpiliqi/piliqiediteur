@@ -1,0 +1,128 @@
+Facture reçue MLG-2027-0233
+Annotation de maquette · ne se code pas
+Exemple · La pièce du sous-traitant n'a pas de TVA et porte « Autoliquidation » : c'est l'entreprise principale, ici la société, qui doit la TVA de 20 % (960,00 €), CGI art. 283, 2 nonies (règle « Charges et TVA »).
+Exemple · La facture est attribuée à l'établissement de Rennes, qui est le sien : l'établissement de Montreuil ne la voit pas dans sa liste « Reçues » (isolation des établissements).
+Exemple · Le net à payer est de 4 800,00 € : la TVA autoliquidée ne se paie pas au sous-traitant, elle se déclare.
+Proposition de Claude · Le geste « Importer en charge » n'est écrit dans aucune règle (la règle dit seulement qu'une facture de frais reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5) : il range la facture en charge « à valider » de la société, avec ses montants, sans rien créer d'autre.
+Proposition de Claude · L'onglet « Reçues » apparaît dans le menu « Achats » de l'établissement de Rennes comme dans celui de Montreuil : les menus de Rennes dessinés (partie 8) contiennent déjà « Factures d'achat », l'onglet s'y rattache.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+MLG-2027-0233
+Reçues
+Facture reçue · MLG-2027-0233
+Importer en charge Refuser Contester
+Document
+Maçonnerie Le Gall SARL au capital de 120 000 € · RCS Rennes 21 rue de Lorient, 35000 Rennes SIREN 001 260 041 · SIRET 001 260 041 01666 N° de TVA FR45001260041
+FACTURE
+N° MLG-2027-0233 Date d'émission : 24/11/2027 Travaux de maçonnerie du 02/11/2027 au 19/11/2027, chantier de la rue de Lorient
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Rennes · Rénovation
+SIRET 005 569 900 85046
+8 rue de la Monnaie, 35000 Rennes
+Nature de l'opération : Prestation de services
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+MAC
+Travaux de maçonnerie sous-traités, chantier de la rue de Lorient, Rennes
+1
+4 800,00
+—
+Autoliq.
+4 800,00 €
+Taux
+Base HT
+TVA
+TTC
+Autoliquidation
+4 800,00 €
+0,00 €
+4 800,00 €
+Total HT 4 800,00 €
+Total TVA 0,00 €
+Net à payer 4 800,00 €
+Échéance : 24/12/2027 · Règlement : Virement
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Autoliquidation
+Télécharger
+Données de la facture
+Fournisseur Maçonnerie Le Gall
+SIREN du fournisseur 001 260 041
+Numéro MLG-2027-0233
+Date 24/11/2027
+Reçue le 24/11/2027
+Nature Services
+Adresse de réception 005569900_00556990085046
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Travaux de maçonnerie sous-traités, chantier de la rue de Lorient, Rennes
+4 800,00 €
+Autoliquidation
+0,00 €
+4 800,00 €
+Total
+4 800,00 €
+0,00 €
+4 800,00 €
+Historique des statuts
+Date
+Statut
+Détail
+24/11/2027
+Déposée par le fournisseur
+statut 200
+24/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

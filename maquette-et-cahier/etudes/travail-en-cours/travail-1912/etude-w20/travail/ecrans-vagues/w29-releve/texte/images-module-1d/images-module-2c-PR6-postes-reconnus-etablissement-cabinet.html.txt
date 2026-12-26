@@ -1,0 +1,57 @@
+Postes reconnus · établissement d'un cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · l'écran « Postes reconnus » d'un établissement du cabinet, ouvert seulement à son propriétaire : le sous-titre change, la carte A7 ne s'affiche jamais. L'écran est celui de l'établissement (image PR1), avec ces deux seuls changements.
+A13 · sources : comptes-et-equipe.md (un membre du cabinet n'ouvre jamais son compte avec son identifiant, même sur un poste reconnu d'un établissement du cabinet ; un cabinet n'a pas de compte de membre). Le sous-titre devient « Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés. » ; la carte A7 ne s'affiche jamais.
+Aucun responsable dans un établissement de cabinet : seule Claire D., propriétaire du cabinet, ouvre la page. La bulle « i » (A6) n'est pas dessinée : ni l'étude ni les règles n'en écrivent le texte pour un cabinet. Le menu est celui d'un établissement ; son menu suit ecrans.md l. 99 (lignes ci-dessous).
+Données fixes · nom et pastille de l'établissement : « Cabinet Exemple · Lyon » (CE) → « Cabinet Exemple · Lyon 2e » (CA · CAB) (m01.js l. 107 ; nouveau-piliqi.md l. 34).
+Retiré · « Fournisseurs », « Avoirs fournisseur » et « Inventaire d'ouverture » : un établissement sans « Revente d'articles », cabinet compris, n'a ni écran des fournisseurs, ni avoirs fournisseur, ni inventaire d'ouverture (ecrans.md l. 99 ; societe-et-etablissements.md l. 119).
+Changé · « Factures d'achat » reste, réduite à son onglet « Reçues », sans onglet ni bouton de facture d'achat : les factures électroniques reçues par l'établissement s'y lisent (ecrans.md l. 99 ; facture-electronique.md l. 37).
+Retiré · « Prix de vente » : c'est le barème, qu'un établissement sans « Revente d'articles » n'a pas (ecrans.md l. 99 ; prix-et-tva.md l. 25 ; societe-et-etablissements.md l. 119).
+Données fixes · « Caisse » en tête de « Ventes » : Claire D. a coché « Je vends moi-même ici » à Cabinet Exemple · Lyon 2e, où elle émet les factures d'honoraires du cabinet (donnees-fixes-des-images.md ; comptes-et-equipe.md l. 33 ; cabinets.md l. 53).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple · Lyon 2e CABINET EXEMPLE · CAB
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Factures d'achat
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Relances
+Postes reconnus
+Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés.
+Reconnaître ce navigateur
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Poste du cabinet Actif
+Claire D.
+12/03/2027
+03/12/2027
+—
+Retirer
+Affichage de 1 à 1 sur 1 résultat

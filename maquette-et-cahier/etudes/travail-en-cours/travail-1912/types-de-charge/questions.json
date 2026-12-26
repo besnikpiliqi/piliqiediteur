@@ -1,0 +1,32 @@
+[
+  {
+    "id": "QW15-16",
+    "titre": "Le type d'une charge créée par « Importer en charge » ou depuis un justificatif déposé",
+    "contexte": "Quand une facture reçue de frais ou de matières premières, ou un justificatif déposé, devient une charge, aucune règle ne dit quel type de charge elle prend. Or ce type donne le compte de la comptabilité, la TVA récupérable proposée et le mois de TVA proposé.",
+    "options": [
+      {
+        "l": "a",
+        "texte": "Recommandée. Au moment de l'import, PILIQI demande le type dans une petite fenêtre, déjà rempli : « Abonnements et logiciels » pour une facture de PILIQI ; sinon le type de la dernière charge validée du même fournisseur, cherchée seulement parmi les charges que la personne voit (rien ne trahit un autre établissement) ; sinon rien, et la personne le choisit (« Matières premières et fournitures » ou « Autres approvisionnements » pour une facture de matières premières). Pareil pour un justificatif déposé dont le comptable fait une charge. Aucune charge n'existe sans type, et le comptable le corrige s'il le faut avant de valider. Les propositions de TVA, qui dépendent du type, sont justes dès l'import."
+      },
+      {
+        "l": "b",
+        "texte": "L'import crée la charge sans type, rangée sur une ligne « À classer » du tableau ; tant qu'elle n'a pas de type, elle propose toute la TVA récupérable et le mois de la facture, à confirmer, et elle ne se valide qu'une fois son type choisi. Un clic de moins à l'import, mais des propositions de TVA parfois fausses (une voiture de tourisme, dont la TVA ne se récupère pas, par exemple), une ligne de plus dans le tableau et plus de travail pour le comptable et pour le code."
+      }
+    ]
+  },
+  {
+    "id": "QW15-17",
+    "titre": "La liste des types de charge de PILIQI, avec leur compte",
+    "contexte": "Chaque type de charge donne un compte de la comptabilité, la TVA récupérable proposée, le mois de TVA proposé et, pour certains, la marque « achat » qui les fait entrer au registre des achats, mais aucune règle ne donne la liste complète. Nous l'avons établie d'après le plan comptable général en vigueur (2025 et 2026, identiques pour ces comptes) et les règles de TVA.",
+    "options": [
+      {
+        "l": "a",
+        "texte": "Recommandée. 28 types, chacun avec son compte officiel : les 23 de l'ancien PILIQI, dont « Véhicule de tourisme (achat, location, entretien) » coupé en « Location d'un véhicule de tourisme » et « Entretien d'un véhicule de tourisme », parce que l'achat d'une voiture n'est pas une charge mais une immobilisation, déjà gérée par la case « Immobilisation », et que location et entretien vont dans deux comptes différents ; plus « Matières premières et fournitures », « Autres approvisionnements » et « Indemnités kilométriques », déjà prévus par les règles, et « Impôts et taxes », pour que la taxe de séjour au forfait aille dans un compte d'impôt et non dans « Autres ». L'électricité, le gaz et l'eau proposent le mois du paiement (aujourd'hui seulement l'électricité et le gaz), car la loi rend leur TVA récupérable à la fin de la période facturée ou au paiement d'une mensualité, jamais avant."
+      },
+      {
+        "l": "b",
+        "texte": "Garder les 23 types tels quels, « Véhicule de tourisme (achat, location, entretien) » compris, et ajouter seulement les trois types déjà prévus par les règles. Plus simple, mais l'achat d'une voiture tomberait dans un compte de charges, sa location et son entretien dans un seul compte, la taxe de séjour au forfait dans « Autres » au lieu d'un compte d'impôt, et l'eau garderait le mois de sa facture, parfois trop tôt pour récupérer sa TVA."
+      }
+    ]
+  }
+]

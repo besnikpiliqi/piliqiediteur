@@ -1,0 +1,22 @@
+Mentions légales
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+N9 · page « Mentions légales » (ML1 à ML6, M8, M31, R13).
+Texte : partie 9 de l'étude (le texte exact de la page se copie dans `cahier/9`). Les crochets jaunes sont ce que l'éditeur remplit : aucune identité n'est inventée.
+P PILIQI
+Déjà inscrit ? Se connecter
+Mentions légales
+En vigueur Version du 03/12/2027
+L'éditeur
+PILIQI est édité par [dénomination de l'éditeur] , [forme juridique] , au capital de [montant] €, dont le siège est [adresse] , immatriculé sous le numéro [SIREN] , numéro individuel d'identification à la TVA [numéro] .
+Directeur de la publication : [nom et prénom] .
+Nous joindre
+Pour nous joindre : [adresse e-mail] , [numéro de téléphone] .
+Une question ? Aide et contact .
+L'hébergeur
+PILIQI est hébergé par [dénomination de l'hébergeur] , [adresse] , [numéro de téléphone] , en [France, ou pays de l'Union européenne] .
+Les autres pages
+Les conditions générales d'utilisation , la politique de confidentialité et la page Cookies et traceurs s'ouvrent depuis le pied de chaque page.
+La langue
+PILIQI, ses pages et ses conditions sont en français.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

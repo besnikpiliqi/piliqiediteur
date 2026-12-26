@@ -1,0 +1,724 @@
+{
+ "partie": "etablissement/chantiers",
+ "ecrans": [
+  {
+   "code": "N8.3",
+   "galerie": "N8.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.3-chantiers-lecture-seule.html",
+     "titre": "Chantiers",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.3-chantiers-receptionnes.html",
+     "titre": "Chantiers",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.3-chantiers-sans-attestation.html",
+     "titre": "Chantiers",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.3-chantiers-vide.html",
+     "titre": "Chantiers",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.3-chantiers.html",
+     "titre": "Chantiers",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Chantiers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Chantier",
+       "Devis",
+       "Avancement",
+       "Facturé TTC",
+       "Payé",
+       "Retenue",
+       "Réception",
+       "État"
+      ],
+      "exemple": [
+       "M. et Mme Le Bihan8 rue de l’Exemple, 35000 Rennes",
+       "DEV-RRN-2027-000058",
+       "60 %",
+       "12 000,00 €",
+       "11 400,00 €",
+       "600,00 €",
+       "—",
+       "Ouvert"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ouvrez un chantier depuis un devis accepté.Ouvrir un chantier"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.3-chantiers-lecture-seule.html"
+    },
+    {
+     "libelle": "Exporter la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.3-chantiers-lecture-seule.html"
+    },
+    {
+     "libelle": "Ouvrir un chantier",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.3-chantiers-sans-attestation.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.4",
+   "galerie": "N8.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-ajouter-un-avenant.html",
+     "titre": "Chantier · M. et Mme Le Bihan",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-caution-bancaire.html",
+     "titre": "Chantier · M. Hamon",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-consignation.html",
+     "titre": "Chantier · SARL Bati Ouest",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-lecture-seule.html",
+     "titre": "Chantier · M. et Mme Guéguen",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-noter-la-reception-avec-reserves.html",
+     "titre": "Chantier · M. et Mme Le Bihan",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-noter-la-reception.html",
+     "titre": "Chantier · M. et Mme Le Bihan",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-noter-une-opposition-apres-l-echeance.html",
+     "titre": "Chantier · Mme Dubreuil",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-noter-une-opposition.html",
+     "titre": "Chantier · Mme Dubreuil",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-receptionne.html",
+     "titre": "Chantier · M. et Mme Le Bihan",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-retenue-echue.html",
+     "titre": "Chantier · M. et Mme Guéguen",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-sans-attestation.html",
+     "titre": "Chantier · M. et Mme Le Bihan",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-solde.html",
+     "titre": "Chantier · M. Kerven",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier-sous-opposition.html",
+     "titre": "Chantier · Mme Dubreuil",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.4-chantier.html",
+     "titre": "Chantier · M. et Mme Le Bihan",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Chantier · M. et Mme Le Bihan",
+     "Chantier",
+     "Lignes du devis et des avenants",
+     "Situations",
+     "Avenants",
+     "Réception et retenue",
+     "Chantier · M. Hamon",
+     "Situations et solde",
+     "Chantier · SARL Bati Ouest",
+     "Chantier · M. et Mme Guéguen",
+     "Chantier · Mme Dubreuil",
+     "Chantier · M. Kerven"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne du devis",
+       "TTC au devis",
+       "Avancement cumulé",
+       "Facturé TTC",
+       "Reste"
+      ],
+      "exemple": [
+       "Salle de bains",
+       "12 000,00 €",
+       "60 %",
+       "7 200,00 €",
+       "4 800,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "N°",
+       "Facture",
+       "TTC",
+       "Retenue",
+       "Acomptes imputés",
+       "Net à payer",
+       "État"
+      ],
+      "exemple": [
+       "1",
+       "FAC-RRN-2027-00013115/09/2027 · HT 10 909,09 € · TVA 1 090,9",
+       "12 000,00 €",
+       "600,00 €",
+       "3 000,00 €",
+       "8 400,00 €",
+       "Payée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Facturé TTC",
+       "Payé",
+       "Retenue"
+      ],
+      "exemple": [
+       "18 000,00 €",
+       "18 000,00 €",
+       "900,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "ChantierOuvertClientM. et Mme Le BihanAdresse du chantier8 rue de l’Exemple, 35000 RennesDevis initialDEV-RRN-2027-000058 · accepté le 12/07",
+     "Lignes du devis et des avenantsLigne du devisTTC au devisAvancement cumuléFacturé TTCResteSalle de bains12 000,00 €60 %7 200,00 €4 800,00 €C",
+     "SituationsN°FactureTTCRetenueAcomptes imputésNet à payerÉtat1FAC-RRN-2027-00013115/09/2027 · HT 10 909,09 € · TVA 1 090,91 €12 000,00 €600,0",
+     "AvenantsAucun avenant : le devis initial ne change jamais.",
+     "Réception et retenueRéceptionPas encore notéeÉchéance de la retenueFixée à la réceptionUn an après la réception des travaux, la retenue de g",
+     "ChantierRéceptionnéClientM. HamonAdresse du chantier9 rue de l’Exemple, 35000 RennesDevis initialDEV-RRN-2027-000052 · accepté le 18/02/2027",
+     "Situations et soldeFacturé TTCPayéRetenue18 000,00 €18 000,00 €900,00 €",
+     "Réception et retenueRéception04/06/2027, sans réserveRetenueRemplacée par une caution bancaireRetenue de garantie900,00 € remplacés par une ",
+     "ChantierRéceptionnéClientSARL Bati OuestAdresse du chantierZA de l’Exemple, 35170 BruzDevis initialDEV-RRN-2027-000053 · accepté le 25/03/20",
+     "Situations et soldeFacturé TTCPayéRetenue14 000,00 €13 300,00 €700,00 €",
+     "Réception et retenueRéception05/05/2027, sans réserveRetenueConsignée auprès de Étude notariale Prigent, RennesÉchéance de la retenue05/05/2",
+     "ChantierRéceptionnéClientM. et Mme GuéguenAdresse du chantier2 rue de l’Exemple, 35000 RennesDevis initialDEV-RRN-2027-000054 · accepté le 2",
+     "Situations et soldeFacturé TTCPayéRetenue24 800,00 €23 560,00 €1 240,00 €",
+     "Réception et retenueRéception12/05/2027, sans réserveÉchéance de la retenue12/05/2028Retenue de garantie1 240,00 € (5 %)SituationPas encore ",
+     "ChantierRéceptionnéClientMme DubreuilAdresse du chantier5 impasse de l’Exemple, 35200 RennesDevis initialDEV-RRN-2027-000051 · accepté le 24",
+     "Situations et soldeFacturé TTCPayéRetenue9 600,00 €9 120,00 €480,00 €",
+     "Réception et retenueRéception30/04/2027, sans réserveÉchéance de la retenue30/04/2028Retenue de garantie480,00 € (5 %)SituationÉchue",
+     "Réception et retenueRéception30/04/2027, sans réserveÉchéance de la retenue30/04/2028Retenue de garantie480,00 € (5 %)SituationPas encore du",
+     "ChantierRéceptionnéClientM. et Mme Le BihanAdresse du chantier8 rue de l’Exemple, 35000 RennesDevis initialDEV-RRN-2027-000058 · accepté le ",
+     "Réception et retenueRéception03/12/2027, avec réservesRéservesJoint de baignoire à reprendre ; porte de la cuisine à réglerProcès-verbalPV-r",
+     "Réception et retenueRéception12/05/2027, sans réserveÉchéance de la retenue12/05/2028Retenue de garantie1 240,00 € (5 %)SituationÉchue",
+     "ChantierSoldéClientM. KervenAdresse du chantier4 rue de l’Exemple, 35000 RennesDevis initialDEV-RRN-2027-000050 · accepté le 22/03/2027Ouver",
+     "Situations et soldeFacturé TTCPayéRetenue15 000,00 €15 000,00 €750,00 €",
+     "Réception et retenueRéception26/04/2027, sans réserveÉchéance de la retenue26/04/2028Retenue de garantie750,00 € (5 %)SituationEncaisséeEnca",
+     "ChantierOppositionClientMme DubreuilAdresse du chantier5 impasse de l’Exemple, 35200 RennesDevis initialDEV-RRN-2027-000051 · accepté le 24/",
+     "Réception et retenueRéception30/04/2027, sans réserveÉchéance de la retenue30/04/2028Retenue de garantie480,00 € (5 %)SituationOppositionOpp"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter un avenant",
+     "intitules": [
+      "Ajouter un avenant"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Objet de l’avenant",
+       "type": "text",
+       "nom": "av-obj"
+      },
+      {
+       "libelle": "Montant TTC (€)",
+       "type": "text",
+       "nom": "av-m"
+      },
+      {
+       "libelle": "Taux de TVA",
+       "type": "select",
+       "nom": "av-t",
+       "choix": [
+        "10 %",
+        "5,5 %",
+        "20 %"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter la réception",
+     "intitules": [
+      "Noter la réception"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de la réception",
+       "type": "text",
+       "nom": "rc-date"
+      },
+      {
+       "libelle": "Sans réserve",
+       "type": "radio",
+       "nom": "rc"
+      },
+      {
+       "libelle": "Avec réserves",
+       "type": "radio",
+       "nom": "rc"
+      },
+      {
+       "libelle": "Réserves",
+       "type": "text",
+       "nom": "rc-res"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter une opposition",
+     "intitules": [
+      "Noter une opposition"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de la notification",
+       "type": "text",
+       "nom": "op-date"
+      },
+      {
+       "libelle": "Motif",
+       "type": "text",
+       "nom": "op-motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Ajouter un avenant",
+     "sorte": "affiche",
+     "cible": "N8.4 · Chantier · M. et Mme Le Bihan",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Lever l’opposition",
+     "sorte": "affiche",
+     "cible": "N8.4 · Chantier · M. et Mme Guéguen",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.4-chantier-sous-opposition.html"
+    },
+    {
+     "libelle": "Noter la réception",
+     "sorte": "affiche",
+     "cible": "N8.4 · Chantier · M. et Mme Le Bihan",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Noter une opposition",
+     "sorte": "affiche",
+     "cible": "N8.4 · Chantier · Mme Dubreuil",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.4-chantier-consignation.html"
+    },
+    {
+     "libelle": "Réserves levées",
+     "sorte": "affiche",
+     "cible": "N8.4 · Chantier · M. et Mme Le Bihan",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/N8.4-chantier-receptionne.html"
+    },
+    {
+     "libelle": "Nouvelle situation",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.4-chantier-sans-attestation.html"
+    },
+    {
+     "libelle": "Chantiers",
+     "sorte": "mène à",
+     "cible": "N8.3 · Chantiers",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Encaisser la retenue",
+     "sorte": "mène à",
+     "cible": "N8.6 · Retenues à encaisser",
+     "partie_cible": "etablissement/retenues-a-encaisser",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.4-chantier-consignation.html"
+    },
+    {
+     "libelle": "Facture de solde",
+     "sorte": "mène à",
+     "cible": "N8.5 · Facture de solde",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Nouvelle situation",
+     "sorte": "mène à",
+     "cible": "N8.5 · Nouvelle situation",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Voir le devis",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N8.4 · Chantier · M. et Mme Le Bihan",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N8.4 · Chantier · M. et Mme Le Bihan",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    },
+    {
+     "libelle": "Noter l’opposition",
+     "sorte": "affiche",
+     "cible": "N8.4 · Chantier · Mme Dubreuil",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.4-chantier-noter-une-opposition.html"
+    },
+    {
+     "libelle": "Noter l’opposition",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.4-chantier-noter-une-opposition-apres-l-echeance.html"
+    },
+    {
+     "libelle": "Créer le devis d’avenant",
+     "sorte": "mène à",
+     "cible": "E8.2 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.4-chantier-ajouter-un-avenant.html"
+    }
+   ]
+  },
+  {
+   "code": "N8.5",
+   "galerie": "N8.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.5-apercu-avant-emission-situation-travaux-ou-factu.html",
+     "titre": "Aperçu avant émission · situation n° 2 · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.5-facture-de-solde.html",
+     "titre": "Facture de solde",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-aucune-ligne-avancee.html",
+     "titre": "Nouvelle situation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-certification-manquante.html",
+     "titre": "Nouvelle situation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-refus-avancement.html",
+     "titre": "Nouvelle situation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-refus-plus-de-100.html",
+     "titre": "Nouvelle situation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation-sans-attestation.html",
+     "titre": "Nouvelle situation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.5-nouvelle-situation.html",
+     "titre": "Nouvelle situation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.5-situation-en-autoliquidation.html",
+     "titre": "Nouvelle situation",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouvelle situation",
+     "Chantier",
+     "Avancement des lignes",
+     "Calcul",
+     "Mentions et pièces jointes",
+     "Facture de solde"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne du devis",
+       "TTC au devis",
+       "Avancement du dernier document",
+       "Nouvel avancement",
+       "TTC de la situation"
+      ],
+      "exemple": [
+       "Salle de bains",
+       "12 000,00 €",
+       "60 %",
+       "%",
+       "3 000,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Date de la situation",
+      "type": "text",
+      "nom": "sit-date"
+     },
+     {
+      "libelle": "Numéro de situation",
+      "type": "text",
+      "nom": "sit-num"
+     },
+     {
+      "libelle": "Nouvel avancement de la ligne Salle de bains",
+      "type": "input"
+     },
+     {
+      "libelle": "Nouvel avancement de la ligne Cuisine",
+      "type": "input"
+     },
+     {
+      "libelle": "Nouvel avancement de la ligne Peinture des pièces",
+      "type": "input"
+     },
+     {
+      "libelle": "Nouvel avancement de la ligne Cloisons et doublages",
+      "type": "input"
+     },
+     {
+      "libelle": "Nouvel avancement de la ligne Plâtrerie et peinture",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "ChantierClientM. et Mme Le BihanChantier8 rue de l’Exemple, 35000 RennesDevisDEV-RRN-2027-000058Retenue de garantie5 % du TTC de chaque situ",
+     "Avancement des lignesLigne du devisTTC au devisAvancement du dernier documentNouvel avancementTTC de la situationSalle de bains12 000,00 €60",
+     "CalculTotal TTC de la situation5 000,00 €Montant HT4 545,45 €TVA à 10 %454,55 €Retenue de garantie (5 % du TTC)− 250,00 €Acomptes imputés− 0",
+     "Mentions et pièces jointesPortée par le devisCertification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027JointeA",
+     "CalculTotal TTC de la situation8 000,00 €Montant HT7 272,73 €TVA à 10 %727,27 €Retenue de garantie (5 % du TTC)− 400,00 €Acomptes imputés− 0",
+     "CalculTTC de la situation—TVA—Retenue de garantie (5 %)—Net à payer—",
+     "Mentions et pièces jointesManquanteLe devis DEV-RRN-2027-000058 ne porte pas la certification du client.Ces travaux sont au taux de 10 % : l",
+     "Mentions et pièces jointesPortée par le devisCertification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027",
+     "ChantierClientSARL Constructions ArmorChantierZA de l’Exemple, 35170 BruzDevisDEV-RRN-2027-000055Retenue de garantie5 % du TTC de chaque sit",
+     "Avancement des lignesLigne du devisTTC au devisAvancement du dernier documentNouvel avancementTTC de la situationCloisons et doublages8 000,",
+     "CalculTotal TTC de la situation5 000,00 €Montant HT5 000,00 €TVA0,00 € · autoliquidationRetenue de garantie (5 % du TTC)− 250,00 €Acomptes i",
+     "Mentions et pièces jointesSans TVAAutoliquidation · article 242 nonies A de l’annexe II au code général des impôtsJointeAttestation d’assura"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu avant émission · Situation n° 2",
+     "intitules": [
+      "Aperçu avant émission · Situation n° 2",
+      "Facture de situation n° 2",
+      "Mentions",
+      "Pièce jointe"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Ligne du devis",
+        "TTC au devis",
+        "Avancement cumulé",
+        "TTC de la situation"
+       ],
+       "exemple": [
+        "Salle de bains",
+        "12 000,00 €",
+        "60 % → 85 %",
+        "3 000,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Aperçu",
+     "sorte": "affiche",
+     "cible": "N8.5 · Aperçu avant émission · situation n° 2 · PILIQI",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/N8.5-apercu-avant-emission-situation-travaux-ou-factu.html"
+    },
+    {
+     "libelle": "Émettre la situation",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/N8.5-nouvelle-situation-aucune-ligne-avancee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N8.4 · Chantier · M. et Mme Le Bihan",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.5-apercu-avant-emission-situation-travaux-ou-factu.html"
+    },
+    {
+     "libelle": "Chantiers",
+     "sorte": "mène à",
+     "cible": "N8.3 · Chantiers",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.5-apercu-avant-emission-situation-travaux-ou-factu.html"
+    },
+    {
+     "libelle": "Émettre la facture de solde",
+     "sorte": "mène à",
+     "cible": "N8.4 · Chantier · M. Kerven",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/N8.5-facture-de-solde.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N8.5 · Nouvelle situation",
+     "partie_cible": "etablissement/chantiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.5-apercu-avant-emission-situation-travaux-ou-factu.html"
+    }
+   ]
+  }
+ ]
+}

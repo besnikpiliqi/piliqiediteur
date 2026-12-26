@@ -1,0 +1,97 @@
+[
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Corriger",
+  "cible": "14:R14.2-fenetre-corriger-une-charge-apres"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Motif",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Type de charge",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "N° de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Date de la pièce",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Mois de TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Établissement concerné",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "Taux",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "HT",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "TVA",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "TTC",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-fenetre-corriger-une-charge",
+  "libelle": "TVA déductible proposée",
+  "cible": "affichage"
+ },
+ {
+  "page": "R14.2-apercu-piece-charge",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-supprimer-une-charge",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-supprimer-une-charge",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "R14.2-fenetre-supprimer-une-charge",
+  "libelle": "Supprimer",
+  "cible": "14:R14.2-fenetre-supprimer-une-charge-apres"
+ }
+]

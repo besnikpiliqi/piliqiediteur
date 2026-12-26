@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052186026</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/18/60/LEGIARTI000052186026.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L312-15-2</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226222">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226220">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226214">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2026-11-20" id="LEGISCTA000032226178">Section 4 : Explications fournies à l'emprunteur et évaluation de sa solvabilité</TITRE_TM>
+<TITRE_TM debut="2026-11-20" fin="2999-01-01" id="LEGISCTA000052190131">Section 4 : Explications fournies à l'emprunteur, services de conseil et devoir de mise en garde</TITRE_TM>
+<TM>
+<TITRE_TM debut="2026-11-20" fin="2999-01-01" id="LEGISCTA000052186012">Sous-section 1 bis : Services de conseil</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052186026" num="L312-15-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.</p>
+<p>Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le conseil est qualifié d'indépendant dès lors qu'il est rendu à partir d'un nombre suffisamment important de contrats de crédit disponibles sur le marché et que sa fourniture ne donne lieu à aucune rémunération autre que celle versée, le cas échéant, par l'emprunteur. Le service de conseil indépendant ne peut en aucun cas donner lieu à une rémunération, sous quelque forme que ce soit, de la part d'un prêteur ou d'un intermédiaire de crédit.<br/>
+<br/>
+ Le prêteur ou l'intermédiaire de crédit qui fournit un service de conseil indépendant peut se prévaloir de l'appellation de conseiller indépendant.<br/>
+<br/>
+ Les conditions de fourniture du service de conseil indépendant sont précisées par décret en Conseil d'Etat.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000052184230" datesignatexte="2025-09-03" id="LEGIARTI000052185331" naturetexte="ORDONNANCE" nortexte="ECOT2515537R" num="16" numtexte="2025-880" sens="cible" typelien="CREE">Ordonnance n°2025-880 du 3 septembre 2025 - art. 16</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191745" naturetexte="CODE" nortexte="" num="L314-23" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L314-23 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191839" naturetexte="CODE" nortexte="" num="L341-13" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L341-13 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000053513023" naturetexte="CODE" nortexte="" num="R312-6-1" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. R312-6-1 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

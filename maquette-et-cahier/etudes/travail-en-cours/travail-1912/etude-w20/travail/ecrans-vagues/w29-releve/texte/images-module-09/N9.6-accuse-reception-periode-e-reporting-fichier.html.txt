@@ -1,0 +1,99 @@
+Accusé de réception · période d'e-reporting · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Accusé de réception d'une période d'e-reporting : le fichier reçu de la plateforme pour la période du 21/11/2027 au 30/11/2027 : numéro de transmission, état « Déposée », totaux déclarés (emails-audit-fichiers.md l. 48 ; facture-electronique.md l. 26 et l. 100).
+Ajout · le fichier se garde tel quel dix ans, même après la déconnexion de la plateforme (emails-audit-fichiers.md l. 48 ; facture-electronique.md l. 26).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Facture électronique
+Télécharger l'accusé
+Plateforme À attribuer E-reporting À rattraper
+Période du 21/11/2027 au 30/11/2027
+Période 21/11/2027 au 30/11/2027
+Échéance 10/12/2027
+État Déposée
+Numéro de transmission TR-005569900-20271130-T1
+Par catégorie et par taux
+Catégorie
+Taux
+Base HT
+TVA
+TLB1 · Livraisons de biens soumises à la TVA
+5,5 %
+4 315,99 €
+237,75 €
+TLB1 · Livraisons de biens soumises à la TVA
+20 %
+16 165,30 €
+3 232,96 €
+TPS1 · Prestations de services soumises à la TVA
+10 %
+10 563,90 €
+1 056,39 €
+TPS1 · Prestations de services soumises à la TVA
+20 %
+1 439,62 €
+287,90 €
+Total de la période
+32 484,81 €
+4 815,00 €
+Sans nom de client ; les totaux sont ceux figés à la clôture de chaque journée.
+Par établissement
+Établissement
+Journées
+Base HT
+TVA
+Montreuil · Croix-de-Chavaux
+8
+10 532,50 €
+2 106,55 €
+Lyon · Presqu'île
+8
+10 913,31 €
+1 557,04 €
+Vannes · Hôtel du Golfe
+10
+11 039,00 €
+1 151,41 €
+Accusé de réception · Période du 21/11/2027 au 30/11/2027
+Fichier reçu de la plateforme SUPER PDP
+SUPER PDP Plateforme agréée
+SAS Mobile Express SIREN 005 569 900
+Accusé de réception · e-reporting
+Période
+du 21/11/2027 au 30/11/2027
+Numéro de transmission
+TR-005569900-20271130-T1
+État
+Déposée
+Base HT déclarée
+32 484,81 €
+TVA déclarée
+4 815,00 €
+Fichier reçu de la plateforme, gardé tel quel pendant dix ans, même après la déconnexion.
+Fermer

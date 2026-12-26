@@ -1,0 +1,54 @@
+Tableau de bord de l'éditeur : vu par l'administrateur
+Annotation de maquette · ne se code pas
+Nouvel écran · Tableau de bord vu par Opérateur A, administrateur de l'éditeur : « À traiter », « Alertes » et « Aujourd'hui ».
+Q25.7 , en attente de l'éditeur : aucun outil extérieur d'administration, de surveillance, de journaux ou de statistiques n'est dessiné ni nommé ; tout se fait dans l'espace de l'éditeur.
+Ajout · « À traiter » : codes saisis, pièces à examiner, oppositions qui finissent dans 24 heures, gestes à approuver, demandes transmises, ouvertures demandées, chacun avec son nombre ; « Alertes » : chacune avec la société par son nom et un lien par son uuid (administration-de-l-editeur.md l. 88).
+Ajout · bloc « Aujourd'hui » : quelques comptes de la page « Statistiques », sans montant ni société ; il ne se montre qu'à l'administrateur de l'éditeur (administration-de-l-editeur.md l. 68).
+D1 · deux rôles : « Opérateur » et « Administrateur de l'éditeur » (administration-de-l-editeur.md l. 22).
+Données fixes · chiffres, noms et adresse IP d'exemple (documentation, 198.51.100.x) ; instants à l'heure de Paris, ancrés au vendredi 03/12/2027 ; le nom de chaque société est celui des sociétés de la maquette.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 1
+Ouvertures 1
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Tableau de bord
+Espace de l'éditeur · 03/12/2027
+À traiter
+Ouvrir « À traiter »
+2 Codes saisis courriers recommandés
+1 Pièces à examiner dépôts de pièces
+1 Oppositions se terminent dans 24 heures
+3 Gestes à approuver préparés par un autre opérateur
+2 Demandes transmises demandes de personnes
+1 Ouvertures demandées à prendre sous 7 jours
+Alertes
+Chaque alerte nomme la société ; le lien passe par son uuid.
+Ticket Z non signé SARL Atelier Nord · 3f6b36bb-1b31-43da… · journée du 02/12/2027
+À voir Ouvrir la société
+Écart de la vérification de la nuit SAS Maison Ferrand · 3f6b17cc-1b30-43d9… · un établissement relu au répertoire Sirene
+À voir Ouvrir la société
+Connexion inhabituelle Opérateur B · adresse IP 198.51.100.24 nouvelle de la liste · 03/12/2027 08:41
+À voir Ouvrir le journal
+Aujourd'hui
+Ouvrir les statistiques
+1 482 Tickets hier, 02/12/2027
+214 Factures hier
+moins de 10 Avoirs hier
+41 Sociétés validées dont 3 cabinets
+Des comptes, sans montant ni société ; sous dix, « moins de 10 ».

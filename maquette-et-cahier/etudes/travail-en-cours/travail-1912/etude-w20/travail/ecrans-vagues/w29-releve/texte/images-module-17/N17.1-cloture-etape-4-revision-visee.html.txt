@@ -1,0 +1,81 @@
+Clôture · étape 5, révision visée
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · la révision se vise après l'arrêté des comptes : le bloc devient « 5 · Révision visée », les étapes 1 à 4 sont faites (dont « Comptes arrêtés ») ; la clôture attend la révision visée au niveau 3 parce que la lettre de mission signée du dossier prévoit la présentation des comptes ; « Étape précédente » mène aux comptes arrêtés (production-comptable-du-cabinet.md l. 36 ; methodes-du-cabinet.md l. 54).
+Corrigé le 20/12/2026 · « Viser au niveau 3 » ouvre la fenêtre du visa ; une feuille « À revoir » se liste avec son nom ; le niveau 3 se donne une fois les cycles visés au niveau 2 et les comptes arrêtés, sans que l'arrêté des comptes attende jamais la révision (methodes-du-cabinet.md l. 49, l. 52 et l. 54 ; production-comptable-du-cabinet.md l. 36 ; equipe-du-cabinet.md l. 28).
+Nouvel écran · Assistant de clôture, étape 5, vu par Claire D., signataire.
+Ajout · le résumé de la révision de R17.2 : feuilles visées au niveau 2, feuille à revoir et visa de niveau 3, que le signataire donne seul (methodes-du-cabinet.md l. 49 et l. 52 ; equipe-du-cabinet.md l. 28).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · pastille « À faire », en neutre → en orange, sa couleur dans tout PILIQI (reste à faire) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Clôture de l'exercice 2027
+Dossier 0427 Atelier Morel · exercice du 01/01/2027 au 31/12/2027 · six étapes, dans l'ordre.
+Les six étapes
+1 Contrôles bloquants Fait
+2 Rapprochements et lettrages Fait
+3 Inventaire et extournes Fait
+4 Comptes arrêtés Fait
+5 Révision visée En cours
+6 Clôture définitive
+5 · Révision visée
+La clôture attend la révision visée au niveau 3 : la lettre de mission signée de ce dossier prévoit la présentation des comptes.
+Cycles visés au niveau 2 6 cycles sur 8 visés par Inès B. et Paul R. 2 à viser
+Feuille à revoir : Personnel Les soldes ont changé depuis le visa du 03/12/2027 ; la feuille se vise de nouveau depuis le niveau 1, et la révision perd son visa de niveau 3. À revoir
+Visa de niveau 3 Le signataire vise la révision une fois les cycles visés au niveau 2, et les comptes arrêtés. À faire Viser au niveau 3
+Seul le signataire vise le niveau 3.
+Étape précédente Étape suivante

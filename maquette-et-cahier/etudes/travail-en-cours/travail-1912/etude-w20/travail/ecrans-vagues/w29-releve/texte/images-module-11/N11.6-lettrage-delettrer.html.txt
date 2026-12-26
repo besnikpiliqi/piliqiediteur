@@ -1,0 +1,89 @@
+Lettrage
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.6 · Une facture et son paiement, lettrés ensemble, choisis : la somme est nulle, « Délettrer » est proposé (les lignes redeviennent non lettrées, rien ne s'efface).
+D1 · cahier 4, R94 · écritures : une écriture enregistrée n'est jamais modifiée ni supprimée, numérotée sans trou par journal et par exercice ; une écriture saisie naît au brouillard, validée elle ne change plus et se corrige par une extourne ; chaque mois se fige d'un geste ou de lui-même au plus tard le dernier jour du mois qui le suit ; une opération d'un mois figé prend le premier jour du mois ouvert.
+Données fixes · Facture du 27/11/2027 d'Opérateur Mobile Exemple (157,51 €, payée par chèque le 30/11/2027) : « FAC-MTR-2027-000393 » → « FAC-MTR-2027-000397 », sur la ligne de la facture et sur celle de son paiement (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 124).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Lettrage
+Compte de tiers
+Compte
+411 · Clients
+4117 · Clients, retenues de garantie
+401 · Fournisseurs
+4191 · Clients, acomptes reçus
+Compte auxiliaire
+[CHAMP OPEX · Opérateur Mobile Exemple]
+Lignes non lettrées
+Non lettrée
+Date
+Numéro
+Libellé
+Débit
+Crédit
+[CASE]
+23/10/2027
+VT-MTR 000354
+Facture FAC-MTR-2027-000391 · Opérateur Mobile Exemple
+1 353,20
+–
+[CASE]
+02/11/2027
+VT-PAR 000302
+Facture FAC-PAR-2027-000301 · Opérateur Mobile Exemple
+3 000,00
+–
+Lignes choisies 0 Somme 0,00 €
+Lettrer Délettrer Proposer
+Lignes lettrées
+i
+PILIQI lettre de lui-même une facture et les paiements ou avoirs qui la soldent : ce qui reste ici est ce qu'aucun paiement ne solde encore.
+Date
+Numéro
+Libellé
+Débit
+Crédit
+Lettre
+[CASE cochee]
+27/11/2027
+VT-MTR 000396
+Facture FAC-MTR-2027-000397 · Opérateur Mobile Exemple
+157,51
+–
+EE
+[CASE cochee]
+30/11/2027
+CA-CHQ-MTR 000085
+Paiement de FAC-MTR-2027-000397 par chèque · Opérateur Mobile Exemple
+–
+157,51
+EE
+Lignes choisies 2 Somme 0,00 €
+Lettrer Délettrer Proposer

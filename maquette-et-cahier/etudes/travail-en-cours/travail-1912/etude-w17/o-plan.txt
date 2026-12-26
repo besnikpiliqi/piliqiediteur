@@ -1,0 +1,2 @@
+W17a : 8 pages (claude 1, cabinet 0, part 1, copie 0, nouveau 0, ajout-a-part 6, galerie 0)
+0 problème(s), 0 texte(s) non lu(s) ; base HEAD ; sha256 fc32704906b2f385

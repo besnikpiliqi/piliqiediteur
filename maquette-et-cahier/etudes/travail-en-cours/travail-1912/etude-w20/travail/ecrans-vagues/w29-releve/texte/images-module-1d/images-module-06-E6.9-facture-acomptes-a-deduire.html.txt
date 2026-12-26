@@ -1,0 +1,78 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Correction proposée · E6.9 · Le devis de Camille Roux, dont l'acompte RAC-MTR-2027-000009 est reçu le 28/11/2027, prend son numéro dans la série DEV-MTR-2027 de Montreuil (donnees-fixes-des-images.md l. 125). Aujourd'hui : « DEV-MTR-2027-000081 ». Proposé : « DEV-MTR-2027-000076 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Ajout · E6.9 · Une facture créée depuis un devis déduit chacun de ses acomptes (numéro de sa facture ou de son reçu, date, TTC) ; son net à payer est son TTC moins ses acomptes, jamais négatif.
+Données fixes · Devis de Camille Roux de 1 249,00 € TTC (acompte RAC-MTR-2027-000009 reçu le 28/11/2027) : « DEV-MTR-2027-000081 » devient « DEV-MTR-2027-000076 » (documents-de-vente.md l. 27 et l. 33 ; devis.md l. 27 ; donnees-fixes-des-images.md l. 125).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Sélectionnez une option
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Acomptes à déduire
+Acompte
+Date
+TTC
+RAC-MTR-2027-000009 · reçu d'acompte
+28/11/2027
+300,00 €
+Devis DEV-MTR-2027-000076 : 1 249,00 € TTC, moins 300,00 € d'acompte : 949,00 € à payer.
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €
+Créer
+Créer & Ajouter un autre
+Annuler

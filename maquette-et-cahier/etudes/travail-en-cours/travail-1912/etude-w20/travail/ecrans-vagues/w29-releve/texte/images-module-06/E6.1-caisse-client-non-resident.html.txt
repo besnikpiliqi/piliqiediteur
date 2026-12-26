@@ -1,0 +1,75 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E6.1 · La case « Client sans domicile fiscal en France… » : cochée par celui qui encaisse, pour un particulier ou le client comptoir (jamais pour un professionnel), elle porte le plafond à 10 000 € ; elle se garde avec le paiement et s'inscrit au journal des événements ; PILIQI ne garde ni copie ni numéro de la pièce.
+R57 · plafond des espèces (D1 de l'étude) : au-delà de 1 000 € TTC, une vente ne se paie pas en espèces, même en partie, paiements et acomptes additionnés ; 10 000 € pour un client déclaré sans domicile fiscal en France qui n'achète pas pour son activité professionnelle ; refus, jamais un simple avertissement ; les espèces ne se retirent jamais des moyens acceptés.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Smartphone Redmi Note 13] Référence : SMS-RN13
+Quantite * [CHAMP 5]
+PU HT [CHAMP 190.83]
+PU TTC * [CHAMP 229.00]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 954,17 € · TVA 190,83 € · Total TTC 1 145,00 €
+Règlement
+Total à payer 1 145,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Titres-restaurant
+Chèques-vacances
+Montant [CHAMP 1 145,00] €
+[CASE cochee] Client sans domicile fiscal en France, qui n'achète pas pour son activité professionnelle (justificatif vu) Le plafond des espèces est alors de 10 000,00 € TTC.
+Ajouter un mode de paiement
+Encaisser

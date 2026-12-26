@@ -1,0 +1,5 @@
+site-public/mentions-legales : 1 problème(s) ; 1 avis ; règles au commit : 84734c3d ; taille assemblée : 4120 (cible 34500, limite 40000)
+citations : id 4
+problèmes par contrôle : C08 1
+PROBLÈME	[C08] LienDeLaDemonstration : signature différente de celle que fixe site-public/demonstration au registre, sans « Demande de changement » en section 9
+AVIS	[C03] paths du fichier remplacés par ceux du découpage

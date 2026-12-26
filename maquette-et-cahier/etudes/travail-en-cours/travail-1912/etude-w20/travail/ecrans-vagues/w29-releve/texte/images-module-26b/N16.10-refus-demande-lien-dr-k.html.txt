@@ -1,0 +1,63 @@
+Refuser la demande de lien · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Refus de la demande de lien du Dr A. K. : confirmation ouverte par « Refuser » sur le dossier non lié 0388, avant le refus (cabinets.md l. 43).
+Ajout · seul le propriétaire du cabinet refuse une demande reçue (cabinets.md l. 43).
+Ajout · après le refus d'une demande de lien, la même partie ne la renouvelle que 7 × 24 heures plus tard, comptées en instants UTC : la fenêtre dit la date du 10/12/2027 (cabinets.md l. 96).
+Données fixes · Dr A. K., médecin, SIREN 003 344 553, demande reçue le 01/12/2027, comme l'accueil et la liste des dossiers ; le jour de l'image est le 03/12/2027.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0388
+0388
+Dr A. K., médecin
+Médecin généraliste, secteur 1 · sans salarié
+CD PR
+Demande reçue
+Synthèse
+Fiche
+Recettes et dépenses
+Déclaration 2035
+Contrôles
+Mission
+Échanges
+Votre rôle dans ce dossier : Signataire marque les pièces, valide les charges, prépare le ZIP
+Échanges indisponibles
+Échanges indisponibles Les demandes et la messagerie s'ouvriront dès que le client aura relié son espace PILIQI.
+Le Dr A. K. demande à relier son espace PILIQI
+Demande de lien reçue le 01/12/2027 · expire le 08/12/2027. Tant qu'elle n'est pas acceptée, le dossier 2027 est ouvert, mais rien n'arrive automatiquement au cabinet : aucun relevé bancaire depuis janvier, aucune recette ni dépense.
+Une fois la demande acceptée, et la banque partagée, vous lisez les relevés que le Dr A. K. importe ; PILIQI propose une catégorie pour chaque opération, que vous validez.
+Le médecin choisit ce qu'il partage et peut arrêter à tout moment. Le cabinet ne peut faire aucun paiement.
+La déclaration 2035 se prépare au fil de l'eau au lieu d'être faite en urgence en avril.
+Accepter Refuser
+Refuser la demande de lien
+Dr A. K., médecin · SIREN 003 344 553 · demande reçue le 01/12/2027
+Le dossier 0388 reste non lié : rien n'arrive au cabinet depuis l'espace PILIQI du Dr A. K.
+Le Dr A. K. ne pourra vous demander un lien de nouveau que 7 × 24 heures après ce refus, soit à partir du 10/12/2027.
+Annuler Refuser la demande

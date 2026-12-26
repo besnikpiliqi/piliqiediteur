@@ -1,0 +1,4 @@
+manuel : {'ecrites': 1504, 'a_dessiner_laisses': 23, 'refusees': 0}
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-manuel.txt
+corrigees : {'ecrites': 1294, 'refusees': 8}
+8 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-corrigees.txt

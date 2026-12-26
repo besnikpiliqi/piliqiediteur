@@ -1,0 +1,735 @@
+{
+ "lot": "WBj",
+ "objet": "Site public : les fonctions, la commission, plus de « moi-même ici », citation morte de la bande.",
+ "vague": "B",
+ "apres_le_lot": "WBa (l’accueil SP1 montre l’image de la page « Abonnement »)",
+ "copies_avant": "travail/vague-b-dessin/avant/WBj/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante, sinon elle est figée et ne se touche pas ; les pages depart-* ne se touchent jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Chaque page se dessine une seule fois, avec tous les changements qui la touchent : W29, W27i, la carte et W30 lot 1.",
+  "Aucun « Paiement par lien » vendu à la carte ni à 20 € ; sa bulle « i », là où la règle la met, dit « Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe. ».",
+  "Jamais « neuf fonctions » ni une formule (Simple, Essentielle, Étendue, Complète) : le forfait et huit fonctions.",
+  "Dans un menu du propriétaire, « Caisse » en tête du groupe « Ventes » ; jamais « Je vends moi-même ici » ni « Je facture moi-même ici ».",
+  "Chaque montant vient d'un cas de travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json (champ « calcul » de l'entrée), jamais d'un calcul à la main.",
+  "Aucune marque de travail, aucune citation de règle hors de la bande, tableaux qui tiennent à 1 280 px, jamais le mot « magasin » ; captures avec cap-lot.sh."
+ ],
+ "nombres": {
+  "pages_vivantes": 12,
+  "variantes_a_corriger": 0,
+  "entrees": 12,
+  "variantes_figees": 0,
+  "ecrans_nouveaux": 0,
+  "pages_a_retirer": 0
+ },
+ "calculs": "travail/ecrans-vagues/vague-b-outils/calculs-vague-b.json",
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "WBj-C1",
+   "page": "SP1-accueil",
+   "chemin": "site-public/SP1-accueil.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : accueil",
+   "societes": [],
+   "ce_qui_change": [
+    "« E-reporting : ce que la clôture déclare » disparaît (e-reporting par journée) ; l'image de la page « Abonnement » est celle de WBa ; la bande cite developpement.md l. 36 au lieu de l. 35.",
+    "Ôter « Quatre formules ».",
+    "Ôter « votre formule ».",
+    "Ôter « ce que la clôture déclare ».",
+    "Ôter « Quatre formules : 13 €, 25 €, 45 € ou 79 € HT par mois ».",
+    "Ôter « votre formule et vos options »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 65",
+    "texte": "« Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT par mois » au lieu de « Quatre formules… » ; « votre forfait, vos fonctions et vos options » au lieu de « votre formule et vos options » ; « Acheter et stocker » et « Encaisser » (la caisse de chaque établissement et la caisse sécurisée) restent dans le forfait, sans changement ; l'image de l'abonnement refaite d'après `N24.1-abonnement-actif` redessinée.",
+    "texte_de_la_carte": "« Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT par mois » au lieu de « Quatre formules… » ; « votre forfait, vos fonctions et vos options » au lieu de « votre formule et vos options » ; « Acheter et stocker » et « Encaisser » (la caisse de chaque établissement et la caisse sécurisée) restent dans le forfait, sans changement ; l'image de l'abonnement refaite d'après `N24.1-abonnement-actif` redessinée.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; facture-electronique.md l. 101 ; developpement.md l. 36 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Quatre formules"
+    },
+    {
+     "texte": "votre formule"
+    },
+    {
+     "texte": "ce que la clôture déclare"
+    },
+    {
+     "texte": "Quatre formules : 13 €, 25 €, 45 € ou 79 € HT par mois"
+    },
+    {
+     "texte": "votre formule et vos options"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT par mois"
+    },
+    {
+     "texte": "votre forfait, vos fonctions et vos options"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    },
+    {
+     "texte": "Trois formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Quatre formules",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "votre formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    },
+    {
+     "texte": "Quatre formules : 13 €, 25 €, 45 € ou 79 € HT par mois",
+     "consigne": "consigne de la carte : « Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT par mois » à la place"
+    },
+    {
+     "texte": "votre formule et vos options",
+     "consigne": "consigne de la carte : « votre forfait, vos fonctions et vos options » à la place"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    },
+    {
+     "texte": "Un forfait à 13 € HT par mois, et les fonctions que vous ajoutez, jamais plus de 79 € HT par mois",
+     "consigne": "consigne de la carte"
+    },
+    {
+     "texte": "votre forfait, vos fonctions et vos options",
+     "consigne": "consigne de la carte"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : accueil (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C2",
+   "page": "SP10-aide-et-contact",
+   "chemin": "site-public/SP10-aide-et-contact.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : aide et contact",
+   "societes": [],
+   "ce_qui_change": [
+    "« Que coûte PILIQI ? » : le forfait, les fonctions, et la commission de chaque paiement réussi par un lien."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 68",
+    "texte": "« L’abonnement compte votre forfait, vos fonctions, vos établissements, vos comptes et vos factures ».",
+    "texte_de_la_carte": "« L’abonnement compte votre forfait, vos fonctions, vos établissements, vos comptes et vos factures ».",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 19 ; commission-paiement-en-ligne.md l. 28 ; developpement.md l. 36 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "Chaque paiement réussi par un lien : 0,20 € HT pour PILIQI, en plus des frais de Stripe."
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : aide et contact (abonnements-formules.md l. 19)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C3",
+   "page": "SP13-avec-votre-comptable",
+   "chemin": "site-public/SP13-avec-votre-comptable.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : avec votre comptable",
+   "societes": [],
+   "ce_qui_change": [
+    "« avec la fonction « Votre comptable » » ; charges validées avec « Charges », écritures avec « Comptabilité »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 69",
+    "texte": "Ajouter « avec la fonction « Votre comptable » » ; charges validées avec « Charges », écritures avec « Comptabilité » (lien vers « Abonnements »).",
+    "texte_de_la_carte": "Ajouter « avec la fonction « Votre comptable » » ; charges validées avec « Charges », écritures avec « Comptabilité » (lien vers « Abonnements »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 28 ; commission-paiement-en-ligne.md l. 28 ; developpement.md l. 36 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [
+    "Votre comptable"
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "charges-et-tva.md l. 12, 19, 45, 56, 36, 119",
+     "consigne": "citation morte au commit 348f0bf0 (« charges-et-tva.md l. 119 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « charges-et-tva.md l. 12, l. 19, l. 45, l. 56, l. 36, l. 82 » (questions.md Q60)"
+    },
+    {
+     "texte": "charges-et-tva.md l. 109, 107",
+     "consigne": "citation morte au commit 348f0bf0 (« charges-et-tva.md l. 109 » ; « charges-et-tva.md l. 107 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « prorata-et-credit-de-tva.md l. 45, l. 43 » (questions.md Q60)"
+    },
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "charges-et-tva.md l. 12, l. 19, l. 45, l. 56, l. 36, l. 82",
+     "consigne": "la citation juste, à la place de « charges-et-tva.md l. 12, 19, 45, 56, 36, 119 »"
+    },
+    {
+     "texte": "prorata-et-credit-de-tva.md l. 45, l. 43",
+     "consigne": "la citation juste, à la place de « charges-et-tva.md l. 109, 107 »"
+    },
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : avec votre comptable (abonnements-formules.md l. 28)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C4",
+   "page": "SP16-aide-enregistrer-un-paiement-recu",
+   "chemin": "site-public/SP16-aide-enregistrer-un-paiement-recu.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : aide, enregistrer un paiement reçu",
+   "societes": [],
+   "ce_qui_change": [
+    "Le paiement par lien est dans le forfait et demande un compte Stripe connecté ; plus de formule.",
+    "Ôter « la formule »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 210",
+    "texte": "le paiement par lien est dans le forfait et demande un compte Stripe connecté.",
+    "texte_de_la_carte": "« demande la fonction « Paiement par lien » ».",
+    "corrigee_pour_la_vague_b": [
+     "« « demande la fonction « Paiement par lien » » » devient « le paiement par lien est dans le forfait et demande un compte Stripe connecté »"
+    ]
+   },
+   "raison": "abonnements-formules.md l. 26 ; abonnements-formules.md l. 20 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "la Complète",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : aide, enregistrer un paiement reçu (abonnements-formules.md l. 26)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C5",
+   "page": "SP2-ce-que-fait-piliqi",
+   "chemin": "site-public/SP2-ce-que-fait-piliqi.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : ce que fait PILIQI",
+   "societes": [],
+   "ce_qui_change": [
+    "W29 : plus de « moi-même ici » ; le propriétaire vend d'office.",
+    "Carte : fonctions à la place des formules.",
+    "Ôter « la formule ».",
+    "Ôter « moi-même ici »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "comptes-et-equipe.md l. 33 ; abonnements-formules.md l. 19 ; developpement.md l. 36 — touchée par la carte ; touchée par W30 lot 1 ; touchée par W29",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "la formule"
+    },
+    {
+     "texte": "moi-même ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "comptabilite.md l. 103, 90",
+     "consigne": "citation morte au commit 348f0bf0 (« comptabilite.md l. 103 » ; « comptabilite.md l. 90 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « comptabilite-cloture-banque-et-tresorerie.md l. 49, l. 35 » (questions.md Q60)"
+    },
+    {
+     "texte": "comptabilite.md l. 12, 73, 79, 104",
+     "consigne": "citation morte au commit 348f0bf0 (« comptabilite.md l. 104 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « comptabilite.md l. 12, l. 73, l. 79 ; comptabilite-cloture-banque-et-tresorerie.md l. 48 » (questions.md Q60)"
+    },
+    {
+     "texte": "achats-et-stock.md l. 118",
+     "consigne": "citation morte au commit 348f0bf0 (« achats-et-stock.md l. 118 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « achats-et-stock.md l. 115 » (questions.md Q60)"
+    },
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    },
+    {
+     "texte": "la formule",
+     "consigne": "réécrire cette ligne de la bande sans ce texte, avec la règle de la raison"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "comptabilite-cloture-banque-et-tresorerie.md l. 49, l. 35",
+     "consigne": "la citation juste, à la place de « comptabilite.md l. 103, 90 »"
+    },
+    {
+     "texte": "comptabilite.md l. 12, l. 73, l. 79 ; comptabilite-cloture-banque-et-tresorerie.md l. 48",
+     "consigne": "la citation juste, à la place de « comptabilite.md l. 12, 73, 79, 104 »"
+    },
+    {
+     "texte": "achats-et-stock.md l. 115",
+     "consigne": "la citation juste, à la place de « achats-et-stock.md l. 118 »"
+    },
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : ce que fait PILIQI (comptes-et-equipe.md l. 33)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C6",
+   "page": "SP9-commencer",
+   "chemin": "site-public/SP9-commencer.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : commencer",
+   "societes": [],
+   "ce_qui_change": [
+    "Crédit de TVA avec « TVA en temps réel », bilan d'ouverture avec « Comptabilité »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 67",
+    "texte": "Dire la fonction de chacun : crédit de TVA avec « TVA en temps réel », bilan d'ouverture avec « Comptabilité » (lien vers « Abonnements ») ; l'inventaire d'ouverture et le livre de police restent dans le forfait.",
+    "texte_de_la_carte": "Dire la fonction de chacun : crédit de TVA avec « TVA en temps réel », bilan d'ouverture avec « Comptabilité » (lien vers « Abonnements ») ; l'inventaire d'ouverture et le livre de police restent dans le forfait.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 22 ; abonnements-formules.md l. 23 ; developpement.md l. 36 — touchée par la carte",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [
+    {
+     "texte": "TVA en temps réel"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    },
+    {
+     "texte": "comptabilite.md l. 80",
+     "consigne": "citation morte au commit 348f0bf0 (« comptabilite.md l. 80 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « comptabilite-cloture-banque-et-tresorerie.md l. 24 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    },
+    {
+     "texte": "comptabilite-cloture-banque-et-tresorerie.md l. 24",
+     "consigne": "la citation juste, à la place de « comptabilite.md l. 80 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : commencer (abonnements-formules.md l. 22)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C7",
+   "page": "SP3-facture-electronique",
+   "chemin": "site-public/SP3-facture-electronique.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : citation morte de la bande",
+   "societes": [],
+   "ce_qui_change": [
+    "Bande seulement : « developpement.md l. 35 » (ligne vide) devient « developpement.md l. 36 »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "developpement.md l. 36 — citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36)",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : citation morte de la bande (developpement.md l. 36)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C8",
+   "page": "SP4-caisse-securisee",
+   "chemin": "site-public/SP4-caisse-securisee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : citation morte de la bande",
+   "societes": [],
+   "ce_qui_change": [
+    "Bande seulement : « developpement.md l. 35 » (ligne vide) devient « developpement.md l. 36 »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 378",
+    "texte": "le relevé y mettait la caisse en option à 20 € HT ; la page ne parle ni de formule ni de prix.",
+    "texte_de_la_carte": "le relevé y mettait la caisse en option à 20 € HT ; la page ne parle ni de formule ni de prix.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "developpement.md l. 36 — citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36)",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : citation morte de la bande (developpement.md l. 36)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C9",
+   "page": "SP5-pour-votre-activite",
+   "chemin": "site-public/SP5-pour-votre-activite.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : citation morte de la bande",
+   "societes": [],
+   "ce_qui_change": [
+    "Bande seulement : « developpement.md l. 35 » (ligne vide) devient « developpement.md l. 36 »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 379",
+    "texte": "le relevé y mettait « avec l'option Caisse de l'établissement » ; la page ne parle ni de formule ni de prix.",
+    "texte_de_la_carte": "le relevé y mettait « avec l'option Caisse de l'établissement » ; la page ne parle ni de formule ni de prix.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "developpement.md l. 36 — citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36)",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "societe-et-etablissements.md l. 134",
+     "consigne": "citation morte au commit 348f0bf0 (« societe-et-etablissements.md l. 134 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « activites-et-limites.md l. 59 » (questions.md Q60)"
+    },
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "activites-et-limites.md l. 59",
+     "consigne": "la citation juste, à la place de « societe-et-etablissements.md l. 134 »"
+    },
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : citation morte de la bande (developpement.md l. 36)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C10",
+   "page": "SP7-securite-et-donnees",
+   "chemin": "site-public/SP7-securite-et-donnees.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : citation morte de la bande",
+   "societes": [],
+   "ce_qui_change": [
+    "Bande seulement : « developpement.md l. 35 » (ligne vide) devient « developpement.md l. 36 ».",
+    "Ôter « les archives signées de chaque caisse »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 380",
+    "texte": "le relevé y mettait « de chaque établissement » au lieu de « les archives signées de chaque caisse », un établissement pouvant être sans caisse ; chaque établissement a sa caisse, et la page ne parle ni de formule ni de prix.",
+    "texte_de_la_carte": "le relevé y mettait « de chaque établissement » au lieu de « les archives signées de chaque caisse », un établissement pouvant être sans caisse ; chaque établissement a sa caisse, et la page ne parle ni de formule ni de prix.",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "developpement.md l. 36 — citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36)",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [
+    {
+     "texte": "les archives signées de chaque caisse"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "de chaque établissement"
+    }
+   ],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : citation morte de la bande (developpement.md l. 36)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C11",
+   "page": "SP11-demonstration",
+   "chemin": "site-public/SP11-demonstration.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : citation morte de la bande",
+   "societes": [],
+   "ce_qui_change": [
+    "Bande seulement : « developpement.md l. 35 » (ligne vide) devient « developpement.md l. 36 »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "developpement.md l. 36 — citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36)",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : citation morte de la bande (developpement.md l. 36)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C12",
+   "page": "SP12-etat-du-service",
+   "chemin": "site-public/SP12-etat-du-service.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : citation morte de la bande",
+   "societes": [],
+   "ce_qui_change": [
+    "Bande seulement : « developpement.md l. 35 » (ligne vide) devient « developpement.md l. 36 »."
+   ],
+   "consigne_de_la_carte": null,
+   "raison": "developpement.md l. 36 — citation morte « developpement.md l. 35 » dans la bande (ligne vide ; developpement.md l. 36)",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "developpement.md l. 35",
+     "consigne": "citation morte au commit 348f0bf0 (« developpement.md l. 35 », ligne vide ou au-delà de la fin du fichier) : la remplacer, dans cette ligne, par « developpement.md l. 36 » (questions.md Q60)"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "developpement.md l. 36",
+     "consigne": "la citation juste, à la place de « developpement.md l. 35 »"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : citation morte de la bande (developpement.md l. 36)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  },
+  {
+   "id": "WBj-C99",
+   "page": "SP13-avec-votre-comptable",
+   "chemin": "images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "",
+   "famille": "Site public : avec votre comptable",
+   "societes": [],
+   "ce_qui_change": [
+    "« avec la fonction « Votre comptable » » ; charges validées avec « Charges », écritures avec « Comptabilité »."
+   ],
+   "consigne_de_la_carte": {
+    "source": "travail/carte/consignes-ecrans.md l. 69",
+    "texte": "Ajouter « avec la fonction « Votre comptable » » ; charges validées avec « Charges », écritures avec « Comptabilité » (lien vers « Abonnements »).",
+    "texte_de_la_carte": "Ajouter « avec la fonction « Votre comptable » » ; charges validées avec « Charges », écritures avec « Comptabilité » (lien vers « Abonnements »).",
+    "corrigee_pour_la_vague_b": []
+   },
+   "raison": "abonnements-formules.md l. 28 ; commission-paiement-en-ligne.md l. 28 ; developpement.md l. 36 — touchée par la carte ; touchée par W30 lot 1",
+   "figees": [],
+   "calcul": [],
+   "doit_disparaitre": [],
+   "doit_apparaitre": [],
+   "deja_sur_la_page": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · Site public : avec votre comptable (abonnements-formules.md l. 28)."
+   ],
+   "bande_a_creer": false,
+   "menu_avant": null,
+   "menu_cible": null
+  }
+ ],
+ "pages_a_retirer": [],
+ "boutons_otes": [],
+ "exclus": [],
+ "ecrans_nouveaux": []
+}

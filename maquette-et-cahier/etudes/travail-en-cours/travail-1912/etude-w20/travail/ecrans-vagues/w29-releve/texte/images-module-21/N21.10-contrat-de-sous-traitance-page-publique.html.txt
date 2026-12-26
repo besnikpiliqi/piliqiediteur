@@ -1,0 +1,31 @@
+Page publique : contrat de sous-traitance
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.10 · la page publique « Contrat de sous-traitance », au style des pages publiques, avec son pied.
+Ajout · contrat versionné : objet et durée, instructions et confidentialité, sous-traitants ultérieurs, aide, fin du contrat, audits (CG21.1 à CG21.6 ; donnees-personnelles.md l. 37).
+D4 · le contrat est versionné et daté ; la liste des sous-traitants est publique (nom, service, lieu des données), versionnée et datée (donnees-personnelles.md l. 37 ; donnees-personnelles.md l. 38).
+Données fixes · les crochets sont ceux de l'éditeur (dénomination, prestataire d'e-mail, partenaire de la CA3, dates de mise en production, nom du nouveau prestataire) : rien n'en est inventé ; le contrat reprend les textes CG21.1 à CG21.6 de l'étude 21, section 9.2.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI
+Déjà inscrit ? Se connecter
+Contrat de sous-traitance
+En vigueur Version 1 du 01/09/2027
+Objet
+Instructions
+Sous-traitants
+Aide
+Fin du contrat
+Audits
+Objet et durée
+Le présent contrat fixe les conditions dans lesquelles [dénomination de l'éditeur] traite, pour le compte de la société, les données personnelles de son activité, pendant la durée de son abonnement et jusqu'à la livraison de son export complet.
+Instructions et confidentialité
+Nous ne traitons ces données que sur vos instructions documentées, que sont l'usage de PILIQI et ses réglages. Nous vous prévenons si une instruction nous paraît contraire à la loi. Chaque personne qui y accède s'est engagée à la confidentialité.
+Sous-traitants ultérieurs
+Vous nous autorisez à recourir aux sous-traitants de la liste publiée . Nous vous annonçons tout ajout ou remplacement trente jours avant, par e-mail : vous pouvez vous y opposer et résilier sans frais. Aucun ne traite vos données hors de l'Union européenne.
+Aide
+Nous vous aidons à répondre aux demandes des personnes, par la page « Données personnelles ». Nous vous donnons le registre prérempli de vos traitements dans PILIQI et vous prévenons de toute violation dans les 24 heures.
+Fin du contrat
+À la fin, nous vous livrons l'export complet dans les 30 jours. Puis, selon votre choix, nous effaçons vos données aussitôt, ou chacune au terme de son délai légal. Nous vous remettons une attestation de départ.
+Audits
+Nous mettons à votre disposition les informations qui démontrent le respect de ce contrat, et permettons les audits que vous ou un auditeur mandaté menez, sur rendez-vous.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

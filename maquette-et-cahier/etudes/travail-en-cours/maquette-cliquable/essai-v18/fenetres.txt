@@ -1,0 +1,13 @@
+1280 : 1018 pages à fenêtre ouvertes, 626 fenêtres plus hautes que l’écran ou à corps défilant (molette essayée)
+390 : 1018 pages à fenêtre ouvertes, 712 fenêtres plus hautes que l’écran ou à corps défilant (molette essayée)
+erreurs 10
+  1280 #p-14-15 R14.1-fenetre-ventes-au-comptoir : la molette ne fait pas défiler la fenêtre
+  390 #p-14-6 R14.1-fenetre-piece-en-question : la molette ne fait pas défiler la fenêtre
+  390 #p-14-7 R14.1-fenetre-rachat : la molette ne fait pas défiler la fenêtre
+  390 #p-14-8 R14.1-fenetre-facture-d-achat-piece-manquante : la molette ne fait pas défiler la fenêtre
+  390 #p-14-9 R14.1-fenetre-facture-d-achat : la molette ne fait pas défiler la fenêtre
+  390 #p-14-14 R14.1-fenetre-facture : la molette ne fait pas défiler la fenêtre
+  390 #p-14-15 R14.1-fenetre-ventes-au-comptoir : la molette ne fait pas défiler la fenêtre
+  390 #p-14-16 R14.1-fenetre-ticket : la molette ne fait pas défiler la fenêtre
+  390 #p-14-17 R14.1-fenetre-cloture-de-caisse : la molette ne fait pas défiler la fenêtre
+  390 #p-14-22 R14.1-piece-et-questions : la molette ne fait pas défiler la fenêtre

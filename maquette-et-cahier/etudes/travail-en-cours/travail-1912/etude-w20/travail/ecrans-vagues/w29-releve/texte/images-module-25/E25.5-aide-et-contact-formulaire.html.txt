@@ -1,0 +1,38 @@
+Aide et contact : le formulaire de demande
+Annotation de maquette · ne se code pas
+Ajout · Le formulaire de la demande de récupération ou de transfert, sur sa propre page de la maquette unique « Aide et contact ».
+Ajout · nom, adresse e-mail, SIREN, nature, compte désigné pour un transfert (un administrateur par son nom, ou « Créer un compte pour moi »), pièces ; « Envoyer la demande » (administration-de-l-editeur.md l. 46).
+Ajout · la réponse : « Votre demande est reçue. L'éditeur l'examine sous dix jours. », la même que le SIREN soit inscrit ou non ; puis un refus avec son motif, ou « Votre demande est recevable : si une société de ce SIREN utilise PILIQI, un courrier recommandé part à son représentant légal, au siège inscrit au registre. » (administration-de-l-editeur.md l. 46).
+Q25.8, recommandation appliquée (a) · compte désigné : un administrateur actif ou un compte nouveau par invitation (administration-de-l-editeur.md l. 49).
+Données fixes · demandeur inventé ; texte de la réponse suit la règle.
+P PILIQI
+Déjà inscrit ? Se connecter
+Demander la récupération ou le transfert
+Votre nom
+J. Aubry
+Votre adresse e-mail
+[adresse masquée]
+SIREN de la société
+005 569 900
+Nature de la demande
+Je n'ai plus accès au compte du propriétaire
+Compte désigné (transfert)
+Un administrateur, ou « Créer un compte pour moi »
+Pour un transfert : le propriétaire sera un administrateur actif de la société, ou un compte nouveau créé par invitation.
+Pièces
+Extrait Kbis ou avis de situation de moins de trois mois · pièce d'identité · mandat si vous n'êtes pas le représentant légal
+Chiffrées, effacées 30 jours après la décision.
+Envoyer la demande
+Votre demande est reçue. L'éditeur l'examine sous dix jours.
+Cette réponse est la même, que le SIREN soit inscrit ou non.
+1
+Vous faites la demande Avec un extrait Kbis de moins de trois mois et une pièce d'identité.
+2
+L'éditeur envoie un courrier recommandé Au représentant légal, au siège.
+3
+Le code du courrier se saisit sur sa page
+4
+Les administrateurs de la société sont prévenus Ils ont sept jours pour s'opposer.
+5
+L'éditeur termine, et vous écrit À votre nouvelle adresse.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

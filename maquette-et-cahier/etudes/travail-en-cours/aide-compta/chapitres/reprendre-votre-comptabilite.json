@@ -1,0 +1,268 @@
+{
+ "id": "reprendre-votre-comptabilite",
+ "titre": "Reprendre votre comptabilité d’avant",
+ "page": "Tenue de l’exercice",
+ "partie": "societe/tenue-de-l-exercice",
+ "moment": "depart",
+ "fonction": "Comptabilité",
+ "seul": "Vous importez ou saisissez les soldes, puis vous validez. Faites-les relire par votre ancien comptable : une erreur suit toutes les années.",
+ "avec": "Qui tient la comptabilité le valide. En « Tenue par mon expert-comptable », c’est lui seul.",
+ "but": "La société tenait ses comptes ailleurs ? Le bilan d’ouverture redonne à PILIQI ce qu’elle possède et doit au départ.",
+ "avant": [
+  "Le FEC (fichier des écritures) ou la balance (liste des soldes) de l’exercice précédent",
+  "La liste du matériel gardé : prix, dates et amortissements déjà faits",
+  "La tenue choisie : « Tenue dans PILIQI » ou « par mon expert-comptable »"
+ ],
+ "etapes": [
+  "Dans « Tenue de l’exercice », choisissez « Bilan d’ouverture » (ou, au « Tableau de bord », la ligne du bilan d’ouverture de « À faire »).",
+  "Choisissez la source : FEC, balance ou saisie.",
+  "Déposez le fichier ou saisissez les lignes, jusqu’à un écart de 0,00 €.",
+  "Choisissez « Valider le bilan d’ouverture », relisez, puis confirmez."
+ ],
+ "groupes": [
+  {
+   "t": "La source",
+   "champs": [
+    {
+     "c": "FEC de l’exercice précédent",
+     "q": "Le fichier des écritures de l’an passé. PILIQI lit les soldes des comptes de bilan (classes 1 à 5).",
+     "o": "Votre ancien comptable, ou votre ancien outil.",
+     "e": "005569900FEC20261231.txt",
+     "a": "Un fichier déjà importé est signalé, sans nouvel aperçu."
+    },
+    {
+     "c": "Balance (CSV)",
+     "q": "Un tableau : compte, libellé, auxiliaire (client ou fournisseur), débit, crédit.",
+     "o": "La balance de fin de l’exercice précédent.",
+     "e": "balance-2026.csv",
+     "a": ""
+    },
+    {
+     "c": "Saisie",
+     "q": "Vous tapez vous-même chaque compte et son solde.",
+     "o": "Votre dernier bilan.",
+     "e": "Cochée sans fichier",
+     "a": "Préférez un fichier quand vous en avez un."
+    },
+    {
+     "c": "Fichier",
+     "libre": true,
+     "q": "Avec « Choisir un fichier », déposez le FEC ou la balance.",
+     "o": "",
+     "e": "005569900FEC20261231.txt",
+     "a": "« Recommencer » efface le brouillon pour tout reprendre."
+    },
+    {
+     "c": "Ranger sur",
+     "q": "Un compte hors du plan de comptes (la liste officielle des numéros) : choisissez où le ranger.",
+     "o": "La liste propose des comptes.",
+     "e": "467 · Divers comptes débiteurs",
+     "a": "Un compte qui prolonge un compte connu s’ouvre tout seul, comme sous-compte."
+    }
+   ]
+  },
+  {
+   "t": "Les lignes du bilan",
+   "champs": [
+    {
+     "c": "Compte",
+     "q": "Le numéro du compte : 411 clients, 401 fournisseurs, 512 banque, 530 caisse.",
+     "o": "La balance de l’an passé.",
+     "e": "512",
+     "a": "Seuls les comptes de bilan : ni les charges ni les ventes."
+    },
+    {
+     "c": "Libellé",
+     "q": "Le nom du compte.",
+     "o": "",
+     "e": "Banque",
+     "a": ""
+    },
+    {
+     "c": "Auxiliaire",
+     "q": "Le nom du client ou du fournisseur, pour les comptes 411 et 401.",
+     "o": "Vos factures pas encore payées.",
+     "e": "Distrimobile France",
+     "a": "Une ligne par tiers, pour relier ensuite chaque paiement à sa facture."
+    },
+    {
+     "c": "Débit",
+     "q": "La colonne de gauche : ce que la société possède ou ce qu’on lui doit.",
+     "o": "Banque, stock, matériel, clients.",
+     "e": "8 415,20",
+     "a": "Un montant va au débit ou au crédit, jamais les deux."
+    },
+    {
+     "c": "Crédit",
+     "q": "La colonne de droite : ce que la société doit, et son capital.",
+     "o": "Fournisseurs, emprunts, TVA.",
+     "e": "386,50",
+     "a": "Le total des débits doit égaler le total des crédits."
+    }
+   ]
+  },
+  {
+   "t": "Le matériel gardé (fiche d’immobilisation)",
+   "champs": [
+    {
+     "c": "Désignation",
+     "q": "Le nom du bien gardé plusieurs années.",
+     "o": "La facture d’achat.",
+     "e": "Matériel informatique",
+     "a": ""
+    },
+    {
+     "c": "Valeur d’origine (€)",
+     "q": "Son prix d’achat de départ.",
+     "o": "La facture d’achat.",
+     "e": "1 200,00",
+     "a": ""
+    },
+    {
+     "c": "Mise en service",
+     "q": "Le jour où la société a commencé à l’utiliser.",
+     "o": "Votre ancienne comptabilité.",
+     "e": "01/01/2026",
+     "a": ""
+    },
+    {
+     "c": "Durée (années)",
+     "q": "Le nombre d’années sur lequel son coût s’étale (l’amortissement).",
+     "o": "Votre ancienne comptabilité.",
+     "e": "5",
+     "a": ""
+    },
+    {
+     "c": "Amortissements déjà faits (€)",
+     "q": "La part du prix déjà comptée en charge les années passées.",
+     "o": "Votre ancienne comptabilité.",
+     "e": "480,00",
+     "a": "Après le micro, PILIQI les calcule : ils ne se déduisent pas."
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Avez-vous un bilan d’ouverture à faire ?",
+   "tete": [
+    "Situation",
+    "Bilan d’ouverture"
+   ],
+   "lignes": [
+    [
+     "Société dont le premier exercice est dans PILIQI",
+     "Non"
+    ],
+    [
+     "Comptes tenus ailleurs avant",
+     "Oui, égal au bilan de clôture précédent"
+    ],
+    [
+     "Entreprise individuelle qui quitte le micro",
+     "Oui, toujours : PILIQI propose ce qu’il sait"
+    ]
+   ]
+  },
+  {
+   "t": "Des comptes à connaître",
+   "tete": [
+    "Compte",
+    "Ce qu’il porte"
+   ],
+   "lignes": [
+    [
+     "120",
+     "Le bénéfice de l’exercice précédent, tant que les associés ne l’ont pas réparti"
+    ],
+    [
+     "129",
+     "La perte de l’exercice précédent, dans le même cas"
+    ],
+    [
+     "108",
+     "Entreprise individuelle après le micro : l’écart du bilan, à relire"
+    ],
+    [
+     "408, 418, 486, 487",
+     "Factures et dépenses à cheval de l’an passé. Au premier jour, saisissez leur écriture inverse, sinon elles comptent deux fois"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Un bilan d’ouverture équilibré, en lignes simples",
+   "champs": [
+    [
+     "Source du bilan d’ouverture",
+     "Saisie"
+    ]
+   ],
+   "ecriture": [
+    [
+     "2183",
+     "Matériel informatique",
+     "20 000,00",
+     ""
+    ],
+    [
+     "37",
+     "Stock de marchandises",
+     "10 000,00",
+     ""
+    ],
+    [
+     "512",
+     "Banque",
+     "8 000,00",
+     ""
+    ],
+    [
+     "28183",
+     "Amortissements du matériel informatique",
+     "",
+     "8 000,00"
+    ],
+    [
+     "401",
+     "Fournisseur Distrimobile France",
+     "",
+     "5 000,00"
+    ],
+    [
+     "101",
+     "Capital",
+     "",
+     "10 000,00"
+    ],
+    [
+     "110",
+     "Report à nouveau (bénéfices gardés)",
+     "",
+     "15 000,00"
+    ]
+   ],
+   "note": "Montants d’exemple. Les deux colonnes font 38 000,00 €."
+  }
+ ],
+ "suite": [
+  "La validation écrit les soldes de départ au journal AN (à-nouveaux), en premier numéro.",
+  "Aucune écriture saisie de l’exercice ne se valide avant ce bilan.",
+  "Validé, il ne change plus : une erreur se corrige par une extourne (écriture inverse)."
+ ],
+ "regles": [
+  "CCB24",
+  "CCB25",
+  "CCB26",
+  "CCB27",
+  "CCB28",
+  "CCB29",
+  "CPT19"
+ ],
+ "ecrans": [
+  "708",
+  "701",
+  "704"
+ ]
+}

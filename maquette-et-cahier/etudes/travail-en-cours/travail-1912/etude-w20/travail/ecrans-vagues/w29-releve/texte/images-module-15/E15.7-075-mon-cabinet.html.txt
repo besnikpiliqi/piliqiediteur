@@ -1,0 +1,131 @@
+Bonjour J. Morel
+Annotation de maquette · ne se code pas
+Ajout · écran 075 « Bonjour J. Morel » gardé tel qu'il est ; le bloc « Mon cabinet » reçoit trois lignes.
+E15.7 · Ajout · les questions sur les pièces du propriétaire comptent avec les demandes (« 2 demandes » devient « 5 demandes ») ; « En retard » s'affiche après la date attendue (tableau-de-bord.md, l. 17 à 19).
+D2 · Ajout · la ligne « Paie » : seuls le propriétaire et les comptes d'autorisation « Paie » la voient et la comptent.
+Retiré · rien : tout l'écran d'origine est gardé ; « Ouvrir « Mon cabinet » » mène à la vue d'ensemble, « Répondre » à « À faire ».
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Bonjour J. Morel
+vendredi 3 décembre 2027 · SAS Atelier Morel
+Solde bancaire
+90 368 €
+Au 03/12/2027
+Ventes de novembre
+71 430 €
+Hors taxes
+Clients à encaisser
+103 662 €
+Fournisseurs à payer
+32 148 €
+Mon cabinet
+5 demandes du cabinet vous attendent :
+Question Avenant au crédit-bail du fourgon Inès B. · avant le 10/12
+Répondre
+Signature Lettre de mission 2028 à signer Claire D. · avant le 17/12
+Répondre
+En retard Justificatif bancaire Relevé de novembre du compte Crédit Mutuel Paul R. · avant le 01/12
+Répondre
+Question sur une pièce Facture d'achat n° 2027-1184 · Martel Bois Inès B. · avant le 08/12
+Répondre
+Paie Absence de M. Perrin du 15 au 19 novembre Sarah V. · avant le 08/12
+Répondre
+Ouvrir « Mon cabinet »
+Chiffre d'affaires par mois
+0
+50 k€
+100 k€
+janv. J
+févr. F
+mars M
+avr. A
+mai M
+juin J
+juil. J
+août A
+sept. S
+oct. O
+71,43 k€
+nov. N
+déc. D
+Voir le tableau
+Mois
+2027
+2026
+janvier
+54 200,00 €
+58 100,00 €
+février
+61 800,00 €
+63 400,00 €
+mars
+72 400,00 €
+71 900,00 €
+avril
+68 900,00 €
+70 200,00 €
+mai
+74 300,00 €
+76 500,00 €
+juin
+81 600,00 €
+84 300,00 €
+juillet
+63 200,00 €
+66 000,00 €
+août
+28 400,00 €
+31 200,00 €
+septembre
+76 800,00 €
+78 400,00 €
+octobre
+71 500,00 €
+79 600,00 €
+novembre
+71 430,00 €
+80 800,00 €
+décembre
+—
+81 600,00 €
+Prochaines échéances
+15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 1 846 € Dans 12 jours
+21 déc. TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours

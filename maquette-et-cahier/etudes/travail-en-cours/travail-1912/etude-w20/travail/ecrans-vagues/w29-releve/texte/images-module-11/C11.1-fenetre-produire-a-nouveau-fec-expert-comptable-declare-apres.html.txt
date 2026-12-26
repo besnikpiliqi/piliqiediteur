@@ -1,0 +1,243 @@
+FEC produit à nouveau · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fichier des écritures · FEC produit à nouveau : la page après la confirmation vue par C. Martin ; le nouveau fichier du FEC 2027 est gardé à côté du précédent et figure en tête de « Productions de ce FEC » (comptabilite.md l. 76).
+Ajout · le nouveau fichier garde sa date, son empreinte et son auteur ; seuls EcritureLet et DateLet peuvent différer du fichier précédent, qui reste dans la liste (comptabilite.md l. 76).
+Ajout · la production s'inscrit au journal d'audit de la société avec son auteur (comptabilite.md l. 14).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CM C. Martin Expert-comptable déclaré · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Fichier des écritures
+Télécharger la description (PDF)
+FEC de l'exercice 2027 produit à nouveau : tous les contrôles ont réussi.
+Fichier
+Produit
+Nom 005569900FEC20271231.txt
+Produit le 12/05/2028 · C. Martin, expert-comptable déclaré
+Empreinte (SHA-256) 3f9a1c7e5b2d84606c1e9f73a2d5b8014e6c7a90d3b1f2584a6e0c97d1b3a5e2
+Télécharger le FEC
+Contrôles avant la remise
+Contrôle
+Résultat
+Chaque écriture est équilibrée (3975 écritures)
+Contrôlé
+Les numéros se suivent par journal (24 journaux)
+Contrôlé
+Toutes les dates sont dans l'exercice, du 01/01/2027 au 31/12/2027
+Contrôlé
+PieceRef est rempli sur chaque ligne
+Contrôlé
+Aucune ligne sans compte
+Contrôlé
+Les totaux (7 660 707,17 € de chaque côté) sont ceux de la balance de clôture
+Contrôlé
+Premières lignes
+JournalCode
+JournalLib
+EcritureNum
+EcritureDate
+CompteNum
+CompteLib
+CompAuxNum
+CompAuxLib
+PieceRef
+PieceDate
+EcritureLib
+Debit
+Credit
+EcritureLet
+DateLet
+ValidDate
+Montantdevise
+Idevise
+AN
+À-nouveaux
+000001
+20270101
+2183
+Matériel de bureau et matériel informatique
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+20500,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+2184
+Mobilier
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+41500,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+2154
+Matériel industriel
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+18900,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+37
+Stocks de marchandises
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+142300,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+OPEX
+Opérateur Mobile Exemple
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+2580,00
+0,00
+EV
+20270115
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+NETPE
+SAS Nettoyage Pro Est
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+1412,40
+0,00
+FB
+20270111
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+411
+Clients
+ECOO
+Éco-organisme (bonus réparation)
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+967,20
+0,00
+FH
+20270115
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+530
+Caisse
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+1800,00
+0,00
+–
+–
+20270101
+–
+–
+Produire à nouveau le FEC
+i
+Le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, ont les mêmes droits sur le FEC de la société. Le cabinet lié le produit depuis le dossier de son client, dans l'espace de son cabinet ; l'expert-comptable déclaré, ici, dans l'espace de la société. Chaque production s'inscrit au journal d'audit avec son auteur.
+Qui le produit Le propriétaire et l'expert-comptable de la société
+Où Dans l'espace de la société ; le cabinet lié, depuis le dossier de son client
+Double authentification Exigée de chacun pour produire le FEC
+Code de votre application d'authentification
+[CHAMP ]
+La double authentification est exigée pour produire le FEC : tapez le code à 6 chiffres.
+Produire à nouveau le FEC
+Productions de ce FEC
+Produit le
+Par
+Fichier
+Empreinte
+Contrôle
+12/05/2028
+C. Martin · expert-comptable déclaré
+005569900FEC20271231.txt
+3f9a1c7e5b2d8460…
+Contrôlé
+15/04/2028
+C. Martin · expert-comptable déclaré
+005569900FEC20271231.txt
+b577607bddedc775…
+Contrôlé
+Chaque production est gardée à côté de la précédente : seuls EcritureLet et DateLet peuvent différer d'un fichier à l'autre.
+Description du FEC
+Les champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », version du 12/12/2026.
+Télécharger la description (PDF)

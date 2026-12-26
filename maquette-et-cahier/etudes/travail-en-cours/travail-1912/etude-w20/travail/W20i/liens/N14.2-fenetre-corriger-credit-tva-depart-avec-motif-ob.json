@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+  "libelle": "Enregistrer la correction",
+  "cible": "14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres"
+ },
+ {
+  "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+  "libelle": "Fermer",
+  "cible": "depart"
+ }
+]

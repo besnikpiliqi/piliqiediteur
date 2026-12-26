@@ -1,0 +1,4 @@
+partie 25 construite : 213 pages dans /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/25/sortie
+  décisions : 1722 mécaniques, 2297 par règle, 163 par élément, 0 encore à décider
+  Éléments cliquables : 4182 (30 a_dessiner, 497 affichage, 1476 hors, 2074 page, 101 page (autre exemple), 4 sans_effet).
+  liens entre parties : 1476 (dont 352 entrées de menu reliées) ; écrans à dessiner : 13 (30 boutons) ; « au plus proche » : 142

@@ -1,0 +1,44 @@
+Membres et équipes · assistante et gestionnaire de paie · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Membres et équipes · membre : les membres de ses dossiers et leurs rôles dans ces dossiers, en lecture, sans « Nouveau membre » ni fiche (ecrans.md l. 100).
+Ajout · ce que lit le membre : les personnes de ses seuls dossiers (4 dossiers) et leur rôle dans ces dossiers (equipe-du-cabinet.md l. 47 et l. 48).
+Ajout · aucun geste : la gestion des membres est au propriétaire du cabinet (equipe-du-cabinet.md l. 16 et l. 59).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+SV Sarah V. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Membres et équipes
+Cabinet Exemple · SIREN 009 900 119
+Membres 5
+Équipes des dossiers 4
+Nom Rôles dans vos dossiers
+CD Claire D. Propriétaire du cabinet
+Signataire Chef de mission
+PR Paul R. Membre
+Chef de mission Signataire
+IB Inès B. Membre
+Collaboratrice comptable
+SV Sarah V. Membre
+Assistante Gestionnaire de paie
+ML Marc L. Membre
+Juriste
+Vous lisez les membres de vos dossiers et leurs rôles dans ces dossiers. La gestion des membres est au propriétaire du cabinet.

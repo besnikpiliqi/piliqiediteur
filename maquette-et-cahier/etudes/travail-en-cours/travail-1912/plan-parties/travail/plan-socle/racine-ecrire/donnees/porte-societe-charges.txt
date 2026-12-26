@@ -1,0 +1,84 @@
+societe/charges : 79 problème(s) ; 1 avis ; règles au commit : non noté, supposé 3ca2e9b3 pour l’essai ; taille assemblée : 35957 (cible 34500, limite 40000)
+annexes : charges.donnees-2.md 33632, charges.donnees-3.md 33326, charges.donnees-4.md 30981, charges.donnees.md 34158, charges.ecrans-2.md 24288, charges.ecrans.md 23155
+citations : abregee 62, id 196, plage 6, sans_ligne 11
+problèmes par contrôle : C04 1, C07 17, C10 1, C11 3, C14 2, C15 10, C16 9, C17 1, C18 10, C19 1, C20 2, C21 3, C24 2, C26 16, C27 1
+PROBLÈME	[C10] commit des règles non noté (ligne « Règles au commit : `<sha>`. » sous le titre)
+PROBLÈME	[C11] 62 citation(s) de forme refusée, ligne sans son fichier (:N) au lieu de fichier.md:N : charges.donnees-2.md:10, charges.donnees-2.md:87, charges.donnees-2.md:93, charges.donnees-2.md:99, charges.donnees-2.md:99, charges.donnees-2.md:102, charges.donnees-2.md:102, charges.donnees-2.md:104, charges.donnees-2.md:105, charges.donnees-2.md:111, charges.donnees-2.md:111, charges.donnees-3.md:11 … (+50)
+PROBLÈME	[C11] 6 citation(s) de forme refusée, plage (N–M) au lieu de deux identifiants fichier.md:N à fichier.md:M : charges.donnees-2.md:93, charges.donnees-3.md:20, charges.donnees-3.md:78, charges.donnees-4.md:3, charges.donnees.md:75, charges.donnees.md:118
+PROBLÈME	[C11] 11 citation(s) de forme refusée, fichier de thème nommé sans ligne (renvoi qui ne mènera plus nulle part) : charges.md:83, charges.donnees-2.md:94, charges.donnees-3.md:52, charges.donnees-3.md:152, charges.donnees-3.md:159, charges.donnees-3.md:159, charges.donnees-4.md:152, charges.donnees.md:16, charges.donnees.md:31, charges.ecrans.md:7, charges.ecrans.md:25
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : ImporterEnChargeAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EnvoyerDesFichiersEnControleAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : charges_a_valider_des_liens_du_cabinet
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : retirer_de_la_place
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : GardeDesFonctions
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : ReglerLesTypesHabituelsAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : TvaDeLaPeriode
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : GenererLesEcritures
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : CreerUneImmobilisationAction
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : EnregistrerJeton
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : InscrireAuJournal
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : AvertirParLaCloche
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : sans_casse_ni_accents
+PROBLÈME	[C07] nom absent de donnees/noms-partages.tsv : forme_compacte
+PROBLÈME	[C07] en-tête du .noms.tsv différent de « # nom\tsorte\tsignature\tpartie\tlot\tetat\tsource » : « nom\tsorte\tsignature\tpartie\tlot\tetat\tsource »
+PROBLÈME	[C07] .noms.tsv : 9 nom(s) sans lot : retirer_de_la_place, ReglerLesTypesHabituelsAction, GenererLesEcritures, CreerUneImmobilisationAction, EnregistrerJeton, InscrireAuJournal, AvertirParLaCloche, sans_casse_ni_accents, forme_compacte
+PROBLÈME	[C07] .noms.tsv différent de « Noms partagés » : absents du .noms.tsv : compte_dans_la_place, lien_actif_du_cabinet_pour_les_charges, verrouiller_lien_du_cabinet
+PROBLÈME	[C18] section 8 : ligne « Lot de la partie : Lxx » absente
+PROBLÈME	[C18] section 8 : sous-section « ### Noms pris et leur lot » absente
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : AvertirParLaCloche (lot présumé L08, premier lot de commun/cloche)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : EnregistrerJeton (lot présumé L08, premier lot de commun/demandes-repetees)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : GardeDesFonctions (lot présumé L90, .noms.tsv)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : InscrireAuJournal (lot présumé L05, premier lot de commun/emails-audit-et-fichiers)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : ReglerLesTypesHabituelsAction (lot présumé L11, premier lot de societe/identite)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : forme_compacte (lot présumé inconnu)
+PROBLÈME	[C18] section 8 : nom pris sans sa ligne de lot : sans_casse_ni_accents (lot présumé inconnu)
+PROBLÈME	[C18] 7 nom(s) pris d’un lot plus tardif que L34 (ordre de cahier/5 § 3.1) sans « arrive avec Lxx ; d'ici là … » : CreerUneImmobilisationAction (L104, premier lot de societe/immobilisations), GenererLesEcritures (L37, premier lot de societe/ecritures), TvaDeLaPeriode (L35, .noms.tsv), compte_dans_la_place (L83, premier lot de societe/abonnement), lien_actif_du_cabinet_pour_les_charges (L48, premier lot de societe/cabinet-comptable), retirer_de_la_place (L83, premier lot de societe/abonnement), verrouiller_lien_du_cabinet (L48, premier lot de societe/cabinet-comptable)
+PROBLÈME	[C14] charges.donnees-4.md : titre « Tables écrites, par l'action de leur partie » au lieu de « Tables écrites »
+PROBLÈME	[C14] charges.donnees-4.md : « Tables écrites » en liste à puces au lieu du tableau « Table | Partie propriétaire | Action appelée | Étapes »
+PROBLÈME	[C15] charges.donnees-4.md : journal_audit : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : actions_traitees_de_la_societe : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : place_documents : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : societes : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : notifications : aucune action appelée nommée
+PROBLÈME	[C15] charges.donnees-4.md : ligne sans table nommée : « Écritures générées de la société »
+PROBLÈME	[C16] charges.donnees-4.md : aucune étape numérotée n’appelle GenererLesEcritures (?)
+PROBLÈME	[C15] charges.donnees-4.md : ligne sans table nommée : « TVA collectée des cadeaux d'une charge déjà validée »
+PROBLÈME	[C15] charges.donnees-4.md : TVA collectée des cadeaux d'une charge d : aucune action appelée nommée
+PROBLÈME	[C17] charges.donnees-4.md : immobilisations, table de niveau « Cabinet (société du cabinet) », écrite depuis une partie hors du cabinet (tables-de-la-base.md:39 ; seule exception, la ligne du cabinet que le client écrit, tables-de-la-base.md:53)
+PROBLÈME	[C16] charges.donnees-4.md : aucune étape numérotée n’appelle CreerUneImmobilisationAction (immobilisations)
+PROBLÈME	[C15] charges.donnees-4.md : pieces_jointes_fournisseurs (à societe/fournisseurs) écrite par EnvoyerDesFichiersEnControleAction, action de societe/charges : le propriétaire d’une action d’écriture est celui de la table
+PROBLÈME	[C16] charges.donnees-4.md : aucune étape numérotée n’appelle EnvoyerDesFichiersEnControleAction (pieces_jointes_fournisseurs)
+PROBLÈME	[C15] charges.donnees-4.md : factures_recues : aucune action appelée nommée
+PROBLÈME	[C19] charges.ecrans.md : tableau des droits « Geste » : colonne(s) hors de la liste fermée des rôles (P, A, R, V, O, M, SG, CM, CC, AST, CO, GP, JU, EC, OP, AE, VI) : C, As, Cs, X, Op
+PROBLÈME	[C20] contrat commun SourceDeLAFaire (de etablissement/tableau-de-bord) non pris dans « Noms partagés » : charges à valider, renvoyées par le comptable (charges-et-tva.md:56, charges-et-tva.md:57, charges-et-tva.md:58) ; paire « Achats à vérifier » (tableau-de-bord.md:43)
+PROBLÈME	[C20] contrat commun CompteursDesListes (de etablissement/tableau-de-bord) non pris dans « Noms partagés » : liste à compteurs (« compteur » ou « tuile » : 4 fois)
+PROBLÈME	[C21] section 9 : 21 point(s) sans règle citée fichier.md:N : Question : 1. mois et fenêtr, Question : 2. seuil des cade, Question : 3. vendeur borné , Question : 4. « Corriger » u, Question : 5. doublon et cha, Question : 6. TTC d'une lign, Question : 7. gestes du cabi, Question : 8. note de frais , Question : 9. charges de la , Trou : 1. barème kilométriqu, Trou : 2. types de PILIQI da, Trou : 3. TVA collectée des , Trou : 4. facture reçue « À , Trou : 5. écritures et immob, Trou : 6. « dirigeant non sa, Trou : 7. prorata de l'année, Trou : 8. noms demandés abse, Trou : 9. politiques du lien, Trou : 10. `piliqi.societe_i, Trou : 11. `paths` sans acti, Trou : 12. zone « La pièce »
+PROBLÈME	[C21] section 9 : 21 point(s) sans « Recommandation : » : Question : 1. mois et fenêtr, Question : 2. seuil des cade, Question : 3. vendeur borné , Question : 4. « Corriger » u, Question : 5. doublon et cha, Question : 6. TTC d'une lign, Question : 7. gestes du cabi, Question : 8. note de frais , Question : 9. charges de la , Trou : 1. barème kilométriqu, Trou : 2. types de PILIQI da, Trou : 3. TVA collectée des , Trou : 4. facture reçue « À , Trou : 5. écritures et immob, Trou : 6. « dirigeant non sa, Trou : 7. prorata de l'année, Trou : 8. noms demandés abse, Trou : 9. politiques du lien, Trou : 10. `piliqi.societe_i, Trou : 11. `paths` sans acti, Trou : 12. zone « La pièce »
+PROBLÈME	[C21] section 9 : 21 point(s) sans « Option (a), appliquée en attendant » : Question : 1. mois et fenêtr, Question : 2. seuil des cade, Question : 3. vendeur borné , Question : 4. « Corriger » u, Question : 5. doublon et cha, Question : 6. TTC d'une lign, Question : 7. gestes du cabi, Question : 8. note de frais , Question : 9. charges de la , Trou : 1. barème kilométriqu, Trou : 2. types de PILIQI da, Trou : 3. TVA collectée des , Trou : 4. facture reçue « À , Trou : 5. écritures et immob, Trou : 6. « dirigeant non sa, Trou : 7. prorata de l'année, Trou : 8. noms demandés abse, Trou : 9. politiques du lien, Trou : 10. `piliqi.societe_i, Trou : 11. `paths` sans acti, Trou : 12. zone « La pièce »
+PROBLÈME	[C24] charges.donnees-4.md : section « Règles communes aux trois tables » : les conventions de la base sont celles de commun/tables-de-la-base, citées, jamais réécrites
+PROBLÈME	[C24] charges.donnees.md : section « Règles communes aux cinq tables » : les conventions de la base sont celles de commun/tables-de-la-base, citées, jamais réécrites
+PROBLÈME	[C26] charges.donnees-4.md : etablissements : colonnes lues sans accents graves (« id, uuid, nom, territoire, fermé ou cédé »)
+PROBLÈME	[C26] charges.donnees-4.md : users : colonnes lues sans accents graves (« id, societe_id, nom ; autorisations « Charges » »)
+PROBLÈME	[C26] charges.donnees-4.md : fournisseurs : colonnes lues sans accents graves (« id, uuid, nom, archivé »)
+PROBLÈME	[C26] charges.donnees-4.md : pieces_jointes_fournisseurs : colonnes lues sans accents graves (« id, fournisseur_id (clé de l'envoi) »)
+PROBLÈME	[C26] charges.donnees-4.md : liens_cabinet, etablissements_cabinet, autorisations_cabinet, comptes_expert_comptable : colonnes lues sans accents graves (« id, uuid, cabinet_id, etat, tous_les_etablissements ; établi »)
+PROBLÈME	[C26] charges.donnees-4.md : dossiers_cabinet : colonnes lues sans accents graves (« dossier du lien, par `verrouiller_lien_du_cabinet` seulement »)
+PROBLÈME	[C26] charges.donnees-4.md : equipes_dossier : colonnes lues sans accents graves (« équipe et rôle du compte dans le dossier, par `verrouiller_l »)
+PROBLÈME	[C26] charges.donnees-4.md : fonctions_societe : colonnes lues sans accents graves (« fonction, début, fin, le jour même »)
+PROBLÈME	[C26] charges.donnees-4.md : place_documents : colonnes lues sans accents graves (« par sa fonction seulement »)
+PROBLÈME	[C26] charges.donnees-4.md : factures_achat : colonnes lues sans accents graves (« numéro PILIQI, date, établissement, fournisseur, numéro du f »)
+PROBLÈME	[C26] charges.donnees-4.md : factures_recues : colonnes lues sans accents graves (« rien en direct : « Importer en charge » reçoit le fichier et »)
+PROBLÈME	[C26] charges.donnees-4.md : credits_de_tva : colonnes lues sans accents graves (« crédit reporté de la période (cette table n'a pas de prorata »)
+PROBLÈME	[C26] charges.donnees-4.md : prorata_deduction : colonnes lues sans accents graves (« prorata de l'année, source de `lignes_de_charge.prorata_appl »)
+PROBLÈME	[C26] charges.donnees-4.md : taux_tva_territoires : colonnes lues sans accents graves (« taux permis du territoire à la date de la pièce (`lignes_de_ »)
+PROBLÈME	[C26] charges.donnees-4.md : regimes_tva_societe : colonnes lues sans accents graves (« régime de TVA et franchise à la date de la pièce (propositio »)
+PROBLÈME	[C26] charges.donnees-4.md : versions_des_regles : colonnes lues sans accents graves (« seuil des cadeaux en vigueur à la date de la pièce (question »)
+PROBLÈME	[C16] garde GardeDesFonctions sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde GardeDesFonctions sans test de concurrence qui la nomme
+PROBLÈME	[C16] garde lien_actif_du_cabinet_pour_les_charges sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde lien_actif_du_cabinet_pour_les_charges sans test de concurrence qui la nomme
+PROBLÈME	[C16] garde verrouiller_lien_du_cabinet sans étape numérotée qui l’appelle
+PROBLÈME	[C16] garde verrouiller_lien_du_cabinet sans test de concurrence qui la nomme
+PROBLÈME	[C27] charges.ecrans-2.md : « Tests du serveur » : les tests du serveur vont dans une annexe .donnees-N (paths tests/Feature, tests/Unit)
+PROBLÈME	[C04] 35957 caractères assemblés, cible 34500 (36000 moins une marge de 1500)
+AVIS	[C10] commit des règles supposé : 3ca2e9b3 (--commit-suppose)

@@ -1,0 +1,28 @@
+reindexer --ecrire code 0
+maquette-cliquable/moteur/parties/26b/w20.json : {'index': 120}
+pages appariées : 192 ; éléments disparus : 56 ; nouveaux : 290 ; entrées retirées : 54 ; fichiers écrits : 48
+entrées laissées (ne désignaient déjà plus leur élément avant les finitions) : 55
+lignes gardées : 721 ; remises à un autre index : 100 ; retirées (élément disparu) : 4 ; laissées (déjà décalées avant les finitions) : 2
+  retirée R13.1-accueil-proprietaire #74 «Ouvrir»
+  retirée R13.1-accueil-proprietaire-etapes-depliees #82 «Ouvrir»
+  retirée N13.1-fenetre-noter-date-fin-relation-avec-client-dont #74 «Ouvrir»
+  retirée N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #74 «Ouvrir»
+déjà à jour : /tmp/claude-0/s/776445562285/scratchpad/maquette-cliquable/moteur/parties/13/outils/contexte.txt
+contexte code 0
+explicites écrites 119 Counter({'en-tête administrateur': 44, 'M2': 27, 'B4': 21, 'Échanges Jean P.': 16, 'B11': 8, 'Banque 0633': 3})
+explicites code 0
+integrer code 0
+relier code 0
+{'relies': 36678, 'relies_meme_sorte': 13078, 'relies_meme_cote': 3589, 'hors_menu': 57568, 'sans_page_du_meme_compte': 2, 'exclus': 1483, 'seulement_dans_la_partie': 0, 'contenu_hors': 28439, 'contenu_relies': 20575, 'contenu_meme_sorte': 3740, 'contenu_meme_cote': 3931, 'contenu_sans_cible': 59, '
+génériques écrites 1999
+  1311 ('menu', 'corrigé')
+  2126 ('menu', 'juste')
+  703 ('menu', 'reste')
+  494 ('onglet', 'corrigé')
+  30 ('onglet', 'explicite')
+  1370 ('onglet', 'juste')
+  129 ('onglet', 'repli « Autre exemple »')
+  2213 ('onglet', 'reste')
+  65 ('onglet', 'sans lien (QW26a-2)')
+génériques code 0
+chaine code 0

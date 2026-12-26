@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052186528</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/18/65/LEGIARTI000052186528.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L312-35-2</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226222">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226220">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226214">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226132">Section 7 : Exécution du contrat de crédit</TITRE_TM>
+<TM>
+<TITRE_TM debut="2026-11-20" fin="2999-01-01" id="LEGISCTA000052186524">Sous-section 3 bis : Services de conseil aux personnes endettées</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052186528" num="L312-35-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.<br/>
+<br/>
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le prêteur se dote d'un dispositif de détection des emprunteurs qui ont ou pourraient avoir des difficultés à respecter leurs engagements financiers. A ce titre, il peut utiliser le dispositif de détection des situations de fragilité financière mentionné à l'article L. 312-1-1-A du code monétaire et financier.<br/>
+<br/>
+ Le prêteur oriente gratuitement les emprunteurs qui éprouvent des difficultés à respecter leurs engagements financiers vers des entités qui fournissent des services de conseil aux personnes endettées.<br/>
+<br/>
+ Ces entités prodiguent une aide personnalisée, sont indépendantes des prêteurs, des intermédiaires de crédit, des acheteurs de crédits ou des gestionnaires de crédits et sont facilement accessibles pour les consommateurs. Cette aide est fournie à titre gratuit ou pour un coût limité.<br/>
+<br/>
+ Les modalités d'application du présent article sont fixées par décret.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000052184230" datesignatexte="2025-09-03" id="LEGIARTI000052185377" naturetexte="ORDONNANCE" nortexte="ECOT2515537R" num="39" numtexte="2025-880" sens="cible" typelien="CREE">Ordonnance n°2025-880 du 3 septembre 2025 - art. 39</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191712" naturetexte="CODE" nortexte="" num="L312-92" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-92 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191725" naturetexte="CODE" nortexte="" num="L312-94" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-94 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000027759874" naturetexte="CODE" nortexte="" num="L312-1-1-A" numtexte="" sens="source" typelien="CITATION">Code monétaire et financier - art. L312-1-1-A</LIEN>
+</LIENS>
+</ARTICLE>

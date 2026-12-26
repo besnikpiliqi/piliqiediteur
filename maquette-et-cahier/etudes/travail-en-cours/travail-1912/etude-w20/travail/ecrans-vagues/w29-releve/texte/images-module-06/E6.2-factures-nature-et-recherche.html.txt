@@ -1,0 +1,147 @@
+Factures
+Annotation de maquette · ne se code pas
+Ajout · E6.2 · Un filtre « Nature » (tickets, factures, factures d'acompte, reçus d'acompte) et la recherche par numéro, qui retrouve un ticket : « TK-MTR-2027-008192 ».
+R62 · séries de numérotation (D6) : une série par nature de document, par établissement et par année, continue et sans trou : FAC, TK, AV, RP, RAC, IND, ACC, DEV, CLM, CLE.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Nouvelle facture N
+Ventes 872 12 factures · 860 tickets
+À émettre 2 2 brouillons pas encore émis
+À encaisser 7 727,32 € 7 factures ouvertes
+En retard 1 353,20 € 1 facture échue
+Tout 872
+Factures 12
+Tickets 860
+Statut
+Toutes
+Brouillon
+Émise
+Envoyée
+Partiellement payée
+Payée
+En retard
+À encaisser
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+Vendeur
+Tous
+H. Perrin
+R. Diallo
+Nature
+Toutes
+Tickets
+Factures
+Factures d'acompte
+Reçus d'acompte
+[CHAMP TK-MTR-2027-008192] /
+Colonnes
+Numéro ↕
+Client ↕
+Statut ↕
+TTC ↕
+Reste dû ↕
+Échéance ↕
+Créée par ↕
+À faire
+Actions
+Brouillon
+Facture
+SAS Nettoyage Pro Est
+Brouillon
+45,70 €
+—
+—
+R. Diallo
+À émettre
+Brouillon
+Facture
+Place de marché en ligne
+Brouillon
+507,80 €
+—
+—
+H. Perrin
+À émettre
+TK-MTR-2027-008192
+Ticket 03/12/2027 à 09:07
+Client comptoir
+Payée
+39,80 €
+0,00 €
+—
+R. Diallo
+TK-MTR-2027-008191
+Ticket 03/12/2027 à 09:03
+Client comptoir
+Payée
+19,90 €
+0,00 €
+—
+H. Perrin
+TK-MTR-2027-008190
+Ticket 02/12/2027 à 18:52
+Client comptoir
+Payée
+268,00 €
+0,00 €
+—
+R. Diallo
+TK-MTR-2027-008189
+Ticket 02/12/2027 à 18:26
+Client comptoir
+Payée
+5,00 €
+0,00 €
+—
+R. Diallo
+Affichage de 1 à 6 sur 6 résultats Total TTC : 107 017,91 €
+1
+2
+…
+35
+Suivant
+Par page
+10
+25
+50
+100

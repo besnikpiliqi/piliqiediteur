@@ -1,0 +1,104 @@
+L'occasion dans les autres écrans
+Annotation de maquette · ne se code pas
+Ajout · E12.6 · La fiche du produit d'un objet inscrit au livre de police (MTR-086) : au-dessus de ce qui existe, le taux du bien neuf (20 %), la mesure de protection et ses mentions, le lien vers sa ligne du livre, « Imprimer l'étiquette », la case « Rénové ou transformé » et la copie privée, vide par défaut.
+Ajout · E12.6 · le taux du produit est celui du bien neuf, jamais 0 : le défaut de la fiche actuelle (« Taux de TVA : TVA sur la marge ») est une correction à part, F12.9.
+D4 · R107 · étiquette du numéro d'ordre : numéro, code-barres, établissement et date d'inscription, jamais l'identité ni un prix ; imprimée dans le navigateur, sans appeler le serveur.
+D8 · R111 · bien rénové ou transformé : la case de la fiche de l'objet le passe au régime général ; « Neuf, jamais utilisé » fait dire que ce n'est pas un bien d'occasion.
+D12 · R115 · copie privée d'un objet d'occasion : vide par défaut ; elle reste dans le TTC, donc dans la marge ; barème de la décision n° 23 du 12/01/2023.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Smartphone Samsung Galaxy S23 · 128 Go · noir
+Smartphone Samsung Galaxy S23 · 128 Go · noir
+Fixer le prix de vente
+Imprimer l'étiquette
+Objet d'occasion
+N° au livre de police
+MTR-086
+Régime de revente
+TVA sur la marge
+IMEI ou n° de série
+354123087654325
+Taux du bien neuf
+20 % (celui de la liste des taux du territoire de l'établissement)
+Prix d'achat
+320,00 €
+Facture d'achat
+ACH-MTR-2027-000090
+(créée par l'inscription au livre)
+Vente
+Prix à fixer
+Mesure de protection (code du patrimoine)
+Aucune
+Mentions du livre
+Aucune mention
+Voir la ligne du livre MTR-086
+La ligne du livre de police ne change jamais : la vente se lit ici et au registre des objets.
+Produit
+Référence
+MTR-086
+Code-barres
+354123087654325
+Nom
+Smartphone Samsung Galaxy S23 · 128 Go · noir
+Taille
+—
+Couleur
+—
+Prix de vente TTC
+Prix à fixer
+Taux de TVA
+TVA sur la marge
+Fournisseur
+—
+CMUP HT
+320,00 €
+Stock actuel
+1 En stock
+Seuil d'alerte
+0
+Régime et taxes de l'objet
+[CASE] Rénové ou transformé : n'est plus un bien d'occasion
+Cochez cette case quand l'établissement a rénové ou transformé l'objet : il ne se vend plus sur la marge.
+Copie privée TTC facultatif [CHAMP ] € Vide par défaut : elle ne se saisit que pour un objet qui la porte (barème de la décision n° 23 du 12/01/2023). Sur la marge, elle reste dans le TTC, donc dans la marge.
+Mouvements de stock
+Date
+Document
+Quantité
+03/12/2027
+Facture d'achat ACH-MTR-2027-000090
++1

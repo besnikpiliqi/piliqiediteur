@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000054491459</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/54/49/14/LEGIARTI000054491459.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>R223-2</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-08-11</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807108">Partie réglementaire nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807186">Livre II : FORMATION ET EXÉCUTION DES CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032807232">Titre II : RÈGLES DE FORMATION ET D'EXÉCUTION DE CERTAINS CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2026-08-11" id="LEGISCTA000032807254">Chapitre III : Opposition au démarchage téléphonique</TITRE_TM>
+<TITRE_TM debut="2026-08-11" fin="2999-01-01" id="LEGISCTA000054491445">Chapitre III : Consentement au démarchage téléphonique</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-07-01" etat="MODIFIE" fin="2026-08-11" id="LEGIARTI000032807258" num="R223-2" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-08-11" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000054491459" num="R223-2" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 5 du décret n° 2026-662 du 23 juillet 2026, ces dispositions, dans leur rédaction issue du décret précité, entrent en vigueur le 11 août 2026.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le professionnel se dote d'un dispositif permettant la conservation et l'archivage sous format numérique des informations prévues au I de l'article R. 223-1, de la date et de l'heure à laquelle le consommateur a donné son consentement ainsi que, le cas échéant, de la date et de l'horaire auxquels il accepte d'être appelé lorsque ceux-ci se trouvent en dehors des jours et plages horaires mentionnés au sixième alinéa de l'article L. 223-1.<br/>
+<br/> Ces éléments sont conservés pendant une période de trois ans à compter de la date de recueil du consentement. Ils peuvent être conservés au-delà de cette période pour une durée n'excédant pas celle de l'exercice ou de la défense des droits en justice du professionnel.<br/>
+<br/> Pendant la période de trois ans mentionnée à l'alinéa précédent, le professionnel ou, le cas échéant, le tiers agissant pour son compte, fournit gratuitement sur un support durable, dans un délai raisonnable et de manière individualisée, au consommateur qui en fait la demande, la preuve de son consentement, comprenant les informations mentionnées au premier alinéa du présent article.<br/>
+<br/> Ce support durable peut consister dans l'accès à une interface en ligne dédiée. Dans ce cas, cet accès est garanti par une authentification sécurisée qui ne peut consister en la création d'un compte client ou en la réalisation de toute autre démarche imposant un traitement de données à caractère personnel autre que celui engendré par le recueil du consentement.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000032797752" datesignatexte="" id="" naturetexte="" nortexte="" num="" numtexte="" sens="source" typelien="CODIFICATION">Décret n°2016-884 du 29 juin 2016 - art.</LIEN>
+<LIEN cidtexte="JORFTEXT000054483939" datesignatexte="2026-07-23" id="LEGIARTI000054487743" naturetexte="DECRET" nortexte="PMEC2613897D" num="2" numtexte="2026-662" sens="cible" typelien="MODIFIE">Décret n°2026-662 du 23 juillet 2026 - art. 2</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032221443" naturetexte="CODE" nortexte="" num="L223-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L223-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000030617392" naturetexte="CODE" nortexte="" num="R121-7-1" numtexte="" sens="source" typelien="CONCORDANCE">Code de la consommation - art. R121-7-1 (Ab)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000054491464" naturetexte="CODE" nortexte="" num="R223-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. R223-1 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032807264" naturetexte="CODE" nortexte="" num="R223-5" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. R223-5 (VT)</LIEN>
+</LIENS>
+</ARTICLE>

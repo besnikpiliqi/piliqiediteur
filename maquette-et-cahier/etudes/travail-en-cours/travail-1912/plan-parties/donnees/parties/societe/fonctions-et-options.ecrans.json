@@ -1,0 +1,923 @@
+{
+ "partie": "societe/fonctions-et-options",
+ "ecrans": [
+  {
+   "code": "C08",
+   "galerie": "Charges, fonction non prise · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-C08-fonction-non-prise-proprietaire.html",
+     "titre": "Charges, fonction non prise · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Charges"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ajouter cette fonction",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-24-C08-fonction-non-prise-proprietaire.html"
+    }
+   ]
+  },
+  {
+   "code": "C08b",
+   "galerie": "Comptabilité, fonction non prise · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-24-C08b-fonction-non-prise-autre-compte.html",
+     "titre": "Comptabilité, fonction non prise · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "EM24.13",
+   "galerie": "E-mail : 192 factures sur 240",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.13-email-nombre-de-factures-proche.html",
+     "titre": "E-mail : 192 factures sur 240"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir mon abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : le nombre de factures est proche",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.13-email-nombre-de-factures-proche.html"
+    },
+    {
+     "libelle": "Prendre plus de factures",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : plus de factures à l’année",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.13-email-nombre-de-factures-proche.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.14",
+   "galerie": "E-mail : première facture au-delà",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.14-email-premiere-facture-au-dela.html",
+     "titre": "E-mail : première facture au-delà"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir mon abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : au-delà du nombre de factures",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.14-email-premiere-facture-au-dela.html"
+    },
+    {
+     "libelle": "Prendre plus de factures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.14-email-premiere-facture-au-dela.html"
+    }
+   ]
+  },
+  {
+   "code": "EM24.15",
+   "galerie": "E-mail : fonctions ou options changées",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/EM24.15-email-formule-ou-options-changees.html",
+     "titre": "E-mail : fonctions ou options changées"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir mon abonnement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : une baisse à venir",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/EM24.15-email-formule-ou-options-changees.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.1",
+   "galerie": "Abonnement : forfait propre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.1-abonnement-formule-propre.html",
+     "titre": "Abonnement : forfait propre"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Votre forfait propre",
+     "Place des documents déposés",
+     "Ce mois-ci",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "lignes": 8,
+      "exemple": [
+       "Forfait propre · avec Logistique Rivage · Lyon · VaiseLYV · ",
+       "31 jours sur 31",
+       "60,00 €",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementForfait propre à votre société · chaque mois · le forfait comprend « Paiement par lien » et les fonctions qu’il garde.Actif2",
+     "Votre forfait propreÉcrit pour votre société seule à la suite de votre accord avec l’éditeur ; aucune autre société ne le voit.Fonctions gar",
+     "Place des documents déposés3,1 Go utilisés sur 5 Go comprisNe comptent pas : les documents faits par PILIQI, les factures électroniques reçu",
+     "Ce mois-ciJanvier 2028 · Montant prévu au 05/01/2028 : la facture du 01/02/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait propre · ave",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureR4M8TC2VQ6ZJ3HNB-000019 · fa",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début14/03/2027, à la validation de la sociétéC"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "En savoir plus : Paiement par lien",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : forfait propre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.1-abonnement-formule-propre.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.10",
+   "galerie": "Ajouter « Votre comptable » · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.10-ajouter-une-fonction-fenetre.html",
+     "titre": "Ajouter « Votre comptable » · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-vos-fonctions-charges-ajoutee.html",
+     "titre": "Changer vos fonctions : « Charges » ajoutée d’elle-même · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-vos-fonctions-comptabilite-grisee.html",
+     "titre": "Changer vos fonctions : « Comptabilité » grisée au micro · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-vos-fonctions-plafond-atteint.html",
+     "titre": "Changer vos fonctions : plafond de 79 € atteint · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-votre-formule-fenetre.html",
+     "titre": "Changer vos fonctions et vos options : fenêtre"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+     "titre": "Changer vos fonctions et vos options : forfait propre"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html",
+     "titre": "Changer vos fonctions et vos options : refus depuis un poste reconnu"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+     "titre": "Retirer « Devis en ligne » : fenêtre"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-retirer-stockage-place-au-dela.html",
+     "titre": "Retirer « Stockage » · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.10-retirer-votre-comptable.html",
+     "titre": "Retirer « Votre comptable » · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Abonnement",
+     "Votre abonnement",
+     "Ce mois-ci",
+     "Moyen de paiement",
+     "Prochaine facture",
+     "Votre contrat",
+     "Votre forfait propre",
+     "Place des documents déposés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Jours ou nombre",
+       "HT prévu",
+       "Taux"
+      ],
+      "lignes": 17,
+      "exemple": [
+       "Forfait · avec Mobile Express · Paris 11e · OberkampfPAR · M",
+       "31 jours sur 31",
+       "13,00 €",
+       "20 %"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre abonnementForfait et 5 fonctions · chaque mois · 1 établissement en plusActifPaiement par lien iChaque paiement réussi par un lien : 0",
+     "Votre abonnementForfait et 3 fonctions · chaque moisActifPaiement par lien iChaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en ",
+     "Votre abonnementForfait seul · chaque moisActif13,00 €HT par mois : le forfait, avec 1 établissement, 1 compte en plus de celui du propriéta",
+     "Votre abonnementForfait et 7 fonctions · chaque moisActif77,00 €HT par mois : le forfait et 7 fonctions, avec 1 établissement, 1 compte en p",
+     "Votre abonnementForfait et 8 fonctions · chaque mois · Paiement par lien iChaque paiement réussi par un lien : 0,20 € TTC pour PILIQI, en pl",
+     "Ce mois-ciDécembre 2027 · Montant prévu au 03/12/2027 : la facture du 01/01/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait · avec Mobi",
+     "Moyen de paiementL’éditeur encaisse lui-même ses factures chez Prestataire d’encaissement (fictif) ; PILIQI n’en garde que des références.Pr",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureK7Q2XD9M4PTH8WRC-000012 · 28",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début08/01/2027, à la validation de la sociétéC",
+     "Votre abonnementVotre forfait propre · chaque mois · il garde « Devis en ligne », « TVA en temps réel », « Charges », « Chiffres clés » et «",
+     "Votre forfait propreÉcrit pour votre société seule à la suite de votre accord avec l’éditeur ; aucune autre société ne le voit.Fonctions gar",
+     "Ce mois-ciJanvier 2028 · Montant prévu au 05/01/2028 : la facture du 01/02/2028 le fixe.LigneJours ou nombreHT prévuTauxForfait propre · ave",
+     "Prochaine factureElle part le 1er du mois, vaut notification du prélèvement et se prélève le 15.Dernière factureR4M8TC2VQ6ZJ3HNB-000019 · fa",
+     "Votre contratPayé chaque mois : vous résiliez à tout moment, en ligne, sans frais ni préavis.Début14/03/2027, à la validation de la sociétéC",
+     "Place des documents déposés1,4 Go utilisés · sans limite avec « Stockage »"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter « Votre comptable »",
+     "intitules": [
+      "Ajouter « Votre comptable »"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Changer vos fonctions et vos options",
+     "intitules": [
+      "Changer vos fonctions et vos options",
+      "Vos fonctions",
+      "Vos options"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes p",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités ki",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Stockage · 5,00 € HTLa place des documents déposés sans limite.5,00 € de plus par mois.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.15,0",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Votre comptable · 15,00 € HTLe lien avec votre expert-comptable dans PILIQI.15,00 € de plus par mois",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      },
+      {
+       "libelle": "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.8,00 € de plus p",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.5,00 € de plus",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.5,00 € de",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.Au r",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.2,00 € de",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Stockage · 5,00 € HTLa place des documents déposés sans limite.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Votre comptable · 15,00 € HTLe lien avec votre expert-comptable dans PILIQI.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Devis en ligneDans votre forfait propre. Envoi par e-mail, lien, acceptation et signature en ligne.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "TVA en temps réelDans votre forfait propre. La page « TVA » : la TVA de chaque mois estimée, la CA3 ",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "ChargesDans votre forfait propre. Chaque charge avec sa pièce et sa TVA déductible, notes de frais e",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Chiffres clésDans votre forfait propre. Chiffres clés, graphiques, marge brute et meilleurs produits",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "TrésorerieDans votre forfait propre. Banque, espèces, factures à encaisser, échéances et semaines à ",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Stockage · 5,00 € HTLa place des documents déposés sans limite.5,00 € de plus par mois, sous le plaf",
+       "type": "checkbox"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer « Devis en ligne »",
+     "intitules": [
+      "Retirer « Devis en ligne »",
+      "Vos options, inchangées"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer « Stockage »",
+     "intitules": [
+      "Retirer « Stockage »"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer « Votre comptable »",
+     "intitules": [
+      "Retirer « Votre comptable »"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Abonnement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-ajouter-une-fonction-fenetre.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-ajouter-une-fonction-fenetre.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-ajouter-une-fonction-fenetre.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-ajouter-une-fonction-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.14 · À faire : demande de rattachement sans « Votre comptable » · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-ajouter-une-fonction-fenetre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.14 · À faire : demande de rattachement sans « Votre comptable » · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-ajouter-une-fonction-fenetre.html"
+    },
+    {
+     "libelle": "Ajouter « Votre comptable »",
+     "sorte": "mène à",
+     "cible": "N24.14 · Mon expert-comptable · lien né de l’invitation · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-ajouter-une-fonction-fenetre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-vos-fonctions-charges-ajoutee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-vos-fonctions-charges-ajoutee.html"
+    },
+    {
+     "libelle": "Enregistrer le changement",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : fonction ajoutée · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-vos-fonctions-charges-ajoutee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : forfait seul · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-vos-fonctions-comptabilite-grisee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : forfait seul · PILIQI",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-vos-fonctions-comptabilite-grisee.html"
+    },
+    {
+     "libelle": "Enregistrer le changement",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-vos-fonctions-comptabilite-grisee.html"
+    },
+    {
+     "libelle": "Factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "affiche",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Passer à l’année : 15 % de moins",
+     "sorte": "mène à",
+     "cible": "N24.13 · Passer à l’année : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "mène à",
+     "cible": "N24.3 · Moyen de paiement : prélèvement SEPA",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "mène à",
+     "cible": "N24.2 · Factures de PILIQI : avec factures, avoir et reste dû",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "mène à",
+     "cible": "N24.4 · Résilier l’abonnement : fenêtre",
+     "partie_cible": "societe/abonnement",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Voir les factures de PILIQI",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Résilier l’abonnement",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : forfait propre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Écrire à l’éditeur",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : forfait propre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html"
+    },
+    {
+     "libelle": "Retirer « Devis en ligne »",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : une baisse à venir",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-retirer-stockage-place-au-dela.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.10 · Changer vos fonctions et vos options : fenêtre",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-retirer-stockage-place-au-dela.html"
+    },
+    {
+     "libelle": "Retirer « Stockage »",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : une baisse à venir",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-retirer-stockage-place-au-dela.html"
+    },
+    {
+     "libelle": "Retirer « Votre comptable »",
+     "sorte": "mène à",
+     "cible": "N24.1 · Abonnement : une baisse à venir",
+     "partie_cible": "societe/abonnement",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.10-retirer-votre-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.14",
+   "galerie": "Changer vos fonctions : ajouter « Votre comptable »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html",
+     "titre": "Changer vos fonctions : ajouter « Votre comptable »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "BOULANGERIE DES QUAIS",
+     "Bonjour E. Collin",
+     "À faire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "En attenteAbonnement · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans « Votre comptable ».Ajoutez « Votre comptable » "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer vos fonctions et vos options",
+     "intitules": [
+      "Changer vos fonctions et vos options",
+      "Vos fonctions",
+      "Vos options"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Devis en ligne · 8,00 € HTEnvoi par e-mail, lien, acceptation et signature en ligne.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "TVA en temps réel · 8,00 € HTLa page « TVA » : la TVA de chaque mois estimée, la CA3 et ses lignes p",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Charges · 8,00 € HTChaque charge avec sa pièce et sa TVA déductible, notes de frais et indemnités ki",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Chiffres clés · 5,00 € HTChiffres clés, graphiques, marge brute et meilleurs produits.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Trésorerie · 5,00 € HTBanque, espèces, factures à encaisser, échéances et semaines à venir.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Stockage · 5,00 € HTLa place des documents déposés sans limite.5,00 € de plus par mois.",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Comptabilité · 15,00 € HTComptabilité générale, clôture, comptes annuels, liasse fiscale et FEC.15,0",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Votre comptable · 15,00 € HTLe lien avec votre expert-comptable dans PILIQI.Ajoutée en enregistrant ",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+    },
+    {
+     "libelle": "Changer vos fonctions et vos options",
+     "sorte": "affiche",
+     "cible": "N24.14 · Changer vos fonctions : ajouter « Votre comptable »",
+     "partie_cible": "societe/fonctions-et-options",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+    },
+    {
+     "libelle": "Refuser l’invitation",
+     "sorte": "mène à",
+     "cible": "N24.14 · Refuser l’invitation de Cabinet Exemple",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N24.14 · À faire : Cabinet Exemple attend votre lien",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N24.14 · À faire : Cabinet Exemple attend votre lien",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+    },
+    {
+     "libelle": "Enregistrer le changement",
+     "sorte": "mène à",
+     "cible": "N24.14 · Mon expert-comptable · lien né de l’invitation · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "fenetre",
+     "premiere_page": "images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html"
+    }
+   ]
+  }
+ ]
+}

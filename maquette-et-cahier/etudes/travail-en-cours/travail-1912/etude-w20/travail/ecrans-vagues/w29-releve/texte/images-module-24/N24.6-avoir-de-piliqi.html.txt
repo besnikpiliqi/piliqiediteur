@@ -1,0 +1,140 @@
+Avoir de PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · PDF de l'avoir K7Q2XD9M4PTH8WRC-000011 du 22/11/2027, qui corrige la facture K7Q2XD9M4PTH8WRC-000010.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · « Avoir n° … » : il cite la facture qu'il corrige, porte ses lignes négatives au même taux et dit l'effet sur le reste dû : de 294,00 € à 235,20 € TTC (abonnements.md l. 43).
+Ajout · Lyon, compté deux fois sur la facture d'octobre : −49,00 € HT, TVA −9,80 €, −58,80 € TTC ; le crédit d'un avoir sur une facture payée s'impute sur la facture suivante ou se rembourse à la demande de la société (abonnements.md l. 43).
+D1 · un avoir est émis par l'éditeur, jamais par la société ; il se dépose sur la plateforme comme une facture (abonnements.md l. 46).
+Données fixes · l'erreur (Lyon compté deux fois en octobre) est inventée pour montrer un avoir ; montants exacts : 49,00 + 9,80 = 58,80 € ; 294,00 − 58,80 = 235,20 €.
+Changé · pastille « En retard », en orange → en rouge, sa couleur dans tout PILIQI (échéance passée : en rouge dès le lendemain (tableau-de-bord.md l. 55 et l. 64)) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · « Mobile Express · Lyon LYO · Métropole » → « Mobile Express · Créteil · Soleil CRS · Métropole » ; LYO est un établissement de SAS Maison Ferrand ; une ligne de bande nouvelle dit que « Lyon », dans les lignes d'avant, se lit « Créteil · Soleil » (QM100) (donnees-fixes-des-images.md l. 174 (QM100), l. 26 et l. 170 ; m01.js l. 101 et l. 102).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « Établissement en plus · Mobile Express · Créteil · Soleil CRS · Métropole Établissement compté deux fois » (abonnements-formules.md l. 55)
+Changé · « Établissement compté deux fois, par erreur de l'éditeur 31 sur 31 −20,00 € 20 % » (abonnements-formules.md l. 55 ; l. 27)
+Changé · « Total HT −20,00 € TVA à 20 % −4,00 € Total TTC −24,00 € » (abonnements-formules.md l. 58)
+Changé · « passe de 294,00 € à 270,00 € TTC » (abonnements-formules.md l. 53)
+Changé · « 112 rue Oberkampf, 75011 Paris » ; adresse du siège de la société, celle de ses données fixes (l. 87 et l. 116) (abonnements-formules.md l. 55 ; CGI, ann. II, art. 242 nonies A)
+Changé · « Reste dû : 270,00 € TTC » (abonnements-formules.md l. 53)
+Changé · « 01/12/2027 261,20 € 308,12 € TTC » ; ligne de la facture de novembre (abonnements-formules.md l. 53, l. 55)
+Changé · « 22/11/2027 −20,00 € −24,00 € TTC » ; ligne de l'avoir : Créteil comptée deux fois en octobre, 20,00 € HT, prix d'un établissement en plus (abonnements-formules.md l. 55 ; paiements-et-avoirs.md)
+Changé · « reste dû 270,00 € » ; ligne de la facture d'octobre (245,00 € HT, 294,00 € TTC, inchangée) (abonnements-formules.md l. 53)
+Ajout · ligne de bande seule : « Q24.1 close le 19/12/2026 : formules, prix et options sont ceux de la page des quatre formules acceptée par l'éditeur ; le prestataire d'encaissement et la plateforme restent des exemples (Q24.4, Q24.5). » ; l'ancienne ligne Q24.1 reste telle quelle au-dessus (abonnements-formules.md l. 46)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Abonnement
+Données personnelles
+Intégrations
+Factures de PILIQI
+SAS Mobile Express
+Abonnement
+Factures de PILIQI
+Reste dû : 270,00 € TTC · facture K7Q2XD9M4PTH8WRC-000010 en retard depuis le 15/11/2027, après l'avoir du 22/11/2027.
+Régler maintenant
+Toutes
+À payer
+Avoirs
+Factures et avoirs de PILIQI
+25 par page · chaque facture se télécharge en PDF.
+Facture
+Émise le
+HT
+Échéance
+État
+Transmission
+K7Q2XD9M4PTH8WRC-000012 Novembre 2027 Télécharger le PDF
+01/12/2027
+261,20 € 308,12 € TTC
+15/12/2027
+Prélèvement prévu le 15/12/2027
+Déposée sur la plateforme le 01/12/2027
+K7Q2XD9M4PTH8WRC-000011 Avoir · corrige K7Q2XD9M4PTH8WRC-000010 Télécharger le PDF
+22/11/2027
+−20,00 € −24,00 € TTC
+—
+Avoir
+Déposé sur la plateforme le 22/11/2027
+K7Q2XD9M4PTH8WRC-000010 Octobre 2027 Télécharger le PDF
+01/11/2027
+245,00 € 294,00 € TTC
+15/11/2027
+En retard Corrigée par l'avoir 000011 · reste dû 270,00 €
+Déposée sur la plateforme le 01/11/2027
+K7Q2XD9M4PTH8WRC-000009 Septembre 2027 Télécharger le PDF
+01/10/2027
+196,00 € 235,20 € TTC
+15/10/2027
+Payée le 15/10/2027
+Déposée sur la plateforme le 01/10/2027
+K7Q2XD9M4PTH8WRC-000008 Août 2027 Télécharger le PDF
+01/09/2027
+196,00 € 235,20 € TTC
+15/09/2027
+Payée le 15/09/2027
+Déposée sur la plateforme le 01/09/2027
+K7Q2XD9M4PTH8WRC-000007 Juillet 2027 Télécharger le PDF
+01/08/2027
+196,00 € 235,20 € TTC
+15/08/2027
+Payée le 15/08/2027
+Déposée sur la plateforme le 01/08/2027
+K7Q2XD9M4PTH8WRC-000006 Juin 2027 Télécharger le PDF
+01/07/2027
+196,00 € 235,20 € TTC
+15/07/2027
+Payée le 15/07/2027
+Déposée sur la plateforme le 01/07/2027
+Aperçu du PDF
+Avoir de PILIQI
+[Dénomination de l'éditeur] [forme] , capital [capital]
+[adresse du siège]
+SIREN [SIREN] · RCS [RCS]
+N° de TVA [n° de TVA]
+Avoir
+n° K7Q2XD9M4PTH8WRC-000011
+Date d'émission : 22/11/2027
+Corrige la facture K7Q2XD9M4PTH8WRC-000010 du 01/11/2027
+Adressé à
+SAS Mobile Express · SIREN 005 569 900 · N° de TVA FR07 005 569 900
+112 rue Oberkampf, 75011 Paris
+Prestations de services
+Correction de l'abonnement PILIQI du 01/10/2027 au 31/10/2027
+Établissement
+Motif
+Jours comptés
+Montant HT
+Taux
+Établissement en plus
+Mobile Express · Créteil · Soleil
+CRS · Métropole
+Établissement compté deux fois, par erreur de l'éditeur
+31 sur 31
+−20,00 €
+20 %
+Total HT
+−20,00 €
+TVA à 20 %
+−4,00 €
+Total TTC
+−24,00 €
+Effet sur votre reste dû
+Le reste dû de la facture K7Q2XD9M4PTH8WRC-000010 passe de 294,00 € à 270,00 € TTC, à régler le plus tôt possible : le prélèvement du 15/11/2027 a été rejeté. Un avoir sur une facture payée laisse un crédit, imputé sur la facture suivante ou remboursé à votre demande.
+Avoir déposé sur la plateforme agréée de l'éditeur le 22/11/2027 · empreinte SHA-256 b2d4…08fe Page 1 sur 1
+Fermer Télécharger le PDF

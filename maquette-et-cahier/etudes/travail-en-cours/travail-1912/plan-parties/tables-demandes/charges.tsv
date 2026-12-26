@@ -1,0 +1,4 @@
+table	colonne ou clé	pourquoi
+fichiers_en_controle	enlever « Figé : quand etat <> 'en_controle' » et garder ces colonnes par un déclencheur `_20_fini_une_seule_fois`	« Figé : quand » refuse aussi la suppression au rôle de PILIQI : un envoi terminé ne se supprimerait jamais au bout de trente jours (conservation-et-effacements.md:41)
+fichiers_en_controle	facture_achat_id et avoir_fournisseur_id hors de « Figé : toujours », modifiables, un déclencheur ne permettant que de les vider	un brouillon supprimé pendant les contrôles de ses fichiers laisse leur ligne trente jours ; la clé, sans cela, refuse sa suppression (place-des-documents.md:17, conservation-et-effacements.md:41,46)
+transmissions_pdp	charge_id se vide quand sa charge, non validée, se supprime	la clé refuse sinon la suppression permise de la charge ; la facture reçue redevient à importer (charges-et-tva.md:46, facture-electronique.md:45)

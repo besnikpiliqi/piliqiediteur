@@ -1,0 +1,115 @@
+03 |   éléments cliquables contrôlés : 3228 ; décisions : 2684 mécaniques, 444 par règle, 307 par élément, 3 à décider    E3.5-menu-du-cabinet-version-des-regles #42 « Ouvrir » : encore à décider    E3.5-menu-du-cabinet-version-des-regles #52 « Crédit de TVA de départ à vérifier » : 
+04 |   éléments cliquables contrôlés : 4199 ; décisions : 2446 mécaniques, 1449 par règle, 304 par élément, 0 à décider RÉSULTAT : OK 
+05 |   éléments cliquables contrôlés : 3913 ; décisions : 3063 mécaniques, 0 par règle, 985 par élément, 32 à décider    N5.9-carte-achats-a-verifier #33 « Modifier » : encore à décider    N5.9-carte-achats-a-verifier #34 « Indiquer ou voir le crédit de TVA » : encore à décider    N5.
+06 |   éléments cliquables contrôlés : 5214 ; décisions : 3573 mécaniques, 1571 par règle, 70 par élément, 0 à décider RÉSULTAT : OK 
+07 |   éléments cliquables contrôlés : 4628 ; décisions : 3039 mécaniques, 1342 par règle, 296 par élément, 5 à décider    E7.9-tableau-de-bord-de-la-societe-a-faire #48 « 10 » : encore à décider    E7.9-tableau-de-bord-de-la-societe-a-faire #49 « 2 brouillons de facture · 1 devis qui ex
+08 |   éléments cliquables contrôlés : 6430 ; décisions : 4081 mécaniques, 1339 par règle, 1010 par élément, 0 à décider RÉSULTAT : OK 
+09 |   éléments cliquables contrôlés : 3671 ; décisions : 2713 mécaniques, 1002 par règle, 88 par élément, 13 à décider    N9.4-importer-en-charge-type #4 « MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR » : encore à décider    N9.4-importer-en-charge-type #6 « La société » : e
+09-exemples |   éléments cliquables contrôlés : 2636 ; décisions : 780 mécaniques, 1845 par règle, 11 par élément, 0 à décider RÉSULTAT : OK 
+11 |   éléments cliquables contrôlés : 4138 ; décisions : 2388 mécaniques, 1407 par règle, 711 par élément, 5 à décider    N11.9-valider-une-charge-constatee-d-avance #34 « Ajouter le travail » : encore à décider    N11.9-ajouter-un-travail #34 « Ajouter le travail » : encore à décider
+12 |   éléments cliquables contrôlés : 4660 ; décisions : 2686 mécaniques, 1248 par règle, 778 par élément, 0 à décider 
+13 |   éléments cliquables contrôlés : 2767 ; décisions : 1676 mécaniques, 3 par règle, 1088 par élément, 0 à décider RÉSULTAT : OK 
+14 |   éléments cliquables contrôlés : 2400 ; décisions : 1238 mécaniques, 1062 par règle, 100 par élément, 0 à décider RÉSULTAT : OK 
+15 |   éléments cliquables contrôlés : 3303 ; décisions : 2205 mécaniques, 770 par règle, 366 par élément, 0 à décider 
+16 |   éléments cliquables contrôlés : 3204 ; décisions : 2197 mécaniques, 689 par règle, 318 par élément, 0 à décider RÉSULTAT : OK 
+17 |   éléments cliquables contrôlés : 5686 ; décisions : 4179 mécaniques, 1637 par règle, 454 par élément, 7 à décider    F17.12-E14.1-charges-expert-comptable #168 « Corriger » : encore à décider    F17.12-E14.1-charges-expert-comptable #169 « Corriger » : encore à décider    F17.12-
+18 |   éléments cliquables contrôlés : 4347 ; décisions : 2688 mécaniques, 0 par règle, 1659 par élément, 0 à décider RÉSULTAT : OK 
+19 |   éléments cliquables contrôlés : 4616 ; décisions : 3097 mécaniques, 0 par règle, 1564 par élément, 10 à décider    E19.5-a-faire-comptable-don #36 « Modifier » : encore à décider    E19.5-a-faire-comptable-don #37 « Indiquer ou voir le crédit de TVA » : encore à décider    E19.
+1c |   éléments cliquables contrôlés : 1364 ; décisions : 940 mécaniques, 281 par règle, 165 par élément, 4 à décider    images-module-11-F11.4-graphiques-et-tva-d-un-administrateur #18 « Voir les chiffres » : encore à décider    images-module-11-F11.4-graphiques-et-tva-d-un-administrateur
+2 |   éléments cliquables contrôlés : 1203 ; décisions : 501 mécaniques, 510 par règle, 192 par élément, 0 à décider RÉSULTAT : OK 
+2b |   éléments cliquables contrôlés : 1440 ; décisions : 624 mécaniques, 595 par règle, 221 par élément, 0 à décider RÉSULTAT : OK 
+20 |   éléments cliquables contrôlés : 3446 ; décisions : 1805 mécaniques, 0 par règle, 1770 par élément, 27 à décider    N20.4-aucun-compte-a-verifier #33 « Modifier » : encore à décider    N20.4-aucun-compte-a-verifier #34 « Indiquer ou voir le crédit de TVA » : encore à décider    
+20b |   éléments cliquables contrôlés : 4810 ; décisions : 1678 mécaniques, 0 par règle, 3132 par élément, 0 à décider RÉSULTAT : OK 
+21 |   éléments cliquables contrôlés : 3176 ; décisions : 2221 mécaniques, 930 par règle, 84 par élément, 0 à décider 
+22 |   éléments cliquables contrôlés : 789 ; décisions : 584 mécaniques, 183 par règle, 22 par élément, 0 à décider RÉSULTAT : OK 
+23 |   éléments cliquables contrôlés : 2292 ; décisions : 1727 mécaniques, 376 par règle, 309 par élément, 4 à décider    E23.9-a-faire-societe #59 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs 
+24 |   éléments cliquables contrôlés : 2853 ; décisions : 1947 mécaniques, 539 par règle, 687 par élément, 0 à décider 
+25 |   éléments cliquables contrôlés : 4182 ; décisions : 1722 mécaniques, 2297 par règle, 163 par élément, 0 à décider RÉSULTAT : OK 
+26 |   éléments cliquables contrôlés : 3675 ; décisions : 2186 mécaniques, 943 par règle, 871 par élément, 4 à décider    E26.2-menu-du-compte-societe-informations-legales #58 « Informations légales » : encore à décider    E26.2-menu-du-compte-societe-ouvert #58 « Informations légales �
+26b |   éléments cliquables contrôlés : 1366 ; décisions : 739 mécaniques, 273 par règle, 354 par élément, 0 à décider RÉSULTAT : OK 
+10 |   éléments cliquables contrôlés : 7891 ; décisions : 2425 mécaniques, 3918 par règle, 1705 par élément, 0 à décider 
+1 |   éléments cliquables contrôlés : 867 ; décisions : 652 mécaniques, 139 par règle, 76 par élément, 0 à décider RÉSULTAT : OK 
+1b |   éléments cliquables contrôlés : 549 ; décisions : 398 mécaniques, 29 par règle, 122 par élément, 0 à décider RÉSULTAT : OK 
+2c |   éléments cliquables contrôlés : 1368 ; décisions : 1228 mécaniques, 77 par règle, 63 par élément, 0 à décider RÉSULTAT : OK 
+2d |   éléments cliquables contrôlés : 921 ; décisions : 798 mécaniques, 123 par règle, 0 par élément, 0 à décider RÉSULTAT : OK 
+26c |   éléments cliquables contrôlés : 196 ; décisions : 191 mécaniques, 5 par règle, 0 par élément, 0 à décider RÉSULTAT : OK 
+   - ('E14.1-charges-expert-comptable', 94, '!')
+   - ('E14.1-charges-expert-comptable', 96, '✓')
+   - ('E14.1-charges-expert-comptable', 97, '✓')
+   + ('E14.1-charges-expert-comptable', 94, '·')
+   + ('E14.1-charges-expert-comptable', 96, '·')
+   + ('E14.1-charges-expert-comptable', 97, '·')
+15 : éléments -17 +16 ; clés -1 +0
+   - ('E15.7-075-mon-expert-comptable', 21, 'Créer ma démonstration')
+   - ('E15.7-075-mon-expert-comptable', 22, 'Modifier')
+   - ('E15.7-075-mon-expert-comptable', 23, 'Indiquer ou voir le crédit de TVA')
+   + ('E15.7-075-mon-expert-comptable', 21, 'Modifier')
+   + ('E15.7-075-mon-expert-comptable', 22, 'Indiquer ou voir le crédit de TVA')
+   + ('E15.7-075-mon-expert-comptable', 23, 'Descendre')
+17 : éléments -118 +150 ; clés -0 +0
+   - ('F17.12-E14.1-charges-expert-comptable', 94, '!')
+   - ('F17.12-E14.1-charges-expert-comptable', 96, '✓')
+   - ('F17.12-E14.1-charges-expert-comptable', 97, '✓')
+   + ('F17.12-E14.1-charges-expert-comptable', 94, '·')
+   + ('F17.12-E14.1-charges-expert-comptable', 96, '·')
+   + ('F17.12-E14.1-charges-expert-comptable', 97, '·')
+19 : éléments -20 +19 ; clés -1 +0
+   - ('E19.5-a-faire-comptable-don', 36, 'Créer ma démonstration')
+   - ('E19.5-a-faire-comptable-don', 37, 'Modifier')
+   - ('E19.5-a-faire-comptable-don', 38, 'Indiquer ou voir le crédit de TVA')
+   + ('E19.5-a-faire-comptable-don', 36, 'Modifier')
+   + ('E19.5-a-faire-comptable-don', 37, 'Indiquer ou voir le crédit de TVA')
+   + ('E19.5-a-faire-comptable-don', 38, 'Descendre')
+1c : éléments -11 +10 ; clés -1 +0
+   - ('images-module-11-F11.4-graphiques-et-tva-d-un-administrateur', 16, 'Créer ma démonstration')
+   - ('images-module-11-F11.4-graphiques-et-tva-d-un-administrateur', 17, 'Descendre')
+   - ('images-module-11-F11.4-graphiques-et-tva-d-un-administrateur', 18, 'Retirer')
+   + ('images-module-11-F11.4-graphiques-et-tva-d-un-administrateur', 16, 'Descendre')
+   + ('images-module-11-F11.4-graphiques-et-tva-d-un-administrateur', 17, 'Retirer')
+   + ('images-module-11-F11.4-graphiques-et-tva-d-un-administrateur', 18, 'Voir les chiffres')
+20 : éléments -61 +58 ; clés -2 +1
+   - ('F20.2-E4.12-charges-fournisseur-de-la-societe-pieces', 242, 'Ajouter une charge La pièce (PDF, JPEG, PNG ou photo d’iPhone) Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par fichier, dix fichiers au plus. Facultative pour l’enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Avant la validation, un fichier retiré ou remplacé reste gardé, marqué comme tel. Type de charge * Loyer Électricité Gaz Eau Téléphone et internet Assurances Honoraires Entretien et réparations Fournitures Carburant Véhicule de tourisme (achat, location, entretien) Hébergement Repas et réceptions Cadeaux Transport de personnes Frais bancaires Publicité Transport de marchandises Sous-traitance Location de matériel Formation Abonnements et logiciels Autres Réparations sous-traitées (écrans) Fournisseur Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n’est créée. Fournisseurs de la société Distrimobile France Reconditionneur Atlantique Noms déjà saisis dans vos charges Boutique en ligne N° de la pièce Facultatif pour un ticket. Date de la pièce * Date de paiement Mois de TVA proposé Calculé par défaut depuis les dates ; le comptable fixe le mois définitif. Établissement concerné Toute la société Paris 11e · Oberkampf Montreuil · Croix-de-Chavaux Vincennes · Château Fournisseur établi hors de France Autoliquidation : la ligne se saisit HT, sa TVA est à la fois due et déductible, sans effet sur la TVA à payer. Véhicule utilitaire (100 %) Sinon véhicule de tourisme (80 % de la TVA déductible). Une ligne par taux Taux * 20 % 10 % 8,5 % 5,5 % 2,1 % 0 % ou sans TVA HT TVA TTC TVA déductible proposée Ajouter un autre taux Note Enregistrer (à valider par le comptable) Annuler')
+   - ('N20.4-aucun-compte-a-verifier', 33, 'Créer ma démonstration')
+   - ('N20.4-aucun-compte-a-verifier', 34, 'Modifier')
+   + ('F20.2-E4.12-charges-fournisseur-de-la-societe-pieces', 242, 'Ajouter une charge La pièce (PDF, JPEG, PNG ou photo d’iPhone) Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par fichier, dix fichiers au plus. Facultative pour l’enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Avant la validation, un fichier retiré ou remplacé reste gardé, marqué comme tel. Type de charge * Loyer Électricité Gaz Eau Téléphone et internet Assurances Honoraires Entretien et réparations Fournitures Carburant Location d’un véhicule de tourisme Entretien d’un véhicule de tourisme Hébergement Repas et réceptions Cadeaux Transport de personnes Frais bancaires Publicité Transport de marchandises Sous-traitance Location de matériel Formation Abonnements et logiciels Autres Réparations sous-traitées (écrans) Fournisseur Texte libre, ou un fournisseur de vos établissements ou de vos charges ; aucune fiche de fournisseur n’est créée. Fournisseurs de la société Distrimobile France Reconditionneur Atlantique Noms déjà saisis dans vos charges Boutique en ligne N° de la pièce Facultatif pour un ticket. Date de la pièce * Date de paiement Mois de TVA proposé Calculé par défaut depuis les dates ; le comptable fixe le mois définitif. Établissement concerné Toute la société Paris 11e · Oberkampf Montreuil · Croix-de-Chavaux Vincennes · Château Fournisseur établi hors de France Autoliquidation : la ligne se saisit HT, sa TVA est à la fois due et déductible, sans effet sur la TVA à payer. Véhicule utilitaire (100 %) Sinon véhicule de tourisme (80 % de la TVA déductible). Une ligne par taux Taux * 20 % 10 % 8,5 % 5,5 % 2,1 % 0 % ou sans TVA HT TVA TTC TVA déductible proposée Ajouter un autre taux Note Enregistrer (à valider par le comptable) Annuler')
+   + ('N20.4-aucun-compte-a-verifier', 33, 'Modifier')
+   + ('N20.4-aucun-compte-a-verifier', 34, 'Indiquer ou voir le crédit de TVA')
+20b : éléments -1 +1 ; clés -1 +1
+   - ('F20b.1-F4.12-charges-aide-du-fournisseur-pieces', 242, 'Ajouter une charge La pièce (PDF, JPEG, PNG ou photo d’iPhone) Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par fichier, dix fichiers au plus. Facultative pour l’enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Avant la validation, un fichier retiré ou remplacé reste gardé, marqué comme tel. Type de charge * Loyer Électricité Gaz Eau Téléphone et internet Assurances Honoraires Entretien et réparations Fournitures Carburant Véhicule de tourisme (achat, location, entretien) Hébergement Repas et réceptions Cadeaux Transport de personnes Frais bancaires Publicité Transport de marchandises Sous-traitance Location de matériel Formation Abonnements et logiciels Autres Réparations sous-traitées (écrans) Fournisseur Texte libre, ou un fournisseur de la société ; aucune fiche n’est créée. N° de la pièce Facultatif pour un ticket. Date de la pièce * Date de paiement Mois de TVA proposé Calculé par défaut depuis les dates ; le comptable fixe le mois définitif. Établissement concerné Toute la société Paris 11e · Oberkampf Montreuil · Croix-de-Chavaux Vincennes · Château Fournisseur établi hors de France Autoliquidation : la ligne se saisit HT, sa TVA est à la fois due et déductible, sans effet sur la TVA à payer. Véhicule utilitaire (100 %) Sinon véhicule de tourisme (80 % de la TVA déductible). Une ligne par taux Taux * 20 % 10 % 8,5 % 5,5 % 2,1 % 0 % ou sans TVA HT TVA TTC TVA déductible proposée Ajouter un autre taux Note Enregistrer (à valider par le comptable) Annuler')
+   + ('F20b.1-F4.12-charges-aide-du-fournisseur-pieces', 242, 'Ajouter une charge La pièce (PDF, JPEG, PNG ou photo d’iPhone) Glissez-déposez vos fichiers ou Parcourir 10 Mo au plus par fichier, dix fichiers au plus. Facultative pour l’enregistrer, obligatoire pour la valider : une TVA ne se déduit pas sans pièce. Avant la validation, un fichier retiré ou remplacé reste gardé, marqué comme tel. Type de charge * Loyer Électricité Gaz Eau Téléphone et internet Assurances Honoraires Entretien et réparations Fournitures Carburant Location d’un véhicule de tourisme Entretien d’un véhicule de tourisme Hébergement Repas et réceptions Cadeaux Transport de personnes Frais bancaires Publicité Transport de marchandises Sous-traitance Location de matériel Formation Abonnements et logiciels Autres Réparations sous-traitées (écrans) Fournisseur Texte libre, ou un fournisseur de la société ; aucune fiche n’est créée. N° de la pièce Facultatif pour un ticket. Date de la pièce * Date de paiement Mois de TVA proposé Calculé par défaut depuis les dates ; le comptable fixe le mois définitif. Établissement concerné Toute la société Paris 11e · Oberkampf Montreuil · Croix-de-Chavaux Vincennes · Château Fournisseur établi hors de France Autoliquidation : la ligne se saisit HT, sa TVA est à la fois due et déductible, sans effet sur la TVA à payer. Véhicule utilitaire (100 %) Sinon véhicule de tourisme (80 % de la TVA déductible). Une ligne par taux Taux * 20 % 10 % 8,5 % 5,5 % 2,1 % 0 % ou sans TVA HT TVA TTC TVA déductible proposée Ajouter un autre taux Note Enregistrer (à valider par le comptable) Annuler')
+21 : éléments -20 +19 ; clés -1 +0
+   - ('E21.1-075-tableau-de-bord-a-faire-donnees-personnelles', 40, 'Créer ma démonstration')
+   - ('E21.1-075-tableau-de-bord-a-faire-donnees-personnelles', 41, 'Modifier')
+   - ('E21.1-075-tableau-de-bord-a-faire-donnees-personnelles', 42, 'Indiquer ou voir le crédit de TVA')
+   + ('E21.1-075-tableau-de-bord-a-faire-donnees-personnelles', 40, 'Modifier')
+   + ('E21.1-075-tableau-de-bord-a-faire-donnees-personnelles', 41, 'Indiquer ou voir le crédit de TVA')
+   + ('E21.1-075-tableau-de-bord-a-faire-donnees-personnelles', 42, 'Descendre')
+23 : éléments -40 +38 ; clés -1 +0
+   - ('E23.10-menu-societe-integrations', 41, 'Créer ma démonstration')
+   - ('E23.10-menu-societe-integrations', 42, 'Modifier')
+   - ('E23.10-menu-societe-integrations', 43, 'Indiquer ou voir le crédit de TVA')
+   + ('E23.10-menu-societe-integrations', 41, 'Modifier')
+   + ('E23.10-menu-societe-integrations', 42, 'Indiquer ou voir le crédit de TVA')
+   + ('E23.10-menu-societe-integrations', 43, 'Descendre')
+24 : éléments -100 +95 ; clés -1 +0
+   - ('E24.4-menu-societe-abonnement', 42, 'Créer ma démonstration')
+   - ('E24.4-menu-societe-abonnement', 43, 'Modifier')
+   - ('E24.4-menu-societe-abonnement', 44, 'Indiquer ou voir le crédit de TVA')
+   + ('E24.4-menu-societe-abonnement', 42, 'Modifier')
+   + ('E24.4-menu-societe-abonnement', 43, 'Indiquer ou voir le crédit de TVA')
+   + ('E24.4-menu-societe-abonnement', 44, 'Descendre')
+26 : éléments -143 +137 ; clés -1 +0
+   - ('E26.2-menu-du-compte-societe-informations-legales', 32, 'Créer ma démonstration')
+   - ('E26.2-menu-du-compte-societe-informations-legales', 33, 'Modifier')
+   - ('E26.2-menu-du-compte-societe-informations-legales', 34, 'Indiquer ou voir le crédit de TVA')
+   + ('E26.2-menu-du-compte-societe-informations-legales', 32, 'Modifier')
+   + ('E26.2-menu-du-compte-societe-informations-legales', 33, 'Indiquer ou voir le crédit de TVA')
+   + ('E26.2-menu-du-compte-societe-informations-legales', 34, 'Descendre')
+10 : éléments -60 +57 ; clés -1 +0
+   - ('E10.3-a-faire-ca3-non-deposee', 33, 'Créer ma démonstration')
+   - ('E10.3-a-faire-ca3-non-deposee', 34, 'Modifier')
+   - ('E10.3-a-faire-ca3-non-deposee', 35, 'Indiquer ou voir le crédit de TVA')
+   + ('E10.3-a-faire-ca3-non-deposee', 33, 'Modifier')
+   + ('E10.3-a-faire-ca3-non-deposee', 34, 'Indiquer ou voir le crédit de TVA')
+   + ('E10.3-a-faire-ca3-non-deposee', 35, 'Descendre')
+INSTABLE : 19 parties

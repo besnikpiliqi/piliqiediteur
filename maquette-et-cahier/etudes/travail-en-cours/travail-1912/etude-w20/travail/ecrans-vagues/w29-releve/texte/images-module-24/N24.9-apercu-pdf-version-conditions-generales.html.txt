@@ -1,0 +1,71 @@
+Aperçu du PDF des conditions générales · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu du PDF d'une version des conditions générales : « Télécharger (PDF) » ouvre, par-dessus la page, la version du 03/12/2027 en lecture, avec « Fermer » et « Télécharger le PDF » (comptes-et-equipe.md l. 22 ; abonnements-formules.md l. 53).
+Ajout · la première page du PDF montre le texte de la version, sa date et le début de la partie « Abonnement », qui dit formules et prix HT, forfait, factures au-delà, paiement à l'année d'avance et non remboursé, date d'effet de chaque hausse, baisse et résiliation (abonnements-formules.md l. 53).
+P PILIQI
+Déjà inscrit ? Se connecter
+Conditions générales d'utilisation
+En vigueur Version du 03/12/2027
+Télécharger (PDF) Versions précédentes
+Inscription
+Comptes
+Données
+Abonnement
+Versions
+Les étapes du contrat
+vous choisissez le type d'activité de la société, saisissez son SIREN, votre adresse e-mail et votre mot de passe, et acceptez ces conditions ;
+un lien, valable 24 heures, arrive à votre adresse ;
+sur la page de ce lien, vous choisissez vos établissements, puis revoyez chaque donnée sur un récapitulatif où vous pouvez la corriger ;
+vous confirmez : la société est créée, un e-mail en accuse réception, et un courrier recommandé part à son représentant légal, à l'adresse officielle du siège ;
+la saisie du code de ce courrier, valable 30 jours, valide la société.
+Corriger, archiver, conserver
+Avant la création de la société, le récapitulatif vous permet de revoir et de corriger chaque donnée. Le contrat est conclu en français. PILIQI garde la version de ces conditions que votre société a acceptée, avec la date, l'heure et la personne qui l'a acceptée ; l'espace de votre société la montre et permet de la télécharger. Ces conditions se lisent et se téléchargent en PDF depuis la case qui les fait accepter et depuis le pied de chaque page.
+Avant la validation
+Avant la validation par le code du courrier, aucune opération commerciale réelle n'est possible : ni ticket, ni facture, ni avoir, ni paiement, ni devis numéroté, ni PDF d'un document, ni e-mail à un client, ni transmission. Votre société se configure.
+Le code saisi par une autre personne, la clôture sans code
+La personne qui saisit le code devient propriétaire. Si ce n'est pas la personne inscrite, tous les comptes créés avant sont retirés de la société. Sans saisie du code dans les 30 jours qui suivent le dernier courrier, l'inscription est close et le SIREN libéré.
+Les comptes de l'équipe
+Chaque personne a son propre compte et garde son mot de passe pour elle. Le premier mot de passe d'un compte créé par la société est son identifiant, remis en main propre : il ne sert que depuis un poste reconnu de l'établissement, jusqu'à ce que la personne choisisse le sien. L'expert-comptable de la société choisit le sien par un lien envoyé à son adresse professionnelle.
+Les données
+Pour les données de l'activité de votre société, PILIQI agit pour elle, en sous-traitant : [clauses de l'article 28, § 3, du RGPD] .
+L'abonnement
+1. Les formules et leur prix. Votre société choisit l'une des quatre formules, Simple, Essentielle, Étendue ou Complète, à 13, 25, 45 ou 79 € HT par mois, chacune avec 1 établissement, ses comptes et 20 factures par mois compris, et ses options : 20 € HT par établissement en plus, 5 € HT par compte en plus, des factures en plus par dizaines, à 0,20 € HT la facture ; chaque facture au-delà du nombre choisi coûte 0,30 € HT, comptée à la fin du mois. Les prix s'entendent hors taxes : PILIQI ne s'adresse qu'aux professionnels. Le prix en vigueur est sur la page « Abonnements ».
+2. Le début, la durée et le paiement à l'année. Rien n'est facturé avant la validation de votre société. L'abonnement commence le jour de la validation et dure sans terme fixé. Payé chaque mois, il se résilie à tout moment. Payé à l'année, il coûte 15 % de moins sur chaque ligne, se paie d'avance pour douze mois, n'est jamais remboursé et se renouvelle de lui-même, sauf si vous revenez au mois ou résiliez avant la fin de l'année payée ; nous vous le rappelons un mois au moins avant. Vous montez de formule ou prenez plus le jour même ; vous baissez le 1er du mois suivant, ou, à l'année, à la fin de l'année payée.
+3. Les jours comptés. Votre formule et vos options comptent chaque jour où votre société n'est ni suspendue ni résiliée ; chaque établissement en plus compte pour les jours où il est ouvert, au calendrier de son territoire : un établissement fermé n'est plus compté dès le lendemain de sa fermeture ; rouvert, il l'est de nouveau dès le jour de sa réouverture.
+4. La facture et le paiement. Chaque mois, le 1er, nous vous adressons, par notre plateforme agréée, la facture du mois écoulé ; à l'année, la facture de l'année part le premier jour de l'année payée, et une facture part le 1er du mois pour les factures faites le mois écoulé au-delà du nombre de l'année. Chaque facture vaut notification du prélèvement : elle est prélevée ou débitée sur votre carte le 15. Vous pouvez aussi la régler par virement. Après un prélèvement rejeté, nous ne prélevons pas de nouveau d'office : vous réglez par carte ou par virement ; une carte refusée est présentée de nouveau sept jours après l'échéance.
+5. Le retard et la suspension. Une facture non payée le 15 porte des pénalités de trois fois le taux d'intérêt légal et l'indemnité forfaitaire de 40 € pour frais de recouvrement. Après deux rappels et une mise en demeure restée sans effet, votre société est suspendue le trentième jour après l'échéance : ses établissements passent en lecture seule, vos clôtures de caisse, votre e-reporting, la réception de vos factures et vos téléchargements restent possibles, votre déclaration de TVA se faisant alors hors de PILIQI, et tout reprend dès le paiement confirmé.
+6. Votre résiliation. Payé chaque mois, vous résiliez à tout moment, en ligne, sans frais ni préavis, à la fin du jour que vous choisissez ; payé à l'année, la résiliation prend effet à la fin de l'année payée, ou plus tôt, au jour que vous choisissez, sans remboursement des jours qui restent. Vos données restent consultables et téléchargeables ; leur export complet vous est livré dans les 30 jours.
+7. Notre résiliation. Après trois mois de suspension pour impayé et une mise en demeure, nous pouvons résoudre l'abonnement. Sans manquement de votre part, nous ne mettons fin à votre abonnement qu'avec un préavis écrit de six mois.
+8. Le changement de prix. Un nouveau prix vous est annoncé par e-mail trois mois avant son entrée en vigueur ; jusque-là, vous pouvez résilier sans frais. Pendant les douze mois qui suivent la validation de votre société, chaque formule et chaque option gardent le prix du jour de la validation ; une année payée garde son prix jusqu'à sa fin.
+9. Après la fin de l'abonnement. La réception des factures électroniques reste obligatoire pour votre société : jusqu'à ce que vous ayez désigné une autre plateforme agréée, et au plus un an, nous continuons de recevoir vos factures, que vous lisez dans PILIQI. Nous gardons nos propres factures dix ans.
+10. Vos mentions. Vous répondez des mentions de vos documents (identité, assurance, conditions de vente) ; PILIQI vous rappelle celles que la loi exige, sans se substituer à vous. [Limitation de la responsabilité de l'éditeur : à écrire par l'éditeur.]
+Les versions
+Une nouvelle version de ces conditions est présentée au propriétaire à sa connexion ; tant qu'il ne l'a pas acceptée, la version précédente s'applique. [ce que devient un refus : à écrire par l'éditeur]
+Version du 03/12/2027 En vigueur Remplace la version du 01/09/2027
+PDF
+Version du 01/09/2027 Remplacée le 03/12/2027 Acceptée par Maison Ferrand le 12/10/2027
+PDF
+Version du 15/03/2027 Remplacée le 01/09/2027
+PDF
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide
+Aperçu du PDF
+Conditions générales d'utilisation · version du 03/12/2027
+PILIQI
+Conditions générales d'utilisation
+Version du 03/12/2027
+En vigueur · remplace la version du 01/09/2027
+Les étapes du contrat
+vous choisissez le type d'activité de la société, saisissez son SIREN, votre adresse e-mail et votre mot de passe, et acceptez ces conditions ;
+un lien, valable 24 heures, arrive à votre adresse ;
+sur la page de ce lien, vous choisissez vos établissements, puis revoyez chaque donnée sur un récapitulatif où vous pouvez la corriger ;
+vous confirmez : la société est créée, un e-mail en accuse réception, et un courrier recommandé part à son représentant légal, à l'adresse officielle du siège ;
+la saisie du code de ce courrier, valable 30 jours, valide la société.
+Les comptes de l'équipe
+Chaque personne a son propre compte et garde son mot de passe pour elle. Le premier mot de passe d'un compte créé par la société est son identifiant, remis en main propre : il ne sert que depuis un poste reconnu de l'établissement, jusqu'à ce que la personne choisisse le sien. L'expert-comptable de la société choisit le sien par un lien envoyé à son adresse professionnelle.
+Les données
+Pour les données de l'activité de votre société, PILIQI agit pour elle, en sous-traitant : [clauses de l'article 28, § 3, du RGPD] .
+L'abonnement
+1. Les formules et leur prix. Votre société choisit l'une des quatre formules, Simple, Essentielle, Étendue ou Complète, à 13, 25, 45 ou 79 € HT par mois, chacune avec 1 établissement, ses comptes et 20 factures par mois compris, et ses options : 20 € HT par établissement en plus, 5 € HT par compte en plus, des factures en plus par dizaines, à 0,20 € HT la facture ; chaque facture au-delà du nombre choisi coûte 0,30 € HT, comptée à la fin du mois. Les prix s'entendent hors taxes : PILIQI ne s'adresse qu'aux professionnels. Le prix en vigueur est sur la page « Abonnements ».
+2. Le début, la durée et le paiement à l'année. Rien n'est facturé avant la validation de votre société. L'abonnement commence le jour de la validation et dure sans terme fixé. Payé chaque mois, il se résilie à tout moment. Payé à l'année, il coûte 15 % de moins sur chaque ligne, se paie d'avance pour douze mois, n'est jamais remboursé et se renouvelle de lui-même, sauf si vous revenez au mois ou résiliez avant la fin de l'année payée ; nous vous le rappelons un mois au moins avant. Vous montez de formule ou prenez plus le jour même ; vous baissez le 1er du mois suivant, ou, à l'année, à la fin de l'année payée.
+Conditions générales d'utilisation de PILIQI · version du 03/12/2027 Page 1 sur 4
+Fermer Télécharger le PDF

@@ -1,0 +1,87 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Ajout · E8.3 · Un meublé de tourisme : le numéro de déclaration M5600417 se saisit sur la section « Séjour » et s'imprime sur la facture et sur l'état ; trois nuits de 110,00 € TTC, trois personnes dont un mineur, taxe de 11,04 € (5 % de 100,00 € ÷ 3 = 1,67 € et 0,17 € de départementale, 1,84 € par personne taxée et par nuit).
+D3 · cahier 4, R76 · meublé de tourisme et chambre d'hôtes : le numéro de déclaration du meublé s'imprime sur le document et sur l'état, son absence avertit sans refuser ; la nuitée porte la taxe de séjour comme toute nuitée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Mme Sophie Le Goff
+Échéance
+Total HT 300,00 € · TVA 30,00 € · Taxe de séjour 11,04 € (hors TVA) · Total TTC à payer 341,04 €
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP Nuitée · Meublé Les Remparts] NUIT-REMP
+Quantité * [CHAMP 3]
+PU HT [CHAMP 100.00]
+PU TTC * [CHAMP 110.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Taxe de séjour
+Ligne calculée [CHAMP Taxe de séjour · hors TVA]
+Montant [CHAMP 11,04 €]
+Ajouter un produit
+Ajouter un service
+Ajouter une nuitée
+Totaux
+Total HT 300,00 € · TVA 30,00 € · Total TTC 330,00 €
+Séjour
+Hébergement
+Meublé Les Remparts
+Personnes [CHAMP 3]
+Arrivée [CHAMP 03/12/2027]
+Départ [CHAMP 06/12/2027]
+Exonérés et non assujettis [CHAMP 1 mineur]
+Numéro de déclaration du meublé [CHAMP M5600417] Il s'imprime sur la facture et sur l'état de la taxe de séjour.
+Créer
+Créer & Ajouter un autre
+Annuler

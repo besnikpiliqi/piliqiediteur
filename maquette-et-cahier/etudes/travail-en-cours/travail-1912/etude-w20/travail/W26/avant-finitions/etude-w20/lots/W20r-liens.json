@@ -1,0 +1,39 @@
+[
+ {
+  "page": "E4.3-fiche-client-professionnel-menu",
+  "libelle": "Noter une demande",
+  "cible": "21:E21.4-fiche-client-noter-une-demande"
+ },
+ {
+  "page": "E4.3-fiche-client-professionnel-menu",
+  "libelle": "Limiter l’utilisation",
+  "cible": "21:E21.4-fiche-client-limiter-l-utilisation"
+ },
+ {
+  "page": "E4.3-fiche-client-professionnel-menu",
+  "libelle": "Archiver",
+  "cible": "04:E4.3-fiche-client-archivee"
+ },
+ {
+  "page": "E4.3-fiche-client-professionnel-menu",
+  "libelle": "Autres actions",
+  "cible": "depart"
+ },
+ {
+  "page": "E4.3-fiche-client-professionnel-menu",
+  "libelle": "",
+  "note": "fond de la page (clic hors du menu)",
+  "cible": "depart"
+ },
+ {
+  "page": "E4.3-fiche-client-professionnel-menu",
+  "libelle": "",
+  "note": "touche Échap",
+  "cible": "depart"
+ },
+ {
+  "page": "R13.1-accueil-proprietaire-etapes-depliees",
+  "libelle": "Masquer",
+  "cible": "depart"
+ }
+]

@@ -1,0 +1,33 @@
+taux 85 option a : TVA au-dessus de la contenue dans 49770 totaux sur 100 000, au plus 0.4977 c
+taux 85 option e : TVA au-dessus de la contenue dans 53917 totaux sur 100 000, au plus 0.5392 c
+taux 200 option a : TVA au-dessus de la contenue dans 33334 totaux sur 100 000, au plus 0.3333 c
+taux 200 option e : TVA au-dessus de la contenue dans 33334 totaux sur 100 000, au plus 0.3333 c
+taux 210 option a : TVA au-dessus de la contenue dans 45455 totaux sur 100 000, au plus 0.4545 c
+taux 210 option e : TVA au-dessus de la contenue dans 54546 totaux sur 100 000, au plus 0.5455 c
+taux 90 option a : TVA au-dessus de la contenue dans 49542 totaux sur 100 000, au plus 0.4954 c
+taux 90 option e : TVA au-dessus de la contenue dans 54129 totaux sur 100 000, au plus 0.5413 c
+taux 200 option a : 243655 avoirs, non arrondie dépassée 0 (0.000 %), dont une ligne 0/78505 ; arrondie dépassée 0 ; pire par ligne 1.0000 c ; exemple None
+taux 200 option e : 243655 avoirs, non arrondie dépassée 0 (0.000 %), dont une ligne 0/78505 ; arrondie dépassée 0 ; pire par ligne 1.0000 c ; exemple None
+taux 85 option a : 243655 avoirs, non arrondie dépassée 106 (0.044 %), dont une ligne 106/78505 ; arrondie dépassée 0 ; pire par ligne 1.0650 c ; exemple (7, 19, 12, 0, 1020)
+taux 85 option e : 243655 avoirs, non arrondie dépassée 136 (0.056 %), dont une ligne 136/78505 ; arrondie dépassée 0 ; pire par ligne 1.0650 c ; exemple (32, 44, 12, 0, 1020)
+taux 210 option a : 243655 avoirs, non arrondie dépassée 899 (0.369 %), dont une ligne 899/78505 ; arrondie dépassée 0 ; pire par ligne 1.1600 c ; exemple (15, 20, 5, 0, 1050)
+taux 210 option e : 243655 avoirs, non arrondie dépassée 897 (0.368 %), dont une ligne 897/78505 ; arrondie dépassée 0 ; pire par ligne 1.1600 c ; exemple (14, 19, 5, 0, 1050)
+taux 90 option a : 243655 avoirs, non arrondie dépassée 126 (0.052 %), dont une ligne 126/78505 ; arrondie dépassée 0 ; pire par ligne 1.0800 c ; exemple (6, 19, 11, 2, 1010)
+taux 90 option e : 243655 avoirs, non arrondie dépassée 120 (0.049 %), dont une ligne 120/78505 ; arrondie dépassée 0 ; pire par ligne 1.0800 c ; exemple (41, 54, 11, 2, 1010)
+taux 100 option a : 243655 avoirs, non arrondie dépassée 0 (0.000 %), dont une ligne 0/78505 ; arrondie dépassée 0 ; pire par ligne 1.0000 c ; exemple None
+taux 100 option e : 243655 avoirs, non arrondie dépassée 0 (0.000 %), dont une ligne 0/78505 ; arrondie dépassée 0 ; pire par ligne 1.0000 c ; exemple None
+taux 200 option a : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 15050 (33.3 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.8000 c
+taux 200 option e : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 15050 (33.3 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.8000 c
+taux 85 option a : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 12484 (27.7 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.7850 c
+taux 85 option e : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 12472 (27.6 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.7850 c
+taux 0 option a : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 0 (0.0 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.0000 c
+taux 0 option e : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 0 (0.0 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.0000 c
+taux 210 option a : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 8209 (18.2 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.9900 c
+taux 210 option e : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 8181 (18.1 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.9900 c
+taux 90 option a : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 8284 (18.3 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.8900 c
+taux 90 option e : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 8271 (18.3 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.8900 c
+taux 100 option a : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 0 (0.0 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.0000 c
+taux 100 option e : 45150 avoirs d'une commission ; TVA différente de arrondi(HT x t) 0 (0.0 %) ; arrondie dépassée 0 ; non arrondie dépassée 0 ; pire 0.0000 c
+taux 85 plus petit exemple option e (cumul avant, cumul après, montant, HT, TVA, écart c) : (6, 18, 12, 12, 0, 1.02)
+taux 200 plus petit exemple option e (cumul avant, cumul après, montant, HT, TVA, écart c) : None
+taux 210 plus petit exemple option e (cumul avant, cumul après, montant, HT, TVA, écart c) : (3, 8, 5, 5, 0, 1.05)

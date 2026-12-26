@@ -1,0 +1,761 @@
+{
+ "partie": "etablissement/commandes-aux-fournisseurs",
+ "ecrans": [
+  {
+   "code": "N5.11",
+   "galerie": "N5.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.11-commandes-refus-vendeur.html",
+     "titre": "Commandes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.11-commandes-vide.html",
+     "titre": "Commandes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.11-commandes.html",
+     "titre": "Commandes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Commandes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro",
+       "Fournisseur",
+       "Date",
+       "Lignes",
+       "État"
+      ],
+      "exemple": [
+       "BC-MTR-2027-000001",
+       "Caisse Pro Solutions",
+       "03/12/2027",
+       "1 ligne",
+       "Envoyée",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Aucune commandeNouvelle commande"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/N5.11-commandes-refus-vendeur.html"
+    },
+    {
+     "libelle": "Nouvelle commande",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-05/N5.11-commandes-refus-vendeur.html"
+    },
+    {
+     "libelle": "Nouvelle commande",
+     "sorte": "mène à",
+     "cible": "N5.12 · Nouvelle commande",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.11-commandes-vide.html"
+    },
+    {
+     "libelle": "Voir BC-MTR-2027-000001",
+     "sorte": "mène à",
+     "cible": "N5.14 · Commande BC-MTR-2027-000001",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.11-commandes.html"
+    }
+   ]
+  },
+  {
+   "code": "N5.12",
+   "galerie": "N5.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.12-nouvelle-commande-refus-sans-fournisseur.html",
+     "titre": "Nouvelle commande",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.12-nouvelle-commande-vide.html",
+     "titre": "Nouvelle commande",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.12-nouvelle-commande.html",
+     "titre": "Nouvelle commande",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouvelle commande",
+     "Commande au fournisseur",
+     "Produits commandés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "PU HT indicatif",
+       "Retirer"
+      ],
+      "exemple": [
+       "Aucune ligne pour le moment."
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Fournisseur*",
+      "type": "select",
+      "nom": "four",
+      "choix": [
+       "Choisir",
+       "Distrimobile France",
+       "Accessoires Pro Distribution",
+       "Mobilteile Großhandel GmbH",
+       "Reconditionneur Atlantique",
+       "SCI Oberkampf",
+       "Foncière de l’Est",
+       "SCI du Château",
+       "Énergie Locale",
+       "Télécom Pro",
+       "Caisse Pro Solutions",
+       "Assurance Commerce Plus"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Ajouter un produit",
+      "type": "select",
+      "choix": [
+       "Choisir",
+       "SD-128 · Carte microSD 128 Go"
+      ]
+     },
+     {
+      "libelle": "Quantité",
+      "type": "input"
+     },
+     {
+      "libelle": "PU HT indicatif",
+      "type": "input"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N5.13",
+   "galerie": "N5.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html",
+     "titre": "Proposer depuis le stock bas",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.13-proposer-depuis-le-stock-bas-vide.html",
+     "titre": "Proposer depuis le stock bas",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.13-proposer-depuis-le-stock-bas.html",
+     "titre": "Proposer depuis le stock bas",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouvelle commande",
+     "Commande au fournisseur",
+     "Produits commandés"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "PU HT indicatif",
+       "Retirer"
+      ],
+      "exemple": [
+       "Aucune ligne pour le moment."
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Fournisseur*",
+      "type": "select",
+      "nom": "four",
+      "choix": [
+       "Choisir",
+       "Distrimobile France",
+       "Accessoires Pro Distribution",
+       "Mobilteile Großhandel GmbH",
+       "Reconditionneur Atlantique",
+       "SCI Oberkampf",
+       "Foncière de l’Est",
+       "SCI du Château",
+       "Énergie Locale",
+       "Télécom Pro",
+       "Caisse Pro Solutions",
+       "Assurance Commerce Plus"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Ajouter un produit",
+      "type": "select",
+      "choix": [
+       "Choisir",
+       "SD-128 · Carte microSD 128 Go"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Proposer depuis le stock bas",
+     "intitules": [
+      "Proposer depuis le stock bas"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "SD-128 · Carte microSD 128 GoVentes des 28 jours 26 · Seuil 3 · Stock 1 · Commandé 0 · Proposé 28",
+       "type": "checkbox",
+       "nom": "sb1"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html"
+    },
+    {
+     "libelle": "Proposer depuis le stock bas",
+     "sorte": "affiche",
+     "cible": "N5.13 · Proposer depuis le stock bas",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-05/N5.13-proposer-depuis-le-stock-bas-vide.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N5.1 · Pack protection iPhone 15 (coque + verre posé)",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html"
+    },
+    {
+     "libelle": "Enregistrer le brouillon",
+     "sorte": "mène à",
+     "cible": "N5.2 · Nouvel inventaire d’ouverture",
+     "partie_cible": "etablissement/inventaire-d-ouverture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html"
+    },
+    {
+     "libelle": "Envoyer la commande",
+     "sorte": "mène à",
+     "cible": "N5.14 · Brouillon de commande",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.13-proposer-depuis-le-stock-bas-formule-legere.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N5.12 · Nouvelle commande",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-05/N5.13-proposer-depuis-le-stock-bas.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N5.12 · Nouvelle commande",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-05/N5.13-proposer-depuis-le-stock-bas-vide.html"
+    },
+    {
+     "libelle": "Ajouter à la commande",
+     "sorte": "mène à",
+     "cible": "E5.5 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.13-proposer-depuis-le-stock-bas.html"
+    }
+   ]
+  },
+  {
+   "code": "N5.14",
+   "galerie": "N5.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.14-commande-brouillon.html",
+     "titre": "Brouillon de commande",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.14-commande-refus-annuler.html",
+     "titre": "Commande BC-MTR-2027-000001",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.14-commande.html",
+     "titre": "Commande BC-MTR-2027-000001",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Brouillon de commande",
+     "Commande au fournisseur",
+     "Produits commandés",
+     "Commande BC-MTR-2027-000001"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Produit",
+       "Quantité",
+       "PU HT indicatif"
+      ],
+      "exemple": [
+       "SD-128",
+       "Carte microSD 128 Go",
+       "28",
+       "—"
+      ]
+     },
+     {
+      "colonnes": [
+       "Référence",
+       "Produit",
+       "Quantité",
+       "PU HT indicatif",
+       "Réception"
+      ],
+      "exemple": [
+       "SD-128",
+       "Carte microSD 128 Go",
+       "28",
+       "—",
+       "Reçu 12 sur 28"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "Donné à l’envoi : BC-MTR-2027-000001"
+     ],
+     [
+      "Statut",
+      "Brouillon"
+     ],
+     [
+      "Fournisseur",
+      "Caisse Pro Solutions"
+     ],
+     [
+      "Adresse d’envoi",
+      "factures@caisseprosolut.example"
+     ],
+     [
+      "Préparée par",
+      "H. Perrin"
+     ],
+     [
+      "Envoi",
+      "Envoyée le 03/12/2027 à 16:05 à factures@caisseprosolut.example"
+     ],
+     [
+      "PDF",
+      "Gardé dix ans"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/N5.14-commande-brouillon.html"
+    },
+    {
+     "libelle": "Annuler la commande",
+     "sorte": "affiche",
+     "cible": "N5.14 · Commande BC-MTR-2027-000001",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-05/N5.14-commande-refus-annuler.html"
+    },
+    {
+     "libelle": "Annuler la commande",
+     "sorte": "mène à",
+     "cible": "N5.1 · Pack protection iPhone 15 (coque + verre posé)",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.14-commande.html"
+    },
+    {
+     "libelle": "Envoyer la commande",
+     "sorte": "mène à",
+     "cible": "N5.12 · Nouvelle commande",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.14-commande-brouillon.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E5.3 · Modifier Carte microSD 128 Go",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.14-commande-brouillon.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "E5.12 · Télécharger les documents · PDF de l’état du stock",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.14-commande-refus-annuler.html"
+    }
+   ]
+  },
+  {
+   "code": "N5.15",
+   "galerie": "N5.15",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html",
+     "titre": "Reprendre une commande",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.15-reprendre-une-commande-vide.html",
+     "titre": "Reprendre une commande",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/N5.15-reprendre-une-commande.html",
+     "titre": "Reprendre une commande",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Nouvelle facture d’achat",
+     "Facture du fournisseur",
+     "Produits reçus",
+     "TVA par taux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Produit",
+       "Quantité",
+       "PU HT",
+       "TVA",
+       "Total HT",
+       "Retirer"
+      ],
+      "exemple": [
+       "Aucune ligne pour le moment."
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Base HT proposée",
+       "Base HT de la facture",
+       "TVA proposée",
+       "TVA de la facture"
+      ],
+      "exemple": [
+       "Aucune ligne pour le moment."
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Fournisseur*",
+      "type": "select",
+      "nom": "four",
+      "choix": [
+       "Choisir",
+       "Distrimobile France",
+       "Accessoires Pro Distribution",
+       "Mobilteile Großhandel GmbH",
+       "Reconditionneur Atlantique",
+       "SCI Oberkampf",
+       "Foncière de l’Est",
+       "SCI du Château",
+       "Énergie Locale",
+       "Télécom Pro",
+       "Caisse Pro Solutions",
+       "Assurance Commerce Plus"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "N° de facture du fournisseur*",
+      "type": "text",
+      "nom": "numF",
+      "obligatoire": true
+     },
+     {
+      "libelle": "N° du bon de commande",
+      "type": "text",
+      "nom": "numBC"
+     },
+     {
+      "libelle": "Date de la facture du fournisseur*",
+      "type": "text",
+      "nom": "date",
+      "obligatoire": true
+     },
+     {
+      "libelle": "ÉchéanceLa date d’échéance écrite sur la facture du fournisseur, s’il en a une.",
+      "type": "text",
+      "nom": "echeance"
+     },
+     {
+      "libelle": "Escompte obtenu€HT, s’il figure sur la facture.",
+      "type": "text",
+      "nom": "esc"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "Glissez-déposez vos fichiers ou Parcourir",
+      "type": "file",
+      "nom": "piece"
+     },
+     {
+      "libelle": "Ajouter un produit",
+      "type": "select",
+      "choix": [
+       "Choisir",
+       "COQ-IP15 · Coque silicone iPhone 15",
+       "VTR-IP15 · Verre trempé iPhone 15",
+       "CHG-USBC20 · Chargeur USB-C 20 W",
+       "CAB-USBC1 · Câble USB-C 1 m",
+       "ECO-BT · Écouteurs Bluetooth",
+       "BAT-EXT10 · Batterie externe 10 000 mAh",
+       "SMS-A15 · Smartphone Galaxy A15 128 Go",
+       "SMS-RN13 · Smartphone Redmi Note 13",
+       "SUP-VOIT · Support voiture magnétique",
+       "SD-128 · Carte microSD 128 Go"
+      ]
+     },
+     {
+      "libelle": "Description du lot",
+      "type": "text",
+      "nom": "lotnom"
+     },
+     {
+      "libelle": "Total du lot hors TVA€",
+      "type": "text",
+      "nom": "lottot"
+     },
+     {
+      "libelle": "TVA sur sa facture",
+      "type": "select",
+      "nom": "lottva",
+      "choix": [
+       "Pas de TVA (régime de la marge)",
+       "TVA facturée"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Reprendre une commande",
+     "intitules": [
+      "Reprendre une commande",
+      "Commandes envoyées à Caisse Pro Solutions, avec des lignes non reçues"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "BC-MTR-2027-000001Envoyée le 03/12/2027 · 1 ligne non reçue : SD-128 · 28",
+       "type": "radio",
+       "nom": "cmd"
+      },
+      {
+       "libelle": "Quantité reçue de SD-128",
+       "type": "text",
+       "nom": "r-qte"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "En savoir plus : le lot d’occasion",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "Reprendre une commande",
+     "sorte": "affiche",
+     "cible": "N5.15 · Reprendre une commande",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "Ajouter le lot",
+     "sorte": "mène à",
+     "cible": "E5.5 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N5.1 · Pack protection iPhone 15 (coque + verre posé)",
+     "partie_cible": "etablissement/produits",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E5.5 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "Factures d’achat",
+     "sorte": "mène à",
+     "cible": "N5.4 · Factures d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "Reprendre la commande",
+     "sorte": "affiche",
+     "cible": "N5.15 · Reprendre une commande",
+     "partie_cible": "etablissement/commandes-aux-fournisseurs",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E5.5 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E5.5 · Nouvelle facture d’achat",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-05/N5.15-reprendre-une-commande-quantite-au-dessus.html"
+    }
+   ]
+  }
+ ]
+}

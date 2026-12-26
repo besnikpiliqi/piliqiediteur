@@ -1,0 +1,43 @@
+Après votre départ : société effacée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Après votre départ · données effacées : page « Après votre départ » après « Effacer maintenant » : la société est effacée, il ne reste que sa ligne et celles de ses établissements, les pièces propres de PILIQI et l'attestation de départ annoncée par e-mail (donnees-personnelles.md l. 49, l. 50 et l. 51).
+Ajout · effacée, la société garde sa ligne et celles de ses établissements, vidées de tout sauf le SIREN, les SIRET, les codes d'établissement et les dates d'inscription, de résiliation et d'effacement (donnees-personnelles.md l. 49).
+Ajout · « Effacer maintenant » n'efface jamais les factures et avoirs de PILIQI, leurs paiements, leurs relances, l'abonnement ni ses suspensions, que l'éditeur garde dix ans (donnees-personnelles.md l. 50).
+Ajout · un compte ne se supprime jamais : il se vide comme sa société, son nom remplacé par « Compte effacé » (donnees-personnelles.md l. 51).
+Ajout · l'attestation de départ se télécharge depuis l'e-mail qui l'annonce, par un lien valable 30 jours (donnees-personnelles.md l. 49).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+CE Compte effacé Société effacée
+SE SOCIÉTÉ EFFACÉE SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Après votre départ
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Après votre départ
+SIREN 006 679 310
+Effacée. Les données de l'activité de la société ont été effacées le 03/12/2027, sur votre instruction écrite.
+Ce qui reste
+La ligne de la société et celles de ses établissements, vidées de tout sauf le SIREN, les SIRET, les codes d'établissement et les dates d'inscription, de résiliation (15/11/2027) et d'effacement (03/12/2027) : aucun numéro ne sera redonné.
+Les pièces propres de PILIQI : ses factures et avoirs, leurs paiements et leurs relances, l'abonnement et ses suspensions, que l'éditeur garde dix ans.
+Les comptes de la société gardent leur ligne, sous le nom « Compte effacé ».
+Attestation de départ
+Annoncée par e-mail · l'attestation de départ se télécharge depuis cet e-mail, par un lien valable 30 jours.

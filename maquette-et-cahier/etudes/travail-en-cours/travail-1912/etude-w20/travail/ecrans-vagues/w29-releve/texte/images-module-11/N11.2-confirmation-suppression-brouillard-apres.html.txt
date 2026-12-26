@@ -1,0 +1,59 @@
+Brouillard supprimé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Écritures · brouillard supprimé : la liste des brouillards de novembre après « Supprimer le brouillard » : BRO-2027-011 n'y est plus, l'alerte dit « 2 brouillards » (comptabilite.md l. 27).
+Ajout · le brouillard supprimé quitte la liste ; la suppression est inscrite au journal d'audit de la société (comptabilite.md l. 27).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Écritures
+Saisir une écriture
+Le brouillard BRO-2027-011 est supprimé.
+2 brouillards en novembre : validez-les ou supprimez-les avant de figer le mois.
+Brouillards de novembre
+Brouillard
+Pièce
+Date
+Libellé
+Débit
+Crédit
+Gestes
+BRO-2027-012
+29/11/2027
+Reclassement des frais postaux de novembre Journal OD
+81,20
+81,20
+Valider
+Modifier
+Supprimer
+BRO-2027-013
+30/11/2027
+Écart de caisse de Montreuil du 27/11 Journal OD · Montreuil · Croix-de-Chavaux
+12,40
+12,40
+Valider
+Modifier
+Supprimer
+Un brouillard n'entre ni dans un état ni dans le FEC : il se valide pour devenir une écriture numérotée.

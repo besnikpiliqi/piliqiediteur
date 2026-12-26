@@ -1,0 +1,1322 @@
+Partie 7 · images
+Partie 7 · devis, e-mails, preuves d'exonération, détaxe et ventes dans l'Union
+149 écrans, chacun en mode clair et sombre, à 1 280 px et à 390 px (596 images, au facteur 2, plus 34 images de départ) : 87 écrans nouveaux, 46 ajouts aux écrans existants et 16 corrections proposées. Données fictives, ancrées au 03/12/2027. Chaque écran s'ouvre aussi en page HTML autonome ; les choix par défaut pour les questions ouvertes (Q7.1 à Q7.9), les images de départ et les textes proposés sont dans LISEZMOI.md .
+Écrans nouveaux
+N7.1 · Page du lien d'un devis
+N7.2 · Envois
+N7.3 · Modèles et aperçus des e-mails
+N7.4 · Preuves d'une vente exonérée
+N7.5 · Preuves et visas à suivre
+N7.6 · Détaxe : bordereau et visa
+N7.7 · Régulariser une vente exonérée
+N7.8 · Ventes à distance dans l'Union
+N7.9 · Ventes dans l'Union
+N7.14 · Vente à distance au taux du pays du client
+N7.15 · Guichet unique (OSS)
+Ajouts aux écrans existants
+E7.1 · Devis (liste)
+E7.2 · Fiche d'un devis
+E7.3 · Créer Devis
+E7.4 · Factures et devis (réglages)
+E7.5 · Relances (réglages)
+E7.6 · Fiche d'une facture
+E7.7 · Fiche d'un avoir
+E7.8 · Créer Facture
+E7.9 · Autres écrans
+Corrections proposées
+F7.1 · F7.1
+F7.2 · F7.2
+F7.3 · F7.3
+F7.4 · F7.4
+F7.5 · F7.5
+F7.6 · F7.6
+F7.7 · F7.7
+F7.8 · F7.8
+F7.9 · F7.9
+F7.10 · F7.10
+Écrans nouveaux
+Écrans de la partie 7 qui n'existent pas dans la maquette (N7.1 à N7.9), dessinés dans le style des modules 1 à 3 ; N7.10 et N7.11 ne sont pas dessinés (choix b de Q7.3 et Q7.6). Une page dont la bande commence par « Cn · décision de l'éditeur du … » applique cette décision.
+N7.1 · Page du lien d'un devis — La page publique du client : lire le devis, répondre en deux temps, accepter, refuser, se rétracter, et chaque lien qui ne vaut plus.
+Page du lien d'un devis · premier temps, client particulier
+Nouveau N7.1-lien-devis-particulier
+Ce que le client voit en ouvrant le lien reçu par e-mail : l'identité de l'établissement qui envoie, le devis en entier, son droit de rétractation et son formulaire type, « Comment ça marche », puis sa réponse en deux temps (« Vérifier ma réponse », « Refuser le devis »). Aucun PDF avant la réponse. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · réponse incomplète
+Nouveau N7.1-lien-devis-reponse-incomplete
+Le nom manque et « Bon pour accord » n'est pas coché : les deux erreurs s'écrivent sous leur champ, rien n'est enregistré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · second temps, récapitulatif
+Nouveau N7.1-lien-devis-recapitulatif
+Le second temps : numéro du devis, établissement, total TTC, nom tapé, choix du début de la prestation ; « Modifier ma réponse » ramène au premier temps sans rien enregistrer ; le bouton final dit « Accepter le devis avec obligation de paiement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · devis accepté
+Nouveau N7.1-lien-devis-accepte
+Après l'acceptation, le même lien ne montre que « Devis accepté le … par … » et le PDF du devis signé ; le client y retrouve son droit de rétractation de quatorze jours et le formulaire type. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · e-mail de confirmation en échec
+Nouveau N7.1-lien-devis-email-en-echec
+Le devis est accepté, mais l'e-mail de confirmation n'a pas pu partir : la page le dit et garde le PDF signé à portée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · client professionnel
+Nouveau N7.1-lien-devis-professionnel
+Pour un professionnel : le bouton dit « Accepter le devis », sans droit de rétractation ni demande de commencer avant la fin du délai ; le devis est en hors taxe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · refus enregistré
+Nouveau N7.1-lien-devis-refuse
+Après un refus, la page ne montre plus que « Votre refus est enregistré. » ; un second envoi du formulaire montre la même confirmation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · validité passée
+Nouveau N7.1-lien-devis-expire
+Le devis n'est plus valable : la page le dit, ne propose aucune réponse et renvoie à l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · offre retirée
+Nouveau N7.1-lien-devis-retire
+L'établissement a retiré le lien avant la fin de la validité : le client lit la cause, jamais un refus sans explication. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · remplacé par un envoi plus récent
+Nouveau N7.1-lien-devis-remplace-par-un-envoi
+Un nouvel envoi a rendu ce lien caduc : le client lit « Ce devis a été remplacé par un envoi plus récent. » et se reporte au dernier e-mail. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · lien inconnu
+Nouveau N7.1-lien-devis-inconnu
+Un lien qui ne correspond à aucun devis : « Ce lien n'est pas valable. », et rien d'autre, ni établissement ni société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · société en lecture seule
+Nouveau N7.1-lien-devis-societe-suspendue
+La société est suspendue : le devis ne s'accepte plus en ligne, le client est renvoyé à l'établissement. La rétractation d'un particulier qui a déjà accepté reste ouverte par le lien, même société suspendue : la page le lui dit (C6 ; voir N7.1-retractation-societe-suspendue). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · PDF dès la première visite (C2)
+Nouveau N7.1-pdf-des-la-premiere-visite
+Le devis offre « Télécharger le devis (PDF) » dès la première visite : le PDF tel qu'il a été envoyé, celui dont l'empreinte est gardée ; l'e-mail d'envoi reste sans PDF. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · « Renoncer au contrat ici » (C3)
+Nouveau N7.1-retractation-en-ligne
+Après l'acceptation, le lien reste ouvert pour la seule rétractation et montre « Renoncer au contrat ici » jusqu'à la fin du délai, avec sa date (quatorze jours après le jour de l'acceptation) ; il ne reçoit plus aucune autre réponse. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · formulaire de rétractation (C3)
+Nouveau N7.1-retractation-formulaire
+Le formulaire de la fonctionnalité : nom et prénom (préremplis du nom tapé), le devis figé, l'adresse e-mail de l'accusé de réception, ce qui est dû si la prestation a commencé, « Confirmer la rétractation ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · rétractation, adresse e-mail invalide (C3)
+Nouveau N7.1-retractation-adresse-invalide
+L'adresse de l'accusé de réception est incomplète : l'erreur s'écrit sous le champ, rien n'est enregistré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · rétractation reçue (C3)
+Nouveau N7.1-retractation-recue
+Aussitôt, la rétractation s'enregistre une seule fois : « Rétractation reçue le … à … » et l'accusé de réception, avec le contenu de la déclaration, sa date et son heure ; le devis devient « Rétracté » chez l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · délai de rétractation passé (C3)
+Nouveau N7.1-retractation-delai-passe
+Le délai est fini : la page dit « Le délai de rétractation a pris fin le … » et ne propose plus rien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · devis sans droit de rétractation (C7)
+Nouveau N7.1-retractation-pas-de-droit
+Un devis marqué « Pas de droit de rétractation » (réparation urgente demandée par le client) : la page et le PDF impriment « Vous n'avez pas de droit de rétractation pour ce devis (code de la consommation, L. 221-28, 8°) » et n'offrent pas la fonctionnalité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page du lien d'un devis · société suspendue, rétractation ouverte (C6)
+Nouveau N7.1-retractation-societe-suspendue
+Société suspendue : « Ce devis ne peut plus être accepté en ligne. Contactez l'établissement. », mais la rétractation reste ouverte jusqu'à la fin de son délai et son accusé de réception part ; aucun autre e-mail ne part. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.2 · Envois — La liste des e-mails partis de l'établissement, avec l'état de remise, les filtres, la liste vide, le plafond et la lecture seule.
+Envois
+Nouveau N7.2-envois
+La liste des e-mails partis de l'établissement : date et heure, document, nature (« Envoi », « Rappel », « Relance 1 », « Confirmation d'acceptation »), destinataire, état de remise, membre ; « Renvoyer » sur un envoi refusé ou en échec ; « Voir le PDF envoyé ». Aucune mesure d'ouverture : l'état ne vient que des avis du fournisseur d'e-mails. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Aperçu du PDF d'un avoir
+Nouveau N7.2-apercu-pdf-avoir
+Envois · aperçu du PDF d'un avoir : le PDF de l'avoir AV-MTR-2027-000038 tel qu'il est parti, lu dans une fenêtre : en-tête de l'établissement, client, document rectifié, lignes et totaux, pied de mentions Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Envois · filtre « En échec » et « Refusés »
+Nouveau N7.2-envois-en-echec
+Le filtre « En échec » : les envois à reprendre, chacun avec sa cause en clair et « Renvoyer » (nouvel envoi, nouveau jeton). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Envois · aucun envoi
+Nouveau N7.2-envois-vide
+Un établissement qui n'a encore rien envoyé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Envois · plafond d'e-mails de l'heure atteint
+Nouveau N7.2-envois-plafond-atteint
+Le plafond de 200 e-mails par heure pour l'établissement (60 par membre) est atteint : les envois restants attendent l'heure suivante, la page le dit avec l'heure du départ. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Envois · société en lecture seule
+Nouveau N7.2-envois-lecture-seule
+Une société suspendue : la liste se lit, mais « Renvoyer » est grisé ; seule la confirmation d'acceptation et l'accusé de rétractation d'un devis déjà accepté partent encore. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.3 · Modèles et aperçus des e-mails — L'envoi d'un devis, le rappel, la confirmation d'acceptation, l'envoi d'une facture et d'un avoir, les relances.
+E-mail · envoi d'un devis (aperçu)
+Nouveau N7.3-modele-envoi-d-un-devis
+Le modèle de l'e-mail d'envoi d'un devis : le lien, la validité, aucun PDF joint, l'identité de l'établissement, la phrase de la politique de confidentialité, aucun pixel ni lien de suivi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail · rappel d'un devis (aperçu)
+Nouveau N7.3-modele-rappel-d-un-devis
+Le rappel d'un devis sans réponse, envoyé à la main avec « Rappeler au client » : le même lien, que le rappel ne change pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail · confirmation d'acceptation d'un devis (aperçu)
+Nouveau N7.3-modele-confirmation-d-acceptation
+Le message qui part seul après l'acceptation en ligne : le PDF du devis signé, le droit de rétractation de quatorze jours avec la date de sa fin, le formulaire type. Il ne contient pas « Renoncer au contrat ici ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail · envoi d'une facture, premier envoi (aperçu)
+Nouveau N7.3-modele-envoi-d-une-facture
+Le premier e-mail de facture à un client dit qu'il reçoit ses factures par e-mail et qu'il peut les demander sur papier ; le PDF est joint. Un devis et un reçu partent toujours, une facture jamais à un client qui la préfère sur papier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail · envoi d'un avoir (aperçu)
+Nouveau N7.3-modele-envoi-d-un-avoir
+L'e-mail d'un avoir au client : le PDF joint, la même phrase « sur papier » au premier envoi, le montant du crédit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail · relance après un chèque rejeté (aperçu)
+Nouveau N7.3-modele-relance-cheque-rejete
+La relance d'une facture dont un chèque a été contre-passé pour le motif « Chèque impayé » : « Votre chèque n° … a été rejeté le … : le montant reste dû ». Pour un client professionnel, elle ajoute les pénalités et l'indemnité forfaitaire de 40 € ; elle part sans PDF si le client préfère le papier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail · relance à un particulier (aperçu)
+Nouveau N7.3-modele-relance-particulier
+La relance à un particulier ne parle jamais de pénalités de retard ni de l'indemnité forfaitaire de 40 €. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.4 · Preuves d'une vente exonérée — La section « Preuves de l'opération » d'une facture, « Noter une preuve », l'annulation d'une preuve et le modèle de déclaration de l'acquéreur.
+Fiche d'une facture · preuves d'une livraison intracommunautaire incomplète
+Nouveau N7.4-preuves-intracommunautaire-incomplete
+La section « Preuves de l'opération » : la puce « Incomplète », ce qui manque en clair, la déclaration de l'acquéreur attendue au plus tard le 10 du mois suivant, les preuves notées (type, référence, date, « Établie par », « Notée par », pièce), « Noter une preuve » et « Télécharger le modèle de déclaration ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · export, preuve de sortie à fournir (orange)
+Nouveau N7.4-preuves-export-a-fournir
+Un export sans sa preuve de sortie : « À fournir », en orange jusqu'au 30e jour après la facture, avec le rappel du 31e jour et de la régularisation au 150e. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · export, preuve de sortie en retard (rouge)
+Nouveau N7.4-preuves-export-en-retard
+À partir du 31e jour sans preuve de sortie, la puce reste « À fournir » et le rappel passe au rouge ; c'est un rappel interne, qu'aucun délai légal n'impose. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · livraison intracommunautaire prouvée
+Nouveau N7.4-preuves-intracommunautaire-prouvee
+Deux éléments de deux parties indépendantes l'une de l'autre (le transporteur, l'assureur) et la déclaration écrite de l'acquéreur qui transporte : la puce passe à « Prouvée ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · export prouvé par une preuve de sortie
+Nouveau N7.4-preuves-export-prouve
+Une certification de sortie (MRN) suffit : la puce passe à « Prouvée » et l'« À faire » ne la rappelle plus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · preuve établie par le client (reste incomplète)
+Nouveau N7.4-preuves-etablie-par-le-client
+Un élément qui doit venir d'un tiers, établi par le client : la preuve s'enregistre, le statut reste « Incomplète » et dit pourquoi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · preuve annulée
+Nouveau N7.4-preuves-preuve-annulee
+Une preuve notée par erreur reste à l'écran, barrée, avec l'auteur de l'annulation et son motif ; elle ne compte plus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · expédition hors de Saint-Martin
+Nouveau N7.4-preuves-saint-martin
+À Saint-Martin, une expédition hors de l'île sans TGCA se prouve par deux documents : le document de transport, puis le document de débarquement ou d'importation à destination. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · société en lecture seule, preuves encore permises
+Nouveau N7.4-preuves-lecture-seule
+Une société suspendue peut encore noter et annuler les preuves d'une vente passée : les boutons restent. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · lecture seule d'un compte sans l'autorisation
+Nouveau N7.4-preuves-sans-autorisation
+Un compte qui voit la facture sans l'autorisation « noter les preuves d'exonération et les bordereaux de détaxe » lit les preuves, sans bouton. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une preuve
+Nouveau N7.4-noter-une-preuve
+La fenêtre « Noter une preuve » : « Type » (liste fermée de la nature de la facture), « Référence », « Date du document » (au plus tard aujourd'hui), « Établie par » (obligatoire), « Pièce » facultative. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une preuve · preuve déjà notée
+Nouveau N7.4-noter-une-preuve-deja-notee
+Le même type avec la même référence : le refus de la règle, sous la référence. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une preuve · date après aujourd'hui
+Nouveau N7.4-noter-une-preuve-date-future
+Une date postérieure au jour de la saisie est refusée : « La date du document ne peut pas être après aujourd'hui. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une preuve · liste d'un export
+Nouveau N7.4-noter-une-preuve-export
+Pour un export, la liste propose les preuves de sortie, puis, à défaut, une seule preuve de remplacement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Annuler la preuve
+Nouveau N7.4-annuler-la-preuve
+La fenêtre « Annuler la preuve » : le motif est obligatoire ; la preuve reste à l'écran, barrée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Annuler la preuve · motif manquant
+Nouveau N7.4-annuler-la-preuve-sans-motif
+Sans motif, l'annulation est refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Modèle de déclaration de l'acquéreur (français et anglais)
+Nouveau N7.4-modele-de-declaration-de-l-acquereur
+Ce que « Télécharger le modèle de déclaration » donne : la déclaration préremplie de la facture, du client, des biens, des quantités et de l'adresse de livraison, en français et en anglais ; l'acquéreur y date, désigne l'État membre de destination, la date et le lieu d'arrivée, qui a accepté les biens, et signe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.5 · Preuves et visas à suivre — La page ouverte depuis l'« À faire » : preuves à fournir, déclarations attendues, bordereaux en attente de visa, ventes à régulariser.
+Preuves et visas à suivre
+Nouveau N7.5-preuves-et-visas-a-suivre
+La page ouverte depuis l'« À faire » : quatre groupes avec leur compteur, « Preuves à fournir » (orange jusqu'au 30e jour, rouge ensuite), « Déclarations de l'acquéreur attendues » (rouge dès le 11), « Bordereaux en attente du visa » avec la date limite, « Ventes à régulariser » (150e jour) ; chaque ligne ouvre sa fiche. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Preuves et visas à suivre · rien à suivre
+Nouveau N7.5-preuves-et-visas-a-suivre-rien-a-suivre
+Quand toutes les ventes exonérées ont leurs preuves. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Preuves et visas à suivre · société en lecture seule
+Nouveau N7.5-preuves-et-visas-a-suivre-lecture-seule
+Les gestes restent permis dans une société suspendue : la page se lit et ses lignes s'ouvrent toujours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.6 · Détaxe : bordereau et visa — Noter un bordereau, noter son visa, le visa hors délai, l'avoir d'un ticket détaxé et le remboursement de la détaxe.
+Fiche d'un ticket · détaxe, aucun bordereau
+Nouveau N7.6-detaxe-aucun-bordereau
+La section « Détaxe » d'un ticket entièrement payé : pas encore de bordereau, « Noter le bordereau ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter le bordereau
+Nouveau N7.6-detaxe-noter-le-bordereau
+La fenêtre « Noter le bordereau » : « N° du bordereau », « Autres tickets du bordereau » (tickets de l'établissement des trois derniers jours calendaires, payés, sans bordereau), le total TTC figé de l'ensemble. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter le bordereau · numéro déjà noté
+Nouveau N7.6-detaxe-bordereau-deja-note
+Le numéro de bordereau est unique dans l'établissement : le refus s'écrit sous le champ. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter le bordereau · total de 100,00 € TTC ou moins
+Nouveau N7.6-detaxe-bordereau-sous-le-seuil
+Un total de 100,00 € TTC ou moins avertit sans refuser : « Le seuil de la détaxe est de plus de 100 € TTC. Vérifiez que le bordereau est accepté. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un ticket · bordereau noté, en attente du visa
+Nouveau N7.6-detaxe-bordereau-note
+Le bordereau noté : son numéro, les tickets couverts, le TTC total figé et la date limite du visa (le dernier jour du troisième mois qui suit le mois du premier ticket : 29/02/2028 pour un ticket du 29/11/2027). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter le visa
+Nouveau N7.6-detaxe-noter-le-visa
+La fenêtre « Noter le visa » : « Date du visa » (une fois par bordereau, inscrite au journal d'audit) et la bulle « i » sur la régularisation de la TVA au mois du visa, avec l'exemple de la règle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter le visa · hors du délai
+Nouveau N7.6-detaxe-visa-hors-delai
+Un visa daté après le dernier jour du troisième mois qui suit le mois du premier ticket (ticket du 10/06/2027 : limite le 30/09/2027) : la vente reste à la TVA française. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un ticket · sans visa dans le délai
+Nouveau N7.6-detaxe-sans-visa-dans-le-delai
+Le lendemain de la date limite, sans visa : le bordereau sort de l'« À faire » et la fiche du ticket le dit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un ticket · visa noté
+Nouveau N7.6-detaxe-visa-note
+Après le visa : la vente est une exportation exonérée, la TVA est régularisée dans la déclaration du mois du visa ; « Rembourser la détaxe » et « Noter l'annulation » restent à portée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un ticket · avoir émis sur un ticket à bordereau
+Nouveau N7.6-detaxe-avoir-emis
+Un avoir émis sur le ticket : le bandeau « Annulez ce bordereau dans PABLO, puis notez l'annulation. » reste tant que l'annulation n'est pas notée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter l'annulation du bordereau
+Nouveau N7.6-detaxe-noter-l-annulation
+La fenêtre « Noter l'annulation du bordereau » : la date, et le n° du nouveau bordereau s'il en reste à émettre (un bordereau ne se modifie pas). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un ticket · annulation du bordereau notée
+Nouveau N7.6-fiche-ticket-annulation-bordereau-notee
+Fiche d'un ticket · annulation du bordereau notée : la fiche du ticket TK-MTR-2027-008124 après la note de l'annulation : bordereau annulé, date, auteur et n° du nouveau bordereau Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rembourser la détaxe
+Nouveau N7.6-detaxe-rembourser-la-detaxe
+La fenêtre « Rembourser la détaxe » : le montant (la TVA du bordereau, 74,65 €) et le mode, par qui encaisse dans la caisse. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un ticket · société suspendue, visa encore permis
+Nouveau N7.6-detaxe-societe-suspendue
+Dans une société suspendue le visa se note encore ; sa régularisation compte au mois où il est noté, et la fiche dit de la reporter sur la déclaration déposée hors de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.7 · Régulariser une vente exonérée — Le 150e jour sans preuve : l'avoir et la facture à la TVA française, ou la TVA en plus.
+Régulariser la vente
+Nouveau N7.7-regulariser-la-vente
+Au 150e jour sans preuve de sortie : l'avoir sans retour en stock et la facture à la TVA française au même prix TTC, avec l'aperçu des deux montants ; « Émettre l'avoir et la facture » (un jeton pour chaque émission). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régulariser la vente · le client paie la TVA en plus
+Nouveau N7.7-regulariser-la-vente-tva-en-plus
+Si le client accepte de payer la TVA en plus, la facture reprend le prix hors taxe d'origine : 600,00 € HT, 120,00 € de TVA, 720,00 € TTC. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Régulariser la vente · preuve notée entre-temps
+Nouveau N7.7-regulariser-la-vente-preuve-notee
+Une preuve notée depuis l'ouverture de la fenêtre : « Une preuve a été notée : vérifiez le statut avant de régulariser. », rien n'est émis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · vente déjà régularisée
+Nouveau N7.7-vente-deja-regularisee
+Une vente déjà régularisée : la puce « Régularisée » et le message qui désigne l'avoir et la facture qui l'ont fait. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.8 · Ventes à distance dans l'Union — Les deux tuiles du seuil de 10 000 €, l'approche, le dépassement, la lecture seule et l'inscription au guichet unique (OSS).
+Ventes à distance dans l'Union · sous 8 000 €
+Nouveau N7.8-ventes-a-distance
+Deux tuiles, le cumul hors taxe de l'année précédente et de l'année en cours face au seuil de 10 000 €, sans détail par établissement ni par pays ; vert sous 8 000 € ; la case datée « Le seuil de 10 000 € HT des ventes à distance est dépassé » et la phrase des limites. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes à distance dans l'Union · à partir de 8 000 €
+Nouveau N7.8-ventes-a-distance-approche-du-seuil
+De 8 000 € à 10 000 € sur l'année en cours : la tuile passe à l'orange ; dans un établissement, seul un avertissement sans montant s'affiche. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes à distance dans l'Union · seuil dépassé
+Nouveau N7.8-ventes-a-distance-seuil-depasse
+Seuil dépassé l'année précédente (14 000,00 € en 2026) : en rouge, toute vente à distance est refusée jusqu'au 31/12/2027, sauf inscription au guichet unique (OSS) ; la case est cochée, avec sa date et son auteur, en ajout seul. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes à distance dans l'Union · compte sans la case
+Nouveau N7.8-ventes-a-distance-lecture
+Un compte qui voit la TVA de la société sans être le propriétaire lit les deux tuiles ; la case datée ne se coche que par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes à distance dans l'Union · noter l'inscription au guichet unique
+Nouveau N7.8-ventes-a-distance-noter-l-inscription
+La fenêtre « Noter l'inscription au guichet unique », au propriétaire seul : la date de la demande et la date d'effet, avec le code à 6 chiffres. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes à distance dans l'Union · inscrite au guichet unique
+Nouveau N7.8-ventes-a-distance-inscrite-au-guichet-unique
+La société inscrite depuis le 01/04/2027 vend au taux du pays du client, même sous le seuil ; la case ne se demande plus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes à distance dans l'Union · noter la fin de l'inscription
+Nouveau N7.8-ventes-a-distance-noter-la-fin-de-l-inscription
+La sortie ou l'exclusion, avec sa date d'effet, premier jour d'un trimestre ; la vente à distance reprend ensuite la règle du seuil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes à distance · fin de l'inscription notée
+Nouveau N7.8-ventes-distance-fin-inscription-notee
+Ventes à distance · fin de l'inscription notée : la page de la société après la note de la fin de son inscription : état « Fin notée », motif, date d'effet, déclaration du dernier trimestre encore due Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.9 · Ventes dans l'Union — L'état récapitulatif mensuel, par client et par numéro de TVA, téléchargeable, et le mois sans opération.
+Ventes dans l'Union
+Nouveau N7.9-ventes-dans-l-union
+La page du mois : « Livraisons intracommunautaires » et « Services autoliquidés par le client », une ligne par numéro de TVA du client, le montant hors taxe du mois, les régularisations de ses avoirs en négatif, les totaux, « Télécharger (CSV) » et « Télécharger (XLSX) ». Aucun établissement ni numéro de document ; PILIQI ne dépose rien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ventes dans l'Union · mois sans opération
+Nouveau N7.9-ventes-dans-l-union-aucune-vente
+Un mois sans opération : « Aucune vente dans l'Union ce mois-ci. ». Une facture dont le client n'a pas de numéro de TVA de l'Union n'y figure jamais. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.14 · Vente à distance au taux du pays du client — La création et la fiche d'une facture de vente à distance, au taux du pays du client, et le refus faute d'inscription.
+Créer Facture · vente à distance au taux de la Belgique
+Nouveau N7.14-creer-facture-vente-a-distance-taux-du-pays
+Chaque ligne propose les taux du pays du client, son taux normal choisi d'office ; le prix hors taxe de la vente en France se garde. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Facture · vente à distance refusée
+Nouveau N7.14-creer-facture-vente-a-distance-refusee
+Seuil dépassé, société pas inscrite au guichet unique : la vente est refusée, sans montant ni autre établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · vente à distance au taux de la Belgique
+Nouveau N7.14-fiche-facture-vente-a-distance-taux-du-pays
+Chaque ligne garde le pays et le taux choisis ; « TVA par taux » sépare le taux de chaque pays. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N7.15 · Guichet unique (OSS) — Les déclarations de chaque trimestre, préparées par PILIQI, leur dépôt et leur paiement notés, et le retard.
+Guichet unique (OSS) · déclarations
+Nouveau N7.15-guichet-unique-oss
+Les déclarations de chaque trimestre, avec leur date limite, leur état, la TVA à payer, leur dépôt et leur paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Déclaration du guichet unique · à déposer
+Nouveau N7.15-declaration-oss-prete
+Les lignes par pays, type et taux, la TVA des documents et celle du portail, les corrections et le total à payer par pays. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Déclaration du guichet unique · noter le dépôt
+Nouveau N7.15-declaration-oss-noter-le-depot
+La date du dépôt, le numéro de référence unique et l'attestation de dépôt, avec le code à 6 chiffres. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Déclaration du guichet unique · déposée, reste à payer
+Nouveau N7.15-declaration-oss-deposee
+Notée déposée, la déclaration se fige ; le paiement par virement reste à noter. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Déclaration du guichet unique · noter le paiement
+Nouveau N7.15-declaration-oss-noter-le-paiement
+La date, le montant et la référence du virement, qui cite le numéro de la déclaration. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Déclaration du guichet unique · paiement noté
+Nouveau N7.15-declaration-guichet-unique-paiement-note
+Guichet unique · paiement noté : la déclaration du 4e trimestre 2027 après la note de son paiement : déposée et payée, date, montant et référence du virement Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Déclaration du guichet unique · en retard
+Nouveau N7.15-declaration-oss-en-retard
+Date limite passée sans dépôt noté : en rouge, avec le rappel de la relance et des pénalités. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouts aux écrans existants
+Page existante figée telle que la maquette la rend ; seule la fonction qui manquait est ajoutée, entourée d'un liseré en tirets et marquée « Ajout ».
+E7.1 · Devis (liste) — La colonne « Envoi », les états « Rétracté » et « Remplacé », les filtres, la tuile.
+Devis · colonne « Envoi »
+Ajout E7.1-devis-colonne-envoi
+Une colonne « Envoi » : l'état de remise du dernier envoi (« Envoyé », « Remis au serveur du destinataire », « Refusé : adresse inconnue », « En échec »), et le rappel quand il y en a eu un ; « — » pour un brouillon jamais envoyé. Aucune mesure d'ouverture du lien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis transformé en facture
+Nouveau N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000
+Devis · fiche d'un devis transformé en facture : la fiche de DEV-MTR-2027-000069 : état « Transformé en facture », numéro de la facture née du devis, envois et lignes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis refusé
+Nouveau N7.1-fiche-devis-refuse
+Devis · fiche d'un devis refusé : la fiche de DEV-MTR-2027-000070 refusé : son état, la date du refus, ses envois et ses lignes ; aucun geste d'envoi ni d'acceptation Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Devis · état « Rétracté » et filtre « Signé hors de l'établissement »
+Ajout E7.1-devis-filtres-retracte-et-hors-etablissement
+Le filtre de statut propose « Rétracté » (devis accepté puis rétracté par le client particulier) et « Signé hors de l'établissement » (devis dont l'acceptation est notée « signé hors de l'établissement », pour retrouver ceux qui ne reçoivent aucun paiement pendant sept jours). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Devis · devis rétracté
+Ajout E7.1-devis-etat-retracte
+Un devis accepté puis rétracté par un client particulier : l'état « Rétracté » ; il ne se transforme plus en facture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Devis · état « Remplacé » par une nouvelle version (C1)
+Ajout E7.1-devis-nouvelle-version-remplace
+Un devis remplacé par une nouvelle version numérotée : « Remplacé », avec le numéro de la version qui le remplace ; l'ancien reste lisible et figé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E7.2 · Fiche d'un devis — Brouillon, devis envoyé, rappel, retrait du lien, modification, envoi par e-mail, rétractation, refus noté et section « Envois ».
+Fiche d'un devis · brouillon
+Ajout E7.2-fiche-devis-brouillon
+Un brouillon : « Modifier » et « Dupliquer » sont ajoutés à côté de « Envoyer » ; le brouillon n'a pas de numéro (il se prend à la première émission, par « Envoyer par e-mail » ou « Émettre ») et son PDF porte « Brouillon, sans valeur d'offre ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · envoyé, section « Envois » et « Rappeler au client »
+Ajout E7.2-fiche-devis-envoye-envois
+Sur un devis envoyé : la section « Envois » (date, nature, destinataire, état de remise) et « Rappeler au client » à côté de « Retirer le lien de réponse » ; « Nouvelle version » s'ajoute aux gestes (un devis émis ne se modifie plus). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · fenêtre « Rappeler au client »
+Ajout E7.2-devis-rappeler-au-client
+La fenêtre du rappel : le même lien, une fois par jour au plus, à partir du troisième jour qui suit l'envoi (27/11/2027 pour un envoi du 23/11/2027) et jusqu'à la fin de la validité (23/12/2027). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · « Retirer le lien de réponse », confirmation et motif
+Ajout E7.2-devis-retirer-le-lien-confirmation
+La fenêtre existante, complétée : l'avertissement « Le client avait jusqu'au 23/12 pour accepter ce devis. Le retirer avant engage la responsabilité de l'établissement (code civil, art. 1116). » et un motif facultatif, inscrit au journal des événements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · « Nouvelle version » d'un devis envoyé, confirmation
+Ajout E7.2-devis-modifier-confirmation
+« Nouvelle version » sur un devis envoyé dont la validité court demande la même confirmation (avertissement et motif facultatif) ; le lien envoyé devient caduc, l'ancien devis devient « Remplacé » et le client qui ouvre son lien lit « Ce devis a été remplacé par une nouvelle version le 03/12. ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · « Envoyer par e-mail », objet, aperçu et copie
+Ajout E7.2-devis-envoyer-par-e-mail-apercu-et-copie
+La fenêtre d'envoi existante complétée : l'objet de l'e-mail, un bouton « Aperçu » (affichage seul, sans appel au serveur), « M'envoyer une copie » (copie cachée à l'adresse de connexion du membre) et le compteur du message (1 000 caractères au plus). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · message de plus de 1 000 caractères
+Ajout E7.2-devis-envoyer-par-e-mail-message-trop-long
+Un message de plus de 1 000 caractères est refusé, avec le nombre de caractères. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis accepté d'un particulier · « Noter une rétractation »
+Ajout E7.2-fiche-devis-accepte-retractation
+Un devis accepté par un particulier : le délai de rétractation (quatorze jours, jusqu'au 17/12/2027), « Noter une rétractation » (rétractation reçue par courrier ou par e-mail) et la section « Envois ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · fenêtre « Noter une rétractation »
+Ajout E7.2-devis-noter-une-retractation
+La fenêtre : « Date de réception » (de la rétractation reçue par courrier ou par e-mail) et la pièce facultative ; le devis devient « Rétracté », l'établissement en est prévenu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · rétracté
+Ajout E7.2-fiche-devis-retracte
+Un devis rétracté : l'état « Rétracté » et la date de réception de la rétractation, notée par un membre ; la fiche ne propose plus de transformation en facture, l'acceptation reste lisible. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis accepté · section « Envois »
+Ajout E7.2-fiche-devis-accepte-envois
+Sur un devis accepté : la section « Envois », avec la confirmation d'acceptation partie au client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · rétractation reçue en ligne (C3)
+Ajout E7.2-devis-retractation-en-ligne-recue
+La rétractation faite par le client sur le lien : « Rétractation reçue le 03/12/2027 à 16:20 » ; le devis est « Rétracté » sans geste de l'établissement, qui en est prévenu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E7.3 · Créer Devis — Date prévue ou délai, validité préremplie, signé hors de l'établissement, intervention urgente, médiateur, absence de droit de rétractation, client protégé.
+Créer Devis · particulier, exécution et validité
+Ajout E7.3-creer-devis-particulier-execution-et-validite
+Pour un client particulier : « Délai après l'acceptation » à côté de « Date prévue de la livraison ou de la prestation » (l'un des deux est exigé) et une validité préremplie à trente jours d'après le réglage de l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Devis · particulier, ni date prévue ni délai
+Ajout E7.3-creer-devis-particulier-execution-manquante
+Sans date prévue ni délai, le devis d'un particulier n'est pas émis : les deux champs portent le message. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Devis · « Signé hors de l'établissement (chez le client) »
+Ajout E7.3-creer-devis-signe-hors-de-l-etablissement
+La case « Signé hors de l'établissement (chez le client) » sur un devis à un particulier : cochée, la case « Intervention urgente… » apparaît ; le PDF imprimera le droit de rétractation et son formulaire sur une page à part. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Devis · « Intervention urgente demandée par le client »
+Ajout E7.3-creer-devis-intervention-urgente
+La case « Intervention urgente demandée par le client (pièces et travaux strictement nécessaires) » cochée : elle lève le refus de tout paiement pendant sept jours ; PILIQI n'offre pas les autres exceptions de la loi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · émission d'un devis à un particulier sans médiateur
+Ajout E7.3-devis-mediateur-manquant
+La société n'a pas indiqué son médiateur de la consommation : l'émission d'un devis à un particulier avertit, sans refuser ; le médiateur, quand il est indiqué, s'imprime au pied du devis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Devis · « Pas de droit de rétractation » (C7)
+Ajout E7.3-creer-devis-pas-de-droit-de-retractation
+Un devis marqué « Pas de droit de rétractation » avec son motif (biens personnalisés, réparation urgente demandée par le client, prestation à date fixe) : la page du lien et le PDF impriment la phrase de la loi et n'offrent pas la fonctionnalité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Modifier un client professionnel · « Cinq salariés au plus » (C4)
+Ajout E7.3-fiche-client-cinq-salaries
+La fiche d'un client professionnel porte la case « Cinq salariés au plus, achat hors de son activité principale » : un tel client est protégé comme un particulier pour un contrat conclu hors de l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Devis · professionnel protégé comme un particulier (C4)
+Ajout E7.3-creer-devis-professionnel-protege
+Sur le devis d'un client professionnel dont la fiche porte la case « Cinq salariés au plus… » : les cases « Signé hors de l'établissement (chez le client) » et « Pas de droit de rétractation », avec son motif, sont offertes comme à un particulier ; sans la case de la fiche, elles ne le sont pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E7.4 · Factures et devis (réglages) — La validité par défaut des devis et les conditions de paiement par défaut.
+Factures et devis · validité et conditions de paiement par défaut
+Ajout E7.4-factures-et-devis-validite-et-conditions
+Dans la section « Devis » : « Validité par défaut des devis » (30 jours proposés, que chaque devis change) et « Conditions de paiement par défaut », reprises sur chaque nouveau devis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E7.5 · Relances (réglages) — Le texte de chaque palier, après un chèque rejeté, pour une entité publique, et le lien vers les relances parties.
+Relances · texte de chaque palier et lien vers les relances parties
+Ajout E7.5-relances-texte-des-paliers
+Le texte de chaque palier se lit et se change, avec son aperçu (affichage seul, sans appel au serveur) ; un lien mène aux relances déjà parties, dans « Envois ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Relances · texte après un chèque rejeté
+Ajout E7.5-relances-apres-cheque-impaye
+Le texte d'une relance de facture dont un chèque a été contre-passé pour le motif « Chèque impayé » : il lit le restant dû et le motif de la contre-passation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Relances · client entité publique
+Ajout E7.5-relances-entite-publique
+La relance d'un client « Entité publique » ne parle ni de pénalités de retard ni de l'indemnité forfaitaire, ce que l'écran dit sous le texte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E7.6 · Fiche d'une facture — Les envois, la fenêtre d'envoi, le client qui préfère le papier et le refus d'encaisser pendant sept jours après une signature hors de l'établissement.
+Fiche d'une facture · née d'un devis signé hors de l'établissement
+Ajout E7.6-fiche-facture-devis-signe-hors-etablissement
+Une facture née d'un devis signé hors de l'établissement le 01/12 : l'encadré dit que rien ne s'encaisse avant le 09/12 ; la facture, elle, s'émet sans paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · « Encaisser » refusé pendant sept jours
+Ajout E7.6-facture-encaisser-refuse-sept-jours
+Le refus d'encaisser, en alerte claire dans la fenêtre : la date de la signature et le premier jour permis (09/12, le septième jour qui suit la signature du 01/12 étant le 08/12) ; la même règle vaut à l'écran des paiements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · « Encaisser » après une intervention urgente
+Ajout E7.6-facture-encaisser-intervention-urgente
+Quand le devis porte « Intervention urgente demandée par le client (pièces et travaux strictement nécessaires) », le paiement se reçoit : aucun refus, la fenêtre d'encaissement est celle de toute facture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · section « Envois »
+Ajout E7.6-fiche-facture-envois
+La section « Envois » de la facture : chaque e-mail parti (facture, reçu de paiement, relance) avec son état de remise, et le lien vers le message gardé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · « Envoyer par e-mail », premier envoi à ce client
+Ajout E7.6-facture-envoyer-par-e-mail-premier-envoi
+La fenêtre d'envoi existante, complétée de l'objet, de l'aperçu, de « M'envoyer une copie » ; au premier envoi d'une facture à ce client, l'e-mail porte la phrase sur le papier, que la fenêtre annonce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une facture · le client préfère le papier
+Ajout E7.6-facture-envoyer-prefere-le-papier
+Un client dont la fiche porte « Préfère recevoir ses factures sur papier » : l'e-mail d'une facture est refusé en alerte claire ; un devis et un reçu partent toujours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E7.7 · Fiche d'un avoir — Le motif « Rétractation », la fenêtre d'envoi, la section « Envois » et le refus papier.
+Fiche d'un avoir · motif « Rétractation »
+Ajout E7.7-fiche-avoir-retractation
+L'avoir né d'une rétractation porte le motif « Rétractation » et crédite la facture née du devis, dont il solde le restant dû ; ce qui reste du crédit est le bon d'avoir du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un avoir · fenêtre « Envoyer par e-mail »
+Ajout E7.7-avoir-envoyer-par-e-mail
+Le bouton envoie l'avoir par e-mail, avec la même fenêtre que la facture (objet, aperçu, copie) ; il n'ouvre plus le PDF. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un avoir · section « Envois »
+Ajout E7.7-fiche-avoir-envois
+La section « Envois » de l'avoir : l'e-mail parti, son état de remise et le lien vers le message gardé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un avoir · le client préfère le papier
+Ajout E7.7-avoir-prefere-le-papier
+L'e-mail d'un avoir est refusé comme celui d'une facture pour un client qui a demandé ses factures sur papier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E7.8 · Créer Facture — La déclaration de l'acquéreur attendue pour une livraison intracommunautaire enlevée par le client.
+Créer Facture · livraison intracommunautaire « Enlevé par le client »
+Ajout E7.8-creer-facture-livraison-enlevee-par-le-client
+Pour une livraison intracommunautaire « Enlevé par le client ou son transporteur », la section « Livraison » annonce la déclaration de l'acquéreur attendue au plus tard le 10 du mois qui suit la livraison (10/01/2028 pour une livraison du 10/12/2027). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E7.9 · Autres écrans — « À faire » de l'établissement et de la société, identité de la société, page TVA, fiche du client.
+Tableau de bord · « À faire » : preuves, visas et rétractation
+Ajout E7.9-tableau-de-bord-a-faire
+Dans l'« À faire » de l'établissement : le groupe « Preuves et visas » (en rouge ce qui dépasse le délai, en orange ce qui attend) qui ouvre « Preuves et visas à suivre », et la rétractation à traiter : « Émettez l'avoir de la rétractation ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · « À faire » : rembourser le client après sa rétractation (C1 de la partie 6)
+Ajout E7.9-a-faire-rendre-ce-qui-a-ete-recu
+Après une rétractation, l'« À faire » dit le remboursement à faire et sa date limite, quatorze jours après la rétractation reçue (03/12/2027) : « Remboursez Camille Roux avant le 17/12/2027 (code de la consommation, L. 221-24). ». L'établissement rend l'argent hors de PILIQI et note le remboursement, par le mode du paiement d'origine. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Espace de la société · « À faire » : médiateur, preuves, ventes dans l'Union
+Ajout E7.9-tableau-de-bord-de-la-societe-a-faire
+Dans l'« À faire » de la société : le médiateur à indiquer (au propriétaire), le compte des preuves et visas qui attendent, et le 1er du mois, « Ventes dans l'Union de novembre 2027 : déposez l'état récapitulatif sur le site des douanes. », sans montant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Identité de la société · « Médiateur de la consommation »
+Ajout E7.9-identite-de-la-societe-mediateur
+Une section « Médiateur de la consommation » (nom et adresse de son site) : elle s'imprime au pied de chaque devis à un particulier ; tant qu'elle est vide, l'« À faire » de la société la demande au propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+TVA de la société · accès à « Ventes dans l'Union »
+Ajout E7.9-tva-de-la-societe-ventes-dans-l-union
+La page TVA de la société mène aux deux pages de l'Union : « Ventes dans l'Union » (état récapitulatif mensuel) et « Ventes à distance dans l'Union » (seuil de 10 000 €) ; PILIQI ne dépose rien. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Modifier un client · « Préfère recevoir ses factures sur papier »
+Ajout E7.9-fiche-client-prefere-le-papier
+Une case sur la fiche du client : cochée, les factures et les avoirs ne partent plus par e-mail (l'e-mail est refusé en alerte claire) ; un devis et un reçu partent toujours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · « Noter le refus »
+Ajout E7.2-devis-noter-le-refus
+Le refus noté par l'établissement demande la date et un motif facultatif ; il rend caduc le lien du devis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corrections proposées
+Page existante figée ; seule la partie à corriger est encadrée et marquée « Correction proposée », et la bande dit ce qui change.
+F7.1
+Créer Devis · natures d'opération et mentions
+Correction proposée F7.1-creer-devis-natures-et-mentions
+Les natures et leurs mentions suivent le code actuel : « Export vers un territoire tiers », « Livraison vers un autre territoire français », « Prestation à un professionnel établi dans un territoire tiers », et la nature manquante « Vente à distance dans l'Union » ; les mentions citent le CIBS. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Facture · natures d'opération et mentions
+Correction proposée F7.1-creer-facture-natures-et-mentions
+Pour un client professionnel de l'Union : la liste de six natures aux libellés du code actuel, et la mention de la livraison intracommunautaire qui cite le CIBS. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.2
+Créer Facture · « Pays ou territoire » de la livraison
+Correction proposée F7.2-creer-facture-pays-ou-territoire
+La section « Livraison » choisit le pays ou le territoire dans une liste : les territoires français par leur nom, Monaco, puis les autres pays avec leur code ISO. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.3
+Créer Devis · dépannage à domicile, devis gratuit
+Correction proposée F7.3-creer-devis-depannage-gratuit
+Quand l'établissement a coché « Dépannage, réparation ou entretien à domicile », le devis à un particulier porte le lieu de l'intervention, « Devis gratuit » et « Vous pouvez conserver les pièces remplacées. » ; la case « signé chez le client » est celle de « Signé hors de l'établissement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Créer Devis · dépannage à domicile, devis payant
+Correction proposée F7.3-creer-devis-depannage-payant
+Le prix du devis payant vient du réglage de l'établissement (29,00 € TTC ici) et s'annonce au client avant d'établir le devis ; les frais de déplacement vont sur une ligne à part. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.4
+Fiche d'un devis · « Noter l'acceptation »
+Correction proposée F7.4-devis-noter-l-acceptation
+La fenêtre « Accepter » devient « Noter l'acceptation » : la forme (signé dans l'établissement, hors de l'établissement, reçu par courrier ou par e-mail, accord oral), la date, le nom du signataire (celui du client) et le document signé facultatif. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · « Noter l'acceptation », signé hors de l'établissement
+Correction proposée F7.4-devis-noter-l-acceptation-hors-etablissement
+Forme « Signé hors de l'établissement » : la date notée est celle de la signature (01/12/2027, un mercredi) et la fenêtre dit que rien ne s'encaisse jusqu'au 08/12 inclus ; la facture née du devis s'émet sans paiement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · « Noter l'acceptation », validité passée
+Correction proposée F7.4-devis-noter-l-acceptation-validite-passee
+Un devis dont la validité a pris fin pendant que la fenêtre restait ouverte (valide jusqu'au 02/12/2027, acceptation notée le 03/12/2027) : le geste est refusé en alerte claire, l'offre est caduque. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un devis · « Noter l'acceptation », au-delà de 1 500 €
+Correction proposée F7.4-devis-noter-l-acceptation-plus-de-1500
+Pour un particulier, un accord oral ou sans document au-delà de 1 500,00 € TTC (ici 1 573,00 €) avertit, sans refuser ; en dessous, ou avec le document signé, aucun avertissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.5
+Fiche d'un devis · compte sans l'autorisation d'envoyer un devis
+Correction proposée F7.5-fiche-devis-sans-autorisation
+Un observateur ouvre la fiche d'un devis envoyé : « Télécharger le PDF » seul reste ; « Renvoyer par e-mail », « Accepter » (noter l'acceptation), « Refuser » et « Retirer le lien de réponse » ne se montrent pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Relances · vu par un observateur
+Nouveau N7.5-relances-vu-observateur-etablissement-c-morel-le
+Relances · vu par un observateur : les réglages « Relances » de l'établissement (relance automatique, paliers, texte de chaque relance) en lecture, sans « Ajouter », sans retirer un palier et sans « Enregistrer » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Factures et devis · vu par un observateur
+Nouveau N7.5-factures-devis-vu-observateur-etablissement-c-mo
+Factures et devis · vu par un observateur : les réglages « Factures et devis » de l'établissement (délai de paiement, devis à domicile, prix, validité et conditions par défaut) en lecture, sans « Enregistrer » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Avoirs · vu par un observateur
+Nouveau N7.5-avoirs-vu-observateur-etablissement-c-morel-lect
+Avoirs · vu par un observateur : la liste des avoirs de l'établissement, filtres, recherche et colonnes seuls, sans « Nouvel avoir » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Factures · vu par un observateur
+Nouveau N7.5-factures-vu-observateur-etablissement-c-morel-le
+Factures · vu par un observateur : la liste des factures et des tickets de l'établissement, filtres, recherche et colonnes seuls, sans « Nouvelle facture » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clients · vu par un observateur
+Nouveau N7.5-clients-vu-observateur-etablissement-c-morel-lec
+Clients · vu par un observateur : la liste des clients de l'établissement, avec ses filtres et ses recherches, sans « Nouveau client », sans importer ni exporter, sans sélection, sans « Modifier » ni autres gestes d'une ligne Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord · vu par un observateur
+Nouveau N7.5-tableau-bord-vu-observateur-etablissement-c-more
+Tableau de bord : le tableau de bord d'un observateur : ses ventes du jour, le chiffre d'affaires, les dernières ventes et le stock à surveiller, sans raccourci d'écriture, sans « À faire » ni « À surveiller », sans graphique ni chiffre clé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord de l'établissement · vu par un observateur
+Nouveau N7.5-tableau-bord-etablissement-vu-observateur-etabli
+Tableau de bord de l'établissement : le tableau de bord d'un observateur : ses ventes du jour, le chiffre d'affaires, les dernières ventes et le stock à surveiller, sans raccourci d'écriture, sans « À faire » ni « À surveiller », sans graphique ni chiffre clé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.6
+Fiche d'un avoir · « Envoyer par e-mail »
+Correction proposée F7.6-fiche-avoir-envoyer-par-e-mail
+Le bouton « Envoyer par e-mail » d'un avoir ouvre la fenêtre d'envoi des factures (adresse, message, objet, aperçu, copie) ; l'e-mail part avec le PDF joint. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.7
+Fiche d'une facture · « Nature de l'opération » d'un export
+Correction proposée F7.7-fiche-facture-nature-de-l-operation
+La fiche d'une facture dit sa vraie nature : un export vers un territoire tiers (ici vers le Royaume-Uni) n'est plus « Vente en France » ; la mention d'exonération reste sous les lignes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.8
+Devis · tuile « Expirent sous 7 jours »
+Correction proposée F7.8-devis-tuile-a-relancer
+La tuile garde son texte « 205,90 € à relancer » : le geste « Rappeler au client » existe sur la fiche du devis (choix a de Q7.2) ; elle ouvre la liste des devis qui expirent sous sept jours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.9
+Factures et devis · délai de paiement et « Fin de mois »
+Correction proposée F7.9-factures-et-devis-delai-fin-de-mois
+La bulle du délai dit la limite entière de la loi, « 60 jours après la facture, ou 45 jours fin de mois », et la case « Fin de mois » s'ajoute au délai de l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Factures et devis · délai de 50 jours avec « Fin de mois »
+Correction proposée F7.9-factures-et-devis-delai-fin-de-mois-trop-long
+Un délai de 50 jours avec la case « Fin de mois » dépasse 45 jours : l'enregistrement est refusé avec la phrase de la loi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F7.10
+Créer Devis · natures proposées dans un établissement de La Réunion
+Correction proposée F7.10-creer-devis-natures-par-territoire
+Dans un établissement de La Réunion (établissement imaginé pour cette image : aucun établissement de la démonstration n'est outre-mer), la livraison intracommunautaire, la vente à distance et l'autoliquidation de l'Union ne se proposent pas ; un bien expédié vers un autre pays de l'Union y est un export vers un territoire tiers. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Images de départ
+Les écrans existants tels que la maquette actuelle les rend, avant tout ajout ni correction : mode clair, à 1 280 et à 390 px, sans bande d'annotation.
+Devis Ouvrir la page depart-E7.1-devis
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un devis (brouillon) Ouvrir la page depart-E7.2-fiche-d-un-devis-brouillon
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un devis (envoyé) Ouvrir la page depart-E7.2-fiche-d-un-devis-envoye
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un devis (accepté) Ouvrir la page depart-E7.2-fiche-d-un-devis-accepte
+Clair · 1280 px
+Clair · 390 px
+Créer un devis Ouvrir la page depart-E7.3-creer-un-devis
+Clair · 1280 px
+Clair · 390 px
+Factures et devis Ouvrir la page depart-E7.4-factures-et-devis
+Clair · 1280 px
+Clair · 390 px
+Relances Ouvrir la page depart-E7.5-relances
+Clair · 1280 px
+Clair · 390 px
+Fiche d'une facture Ouvrir la page depart-E7.6-fiche-d-une-facture
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un ticket Ouvrir la page depart-E7.6-fiche-d-un-ticket
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un avoir Ouvrir la page depart-E7.7-fiche-d-un-avoir
+Clair · 1280 px
+Clair · 390 px
+Créer une facture Ouvrir la page depart-E7.8-creer-facture
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord Ouvrir la page depart-E7.9-tableau-de-bord
+Clair · 1280 px
+Clair · 390 px
+Tableau de bord de la société Ouvrir la page depart-E7.9-tableau-de-bord-de-la-societe
+Clair · 1280 px
+Clair · 390 px
+Identité de la société Ouvrir la page depart-E7.9-identite-de-la-societe
+Clair · 1280 px
+Clair · 390 px
+TVA de la société Ouvrir la page depart-E7.9-tva-de-la-societe
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un client particulier Ouvrir la page depart-E7.9-fiche-client-particulier
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un client professionnel Ouvrir la page depart-E7.9-fiche-client-professionnel
+Clair · 1280 px
+Clair · 390 px
+Factures et devis
+Nouveau N7.10-logo
+Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « rempli » ; à 390 px : la fenêtre prend tout l'écran ; Ajout · la fenêtre s'ouvre par-dessus « Factures et devis » telle que le lot W2 la change ; Ajout · textes de cet état : « logo-mobile-express.png » ; « 600 × 180 px » ; « 24 Ko » ; « Remplacer » ; « Retirer » ; « Vaut pour les documents émis à partir de maintenant. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Factures et devis
+Nouveau N7.10-logo-refus-svg
+Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « refus » ; à 390 px : la fenêtre prend tout l'écran ; Ajout · la fenêtre s'ouvre par-dessus « Factures et devis » telle que le lot W2 la change ; Ajout · textes de cet état : « logo-mobile-express.svg » ; « Ce fichier n'est pas un PNG ou un JPEG : il n'a pas été envoyé. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Factures et devis
+Nouveau N7.10-logo-vide
+Ajout · nouvel écran : fenêtre « Logo » des paramètres « Factures et devis » de Montreuil ; état « vide » ; à 390 px : la fenêtre prend tout l'écran ; Ajout · la fenêtre s'ouvre par-dessus « Factures et devis » telle que le lot W2 la change ; Ajout · textes de cet état : « Aucun logo » ; « Déposer un logo » ; « PNG ou JPEG, 1 Mo au plus » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Aperçu du PDF avec le logo
+Nouveau N7.11-apercu-du-pdf-avec-le-logo
+Ajout · nouvel écran : aperçu d'un document d'exemple avec le logo de Montreuil ; état « rempli » ; à 390 px : aperçu réduit ; Retiré · la facture de la page de départ : « FAC-MTR-2027-000391 », « Opérateur Mobile Exemple », ses lignes, ses totaux et « Imprimé le 03/12/2027 à 09:12 » ; l'aperçu montre un document d'exemple sans numéro, marqué “Exemple” ; Ajout · textes de cet état : « Exemple » ; « logo-mobile-express.png » ; « Montreuil · Croix-de-Chavaux » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Aperçu du PDF avec le logo
+Nouveau N7.11-apercu-du-pdf-avec-le-logo-sans-logo
+Ajout · nouvel écran : aperçu d'un document d'exemple avec le logo de Montreuil ; état « vide » ; à 390 px : aperçu réduit ; Retiré · la facture de la page de départ : « FAC-MTR-2027-000391 », « Opérateur Mobile Exemple », ses lignes, ses totaux et « Imprimé le 03/12/2027 à 09:12 » ; l'aperçu montre un document d'exemple sans numéro, marqué “Exemple” ; Ajout · textes de cet état : « Exemple » ; « Montreuil · Croix-de-Chavaux » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Imprimer un bon de livraison
+Nouveau N7.12-imprimer-un-bon-de-livraison
+Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « rempli » ; à 390 px : liste ; Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l'aperçu des étiquettes ; Ajout · textes de cet état : « FAC-MTR-2027-000394 » ; « Câble USB-C 1 m » ; « 10 » ; « Coque silicone iPhone 15 » ; « 8 » ; « Imprimer » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Imprimer un bon de livraison
+Nouveau N7.12-imprimer-un-bon-de-livraison-refus-quantite
+Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « refus » ; à 390 px : liste ; Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l'aperçu des étiquettes ; Ajout · textes de cet état : « Au plus 10, la quantité de la facture » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Imprimer un bon de livraison
+Nouveau N7.12-imprimer-un-bon-de-livraison-sans-bien
+Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « vide » ; à 390 px : liste ; Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l'aperçu des étiquettes ; Ajout · textes de cet état : « Ce document ne porte aucun bien : pas de bon de livraison. » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bon de livraison
+Nouveau N7.13-bon-de-livraison-imprime
+Ajout · nouvel écran : bon de livraison imprimé (aperçu du navigateur) ; état « rempli » ; à 390 px : aperçu réduit ; Changé · « Facture FAC-MTR-2027-000391 » → « Bon de livraison » ; Retiré · le reste de la facture FAC-MTR-2027-000391 (« Opérateur Mobile Exemple », statut, échéance, prix, TVA, totaux, règlement) : le bon de FAC-MTR-2027-000394 ne porte que les biens et leurs quantités ; Ajout · textes de cet état : « Bon de livraison » ; « SAS Nettoyage Pro Est » ; « 34 rue du Commerce, 93100 Montreuil » ; « Facture FAC-MTR-2027-000394 du 19/11/2027 » ; « Câble USB-C 1 m » ; « Coque silicone iPhone 15 » ; « Reçu le » ; « Nom » ; « Signature » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

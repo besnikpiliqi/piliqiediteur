@@ -1,0 +1,45 @@
+Factures et devis · vu par un observateur · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Factures et devis · vu par un observateur : les réglages « Factures et devis » de l'établissement (délai de paiement, devis à domicile, prix, validité et conditions par défaut) en lecture, sans « Enregistrer » (comptes-et-equipe.md l. 53).
+Ajout · les champs se lisent sans se changer et « Enregistrer » ne se montre pas : aucune règle ne cache ces réglages à l'observateur : dessinés au plus simple, en lecture seule, comme tout ce qu'il ouvre (comptes-et-equipe.md l. 53).
+P PILIQI Établissement
+Rechercher Ctrl K
+CM C. Morel Observateur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Factures et devis
+Prix de vente
+Relances
+Factures et devis
+Paiement
+Délai de paiement par défaut [CHAMP 30] jours L'échéance d'une facture est sa date d'émission plus ce délai, sauf pour un client qui a le sien. Entre professionnels, la loi plafonne le délai à 60 jours.
+Devis
+[CASE grisee] Dépannage, réparation ou entretien à domicile
+Le devis porte alors le lieu de l'intervention et, signé chez le client, le droit de rétractation (arrêté du 24 janvier 2017).
+Prix du devis [CHAMP ] € TTC Vide : le devis est gratuit. Sinon, ce prix est annoncé au client avant d'établir le devis.
+Validité par défaut des devis [CHAMP 30] jours Proposée sur chaque nouveau devis : la date « Valide jusqu'au » est celle du jour plus ce nombre de jours, et chaque devis la change.
+Conditions de paiement par défaut Paiement par carte, virement ou chèque, à la livraison ou à la fin de la prestation. Préremplies sur chaque nouveau devis, que le devis change.

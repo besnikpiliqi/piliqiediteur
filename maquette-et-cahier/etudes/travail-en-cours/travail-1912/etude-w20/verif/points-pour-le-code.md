@@ -1,0 +1,4 @@
+- W20h E314 : l'écriture d'un acompte sur dividende n'a pas ses comptes dans les règles (missions-du-cabinet.md l. 37 ne les donne pas) ; la maquette montre D 120 / C 457, inventé : à trancher par une règle avant le lot qui code les dividendes.
+- W20h E208 : niveaux de risque de la revue de vigilance (Faible / Normal / Élevé) inventés ; aucune règle ne les donne.
+- W20h E323 : Q18.2 reste ouverte (DSN), la page montre l'option a sans bouton « Télétransmettre la DSN ».
+- FAIT (20/12, fenêtre E13.2 corrigée sur place et recapturée) W20g E282 : la fenêtre déjà dessinée dit que désigner un autre cabinet « met fin dès maintenant » au lien ; cabinets.md l. 55 : le lien naît quand le propriétaire du cabinet accepte, dans les 7 jours ; la page d'après suit la règle, la fenêtre est à corriger (la règle prime pour le code).

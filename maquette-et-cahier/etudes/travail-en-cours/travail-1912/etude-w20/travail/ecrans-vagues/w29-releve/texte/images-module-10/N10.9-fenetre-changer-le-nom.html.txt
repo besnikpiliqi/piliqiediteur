@@ -1,0 +1,61 @@
+Changer le nom · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Changer le nom, fenêtre « Confirmer avec votre mot de passe » : le nouveau nom écrit, le mot de passe actuel demandé dans la fenêtre (connexion-et-securite.md l. 53).
+Ajout · le vendeur change lui-même son nom en donnant son mot de passe actuel ; aucun lien de confirmation (connexion-et-securite.md l. 53).
+Ajout · « Un changement de nom ne réécrit aucun document déjà émis. » (connexion-et-securite.md l. 53 ; texte de la carte « Votre nom »).
+Données fixes · « Nadia Roux » est le nom d'exemple écrit dans la fenêtre ; le fond est la page de départ telle qu'elle est.
+P PILIQI Établissement
+Rechercher Ctrl K
+NR N. Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Votre profil
+Vendeur · Montreuil · Croix-de-Chavaux
+Votre compte
+NR
+N. Roux
+Vendeur
+Votre identifiant de connexion 61 847 302
+Dernière connexion 03/12/2027 à 18:05
+Votre nom
+Nom
+[CHAMP N. Roux]
+Il s'affiche dans les documents que vous signez et au journal d'audit. Un changement de nom ne réécrit aucun document déjà émis.
+Enregistrer
+Adresse e-mail de contact (facultative)
+Adresse e-mail de contact (facultative)
+[CHAMP ]
+Un simple contact : elle ne sert ni à vous connecter, ni à retrouver votre accès, que vous redonne la personne qui gère votre compte.
+Enregistrer
+Mot de passe
+Votre mot de passe est encore votre identifiant : toute personne qui le connaît peut se connecter à votre place. Choisissez-en un à vous ci-dessous.
+Votre mot de passe Encore votre identifiant.
+Changer le mot de passe
+Double authentification
+Double authentification : non activée Proposée à tout compte. Elle est exigée pour donner l'accord sur une déclaration de TVA et pour gérer le lien avec un cabinet.
+Mettre en service
+Mes véhicules
+Peugeot 208
+Actif
+Type Automobile
+Puissance administrative 5 CV
+Motorisation Non électrique
+Immatriculation GE-418-KT
+Carte grise carte-grise-208.pdf
+Déposée le 03/12/2027. Elle est exigée pour valider un trajet et se joint à chacun d'eux.
+Remplacer
+Confirmer avec votre mot de passe
+Changer votre nom
+Nom actuel N. Roux
+Nouveau nom Nadia Roux
+Mot de passe actuel
+[CHAMP ••••••••]
+Un changement de nom ne réécrit aucun document déjà émis.
+Annuler Confirmer

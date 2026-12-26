@@ -1,0 +1,60 @@
+Facture électronique
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Facture électronique
+Plateforme À attribuer E-reporting À rattraper
+3 factures reçues attendent leur établissement.
+Facture
+Date
+TTC
+Adresse reçue
+Pourquoi
+Distrimobile France DM-2027-118511
+03/12/2027
+705,60 €
+005569900
+Adressée au seul SIREN de la société.
+Attribuer à Ouvrir
+Accessoires Pro Distribution APD-27-009788
+02/12/2027
+432,00 €
+005569900_COMPTA-NANTES
+Code de routage inconnu.
+Attribuer à Ouvrir
+Caisse Pro Solutions CPS-2027-1209
+01/12/2027
+154,80 €
+005569900_00556990053796
+Le SIRET et l'adresse de facturation ne désignent pas le même établissement.
+Attribuer à Ouvrir

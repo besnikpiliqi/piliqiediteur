@@ -1,0 +1,4 @@
+cas joués par page servie : 63
+éléments distincts cliqués avec succès : 54 ; liens <a href> : 45 ; boutons : 9
+boutons : ['affichage', 'hors']
+écarts essai/page : 0 []

@@ -1,0 +1,101 @@
+Les caisses de l'établissement vues par S. Haddad · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Les caisses de l'établissement vues par S. Haddad : l'entrée « Les caisses » du menu de Montreuil · Croix-de-Chavaux ouverte par S. Haddad, propriétaire de SAS Mobile Express : les relevés de caisse de chaque vendeur, ceux encore ouverts compris (caisse-et-clotures.md l. 84).
+Ajout · le menu s'appelle « Les caisses » pour qui ne tient pas de caisse sans voir les relevés de toute l'équipe (caisse-et-clotures.md l. 84).
+Ajout · pas de « Fermer ma caisse » : le propriétaire n'a pas coché « Je vends moi-même ici » à Montreuil, où il n'a donc pas de caisse personnelle ; « Fermer la caisse d'un vendeur » lui reste (caisse-et-clotures.md l. 18 et l. 39 ; comptes-et-equipe.md l. 34 et l. 35).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Les caisses
+Fermer la caisse d'un vendeur
+Journée [CHAMP ]
+Sans journée choisie : les sept dernières journées de vente. Chaque vendeur a sa propre caisse : elle s'ouvre à sa première vente et se ferme quand il le décide, au plus tard à la clôture de la journée.
+Les paiements en ligne n'entrent dans aucune caisse.
+Vendeur
+Depuis
+Jusqu'à
+Fermeture
+Ventes
+TTC vendu
+Encaissé
+Crédit d'avoir
+Reste dû
+H. Perrin
+03/12/2027 à 09:03
+—
+Ouverte
+1
+19,90 €
+CB 19,90 €
+0,00 €
+0,00 €
+R. Diallo
+03/12/2027 à 09:07
+—
+Ouverte
+1
+39,80 €
+CB 39,80 €
+0,00 €
+0,00 €
+H. Perrin
+02/12/2027 à 09:04
+02/12/2027 à 19:48
+Par le vendeur
+11
+1 393,20 €
+CB 1 342,50 € ESP 25,80 € CHQ 24,90 € Total 1 393,20 €
+Espèces payées à part : rachats 120,00 €, dépôts de garantie 50,00 €
+0,00 €
+0,00 €
+R. Diallo
+02/12/2027 à 09:53
+02/12/2027 à 19:51
+Par le vendeur
+12
+1 264,51 €
+CB 208,31 € ESP 238,80 € CHQ 817,40 € Total 1 264,51 €
+0,00 €
+0,00 €
+H. Perrin
+01/12/2027 à 09:05
+01/12/2027 à 19:06
+Par le vendeur
+11
+1 189,12 €
+CB 197,22 € ESP 464,90 € CHQ 527,00 € Total 1 189,12 €
+0,00 €
+0,00 €
+Affichage de 1 à 14 sur 14 résultats

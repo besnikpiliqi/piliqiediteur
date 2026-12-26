@@ -1,0 +1,25 @@
+Aide et contact : exercer mes droits
+Annotation de maquette · ne se code pas
+Ajout · N13 « Aide et contact » : la carte « Exercer mes droits sur mes données » distingue les données de compte de l'éditeur des données d'une entreprise.
+Changé · texte de la carte : « Vos données de compte : téléchargez-les depuis votre profil, ou écrivez-nous. Vos données chez une entreprise qui utilise PILIQI : écrivez-lui, c'est elle qui vous répond ; si vous nous écrivez en la nommant, nous lui transmettons votre demande. » à la place de « Accès, rectification, effacement : écrivez-nous ; ou téléchargez vos données depuis votre profil. » (donnees-personnelles.md l. 36).
+D3 · l'éditeur répond dans le mois pour ses données ; pour celles d'une société, il transmet la demande à la seule société que la personne désigne, sans chercher la personne, et ne lui répond que « Si cette entreprise utilise PILIQI, nous lui avons transmis votre demande : c'est elle qui vous répond. » (donnees-personnelles.md l. 36).
+P PILIQI
+Déjà inscrit ? Se connecter
+Aide et contact
+En vigueur Version du 03/12/2027
+Les cas les plus fréquents
+Je n'ai plus accès au compte du propriétaire
+Écrivez-nous : l'éditeur enverra un courrier recommandé au représentant légal de la société.
+Mon entreprise a été inscrite sans moi
+Ne saisissez pas le code du courrier : sans lui, l'inscription est close au bout de 30 jours. Signalez-le-nous.
+Le courrier recommandé n'arrive pas
+Un nouveau courrier peut être demandé 15 jours après le premier, depuis la page « Vérification ».
+Exercer mes droits sur mes données
+Vos données de compte : téléchargez-les depuis votre profil, ou écrivez-nous. Vos données chez une entreprise qui utilise PILIQI : écrivez-lui, c'est elle qui vous répond ; si vous nous écrivez en la nommant, nous lui transmettons votre demande.
+Nous écrire
+Par e-mail
+[adresse e-mail]
+Par courrier
+[adresse postale de l'éditeur]
+Cette page n'a pas de formulaire : écrivez-nous à l'adresse ci-dessus.
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

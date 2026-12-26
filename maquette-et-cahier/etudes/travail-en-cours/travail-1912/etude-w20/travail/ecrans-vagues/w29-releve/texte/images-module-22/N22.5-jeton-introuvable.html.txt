@@ -1,0 +1,28 @@
+Jeton introuvable
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.5 · l'adresse d'un jeton d'une autre société ou d'un autre compte, ou d'un uuid inconnu : le même message.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · message « Page introuvable. », identique pour un uuid inconnu et pour un uuid d'ailleurs ; la même chose pour une adresse de webhook et un envoi (isolation-et-lectures.md l. 73).
+Isolation · aucun message ne dit si le jeton existe ailleurs ; un jeton se désigne par son uuid, jamais par son id.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+API et webhooks
+Page introuvable.

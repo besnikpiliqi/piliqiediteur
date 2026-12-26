@@ -1,0 +1,66 @@
+Noter un dépôt · propriétaire
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « Noter un dépôt » ouverte depuis « Impôts et taxes », vue par J. Masson, propriétaire.
+Ajout · nature (liasse, 2031 ou 2035, comptes au greffe), date, accusé ou récépissé en pièce jointe, double authentification ; la note marque l'échéance « faite » et arrête le rappel de l'« À faire » (D6).
+Q17.4, recommandation appliquée (a) · PILIQI ne transmet pas la liasse : déposez-la par votre propre voie, puis notez le dépôt.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Impôts et taxes
+Les impôts de la société, leurs échéances et leur estimation.
+Impôt sur les sociétés 2027
+Estimation au 30/11 1 133 €
+Bénéfice fiscal estimé 7 552 €
+Acomptes déjà versés 1 830 €
+4e acompte du 15/12 Dispense possible
+En clair Taux réduit de 15 % jusqu'à 42 500 € de bénéfice pour les PME qui remplissent les conditions, 25 % au-delà. Le cabinet affine l'estimation avant chaque acompte.
+Échéances fiscales
+10 déc. E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait
+15 déc. Acompte d'impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l'impôt estimé (à confirmer avec le cabinet) 0 € Planifié
+15 déc. CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance 520 € Dans 12 jours
+19 janv. 2028 TVA du 4e trimestre (CA3) Estimation à date · préparée par le cabinet en janvier (octobre à décembre), télétransmise après votre accord 1 463 € Planifié
+03 mai 2028 Liasse fiscale 2027 (2065 et annexes) Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI date légale 03/05/2028, à confirmer au calendrier fiscal 2028 · dépôt hors de PILIQI, à noter Planifié
+Noter un dépôt
+Noter un dépôt
+SARL Troc Multimédia · noté par J. Masson
+Nature
+Liasse fiscale 2027 (2065 et annexes)
+Déclaration de résultats (2031 ou 2035)
+Comptes déposés au greffe
+Date du dépôt
+[CHAMP 12/05/2028]
+Accusé ou récépissé
+accuse-liasse-2027-troc.pdf · 94 Ko · en pièce jointe
+PILIQI ne transmet pas la liasse : déposez-la par votre propre voie, puis notez le dépôt. La note marque l'échéance « faite » et arrête le rappel de l'« À faire ».
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.
+Annuler Enregistrer le dépôt

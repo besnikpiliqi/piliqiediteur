@@ -1,0 +1,75 @@
+Nouveau paiement
+Annotation de maquette · ne se code pas
+Ajout · E6.11 · Un établissement fermé ou cédé : le formulaire se lit, « Créer » est grisé et la bannière dit pourquoi.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Créer
+Nouveau paiement
+Cet établissement est fermé : il est en lecture seule. Plus aucun paiement ne s'enregistre ; la consultation reste possible.
+Paiement
+Client *
+Choisir
+Place de marché en ligne
+SAS Nettoyage Pro Est
+Opérateur Mobile Exemple
+Éco-organisme (bonus réparation)
+Atelier Mobile Bruxelles SRL
+Mode de paiement *
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Titres-restaurant
+Chèques-vacances
+Montant reçu * [CHAMP 177,06] €
+Référence [CHAMP ]
+Reçu le [CHAMP 2027-12-03]
+Notes
+Imputation
+Répartissez ce paiement sur une ou plusieurs factures du client : le montant reçu est égal au total imputé.
+Facture
+Échéance
+Reste dû
+Imputé
+FAC-MTR-2027-000394
+03/01/2028
+177,06 €
+[CHAMP 177,06]
+Créer
+Annuler

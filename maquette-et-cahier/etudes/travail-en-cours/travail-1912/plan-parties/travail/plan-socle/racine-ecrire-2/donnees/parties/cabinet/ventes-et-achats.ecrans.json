@@ -1,0 +1,2947 @@
+{
+ "partie": "cabinet/ventes-et-achats",
+ "ecrans": [
+  {
+   "code": "E20.10",
+   "galerie": "E20.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html",
+     "titre": "Pièce ouverte d’un cabinet : fichiers reçus et documents joints",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html",
+     "titre": "Pièce ouverte d’un expert-comptable déclaré : fichiers reçus et documents joints",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Troc Multimédia",
+     "Ventes et achats"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Facture d’achat n° F-2027-0988",
+     "intitules": [
+      "Facture d’achat n° F-2027-0988"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif de la question",
+       "type": "select",
+       "choix": [
+        "Pièce illisible",
+        "Pièce incomplète (pages manquantes)",
+        "Ce n’est pas la facture de cet achat",
+        "Autre"
+       ]
+      },
+      {
+       "libelle": "Votre question",
+       "type": "text"
+      },
+      {
+       "libelle": "Votre question",
+       "type": "input",
+       "nom": "q"
+      }
+     ],
+     "termes": [
+      [
+       "Journal",
+       "AC-NTE"
+      ],
+      [
+       "Montant",
+       "2 208,00 €"
+      ],
+      [
+       "Suivi",
+       "À traiter"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Suivi des pièces4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Banque après validation · Inès B. · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · membre",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Marquer traitée",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · pièce et questions",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Marquer traitée",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-20/E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints.html"
+    }
+   ]
+  },
+  {
+   "code": "R14.1",
+   "galerie": "R14.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/R14.1-avant-votre-lien.html",
+     "titre": "Suivi des pièces · avant votre lien",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-cabinet-non-verifie.html",
+     "titre": "Ventes et achats · cabinet non vérifié",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-case-close.html",
+     "titre": "Ventes et achats · case fermée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-export.html",
+     "titre": "Ventes et achats · exporter",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-cloture-de-caisse.html",
+     "titre": "Clôture de caisse · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-encaissements.html",
+     "titre": "Encaissements · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html",
+     "titre": "Facture d’achat sans fichier · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-facture-d-achat.html",
+     "titre": "Facture d’achat · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-facture.html",
+     "titre": "Facture · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-paiement-du-rachat.html",
+     "titre": "Paiement du rachat · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-piece-en-question.html",
+     "titre": "Pièce en question · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-apres.html",
+     "titre": "Question envoyée au client · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-cloture.html",
+     "titre": "Poser une question au client · clôture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-plusieurs.html",
+     "titre": "Poser une question au client · plusieurs pièces · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-texte-manquant.html",
+     "titre": "Poser une question au client · texte manquant · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question.html",
+     "titre": "Poser une question au client · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-rachat.html",
+     "titre": "Rachat · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-ticket.html",
+     "titre": "Ticket · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-fenetre-ventes-au-comptoir.html",
+     "titre": "Ventes au comptoir · fenêtre de lecture · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-huit-cases-fermees.html",
+     "titre": "Ventes et achats · huit cases fermées",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-journal-achats.html",
+     "titre": "Ventes et achats · journal des achats",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-journal-clotures.html",
+     "titre": "Ventes et achats · clôtures de caisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-journal-encaissements.html",
+     "titre": "Ventes et achats · encaissements",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-journal-ventes.html",
+     "titre": "Ventes et achats · journal des ventes",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-mois-par-mois-exercice.html",
+     "titre": "Ventes et achats · exercice en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-mois-par-mois.html",
+     "titre": "Ventes et achats · mois par mois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-mois-sans-piece.html",
+     "titre": "Suivi des pièces · mois sans pièce",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-piece-et-questions.html",
+     "titre": "Suivi des pièces · pièce et questions",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-role-assistante.html",
+     "titre": "Suivi des pièces · rôle d’assistante",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-societe-suspendue.html",
+     "titre": "Ventes et achats · société suspendue",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-suivi-des-pieces.html",
+     "titre": "Ventes et achats · suivi des pièces",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-ticket-ouvert.html",
+     "titre": "Ventes et achats · ticket ouvert",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/R14.1-zip-du-mois.html",
+     "titre": "Ventes et achats · ZIP du mois",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Hôtel des Tilleuls",
+     "Suivi des pièces · décembre 2026",
+     "Vendredi 18 décembre 2026",
+     "Lundi 14 décembre 2026",
+     "Jeudi 10 décembre 2026",
+     "SAS Maison Ferrand",
+     "SARL Troc Multimédia",
+     "Ventes · novembre 2027iLes factures, les tickets regroupés par journée avec la clôture de caisse qui les arrête, et les ",
+     "SAS Lebrun Mobile",
+     "Encaissements · novembre 2027iLes paiements reçus, que l’on filtre par mode de paiement ; chaque ligne dit sa caisse (CA",
+     "Achats · novembre 2027iLes factures d’achat, les rachats, les factures du dépôt-vente et les avoirs des fournisseurs.AC",
+     "Suivi des pièces · novembre 2027",
+     "Mardi 23 novembre 2027",
+     "Vendredi 12 novembre 2027",
+     "Lundi 8 novembre 2027",
+     "Vendredi 5 novembre 2027",
+     "Mercredi 3 novembre 2027",
+     "Mardi 2 novembre 2027",
+     "SAS Mobile Express",
+     "Clôtures de caisse · novembre 2027iLes clôtures de caisse (tickets Z) : une par journée de vente, par une personne ou au",
+     "Exercice 2027, tel que la société le compteiLes chiffres viennent des journaux de la société, sans brouillon : ce que vo",
+     "Lyon 3e · Guillotière",
+     "Ventes",
+     "Achats",
+     "À vérifier",
+     "Mois par mois · exercice 2027",
+     "Novembre 2027, tel que la société le compteiLes chiffres viennent des journaux de la société, sans brouillon : ce que vo",
+     "Encaissements",
+     "Caisse",
+     "Rien à vérifier",
+     "Suivi des pièces · septembre 2027",
+     "SAS Atelier Morel",
+     "Lundi 22 novembre 2027",
+     "Mardi 16 novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Pièce",
+       "Établissement",
+       "Journal",
+       "Libellé",
+       "Nom sur la pièce",
+       "HT",
+       "TVA",
+       "TTC"
+      ],
+      "exemple": [
+       "01/11/2027",
+       "Z-LYO-2027-000250",
+       "Lyon · Les Halles",
+       "CA-ESP-LYO",
+       "Clôture du jour46 tickets au comptoir",
+       "Ventes au comptoir",
+       "1 757,47 €",
+       "204,90 €",
+       "1 962,37 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Journal",
+       "Mode de paiement",
+       "Paiements",
+       "Contre-passations",
+       "Montant",
+       ""
+      ],
+      "exemple": [
+       "01/11/2027",
+       "CA-CB-LYN",
+       "Carte bancaire",
+       "1",
+       "0",
+       "249,00 €",
+       "Voir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Pièce",
+       "Journal",
+       "Libellé",
+       "Nom sur la pièce",
+       "N° du fournisseur",
+       "HT",
+       "TVA",
+       "TTC",
+       "Pièce jointe"
+      ],
+      "exemple": [
+       "02/11/2027",
+       "RB-NTE-2027-0412Nantes · Talensac",
+       "AC-NTE",
+       "RachatSmartphone reconditionnable · bon de rachat lu avec la",
+       "Léa Dupuy",
+       "—",
+       "210,00 €",
+       "—",
+       "210,00 €",
+       "Jointe"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Pièce",
+       "Établissement",
+       "Journal",
+       "Tickets",
+       "Ventes nettes TTC",
+       "Espèces",
+       "Carte bancaire",
+       "Encaissé",
+       "Clôture"
+      ],
+      "exemple": [
+       "02/11/2027",
+       "Z-PAR-2027-000228",
+       "Paris 11e · Oberkampf",
+       "CA-ESP-PAR",
+       "52 tickets",
+       "4 744,00 €",
+       "618,00 €",
+       "4 126,00 €",
+       "4 744,00 €",
+       "Clôturée par A. Morin"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "Ventes HT",
+       "TVA collectée",
+       "Achats HT",
+       "Charges",
+       "Stock fin de mois",
+       "À vérifier"
+      ],
+      "exemple": [
+       "Janvier 2027",
+       "42 300,10 €",
+       "8 037,01 €",
+       "21 996,05 €",
+       "5 499,01 €",
+       "39 834,74 €",
+       "—"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Sélectionner TK-NTE-2027-008041",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner F-2027-1011",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner DV-NTE-2027-0031",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner RB-NTE-2027-0415",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner F-2027-0988",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner RB-NTE-2027-0412",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner F-2027-0413",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner F-2027-0412",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner F-2027-0398",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "Suivi des pièces · décembre 2026À traiter0Questions au client0Traitées3Toutes3ToutesVentesAchatsAvoirsEncaissementsJournées de caisseVendred",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "VentesNon accordéAchatsNon accordéEncaissementsNon accordéClôtures de caisseNon accordéLes pièces ne se lisent plusVotre cabinet n’est plus ",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "Ventes41Achats8EncaissementsNon accordéClôtures de caisseNon accordéNon accordé par Troc Multimédia.Ce client ne vous ouvre pas ses paiement",
+     "Ventes60Achats6Encaissements158Clôtures de caisse52Ventes · novembre 2027iLes factures, les tickets regroupés par journée avec la clôture de",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Ventes120Achats14Encaissements158Clôtures de caisse26Encaissements · novembre 2027iLes paiements reçus, que l’on filtre par mode de paiement",
+     "Ventes41Achats8Encaissements63Clôtures de caisse26Achats · novembre 2027iLes factures d’achat, les rachats, les factures du dépôt-vente et l",
+     "Suivi des pièces · novembre 2027À traiter4Questions au client1Traitées2Toutes7ToutesVentesAchatsAvoirsEncaissementsJournées de caisseTout sé",
+     "Suivi des pièces · novembre 2027Question envoyée au client.À traiter3Questions au client2Traitées2Toutes7ToutesVentesAchatsAvoirsEncaissemen",
+     "VentesNon accordéAchatsNon accordéEncaissementsNon accordéClôtures de caisseNon accordéVotre client ne vous ouvre aucune pièce.Vous voyez se",
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "Ventes140Achats22Encaissements310Clôtures de caisse4Clôtures de caisse · novembre 2027iLes clôtures de caisse (tickets Z) : une par journée ",
+     "Lyon 3e · GuillotièreLyon · LYN459 618,98 € HT vendusVentes11 mois lus459 618,98 € HTTVA collectée : 87 327,55 €Achats11 mois lus239 001,83 ",
+     "Mois par mois · exercice 2027MoisVentes HTTVA collectéeAchats HTChargesStock fin de moisÀ vérifierJanvier 202742 300,10 €8 037,01 €21 996,05",
+     "Lyon 3e · GuillotièreLyon · LYN41 298,66 € HT vendusVentes89 factures17 842,16 € HT69 tickets sur 26 journées23 806,40 € HT5 avoirs clients−",
+     "Suivi des pièces · septembre 2027À traiter0Questions au client0Traitées0Toutes0ToutesVentesAchatsAvoirsEncaissementsJournées de caisseAucune",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "Suivi des pièces · novembre 2027À traiter2Questions au client1Traitées0Toutes3ToutesVentesAchatsAvoirsEncaissementsJournées de caisseTout sé"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Exporter le journal des ventes",
+     "intitules": [
+      "Exporter le journal des ventes"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Période",
+       "novembre 2027 · tous les établissements ouverts"
+      ],
+      [
+       "Nom du fichier",
+       "ventes-2027-11.csv"
+      ],
+      [
+       "Contenu",
+       "UTF-8 avec BOM, séparateur « ; », virgule décimale, dates JJ/MM/AAAA"
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Clôture Z-LYO-2027-000250",
+     "intitules": [
+      "Clôture Z-LYO-2027-000250"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Rubrique",
+        "Nombre",
+        "HT",
+        "TVA",
+        "TTC"
+       ],
+       "exemple": [
+        "Tickets",
+        "46",
+        "1 757,47 €",
+        "204,90 €",
+        "1 962,37 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Encaissé par mode",
+        "Paiements",
+        "Contre-passations",
+        "Montant"
+       ],
+       "exemple": [
+        "Carte bancaire",
+        "32",
+        "0",
+        "1 533,37 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Carte bancaire du 01/11/2027",
+     "intitules": [
+      "Carte bancaire du 01/11/2027"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Pièce réglée",
+        "Référence",
+        "Montant"
+       ],
+       "exemple": [
+        "TK-LYN-2027-005012",
+        "—",
+        "249,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Facture d’achat F-2027-1011",
+     "intitules": [
+      "Facture d’achat F-2027-1011"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Désignation",
+        "Qté",
+        "PU HT",
+        "TVA",
+        "Total HT"
+       ],
+       "exemple": [
+        "Câble USB-C 1 m",
+        "60",
+        "4,50 €",
+        "20 %",
+        "270,00 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Taux",
+        "Base HT",
+        "TVA"
+       ],
+       "exemple": [
+        "20 %",
+        "420,00 €",
+        "84,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Facture d’achat F-2027-0988",
+     "intitules": [
+      "Facture d’achat F-2027-0988"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Désignation",
+        "Qté",
+        "PU HT",
+        "TVA",
+        "Total HT"
+       ],
+       "exemple": [
+        "Console de salon 512 Go",
+        "4",
+        "340,00 €",
+        "20 %",
+        "1 360,00 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Taux",
+        "Base HT",
+        "TVA"
+       ],
+       "exemple": [
+        "20 %",
+        "1 840,00 €",
+        "368,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Facture FAC-LYO-2027-000391",
+     "intitules": [
+      "Facture FAC-LYO-2027-000391"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Désignation",
+        "Qté",
+        "PU TTC",
+        "TVA",
+        "Total TTC"
+       ],
+       "exemple": [
+        "Confiture de figues 370 g",
+        "3",
+        "8,42 €",
+        "5,5 %",
+        "25,26 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Taux",
+        "Base HT",
+        "TVA"
+       ],
+       "exemple": [
+        "20 %",
+        "147,97 €",
+        "29,59 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Paiement du rachat n° RB-NTE-2027-0412",
+     "intitules": [
+      "Paiement du rachat n° RB-NTE-2027-0412"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Désignation",
+        "Qté",
+        "Prix d’achat",
+        "TVA"
+       ],
+       "exemple": [
+        "Smartphone reconditionnable",
+        "1",
+        "210,00 €",
+        "—"
+       ]
+      },
+      {
+       "colonnes": [
+        "Montant"
+       ],
+       "exemple": [
+        "Montant",
+        "210,00 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Poser une question au client",
+     "intitules": [
+      "Poser une question au client"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre question *",
+       "type": "textarea",
+       "obligatoire": true
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Rachat n° RB-NTE-2027-0412",
+     "intitules": [
+      "Rachat n° RB-NTE-2027-0412"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Désignation",
+        "Qté",
+        "Prix d’achat",
+        "TVA"
+       ],
+       "exemple": [
+        "Smartphone reconditionnable",
+        "1",
+        "210,00 €",
+        "—"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ticket TK-LYO-2027-011382",
+     "intitules": [
+      "Ticket TK-LYO-2027-011382"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Réf.",
+        "Article",
+        "Qté",
+        "PU TTC",
+        "TVA",
+        "Total TTC"
+       ],
+       "exemple": [
+        "HUI-OL75",
+        "Huile d’olive vierge extra 75 cl",
+        "1",
+        "12,50 €",
+        "5,5 %",
+        "12,50 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Taux",
+        "Base HT",
+        "TVA"
+       ],
+       "exemple": [
+        "20 %",
+        "16,33 €",
+        "3,27 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ventes au comptoir du 01/11/2027",
+     "intitules": [
+      "Ventes au comptoir du 01/11/2027"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Ticket",
+        "Heure",
+        "Paiement",
+        "TTC"
+       ],
+       "exemple": [
+        "TK-LYO-2027-011380",
+        "09:22",
+        "Carte bancaire",
+        "34,17 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Taux",
+        "Base HT",
+        "TVA"
+       ],
+       "exemple": [
+        "20 %",
+        "746,48 €",
+        "149,30 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Rachat n° RB-NTE-2027-0415",
+     "intitules": [
+      "Rachat n° RB-NTE-2027-0415"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Désignation",
+        "Qté",
+        "Prix d’achat",
+        "TVA"
+       ],
+       "exemple": [
+        "Console de salon d’occasion",
+        "1",
+        "98,00 €",
+        "—"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Ticket TK-PAR-2027-008971",
+     "intitules": [
+      "Ticket TK-PAR-2027-008971"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Réf.",
+        "Article",
+        "Qté",
+        "PU TTC",
+        "TVA",
+        "Total TTC"
+       ],
+       "exemple": [
+        "CHG-USBC20",
+        "Chargeur 20 W",
+        "1",
+        "24,90 €",
+        "20 %",
+        "24,90 €"
+       ]
+      },
+      {
+       "colonnes": [
+        "Taux",
+        "Base HT",
+        "TVA"
+       ],
+       "exemple": [
+        "20 %",
+        "20,75 €",
+        "4,15 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Préparer le ZIP de novembre 2027",
+     "intitules": [
+      "Préparer le ZIP de novembre 2027"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Pièces",
+       "60 ventes, 6 achats"
+      ],
+      [
+       "Préparation",
+       "en arrière-plan, quelques minutes"
+      ],
+      [
+       "Lien",
+       "valable 7 jours dans « Vos téléchargements »"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "1 avoir fournisseur−180,00 € HT",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · journal des achats",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "13 factures d’achat21 655,30 € HT",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · journal des achats",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "26 clôtures sur 26 journées de ventetoutes par une personne",
+     "sorte": "affiche",
+     "cible": "R14.1 · Question envoyée au client · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "5 avoirs clients−349,90 € HT",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "69 tickets sur 26 journées23 806,40 € HT",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "89 factures17 842,16 € HT",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "AV-2027-0044",
+     "sorte": "affiche",
+     "cible": "R14.1 · Facture d’achat · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-achats.html"
+    },
+    {
+     "libelle": "Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Afficher les 40 lignes suivantes de la page",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Carte bancaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-encaissements.html"
+    },
+    {
+     "libelle": "Carte bancaire28 114,60 €",
+     "sorte": "affiche",
+     "cible": "R14.1 · Encaissements · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "Chèque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-encaissements.html"
+    },
+    {
+     "libelle": "Chèque1 612,00 €",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · encaissements",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "Clôtures de caisse52",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · clôtures de caisse",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "DV-NTE-2027-0031",
+     "sorte": "affiche",
+     "cible": "R14.1 · Facture d’achat · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-achats.html"
+    },
+    {
+     "libelle": "Encaissements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Encaissements158",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · encaissements",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "Espèces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-encaissements.html"
+    },
+    {
+     "libelle": "Espèces9 862,30 €",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · encaissements",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · exporter",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-cloture-de-caisse.html"
+    },
+    {
+     "libelle": "F-2026-0302",
+     "sorte": "affiche",
+     "cible": "R14.1 · Facture d’achat · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "FAC-LYO-2027-000391",
+     "sorte": "affiche",
+     "cible": "R14.1 · Facture · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-ventes.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · encaissements",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Journées de caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Marquer traitées",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-paiement-du-rachat.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-cloture-de-caisse.html"
+    },
+    {
+     "libelle": "Ouvrir « Mois par mois »",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-huit-cases-fermees.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "affiche",
+     "cible": "R14.1 · Poser une question au client · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-paiement-du-rachat.html"
+    },
+    {
+     "libelle": "Préparer le ZIP du mois",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · ZIP du mois",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-encaissements.html"
+    },
+    {
+     "libelle": "Question",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-paiement-du-rachat.html"
+    },
+    {
+     "libelle": "Questions au client0",
+     "sorte": "affiche",
+     "cible": "R14.1 · Question envoyée au client · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "RB-NTE-2027-0412",
+     "sorte": "affiche",
+     "cible": "R14.1 · Paiement du rachat · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-poser-une-question-apres.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-paiement-du-rachat.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Suivi des pièces0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Suivi des pièces3",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "TK-HTL-2026-009001",
+     "sorte": "affiche",
+     "cible": "R14.1 · Encaissements · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "TK-NTE-2027-008041",
+     "sorte": "affiche",
+     "cible": "R14.1 · Encaissements · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "TK-PAR-2027-008971",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · ticket ouvert",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-clotures.html"
+    },
+    {
+     "libelle": "Tous les modes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-encaissements.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-paiement-du-rachat.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Toutes3",
+     "sorte": "affiche",
+     "cible": "R14.1 · Question envoyée au client · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Traitée",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-paiement-du-rachat.html"
+    },
+    {
+     "libelle": "Traitées3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Ventes41",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "Virement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-encaissements.html"
+    },
+    {
+     "libelle": "Virement7 231,20 €",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · encaissements",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "affiche",
+     "cible": "R14.1 · Encaissements · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-encaissements.html"
+    },
+    {
+     "libelle": "Voir l’état du stock à une date",
+     "sorte": "affiche",
+     "cible": "N14.2 · État du stock à une date · cabinet",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-14/R14.1-mois-par-mois.html"
+    },
+    {
+     "libelle": "Z-FDF-2027-000237",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes au comptoir · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-ventes.html"
+    },
+    {
+     "libelle": "Z-LYO-2027-000250",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes au comptoir · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-ventes.html"
+    },
+    {
+     "libelle": "Z-MTR-2027-000228",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-clotures.html"
+    },
+    {
+     "libelle": "Z-PAR-2027-000228",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-clotures.html"
+    },
+    {
+     "libelle": "Z-VIN-2027-000228",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-journal-clotures.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "À traiter0",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "AV-2027-0044",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "écran à dessiner",
+     "premiere_page": "images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html"
+    },
+    {
+     "libelle": "AchatsNon accordé",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/R14.1-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Clôtures de caisseNon accordé",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/R14.1-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "DV-NTE-2027-0031",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "écran à dessiner",
+     "premiere_page": "images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html"
+    },
+    {
+     "libelle": "EncaissementsNon accordé",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/R14.1-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "F-2027-0988",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "écran à dessiner",
+     "premiere_page": "images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html"
+    },
+    {
+     "libelle": "FAC-LYO-2027-000391",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "RB-NTE-2027-0412",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "écran à dessiner",
+     "premiere_page": "images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html"
+    },
+    {
+     "libelle": "TK-NTE-2027-008041",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "écran à dessiner",
+     "premiere_page": "images-module-14/R14.1-fenetre-paiement-du-rachat.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-14/R14.1-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Traitées2",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "écran à dessiner",
+     "premiere_page": "images-module-14/R14.1-fenetre-paiement-du-rachat.html"
+    },
+    {
+     "libelle": "VentesNon accordé",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/R14.1-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "écran à dessiner",
+     "premiere_page": "images-module-14/R14.1-fenetre-encaissements.html"
+    },
+    {
+     "libelle": "Z-FDF-2027-000237",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "Z-LYO-2027-000250",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · vue par la collaboratrice comptable · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · membre",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "N17.16 · Lettre de mission · préparée · PILIQI",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · propriétaire sans rôle de paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-journal-clotures.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-avant-votre-lien.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-case-close.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · sans signataire",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "Envoyer la question",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-poser-une-question-cloture.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-export.html"
+    },
+    {
+     "libelle": "Marquer traitée",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-encaissements.html"
+    },
+    {
+     "libelle": "Marquer traitée",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-piece-et-questions.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "affiche",
+     "cible": "R14.1 · Poser une question au client · clôture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-cloture-de-caisse.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-cloture-de-caisse.html"
+    },
+    {
+     "libelle": "Retour aux ventes du jour",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes au comptoir · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-ticket.html"
+    },
+    {
+     "libelle": "TK-LYO-2027-011380",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ticket · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-ventes-au-comptoir.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/R14.1-fenetre-ticket.html"
+    },
+    {
+     "libelle": "Voir la clôture Z-LYO-2027-000250",
+     "sorte": "affiche",
+     "cible": "R14.1 · Clôture de caisse · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/R14.1-fenetre-ventes-au-comptoir.html"
+    },
+    {
+     "libelle": "Préparer le ZIP",
+     "sorte": "mène à",
+     "cible": "R14.4 · Vos téléchargements",
+     "partie_cible": "etablissement/telecharger-les-documents",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-14/R14.1-zip-du-mois.html"
+    }
+   ]
+  },
+  {
+   "code": "R23.1",
+   "galerie": "R23.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+     "titre": "Ventes et achats : clôtures avec paiement en ligne",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+     "titre": "Ventes et achats : encaissements en ligne",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Mobile Express",
+     "Clôtures de caisse · novembre 2027iLes clôtures de caisse (tickets Z) : une par journée de vente, par une personne ou au",
+     "SAS Lebrun Mobile",
+     "Encaissements · novembre 2027iLes paiements reçus, que l’on filtre par mode de paiement ; chaque ligne dit sa caisse (CA"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Pièce",
+       "Établissement",
+       "Journal",
+       "Tickets",
+       "Ventes nettes TTC",
+       "Espèces",
+       "Carte bancaire",
+       "Paiement en ligne",
+       "Encaissé",
+       "Clôture"
+      ],
+      "exemple": [
+       "02/11/2027",
+       "Z-PAR-2027-000228",
+       "Paris 11e · Oberkampf",
+       "CA-ESP-PAR",
+       "52 tickets",
+       "4 744,00 €",
+       "618,00 €",
+       "4 126,00 €",
+       "0,00 €",
+       "4 744,00 €",
+       "Clôturée par A. Morin"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date",
+       "Journal",
+       "Mode de paiement",
+       "Paiements",
+       "Contre-passations",
+       "Montant",
+       ""
+      ],
+      "exemple": [
+       "01/11/2027",
+       "CA-CB-LYN",
+       "Carte bancaire",
+       "1",
+       "0",
+       "249,00 €",
+       "Voir"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "Ventes140Achats22Encaissements310Clôtures de caisse4Clôtures de caisse · novembre 2027iLes clôtures de caisse (tickets Z) : une par journée ",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Ventes120Achats14Encaissements158Clôtures de caisse26Encaissements · novembre 2027iLes paiements reçus, que l’on filtre par mode de paiement"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher les 42 lignes suivantes de la page",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Carte bancaire",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Chèque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Espèces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Paiement en ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Suivi des pièces23",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "TK-PAR-2027-008971",
+     "sorte": "affiche",
+     "cible": "R14.1 · Ventes et achats · ticket ouvert",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Tous les modes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Virement",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "affiche",
+     "cible": "R14.1 · Encaissements · fenêtre de lecture · PILIQI",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe à affecter",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Clôtures de caisse4",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · clôtures de caisse",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · lettre non signée",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · propriétaire sans rôle de paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · TVA sur la marge",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html"
+    }
+   ]
+  },
+  {
+   "code": "N14.1",
+   "galerie": "N14.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-case-fermee.html",
+     "titre": "Ventes et achats · case fermée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-journaux.html",
+     "titre": "Ventes et achats · journaux",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-mois-par-mois.html",
+     "titre": "Ventes et achats · mois par mois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-piece-ouverte.html",
+     "titre": "Ventes et achats · pièce ouverte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html",
+     "titre": "Ventes et achats · suivi des pièces",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes et achats",
+     "Achats · novembre 2027iLes factures d’achat, les rachats, les factures du dépôt-vente et les avoirs des fournisseurs.AC",
+     "Novembre 2027, tel que la société le compteiLes chiffres viennent des journaux de la société, sans brouillon : ce que vo",
+     "Nantes · Talensac",
+     "Ventes",
+     "Achats",
+     "Rien à vérifier",
+     "Mois par mois · exercice 2027",
+     "Suivi des pièces · novembre 2027",
+     "Mardi 23 novembre 2027",
+     "Lundi 8 novembre 2027",
+     "Vendredi 5 novembre 2027",
+     "Mercredi 3 novembre 2027",
+     "Mardi 2 novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Pièce",
+       "Journal",
+       "Libellé",
+       "Nom sur la pièce",
+       "N° du fournisseur",
+       "HT",
+       "TVA",
+       "TTC",
+       "Pièce jointe"
+      ],
+      "exemple": [
+       "02/11/2027",
+       "RB-NTE-2027-0412Nantes · Talensac",
+       "AC-NTE",
+       "RachatSmartphone reconditionnable · bon de rachat lu avec la",
+       "Léa Dupuy",
+       "—",
+       "210,00 €",
+       "—",
+       "210,00 €",
+       "Jointe"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "Ventes HT",
+       "TVA collectée",
+       "Achats HT",
+       "Charges",
+       "Stock fin de mois",
+       "À vérifier"
+      ],
+      "exemple": [
+       "Janvier 2027",
+       "5 287,51 €",
+       "1 004,62 €",
+       "2 749,50 €",
+       "687,37 €",
+       "4 979,34 €",
+       "—"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Novembre 2027"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Nantes · Talensac"
+      ]
+     },
+     {
+      "libelle": "Sélectionner TK-NTE-2027-008041",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner DV-NTE-2027-0031",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner RB-NTE-2027-0415",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner F-2027-0988",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Sélectionner RB-NTE-2027-0412",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Ventes41Achats8Encaissements · non accordéClôtures de caisse · non accordéNon accordé par Troc Multimédia.Votre client ne vous ouvre pas ses",
+     "Ventes41Achats8Encaissements63Clôtures de caisse26Achats · novembre 2027iLes factures d’achat, les rachats, les factures du dépôt-vente et l",
+     "Nantes · TalensacNantes · NTE5 162,33 € HT vendusVentesVentes du mois5 162,33 € HTTVA collectée : 980,84 €AchatsAchats du mois2 684,41 € HTR",
+     "Mois par mois · exercice 2027MoisVentes HTTVA collectéeAchats HTChargesStock fin de moisÀ vérifierJanvier 20275 287,51 €1 004,62 €2 749,50 €",
+     "Suivi des pièces · novembre 2027À traiter3Questions au client1Traitées2Toutes6ToutesVentesAchatsAvoirsEncaissementsJournées de caisseTout sé"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Rachat n° RB-NTE-2027-0415",
+     "intitules": [
+      "Rachat n° RB-NTE-2027-0415"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Désignation",
+        "Qté",
+        "Prix d’achat",
+        "TVA"
+       ],
+       "exemple": [
+        "Console de salon d’occasion",
+        "1",
+        "98,00 €",
+        "—"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Achats8",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Achats8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-journaux.html"
+    },
+    {
+     "libelle": "Avoirs",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Encaissements",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Journaux",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · journaux",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-mois-par-mois.html"
+    },
+    {
+     "libelle": "Journées de caisse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · mois par mois",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Mois par mois",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-mois-par-mois.html"
+    },
+    {
+     "libelle": "RB-NTE-2027-0412",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-journaux.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Suivi des pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Tout sélectionner",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Toutes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Traitées2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Ventes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Voir l’état du stock à une date",
+     "sorte": "affiche",
+     "cible": "N14.2 · État du stock à une date",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-mois-par-mois.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-journaux.html"
+    },
+    {
+     "libelle": "Clôtures de caisse · non accordé",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Encaissements · non accordé",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-case-fermee.html"
+    },
+    {
+     "libelle": "Marquer traitées",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-suivi-des-pieces.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-piece-ouverte.html"
+    },
+    {
+     "libelle": "Marquer traitée",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-piece-ouverte.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · pièce ouverte",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-piece-ouverte.html"
+    },
+    {
+     "libelle": "Remettre à traiter",
+     "sorte": "affiche",
+     "cible": "N14.1 · Ventes et achats · suivi des pièces",
+     "partie_cible": "societe/expert-comptable-declare",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.1-ventes-et-achats-piece-ouverte.html"
+    }
+   ]
+  }
+ ]
+}

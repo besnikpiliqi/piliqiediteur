@@ -1,0 +1,57 @@
+Paiement en ligne : en attente de vérification
+Annotation de maquette · ne se code pas
+Nouvel écran · État « en attente de vérification » chez le prestataire : aucun lien ne s'ouvre encore.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · « Prestataire de paiement (fictif) vérifie votre compte. Les liens de paiement s'ouvriront dès qu'il l'aura validé. » : seul un compte branché ouvre un lien ou un passage (integrations-et-paiement-en-ligne.md l. 26).
+Q23.5, recommandation appliquée (a) · une seule page « Paiement en ligne » par établissement, dans « Paramètres », pour le propriétaire seul.
+D6 · seul le propriétaire branche, reconnecte, coupe et change le secret, jamais depuis un poste reconnu (comptes-et-equipe.md l. 94).
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+Vos clients paient vos factures en ligne, par carte, depuis leur banque ou par PayPal. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Prestataire de paiement (fictif) : PILIQI ne le touche jamais et ne prend rien dessus. Prestataire de paiement (fictif) vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+Compte
+Notifications
+Versements
+PF
+Compte chez Prestataire de paiement (fictif)
+Compte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express
+En attente de vérification
+Prestataire de paiement (fictif) vérifie votre compte. Les liens de paiement s'ouvriront dès qu'il l'aura validé.
+Identifiant chez le prestataire acct_…7Q2F
+Branché le 02/12/2027 à 10:14 par S. Haddad

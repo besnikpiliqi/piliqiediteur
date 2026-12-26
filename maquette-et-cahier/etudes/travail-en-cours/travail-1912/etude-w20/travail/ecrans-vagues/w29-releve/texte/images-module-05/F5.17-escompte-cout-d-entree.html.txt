@@ -1,0 +1,117 @@
+Nouvelle facture d'achat
+Annotation de maquette · ne se code pas
+Correction proposée · F5.17 · Le champ « Escompte obtenu » de la saisie d'une facture d'achat. Aujourd'hui : l'escompte saisi n'entre pas dans le coût d'entrée : « HT, s'il figure sur la facture. » Proposé : l'escompte que la facture a déjà déduit baisse le coût d'entrée des lignes, réparti selon leur HT : « Déduit sur la facture : il baisse le coût d'entrée des lignes. »
+R50 · coût d'entrée d'un produit : prix HT net de remises et d'escompte, plus les frais d'approche, plus la TVA qu'on ne récupère pas ; coût moyen pondéré arrondi au dix-millième d'euro.
+Source · prix-et-tva-des-achats.md : « Escompte déduit sur la facture ».
+Note · escompte de 20,00 € HT réparti en 14,92 € et 5,08 € sur les deux lignes.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+N° de facture du fournisseur * [CHAMP DM-2027-12-0517]
+Date de la facture du fournisseur * [CHAMP 03/12/2027]
+Escompte obtenu [CHAMP 20,00] € Déduit sur la facture : il baisse le coût d'entrée des lignes.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+CHG-USBC20 · Chargeur USB-C 20 W
+50
+12,87 €
+20 %
+643,50 €
+Retirer
+CAB-USBC1 · Câble USB-C 1 m
+40
+5,48 €
+20 %
+219,20 €
+Retirer
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP ]
+Total du lot hors TVA [CHAMP ] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Ajouter le lot
+Total de la facture d'achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA)
+Créer
+Annuler

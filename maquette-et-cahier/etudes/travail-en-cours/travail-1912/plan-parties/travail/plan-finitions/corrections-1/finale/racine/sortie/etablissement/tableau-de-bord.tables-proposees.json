@@ -1,0 +1,80 @@
+[
+ {
+  "table": "reprises_totaux",
+  "partie_proprietaire": "etablissement/tableau-de-bord",
+  "niveau": "Établissement",
+  "regle": "vitesse-et-tables-de-totaux.md:19",
+  "extrait": "pendant 30 jours, la page qui les montre dit, à qui la voit, « Les totaux de cette page ont été refaits cette nuit depuis vos documents et vos écritures : un écart de [montant] a été corrigé.",
+  "colonnes": "id bigint GENERATED ALWAYS AS IDENTITY ; societe_id bigint NOT NULL ; etablissement_id bigint NOT NULL, clé composée reprises_totaux_etablissement_fk (societe_id, etablissement_id) vers etablissements (societe_id, id) ON DELETE RESTRICT ; table_totaux text NOT NULL, CHECK reprises_totaux_table_ecrite (forme '^totaux_[a-z_]+$', longueur ≤ 63), table inscrite à RegistreDesTotaux ; jour date, CHECK reprises_totaux_jour_selon_la_table (obligatoire pour une table par jour, nom en « _jour » ; facultatif sinon, nul pour totaux_avoirs_ouverts) ; issue text NOT NULL, CHECK reprises_totaux_issue_connue IN ('refaite', 'echec') ; unite text NOT NULL DEFAULT 'centimes', CHECK reprises_totaux_unite_connue IN ('centimes', 'nombre') ; ecart bigint, CHECK reprises_totaux_ecart_d_une_reprise (non nul et différent de 0 si refaite, nul si echec) ; created_at timestamptz NOT NULL ; index reprises_totaux_lecture_idx (etablissement_id, table_totaux, created_at DESC) ; déclencheur reprises_totaux_ajout_seul (BEFORE UPDATE OR DELETE) ; sécurité au niveau des lignes : l'établissement de la session",
+  "raison": "Trace de chaque reprise de la nuit d'un total d'établissement : le message de 30 jours (écart et date) et « Contrôle échoué » tant que la dernière issue est un échec ; aucune table du découpage ni de cahier/2 ne la garde. Ajout seul, écrite par app:verifier-totaux (L91), lue par EtatDesTotaux sur son index : dernière issue de chaque table de la page (essai B22, 15 tampons) et écarts refaits des 30 derniers jours (B22c, 8 lignes). L'écart se compte en nombre pour une table qui ne garde que des nombres (compte des factures, totaux_factures_jour) ou quand seul un nombre diffère. Refus essayés (partie 5) : écart absent ou nul, établissement d'une autre société, nom hors forme, table par jour sans jour, unité inconnue, modification ; acceptées : reprise sans jour des avoirs ouverts, compte des factures en nombre."
+ },
+ {
+  "table": "reprises_totaux_societe",
+  "partie_proprietaire": "etablissement/tableau-de-bord",
+  "niveau": "Société",
+  "regle": "vitesse-et-tables-de-totaux.md:18",
+  "extrait": "`place_documents`, la place des documents déposés, table de la société (`BelongsToSociete`",
+  "colonnes": "id bigint GENERATED ALWAYS AS IDENTITY ; societe_id bigint NOT NULL, clé vers societes ON DELETE RESTRICT ; dossier_id bigint, clé composée reprises_totaux_societe_dossier_fk (societe_id, dossier_id) vers dossiers_cabinet (societe_id, id), seulement pour lignes_a_lettrer d'un dossier du cabinet (CHECK reprises_totaux_societe_dossier_des_lignes_a_lettrer) ; table_totaux text NOT NULL, CHECK reprises_totaux_societe_table_de_la_societe IN ('totaux_temps_jour', 'lignes_a_lettrer', 'place_documents', 'totaux_factures_jour') ; jour date, CHECK reprises_totaux_societe_jour_selon_la_table (obligatoire pour une table par jour, nul sinon) ; issue text NOT NULL, CHECK reprises_totaux_societe_issue_connue IN ('refaite', 'echec') ; unite text NOT NULL, CHECK reprises_totaux_societe_unite_de_la_table (octets pour place_documents, minutes pour totaux_temps_jour, nombre pour totaux_factures_jour, centimes ou nombre pour lignes_a_lettrer) ; ecart bigint, CHECK reprises_totaux_societe_ecart_d_une_reprise (non nul et différent de 0 si refaite, nul si echec) ; created_at timestamptz NOT NULL ; index reprises_totaux_societe_lecture_idx (societe_id, table_totaux, created_at DESC) ; déclencheur reprises_totaux_societe_ajout_seul (BEFORE UPDATE OR DELETE) ; sécurité au niveau des lignes : la société de la session",
+  "raison": "Même trace pour les tables de totaux que vitesse-et-tables-de-totaux.md:18 met hors de l'établissement (totaux_temps_jour du cabinet, lignes_a_lettrer de la société ou d'un dossier du cabinet, place_documents, compte des factures reçues « À attribuer ») : une table d'établissement ne peut pas les porter. La place des documents se compte en octets (vitesse-et-tables-de-totaux.md:97), le temps en minutes (:39), le compte des factures en nombre : l'écart porte son unité, que la page qui le montre écrit. Ajout seul, écrite par app:verifier-totaux (L91), lue par EtatDesTotaux. Essai B22b : dernière reprise de chaque table de la société par son index, 9 tampons, sur 15 006 reprises ; refus essayés (partie 5) : table hors liste, unité contraire à la table, jour contraire à la table, dossier hors des lignes à lettrer, dossier absent des dossiers de la société (clé composée), écart nul, effacement."
+ },
+ {
+  "table": "questions_pieces",
+  "partie_proprietaire": "cabinet/ventes-et-achats",
+  "niveau": "Lien (société cliente)",
+  "colonne_seule": true,
+  "regle": "vitesse-et-tables-de-totaux.md:45",
+  "extrait": "l'établissement copié du suivi de la pièce",
+  "colonnes": "etablissement_id bigint NOT NULL, copié du suivi de la pièce à la création, clé composée (societe_id, etablissement_id) vers etablissements",
+  "raison": "La règle demande l'index (societe_id, lien_id, etablissement_id, statut) et la colonne, que cahier/2 ne donne pas ; sans elle l'« À faire » de l'établissement et N15.5 ne peuvent filtrer par l'établissement. Avec elle, l'index de la règle sert aussi le panneau (saut de PostgreSQL 18 sur lien_id : essais F08b et N15.5, passent)."
+ },
+ {
+  "table": "clients",
+  "partie_proprietaire": "etablissement/clients",
+  "niveau": "Établissement",
+  "colonne_seule": true,
+  "regle": "tableau-de-bord.md:57",
+  "extrait": "la fiche dont l'anonymisation a été refusée, une fois la facture réglée, le devis répondu ou le brouillon clos",
+  "colonnes": "anonymisation_refusee_le timestamptz, écrite par le refus de W2 (catalogue.md:34), remise à nul par l'anonymisation ; index partiel (etablissement_id, anonymisation_refusee_le) WHERE anonymisation_refusee_le IS NOT NULL AND anonymise_le IS NULL",
+  "raison": "Rien dans clients (cahier/2) ne garde qu'une anonymisation a été refusée : l'entrée « anonymisation devenue possible » ne peut se lire sans relire toutes les fiches. Essai F15d : l'index partiel rend les 26 fiches refusées, puis une facture ouverte et un devis en cours sont cherchés pour chaque fiche par factures_client_ouvertes_idx et devis_client_en_cours_idx (index demandés à etablissement/factures et etablissement/devis), 123 tampons ; sans ces deux index (F15c), 1 389 à 1 781 tampons au total selon le plan que choisit le planificateur (factures soldées relues par factures_client_idx, ou factures ouvertes de l'établissement relues par factures_tri_restant_du_idx et factures_brouillons_vendeur_idx ; devis repassés par devis_a_suivre_idx)."
+ },
+ {
+  "table": "remboursements_signales",
+  "partie_proprietaire": "etablissement/paiement-en-ligne",
+  "niveau": "Établissement",
+  "colonne_seule": true,
+  "regle": "tableau-de-bord.md:58",
+  "extrait": "remboursement à noter ou en échec",
+  "colonnes": "echec_le timestamptz, date de l'échec signalé par le prestataire",
+  "raison": "cahier/2 n'a aucune colonne pour un remboursement en échec ; l'entrée le compte parmi ceux à noter, sur remboursements_signales_a_noter_idx (essai F12 : passe)."
+ },
+ {
+  "table": "devis",
+  "partie_proprietaire": "etablissement/devis",
+  "niveau": "Établissement",
+  "colonne_seule": true,
+  "regle": "tables-de-la-base.md:60",
+  "extrait": "Chaque ligne qu'un écran, une adresse, un geste, un fichier ou un message désigne a une colonne `uuid`",
+  "colonnes": "uuid uuid NOT NULL DEFAULT uuidv7(), unique (etablissement_id, uuid) ; index partiel devis_a_suivre_idx (etablissement_id, statut, date_validite) WHERE statut IN ('brouillon', 'envoye', 'accepte')",
+  "raison": "Les entrées des devis (N12b, N13) désignent un devis ; cahier/2 ne lui donne pas d'uuid. L'index partiel est demandé avec (essai F04 : passe)."
+ },
+ {
+  "table": "rachats",
+  "partie_proprietaire": "etablissement/livre-de-police",
+  "niveau": "Établissement",
+  "colonne_seule": true,
+  "regle": "livre-de-police-et-occasion.md:82",
+  "extrait": "Le dépôt se reçoit par une inscription de nature « Dépôt »",
+  "colonnes": "nature text NOT NULL DEFAULT 'rachat' CHECK IN ('rachat', 'depot')",
+  "raison": "rachats (cahier/2) n'a pas de nature : un dépôt ne s'y distingue pas d'un rachat, et contrats_depot ne peut viser que les inscriptions « Dépôt »."
+ },
+ {
+  "table": "devis",
+  "partie_proprietaire": "etablissement/devis",
+  "niveau": "Établissement",
+  "colonne_seule": true,
+  "regle": "devis.md:56",
+  "extrait": "(« Noter une rétractation » : date de réception, pièce)",
+  "colonnes": "retractation_recue_le date (date de réception, écrite par « Noter une rétractation » ou par « Confirmer la rétractation » du lien) ; retractation_piece : fichier de la pièce dans le stockage objet, vide pour la rétractation faite par le lien",
+  "raison": "Entrée « Émettez l'avoir de la rétractation », puis le remboursement à faire dans les quatorze jours (devis.md:56) : cahier/2 devis n'a que statut et accepte_le, sans la date de réception qui fait courir le délai. Index à demander avec les entrées des devis (L25) : non essayé."
+ }
+]

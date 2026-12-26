@@ -1,0 +1,3212 @@
+{
+ "partie": "societe/comptes",
+ "ecrans": [
+  {
+   "code": "E21.2",
+   "galerie": "Comptes : colonne « Paie »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie.html",
+     "titre": "Comptes : colonne « Paie »"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection.html",
+     "titre": "Comptes : colonne « Paie » (administrateur d’une sélection)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-E21.2-comptes-suspendus-et-retires.html",
+     "titre": "Comptes · Comptes suspendus et retirés"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-21-E21.2-fiche-compte-dirigeant-non-salarie.html",
+     "titre": "Comptes · J. Masson"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptes",
+     "J. Masson",
+     "Notes de frais"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nom",
+       "Identifiant",
+       "Rôle",
+       "Établissements",
+       "Paie iIl lit la paie de ses seuls établissements employeurs,",
+       "Statut",
+       "À surveiller",
+       "Actions"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "S. Haddad",
+       "48207913",
+       "Propriétaire",
+       "Tous les établissements",
+       "Oui",
+       "Actif",
+       "—",
+       "Fiche"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rôle",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Propriétaire",
+       "Vendeur",
+       "Observateur",
+       "Responsable",
+       "Administrateur"
+      ]
+     },
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Actif",
+       "Suspendu",
+       "Retiré"
+      ]
+     },
+     {
+      "libelle": "Mot de passe encore l’identifiant",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     },
+     {
+      "libelle": "Dirigeant non salarié",
+      "type": "checkbox",
+      "nom": "dirigeant"
+     }
+    ],
+    "termes": [
+     [
+      "Nom",
+      "J. Masson"
+     ],
+     [
+      "Identifiant de connexion",
+      "60471398"
+     ],
+     [
+      "Rôle dans la société",
+      "Propriétaire"
+     ],
+     [
+      "Statut",
+      "Actif"
+     ],
+     [
+      "Établissements",
+      "Tous les établissements"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie.html"
+    },
+    {
+     "libelle": "Créer un administrateur N",
+     "sorte": "mène à",
+     "cible": "N9.10 · Créer un administrateur · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-101-comptes-colonne-paie.html"
+    },
+    {
+     "libelle": "Réintégrer",
+     "sorte": "mène à",
+     "cible": "21:E21.2-fenetre-reintegrer-un-compte.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-comptes-suspendus-et-retires.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "mène à",
+     "cible": "21:E21.2-fenetre-reactiver-un-compte.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-comptes-suspendus-et-retires.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N21.3 · Comptes · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-fiche-compte-dirigeant-non-salarie.html"
+    },
+    {
+     "libelle": "Transmettre la propriété",
+     "sorte": "mène à",
+     "cible": "T8 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-fiche-compte-dirigeant-non-salarie.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "N21.3 · Comptes · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-21-E21.2-fiche-compte-dirigeant-non-salarie.html"
+    }
+   ]
+  },
+  {
+   "code": "E4.13",
+   "galerie": "Comptes · portée et autorisations de société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+     "titre": "Comptes · portée et autorisations de société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L. Fontaine",
+     "Établissements",
+     "Autorisations de société"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Rôle",
+       "Autorisations"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Tous les établissements, présents et futurs",
+       "Administrateur",
+       "Tous les droits de gestion de l’établissement, sans la vente"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Nom",
+      "L. Fontaine"
+     ],
+     [
+      "Identifiant de connexion",
+      "73019482"
+     ],
+     [
+      "Adresse e-mail de contact",
+      "l.fontaine@mobile-express.example"
+     ],
+     [
+      "Rôle dans la société",
+      "Administrateur"
+     ],
+     [
+      "Statut",
+      "Actif"
+     ],
+     [
+      "Mot de passe",
+      "Choisi par la personne"
+     ],
+     [
+      "Dernière connexion",
+      "le 02/12/2027 à 18:20"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Modifier la portée et les autorisations de société",
+     "intitules": [
+      "Modifier la portée et les autorisations de société",
+      "Accès aux établissements",
+      "Autorisations de société"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Tous les établissements, présents et futurs",
+       "type": "radio",
+       "nom": "portee"
+      },
+      {
+       "libelle": "Une sélection d’établissements",
+       "type": "radio",
+       "nom": "portee"
+      },
+      {
+       "libelle": "Établissements : créer (avec tous les établissements), modifier, fermer et rouvrir",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "Responsables : nommer et retirer les responsables de ses établissements, créer leur compte et leur r",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "Paramètres de la société : identité légale, siège, TVA et fin d’exercice (avec tous les établissemen",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "Accès : redonner l’accès aux vendeurs et aux observateurs de ses établissements (la personne présent",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "Gérer les fournisseurs de la sociétéCréer, modifier, archiver et restaurer les fiches des fournisseu",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "Tenir la comptabilité (avec tous les établissements)Banque, écritures, lettrage, contrôles et travau",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "PaieOuvrir « Rémunérations » et les pièces de paie.",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "Suivre la plateforme agrééeVoir la connexion et les adresses, et relancer une transmission interromp",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "Attribuer les factures reçuesChoisir l’établissement d’une facture reçue qui n’a pas trouvé le sien.",
+       "type": "checkbox",
+       "nom": "aut"
+      },
+      {
+       "libelle": "E-reporting : voir les périodes de la sociétéLire les périodes, leurs totaux, leurs états et leurs r",
+       "type": "checkbox",
+       "nom": "aut"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "E21.2 · Comptes : colonne « Paie »",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "mène à",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe-de-l-etablissement",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    },
+    {
+     "libelle": "Modifier sa portée et ses autorisations de société",
+     "sorte": "affiche",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    },
+    {
+     "libelle": "Changer de rôle",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · changer de rôle · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    },
+    {
+     "libelle": "Transmettre la propriété",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · transmettre la propriété · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · suspendre un compte · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · retirer un compte de la société · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    },
+    {
+     "libelle": "Modifier la portée et les autorisations de société L. Fontaine · Administrateur Accès aux établissements Tous les établi",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-04-E4.13-101-comptes-portee-et-autorisations-de-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.10",
+   "galerie": "Comptes et rôles",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html",
+     "titre": "Comptes et rôles"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nom",
+       "Identifiant",
+       "Rôle",
+       "Établissements",
+       "Statut",
+       "À surveiller",
+       "Actions"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "S. Haddad",
+       "48207913",
+       "Propriétaire",
+       "Tous les établissements",
+       "Actif",
+       "—",
+       "Fiche"
+      ]
+     },
+     {
+      "colonnes": [
+       "Autorisation",
+       "Portée",
+       "Ce qu’elle permet"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Suivre la plateforme agréée",
+       "Société",
+       "Voir la connexion, les adresses et relancer une transmission"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rôle",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Propriétaire",
+       "Vendeur",
+       "Observateur",
+       "Responsable",
+       "Administrateur"
+      ]
+     },
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Actif",
+       "Suspendu",
+       "Retiré"
+      ]
+     },
+     {
+      "libelle": "Mot de passe encore l’identifiant",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html"
+    },
+    {
+     "libelle": "Créer un administrateur N",
+     "sorte": "mène à",
+     "cible": "N9.10 · Créer un administrateur · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.8",
+   "galerie": "Accueil · nomination déjà décidée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html",
+     "titre": "Accueil · nomination déjà décidée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Mon expert-comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "Ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Découper par",
+      "type": "select",
+      "choix": [
+       "Mois",
+       "Trimestre",
+       "Année"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Cumul depuis le début de l’année",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes par vendeurVentes et achats HT par moisChiffre d’affaires HT p",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes par vendeur",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Écart en % sur un an"
+      ]
+     },
+     {
+      "libelle": "Ajouter la tendance",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "TVA collectée",
+      "2 994,71 €"
+     ],
+     [
+      "− TVA déductible",
+      "1 736,93 €"
+     ],
+     [
+      "TVA du mois",
+      "1 257,78 €"
+     ],
+     [
+      "− Crédit reporté",
+      "0,00 €"
+     ],
+     [
+      "= À payer",
+      "1 257,78 €"
+     ]
+    ],
+    "cartes": [
+     "Chiffre d’affaires HT par moisBarresLignesÉcart en % sur un an✓BarresLignesÉcart en % sur un anAjouter la tendanceLes ventes HT émises, moin"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E9.3 · Ventes",
+     "partie_cible": "societe/ventes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Attribuer",
+     "sorte": "mène à",
+     "cible": "N9.5 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N9.6 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "✓Barres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Lignes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Écart en % sur un an",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Voir les chiffres",
+     "sorte": "mène à",
+     "cible": "N9.8 · Chiffres détaillés d’un graphique · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Mon expert-comptable · vu par le propriétaire · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "10",
+     "sorte": "mène à",
+     "cible": "E6.12 · Ventes",
+     "partie_cible": "societe/ventes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stoc",
+     "sorte": "mène à",
+     "cible": "E11.2 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-09-E9.8-a-faire-nomination-deja-decidee.html"
+    }
+   ]
+  },
+  {
+   "code": "EM06",
+   "galerie": "E-mail · transmission, la proposition",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM06-transmission-proposition.html",
+     "titre": "E-mail · transmission, la proposition"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Le propriétaire de la SAS Mobile Express vous propose la propriété"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "l.fontaine@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Le propriétaire de la SAS Mobile Express vous propose la propriété"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir la proposition",
+     "sorte": "mène à",
+     "cible": "T1 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM06-transmission-proposition.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM06-transmission-proposition.html"
+    }
+   ]
+  },
+  {
+   "code": "EM06b",
+   "galerie": "E-mail · transmission, le refus",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM06b-transmission-refus.html",
+     "titre": "E-mail · transmission, le refus"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L. Fontaine a refusé la propriété"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "s.haddad@exemple.fr"
+     ],
+     [
+      "Objet",
+      "L. Fontaine a refusé la propriété"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM06b-transmission-refus.html"
+    }
+   ]
+  },
+  {
+   "code": "EM06c",
+   "galerie": "E-mail · transmission, l’acceptation",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM06c-transmission-acceptation.html",
+     "titre": "E-mail · transmission, l’acceptation"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L. Fontaine a accepté la propriété"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "s.haddad@exemple.fr"
+     ],
+     [
+      "Objet",
+      "L. Fontaine a accepté la propriété"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM06c-transmission-acceptation.html"
+    }
+   ]
+  },
+  {
+   "code": "N10.3",
+   "galerie": "Nomination annulée · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/N10.3-annulation-nomination-administrateur.html",
+     "titre": "Nomination annulée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-10/N10.3-nomination-administrateur-gardee.html",
+     "titre": "Nomination gardée · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Mon expert-comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "Ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Découper par",
+      "type": "select",
+      "choix": [
+       "Mois",
+       "Trimestre",
+       "Année"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Cumul depuis le début de l’année",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes par vendeurVentes et achats HT par moisChiffre d’affaires HT p",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes par vendeur",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Écart en % sur un an"
+      ]
+     },
+     {
+      "libelle": "Ajouter la tendance",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "TVA collectée",
+      "2 994,71 €"
+     ],
+     [
+      "− TVA déductible",
+      "1 736,93 €"
+     ],
+     [
+      "TVA du mois",
+      "1 257,78 €"
+     ],
+     [
+      "− Crédit reporté",
+      "0,00 €"
+     ],
+     [
+      "= À payer",
+      "1 257,78 €"
+     ]
+    ],
+    "cartes": [
+     "Chiffre d’affaires HT par moisBarresLignesÉcart en % sur un an✓BarresLignesÉcart en % sur un anAjouter la tendanceLes ventes HT émises, moin"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Noter une CA3",
+     "sorte": "mène à",
+     "cible": "N10.1 · TVA",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "✓Barres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Lignes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Écart en % sur un an",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Voir les chiffres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Mon expert-comptable · vu par le propriétaire · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "10",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock",
+     "sorte": "mène à",
+     "cible": "E11.1 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stoc",
+     "sorte": "mène à",
+     "cible": "E11.2 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-10/N10.3-annulation-nomination-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.1",
+   "galerie": "Comptes · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.1-comptes-lebrun-mobile-vu-n-lebrun.html",
+     "titre": "Comptes · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nom",
+       "Identifiant",
+       "Rôle",
+       "Établissements",
+       "Paie iIl lit la paie de ses seuls établissements employeurs,",
+       "Statut",
+       "À surveiller",
+       "Actions"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "N. Lebrun",
+       "52048617",
+       "Propriétaire",
+       "Tous les établissements",
+       "Oui",
+       "Actif",
+       "—",
+       "Fiche"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rôle",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Propriétaire",
+       "Responsable",
+       "Vendeur"
+      ]
+     },
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Actif",
+       "Suspendu",
+       "Retiré"
+      ]
+     },
+     {
+      "libelle": "Mot de passe encore l’identifiant",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-comptes-lebrun-mobile-vu-n-lebrun.html"
+    },
+    {
+     "libelle": "Créer un administrateur N",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-comptes-lebrun-mobile-vu-n-lebrun.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-comptes-lebrun-mobile-vu-n-lebrun.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.1-comptes-lebrun-mobile-vu-n-lebrun.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.3",
+   "galerie": "Comptes · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.3-comptes-atelier-morel-vu-j-morel.html",
+     "titre": "Comptes · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-comptes-atelier-morel-vu-n-bernard-administrateu.html",
+     "titre": "Comptes · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-comptes-societe-vu-c-lemoine-administrateur-tous.html",
+     "titre": "Comptes · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.3-comptes-troc-multimedia-vu-j-masson.html",
+     "titre": "Comptes · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nom",
+       "Identifiant",
+       "Rôle",
+       "Établissements",
+       "Paie iIl lit la paie de ses seuls établissements employeurs,",
+       "Statut",
+       "À surveiller",
+       "Actions"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "J. Morel",
+       "80315462",
+       "Propriétaire",
+       "Tous les établissements",
+       "Oui",
+       "Actif",
+       "—",
+       "Fiche"
+      ]
+     },
+     {
+      "colonnes": [
+       "Nom",
+       "Identifiant",
+       "Rôle",
+       "Établissements",
+       "Paie iIl lit la paie de ses seuls établissements employeurs,",
+       "Statut",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "N. Bernard",
+       "27194608",
+       "Administrateur",
+       "Tous les établissements",
+       "—",
+       "Actif",
+       "Fiche"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rôle",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Propriétaire",
+       "Administrateur"
+      ]
+     },
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Actif",
+       "Suspendu",
+       "Retiré"
+      ]
+     },
+     {
+      "libelle": "Mot de passe encore l’identifiant",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-comptes-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Créer un administrateur N",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-comptes-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-comptes-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-comptes-atelier-morel-vu-j-morel.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E21.2 · Comptes · J. Masson",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N21.3-comptes-troc-multimedia-vu-j-masson.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.2",
+   "galerie": "Nomination annulée · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.2-annulation-nomination-responsable-administrateur.html",
+     "titre": "Nomination annulée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.2-nomination-responsable-gardee-proprietaire.html",
+     "titre": "Nomination gardée · S. Haddad · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Mon expert-comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Découper par",
+      "type": "select",
+      "choix": [
+       "Mois",
+       "Trimestre",
+       "Année"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Cumul depuis le début de l’année",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes par vendeurVentes et achats HT par moisChiffre d’affaires HT p",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes par vendeur",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Écart en % sur un an"
+      ]
+     },
+     {
+      "libelle": "Ajouter la tendance",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "TVA collectée",
+      "2 994,71 €"
+     ],
+     [
+      "− TVA déductible",
+      "1 736,93 €"
+     ],
+     [
+      "TVA du mois",
+      "1 257,78 €"
+     ],
+     [
+      "− Crédit reporté",
+      "0,00 €"
+     ],
+     [
+      "= À payer",
+      "1 257,78 €"
+     ]
+    ],
+    "cartes": [
+     "Chiffre d’affaires HT par moisBarresLignesÉcart en % sur un an✓BarresLignesÉcart en % sur un anAjouter la tendanceLes ventes HT émises, moin"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion · la session a pris fin",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "✓Barres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Lignes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Écart en % sur un an",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Voir les chiffres",
+     "sorte": "mène à",
+     "cible": "F11.3 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Mon expert-comptable · vu par le propriétaire · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "10",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stoc",
+     "sorte": "mène à",
+     "cible": "E11.2 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-26/N26.2-annulation-nomination-responsable-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.22",
+   "galerie": "Comptes · administration du cabinet · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/N26.22-administration-societe-cabinet-page-comptes.html",
+     "titre": "Comptes · administration du cabinet · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nom",
+       "Identifiant",
+       "Rôle",
+       "Statut",
+       "Actions"
+      ],
+      "lignes": 5,
+      "exemple": [
+       "Paul R.",
+       "40718263",
+       "Membre du cabinet",
+       "Actif",
+       "Transmettre la propriété"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/N26.22-administration-societe-cabinet-page-comptes.html"
+    },
+    {
+     "libelle": "Membres et équipes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-26b/N26.22-administration-societe-cabinet-page-comptes.html"
+    },
+    {
+     "libelle": "Transmettre la propriété",
+     "sorte": "mène à",
+     "cible": "T8 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-26b/N26.22-administration-societe-cabinet-page-comptes.html"
+    }
+   ]
+  },
+  {
+   "code": "N4.13",
+   "galerie": "Comptes · changer de rôle · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html",
+     "titre": "Comptes · changer de rôle · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.13-fiche-administrateur-apres-enregistrement-sa-por.html",
+     "titre": "Comptes · fiche après enregistrement · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.13-retrait-compte-administrateur-fontaine-societe-c.html",
+     "titre": "Comptes · retirer un compte de la société · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.13-suspension-compte-administrateur-fontaine-confir.html",
+     "titre": "Comptes · suspendre un compte · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-04/N4.13-transmission-propriete-societe-administrateur-fo.html",
+     "titre": "Comptes · transmettre la propriété · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L. Fontaine",
+     "Établissements",
+     "Autorisations de société"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "Rôle",
+       "Autorisations"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Tous les établissements, présents et futurs",
+       "Administrateur",
+       "Tous les droits de gestion de l’établissement, sans la vente"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Nom",
+      "L. Fontaine"
+     ],
+     [
+      "Identifiant de connexion",
+      "73019482"
+     ],
+     [
+      "Adresse e-mail de contact",
+      "l.fontaine@mobile-express.example"
+     ],
+     [
+      "Rôle dans la société",
+      "Administrateur"
+     ],
+     [
+      "Statut",
+      "Actif"
+     ],
+     [
+      "Mot de passe",
+      "Choisi par la personne"
+     ],
+     [
+      "Dernière connexion",
+      "le 02/12/2027 à 18:20"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Changer de rôle",
+     "intitules": [
+      "Changer de rôle",
+      "Nouveau rôle"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Responsable de son établissement",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "Vendeur",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "Observateur",
+       "type": "radio",
+       "nom": "role"
+      },
+      {
+       "libelle": "Établissement de son identifiant",
+       "type": "select",
+       "choix": [
+        "Paris 11e · Oberkampf",
+        "Montreuil · Croix-de-Chavaux",
+        "Vincennes · Château"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer de la société",
+     "intitules": [
+      "Retirer de la société"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Suspendre",
+     "intitules": [
+      "Suspendre"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Transmettre la propriété",
+     "intitules": [
+      "Transmettre la propriété"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password",
+       "nom": "mdp"
+      }
+     ],
+     "termes": [
+      [
+       "Administrateur qui devient propriétaire",
+       "L. Fontaine · l.fontaine@mobile-express.example"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Redonner l’accès",
+     "sorte": "mène à",
+     "cible": "N1.3 · Redonner l’accès · A. Vidal",
+     "partie_cible": "etablissement/equipe-de-l-etablissement",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Modifier sa portée et ses autorisations de société",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Changer de rôle",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Transmettre la propriété",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-04/N4.13-changement-role-administrateur-fontaine-fenetre.html"
+    },
+    {
+     "libelle": "Changer de rôle",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-fiche-administrateur-apres-enregistrement-sa-por.html"
+    },
+    {
+     "libelle": "Retirer de la société",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-retrait-compte-administrateur-fontaine-societe-c.html"
+    },
+    {
+     "libelle": "Suspendre",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-suspension-compte-administrateur-fontaine-confir.html"
+    },
+    {
+     "libelle": "Transmettre la propriété",
+     "sorte": "affiche",
+     "cible": "N4.13 · Comptes · transmettre la propriété · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-04/N4.13-transmission-propriete-societe-administrateur-fo.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-04/N4.13-transmission-propriete-societe-administrateur-fo.html"
+    },
+    {
+     "libelle": "Envoyer la proposition",
+     "sorte": "mène à",
+     "cible": "2:T9-transmission-en-attente.html",
+     "partie_cible": "?",
+     "zone": "fenetre",
+     "premiere_page": "images-module-04/N4.13-transmission-propriete-societe-administrateur-fo.html"
+    }
+   ]
+  },
+  {
+   "code": "N5.9",
+   "galerie": "Nomination annulée · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N5.9-annulation-nomination-administrateur.html",
+     "titre": "Nomination annulée · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N5.9-nomination-administrateur-gardee.html",
+     "titre": "Nomination gardée · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "MOBILE EXPRESS",
+     "Bonjour S. Haddad",
+     "À faire",
+     "Chiffre d’affaires HT par mois",
+     "TVA à payer par mois (estimation)",
+     "Chiffre d’affaires par établissement",
+     "Vérification de la société",
+     "Mon expert-comptable",
+     "Vos établissements"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Établissement",
+       "SIRET",
+       "État",
+       "À encaisser",
+       "Restant dû",
+       "dont en retard",
+       "À faire"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Paris 11e · Oberkampf (PAR)",
+       "00556990000011 · établissement vérifié",
+       "Ouvert",
+       "10",
+       "1 343,62 €",
+       "3 · 165,32 €",
+       "2 brouillons de facture · 1 devis qui expire · 1 achat à val"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "12 derniers mois",
+       "Année 2027 (exercice en cours)",
+       "Année 2026 (exercice précédent)"
+      ]
+     },
+     {
+      "libelle": "Découper par",
+      "type": "select",
+      "choix": [
+       "Mois",
+       "Trimestre",
+       "Année"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous mes établissements",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Comparer avec l’année précédente",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Cumul depuis le début de l’année",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Ajouter un graphique— Choisir —Ventes par vendeurVentes et achats HT par moisChiffre d’affaires HT p",
+      "type": "select",
+      "choix": [
+       "— Choisir —",
+       "Ventes par vendeur",
+       "Ventes et achats HT par mois",
+       "Chiffre d’affaires HT par an",
+       "Marge brute HT par mois",
+       "Ventes par taux de TVA",
+       "Particuliers et professionnels",
+       "Encaissements par mode de paiement",
+       "Meilleurs produits",
+       "Meilleurs clients",
+       "Achats par fournisseur",
+       "Factures à encaisser par ancienneté"
+      ]
+     },
+     {
+      "libelle": "Type du graphique",
+      "type": "select",
+      "choix": [
+       "Barres",
+       "Lignes",
+       "Écart en % sur un an"
+      ]
+     },
+     {
+      "libelle": "Ajouter la tendance",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [
+     [
+      "TVA collectée",
+      "2 994,71 €"
+     ],
+     [
+      "− TVA déductible",
+      "1 736,93 €"
+     ],
+     [
+      "TVA du mois",
+      "1 257,78 €"
+     ],
+     [
+      "− Crédit reporté",
+      "0,00 €"
+     ],
+     [
+      "= À payer",
+      "1 257,78 €"
+     ]
+    ],
+    "cartes": [
+     "À faireAchats à vérifier · 4 factures semblent saisies deux foisMême fournisseur, même numéro de facture, même montant.Voir la liste",
+     "Chiffre d’affaires HT par moisBarresLignesÉcart en % sur un an✓BarresLignesÉcart en % sur un anAjouter la tendanceLes ventes HT émises, moin"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Voir la liste",
+     "sorte": "mène à",
+     "cible": "N5.9 · Tableau de bord",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "mène à",
+     "cible": "E9.7 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Voir",
+     "sorte": "mène à",
+     "cible": "N4.13 · Comptes · fiche après enregistrement · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "✓Barres",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Lignes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Écart en % sur un an",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Voir les chiffres",
+     "sorte": "mène à",
+     "cible": "N9.8 · Chiffres détaillés d’un graphique · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "Cabinet Exemple",
+     "sorte": "mène à",
+     "cible": "N9.1 · Mon expert-comptable · vu par le propriétaire · PILIQI",
+     "partie_cible": "societe/cabinet-comptable",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "10",
+     "sorte": "mène à",
+     "cible": "E6.12 · Ventes",
+     "partie_cible": "societe/ventes",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock",
+     "sorte": "mène à",
+     "cible": "E11.1 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    },
+    {
+     "libelle": "2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 3 produits en stoc",
+     "sorte": "mène à",
+     "cible": "E11.2 · Tableau de bord",
+     "partie_cible": "etablissement/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-24/N5.9-annulation-nomination-administrateur.html"
+    }
+   ]
+  },
+  {
+   "code": "N9.10",
+   "galerie": "Créer un administrateur · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N9.10-fenetre-creer-administrateur.html",
+     "titre": "Créer un administrateur · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N9.10-fenetre-creer-administrateur-apres.html",
+     "titre": "Administrateur créé · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptes"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Nom",
+       "Identifiant",
+       "Rôle",
+       "Établissements",
+       "Statut",
+       "À surveiller",
+       "Actions"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "S. Haddad",
+       "48207913",
+       "Propriétaire",
+       "Tous les établissements",
+       "Actif",
+       "—",
+       "Fiche"
+      ]
+     },
+     {
+      "colonnes": [
+       "Autorisation",
+       "Portée",
+       "Ce qu’elle permet"
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Suivre la plateforme agréée",
+       "Société",
+       "Voir la connexion, les adresses et relancer une transmission"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rôle",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Propriétaire",
+       "Vendeur",
+       "Observateur",
+       "Responsable",
+       "Administrateur"
+      ]
+     },
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Actif",
+       "Suspendu",
+       "Retiré"
+      ]
+     },
+     {
+      "libelle": "Mot de passe encore l’identifiant",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Créer un administrateur",
+     "intitules": [
+      "Créer un administrateur",
+      "Accès",
+      "Établissements de la sélection"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom complet",
+       "type": "text",
+       "nom": "nom"
+      },
+      {
+       "libelle": "Tous les établissements, présents et futurs",
+       "type": "radio",
+       "nom": "acces"
+      },
+      {
+       "libelle": "Une sélection d’établissements",
+       "type": "radio",
+       "nom": "acces"
+      },
+      {
+       "libelle": "Montreuil · Croix-de-Chavaux",
+       "type": "checkbox",
+       "nom": "etabs"
+      },
+      {
+       "libelle": "Paris 11e · Oberkampf",
+       "type": "checkbox",
+       "nom": "etabs"
+      },
+      {
+       "libelle": "Vincennes · Château",
+       "type": "checkbox",
+       "nom": "etabs"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-21/N9.10-fenetre-creer-administrateur.html"
+    },
+    {
+     "libelle": "Créer un administrateur N",
+     "sorte": "affiche",
+     "cible": "N9.10 · Créer un administrateur · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N9.10-fenetre-creer-administrateur.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N9.10-fenetre-creer-administrateur.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N9.10-fenetre-creer-administrateur.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N9.10-fenetre-creer-administrateur.html"
+    },
+    {
+     "libelle": "Créer l’administrateur",
+     "sorte": "mène à",
+     "cible": "N9.10 · Administrateur créé · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-21/N9.10-fenetre-creer-administrateur.html"
+    },
+    {
+     "libelle": "Créer un administrateur N",
+     "sorte": "mène à",
+     "cible": "N9.10 · Créer un administrateur · PILIQI",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N9.10-fenetre-creer-administrateur-apres.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E4.13 · Comptes · portée et autorisations de société",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-21/N9.10-fenetre-creer-administrateur-apres.html"
+    }
+   ]
+  },
+  {
+   "code": "T1",
+   "galerie": "Transmission de la propriété",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T1-transmission-proposition.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2-T1-transmission-proposition.html",
+     "titre": "Transmission de la propriété"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accepter la propriété de la société",
+     "Transmission de la propriété"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Transmission de la propriétéProposée par S. Haddad le 03/12/2027 à 10:05 · valable jusqu’au 04/12/2027 à 10:05 Il reste 23 h 41Propriétaire "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T1-transmission-proposition.html"
+    },
+    {
+     "libelle": "Refuser la proposition",
+     "sorte": "mène à",
+     "cible": "T2 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T1-transmission-proposition.html"
+    },
+    {
+     "libelle": "Accepter la propriété",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T1-transmission-proposition.html"
+    },
+    {
+     "libelle": "Accepter la propriété",
+     "sorte": "mène à",
+     "cible": "T3 · Propriété acceptée",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-2-T1-transmission-proposition.html"
+    }
+   ]
+  },
+  {
+   "code": "T2",
+   "galerie": "Transmission de la propriété",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T2-transmission-refus.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2-T2-transmission-refus.html",
+     "titre": "Transmission de la propriété"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accepter la propriété de la société",
+     "Transmission de la propriété"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Transmission de la propriétéProposée par S. Haddad le 03/12/2027 à 10:05 · valable jusqu’au 04/12/2027 à 10:05 Il reste 23 h 41Propriétaire "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Refuser la proposition",
+     "intitules": [
+      "Refuser la proposition"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Je refuse la propriété de la société.",
+       "type": "checkbox",
+       "nom": "refus"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T2-transmission-refus.html"
+    },
+    {
+     "libelle": "Refuser la proposition",
+     "sorte": "affiche",
+     "cible": "T2 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T2-transmission-refus.html"
+    },
+    {
+     "libelle": "Accepter la propriété",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T2-transmission-refus.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "T1 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-T2-transmission-refus.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "T1 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-T2-transmission-refus.html"
+    },
+    {
+     "libelle": "Refuser la proposition",
+     "sorte": "mène à",
+     "cible": "E24.6 · « À faire » : vue de l’administrateur",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-T2-transmission-refus.html"
+    },
+    {
+     "libelle": "Accepter la propriété",
+     "sorte": "mène à",
+     "cible": "T3 · Propriété acceptée",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1c/images-module-2-T2-transmission-refus.html"
+    }
+   ]
+  },
+  {
+   "code": "T3",
+   "galerie": "Propriété acceptée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T3-transmission-acceptee.html",
+     "titre": "Propriété acceptée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "À faire en tant que propriétaire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À faire en tant que propriétaireSignez les attestations à la mainElles ne se signent pas dans l’application pour un propriétaire par transmi"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "T4",
+   "galerie": "Lien de transmission invalide",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/T4-transmission-expiree.html",
+     "titre": "Lien de transmission invalide"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ce lien n’est plus valable, ou il ne vous est pas destiné."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce lien n’est plus valable, ou il ne vous est pas destiné.Une proposition de transmission vaut 24 heures et ne s’accepte que connecté au com"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Retour à mon espace",
+     "sorte": "mène à",
+     "cible": "E24.6 · « À faire » : vue de l’administrateur",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-2/T4-transmission-expiree.html"
+    }
+   ]
+  },
+  {
+   "code": "T5",
+   "galerie": "Transmission de la propriété",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T5-transmission-adresse-changee.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T5-transmission-adresse-prise.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T5-transmission-mot-de-passe.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2-T5-transmission-adresse-changee.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2-T5-transmission-adresse-prise.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2-T5-transmission-mot-de-passe.html",
+     "titre": "Transmission de la propriété"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accepter la propriété de la société",
+     "Transmission de la propriété"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Transmission de la propriétéProposée par S. Haddad le 03/12/2027 à 10:05 · valable jusqu’au 04/12/2027 à 10:05 Il reste 23 h 41Propriétaire "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T5-transmission-adresse-changee.html"
+    },
+    {
+     "libelle": "Refuser la proposition",
+     "sorte": "mène à",
+     "cible": "T2 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T5-transmission-adresse-changee.html"
+    },
+    {
+     "libelle": "Accepter la propriété",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T5-transmission-adresse-changee.html"
+    },
+    {
+     "libelle": "Accepter la propriété",
+     "sorte": "affiche",
+     "cible": "T5 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T5-transmission-mot-de-passe.html"
+    }
+   ]
+  },
+  {
+   "code": "T6",
+   "galerie": "Transmission de la propriété",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2-T6-transmission-mot-de-passe-identifiant.html",
+     "titre": "Transmission de la propriété"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accepter la propriété de la société",
+     "Transmission de la propriété"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Transmission de la propriétéProposée par S. Haddad le 03/12/2027 à 10:05 · valable jusqu’au 04/12/2027 à 10:05 Il reste 23 h 41Propriétaire "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html"
+    },
+    {
+     "libelle": "Refuser la proposition",
+     "sorte": "mène à",
+     "cible": "T2 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html"
+    },
+    {
+     "libelle": "Accepter la propriété",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T6-transmission-mot-de-passe-identifiant.html"
+    }
+   ]
+  },
+  {
+   "code": "T7",
+   "galerie": "Transmission de la propriété",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2-T7-transmission-caisse-ouverte.html",
+     "titre": "Transmission de la propriété"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Accepter la propriété de la société",
+     "Transmission de la propriété"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Transmission de la propriétéProposée par S. Haddad le 03/12/2027 à 10:05 · valable jusqu’au 04/12/2027 à 10:05 Il reste 23 h 41Propriétaire "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Refuser la proposition",
+     "sorte": "mène à",
+     "cible": "T2 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html"
+    },
+    {
+     "libelle": "Accepter la propriété",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-T7-transmission-caisse-ouverte.html"
+    }
+   ]
+  },
+  {
+   "code": "T8",
+   "galerie": "Transmission de la propriété",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-T8-transmission-proposer.html",
+     "titre": "Transmission de la propriété"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-T8-transmission-proposer-refus-v2.html",
+     "titre": "Transmettre la propriété · refus (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Transmettre la propriété",
+     "Propriétaire de la société"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Propriétaire de la sociétéUn seul propriétaire par société, même avec plusieurs associés."
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Transmettre la propriété",
+     "intitules": [
+      "Transmettre la propriété",
+      "Administrateur qui devient propriétaire"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "L. Fontainel.fontaine@exemple.fr · administrateur de tous les établissements",
+       "type": "radio",
+       "nom": "adm"
+      },
+      {
+       "libelle": "K. PerrotPas encore d’adresse e-mail : elle est exigée pour recevoir le lien.",
+       "type": "radio",
+       "nom": "adm"
+      },
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password",
+       "nom": "mdp"
+      },
+      {
+       "libelle": "K. PerrotAdministrateur de tous les établissementsCe compte doit d’abord renseigner lui-même son adr",
+       "type": "radio",
+       "nom": "adm"
+      },
+      {
+       "libelle": "M. Jolym.joly@exemple.fr · administrateur de Fort-de-FranceCe compte doit d’abord choisir son propre",
+       "type": "radio",
+       "nom": "adm"
+      },
+      {
+       "libelle": "N. Garniers.haddad@exemple.fr · administrateur de tous les établissementsL’adresse de ce compte est ",
+       "type": "radio",
+       "nom": "adm"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-T8-transmission-proposer.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-T8-transmission-proposer.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E9.10 · Comptes et rôles",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-T8-transmission-proposer.html"
+    },
+    {
+     "libelle": "Envoyer la proposition",
+     "sorte": "mène à",
+     "cible": "2:T9-transmission-en-attente.html",
+     "partie_cible": "?",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-T8-transmission-proposer.html"
+    },
+    {
+     "libelle": "Envoyer la proposition",
+     "sorte": "affiche",
+     "cible": "T8 · Transmettre la propriété · refus (v2)",
+     "partie_cible": "societe/comptes",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-T8-transmission-proposer-refus-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "T9",
+   "galerie": "Transmission de la propriété · en attente (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-T9-transmission-en-attente-v2.html",
+     "titre": "Transmission de la propriété · en attente (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Transmission de la propriété",
+     "Où en est la proposition"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Où en est la propositionProposition envoyée à L. Fontaine03/12/2027 à 10:05En attente de son acceptationLe lien vaut jusqu’au 04/12/2027 à 1"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Annuler la transmission",
+     "sorte": "mène à",
+     "cible": "T8 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-T9-transmission-en-attente-v2.html"
+    },
+    {
+     "libelle": "Renvoyer le lien",
+     "sorte": "affiche",
+     "cible": "T9 · Transmission de la propriété · en attente (v2)",
+     "partie_cible": "societe/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-T9-transmission-en-attente-v2.html"
+    }
+   ]
+  }
+ ]
+}

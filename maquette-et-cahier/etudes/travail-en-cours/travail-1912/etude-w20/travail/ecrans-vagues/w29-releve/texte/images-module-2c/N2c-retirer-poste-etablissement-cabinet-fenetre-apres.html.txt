@@ -1,0 +1,50 @@
+Postes reconnus · poste retiré, établissement d'un cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Liste « Postes reconnus » d'un établissement du cabinet après « Confirmer » : « Poste du cabinet » est « Retiré », avec la date et qui l'a retiré, sans bouton « Retirer » (connexion-et-securite.md l. 75 et l. 77).
+Ajout · le retrait s'inscrit au journal d'audit ; la ligne du poste retiré s'efface un an après (connexion-et-securite.md l. 75 et l. 76).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple · Lyon 2e CABINET EXEMPLE · CAB
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Factures d'achat
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Relances
+Postes reconnus
+Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés.
+Reconnaître ce navigateur
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Poste du cabinet Retiré
+Claire D.
+12/03/2027
+03/12/2027
+Le 03/12/2027 par Claire D.
+Affichage de 1 à 1 sur 1 résultat

@@ -1,0 +1,175 @@
+## archives_fiscales | archives_fiscales.md | Établissement | nouvelle | [6 · Caisse et ventes](partie-06-caisse-
+   cols: id, etablissement_id, cloture_periode_id, chemin, taille, empreinte, signature, algorithme, cle_id, version_module, created_at
+     - chemin varchar(255) non | emplacement privé du fichier
+     - taille bigint non | octets
+## attestations_editeur | attestations_editeur.md | Établissement | nouvelle | [6 · Caisse et ventes](partie-06-caisse-
+   cols: id, uuid, etablissement_id, societe_id, version_majeure, date_acquisition, signataire_nom, denomination, siret, fichier_chemin, empreinte, delivree_le
+     - fichier_chemin varchar(255) non | clé tirée au hasard du fichier délivré
+## ca3_societe | ca3_societe.md | Société | nouvelle | [10 · Charges et TVA](partie-10-charges-
+   cols: id, uuid, societe_id, cadence, periode, origine, depot, etat, remplace_id, ligne_26, ligne_27, tva_nette_due, acomptes_imputes, depose_le, accuse_chemin, accuse_empreinte, telereglements, motif, saisi_par, saisi_par_nom, saisi_comme, cabinet_id, lien_id, source_declaration_id, transmise_au_titre_de, created_at
+     - accuse_chemin varchar(255) non | accusé de la DGFiP, fichier reçu ou copié dans la société
+## clients | clients.md | Établissement | à changer | [5 · Clients, produits, services, fourni
+   cols: id, etablissement_id, nom, type_client, siren, siret, numero_tva, etabli_en_france, identifiant_etranger, adresse, complement_adresse, code_postal, ville, pays, telephone, email, delai_paiement_jours, mode_paiement_prefere, notes, est_comptoir, import_fichier_id, created_at, updated_at, deleted_at, uuid, nom_contact, contact_efface_le, derniere_activite_le, anonymise_le, limitee_le, limitee_motif, limitation_levee_le
+     - import_fichier_id bigint oui | import qui a créé la fiche (date, fichier, source déclarée : `imports_fichiers`) ; vide pour une fiche saisie
+## decisions_associes | decisions_associes.md | Société | nouvelle | [15 · Autres missions du cabinet (M19 à 
+   cols: id, uuid, societe_id, dossier_id, exercice, nature, forme, decidee_le, affectation, remplace_id, chemin, taille, empreinte, cabinet_id, lien_id, saisi_par, membre_id, auteur_nom, auteur_qualite, created_at
+     - chemin varchar(255) non | PDF signé
+     - taille bigint non | 
+## demandes_documents | demandes_documents.md | Cabinet (société du cabinet) | nouvelle | [14 · Échanges entre le cabinet et le cl
+   cols: id, uuid, societe_id, dossier_id, cible_type, cible_id, periode_du, periode_au, objet, texte, nature, statut, echeance, relancee_le, relances, motif_sans_document, motif_redemande, annulee_par, annulee_par_nom, fil_id, client_societe_id, lien_id, piece_deposee_id, demandee_par, demandee_par_nom, created_at, updated_at
+## demandes_personnes | demandes_personnes.md | Société | nouvelle | [2 · Vérification de la société et journ
+   cols: id, uuid, societe_id, etat, personne_nom, personne_email, natures, recue_le, canal, texte_transmis, transmise_le, echeance_le, prolongee_le, prolongee_motif, prolongee_par, prolongee_par_nom, motifs_gardes, etablissement_id, client_id, etablissements_vises, notee_le, notee_par, notee_par_nom, repondue_le, repondue_par, repondue_par_nom, reponse_chemin, reponse_empreinte, effacee_le, created_at, updated_at
+     - reponse_chemin varchar(255) oui | clé tirée au hasard du PDF de la réponse, dans l'espace de la société ; vidée à l'effacement, le fichier effac
+## distributions | distributions.md | Société | nouvelle | [15 · Autres missions du cabinet (M19 à 
+   cols: id, uuid, societe_id, dossier_id, decision_id, nature, exercice, montant_total, mise_en_paiement_avant, mise_en_paiement_le, decision_justice_chemin, decision_justice_empreinte, cabinet_id, lien_id, saisi_par, membre_id, auteur_nom, auteur_qualite, created_at
+     - decision_justice_chemin varchar(255) oui | décision de justice qui prolonge le délai, en pièce
+## documents_remis | documents_remis.md | Lien (société cliente) | nouvelle | [14 · Échanges entre le cabinet et le cl
+   cols: id, uuid, societe_id, cabinet_id, lien_id, nature, titre, periode, source_nature, source_id, chemin, taille, empreinte, remis_le, remplace_id, remis_par, remis_par_nom, lu_le, lu_par, lu_par_nom, created_at
+     - chemin varchar(255) non | copie du fichier dans la société du client
+     - taille bigint non | 
+## dsn_societe | dsn_societe.md | Société | nouvelle | [15 · Autres missions du cabinet (M19 à 
+   cols: id, uuid, societe_id, dossier_id, etablissement_id, siret, mois, effectif_50_au_moins, paie_dans_le_mois, due_le, etat, derniere, depose_le, compte_rendu_chemin, compte_rendu_empreinte, motif_rejet, au_titre_de, cabinet_id, lien_id, saisi_par, membre_id, auteur_nom, auteur_qualite, created_at, updated_at
+     - compte_rendu_chemin varchar(255) oui | compte rendu du dépôt, en pièce
+## envois_documents | envois_documents.md | Établissement | à changer | [6 · Caisse et ventes](partie-06-caisse-
+   cols: id, etablissement_id, societe_id, document_type, document_id, destinataire, objet, message, nature, niveau_relance, statut, erreur, tentatives, derniere_erreur, prochaine_tentative_le, envoye_par, envoye_par_nom, envoye_le, created_at, updated_at
+## estimations_is | estimations_is.md | Cabinet (société du cabinet) | nouvelle | [15 · Autres missions du cabinet (M19 à 
+   cols: id, uuid, societe_id, dossier_id, exercice, resultat, resultat_saisi, reintegrations, deductions, taux_reduit_ca, taux_reduit_capital_libere, taux_reduit_detention, ca_250_millions_au_moins, impot, acomptes_verses, solde, solde_le, proposition, dernier_acompte_limite, etat, remplace_id, chemin, empreinte, prepare_par, prepare_par_nom, remis_par, remis_par_nom, remise_le, created_at, updated_at
+     - chemin varchar(255) oui | PDF remis
+## exports_personnes | exports_personnes.md | Société | nouvelle | [2 · Vérification de la société et journ
+   cols: id, uuid, societe_id, nature, demande_id, selection, etat, chemin, empreinte, taille, motif_echec, preparee_par, cabinet_id, lien_id, preparee_par_cabinet, preparee_par_nom, prepare_le, efface_le, created_at, updated_at
+     - chemin varchar(255) oui | clé tirée au hasard du ZIP dans l'espace de la société ; vidée à l'effacement, le fichier effacé
+     - taille bigint oui | taille du ZIP en octets
+## factures_editeur | factures_editeur.md | Société | nouvelle | [1 · Socle : sociétés, établissements, c
+   cols: id, uuid, societe_id, nature, facture_corrigee_id, numero_dans_la_serie, numero, mois, emise_le, client_denomination, client_siren, client_adresse, client_numero_tva, total_ht, total_tva, total_ttc, echeance_le, moyen_prevu, moyen_paiement_id, envoyee_le, reste_du, pdf_chemin, pdf_empreinte, transmission, reference_plateforme, deposee_le, statut_plateforme, statut_plateforme_le, conservee_jusqu_au, created_at, updated_at
+     - pdf_chemin varchar(255) non | chemin du PDF dans le stockage de l'éditeur
+## fec_generes | fec_generes.md | Cabinet (société du cabinet) | nouvelle | [13 · Production comptable du cabinet (M
+   cols: id, societe_id, dossier_id, exercice_id, motif, nom_fichier, chemin, taille, empreinte, controle, montant_et_sens, genere_par, genere_par_nom, created_at
+     - nom_fichier varchar(60) non | SIRENFECAAAAMMJJ
+     - chemin varchar(255) non | 
+     - taille bigint non | 
+## fichiers_en_controle | fichiers_en_controle.md | Établissement | nouvelle | [2 · Vérification de la société et journ
+   cols: id, uuid, etablissement_id, societe_id, facture_achat_id, avoir_fournisseur_id, role, libelle, envoi, ordre, facture_papier, copie_lisible, nom, taille, empreinte, chemin_zone, etat, raison_refus, piece_fournisseur_id, jeton, ajoutee_par, ajoutee_par_nom, envoye_le, termine_le
+     - taille integer non | taille en octets
+     - chemin_zone varchar(255) oui | clé tirée au hasard du fichier dans la zone de contrôle ; vidée à l'acceptation (le fichier rejoint l'espace d
+## fichiers_en_controle_societe | fichiers_en_controle_societe.md | Société | nouvelle | [2 · Vérification de la société et journ
+   cols: id, uuid, societe_id, charge_id, fournisseur_id, lien_id, role, libelle, envoi, ordre, facture_papier, nom, taille, empreinte, chemin_zone, etat, raison_refus, piece_de_charge_id, piece_jointe_fournisseur_id, jeton, ajoutee_par, ajoutee_par_nom, envoye_le, termine_le
+     - taille integer non | taille en octets
+     - chemin_zone varchar(255) oui | clé tirée au hasard du fichier dans la zone de contrôle ; vidée à l'acceptation comme au refus
+## gestes_a_deux | gestes_a_deux.md | Site (globale) | nouvelle | [2 · Vérification de la société et journ
+   cols: id, uuid, action, contenu, empreinte_contenu, justification, piece_chemin, prepare_par, prepare_le, expire_le, decide_par, decide_le, statut, motif_refus, created_at, updated_at
+     - piece_chemin varchar(255) oui | clé tirée au hasard de la pièce chiffrée
+## imports_ecritures | imports_ecritures.md | Cabinet (société du cabinet) | nouvelle | [13 · Production comptable du cabinet (M
+   cols: id, societe_id, dossier_id, format, nom, type_mime, taille, empreinte, chemin, analysee_le, bloquee_le, menace, rapport, statut, importe_par, importe_par_nom, created_at, updated_at
+     - type_mime varchar(30) non | type contrôlé
+     - taille integer non | octets
+     - chemin varchar(255) oui | emplacement privé ; vide une fois effacé
+## imports_fichiers | imports_fichiers.md | Établissement | nouvelle | [7 · Achats et stock](partie-07-achats-e
+   cols: id, uuid, etablissement_id, societe_id, nature, fichier_nom, taille_octets, empreinte_sha256, chemin_original, antivirus_le, lignes_lues, lignes_traitees, lignes_pretes, lignes_a_verifier, lignes_refusees, lignes_appliquees, statut, source_declaree, source_entreprise, information_lue_le, inventaire_ouverture_id, cree_par, cree_par_nom, applique_le, abandonne_le, fichier_efface_le, created_at, updated_at
+     - taille_octets bigint non | taille du fichier : 5 Mo au plus, contrôlés avant l'écriture
+     - empreinte_sha256 char(64) non | empreinte SHA-256 de l'original, gardée après l'effacement du fichier
+     - chemin_original varchar(255) oui | original gardé octet pour octet ; vide une fois le fichier effacé
+## imports_fournisseurs | imports_fournisseurs.md | Société | nouvelle | [7 · Achats et stock](partie-07-achats-e
+   cols: id, uuid, societe_id, cree_dans_etablissement_id, fichier_nom, taille_octets, empreinte_sha256, chemin_original, antivirus_le, lignes_lues, lignes_traitees, lignes_pretes, lignes_a_verifier, lignes_refusees, lignes_appliquees, statut, cree_par, cree_par_nom, applique_le, abandonne_le, fichier_efface_le, created_at, updated_at
+     - taille_octets bigint non | taille du fichier : 5 Mo au plus, contrôlés avant l'écriture
+     - empreinte_sha256 char(64) non | empreinte SHA-256 de l'original, gardée après l'effacement du fichier
+     - chemin_original varchar(255) oui | original gardé octet pour octet ; vide une fois le fichier effacé
+## journal_editeur | journal_editeur.md | Site (globale) | nouvelle | [2 · Vérification de la société et journ
+   cols: id, uuid, nature, sequence, action, operateur_id, second_operateur_id, geste_id, societe_id, etablissement_id, categorie_motif, justification, piece_chemin, details, resultat, motif_refus, adresse_ip, navigateur, cle_id, empreinte, expire_le, created_at
+     - piece_chemin varchar(255) oui | clé tirée au hasard de la pièce chiffrée
+## lignes_distribution | lignes_distribution.md | Société | nouvelle | [15 · Autres missions du cabinet (M19 à 
+   cols: id, uuid, societe_id, distribution_id, associe_id, montant, motif_hors_prorata, personne_physique_en_france, dispense_demandee_le, paye_le, declaration_2777_le, base_2777, prelevement_2777, prelevements_sociaux_2777, piece_2777_chemin, piece_2777_empreinte, cabinet_id, lien_id, saisi_par, membre_id, auteur_nom, created_at, updated_at
+     - piece_2777_chemin varchar(255) oui | 
+## lignes_import_fichier | lignes_import_fichier.md | Établissement | nouvelle | [7 · Achats et stock](partie-07-achats-e
+   cols: id, uuid, etablissement_id, import_fichier_id, rang, statut, choisie, raison, valeurs, created_at, updated_at
+     - import_fichier_id bigint non | import de la ligne
+## modeles_attestation_editeur | modeles_attestation_editeur.md | Site (globale) | nouvelle | [16 · Référentiels du site](partie-16-re
+   cols: version_majeure, texte, signataire_nom, signataire_qualite, signature_chemin, signe_le, created_at
+     - signature_chemin varchar(255) non | clé tirée au hasard du fichier de la signature
+## ouvertures_editeur | ouvertures_editeur.md | Société | nouvelle | [2 · Vérification de la société et journ
+   cols: id, uuid, societe_id, etablissement_id, origine, motif, demandee_par, demandee_par_nom, demandee_le, geste_id, reference_requisition, piece_chemin, cachee_jusqu_au, operateur_id, ouverte_le, fin_au_plus_tard_le, fermee_le, fermee_par, fermee_par_compte, statut, nombre_pages, conservee_jusqu_au, created_at, updated_at
+     - piece_chemin varchar(255) oui | clé tirée au hasard de la pièce chiffrée : réquisition, interdiction de l'autorité
+## paiements_sous_mandat | paiements_sous_mandat.md | Cabinet (société du cabinet) | nouvelle | [15 · Autres missions du cabinet (M19 à 
+   cols: id, uuid, societe_id, dossier_id, lettre_mission_id, paye_le, montant, organisme, objet, piece_chemin, piece_empreinte, note_par, note_par_nom, created_at
+     - piece_chemin varchar(255) non | 
+## pieces_de_charge | pieces_de_charge.md | Société | à changer | [10 · Charges et TVA](partie-10-charges-
+   cols: id, uuid, societe_id, charge_id, ordre, envoi, facture_papier, nom, type_mime, taille, empreinte, chemin_original, chemin_affichage, empreinte_affichage, analysee_le, bloquee_le, menace, recu_le, ajoutee_par, ajoutee_par_nom, retiree_le, retiree_par, retiree_par_nom, remplacee_par_id, updated_at
+     - type_mime varchar(30) non | type lu dans le contenu de l'original
+     - taille integer non | taille de l'original en octets
+     - chemin_original varchar(255) non | clé tirée au hasard de l'original, gardé octet pour octet dans l'espace de la société
+     - chemin_affichage varchar(255) oui | clé tirée au hasard de la copie d'affichage (copie nettoyée d'une photo, JPEG d'un HEIC)
+## pieces_declaration_prealable | pieces_declaration_prealable.md | Société | nouvelle | [8 · Livre de police](partie-08-livre-de
+   cols: id, societe_id, declaration_id, nom, type_mime, taille, empreinte, chemin, analysee_le, bloquee_le, menace, remplacee_le, deposee_par, deposee_par_nom, created_at
+     - type_mime varchar(30) non | type contrôlé
+     - taille integer non | octets
+     - chemin varchar(255) oui | emplacement privé ; vide une fois effacé
+## pieces_demande_recuperation | pieces_demande_recuperation.md | Site (globale) | nouvelle | [2 · Vérification de la société et journ
+   cols: id, uuid, demande_id, nature, nom, taille, empreinte, chemin, ajoutee_le, expire_le
+     - taille integer non | taille en octets
+     - chemin varchar(255) oui | clé tirée au hasard du fichier chiffré ; vidée quand le fichier s'efface
+## pieces_deposees | pieces_deposees.md | Lien (société cliente) | nouvelle | [14 · Échanges entre le cabinet et le cl
+   cols: id, uuid, societe_id, lien_id, envoi, ordre, nature, nom, type_mime, taille, empreinte, chemin, copie_de_travail, facture_papier, analysee_le, bloquee_le, menace, deposee_par, deposee_par_nom, utilisee_le, retiree_le, retiree_par, retiree_par_nom, created_at
+     - type_mime varchar(30) non | type contrôlé
+     - taille integer non | octets ; 10 Mo au plus pour un fichier reçu (D3 de l'étude de la partie 15)
+     - chemin varchar(255) oui | emplacement privé ; ne se vide qu'au terme de dix ans, par la fonction unique des effacements
+## pieces_dossier | pieces_dossier.md | Cabinet (société du cabinet) | nouvelle | [13 · Production comptable du cabinet (M
+   cols: id, uuid, societe_id, dossier_id, origine, nature, nom, type_mime, taille, empreinte, chemin, client_societe_id, lien_id, piece_deposee_id, suivi_piece_id, charge_id, statut, motif_classement, lecture, deposee_par, deposee_par_nom, created_at, updated_at
+     - type_mime varchar(30) oui | 
+     - taille integer oui | 
+     - chemin varchar(255) oui | 
+## pieces_fiche_stock | pieces_fiche_stock.md | Établissement | nouvelle | [7 · Achats et stock](partie-07-achats-e
+   cols: id, uuid, etablissement_id, societe_id, fiche_stock_id, nature, nom, type_mime, taille, empreinte, chemin, analysee_le, ajoutee_par, ajoutee_par_nom, created_at
+     - type_mime varchar(100) non | type lu dans le contenu du fichier, jamais celui qu'annonce le navigateur
+     - taille bigint non | taille du fichier en octets
+     - chemin varchar(255) non | original gardé octet pour octet dans l'espace de l'établissement
+## pieces_fournisseur | pieces_fournisseur.md | Établissement | à changer | [7 · Achats et stock](partie-07-achats-e
+   cols: id, uuid, etablissement_id, societe_id, facture_achat_id, avoir_fournisseur_id, role, libelle, ordre, envoi, facture_papier, copie_lisible, nom, type_mime, taille, empreinte, chemin_original, chemin_affichage, empreinte_affichage, analysee_le, bloquee_le, menace, recu_le, ajoutee_par, ajoutee_par_nom, retiree_le, retiree_par, retiree_par_nom, remplacee_par_id, updated_at
+     - type_mime varchar(30) non | type lu dans le contenu de l'original, jamais celui qu'annonce le navigateur
+     - taille integer non | taille de l'original en octets
+     - chemin_original varchar(255) non | clé tirée au hasard de l'original, gardé octet pour octet dans l'espace de la société ; ne dit ni la société, 
+     - chemin_affichage varchar(255) oui | clé tirée au hasard de la copie d'affichage (copie nettoyée d'une photo, JPEG d'un HEIC), qui s'ajoute à l'ori
+## pieces_jointes_cabinet | pieces_jointes_cabinet.md | Cabinet (société du cabinet) | nouvelle | [14 · Échanges entre le cabinet et le cl
+   cols: id, uuid, societe_id, dossier_id, message_id, ordre, nom, type_mime, taille, empreinte, chemin, analysee_le, bloquee_le, menace, deposee_par, deposee_par_nom, created_at
+     - type_mime varchar(30) non | type contrôlé
+     - taille integer non | octets ; 10 Mo au plus
+     - chemin varchar(255) oui | emplacement privé ; ne se vide qu'au terme de dix ans, par la fonction unique des effacements
+## pieces_jointes_fournisseurs | pieces_jointes_fournisseurs.md | Société | nouvelle | [5 · Clients, produits, services, fourni
+   cols: id, uuid, societe_id, fournisseur_id, role, libelle, envoi, nom, type_mime, taille, empreinte, chemin_original, chemin_affichage, analysee_le, recu_le, ajoutee_par, ajoutee_par_nom, retiree_le, retiree_par, retiree_par_nom, updated_at
+     - type_mime varchar(30) non | type lu dans le contenu de l'original
+     - taille integer non | taille de l'original en octets
+     - chemin_original varchar(255) non | clé tirée au hasard de l'original, gardé octet pour octet dans l'espace de la société
+     - chemin_affichage varchar(255) oui | clé tirée au hasard de la copie d'affichage (copie nettoyée d'une photo, JPEG d'un HEIC)
+## pieces_paie | pieces_paie.md | Société | nouvelle | [15 · Autres missions du cabinet (M19 à 
+   cols: id, uuid, societe_id, depot_id, etablissement_id, siret, mois, nature, salarie_nom, chemin, taille, empreinte, created_at
+     - chemin varchar(255) non | fichier dans la société qui tient le dépôt
+     - taille bigint non | 
+## pieces_rachat | pieces_rachat.md | Établissement | nouvelle | [8 · Livre de police](partie-08-livre-de
+   cols: id, etablissement_id, societe_id, rachat_id, nature, mention_id, nom, type_mime, taille, empreinte, chemin, analysee_le, bloquee_le, menace, effacee_le, ajoutee_par, ajoutee_par_nom, created_at
+     - type_mime varchar(30) non | type contrôlé
+     - taille integer non | octets
+     - chemin varchar(255) oui | emplacement privé ; vide une fois effacé
+## pieces_verification | pieces_verification.md | Société | existe | [2 · Vérification de la société et journ
+   cols: id, societe_id, type, nom, type_mime, taille, chemin, empreinte, analysee_le, bloquee_le, menace, deposee_par, deposee_par_nom, deposee_le, effacee_le, created_at, updated_at
+     - type_mime varchar(30) non | 
+     - taille integer non | 
+     - chemin varchar(255) oui | 
+## produits | produits.md | Établissement | à changer | [5 · Clients, produits, services, fourni
+   cols: id, etablissement_id, societe_id, fournisseur_id, reference, reference_normalisee, code_barres, nom, taille, couleur, cmup_ht, prix_vente_ttc, taux_tva, stock_quantite, dernier_mouvement_stock_id, suivi_stock, seuil_alerte, origine, objet_rachete_id, regime_tva, categorie_id, unite_id, quantite_nette, unite_mesure, dernier_comptage_le, created_at, updated_at, deleted_at
+     - taille varchar(20) oui | 
+## questions_pieces | questions_pieces.md | Lien (société cliente) | nouvelle | [4 · Ventes et achats vus par le cabinet
+   cols: id, uuid, societe_id, cabinet_id, lien_id, suivi_piece_id, texte, posee_par, posee_par_expert, posee_par_nom, posee_le, statut, echeance, relancee_le, relances, reponse, repondue_par, repondue_par_nom, repondue_le, piece_deposee_id, created_at, updated_at
+## releves_bancaires | releves_bancaires.md | Cabinet (société du cabinet) | nouvelle | [13 · Production comptable du cabinet (M
+   cols: id, uuid, societe_id, dossier_id, compte_bancaire_dossier_id, format, periode_du, periode_au, solde_debut, solde_fin, nom, type_mime, taille, empreinte, chemin, analysee_le, bloquee_le, menace, importe_par, importe_par_nom, created_at
+     - type_mime varchar(30) non | type contrôlé
+     - taille integer non | octets
+     - chemin varchar(255) oui | emplacement privé ; vide une fois effacé
+## sequences_documents | sequences_documents.md | Établissement | existe | [1 · Socle : sociétés, établissements, c
+   cols: id, etablissement_id, type_document, period_key, prefixe, prochain_numero, rembourrage, created_at, updated_at
+## suivis_pieces_cabinet | suivis_pieces_cabinet.md | Lien et établissement (société cliente) | nouvelle | [4 · Ventes et achats vus par le cabinet
+   cols: id, societe_id, cabinet_id, lien_id, etablissement_id, jour_piece, facture_id, avoir_id, paiement_id, cloture_caisse_id, facture_achat_id, avoir_fournisseur_id, statut, traitee_par, traitee_par_expert, traitee_par_nom, traitee_le, created_at, updated_at
+## telechargements_documents | telechargements_documents.md | Société | à changer | [12 · Tableau de bord, téléchargements, 
+   cols: id, uuid, societe_id, demande_par, demande_par_nom, lien_id, etablissements, charges_de_la_societe, toutes_les_charges, du, au, types, origine, piece_manquante_seulement, format, selection, pieces, pieces_de_charge, statut, nombre_documents, chemin, taille, motif_echec, prepare_le, expire_le, created_at, updated_at
+     - chemin varchar(255) oui | 
+     - taille bigint oui | 
+## transmissions_pdp | transmissions_pdp.md | Établissement | à changer | [9 · Facture électronique](partie-09-fac
+   cols: id, etablissement_id, transmissible_type, transmissible_id, direction, prestataire_pdp, reference_depot, transmission_externe_id, format, statut, chemin_fichier_archive, code_erreur, message_erreur, soumise_le, statut_maj_le, created_at, updated_at
+     - chemin_fichier_archive varchar(255) oui | 

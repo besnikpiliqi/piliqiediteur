@@ -1,0 +1,4 @@
+partie 13 : 120 pages (0 retirées écartées), 4584 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2711 (59 %) ; à décider : 1873 (41 %) en 173 gestes distincts
+  par règle : {"5": 677, "3": 1695, "7": 303, "4": 26, "2": 10}
+  5.0 s

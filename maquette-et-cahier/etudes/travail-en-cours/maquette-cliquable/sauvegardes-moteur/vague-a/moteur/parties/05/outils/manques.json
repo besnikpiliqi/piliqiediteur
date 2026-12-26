@@ -1,0 +1,247 @@
+[
+ [
+  "N5.8-etat-du-stock",
+  65,
+  "Télécharger",
+  "Fichier téléchargé de l’état du stock",
+  "maquette"
+ ],
+ [
+  "N5.8-etat-du-stock-societe",
+  36,
+  "Télécharger",
+  "Fichier téléchargé de l’état du stock",
+  "maquette"
+ ],
+ [
+  "N5.9-carte-achats-a-verifier",
+  30,
+  "Annuler la nomination",
+  "Annulation de la nomination d’un administrateur",
+  "maquette"
+ ],
+ [
+  "N5.9-carte-achats-a-verifier",
+  31,
+  "Garder",
+  "Nomination d’un administrateur gardée",
+  "maquette"
+ ],
+ [
+  "N5.9-achats-a-verifier-liste",
+  30,
+  "Annuler la nomination",
+  "Annulation de la nomination d’un administrateur",
+  "maquette"
+ ],
+ [
+  "N5.9-achats-a-verifier-liste",
+  31,
+  "Garder",
+  "Nomination d’un administrateur gardée",
+  "maquette"
+ ],
+ [
+  "N5.9-achats-a-verifier-cest-verifie",
+  30,
+  "Annuler la nomination",
+  "Annulation de la nomination d’un administrateur",
+  "maquette"
+ ],
+ [
+  "N5.9-achats-a-verifier-cest-verifie",
+  31,
+  "Garder",
+  "Nomination d’un administrateur gardée",
+  "maquette"
+ ],
+ [
+  "E5.1-liste-produits",
+  35,
+  "Exporter (CSV ou Excel)",
+  "Fichier exporté de la liste des produits",
+  "maquette"
+ ],
+ [
+  "E5.1-liste-produits-menu-ouvert",
+  35,
+  "Exporter (CSV ou Excel)",
+  "Fichier exporté de la liste des produits",
+  "maquette"
+ ],
+ [
+  "E5.1-liste-produits-archives",
+  35,
+  "Exporter (CSV ou Excel)",
+  "Fichier exporté de la liste des produits",
+  "maquette"
+ ],
+ [
+  "E5.1-liste-produits-vide",
+  35,
+  "Exporter (CSV ou Excel)",
+  "Fichier exporté de la liste des produits",
+  "maquette"
+ ],
+ [
+  "E5.2-fiche-produit-mouvements",
+  35,
+  "Rattacher à un modèle",
+  "Rattacher une fiche de produit à un modèle",
+  "maquette"
+ ],
+ [
+  "E5.2-fiche-produit-achats",
+  35,
+  "Rattacher à un modèle",
+  "Rattacher une fiche de produit à un modèle",
+  "maquette"
+ ],
+ [
+  "E5.2-fiche-produit-prix",
+  35,
+  "Rattacher à un modèle",
+  "Rattacher une fiche de produit à un modèle",
+  "maquette"
+ ],
+ [
+  "E5.2-fiche-produit-prix-a-revoir",
+  35,
+  "Rattacher à un modèle",
+  "Rattacher une fiche de produit à un modèle",
+  "maquette"
+ ],
+ [
+  "E5.4-liste-achats",
+  33,
+  "Commandes",
+  "Liste des commandes au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.4-liste-achats-vide",
+  33,
+  "Commandes",
+  "Liste des commandes au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.4-liste-achats-lecture-seule",
+  33,
+  "Commandes",
+  "Liste des commandes au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-acquisition-ue",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-importation-usd",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-mentions-et-refus",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-doublon-refuse",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-doublon-averti",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-totaux-par-taux",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-totaux-tva-a-verifier",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-creer-produit",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-creer-produit-prix-impose",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-code-barres",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-escompte-franchise",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-tva-a-la-main",
+  34,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.5-facture-a-recevoir",
+  35,
+  "Reprendre une commande",
+  "Reprise d’une commande au fournisseur",
+  "maquette"
+ ],
+ [
+  "E5.6-fiche-achat",
+  36,
+  "Noter le paiement",
+  "Fenêtre « Noter le paiement » d’une facture d’achat",
+  "maquette"
+ ],
+ [
+  "E5.6-fiche-achat-frais",
+  37,
+  "Noter le paiement",
+  "Fenêtre « Noter le paiement » d’une facture d’achat",
+  "maquette"
+ ],
+ [
+  "E5.12-telecharger-etat-du-stock",
+  33,
+  "Télécharger l’état du stock",
+  "Fichier téléchargé de l’état du stock",
+  "maquette"
+ ]
+]

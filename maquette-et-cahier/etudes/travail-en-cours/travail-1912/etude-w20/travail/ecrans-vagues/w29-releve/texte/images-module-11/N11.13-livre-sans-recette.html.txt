@@ -1,0 +1,40 @@
+Livre des recettes
+Annotation de maquette · ne se code pas
+Nouveau · N11.13 · Le livre des recettes d'une période sans recette : le message le dit, les boutons de téléchargement restent ouverts.
+Nouveau · N11.13 · page dessinée pour une société au régime de la micro-entreprise (Atelier Lemoine, entrepreneur individuel, société fictive) ; le propriétaire, et qui a « télécharger les documents par période », la voient ; la même page se télécharge depuis « Télécharger les documents ».
+D10 · cahier 4, R103 · micro-entrepreneur : ses livres obligatoires sont son livre des recettes et, s'il le doit, son registre des achats (C. com., L. 123-28 et D. 123-205-1) ; PILIQI les montre par période ; ce qu'il lui tient en plus (clôture, inventaire, comptes annuels, liasse, FEC) attend l'éditeur.
+Données fixes · l'en-tête « CL C. Lemoine Propriétaire · EI Atelier Lemoine » devient « RL R. Lemoine Propriétaire · EI Atelier Lemoine », avatar et infobulle compris : C. Lemoine est administratrice d'une sélection de SAS Mobile Express, et un compte n'appartient qu'à une seule société (comptes-et-equipe.md l. 16 ; donnees-fixes-des-images.md l. 57 ; nouveau-piliqi.md l. 34).
+Changé · avatar du sélecteur « AL » → « AT » (ATELIER LEMOINE : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+RL R. Lemoine Propriétaire · EI Atelier Lemoine
+AT ATELIER LEMOINE SIREN 008 123 465
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Livre des recettes
+Registre des achats
+Télécharger les documents
+Journal d'audit
+Livre des recettes
+Télécharger (PDF) Télécharger (tableur)
+Période
+Du
+[CHAMP 01/12/2027]
+Au
+[CHAMP 03/12/2027]
+Établissement
+Atelier Lemoine · Lyon 3e
+Livre des recettes
+Aucune recette sur cette période.

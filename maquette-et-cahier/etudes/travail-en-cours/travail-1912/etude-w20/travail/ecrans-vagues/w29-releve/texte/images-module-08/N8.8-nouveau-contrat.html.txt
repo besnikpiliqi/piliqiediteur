@@ -1,0 +1,76 @@
+Nouveau contrat de location
+Annotation de maquette · ne se code pas
+Nouveau · N8.8 · Le formulaire d'un contrat : client, objet, dates, prix et périodicité, la case « Moyen de transport », le dépôt prévu ; le numéro de la série « CTR » n'est attribué qu'à la signature.
+D8 · cahier 4, R81 · location : la part d'un versement qui dépasse les risques couverts n'est pas un dépôt, elle se reçoit comme un acompte du contrat ; une empreinte de carte n'est jamais un dépôt ; la location longue d'un moyen de transport à un client établi hors de France est refusée.
+Q8.4 , recommandation appliquée (a) : un contrat numéroté (série « CTR », par établissement et par année, à sa signature) et imprimé, signé sur papier ou accepté par le lien d'un devis, des loyers préparés en brouillon à chaque échéance et émis d'un geste par la liste « À émettre » (règle : hebergement-chantiers-location.md , « Contrat de location »).
+Changé · avatar du sélecteur « LL » → « LO » (Lorient · Location : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LO Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Contrats de location
+Nouveau contrat
+Nouveau contrat
+Le contrat
+Client
+Atelier Menuiserie Le Gall
+M. Yann Kerjean
+SARL Bretagne Événements
+Beneluxbouw BV (Pays-Bas)
+Objet de la location
+[CHAMP Tonnelle 6 × 3 m]
+Les lignes de services de location du contrat : un service par engin.
+Début
+[CHAMP 06/12/2027]
+Fin
+[CHAMP 08/12/2027]
+Prix TTC (€)
+[CHAMP 95,00]
+Périodicité
+Une seule échéance
+Hebdomadaire
+Mensuelle
+Moyen de transport
+[CASE] Moyen de transport Véhicule, remorque, bateau : la durée de la location se saisit, la location longue à un client établi hors de France est refusée.
+Dépôt de garantie
+Dépôt prévu (€)
+[CHAMP 500,00]
+Il se reçoit ensuite par « Recevoir le dépôt », depuis la fiche du contrat.
+Numéro
+[CHAMP Attribué à la signature]
+Série « CTR », par établissement et par année.
+Enregistrer le brouillon Annuler

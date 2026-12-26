@@ -1,0 +1,412 @@
+Tel qu'il est · C114
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 11/01/2027 CD PR IB SV ML
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Charges validées en 2027
+105 125,40 €
+Hors taxes · 124 charges validées
+TVA récupérée
+19 810,70 €
+Sur les charges validées
+À valider
+5
+Déposées, à vous de valider
+Renvoyées à la société
+0
+Aucune
+Période
+Année 2027
+Année 2026
+Vue
+Toutes les charges
+À valider
+Renvoyées au client
+Télécharger
+Ajouter une charge
+Types de charge
+Ajouter un type
+Ce qui est déjà saisi
+Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois.
+Type
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+Loyer
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Électricité
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Téléphone et internet
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Assurances
+✓ 2
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Honoraires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+Entretien et réparations
+✓
+·
+✓
+✓
+·
+✓
+·
+✓
+✓
+✓
+·
+·
+Fournitures
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓ 3
+! 2
+·
+Carburant
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+!
+·
+Repas et réceptions
+·
+·
+·
+·
+·
+·
+·
+·
+·
+·
+!
+·
+Transport de personnes
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+✓
+✓
+·
+·
+Frais bancaires
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+·
+Publicité
+·
+✓
+·
+·
+✓
+·
+·
+·
+✓
+·
+·
+·
+Sous-traitance
+·
+✓
+✓
+·
+✓
+✓
+·
+·
+✓
+✓
+✓
+·
+Location de matériel
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+✓
+·
+◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi
+Charges de novembre 2027
+Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi.
+Janv.
+Févr.
+Mars
+Avr.
+Mai
+Juin
+Juil.
+Août
+Sept.
+Oct.
+Nov.
+Déc.
+État
+Type et date
+Fournisseur et n°
+TTC
+TVA déductible
+Gestes
+✓ Validée Validée par le cabinet
+Loyer Pièce du 02/11/2027
+SCI Les Charpentiers N° LOY-2711 Plateforme agréée
+3 120,00 €
+520,00 €
+Corriger
+! À valider
+Électricité Pièce du 03/11/2027
+Énergie Locale N° EL-2027-118843 Plateforme agréée
+375,00 €
+62,50 €
+Valider
+! À valider
+Téléphone et internet Pièce du 28/11/2027
+Télécom Pro N° TP-11-2027 Plateforme agréée
+95,99 €
+16,00 €
+Valider
+✓ Validée Validée par le cabinet
+Assurances Pièce du 05/11/2027
+Banque (sans facture) N° REL-11 Saisie du comptable
+412,00 €
+0,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Honoraires Pièce du 18/11/2027
+Cabinet Exemple N° CE-2027-11-0427 Plateforme agréée
+1 068,00 €
+178,00 €
+Corriger
+! À valider
+Fournitures Pièce du 09/11/2027
+Quincaillerie Martel N° QM-5631 Saisie du client · J. Morel
+223,80 €
+37,30 €
+Valider
+✓ Validée Validée par le cabinet
+Fournitures Pièce du 05/11/2027
+Colles & Vernis Pro N° CVP-3310 Plateforme agréée
+583,80 €
+97,30 €
+Corriger
+! À valider
+Carburant Pièce du 21/11/2027
+Station du Pont N° T-221127-0457 Saisie du client · J. Morel
+126,00 €
+16,80 € sur 21,00 €
+Valider
+! À valider
+Repas et réceptions Pièce du 23/11/2027
+Restaurant L'Établi N° NE-2311-118 Saisie du client · J. Morel
+104,01 €
+9,46 €
+Valider
+✓ Validée Validée par le cabinet
+Sous-traitance Pièce du 26/11/2027
+Menuiserie Fabre N° MF-0412 Saisie du client
+1 260,00 €
+210,00 €
+Corriger
+✓ Validée Validée par le cabinet
+Location de matériel Pièce du 15/11/2027
+Loc'Utilitaires N° LU-2711 Plateforme agréée
+768,00 €
+128,00 €
+Corriger
+Total du mois
+8 136,60 €
+1 275,36 €
+La TVA du mois
+Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l'estimation avec les charges à valider.
+Mois
+Janvier 2027
+Février 2027
+Mars 2027
+Avril 2027
+Mai 2027
+Juin 2027
+Juillet 2027
+Août 2027
+Septembre 2027
+Octobre 2027
+Novembre 2027
+Décembre 2027
+TVA collectée
+14 286,00 €
+ventes nettes des avoirs
+TVA déductible
+6 431,30 €
+achats 5 298,00 € + charges validées 1 133,30 €
+TVA du mois (réelle)
+7 854,70 €
+avec les seules charges validées, avant le report du crédit
+TVA du mois (estimation)
+7 712,64 €
+avec 142,06 € de TVA de charges à valider
+TVA du mois après le report du crédit : Novembre 2027
+TVA collectée
+TVA déductible
+TVA du mois
+Crédit reporté de la période d'avant
+TVA à payer
+Crédit de TVA à reporter
+Réelle
+14 286,00 €
+6 431,30 €
+7 854,70 €
+0,00 €
+7 854,70 €
+0,00 €
+Estimation, avec les charges à valider
+14 286,00 €
+6 573,36 €
+7 712,64 €
+0,00 €
+7 712,64 €
+0,00 €
+TVA du mois 7 854,70 € − crédit reporté 0,00 € (non déclaré).
+Sans les remboursements de crédit de TVA demandés : ils se noteront avec l'état de TVA.

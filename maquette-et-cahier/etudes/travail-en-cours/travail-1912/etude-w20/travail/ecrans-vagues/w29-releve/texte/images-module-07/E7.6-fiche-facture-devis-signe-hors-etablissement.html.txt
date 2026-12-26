@@ -1,0 +1,108 @@
+Factures
+Annotation de maquette · ne se code pas
+Ajout · E7.6 · Une facture née d'un devis signé hors de l'établissement le 01/12 : l'encadré dit que rien ne s'encaisse avant le 09/12 ; la facture, elle, s'émet sans paiement.
+R67 · devis signé hors de l'établissement (D5) : aucun paiement avant la fin du septième jour qui suit la signature, sauf intervention urgente demandée par le client.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000413
+Facture FAC-MTR-2027-000413
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Devis signé hors de l'établissement le 01/12, un mercredi. Aucun paiement ne se reçoit jusqu'au 08/12 inclus ; le premier jour où l'on peut encaisser est le 09/12.
+Facture
+Numéro
+FAC-MTR-2027-000413
+Statut
+Émise
+Client
+Julien Leroy
+Émise le
+02/12/2027 à 14:12
+Échéance
+01/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+DEV-MTR-2027-000072 · accepté le 01/12/2027
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Remplacement de batterie
+1
+57,50 €
+69,00 €
+—
+20 %
+57,50 €
+11,50 €
+69,00 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+57,50 €
+11,50 €
+Totaux et règlement
+Total HT
+57,50 €
+Total TVA
+11,50 €
+Total TTC
+69,00 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+69,00 €
+Paiements reçus
+Aucun paiement reçu.

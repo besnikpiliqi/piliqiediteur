@@ -1,0 +1,243 @@
+[
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.1-article-fabrique",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "E5.7-liste-avoirs-fournisseur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 23,
+   "libelle": "Avoirs fournisseur",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.2-inventaire-saisie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 24,
+   "libelle": "Inventaire d’ouverture",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "E5.9-prix-de-vente",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 33,
+   "libelle": "Commandes",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.2-inventaire-saisie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 34,
+   "libelle": "Enregistrer le brouillon",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.14-commande-brouillon",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 35,
+   "libelle": "Envoyer la commande",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/decisions.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.1-modification-article-fabrique",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 36,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/24/decisions.json",
+  "raison": "élément disparu",
+  "partie": "24",
+  "entree": {
+   "page": "N24.10-changer-votre-formule-sous-la-complete",
+   "index": 30,
+   "libelle": "Enregistrer le changement",
+   "decision": "page",
+   "cible": "N24.1-abonnement-baisse-a-venir",
+   "raison": "même compte : le passage à la formule inférieure s'enregistre et la page « Abonnement » montre la baisse à venir (comme « Enregistrer le changement » de N24.10-fenetre)",
+   "w16": "généré"
+  },
+  "contexte": "Annuler Enregistrer le changement"
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.1-article-fabrique",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 19,
+   "libelle": "Produits",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "E5.7-liste-avoirs-fournisseur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 23,
+   "libelle": "Avoirs fournisseur",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.2-inventaire-saisie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 24,
+   "libelle": "Inventaire d’ouverture",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "E5.9-prix-de-vente",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 30,
+   "libelle": "Prix de vente",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.11-commandes-refus-vendeur",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "au_plus_proche": true,
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 33,
+   "libelle": "Commandes",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.2-inventaire-saisie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 34,
+   "libelle": "Enregistrer le brouillon",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.14-commande-brouillon",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 35,
+   "libelle": "Envoyer la commande",
+   "w16": "nouveau"
+  }
+ },
+ {
+  "fichier": "maquette-cliquable/moteur/parties/05/w20.json",
+  "raison": "page retirée",
+  "entree": {
+   "decision": "page",
+   "cible": "N5.1-modification-article-fabrique",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "N5.13-proposer-depuis-le-stock-bas-formule-legere",
+   "index": 36,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  }
+ }
+]

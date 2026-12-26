@@ -1,0 +1,77 @@
+Créer un établissement · bulle du territoire
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Établissements Créer
+Créer un établissement
+1 Répertoire Sirene Choisir l'établissement
+2 Activités Ce qu'il fait
+3 Votre vente Je vends moi-même ici
+4 Récapitulatif Vérifier et créer
+Étape 1 sur 4 Répertoire Sirene Ensuite : Activités
+Répertoire Sirene
+i
+Les établissements actifs de votre SIREN, lus au répertoire Sirene de l'INSEE. Un établissement fermé ou inconnu au répertoire est refusé.
+Choisir un établissement reprend son NIC, son nom et son adresse, et propose un code et des activités.
+SIREN 007 788 995 · lu aujourd'hui à 09:12
+2 disponibles
+[CHAMP ]
+Cave Ferrand
+5 place des Terreaux, 69001 Lyon
+SIRET 007 788 995 00038 Code d'activité 47.25Y
+[CHAMP ]
+Sans enseigne
+12 avenue du Général de Gaulle, 97300 Cayenne
+SIRET 007 788 995 00053 Code d'activité 47.27H
+[CHAMP ]
+Saisir un NIC
+Un établissement absent de la liste
+Déjà dans PILIQI LYO Lyon 3e FDF Fort-de-France MAR Marigot GUS Gustavia SPM Saint-Pierre
+Territoire
+i
+Lu au code de commune du répertoire Sirene, comparé en entier, à défaut au code postal entier, jamais à ses trois premiers chiffres.
+Le premier contrôle concluant le fixe : il ne change plus. Il donne la taxe, les taux et le calendrier de l'établissement.
+Métropole
+Commune Lyon 1er
+Code de commune 69381
+Code d'activité 47.25Y · NAF 2025
+Nom et code
+Nom
+[CHAMP Cave Ferrand · Terreaux]
+Code
+i
+Court et unique dans la société. Il entre dans tous les numéros de l'établissement et ne change plus dès son premier document.
+[CHAMP CAV]
+Ses numéros FAC- CAV -2027-000001 TK- CAV -2027-000001
+E-mail facultatif
+[CHAMP [adresse masquée]]
+Étape 1 sur 4
+Annuler
+Continuer

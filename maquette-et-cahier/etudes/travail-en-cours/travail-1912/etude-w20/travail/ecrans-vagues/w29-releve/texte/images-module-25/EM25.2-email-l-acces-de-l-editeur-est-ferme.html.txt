@@ -1,0 +1,17 @@
+E-mail : l'accès de l'éditeur est fermé
+Annotation de maquette · ne se code pas
+Nouvel écran · EM25.2 · e-mail de la fin d'un accès de l'éditeur.
+Ajout · objet « L'accès de l'éditeur est fermé » ; début, fin, nombre de pages lues, « Voir les pages lues » (administration-de-l-editeur.md l. 39).
+Données fixes · adresses sur le domaine .example ; dates et heures inventées, ancrées au vendredi 03/12/2027, heure de Paris.
+Messages · cet e-mail va à des comptes de la société, jamais à ses clients, même d'une société en lecture seule ; il ne nomme ni un établissement à un compte qui ne voit pas toute la société ni rien d'une autre société (administration-de-l-editeur.md l. 59).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+E-mail envoyé le 03/12/2027 à 15:40 au propriétaire
+De : PILIQI <[adresse masquée]> À : S. Haddad <[adresse masquée]> Objet : L'accès de l'éditeur est fermé
+Bonjour,
+L'accès de l'éditeur à votre société est fermé.
+Début : 03/12/2027 à 09:00
+Fin : 03/12/2027 à 15:40
+Pages lues : 14
+Voir les pages lues
+Cet e-mail est envoyé par PILIQI à un compte de la société, jamais à ses clients ; il ne contient aucun lien de suivi.

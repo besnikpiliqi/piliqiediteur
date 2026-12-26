@@ -1,0 +1,445 @@
+{
+ "partie": "editeur/connexion",
+ "ecrans": [
+  {
+   "code": "F26.21",
+   "galerie": "Espace de l’éditeur : « Déconnexion »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/F26.21-deconnexion-espace-de-l-editeur.html",
+     "titre": "Espace de l’éditeur : « Déconnexion »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Tableau de bord",
+     "À traiter",
+     "Alertes",
+     "Aujourd’hui"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À traiterOuvrir « À traiter »2Codes saisiscourriers recommandés1Pièces à examinerdépôts de pièces1Oppositionsse terminent dans 24 heures3Ges",
+     "AlertesChaque alerte nomme la société ; le lien passe par son uuid.Ticket Z non signéSARL Atelier Nord · 3f6b36bb-1b31-43da… · journée du 02",
+     "Aujourd’huiOuvrir les statistiques1 482Ticketshier, 02/12/2027214Factureshiermoins de 10Avoirshier41Sociétés validéesdont 3 cabinetsDes comp"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : session fermée",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-26/F26.21-deconnexion-espace-de-l-editeur.html"
+    },
+    {
+     "libelle": "Ouvrir « À traiter »",
+     "sorte": "mène à",
+     "cible": "N25.8 · Les procédures de l’éditeur",
+     "partie_cible": "editeur/a-traiter",
+     "zone": "page",
+     "premiere_page": "images-module-26/F26.21-deconnexion-espace-de-l-editeur.html"
+    },
+    {
+     "libelle": "Ouvrir la société",
+     "sorte": "mène à",
+     "cible": "N25.3 · Sociétés : aucun résultat",
+     "partie_cible": "editeur/societes",
+     "zone": "page",
+     "premiere_page": "images-module-26/F26.21-deconnexion-espace-de-l-editeur.html"
+    },
+    {
+     "libelle": "Ouvrir le journal",
+     "sorte": "mène à",
+     "cible": "N25.12 · Journal de l’éditeur",
+     "partie_cible": "editeur/journal-de-l-editeur",
+     "zone": "page",
+     "premiere_page": "images-module-26/F26.21-deconnexion-espace-de-l-editeur.html"
+    },
+    {
+     "libelle": "Ouvrir les statistiques",
+     "sorte": "mène à",
+     "cible": "N25.18 · Statistiques",
+     "partie_cible": "editeur/statistiques",
+     "zone": "page",
+     "premiere_page": "images-module-26/F26.21-deconnexion-espace-de-l-editeur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.1",
+   "galerie": "Connexion de l’opérateur : clé de sécurité",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-cle-de-securite.html",
+     "titre": "Connexion de l’opérateur : clé de sécurité"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-compte-suspendu.html",
+     "titre": "Connexion de l’opérateur : compte suspendu"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-echec.html",
+     "titre": "Connexion de l’opérateur : échec"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-formulaire.html",
+     "titre": "Connexion de l’opérateur : formulaire"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-mot-de-passe-a-changer.html",
+     "titre": "Connexion de l’opérateur : mot de passe à changer"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-premiere-connexion-avis.html",
+     "titre": "Première connexion : engagement et avis de journalisation"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-premiere-connexion-invitation.html",
+     "titre": "Première connexion : invitation, mot de passe, second facteur"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-session-expiree.html",
+     "titre": "Connexion de l’opérateur : session fermée"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.1-connexion-trop-d-essais.html",
+     "titre": "Connexion de l’opérateur : trop d’essais"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Clé de sécurité",
+     "Espace de l’éditeur",
+     "Code à six chiffres",
+     "Changer le mot de passe",
+     "Dernière étape",
+     "Bienvenue dans l’espace de l’éditeur"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Identifiant",
+      "type": "text",
+      "nom": "ident"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Code de l’application d’authentification",
+      "type": "input"
+     },
+     {
+      "libelle": "Nouveau mot de passe",
+      "type": "password",
+      "nom": "n1"
+     },
+     {
+      "libelle": "Confirmer le mot de passe",
+      "type": "password",
+      "nom": "n2"
+     },
+     {
+      "libelle": "J’accepte l’engagement et l’avis, datés du 03/12/2027 à 09:12.",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "p1"
+     },
+     {
+      "libelle": "Confirmer le mot de passe",
+      "type": "password",
+      "nom": "p2"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Clé de sécuritéÉtape du second facteur, après l’identifiant et le mot de passe.Touchez votre clé de sécurité.Clé FIDO2 branchée ou approchée",
+     "Espace de l’éditeurRéservé aux opérateurs de l’éditeur.Votre compte est suspendu : voyez l’administrateur de l’éditeur.IdentifiantMot de pas",
+     "Espace de l’éditeurRéservé aux opérateurs de l’éditeur.Identifiant, mot de passe ou code incorrect.IdentifiantMot de passeCode de l’applicat",
+     "Espace de l’éditeurRéservé aux opérateurs de l’éditeur.IdentifiantMot de passeCode de l’application d’authentificationCode à six chiffresSe ",
+     "Changer le mot de passeLe mot de passe d’un opérateur se change chaque année et à tout soupçon.Votre mot de passe a plus d’un an : changez-l",
+     "Dernière étapeLe compte ne s’ouvre qu’après votre acceptation.Mot de passe choisiDouble authentification en service3Acceptez l’engagement et",
+     "Bienvenue dans l’espace de l’éditeurVotre invitation : trois étapes, une seule fois.1Choisissez votre mot de passeLien valable 24 heures, ou",
+     "Espace de l’éditeurRéservé aux opérateurs de l’éditeur.Votre session s’est fermée après 15 minutes sans geste.IdentifiantMot de passeCode de",
+     "Espace de l’éditeurRéservé aux opérateurs de l’éditeur.Trop d’essais. Réessayez dans 2 minutes.IdentifiantMot de passeCode de l’application "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-cle-de-securite.html"
+    },
+    {
+     "libelle": "Utiliser le code de l’application",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-cle-de-securite.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-cle-de-securite.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-cle-de-securite.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-cle-de-securite.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-cle-de-securite.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-compte-suspendu.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "affiche",
+     "cible": "N25.1 · Connexion de l’opérateur : compte suspendu",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-compte-suspendu.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "N25.2 · Tableau de bord de l’éditeur : vu par l’administrateur",
+     "partie_cible": "editeur/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-echec.html"
+    },
+    {
+     "libelle": "P PILIQI",
+     "sorte": "affiche",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-formulaire.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "N25.2 · Tableau de bord de l’éditeur : vu par l’administrateur",
+     "partie_cible": "editeur/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-mot-de-passe-a-changer.html"
+    },
+    {
+     "libelle": "J’accepte",
+     "sorte": "mène à",
+     "cible": "N25.2 · Tableau de bord de l’éditeur : vu par un opérateur",
+     "partie_cible": "editeur/tableau-de-bord",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-premiere-connexion-avis.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "mène à",
+     "cible": "N25.1 · Première connexion : engagement et avis de journalisation",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-25/N25.1-connexion-premiere-connexion-invitation.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.21",
+   "galerie": "Votre profil · Ajouter une clé de sécurité",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html",
+     "titre": "Votre profil · Ajouter une clé de sécurité"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-26-N26.21-profil-cles-de-securite.html",
+     "titre": "Votre profil · Clés de sécurité"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail",
+     "Mot de passe",
+     "Double authentification",
+     "Vos appareils et connexions",
+     "Connectés maintenant",
+     "Vos 20 dernières connexions"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteOAOpérateur AAdministrateur de l’éditeurVotre identifiant de connexion58 204 713Connexion précédente03/12/2027 à 09:19Votre nomN"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter une clé de sécurité",
+     "intitules": [
+      "Ajouter une clé de sécurité"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom de la clé",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : session fermée",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "26:N26.21-fenetre-retirer-une-cle-de-securite.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Ajouter une clé de sécurité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Déconnecter tous les autres appareils",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N26.21 · Votre profil · Clés de sécurité",
+     "partie_cible": "editeur/connexion",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N26.21 · Votre profil · Clés de sécurité",
+     "partie_cible": "editeur/connexion",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Ajouter la clé",
+     "sorte": "mène à",
+     "cible": "N26.21 · Votre profil · Clés de sécurité",
+     "partie_cible": "editeur/connexion",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-fenetre-ajouter-une-cle-de-securite.html"
+    },
+    {
+     "libelle": "Ajouter une clé de sécurité",
+     "sorte": "mène à",
+     "cible": "N26.21 · Votre profil · Ajouter une clé de sécurité",
+     "partie_cible": "editeur/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-26-N26.21-profil-cles-de-securite.html"
+    }
+   ]
+  }
+ ]
+}

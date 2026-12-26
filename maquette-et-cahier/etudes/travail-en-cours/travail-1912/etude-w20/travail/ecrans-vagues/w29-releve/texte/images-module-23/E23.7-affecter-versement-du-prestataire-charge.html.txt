@@ -1,0 +1,174 @@
+Affecter une opération : frais vers la charge du prestataire
+Annotation de maquette · ne se code pas
+Ajout · Fenêtre « Affecter une opération » : le versement est choisi, les parts sont remplies, les frais vont à la charge du prestataire saisie par la société.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · part « 5118 » pour le brut : les paiements du versement, 1 420,06 €, tels qu'ils sont (integrations-et-paiement-en-ligne.md l. 45).
+Ajout · part des frais, − 28,60 €, vers la charge « Frais du prestataire de paiement » saisie par la société ; le net 1 391,46 € au débit de 512 est celui de l'opération de banque (integrations-et-paiement-en-ligne.md l. 46).
+Ajout · les remboursements et les contestations du versement iraient au débit de 5118 : ce versement n'en porte aucun (integrations-et-paiement-en-ligne.md l. 45).
+D4 · les parts viennent du versement : rien ne se recalcule, le total des parts doit égaler l'opération (« Reste 0,00 € »).
+Doute · le nom de la charge « Frais du prestataire de paiement » est inventé : la règle dit seulement « la charge du prestataire saisie par la société » ; le numéro de compte n'est pas affiché pour la même raison.
+Données fixes · mêmes données que la page précédente ; 1 420,06 € − 28,60 € = 1 391,46 €.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Banque de la société
+Importer un relevé Télécharger
+Les relevés se déposent par la société : aucun service extérieur ne synchronise la banque.
+Comptes
+Compte
+Solde au dernier relevé
+Cabinet
+Banque Exemple · compte professionnel
+FR76 •••• •••• •••• 6411
+170 553,73 €
+au dernier relevé, le 02/12/2027
+Partagé avec le cabinet · lecture seule
+Relevés importés
+Période
+Format
+Opérations
+Importé par
+Importé le
+01/11/2027 – 30/11/2027
+CAMT.053
+86
+S. Haddad
+02/12/2027
+01/10/2027 – 31/10/2027
+CAMT.053
+91
+S. Haddad
+03/11/2027
+01/09/2027 – 30/09/2027
+OFX
+79
+S. Haddad
+04/10/2027
+Opérations
+Toutes À affecter Affectées À classer
+Date
+Libellé
+Montant
+État
+Affectée à
+Gestes
+02/12/2027
+VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-PAR-2027-000301
++ 4 353,20 €
+À affecter
+–
+Affecter
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-MTR-2027-000098
+− 1 750,22 €
+Affectée
+ACH-MTR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-PAR-2027-000098
+− 1 973,46 €
+Affectée
+ACH-PAR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+CB Fournitures Bureau Express
+− 200,00 €
+À classer
+Compte 4711
+Affecter
+29/11/2027
+VIR SEPA Accessoires Pro Distribution · ACH-MTR-2027-000097
+− 2 131,68 €
+Affectée
+ACH-MTR-2027-000097
+Contre-passer l'affectation
+26/11/2027
+PRLV Autoroutes de l'Est · télépéage de novembre
+− 191,80 €
+À classer
+Compte 4711
+Affecter
+24/11/2027
+CB Station du Port
+− 21,00 €
+À classer
+Compte 4711
+Affecter
+Remboursements à rapprocher
+i
+la liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n'a pas encore soldé ; au-delà de 30 jours, il entre à l'« À faire » de qui voit la banque de la société.
+Date
+Établissement
+Avoir
+Mode
+Montant
+Âge
+Gestes
+21/10/2027
+Montreuil · Croix-de-Chavaux
+AV-MTR-2027-000014
+Virement
+180,00 €
+43 jours
+Affecter
+26/10/2027
+Vincennes · Château
+AV-VIN-2027-000007
+Chèque
+312,00 €
+38 jours
+Affecter
+22/11/2027
+Paris 11e · Oberkampf
+AV-PAR-2027-000021
+Virement
+146,00 €
+11 jours
+Affecter
+Remboursement de 180,00 € par virement du 21/10 : toujours pas rapproché de la banque.
+Remboursement de 312,00 € par chèque du 26/10 : toujours pas rapproché de la banque.
+Remboursements notés par chèque ou par virement que la banque n'a pas encore soldés : 638,00 € au total, sur le compte 4674. Les espèces n'y figurent jamais.
+Affecter une opération
+Banque Exemple · compte professionnel
+Date 02/12/2027
+Libellé VIR SEPA Prestataire de paiement (fictif) · VERS-7Q2F-1202
+Montant + 1 391,46 €
+Versement choisi : VERS-7Q2F-1202 · Mobile Express · Montreuil · Croix-de-Chavaux. Les parts sont remplies, chacune reste modifiable.
+Vers
+Document
+Montant
+[CHAMP Versement du prestataire de paiement en ligne]
+[CHAMP VERS-7Q2F-1202 · paiements (5118)]
+[CHAMP 1 420,06]
+[CHAMP Charge]
+[CHAMP Frais du prestataire de paiement]
+[CHAMP − 28,60]
+Ajouter une part
+Parts 1 391,46 € Opération 1 391,46 € Reste 0,00 €
+Chaque geste de ce formulaire porte un jeton unique, lié à son contenu : un envoi répété ne crée jamais deux fois la même écriture.
+Annuler Affecter

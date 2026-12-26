@@ -1,0 +1,317 @@
+[
+ {
+  "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+  "libelle": "Nouvel avoir",
+  "cible": "06:E6.10-avoir-motif-en-liste"
+ },
+ {
+  "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+  "libelle": "Voir AV-MTR-2027-000035",
+  "cible": "06:E6.4-fiche-avoir-d-annulation"
+ },
+ {
+  "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+  "libelle": "Voir AV-MTR-2027-000034",
+  "cible": "06:E6.4-fiche-avoir-d-annulation"
+ },
+ {
+  "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+  "libelle": "Voir AV-MTR-2027-000033",
+  "cible": "06:E6.4-fiche-avoir-d-annulation"
+ },
+ {
+  "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+  "libelle": "Crédit restant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+  "libelle": "Période",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-avoirs-etablissement-montreuil-vu-s-haddad-propr",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+  "libelle": "Voir le paiement du 03/12/2027",
+  "cible": "06:E6.5-fiche-paiement-recu"
+ },
+ {
+  "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+  "libelle": "Mode",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+  "libelle": "Période",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr",
+  "libelle": "Suivant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Clôturer la journée",
+  "cible": "06:F6.15-cloturer-la-journee-confirmation"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Archives",
+  "cible": "06:N6.6-archives-de-la-caisse"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Voir Z-MTR-2027-0258",
+  "cible": "06:E6.7-fiche-cloture-contenu"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Voir Z-MTR-2027-0257",
+  "cible": "06:E6.7-fiche-cloture-contenu"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Voir Z-MTR-2027-0256",
+  "cible": "06:E6.7-fiche-cloture-contenu"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Voir Z-MTR-2027-0255",
+  "cible": "06:E6.7-fiche-cloture-contenu"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Voir Z-MTR-2027-0254",
+  "cible": "06:E6.7-fiche-cloture-contenu"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Voir Z-MTR-2027-0253",
+  "cible": "06:E6.7-fiche-cloture-contenu"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Période",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Colonnes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had",
+  "libelle": "Suivant",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+  "libelle": "Attestation",
+  "cible": "06:N6.7-attestation-a-signer"
+ },
+ {
+  "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+  "libelle": "Archives",
+  "cible": "06:N6.6-archives-de-la-caisse"
+ },
+ {
+  "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+  "libelle": "Vérifier l’intégrité",
+  "cible": "06:E6.8-registre-chaine-rompue"
+ },
+ {
+  "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+  "libelle": "Afficher",
+  "cible": "06:E6.8-registre-fiche-d-une-ligne"
+ },
+ {
+  "page": "N6.10-caisse-securisee-etablissement-montreuil-vu-s-ha",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+  "libelle": "Ajouter un palier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p",
+  "libelle": "Retirer le palier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+  "libelle": "Ajouter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+  "libelle": "Retirer le palier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+  "libelle": "Aperçu",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro",
+  "libelle": "Voir les relances parties",
+  "cible": "07:N7.2-envois"
+ },
+ {
+  "page": "N6.5-pdf-cloture-mois-ou-exercice-clm-cle",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N6.7-pdf-ticket-z-journee",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N6.7-pdf-attestation-editeur-etablissement",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N6.7-pdf-volet-2-signe-attestation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N6.5-pdf-recu-paiement-serie-rp",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N6.6-fichier-archive-signee-exercice-clos",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N5.10-noter-le-paiement",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N5.10-noter-le-paiement",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N5.10-noter-le-paiement",
+  "libelle": "Noter le paiement",
+  "cible": "05:N5.10-noter-le-paiement-apres"
+ },
+ {
+  "page": "N5.10-noter-le-paiement",
+  "libelle": "Virement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N5.10-noter-le-paiement",
+  "libelle": "Prélèvement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N5.10-noter-le-paiement",
+  "libelle": "Chèque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N5.10-noter-le-paiement",
+  "libelle": "Carte",
+  "cible": "affichage"
+ },
+ {
+  "page": "N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+  "libelle": "Reprendre la commande",
+  "cible": "05:N5.5-reprise-commande-fournisseur-dans-saisie-facture-apres"
+ },
+ {
+  "page": "N5.5-reprise-commande-fournisseur-dans-saisie-facture",
+  "libelle": "BC-MTR-2027-000002",
+  "cible": "affichage"
+ },
+ {
+  "page": "N5.11-commandes",
+  "libelle": "Nouvelle commande",
+  "cible": "05:N5.12-nouvelle-commande"
+ },
+ {
+  "page": "N5.11-commandes",
+  "libelle": "Voir BC-MTR-2027-000001",
+  "cible": "05:N5.14-commande"
+ },
+ {
+  "page": "N5.2-rattacher-fiche-produit-modele-declinaisons",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N5.2-rattacher-fiche-produit-modele-declinaisons",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N5.2-rattacher-fiche-produit-modele-declinaisons",
+  "libelle": "Rattacher",
+  "cible": "05:N5.2-rattacher-fiche-produit-modele-declinaisons-apres"
+ },
+ {
+  "page": "N5.2-rattacher-fiche-produit-modele-declinaisons",
+  "libelle": "Nom du modèle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N6.13-modeles-repetes",
+  "libelle": "À émettre (1)",
+  "cible": "06:N6.15-a-emettre"
+ },
+ {
+  "page": "N6.13-modeles-repetes",
+  "libelle": "Nouveau modèle",
+  "cible": "06:N6.14-modele-repete-nouveau"
+ },
+ {
+  "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+  "libelle": "Les caisses",
+  "cible": "06:E6.6-releves-especes-a-part"
+ },
+ {
+  "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+  "libelle": "Nouvelle facture",
+  "cible": "06:E6.9-facture-reference-et-adresses"
+ },
+ {
+  "page": "N6.15-ecran-ly-lyon-3e-guillotiere-lebrun-mobile-lyn-m",
+  "libelle": "Voir les avoirs",
+  "cible": "06:E6.4-avoirs-nature"
+ }
+]

@@ -1,0 +1,723 @@
+
+Suivre l’ensemble de vos clients depuis le Portefeuille clients | Centre d'aide Pennylane
+Passer au contenu principal
+Communauté
+Pennylane Academy
+Français
+Deutsch
+Español
+Français
+Rechercher
+⌘
+K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collections
+Gestion interne
+Modules
+Suivre l’ensemble de vos clients depuis le Portefeuille clients
+Suivre l’ensemble de vos clients depuis le Portefeuille clients
+ESPACE CABINET - Visualisez l’ensemble de vos clients facturés depuis le module Portefeuille clients.
+Mis à jour il y a plus d’une semaine
+Copier pour LLM
+Comment cet article peut-il vous aider ?
+Le module 
+Portefeuille clients
+ réunit tous les clients de votre cabinet d'expertise comptable. Il est organisé en onglets qui séparent deux actions bien distinctes : inviter les clients qui ne sont pas encore sur Pennylane, et collaborer avec ceux qui y sont déjà.
+Cet article s'adresse aux collaborateurs de cabinet qui invitent des clients, suivent leur embarquement et consultent leurs retards de paiement envers le cabinet. Il explique aussi comment segmenter votre portefeuille et retrouver les contacts, l’équipe et les outils d’un client.
+Que faut-il savoir avant de commencer ?
+Le dossier du cabinet doit être paramétré pour accéder au portefeuille clients. La liste des clients se synchronise avec la liste des clients en facturation de ce dossier, afin d'éviter les doublons.
+📖 Consultez notre article 
+Activer la gestion interne sur Pennylane
+ pour paramétrer le dossier du cabinet.
+Un client ne peut être invité que si son contact principal est renseigné.
+L'onglet 
+Déploiement Compte Pro
+ n'apparaît pas dans tous les cabinets.
+Pour consulter les retards de paiement, vous devez avoir accès à la fiche du client dans le 
+Portefeuille clients
+. Le client peut avoir ou non un dossier comptable.
+La comptabilité du cabinet doit être active et à jour. Le client du portefeuille doit être relié au tiers client correspondant dans cette comptabilité.
+ℹ️ Vous pouvez consulter les retards de paiement sans avoir accès à la comptabilité du cabinet. En revanche, le bouton 
+Voir balance âgée
+ reste désactivé si vous ne disposez pas des droits d'accès à cette comptabilité.
+Accéder au portefeuille clients
+Depuis l'espace cabinet, ouvrez le menu 
+CRM
+.
+Cliquez sur le module 
+Portefeuille clients
+.
+Un bandeau de statistiques s'affiche en haut de la page. Il indique le nombre total de clients, les clients sur Pennylane, les invitations acceptées, les contacts manquants, et les clients à inviter ou à relancer. Cliquez sur 
+Voir
+ pour ouvrir directement la liste correspondante.
+La page compte quatre onglets :
+Portefeuille
+ : la liste complète de vos clients.
+Invitation à envoyer
+ : les clients qui ne sont pas encore sur Pennylane, à inviter ou à relancer.
+Sur Pennylane
+ : les clients déjà embarqués, avec lesquels vous collaborez.
+Déploiement Compte Pro
+ : le suivi du déploiement du Compte Pro.
+Voyez cette organisation comme deux temps du même parcours : d'abord vous invitez, ensuite vous collaborez.
+ℹ️ Cliquez sur 
+Personnaliser
+ en haut à droite pour choisir les colonnes affichées et leur ordre, puis cliquez sur 
+Appliquer
+. 
+Par défaut, le tableau masque les colonnes 
+Statut client
+, 
+Catégorie fiscale
+, 
+Code NAF
+, 
+Téléphone du contact principal
+ et 
+Adresse
+.
+Vos préférences d'affichage sont conservées lorsque vous actualisez la page ou revenez sur cet onglet. Pour rétablir l'affichage par défaut, cliquez sur 
+Réinit.
+ dans le menu 
+Personnaliser
+.
+Le nouvel onglet 
+Portefeuille
+ ne propose pas de bouton 
+Exporter
+. Vous ne pouvez donc pas exporter la liste depuis cette vue.
+ℹ️ 
+Exporter les coordonnées de vos clients
+Pour exporter les informations des clients enregistrés dans votre liste de facturation, notamment leurs adresses e-mail lorsqu'elles sont renseignées, rendez-vous dans 
+Ventes > Liste des clients
+, puis cliquez sur 
+Exporter
+.
+Vous pouvez télécharger la liste au format XLSX ou CSV.
+📖 Consultez l'article 
+Importer et exporter des clients
+.
+Filtrer et rechercher
+Pour retrouver un client plus facilement dans votre portefeuille clients, utilisez la barre de recherche et/ou affinez avec les filtres :
+Utilisateurs
+ : affichez les clients d'un ou plusieurs collaborateurs. À l'ouverture du filtre, votre nom apparaît en premier dans la liste pour faciliter la sélection de vos propres dossiers. Sélectionnez les collaborateurs souhaités, puis cliquez sur 
+Appliquer
+.
+Statut client
+ : affichez les clients 
+Actif
+ ou 
+Archivé
+.
+Mission
+ : affichez les clients par mission.
+Millésime missions
+ : affichez les clients par année.
+Forme juridique
+ : affichez les clients par forme juridique.
+Catégorie fiscale
+ : affichez les clients par catégorie fiscale.
+Code NAF
+ : affichez les clients par code NAF (activité principale de l’entreprise).
+Retards paiement
+ : affichez les clients présentant des factures échues (
+En retard de paiement
+) ou les clients dont les paiements sont à jour (
+Paiements à jour
+).
+ℹ️ 
+Conservation des filtres
+Le filtre 
+Utilisateurs
+ reste actif lorsque vous actualisez la page, changez d'onglet dans le 
+Portefeuille clients
+ ou naviguez entre les pages 
+Production
+ et 
+Portefeuille clients
+. Vous retrouvez ainsi votre sélection lors de vos prochaines visites.
+Pour retirer le filtre, cliquez sur la croix du bouton 
+Utilisateurs
+. Cette modification est également conservée sur les autres pages concernées.
+Repérer les clients en retard de paiement
+Les retards de paiement présentés dans le portefeuille concernent les sommes dues par vos clients à votre cabinet.
+Depuis l'espace cabinet, accédez au menu 
+CRM > Portefeuille clients
+.
+Utilisez le filtre 
+Retards paiement
+ et sélectionnez 
+En retard de paiement
+ pour afficher les clients présentant des factures échues.
+Consultez le badge de retard de paiement dans la liste. Il indique la tranche de retard la plus ancienne comportant un montant. Passez la souris dessus pour afficher une précision sur cette tranche.
+ℹ️ Si un client présente des créances en retard de 1 à 30 jours et de plus de 90 jours, son badge affiche 
+> 90J
+. Vous pouvez consulter le détail de toutes les tranches dans l'onglet 
+Facturation
+ de sa fiche.
+Consulter le détail des retards de paiement
+Cliquez sur la ligne du client pour ouvrir le volet latéral.
+Cliquez sur l'onglet 
+Facturation
+ de la fiche.
+Consultez le montant 
+Échu
+, puis sa répartition par tranche : 
+30-1J
+, 
+60-31J
+, 
+90-61J
+ et 
+> 90J
+.
+Consultez la section 
+Factures en retard
+ pour voir les factures concernées et leur échéance.
+Pour ouvrir la balance âgée clients de la comptabilité du cabinet, cliquez sur 
+Voir balance âgée
+. Ce bouton est désactivé si vous n'avez pas accès à cette comptabilité.
+ℹ️ Les montants proviennent de la balance âgée clients de la comptabilité du cabinet. Seuls les montants échus sont affichés. Les données sont récupérées lors du chargement de la liste du portefeuille et de l'onglet 
+Facturation
+.
+ℹ️ Le total 
+Échu
+ inclut également des écritures comptables hors factures. Il peut donc différer de la somme des factures en retard, et des montants peuvent apparaître même si la section 
+Factures en retard
+ affiche « Pas de factures à afficher ».
+Créer un dossier Pennylane pour un client
+Depuis la page 
+Portefeuille clients
+, cliquez sur le bouton 
+Nouveau client
+ en haut à droite.
+Choisissez si vous souhaitez créer ou non un dossier comptable pour votre client :
+Sélectionnez 
+Oui, créer un dossier comptable
+ pour les clients en tenue complète ou en révision à gérer sur Pennylane.
+ℹ️ Vous êtes alors redirigé vers le formulaire de création de dossier habituel.
+Sélectionnez 
+Non, pas besoin de dossier comptable
+ pour les clients dont vous réalisez des missions non comptables ou hors Pennylane. Par exemple, les clients qui utilisent un autre outil de production ou qui vous confient uniquement une mission sociale, fiscale, juridique ou de conseil.
+ℹ️ Vous profiterez des fonctionnalités de gestion interne sans aucun frais.
+Cliquez sur 
+Continuer
+.
+Renseignez les informations du client, puis validez.
+ℹ️ Un client créé sans dossier comptable n'est pas invité sur Pennylane et n'y a donc pas accès. Il apparaît uniquement dans votre gestion interne (portefeuille, missions, rentabilité, temps passés, lettres de mission).
+⚠️ Pennylane utilise le SIREN comme identifiant unique. Vous ne pouvez pas créer deux clients avec le même SIREN.
+ℹ️ Si votre client a déjà créé lui-même son compte Pennylane et son dossier, il peut inviter votre cabinet. Pour cela, depuis le dossier existant, il doit se rendre dans 
+Paramètres entreprise > Gestion de l'équipe > Ajouter votre cabinet d'expertise
+. Une personne de votre cabinet ayant le rôle 
+Administrateur
+ pourra alors accepter l'invitation.
+⚠️ 
+Désignation de la Plateforme Agréée Pennylane
+Pour désigner Pennylane comme plateforme agréée depuis 
+CRM > Déploiement PA
+, vous devez disposer d'un dossier comptable pour votre client. Lors de sa création, sélectionnez 
+Oui, créer un dossier comptable
+.
+Si vous avez déjà créé le client sans dossier comptable, vous pouvez créer ce dossier ultérieurement depuis sa fiche, à l'aide de l'action 
+Nouveau dossier comptable
+, sans recréer le client.
+Identifier les clients à inviter
+Depuis l'espace cabinet, accédez au menu 
+CRM
+ > module 
+Portefeuille clients
+.
+Cliquez sur l'onglet 
+Invitation à envoyer
+.
+Consultez la colonne 
+Invitation
+ pour connaître l'état de chaque client : 
+Non envoyée
+, 
+Non acceptée
+, 
+Rappel envoyé
+ ou 
+Contact manquant.
+Affinez la liste avec les filtres 
+Invitation
+, 
+PA
+, 
+Périmètre de mission
+ et 
+Secteur
+.
+Pour afficher uniquement les clients d'un collaborateur, utilisez le filtre 
+Utilisateurs
+ en haut à droite de l'onglet.
+ℹ️ Survolez le statut d'un client pour afficher la date du dernier envoi ou du dernier rappel.
+⚠️ Un client qui a désigné Pennylane comme plateforme agréée mais qui n'est pas encore embarqué risque de ne pas récupérer ses factures électroniques dès l'entrée en vigueur de la facturation électronique obligatoire. Utilisez le filtre 
+PA 
+et sélectionnez 
+Pennylane
+ pour repérer ces clients prioritaires.
+Envoyer une invitation
+Inviter un ou plusieurs clients
+Depuis l'onglet 
+Invitation à envoyer
+, cochez la case des clients à inviter.
+Dans le bandeau qui s'affiche en bas de l'écran, cliquez sur le bouton 
+Préparer l'invitation
+.
+Dans 
+E-mail d'invitation
+, ajoutez si nécessaire un paragraphe personnalisé. Ce paragraphe est identique pour tous les destinataires et ne peut pas contenir de lien.
+Dans 
+Planifier l'envoi
+, choisissez d'envoyer l'e-mail immédiatement ou de programmer une date ultérieure.
+Vérifiez le contenu de l'e-mail dans la section 
+Aperçu
+.
+Cliquez sur le bouton d'envoi, indiquant le nombre d'invitations concernées, par exemple 
+Envoyer 12 invitations
+.
+ℹ️ Les clients sans contact principal sont automatiquement exclus de l'envoi. Les autres clients sélectionnés recevront leur invitation selon la date d'envoi sélectionnée.
+Inviter tout le portefeuille
+Depuis l'onglet 
+Invitation à envoyer
+, cliquez sur 
+Inviter tout le portefeuille
+ en haut à droite.
+Vérifiez l'aperçu de l'e-mail.
+Confirmez l'envoi.
+ℹ️ L'aperçu de l'e-mail vous montre exactement ce que vos clients vont recevoir avant l'envoi en masse. Les clients au statut 
+Contact manquant
+ ne sont pas invités tant que leur contact principal n'est pas renseigné.
+⚠️ Les clients ne reçoivent pas de relance automatique pour accepter leur invitation à Pennylane. Si une invitation reste sans réponse, relancez-la manuellement depuis l'onglet 
+Invitation à envoyer
+ du Portefeuille clients.
+Accéder aux ressources pour présenter Pennylane
+Depuis l'onglet 
+Invitation à envoyer
+, cliquez sur 
+Présenter Pennylane
+ en haut à droite.
+Sélectionnez la ressource souhaitée parmi les supports disponibles :
+Modèle d'e-mail d'invitation
+ ;
+Présentation vidéo
+ ;
+Support de présentation
+ ;
+Webinaire de découverte
+ ;
+Pennylane Academy : Plan Collaboratif
+ ;
+Ressources cabinet
+.
+Suivre la collaboration avec les clients déjà sur Pennylane
+Depuis le module 
+Portefeuille clients
+, cliquez sur l'onglet 
+Sur Pennylane
+.
+Consultez la liste des clients embarqués et leurs indicateurs de collaboration : taux de collaboration, plan et secteur.
+Utilisez les filtres pour repérer les dossiers où la collaboration est la plus faible.
+ℹ️ Cet onglet remplace l'ancienne vue 
+Déploiement Pennylane
+.
+Consulter et modifier la fiche d'un client
+⚠️ La modification d'un contact depuis 
+CRM
+ > 
+Portefeuille clients
+ ouvre la fiche client correspondante dans le dossier du cabinet. Vous devez donc avoir accès au dossier du cabinet pour modifier ce contact. Si le dossier du cabinet est confidentiel, contactez un administrateur autorisé pour qu'il effectue la modification ou vérifie les droits nécessaires, sans élargir automatiquement vos accès.
+Cliquez sur une ligne pour ouvrir le volet latéral. Il comporte trois onglets :
+Client
+ : contient les informations sur le client facturé (avec son SIREN et son identifiant client) et différentes sections :
+Missions
+ (rangées par millésime)
+Contacts
+ (les coordonnées du client et les contacts renseignés dans la fiche client)
+Dossier comptable
+Notes
+ (elles sont synchronisées avec la fiche du dossier client).
+Utilisateurs
+ : regroupe les collaborateurs assignés au client.
+Retards paiement
+ : comprend le montant échu par tranche (30-1J, 60-31J, 90-61J, plus de 90J) et les factures en retard.
+✍️ Les zones de notes et de texte libre doivent être utilisées conformément aux règles de confidentialité et de sécurité du cabinet. N'y saisissez aucune donnée confidentielle ou sensible, et aucun mot de passe, code d'accès ou identifiant de connexion.
+Pour assigner un collaborateur :
+Ouvrez le volet latéral du client.
+Dans l'onglet 
+Utilisateurs
+, renseignez les rôles souhaités : 
+Collaborateur
+, 
+Collaborateur suppléant
+, 
+Manager
+, 
+Chef de mission
+, 
+Expert-comptable
+, 
+Responsable juridique
+, 
+Collaborateur juridique
+, 
+Responsable social
+, 
+Collaborateur social
+ ou 
+Commissaire aux comptes
+.
+Cliquez sur 
+Sauvegarder
+.
+Consulter la fiche client
+Ouvrir la fiche d'un client
+Depuis l'espace cabinet, ouvrez le menu 
+CRM
+.
+Cliquez sur le module 
+Portefeuille clients
+.
+Cliquez sur la ligne du client pour ouvrir son volet latéral. Il est aussi possible de cliquer sur le bouton 
+Voir la fiche client
+ au survol de la souris pour y accéder.
+La nouvelle fiche client comporte cinq onglets :
+Aperçu
+Facturation
+Équipe & outils
+Communication
+Contacts clients
+ℹ️ La colonne de gauche affiche le nom du client et le collaborateur principal qui lui est assigné. Cliquez sur 
+Accéder au dossier
+ pour ouvrir le dossier comptable du client dans un nouvel onglet. Ce bouton apparaît uniquement si le client a un dossier comptable.
+ℹ️ Si le client n'a pas de dossier comptable, la fiche propose le bouton 
+Nouveau dossier comptable
+. Le lien entre la fiche et le dossier se crée automatiquement grâce au SIREN.
+Consulter l’aperçu
+L'onglet 
+Aperçu
+ regroupe les informations clés du client :
+Client
+ : numéro de SIREN, forme juridique, catégorie fiscale, TVA et date de clôture.
+Les missions du client, rangées par millésime. Cliquez sur 
+Voir les missions
+ pour les consulter.
+Le contact principal et son statut : 
+Accès activé
+ ou 
+Invitation en attente
+.
+Dernière note interne
+ : cliquez sur 
+Voir les notes
+ pour ouvrir toutes les notes du client.
+Derniers e-mails
+ : les trois derniers e-mails échangés avec le client, si vous 
+connectez votre compte Outlook
+.
+Ajouter une note interne
+Les notes sont internes au cabinet : vos clients ne les voient pas. Chaque note affiche son auteur et sa date.
+Dans le volet latéral du client, cliquez sur l'onglet 
+Communication
+.
+Dans la section 
+Notes internes
+, cliquez sur 
+Ajouter une note
+.
+Saisissez votre note.
+Cliquez sur 
+Ajouter
+.
+Pour corriger ou retirer une note, utilisez les actions 
+Modifier
+ ou 
+Supprimer
+ de la note.
+⚠️ La suppression d'une note est définitive : vous ne pourrez pas la restaurer.
+Sous les notes internes, la carte 
+Note permanente
+ conserve une information durable sur le client. Saisissez votre texte, puis cliquez sur 
+Sauvegarder
+.
+Consulter les comptes rendus disponibles
+La section 
+Comptes rendus
+ de l'onglet 
+Communication
+ affiche les comptes rendus de rendez-vous déjà disponibles pour le client.
+Dans le volet latéral du client, cliquez sur l'onglet 
+Communication
+.
+Cliquez sur 
+Comptes rendus
+.
+Ouvrez le compte rendu souhaité, puis cliquez sur 
+Voir la transcription
+.
+Consulter les e-mails échangés avec un client
+Pour afficher les e-mails d'un client dans sa fiche :
+Connectez votre compte Outlook à Pennylane. Activez ensuite l'enregistrement et le partage de vos e-mails : les trois réglages doivent être actifs ensemble.
+Le client doit être associé à un tiers ou à un dossier comptable : les e-mails partagés ne sont pas disponibles sans l'un de ces éléments.
+📖 Consultez notre article 
+Connecter Outlook et échanger des e-mails
+ pour connecter Outlook et activer le partage.
+Dans le volet latéral du client, cliquez sur l'onglet 
+Aperçu
+.
+Repérez la carte 
+Derniers e-mails
+.
+Cliquez sur 
+Voir les e-mails
+ pour ouvrir l'historique complet dans le Centre de collaboration.
+Si la carte affiche un message d'activation, cliquez sur le bouton proposé :
+Connecter Outlook
+ : pour connecter votre compte Outlook à Pennylane.
+Activer le stockage
+ ou 
+Activer
+ : pour activer l'enregistrement de vos e-mails.
+Partager
+ : pour partager vos e-mails avec votre équipe. Une notification s'affiche avec le bouton 
+Annuler le partage
+.
+Activer l'accès collaboratif
+ : pour voir les échanges de toute l'équipe avec ce client. Cette action est réservée aux administrateurs du cabinet.
+Récupérer les e-mails
+ : pour compléter l'historique avec vos e-mails clients plus anciens.
+Consulter la facturation d'un client
+ℹ️ L'onglet 
+Facturation
+ n'apparaît pas dans tous les cabinets.
+L'onglet 
+Facturation
+ permet de consulter les retards de paiement et d'accéder à la balance âgée.
+Dans le volet latéral du client, cliquez sur l'onglet 
+Facturation
+.
+Consultez le montant 
+Échu
+ et sa répartition par tranche, puis la section 
+Factures en retard
+.
+Cliquez sur 
+Voir balance âgée
+ pour ouvrir la balance âgée clients de la comptabilité du cabinet.
+L'onglet 
+Facturation
+ affiche directement les retards de paiement et les factures en retard. Si le client n'est pas relié à un client facturé, l'onglet propose le bouton 
+Nouvelle fiche client
+. Le lien se crée automatiquement grâce au SIREN.
+Consulter les responsabilités et les outils d’un client
+L’onglet 
+Équipe & outils
+ présente l’équipe du cabinet assignée au client.
+Si le client a un dossier comptable, il affiche aussi trois blocs d’information :
+Responsabilité
+ : précise si le cabinet ou le client déclare la TVA, déclare l’IS et paie la CFE.
+Outils
+ : indique le logiciel de 
+Facturation
+ et la solution de 
+Paie
+ utilisés par le client.
+Compte Pennylane
+ : indique le 
+Plan
+, c’est-à-dire la formule Pennylane souscrite par le client pour ce dossier.
+ℹ️ Dans les blocs 
+Responsabilité
+ ou 
+Outils
+, cliquez sur 
+Modifier
+ pour corriger une information. La page de modification s’ouvre dans un nouvel onglet.
+Assigner des collaborateurs depuis la nouvelle fiche
+Dans le volet latéral du client, cliquez sur l'onglet 
+Équipe & outils
+.
+Dans la section 
+Comptables
+, renseignez les rôles : 
+Collaborateur
+, 
+Collaborateur suppléant
+, 
+Manager
+, 
+Chef de mission
+, 
+Expert-comptable
+ et/ou 
+Commissaire aux comptes
+.
+Dans la section 
+Social et juridique
+, renseignez les rôles : 
+Responsable juridique
+, 
+Collaborateur juridique
+, 
+Responsable social
+ et/ou 
+Collaborateur social
+.
+Cliquez sur 
+Sauvegarder
+.
+⚠️ Si vous fermez la fiche sans sauvegarder, Pennylane vous demande de confirmer. Cliquez sur 
+Continuer l'édition
+ pour revenir à la fiche, ou sur 
+Quitter
+ pour perdre vos modifications.
+Consulter les contacts d’un client
+L’onglet 
+Contacts clients
+ réunit les personnes à joindre chez votre client. Il comporte deux sections :
+Utilisateurs Pennylane
+ : les utilisateurs rattachés au dossier comptable du client, regroupés dans 
+Gestion
+ et 
+Employés
+.
+Contacts facturation
+ : les contacts issus de la fiche de facturation du client.
+L’onglet affiche le contact principal en premier, avec une étoile. Pour un utilisateur Pennylane, la carte indique aussi son statut.
+ℹ️ La section 
+Utilisateurs Pennylane
+ n’apparaît que si le client a un dossier comptable. Sans dossier comptable, l’onglet n’affiche que 
+Contacts facturation
+.
+Pour modifier une information ou ajouter un contact :
+Dans la section 
+Utilisateurs Pennylane
+, cliquez sur 
+Modifier les utilisateurs
+ pour ouvrir la liste des utilisateurs du dossier du client. Pour ajouter un employé, cliquez sur le bouton 
+Ajouter un utilisateur
+.
+Dans 
+Contacts facturation
+, cliquez sur 
+Modifier les contacts
+. Si le client n’a aucun contact, cliquez sur 
+Ajouter un contact
+.
+⚠️ Les liens 
+Modifier les contacts
+ et 
+Ajouter un contact
+ ouvrent la fiche de facturation du client dans le dossier du cabinet. Vous devez avoir accès à ce dossier pour modifier les contacts. Sinon, contactez un administrateur autorisé du cabinet.
+Archiver un client
+Sélectionnez un ou plusieurs clients dans la liste.
+Cliquez sur l'action d'archivage.
+Confirmez.
+ℹ️ Les clients archivés passent en statut 
+Archivé
+ et ne sont plus visibles par défaut. Vous les retrouvez avec le filtre 
+Statut client
+ en sélectionnant 
+Archivé
+. Le statut reste modifiable à tout moment.
+Que faire si un client apparaît en double ?
+Le SIREN sert de clé de correspondance entre le client et son éventuel dossier comptable. La fiche client et le dossier comptable seront donc unifiés automatiquement si le SIREN est le même.
+Si un client apparaît en double (sur deux lignes) sur la page 
+Portefeuille
+ de votre espace 
+CRM
+, comparez leur SIREN et les informations qu'elles contiennent.
+Si les deux lignes ont le même SIREN
+Contactez le support Pennylane
+ en indiquant le nom et le SIREN du client. Nos équipes vérifieront les rattachements et effectueront la correction nécessaire.
+N'archivez pas la fiche rattachée au dossier comptable et ne modifiez pas son SIREN.
+Si les deux lignes ont des SIREN différents
+Vérifiez d'abord qu'il s'agit réellement du même client et de la même entité juridique.
+Si c'est le cas, corrigez le SIREN pour qu'il soit bien exactement le même.
+Si ce n'est pas le cas, corrigez les données du client avec les bonnes informations.
+S'il s'agit du même client
+, identifiez le SIREN incorrect, puis corrigez-le afin que le client facturé et son dossier comptable aient exactement le même SIREN, à la fois :
+sur la fiche du client facturé, depuis 
+Comptabilité cabinet
+ > 
+Configuration
+ > 
+Clients
+,
+dans le dossier comptable, depuis 
+Production
+ > 
+Saisie
+, puis 
+Gérer le dossier client
+.
+Pour corriger plusieurs clients à la fois, exportez la liste depuis 
+Comptabilité cabinet
+ > 
+Configuration
+ > 
+Clients
+, renseignez les SIREN dans le fichier, puis réimportez-le en conservant les identifiants clients inchangés.
+S'il ne s'agit pas de la même entité juridique
+, corrigez les informations de chaque client. Vous pouvez également archiver les fiches qui ne sont plus pertinentes.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déception
+Réaction neutre
+Smiley de réaction
+Articles connexes
+Gérer les droits utilisateurs des clients
+Suivre les échéances des déclarations et de clôture
+Ajouter un dossier et inviter un client
+Naviguer dans l’espace cabinet
+Utiliser le tableau de bord PA (Plateforme Agréée) pour suivre l'inscription de vos clients et consulter leurs adresses électroniques
+Sur cette page
+Accéder au portefeuille clients
+Filtrer et rechercher
+Repérer les clients en retard de paiement
+Consulter le détail des retards de paiement
+Créer un dossier Pennylane pour un client
+Identifier les clients à inviter
+Envoyer une invitation
+Inviter un ou plusieurs clients
+Inviter tout le portefeuille
+Accéder aux ressources pour présenter Pennylane
+Suivre la collaboration avec les clients déjà sur Pennylane
+Consulter et modifier la fiche d'un client
+Consulter la fiche client
+Ouvrir la fiche d'un client
+Consulter l’aperçu
+Ajouter une note interne
+Consulter les comptes rendus disponibles
+Consulter les e-mails échangés avec un client
+Consulter la facturation d'un client
+Consulter les responsabilités et les outils d’un client
+Assigner des collaborateurs depuis la nouvelle fiche
+Consulter les contacts d’un client
+Archiver un client
+Que faire si un client apparaît en double ?
+Si les deux lignes ont le même SIREN
+Si les deux lignes ont des SIREN différents
+Centre d'aide Pennylane
+Communauté
+Academy

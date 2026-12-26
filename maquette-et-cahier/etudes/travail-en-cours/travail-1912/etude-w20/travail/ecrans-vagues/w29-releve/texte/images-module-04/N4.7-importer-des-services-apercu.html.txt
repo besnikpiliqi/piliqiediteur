@@ -1,0 +1,127 @@
+Importer des services · aperçu
+Annotation de maquette · ne se code pas
+Nouveau · N4.7 · L'import des services d'un établissement : même fenêtre, colonnes propres aux services (catégorie, prix TTC).
+Source · les fichiers reçus suivent emails-audit-fichiers.md ; l'import s'inscrit au journal d'audit.
+Q4.1 , choix par défaut a : un import CSV par établissement, avec un modèle à télécharger, un aperçu ligne par ligne et les lignes en erreur écartées avec leur raison ; les fournisseurs s'importent dans l'espace de la société.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Nouveau service N
+Services 6 6 proposés à la caisse
+Retirés de la caisse 0 Plus proposés à la vente
+Prix fixé à la vente 1 Saisi par un vendeur autorisé
+À la caisse
+Tous
+Proposés
+Retirés
+Prix
+Tous
+Prix de référence fixé
+Fixé à la vente
+[CHAMP ] /
+Colonnes
+Service ↑
+Proposé à la caisse ↕
+Prix de référence TTC ↕
+TVA % ↕
+Actions
+Diagnostic
+Oui
+25,00 €
+20 %
+Frais de port
+Frais de livraison ou accessoires
+Oui
+6,90 €
+20 %
+Pose de verre trempé
+Oui
+5,00 €
+20 %
+Remplacement d'écran
+Oui
+Non fixé
+20 %
+Remplacement de batterie
+Oui
+69,00 €
+20 %
+Transfert de données
+Oui
+19,90 €
+20 %
+Affichage de 1 à 6 sur 6 résultats
+Par page
+10
+25
+50
+100
+Importer des services
+Montreuil · Croix-de-Chavaux
+1 Fichier
+2 Aperçu
+3 Résultat
+4 lignes lues 2 prêtes 1 à vérifier 1 refusées
+N°
+Service
+Catégorie
+Prix TTC
+Contrôle
+1
+Remplacement de batterie
+Réparation
+49,00 €
+Prête
+2
+Diagnostic à domicile
+Déplacement
+35,00 €
+Prête
+3
+Remplacement d'écran
+Réparation
+89,00 €
+À vérifier Doublon possible : ce nom existe déjà
+4
+Mise à jour du logiciel
+Réparation
+12,5
+Refusée Prix : deux décimales au plus, avec une virgule
+Les lignes refusées sont écartées avec leur raison, les lignes à vérifier restent à cocher : rien n'est créé avant « Importer ».
+Annuler Importer 2 services

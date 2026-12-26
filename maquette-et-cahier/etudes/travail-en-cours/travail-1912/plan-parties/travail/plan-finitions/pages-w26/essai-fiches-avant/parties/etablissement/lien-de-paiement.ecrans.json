@@ -1,0 +1,136 @@
+{
+ "partie": "etablissement/lien-de-paiement",
+ "ecrans": [
+  {
+   "code": "N23.3",
+   "galerie": "N23.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.3-notice-savoir-plus-ces-traceurs-stripe-texte-ou.html",
+     "titre": "Traceurs de Stripe · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-du-prestataire.html",
+     "titre": "Page de paiement de Stripe (fictive)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-a-payer.html",
+     "titre": "Lien de paiement : à payer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-en-attente.html",
+     "titre": "Lien de paiement : paiement en attente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-expiree.html",
+     "titre": "Lien de paiement : lien expiré",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-indisponible.html",
+     "titre": "Lien de paiement : paiement indisponible",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-introuvable.html",
+     "titre": "Lien de paiement : lien introuvable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-payee.html",
+     "titre": "Lien de paiement : facture payée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-reglee-autrement.html",
+     "titre": "Lien de paiement : facture réglée autrement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-sept-jours.html",
+     "titre": "Lien de paiement : devis signé hors de l’établissement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-traceurs-acceptes.html",
+     "titre": "Lien de paiement : traceurs acceptés",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.3-page-publique-traceurs-refuses.html",
+     "titre": "Lien de paiement : traceurs refusés",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Les traceurs de Stripe sur cette page",
+     "À quoi ils servent",
+     "Ce qu’ils lisent",
+     "Les traceurs, leur nom et leur durée",
+     "Qui en est responsable",
+     "Vos droits",
+     "Votre facture",
+     "Traceurs de Stripe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Les traceurs de Stripe sur cette pageCette page vous mène à la page de paiement de Stripe, qui reçoit votre paiement. Stripe propose d’y dép",
+     "À quoi ils serventÀ la lutte contre la fraude au paiement par carte, et à la sécurité du paiement. Stripe déclare n’en faire que cela.",
+     "Ce qu’ils lisentVotre appareil, votre navigateur, votre activité sur la page et votre adresse IP.",
+     "Les traceurs, leur nom et leur durée__stripe_midun an__stripe_sid30 minutesm, de m.stripe.comdeux ansStockage de session de m.stripe.network",
+     "Qui en est responsableL’éditeur de PILIQI, qui sert cette page, et Stripe, conjointement. Les traceurs ne se posent que si vous cliquez sur ",
+     "Vos droitsVous pouvez demander l’accès à vos données, leur rectification ou leur effacement, vous opposer à leur traitement ou en demander l",
+     "Retour à la page de paiement",
+     "STStripeVous payez Mobile Express · Montreuil · Croix-de-ChavauxFacture FAC-MTR-2027-000394177,06 €Carte bancaireApple PayGoogle PayNuméro d",
+     "Votre facture",
+     "Facturen° FAC-MTR-2027-000394 du 19/11/2027À régler avant le03/01/2028Total295,10 €Reste à payer177,06 €",
+     "Traceurs de StripeStripe, qui reçoit votre paiement, propose de déposer sur cet appareil des traceurs contre la fraude à la carte.AccepterRe",
+     "Payer 177,06 € sur la page de StripeVous payez Mobile Express · Montreuil · Croix-de-Chavaux sur la page sécurisée de Stripe. PILIQI, son lo",
+     "Facturen° FAC-MTR-2027-000394 du 19/11/2027À régler avant le03/01/2028Total295,10 €Reste à payer0,00 €",
+     "Facturen° FAC-MTR-2027-000415 du 03/12/2027À régler avant le02/01/2028Total69,00 €Reste à payer69,00 €",
+     "Traceurs de StripeVous avez accepté les traceurs de Stripe pour cette visite.",
+     "Traceurs de StripeVous avez refusé les traceurs de Stripe : rien de Stripe ne se charge sur cette page."
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "N23.4",
+   "galerie": "N23.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-en-attente.html",
+     "titre": "Retour de Stripe : paiement en attente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-refuse.html",
+     "titre": "Retour de Stripe : paiement non fait",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.4-retour-reussi.html",
+     "titre": "Retour de Stripe : paiement réussi",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

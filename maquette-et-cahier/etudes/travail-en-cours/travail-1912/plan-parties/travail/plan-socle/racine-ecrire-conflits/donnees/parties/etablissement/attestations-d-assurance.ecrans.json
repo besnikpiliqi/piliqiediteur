@@ -1,0 +1,36 @@
+{
+ "partie": "etablissement/attestations-d-assurance",
+ "ecrans": [
+  {
+   "code": "N8.10",
+   "galerie": "N8.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.10-attestation-de-l-etablissement-aucune.html",
+     "titre": "Attestation d’assurance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.10-attestation-de-l-etablissement.html",
+     "titre": "Attestation d’assurance",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Attestation d’assurance",
+     "Attestation d’assurance décennale"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Aucune attestation d’assurance ne couvre cet établissement.",
+     "Attestation d’assurance décennaleFinit dans 30 joursAssureurMutuelle du Bâtiment de l’OuestContratDEC-2027-48120Période01/01/2027 au 31/12/2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

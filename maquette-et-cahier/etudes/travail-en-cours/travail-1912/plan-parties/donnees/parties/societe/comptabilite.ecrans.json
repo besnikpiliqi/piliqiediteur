@@ -1,0 +1,279 @@
+{
+ "partie": "societe/comptabilite",
+ "ecrans": [
+  {
+   "code": "E11.6",
+   "galerie": "Comptabilité",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-11/E11.6-comptabilite-tenue-dans-piliqi.html",
+     "titre": "Comptabilité"
+    },
+    {
+     "chemin": "en-cours/images-module-11/E11.6-comptabilite-tenue-hors-de-piliqi.html",
+     "titre": "Comptabilité"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "Tenue de l’exercice",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures de la société"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "lignes": 12,
+      "exemple": [
+       "janvier",
+       "112 983,75 €"
+      ]
+     },
+     {
+      "colonnes": [],
+      "lignes": 6,
+      "exemple": [
+       "Chiffre d’affairesVos ventes hors taxes de janvier à novembr",
+       "1 324 268,34 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Client",
+       "Facture",
+       "Montant",
+       "Retard",
+       ""
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Opérateur Mobile Exemple",
+       "AF-OPE-10-2027",
+       "3 000,00 €",
+       "8 jours",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "421000",
+       "Personnel, rémunérations dues",
+       "15 565,64 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Tenue de l’exerciceExercice du 01/01/2027 au 31/12/2027 Tenue dans PILIQILes écritures, le grand livre, la balance et la clôture se tiennent",
+     "Chiffre d’affaires par mois050 k€100 k€150 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O86,02 k€nov.Ndéc.DVoir le tableauMois2027j",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.1 324 268,34 €− Achats consommésBois, pan",
+     "Clients en retard de paiementClientFactureMontantRetardOpérateur Mobile ExempleAF-OPE-10-20273 000,00 €8 jours",
+     "Dernières écritures de la société30/11BQSalaires de novembre (virements)Comptabilisée15 565,64 €CompteIntituléDébitCrédit421000Personnel, ré",
+     "Tenue de l’exerciceExercice du 01/01/2028 au 31/12/2028 Tenue hors de PILIQIVotre expert-comptable tient la comptabilité hors de PILIQI : PI"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "E14.4",
+   "galerie": "Comptabilité · lecture seule",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/E14.4-comptabilite-lecture-seule.html",
+     "titre": "Comptabilité · lecture seule"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures du cabinet"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "lignes": 12,
+      "exemple": [
+       "janvier",
+       "30 717,50 €"
+      ]
+     },
+     {
+      "colonnes": [],
+      "lignes": 6,
+      "exemple": [
+       "Chiffre d’affairesVos ventes hors taxes de janvier à novembr",
+       "341 560,48 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 2,
+      "exemple": [
+       "421000",
+       "Personnel, rémunérations dues",
+       "3 280,99 €",
+       ""
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chiffre d’affaires par mois010 k€20 k€30 k€40 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O9,02 k€nov.Ndéc.DVoir le tableauMois202",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.341 560,48 €− Achats consommésBois, panne",
+     "Clients en retard de paiementAucun client en retard de paiement",
+     "Dernières écritures du cabinet30/11BQSalaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421000Personnel, rémuné"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "E16.1",
+   "galerie": "Mon cabinet · Comptabilité · FEC remis",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-fec-remis.html",
+     "titre": "Mon cabinet · Comptabilité · FEC remis"
+    },
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-fin-du-lien.html",
+     "titre": "Mon cabinet · Comptabilité · fin du lien"
+    },
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-tenue-dans-piliqi.html",
+     "titre": "Mon cabinet · Comptabilité · tenue dans PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/E16.1-comptabilite-tenue-par-mon-cabinet.html",
+     "titre": "Mon cabinet · Comptabilité · tenue par mon cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Comptabilité",
+     "FEC remis",
+     "Chiffre d’affaires par mois",
+     "Compte de résultat simplifié au 30/11",
+     "Clients en retard de paiement",
+     "Dernières écritures du cabinet",
+     "Fin du lien",
+     "Tenue de l’exercice"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "2027",
+       "2026"
+      ],
+      "lignes": 12,
+      "exemple": [
+       "janvier",
+       "54 200,00 €",
+       "58 100,00 €"
+      ]
+     },
+     {
+      "colonnes": [],
+      "lignes": 7,
+      "exemple": [
+       "Chiffre d’affairesVos ventes hors taxes de janvier à novembr",
+       "724 530,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Client",
+       "Facture",
+       "Montant",
+       "Retard",
+       ""
+      ],
+      "lignes": 4,
+      "exemple": [
+       "Studio Nord",
+       "F2027-0176",
+       "3 576,00 €",
+       "42 jours",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Compte",
+       "Intitulé",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 7,
+      "exemple": [
+       "641100",
+       "Salaires",
+       "22 970,00 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "2027"
+      ],
+      "lignes": 12,
+      "exemple": [
+       "janvier",
+       "30 717,50 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "FEC remisFEC de l’exercice 2026 remis par Cabinet Exemple le 21/02/2027Télécharger le FEC",
+     "Chiffre d’affaires par mois2026 dans l’info-bulle et le tableau050 k€100 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O71,43 k€nov.",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.724 530,00 €− Achats consommésBois, panne",
+     "Clients en retard de paiementClientFactureMontantRetardStudio NordF2027-01763 576,00 €42 joursSCI Les MarronniersF2027-01914 212,00 €13 jour",
+     "Dernières écritures du cabinet30/11PAPaie de novembre 2027 · 7 bulletinsComptabilisée · Inès B., Cabinet Exemple30 607,00 €CompteIntituléDéb",
+     "Fin du lienLe lien a pris fin : l’exercice 2027 se reprend dans PILIQI.Exercice 2027 · tenu jusqu’au 30/11/2027 par le cabinet",
+     "Dernières écritures du cabinet30/11PAPaie de novembre 2027 · 7 bulletinsComptabilisée30 607,00 €CompteIntituléDébitCrédit641100Salaires22 97",
+     "Tenue de l’exerciceExercice 2027 · Tenue dans PILIQI, avec Cabinet Exemple · ouvert · dernier mois figé : octobreOuvrir ma comptabilité",
+     "Chiffre d’affaires par mois010 k€20 k€30 k€40 k€janv.Jfévr.FmarsMavr.AmaiMjuinJjuil.JaoûtAsept.Soct.O9,02 k€nov.Ndéc.DVoir le tableauMois202",
+     "Compte de résultat simplifié au 30/11Chiffre d’affairesVos ventes hors taxes de janvier à novembre.341 560,48 €− Achats consommésBois, panne",
+     "Clients en retard de paiementAucun client en retard de paiement",
+     "Dernières écritures du cabinet30/11BQSalaires de novembre (virements)Comptabilisée3 280,99 €CompteIntituléDébitCrédit421000Personnel, rémuné",
+     "Tenue de l’exerciceExercice 2027 · Tenue par le cabinet · ouvert · dernier mois figé : octobreExercice 2026 · Tenue par le cabinet · clos le",
+     "Dernières écritures du cabinet30/11PAPaie de novembre 2027 · 7 bulletinsen cours · Inès B., Cabinet Exemple30 607,00 €CompteIntituléDébitCré"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

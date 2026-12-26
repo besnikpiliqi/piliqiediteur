@@ -1,0 +1,144 @@
+PILIQI est fondé sur les lois et les règles en vigueur, lues à leurs sources officielles (Légifrance, BOFiP, impots.gouv.fr), et il les suit toujours : chaque loi publiée s’applique d’elle-même à sa date, sans rien installer, et un document déjà émis ne change jamais.
+D’une facture reçue à la TVA déclarée, sans rien retaper
+Chaque étape part de la précédente. Suivez la ligne.
+ Facture reçue
+ Achat validé
+ Stock
+ Vente
+ Clôture du jour
+ Écritures
+ TVA du mois
+ Votre comptable
+ Déclaration
+Vendre
+Encaisser
+Acheter
+Déclarer
+Garder
+L’équipe
+Plusieurs établissements
+Ce que PILIQI ne fait pas
+Vendre, du devis à l’avoir
+Le devis accepté devient une facture en un geste. L’acompte reçu a sa facture, et la facture finale le déduit. Vos bons de commande, vos bons de livraison et votre logo sont compris.
+Vos factures portent les bonnes mentions
+PILIQI les imprime d’après la loi et calcule ligne par ligne. Une facture émise ne change plus jamais : une erreur se corrige par un avoir.
+Avec « Devis en ligne »Le devis signé par un lien
+Votre client le lit en entier, puis l’accepte depuis son téléphone. Un particulier reçoit aussi son droit de rétractation.
+Devis accepté
+ Bon pour accord
+Nom du client
+Camille Roy
+Le devis peut maintenant devenir une facture.
+Les impayés se relancent seuls
+Chacun à son délai. Un particulier n’est relancé que si vous le choisissez, jamais avec des pénalités.
+Ce qui revient se prépare
+Un entretien, un loyer, un forfait : le brouillon est prêt à la date prévue, vous relisez et vous émettez.
+Votre facture se paie par un lien
+Vous envoyez le lien avec la facture. Votre client la règle par carte, Apple Pay ou Google Pay : l’argent va sur votre compte Stripe et la facture est payée aussitôt.
+Encaisser à la caisse
+La caisse trouve un produit par son nom ou son code-barres, et prend plusieurs modes de paiement pour une même vente.
+ Espèces, carte, chèque, virement, titre-restaurant, chèque-vacances
+ Un nouveau client se crée sans quitter la vente
+ Un ticket payé devient une facture en un geste
+ Un retour donne un avoir ou un bon d’avoir
+Chacun sa caisse
+Chaque vendeur ouvre la sienne, vend à son nom et la ferme à la fin de son service. Il peut compter ses espèces avant de la fermer.
+Une coupure ne compte pas deux fois
+Une vente ou un paiement renvoyé après une réponse perdue ne s’enregistre qu’une fois. Sans connexion, la caisse attend qu’elle revienne.
+Un remboursement se note
+Vous remboursez votre client vous-même ; PILIQI garde le mode, la date et la référence, sans aucune opération de banque.
+Chaque journée se ferme par son ticket Z
+Tout établissement a sa caisse sécurisée, avec ses clôtures signées, même quand la loi ne l’exige pas. Une journée oubliée se clôt d’elle-même après minuit.
+La caisse sécurisée, en détail 
+Acheter, et le stock se remplit
+Une facture de marchandises reçue par la plateforme agréée entre dans PILIQI d’un geste. Vous vérifiez, vous validez, le stock suit.
+Reçue
+La facture arrive
+Distrimobile France
+550,00 €
+Le fournisseur est reconnu par son SIRET, ses totaux sont repris tels quels.
+À vérifier
+Vous validez l’achat
+Chargeur USB-C 20 W
+100 × 5,50 €
+Les produits que vous n’aviez pas encore se créent d’eux-mêmes, avec leur prix de vente.
+Validé
+Le stock suit
++ 100
+Il bouge ensuite à chaque vente et à chaque retour, et chaque mouvement désigne son document.
+Le bon prix de vente
+Dès la validation, chaque nouvel article a le sien : coût d’achat, votre bénéfice, TVA, puis l’arrondi que vous voulez. Aucune fiche à ouvrir. Sous le prix d’achat, la caisse vous prévient.
+La marchandise avant la facture
+Validez la réception : le stock entre au coût attendu, et la facture s’y joint à son arrivée. Un achat se saisit aussi à la main, avec sa pièce en PDF ou en photo.
+Les pièges, signalés
+Une même facture saisie deux fois se signale. Un compte bancaire changé s’affiche à vérifier, et seul le propriétaire le confirme.
+L’état du stock à toute date
+Un comptage ou une casse se note avec son motif. L’état à la fin de l’exercice se donne en PDF et en Excel.
+Services et articles fabriqués
+Ils se créent à la main et se vendent à leur prix. Vos étiquettes s’impriment depuis votre navigateur, avec le prix au kilogramme ou au litre.
+La facture électronique
+Chaque établissement a son adresse de réception. PILIQI reçoit, émet et déclare par une plateforme agréée.
+Comment ça marche 
+Déclarer, avec des chiffres déjà prêts
+PILIQI compte chaque TVA au mois que dit la loi : les biens à leur livraison, les services à leur encaissement.
+TVA de novembre 2027, à payer
+11 342,57 €Vos ventes17 523,37 €
+Moins vos achats3 394,00 €
+Moins vos charges2 786,80 €
+Avec « TVA en temps réel »La déclaration (CA3)
+Les lignes du mois sont préparées et votre crédit se reporte. Votre cabinet lié la télétransmet après votre accord ; sinon, vous la déposez et vous la notez.
+Avec « Comptabilité »Les écritures se passent seules
+Un chargeur vendu, hors taxes
+20,75 €
+TVA collectée
+4,15 €
+Lettrage, rapprochement bancaire, grand livre, immobilisations, clôture, comptes annuels, liasse fiscale et fichier des écritures comptables (FEC) : la comptabilité est complète, même sans cabinet.
+Avec « Charges »Chaque charge avec sa TVA
+Déposez la pièce : PILIQI propose la TVA déductible selon la loi (véhicule, carburant, cadeau) et dit pourquoi. Vous validez, ou votre comptable. Une facture de loyer ou d’énergie reçue devient une charge d’un geste, et vos vendeurs déposent leurs notes de frais.
+Avec « Votre comptable »Votre expert-comptable
+Votre cabinet lit les pièces que vous lui ouvrez, case par case, jamais dans l’espace de la société.
+Avec votre comptable 
+Avec « Trésorerie »Ce qui reste en banque
+Vos relevés importés, les espèces des caisses, les factures à encaisser et les semaines à venir, sur une page.
+Votre régime, à sa date
+Réel normal, franchise en base, régimes agricoles, activité exonérée : PILIQI suit le vôtre. Il ne propose plus le régime simplifié, supprimé au 1er janvier 2027.
+Garder, et tout retrouver
+Choisissez une période et des types de documents : PILIQI vous les donne en PDF dans un dossier ZIP, ou en récapitulatif CSV.
+ Les pièces de vos fournisseurs comprises
+ Déposées en PDF ou en photo, jusqu’à dix fichiers par pièce
+ Chaque document envoyé par e-mail se garde dix ans, avec son PDF
+ 1 Go de place compris, sans limite avec « Stockage »
+Droits de C. Roux, vendeur
+ Caisse : vendre et encaisser
+ Clients : voir et créer
+Factures : voir toutes celles de l’établissement
+Achats et stock
+Chacun son compte, chacun ses droits
+Vous cochez les droits un par un, dans les établissements que vous choisissez. Un vendeur ne voit que ses ventes, sauf si vous lui ouvrez celles de l’équipe.
+ Pas besoin d’adresse e-mail : un identifiant de 8 chiffres suffit à un vendeur
+ Son premier mot de passe ne sert que sur un poste reconnu
+ Les graphiques ne se montrent jamais à un vendeur
+Un établissement ou dix, chacun chez lui
+Sa caisse, son stock, ses clients, son équipe, sa numérotation. Un établissement ne voit rien des autres ; vous, vous les suivez tous depuis l’espace de la société.
+Son code dans chaque numéro
+FAC-LYON1-2026-000001 : on sait d’où vient chaque document.
+MTMontreuil · Croix-de-Chavaux
+Revente d’articles
+MTR
+LPLyon · Presqu’île
+Restauration
+LYP
+VHVannes · Hôtel du Golfe
+Hébergement
+VGO
+Avec « Chiffres clés »Vos chiffres, comparés à l’année d’avant
+Graphiques, marge brute et meilleurs produits, pour un établissement ou pour tous. Votre comptable ne les voit pas.
+Ce que PILIQI ne fait pas
+Autant le savoir avant.
+ Il ne pilote pas votre terminal de paiement, ne fait aucune opération de banque et ne vend ni carte cadeau ni bon d’achat.
+ Il ne remplace ni votre logiciel de feuilles de soins SESAM-Vitale ni votre taximètre, et ne calcule pas l’octroi de mer.
+ Il prépare vos comptes annuels et votre liasse sans les déposer : vous les déposez par votre voie, puis vous le notez.
+ Il n’estime pas votre CFE. Votre impôt sur les sociétés, c’est votre comptable qui l’estime dans PILIQI, et vous lisez le résultat.
+Commencez par 14 jours gratuits
+Sans carte bancaire et sans engagement : vous découvrez PILIQI de l’intérieur et vous préparez votre espace.
+Inscrire ma société

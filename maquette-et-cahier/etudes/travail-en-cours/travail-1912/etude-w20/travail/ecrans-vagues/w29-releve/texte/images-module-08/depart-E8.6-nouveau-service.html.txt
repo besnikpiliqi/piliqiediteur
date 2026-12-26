@@ -1,0 +1,57 @@
+Nouveau service
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Services
+Créer
+Nouveau service
+[CHAMP ]
+Nom * [CHAMP ]
+[CASE cochee] Proposé à la caisse
+Éteint, le service n'est plus proposé aux ventes ; il reste sur ses anciens documents.
+[CASE] Frais de livraison ou accessoires : port, emballage, assurance
+Facturés avec des biens, ils suivent leur taux de TVA ; seuls, le taux choisi ici.
+[CASE] Lieu fixé par la loi : le lieu d'exécution, et non le siège du client
+Pour les prestations liées à un immeuble, la restauration, les manifestations ou le transport de personnes.
+Prix de référence TTC [CHAMP ] € Vide : le prix est fixé à chaque vente, par un membre autorisé.
+TVA % du prix de référence
+20 %
+10 %
+5,5 %
+2,1 %
+0 %
+Créer
+Annuler

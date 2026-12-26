@@ -1,0 +1,37 @@
+{
+ "lot": "W23c",
+ "ecrans": [
+  {
+   "id": "W23c-1",
+   "ecran": "Fenêtre « Transport de marchandises · novembre 2027 » ouverte par un clic sur une case du tableau « Ce qui est déjà saisi » de la page « Charges » du dossier 0633, vue par la collaboratrice comptable.",
+   "page_nouvelle": "R14.2-fenetre-charges-d-une-case",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.2-charges-collaboratrice",
+    "chemin": "images-module-14/R14.2-charges-collaboratrice.html",
+    "compte": "collaboratrice comptable (Inès B.)",
+    "libelle": "Transport de marchandises, novembre 2027 : À valider",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 25 ; la fenêtre de la case existe dans la maquette unique (chcase)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23c-2",
+   "ecran": "Fenêtre « Loyer · novembre 2027 » ouverte par un clic sur une case du tableau « Ce qui est déjà saisi » de la page « Charges » de l’espace de la société : trois charges validées, une par établissement.",
+   "page_nouvelle": "N10.1-fenetre-charges-d-une-case",
+   "dossier": "images-module-10",
+   "depart": {
+    "page": "E10.1-charges-entete-et-tva-du-mois",
+    "chemin": "images-module-10/E10.1-charges-entete-et-tva-du-mois.html",
+    "compte": "propriétaire de la société (S. Haddad)",
+    "libelle": "Loyer, novembre 2027 : Validée (3 charges)",
+    "menu": "contenu"
+   },
+   "raison": "charges-et-tva.md l. 25 ; la fenêtre de la case existe dans la maquette unique (chcase)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

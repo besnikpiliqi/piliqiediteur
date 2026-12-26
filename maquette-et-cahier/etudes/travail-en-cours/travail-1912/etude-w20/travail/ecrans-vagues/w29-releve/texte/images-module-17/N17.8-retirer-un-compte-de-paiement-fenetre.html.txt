@@ -1,0 +1,78 @@
+Réglages fiscaux · retirer un compte
+Annotation de maquette · ne se code pas
+Nouvel écran · N17.8 · fenêtre « Retirer un compte de paiement des impôts », ouverte par « Retirer » sur la page des réglages fiscaux : réservée au propriétaire, avec le code de la double authentification, redemandé même sur un appareil de confiance (comptes-et-equipe.md l. 98 ; connexion-et-securite.md l. 41).
+Ajout · le compte ne s'efface pas : il reste, marqué « Retiré le JJ/MM/AAAA », en ajout seul ; un accord qui l'a choisi tombe, et la CA3 ne se télétransmet pas avant un nouvel accord (isolation-cabinets.md l. 75).
+Ajout · le retrait porte son jeton et s'inscrit au journal d'audit de la société (demandes-repetees.md l. 26).
+Changé · l'aide du code ne parle plus d'un compte sans double authentification : le propriétaire la met en service à sa première connexion, et un geste qui l'exige ne se fait jamais sans elle (connexion-et-securite.md l. 34 ; connexion-et-securite.md l. 45).
+Retiré · « Modifier » sur les comptes de la page, sous la fenêtre : un compte de paiement des impôts ne se modifie jamais ; un changement crée un nouveau compte (isolation-cabinets.md l. 75).
+Données fixes · le compte de TVA •••• 1190 de SARL Troc Multimédia, retiré le 03/12/2027 par J. Masson.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Paramètres fiscaux de la société
+Régime de TVA *
+Réel normal, déclaration mensuelle (CA3)
+Réel normal, déclaration trimestrielle (CA3)
+Franchise en base de TVA
+Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d'affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l'année précédente et 1 100 000 € l'année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n'existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l'e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.
+[CASE] Option pour les débits
+Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d'après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises.
+Mois de fin d'exercice *
+Janvier
+Février
+Mars
+Avril
+Mai
+Juin
+Juillet
+Août
+Septembre
+Octobre
+Novembre
+Décembre
+Verrouillé depuis la première vente de l'un de vos établissements.
+[CASE] La société est membre d'un assujetti unique (groupe TVA, art. 256 C du CGI)
+PILIQI ne gère pas encore les sociétés membres d'un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n'est possible.
+Enregistrer
+Comptes de paiement des impôts
+Un à trois comptes, qui paient la TVA par le télérèglement joint à la CA3. PILIQI ne vérifie pas ce compte : il doit être déclaré dans votre espace professionnel sur impots.gouv.fr, avec le mandat de prélèvement signé auprès de votre banque.
+Compte courant · SARL Troc Multimédia
+Titulaire : SARL Troc Multimédia · •••• 7305
+Retirer
+Compte de TVA · SARL Troc Multimédia
+Titulaire : SARL Troc Multimédia · •••• 1190
+Retirer
+Ajouter un compte
+Votre cabinet et votre expert-comptable déclaré ne lisent ces comptes que par leurs quatre derniers chiffres, jamais en entier ; ils ne sont pas un réglage fiscal commun.
+Retirer un compte de paiement des impôts
+SARL Troc Multimédia · SIREN 006 679 310
+Compte de TVA · SARL Troc Multimédia
+Titulaire : SARL Troc Multimédia · •••• 1190
+Le compte reste dans la liste, marqué « Retiré le 03/12/2027 » : il ne se modifie ni ne s'efface. Un accord sur une CA3 qui l'a choisi tombe : la CA3 ne se télétransmet pas, et l'accord se redonne avec un autre compte.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez le retrait avec le code à 6 chiffres : il se demande même sur un appareil de confiance.
+Annuler Retirer le compte

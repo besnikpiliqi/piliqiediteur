@@ -1,0 +1,2 @@
+t4/porte-essais-nouveau.txt : 168 lieu(x) juste(s), 0 faux
+décalage : 19 ligne(s) C11, C12 ou C22 égales à l’ancienne décalée de l’en-tête de leur fichier ; toutes les autres lignes identiques

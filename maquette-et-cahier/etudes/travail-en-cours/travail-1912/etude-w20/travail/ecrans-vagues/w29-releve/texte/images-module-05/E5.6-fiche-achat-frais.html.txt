@@ -1,0 +1,131 @@
+Facture d'achat ACH-MTR-2027-000089
+Annotation de maquette · ne se code pas
+Ajout · E5.6 · Une facture d'achat avec une facture de frais rattachée : sa section, la part de chaque ligne et le coût d'entrée qui en résulte, au dix-millième d'euro ; la puce « TVA à vérifier ».
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : nature de l'achat, monnaie, TVA étrangère, facture à recevoir.
+R50 · coût d'entrée d'un produit : prix HT net de remises et d'escompte, plus les frais d'approche, plus la TVA qu'on ne récupère pas ; coût moyen pondéré arrondi au dix-millième d'euro.
+Note · frais de 42,00 € HT partagés au prorata de la valeur des lignes : 16,37 €, 21,99 € et 3,64 €.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+ACH-MTR-2027-000089
+Facture d'achat ACH-MTR-2027-000089
+Rattacher des frais
+Modifier
+Créer un avoir fournisseur
+Facture d'achat
+Numéro
+ACH-MTR-2027-000089
+Statut
+Validée
+TVA à vérifier
+Source
+Saisie manuelle
+Fournisseur
+Reconditionneur Atlantique
+N° de facture du fournisseur
+F63759
+Date de la facture du fournisseur
+22/11/2027
+Validée le
+24/11/2027
+Pièce du fournisseur
+facture-754.pdf
+Saisie par
+H. Perrin
+Nature
+France
+Produits reçus
+Référence
+Produit
+Quantité
+PU HT
+Coût d'entrée
+TVA
+Total HT
+Actions
+SMS-A15
+Smartphone Galaxy A15 128 Go
+7
+99,50 €
+101,8386 €
+20 %
+696,50 €
+Retourner ce produit
+SMS-RN13
+Smartphone Redmi Note 13
+10
+93,51 €
+95,7090 €
+20 %
+935,10 €
+Retourner ce produit
+SUP-VOIT
+Support voiture magnétique
+17
+9,12 €
+9,3341 €
+20 %
+155,04 €
+Retourner ce produit
+Frais rattachés
+Facture de frais
+Nature
+Montant HT
+Répartition
+Transports du Val · TV-27-3381
+Transport
+42,00 €
+Au prorata de la valeur : 16,37 € · 21,99 € · 3,64 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 786,64 €
+357,33 €
+Totaux
+Total HT
+1 786,64 €
+Total TVA
+357,33 €
+Total TTC
+2 143,97 €
+Escompte obtenu
+—
+Total après avoirs fournisseur
+2 143,97 €

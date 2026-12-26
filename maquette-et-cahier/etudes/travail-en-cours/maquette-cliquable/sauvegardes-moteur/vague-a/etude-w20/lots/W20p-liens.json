@@ -1,0 +1,492 @@
+[
+ {
+  "page": "N1-retirer-compte-societe-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-retirer-compte-societe-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-retirer-compte-societe-confirmation",
+  "libelle": "Retirer de la société",
+  "cible": "1:N1-retirer-compte-societe-confirmation-apres"
+ },
+ {
+  "page": "N1-suspendre-compte-etablissement-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-suspendre-compte-etablissement-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-suspendre-compte-etablissement-confirmation",
+  "libelle": "Suspendre",
+  "cible": "1:N1-suspendre-compte-etablissement-confirmation-apres"
+ },
+ {
+  "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+  "libelle": "Réactiver",
+  "cible": "1:N1-reactiver-compte-suspendu-confirmation"
+ },
+ {
+  "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+  "libelle": "Retirer de la société",
+  "cible": "1:N1-retirer-compte-societe-confirmation"
+ },
+ {
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+  "libelle": "Nommer responsable",
+  "cible": "1:N1-nommer-responsable-vendeur-ou-observateur-confir-apres"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "libelle": "Créer le compte",
+  "cible": "1:N1-creer-compte-dans-etablissement-role-identifiant-apres"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "libelle": "Nom complet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "libelle": "Vendeur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "libelle": "Observateur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+  "libelle": "Responsable",
+  "cible": "affichage"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+  "libelle": "Rôle et autorisations",
+  "cible": "1:B-autorisations-vendeur"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+  "libelle": "Nommer responsable",
+  "cible": "1:N1-nommer-responsable-vendeur-ou-observateur-confir"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+  "libelle": "Redonner l’accès",
+  "cible": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+  "libelle": "Suspendre",
+  "cible": "1:N1-suspendre-compte-etablissement-confirmation"
+ },
+ {
+  "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+  "libelle": "Retirer de la société",
+  "cible": "1:N1-retirer-compte-societe-confirmation"
+ },
+ {
+  "page": "N1-reactiver-compte-suspendu-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-reactiver-compte-suspendu-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N1-reactiver-compte-suspendu-confirmation",
+  "libelle": "Réactiver",
+  "cible": "1:N1-reactiver-compte-suspendu-confirmation-apres"
+ },
+ {
+  "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+  "libelle": "Nommer responsable",
+  "cible": "1:N1-nommer-responsable-vendeur-ou-observateur-confir"
+ },
+ {
+  "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+  "libelle": "Redonner l’accès",
+  "cible": "1b:N1.3-equipe-redonner-l-acces"
+ },
+ {
+  "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+  "libelle": "Suspendre",
+  "cible": "1:N1-suspendre-compte-etablissement-confirmation"
+ },
+ {
+  "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+  "libelle": "Retirer de la société",
+  "cible": "1:N1-retirer-compte-societe-confirmation"
+ },
+ {
+  "page": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+  "libelle": "Produits",
+  "cible": "19:E19.1-produits"
+ },
+ {
+  "page": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+  "libelle": "Comptages et casses",
+  "cible": "19:N19.1-comptages-et-casses"
+ },
+ {
+  "page": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+  "libelle": "Produits",
+  "cible": "19:E19.1-produits-sans-valeur"
+ },
+ {
+  "page": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+  "libelle": "Comptages et casses",
+  "cible": "19:N19.1-comptages-et-casses-sans-valeur"
+ },
+ {
+  "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+  "libelle": "Comptages et casses de l’exercice",
+  "cible": "19:N19.1-comptages-et-casses-expert-comptable"
+ },
+ {
+  "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+  "libelle": "Changer le mot de passe",
+  "cible": "2:N2-fenetre-changer-mot-passe-expert-comptable-decla-apres"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e",
+  "libelle": "Activer",
+  "cible": "2:N2-fenetre-mettre-service-double-authentification-e-apres"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+  "libelle": "Terminer",
+  "cible": "2:P7-profil-2fa-en-service"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+  "libelle": "Fermer",
+  "cible": "2:P7-profil-2fa-en-service"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+  "libelle": "Copier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+  "libelle": "Imprimer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-fenetre-mettre-service-double-authentification-e-apres",
+  "libelle": "J’ai gardé ces codes en lieu sûr.",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi",
+  "libelle": "Activer",
+  "cible": "2:N2-mise-service-double-authentification-membre-cabi-apres"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+  "libelle": "Terminer",
+  "cible": "13:Q13.4-rappel-du-secret-professionnel"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+  "libelle": "Fermer",
+  "cible": "13:Q13.4-rappel-du-secret-professionnel"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+  "libelle": "Copier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+  "libelle": "Imprimer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-mise-service-double-authentification-membre-cabi-apres",
+  "libelle": "J’ai gardé ces codes en lieu sûr.",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.10-refus-demande-lien-dr-k",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.10-refus-demande-lien-dr-k",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.10-refus-demande-lien-dr-k",
+  "libelle": "Refuser la demande",
+  "cible": "26b:N16.10-refus-demande-lien-dr-k-apres"
+ },
+ {
+  "page": "N26.22-administration-societe-cabinet-page-comptes",
+  "libelle": "Membres et équipes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.22-administration-societe-cabinet-page-comptes",
+  "libelle": "Transmettre la propriété",
+  "cible": "2:T8-transmission-proposer"
+ },
+ {
+  "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+  "libelle": "Retirer l’invitation",
+  "cible": "26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres"
+ },
+ {
+  "page": "N26.22-noter-date-fin-relation-avec-client",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.22-noter-date-fin-relation-avec-client",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.22-noter-date-fin-relation-avec-client",
+  "libelle": "Noter la date",
+  "cible": "26b:N26.22-noter-date-fin-relation-avec-client-apres"
+ },
+ {
+  "page": "N26.22-revue-annuelle-vigilance-dossier",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.22-revue-annuelle-vigilance-dossier",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N26.22-revue-annuelle-vigilance-dossier",
+  "libelle": "Enregistrer la revue",
+  "cible": "26b:N26.22-revue-annuelle-vigilance-dossier-apres"
+ },
+ {
+  "page": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+  "libelle": "Enregistrer les chiffres",
+  "cible": "20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres"
+ },
+ {
+  "page": "N20.6-confirmation-suppression-charge-valider",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.6-confirmation-suppression-charge-valider",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N20.6-confirmation-suppression-charge-valider",
+  "libelle": "Supprimer la charge",
+  "cible": "20b:N20.6-confirmation-suppression-charge-valider-apres"
+ },
+ {
+  "page": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni",
+  "libelle": "Reprendre la commande",
+  "cible": "20b:N20b.2-fenetre-reprendre-commande-choix-commande-fourni-apres"
+ },
+ {
+  "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+  "libelle": "Enregistrer",
+  "cible": "3:N3.5-saisie-ou-modification-credit-tva-depart-societe-apres"
+ },
+ {
+  "page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres",
+  "libelle": "Modifier mon crédit de TVA",
+  "cible": "3:N3.5-saisie-ou-modification-credit-tva-depart-societe"
+ },
+ {
+  "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+  "libelle": "Enregistrer",
+  "cible": "3:N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres"
+ },
+ {
+  "page": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres",
+  "libelle": "Changer",
+  "cible": "depart"
+ },
+ {
+  "page": "N3.4-documents-verifier-dossier-vue-cabinet",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+  "libelle": "Indiquer comme principal",
+  "cible": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+  "libelle": "Ne plus l’indiquer comme principal",
+  "cible": "1b:N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres"
+ },
+ {
+  "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+  "libelle": "Indiquer comme principal",
+  "cible": "1b:N1.1-etablissements-indiquer-comme-principal"
+ },
+ {
+  "page": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+  "libelle": "Exercice",
+  "cible": "affichage"
+ },
+ {
+  "page": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+  "libelle": "Mois",
+  "cible": "affichage"
+ }
+]

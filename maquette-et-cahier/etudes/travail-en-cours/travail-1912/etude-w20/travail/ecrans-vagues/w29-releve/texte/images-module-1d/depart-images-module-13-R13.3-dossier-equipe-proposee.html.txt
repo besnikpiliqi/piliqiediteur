@@ -1,0 +1,55 @@
+Dossier · équipe proposée
+Annotation de maquette · ne se code pas
+Modernisé · fiche d'un dossier tout juste lié : PILIQI propose une équipe, que le propriétaire valide.
+Ajout · l'équipe proposée : le propriétaire lui-même signataire quand sa qualité est vérifiée et en cours, ou l'équipe d'un autre dossier ; elle ne vaut qu'une fois validée, aucun rôle ne se donne d'office (equipe-du-cabinet.md l. 58).
+Ajout · la bannière « Ce dossier n'a pas encore d'équipe » et ce qui reste possible sans signataire (equipe-du-cabinet.md l. 32).
+Note · la proposition montre Claire D., signataire, parce que sa qualité est vérifiée dans l'exemple ; la fiche du dossier n'est dessinée ici que pour ce que la partie 13 y met.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dr A. K., médecin
+Dossier 0388 · SIREN 003 344 553
+Lié
+Ce dossier n'a pas encore d'équipe
+Tant qu'aucun signataire n'est désigné, seules la collecte des pièces, la saisie en brouillard et les questions au client sont possibles.
+Le dossier
+État
+Lié
+SIREN
+003 344 553
+Établissement de facturation
+Cabinet Exemple · Lyon (siège)
+Activité
+Médecin généraliste, secteur 1 · sans salarié
+Équipe proposée
+CD Claire D. Expert-comptable inscrite · qualité vérifiée et en cours Signataire
+Le lien vient d'être accepté : le dossier n'a pas d'équipe. PILIQI propose Claire D., signataire, ou l'équipe d'un autre dossier. Cette équipe ne vaut qu'une fois validée par vous : aucun rôle ne se donne d'office.
+Valider cette équipe Reprendre l'équipe de Atelier Morel Composer l'équipe

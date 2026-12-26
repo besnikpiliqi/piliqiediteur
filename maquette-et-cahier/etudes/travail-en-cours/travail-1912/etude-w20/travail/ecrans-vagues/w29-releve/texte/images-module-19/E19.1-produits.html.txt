@@ -1,0 +1,203 @@
+Produits · catégorie et inventaire
+Annotation de maquette · ne se code pas
+Ajout · Écran « Produits » de la partie 5, complété.
+Ajout · filtre « Catégorie » (catégories non archivées de l'établissement), lu sur la page déjà chargée : un filtre ne rappelle pas le serveur (catalogue.md l. 80).
+Ajout · catégorie en gris sous le nom de chaque produit (catalogue.md l. 80).
+Ajout · sous la tuile « Valeur du stock », « Dernier inventaire complet le 14/01/2027 », lue sur l'index des fiches, pour qui voit la valeur du stock (achats-et-stock.md l. 86).
+Changé · rien d'autre : aucune règle de la partie 19 ne change cet écran.
+Retiré · rien.
+D3 · l'inventaire complet se compte au moins tous les douze mois ; la ligne se lit sur un index, jamais sur toutes les fiches.
+Données fixes · numéros et codes d'exemple corrigés (EAN).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Nouvel article fabriqué
+Exporter (CSV ou Excel)
+État du stock à une date
+Nouveau produit N
+Produits 10 10 suivis en stock
+À réapprovisionner 1 Au seuil d'alerte ou en dessous
+En rupture 0 Aucune rupture
+Valeur du stock 7 696,74 € HT, au coût moyen pondéré Dernier inventaire complet le 14/01/2027
+Archivés 2 Retirés de la liste
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Catégorie
+Toutes
+Accessoires
+Audio
+Déplacement
+Livraison
+Packs
+Protection
+Réparation
+Smartphones
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Type
+Tous
+Produit suivi en stock
+Article fabriqué
+Prix
+Tous
+Prix à revoir
+[CHAMP ] /
+Colonnes
+Produit ↑
+Stock ↕
+PV TTC ↕
+TVA ↕
+Dernière vente ↕
+Marge HT ↕
+Actions
+Batterie externe 10 000 mAh
+BAT-EXT10 2712018223781
+Accessoires
+7 seuil d'alerte : 3
+29,90 €
+20 %
+02/12/2027
+10,47 € 42 % du prix HT
+Câble USB-C 1 m
+CAB-USBC1 2713831339468
+Accessoires
+21 seuil d'alerte : 3
+12,90 €
+20 %
+03/12/2027
+5,27 € 49 % du prix HT
+Carte microSD 128 Go Prix à revoir
+SD-128 2714165906104
+Accessoires
+1 Stock bas seuil d'alerte : 3
+19,90 €
+20 %
+03/12/2027
+6,80 € 41 % du prix HT
+Chargeur USB-C 20 W
+CHG-USBC20 2711952099049
+Accessoires
+31 seuil d'alerte : 3
+24,90 €
+20 %
+01/12/2027
+7,88 € 38 % du prix HT
+Coque silicone iPhone 15
+COQ-IP15 2712086319997
+Protection
+31 seuil d'alerte : 3
+19,90 €
+20 %
+03/12/2027
+7,96 € 48 % du prix HT
+Écouteurs Bluetooth
+ECO-BT 2713898449940
+Audio
+14 seuil d'alerte : 3
+39,90 €
+20 %
+02/12/2027
+12,63 € 38 % du prix HT
+Smartphone Galaxy A15 128 Go
+SMS-A15 2711951113302
+Smartphones
+29 seuil d'alerte : 3
+199,00 €
+20 %
+30/11/2027
+66,33 € 40 % du prix HT
+Smartphone Redmi Note 13
+SMS-RN13 2711884002827
+Smartphones
+36 seuil d'alerte : 3
+229,00 €
+20 %
+03/12/2027
+97,32 € 51 % du prix HT
+Support voiture magnétique
+SUP-VOIT 2714233016582
+Accessoires
+10 seuil d'alerte : 3
+19,90 €
+20 %
+27/11/2027
+7,46 € 45 % du prix HT
+Verre trempé iPhone 15
+VTR-IP15 2712019209517
+Protection
+24 seuil d'alerte : 3
+14,90 €
+20 %
+02/12/2027
+5,22 € 42 % du prix HT
+Pack protection iPhone 15 Article fabriqué
+PACK-IP15
+Packs
+Non suivi
+34,90 €
+20 %
+03/12/2027
+—
+Affichage de 1 à 10 sur 10 résultats
+Par page
+10
+25
+50
+100

@@ -1,0 +1,89 @@
+Factures de frais reçues
+Factures de frais reçues
+Partie 9, exemples : dix factures de frais arrivées par la plateforme agréée dans l'onglet « Reçues » de « Factures d'achat », et la charge qui naît de chacune. %%NB_ECRANS%% écrans dessinés , %%TOTAL%% points à qui répondre Oui ou Non, et %%NBQ%% questions . Ces questions sont aussi celles de l'essai « Factures d'achat » : y répondre ici suffit.
+0 points répondus sur %%TOTAL%%
+0 oui
+0 non
+0 questions sur %%NBQ%%
+%%BANDE%%
+Oui Non Sans réponse Touchez un carré pour aller à son point.
+%%NAV%%
+Ouverture…
+À gauche, l'image ; à droite, la règle Un point numéroté dit si l'image elle-même vous va : ses textes, leur place, son aspect. La question à côté choisit la règle pour tout PILIQI. Répondez une seule fois : touchez « Non » là où l'image ne va pas, puis, à la fin, « Oui à tout le reste ».
+Tous nouveaux Les %%NB_ECRANS%% écrans sont des Nouvel écran : ils remplacent les écrans N9.3 et N9.4 de la partie 9, à redessiner avec l'onglet « Reçues ».
+Les questions à côté des images Chaque écran qu'une question change la montre avec son choix a, celui qui est dessiné. Votre choix vaut partout où la question apparaît. Si vous choisissez b ou c, l'écran le dit et sera redessiné : ses points n'attendent alors plus de réponse.
+Vos réponses s'enregistrent dans cette page dès que vous touchez un bouton ; je les relis ici. Chaque image porte en haut une annotation : « Exemple » dit ce que l'écran montre d'après une de vos règles, « Proposition de Claude » ce qu'aucune règle n'écrit encore. Les propositions qui changent une règle sont posées en questions ; les autres sont des points. La société, les fournisseurs, leurs SIREN et les numéros de factures sont fictifs ; les montants sont justes au centime, la TVA arrondie une fois par ligne. Non dessinés : assurance, services bancaires exonérés, denrées alimentaires. Touchez une image pour la voir en grand.
+Les %%NBQ%% questions
+Le choix « a » est celui que je recommande ; c'est lui qui est dessiné. Sans réponse, le travail continue avec lui.
+%%QUESTIONS%%
+%%GROUPES%%
+Résumé de vos réponses
+Le même texte que je lis : vous pouvez aussi le copier dans la conversation.
+Oui à tout le reste (points sans réponse de toute la page)
+Copier le résumé
+PILIQI · maquette, partie 9, exemples de factures de frais reçues · images clair à 1 280 et à 390 px. Les images en sombre sont dans le dossier de la maquette.
+Fermer
+%%PLAN%%
+(function () {
+'use strict';
+var PLAN = JSON.parse(document.getElementById('plan').textContent);
+var CLE_LOCALE = 'piliqi-revue-factures-de-frais';
+var etat = { rep: {}, q: {}, rq: {} };
+var db = null;
+var mode = 'attente';
+var enAttente = {};
+var chaines = {};
+var numeroDe = {};
+var ecranDe = {};
+var tousLesPoints = [];
+PLAN.groupes.forEach(function (g) {
+g.ecrans.forEach(function (ec) {
+ec.pts.forEach(function (pid, i) {
+numeroDe[pid] = ec.nums[i];
+ecranDe[pid] = ec.id;
+tousLesPoints.push(pid);
+});
+});
+});
+var boutonsOn = Array.prototype.slice.call(document.querySelectorAll('.on'));
+var boutonsChoix = Array.prototype.slice.call(document.querySelectorAll('.choix__bouton'));
+var cases = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-case]'), function (c) { cases[c.getAttribute('data-case')] = c; });
+var qcases = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-qcase]'), function (c) { qcases[c.getAttribute('data-qcase')] = c; });
+var lignes = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-point]'), function (l) { lignes[l.getAttribute('data-point')] = l; });
+var etatsEcran = {};
+Array.prototype.forEach.call(document.querySelectorAll('[data-etat]'), function (s) { etatsEcran[s.getAttribute('data-etat')] = s; });
+var zones = Array.prototype.slice.call(document.querySelectorAll('textarea[data-remarque]'));
+function lireLocal() {
+try {
+var brut = localStorage.getItem(CLE_LOCALE);
+if (!brut) return null;
+var v = JSON.parse(brut);
+return v && typeof v === 'object' ? v : null;
+} catch (err) { return null; }
+}
+function ecrireLocal() {
+try { localStorage.setItem(CLE_LOCALE, JSON.stringify(etat)); } catch (err) { /* stockage indisponible : la page marche sans lui */ }
+}
+function statut(e, texte) {
+var s = document.getElementById('statut');
+s.setAttribute('data-etat', e);
+document.getElementById('statut-texte').textContent = texte;
+s.title = texte;
+}
+var ecranParId = {};
+PLAN.groupes.forEach(function (g) { g.ecrans.forEach(function (ec) { ecranParId[ec.id] = ec; }); });
+function changees(ec) {
+return (ec.q || []).filter(function (q) { return etat.q[q] && etat.q[q] !== 'a'; });
+}
+function aRedessiner(pid) {
+return changees(ecranParId[ecranDe[pid]]).length > 0;
+}
+function plages(nums) {
+nums = nums.slice().sort(function (a, b) { return a - b; });
+var out = [];
+for (var i = 0; i 0);
+var s = etatsEcran[ec.id];
+if (s && ch.length && faits

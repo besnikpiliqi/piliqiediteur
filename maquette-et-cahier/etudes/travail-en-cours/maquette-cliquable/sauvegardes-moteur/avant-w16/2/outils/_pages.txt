@@ -1,0 +1,194 @@
+A1-inscription-type | Inscription · étape 1, le type de la société | 
+    Le menu sans valeur par défaut devient deux choix en ligne : « Entreprise » et « Cabinet d’expertise comptable », avec la phrase qui dit que le choix sera définitif à la création.
+A1-inscription-type-choisi | Inscription · étape 1, un type choisi | 
+    Le choix retenu passe en couleur : le rond plein, le fond et le trait de la ligne.
+A2-inscription-siren | Inscription · étape 2, le SIREN lu au répertoire | 
+    Brasserie du Quai (SAS) : le SIREN saisi, sa lecture au répertoire Sirene (nom, forme, siège, code d’activité, état actif) et « Continuer ».
+A2-inscription-cabinet | Inscription · étape 2, un cabinet d’expertise comptable | 
+    Cabinet Delmas Expertise : le code 69.20Z est contrôlé tout de suite, avant tout courrier ; il est affiché avec sa vérification.
+A3-inscription-proprietaire | Inscription · étape 3, le propriétaire | 
+    Adresse e-mail, mot de passe (œil, confirmation, règles qui se cochent), les deux acceptations, l’information sur les données et celle sur l’assujetti unique.
+A2-siren-pris | Inscription · le SIREN est déjà pris | 
+    Le seul refus permis : le texte de PILIQI mot pour mot, sans nom, date ni état de la société qui tient ce SIREN. Aucune lecture du répertoire n’est montrée.
+A2-siren-inconnu | Inscription · SIREN inconnu au répertoire | 
+    Un SIREN valide mais absent du répertoire Sirene : le motif de PILIQI, sous le champ, et « Continuer » inactif.
+A2-siren-ferme | Inscription · entreprise cessée au répertoire | 
+    Atelier Roche, cessée le 30/06/2027 : sa lecture au répertoire est montrée (donnée publique), avec le motif de PILIQI ; rien ne s’inscrit.
+A2-cabinet-code | Inscription · cabinet dont le code n’est pas 69.20Y ou 69.20Z | 
+    Le type « Cabinet » choisi pour une entreprise qui exerce une autre activité : refus sur le champ, avec son code lu au répertoire et la sortie « Choisir Entreprise ».
+A2-repertoire-indisponible | Inscription · répertoire Sirene indisponible | 
+    L’INSEE ne répond pas : le texte de PILIQI, sans rien perdre de la saisie ; l’état que les règles imposent d’afficher, que la liste de la consigne oublie.
+A2-diffusion-partielle | Inscription · entrepreneur individuel en diffusion partielle | 
+    Un entrepreneur individuel qui a demandé la diffusion partielle : nom, adresse et enseigne ne sont pas diffusés, seuls la commune et le code d’activité le sont ; l’écran le dit et ne montre rien d’inventé.
+A3-inscription-erreurs | Inscription · étape 3, les refus de saisie | 
+    Chaque refus sous son champ, en français : adresse invalide, mot de passe refusé (texte du catalogue), confirmation différente, acceptation manquante.
+A3-mot-de-passe-refus | Inscription · mots de passe refusés par la règle | 
+    Les trois refus du catalogue en trois états d’un même champ : un caractère répété, une suite de chiffres, trop court ; les règles de la liste passent en rouge une à une.
+L1-lien-diffusion-partielle | Le lien · étape 4, établissement en diffusion partielle | 
+    L’entrepreneur individuel : la liste ne donne que la commune ; le NIC se saisit à la main, l’adresse se tape, et le courrier part à l’adresse du registre national des entreprises.
+A1-inscription-type-refus | Inscription · étape 1, aucun type choisi | 
+    Le refus de continuer sans type : « Choisissez le type d’activité de votre société. » sous les deux choix.
+A2-siren-invalide | Inscription · SIREN mal formé | 
+    Un SIREN de 8 chiffres : la règle de PILIQI refuse avant toute lecture au répertoire, en disant ce qui ne va pas (9 chiffres, clé de contrôle).
+A3-inscription-adresse-exemple | Inscription · étape 3, une adresse d’exemple | 
+    Une adresse sur un domaine réservé aux exemples (.example, .test, example.com…) : PILIQI la refuse, parce qu’aucun e-mail n’y arrive.
+A3-inscription-champs-obligatoires | Inscription · étape 3, champs obligatoires | 
+    Rien n’est saisi : les messages de validation de PILIQI (« Le champ adresse e-mail est obligatoire. ») sous l’adresse et le mot de passe.
+L1-lien-nic-refuse | Le lien · étape 4, un NIC saisi à la main est refusé | 
+    Les cinq refus d’un établissement saisi par son NIC : NIC mal formé, SIRET invalide, SIRET inconnu du répertoire, établissement fermé, établissement d’une autre entreprise.
+L1-lien-code-refuse | Le lien · étape 4, un code d’établissement refusé | 
+    Le code d’un établissement mal formé, puis déjà pris par un autre établissement de la société : « Ce code est déjà utilisé : choisissez-en un autre, par exemple LYON2. ».
+A4-inscription-envoyee | Inscription · vérifiez vos e-mails | 
+    Le message neutre de PILIQI, quoi que contiennent les informations saisies, et ce qui suit : le lien valable 24 heures, les établissements, le courrier recommandé.
+L1-lien-etablissements | Le lien · étape 4, les établissements | 
+    Les trois établissements actifs de Brasserie du Quai lus au répertoire : le siège et la Cave cochés, chacun avec son code et ses activités proposées d’après son code d’activité ; Traiteur du Quai décoché.
+L1-lien-aucun-etablissement | Le lien · étape 4, aucun établissement coché | 
+    Le refus de continuer sans établissement : la société naît avec au moins un établissement.
+L2-lien-vente | Le lien · étape 5, « Je vends moi-même ici » | 
+    Pour chaque établissement choisi, la case « Je vends moi-même ici » (cochée au siège, décochée à la Cave), ce qu’elle ouvre et le mot de passe redemandé.
+L2-lien-vente-mot-de-passe | Le lien · étape 5, mot de passe incorrect | 
+    Le refus du catalogue sous le champ du mot de passe redemandé.
+L3-lien-confirmation | Le lien · étape 6, la confirmation | 
+    Le récapitulatif avec « Modifier », le type encore modifiable, la case « définitif », le courrier recommandé annoncé, et le bouton qui crée la société.
+L3-lien-case-non-cochee | Le lien · étape 6, la case « définitif » non cochée | 
+    Sans la case, rien n’est consommé ni créé : le refus de PILIQI dit pourquoi, sous la case.
+L3-lien-trop-de-courriers | Le lien · étape 6, trop de courriers depuis cette adresse | 
+    La limite de courriers par adresse IP : le lien reste valable, le texte de PILIQI le dit.
+L4-lien-invalide | Le lien · expiré, déjà servi ou inconnu | 
+    Une seule page, un seul texte pour un lien expiré (24 heures), déjà servi ou inconnu : l’écran ne dit pas lequel des trois.
+L1-lien-avertissement | Le lien · étape 4, un avertissement du code d’activité | 
+    Un cabinet médical (code 86.21Y, activité exonérée de TVA) : aucune activité proposée, et l’avertissement du code d’activité, qui ne bloque rien.
+K1-code-saisie | Le code du courrier · la saisie | 
+    Page publique, ouverte par le QR code du courrier : SIREN déjà rempli, code, puis l’adresse e-mail et le mot de passe (ceux de l’inscription, ou un choix nouveau pour qui devient propriétaire).
+K2-code-faux | Le code du courrier · code faux, expiré ou inconnu | 
+    Un seul message pour un code faux, expiré, déjà servi ou un SIREN sans courrier : l’écran ne dit pas lequel. Le code et le mot de passe ne reviennent jamais.
+K3-code-trop-de-saisies | Le code du courrier · trop de saisies | 
+    Les saisies manquées font attendre, jamais bloquer pour de bon : le texte de PILIQI, la durée et la reprise.
+K4-code-mot-de-passe | Le code du courrier · mot de passe de l’inscription | 
+    Le code est bon, mais le mot de passe n’est pas celui de l’inscription faite avec cette adresse : le texte de PILIQI sous le champ.
+K5-code-validation-impossible | Le code du courrier · validation impossible | 
+    Le code est juste mais la société ne peut pas être validée (par exemple un SIRET déjà réservé) : l’éditeur est prévenu, le code reste valable, et l’écran ne dit rien d’autre.
+K6-code-procedure-editeur | Le code du courrier · courrier d’une procédure de l’éditeur | 
+    Le courrier de la procédure de l’éditeur (récupérer l’accès du propriétaire, libérer un SIREN) : objet du courrier, SIREN et code seulement ; le bon code ne connecte personne.
+V1-premieres-etapes | Après l’inscription · les premières étapes du propriétaire | EG É. Garnier Propriétaire · SAS Br
+    Là où le lien d’inscription mène : la liste d’étapes d’une société qui attend son code (inscription et courrier faits, saisie du code en cours, puis la configuration).
+V2-verification-attente | Vérification · le courrier est parti | EG É. Garnier Propriétaire · SAS Br
+    La chronologie de la vérification, le destinataire, la saisie du code dans l’application, le contrôle des établissements et ce qui est possible si le courrier n’arrive pas (avec sa date).
+V3-verification-valide | Vérification · la société est validée | EG É. Garnier Propriétaire · SAS Br
+    Le bon code : la confirmation de PILIQI, la chronologie terminée et ce que la validation ouvre. Le propriétaire signe désormais les attestations dans l’application.
+V4-verification-expire-bientot | Vérification · le code expire dans deux jours | JL J. Lambert Propriétaire · SARL G
+    Le code du premier courrier vaut encore deux jours : bandeau d’alerte, la date de clôture, et « Demander un nouveau courrier » désormais possible.
+V5-nouveau-courrier | Vérification · demander un nouveau courrier | JL J. Lambert Propriétaire · SARL G
+    La fenêtre de confirmation : le texte de PILIQI, un seul nouveau courrier, le premier code ne vaudra plus.
+V6-courrier-epuise | Vérification · plus aucun nouveau courrier possible | MV M. Vasseur Propriétaire · SAS Li
+    Le nouveau courrier a déjà été demandé : « Demander un nouveau courrier » disparaît, et le dépôt de pièces pour l’éditeur devient la seule voie.
+V7-depot-de-pieces | Vérification · déposer des pièces pour l’éditeur | MV M. Vasseur Propriétaire · SAS Li
+    La fenêtre de dépôt : le texte de PILIQI (Kbis, pièce d’identité, effacement à la décision), le type de la pièce et le fichier déposé.
+V8-piece-deposee | Vérification · pièce déposée | MV M. Vasseur Propriétaire · SAS Li
+    Après le dépôt : la confirmation de PILIQI et l’état « pièces déposées, l’éditeur traite le cas ».
+C1-connexion | Connexion | 
+    L’identifiant de 8 chiffres ou l’adresse e-mail du propriétaire, le mot de passe (avec son œil et « Mot de passe oublié ? »), « Rester connecté » réservé au propriétaire, et le lien d’inscription.
+C1-connexion-proprietaire | Connexion · le propriétaire avec son adresse e-mail | 
+    Le même écran, rempli par le propriétaire avec son adresse e-mail et « Rester connecté » coché : seul son compte y a droit.
+C2-connexion-erreur | Connexion · identifiant ou mot de passe faux | 
+    Une seule phrase pour un identifiant inconnu, une adresse inconnue ou un mot de passe faux : l’écran ne dit jamais lequel est faux.
+C3-connexion-attente | Connexion · trop d’essais, une attente | 
+    Les essais manqués font attendre, jamais bloquer pour de bon, jamais sur un poste où le compte s’est déjà connecté ; la réponse est la même pour un identifiant qui n’existe pas.
+C4-connexion-poste-non-reconnu | Connexion · mot de passe encore égal à l’identifiant, poste non reconnu | 
+    Tant que le mot de passe d’un compte est son identifiant, il n’ouvre ce compte que depuis un poste de l’établissement reconnu : le texte de PILIQI dit quoi faire.
+C5-connexion-compte-ferme | Connexion · compte suspendu ou retiré | 
+    Un compte suspendu ou retiré ne se connecte plus : une phrase du catalogue, sans dire pourquoi ni qui l’a décidé.
+C2-connexion-forme | Connexion · identifiant mal formé | 
+    Un identifiant de 7 chiffres : la forme est refusée sous le champ (« L’identifiant compte 8 chiffres. ») avant toute recherche de compte, donc sans rien dire d’un compte.
+D1-2fa-code | Double authentification · le code de l’application | 
+    Après le mot de passe : six cases pour le code de l’application d’authentification, valable 30 secondes ; la voie du code de secours est à côté.
+D2-2fa-code-faux | Double authentification · code refusé | 
+    Un code faux ou périmé : les six cases passent en erreur, le message dit pourquoi et ce qui aide (l’heure du téléphone) ; les essais font attendre.
+D3-2fa-secours | Double authentification · un code de secours | 
+    Le téléphone est perdu : un code de secours à usage unique, et ce qu’il reste ; un accès perdu suit ensuite les règles de l’accès redonné.
+D4-2fa-appareil | Double authentification · reconnaître cet appareil | 
+    Pour le seul propriétaire, sur son appareil personnel : ne plus redemander le code pendant 30 jours. Jamais proposé sur un poste reconnu d’un établissement.
+D5-2fa-obligatoire | Double authentification · exigée pour un compte du cabinet | LG L. Garnier Membre du cabinet · C
+    Un compte d’un cabinet d’expertise comptable ne travaille pas sans double authentification : la page qui l’exige à la première connexion et mène à l’activation.
+P5-profil-2fa-activer | Profil · mettre en service la double authentification | CF C. Ferrand Propriétaire · SAS Ma
+    La fenêtre en trois pas : l’application, le QR code (fictif) avec la clé à saisir à la main, le premier code à six chiffres qui confirme le réglage.
+P6-profil-codes-de-secours | Profil · les codes de secours | CF C. Ferrand Propriétaire · SAS Ma
+    Dix codes à usage unique, montrés une seule fois à l’activation : les copier, les imprimer, les garder hors de l’ordinateur ; la case « je les ai gardés » avant de fermer.
+P7-profil-2fa-en-service | Profil · double authentification en service | CF C. Ferrand Propriétaire · SAS Ma
+    Le même profil une fois la double authentification en service : état, codes de secours restants, appareils de confiance que le propriétaire peut retirer.
+P8-profil-2fa-desactiver | Profil · désactiver la double authentification | CF C. Ferrand Propriétaire · SAS Ma
+    La désactivation redemande le mot de passe ; elle est refusée pour un compte d’un cabinet, où la double authentification est obligatoire.
+M1-mot-de-passe-oublie | Mot de passe oublié · la demande | 
+    Le propriétaire saisit son adresse de connexion ; les autres comptes, qui n’ont pas d’adresse de connexion, sont renvoyés à qui peut leur redonner l’accès.
+M1-lien-envoye | Mot de passe oublié · lien envoyé | 
+    Le message neutre de PILIQI : le même quelle que soit l’adresse saisie, propriétaire ou non.
+M2-nouveau-mot-de-passe | Mot de passe oublié · choisir un nouveau mot de passe | 
+    La page du lien : deux champs, les règles du mot de passe choisi qui se cochent, et le bouton.
+M2-nouveau-mot-de-passe-refus | Mot de passe oublié · mot de passe refusé | 
+    Un mot de passe refusé par la règle : le texte du catalogue, sous le champ, et la règle en cause en rouge.
+M2-mot-de-passe-enregistre | Mot de passe oublié · mot de passe enregistré | 
+    La confirmation de PILIQI et la suite : se connecter ; toutes les sessions ont été fermées.
+M2-lien-invalide | Mot de passe oublié · lien expiré ou déjà servi | 
+    Le lien du mot de passe ne vaut qu’une fois et un temps : le texte de PILIQI, et la façon d’en demander un nouveau.
+M3-expert-comptable-lien | Mot de passe · le lien de l’expert-comptable de la société | 
+    L’expert-comptable déclaré n’a jamais son identifiant pour mot de passe : il choisit le sien par un lien de 7 jours envoyé à son adresse professionnelle.
+M3-expert-comptable-identifiant | Mot de passe · l’identifiant de l’expert-comptable | 
+    Une fois le mot de passe choisi, la page du lien montre l’identifiant, à noter ; jamais dans un e-mail ni un document.
+M4-premier-mot-de-passe | Premier mot de passe · un membre doit choisir le sien | MJ M. Joseph Responsable · Lyon · L
+    Un responsable ou un administrateur se connecte avec son identifiant pour mot de passe : avant toute autre page, il doit en choisir un à lui (« Exiger son propre mot de passe »).
+M4-mot-de-passe-refus | Premier mot de passe · refus : l’identifiant | MJ M. Joseph Responsable · Lyon · L
+    Le mot de passe ne doit ni être l’identifiant ni le contenir : le texte du catalogue.
+M1-lien-attente | Mot de passe oublié · une attente avant de redemander | 
+    Un lien vient d’être demandé : « Veuillez patienter avant de réessayer. » (60 secondes entre deux demandes).
+X1-inscription-close | Connexion · inscription close | JL J. Lambert Inscription close · S
+    Sans code au bout de 30 jours, l’inscription est close et le SIREN libéré : ce que voit le compte qui se connecte encore avec son identifiant, et comment s’inscrire de nouveau.
+S1-societe-suspendue | Société suspendue · ce que voit le propriétaire | JM J. Morel Propriétaire · SAS Atel
+    Après la connexion (confirmation « Dernière connexion » du catalogue) : le bandeau qui dit ce qui continue (consultation, téléchargements, équipe, clôtures, déclarations) et ce qui s’arrête (ventes, e-mails aux clients).
+S2-societe-resiliee | Société résiliée ou révoquée · ce que voit le propriétaire | JM J. Morel Propriétaire · SAS Atel
+    Une société résiliée ou révoquée est en lecture seule comme une société suspendue ; un bandeau gris dit pourquoi et ce qui se conserve dix ans.
+P1-profil-proprietaire | Profil · le propriétaire | CF C. Ferrand Propriétaire · SAS Ma
+    Compte, identifiant et dernière connexion, nom, adresse e-mail de connexion, mot de passe, double authentification (non activée) et postes reconnus : tout se change ici, mot de passe actuel redemandé.
+P2-profil-adresse-en-attente | Profil · une nouvelle adresse attend sa confirmation | CF C. Ferrand Propriétaire · SAS Ma
+    La nouvelle adresse de connexion ne prend effet qu’après le lien envoyé à cette adresse, valable 24 heures ; l’ancienne reste valable et en est prévenue.
+P3-profil-changer-adresse | Profil · changer d’adresse de connexion | CF C. Ferrand Propriétaire · SAS Ma
+    La fenêtre : la nouvelle adresse, le mot de passe actuel, et la promesse de ce qui se passe ensuite ; refus si l’adresse est déjà celle d’un autre propriétaire, sans rien révéler d’autre.
+P3-profil-adresse-lien-envoye | Profil · le lien est parti | CF C. Ferrand Propriétaire · SAS Ma
+    La notification de PILIQI après l’enregistrement : « Profil enregistré », le lien de 24 heures, et la règle qui change l’adresse seulement une fois le lien suivi.
+P4-profil-mot-de-passe | Profil · changer le mot de passe | CF C. Ferrand Propriétaire · SAS Ma
+    La fenêtre : mot de passe actuel (refus du catalogue s’il est faux), nouveau, confirmation et règles ; toutes les autres sessions se ferment.
+P9-profil-membre | Profil · un responsable qui n’a pas encore choisi son mot de passe | MJ M. Joseph Responsable · Lyon · L
+    Le profil d’un membre : pas d’adresse de connexion (seulement un contact facultatif), le rappel « votre mot de passe est encore votre identifiant », et l’identifiant qu’il peut lire.
+P10-profil-expert-comptable | Profil · l’expert-comptable déclaré | SM S. Marchetti Expert-comptable · 
+    Son adresse professionnelle est obligatoire (elle reçoit les liens de son mot de passe, ne sert jamais à se connecter) ; une nouvelle adresse vaut une fois confirmée.
+P11-adresse-confirmee | Profil · la nouvelle adresse est confirmée | 
+    La page que le lien ouvre : la nouvelle adresse de connexion est en service, connectez-vous avec elle ; l’ancienne en a été prévenue.
+P12-adresse-expert-confirmee | Profil · la nouvelle adresse professionnelle de l’expert-comptable est confirmée | 
+    Même page pour l’expert-comptable : les liens de son mot de passe partiront à l’adresse confirmée ; il se connecte toujours avec son identifiant.
+P11-adresse-connexion-requise | Profil · le lien de la nouvelle adresse se suit connecté | 
+    Le lien de confirmation d’une nouvelle adresse ouvert sans être connecté au compte visé : la page demande l’identifiant et le mot de passe, puis le lien se suit de nouveau.
+P3-profil-inscription-close | Profil · l’inscription de la société est close | CF C. Ferrand Propriétaire · SAS Ma
+    Une société dont l’inscription est close : son propriétaire n’a plus d’adresse de connexion et ne peut plus en demander une ; le refus de PILIQI le dit.
+T1-transmission-proposition | Transmission · la proposition vue par le nouveau propriétaire | LF L. Fontaine Administrateur · SAS
+    L. Fontaine, administrateur, ouvre le lien : qui transmet à qui, jusqu’à quand, ce qui change pour lui et pour l’ancien propriétaire, son mot de passe redemandé, « Accepter la propriété » et « Refuser ».
+T2-transmission-refus | Transmission · refuser la proposition | LF L. Fontaine Administrateur · SAS
+    La fenêtre de refus : rien ne change, le propriétaire en est prévenu, la proposition tombe et il en refait une autre s’il le veut.
+T3-transmission-acceptee | Transmission · la propriété est acceptée | LF L. Fontaine Propriétaire · SAS M
+    Le texte de PILIQI (« Vous êtes désormais le propriétaire de la société. »), l’espace du nouveau propriétaire et ce qu’il lui reste à faire : cocher « Je vends moi-même ici » là où il vend.
+T4-transmission-expiree | Transmission · lien expiré, annulé ou qui ne vous est pas destiné | LF L. Fontaine Administrateur · SAS
+    Après 24 heures, ou si le propriétaire a annulé, ou si le lien n’est pas pour ce compte : un seul texte de PILIQI, qui ne dit pas lequel.
+T5-transmission-mot-de-passe | Transmission · mot de passe incorrect | LF L. Fontaine Administrateur · SAS
+    Le refus du catalogue sous le champ du mot de passe.
+T6-transmission-mot-de-passe-identifiant | Transmission · le mot de passe est encore l’identifiant | LF L. Fontaine Administrateur · SAS
+    Personne ne devient propriétaire avec un mot de passe égal à son identifiant : le refus dit quoi faire, et le bouton reste inactif.
+T7-transmission-caisse-ouverte | Transmission · une caisse personnelle du propriétaire est ouverte | LF L. Fontaine Administrateur · SAS
+    La transmission attend que toutes les caisses personnelles de l’ancien propriétaire soient fermées : l’écran le dit, sans rien révéler d’un autre établissement que ceux de la personne.
+T8-transmission-proposer | Transmission · le propriétaire propose | SH S. Haddad Propriétaire · SAS Mob
+    Depuis l’espace de la société : choisir un administrateur actif (qui a choisi son mot de passe et renseigné son adresse), redonner son mot de passe, voir ce qui changera.
+T9-transmission-en-attente | Transmission · en attente, vue du propriétaire | SH S. Haddad Propriétaire · SAS Mob
+    Le propriétaire voit sa proposition en cours : à qui, jusqu’à quand, « Annuler la transmission » ; rien n’a changé tant que le lien n’est pas suivi.
+T5-transmission-adresse-changee | Transmission · l’adresse a changé depuis la demande | LF L. Fontaine Administrateur · SAS
+    L’adresse du compte n’est plus celle à laquelle la proposition a été envoyée : le lien ne vaut plus, il faut demander au propriétaire une nouvelle proposition.
+T5-transmission-adresse-prise | Transmission · l’adresse ne peut pas devenir celle d’un propriétaire | LF L. Fontaine Administrateur · SAS
+    Un propriétaire ne partage pas son adresse de connexion avec un autre : le refus ne dit rien d’autre que « cette adresse », et renvoie au profil.
+T8-transmission-proposer-refus | Transmission · les comptes qui ne peuvent pas la recevoir | SH S. Haddad Propriétaire · SAS Mob
+    Dans la fenêtre du propriétaire, chaque compte qui ne peut pas devenir propriétaire dit pourquoi : pas d’adresse e-mail, mot de passe encore égal à l’identifiant, adresse égale à la sienne.

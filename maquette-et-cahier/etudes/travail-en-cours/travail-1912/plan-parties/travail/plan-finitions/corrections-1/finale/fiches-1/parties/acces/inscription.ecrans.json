@@ -1,0 +1,1626 @@
+{
+ "partie": "acces/inscription",
+ "ecrans": [
+  {
+   "code": "EM01",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM01-lien-inscription.html",
+     "titre": "E-mail · lien d’inscription",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Confirmez votre inscription dans PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "gerance.brasserie@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Confirmez votre inscription dans PILIQI"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Continuer mon inscription",
+     "sorte": "mène à",
+     "cible": "L1 · Votre lien · établissements",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM01-lien-inscription.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM01-lien-inscription.html"
+    }
+   ]
+  },
+  {
+   "code": "EM07",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM07-inscription-close.html",
+     "titre": "E-mail · clôture de l’inscription",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L’inscription de la SARL Garage Lambert est close"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "j.lambert@exemple.fr"
+     ],
+     [
+      "Objet",
+      "L’inscription de la SARL Garage Lambert est close"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM07-inscription-close.html"
+    }
+   ]
+  },
+  {
+   "code": "A1",
+   "galerie": "Inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/A1-inscription-type-choisi.html",
+     "titre": "Inscrire votre société",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A1-inscription-type-refus.html",
+     "titre": "Inscrire votre société",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A1-inscription-type.html",
+     "titre": "Inscrire votre société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Inscrire votre société",
+     "Votre activité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "EntrepriseCommerce, artisanat, bâtiment, hôtellerie, restauration, profession libérale, service, agr",
+      "type": "radio",
+      "nom": "type"
+     },
+     {
+      "libelle": "Cabinet d’expertise comptableRéservé aux cabinets inscrits au tableau de l’Ordre des experts-comptab",
+      "type": "radio",
+      "nom": "type"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Inscrire votre sociétéQuelques minutes : votre entreprise, son propriétaire, puis un lien envoyé par e-mail pour terminer.Votre activitéEntr"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Continuer",
+     "sorte": "affiche",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/A1-inscription-type-refus.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A1-inscription-type-choisi.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A1-inscription-type-choisi.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A1-inscription-type-choisi.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A1-inscription-type-choisi.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A1-inscription-type-choisi.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A1-inscription-type-choisi.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A1-inscription-type-choisi.html"
+    }
+   ]
+  },
+  {
+   "code": "A2",
+   "galerie": "États de l’inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/A2-cabinet-code.html",
+     "titre": "Inscription · code d’activité",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A2-diffusion-partielle.html",
+     "titre": "Inscription · diffusion partielle",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A2-inscription-cabinet.html",
+     "titre": "Inscription · votre entreprise",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A2-inscription-siren.html",
+     "titre": "Inscription · votre entreprise",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A2-repertoire-indisponible.html",
+     "titre": "Inscription · répertoire indisponible",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A2-siren-ferme.html",
+     "titre": "Inscription · entreprise cessée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A2-siren-inconnu.html",
+     "titre": "Inscription · SIREN inconnu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A2-siren-invalide.html",
+     "titre": "Inscription · SIREN invalide",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A2-siren-pris.html",
+     "titre": "Inscription · SIREN déjà pris",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre entreprise",
+     "BOUTIQUE LEMOINE",
+     "Entrepreneur individuel",
+     "CABINET DELMAS EXPERTISE",
+     "BRASSERIE DU QUAI",
+     "ATELIER ROCHE"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "SIREN de votre entreprise",
+      "type": "text",
+      "nom": "siren"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre entrepriseEntrez votre SIREN : PILIQI lit votre entreprise au répertoire Sirene de l’INSEE, que tout le monde peut consulter.Votre act"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Lire au répertoire Sirene",
+     "sorte": "affiche",
+     "cible": "A2 · Inscription · code d’activité",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    },
+    {
+     "libelle": "Contacter l’éditeur",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-siren-pris.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    },
+    {
+     "libelle": "Saisir le code du courrier",
+     "sorte": "mène à",
+     "cible": "K1 · Saisir le code du courrier",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-siren-pris.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A2-cabinet-code.html"
+    }
+   ]
+  },
+  {
+   "code": "A3",
+   "galerie": "États de l’inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/A3-inscription-adresse-exemple.html",
+     "titre": "Inscription · adresse d’exemple",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A3-inscription-champs-obligatoires.html",
+     "titre": "Inscription · champs obligatoires",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A3-inscription-erreurs.html",
+     "titre": "Inscription · refus de saisie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A3-inscription-proprietaire.html",
+     "titre": "Inscription · le propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/A3-mot-de-passe-refus.html",
+     "titre": "Inscription · mots de passe refusés",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/A3-inscription-anti-robot-echec.html",
+     "titre": "Inscription · anti-robot refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/A3-inscription-anti-robot-en-cours.html",
+     "titre": "Inscription · anti-robot en cours",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Le propriétaire",
+     "Ce que vous acceptez",
+     "Voie courte",
+     "Voie longue"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Votre adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     },
+     {
+      "libelle": "Confirmez-le",
+      "type": "password",
+      "nom": "mdp2"
+     },
+     {
+      "libelle": "J’accepte les conditions générales d’utilisation de PILIQI.Version du 03/12/2027 : la date et la ver",
+      "type": "checkbox",
+      "nom": "accord"
+     },
+     {
+      "libelle": "Je déclare agir pour cette entreprise.Un courrier recommandé partira au représentant légal : seule l",
+      "type": "checkbox",
+      "nom": "accord"
+     },
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp-a"
+     },
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp-b"
+     },
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp-c"
+     },
+     {
+      "libelle": "J’accepte les conditions générales d’utilisation de PILIQI.Version du 03/12/2027 · Télécharger (PDF)",
+      "type": "checkbox",
+      "nom": "accord"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Le propriétaireVous serez le seul propriétaire de la société dans PILIQI : les autres personnes ont des comptes d’administrateur, de respons",
+     "Le propriétaireLe mot de passe suit la règle du mot de passe choisi, partout dans PILIQI.Votre mot de passeLe mot de passe ne doit pas être "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    },
+    {
+     "libelle": "Recevoir le lien d’inscription",
+     "sorte": "affiche",
+     "cible": "A3 · Inscription · adresse d’exemple",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2b/A3-inscription-anti-robot-echec.html"
+    },
+    {
+     "libelle": "Recevoir le lien d’inscription",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-2b/A3-inscription-anti-robot-echec.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    },
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/A3-inscription-anti-robot-echec.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    },
+    {
+     "libelle": "Recevoir le lien d’inscription",
+     "sorte": "mène à",
+     "cible": "A4 · Vérifiez vos e-mails",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A3-inscription-proprietaire.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "mène à",
+     "cible": "A2 · Inscription · votre entreprise",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/A3-inscription-anti-robot-echec.html"
+    },
+    {
+     "libelle": "politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A3-inscription-adresse-exemple.html"
+    }
+   ]
+  },
+  {
+   "code": "A4",
+   "galerie": "Le lien d’inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/A4-inscription-envoyee.html",
+     "titre": "Vérifiez vos e-mails",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vérifiez vos e-mails"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Vérifiez vos e-mailsSi ces informations permettent l’inscription, un e-mail vient d’être envoyé à cette adresse. Le lien est valable 24 heur"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A4-inscription-envoyee.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A4-inscription-envoyee.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A4-inscription-envoyee.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A4-inscription-envoyee.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A4-inscription-envoyee.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A4-inscription-envoyee.html"
+    },
+    {
+     "libelle": "recommencez la demande",
+     "sorte": "mène à",
+     "cible": "A3 · Inscription · le propriétaire",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/A4-inscription-envoyee.html"
+    }
+   ]
+  },
+  {
+   "code": "EM02",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM02-accuse-de-reception.html",
+     "titre": "E-mail · accusé de réception",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre société est créée dans PILIQI"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "gerance.brasserie@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Votre société est créée dans PILIQI"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir la page « Vérification »",
+     "sorte": "mène à",
+     "cible": "V2 · Vérification de la société",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM02-accuse-de-reception.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM02-accuse-de-reception.html"
+    }
+   ]
+  },
+  {
+   "code": "L1",
+   "galerie": "Le lien d’inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/L1-lien-aucun-etablissement.html",
+     "titre": "Votre lien · établissement manquant",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/L1-lien-avertissement.html",
+     "titre": "Votre lien · avertissement",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/L1-lien-code-refuse.html",
+     "titre": "Votre lien · code refusé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/L1-lien-diffusion-partielle.html",
+     "titre": "Votre lien · diffusion partielle",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/L1-lien-etablissements.html",
+     "titre": "Votre lien · établissements",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/L1-lien-nic-refuse.html",
+     "titre": "Votre lien · NIC refusé",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vos établissements",
+     "Établissements actifs de votre SIREN",
+     "Cave du Quai et Traiteur du Quai : deux codes refusés",
+     "Établissements saisis à la main : cinq essais refusés"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Brasserie du Quai Siège8 quai des Tonneliers, 33000 Bordeaux006 371 298 00016 · 56.11G Restauration ",
+      "type": "checkbox",
+      "nom": "etab"
+     },
+     {
+      "libelle": "Cave du Quai14 rue des Tonneliers, 33000 Bordeaux006 371 298 00024 · 47.25Y Commerce de détail de bo",
+      "type": "checkbox",
+      "nom": "etab"
+     },
+     {
+      "libelle": "Traiteur du Quai3 rue Lafaurie, 33300 Bordeaux006 371 298 00032 · 56.21Y Activités de traiteur événe",
+      "type": "checkbox",
+      "nom": "etab"
+     },
+     {
+      "libelle": "Cabinet du Dr A. K. Siège5 rue des Lilas, 63000 Clermont-Ferrand003 344 553 00015 · 86.21Y Activités",
+      "type": "checkbox",
+      "nom": "etab"
+     },
+     {
+      "libelle": "Code",
+      "type": "text",
+      "nom": "code-00015"
+     },
+     {
+      "libelle": "Revente d’articles",
+      "type": "checkbox",
+      "nom": "act-00015"
+     },
+     {
+      "libelle": "Objets d’occasion",
+      "type": "checkbox",
+      "nom": "act-00015"
+     },
+     {
+      "libelle": "Restauration",
+      "type": "checkbox",
+      "nom": "act-00015"
+     },
+     {
+      "libelle": "Hébergement",
+      "type": "checkbox",
+      "nom": "act-00015"
+     },
+     {
+      "libelle": "Chantiers",
+      "type": "checkbox",
+      "nom": "act-00015"
+     },
+     {
+      "libelle": "Location",
+      "type": "checkbox",
+      "nom": "act-00015"
+     },
+     {
+      "libelle": "Code",
+      "type": "text",
+      "nom": "code1"
+     },
+     {
+      "libelle": "Code",
+      "type": "text",
+      "nom": "code2"
+     },
+     {
+      "libelle": "Établissement non diffuséRennes · 74.14Y Autres activités spécialisées de design : seules la commune",
+      "type": "checkbox",
+      "nom": "etab"
+     },
+     {
+      "libelle": "NIC de l’établissement",
+      "type": "text",
+      "nom": "nic"
+     },
+     {
+      "libelle": "Code",
+      "type": "text",
+      "nom": "code-np"
+     },
+     {
+      "libelle": "Adresse de l’établissement",
+      "type": "text",
+      "nom": "adresse"
+     },
+     {
+      "libelle": "Code postal",
+      "type": "text",
+      "nom": "cp"
+     },
+     {
+      "libelle": "Commune",
+      "type": "text",
+      "nom": "ville"
+     },
+     {
+      "libelle": "Code",
+      "type": "text",
+      "nom": "code-00016"
+     },
+     {
+      "libelle": "Revente d’articles",
+      "type": "checkbox",
+      "nom": "act-00016"
+     },
+     {
+      "libelle": "Objets d’occasion",
+      "type": "checkbox",
+      "nom": "act-00016"
+     },
+     {
+      "libelle": "Restauration",
+      "type": "checkbox",
+      "nom": "act-00016"
+     },
+     {
+      "libelle": "Hébergement",
+      "type": "checkbox",
+      "nom": "act-00016"
+     },
+     {
+      "libelle": "Chantiers",
+      "type": "checkbox",
+      "nom": "act-00016"
+     },
+     {
+      "libelle": "Location",
+      "type": "checkbox",
+      "nom": "act-00016"
+     },
+     {
+      "libelle": "Code",
+      "type": "text",
+      "nom": "code-00024"
+     },
+     {
+      "libelle": "Revente d’articles",
+      "type": "checkbox",
+      "nom": "act-00024"
+     },
+     {
+      "libelle": "Objets d’occasion",
+      "type": "checkbox",
+      "nom": "act-00024"
+     },
+     {
+      "libelle": "Restauration",
+      "type": "checkbox",
+      "nom": "act-00024"
+     },
+     {
+      "libelle": "Hébergement",
+      "type": "checkbox",
+      "nom": "act-00024"
+     },
+     {
+      "libelle": "Chantiers",
+      "type": "checkbox",
+      "nom": "act-00024"
+     },
+     {
+      "libelle": "Location",
+      "type": "checkbox",
+      "nom": "act-00024"
+     },
+     {
+      "libelle": "NIC de l’établissement",
+      "type": "text",
+      "nom": "nic1"
+     },
+     {
+      "libelle": "NIC de l’établissement",
+      "type": "text",
+      "nom": "nic2"
+     },
+     {
+      "libelle": "NIC de l’établissement",
+      "type": "text",
+      "nom": "nic3"
+     },
+     {
+      "libelle": "NIC de l’établissement",
+      "type": "text",
+      "nom": "nic4"
+     },
+     {
+      "libelle": "NIC de l’établissement",
+      "type": "text",
+      "nom": "nic5"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Vos établissementsCochez ceux que vous gérez dans PILIQI, un SIRET chacun, et confirmez ce qu’ils font.BRASSERIE DU QUAISIREN 006 371 298 · ",
+     "Vos établissementsCochez ceux que vous gérez dans PILIQI, un SIRET chacun, et confirmez ce qu’ils font.DR A. K.SIREN 003 344 553 · entrepren",
+     "Vos établissementsCochez ceux que vous gérez dans PILIQI, un SIRET chacun, et confirmez ce qu’ils font.Entrepreneur individuelSIREN 005 739 "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Continuer",
+     "sorte": "affiche",
+     "cible": "L1 · Votre lien · établissement manquant",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/L1-lien-aucun-etablissement.html"
+    },
+    {
+     "libelle": "Saisir un NIC",
+     "sorte": "affiche",
+     "cible": "L1 · Votre lien · NIC refusé",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2/L1-lien-etablissements.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L1-lien-aucun-etablissement.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L1-lien-aucun-etablissement.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "mène à",
+     "cible": "L2 · Votre lien · votre vente",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L1-lien-avertissement.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L1-lien-aucun-etablissement.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L1-lien-aucun-etablissement.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L1-lien-aucun-etablissement.html"
+    }
+   ]
+  },
+  {
+   "code": "L2",
+   "galerie": "Le lien d’inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/L2-lien-vente-mot-de-passe.html",
+     "titre": "Votre lien · mot de passe incorrect",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/L2-lien-vente.html",
+     "titre": "Votre lien · votre vente",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre vente",
+     "Je vends moi-même ici"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Brasserie du Quai8 quai des Tonneliers, 33000 Bordeaux",
+      "type": "checkbox",
+      "nom": "vend"
+     },
+     {
+      "libelle": "Cave du Quai14 rue des Tonneliers, 33000 Bordeaux",
+      "type": "checkbox",
+      "nom": "vend"
+     },
+     {
+      "libelle": "Votre mot de passe",
+      "type": "password",
+      "nom": "mdp-vente"
+     },
+     {
+      "libelle": "Brasserie du Quai8 quai des Tonneliers, 33000 BordeauxAutorisations de vente et caisse personnelle d",
+      "type": "checkbox",
+      "nom": "vend"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre venteVendez-vous vous-même dans vos établissements ? Vous pourrez le changer plus tard, un établissement après l’autre.Je vends moi-mê",
+     "Votre venteVendez-vous vous-même dans vos établissements ? Vous pourrez le changer plus tard, un établissement après l’autre.Cochée, elle vo"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/L2-lien-vente-mot-de-passe.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "affiche",
+     "cible": "L2 · Votre lien · mot de passe incorrect",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/L2-lien-vente-mot-de-passe.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L2-lien-vente-mot-de-passe.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L2-lien-vente-mot-de-passe.html"
+    },
+    {
+     "libelle": "Continuer",
+     "sorte": "mène à",
+     "cible": "L3 · Votre lien · confirmation",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L2-lien-vente.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L2-lien-vente-mot-de-passe.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L2-lien-vente-mot-de-passe.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L2-lien-vente-mot-de-passe.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "mène à",
+     "cible": "L1 · Votre lien · établissements",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L2-lien-vente-mot-de-passe.html"
+    }
+   ]
+  },
+  {
+   "code": "L3",
+   "galerie": "Le lien d’inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/L3-lien-case-non-cochee.html",
+     "titre": "Votre lien · case à cocher",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/L3-lien-confirmation.html",
+     "titre": "Votre lien · confirmation",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/L3-lien-trop-de-courriers.html",
+     "titre": "Votre lien · trop de courriers",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Confirmez votre inscription",
+     "Votre activité"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Entreprise",
+      "type": "radio",
+      "nom": "ctype"
+     },
+     {
+      "libelle": "Cabinet d’expertise comptable",
+      "type": "radio",
+      "nom": "ctype"
+     },
+     {
+      "libelle": "J’ai compris que ce type d’activité ne pourra plus changer.",
+      "type": "checkbox",
+      "nom": "ok"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Confirmez votre inscriptionRelisez : à la confirmation, votre société et votre compte sont créés.SociétéBRASSERIE DU QUAI SAS · SIREN 006 37"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Confirmer et envoyer le courrier recommandé",
+     "sorte": "affiche",
+     "cible": "L3 · Votre lien · case à cocher",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "Confirmer et envoyer le courrier recommandé",
+     "sorte": "mène à",
+     "cible": "V1 · Premières étapes",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-confirmation.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "A3 · Inscription · le propriétaire",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "L1 · Votre lien · établissements",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "L2 · Votre lien · votre vente",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    },
+    {
+     "libelle": "Retour",
+     "sorte": "mène à",
+     "cible": "L2 · Votre lien · votre vente",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L3-lien-case-non-cochee.html"
+    }
+   ]
+  },
+  {
+   "code": "L4",
+   "galerie": "Le lien d’inscription",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/L4-lien-invalide.html",
+     "titre": "Lien d’inscription",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ce lien n’est plus valable."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce lien n’est plus valable.Un lien d’inscription ne vaut que 24 heures et ne sert qu’une fois. Recommencez votre demande : un nouvel e-mail "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    },
+    {
+     "libelle": "Me connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    },
+    {
+     "libelle": "Recommencer l’inscription",
+     "sorte": "mène à",
+     "cible": "A1 · Inscrire votre société",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    },
+    {
+     "libelle": "Saisir le code du courrier",
+     "sorte": "mène à",
+     "cible": "K1 · Saisir le code du courrier",
+     "partie_cible": "societe/verification",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/L4-lien-invalide.html"
+    }
+   ]
+  },
+  {
+   "code": "X1",
+   "galerie": "Société suspendue ou close",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/X1-inscription-close.html",
+     "titre": "Inscription close",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/X1-inscription-close-menu-du-compte.html",
+     "titre": "Menu du compte · inscription close · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2/X1-inscription-close-telecharger-mes-donnees.html",
+     "titre": "Télécharger mes données · PILIQI",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Cette inscription est close",
+     "Inscription close le 05/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Cette inscription est closeLe code du courrier recommandé n’a pas été saisi dans les 30 jours : l’inscription de Garage Lambert, SIREN 009 3",
+     "Inscription close le 05/12/2027Le code du courrier recommandé n’a pas été saisi dans les 30 jours : l’inscription de Garage Lambert, SIREN 0"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Télécharger mes données",
+     "intitules": [
+      "Télécharger mes données",
+      "Format"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "JSONLisible par un autre logiciel.",
+       "type": "checkbox",
+       "nom": "f-json"
+      },
+      {
+       "libelle": "PDFLisible par vous.",
+       "type": "checkbox",
+       "nom": "f-pdf"
+      },
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-2/X1-inscription-close.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/X1-inscription-close.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "X1 · Inscription close",
+     "partie_cible": "acces/inscription",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/X1-inscription-close-menu-du-compte.html"
+    },
+    {
+     "libelle": "Me déconnecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/X1-inscription-close-menu-du-compte.html"
+    },
+    {
+     "libelle": "Votre profil",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2/X1-inscription-close-telecharger-mes-donnees.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/X1-inscription-close-telecharger-mes-donnees.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "X1 · Inscription close",
+     "partie_cible": "acces/inscription",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2/X1-inscription-close-telecharger-mes-donnees.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "X1 · Inscription close",
+     "partie_cible": "acces/inscription",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2/X1-inscription-close-telecharger-mes-donnees.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-2/X1-inscription-close-telecharger-mes-donnees.html"
+    }
+   ]
+  }
+ ]
+}

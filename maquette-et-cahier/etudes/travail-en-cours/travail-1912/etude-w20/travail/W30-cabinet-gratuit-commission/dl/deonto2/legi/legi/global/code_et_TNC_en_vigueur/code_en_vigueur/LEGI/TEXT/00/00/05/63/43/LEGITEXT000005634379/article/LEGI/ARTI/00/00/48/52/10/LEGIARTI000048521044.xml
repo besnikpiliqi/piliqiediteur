@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000048521044</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/48/52/10/LEGIARTI000048521044.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L230-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2024-01-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2999-01-01" id="LEGISCTA000006083281">Partie législative</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2999-01-01" id="LEGISCTA000006113739">LIVRE II : Des sociétés commerciales et des groupements d'intérêt économique.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2000-09-21" fin="2999-01-01" id="LEGISCTA000006133177">TITRE III : Dispositions communes aux diverses sociétés commerciales.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2024-01-01" fin="2999-01-01" id="LEGISCTA000048521040">Chapitre préliminaire : Des différentes tailles de sociétés et groupes de sociétés</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2024-01-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000048521044" num="L230-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément à l'article 32 de l'ordonnance n° 2023-1142 du 6 décembre 2023, ces dispositions entrent en vigueur le 1er janvier 2024.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Au sens du présent livre :</p>
+<p>1° Est une micro-entreprise une société qui, à la date de clôture de l'exercice, ne dépasse pas les seuils d'au moins deux des trois critères suivants : total du bilan, montant net du chiffre d'affaires et nombre moyen de salariés employés au cours de l'exercice ;</p>
+<p>2° Est une petite entreprise une société qui n'est pas une micro-entreprise et qui à la date de clôture de l'exercice, ne dépasse pas les seuils d'au moins deux des trois critères suivants : total du bilan, montant net du chiffre d'affaires et nombre moyen de salariés employés au cours de l'exercice ;</p>
+<p>3° Est une moyenne entreprise une société qui n'est pas une micro-entreprise ou une petite entreprise et qui, à la date de clôture de l'exercice, ne dépasse pas les seuils d'au moins deux des trois critères suivants : total du bilan, montant net du chiffre d'affaires et nombre moyen de salariés employés au cours de l'exercice ;</p>
+<p>4° Est une grande entreprise une société qui, à la date de clôture de l'exercice, dépasse les seuils d'au moins deux des trois critères suivants : total du bilan, montant net du chiffre d'affaires et nombre moyen de salariés employés au cours de l'exercice.</p>
+<p>Pour l'application du présent article, les seuils et modalités de calcul des différents critères sont fixés par décret.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000048519395" datesignatexte="2023-12-06" id="LEGIARTI000048520372" naturetexte="ORDONNANCE" nortexte="JUSC2327648R" num="7" numtexte="2023-1142" sens="cible" typelien="CREE">Ordonnance n°2023-1142 du 6 décembre 2023 - art. 7</LIEN>
+<LIEN cidtexte="JORFTEXT000048735301" datesignatexte="2023-12-30" id="LEGIARTI000049073765" naturetexte="DECRET" nortexte="JUSC2327667D" num="22" numtexte="2023-1394" sens="cible" typelien="CITATION">Décret n°2023-1394 du 30 décembre 2023 - art. 22 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000051550583" datesignatexte="2025-05-02" id="LEGIARTI000051554257" naturetexte="ARRETE" nortexte="TECT2507910A" num="4" numtexte="" sens="cible" typelien="CITATION">Arrêté du 2 mai 2025 - art. 4 (V)</LIEN>
+<LIEN cidtexte="JORFTEXT000052184230" datesignatexte="2025-09-03" id="LEGITEXT000052185161" naturetexte="ORDONNANCE" nortexte="ECOT2515537R" num="" numtexte="2025-880" sens="cible" typelien="CITATION">Ordonnance n°2025-880 du 3 septembre 2025 (V)</LIEN>
+
+
+
+
+<LIEN cidtexte="JORFTEXT000054969475" datesignatexte="2026-10-08" id="LEGIARTI000054972327" naturetexte="ARRETE" nortexte="TECT2624357A" num="4" numtexte="" sens="cible" typelien="CITATION">Arrêté du 8 octobre 2026 - art. 4 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000049216666" naturetexte="CODE" nortexte="" num="D230-1" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. D230-1 (V)</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000050352668" naturetexte="CODE" nortexte="" num="L22-10-10" numtexte="" sens="cible" typelien="CITATION">Code de commerce - art. L22-10-10 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052990014" naturetexte="CODE" nortexte="" num="L312-4" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-4 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000052990064" naturetexte="CODE" nortexte="" num="L511-6" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L511-6 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000052191387" naturetexte="CODE" nortexte="" num="L511-7" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. L511-7 (MMN)</LIEN>
+<LIEN cidtexte="LEGITEXT000006072026" datesignatexte="2999-01-01" id="LEGIARTI000053516626" naturetexte="CODE" nortexte="" num="R519-2" numtexte="" sens="cible" typelien="CITATION">Code monétaire et financier - art. R519-2 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

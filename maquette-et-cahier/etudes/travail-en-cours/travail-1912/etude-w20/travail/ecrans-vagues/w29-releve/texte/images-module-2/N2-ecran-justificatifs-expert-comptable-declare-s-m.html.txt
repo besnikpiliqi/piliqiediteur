@@ -1,0 +1,56 @@
+Justificatifs · expert-comptable · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Justificatifs de l'expert-comptable déclaré : la liste en lecture, par mois, des dépôts de la société que S. Marchetti lit, avec leur état « Nouveau » ou « Utilisé » (cabinet-hors-des-etablissements.md l. 38).
+Ajout · sa page « Justificatifs » liste les dépôts d'une demande qu'il lit et, sous le partage « justificatifs déposés », ceux faits hors d'une demande ; un dépôt retiré quitte la liste ; chaque fichier se télécharge en pièce jointe (cabinet-hors-des-etablissements.md l. 38 ; isolation-cabinets.md l. 28).
+Ajout · lecture seule : leurs gestes se font depuis « Pièces », sans aucun bouton qui écrit ici (cabinet-hors-des-etablissements.md l. 38).
+Données fixes · quatre dépôts de novembre 2027 de C. Ferrand, propriétaire de SAS Maison Ferrand ; les noms des fichiers sont inventés.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SM S. Marchetti Expert-comptable · SAS Maison Ferrand
+MA MAISON FERRAND SIREN 007 788 995
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Justificatifs
+SAS Maison Ferrand · les dépôts de la société que vous lisez, mois par mois ; leurs gestes se font depuis « Pièces »
+Exercice
+Exercice 2027
+Exercice 2026
+Mois
+novembre 2027
+octobre 2027
+Dépôts de novembre 2027
+Fichier
+Dépôt
+État
+Télécharger
+loyer-novembre-2027.pdf
+Hors d'une demande · déposé par C. Ferrand le 02/11/2027
+Utilisé
+Télécharger
+electricite-lyon-EL-1127.pdf
+Hors d'une demande · déposé par C. Ferrand le 03/11/2027
+Nouveau
+Télécharger
+releve-banque-octobre-2027.pdf
+Demande de documents du 05/11/2027 · déposé par C. Ferrand le 08/11/2027
+Utilisé
+Télécharger
+assurance-rhone-AR-4410.pdf
+Hors d'une demande · déposé par C. Ferrand le 27/11/2027
+Nouveau
+Télécharger
+Lecture seule : chaque fichier se télécharge en pièce jointe. Pour comptabiliser un dépôt, le joindre ou le classer, ouvrez « Pièces ».

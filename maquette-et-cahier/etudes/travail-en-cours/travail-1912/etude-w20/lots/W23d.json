@@ -1,0 +1,73 @@
+{
+ "lot": "W23d",
+ "ecrans": [
+  {
+   "id": "W23d-1",
+   "ecran": "Fenêtre « Poser une question au client » ouverte par « Question » sur une pièce du suivi : numéro, établissement et date de la pièce, phrase, « Votre question » exigée, « Réponse attendue le » proposée sept jours plus tard, « Envoyer la question » et « Annuler ».",
+   "page_nouvelle": "R14.1-fenetre-poser-une-question",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-suivi-des-pieces",
+    "chemin": "images-module-14/R14.1-suivi-des-pieces.html",
+    "compte": "collaborateur comptable (Inès B.)",
+    "libelle": "Question",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 (dernière phrase) et l. 29 ; echanges-cabinet-client.md l. 18 et l. 26 ; demandes-repetees.md l. 24",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    "Poser une question (pièces choisies)"
+   ]
+  },
+  {
+   "id": "W23d-2",
+   "ecran": "La même fenêtre après « Envoyer la question » sans texte : champ en rouge et « Écrivez votre question. », contrôle fait dans la page sans appel au serveur.",
+   "page_nouvelle": "R14.1-fenetre-poser-une-question-texte-manquant",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-fenetre-poser-une-question",
+    "chemin": "images-module-14/R14.1-fenetre-poser-une-question.html",
+    "compte": "collaborateur comptable (Inès B.)",
+    "libelle": "Envoyer la question",
+    "menu": "fenetre"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 ; ecrans.md l. 26",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23d-3",
+   "ecran": "Fenêtre « Poser une question au client » ouverte par « Poser une question » sur trois pièces choisies : la liste des trois pièces (numéro, établissement, date), « Chaque pièce reçoit la même question. » puis la phrase de la règle.",
+   "page_nouvelle": "R14.1-fenetre-poser-une-question-plusieurs",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-suivi-des-pieces",
+    "chemin": "images-module-14/R14.1-suivi-des-pieces.html",
+    "compte": "collaborateur comptable (Inès B.)",
+    "libelle": "Poser une question",
+    "menu": "contenu"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 (« Poser une question » sur les pièces choisies)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "W23d-4",
+   "ecran": "Le suivi des pièces après l'envoi : la pièce est « Question au client » avec la question sous elle, « Traitée » seul comme geste, les nombres des onglets suivent, message « Question envoyée au client. ».",
+   "page_nouvelle": "R14.1-fenetre-poser-une-question-apres",
+   "dossier": "images-module-14",
+   "depart": {
+    "page": "R14.1-fenetre-poser-une-question",
+    "chemin": "images-module-14/R14.1-fenetre-poser-une-question.html",
+    "compte": "collaborateur comptable (Inès B.)",
+    "libelle": "Envoyer la question",
+    "menu": "fenetre"
+   },
+   "raison": "cabinet-hors-des-etablissements.md l. 23 et l. 29 ; demandes-repetees.md l. 24",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    "Envoyer la question (plusieurs pièces)"
+   ]
+  }
+ ]
+}

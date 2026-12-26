@@ -1,0 +1,1692 @@
+{
+ "parties": {
+  "cabinet/accueil": {
+   "id": "cabinet/accueil",
+   "titre": "Accueil",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Accueil",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; le bloc « Votre société » et les entrées de l’abonnement, des données personnelles et de l’éditeur au propriétaire seul"
+    }
+   ],
+   "vient_de": [
+    "cabinet/accueil"
+   ],
+   "description": "Accueil de l'espace du cabinet : « À faire » de la production et des autres missions, files de chaque rôle, bloc « Votre société » du propriétaire et menu du cabinet.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Accueil*",
+    "app/Domain/Cabinets/**/AFaire*",
+    "app/Domain/TableauDeBord/**/*Cabinet*",
+    "tests/Feature/Cabinets/Accueil*",
+    "tests/Browser/Cabinet/Accueil*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L46",
+    "L48",
+    "L63",
+    "L69",
+    "L71"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 6,
+   "_ecrans": 42,
+   "_taille_regles": 2933
+  },
+  "cabinet/dossiers": {
+   "id": "cabinet/dossiers",
+   "titre": "Dossiers",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; un membre ne voit que les dossiers où il a un rôle"
+    },
+    {
+     "libelle": "Invitations envoyées",
+     "sorte": "sous-menu",
+     "comptes": "Propriétaire du cabinet seul (invitations, demandes de lien reçues et leur retrait)"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Liste des dossiers du cabinet, leurs états (non lié, en invitation, lié, lien terminé), les invitations et demandes de lien en attente, leur retrait et l'acceptation d'une demande de lien.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Dossiers*",
+    "app/Filament/Cabinet/Resources/Dossier*",
+    "app/Domain/Cabinets/**/RetirerUneInvitation*",
+    "app/Domain/Cabinets/**/*Lien*",
+    "app/Domain/Cabinets/Models/DossierCabinet.php",
+    "app/Policies/DossierCabinetPolicy.php",
+    "database/migrations/*_dossiers_cabinet_table.php",
+    "database/migrations/*_liens_cabinet_table.php",
+    "tests/Feature/Cabinets/Dossiers*",
+    "tests/Browser/Cabinet/Dossiers*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L48",
+    "L70"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 11,
+   "_ecrans": 15,
+   "_taille_regles": 3167
+  },
+  "cabinet/portefeuille": {
+   "id": "cabinet/portefeuille",
+   "titre": "Portefeuille",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Portefeuille",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet (tous les dossiers) ; chaque membre, pour les seuls dossiers où il tient lui-même un rôle"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Portefeuille du cabinet : les dossiers, leurs missions, budgets et avancement, en lecture, selon les rôles de chacun.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Portefeuille*",
+    "app/Domain/Production/**/Portefeuille*",
+    "tests/Feature/Cabinets/Portefeuille*",
+    "tests/Browser/Cabinet/Portefeuille*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L48",
+    "L69"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 2,
+   "_taille_regles": 0
+  },
+  "cabinet/juridique": {
+   "id": "cabinet/juridique",
+   "titre": "Juridique",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Juridique",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet et membres qui ont un rôle juridique dans au moins un dossier"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier dont la lettre de mission prévoit la mission juridique, selon son rôle"
+    }
+   ],
+   "vient_de": [
+    "cabinet/juridique"
+   ],
+   "description": "Juridique des sociétés : approbation des comptes, décisions des associés, dépôt au greffe noté, portefeuille juridique du cabinet et onglet « Juridique » du dossier.",
+   "paths": [
+    "app/Domain/Juridique/**",
+    "app/Filament/Cabinet/Pages/Juridique*",
+    "app/Filament/Cabinet/**/Dossier/Juridique*",
+    "tests/Feature/Juridique/**",
+    "tests/Browser/Cabinet/Juridique*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L68",
+    "L72"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 11,
+   "_ecrans": 18,
+   "_taille_regles": 4345
+  },
+  "cabinet/echeancier": {
+   "id": "cabinet/echeancier",
+   "titre": "Échéancier",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Échéancier",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; chacun pour les dossiers où il a un rôle"
+    }
+   ],
+   "vient_de": [
+    "cabinet/echeancier"
+   ],
+   "description": "Échéances fiscales et juridiques de chaque dossier, leurs états et leur passage dans l'« À faire ».",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Echeancier*",
+    "app/Domain/Production/**/Echeance*",
+    "database/migrations/*_echeances_dossier*.php",
+    "tests/Feature/Production/Echeance*",
+    "tests/Browser/Cabinet/Echeancier*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L66",
+    "L69"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 4,
+   "_ecrans": 7,
+   "_taille_regles": 2746
+  },
+  "cabinet/echanges": {
+   "id": "cabinet/echanges",
+   "titre": "Messagerie",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Messagerie",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; un compte ne lit que les fils des dossiers où il a un rôle"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre ; les échanges « Paie » au gestionnaire de paie et au signataire"
+    }
+   ],
+   "vient_de": [
+    "cabinet/echanges"
+   ],
+   "description": "Échanges entre le cabinet et son client : fils de messages, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances.",
+   "paths": [
+    "app/Domain/Cabinets/**/Echange*",
+    "app/Domain/Cabinets/**/Message*",
+    "app/Domain/Cabinets/**/Demande*",
+    "app/Filament/Cabinet/Pages/Messagerie*",
+    "app/Filament/Cabinet/**/Dossier/Echanges*",
+    "tests/Feature/Cabinets/Echange*",
+    "tests/Browser/Cabinet/Messagerie*",
+    "tests/Browser/Cabinet/Echanges*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L49",
+    "L52",
+    "L56",
+    "L70"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 17,
+   "_ecrans": 32,
+   "_taille_regles": 9567
+  },
+  "cabinet/nouveau-dossier": {
+   "id": "cabinet/nouveau-dossier",
+   "titre": "Nouveau dossier",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet seul"
+    },
+    {
+     "libelle": "Mise en place",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire du cabinet et équipe du dossier pendant sa mise en place, chacun selon son rôle"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Création d'un dossier par son SIREN (la société, la mission, l'équipe, ce que PILIQI paramètre seul), puis la page « Mise en place » qui suit ses étapes, mandats et accès compris.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/NouveauDossier*",
+    "app/Filament/Cabinet/**/Dossier/MiseEnPlace*",
+    "app/Domain/Cabinets/**/CreerUnDossier*",
+    "app/Domain/Production/**/MiseEnPlace*",
+    "tests/Feature/Cabinets/NouveauDossier*",
+    "tests/Browser/Cabinet/NouveauDossier*",
+    "tests/Browser/Cabinet/MiseEnPlace*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L48",
+    "L53"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 2,
+   "_taille_regles": 0
+  },
+  "cabinet/identification-du-client": {
+   "id": "cabinet/identification-du-client",
+   "titre": "Identification du client",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Vérifier l’identité",
+     "sorte": "étape",
+     "comptes": "Signataire du dossier, responsable du dispositif anti-blanchiment et propriétaire du cabinet ; le chef de mission et le collaborateur comptable y déposent sans lire"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Étape 1 de la mise en place : identification du client et de son bénéficiaire effectif, niveau de risque, vigilance anti-blanchiment du dossier, avant d'accepter la mission.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Vigilance*",
+    "app/Domain/Cabinets/**/Vigilance*",
+    "database/migrations/*_vigilances_dossier*.php",
+    "tests/Feature/Cabinets/Vigilance*",
+    "tests/Browser/Cabinet/Vigilance*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L47",
+    "L53"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 2,
+   "_taille_regles": 0
+  },
+  "cabinet/bilan-d-ouverture": {
+   "id": "cabinet/bilan-d-ouverture",
+   "titre": "Bilan d’ouverture",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Préparer le bilan d’ouverture",
+     "sorte": "étape",
+     "comptes": "Équipe du dossier selon son rôle ; validation par le chef de mission ou le signataire"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Étape 3 de la mise en place : bilan d'ouverture du premier exercice tenu dans PILIQI, importé d'un FEC ou d'une balance, ou saisi, contrôlé puis validé.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/BilanDOuverture*",
+    "app/Domain/Production/**/BilanDOuverture*",
+    "tests/Feature/Production/BilanDOuverture*",
+    "tests/Browser/Cabinet/BilanDOuverture*"
+   ],
+   "communs": [
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L53"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 2,
+   "_taille_regles": 0
+  },
+  "cabinet/inviter-le-client": {
+   "id": "cabinet/inviter-le-client",
+   "titre": "Inviter le client",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Inviter le client",
+     "sorte": "étape",
+     "comptes": "Propriétaire du cabinet seul"
+    },
+    {
+     "libelle": "Inviter sur PILIQI",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire du cabinet seul, depuis le dossier d’un client non lié"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Étape 5 de la mise en place : invitation du client sur PILIQI par son SIREN et une adresse e-mail, établissements et activités choisis, ou demande de rattachement d'une société déjà inscrite, dans la limite de 50 par 24 heures.",
+   "paths": [
+    "app/Domain/Cabinets/**/Inviter*",
+    "app/Domain/Cabinets/**/Invitation*",
+    "app/Filament/Cabinet/**/Dossier/Inviter*",
+    "app/Http/Controllers/*InvitationDuCabinet*",
+    "database/migrations/*_invitations_cabinet_table.php",
+    "database/migrations/*_invitations_cabinet_etablissements_table.php",
+    "tests/Feature/Cabinets/Invitation*",
+    "tests/Browser/Cabinet/InviterLeClient*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/isolation-espace-de-la-societe",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L48"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 10,
+   "_ecrans": 3,
+   "_taille_regles": 7080
+  },
+  "cabinet/membres-et-equipes": {
+   "id": "cabinet/membres-et-equipes",
+   "titre": "Membres et équipes",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Membres et équipes",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet (gestes) ; chaque membre en lecture, sans aucun geste"
+    }
+   ],
+   "vient_de": [
+    "cabinet/equipe"
+   ],
+   "description": "Membres du cabinet, leurs comptes, qualités et leur vérification, responsable du dispositif anti-blanchiment, équipes de chaque dossier, suspension, retrait et réintégration.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/MembresEtEquipes*",
+    "app/Filament/Cabinet/Resources/Membre*",
+    "app/Domain/Cabinets/**/Membre*",
+    "app/Domain/Cabinets/**/Qualite*",
+    "app/Domain/Cabinets/**/Equipe*",
+    "app/Policies/EquipeDossierPolicy.php",
+    "database/migrations/*_equipes_dossier_table.php",
+    "tests/Feature/Cabinets/Equipe*",
+    "tests/Browser/Cabinet/MembresEtEquipes*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L47"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 4,
+   "_ecrans": 23,
+   "_taille_regles": 1730
+  },
+  "cabinet/identite-du-cabinet": {
+   "id": "cabinet/identite-du-cabinet",
+   "titre": "Identité du cabinet",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Identité du cabinet",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet (gestes) ; chaque membre en lecture"
+    }
+   ],
+   "vient_de": [
+    "cabinet/identite-du-cabinet"
+   ],
+   "description": "Identité du cabinet et de ses établissements, où il facture ses honoraires avec le moteur de vente de PILIQI.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/IdentiteDuCabinet*",
+    "app/Domain/Cabinets/**/Identite*",
+    "tests/Feature/Cabinets/Identite*",
+    "tests/Browser/Cabinet/IdentiteDuCabinet*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L46"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 6,
+   "_ecrans": 5,
+   "_taille_regles": 1535
+  },
+  "cabinet/verification": {
+   "id": "cabinet/verification",
+   "titre": "Vérification",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Vérification",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet (gestes) ; chaque membre en lecture"
+    }
+   ],
+   "vient_de": [
+    "cabinet/verification-du-cabinet"
+   ],
+   "description": "Vérification du cabinet : code 69.20Y, inscription à l'Ordre et sa revérification, courrier recommandé, dépôt de pièces, suspension, révocation et radiation.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Verification*",
+    "app/Domain/Cabinets/**/Verification*",
+    "app/Integrations/Ordre/**",
+    "database/migrations/*_cabinets_table.php",
+    "app/Policies/CabinetPolicy.php",
+    "tests/Feature/Cabinets/Verification*",
+    "tests/Browser/Cabinet/Verification*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L46"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 14,
+   "_ecrans": 24,
+   "_taille_regles": 5257
+  },
+  "cabinet/honoraires-a-facturer": {
+   "id": "cabinet/honoraires-a-facturer",
+   "titre": "Honoraires à facturer",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Honoraires à facturer",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet pour tout le cabinet ; signataire et chef de mission pour leurs dossiers"
+    }
+   ],
+   "vient_de": [
+    "cabinet/honoraires-et-temps"
+   ],
+   "description": "Honoraires à facturer : préparation des factures d'honoraires de chaque dossier, émises comme toute facture de l'établissement de facturation du cabinet.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/HonorairesAFacturer*",
+    "app/Domain/Production/**/Honoraire*",
+    "tests/Feature/Production/Honoraire*",
+    "tests/Browser/Cabinet/HonorairesAFacturer*"
+   ],
+   "communs": [
+    "commun/calculs",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L69"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 3,
+   "_ecrans": 5,
+   "_taille_regles": 1696
+  },
+  "cabinet/mon-temps": {
+   "id": "cabinet/mon-temps",
+   "titre": "Mon temps",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Mon temps",
+     "sorte": "entrée de menu",
+     "comptes": "Chaque compte du cabinet qui saisit son temps passé, pour ses seuls dossiers"
+    }
+   ],
+   "vient_de": [
+    "cabinet/honoraires-et-temps"
+   ],
+   "description": "Saisie du temps passé par semaine, sa correction et son retrait en ajout seul.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/MonTemps*",
+    "app/Domain/Production/**/Temps*",
+    "database/migrations/*_temps_passes*.php",
+    "tests/Feature/Production/Temps*",
+    "tests/Browser/Cabinet/MonTemps*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L69"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 7,
+   "_taille_regles": 0
+  },
+  "cabinet/journal-d-audit": {
+   "id": "cabinet/journal-d-audit",
+   "titre": "Journal d’audit",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Journal d’audit",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet seul"
+    }
+   ],
+   "vient_de": [
+    "cabinet/journaux-d-audit"
+   ],
+   "description": "Journal d'audit du cabinet entier, actes de l'éditeur compris, lu par le propriétaire.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/JournalDAudit*",
+    "app/Domain/Tenancy/**/JournalDAudit*",
+    "tests/Feature/Cabinets/JournalDAudit*",
+    "tests/Browser/Cabinet/JournalDAudit*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L51"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 1,
+   "_ecrans": 3,
+   "_taille_regles": 341
+  },
+  "cabinet/journal-des-dossiers": {
+   "id": "cabinet/journal-des-dossiers",
+   "titre": "Journal des dossiers",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Journal des dossiers",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; chacun pour les seuls dossiers où il a un rôle (le propriétaire : tous)"
+    }
+   ],
+   "vient_de": [
+    "cabinet/journaux-d-audit"
+   ],
+   "description": "Historique des dossiers où le compte a un rôle, par période et par dossier, 50 lignes par page.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/JournalDesDossiers*",
+    "app/Domain/Cabinets/**/JournalDesDossiers*",
+    "tests/Feature/Cabinets/JournalDesDossiers*",
+    "tests/Browser/Cabinet/JournalDesDossiers*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L51"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 5,
+   "_taille_regles": 0
+  },
+  "cabinet/methodes-du-cabinet": {
+   "id": "cabinet/methodes-du-cabinet",
+   "titre": "Méthodes du cabinet",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Méthodes du cabinet",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet seul pour les gestes"
+    }
+   ],
+   "vient_de": [
+    "cabinet/methodes-du-cabinet"
+   ],
+   "description": "Méthodes du cabinet : plan standard, modèle de la plaquette, modèles d'écritures, règles d'affectation, réglage des cycles de révision et seuils, modèles de lettres de mission.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/MethodesDuCabinet*",
+    "app/Domain/Production/**/Methode*",
+    "app/Domain/Production/**/ModeleDEcriture*",
+    "app/Domain/Production/**/RegleDAffectation*",
+    "app/Domain/Production/**/CycleDeRevision*",
+    "app/Domain/Production/**/PlanStandard*",
+    "tests/Feature/Production/Methode*",
+    "tests/Browser/Cabinet/MethodesDuCabinet*"
+   ],
+   "communs": [
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L47",
+    "L54",
+    "L55",
+    "L57",
+    "L63",
+    "L69"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 4,
+   "_ecrans": 42,
+   "_taille_regles": 938
+  },
+  "cabinet/synthese": {
+   "id": "cabinet/synthese",
+   "titre": "Synthèse",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Synthèse",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    },
+    {
+     "libelle": "Dossiers du menu (numéro et nom de chaque dossier)",
+     "sorte": "sous-menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; chacun voit les dossiers où il a un rôle, qui s’ouvrent sur leur synthèse"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/synthese"
+   ],
+   "description": "Synthèse du dossier : tuiles, graphique, « À faire » de la comptabilité et états du dossier selon sa tenue et son lien.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Synthese*",
+    "app/Domain/Production/**/Synthese*",
+    "tests/Feature/Production/Synthese*",
+    "tests/Browser/Cabinet/Synthese*"
+   ],
+   "communs": [
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L63",
+    "L84"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 1,
+   "_ecrans": 18,
+   "_taille_regles": 207
+  },
+  "cabinet/fiche": {
+   "id": "cabinet/fiche",
+   "titre": "Fiche",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Fiche",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    },
+    {
+     "libelle": "Fiche du dossier",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire du cabinet et équipe du dossier pendant sa mise en place"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire du cabinet seul"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/equipe"
+   ],
+   "description": "Fiche du dossier : identité, fiscalité, mission et équipe, lien avec le client, huit cases et cinq partages, dossier permanent, établissement de facturation et fin du lien.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Fiche*",
+    "app/Domain/Cabinets/**/FicheDuDossier*",
+    "app/Domain/Cabinets/**/MettreFinAuLien*",
+    "tests/Feature/Cabinets/FicheDuDossier*",
+    "tests/Browser/Cabinet/Fiche*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/isolation-espace-de-la-societe",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L48",
+    "L49",
+    "L53",
+    "L70"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 17,
+   "_taille_regles": 0
+  },
+  "cabinet/foyer-fiscal": {
+   "id": "cabinet/foyer-fiscal",
+   "titre": "Foyer fiscal",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Foyer fiscal",
+     "sorte": "page hors menu",
+     "comptes": "Équipe du dossier du foyer fiscal et propriétaire du cabinet"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier du foyer fiscal"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier du foyer fiscal"
+    },
+    {
+     "libelle": "Notes",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier du foyer fiscal"
+    },
+    {
+     "libelle": "Échéances",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier du foyer fiscal"
+    },
+    {
+     "libelle": "Équipe",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire du cabinet"
+    }
+   ],
+   "vient_de": [
+    "cabinet/conseil-et-is",
+    "cabinet/dossiers"
+   ],
+   "description": "Dossier du foyer fiscal d'un dirigeant, tenu à part des dossiers par SIREN : pièces, notes et échéances, sans rien lire de la société.",
+   "paths": [
+    "app/Domain/Conseil/**/FoyerFiscal*",
+    "app/Filament/Cabinet/**/FoyerFiscal*",
+    "tests/Feature/Conseil/FoyerFiscal*",
+    "tests/Browser/Cabinet/FoyerFiscal*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L74"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 2,
+   "_ecrans": 12,
+   "_taille_regles": 1026
+  },
+  "cabinet/pieces": {
+   "id": "cabinet/pieces",
+   "titre": "Pièces",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Pièces",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    }
+   ],
+   "vient_de": [
+    "cabinet/suivi-des-pieces"
+   ],
+   "description": "Pièces du dossier : collecte, propositions d'écriture de la « Tenue par mon cabinet », factures reçues d'autres plateformes pour un dossier non lié.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Pieces*",
+    "app/Domain/Production/**/Piece*",
+    "app/Domain/Production/**/Proposition*",
+    "tests/Feature/Production/Piece*",
+    "tests/Browser/Cabinet/Pieces*"
+   ],
+   "communs": [
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L49",
+    "L56"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 2,
+   "_ecrans": 13,
+   "_taille_regles": 288
+  },
+  "cabinet/ventes-et-achats": {
+   "id": "cabinet/ventes-et-achats",
+   "titre": "Ventes et achats",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre, selon les huit cases que coche le client"
+    }
+   ],
+   "vient_de": [
+    "cabinet/ventes-et-achats"
+   ],
+   "description": "Ventes et achats du client lié, en lecture : journaux, mois par mois, suivi des pièces, questions au client et export CSV, selon les huit cases.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/VentesEtAchats*",
+    "app/Domain/Cabinets/**/SuiviDesPieces*",
+    "app/Domain/Cabinets/**/QuestionPiece*",
+    "database/migrations/*_suivis_pieces_cabinet_table.php",
+    "database/migrations/*_questions_pieces_table.php",
+    "tests/Feature/Cabinets/VentesEtAchats*",
+    "tests/Browser/Cabinet/VentesEtAchats*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/isolation-espace-de-la-societe",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L49",
+    "L56"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 21,
+   "_ecrans": 44,
+   "_taille_regles": 12379
+  },
+  "cabinet/recettes-et-depenses": {
+   "id": "cabinet/recettes-et-depenses",
+   "titre": "Recettes et dépenses",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe d’un dossier au régime de la déclaration contrôlée"
+    }
+   ],
+   "vient_de": [
+    "cabinet/banque",
+    "cabinet/ventes-et-achats"
+   ],
+   "description": "Livre des recettes et dépenses d'un dossier BNC au régime de la déclaration contrôlée, outil du cabinet.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/RecettesEtDepenses*",
+    "app/Domain/Production/**/RecetteDepense*",
+    "tests/Feature/Production/RecettesEtDepenses*",
+    "tests/Browser/Cabinet/RecettesEtDepenses*"
+   ],
+   "communs": [
+    "commun/calculs",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L76"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 1,
+   "_ecrans": 1,
+   "_taille_regles": 721
+  },
+  "cabinet/declaration": {
+   "id": "cabinet/declaration",
+   "titre": "Déclaration",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Déclaration",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe d’un dossier au régime de la déclaration contrôlée (la maquette dit « Déclaration 2035 »)"
+    }
+   ],
+   "vient_de": [
+    "cabinet/conseil-et-is"
+   ],
+   "description": "Déclaration 2035 d'un dossier BNC : préparation, dépôt noté et livrables d'un client non lié.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Declaration*",
+    "app/Domain/Production/**/Declaration2035*",
+    "tests/Feature/Production/Declaration2035*",
+    "tests/Browser/Cabinet/Declaration*"
+   ],
+   "communs": [
+    "commun/calculs",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L66",
+    "L76"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 5,
+   "_taille_regles": 0
+  },
+  "cabinet/banque": {
+   "id": "cabinet/banque",
+   "titre": "Banque",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre ; en « Tenue dans PILIQI », la banque de la société sous le partage « banque en lecture seule »"
+    }
+   ],
+   "vient_de": [
+    "cabinet/banque"
+   ],
+   "description": "Banque du dossier : relevés, opérations à affecter, règles d'affectation du dossier et rapprochement.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Banque*",
+    "app/Domain/Production/**/Banque*",
+    "app/Domain/Production/**/Rapprochement*",
+    "tests/Feature/Production/Banque*",
+    "tests/Browser/Cabinet/Banque*"
+   ],
+   "communs": [
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L57"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 25,
+   "_taille_regles": 0
+  },
+  "cabinet/ecritures": {
+   "id": "cabinet/ecritures",
+   "titre": "Écritures",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Écritures",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    }
+   ],
+   "vient_de": [
+    "cabinet/cloture",
+    "cabinet/ecritures-et-comptes"
+   ],
+   "description": "Écritures du dossier : brouillards, saisie, écriture depuis un modèle, écriture de paie, mois figés, extournes et remise du FEC.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Ecritures*",
+    "app/Domain/Comptabilite/**/Ecriture*",
+    "app/Domain/Production/**/Fec*",
+    "tests/Feature/Production/Ecriture*",
+    "tests/Browser/Cabinet/Ecritures*"
+   ],
+   "communs": [
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L53",
+    "L55",
+    "L65"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 0,
+   "_ecrans": 32,
+   "_taille_regles": 0
+  },
+  "cabinet/comptes": {
+   "id": "cabinet/comptes",
+   "titre": "Comptes",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Comptes",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    }
+   ],
+   "vient_de": [
+    "cabinet/ecritures-et-comptes"
+   ],
+   "description": "Comptes du dossier tenu par le cabinet : grand livre, balance, clients et fournisseurs, lettrage, balance âgée et éditions.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Comptes*",
+    "app/Domain/Comptabilite/**/GrandLivre*",
+    "app/Domain/Comptabilite/**/Balance*",
+    "app/Domain/Comptabilite/**/Lettrage*",
+    "app/Domain/Production/**/Edition*",
+    "tests/Feature/Production/Comptes*",
+    "tests/Browser/Cabinet/Comptes*"
+   ],
+   "communs": [
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L54",
+    "L58",
+    "L59"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 2,
+   "_ecrans": 20,
+   "_taille_regles": 665
+  },
+  "cabinet/controles": {
+   "id": "cabinet/controles",
+   "titre": "Contrôles",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Contrôles",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre ; visas selon le niveau de chaque rôle"
+    }
+   ],
+   "vient_de": [
+    "cabinet/cloture",
+    "cabinet/controles-et-revision"
+   ],
+   "description": "Contrôles et révision du dossier : seuil de signification, feuilles maîtresses, visas, et étapes de la clôture de l'exercice.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Controles*",
+    "app/Domain/Production/**/Revision*",
+    "app/Domain/Production/**/FeuilleMaitresse*",
+    "app/Domain/Production/**/Cloture*",
+    "tests/Feature/Production/Revision*",
+    "tests/Feature/Production/Cloture*",
+    "tests/Browser/Cabinet/Controles*"
+   ],
+   "communs": [
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L62",
+    "L63",
+    "L64"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 18,
+   "_ecrans": 53,
+   "_taille_regles": 6399
+  },
+  "cabinet/paie-et-dsn": {
+   "id": "cabinet/paie-et-dsn",
+   "titre": "Paie et DSN",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "onglet du dossier",
+     "comptes": "Gestionnaire de paie et signataire du dossier dont la lettre de mission prévoit la paie"
+    }
+   ],
+   "vient_de": [
+    "cabinet/paie-et-dsn"
+   ],
+   "description": "Paie et DSN du dossier : journaux de paie déposés, écriture de paie, DSN à déposer et dépôts notés.",
+   "paths": [
+    "app/Domain/Paie/**",
+    "app/Filament/Cabinet/**/Dossier/PaieEtDsn*",
+    "tests/Feature/Paie/**",
+    "tests/Browser/Cabinet/PaieEtDsn*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L71"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 16,
+   "_ecrans": 25,
+   "_taille_regles": 5614
+  },
+  "cabinet/conseil-et-is": {
+   "id": "cabinet/conseil-et-is",
+   "titre": "Conseil et IS",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier dont la lettre de mission prévoit le conseil ; remise par le chef de mission ou le signataire"
+    }
+   ],
+   "vient_de": [
+    "cabinet/conseil-et-is"
+   ],
+   "description": "Estimation de l'impôt sur les sociétés et de ses acomptes, liasse et dépôt noté, livrables de fin d'exercice (plaquette, attestation), notes de conseil.",
+   "paths": [
+    "app/Domain/Conseil/**",
+    "app/Filament/Cabinet/**/Dossier/ConseilEtIs*",
+    "app/Domain/Production/**/Liasse*",
+    "app/Domain/Production/**/Livrable*",
+    "tests/Feature/Conseil/**",
+    "tests/Browser/Cabinet/ConseilEtIs*"
+   ],
+   "communs": [
+    "commun/calculs",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L66",
+    "L67",
+    "L73",
+    "L75",
+    "L77"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 4,
+   "_ecrans": 19,
+   "_taille_regles": 3470
+  },
+  "cabinet/mission": {
+   "id": "cabinet/mission",
+   "titre": "Mission",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Mission",
+     "sorte": "onglet du dossier",
+     "comptes": "Signataire et chef de mission (lettre, temps et rentabilité) ; chaque membre pour son temps"
+    },
+    {
+     "libelle": "Lettre de mission",
+     "sorte": "onglet du dossier",
+     "comptes": "Chef de mission et signataire du dossier pendant sa mise en place"
+    }
+   ],
+   "vient_de": [
+    "cabinet/mission"
+   ],
+   "description": "Mission du dossier : lettre de mission et ses versions, signature, dépôt hors de PILIQI, missions qui ouvrent les onglets, temps passé et budget.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Mission*",
+    "app/Domain/Production/**/LettreDeMission*",
+    "app/Domain/Production/**/Mission*",
+    "tests/Feature/Production/LettreDeMission*",
+    "tests/Browser/Cabinet/Mission*"
+   ],
+   "communs": [
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L47",
+    "L69"
+   ],
+   "_groupe": "cabinet",
+   "_lignes": 3,
+   "_ecrans": 17,
+   "_taille_regles": 2370
+  },
+  "commun/equipe-du-cabinet": {
+   "id": "commun/equipe-du-cabinet",
+   "titre": "Équipe du cabinet : comptes des membres, double authentification, qualités et leur vérification, responsable du dispositif anti-blanchiment, rôles d'un dossier, signataire valable, dossier sans signataire, ce que chaque rôle ouvre, vigilance d'un dossier, méthodes réglées par le propriétaire, Journal des dossiers, retrait d'un membre et transmission de la propriété (equipe-du-cabinet.md:15 et toutes ses sous-puces)",
+   "espace": "commun",
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/equipe",
+    "cabinet/methodes-du-cabinet"
+   ],
+   "paths": [
+    "app/Domain/Cabinets/**",
+    "app/Domain/Authorization/**",
+    "app/Filament/Cabinet/**",
+    "app/Policies/*Dossier*Policy.php",
+    "tests/Feature/Cabinets/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "_groupe": "cabinet",
+   "_commun": true,
+   "_lignes": 44,
+   "_ecrans": 0,
+   "_taille_regles": 16032
+  },
+  "commun/dossiers-du-cabinet": {
+   "id": "commun/dossiers-du-cabinet",
+   "titre": "Dossiers du cabinet : création par SIREN, états d'un dossier, établissement de facturation, lettre de mission d'un dossier, uuid, fin du lien, sous-traitance, conservation, production du cabinet et vue miroir (equipe-du-cabinet.md:59 et ses sous-puces, cabinet-hors-des-etablissements.md:39-40)",
+   "espace": "commun",
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/mission"
+   ],
+   "paths": [
+    "app/Domain/Cabinets/**",
+    "app/Domain/Production/**",
+    "app/Filament/Cabinet/**",
+    "database/migrations/*_dossiers_cabinet_table.php",
+    "tests/Feature/Cabinets/**",
+    "tests/Feature/Production/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "_groupe": "cabinet",
+   "_commun": true,
+   "_lignes": 21,
+   "_ecrans": 0,
+   "_taille_regles": 9150
+  },
+  "commun/methodes-du-cabinet": {
+   "id": "commun/methodes-du-cabinet",
+   "titre": "Méthodes du cabinet : règles communes (propriétaire seul, versions datées en ajout seul, rien d'enregistré ne change), modèles d'écritures, règles d'affectation du cabinet et du dossier, réglage des cycles de révision et seuils, modèles de lettres de mission et préparation d'une lettre (methodes-du-cabinet.md:15-37 et 56-61) ; réglées sur la page « Méthodes du cabinet », appliquées dans « Banque », « Écritures », « Contrôles » et « Mission »",
+   "espace": "commun",
+   "vient_de": [
+    "cabinet/methodes-du-cabinet",
+    "cabinet/mission"
+   ],
+   "paths": [
+    "app/Domain/Production/**",
+    "app/Filament/Cabinet/Pages/MethodesDuCabinet*",
+    "app/Filament/Cabinet/**/Dossier/**",
+    "tests/Feature/Production/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "_groupe": "cabinet",
+   "_commun": true,
+   "_lignes": 29,
+   "_ecrans": 0,
+   "_taille_regles": 12184
+  },
+  "commun/comptabilite-du-dossier": {
+   "id": "commun/comptabilite-du-dossier",
+   "titre": "Comptabilité d'un dossier du cabinet : tenue, même code que la société, plan standard, mois figés, compte auxiliaire, conservation, « Tenue par mon cabinet », FEC d'un dossier et livrables de fin d'exercice (production-comptable-du-cabinet.md:15-26 et 35-39, cabinet-hors-des-etablissements.md:42)",
+   "espace": "commun",
+   "vient_de": [
+    "cabinet/cloture",
+    "cabinet/ecritures-et-comptes",
+    "cabinet/suivi-des-pieces"
+   ],
+   "paths": [
+    "app/Domain/Comptabilite/**",
+    "app/Domain/Production/**",
+    "app/Filament/Cabinet/**/Dossier/**",
+    "tests/Feature/Production/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "_groupe": "cabinet",
+   "_commun": true,
+   "_lignes": 18,
+   "_ecrans": 0,
+   "_taille_regles": 7636
+  }
+ },
+ "autres_espaces": {
+  "cabinet": [
+   {
+    "bouton": "Charges (onglet du dossier, espace du cabinet)",
+    "partie": "societe/charges",
+    "raison": "L'onglet « Charges » du dossier est la même page que « Charges » de l'espace de la société, sur ses données (charges-et-tva.md) ; ses 24 écrans du cabinet y sont réaffectés."
+   },
+   {
+    "bouton": "TVA (onglet du dossier, espace du cabinet)",
+    "partie": "societe/tva",
+    "raison": "La page « TVA » et la CA3 que prépare le cabinet lié vivent dans la société (declaration-de-tva.md, « Page « TVA » », « Déclaration de TVA (CA3) ») ; ses 26 écrans du cabinet y sont réaffectés, dossier non lié compris (CA3 notée)."
+   },
+   {
+    "bouton": "Comptabilité (onglet du dossier en « Tenue dans PILIQI », espace du cabinet), et ses sous-onglets",
+    "partie": "societe/ecritures",
+    "raison": "En « Tenue dans PILIQI », le cabinet tient la comptabilité de la société dans son grand livre (cabinet-hors-des-etablissements.md:40, :44) : l'onglet « Comptabilité » remplace « Écritures » et « Comptes » et ouvre les pages de la société, « Écritures » d'abord, puis Grand livre, Balance, Lettrage, Immobilisations, Travaux d'inventaire, Clôture, Comptes annuels et liasse, Fichier des écritures, chacune partie de la société du même nom. Ses 13 écrans du cabinet (sous-onglet « Écritures » actif, et les états lien insuffisant, lien terminé, double authentification, exercice clos) vont à societe/ecritures, qui décrit la vue du cabinet et ses droits."
+   },
+   {
+    "bouton": "Télécharger les documents (menu de l’espace du cabinet)",
+    "partie": "etablissement/telecharger-les-documents",
+    "raison": "Même préparation du téléchargement des documents par période ; dans le cabinet, la page ne montre que les dossiers où les rôles du compte l'ouvrent et les clients qui l'accordent (equipe-du-cabinet.md:43, ecrans.md)."
+   },
+   {
+    "bouton": "Données personnelles (menu de l’espace du cabinet)",
+    "partie": "societe/donnees-personnelles",
+    "raison": "Les données personnelles du cabinet sont celles de sa société ; la page se montre dans l'espace du cabinet à son propriétaire (tableau-de-bord.md:91)."
+   },
+   {
+    "bouton": "Abonnement (menu de l’espace du cabinet)",
+    "partie": "societe/abonnement",
+    "raison": "L'abonnement d'un cabinet suit sa formule comme celui de toute société (cabinets.md:97) ; la page se montre dans l'espace du cabinet à son propriétaire."
+   },
+   {
+    "bouton": "Assistance de PILIQI (menu de l’espace du cabinet)",
+    "partie": "societe/assistance",
+    "raison": "Même page d'assistance que celle de la société (N25.2, N25.19), au propriétaire du cabinet."
+   },
+   {
+    "bouton": "Veille et mises à jour (menu de l’espace du cabinet, et le lien « Règles fiscales 2027.4 » au pied du menu)",
+    "partie": "commun/versions-des-regles-fiscales",
+    "raison": "Ses écrans (E3.4, F3.10 à F3.13, N3.9) et ses règles sont rangés avec les versions des règles fiscales, communes à tous les espaces."
+   },
+   {
+    "bouton": "Ouvrir l’administration de la société (bloc « Votre société » de l’accueil)",
+    "partie": "societe/tableau-de-bord",
+    "raison": "Mène à l'espace de la société du cabinet, dans le même onglet (tableau-de-bord.md:90)."
+   }
+  ]
+ },
+ "remarques": {
+  "cabinet": [
+   "Une partie par bouton : chaque entrée du menu de l'espace du cabinet et chaque onglet du dossier ; deux boutons qui ouvrent les mêmes données forment une partie (« Messagerie » et l'onglet « Échanges » ; le menu « Juridique » et l'onglet « Juridique » ; « Nouveau dossier » et la page « Mise en place » ; « Fiche » et « Fiche du dossier » ; « Mission » et « Lettre de mission »). Les étapes de la mise en place qui ouvrent des données à elles sont des parties : « Vérifier l’identité » (cabinet/identification-du-client), « Préparer le bilan d’ouverture » (cabinet/bilan-d-ouverture), « Inviter le client » (cabinet/inviter-le-client) ; l'étape « Lettre de mission » ouvre cabinet/mission ; « Mandats et accès » se coche sur la page « Mise en place » ; l'étape « Banque » n'a pas de bouton.",
+   "Charges et TVA : l'ancienne partie cabinet/charges-et-tva (50 écrans, aucune règle) n'a aucune suite dans l'espace du cabinet ; ses 50 écrans sont réaffectés un à un dans « ecrans » à societe/charges (24) et societe/tva (26). Le groupe de la société peut ajouter cabinet/charges-et-tva à leur vient_de ; sinon la porte signalera « ancienne partie sans suite », sans écran perdu.",
+   "Sous-puces : chaque sous-puce de niveau 4 ou plus suit sa ligne mère. Les blocs entiers du cabinet restent ensemble : equipe-du-cabinet.md:15-58 (commun/equipe-du-cabinet), :59-77 (commun/dossiers-du-cabinet), methodes-du-cabinet.md:15-37 et :56-61 (commun/methodes-du-cabinet), :38-55 (cabinet/controles), production-comptable-du-cabinet.md:15-22 et :23-25 (commun/comptabilite-du-dossier), echanges-cabinet-client.md:15-29 (cabinet/echanges), missions-du-cabinet.md:15-17, :43-45, :46-47.",
+   "Chapeaux partagés avec d'autres groupes : cabinets.md:18 (ses sous-puces vont au cabinet, à societe/mon-cabinet, societe/expert-comptable-declare, societe/abonnement et commun/ecrans-et-gestes) et cabinet-hors-des-etablissements.md:15 (ses sous-puces vont au cabinet et à la société) gardent le partage de l'étude, bouton par bouton : un seul groupe ne peut pas les réunir sans prendre les lignes d'un autre. De même missions-du-cabinet.md:24 et :33 (société) sous :19 et :32 (cabinet), et les lignes du cabinet sous une mère d'un autre groupe : emails-audit-fichiers.md:34 et :44, facture-electronique.md:28, tableau-de-bord.md:50-51. La porte les signale ; voir « doutes ».",
+   "Invitations : l'envoi (« Inviter le client », étape de la mise en place, ou « Inviter sur PILIQI » du dossier d'un client non lié), ses tables (invitations_cabinet, invitations_cabinet_etablissements) et ses règles (cabinets.md:44, :47-54, :96) vont à cabinet/inviter-le-client ; la liste des invitations envoyées, leur expiration et leur retrait (cabinets.md:43, :45-46) restent à cabinet/dossiers, qui les lit.",
+   "Fin du lien : le bouton « Mettre fin au lien » est sur l'onglet « Fiche » ; la fenêtre et les pages du dossier au lien terminé vont à cabinet/fiche. Ses règles sont du côté de la société (cabinets.md:68-72) et dans commun/dossiers-du-cabinet (equipe-du-cabinet.md:72).",
+   "Clôture : l'ancienne partie cabinet/cloture se partage par l'onglet actif de chaque écran : étapes de la clôture et visa du niveau 3 à cabinet/controles, remise du FEC à cabinet/ecritures, pages de l'onglet « Comptabilité » (Tenue dans PILIQI) à societe/ecritures ; ses règles (FEC d'un dossier, livrables) vont à commun/comptabilite-du-dossier, lues aussi par cabinet/conseil-et-is et cabinet/declaration.",
+   "« Stock et occasions » : onglet retiré du dossier (R14.3-stock-et-occasions-retire, qui reste à cabinet/ventes-et-achats) ; aucune partie. Des barres de la maquette le montrent encore (14 + 12 + 2 + 1 + 1 pages).",
+   "La barre « mir » (le dossier vu par le cabinet, côté société) et le sous-menu « Cabinet comptable » de la société sont de l'espace de la société.",
+   "missions-du-cabinet.md:15 (ligne changée) reste à cabinet/mission, réaffectée explicitement puisque l'ancienne partie cabinet/mission est coupée ; elle règle la barre d'onglets de chaque dossier selon ses missions.",
+   "Écrans du cabinet qui montrent une page de la société (N24.2 moyen de paiement, N25.20 opposition) restent à cabinet/accueil, d'où l'« À faire » les ouvre.",
+   "Banque : l'onglet reste au cabinet (relevés importés, règles du dossier, rapprochement, L57) ; son état « Tenue dans PILIQI » (R16.4-banque-tenue-dans-piliqi) montre la banque de la société sous le partage « banque en lecture seule » et reste ici comme état de l'onglet.",
+   "Les identifiants societe/charges, societe/tva, societe/ecritures, societe/donnees-personnelles, societe/abonnement, societe/assistance, societe/tableau-de-bord et etablissement/telecharger-les-documents sont pris du libellé de leur bouton ; ils doivent être ceux des groupes de la société et de l'établissement."
+  ]
+ }
+}

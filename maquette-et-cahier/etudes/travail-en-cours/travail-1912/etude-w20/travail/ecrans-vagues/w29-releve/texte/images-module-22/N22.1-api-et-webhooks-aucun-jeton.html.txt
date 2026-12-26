@@ -1,0 +1,42 @@
+API et webhooks : aucun jeton
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.1 · la page « API et webhooks » de l'espace de la société quand aucun jeton ni aucune adresse n'existe : l'état vide.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · page « API et webhooks » au menu de l'espace de la société : en-tête et lien « Documentation de l'API » (api-et-webhooks.md l. 55).
+Ajout · onglets « Jetons », « Webhooks » et « Conditions d'utilisation » (api-et-webhooks.md l. 21 ; api-et-webhooks.md l. 45 ; api-et-webhooks.md l. 54).
+Ajout · rappel de la caisse en bas de l'onglet « Jetons » : « La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat. » (api-et-webhooks.md l. 34 et l. 35).
+Ajout · état vide : « Aucun jeton ni webhook. » et le texte de l'en-tête, avec « Créer un jeton » ; « Révoquer tous les jetons » ne se montre pas sans jeton (api-et-webhooks.md l. 21).
+D1 · un jeton agit au nom du compte qui le crée, dans une seule portée, avec les seules cases qu'il coche parmi les droits de ce compte, relus à chaque appel (api-et-webhooks.md l. 21).
+D2 · la caisse ne passe pas par l'API : ni ticket, ni espèces, ni clôture ; l'outil qui enregistre lui-même des paiements de particuliers a sa propre attestation (api-et-webhooks.md l. 32 ; api-et-webhooks.md l. 34).
+Q22.2, recommandation appliquée (a) · le propriétaire crée un jeton ; l'administrateur dans sa portée aussi.
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+API et webhooks
+Un jeton permet à un outil (site de vente, logiciel de gestion) de lire ou d'écrire dans PILIQI à votre nom. Un webhook prévient cet outil quand un document change.
+Documentation de l'API Créer un jeton
+Jetons
+Webhooks
+Conditions d'utilisation
+Aucun jeton ni webhook. Un jeton permet à un outil (site de vente, logiciel de gestion) de lire ou d'écrire dans PILIQI à votre nom.
+La caisse ne passe pas par l'API. Un logiciel qui enregistre lui-même les paiements de vos clients particuliers doit avoir sa propre attestation ou son certificat.
+i
+PILIQI ne couvre que ce qui est enregistré dans PILIQI et n'écrit jamais qu'un outil est « dispensé » ni « conforme » (BOI-TVA-DECLA-30-10-30, § 40 et 280).

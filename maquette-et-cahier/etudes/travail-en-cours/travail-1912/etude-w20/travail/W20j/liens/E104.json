@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N24.1-retrait-invitation-envoyee-cabinet-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.1-retrait-invitation-envoyee-cabinet-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.1-retrait-invitation-envoyee-cabinet-confirmation",
+  "libelle": "Retirer l’invitation",
+  "cible": "24:N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres"
+ }
+]

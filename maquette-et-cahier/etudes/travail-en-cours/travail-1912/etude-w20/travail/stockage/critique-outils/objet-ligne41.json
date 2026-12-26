@@ -1,0 +1,6 @@
+{
+ "fichier": "conservation-et-effacements.md",
+ "ligne": 41,
+ "ancien": "      - un fichier reçu refusé, aussitôt, seule sa trace restant au journal d'audit, sans son contenu ; la ligne d'un envoi de fichier, accepté ou refusé, après 30 jours (décision de Claude) ;",
+ "nouveau": "      - un fichier reçu refusé, aussitôt, seule sa trace restant au journal d'audit, sans son contenu ; la ligne d'un envoi de fichier, accepté ou refusé, après 30 jours, avec le fichier accepté qui n'a rejoint aucune pièce, resté jusque-là dans le compartiment sans verrou (voir « Sécurité du code »), sa place rendue (voir « E-mails, journal d'audit, téléchargements, fichiers reçus », « Place des documents déposés ») (décision de Claude ; fichier jamais joint : décision de Claude, option recommandée) ;"
+}

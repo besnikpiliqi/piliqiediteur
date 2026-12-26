@@ -1,0 +1,48 @@
+Nouveau courrier recommandé · diffusion partielle
+Annotation de maquette · ne se code pas
+Ajout · Nouvel état : le destinataire se limite à son nom et à sa commune.
+Q11 , choix par défaut a : pour une unité en diffusion partielle, V5 ne montre que le nom du destinataire et sa commune (E18).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NP N. Perret Propriétaire · EI Nadia Perret
+NP EI NADIA PERRET SIREN 005 739 255
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Vérification de la société
+Nadia Perret · SIREN 005 739 255
+Expire le 05/12/2027
+Le code de votre courrier expire dans 2 jours
+Sans code le 05/12/2027, l'inscription est close et le SIREN libéré. Demandez un nouveau courrier maintenant si le premier n'est pas arrivé.
+Où en est votre courrier
+Inscription confirmée 05/11/2027
+Courrier recommandé envoyé 05/11/2027
+Code non saisi Il vaut jusqu'au 05/12/2027, dans 2 jours
+Saisie du code Elle valide la société
+Saisir le code
+Code du courrier (XXXX-XXXX-XXXX)
+[CHAMP ]
+Le code est à usage unique. Il vaut 30 jours.
+Valider
+Le courrier n'arrive pas ?
+Un nouveau courrier recommandé Possible Un seul peut être demandé, au plus tôt 15 jours après le premier : le premier code ne vaut plus.
+Demander un nouveau courrier
+Des pièces pour l'éditeur Après le nouveau courrier L'éditeur traite votre cas à la main, sur pièces ; elles sont effacées dès sa décision.
+Déposer des pièces pour l'éditeur
+Demander un nouveau courrier
+Nadia Perret · SIREN 005 739 255
+Un nouveau courrier recommandé, avec un nouveau code, partira au représentant légal de votre entreprise, à l'adresse officielle de son siège ; le code du premier courrier ne vaudra plus. Un seul nouveau courrier peut être demandé.
+Destinataire du courrier
+Nadia Perret Rennes
+Ce SIREN est en diffusion partielle : seuls le nom et la commune s'affichent, jamais la voie. Remise contre signature au destinataire en personne.
+Annuler Envoyer un nouveau courrier

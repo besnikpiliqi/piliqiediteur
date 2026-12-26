@@ -1,0 +1,728 @@
+<main class="main" id="main">
+<div class="page-m1">
+<nav class="petit13" aria-label="Fil d’Ariane">
+<a class="lien-discret" href="#">Dossiers</a> › Dossier 0633</nav>
+<section class="carte">
+<div class="fiche13">
+<span class="avatar avatar--grand" style="background:var(--m1-accent-fond)">0633</span>
+<div class="fiche13__noms">
+<h2>SAS Lebrun Mobile</h2>
+<div class="fiche13__ligne">
+<span>Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés</span>
+</div>
+</div>
+<span class="pile13">
+<span class="av13 av13--sig" title="Claire D.">CD</span>
+<span class="av13 av13--chef" title="Paul R.">PR</span>
+<span class="av13" title="Inès B.">IB</span>
+<span class="av13" title="Marc L.">ML</span>
+</span>
+</div>
+</section>
+<div>
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Espace relié depuis le 10/01/2027</span>
+</div>
+<div class="bloc-onglets13">
+<div class="filtres">
+<button class="filtre">Synthèse</button>
+<button class="filtre">Fiche</button>
+<button class="filtre">Pièces</button>
+<button class="filtre">Ventes et achats</button>
+<button class="filtre filtre--actif">Charges</button>
+<button class="filtre">Banque</button>
+<button class="filtre">Écritures</button>
+<button class="filtre">Comptes</button>
+<button class="filtre">TVA</button>
+<button class="filtre">Contrôles</button>
+<button class="filtre">Conseil et IS</button>
+<button class="filtre">Mission</button>
+<button class="filtre">Échanges</button>
+</div>
+</div>
+<p class="roles-ici13">
+<span>Votre rôle dans ce dossier :</span>
+<span class="role13 role13--compta">Collaboratrice comptable</span>
+<span>marque les pièces, valide les charges</span>
+</p>
+<div class="chiffres">
+<div class="chiffre">
+<span class="chiffre__icone chiffre__icone--ok">
+<svg/>
+</span>
+<div class="chiffre__texte">
+<span class="chiffre__libelle">Charges validées en 2027</span>
+<span class="chiffre__valeur">51 699,40 €</span>
+<span class="chiffre__detail">116 charges validées, hors taxes</span>
+</div>
+</div>
+<div class="chiffre">
+<span class="chiffre__icone">
+<svg/>
+</span>
+<div class="chiffre__texte">
+<span class="chiffre__libelle">TVA récupérée</span>
+<span class="chiffre__valeur">9 500,43 €</span>
+<span class="chiffre__detail">sur les charges validées</span>
+</div>
+</div>
+<div class="chiffre">
+<span class="chiffre__icone chiffre__icone--att">
+<svg/>
+</span>
+<div class="chiffre__texte">
+<span class="chiffre__libelle">À valider</span>
+<span class="chiffre__valeur">2</span>
+<span class="chiffre__detail">déposées, à valider par le cabinet</span>
+</div>
+</div>
+<div class="chiffre">
+<span class="chiffre__icone">
+<svg/>
+</span>
+<div class="chiffre__texte">
+<span class="chiffre__libelle">Renvoyées à la société</span>
+<span class="chiffre__valeur">0</span>
+<span class="chiffre__detail">aucune</span>
+</div>
+</div>
+</div>
+<div class="barre-outils" style="flex-wrap:wrap;gap:10px">
+<span class="select13">
+<span>Année 2027</span>
+<svg/>
+</span>
+<span class="select13">
+<span>Toute la société et tous les établissements</span>
+<svg/>
+</span>
+<div class="chips14">
+<span class="on">Toutes les charges</span>
+<span>À valider<small>2</small>
+</span>
+<span>Renvoyées au client<small>0</small>
+</span>
+</div>
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Télécharger</a>
+<a class="bouton bouton--principal" href="#">
+<svg/>Ajouter une charge</a>
+</div>
+</div>
+<section class="carte">
+<div class="carte__tete">
+<h2 class="carte__titre">
+<svg/>Ce qui est déjà saisi<details class="bulle-i bulle-i--vers-la-gauche">
+<summary class="bulle-i__bouton" aria-label="Explication : le tableau des charges">i</summary>
+<div class="bulle-i__texte" role="note">
+<p>Une case par charge du mois : verte quand elle est validée, orange quand elle attend, vide quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée. Un clic ouvre ses charges.</p>
+</div>
+</details>
+</h2>
+</div>
+<div class="gc14">
+<div class="gc14__l gc14__l--t">
+<b>
+</b>
+<span>
+<span class="m4">Janv</span>
+<span class="m1">J</span>
+</span>
+<span>
+<span class="m4">Févr</span>
+<span class="m1">F</span>
+</span>
+<span>
+<span class="m4">Mars</span>
+<span class="m1">M</span>
+</span>
+<span>
+<span class="m4">Avr</span>
+<span class="m1">A</span>
+</span>
+<span>
+<span class="m4">Mai</span>
+<span class="m1">M</span>
+</span>
+<span>
+<span class="m4">Juin</span>
+<span class="m1">J</span>
+</span>
+<span>
+<span class="m4">Juil</span>
+<span class="m1">J</span>
+</span>
+<span>
+<span class="m4">Août</span>
+<span class="m1">A</span>
+</span>
+<span>
+<span class="m4">Sept</span>
+<span class="m1">S</span>
+</span>
+<span>
+<span class="m4">Oct</span>
+<span class="m1">O</span>
+</span>
+<span>
+<span class="m4">Nov</span>
+<span class="m1">N</span>
+</span>
+<span>
+<span class="m4">Déc</span>
+<span class="m1">D</span>
+</span>
+</div>
+<div class="gc14__l">
+<b>Loyer</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Électricité</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Téléphone et internet</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Assurances</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Honoraires</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Fournitures</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Frais bancaires</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Publicité</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Transport de marchandises</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--att">!</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Abonnements et logiciels</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__l">
+<b>Autres</b>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--ok">✓</span>
+<span class="gc14__c gc14__c--att">!</span>
+<span class="gc14__c">·</span>
+</div>
+<div class="gc14__leg">
+<span>
+<span class="gc14__c gc14__c--sans">◦</span>Pièce sans chiffres</span>
+<span>
+<span class="gc14__c gc14__c--att">!</span>À valider</span>
+<span>
+<span class="gc14__c gc14__c--ok">✓</span>Validée</span>
+<span>
+<span class="gc14__c gc14__c--ren">↩</span>Renvoyée au client</span>
+<span>
+<span class="gc14__c">·</span>Rien de saisi</span>
+</div>
+</div>
+</section>
+<section class="carte">
+<div class="carte__tete">
+<h2 class="carte__titre">
+<svg/>Charges de novembre 2027</h2>
+</div>
+<div class="tab13 tab14" style="--cols:150px minmax(0,1.1fr) minmax(0,1.5fr) minmax(0,.7fr) minmax(0,.7fr) minmax(250px,1.6fr)" role="table">
+<div class="tab13__tete" role="row">
+<span role="columnheader">État</span>
+<span role="columnheader">Type et date</span>
+<span role="columnheader">Fournisseur et n°</span>
+<span role="columnheader" class="r">TTC</span>
+<span role="columnheader" class="r">TVA déductible</span>
+<span role="columnheader">Gestes</span>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="État" role="cell">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="petit13">Validée par le cabinet</span>
+</div>
+<div data-l="Type et date" role="cell">
+<span>
+<b style="font-weight:600">Loyer</b>
+<span class="petit13">Pièce du 01/11/2027</span>
+</span>
+</div>
+<div data-l="Fournisseur et n°" role="cell">
+<span>
+<b style="font-weight:600">SCI du Commerce</b>
+<span class="petit13">N° SCI-LOY-11-2027</span>
+<span class="petit13">Plateforme agréée</span>
+</span>
+</div>
+<div data-l="TTC" role="cell">
+<span class="monnaie14">2 760,00 €</span>
+</div>
+<div data-l="TVA déductible" role="cell">
+<span class="monnaie14">460,00 €</span>
+</div>
+<div data-l="Gestes" role="cell">
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Pièce</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Corriger</a>
+</div>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="État" role="cell">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="petit13">Validée par le cabinet</span>
+</div>
+<div data-l="Type et date" role="cell">
+<span>
+<b style="font-weight:600">Électricité</b>
+<span class="petit13">Pièce du 05/11/2027</span>
+</span>
+</div>
+<div data-l="Fournisseur et n°" role="cell">
+<span>
+<b style="font-weight:600">Énergie Locale</b>
+<span class="petit13">N° EL-2027-130522</span>
+<span class="petit13">Plateforme agréée</span>
+</span>
+</div>
+<div data-l="TTC" role="cell">
+<span class="monnaie14">288,00 €</span>
+</div>
+<div data-l="TVA déductible" role="cell">
+<span class="monnaie14">48,00 €</span>
+</div>
+<div data-l="Gestes" role="cell">
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Pièce</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Corriger</a>
+</div>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="État" role="cell">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="petit13">Validée par le cabinet</span>
+</div>
+<div data-l="Type et date" role="cell">
+<span>
+<b style="font-weight:600">Téléphone et internet</b>
+<span class="petit13">Pièce du 20/11/2027</span>
+</span>
+</div>
+<div data-l="Fournisseur et n°" role="cell">
+<span>
+<b style="font-weight:600">Télécom Pro</b>
+<span class="petit13">N° TP-11-2027-LM</span>
+<span class="petit13">Plateforme agréée</span>
+</span>
+</div>
+<div data-l="TTC" role="cell">
+<span class="monnaie14">102,00 €</span>
+</div>
+<div data-l="TVA déductible" role="cell">
+<span class="monnaie14">17,00 €</span>
+</div>
+<div data-l="Gestes" role="cell">
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Pièce</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Corriger</a>
+</div>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="État" role="cell">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="petit13">Validée par le cabinet</span>
+</div>
+<div data-l="Type et date" role="cell">
+<span>
+<b style="font-weight:600">Assurances</b>
+<span class="petit13">Pièce du 01/11/2027</span>
+</span>
+</div>
+<div data-l="Fournisseur et n°" role="cell">
+<span>
+<b style="font-weight:600">Assurance Commerce Plus</b>
+<span class="petit13">N° ACP-2027-11</span>
+<span class="petit13">Plateforme agréée</span>
+</span>
+</div>
+<div data-l="TTC" role="cell">
+<span class="monnaie14">165,00 €</span>
+</div>
+<div data-l="TVA déductible" role="cell">
+<span class="monnaie14">0,00 €</span>
+</div>
+<div data-l="Gestes" role="cell">
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Pièce</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Corriger</a>
+</div>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="État" role="cell">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="petit13">Validée par le cabinet</span>
+</div>
+<div data-l="Type et date" role="cell">
+<span>
+<b style="font-weight:600">Honoraires</b>
+<span class="petit13">Pièce du 18/11/2027</span>
+</span>
+</div>
+<div data-l="Fournisseur et n°" role="cell">
+<span>
+<b style="font-weight:600">Cabinet Exemple</b>
+<span class="petit13">N° FAC-CAB-2027-000290</span>
+<span class="petit13">Plateforme agréée</span>
+</span>
+</div>
+<div data-l="TTC" role="cell">
+<span class="monnaie14">936,00 €</span>
+</div>
+<div data-l="TVA déductible" role="cell">
+<span class="monnaie14">156,00 €</span>
+</div>
+<div data-l="Gestes" role="cell">
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Pièce</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Corriger</a>
+</div>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="État" role="cell">
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>À valider</span>
+</div>
+<div data-l="Type et date" role="cell">
+<span>
+<b style="font-weight:600">Transport de marchandises</b>
+<span class="petit13">Pièce du 14/11/2027</span>
+</span>
+</div>
+<div data-l="Fournisseur et n°" role="cell">
+<span>
+<b style="font-weight:600">Fret Express (transitaire)</b>
+<span class="petit13">N° FE-27-4410</span>
+<span class="petit13">Plateforme agréée</span>
+</span>
+</div>
+<div data-l="TTC" role="cell">
+<span class="monnaie14">222,00 €</span>
+</div>
+<div data-l="TVA déductible" role="cell">
+<span class="monnaie14">37,00 €</span>
+</div>
+<div data-l="Gestes" role="cell">
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Pièce</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Modifier</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Renvoyer</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Supprimer</a>
+<a class="bouton bouton--principal" href="#">
+<svg/>Valider</a>
+</div>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="État" role="cell">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+<span class="petit13">Validée par le cabinet</span>
+</div>
+<div data-l="Type et date" role="cell">
+<span>
+<b style="font-weight:600">Abonnements et logiciels</b>
+<span class="petit13">Pièce du 01/11/2027</span>
+</span>
+</div>
+<div data-l="Fournisseur et n°" role="cell">
+<span>
+<b style="font-weight:600">Caisse Pro Solutions</b>
+<span class="petit13">N° CPS-2711</span>
+<span class="petit13">Plateforme agréée</span>
+</span>
+</div>
+<div data-l="TTC" role="cell">
+<span class="monnaie14">154,80 €</span>
+</div>
+<div data-l="TVA déductible" role="cell">
+<span class="monnaie14">25,80 €</span>
+</div>
+<div data-l="Gestes" role="cell">
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Pièce</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Corriger</a>
+</div>
+</div>
+</div>
+<div class="tab13__ligne" role="row">
+<div data-l="État" role="cell">
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>À valider</span>
+</div>
+<div data-l="Type et date" role="cell">
+<span>
+<b style="font-weight:600">Autres</b>
+<span class="petit13">Pièce du 30/11/2027</span>
+</span>
+</div>
+<div data-l="Fournisseur et n°" role="cell">
+<span>
+<b style="font-weight:600">Place de marché en ligne (Irlande)</b>
+<span class="petit13">N° PDM-COM-11-2027 · établi hors de France</span>
+<span class="petit13">Saisie du client</span>
+</span>
+</div>
+<div data-l="TTC" role="cell">
+<span class="monnaie14">311,04 €</span>
+</div>
+<div data-l="TVA déductible" role="cell">
+<span class="monnaie14">62,21 €</span>
+</div>
+<div data-l="Gestes" role="cell">
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Pièce</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Modifier</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Renvoyer</a>
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Supprimer</a>
+<a class="bouton bouton--principal" href="#">
+<svg/>Valider</a>
+</div>
+</div>
+</div>
+</div>
+<div class="total14">
+<b>Total du mois</b>
+<span>TTC 4 938,84 €</span>
+<span>TVA déductible 806,01 €</span>
+</div>
+</section>
+<section class="carte">
+<div class="carte__tete">
+<h2 class="carte__titre">
+<svg/>La TVA du mois, telle que la société la compte<details class="bulle-i bulle-i--vers-la-gauche">
+<summary class="bulle-i__bouton" aria-label="Explication : la TVA du mois">i</summary>
+<div class="bulle-i__texte" role="note">
+<p>Ce sont les chiffres de la société : les ventes, les achats et les charges validées, puis l’estimation avec les charges à valider.</p>
+</div>
+</details>
+</h2>
+</div>
+<div class="chiffres">
+<div class="chiffre">
+<span class="chiffre__icone">
+<svg/>
+</span>
+<div class="chiffre__texte">
+<span class="chiffre__libelle">TVA collectée</span>
+<span class="chiffre__valeur">14 312,00 €</span>
+<span class="chiffre__detail">ventes du mois</span>
+</div>
+</div>
+<div class="chiffre">
+<span class="chiffre__icone">
+<svg/>
+</span>
+<div class="chiffre__texte">
+<span class="chiffre__libelle">TVA déductible</span>
+<span class="chiffre__valeur">9 025,00 €</span>
+<span class="chiffre__detail">achats et charges validées</span>
+</div>
+</div>
+<div class="chiffre">
+<span class="chiffre__icone">
+<svg/>
+</span>
+<div class="chiffre__texte">
+<span class="chiffre__libelle">TVA du mois</span>
+<span class="chiffre__valeur">5 287,00 €</span>
+<span class="chiffre__detail">réelle, avec les charges validées</span>
+</div>
+</div>
+<div class="chiffre">
+<span class="chiffre__icone">
+<svg/>
+</span>
+<div class="chiffre__texte">
+<span class="chiffre__libelle">TVA estimée</span>
+<span class="chiffre__valeur">4 916,00 €</span>
+<span class="chiffre__detail">avec les 2 charges à valider</span>
+</div>
+</div>
+</div>
+<p class="petit13" style="margin-top:12px">TVA du mois après le report du crédit : 0,00 €.</p>
+</section>
+</div>
+</main>
+</div>
+</div>
+</body>
+</html>

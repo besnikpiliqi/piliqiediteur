@@ -1,0 +1,44 @@
+{
+ "partie": "societe/vue-d-ensemble",
+ "ecrans": [
+  {
+   "code": "E15.1",
+   "galerie": "Vue d’ensemble",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/E15.1-088-cabinet-non-verifie.html",
+     "titre": "Vue d’ensemble"
+    },
+    {
+     "chemin": "en-cours/images-module-15/E15.1-088-vue-d-ensemble.html",
+     "titre": "Vue d’ensemble · Mon cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vue d’ensemble",
+     "Ce que le cabinet attend de vous",
+     "Où en est votre comptabilité",
+     "Votre équipe au cabinet",
+     "Prochaines échéances",
+     "Vos chiffres, tenus par le cabinet",
+     "Fil d’activité du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que le cabinet attend de vous2 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12RépondreSignatureLettre de miss",
+     "Où en est votre comptabilité60 %Pièces et factures17 / 25 traitéesBanque24 / 33 opérations rapprochéesTVA de novembreÀ préparer Novembre est",
+     "Votre équipe au cabinetCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Comptable au quotidi",
+     "Prochaines échéancesMes déclarations15déc.DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dan",
+     "Vos chiffres, tenus par le cabinetChiffre d’affaires 2027724 530 €De janvier à novembreRésultat provisoire73 653 €Avant amortissements et im",
+     "Fil d’activité du dossierCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature02/12 à 16:20IBInès B. a comptabilisé le",
+     "Ce que le cabinet attend de vous5 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12RépondreSignatureLettre de miss"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

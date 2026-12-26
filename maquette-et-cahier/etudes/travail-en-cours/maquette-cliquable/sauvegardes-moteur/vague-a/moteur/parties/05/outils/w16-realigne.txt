@@ -1,0 +1,37 @@
+retirée (élément disparu de la page) : N5.9-carte-achats-a-verifier #33 « Créer ma démonstration » (hors)
+déplacée : N5.9-carte-achats-a-verifier #34 -> #33 « Modifier »
+déplacée : N5.9-carte-achats-a-verifier #35 -> #34 « Indiquer ou voir le crédit de TVA »
+déplacée : N5.9-carte-achats-a-verifier #38 -> #37 « Voir les chiffres »
+déplacée : N5.9-carte-achats-a-verifier #42 -> #41 « Voir les chiffres »
+déplacée : N5.9-carte-achats-a-verifier #45 -> #44 « Voir les chiffres »
+déplacée : N5.9-carte-achats-a-verifier #47 -> #46 « 10 »
+déplacée : N5.9-carte-achats-a-verifier #48 -> #47 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : N5.9-carte-achats-a-verifier #49 -> #48 « 10 »
+déplacée : N5.9-carte-achats-a-verifier #51 -> #50 « 6 »
+retirée (élément disparu de la page) : N5.9-achats-a-verifier-liste #33 « Créer ma démonstration » (hors)
+déplacée : N5.9-achats-a-verifier-liste #34 -> #33 « Modifier »
+déplacée : N5.9-achats-a-verifier-liste #35 -> #34 « Indiquer ou voir le crédit de TVA »
+déplacée : N5.9-achats-a-verifier-liste #38 -> #37 « Voir les chiffres »
+déplacée : N5.9-achats-a-verifier-liste #42 -> #41 « Voir les chiffres »
+déplacée : N5.9-achats-a-verifier-liste #45 -> #44 « Voir les chiffres »
+déplacée : N5.9-achats-a-verifier-liste #47 -> #46 « 10 »
+déplacée : N5.9-achats-a-verifier-liste #48 -> #47 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : N5.9-achats-a-verifier-liste #49 -> #48 « 10 »
+déplacée : N5.9-achats-a-verifier-liste #51 -> #50 « 6 »
+déplacée : N5.9-achats-a-verifier-liste #54 -> #53 « Ouvrir »
+déplacée : N5.9-achats-a-verifier-liste #55 -> #54 « Ouvrir »
+déplacée : N5.9-achats-a-verifier-liste #56 -> #55 « C’est vérifié »
+déplacée : N5.9-achats-a-verifier-liste #57 -> #56 « Ouvrir »
+déplacée : N5.9-achats-a-verifier-liste #58 -> #57 « Ouvrir »
+déplacée : N5.9-achats-a-verifier-liste #59 -> #58 « C’est vérifié »
+retirée (élément disparu de la page) : N5.9-achats-a-verifier-cest-verifie #33 « Créer ma démonstration » (hors)
+déplacée : N5.9-achats-a-verifier-cest-verifie #34 -> #33 « Modifier »
+déplacée : N5.9-achats-a-verifier-cest-verifie #35 -> #34 « Indiquer ou voir le crédit de TVA »
+déplacée : N5.9-achats-a-verifier-cest-verifie #38 -> #37 « Voir les chiffres »
+déplacée : N5.9-achats-a-verifier-cest-verifie #42 -> #41 « Voir les chiffres »
+déplacée : N5.9-achats-a-verifier-cest-verifie #45 -> #44 « Voir les chiffres »
+déplacée : N5.9-achats-a-verifier-cest-verifie #47 -> #46 « 10 »
+déplacée : N5.9-achats-a-verifier-cest-verifie #48 -> #47 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : N5.9-achats-a-verifier-cest-verifie #49 -> #48 « 10 »
+déplacée : N5.9-achats-a-verifier-cest-verifie #51 -> #50 « 6 »
+déplacée : N5.9-achats-a-verifier-cest-verifie #55 -> #54 « C’est vérifié »

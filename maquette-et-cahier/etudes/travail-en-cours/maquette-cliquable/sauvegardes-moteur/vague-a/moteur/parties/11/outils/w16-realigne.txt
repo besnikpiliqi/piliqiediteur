@@ -1,0 +1,18 @@
+déplacée : N11.9-valider-le-stock #39 -> #34 « Valider »
+retirée (élément disparu de la page) : N11.9-valider-une-charge-constatee-d-avance #39 « Valider » (page)
+retirée (élément disparu de la page) : N11.5-balance #50 « 4674 » (page)
+retirée (élément disparu de la page) : N11.5-balance-un-etablissement #35 « 4674 » (page)
+retirée (élément disparu de la page) : N11.5-balance-ecart #50 « 4674 » (page)
+déplacée : N11.9-ajouter-un-travail #39 -> #34 « Ajouter le travail »
+déplacée : E11.5-accueil-de-la-societe #37 -> #36 « Indiquer ou voir le crédit de TVA »
+déplacée : E11.5-accueil-de-la-societe-fin-d-annee #38 -> #37 « Indiquer ou voir le crédit de TVA »
+déplacée : F11.6-achats-ht-du-mois #34 -> #33 « Indiquer ou voir le crédit de TVA »
+retirée (élément disparu de la page) : N11.9-travaux-d-inventaire #34 « Valider » (page)
+retirée (élément disparu de la page) : N11.9-travaux-d-inventaire #33 « Sans objet » (page)
+retirée (élément disparu de la page) : N11.9-valider-le-stock #34 « Valider » (page)
+retirée (élément disparu de la page) : N11.9-valider-le-stock #33 « Sans objet » (page)
+retirée (élément disparu de la page) : N11.9-valider-une-charge-constatee-d-avance #34 « Valider » (page)
+retirée (élément disparu de la page) : N11.9-valider-une-charge-constatee-d-avance #33 « Sans objet » (page)
+retirée (élément disparu de la page) : N11.9-ajouter-un-travail #34 « Valider » (page)
+retirée (élément disparu de la page) : N11.9-ajouter-un-travail #33 « Sans objet » (page)
+règle retirée (clé disparue de l'inventaire) : contenu|créer ma démonstration|demcree (a_dessiner)

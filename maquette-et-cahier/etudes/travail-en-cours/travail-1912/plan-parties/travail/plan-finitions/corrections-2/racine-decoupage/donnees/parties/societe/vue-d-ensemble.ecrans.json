@@ -1,0 +1,951 @@
+{
+ "partie": "societe/vue-d-ensemble",
+ "ecrans": [
+  {
+   "code": "E15.1",
+   "galerie": "E15.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/E15.1-088-cabinet-non-verifie.html",
+     "titre": "Vue d’ensemble",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-15/E15.1-088-vue-d-ensemble.html",
+     "titre": "Vue d’ensemble · Mon cabinet",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vue d’ensemble",
+     "Ce que le cabinet attend de vous",
+     "Où en est votre comptabilité",
+     "Votre équipe au cabinet",
+     "Prochaines échéances",
+     "Vos chiffres, tenus par le cabinet",
+     "Fil d’activité du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que le cabinet attend de vous2 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12RépondreSignatureLettre de miss",
+     "Où en est votre comptabilité60 %Pièces et factures17 / 25 traitéesBanque24 / 33 opérations rapprochéesTVA de novembreÀ préparer Novembre est",
+     "Votre équipe au cabinetCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Comptable au quotidi",
+     "Prochaines échéancesMes déclarations15déc.DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dan",
+     "Vos chiffres, tenus par le cabinetChiffre d’affaires 2027724 530 €De janvier à novembreRésultat provisoire73 653 €Avant amortissements et im",
+     "Fil d’activité du dossierCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature02/12 à 16:20IBInès B. a comptabilisé le",
+     "Ce que le cabinet attend de vous5 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12RépondreSignatureLettre de miss"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/E15.1-088-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Voir les 5 en attente",
+     "sorte": "mène à",
+     "cible": "E15.2 · À faire · Mon cabinet",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/E15.1-088-vue-d-ensemble.html"
+    }
+   ]
+  },
+  {
+   "code": "F15.7",
+   "galerie": "F15.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/F15.7-088-administrateur.html",
+     "titre": "Vue d’ensemble · administrateur",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vue d’ensemble",
+     "Ce que le cabinet attend de vous",
+     "Où en est votre comptabilité",
+     "Votre équipe au cabinet",
+     "Prochaines échéances",
+     "Vos chiffres, tenus par le cabinet",
+     "Fil d’activité du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que le cabinet attend de vous1 en attenteQuestionFacture du casque audio au nom de la sociétéPaul R. · avant le 08/12Voir",
+     "Où en est votre comptabilité58 %Pièces et factures33 / 46 traitéesBanque33 / 51 opérations rapprochéesTVA de novembreÀ préparer Novembre est",
+     "Votre équipe au cabinetPRPaul R.Expert-comptable signataireCDClaire D.Cheffe de mission · propriétaire du cabinetIBInès B.Collaboratrice com",
+     "Prochaines échéancesMes déclarations10déc.Remboursement des bonus réparation de novembreDemande déposée sur la plateforme de l’éco-organisme",
+     "Vos chiffres, tenus par le cabinetChiffre d’affaires 20271 324 268 €De janvier à novembreRésultat provisoire171 462 €Avant amortissements et",
+     "Fil d’activité du dossierPRPaul R. a télétransmis la TVA d’octobre : acceptée par la DGFiP16/11 à 09:40IBInès B. a comptabilisé les Z du 1er"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-088-administrateur.html"
+    },
+    {
+     "libelle": "Banque10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Charges5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Contrôles2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Pièces8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Poser une question sur cet écran",
+     "sorte": "affiche",
+     "cible": "F15.6 · Poser une question sur cet écran",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/F15.7-098-echanges-lecture-seule.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "F15.6 · Poser une question sur cet écran",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-15/F15.7-098-echanges-lecture-seule.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-echanges-lecture-seule.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-15/F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Contrôles2",
+     "sorte": "mène à",
+     "cible": "N17.17 · Révision vue par la société · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/F15.7-098-echanges-lecture-seule.html"
+    },
+    {
+     "libelle": "Répondre dans « Messages »",
+     "sorte": "mène à",
+     "cible": "E15.3 · Messages de Mon cabinet · fils",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-15/F15.7-098-echanges-lecture-seule.html"
+    }
+   ]
+  },
+  {
+   "code": "F17.22",
+   "galerie": "F17.22",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.22-E15.1-088-cabinet-non-verifie.html",
+     "titre": "Vue d’ensemble · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.22-E15.1-088-vue-d-ensemble.html",
+     "titre": "Vue d’ensemble · Mon cabinet · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/F17.22-F15.7-088-administrateur.html",
+     "titre": "Vue d’ensemble · administrateur · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vue d’ensemble",
+     "Ce que le cabinet attend de vous",
+     "Où en est votre comptabilité",
+     "Votre équipe au cabinet",
+     "Prochaines échéances",
+     "Vos chiffres, tenus par le cabinet",
+     "Fil d’activité du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que le cabinet attend de vous2 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12RépondreSignatureLettre de miss",
+     "Où en est votre comptabilité60 %Pièces et factures17 / 25 traitéesBanque24 / 33 opérations rapprochéesTVA de novembreÀ préparer Novembre est",
+     "Votre équipe au cabinetCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice compt",
+     "Prochaines échéancesMes déclarations15déc.DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dan",
+     "Vos chiffres, tenus par le cabinetChiffre d’affaires 2027724 530 €De janvier à novembreRésultat provisoire73 653 €Avant amortissements et im",
+     "Fil d’activité du dossierCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature02/12 à 16:20IBInès B. a comptabilisé le",
+     "Ce que le cabinet attend de vous5 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12RépondreSignatureLettre de miss",
+     "Ce que le cabinet attend de vous1 en attenteQuestionFacture du casque audio au nom de la sociétéPaul R. · avant le 08/12Voir",
+     "Où en est votre comptabilité58 %Pièces et factures33 / 46 traitéesBanque33 / 51 opérations rapprochéesTVA de novembreÀ préparer Novembre est",
+     "Votre équipe au cabinetPRPaul R.Expert-comptable signataireCDClaire D.Cheffe de mission · propriétaire du cabinetIBInès B.Collaboratrice com",
+     "Prochaines échéancesMes déclarations10déc.Remboursement des bonus réparation de novembreDemande déposée sur la plateforme de l’éco-organisme",
+     "Vos chiffres, tenus par le cabinetChiffre d’affaires 20271 324 268 €De janvier à novembreRésultat provisoire171 462 €Avant amortissements et",
+     "Fil d’activité du dossierPRPaul R. a télétransmis la TVA d’octobre : acceptée par la DGFiP16/11 à 09:40IBInès B. a comptabilisé les Z du 1er"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-E15.1-088-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Banque10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Charges5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Contrôles2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.7-098-administrateur.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Pièces8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Poser une question sur cet écran",
+     "sorte": "affiche",
+     "cible": "F17.22 · Poser une question sur cet écran · correction",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Voir les 5 en attente",
+     "sorte": "affiche",
+     "cible": "F17.22 · Vue d’ensemble · Mon cabinet · correction",
+     "partie_cible": "societe/vue-d-ensemble",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/F17.22-E15.1-088-vue-d-ensemble.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Contrôles2",
+     "sorte": "mène à",
+     "cible": "N17.17 · Révision vue par la société · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Répondre",
+     "sorte": "mène à",
+     "cible": "N15.3 · Répondre · vide",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.22-E15.1-088-vue-d-ensemble.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "F15.7 · Miroir · Échanges",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F17.22 · Miroir · administrateur · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "F15.7 · Miroir · Échanges",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F17.22 · Miroir · administrateur · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/F17.22-F15.6-098-poser-une-question.html"
+    }
+   ]
+  },
+  {
+   "code": "F18.9",
+   "galerie": "F18.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/F18.9-F17.22-E15.1-088-cabinet-non-verifie.html",
+     "titre": "Vue d’ensemble · correction · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.9-F17.22-E15.1-088-vue-d-ensemble.html",
+     "titre": "Vue d’ensemble · Mon cabinet · correction · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vue d’ensemble",
+     "Ce que le cabinet attend de vous",
+     "Où en est votre comptabilité",
+     "Votre équipe au cabinet",
+     "Prochaines échéances",
+     "Vos chiffres, tenus par le cabinet",
+     "Fil d’activité du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que le cabinet attend de vous2 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12RépondreSignatureLettre de miss",
+     "Où en est votre comptabilité60 %Pièces et factures17 / 25 traitéesBanque24 / 33 opérations rapprochéesTVA de novembreÀ préparer Novembre est",
+     "Votre équipe au cabinetCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice compt",
+     "Prochaines échéancesMes déclarations15déc.DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien13 463 €Dans ",
+     "Vos chiffres, tenus par le cabinetChiffre d’affaires 2027724 530 €De janvier à novembreRésultat provisoire73 653 €Avant amortissements et im",
+     "Fil d’activité du dossierCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature02/12 à 16:20IBInès B. a comptabilisé le",
+     "Ce que le cabinet attend de vous5 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12RépondreSignatureLettre de miss"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-E15.1-088-cabinet-non-verifie.html"
+    },
+    {
+     "libelle": "Banque10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Charges5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Contrôles2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Pièces8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Poser une question sur cet écran",
+     "sorte": "affiche",
+     "cible": "F18.9 · Poser une question sur cet écran · correction · correction",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Répondre",
+     "sorte": "mène à",
+     "cible": "E15.3 · Messages de Mon cabinet · fils",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.9-F17.22-E15.1-088-vue-d-ensemble.html"
+    },
+    {
+     "libelle": "Voir les 5 en attente",
+     "sorte": "mène à",
+     "cible": "E15.2 · À faire · Mon cabinet",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.9-F17.22-E15.1-088-vue-d-ensemble.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "F15.7 · Miroir · Échanges",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "F18.9 · Miroir · administrateur · correction · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "F18.9 · Miroir · administrateur · correction · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "mène à",
+     "cible": "E15.3 · Messages de Mon cabinet · fil Paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.9-F17.22-F15.6-098-poser-une-question.html"
+    }
+   ]
+  },
+  {
+   "code": "F21b.2",
+   "galerie": "F21b.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-22/F21b.2-F15.7-088-administrateur-bande.html",
+     "titre": "F15.7 vue d’ensemble · administrateur : bande précisée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vue d’ensemble",
+     "Ce que le cabinet attend de vous",
+     "Où en est votre comptabilité",
+     "Votre équipe au cabinet",
+     "Prochaines échéances",
+     "Vos chiffres, tenus par le cabinet",
+     "Fil d’activité du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que le cabinet attend de vous1 en attenteQuestionFacture du casque audio au nom de la sociétéPaul R. · avant le 08/12Voir",
+     "Où en est votre comptabilité58 %Pièces et factures33 / 46 traitéesBanque33 / 51 opérations rapprochéesTVA de novembreÀ préparer Novembre est",
+     "Votre équipe au cabinetPRPaul R.Expert-comptable signataireCDClaire D.Cheffe de mission · propriétaire du cabinetIBInès B.Collaboratrice com",
+     "Prochaines échéancesMes déclarations10déc.Remboursement des bonus réparation de novembreDemande déposée sur la plateforme de l’éco-organisme",
+     "Vos chiffres, tenus par le cabinetChiffre d’affaires 20271 324 268 €De janvier à novembreRésultat provisoire171 462 €Avant amortissements et",
+     "Fil d’activité du dossierPRPaul R. a télétransmis la TVA d’octobre : acceptée par la DGFiP16/11 à 09:40IBInès B. a comptabilisé les Z du 1er"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-088-administrateur-bande.html"
+    },
+    {
+     "libelle": "Banque10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Charges5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Pièces8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Poser une question sur cet écran",
+     "sorte": "affiche",
+     "cible": "F15.6 · Poser une question sur cet écran",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-echanges-lecture-seule-bande.html"
+    },
+    {
+     "libelle": "Répondre dans « Messages »",
+     "sorte": "affiche",
+     "cible": "F21b.2 · F15.7 messages · administrateur : bande précisée",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-echanges-lecture-seule-bande.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "F15.6 · Poser une question sur cet écran",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-echanges-lecture-seule-bande.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Voir le tableau",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-echanges-lecture-seule-bande.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    },
+    {
+     "libelle": "Voir tous les contrôles",
+     "sorte": "mène à",
+     "cible": "N21b.2 · Contrôles du dossier vu par le cabinet · lecture seule · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-22/F21b.2-F15.7-098-administrateur-bande.html"
+    }
+   ]
+  },
+  {
+   "code": "N15.7",
+   "galerie": "N15.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-15/N15.7-vue-ensemble-mon-cabinet-vue-r-lambert-administr.html",
+     "titre": "Vue d’ensemble de Mon cabinet · administrateur · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vue d’ensemble",
+     "Ce que le cabinet attend de vous",
+     "Où en est votre comptabilité",
+     "Votre équipe au cabinet",
+     "Prochaines échéances",
+     "Vos chiffres, tenus par le cabinet",
+     "Fil d’activité du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Ce que le cabinet attend de vous5 en attenteQuestionAvenant au crédit-bail du fourgonInès B. · avant le 10/12VoirSignatureLettre de mission ",
+     "Où en est votre comptabilité60 %Pièces et factures17 / 25 traitéesBanque24 / 33 opérations rapprochéesTVA de novembreÀ préparer Novembre est",
+     "Votre équipe au cabinetCDClaire D.Expert-comptable signataire · propriétaire du cabinetPRPaul R.Chef de missionIBInès B.Collaboratrice compt",
+     "Prochaines échéancesMes déclarations15déc.DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dan",
+     "Vos chiffres, tenus par le cabinetChiffre d’affaires 2027724 530 €De janvier à novembreRésultat provisoire73 653 €Avant amortissements et im",
+     "Fil d’activité du dossierCDClaire D. a signé la lettre de mission 2028 et l’a envoyée pour signature02/12 à 16:20IBInès B. a comptabilisé le"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

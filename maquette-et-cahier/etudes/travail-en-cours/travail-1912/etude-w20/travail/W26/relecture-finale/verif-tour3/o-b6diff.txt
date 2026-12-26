@@ -1,0 +1,186 @@
+images-module-18/R18.1-onglets-paie-0702-sarah-v.html
+    nouvelle (pas dans HEAD)
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-18/R18.1-onglets-role-sans-acces-conseil-0702-sarah-v.html
+    nouvelle (pas dans HEAD)
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-18/R18.1-onglets-role-sans-acces-juridique-0702-sarah-v.html
+    nouvelle (pas dans HEAD)
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html
+    CORPS DIFFÉRENT (546400/546484)
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 2 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a', 'Changé · Barre des onglets du dossier 0633, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, ap']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html
+    CORPS DIFFÉRENT (542762/542846)
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 2 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a', 'Changé · Barre des onglets du dossier 0633, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, ap']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-17/N17.12-mois-novembre-fige-confirmation-etat-fige.html
+    CORPS DIFFÉRENT (544139/544223)
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 2 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a', 'Changé · Barre des onglets du dossier 0633, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, ap']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres.html
+    CORPS DIFFÉRENT (545075/545159)
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 2 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a', 'Changé · Barre des onglets du dossier 0633, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, ap']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-04/N4.7-modification-service-formulaire-nouveau-service.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-07/N7.6-fiche-ticket-annulation-bordereau-notee.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-1/N1-reactiver-compte-suspendu-confirmation-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-11/N11.9-liste-travaux-inventaire-apres-marquer-sans-obje.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-11/N11.9-travail-inventaire-repris-sans-objet-faire-avant.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 1
+    lignes de bande nouvelles: 1 ['Changé · l’en-tête n’est plus figé (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête se clique et tout s’y fait au clavier ; rien d’autre ne change (ecran']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-13/N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 1
+    lignes de bande nouvelles: 1 ['Changé · l’en-tête n’est plus figé (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête se clique et tout s’y fait au clavier ; rien d’autre ne change (ecran']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-13/N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 1
+    lignes de bande nouvelles: 1 ['Changé · l’en-tête n’est plus figé (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête se clique et tout s’y fait au clavier ; rien d’autre ne change (ecran']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-13/N13.2-page-cabinet-comptable-apres-designation-autre-c.html
+    corps = HEAD sans inert
+    inert dans HEAD: 1
+    lignes de bande nouvelles: 1 ['Changé · l’en-tête n’est plus figé (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête se clique et tout s’y fait au clavier ; rien d’autre ne change (ecran']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-13/N13.2-reactivation-personne-expert-comptable-declare-c-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 1
+    lignes de bande nouvelles: 1 ['Changé · l’en-tête n’est plus figé (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête se clique et tout s’y fait au clavier ; rien d’autre ne change (ecran']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-13/N13.2-reintegration-personne-retiree-expert-comptable-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 1
+    lignes de bande nouvelles: 1 ['Changé · l’en-tête n’est plus figé (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête se clique et tout s’y fait au clavier ; rien d’autre ne change (ecran']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-13/N13.2-retrait-personne-expert-comptable-declare-confir-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 1
+    lignes de bande nouvelles: 1 ['Changé · l’en-tête n’est plus figé (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête se clique et tout s’y fait au clavier ; rien d’autre ne change (ecran']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-13/N13.2-suspension-personne-expert-comptable-declare-con-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 1
+    lignes de bande nouvelles: 1 ['Changé · l’en-tête n’est plus figé (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête se clique et tout s’y fait au clavier ; rien d’autre ne change (ecran']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 2 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a', 'Corrigé le 21/12/2026 · même écran que la page de la société, celui de la maquette unique, avec tout ce que l’écran modernisé y avait ajouté ; seuls les gestes ']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-1b/N1.1-liste-etablissements-apres-changement-etablissem.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-1b/N1.2-liste-etablissements-apres-changement-siret-lyon.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-1b/N1.3-equipe-etablissement-apres-redonner-acces-vidal.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-2/N2-profil-apres-retrait-appareil-confiance-ligne-di.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-20/N20.1-fil-comptable-clos.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-20/N20.1-relance-envoyee-demande-comptable.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-20/N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-20b/N20.6-confirmation-suppression-charge-valider-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-20b/N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-23/N23.1-fiche-facture-avec-lien-retire-section-paiement.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True
+images-module-23/N23.7-banque-societe-apres-affectation-versement-strip.html
+    corps = HEAD sans inert
+    inert dans HEAD: 2
+    lignes de bande nouvelles: 1 ['Changé · la page n’est plus figée (« inert ») : aucune fenêtre n’y est ouverte, l’en-tête, le menu et la page se cliquent et tout s’y fait au clavier ; rien d’a']
+    inert restant: 0
+    captures plus récentes 4/4, dans a-commiter 4/4, page dans a-commiter True

@@ -1,0 +1,97 @@
+{
+ "N4.7-modification-service-formulaire-nouveau-service": [
+  "[light 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[dark 1280] texte coupé ? SMALL:335>210 | B:201>192"
+ ],
+ "N7.6-fiche-ticket-annulation-bordereau-notee": [
+  "[light 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[light 390] élément hors de l'écran : pg-t | THEAD | TR",
+  "[dark 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[dark 390] élément hors de l'écran : pg-t | THEAD | TR"
+ ],
+ "N1-reactiver-compte-suspendu-confirmation-apres": [
+  "[light 390] élément hors de l'écran : filtre | filtre__nombre",
+  "[dark 390] élément hors de l'écran : filtre | filtre__nombre"
+ ],
+ "N11.9-liste-travaux-inventaire-apres-marquer-sans-obje": [
+  "[light 390] élément hors de l'écran : apercu__table | THEAD | TR",
+  "[dark 390] élément hors de l'écran : apercu__table | THEAD | TR"
+ ],
+ "N11.9-travail-inventaire-repris-sans-objet-faire-avant": [
+  "[light 390] élément hors de l'écran : apercu__table | THEAD | TR",
+  "[dark 390] élément hors de l'écran : apercu__table | THEAD | TR"
+ ],
+ "N13.1-fenetre-redonner-acces-membre-presence-membre-apres": [],
+ "N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres": [],
+ "N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres": [],
+ "N13.2-page-cabinet-comptable-apres-designation-autre-c": [],
+ "N13.2-reactivation-personne-expert-comptable-declare-c-apres": [],
+ "N13.2-reintegration-personne-retiree-expert-comptable-apres": [],
+ "N13.2-retrait-personne-expert-comptable-declare-confir-apres": [],
+ "N13.2-suspension-personne-expert-comptable-declare-con-apres": [],
+ "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de": [],
+ "N1.1-liste-etablissements-apres-changement-etablissem": [
+  "[light 390] élément hors de l'écran : filtre | filtre__nombre | filtre",
+  "[dark 390] élément hors de l'écran : filtre | filtre__nombre | filtre"
+ ],
+ "N1.2-liste-etablissements-apres-changement-siret-lyon": [
+  "[light 390] élément hors de l'écran : filtre | filtre__nombre | filtre",
+  "[dark 390] élément hors de l'écran : filtre | filtre__nombre | filtre"
+ ],
+ "N1.3-equipe-etablissement-apres-redonner-acces-vidal": [
+  "[light 390] élément hors de l'écran : filtre | filtre__nombre | filtre",
+  "[dark 390] élément hors de l'écran : filtre | filtre__nombre | filtre"
+ ],
+ "N2-profil-apres-retrait-appareil-confiance-ligne-di": [],
+ "N20.1-fil-comptable-clos": [],
+ "N20.1-relance-envoyee-demande-comptable": [],
+ "N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres": [
+  "[light 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[light 1280] contraste : 4.20 « · » piliqi-charges__rien ; 4.20 « · » piliqi-charges__rien ; 4.20 « · » piliqi-charges__rien ; 4.20 « · » piliqi-charges__rien",
+  "[light 390] texte coupé ? THEAD:153>1",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[light 390] contraste : 4.20 « · » piliqi-charges__rien ; 4.20 « · » piliqi-charges__rien ; 4.20 « · » piliqi-charges__rien ; 4.20 « · » piliqi-charges__rien",
+  "[dark 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[dark 1280] contraste : 2.10 « · » piliqi-charges__rien ; 2.10 « · » piliqi-charges__rien ; 2.10 « · » piliqi-charges__rien ; 2.10 « · » piliqi-charges__rien",
+  "[dark 390] texte coupé ? THEAD:153>1",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 390] contraste : 2.10 « · » piliqi-charges__rien ; 2.10 « · » piliqi-charges__rien ; 2.10 « · » piliqi-charges__rien ; 2.10 « · » piliqi-charges__rien"
+ ],
+ "N20.6-confirmation-suppression-charge-valider-apres": [
+  "[light 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[light 390] texte coupé ? THEAD:153>1",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[dark 390] texte coupé ? THEAD:153>1",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres": [
+  "[light 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[light 390] texte coupé ? THEAD:153>1",
+  "[light 390] élément hors de l'écran : TABLE | THEAD | TR",
+  "[dark 1280] texte coupé ? SMALL:335>210 | B:201>192",
+  "[dark 390] texte coupé ? THEAD:153>1",
+  "[dark 390] élément hors de l'écran : TABLE | THEAD | TR"
+ ],
+ "N23.1-fiche-facture-avec-lien-retire-section-paiement": [
+  "[light 1280] texte coupé ? SMALL:335>210 | B:201>192 | fi-ta:874>872",
+  "[light 390] texte coupé ? fi-ta:312>310",
+  "[light 390] élément hors de l'écran : pg-t | THEAD | TR",
+  "[dark 1280] texte coupé ? SMALL:335>210 | B:201>192 | fi-ta:874>872",
+  "[dark 390] texte coupé ? fi-ta:312>310",
+  "[dark 390] élément hors de l'écran : pg-t | THEAD | TR"
+ ],
+ "N23.7-banque-societe-apres-affectation-versement-strip": [
+  "[light 1280] élément hors de l'écran : apercu__table | THEAD | TR",
+  "[light 390] élément hors de l'écran : apercu__table | THEAD | TR",
+  "[dark 1280] élément hors de l'écran : apercu__table | THEAD | TR",
+  "[dark 390] élément hors de l'écran : apercu__table | THEAD | TR"
+ ],
+ "E14.2-tva-credit-a-verifier": [
+  "[light 390] élément hors de l'écran : t ca3 | THEAD | TR",
+  "[dark 390] élément hors de l'écran : t ca3 | THEAD | TR"
+ ],
+ "E14.2-noter-une-ca3": [],
+ "R18.1-onglets-lien-termine-paie-0731-claire-d": [],
+ "R18.1-onglets-sans-mission-juridique-0633-claire-d": []
+}

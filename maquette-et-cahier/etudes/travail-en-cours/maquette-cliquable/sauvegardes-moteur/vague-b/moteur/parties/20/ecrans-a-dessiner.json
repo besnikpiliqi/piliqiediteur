@@ -1,0 +1,967 @@
+{
+ "partie": "20",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 2,
+ "ecrans": [
+  {
+   "ecran": "« Caisse » de l’établissement de Montreuil · Croix-de-Chavaux vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E20.8-facture-recue-compte-de-paiement",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "F20.5-N9.4-facture-recue-a-traiter-document-lu",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "index": 49,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "E20.2-fiche-achat-piece-et-documents-joints",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "E20.2-fiche-achat-piece-et-documents-joints",
+   "index": 43,
+   "libelle": "Ajouter une copie lisible",
+   "cible": "N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page",
+   "raison": "« Ajouter une copie lisible » : la fenêtre « Joindre des fichiers » d'une pièce validée (même achat)"
+  },
+  {
+   "page": "N20.2-fiche-achat-lecture-seule-societe-suspendue",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "E20.3-fiche-avoir-fournisseur-piece-et-documents-joints",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "E20.3-fiche-avoir-fournisseur-piece-et-documents-joints",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "entrée « Factures d'achat » de H. Perrin (même compte) : la fiche d'une facture d'achat, page de la partie la plus proche de la liste (dessinée en partie 05)"
+  },
+  {
+   "page": "E20.3-fiche-avoir-fournisseur-piece-et-documents-joints",
+   "index": 35,
+   "libelle": "ACH-MTR-2027-000086",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "lien vers l'achat rattaché à l'avoir : la fiche d'achat dessinée dans cette partie, même compte"
+  },
+  {
+   "page": "E20.3-fiche-avoir-fournisseur-piece-et-documents-joints",
+   "index": 36,
+   "libelle": "Joindre la pièce",
+   "cible": "N20.1-joindre-des-fichiers-vide",
+   "raison": "« Joindre la pièce » de l'avoir fournisseur : la même fenêtre « Joindre des fichiers » (même compte), état au plus proche"
+  },
+  {
+   "page": "E20.4-072-nouveau-fournisseur-contact",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "entrée « Factures d'achat » de H. Perrin (même compte) : la fiche d'une facture d'achat, page de la partie la plus proche de la liste (dessinée en partie 05)"
+  },
+  {
+   "page": "E20.4-072-nouveau-fournisseur-contact",
+   "index": 34,
+   "libelle": "Créer",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "créer le fournisseur : sa fiche dans l'établissement, même compte (H. Perrin)"
+  },
+  {
+   "page": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "entrée « Factures d'achat » de H. Perrin (même compte) : la fiche d'une facture d'achat, page de la partie la plus proche de la liste (dessinée en partie 05)"
+  },
+  {
+   "page": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "index": 38,
+   "libelle": "Afficher",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "« Afficher » une facture d'achat du fournisseur : la fiche d'achat dessinée dans cette partie (même compte, autre achat d'exemple)"
+  },
+  {
+   "page": "E20.5-fiche-fournisseur-archivee-compte-et-documents",
+   "index": 25,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.5-fenetre-modifier-fournisseur-societe",
+   "index": 19,
+   "libelle": "Modifier",
+   "cible": "N20.4-page-modifier-fournisseur-etablissement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.5-fenetre-modifier-fournisseur-societe-apres",
+   "index": 19,
+   "libelle": "Modifier",
+   "cible": "N20.4-page-modifier-fournisseur-etablissement",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "index": 25,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 59,
+   "libelle": "Fermer",
+   "cible": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "raison": "« Fermer » : la liste des fournisseurs de la société, sous la fenêtre « Nouveau fournisseur » (état fermé dessiné au plus proche)"
+  },
+  {
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 60,
+   "libelle": "Annuler",
+   "cible": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "raison": "« Annuler » : la liste des fournisseurs de la société, sous la fenêtre « Nouveau fournisseur » (état fermé dessiné au plus proche)"
+  },
+  {
+   "page": "E20.5-nouveau-fournisseur-contact-et-fonction",
+   "index": 61,
+   "libelle": "Enregistrer",
+   "cible": "E20.7-fournisseurs-de-la-societe-filtres-compte",
+   "raison": "enregistrer le fournisseur : la liste des fournisseurs de la société avec le nouveau fournisseur (état au plus proche)"
+  },
+  {
+   "page": "E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "entrée « Factures d'achat » de H. Perrin (même compte) : la fiche d'une facture d'achat, page de la partie la plus proche de la liste (dessinée en partie 05)"
+  },
+  {
+   "page": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "entrée « Factures d'achat » de H. Perrin (même compte) : la fiche d'une facture d'achat, page de la partie la plus proche de la liste (dessinée en partie 05)"
+  },
+  {
+   "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+   "index": 53,
+   "libelle": "Catégoriser l’opération",
+   "cible": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W25 : Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+  },
+  {
+   "page": "F20.1-R15.1-joindre-des-fichiers-trop-lourd",
+   "index": 54,
+   "libelle": "Rapprocher la banque",
+   "cible": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W25 : Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+  },
+  {
+   "page": "N20.1-fil-comptable-clos",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N20.1-fil-comptable-clos",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N20.1-fil-comptable-clos",
+   "index": 45,
+   "libelle": "Relancer",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.1-fil-comptable-clos",
+   "index": 47,
+   "libelle": "Relancer",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.1-fil-comptable-clos",
+   "index": 49,
+   "libelle": "Relancer",
+   "cible": "N20.1-relance-envoyee-demande-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.1-fil-comptable-clos",
+   "index": 53,
+   "libelle": "Catégoriser l’opération",
+   "cible": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W25 : Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+  },
+  {
+   "page": "N20.1-fil-comptable-clos",
+   "index": 54,
+   "libelle": "Rapprocher la banque",
+   "cible": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W25 : Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+  },
+  {
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 52,
+   "libelle": "Catégoriser l’opération",
+   "cible": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W25 : Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+  },
+  {
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 53,
+   "libelle": "Rapprocher la banque",
+   "cible": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W25 : Après une réponse du client, « Catégoriser l’opération » et « Rapprocher la banque » mènent à l’onglet « Banque » du dossier (même cible que sur « Échanges du dossier », partie 15) ; page d’un compte du même côté (cabinet), au plus proche."
+  },
+  {
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 56,
+   "libelle": "Clore",
+   "cible": "N20.1-fil-comptable-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 58,
+   "libelle": "Clore",
+   "cible": "N20.1-fil-comptable-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N20.1-relance-envoyee-demande-comptable",
+   "index": 64,
+   "libelle": "Clore le fil",
+   "cible": "N20.1-fil-comptable-clos",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+   "index": 22,
+   "libelle": "Factures d’achat",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "entrée « Factures d'achat » de H. Perrin (même compte) : la fiche d'une facture d'achat, page de la partie la plus proche de la liste (dessinée en partie 05)"
+  },
+  {
+   "page": "F20.8-E5.6-fiche-achat-bandeau-comptable",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "F20.8-E5.6-fiche-achat-bandeau-sans-comptable",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-acceptes",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-acceptes",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-acceptes",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-acceptes",
+   "index": 52,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-acceptes",
+   "index": 53,
+   "libelle": "Envoyer 3 fichiers",
+   "cible": "N20.1-joindre-des-fichiers-en-controle",
+   "raison": "envoyer les fichiers : l'envoi et le contrôle en cours (un accepté, un en contrôle, un en cours d'envoi), même fenêtre, même compte"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-connexion-perdue",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-connexion-perdue",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-connexion-perdue",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-connexion-perdue",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 52,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-dix-fichiers-atteints",
+   "index": 53,
+   "libelle": "Envoyer 10 fichiers",
+   "cible": "N20.1-joindre-des-fichiers-en-controle",
+   "raison": "envoyer les fichiers : l'envoi et le contrôle en cours (un accepté, un en contrôle, un en cours d'envoi), même fenêtre, même compte"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-en-controle",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-en-controle",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-en-controle",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle",
+   "raison": "« Fermer » : le brouillon d'achat dont des fichiers sont en contrôle, sous la fenêtre"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-en-controle",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-en-controle",
+   "raison": "« Fermer » : le brouillon d'achat dont des fichiers sont en contrôle, sous la fenêtre"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-fichier-trop-lourd",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-fichier-trop-lourd",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-fichier-trop-lourd",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-fichier-trop-lourd",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-fichier-trop-lourd",
+   "index": 44,
+   "libelle": "Envoyer 1 fichier",
+   "cible": "N20.1-joindre-des-fichiers-en-controle",
+   "raison": "envoyer les fichiers : l'envoi et le contrôle en cours (un accepté, un en contrôle, un en cours d'envoi), même fenêtre, même compte"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-meme-fichier-deja-depose",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-meme-fichier-deja-depose",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-meme-fichier-deja-depose",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-meme-fichier-deja-depose",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "« Fermer » : la fiche de l'achat sous la fenêtre « Joindre des fichiers » (même achat, pièce validée de quatre fichiers)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page",
+   "index": 47,
+   "libelle": "Fermer",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "« Fermer » : la fiche de l'achat sous la fenêtre « Joindre des fichiers » (même achat, pièce validée de quatre fichiers)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page",
+   "index": 48,
+   "libelle": "Ajouter 1 fichier",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "« Ajouter 1 fichier » : la fiche de l'achat avec ses fichiers (même achat), pièce validée de quatre fichiers"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-refuses",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-refuses",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-refuses",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-refuses",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-refuses",
+   "index": 44,
+   "libelle": "Envoyer 1 fichier",
+   "cible": "N20.1-joindre-des-fichiers-en-controle",
+   "raison": "envoyer les fichiers : l'envoi et le contrôle en cours (un accepté, un en contrôle, un en cours d'envoi), même fenêtre, même compte"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-vide",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-vide",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-vide",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-des-fichiers-vide",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre « Joindre des fichiers » (même saisie, état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-un-document-a-la-fiche-du-fournisseur",
+   "index": 21,
+   "libelle": "Fermer",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "« Fermer » : la fiche du fournisseur sous la fenêtre « Joindre un document » (même fiche)"
+  },
+  {
+   "page": "N20.1-joindre-un-document-a-la-fiche-du-fournisseur",
+   "index": 32,
+   "libelle": "Fermer",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "« Fermer » : la fiche du fournisseur sous la fenêtre « Joindre un document » (même fiche)"
+  },
+  {
+   "page": "N20.1-joindre-un-document-libelle",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.1-joindre-un-document-libelle",
+   "index": 38,
+   "libelle": "Créer",
+   "cible": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "raison": "créer l'achat : la fiche de l'achat saisi, même compte ; la pièce y est jointe ou signalée manquante"
+  },
+  {
+   "page": "N20.1-joindre-un-document-libelle",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre (état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-un-document-libelle",
+   "index": 51,
+   "libelle": "Fermer",
+   "cible": "E20.1-073-nouvelle-facture-d-achat-fichiers-acceptes-et-documents-joints",
+   "raison": "« Fermer » : le brouillon d'achat sous la fenêtre (état dessiné au plus proche)"
+  },
+  {
+   "page": "N20.1-joindre-un-document-libelle",
+   "index": 52,
+   "libelle": "Joindre 3 fichiers",
+   "cible": "E20.2-fiche-achat-piece-et-documents-joints",
+   "raison": "« Joindre 3 fichiers » : la fiche de l'achat avec ses documents joints (même compte)"
+  },
+  {
+   "page": "N20.2-fiche-achat-piece-bloquee-et-question-du-comptable",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.2-fiche-achat-piece-bloquee-et-question-du-comptable",
+   "index": 42,
+   "libelle": "Ajouter une copie lisible",
+   "cible": "N20.1-joindre-des-fichiers-piece-validee-ajouter-une-page",
+   "raison": "« Ajouter une copie lisible » : la fenêtre « Joindre des fichiers » d'une pièce validée (même achat)"
+  },
+  {
+   "page": "N20.2-fiche-achat-piece-manquante-et-documents-joints",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.2-piece-introuvable",
+   "index": 21,
+   "libelle": "Fournisseurs",
+   "cible": "E20.4-fiche-fournisseur-de-l-etablissement-contact",
+   "raison": "entrée « Fournisseurs » de H. Perrin (même compte) : la fiche d'un fournisseur de l'établissement, seule page « Fournisseurs » de ce compte dans la partie (la liste est dessinée en partie 04)"
+  },
+  {
+   "page": "N20.3-changer-de-compte-case-a-cocher",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "« Fermer » : la fiche du fournisseur sous la fenêtre (même fiche, compte en cours)"
+  },
+  {
+   "page": "N20.3-changer-de-compte-case-a-cocher",
+   "index": 26,
+   "libelle": "Annuler",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "« Annuler » : la fiche du fournisseur sous la fenêtre (même fiche, compte en cours)"
+  },
+  {
+   "page": "N20.3-comparer-un-iban-c-est-le-compte",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-comparer-un-iban-c-est-le-compte",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "« Fermer » : la fiche du fournisseur sous la fenêtre (même fiche)"
+  },
+  {
+   "page": "N20.3-comparer-un-iban-c-est-le-compte",
+   "index": 26,
+   "libelle": "Fermer",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "« Fermer » : la fiche du fournisseur sous la fenêtre (même fiche)"
+  },
+  {
+   "page": "N20.3-comparer-un-iban-ce-n-est-pas-le-compte",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-comparer-un-iban-ce-n-est-pas-le-compte",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "« Fermer » : la fiche du fournisseur sous la fenêtre (même fiche)"
+  },
+  {
+   "page": "N20.3-comparer-un-iban-ce-n-est-pas-le-compte",
+   "index": 26,
+   "libelle": "Fermer",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "« Fermer » : la fiche du fournisseur sous la fenêtre (même fiche)"
+  },
+  {
+   "page": "N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 3,
+   "libelle": "AM A. Morel Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 16,
+   "libelle": "Afficher l’IBAN",
+   "cible": "N20.3-compte-bancaire-iban-affiche",
+   "raison": "afficher l'IBAN entier : la fiche avec l'IBAN affiché et copiable (S. Haddad)"
+  },
+  {
+   "page": "N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 17,
+   "libelle": "Comparer un IBAN",
+   "cible": "N20.3-comparer-un-iban-c-est-le-compte",
+   "raison": "comparer un IBAN : la fenêtre de comparaison (état « c'est le compte enregistré » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-compte-bancaire-a-confirmer-administrateur",
+   "index": 18,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-compte-bancaire-a-confirmer-proprietaire",
+   "index": 25,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-compte-bancaire-fiche-archivee-compte-a-changer",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-compte-bancaire-iban-affiche",
+   "index": 24,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-compte-bancaire-refuse",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-confirmer-le-compte",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-confirmer-le-compte",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "N20.3-compte-bancaire-a-confirmer-proprietaire",
+   "raison": "« Fermer » : la fiche avec le compte à confirmer, sous la fenêtre de confirmation (même fournisseur)"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "N20.3-compte-bancaire-aucun-compte",
+   "raison": "« Fermer » : la fiche du fournisseur sans compte, sous la fenêtre « Enregistrer un compte »"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte",
+   "index": 26,
+   "libelle": "Annuler",
+   "cible": "N20.3-compte-bancaire-aucun-compte",
+   "raison": "« Annuler » : la fiche du fournisseur sans compte, sous la fenêtre « Enregistrer un compte »"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte",
+   "index": 27,
+   "libelle": "Enregistrer le compte",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "compte enregistré par le propriétaire : la fiche avec le compte en cours (même compte)"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-deja-un-autre-fournisseur",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-deja-un-autre-fournisseur",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "N20.3-compte-bancaire-aucun-compte",
+   "raison": "« Fermer » : la fiche du fournisseur sans compte, sous la fenêtre"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-deja-un-autre-fournisseur",
+   "index": 26,
+   "libelle": "Annuler",
+   "cible": "N20.3-compte-bancaire-aucun-compte",
+   "raison": "« Annuler » : la fiche du fournisseur sans compte, sous la fenêtre"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-deja-un-autre-fournisseur",
+   "index": 27,
+   "libelle": "Enregistrer le compte",
+   "cible": "E20.5-fiche-fournisseur-de-la-societe-contact-compte-et-documents",
+   "raison": "compte enregistré par le propriétaire : la fiche avec le compte en cours (même compte)"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-iban-invalide",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-iban-invalide",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "N20.3-compte-bancaire-aucun-compte",
+   "raison": "« Fermer » : la fiche du fournisseur sans compte, sous la fenêtre"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-iban-invalide",
+   "index": 26,
+   "libelle": "Annuler",
+   "cible": "N20.3-compte-bancaire-aucun-compte",
+   "raison": "« Annuler » : la fiche du fournisseur sans compte, sous la fenêtre"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-pays-sans-iban",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-pays-sans-iban",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "N20.3-compte-bancaire-aucun-compte",
+   "raison": "« Fermer » : la fiche du fournisseur sans compte, sous la fenêtre"
+  },
+  {
+   "page": "N20.3-enregistrer-un-compte-pays-sans-iban",
+   "index": 26,
+   "libelle": "Annuler",
+   "cible": "N20.3-compte-bancaire-aucun-compte",
+   "raison": "« Annuler » : la fiche du fournisseur sans compte, sous la fenêtre"
+  },
+  {
+   "page": "N20.3-refuser-le-compte-motif-obligatoire",
+   "index": 23,
+   "libelle": "Changer de compte",
+   "cible": "N20.3-changer-de-compte-case-a-cocher",
+   "raison": "changer de compte : la fenêtre « Changer de compte » (état « la case de l'appel est obligatoire » dessiné, même compte)"
+  },
+  {
+   "page": "N20.3-refuser-le-compte-motif-obligatoire",
+   "index": 25,
+   "libelle": "Fermer",
+   "cible": "N20.3-compte-bancaire-a-confirmer-proprietaire",
+   "raison": "« Fermer » : la fiche avec le compte à confirmer, sous la fenêtre de refus (même fournisseur)"
+  },
+  {
+   "page": "N20.3-refuser-le-compte-motif-obligatoire",
+   "index": 26,
+   "libelle": "Annuler",
+   "cible": "N20.3-compte-bancaire-a-confirmer-proprietaire",
+   "raison": "« Annuler » : la fiche avec le compte à confirmer, sous la fenêtre de refus (même fournisseur)"
+  },
+  {
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-administrateur",
+   "index": 3,
+   "libelle": "AB A. Bernard Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N20.4-carte-comptes-bancaires-a-verifier-proprietaire",
+   "index": 30,
+   "libelle": "Vérifié après appel",
+   "cible": "N20.4-carte-apres-verifie-administrateur",
+   "raison": "« Vérifié après appel » du propriétaire : la carte après le geste est dessinée pour l'administrateur (même société, sans le bouton « Confirmer ») ; le propriétaire garde le même groupe « À confirmer » avec son bouton : même écran, autre compte (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N20.4-carte-apres-verifie-administrateur",
+   "index": 3,
+   "libelle": "AB A. Bernard Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  }
+ ]
+}

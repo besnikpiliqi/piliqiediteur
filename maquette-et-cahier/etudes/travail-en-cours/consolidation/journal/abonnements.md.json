@@ -1,0 +1,880 @@
+{
+ "fichier": "abonnements.md",
+ "anciennes": [
+  {
+   "ligne": 1,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:1",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 2,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:2",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 3,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:3",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 4,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:4",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 5,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:5",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 6,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:6",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 7,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:7",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 8,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:8",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 9,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:9",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 10,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:10",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 11,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:11",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 12,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:12",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 13,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:13",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 14,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:14",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 15,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:15",
+   "S": [
+    "S104",
+    "partage"
+   ],
+   "disparait": "Q24.1 ouverte, le « prix fictif »"
+  },
+  {
+   "ligne": 16,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:16",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 17,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:17",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 18,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:18",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 19,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:19",
+   "S": [
+    "S104"
+   ],
+   "disparait": "« et la formule et son prix sont sa décision » (les formules sont décidées, Q24.1 close)"
+  },
+  {
+   "ligne": 20,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:20",
+   "S": [
+    "S096"
+   ],
+   "disparait": "« l'abonnement d'un établissement » (le premier établissement ouvert est compris dans la formule) ; « une société sans établissement […] ne sont jamais facturées » devient « ne paie rien un jour où aucun de ses établissements n'est ouvert »"
+  },
+  {
+   "ligne": 21,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:21",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 22,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:22",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 23,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:23",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 24,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:24",
+   "S": [
+    "S105",
+    "S253"
+   ],
+   "disparait": "le prix « par établissement compté », les « limites », « Q24.1, ouverte », « une autre ligne de prix (part de la société, option) ne naît qu'avec la formule acceptée »"
+  },
+  {
+   "ligne": 25,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:19",
+   "S": [
+    "S106"
+   ],
+   "disparait": "les formules à construire par Claude d'après les logiciels comparables, la base « avec des limites (exemple de l'éditeur : 15 € par mois et 50 factures) », soumises à Q24.1 ; sa mention (décision de l'éditeur du 14/12/2026) passe sur la ligne des quatre formules"
+  },
+  {
+   "ligne": 26,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:19",
+   "S": [
+    "S106"
+   ],
+   "disparait": "la Légère (15 €, 50 factures), l'Étendue à 29 € et 300 factures, la Complète à 49 € sans limite, le prix par établissement compté, « l'API et le paiement en ligne compris si l'éditeur les accepte »"
+  },
+  {
+   "ligne": 27,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:39",
+   "S": [
+    "S107"
+   ],
+   "disparait": "le compte par établissement ; l'exclusion des factures d'acompte"
+  },
+  {
+   "ligne": 28,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:33",
+   "S": [
+    "S108"
+   ],
+   "disparait": "le supplément de 0,20 € HT par facture au-delà de la limite (désormais 0,30 € HT) ; le plafond « sans que ce mois coûte jamais plus que ses jours comptés et ses factures dans une seule formule plus haute que la plus basse du mois » (décision de Claude du 14/12/2026), remplacé par la décision de l'éditeur des 16 et 17/12/2026"
+  },
+  {
+   "ligne": 29,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:40",
+   "S": [
+    "S109"
+   ],
+   "disparait": "le seul compte par établissement"
+  },
+  {
+   "ligne": 30,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:41",
+   "S": [
+    "S110"
+   ],
+   "disparait": "« par établissement » dans l'e-mail par seuil"
+  },
+  {
+   "ligne": 31,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:42",
+   "S": [
+    "S111"
+   ],
+   "disparait": "« la Légère sans choix » ; « descendre à la fin du jour qu'il choisit »"
+  },
+  {
+   "ligne": 32,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:44",
+   "S": [
+    "S112"
+   ],
+   "disparait": "« les jetons de l'API se suspendent »"
+  },
+  {
+   "ligne": 33,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:24",
+   "S": [
+    "S113"
+   ],
+   "disparait": "« Lien ouvert le … » et les indemnités kilométriques dans chaque formule"
+  },
+  {
+   "ligne": 34,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:25",
+   "S": [
+    "S173"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 35,
+   "etat": "réécrite",
+   "nouvelle": "abonnements-formules.md:26",
+   "S": [
+    "S173"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 36,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:47",
+   "S": [
+    "S114"
+   ],
+   "disparait": "« la limite et le supplément »"
+  },
+  {
+   "ligne": 37,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:25",
+   "S": [
+    "S115"
+   ],
+   "disparait": "« une nouvelle limite ou un nouveau supplément », « une limite plus basse ou un supplément plus haut est une hausse »"
+  },
+  {
+   "ligne": 38,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:48",
+   "S": [
+    "S116"
+   ],
+   "disparait": "« Aucune remise à l'année : PILIQI facture chaque mois les jours comptés »"
+  },
+  {
+   "ligne": 39,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:26",
+   "S": [
+    "S096"
+   ],
+   "disparait": "« un jour compte pour un établissement » : le jour compté se dit pour un établissement en plus et pour la formule, les comptes et les factures en plus ; « un jour où la société est suspendue ne compte pas » souffre l'exception de la suspension par l'éditeur pour faute (S103)"
+  },
+  {
+   "ligne": 40,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:31",
+   "S": [
+    "S103",
+    "S136"
+   ],
+   "disparait": "« Un jour où un seul établissement est suspendu par l'éditeur ne compte pas pour lui » ne vaut plus que pour un motif qui n'est pas une faute ; « un jour de suspension par l'éditeur pour faute compte » (S103, décision de l'éditeur : aucun jour de suspension ne compte)"
+  },
+  {
+   "ligne": 41,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:27",
+   "S": [
+    "S117"
+   ],
+   "disparait": "« une ligne « Espace du cabinet » au prix d'un établissement de sa formule »"
+  },
+  {
+   "ligne": 42,
+   "etat": "supprimée",
+   "nouvelle": "abonnements-formules.md:28",
+   "S": [
+    "S117"
+   ],
+   "disparait": "« chacune a toutes ses fonctions » pour un cabinet lié ou un expert-comptable déclaré, qui ne sont que dans la Complète ; « la formule d'une société ne change jamais ce que lisent ou font son cabinet lié et son expert-comptable déclaré » ne vaut plus que dans la Complète"
+  },
+  {
+   "ligne": 43,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:32",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 44,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:33",
+   "S": [
+    "S118"
+   ],
+   "disparait": "le prix « HT et TTC par établissement et par mois »"
+  },
+  {
+   "ligne": 45,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:34",
+   "S": [
+    "S119",
+    "S139"
+   ],
+   "disparait": "le prix unique d'un établissement"
+  },
+  {
+   "ligne": 46,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:35",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 47,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:36",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 48,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:37",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 49,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:38",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 50,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:39",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 51,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:40",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 52,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:41",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 53,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:42",
+   "S": [
+    "S120"
+   ],
+   "disparait": "« pour les jours comptés du mois écoulé » seuls, et la facture unique par mois"
+  },
+  {
+   "ligne": 54,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:45",
+   "S": [
+    "S121",
+    "S136"
+   ],
+   "disparait": "« une ligne par établissement compté » au prix de la formule ; « un jour sous deux formules compte à la formule de ce jour, sur sa ligne » (voir « Un mois où la formule a changé »)"
+  },
+  {
+   "ligne": 55,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:46",
+   "S": [
+    "S122"
+   ],
+   "disparait": "« le supplément s'imprime sous elle, avec le nombre de factures au-delà et le plafond appliqué, à la TVA de son territoire »"
+  },
+  {
+   "ligne": 56,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:47",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 57,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:48",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 58,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:49",
+   "S": [
+    "S123"
+   ],
+   "disparait": "« une facture émise en retard reporte son échéance d'autant », dit désormais par « le quatorzième jour après son envoi s'il tombe plus tard »"
+  },
+  {
+   "ligne": 59,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:50",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 60,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:51",
+   "S": [
+    "S124"
+   ],
+   "disparait": "la TVA de chaque ligne au territoire de l'établissement compté"
+  },
+  {
+   "ligne": 61,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:52",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 62,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:53",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 63,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:54",
+   "S": [
+    "S125"
+   ],
+   "disparait": "l'import en charge dans toute formule"
+  },
+  {
+   "ligne": 64,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:55",
+   "S": [
+    "partage"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 65,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:56",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 66,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:57",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 67,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:58",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 68,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:59",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 69,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:60",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 70,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:61",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 71,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:62",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 72,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:63",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 73,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:64",
+   "S": [
+    "S131"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 74,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:65",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 75,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:66",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 76,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:67",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 77,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:68",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 78,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:69",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 79,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:70",
+   "S": [
+    "S182"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 80,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:71",
+   "S": [
+    "S182"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 81,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:72",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 82,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:73",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 83,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:74",
+   "S": [
+    "S126"
+   ],
+   "disparait": "« ni une limite de formule »"
+  },
+  {
+   "ligne": 84,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:75",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 85,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:76",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 86,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:77",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 87,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:78",
+   "S": [
+    "S100"
+   ],
+   "disparait": "« puis le départ » sans date : le départ ne s'ouvre qu'une fois la résiliation prise effet"
+  },
+  {
+   "ligne": 88,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:79",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 89,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:80",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 90,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:81",
+   "S": [
+    "S094",
+    "S182"
+   ],
+   "disparait": "la reprise sans formule précisée"
+  },
+  {
+   "ligne": 91,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:82",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 92,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:83",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 93,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:84",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 94,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:85",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 95,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:86",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 96,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:87",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 97,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:88",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 98,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:89",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 99,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:90",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 100,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:91",
+   "S": [
+    "S135",
+    "S136"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 101,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:92",
+   "S": [
+    "S127"
+   ],
+   "disparait": "le seul compte par établissement"
+  },
+  {
+   "ligne": 102,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:93",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 103,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:94",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 104,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:95",
+   "S": [
+    "S128"
+   ],
+   "disparait": ""
+  },
+  {
+   "ligne": 105,
+   "etat": "inchangée",
+   "nouvelle": "abonnements.md:96",
+   "S": [],
+   "disparait": ""
+  },
+  {
+   "ligne": 106,
+   "etat": "réécrite",
+   "nouvelle": "abonnements.md:97",
+   "S": [
+    "S173"
+   ],
+   "disparait": "« Les lignes de « Abonnements · formules » qui disent remplacer une ligne d'ici la remplacent : la ligne remplacée reste écrite, mais ne vaut plus. »"
+  }
+ ],
+ "nouvelles_sans_ancienne": [
+  {
+   "nouvelle": "abonnements.md:27",
+   "S": [
+    "S096",
+    "S103"
+   ],
+   "disparait": "« hors une suspension par l'éditeur pour faute » : aucun jour de suspension ne compte, quel que soit le motif (S103, décision de l'éditeur)"
+  },
+  {
+   "nouvelle": "abonnements.md:28",
+   "S": [
+    "S096",
+    "S136",
+    "S103"
+   ],
+   "disparait": "« hors une suspension par l'éditeur pour faute » et « sans faute » du compte des jours (S103, décision de l'éditeur) ; le remboursement à l'année reste réservé à la suspension sans faute"
+  },
+  {
+   "nouvelle": "abonnements.md:29",
+   "S": [
+    "S096"
+   ]
+  },
+  {
+   "nouvelle": "abonnements.md:30",
+   "S": [
+    "S096"
+   ]
+  },
+  {
+   "nouvelle": "abonnements.md:43",
+   "S": [
+    "S120"
+   ]
+  },
+  {
+   "nouvelle": "abonnements.md:44",
+   "S": [
+    "S120",
+    "S139"
+   ]
+  }
+ ]
+}

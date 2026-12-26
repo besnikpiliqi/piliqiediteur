@@ -1,0 +1,4 @@
+étiquette « Retiré » span.fi-badge.gray	21	1	E21.2-101-comptes-colonne-paie
+étiquette « Retiré » span.fi-badge.gray	21	2	E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+étiquette « Retiré » th.rf-tri	2c	5	PR2-postes-reconnus-telephone-v2
+# fin 100 pages

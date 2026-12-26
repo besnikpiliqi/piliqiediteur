@@ -1,0 +1,290 @@
+Tel qu'il est · C173
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0655
+0655
+SARL Troc Multimédia
+Achat-revente d'occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés · IS · TVA trimestrielle (CA3)
+Espace relié depuis le 01/02/2027 CD PR IB
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Journaux
+Mois par mois
+Suivi des pièces
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+Octobre 2027
+Novembre 2027
+Décembre 2027 en cours
+Ventes 30
+Achats 3
+Avoirs 1
+Encaissements 77
+Clôtures de caisse 26
+Ventes · novembre 2027
+Factures du mois (ZIP)
+Exporter (CSV)
+Date
+Pièce
+Libellé
+Nom sur la pièce
+HT
+TVA
+TTC
+01/11/2027
+Z-NTE-2027-0256
+13 tickets au comptoir
+Ventes au comptoir
+1 593,68 €
+318,73 €
+1 912,41 €
+02/11/2027
+Z-NTE-2027-0257
+8 tickets au comptoir
+Ventes au comptoir
+1 575,08 €
+315,02 €
+1 890,10 €
+03/11/2027
+FAC-NTE-2027-000410
+Facture
+Place de marché en ligne
+522,00 €
+104,40 €
+626,40 €
+03/11/2027
+Z-NTE-2027-0258
+21 tickets au comptoir
+Ventes au comptoir
+1 008,19 €
+201,63 €
+1 209,82 €
+04/11/2027
+Z-NTE-2027-0259
+13 tickets au comptoir
+Ventes au comptoir
+1 435,42 €
+287,09 €
+1 722,51 €
+05/11/2027
+FAC-NTE-2027-000411
+Facture
+Place de marché en ligne
+624,00 €
+124,80 €
+748,80 €
+05/11/2027
+Z-NTE-2027-0260
+3 tickets au comptoir
+Ventes au comptoir
+911,33 €
+182,27 €
+1 093,60 €
+06/11/2027
+Z-NTE-2027-0261
+21 tickets au comptoir
+Ventes au comptoir
+1 375,50 €
+275,10 €
+1 650,60 €
+08/11/2027
+Z-NTE-2027-0262
+11 tickets au comptoir
+Ventes au comptoir
+1 690,00 €
+338,00 €
+2 028,00 €
+09/11/2027
+FAC-NTE-2027-000412
+Facture
+Place de marché en ligne
+196,42 €
+39,28 €
+235,70 €
+09/11/2027
+Z-NTE-2027-0263
+7 tickets au comptoir
+Ventes au comptoir
+1 175,18 €
+235,02 €
+1 410,20 €
+10/11/2027
+Z-NTE-2027-0264
+15 tickets au comptoir
+Ventes au comptoir
+1 521,17 €
+304,23 €
+1 825,40 €
+11/11/2027
+Z-NTE-2027-0265
+19 tickets au comptoir
+Ventes au comptoir
+1 669,01 €
+333,80 €
+2 002,81 €
+12/11/2027
+Z-NTE-2027-0266
+12 tickets au comptoir
+Ventes au comptoir
+1 249,76 €
+249,94 €
+1 499,70 €
+13/11/2027
+Z-NTE-2027-0267
+12 tickets au comptoir
+Ventes au comptoir
+1 553,42 €
+310,69 €
+1 864,11 €
+15/11/2027
+FAC-NTE-2027-000413
+Facture
+Place de marché en ligne
+935,45 €
+187,09 €
+1 122,54 €
+15/11/2027
+Z-NTE-2027-0268
+13 tickets au comptoir
+Ventes au comptoir
+607,77 €
+121,55 €
+729,32 €
+16/11/2027
+Z-NTE-2027-0269
+24 tickets au comptoir
+Ventes au comptoir
+1 453,03 €
+290,60 €
+1 743,63 €
+17/11/2027
+Z-NTE-2027-0270
+14 tickets au comptoir
+Ventes au comptoir
+1 766,83 €
+353,38 €
+2 120,21 €
+18/11/2027
+Z-NTE-2027-0271
+10 tickets au comptoir
+Ventes au comptoir
+1 303,67 €
+260,73 €
+1 564,40 €
+19/11/2027
+Z-NTE-2027-0272
+11 tickets au comptoir
+Ventes au comptoir
+1 470,01 €
+294,02 €
+1 764,03 €
+20/11/2027
+Z-NTE-2027-0273
+14 tickets au comptoir
+Ventes au comptoir
+1 634,76 €
+326,94 €
+1 961,70 €
+22/11/2027
+Z-NTE-2027-0274
+8 tickets au comptoir
+Ventes au comptoir
+1 453,41 €
+290,69 €
+1 744,10 €
+23/11/2027
+Z-NTE-2027-0275
+14 tickets au comptoir
+Ventes au comptoir
+1 547,26 €
+309,44 €
+1 856,70 €
+24/11/2027
+Z-NTE-2027-0276
+17 tickets au comptoir
+Ventes au comptoir
+1 425,76 €
+285,14 €
+1 710,90 €
+25/11/2027
+Z-NTE-2027-0277
+10 tickets au comptoir
+Ventes au comptoir
+1 627,58 €
+325,52 €
+1 953,10 €
+26/11/2027
+Z-NTE-2027-0278
+12 tickets au comptoir
+Ventes au comptoir
+1 385,51 €
+277,10 €
+1 662,61 €
+27/11/2027
+Z-NTE-2027-0279
+15 tickets au comptoir
+Ventes au comptoir
+1 387,84 €
+277,57 €
+1 665,41 €
+29/11/2027
+Z-NTE-2027-0280
+17 tickets au comptoir
+Ventes au comptoir
+1 537,26 €
+307,46 €
+1 844,72 €
+30/11/2027
+Z-NTE-2027-0281
+17 tickets au comptoir
+Ventes au comptoir
+1 476,09 €
+295,23 €
+1 771,32 €
+Total · 30 lignes
+39 112,39 €
+7 822,46 €
+46 934,85 €
+TVA collectée par taux 20 % base 39 112,39 € · TVA 7 822,46 €

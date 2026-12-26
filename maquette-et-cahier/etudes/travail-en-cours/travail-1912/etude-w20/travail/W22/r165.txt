@@ -1,0 +1,542 @@
+</style>
+</head>
+<body data-sp="cab">
+<aside class="annotation" aria-label="Annotation de maquette">
+<p class="annotation__titre">
+<svg/>Annotation de maquette · ne se code pas</p>
+<ul class="annotation__liste">
+<li>
+<b class="marque">Modernisé</b> · Écritures du dossier 0427 Atelier Morel en « Tenue par mon cabinet », vues par Paul R., chef de mission : brouillards, écritures validées, mois figés (116 et ses quatre jumeaux).</li>
+<li>
+<b>Ajout</b> · l’état de chaque écriture (« Brouillard », « Validée », « Extournée ») et son auteur « [nom], Cabinet Exemple » ou « Proposée par PILIQI, validée par [nom] » (Q16.4 a) ; un brouillard « Déséquilibrée : il manque 120,00 € au crédit. » ou « Pièce à indiquer » (D5, D1) ; « Modifié par Paul R. le 02/12 » sur le brouillard de Sarah V. (Q16.6 a).</li>
+<li>
+<b>Ajout</b> · la bande des mois de l’exercice (« Figé », « Ouvert ») et « Figer novembre » au chef de mission : un mois figé ne reçoit plus d’écriture (M16.29) ; le filtre « État » et le compteur des brouillards ; « Nouvelle écriture » ouvre N16.2 ; une écriture ouvre N16.6.</li>
+<li>
+<b>Ajout</b> · la carte « Remise du FEC à la société » en « Tenue par mon cabinet » (N13.4) ; « Produire le FEC du dossier » pour un dossier non lié ou hors de PILIQI, sans remise.</li>
+<li>
+<b>Changé</b> · le total de l’en-tête « 117 écritures · 4 348 431,41 € au débit » se lit dans les soldes, jamais en additionnant les lignes (F16.7) ; l’écriture du rachat du livre de police dit « Bon de rachat · livre de police n° … » (F16.15).</li>
+<li>
+<b>Retiré</b> · le bandeau « Écran proposé par le cahier des charges » (F16.1) ; rien d’autre : les filtres Journal, Mois, Rechercher, « Nouvelle écriture » et « Afficher 40 de plus » se gardent.</li>
+<li>
+<b>Ajout</b> · l’onglet « Ventes et achats » s’ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).</li>
+<li>
+<b>Données fixes</b> · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d’après « Équipes des dossiers » (F26.22).</li>
+<li>
+<b>Q16.4, recommandation appliquée (a)</b> · les écritures tirées des documents de PILIQI naissent en proposition et le cabinet les valide ; elles disent « Proposée par PILIQI, validée par [nom] ».</li>
+<li>
+<b>Q16.6, recommandation appliquée (a)</b> · le brouillard se modifie ou se supprime par son auteur et par qui peut valider (propriétaire, collaborateur comptable, chef de mission, signataire) ; l’assistant ne touche que les siens ; « modifié par [nom] le JJ/MM » ; chaque changement s’inscrit au journal d’audit.</li>
+<li>
+<b>D5</b> · brouillard libre ; validation : au moins deux lignes, équilibre au centime, comptes valides, auxiliaire pour un compte de tiers, pièce indiquée.</li>
+<li>
+<b>Retiré</b> · l’entrée de menu « À traiter » : l’écran 216 est retiré, ce qui reste à faire se rassemble dans l’« À faire » de l’accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).</li>
+<li>
+<b>Changé</b> · Journaux du dossier 0427, ceux de la règle (mêmes règles que la société ; propositions bâties par ses règles de génération, qui donnent son journal à chaque écriture) : « VT » → « VT-ATM » (« 2027-VT-0214 » et « 2027-VT-0201 » → « 2027-VT-ATM-0214 » et « 2027-VT-ATM-0201 »), « AC » → « AC-ATM » pour la facture de Quincaillerie Martel (« 2027-AC-0231 » → « 2027-AC-ATM-0231 ») ; « AC » → « CH » pour le brouillard de la facture reçue de Menuiserie Fabre, une prestation de sous-traitance : une facture reçue de frais s’importe en charge ; « OD » et « AN » restent. Les comptes de six chiffres restent : plan standard du cabinet (production-comptable-du-cabinet.md l. 17 ; production-comptable-du-cabinet.md l. 18 ; production-comptable-du-cabinet.md l. 23 ; comptabilite.md l. 25 ; comptabilite.md l. 50 ; comptabilite.md l. 26 ; missions-du-cabinet.md l. 22 ; donnees-fixes-des-images.md l. 91 ; facture-electronique.md l. 43 ; comptabilite.md l. 47).</li>
+<li>
+<b>Changé</b> · brouillon n° 117 : « 02/12 CH Menuiserie Fabre FA-2027-0912 · Inès B. · Pièce à indiquer · 1 260,00 € » (611000, 445660 et 401000 Menuiserie Fabre) devient « 02/12 OD Indemnités kilométriques de novembre · J. Morel · brouillon n° 117 · Inès B., Cabinet Exemple · Pièce à indiquer · 1 260,00 € » (625100 Voyages et déplacements 1 260,00 au débit, 455000 Associés · comptes courants · J. Morel 1 260,00 au crédit) : une facture reçue devient une charge, jamais un brouillard ; la facture de Menuiserie Fabre est la charge MF-0412 du 26/11/2027, payée et lettrée (QM45, option a). La partie « « AC » → « CH » pour le brouillard de la facture reçue de Menuiserie Fabre » de la ligne « Journaux du dossier 0427 » ne vaut plus (comptabilite.md l. 22 ; comptabilite.md l. 26 ; comptabilite.md l. 38 ; comptabilite.md l. 47 ; production-comptable-du-cabinet.md l. 23 ; donnees-fixes-des-images.md l. 100).</li>
+<li>
+<b>Changé</b> · « 28/11 AC-ATM Quincaillerie Martel QM-5631 · 2027-AC-ATM-0231 · Paul R. » devient « 28/11 CH Quincaillerie Martel QM-5631 · Proposée par PILIQI, validée par Paul R. » : Atelier Morel · Grands Champs n’a que « Chantiers », sans facture d’achat ni journal AC-ATM ; la facture est une charge, proposée depuis la pièce (QM46, option a). La partie « « AC » → « AC-ATM » pour la facture de Quincaillerie Martel (« 2027-AC-0231 » → « 2027-AC-ATM-0231 ») » de la ligne « Journaux du dossier 0427 » ne vaut plus (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; comptabilite.md l. 47 ; production-comptable-du-cabinet.md l. 23 ; donnees-fixes-des-images.md l. 101).</li>
+<li>
+<b>Changé</b> · Écriture de Quincaillerie Martel : « 28/11 CH Quincaillerie Martel QM-5631 » devient « 09/11 CH Quincaillerie Martel QM-5631 » (date de sa pièce, comme R16.3, R16.6 et N16.6) ; la page ne montre pas la ligne du 18/11 (honoraires de novembre) : la ligne reste la dernière, dans l’ordre des dates ; les lignes de cette bande qui la datent du 28/11 ne valent plus (comptabilite.md l. 25 ; donnees-fixes-des-images.md l. 101).</li>
+<li>
+<b>Changé</b> · Forme des numéros de facture d’Atelier Morel · Grands Champs : « F2027-0214 » devient « FAC-ATM-2027-000214 » et « F2027-0201 » devient « FAC-ATM-2027-000201 » (titres des deux factures de vente), et chaque pièce « 2027-VT-ATM-0214 » et « 2027-VT-ATM-0201 » devient « FAC-ATM-2027-000214 » et « FAC-ATM-2027-000201 » ; les lignes de cette bande qui donnent l’ancienne forme ne valent plus (documents-de-vente.md l. 27, l. 28, l. 33 et l. 37).</li>
+<li>
+<b>Changé</b> · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : un onglet ne s’y montre qu’aux rôles qui le lisent. Retiré : « Paie et DSN » (ouvert au gestionnaire de paie et au signataire) ; « Juridique » (ouvert au juriste et au signataire). La barre devient « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers ; QM73, décision de Claude, option recommandée).</li>
+<li>
+<b>Données fixes</b> · Ajout, au-dessus de la ligne du 09/11 de Quincaillerie Martel, de la ligne du 18/11 que montre N13.4 : « 18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) FAC-CAB-2027-000289 · Proposée par PILIQI, validée par Inès B. Validée 1 068,00 € », avec 622600 Honoraires 890,00 €, 445660 TVA déductible sur autres biens et services 178,00 € et 401000 Fournisseurs · Cabinet Exemple 1 068,00 € ; « Affichage de 1 à 6 sur 117 écritures » → « Affichage de 1 à 7 sur 117 écritures » (comptabilite.md l. 25 ; donnees-fixes-des-images.md l. 120).</li>
+<li>
+<b>Ajout</b> · Les lignes d’avant de U02 et U03 (plan S), dont « Ajout, au-dessus de la ligne du 09/11 de Quincaillerie Martel, de la ligne du 18/11 que montre N13.4 » sur cette page, citent comptabilite.md l. 25, qui dit qu’une écriture générée naît validée et ne fixe pas l’ordre d’une liste : aucune règle n’écrit cet ordre ; la liste suit celui de N13.4, de la plus récente à la plus ancienne (affichage seul, aucune règle ne change). La ligne d’avant n’est pas réécrite (comptabilite.md l. 25 ; consignes-dessin-s.md l. 20 et l. 21 (la bande d’avant ne se réécrit jamais)).</li>
+<li>
+<b>Ajout</b> · La ligne d’avant de V21 (plan T) cite consignes-dessin-s.md, qui n’est pas une règle : l’ordre de la liste est un choix d’affichage seul, aucune règle ne change ; la ligne d’avant n’est pas réécrite (affichage seul, aucune règle ne change ; comptabilite.md l. 25 ne fixe aucun ordre).</li>
+<li>
+<b>Changé</b> · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).</li>
+<li>
+<b>Changé</b> · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).</li>
+</ul>
+</aside>
+<div id="app">
+<header class="top">
+  <button class="ib ham" aria-label="Ouvrir le menu">
+<svg/>
+</button>
+  <div class="brand">
+<span class="logo" aria-hidden="true">P</span>
+<span class="bn">PILIQI</span>
+<span class="bctx">Espace du cabinet</span>
+</div>
+  <button class="srch">
+<svg/>
+<span>Rechercher</span>
+<kbd>Ctrl K</kbd>
+</button>
+  <span class="sp">
+</span>
+  <button class="ib bell" aria-label="Notifications">
+<svg/>
+<span class="badge">5</span>
+</button>
+  <button class="who" aria-label="Menu du compte">
+<span class="av av-cab " title="Paul R. · Membre du cabinet">PR</span>
+<span class="who-t">
+<b>Paul R.</b>
+<small>Membre du cabinet</small>
+</span>
+<svg/>
+</button>
+  </header>
+<div class="shell">
+<nav class="side" id="side" aria-label="Menu principal">
+<button class="fi-ten">
+<span class="tav">CA</span>
+<span style="min-width:0">
+<b>Cabinet Exemple</b>
+<small>SIREN <span class="nombre-fixe">009 900 119</span>
+</small>
+</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Accueil</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Dossiers</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Membres et équipes</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Identité du cabinet</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Vérification</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Télécharger les documents</span>
+</button>
+<div class="nsep" role="separator">
+</div>
+<button class="ni">
+<svg/>
+<span class="nl">Portefeuille</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Échéancier</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Messagerie</span>
+</button>
+<div class="ng">Mes dossiers</div>
+<button class="ni on">
+<span class="dsq c-a" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0427</span> Atelier Morel</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-b" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0512</span> Hôtel des Tilleuls</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-c" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0388</span> Dr A. K.</span>
+<span class="ld" title="Non relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-d" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0633</span> Lebrun Mobile</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-e" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0641</span> Mobile Express</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-f" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0655</span> Troc Multimédia</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-g" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0702</span> Maison Ferrand</span>
+<span class="ld on" title="Espace relié">
+</span>
+</button>
+<button class="ni">
+<span class="dsq c-i" aria-hidden="true">
+</span>
+<span class="nl">
+<span class="nd">0731</span> Café Rivoli</span>
+<span class="ld" title="Non relié">
+</span>
+</button>
+<div class="ng">Cabinet</div>
+<button class="ni">
+<svg/>
+<span class="nl">Veille et mises à jour</span>
+</button>
+<button class="ni">
+<svg/>
+<span class="nl">Journal des dossiers</span>
+</button>
+<button class="ni ni--version" type="button">
+<svg/>
+<span class="nl">Règles fiscales 2027.4<small class="ni__petit">Veille et mises à jour</small>
+</span>
+</button>
+</nav>
+<div class="scrim">
+</div>
+<main class="main" id="main">
+<div class="page-m1">
+<nav class="petit13" aria-label="Fil d’Ariane">
+<a class="lien-discret" href="#">Dossiers</a> › Dossier 0427</nav>
+<section class="carte">
+<div class="fiche13">
+<span class="avatar avatar--grand" style="background:var(--m1-accent-fond)">0427</span>
+<div class="fiche13__noms">
+<h2>SAS Atelier Morel</h2>
+<div class="fiche13__ligne">
+<span>Menuiserie et agencement · 7 salariés</span>
+</div>
+</div>
+<span class="pile13">
+<span class="av13 av13--sig" title="Claire D.">CD</span>
+<span class="av13 av13--chef" title="Paul R.">PR</span>
+<span class="av13" title="Inès B.">IB</span>
+<span class="av13" title="Sarah V.">SV</span>
+<span class="av13" title="Marc L.">ML</span>
+</span>
+</div>
+</section>
+<div class="chips14">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Lié depuis le 11/01/2027</span>
+</div>
+<div class="bloc-onglets13">
+<div class="filtres">
+<button class="filtre">Synthèse</button>
+<button class="filtre">Fiche</button>
+<button class="filtre">Pièces</button>
+<button class="filtre">Ventes et achats</button>
+<button class="filtre">Charges</button>
+<button class="filtre">Banque</button>
+<button class="filtre filtre--actif">Écritures</button>
+<button class="filtre">Comptes</button>
+<button class="filtre">TVA</button>
+<button class="filtre">Contrôles</button>
+<button class="filtre">Conseil et IS</button>
+<button class="filtre">Mission</button>
+<button class="filtre">Échanges</button>
+</div>
+</div>
+<div class="bandeau bandeau--gris">
+<svg/>
+<div class="bandeau__corps">
+<p class="bandeau__titre">Tenue par mon cabinet</p>
+<p class="bandeau__texte">Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.</p>
+</div>
+</div>
+<p class="roles-ici13">
+<span>Votre rôle dans ce dossier :</span>
+<span class="role13 role13--chef">Chef de mission</span>
+<span>fige les mois, valide les travaux d’inventaire et produit le FEC</span>
+</p>
+<div class="pile-cartes13">
+<section class="carte">
+<div class="carte__tete">
+<h2 class="carte__titre">
+<svg/>Écritures de l’exercice 2027</h2>
+</div>
+<div class="barre-outils">
+<span class="select13">
+<span>Journal : tous</span>
+<svg/>
+</span>
+<span class="select13">
+<span>Mois : tous</span>
+<svg/>
+</span>
+<span class="select13">
+<span>État : tous</span>
+<svg/>
+</span>
+</div>
+<div class="barre-outils">
+<label class="champ-recherche">
+<svg/>
+<input type="search" placeholder="Rechercher une écriture" aria-label="Rechercher une écriture">
+</label>
+<a class="bouton bouton--principal" href="#">
+<svg/>Nouvelle écriture</a>
+</div>
+<p class="petit13">117 écritures · 4 348 431,41 € au débit · 3 brouillards</p>
+<div class="mois13" aria-label="Mois de l’exercice 2027">
+<span class="mois13--fige">Janv.<small>Figé</small>
+</span>
+<span class="mois13--fige">Févr.<small>Figé</small>
+</span>
+<span class="mois13--fige">Mars<small>Figé</small>
+</span>
+<span class="mois13--fige">Avr.<small>Figé</small>
+</span>
+<span class="mois13--fige">Mai<small>Figé</small>
+</span>
+<span class="mois13--fige">Juin<small>Figé</small>
+</span>
+<span class="mois13--fige">Juil.<small>Figé</small>
+</span>
+<span class="mois13--fige">Août<small>Figé</small>
+</span>
+<span class="mois13--fige">Sept.<small>Figé</small>
+</span>
+<span class="mois13--fige">Oct.<small>Figé</small>
+</span>
+<span class="mois13--courant">Nov.<small>Ouvert</small>
+</span>
+<span>Déc.<small>Ouvert</small>
+</span>
+</div>
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Figer novembre</a>
+</div>
+<div class="pile-cartes13" style="gap:10px">
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">03/12</span>
+<span class="code13">OD</span>
+<span>
+<b>Loyer de décembre</b>
+<span class="ecriture13__qui">brouillon n° 118 · Sarah V., Cabinet Exemple</span>
+<span class="ecriture13__qui" style="color:var(--m1-att-texte)">Déséquilibrée : il manque 120,00 € au crédit.</span>
+</span>
+<span class="chips14">
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>Brouillard</span>
+<span class="pastille pastille--danger">
+<span class="pastille__point">
+</span>Déséquilibrée</span>
+</span>
+<span class="ecriture13__montant">3 120,00 €</span>
+</div>
+<div class="ecriture13__lignes">
+<div>
+<span>613200</span>
+<span>Loyers immobiliers</span>
+<span>3 120,00</span>
+<span>
+</span>
+</div>
+<div>
+<span>512000</span>
+<span>Banque</span>
+<span>
+</span>
+<span>3 000,00</span>
+</div>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">02/12</span>
+<span class="code13">OD</span>
+<span>
+<b>Indemnités kilométriques de novembre · J. Morel</b>
+<span class="ecriture13__qui">brouillon n° 117 · Inès B., Cabinet Exemple</span>
+<span class="ecriture13__qui" style="color:var(--m1-att-texte)">Indiquez la pièce de cette écriture : un document, un fichier ou une pièce interne.</span>
+</span>
+<span class="chips14">
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>Brouillard</span>
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>Pièce à indiquer</span>
+</span>
+<span class="ecriture13__montant">1 260,00 €</span>
+</div>
+<div class="ecriture13__lignes">
+<div>
+<span>625100</span>
+<span>Voyages et déplacements</span>
+<span>1 260,00</span>
+<span>
+</span>
+</div>
+<div>
+<span>455000</span>
+<span>Associés · comptes courants · J. Morel</span>
+<span>
+</span>
+<span>1 260,00</span>
+</div>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">30/11</span>
+<span class="code13">OD</span>
+<span>
+<b>Loyer de novembre</b>
+<span class="ecriture13__qui">brouillon n° 112 · Sarah V., Cabinet Exemple</span>
+<span class="ecriture13__qui" style="color:var(--m1-att-texte)">Modifié par Paul R. le 02/12</span>
+</span>
+<span class="chips14">
+<span class="pastille pastille--attention">
+<span class="pastille__point">
+</span>Brouillard</span>
+</span>
+<span class="ecriture13__montant">1 260,00 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">02/12</span>
+<span class="code13">VT-ATM</span>
+<span>
+<b>Facture FAC-ATM-2027-000214 Crèche Les Lutins</b>
+<span class="ecriture13__qui">FAC-ATM-2027-000214 · Proposée par PILIQI, validée par Inès B.</span>
+</span>
+<span class="chips14">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+</span>
+<span class="ecriture13__montant">4 980,00 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">01/12</span>
+<span class="code13">VT-ATM</span>
+<span>
+<b>Facture FAC-ATM-2027-000201 Agence Lumen</b>
+<span class="ecriture13__qui">FAC-ATM-2027-000201 · Proposée par PILIQI, validée par Inès B.</span>
+</span>
+<span class="chips14">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+</span>
+<span class="ecriture13__montant">14 880,00 €</span>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">18/11</span>
+<span class="code13">CH</span>
+<span>
+<b>Cabinet Exemple · Honoraires de novembre (forfait mensuel)</b>
+<span class="ecriture13__qui">FAC-CAB-2027-000289 · Proposée par PILIQI, validée par Inès B.</span>
+</span>
+<span class="chips14">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+</span>
+<span class="ecriture13__montant">1 068,00 €</span>
+</div>
+<div class="ecriture13__lignes">
+<div>
+<span>622600</span>
+<span>Honoraires</span>
+<span>890,00</span>
+<span>
+</span>
+</div>
+<div>
+<span>445660</span>
+<span>TVA déductible sur autres biens et services</span>
+<span>178,00</span>
+<span>
+</span>
+</div>
+<div>
+<span>401000</span>
+<span>Fournisseurs · Cabinet Exemple</span>
+<span>
+</span>
+<span>1 068,00</span>
+</div>
+</div>
+</div>
+<div class="ecriture13">
+<div class="ecriture13__tete">
+<span style="font-variant-numeric:tabular-nums">09/11</span>
+<span class="code13">CH</span>
+<span>
+<b>Quincaillerie Martel QM-5631</b>
+<span class="ecriture13__qui">Proposée par PILIQI, validée par Paul R.</span>
+</span>
+<span class="chips14">
+<span class="pastille pastille--ok">
+<span class="pastille__point">
+</span>Validée</span>
+</span>
+<span class="ecriture13__montant">223,80 €</span>
+</div>
+</div>
+</div>
+<p class="petit13">Affichage de 1 à 7 sur 117 écritures · 40 par page</p>
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Afficher 40 de plus</a>
+</div>
+</section>
+<section class="carte">
+<div class="carte__tete">
+<h2 class="carte__titre">
+<svg/>Remise du FEC à la société</h2>
+</div>
+<div class="dd16">
+<span>Exercice 2026</span>
+<b>FEC remis à la société le 21/02/2027 par Cabinet Exemple</b>
+</div>
+<div class="dd16">
+<span>Exercice 2027</span>
+<b>Pas encore : le FEC se produit après la clôture de l’exercice</b>
+</div>
+<div class="gestes13">
+<a class="bouton bouton--secondaire" href="#">
+<svg/>Produire le FEC de 2026</a>
+<span class="geste-refuse13">
+<svg/>Remettre le FEC de 2027</span>
+</div>
+<p class="petit13">Le FEC que vous remettez devient celui de la société. Il se produit avec un code de double authentification, par le chef de mission.</p>
+</section>
+</div>
+</div>
+</main>
+</div>
+</div>
+</body>
+</html>

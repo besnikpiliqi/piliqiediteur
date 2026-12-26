@@ -1,0 +1,125 @@
+Aperçu avant émission · situation n° 2 · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu avant émission · situation de travaux : la facture de situation n° 2 du chantier Le Bihan telle qu'elle s'imprimera, sans numéro (le brouillon est numéroté à son émission) et marquée « Aperçu », ouverte par « Aperçu » (hebergement-chantiers-location.md l. 67 ; documents-de-vente.md l. 25).
+Ajout · numéro de situation, avancement de chacune des lignes, acomptes déduits, retenue de garantie, net à payer (hebergement-chantiers-location.md l. 67 et l. 75).
+Ajout · mentions de la facture (pénalités, indemnité forfaitaire, pas d'escompte) et attestation d'assurance décennale en pièce jointe, le PDF s'achevant par elle (documents-de-vente.md l. 46 et l. 62 ; hebergement-chantiers-location.md l. 93).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Chantiers
+M. et Mme Le Bihan
+Nouvelle situation
+Chantier
+Client M. et Mme Le Bihan
+Chantier 8 rue de l'Exemple, 35000 Rennes
+Devis DEV-RRN-2027-000058
+Retenue de garantie 5 % du TTC de chaque situation
+Date de la situation
+[CHAMP 03/12/2027]
+Numéro de situation
+[CHAMP Situation n° 2]
+Numéro de la facture : série FAC, continue et sans trou.
+Avancement des lignes
+Ligne du devis
+TTC au devis
+Avancement du dernier document
+Nouvel avancement
+TTC de la situation
+Salle de bains
+12 000,00 €
+60 %
+[CHAMP 85] %
+3 000,00 €
+Cuisine
+6 000,00 €
+60 %
+[CHAMP 85] %
+1 500,00 €
+Peinture des pièces
+2 000,00 €
+60 %
+[CHAMP 85] %
+500,00 €
+Calcul
+Total TTC de la situation 5 000,00 €
+Montant HT 4 545,45 €
+TVA à 10 % 454,55 €
+Retenue de garantie (5 % du TTC) − 250,00 €
+Acomptes imputés − 0,00 € (3 000,00 € déjà imputés sur la situation n° 1)
+Net à payer 4 750,00 €
+Mentions et pièces jointes
+Portée par le devis
+Certification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027
+Jointe
+Attestation d'assurance décennale : Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, en vigueur au 03/12/2027
+Aperçu Émettre la situation Annuler
+Aperçu avant émission · Situation n° 2
+M. et Mme Le Bihan · rien n'est émis tant que vous n'avez pas émis la situation
+Mobile Express · Rennes · Rénovation Entreprise de travaux
+M. et Mme Le Bihan 8 rue de l'Exemple, 35000 Rennes
+Facture de situation n° 2
+Aperçu Sans numéro : la facture est numérotée à son émission, dans la série FAC · date de la situation 03/12/2027 · devis DEV-RRN-2027-000058
+Ligne du devis
+TTC au devis
+Avancement cumulé
+TTC de la situation
+Salle de bains
+12 000,00 €
+60 % → 85 %
+3 000,00 €
+Cuisine
+6 000,00 €
+60 % → 85 %
+1 500,00 €
+Peinture des pièces
+2 000,00 €
+60 % → 85 %
+500,00 €
+Total TTC de la situation 5 000,00 €
+Montant HT 4 545,45 €
+TVA à 10 % 454,55 €
+Retenue de garantie (5 % du TTC) − 250,00 €
+Acomptes imputés − 0,00 € (3 000,00 € déjà imputés sur la situation n° 1)
+Net à payer 4 750,00 €
+Mentions
+Certification du client portée sur le devis n° DEV-RRN-2027-000058 accepté le 12/07/2027.
+Pénalités de retard : 3 fois le taux d'intérêt légal ; indemnité forfaitaire de recouvrement : 40 € ; pas d'escompte.
+Pièce jointe
+Attestation d'assurance décennale : Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, en vigueur au 03/12/2027. Le PDF s'achève par elle.
+Page 1 sur 2
+Fermer

@@ -1,0 +1,169 @@
+Importer un inventaire d'ouverture · aperçu
+Annotation de maquette · ne se code pas
+Nouvel écran · Aperçu d'un fichier d'inventaire d'ouverture : colonnes propres et contrôle de chaque ligne.
+Ajout · les colonnes référence, nom, code-barres, quantité (entière), coût unitaire HT (quatre décimales au plus), taux de TVA, TVA déduite à l'achat, catégorie, unité et contrôle (emails-audit-fichiers.md l. 88).
+Ajout · le contrôle : prête, à vérifier (référence ou code-barres déjà sur un produit de l'établissement) ou refusée avec sa raison (quantité décimale, coût à plus de quatre décimales).
+Données fixes · les lignes, leurs codes-barres (clé EAN-13 vérifiée) et les coûts sont ceux de Montreuil, sauf « Gants tactiles » et « Boîte de rangement USB », inventés pour les deux refus ; la TVA déduite est 20 % du coût, quatre décimales.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; raisons des lignes de l'aperçu en gris 300 en sombre, au lieu du gris 400, sous le seuil sur les lignes en attente ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+Nouvel inventaire d'ouverture
+L'inventaire d'ouverture de l'établissement est validé : le stock bouge désormais par les factures d'achat, les ventes et les avoirs.
+Numéro
+Statut
+Produits
+Valeur du stock HT
+Saisi par
+Validé le
+Actions
+INV-MTR-2027-0001
+Validé
+10
+5 147,73 €
+H. Perrin
+12/01/2027
+Afficher
+Affichage de 1 à 1 sur 1 résultat
+Importer un inventaire d'ouverture
+Un brouillon d'inventaire, jamais un produit
+1 Fichier
+2 Aperçu
+3 Résultat
+8 lignes lues 4 prêtes 2 à vérifier 2 refusées
+N°
+Réf.
+Nom
+Code-barres
+Qté
+Coût HT
+Taux
+TVA déduite
+Catégorie
+Unité
+Contrôle
+1
+CAB-USBC1
+Câble USB-C 1 m
+2713831339468
+21
+5,4800 €
+20 %
+1,0960 €
+Accessoires
+unité
+Prête
+2
+CHG-USBC20
+Chargeur USB-C 20 W
+2711952099049
+31
+12,8700 €
+20 %
+2,5740 €
+Accessoires
+unité
+Prête
+3
+ECO-BT
+Écouteurs Bluetooth
+2713898449940
+14
+20,6200 €
+20 %
+4,1240 €
+Audio
+unité
+Prête
+4
+VTR-IP15
+Verre trempé iPhone 15
+2712019209517
+24
+7,2000 €
+20 %
+1,4400 €
+Protection
+unité
+Prête
+5
+COQ-IP15
+Coque silicone iPhone 15
+2712086319997
+31
+8,6200 €
+20 %
+1,7240 €
+Protection
+unité
+À vérifier Référence déjà sur un produit de l'établissement
+6
+SUP-VOIT
+Support voiture magnétique
+2714233016582
+10
+9,1200 €
+20 %
+1,8240 €
+Accessoires
+unité
+À vérifier Code-barres déjà sur un produit de l'établissement
+7
+GANT-TAC
+Gants tactiles
+2700045678117
+2,5
+3,1000 €
+20 %
+0,6200 €
+Accessoires
+paire
+Refusée Quantité : un nombre entier
+8
+BOX-USB
+Boîte de rangement USB
+2700045678285
+12
+2,12345 €
+20 %
+—
+Accessoires
+boîte
+Refusée Coût : quatre décimales au plus, avec une virgule
+Les lignes refusées sont écartées avec leur raison, les lignes à vérifier restent à cocher : rien n'est créé avant « Créer le brouillon d'inventaire ».
+Annuler Créer le brouillon d'inventaire

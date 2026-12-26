@@ -1,0 +1,19 @@
+button|||| {"réagit":0,"rien":2,"introuvable":2,"erreur":0,"ex":"03:N3.7-historique-des-reglages-fiscaux-corriger « Tout »"}
+button||||on {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"03:N3.9-veille-et-mises-a-jour-loi-retroactive « Règles fiscales 2027.4Veille et mises à jour »"}
+button|||dial| {"réagit":0,"rien":3,"introuvable":1,"erreur":0,"ex":"09:N9.1-connecter-mot-de-passe-incorrect « Afficher le mot de passe »"}
+button||tab|| {"réagit":0,"rien":3,"introuvable":1,"erreur":0,"ex":"05:E5.2-fiche-produit-mouvements « Mouvements »"}
+button||tab||on {"réagit":0,"rien":2,"introuvable":2,"erreur":0,"ex":"1c:images-module-24-N24.1-abonnement-vue-de-l-administrateur « Abonnement »"}
+button|capadd||| {"réagit":0,"rien":2,"introuvable":2,"erreur":0,"ex":"06:E6.1-caisse-connexion-perdue « Ajouter un mode de paiement »"}
+button|chcase||| {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"10:E10.1-ajouter-une-charge-cadeau « Loyer, janvier 2027 : Validée (3 charges) ✓3 »"}
+button|chlm|||on {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"09:E9.7-ajouter-un-type-de-charge « Novembre 2027 Nov. »"}
+button|go||| {"réagit":0,"rien":4,"introuvable":0,"erreur":0,"ex":"03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe « Produits »"}
+button|go|||on {"réagit":0,"rien":2,"introuvable":2,"erreur":0,"ex":"03:E3.1-parametres-fiscaux-exercice-2026-simplifie « Paramètres fiscaux »"}
+button|go|tab||on {"réagit":0,"rien":3,"introuvable":1,"erreur":0,"ex":"04:E4.3-fiche-client-anonymisee « Synthèse »"}
+button|grmvoir||| {"réagit":0,"rien":1,"introuvable":2,"erreur":0,"ex":"22:E22.9-tableau-de-bord-d-un-etablissement-a-faire « Voir les chiffres »"}
+button|lxt|||on {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"04:E4.7-fournisseurs-colonne-siren-et-pays « Services66 proposés à la caisse »"}
+button|pvclcherche||| {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"04:E4.10-creer-facture-vies-indisponible « Chercher un client »"}
+button|pvclpick||| {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"04:E4.10-creer-facture-vies-indisponible « SAS Nettoyage Pro Est »"}
+button|pvprod||| {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"04:E4.10-creer-facture-vies-indisponible « Ajouter un produit »"}
+button|pvserv||| {"réagit":0,"rien":1,"introuvable":3,"erreur":0,"ex":"04:E4.10-creer-facture-vies-indisponible « Ajouter un service »"}
+span||tab||on {"réagit":0,"rien":3,"introuvable":1,"erreur":0,"ex":"14:R14.1-avant-votre-lien « Suivi des pièces0 »"}
+TOTAL {"réagit":41,"rien":33,"introuvable":259,"erreur":0} erreurs JS 0 []

@@ -1,0 +1,491 @@
+{
+ "partie": "21",
+ "nombre_ecrans": 0,
+ "nombre_boutons": 0,
+ "ecrans": [],
+ "au_plus_proche": [
+  {
+   "page": "E21.3-084-remunerations-administrateur-d-une-selection",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "E21.4-donnees-personnelles-du-client-anonymisation-refusee",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-donnees-personnelles-du-client-anonymisation-refusee",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-anonymiser",
+   "index": 38,
+   "libelle": "Noter une demande",
+   "cible": "E21.4-fiche-client-noter-une-demande",
+   "raison": "depuis la fiche d’un entrepreneur individuel : la fenêtre « Noter une demande » dessinée sur la fiche d’un autre client du même établissement"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-anonymiser",
+   "index": 39,
+   "libelle": "Limiter l’utilisation",
+   "cible": "E21.4-fiche-client-limiter-l-utilisation",
+   "raison": "menu « ⋯ » : la fenêtre « Limiter l’utilisation » (dessinée sur la fiche de Camille Roux)"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-menu",
+   "index": 38,
+   "libelle": "Noter une demande",
+   "cible": "E21.4-fiche-client-noter-une-demande",
+   "raison": "depuis la fiche d’un entrepreneur individuel : la fenêtre « Noter une demande » dessinée sur la fiche d’un autre client du même établissement"
+  },
+  {
+   "page": "E21.4-fiche-client-entrepreneur-individuel-menu",
+   "index": 39,
+   "libelle": "Limiter l’utilisation",
+   "cible": "E21.4-fiche-client-limiter-l-utilisation",
+   "raison": "menu « ⋯ » : la fenêtre « Limiter l’utilisation » (dessinée sur la fiche de Camille Roux)"
+  },
+  {
+   "page": "E21.4-fiche-client-limiter-l-utilisation",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-limiter-l-utilisation",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "annuler : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-noter-une-demande",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "fermer la fenêtre : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "E21.4-fiche-client-noter-une-demande",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "E21.4-fiche-client-demandes-de-cette-personne",
+   "raison": "annuler : la fiche du client sous la fenêtre (même client, sans fenêtre)"
+  },
+  {
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 82,
+   "libelle": "Fermer",
+   "cible": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "raison": "fermer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 83,
+   "libelle": "Annuler",
+   "cible": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "raison": "annuler : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "index": 84,
+   "libelle": "Enregistrer",
+   "cible": "F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "raison": "enregistrer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 141,
+   "libelle": "Fermer",
+   "cible": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "raison": "fermer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 142,
+   "libelle": "Annuler",
+   "cible": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "raison": "annuler : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "index": 143,
+   "libelle": "Enregistrer",
+   "cible": "F21.1-202-livre-de-police-completer-la-piece-d-identite",
+   "raison": "enregistrer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 60,
+   "libelle": "2027-150",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 63,
+   "libelle": "2027-149",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 66,
+   "libelle": "2027-148",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 69,
+   "libelle": "2027-147",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 72,
+   "libelle": "2027-146",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 75,
+   "libelle": "2027-145",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 78,
+   "libelle": "2027-144",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 81,
+   "libelle": "2027-143",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 84,
+   "libelle": "2027-142",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 87,
+   "libelle": "2027-141",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 90,
+   "libelle": "2027-140",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 93,
+   "libelle": "2027-139",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 96,
+   "libelle": "2027-138",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 99,
+   "libelle": "2027-137",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 102,
+   "libelle": "2027-136",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 105,
+   "libelle": "2027-135",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 108,
+   "libelle": "2027-134",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 111,
+   "libelle": "2027-133",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 114,
+   "libelle": "2027-132",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 117,
+   "libelle": "2027-131",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 120,
+   "libelle": "2027-130",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 123,
+   "libelle": "2027-129",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 126,
+   "libelle": "2027-128",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 129,
+   "libelle": "2027-127",
+   "cible": "14:R14.1-fenetre-rachat",
+   "raison": "W25 : le numéro d’ordre d’un rachat ouvre le rachat ; le cabinet le lit dans « Ventes et achats », avec son bon signé (cabinet-hors-des-etablissements.md l. 19) : la fenêtre du rachat dessinée pour le cabinet, comme « Fiche du rachat » sur la même ligne"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 134,
+   "libelle": "Fermer",
+   "cible": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "raison": "fermer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 135,
+   "libelle": "Annuler",
+   "cible": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "raison": "annuler : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "index": 136,
+   "libelle": "Enregistrer",
+   "cible": "F21.1-206-livre-de-police-completer-la-piece-d-identite",
+   "raison": "enregistrer : la page sous la fenêtre (le livre du dossier) n’est dessinée qu’avec la fenêtre ouverte, c’est l’état le plus proche"
+  },
+  {
+   "page": "F21.3-E18.3-remunerations-correction-acces",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R21.1-menu-du-cabinet-donnees-personnelles",
+   "index": 41,
+   "libelle": "Ouvrir",
+   "cible": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "raison": "DSN de novembre à déposer (dossier 0427) : l’onglet « Paie et DSN » d’un dossier, dessiné pour Sarah V. (même côté, autre compte et autre dossier)"
+  },
+  {
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R21.2-222-paie-et-dsn-pieces-d-un-salarie",
+   "index": 22,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N21.1-donnees-personnelles-cabinet",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N21.1-fenetre-noter-demande-espace-cabinet-apres",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N21.1-donnees-personnelles-compte-sans-acces",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N21.2-noter-une-demande-reception-le-31-janvier-2028",
+   "index": 32,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.2-noter-une-demande-remplie",
+   "index": 32,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.2-noter-une-demande-transmise-par-piliqi",
+   "index": 32,
+   "libelle": "Noter la demande",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "demande notée : la fiche d’une demande reçue (dessinée pour Camille Roux, autres données)"
+  },
+  {
+   "page": "N21.3-demande-refusee",
+   "index": 20,
+   "libelle": "Voir la réponse",
+   "cible": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "raison": "demande refusée : la réponse avec ses motifs ; seul le PDF « faite en partie » (données gardées, motif, terme) est dessiné, c’est le plus proche"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 23,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite",
+   "raison": "fermer : la fiche sous la fenêtre de la demande faite"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 24,
+   "libelle": "Annuler",
+   "cible": "N21.3-demande-faite",
+   "raison": "annuler : la fiche de la demande faite sous la fenêtre"
+  },
+  {
+   "page": "N21.3-prevenir-mon-cabinet",
+   "index": 25,
+   "libelle": "Envoyer au cabinet",
+   "cible": "N21.3-demande-faite",
+   "raison": "demande transmise au cabinet : la fiche de la demande sous la fenêtre (demande faite, avec « Voir la réponse »)"
+  },
+  {
+   "page": "N21.3-prolonger-refuse-apres-l-echeance",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-echeance-passee",
+   "raison": "fermer le refus : la fiche d’une demande dont l’échéance est passée"
+  },
+  {
+   "page": "N21.3-prolonger-refuse-apres-l-echeance",
+   "index": 28,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-echeance-passee",
+   "raison": "fermer le refus : la fiche d’une demande dont l’échéance est passée"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "index": 26,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande sous l’aperçu"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-acces-avec-export",
+   "index": 27,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-ouverte",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande sous l’aperçu"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "index": 22,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite-en-partie",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande faite en partie"
+  },
+  {
+   "page": "N21.4-pdf-reponse-a-votre-demande-faite-en-partie",
+   "index": 23,
+   "libelle": "Fermer",
+   "cible": "N21.3-demande-faite-en-partie",
+   "raison": "fermer l’aperçu du PDF : la fiche de la demande faite en partie"
+  },
+  {
+   "page": "N21.9-pdf-attestation-de-depart",
+   "index": 29,
+   "libelle": "Enregistrer mon choix",
+   "cible": "N21.8-apres-votre-depart-export-pret",
+   "raison": "choix enregistré : l’écran d’une société résiliée avec l’export prêt (la page sous l’aperçu)"
+  }
+ ]
+}

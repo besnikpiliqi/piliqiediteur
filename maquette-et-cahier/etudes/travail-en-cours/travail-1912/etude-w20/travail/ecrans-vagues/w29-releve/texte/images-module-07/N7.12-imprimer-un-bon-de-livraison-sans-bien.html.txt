@@ -1,0 +1,47 @@
+Imprimer un bon de livraison
+Annotation de maquette · ne se code pas
+Nouvel écran · fenêtre “Imprimer un bon de livraison” de FAC-MTR-2027-000394 ; état “vide”
+Ajout · nouvel écran : fenêtre « Imprimer un bon de livraison » de FAC-MTR-2027-000394 ; état « vide » ; à 390 px : liste (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+Changé · « Étiquettes de prix » (titre) → « Imprimer un bon de livraison » ; Retiré · les produits de la page de départ, leurs prix, le format et l'aperçu des étiquettes (documents-de-vente.md l. 129)
+Ajout · textes de cet état : « Ce document ne porte aucun bien : pas de bon de livraison. » (documents-de-vente.md l. 129 et l. 19 ; ecrans.md l. 71 (point 8 du protocole : sans appel au serveur))
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Imprimer un bon de livraison
+Imprimer un bon de livraison
+Imprimer
+Ce document ne porte aucun bien : pas de bon de livraison.

@@ -1,0 +1,104 @@
+431
+03 1 | menu : plusieurs pages de la partie pour ce c | 0702 Maison Ferrand
+03 1 | menu : plusieurs pages de la partie pour ce c | Échéancier
+03 2 | résultat à nommer | 2 charges à valider
+03 1 | résultat à nommer | 3 charges à valider
+03 3 | résultat à nommer | 5 charges à valider
+03 1 | résultat à nommer | Crédit de TVA de départ à vérifier
+03 1 | résultat à nommer | Nouveau dossier
+03 44 | résultat à nommer | Ouvrir
+03 7 | résultat à nommer | Ouvrir les échanges
+03 1 | résultat à nommer | Ouvrir l’administration de la société
+03 1 | résultat à nommer | Échéancier
+13 6 | résultat à nommer | 3 charges à valider
+13 3 | résultat à nommer | Composer l’équipe de chaque dossier
+13 3 | résultat à nommer | Créer vos membres et déclarer vos experts-comptabl
+13 3 | résultat à nommer | Faire contrôler votre code d’activité (69.20Y ou 6
+13 3 | résultat à nommer | Faire vérifier votre inscription au tableau de l’O
+13 3 | résultat à nommer | Inviter vos clients
+13 3 | résultat à nommer | Saisir le code du courrier recommandé
+13 3 | résultat à nommer | Votre TVA avant PILIQI : avez-vous un crédit de TV
+16 2 | onglet ou filtre : plusieurs pages le montren | Banque
+16 1 | onglet ou filtre : plusieurs pages le montren | Synthèse
+16 1 | onglet ou filtre : plusieurs pages le montren | Écritures
+16 5 | résultat à nommer | Affecter
+16 1 | résultat à nommer | Arrêter l’état au 30/11
+16 1 | résultat à nommer | Dossiers
+16 2 | résultat à nommer | Ouvrir
+17 1 | menu : plusieurs pages de la partie pour ce c | 0719 Boulangerie des Quais
+17 1 | onglet ou filtre : plusieurs pages le montren | Conseil et IS
+17 1 | onglet ou filtre : plusieurs pages le montren | Mission
+17 1 | onglet ou filtre : plusieurs pages le montren | TVA
+17 1 | proposition absente | Annuler
+17 1 | proposition absente | Fermer
+17 2 | résultat à nommer | Corriger
+17 1 | résultat à nommer | Dossiers
+17 2 | résultat à nommer | Indiquer le crédit de TVA
+17 8 | résultat à nommer | Ouvrir la feuille
+17 4 | résultat à nommer | Renvoyer au client
+17 2 | résultat à nommer | Valider
+17 2 | résultat à nommer | Voir la pièce : FE-27-4410.xml
+18 8 | résultat à nommer | 2 charges à valider
+18 4 | résultat à nommer | 3 charges à valider
+18 12 | résultat à nommer | 5 charges à valider
+18 4 | résultat à nommer | Crédit de TVA de départ à vérifier
+18 17 | résultat à nommer | Ouvrir
+18 2 | résultat à nommer | Ouvrir l’échange « Paie »
+18 1 | résultat à nommer | Préparer une nouvelle estimation
+21 10 | fermer la fenêtre : aucun fond identique uniq | Fermer
+21 2 | résultat à nommer | 2 charges à valider
+21 1 | résultat à nommer | 3 charges à valider
+21 3 | résultat à nommer | 5 charges à valider
+21 1 | résultat à nommer | Crédit de TVA de départ à vérifier
+21 6 | résultat à nommer | Ouvrir
+21 2 | résultat à nommer | Ouvrir l’échange « Paie »
+23 1 | résultat à nommer | Achats 14
+23 1 | résultat à nommer | Achats 22
+23 1 | résultat à nommer | Clôtures de caisse 26
+23 1 | résultat à nommer | Clôtures de caisse 4
+23 1 | résultat à nommer | Encaissements 158
+23 1 | résultat à nommer | Encaissements 310
+23 1 | résultat à nommer | TK-PAR-2027-008971
+23 1 | résultat à nommer | TK-PAR-2027-008972
+23 1 | résultat à nommer | TK-PAR-2027-008973
+23 1 | résultat à nommer | TK-PAR-2027-008974
+23 1 | résultat à nommer | Ventes 120
+23 1 | résultat à nommer | Ventes 140
+23 1 | résultat à nommer | Z-MTR-2027-000228
+23 1 | résultat à nommer | Z-PAR-2027-000228
+23 1 | résultat à nommer | Z-PAR-2027-000229
+23 1 | résultat à nommer | Z-VIN-2027-000228
+24 6 | résultat à nommer | 2 charges à valider
+24 3 | résultat à nommer | 3 charges à valider
+24 9 | résultat à nommer | 5 charges à valider
+24 3 | résultat à nommer | Crédit de TVA de départ à vérifier
+24 11 | résultat à nommer | Ouvrir
+25 2 | résultat à nommer | 2 charges à valider
+25 1 | résultat à nommer | 3 charges à valider
+25 3 | résultat à nommer | 5 charges à valider
+25 1 | résultat à nommer | Crédit de TVA de départ à vérifier
+25 6 | résultat à nommer | Ouvrir
+26 18 | résultat à nommer | 2 charges à valider
+26 9 | résultat à nommer | 3 charges à valider
+26 27 | résultat à nommer | 5 charges à valider
+26 9 | résultat à nommer | Crédit de TVA de départ à vérifier
+26 24 | résultat à nommer | Ouvrir
+26b 1 | résultat à nommer | 1 avoir fournisseur −180,00 € HT
+26b 1 | résultat à nommer | 13 factures d’achat 21 655,30 € HT
+26b 12 | résultat à nommer | 2 charges à valider
+26b 1 | résultat à nommer | 26 clôtures sur 26 journées de vente toutes par un
+26b 6 | résultat à nommer | 3 charges à valider
+26b 1 | résultat à nommer | 5 avoirs clients −349,90 € HT
+26b 18 | résultat à nommer | 5 charges à valider
+26b 1 | résultat à nommer | 69 tickets sur 26 journées 23 806,40 € HT
+26b 1 | résultat à nommer | 89 factures 17 842,16 € HT
+26b 1 | résultat à nommer | Carte bancaire 28 114,60 €
+26b 1 | résultat à nommer | Chèque 1 612,00 €
+26b 6 | résultat à nommer | Crédit de TVA de départ à vérifier
+26b 1 | résultat à nommer | Espèces 9 862,30 €
+26b 1 | résultat à nommer | Indiquer le crédit de TVA
+26b 24 | résultat à nommer | Ouvrir
+26b 1 | résultat à nommer | Page suivante
+26b 1 | résultat à nommer | Tout désélectionner
+26b 1 | résultat à nommer | Tout sélectionner
+26b 1 | résultat à nommer | Virement 7 231,20 €

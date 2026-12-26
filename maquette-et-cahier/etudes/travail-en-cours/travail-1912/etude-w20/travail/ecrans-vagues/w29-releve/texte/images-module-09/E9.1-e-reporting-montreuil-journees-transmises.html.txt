@@ -1,0 +1,110 @@
+E-reporting
+Annotation de maquette · ne se code pas
+Ajout · E9.1 · La suite de la liste de Montreuil : les journées du 24/11 au 22/11/2027 sont « Déposées » (leur période n'est pas encore acceptée), celles du 20/11 et avant sont « Transmises » (période acceptée) ; aucune période, aucun total du SIREN.
+D1 · cahier 4, R82 · e-reporting : chaque journée close se dépose à la plateforme avec le régime de TVA daté de la société ; les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime (réel normal mensuel : transactions par décade, paiements par mois) ; une journée close après la transmission de sa période fait rectifier toute la période ; la période, son total, son échéance, son état et le motif d'un rejet ne se lisent que dans l'espace de la société.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+E-reporting
+Chaque journée close se dépose à la plateforme agréée. Elle devient « Transmise » quand sa période est acceptée ; la période, son total et son échéance se lisent dans l'espace de la société.
+Journées préparées 51 Déposées ou transmises
+Ce mois-ci 4 696,35 € de base HT · 939,28 € de TVA
+TVA déclarée 15 545,43 € sur 77 723,42 € de base HT
+Transactions Paiements
+Période
+Toutes les dates
+Aujourd'hui
+7 derniers jours
+Ce mois-ci
+Le mois dernier
+Cette année
+[CHAMP ] /
+Journée ↓
+Numéro ↕
+Base HT déclarée ↕
+TVA déclarée ↕
+Statut
+Actions
+24/11/2027
+ER-MTR-2027-0044
+55,50 €
+11,10 €
+Déposée
+23/11/2027
+ER-MTR-2027-0043
+1 479,66 €
+295,94 €
+Déposée
+22/11/2027
+ER-MTR-2027-0042
+492,99 €
+98,61 €
+Déposée
+20/11/2027
+ER-MTR-2027-0041
+1 691,99 €
+338,43 €
+Transmise
+19/11/2027
+ER-MTR-2027-0040
+1 402,57 €
+280,56 €
+Transmise
+18/11/2027
+ER-MTR-2027-0039
+1 515,91 €
+303,19 €
+Transmise
+17/11/2027
+ER-MTR-2027-0038
+1 707,66 €
+341,54 €
+Transmise
+16/11/2027
+ER-MTR-2027-0037
+1 569,00 €
+313,82 €
+Transmise
+Affichage de 8 à 15 sur 51 résultats Base HT : 77 723,42 €
+1
+2
+3
+Suivant
+Par page
+10
+25
+50
+100

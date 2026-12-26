@@ -1,0 +1,6 @@
+ERREURS dans decisions.json :
+   elements[227] : le libellé « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) » ne correspond plus à « 10 » (E23.9-a-faire-societe #60) : relancer inventaire.py et relire
+   elements[228] : le libellé « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) » ne correspond plus à « 6 » (E23.9-a-faire-societe #62) : relancer inventaire.py et relire
+   elements[229] : le libellé « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) » ne correspond plus à « 10 » (E23.10-menu-societe-integrations #56) : relancer inventaire.py et relire
+   elements[230] : le libellé « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (410,90 €) » ne correspond plus à « 6 » (E23.10-menu-societe-integrations #58) : relancer inventaire.py et relire
+   regles[44] : clé « contenu|créer ma démonstration|demcree » inconnue de l'inventaire

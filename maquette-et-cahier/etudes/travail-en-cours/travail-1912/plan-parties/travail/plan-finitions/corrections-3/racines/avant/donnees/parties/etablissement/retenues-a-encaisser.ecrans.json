@@ -1,0 +1,177 @@
+{
+ "partie": "etablissement/retenues-a-encaisser",
+ "ecrans": [
+  {
+   "code": "N8.6",
+   "galerie": "N8.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/N8.6-encaisser-la-retenue-consignataire.html",
+     "titre": "Retenues à encaisser",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.6-encaisser-la-retenue.html",
+     "titre": "Retenues à encaisser",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.6-retenues-a-encaisser-echues.html",
+     "titre": "Retenues à encaisser",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.6-retenues-a-encaisser-lecture-seule.html",
+     "titre": "Retenues à encaisser",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.6-retenues-a-encaisser-vide.html",
+     "titre": "Retenues à encaisser",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/N8.6-retenues-a-encaisser.html",
+     "titre": "Retenues à encaisser",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Retenues à encaisser"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Chantier",
+       "Facture",
+       "Retenue",
+       "Échéance",
+       "Payeur prévu",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "M. et Mme GuéguenExtension de la maison",
+       "FAC-RRN-2027-000044",
+       "1 240,00 €",
+       "12/05/2028",
+       "Client",
+       "Échue",
+       "Encaisser"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Aucune retenue en cours."
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Encaisser la retenue",
+     "intitules": [
+      "Encaisser la retenue"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "ClientSARL Bati Ouest",
+       "type": "radio",
+       "nom": "payeur"
+      },
+      {
+       "libelle": "ConsignataireÉtude notariale Prigent, Rennes",
+       "type": "radio",
+       "nom": "payeur"
+      },
+      {
+       "libelle": "Date de l’encaissement",
+       "type": "text",
+       "nom": "enc-date"
+      },
+      {
+       "libelle": "Mode de paiement",
+       "type": "select",
+       "nom": "enc-mode",
+       "choix": [
+        "Virement",
+        "Chèque",
+        "Carte bancaire"
+       ]
+      },
+      {
+       "libelle": "ClientM. et Mme Guéguen",
+       "type": "radio",
+       "nom": "payeur"
+      },
+      {
+       "libelle": "ConsignataireSeulement si la retenue est consignée",
+       "type": "radio",
+       "nom": "payeur"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Autres gestes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.6-encaisser-la-retenue-consignataire.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "affiche",
+     "cible": "N8.6 · Retenues à encaisser",
+     "partie_cible": "etablissement/retenues-a-encaisser",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-08/N8.6-encaisser-la-retenue-consignataire.html"
+    },
+    {
+     "libelle": "Exporter la liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/N8.6-encaisser-la-retenue-consignataire.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N8.6 · Retenues à encaisser",
+     "partie_cible": "etablissement/retenues-a-encaisser",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.6-encaisser-la-retenue-consignataire.html"
+    },
+    {
+     "libelle": "Enregistrer l’encaissement",
+     "sorte": "affiche",
+     "cible": "N8.6 · Retenues à encaisser",
+     "partie_cible": "etablissement/retenues-a-encaisser",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.6-encaisser-la-retenue-consignataire.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N8.6 · Retenues à encaisser",
+     "partie_cible": "etablissement/retenues-a-encaisser",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-08/N8.6-encaisser-la-retenue-consignataire.html"
+    }
+   ]
+  }
+ ]
+}

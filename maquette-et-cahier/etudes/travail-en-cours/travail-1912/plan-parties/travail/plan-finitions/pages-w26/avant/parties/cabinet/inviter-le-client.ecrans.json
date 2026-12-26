@@ -1,0 +1,170 @@
+{
+ "partie": "cabinet/inviter-le-client",
+ "ecrans": [
+  {
+   "code": "R13.3",
+   "galerie": "R13.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/R13.3-inviter-limite-du-jour.html",
+     "titre": "Inviter sur PILIQI · limite atteinte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.3-inviter-sur-piliqi.html",
+     "titre": "Inviter sur PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Boulangerie des Quais",
+     "Le dossier",
+     "Équipe du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "État",
+      "Invitation envoyée"
+     ],
+     [
+      "SIREN",
+      "004 981 270"
+     ],
+     [
+      "Établissement de facturation",
+      "Cabinet Exemple · Lyon 2e (siège)"
+     ],
+     [
+      "Activité",
+      "Boulangerie-pâtisserie · 4 salariés"
+     ]
+    ],
+    "cartes": [
+     "Le dossierÉtatInvitation envoyéeSIREN004 981 270Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéBoulangerie-pâtisserie ",
+     "Équipe du dossierComposer l’équipeCDClaire D.Signataire"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Inviter sur PILIQI",
+     "intitules": [
+      "Inviter sur PILIQI"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Adresse e-mail de la personne invitée",
+       "type": "text"
+      },
+      {
+       "libelle": "Boulangerie des Quais · Lyon 2eSIRET 004 981 270 00012 · activité principale 10.71H",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Boulangerie des Quais · VilleurbanneSIRET 004 981 270 00020 · activité principale 10.71H",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Revente d’articles",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Restauration",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  },
+  {
+   "code": "R24.1",
+   "galerie": "R24.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html",
+     "titre": "Inviter sur PILIQI : qui paie l’abonnement",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Boulangerie des Quais",
+     "Le dossier",
+     "Équipe du dossier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "État",
+      "Invitation envoyée"
+     ],
+     [
+      "SIREN",
+      "004 981 270"
+     ],
+     [
+      "Établissement de facturation",
+      "Cabinet Exemple · Lyon 2e (siège)"
+     ],
+     [
+      "Activité",
+      "Boulangerie-pâtisserie · 4 salariés"
+     ]
+    ],
+    "cartes": [
+     "Le dossierÉtatInvitation envoyéeSIREN004 981 270Établissement de facturationCabinet Exemple · Lyon 2e (siège)ActivitéBoulangerie-pâtisserie ",
+     "Équipe du dossierComposer l’équipeCDClaire D.Signataire"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Inviter sur PILIQI",
+     "intitules": [
+      "Inviter sur PILIQI"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Boulangerie des Quais · Lyon 2eSIRET 004 981 270 00012 · activité principale 10.71H",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Boulangerie des Quais · VilleurbanneSIRET 004 981 270 00020 · activité principale 10.71H",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Revente d’articles",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Restauration",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Adresse e-mail de la personne invitée",
+       "type": "text"
+      },
+      {
+       "libelle": "Votre mot de passe",
+       "type": "password"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+03 : 
+06 : RÉSULTAT : OK
+09 : 
+10 : RÉSULTAT : OK
+11 : 
+12 : RÉSULTAT : OK
+13 : 
+14 : 
+15 : RÉSULTAT : OK
+16 : RÉSULTAT : OK
+17 : 
+18 : RÉSULTAT : OK
+19 : 
+2 : 
+20 : RÉSULTAT : OK
+21 : RÉSULTAT : OK
+23 : RÉSULTAT : OK
+25 : RÉSULTAT : OK
+26 : 
+26b : RÉSULTAT : OK
+2b : RÉSULTAT : OK
+roles : RÉSULTAT : OK
+fin 0

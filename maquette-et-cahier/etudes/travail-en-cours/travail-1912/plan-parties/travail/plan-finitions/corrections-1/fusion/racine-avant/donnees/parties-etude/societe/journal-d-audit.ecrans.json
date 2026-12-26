@@ -1,0 +1,1282 @@
+{
+ "partie": "societe/journal-d-audit",
+ "ecrans": [
+  {
+   "code": "E1.1",
+   "galerie": "E1.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1b/E1.1-journal-d-audit-export-en-preparation.html",
+     "titre": "Journal d’audit : l’heure répétée",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1b/E1.1-journal-d-audit-menu-d-export.html",
+     "titre": "Journal d’audit : l’heure répétée",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1b/E1.1-journal-d-audit-periode-et-export.html",
+     "titre": "Journal d’audit : l’heure répétée",
+     "etat": "sans original (dossier 1b)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-1b-E1.1-journal-d-audit-export-en-preparation.html",
+     "titre": "Journal d’audit : l’heure répétée",
+     "etat": "sans original (dossier 1d)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-1b-E1.1-journal-d-audit-menu-d-export.html",
+     "titre": "Journal d’audit : l’heure répétée",
+     "etat": "sans original (dossier 1d)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-1b-E1.1-journal-d-audit-periode-et-export.html",
+     "titre": "Journal d’audit : l’heure répétée",
+     "etat": "sans original (dossier 1d)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 09:12",
+       "Accès de l’éditeur",
+       "Page lue par l’éditeur : TVA",
+       "La société (hors établissement)",
+       "L’éditeur",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Ce mois-ci",
+       "Novembre 2027",
+       "Octobre 2027",
+       "Septembre 2027",
+       "Année 2027",
+       "Entre deux dates…"
+      ]
+     },
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification",
+       "Accès de l’éditeur",
+       "Connexions"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.1-journal-d-audit-export-en-preparation.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.1-journal-d-audit-export-en-preparation.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "E1.1 · Journal d’audit : l’heure répétée",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/E1.1-journal-d-audit-export-en-preparation.html"
+    },
+    {
+     "libelle": "CSV",
+     "sorte": "affiche",
+     "cible": "E1.1 · Journal d’audit : l’heure répétée",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/E1.1-journal-d-audit-export-en-preparation.html"
+    },
+    {
+     "libelle": "Exporter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-1b/E1.1-journal-d-audit-export-en-preparation.html"
+    },
+    {
+     "libelle": "XLSX",
+     "sorte": "affiche",
+     "cible": "E1.1 · Journal d’audit : l’heure répétée",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-1b/E1.1-journal-d-audit-export-en-preparation.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "N9.6 · Facture électronique",
+     "partie_cible": "societe/facture-electronique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/E1.1-journal-d-audit-export-en-preparation.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "N9.4 · Factures d’achat · onglet « Reçues »",
+     "partie_cible": "etablissement/factures-d-achat",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-1b/E1.1-journal-d-audit-export-en-preparation.html"
+    }
+   ]
+  },
+  {
+   "code": "E14.5",
+   "galerie": "E14.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/E14.5-journal-d-audit-exports-de-mon-expert-comptable.html",
+     "titre": "Journal d’audit",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 09:12",
+       "Accès",
+       "Connexion depuis « Qui regarde »",
+       "La société (hors établissement)",
+       "J. Masson",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Nantes · Talensac"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "Exports de mon expert-comptable",
+      "type": "select",
+      "choix": [
+       "Tous les événements",
+       "Seulement ses exports"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.5-journal-d-audit-exports-de-mon-expert-comptable.html"
+    }
+   ]
+  },
+  {
+   "code": "E20.12",
+   "galerie": "E20.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-20/E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html",
+     "titre": "Journal d’audit : événements des fichiers, des contacts et des comptes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 10:52",
+       "Opérations",
+       "Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, p",
+       "Montreuil · Croix-de-Chavaux",
+       "H. Perrin",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-20/E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes.html"
+    }
+   ]
+  },
+  {
+   "code": "E23.11",
+   "galerie": "E23.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/E23.11-journal-d-audit-paiement-en-ligne.html",
+     "titre": "Journal d’audit : paiement en ligne",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 10:52",
+       "Opérations",
+       "Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, p",
+       "Montreuil · Croix-de-Chavaux",
+       "H. Perrin",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.11-journal-d-audit-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.11-journal-d-audit-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.11-journal-d-audit-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.11-journal-d-audit-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E9.11 · Journal d’audit",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.11-journal-d-audit-paiement-en-ligne.html"
+    }
+   ]
+  },
+  {
+   "code": "E24.11",
+   "galerie": "E24.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/E24.11-journal-d-audit-abonnement.html",
+     "titre": "Journal d’audit : l’abonnement",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 10:52",
+       "Opérations",
+       "Fichier retiré d’un brouillon : facture-F93283-page-3.jpg, p",
+       "Montreuil · Croix-de-Chavaux",
+       "H. Perrin",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.11-journal-d-audit-abonnement.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.11-journal-d-audit-abonnement.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.11-journal-d-audit-abonnement.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/E24.11-journal-d-audit-abonnement.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E9.11 · Journal d’audit",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/E24.11-journal-d-audit-abonnement.html"
+    }
+   ]
+  },
+  {
+   "code": "E25.1",
+   "galerie": "E25.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/E25.1-journal-d-audit-actes-de-l-editeur.html",
+     "titre": "Journal d’audit : les actes de l’éditeur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/E25.1-journal-d-audit-intervention-de-l-editeur.html",
+     "titre": "Journal d’audit : intervention de l’éditeur",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 09:12",
+       "Accès de l’éditeur",
+       "Page lue par l’éditeur : TVA",
+       "La société (hors établissement)",
+       "L’éditeur",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification",
+       "Accès de l’éditeur"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Suspension levée",
+     "intitules": [
+      "Suspension levée",
+      "Intervention de l’éditeur",
+      "Valeurs",
+      "Avant",
+      "Après",
+      "Chaîne"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": [
+      "Intervention de l’éditeurCatégorie du motifFraude ou usage contraire aux conditionsDate01/12/2027Le nom de l’opérateur, la justification ent"
+     ]
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.1-journal-d-audit-actes-de-l-editeur.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.1-journal-d-audit-actes-de-l-editeur.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.1-journal-d-audit-actes-de-l-editeur.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/E25.1-journal-d-audit-actes-de-l-editeur.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E25.1 · Journal d’audit : les actes de l’éditeur",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/E25.1-journal-d-audit-intervention-de-l-editeur.html"
+    },
+    {
+     "libelle": "Contacter l’éditeur",
+     "sorte": "mène à",
+     "cible": "E25.5 · Aide et contact : la demande de récupération ou de transfert",
+     "partie_cible": "societe/assistance",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.1-journal-d-audit-intervention-de-l-editeur.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.6",
+   "galerie": "E26.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.6-journal-d-audit-heure-repetee.html",
+     "titre": "Journal d’audit : l’heure répétée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 09:12",
+       "Accès de l’éditeur",
+       "Page lue par l’éditeur : TVA",
+       "La société (hors établissement)",
+       "L’éditeur",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification",
+       "Accès de l’éditeur"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+    },
+    {
+     "libelle": "1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+    },
+    {
+     "libelle": "Précédent",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+    },
+    {
+     "libelle": "Suivant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "mène à",
+     "cible": "E1.1 · Journal d’audit : l’heure répétée",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.6-journal-d-audit-heure-repetee.html"
+    }
+   ]
+  },
+  {
+   "code": "E9.11",
+   "galerie": "E9.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-09/E9.11-journal-d-audit-facture-electronique.html",
+     "titre": "Journal d’audit",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 09:12",
+       "Accès",
+       "Connexion depuis « Qui regarde »",
+       "La société (hors établissement)",
+       "S. Haddad",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.11-journal-d-audit-facture-electronique.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-09/E9.11-journal-d-audit-facture-electronique.html"
+    }
+   ]
+  },
+  {
+   "code": "F25.7",
+   "galerie": "F25.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/F25.7-journal-d-audit-filtre-origine-l-editeur.html",
+     "titre": "Journal d’audit : filtre « Origine : L’éditeur »",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Journal d’audit"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date (heure de Paris)",
+       "Catégorie",
+       "Action",
+       "Établissement",
+       "Auteur",
+       "Actions"
+      ],
+      "exemple": [
+       "03/12/2027 09:12",
+       "Accès de l’éditeur",
+       "Page lue par l’éditeur : TVA",
+       "La société (hors établissement)",
+       "L’éditeur",
+       "Afficher"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Catégorie",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Accès",
+       "Opérations",
+       "Vérification"
+      ]
+     },
+     {
+      "libelle": "Établissement",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "La société (hors établissement)",
+       "Paris 11e · Oberkampf",
+       "Montreuil · Croix-de-Chavaux",
+       "Vincennes · Château"
+      ]
+     },
+     {
+      "libelle": "Origine",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Une personne",
+       "L’éditeur",
+       "Le système",
+       "L’autre société",
+       "Un client, par son lien"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "par page",
+      "type": "select",
+      "choix": [
+       "25"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/F25.7-journal-d-audit-filtre-origine-l-editeur.html"
+    },
+    {
+     "libelle": "Afficher",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/F25.7-journal-d-audit-filtre-origine-l-editeur.html"
+    }
+   ]
+  },
+  {
+   "code": "N25.20",
+   "galerie": "N25.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.20-opposition-arretee-par-un-autre-compte.html",
+     "titre": "Opposition : arrêtée par un autre compte",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.20-opposition-en-cours-administrateur.html",
+     "titre": "Opposition : récupération en cours, administrateur",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.20-opposition-en-cours.html",
+     "titre": "Opposition : récupération en cours",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.20-opposition-opposee.html",
+     "titre": "Opposition : opposée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.20-opposition-terminee.html",
+     "titre": "Opposition : procédure terminée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.20-opposition-transfert-en-cours.html",
+     "titre": "Opposition : transfert en cours",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "S’opposer à une récupération de l’accès du propriétaire",
+     "Procédure arrêtée",
+     "Opposition",
+     "Procédure terminée",
+     "S’opposer à un transfert de la propriété"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Procédure arrêtéeArrêtéeUn autre compte de votre société s’est opposé le 05/12/2027. La procédure est arrêtée.",
+     "OppositionUne récupération de l’accès du propriétaire a été demandée. Le code du courrier a été saisi le 02/12/2027. Sans opposition avant l",
+     "OppositionOpposéeVous vous êtes opposé le 05/12/2027. La procédure est arrêtée.",
+     "Procédure terminéeTerminéeSans opposition, l’éditeur a terminé la procédure le 10/12/2027.",
+     "OppositionUn transfert de la propriété a été demandé. Le code du courrier a été saisi le 02/12/2027. Sans opposition avant le 09/12/2027 à 1"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Je m’oppose",
+     "sorte": "affiche",
+     "cible": "N25.20 · Opposition : opposée",
+     "partie_cible": "societe/journal-d-audit",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.20-opposition-en-cours-administrateur.html"
+    }
+   ]
+  }
+ ]
+}

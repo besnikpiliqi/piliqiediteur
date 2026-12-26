@@ -1,0 +1,678 @@
+{
+"societe/parametres-fiscaux": {
+"boutons": 656,
+"affiche": 579,
+"mène à": 74,
+"hors": 3,
+"vers une autre partie": 7
+},
+"societe/tva": {
+"boutons": 110,
+"affiche": 43,
+"vers une autre partie": 62,
+"mène à": 65,
+"hors": 2
+},
+"cabinet/dossiers": {
+"boutons": 596,
+"affiche": 315,
+"mène à": 278,
+"vers une autre partie": 195,
+"hors": 3
+},
+"societe/mon-cabinet": {
+"boutons": 1104,
+"affiche": 821,
+"vers une autre partie": 123,
+"mène à": 283
+},
+"cabinet/accueil": {
+"boutons": 1999,
+"mène à": 1703,
+"affiche": 288,
+"vers une autre partie": 1673,
+"hors": 8
+},
+"cabinet/echeancier": {
+"boutons": 71,
+"affiche": 34,
+"vers une autre partie": 37,
+"mène à": 37
+},
+"etablissement/la-societe": {
+"boutons": 10,
+"affiche": 10
+},
+"commun/versions-des-regles-fiscales": {
+"boutons": 39,
+"affiche": 38,
+"vers une autre partie": 1,
+"mène à": 1
+},
+"societe/tableau-de-bord": {
+"boutons": 1550,
+"affiche": 605,
+"vers une autre partie": 690,
+"mène à": 938,
+"hors": 7
+},
+"etablissement/produits": {
+"boutons": 1352,
+"affiche": 619,
+"mène à": 729,
+"hors": 4,
+"vers une autre partie": 15
+},
+"etablissement/tableau-de-bord": {
+"boutons": 1191,
+"affiche": 261,
+"vers une autre partie": 914,
+"mène à": 919,
+"hors": 11
+},
+"etablissement/clients": {
+"boutons": 1763,
+"affiche": 834,
+"mène à": 783,
+"hors": 146,
+"vers une autre partie": 151
+},
+"etablissement/factures": {
+"boutons": 1497,
+"affiche": 875,
+"mène à": 600,
+"hors": 22,
+"vers une autre partie": 215
+},
+"etablissement/factures-d-achat": {
+"boutons": 1475,
+"affiche": 899,
+"vers une autre partie": 129,
+"mène à": 546,
+"hors": 30
+},
+"societe/charges": {
+"boutons": 19015,
+"affiche": 13282,
+"mène à": 5721,
+"vers une autre partie": 122,
+"hors": 12
+},
+"etablissement/services": {
+"boutons": 178,
+"affiche": 118,
+"mène à": 60,
+"vers une autre partie": 3
+},
+"societe/fournisseurs": {
+"boutons": 1119,
+"affiche": 624,
+"mène à": 383,
+"hors": 112,
+"vers une autre partie": 19
+},
+"societe/comptes": {
+"boutons": 192,
+"affiche": 128,
+"vers une autre partie": 10,
+"mène à": 60,
+"hors": 4
+},
+"etablissement/caisse": {
+"boutons": 966,
+"affiche": 694,
+"vers une autre partie": 135,
+"mène à": 182,
+"hors": 90
+},
+"etablissement/telecharger-les-documents": {
+"boutons": 364,
+"affiche": 284,
+"hors": 70,
+"vers une autre partie": 9,
+"mène à": 10
+},
+"societe/stock-et-occasions": {
+"boutons": 924,
+"affiche": 426,
+"mène à": 454,
+"vers une autre partie": 335,
+"hors": 44
+},
+"etablissement/avoirs-fournisseur": {
+"boutons": 159,
+"affiche": 135,
+"vers une autre partie": 9,
+"mène à": 23,
+"hors": 1
+},
+"etablissement/inventaire-d-ouverture": {
+"boutons": 126,
+"affiche": 72,
+"vers une autre partie": 14,
+"mène à": 47,
+"hors": 7
+},
+"etablissement/prix-de-vente": {
+"boutons": 30,
+"affiche": 24,
+"hors": 5,
+"vers une autre partie": 1,
+"mène à": 1
+},
+"etablissement/commandes-aux-fournisseurs": {
+"boutons": 105,
+"affiche": 42,
+"hors": 4,
+"mène à": 59,
+"vers une autre partie": 39
+},
+"etablissement/avoirs": {
+"boutons": 223,
+"affiche": 146,
+"mène à": 74,
+"vers une autre partie": 27,
+"hors": 3
+},
+"etablissement/paiements": {
+"boutons": 328,
+"affiche": 215,
+"mène à": 104,
+"hors": 9,
+"vers une autre partie": 9
+},
+"etablissement/caisses-et-clotures": {
+"boutons": 384,
+"affiche": 276,
+"mène à": 96,
+"hors": 12,
+"vers une autre partie": 14
+},
+"etablissement/caisse-securisee": {
+"boutons": 140,
+"affiche": 91,
+"mène à": 46,
+"hors": 3,
+"vers une autre partie": 14
+},
+"etablissement/relances": {
+"boutons": 119,
+"affiche": 78,
+"mène à": 41,
+"vers une autre partie": 28
+},
+"etablissement/devis": {
+"boutons": 579,
+"affiche": 278,
+"mène à": 298,
+"vers une autre partie": 136,
+"hors": 3
+},
+"etablissement/reglages-factures-et-devis": {
+"boutons": 29,
+"affiche": 25,
+"vers une autre partie": 4,
+"mène à": 4
+},
+"societe/identite": {
+"boutons": 98,
+"affiche": 89,
+"mène à": 8,
+"hors": 1
+},
+"societe/guichet-unique-oss": {
+"boutons": 49,
+"affiche": 41,
+"mène à": 8,
+"vers une autre partie": 6
+},
+"etablissement/location": {
+"boutons": 159,
+"mène à": 66,
+"affiche": 90,
+"hors": 3
+},
+"etablissement/hebergement": {
+"boutons": 197,
+"affiche": 193,
+"hors": 3,
+"vers une autre partie": 1,
+"mène à": 1
+},
+"societe/etablissements": {
+"boutons": 991,
+"mène à": 306,
+"affiche": 684,
+"vers une autre partie": 7,
+"hors": 1
+},
+"etablissement/chantiers": {
+"boutons": 173,
+"vers une autre partie": 19,
+"mène à": 71,
+"affiche": 94,
+"hors": 8
+},
+"societe/facture-electronique": {
+"boutons": 232,
+"affiche": 180,
+"mène à": 49,
+"hors": 3,
+"vers une autre partie": 7
+},
+"etablissement/e-reporting": {
+"boutons": 133,
+"affiche": 73,
+"mène à": 60
+},
+"societe/journal-d-audit": {
+"boutons": 384,
+"affiche": 311,
+"mène à": 73,
+"vers une autre partie": 50
+},
+"societe/verification": {
+"boutons": 104,
+"affiche": 32,
+"vers une autre partie": 55,
+"mène à": 64,
+"hors": 8
+},
+"etablissement/equipe": {
+"boutons": 513,
+"affiche": 409,
+"mène à": 104,
+"vers une autre partie": 4
+},
+"societe/declaration-ca3": {
+"boutons": 96,
+"affiche": 56,
+"vers une autre partie": 38,
+"mène à": 38,
+"hors": 2
+},
+"societe/tresorerie": {
+"boutons": 18,
+"affiche": 12,
+"mène à": 6,
+"vers une autre partie": 2
+},
+"societe/impots-et-taxes": {
+"boutons": 27,
+"affiche": 25,
+"vers une autre partie": 2,
+"mène à": 2
+},
+"societe/banque": {
+"boutons": 510,
+"affiche": 333,
+"vers une autre partie": 111,
+"mène à": 161,
+"hors": 16
+},
+"societe/credit-de-tva-et-prorata": {
+"boutons": 83,
+"vers une autre partie": 17,
+"mène à": 17,
+"affiche": 66
+},
+"societe/ecritures-et-livres": {
+"boutons": 787,
+"affiche": 389,
+"vers une autre partie": 201,
+"mène à": 390,
+"hors": 8
+},
+"societe/tenue-de-l-exercice": {
+"boutons": 100,
+"mène à": 17,
+"affiche": 78,
+"vers une autre partie": 14,
+"hors": 5
+},
+"societe/livres-du-micro-entrepreneur": {
+"boutons": 18,
+"affiche": 16,
+"vers une autre partie": 2,
+"mène à": 2
+},
+"societe/expert-comptable-declare": {
+"boutons": 252,
+"affiche": 155,
+"hors": 15,
+"vers une autre partie": 55,
+"mène à": 82
+},
+"societe/cloture-de-l-exercice": {
+"boutons": 133,
+"hors": 2,
+"vers une autre partie": 13,
+"mène à": 21,
+"affiche": 110
+},
+"societe/fichier-des-ecritures": {
+"boutons": 42,
+"affiche": 37,
+"vers une autre partie": 4,
+"mène à": 4,
+"hors": 1
+},
+"societe/immobilisations": {
+"boutons": 86,
+"vers une autre partie": 2,
+"mène à": 2,
+"affiche": 83,
+"hors": 1
+},
+"etablissement/livre-de-police": {
+"boutons": 1950,
+"affiche": 1328,
+"hors": 166,
+"mène à": 456,
+"vers une autre partie": 16
+},
+"cabinet/equipe": {
+"boutons": 236,
+"mène à": 73,
+"affiche": 163,
+"vers une autre partie": 7
+},
+"cabinet/identite-du-cabinet": {
+"boutons": 12,
+"affiche": 6,
+"vers une autre partie": 6,
+"mène à": 6
+},
+"cabinet/banque": {
+"boutons": 727,
+"vers une autre partie": 399,
+"mène à": 483,
+"affiche": 239,
+"hors": 5
+},
+"cabinet/ecritures-et-comptes": {
+"boutons": 1703,
+"vers une autre partie": 563,
+"mène à": 701,
+"affiche": 1001,
+"hors": 1
+},
+"cabinet/cloture": {
+"boutons": 381,
+"vers une autre partie": 188,
+"mène à": 188,
+"affiche": 192,
+"hors": 1
+},
+"cabinet/controles-et-revision": {
+"boutons": 921,
+"vers une autre partie": 553,
+"mène à": 630,
+"affiche": 257,
+"hors": 34
+},
+"acces/connexion": {
+"boutons": 326,
+"vers une autre partie": 205,
+"mène à": 255,
+"affiche": 65,
+"hors": 6
+},
+"cabinet/journaux-d-audit": {
+"boutons": 117,
+"affiche": 67,
+"vers une autre partie": 50,
+"mène à": 50
+},
+"commun/ecrans-et-gestes": {
+"boutons": 1729,
+"affiche": 479,
+"vers une autre partie": 1214,
+"mène à": 1244,
+"hors": 6
+},
+"cabinet/ventes-et-achats": {
+"boutons": 1786,
+"vers une autre partie": 578,
+"mène à": 769,
+"affiche": 829,
+"hors": 188
+},
+"cabinet/charges-et-tva": {
+"boutons": 4530,
+"vers une autre partie": 715,
+"mène à": 825,
+"affiche": 3547,
+"hors": 158
+},
+"cabinet/echanges": {
+"boutons": 801,
+"affiche": 279,
+"mène à": 522,
+"vers une autre partie": 440
+},
+"cabinet/synthese": {
+"boutons": 246,
+"vers une autre partie": 130,
+"mène à": 131,
+"affiche": 115
+},
+"cabinet/suivi-des-pieces": {
+"boutons": 272,
+"vers une autre partie": 113,
+"mène à": 118,
+"affiche": 154
+},
+"cabinet/methodes-du-cabinet": {
+"boutons": 819,
+"affiche": 811,
+"vers une autre partie": 8,
+"mène à": 8
+},
+"cabinet/mission": {
+"boutons": 297,
+"vers une autre partie": 191,
+"mène à": 192,
+"affiche": 102,
+"hors": 3
+},
+"cabinet/conseil-et-is": {
+"boutons": 388,
+"vers une autre partie": 256,
+"mène à": 267,
+"affiche": 120,
+"hors": 1
+},
+"cabinet/honoraires-et-temps": {
+"boutons": 124,
+"affiche": 96,
+"vers une autre partie": 10,
+"mène à": 10,
+"hors": 18
+},
+"societe/controles": {
+"boutons": 8,
+"affiche": 2,
+"vers une autre partie": 6,
+"mène à": 6
+},
+"societe/remunerations": {
+"boutons": 68,
+"affiche": 53,
+"vers une autre partie": 3,
+"mène à": 13,
+"hors": 2
+},
+"societe/associes-et-dividendes": {
+"boutons": 82,
+"affiche": 69,
+"mène à": 13,
+"vers une autre partie": 11
+},
+"cabinet/paie-et-dsn": {
+"boutons": 557,
+"vers une autre partie": 282,
+"mène à": 363,
+"affiche": 192,
+"hors": 2
+},
+"cabinet/juridique": {
+"boutons": 312,
+"vers une autre partie": 201,
+"mène à": 238,
+"affiche": 74
+},
+"acces/inscription": {
+"boutons": 290,
+"vers une autre partie": 201,
+"mène à": 241,
+"affiche": 40,
+"hors": 9
+},
+"acces/profil": {
+"boutons": 479,
+"vers une autre partie": 72,
+"mène à": 179,
+"affiche": 279,
+"hors": 21
+},
+"societe/assistance": {
+"boutons": 31,
+"vers une autre partie": 15,
+"mène à": 15,
+"affiche": 16
+},
+"site-public/pages-legales": {
+"boutons": 65,
+"vers une autre partie": 30,
+"mène à": 35,
+"affiche": 28,
+"hors": 2
+},
+"societe/donnees-personnelles": {
+"boutons": 497,
+"mène à": 177,
+"affiche": 316,
+"vers une autre partie": 18,
+"hors": 4
+},
+"etablissement/paiement-en-ligne": {
+"boutons": 23,
+"vers une autre partie": 13,
+"mène à": 13,
+"affiche": 10
+},
+"societe/integrations": {
+"boutons": 66,
+"affiche": 45,
+"hors": 2,
+"mène à": 19,
+"vers une autre partie": 3
+},
+"societe/abonnement": {
+"boutons": 521,
+"mène à": 203,
+"affiche": 317,
+"vers une autre partie": 72,
+"hors": 1
+},
+"societe/formules-et-fonctions": {
+"boutons": 65,
+"vers une autre partie": 44,
+"mène à": 44,
+"affiche": 19,
+"hors": 2
+},
+"editeur/recuperations": {
+"boutons": 125,
+"vers une autre partie": 52,
+"mène à": 86,
+"affiche": 36,
+"hors": 3
+},
+"editeur/ouvertures": {
+"boutons": 144,
+"vers une autre partie": 15,
+"mène à": 15,
+"affiche": 128,
+"hors": 1
+},
+"editeur/operateurs": {
+"boutons": 37,
+"vers une autre partie": 18,
+"mène à": 18,
+"affiche": 17,
+"hors": 2
+},
+"editeur/societes": {
+"boutons": 312,
+"vers une autre partie": 134,
+"mène à": 198,
+"affiche": 114
+},
+"editeur/journal-de-l-editeur": {
+"boutons": 5,
+"vers une autre partie": 5,
+"mène à": 5
+},
+"editeur/journaux-et-statistiques": {
+"boutons": 6,
+"vers une autre partie": 4,
+"mène à": 4,
+"affiche": 2
+},
+"editeur/tableau-de-bord": {
+"boutons": 14,
+"vers une autre partie": 14,
+"mène à": 14
+},
+"editeur/attestations": {
+"boutons": 18,
+"vers une autre partie": 4,
+"mène à": 4,
+"affiche": 14
+},
+"editeur/abonnements": {
+"boutons": 15,
+"vers une autre partie": 5,
+"mène à": 5,
+"affiche": 10
+},
+"editeur/violations-et-demandes": {
+"boutons": 21,
+"vers une autre partie": 6,
+"mène à": 6,
+"affiche": 14,
+"hors": 1
+},
+"editeur/a-traiter": {
+"boutons": 48,
+"vers une autre partie": 32,
+"mène à": 38,
+"affiche": 10
+},
+"etablissement/postes-reconnus": {
+"boutons": 103,
+"affiche": 85,
+"mène à": 18,
+"vers une autre partie": 4
+},
+"editeur/maintenances": {
+"boutons": 171,
+"vers une autre partie": 126,
+"mène à": 126,
+"affiche": 44,
+"hors": 1
+},
+"societe/transmission-de-la-propriete": {
+"boutons": 4,
+"vers une autre partie": 4,
+"mène à": 4
+},
+"cabinet/verification-du-cabinet": {
+"boutons": 117,
+"affiche": 105,
+"mène à": 8,
+"hors": 4
+}
+}

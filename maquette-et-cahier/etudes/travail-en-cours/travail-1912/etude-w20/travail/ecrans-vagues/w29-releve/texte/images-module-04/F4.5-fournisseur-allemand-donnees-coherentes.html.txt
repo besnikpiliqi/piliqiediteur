@@ -1,0 +1,201 @@
+Fournisseurs
+Annotation de maquette · ne se code pas
+Correction proposée · F4.5 · Aujourd'hui : « Mobilteile Großhandel GmbH » a pour pays DE mais pour ville Vincennes, un SIRET français et un n° de TVA FR. Proposé : ville Munich, aucun SIRET (un fournisseur établi hors de France n'en a pas), n° de TVA DE812345674.
+Correction proposée · ce qui est faux sur l'écran existant, et non manquant ; l'aspect de l'écran ne change pas, seuls le texte, le bouton ou la donnée en cause changent. Elle attend l'accord de l'éditeur.
+Source · catalogue.md : un fournisseur établi hors de France a son n° de TVA ou un autre identifiant, sans SIREN ni SIRET ; la donnée de démonstration se corrige, pas la règle.
+Données fixes · Fournisseur « Cabinet Exemple » : SIRET « 00099653800427 » devient « 00990011900018 » (Cabinet Exemple · Lyon 2e) ; n° de TVA « FR86000996538 » devient « FR36009900119 » : la fiche de Cabinet Exemple, fournisseur de Mobile Express, prend les données fixes de Cabinet Exemple ; les lignes de bande plus haut qui donnent les anciens numéros ne valent plus (m01.js l. 85 ; m01.js l. 86 ; m01.js l. 107 ; donnees-fixes-des-images.md l. 114 ; nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Fournisseurs
+Nouveau fournisseur N
+Fournisseurs 19 4 211,76 € d'achats en 2027
+Hors de France 1 Leurs factures n'ont pas de TVA française
+Archivés 0 Plus proposés sur un nouvel achat
+Pays
+Tous
+France
+Hors de France
+[CHAMP ] /
+Colonnes
+Fournisseur ↑
+SIRET ↕
+N° TVA ↕
+E-mail ↕
+Achats en 2027 ↕
+Dernière facture ↕
+Actions
+Accessoires Pro Distribution
+Montreuil FR
+00335722558426
+FR80003357225
+[adresse masquée]
+585,49 €
+01/11/2027
+Assurance Commerce Plus
+Vincennes FR
+00037101391383
+FR73000371013
+[adresse masquée]
+0,00 €
+Aucune
+Cabinet Exemple
+Lyon FR
+00990011900018
+FR36009900119
+[adresse masquée]
+0,00 €
+Aucune
+Caisse Pro Solutions
+Montreuil FR
+00845026461564
+FR48008450264
+[adresse masquée]
+0,00 €
+Aucune
+Clim Service
+Montreuil FR
+00614857163073
+FR11006148571
+[adresse masquée]
+0,00 €
+Aucune
+Distrimobile France
+Paris FR
+00930755487459
+FR60009307554
+[adresse masquée]
+370,36 €
+18/10/2027
+Énergie Locale
+Lyon FR
+00508298767049
+FR88005082987
+[adresse masquée]
+0,00 €
+Aucune
+Fleurs et Coffrets
+Montreuil FR
+00654779898331
+FR33006547798
+[adresse masquée]
+0,00 €
+Aucune
+Foncière de l'Est
+Montreuil FR
+00300818272472
+FR66003008182
+[adresse masquée]
+0,00 €
+Aucune
+Hôtel du Parc des Expositions
+Paris FR
+00548357395829
+FR16005483573
+[adresse masquée]
+0,00 €
+Aucune
+Imprimerie Rapide
+Paris FR
+00440787086162
+FR00004407870
+[adresse masquée]
+0,00 €
+Aucune
+Mobilteile Großhandel GmbH
+Munich DE
+—
+DE812345674
+[adresse masquée]
+1 111,94 €
+13/11/2027
+Parking Saint-Ambroise
+Vincennes FR
+00544395790162
+FR90005443957
+[adresse masquée]
+0,00 €
+Aucune
+Reconditionneur Atlantique
+Lyon FR
+00773173067499
+FR77007731730
+[adresse masquée]
+2 143,97 €
+22/11/2027
+Restaurant Le Comptoir
+Lyon FR
+00546450815016
+FR51005464508
+[adresse masquée]
+0,00 €
+Aucune
+SCI du Château
+Vincennes FR
+00550911271579
+FR03005509112
+[adresse masquée]
+0,00 €
+Aucune
+SCI Oberkampf
+Paris FR
+00192680764805
+FR09001926807
+[adresse masquée]
+0,00 €
+Aucune
+Station du Canal
+Vincennes FR
+00327047727091
+FR87003270477
+[adresse masquée]
+0,00 €
+Aucune
+Télécom Pro
+Paris FR
+00429633170247
+FR33004296331
+[adresse masquée]
+0,00 €
+Aucune
+Affichage de 1 à 19 sur 19 résultats
+Par page
+10
+25
+50
+100

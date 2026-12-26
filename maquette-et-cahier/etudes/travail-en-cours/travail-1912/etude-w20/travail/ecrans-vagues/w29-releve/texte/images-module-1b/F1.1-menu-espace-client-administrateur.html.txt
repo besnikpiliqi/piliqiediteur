@@ -1,0 +1,59 @@
+Rémunérations : administrateur d'une sélection d'établissements
+Annotation de maquette · ne se code pas
+Correction proposée · F1.1 · « Journal d'audit » ne s'offre plus à un administrateur, dans aucun des deux groupes « La société » du menu : consulter le journal d'audit est un geste réservé au propriétaire (ecrans.md l. 90 ; comptes-et-equipe.md l. 91). S'applique, sauf si vous dites non.
+Correction proposée · F1.2 · l'entrée s'écrit toujours « Établissements », que la société en compte un ou plusieurs, comme dans l'autre menu : un libellé qui passerait du pluriel au singulier dirait à un administrateur combien d'établissements la société a ; elle ne s'offre qu'à qui l'écran des établissements (105) laisse l'ouvrir (isolation-et-lectures.md l. 24 et 55 ; ecrans.md l. 90). S'applique, sauf si vous dites non.
+Correction proposée · F1.6 · le menu de C. Lemoine, administrateur d'une sélection d'établissements, ne montre que les entrées que ses autorisations lui ouvrent : « Rémunérations » est la seule page des finances qu'il ouvre ; « Charges » lui reste, puisqu'il a « Charges : ajouter » (comptes-et-equipe.md l. 58 et 66) ; « Mon cabinet », « TVA », les autres finances, « Données personnelles » et « Identité et paramètres fiscaux » lui sont fermés (comptes-et-equipe.md l. 65 et 66 ; ecrans.md l. 90). S'applique, sauf si vous dites non.
+Retiré · l'entrée « Journal d'audit » du menu de C. Lemoine, administrateur d'une sélection d'établissements (ecrans.md l. 90 ; comptes-et-equipe.md l. 91).
+Retiré · l'entrée « Données personnelles » du menu de C. Lemoine : elle s'ouvre au propriétaire et à l'administrateur de tous les établissements, pas à celui d'une sélection (donnees-personnelles.md l. 20).
+Retiré · l'entrée « TVA » : elle ne se montre jamais à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65 ; declaration-de-tva.md l. 22).
+Retiré · les entrées « Trésorerie », « Impôts et taxes » et « Associés et dividendes » : « Rémunérations » est la seule page des finances qu'ouvre un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65 et 66).
+Retiré · tout le groupe « Mon cabinet » (Vue d'ensemble, À faire, Messages, Documents, Banque, Comptabilité, Déclarations, Paie, Juridique, Mission et honoraires, Le dossier vu par le cabinet, Liaison et partage), avec son titre : il ne s'ouvre pas à un administrateur d'une sélection d'établissements (comptes-et-equipe.md l. 65, 67 et 68).
+Retiré · l'entrée « Identité et paramètres fiscaux » : l'identité de la société se règle par le propriétaire ou par un administrateur qui a la case « Paramètres de la société », que C. Lemoine n'a pas (ecrans.md l. 90 ; documents-de-vente.md l. 56).
+Changé · le pied du menu dit « Administrateur » et non « Propriétaire » ; ses deux phrases sur « Mon cabinet » sont retirées, ces entrées lui étant fermées (comptes-et-equipe.md l. 65).
+Données fixes · le menu de cet administrateur, que la page d'origine montrait avec celui du propriétaire, figé (« le menu de cet administrateur n'est pas dessiné »), est dessiné ici ; seules ces corrections le changent.
+Note · la page « Rémunérations » (084) et sa colonne de droite sont celles de E21.3, gardées telles quelles.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-4 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », les groupes « La société », « Finances » et « Activité » se défont, « Charges » et « Rémunérations » restent, seules entrées des finances qui lui sont ouvertes (« Charges : ajouter », « Paie »), sans « TVA », les autres finances, « Mon cabinet », « Données personnelles » ni « Identité et paramètres fiscaux », fermés à un administrateur d'une sélection ; « Achats et dépenses » suit « Recettes », et la note de pied est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 90 et l. 91 ; comptes-et-equipe.md l. 65 et l. 66 ; donnees-personnelles.md l. 20 ; isolation-espace-de-la-societe.md l. 72).
+Données fixes · menu de REF-4 pour C. Lemoine, administratrice d'une sélection (Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux) : sans « Fournisseurs », case qu'elle n'a pas (donnees-fixes-des-images.md ; ecrans.md l. 90).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+CL C. Lemoine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Comptes
+Vérification
+Établissements
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Stock et occasions
+Charges
+Rémunérations
+Télécharger les documents
+Règles fiscales 2027.4 Veille et mises à jour
+Rémunérations
+La paie est faite par le cabinet. Vous lisez celle de vos établissements employeurs.
+Paie faite par le cabinet
+Bulletins, DSN et variables du mois sont dans « Mon cabinet › Paie ».
+« Mon cabinet » reste fermé à votre compte : bulletins, DSN et variables se lisent ici, pour vos établissements.
+Vos établissements employeurs
+Vous ne lisez la paie que de ces établissements ; aucun autre établissement de la société n'y apparaît.
+Établissement employeur
+Salariés
+Dernier dépôt
+Paris 11e · Oberkampf
+SIRET 005 569 900 00011
+3
+26/11/2027
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 00029
+2
+26/11/2027
+Pièces d'un salarié
+Préparez le ZIP des bulletins d'un salarié de vos établissements.
+Les fichiers de la DSN et les bulletins contiennent le numéro de sécurité sociale des salariés : PILIQI ne le lit jamais.
+Préparer les pièces d'un salarié

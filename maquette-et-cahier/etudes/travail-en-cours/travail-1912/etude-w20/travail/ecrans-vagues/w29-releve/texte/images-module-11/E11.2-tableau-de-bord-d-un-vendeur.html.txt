@@ -1,0 +1,91 @@
+Tableau de bord
+Annotation de maquette · ne se code pas
+Ajout · E11.2 · Le tableau de bord de T. Girard, vendeur à Vincennes (028) : « Remboursé : 22,41 € · Espèces » (l'avoir déduit du jour), « À faire » avec « Reprendre », « Relancer », « Facturer » et « Fermer ma caisse », puis « À surveiller » ; ses factures à encaisser ne s'affichent pas : il n'a pas l'autorisation de les encaisser.
+Ajout · E11.2 · un vendeur qui peut encaisser verrait en plus ses factures à encaisser (nombre, restant dû, en retard, contre-passées) ; ce vendeur n'a pas cette autorisation, la carte n'est donc pas dessinée.
+D3 · cahier 4, R96 · remboursement noté d'un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+P PILIQI Établissement
+Rechercher Ctrl K
+TG T. Girard Vendeur · établissement Vincennes · Château
+VI Vincennes · Château MOBILE EXPRESS · VIN
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Ma caisse
+Catalogue
+Produits
+Services
+Occasions
+Livre de police
+Tableau de bord
+TG
+Vendredi 3 décembre 2027
+Bonjour T. Girard
+Vendeur de l'établissement Vincennes · Château
+Caisse
+Nouvelle facture
+Nouveau devis
+Déconnexion
+Aujourd'hui
+Mes ventes du jour 5,00 € TTC 4,17 € HT · 2 tickets, 0 facture · 1 avoir déduit (22,41 €)
+Encaissé 27,41 € Carte bancaire 27,41 € Remboursé : 22,41 € · Espèces
+Panier moyen 13,71 € TTC, sur 2 ventes
+Ma caisse Votre caisse est ouverte Fermée d'elle-même à la clôture de la journée.
+Ma caisse
+Mes ventes
+Cette semaine depuis lundi
+6 175,68 € HT
+7 410,96 € TTC · 90 factures, 1 avoir
+↓ -3 % (en baisse de 3 %) vs semaine dernière, mêmes jours
+Ce mois-ci depuis le 1er
+3 724,65 € HT
+4 469,65 € TTC · 57 factures, 1 avoir
+↓ -7 % (en baisse de 7 %) vs le mois dernier à la même date
+Cette année depuis le 1er janvier
+334 133,71 € HT
+400 964,40 € TTC · 3715 factures, 3 avoirs
+Cumul de l'année, avoirs déduits
+À faire
+Tout 4
+Urgent 0
+En attente 3
+Pour information 1
+À faire
+En attente Factures
+2 brouillons de facture à émettre ou à supprimer
+Reprendre
+En attente Devis
+1 devis envoyé qui expire dans les 7 jours
+Relancer
+En attente Devis
+1 devis accepté à transformer en facture
+Facturer
+Pour information Caisse
+1 caisse encore ouverte, fermée d'elle-même à la clôture de la journée
+Fermer ma caisse
+À surveiller
+Mes dernières ventes
+Toutes les factures
+TK-VIN-2027-006979
+Client comptoir · Aujourd'hui à 09:07
+5,00 € Payée
+TK-VIN-2027-006978
+Client comptoir · Aujourd'hui à 09:04
+22,41 € Payée
+TK-VIN-2027-006977
+Client comptoir · Hier à 18:46
+199,00 € Payée
+TK-VIN-2027-006976
+Client comptoir · Hier à 18:16
+59,80 € Payée
+TK-VIN-2027-006975
+Client comptoir · Hier à 17:47
+39,90 € Payée
+TK-VIN-2027-006974
+Client comptoir · Hier à 17:18
+59,80 € Payée

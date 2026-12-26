@@ -1,0 +1,1137 @@
+{
+ "regles": "a38cd995",
+ "cas": [
+  {
+   "cas": "ME-DEC",
+   "nom": "Mobile Express · décembre 2027 prévu (N24.1)",
+   "ht": "255,00 €",
+   "tva": "44,70 €",
+   "ttc": "299,70 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · SDE : 20,00 € (8,5 %)",
+    "Établissement en plus · CAY : 20,00 € (hors TVA)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "215,00 €",
+    "8,5 %": "20,00 €",
+    "hors TVA": "20,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "43,00 €",
+    "8,5 %": "1,70 €",
+    "hors TVA": "0,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "ME-NOV",
+   "nom": "Mobile Express · facture de novembre 2027, 000012 (N24.6)",
+   "ht": "271,20 €",
+   "tva": "48,92 €",
+   "ttc": "320,12 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · CRS : 20,00 € (20 %)",
+    "Établissement en plus · SDE : 12,67 € (8,5 %)",
+    "Établissement en plus · CAY : 19,33 € (hors TVA)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)",
+    "Factures au-delà · 14 : 4,20 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "239,20 €",
+    "8,5 %": "12,67 €",
+    "hors TVA": "19,33 €"
+   },
+   "tva_par_taux": {
+    "20 %": "47,84 €",
+    "8,5 %": "1,08 €",
+    "hors TVA": "0,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "ME-OCT",
+   "nom": "Mobile Express · facture d'octobre 2027, 000010 (CRS compté deux fois)",
+   "ht": "255,00 €",
+   "tva": "51,00 €",
+   "ttc": "306,00 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · CRS : 20,00 € (20 %)",
+    "Établissement en plus · CRS (en double) : 20,00 € (20 %)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "255,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "51,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "ME-30J",
+   "nom": "Mobile Express · factures de juin à septembre 2027, mois de 30 jours",
+   "ht": "235,00 €",
+   "tva": "47,00 €",
+   "ttc": "282,00 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · CRS : 20,00 € (20 %)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "235,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "47,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "ME-31J",
+   "nom": "Mobile Express · factures de juin à septembre 2027, mois de 31 jours",
+   "ht": "235,00 €",
+   "tva": "47,00 €",
+   "ttc": "282,00 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · CRS : 20,00 € (20 %)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "235,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "47,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "ME-130",
+   "nom": "Mobile Express · après le retrait à venir à 130 factures (110 en plus)",
+   "ht": "241,00 €",
+   "tva": "41,90 €",
+   "ttc": "282,90 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · SDE : 20,00 € (8,5 %)",
+    "Établissement en plus · CAY : 20,00 € (hors TVA)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 110 : 22,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "201,00 €",
+    "8,5 %": "20,00 €",
+    "hors TVA": "20,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "40,20 €",
+    "8,5 %": "1,70 €",
+    "hors TVA": "0,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "ME-SANS-DEVIS",
+   "nom": "Mobile Express · après le retrait de « Devis en ligne » (C06), à partir du 01/01/2028",
+   "ht": "250,00 €",
+   "tva": "43,70 €",
+   "ttc": "293,70 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · SDE : 20,00 € (8,5 %)",
+    "Établissement en plus · CAY : 20,00 € (hors TVA)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "210,00 €",
+    "8,5 %": "20,00 €",
+    "hors TVA": "20,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "42,00 €",
+    "8,5 %": "1,70 €",
+    "hors TVA": "0,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "74,00 €",
+   "forfait_et_fonctions_plafonnes": "74,00 €",
+   "de_moins": "5,00 €"
+  },
+  {
+   "cas": "ME-SANS-STOCKAGE",
+   "nom": "Mobile Express · après le retrait de « Stockage », à partir du 01/01/2028 (W30-RETRAIT-STOCKAGE)",
+   "ht": "253,00 €",
+   "tva": "44,30 €",
+   "ttc": "297,30 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · SDE : 20,00 € (8,5 %)",
+    "Établissement en plus · CAY : 20,00 € (hors TVA)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "213,00 €",
+    "8,5 %": "20,00 €",
+    "hors TVA": "20,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "42,60 €",
+    "8,5 %": "1,70 €",
+    "hors TVA": "0,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "77,00 €",
+   "forfait_et_fonctions_plafonnes": "77,00 €",
+   "de_moins": "2,00 €"
+  },
+  {
+   "cas": "ME-SANS-VC",
+   "nom": "Mobile Express · après le retrait de « Votre comptable », à partir du 01/01/2028 (W30-RETRAIT-VC)",
+   "ht": "243,00 €",
+   "tva": "42,30 €",
+   "ttc": "285,30 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · SDE : 20,00 € (8,5 %)",
+    "Établissement en plus · CAY : 20,00 € (hors TVA)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "203,00 €",
+    "8,5 %": "20,00 €",
+    "hors TVA": "20,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "40,60 €",
+    "8,5 %": "1,70 €",
+    "hors TVA": "0,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "67,00 €",
+   "forfait_et_fonctions_plafonnes": "67,00 €",
+   "de_moins": "12,00 €"
+  },
+  {
+   "cas": "ME-PRIX-FICTIF",
+   "nom": "Mobile Express · décembre 2027 au plafond fictif de 84 € HT (N24.1-abonnement-prix-annonce, EM24.11, N24.8)",
+   "ht": "258,00 €",
+   "tva": "45,30 €",
+   "ttc": "303,30 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Établissement en plus · MTR : 20,00 € (20 %)",
+    "Établissement en plus · VIN : 20,00 € (20 %)",
+    "Établissement en plus · SDE : 20,00 € (8,5 %)",
+    "Établissement en plus · CAY : 20,00 € (hors TVA)",
+    "Comptes en plus · 12 : 60,00 € (20 %)",
+    "Factures en plus · 180 : 36,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "218,00 €",
+    "8,5 %": "20,00 €",
+    "hors TVA": "20,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "43,60 €",
+    "8,5 %": "1,70 €",
+    "hors TVA": "0,00 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "82,00 €"
+  },
+  {
+   "cas": "ME-ANNEE",
+   "nom": "Mobile Express · passer à l'année (N24.13)",
+   "ht": "2 601,00 €",
+   "tva": "455,94 €",
+   "ttc": "3 056,94 €",
+   "sans_remise": "3 060,00 €",
+   "economie": "459,00 €",
+   "bases": {
+    "20 %": "2 193,00 €",
+    "8,5 %": "204,00 €",
+    "hors TVA": "204,00 €"
+   },
+   "par_mois": "216,75 €"
+  },
+  {
+   "cas": "AM-SEP",
+   "nom": "Atelier Morel · facture de septembre 2027, 000009",
+   "ht": "94,00 €",
+   "tva": "18,80 €",
+   "ttc": "112,80 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Comptes en plus · 3 : 15,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "94,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "18,80 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "AM-OCT",
+   "nom": "Atelier Morel · facture d'octobre 2027, 000010",
+   "ht": "94,00 €",
+   "tva": "18,80 €",
+   "ttc": "112,80 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Comptes en plus · 3 : 15,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "94,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "18,80 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "AM-NOV",
+   "nom": "Atelier Morel · facture de novembre 2027, 000011, 13 jours",
+   "ht": "40,73 €",
+   "tva": "8,15 €",
+   "ttc": "48,88 €",
+   "lignes": [
+    "Forfait : 5,63 € (20 %)",
+    "TVA en temps réel : 3,47 € (20 %)",
+    "Charges : 3,47 € (20 %)",
+    "Chiffres clés : 2,17 € (20 %)",
+    "Trésorerie : 2,17 € (20 %)",
+    "Stockage : 2,17 € (20 %)",
+    "Devis en ligne : 3,47 € (20 %)",
+    "Comptabilité : 6,50 € (20 %)",
+    "Votre comptable : 6,50 € (20 %)",
+    "Plafond de 79 € HT par mois : −1,32 € (20 %)",
+    "Comptes en plus · 3 : 6,50 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "40,73 €"
+   },
+   "tva_par_taux": {
+    "20 %": "8,15 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "35,55 €",
+   "forfait_et_fonctions_plafonnes": "34,23 €"
+  },
+  {
+   "cas": "BQ-BRASSERIE-MOIS",
+   "nom": "Brasserie du Quai · par mois",
+   "ht": "109,00 €",
+   "tva": "21,80 €",
+   "ttc": "130,80 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)",
+    "Établissement en plus · 2e établissement : 20,00 € (20 %)",
+    "Comptes en plus · 2 : 10,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "109,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "21,80 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "BQ-BRASSERIE-1RE",
+   "nom": "Brasserie du Quai · 1re facture, du 06/12 au 31/12/2027",
+   "ht": "91,42 €",
+   "tva": "18,28 €",
+   "ttc": "109,70 €",
+   "lignes": [
+    "Forfait : 10,90 € (20 %)",
+    "TVA en temps réel : 6,71 € (20 %)",
+    "Charges : 6,71 € (20 %)",
+    "Chiffres clés : 4,19 € (20 %)",
+    "Trésorerie : 4,19 € (20 %)",
+    "Stockage : 4,19 € (20 %)",
+    "Devis en ligne : 6,71 € (20 %)",
+    "Comptabilité : 12,58 € (20 %)",
+    "Votre comptable : 12,58 € (20 %)",
+    "Plafond de 79 € HT par mois : −2,50 € (20 %)",
+    "Établissement en plus · 2e établissement : 16,77 € (20 %)",
+    "Comptes en plus · 2 : 8,39 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "91,42 €"
+   },
+   "tva_par_taux": {
+    "20 %": "18,28 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "68,76 €",
+   "forfait_et_fonctions_plafonnes": "66,26 €"
+  },
+  {
+   "cas": "BQ-ETAPES",
+   "nom": "Brasserie du Quai · premières étapes, aucune fonction cochée (N24.11)",
+   "ht": "43,00 €",
+   "tva": "8,60 €",
+   "ttc": "51,60 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "Établissement en plus · 2e établissement : 20,00 € (20 %)",
+    "Comptes en plus · 2 : 10,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "43,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "8,60 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "13,00 €",
+   "forfait_et_fonctions_plafonnes": "13,00 €"
+  },
+  {
+   "cas": "BDQ-SANS-VC-MOIS",
+   "nom": "Boulangerie des Quais · sans « Votre comptable », par mois",
+   "ht": "67,00 €",
+   "tva": "13,40 €",
+   "ttc": "80,40 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Établissement en plus · Villeurbanne : 20,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "67,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "13,40 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "47,00 €",
+   "forfait_et_fonctions_plafonnes": "47,00 €"
+  },
+  {
+   "cas": "BDQ-SANS-VC-1RE",
+   "nom": "Boulangerie des Quais · sans « Votre comptable », 1re facture du 06/12 au 31/12/2027",
+   "ht": "56,18 €",
+   "tva": "11,24 €",
+   "ttc": "67,42 €",
+   "lignes": [
+    "Forfait : 10,90 € (20 %)",
+    "Devis en ligne : 6,71 € (20 %)",
+    "TVA en temps réel : 6,71 € (20 %)",
+    "Charges : 6,71 € (20 %)",
+    "Chiffres clés : 4,19 € (20 %)",
+    "Trésorerie : 4,19 € (20 %)",
+    "Établissement en plus · Villeurbanne : 16,77 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "56,18 €"
+   },
+   "tva_par_taux": {
+    "20 %": "11,24 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "39,41 €",
+   "forfait_et_fonctions_plafonnes": "39,41 €"
+  },
+  {
+   "cas": "BDQ-VC-MOIS",
+   "nom": "Boulangerie des Quais · avec « Votre comptable », par mois",
+   "ht": "82,00 €",
+   "tva": "16,40 €",
+   "ttc": "98,40 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Établissement en plus · Villeurbanne : 20,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "82,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "16,40 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "62,00 €",
+   "forfait_et_fonctions_plafonnes": "62,00 €"
+  },
+  {
+   "cas": "BDQ-VC-1RE",
+   "nom": "Boulangerie des Quais · avec « Votre comptable », 1re facture du 06/12 au 31/12/2027",
+   "ht": "68,76 €",
+   "tva": "13,75 €",
+   "ttc": "82,51 €",
+   "lignes": [
+    "Forfait : 10,90 € (20 %)",
+    "Devis en ligne : 6,71 € (20 %)",
+    "TVA en temps réel : 6,71 € (20 %)",
+    "Charges : 6,71 € (20 %)",
+    "Chiffres clés : 4,19 € (20 %)",
+    "Trésorerie : 4,19 € (20 %)",
+    "Votre comptable : 12,58 € (20 %)",
+    "Établissement en plus · Villeurbanne : 16,77 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "68,76 €"
+   },
+   "tva_par_taux": {
+    "20 %": "13,75 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "51,99 €",
+   "forfait_et_fonctions_plafonnes": "51,99 €"
+  },
+  {
+   "cas": "BDQ-AJOUT-VC",
+   "nom": "Boulangerie des Quais · « Votre comptable » ajoutée le 16/12/2027 (C18, C28)",
+   "ht": "74,74 €",
+   "tva": "14,95 €",
+   "ttc": "89,69 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Votre comptable (depuis le 16) : 7,74 € (20 %)",
+    "Établissement en plus · Villeurbanne : 20,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "74,74 €"
+   },
+   "tva_par_taux": {
+    "20 %": "14,95 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "54,74 €",
+   "forfait_et_fonctions_plafonnes": "54,74 €"
+  },
+  {
+   "cas": "SM-NOV",
+   "nom": "Studio Marchal · novembre 2027, « Trésorerie » ajoutée le 16/11 (C02, exemple de la règle)",
+   "ht": "78,00 €",
+   "tva": "15,60 €",
+   "ttc": "93,60 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Trésorerie (depuis le 16) : 2,50 € (20 %)",
+    "Plafond de 79 € HT par mois : −1,50 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "78,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "15,60 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "79,50 €",
+   "forfait_et_fonctions_plafonnes": "78,00 €"
+  },
+  {
+   "cas": "SM-DEC",
+   "nom": "Studio Marchal · décembre 2027, les huit fonctions",
+   "ht": "79,00 €",
+   "tva": "15,80 €",
+   "ttc": "94,80 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)",
+    "TVA en temps réel : 8,00 € (20 %)",
+    "Charges : 8,00 € (20 %)",
+    "Chiffres clés : 5,00 € (20 %)",
+    "Trésorerie : 5,00 € (20 %)",
+    "Stockage : 5,00 € (20 %)",
+    "Devis en ligne : 8,00 € (20 %)",
+    "Comptabilité : 15,00 € (20 %)",
+    "Votre comptable : 15,00 € (20 %)",
+    "Plafond de 79 € HT par mois : −3,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "79,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "15,80 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "82,00 €",
+   "forfait_et_fonctions_plafonnes": "79,00 €"
+  },
+  {
+   "cas": "SM-FENETRE",
+   "nom": "Studio Marchal · fenêtre du 16/11/2027 : sept fonctions, puis « Trésorerie » cochée (C02)",
+   "ht": "79,00 €",
+   "tva": "15,80 €",
+   "ttc": "94,80 €",
+   "avant": "77,00 €",
+   "de_plus": "2,00 €"
+  },
+  {
+   "cas": "MF-NOV",
+   "nom": "Maison Ferrand · facture de novembre 2027 (vue du mois, TTC seul)",
+   "ht": null,
+   "tva": null,
+   "ttc": "211,70 €"
+  },
+  {
+   "cas": "AL-MOIS",
+   "nom": "Atelier Lemoine · forfait seul, par mois",
+   "ht": "13,00 €",
+   "tva": "2,60 €",
+   "ttc": "15,60 €",
+   "lignes": [
+    "Forfait : 13,00 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "13,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "2,60 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "13,00 €",
+   "forfait_et_fonctions_plafonnes": "13,00 €"
+  },
+  {
+   "cas": "HT-ANNEE",
+   "nom": "Hôtel des Tilleuls · facture de l'année, du 06/02/2027",
+   "ht": "805,80 €",
+   "tva": "161,16 €",
+   "ttc": "966,96 €",
+   "sans_remise": "948,00 €",
+   "economie": "142,20 €",
+   "bases": {
+    "20 %": "805,80 €"
+   },
+   "par_mois": "67,15 €"
+  },
+  {
+   "cas": "HT-HAUSSE",
+   "nom": "Hôtel des Tilleuls · hausse du 03/12/2027 à 50 factures (30 en plus), 65 jours sur 365",
+   "ht": "10,90 €",
+   "tva": "2,18 €",
+   "ttc": "13,08 €",
+   "par_an": "61,20 €"
+  },
+  {
+   "cas": "HT-ANNEE-APRES",
+   "nom": "Hôtel des Tilleuls · à l'année après la hausse",
+   "ht": "867,00 €",
+   "tva": "173,40 €",
+   "ttc": "1 040,40 €",
+   "sans_remise": "1 020,00 €",
+   "economie": "153,00 €",
+   "bases": {
+    "20 %": "867,00 €"
+   },
+   "par_mois": "72,25 €"
+  },
+  {
+   "cas": "LR-MOIS",
+   "nom": "Logistique Rivage · forfait propre, par mois (9 comptes, dont 1 compris)",
+   "ht": "330,00 €",
+   "tva": "66,00 €",
+   "ttc": "396,00 €"
+  },
+  {
+   "cas": "TM-NOV",
+   "nom": "Troc Multimédia · facture du 01 au 15/11/2027 (E24.10)",
+   "ht": "47,00 €",
+   "tva": "9,40 €",
+   "ttc": "56,40 €",
+   "lignes": [
+    "Forfait : 6,50 € (20 %)",
+    "TVA en temps réel : 4,00 € (20 %)",
+    "Charges : 4,00 € (20 %)",
+    "Chiffres clés : 2,50 € (20 %)",
+    "Trésorerie : 2,50 € (20 %)",
+    "Stockage : 2,50 € (20 %)",
+    "Devis en ligne : 4,00 € (20 %)",
+    "Comptabilité : 7,50 € (20 %)",
+    "Votre comptable : 7,50 € (20 %)",
+    "Plafond de 79 € HT par mois : −1,50 € (20 %)",
+    "Comptes en plus · 3 : 7,50 € (20 %)"
+   ],
+   "bases": {
+    "20 %": "47,00 €"
+   },
+   "tva_par_taux": {
+    "20 %": "9,40 €"
+   },
+   "forfait_et_fonctions_avant_plafond": "41,00 €",
+   "forfait_et_fonctions_plafonnes": "39,50 €"
+  },
+  {
+   "cas": "SP-FORFAIT",
+   "nom": "Page publique · forfait seul",
+   "ht": "13,00 €",
+   "tva": "2,60 €",
+   "ttc": "15,60 €"
+  },
+  {
+   "cas": "SP-3ETAB",
+   "nom": "Page publique · 3 établissements",
+   "ht": "53,00 €",
+   "tva": "10,60 €",
+   "ttc": "63,60 €"
+  },
+  {
+   "cas": "SP-2ETAB",
+   "nom": "Page publique · ramené à 2 établissements",
+   "ht": "33,00 €",
+   "tva": "6,60 €",
+   "ttc": "39,60 €"
+  },
+  {
+   "cas": "SP-TOUTES",
+   "nom": "Page publique · toutes les fonctions",
+   "ht": "79,00 €",
+   "tva": "15,80 €",
+   "ttc": "94,80 €"
+  },
+  {
+   "cas": "SP-TOUTES-30",
+   "nom": "Page publique · toutes les fonctions et 30 factures en plus",
+   "ht": "85,00 €",
+   "tva": "17,00 €",
+   "ttc": "102,00 €"
+  },
+  {
+   "cas": "SP-ANNEE",
+   "nom": "Page publique · toutes les fonctions à l'année",
+   "ht": "805,80 €",
+   "tva": "161,16 €",
+   "ttc": "966,96 €",
+   "sans_remise": "948,00 €",
+   "economie": "142,20 €",
+   "bases": {
+    "20 %": "805,80 €"
+   },
+   "par_mois": "67,15 €"
+  },
+  {
+   "cas": "ME-AVOIR-11",
+   "nom": "Mobile Express · avoir 000011 (CRS compté deux fois en octobre)",
+   "ht": "−20,00 €",
+   "tva": "−4,00 €",
+   "ttc": "−24,00 €"
+  },
+  {
+   "cas": "ME-RESTE",
+   "nom": "Mobile Express · reste dû : octobre 000010 moins l'avoir 000011 (N24.9, N24-confirmation, E24.6)",
+   "ht": "235,00 €",
+   "tva": "47,00 €",
+   "ttc": "282,00 €"
+  },
+  {
+   "cas": "AM-TOTAL",
+   "nom": "Atelier Morel · reste dû : septembre + octobre + novembre (13 jours)",
+   "ht": "228,73 €",
+   "tva": "45,75 €",
+   "ttc": "274,48 €"
+  },
+  {
+   "cas": "HT-ETAT",
+   "nom": "Hôtel des Tilleuls · état de l'année au 03/12/2027 : année payée et hausse (N24.1-abonnement-a-l-annee)",
+   "ht": "816,70 €",
+   "tva": "163,34 €",
+   "ttc": "980,04 €"
+  },
+  {
+   "cas": "HT-PAR-MOIS",
+   "nom": "Hôtel des Tilleuls · prix par mois payé à l'année, avant et après la hausse",
+   "ht": "72,25 €",
+   "tva": null,
+   "ttc": null,
+   "avant": "67,15 €",
+   "de_plus": "5,10 €"
+  },
+  {
+   "cas": "ME-COM-NOV",
+   "nom": "Mobile Express · facture des commissions de novembre 2027 (42 + 10 + 5 paiements)",
+   "ht": "11,40 €",
+   "tva": "1,71 €",
+   "ttc": "12,54 €",
+   "retenu_par_stripe": "12,54 €",
+   "par_taux": [
+    {
+     "taux": "20 %",
+     "paiements": 42,
+     "prix_unitaire_ht": "0,183333 €",
+     "ht": "7,70 €",
+     "tva": "1,54 €",
+     "ttc": "9,24 €",
+     "retenu": "9,24 €",
+     "montants_ht_des_lignes": {
+      "0,18 €": 28,
+      "0,19 €": 14
+     }
+    },
+    {
+     "taux": "8,5 %",
+     "paiements": 10,
+     "prix_unitaire_ht": "0,202765 €",
+     "ht": "2,03 €",
+     "tva": "0,17 €",
+     "ttc": "2,20 €",
+     "retenu": "2,20 €",
+     "montants_ht_des_lignes": {
+      "0,20 €": 7,
+      "0,21 €": 3
+     }
+    },
+    {
+     "taux": "hors TVA",
+     "paiements": 5,
+     "prix_unitaire_ht": "0,220000 €",
+     "ht": "1,10 €",
+     "tva": "0,00 €",
+     "ttc": "1,10 €",
+     "retenu": "1,10 €",
+     "montants_ht_des_lignes": {
+      "0,22 €": 5
+     }
+    }
+   ]
+  },
+  {
+   "cas": "ME-COM-COMPL",
+   "nom": "Mobile Express · facture complémentaire des commissions de novembre 2027 (1 paiement à Montreuil)",
+   "ht": "0,18 €",
+   "tva": "0,04 €",
+   "ttc": "0,22 €",
+   "retenu_par_stripe": "0,22 €",
+   "par_taux": [
+    {
+     "taux": "20 %",
+     "paiements": 1,
+     "prix_unitaire_ht": "0,183333 €",
+     "ht": "0,18 €",
+     "tva": "0,04 €",
+     "ttc": "0,22 €",
+     "retenu": "0,22 €",
+     "montants_ht_des_lignes": {
+      "0,18 €": 1
+     }
+    }
+   ]
+  },
+  {
+   "cas": "ME-AVOIR-COM",
+   "nom": "Mobile Express · avoir d'une commission remboursée par l'éditeur (Montreuil, 0,22 €)",
+   "ht": "−0,18 €",
+   "tva": "−0,04 €",
+   "ttc": "−0,22 €"
+  },
+  {
+   "cas": "VERS-7Q2F-1202",
+   "nom": "Mobile Express · Montreuil · versement du 02/12/2027 (6 paiements en métropole)",
+   "ht": "1,10 €",
+   "tva": "0,22 €",
+   "ttc": "1,32 €",
+   "versement": {
+    "paiements": "1 420,06 €",
+    "nombre_de_paiements": 6,
+    "frais_de_stripe": "27,28 €",
+    "commission_de_piliqi": "1,32 €",
+    "net_verse": "1 391,46 €",
+    "frais_et_commission": "28,60 €"
+   }
+  },
+  {
+   "cas": "VERS-9K4D-1130",
+   "nom": "Mobile Express · Vincennes · versement du 30/11/2027 (2 paiements en métropole)",
+   "ht": "0,37 €",
+   "tva": "0,07 €",
+   "ttc": "0,44 €",
+   "versement": {
+    "paiements": "689,00 €",
+    "nombre_de_paiements": 2,
+    "frais_de_stripe": "14,96 €",
+    "commission_de_piliqi": "0,44 €",
+    "net_verse": "673,60 €",
+    "frais_et_commission": "15,40 €"
+   }
+  },
+  {
+   "cas": "VERS-4K9D-1206",
+   "nom": "Mobile Express · compte de la société · versement du 06/12/2027 (Paris 2 paiements, Rennes 1)",
+   "ht": "0,55 €",
+   "tva": "0,11 €",
+   "ttc": "0,66 €",
+   "versement": {
+    "paiements": "1 518,40 €",
+    "nombre_de_paiements": 3,
+    "frais_de_stripe": "22,87 €",
+    "commission_de_piliqi": "0,66 €",
+    "net_verse": "1 494,87 €",
+    "frais_et_commission": "23,53 €"
+   }
+  },
+  {
+   "cas": "VERS-7Q2F-1125",
+   "nom": "Mobile Express · Montreuil · versement du 25/11/2027 (4 paiements en métropole)",
+   "ht": "0,73 €",
+   "tva": "0,15 €",
+   "ttc": "0,88 €",
+   "versement": {
+    "paiements": "861,47 €",
+    "nombre_de_paiements": 4,
+    "frais_de_stripe": "18,42 €",
+    "commission_de_piliqi": "0,88 €",
+    "net_verse": "842,17 €",
+    "frais_et_commission": "19,30 €"
+   }
+  },
+  {
+   "cas": "VERS-7Q2F-1118",
+   "nom": "Mobile Express · Montreuil · versement du 18/11/2027 (2 paiements en métropole)",
+   "ht": "0,37 €",
+   "tva": "0,07 €",
+   "ttc": "0,44 €",
+   "versement": {
+    "paiements": "526,80 €",
+    "nombre_de_paiements": 2,
+    "frais_de_stripe": "11,36 €",
+    "commission_de_piliqi": "0,44 €",
+    "net_verse": "515,00 €",
+    "frais_et_commission": "11,80 €"
+   }
+  },
+  {
+   "cas": "MF-COM-NOV",
+   "nom": "Maison Ferrand · facture des commissions de novembre 2027 (25 paiements)",
+   "ht": "4,58 €",
+   "tva": "0,92 €",
+   "ttc": "5,50 €",
+   "retenu_par_stripe": "5,50 €",
+   "par_taux": [
+    {
+     "taux": "20 %",
+     "paiements": 25,
+     "prix_unitaire_ht": "0,183333 €",
+     "ht": "4,58 €",
+     "tva": "0,92 €",
+     "ttc": "5,50 €",
+     "retenu": "5,50 €",
+     "montants_ht_des_lignes": {
+      "0,18 €": 17,
+      "0,19 €": 8
+     }
+    }
+   ]
+  },
+  {
+   "cas": "COM-NOV-TOUTES",
+   "nom": "Commissions de novembre 2027, toutes les sociétés (Mobile Express et Maison Ferrand) : somme retenue de `commissions_mois` (commission-paiement-en-ligne.md l. 29), chaque facture gardant son HT et sa TVA",
+   "ht": "15,41 €",
+   "tva": "2,63 €",
+   "ttc": "18,04 €",
+   "retenu_par_stripe": "18,04 €",
+   "par_taux": [],
+   "paiements": 82
+  },
+  {
+   "cas": "HT-FACTURES-ANNEE",
+   "nom": "Hôtel des Tilleuls · nombre de factures de l'année payée, avant et après la hausse du 03/12/2027",
+   "ht": null,
+   "tva": null,
+   "ttc": null,
+   "donnees": {
+    "nombre_de_l_annee_avant": 240,
+    "de_plus_a_la_hausse": 65,
+    "nombre_de_l_annee_apres": 305,
+    "jours_restant": 65,
+    "jours_de_l_annee": 365,
+    "factures_comptees": {
+     "21/09/2027": 192,
+     "26/10/2027": 241,
+     "31/10/2027": 244,
+     "30/11/2027": 251,
+     "03/12/2027": 255,
+     "07/01/2028": 290
+    },
+    "au_dela_octobre_2027": {
+     "nombre": 4,
+     "ht": "1,20 €",
+     "tva": "0,24 €",
+     "ttc": "1,44 €"
+    },
+    "au_dela_novembre_2027": {
+     "nombre": 7,
+     "ht": "2,10 €",
+     "tva": "0,42 €",
+     "ttc": "2,52 €"
+    }
+   }
+  }
+ ],
+ "commission": [
+  {
+   "territoire": "métropole et Corse",
+   "somme_retenue_ttc": "0,22 €",
+   "prix_unitaire_ht_d_une_ligne": "0,183333 €"
+  },
+  {
+   "territoire": "Guadeloupe, Martinique et La Réunion",
+   "somme_retenue_ttc": "0,22 €",
+   "prix_unitaire_ht_d_une_ligne": "0,202765 €"
+  },
+  {
+   "territoire": "Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon",
+   "somme_retenue_ttc": "0,22 €",
+   "prix_unitaire_ht_d_une_ligne": "0,220000 €"
+  }
+ ]
+}

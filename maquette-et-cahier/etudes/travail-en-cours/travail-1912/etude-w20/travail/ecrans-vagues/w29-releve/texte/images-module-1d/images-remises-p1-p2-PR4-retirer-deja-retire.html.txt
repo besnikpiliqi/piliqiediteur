@@ -1,0 +1,78 @@
+Retirer un poste déjà retiré
+Annotation de maquette · ne se code pas
+Correction proposée · PR4 · Sur cet écran, 1 couleur est sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : pastille bleue 4,75:1 ; pastille bleue en sombre 4,75:1 ; lien rouge en sombre 3,67:1 ; avatar de la société 6,29:1 ; avatar de la société en sombre 6,29:1 ; logo 6,29:1 ; logo en sombre 6,29:1. Proposé : pastille bleue 6,16:1 ; pastille bleue en sombre 6,16:1 ; lien rouge en sombre 6,41:1 ; avatar de la société 7,90:1 ; avatar de la société en sombre 7,90:1 ; logo 7,90:1 ; logo en sombre 7,90:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change ; la fenêtre ouverte est posée sous la bande, qu'elle ne recouvre plus (ecrans.md l. 64 : chaque fenêtre se lit) (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Postes reconnus
+Un compte dont le mot de passe est encore son identifiant ne s'ouvre que sur un poste reconnu de l'établissement.
+1 compte de l'établissement a encore son identifiant pour mot de passe : il ne s'ouvre que sur un poste reconnu.
+Trier par
+Poste
+Reconnu par
+Le
+Retiré
+Poste
+Ce navigateur
+Reconnu par
+Le
+Retiré
+Actions
+Caisse 1
+Ce navigateur
+M. Joseph
+08/01/2027
+—
+Retirer
+Comptoir arrière
+M. Joseph
+28/01/2027
+03/12/2027
+Ordinateur du bureau
+M. Joseph
+15/09/2026
+20/11/2027 Retiré d'office
+Ancienne tablette
+C. Ferrand
+08/01/2027
+30/06/2027
+Affichage de 1 à 4 sur 4 résultats
+Retirer
+[CHAMP po1]
+Ce poste n'ouvrira plus aucun compte dont le mot de passe est encore son identifiant.
+Ce poste est déjà retiré.
+Les sessions ouvertes depuis ce poste se ferment, sauf la vôtre.
+Confirmer
+Annuler

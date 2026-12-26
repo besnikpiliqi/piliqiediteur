@@ -1,0 +1,3639 @@
+Conditions générales
+    d’utilisation
+         Mise à jour le 08/11/2022
+
+
+
+
+                SAS Tiime Software
+             15 rue Auber, 75009 Paris
+                    www.tiime.fr
+        S.A.S. au capital de 1 000 000 euros
+           RCS Paris : 823 811 278 00030
+    TVA intracommunautaire : FR 43 823 811 278
+Le présent fichier inclut les documents suivants, dans l’ordre :
+
+   Les conditions générales d’utilisation (CGU) de l’application Tiime Accounts
+   L’avenant aux conditions générales d’utilisation (CGU) de Tiime Accounts
+   relatif à l’offre Tiime Business
+   Les conditions générales d’utilisation (CGU) de l’application Tiime Invoice
+
+
+Nous vous recommandons de lire attentivement chacun de ces documents,
+lesquels sont destinés à vous présenter les applications Tiime et à vous expliquer
+vos relations avec nous, Tiime Software.
+
+Pour toute question, vous pouvez nous écrire à l’adresse mail aide@tiime.fr.
+   Conditions générales
+d’utilisation de l’application
+   mobile Tiime Accounts
+           Mise à jour le 08/11/2022
+
+
+
+
+                  SAS Tiime Software
+                15 rue Auber, 75009 Paris
+                      www.tiime.fr
+           S.A.S. au capital de 1 000 000 euros
+             RCS Paris : 823 811 278 00030
+       TVA intracommunautaire : FR 43 823 811 278
+Article 1 : Objet
+
+Les présentes conditions générales d’utilisation ont pour objet de déterminer les règles d’utilisation de l’applica-
+tion mobile et web « Tiime Accounts » (ci-après dénommée l’« Application ») développée et éditée par la société
+Tiime Software.
+
+
+En installant l’Application sur son terminal ou en y accédant à partir du web, l’Utilisateur pourra l’utiliser après
+avoir souscrit à l’utilisation de celle-ci et accepté expressément, sans restriction ni réserve, l’intégralité des pré-
+sentes conditions générales d’utilisation, qu’il reconnaît avoir lues et comprises.
+
+
+En cas de non-acceptation des conditions générales d’utilisation stipulées dans le présent contrat, l’Utilisateur se
+doit de ne pas accéder à l’Application.
+
+
+
+
+Article 2 : Mentions légales
+
+L’application Tiime Accounts est développée et éditée par la Société Tiime Software, société par actions simpli-
+fiée, au capital de 1 000 000 €, immatriculée au RCS de Paris sous le numéro 823 811 278, et dont le siège social
+est situé 15, rue Auber – 75009 Paris.
+
+
+La société Tiime Software est enregistrée sous le numéro 77464 par l’Autorité de Contrôle Prudentiel et de Ré-
+solution (ACPR) comme agent de Budget Insight, établissement de paiement agréé, l’Application utilisant les
+services de ce dernier (cf l’article « Accès à l’application »).
+
+
+Le Directeur de la publication est Monsieur Maxime DIGUE.
+
+
+Tiime Software peut être contactée :
+
+    aux numéros de téléphone suivants :
+         pour les experts-comptables : 01 86 65 10 43
+         pour les utilisateurs clients des experts-comptables : 01 53 05 40 60
+    à l’adresse mail aide@tiime.fr
+
+
+L’hébergeur de l’Application est Heroku, dont tous les serveurs utilisés par Tiime Software sont basés en Union
+Européenne. L’adresse de Heroku en France est Salesforce.com France SAS, 3 Avenue Octave Gréard 75007 Paris
+et joignable au +33 1 72 10 94 00.
+
+
+
+
+Article 3 : Définitions
+
+La présente clause a pour objet de définir les différents termes essentiels du contrat, ces termes ayant valeur
+contractuelle :
+
+
+    Application : désigne l’application logicielle Tiime Accounts éditée et fournie par la société Tiime Software,
+    disponible dans l’App Store d’Apple et le Google Play Store de Google pour être téléchargée par l’Utilisa-
+    teur sur son terminal Apple iOS et Android. L’Application comprend également l’accès à la version web, les
+    Contenus, les logiciels, les programmes, les outils (de programmation, de navigation, …), les bases de don-
+    nées, les systèmes d’exploitation, la documentation et tous autres éléments et services qui la compose, les
+    mises à jour et les nouvelles versions qui peuvent être apportées à l’Application.
+
+
+    Contenu : désigne sans que cette liste soit limitative, la structure de l’Application, le contenu éditorial, les
+    données, textes, images, photographies, chartes graphiques, marques, logos, sigles, dénominations sociales,
+    ainsi que tout autre contenu présent au sein de l’Application et/ou tout autre élément composant l’Applica-
+    tion.
+
+
+    Services : désignent les différentes fonctionnalités et services proposés par l’Application.
+
+
+    Utilisateur : désigne une personne physique ayant téléchargé l’Application.
+
+
+    Identifiant et mot de passe : c’est l’ensemble des informations nécessaires à l’identification d’un Utilisateur
+    sur l’application. Le mot de passe est une information confidentielle, dont l’Utilisateur doit garder le secret,
+    lui permettant, utilisé conjointement avec son Identifiant, de prouver son identité.
+
+
+
+
+Article 4 : Accès à l’Application
+
+L’Application Tiime Accounts a pour objet la gestion des documents et notamment des factures d’achat. Elle per-
+met la numérisation des reçus et des factures sous format papier pour les faire correspondre aux lignes bancaires
+dans le respect des règles édictées par l’article A 102 B-2 du Livre des Procédures Fiscales.
+
+
+L’Application permet notamment :
+
+    d’importer des factures d’achats par photo ou email
+    de récupérer automatiquement des factures en ligne (téléphonie, électricité, transport, etc) grâce à une
+    connexion aux comptes fournisseurs de l’Utilisateur (si l’Utilisateur renseigne les identifiants et mot de passe
+    de ses comptes fournisseurs)
+    d’associer des factures aux transactions bancaires par un système de comparaison
+    d’exporter des données sous format CSV (sous forme de tableau)
+    de classer et sécuriser les documents dans l’espace de gestion électronique des documents de l’application
+    et dans le cloud
+    de garantir la valeur légale des reçus par l’apposition d’un cachet serveur (valeur probante)
+    de générer des notes de frais à partir des reçus classés en frais avancés
+    connecter son compte bancaire professionnel
+
+
+Cette liste de fonctionnalités est non exhaustive et peut être modifiée à tout moment par la société Tiime Sof-
+tware qui se réserve le droit de modifier, d’améliorer ou de supprimer, à sa guise, lesdites fonctionnalités, sans
+que sa responsabilité ne puisse être engagée à ce titre.
+
+
+Pour utiliser Tiime Accounts, l’Utilisateur doit bénéficier d’une connexion internet. L’Utilisateur s’assurera de la
+compatibilité de son terminal avec l’application et se chargera d’en protéger le contenu (au moyen d’un antivirus
+par exemple).
+
+
+L’Utilisateur doit en outre procéder à la création d’un compte sur l’Application. Pour cela une adresse mail valide
+et un mot de passe devront être renseignés.
+
+
+Une fois le compte créé, les informations de connexion relatives à l’Utilisateur seront valables pour toutes les
+applications mobiles et web proposées par la société Tiime Software. L’Utilisateur pourra alors se connecter avec
+ses mêmes identifiants aux autres applications développées par la société Tiime Software. De plus, les données
+de l’Utilisateur présentes dans l’une des applications seront automatiquement présentes dans les autres appli-
+cations.
+
+
+
+
+Article 5 : Partenaires
+
+L’Application utilise notamment les services des prestataires suivants :
+
+
+    Budget Insight : établissement de paiement immatriculé auprès de l’Autorité de contrôle prudentiel et de
+    résolution sous le numéro 16948 et proposant un service d’agrégation bancaire (qui permet à ses utilisateurs
+    d’agréger différents comptes de paiement et autres actifs et de visualiser leurs données bancaires) et d’agré-
+    gation d’espace personnel de fournisseurs. Afin d’utiliser l’Application Tiime Accounts, l’Utilisateur accepte
+    sans restriction ni réserve les conditions générales d’utilisation de ce prestataire. À défaut d’acceptation de
+    ces conditions générales d’utilisation par l’Utilisateur, ce dernier devra renoncer à l’utilisation de l’Applica-
+    tion.
+
+
+    Idocus : OCR (Optical Character Recognition) qui permet de lire et extraire les informations sur les docu-
+    ments
+
+
+    Mindee : OCR (Optical Character Recognition) qui permet de lire et extraire les informations sur les reçus
+
+
+    Cryptolog International Universign : qui est une autorité de certification figurant sur la liste de confiance
+    française (Trust-service Status List-TSL). Cryptolog International Universign délivre des services de confiance
+    conformes au Règlement européen 910/2014 du parlement européen et du conseil sur l’identification élec-
+    tronique et les services de confiance pour les transactions électroniques au sein du marché intérieur (eIDAS).
+    Dans ce cadre elle est certifiée sous le numéro : Certificate LSTI N° 11050-1072-V2.0
+
+
+    Google : qui est utilisé pour l’hébergement des fichiers
+
+
+    Heroku : qui est utilisé pour l’hébergement des données. Le siège social est situé au 415 Mission Street, Suite
+    300, San Francisco, CA, 94105, 650 7th Street, San Francisco, CA, (tel : +1-800-667-6389)
+
+
+    Sécuribox : société qui permet d’établir les connexions avec les fournisseurs grâce auxquelles on peut récu-
+    pérer automatiquement les factures en ligne (téléphonie, électricité, transport, etc)
+
+
+
+
+Article 6 : Fonctionnalités de l’Application Tiime Accounts
+
+L’Application Tiime Accounts procède à l’analyse des documents et notamment les justificatifs d’achat. Dès
+qu’un document est ajouté dans l’Application, celui-ci est analysé. Sont pris en compte :
+
+    Le nom du fournisseur
+    Le montant payé TTC
+    La TVA
+    La date de l’opération
+
+
+Cette analyse permet de faire correspondre un justificatif à une ligne bancaire.
+1 - Accueil
+
+L’accueil permet à l’Utilisateur de visualiser l’ensemble des fonctionnalités de l’Application.
+
+
+Sur cette page d’accueil, l’Utilisateur pourra :
+
+    Saisir, ajouter un ou plusieurs comptes bancaires
+    Prendre un justificatif ou tout autre type de document en photo
+    Avoir accès aux onglets et fonctionnalités de l’Application
+    Visualiser des indicateurs de gestion tels que la trésorerie et le chiffre d’affaires facturé
+    Recevoir des sollicitations de son comptable pour compléter les données des transactions ou transmettre des
+    documents comptables
+
+
+
+
+2 - Comptes
+
+Dans l’onglet « Comptes » l’Utilisateur peut visualiser les comptes bancaires qu’il a connectés, le solde de ces
+derniers ainsi que l’ensemble des transactions bancaires correspondantes. Il peut également ajouter des comptes
+bancaires.
+
+
+Lorsque l’Utilisateur fait le choix d’ajouter un compte bancaire, il doit :
+
+    Saisir le nom de sa banque
+    Saisir ses identifiants de connexion bancaire. Attention, une authentification à deux facteurs peut être de-
+    mandée selon la banque de l’Utilisateur.
+    La signature de l’Utilisateur autorise Tiime Software à récupérer les relevés bancaires de l’Utilisateur via
+    son abonnement au service de télétransmission de la banque de l’Utilisateur et via son partenaire Budget
+    Insight, établissement de paiement immatriculé auprès de l’Autorité de contrôle prudentiel et de résolution
+    sous le numéro 16948 et proposant un service d’agrégation bancaire (qui permet à ses utilisateurs d’agréger
+    différents comptes de paiement et autres actifs et de visualiser leurs données bancaires).
+
+
+Le service de signature électronique n’est pas considéré comme une signature électronique qualifiée ou de niveau
+avancé au sens du règlement eIDAS (règlement (UE) n° 910/2014). L’identité des signataires et l’authenticité des
+signatures ne sont pas vérifiées.
+
+
+
+
+3 - Appareil photo
+
+Le bouton appareil photo permet de prendre en photo directement un document et notamment les justificatifs
+pour les insérer dans l’Application. Une autorisation d’accès à l’appareil photo du terminal est demandée pour
+réaliser cette opération. Si l’Utilisateur refuse cet accès, il pourra néanmoins envoyer ses documents par mail.
+Cette autorisation peut être retirée si elle a déjà été acceptée.
+
+
+La gestion de l’autorisation d’accès à l’appareil se fait dans le centre de réglage du terminal de l’Utilisateur, en
+modifiant les paramètres de l’Application.
+
+
+Lorsqu’un document est pris en photo, l’Utilisateur peut ajouter des tags afin de catégoriser ses dépenses (Ex :
+restaurant client, fournitures de bureau…).
+4 - Documents
+
+L’Utilisateur de l’Application Tiime Accounts a une vision globale de l’ensemble de ses documents via l’onglet «
+Documents ». Ces derniers sont classés par type d’espaces :
+
+
+    Justificatifs
+    Frais avancés
+    Notes de frais
+    Factures de vente
+    Fiscal
+    Social salariés
+    Social dirigeants
+    Juridique
+    Comptes annuels
+    Bulletins de paie
+    Documents permanents
+    Autres types de documents
+
+
+
+ L’onglet documents
+
+
+Au sein de l’onglet « Documents », l’Utilisateur retrouve l’ensemble des documents qu’il a importés par photo, par
+mail ou sur le web depuis les fichiers son ordinateur, ou qui ont été récupérés via la connexion à un ou plusieurs
+de ses comptes fournisseurs.
+
+
+Pour chaque document, on retrouve :
+
+    Le nom du fournisseur
+    La date de la pièce justificative
+    La date d’ajout
+    Le montant TTC
+    Le montant de la TVA
+    Le trombone qui marque la correspondance entre un justificatif et une écriture bancaire
+    Le tag et le commentaire liés
+    Le label qui permet de faire le lien avec la comptabilité
+
+
+Les documents peuvent être récupérés par connexion à un compte fournisseur, ajoutés par photo, envoyés par
+mail ou déposés dans l’espace documents depuis le web. Aucune qualité de service (QoS) n’est garantie par la
+société Tiime Software quant au bon acheminement des mails. Toutefois, elle s’efforcera de mettre en œuvre tous
+les moyens à sa disposition permettant d’assurer à l’Utilisateur la meilleure utilisation possible. Les protocoles
+d’acheminement peuvent être programmés par l’Utilisateur sur son terminal. Il est à noter que les politiques an-
+ti-spam peuvent nuire au bon acheminement des mails.
+
+
+Au sein de la liste des documents, le trombone signifie qu’un paiement a été trouvé pour ce justificatif.
+
+
+La loupe permet une recherche parmi les documents et parmi les espaces de manière plus précise.
+L’Utilisateur dispose également de filtres pour lui permettre d’afficher les justificatifs par fournisseurs, payés ou
+non payés et également de filtrer les documents par tag, par montant et par date.
+
+
+Pour être en accord avec l’arrêté du 22 mars 2017 fixant les modalités de numérisation des factures papier en
+application de l’article L. 102 B du livre des procédures fiscales, tous les documents téléchargés sur Tiime Ac-
+counts sont par la suite envoyés, une fois par mois, à la société Cryptolog International Universign. Pour garantir
+la valeur probante d’un document, Cryptolog International Universign appose sur les documents téléchargés sur
+Tiime Accounts le cachet avancé Universign, en conformité avec le RGS (référentiel général de sécurité), incluant
+un horodatage qualifié. Dans ce cadre, les documents téléchargés sur l’Application Tiime Accounts ont une valeur
+légale, ils ne peuvent donc pas être supprimés. Le fait de les supprimer sur l’Application permet de ne plus les
+afficher, mais pour répondre aux demandes fiscales, les documents sont stockés sur nos serveurs pendant une
+durée de 10 ans (durée de la prescription fiscale). La valeur probante s’applique uniquement à tous les docu-
+ments téléchargés et disponibles depuis l’Application Tiime Accounts.
+
+
+Cependant, il est rappelé que l’Utilisateur est le seul responsable du caractère original et non modifié du justifi-
+catif transmis et de son bon téléchargement dans l’application Tiime Accounts quel que soit le mode de transmis-
+sion du justificatif (appareil photo, mail, connexion aux fournisseurs ou import depuis le web).
+
+
+
+  Traitement des documents
+
+
+Lorsqu’un document est ajouté et est en cours d’analyse, celui-ci apparaît dans l’onglet « Documents ». L’Utili-
+sateur pourra alors les retrouver au-dessus de la liste des documents déjà déposés dans l’espace de classement
+avec un pictogramme indiquant qu’ils sont en cours d’analyse par l’Application.
+
+
+Le temps de traitement d’un justificatif peut être de quelques minutes à 48h.
+
+
+Lorsque le document est difficilement lisible ou si des champs sont manquants, il est possible que l’Utilisateur
+doive compléter des informations. Dans ce cas là, l’information est automatiquement demandée à l’Utilisateur
+sur l’accueil.
+
+
+
+
+5 – Onglet « Plus »
+
+L’onglet « Plus » permet à l’Utilisateur de gérer son compte. Il y trouvera :
+
+    l’ensemble de ses comptes bancaires connectés à l’Application ;
+    la liste des comptes fournisseurs connectés (facturiers). Si l’Utilisateur clique sur le nom d’un fournisseur, le
+    nombre de justificatifs récupérés depuis la connexion du compte apparaît ainsi que la possibilité de désacti-
+    ver le compte fournisseur.
+    l’adresse mail à laquelle envoyer ses documents s’il le souhaite. Le justificatif est envoyé directement au
+    système de reconnaissance optique de texte (OCR : Optical Character Recognition) qui l’envoie dans l’Ap-
+    plication. En cliquant sur l’adresse mail de transfert, celle-ci sera automatiquement copiée pour permettre
+    à l’Utilisateur de la coller dans la boîte mail de son choix et ainsi d’envoyer son ou ses justificatifs à Tiime
+    Accounts.
+    un lien direct de contact vers le support (Intercom) ;
+    l’aide en ligne qui renvoie vers la FAQ Tiime Accounts ;
+    les informations personnelles de contact qu’il a rempli au cours de la création de son compte ;
+    l’exportation de toutes ses données : documents et lignes bancaires ;
+    les modalités de modification de son mot de passe ;
+    la déconnexion de son compte.
+
+
+
+  Déconnexion et changement de mot de passe
+
+
+Pour se déconnecter de son espace Accounts, l’Utilisateur doit cliquer sur l’onglet “Plus”, puis sur « déconnexion ».
+
+
+Pour changer de mot de passe, l’Utilisateur doit cliquer sur l’onglet “Plus” puis sur « modification de mot de passe
+». L’Utilisateur reçoit alors par mail un lien qui lui permet de changer de mot de passe.
+
+
+Etant donné que les informations de connexion relatives à l’Utilisateur sont valables pour toutes les applications
+mobiles proposées par la société Tiime Software, l’Utilisateur comprend que la modification du mot de passe vaut
+pour toutes les applications Tiime.
+
+
+
+
+Article 7 : Conditions financières
+
+L’Application est proposée aux Utilisateurs par le biais de nos clients, les experts-comptables, à qui nous factu-
+rons un forfait pour la mise à disposition des applications à leurs clients. Les experts-comptables définissent de
+manière indépendante leur politique de prix envers ces Utilisateurs. Toutefois, les coûts d’abonnement auprès de
+l’opérateur de téléphonie mobile, les coûts de connexion et d’accès au réseau Internet, le surcoût éventuel facturé
+pour le chargement des données, etc, sont à la charge des Utilisateurs.
+
+
+
+
+Article 8 : Propriété intellectuelle et Licence d’utilisation
+
+La société Tiime Software est le propriétaire exclusif de tous logos, marques, signes et droits de propriété intel-
+lectuelle, logiciels, relatifs à l’Application et à ses fonctionnalités, sous réserve des droits des sociétés dont la
+société Tiime Software exploite la licence.
+
+
+La société Tiime Software concède par les présentes, à l’Utilisateur, un droit personnel d’utilisation de l’Appli-
+cation et de son Contenu, non exclusif, révocable, non cessible, non transférable, mondial uniquement pour ses
+besoins propres dans le cadre de l’utilisation de l’Application, à l’exclusion de toute autre finalité.
+
+
+Sous réserve des dispositions précédentes, aucune des dispositions des conditions générales d’utilisation ne
+peut être interprétée comme une cession, un transfert, une vente, une concession, une licence, un prêt, une lo-
+cation, une autorisation d’exploitation consentie directement ou indirectement par la société Tiime Software au
+profit de l’Utilisateur sur l’Application et son contenu.
+
+
+L’Utilisateur s’interdit expressément :
+
+    de reproduire de façon permanente ou provisoire l’Application, en tout ou partie, par tout moyen et sous toute
+    forme ;
+    d’accéder et/ou d’utiliser les codes source de l’Application et/ou des composants logiciels de l’Application ;
+    d’utiliser des logiciels ou procédés destinés à copier le contenu de l’Application ;
+    de procéder à toute adaptation, modification, traduction, transcription, arrangement, compilation, décompi-
+    lation, assemblage, désassemblage, transcodage, ni appliquer la rétro-ingénierie de tout ou partie de l’Ap-
+    plication ;
+    d’exporter l’Application, de fusionner tout ou partie de l’Application avec d’autres programmes informatiques
+    ;
+    de vendre, louer, sous-licencier ou distribuer de quelque façon que ce soit l’Application à des tiers ;
+    d’extraire ou réutiliser, y compris à des fins privées, sans autorisation préalable écrite de la société Tiime
+    Software, une partie substantielle ou non du contenu des bases de données et archives constituées par l’Ap-
+    plication ;
+    de mettre en place des systèmes susceptibles de pirater l’Application en tout ou partie, ou de nature à violer
+    les présentes conditions générales d’utilisation ;
+    de tenter de détourner l’Application ou ses fonctionnalités ou d’y insérer des virus.
+
+
+
+
+Article 9 : Données personnelles
+
+Tiime Software est amenée à collecter et traiter des données personnelles relatives aux Utilisateurs dans le cadre
+de l’exécution des CGU :
+
+
+    en qualité de sous-traitant pour le compte et sur instructions de ses clients, les cabinets d’expertise-comp-
+    table, ou des Utilisateurs,
+    ou en qualité de responsable de traitement pour son propre compte.
+
+
+Ces collectes et traitements dans le cadre des CGU sont réalisés en application de la loi Informatique et Libertés
+du 6 janvier 1978 modifiée, du Règlement européen général sur la protection des données (UE) 2016/679 du 27
+avril 2016 et de toute autre réglementation applicable.
+
+
+Tiime Software s’engage à se conformer à la législation applicable en matière de données personnelles et à
+mettre tout en œuvre afin de garantir la sécurité des données personnelles des Utilisateurs, dans la limite des
+obligations qui lui incombent au titre de la législation susvisée.
+
+
+Les modalités de collecte et de traitement des données personnelles des Utilisateurs (rôle de Tiime Software,
+obligations de Tiime Software ou encore les droits des Utilisateurs), est détaillée dans la « Gestion des données
+personnelles » disponible ici.
+
+
+L’Utilisateur pourra consulter le contenu de la « Gestion des données personnelles » à tout moment en cliquant
+sur ce lien.
+
+
+L’Utilisateur s’engage à prendre connaissance de ladite « Gestion des données personnelles ».
+
+
+L’accès à l’Application implique l’acceptation explicite des présentes CGU et de la « Gestion des données person-
+nelles ».
+
+
+La « Gestion des données personnelles » pourra être modifiée à tout moment par Tiime Software. Les Utilisateurs
+en seront informés et l’accepteront, selon la même procédure que pour les modifications des CGU.
+
+
+
+
+Article 10 : Responsabilité et force majeure
+
+
+L’Application et le logiciel sont fournis en l’état, sans garantie d’aucune sorte, ni expresse, ni tacite autre que
+celle prévue par la loi en vigueur.
+
+
+La société Tiime Software s’engage à faire ses meilleurs efforts pour sécuriser l’accès, la consultation et l’utili-
+sation de l’Application. L’Application est en principe disponible 24 heures sur 24, 7 jours sur 7 sous réserve des
+éventuelles pannes et interventions de maintenance nécessaires au bon fonctionnement de l’Application.
+
+
+La société Tiime Software n’est à ce titre tenue qu’à une obligation de moyens.
+Il appartient à l’Utilisateur de prendre toutes les dispositions nécessaires permettant de protéger son identifiant
+et son mot de passe contre toute atteinte. L’Utilisateur assume les risques liés à l’utilisation de son identifiant et
+mot de passe.
+
+
+Tout usage du service par l’Utilisateur ayant directement ou indirectement pour conséquence des dommages à la
+société Tiime Software doit faire l’objet d’une indemnisation au profit de celle-ci.
+
+
+La société Tiime Software ne pourra en aucun cas, dans la limite du droit applicable, être tenue responsable :
+
+    des dommages et/ou préjudices, indirects, matériels ou immatériels, ou de quelque nature que ce soit, résul-
+    tant d’une indisponibilité du Service ou de toute Utilisation du Service ;
+    des dommages résultant d’un cas de force majeure ou du fait imprévisible et insurmontable d’un tiers ;
+    des dommages qui auraient été causés par la violation de ses obligations par un Utilisateur ;
+    en cas de défaut, de perte, de retard ou d’erreur de transmission de données qui sont indépendants de sa
+    volonté ;
+    de l’envoi de messages et/ou de données et à une adresse fausse, erronée ou incomplète ;
+    si des données ne lui parvenaient pas, pour quelque raison que ce soit, ou si les données reçues étaient illi-
+    sibles ou impossibles à traiter ;
+    dans l’hypothèse où l’Utilisateur ne parviendrait à accéder ou à utiliser l’Application et/ou l’une des fonction-
+    nalités pour quelque raison que ce soit ;
+    si, pour quelque raison que ce soit, la connexion devait être interrompue ou suspendue, et des dommages
+    résultant d’une indisponibilité de l’Application ou de toute utilisation de l’Application, ni des conséquences
+    pouvant en découler sur l’activité personnelle, professionnelle ou commerciale des Utilisateurs.
+
+
+L’accès aux services de l’Application peut à tout moment faire l’objet d’une interruption, d’une suspension, d’une
+modification sans préavis pour une maintenance ou pour tout autre cas. L’Utilisateur s’interdit de réclamer une
+indemnisation à la suite d’une telle interruption, suspension ou modification.
+
+
+De plus, l’Utilisateur admet connaître les limites et contraintes propres au réseau internet et, à ce titre, reconnaît
+notamment l’impossibilité d’une garantie totale de la sécurisation des échanges de données. Bien que la société
+Tiime Software s’engage à mettre en œuvre les moyens nécessaires afin de garantir au mieux la sécurité et la
+confidentialité des données, l’Utilisateur s’obligera également à mettre en œuvre tous les moyens de sécurité
+nécessaires afin de protéger ses propres données.
+
+
+En outre, pour la récupération des relevés bancaires et la connexion aux fournisseurs, la société Tiime software
+a recours à des services utilisant la technique du scraping, c’est-à-dire à une technique d’extraction de contenus
+sur des sites tiers. La société Tiime Software n’est pas en mesure de garantir ce procédé et ne pourra être tenue
+pour responsable si la récupération des éléments ne fonctionne pas.
+
+
+Par ailleurs, La société Tiime Software décline toute responsabilité en cas de mauvaise utilisation du terminal et/
+ou d’incident lié à l’utilisation du terminal lors de l’utilisation de l’Application.
+
+
+De plus, la société Tiime Software ne pourrait voir sa responsabilité engagée dans les relations de l’Utilisateur
+avec des tiers, notamment dans le cadre des préjudices indirects qui seraient subis par l’Utilisateur tels que
+perte de données enregistrées, mauvaises remontées d’informations par le service d’OCR ou toute autre perte
+pécuniaire.
+
+
+L’Utilisateur s’engage enfin à ne pas utiliser l’Application à des fins illicites, ou en vue de la commission de toutes
+infractions contraventionnelles, délictuelles ou criminelles. À cet égard, la société Tiime Software ne fournissant
+qu’un outil, elle ne pourra pas être tenue responsable de tout usage mal intentionné de l’Application.
+Article 11 : Modifications
+
+Les présentes conditions d’utilisation sont susceptibles d’être modifiées ou complétées à tout moment, en tout
+ou partie, afin de les adapter aux évolutions de la technique, légales ou jurisprudentielles ou lors de la mise en
+place de nouvelles fonctionnalités. Les Utilisateurs sont donc invités à les consulter de manière régulière, ces
+conditions étant acceptées expressément sans réserve dès l’accès postérieur à leur mise en ligne.
+
+
+Les Conditions Générales d’Utilisation sont celles en vigueur à la date de la connexion et de l’utilisation de l’Ap-
+plication par l’Utilisateur.
+
+
+
+
+Article 12 : Durée
+
+Le présent contrat est à durée indéterminée. Le contrat produit ses effets à l’égard de l’Utilisateur à compter de
+l’utilisation de l’Application.
+
+
+
+
+Article 13 : Résiliation
+
+L’Utilisateur peut résilier à tout moment, et sans préavis ni indemnité, le présent contrat en demandant expres-
+sément à la société Tiime Software la suppression de son compte via le lien de contact Intercom présent sur
+l’Application et en désinstallant l’Application. La suppression sera effective dans un délai de sept (7) jours ouvrés.
+
+
+À la fin du contrat, les données de l’Utilisateur seront conservées pendant une durée de trente (30) jours. Au-de-
+là, elles seront détruites sans préavis, sous réserve des dispositions de la « Gestion des données personnelles »
+de Tiime Software dédiée à Tiime Accounts. Il appartient par conséquent à l’Utilisateur de conserver une copie
+de toutes ses données, notamment afin de satisfaire aux obligations légales en vigueur.
+
+
+La société Tiime Software peut mettre fin à l’utilisation de l’Application à tout moment en cas de non-respect par
+l’Utilisateur de ses obligations. Le cas échéant l’Utilisateur sera prévenu par mail et aura accès à l’Application
+pendant une durée maximale d’un mois. Au moment de toute résiliation, les droits et les licences accordés seront
+résiliés et l’Utilisateur devra cesser toute utilisation de l’Application.
+
+
+
+
+Article 14 : Contact
+
+Pour toute question relative au présent contrat et/ou à l’Application, l’Utilisateur pourra envoyer un courriel à
+aide@tiime.fr.
+Article 15 : Droit applicable et juridiction compétente
+
+La législation française s’applique aux présentes Conditions Générales d’Utilisation. En cas de différend ou de
+réclamation, les parties s’efforceront de trouver une solution amiable. En cas d’absence de résolution amiable
+d’un litige né entre les parties dans un délai de trois (3) mois, seuls les tribunaux du ressort de la Cour d’appel
+de Paris seront compétents, sauf compétence exclusive d’une autre juridiction.
+
+
+Si n’importe quelle disposition de ces Conditions d’Utilisation est tenue pour être illégale, invalide ou inappli-
+cable, en application d’une loi, d’un règlement ou à la suite d’une décision définitive d’une juridiction compétente,
+les dispositions restantes resteront en vigueur.
+    Avenant aux conditions
+ générales de Tiime Accounts
+relatif à l’offre Tiime Business
+            Mise à jour le 08/11/2022
+
+
+
+
+                   SAS Tiime Software
+                 15 rue Auber, 75009 Paris
+                       www.tiime.fr
+            S.A.S. au capital de 1 000 000 euros
+              RCS Paris : 823 811 278 00030
+        TVA intracommunautaire : FR 43 823 811 278
+Le présent avenant aux Conditions Générales d’Utilisation de l’application mobile Tiime Accounts https://chro-
+nos-api.tiime-apps.com/cgu_accounts est conclu entre :
+
+
+D’une part :
+
+
+La société par actions simplifiée TIIME SOFTWARE au capital de 1 000 000 €, immatriculée au RCS de Paris
+sous le numéro 823 811 278 et dont le siège social se situe 15, rue Auber, 75009 Paris agréée par l’Autorité de
+Contrôle Prudentiel et de Résolution (ci-après dénommée « ACPR ») en qualité d’Agent de prestataire de services
+de paiement de la société Budget Insight sous le numéro 77464.
+
+
+Ci-après dénommée « Tiime Software ».
+
+
+La société par actions simplifiée TIIME au capital de 1 000 000 €, immatriculée au RCS de Paris sous le numéro
+831 280 680 et dont le siège social se situe 15, rue Auber, 75009 PARIS, agréée par l’ACPR, en qualité en qualité
+d’Agent de prestataire de services de paiement de la société Treezor sous le numéro 73517.
+
+
+Ci-après dénommée « Tiime ».
+
+
+D’autre part :
+
+
+L’Utilisateur, personne morale ou personne physique agissant pour son propre compte à des fins professionnelles.
+
+
+Ci-après dénommé « l’Utilisateur ».
+
+
+L’Utilisateur est informé qu’en acceptant le présent avenant, il accepte les Conditions Générales d’Utilisation de
+l’application mobile Tiime Accounts, disponibles ici : https://chronos-api.tiime-apps.com/cgu_accounts
+Article 1 : Définitions
+
+Dans l’Avenant, les termes débutants par une majuscule ont le sens qui leur est attribué ci-après :
+
+
+      Application mobile « Tiime Accounts » ou « Application » : désigne l’Application Tiime Accounts telle que
+      définie par l’article 3 des CGU Tiime Accounts https://chronos-api.tiime-apps.com/cgu_accounts ;
+
+
+      Avenant : désigne le présent avenant aux Conditions Générales d’Utilisation de l’Application Tiime Accounts ;
+
+
+      Conditions Générales d’Utilisation de l’application mobile Tiime Accounts ou « CGU Tiime Accounts » :
+      désigne les Conditions Générales d’Utilisation de l’Application disponible sur cette page https://chronos-api.
+      tiime-apps.com/cgu_accounts ;
+
+
+      Contrat Treezor : désigne le contrat Treezor régissant les conditions d’utilisation des services associés à la
+      Fonctionnalité compte-carte de l’Application figurant en annexe et qui sera réputé conclu entre Treezor et
+      l’Utilisateur ;
+
+
+      Fonctionnalité compte-carte : désigne la possibilité pour l’Utilisateur de (I) procéder à la création et la ges-
+      tion d’un compte de monnaie électronique ouvert par Treezor par l’intermédiaire duquel un Utilisateur peut
+      effectuer des ordres de paiement ; (II) la gestion d’une carte Mastercard émise et délivrée par Treezor, asso-
+      ciée au Compte-Carte et (III) la possibilité d’accéder et consulter l’historique des transactions effectuées par
+      l’intermédiaire du compte dans l’Application ;
+
+
+      Know Your Customer ou « KYC » : Tiime récupère auprès d’un Utilisateur et transmet tous les documents
+      demandés par Treezor pour vérifier qu’une relation d’affaire puisse être nouée avec les Utilisateurs (ci-après
+      : les « Documents Know Your Customer ») ;
+
+
+      Utilisateur : désigne la personne physique ou la personne morale ayant téléchargé l’Application Tiime Ac-
+      counts et ayant souscrit à la Fonctionnalité compte-carte.
+
+
+
+
+Article 2 : Objet
+
+L‘Avenant a pour objet de déterminer les conditions générales de vente et d’utilisation de la Fonctionnalités
+compte-carte de l’Application développée et éditée par la société Tiime Software.
+
+
+L’Avenant complète les Conditions Générales d’Utilisation de l’Application https://chronos-api.tiime-apps.com/
+cgu_accounts.
+
+
+En cochant la case “J’accepte” puis en cliquant sur le bouton “valider”, l’Utilisateur accepte sans restriction ni
+réserve l’intégralité de l’Avenant, qu’il reconnaît avoir lu et compris et accepte d’être lié par le Contrat Treezor
+figurant en annexe aux présentes qui sera réputé conclu entre Treezor et l’Utilisateur.
+
+
+L’Utilisateur est informé qu’il ne peut bénéficier de la Fonctionnalité compte-carte de l’Application que sous
+réserve de l’acceptation et du respect :
+
+I.    des CGU Tiime Accounts https://chronos-api.tiime-apps.com/cgu_accounts,
+II.   du présent Avenant,
+III. et du Contrat Treezor figurant en annexe.
+Article 3 : Intervenants
+
+Les prestataires suivants interviennent dans le cadre de la mise à disposition de l’Utilisateur de la Fonctionnalité
+compte-carte de l’Application :
+
+
+    Tiime : est un agent de prestataire de service de paiement, mandaté par la société Treezor dans le cadre
+    de son agrément ACPR d’établissement de monnaie électronique. Tiime intervient en tant qu’intermédiaire
+    entre Treezor et l’Utilisateur lors de la création du compte de l’Utilisateur et participe à la fourniture des
+    services proposés par Treezor.
+
+
+    Tiime Software : est un prestataire de Tiime pour la partie logicielle de l’Application. Tiime Software fournit
+    à l’Utilisateur l’accès à l’Application sur laquelle est proposée la Fonctionnalité compte-carte.
+
+
+    Treezor : établissement de monnaie électronique au sens de l’article L525-1 du Code monétaire et finan-
+    cier, agrée par l’ACPR. Treezor est une plateforme de core-banking qui facilite la gestion des paiements en
+    marque blanche. Il fournit à l’Utilisateur les services définis aux 3° et 5° de l’article L314-1. I du Code moné-
+    taire et financier.
+
+
+
+
+Article 4 : Description de la Fonctionnalité de compte-carte de
+l’Application
+
+
+4.1 Activation de la Fonctionnalité compte-carte
+
+Pour pouvoir accéder à la Fonctionnalité compte-carte, l’Utilisateur doit souscrire à celle-ci directement depuis
+l’Application.
+
+
+Tiime communique par transmission informatique ou par voie postale les documents Know Your Customer à
+Treezor, qui procède à leur validation dans un délai maximum de 24 (vingt-quatre) heures à compter de la fin du
+téléchargement.
+
+
+Les Utilisateurs reconnaissent et acceptent expressément qu’à défaut de validation des documents Know Your
+Customer par Treezor, ils ne peuvent pas utiliser la Fonctionnalité compte-carte.
+
+
+
+
+4.2 Présentation de la Fonctionnalité compte-carte
+
+La Fonctionnalité compte-carte est une fonctionnalité supplémentaire de l’Application venant s’intégrer dans
+l’interface déjà existante et ne remet pas en cause les fonctionnalités décrites dans les CGU Tiime Accounts.
+
+
+Les fonctionnalités supplémentaires offertes à l’Utilisateur lors de l’activation de la Fonctionnalité compte-carte
+sont détaillées ci-après.
+
+
+
+ 0 - Fenêtres / Pop-up
+Lors de la première utilisation de la Fonctionnalité de compte-carte, l’Utilisateur devra :
+
+    Signer l‘Avenant relatif à la Fonctionnalité compte-carte,
+    Faire sa déclaration pour le FATCA - Foreign Account Tax Compliance Act.
+
+
+
+ 1 - Tableau de bord / accueil
+
+
+C’est depuis le tableau de bord de l’Application Tiime Accounts que l’Utilisateur pourra sous sa responsabilité :
+
+    Commander sa carte Mastercard Tiime ;
+    Activer sa carte Mastercard Tiime.
+
+
+
+ 2 - Suivi des dépenses et encaissements bancaires
+
+
+L’Utilisateur de l’Application Tiime Accounts a une vision globale de l’ensemble de ses comptes bancaires connec-
+tés à l’Application via la page d’accueil.
+
+
+Lorsque la Fonctionnalité compte-carte est activée, l’Utilisateur pourra sous sa responsabilité également vi-
+sualiser les informations suivantes :
+
+    Le solde exécuté de son compte-carte ;
+    Le montant total des opérations en cours d’exécution sur son compte-carte ;
+    Le solde théorique de son compte-carte ;
+    Les transactions (virements, prélèvements, paiements carte) liées à son compte-carte.
+
+
+
+ 3 – Virements
+
+
+Au sein de l’Application Tiime Accounts, uniquement les Utilisateurs ayant accès à la Fonctionnalité compte-
+carte peuvent voir l’onglet « virement » permettant aux Utilisateurs de :
+
+
+Ajouter des bénéficiaires de virement ;
+
+    Réaliser des virements SEPA à des bénéficiaires de virement précédemment ajoutés ;
+    Programmer des virements SEPA unique ou récurrents.
+
+
+Dès lors qu’il souhaitera effectuer un virement SEPA, l’Utilisateur devra impérativement fournir :
+
+    Le mot de passe qu’il utilise pour se connecter à l’Application s’il n’a pas activé l’option de sécurité
+    Un code à 4 chiffres s’il a activé l’option de sécurité
+
+
+
+ 4 – Onglet « Plus »
+
+
+L’onglet « Plus » permet à l’Utilisateur de gérer son compte sous sa seule responsabilité.
+
+
+En plus des informations et fonctionnalités décrites dans les CGU de l’Application Tiime Accounts, l’Utilisateur
+pourra :
+
+    Visualiser et copier un Iban Tiime dans le presse-papier de son téléphone
+    Télécharger son relevé d’identité bancaire Tiime
+    Commander sa carte mastercard Tiime
+    Visualiser les mentions légales de l’Application
+    Gérer sa carte mastercard Tiime (Blocage, Déblocage)
+    Activer l’option de sécurité, qui permet d’accéder à l’Application via un code à 4 chiffres
+    Activer l’option de paiement mobile en synchronisant sa carte bancaire Mastercard Tiime avec le service de
+    paiement sans contact (wallet provider) de son choix
+
+
+
+ 5 – Paiement mobile
+
+
+L’Utilisateur peut activer l’option de paiement mobile avec le service de paiement sans contact (wallet provi-
+der) de son choix :
+
+    Depuis l’application mobile Tiime Accounts
+    Depuis l’application du service de paiement sans contact (wallet provider) choisi par l’Utilisateur
+
+
+Le paiement mobile via le service de paiement sans contact (wallet provider) est soumis au présent avenant ainsi
+qu’aux conditions du service de paiement sans contact concerné (conditions générales d’utilisation et politique
+de confidentialité), ce que l’Utilisateur reconnaît expressément.
+
+
+
+ 6- Sécurité
+
+
+L’Application est protégée par un mot de passe choisi par l’Utilisateur en suivant les éventuelles exigences re-
+quises. L’Utilisateur doit renseigner ce mot de passe pour se connecter à l’Application. Il est conseillé à l’Utilisa-
+teur de modifier régulièrement ce mot de passe.
+
+
+L’Utilisateur est seul responsable de la confidentialité de son mot de passe, ainsi que toute autre donnée ou
+information nécessaire pour accéder à l’Application et utiliser ses services. Le mot de passe étant strictement
+personnel, l’Utilisateur s’engage à ne pas le divulguer à des tiers et à prendre toute mesure nécessaire à cette fin.
+
+
+Dans le cadre de l’authentification forte demandée par la directive européenne DSP2, l’Utilisateur doit valider
+certaines opérations sensibles au moyen de son téléphone mobile, notamment pour les virements, le changement
+de code secret de la carte bancaire Tiime, ou encore le changement de numéro de téléphone, cette liste étant non
+exhaustive.
+
+
+L’Utilisateur doit contacter Tiime aux coordonnées indiquées dans les présentes dans les plus brefs délais s’il
+s’aperçoit que son mot de passe ou son numéro de téléphone mobile ont été utilisés à son insu pour accéder à
+l’Application et/ou réaliser des opérations dont il n’est pas à l’origine.
+
+
+
+
+4.3 Modalité d’utilisation de la Fonctionnalité du compte-carte
+
+Il appartient aux Utilisateurs de s’assurer que leur compte-carte soit suffisamment alimenté. À cet égard, les
+Utilisateurs reconnaissent et acceptent expressément que tout ordre de paiement ayant pour effet de rendre dé-
+biteur le compte-carte rattaché à la Fonctionnalité compte-carte sera automatiquement bloqué.
+
+
+Tiime se réserve la faculté de bloquer les ordres de paiement d’un Utilisateur s’il s’avère que son compte-carte
+n’est pas suffisamment alimenté pour que le prix des services puisse être payé.
+
+
+Pour chaque ordre de paiement, un récapitulatif de paiement reprenant le montant, les date et heure, le numéro
+de l’opération de paiement, et numéro de référence transmis par à l’Utilisateur lui sera envoyé par Tiime.
+
+
+Un relevé des opérations inscrites au compte de paiement est adressé ou rendu accessible mensuellement par
+Tiime à l’Utilisateur.
+
+
+L’Utilisateur doit impérativement télécharger l’Application mobile Tiime Accounts et être muni d’un smartphone
+s’il souhaite utiliser la fonctionnalité Tiime Business.
+
+
+
+
+Article 5 : Conditions financières
+
+
+5.1 Prix des services
+
+L’Utilisateur sera facturé en fonction de son usage du service, qui sera déterminé selon les modalités définies sur
+la page suivante : https://www.tiime.fr/tarifs-tiime-business
+
+
+Tiime peut être amené à faire évoluer le prix de l’Offre Tiime Business selon les modalités prévues par l’article
+10 de l’Avenant. Le prix payé par l’Utilisateur sera calculé sur la base des tarifs applicables au moment de l’éta-
+blissement de la facture.
+
+
+
+
+5.2. Facturation et paiement
+
+À compter du 25 octobre 2021, la première facturation s’effectuera au début du mois suivant l’ouverture du
+compte.
+
+
+Le prix sera débité par Tiime sur le compte de l’utilisateur.
+
+
+En cas de retard de paiement, le montant dû par l’Utilisateur sera augmenté d’une pénalité de retard égale à trois
+fois le taux d’intérêt légal par jour de retard et majoré d’une indemnité forfaitaire pour frais de recouvrement de
+40 euros, sans formalité aucune ni mise en demeure préalable.
+
+
+En cas de demande de fermeture du compte, le mois en cours sera facturé.
+
+
+
+
+Article 6 : Données personnelles
+
+Treezor en sa qualité d’établissement de monnaie électronique, est responsable du traitement pour les services
+de gestion des comptes-cartes et des cartes.
+
+
+Dans ce cadre, le traitement des données personnelles des Utilisateurs est effectué dans les conditions prévues
+par l’article « Données personnelles et secret professionnel » du Contrat Treezor.
+Article 7 : Lutte contre le blanchiment de capitaux, la fraude et le
+financement du terrorisme
+
+En sa qualité d’Agent de prestataire de services de paiement et conformément aux dispositions des articles
+L561-2 et suivants du Code monétaire et financier, Tiime est soumis aux dispositions légales et réglementaires
+en matière de lutte contre le blanchiment de capitaux et le financement du terrorisme.
+
+
+Tiime a l’obligation de procéder à la vérification de l’identité de l’Utilisateur et le cas échéant, du bénéficiaire
+effectif de la transaction. Tiime doit également s’informer de l’origine des opérations de paiement, leur objet et
+la destination des fonds.
+
+
+L’Utilisateur s’engage à tenir Tiime informé sans délai de toute modification apportée à ses informations concer-
+nant notamment son activité, l’identification de ses mandataires sociaux et bénéficiaires effectifs, y compris un
+changement de contrôle. L’Utilisateur s’engage également à concourir aux obligations de lutte contre le blanchi-
+ment de capitaux et le financement du terrorisme en informant et en renseignant Tiime sur toute opération de
+paiement inhabituelle détectée par Tiime.
+
+
+Au titre de ces obligations, en cas de soupçons, Tiime pourra être amené à reporter l’ouverture d’un compte de
+paiement, bloquer temporairement ce dernier ou le clôturer.
+
+
+L’Utilisateur est informé que Tiime peut être amené à déclarer à la cellule de renseignement financier nationale
+(TRACFIN) tout soupçon de blanchiment de capitaux ou de financement du terrorisme.
+
+
+
+
+Article 8 : Secret professionnel
+
+En sa qualité d’agent de prestataire de service de paiement mandaté par Treezor et conformément aux articles
+L523-5 et L526-35 du Code Monétaire et Financier, Tiime est tenu au secret professionnel.
+
+
+Les données de l’Utilisateur sont protégées par le secret professionnel auquel est soumis Tiime. Le secret profes-
+sionnel peut être levé lorsque la loi ou la réglementation le prévoit. En particulier, le secret professionnel ne peut
+pas être opposé aux autorités publiques telles que les autorités de supervision (AMF ou ACPR), l’administration
+fiscale ou douanières, ou encore l’autorité judiciaire agissant dans le cadre d’une procédure pénale.
+
+
+L’Utilisateur accepte expressément que les données le concernant soient transmises :
+
+    aux prestataires de services et sous-traitants liés contractuellement à Tiime, dont les sociétés du groupe
+    Tiime, en vue de la fourniture de leurs services à Tiime ;
+    aux partenaires commerciaux de Tiime impliqués dans le cadre du service offert à l’Utilisateur, afin que le
+    partenaire commercial de Tiime puisse exécuter ses obligations contractuelles vis-à-vis de Tiime ou de l’Uti-
+    lisateur ;
+    aux sociétés du groupe Tiime avec lesquelles l’Utilisateur est ou entre en relation contractuelle, en vue de
+    l’actualisation des données collectées par ces sociétés ;
+    et aux sociétés du groupe Tiime lorsque celles-ci mettent en commun des moyens, notamment informatiques.
+
+
+Enfin, l’Utilisateur peut autoriser Tiime à lever le secret professionnel à l’égard des tiers en lui indiquant par écrit
+les tiers autorisés à recevoir les informations le concernant. Ces tiers recevant les informations couvertes par le
+secret professionnel sont tenus de les conserver strictement confidentielles.
+Article 9 : Responsabilité de Tiime et Tiime Software
+
+Tiime et Tiime Software ne seront responsables vis-à-vis de l’Utilisateur ni des agissements de Treezor, ni des
+prestations fournies par cette société, ni en cas de manquement ou de procédure collective affectant cette société.
+
+
+
+
+Article 10 : Modifications
+
+Tiime Software et Tiime se réservent le droit de modifier à tout moment l’Avenant et de faire évoluer la Fonc-
+tionnalité compte-carte proposée. L’Utilisateur est libre de résilier l’Avenant en suivant les modalités de l’article
+12.1 de l’Avenant s’il s’oppose à une modification appliquée par Tiime. Tout Utilisateur qui a recours à la Fonc-
+tionnalité compte-carte postérieurement à l’entrée en vigueur de l’Avenant modifié est réputé avoir accepté ces
+modifications.
+
+
+À tout moment, Tiime se réserve le droit de modifier, à sa seule discrétion, l’établissement de monnaie électro-
+nique fournissant les services de paiement. En cas de modification, l’Utilisateur recevra une notification. Dans
+cette hypothèse, le Contrat Treezor sera résolu dans les conditions fixées à l’article 9.1 dudit Contrat.
+
+
+
+
+Article 11 : Durée
+
+Le contrat est conclu pour une durée indéterminée à compter de l’acceptation de l’Avenant par l’Utilisateur.
+
+
+
+
+Article 12 : Résiliation et suspension
+
+
+12.1 Résiliation à l’initiative du client
+
+L’Utilisateur peut demander à tout moment par écrit la résiliation de l’Avenant en adressant un email à l’adresse
+aide@tiime.fr. Le compte-carte rattaché à la Fonctionnalité compte-carte sera définitivement fermé une fois que
+l’Utilisateur aura retiré toutes les sommes portées à son crédit. À compter de cette date, l’Utilisateur ne pourra
+plus accéder à la Fonctionnalité compte-carte.
+
+
+
+
+12.2. Résiliation de plein droit et suspension de la Fonctionnalité compte-carte
+
+Tout manquement par l’Utilisateur aux dispositions de l’Avenant et des CGU Tiime Accounts ainsi que toute
+infraction aux lois et règlements pourra entraîner la suspension immédiate ou la résiliation de plein droit de la
+Fonctionnalité compte-carte par Tiime.
+
+
+Le non-paiement du prix fixé dans les conditions prévues à l’article 5 de l’Avenant pendant une période de deux
+mois consécutifs entraînera la fermeture de l’accès à la Fonctionnalité compte-carte de l’Utilisateur.
+Article 13 : Réclamations
+
+En cas de difficultés concernant la Fonctionnalité compte-carte fournis par Treezor et Tiime, l’Utilisateur peut,
+à son choix :
+
+    contacter Tiime à l’adresse email de contact : aide@tiime.fr ;
+    ou formuler directement auprès de Treezor toute réclamation auprès de son Service Réclamations selon les
+    modalités prévues dans le Contrat Treezor.
+
+
+Dans ce cadre, Tiime s’engage à :
+
+    répondre à l’Utilisateur sous quinze (15) Jours ouvrables suivant la réception de sa réclamation ;
+    envoyer à l’Utilisateur une réponse d’attente motivant la nécessité d’un délai supplémentaire et précisant la
+    date ultime de sa réponse.
+
+
+
+
+Article 14 : Effets
+
+L’Avenant fait partie intégrante des CGU Tiime Accounts. En cas de contradiction entre une ou plusieurs stipula-
+tions figurant dans les CGU Tiime Account et l’Avenant, les stipulations de l’Avenant prévaudront.
+
+
+Les stipulations CGU Tiime Accounts non modifiées par l’Avenant restent inchangées.
+                      Annexe : Contrat-cadre
+                conclu entre Treezor et l’Utilisateur
+
+
+
+Préambule
+
+
+Le Titulaire est invité à lire attentivement le présent Contrat-cadre établi sous la responsabilité de la société
+TREEZOR avant de l’accepter et de le signer.
+
+
+Il est informé que Tiime est un Partenaire mandaté par TREEZOR pour commercialiser les Services de paiement
+auprès des utilisateurs en qualité d’agent de paiement.
+
+
+
+Le Contrat cadre est conclu entre :
+
+
+Le Titulaire, désigné dans les Conditions Particulières, personne morale immatriculée ou résidente dans un Etat
+membre de l’Union Européenne ou dans un Etat partie à l’Espace Economique européen agissant à des fins com-
+merciales, industrielles, artisanales, libérales, agricoles.
+
+
+ci-après dénommée le « Titulaire » d’une part et,
+
+
+Treezor, Société par actions simplifiée, immatriculée au registre du commerce et des sociétés de Nanterre sous le
+numéro 807 465 059 R.C.S (dont le siège social est situé 41 rue de Prony 75017 Paris), agissant en tant qu’éta-
+blissement de monnaie électronique au sens de l’article L.525-1 du Code monétaire et financier et agréée par
+l’Autorité de Contrôle Prudentiel et de Résolution (« ACPR »), sise 61 rue de Taitbout, 75436 PARIS CEDEX 09
+en qualité d’établissement de monnaie électronique sous le numéro 16798, agrément consultable sur le site de
+l’ACPR dans le Registre des agents financiers (REGAFI) : www.regafi.fr.
+
+
+ci-après dénommée « l’Etablissement » ou « Treezor », d’autre part,
+
+
+
+En présence de :
+
+
+Tiime, Société par actions simplifiée au capital de 1 000 000 euros, immatriculée au registre du commerce et des
+sociétés de Paris sous le numéro 831 280 680 dont le siège social est situé 15 rue Auber 75009 Paris, agissant
+en tant qu’agent de paiement de Treezor, et exploitant le nom commercial Tiime,
+
+
+ci-après dénommée « le Partenaire »
+
+
+ci-après ensemble dénommées les « Parties »
+1. Documents contractuels
+
+Le Contrat-cadre est composé des présentes Conditions Générales d’Utilisation et de ses Annexes :
+
+
+    Annexe 1 : Bordereau de rétractation,
+    Annexe 2 : Conditions générales d’utilisation de la Carte.
+
+
+Il régit l’utilisation des Services de paiement, relevant de l’article L314-1.II du Code monétaire et financier et
+listés à l’article 2 des présentes Conditions Générales d’Utilisation.
+
+
+
+
+2. Objet du contrat-cadre et description des services de paiement
+
+Le Contrat a pour objet de régir les conditions d’utilisation des Services de paiement fournis par Treezor au Ti-
+tulaire, en contrepartie du versement par ce dernier des frais convenus dans les Conditions tarifaires de Tiime.
+
+
+Il régit les conditions d’ouverture, de fonctionnement et de clôture du Compte de paiement.
+Le compte de paiement est individuel et ne permet de réaliser que des opérations de paiement pour compte
+propre.
+
+
+Les Services de paiement en ligne fournis par l’Établissement au Titulaire sont les suivants :
+
+    la réception d’Opérations de paiement par virement, par prélèvement et l’acquisition d’Ordres de paiement
+    par carte venant au crédit du Compte de paiement,
+    l’exécution d’opérations de paiement par virement ou par prélèvement venant au débit du Compte de paie-
+    ment.
+
+
+L’Établissement n’accepte pas de versement d’espèces, et n’offre aucun service de paiement ou service connexe,
+autres que ceux spécifiquement décrits au présent Contrat-cadre. L’établissement n’accorde aucun crédit ou dé-
+couvert. Le Titulaire reconnaît qu’il ne peut ouvrir qu’un seul Compte de paiement affecté exclusivement à la
+réalisation d’Opérations de paiement par l’intermédiaire du Site du Partenaire. Si le Titulaire est en relation d’af-
+faires avec d’autres partenaires, il est informé qu’il devra ouvrir un compte de paiement dédié à l’utilisation de
+chaque site partenaire. Le Titulaire reconnaît que pour répondre à sa demande d’ouverture de compte(s) de paie-
+ment ultérieur(s), l’établissement utilisera les informations et données préalablement collectées dans le cadre
+de cette première demande, afin de faciliter le processus d’ouverture. Tout prospect éligible peut transmettre par
+l’intermédiaire du Site, une demande d’ouverture de Compte de paiement utilisé aux fins de l’exécution d’Opé-
+rations de paiement. Il doit à cet effet compléter les Conditions particulières et joindre les documents listés en
+Annexe 2 et tout autre document qui serait demandé par l’établissement. Si la demande d’ouverture de compte
+est acceptée par l’établissement, conformément à l’article 6 des présentes, le prospect devient titulaire d’un
+Compte de paiement. Le titulaire peut souscrire à une ou plusieurs Carte(s) dont les conditions de souscription
+et d’utilisation sont fournies en Annexe 7. À cet effet, il devra désigner chaque personne physique, Porteur de
+la carte par son nom et son prénom. Il se chargera de remettre la Carte à chaque Porteur qui devra accepter les
+conditions de souscription et d’utilisation pour pouvoir l’activer.
+
+
+L’accès au Profil en ligne est sécurisé par un Identifiant et un mot de passe que le Titulaire s’interdit de divulguer
+aux tiers en effectuant notamment toutes les diligences nécessaires. Ceci constitue une condition essentielle
+pour sécuriser les relations entre Treezor et le Titulaire. Pour pouvoir conclure le Contrat à distance et utiliser les
+Services de paiement, le Titulaire doit impérativement disposer d’équipements (matériels et logiciels, ci-après
+les « Equipements »), dont il est seul responsable, compatibles avec le Site ainsi que d’une connexion internet ou
+télécom. Les informations relatives aux équipements sont disponibles sur le Site. Le Titulaire fait son affaire per-
+sonnelle de l’évolution ou de la mise à jour des équipements nécessaires à l’utilisation des Services de paiement.
+Le Titulaire s’interdit notamment de rompre la protection native du système d’exploitation de ses équipements
+et doit protéger ses équipements avec un anti-virus et pare-feu produit et développé par un éditeur de logiciel
+notoirement connu et réputé pour la fiabilité de ses solutions.
+
+
+Le Contrat-cadre est accepté par la signature manuscrite ou électronique du Titulaire. Le Titulaire agissant à des
+fins professionnelles, l’établissement peut déroger aux articles relatifs aux Services de paiement concernant les
+frais liés à l’information, ainsi que ceux concernant les obligations d’information, à l’exception du III de l’article
+L. 314-7 du Code monétaire et financier et du VII de l’article L. 314-13 du Code monétaire et financier. En outre,
+le Contrat-cadre déroge aux dispositions de l’article L. 133-1-1, des troisième et quatrième alinéas de l’article
+L. 133-7, des articles L. 133-8, L. 133-19, L. 133-20, L. 133-22, L. 133-23, L. 133-25, L. 133-25-1, L. 133-25-2
+et au I de l’article L. 133-26 du Code monétaire et financier. La langue utilisée pour la rédaction des documents
+contractuels et des communications ultérieures entre les Parties est le français. Le Titulaire peut demander, à
+tout moment et gratuitement, une copie du Contrat-cadre. Les présentes représentent l’intégralité de l’accord
+entre les parties et remplacent tous les accords ou déclarations antérieurs, oraux ou écrits, se rapportant à leur
+objet.
+
+
+
+
+3. Définitions
+
+    Authentification forte : Procédure déterminée par le l’établissement permettant de vérifier l’identité du ti-
+    tulaire lors de l’utilisation des Services de paiement. Cette Authentification forte comporte notamment des
+    éléments permettant d’établir un lien dynamique entre l’Ordre de paiement, le montant et le titulaire.
+
+
+    Bénéficiaire : Personne physique ou morale agissant en qualité de destinataire d’une Opération de paiement.
+
+
+    Carte : Carte à autorisation systématique émise au nom du Titulaire et du Porteur, et associée au Compte de
+    paiement.
+
+
+    Compte de paiement : Compte tenu par l’établissement au nom du Titulaire utilisé exclusivement à des fins
+    d’exécution d’Opérations de paiement réalisées dans le cadre de l’utilisation du Site. Sur demande du Ti-
+    tulaire, des Comptes-carte libellés en Devises peuvent être associées au Compte de paiement en vue de la
+    réalisation d’Opérations de paiement par Carte dans cette Devise conformément à l’article 7.4.3.
+
+
+    Comptes-carte : Comptes techniques libellés en euros et en Devises rattachés au Compte de paiement au-
+    quel est associée la Carte, permettant d’exécuter des Opérations de paiement par Carte en euro ou en Devise.
+
+
+    Conditions Générales ou CG : Le présent document.
+
+
+    Conditions Tarifaires : Frais convenus dans les conditions tarifaires de Tiime.
+
+
+    Contrat cadre : Contrat conclu entre le Titulaire et l’établissement comprenant les présentes Conditions Gé-
+    nérales d’Utilisation et ses annexes listées à l’article 1 des présentes CG.
+
+
+    Délégué à la protection des données personnelles (DPO) : La personne physique déléguée à la protection
+    des données personnelles au sens des articles 37, 38 et 39 du Règlement européen 2016/679 du 27 avril
+    2016.
+
+
+    Devises : Devises disponibles telles qu’indiquées par le Partenaire sur le Site.
+Données personnelles : Toutes les informations à caractère personnel concernant un Utilisateur ou un Por-
+teur, personne physique identifiée ou qui peut être identifiée, directement ou indirectement, par référence à
+un numéro d’identification ou à un ou plusieurs éléments qui lui sont propres.
+
+
+Données de sécurité personnalisées : Données fournies par l’établissement au Titulaire à des fins d’authenti-
+fication. Elles comprennent notamment l’Identifiant et toute autre donnée éventuellement liée à la procédure
+d’Authentification forte.
+
+
+Identifiant : Suite de caractères utilisée par le Titulaire pour s’identifier sur le Site.
+
+
+Jour ouvrable : Un jour calendaire correspondant aux horaires d’ouverture du service client tel qu’indiqué sur
+le Site ou tout autre support.
+
+
+Jour ouvré : Un jour calendaire à l’exception des samedis, dimanches, et jours fériés en France métropolitaine
+au cours duquel les infrastructures de paiement et les Banques utilisées exercent leurs activités en fonction-
+nement régulier.
+
+
+Ordre de paiement : Instruction transmise a) Par le payeur, qui donne une instruction de paiement à son Pres-
+tataire de services de paiement (Ordre de paiement par virement ) ; b) Par le payeur, qui donne une instruction
+de paiement par l’intermédiaire du Bénéficiaire qui, après avoir recueilli l’ordre de paiement du payeur, le
+transmet au Prestataire de services de paiement du payeur, le cas échéant, par l’intermédiaire de son propre
+Prestataire de services de paiement (Ordre de paiement par carte) ; c) Par le Bénéficiaire, qui donne une
+instruction de paiement au Prestataire de services de paiement du payeur, fondé sur le consentement donné
+par le payeur au Bénéficiaire et, le cas échéant, par l’intermédiaire de son propre Prestataire de services de
+paiement (Ordre de paiement par prélèvement ).
+
+
+Opération de paiement : Action consistant à transférer ou retirer des fonds à partir ou à destination d’un
+Compte de paiement, indépendamment de toute obligation sous-jacente entre le Payeur et le Bénéficiaire,
+ordonnée par le Payeur et le Bénéficiaire.
+
+
+Payeur : Personne physique ou morale donnant ou autorisant un ordre de paiement.
+
+
+Partenaire : Société exploitant le Site et désignée en qualité d’agent de services de paiement par l’établisse-
+ment, mentionné dans les Conditions particulières.
+
+
+Profil : Ensemble des données associées au Titulaire, d’une part ou à un Utilisateur, d’autre part.
+
+
+Porteur / Porteur de la carte : Personne physique mandatée par le Titulaire pour pouvoir utiliser une Carte
+professionnelle dans le cadre de l’activité professionnelle du Titulaire. Ce dernier fournira sur demande une
+preuve des liens l’unissant avec le Porteur. Si le Titulaire est une personne physique, il peut être lui-même
+porteur d’une Carte.
+
+
+Prestataire de services de paiement tiers : Établissement de crédit, de monnaie électronique ou de paiement
+agréé par une autorité établie dans un Etat membre de l’Union Européenne, dans un Etat partie à l’Espace
+Economique européen ou dans un pays tiers imposant des obligations équivalentes en matière de lutte contre
+le blanchiment de capitaux et le financement du terrorisme.
+
+
+Responsable de traitement : Désigne la personne physique ou morale ayant déterminé les modalités, les
+moyens ainsi que les finalités du traitement des Données personnelles. Sauf stipulations contraires, le Res-
+ponsable du traitement au présent Accord est Treezor, société par actions simplifiée au capital de 2 250 000
+euros, immatriculée au registre du commerce et des sociétés de Nanterre sous le numéro 807 465 059 dont
+le siège social est situé 94 rue de Villiers à Levallois-Perret (92300), agissant en tant qu’établissement de
+    monnaie électronique et agréée par l’Autorité de Contrôle Prudentiel et de Résolution (« ACPR ») sous le
+    numéro 16798.
+
+
+    Services de paiement : Services définis aux 3° et 5° de l’article L.314-1. I du Code monétaire et financier
+    fournis par l’établissement et le Partenaire au Titulaire conformément au Contrat-cadre.
+
+
+    Service d’initiation de paiement : Service consistant à initier un Ordre de paiement (virement ) par un pres-
+    tataire de services de paiement tiers, à la demande du Titulaire, concernant son Compte de paiement ouvert
+    dans les livres de l’établissement.
+
+
+    Service d’information sur les comptes : Service en ligne consistant à fournir des informations consolidées
+    concernant un ou plusieurs comptes du Titulaire ouvert(s) auprès d’un ou plusieurs établissements finan-
+    ciers.
+
+
+    Site : Site internet et l’application mobile exploités par le Partenaire.
+
+
+    Titulaire : Personne physique ou morale dûment représentée par un mandataire social, agissant pour son
+    compte dans le cadre de son activité professionnelle et ayant souscrit aux présentes.
+
+
+    Utilisateur : Personne physique mandatée par le Titulaire pour pouvoir consulter et/ou réaliser des Opéra-
+    tions de paiement sur le Compte de paiement, au nom et pour le compte du Titulaire. Si le Titulaire est une
+    personne morale, l’Utilisateur doit être un mandataire social, un salarié ou un mandataire du Titulaire qui
+    fournira sur demande une preuve des liens l’unissant à l’Utilisateur.
+
+
+    Zone Sepa : Zone à l’intérieur de laquelle l’utilisateur peut utiliser des moyens de paiement paneuropéens
+    telle que définie par l’European Payment Council consultable sur le site www.europeanpaymentscouncil.
+    eu, incluant notamment les Etats membres de l’Espace Economique Européen, dont la France métropolitaine
+    et les départements d’outre-mer Guyane française, la Guadeloupe, la Martinique, Mayotte, Saint-Barthé-
+    lemy, Saint-Martin (partie française), la Réunion et Saint-Pierre-et Miquelon, (à l’exception de la Polynésie
+    française, la Nouvelle-Calédonie, Wallis-et-Futuna) auquel il faut ajouter pour les besoins des présentes la
+    Suisse, l’Islande, la Norvège, Saint-Marin
+
+
+
+
+4. Tarification et compensation
+
+En contrepartie des Services de paiement réalisés, le Titulaire versera au Partenaire les frais convenus dans les
+Conditions Tarifaires à charge pour ce dernier de les restituer à l’établissement à hauteur des montants convenus
+entre eux. Il est expressément convenu que la révocation d’un Ordre de paiement et la fourniture d’informations
+notamment prévues à l’article 6 des présentes pourront donner lieu à la perception de frais spécifiques. Le Ti-
+tulaire autorise expressément l’établissement à régler tous les frais dus par le Titulaire et exigibles au titre du
+Contrat-cadre par prélèvement sur son Compte de paiement. Les Parties conviennent que les dettes réciproques
+de l’établissement et du Titulaire résultant de l’exécution du Contrat-cadre, se transforment automatiquement
+en simples articles de crédit et de débit dans la limite de la provision disponible du Compte de paiement. Après
+compensation, ces débits et crédits forment un solde net créditeur ou nul du Compte de paiement. En l’absence
+de provision suffisante sur le Compte, le montant restant dû par le Titulaire après compensation est inscrit sur le
+relevé de son Compte de paiement sur une ligne spécifique correspondant à une dette exigible. Nonobstant ce qui
+précède, le Titulaire et l’établissement conviennent de compenser toute dette liquide, exigible, réciproque résul-
+tant de l’exécution du Contrat-cadre ou de tout autre contrat. L’établissement pourra, en outre, exercer un droit de
+rétention sur l’ensemble des sommes, effets, valeurs déposées auprès de lui par le Titulaire, jusqu’au règlement
+de tout solde et, plus généralement, de toute autre somme due par ce dernier à l’établissement et au Partenaire.
+5. Garantie
+
+Afin de garantir à l’établissement le remboursement de toutes les sommes que le Titulaire serait susceptible de
+lui devoir au titre de ses obligations résultant du Contrat-cadre, les Parties décident que l’établissement pourra
+conditionner la conclusion et l’exécution du Contrat-cadre à la constitution par le Titulaire d’un gage-espèces
+pour une durée de quinze (15) mois suivant la date de résolution du Contrat-cadre. Ce gage-espèces est consti-
+tué, afin de garantir le paiement par le Titulaire des frais exigibles en application des présentes, des contrepassa-
+tions se présentant sur le Compte de paiement du Titulaire et des amendes des réseaux cartes. Le Titulaire s’en-
+gage à constituer le gage-espèces à première demande de l’établissement. Le modèle de gage-espèces figure en
+Annexe 6. L’établissement réalisera cette garantie en s’appropriant tout ou partie des sommes gagées au fur et à
+mesure de l’exigibilité et à concurrence du montant des créances garanties en principal, intérêts, indemnités, frais
+et accessoires afin de régulariser définitivement le règlement des créances garanties.
+
+
+
+
+6. Ouverture d’un compte de paiement
+
+Avant de pouvoir transmettre une demande d’ouverture de Compte de paiement, le prospect confirme être ca-
+pable et dûment immatriculé ou résident dans un Etat membre de l’Union Européenne ou dans un Etat partie à
+l’Espace économique Européen. Il est expressément autorisé à exercer son activité sur ce territoire et s’engage à
+communiquer toute autorisation sur demande. Toute demande d’ouverture d’un Compte de paiement nécessite la
+saisie sur le Site ou la transmission par tout autre moyen par le Titulaire des éléments d’identification demandés.
+Le Titulaire autorise le Partenaire à transmettre à l’établissement les informations et Données personnelles le
+concernant nécessaires à la constitution de sa demande dont la liste figure en Annexe 2. L’établissement se ré-
+serve le droit de demander tout autre document ou information complémentaire, pour lui permettre notamment
+d’effectuer les vérifications utiles au respect de ses obligations légales y compris en matière de lutte contre le
+blanchiment de capitaux. Le Titulaire accepte que le Partenaire fasse parvenir l’ensemble de ces informations et
+documents à l’établissement par transmission informatique sur les systèmes informatiques de l’établissement ou
+par courrier postal. L’établissement met en œuvre des diligences complémentaires au sens de l’article R.561-20
+du Code monétaire et financier dès lors que les conditions d’application de cet article sont réunies. Des mesures
+de vérification et de certification des documents seront ainsi effectuées.
+
+
+L’établissement pourra à sa propre discrétion et sans avoir à motiver sa décision refuser toute demande d’ou-
+verture d’un Compte de paiement. Cette décision ne pourra en aucun cas donner lieu à des dommages-intérêts.
+Elle sera notifiée par email au demandeur. En cas d’acceptation de la demande du Titulaire par l’établissement,
+celui-ci confirmera au Titulaire, par tout moyen par l’intermédiaire du Partenaire, l’acceptation de l’ouverture de
+son Compte. Pour finaliser l’ouverture de son Compte de paiement, le Titulaire doit créer un Profil sur le Site
+visant à l’authentifier à partir d’un Identifiant, d’un code confidentiel et/ou d’un code à usage unique lors de la
+transmission d’un Ordre, conformément aux présentes et aux procédures d’authentification en vigueur. Le Titu-
+laire pourra demander la création d’Utilisateurs ayant un accès au Compte de paiement en lecture seule ou en
+modification. Le Titulaire est seul responsable du périmètre des pouvoirs données à chaque Utilisateur sur le
+Compte de paiement et des contrôles réalisés sur l’utilisation de ce pouvoir. Il appartient au Titulaire de notifier
+formellement tout changement. Le cas échéant, l’établissement ne sera en aucun cas responsable de l’usage des
+codes d’accès attribués aux Utilisateurs désignés par le Titulaire et des données de sécurité personnalisées per-
+mettant de donner un Ordre de paiement.
+7. Fonctionnement du compte de paiement
+
+
+7.1 Description générale
+
+L’établissement est en charge de la tenue du Compte de paiement et de l’exécution des Opérations de paiement
+associées. Les Opérations de paiement sont exécutées en portant la somme correspondante au :
+
+    Crédit du Compte de paiement lorsque les fonds reçus font suite à la réception par l’établissement d’Opéra-
+    tions de paiement par virement, par prélèvement ou d’acquisition d’Ordres de paiement par carte,
+    Débit du Compte de paiement, lorsque les fonds transférés font suite à l’exécution par l’établissement d’opé-
+    rations de paiement par virement, par prélèvement ou par carte.
+
+
+Le Compte de paiement est tenu en Euros. L’établissement ne dispose d’aucun local ou guichet et ne peut pro-
+poser au Titulaire d’effectuer des opérations de caisse, de dépôts ou de retraits d’espèces à un guichet de son
+réseau. Aucune opération à découvert ne peut être autorisée. Ainsi, en cas d’Opération de paiement exécutée en
+l’absence de provision suffisante, l’établissement notifiera par tout moyen la somme due par le Titulaire et son
+obligation de créditer, dans les plus brefs délais, son Compte de paiement d’un montant suffisant pour régler
+ladite somme et les frais d’intervention éventuellement dus en application des Conditions Tarifaires.
+
+
+Le Titulaire doit donner son consentement en s’identifiant et en suivant la procédure d’Authentification forte sur
+le Site afin que l’établissement puisse exécuter une Opération de paiement ou une série d’Opérations de paie-
+ment. Toutefois, le consentement à l’exécution d’une Opération de paiement peut aussi être donné en manda-
+tant un prestataire de services de paiement fournissant un service d’initiation de paiement. En absence d’un tel
+consentement, l’Opération ou la série d’Opérations est réputée non autorisée.
+
+
+
+
+7.2 Les services d’information sur le compte de paiement et d’initiation de paiement
+
+Le titulaire peut :
+
+    accéder aux données de son Compte de paiement par l’intermédiaire d’un prestataire de services de paiement
+    de son choix fournissant le service d’information sur les comptes,
+    initier une opération de paiement (virement ), par l’intermédiaire d’un prestataire de services de paiement
+    fournissant un service d’initiation de paiement.
+
+
+Le Titulaire doit donner son consentement exprès au prestataire d’information sur les comptes en vue de l’accès
+aux données du Compte de paiement et son consentement explicite à l’exécution de l’Opération de paiement, par
+l’intermédiaire du prestataire d’initiation de paiement.
+Ces prestataires doivent disposer de l’agrément ou de l’enregistrement prévu par la réglementation en vigueur.
+
+
+Toutefois, l’établissement ou le Partenaire peut refuser à un prestataire de services de paiement fournissant un
+service d’information sur les comptes ou d’initiation de paiement l’accès au Compte de paiement du Titulaire, sur
+la base de raisons objectivement motivées ou documentées liées à un accès non autorisé ou frauduleux au compte
+par ce prestataire, y compris l’initiation non autorisée ou frauduleuse d’une Opération de paiement.
+
+
+Dans ces cas, le Partenaire informe le Titulaire, du refus d’accès au compte et des raisons de ce refus. Cette infor-
+mation est, si possible, donnée au Titulaire avant que l’accès ne soit refusé et au plus tard immédiatement après
+ce refus, à moins que le fait de fournir cette information ne soit pas communicable pour des raisons de sécurité
+objectivement justifiées ou soit interdit en vertu d’une autre disposition du droit de l’Union Européenne ou de
+droit Français pertinente.
+Le Partenaire permet l’accès au Compte dès lors que les raisons mentionnées précédemment n’existent plus.
+
+
+
+
+7.3 Virements
+
+ Emission d’Ordres de paiement par virement SEPA
+
+
+Le Titulaire peut donner des Ordres de paiement par virement en euros à partir de son Compte de paiement vers
+un compte bancaire ou de paiement ouvert dans les livres d’un Prestataire de services de paiement de la Zone
+SEPA.
+
+
+À cet effet, il s’identifie et s’authentifie, avant de transmettre son Ordre de paiement en indiquant notamment :
+
+    le montant en euros (qui ne pourra pas être supérieur au montant figurant au crédit disponible du Compte de
+    paiement après prélèvement des frais),
+    le Bénéficiaire (dénomination et coordonnées du compte de ce dernier),
+    la date d’exécution de l’Opération de paiement,
+    la périodicité (optionnel pour les ordres permanents),
+    le motif de l’Ordre.
+
+
+Les Parties reconnaissent que, sauf accord exprès de l’établissement, le Titulaire ne pourra émettre que des vi-
+rements SEPA régis par un ensemble commun de règles et de pratiques définies par les institutions européennes
+et l’EPC. Il est libellé et exécuté en euros entre deux (2) comptes bancaires ou de paiement ouverts par des Pres-
+tataires de services de paiement de la zone SEPA.
+
+
+Les procédures de transmission d’Ordres exposées ci-dessus ont la même valeur qu’une signature électronique
+du Titulaire permettant son identification et prouvant son consentement.
+Le Titulaire reconnaît que de tels Ordres transmis par l’intermédiaire du Site valent ordres irrévocables donnés
+à l’établissement de virer les fonds au Prestataire de services de paiement du Bénéficiaire à compter de leur ré-
+ception par l’établissement. La révocation par le Titulaire de son Ordre peut être acceptée si elle est reçue avant
+la réception par l’établissement de l’Ordre pour les virements à exécution immédiate et avant 10 h le Jour ouvré
+précédant la date d’exécution prévue pour les virements à terme.
+
+
+Lorsque l’Ordre est donné par un prestataire de services de paiement fournissant un service d’initiation de paie-
+ment, le Titulaire ne peut pas révoquer ledit Ordre après avoir donné son consentement à ce que le prestataire de
+services de paiement fournissant le service d’initiation de paiement initie l’Opération de paiement.
+
+
+Tous les Ordres de paiement par virements sont horodatés et conservés pendant la durée légale de conserva-
+tion. Il est expressément convenu que les virements seront exécutés au plus tard à la fin du Jour ouvré suivant la
+réception de la demande de virement immédiat et à la date d’exécution convenue pour les virements à terme ou
+permanents ou le Jour ouvré suivant si cette date n’est pas un Jour ouvré. L’Ordre de paiement reçu un Jour ouvré
+après 10h00 est réputé être reçu le Jour ouvré suivant.
+
+
+L’établissement peut être amené à refuser d’exécuter un Ordre de paiement par virement incomplet ou erroné.
+Le Titulaire devra réémettre l’Ordre pour le mettre en conformité. L’établissement pourra, en outre, bloquer un
+Ordre de paiement par virement en cas, notamment, de doute sérieux d’utilisation frauduleuse du Compte de
+paiement, d’utilisation non autorisée du Compte de paiement, d’atteinte à la sécurité du Compte de paiement,
+en cas de mesure de gel des avoirs par une autorité administrative ou en cas d’insuffisance de provision sur le
+Compte de paiement.
+  Réception d’Opérations de paiement par virement SEPA
+
+
+Le Titulaire mandate expressément l’établissement, afin de recevoir sur son Compte des Opérations de paiement
+par virement provenant d’un compte ouvert par un Prestataire de services de paiement de la Zone SEPA en euros.
+
+
+L’établissement perçoit les fonds au nom et pour le compte du Titulaire et crédite le Compte de paiement de ce
+dernier dans les plus brefs délais suivant l’inscription des fonds au crédit de son propre compte, sauf en cas de
+disposition légale applicable à l’établissement nécessitant son intervention. Après l’inscription des fonds sur le
+Compte de paiement du Titulaire, ce dernier reçoit un récapitulatif de paiement reprenant les informations sui-
+vantes : montant, date et heure, numéro de l’Opération de paiement, nom du payeur, du compte prélevé et du
+bénéficiaire, le motif reçu par l’établissement.
+
+
+
+
+7.4 Prélèvements
+
+  7.4.1 Emission d’Ordres de prélèvement venant au crédit du Compte de paiement
+
+
+Dispositions générales : Le Titulaire (le créancier) peut émettre des Ordres de paiement par prélèvements SEPA
+(récurrents ou ponctuels) en euros venant créditer son Compte de paiement et débiter le compte bancaire ou de
+paiement du Payeur (le débiteur) ouvert dans les livres d’un Prestataire de services de paiement de la Zone SEPA.
+En cas de mandat ponctuel, le Titulaire n’émet qu’un seul Ordre de paiement par prélèvement. Le Prélèvement
+SEPA est régi par un ensemble commun de règles et de pratiques définies par les institutions européennes, re-
+levant du prélèvement SEPA INTERENTREPRISES (réservé aux Payeurs non consommateurs) ou du prélèvement
+SEPA ordinaire dit « Core Direct debit » (utilisable pour tout Payeur). Avant d’émettre un Ordre de paiement par
+prélèvement, le Titulaire s’engage à lire attentivement la brochure relative aux prélèvements disponible sur le
+Site.
+
+
+Formalisation du mandat : Le Titulaire s’engage à faire compléter, vérifier et faire signer le mandat de prélève-
+ment permettant de formaliser les données de l’Ordre de paiement. Ce mandat sera établi sous la forme d’un «
+Mandat de Prélèvement SEPA » ou d’un « Mandat de prélèvement SEPA interentreprises » suivant le cas. Le Titu-
+laire (créancier). Accepte ce mode de paiement de ses débiteurs venant au crédit de son Compte de paiement. Le
+Titulaire doit être identifié par un ICS (identifiant créancier SEPA) valable dans toute la zone SEPA. Les modalités
+d’obtention d’un ICS unique pour émettre des prélèvements SEPA ou SEPA interentreprises sont prévues en An-
+nexe 9. Le Titulaire s’engage à ce que le Mandat de prélèvement SEPA ou SEPA interentreprises soit identifié par
+une RUM (Référence Unique du Mandat ) qui est une donnée obligatoire du prélèvement SEPA. L’autorisation de
+prélever n’est valable que pour le Mandat visé. Le Titulaire s’engage à ce que le Mandat de prélèvement comporte
+toutes les dispositions obligatoires du mandat établies par l’EPC et notamment :
+
+
+    Le titre : « Mandat de prélèvement SEPA » ou « Mandat de prélèvement SEPA interentreprises » ,
+    L’ICS du créancier, les coordonnées bancaires du créancier,
+    La mention informant le Payeur (débiteur) de son engagement et de ses droits,
+    Le nom, la raison sociale ou la dénomination commerciale du Titulaire, ainsi que son adresse, agissant en
+    qualité de créancier, et éventuellement le tiers créancier,
+    Le type de prélèvement : ponctuel ou récurrent,
+    Le nom ou la raison sociale du Payeur (débiteur),
+    L’adresse complète du Payeur (débiteur) et, éventuellement du tiers débiteur,
+    Les coordonnées bancaires du Payeur (débiteur),
+    Le lieu et la date de la signature.
+
+
+Le mandat peut être complété par des données optionnelles convenues entre le débiteur et le Titulaire. Les
+Mandats de prélèvement doivent être conservés par le Titulaire suivant la durée légale applicable de treize (13)
+mois minimum à laquelle s’ajoute un délai de trente (30) jours calendaires et de quatre (4) Jours ouvrés pendant
+lesquels le Prestataire de services de paiement du Payeur (débiteur) recherche la preuve du consentement du
+Payeur, sans préjudice des autres dispositions légales qui pourraient être applicables. Il s’engage à tenir sa liste
+de Mandats de prélèvements à jour et de prendre en compte immédiatement toute demande de révocation de
+mandat dont il aurait connaissance. Un créancier peut choisir de faire signer un ou plusieurs mandats à un même
+débiteur en fonction du nombre de contrats qu’il a passés avec lui. Lorsque le mandat concerne un prélèvement
+récurrent, il devient caduc après trente-six (36) mois sans émission de prélèvement. Aucune émission de prélè-
+vement par le Titulaire au titre de ce mandat ne peut être alors effectuée.
+
+
+Transmission d’un Ordre de paiement : Un Ordre de paiement par prélèvement donné par le Titulaire pour être
+valablement transmis pour exécution au Prestataire de services de paiement du débiteur devra comprendre les
+informations suivantes :
+
+
+    le montant en euros,
+    la référence unique de Mandat de prélèvement SEPA concerné,
+    la date du prélèvement, qui ne peut être inférieure à J+2 Jours ouvrés,
+    la périodicité,
+    le motif de l’Ordre de paiement.
+
+
+Cet Ordre de paiement donné par le Titulaire (créancier) à l’établissement devra répondre aux exigences tech-
+niques prévues par le règlement européen N°260/2012.
+
+
+Il appartient au Titulaire de vérifier la réception d’un mandat signé l’autorisant à émettre au débit du compte du
+débiteur un tel Ordre de paiement avant de l’émettre. Le cas échéant, il doit s’abstenir de donner un tel Ordre.
+Le Titulaire doit notifier tout prélèvement SEPA au débiteur au moins quatorze (14) jours calendaires avant sa
+date d’échéance. Il doit fournir au débiteur la possibilité de pouvoir révoquer son Mandat de prélèvement à tout
+moment. Tous les Ordres de paiement par prélèvement sont horodatés et conservés pendant la durée légale de
+conservation. Il est prévu que le Titulaire transmette le Mandat de prélèvement et le premier Ordre de paiement
+par prélèvement à l’établissement au moins onze (11) jours calendaires avant la date d’échéance.
+
+
+R-Transaction: Il est expressément prévu que le Titulaire (créancier) pourra rappeler un Ordre de paiement par
+prélèvement sous réserve que l’établissement reçoive sa demande avant de l’avoir transmis dans les systèmes
+d’échange interbancaires. En cas de rejet technique, de retour à l’initiative du Prestataire de services de paiement
+du débiteur ou de refus du débiteur de l’Ordre de paiement par prélèvement transmis par l’établissement, le Par-
+tenaire génère immédiatement un message d’alerte indiquant au Titulaire que l’Ordre de paiement n’a pas pu être
+accepté, invitant ce dernier selon le motif à réessayer ultérieurement et à se rapprocher de l’établissement. Ce re-
+jet, retour ou refus peut respectivement résulter d’un Ordre de paiement incomplet ou d’un problème technique,
+d’un Ordre de paiement erroné, d’un défaut de provision du compte du Payeur (débiteur). Le Titulaire (créancier)
+s’engage à accepter ces rejets, retours ou refus présentés à l’établissement.
+
+
+En cas de demande de remboursement par le Payeur à son prestataire, il appartient au Titulaire de répondre
+aux requêtes présentées par le Prestataire de services de paiement du Payeur qui lui sont transmises par l’in-
+termédiaire du Partenaire par tout moyen et de transmettre le Mandat signé sur demande. Il dispose de sept (7)
+Jours ouvrés pour répondre suivant les mêmes moyens de communication. Le Titulaire s’engage à accepter la
+contrepassation de l’Ordre de paiement par prélèvement dès lors que l’établissement lui confirme avoir reçu une
+demande de remboursement pouvant inclure des intérêts compensatoires.
+Réception des fonds : L’établissement perçoit les fonds au nom et pour le compte du Titulaire et crédite le Compte
+de paiement du Titulaire au plus tard à la fin du Jour ouvré au cours duquel son propre compte a été crédité des
+fonds, sous réserve d’une éventuelle contrepassation en cas de retour présenté dans les cinq Jours ouvrés suivant
+la date du crédit. Après l’exécution de l’Opération de paiement par prélèvement, le Titulaire reçoit un récapitu-
+latif reprenant les informations suivantes : montant, date et heure, numéro de l’Opération de paiement, nom du
+débiteur, numéro de son compte, référence du Compte de paiement.
+Prélèvement SEPA interentreprises disposition dérogatoire : Le Mandat de prélèvement SEPA interentreprises
+doit expressément prévoir que le Payeur (débiteur) ne peut pas prétendre à un remboursement de la part de
+l’établissement après le débit de son Compte de paiement, lorsqu’il s’agit d’une contestation d’un Ordre de paie-
+ment par prélèvement non autorisé. Le Titulaire s’engage à ne pas proposer de Mandat de prélèvement SEPA
+interentreprises à des Payeurs (débiteurs) non consommateurs. Le Titulaire s’engage à répondre dans les sept (7)
+Jours ouvrés à toute demande d’enquête pour Ordre de paiement par prélèvement non autorisé ou erroné relatif
+à un prélèvement SEPA interentreprises, déclenchés dans un délai de treize (13) mois à compter du débit du
+Compte du débiteur. À défaut de réponse dans les sept (7) Jours ouvrés, le Titulaire accepte le débit.
+
+
+
+  7.4.2 Exécution d’Opérations de paiement par prélèvement venant au débit du Compte de paiement
+
+
+Dispositions générales : Le Titulaire (débiteur) mandate expressément l’établissement, afin de débiter son
+Compte de paiement du montant en euros correspondant aux Ordres de paiement par prélèvement reçus.
+
+
+Formalisation du Mandat : Les données du prélèvement sont formalisées dans un document intitulé « Mandat
+de prélèvement SEPA interentreprises » (Business to business direct debit ) ou « Mandat de prélèvement SEPA («
+Core direct debit ») transmis par le créancier. Le Titulaire (débiteur) qui accepte ce mode de paiement venant au
+débit de son Compte de paiement, complète, vérifie et signe un mandat qu’il remet à son créancier, comportant
+ses coordonnées bancaires IBAN et BIC ainsi que celles de son créancier. Le créancier du Titulaire est identifié
+par un ICS (identifiant créancier SEPA) valable dans toute la Zone SEPA. Le mandat est identifié par une RUM
+(Référence Unique du Mandat ) qui est une donnée obligatoire du Prélèvement SEPA fournie par le créancier du
+TItulaire. L’autorisation de prélever n’est valable que pour le mandat visé.
+
+
+Modification du Mandat : Toute modification des termes du mandat doit être notifiée à l’établissement, au plus
+tard le Jour ouvrable précédant la date d’échéance. Le cas échéant, l’Opération pourra être rejetée sans que ce
+rejet n’engage la responsabilité de l’établissement.
+
+
+Le Titulaire peut, sur le Site, demande le blocage d’un Ordre de paiement par prélèvement sur son Compte de
+paiement, des Ordres de paiement par prélèvement provenant d’un ou plusieurs créanciers, d’autoriser qu’un ou
+plusieurs créanciers à émettre de tels Ordres, ou de limiter en montant ou sur une période les Ordres de paiement
+par prélèvement. Ces demandes seront exécutées par le Partenaire.
+R-transactions : Le Titulaire a la possibilité de refuser l’exécution d’Opérations de paiement par prélèvements
+SEPA sur son Compte de paiement. Ce refus doit être notifié par courrier au créancier et à l’établissement. Le
+Titulaire devra alors convenir d’un autre moyen de paiement avec le créancier. Si le créancier refuse de prendre
+en compte cette demande ou ne peut plus interrompre l’exécution de l’Ordre de paiement par prélèvement, ainsi
+que dans les autres cas où le Titulaire est fondé à le faire, le Titulaire a la possibilité au plus tard à la fin du Jour
+ouvré précédant le jour de l’échéance avant l’heure limite définie par l’établissement, de faire opposition à un
+Ordre de paiement par prélèvement avant son exécution ou de révoquer un mandat. La révocation d’un mandat
+entraîne le retrait du consentement à tout Ordre relatif à ce mandat dont la date d’échéance intervient au plus
+tôt à la fin du Jour ouvré précédant le jour de l’échéance avant l’heure limite définie par l’établissement. Cette
+révocation est effectuée par le Titulaire auprès de son créancier. Le Titulaire devra informer dans les plus brefs
+délais l’établissement par l’intermédiaire du Site ou du service client. Le cas échéant, l’établissement ne pourra
+être tenu responsable d’un défaut d’information de la part du Titulaire et des conséquences directes ou indirectes
+en résultant pour le Titulaire.
+
+
+À réception de la pré-notification par le créancier l’informant du montant et de la date d’échéance de ou des Opé-
+rations de paiement par prélèvement SEPA, le Titulaire en vérifie la conformité au regard de l’accord conclu avec
+son créancier. En cas de désaccord, le Titulaire doit intervenir immédiatement auprès de son créancier pour qu’il
+sursoit à l’exécution du prélèvement SEPA. L’établissement peut émettre dans un délai de cinq (5) Jours ouvrés :
+
+
+    Un rejet du prélèvement avant la date de règlement de l’Opération de paiement en cas de coordonnées ban-
+    caires du Titulaire erronées ou à la demande du Titulaire en cas d’Opération de paiement non autorisée ;
+    Un retour du prélèvement après la date de règlement, en cas de d’insuffisance de provision sur le Compte de
+    paiement ou en cas de demande de remboursement du Titulaire, en cas de contestation pour une Opération
+    de paiement non conforme aux attentes du Titulaire ou une Opération non autorisée par le Titulaire.
+
+
+Exécution de l’Ordre de paiement par prélèvement : Avant d’exécuter l’Ordre de paiement par prélèvement,
+l’établissement et le Partenaire vérifient la validité des coordonnées du Titulaire et l’absence d’instruction de
+non-paiement. Le moment de réception de l’Ordre de paiement par prélèvement SEPA par l’établissement est
+le jour de l’échéance, conformément à l’échéancier convenu entre le créancier et le Titulaire. Le Prestataire de
+services de paiement transmet l’Ordre de paiement par prélèvement SEPA à l’établissement dans les délais
+convenus entre le créancier et son Prestataire de service de paiement. Ces délais doivent permettre le règlement
+à la date convenue. Pour les prélèvements SEPA interentreprises, les délais de présentation entre banques est au
+minimum d’un (1) jour ouvré avant la date d’échéance.
+
+
+Le Titulaire reçoit un récapitulatif de paiement reprenant les informations suivantes : montant, date et heure,
+numéro de l’opération de paiement, nom du Bénéficiaire (créancier), dénomination de l’Opération, RUM, motif
+communiqué par le créancier, la référence créancière du prélèvement.
+Il est précisé qu’un Ordre de prélèvement peut faire l’objet d’une demande de remboursement par le débiteur à
+son prestataire de services de paiement dans les huit (8) semaines à compter du débit du compte du débiteur ou
+en cas d’Ordres de paiement non autorisés dans les treize (13) mois (sauf disposition contractuelle dérogatoire),
+entraînant la contrepassation automatique de l’inscription au débit du Compte de paiement du Titulaire par l’éta-
+blissement, sans préjudice des résultats de la recherche de preuve.
+
+
+Prélèvement SEPA interentreprises dispositions dérogatoires : Le Titulaire (débiteur) reconnaît qu’il ne peut pas
+prétendre à un remboursement de la part de l’établissement après le débit de son Compte de paiement, lorsqu’il
+s’agit d’une contestation d’un Ordre de paiement par prélèvement non autorisé. L’établissement vérifie la cohé-
+rence des données du mandat validées par le Titulaire avec les éventuelles instructions données par ce dernier.
+Si les conditions d’exécution ne sont pas réunies, l’établissement peut être amené à effectuer des rejets ou des
+retours dans les deux (2) Jours ouvrés suivant le règlement vers la banque du créancier.
+
+
+
+
+7.5 Cartes
+
+  7.5.1 Acquisition d’Ordres de paiement par carte à distance
+
+
+Le Titulaire, vendeur de biens et services, mandate expressément Treezor, afin de recevoir les fonds résultant des
+Ordres de paiement par carte données par des payeurs sur le Site et correspondant au prix d’achat de biens et
+services vendus aux payeurs par le Titulaire. Seules les cartes «CB» ou agréées «CB», Visa ou MasterCard sont
+acceptées.
+
+
+Le Titulaire reconnait qu’il agira vis-à-vis des réseaux carte en son propre nom en tant qu’accepteur. Le Titulaire
+s’engage à respecter l’ensemble des dispositions applicables à son activité définies par la loi, les règlements, les
+standards professionnels ou les dispositions contractuelles des réseaux cartes. Il reconnaît qu’il peut faire l’objet
+de sanction ou d’amende notamment de la part des réseaux cartes en cas d’irrespect de ces règles.
+
+
+En cas de refus de l’Ordre de paiement par Treezor, le Site génère immédiatement un message d’alerte indiquant
+au Titulaire que l’Ordre de paiement n’a pas pu être autorisé, invitant ce dernier selon le motif à réessayer ul-
+térieurement et à se rapprocher du service client du Partenaire, du Payeur ou de l’établissement émetteur de la
+carte.
+
+
+L’Ordre de paiement est acquis par le Prestataire de services de paiement de Treezor. L’établissement crédite le
+Compte de paiement du Titulaire au plus tard le Jour ouvré au cours duquel son propre compte a été crédité des
+fonds. Le Titulaire reçoit du Partenaire un récapitulatif de paiement reprenant les informations suivantes : mon-
+tant, date et heure, numéro de l’Opération de paiement, et numéro de référence transmis par le Titulaire.
+
+
+En cas de manquement du Titulaire aux obligations des présentes ou aux lois en vigueur ou en cas de taux
+d’impayés anormalement élevé, l’établissement ou le Partenaire peut prendre des mesures de sauvegarde et de
+sécurité. L’établissement ou le Partenaire peut ainsi adresser un avertissement au Titulaire valant mise en de-
+meure et précisant les mesures à prendre pour remédier au manquement ou résorber le taux d’impayés constatés.
+L’établissement ou le Partenaire peut également décider de plein droit, avec effet immédiat, de la suspension du
+Compte de paiement en cas de manquement aux stipulations des présentes ou en cas de violation des législations
+sur la lutte contre le blanchiment et le financement du terrorisme ou tout autre législation qui lui est applicable.
+
+
+L’établissement ou le Partenaire pourra aussi décider d’imposer un plafond maximum d’Ordres de paiement ac-
+quis sur une période donnée et/ou de demander la constitution d’un gage-espèces, afin de couvrir les sommes
+dues par le Titulaire dans le cadre du fonctionnement du système interbancaire et des réseaux cartes. Ce plafond
+est notifié par écrit au Titulaire et visualisable sur son accès à distance. Le gage-espèces sera formalisé suivant
+les termes figurant en Annexe 6 et devra être signé par les Parties.
+
+
+Il est précisé qu’un Ordre de paiement par Carte peut faire l’objet d’une demande de remboursement par le dé-
+biteur à son prestataire de services de paiement dans les treize (13) mois suivant l’Opération de paiement en
+cas d’absence d’autorisation, entrainant la contrepassation automatique de l’inscription au débit du Compte de
+paiement du Titulaire par l’établissement sur demande du Partenaire. Le Titulaire s’engage à accepter une telle
+contrepassation.
+
+
+
+ 7.5.2 Exécution d’Ordres de paiement par Carte
+
+
+Le Titulaire peut mandater un ou plusieurs Porteurs qui se verront chacun attribuer une Carte, associée au Compte
+de paiement du Titulaire. Les conditions d’attribution et de fonctionnement de la Carte sont déterminées en An-
+nexe 7. L’établissement exécute les Ordres de paiement par Carte associée au Compte de paiement du Titulaire.
+
+
+
+ 7.5.3 Opérations de change associées aux Opérations de paiement par Carte
+
+
+Les Comptes-cartes sont des comptes techniques en euro ou en Devise du Compte de paiement servant à l’exé-
+cution des Opérations de paiement réalisés avec la Carte. Les fonds inscrits au crédit des Comptes-carte sont
+dédiés à l’exécution des Opérations de paiement par Carte. Les Comptes-carte devront disposer de la provision
+suffisante en Devise ou en Euro avant la transmission de l’Ordre de paiement par Carte par le Porteur.
+
+
+Il appartient au Titulaire d’alimenter chaque Compte-carte en Devise par le biais du Site en ordonnant un trans-
+fert du Compte de paiement au Compte-carte dans la Devise désignée. L’opération de change est réalisée sous
+réserve que le Titulaire dispose d’une provision suffisante en euros sur son Compte de paiement. La conversion
+en Devises est effectuée par l’établissement le jour du traitement de l’Opération et au taux de change obtenu par
+l’établissement auquel sont ajoutés les frais indiqués dans les conditions tarifaires.
+
+
+Le Titulaire a également la possibilité de transférer des Devises d’un Compte-carte à un autre Compte-carte
+ou au Compte de paiement par le biais du Site. L’opération de change est réalisée sous réserve que le Titulaire
+dispose d’une provision suffisante en Devises sur son Compte-carte. La conversion en euros ou dans une autres
+Devise est effectuée par l’établissement le jour du traitement de l’Opération et au taux de change obtenu par
+l’établissement auquel sont ajoutés les frais indiqués dans les conditions tarifaires.
+7.6 Reporting
+
+Un relevé des Opérations inscrites au Compte de paiement est adressé ou rendu accessible mensuellement par le
+Partenaire au Titulaire sur le Site afin de lui faciliter le suivi de son Compte. Seul ce relevé mensuel fera foi entre
+les Parties. Le relevé devra détailler les Opérations portées aux Comptes-carte en Devise afin de lui faciliter le
+suivi de ces Comptes-carte. Le relevé d’Opération comporte les indications suivantes : montant des opérations,
+taux de change appliqué, montant des Opération de paiement par Carte en Devise, montant des commissions. Le
+relevé indique également le solde du Compte-carte.
+
+
+Il appartient au Titulaire de communiquer sur le Site son adresse exacte ainsi que tout changement ultérieur. En
+l’absence d’information ou d’informations erronées, l’établissement ne pourra en aucun cas être responsable des
+conséquences préjudiciables pour le Titulaire.
+Il est recommandé au Titulaire de conserver les relevés de compte en cas de litige et de vérifier le contenu du
+relevé systématiquement. Pour toute réclamation, il est invité à se conformer à l’article 17.
+
+
+Un relevé récapitulatif des frais sera mis à disposition mensuellement sur le Site.
+Les conditions d’accès au Compte de paiement sont définies par le Partenaire dans les conditions générales
+d’utilisation du Site.
+
+
+
+
+8. Opposition et blocage
+
+Le Titulaire s’engage à conserver secret le code confidentiel ou tout autre code en vue d’accéder ou utiliser son
+Compte de paiement. En cas d’usage non autorisé du Compte de paiement par un tiers, le Titulaire supporte les
+pertes résultant d’agissements frauduleux de sa part, d’un manquement intentionnel ou d’une négligence grave
+à ses obligations au titre des présentes.
+
+
+Le Titulaire dès qu’il a connaissance d’un vol, d’une perte de ses données, doit demander le blocage de son
+Compte de paiement dans les plus brefs délais. Les déclarations d’usage frauduleux du Compte de paiement ou
+de perte ou vol du téléphone mobile devront être réalisées par email au service Client (aide@tiime.fr ou au numé-
+ro de téléphone suivant : +33 1 53 05 40 60). Elles devront être confirmées par lettre recommandée avec accusé
+de réception adressée au service Client. Le Titulaire est informé que toute fausse déclaration dans le cadre des
+présentes est passible de sanctions prévues par la loi.
+
+
+Un numéro d’enregistrement de cette opposition est communiqué au Titulaire par le Site et est conservé pendant
+dix-huit (18) mois par lui. Sur demande écrite du Titulaire et avant l’expiration de ce délai, le Site communiquera
+une copie de cette opposition.
+
+
+La demande d’opposition est prise en compte immédiatement par l’établissement qui procède au blocage du
+Compte de paiement. L’établissement ne saurait être tenu pour responsable des conséquences d’une opposition
+qui n’émanerait pas du Titulaire. La demande d’opposition est réputée faite à la date de réception effective de la
+demande par l’établissement ou toute personne mandatée par lui, à cet effet. En cas de vol ou d’utilisation frau-
+duleuse, l’établissement est habilité à demander un récépissé ou une copie du dépôt de plainte au Titulaire qui
+s’engage à y répondre dans les plus brefs délais.
+
+
+En outre, l’établissement pourra bloquer l’utilisation du Compte de paiement de sa propre initiative pour des
+raisons ayant trait à sa sécurité, en cas de présomption d’une utilisation non autorisée ou frauduleuse ainsi qu’en
+cas de risque sensiblement accru d’incapacité par le Titulaire de s’acquitter de son obligation de paiement. Cette
+décision est motivée et notifiée au Titulaire par tout moyen. Dès lors qu’un Compte de paiement reçoit un nombre
+significativement important de remboursement, d’annulation d’ordres ou de contestation pour ordres non auto-
+risés, l’établissement pourra bloquer le fonctionnement du Compte de paiement.
+
+
+
+
+9. Durée et résolution
+
+
+9.1 Modalités
+
+Le Contrat-cadre est conclu pour une durée indéterminée à compter de son acceptation par les Parties. Le Contrat-
+cadre pourra être signé par tout moyen à distance. Les Parties reconnaissent qu’une signature électronique a la
+même valeur qu’une signature manuscrite.
+
+
+Chacune des Parties peut à tout moment demander la résolution du présent Contrat-cadre. Cette demande doit
+être formalisée par une lettre recommandée avec avis de réception et prendra effet à l’expiration d’un préavis
+d’un (1) mois à compter de la réception par l’autre Partie de ladite lettre (« Date d’effet »). Le Titulaire doit main-
+tenir un solde suffisant pour assurer la bonne fin des Opérations de paiement en cours pendant le délai néces-
+saire à leur dénouement et le paiement des frais dus par lui.
+
+
+En cas de manquement grave d’une Partie, le Contrat-cadre peut être résolu avec effet immédiat par lettre
+recommandée avec avis de réception à l’autre Partie. La résolution prendra effet à compter de sa réception de
+ladite lettre (« Date d’effet »). Il est entendu par manquements graves réalisés par le Titulaire : communication
+de fausse information, exercice d’activité illégale, contraire aux bonnes mœurs, soupçon de blanchiment de capi-
+taux ou de financement du terrorisme, menaces à l’encontre de préposés de l’établissement, défaut de paiement,
+irrespect d’une obligation du Titulaire au titre des présentes, endettement excessif, clôture de son Profil. Il est
+entendu par manquements graves réalisés par l’établissement : communication de fausse information, irrespect
+d’une obligation au titre des présentes, nomination d’un mandataire ad hoc, d’un administrateur judiciaire, ouver-
+ture d’une procédure de redressement ou de liquidation.
+
+
+En cas de modification de la réglementation applicable et de l’interprétation qui en est faite par l’Autorité de
+régulation concernée affectant la capacité de l’établissement ou de ses mandataires à fournir les Services de
+paiement, le Contrat-cadre sera automatiquement résolu par lettre recommandée avec avis de réception. La ré-
+solution prendra effet à compter de sa réception de ladite lettre (« Date d’effet »).
+
+
+À tout moment, le Partenaire pourra notifier au Titulaire le nom d’un successeur désigné à l’établissement en
+vue de fournir des services équivalents aux présentes. Dans cette hypothèse, le Contrat-cadre fera l’objet d’une
+résolution et le Titulaire sera invité à conclure un nouveau contrat avec le successeur désigné. Il devra, à cet effet,
+confirmer par écrit à Treezor le transfert des fonds lui appartenant dont le montant et la date lui seront notifiés.
+La résolution prendra effet à compter de la réception par Treezor de cette confirmation du Titulaire (« Date d’effet
+»).
+
+
+En cas de désignation d’un mandataire ad hoc, procédure de sauvegarde, redressement ou liquidation judiciaire,
+Treezor pourra notifier par lettre recommandée avec avis de réception la résolution du Contrat-cadre au manda-
+taire ou liquidateur qui prendra effet à réception, sous réserve des dispositions légales applicables (« Date d’effet
+»).
+
+
+
+
+9.2 Effet de la résolution
+
+Le Compte de paiement sera clôturé à la Date d’effet de la résolution sous réserve que toutes les sommes dues
+conformément au Contrat-cadre aient bien été payées par le Titulaire. Cette résolution emporte résiliation du
+Contrat-cadre et ne remet pas en cause les prestations préalablement exécutées ou en cours d’exécution à la
+Date d’effet. Le Titulaire ne pourra plus transmettre d’Ordre de paiement à compter de la Date d’effet. Le Compte
+de paiement pourra être maintenu pendant une durée de quinze (15) mois à l’effet de couvrir les éventuelles
+contestations et réclamations ultérieures. Les Opérations de paiement initiées avant la Date d’effet de la résilia-
+tion ne seront pas remises en cause par la demande de résiliation et devront être exécutées dans les termes du
+Contrat-cadre.
+
+
+Le Compte de paiement sera clôturé à la Date d’effet de la résolution sous réserve que toutes les sommes dues
+conformément au Contrat-cadre aient bien été payées par le Titulaire. Cette résolution emporte résiliation du
+Contrat-cadre et ne remet pas en cause les prestations préalablement exécutées ou en cours d’exécution à la
+Date d’effet. Le Titulaire ne pourra plus transmettre d’Ordre de paiement à compter de la Date d’effet. Le Compte
+de paiement pourra être maintenu pendant une durée de quinze (15) mois à l’effet de couvrir les éventuelles
+contestations et réclamations ultérieures. Les Opérations de paiement initiées avant la Date d’effet de la résilia-
+tion ne seront pas remises en cause par la demande de résiliation et devront être exécutées dans les termes du
+Contrat-cadre.
+
+
+
+
+10. Engagements du titulaire
+
+Dès lors que le Titulaire crée un Compte de paiement, il s’engage à respecter l’ensemble des dispositions du
+Contrat-cadre.
+
+
+Le Titulaire garantit que les informations figurant sur son Profil, ainsi que les informations concernant chaque
+Utilisateur sont exactes au jour de la demande d’ouverture du Compte et s’engage à les mettre à jour dans les
+plus brefs délais suivant les changements pendant toute la durée du Contrat-cadre. Le cas échéant, l’établis-
+sement ne saurait être tenu responsable de tout dommage pouvant découler du fait d’une inexactitude ou d’un
+changement dans le cas où il n’en aurait pas été avisé. Il se réserve le droit de suspendre le Contrat-cadre jusqu’à
+obtention des documents ou de procéder à sa résiliation conformément à l’article 9.
+
+
+Le Titulaire s’engage à faire fonctionner son Compte de paiement dans le respect de la législation monétaire, fis-
+cale ou relative aux relations financières avec l’étranger, aux embargos, à la lutte contre la corruption le blanchi-
+ment et le financement du terrorisme, en vigueur en France et dans le pays membre de l’Union Européenne dans
+lequel l’établissement est établi pour la conclusion des présentes. Le Titulaire s’engage en outre à ne réaliser
+que des activités conformes à la réglementation qui lui est applicable. Il prendra en charge toute amende, sanc-
+tion ou dommage-intérêts supportés par l’établissement et résultant d’une activité illégale, illicite ou contraire
+ou bonnes mœurs du Titulaire. À ce titre, le Titulaire s’engage à ne pas réaliser ou favoriser l’exercice d’activité
+pénalement sanctionnée telle que la mise en péril de mineurs, des actes de pédophilie, des actes de contrefaçon
+d’œuvres protégées par un droit de propriété intellectuelle, le non-respect de la protection des Données person-
+nelles, des atteintes aux systèmes de traitement automatisé de données, des actes de blanchiment de capitaux
+ou de financement du terrorisme, le non-respect des dispositions relatives aux jeux de hasard, aux courses de
+chevaux, aux loteries et des dispositions relatives aux conditions d’exercice des professions réglementées.
+11. L’échange automatique d’informations relatif aux comptes de
+paiement en matière fiscale
+
+Conformément à :
+
+
+    la loi n° 2014-1098 du 29 septembre 2014 ratifiant l’Accord intergouvernemental entre la France et les
+    États-Unis d’Amérique en vue d’améliorer le respect des obligations fiscales à l’échelle internationale et de
+    mettre en œuvre la loi relative au respect des obligations fiscales concernant les comptes étrangers (dite «
+    Loi FATCA »),
+
+
+    la directive 2014/107/UE du Conseil du 9 décembre 2014 modifiant la directive 2011/16/UE en ce qui
+    concerne l’échange automatique et obligatoire d’informations dans le domaine fiscal,
+
+
+    l’accord multilatéral entre autorités compétentes concernant l’échange automatique de renseignements re-
+    latifs aux comptes financiers signé par la France le 29 octobre 2014 et la Norme commune de déclaration
+    approuvée par le Conseil de l’OCDE le 15 juillet 2014, (ci-après ensemble «la règlementation concernant
+    l’échange automatique d’informations relatif aux comptes en matière fiscale»), l’établissement doit effec-
+    tuer des diligences d’identification de la résidence à des fins fiscales du Titulaire de Compte de paiement et
+    remplir des obligations déclaratives annuelles à l’égard de l’administration fiscale française concernant les
+    comptes déclarables des personnes non résidentes à des fins fiscales en France (y compris les personnes
+    américaines déterminées, au sens de la loi FATCA). L’administration fiscale française procède à la transmis-
+    sion de ces informations à l’administration fiscale du pays de résidence à des fins fiscales du titulaire du
+    compte déclarable si la réglementation concernant l’échange automatique d’informations l’exige.
+
+
+Les Titulaires concernés s’engagent à fournir à l’établissement tous les documents et justificatifs concernant
+leur(s) pays de résidence à des fins fiscales.
+
+
+
+
+12. Convention de preuve et enregistrement téléphonique
+
+Les Parties reconnaissent que les Ordres transmis conformément à ce qui précède et enregistrés par l’établisse-
+ment sont réputés autorisés par le Titulaire (qu’ils aient été donnés par lui ou un Utilisateur) et dûment authen-
+tifiés. La preuve de cette authentification pourra être rapportée par la reproduction sur un support informatique
+de l’utilisation du moyen technique affecté à cet effet par le Site au Titulaire.
+
+
+Le Titulaire est informé que les conversations téléphoniques avec le personnel de l’établissement peuvent faire
+l’objet d’enregistrement par lui ou toute société mandatée à cet effet, afin de leur assurer une meilleure qualité
+des Services de paiement.
+
+
+
+
+13. Modification
+
+Treezor se réserve le droit, à tout moment, de modifier le Contrat-cadre. Tout projet de modification est commu-
+niqué au Titulaire avant la date d’application proposée pour son entrée en vigueur suivant un préavis de quinze
+(15) jours à compter de la notification au Titulaire de la mise en ligne des nouvelles conditions applicables.
+En l’absence de contestation écrite par lettre recommandée avec avis de réception adressée à l’établissement
+par le Titulaire avant l’expiration de ce délai de quinze (15) jours, ce dernier est réputé avoir accepté ces modifi-
+cations. En cas de refus de la modification proposée dans le délai imparti, le Titulaire peut résilier sur demande
+écrite le Contrat-cadre sans frais, avant la date d’entrée en vigueur proposée de celle-ci. Cette demande n’affecte
+pas l’ensemble des débits (frais, cotisations, paiement ) dont le Titulaire reste redevable.
+
+
+Treezor se réserve le droit, à tout moment, de modifier le Contrat-cadre. Tout projet de modification est commu-
+niqué au Titulaire avant la date d’application proposée pour son entrée en vigueur suivant un préavis de quinze
+(15) jours à compter de la notification au Titulaire de la mise en ligne des nouvelles conditions applicables.
+
+
+En l’absence de contestation écrite par lettre recommandée avec avis de réception adressée à l’établissement
+par le Titulaire avant l’expiration de ce délai de quinze (15) jours, ce dernier est réputé avoir accepté ces modifi-
+cations. En cas de refus de la modification proposée dans le délai imparti, le Titulaire peut résilier sur demande
+écrite le Contrat-cadre sans frais, avant la date d’entrée en vigueur proposée de celle-ci. Cette demande n’affecte
+pas l’ensemble des débits (frais, cotisations, paiement ) dont le Titulaire reste redevable.
+
+
+
+
+14. Divers
+
+
+14.1 Décès
+
+Dès réception de l’information du décès du Titulaire (pour les personnes physiques) son Compte de paiement
+est immédiatement bloqué jusqu’à l’issue des opérations de liquidation de la succession dans le respect de la loi
+applicable. L’établissement remboursera alors les sommes figurant au crédit du Compte après dénouement des
+Opérations en cours et des frais dus.
+
+
+Cependant, toute opération effectuée par le Titulaire jusqu’à la date de son décès impliquant un règlement devra
+être exécutée.
+
+
+
+
+14.2 Compte inactif
+
+Un Compte de paiement est réputé inactif dans les cas suivants :
+
+    Le Compte de paiement n’a fait l’objet d’aucune Opération de paiement pendant une période de douze (12)
+    mois au cours de laquelle, hors inscription d’intérêts et débit par l’établissement tenant le compte de frais et
+    commissions de toutes natures et le Titulaire du Compte, son représentant légal ou la personne habilitée par
+    lui ne s’est pas manifesté, sous quelque forme que ce soit, auprès de l’établissement.
+    À l’issue d’une période de douze (12) mois suivant le décès du Titulaire personne physique.
+
+
+Le Titulaire ou ses ayants droit sont informés par les présentes des conséquences qui y sont attachées.
+
+
+Les avoirs inscrits sur le Compte de paiement inactif sont déposés à la Caisse des dépôts et consignations à
+l’issue d’un délai de dix (10) ans à compter de la date de la dernière Opération de paiement, hors inscription des
+débits par l’établissement tenant le compte de frais et commissions de toutes natures.
+14.3 Procuration
+
+Le Titulaire, représenté le cas échéant, par son mandataire social peut donner à une personne physique pouvoir
+pour donner des Ordres de paiement sur son Compte de paiement et sous son entière responsabilité, dans les
+conditions définies dans la procuration. Le formulaire est fourni en ligne sur demande et doit être renvoyé à
+l’établissement soit par l’intermédiaire du Site pourvu de la signature électronique du Titulaire, soit par courrier
+sur lequel est apposé sa signature manuscrite. La procuration ne prendra effet qu’à réception par ce dernier du
+formulaire dûment complété et sous réserve de l’acceptation par l’établissement. Celle-ci sera notifiée par tout
+moyen. Elle cesse automatiquement au décès du Titulaire ou du mandataire. Elle peut être révoquée à l’initiative
+du Titulaire qui en informe le mandataire et l’établissement par lettre recommandée avec avis de réception ou par
+la signature d’un formulaire en ligne disponible. La résiliation prend effet à la date de réception de la résiliation
+par l’établissement. Le Titulaire reste tenu des Opérations de paiement initiées pour son compte jusqu’à cette
+date par le mandataire désigné.
+
+
+Le Titulaire décharge expressément l’établissement du secret professionnel relatif aux données du Compte de
+paiement à l’égard du mandataire désigné par la procuration.
+
+
+
+
+14.4 Transfert du Compte de paiement (Mobilité bancaire)
+
+Sur demande auprès du Partenaire par l’intermédiaire du Site, le Titulaire pourra obtenir les conditions de trans-
+fert de son Compte de paiement afin d’obtenir le rôle de l’établissement d’arrivée et de l’établissement de départ
+à chacune des étapes de la procédure de mobilité bancaire, telle qu’elle est prévue à l’article L. 312-1-7 du Code
+monétaire et financier, les délais d’accomplissement des différentes étapes, les informations que le Titulaire
+devra éventuellement communiquer, les modalités de saisine du service de relations avec la clientèle aux fins de
+recevoir d’éventuelles réclamations.
+
+
+
+
+15. Droit de rétractation
+
+Le Titulaire répondant à la définition de l’article L.341-1 du Code monétaire et financier ayant été démarché par
+Treezor, dispose d’un délai de rétractation de quatorze (14) jours calendaires révolus pour exercer son droit de
+rétractation, sans avoir à justifier son choix. Il ne supportera pas de pénalités du simple fait de l’exercice de son
+droit de rétractation. Le délai court soit à compter du jour où le Contrat-cadre est conclu, soit à compter du jour
+où la personne démarchée reçoit les conditions contractuelles et les informations, si cette date est postérieure à
+la date où le Contrat-cadre est conclu. Le Titulaire qui souhaite exercer son droit de rétractation devra envoyer sa
+demande écrite (« Bordereau de rétractation » disponible à la fin du présent document ) par lettre recommandée
+avec avis de réception à l’adresse disponible sur le Site ou à défaut à l’adresse suivante : Treezor SAS - 33 avenue
+de Wagram, 75017 Paris.
+
+
+Treezor ne peut pas recueillir des fonds du Titulaire ayant été démarché avant l’expiration d’un délai de réflexion
+de quarante-huit (48) heures courant à compter du lendemain de la remise du bordereau établissant la commu-
+nication au Titulaire des informations relatives au démarchage. Le commencement d’exécution du Contrat-cadre
+ne pourra être réalisé que sur demande expresse du Titulaire.
+
+
+L’exercice du droit de rétractation emporte résolution du Contrat-cadre qui en cas de commencement d’exécu-
+tion, prend la forme d’une résiliation du Contrat-cadre et ne remet pas en cause les prestations antérieurement
+réalisées.
+16. Données personnelles et secret professionnel
+
+Le Titulaire, l’Utilisateur ou tout autre mandataire désigné par le Titulaire (« les Personnes Concernées ») est seul
+responsable des Données personnelles qu’il communique à l’établissement et déclare que toutes les données
+fournies sont parfaitement renseignées et exactes.
+
+
+Les Données Personnelles sont collectées par le Partenaire pour la seule exécution des services de paiement au
+titre du Contrat. Le Partenaire agit en sa qualité de sous-traitant au sens de l’article 4 du Règlement 2016/679
+du 27 avril 2016.
+
+
+
+
+16.1. Le traitement des Données personnelles
+
+
+ Les finalités du traitement
+
+
+L’Établissement, en sa qualité de Responsable du traitement, traite les Données personnelles des Personnes
+concernées dans le cadre de la gestion du (des) Compte(s) de paiement et de la fourniture des services de paie-
+ment objets du Contrat. Le traitement effectué par l’établissement a pour finalités :
+    la connaissance du Client et la mise à jour de ses données,
+    la tenue et la gestion du (des) Compte(s) de paiement,
+    la gestion du risque, le contrôle et la surveillance liés au contrôle interne auquel est soumis l’établissement,
+    la sécurité et la prévention des impayés et de la fraude, le recouvrement, le contentieux,
+    le respect par l’établissement de ses obligations légales et réglementaires et notamment, l’identification des
+    comptes inactifs, la lutte contre le blanchiment de capitaux et le financement du terrorisme, l’échange auto-
+    matique d’informations relatif aux comptes en matière fiscale,
+    la segmentation à des fins réglementaires,
+    la réalisation d’études statistiques et la fiabilisation des données,
+    le suivi de l’exercice des droits des Personnes Concernées.
+
+
+
+ Base juridique du traitement
+
+
+L’établissement justifie la licéité du traitement des données, en vertu de l’article 6 (c) du Règlement 2016/679 du
+27 avril 2016. En vertu de son statut d’établissement de monnaie électronique, Treezor doit effectuer les traite-
+ments prévus ci-dessous afin de répondre aux obligations légales lui incombant.
+
+
+
+
+16.2. Les Données personnelles traitées
+
+Les Données personnelles collectées par le Partenaire au nom et pour le compte de l’établissement dans le
+cadre de la fourniture des services de paiement, sont les suivantes :
+
+    Données identifiant la personne physique (nom, prénom, date de naissance, numéro de carte d’identité et
+    de passeport, adresse postale et adresse électronique, numéro de téléphone, numéro et résidence fiscale,
+    situation judiciaire)
+    Données liées à la situation professionnelle de la Personne concernée (Contrat de travail, fiche de paie, etc...)
+    Données liées à la situation patrimoniale
+    Données liées aux opérations et transactions que la Personne concernée effectue en utilisant le Service
+    (paiements, virements)
+    Données Bancaires (IBAN, numéro de carte, solde)
+    Données d’identification et d’authentification liées à l’utilisation
+    Données d’identification ou authentification numérique liées à l’utilisation (logs de connexion et d’usage,
+    adresse IP, etc…)
+
+
+
+ Caractère obligatoire de la collecte de Données personnelles
+
+
+Le traitement par l’établissement des Données personnelles prévues à l’article 24.16.1 est obligatoire. Le refus
+par les Personnes Concernées de communiquer tout ou partie de leurs Données personnelles peut entraîner le
+rejet de la demande d’ouverture du Compte de paiement par l’établissement.
+
+
+
+
+16.3. Communication des Données personnelles à des tiers
+
+Le Titulaire autorise l’établissement, en acceptant les présentes, à communiquer dans les conditions décrites
+ci-dessous relatives au secret professionnel, les Données personnelles les concernant, dans le cadre de la four-
+niture des services de paiement et la gestion de (des) Compte(s), à :
+
+    des tiers aux fins de respecter une obligation légale ou réglementaire ou de répondre à une requête de l’au-
+    torité de contrôle, notamment l’Autorité de contrôle prudentiel et de résolution, la Commission nationale
+    informatique et liberté, les organes judiciaires, l’Administration fiscale, TRACFIN, etc.
+    des entreprises extérieures pour l’exécution de prestations que celui-ci sous-traite : agents de services de
+    paiement, gestionnaires et fabricants de Cartes, gestionnaires de paiement par mobile, membres du ré-
+    seau bancaire SEPA (gestionnaires des virements et des prélèvements), tiers de confiance, gestionnaires des
+    chèques.
+
+
+
+
+16.4. Hébergement des Données personnelles
+
+Le traitement et l’hébergement des Données personnelles sont effectués dans l’Union européenne.
+
+
+
+
+16.5. La durée de conservation des Données personnelles
+
+Les Données personnelles sont conservées, afin de respecter les obligations légales et réglementaires ainsi qu’à
+des fins de sécurité pendant une période de cinq (5) ans à compter de la date de fermeture du Compte pour les
+informations collectées à des fins de lutte contre le blanchiment de capitaux et le financement du terrorisme.
+
+
+
+16.6. L’exercice des droits relatifs aux Données personnelles
+
+
+ Les droits des personnes concernées
+
+
+Sous réserve des restrictions énoncées dans la législation en matière bancaire et de protection des Données
+personnelles, les Personnes concernées disposent d’un droit d’accès, de rectification, de restriction, d’opposition,
+de suppression et de portabilité des Données personnelles les concernant. Pour exercer l’un de ces droits, les
+Personnes concernées doivent adresser leur demande à l’adresse suivante :
+TREEZOR SAS
+    94 rue de Villiers, 92300 Levallois-Perret
+    ou par courrier électronique à l’adresse suivante : dpo@treezor.com.
+
+
+Un délai maximum de 1 mois peut être nécessaire entre la réception de la demande et la réponse de l’établisse-
+ment.
+
+
+Les coordonnées du DPO (Délégué à la protection des données personnelles)
+L’établissement a désigné un Délégué à la protection des données personnelles (DPO) conformément à l’article
+37 du Règlement européen 2016/679 du 27 avril 2016. Les Personnes concernées peuvent contacter le DPO de
+l’établissement pour toute demande relative à leurs Données personnelles à l’adresse suivante :
+    dpo@treezor.com
+    94 rue de Villiers, 92300 Levallois-Perret
+
+
+
+
+16.7. Secret professionnel
+
+Conformément aux dispositions de l’article L.526-35 du Code monétaire et financier, l’établissement est tenu au
+secret professionnel. Toutefois, ce secret peut être levé, conformément à la législation en vigueur, en vertu d’une
+obligation légale réglementaire et prudentielle, notamment à la demande des autorités de tutelle, de l’admi-
+nistration fiscale ou douanière, ainsi qu’à celle du juge pénal institué par l’article L.562-4 du Code monétaire et
+financier ou en cas de réquisition judiciaire notifiée à l’établissement. Nonobstant ce qui précède, le Titulaire a la
+faculté de relever l’établissement du secret professionnel en lui indiquant par écrit les tiers autorisés à recevoir
+des informations confidentielles le concernant. Le secret professionnel est levé par l’effet de la réglementation
+au profit des sociétés fournissant des tâches opérationnelles importantes à l’établissement dans le cadre des
+présentes.
+
+
+
+
+17. Lutte contre le blanchiment et le financement du terrorisme
+
+En application des dispositions des articles L.561-2 et suivants du Code monétaire et financier, relatifs à la par-
+ticipation des organismes financiers à la lutte contre le blanchiment des capitaux et le financement des activités
+terroristes, l’établissement est tenu de s’informer auprès du Titulaire pour toute opération ou relation d’affaire
+initiée dans les conditions des articles L 561-2 et suivants du Code monétaire et financier, notamment, de l’ori-
+gine, de l’objet et de la destination de l’Opération de paiement ou de l’ouverture du Compte. Il doit, par ailleurs,
+réaliser toutes les diligences nécessaires à l’identification du Titulaire et le cas échéant, du bénéficiaire effectif.
+Le Titulaire s’engage à faire toute diligence pour permettre à l’établissement d’effectuer un examen approfondi
+de l’Opération de paiement, à l’informer de toute opération exceptionnelle par rapport aux Opérations de paie-
+ment habituellement enregistrées sur son Compte et à lui fournir tout document ou information requis.
+
+
+Il reconnaît que l’établissement peut être amené à mettre en place des systèmes de surveillance ayant pour fina-
+lité la lutte contre le blanchiment des capitaux et le financement des activités terroristes.
+
+
+Le Titulaire reconnaît que l’établissement peut mettre un terme ou reporter à tout moment l’ouverture du Compte
+de paiement ou l’exécution d’une Opération de paiement en l’absence d’élément suffisant sur son objet ou sa
+nature. Il est informé qu’une Opération de paiement réalisée dans le cadre des présentes peut faire l’objet de
+l’exercice du droit à la communication de la cellule de renseignement financier nationale.
+
+
+Le Titulaire peut, conformément à la réglementation, accéder à toutes les informations ainsi communiquées sous
+réserve que ce droit d’accès ne remette pas en cause la finalité de lutte contre le blanchiment des capitaux et
+le financement du terrorisme lorsque ces Données personnelles sont relatives au Titulaire et détenues dans le
+cadre des articles L621-8, L621-9 et L621-10 du Code monétaire et financier.
+
+
+Aucune poursuite fondée sur les articles 226-13 et 226-14 du Code pénal et aucune action en responsabilité
+civile ne peut être intentée ni aucune sanction professionnelle prononcée contre l’Établissement, ses dirigeants
+ou ses préposés ou contre une autre personne visée à l’article L.562-1 du Code monétaire et financier qui ont fait
+de bonne foi les déclarations mentionnées aux articles L.561-22 du même code.
+
+
+
+
+18. Contestation d’une opération de paiement
+
+Les réclamations qui portent sur les relations commerciales entre le Titulaire, un Payeur ou un Bénéficiaire, ne
+sont pas recevables auprès de l’établissement. Seules celles qui portent sur l’absence ou la mauvaise exécu-
+tion d’un Ordre de paiement donné par le Titulaire à l’établissement sont visées par le présent article et par le
+Contrat-cadre.
+
+
+Si une Opération de paiement est exécutée par l’établissement avec des erreurs dues à une faute de ce dernier,
+le débit du Compte est annulé et le Compte de paiement est rétabli dans la situation dans laquelle il se trouvait
+avant la réception de l’Ordre concerné. Par la suite, l’Ordre de paiement est représenté correctement.
+
+
+Le Titulaire qui souhaite contester une Opération de paiement non autorisée par lui doit contacter par email au
+aide@tiime.fr ou au numéro de téléphone suivant : +33 1 53 05 40 60 ou utiliser le formulaire approprié sur le
+Site dans les plus brefs délais suivant sa prise de connaissance de l’anomalie et au plus tard huit (8) semaines
+suivant l’inscription en Compte de l’Opération de paiement.
+
+
+Après validation de la légitimité de la demande, l’établissement procédera immédiatement après avoir pris
+connaissance de l’Opération de paiement et au plus tard à la fin du premier jour ouvrable suivant au rembourse-
+ment de l’Opération de paiement sauf s’il a de bonnes raisons de soupçonner un agissement frauduleux de la part
+du Titulaire. Lorsque l’Opération de paiement non autorisée a été initiée par l’intermédiaire d’un prestataire de
+services de paiement fournissant un service d’initiation de paiement, l’établissement procédera immédiatement
+et au plus tard à la fin du premier jour ouvrable suivant au remboursement de l’Opération de paiement. L’éta-
+blissement rétablira sous forme d’un crédit temporaire le Compte de paiement dans l’état dans lequel il était si
+l’Opération de paiement contestée n’avait jamais été effectuée.
+
+
+Après enquête sur la validité de la contestation, l’établissement ajustera le Compte de paiement en conséquence.
+Les opérations non autorisées effectuées avant la notification de l’opposition sont à la charge du Titulaire. Sans
+préjudice de ce qui précède, la faute du Titulaire telle qu’un manquement volontaire ou constitutif d’une négli-
+gence grave à ses obligations, une transmission tardive de l’opposition ou de mauvaise foi, peuvent donner lieu
+à des dommages-intérêts. En cas de perte des Données de sécurité personnalisées due à des actes ou à une
+carence d’un salarié, d’un agent ou d’un prestataire de l’établissement, le Titulaire n’est pas responsable des
+pertes en résultant ; De plus, en cas d’Opérations de paiement non-autorisées effectuées sans que l’établisse-
+ment exige une Authentification forte du Titulaire et sauf si ce dernier a agi frauduleusement, le Titulaire n’est
+pas responsable des pertes en résultant ; Les Opérations de paiement réalisées après l’opposition du Titulaire
+sont supportées par l’établissement sauf en cas de fraude.
+19. Réclamation
+
+En cas de difficultés concernant les produits et services fournis par l’établissement et son Partenaire, le Titulaire
+peut obtenir du Partenaire toutes les informations souhaitées, formuler auprès de lui toute réclamation et, en
+cas de difficultés persistantes, saisir par écrit le Service Réclamations Clients de l’établissement qui s’efforce de
+trouver avec lui une solution.
+
+
+Le Titulaire a la possibilité de joindre le Service Réclamations Clients du Partenaire :
+
+    Soit par téléphone au numéro suivant : +33 (0)1.76.35.00.90,
+    Soit par courrier à l’adresse suivante : 12, rue Anselme, 93400 Saint-Ouen,
+    Soit par e-mail à l’adresse suivante : aide@tiime.fr
+
+
+. L’établissement et le Partenaire s’engagent à répondre au Titulaire sous quinze jours ouvrables suivant la récep-
+tion de sa réclamation. Cependant, si un délai supplémentaire est nécessaire pour lui répondre, l’établissement
+ou le Partenaire lui adresseront une réponse d’attente motivant ce délai et précisant la date ultime de leur ré-
+ponse. En tout état de cause, le Titulaire recevra une réponse définitive au plus tard trente-cinq jours ouvrables
+suivant la réception de sa réclamation ;
+
+
+
+
+20. Force majeure
+
+Les Parties ne seront pas tenues pour responsables, ou considérées comme ayant failli au titre des présentes,
+pour tout retard ou inexécution, lorsque la cause du retard ou de l’inexécution est liée à un cas de force majeure
+telle que définie par l’article 1218 du Code civil.
+
+
+
+
+21. Communication
+
+La langue utilisée durant les relations précontractuelles et contractuelles est le français. Le Titulaire accepte
+expressément l’usage de la langue française durant la relation contractuelle.
+Toute notification aux fins du présent Contrat-cadre devra être faite (et sera réputée avoir été reçue à la date
+de réception) par courrier recommandé avec avis de réception ou remise en mains propres à l’adresse suivante :
+
+
+Treezor SAS
+Service juridique
+    94 rue de Villiers, 92532 Cedex Levallois-Perret
+    et par email : legal@treezor.com
+    ou par l’intermédiaire du service client du Site dont les coordonnées sont indiquées dans les mentions lé-
+    gales.
+
+
+
+
+22. Protection des fonds
+
+Le Titulaire est informé que les fonds inscrits au crédit du Compte sont protégés conformément à l’article L.522-
+17.I du Code monétaire et financier et sont inscrits sur un compte de cantonnement ouvert dans les conditions re-
+quises par la réglementation. Ils sont ainsi protégés contre tout recours d’autres créanciers de l’établissement, y
+compris en cas de procédures d’exécution ou de procédure d’insolvabilité ouverte à l’encontre de l’établissement.
+
+
+
+
+23. Cessibilité
+
+Les présentes ne peuvent faire l’objet d’une cession totale ou partielle par le Titulaire, à titre onéreux ou gratuit.
+En cas de manquement à cette interdiction, outre la résiliation immédiate des présentes, la responsabilité du
+Titulaire pourra être engagée.
+
+
+
+
+24. Droit applicable et juridiction
+
+Le Contrat-cadre est soumis au droit français.
+À défaut d’accord amiable, tous les litiges relatifs à la formation, la validité, l’interprétation, l’exécution ou la
+rupture du Contrat-cadre relèvent de la compétence exclusive des tribunaux dans le ressort de la Cour d’Appel
+du siège social de Treezor.
+
+
+Fait en deux exemplaires, à Levallois-Perret.
+
+
+
+
+Annexe 1 : Bordereau de rétractation
+
+
+  Bordereau de rétractation
+
+  Conformément à l’article L.121-20-12 du Code de la consommation, je bénéficie d’un délai de réflexion de 14
+  (quatorze) jours calendaires à compter de la signature du Contrat-cadre de service de paiement pour l’ouver-
+  ture du Compte ci-dessus mentionné sans frais ni motifs. Cette rétraction n’est valable que si elle est adressée,
+  lisiblement et parfaitement remplie, avant l’expiration du délai rappelé ci-dessus, par lettre recommandée avec
+  accusé de réception à l’adresse disponible sur le Site.
+
+
+  Je soussigné(e) (NOM / Prénoms) .......................................................................................................................................
+  déclare renoncer à l’ouverture du Compte de paiement ci-dessus mentionné avec TREEZOR à la suite d’une
+  opération réalisée à distance.
+
+
+  Fait le :                             Signature :
+
+
+
+
+Annexe 2 : Conditions générales d’utilisation de la carte business
+
+Conditions générales d’utilisation DE LA CARTE BUSINESS conclues entre :
+TREEZOR société par actions simplifiée, immatriculée au registre du commerce et des sociétés sous le numéro
+807 465 059 R.C.S. Nanterre dont le siège social est situé 94 rue de Villiers, 92300 Levallois-Perret, agissant
+en tant qu’établissement de monnaie électronique au sens de l’article L.525.1 du Code monétaire et financier et
+agréée par l’Autorité de Contrôle Prudentiel et de Résolution, Banque de France, 61 rue Taitbout, 75049 Paris
+cedex 01, www.regafi.fr, sous le numéro 16798,
+(ci-après dénommée « Treezor »), et ;
+
+
+LE PORTEUR DE CARTE, désigné dans les Conditions Particulières, personne physique mandatée par le Titu-
+laire pour pouvoir utiliser une Carte professionnelle dans le cadre de son activité professionnelle associée aux
+Comptes- carte du Titulaire. Le Titulaire qui fournira sur demande une preuve des liens l’unissant avec le Porteur
+agissant pour des besoins professionnels,
+
+
+(ci-après dénommé le « Porteur »), et :
+Le TITULAIRE, désigné dans les Conditions Particulières, personne physique ou morale agissant pour des besoins
+professionnels ayant conclu un Contrat-cadre de services de paiement avec Treezor,
+(ci-après dénommée « le Titulaire ») ; Ensemble dénommées les « Parties ».
+Les dispositions du Contrat-cadre de services de paiement sont applicables aux Conditions générales d’utilisa-
+tion de la Carte. En outre, les termes ayant une majuscule ont la signification qui leur est donnée dans le Contrat-
+cadre.
+
+
+
+
+1. Objet des CGU
+
+Les présentes CGU ont pour objet de définir les conditions de souscription et d’utilisation de la Carte par le Por-
+teur. La Carte est une carte MasterCard BtoB « Tiime ».
+
+
+
+
+2. Définitions
+
+Dans ces CGU, et à moins que le contexte n’exige une interprétation différente, les termes employés avec une
+majuscule ont la signification qui leur est donnée ci-dessous :
+
+    Accepteur : désigne l’accepteur d’un Ordre de paiement par Carte disposant d’un Point d’acceptation.
+    DAB : désigne des distributeurs automatiques de billets de banque
+    CGU : désignent les présentes Conditions Générales d’Utilisation de la Carte
+    Emetteur : désigne Treezor agissant en qualité d’émetteur de la Carte
+    Ordre de paiement par carte : désigne l’instruction initiée par le Porteur avec sa Carte MasterCard en vue de
+    transférer des fonds à un Accepteur désigné.
+    Point d’acceptation : désigne la page de paiement ou le terminal de paiement permettant à un Porteur de
+    transmettre un Ordre de paiement par Carte à un Accepteur.
+    Réseau : désigne le réseau MasterCard.
+
+
+À défaut de définition les termes employés avec une majuscule auront la signification qui leur est donné dans le
+Contrat-cadre de services de paiement conclu entre le Titulaire et Treezor.
+
+
+
+
+3. Compte de paiement et comptes-carte
+
+Le Titulaire a préalablement conclu un Contrat-cadre de services de paiement et est titulaire d’un Compte de
+paiement. Il souhaite désigner un ou plusieurs Porteurs et s’engage à faire accepter les présentes par chacun
+d’eux.
+
+
+Le Titulaire transmet par l’intermédiaire du Site les informations et documents suivants relatifs au Porteur :
+
+    une copie d’une pièce d’identité lisible en cours de validité telle qu’une carte d’identité ou un passeport
+    un justificatif de domicile du signataire de moins de trois mois (facture eau, gaz, électricité, opérateur de télé-
+    phonie fixe ou ADSL ou câble TV, ou avis d’imposition, ou quittance de loyer avec mention des coordonnées
+    complètes du bailleur).
+
+
+Le Titulaire donne à chaque Porteur par l’intermédiaire d’une procuration, en application de l’article 13.3 du
+Contrat-cadre, le pouvoir de donner des Ordres de paiement par Carte sur le Compte-carte. Il est précisé qu’un
+Porteur ne pourra disposer que d’une seule Carte.
+
+
+Le Titulaire s’engage à alimenter le Compte de paiement et le(s) Compte(s)-carte, afin que le Porteur puisse dis-
+poser des fonds, suivant les termes convenus entre le Titulaire et le Porteur, au plus tard avant l’autorisation par
+Treezor de l’Ordre de paiement par Carte. Le Titulaire alimente le Compte de paiement et le(s) Compte(s)-carte
+conformément aux dispositions du Contrat-cadre et des présentes.
+
+
+
+
+4. Tarification
+
+Pour chaque service, Treezor a fourni au Titulaire la Carte dans les Conditions Tarifaires applicables et les frais
+sont prélevés sur le Compte de paiement conformément au Contrat-cadre.
+
+
+
+
+5. Délivrance de la carte et activation
+
+La Carte est délivrée par Treezor dont elle reste la propriété, à la demande du Titulaire, à l’adresse indiqué par
+lui. Il lui appartient de remettre la Carte au Porteur. Treezor peut refuser de délivrer la Carte à un Porteur désigné
+par le Titulaire. Dans ce cas, il informe le Titulaire des motifs de sa décision sur demande de ce dernier, à moins
+d’une interdiction en vertu de la réglementation applicable.
+
+
+Le Porteur doit se connecter au Site pour pouvoir activer sa Carte suivant les indications qui lui sont commu-
+niquées. Lors de l’activation, le Porteur est invité à accepter les présentes CGU. Cette acceptation conditionne
+l’activation de la Carte. En outre, le Porteur doit disposer de données de sécurité personnalisées conformément
+à l’article 8 des présentes pour pouvoir utiliser la Carte. La Carte sera pleinement activée lors du premier retrait
+au DAB avec utilisation des données de sécurité personnalisées.
+
+
+
+
+6. Condition d’utilisation
+
+La Carte est destinée à des fins professionnelles et permet de réaliser des Opérations de paiement ayant une
+destination professionnelle, tel que le règlement des dépenses effectuées pour le compte du Titulaire. Le Porteur
+s’engage à utiliser la Carte ou son numéro exclusivement dans le cadre du Réseau de cartes de paiement dont
+la marque est apposée sur la Carte et à respecter les règles afférentes à chacune des marques apposées sur la
+Carte.
+La Carte est rigoureusement personnelle, son Porteur devant y apposer obligatoirement dès réception sa signa-
+ture dès lors qu’un espace prévu à cet effet existe sur le support de la Carte. Il est strictement interdit au Porteur
+de la Carte de la prêter ou de s’en déposséder. Lorsqu’un panonceau de signature figure sur la Carte, l’absence
+de signature sur la Carte justifie son refus d’acceptation.
+
+
+Le Porteur s’interdit d’apposer des étiquettes adhésives ou des autocollants ou de procéder à toute inscription
+sur la Carte à l’exception de la signature visée ci-dessus. Le Porteur s’interdit d’apporter toute altération fonc-
+tionnelle ou physique à la Carte susceptible d’entraver son fonctionnement ou celui des terminaux de paiement
+électroniques et des automates (les Equipements Electroniques), ou des appareils de distribution automatique
+de billets de banque (DAB).
+
+
+
+
+7. Objet de la carte
+
+La Carte permet à son Porteur :
+
+    D’effectuer des retraits d’espèces auprès des DAB des établissements dûment habilités à fournir des services
+    de paiement affichant l’une des marques du Réseau de cartes de paiement apposées sur la Carte,
+    De régler des achats de biens ou des prestations de services chez les commerçants et prestataires de services
+    équipés d’un Point d’acceptation affichant l’une des marques du Réseau de cartes de paiement apposées sur
+    la Carte (les Accepteurs),
+    De régler à distance, par l’utilisation éventuelle de la puce, des achats de biens ou des prestations de services
+    aux Accepteurs.
+
+
+
+
+8. Données de sécurité personnalisées
+
+Des données de sécurité personnalisées sont définies par Treezor et permettent au Porteur d’utiliser la Carte.
+Elles se composent notamment d’un code personnel qui lui est communiqué par courrier séparé envoyé à son
+domicile par Treezor, personnellement et uniquement à lui. Le Porteur peut être invité à choisir son code, lors de
+l’activation de la Carte. Dans tous les cas, le Porteur doit prendre toutes les mesures propres à assurer la sécurité
+de sa Carte, du code confidentiel et plus généralement de tout autre élément constituant les données de sécurité
+personnalisées de la Carte. Il doit donc tenir son code absolument secret et ne pas le communiquer à qui que ce
+soit.
+
+
+Par exception, le Titulaire peut le communiquer à des prestataires de services de paiement tiers agréés dans un
+Etat membre de l’Union Européenne ou dans un Etat partie à l’Espace économique Européen, pour les services
+d’information sur les comptes et d’initiation d’opérations de paiement, au sens de l’article 4 de la directive euro-
+péenne 2015/2366. Le Titulaire doit s’assurer que ce prestataire de services de paiement est bien agréé pour ces
+services et qu’il saisit ses données de sécurité personnalisées dans un environnement sécurisé.
+
+
+Il ne doit pas notamment l’inscrire sur la Carte ni sur tout autre document. Il doit veiller à le composer à l’abri des
+regards indiscrets. Il doit utiliser les données de sécurité personnalisées chaque fois qu’il en reçoit l’instruction
+par le Point d’acceptation sous peine d’engager sa responsabilité. Ce code lui est indispensable dans l’utilisation
+des Equipements Electroniques et de tout terminal de paiement à distance (tels que lecteur sécurisé connecté à
+un ordinateur, décodeur TV, téléphone mobile avec insertion de la Carte...) conçus de façon qu’aucune opération
+ne puisse être effectuée sans mise en œuvre de ce code confidentiel. Le nombre d’essais successifs de composi-
+tion du code confidentiel est limité à trois (3) sur les Equipements Electroniques. Au troisième essai infructueux,
+le Porteur de la Carte provoque l’invalidation de la Carte et/ou, le cas échéant, sa capture. Lorsque le Porteur de
+la Carte effectue une Opération de paiement par Point d’acceptation à distance avec frappe du code confidentiel,
+il doit s’assurer que ce terminal est agréé par le Réseau en vérifiant la présence de la marque MasterCard et
+l’utiliser exclusivement dans le cadre des finalités visées à l’article 1 des CGU de la Carte. Le Porteur de la Carte
+doit prendre toutes les mesures propres pour assurer la sécurité des données de sécurité personnalisé qui, outre
+le code confidentiel, peut être un terminal de paiement à distance dont il a la garde.
+
+
+
+
+9. Autres données de sécurité personnalisées
+
+Pour assurer la sécurisation des Ordres de paiement par Carte donnés à distance (Internet par exemple) par le
+Porteur de la Carte, il pourra être demandé à ce dernier de communiquer, outre les données habituelles liées à
+l’utilisation à distance de la Carte (numéro, date de validité et cryptogramme visuel figurant au dos de la Carte),
+toute autre donnée (par exemple un mot de passe ou un code qui est alors différent de celui visé à l’article 8)
+permettant une authentification forte de l’Ordre de paiement, qui peut, le cas échéant, être communiquée par
+Treezor. Les données de sécurité personnalisées liées à l’utilisation à distance acceptées par Treezor sont dispo-
+nibles sur le Site. Le Porteur de la Carte reconnaît avoir été informé par Treezor que, pour tout Ordre de paiement
+par Carte sécurisé donné à distance depuis l’étranger, l’envoi par Treezor de la donnée de sécurisation visée
+ci-dessus peut entraîner le paiement par le Porteur de la Carte de frais supplémentaires à tout transporteur de
+ladite donnée, notamment à son opérateur de téléphonie mobile. Ces frais resteront à la charge du Titulaire, ce
+que ce dernier accepte d’ores et déjà.
+
+
+
+
+10. Forme du consentement et irrévocabilité
+
+Le Porteur de la Carte et Treezor conviennent que le Porteur donne son consentement pour réaliser une Opé-
+ration de paiement avant ou après la détermination de son montant :
+
+    par la frappe de son code confidentiel sur le clavier d’un Equipement Electronique, en vérifiant la présence
+    de l’une des marques de Réseau de cartes de paiement apposées sur la Carte,
+    par l’introduction de la Carte dans un Equipement Electronique dépourvu de clavier destiné à la frappe du
+    code, confidentiel en vérifiant la présence de l’une des marques de Réseau de cartes de paiement apposées
+    sur la Carte
+    par la communication et/ou confirmation des données de sécurité personnalisées liées à l’utilisation à dis-
+    tance de la Carte,
+    par la confirmation des données de l’ordre de paiement communiquées via un portefeuille numérique inter-
+    bancaire agréé.
+
+
+Le Porteur et Treezor conviennent que le Porteur peut utiliser la Carte pour une série d’Opérations de paiement
+par Cartes, ci-après appelés «paiements récurrents et/ou échelonnés», auprès des Accepteurs pour des achats de
+biens et/ou de services. Le Porteur donne son consentement à la série d’Opérations de paiement par Carte par
+la communication et/ou confirmation des données liées à l’utilisation à distance de la Carte lors de la première
+opération, le cas échéant via un portefeuille numérique interbancaire agréé. Le Porteur peut retirer pour l’avenir
+son consentement à l’exécution d’une Opération ou série d’Opérations au plus tard à la fin du Jour ouvré précé-
+dant le jour convenu pour son exécution. L’Opération de paiement par Carte est autorisée si le Porteur a donné
+son consentement sous l’une des formes définies ci-dessus. Dès ce moment, l’Ordre de paiement est irrévocable.
+Toutefois, le Porteur ou le Titulaire peut faire opposition au paiement en cas de procédure de redressement ou de
+liquidation judiciaires de l’Accepteur.
+11. Modalités d’utilisation de la carte pour des retraits d’espèces
+dans les DAB affichant l’une des marques apposées sur la carte
+
+Les retraits d’espèces aux DAB sont possibles dans les limites des disponibilités du DAB. Les montants enre-
+gistrés de ces retraits ainsi que les commissions éventuelles sont immédiatement débités du Compte-carte du
+Titulaire sans aucune obligation d’indiquer le numéro ou le nom du Porteur de la Carte utilisée et emporte débit
+du Compte de paiement.
+
+
+Le Porteur de la Carte doit, préalablement à chaque retrait et sous sa responsabilité, s’assurer de l’existence d’un
+solde suffisant et disponible sur le Compte-carte sur lequel fonctionne la Carte et le cas échéant sur le Compte
+de paiement auquel elle est associée. Le Titulaire s’engage à le maintenir jusqu’au débit correspondant.
+
+
+Les modalités de change en cas d’utilisation de la Carte pour un retrait d’espèces en Devise sont régies à l’article
+13 des présentes.
+
+
+
+
+12. Modalités d’utilisation de la carte pour le règlement d’achats de
+biens et de prestations de services
+
+La Carte est un instrument de paiement qui ne doit être utilisé que pour régler des achats de biens réellement
+délivrés et des prestations de services réellement rendus. Les paiements par Carte sont effectués selon les
+conditions et procédures en vigueur chez les Accepteurs. Elles comportent en principe le contrôle du code confi-
+dentiel et, sous certaines conditions définies par les Réseaux de cartes de paiement, une demande d’autorisation.
+Lorsque l’Accepteur est dans un pays de l’Espace Economique Européen (les Etats membres de l’Union euro-
+péenne, l’Islande, la Norvège et le Liechtenstein), il a la possibilité d’installer un mécanisme de sélection priori-
+taire sur l’Equipement Electronique. Si le Porteur n’est pas d’accord avec ce choix, il peut demander à l’Accepteur
+l’utilisation d’une autre marque ou d’une autre application de paiement qui est affichée comme «acceptée» par
+l’Accepteur.
+
+
+Pour les Ordres de paiement par Carte donnés à distance, le Porteur peut être tenu de respecter une procédure
+de sécurisation des dits Ordres de paiement telle que visée à l’article 9.
+
+
+Les règlements présentés à l’encaissement par l’Accepteur impliquent un débit du Compte-carte emportant débit
+du Compte de paiement sur lequel fonctionne la Carte selon les modalités fixées aux conditions particulières des
+présentes CGU et du Contrat-cadre. Même s’il est prévu un différé de paiement, Treezor a la faculté de débiter im-
+médiatement le Compte-carte sur lequel fonctionne la Carte du montant des Opérations de paiement effectuées
+à l’aide de ladite Carte en cas de décès ou d’incapacité juridique du Porteur, d’incidents de fonctionnement audit
+Compte (procédure d’exécution), de clôture du Compte de paiement ou de retrait de la Carte par Treezor, décision
+qui serait notifiée au Porteur et au Titulaire par simple lettre. Les contestations concernant ces Opérations sont
+traitées dans les conditions prévues à l’article 19.
+
+
+Le Titulaire doit s’assurer que le jour du débit des règlements, le Compte-carte sur lequel fonctionne la Carte
+ou le Compte de paiement auquel elle est associée, présente un solde suffisant et disponible qui sera transféré
+à l’Accepteur.
+
+
+Le montant détaillé des sommes passées au débit du Compte-carte susvisé figure, sauf exception, sur un relevé
+des Opérations envoyé après chaque Opération par l’intermédiaire du Partenaire et emporte débit du Compte de
+paiement associé.
+Treezor reste étranger à tout différend commercial, c’est à dire autre que relatif à l’Ordre de paiement, pouvant
+survenir entre le Porteur et un Accepteur, ou entre le Porteur et le Titulaire. L’existence d’un tel différend ne peut
+en aucun cas justifier le refus du Porteur de la Carte ou du Titulaire d’honorer les règlements par Carte.
+Une Opération de paiement par Carte ne peut être éventuellement remboursée par un Accepteur que s’il y a pré-
+alablement eu une opération débitée d’un montant supérieur ou égal. Ce remboursement doit être effectué avec
+la même Carte que celle utilisée pour l’opération initiale.
+
+
+Une Opération de paiement peut être effectuée afin d’obtenir du «quasi-cash» ( jetons de casino, achat de de-
+vises…) dans les lieux habilités pour ce faire.
+
+
+Dans certains cas, le marchand peut demander à ce que le Titulaire de la Carte dispose d’un solde disponible
+supérieur à la valeur de l’Opération de paiement qu’il souhaite faire. Seule la valeur réelle et finale de l’Opéra-
+tion de paiement sera effectivement débitée sur le Compte-carte et le cas échéant, le Compte de paiement. Les
+Accepteurs prennent des garanties et doivent bloquer des fonds qui ne seront pas forcément débités de la Carte.
+Il peut s’agir par exemple :
+
+
+    hôtels, loueur de voitures, et
+    sites internet – certains sites des Accepteurs procèdent à une demande d’autorisation sur la Carte pour s’as-
+    surer de la disponibilité des fonds. Cette autorisation a un impact temporaire sur le solde disponible sur le le
+    Compte-carte et le cas échéant sur le Compte de paiement. De nombreux marchands ne débitent la Carte que
+    lors de l’expédition des marchandises, le Titulaire doit alors s’assurer de disposer en permanence des fonds
+    suffisants pour couvrir ces achats.
+
+
+La Carte ne doit pas être utilisée dans des situations où il n’est pas possible d’obtenir une demande d’autorisation
+en ligne qui permettrait de connaître le solde disponible sur la Carte.
+
+
+La Carte peut être utilisée aux pompes à carburant en libre-service en France, pour autant que le solde disponible
+du Compte-carte et le cas échéant du Compte de paiement soit supérieur au montant de la garantie nécessaire
+pour autoriser l’achat. La carte peut être utilisée pour payer à la caisse.
+
+
+Si, pour une raison quelconque, une Opération de paiement n’ayant pas fait l’objet d’une autorisation systéma-
+tique venait à rendre le solde du Compte de paiement débiteur, le montant du débit sera inscrit sur le relevé
+du Titulaire sur une ligne spécifique « dette exigible ». Le Titulaire s’engage à créditer le Compte de paiement
+concerné afin de permettre à Treezor de débiter ce Compte à hauteur de sa dette exigible. Le titulaire sera notifié
+et recevra une facture à payer immédiatement. Si le Titulaire ne paie pas immédiatement ce montant après avoir
+reçu la facture, l’émetteur se réserve le droit de prendre toutes les mesures nécessaires, y compris des mesures
+légales, pour recouvrer les montants dus.
+
+
+Les modalités de change en cas d’utilisation de la Carte pour régler l’achat de biens et de services en Devise sont
+régies à l’article 13 des présentes.
+
+
+
+
+13. Opérations en devises et change
+
+Le Porteur a la possibilité d’effectuer des retraits ou des opérations de paiement par Carte en Devise. En effet, la
+Carte est reconnue par le Réseau comme une carte domestique en Devise locale, sous réserve qu’une provision
+suffisante soit disponible sur le Compte-carte correspondant libellé dans ladite Devise.
+
+
+En cas de provision insuffisante sur le Compte-carte, si le montant de l’Opération de paiement par Carte est
+disponible sur le Compte de paiement, l’Opération sera traitée comme une Opération de paiement par carte à
+l’international, dans les conditions décrites ci-dessous. Lorsque le Porteur utilise sa Carte pour réaliser un retrait
+d’espèces ou régler des biens ou services dans une devise non proposée par L’établissement ou que le Compte-
+carte correspondant ne dispose pas d’une provision suffisante au moment de la transmission de l’Ordre de paie-
+ment, l’Opération de paiement est exécutée suivant les conditions ci-après à partir de la provision disponible en
+euro sur le Compte de paiement. Le taux de change éventuellement applicable est celui en vigueur à la date de
+traitement de l’Opération de paiement par le Réseau de cartes de paiement concerné. La conversion en devise
+est effectuée par le centre du Réseau de cartes de paiement concerné le jour du traitement de l’Opération de
+paiement à ce centre et aux conditions de change dudit Réseau de cartes de paiement.
+
+
+Le relevé d’Opération de paiement par Carte comporte les indications suivantes : montant de l’opération de paie-
+ment en devise d’origine, montant de l’opération de paiement convertie en euro, montant des commissions, taux
+de change appliqué. Le relevé de Compte de paiement indique le solde du compte de paiement.
+
+
+
+
+14. Réceptions et exécution de l’ordre de paiement
+
+Par convention, Treezor informe le Porteur que l’Ordre de paiement par Carte est reçu par Treezor au moment où
+il lui est communiqué par le Prestataire de services de paiement de l’Accepteur ou par le gestionnaire du DAB à
+travers le système de compensation ou de règlement dudit ordre de paiement. Lorsque l’Ordre de paiement par
+Carte est exécuté au sein de l’Espace Economique Européen Treezor dispose, à compter de ce moment de récep-
+tion, d’un délai d’un (1) Jour ouvré pour transmettre les fonds au prestataire de services de paiement de l’Accep-
+teur. En ce qui concerne les retraits, Treezor informe le Porteur que l’ordre de retrait est exécuté immédiatement
+par la mise à disposition des espèces entre les mains du Porteur.
+
+
+
+
+15. Responsabilité de Treezor
+
+Lorsque le Porteur nie avoir donné son consentement pour réaliser une Opération de paiement par Carte, il ap-
+partient à Treezor d’apporter la preuve que l’Opération a été authentifiée, dûment enregistrée et comptabilisée
+conformément à l’état de l’art (en l’état des connaissances scientifiques et techniques existantes), et qu’elle n’a
+pas été affectée par une déficience technique. Cette preuve de l’utilisation de la Carte et des données de sécurité
+personnalisé peut être apportée par tous moyens, notamment par les enregistrements des Points d’acceptation
+ou leur reproduction sur un support informatique. Treezor peut utiliser ces enregistrements comme justification
+de leur imputation au Compte-carte sur lequel fonctionne la Carte. Treezor est responsable des pertes directes
+encourues par le Titulaire et le Porteur dues à une déficience technique du Réseau sur lequel Treezor à un contrôle
+direct. Toutefois, Treezor n’est pas tenue pour responsable d’une perte due à une déficience technique du Réseau
+si celle-ci est signalée au Porteur par un message sur le Point d’acceptation ou d’une autre manière visible.
+
+
+
+
+16. Responsabilité des parties
+
+Le Porteur doit prendre toute mesure pour conserver sa Carte et préserver les données de sécurité personnali-
+sées qui lui sont attachées, notamment son code confidentiel. Il doit l’utiliser conformément aux finalités spéci-
+fiées à l’article 1. Le Titulaire assume les conséquences de l’utilisation de la Carte tant qu’il n’a pas été fait une
+demande d’opposition dans les conditions prévues dans le Contrat-cadre. Les Opérations de paiement par Carte
+consécutives à la perte ou au vol de la Carte sont à la charge du Titulaire dès le premier euro et sans limitation
+de montant. Les Opérations de paiement par Carte non autorisées du fait de la contrefaçon de la Carte ou de
+l’utilisation non autorisée des données liées à son utilisation sont à la charge de Treezor. Les Opérations non au-
+torisées effectuées après la demande d’opposition sont à la charge de Treezor, à l’exception de celles effectuées
+par le Porteur.
+
+
+
+
+17. Durée et résiliation
+
+Les CGU sont conclues pour une durée indéterminée. Elles peuvent être résiliées à tout moment par courrier
+recommandé avec demande d’avis de réception par le Titulaire, le Porteur ou par Treezor. La résiliation par le
+Titulaire ou par le Porteur prend effet trente (30) jours après la date d’envoi de sa notification à Treezor. La rési-
+liation par Treezor prend effet deux (2) mois après la date d’envoi de sa notification au Titulaire ou au Porteur. En
+cas de clôture du Compte de paiement du Titulaire, les CGU seront automatiquement résiliées sans préavis. Le
+Titulaire s’engage à restituer la Carte à la date d’effet de la résiliation. Il s’engage à respecter et à faire respecter
+par le Porteur l’ensemble des obligations contractuelles mises à leur charge dans le cadre des CGU jusqu’à la
+date précitée. À compter de la date d’effet de la résiliation, le Porteur n’a plus le droit de l’utiliser et Treezor peut
+prendre toutes les mesures utiles pour ce faire.
+
+
+
+
+18. Durée de validité de la carte - renouvellement - retrait et
+restitution de la carte
+
+La Carte comporte une durée de validité dont l’échéance est inscrite sur la Carte elle-même. La durée limitée de
+la validité de la Carte répond notamment à des nécessités techniques et sécuritaires, et n’a pas de conséquence
+sur la durée indéterminée des CGU. À la date d’échéance, elle fait l’objet d’un renouvellement automatique du
+support sauf si les CGU ont été résiliées dans les conditions prévues aux présentes. Outre les cas de blocage
+résultant de la gestion du Compte de paiement et des Comptes-carte sur lequel fonctionne la Carte, Treezor peut
+bloquer la Carte pour des raisons de sécurité ou de présomption d‘Opération non autorisée ou frauduleuse, ou en
+cas de risque sensiblement accru ou avéré que le Titulaire soit dans l’incapacité de s’acquitter de son obligation
+de paiement. Cette décision de blocage est motivée et notifiée dans tous les cas au Porteur. Dans ces cas, Tree-
+zor peut retirer ou faire retirer la Carte par un Accepteur ou par un établissement dûment habilité à fournir des
+services de paiement. La clôture du Compte de paiement sur lequel fonctionne une Carte entraîne la clôture des
+Comptes-cartes associés et l’obligation de restituer la ou les Cartes associées. L’arrêté définitif du Compte de
+paiement ne pourra intervenir au plus tôt qu’un (1) mois après restitution de la (des) Carte(s).
+
+
+
+
+19. Contestation d’opérations
+
+Le Titulaire a la possibilité de contester une opération, en présentant le ticket émis par l’Equipement Electronique
+ou un justificatif de l’Ordre de paiement par Carte, et cela le plus rapidement possible et dans un délai maximum
+d’un (1) mois à compter de la date du débit au Compte-Carte sur lequel fonctionne la Carte de l’Ordre de paie-
+ment contesté.
+
+
+Les contestations qui portent sur le prix des biens ou services achetés ne sont pas recevables auprès de Treezor.
+Seules celles qui portent sur l’absence ou la mauvaise exécution de l’Ordre de paiement donné par le Porteur à
+Treezor sont visées par le présent article.
+
+
+Par dérogation, le Titulaire a droit au remboursement d’une Opération de paiement autorisée si l’autorisation
+donnée n’indiquait pas le montant exact de l’Opération de paiement et si le montant de ladite Opération dé-
+passe le montant auquel le Porteur ou le Titulaire pouvait raisonnablement s’attendre. Dans ce cas, Treezor
+peut demander au Titulaire de fournir tous les éléments relatifs au remboursement demandé. La demande de
+remboursement doit être présentée avant l’expiration d’une période de huit (8) semaines courant à compter de
+la date du débit au Compte-Carte sur lequel fonctionne la Carte de l’Ordre de paiement objet de la demande de
+remboursement.
+
+
+Treezor dispose d’un délai de dix (10) Jours ouvré à compter de la réception de la demande de rembourse-
+ment pour effectuer le remboursement ou pour justifier son refus d’y procéder. Treezor, le Titulaire et le Porteur
+conviennent d’apporter les meilleurs soins à leur information réciproque sur les conditions d’exécution de l’Opé-
+ration de paiement. Le cas échéant, et notamment en cas de fraude ou de suspicion de fraude commise par un
+tiers identifié ou non, Treezor peut demander un récépissé ou une copie d’un dépôt de plainte.
+
+
+Le Titulaire peut élever une contestation auprès de Treezor lorsque, lors d’un retrait d’espèces, le Porteur de la
+Carte n’a pas reçu l’intégralité de la somme demandée. La contestation doit être présentée avant l’expiration
+d’une période de huit (8) semaines courant à compter du débit de l’Opération de paiement. Le montant de la
+restitution des fonds est alors égal à la somme non reçue. Il appartient au Titulaire de prouver l’absence de ré-
+ception des fonds.
+
+
+
+
+20. Remboursement des opérations non autorisées ou mal exécutées
+
+Le Titulaire est remboursé :
+
+    du montant des débits contestés de bonne foi par lui dans le cas d’utilisation frauduleuse ou de détourne-
+    ment de la Carte ou des données qui y sont liées, pour des Opérations survenues avant la demande d’oppo-
+    sition conformément aux présentes,
+    du montant de tous les débits contestés de bonne foi par lui pour des opérations survenues après la demande
+    d’opposition conformément aux présentes, de telle manière que le Compte-carte et le cas échéant le Compte
+    de paiement débité est rétabli dans l’état où il se serait trouvé si le débit des montants contestés n’avait pas
+    eu lieu,
+    du montant de tous les débits correspondant à des opérations mal exécutées.
+
+
+
+
+21. Garantie
+
+Treezor s’engage à tout moment à échanger la Carte déclarée défectueuse. Le produit défectueux doit être retour-
+né à Treezor en l’état par courrier recommandé avec accusé de réception (ces frais d’expédition seront remboursés
+au Titulaire sur sa réserve de fonds si le produit est avéré défectueux après vérification par ses services). La Carte
+déclarée défectueuse à tort sera restituée au Porteur entraînant à la charge du Titulaire des frais de gestion qui
+seront prélevés sur sa réserve de fonds. En tout état de cause, le Titulaire bénéficie des garanties légales de
+conformité et des vices cachés, conformément aux articles L. 211-4 et suivants du Code de la consommation
+d’une part, et de l’article 1641 du Code civil, d’autre part. La garantie ne couvre pas :
+
+
+    L’utilisation anormale ou non-conforme de la Carte par rapport à sa destination et à la documentation d’uti-
+    lisation et au présent Contrat ;
+    Les défauts et leurs conséquences liés à une utilisation non-conforme ;
+    Les défauts et leurs conséquences liés à toute cause extérieure ;
+    La négligence dans la conservation de la Carte (exposition prolongée au soleil, exposition à l’eau ou à une
+    forte humidité, contacts répétés avec des objets métalliques tels des clefs, etc.).
+
+
+
+
+22. Sanctions
+
+Toute fausse déclaration est passible des sanctions prévues par la loi. Toute fausse déclaration ou usage abusif
+de la Carte peut également entraîner la résiliation du présent contrat. Tous frais et dépenses réels engagés pour
+le recouvrement forcé des Opérations sont solidairement à la charge du Porteur et du Titulaire rte. Le montant
+des Opérations de paiement par Carte qui n’aura pu être débité au Compte-carte et le cas échéant sur le Compte
+de paiement sur lequel fonctionne la Carte sera majoré d’un intérêt au taux légal à partir de la date de valeur et
+sans mise en demeure préalable.
+   Conditions générales
+d’utilisation de l’application
+    mobile Tiime Invoice
+           Mise à jour le 08/11/2022
+
+
+
+
+                  SAS Tiime Software
+                15 rue Auber, 75009 Paris
+                      www.tiime.fr
+           S.A.S. au capital de 1 000 000 euros
+             RCS Paris : 823 811 278 00030
+       TVA intracommunautaire : FR 43 823 811 278
+Article 1 : Objet
+
+Les présentes conditions générales d’utilisation ont pour objet de déterminer les règles d’utilisation de l’applica-
+tion mobile et web « Tiime Accounts » (ci-après dénommée l’« Application ») développée et éditée par la société
+Tiime Software.
+
+
+En installant l’Application sur son terminal ou en y accédant à partir du web, l’Utilisateur pourra l’utiliser après
+avoir souscrit à l’utilisation de celle-ci et accepté expressément, sans restriction ni réserve, l’intégralité des pré-
+sentes conditions générales d’utilisation, qu’il reconnaît avoir lues et comprises.
+
+
+En cas de non-acceptation des conditions générales d’utilisation stipulées dans le présent contrat, l’Utilisateur se
+doit de ne pas accéder à l’Application.
+
+
+
+
+Article 2 : Mentions légales
+
+L’application Tiime Accounts est développée et éditée par la Société Tiime Software, société par actions simpli-
+fiée, au capital de 1 000 000 €, immatriculée au RCS de Paris sous le numéro 823 811 278, et dont le siège social
+est situé 15, rue Auber – 75009 Paris.
+
+
+La société Tiime Software est enregistrée sous le numéro 77464 par l’Autorité de Contrôle Prudentiel et de Ré-
+solution (ACPR) comme agent de Budget Insight, établissement de paiement agréé, l’Application utilisant les
+services de ce dernier (cf l’article « Accès à l’application »).
+
+
+Le Directeur de la publication est Monsieur Maxime DIGUE.
+
+
+Tiime Software peut être contactée :
+
+    aux numéros de téléphone suivants :
+         pour les experts-comptables : 01 86 65 10 43
+         pour les utilisateurs clients des experts-comptables : 01 53 05 40 60
+    à l’adresse mail aide@tiime.fr
+
+
+L’hébergeur de l’Application est Heroku, dont tous les serveurs utilisés par Tiime Software sont basés en Union
+Européenne. L’adresse de Heroku en France est Salesforce.com France SAS, 3 Avenue Octave Gréard 75007 Paris
+et joignable au +33 1 72 10 94 00.
+
+
+
+
+Article 3 : Définitions
+
+La présente clause a pour objet de définir les différents termes essentiels du contrat, ces termes ayant valeur
+contractuelle :
+
+
+    Application : désigne l’application logicielle Tiime Accounts éditée et fournie par la société Tiime Software,
+    disponible dans l’App Store d’Apple et le Google Play Store de Google pour être téléchargée par l’Utilisa-
+    teur sur son terminal Apple iOS et Android. L’Application comprend également l’accès à la version web, les
+    Contenus, les logiciels, les programmes, les outils (de programmation, de navigation, …), les bases de don-
+    nées, les systèmes d’exploitation, la documentation et tous autres éléments et services qui la compose, les
+    mises à jour et les nouvelles versions qui peuvent être apportées à l’Application.
+
+
+    Contenu : désigne sans que cette liste soit limitative, la structure de l’Application, le contenu éditorial, les
+    données, textes, images, photographies, chartes graphiques, marques, logos, sigles, dénominations sociales,
+    ainsi que tout autre contenu présent au sein de l’Application et/ou tout autre élément composant l’Applica-
+    tion.
+
+
+    Services : désignent les différentes fonctionnalités et services proposés par l’Application.
+
+
+    Utilisateur : désigne une personne physique ayant téléchargé l’Application.
+
+
+    Identifiant et mot de passe : c’est l’ensemble des informations nécessaires à l’identification d’un Utilisateur
+    sur l’application. Le mot de passe est une information confidentielle, dont l’Utilisateur doit garder le secret,
+    lui permettant, utilisé conjointement avec son Identifiant, de prouver son identité.
+
+
+
+
+Article 4 : Accès à l’Application
+
+
+L’Application Tiime Invoice a pour objet la facturation et l’élaboration de devis. Elle est disponible en version web
+et en version mobile.
+
+
+L’Application permet notamment de :
+
+    Créer et éditer une base de clients, des factures, des avoirs, des devis
+    Envoyer des factures ou devis
+    Télécharger des factures, devis et avoirs au format PDF
+    Personnaliser ses factures et devis
+    Modifier le taux de TVA
+    Connecter son compte bancaire professionnel
+    Faire correspondre les factures encaissées aux lignes bancaires
+
+
+Cette liste de fonctionnalités est non exhaustive et peut être modifiée à tout moment par la société Tiime Sof-
+tware qui se réserve le droit de modifier, d’améliorer, ou de supprimer, à sa guise, lesdites fonctionnalités, sans
+que sa responsabilité ne puisse être engagée à ce titre.
+
+
+Pour utiliser Tiime Invoice, l’Utilisateur doit bénéficier d’une connexion internet.
+L’Utilisateur s’assurera de la compatibilité de son terminal avec l’Application et se chargera d’en protéger le
+contenu (au moyen d’un antivirus par exemple).
+
+
+L’Utilisateur doit en outre procéder à la création d’un compte sur l’Application. Pour cela une adresse mail valide
+et un mot de passe devront être renseignés. Il devra ensuite indiquer le nom de sa société ou le numéro SIREN
+à 9 chiffres. Ces éléments feront l’objet d’une vérification par la société Tiime Software en vue de la création du
+compte. Si les données communiquées par l’Utilisateur sont erronées, la société Tiime Software ne pourra en être
+tenue responsable.
+
+
+À cet égard, l’Utilisateur s’engage à fournir des informations sincères et véritables. La responsabilité civile et
+pénale de l’Utilisateur pourra être engagée en cas de communication de fausses informations ou d’informations
+inexactes.
+Une fois le compte créé, les informations de connexion relatives à l’Utilisateur seront valables pour toutes les
+applications mobiles proposées par la société Tiime Software. L’Utilisateur pourra alors se connecter avec ses
+mêmes identifiants aux autres applications développées par la société Tiime Software. De plus, les données de
+l’Utilisateur présentes dans l’une des applications seront automatiquement présentes dans les autres applica-
+tions.
+
+
+
+
+Article 5 : Partenaires
+
+L’Application utilise notamment les services des prestataires suivants :
+
+
+    Budget Insight : établissement de paiement immatriculé auprès de l’Autorité de contrôle prudentiel et de
+    résolution sous le numéro 16948 et proposant un service d’agrégation bancaire (qui permet à ses utilisateurs
+    d’agréger différents comptes de paiement et autres actifs et de visualiser leurs données bancaires). Afin
+    d’utiliser l’Application Tiime Invoice, l’Utilisateur accepte sans restriction ni réserve les conditions générales
+    d’utilisation de ce prestataire. À défaut d’acceptation de ces conditions générales d’utilisation par l’Utilisa-
+    teur, ce dernier devra renoncer à l’utilisation de l’Application.
+
+
+    Google : qui est utilisé pour l’hébergement des fichiers
+
+
+    Heroku : qui est utilisé pour l’hébergement des données. Le siège social est situé au 415 Mission Street, Suite
+    300, San Francisco, CA, 94105, ,tel : +33 1-800-667-6389
+
+
+
+
+Article 6 : Fonctionnalités de l’Application Tiime Invoice
+
+L’Application Tiime Invoice se décline sous 5 onglets : Accueil, Clients, Factures, Devis et Plus.
+
+
+
+1 - Tableau de bord / Accueil (application mobile)
+
+Le tableau de bord permet à l’Utilisateur de visualiser l’ensemble des fonctionnalités de l’Application.
+
+
+Sur cette page d’accueil, l’Utilisateur pourra :
+
+    Saisir, ajouter un ou plusieurs comptes bancaires
+    Visualiser ses transactions bancaires
+    Visualiser certains indicateurs
+    Avoir accès aux onglets et fonctionnalités de l’Application
+
+
+
+  Ajouter un compte bancaire
+
+
+Sur l’application mobile, l’Utilisateur peut faire le choix d’ajouter un compte bancaire, il doit :
+
+
+    Saisir le nom de sa banque
+    Saisir ses identifiants de connexion bancaire. Attention, une authentification à deux facteurs peut être de-
+    mandée selon la banque de lUtilisateur.
+    La signature de l’Utilisateur autorise Tiime Software à récupérer les relevés bancaires de l’Utilisateur via
+    son abonnement au service de télétransmission de la banque de l’Utilisateur et via son partenaire Budget
+    Insight, établissement de paiement immatriculé auprès de l’Autorité de contrôle prudentiel et de résolution
+    sous le numéro 16948 et proposant un service d’agrégation bancaire (qui permet à ses utilisateurs d’agréger
+    différents comptes de paiement et autres actifs et de visualiser leurs données bancaires)
+
+
+Le service de signature électronique n’est pas considéré comme une signature électronique qualifiée ou de niveau
+avancé au sens du règlement eIDAS (règlement (UE) n° 910/2014). L’identité des signataires et l’authenticité des
+signatures ne sont pas vérifiées.
+
+
+Cette fonctionnalité permet à l’Utilisateur de visualiser directement sur la page d’accueil l’ensemble des comptes
+bancaires qu’il a connectés ainsi que le solde de ces derniers.
+
+
+
+
+2 - Clients
+
+Dans l’onglet « Clients », l’Utilisateur peut voir toute la liste de ses clients, le total facturé par client, le total en-
+caissé, l’encours, le statut, le détail d’un compte client et faire une recherche par nom de client.
+
+
+Pour pouvoir établir un devis ou une facture, l’Utilisateur doit d’abord créer une ou plusieurs fiches clients dans
+l’onglet « Clients ». Il peut saisir toutes les informations dont il dispose. Pour finaliser sa démarche, il doit cliquer
+sur « créer le client ». L’Utilisateur peut également importer une liste de clients.
+
+
+Au sein de son compte utilisateur, l’Utilisateur retrouve :
+
+    Les informations et coordonnées du client créé
+    Les factures et transactions liées à ce compte client
+    Le solde du compte client
+
+
+
+
+3 - Factures
+
+Il est rappelé à l’Utilisateur que, conformément à l’article L441-3 du Code de commerce, toute prestation de ser-
+vice ou de vente de marchandise entre professionnels doit obligatoirement faire l’objet d’une facturation, et que
+les factures doivent comporter certaines mentions.
+
+
+Lors de sa première connexion, l’Utilisateur a accès un écran d’accueil pour chaque onglet, lui récapitulant tout
+ce qu’il trouvera sur son modèle de facture standard.
+
+
+Il est aussi informé qu’il peut personnaliser ses factures directement dans ses paramètres de compte.
+
+
+Il est rappelé à l’Utilisateur que les factures éditées par défaut sans modifications respectent les règles législa-
+tives et réglementaires en vigueur relatives à la facturation.
+
+
+
+  Créer une facture
+
+
+L’Utilisateur peut créer une facture en un clic grâce au bouton « nouvelle facture ». Il peut également cliquer à tout
+moment sur « créer une facture » dans son espace factures.
+L’Utilisateur a le choix entre établir une facture ou une facture d’acompte.
+
+
+Au sein de sa facture, plusieurs informations pourront être personnalisées et notamment :
+
+    Les informations relatives à sa société
+    Les informations relatives au client facturé
+    L’intitulé de la facture
+    La date d’émission
+    La date de règlement
+    La désignation du produit ou de la prestation facturé
+    Le taux de TVA
+    Le motif d’exonération de TVA (le cas échéant )
+    Le montant du produit ou de la prestation HT
+    Le montant des remises par ligne
+    Le montant de la remise globale
+    Les mentions légales
+    Les délais de paiement et pénalités
+
+
+Lorsque l’Utilisateur crée une facture, celle-ci est automatiquement enregistrée en tant que brouillon. Pour créer
+la facture définitive, l’Utilisateur devra, à la fin de sa saisie, cliquer sur « créer la facture ».
+
+
+Une fois la facture créée, l’Utilisateur a la possibilité notamment de :
+
+    Gérer la répétition de la facture dans le temps
+    Relancer son client si la facture reste impayée
+    Télécharger la facture en PDF
+    Envoyer la facture depuis Tiime
+    Créer un avoir depuis la facture
+    Dupliquer la facture
+
+
+L’Utilisateur peut supprimer un brouillon. L’annulation d’une facture engendre un avoir intégral de la facture
+annulée.
+
+
+
+  Tableau de bord des factures
+
+
+Sur son tableau de bord de factures, l’Utilisateur retrouvera les informations suivantes :
+
+    Date d’émission de la facture
+    Numéro de la facture
+    Nom du client
+    Intitulé de la facture
+    Montant HT
+    Montant TTC
+    Statut de la facture
+
+
+L’Utilisateur peut :
+
+    Faire une recherche dans ses factures
+    Faire une nouvelle facture
+    Voir une facture existante
+
+
+Lorsque l’Utilisateur ouvre une facture existante, il peut transformer celle-ci en avoir en cliquant sur « créer un
+avoir ».
+4 - Devis
+
+
+  Créer un devis
+
+
+Les étapes de création d’un devis sont les mêmes que pour une facture. L’Utilisateur peut, une fois un devis créé,
+convertir ce dernier en facture ou en acompte. Pour cela, il doit se rendre sur le devis qu’il a créé et cliquer sur le
+bouton « transformer en facture » ou « créer un acompte ». Le devis est alors transformé en facture ou en acompte,
+qui apparaissent alors dans le tableau de bord des factures.
+
+
+
+  Téléchargement ou envoi par mail des factures / devis
+
+
+L’Utilisateur peut télécharger ou envoyer sa facture ou devis directement depuis la page de visualisation- de la
+facture ou de devis : « télécharger le PDF » ou « envoyer la facture/devis ».
+
+
+En cliquant sur « envoyer la facture/devis », l’Utilisateur peut personnaliser son mail. Le message d’envoi ainsi que
+l’objet sont pré remplis. Ces champs peuvent se modifier soit directement dans le mail de façon ponctuelle, soit
+directement dans les paramètres de l’Application. La facture ou le devis sont automatiquement rattachés au mail.
+
+
+Lorsque le mail est envoyé via la version web et mobile de l’Application, le client de l’Utilisateur reçoit un mail
+provenant de l’adresse apps@tiime.fr.
+
+
+Aucune qualité de service (QoS) n’est garantie par la société Tiime Software quant au bon acheminement des
+mails. Toutefois, elle s’efforcera de mettre en œuvre tous les moyens à sa disposition permettant d’assurer à l’Uti-
+lisateur la meilleure utilisation possible. Les protocoles d’acheminement peuvent être programmés par l’Utilisa-
+teur sur son terminal. Il est à noter que les politiques anti-spam peuvent nuire au bon acheminement des mails.
+
+
+
+
+5 – Onglet « Plus »
+
+L’onglet « plus » permet à l’Utilisateur de gérer son compte.
+
+
+Il y trouvera :
+
+    l’ensemble de ses comptes bancaires connectés à l’Application ;
+    l’accès au paramètres de facturation
+    l’export de ses données
+    un lien direct de contact vers le support (Intercom) ;
+    l’aide en ligne qui renvoie vers la FAQ Tiime Invoice ;
+    les informations personnelles de contact qu’il a rempli au cours de la création de son compte ;
+    les modalités de modification de son mot de passe
+    la déconnexion de son compte.
+
+
+
+  Paramètres de facturation
+
+
+L’accès à “Paramètres de facturation” permet à l’Utilisateur de modifier les éléments suivants :
+
+    Le type de facture par défaut : Facture simple, facture avec quantité
+    Le logo
+    La couleur des factures
+    Les coordonnées de la société de l’Utilisateur
+    Les informations de bas de page
+    Le taux de TVA par défaut
+    Le texte par défaut présent dans les mails
+    Les mentions légales
+    Les conditions de paiements
+    La période de validité des devis
+    Il est rappelé à l’Utilisateur que les factures éditées par défaut sans modifications respectent les règles lé-
+    gislatives et réglementaires en vigueur relatives à la facturation.
+
+
+La société Tiime Software ne saurait être tenue responsable de tous dommages directs ou indirects causés par
+la modification desdites factures.
+
+
+
+ Déconnexion et changement de mot de passe
+
+
+Pour se déconnecter de son espace Invoice, l’Utilisateur doit cliquer sur l’onglet plus, puis sur « déconnexion ».
+
+
+Pour changer de mot de passe, l’Utilisateur doit cliquer sur l’onglet “Plus” puis sur « sécurité et confidentialité »
+puis sur « changer de mot de passe ». L’Utilisateur reçoit alors par mail un lien qui lui permet de changer de mot
+de passe.
+
+
+Etant donné que les informations de connexion relatives à l’Utilisateur sont valables pour toutes les applications
+mobiles proposées par la société Tiime Software, l’Utilisateur comprend que la modification du mot de passe vaut
+pour toutes les applications Tiime.
+
+
+
+
+Article 7 : Conditions financières
+
+L’Application est proposée gratuitement aux Utilisateurs. Toutefois, les coûts d’abonnement auprès de l’opéra-
+teur de téléphonie mobile, les coûts de connexion et d’accès au réseau Internet, le surcoût éventuel facturé pour
+le chargement des données, etc, sont à la charge des Utilisateurs.
+
+
+
+
+Article 8 : Propriété intellectuelle et Licence d’utilisation
+
+La société Tiime Software est le propriétaire exclusif de tous logos, marques, signes et droits de propriété intel-
+lectuelle, logiciels, relatifs à l’Application et à ses fonctionnalités, sous réserve des droits des sociétés dont la
+société Tiime Software exploite la licence.
+
+
+La société Tiime Software concède par les présentes, à l’Utilisateur, un droit personnel d’utilisation de l’Appli-
+cation et de son contenu, non exclusif, révocable, non cessible, non transférable, mondial et gratuit uniquement
+pour ses besoins propres dans le cadre de l’utilisation de l’Application, à l’exclusion de toute autre finalité.
+
+
+Sous réserve des dispositions précédentes, aucune des dispositions des conditions générales d’utilisation ne
+peut être interprétée comme une cession, un transfert, une vente, une concession, une licence, un prêt, une lo-
+cation, une autorisation d’exploitation consentie directement ou indirectement par la société Tiime Software au
+profit de l’Utilisateur sur l’Application et son contenu.
+L’Utilisateur s’interdit expressément :
+
+    de reproduire de façon permanente ou provisoire l’Application, en tout ou partie, par tout moyen et sous toute
+    forme ;
+    d’accéder et/ou d’utiliser les codes source de l’Application et/ou des composants logiciels de l’Application ;
+    d’utiliser des logiciels ou procédés destinés à copier le contenu de l’Application ;
+    de procéder à toute adaptation, modification, traduction, transcription, arrangement, compilation, décompi-
+    lation, assemblage, désassemblage, transcodage, ni appliquer la rétro-ingénierie de tout ou partie de l’Ap-
+    plication
+    d’exporter l’Application, de fusionner tout ou partie de l’Application avec d’autres programmes informatiques ;
+    de vendre, louer, sous-licencier ou distribuer de quelque façon que ce soit l’Application à des tiers.
+    d’extraire ou réutiliser, y compris à des fins privées, sans autorisation préalable écrite de la société Tiime
+    Software, une partie substantielle ou non du contenu des bases de données et archives constituées par l’Ap-
+    plication ;
+    de mettre en place des systèmes susceptibles de pirater l’Application en tout ou partie, ou de nature à violer
+    les présentes conditions générales d’utilisation.
+    de tenter de détourner l’Application ou ses fonctionnalités ou d’y insérer des virus.
+
+
+
+
+Article 9 : Données personnelles
+
+Tiime Software est amenée à collecter et traiter des données personnelles relatives aux Utilisateurs dans le cadre
+de l’exécution des CGU :
+
+
+    en qualité de sous-traitant pour le compte et sur instructions de ses clients, les cabinets d’expertise-comp-
+    table, ou des Utilisateurs,
+    ou en qualité de responsable de traitement pour son propre compte.
+
+
+Ces collectes et traitements dans le cadre des CGU sont réalisés en application de la loi Informatique et Libertés
+du 6 janvier 1978 modifiée, du Règlement européen général sur la protection des données (UE) 2016/679 du 27
+avril 2016 et de toute autre réglementation applicable.
+
+
+Tiime Software s’engage à se conformer à la législation applicable en matière de données personnelles et à
+mettre tout en œuvre afin de garantir la sécurité des données personnelles des Utilisateurs, dans la limite des
+obligations qui lui incombent au titre de la législation susvisée.
+
+
+Les modalités de collecte et de traitement des données personnelles des Utilisateurs (rôle de Tiime Software,
+obligations de Tiime Software ou encore les droits des Utilisateurs), est détaillée dans la « Gestion des données
+personnelles » disponible ici.
+
+
+L’Utilisateur pourra consulter le contenu de la « Gestion des données personnelles » à tout moment en cliquant
+sur ce lien.
+
+
+L’Utilisateur s’engage à prendre connaissance de ladite « Gestion des données personnelles ».
+
+
+L’accès à l’Application implique l’acceptation explicite des présentes CGU et de la « Gestion des données person-
+nelles ».
+
+
+La « Gestion des données personnelles » pourra être modifiée à tout moment par Tiime Software. Les Utilisateurs
+en seront informés et l’accepteront, selon la même procédure que pour les modifications des CGU.
+
+
+
+
+Article 10 : Responsabilité et force majeure
+
+L’Application et le logiciel sont fournis en l’état, sans garantie d’aucune sorte, ni expresse, ni tacite autre que
+celle prévue par la loi en vigueur.
+
+
+La société Tiime Software s’engage à faire ses meilleurs efforts pour sécuriser l’accès, la consultation et l’utili-
+sation de l’Application. L’Application est en principe disponible 24 heures sur 24, 7 jours sur 7 sous réserve des
+éventuelles pannes et interventions de maintenance nécessaires au bon fonctionnement de l’Application.
+
+
+La société Tiime Software n’est à ce titre tenue qu’à une obligation de moyens.
+
+
+Il appartient à l’Utilisateur de prendre toutes les dispositions nécessaires permettant de protéger son identifiant
+et son mot de passe contre toute atteinte. L’Utilisateur assume les risques liés à l’utilisation de son identifiant et
+mot de passe.
+
+
+Tout usage du service par l’Utilisateur ayant directement ou indirectement pour conséquence des dommages à la
+société Tiime Software doit faire l’objet d’une indemnisation au profit de celle-ci.
+
+
+La société Tiime Software ne pourra en aucun cas, dans la limite du droit applicable, être tenue responsable :
+
+    des dommages et/ou préjudices, indirects, matériels ou immatériels, ou de quelque nature que ce soit, résul-
+    tant d’une indisponibilité du Service ou de toute Utilisation du Service.
+    des dommages résultant d’un cas de force majeure ou du fait imprévisible et insurmontable d’un tiers.
+    des dommages qui auraient été causés par la violation de ses obligations par un Utilisateur ;
+    en cas de défaut, de perte, de retard ou d’erreur de transmission de données qui sont indépendants de sa
+    volonté ;
+    de l’envoi de messages et/ou de données et à une adresse fausse, erronée ou incomplète ;
+    si des données ne lui parvenaient pas, pour quelque raison que ce soit, ou si les données reçues étaient illi-
+    sibles ou impossibles à traiter ;
+    dans l’hypothèse où l’Utilisateur ne parviendrait à accéder ou à utiliser l’Application et/ou l’une des fonction-
+    nalités pour quelque raison que ce soit ;
+    si, pour quelque raison que ce soit, la connexion devait être interrompue ou suspendue, et des dommages
+    résultant d’une indisponibilité de l’Application ou de toute utilisation de l’Application, ni des conséquences
+    pouvant en découler sur l’activité personnelle, professionnelle ou commerciale des Utilisateurs.
+
+
+L’accès aux services de l’Application peut à tout moment faire l’objet d’une interruption, d’une suspension, d’une
+modification sans préavis pour une maintenance ou pour tout autre cas. L’Utilisateur s’interdit de réclamer une
+indemnisation à la suite d’une telle interruption, suspension ou modification.
+
+
+De plus, l’Utilisateur admet connaître les limites et contraintes propres au réseau internet et, à ce titre, reconnaît
+notamment l’impossibilité d’une garantie totale de la sécurisation des échanges de données. Bien que la société
+Tiime Software s’engage à mettre en œuvre les moyens nécessaires afin de garantir au mieux la sécurité et la
+confidentialité des données, l’Utilisateur s’obligera également à mettre en œuvre tous les moyens de sécurité
+nécessaires afin de protéger ses propres données.
+
+
+Par ailleurs, La société Tiime Software décline toute responsabilité en cas de mauvaise utilisation du terminal et/
+ou d’incident lié à l’utilisation du terminal lors de l’utilisation de l’Application.
+Par ailleurs, la société Tiime Software ne pourrait voir sa responsabilité engagée dans les relations de l’Utilisa-
+teur avec des tiers, notamment dans le cadre des préjudices indirects qui seraient subis par l’Utilisateur tels que
+pertes de bénéfices commerciaux, interruptions d’activité, perte de données enregistrées, pertes d’informations
+commerciales ou toute autre perte pécuniaire.
+
+
+L’Utilisateur s’engage enfin à ne pas utiliser l’Application à des fins illicites, ou en vue de la commission de toutes
+infractions contraventionnelles, délictuelles ou criminelles. À cet égard, la société Tiime Software ne fournissant
+qu’un outil, elle ne pourra pas être tenue responsable de tout usage mal intentionné de l’Application.
+
+
+
+
+Article 11 : Modifications
+
+Les présentes conditions d’utilisation sont susceptibles d’être modifiées ou complétées à tout moment, en tout
+ou partie, afin de les adapter aux évolutions de la technique, légales ou jurisprudentielles ou lors de la mise en
+place de nouvelles fonctionnalités. Les Utilisateurs sont donc invités à les consulter de manière régulière, ces
+conditions étant acceptées expressément sans réserve dès l’accès postérieur à leur mise en ligne.
+
+
+Les Conditions Générales d’Utilisation sont celles en vigueur à la date de la connexion et de l’utilisation de l’Ap-
+plication par l’Utilisateur.
+
+
+
+
+Article 12 : Durée
+
+Le présent contrat est à durée indéterminée. Le contrat produit ses effets à l’égard de l’Utilisateur à compter de
+l’utilisation de l’Application.
+

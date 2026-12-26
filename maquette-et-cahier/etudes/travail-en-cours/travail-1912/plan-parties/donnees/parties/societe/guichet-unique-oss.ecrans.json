@@ -1,0 +1,662 @@
+{
+ "partie": "societe/guichet-unique-oss",
+ "ecrans": [
+  {
+   "code": "E7.9",
+   "galerie": "TVA de la société · guichet unique (OSS)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html",
+     "titre": "TVA de la société · guichet unique (OSS)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Ventes dans l’Union",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "lignes": 10,
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "83 097 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Aucun crédit (0,00 €)",
+       "Vérifié par le comptable",
+       "Saisi par Paul R. le 21/10/2027.Vérifié par Paul R. le 21/10",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "lignes": 10,
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Ventes dans l’UnionLes livraisons intracommunautaires et les services autoliquidés de chaque mois, par client et par numéro de TVA, pour vot",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html"
+    },
+    {
+     "libelle": "Ventes dans l’Union",
+     "sorte": "mène à",
+     "cible": "N7.9 · Ventes dans l’Union",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html"
+    },
+    {
+     "libelle": "Ventes à distance dans l’Union",
+     "sorte": "mène à",
+     "cible": "N7.8 · Guichet unique · Annuler cette note",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html"
+    },
+    {
+     "libelle": "Guichet unique (OSS)",
+     "sorte": "mène à",
+     "cible": "N7.15 · Guichet unique (OSS)",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E10.1 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-E7.9-tva-de-la-societe-guichet-unique.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.15",
+   "galerie": "Déclaration du guichet unique · paiement noté · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.15-declaration-guichet-unique-paiement-note.html",
+     "titre": "Déclaration du guichet unique · paiement noté · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.15-declaration-oss-deposee.html",
+     "titre": "Déclaration du guichet unique · déposée, reste à payer"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.15-declaration-oss-en-retard.html",
+     "titre": "Déclaration du guichet unique · en retard"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.15-declaration-oss-noter-le-depot.html",
+     "titre": "Déclaration du guichet unique · noter le dépôt"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.15-declaration-oss-noter-le-paiement.html",
+     "titre": "Déclaration du guichet unique · noter le paiement"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.15-declaration-oss-prete.html",
+     "titre": "Déclaration du guichet unique · à déposer"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.15-guichet-unique-oss.html",
+     "titre": "Guichet unique (OSS)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Guichet unique (OSS)",
+     "Ventes du trimestre",
+     "Corrections des trimestres précédents",
+     "À payer par pays",
+     "Déclarations"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Pays",
+       "Type",
+       "Taux",
+       "Base HT",
+       "TVA des documents",
+       "TVA du portail"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "Allemagne",
+       "Biens",
+       "19 %",
+       "1 862,40 €",
+       "353,85 €",
+       "353,86 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Trimestre corrigé",
+       "Pays",
+       "TVA"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "3e trimestre 2027",
+       "Belgique",
+       "− 10,50 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Pays",
+       "TVA du portail",
+       "Corrections",
+       "Total"
+      ],
+      "lignes": 6,
+      "exemple": [
+       "Allemagne",
+       "353,86 €",
+       "—",
+       "353,86 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Trimestre",
+       "Date limite",
+       "État",
+       "TVA à payer",
+       "Déposée le",
+       "Payée le"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "4e trimestre 2027",
+       "31/01/2028",
+       "En cours",
+       "—",
+       "—",
+       "—"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Noter le dépôt",
+     "intitules": [
+      "Noter le dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date du dépôt",
+       "type": "text",
+       "nom": "oss-depot-date"
+      },
+      {
+       "libelle": "Numéro de référence unique",
+       "type": "text",
+       "nom": "oss-depot-ref"
+      },
+      {
+       "libelle": "Total à payer déclaré",
+       "type": "text",
+       "nom": "oss-depot-total"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter le paiement",
+     "intitules": [
+      "Noter le paiement"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date du paiement",
+       "type": "text",
+       "nom": "oss-paie-date"
+      },
+      {
+       "libelle": "Montant",
+       "type": "text",
+       "nom": "oss-paie-montant"
+      },
+      {
+       "libelle": "Référence du virement",
+       "type": "text",
+       "nom": "oss-paie-ref"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "attestation-depot-OSS-T4-2027.pdf",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-guichet-unique-paiement-note.html"
+    },
+    {
+     "libelle": "Télécharger (CSV)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-guichet-unique-paiement-note.html"
+    },
+    {
+     "libelle": "Télécharger (XLSX)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-guichet-unique-paiement-note.html"
+    },
+    {
+     "libelle": "Télécharger le registre (CSV)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-guichet-unique-paiement-note.html"
+    },
+    {
+     "libelle": "Télécharger le registre (XLSX)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-guichet-unique-paiement-note.html"
+    },
+    {
+     "libelle": "Noter le paiement",
+     "sorte": "mène à",
+     "cible": "N7.15 · Déclaration du guichet unique · noter le paiement",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-oss-deposee.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-oss-en-retard.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "affiche",
+     "cible": "N7.15 · Déclaration du guichet unique · noter le dépôt",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-oss-noter-le-depot.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N7.15 · Déclaration du guichet unique · à déposer",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.15-declaration-oss-noter-le-depot.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N7.15 · Déclaration du guichet unique · à déposer",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.15-declaration-oss-noter-le-depot.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "mène à",
+     "cible": "N7.15 · Déclaration du guichet unique · déposée, reste à payer",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.15-declaration-oss-noter-le-depot.html"
+    },
+    {
+     "libelle": "Noter le paiement",
+     "sorte": "affiche",
+     "cible": "N7.15 · Déclaration du guichet unique · noter le paiement",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.15-declaration-oss-noter-le-paiement.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.8",
+   "galerie": "Guichet unique · Annuler cette note",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-07-N7.8-fenetre-annuler-cette-note.html",
+     "titre": "Guichet unique · Annuler cette note"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.8-ventes-a-distance.html",
+     "titre": "Ventes à distance dans l’Union"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.8-ventes-a-distance-approche-du-seuil.html",
+     "titre": "Ventes à distance dans l’Union"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.8-ventes-a-distance-inscrite-au-guichet-unique.html",
+     "titre": "Ventes à distance dans l’Union · inscrite au guichet unique"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.8-ventes-a-distance-lecture.html",
+     "titre": "Ventes à distance dans l’Union"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.8-ventes-a-distance-noter-l-inscription.html",
+     "titre": "Ventes à distance dans l’Union · noter l’inscription au guichet unique"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription.html",
+     "titre": "Ventes à distance dans l’Union · noter la fin de l’inscription"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.8-ventes-a-distance-seuil-depasse.html",
+     "titre": "Ventes à distance dans l’Union"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.8-ventes-distance-fin-inscription-notee.html",
+     "titre": "Ventes à distance · fin de l’inscription notée · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes à distance dans l’Union",
+     "Année 2026",
+     "Année 2027",
+     "Seuil dépassé hors de PILIQI",
+     "Guichet unique (OSS)"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Le seuil de 10 000 € HT des ventes à distance est dépassé",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Année 202614 000,00 € HT0 €8 000 €10 000 €Seuil dépassé en 2026 : les ventes à distance passent par le guichet unique (OSS) dès le 01/04/202",
+     "Année 20270,00 € HT0 €8 000 €10 000 €Aucune vente à distance depuis le 1er janvier.",
+     "Seuil dépassé hors de PILIQILe seuil de 10 000 € HT des ventes à distance est dépasséCochée le 08/01/2027 par le propriétaire de la société,",
+     "Guichet unique (OSS)InscriteDate d’effet01/04/2027Demande08/01/2027Notéele 08/01/2027 par S. HaddadNuméro de TVAFR07005569900Dès le 01/04/20",
+     "Année 20263 420,00 € HT0 €8 000 €10 000 €Sous le seuil de 10 000 € : le régime des petits vendeurs à distance s’applique.",
+     "Année 20272 150,00 € HT0 €8 000 €10 000 €Sous le seuil de 10 000 € : aucun avertissement.",
+     "Seuil dépassé hors de PILIQILe seuil de 10 000 € HT des ventes à distance est dépasséCocher la case",
+     "Année 20263 420,00 € HT0 €8 000 €10 000 €Sous le seuil de 10 000 €.",
+     "Année 20278 450,00 € HT0 €8 000 €10 000 €Les ventes à distance de la société approchent du seuil de 10 000 € HT de l’année.",
+     "Année 202614 000,00 € HT0 €8 000 €10 000 €Seuil dépassé en 2026 : la société vend à distance par le guichet unique (OSS).",
+     "Année 20275 345,00 € HT0 €8 000 €10 000 €Sous le seuil de 10 000 € : inscrite, la société vend quand même au taux du pays du client.",
+     "Guichet unique (OSS)InscriteDate d’effet01/04/2027Demande08/01/2027Notéele 08/01/2027 par S. HaddadNuméro de TVAFR07005569900La société vend",
+     "Année 20272 150,00 € HT0 €8 000 €10 000 €Sous le seuil de 10 000 €.",
+     "Seuil dépassé hors de PILIQILe seuil de 10 000 € HT des ventes à distance est dépassé",
+     "Année 202614 000,00 € HT0 €8 000 €10 000 €Toute vente à distance est refusée jusqu’au 31/12/2027, sauf inscription de la société au guichet ",
+     "Guichet unique (OSS)Pas inscriteLa société s’inscrit sur impots.gouv.fr, dans son espace professionnel ; le propriétaire note ensuite ici la",
+     "Guichet unique (OSS)Fin notéeDate d’effet01/04/2027Demande08/01/2027Notéele 08/01/2027 par S. HaddadNuméro de TVAFR07005569900FinSortie dema"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Annuler cette note",
+     "intitules": [
+      "Annuler cette note"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif (obligatoire)",
+       "type": "textarea"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter l’inscription au guichet unique",
+     "intitules": [
+      "Noter l’inscription au guichet unique"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de la demande",
+       "type": "text",
+       "nom": "oss-demande"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "select",
+       "nom": "oss-effet",
+       "choix": [
+        "01/04/2027, premier jour du trimestre qui suit la ",
+        "Jour de la première vente au guichet"
+       ]
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter la fin de l’inscription",
+     "intitules": [
+      "Noter la fin de l’inscription"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "select",
+       "nom": "oss-motif",
+       "choix": [
+        "Sortie demandée",
+        "Exclusion par l’administration"
+       ]
+      },
+      {
+       "libelle": "Date de la demande",
+       "type": "text",
+       "nom": "oss-fin-demande"
+      },
+      {
+       "libelle": "Date d’effet",
+       "type": "text",
+       "nom": "oss-fin-effet"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Déclarations du guichet unique",
+     "sorte": "mène à",
+     "cible": "N7.15 · Guichet unique (OSS)",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-N7.8-fenetre-annuler-cette-note.html"
+    },
+    {
+     "libelle": "Noter la fin de l’inscription",
+     "sorte": "mène à",
+     "cible": "N7.8 · Ventes à distance dans l’Union · noter la fin de l’inscription",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-N7.8-fenetre-annuler-cette-note.html"
+    },
+    {
+     "libelle": "Annuler cette note",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-07-N7.8-fenetre-annuler-cette-note.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N7.8 · Ventes à distance dans l’Union · inscrite au guichet unique",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-07-N7.8-fenetre-annuler-cette-note.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N7.8 · Ventes à distance dans l’Union · inscrite au guichet unique",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-07-N7.8-fenetre-annuler-cette-note.html"
+    },
+    {
+     "libelle": "Annuler cette note",
+     "sorte": "mène à",
+     "cible": "N7.8 · Ventes à distance dans l’Union",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-07-N7.8-fenetre-annuler-cette-note.html"
+    },
+    {
+     "libelle": "Cocher la case",
+     "sorte": "mène à",
+     "cible": "N7.8 · Ventes à distance dans l’Union",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.8-ventes-a-distance.html"
+    },
+    {
+     "libelle": "Noter l’inscription",
+     "sorte": "affiche",
+     "cible": "N7.8 · Ventes à distance dans l’Union · noter l’inscription au guichet unique",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.8-ventes-a-distance-noter-l-inscription.html"
+    },
+    {
+     "libelle": "Noter l’inscription",
+     "sorte": "mène à",
+     "cible": "N7.8 · Ventes à distance dans l’Union · inscrite au guichet unique",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.8-ventes-a-distance-noter-l-inscription.html"
+    },
+    {
+     "libelle": "Noter la fin de l’inscription",
+     "sorte": "affiche",
+     "cible": "N7.8 · Ventes à distance dans l’Union · noter la fin de l’inscription",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "page",
+     "premiere_page": "images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription.html"
+    },
+    {
+     "libelle": "Noter la fin",
+     "sorte": "mène à",
+     "cible": "N7.8 · Ventes à distance · fin de l’inscription notée · PILIQI",
+     "partie_cible": "societe/guichet-unique-oss",
+     "zone": "fenetre",
+     "premiere_page": "images-module-07/N7.8-ventes-a-distance-noter-la-fin-de-l-inscription.html"
+    }
+   ]
+  }
+ ]
+}

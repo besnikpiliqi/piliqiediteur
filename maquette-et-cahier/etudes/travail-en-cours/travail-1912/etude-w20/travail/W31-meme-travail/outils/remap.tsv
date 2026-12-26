@@ -1,0 +1,926 @@
+releve	fichier	ligne_verif7	etat	ligne_fusion	sorte
+A	cabinets.md	6	meme	6	juste
+A	cabinets.md	7	meme	7	juste
+A	cabinets.md	15	meme	15	juste
+A	cabinets.md	15	meme	15	différence admise 2
+A	cabinets.md	15	meme	15	écart
+A	cabinets.md	16	meme	16	différence admise 1
+A	cabinets.md	16	meme	16	différence admise 2
+A	cabinets.md	16	meme	16	différence admise 1
+A	cabinets.md	16	meme	16	juste
+A	cabinets.md	16	meme	16	écart
+A	cabinets.md	16	meme	16	écart
+A	cabinets.md	22	meme	22	juste
+A	cabinets.md	26	meme	26	différence admise 2
+A	cabinets.md	27	meme	27	différence admise 2
+A	cabinets.md	30	meme	30	juste
+A	cabinets.md	31	meme	31	juste
+A	cabinets.md	35	meme	35	juste
+A	cabinets.md	37	meme	37	juste
+A	cabinets.md	38	meme	38	juste
+A	cabinets.md	39	meme	39	juste
+A	cabinets.md	40	meme	40	juste
+A	cabinets.md	41	meme	41	juste
+A	cabinets.md	42	meme	42	juste
+A	cabinets.md	46	meme	46	juste
+A	cabinets.md	48	meme	48	juste
+A	cabinets.md	52	meme	52	juste
+A	cabinets.md	53	meme	53	juste
+A	cabinets.md	54	meme	54	juste
+A	cabinets.md	55	meme	55	juste
+A	cabinets.md	56	meme	56	juste
+A	cabinets.md	59	meme	59	juste
+A	cabinets.md	60	meme	60	juste
+A	cabinets.md	61	meme	61	juste
+A	cabinets.md	62	meme	62	juste
+A	cabinets.md	63	meme	63	juste
+A	cabinets.md	64	meme	64	juste
+A	cabinets.md	66	meme	66	différence admise 1
+A	cabinets.md	67	meme	67	écart
+A	cabinets.md	68	meme	68	écart
+A	cabinets.md	69	meme	69	juste
+A	cabinets.md	70	meme	70	écart
+A	cabinets.md	71	meme	71	différence admise 2
+A	cabinets.md	72	meme	72	juste
+A	cabinets.md	73	meme	73	juste
+A	cabinets.md	74	meme	74	écart
+A	cabinets.md	74	meme	74	écart
+A	cabinets.md	75	meme	75	juste
+A	cabinets.md	76	meme	76	juste
+A	cabinets.md	77	meme	77	juste
+A	cabinets.md	78	meme	78	juste
+A	cabinets.md	79	meme	79	juste
+A	cabinets.md	80	meme	80	écart
+A	cabinets.md	81	meme	81	juste
+A	cabinets.md	82	meme	82	juste
+A	cabinets.md	83	meme	83	table à part
+A	cabinets.md	84	meme	84	juste
+A	cabinets.md	85	meme	85	différence admise 1
+A	cabinets.md	87	meme	87	juste
+A	cabinets.md	88	meme	88	juste
+A	cabinets.md	89	meme	89	écart
+A	cabinets.md	90	meme	90	différence admise 2
+A	cabinets.md	90	meme	90	juste
+A	cabinets.md	90	meme	90	écart
+A	cabinets.md	91	meme	91	juste
+A	cabinets.md	92	meme	92	copie
+A	cabinets.md	93	meme	93	copie
+A	cabinets.md	93	meme	93	juste
+A	cabinets.md	94	meme	94	juste
+A	cabinets.md	95	meme	95	juste
+A	cabinets.md	97	meme	97	juste
+A	cabinets.md	102	meme	102	juste
+A	cabinets-suite.md	6	meme	6	juste
+A	cabinets-suite.md	7	meme	7	juste
+A	cabinets-suite.md	15	meme	15	juste
+A	cabinets-suite.md	16	meme	16	juste
+A	cabinets-suite.md	18	meme	18	différence admise 2
+A	cabinets-suite.md	19	meme	19	différence admise 2
+A	cabinets-suite.md	21	meme	21	différence admise 2
+A	cabinets-suite.md	22	meme	22	différence admise 2
+A	cabinets-suite.md	30	meme	30	juste
+A	cabinets-suite.md	31	meme	31	juste
+A	cabinets-suite.md	35	meme	35	juste
+A	cabinets-suite.md	38	meme	38	écart
+A	cabinets-suite.md	39	meme	39	juste
+A	cabinets-suite.md	43	meme	43	copie
+A	cabinets-suite.md	48	meme	48	juste
+A	cabinets-suite.md	52	meme	52	juste
+A	cabinets-suite.md	53	meme	53	copie
+A	cabinets-suite.md	59	meme	59	différence admise 2
+A	cabinets-suite.md	60	meme	60	différence admise 2
+A	cabinets-suite.md	62	meme	62	juste
+A	cabinets-suite.md	64	absent		juste
+A	cabinets-suite.md	65	meme	65	écart
+A	cabinets-suite.md	66	meme	66	juste
+A	cabinets-suite.md	68	meme	68	juste
+A	missions-du-cabinet.md	15	absent		différence admise 2
+A	missions-du-cabinet.md	15	absent		différence admise 1
+A	missions-du-cabinet.md	16	meme	16	différence admise 2
+A	missions-du-cabinet.md	17	meme	17	différence admise 1
+A	missions-du-cabinet.md	18	meme	18	juste
+A	missions-du-cabinet.md	18	meme	18	table à part
+A	missions-du-cabinet.md	19	meme	19	juste
+A	missions-du-cabinet.md	21	meme	21	juste
+A	missions-du-cabinet.md	23	meme	23	juste
+A	missions-du-cabinet.md	24	meme	24	juste
+A	missions-du-cabinet.md	29	meme	29	différence admise 1
+A	missions-du-cabinet.md	33	meme	33	juste
+A	missions-du-cabinet.md	34	meme	34	juste
+A	missions-du-cabinet.md	35	meme	35	écart
+A	missions-du-cabinet.md	43	meme	43	écart
+A	missions-du-cabinet.md	45	meme	45	table à part
+A	missions-du-cabinet.md	46	meme	46	différence admise 2
+A	missions-du-cabinet.md	48	meme	48	table à part
+A	missions-du-cabinet.md	49	meme	49	écart
+A	missions-du-cabinet.md	50	meme	50	différence admise 2
+A	cabinet-hors-des-etablissements.md	6	meme	6	juste
+A	cabinet-hors-des-etablissements.md	7	meme	7	juste
+A	cabinet-hors-des-etablissements.md	15	meme	15	juste
+A	cabinet-hors-des-etablissements.md	16	meme	16	juste
+A	cabinet-hors-des-etablissements.md	17	meme	17	juste
+A	cabinet-hors-des-etablissements.md	18	meme	18	juste
+A	cabinet-hors-des-etablissements.md	19	meme	19	juste
+A	cabinet-hors-des-etablissements.md	20	meme	20	juste
+A	cabinet-hors-des-etablissements.md	21	meme	21	juste
+A	cabinet-hors-des-etablissements.md	22	meme	22	juste
+A	cabinet-hors-des-etablissements.md	23	meme	23	juste
+A	cabinet-hors-des-etablissements.md	28	meme	28	différence admise 2
+A	cabinet-hors-des-etablissements.md	31	meme	31	écart
+A	cabinet-hors-des-etablissements.md	33	meme	33	écart
+A	cabinet-hors-des-etablissements.md	35	meme	35	juste
+A	cabinet-hors-des-etablissements.md	36	meme	36	juste
+A	cabinet-hors-des-etablissements.md	37	meme	37	juste
+A	cabinet-hors-des-etablissements.md	38	meme	38	juste
+A	cabinet-hors-des-etablissements.md	39	meme	39	différence admise 2
+A	cabinet-hors-des-etablissements.md	39	meme	39	juste
+A	cabinet-hors-des-etablissements.md	40	meme	40	juste
+A	cabinet-hors-des-etablissements.md	41	meme	41	juste
+A	cabinet-hors-des-etablissements.md	42	meme	42	juste
+A	cabinet-hors-des-etablissements.md	44	meme	44	différence admise 1
+A	equipe-du-cabinet.md	18	meme	18	différence admise 2
+A	equipe-du-cabinet.md	19	meme	19	différence admise 2
+A	equipe-du-cabinet.md	22	meme	22	différence admise 2
+A	equipe-du-cabinet.md	26	meme	26	différence admise 1
+A	equipe-du-cabinet.md	31	meme	31	différence admise 1
+A	equipe-du-cabinet.md	32	meme	32	différence admise 1
+A	equipe-du-cabinet.md	36	meme	36	juste
+A	equipe-du-cabinet.md	42	meme	42	différence admise 2
+A	equipe-du-cabinet.md	45	meme	45	différence admise 2
+A	equipe-du-cabinet.md	49	meme	49	différence admise 2
+A	equipe-du-cabinet.md	50	meme	50	différence admise 2
+A	equipe-du-cabinet.md	55	meme	55	différence admise 2
+A	equipe-du-cabinet.md	59	meme	59	différence admise 2
+A	equipe-du-cabinet.md	60	meme	60	juste
+A	equipe-du-cabinet.md	61	meme	61	juste
+A	equipe-du-cabinet.md	63	meme	63	différence admise 2
+A	equipe-du-cabinet.md	66	meme	66	juste
+A	equipe-du-cabinet.md	68	meme	68	juste
+A	equipe-du-cabinet.md	69	meme	69	différence admise 1
+A	equipe-du-cabinet.md	70	meme	70	écart
+A	equipe-du-cabinet.md	71	meme	71	juste
+A	equipe-du-cabinet.md	72	meme	72	écart
+A	equipe-du-cabinet.md	75	meme	75	table à part
+A	equipe-du-cabinet.md	76	meme	76	différence admise 2
+A	methodes-du-cabinet.md	21	meme	21	différence admise 2
+A	methodes-du-cabinet.md	55	meme	55	différence admise 2
+A	methodes-du-cabinet.md	60	meme	60	juste
+A	methodes-du-cabinet.md	61	meme	61	juste
+A	comptes-et-equipe.md	17	meme	17	juste
+A	comptes-et-equipe.md	27	meme	27	juste
+A	comptes-et-equipe.md	48	meme	48	juste
+A	comptes-et-equipe.md	51	meme	51	juste
+A	comptes-et-equipe.md	58	meme	58	juste
+A	comptes-et-equipe.md	60	meme	60	juste
+A	comptes-et-equipe.md	64	meme	64	juste
+A	comptes-et-equipe.md	65	meme	65	juste
+A	comptes-et-equipe.md	66	meme	66	juste
+A	comptes-et-equipe.md	67	meme	67	juste
+A	comptes-et-equipe.md	68	meme	68	juste
+A	comptes-et-equipe.md	69	meme	69	écart
+A	comptes-et-equipe.md	77	meme	77	juste
+A	comptes-et-equipe.md	92	meme	92	juste
+A	comptes-et-equipe.md	96	meme	96	différence admise 1
+A	comptes-et-equipe.md	98	meme	98	différence admise 1
+A	connexion-et-securite.md	16	meme	16	juste
+A	connexion-et-securite.md	17	meme	17	juste
+A	connexion-et-securite.md	21	meme	21	juste
+A	connexion-et-securite.md	24	meme	24	juste
+A	connexion-et-securite.md	33	meme	33	écart
+A	connexion-et-securite.md	33	meme	33	écart
+A	connexion-et-securite.md	34	meme	34	écart
+A	connexion-et-securite.md	35	meme	35	différence admise 2
+A	connexion-et-securite.md	38	meme	38	juste
+A	connexion-et-securite.md	41	meme	41	différence admise 1
+A	connexion-et-securite.md	47	meme	47	écart
+A	connexion-et-securite.md	54	meme	54	juste
+A	connexion-et-securite.md	56	meme	56	juste
+A	connexion-et-securite.md	61	meme	61	juste
+A	connexion-et-securite.md	69	meme	69	juste
+A	connexion-et-securite.md	74	meme	74	juste
+A	connexion-et-securite.md	81	meme	81	juste
+A	abonnements-formules.md	19	meme	19	juste
+A	abonnements-formules.md	22	meme	22	écart
+A	abonnements-formules.md	23	meme	23	différence admise 1
+A	abonnements-formules.md	27	meme	27	juste
+A	abonnements-formules.md	28	meme	28	juste
+A	abonnements-formules.md	28	meme	28	copie
+A	abonnements-formules.md	29	meme	29	écart
+A	abonnements-formules.md	30	meme	30	juste
+A	abonnements-formules.md	30	meme	30	copie
+A	abonnements-formules.md	31	meme	31	juste
+A	abonnements-formules.md	32	meme	32	écart
+A	abonnements-formules.md	32	meme	32	différence admise 2
+A	abonnements-formules.md	32	meme	32	différence admise 1
+A	abonnements-formules.md	37	meme	37	juste
+A	abonnements-formules.md	42	meme	42	juste
+A	abonnements-formules.md	44	meme	44	copie
+A	abonnements-formules.md	45	meme	45	copie
+A	abonnements-formules.md	46	meme	46	juste
+A	abonnements-formules.md	53	meme	53	juste
+A	abonnements-formules.md	56	meme	56	juste
+A	place-des-documents.md	13	meme	13	juste
+A	place-des-documents.md	13	meme	13	table à part
+A	place-des-documents.md	14	meme	14	copie
+A	place-des-documents.md	16	meme	16	juste
+A	place-des-documents.md	17	meme	17	table à part
+A	place-des-documents.md	21	meme	21	juste
+A	place-des-documents.md	22	meme	22	juste
+A	place-des-documents.md	23	meme	23	juste
+A	place-des-documents.md	24	meme	24	juste
+A	place-des-documents.md	25	meme	25	table à part
+A	place-des-documents.md	26	meme	26	table à part
+A	tableau-de-bord.md	33	meme	33	juste
+A	tableau-de-bord.md	46	meme	46	juste
+A	tableau-de-bord.md	48	meme	48	écart
+A	tableau-de-bord.md	50	meme	50	écart
+A	tableau-de-bord.md	50	meme	50	différence admise 2
+A	tableau-de-bord.md	52	meme	52	juste
+A	tableau-de-bord.md	53	meme	53	juste
+A	tableau-de-bord.md	59	meme	59	juste
+A	tableau-de-bord.md	84	meme	84	juste
+A	tableau-de-bord.md	85	meme	85	juste
+A	CLAUDE.md	39	meme	39	juste
+A	CLAUDE.md	42	meme	42	juste
+A	CLAUDE.md	49	meme	49	juste
+A	CLAUDE.md	55	meme	55	table à part
+A	CLAUDE.md	56	meme	56	juste
+A	CLAUDE.md	61	meme	61	juste
+A	CLAUDE.md	111	meme	111	juste
+B	echanges-cabinet-client.md	15	meme	15	juste
+B	echanges-cabinet-client.md	16	meme	16	écart
+B	echanges-cabinet-client.md	16	meme	16	différence admise 2
+B	echanges-cabinet-client.md	16	meme	16	écart
+B	echanges-cabinet-client.md	17	meme	17	juste
+B	echanges-cabinet-client.md	17	meme	17	écart
+B	echanges-cabinet-client.md	18	meme	18	écart
+B	echanges-cabinet-client.md	18	meme	18	écart
+B	echanges-cabinet-client.md	19	meme	19	différence admise 2
+B	echanges-cabinet-client.md	19	meme	19	écart
+B	echanges-cabinet-client.md	19	meme	19	juste
+B	echanges-cabinet-client.md	20	meme	20	différence admise 2
+B	echanges-cabinet-client.md	20	meme	20	écart
+B	echanges-cabinet-client.md	21	meme	21	écart
+B	echanges-cabinet-client.md	21	meme	21	différence admise 2
+B	echanges-cabinet-client.md	21	meme	21	juste
+B	echanges-cabinet-client.md	22	meme	22	écart
+B	echanges-cabinet-client.md	23	meme	23	juste
+B	echanges-cabinet-client.md	23	meme	23	table à part
+B	echanges-cabinet-client.md	23	meme	23	juste
+B	echanges-cabinet-client.md	23	meme	23	copie
+B	echanges-cabinet-client.md	24	meme	24	copie
+B	echanges-cabinet-client.md	25	meme	25	écart
+B	echanges-cabinet-client.md	26	meme	26	juste
+B	echanges-cabinet-client.md	27	meme	27	juste
+B	echanges-cabinet-client.md	27	meme	27	table à part
+B	echanges-cabinet-client.md	27	meme	27	écart
+B	echanges-cabinet-client.md	28	meme	28	juste
+B	echanges-cabinet-client.md	29	meme	29	copie
+B	production-comptable-du-cabinet.md	15	meme	15	juste
+B	production-comptable-du-cabinet.md	16	meme	16	différence admise 1
+B	production-comptable-du-cabinet.md	16	meme	16	copie
+B	production-comptable-du-cabinet.md	17	meme	17	différence admise 1
+B	production-comptable-du-cabinet.md	18	meme	18	différence admise 2
+B	production-comptable-du-cabinet.md	19	meme	19	différence admise 2
+B	production-comptable-du-cabinet.md	20	meme	20	différence admise 1
+B	production-comptable-du-cabinet.md	21	meme	21	juste
+B	production-comptable-du-cabinet.md	22	meme	22	juste
+B	production-comptable-du-cabinet.md	23	meme	23	différence admise 1
+B	production-comptable-du-cabinet.md	24	meme	24	différence admise 1
+B	production-comptable-du-cabinet.md	25	meme	25	différence admise 1
+B	production-comptable-du-cabinet.md	26	meme	26	différence admise 1
+B	production-comptable-du-cabinet.md	27	meme	27	écart
+B	production-comptable-du-cabinet.md	28	meme	28	différence admise 2
+B	production-comptable-du-cabinet.md	29	meme	29	différence admise 2
+B	production-comptable-du-cabinet.md	30	meme	30	différence admise 2
+B	production-comptable-du-cabinet.md	31	meme	31	écart
+B	production-comptable-du-cabinet.md	32	meme	32	écart
+B	production-comptable-du-cabinet.md	33	meme	33	écart
+B	production-comptable-du-cabinet.md	33	meme	33	copie
+B	production-comptable-du-cabinet.md	34	meme	34	juste
+B	production-comptable-du-cabinet.md	36	meme	36	différence admise 1
+B	production-comptable-du-cabinet.md	37	meme	37	copie
+B	production-comptable-du-cabinet.md	37	meme	37	différence admise 1
+B	production-comptable-du-cabinet.md	38	meme	38	différence admise 1
+B	production-comptable-du-cabinet.md	39	meme	39	écart
+B	production-comptable-du-cabinet.md	40	meme	40	différence admise 2
+B	production-comptable-du-cabinet.md	41	meme	41	différence admise 2
+B	production-comptable-du-cabinet.md	42	meme	42	différence admise 2
+B	comptabilite.md	12	meme	12	juste
+B	comptabilite.md	13	meme	13	juste
+B	comptabilite.md	14	meme	14	juste
+B	comptabilite.md	15	meme	15	juste
+B	comptabilite.md	17	meme	17	différence admise 1
+B	comptabilite.md	18	meme	18	juste
+B	comptabilite.md	19	meme	19	juste
+B	comptabilite.md	20	meme	20	juste
+B	comptabilite.md	21	meme	21	différence admise 2
+B	comptabilite.md	23	meme	23	juste
+B	comptabilite.md	26	meme	26	copie
+B	comptabilite.md	27	meme	27	différence admise 2
+B	comptabilite.md	38	meme	38	juste
+B	comptabilite.md	39	meme	39	différence admise 2
+B	comptabilite.md	52	meme	52	copie
+B	comptabilite.md	76	meme	76	différence admise 1
+B	comptabilite-cloture-banque-et-tresorerie.md	16	meme	16	écart
+B	comptabilite-cloture-banque-et-tresorerie.md	16	meme	16	différence admise 1
+B	comptabilite-cloture-banque-et-tresorerie.md	18	meme	18	juste
+B	comptabilite-cloture-banque-et-tresorerie.md	20	meme	20	différence admise 1
+B	comptabilite-cloture-banque-et-tresorerie.md	22	meme	22	juste
+B	comptabilite-cloture-banque-et-tresorerie.md	23	meme	23	copie
+B	comptabilite-cloture-banque-et-tresorerie.md	39	meme	39	juste
+B	comptabilite-cloture-banque-et-tresorerie.md	47	meme	47	différence admise 2
+B	comptabilite-cloture-banque-et-tresorerie.md	51	meme	51	écart
+B	comptabilite-cloture-banque-et-tresorerie.md	52	meme	52	écart
+B	comptabilite-cloture-banque-et-tresorerie.md	53	meme	53	écart
+B	comptabilite-cloture-banque-et-tresorerie.md	54	meme	54	écart
+B	comptabilite-cloture-banque-et-tresorerie.md	55	meme	55	écart
+B	comptabilite-cloture-banque-et-tresorerie.md	59	meme	59	écart
+B	regime-micro-et-reel.md	29	meme	29	juste
+B	charges-et-tva.md	12	meme	12	juste
+B	charges-et-tva.md	17	meme	17	différence admise 1
+B	charges-et-tva.md	19	meme	19	juste
+B	charges-et-tva.md	20	meme	20	différence admise 2
+B	charges-et-tva.md	21	meme	21	juste
+B	charges-et-tva.md	31	meme	31	juste
+B	charges-et-tva.md	51	meme	51	juste
+B	charges-et-tva.md	56	meme	56	juste
+B	charges-et-tva.md	57	meme	57	juste
+B	charges-et-tva.md	60	meme	60	juste
+B	charges-et-tva.md	85	meme	85	juste
+B	charges-et-tva.md	94	meme	94	différence admise 1
+B	prorata-et-credit-de-tva.md	20	meme	20	juste
+B	prorata-et-credit-de-tva.md	22	meme	22	juste
+B	prorata-et-credit-de-tva.md	33	meme	33	copie
+B	prorata-et-credit-de-tva.md	34	meme	34	écart
+B	prorata-et-credit-de-tva.md	42	meme	42	juste
+B	prorata-et-credit-de-tva.md	43	meme	43	juste
+B	prorata-et-credit-de-tva.md	44	meme	44	écart
+B	prorata-et-credit-de-tva.md	45	meme	45	juste
+B	prorata-et-credit-de-tva.md	49	meme	49	juste
+B	declaration-de-tva.md	15	meme	15	juste
+B	declaration-de-tva.md	16	meme	16	juste
+B	declaration-de-tva.md	17	meme	17	juste
+B	declaration-de-tva.md	20	meme	20	juste
+B	declaration-de-tva.md	22	meme	22	écart
+B	declaration-de-tva.md	22	meme	22	différence admise 1
+B	declaration-de-tva.md	23	meme	23	juste
+B	declaration-de-tva.md	24	meme	24	écart
+B	declaration-de-tva.md	27	meme	27	écart
+B	declaration-de-tva.md	27	meme	27	différence admise 1
+B	declaration-de-tva.md	28	meme	28	copie
+B	declaration-de-tva.md	29	meme	29	différence admise 1
+B	declaration-de-tva.md	30	meme	30	juste
+B	declaration-de-tva.md	31	meme	31	différence admise 1
+B	declaration-de-tva.md	32	meme	32	écart
+B	declaration-de-tva.md	33	meme	33	écart
+B	declaration-de-tva.md	36	meme	36	écart
+B	declaration-de-tva.md	36	meme	36	différence admise 1
+B	declaration-de-tva.md	37	meme	37	différence admise 2
+B	declaration-de-tva.md	38	meme	38	écart
+B	declaration-de-tva.md	40	meme	40	différence admise 1
+B	declaration-de-tva.md	42	meme	42	différence admise 1
+B	declaration-de-tva.md	43	meme	43	copie
+B	declaration-de-tva.md	46	meme	46	différence admise 1
+B	declaration-de-tva.md	47	meme	47	juste
+B	declaration-de-tva.md	47	meme	47	écart
+B	declaration-de-tva.md	52	meme	52	écart
+B	declaration-de-tva.md	53	meme	53	écart
+B	declaration-de-tva.md	55	meme	55	juste
+B	declaration-de-tva.md	66	meme	66	écart
+B	declaration-de-tva.md	74	meme	74	écart
+B	tva-exigible-et-regimes.md	30	meme	30	écart
+B	tva-exigible-et-regimes.md	70	meme	70	copie
+B	tva-exigible-et-regimes.md	87	meme	87	juste
+B	achats-et-stock.md	33	meme	33	juste
+B	achats-et-stock.md	68	meme	68	écart
+B	achats-et-stock.md	72	meme	72	juste
+B	achats-et-stock.md	75	meme	75	juste
+B	achats-et-stock.md	87	meme	87	juste
+B	achats-et-stock.md	88	meme	88	juste
+B	achats-et-stock.md	95	meme	95	juste
+B	livre-de-police-et-occasion.md	22	meme	22	juste
+B	livre-de-police-et-occasion.md	75	meme	75	juste
+B	livre-de-police-et-occasion.md	83	meme	83	juste
+B	facture-electronique.md	28	meme	28	juste
+B	facture-electronique.md	45	meme	45	juste
+B	facture-electronique.md	48	meme	48	différence admise 2
+B	facture-electronique.md	63	meme	63	écart
+C	isolation-cabinets.md	21	meme	21	écart
+C	isolation-cabinets.md	23	meme	23	juste
+C	isolation-cabinets.md	24	meme	24	juste
+C	isolation-cabinets.md	27	meme	27	juste
+C	isolation-cabinets.md	28	meme	28	juste
+C	isolation-cabinets.md	29	meme	29	juste
+C	isolation-cabinets.md	30	meme	30	juste
+C	isolation-cabinets.md	30	meme	30	différence admise 2
+C	isolation-cabinets.md	31	meme	31	différence admise 1
+C	isolation-cabinets.md	32	meme	32	juste
+C	isolation-cabinets.md	33	meme	33	juste
+C	isolation-cabinets.md	34	meme	34	juste
+C	isolation-cabinets.md	55	meme	55	écart
+C	isolation-cabinets.md	56	meme	56	table à part
+C	isolation-cabinets.md	57	meme	57	juste
+C	isolation-cabinets.md	58	meme	58	table à part
+C	isolation-cabinets.md	58	meme	58	écart
+C	isolation-cabinets.md	62	meme	62	juste
+C	isolation-cabinets.md	66	meme	66	copie
+C	isolation-cabinets.md	66	meme	66	juste
+C	isolation-cabinets.md	67	meme	67	copie
+C	isolation-cabinets.md	67	meme	67	juste
+C	isolation-cabinets.md	68	meme	68	différence admise 1
+C	isolation-cabinets.md	69	meme	69	écart
+C	isolation-cabinets.md	70	meme	70	écart
+C	isolation-cabinets.md	71	meme	71	juste
+C	isolation-cabinets.md	72	meme	72	juste
+C	isolation-cabinets.md	73	meme	73	différence admise 1
+C	isolation-cabinets.md	74	meme	74	différence admise 1
+C	isolation-cabinets.md	76	meme	76	écart
+C	isolation-cabinets.md	78	meme	78	copie
+C	isolation-cabinets.md	79	meme	79	juste
+C	isolation-cabinets.md	83	meme	83	juste
+C	isolation-espace-de-la-societe.md	34	meme	34	différence admise 1
+C	isolation-espace-de-la-societe.md	38	meme	38	juste
+C	isolation-espace-de-la-societe.md	41	meme	41	juste
+C	isolation-espace-de-la-societe.md	42	meme	42	juste
+C	isolation-espace-de-la-societe.md	44	meme	44	juste
+C	isolation-espace-de-la-societe.md	46	meme	46	juste
+C	isolation-espace-de-la-societe.md	47	meme	47	juste
+C	isolation-espace-de-la-societe.md	51	meme	51	juste
+C	isolation-espace-de-la-societe.md	58	meme	58	juste
+C	isolation-espace-de-la-societe.md	62	meme	62	juste
+C	isolation-espace-de-la-societe.md	65	meme	65	juste
+C	isolation-espace-de-la-societe.md	70	meme	70	juste
+C	isolation-espace-de-la-societe.md	73	meme	73	juste
+C	isolation-et-lectures.md	33	meme	33	juste
+C	isolation-et-lectures.md	35	meme	35	table à part
+C	isolation-et-lectures.md	36	meme	36	table à part
+C	isolation-et-lectures.md	44	meme	44	table à part
+C	isolation-et-lectures.md	45	meme	45	juste
+C	isolation-et-lectures.md	46	meme	46	écart
+C	isolation-et-lectures.md	48	meme	48	juste
+C	isolation-et-lectures.md	50	meme	50	juste
+C	isolation-et-lectures.md	51	meme	51	écart
+C	tables-de-la-base.md	37	meme	37	juste
+C	tables-de-la-base.md	38	meme	38	juste
+C	tables-de-la-base.md	52	meme	52	écart
+C	tables-de-la-base.md	53	meme	53	écart
+C	tables-de-la-base.md	58	meme	58	écart
+C	tables-de-la-base.md	125	meme	125	écart
+C	tables-de-la-base.md	127	meme	127	juste
+C	tables-de-la-base.md	203	meme	203	juste
+C	tables-de-la-base-suite.md	16	meme	16	écart
+C	tables-de-la-base-suite.md	19	meme	19	juste
+C	tables-de-la-base-suite.md	27	absent		juste
+C	vitesse-et-tables-de-totaux.md	38	meme	38	écart
+C	vitesse-et-tables-de-totaux.md	44	meme	44	table à part
+C	vitesse-et-tables-de-totaux.md	46	meme	46	juste
+C	vitesse-et-tables-de-totaux.md	46	meme	46	écart
+C	vitesse-et-tables-de-totaux.md	47	meme	47	table à part
+C	vitesse-et-tables-de-totaux.md	97	meme	97	écart
+C	donnees-personnelles.md	20	meme	20	juste
+C	donnees-personnelles.md	24	meme	24	juste
+C	donnees-personnelles.md	48	meme	48	écart
+C	donnees-personnelles.md	50	meme	50	écart
+C	donnees-personnelles.md	40	meme	40	juste
+C	donnees-personnelles.md	60	meme	60	juste
+C	donnees-personnelles.md	64	meme	64	juste
+C	donnees-personnelles.md	66	meme	66	juste
+C	emails-audit-fichiers.md	15	meme	15	écart
+C	emails-audit-fichiers.md	29	meme	29	juste
+C	emails-audit-fichiers.md	32	meme	32	écart
+C	emails-audit-fichiers.md	33	meme	33	écart
+C	emails-audit-fichiers.md	44	meme	44	différence admise 2
+C	emails-audit-fichiers.md	53	meme	53	juste
+C	emails-audit-fichiers.md	68	meme	68	juste
+C	emails-audit-fichiers.md	72	meme	72	juste
+C	emails-audit-fichiers.md	74	meme	74	juste
+C	emails-audit-fichiers.md	79	meme	79	juste
+C	emails-audit-fichiers.md	80	meme	80	juste
+C	emails-audit-fichiers.md	99	meme	99	juste
+C	demandes-repetees.md	23	meme	23	juste
+C	demandes-repetees.md	23	meme	23	juste
+C	demandes-repetees.md	25	meme	25	juste
+C	demandes-repetees.md	25	meme	25	copie
+C	demandes-repetees.md	26	meme	26	écart
+C	demandes-repetees.md	27	meme	27	écart
+C	demandes-repetees.md	27	meme	27	écart
+C	demandes-repetees.md	30	meme	30	juste
+C	conservation-et-effacements.md	17	meme	17	juste
+C	conservation-et-effacements.md	41	meme	41	écart
+C	conservation-et-effacements.md	44	meme	44	écart
+C	nouveau-piliqi.md	39	meme	39	juste
+C	CLAUDE.md	55	meme	55	juste
+C	declaration-de-tva.md	27	meme	27	écart
+C	declaration-de-tva.md	52	meme	52	juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fils_declaration.md	8	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fils_declaration.md	33	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fils_declaration.md	52	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/messages_declaration.md	8	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/messages_declaration.md	38	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/demandes_declaration.md	8	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/demandes_declaration.md	25	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/demandes_declaration.md	44	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/demandes_declaration.md	70	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_dossier_declaration.md	8	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_dossier_declaration.md	25	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_dossier_declaration.md	43	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_dossier_declaration.md	68	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fils_messages.md	4	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fils_messages.md	24	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fils_messages.md	30	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/messages.md	4	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/messages.md	33	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/messages.md	57	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/demandes_documents.md	4	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/demandes_documents.md	25	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_dossier.md	4	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_dossier.md	25	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/lectures_fils.md	26	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/lectures_fils.md	41	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/pieces_jointes_cabinet.md	17	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/pieces_deposees.md	18	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/pieces_deposees.md	25	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/documents_remis.md	8	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/documents_remis.md	17	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/suivis_pieces_cabinet.md	24	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/suivis_pieces_cabinet.md	64	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/suivis_pieces_cabinet.md	68	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_pieces.md	30	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_pieces.md	63	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/variables_paie.md	24	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/variables_paie.md	62	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/ca3_societe.md	8	nonregle		différence admise 1
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/ca3_societe.md	41	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/ca3_societe.md	77	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/estimations_is_societe.md	8	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/estimations_is_societe.md	58	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/exports_personnes.md	56	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/telechargements_documents.md	61	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/journal_audit.md	59	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fichiers_en_controle_societe.md	26	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fichiers_en_controle_societe.md	72	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/liens_cabinet.md	48	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/liens_cabinet.md	66	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/comptes_expert_comptable.md	42	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partages_dossier.md	35	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/etablissements_cabinet.md	32	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/autorisations_cabinet.md	28	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/referentiel_autorisations_cabinet.md	17	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/users.md	23	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/users.md	72	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/decisions_associes.md	39	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/charges.md	81	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/credits_de_tva.md	50	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/fournisseurs.md	8	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/suspensions_societe.md	69	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/ouvertures_editeur.md	72	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/jetons_api.md	65	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/moyens_paiement_abonnement.md	63	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/referentiel_autorisations_etablissement.md	95	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-03-cabinet-et-dossiers.md	33	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-14-echanges-cabinet-client.md	3	nonregle		copie
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-14-echanges-cabinet-client.md	15	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-14-echanges-cabinet-client.md	16	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-14-echanges-cabinet-client.md	17	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-14-echanges-cabinet-client.md	18	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-15-autres-missions-du-cabinet.md	3	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-index.md	312	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-index.md	313	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-index.md	314	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-index.md	315	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	221	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	222	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	223	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	224	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	314	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	322	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	331	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	339	nonregle		table à part
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/0-controle-verifier-isolation.md	358	nonregle		table à part
+C	plan-parties/donnees/tables-par-partie.tsv	69	nonregle		table à part
+C	plan-parties/donnees/tables-par-partie.tsv	108	nonregle		table à part
+C	plan-parties/donnees/tables-par-partie.tsv	168	nonregle		table à part
+C	plan-parties/donnees/tables-par-partie.tsv	225	nonregle		table à part
+C	plan-parties/donnees/tables-par-partie.tsv	70	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	109	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	167	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	224	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	208	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	137	nonregle		table à part
+C	plan-parties/donnees/tables-par-partie.tsv	204	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	79	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	322	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	276	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	226	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	141	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	52	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	94	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	194	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	18	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	29	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	92	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	321	nonregle		juste
+C	plan-parties/decoupage/cabinet.json	283	nonregle		juste
+C	plan-parties/decoupage/cabinet.json	288	nonregle		juste
+C	plan-parties/decoupage/cabinet.json	311	nonregle		écart
+C	plan-parties/decoupage/cabinet.json	325	nonregle		table à part
+C	plan-parties/decoupage/cabinet.json	328	nonregle		table à part
+C	plan-parties/decoupage/cabinet.json	332	nonregle		table à part
+C	plan-parties/decoupage/cabinet.json	336	nonregle		table à part
+C	plan-parties/decoupage/cabinet.json	367	nonregle		table à part
+C	plan-parties/decoupage/cabinet.json	370	nonregle		table à part
+C	plan-parties/decoupage/cabinet.json	374	nonregle		table à part
+C	plan-parties/decoupage/cabinet.json	378	nonregle		table à part
+C	plan-parties/decoupage/cabinet.json	3145	nonregle		copie
+C	plan-parties/decoupage/societe.json	271	nonregle		juste
+C	plan-parties/decoupage/societe.json	2585	nonregle		juste
+C	plan-parties/decoupage/societe.json	3726	nonregle		écart
+C	plan-parties/decoupage/societe.json	5377	nonregle		table à part
+C	maquette/maquette-et-cahier/en-cours/images-module-15/N15.4-rattachement-au-cabinet.html	4534	nonregle		copie
+C	isolation-cabinets.md	47	meme	47	juste
+C	isolation-cabinets.md	59	meme	59	différence admise 1
+C	isolation-cabinets.md	60	meme	60	écart
+C	isolation-cabinets.md	64	meme	64	juste
+C	isolation-espace-de-la-societe.md	35	meme	35	juste
+C	isolation-espace-de-la-societe.md	36	meme	36	différence admise 1
+C	isolation-et-lectures.md	74	meme	74	juste
+C	isolation-et-lectures.md	93	meme	93	juste
+C	isolation-et-lectures.md	95	meme	95	juste
+C	vitesse-et-tables-de-totaux.md	45	meme	45	juste
+C	isolation-cabinets.md	18	meme	18	juste
+C	isolation-cabinets.md	19	meme	19	différence admise 2
+C	isolation-cabinets.md	20	meme	20	juste
+C	isolation-cabinets.md	35	meme	35	juste
+C	isolation-cabinets.md	36	meme	36	juste
+C	isolation-cabinets.md	37	meme	37	juste
+C	isolation-cabinets.md	46	meme	46	juste
+C	isolation-cabinets.md	48	meme	48	juste
+C	isolation-cabinets.md	50	meme	50	différence admise 2
+C	isolation-cabinets.md	51	meme	51	différence admise 2
+C	isolation-cabinets.md	52	meme	52	différence admise 2
+C	isolation-cabinets.md	53	meme	53	juste
+C	isolation-cabinets.md	54	meme	54	juste
+C	isolation-cabinets.md	63	meme	63	juste
+C	isolation-espace-de-la-societe.md	26	meme	26	juste
+C	isolation-espace-de-la-societe.md	54	meme	54	juste
+C	isolation-espace-de-la-societe.md	59	meme	59	juste
+C	isolation-espace-de-la-societe.md	64	meme	64	juste
+C	isolation-espace-de-la-societe.md	69	meme	69	juste
+C	isolation-et-lectures.md	49	meme	49	juste
+C	isolation-et-lectures.md	71	meme	71	juste
+C	isolation-et-lectures.md	73	meme	73	juste
+C	isolation-et-lectures.md	83	meme	83	juste
+C	isolation-et-lectures.md	97	meme	97	juste
+C	isolation-et-lectures.md	98	meme	98	juste
+C	vitesse-et-tables-de-totaux.md	49	meme	49	juste
+C	vitesse-et-tables-de-totaux.md	50	meme	50	juste
+C	vitesse-et-tables-de-totaux.md	51	meme	51	juste
+C	vitesse-et-tables-de-totaux.md	52	meme	52	juste
+C	vitesse-et-tables-de-totaux.md	53	meme	53	juste
+C	vitesse-et-tables-de-totaux.md	54	meme	54	juste
+C	vitesse-et-tables-de-totaux.md	76	meme	76	juste
+C	tables-de-la-base-suite.md	18	meme	18	juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/suivis_pieces_cabinet.md	81	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/suivis_pieces_cabinet.md	97	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/suivis_pieces_cabinet.md	99	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_pieces.md	79	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_pieces.md	83	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/questions_pieces.md	85	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/charges.md	70	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/pieces_de_charge.md	73	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/pieces_de_charge.md	40	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-13-production-comptable-du-cabinet.md	5	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	274	nonregle		écart
+C	plan-parties/donnees/tables-par-partie.tsv	86	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	152	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	122	nonregle		juste
+C	plan-parties/donnees/tables-par-partie.tsv	199	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/declarations_fiscales.md	38	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/plaquettes.md	27	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-10-charges-et-tva.md	3	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-10-charges-et-tva.md	13	nonregle		différence admise 1
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/partie-15-autres-missions-du-cabinet.md	28	nonregle		écart
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/associes.md	38	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/distributions.md	35	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/dsn_societe.md	40	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/totaux_paie_mois.md	38	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/reglages_missions_societe.md	34	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/decisions_associes.md	36	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/remboursements_credit_tva.md	32	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/enregistrements_fiscaux.md	52	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/pieces_fournisseur.md	89	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/rib_fournisseurs.md	73	nonregle		juste
+C	maquette/maquette-et-cahier/cahier/2-base-de-donnees/pieces_jointes_fournisseurs.md	63	nonregle		juste
+D	ecritures	cabinet/ecritures	nonregle		comptabilité en double
+D	lignes_ecriture	cabinet/ecritures	nonregle		comptabilité en double
+D	periodes_comptables	cabinet/ecritures	nonregle		comptabilité en double
+D	journaux_dossier	cabinet/comptes	nonregle		comptabilité en double
+D	comptes_dossier	cabinet/comptes	nonregle		comptabilité en double
+D	tiers_dossier	cabinet/comptes	nonregle		comptabilité en double
+D	lettrages	cabinet/comptes	nonregle		comptabilité en double
+D	lignes_lettrage	cabinet/comptes	nonregle		comptabilité en double
+D	lignes_a_lettrer	societe/lettrage	nonregle		comptabilité en double
+D	comptes_bancaires_dossier	cabinet/banque	nonregle		comptabilité en double
+D	comptes_bancaires_societe	societe/banque	nonregle		écart
+D	releves_bancaires	cabinet/banque	nonregle		comptabilité en double
+D	operations_bancaires_dossier	cabinet/banque	nonregle		comptabilité en double
+D	operations_bancaires	societe/banque	nonregle		écart
+D	rapprochements_bancaires	cabinet/banque	nonregle		comptabilité en double
+D	exercices_dossier	cabinet/fiche	nonregle		comptabilité en double
+D	clotures_exercice_dossier	cabinet/controles	nonregle		comptabilité en double
+D	fec_generes	cabinet/ecritures	nonregle		comptabilité en double
+D	imports_ecritures	cabinet/ecritures	nonregle		comptabilité en double
+D	travaux_inventaire	cabinet/ecritures	nonregle		comptabilité en double
+D	immobilisations	societe/immobilisations	nonregle		comptabilité en double
+D	annuites_amortissement	societe/immobilisations	nonregle		comptabilité en double
+D	pieces_dossier	cabinet/pieces	nonregle		comptabilité en double
+D	propositions_ecriture	cabinet/pieces	nonregle		comptabilité en double
+D	soldes_comptes_dossier_jour	cabinet/ecritures	nonregle		comptabilité en double
+D	soldes_comptes_jour	societe/ecritures	nonregle		écart
+D	pcg_comptes	societe/grand-livre-et-balance	nonregle		juste
+D	controles_revision	cabinet/controles	nonregle		comptabilité en double
+D	revisions_cycle	cabinet/controles	nonregle		à garder du cabinet après la fin du lien
+D	visas_revision	cabinet/controles	nonregle		à garder du cabinet après la fin du lien
+D	feuilles_travail	cabinet/controles	nonregle		à garder du cabinet après la fin du lien
+D	points_en_suspens	cabinet/controles	nonregle		à garder du cabinet après la fin du lien
+D	cycles_revision	cabinet/methodes-du-cabinet	nonregle		outil interne du cabinet
+D	modeles_ecriture	cabinet/methodes-du-cabinet	nonregle		outil interne du cabinet
+D	regles_affectation	cabinet/methodes-du-cabinet	nonregle		outil interne du cabinet
+D	correspondances_liasse_cabinet	cabinet/conseil-et-is	nonregle		outil interne du cabinet
+D	declarations_fiscales	cabinet/echeancier	nonregle		outil interne du cabinet
+D	plaquettes	cabinet/conseil-et-is	nonregle		à garder du cabinet après la fin du lien
+D	chronologies_controle	cabinet/conseil-et-is	nonregle		outil interne du cabinet
+D	parametres_fiscaux_dossier	cabinet/fiche	nonregle		écart
+D	(comptes annuels, liasses préparées, bilans d'ouverture et leurs fichiers, pièces internes, désignations de comptes, documentation)	societe/cloture-de-l-exercice, societe/tenue-de-l-exercice, societe/grand-livre-et-balance	nonregle		écart
+D	documents_remis	cabinet/echanges	nonregle		à garder du cabinet après la fin du lien
+D	attestations	cabinet/conseil-et-is	nonregle		à garder du cabinet après la fin du lien
+D	echeances_dossier	cabinet/echeancier	nonregle		outil interne du cabinet
+D	correspondances_liasse	cabinet/conseil-et-is	nonregle		juste
+D	production-comptable-du-cabinet.md	15	meme	15	comptabilité en double
+D	production-comptable-du-cabinet.md	16	meme	16	comptabilité en double
+D	production-comptable-du-cabinet.md	17	meme	17	comptabilité en double
+D	production-comptable-du-cabinet.md	18	meme	18	comptabilité en double
+D	production-comptable-du-cabinet.md	19	meme	19	outil interne du cabinet
+D	production-comptable-du-cabinet.md	20	meme	20	comptabilité en double
+D	production-comptable-du-cabinet.md	21	meme	21	écart
+D	production-comptable-du-cabinet.md	22	meme	22	comptabilité en double
+D	production-comptable-du-cabinet.md	23	meme	23	juste
+D	production-comptable-du-cabinet.md	24	meme	24	comptabilité en double
+D	production-comptable-du-cabinet.md	25	meme	25	comptabilité en double
+D	production-comptable-du-cabinet.md	26	meme	26	comptabilité en double
+D	production-comptable-du-cabinet.md	27	meme	27	outil interne du cabinet
+D	production-comptable-du-cabinet.md	36	meme	36	juste
+D	production-comptable-du-cabinet.md	37	meme	37	à garder du cabinet après la fin du lien
+D	production-comptable-du-cabinet.md	38	meme	38	comptabilité en double
+D	comptabilite.md	8	meme	8	écart
+D	comptabilite.md	12	meme	12	écart
+D	comptabilite.md	13	meme	13	juste
+D	comptabilite.md	14	meme	14	comptabilité en double
+D	comptabilite.md	15	meme	15	écart
+D	comptabilite.md	16	meme	16	juste
+D	comptabilite.md	17	meme	17	comptabilité en double
+D	comptabilite.md	18	meme	18	juste
+D	comptabilite.md	19	meme	19	écart
+D	comptabilite.md	20	meme	20	juste
+D	comptabilite.md	21	meme	21	juste
+D	comptabilite.md	23	meme	23	juste
+D	comptabilite.md	27	meme	27	écart
+D	comptabilite.md	30	meme	30	juste
+D	comptabilite.md	32	meme	32	juste
+D	comptabilite.md	33	meme	33	juste
+D	comptabilite.md	38	meme	38	comptabilité en double
+D	comptabilite.md	39	meme	39	comptabilité en double
+D	comptabilite.md	52	meme	52	juste
+D	comptabilite.md	72	meme	72	écart
+D	comptabilite.md	76	meme	76	comptabilité en double
+D	comptabilite-cloture-banque-et-tresorerie.md	15	meme	15	juste
+D	comptabilite-cloture-banque-et-tresorerie.md	20	meme	20	comptabilité en double
+D	comptabilite-cloture-banque-et-tresorerie.md	24	meme	24	écart
+D	comptabilite-cloture-banque-et-tresorerie.md	29	meme	29	juste
+D	comptabilite-cloture-banque-et-tresorerie.md	30	meme	30	juste
+D	comptabilite-cloture-banque-et-tresorerie.md	33	meme	33	écart
+D	comptabilite-cloture-banque-et-tresorerie.md	35	meme	35	écart
+D	comptabilite-cloture-banque-et-tresorerie.md	39	meme	39	écart
+D	comptabilite-cloture-banque-et-tresorerie.md	47	meme	47	comptabilité en double
+D	comptabilite-cloture-banque-et-tresorerie.md	55	meme	55	écart
+D	comptabilite-cloture-banque-et-tresorerie.md	59	meme	59	écart
+D	regime-micro-et-reel.md	26	meme	26	juste
+D	regime-micro-et-reel.md	28	meme	28	juste
+D	regime-micro-et-reel.md	31	meme	31	écart
+D	charges-et-tva.md	38	meme	38	écart
+D	tva-exigible-et-regimes.md	30	meme	30	écart
+D	tva-exigible-et-regimes.md	87	meme	87	écart
+D	declaration-de-tva.md	28	meme	28	juste
+D	declaration-de-tva.md	74	meme	74	écart
+D	prorata-et-credit-de-tva.md	44	meme	44	écart
+D	guichet-unique-oss.md	29	meme	29	juste
+D	guichet-unique-oss.md	82	meme	82	juste
+D	methodes-du-cabinet.md	16	meme	16	outil interne du cabinet
+D	methodes-du-cabinet.md	19	meme	19	outil interne du cabinet
+D	methodes-du-cabinet.md	21	meme	21	écart
+D	methodes-du-cabinet.md	23	meme	23	outil interne du cabinet
+D	methodes-du-cabinet.md	24	meme	24	outil interne du cabinet
+D	methodes-du-cabinet.md	27	meme	27	outil interne du cabinet
+D	methodes-du-cabinet.md	29	meme	29	outil interne du cabinet
+D	methodes-du-cabinet.md	30	meme	30	outil interne du cabinet
+D	methodes-du-cabinet.md	31	meme	31	outil interne du cabinet
+D	methodes-du-cabinet.md	37	meme	37	outil interne du cabinet
+D	methodes-du-cabinet.md	39	meme	39	outil interne du cabinet
+D	methodes-du-cabinet.md	42	meme	42	outil interne du cabinet
+D	methodes-du-cabinet.md	43	meme	43	comptabilité en double
+D	methodes-du-cabinet.md	51	meme	51	à garder du cabinet après la fin du lien
+D	methodes-du-cabinet.md	52	meme	52	juste
+D	methodes-du-cabinet.md	54	meme	54	outil interne du cabinet
+D	methodes-du-cabinet.md	55	meme	55	outil interne du cabinet
+D	missions-du-cabinet.md	22	meme	22	juste
+D	missions-du-cabinet.md	42	meme	42	juste
+D	missions-du-cabinet.md	43	meme	43	juste
+D	equipe-du-cabinet.md	33	meme	33	juste
+D	equipe-du-cabinet.md	38	meme	38	juste
+D	equipe-du-cabinet.md	39	meme	39	juste
+D	equipe-du-cabinet.md	52	meme	52	outil interne du cabinet
+D	equipe-du-cabinet.md	59	meme	59	juste
+D	equipe-du-cabinet.md	72	meme	72	à garder du cabinet après la fin du lien
+D	equipe-du-cabinet.md	74	meme	74	à garder du cabinet après la fin du lien
+D	equipe-du-cabinet.md	77	meme	77	à garder du cabinet après la fin du lien
+D	isolation-cabinets.md	30	meme	30	écart
+D	isolation-cabinets.md	30	meme	30	à garder du cabinet après la fin du lien
+D	isolation-cabinets.md	31	meme	31	comptabilité en double
+D	isolation-cabinets.md	32	meme	32	écart
+D	isolation-cabinets.md	36	meme	36	juste
+D	isolation-cabinets.md	52	meme	52	comptabilité en double
+D	isolation-cabinets.md	68	meme	68	comptabilité en double
+D	isolation-cabinets.md	69	meme	69	écart
+D	isolation-et-lectures.md	34	meme	34	écart
+D	isolation-et-lectures.md	36	meme	36	comptabilité en double
+D	isolation-et-lectures.md	49	meme	49	comptabilité en double
+D	isolation-espace-de-la-societe.md	54	meme	54	écart
+D	cabinet-hors-des-etablissements.md	39	meme	39	comptabilité en double
+D	cabinet-hors-des-etablissements.md	39	meme	39	à garder du cabinet après la fin du lien
+D	cabinet-hors-des-etablissements.md	40	meme	40	comptabilité en double
+D	cabinet-hors-des-etablissements.md	42	meme	42	comptabilité en double
+D	cabinet-hors-des-etablissements.md	44	meme	44	écart
+D	cabinet-hors-des-etablissements.md	44	meme	44	comptabilité en double
+D	cabinets.md	15	meme	15	juste
+D	cabinets.md	16	meme	16	écart
+D	cabinets.md	69	meme	69	écart
+D	cabinets.md	82	meme	82	juste
+D	cabinets.md	92	meme	92	comptabilité en double
+D	cabinets.md	93	meme	93	comptabilité en double
+D	tables-de-la-base.md	47	meme	47	juste
+D	tables-de-la-base.md	50	meme	50	juste
+D	tables-de-la-base.md	127	meme	127	juste
+D	tables-de-la-base-suite.md	16	meme	16	écart
+D	vitesse-et-tables-de-totaux.md	18	meme	18	comptabilité en double
+D	vitesse-et-tables-de-totaux.md	19	meme	19	juste
+D	vitesse-et-tables-de-totaux.md	42	meme	42	comptabilité en double
+D	vitesse-et-tables-de-totaux.md	68	meme	68	comptabilité en double
+D	vitesse-et-tables-de-totaux.md	70	meme	70	comptabilité en double
+D	vitesse-et-tables-de-totaux.md	71	meme	71	comptabilité en double
+D	vitesse-et-tables-de-totaux.md	72	meme	72	comptabilité en double
+D	vitesse-et-tables-de-totaux.md	73	meme	73	comptabilité en double
+D	conservation-et-effacements.md	18	meme	18	écart
+D	abonnements-formules.md	23	meme	23	juste
+D	abonnements-formules.md	32	meme	32	écart
+D	abonnements-formules.md	44	meme	44	juste
+D	abonnements-formules.md	46	meme	46	juste
+D	demandes-repetees.md	20	meme	20	comptabilité en double
+D	demandes-repetees.md	27	meme	27	outil interne du cabinet
+D	emails-audit-fichiers.md	91	meme	91	écart
+D	emails-audit-fichiers.md	60	meme	60	juste
+D	tableau-de-bord.md	47	meme	47	écart
+D	tableau-de-bord.md	48	meme	48	écart
+D	connexion-et-securite.md	33	meme	33	juste
+D	ecrans.md	105	meme	105	écart
+D	nouveau-piliqi.md	21	meme	21	écart
+D	lois-a-relire.md	121	meme	121	écart
+D	lois-a-relire.md	150	meme	150	écart
+D	CLAUDE.md	56	meme	56	écart
+D	decoupage/cabinet.json	499	nonregle		comptabilité en double
+D	decoupage/cabinet.json	1139	nonregle		écart
+D	decoupage/cabinet.json	1297	nonregle		écart
+D	decoupage/cabinet.json	1413	nonregle		comptabilité en double
+D	decoupage/societe.json	1912	nonregle		comptabilité en double
+D	decoupage/societe.json	5368	nonregle		comptabilité en double
+D	cahier/2/partie-13-production-comptable-du-cabinet.md	5	nonregle		comptabilité en double
+D	cahier/2/partie-11-banque-de-la-societe.md	3	nonregle		écart
+D	comptabilite-cloture-banque-et-tresorerie.md	25	meme	25	juste
+D	isolation-cabinets.md	20	meme	20	juste
+D	isolation-cabinets.md	33	meme	33	juste
+D	missions-du-cabinet.md	15	deplace	15	écart
+D	regime-micro-et-reel.md	12	meme	12	juste
+D	regime-micro-et-reel.md	29	meme	29	juste
+D	production-comptable-du-cabinet.md	31	meme	31	outil interne du cabinet
+D	isolation-cabinets.md	66	meme	66	comptabilité en double
+D	isolation-cabinets.md	37	meme	37	juste
+D	production-comptable-du-cabinet.md	39	meme	39	écart
+D	equipe-du-cabinet.md	36	meme	36	juste
+D	equipe-du-cabinet.md	36	meme	36	écart
+D	equipe-du-cabinet.md	73	meme	73	écart
+D	facture-electronique.md	63	meme	63	écart
+D	comptabilite-cloture-banque-et-tresorerie.md	61	meme	61	juste
+D	cabinets-suite.md	66	meme	66	écart
+D	comptabilite.md	60	meme	60	juste
+D	comptabilite.md	79	meme	79	juste
+D	vitesse-et-tables-de-totaux.md	69	meme	69	juste

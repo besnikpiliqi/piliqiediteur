@@ -1,0 +1,3573 @@
+{
+ "partie": "etablissement/devis",
+ "ecrans": [
+  {
+   "code": "E23.1",
+   "galerie": "E23.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/E23.1-lien-de-paiement-refus-devis.html",
+     "titre": "Lien de paiement refusé : devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis DEV-MTR-2027-000074",
+     "Devis",
+     "Réponse en ligne du client",
+     "Envois",
+     "Lignes",
+     "Totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date et heure",
+       "Nature",
+       "Destinataire",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "27/11/2027 à 09:30",
+       "Rappel",
+       "compta@sasnettoyagepr.example",
+       "Remis au serveur du destinataire",
+       "Voir le message envoyé"
+      ]
+     },
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "CAB-USBC1",
+       "Câble USB-C 1 m",
+       "2",
+       "10,75 €",
+       "12,90 €",
+       "—",
+       "20 %",
+       "21,50 €",
+       "4,30 €",
+       "25,80 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "DEV-MTR-2027-000074"
+     ],
+     [
+      "Statut",
+      "Envoyé"
+     ],
+     [
+      "Client",
+      "SAS Nettoyage Pro Est"
+     ],
+     [
+      "Dernier envoi le",
+      "23/11/2027"
+     ],
+     [
+      "Valide jusqu’au",
+      "23/12/2027"
+     ],
+     [
+      "Accepté le",
+      "—"
+     ],
+     [
+      "Transformé en facture",
+      "—"
+     ],
+     [
+      "Transformation en facture",
+      "—"
+     ],
+     [
+      "Total HT",
+      "407,34 €"
+     ],
+     [
+      "Total TVA",
+      "81,46 €"
+     ],
+     [
+      "Total TTC",
+      "488,80 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Lien de paiement",
+     "intitules": [
+      "Lien de paiement"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "F7.4 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Nouvelle version",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Rappeler au client",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Renvoyer par e-mail",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Retirer le lien de réponse",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "mène à",
+     "cible": "E23.2 · E-mail : envoi d’une facture avec « Payer en ligne »",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Créer le lien",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E6.7 · Clôture",
+     "partie_cible": "etablissement/clotures-de-caisse",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E23.1 · Fiche d’une facture : payée en ligne",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-23/E23.1-lien-de-paiement-refus-devis.html"
+    }
+   ]
+  },
+  {
+   "code": "E26.5",
+   "galerie": "E26.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/E26.5-liste-devis-telephone.html",
+     "titre": "« Devis » sur téléphone, en cartes",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Brouillon",
+       "Envoyé",
+       "Accepté",
+       "Refusé",
+       "Expiré",
+       "Transformé en facture",
+       "Expirent dans les 7 jours",
+       "À transformer en facture"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Client",
+      "SAS Nettoyage Pro Est"
+     ],
+     [
+      "Statut",
+      "Transformé en facture"
+     ],
+     [
+      "TTC",
+      "223,90 €"
+     ],
+     [
+      "Validité",
+      "13/11/2027"
+     ],
+     [
+      "À faire",
+      "À transformer en facture"
+     ]
+    ],
+    "cartes": [
+     "DEV-MTR-2027-000078Créé le 14/10/2027ClientSAS Nettoyage Pro EstStatutTransformé en factureTTC223,90 €Validité13/11/2027DEV-MTR-2027-000077C"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Client ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Devis72 devis attendent une réponse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Expirent sous 7 jours1205,90 € à relancer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Numéro ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Statut ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "TTC ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Validité ↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "À envoyer11 brouillon",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "À transformer en facture159,80 € acceptés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Nouveau devisN",
+     "sorte": "mène à",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Voir DEV-MTR-2027-000082",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    },
+    {
+     "libelle": "Voir le brouillon",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/E26.5-liste-devis-telephone.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.1",
+   "galerie": "E7.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/E7.1-devis-colonne-envoi.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.1-devis-etat-retracte.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.1-devis-filtres-retracte-et-hors-etablissement.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.1-devis-nouvelle-version-remplace.html",
+     "titre": "Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Client↕",
+       "Statut↕",
+       "Envoi↕",
+       "TTC↕",
+       "Validité↕",
+       "À faire",
+       "Actions"
+      ],
+      "exemple": [
+       "DEV-MTR-2027-000078Créé le 14/10/2027",
+       "SAS Nettoyage Pro Est",
+       "Transformé en facture",
+       "Remis au serveur du destinataire",
+       "223,90 €",
+       "13/11/2027",
+       "",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Client↕",
+       "Statut↕",
+       "TTC↕",
+       "Validité↕",
+       "À faire",
+       "Actions"
+      ],
+      "exemple": [
+       "DEV-MTR-2027-000078Créé le 14/10/2027",
+       "SAS Nettoyage Pro Est",
+       "Transformé en facture",
+       "223,90 €",
+       "13/11/2027",
+       "",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Brouillon",
+       "Envoyé",
+       "Accepté",
+       "Refusé",
+       "Expiré",
+       "Transformé en facture",
+       "Expirent dans les 7 jours",
+       "À transformer en facture"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Client↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Devis72 devis attendent une réponse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Envoi↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Expirent sous 7 jours1205,90 € à relancer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Statut↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Validité↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "À envoyer11 brouillon",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "À transformer en facture159,80 € acceptés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Voir DEV-MTR-2027-000070",
+     "sorte": "mène à",
+     "cible": "N7.1 · Fiche d’un devis refusé · PILIQI",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    },
+    {
+     "libelle": "Voir le brouillon",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.1-devis-colonne-envoi.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.2",
+   "galerie": "E7.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/E7.2-devis-envoyer-par-e-mail-apercu-et-copie.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-devis-envoyer-par-e-mail-message-trop-long.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-devis-modifier-confirmation.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-devis-noter-le-refus.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-devis-noter-une-retractation.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-devis-rappeler-au-client.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-devis-retirer-le-lien-confirmation.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-devis-retractation-en-ligne-recue.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-fiche-devis-accepte-envois.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-fiche-devis-accepte-retractation.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-fiche-devis-brouillon.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-fiche-devis-envoye-envois.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.2-fiche-devis-retracte.html",
+     "titre": "Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis (brouillon)",
+     "Devis",
+     "Lignes",
+     "Totaux",
+     "Devis DEV-MTR-2027-000074",
+     "Réponse en ligne du client",
+     "Devis DEV-MTR-2027-000079",
+     "Envois",
+     "Totaux et règlement",
+     "Devis DEV-MTR-2027-000076"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "VTR-IP15",
+       "Verre trempé iPhone 15",
+       "2",
+       "12,42 €",
+       "14,90 €",
+       "—",
+       "20 %",
+       "24,83 €",
+       "4,97 €",
+       "29,80 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date et heure",
+       "Nature",
+       "Destinataire",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "03/12/2027 à 09:41",
+       "Confirmation d’acceptation",
+       "camille.roux@courriel.example",
+       "Remis au serveur du destinataire",
+       "Voir le message envoyé"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "Brouillon (pas encore envoyé)"
+     ],
+     [
+      "Statut",
+      "Brouillon"
+     ],
+     [
+      "Client",
+      "Place de marché en ligne"
+     ],
+     [
+      "Dernier envoi le",
+      "—"
+     ],
+     [
+      "Valide jusqu’au",
+      "01/01/2028"
+     ],
+     [
+      "Accepté le",
+      "—"
+     ],
+     [
+      "Transformé en facture",
+      "—"
+     ],
+     [
+      "Transformation en facture",
+      "—"
+     ],
+     [
+      "Total HT",
+      "65,50 €"
+     ],
+     [
+      "Total TVA",
+      "13,11 €"
+     ],
+     [
+      "Total TTC",
+      "78,61 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Envoyer par e-mail",
+     "intitules": [
+      "Envoyer par e-mail"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Adresse e-mail du client*",
+       "type": "email",
+       "nom": "email",
+       "obligatoire": true
+      },
+      {
+       "libelle": "Objet",
+       "type": "input"
+      },
+      {
+       "libelle": "Message (facultatif)Ajouté au texte de l’e-mail, avant votre signature.",
+       "type": "textarea",
+       "nom": "message"
+      },
+      {
+       "libelle": "M’envoyer une copie",
+       "type": "checkbox"
+      },
+      {
+       "libelle": "Message (facultatif)Bonjour, voici le devis pour la réparation. voici le devis pour la réparation. v",
+       "type": "textarea",
+       "nom": "message"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouvelle version du devis",
+     "intitules": [
+      "Nouvelle version du devis"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif (facultatif)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter le refus",
+     "intitules": [
+      "Noter le refus"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date du refus*Au plus tôt la date d’émission du devis, au plus tard aujourd’hui.",
+       "type": "input",
+       "nom": "date"
+      },
+      {
+       "libelle": "Motif (facultatif)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter une rétractation",
+     "intitules": [
+      "Noter une rétractation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date de réception*Au plus tôt le jour de l’acceptation (03/12/2027), au plus tard aujourd’hui, et pe",
+       "type": "input",
+       "nom": "x"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Rappeler au client",
+     "intitules": [
+      "Rappeler au client"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Adresse e-mail du client*",
+       "type": "input",
+       "nom": "x"
+      },
+      {
+       "libelle": "Message (facultatif)Ajouté au texte de l’e-mail, avant votre signature.",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer le lien de réponse",
+     "intitules": [
+      "Retirer le lien de réponse"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif (facultatif)",
+       "type": "textarea"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.2-devis-envoyer-par-e-mail-apercu-et-copie.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "affiche",
+     "cible": "F7.4 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-07/E7.2-fiche-devis-envoye-envois.html"
+    },
+    {
+     "libelle": "Dupliquer",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/E7.2-fiche-devis-brouillon.html"
+    },
+    {
+     "libelle": "Envoyer",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/E7.2-devis-envoyer-par-e-mail-apercu-et-copie.html"
+    },
+    {
+     "libelle": "Envoyer par e-mailLe client reçoit un lien secret propre à cet envoi, pour lire le devis en entier et l’accepter ou le r",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.2-devis-envoyer-par-e-mail-apercu-et-copie.html"
+    },
+    {
+     "libelle": "Imprimer un bon de livraison",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.2-fiche-devis-accepte-envois.html"
+    },
+    {
+     "libelle": "Noter le refus",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/E7.2-devis-noter-le-refus.html"
+    },
+    {
+     "libelle": "Noter une rétractation",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/E7.2-devis-noter-une-retractation.html"
+    },
+    {
+     "libelle": "Nouvelle version",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-fiche-devis-envoye-envois.html"
+    },
+    {
+     "libelle": "Rappeler au client",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-fiche-devis-envoye-envois.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-devis-modifier-confirmation.html"
+    },
+    {
+     "libelle": "Renvoyer par e-mail",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-devis-modifier-confirmation.html"
+    },
+    {
+     "libelle": "Retirer le lien de réponse",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-devis-modifier-confirmation.html"
+    },
+    {
+     "libelle": "Retirer le lien de réponseLe client ne pourra plus accepter ni refuser ce devis en ligne. Un nouvel envoi par e-mail lui",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.2-devis-retirer-le-lien-confirmation.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "affiche",
+     "cible": "N7.3 · Aperçu de l’e-mail",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-07/E7.2-devis-retractation-en-ligne-recue.html"
+    },
+    {
+     "libelle": "Émettre",
+     "sorte": "affiche",
+     "cible": "E7.3 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-07/E7.2-fiche-devis-brouillon.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "F7.4 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.2-devis-modifier-confirmation.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.2-devis-envoyer-par-e-mail-apercu-et-copie.html"
+    },
+    {
+     "libelle": "Noter l’acceptation",
+     "sorte": "mène à",
+     "cible": "F7.4 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.2-devis-noter-le-refus.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.2-devis-envoyer-par-e-mail-apercu-et-copie.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "mène à",
+     "cible": "N7.3 · Envois",
+     "partie_cible": "etablissement/relances",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.2-devis-noter-une-retractation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-devis-modifier-confirmation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-devis-modifier-confirmation.html"
+    },
+    {
+     "libelle": "Noter la rétractation",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-devis-noter-une-retractation.html"
+    },
+    {
+     "libelle": "Noter le refus",
+     "sorte": "affiche",
+     "cible": "N7.1 · Fiche d’un devis refusé · PILIQI",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/E7.2-devis-noter-le-refus.html"
+    },
+    {
+     "libelle": "Nouvelle version",
+     "sorte": "affiche",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/E7.2-devis-modifier-confirmation.html"
+    },
+    {
+     "libelle": "Rappeler",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.2-devis-rappeler-au-client.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.3",
+   "galerie": "E7.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/E7.3-creer-devis-intervention-urgente.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.3-creer-devis-particulier-execution-et-validite.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.3-creer-devis-particulier-execution-manquante.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.3-creer-devis-pas-de-droit-de-retractation.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.3-creer-devis-professionnel-protege.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.3-creer-devis-signe-hors-de-l-etablissement.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/E7.3-devis-mediateur-manquant.html",
+     "titre": "Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer Devis",
+     "Devis",
+     "Lignes",
+     "Devis (brouillon)",
+     "Totaux et règlement"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "ECR-A15",
+       "Écran de remplacement Galaxy A15",
+       "1",
+       "65,83 €",
+       "79,00 €",
+       "—",
+       "20 %",
+       "65,83 €",
+       "13,17 €",
+       "79,00 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Valide jusqu’au",
+      "type": "text",
+      "nom": "val"
+     },
+     {
+      "libelle": "Nature de l’opération* TVA française, quel que soit le client : tickets, remises dans l’établissemen",
+      "type": "select",
+      "nom": "nat",
+      "choix": [
+       "Vente en France",
+       "Export hors UE expédié par l’établissement",
+       "Livraison vers un DOM"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Date prévue de la livraison ou de la prestationFacultative : imprimée sur le devis, la facture tirée",
+      "type": "text",
+      "nom": "dfin"
+     },
+     {
+      "libelle": "Premier jour de la prestationSeulement pour une prestation de plusieurs jours : la date devient la p",
+      "type": "text",
+      "nom": "ddeb"
+     },
+     {
+      "libelle": "Conditions de paiementUn acompte reçu avant la facture ne s’enregistre pas encore dans PILIQI.",
+      "type": "textarea",
+      "nom": "cond"
+     },
+     {
+      "libelle": "Signé hors de l’établissement (chez le client)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Intervention urgente demandée par le client (pièces et travaux strictement nécessaires)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Valide jusqu’auProposée d’après « Validité par défaut des devis » des réglages (30 jours) ; changez-",
+      "type": "text",
+      "nom": "val"
+     },
+     {
+      "libelle": "Délai après l’acceptationjoursUn particulier exige l’un des deux : la date prévue ou ce délai. Impri",
+      "type": "input"
+     },
+     {
+      "libelle": "Date prévue de la livraison ou de la prestationIndiquez une date prévue ou un délai après l’acceptat",
+      "type": "text",
+      "nom": "dfin"
+     },
+     {
+      "libelle": "Délai après l’acceptationjoursUn particulier exige l’un des deux : la date prévue ou ce délai.Indiqu",
+      "type": "input"
+     },
+     {
+      "libelle": "Pas de droit de rétractation",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Motif* Le motif se choisit dans la liste ; il s’imprime avec la phrase.",
+      "type": "select",
+      "choix": [
+       "Biens faits selon vos spécifications ou personnali",
+       "Réparation urgente à votre domicile, demandée par ",
+       "Prestation à une date fixée : hébergement, restaur"
+      ]
+     }
+    ],
+    "termes": [
+     [
+      "Numéro",
+      "Brouillon (pas encore envoyé)"
+     ],
+     [
+      "Statut",
+      "Brouillon"
+     ],
+     [
+      "Client",
+      "Camille Roux"
+     ],
+     [
+      "Dernier envoi le",
+      "—"
+     ],
+     [
+      "Valide jusqu’au",
+      "02/01/2028"
+     ],
+     [
+      "Accepté le",
+      "—"
+     ],
+     [
+      "Transformé en facture",
+      "—"
+     ],
+     [
+      "Transformation en facture",
+      "—"
+     ],
+     [
+      "Total HT",
+      "110,75 €"
+     ],
+     [
+      "Total TVA",
+      "22,15 €"
+     ],
+     [
+      "Total TTC",
+      "132,90 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Émettre le devis",
+     "intitules": [
+      "Émettre le devis"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "affiche",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/E7.3-creer-devis-particulier-execution-manquante.html"
+    },
+    {
+     "libelle": "Créer & Ajouter un autre",
+     "sorte": "affiche",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "affiche",
+     "cible": "E7.3 · Créer Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/E7.3-devis-mediateur-manquant.html"
+    },
+    {
+     "libelle": "SAS Nettoyage Pro Est",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.3-creer-devis-professionnel-protege.html"
+    },
+    {
+     "libelle": "Émettre",
+     "sorte": "affiche",
+     "cible": "E7.3 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/E7.3-devis-mediateur-manquant.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-creer-devis-intervention-urgente.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.3-devis-mediateur-manquant.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/E7.3-devis-mediateur-manquant.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/E7.3-devis-mediateur-manquant.html"
+    },
+    {
+     "libelle": "Émettre",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/E7.3-devis-mediateur-manquant.html"
+    }
+   ]
+  },
+  {
+   "code": "E8.2",
+   "galerie": "E8.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-08/E8.2-devis-avenant.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.2-devis-chantier.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.2-devis-deux-taux.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-08/E8.2-devis-sans-attestation.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer Devis",
+     "Devis",
+     "Lignes"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Valide jusqu’au",
+      "type": "date",
+      "nom": "val"
+     },
+     {
+      "libelle": "Nature de l’opération* TVA française, quel que soit le client : tickets, remises dans l’établissemen",
+      "type": "select",
+      "nom": "nat",
+      "choix": [
+       "Vente en France",
+       "Export hors UE expédié par l’établissement",
+       "Livraison vers un DOM"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Date prévue de la livraison ou de la prestationFacultative : imprimée sur le devis, la facture tirée",
+      "type": "date",
+      "nom": "dfin"
+     },
+     {
+      "libelle": "Premier jour de la prestationSeulement pour une prestation de plusieurs jours : la date devient la p",
+      "type": "date",
+      "nom": "ddeb"
+     },
+     {
+      "libelle": "Conditions de paiementUn acompte reçu avant la facture ne s’enregistre pas encore dans PILIQI.",
+      "type": "textarea",
+      "nom": "cond"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     },
+     {
+      "libelle": "Service",
+      "type": "text"
+     },
+     {
+      "libelle": "Quantité*",
+      "type": "number"
+     },
+     {
+      "libelle": "PU HT",
+      "type": "number"
+     },
+     {
+      "libelle": "PU TTC*",
+      "type": "number"
+     },
+     {
+      "libelle": "TVA %",
+      "type": "number"
+     },
+     {
+      "libelle": "Remise %",
+      "type": "number"
+     },
+     {
+      "libelle": "Avenant au chantier Le devis d’avenant se rattache au chantier ; accepté, ses lignes rejoignent la g",
+      "type": "select",
+      "choix": [
+       "M. et Mme Le Bihan · 8 rue de l’Exemple, Rennes (D"
+      ]
+     },
+     {
+      "libelle": "Retenue de garantie Au plus 5 % du TTC de chaque situation ; une caution remplace la retenue, une co",
+      "type": "select",
+      "choix": [
+       "5 % de chaque situation",
+       "Caution bancaire",
+       "Consignation",
+       "Aucune (contrat sans retenue)"
+      ]
+     },
+     {
+      "libelle": "Adresse du chantier",
+      "type": "input"
+     },
+     {
+      "libelle": "Travaux dans un logement",
+      "type": "checkbox"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "M. et Mme Le Bihan",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/E8.2-devis-sans-attestation.html"
+    },
+    {
+     "libelle": "Créer & Ajouter un autre",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-08/E8.2-devis-sans-attestation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "Créer & Ajouter un autre",
+     "sorte": "mène à",
+     "cible": "E4.4 · Créer Facture",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-08/E8.2-devis-avenant.html"
+    }
+   ]
+  },
+  {
+   "code": "F7.1",
+   "galerie": "F7.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/F7.1-creer-devis-natures-et-mentions.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer Devis",
+     "Devis",
+     "Lignes"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Valide jusqu’au",
+      "type": "text",
+      "nom": "val"
+     },
+     {
+      "libelle": "Nature de l’opération* Mention : « Exonération de TVA, art. L. 213-12, 2° et L. 213-14 du CIBS ». De",
+      "type": "select",
+      "nom": "nat",
+      "choix": [
+       "Vente en France",
+       "Export vers un territoire tiers expédié par l’étab",
+       "Livraison vers un autre territoire français",
+       "Vente à distance dans l’Union"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Date prévue de la livraison ou de la prestationFacultative : imprimée sur le devis, la facture tirée",
+      "type": "text",
+      "nom": "dfin"
+     },
+     {
+      "libelle": "Premier jour de la prestationSeulement pour une prestation de plusieurs jours : la date devient la p",
+      "type": "text",
+      "nom": "ddeb"
+     },
+     {
+      "libelle": "Conditions de paiementUn acompte reçu avant la facture ne s’enregistre pas encore dans PILIQI.",
+      "type": "textarea",
+      "nom": "cond"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.1-creer-devis-natures-et-mentions.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.1-creer-devis-natures-et-mentions.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.1-creer-devis-natures-et-mentions.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.1-creer-devis-natures-et-mentions.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.1-creer-devis-natures-et-mentions.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.1-creer-devis-natures-et-mentions.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.1-creer-devis-natures-et-mentions.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.1-creer-devis-natures-et-mentions.html"
+    }
+   ]
+  },
+  {
+   "code": "F7.10",
+   "galerie": "F7.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/F7.10-creer-devis-natures-par-territoire.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer Devis",
+     "Devis",
+     "Lignes"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Valide jusqu’au",
+      "type": "text",
+      "nom": "val"
+     },
+     {
+      "libelle": "Nature de l’opération* Mention : « Exonération de TVA, art. L. 213-12, 2° et L. 213-14 du CIBS ». De",
+      "type": "select",
+      "nom": "nat",
+      "choix": [
+       "Vente en France",
+       "Export vers un territoire tiers expédié par l’étab",
+       "Livraison vers un autre territoire français",
+       "Prestation à un professionnel établi dans un terri"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Date prévue de la livraison ou de la prestationFacultative : imprimée sur le devis, la facture tirée",
+      "type": "text",
+      "nom": "dfin"
+     },
+     {
+      "libelle": "Premier jour de la prestationSeulement pour une prestation de plusieurs jours : la date devient la p",
+      "type": "text",
+      "nom": "ddeb"
+     },
+     {
+      "libelle": "Conditions de paiementUn acompte reçu avant la facture ne s’enregistre pas encore dans PILIQI.",
+      "type": "textarea",
+      "nom": "cond"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.10-creer-devis-natures-par-territoire.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.10-creer-devis-natures-par-territoire.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.10-creer-devis-natures-par-territoire.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.10-creer-devis-natures-par-territoire.html"
+    },
+    {
+     "libelle": "Hôtel du Lagon SAS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.10-creer-devis-natures-par-territoire.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.10-creer-devis-natures-par-territoire.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.10-creer-devis-natures-par-territoire.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.10-creer-devis-natures-par-territoire.html"
+    }
+   ]
+  },
+  {
+   "code": "F7.3",
+   "galerie": "F7.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/F7.3-creer-devis-depannage-gratuit.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/F7.3-creer-devis-depannage-payant.html",
+     "titre": "Créer Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Créer Devis",
+     "Devis",
+     "Lignes"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Valide jusqu’au",
+      "type": "text",
+      "nom": "val"
+     },
+     {
+      "libelle": "Nature de l’opération* TVA française, quel que soit le client : tickets, remises dans l’établissemen",
+      "type": "select",
+      "nom": "nat",
+      "choix": [
+       "Vente en France",
+       "Export hors UE expédié par l’établissement",
+       "Livraison vers un DOM"
+      ],
+      "obligatoire": true
+     },
+     {
+      "libelle": "Date prévue de la livraison ou de la prestationFacultative : imprimée sur le devis, la facture tirée",
+      "type": "text",
+      "nom": "dfin"
+     },
+     {
+      "libelle": "Premier jour de la prestationSeulement pour une prestation de plusieurs jours : la date devient la p",
+      "type": "text",
+      "nom": "ddeb"
+     },
+     {
+      "libelle": "Conditions de paiementUn acompte reçu avant la facture ne s’enregistre pas encore dans PILIQI.",
+      "type": "textarea",
+      "nom": "cond"
+     },
+     {
+      "libelle": "Signé hors de l’établissement (chez le client)",
+      "type": "checkbox"
+     },
+     {
+      "libelle": "Lieu de l’intervention*Prérempli avec l’adresse du client ; que celle d’un autre client choisi rempl",
+      "type": "input",
+      "nom": "lieu"
+     },
+     {
+      "libelle": "Notes",
+      "type": "textarea",
+      "nom": "notes"
+     },
+     {
+      "libelle": "Scanner ou taper une référence",
+      "type": "text",
+      "nom": "douchette"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.3-creer-devis-depannage-gratuit.html"
+    },
+    {
+     "libelle": "Ajouter un produit",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.3-creer-devis-depannage-gratuit.html"
+    },
+    {
+     "libelle": "Ajouter un service",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.3-creer-devis-depannage-gratuit.html"
+    },
+    {
+     "libelle": "Camille Roux",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.3-creer-devis-depannage-gratuit.html"
+    },
+    {
+     "libelle": "Chercher un client",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.3-creer-devis-depannage-gratuit.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.3-creer-devis-depannage-gratuit.html"
+    },
+    {
+     "libelle": "Créer",
+     "sorte": "mène à",
+     "cible": "E4.2 · Créer Client · un particulier : adresses, notes",
+     "partie_cible": "etablissement/clients",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.3-creer-devis-depannage-gratuit.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.3-creer-devis-depannage-gratuit.html"
+    }
+   ]
+  },
+  {
+   "code": "F7.4",
+   "galerie": "F7.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/F7.4-devis-noter-l-acceptation-hors-etablissement.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/F7.4-devis-noter-l-acceptation-plus-de-1500.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/F7.4-devis-noter-l-acceptation-validite-passee.html",
+     "titre": "Devis",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/F7.4-devis-noter-l-acceptation.html",
+     "titre": "Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis DEV-MTR-2027-000077",
+     "Devis",
+     "Lignes",
+     "Totaux",
+     "Devis DEV-MTR-2027-000080",
+     "Devis DEV-MTR-2027-000071",
+     "Devis DEV-MTR-2027-000074",
+     "Réponse en ligne du client"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "Service",
+       "Remplacement de batterie",
+       "1",
+       "57,50 €",
+       "69,00 €",
+       "—",
+       "20 %",
+       "57,50 €",
+       "11,50 €",
+       "69,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "DEV-MTR-2027-000077"
+     ],
+     [
+      "Statut",
+      "Envoyé"
+     ],
+     [
+      "Client",
+      "Julien Leroy"
+     ],
+     [
+      "Dernier envoi le",
+      "29/11/2027"
+     ],
+     [
+      "Valide jusqu’au",
+      "29/12/2027"
+     ],
+     [
+      "Accepté le",
+      "—"
+     ],
+     [
+      "Transformé en facture",
+      "—"
+     ],
+     [
+      "Transformation en facture",
+      "—"
+     ],
+     [
+      "Total HT",
+      "57,50 €"
+     ],
+     [
+      "Total TVA",
+      "11,50 €"
+     ],
+     [
+      "Total TTC",
+      "69,00 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Noter l’acceptation",
+     "intitules": [
+      "Noter l’acceptation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Forme*",
+       "type": "select",
+       "choix": [
+        "Signé dans l’établissement",
+        "Signé hors de l’établissement",
+        "Reçu par courrier",
+        "Reçu par e-mail",
+        "Accord oral"
+       ]
+      },
+      {
+       "libelle": "Date de l’acceptation*Pour un devis signé hors de l’établissement, c’est la date de la signature : a",
+       "type": "input",
+       "nom": "date"
+      },
+      {
+       "libelle": "Nom du signataire*Celui du client, jamais celui du membre qui note.",
+       "type": "input",
+       "nom": "signataire"
+      },
+      {
+       "libelle": "Date de l’acceptation*Au plus tôt la date d’émission du devis, au plus tard aujourd’hui, jamais aprè",
+       "type": "input",
+       "nom": "date"
+      },
+      {
+       "libelle": "Date de l’acceptation*",
+       "type": "input",
+       "nom": "date"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.4-devis-noter-l-acceptation.html"
+    },
+    {
+     "libelle": "Noter l’acceptation",
+     "sorte": "affiche",
+     "cible": "F7.4 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-07/F7.4-devis-noter-l-acceptation-hors-etablissement.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.4-devis-noter-l-acceptation-hors-etablissement.html"
+    },
+    {
+     "libelle": "Retirer le lien de réponse",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.4-devis-noter-l-acceptation.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.4-devis-noter-l-acceptation-hors-etablissement.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/F7.4-devis-noter-l-acceptation-hors-etablissement.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/F7.4-devis-noter-l-acceptation-hors-etablissement.html"
+    },
+    {
+     "libelle": "Noter l’acceptation",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/F7.4-devis-noter-l-acceptation-hors-etablissement.html"
+    }
+   ]
+  },
+  {
+   "code": "F7.5",
+   "galerie": "F7.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/F7.5-fiche-devis-sans-autorisation.html",
+     "titre": "Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis DEV-MTR-2027-000074",
+     "Devis",
+     "Réponse en ligne du client",
+     "Lignes",
+     "Totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "CAB-USBC1",
+       "Câble USB-C 1 m",
+       "2",
+       "10,75 €",
+       "12,90 €",
+       "—",
+       "20 %",
+       "21,50 €",
+       "4,30 €",
+       "25,80 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "DEV-MTR-2027-000074"
+     ],
+     [
+      "Statut",
+      "Envoyé"
+     ],
+     [
+      "Client",
+      "SAS Nettoyage Pro Est"
+     ],
+     [
+      "Dernier envoi le",
+      "23/11/2027"
+     ],
+     [
+      "Valide jusqu’au",
+      "23/12/2027"
+     ],
+     [
+      "Accepté le",
+      "—"
+     ],
+     [
+      "Transformé en facture",
+      "—"
+     ],
+     [
+      "Transformation en facture",
+      "—"
+     ],
+     [
+      "Total HT",
+      "407,34 €"
+     ],
+     [
+      "Total TVA",
+      "81,46 €"
+     ],
+     [
+      "Total TTC",
+      "488,80 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.5-fiche-devis-sans-autorisation.html"
+    }
+   ]
+  },
+  {
+   "code": "F7.8",
+   "galerie": "F7.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/F7.8-devis-tuile-a-relancer.html",
+     "titre": "Devis",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Client↕",
+       "Statut↕",
+       "TTC↕",
+       "Validité↕",
+       "À faire",
+       "Actions"
+      ],
+      "exemple": [
+       "DEV-MTR-2027-000082Créé le 02/12/2027",
+       "SAS Nettoyage Pro Est",
+       "EnvoyéRemplace DEV-MTR-2027-000074",
+       "488,80 €",
+       "01/01/2028encore 29 j",
+       "",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Brouillon",
+       "Envoyé",
+       "Accepté",
+       "Refusé",
+       "Expiré",
+       "Transformé en facture",
+       "Expirent dans les 7 jours",
+       "À transformer en facture"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Client↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Devis72 devis attendent une réponse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Expirent sous 7 jours1205,90 € à relancer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Statut↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Validité↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "À envoyer11 brouillon",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "À transformer en facture159,80 € acceptés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Voir DEV-MTR-2027-000070",
+     "sorte": "mène à",
+     "cible": "N7.1 · Fiche d’un devis refusé · PILIQI",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    },
+    {
+     "libelle": "Voir le brouillon",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/F7.8-devis-tuile-a-relancer.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.20",
+   "galerie": "N26.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html",
+     "titre": "Devis · administrateur · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-26/N26.20-devis-panneau-etablissement-vue-s-haddad-proprie.html",
+     "titre": "Devis · propriétaire · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Numéro↕",
+       "Client↕",
+       "Statut↕",
+       "TTC↕",
+       "Validité↕",
+       "À faire",
+       "Actions"
+      ],
+      "exemple": [
+       "DEV-MTR-2027-000078Créé le 14/10/2027",
+       "SAS Nettoyage Pro Est",
+       "Transformé en facture",
+       "223,90 €",
+       "13/11/2027",
+       "",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Statut",
+      "type": "select",
+      "choix": [
+       "Tous",
+       "Brouillon",
+       "Envoyé",
+       "Accepté",
+       "Refusé",
+       "Expiré",
+       "Transformé en facture",
+       "Expirent dans les 7 jours",
+       "À transformer en facture"
+      ]
+     },
+     {
+      "libelle": "Période",
+      "type": "select",
+      "choix": [
+       "Toutes les dates",
+       "Aujourd’hui",
+       "7 derniers jours",
+       "Ce mois-ci",
+       "Le mois dernier",
+       "Cette année"
+      ]
+     },
+     {
+      "libelle": "/",
+      "type": "search"
+     },
+     {
+      "libelle": "Par page",
+      "type": "select",
+      "choix": [
+       "10",
+       "25",
+       "50",
+       "100"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "Client↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "Colonnes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "Devis62 devis attendent une réponse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "Expirent sous 7 jours1205,90 € à relancer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "Numéro↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "Statut↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "TTC↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "Validité↕",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "À envoyer11 brouillon",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    },
+    {
+     "libelle": "À transformer en facture159,80 € acceptés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.20-devis-panneau-etablissement-vue-fontaine-adminis.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.1",
+   "galerie": "E7.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.1-fiche-devis-refuse.html",
+     "titre": "Fiche d’un devis refusé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.1-fiche-devis-transforme-facture-dev-mtr-2027-0000.html",
+     "titre": "Fiche d’un devis transformé en facture · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis DEV-MTR-2027-000070",
+     "Devis",
+     "Envois",
+     "Lignes",
+     "Totaux et règlement",
+     "Devis DEV-MTR-2027-000069"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date et heure",
+       "Nature",
+       "Destinataire",
+       "État",
+       ""
+      ],
+      "exemple": [
+       "24/10/2027 à 11:05",
+       "Envoi",
+       "achats@placedemarche.example",
+       "Remis au serveur du destinataire",
+       "Voir le message envoyé"
+      ]
+     },
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "ECR-IP12",
+       "Écran de remplacement iPhone 12",
+       "1",
+       "149,17 €",
+       "179,00 €",
+       "—",
+       "20 %",
+       "149,17 €",
+       "29,83 €",
+       "179,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "DEV-MTR-2027-000070"
+     ],
+     [
+      "Statut",
+      "Refusé"
+     ],
+     [
+      "Client",
+      "Place de marché en ligne"
+     ],
+     [
+      "Dernier envoi le",
+      "24/10/2027"
+     ],
+     [
+      "Valide jusqu’au",
+      "23/11/2027"
+     ],
+     [
+      "Refusé le",
+      "06/11/2027 · Place de marché en ligne · par le lien du devis"
+     ],
+     [
+      "Accepté le",
+      "—"
+     ],
+     [
+      "Transformé en facture",
+      "—"
+     ],
+     [
+      "Transformation en facture",
+      "—"
+     ],
+     [
+      "Total HT",
+      "207,33 €"
+     ],
+     [
+      "Total TVA",
+      "41,47 €"
+     ],
+     [
+      "Total TTC",
+      "248,80 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.1-fiche-devis-refuse.html"
+    },
+    {
+     "libelle": "Accepter le devis avec obligation de paiement",
+     "sorte": "affiche",
+     "cible": "N7.1 · Devis accepté",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.1-lien-devis-recapitulatif.html"
+    },
+    {
+     "libelle": "Confirmer la rétractation",
+     "sorte": "affiche",
+     "cible": "N7.1 · Rétractation reçue",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.1-retractation-adresse-invalide.html"
+    },
+    {
+     "libelle": "Modifier ma réponse",
+     "sorte": "affiche",
+     "cible": "N7.1 · Votre devis",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.1-lien-devis-recapitulatif.html"
+    },
+    {
+     "libelle": "Refuser le devis",
+     "sorte": "affiche",
+     "cible": "N7.1 · Votre devis",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.1-lien-devis-particulier.html"
+    },
+    {
+     "libelle": "Renoncer au contrat ici",
+     "sorte": "affiche",
+     "cible": "N7.1 · Renoncer au contrat",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.1-retractation-en-ligne.html"
+    },
+    {
+     "libelle": "Revenir au devis",
+     "sorte": "affiche",
+     "cible": "N7.1 · Devis accepté",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.1-retractation-adresse-invalide.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.1-fiche-devis-refuse.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "affiche",
+     "cible": "N7.3 · Aperçu de l’e-mail",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-07/N7.1-fiche-devis-refuse.html"
+    },
+    {
+     "libelle": "Vérifier ma réponse",
+     "sorte": "affiche",
+     "cible": "N7.1 · Votre devis · récapitulatif",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-07/N7.1-lien-devis-particulier.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.1-fiche-devis-refuse.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    },
+    {
+     "libelle": "Télécharger le devis (PDF)",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.1-pdf-des-la-premiere-visite.html"
+    },
+    {
+     "libelle": "Télécharger le devis signé (PDF)",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.1-lien-devis-accepte.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.3",
+   "galerie": "N7.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.3-modele-envoi-d-un-devis.html",
+     "titre": "Aperçu de l’e-mail",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.3-modele-rappel-d-un-devis.html",
+     "titre": "Aperçu de l’e-mail",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Devis DEV-MTR-2027-000074",
+     "Devis",
+     "Réponse en ligne du client",
+     "Lignes",
+     "Totaux"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "exemple": [
+       "CAB-USBC1",
+       "Câble USB-C 1 m",
+       "2",
+       "10,75 €",
+       "12,90 €",
+       "—",
+       "20 %",
+       "21,50 €",
+       "4,30 €",
+       "25,80 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "DEV-MTR-2027-000074"
+     ],
+     [
+      "Statut",
+      "Envoyé"
+     ],
+     [
+      "Client",
+      "SAS Nettoyage Pro Est"
+     ],
+     [
+      "Dernier envoi le",
+      "23/11/2027"
+     ],
+     [
+      "Valide jusqu’au",
+      "23/12/2027"
+     ],
+     [
+      "Accepté le",
+      "—"
+     ],
+     [
+      "Transformé en facture",
+      "—"
+     ],
+     [
+      "Transformation en facture",
+      "—"
+     ],
+     [
+      "Total HT",
+      "407,34 €"
+     ],
+     [
+      "Total TVA",
+      "81,46 €"
+     ],
+     [
+      "Total TTC",
+      "488,80 €"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [
+    {
+     "titre": "Aperçu de l’e-mail",
+     "intitules": [
+      "Aperçu de l’e-mail"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "De",
+       "Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)"
+      ],
+      [
+       "À",
+       "compta@sasnettoyagepr.example"
+      ],
+      [
+       "Objet",
+       "Votre devis DEV-MTR-2027-000074 de Mobile Express"
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Aperçu du rappel",
+     "intitules": [
+      "Aperçu du rappel"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "De",
+       "Mobile Express · Montreuil · Croix-de-Chavaux (envoyé par PILIQI)"
+      ],
+      [
+       "À",
+       "compta@sasnettoyagepr.example"
+      ],
+      [
+       "Objet",
+       "Rappel : votre devis DEV-MTR-2027-000074 de Mobile Express"
+      ]
+     ],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "F7.4 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Devis",
+     "sorte": "mène à",
+     "cible": "E7.1 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Retirer le lien de réponse",
+     "sorte": "mène à",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E7.2 · Devis",
+     "partie_cible": "etablissement/devis",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Lire le devis et répondre",
+     "sorte": "mène à",
+     "cible": "N7.1 · Votre devis",
+     "partie_cible": "etablissement/lien-du-devis",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-un-devis.html"
+    },
+    {
+     "libelle": "Avoir",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+    },
+    {
+     "libelle": "Contre-passer",
+     "sorte": "mène à",
+     "cible": "N23.13 · Fiche de facture payée en ligne : contre-passer",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+    },
+    {
+     "libelle": "Factures",
+     "sorte": "mène à",
+     "cible": "E6.2 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E7.6 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+    }
+   ]
+  }
+ ]
+}

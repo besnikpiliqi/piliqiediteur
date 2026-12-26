@@ -1,0 +1,25 @@
+Profil
+Annotation de maquette · ne se code pas
+Changé · page redessinée pour J. Lambert, SARL Garage Lambert, inscription close, sur l'en-tête de la page « Inscription close » : ni menu de gauche, ni recherche, ni cloche ; identifiant, adresse de connexion retirée, mot de passe et double authentification en service ; les lignes sur l'avatar « MA » du sélecteur de société sont retirées : la page n'a plus de sélecteur (inscription-et-verification.md l. 50 ; connexion-et-securite.md l. 34 et l. 53).
+Données fixes · identifiant 61 304 728, dernière connexion le 05/12/2027 à 09:12, mot de passe choisi le 05/11/2027, double authentification réglée le 06/11/2027 : états illustratifs de J. Lambert, au lieu de ceux de C. Ferrand.
+Changé · le nom « Inscription close · SARL Garage Lambert » se lit entier dans le bouton du compte : sa largeur passe de 210 à 240 px ; aucun texte ne change (ecrans.md l. 65).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+JL J. Lambert Inscription close · SARL Garage Lambert
+Votre profil
+Inscription close · SARL Garage Lambert
+Votre compte
+JL
+J. Lambert
+Propriétaire
+Votre identifiant de connexion 61 304 728
+Dernière connexion 05/12/2027 à 09:12
+Adresse e-mail de connexion
+L'inscription de votre société est close : votre compte n'a plus d'adresse de connexion et s'ouvre seulement avec votre identifiant.
+Mot de passe
+Votre mot de passe Choisi le 05/11/2027, à l'inscription. Au moins 8 caractères ; ni votre identifiant, ni un seul caractère répété, ni une suite de chiffres.
+Changer le mot de passe
+Double authentification
+Double authentification : en service Application d'authentification réglée le 06/11/2027, à votre première connexion : votre rôle l'exige. Codes de secours : 10 sur 10 disponibles.
+En service

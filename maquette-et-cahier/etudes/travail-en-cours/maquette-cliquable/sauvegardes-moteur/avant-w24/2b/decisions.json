@@ -1,0 +1,3507 @@
+{
+ "partie": "2b",
+ "commencer": "C1-connexion-proprietaire-v2",
+ "regles": [
+  {
+   "decision": "page",
+   "cible": "C1-connexion-v2",
+   "raison": "logo de l’en-tête public : la page d’accueil publique est la connexion",
+   "cle": "contenu|p piliqi|"
+  },
+  {
+   "decision": "page",
+   "cible": "C1-connexion-v2",
+   "raison": "lien « Se connecter » de l’en-tête public : la page de connexion",
+   "cle": "contenu|se connecter|"
+  },
+  {
+   "decision": "page",
+   "cible": "A2-diffusion-partielle-v2",
+   "raison": "la lecture au répertoire est ce que montre la page",
+   "cle": "contenu|lire au répertoire sirene|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:A2-inscription-siren",
+   "raison": "étape précédente (le SIREN lu au répertoire) : dessinée en partie 2",
+   "cle": "contenu|retour|"
+  },
+  {
+   "decision": "page",
+   "cible": "N9-mentions-legales",
+   "raison": "pied de page public : « Mentions légales »",
+   "cle": "contenu|mentions légales|"
+  },
+  {
+   "decision": "page",
+   "cible": "N10-politique-de-confidentialite",
+   "raison": "pied de page public : « Politique de confidentialité »",
+   "cle": "contenu|politique de confidentialité|"
+  },
+  {
+   "decision": "page",
+   "cible": "N11-conditions-generales",
+   "raison": "pied de page public : « Conditions générales d’utilisation »",
+   "cle": "contenu|conditions générales d’utilisation|"
+  },
+  {
+   "decision": "page",
+   "cible": "N13-aide-et-contact",
+   "raison": "pied de page public : « Aide et contact »",
+   "cle": "contenu|aide|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "œil du champ du mot de passe : change seulement l’affichage",
+   "cle": "contenu|afficher le mot de passe|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Aperçu du PDF des conditions générales (version du 03/12/2027)",
+   "raison": "aucune page d’aucune partie ne montre l’aperçu du PDF des conditions générales ; les conditions elles-mêmes sont à la page N11",
+   "cle": "contenu|télécharger (pdf)|"
+  },
+  {
+   "decision": "page",
+   "cible": "N13-aide-et-contact",
+   "raison": "lien « Aide et contact » : la page publique",
+   "cle": "contenu|aide et contact|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:A4-inscription-envoyee",
+   "raison": "les saisies sont bonnes : « Vérifiez vos e-mails », dessiné en partie 2",
+   "cle": "contenu|recevoir le lien d’inscription|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V3-verification-valide",
+   "raison": "le bon code : la société est validée (écran dessiné en partie 2)",
+   "cle": "contenu|valider|"
+  },
+  {
+   "decision": "page",
+   "cible": "C1-connexion-v2",
+   "raison": "on se connecte d’abord : la page de connexion (v2)",
+   "cle": "contenu|me connecter pour demander un nouveau courrier|"
+  },
+  {
+   "decision": "page",
+   "cible": "L3-lien-adresse-introuvable",
+   "raison": "le courrier reste impossible : le même refus",
+   "cle": "contenu|confirmer|"
+  },
+  {
+   "decision": "page",
+   "cible": "K1-code-saisie-v2",
+   "raison": "la saisie du code du courrier (v2)",
+   "cle": "contenu|saisir le code|"
+  },
+  {
+   "decision": "page",
+   "cible": "P5-profil-2fa-activer-v2",
+   "raison": "la fenêtre « Mettre en service la double authentification » (même écran dessiné pour C. Ferrand, autre compte d’exemple)",
+   "cle": "contenu|mettre en service|"
+  },
+  {
+   "decision": "page",
+   "cible": "V7-depot-de-pieces-v2",
+   "raison": "la fenêtre de dépôt (même écran dessiné pour M. Vasseur, autre compte d’exemple)",
+   "cle": "contenu|déposer des pièces pour l’éditeur|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V6-courrier-epuise",
+   "raison": "après l’envoi, plus aucun nouveau courrier possible : écran dessiné en partie 2 pour M. Vasseur",
+   "cle": "fenetre|envoyer un nouveau courrier|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V8-piece-deposee",
+   "raison": "la pièce est déposée : écran dessiné en partie 2 (même compte)",
+   "cle": "fenetre|déposer la pièce|"
+  },
+  {
+   "decision": "page",
+   "cible": "M1-mot-de-passe-oublie-v2",
+   "raison": "la demande du lien du nouveau mot de passe (v2)",
+   "cle": "contenu|mot de passe oublié ?|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:A1-inscription-type",
+   "raison": "première étape de l’inscription : dessinée en partie 2",
+   "cle": "contenu|inscrire ma société|"
+  },
+  {
+   "decision": "page",
+   "cible": "N11-conditions-generales",
+   "raison": "la page publique des conditions générales (version en vigueur)",
+   "cle": "contenu|lire la nouvelle version|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Aperçu du PDF de la version acceptée des conditions générales (01/09/2027)",
+   "raison": "aucune page d’aucune partie ne montre l’aperçu du PDF des conditions générales ; les conditions elles-mêmes sont à la page N11",
+   "cle": "contenu|version acceptée (pdf)|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "on poursuit vers le tableau de bord de la société, dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "cle": "contenu|plus tard|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "on poursuit vers le tableau de bord de la société, dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "cle": "contenu|accepter et continuer|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "le code est bon : on arrive sur le tableau de bord de la société, dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "cle": "contenu|vérifier|"
+  },
+  {
+   "decision": "page",
+   "cible": "C1-connexion-v2",
+   "raison": "on abandonne : la page de connexion (v2)",
+   "cle": "contenu|annuler la connexion|"
+  },
+  {
+   "decision": "page",
+   "cible": "D1-2fa-code-v2",
+   "raison": "le code de l’application (v2)",
+   "cle": "contenu|revenir au code de l’application|"
+  },
+  {
+   "decision": "page",
+   "cible": "D6-2fa-plus-de-code-proprietaire",
+   "raison": "l’écran « vous n’avez plus de code » du propriétaire (C. Ferrand)",
+   "cle": "contenu|je n’ai plus de code|"
+  },
+  {
+   "decision": "page",
+   "cible": "P5-profil-2fa-activer-v2",
+   "raison": "la fenêtre « Mettre en service la double authentification » du même compte (C. Ferrand)",
+   "cle": "contenu|activer la double authentification|"
+  },
+  {
+   "decision": "page",
+   "cible": "C1-connexion-v2",
+   "raison": "on se déconnecte : la page de connexion (v2)",
+   "cle": "contenu|me déconnecter|"
+  },
+  {
+   "decision": "page",
+   "cible": "N13-aide-et-contact-recuperation",
+   "raison": "la page « Aide et contact » de la récupération de l’accès",
+   "cle": "contenu|écrire à l’éditeur|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:P3-profil-changer-adresse",
+   "raison": "fenêtre « Changer d’adresse de connexion » : dessinée en partie 2 (pas en 2b)",
+   "cle": "contenu|changer d’adresse|"
+  },
+  {
+   "decision": "page",
+   "cible": "P4-profil-mot-de-passe-v2",
+   "raison": "la fenêtre « Changer le mot de passe »",
+   "cle": "contenu|changer le mot de passe|"
+  },
+  {
+   "decision": "page",
+   "cible": "P14-profil-nouveaux-codes-etape-1",
+   "raison": "étape 1 des nouveaux codes de secours : confirmer son identité",
+   "cle": "contenu|générer de nouveaux codes|"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-changer-application",
+   "raison": "la fenêtre « Changer d’application d’authentification »",
+   "cle": "contenu|changer d’application|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Profil après le retrait d’un appareil de confiance (la ligne disparaît)",
+   "raison": "aucune page ne montre la liste des appareils de confiance après un retrait",
+   "cle": "contenu|retirer|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Confirmation par un code de secours à la place du code de l’application",
+   "raison": "la fenêtre n’est dessinée qu’avec le code de l’application",
+   "cle": "fenetre|utiliser un code de secours|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:M1-lien-attente",
+   "raison": "une nouvelle demande tout de suite : « Veuillez patienter avant de réessayer. », dessiné en partie 2",
+   "cle": "contenu|redemandez un lien|"
+  },
+  {
+   "decision": "page",
+   "cible": "M1-lien-envoye-v2",
+   "raison": "le message neutre « lien envoyé » (v2)",
+   "cle": "contenu|envoyer le lien|"
+  },
+  {
+   "decision": "page",
+   "cible": "C1-connexion-v2",
+   "raison": "la page de connexion (v2)",
+   "cle": "contenu|retour à la connexion|"
+  },
+  {
+   "decision": "page",
+   "cible": "C1-connexion-v2",
+   "raison": "la page de connexion (v2)",
+   "cle": "contenu|me connecter|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "le mot de passe est enregistré : le tableau de bord de la société, dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "cle": "contenu|enregistrer et continuer|"
+  },
+  {
+   "decision": "page",
+   "cible": "P16-profil-telecharger-mes-donnees",
+   "raison": "la fenêtre « Télécharger mes données »",
+   "cle": "contenu|télécharger mes données|"
+  },
+  {
+   "decision": "page",
+   "cible": "N11-conditions-generales",
+   "raison": "la page publique des conditions générales",
+   "cle": "contenu|lire|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "œil du champ du mot de passe : change seulement l’affichage",
+   "cle": "fenetre|afficher le mot de passe|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "geste de la fenêtre qui ne change pas l’écran (presse-papiers, impression ou fichier)",
+   "cle": "fenetre|copier|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "geste de la fenêtre qui ne change pas l’écran (presse-papiers, impression ou fichier)",
+   "cle": "fenetre|imprimer|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "geste de la fenêtre qui ne change pas l’écran (presse-papiers, impression ou fichier)",
+   "cle": "fenetre|télécharger|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Liste des appareils connectés après la déconnexion d’un seul appareil",
+   "raison": "aucune page ne montre la liste après la déconnexion d’un seul appareil (la liste vide montre seulement « tous les autres »)",
+   "cle": "contenu|déconnecter|"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-deconnecter-tous",
+   "raison": "la fenêtre de confirmation par le mot de passe",
+   "cle": "contenu|déconnecter tous les autres appareils|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Fenêtre « Ajouter un véhicule » du profil (type, puissance, immatriculation, carte grise)",
+   "raison": "aucune page d’aucune partie ne montre cette fenêtre ; les champs sont fixés par charges-et-tva.md « Véhicule »",
+   "cle": "contenu|ajouter un véhicule|"
+  },
+  {
+   "decision": "page",
+   "cible": "P1-profil-proprietaire-v2",
+   "raison": "le changement d’adresse est annulé : le profil sans adresse en attente",
+   "cle": "contenu|annuler le changement|"
+  },
+  {
+   "decision": "page",
+   "cible": "P1-profil-proprietaire-v2",
+   "raison": "le mot de passe est changé : le profil du propriétaire (v2)",
+   "cle": "fenetre|changer le mot de passe|"
+  },
+  {
+   "decision": "page",
+   "cible": "P6-profil-codes-de-secours-v2",
+   "raison": "la double authentification est en service : les codes de secours (v2)",
+   "cle": "fenetre|activer|"
+  },
+  {
+   "decision": "page",
+   "cible": "P8-profil-2fa-desactiver-v2",
+   "raison": "la fenêtre « Désactiver la double authentification » du responsable",
+   "cle": "contenu|désactiver|"
+  },
+  {
+   "decision": "page",
+   "cible": "P9-profil-membre-v2",
+   "raison": "la double authentification est désactivée : le profil du même compte (M. Joseph)",
+   "cle": "fenetre|désactiver|"
+  },
+  {
+   "decision": "page",
+   "cible": "T8-transmission-proposer-refus-v2",
+   "raison": "le compte choisi ne peut pas la recevoir : le refus reste affiché",
+   "cle": "fenetre|envoyer la proposition|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:T8-transmission-proposer",
+   "raison": "la proposition est annulée : plus de proposition, on peut en refaire une (écran dessiné en partie 2, même compte)",
+   "cle": "contenu|annuler la transmission|"
+  },
+  {
+   "decision": "page",
+   "cible": "N12-cookies-et-traceurs",
+   "raison": "la page « Cookies et traceurs »",
+   "cle": "contenu|cookies et traceurs|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "page de Stripe, site extérieur à PILIQI : hors maquette",
+   "cle": "contenu|la politique de confidentialité de stripe|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "page de Stripe, site extérieur à PILIQI : hors maquette",
+   "cle": "contenu|les réglages des témoins de stripe|"
+  },
+  {
+   "decision": "affichage",
+   "raison": "les versions précédentes sont déjà listées plus bas sur la même page",
+   "cle": "contenu|versions précédentes|"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "Aperçu du PDF d’une version des conditions générales",
+   "raison": "aucune page d’aucune partie ne montre l’aperçu du PDF des conditions générales ; les conditions elles-mêmes sont à la page N11",
+   "cle": "contenu|pdf|"
+  },
+  {
+   "decision": "page",
+   "cible": "N10-politique-de-confidentialite",
+   "raison": "la politique de confidentialité de PILIQI, qui dit ce que Stripe en fait",
+   "cle": "contenu|ce que stripe en fait et vos droits : la politique de confidentialité|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:L1-lien-etablissements",
+   "raison": "le lien de l’e-mail ouvre l’étape 4 du lien d’inscription, dessinée en partie 2",
+   "cle": "contenu|continuer mon inscription|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V2-verification-attente",
+   "raison": "le lien de l’e-mail ouvre la page « Vérification », dessinée en partie 2",
+   "cle": "contenu|ouvrir la page « vérification »|"
+  },
+  {
+   "decision": "page",
+   "cible": "P11-adresse-confirmee-v2",
+   "raison": "le lien de l’e-mail ouvre la page de la nouvelle adresse confirmée (v2)",
+   "cle": "contenu|confirmer cette adresse|"
+  },
+  {
+   "decision": "page",
+   "cible": "M2-nouveau-mot-de-passe-v2",
+   "raison": "le lien de l’e-mail ouvre le choix du nouveau mot de passe (v2)",
+   "cle": "contenu|choisir un nouveau mot de passe|"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:T1-transmission-proposition",
+   "raison": "le lien de l’e-mail ouvre la proposition, dessinée en partie 2",
+   "cle": "contenu|voir la proposition|"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "page",
+   "cible": "D1-2fa-code-v2",
+   "raison": "le propriétaire C. Ferrand a la double authentification en service : le code de l’application (v2)",
+   "page": "C1-connexion-proprietaire-v2",
+   "index": 3,
+   "libelle": "Se connecter"
+  },
+  {
+   "decision": "page",
+   "cible": "C2-connexion-erreur-v2",
+   "raison": "le mot de passe n’est pas saisi : « Identifiant, adresse ou mot de passe incorrect. »",
+   "page": "C1-connexion-session-terminee",
+   "index": 3,
+   "libelle": "Se connecter"
+  },
+  {
+   "decision": "page",
+   "cible": "C2-connexion-erreur-v2",
+   "raison": "le mot de passe n’est pas saisi : « Identifiant, adresse ou mot de passe incorrect. »",
+   "page": "C1-connexion-v2",
+   "index": 3,
+   "libelle": "Se connecter"
+  },
+  {
+   "decision": "page",
+   "cible": "C2-connexion-erreur-v2",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "C2-connexion-erreur-v2",
+   "index": 3,
+   "libelle": "Se connecter"
+  },
+  {
+   "decision": "page",
+   "cible": "C2-connexion-forme-v2",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "C2-connexion-forme-v2",
+   "index": 3,
+   "libelle": "Se connecter"
+  },
+  {
+   "decision": "page",
+   "cible": "C4-connexion-poste-non-reconnu-v2",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "C4-connexion-poste-non-reconnu-v2",
+   "index": 3,
+   "libelle": "Se connecter"
+  },
+  {
+   "decision": "page",
+   "cible": "C5-connexion-compte-ferme-v2",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "C5-connexion-compte-ferme-v2",
+   "index": 3,
+   "libelle": "Se connecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:A1-inscription-type-choisi",
+   "raison": "étape précédente (le type choisi) : dessinée en partie 2",
+   "page": "A2-diffusion-partielle-v2",
+   "index": 3,
+   "libelle": "Retour"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:L2-lien-vente",
+   "raison": "étape précédente : « Je vends moi-même ici », dessinée en partie 2",
+   "page": "L3-lien-adresse-introuvable",
+   "index": 5,
+   "libelle": "Retour"
+  },
+  {
+   "decision": "page",
+   "cible": "A3-inscription-proprietaire-v2",
+   "raison": "étape 3 : le propriétaire (v2)",
+   "page": "A2-diffusion-partielle-v2",
+   "index": 4,
+   "libelle": "Continuer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:L2-lien-vente",
+   "raison": "étape 5 : « Je vends moi-même ici », dessinée en partie 2",
+   "page": "L1-lien-avertissement-v2",
+   "index": 1,
+   "libelle": "Continuer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:L2-lien-vente",
+   "raison": "étape 5 : « Je vends moi-même ici », dessinée en partie 2",
+   "page": "L1-lien-diffusion-partielle-v2",
+   "index": 1,
+   "libelle": "Continuer"
+  },
+  {
+   "decision": "page",
+   "cible": "N13-aide-et-contact-recuperation",
+   "raison": "validation impossible : la page « Aide et contact » de la récupération de l’accès",
+   "page": "K5-code-validation-impossible-v2",
+   "index": 2,
+   "libelle": "Aide et contact"
+  },
+  {
+   "decision": "page",
+   "cible": "K2-code-faux-v2",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "K2-code-faux-v2",
+   "index": 8,
+   "libelle": "Valider"
+  },
+  {
+   "decision": "page",
+   "cible": "K3-code-trop-de-saisies-v2",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "K3-code-trop-de-saisies-v2",
+   "index": 8,
+   "libelle": "Valider"
+  },
+  {
+   "decision": "page",
+   "cible": "K4-code-mot-de-passe-v2",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "K4-code-mot-de-passe-v2",
+   "index": 8,
+   "libelle": "Valider"
+  },
+  {
+   "decision": "page",
+   "cible": "K5-code-validation-impossible-v2",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "K5-code-validation-impossible-v2",
+   "index": 9,
+   "libelle": "Valider"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:A3-inscription-proprietaire",
+   "raison": "modifier le propriétaire : étape 3, dessinée en partie 2",
+   "page": "L3-lien-adresse-introuvable",
+   "index": 1,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:L1-lien-etablissements",
+   "raison": "modifier les établissements : étape 4, dessinée en partie 2",
+   "page": "L3-lien-adresse-introuvable",
+   "index": 2,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:L2-lien-vente",
+   "raison": "modifier la vente : étape 5, dessinée en partie 2",
+   "page": "L3-lien-adresse-introuvable",
+   "index": 3,
+   "libelle": "Modifier"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "V1-premieres-etapes-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "V2-verification-courrier-impossible",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V1-premieres-etapes",
+   "raison": "société qui attend encore son code : son accueil est la liste des premières étapes, dessinée en partie 2 pour un autre compte (É. Garnier)",
+   "page": "V2-verification-attente-diffusion-partielle",
+   "index": 4,
+   "libelle": "NP EI NADIA PERRET SIREN 005 739 255"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V1-premieres-etapes",
+   "raison": "société qui attend encore son code : son accueil est la liste des premières étapes, dessinée en partie 2 pour un autre compte (É. Garnier)",
+   "page": "V5-nouveau-courrier-diffusion-partielle",
+   "index": 4,
+   "libelle": "NP EI NADIA PERRET SIREN 005 739 255"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V1-premieres-etapes",
+   "raison": "société qui attend encore son code : son accueil est la liste des premières étapes, dessinée en partie 2 pour un autre compte (É. Garnier)",
+   "page": "V2-verification-attente-diffusion-partielle",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V1-premieres-etapes",
+   "raison": "société qui attend encore son code : son accueil est la liste des premières étapes, dessinée en partie 2 pour un autre compte (É. Garnier)",
+   "page": "V5-nouveau-courrier-diffusion-partielle",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "V2-verification-attente-diffusion-partielle",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "V5-nouveau-courrier-diffusion-partielle",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "V2-verification-attente-diffusion-partielle",
+   "raison": "la revérification relit le répertoire : l’état reste le même tant que rien ne change",
+   "page": "V2-verification-attente-diffusion-partielle",
+   "index": 18,
+   "libelle": "Revérifier auprès de l’INSEE"
+  },
+  {
+   "decision": "page",
+   "cible": "V2-verification-courrier-impossible",
+   "raison": "la revérification relit le répertoire : l’état reste le même tant que rien ne change",
+   "page": "V2-verification-courrier-impossible",
+   "index": 18,
+   "libelle": "Revérifier auprès de l’INSEE"
+  },
+  {
+   "decision": "page",
+   "cible": "V5-nouveau-courrier-diffusion-partielle",
+   "raison": "la fenêtre est déjà ouverte sur cette page",
+   "page": "V5-nouveau-courrier-diffusion-partielle",
+   "index": 18,
+   "libelle": "Demander un nouveau courrier"
+  },
+  {
+   "decision": "page",
+   "cible": "V5-nouveau-courrier-v2",
+   "raison": "la fenêtre est déjà ouverte sur cette page",
+   "page": "V5-nouveau-courrier-v2",
+   "index": 18,
+   "libelle": "Demander un nouveau courrier"
+  },
+  {
+   "decision": "page",
+   "cible": "V2-verification-attente-diffusion-partielle",
+   "raison": "la page sous la fenêtre : la vérification de la même société (N. Perret)",
+   "page": "V5-nouveau-courrier-diffusion-partielle",
+   "index": 20,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V4-verification-expire-bientot",
+   "raison": "la page sous la fenêtre : la vérification de la même société (J. Lambert), dessinée en partie 2",
+   "page": "V5-nouveau-courrier-v2",
+   "index": 20,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V6-courrier-epuise",
+   "raison": "la page sous la fenêtre : la vérification de la même société (M. Vasseur), dessinée en partie 2",
+   "page": "V7-depot-de-pieces-v2",
+   "index": 19,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "la page sous la fenêtre : la liste des appareils et connexions",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 26,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "la page sous la fenêtre : la liste des appareils et connexions",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 26,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "P1-profil-proprietaire-v2",
+   "raison": "la page sous la fenêtre : le profil du propriétaire (v2)",
+   "page": "P4-profil-mot-de-passe-v2",
+   "index": 21,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "P1-profil-proprietaire-v2",
+   "raison": "la page sous la fenêtre : le profil, double authentification non activée",
+   "page": "P5-profil-2fa-activer-v2",
+   "index": 21,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "le profil du responsable avec la double authentification en service : même écran dessiné pour C. Ferrand (autre compte d’exemple)",
+   "au_plus_proche": true,
+   "page": "P6-profil-codes-de-secours-autre-compte",
+   "index": 35,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "les codes sont gardés : le profil avec la double authentification en service",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 23,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "la page sous la fenêtre : le profil du responsable avec la double authentification en service, même écran dessiné pour C. Ferrand (autre compte d’exemple)",
+   "au_plus_proche": true,
+   "page": "P8-profil-2fa-desactiver-v2",
+   "index": 35,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "la page sous la fenêtre est « Comptes », dessinée en partie 9 pour S. Haddad (même compte)",
+   "page": "T8-transmission-proposer-refus-v2",
+   "index": 17,
+   "libelle": "Fermer"
+  },
+  {
+   "decision": "page",
+   "cible": "V2-verification-attente-diffusion-partielle",
+   "raison": "la page sous la fenêtre : la vérification de la même société (N. Perret)",
+   "page": "V5-nouveau-courrier-diffusion-partielle",
+   "index": 21,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V4-verification-expire-bientot",
+   "raison": "la page sous la fenêtre : la vérification de la même société (J. Lambert), dessinée en partie 2",
+   "page": "V5-nouveau-courrier-v2",
+   "index": 21,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V6-courrier-epuise",
+   "raison": "la page sous la fenêtre : la vérification de la même société (M. Vasseur), dessinée en partie 2",
+   "page": "V7-depot-de-pieces-v2",
+   "index": 20,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "la page sous la fenêtre : la liste des appareils et connexions",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 28,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "la page sous la fenêtre : la liste des appareils et connexions",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 28,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "P1-profil-proprietaire-v2",
+   "raison": "la page sous la fenêtre : le profil du propriétaire (v2)",
+   "page": "P4-profil-mot-de-passe-v2",
+   "index": 26,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "P1-profil-proprietaire-v2",
+   "raison": "la page sous la fenêtre : le profil, double authentification non activée",
+   "page": "P5-profil-2fa-activer-v2",
+   "index": 23,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "la page sous la fenêtre : le profil du responsable avec la double authentification en service, même écran dessiné pour C. Ferrand (autre compte d’exemple)",
+   "au_plus_proche": true,
+   "page": "P8-profil-2fa-desactiver-v2",
+   "index": 37,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "la page sous la fenêtre est « Comptes », dessinée en partie 9 pour S. Haddad (même compte)",
+   "page": "T8-transmission-proposer-refus-v2",
+   "index": 18,
+   "libelle": "Annuler"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V1-premieres-etapes",
+   "raison": "société qui attend encore son code : son accueil est la liste des premières étapes, dessinée en partie 2 pour un autre compte (É. Garnier)",
+   "page": "V5-nouveau-courrier-v2",
+   "index": 4,
+   "libelle": "GL GARAGE LAMBERT SIREN 009 324 625"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V1-premieres-etapes",
+   "raison": "société qui attend encore son code : son accueil est la liste des premières étapes, dessinée en partie 2 pour un autre compte (É. Garnier)",
+   "page": "V5-nouveau-courrier-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "V5-nouveau-courrier-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V1-premieres-etapes",
+   "raison": "société qui attend encore son code : son accueil est la liste des premières étapes, dessinée en partie 2 pour un autre compte (É. Garnier)",
+   "page": "V7-depot-de-pieces-v2",
+   "index": 4,
+   "libelle": "LV LIBRAIRIE VASSEUR SIREN 009 214 891"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:V1-premieres-etapes",
+   "raison": "société qui attend encore son code : son accueil est la liste des premières étapes, dessinée en partie 2 pour un autre compte (É. Garnier)",
+   "page": "V7-depot-de-pieces-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "V7-depot-de-pieces-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "D3-2fa-secours-v2",
+   "raison": "la saisie d’un code de secours (v2)",
+   "page": "D1-2fa-code-v2",
+   "index": 2,
+   "libelle": "Utiliser un code de secours"
+  },
+  {
+   "decision": "page",
+   "cible": "D7-2fa-attente-secours",
+   "raison": "la saisie d’un code de secours, avec la même attente",
+   "page": "D7-2fa-attente-application",
+   "index": 2,
+   "libelle": "Utiliser un code de secours"
+  },
+  {
+   "decision": "page",
+   "cible": "D7-2fa-attente-application",
+   "raison": "le code de l’application, avec la même attente",
+   "page": "D7-2fa-attente-secours",
+   "index": 2,
+   "libelle": "Revenir au code de l’application"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "N14-confirmer-double-authentification",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P1-profil-proprietaire-v2",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-application-changee",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-changer-application",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-changer-application-attente",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-changer-application-code-refuse",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-changer-application-mot-de-passe-refuse",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P14-profil-nouveaux-codes-etape-1",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P14-profil-nouveaux-codes-etape-2",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P14-profil-nouveaux-codes-refus",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P15-profil-appareils-connexions",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P15-profil-appareils-connexions-vide",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P16-profil-telecharger-mes-donnees",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P2-profil-adresse-en-attente-v2",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P4-profil-mot-de-passe-v2",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P5-profil-2fa-activer-v2",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P7-profil-2fa-en-service-v2",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P7-profil-2fa-peu-de-codes",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "N14-confirmer-double-authentification",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P1-profil-proprietaire-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-application-changee",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-changer-application",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-changer-application-attente",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-changer-application-code-refuse",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P13-profil-changer-application-mot-de-passe-refuse",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P14-profil-nouveaux-codes-etape-1",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P14-profil-nouveaux-codes-etape-2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P14-profil-nouveaux-codes-refus",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P15-profil-appareils-connexions",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P15-profil-appareils-connexions-vide",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P16-profil-telecharger-mes-donnees",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P2-profil-adresse-en-attente-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P4-profil-mot-de-passe-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P5-profil-2fa-activer-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P7-profil-2fa-en-service-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "raison": "tableau de bord d’une société : dessiné en partie 11 pour un autre compte (rien pour C. Ferrand)",
+   "page": "P7-profil-2fa-peu-de-codes",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "N14-confirmer-double-authentification",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P1-profil-proprietaire-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P13-profil-application-changee",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P13-profil-changer-application",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P13-profil-changer-application-attente",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P13-profil-changer-application-code-refuse",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P13-profil-changer-application-mot-de-passe-refuse",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P14-profil-nouveaux-codes-etape-1",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P14-profil-nouveaux-codes-etape-2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P14-profil-nouveaux-codes-refus",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P15-profil-appareils-connexions",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P15-profil-appareils-connexions-vide",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P16-profil-telecharger-mes-donnees",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P2-profil-adresse-en-attente-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P4-profil-mot-de-passe-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P5-profil-2fa-activer-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P7-profil-2fa-en-service-v2",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "raison": "écran « Comptes » : dessiné en partie 9 pour S. Haddad ; aucune page de la partie 2b ne le montre pour ce compte",
+   "page": "P7-profil-2fa-peu-de-codes",
+   "index": 7,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "N14-confirmer-double-authentification",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P1-profil-proprietaire-v2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P13-profil-application-changee",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P13-profil-changer-application",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P13-profil-changer-application-attente",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P13-profil-changer-application-code-refuse",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P13-profil-changer-application-mot-de-passe-refuse",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P14-profil-nouveaux-codes-etape-1",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P14-profil-nouveaux-codes-etape-2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P14-profil-nouveaux-codes-refus",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P15-profil-appareils-connexions",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P15-profil-appareils-connexions-vide",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P16-profil-telecharger-mes-donnees",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P2-profil-adresse-en-attente-v2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P4-profil-mot-de-passe-v2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P5-profil-2fa-activer-v2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P7-profil-2fa-en-service-v2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "raison": "écran « Vérification » d’une société validée : dessiné en partie 24 pour un autre compte (aucune page de cette partie ne le montre pour ce compte)",
+   "page": "P7-profil-2fa-peu-de-codes",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "N14-confirmer-double-authentification",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification-attente",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification-refus",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P1-profil-proprietaire-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P1-profil-proprietaire-v2",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 20,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 21,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-application-changee",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P13-profil-application-changee",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-changer-application",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P13-profil-changer-application",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-changer-application-attente",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P13-profil-changer-application-attente",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-changer-application-code-refuse",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P13-profil-changer-application-code-refuse",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-changer-application-mot-de-passe-refuse",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P13-profil-changer-application-mot-de-passe-refuse",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P14-profil-nouveaux-codes-etape-1",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P14-profil-nouveaux-codes-etape-1",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P14-profil-nouveaux-codes-etape-2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P14-profil-nouveaux-codes-etape-2",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P14-profil-nouveaux-codes-refus",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P14-profil-nouveaux-codes-refus",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P15-profil-appareils-connexions",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions-vide",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P15-profil-appareils-connexions-vide",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-deconnecter-tous",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-deconnecter-tous-refus",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P16-profil-telecharger-mes-donnees",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P16-profil-telecharger-mes-donnees",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P2-profil-adresse-en-attente-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P2-profil-adresse-en-attente-v2",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P4-profil-mot-de-passe-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P4-profil-mot-de-passe-v2",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P5-profil-2fa-activer-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P5-profil-2fa-activer-v2",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P6-profil-codes-de-secours-autre-compte",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P6-profil-codes-de-secours-autre-compte",
+   "index": 29,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P6-profil-codes-de-secours-autre-compte",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P6-profil-codes-de-secours-autre-compte",
+   "index": 30,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P6-profil-codes-de-secours-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P7-profil-2fa-en-service-v2",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-peu-de-codes",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P7-profil-2fa-peu-de-codes",
+   "index": 17,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P8-profil-2fa-desactiver-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P8-profil-2fa-desactiver-v2",
+   "index": 29,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P8-profil-2fa-desactiver-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P8-profil-2fa-desactiver-v2",
+   "index": 30,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P9-profil-membre-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P9-profil-membre-v2",
+   "index": 29,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "P9-profil-membre-v2",
+   "raison": "l’enregistrement se fait sur place : le profil reste affiché",
+   "page": "P9-profil-membre-v2",
+   "index": 30,
+   "libelle": "Enregistrer"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification-refus",
+   "raison": "le code reste refusé tant qu’il n’est pas corrigé",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 26,
+   "libelle": "Confirmer"
+  },
+  {
+   "decision": "page",
+   "cible": "M2-nouveau-mot-de-passe-refus-v2",
+   "raison": "le refus dessiné reste affiché tant que le mot de passe n’est pas corrigé",
+   "page": "M2-nouveau-mot-de-passe-refus-v2",
+   "index": 4,
+   "libelle": "Choisir mon mot de passe"
+  },
+  {
+   "decision": "page",
+   "cible": "M2-mot-de-passe-enregistre-v2",
+   "raison": "le mot de passe est enregistré (v2)",
+   "page": "M2-nouveau-mot-de-passe-v2",
+   "index": 4,
+   "libelle": "Choisir mon mot de passe"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:M3-expert-comptable-identifiant",
+   "raison": "le mot de passe est choisi : la page montre l’identifiant à noter, dessinée en partie 2",
+   "page": "M3-expert-comptable-lien-v2",
+   "index": 5,
+   "libelle": "Choisir mon mot de passe"
+  },
+  {
+   "decision": "page",
+   "cible": "M4-mot-de-passe-refus-v2",
+   "raison": "le refus dessiné reste affiché tant que le mot de passe n’est pas corrigé",
+   "page": "M4-mot-de-passe-refus-v2",
+   "index": 7,
+   "libelle": "Choisir mon mot de passe"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-de-lyon",
+   "raison": "le mot de passe est choisi : le responsable arrive sur son tableau de bord de Lyon (même compte, partie 11)",
+   "page": "M4-premier-mot-de-passe-v2",
+   "index": 7,
+   "libelle": "Choisir mon mot de passe"
+  },
+  {
+   "decision": "page",
+   "cible": "M3-expert-comptable-lien-v2",
+   "raison": "le lien de l’e-mail ouvre le choix du mot de passe de l’expert-comptable (v2)",
+   "page": "EM05-lien-expert-comptable",
+   "index": 0,
+   "libelle": "Choisir mon mot de passe"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "raison": "accueil de l’expert-comptable, partie 14",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-application-changee",
+   "raison": "l’application est remplacée : la réussite",
+   "page": "P13-profil-changer-application",
+   "index": 26,
+   "libelle": "Remplacer l’application"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-changer-application-code-refuse",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "P13-profil-changer-application-code-refuse",
+   "index": 26,
+   "libelle": "Remplacer l’application"
+  },
+  {
+   "decision": "page",
+   "cible": "P13-profil-changer-application-mot-de-passe-refuse",
+   "raison": "le refus dessiné reste affiché tant que la saisie n’est pas corrigée",
+   "page": "P13-profil-changer-application-mot-de-passe-refuse",
+   "index": 26,
+   "libelle": "Remplacer l’application"
+  },
+  {
+   "decision": "page",
+   "cible": "P14-profil-nouveaux-codes-etape-2",
+   "raison": "les nouveaux codes sont générés : l’étape 2, à garder",
+   "page": "P14-profil-nouveaux-codes-etape-1",
+   "index": 26,
+   "libelle": "Générer de nouveaux codes"
+  },
+  {
+   "decision": "page",
+   "cible": "P14-profil-nouveaux-codes-refus",
+   "raison": "le mot de passe est refusé : le refus reste affiché",
+   "page": "P14-profil-nouveaux-codes-refus",
+   "index": 26,
+   "libelle": "Générer de nouveaux codes"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "les codes sont gardés : le profil avec la double authentification en service",
+   "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "index": 27,
+   "libelle": "Terminer"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "le profil du responsable avec la double authentification en service : même écran dessiné pour C. Ferrand (autre compte d’exemple)",
+   "au_plus_proche": false,
+   "page": "P6-profil-codes-de-secours-autre-compte",
+   "index": 39,
+   "libelle": "Terminer"
+  },
+  {
+   "decision": "page",
+   "cible": "P7-profil-2fa-en-service-v2",
+   "raison": "les codes sont gardés : le profil avec la double authentification en service",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 27,
+   "libelle": "Terminer"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions-vide",
+   "raison": "les autres appareils sont déconnectés : « C’est le seul appareil connecté. »",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 29,
+   "libelle": "Déconnecter"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-deconnecter-tous-refus",
+   "raison": "le mot de passe est refusé : le refus reste affiché",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 29,
+   "libelle": "Déconnecter"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:P3-profil-adresse-lien-envoye",
+   "raison": "le lien est renvoyé : « le lien est parti », dessiné en partie 2",
+   "page": "P2-profil-adresse-en-attente-v2",
+   "index": 18,
+   "libelle": "Renvoyer le lien"
+  },
+  {
+   "decision": "page",
+   "cible": "T9-transmission-en-attente-v2",
+   "raison": "le lien est renvoyé : la proposition reste en attente",
+   "page": "T9-transmission-en-attente-v2",
+   "index": 18,
+   "libelle": "Renvoyer le lien"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.8-a-faire-de-la-societe",
+   "raison": "tableau de bord du même compte (S. Haddad), partie 9",
+   "page": "T8-transmission-proposer-refus-v2",
+   "index": 4,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.8-a-faire-de-la-societe",
+   "raison": "tableau de bord du même compte (S. Haddad), partie 9",
+   "page": "T9-transmission-en-attente-v2",
+   "index": 4,
+   "libelle": "MO MOBILE EXPRESS SIREN 005 569 900"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.8-a-faire-de-la-societe",
+   "raison": "tableau de bord du même compte (S. Haddad), partie 9",
+   "page": "T8-transmission-proposer-refus-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.8-a-faire-de-la-societe",
+   "raison": "tableau de bord du même compte (S. Haddad), partie 9",
+   "page": "T9-transmission-en-attente-v2",
+   "index": 5,
+   "libelle": "Tableau de bord"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.15-verification-connexion-a-la-plateforme",
+   "raison": "écran « Vérification » du même compte (S. Haddad), dessiné en partie 9",
+   "page": "T8-transmission-proposer-refus-v2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.15-verification-connexion-a-la-plateforme",
+   "raison": "écran « Vérification » du même compte (S. Haddad), dessiné en partie 9",
+   "page": "T9-transmission-en-attente-v2",
+   "index": 8,
+   "libelle": "Vérification"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P13-profil-changer-application",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P13-profil-changer-application-attente",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P13-profil-changer-application-code-refuse",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P13-profil-changer-application-mot-de-passe-refuse",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P14-profil-nouveaux-codes-etape-1",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P14-profil-nouveaux-codes-etape-2",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P14-profil-nouveaux-codes-refus",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions-vide",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P6-profil-codes-de-secours-v2",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P7-profil-2fa-en-service-v2",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 : écran dessiné (E031, W20m)",
+   "w20": "W20m",
+   "page": "P7-profil-2fa-peu-de-codes",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "A3-inscription-anti-robot-echec",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "A3-inscription-anti-robot-en-cours",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "A3-inscription-proprietaire-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K1-code-saisie-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K2-code-faux-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K3-code-trop-de-saisies-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K4-code-mot-de-passe-v2",
+   "index": 6,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "K5-code-validation-impossible-v2",
+   "index": 7,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "C6-conditions-changent",
+   "index": 4,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "C6-conditions-changent-acceptees",
+   "index": 4,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "P16-profil-telecharger-mes-donnees",
+   "index": 23,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 : écran dessiné (E047, W20m)",
+   "w20": "W20m",
+   "page": "N11-conditions-generales",
+   "index": 2,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.9-conditions-changent-prix",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 9,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.9-conditions-changent-prix",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 10,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24.4-resilier-fenetre",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 3,
+   "libelle": "Résilier l’abonnement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 : écran dessiné (E105, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-deconnecter-tous-refus",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 : écran dessiné (E145, W20m)",
+   "w20": "W20m",
+   "page": "C6-conditions-changent",
+   "index": 5,
+   "libelle": "Version acceptée (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 : écran dessiné (E145, W20m)",
+   "w20": "W20m",
+   "page": "C6-conditions-changent-acceptees",
+   "index": 5,
+   "libelle": "Version acceptée (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 : écran dessiné (E145, W20m)",
+   "w20": "W20m",
+   "page": "P1-profil-proprietaire-v2",
+   "index": 23,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.9-conditions-changent-prix",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 9,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.9-conditions-changent-prix",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 10,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:N24.4-resilier-fenetre",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 3,
+   "libelle": "Résilier l’abonnement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-confirmation-code-secours-place-code-application",
+   "raison": "W20 : écran dessiné (E182, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification",
+   "index": 24,
+   "libelle": "Utiliser un code de secours",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-confirmation-code-secours-place-code-application",
+   "raison": "W20 : écran dessiné (E182, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification-attente",
+   "index": 24,
+   "libelle": "Utiliser un code de secours",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-confirmation-code-secours-place-code-application",
+   "raison": "W20 : écran dessiné (E182, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification-refus",
+   "index": 24,
+   "libelle": "Utiliser un code de secours",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 25,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 23,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 24,
+   "libelle": "Revenir au code de l’application",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 26,
+   "libelle": "Confirmer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 : écran dessiné (E183, W20m)",
+   "w20": "W20m",
+   "page": "N11-conditions-generales",
+   "index": 11,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 : écran dessiné (E183, W20m)",
+   "w20": "W20m",
+   "page": "N11-conditions-generales",
+   "index": 12,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 : écran dessiné (E183, W20m)",
+   "w20": "W20m",
+   "page": "N11-conditions-generales",
+   "index": 13,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N11-conditions-generales",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 18,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N11-conditions-generales",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 19,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "raison": "W20 : écran dessiné (E412, W20m)",
+   "w20": "W20m",
+   "page": "N14-confirmer-double-authentification",
+   "index": 26,
+   "libelle": "Confirmer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14-confirmer-double-authentification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "raison": "W20 : écran dessiné (E413, W20m)",
+   "w20": "W20m",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 24,
+   "libelle": "Télécharger mes données",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 27,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 25,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 28,
+   "libelle": "Télécharger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 26,
+   "libelle": "Afficher le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 20,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 21,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "14:N14.3-bonjour-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 20,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P10-profil-expert-comptable-v2",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 21,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "raison": "W20 : écran dessiné (E414, W20m)",
+   "w20": "W20m",
+   "page": "P15-profil-appareils-connexions",
+   "index": 26,
+   "libelle": "Ajouter un véhicule",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 28,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 27,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 29,
+   "libelle": "Ajouter le véhicule",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 4,
+   "libelle": "MA MAISON FERRAND SIREN 007 788 995",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.5-accueil-de-la-societe",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 5,
+   "libelle": "Tableau de bord",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "09:E9.10-comptes-autorisations-facture-electronique",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 7,
+   "libelle": "Comptes",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.1-verification-validee-abonnement-proprietaire",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 8,
+   "libelle": "Vérification",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "P15-profil-appareils-connexions",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20m",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 17,
+   "libelle": "Enregistrer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "raison": "W20 : écran dessiné (E212, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 15,
+   "libelle": "Justificatifs",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "raison": "W20 : écran dessiné (E213, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:N2-fenetre-mettre-service-double-authentification-e",
+   "raison": "W20 : écran dessiné (E214, W20p)",
+   "w20": "W20p",
+   "page": "P10-profil-expert-comptable-v2",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "index": 24,
+   "libelle": "Télécharger mes données",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 22,
+   "libelle": "Changer le mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 23,
+   "libelle": "Mettre en service",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "w20": "reparation",
+   "raison": "W20 : la décision commune mène à un compte de l’autre côté ou d’un autre compte (relier.py)",
+   "page": "N2b-fenetre-telecharger-mes-donnees-expert-comptable-apres",
+   "index": 24,
+   "libelle": "Télécharger mes données",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 suite : écran dessiné (E047, W20m)",
+   "w20": "suite",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 5,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E145, W20m)",
+   "w20": "suite",
+   "page": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "index": 6,
+   "libelle": "Version acceptée (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "raison": "W20 suite : écran dessiné (E414, W20m)",
+   "w20": "suite",
+   "page": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "index": 25,
+   "libelle": "Ajouter un véhicule",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 suite : écran dessiné (E047, W20m)",
+   "w20": "suite",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 5,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E145, W20m)",
+   "w20": "suite",
+   "page": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "index": 6,
+   "libelle": "Version acceptée (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-confirmation-code-secours-place-code-application",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "raison": "W20 suite : écran dessiné (E047, W20m)",
+   "w20": "suite",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 2,
+   "libelle": "Télécharger (PDF)",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E183, W20m)",
+   "w20": "suite",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 11,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E183, W20m)",
+   "w20": "suite",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 12,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-apercu-pdf-version-conditions-generales",
+   "raison": "W20 suite : écran dessiné (E183, W20m)",
+   "w20": "suite",
+   "page": "N2b-apercu-pdf-version-conditions-generales",
+   "index": 13,
+   "libelle": "PDF",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "raison": "W20 suite : écran dessiné (E414, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "index": 26,
+   "libelle": "Ajouter un véhicule",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "raison": "W20 suite : écran dessiné (E031, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 22,
+   "libelle": "Retirer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 23,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "raison": "W20 suite : écran dessiné (E105, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 24,
+   "libelle": "Déconnecter",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "raison": "W20 suite : écran dessiné (E414, W20m)",
+   "w20": "suite",
+   "page": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i-apres",
+   "index": 26,
+   "libelle": "Ajouter un véhicule",
+   "w16": "nouveau"
+  }
+ ]
+}

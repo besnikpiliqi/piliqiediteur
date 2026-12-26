@@ -1,0 +1,85 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Ajout · E9.5 · Pour un professionnel non assujetti à la TVA, la facture ne part pas par la plateforme : elle se remet en PDF et ses données entrent dans l'e-reporting du jour, comme une vente à un particulier.
+D1 · cahier 4, R82 · e-reporting : chaque journée close se dépose à la plateforme avec le régime de TVA daté de la société ; les journées se réunissent en périodes du SIREN, dont la longueur et l'échéance suivent le régime (réel normal mensuel : transactions par décade, paiements par mois) ; une journée close après la transmission de sa période fait rectifier toute la période ; la période, son total, son échéance, son état et le motif d'un rejet ne se lisent que dans l'espace de la société.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Association Les Amis du Quartier
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Circuit de la facture
+Circuit de la facture Entrera dans l'e-reporting du jour
+Client Association Les Amis du Quartier · professionnel non assujetti
+La facture se remet en PDF, hors plateforme ; ses données entrent dans l'e-reporting des ventes du jour de son émission.
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Câble USB-C 1 m] CAB-USBC1
+Quantité * [CHAMP 10]
+PU HT [CHAMP 10.75]
+PU TTC * [CHAMP 12.90]
+TVA % [CHAMP 20]
+Remise % [CHAMP 0]
+Produit
+Produit [CHAMP Coque silicone iPhone 15] COQ-IP15
+Quantité * [CHAMP 8]
+PU HT [CHAMP 16.58]
+PU TTC * [CHAMP 19.90]
+TVA % [CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 240,17 € · TVA 48,03 € · Total TTC 288,20 €
+Créer
+Créer & Ajouter un autre
+Annuler

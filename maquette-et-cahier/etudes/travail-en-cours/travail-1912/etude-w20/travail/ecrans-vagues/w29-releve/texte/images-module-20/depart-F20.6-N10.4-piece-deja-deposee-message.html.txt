@@ -1,0 +1,58 @@
+Mes notes de frais
+Annotation de maquette · ne se code pas
+Nouveau · N10.4 · La même pièce parmi les notes de ce vendeur (même empreinte, comparée à ses seules notes pour ne rien révéler d'autre) : « Cette pièce est déjà déposée. »
+P PILIQI Établissement
+Rechercher Ctrl K
+NR N. Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Mes notes de frais
+Montreuil · Croix-de-Chavaux
+Déposer une note de frais
+Mes notes
+Date
+Objet
+Montant TTC
+Pièce
+État
+02/12/2027
+Repas avec un client, Lyon
+48,60 €
+ticket-restaurant-0212.pdf
+Déposée
+28/11/2027
+Billet de train Paris-Lyon
+La date du voyage ne figure pas sur la pièce.
+86,00 €
+billet-train-2811.pdf
+Renvoyée Remplacer la pièce
+25/11/2027
+Parking de la gare de Lyon
+14,50 €
+parking-2511.jpg
+Déposée
+12/11/2027
+Taxi aéroport
+52,00 €
+taxi-1211.pdf
+Déposée
+Déposer une note de frais
+Montreuil · Croix-de-Chavaux
+Photo ou PDF de la pièce
+ticket-restaurant-0212.pdf
+Cette pièce est déjà déposée.
+Date
+[CHAMP 02/12/2027]
+Montant TTC
+[CHAMP 48,60]
+Objet
+[CHAMP Repas avec un client, Lyon]
+La note naît « à valider » dans les charges de l'établissement ; la société la rembourse et la valide, vous n'y voyez ni TVA ni validation.
+Annuler Déposer la note

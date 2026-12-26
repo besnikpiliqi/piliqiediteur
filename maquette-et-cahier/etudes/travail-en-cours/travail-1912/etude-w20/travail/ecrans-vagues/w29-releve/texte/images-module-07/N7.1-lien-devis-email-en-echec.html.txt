@@ -1,0 +1,24 @@
+Devis accepté
+Annotation de maquette · ne se code pas
+Nouveau · N7.1 · Le devis est accepté, mais l'e-mail de confirmation n'a pas pu partir : la page le dit et garde le PDF signé à portée.
+R65 · accepter un devis en ligne (D3) : deux temps, bouton « Accepter le devis avec obligation de paiement » pour un particulier, bloc « Comment ça marche ».
+Q7.7 , recommandation appliquée (a) : l'euro seul : aucun choix de monnaie sur le devis ni sur la facture.
+Q7.8 , recommandation appliquée (a) : le français seul, hors le modèle de déclaration de l'acquéreur, en français et en anglais.
+Changé · Forme des numéros d'acceptation en ligne de Montreuil : « ACC-MTR-2027-0005 » s'écrit « ACC-MTR-2027-000005 » (là où la page le montre) (documents-de-vente.md l. 31 et l. 33).
+Changé · « SIRET 005 569 900 67341 » → « SIRET 005 569 900 00029 » (SIRET de Montreuil · Croix-de-Chavaux (MTR)) (registre.json, établissement MTR (m01.js, numeros-fictifs.json)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+ME
+Mobile Express · Montreuil · Croix-de-Chavaux 4 place de la Croix-de-Chavaux, 93100 Montreuil SIRET 005 569 900 00029 · [adresse masquée] SAS Mobile Express · SIREN 005 569 900
+Devis n° DEV-MTR-2027-000079 du 29/11/2027
+Devis accepté le 03/12/2027 à 09:41 par Camille Roux. Référence de l'acceptation : ACC-MTR-2027-000005.
+L'e-mail de confirmation n'a pas pu partir : téléchargez votre devis signé ci-dessous.
+Votre devis signé
+DEV-MTR-2027-000079 · signé PDF · 118 Ko · cachet « Accepté en ligne » le 03/12/2027 à 09:41, ACC-MTR-2027-000005.
+Télécharger le devis signé (PDF)
+Votre droit de rétractation
+Vous pouvez renoncer à ce contrat dans les quatorze jours qui suivent le jour où vous l'acceptez, sans donner de motif (code de la consommation, L. 221-18).
+Formulaire type de rétractation
+À l'attention de SAS Mobile Express, 4 place de la Croix-de-Chavaux, 93100 Montreuil, [adresse masquée] : je vous notifie par la présente ma rétractation du contrat portant sur la prestation ci-dessous.
+Commandé le … · Nom du consommateur : … · Adresse du consommateur : … · Date : …
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide Page du lien d'un devis, en français.

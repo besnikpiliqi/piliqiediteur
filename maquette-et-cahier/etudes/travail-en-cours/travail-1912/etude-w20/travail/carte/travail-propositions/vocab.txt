@@ -1,0 +1,95 @@
+1 |   - La caisse au comptoir est une option de chaque établisse
+1 |   - Sans caisse active : aucun ticket, les ventes sont de
+1 |   - Sans caisse active, l'établissement garde, sans rien 
+1 |   - caisse sécurisée, clôtures et ticket Z ; caisse au comptoir et caisses personnelles en option,
+1 |  (étape 12) compte les établissements et les caisses au comptoir de toute société « Entreprise » ; 
+1 |  a sans elle (voir « Caisse et clôtures », « Sans caisse active, l'établissement garde ») ; chaque
+1 |  au comptoir (voir « Caisse et clôtures », « Caisse en option ») : l'écran « Caisse », ses ticke
+2 |  au comptoir (voir « Caisse et clôtures », « Caisse en option »).
+1 |  cabinet d'expertise comptable n'a jamais de caisse au comptoir : rien ne la lui propose, ni à sa 
+1 |  chambre », au lieu de l'encaisser, ou, sans caisse active, la page du séjour par « Ajouter u
+1 |  comme tout paiement d'un établissement sans caisse active (ci-dessous, « Caisse en option »)
+1 |  compte à part, ou « Hors des caisses » sans caisse active (voir « Caisse et clôtures ») ; un
+1 |  d'expertise comptable compris, avec ou sans caisse au comptoir active, a la caisse sécurisée, ses
+1 |  en espèces, sauf dans un établissement sans caisse active, où la sortie se note « Hors des c
+1 |  et e-reporting) dans tout établissement, la caisse au comptoir étant l'option « Des caisses » (ci
+1 |  le forfait, les fonctions, les comptes, les caisses au comptoir actives et le nombre de factures q
+1 |  par activité), comptes, fonctions prises et caisses au comptoir actives sur l'index de leur état o
+1 |  ramenés au plafond, les établissements, les caisses au comptoir, les comptes et le nombre de factu
+1 |  son abonnement, ses fonctions prises et ses caisses au comptoir, datées, ses suspensions, les réfé
+1 |  » et « Comptes du forfait » ; ci-dessous, « Caisse en option ») ; le jour d'un ajout compte ave
+1 | ### Caisse en option (lot qui la code)
+1 | 'acceptez pas. » (décision de Claude) ; sans caisse active, la page se réduit à ces moyens et
+1 | 'année, jusqu'au …), ses établissements, ses caisses au comptoir actives, ses comptes et son nombre
+1 | , et le forfait, les fonctions prises et les caisses au comptoir actives en vigueur, sur l'index (s
+1 | - Caisse en option (décision de l'éditeur, précisée p
+1 | - Caisse en option (voir aussi « Abonnements · forfai
+2 | IQI due, changer les fonctions, les options (caisses au comptoir comprises), le nombre de factures 
+1 | a création de l'établissement (ci-dessous, « Caisse en option »).
+1 | a validation (voir « Caisse et clôtures », « Caisse en option »).
+1 | ables de la société (`BelongsToSociete`), la caisse au comptoir de chaque établissement dans `peri
+1 | ablissements et les périodes actives de leur caisse au comptoir, leur nom, leur code, leur territo
+1 | afond, les options (établissements, comptes, caisses au comptoir, factures en plus), le compte des 
+1 | après le contenu d'une clôture, avec ou sans caisse au comptoir (décision de Claude, option recomm
+1 | blissement sans caisse active (ci-dessous, « Caisse en option ») (décision de Claude, option rec
+1 | blissement sans caisse active, ci-dessous, « Caisse en option »), jamais « certifiée », faute de
+1 | clôtures. Règle : `caisse-et-clotures.md`, « Caisse en option ».
+1 | cès à tous les établissements : l'état de la caisse au comptoir de chaque établissement de sa port
+1 | dans l'état où il l'a laissée (ci-dessous, « Caisse en option »).
+1 | de qui le note, ou « Hors des caisses » sans caisse active, et suit le plafond ci-dessus ; un
+1 | e de caisse, activation, désactivation d'une caisse au comptoir ou annulation de sa désactivation,
+1 | e du jour ; une route de la caisse rend « La caisse au comptoir n'est pas activée dans cet établis
+1 | e est active (voir « Caisse et clôtures », « Caisse en option ») ;
+1 | e publique des abonnements avec son option « Des caisses » (voir « Abonnements · forfait et
+1 | e sécurisé » au menu d'un établissement sans caisse active, ci-dessous, « Caisse en option »)
+1 | e, dont le relevé la compte à part, ou, sans caisse active, se note « Hors des caisses », et 
+1 | ement paie ») ; elle dit aussi le prix de sa caisse au comptoir, si le propriétaire l'active (« Ca
+1 | es caisses » (voir « Caisse et clôtures », « Caisse en option »).
+1 | eture et reprenant à sa réouverture ; chaque caisse au comptoir active se paie de même d'après ses
+1 | fonctions, options (établissements, comptes, caisses au comptoir, factures en plus), factures compt
+1 | gardent comme ceux des autres options ; sans caisse active, chaque vente est une facture, com
+1 | icket ou une seule facture (une facture sans caisse active), aux prix notés sur le séjour : l
+1 | igne d'un établissement en plus, ligne de sa caisse au comptoir, ou part du forfait et des fonctio
+1 | igés, du … au …, « n jours sur N ») ; chaque caisse au comptoir active (son établissement nommé, n
+1 | ion et son prix HT, le plafond, les options, caisse au comptoir comprise, les factures au-delà, le
+1 | ir « Abonnements · forfait et fonctions », « Caisse en option ») ; à l'année, un établissement f
+1 | iré, facture due réglée, fonctions, options (caisses au comptoir comprises), nombre de factures ou 
+1 | is le ticket (voir « Caisse et clôtures », « Caisse en option ») ; elle porte son jeton de deman
+1 | issement ouvert d'une société validée n'a ni caisse active ni réponse « Pas de caisse ici », 
+1 | issements et les membres du cabinet ; aucune caisse au comptoir ne s'active avant la validation (v
+1 | l'établissement pour sa ligne et celle de sa caisse au comptoir ; aucun jour ne compte après la ré
+1 | liers est un système de caisse, avec ou sans caisse au comptoir, et la tolérance sur les clôtures.
+1 | ment, la caisse au comptoir étant l'option « Des caisses » (ci-dessous, « Caisse en option 
+1 | mes séries et les mêmes grands totaux, et sa caisse au comptoir dans l'état où il l'a laissée (ci-
+1 | mois, aucune n'étant comprise (ci-dessous, « Caisse en option ») ; les factures en plus, par 10,
+1 | mpté ») ; à l'année, le plus grand nombre de caisses actives atteint se paie douze mois, moins 
+1 | n plus de celui compris, 5 € HT par mois ; « Des caisses » : la caisse au comptoir de chaqu
+1 | nnement, changer les fonctions, les options (caisses au comptoir comprises), le nombre de factures 
+1 | omplet (validation, fonction, établissement, caisse au comptoir ou compte ajouté ou arrêté, suspen
+1 | ons et leurs liens, le plafond, les options (caisses au comptoir comprises), les établissements, le
+1 | os fonctions et vos options » a une rangée « Des caisses », qui liste les établissements ou
+1 | par Claude, option recommandée) : l'option « Des caisses » donne à chaque établissement où 
+1 | pris, 5 € HT par mois ; « Des caisses » : la caisse au comptoir de chaque établissement où elle es
+1 | ptes en plus, d'établissements en plus et de caisses au comptoir actives atteint : un compte créé, 
+1 | r plafond, options (établissements, comptes, caisses au comptoir, factures en plus), facturation de
+1 | relances, caisse sécurisée et clôtures, sans caisse au comptoir, facture électronique) ; qui y ven
+1 | rfait, fonctions et plafond, options dont la caisse au comptoir, factures comptées, place des fich
+1 | s 79 € HT par mois ; les établissements, les caisses au comptoir, les comptes et les factures ne co
+1 | s un cabinet (voir « Caisse et clôtures », « Caisse en option ») (décision de Claude, option rec
+1 | s un cabinet (voir « Caisse et clôtures », « Caisse en option ») ; débours ;
+1 | s » et y ajoute, après les établissements, « Des caisses » : son titre seul, sans case ni t
+1 | si « Abonnements · forfait et fonctions », « Caisse en option ») :
+1 | silie, ferme un établissement, désactive une caisse au comptoir, retire un compte ou est suspendue
+1 | sse, ou dans les « Moyens de paiement » sans caisse active (voir « Caisse et clôtures ») (déc
+1 | sse, ou dans ses « Moyens de paiement » sans caisse active (voir « Caisse et clôtures », « Ré
+1 | t l'écriture (voir « Caisse et clôtures », « Caisse en option ») (décision de Claude, option rec
+1 | tant l'option « Des caisses » (ci-dessous, « Caisse en option ») ; acheter et stocker, avec le s
+1 | ts (nom, code, SIRET, territoire, activités, caisse active ou non, état), ses comptes (nom, r
+1 | té « Entreprise » ; un cabinet n'a jamais la caisse au comptoir ni « Votre comptable » ; ce que pa
+1 | ue par sa plateforme agréée), sans jamais de caisse au comptoir (voir « Caisse et clôtures », « Ca
+1 | ure due, changer les fonctions, les options (caisses au comptoir comprises), le nombre de factures 
+1 | uter cette fonction », un établissement avec caisse au comptoir et un établissement sans caisse, c
+1 | à chaque établissement où elle est active sa caisse au comptoir (voir « Caisse et clôtures », « Ca
+1 | établissement fermé, un compte retiré et une caisse au comptoir désactivée s'arrêtent comme le dis
+1 | établissement, cabinet compris, avec ou sans caisse au comptoir (voir « Caisse et clôtures », « Ca
+1 | ôtures et e-reporting compris, et ceux de la caisse au comptoir là où elle est active, jamais dans

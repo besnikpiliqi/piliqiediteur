@@ -1,0 +1,80 @@
+Contre-passer
+Annotation de maquette · ne se code pas
+Ajout · E6.3 · La fenêtre « Contre-passer » : le motif se choisit dans une liste (« Chèque impayé », « Paiement par carte contesté », « Virement rejeté », « Erreur de saisie », « Autre » qui exige un texte) et la date du rejet ; le motif s'imprime sur le reçu et s'inscrit au journal d'audit.
+R60 · jour de réception d'un paiement (D4) : chèque remis ou arrivé par la poste, carte le jour de l'opération, virement le jour du crédit ; une contre-passation porte un motif d'une liste et la date du rejet.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+03/12/2027
+Paiement du 03/12/2027
+Contre-passer
+Paiement
+Reçu le
+03/12/2027
+Client
+Client comptoir
+Mode
+Carte bancaire
+Montant
+39,80 €
+Référence
+—
+Enregistré par
+R. Diallo
+Correction
+—
+Documents réglés
+Document
+Montant imputé
+TK-MTR-2027-008192
+39,80 €
+Contre-passer
+Paiement du 02/12/2027 · Client comptoir
+Paiement Chèque du 02/12/2027
+Montant 268,00 €
+Document TK-MTR-2027-008190
+Motif
+Chèque impayé
+Paiement par carte contesté
+Virement rejeté
+Erreur de saisie
+Autre
+Date du rejet
+[CHAMP 03/12/2027]
+Jamais avant la réception du paiement, ni après le jour de la saisie ; elle fixe la déclaration où la TVA déjà comptée se corrige.
+Les frais d'un rejet ne se retiennent sur aucun paiement : facturez-les par une vente ordinaire.
+Annuler Contre-passer

@@ -1,0 +1,90 @@
+Juridique · dividendes décidés, payés et 2777 déposées
+Annotation de maquette · ne se code pas
+Modernisé · 226 prolongé sur le dossier 0512 Hôtel des Tilleuls, vu par Claire D., signataire : la distribution 2026 avec ses états « décidée », « payée le JJ/MM » et « 2777 déposée le JJ/MM ».
+Ajout · la distribution des dividendes : « décidée », « payée le JJ/MM » pour chaque associé, « 2777 déposée le JJ/MM » ; PILIQI propose d'abord la dotation à la réserve légale et le dividende de chacun au prorata de ses titres (D4 ; missions-du-cabinet.md l. 37 ; missions-du-cabinet.md l. 38).
+Ajout · « Pour S. Renaud, travailleur indépendant, la part des dividendes au-delà de 10 % du capital… est soumise aux cotisations sociales. » : un avertissement, sans calcul (D4 ; missions-du-cabinet.md l. 41).
+Ajout · « PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux… » : la 2777 est déposée par la société, qui la note avec sa pièce (D4 ; missions-du-cabinet.md l. 40).
+Ajout · le rappel « À faire » de la 2777 et du paiement au plus tard le 15 du mois suivant, puis de l'IFU au plus tard le 15 février (D4 ; missions-du-cabinet.md l. 39).
+Changé · les autres changements de cet écran sont ceux de sa première page, dans ce même groupe.
+Calcul · 64 300,00 € = 3 215,00 € de réserve légale (64 300 ÷ 20) + 41 085,00 € d'autres réserves + 20 000,00 € de dividendes ; 60 % de 20 000,00 € = 12 000,00 €, 40 % = 8 000,00 €.
+Données fixes · SARL au capital de 50 000 € (096) : le dixième du capital est 5 000,00 €, la réserve légale était supposée vide avant cette dotation (état illustratif).
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+D3 · les décisions des associés se déposent signées ; PILIQI ne les fait pas signer et ne tient aucun registre.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Barre des onglets du dossier 0512, vue par Claire D., propriétaire du cabinet, signataire : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » mène à la page de la mission ; « Juridique » et « Conseil et IS » s'ouvrent. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Comptabilité · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0512
+0512
+SARL Hôtel des Tilleuls
+Hôtel 3 étoiles (24 chambres) et restaurant · 14 salariés
+CD PR IB ML
+Lié depuis le 15/03/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Comptabilité
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue dans PILIQI
+Vous tenez la comptabilité de la société, dans son propre grand livre.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Distribution des dividendes 2026
+Décidée le 28/06/2027 avec l'approbation des comptes · mise en paiement avant le 30/09/2027 (neuf mois après la clôture).
+Bénéfice 2026 64 300,00 €
+Réserve légale proposée : un vingtième du bénéfice, le dixième du capital (5 000,00 €) n'étant pas atteint 3 215,00 €
+Autres réserves 41 085,00 €
+Dividendes 20 000,00 €
+Associé Titres Dividende Paiement 2777
+S. Renaud gérant majoritaire
+60 %
+12 000,00 €
+Payée le 05/07/2027
+2777 déposée le 12/08/2027
+M. Renaud associée
+40 %
+8 000,00 €
+Payée le 05/07/2027
+2777 déposée le 12/08/2027
+Pour S. Renaud, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux : la société les déclare sur la 2777 et les paie au plus tard le 15 du mois qui suit le paiement.
+Rappel « À faire » : IFU 2027 à déposer au plus tard le 15/02/2028.
+Noter une distribution Noter la 2777 Ouvrir la décision

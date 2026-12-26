@@ -1,0 +1,70 @@
+TVA
+Annotation de maquette · ne se code pas
+Ajout · E10.3 · Au régime simplifié agricole, la déclaration est annuelle : la page montre la déclaration de l'année (à déposer à la date de votre espace professionnel) et la TVA de chaque mois, que PILIQI estime depuis les documents ; l'exemple est une autre société que Mobile Express.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+CM C. Marchand Propriétaire · SAS Domaine des Cèdres
+DD DOMAINE DES CÈDRES SIREN 004 298 196
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+TVA
+Régime simplifié agricole · déclaration annuelle
+Déclaration annuelle 2027
+Période Année 2027
+Dépôt À la date de votre espace professionnel sur impots.gouv.fr
+État À préparer
+La TVA de chaque mois
+Mois
+Collectée
+Déductible
+TVA du mois
+Janvier 2027
+1 620 €
+1 140 €
+480 €
+Février 2027
+1 980 €
+2 260 €
+Crédit de 280 €
+Mars 2027
+2 340 €
+1 870 €
+470 €
+Avril 2027
+2 760 €
+2 180 €
+580 €
+Mai 2027
+3 120 €
+1 840 €
+1 280 €
+Juin 2027
+3 480 €
+2 310 €
+1 170 €
+Juillet 2027
+3 960 €
+2 050 €
+1 910 €
+Août 2027
+2 840 €
+1 760 €
+1 080 €
+Septembre 2027
+3 940 €
+4 320 €
+Crédit de 380 €
+Octobre 2027
+3 210 €
+2 590 €
+620 €

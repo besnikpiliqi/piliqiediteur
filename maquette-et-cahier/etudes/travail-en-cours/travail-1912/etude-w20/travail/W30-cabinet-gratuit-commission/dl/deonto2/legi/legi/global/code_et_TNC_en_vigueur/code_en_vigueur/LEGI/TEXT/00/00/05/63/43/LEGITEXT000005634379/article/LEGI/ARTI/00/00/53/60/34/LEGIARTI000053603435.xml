@@ -1,0 +1,410 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000053603435</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/53/60/34/LEGIARTI000053603435.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>A743-11</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-03-01</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000005634379" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de commerce" debut="2000-09-21" fin="2999-01-01" id_txt="LEGITEXT000005634379">Code de commerce</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2009-01-21" fin="2999-01-01" id="LEGISCTA000020156274">Partie Arrêtés</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-01-21" fin="2999-01-01" id="LEGISCTA000020164479">LIVRE VII : Des juridictions commerciales et de l'organisation du commerce.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-01-21" fin="2999-01-01" id="LEGISCTA000020164179">TITRE IV : Du greffe du tribunal de commerce.</TITRE_TM>
+<TM>
+<TITRE_TM debut="2009-01-21" fin="2999-01-01" id="LEGISCTA000020164096">Chapitre III   :  Des conditions d'exercice</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-03-01" fin="2999-01-01" id="LEGISCTA000032118482">Section 3 : De la tarification des greffiers des tribunaux de commerce &#13;
+&#13;
+&#13;
+&#13;
+&#13;
+</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-03-01" fin="2999-01-01" id="LEGISCTA000032118495">Sous-section 3 : Privilèges et sûretés &#13;
+&#13;
+&#13;
+&#13;
+&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2016-03-01" etat="MODIFIE" fin="2018-03-01" id="LEGIARTI000032119446" num="A743-11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2018-03-01" etat="MODIFIE" fin="2019-12-11" id="LEGIARTI000036661478" num="A743-11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2019-12-11" etat="MODIFIE" fin="2020-03-01" id="LEGIARTI000039491681" num="A743-11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2020-03-01" etat="MODIFIE" fin="2024-03-01" id="LEGIARTI000041675971" num="A743-11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="MODIFIE">
+<LIEN_ART debut="2024-03-01" etat="MODIFIE" fin="2026-03-01" id="LEGIARTI000049218548" num="A743-11" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-03-01" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000053603435" num="A743-11" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p align="left">Conformément à l'article 13 de l’arrêté du 25 février 2026 (NOR : ECOC2604870A), ces dispositions, dans leur rédaction issue de l'arrêté précité, entrent en vigueur le 1<sup>er</sup> mars 2026.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Les prestations figurant aux numéros 85 à 115 du tableau mentionné à l'article A. 743-8 donnent lieu à la perception des émoluments suivants :</p>
+
+
+<table align="center" border="1">
+<tbody>
+<tr>
+<th>Numéro de la prestation (tableau 2 de l'article annexe 4-7)</th>
+<th>Sous-catégorie</th>
+<th>ésignation de la prestation</th>
+<th>Émolument</th>
+</tr>
+<tr>
+<td align="left">85</td>
+<td align="left" rowspan="4">Privilège du Trésor en matière fiscale</td>
+<td align="left">Première inscription, la radiation totale ou partielle d'une inscription non périmée</td>
+<td align="right">1,52 €</td>
+</tr>
+<tr>
+<td align="left">86</td>
+<td align="left">Inscription suivante, le renouvellement d'une inscription ou la subrogation</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left">87</td>
+<td align="left">Délivrance d'un état d'inscription positif ou négatif, quel que soit le nombre d'inscriptions révélées</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left">88</td>
+<td align="left">Mention d'une contestation en marge d'une inscription</td>
+<td align="right">1,03 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">89</td>
+<td align="left" rowspan="12">Privilège de la sécurité sociale et des régimes complémentaires</td>
+<td align="left" colspan="2">Inscription, y compris radiation totale d'une inscription non périmée :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">7,05 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 €</td>
+<td align="right">
+<br/>
+			31,20 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">90</td>
+<td align="left" colspan="2">Radiation partielle d'une inscription non périmée :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">7,05 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 €</td>
+<td align="right">31,21 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">91</td>
+<td align="left" colspan="2">Renouvellement d'une inscription, subrogation :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">5,05 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 €</td>
+<td align="right">16,11 €</td>
+</tr>
+<tr>
+<td align="left">92</td>
+<td align="left">Mention d'une saisie en marge des différentes inscriptions concernant un même débiteur, la radiation partielle ou totale de ces inscriptions</td>
+<td align="right">1,03 €</td>
+</tr>
+<tr>
+<td align="left">93</td>
+<td align="left">Délivrance d'un état d'inscription positif ou négatif, quel que soit le nombre d'inscriptions révélées</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left">94</td>
+<td align="left">Délivrance d'un certificat de subrogation, de mention de saisie, de radiation de cette mention, de radiation d'inscription</td>
+<td align="right">1,03 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">95</td>
+<td align="left" rowspan="16">Actes de vente et nantissement des fonds de commerce</td>
+<td align="left" colspan="2">Inscription, y compris radiation totale d'une inscription non périmée :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">14,09 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 € et inférieur à 41 600,00 €</td>
+<td align="right">62,38 €</td>
+</tr>
+<tr>
+<td align="left">c) Montant des sommes privilégiées supérieur ou égal à 41 600,00 €</td>
+<td align="right">93,57 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">96</td>
+<td align="left" colspan="2">Radiation partielle d'une inscription non périmée :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">7,05 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 €</td>
+<td align="right">31,21 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">97</td>
+<td align="left" colspan="2">Mention d'antériorité ou de subrogation, le renouvellement d'inscription :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">5,05 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 €</td>
+<td align="right">16,11 €</td>
+</tr>
+<tr>
+<td align="left">98</td>
+<td align="left">Ensemble des formalités liées au procès-verbal de dépôt, certificat de dépôt et certificat constatant une transcription, une cession d'antériorité ou de radiation</td>
+<td align="right">3,04 €</td>
+</tr>
+<tr>
+<td align="left">99</td>
+<td align="left">Délivrance d'un état d'inscription positif ou négatif, quel que soit le nombre d'inscriptions révélées</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left">100</td>
+<td align="left">Rédaction de la déclaration de créance et le certificat constatant cette déclaration</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left">101</td>
+<td align="left">Mention de changement de siège de fonds, le certificat d'inscription des ventes, les cessions ou nantissements en ce qu'ils s'appliquent aux brevets d'invention et aux licences, aux marques de fabrique et de commerce, aux dessins et modèles industriels</td>
+<td align="right">1,03 €</td>
+</tr>
+<tr>
+<td align="left">102</td>
+<td align="left">Délivrance des copies de bordereaux d'inscription et des actes de vente sous seing privé déposés au greffe</td>
+<td align="right">1,03 €</td>
+</tr>
+<tr>
+<td align="left">103</td>
+<td align="left">Copie certifiée conforme</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left">104</td>
+<td align="left">Actes de nantissement d'un fonds agricole ou d'un fonds artisanal</td>
+<td align="left">Les prestations de cette sous-catégorie sont analogues à celles de la sous-catégorie des actes de nantissement de fonds de commerce, mais effectuées dans le cadre d'un nantissement de fonds agricole ou artisanal.</td>
+<td align="left" rowspan="4">Émoluments égaux à ceux prévus pour les actes ou formalités analogues en cas de nantissement de fonds de commerce.</td>
+</tr>
+<tr>
+<td align="left">105</td>
+<td align="left">Actes de nantissement judiciaire</td>
+<td align="left">Les prestations de cette sous-catégorie sont analogues, à celles de la sous-catégorie des actes de nantissement de fonds de commerce, mais effectuées dans le cadre d'un nantissement judiciaire.</td>
+</tr>
+<tr>
+<td align="left">106</td>
+<td align="left">Actes de gage des stocks</td>
+<td align="left">Les prestations de cette sous-catégorie sont analogues à celles de la sous-catégorie des actes de nantissement de fonds de commerce, mais effectuées dans le cadre d'un gage de stocks.</td>
+</tr>
+<tr>
+<td align="left">107</td>
+<td align="left">Actes de nantissement d'outillage ou de matériel</td>
+<td align="left">Les prestations de cette sous-catégorie sont analogues, à celles de la sous-catégorie des actes de nantissement de fonds de commerce, mais effectuées dans le cadre d'un nantissement d'outillage ou de matériel.</td>
+</tr>
+<tr>
+<td align="left">108</td>
+<td align="left" rowspan="17">Actes de gage sur meubles corporels</td>
+<td align="left" colspan="2">Gages sur meubles corporels :</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">108-1</td>
+<td align="left" colspan="2">Inscription, y compris radiation totale d'une inscription non périmée :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes garanties inférieur à 7 800,00 €</td>
+<td align="right">7,05 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes garanties supérieur ou égal à 7 800,00 € et inférieur à 20 800,00 €</td>
+<td align="right">15,10 €</td>
+</tr>
+<tr>
+<td align="left">c) Montant des sommes garanties supérieur ou égal à 20 800,00 €</td>
+<td align="right">45,28 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">108-2</td>
+<td align="left" colspan="2">Radiation partielle d'une inscription non périmée :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes garanties inférieur à 7 800,00 €</td>
+<td align="right">4,03 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes garanties supérieur ou égal à 7 800,00 € et inférieur à 20 800,00 €</td>
+<td align="right">8,07 €</td>
+</tr>
+<tr>
+<td align="left">c) Montant des sommes garanties supérieur ou égal à 20 800,00 €</td>
+<td align="right">23,16 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="4">108-3</td>
+<td align="left" colspan="2">Mention d'antériorité ou de subrogation, le renouvellement d'inscription :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes garanties inférieur à 7 800,00 €</td>
+<td align="right">4,03 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes garanties supérieur ou égal à 7 800,00 € et inférieur à 20 800,00 €</td>
+<td align="right">8,07 €</td>
+</tr>
+<tr>
+<td align="left">c) Montant des sommes garanties supérieur ou égal à 20 800,00 €</td>
+<td align="right">23,16 €</td>
+</tr>
+<tr>
+<td align="left">108-4</td>
+<td align="left">Ensemble des formalités liées au procès-verbal de dépôt, certificat de dépôt et certificat constatant une transcription, une cession d'antériorité ou de radiation</td>
+<td align="right">1,03 €</td>
+</tr>
+<tr>
+<td align="left">108-5</td>
+<td align="left">Délivrance d'un état d'inscription positif ou négatif, quel que soit le nombre d'inscriptions révélées</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left">108-6</td>
+<td align="left">Délivrance des copies de bordereaux d'inscription et des actes de vente sous seing privé déposés au greffe</td>
+<td align="right">3,04 €</td>
+</tr>
+<tr>
+<td align="left">108-7</td>
+<td align="left">Copie certifiée conforme</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">109</td>
+<td align="left" rowspan="12">Prestations relatives aux warrants autres qu'agricoles</td>
+<td align="left" colspan="2">Établissement du warrant, y compris sa radiation (ensemble le volant, la souche et la transcription du premier endossement) :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">14,09 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 €</td>
+<td align="right">62,38 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">110</td>
+<td align="left" colspan="2">Radiation partielle :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">14,09 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 €</td>
+<td align="right">62,38 €</td>
+</tr>
+<tr>
+<td align="left" rowspan="3">111</td>
+<td align="left" colspan="2">Renouvellement du warrant et l'inscription d'avis d'escompte :</td>
+</tr>
+<tr>
+<td align="left">a) Montant des sommes privilégiées inférieur à 20 800,00 €</td>
+<td align="right">7,05 €</td>
+</tr>
+<tr>
+<td align="left">b) Montant des sommes privilégiées supérieur ou égal à 20 800,00 €</td>
+<td align="right">31,21 €</td>
+</tr>
+<tr>
+<td align="left">112</td>
+<td align="left">Délivrance d'un état de transcription ou d'un état négatif</td>
+<td align="right">2,03 €</td>
+</tr>
+<tr>
+<td align="left">113</td>
+<td align="left">Certificat de radiation</td>
+<td align="right">1,03 €</td>
+</tr>
+<tr>
+<td align="left">114</td>
+<td align="left">Rédaction de lettre recommandée en cas de formalité obligatoire</td>
+<td align="right">0,26 €</td>
+</tr>
+<tr>
+<td align="left">115</td>
+<td align="left">Actes de nantissement de parts sociales ou de meubles incorporels</td>
+<td align="left">Les prestations de cette sous-catégorie sont analogues, à celles de la sous-catégorie des actes de nantissement de fonds de commerce, mais effectuées dans le cadre d'un nantissement de parts sociales ou de meubles incorporels.</td>
+<td align="left">Émoluments égaux à ceux prévus pour les actes ou formalités analogues en cas de nantissement de fonds de commerce.</td>
+</tr>
+</tbody>
+</table>
+
+
+ 
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000049209738" datesignatexte="2024-02-28" id="LEGIARTI000049214614" naturetexte="ARRETE" nortexte="ECOC2401405A" num="6" numtexte="" sens="cible" typelien="CITATION">Arrêté du 28 février 2024 - art. 6</LIEN>
+
+<LIEN cidtexte="JORFTEXT000053593881" datesignatexte="2026-02-25" id="LEGIARTI000053601497" naturetexte="ARRETE" nortexte="ECOC2604870A" num="6" numtexte="" sens="cible" typelien="MODIFIE">Arrêté du 25 février 2026 - art. 6</LIEN>
+<LIEN cidtexte="LEGITEXT000005634379" datesignatexte="2999-01-01" id="LEGIARTI000032118484" naturetexte="CODE" nortexte="" num="A743-8" numtexte="" sens="source" typelien="CITATION">Code de commerce - art. A743-8 (V)</LIEN>
+</LIENS>
+</ARTICLE>

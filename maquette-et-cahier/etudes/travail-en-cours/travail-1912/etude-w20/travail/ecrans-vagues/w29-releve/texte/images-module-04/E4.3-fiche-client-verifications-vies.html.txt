@@ -1,0 +1,92 @@
+Fiche d'un client
+Annotation de maquette · ne se code pas
+Ajout · E4.3 · L'onglet « VIES » de la fiche d'un client de l'Union : les colonnes « État », « Demandeur » et « Document », les puces « Indisponible » et « Non communiqué », et le bouton « Vérifier sur VIES » ouvert à qui émet une facture.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+D3 · toute consultation se garde comme preuve avec son n° de consultation, le n° de TVA envoyé comme demandeur et le document qu'elle a justifié.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+AM
+Clients
+Afficher
+Atelier Mobile Bruxelles SRL
+Professionnel TVA BE0412345678 Bruxelles · BE Client depuis le 14/09/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Facturé en 2027 0,00 € 0 facture émise
+À encaisser 0,00 € Tout est réglé
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat — Aucune facture pour l'instant
+Synthèse
+Fiche
+Documents 0
+VIES 1
+Vérifications VIES
+Vérifier sur VIES
+Le service de la Commission européenne qui dit si un n° de TVA de l'Union est valide. Chaque vérification est conservée comme preuve.
+Le n° BE0412345678 est valide sur VIES selon la consultation WAPIAAAAW0SEMIS du 14/09/2027 à 10:41.
+Date
+N° de TVA
+État
+Demandeur
+N° de consultation
+Document
+03/12/2027 à 09:14
+BE0412345678
+Valide
+FR07005569900
+WAPIAAAAZ3nK8vQe
+FAC-MTR-2027-000401
+02/12/2027 à 16:02
+BE0412345678
+Non valide
+FR07005569900
+WAPIAAAAZ3nK9rTd
+Aucun
+01/12/2027 à 11:30
+BE0412345678
+Indisponible
+FR07005569900
+Non communiqué
+Aucun
+14/09/2027 à 10:41
+BE0412345678
+Valide
+Sans n° de TVA
+WAPIAAAAW0SEMIS
+FAC-MTR-2027-000312

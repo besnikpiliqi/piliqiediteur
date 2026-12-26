@@ -1,0 +1,155 @@
+Facture FAC-MTR-2027-000396
+Annotation de maquette · ne se code pas
+Correction proposée · E9.3 · Dans la colonne « État » de l'historique de la transmission, « En préparation » dans sa pastille bleue, « Non transmise » dans sa pastille orange et « Relance automatique » dans sa pastille orange (au lieu du mot seul). Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (etude-u/etats-et-couleurs.md (QM94) ; ecrans.md l. 65 ; donnees-fixes-des-images.md l. 160).
+Ajout · E9.3 · Une transmission interrompue par une panne : après la dernière tentative automatique, « Non transmise : incident technique » ; PILIQI la relance chaque heure sous la même référence de dépôt, sans jamais déposer deux fois la même facture ; le geste « Relancer » est offert à qui suit la plateforme.
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+Changé · colonne « État » : « En préparation », écrit sans pastille (1 ligne) → le même mot dans sa pastille bleue (`fi-badge info`, ou la classe bleue de la page) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « État » : « Non transmise », écrit sans pastille (1 ligne) → le même mot dans sa pastille orange (`fi-badge warning`, ou la classe orange de la page) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « État » : « Relance automatique », écrit sans pastille (1 ligne) → le même mot dans sa pastille orange (`fi-badge warning`, ou la classe orange de la page) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000396
+Facture FAC-MTR-2027-000396
+Relancer la transmission
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture non transmise : incident technique. PILIQI la relance chaque heure, sous la même référence de dépôt, sans jamais la déposer deux fois ; vous pouvez aussi la relancer.
+Facture
+Numéro
+FAC-MTR-2027-000396
+Statut
+Envoyée
+Client
+Éco-organisme (bonus réparation)
+Émise le
+24/11/2027 à 11:11
+Échéance
+23/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+SMS-RN13
+Smartphone Redmi Note 13
+7
+190,83 €
+229,00 €
+—
+20 %
+1 335,83 €
+267,17 €
+1 603,00 €
+ECO-BT
+Écouteurs Bluetooth
+8
+33,25 €
+39,90 €
+—
+20 %
+266,00 €
+53,20 €
+319,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+1 607,58 €
+321,52 €
+Totaux et règlement
+Total HT
+1 607,58 €
+Total TVA
+321,52 €
+Total TTC
+1 929,10 €
+Payé
+0,00 €
+Crédité par avoir
+0,00 €
+Restant dû
+1 929,10 €
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+État de la transmission
+Non transmise
+Référence de dépôt
+SPDP-20271124-000396
+Motif en clair
+Incident technique
+Historique de la transmission
+Quand
+État
+Détail
+24/11/2027 à 11:11
+En préparation
+Conversion en Factur-X
+24/11/2027 à 11:31
+Non transmise
+incident technique · tentatives automatiques épuisées
+03/12/2027 à 08:31
+Relance automatique
+chaque heure, sous la même référence de dépôt

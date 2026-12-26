@@ -1,0 +1,1370 @@
+{
+"trouves": [
+[
+"001",
+"Tableau de bord · établissement MTR",
+"etablissement/tableau-de-bord",
+"E3.8"
+],
+[
+"002",
+"Charges de l'établissement · établissement MTR",
+"societe/charges",
+"E10.2"
+],
+[
+"003",
+"La société · établissement MTR",
+"societe/tableau-de-bord",
+"E3.3"
+],
+[
+"004",
+"Caisse · établissement MTR",
+"etablissement/caisse",
+"E5.10"
+],
+[
+"005",
+"Clients · établissement MTR",
+"etablissement/clients",
+"E4.1"
+],
+[
+"006",
+"Devis · établissement MTR",
+"etablissement/devis",
+"E7.1"
+],
+[
+"007",
+"Factures · établissement MTR",
+"etablissement/factures",
+"E4.10"
+],
+[
+"008",
+"Avoirs · établissement MTR",
+"etablissement/avoirs",
+"E6.10"
+],
+[
+"009",
+"Paiements · établissement MTR",
+"etablissement/paiements",
+"E6.10"
+],
+[
+"010",
+"Les caisses · établissement MTR",
+"etablissement/caisses-et-clotures",
+"E6.6"
+],
+[
+"011",
+"Clôtures de caisse · établissement MTR",
+"etablissement/caisses-et-clotures",
+"E6.7"
+],
+[
+"012",
+"E-reporting · établissement MTR",
+"etablissement/e-reporting",
+"E9.1"
+],
+[
+"013",
+"Caisse sécurisée · établissement MTR",
+"etablissement/caisse-securisee",
+"E6.8"
+],
+[
+"014",
+"Télécharger les documents · établissement MTR",
+"etablissement/telecharger-les-documents",
+"E5.12"
+],
+[
+"015",
+"Produits · établissement MTR",
+"etablissement/produits",
+"E3.6"
+],
+[
+"016",
+"Services · établissement MTR",
+"etablissement/services",
+"E4.5"
+],
+[
+"017",
+"Fournisseurs · établissement MTR",
+"societe/fournisseurs",
+"E4.7"
+],
+[
+"018",
+"Factures d’achat · établissement MTR",
+"etablissement/factures-d-achat",
+"E4.11"
+],
+[
+"019",
+"Avoirs fournisseur · établissement MTR",
+"etablissement/avoirs-fournisseur",
+"E5.7"
+],
+[
+"020",
+"Inventaire d’ouverture · établissement MTR",
+"etablissement/inventaire-d-ouverture",
+"E5.8"
+],
+[
+"021",
+"Livre de police · établissement MTR",
+"etablissement/livre-de-police",
+"N11.4"
+],
+[
+"022",
+"Coordonnées · établissement MTR",
+"societe/etablissements",
+"N26.20"
+],
+[
+"023",
+"Équipe de l'établissement · établissement MTR",
+"etablissement/equipe",
+"F6.13"
+],
+[
+"024",
+"Postes reconnus · établissement MTR",
+"etablissement/postes-reconnus",
+"N23.8"
+],
+[
+"025",
+"Factures et devis · établissement MTR",
+"societe/facture-electronique",
+"E7.4"
+],
+[
+"026",
+"Prix de vente · établissement MTR",
+"etablissement/prix-de-vente",
+"E5.9"
+],
+[
+"027",
+"Relances · établissement MTR",
+"etablissement/relances",
+"N6.10"
+],
+[
+"028",
+"Tableau de bord · établissement VIN",
+"etablissement/tableau-de-bord",
+"E11.2"
+],
+[
+"029",
+"La société · établissement VIN",
+"etablissement/la-societe",
+"E26.8"
+],
+[
+"030",
+"Caisse · établissement VIN",
+"etablissement/caisse",
+"E5.10"
+],
+[
+"031",
+"Clients · établissement VIN",
+"etablissement/clients",
+"E4.1"
+],
+[
+"032",
+"Devis · établissement VIN",
+"etablissement/devis",
+"E7.1"
+],
+[
+"033",
+"Factures · établissement VIN",
+"etablissement/factures",
+"E4.10"
+],
+[
+"034",
+"Avoirs · établissement VIN",
+"etablissement/avoirs",
+"E6.10"
+],
+[
+"035",
+"Paiements · établissement VIN",
+"etablissement/paiements",
+"E6.11"
+],
+[
+"036",
+"Ma caisse · établissement VIN",
+"etablissement/caisse",
+"E6.6"
+],
+[
+"037",
+"Produits · établissement VIN",
+"etablissement/produits",
+"E3.6"
+],
+[
+"038",
+"Services · établissement VIN",
+"etablissement/services",
+"E4.5"
+],
+[
+"039",
+"Livre de police · établissement VIN",
+"etablissement/livre-de-police",
+"E12.1"
+],
+[
+"040",
+"Tableau de bord · établissement LYO",
+"etablissement/tableau-de-bord",
+"E11.1"
+],
+[
+"041",
+"Charges de l'établissement · établissement LYO",
+"societe/charges",
+"E10.2"
+],
+[
+"042",
+"La société · établissement LYO",
+"commun/ecrans-et-gestes",
+"E26.8"
+],
+[
+"043",
+"Caisse · établissement LYO",
+"etablissement/caisse",
+"E5.10"
+],
+[
+"044",
+"Clients · établissement LYO",
+"etablissement/clients",
+"E4.1"
+],
+[
+"045",
+"Devis · établissement LYO",
+"etablissement/devis",
+"E7.1"
+],
+[
+"046",
+"Factures · établissement LYO",
+"etablissement/factures",
+"E4.10"
+],
+[
+"047",
+"Avoirs · établissement LYO",
+"etablissement/avoirs",
+"E6.10"
+],
+[
+"048",
+"Paiements · établissement LYO",
+"etablissement/paiements",
+"E6.11"
+],
+[
+"049",
+"Les caisses · établissement LYO",
+"etablissement/caisses-et-clotures",
+"E6.6"
+],
+[
+"050",
+"Clôtures de caisse · établissement LYO",
+"etablissement/caisses-et-clotures",
+"E6.7"
+],
+[
+"051",
+"E-reporting · établissement LYO",
+"etablissement/e-reporting",
+"E9.1"
+],
+[
+"052",
+"Caisse sécurisée · établissement LYO",
+"etablissement/caisse-securisee",
+"E6.8"
+],
+[
+"053",
+"Télécharger les documents · établissement LYO",
+"etablissement/telecharger-les-documents",
+"E11.3"
+],
+[
+"054",
+"Produits · établissement LYO",
+"etablissement/produits",
+"E3.6"
+],
+[
+"055",
+"Services · établissement LYO",
+"etablissement/services",
+"E4.5"
+],
+[
+"056",
+"Fournisseurs · établissement LYO",
+"societe/fournisseurs",
+"E4.7"
+],
+[
+"057",
+"Factures d’achat · établissement LYO",
+"etablissement/factures-d-achat",
+"E4.11"
+],
+[
+"058",
+"Avoirs fournisseur · établissement LYO",
+"etablissement/avoirs-fournisseur",
+"E5.7"
+],
+[
+"059",
+"Inventaire d’ouverture · établissement LYO",
+"etablissement/inventaire-d-ouverture",
+"E5.8"
+],
+[
+"060",
+"Coordonnées · établissement LYO",
+"societe/etablissements",
+"N26.2"
+],
+[
+"061",
+"Équipe de l'établissement · établissement LYO",
+"etablissement/equipe",
+"B"
+],
+[
+"062",
+"Postes reconnus · établissement LYO",
+"etablissement/postes-reconnus",
+"N2c"
+],
+[
+"063",
+"Factures et devis · établissement LYO",
+"etablissement/reglages-factures-et-devis",
+"E7.4"
+],
+[
+"064",
+"Prix de vente · établissement LYO",
+"societe/etablissements",
+"E5.9"
+],
+[
+"065",
+"Relances · établissement LYO",
+"etablissement/relances",
+"N6.10"
+],
+[
+"066",
+"Créer Devis · établissement MTR",
+"etablissement/devis",
+"E7.1"
+],
+[
+"067",
+"Créer Facture · établissement MTR",
+"etablissement/factures",
+"E4.10"
+],
+[
+"068",
+"Nouvel avoir · établissement MTR",
+"etablissement/avoirs",
+"E5.7"
+],
+[
+"069",
+"Nouveau paiement · établissement MTR",
+"etablissement/paiements",
+"E6.11"
+],
+[
+"070",
+"Nouveau produit · établissement MTR",
+"etablissement/produits",
+"E3.6"
+],
+[
+"071",
+"Nouveau service · établissement MTR",
+"etablissement/services",
+"E4.5"
+],
+[
+"072",
+"Nouveau fournisseur · établissement MTR",
+"societe/fournisseurs",
+"E4.7"
+],
+[
+"073",
+"Nouvelle facture d’achat · établissement MTR",
+"etablissement/factures-d-achat",
+"E4.11"
+],
+[
+"075",
+"Bonjour J. Morel",
+"societe/tableau-de-bord",
+"E3.5"
+],
+[
+"076",
+"Stock et occasions · Registre des objets",
+"societe/stock-et-occasions",
+"E12.3"
+],
+[
+"077",
+"Stock et occasions · Livre de police",
+"societe/stock-et-occasions",
+"E12.2"
+],
+[
+"079",
+"Stock et occasions · TVA sur marge",
+"societe/stock-et-occasions",
+"C12.7"
+],
+[
+"080",
+"Charges",
+"societe/charges",
+"E9.7"
+],
+[
+"081",
+"TVA",
+"societe/tva",
+"E3.10"
+],
+[
+"082",
+"Trésorerie",
+"societe/tresorerie",
+"E10.4"
+],
+[
+"083",
+"Impôts et taxes",
+"societe/impots-et-taxes",
+"F18.8"
+],
+[
+"084",
+"Rémunérations",
+"societe/remunerations",
+"E18.3"
+],
+[
+"085",
+"Associés et dividendes",
+"societe/associes-et-dividendes",
+"E18.4"
+],
+[
+"086",
+"Ventes",
+"societe/tableau-de-bord",
+"E6.12"
+],
+[
+"087",
+"Achats et dépenses",
+"societe/tableau-de-bord",
+"E5.13"
+],
+[
+"088",
+"Vue d’ensemble",
+"societe/mon-cabinet",
+"F15.7"
+],
+[
+"089",
+"À faire",
+"societe/mon-cabinet",
+"N15.4"
+],
+[
+"090",
+"Messages",
+"societe/mon-cabinet",
+"F15.7"
+],
+[
+"091",
+"Documents",
+"societe/mon-cabinet",
+"N15.4"
+],
+[
+"092",
+"Banque",
+"societe/banque",
+"F10.7"
+],
+[
+"093",
+"Comptabilité",
+"societe/mon-cabinet",
+"X9.4"
+],
+[
+"094",
+"Déclarations",
+"societe/mon-cabinet",
+"E3.12"
+],
+[
+"095",
+"Paie",
+"societe/mon-cabinet",
+"E18.1"
+],
+[
+"096",
+"Juridique",
+"societe/mon-cabinet",
+"E18.2"
+],
+[
+"097",
+"Mission et honoraires",
+"societe/mon-cabinet",
+"N9.1"
+],
+[
+"098",
+"SAS Atelier Morel",
+"societe/mon-cabinet",
+"N15.7"
+],
+[
+"099",
+"Liaison et partage",
+"societe/mon-cabinet",
+"E9.14"
+],
+[
+"100",
+"Identité et paramètres fiscaux",
+"societe/identite",
+"E7.9"
+],
+[
+"101",
+"Comptes et rôles",
+"societe/comptes",
+"E4.13"
+],
+[
+"102",
+"Journal d’audit",
+"societe/journal-d-audit",
+"E9.11"
+],
+[
+"103",
+"Cabinet comptable",
+"societe/mon-cabinet",
+"N9.1"
+],
+[
+"104",
+"Vérification de la société",
+"societe/verification",
+"E9.15"
+],
+[
+"105",
+"Établissements",
+"societe/etablissements",
+"F3.14"
+],
+[
+"106",
+"Paramètres fiscaux de la société",
+"societe/parametres-fiscaux",
+"E3.1"
+],
+[
+"107",
+"Les caisses",
+"etablissement/caisses-et-clotures",
+"E6.13"
+],
+[
+"108",
+"Télécharger les documents",
+"etablissement/telecharger-les-documents",
+"E5.12"
+],
+[
+"109",
+"Stock et occasions",
+"societe/stock-et-occasions",
+"N10.7"
+],
+[
+"110",
+"Bonjour Claire",
+"cabinet/dossiers",
+"N13.6"
+],
+[
+"111",
+"Atelier Morel · Synthèse",
+"cabinet/echanges",
+"R15.1"
+],
+[
+"112",
+"Atelier Morel · Fiche",
+"cabinet/dossiers",
+"R16.2"
+],
+[
+"113",
+"Atelier Morel · Pièces",
+"cabinet/suivi-des-pieces",
+"N16.3"
+],
+[
+"114",
+"Atelier Morel · Charges",
+"cabinet/charges-et-tva",
+"R14.2"
+],
+[
+"115",
+"Atelier Morel · Banque",
+"cabinet/banque",
+"N16.12"
+],
+[
+"116",
+"Atelier Morel · Écritures",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"117",
+"Atelier Morel · Comptes",
+"cabinet/ecritures-et-comptes",
+"N16.3"
+],
+[
+"118",
+"Atelier Morel · TVA",
+"cabinet/charges-et-tva",
+"R17.1"
+],
+[
+"119",
+"Atelier Morel · Contrôles",
+"cabinet/controles-et-revision",
+"N17.1"
+],
+[
+"120",
+"Atelier Morel · Conseil et IS",
+"cabinet/conseil-et-is",
+"N17.2"
+],
+[
+"121",
+"Atelier Morel · Mission",
+"cabinet/mission",
+"N17.16"
+],
+[
+"122",
+"Atelier Morel · Échanges",
+"cabinet/echanges",
+"N15.2"
+],
+[
+"123",
+"Hôtel des Tilleuls · Synthèse",
+"cabinet/banque",
+"N16.4"
+],
+[
+"124",
+"Hôtel des Tilleuls · Fiche",
+"cabinet/dossiers",
+"E3.11"
+],
+[
+"125",
+"Hôtel des Tilleuls · Pièces",
+"cabinet/suivi-des-pieces",
+"N16.3"
+],
+[
+"126",
+"Hôtel des Tilleuls · Charges",
+"cabinet/charges-et-tva",
+"R14.2"
+],
+[
+"127",
+"Hôtel des Tilleuls · Banque",
+"cabinet/banque",
+"N16.4"
+],
+[
+"128",
+"Hôtel des Tilleuls · Écritures",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"129",
+"Hôtel des Tilleuls · Comptes",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"130",
+"Hôtel des Tilleuls · TVA",
+"cabinet/charges-et-tva",
+"R17.1"
+],
+[
+"131",
+"Hôtel des Tilleuls · Contrôles",
+"cabinet/cloture",
+"N17.1"
+],
+[
+"132",
+"Hôtel des Tilleuls · Conseil et IS",
+"cabinet/conseil-et-is",
+"R18.1"
+],
+[
+"133",
+"Hôtel des Tilleuls · Mission",
+"cabinet/mission",
+"N17.16"
+],
+[
+"134",
+"Hôtel des Tilleuls · Échanges",
+"cabinet/echanges",
+"R15.1"
+],
+[
+"135",
+"Dr A. K. · Synthèse",
+"cabinet/dossiers",
+"R13.3"
+],
+[
+"136",
+"Dr A. K. · Fiche",
+"cabinet/dossiers",
+"E3.11"
+],
+[
+"137",
+"Dr A. K. · Recettes et dépenses",
+"cabinet/ventes-et-achats",
+"R16.4"
+],
+[
+"138",
+"Dr A. K. · Déclaration 2035",
+"cabinet/conseil-et-is",
+"R17.3"
+],
+[
+"139",
+"Dr A. K. · Contrôles",
+"cabinet/controles-et-revision",
+"R17.2"
+],
+[
+"140",
+"Dr A. K. · Mission",
+"cabinet/mission",
+"N17.6"
+],
+[
+"141",
+"Dr A. K. · Échanges",
+"cabinet/echanges",
+"R15.1"
+],
+[
+"142",
+"Lebrun Mobile · Synthèse",
+"cabinet/echanges",
+"R15.1"
+],
+[
+"143",
+"Lebrun Mobile · Fiche",
+"cabinet/dossiers",
+"E3.11"
+],
+[
+"144",
+"Lebrun Mobile · Pièces",
+"cabinet/suivi-des-pieces",
+"N16.3"
+],
+[
+"145",
+"Lebrun Mobile · Ventes et achats",
+"cabinet/ventes-et-achats",
+"N14.2"
+],
+[
+"146",
+"Lebrun Mobile · Charges",
+"cabinet/charges-et-tva",
+"R14.2"
+],
+[
+"147",
+"Lebrun Mobile · Banque",
+"cabinet/banque",
+"N13.4"
+],
+[
+"148",
+"Lebrun Mobile · Écritures",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"149",
+"Lebrun Mobile · Comptes",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"150",
+"Lebrun Mobile · TVA",
+"cabinet/charges-et-tva",
+"N14.4"
+],
+[
+"151",
+"Lebrun Mobile · Stock et occasions",
+"cabinet/ventes-et-achats",
+"R14.3"
+],
+[
+"152",
+"Lebrun Mobile · Contrôles",
+"cabinet/controles-et-revision",
+"N13.4"
+],
+[
+"153",
+"Lebrun Mobile · Conseil et IS",
+"cabinet/conseil-et-is",
+"R18.1"
+],
+[
+"154",
+"Lebrun Mobile · Mission",
+"cabinet/mission",
+"N17.16"
+],
+[
+"155",
+"Lebrun Mobile · Échanges",
+"cabinet/echanges",
+"R15.1"
+],
+[
+"156",
+"Mobile Express · Synthèse",
+"cabinet/paie-et-dsn",
+"R21.2"
+],
+[
+"157",
+"Mobile Express · Fiche",
+"cabinet/dossiers",
+"E3.11"
+],
+[
+"158",
+"Mobile Express · Pièces",
+"cabinet/suivi-des-pieces",
+"N16.3"
+],
+[
+"159",
+"Mobile Express · Ventes et achats",
+"cabinet/ventes-et-achats",
+"R14.1"
+],
+[
+"160",
+"Mobile Express · Charges",
+"cabinet/charges-et-tva",
+"R14.2"
+],
+[
+"161",
+"Mobile Express · Banque",
+"cabinet/banque",
+"N13.4"
+],
+[
+"162",
+"Mobile Express · Écritures",
+"cabinet/ecritures-et-comptes",
+"Q16.1"
+],
+[
+"163",
+"Mobile Express · Comptes",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"164",
+"Mobile Express · TVA",
+"cabinet/charges-et-tva",
+"N14.4"
+],
+[
+"165",
+"Mobile Express · Stock et occasions",
+"cabinet/ventes-et-achats",
+"F21.1"
+],
+[
+"166",
+"Mobile Express · Contrôles",
+"cabinet/controles-et-revision",
+"N13.4"
+],
+[
+"167",
+"Mobile Express · Conseil et IS",
+"cabinet/conseil-et-is",
+"N17.2"
+],
+[
+"168",
+"Mobile Express · Mission",
+"cabinet/mission",
+"R17.4"
+],
+[
+"169",
+"Mobile Express · Échanges",
+"cabinet/echanges",
+"N15.2"
+],
+[
+"170",
+"Troc Multimédia · Synthèse",
+"cabinet/ventes-et-achats",
+"R14.1"
+],
+[
+"171",
+"Troc Multimédia · Fiche",
+"cabinet/dossiers",
+"R16.2"
+],
+[
+"172",
+"Troc Multimédia · Pièces",
+"cabinet/suivi-des-pieces",
+"N16.3"
+],
+[
+"173",
+"Troc Multimédia · Ventes et achats",
+"cabinet/ventes-et-achats",
+"R14.1"
+],
+[
+"174",
+"Troc Multimédia · Charges",
+"cabinet/charges-et-tva",
+"R14.2"
+],
+[
+"175",
+"Troc Multimédia · Banque",
+"cabinet/banque",
+"R16.4"
+],
+[
+"176",
+"Troc Multimédia · Écritures",
+"cabinet/ecritures-et-comptes",
+"R16.5"
+],
+[
+"177",
+"Troc Multimédia · Comptes",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"178",
+"Troc Multimédia · TVA",
+"cabinet/charges-et-tva",
+"R17.1"
+],
+[
+"179",
+"Troc Multimédia · Stock et occasions",
+"cabinet/ventes-et-achats",
+"F21.1"
+],
+[
+"180",
+"Troc Multimédia · Contrôles",
+"cabinet/controles-et-revision",
+"N13.4"
+],
+[
+"181",
+"Troc Multimédia · Conseil et IS",
+"cabinet/conseil-et-is",
+"N17.2"
+],
+[
+"182",
+"Troc Multimédia · Mission",
+"cabinet/mission",
+"N17.16"
+],
+[
+"183",
+"Troc Multimédia · Échanges",
+"cabinet/echanges",
+"N15.2"
+],
+[
+"184",
+"Maison Ferrand · Synthèse",
+"cabinet/dossiers",
+"E3.11"
+],
+[
+"185",
+"Maison Ferrand · Fiche",
+"cabinet/dossiers",
+"E3.11"
+],
+[
+"186",
+"Maison Ferrand · Pièces",
+"cabinet/suivi-des-pieces",
+"R16.3"
+],
+[
+"187",
+"Maison Ferrand · Ventes et achats",
+"cabinet/ventes-et-achats",
+"R14.1"
+],
+[
+"188",
+"Maison Ferrand · Charges",
+"cabinet/charges-et-tva",
+"R14.2"
+],
+[
+"189",
+"Maison Ferrand · Banque",
+"cabinet/banque",
+"N13.4"
+],
+[
+"190",
+"Maison Ferrand · Écritures",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"191",
+"Maison Ferrand · Comptes",
+"cabinet/ecritures-et-comptes",
+"N13.4"
+],
+[
+"192",
+"Maison Ferrand · TVA",
+"cabinet/charges-et-tva",
+"R17.1"
+],
+[
+"193",
+"Maison Ferrand · Contrôles",
+"cabinet/cloture",
+"N17.1"
+],
+[
+"194",
+"Maison Ferrand · Conseil et IS",
+"cabinet/conseil-et-is",
+"R18.1"
+],
+[
+"195",
+"Maison Ferrand · Mission",
+"cabinet/mission",
+"N17.16"
+],
+[
+"196",
+"Maison Ferrand · Échanges",
+"cabinet/echanges",
+"R15.1"
+],
+[
+"197",
+"Mobile Express · Stock et occasions · Registre des objets",
+"societe/stock-et-occasions",
+"E5.14"
+],
+[
+"198",
+"Mobile Express · Stock et occasions · Livre de police",
+"cabinet/ventes-et-achats",
+"F21.1"
+],
+[
+"199",
+"Mobile Express · Stock et occasions · Dépôt-vente",
+"cabinet/ventes-et-achats",
+"F21.1"
+],
+[
+"200",
+"Mobile Express · Stock et occasions · TVA sur marge",
+"societe/stock-et-occasions",
+"E12.5"
+],
+[
+"201",
+"Troc Multimédia · Stock et occasions · Registre des objets",
+"cabinet/ventes-et-achats",
+"F21.1"
+],
+[
+"202",
+"Troc Multimédia · Stock et occasions · Livre de police",
+"cabinet/ventes-et-achats",
+"F21.1"
+],
+[
+"203",
+"Troc Multimédia · Stock et occasions · Dépôt-vente",
+"societe/stock-et-occasions",
+"E12.4"
+],
+[
+"204",
+"Troc Multimédia · Stock et occasions · TVA sur marge",
+"cabinet/ventes-et-achats",
+"F21.1"
+],
+[
+"205",
+"Lebrun Mobile · Stock et occasions · Registre des objets",
+"societe/stock-et-occasions",
+"F21b.4"
+],
+[
+"206",
+"Lebrun Mobile · Stock et occasions · Livre de police",
+"cabinet/ventes-et-achats",
+"R14.3"
+],
+[
+"207",
+"Lebrun Mobile · Stock et occasions · Dépôt-vente",
+"cabinet/ventes-et-achats",
+"R14.3"
+],
+[
+"208",
+"Lebrun Mobile · Stock et occasions · TVA sur marge",
+"cabinet/ventes-et-achats",
+"R14.3"
+],
+[
+"214",
+"Télécharger les documents",
+"etablissement/telecharger-les-documents",
+"R14.4"
+],
+[
+"215",
+"Journal d’audit",
+"cabinet/journaux-d-audit",
+"R13.6"
+],
+[
+"217",
+"Échéancier",
+"cabinet/echeancier",
+"E3.13"
+],
+[
+"218",
+"Messagerie",
+"cabinet/echanges",
+"R15.3"
+],
+[
+"220",
+"Veille et mises à jour",
+"commun/versions-des-regles-fiscales",
+"E3.4"
+],
+[
+"221",
+"Journal d’audit",
+"cabinet/journaux-d-audit",
+"R16.7"
+],
+[
+"222",
+"Atelier Morel · Paie et DSN",
+"cabinet/paie-et-dsn",
+"N18.2"
+],
+[
+"223",
+"Atelier Morel · Juridique",
+"cabinet/juridique",
+"R18.3"
+],
+[
+"224",
+"Hôtel des Tilleuls · Juridique",
+"cabinet/juridique",
+"N18.9"
+],
+[
+"225",
+"Lebrun Mobile · Juridique",
+"cabinet/juridique",
+"R18.1"
+],
+[
+"226",
+"Mobile Express · Juridique",
+"cabinet/juridique",
+"N18.3"
+],
+[
+"227",
+"Troc Multimédia · Juridique",
+"cabinet/juridique",
+"N18.3"
+],
+[
+"228",
+"Maison Ferrand · Juridique",
+"cabinet/juridique",
+"R18.1"
+]
+],
+"manques": [
+[
+"074",
+"Créer Client · établissement MTR",
+"{\"v\":\"m\",\"g\":\"MTR\",\"t\":\"clients\",\"x\":\"new\"}"
+],
+[
+"078",
+"Stock et occasions · Dépôt-vente",
+"{\"v\":\"fin\",\"t\":\"stock\",\"x\":\"dep\"}"
+],
+[
+"209",
+"Cabinet Exemple",
+"{\"v\":\"c\",\"t\":\"dash\"}"
+],
+[
+"210",
+"Collaborateurs",
+"{\"v\":\"c\",\"t\":\"collab\"}"
+],
+[
+"211",
+"Vérification du cabinet",
+"{\"v\":\"c\",\"t\":\"verif\"}"
+],
+[
+"212",
+"Identité du cabinet",
+"{\"v\":\"c\",\"t\":\"id\"}"
+],
+[
+"213",
+"Clients",
+"{\"v\":\"c\",\"t\":\"clients\"}"
+],
+[
+"216",
+"À traiter",
+"{\"v\":\"queue\"}"
+],
+[
+"219",
+"Équipe et droits",
+"{\"v\":\"team\"}"
+],
+[
+"229",
+"Juridique",
+"{\"v\":\"jur\"}"
+]
+]
+}

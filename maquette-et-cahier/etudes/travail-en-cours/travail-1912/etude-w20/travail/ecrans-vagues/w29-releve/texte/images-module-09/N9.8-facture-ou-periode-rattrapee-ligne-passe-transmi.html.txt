@@ -1,0 +1,114 @@
+À rattraper · facture transmise · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · À rattraper · une facture transmise : la ligne de FAC-MTR-2027-000384 passe de « Non transmise » à « Transmise » ; les factures à transmettre passent de 5 à 4 (6 194,60 € TTC, émises du 14/09/2027 au 27/09/2027) (facture-electronique.md l. 100).
+Ajout · bandeau de réussite ; la ligne reste dans la liste, sans bouton « Transmettre » (facture-electronique.md l. 100).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Facture électronique
+Plateforme À attribuer E-reporting À rattraper
+La facture FAC-MTR-2027-000384 est transmise à la plateforme : sa ligne passe à « Transmise ».
+Factures émises avant la connexion
+Factures à transmettre 4
+TTC de ces factures 6 194,60 €
+Émises du 14/09/2027 au 27/09/2027
+Tout transmettre
+i
+Une facture qui n'est pas émise sous forme électronique coûte 50 € par facture, au plus 15 000 € par année civile ; une transmission manquée de données de transaction ou de paiement, 500 €, chacune au plus 15 000 € par année civile ; la réception d'une facture électronique, une mise en demeure de trois mois, puis 500 €, puis 1 000 € après chaque nouveau délai de trois mois. Aucune de ces amendes pour une première infraction réparée d'elle-même ou dans les trente jours d'une première demande. PILIQI ne calcule aucune amende.
+Établissement
+Facture
+Émise le
+TTC
+État
+Montreuil · Croix-de-Chavaux
+FAC-MTR-2027-000384 SAS Nettoyage Pro Est
+08/09/2027
+1 184,40 €
+Transmise émise avant la connexion
+Montreuil · Croix-de-Chavaux
+FAC-MTR-2027-000385 Opérateur Mobile Exemple
+15/09/2027
+842,00 €
+Non transmise émise avant la connexion
+Transmettre
+Montreuil · Croix-de-Chavaux
+FAC-MTR-2027-000386 Éco-organisme (bonus réparation)
+27/09/2027
+312,60 €
+Non transmise émise avant la connexion
+Transmettre
+Lyon · Presqu'île
+FAC-LYP-2027-000042 SAS Cabinet Girard
+21/09/2027
+480,00 €
+Non transmise émise avant la connexion
+Transmettre
+Rennes · Rénovation
+FAC-RRN-2027-000124 SCI Les Lilas
+14/09/2027
+4 560,00 €
+Non transmise émise avant la connexion
+Transmettre
+Les factures émises avant la connexion se transmettent par ce bouton ; les périodes d'e-reporting dues depuis la date de l'obligation se rattrapent dans la carte suivante, rien avant cette date.
+Périodes d'e-reporting dues depuis la date de l'obligation
+Périodes à rattraper 4
+Depuis 01/09/2027
+Dernière échéance 10/10/2027
+Tout rattraper
+i
+Une facture qui n'est pas émise sous forme électronique coûte 50 € par facture, au plus 15 000 € par année civile ; une transmission manquée de données de transaction ou de paiement, 500 €, chacune au plus 15 000 € par année civile ; la réception d'une facture électronique, une mise en demeure de trois mois, puis 500 €, puis 1 000 € après chaque nouveau délai de trois mois. Aucune de ces amendes pour une première infraction réparée d'elle-même ou dans les trente jours d'une première demande. PILIQI ne calcule aucune amende.
+Période
+Ce qu'elle transmet
+Échéance
+Montant
+État
+01/09/2027 au 10/09/2027
+Transactions
+20/09/2027
+31 050,60 € HT · 6 210,12 € TVA
+En retard avant la connexion
+Transmettre
+11/09/2027 au 20/09/2027
+Transactions
+30/09/2027
+32 884,00 € HT · 6 576,80 € TVA
+En retard avant la connexion
+Transmettre
+21/09/2027 au 30/09/2027
+Transactions
+10/10/2027
+34 117,90 € HT · 6 823,58 € TVA
+En retard avant la connexion
+Transmettre
+01/09/2027 au 30/09/2027
+Paiements
+10/10/2027
+51 184,80 € TTC · 8 530,80 € TVA
+En retard avant la connexion
+Transmettre
+E-reporting des périodes dues depuis le 01/09/2027 en retard : transmettez-les au plus vite ; la première infraction réparée vite n'est pas sanctionnée.

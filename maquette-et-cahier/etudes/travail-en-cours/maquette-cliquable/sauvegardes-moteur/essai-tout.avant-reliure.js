@@ -1,0 +1,51 @@
+const { chromium } = require('playwright');
+(async () => {
+  const b = await chromium.launch();
+  const ctx = await b.newContext({ viewport: { width: 1280, height: 900 } });
+  const pg = await ctx.newPage();
+  const errs = [];
+  pg.on('pageerror', e => errs.push('pageerror ' + e.message));
+  pg.on('console', m => { if (m.type() === 'error') errs.push('console ' + m.text()); });
+  const base = 'http://127.0.0.1:8765/essai.html';
+  await pg.goto(base);
+  await pg.waitForFunction(() => document.querySelectorAll('details[data-nn] li').length > 1000);
+  console.log('cartes', await pg.locator('.carte').count(), 'liens listes', await pg.locator('details[data-nn] li').count());
+  // Commencer partie 24
+  await pg.click('#partie-24 a.go');
+  await pg.waitForFunction(() => /^#p-24-/.test(location.hash) && !document.querySelector('.parties'));
+  console.log('apres Commencer', await pg.evaluate(() => location.hash), '|', await pg.title());
+  // cliquer un lien de contenu
+  const lien = pg.locator('a[href$=".html"]:not(.essai-retour)').filter({ hasNotText: 'Index' }).first();
+  const txt = (await lien.innerText()).trim().slice(0, 60), href = await lien.getAttribute('href');
+  const h0 = await pg.evaluate(() => location.hash);
+  await lien.click();
+  await pg.waitForFunction(h => location.hash !== h, h0);
+  await pg.waitForTimeout(300);
+  console.log('clic', JSON.stringify(txt), href, '->', await pg.evaluate(() => location.hash), '|', await pg.title());
+  // retour navigateur
+  await pg.goBack(); await pg.waitForTimeout(400);
+  console.log('goBack ->', await pg.evaluate(() => location.hash), '|', await pg.title());
+  // ← Index
+  const idx = pg.locator('a.essai-retour, a:has-text("Index")').first();
+  console.log('index href', await idx.getAttribute('href'));
+  await idx.click(); await pg.waitForTimeout(400);
+  console.log('Index ->', await pg.evaluate(() => location.hash), 'cartes', await pg.locator('.carte').count(), 'listes', await pg.locator('details[data-nn] li').count());
+  // Ouvrir directement une page par adresse (nouvel onglet)
+  const p2 = await ctx.newPage(); p2.on('pageerror', e => errs.push('p2 ' + e.message));
+  await p2.goto(base + '#p-12-0'); await p2.waitForFunction(() => !document.querySelector('.parties'));
+  console.log('direct #p-12-0 |', await p2.title());
+  await p2.goBack().catch(()=>{});
+  // téléphone : menu hamburger
+  const tel = await b.newContext({ viewport: { width: 390, height: 844 } });
+  const p3 = await tel.newPage(); p3.on('pageerror', e => errs.push('p3 ' + e.message));
+  await p3.goto(base + '#p-24-89'); await p3.waitForFunction(() => !document.querySelector('.parties'));
+  const ham = p3.locator('.ham').first();
+  if (await ham.count()) { await ham.click(); await p3.waitForTimeout(200); console.log('ham side.open', await p3.evaluate(() => !!document.querySelector('#side.open'))); }
+  else console.log('pas de .ham');
+  await p3.screenshot({ path: 'essai-tout-390.png' });
+  await pg.goto(base); await pg.waitForTimeout(500); await pg.screenshot({ path: 'essai-tout-accueil.png' });
+  const sw = await pg.evaluate(() => document.documentElement.scrollWidth);
+  console.log('scrollWidth accueil 1280', sw);
+  console.log('erreurs', errs.length ? errs.join('\n') : 'aucune');
+  await b.close();
+})();

@@ -1,0 +1,95 @@
+Comptes · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Comptes · vue de J. Masson : liste « Comptes » de SARL Troc Multimédia lue par J. Masson, propriétaire : tous ses comptes, avec les colonnes « Paie » et « À surveiller » et la case « Mot de passe encore l'identifiant » (comptes-et-equipe.md l. 32 et l. 37).
+Ajout · le propriétaire voit tous les comptes de sa société et crée seul les administrateurs : le bouton « Créer un administrateur » lui reste (comptes-et-equipe.md l. 37).
+Ajout · colonne « Paie » : « Oui » pour le propriétaire et l'administrateur coché « Paie » (comptes-et-equipe.md l. 65 et l. 70).
+Ajout · colonne « À surveiller » et case « Mot de passe encore l'identifiant » : tant que le mot de passe d'un compte est son identifiant, la liste le dit au propriétaire seul (connexion-et-securite.md l. 71 et l. 72).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Finances
+Rémunérations
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Comptes
+SARL Troc Multimédia · 4 comptes
+Créer un administrateur N
+Rôle
+Tous
+Propriétaire
+Vendeur
+Observateur
+Administrateur
+Statut
+Tous
+Actif
+Suspendu
+Retiré
+[CASE] Mot de passe encore l'identifiant
+[CHAMP ] /
+Nom
+Identifiant
+Rôle
+Établissements
+Paie
+i
+Il lit la paie de ses seuls établissements employeurs, dans « Rémunérations ». Le propriétaire et l'administrateur de tous les établissements qui ont « Paie » la lisent pour toute la société.
+Statut
+À surveiller
+Actions
+J. Masson
+60471398
+Propriétaire
+Tous les établissements
+Oui
+Actif
+—
+Fiche
+C. Guérin
+38926401
+Vendeur
+Nantes · Talensac
+—
+Actif
+—
+Fiche
+C. Perrin
+54716293
+Administrateur
+Tous les établissements
+Oui
+Actif
+—
+Fiche
+L. Robin
+72150843
+Observateur
+Nantes · Talensac
+—
+Actif
+Mot de passe : l'identifiant Jamais connecté
+Fiche
+Affichage de 1 à 4 sur 4 résultats
+par page
+25

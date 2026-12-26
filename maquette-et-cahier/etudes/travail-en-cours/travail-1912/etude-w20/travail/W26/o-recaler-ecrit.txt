@@ -1,0 +1,79 @@
+  1038  maquette-cliquable/moteur/parties/14/decisions.json
+   997  maquette-cliquable/moteur/parties/14/w20.json
+   595  maquette-cliquable/moteur/parties/17/decisions.json
+   511  maquette-cliquable/moteur/parties/17/w20.json
+   466  maquette-cliquable/moteur/parties/16/decisions.json
+   405  maquette-cliquable/moteur/parties/16/w20.json
+   256  maquette-cliquable/moteur/parties/18/decisions.json
+   127  etude-w20/plan.json
+    82  maquette-cliquable/moteur/parties/26b/decisions.json
+    81  maquette-cliquable/moteur/parties/18/w20.json
+    65  maquette-cliquable/moteur/parties/23/decisions.json
+    58  maquette-cliquable/moteur/parties/23/w20.json
+    57  maquette-cliquable/moteur/parties/13/decisions.json
+    50  maquette-cliquable/moteur/parties/26/decisions.json
+    50  maquette-cliquable/moteur/parties/26/w20.json
+    37  maquette-cliquable/moteur/parties/21/decisions.json
+    34  maquette-cliquable/moteur/parties/21/w20.json
+    30  maquette-cliquable/moteur/parties/13/w20.json
+    29  etude-w20/travail/W26/decisions-w26b.json
+    16  maquette-cliquable/moteur/parties/19/decisions.json
+    14  maquette-cliquable/moteur/parties/26b/w20.json
+    12  maquette-cliquable/moteur/parties/15/decisions.json
+    11  etude-w20/travail/reste-104-decisions.json
+     9  maquette-cliquable/moteur/parties/19/w20.json
+     7  maquette-cliquable/moteur/parties/20/decisions.json
+ÉCRIT : 5037 entrées avancent dans 25 fichiers
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #41 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #43 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #45 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #47 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #49 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #51 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #56 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #58 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #41 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #43 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #45 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #47 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #49 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #51 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #56 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #58 « Pièce » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #43 « Affecter » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #45 « Affecter » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #48 « Affecter » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #51 « Affecter » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #53 « Affecter » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #42 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #44 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #46 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #48 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #50 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #57 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #42 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #44 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #46 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #48 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #50 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #57 « Corriger » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #42 « Valider » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #44 « Valider » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #50 « Valider » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #52 « Valider » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #54 « Supprimer » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #61 « Supprimer » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #54 « Supprimer » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #61 « Supprimer » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R18.1-onglets-societe-suspendue #41 « Modifier les notes » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #41 « Valider les 4 propositions prêtes » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #52 « Modifier » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-charges-collaboratrice #59 « Modifier » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #52 « Modifier » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : F17.12-R14.2-renvoyer-une-charge #59 « Modifier » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R16.4-banque-tenue-par-mon-cabinet #60 « Classer » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R17.1-tva-teletransmise #40 « Télécharger le compte rendu du partenaire EDI » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R17.1-tva-remplace-un-depot #40 « Télécharger les deux dépôts » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : R17.2-revision-cycles-et-visas #40 « Ouvrir la feuille maîtresse » ne désignait déjà plus cet élément avant W26a : laissée
+AVERTISSEMENT : etude-w20/plan.json : Q18.2-dsn-qui-depose-option-a #35 « Télétransmettre la DSN » ne désignait déjà plus cet élément avant W26a : laissée
+52 avertissements (52 dans plan.json, entrées déjà décalées avant W26a et laissées ; 0 ailleurs)

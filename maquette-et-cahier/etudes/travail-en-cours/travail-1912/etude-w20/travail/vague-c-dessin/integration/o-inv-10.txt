@@ -1,0 +1,4 @@
+partie 10 : 140 pages (0 retirées écartées), 10413 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2719 (26 %) ; à décider : 7694 (74 %) en 120 gestes distincts
+  par règle : {"5": 832, "3": 1833, "4": 40, "7": 14}
+  19.5 s

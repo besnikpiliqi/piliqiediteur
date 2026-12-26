@@ -1,0 +1,49 @@
+Pager usage is off.
+W1 document de fournisseur par le compte de l expert-comptable déclaré, sans lien (piliqi_app, espace de la société A)
+ id | societe_id |         nom         
+----+------------+---------------------
+  5 |          1 | Expert déclaré de A
+(1 row)
+
+ societe_id | lien_id | user_id 
+------------+---------+---------
+          1 |       2 |       5
+(1 row)
+
+BEGIN
+SET
+NOTICE:  W1 expert-comptable déclaré sans lien, document de fournisseur : ACCEPTÉ par la base
+DO
+ROLLBACK
+W2 requête de nuit des envois en contrôle depuis plus d une heure (fiche : fichiers_en_controle_societe_attente_idx)
+BEGIN
+SET
+SET
+                                         QUERY PLAN                                          
+---------------------------------------------------------------------------------------------
+ Index Scan using fichiers_en_controle_societe_attente_idx on fichiers_en_controle_societe f
+   Index Cond: (envoye_le < (now() - '01:00:00'::interval))
+(2 rows)
+
+W3 place des pièces de charge (fiche : pieces_de_charge_place_idx)
+                                 QUERY PLAN                                 
+----------------------------------------------------------------------------
+ Aggregate
+   ->  Index Only Scan using pieces_de_charge_place_idx on pieces_de_charge
+         Index Cond: (societe_id = 1)
+(3 rows)
+
+W4 contrôle de nuit nouveau : charges et types d un cabinet hors garde (0 ligne)
+ id 
+----
+(0 rows)
+
+ id 
+----
+(0 rows)
+
+ id 
+----
+(0 rows)
+
+ROLLBACK

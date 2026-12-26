@@ -1,0 +1,16 @@
+E-mail · alerte, appareil jamais vu
+Annotation de maquette · ne se code pas
+Nouvel écran · Écran ou e-mail nouveau de la partie 2.
+Q4 , choix par défaut a : alertes de sécurité par e-mail, six messages (M18) : appareil jamais vu, mot de passe changé, double authentification désactivée ou remise à zéro, nouveaux codes, seuil d'échecs au propriétaire. Celui-ci : appareil jamais vu.
+Connexion depuis un appareil jamais vu
+De
+PILIQI [adresse d'envoi]
+À
+[adresse masquée]
+Objet
+Connexion depuis un appareil jamais vu
+P PILIQI
+Bonjour,
+Votre compte PILIQI s'est connecté le 03/12/2027 à 08:15 depuis un appareil jamais vu : Téléphone · Safari · iPhone .
+Ce n'était pas vous ? Changez votre mot de passe, puis déconnectez les autres appareils depuis votre profil.
+PILIQI · [dénomination de l'éditeur] · Politique de confidentialité

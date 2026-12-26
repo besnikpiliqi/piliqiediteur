@@ -1,0 +1,1101 @@
+[
+ {
+  "id": "cb17",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 17,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Remplacer la phrase d'historique « , où ce fichier s'est partagé le 15/12/2026 pour rester sous 40 000 caractères » par le seul renvoi « ; seulement ses clients liés, invitation d'un client, fin d'un lien et départ d'un cabinet : voir `cabinets-suite.md` » ; les mots « Le cabinet hors des établissements de son client : voir `cabinet-hors-des-etablissements.md` » restent tels quels. Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "renvoi vers le fichier nouveau (règle des fichiers sous 40 000 caractères, « renvoi seulement s'il y a la place »)",
+  "questions": [],
+  "lot": "2",
+  "marque": "renvoi seul, sans marque",
+  "debut_de_la_ligne": "- Le cabinet hors des établissements de son client : voir `cabinet-hors-des-etablissements",
+  "apres_exact": "- Le cabinet hors des établissements de son client : voir `cabinet-hors-des-etablissements.md` ; seulement ses clients liés, invitation d'un client, fin d'un lien et départ d'un cabinet : voir `cabinets-suite.md`.",
+  "ecart": 40
+ },
+ {
+  "id": "cb24",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 24,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Après « y facture ses honoraires », ajouter « à ses seuls clients liés » ; le reste de la ligne, réécrit par W29, ne change pas, et les mots « Établissement et honoraires » (cités ailleurs) restent ; la marque de la ligne, « (décision de l'éditeur, précisée par Claude, option recommandée) », couvre l'ajout. Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "décision de l'éditeur (honoraires aux seuls clients liés) ; B2 ; C2",
+  "questions": [],
+  "lot": "2",
+  "marque": "« à ses seuls clients liés » : décision de l'éditeur, à ajouter à la marque de la ligne",
+  "debut_de_la_ligne": "  - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un ét",
+  "apres_exact": "  - Établissement et honoraires : comme toute société, un cabinet naît avec au moins un établissement (son siège, et ses bureaux s'il en a plusieurs), sans aucune activité, et y facture ses honoraires à ses seuls clients liés comme le font les experts-comptables, avec le même moteur que toute vente de PILIQI (numérotation de l'établissement, calcul ligne par ligne, avoirs, paiements, relances, caisse sécurisée et clôtures, facture électronique par sa plateforme agréée), sans caisse ni rien de ce que lui retire « Ce que voit un cabinet », ci-dessous (décision de l'éditeur, précisée par Claude, option recommandée).",
+  "ecart": 25
+ },
+ {
+  "id": "cb26",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 26,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Réécrire en plus court : la fiche ne naît que du dossier d'un client lié (décision de l'éditeur), avec l'identité du client (dénomination, SIREN, adresse) lue dans son identité légale ; « Nouveau client » n'y propose que « Depuis un dossier », sans saisie à la main ni import ; la fiche ne demande pas de lettre de mission signée dans PILIQI (QW30-10, option a) : « depuis la lettre de mission du dossier » devient « du dossier ». Retirer « ou se tape pour un client qui n'est pas sur PILIQI » et « la saisie à la main restant possible ». Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "décision de l'éditeur (option A : aucune fiche hors des clients liés) ; QW30-10 (option a) ; A1 ; C3 ; N3",
+  "questions": [
+   "QW30-10"
+  ],
+  "lot": "2",
+  "marque": "naissance du seul dossier lié : « (décision de l'éditeur) » sur ces mots ; le reste : « (décision de Claude, option recommandée, QW30-10) » en fin de ligne",
+  "debut_de_la_ligne": "    - La fiche client de son établissement se crée depuis la lettre de mission du dossier,",
+  "apres_exact": "    - La fiche client de son établissement ne naît que du dossier d'un client lié (décision de l'éditeur), avec l'identité du client (dénomination, SIREN, adresse) lue dans son identité légale ; « Nouveau client » n'y propose que « Depuis un dossier », sans saisie à la main ni import (voir `cabinets-suite.md`) (décision de Claude, option recommandée, QW30-10).",
+  "ecart": -78
+ },
+ {
+  "id": "cb31",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 31,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Remplacer la première phrase « Un cabinet validé crée et travaille ses dossiers non liés avant sa vérification » par « Un cabinet validé n'a, avant sa première vérification, ni dossier ni client lié » (« première » : une correction de son SIREN remet la vérification à faire, ses liens restant, l. 33) ; garder mot pour mot « Un cabinet validé », que cite la l. 35, et le reste de la ligne (tant qu'il n'est pas validé… ; Suspendu ou fermé…). Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "décision de l'éditeur (option A) ; A3 ; PO6 (« voulu par la décision »)",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque : conséquence de deux décisions de l'éditeur (aucun dossier sans lien ; aucun lien avant la vérification, même ligne), voulue par la décision (relevé PO6) ; la ligne reste une décision de l'éditeur",
+  "debut_de_la_ligne": "  - Un cabinet validé crée et travaille ses dossiers non liés avant sa vérification ; tant",
+  "apres_exact": "  - Un cabinet validé n'a, avant sa première vérification, ni dossier ni client lié ; tant qu'il n'est pas validé, contrôlé 69.20Y ou 69.20Z, vérifié à l'Ordre et actif, il n'invite, ne lie ni ne lit aucun client, et son propriétaire peut seulement mettre fin à ses liens et retirer ses invitations et demandes de lien encore ouvertes. Suspendu ou fermé, il suit aussi les règles de la suspension et de la fermeture d'une société.",
+  "ecart": 0
+ },
+ {
+  "id": "cb34",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 34,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Remplacer « sa suspension ou sa résiliation suspend seulement l'accès. » par « sa suspension suspend seulement l'accès ; son départ met fin à tous ses liens (voir `cabinets-suite.md`) (décision de Claude, option recommandée). » ; le nom du geste (« Quitter PILIQI »), sa date d'effet et les clients prévenus sont dans cabinets-suite.md, « Départ d'un cabinet ». Le début de la ligne (révocation, radiation) ne change pas. Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "K5 ; E4 (option a appliquée en attendant la réponse)",
+  "questions": [
+   "E4"
+  ],
+  "lot": "2",
+  "marque": "« (décision de Claude, option recommandée) » écrit sur la ligne, après le renvoi",
+  "debut_de_la_ligne": "  - Sa révocation, ou sa radiation de l'Ordre constatée par l'éditeur, met fin à tous ses ",
+  "apres_exact": "  - Sa révocation, ou sa radiation de l'Ordre constatée par l'éditeur, met fin à tous ses liens, clients et cabinet prévenus ; sa suspension suspend seulement l'accès ; son départ met fin à tous ses liens (voir `cabinets-suite.md`) (décision de Claude, option recommandée).",
+  "ecart": 88
+ },
+ {
+  "id": "cb35",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 35,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Seul le renvoi final « (ci-dessus, « Un cabinet validé crée et travaille ») » devient « (ci-dessus, « Un cabinet validé ») », parce que la l. 31 change (point cb31) ; rien d'autre ne change (la part du lot 1 reste). Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "A4 ; lien avec cb31",
+  "questions": [],
+  "lot": "2",
+  "marque": "renvoi seul, marques existantes inchangées",
+  "debut_de_la_ligne": "    - Un lien est actif de sa naissance (acceptation d'une invitation ou d'une demande, ra",
+  "apres_exact": "    - Un lien est actif de sa naissance (acceptation d'une invitation ou d'une demande, rattachement d'une déclaration, ajout de « Votre comptable » par une société dont l'invitation est « En attente ») à sa fin ; un cabinet est actif quand il n'est ni suspendu, ni résilié, ni révoqué, ni clos, ni effacé, le seul fait qu'aucun de ses établissements n'est ouvert ne le rendant jamais inactif (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable ») ; une lecture ou un geste du cabinet chez son client exige un lien actif et un cabinet actif, et un signataire valable du dossier pour ceux que les règles en font dépendre (voir « Équipe et dossiers du cabinet », « Signataire » et « Sans signataire valable ») ; d'un cabinet qui n'est pas actif ou pas vérifié, envers ses clients, son propriétaire ne fait plus que mettre fin à ses liens et retirer ses invitations et demandes de lien encore ouvertes (ci-dessus, « Un cabinet validé ») (décision de Claude, option recommandée).",
+  "ecart": -18
+ },
+ {
+  "id": "cb39",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 39,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Remplacer « ses dossiers, liés ou non, » par « ses dossiers, liés ou au lien terminé, » ; le reste de la ligne ne change pas. Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "décision de l'éditeur (option A) ; A5 ; N4",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle (correction d'un mot)",
+  "debut_de_la_ligne": "  - L'espace du cabinet est un panneau à lui, distinct de l'espace d'administration d'une ",
+  "apres_exact": "  - L'espace du cabinet est un panneau à lui, distinct de l'espace d'administration d'une société et du panneau d'un établissement, le sien compris : ses dossiers, liés ou au lien terminé, avec leur production et, pour un client lié, ses pièces dans « Ventes et achats » ; un tableau de bord qui réunit ses clients liés dans la limite de ce que chacun autorise ; son équipe ; ses invitations et ses liens. Il n'ouvre jamais un établissement d'un client.",
+  "ecart": 12
+ },
+ {
+  "id": "cb43",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 43,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Remplacer « et met fin à un lien. » par « et met fin à un lien, que le signataire finit aussi par le refus de la mission (voir `cabinets-suite.md`) (décision de Claude, option recommandée). » ; les causes de la fin et leurs messages sont dans cabinets-suite.md, « Causes de la fin d'un lien ». Le reste ne change pas. Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "K2 (option a)",
+  "questions": [],
+  "lot": "2",
+  "marque": "« (décision de Claude, option recommandée) » écrit sur la ligne, après le renvoi",
+  "debut_de_la_ligne": "  - Du côté du cabinet, seul son propriétaire voit les invitations et les demandes, invite",
+  "apres_exact": "  - Du côté du cabinet, seul son propriétaire voit les invitations et les demandes, invite, demande, accepte, refuse, retire une invitation ou une demande et met fin à un lien, que le signataire finit aussi par le refus de la mission (voir `cabinets-suite.md`) (décision de Claude, option recommandée).",
+  "ecart": 126
+ },
+ {
+  "id": "cb44",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 44,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Remplacer « Il invite depuis le dossier du client, uniquement par son SIREN et l'adresse e-mail à laquelle part le lien » par « Il invite par « Inviter un client », uniquement par son SIREN, l'adresse e-mail à laquelle part le lien et l'établissement de facturation de son futur dossier (décision de l'éditeur, précisée par Claude, option recommandée) » : « uniquement » reste ; le choix des établissements et des activités reste à la l. 48 ; l'établissement proposé d'office et la même fenêtre pour un SIREN inscrit ou non sont dans cabinets-suite.md (3) ; garder « en redonnant son mot de passe », l'e-mail qui nomme le cabinet, « Un cabinet a au plus une invitation ouverte par SIREN, sans aucune unicité dans tout le logiciel. ». Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "décision de l'éditeur (aucun dossier avant le lien) ; A6 ; N2 ; K3 ; K4 ; PO2 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "« (décision de l'éditeur, précisée par Claude, option recommandée) » après les champs de l'invitation",
+  "debut_de_la_ligne": "  - Il invite depuis le dossier du client, uniquement par son SIREN et l'adresse e-mail à ",
+  "apres_exact": "  - Il invite par « Inviter un client », uniquement par son SIREN, l'adresse e-mail à laquelle part le lien et l'établissement de facturation de son futur dossier (décision de l'éditeur, précisée par Claude, option recommandée), en redonnant son mot de passe ; l'e-mail nomme le cabinet qui invite, et la personne qui reçoit le lien accepte ou refuse. Un cabinet a au plus une invitation ouverte par SIREN, sans aucune unicité dans tout le logiciel.",
+  "ecart": 116
+ },
+ {
+  "id": "cb51",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 51,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Remplacer « L'e-mail et le téléphone que le cabinet a saisis dans son dossier ne remplissent que ce que ces registres ne donnent pas ; la personne les voit à l'activation » par « L'adresse de l'invitation ne remplit que l'adresse e-mail ; la personne la voit à l'activation » ; garder « et le propriétaire les corrige ensuite dans sa société, où il complète ce qui manque encore » (au singulier : « la corrige »), suivi de « (décision de l'éditeur, précisée par Claude, option recommandée) » ; aucun téléphone ne vient du cabinet. Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "décision de l'éditeur (aucun dossier avant le lien) ; A7 ; K3 ; PO7 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "« (décision de l'éditeur, précisée par Claude, option recommandée) » en fin de la phrase changée ; la marque du message du registre reste",
+  "debut_de_la_ligne": "    - Les données légales de la société (dénomination, forme juridique, capital, immatricu",
+  "apres_exact": "    - Les données légales de la société (dénomination, forme juridique, capital, immatriculation, adresse du siège, représentant légal, n° de TVA calculé depuis le SIREN) sont lues au registre national des entreprises (INPI) au moment de l'acceptation ou, quand il ne connaît pas l'entreprise, au répertoire Sirene, un registre injoignable faisant seulement réessayer plus tard (« Le registre des entreprises ne répond pas : rien n’a été créé. Réessayez plus tard. », décision de Claude, option recommandée). L'adresse de l'invitation ne remplit que l'adresse e-mail ; la personne la voit à l'activation, et le propriétaire la corrige ensuite dans sa société, où il complète ce qui manque encore (décision de l'éditeur, précisée par Claude, option recommandée).",
+  "ecart": 0
+ },
+ {
+  "id": "cb71",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 71,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Après « une facture d'honoraires impayée se relance comme toute facture, dans l'établissement du cabinet », ajouter « , même après la fin du lien (décision de Claude, option recommandée) » ; le reste (art. 168, rétention hors de PILIQI) et sa marque « (décision de Claude) » ne changent pas. Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "A10 ; option a de Claude sur la fin du lien (factures déjà émises corrigeables, payables et relançables), écrite « option recommandée »",
+  "questions": [],
+  "lot": "2",
+  "marque": "« (décision de Claude, option recommandée) » sur l'ajout ; « (décision de Claude) » reste en fin de ligne",
+  "debut_de_la_ligne": "    - Aucun geste de PILIQI ne lie un accès, une remise, une copie ni la fin d'un lien au ",
+  "apres_exact": "    - Aucun geste de PILIQI ne lie un accès, une remise, une copie ni la fin d'un lien au paiement des honoraires : une facture d'honoraires impayée se relance comme toute facture, dans l'établissement du cabinet, même après la fin du lien (décision de Claude, option recommandée) ; la rétention de ses travaux faute de paiement, que le cabinet ne peut envisager qu'après en avoir informé le président du conseil régional de l'ordre (décret n° 2012-432, art. 168), se règle hors de PILIQI (décision de Claude).",
+  "ecart": 68
+ },
+ {
+  "id": "cb101",
+  "fichier": ".claude/rules/cabinets.md",
+  "ligne": 101,
+  "groupe": "G1",
+  "quoi": "Texte exact : le champ « apres_exact » de ce point, qui remplace la ligne entière (« avant » relu au dépôt) ; son écart, marques comprises, est dans « ecart ». Remplacer « Il garde : clients, » par « Il garde : clients liés, » ; la phrase de la loi (registre et clôtures dès un paiement d'un particulier, espèces) reste, un entrepreneur individuel lié pouvant payer comme particulier. Budget de cabinets.md : 39452 caractères, marge 548 ; les douze points (cb17 +40, cb24 +25, cb26 -78, cb31 +0, cb34 +88, cb35 -18, cb39 +12, cb43 +126, cb44 +116, cb51 +0, cb71 +68, cb101 +5) l'allongent de 384 caractères en tout, calculé sur leurs textes exacts : 39836 caractères après le lot, sous le plafond de 450 d'allongement que ce plan s'est fixé ; tout autre détail va dans cabinets-suite.md, que ces lignes nomment seulement.",
+  "source": "B3 (part du lot 2) ; C2 ; C18 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Il garde : clients, factures d'honoraires et provisions sur honoraires, avoirs, paieme",
+  "apres_exact": "  - Il garde : clients liés, factures d'honoraires et provisions sur honoraires, avoirs, paiements (espèces notées depuis la facture, sous leurs plafonds, dans « Hors des caisses »), relances, débours, services, « Factures d'achat » réduite aux factures reçues, notes de frais et indemnités kilométriques, caisse sécurisée (« Registre sécurisé ») et « Clôtures » faites d'elles-mêmes, e-reporting, facture électronique, paiement en ligne, « Équipe de l'établissement », « Réglages des factures » (les paramètres « Factures et devis » de tout établissement, sans ce qui touche aux devis), « Télécharger les documents » (factures, avoirs, paiements, clôtures, factures reçues) et « Données personnelles » ; la loi lui garde le registre et les clôtures dès qu'il note le paiement d'un particulier (CGI, art. 286, I, 3° bis) et les espèces, qu'il ne peut refuser (code pénal, R. 642-3).",
+  "ecart": 5
+ },
+ {
+  "id": "NEW-cabinets-suite",
+  "fichier": ".claude/rules/cabinets-suite.md",
+  "ligne": "nouveau:cabinets-suite.md",
+  "groupe": "G1",
+  "quoi": "Créer `.claude/rules/cabinets-suite.md` (sous 40 000 caractères ; prévu : 14 000 à 18 000), clé `paths` identique à celle de `cabinets.md` (cinq chemins), titre « # Cabinets d'expertise comptable, suite », phrase d'en-tête : « Suite de « Cabinets d'expertise comptable » (`cabinets.md`), mise à part pour rester sous 40 000 caractères : ses règles sont de celles-là, avec la même priorité ; une nouvelle décision de ce thème s'écrit ici, à la place de celle qu'elle change. » (sans date). Puis ces sections, une règle par puce :\n(1) « Seulement ses clients liés » : un cabinet ne travaille et ne facture dans PILIQI qu'avec ses clients liés ; un client lié est une société dont le lien avec le cabinet, par « Votre comptable », n'a pas pris fin, le lien né du rattachement d'une déclaration compris ; un client hors de PILIQI n'y a ni dossier, ni fiche client, ni facture, ni provision (décision de l'éditeur) ; un client suspendu reste lié et se facture, seule la fin du lien l'empêche (décision de Claude, option recommandée) ; le moteur de vente d'un établissement du cabinet n'encaisse que ses propres factures, jamais pour le compte d'un client.\n(2) Garde « client lié » : toute nouvelle fiche client et toute nouvelle facture d'un établissement d'un cabinet, quel que soit son chemin (« Honoraires à facturer », facture tapée, facture ou reçu d'acompte de la provision), exigent une fiche reliée à un dossier dont le lien n'a pas pris fin ; la fiche naît seulement par « Depuis un dossier », sans saisie à la main ni import ; un dossier lié a sa fiche et ses factures tapées sans lettre de mission signée dans PILIQI, seuls « Honoraires à facturer » et la provision demandant la lettre signée (QW30-10) ; le serveur relit la garde dans la transaction de l'écriture, la ligne du lien verrouillée en partage (voir `isolation-cabinets.md`, la lecture de la garde) et la base la garantit (voir « Tables de la base, suite ») ; elle ne lit que les dossiers et les liens du cabinet, jamais une société inscrite ; son refus est toujours « Seul un client lié à votre cabinet a une fiche et des factures ici. », quel que soit le motif (pas de dossier, lien fini, SIREN inscrit ou non, SIREN d'un cabinet), sans nommer la société ni son état ; restent permis, même le lien fini : sur une facture déjà émise, l'avoir, le paiement noté, le lien de paiement et la relance ; sur une provision non imputée, la note de sa répartition et l'avoir d'acompte de la part rendue (voir « Production comptable du cabinet »).\n(3) Fenêtre « Inviter un client » : SIREN, adresse e-mail, établissement de facturation (proposé d'office quand le cabinet n'en a qu'un), établissements et activités choisis dans la liste lue au seul répertoire Sirene ; mot de passe redemandé ; la même fenêtre que le SIREN soit inscrit ou non ; aucun téléphone ; son aide dit qu'une invitation refusée, retirée ou expirée ne laisse aucun dossier et que la vigilance déjà faite reste alors au cabinet, qui la garde lui-même cinq ans ; la liste des invitations montre les invitations ouvertes et « En attente », sans dossier ; aucun dossier ne se crée à la main : un dossier naît seulement dans la transaction d'un lien (voir « Équipe et dossiers du cabinet »).\n(4) Une invitation ouverte d'un SIREN qui s'inscrit lui-même avant de l'accepter devient, à la validation de la société, une demande de rattachement, comme si le SIREN était inscrit à l'envoi, sans les établissements choisis par le cabinet ; l'établissement de facturation choisi reste à l'invitation.\n(5) Page de l'invitation : au-dessus du bouton, le texte qui informe le client : « [Cabinet] utilise PILIQI gratuitement, hors une commission de [prix] HT sur chacun de ses propres paiements en ligne, et ne reçoit rien de l'éditeur pour vous inviter. Vous payez votre abonnement, dont « Votre comptable » ([prix] HT par mois). Vous pouvez refuser. Si vous retirez « Votre comptable » ou changez de cabinet, vous gardez votre compte et vos données. » ; chaque prix est lu au moment de l'affichage, jamais écrit dans le code (voir « Commission du paiement en ligne », « Annonce »).\n(6) « Causes de la fin d'un lien » : le geste du propriétaire du client ou du cabinet (voir `cabinets.md`) ; le refus de la mission noté dans le dossier par le propriétaire ou le signataire du cabinet, qui fait passer le dossier « au lien terminé » et fait partir de sa date les cinq ans de la vigilance ; le retrait de « Votre comptable » (voir « Abonnements · forfait et fonctions ») ; la résiliation de la société cliente, la résolution de son contrat pour impayé et la fin de son abonnement par l'éditeur sans faute de sa part (voir « Abonnements »), chacune quand elle prend effet, dans la transaction de la tâche qui l'applique, comme le retrait de la fonction ; la clôture d'une société non validée ; la révocation de la société ; la révocation ou la radiation du cabinet ; le départ du cabinet ; le lien ou la déclaration d'un autre cabinet ; la suspension d'une société cliente (impayé, éditeur) garde le lien en lecture, un bandeau disant son état ; la déclaration d'un expert-comptable hors de PILIQI n'est pas un lien et continue en lecture dans une société résiliée.\n(7) Message au cabinet : « à l'initiative du client » (voir `cabinets.md`, fin décidée du côté du client) pour le geste du propriétaire du client, le retrait de « Votre comptable », la résiliation que la société a demandée et le lien ou la déclaration d'un autre cabinet ; « Le lien avec [dénomination] (SIREN [SIREN]) a pris fin le JJ/MM/AAAA. » pour la révocation, la résolution du contrat pour impayé, la fin de l'abonnement par l'éditeur sans faute de la société et la clôture d'une société non validée.\n(8) Effets de la fin d'un lien (renvois seulement, sans répéter) : dossier « au lien terminé » (voir « Équipe et dossiers du cabinet ») ; honoraires, provision et crédit (voir « Production comptable du cabinet ») ; copie des échanges (voir « Échanges entre le comptable et la société ») ; fin de la relation et vigilance (voir « Équipe et dossiers du cabinet ») ; une réactivation ou une reprise de « Votre comptable » ne fait revivre aucun lien.\n(9) « Départ d'un cabinet » : le geste « Quitter PILIQI » remplace pour un cabinet « Résilier », avec les gardes de la résiliation (propriétaire seul, double authentification redemandée, nom du cabinet retapé) ; il prend effet à la fin du jour choisi, aujourd'hui ou plus tard, et s'annule jusque-là ; avant la confirmation et dans l'e-mail qui la confirme, il liste sans bloquer les provisions non imputées, les crédits de clients, les factures encore dues, les invitations et demandes ouvertes, chacun lu sur son index (voir « Tables de la base, suite ») ; jusqu'à la date d'effet, les liens durent : le cabinet facture et impute ses provisions, ou les constate par un avoir d'acompte, impute ou rembourse les crédits, par les gestes ordinaires ; au jour où il prend effet, sa société passe en lecture seule : ce qui reste se règle hors de PILIQI, sans note de répartition ni « À faire » (QW30-7) ; l'export complet se demande à tout moment et porte la vigilance de chaque dossier, que le cabinet garde lui-même cinq ans (CMF, L. 561-12) (QW30-8) ; au jour où il prend effet, dans la transaction de la tâche qui l'applique, chaque lien finit avec les effets d'une fin décidée du côté du cabinet, chaque invitation et demande ouverte passe « Close », et le propriétaire de chaque client lit dans son « À faire » et par e-mail « Votre cabinet [dénomination] a quitté PILIQI : votre lien avec lui a pris fin le JJ/MM/AAAA. Vous gardez vos pièces, votre comptabilité tenue dans PILIQI, les livrables remis et les CA3 déposées pour vous. » ; « Effacer maintenant » ne s'ouvre qu'une fois toutes les copies de fin de lien remises (voir « Données personnelles », « Départ ») ; après son effet, la société du cabinet est « Résiliée », en lecture seule, comme une société résiliée, et un cabinet réactivé ne retrouve aucun lien (décret n° 2012-432, art. 156 et 163, dernier alinéa ; RGPD, art. 28, § 3, g).\n(10) Tests de ces règles : chaque cause de fin d'un lien et son message, la résolution pour impayé et la fin de l'abonnement par l'éditeur comprises ; la garde (fiche et facture permises pour un client lié, suspendu compris, refusées sans dossier, lien fini, SIREN inscrit, non inscrit ou de cabinet, même message) ; « Nouveau client » d'un établissement du cabinet sans saisie à la main ni import ; une fiche et une facture tapée d'un dossier lié sans lettre signée, « Honoraires à facturer » et la provision refusés sans elle ; la répartition d'une provision non imputée (part rendue et part gardée dont la somme égale le reste, refus d'une somme différente d'un centime de part et d'autre, d'une part négative et d'une seconde note ; avoir d'acompte de la part rendue ; crédit imputé ou remboursé ; « À faire » fermé quand tout est noté et le crédit soldé, ouvert tant qu'il reste un centime) ; limites du jour d'effet d'une résiliation et d'un départ (dernier instant du jour et premier du lendemain, en instants UTC au calendrier du siège) ; départ ou révocation du cabinet avec une provision non imputée (aucune note ni « À faire » ; la liste du départ la montre avant) ; fin du lien et émission, ou fin du lien et note de la répartition, en même temps (groupe `concurrence`) ; isolation (fiche d'un autre établissement du cabinet, dossier d'un autre cabinet, client d'un autre cabinet) ; chaque geste de la fenêtre « Inviter un client », de la liste des invitations, de la répartition d'une provision et de « Quitter PILIQI » en navigateur (`tests/Browser`).\nLes marques suivent celles de la source de chaque puce ; Marques permises, chacune sur la seule partie qu'elle couvre : « (décision de l'éditeur) », « (décision de Claude) », « (décision de Claude, option recommandée) » ; jamais un code de l'étude (K, C, E, N, PO, P, Q), ni une date de décision, ni une citation de l'éditeur.",
+  "source": "décision de l'éditeur (option A, honoraires aux seuls clients liés) ; C2 ; N5 ; N3 ; C4 ; C17 ; PO14 ; N2 ; K3 ; K4 ; C19 ; C23 ; C12 (§ 4.3 de l'étude de déontologie, texte non écrit par le lot 1) ; K1 ; K2 ; K5 ; E4 ; C6 ; C7 ; C8 ; C9 ; N10 ; critique-du-releve § 2.6 et § 2.7 ; DROIT-a ; DROIT-d ; critique du plan (défauts A2, B2, B7, B9, B10 et remarques)",
+  "questions": [
+   "QW30-7",
+   "QW30-8",
+   "QW30-10",
+   "E1",
+   "E4"
+  ],
+  "lot": "2",
+  "marque": "par puce : (1) première phrase décision de l'éditeur, le reste décision de Claude, option recommandée ; (2) décision de Claude, option recommandée, et, pour la lettre de mission, décision de Claude, option recommandée, QW30-10 ; (9) décision de Claude, option recommandée, QW30-7 et QW30-8 ; les autres : décision de Claude, option recommandée",
+  "points_de_droit": [
+   {
+    "id": "DROIT-a",
+    "texte": "(a) Fin du lien et honoraires. Le professionnel mène la mission à son terme, mais peut l'interrompre pour des motifs justes et raisonnables en s'efforçant de ne pas nuire au client (décret n° 2012-432, art. 156) : la fin du lien du côté du cabinet est un geste du cabinet, dont PILIQI ne juge pas le motif, et qui laisse au client tout ce qu'il garde. Les honoraires se fixent librement (art. 158) : PILIQI ne fixe aucun montant. La provision est une avance sur honoraires : la part qu'aucun travail n'a justifiée n'est pas due et se rend (« ce qui a été reçu sans être dû est sujet à restitution », C. civ., art. 1302 ; le fondement exact, contrat ou paiement de l'indu, et les intérêts d'une somme rendue, art. 1302-3 et 1352-6, restent à relire, entrée W30-10, et la règle ne cite aucun de ces articles) ; la part qui paie un travail fait avant la fin reste due, et le cabinet la garde. La décision de l'éditeur (aucune facture hors des clients liés) interdit toute facture après la fin du lien : le travail non facturé se facture hors de PILIQI (E1, version stricte), et la provision ne peut plus s'imputer sur une facture de PILIQI. D'où la répartition que note le cabinet : la part rendue se constate par l'avoir d'acompte des règles des ventes (« Prix et TVA des ventes », « Acomptes »), dont le crédit s'impute sur les factures encore dues ou se rembourse, le remboursement noté, PILIQI ne faisant aucune opération de banque ; la part gardée reste sur la facture ou le reçu d'acompte, que déduit la facture tenue hors de PILIQI, comme toute facture finale déduit ses acomptes. Rendre toute la provision ferait rendre une somme due, ou noter un remboursement qui n'a pas eu lieu. Une facture déjà émise reste due et se relance (cabinets.md, l. 71) ; la rétention des travaux faute de paiement, dont le professionnel informe le président du conseil régional de l'ordre (art. 168), se règle hors de PILIQI. La lettre de mission est un contrat écrit (art. 151) : une lettre papier reste valable hors de PILIQI ; la nouvelle signature dans « Mon cabinet » est un choix du logiciel, pour que les honoraires partent d'une lettre que PILIQI connaît (E3).",
+    "source": "décret n° 2012-432, art. 151 : lu (LEGIARTI000046882378, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes jusqu'au 23/12/2026 contrôlées sans rien sur ce décret) ; décret n° 2012-432, art. 156 : lu (LEGIARTI000025599655, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes jusqu'au 23/12/2026 contrôlées sans rien sur ce décret) ; décret n° 2012-432, art. 158 : lu (LEGIARTI000039401724, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes jusqu'au 23/12/2026 contrôlées sans rien sur ce décret) ; décret n° 2012-432, art. 168 : lu (LEGIARTI000025599794, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes jusqu'au 23/12/2026 contrôlées sans rien sur ce décret) ; C. civ., art. 1302 : lu (LEGIARTI000032041613, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot) ; C. civ., art. 1302-3 : lu (LEGIARTI000032024464, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot) ; C. civ., art. 1352-6 : lu (LEGIARTI000032035824, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot)"
+   },
+   {
+    "id": "DROIT-b",
+    "texte": "(b) Conservation après la fin du lien. Les documents comptables et pièces justificatives se gardent dix ans (C. com., L. 123-22) et les livres et pièces que l'administration peut contrôler six ans (LPF, L. 102 B, I, dans sa version en vigueur au 24/12/2026 ; une nouvelle version (LEGIARTI000054566874) entre en vigueur le 01/01/2027, non lue ici : Légifrance refuse la page à l'outil de lecture et l'archive LEGI n'a pas été lue jusqu'à elle ; entrée W30-11) : la durée de dix ans du dossier au lien terminé vient du Code de commerce, L. 123-22 ; elle dépasse les six ans de L. 102 B dans la version lue, et se revoit seulement si la version du 01/01/2027, non lue, dépassait dix ans ; la société garde sa comptabilité tenue dans PILIQI, ses pièces, les livrables remis et les CA3 déposées pour elle ; le cabinet garde ses factures d'honoraires dans son établissement et le dossier au lien terminé en lecture seule dix ans (equipe-du-cabinet.md, point eq72). Les documents de la vigilance se gardent cinq ans à compter de la cessation de la relation (CMF, L. 561-12) ; pour un refus de la mission, que ce texte ne nomme pas, PILIQI fait partir les cinq ans de la date du refus (règle de `equipe-du-cabinet.md`, gardée) : ces cinq ans partent de la fin de la relation que le cabinet note, pas de la fin du lien (« La relation continue hors de PILIQI »). Les données ne se gardent pas plus longtemps que leurs finalités (RGPD, art. 5, § 1, e), et l'effacement ne joue pas tant qu'une obligation légale ou la défense de droits les demande (art. 17, § 3, b et e) : chaque durée s'efface à son terme par la liste fermée de « Conservation et effacements », que le lot 2 ne change pas, hors le départ d'un cabinet (point co52).",
+    "source": "C. com., art. L123-22 : lu (LEGIARTI000006219327, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot) ; LPF, art. L102 B : lu (LEGIARTI000046869194, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot ; version à venir du 01/01/2027 (LEGIARTI000054566874) non lue ici : à relire avant le lot) ; CMF, art. L561-12 : lu (LEGIARTI000041577784, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot) ; RGPD (règlement (UE) 2016/679), texte français de l'Office des publications de l'Union : lu (art. 5, § 1, e ; 17, § 3, b et e)"
+   },
+   {
+    "id": "DROIT-c",
+    "texte": "(c) Refus de la mission. Avant d'entrer en relation, le professionnel identifie le client et son bénéficiaire effectif et vérifie ces éléments (CMF, L. 561-5, I) ; s'il ne le peut pas, ou ne peut satisfaire aux autres obligations que vise L. 561-8, il n'établit ni ne poursuit aucune relation d'affaires (L. 561-8, I) ; il doit aussi dénoncer le contrat dès qu'un événement le met en conflit d'intérêts ou atteint son indépendance (décret n° 2012-432, art. 157), et peut interrompre la mission pour des motifs justes et raisonnables (art. 156). Le refus noté dans le dossier, par le propriétaire ou le signataire, met donc fin au lien, fait passer le dossier « au lien terminé » et fait partir de sa date les cinq ans de la vigilance (règle de PILIQI : L. 561-12 ne nomme que la cessation de la relation) ; la société ne voit que le message neutre de fin, jamais le motif, qui reste au cabinet. Retirer un refus noté n'existe pas : une nouvelle relation passe par une nouvelle invitation et une nouvelle identification.",
+    "source": "CMF, art. L561-5 : lu (LEGIARTI000033517742, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot) ; CMF, art. L561-8 : lu (LEGIARTI000041577826, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot) ; CMF, art. L561-12 : lu (LEGIARTI000041577784, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes non contrôlées pour cet article : à relire avant le lot) ; décret n° 2012-432, art. 156 : lu (LEGIARTI000025599655, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes jusqu'au 23/12/2026 contrôlées sans rien sur ce décret) ; décret n° 2012-432, art. 157 : lu (LEGIARTI000025599658, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes jusqu'au 23/12/2026 contrôlées sans rien sur ce décret)"
+   },
+   {
+    "id": "DROIT-d",
+    "texte": "(d) Départ d'un cabinet. Pour les données de ses dossiers, PILIQI agit pour le cabinet : au terme du service, il les rend ou les efface au choix du cabinet et détruit les copies, sauf obligation de les garder (RGPD, art. 28, § 3, g) : d'où l'export complet, puis « Effacer maintenant » ou l'effacement au terme, et la vigilance remise dans l'export, que le cabinet garde lui-même cinq ans (QW30-8). Les données de chaque client restent à la société cliente, qui en est responsable : la fin du lien ne lui retire rien et la copie de fin de lien lui est remise avant tout effacement. Le prédécesseur favorise, avec l'accord du client, la transmission du dossier (décret n° 2012-432, art. 163, dernier alinéa) : la société garde ses données pour un autre cabinet, et l'export permet au cabinet de transmettre ses travaux hors de PILIQI. Le cabinet interrompt ses missions en s'efforçant de ne pas nuire aux clients (art. 156) : il choisit la date d'effet, les prévient lui-même, et PILIQI prévient chaque client le jour où le départ prend effet.",
+    "source": "RGPD (règlement (UE) 2016/679), texte français de l'Office des publications de l'Union : lu (art. 28, § 3, g) ; décret n° 2012-432, art. 156 : lu (LEGIARTI000025599655, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes jusqu'au 23/12/2026 contrôlées sans rien sur ce décret) ; décret n° 2012-432, art. 163 : lu (LEGIARTI000025599787, version en vigueur au 24/12/2026 selon l'archive complète LEGI de la DILA du 08/11/2026, mises à jour suivantes jusqu'au 23/12/2026 contrôlées sans rien sur ce décret)"
+   },
+   {
+    "id": "DROIT-e",
+    "texte": "(e) Données personnelles des clients d'un cabinet quand le dossier non lié disparaît. Les données se limitent à ce qui est nécessaire (RGPD, art. 5, § 1, c) : PILIQI ne tient plus, pour un cabinet, de dossier ni de fiche d'un client hors de PILIQI, et l'invitation ne porte que le SIREN, l'adresse e-mail et les établissements et activités lus au répertoire Sirene, sans téléphone. La personne dont l'adresse sert à l'invitation reçoit l'information au plus tard à la première communication (art. 14, § 3, b) ; pour cette adresse, le cabinet est responsable du traitement et PILIQI agit pour lui (point d) : l'e-mail de l'invitation nomme le cabinet, responsable, avec ses coordonnées (art. 14, § 1, a), dit à quoi sert l'adresse (§ 1, c), combien de temps elle se garde et les droits de la personne (§ 2, a et c), et renvoie, pour ce que PILIQI traite pour le cabinet, à la politique de confidentialité de PILIQI. Les données de l'invitation s'effacent quand elles ne servent plus (art. 17, § 1, a), aux échéances de « Conservation et effacements » (48 heures, 7 jours après un refus). Aucun code ni aucune donnée n'existent encore (pas de semis) : la fin du dossier non lié ne demande ni reprise ni effacement de données existantes.",
+    "source": "RGPD (règlement (UE) 2016/679), texte français de l'Office des publications de l'Union : lu (art. 5, § 1, c ; 14, § 1, a et c, § 2, a et c, § 3, b ; 17, § 1, a)"
+   }
+  ]
+ },
+ {
+  "id": "hc33",
+  "fichier": ".claude/rules/cabinet-hors-des-etablissements.md",
+  "ligne": 33,
+  "groupe": "G1",
+  "quoi": "Remplacer « dans une société suspendue ou résiliée » par « dans une société suspendue et, pour la seule déclaration, résiliée ; la résiliation de la société met fin à son lien le jour où elle prend effet (voir `cabinets-suite.md`, « Causes de la fin d'un lien ») ».",
+  "source": "K1 (option a)",
+  "questions": [],
+  "lot": "2",
+  "marque": "résiliation : décision de Claude, option recommandée ; la marque existante reste",
+  "debut_de_la_ligne": "    - Tant que le lien ou la déclaration dure, la lecture, le suivi et les questions conti"
+ },
+ {
+  "id": "hc40",
+  "fichier": ".claude/rules/cabinet-hors-des-etablissements.md",
+  "ligne": 40,
+  "groupe": "G1",
+  "quoi": "Remplacer « dossiers non liés et exercices « Tenue par mon cabinet » d'un client lié » par « exercices « Tenue par mon cabinet » de ses clients liés, gardés en lecture seule quand le dossier est au lien terminé ».",
+  "source": "décision de l'éditeur (option A) ; A32",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "    - En « Tenue dans PILIQI », les écritures que le cabinet passe sont celles de la socié"
+ },
+ {
+  "id": "ic33",
+  "fichier": ".claude/rules/isolation-cabinets.md",
+  "ligne": 33,
+  "groupe": "G1",
+  "quoi": "Remplacer « (active, suspendue, résiliée, close) » par « (active ou suspendue) » ; tout le reste de la ligne, dont le texte du lot 1 sur la place, ne change pas.",
+  "source": "K1 ; D4 passé « à changer »",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "    - dans l'espace du cabinet (accueil, liste des dossiers, dossier et sa comptabilité), "
+ },
+ {
+  "id": "ic39",
+  "fichier": ".claude/rules/isolation-cabinets.md",
+  "ligne": 39,
+  "groupe": "G1",
+  "quoi": "Remplacer « pour créer la fiche client d'un client lié depuis la lettre de mission de son dossier, ou la reprendre (décision de Claude, option recommandée) » par « pour créer la fiche client d'un client lié depuis son dossier, ou la reprendre (décision de Claude, option recommandée, QW30-10) » (même règle que cabinets.md, point cb26). Ajouter, à la fin de la ligne avant son « ; » final : « et, pour la garde « client lié », le seul état du lien du dossier de la fiche, relu dans le cabinet sous verrou partagé dans la transaction de l'écriture, jamais rien d'une société inscrite (voir `cabinets-suite.md`) » ; la marque de la ligne s'étend.",
+  "source": "B10 ; N3 ; critique-du-releve § 2.6 ; QW30-10 (option a)",
+  "questions": [
+   "QW30-10"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - dans un établissement du cabinet, pour créer la fiche client d'un client lié depuis "
+ },
+ {
+  "id": "ic40",
+  "fichier": ".claude/rules/isolation-cabinets.md",
+  "ligne": 40,
+  "groupe": "G1",
+  "quoi": "Remplacer « dans l'établissement de facturation du dossier » et « filtrée par cet établissement et par la fiche client du dossier » par « de toutes les fiches du dossier, dans chaque établissement de facturation qu'il a eu » et « filtrée, pour chaque fiche, par son établissement et par la fiche, que la référence de la fiche vers le dossier désigne » ; garder l'index (etablissement_id, client_id, date) et `totaux_a_encaisser` ; « ni la caisse de cet établissement » devient « ni la caisse de ces établissements ». La ligne finit par « (décision de Claude). » : remplacer ce « . » final par « ; de même, dans l'espace du cabinet, pour son propriétaire, l'« À faire » « [Client] : [montant] de provision ou de crédit reste à régler depuis la fin du lien. » et la liste de « Quitter PILIQI », qui lisent dans chaque établissement du cabinet les provisions non imputées, les crédits et les factures encore dues de ses clients, sur les index de « Tables de la base, suite », sans ouvrir les autres documents ni la caisse (décision de Claude, option recommandée). ». Même règle que equipe-du-cabinet.md, l. 44 et 64 (points eq44 et eq64).",
+  "source": "K6 (option a) ; D5 passé « à changer » (contradiction avec equipe-du-cabinet.md, l. 64) ; critique du plan, défaut B10 (lectures hors de l'établissement)",
+  "questions": [],
+  "lot": "2",
+  "marque": "« (décision de Claude, option recommandée) » sur l'ajout ; la marque existante de la ligne reste",
+  "debut_de_la_ligne": "    - dans l'onglet « Mission » d'un dossier, pour le propriétaire, le signataire et le ch"
+ },
+ {
+  "id": "ic49",
+  "fichier": ".claude/rules/isolation-cabinets.md",
+  "ligne": 49,
+  "groupe": "G1",
+  "quoi": "Ajouter aux colonnes de la table des invitations : « adresse e-mail de l'invitation, établissement de facturation choisi (clé composée (societe_id, etablissement_id) vers un établissement du cabinet), établissements et activités choisis au répertoire Sirene, sans téléphone ni dossier » ; la lecture de la société reste limitée aux colonnes nommées ; garder l'index unique partiel (cabinet, SIREN).",
+  "source": "A33 ; K3 ; K4 ; PO2 a ; PO7 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "  - Les invitations et demandes de lien sont une table du cabinet (`BelongsToSociete` sur "
+ },
+ {
+  "id": "ic54",
+  "fichier": ".claude/rules/isolation-cabinets.md",
+  "ligne": 54,
+  "groupe": "G1",
+  "quoi": "Remplacer « jamais le foyer fiscal d'un dirigeant, dossier du cabinet sans lien avec la société » par « jamais le foyer fiscal d'un dirigeant, donnée du cabinet rattachée au dossier, que la société ne lit jamais ».",
+  "source": "A34 ; N6 ; C16 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "la marque existante reste",
+  "debut_de_la_ligne": "    - les données de paie, pour les seuls comptes que désigne « Comptes et équipe » ; jama"
+ },
+ {
+  "id": "ic77",
+  "fichier": ".claude/rules/isolation-cabinets.md",
+  "ligne": 77,
+  "groupe": "G1",
+  "quoi": "Remplacer « décidée du côté du client » par « décidée du côté du client ou née de sa résiliation, de sa clôture ou de sa révocation », et « marqué « lien terminé » » par « passé « au lien terminé » » (nom de l'état, equipe-du-cabinet.md, l. 61).",
+  "source": "A36 ; K1 ; N4",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "    - à la fin d'un lien décidée du côté du client, le dossier du cabinet qu'il relie (ide"
+ },
+ {
+  "id": "ic78",
+  "fichier": ".claude/rules/isolation-cabinets.md",
+  "ligne": 78,
+  "groupe": "G1",
+  "quoi": "Ajouter à la liste copiée « pièces jointes du cabinet » : « et pièces jointes que les comptes de la société y ont mises » ; le reste ne change pas.",
+  "source": "QW30-6 (suite de QW30-2) ; point de la fusion du lot 1",
+  "questions": [
+   "QW30-6"
+  ],
+  "lot": "2",
+  "marque": "pièces jointes de la société : décision de Claude, option recommandée, QW30-6",
+  "debut_de_la_ligne": "    - à la fin d'un lien, la copie figée des échanges du dossier (fils et messages, demand"
+ },
+ {
+  "id": "ic81",
+  "fichier": ".claude/rules/isolation-cabinets.md",
+  "ligne": 81,
+  "groupe": "G1",
+  "quoi": "Ajouter, après « au constat de sa radiation de l'Ordre », « ou au jour où son départ (« Quitter PILIQI ») prend effet » et, à la fin, « , et le propriétaire de chaque client pour le prévenir, depuis le contexte de sa société ».",
+  "source": "K5 ; E4",
+  "questions": [
+   "E4"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - à la révocation d'un cabinet par l'éditeur ou au constat de sa radiation de l'Ordre,"
+ },
+ {
+  "id": "il36",
+  "fichier": ".claude/rules/isolation-et-lectures.md",
+  "ligne": 36,
+  "groupe": "G1",
+  "quoi": "Remplacer « ses dossiers, liés ou non, » par « ses dossiers, liés ou au lien terminé, ».",
+  "source": "A37",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - du côté d'un cabinet : sa vérification à l'Ordre, ses invitations, la qualité de ses m"
+ },
+ {
+  "id": "il72",
+  "fichier": ".claude/rules/isolation-et-lectures.md",
+  "ligne": 72,
+  "groupe": "G1",
+  "quoi": "Remplacer « et, de son dossier, le seul e-mail et le seul téléphone saisis par le cabinet, copiés à l'activation dans la société qui naît » par « et la seule adresse e-mail de l'invitation, copiée à l'activation dans la société qui naît ».",
+  "source": "A38 ; K3 ; PO7 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "    - l'invitation d'un cabinet que désigne son lien (le cabinet qui invite, le SIREN, les"
+ },
+ {
+  "id": "il83",
+  "fichier": ".claude/rules/isolation-et-lectures.md",
+  "ligne": 83,
+  "groupe": "G1",
+  "quoi": "Remplacer « (jamais quand il crée un dossier, qui ne lit aucune société inscrite) » par « (seulement à l'envoi par « Inviter un client », dont la recherche ne lit que le répertoire Sirene) » ; le reste de l'exception, ses limites et ses mots restent tels quels.",
+  "source": "A39 ; C17",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "    - l'existence d'une autre inscription (sans jamais son identité), y compris pour le ca"
+ },
+ {
+  "id": "NEW-tables-de-la-base-suite",
+  "fichier": ".claude/rules/tables-de-la-base-suite.md",
+  "ligne": "nouveau:tables-de-la-base-suite.md",
+  "groupe": "G1",
+  "quoi": "Créer `.claude/rules/tables-de-la-base-suite.md` (sous 40 000 caractères ; prévu : 6 000 à 9 000), clé `paths` identique à celle de `tables-de-la-base.md` (« app/** », « config/database.php », « database/** », « tests/** »), titre « # Tables de la base, suite », phrase d'en-tête : « Suite de « Tables de la base » (`tables-de-la-base.md`), mise à part pour rester sous 40 000 caractères : ses règles sont de celles-là, avec la même priorité. » (sans date). Puis :\n(1) La fiche client porte `societe_id`, `type_societe` et `dossier_id` : la clé (societe_id, type_societe) vers l'unicité (id, type) de `societes`, comme une table d'un seul type de société (voir « Tables de la base ») ; la clé composée (societe_id, dossier_id) vers l'unicité (societe_id, id) des dossiers, référence vers une table de la même société depuis une table d'un établissement ; la contrainte de contrôle nommée « (type_societe = 'cabinet') = (dossier_id IS NOT NULL) » : la référence est exigée dans un établissement d'un cabinet, nulle partout ailleurs ; l'unicité (etablissement_id, dossier_id) : un dossier a au plus une fiche par établissement du cabinet ; la référence n'est jamais montrée à l'écran (uuid seulement).\n(2) Un déclencheur refuse, dans un établissement d'un cabinet, toute fiche client sans dossier et toute nouvelle facture, facture d'acompte ou reçu d'acompte dont le dossier a un lien qui a pris fin, en relisant la ligne du lien sous verrou partagé ; la fin du lien la verrouille en écriture ; restent permis l'avoir, avoir d'acompte de la part rendue compris, le paiement, la relance, le remboursement noté et la note de la répartition d'une provision non imputée.\n(3) Un déclencheur refuse toute écriture de production dans les tables d'un dossier « au lien terminé », hors la note de la fin de la relation ou du refus de la mission, le figement automatique des mois et les effacements à leur terme.\n(4) Dossiers du cabinet : contrainte de contrôle nommée des états « lié » et « au lien terminé » ; unicité (societe_id, siren), qui tient la concurrence de deux naissances du même SIREN ; colonnes `lien_id` et `client_societe_id`, jamais nulles, le dossier naissant dans la transaction de son lien, et la clé (societe_id, lien_id, client_societe_id) vers l'unicité (cabinet_id, id, societe_id) de `liens_cabinet`, celle des lignes du cabinet tenues par un lien, sans les deux colonnes d'auteur des lignes que le client écrit ; un dossier au lien terminé garde son dernier lien, un dossier relié prend le nouveau dans la même transaction ; le SIREN d'un dossier lié suit celui de sa société : la correction d'un SIREN par la procédure de l'éditeur le recopie, dans sa transaction, dans chaque dossier dont le lien avec cette société n'a pas pris fin, lus sur l'index partiel (client_societe_id) des dossiers liés, et l'unicité (societe_id, siren) refuse une collision, que la procédure dit à l'éditeur ; un dossier au lien terminé garde son SIREN, sans rien apprendre de la société ; établissement de facturation exigé dès la naissance.\n(5) Invitations : colonnes de l'adresse e-mail, de l'établissement de facturation (clé composée (societe_id, etablissement_id) vers un établissement du cabinet) et des établissements et activités choisis au répertoire Sirene ; aucune colonne de téléphone ni de dossier.\n(6) Le foyer fiscal d'un dirigeant se rattache à un dossier par (societe_id, dossier_id) vers (societe_id, id) (QW30-9).\n(7) Répartition d'une provision non imputée à la fin du lien : une ligne de l'établissement du cabinet (societe_id, etablissement_id), clé composée (etablissement_id, acompte_id) vers l'acompte, unique par acompte ; part rendue et part gardée en centimes, chacune positive ou nulle par une contrainte nommée ; date et auteur ; un déclencheur refuse la ligne quand le lien du dossier n'a pas pris fin ou que la société du cabinet est en lecture seule, ou quand la somme des deux parts n'est pas le reste non imputé de l'acompte, relu sous verrou dans la transaction de la note.\n(8) Lectures de la fin du lien et du départ, chacune sur son index : un index partiel des factures et reçus d'acompte au reste non imputé non nul, sur (etablissement_id, client_id) ; sur le dossier, la colonne du montant à régler depuis la fin du lien (provisions dont la répartition reste à noter et crédits de ses fiches), en centimes, positive ou nulle, tenue dans la transaction de chaque geste qui la change (fin du lien, note de la répartition, avoir, imputation, remboursement noté), laissée à zéro quand la fin du lien vient du départ ou de la révocation du cabinet, et contrôlée chaque nuit comme une table de totaux, avec un index partiel (societe_id) de ses seules lignes non nulles, que l'« À faire » « [Client] : [montant] de provision ou de crédit reste à régler depuis la fin du lien. » lit ; les crédits de chaque fiche dans `totaux_avoirs_ouverts` ; pour « Quitter PILIQI », chaque établissement du cabinet lu l'un après l'autre : acomptes sur l'index partiel ci-dessus, crédits dans `totaux_avoirs_ouverts`, factures encore dues sur l'index partiel des factures non soldées (voir « Vitesse et tables de totaux »), invitations sur (societe_id, etat, expire_le).\n(9) `app:verifier-isolation` contrôle chacune de ces clés et contraintes ; la garde lit le dossier par l'unicité (societe_id, id) et le lien par l'unicité (cabinet_id, id, societe_id), qui lui sert d'index ; chaque clé, contrainte, déclencheur et index a ses tests (permis, refusé, limites de part et d'autre, concurrence `concurrence`), et chaque lecture de (8) le sien, qui vérifie qu'elle passe par son index.\nMarques : décision de Claude, option recommandée ; Marques permises, chacune sur la seule partie qu'elle couvre : « (décision de l'éditeur) », « (décision de Claude) », « (décision de Claude, option recommandée) » ; jamais un code de l'étude (K, C, E, N, PO, P, Q), ni une date de décision, ni une citation de l'éditeur.",
+  "source": "K6 (option a, sans la clause « hors la seule facture » : E1 en version stricte) ; C5 ; N9 ; N1 ; K3 ; K4 ; N6 ; C16 ; C17 ; critique-du-releve § 2.6 ; critique du plan (défauts A2, B5, B6, B10 et remarque sur le SIREN corrigé)",
+  "questions": [
+   "E1",
+   "QW30-9"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent"
+ },
+ {
+  "id": "af28",
+  "fichier": ".claude/rules/abonnements-formules.md",
+  "ligne": 28,
+  "groupe": "G1",
+  "quoi": "Remplacer « le cabinet gardant son dossier, sans lien » par « son dossier chez le cabinet passant « au lien terminé » » ; le reste de la ligne (invitation « En attente ») ne change pas. Marge de abonnements-formules.md : 2827 caractères ; ensemble, ses points (af28, af29, af46) ne l'allongent pas de plus de 1200 caractères.",
+  "source": "af28 laissé par le lot 1 ; A49 ; C33 du relevé général",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "- « Votre comptable » ajoute le cabinet lié ou l'expert-comptable déclaré, ce qu'il voit, "
+ },
+ {
+  "id": "af29",
+  "fichier": ".claude/rules/abonnements-formules.md",
+  "ligne": 29,
+  "groupe": "G1",
+  "quoi": "Remplacer « La suspension et la résiliation ne retirent aucune fonction : le lien ou la déclaration qui dure continue en lecture » par « La suspension et la résiliation ne retirent aucune fonction : dans une société suspendue, le lien ou la déclaration qui dure continue en lecture ; la résiliation, quand elle prend effet, met fin au lien, la déclaration continuant en lecture (voir `cabinets-suite.md`) » ; le reste ne change pas. Marge de abonnements-formules.md : 2827 caractères ; ensemble, ses points (af28, af29, af46) ne l'allongent pas de plus de 1200 caractères.",
+  "source": "K1 (option a)",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "- La suspension et la résiliation ne retirent aucune fonction : le lien ou la déclaration "
+ },
+ {
+  "id": "af46",
+  "fichier": ".claude/rules/abonnements-formules.md",
+  "ligne": 46,
+  "groupe": "G1",
+  "quoi": "Après « Reprendre « Votre comptable » ou « Comptabilité » », ajouter « , ou réactiver une société résiliée, » ; « relie le dossier existant du cabinet » devient « relie le dossier au lien terminé de ce SIREN dans le cabinet, qui redevient « lié » avec son historique ». Marge de abonnements-formules.md : 2827 caractères ; ensemble, ses points (af28, af29, af46) ne l'allongent pas de plus de 1200 caractères.",
+  "source": "A50 ; PO10 a ; C9 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "- Reprendre « Votre comptable » ou « Comptabilité » ne fait revivre ni lien, ni déclaratio"
+ },
+ {
+  "id": "ab78",
+  "fichier": ".claude/rules/abonnements.md",
+  "ligne": 78,
+  "groupe": "G1",
+  "quoi": "Ajouter, avant la marque finale : « ; pour un cabinet, le geste s'appelle « Quitter PILIQI » et met fin à tous ses liens (voir `cabinets-suite.md`, « Départ d'un cabinet ») ». Marge de abonnements.md : 1798 caractères ; ensemble, ses points (ab78) ne l'allongent pas de plus de 800 caractères.",
+  "source": "K5 ; E4",
+  "questions": [
+   "E4"
+  ],
+  "lot": "2",
+  "marque": "« Quitter PILIQI » : décision de Claude, option recommandée",
+  "debut_de_la_ligne": "  - La société résilie à tout moment, en ligne, sans frais ni préavis : le propriétaire se"
+ },
+ {
+  "id": "iv71",
+  "fichier": ".claude/rules/inscription-et-verification.md",
+  "ligne": 71,
+  "groupe": "G1",
+  "quoi": "Après « y facture ses honoraires », ajouter « à ses seuls clients liés » ; le reste (W29) ne change pas.",
+  "source": "décision de l'éditeur ; B4",
+  "questions": [],
+  "lot": "2",
+  "marque": "« à ses seuls clients liés » : décision de l'éditeur",
+  "debut_de_la_ligne": "  - Un cabinet d'expertise comptable a ses établissements, créés à l'inscription comme ceu"
+ },
+ {
+  "id": "CL38",
+  "fichier": "CLAUDE.md",
+  "ligne": 38,
+  "groupe": "G1",
+  "quoi": "Garder la ligne du tableau telle quelle et ajouter, juste après, sur une ligne du tableau : « | Tables de la base, suite : référence de la fiche client d'un cabinet vers son dossier, déclencheurs de la garde « client lié » et du dossier au lien terminé, états du dossier, colonnes des invitations, foyer fiscal rattaché | `tables-de-la-base-suite.md` | » (seule exception permise : une ligne de tableau qui devient deux).",
+  "source": "fichier nouveau (règle de CLAUDE.md : tableau et chemins mis à jour)",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (tableau)",
+  "debut_de_la_ligne": "| Tables de la base, suite de « Développement » : fiche de création de chaque table, nivea"
+ },
+ {
+  "id": "CL48",
+  "fichier": "CLAUDE.md",
+  "ligne": 48,
+  "groupe": "G1",
+  "quoi": "Garder la ligne du tableau (texte du lot 1) telle quelle et ajouter, juste après, sur une ligne du tableau : « | Cabinets d'expertise comptable, suite : seulement ses clients liés et leur garde, invitation d'un client, causes et effets de la fin d'un lien, départ d'un cabinet | `cabinets-suite.md` | ».",
+  "source": "fichier nouveau",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (tableau)",
+  "debut_de_la_ligne": "| Cabinets d'expertise comptable et expert-comptable déclaré, PILIQI gratuit, sans conditi"
+ },
+ {
+  "id": "CL98",
+  "fichier": "CLAUDE.md",
+  "ligne": 98,
+  "groupe": "G1",
+  "quoi": "Remplacer « où il facture ses honoraires, » par « où il facture ses honoraires à ses seuls clients liés, » ; « et qui suit ses clients sans jamais ouvrir leurs établissements » devient « et qui ne suit que ses clients liés, sans jamais ouvrir leurs établissements ».",
+  "source": "B1 ; décision de l'éditeur",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (sommaire)",
+  "debut_de_la_ligne": "- Logiciel indépendant (SaaS) vendu à des entreprises — sociétés ou entrepreneurs individu"
+ },
+ {
+  "id": "CL109",
+  "fichier": "CLAUDE.md",
+  "ligne": 109,
+  "groupe": "G1",
+  "quoi": "Fondre le rappel C2 dans cette ligne, sans en ajouter une : après « (`comptes-et-equipe.md`, `cabinets.md`) », ajouter « ; un cabinet ne travaille et ne facture dans PILIQI qu'avec ses clients liés par « Votre comptable » : un client hors de PILIQI n'y a ni dossier, ni fiche, ni facture (`cabinets-suite.md`, `equipe-du-cabinet.md`) ».",
+  "source": "C2 (option a, rappel près de la ligne du propriétaire)",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (rappel)",
+  "debut_de_la_ligne": "- Le propriétaire vend, facture et encaisse d'office dans chaque établissement de sa socié"
+ },
+ {
+  "id": "ls-fin-0",
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "groupe": "G1",
+  "quoi": "Ligne de titre, en fin de fichier : « ### Cabinet : seulement ses clients liés, fin du lien et départ (lots L47, L48, L69, L70, L80 et L83) » ; chaque entrée nomme aussi ses lots (cahier/5 : L47 équipe, L48 dossiers, invitations et liens, L69 gestion interne, lettres, vigilance et honoraires, L70 fin de liaison, L80 données personnelles et conservation, L83 abonnements et départ).",
+  "source": "règle de lois-a-relire-suite.md (entrées nouvelles en fin de fichier) ; critique du plan, défaut B4",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (titre)"
+ },
+ {
+  "id": "ls-fin-9",
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "groupe": "G1",
+  "quoi": "« - **W30-9** · Code monétaire et financier, L. 561-5, L. 561-8 et L. 561-12, et décret n° 2012-432, art. 156 et 157 : identification avant la relation, refus ou fin de la relation faute d'identification ou par conflit, cinq ans de conservation à compter de la cessation de la relation, la date du refus servant de départ pour un refus de la mission. Lots L47, L48, L69 et L70. Règles : `equipe-du-cabinet.md`, « se garde cinq ans après la fin » ; `cabinets-suite.md`, « Causes de la fin d'un lien ». »",
+  "source": "DROIT-b ; DROIT-c ; critique-du-releve § 2.4 ; critique du plan, défaut B4",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (entrée de lois)"
+ },
+ {
+  "id": "ls-fin-10",
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "groupe": "G1",
+  "quoi": "« - **W30-10** · Code civil, art. 1302 à 1302-3 et 1352 à 1352-9 (restitution de ce qui a été reçu sans être dû, intérêts d'une somme rendue), et décret n° 2012-432, art. 156, 158 et 168 : mission interrompue, honoraires libres, rétention des travaux faute de paiement, provision non imputée à la fin du lien dont seule la part non due se rend, et fondement de cette restitution (contrat ou paiement de l'indu). Lots L69 et L70. Règle : `production-comptable-du-cabinet.md`, « Fin du lien et honoraires ». »",
+  "source": "DROIT-a ; critique du plan, défauts A2 et B4",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (entrée de lois)"
+ },
+ {
+  "id": "ls-fin-11",
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "groupe": "G1",
+  "quoi": "« - **W30-11** · Code de commerce, L. 123-22 (dix ans des documents comptables et des pièces justificatives : la durée du dossier au lien terminé), livre des procédures fiscales, L. 102 B (six ans dans la version lue, en vigueur au 24/12/2026 ; la version en vigueur au 01/01/2027, non lue, se relit : la durée du dossier se revoit si elle dépasse dix ans), et RGPD, art. 5, § 1, e, et 17, § 3, b et e : dix ans des écritures et pièces d'un dossier au lien terminé, cinq ans de la vigilance, effacements à leur terme. Lots L70 et L80. Règles : `equipe-du-cabinet.md`, « Dossiers, équipes, rôles et leur historique » ; `conservation-et-effacements.md`. »",
+  "source": "DROIT-b ; critique du plan, défauts B4 et B12",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (entrée de lois)"
+ },
+ {
+  "id": "ls-fin-12",
+  "fichier": ".claude/rules/lois-a-relire-suite.md",
+  "ligne": "fin",
+  "groupe": "G1",
+  "quoi": "« - **W30-12** · RGPD, art. 5, § 1, c, 14, § 1, a et c, § 2, a et c, et § 3, b, 17, § 1, a, et 28, § 3, g, et décret n° 2012-432, art. 163, dernier alinéa : données des seuls clients liés, adresse de l'invitation et information à la première communication (le cabinet, responsable, et ses coordonnées), départ d'un cabinet (rendre ou effacer). Lots L48, L80 et L83. Règles : `donnees-personnelles.md`, « Départ » et « Clients d'un cabinet » ; `cabinets-suite.md`, « Départ d'un cabinet ». »",
+  "source": "DROIT-d ; DROIT-e ; critique du plan, défauts B4 et B13",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (entrée de lois)"
+ },
+ {
+  "id": "eq16",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 16,
+  "groupe": "G2",
+  "quoi": "Remplacer « crée les dossiers et compose l'équipe de chacun » par « compose l'équipe de chaque dossier, né d'un lien ».",
+  "source": "A11 ; N1",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Le propriétaire seul crée, suspend, réactive, retire et réintègre les comptes des memb"
+ },
+ {
+  "id": "eq30",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 30,
+  "groupe": "G2",
+  "quoi": "Ajouter, après « la lettre de mission ne se signe qu'une fois l'identification et le niveau de risque enregistrés » : « ; la vigilance du premier contact, faite avant l'invitation, s'enregistre dans le dossier né du lien avec sa date réelle, saisie, la date de l'enregistrement restant notée à part ; une invitation refusée, retirée ou expirée ne laisse aucun dossier, et le cabinet garde lui-même cette vigilance » ; l'ordre « vigilance, puis signature » reste.",
+  "source": "A13 ; C23 (option a)",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - Il tient la vigilance anti-blanchiment du dossier : identification du client et de s"
+ },
+ {
+  "id": "eq44",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 44,
+  "groupe": "G2",
+  "quoi": "Remplacer « les factures d'honoraires de ce client dans l'établissement de facturation » par « les factures d'honoraires de ce client dans chaque établissement du cabinet où le dossier a une fiche » et « ni la caisse de cet établissement » par « ni la caisse de ces établissements » ; le reste et la marque « (décision de Claude) » ne changent pas. Même règle que isolation-cabinets.md, l. 40 (point ic40), et equipe-du-cabinet.md, l. 64 (point eq64).",
+  "source": "critique du plan, défaut B8 ; K6 (option a)",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle (la ligne garde « (décision de Claude) »)",
+  "debut_de_la_ligne": "    - Dans l'onglet « Mission » du dossier, le signataire et le chef de mission lisent aus"
+ },
+ {
+  "id": "eq59",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 59,
+  "groupe": "G2",
+  "quoi": "Réécrire en gardant les mots « Dossiers du cabinet : » en tête : un cabinet tient un dossier par SIREN de chacun de ses clients liés, « lié » et « au lien terminé » ; le foyer fiscal d'un dirigeant se rattache au dossier d'un client lié (voir « Autres missions du cabinet ») ; aucun dossier ne se crée à la main. Garder : « Le SIREN d'un dossier est unique dans le cabinet seulement, jamais dans tout le logiciel. » et le refus d'un dossier au SIREN du cabinet lui-même. Retirer « liés ou non », « à part, … avec sa propre équipe » et « seul le propriétaire crée un dossier ».",
+  "source": "décision de l'éditeur (option A) ; A14 ; N5 ; N6 ; C16",
+  "questions": [],
+  "lot": "2",
+  "marque": "« aucun dossier hors des clients liés » : décision de l'éditeur ; la marque existante reste pour le reste",
+  "debut_de_la_ligne": "- Dossiers du cabinet : un cabinet tient ses dossiers par SIREN, liés ou non, et, à part, "
+ },
+ {
+  "id": "eq60",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 60,
+  "groupe": "G2",
+  "quoi": "Ligne « à retirer » remplacée sur place par la règle qui en reste : « Seul l'envoi d'une invitation par « Inviter un client » apprend au cabinet que le SIREN est inscrit, l'invitation devenant alors une demande de rattachement ; pour le SIREN d'une société inscrite comme cabinet, l'invitation reçoit le refus « Ce SIREN ne peut pas être invité par votre cabinet. » ; une invitation refusée, retirée ou expirée ne fait naître aucun dossier. » (message de refus gardé mot pour mot).",
+  "source": "A15 ; N2 ; C23",
+  "questions": [],
+  "lot": "2",
+  "marque": "la marque de la ligne (s'il y en a une) reste ; aucune marque nouvelle hors « décision de Claude, option recommandée » sur la dernière phrase",
+  "debut_de_la_ligne": "  - Créer un dossier ne lit jamais les sociétés inscrites : le dossier naît non lié et ne "
+ },
+ {
+  "id": "eq61",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 61,
+  "groupe": "G2",
+  "quoi": "Réécrire : « Un dossier est « lié » ou « au lien terminé ». Il naît, sans équipe, dans la transaction qui fait naître le lien : acceptation d'une invitation avec « Votre comptable », ajout de « Votre comptable » par une société dont l'invitation est « En attente », acceptation d'une demande, rattachement d'une déclaration ; un dossier au lien terminé du même SIREN est relié et redevient « lié », avec son historique et ses travaux, sans jamais lire les données de l'ancienne société quand une nouvelle société du même SIREN s'est inscrite ; l'équipe se recompose, l'identification se refait et une nouvelle lettre se signe dans « Mon cabinet » ; aucun dossier ne naît d'une invitation envoyée, refusée, retirée ou expirée, ni d'une validation sans « Votre comptable » ; une invitation refusée par un ancien client laisse son dossier tel quel ; l'unicité (cabinet, SIREN) tient deux naissances en même temps (voir « Tables de la base, suite ») ; le propriétaire compose l'équipe. »",
+  "source": "N1 ; A16 ; PO10 a ; C9 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "  - Un dossier est non lié, en invitation, lié ou au lien terminé. L'acceptation d'un lien"
+ },
+ {
+  "id": "eq63",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 63,
+  "groupe": "G2",
+  "quoi": "Remplacer « choisi par le propriétaire à la création du dossier, proposé d'office quand le cabinet n'en a qu'un, et que lui seul change » par « choisi par le propriétaire dans « Inviter un client » ou, pour une demande de la société, dans la fenêtre où il l'accepte, proposé d'office quand le cabinet n'en a qu'un ; pour le rattachement d'une déclaration, le siège du cabinet s'il est ouvert, sinon son premier établissement ouvert ; un dossier relié garde le sien s'il est encore ouvert ; lui seul le change, jamais sur un dossier au lien terminé » ; le reste ne change pas.",
+  "source": "K4 (option a) ; A17 ; PO2 a ; C10 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "  - Chaque dossier porte un établissement de facturation du cabinet, choisi par le proprié"
+ },
+ {
+  "id": "eq64",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 64,
+  "groupe": "G2",
+  "quoi": "Ajouter, après « reprend celle qui y existe » : « , chaque fiche portant la référence de son dossier (voir « Tables de la base, suite ») » ; « l'onglet « Mission » lit les factures de chaque ligne de l'historique, chacune filtrée par son établissement et sa fiche » devient « l'onglet « Mission » lit les factures de toutes les fiches du dossier, chacune filtrée par son établissement et sa fiche » (même règle que isolation-cabinets.md, l. 40, point ic40).",
+  "source": "K6 (option a) ; D3",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - Le dossier garde l'historique de ses établissements de facturation, en ajout seul (é"
+ },
+ {
+  "id": "eq65",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 65,
+  "groupe": "G2",
+  "quoi": "Remplacer « La fiche client d'un dossier se crée » par « La fiche client d'un dossier lié se crée » et ajouter à la fin de la règle, avant la marque : « ; aucune fiche ni facture sans dossier lié (voir `cabinets-suite.md`, « Seulement ses clients liés ») ».",
+  "source": "B5 ; N3 ; C4",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - La fiche client d'un dossier se crée par le propriétaire du cabinet ou par un membre"
+ },
+ {
+  "id": "eq69",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 69,
+  "groupe": "G2",
+  "quoi": "Remplacer « un client qui n'est pas sur PILIQI la signe hors de PILIQI, le signataire déposant le PDF signé et la date de cette signature, et la page dit « Signée hors de PILIQI le JJ/MM/AAAA » » par « un client qui arrive avec une lettre de mission papier la signe de nouveau dans « Mon cabinet » ; l'ancienne lettre papier se dépose comme pièce du dossier, avec sa date, sans valoir signature, et aucun honoraire ne se propose avant la nouvelle signature (voir « Production comptable du cabinet ») » ; la marque de la ligne s'étend : « lettre papier : décision de Claude, option recommandée, E3 » n'est PAS à écrire (code d'étude) : écrire « (lettre papier : décision de Claude, option recommandée) ».",
+  "source": "A19 ; E3 (option a appliquée en attendant la réponse) ; C11",
+  "questions": [
+   "E3"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - Le signataire signe d'abord, avec la double authentification redemandée, une fois en"
+ },
+ {
+  "id": "eq72",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 72,
+  "groupe": "G2",
+  "quoi": "Réécrire en gardant « À la fin d'un lien, le dossier et son équipe restent au cabinet » : le dossier passe « au lien terminé » : en lecture seule, gardé dix ans, son équipe le lisant selon ses rôles ; production, livrables, FEC, téléchargements et export restent lisibles ; le figement de ses mois se fait encore de lui-même ; l'exercice inachevé se termine hors de PILIQI ; refusés : tout geste de production, échéance nouvelle, ligne d'« Honoraires à facturer », facture, provision, dépôt, question, lettre de mission et changement d'établissement de facturation ; permis : la note de la fin de la relation, l'avoir, le paiement noté, le lien de paiement et la relance d'une facture déjà émise, la note de la répartition d'une provision non imputée, l'avoir d'acompte de sa part rendue et le remboursement noté d'un crédit ; aucune entrée de l'« À faire » n'en naît, hors la fin de la relation à noter et la provision ou le crédit à régler (voir « Production comptable du cabinet ») ; garder « sans plus aucun accès aux pièces ni aux partages du client » et « le client garde les livrables qui lui ont été remis et les CA3 déposées pour lui (voir « Déclaration de TVA ») ».",
+  "source": "décision de l'éditeur (dossier au lien terminé en lecture seule, aucune nouvelle facture) ; A20 ; N4 ; PO15 a ; C8 a ; C10 a ; E1 (version stricte) ; critique du plan, défaut A2",
+  "questions": [
+   "E1"
+  ],
+  "lot": "2",
+  "marque": "lecture seule et aucune nouvelle facture : décision de l'éditeur ; exceptions (factures émises, provision), figement : décision de Claude, option recommandée",
+  "debut_de_la_ligne": "  - À la fin d'un lien, le dossier et son équipe restent au cabinet, sans plus aucun accès"
+ },
+ {
+  "id": "eq76",
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 76,
+  "groupe": "G2",
+  "quoi": "Garder mot pour mot « se garde cinq ans après la fin de la relation avec le client ou le refus de la mission » (cité par lois-a-relire.md). Remplacer « et que l'« À faire » du propriétaire lui demande à la fin d'un lien » par « et que l'« À faire » du propriétaire lui demande à la fin d'un lien en deux choix, « La relation a pris fin le JJ/MM/AAAA » ou « La relation continue hors de PILIQI » ; dans le second, les cinq ans ne partent pas, les revues annuelles s'arrêtent et la note reste possible plus tard sur le dossier au lien terminé ; le refus de la mission, noté par le propriétaire ou le signataire, met fin au lien et fait partir les cinq ans de sa date ».",
+  "source": "K2 (option a) ; A21 (« retirer le refus » écarté par K2) ; C7 a ; PO15 a ; DROIT-c",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - La vigilance anti-blanchiment d'un dossier (identification du client et de son bénéf"
+ },
+ {
+  "id": "pr16",
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": 16,
+  "groupe": "G2",
+  "quoi": "Remplacer « la comptabilité d'un client non lié et, pour un client lié, celle d'un exercice « Tenue par mon cabinet » » par « la comptabilité d'un exercice « Tenue par mon cabinet » d'un client lié ».",
+  "source": "décision de l'éditeur (option A) ; A22",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Le cabinet tient dans le dossier la comptabilité d'un client non lié et, pour un clien"
+ },
+ {
+  "id": "pr27",
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": 27,
+  "groupe": "G2",
+  "quoi": "Ajouter, après « chaque classement proposé par PILIQI et validé par un rôle qui valide » : « ; ses lignes viennent du partage de la banque du client lié ou, sans lui, d'un relevé importé dans le dossier, seul import de relevé d'un dossier ».",
+  "source": "PO8 a ; A24",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "- « Recettes et dépenses » d'un dossier au régime de la déclaration contrôlée est un outil"
+ },
+ {
+  "id": "pr28",
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": 28,
+  "groupe": "G2",
+  "quoi": "Remplacer « propose, depuis chaque lettre de mission signée, » par « propose, pour un dossier lié seulement, depuis chaque lettre de mission signée des deux côtés dans PILIQI, » ; ajouter avant la marque finale « ; à la fin du lien : voir ci-dessous, « Fin du lien et honoraires » ». Rien d'autre ne change (texte de W29).",
+  "source": "B7 ; N3 ; E3 ; E1 (version stricte)",
+  "questions": [
+   "E1",
+   "E3"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "- Honoraires du cabinet (décision de Claude, option recommandée) : la page « Honoraires à "
+ },
+ {
+  "id": "pr30",
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": 30,
+  "groupe": "G2",
+  "quoi": "Remplacer « une facture impayée se relance comme toute facture de l'établissement, sans rien bloquer » par « une facture impayée se relance comme toute facture de l'établissement, même après la fin du lien, sans rien bloquer ».",
+  "source": "B8",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Un cabinet qui prélève ses honoraires le fait hors de PILIQI, par sa banque : PILIQI n"
+ },
+ {
+  "id": "pr31",
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": 31,
+  "groupe": "G2",
+  "quoi": "Ajouter, après « nées à la création de chaque exercice d'après ses régimes », « , jamais pour un dossier au lien terminé ».",
+  "source": "A25 ; N4",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "- Échéances d'un dossier (décision de Claude) : chaque dossier a ses échéances fiscales et"
+ },
+ {
+  "id": "pr33",
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": 33,
+  "groupe": "G2",
+  "quoi": "Remplacer « Passée sans dépôt, elle entre » par « Passée sans dépôt, hors celle d'un dossier au lien terminé, qui s'arrête, elle entre ».",
+  "source": "A26 ; C8 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Passée sans dépôt, elle entre dans l'« À faire » du chef de mission du dossier, et san"
+ },
+ {
+  "id": "pr-fin-1",
+  "fichier": ".claude/rules/production-comptable-du-cabinet.md",
+  "ligne": "fin",
+  "groupe": "G2",
+  "quoi": "Ligne nouvelle « Fin du lien et honoraires » : après la fin du lien, aucune facture, facture ou reçu d'acompte, provision ni ligne d'« Honoraires à facturer » ne naît pour le dossier (décision de l'éditeur) ; ses lignes « À facturer », « À préciser » ou « Mises de côté » passent « Close » ; pour chaque provision non imputée, le cabinet note une seule fois, dans son établissement, depuis la facture ou le reçu d'acompte, avec la date et l'auteur, la part qu'il rend et celle qu'il garde, dont la somme est le reste non imputé ; la part rendue se constate par un avoir d'acompte (voir « Prix et TVA des ventes », « Acomptes »), dont le crédit, comme tout crédit du client, s'impute sur ses factures encore dues ou se rembourse, le remboursement noté (voir « Paiements et avoirs, demandes répétées ») ; la part gardée, pour des honoraires d'avant la fin facturés hors de PILIQI, reste sur sa facture ou son reçu d'acompte, que la facture tenue hors de PILIQI déduit ; un crédit ne se garde jamais : il s'impute ou se rembourse ; tant qu'une répartition reste à noter ou un crédit à solder, l'« À faire » du propriétaire du cabinet dit « [Client] : [montant] de provision ou de crédit reste à régler depuis la fin du lien. » ; quand le lien prend fin par le départ ou la révocation du cabinet, sa société passe au même instant en lecture seule : rien ne se note, aucune entrée de l'« À faire » n'en naît, et ce qui reste se règle hors de PILIQI (voir `cabinets-suite.md`, « Départ d'un cabinet ») ; les factures déjà émises restent corrigeables par avoir, payables et relançables (décision de Claude, option recommandée pour le reste).",
+  "source": "K7 (corrigé) ; E1 (version stricte, présentée à l'éditeur) ; C6 a ; B11 ; B12 ; critique-du-releve § 2.3 ; DROIT-a ; critique du plan, défaut A2 (seule la part non due se rend)",
+  "questions": [
+   "E1"
+  ],
+  "lot": "2",
+  "marque": "aucune facture après la fin : décision de l'éditeur ; le reste : décision de Claude, option recommandée"
+ },
+ {
+  "id": "mi18",
+  "fichier": ".claude/rules/missions-du-cabinet.md",
+  "ligne": 18,
+  "groupe": "G2",
+  "quoi": "Remplacer la dernière phrase « pour un dossier non lié, la paie et la vie sociale sont des données du cabinet, avec les mêmes gestes, sans remise. » par « un dossier au lien terminé n'en lit plus rien. ».",
+  "source": "décision de l'éditeur (option A) ; A28",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "- Où vivent la paie et la vie sociale (décision de Claude, option recommandée) : les faits"
+ },
+ {
+  "id": "mi46",
+  "fichier": ".claude/rules/missions-du-cabinet.md",
+  "ligne": 46,
+  "groupe": "G2",
+  "quoi": "Garder « Foyer fiscal d'un dirigeant » et la marque ; remplacer « que le cabinet tient à part de ses dossiers par SIREN, avec sa propre équipe » par « rattaché au dossier d'un client lié du même dirigeant, que le propriétaire seul change pour un autre dossier lié, avec sa propre équipe, que le rattachement n'élargit pas, et qui suit le lien de ce dossier, en lecture seule à sa fin » ; garder « est une donnée du cabinet » et la phrase des lectures (« rien de la société ne s'y lit »).",
+  "source": "Q10 a (décisions de Claude) ; QW30-9 ; A29 ; N6 ; C16 a ; PO9 a ; critique du plan, défaut B11",
+  "questions": [
+   "QW30-9"
+  ],
+  "lot": "2",
+  "marque": "rattachement au dossier d'un client lié : décision de Claude, option recommandée, QW30-9 ; la marque existante reste",
+  "debut_de_la_ligne": "- Foyer fiscal d'un dirigeant (décision de Claude ; ce que tient son dossier : décision de"
+ },
+ {
+  "id": "ex29",
+  "fichier": ".claude/rules/echanges-cabinet-client.md",
+  "ligne": 29,
+  "groupe": "G2",
+  "quoi": "Remplacer « pièces que le cabinet lui avait jointes » par « pièces que le cabinet lui avait jointes et celles que ses comptes avaient jointes, copiées » ; la copie reste un document copié par PILIQI, qui ne compte pas dans la place (place-des-documents.md, point pd14).",
+  "source": "QW30-6 (suite de QW30-2) ; point de la fusion du lot 1",
+  "questions": [
+   "QW30-6"
+  ],
+  "lot": "2",
+  "marque": "pièces de la société : décision de Claude, option recommandée, QW30-6",
+  "debut_de_la_ligne": "  - À la fin du lien, une tâche de PILIQI, lancée dans la transaction de la fin, remet à l"
+ },
+ {
+  "id": "co52",
+  "fichier": ".claude/rules/conservation-et-effacements.md",
+  "ligne": 52,
+  "groupe": "G2",
+  "quoi": "Après « après la livraison de l'export complet d'une société ou d'un cabinet qui part », ajouter « (pour un cabinet, une fois tous ses liens finis et la copie de fin de lien remise à chaque client) ».",
+  "source": "K5 ; E4 ; B23 ; DROIT-d",
+  "questions": [
+   "E4"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "      - après la livraison de l'export complet d'une société ou d'un cabinet qui part, ses"
+ },
+ {
+  "id": "dp49",
+  "fichier": ".claude/rules/donnees-personnelles.md",
+  "ligne": 49,
+  "groupe": "G2",
+  "quoi": "Ajouter, après « la société résiliée lit « Résiliée · conservation légale » » : « , un cabinet parti par « Quitter PILIQI » de même ; son export complet porte la vigilance de chaque dossier, que le cabinet garde lui-même cinq ans (CMF, L. 561-12), et la confirmation de « Effacer maintenant » le lui dit » ; le reste ne change pas.",
+  "source": "K5 ; E4 ; DROIT-d",
+  "questions": [
+   "QW30-8",
+   "E4"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "- Départ (décision de Claude) : la société résiliée lit « Résiliée · conservation légale »"
+ },
+ {
+  "id": "dp-fin-1",
+  "fichier": ".claude/rules/donnees-personnelles.md",
+  "ligne": "fin",
+  "groupe": "G2",
+  "quoi": "Ligne nouvelle « Clients d'un cabinet » : PILIQI ne tient, pour un cabinet, de données que de ses clients liés et de leurs dossiers (décision de l'éditeur) ; avant l'acceptation, seuls le SIREN, l'adresse e-mail de l'invitation et les établissements choisis au répertoire Sirene, effacés comme le dit « Conservation et effacements » ; l'e-mail de l'invitation nomme le cabinet, responsable de ces données, avec ses coordonnées, dit à quoi sert l'adresse, combien de temps elle se garde et les droits de la personne, et renvoie, pour ce que PILIQI traite pour le cabinet, à la politique de confidentialité de PILIQI ; ce qu'un cabinet tient d'un client hors de PILIQI reste hors de PILIQI (RGPD, art. 5, § 1, c et e, et 14, § 1, a et c, § 2, a et c, et § 3, b) (décision de Claude, option recommandée).",
+  "source": "DROIT-e ; décision de l'éditeur (option A) ; critique du plan, défaut B13",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent"
+ },
+ {
+  "id": "pd14",
+  "fichier": ".claude/rules/place-des-documents.md",
+  "ligne": 14,
+  "groupe": "G2",
+  "quoi": "Ajouter, dans la liste « Ne comptent jamais », après « les fichiers prêts à télécharger (documents par période, exports, export complet du départ) », « ; la copie figée des échanges remise à la fin d'un lien, pièces jointes copiées comprises, celles de la société restant comptées par leur ligne d'envoi » ; le reste ne change pas.",
+  "source": "point de la fusion du lot 1 (copie de fin de lien non nommée) ; QW30-6",
+  "questions": [
+   "QW30-6"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "  - Ne comptent jamais dans la place de la société, même déposés par son cabinet lié ou so"
+ },
+ {
+  "id": "pd24",
+  "fichier": ".claude/rules/place-des-documents.md",
+  "ligne": 24,
+  "groupe": "G2",
+  "quoi": "Remplacer « une société suspendue ou résiliée, en lecture seule, ne dépose plus rien » par « une société suspendue ou résiliée, en lecture seule, ne dépose plus rien, ni par elle-même ni par son cabinet lié ou son expert-comptable déclaré ».",
+  "source": "point de la fusion du lot 1 (dépôt du cabinet chez un client suspendu) ; K1 (la suspension garde le lien en lecture)",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "- La place suit la société (décision de Claude, option recommandée) : les fichiers d'un ét"
+ },
+ {
+  "id": "ca75",
+  "fichier": ".claude/rules/catalogue.md",
+  "ligne": 75,
+  "groupe": "G2",
+  "quoi": "Ajouter à la fin : « , hors un établissement d'un cabinet d'expertise comptable, où une fiche ne naît que du dossier d'un client lié (voir « Cabinets d'expertise comptable ») ».",
+  "source": "C3 (option a)",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "  - Toute l'équipe qui en a le droit crée un client depuis la vente, dans une fenêtre, san",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "ca76",
+  "fichier": ".claude/rules/catalogue.md",
+  "ligne": 76,
+  "groupe": "G2",
+  "quoi": "Ajouter avant « ; un produit suivi en stock ne s'importe jamais » : « ; dans un établissement d'un cabinet d'expertise comptable, seuls les services s'importent, jamais les clients ».",
+  "source": "B13 ; C3 (option a)",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "  - Import (décision de Claude, option recommandée) : les clients et les services s'import",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "ca80",
+  "fichier": ".claude/rules/catalogue.md",
+  "ligne": 80,
+  "groupe": "G2",
+  "quoi": "Remplacer « le client s'y recrée ou s'y importe » par « le client s'y recrée ou s'y importe, et, dans un établissement d'un cabinet, se recrée depuis son dossier lié ».",
+  "source": "C3 ; D21 passé « à changer »",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "  - Une fiche de client ne se copie jamais d'un établissement à un autre : le client s'y r",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "pa48",
+  "fichier": ".claude/rules/paiements-et-avoirs.md",
+  "ligne": 48,
+  "groupe": "G2",
+  "quoi": "Remplacer « la provision sur honoraires se reçoit sur la version en vigueur, signée, de la lettre de mission du dossier » par « la provision sur honoraires se reçoit, pour un dossier lié seulement, sur la version en vigueur, signée, de sa lettre de mission » et ajouter avant la marque : « ; à la fin du lien, voir « Production comptable du cabinet », « Fin du lien et honoraires » ».",
+  "source": "B11 ; N3 ; E1 (version stricte)",
+  "questions": [
+   "E1"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - Un acompte ne se reçoit que sur un devis émis ou accepté, ni refusé, ni expiré, ni r",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "dv109",
+  "fichier": ".claude/rules/documents-de-vente.md",
+  "ligne": 109,
+  "groupe": "G2",
+  "quoi": "Remplacer « l'acompte est la provision sur honoraires : il désigne la version signée de la lettre de mission du dossier » par « l'acompte est la provision sur honoraires, reçue pour un dossier lié seulement : il désigne la version signée de la lettre de mission du dossier » ; ajouter avant la marque : « ; à la fin du lien, celle qui n'est pas imputée se répartit entre une part rendue et une part gardée (voir « Production comptable du cabinet », « Fin du lien et honoraires ») ».",
+  "source": "B12 ; N3 ; E1 (version stricte) ; critique du plan, défaut A2",
+  "questions": [
+   "E1"
+  ],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "    - Tout acompte reçu avant la facture s'enregistre, dans la caisse sécurisée de l'établ"
+ },
+ {
+  "id": "dr23",
+  "fichier": ".claude/rules/demandes-repetees.md",
+  "ligne": 23,
+  "groupe": "G2",
+  "quoi": "Retirer « la création d'un dossier d'un cabinet, » de la liste des gestes (la liste commence alors à « la composition de son équipe ») ; ajouter à la liste « sont protégés par leur unicité ou leur état » : « la naissance d'un dossier (unicité (cabinet, SIREN), dans la transaction du lien) » ; ajouter aux gestes « « Quitter PILIQI » et son annulation, la note de la répartition d'une provision non imputée à la fin du lien, l'avoir d'acompte de la part rendue portant le jeton de son émission ».",
+  "source": "A43 ; N1 ; K5 ; critique du plan, défaut A2",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle (la ligne garde « (décision de Claude) ») ; départ et répartition d'une provision : décision de Claude, option recommandée",
+  "debut_de_la_ligne": "  - Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent ",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "dr26",
+  "fichier": ".claude/rules/demandes-repetees.md",
+  "ligne": 26,
+  "groupe": "G2",
+  "quoi": "Remplacer « et le dépôt d'une lettre signée hors de PILIQI » par « et le dépôt d'une ancienne lettre de mission papier comme pièce du dossier ».",
+  "source": "A44 ; E3",
+  "questions": [
+   "E3"
+  ],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent ",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "dr27",
+  "fichier": ".claude/rules/demandes-repetees.md",
+  "ligne": 27,
+  "groupe": "G2",
+  "quoi": "Ajouter après « la création d'un dossier de foyer fiscal » : « depuis le dossier d'un client lié et le changement de son dossier de rattachement ».",
+  "source": "A45 ; C16 a",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Portent aussi chacun leur jeton unique, lié au contenu de la demande, et s'inscrivent ",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "em86",
+  "fichier": ".claude/rules/emails-audit-fichiers.md",
+  "ligne": 86,
+  "groupe": "G2",
+  "quoi": "Remplacer « la lettre de mission signée hors de PILIQI » par « l'ancienne lettre de mission papier déposée comme pièce du dossier ».",
+  "source": "A46 ; E3",
+  "questions": [
+   "E3"
+  ],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Sont aussi des fichiers reçus, contrôlés de même, le compte rendu du partenaire EDI d'",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "fe28",
+  "fichier": ".claude/rules/facture-electronique.md",
+  "ligne": 28,
+  "groupe": "G2",
+  "quoi": "Ligne « à retirer » remplacée sur place par la règle qui en reste : « Le cabinet ne reçoit, pour ses clients, aucune facture d'une autre plateforme agréée : il ne lit, dans un dossier, que les pièces que le lien lui ouvre (voir « Cabinets d'expertise comptable »). » Marge de facture-electronique.md : 3874 caractères ; ensemble, ses points (fe28) ne l'allongent pas de plus de 1000 caractères.",
+  "source": "A40 ; décision de l'éditeur (option A)",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle hors « (décision de l'éditeur) » si la ligne n'en a pas",
+  "debut_de_la_ligne": "  - Le cabinet peut recevoir, pour ses dossiers non liés, les factures d'une ou de plusieu",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "dt32",
+  "fichier": ".claude/rules/declaration-de-tva.md",
+  "ligne": 32,
+  "groupe": "G2",
+  "quoi": "Remplacer « ; la CA3 d'un dossier non lié se prépare dans la comptabilité du dossier et se valide comme toute CA3, puis se dépose hors de PILIQI par la voie du cabinet, jamais par le partenaire EDI de PILIQI faute d'accord du client dans PILIQI, et le cabinet en note le dépôt et l'accusé » par « ; aucune CA3 ne se prépare pour un dossier au lien terminé ».",
+  "source": "A41 ; N4",
+  "questions": [],
+  "lot": "2",
+  "marque": "la marque existante reste",
+  "debut_de_la_ligne": "      - Le cabinet ne prépare pas la CA3 d'un client lié dont il ne voit pas la TVA de la ",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "me21",
+  "fichier": ".claude/rules/methodes-du-cabinet.md",
+  "ligne": 21,
+  "groupe": "G2",
+  "quoi": "Remplacer « (client non lié, ou exercice « Tenue par mon cabinet ») » par « (exercice « Tenue par mon cabinet ») ».",
+  "source": "A42",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Les modèles d'écritures et les règles d'affectation ne valent que dans la comptabilité"
+ },
+ {
+  "id": "td50",
+  "fichier": ".claude/rules/tableau-de-bord.md",
+  "ligne": 50,
+  "groupe": "G2",
+  "quoi": "Ajouter, avant « ; dans l'espace de la société » : « ; aucune de ces entrées ne naît d'un dossier au lien terminé, dont le propriétaire du cabinet ne lit que la fin de la relation à noter (voir « Équipe et dossiers du cabinet ») et la provision ou le crédit à régler (voir « Production comptable du cabinet ») ».",
+  "source": "A52 ; N4 ; C6 ; C7 ; critique du plan, défaut A2",
+  "questions": [],
+  "lot": "2",
+  "marque": "décision de Claude, option recommandée, sur la seule partie nouvelle ; les marques existantes de la ligne restent",
+  "debut_de_la_ligne": "  - Production du cabinet, dans l'« À faire » (décision de Claude) : au tableau de bord du",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "ek100",
+  "fichier": ".claude/rules/ecrans.md",
+  "ligne": 100,
+  "groupe": "G2",
+  "quoi": "Remplacer « (nouveau dossier ou client, comptes des membres, » par « (invitations et demandes, avec « Inviter un client », comptes des membres, » ; garder « abonnement » (page du propriétaire). Marge de ecrans.md : 4364 caractères ; ensemble, ses points (ek100) ne l'allongent pas de plus de 1000 caractères.",
+  "source": "A48 ; N2",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque nouvelle",
+  "debut_de_la_ligne": "  - Dans l'espace du cabinet, le menu est le même pour chaque membre, sans les pages de ge",
+  "fichier_non_nomme": true
+ },
+ {
+  "id": "np-fin-1",
+  "fichier": ".claude/rules/nouveau-piliqi.md",
+  "ligne": "fin",
+  "groupe": "G2",
+  "quoi": "Ligne nouvelle : « Écrans du cabinet seulement avec ses clients liés en attente d'image : la fenêtre « Inviter un client » et la liste des invitations, la fenêtre d'acceptation d'une demande avec l'établissement de facturation, le texte d'information de la page de l'invitation, le refus de la garde « client lié », le dossier au lien terminé (bandeau, gestes refusés), l'« À faire » à deux choix de la fin de la relation et celui de la provision ou du crédit à régler, la fenêtre de la répartition d'une provision non imputée, le dépôt d'une ancienne lettre papier, le changement du dossier de rattachement d'un foyer fiscal, « Quitter PILIQI » avec sa liste de ce qui reste à régler et son e-mail aux clients : aucun ne se code avant son image acceptée par l'éditeur. » (fichier non nommé dans la tâche : rangé dans G2).",
+  "source": "C21 ; N2 ; N10 ; protocole n° 8",
+  "questions": [],
+  "lot": "2",
+  "marque": "aucune marque (règle d'organisation)",
+  "fichier_non_nomme": true
+ }
+]

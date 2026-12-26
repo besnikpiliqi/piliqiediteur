@@ -1,0 +1,2370 @@
+[
+ {
+  "g": "W26b",
+  "nn": "2",
+  "page": "X1-inscription-close",
+  "zone": "contenu",
+  "libelle": "Télécharger mes données",
+  "attendu": "2:X1-inscription-close-telecharger-mes-donnees",
+  "source": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-2-74",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "X1-inscription-close-telecharger-mes-donnees.html",
+   "essai": "lien",
+   "cls": "bouton bouton--principal bouton--large"
+  },
+  "hash1": "#p-2-75",
+  "arrivee": "2:X1-inscription-close-telecharger-mes-donnees",
+  "cible": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "2",
+  "page": "X1-inscription-close-telecharger-mes-donnees",
+  "zone": "fenetre",
+  "libelle": "Fermer",
+  "attendu": "depart",
+  "source": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-2-75",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "X1-inscription-close.html",
+   "essai": "lien",
+   "cls": "bouton-fermer essai-b"
+  },
+  "hash1": "#p-2-74",
+  "arrivee": "2:X1-inscription-close",
+  "cible": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "2",
+  "page": "X1-inscription-close-telecharger-mes-donnees",
+  "zone": "fenetre",
+  "libelle": "Annuler",
+  "attendu": "depart",
+  "source": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-2-75",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "X1-inscription-close.html",
+   "essai": "lien",
+   "cls": "bouton bouton--secondaire"
+  },
+  "hash1": "#p-2-74",
+  "arrivee": "2:X1-inscription-close",
+  "cible": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "2",
+  "page": "X1-inscription-close-telecharger-mes-donnees",
+  "zone": "fenetre",
+  "libelle": "Télécharger",
+  "attendu": "affichage",
+  "source": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-2-75",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "#sans-effet",
+   "essai": "affichage",
+   "cls": "bouton bouton--principal"
+  },
+  "hash1": "#p-2-75",
+  "arrivee": "2:X1-inscription-close-telecharger-mes-donnees",
+  "cible": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "2",
+  "page": "X1-inscription-close-telecharger-mes-donnees",
+  "zone": "fenetre",
+  "libelle": "Afficher le mot de passe",
+  "attendu": "affichage",
+  "source": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-2-75",
+  "element": {
+   "n": 1,
+   "tag": "BUTTON",
+   "href": "",
+   "essai": "affichage",
+   "cls": "champ__oeil"
+  },
+  "hash1": "#p-2-75",
+  "arrivee": "2:X1-inscription-close-telecharger-mes-donnees",
+  "cible": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "17",
+  "page": "N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+  "zone": "fenetre",
+  "libelle": "Enregistrer le dépôt",
+  "attendu": "17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "TVA",
+   "h1": "Impôts et taxes",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-17-200",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html",
+   "essai": "lien",
+   "cls": "bouton bouton--principal"
+  },
+  "hash1": "#p-17-201",
+  "arrivee": "17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Impôts et taxes",
+   "h1": "Impôts et taxes",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "17",
+  "page": "N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+  "zone": "contenu",
+  "libelle": "Noter un dépôt",
+  "attendu": "17:N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Impôts et taxes",
+   "h1": "Impôts et taxes",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-17-201",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+   "essai": "lien",
+   "cls": "b p s essai-b"
+  },
+  "hash1": "#p-17-200",
+  "arrivee": "17:N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "TVA",
+   "h1": "Impôts et taxes",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "17",
+  "page": "F17.12-R14.2-charges-collaboratrice",
+  "zone": "contenu",
+  "libelle": "Valider",
+  "contexte": "Fret Express",
+  "attendu": "17:N17.12-charge-validee-collaboratrice",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Charges",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-17-103",
+  "element": {
+   "n": 2,
+   "tag": "A",
+   "href": "N17.12-charge-validee-collaboratrice.html",
+   "essai": "lien",
+   "cls": "fi-btn success sm essai-b"
+  },
+  "hash1": "#p-17-120",
+  "arrivee": "17:N17.12-charge-validee-collaboratrice",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Charges",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "17",
+  "page": "N17.12-charge-validee-collaboratrice",
+  "zone": "contenu",
+  "libelle": "Corriger",
+  "contexte": "Fret Express",
+  "attendu": "14:R14.2-fenetre-corriger-une-charge",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Charges",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-17-120",
+  "element": {
+   "n": 7,
+   "tag": "A",
+   "href": "../14/R14.2-fenetre-corriger-une-charge.html",
+   "essai": "lien-partie",
+   "cls": "fi-btn gray sm essai-b"
+  },
+  "hash1": "#p-14-42",
+  "arrivee": "14:R14.2-fenetre-corriger-une-charge",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Charges",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "14",
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "zone": "contenu",
+  "libelle": "TK-NTE-2027-008041",
+  "attendu": "14:R14.1-fenetre-encaissements-carte-troc-nantes",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-30",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "R14.1-fenetre-encaissements-carte-troc-nantes.html",
+   "essai": "lien",
+   "cls": "cpt-num essai-b"
+  },
+  "hash1": "#p-14-32",
+  "arrivee": "14:R14.1-fenetre-encaissements-carte-troc-nantes",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "14",
+  "page": "R14.1-fenetre-encaissements-carte-troc-nantes",
+  "zone": "fenetre",
+  "libelle": "Fermer",
+  "attendu": "depart",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-14-32",
+  "element": {
+   "n": 2,
+   "tag": "A",
+   "href": "R14.1-fenetre-poser-une-question-apres.html",
+   "essai": "lien",
+   "cls": "bouton-fermer essai-b"
+  },
+  "hash1": "#p-14-30",
+  "arrivee": "14:R14.1-fenetre-poser-une-question-apres",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "14",
+  "page": "R14.1-fenetre-encaissements-carte-troc-nantes",
+  "zone": "fenetre",
+  "libelle": "Remettre à traiter",
+  "attendu": "affichage",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-14-32",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "#sans-effet",
+   "essai": "affichage",
+   "cls": "bouton bouton--secondaire"
+  },
+  "hash1": "#p-14-32",
+  "arrivee": "14:R14.1-fenetre-encaissements-carte-troc-nantes",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "14",
+  "page": "R14.1-fenetre-encaissements-carte-troc-nantes",
+  "zone": "fenetre",
+  "libelle": "Poser une question",
+  "attendu": "14:R14.1-fenetre-poser-une-question",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-14-32",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "R14.1-fenetre-poser-une-question.html",
+   "essai": "lien",
+   "cls": "bouton bouton--secondaire"
+  },
+  "hash1": "#p-14-28",
+  "arrivee": "14:R14.1-fenetre-poser-une-question",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "14",
+  "page": "R14.1-fenetre-poser-une-question-apres",
+  "zone": "contenu",
+  "libelle": "DV-NTE-2027-0031",
+  "attendu": "14:R14.1-fenetre-reglement-du-deposant",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-30",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "R14.1-fenetre-reglement-du-deposant.html",
+   "essai": "lien",
+   "cls": "cpt-num essai-b"
+  },
+  "hash1": "#p-14-31",
+  "arrivee": "14:R14.1-fenetre-reglement-du-deposant",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "14",
+  "page": "R14.1-fenetre-reglement-du-deposant",
+  "zone": "fenetre",
+  "libelle": "Fermer",
+  "attendu": "depart",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-14-31",
+  "element": {
+   "n": 2,
+   "tag": "A",
+   "href": "R14.1-fenetre-poser-une-question-apres.html",
+   "essai": "lien",
+   "cls": "bouton-fermer essai-b"
+  },
+  "hash1": "#p-14-30",
+  "arrivee": "14:R14.1-fenetre-poser-une-question-apres",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "14",
+  "page": "R14.1-fenetre-reglement-du-deposant",
+  "zone": "fenetre",
+  "libelle": "Marquer traitée",
+  "attendu": "affichage",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-14-31",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "#sans-effet",
+   "essai": "affichage",
+   "cls": "bouton bouton--principal"
+  },
+  "hash1": "#p-14-31",
+  "arrivee": "14:R14.1-fenetre-reglement-du-deposant",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26b",
+  "nn": "14",
+  "page": "R14.1-fenetre-reglement-du-deposant",
+  "zone": "fenetre",
+  "libelle": "Poser une question",
+  "attendu": "14:R14.1-fenetre-poser-une-question",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "hash0": "#p-14-31",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "R14.1-fenetre-poser-une-question.html",
+   "essai": "lien",
+   "cls": "bouton bouton--secondaire"
+  },
+  "hash1": "#p-14-28",
+  "arrivee": "14:R14.1-fenetre-poser-une-question",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "C1",
+  "nn": "2",
+  "page": "X1-inscription-close-menu-du-compte",
+  "zone": "contenu",
+  "libelle": "Télécharger mes données",
+  "attendu": "2:X1-inscription-close-telecharger-mes-donnees",
+  "source": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-2-76",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "X1-inscription-close-telecharger-mes-donnees.html",
+   "essai": "lien",
+   "cls": "bouton bouton--principal bouton--large"
+  },
+  "hash1": "#p-2-75",
+  "arrivee": "2:X1-inscription-close-telecharger-mes-donnees",
+  "cible": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 2,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "C1",
+  "nn": "2",
+  "page": "X1-inscription-close-menu-du-compte",
+  "zone": "contenu",
+  "libelle": "Votre profil",
+  "attendu": "2:P3-profil-inscription-close",
+  "source": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-2-76",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "P3-profil-inscription-close.html",
+   "essai": "lien-exemple",
+   "cls": "bouton bouton--secondaire bouton--large essai-exemple"
+  },
+  "hash1": "#p-2-100",
+  "arrivee": "2:P3-profil-inscription-close",
+  "cible": {
+   "who": "C. FerrandPropriétaire · SAS Maison Ferrand",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Votre profil",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : autre compte : C. FerrandPropriétaire · SAS Maison Ferrand"
+ },
+ {
+  "g": "C1",
+  "nn": "2",
+  "page": "X1-inscription-close-menu-du-compte",
+  "zone": "contenu",
+  "libelle": "Déconnexion",
+  "attendu": "2:C1-connexion",
+  "source": {
+   "who": "J. LambertInscription close · SARL Garage Lambert",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Inscription close le 05/12/2027",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-2-76",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "C1-connexion.html",
+   "essai": "lien",
+   "cls": "bouton bouton--secondaire bouton--large"
+  },
+  "hash1": "#p-2-44",
+  "arrivee": "2:C1-connexion",
+  "cible": {
+   "who": "",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Se connecter",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "03",
+  "page": "E3.4-veille-du-cabinet-versions",
+  "zone": "menu",
+  "libelle": "0641 Mobile Express",
+  "regle": "synthese",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Veille et mises à jour",
+   "h1": "Veille et mises à jour",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-03-67",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-proprietaire-juridique-0641-claire-d.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-18-44",
+  "arrivee": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « Juridique » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "03",
+  "page": "E3.4-veille-du-cabinet-versions",
+  "zone": "menu",
+  "libelle": "0702 Maison Ferrand",
+  "regle": "synthese",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Veille et mises à jour",
+   "h1": "Veille et mises à jour",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-03-67",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+   "essai": "lien",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-03-87",
+  "arrivee": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "0702",
+   "fil": "",
+   "side": "0702 Maison Ferrand",
+   "h1": "SAS Maison Ferrand",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « aucun » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "03",
+  "page": "E3.4-veille-du-cabinet-versions",
+  "zone": "menu",
+  "libelle": "0633 Lebrun Mobile",
+  "regle": "synthese",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Veille et mises à jour",
+   "h1": "Veille et mises à jour",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-03-67",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.1-cloture-etape-5-revision-sans-objet.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-17-143",
+  "arrivee": "17:N17.1-cloture-etape-5-revision-sans-objet",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Contrôles",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "Clôture de l’exercice 2027",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « Contrôles » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "03",
+  "page": "E3.4-veille-du-cabinet-versions",
+  "zone": "menu",
+  "libelle": "0731 Café Rivoli",
+  "regle": "synthese",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Veille et mises à jour",
+   "h1": "Veille et mises à jour",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-03-67",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-lien-termine.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-18-26",
+  "arrivee": "18:R18.1-onglets-lien-termine",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0731",
+   "fil": "Dossiers › Dossier 0731",
+   "side": "0731 Café Rivoli",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « Juridique » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "25",
+  "page": "R25.1-journal-du-cabinet-actes-de-l-editeur",
+  "zone": "menu",
+  "libelle": "0641 Mobile Express",
+  "regle": "synthese",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Journal d’audit",
+   "h1": "Journal d’audit",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-25-19",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-proprietaire-juridique-0641-claire-d.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-18-44",
+  "arrivee": "18:R18.1-onglets-proprietaire-juridique-0641-claire-d",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « Juridique » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "25",
+  "page": "R25.1-journal-du-cabinet-actes-de-l-editeur",
+  "zone": "menu",
+  "libelle": "0512 Hôtel des Tilleuls",
+  "regle": "synthese",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Journal d’audit",
+   "h1": "Journal d’audit",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-25-19",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.3-juridique-distribution.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-18-55",
+  "arrivee": "18:R18.3-juridique-distribution",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0512",
+   "fil": "Dossiers › Dossier 0512",
+   "side": "0512 Hôtel des Tilleuls",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « Juridique » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "16",
+  "page": "R16.1-synthese-tenue-dans-piliqi",
+  "zone": "menu",
+  "libelle": "0641 Mobile Express",
+  "regle": "synthese",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-3",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "N16.1-dossier-mobile-express-vu-ib-ines-b.html",
+   "essai": "lien",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-16-7",
+  "arrivee": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "16",
+  "page": "R16.1-synthese-tenue-dans-piliqi",
+  "zone": "menu",
+  "libelle": "0702 Maison Ferrand",
+  "regle": "synthese",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-3",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "N16.1-dossier-maison-ferrand-vu-ib-ines-b.html",
+   "essai": "lien",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-16-6",
+  "arrivee": "16:N16.1-dossier-maison-ferrand-vu-ib-ines-b",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0702",
+   "fil": "Dossiers › Dossier 0702",
+   "side": "0702 Maison Ferrand",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "16",
+  "page": "R16.1-synthese-tenue-dans-piliqi",
+  "zone": "menu",
+  "libelle": "0633 Lebrun Mobile",
+  "regle": "synthese",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-3",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "F16.17-banque-etat-de-rapprochement.html",
+   "essai": "lien",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-16-84",
+  "arrivee": "16:F16.17-banque-etat-de-rapprochement",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Banque",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « Banque » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "16",
+  "page": "R16.1-synthese-tenue-dans-piliqi",
+  "zone": "menu",
+  "libelle": "0731 Café Rivoli",
+  "regle": "synthese",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-3",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html",
+   "essai": "lien",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-16-4",
+  "arrivee": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0731",
+   "fil": "Dossiers › Dossier 0731",
+   "side": "0731 Café Rivoli",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "13",
+  "page": "R13.2-accueil-chef-de-mission",
+  "zone": "menu",
+  "libelle": "0641 Mobile Express",
+  "regle": "synthese",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Accueil",
+   "h1": "Accueil",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-13-18",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../14/R14.2-fenetre-ajouter-une-charge-signataire-apres.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-14-49",
+  "arrivee": "14:R14.2-fenetre-ajouter-une-charge-signataire-apres",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Charges",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « Charges » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "13",
+  "page": "R13.2-accueil-chef-de-mission",
+  "zone": "menu",
+  "libelle": "0702 Maison Ferrand",
+  "regle": "synthese",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Accueil",
+   "h1": "Accueil",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-13-18",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "N13.2-dossier-sans-signataire-membre.html",
+   "essai": "lien",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-13-90",
+  "arrivee": "13:N13.2-dossier-sans-signataire-membre",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "",
+   "dossier": "0702",
+   "fil": "",
+   "side": "0702 Maison Ferrand",
+   "h1": "SAS Maison Ferrand",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « aucun » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "13",
+  "page": "R13.2-accueil-chef-de-mission",
+  "zone": "menu",
+  "libelle": "0633 Lebrun Mobile",
+  "regle": "synthese",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Accueil",
+   "h1": "Accueil",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-13-18",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "N13.4-comptabilite-tenue-dans-piliqi.html",
+   "essai": "lien",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-13-104",
+  "arrivee": "13:N13.4-comptabilite-tenue-dans-piliqi",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Comptabilité",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « Comptabilité » au lieu de « Synthèse »"
+ },
+ {
+  "g": "menu-dossier",
+  "nn": "13",
+  "page": "R13.2-accueil-chef-de-mission",
+  "zone": "menu",
+  "libelle": "0427 Atelier Morel",
+  "regle": "synthese",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Accueil",
+   "h1": "Accueil",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-13-18",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/R17.1-tva-a-preparer.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b"
+  },
+  "hash1": "#p-17-0",
+  "arrivee": "17:R17.1-tva-a-preparer",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : onglet actif « TVA » au lieu de « Synthèse »"
+ },
+ {
+  "g": "impots",
+  "nn": "14",
+  "page": "E14.1-charges-expert-comptable",
+  "zone": "menu",
+  "libelle": "Impôts et taxes",
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Charges",
+   "h1": "Charges",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-60",
+  "element": {
+   "n": 0
+  },
+  "resultat": "BOUTON INTROUVABLE"
+ },
+ {
+  "g": "impots",
+  "nn": "14",
+  "page": "N14.3-bonjour-expert-comptable",
+  "zone": "menu",
+  "libelle": "Impôts et taxes",
+  "attendu": "17:N17.10-impots-et-taxes-expert-comptable-declare",
+  "source": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Bonjour",
+   "h1": "Bonjour Jean",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-87",
+  "element": {
+   "n": 0
+  },
+  "resultat": "BOUTON INTROUVABLE"
+ },
+ {
+  "g": "impots",
+  "nn": "2",
+  "page": "P10-profil-expert-comptable",
+  "zone": "menu",
+  "libelle": "Impôts et taxes",
+  "regle": "meme-compte",
+  "source": {
+   "who": "S. MarchettiExpert-comptable · SAS Maison Ferrand",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "",
+   "h1": "Votre profil",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-2-85",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b essai-exemple"
+  },
+  "hash1": "#p-17-201",
+  "arrivee": "17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Impôts et taxes",
+   "h1": "Impôts et taxes",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : autre compte : Jean P.Expert-comptable · Cabinet Voisin"
+ },
+ {
+  "g": "impots",
+  "nn": "11",
+  "page": "C11.1-fec-de-l-expert-comptable-declare",
+  "zone": "menu",
+  "libelle": "Impôts et taxes",
+  "regle": "meme-compte",
+  "source": {
+   "who": "C. MartinExpert-comptable déclaré · SAS Mobile Express",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Comptabilité",
+   "h1": "Fichier des écritures",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-11-42",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.10-impots-et-taxes-depot-note-expert-comptable-declare.html",
+   "essai": "lien-partie",
+   "cls": "ni essai-b essai-exemple"
+  },
+  "hash1": "#p-17-201",
+  "arrivee": "17:N17.10-impots-et-taxes-depot-note-expert-comptable-declare",
+  "cible": {
+   "who": "Jean P.Expert-comptable · Cabinet Voisin",
+   "onglet": "",
+   "dossier": "",
+   "fil": "",
+   "side": "Impôts et taxes",
+   "h1": "Impôts et taxes",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : autre compte : Jean P.Expert-comptable · Cabinet Voisin"
+ },
+ {
+  "g": "M2",
+  "nn": "13",
+  "page": "N13.4-comptabilite-sans-signataire",
+  "zone": "contenu",
+  "libelle": "Charges",
+  "attendu": "14:R14.2-charges-sans-signataire",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Écritures",
+   "dossier": "0702",
+   "fil": "Dossiers › Dossier 0702",
+   "side": "0702 Maison Ferrand",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-13-103",
+  "element": {
+   "n": 2,
+   "tag": "A",
+   "href": "../14/R14.2-charges-sans-report-du-credit.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-14-47",
+  "arrivee": "14:R14.2-charges-sans-report-du-credit",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Charges",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 14:R14.2-charges-sans-report-du-credit au lieu de 14:R14.2-charges-sans-signataire"
+ },
+ {
+  "g": "M2",
+  "nn": "03",
+  "page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+  "zone": "contenu",
+  "libelle": "Échanges",
+  "attendu": "15:R15.1-echanges-proprietaire-en-lecture",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "",
+   "dossier": "0702",
+   "fil": "",
+   "side": "0702 Maison Ferrand",
+   "h1": "SAS Maison Ferrand",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-03-87",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../15/R15.1-echanges-cabinet-non-verifie.html",
+   "essai": "lien-partie",
+   "cls": "tab essai-b"
+  },
+  "hash1": "#p-15-1",
+  "arrivee": "15:R15.1-echanges-cabinet-non-verifie",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Échanges",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 15:R15.1-echanges-cabinet-non-verifie au lieu de 15:R15.1-echanges-proprietaire-en-lecture"
+ },
+ {
+  "g": "M2",
+  "nn": "14",
+  "page": "R14.1-journal-clotures",
+  "zone": "contenu",
+  "libelle": "Mission",
+  "attendu": "17:R17.4-mission-lettre-non-signee",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-10",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-17-180",
+  "arrivee": "17:N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Mission",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "Lettre de mission 2028",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 17:N17.16-fenetre-preparer-la-lettre-de-mission-apres au lieu de 17:R17.4-mission-lettre-non-signee"
+ },
+ {
+  "g": "M2",
+  "nn": "14",
+  "page": "N14.4-lien-sans-tous-les-etablissements",
+  "zone": "contenu",
+  "libelle": "Écritures",
+  "attendu": "16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-89",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../13/N13.4-comptabilite-sans-signataire.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-13-103",
+  "arrivee": "13:N13.4-comptabilite-sans-signataire",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Écritures",
+   "dossier": "0702",
+   "fil": "Dossiers › Dossier 0702",
+   "side": "0702 Maison Ferrand",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 13:N13.4-comptabilite-sans-signataire au lieu de 16:Q16.1-tenue-hors-de-piliqi-d-un-client-lie"
+ },
+ {
+  "g": "M2",
+  "nn": "23",
+  "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+  "zone": "contenu",
+  "libelle": "Contrôles",
+  "attendu": "17:R17.2-controles-collaboratrice-comptable",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Banque",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-23-39",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/N17.13-fenetre-viser-la-feuille-apres.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-17-48",
+  "arrivee": "17:N17.13-fenetre-viser-la-feuille-apres",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Contrôles",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "Feuille maîtresse · Trésorerie",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 17:N17.13-fenetre-viser-la-feuille-apres au lieu de 17:R17.2-controles-collaboratrice-comptable"
+ },
+ {
+  "g": "M2",
+  "nn": "16",
+  "page": "R16.5-ecritures-copie-au-rattachement",
+  "zone": "contenu",
+  "libelle": "Ventes et achats",
+  "attendu": "14:R14.1-case-close",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Écritures",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-54",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../14/R14.1-cabinet-non-verifie.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-14-1",
+  "arrivee": "14:R14.1-cabinet-non-verifie",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0702",
+   "fil": "Dossiers › Dossier 0702",
+   "side": "0702 Maison Ferrand",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 14:R14.1-cabinet-non-verifie au lieu de 14:R14.1-case-close"
+ },
+ {
+  "g": "M4",
+  "nn": "13",
+  "page": "N13.4-comptabilite-sans-signataire",
+  "zone": "contenu",
+  "libelle": "TVA",
+  "attendu": "17:R17.1-tva-sans-signataire",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Écritures",
+   "dossier": "0702",
+   "fil": "Dossiers › Dossier 0702",
+   "side": "0702 Maison Ferrand",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-13-103",
+  "element": {
+   "n": 2,
+   "tag": "A",
+   "href": "../17/R17.1-tva-a-preparer.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-17-0",
+  "arrivee": "17:R17.1-tva-a-preparer",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 17:R17.1-tva-a-preparer au lieu de 17:R17.1-tva-sans-signataire"
+ },
+ {
+  "g": "M4",
+  "nn": "14",
+  "page": "R14.1-societe-suspendue",
+  "zone": "contenu",
+  "libelle": "TVA",
+  "attendu": "17:R17.1-tva-societe-suspendue",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Ventes et achats",
+   "dossier": "0702",
+   "fil": "Dossiers › Dossier 0702",
+   "side": "0702 Maison Ferrand",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-14-24",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/R17.1-tva-a-preparer.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-17-0",
+  "arrivee": "17:R17.1-tva-a-preparer",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 17:R17.1-tva-a-preparer au lieu de 17:R17.1-tva-societe-suspendue"
+ },
+ {
+  "g": "M4",
+  "nn": "16",
+  "page": "R16.1-synthese-sans-signataire",
+  "zone": "contenu",
+  "libelle": "TVA",
+  "attendu": "17:R17.1-tva-sans-signataire",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0702",
+   "fil": "Dossiers › Dossier 0702",
+   "side": "0702 Maison Ferrand",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-13",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/R17.1-tva-a-preparer.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-17-0",
+  "arrivee": "17:R17.1-tva-a-preparer",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 17:R17.1-tva-a-preparer au lieu de 17:R17.1-tva-sans-signataire"
+ },
+ {
+  "g": "M4",
+  "nn": "16",
+  "page": "R16.3-pieces-sans-signataire",
+  "zone": "contenu",
+  "libelle": "TVA",
+  "attendu": "17:R17.1-tva-sans-signataire",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Pièces",
+   "dossier": "0702",
+   "fil": "Dossiers › Dossier 0702",
+   "side": "0702 Maison Ferrand",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-23",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../17/R17.1-tva-a-preparer.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-17-0",
+  "arrivee": "17:R17.1-tva-a-preparer",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : cible 17:R17.1-tva-a-preparer au lieu de 17:R17.1-tva-sans-signataire"
+ },
+ {
+  "g": "W26a",
+  "nn": "16",
+  "page": "R16.1-synthese-tenue-dans-piliqi",
+  "zone": "contenu",
+  "libelle": "Paie et DSN",
+  "regle": "onglet",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-3",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-role-sans-acces-paie-0655-ines-b.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-91",
+  "arrivee": "18:R18.1-onglets-role-sans-acces-paie-0655-ines-b",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Paie et DSN",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "16",
+  "page": "R16.1-synthese-tenue-dans-piliqi",
+  "zone": "contenu",
+  "libelle": "Juridique",
+  "regle": "onglet",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-3",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-role-sans-acces-juridique-0655-ines-b.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-90",
+  "arrivee": "18:R18.1-onglets-role-sans-acces-juridique-0655-ines-b",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "16",
+  "page": "R16.1-synthese-tenue-dans-piliqi",
+  "zone": "contenu",
+  "libelle": "Conseil et IS",
+  "regle": "onglet",
+  "source": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0655",
+   "fil": "Dossiers › Dossier 0655",
+   "side": "0655 Troc Multimédia",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-3",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-6",
+  "arrivee": "18:R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice",
+  "cible": {
+   "who": "Inès B.Membre du cabinet",
+   "onglet": "Conseil et IS",
+   "dossier": "0512",
+   "fil": "Dossiers › Dossier 0512",
+   "side": "0512 Hôtel des Tilleuls",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : dossier 0512 au lieu de 0655"
+ },
+ {
+  "g": "W26a",
+  "nn": "17",
+  "page": "R17.1-tva-a-preparer",
+  "zone": "contenu",
+  "libelle": "Paie et DSN",
+  "regle": "onglet",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-17-0",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-role-sans-acces-paie-0427-paul-r.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-3",
+  "arrivee": "18:R18.1-onglets-role-sans-acces-paie-0427-paul-r",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Paie et DSN",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "17",
+  "page": "R17.1-tva-a-preparer",
+  "zone": "contenu",
+  "libelle": "Juridique",
+  "regle": "onglet",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-17-0",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-role-sans-acces-juridique-0427-paul-r.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-2",
+  "arrivee": "18:R18.1-onglets-role-sans-acces-juridique-0427-paul-r",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "17",
+  "page": "R17.1-tva-a-preparer",
+  "zone": "contenu",
+  "libelle": "Conseil et IS",
+  "regle": "onglet",
+  "source": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "TVA",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-17-0",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "N17.2-liasse-preparee.html",
+   "essai": "lien",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-17-155",
+  "arrivee": "17:N17.2-liasse-preparee",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Conseil et IS",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "Liasse fiscale 2027",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "16",
+  "page": "R16.1-synthese-lien-termine",
+  "zone": "contenu",
+  "libelle": "Juridique",
+  "regle": "onglet",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0731",
+   "fil": "Dossiers › Dossier 0731",
+   "side": "0731 Café Rivoli",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-11",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-lien-termine.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-26",
+  "arrivee": "18:R18.1-onglets-lien-termine",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0731",
+   "fil": "Dossiers › Dossier 0731",
+   "side": "0731 Café Rivoli",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "16",
+  "page": "R16.1-synthese-lien-termine",
+  "zone": "contenu",
+  "libelle": "Paie et DSN",
+  "regle": "onglet",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0731",
+   "fil": "Dossiers › Dossier 0731",
+   "side": "0731 Café Rivoli",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-16-11",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../18/R18.1-onglets-lien-termine-paie-0731-claire-d.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-27",
+  "arrivee": "18:R18.1-onglets-lien-termine-paie-0731-claire-d",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Paie et DSN",
+   "dossier": "0731",
+   "fil": "Dossiers › Dossier 0731",
+   "side": "0731 Café Rivoli",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "18",
+  "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+  "zone": "contenu",
+  "libelle": "Synthèse",
+  "regle": "onglet",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-18-44",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "../16/R16.1-synthese-societe-suspendue.html",
+   "essai": "lien-partie",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-16-12",
+  "arrivee": "16:R16.1-synthese-societe-suspendue",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : dossier 0633 au lieu de 0641"
+ },
+ {
+  "g": "W26a",
+  "nn": "18",
+  "page": "R18.1-onglets-proprietaire-juridique-0641-claire-d",
+  "zone": "contenu",
+  "libelle": "Paie et DSN",
+  "regle": "onglet",
+  "source": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-18-44",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "R18.2-paie-et-dsn-proprietaire-sans-role.html",
+   "essai": "lien",
+   "cls": "filtre essai-b"
+  },
+  "hash1": "#p-18-43",
+  "arrivee": "18:R18.2-paie-et-dsn-proprietaire-sans-role",
+  "cible": {
+   "who": "Claire D.Propriétaire du cabinet",
+   "onglet": "Paie et DSN",
+   "dossier": "0641",
+   "fil": "Dossiers › Dossier 0641",
+   "side": "0641 Mobile Express",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "BON"
+ },
+ {
+  "g": "W26a",
+  "nn": "18",
+  "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+  "zone": "contenu",
+  "libelle": "Juridique",
+  "regle": "onglet",
+  "source": {
+   "who": "Marc L.Membre du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-18-20",
+  "element": {
+   "n": 1,
+   "tag": "BUTTON",
+   "href": "",
+   "essai": "affichage",
+   "cls": "filtre filtre--actif"
+  },
+  "hash1": "#p-18-20",
+  "arrivee": "18:R18.1-onglets-lettre-de-mission-sans-juridique",
+  "cible": {
+   "who": "Marc L.Membre du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : aucune navigation"
+ },
+ {
+  "g": "W26a",
+  "nn": "18",
+  "page": "R18.1-onglets-lettre-de-mission-sans-juridique",
+  "zone": "contenu",
+  "libelle": "Synthèse",
+  "regle": "onglet",
+  "source": {
+   "who": "Marc L.Membre du cabinet",
+   "onglet": "Juridique",
+   "dossier": "0633",
+   "fil": "Dossiers › Dossier 0633",
+   "side": "0633 Lebrun Mobile",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "hash0": "#p-18-20",
+  "element": {
+   "n": 1,
+   "tag": "A",
+   "href": "F18.9-R16.1-synthese-tenue-par-mon-cabinet.html",
+   "essai": "lien-exemple",
+   "cls": "filtre essai-b essai-exemple"
+  },
+  "hash1": "#p-18-105",
+  "arrivee": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+  "cible": {
+   "who": "Paul R.Membre du cabinet",
+   "onglet": "Synthèse",
+   "dossier": "0427",
+   "fil": "Dossiers › Dossier 0427",
+   "side": "0427 Atelier Morel",
+   "h1": "",
+   "fenetres": 0,
+   "bulle": ""
+  },
+  "bulle": "",
+  "resultat": "FAUX : autre compte : Paul R.Membre du cabinet ; dossier 0427 au lieu de 0633"
+ }
+]

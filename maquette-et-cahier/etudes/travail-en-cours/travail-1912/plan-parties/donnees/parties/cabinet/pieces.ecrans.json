@@ -1,0 +1,912 @@
+{
+ "partie": "cabinet/pieces",
+ "ecrans": [
+  {
+   "code": "N16.3",
+   "galerie": "Joindre à une écriture · Inès B. · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html",
+     "titre": "Joindre à une écriture · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres.html",
+     "titre": "Pièces après la jointure à une écriture · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece.html",
+     "titre": "Joindre à une opération bancaire · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece-apres.html",
+     "titre": "Pièces après la jointure à une opération · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-frais-importes-charge-depuis-piece-cote-cabinet.html",
+     "titre": "Frais importés en charge · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html",
+     "titre": "Liste après la validation du lot · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-piece-classee-sans-ecriture-motif-demande-cote-c.html",
+     "titre": "Classer sans écriture · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-piece-classee-sans-ecriture-motif-demande-cote-c-apres.html",
+     "titre": "Pièces après le classement sans écriture · Inès B. · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.3-piece-rejetee-avec-son-motif-onglet-rejetees.html",
+     "titre": "Pièce rejetée · Inès B. · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Troc Multimédia",
+     "Pièces du mois",
+     "Pièces à traiter",
+     "Pièce sélectionnée",
+     "Proposition d’écriture · journal CH (charges)",
+     "SAS Atelier Morel",
+     "Pièces",
+     "Écriture proposée · journal des charges (CH)",
+     "Classée"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Libellé du compte",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 4,
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher une pièce",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "À traiter4Classées6Toutes10Mois : novembre 2027Pièces du mois41 documents de PILIQI comptabilisés d’eux-mêmes ce moisFactures, tickets et cl",
+     "À traiter3Classées7Toutes10Mois : novembre 2027Pièce jointe : la facture FA-2027-088 de Lambert Avocats est la pièce de l’écriture du 29/11/",
+     "À traiter3Classées7Toutes10Mois : novembre 2027Pièce jointe : la facture FA-2027-088 de Lambert Avocats est la pièce de l’opération du 01/12",
+     "À traiter3Classées7Toutes10Mois : novembre 2027Frais importés en charge : la charge « Honoraires » de 1 200,00 €, facture FA-2027-088 de Lam",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "À traiter7Comptabilisées0Classées0Toutes7Mois : novembre 202712 propositions validées : les 12 écritures du journal des ventes de novembre 2",
+     "À traiter3Classées7Toutes10Mois : novembre 2027Pièce classée sans écriture : la facture FA-2027-088 de Lambert Avocats ne donne aucune écrit",
+     "À traiter6Comptabilisées0Classées1Toutes7Mois : novembre 202712 propositions prêtes · journal des ventes, novembre 2027Valider les 12 propos"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Joindre à une écriture",
+     "intitules": [
+      "Joindre à une écriture"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "",
+        "Date",
+        "Journal",
+        "Libellé",
+        "Montant",
+        "État"
+       ],
+       "lignes": 2,
+       "exemple": [
+        "",
+        "29/11/2027",
+        "CH",
+        "Honoraires juridiques : contrat de dépôt-vente",
+        "1 200,00 €",
+        "Pièce à indiquer"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Écriture du 29/11/2027 · Honoraires juridiques : contrat de dépôt-vente",
+       "type": "radio",
+       "nom": "ecriture"
+      },
+      {
+       "libelle": "Écriture du 26/11/2027 · Régularisation du loyer de novembre",
+       "type": "radio",
+       "nom": "ecriture"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Joindre à une opération bancaire",
+     "intitules": [
+      "Joindre à une opération bancaire"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "",
+        "Date",
+        "Compte",
+        "Libellé",
+        "Montant"
+       ],
+       "lignes": 5,
+       "exemple": [
+        "Du même montant"
+       ]
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Opération du 01/12/2027 · PRLV SEPA LAMBERT AVOCATS",
+       "type": "radio",
+       "nom": "operation"
+      },
+      {
+       "libelle": "Opération du 26/11/2027 · CB FOURNITURES BUREAU NANTES",
+       "type": "radio",
+       "nom": "operation"
+      },
+      {
+       "libelle": "Opération du 18/11/2027 · VIR SEPA LOYER NOVEMBRE",
+       "type": "radio",
+       "nom": "operation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Classer sans écriture",
+     "intitules": [
+      "Classer sans écriture"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif *",
+       "type": "textarea",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue dans PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · collaboratrice comptable",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue dans PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "À traiter 4",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Classées 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Toutes 10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Importer en charge",
+     "sorte": "mène à",
+     "cible": "N16.3 · Frais importés en charge · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Joindre à une écriture",
+     "sorte": "affiche",
+     "cible": "N16.3 · Joindre à une écriture · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Joindre à une opération bancaire",
+     "sorte": "mène à",
+     "cible": "N16.3 · Joindre à une opération bancaire · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Classer sans écriture",
+     "sorte": "mène à",
+     "cible": "N16.3 · Classer sans écriture · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue dans PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · tenue dans PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Joindre la pièce",
+     "sorte": "mène à",
+     "cible": "N16.3 · Pièces après la jointure à une écriture · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "fenetre",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des achats",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres.html"
+    },
+    {
+     "libelle": "Joindre à une écriture",
+     "sorte": "mène à",
+     "cible": "N16.3 · Joindre à une écriture · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece.html"
+    },
+    {
+     "libelle": "Joindre à une opération bancaire",
+     "sorte": "affiche",
+     "cible": "N16.3 · Joindre à une opération bancaire · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · préparée, vue par la collaboratrice comptable",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · collaboratrice comptable",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "Comptabilisées 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "Valider l’écriture",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "Rapprocher aussi l’opération bancaire",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html"
+    },
+    {
+     "libelle": "Valider les 12 propositions prêtes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/N16.3-piece-rejetee-avec-son-motif-onglet-rejetees.html"
+    }
+   ]
+  },
+  {
+   "code": "R16.3",
+   "galerie": "Pièces · rôle d’assistante",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/R16.3-pieces-assistante.html",
+     "titre": "Pièces · rôle d’assistante"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.3-pieces-sans-signataire.html",
+     "titre": "Pièces · sans signataire"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+     "titre": "Pièces · tenue dans PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html",
+     "titre": "Pièces · tenue par mon cabinet"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "Pièces",
+     "Pièce sélectionnée",
+     "Écriture proposée · journal des charges (CH)",
+     "SAS Maison Ferrand",
+     "SARL Troc Multimédia",
+     "Pièces du mois",
+     "Pièces à traiter",
+     "Proposition d’écriture · journal CH (charges)"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Compte",
+       "Libellé du compte",
+       "Débit",
+       "Crédit"
+      ],
+      "lignes": 4,
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher une pièce",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "À traiter7Comptabilisées0Classées0Toutes7Mois : novembre 202712 propositions prêtes · journal des ventes, novembre 2027Valider les 12 propos",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "À traiter8Comptabilisées0Classées0Toutes8Mois : novembre 202712 propositions prêtes · journal des ventes, novembre 2027Valider les 12 propos",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "À traiter4Classées6Toutes10Mois : novembre 2027Pièces du mois41 documents de PILIQI comptabilisés d’eux-mêmes ce moisFactures, tickets et cl"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · rôle d’assistante",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R23.2 · Banque du dossier : versement de Stripe à affecter",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · assistant",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N14.4 · TVA · lien sans tous les établissements",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Paie et DSN · 0633 · Inès B. · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "À traiter 7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Comptabilisées 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Classées 0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Toutes 7",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Classer sans écriture",
+     "sorte": "écran à dessiner",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "N15.2 · Nouvelle demande au client",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Rapprocher aussi l’opération bancaire",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-assistante.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-sans-signataire.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "F16.16 · Comptabilité du dossier · sans signataire",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-sans-signataire.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans signataire",
+     "partie_cible": "societe/tva",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-sans-signataire.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · dossier sans signataire",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-sans-signataire.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas le conseil",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-sans-signataire.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue dans PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "R16.6 · Comptes · balance",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "non relié",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Importer en charge",
+     "sorte": "mène à",
+     "cible": "N16.3 · Frais importés en charge · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Joindre à une écriture",
+     "sorte": "mène à",
+     "cible": "N16.3 · Joindre à une écriture · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Joindre à une opération bancaire",
+     "sorte": "mène à",
+     "cible": "N16.3 · Joindre à une opération bancaire · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Classer sans écriture",
+     "sorte": "mène à",
+     "cible": "N16.3 · Classer sans écriture · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-dans-piliqi.html"
+    },
+    {
+     "libelle": "Valider les 12 propositions prêtes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Valider l’écriture",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html"
+    },
+    {
+     "libelle": "Rapprocher aussi l’opération bancaire",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue par mon cabinet",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html"
+    }
+   ]
+  }
+ ]
+}

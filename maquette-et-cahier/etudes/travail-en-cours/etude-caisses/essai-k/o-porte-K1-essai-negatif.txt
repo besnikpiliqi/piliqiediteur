@@ -1,0 +1,22 @@
+K1 : 4 pages ; 18 problèmes ; 3 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 1, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 0 (avant : porte-C)
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-factures-telephone-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-factures-telephone-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-factures-telephone-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-factures-telephone-sombre-390.webp
+  PROBLÈME bande : ligne d’avant n° 1 changée, retirée ou déplacée images-module-1d/images-module-26-E26.5-liste-factures-telephone.html
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-factures-telephone.html : filtre « Période » : option choisie ['7 derniers jours'] au lieu de « Ce mois-ci » seule
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-registre-telephone-clair-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-registre-telephone-sombre-1280.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-registre-telephone-clair-390.webp
+  PROBLÈME image plus vieille que la page /tmp/claude-0/s/776445562285/scratchpad/etude-caisses/essai-k/depot/maquette-et-cahier/en-cours/images-module-1d/images-module-26-E26.5-liste-registre-telephone-sombre-390.webp
+  PROBLÈME page d’origine modifiée images-module-26/E26.5-liste-registre-telephone.html
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : champ « Du » du filtre : valeur '' au lieu de 2027-12-03
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Affichage de 1 à 100 sur 100 résultats » (texte d’avant) encore à l’écran
+  PROBLÈME images-module-1d/images-module-26-E26.5-liste-registre-telephone.html : « Affichage de 1 à 5 sur 5 résultats » (texte d’après) absent de l’écran
+  PROBLÈME LISEZMOI-ECH-K1.md sans ligne pour images-module-1d/images-module-26-E26.5-liste-factures-telephone.html
+  PROBLÈME page hors plan changée ou ajoutée : images-module-26/E26.5-essai-hors-plan.html
+  PROBLÈME page hors plan changée ou ajoutée : images-module-26/E26.5-liste-registre-telephone.html
+  PROBLÈME erreur restée sur une page du lot : bande-ecran · images-module-1d/images-module-26-E26.5-liste-registre-telephone.html · après manquant · « Affichage de 1 à 100 sur 100 résultats » → « Affichage de 1 à 5 sur 5 résultats »
+  à relire essai sur 4 page(s) du lot seulement (--pages)
+  à relire 1 fichiers changés de pages du plan AB, dessiné en même temps (sa porte les vérifie)
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : bande-ecran 0 → 1

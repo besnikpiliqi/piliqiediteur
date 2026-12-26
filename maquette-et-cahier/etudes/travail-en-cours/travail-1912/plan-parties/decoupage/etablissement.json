@@ -1,0 +1,5012 @@
+{
+ "groupe": "etablissement",
+ "parties": [
+  {
+   "id": "etablissement/tableau-de-bord",
+   "titre": "Tableau de bord de l’établissement",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Tableau de bord",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : tout compte de l’établissement ; chacun n’y voit que ce que ses autorisations ouvrent (`tableau-de-bord.md`)."
+    },
+    {
+     "libelle": "Mes établissements (menu du compte)",
+     "sorte": "entrée de menu",
+     "comptes": "Comptes de l’espace de la société (propriétaire, administrateurs), chacun pour les seuls établissements de sa portée ; la session passe dans le panneau de l’établissement choisi"
+    }
+   ],
+   "vient_de": [
+    "etablissement/tableau-de-bord"
+   ],
+   "description": "Page d’accueil du panneau de l’établissement (route `/app/{uuid}`) : tuiles, « À faire », graphiques et chiffres lus dans les tables de totaux, vue d’un vendeur limitée à ses propres ventes (« Mes ventes »). Elle lit les tables de totaux et n’en tient aucune : chacune est à la partie qui porte le lot de son premier écrivain (ventes, ventes par taux, produits et clients à etablissement/factures ; encaissements et factures à encaisser à etablissement/paiements ; achats à etablissement/factures-d-achat ; stock à etablissement/produits).",
+   "paths": [
+    "app/Domain/TableauDeBord/**",
+    "app/Filament/App/**/*{TableauDeBord,Widget,AFaire}*",
+    "app/Policies/*{TableauDeBord,Widget,AFaire}*",
+    "tests/**/*{TableauDeBord,Widget,AFaire}*",
+    "app/Filament/App/**/Widgets/**",
+    "app/Domain/Facturation/**/*ChiffreDAffaires*",
+    "**/*{TableDeTotaux,RegistreDesTotaux,VerifierTotaux,CompteursDesListes}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/a-faire",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet",
+    "commun/demandes-repetees",
+    "commun/isolation-cabinets",
+    "commun/isolation-espace-de-la-societe"
+   ],
+   "lots": [
+    "L29",
+    "L91",
+    "L92"
+   ]
+  },
+  {
+   "id": "etablissement/la-societe",
+   "titre": "La société, vue depuis l’établissement",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "La société",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : tout compte de l’établissement qui a cette entrée ; lecture de l’identité, du type et du régime de TVA de la société (`isolation-et-lectures.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/la-societe"
+   ],
+   "description": "Page `la-societe` du panneau : la société de l’établissement en lecture (identité, type, régime de TVA, territoire), sans rien des autres établissements.",
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Filament/App/**/*LaSociete*",
+    "app/Policies/*LaSociete*",
+    "tests/**/*LaSociete*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L11",
+    "L10"
+   ],
+   "meres_en_renvoi": [
+    "inscription-et-verification.md:64"
+   ]
+  },
+  {
+   "id": "etablissement/caisse",
+   "titre": "Caisse",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Caisse",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse",
+    "etablissement/restauration"
+   ],
+   "description": "Vente au comptoir (route `caisse`) : panier, ticket, encaissement, ventes en attente, tables d’un établissement « Restauration », séjour et dépôts vendus à la caisse, déclinaisons et remise de fidélité, remise du ticket. Ses gestes portent leur jeton unique dans `actions_traitees`, table de tous de `commun/demandes-repetees`, qu’elle écrit par les actions de ce fichier commun.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Caisse,Panier,Ticket,ContexteDeVente,GardesDeLaVente}*",
+    "app/Filament/App/**/*{Caisse,Panier,Ticket,ContexteDeVente,GardesDeLaVente}*",
+    "app/Policies/*{Caisse,Panier,Ticket,ContexteDeVente,GardesDeLaVente}*",
+    "tests/**/*{Caisse,Panier,Ticket,ContexteDeVente,GardesDeLaVente}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees",
+    "commun/encaissements",
+    "commun/journee-de-caisse",
+    "commun/hebergement",
+    "commun/stock",
+    "commun/a-faire",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L24",
+    "L30",
+    "L31",
+    "L33",
+    "L43",
+    "L94",
+    "L95",
+    "L96"
+   ],
+   "meres_en_renvoi": [
+    "comptes-et-equipe.md:16"
+   ]
+  },
+  {
+   "id": "etablissement/les-caisses",
+   "titre": "Les caisses et Ma caisse",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Les caisses",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui voit les relevés de toute l’équipe, avec les caisses encore ouvertes (`caisse-et-clotures.md`, « Menus »)."
+    },
+    {
+     "libelle": "Ma caisse",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : vendeur. Accès : qui tient une caisse sans voir les relevés de toute l’équipe : il n’y voit que sa caisse personnelle (`caisse-et-clotures.md`, « Menus »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse",
+    "etablissement/caisses-et-clotures"
+   ],
+   "description": "Relevés des caisses personnelles (route `caisses`) : ouvrir, compter et fermer sa caisse ou celle d’un vendeur, espèces à part, « Hors des caisses » ; « Ma caisse » et « Les caisses » ouvrent les mêmes données, et la page « Les caisses » de l’espace de la société en est la vue de tous les établissements de la portée. Les gestes « Fermer ma caisse », « Fermer la caisse d’un vendeur » et « Compter » suivent `commun/journee-de-caisse` (« Calendrier » et « Clôture du jour »).",
+   "paths": [
+    "app/Domain/Facturation/**/*{CaissePersonnelle,CaissesPersonnelles,FermerSaCaisse,ReleveDesEncaissements,CaissesDeLaSociete,Comptage}*",
+    "app/Filament/App/**/*{CaissePersonnelle,CaissesPersonnelles,FermerSaCaisse,ReleveDesEncaissements,CaissesDeLaSociete,Comptage}*",
+    "app/Policies/*{CaissePersonnelle,CaissesPersonnelles,FermerSaCaisse,ReleveDesEncaissements,CaissesDeLaSociete,Comptage}*",
+    "tests/**/*{CaissePersonnelle,CaissesPersonnelles,FermerSaCaisse,ReleveDesEncaissements,CaissesDeLaSociete,Comptage}*",
+    "app/Filament/Societe/**/*Caisse*",
+    "resources/views/encaissements/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/isolation-espace-de-la-societe",
+    "commun/journee-de-caisse",
+    "commun/encaissements",
+    "commun/calcul-des-ventes",
+    "commun/a-faire",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L24",
+    "L31",
+    "L33",
+    "L42"
+   ]
+  },
+  {
+   "id": "etablissement/reglages-de-la-caisse",
+   "titre": "Réglages de la caisse",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Réglages de la caisse",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, responsable, propriétaire d’un cabinet (établissement du cabinet). Accès : les modifie qui a l’autorisation de modifier les réglages de la caisse ; vue en lecture seule pour les autres (`caisse-et-clotures.md`, « Réglages de la caisse »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse"
+   ],
+   "description": "Réglages de la caisse de l’établissement : moyens de paiement acceptés (les espèces toujours), fond de caisse.",
+   "paths": [
+    "app/Domain/Facturation/**/*{ReglagesCaisse,FondDeCaisse}*",
+    "app/Domain/CaisseSecurisee/**/*{ReglagesCaisse,FondDeCaisse}*",
+    "app/Filament/App/**/*{ReglagesCaisse,FondDeCaisse}*",
+    "app/Policies/*{ReglagesCaisse,FondDeCaisse}*",
+    "tests/**/*{ReglagesCaisse,FondDeCaisse}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/encaissements",
+    "commun/lecture-seule-et-fermeture",
+    "commun/journee-de-caisse",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L24"
+   ]
+  },
+  {
+   "id": "etablissement/clotures-de-caisse",
+   "titre": "Clôtures de caisse",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Clôtures de caisse",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`) ; « Clôturer la journée » selon les autorisations (`caisse-et-clotures.md`, « Clôture du jour »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse-securisee",
+    "etablissement/caisses-et-clotures"
+   ],
+   "description": "Clôtures du jour (ticket Z), du mois et de l’exercice (route `clotures`) : « Clôturer la journée », clôture automatique, fiche d’une clôture, grands totaux perpétuels, PDF du ticket Z et des clôtures CLM et CLE, fin d’exercice, clôtures finales à la fermeture. La journée de caisse et la clôture du jour sont dans `commun/journee-de-caisse` ; la date de fin d’exercice se lit dans la table de `societe/parametres-fiscaux`.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Clotur,TicketZ,JourneesDeCaisse}*",
+    "app/Domain/CaisseSecurisee/**/*{Clotur,TicketZ,JourneesDeCaisse}*",
+    "app/Filament/App/**/*{Clotur,TicketZ,JourneesDeCaisse}*",
+    "app/Policies/*{Clotur,TicketZ,JourneesDeCaisse}*",
+    "tests/**/*{Clotur,TicketZ,JourneesDeCaisse}*",
+    "app/Console/Commands/*Caisse*",
+    "app/Console/Commands/*Cloture*",
+    "resources/views/clotures/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/documents-de-vente",
+    "commun/journee-de-caisse",
+    "commun/ventes-hors-de-france",
+    "commun/tva-sur-la-marge",
+    "commun/lien-de-paiement",
+    "commun/calcul-des-ventes",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L21",
+    "L26",
+    "L02",
+    "L31",
+    "L33",
+    "L82"
+   ]
+  },
+  {
+   "id": "etablissement/clients",
+   "titre": "Clients",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Clients",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/clients"
+   ],
+   "description": "Fiches des clients de l’établissement (route `clients`) : création, recherche, import, crédit d’avoir, anonymisation et limitation, documents du client, mode de paiement préféré.",
+   "paths": [
+    "app/Domain/Contacts/**",
+    "app/Domain/Recherche/**",
+    "app/Filament/App/**/*Client*",
+    "app/Policies/*Client*",
+    "tests/**/*Client*",
+    "app/Integrations/Vies/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/encaissements",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L13",
+    "L78",
+    "L96",
+    "L80"
+   ]
+  },
+  {
+   "id": "etablissement/devis",
+   "titre": "Devis",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Devis",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`) ; lecture selon les autorisations."
+    }
+   ],
+   "vient_de": [
+    "etablissement/devis"
+   ],
+   "description": "Devis de l’établissement (route `devis`) : création, états, envoi et lien, réponse notée par l’établissement, rétractation notée, devis de dépannage et signé hors de l’établissement, transformation en facture. La page publique du lien est la partie `etablissement/lien-du-devis` ; les règles du lien et de la réponse du client, que suivent aussi l’envoi, le PDF et la fiche du devis, sont dans `commun/lien-du-devis`.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Devis,Retractation,DepannageADomicile}*",
+    "app/Filament/App/**/*{Devis,Retractation,DepannageADomicile}*",
+    "app/Policies/*{Devis,Retractation,DepannageADomicile}*",
+    "tests/**/*{Devis,Retractation,DepannageADomicile}*",
+    "resources/views/**/*devis*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees",
+    "commun/lien-du-devis",
+    "commun/encaissements",
+    "commun/journee-de-caisse",
+    "commun/hebergement",
+    "commun/chantiers",
+    "commun/lien-de-paiement",
+    "commun/a-faire",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L25",
+    "L97",
+    "L90",
+    "L32",
+    "L27",
+    "L82"
+   ]
+  },
+  {
+   "id": "etablissement/lien-du-devis",
+   "titre": "Lien du devis",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Lien du devis",
+     "sorte": "page hors menu",
+     "comptes": "Le client qui a reçu le lien du devis, sans compte ni session (route publique `/devis/{jeton}`, `cahier/5` § 2.5)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/devis"
+   ],
+   "description": "Page publique du lien d’un devis envoyé : lecture du devis et de son PDF, acceptation en deux temps ou refus, confirmation, rétractation en ligne d’un particulier, et ses états (expiré, retiré, remplacé, inconnu, société suspendue).",
+   "paths": [
+    "app/Domain/Facturation/**/*{LienDuDevis,ReponseDuDevis,ReponseAuDevis,RepondreAuDevis}*",
+    "app/Filament/App/**/*{LienDuDevis,ReponseDuDevis,ReponseAuDevis,RepondreAuDevis}*",
+    "app/Policies/*{LienDuDevis,ReponseDuDevis,ReponseAuDevis,RepondreAuDevis}*",
+    "tests/**/*{LienDuDevis,ReponseDuDevis,ReponseAuDevis,RepondreAuDevis}*",
+    "app/Http/Controllers/**/*Devis*",
+    "resources/views/**/*lien-du-devis*",
+    "resources/views/**/*reponse-du-devis*",
+    "resources/views/devis/reponse*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/lien-du-devis",
+    "commun/documents-de-vente",
+    "commun/demandes-repetees",
+    "commun/calcul-des-ventes",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L25",
+    "L97"
+   ]
+  },
+  {
+   "id": "etablissement/factures",
+   "titre": "Factures",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Factures",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`) ; un vendeur ne voit que ses factures sans l’autorisation « voir celles de toute l’équipe » (`tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/factures",
+    "etablissement/hebergement"
+   ],
+   "description": "Factures et tickets faits hors de la caisse (route `factures`) : création, émission et encaissement, échéance, facture à un professionnel ou à une entité publique, factures répétées et « À émettre », ticket transformé en facture, bon de livraison, réservation non honorée, fiche d’une facture, son lien de paiement et ses envois. Elle est propriétaire des séries de numéros des documents (`sequences_documents`).",
+   "paths": [
+    "app/Domain/Facturation/**/*{Facture,ModeleRepete,BonDeLivraison,Preuve,Detaxe,Bordereau,Regularisation,NatureOperation,CategorieOperation,TransportPar,SequenceDocument,IdentiteDeLaSociete,Transmission}*",
+    "app/Filament/App/**/*{Facture,ModeleRepete,BonDeLivraison,Preuve,Detaxe,Bordereau,Regularisation,NatureOperation,CategorieOperation,TransportPar,SequenceDocument,IdentiteDeLaSociete,Transmission}*",
+    "app/Policies/*{Facture,ModeleRepete,BonDeLivraison,Preuve,Detaxe,Bordereau,Regularisation,NatureOperation,CategorieOperation,TransportPar,SequenceDocument,IdentiteDeLaSociete,Transmission}*",
+    "tests/**/*{Facture,ModeleRepete,BonDeLivraison,Preuve,Detaxe,Bordereau,Regularisation,NatureOperation,CategorieOperation,TransportPar,SequenceDocument,IdentiteDeLaSociete,Transmission}*",
+    "resources/views/**/*facture*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees",
+    "commun/encaissements",
+    "commun/journee-de-caisse",
+    "commun/hebergement",
+    "commun/chantiers",
+    "commun/stock",
+    "commun/lien-de-paiement",
+    "commun/a-faire",
+    "commun/lecture-seule-et-fermeture",
+    "commun/facture-electronique",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L21",
+    "L98",
+    "L99",
+    "L22",
+    "L30",
+    "L32",
+    "L43",
+    "L45",
+    "L82",
+    "L97",
+    "L24",
+    "L27",
+    "L95",
+    "L31",
+    "L39"
+   ]
+  },
+  {
+   "id": "etablissement/avoirs",
+   "titre": "Avoirs",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Avoirs",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/avoirs"
+   ],
+   "description": "Avoirs de l’établissement (route `avoirs`) : retours, avoir d’annulation, crédit d’avoir et bons d’avoir, remboursement noté.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Avoir,BonDAvoir,ImputationDuCredit,LignesRetirees}*",
+    "app/Filament/App/**/*{Avoir,BonDAvoir,ImputationDuCredit,LignesRetirees}*",
+    "app/Policies/*{Avoir,BonDAvoir,ImputationDuCredit,LignesRetirees}*",
+    "tests/**/*{Avoir,BonDAvoir,ImputationDuCredit,LignesRetirees}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees",
+    "commun/encaissements",
+    "commun/journee-de-caisse",
+    "commun/hebergement",
+    "commun/chantiers",
+    "commun/stock",
+    "commun/lien-de-paiement",
+    "commun/lecture-seule-et-fermeture",
+    "commun/facture-electronique",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L23",
+    "L39",
+    "L97",
+    "L24"
+   ]
+  },
+  {
+   "id": "etablissement/paiements",
+   "titre": "Paiements",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Paiements",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`) ; encaisser : un compte autorisé à vendre (`paiements-et-avoirs.md`, « Qui encaisse »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/paiements"
+   ],
+   "description": "Paiements de l’établissement (route `paiements`) : liste et fiche d’un paiement, « Nouveau paiement » (mode « Paiement en ligne » compris), reçus, contre-passations, paiements notés hors de la caisse. Les modes de règlement, les plafonds des espèces, l’acompte et le crédit d’avoir sont dans `commun/encaissements`.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Paiement,ContrePass,Recu,PartDeReglement,EncaisserEnPlusieursModes}*",
+    "app/Filament/App/**/*{Paiement,ContrePass,Recu,PartDeReglement,EncaisserEnPlusieursModes}*",
+    "app/Policies/*{Paiement,ContrePass,Recu,PartDeReglement,EncaisserEnPlusieursModes}*",
+    "tests/**/*{Paiement,ContrePass,Recu,PartDeReglement,EncaisserEnPlusieursModes}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/documents-de-vente",
+    "commun/versions-des-regles-fiscales",
+    "commun/encaissements",
+    "commun/journee-de-caisse",
+    "commun/lien-de-paiement",
+    "commun/calcul-des-ventes",
+    "commun/a-faire",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L22",
+    "L82"
+   ]
+  },
+  {
+   "id": "etablissement/e-reporting",
+   "titre": "E-reporting",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "E-reporting",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/e-reporting"
+   ],
+   "description": "E-reporting de l’établissement (route `e-reporting`) : journées transmises, fiche d’une journée, catégories et encaissements de services par taux.",
+   "paths": [
+    "app/Domain/Facturation/**/*{EReporting,Ereporting,EncaissementsDesPrestations}*",
+    "app/Filament/App/**/*{EReporting,Ereporting,EncaissementsDesPrestations}*",
+    "app/Policies/*{EReporting,Ereporting,EncaissementsDesPrestations}*",
+    "tests/**/*{EReporting,Ereporting,EncaissementsDesPrestations}*",
+    "app/Integrations/Pdp/**"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/versions-des-regles-fiscales",
+    "commun/calcul-des-ventes",
+    "commun/ventes-hors-de-france",
+    "commun/facture-electronique",
+    "commun/lecture-seule-et-fermeture",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L41"
+   ]
+  },
+  {
+   "id": "etablissement/caisse-securisee",
+   "titre": "Caisse sécurisée",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Caisse sécurisée",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/caisse-securisee"
+   ],
+   "description": "Registre signé et journal des événements de l’établissement (route `caisse-securisee`) : suites signées et chaînées, contrôle d’intégrité, archives fiscales, attestation de l’éditeur (table `attestations_editeur`, qui ne se crée qu’avec la réponse de l’éditeur sur Q25.7).",
+   "paths": [
+    "app/Domain/CaisseSecurisee/**",
+    "app/Domain/Facturation/**/*{Registre,Archive,Integrite,AttestationEditeur}*",
+    "app/Filament/App/**/*{Registre,Archive,Integrite,AttestationEditeur}*",
+    "app/Policies/*{Registre,Archive,Integrite,AttestationEditeur}*",
+    "tests/**/*{Registre,Archive,Integrite,AttestationEditeur}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/versions-des-regles-fiscales",
+    "commun/journee-de-caisse",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L20",
+    "L26"
+   ]
+  },
+  {
+   "id": "etablissement/telecharger-les-documents",
+   "titre": "Télécharger les documents",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Télécharger les documents",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/commandes-aux-fournisseurs",
+    "etablissement/telecharger-les-documents"
+   ],
+   "description": "Téléchargement des documents par période (route `telechargements`), une seule partie pour ses trois vues (établissement, société, espace comptable) : choix des documents, préparation en file, lien valable 7 jours.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Telechargement,Telechargeable,DocumentsDeLaPeriode,RecapitulatifDesDocuments,ChoixDesCharges,AucunePieceDeCharge,OrigineDesAchats}*",
+    "app/Filament/App/**/*{Telechargement,Telechargeable,DocumentsDeLaPeriode,RecapitulatifDesDocuments,ChoixDesCharges,AucunePieceDeCharge,OrigineDesAchats}*",
+    "app/Policies/*{Telechargement,Telechargeable,DocumentsDeLaPeriode,RecapitulatifDesDocuments,ChoixDesCharges,AucunePieceDeCharge,OrigineDesAchats}*",
+    "tests/**/*{Telechargement,Telechargeable,DocumentsDeLaPeriode,RecapitulatifDesDocuments,ChoixDesCharges,AucunePieceDeCharge,OrigineDesAchats}*",
+    "app/Filament/Societe/**/*Telechargement*",
+    "app/Filament/Cabinet/**/*Telechargement*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/isolation-espace-de-la-societe",
+    "commun/isolation-cabinets",
+    "commun/stock",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L28",
+    "L105"
+   ]
+  },
+  {
+   "id": "etablissement/chantiers",
+   "titre": "Chantiers",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Chantiers",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » ; selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/chantiers"
+   ],
+   "description": "Chantiers de l’établissement « Chantiers » : fiche du chantier, situations et facture de solde, avenant, réception et opposition. L’avoir sur une situation, la mention de certification et l’attestation d’assurance décennale, que suivent aussi les devis, les factures et les avoirs, sont dans `commun/chantiers`.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Chantier,Situation,Avenant,Certification}*",
+    "app/Filament/App/**/*{Chantier,Situation,Avenant,Certification}*",
+    "app/Policies/*{Chantier,Situation,Avenant,Certification}*",
+    "tests/**/*{Chantier,Situation,Avenant,Certification}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees",
+    "commun/chantiers",
+    "commun/lecture-seule-et-fermeture",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L32"
+   ]
+  },
+  {
+   "id": "etablissement/retenues-a-encaisser",
+   "titre": "Retenues à encaisser",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Retenues à encaisser",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » ; encaisser : un compte autorisé à encaisser."
+    }
+   ],
+   "vient_de": [
+    "etablissement/chantiers"
+   ],
+   "description": "Retenues de garantie des situations, échues ou non, sous opposition ou consignées, et leur encaissement. Suit aussi le calcul et l’impression de la retenue, la réception et l’opposition (hebergement-chantiers-location.md:69, :75, :76 et :96 à :100), rangés dans `etablissement/chantiers`.",
+   "paths": [
+    "app/Domain/Facturation/**/*Retenue*",
+    "app/Filament/App/**/*Retenue*",
+    "app/Policies/*Retenue*",
+    "tests/**/*Retenue*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/documents-de-vente",
+    "commun/chantiers",
+    "commun/encaissements",
+    "commun/calcul-des-ventes",
+    "commun/lecture-seule-et-fermeture",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L32"
+   ]
+  },
+  {
+   "id": "etablissement/attestations-d-assurance",
+   "titre": "Attestations d’assurance",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Attestations d’assurance",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Chantiers » : il ne voit que l’attestation qui le couvre."
+    }
+   ],
+   "vient_de": [
+    "etablissement/chantiers"
+   ],
+   "description": "Attestation d’assurance décennale qui couvre l’établissement, en lecture, jointe aux devis et aux factures de travaux soumis à l’assurance décennale. La société la dépose dans les onglets de son « Identité » (`societe/identite`) ; les règles de l’attestation sont dans `commun/chantiers`.",
+   "paths": [
+    "app/Domain/Facturation/**/*AttestationAssurance*",
+    "app/Filament/App/**/*AttestationAssurance*",
+    "app/Policies/*AttestationAssurance*",
+    "tests/**/*AttestationAssurance*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/isolation-espace-de-la-societe",
+    "commun/chantiers",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L32"
+   ]
+  },
+  {
+   "id": "etablissement/taxe-de-sejour",
+   "titre": "Taxe de séjour",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Taxe de séjour",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Hébergement » ; saisir les tarifs et reverser : selon les autorisations (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/hebergement"
+   ],
+   "description": "Taxe de séjour d’un établissement « Hébergement » : hébergements et prestations, tarifs, taxes additionnelles, état de chaque période et reversement, régime au forfait. Le calcul de la taxe au réel et les documents d’un hébergement, que font aussi la caisse et les factures, sont dans `commun/hebergement`.",
+   "paths": [
+    "app/Domain/Facturation/**/*{TaxeDeSejour,Hebergement}*",
+    "app/Filament/App/**/*{TaxeDeSejour,Hebergement}*",
+    "app/Policies/*{TaxeDeSejour,Hebergement}*",
+    "tests/**/*{TaxeDeSejour,Hebergement}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees",
+    "commun/hebergement",
+    "commun/lecture-seule-et-fermeture",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L31"
+   ],
+   "meres_en_renvoi": [
+    "catalogue.md:18"
+   ]
+  },
+  {
+   "id": "etablissement/sejours-en-cours",
+   "titre": "Séjours en cours",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Séjours en cours",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Hébergement » ; qui peut vendre dans l’établissement : responsable, vendeur, propriétaire seulement là où il a coché « Je vends moi-même ici », administrateur ou observateur seulement avec les autorisations de vente cochées (`comptes-et-equipe.md`, `tableau-de-bord.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/hebergement"
+   ],
+   "description": "Séjours ouverts d’un établissement « Hébergement » : ouvrir un séjour, mettre sur la chambre, note provisoire, facturer le séjour. La taxe de séjour de chaque nuitée suit `commun/hebergement`.",
+   "paths": [
+    "app/Domain/Facturation/**/*Sejour*",
+    "app/Filament/App/**/*Sejour*",
+    "app/Policies/*Sejour*",
+    "tests/**/*Sejour*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees",
+    "commun/hebergement",
+    "commun/lecture-seule-et-fermeture",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L31"
+   ]
+  },
+  {
+   "id": "etablissement/contrats-de-location",
+   "titre": "Contrats de location",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Contrats de location",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : responsable. Accès : établissement qui a coché « Location » ; selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/location"
+   ],
+   "description": "Contrats de location d’un établissement « Location » : contrat et son PDF, loyers préparés en brouillon, dépôts de garantie reçus, gardés ou rendus, reçu d’indemnité.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Location,DepotGarantie}*",
+    "app/Filament/App/**/*{Location,DepotGarantie}*",
+    "app/Policies/*{Location,DepotGarantie}*",
+    "tests/**/*{Location,DepotGarantie}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/calcul-des-ventes",
+    "commun/tva-sur-la-marge",
+    "commun/ventes-hors-de-france",
+    "commun/versions-des-regles-fiscales",
+    "commun/demandes-repetees",
+    "commun/encaissements",
+    "commun/journee-de-caisse",
+    "commun/lecture-seule-et-fermeture",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L33"
+   ]
+  },
+  {
+   "id": "etablissement/produits",
+   "titre": "Produits",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Produits",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/produits"
+   ],
+   "description": "Produits de l’établissement (route `produits`) : fiches, stock, déclinaisons, articles fabriqués, fiches de stock (comptage, casse). Le grand livre du stock et la vente au-delà du stock, que suivent aussi la caisse, les factures, les avoirs et les achats, sont dans `commun/stock` ; le produit d’occasion dans `commun/tva-sur-la-marge`.",
+   "paths": [
+    "app/Domain/Catalogue/**/*{Produit,Stock,Declinaison,Categorie,Unite,Mouvement,Origine}*",
+    "app/Domain/Stock/**/*{Produit,Stock,Declinaison,Categorie,Unite,Mouvement,Origine}*",
+    "app/Filament/App/**/*{Produit,Stock,Declinaison,Categorie,Unite,Mouvement,Origine}*",
+    "app/Policies/*{Produit,Stock,Declinaison,Categorie,Unite,Mouvement,Origine}*",
+    "tests/**/*{Produit,Stock,Declinaison,Categorie,Unite,Mouvement,Origine}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calcul-des-ventes",
+    "commun/stock",
+    "commun/tva-sur-la-marge",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L17",
+    "L78",
+    "L96"
+   ],
+   "meres_en_renvoi": [
+    "catalogue.md:18"
+   ]
+  },
+  {
+   "id": "etablissement/services",
+   "titre": "Services",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Services",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/services"
+   ],
+   "description": "Services de l’établissement (route `services`) : fiches, prix de référence, taux, import.",
+   "paths": [
+    "app/Domain/Catalogue/Models/Service.php",
+    "app/Domain/Catalogue/**/*TrouverOuCreerService*",
+    "app/Filament/App/**/*ServiceResource*",
+    "app/Filament/App/Resources/ServiceResource/**",
+    "app/Policies/ServicePolicy.php",
+    "tests/**/*{ServiceResource,ServicePolicy,TrouverOuCreerService}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/calcul-des-ventes",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L15"
+   ],
+   "meres_en_renvoi": [
+    "catalogue.md:18"
+   ]
+  },
+  {
+   "id": "etablissement/factures-d-achat",
+   "titre": "Factures d’achat",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Factures d’achat",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/factures-d-achat"
+   ],
+   "description": "Factures d’achat de l’établissement (route `factures-achat`), avec ses sous-onglets (dont « Reçues ») : saisie, validation qui crée les produits suivis en stock, lot d’occasion, frais d’approche, pièces et contrôle de leurs fichiers.",
+   "paths": [
+    "app/Domain/Achats/**/*{Achat,Fournisseur,Piece,Ecart,FicheDeSaisie,FraisDApproche,FichierEnControle}*",
+    "app/Domain/Stock/**/*{Achat,Fournisseur,Piece,Ecart,FicheDeSaisie,FraisDApproche,FichierEnControle}*",
+    "app/Filament/App/**/*{Achat,Fournisseur,Piece,Ecart,FicheDeSaisie,FraisDApproche,FichierEnControle}*",
+    "app/Policies/*{Achat,Fournisseur,Piece,Ecart,FicheDeSaisie,FraisDApproche,FichierEnControle}*",
+    "tests/**/*{Achat,Fournisseur,Piece,Ecart,FicheDeSaisie,FraisDApproche,FichierEnControle}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/versions-des-regles-fiscales",
+    "commun/stock",
+    "commun/tva-sur-la-marge",
+    "commun/calcul-des-ventes",
+    "commun/facture-electronique",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L17",
+    "L40",
+    "L79"
+   ]
+  },
+  {
+   "id": "etablissement/commandes-aux-fournisseurs",
+   "titre": "Commandes aux fournisseurs",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Commandes",
+     "sorte": "page hors menu",
+     "comptes": "Bouton de la page « Factures d’achat » (`boutons-par-ecran.tsv`) ; selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/commandes-aux-fournisseurs"
+   ],
+   "description": "Commandes aux fournisseurs (série « BC ») : nouvelle commande, proposition depuis le stock bas, commande reprise dans une facture d’achat.",
+   "paths": [
+    "app/Domain/Achats/**/*Commande*",
+    "app/Filament/App/**/*Commande*",
+    "app/Policies/*Commande*",
+    "tests/**/*Commande*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/lecture-seule-et-fermeture",
+    "commun/stock",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L93"
+   ]
+  },
+  {
+   "id": "etablissement/avoirs-fournisseur",
+   "titre": "Avoirs fournisseur",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Avoirs fournisseur",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/avoirs-fournisseur"
+   ],
+   "description": "Avoirs reçus des fournisseurs (route `avoirs-fournisseur`) et modification d’un achat.",
+   "paths": [
+    "app/Domain/Achats/**/*AvoirFournisseur*",
+    "app/Domain/Stock/**/*AvoirFournisseur*",
+    "app/Filament/App/**/*AvoirFournisseur*",
+    "app/Policies/*AvoirFournisseur*",
+    "tests/**/*AvoirFournisseur*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/stock",
+    "commun/calcul-des-ventes",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L18"
+   ]
+  },
+  {
+   "id": "etablissement/inventaire-d-ouverture",
+   "titre": "Inventaire d’ouverture",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Inventaire d’ouverture",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/inventaire-d-ouverture"
+   ],
+   "description": "Inventaire d’ouverture de l’établissement (route `inventaire-ouverture`) : saisie ou import, application qui crée les produits suivis en stock.",
+   "paths": [
+    "app/Domain/Stock/**/*Inventaire*",
+    "app/Filament/App/**/*Inventaire*",
+    "app/Policies/*Inventaire*",
+    "tests/**/*Inventaire*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/stock",
+    "commun/calcul-des-ventes",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L19",
+    "L78"
+   ]
+  },
+  {
+   "id": "etablissement/livre-de-police",
+   "titre": "Livre de police",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Livre de police",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, vendeur. Accès : établissement qui tient un livre de police ; lecture du livre et rachats selon les autorisations (`livre-de-police-et-occasion.md`, « Lecture du livre »)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/livre-de-police"
+   ],
+   "description": "Livre de police de l’établissement (route `livre-de-police`) : rachats et bons de rachat, numéro d’ordre, lots, consultations et présentation du livre, registre des métaux précieux. Le livre, sa déclaration préalable, le registre des objets et le dépôt-vente, que montre aussi « Stock et occasions » de l’espace de la société, sont dans `commun/livre-de-police` ; la déclaration préalable et ses pièces sont des tables de `societe/stock-et-occasions`, qui porte L42 et L44.",
+   "paths": [
+    "app/Domain/Occasion/**",
+    "app/Filament/App/**/*{Rachat,LivreDePolice,Deposant,DepotVente,Occasion}*",
+    "app/Policies/*{Rachat,LivreDePolice,Deposant,DepotVente,Occasion}*",
+    "tests/**/*{Rachat,LivreDePolice,Deposant,DepotVente,Occasion}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/tva-sur-la-marge",
+    "commun/calcul-des-ventes",
+    "commun/livre-de-police",
+    "commun/encaissements",
+    "commun/journee-de-caisse",
+    "commun/stock",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L42",
+    "L43",
+    "L44",
+    "L106"
+   ]
+  },
+  {
+   "id": "etablissement/equipe-de-l-etablissement",
+   "titre": "Équipe de l’établissement",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Équipe de l’établissement",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : propriétaire, responsable et administrateur selon sa portée et ses autorisations (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/equipe"
+   ],
+   "description": "Comptes de l’établissement (route `equipe`) : vendeurs et observateurs, leurs autorisations, accès redonné, identifiant montré selon les règles.",
+   "paths": [
+    "app/Domain/Authorization/**",
+    "app/Filament/App/**/*{Equipe,Affectation,Autorisation}*",
+    "app/Policies/*{Equipe,Affectation,Autorisation}*",
+    "tests/**/*{Equipe,Affectation,Autorisation}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/a-faire",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L04",
+    "L12"
+   ],
+   "meres_en_renvoi": [
+    "comptes-et-equipe.md:16"
+   ]
+  },
+  {
+   "id": "etablissement/postes-reconnus",
+   "titre": "Postes reconnus",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Postes reconnus",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, propriétaire d’un cabinet (établissement du cabinet). Accès : propriétaire, responsable de l’établissement et administrateur autorisé à nommer et retirer les responsables (`connexion-et-securite.md`)."
+    },
+    {
+     "libelle": "Postes reconnus (lien du profil)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire, responsable de l’établissement et administrateur autorisé à nommer et retirer les responsables, depuis leur profil ; le profil ne montre les postes qu’en lecture"
+    }
+   ],
+   "vient_de": [
+    "etablissement/postes-reconnus"
+   ],
+   "description": "Postes reconnus de l’établissement (route `postes-reconnus`) : reconnaître ce navigateur, retirer un poste et fermer ses sessions, retrait d’office après 13 mois.",
+   "paths": [
+    "app/Domain/Tenancy/**",
+    "app/Filament/App/**/*Poste*",
+    "app/Policies/*Poste*",
+    "tests/**/*Poste*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L07"
+   ],
+   "meres_en_renvoi": [
+    "connexion-et-securite.md:68"
+   ]
+  },
+  {
+   "id": "etablissement/factures-et-devis",
+   "titre": "Réglages · Factures et devis",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Factures et devis",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`) ; les autres le lisent (vue d’un observateur dans la maquette)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/reglages-factures-et-devis"
+   ],
+   "description": "Réglages des documents de l’établissement (route `reglages/factures-et-devis`) : délai de paiement et « Fin de mois », validité et conditions des devis, logo et aperçu du PDF, réglages d’un établissement « Chantiers ».",
+   "paths": [
+    "app/Domain/Facturation/**/*{ReglagesFactures,Logo}*",
+    "app/Filament/App/**/*{ReglagesFactures,Logo}*",
+    "app/Policies/*{ReglagesFactures,Logo}*",
+    "tests/**/*{ReglagesFactures,Logo}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/lecture-seule-et-fermeture",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L21"
+   ]
+  },
+  {
+   "id": "etablissement/prix-de-vente",
+   "titre": "Réglages · Prix de vente",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Prix de vente",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur. Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/prix-de-vente"
+   ],
+   "description": "Réglage des prix de vente de l’établissement (route `reglages/prix-de-vente`) : formules d’arrondi et essai, appliqués aux produits suivis en stock, seuil et pourcentage de la remise de fidélité (`commun/calcul-des-ventes`).",
+   "paths": [
+    "app/Domain/Catalogue/**/*{PrixDeVente,Arrondi,Bareme}*",
+    "app/Filament/App/**/*{PrixDeVente,Arrondi,Bareme}*",
+    "app/Policies/*{PrixDeVente,Arrondi,Bareme}*",
+    "tests/**/*{PrixDeVente,Arrondi,Bareme}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/calcul-des-ventes",
+    "commun/lecture-seule-et-fermeture",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L19"
+   ]
+  },
+  {
+   "id": "etablissement/relances",
+   "titre": "Réglages · Relances",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Relances",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, administrateur, responsable, observateur, propriétaire d’un cabinet (établissement du cabinet). Accès : selon les autorisations d’établissement cochées (`comptes-et-equipe.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/relances"
+   ],
+   "description": "Relances des factures impayées (route `reglages/relances`) : réglage des relances et envois, lien de paiement joint à la relance.",
+   "paths": [
+    "app/Domain/Facturation/**/*{Relance,Envoi,Envoy,DocumentMail,FacturesPasseesEnRetard}*",
+    "app/Filament/App/**/*{Relance,Envoi,Envoy,DocumentMail,FacturesPasseesEnRetard}*",
+    "app/Policies/*{Relance,Envoi,Envoy,DocumentMail,FacturesPasseesEnRetard}*",
+    "tests/**/*{Relance,Envoi,Envoy,DocumentMail,FacturesPasseesEnRetard}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/documents-de-vente",
+    "commun/lien-de-paiement",
+    "commun/lecture-seule-et-fermeture",
+    "commun/encaissements",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet"
+   ],
+   "lots": [
+    "L27",
+    "L22"
+   ],
+   "meres_en_renvoi": [
+    "catalogue.md:18"
+   ]
+  },
+  {
+   "id": "etablissement/paiement-en-ligne",
+   "titre": "Paiement en ligne",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Paiement en ligne",
+     "sorte": "entrée de menu",
+     "comptes": "Menus de la maquette : propriétaire, responsable, propriétaire d’un cabinet (établissement du cabinet). Accès : propriétaire et responsable, en lecture de l’état du compte Stripe qui sert à l’établissement (vue du responsable dans la maquette) ; le compte se connecte et se coupe dans « Intégrations » de l’espace de la société (`integrations-et-paiement-en-ligne.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/factures",
+    "etablissement/paiement-en-ligne"
+   ],
+   "description": "Page « Paiement en ligne » de l’établissement : état du compte Stripe qui sert à l’établissement (compte de la société ou compte propre), paiements en ligne reçus, contestations, remboursements signalés et versements du prestataire, notifications de Stripe et leurs e-mails aux comptes de la société. Les règles du paiement d’une facture par un lien, que suivent aussi la page publique du lien, les factures, les paiements et les avoirs, sont dans `commun/lien-de-paiement`.",
+   "paths": [
+    "app/Integrations/PaiementEnLigne/**",
+    "app/Domain/PaiementEnLigne/**",
+    "app/Http/Controllers/PaiementEnLigne/**",
+    "app/Filament/App/**/*PaiementEnLigne*",
+    "tests/**/*PaiementEnLigne*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/demandes-repetees",
+    "commun/documents-de-vente",
+    "commun/lien-de-paiement",
+    "commun/double-authentification",
+    "commun/a-faire",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet",
+    "commun/commission-du-paiement-en-ligne"
+   ],
+   "lots": [
+    "L82",
+    "L22"
+   ]
+  },
+  {
+   "id": "etablissement/lien-de-paiement",
+   "titre": "Lien de paiement",
+   "espace": "etablissement",
+   "boutons": [
+    {
+     "libelle": "Lien de paiement",
+     "sorte": "page hors menu",
+     "comptes": "Tout visiteur qui a le lien d’une facture (`/payer/<uuid public>.<secret>`), sans compte ni session ; puis la page de Stripe et le retour de Stripe (`integrations-et-paiement-en-ligne.md`)."
+    }
+   ],
+   "vient_de": [
+    "etablissement/factures",
+    "etablissement/paiement-en-ligne"
+   ],
+   "description": "Page publique du lien de paiement d’une facture : ce qu’elle montre de la facture, choix des traceurs de Stripe, passage à la page de Stripe et retour (réussi, refusé, en attente), et ses états (payée, réglée autrement, expirée, sept jours d’un devis signé hors de l’établissement, indisponible, introuvable).",
+   "paths": [
+    "app/Domain/PaiementEnLigne/**/*{LienDePaiement,LienPaiement,Passage}*",
+    "app/Http/Controllers/**/*{LienDePaiement,Payer}*",
+    "resources/views/**/*{lien-de-paiement,payer}*",
+    "tests/**/*{LienDePaiement,PageDuLien,Passage}*"
+   ],
+   "communs": [
+    "commun/isolation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/vitesse-et-tables-de-totaux",
+    "commun/emails-audit-et-fichiers",
+    "commun/conservation",
+    "commun/outillage",
+    "commun/organisation",
+    "commun/lien-de-paiement",
+    "commun/demandes-repetees",
+    "commun/documents-de-vente",
+    "commun/lecture-seule-et-fermeture",
+    "commun/tables-de-la-base",
+    "commun/securite-de-la-base",
+    "commun/fichiers-recus-et-place",
+    "commun/fonctions-de-la-societe",
+    "commun/ce-que-voit-un-cabinet",
+    "commun/commission-du-paiement-en-ligne"
+   ],
+   "lots": [
+    "L82"
+   ]
+  }
+ ],
+ "parties_d_autres_espaces": [
+  {
+   "bouton": "Charges de l’établissement",
+   "partie": "societe/charges",
+   "raison": "Mêmes données que la page « Charges » de la société (charges et notes de frais), lues pour cet établissement : une partie, deux vues (étude précédente, cas 1)."
+  },
+  {
+   "bouton": "Mes notes de frais",
+   "partie": "societe/charges",
+   "raison": "Le vendeur y saisit ses notes de frais, qui sont des charges de la société : mêmes données que « Charges » (`charges-et-tva.md`)."
+  },
+  {
+   "bouton": "Fournisseurs",
+   "partie": "societe/fournisseurs",
+   "raison": "Les fournisseurs sont des fiches de la société (`BelongsToSociete`), montrées dans le panneau : mêmes données que « Fournisseurs » de la société."
+  },
+  {
+   "bouton": "Coordonnées",
+   "partie": "societe/etablissements",
+   "raison": "Coordonnées de l’établissement : mêmes données que sa fiche dans « Établissements » de la société."
+  },
+  {
+   "bouton": "Données personnelles",
+   "partie": "societe/donnees-personnelles",
+   "raison": "Demandes des personnes : la demande est de la société ; le responsable n’y voit que celles notées depuis une fiche de son établissement (`donnees-personnelles.md`)."
+  },
+  {
+   "bouton": "Stock et occasions · Registres et occasions (espace de la société) : récépissé de la déclaration préalable, livres de la société, registre des objets, dépôt-vente",
+   "partie": "societe/stock-et-occasions",
+   "raison": "Ces écrans (E12.2-avant-recepisse, E12.2-livre-societe, E12.2-ouvrir-un-livre, N12.2-historique-recepisses-declaration-prealable, N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph, E12.3-registre-des-objets, N12.3-registre-objets-*, E12.4-*, F12.12-depot-vente) restent dans la partie de la société ; leurs règles, que suit aussi `etablissement/livre-de-police`, sont dans `commun/livre-de-police` (livre-de-police-et-occasion.md:15 à :24, :77, :78 à :87), et la déclaration préalable, qui appartient à la société (:16), a ses tables `declarations_prealables` et `pieces_declaration_prealable` à faire passer dans `societe/stock-et-occasions` : elles restent dans `etablissement/livre-de-police` tant que cette partie ne les liste pas."
+  },
+  {
+   "bouton": "Identité · Attestations d’assurance (espace de la société)",
+   "partie": "societe/identite",
+   "raison": "Les onglets de dépôt des attestations d’assurance décennale (E8.7-identite-attestations, N8.10-attestations-d-assurance*, N8.10-deposer-une-attestation*, N8.10-etablissements-couverts, N8.10-apercu-pdf-attestation-assurance-deposee) sont des onglets de l’écran « Identité » et restent dans sa partie ; l’établissement lit l’attestation qui le couvre dans `etablissement/attestations-d-assurance`, et les règles sont dans `commun/chantiers` (hebergement-chantiers-location.md:91 à :95, S031)."
+  }
+ ],
+ "communs_proposes": [
+  {
+   "id": "commun/calcul-des-ventes",
+   "sujet": "Calcul des ventes : prix TTC et arrondis, TVA ligne par ligne, taux, remises (remise de fidélité comprise), barème et seuil de revente à perte, éco-contribution et copie privée, débours, acomptes, autoliquidation ; suit chaque ticket, facture, avoir et devis de toutes les parties qui vendent.",
+   "vient_de": [
+    "commun:calculs",
+    "etablissement/calcul-des-ventes",
+    "etablissement/clients",
+    "etablissement/livre-de-police"
+   ],
+   "paths": [
+    "**/*{Prix,Tva,Taux,Arrondi,Remise,Montant,Bareme,Calcul,Exoneration,Acompte,Fidelite}*",
+    "**/*{Prix,Tva,Taux,Arrondi,Remise,Montant,Bareme,Calcul,Exoneration,Acompte,Fidelite}*/**",
+    "app/Domain/Facturation/**/*{ConstructeurLigne,TableauDesLignes,NatureLigne,Derogation,Quantite,SaisieDecimale,VentileLaTva}*"
+   ],
+   "taille_estimee": 33748,
+   "meres_en_renvoi": [
+    "catalogue.md:18"
+   ]
+  },
+  {
+   "id": "commun/ventes-hors-de-france",
+   "sujet": "Ventes hors de France et territoires : natures des ventes hors de France, exportation et détaxe, livraisons intracommunautaires, ventes à distance, prestations à l’étranger, territoires (DOM, Guyane, Mayotte, Saint-Martin et sa TGCA, Saint-Barthélemy, Saint-Pierre-et-Miquelon) ; suit la caisse, les factures, les avoirs, les devis, les clôtures et l’e-reporting.",
+   "vient_de": [
+    "etablissement/ventes-hors-de-france"
+   ],
+   "paths": [
+    "**/*{Territoire,Tgca,Export,Vies,Nature,Detaxe,VenteADistance,Collectivite}*",
+    "**/*{Territoire,Tgca,Export,Vies,Nature,Detaxe,VenteADistance,Collectivite}*/**"
+   ],
+   "taille_estimee": 32869
+  },
+  {
+   "id": "commun/tva-sur-la-marge",
+   "sujet": "TVA sur la marge des biens d’occasion : base et calcul objet par objet, dépôt-vente, option pour le régime général, globalisation et relevé de la marge globale, facture d’un particulier et lot d’un professionnel, produit d’occasion ; suit la caisse, les factures, les avoirs, les devis, les clôtures, les produits, les factures d’achat et le livre de police.",
+   "vient_de": [
+    "etablissement/livre-de-police"
+   ],
+   "paths": [
+    "**/*{Marge,Occasion,DepotVente,Globalisation}*",
+    "**/*{Marge,Occasion,DepotVente,Globalisation}*/**"
+   ],
+   "taille_estimee": 11486,
+   "meres_en_renvoi": [
+    "livre-de-police-et-occasion.md:14"
+   ]
+  },
+  {
+   "id": "commun/documents-de-vente",
+   "sujet": "Documents de vente communs au ticket, à la facture, à l’avoir et au devis : qui vend et ce que voit un vendeur, client figé, numérotation et séries, date de la livraison ou de la prestation, identité imprimée, PDF et modèles, mentions de TVA, ligne sur la marge, Saint-Martin, émission et règlements imprimés, acomptes, autres lignes et notes, une ligne par produit, documents de la caisse sécurisée et remise du ticket.",
+   "vient_de": [
+    "etablissement/caisse-securisee",
+    "etablissement/factures",
+    "etablissement/reglages-factures-et-devis"
+   ],
+   "paths": [
+    "resources/views/{factures,devis,avoirs,recus}/pdf.blade.php",
+    "resources/views/devis/document.blade.php",
+    "resources/views/documents/pdf/**",
+    "**/*{Sequence,Numerotation,Mention}*",
+    "**/*{Sequence,Numerotation,Mention}*/**",
+    "app/Domain/Facturation/**/*{FacturePdf,AvoirPdf,DevisPdf,RecuPaiementPdf,MiseEnPage,PiedDePage,Emetteur,FigeLeClient,FigeSonEmetteur,CopieClient,GardesDesDocumentsEmis,DocumentNumbering,TypeDocument,DocumentChiffre,DocumentTrouve,FactureEmise,AvoirEmis}*"
+   ],
+   "taille_estimee": 27323,
+   "meres_en_renvoi": [
+    "comptes-et-equipe.md:16",
+    "caisse-et-clotures.md:16"
+   ]
+  },
+  {
+   "id": "commun/lien-de-paiement",
+   "sujet": "Paiement d’une facture par un lien Stripe : prestataire et principes (hors des services de paiement, Stripe.js sur la seule page publique, données envoyées), lien de paiement, passage et confirmation, après le paiement (contestation, contre-passation, remboursement signalé), société suspendue, mode « Paiement en ligne » des paiements, entrées de l’« À faire », lois à relire du lot L82 ; suit la page publique du lien, la page « Paiement en ligne », les factures, les paiements, les avoirs, les relances, les devis, les clôtures et le tableau de bord.",
+   "vient_de": [
+    "etablissement/paiement-en-ligne"
+   ],
+   "paths": [
+    "**/*{PaiementEnLigne,LienDePaiement,PassageAuPrestataire,Prestataire,VersementPrestataire,RemboursementSignale,Stripe}*",
+    "**/*{PaiementEnLigne,LienDePaiement,PassageAuPrestataire,Prestataire,VersementPrestataire,RemboursementSignale,Stripe}*/**"
+   ],
+   "taille_estimee": 22299,
+   "meres_en_renvoi": [
+    "paiements-et-avoirs.md:14"
+   ]
+  },
+  {
+   "id": "commun/lien-du-devis",
+   "sujet": "Lien d’un devis envoyé et réponse du client (lien secret, lecture du devis, acceptation en deux temps, refus, rétractation en ligne, cachet du PDF, e-mail d’un envoi dont le lien ne vaut plus, aucun relevé des ouvertures) ; suit la page publique du lien et la fiche, l’envoi et le PDF du devis.",
+   "vient_de": [
+    "etablissement/devis"
+   ],
+   "paths": [
+    "**/*{LienDuDevis,ReponseDuDevis,ReponseAuDevis,RepondreAuDevis}*",
+    "**/*{LienDuDevis,ReponseDuDevis,ReponseAuDevis,RepondreAuDevis}*/**"
+   ],
+   "taille_estimee": 4762
+  },
+  {
+   "id": "commun/livre-de-police",
+   "sujet": "Livre de police partagé entre l’établissement et l’espace de la société : le livre et sa déclaration préalable, lecture et présentation du livre, registre des objets, dépôt-vente (contrat, « Régler le déposant », « Prolonger », « Rendre l’objet ») ; suit `etablissement/livre-de-police` et « Stock et occasions » de l’espace de la société. Il porte aussi la ligne mère du thème, livre-de-police-et-occasion.md:14 (sans « Objets d’occasion », ni livre de police, ni rachat, ni dépôt-vente, ni vente sur la marge).",
+   "vient_de": [
+    "etablissement/livre-de-police"
+   ],
+   "paths": [
+    "**/*{LivreDePolice,LivrePolice,DeclarationPrealable,DepotVente,Deposant,Restitution,RegistreDesObjets,PresentationLivre,ConsultationLivre}*",
+    "**/*{LivreDePolice,LivrePolice,DeclarationPrealable,DepotVente,Deposant,Restitution,RegistreDesObjets,PresentationLivre,ConsultationLivre}*/**"
+   ],
+   "taille_estimee": 9456
+  },
+  {
+   "id": "commun/encaissements",
+   "sujet": "Encaissements : modes de règlement, titres-restaurant et chèques-vacances, espèces et leurs plafonds, qui encaisse, acompte, crédit d’avoir, mode préféré d’un client ; suit la caisse, les factures, les devis, les paiements, les avoirs, les clients, le livre de police, les retenues et les contrats de location. Il porte aussi la ligne mère du thème, paiements-et-avoirs.md:14 (le montant d’un paiement est égal au total imputé).",
+   "vient_de": [
+    "etablissement/avoirs",
+    "etablissement/caisse",
+    "etablissement/clients",
+    "etablissement/paiements"
+   ],
+   "paths": [
+    "**/*{Encaiss,ModePaiement,Reglement,Especes,TitreRestaurant,CreditDAvoir}*",
+    "**/*{Encaiss,ModePaiement,Reglement,Especes,TitreRestaurant,CreditDAvoir}*/**"
+   ],
+   "taille_estimee": 11647,
+   "meres_en_renvoi": [
+    "catalogue.md:18",
+    "caisse-et-clotures.md:16"
+   ]
+  },
+  {
+   "id": "commun/journee-de-caisse",
+   "sujet": "Journée de caisse : calendrier de l’établissement (journée de caisse, date des documents, année des numéros) et clôture du jour (« Fermer ma caisse », relevé d’une caisse personnelle, refus des ventes après la clôture, clôture automatique, ticket Z de chaque jour) ; suit les clôtures, les caisses, la caisse, les factures, les avoirs, les paiements, les devis, les contrats de location et le livre de police. Il porte aussi la ligne mère du thème, caisse-et-clotures.md:16 (une seule caisse par établissement).",
+   "vient_de": [
+    "etablissement/caisses-et-clotures"
+   ],
+   "paths": [
+    "**/*{JourneeDeCaisse,JourneesDeCaisse,CloturerLesJournees,GardesDesClotures,FermerSaCaisse}*",
+    "**/*{JourneeDeCaisse,JourneesDeCaisse,CloturerLesJournees,GardesDesClotures,FermerSaCaisse}*/**"
+   ],
+   "taille_estimee": 3510
+  },
+  {
+   "id": "commun/hebergement",
+   "sujet": "Hébergement : taxe de séjour au réel (tarifs, calcul par nuit, ligne « Taxe de séjour » de chaque ticket ou facture, exonérations) et documents d’un hébergement ; suit la caisse, les factures, les avoirs, les devis, la taxe de séjour et les séjours en cours.",
+   "vient_de": [
+    "etablissement/hebergement"
+   ],
+   "paths": [
+    "**/*{TaxeDeSejour,Sejour,Hebergement,Nuitee}*",
+    "**/*{TaxeDeSejour,Sejour,Hebergement,Nuitee}*/**"
+   ],
+   "taille_estimee": 6059
+  },
+  {
+   "id": "commun/chantiers",
+   "sujet": "Chantiers : avoir sur une situation, mention de certification du taux réduit ou intermédiaire, attestation d’assurance décennale jointe aux documents ; suit les chantiers, les retenues, les devis, les factures, les avoirs, les attestations d’assurance et l’identité de la société.",
+   "vient_de": [
+    "etablissement/chantiers"
+   ],
+   "paths": [
+    "**/*{Chantier,Situation,Certification,AttestationAssurance,Avenant}*",
+    "**/*{Chantier,Situation,Certification,AttestationAssurance,Avenant}*/**"
+   ],
+   "taille_estimee": 4722
+  }
+ ],
+ "regles": [
+  {
+   "id": "abonnements-formules.md:25",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "achats-et-stock.md:20",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "achats-et-stock.md:21",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:22",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:23",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:24",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:25",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:26",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:27",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:28",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:29",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:30",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:31",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:32",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:33",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:34",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:35",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:36",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:42",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:43",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:44",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:45",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:46",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:47",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:54",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:55",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:56",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:57",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:58",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:59",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:60",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "achats-et-stock.md:61",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:62",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:63",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:64",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:65",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:67",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:68",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:69",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:70",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:71",
+   "partie": "commun/stock"
+  },
+  {
+   "id": "achats-et-stock.md:96",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:97",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:98",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:99",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:100",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:101",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:102",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:103",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:104",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:105",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:106",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:107",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:108",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:109",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:110",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:111",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:112",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "achats-et-stock.md:113",
+   "partie": "etablissement/commandes-aux-fournisseurs"
+  },
+  {
+   "id": "achats-et-stock.md:114",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "caisse-et-clotures.md:16",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:17",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:18",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:19",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "caisse-et-clotures.md:20",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "caisse-et-clotures.md:21",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "caisse-et-clotures.md:22",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "caisse-et-clotures.md:23",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:24",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:25",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:26",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:27",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:28",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "caisse-et-clotures.md:29",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:30",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:35",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:36",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:37",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:38",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:39",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:40",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:41",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:42",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:43",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:44",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:45",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:46",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:47",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:48",
+   "partie": "commun/journee-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:49",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:50",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:51",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:52",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:53",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:54",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:55",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:56",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:57",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:58",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:59",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:60",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:61",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:62",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:63",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:64",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:65",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:66",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:67",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:68",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:69",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:70",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:71",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:72",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:73",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:74",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:75",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:76",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:77",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:78",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:79",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:80",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:81",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:82",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:83",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "caisse-et-clotures.md:84",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "caisse-et-clotures.md:85",
+   "partie": "etablissement/les-caisses"
+  },
+  {
+   "id": "caisse-et-clotures.md:86",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:87",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:88",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:89",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:90",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:91",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:92",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:93",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:94",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:95",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:96",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:97",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:98",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:99",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:100",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:101",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:102",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:103",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:104",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:105",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:106",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "caisse-et-clotures.md:107",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:108",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:109",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:110",
+   "partie": "etablissement/clotures-de-caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:112",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "caisse-et-clotures.md:113",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:114",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:115",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:116",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:117",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:118",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "caisse-et-clotures.md:119",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "caisse-et-clotures.md:120",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "catalogue.md:18",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:19",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:20",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:21",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:22",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:23",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:24",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:25",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:26",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:27",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:28",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:29",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "catalogue.md:30",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:31",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:32",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:33",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:34",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:35",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:36",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:37",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:38",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:39",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:40",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:41",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:42",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:43",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:44",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "catalogue.md:47",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:48",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:49",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:50",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:51",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:52",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:53",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:54",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:60",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:61",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:62",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:63",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:64",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:65",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:70",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:71",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:72",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:73",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:74",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:75",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:76",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:77",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:78",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:79",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:80",
+   "partie": "etablissement/clients"
+  },
+  {
+   "id": "catalogue.md:81",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:82",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "catalogue.md:83",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "comptes-et-equipe.md:49",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:50",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:51",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:52",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:53",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:54",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:55",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:72",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:73",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:74",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:75",
+   "partie": "etablissement/equipe-de-l-etablissement"
+  },
+  {
+   "id": "comptes-et-equipe.md:92",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "comptes-et-equipe.md:93",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "devis.md:16",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:17",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:18",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:19",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:20",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:21",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:22",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:23",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:24",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:25",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:26",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:27",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:28",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:29",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:30",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:31",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:32",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:33",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:34",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:35",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:36",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:37",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:38",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:39",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:40",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:41",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:42",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:43",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:44",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:45",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:46",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:47",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:48",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:49",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:50",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:51",
+   "partie": "commun/lien-du-devis"
+  },
+  {
+   "id": "devis.md:52",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:53",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:54",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:55",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:56",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:57",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:58",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:59",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:60",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:61",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:62",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:63",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:64",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:65",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:66",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:67",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:68",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:69",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:70",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:71",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:72",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "devis.md:73",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "documents-de-vente.md:16",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:17",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:18",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:19",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:20",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:21",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:22",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:23",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:24",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:25",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:26",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:27",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:28",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:29",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:30",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:31",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:32",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:33",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:34",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:35",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:36",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:37",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:38",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:39",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:40",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:41",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:42",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:43",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:44",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:45",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:46",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:47",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:48",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:49",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:50",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:51",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:52",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:53",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:54",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:55",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:56",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:57",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:58",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:59",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:60",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:61",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:62",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:63",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:64",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:65",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:66",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:67",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:68",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:69",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:70",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:71",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:72",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:73",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:74",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:75",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:76",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:77",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:78",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:79",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:80",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:81",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:82",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:83",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:84",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:85",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:86",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:87",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:88",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:89",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:90",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:91",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:92",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:93",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:94",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:95",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:96",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:97",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:98",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:99",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:100",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:101",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:102",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:103",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:104",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:105",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:106",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:107",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:108",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:109",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:110",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:111",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:112",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:113",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:114",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:115",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "documents-de-vente.md:116",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:117",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:118",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:119",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:120",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:121",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:122",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:123",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:124",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:125",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:126",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:127",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:128",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:129",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "documents-de-vente.md:130",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "documents-de-vente.md:131",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:132",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:133",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:134",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:135",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:136",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:137",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:138",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:139",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:140",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:141",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:142",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:143",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "documents-de-vente.md:144",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "emails-audit-fichiers.md:20",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "emails-audit-fichiers.md:21",
+   "partie": "etablissement/produits"
+  },
+  {
+   "id": "emails-audit-fichiers.md:28",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:23",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:24",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:25",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:26",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:27",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:28",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:29",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:30",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:31",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:32",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:33",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:34",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:35",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:36",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:37",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:38",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:39",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:40",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:41",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:42",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:43",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:44",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:45",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:46",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:47",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:48",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:49",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:50",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:51",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:52",
+   "partie": "commun/hebergement"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:53",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:54",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:55",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:56",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:57",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:58",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:59",
+   "partie": "etablissement/sejours-en-cours"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:60",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:61",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:62",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:63",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:64",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:65",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:66",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:67",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:68",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:69",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:70",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:71",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:72",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:73",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:74",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:75",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:76",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:77",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:78",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:79",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:80",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:81",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:82",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:83",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:84",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:85",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:86",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:87",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:88",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:89",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:90",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:91",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:92",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:93",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:94",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:95",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:96",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:97",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:98",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:99",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "hebergement-chantiers-location.md:100",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:16",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:17",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:18",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:19",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:20",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:21",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:22",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:32",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:33",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:34",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:35",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:36",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:37",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:38",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:39",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:40",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:41",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:42",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:43",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:44",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:45",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:46",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:47",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:49",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:50",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:51",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:52",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:53",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:57",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:59",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:61",
+   "partie": "etablissement/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:62",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:63",
+   "partie": "etablissement/lien-de-paiement"
+  },
+  {
+   "id": "integrations-et-paiement-en-ligne.md:64",
+   "partie": "etablissement/paiement-en-ligne"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:14",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:15",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:16",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:17",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:18",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:19",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:20",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:21",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:22",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:23",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:24",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:25",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:26",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:27",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:28",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:29",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:30",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:31",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:32",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:33",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:34",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:35",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:36",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:37",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:38",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:39",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:40",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:41",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:42",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:43",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:44",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:45",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:46",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:47",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:48",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:49",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:50",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:51",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:52",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:53",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:54",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:55",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:56",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:57",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:58",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:59",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:60",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:61",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:62",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:63",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:64",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:65",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:66",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:67",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:68",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:69",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:70",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:71",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:72",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:73",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:74",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:75",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:76",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:77",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:78",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:79",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:80",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:81",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:82",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:83",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:84",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:85",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:86",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:87",
+   "partie": "commun/livre-de-police"
+  },
+  {
+   "id": "livre-de-police-et-occasion.md:88",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:52",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "lois-a-relire.md:54",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "lois-a-relire.md:55",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "lois-a-relire.md:56",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "lois-a-relire.md:62",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "lois-a-relire.md:64",
+   "partie": "etablissement/caisse-securisee"
+  },
+  {
+   "id": "lois-a-relire.md:66",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "lois-a-relire.md:68",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "lois-a-relire.md:69",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "lois-a-relire.md:70",
+   "partie": "etablissement/factures"
+  },
+  {
+   "id": "lois-a-relire.md:72",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "lois-a-relire.md:74",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "lois-a-relire.md:75",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "lois-a-relire.md:76",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "lois-a-relire.md:78",
+   "partie": "etablissement/caisse"
+  },
+  {
+   "id": "lois-a-relire.md:80",
+   "partie": "etablissement/reglages-de-la-caisse"
+  },
+  {
+   "id": "lois-a-relire.md:82",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "lois-a-relire.md:84",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "lois-a-relire.md:85",
+   "partie": "etablissement/devis"
+  },
+  {
+   "id": "lois-a-relire.md:93",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "lois-a-relire.md:95",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "lois-a-relire.md:96",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "lois-a-relire.md:98",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "lois-a-relire.md:100",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "lois-a-relire.md:101",
+   "partie": "etablissement/taxe-de-sejour"
+  },
+  {
+   "id": "lois-a-relire.md:103",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "lois-a-relire.md:105",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "lois-a-relire.md:106",
+   "partie": "commun/chantiers"
+  },
+  {
+   "id": "lois-a-relire.md:127",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:129",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:130",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:132",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:134",
+   "partie": "etablissement/livre-de-police"
+  },
+  {
+   "id": "lois-a-relire.md:170",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "lois-a-relire.md:172",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "lois-a-relire.md:173",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "lois-a-relire.md:174",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "lois-a-relire.md:175",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "lois-a-relire.md:176",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "outillage.md:77",
+   "partie": "commun/documents-de-vente"
+  },
+  {
+   "id": "paiements-et-avoirs.md:14",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:15",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:16",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:17",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:18",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:19",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:20",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:21",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:22",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:23",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:24",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:25",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:26",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:27",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:28",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:29",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:30",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:31",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:32",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:33",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:34",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:35",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:36",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:37",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:38",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:39",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:40",
+   "partie": "commun/lien-de-paiement"
+  },
+  {
+   "id": "paiements-et-avoirs.md:41",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:42",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:43",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:44",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:45",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:46",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:47",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:48",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:49",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:50",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:51",
+   "partie": "commun/encaissements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:52",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:53",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:54",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:55",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:56",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:57",
+   "partie": "etablissement/paiements"
+  },
+  {
+   "id": "paiements-et-avoirs.md:58",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:59",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:60",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:61",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:62",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:63",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:64",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:65",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:66",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:67",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:68",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:69",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:70",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:71",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:72",
+   "partie": "etablissement/avoirs"
+  },
+  {
+   "id": "paiements-et-avoirs.md:77",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "id": "paiements-et-avoirs.md:78",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "id": "paiements-et-avoirs.md:79",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "id": "paiements-et-avoirs.md:80",
+   "partie": "etablissement/retenues-a-encaisser"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:14",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:15",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:16",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:17",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:18",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:19",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:20",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:21",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:22",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:23",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:26",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva-des-achats.md:27",
+   "partie": "etablissement/factures-d-achat"
+  },
+  {
+   "id": "prix-et-tva.md:123",
+   "partie": "etablissement/chantiers"
+  },
+  {
+   "id": "prix-et-tva.md:143",
+   "partie": "commun/calcul-des-ventes"
+  },
+  {
+   "id": "tableau-de-bord.md:68",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:69",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:70",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:71",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:72",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:73",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:74",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:75",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:76",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:77",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:78",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:79",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:80",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:81",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:82",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:83",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:84",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:85",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:86",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:87",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:88",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tableau-de-bord.md:89",
+   "partie": "etablissement/tableau-de-bord"
+  },
+  {
+   "id": "tva-sur-la-marge.md:17",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:18",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:19",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:20",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:21",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:22",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:23",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:24",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:25",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:26",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:27",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:28",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:29",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:30",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:31",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:32",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:33",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:34",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:35",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:36",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:37",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:38",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:39",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:40",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:41",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:42",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:43",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:44",
+   "partie": "commun/tva-sur-la-marge"
+  },
+  {
+   "id": "tva-sur-la-marge.md:45",
+   "partie": "commun/tva-sur-la-marge"
+  }
+ ]
+}

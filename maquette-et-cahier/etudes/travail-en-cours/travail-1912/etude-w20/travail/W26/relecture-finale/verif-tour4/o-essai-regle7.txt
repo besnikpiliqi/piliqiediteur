@@ -1,0 +1,3 @@
+acceptées par l'exception : 185 ; erreurs règle 7 d'avant : 185 ; identiques : True
+refusées après un seul changement (sur 185 ) : {'autre dossier': 185, 'non marqué': 185, 'mécanique': 185, 'hors table': 185, 'en-tête': 185, 'autre côté': 185}
+liens marqués « Autre exemple » dans la page construite : 185 / 185

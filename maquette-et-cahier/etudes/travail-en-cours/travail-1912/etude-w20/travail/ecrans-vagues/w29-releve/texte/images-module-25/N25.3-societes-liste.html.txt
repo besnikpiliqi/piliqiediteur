@@ -1,0 +1,77 @@
+Sociétés : liste
+Annotation de maquette · ne se code pas
+Nouvel écran · Liste des sociétés : un champ de recherche, des filtres par état et par type, 25 par page.
+Ajout · champ unique : SIREN (9 chiffres), SIRET (14 chiffres), dénomination (trois lettres au moins) ou adresse e-mail ; filtres par état (en attente de code, validée, suspendue, résiliée, révoquée, close) et par type ; 25 par page ; chaque société s'ouvre par son uuid (administration-de-l-editeur.md l. 84).
+Ajout · colonnes : dénomination, SIREN, type, état, nombre d'établissements, validée le ; jamais un montant, un nombre de documents ni une donnée d'activité (administration-de-l-editeur.md l. 44).
+Q25.9, recommandation appliquée (a) · la liste ne montre que l'identité et l'état de la société, jamais son activité (administration-de-l-editeur.md l. 44).
+Données fixes · sociétés de la maquette et des parties 20 à 24 ; SARL Atelier Nord, Brasserie du Quai : inventées.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations
+Ouvertures
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Sociétés
+Recherche par SIREN, SIRET, dénomination ou adresse e-mail
+SIREN, SIRET, dénomination ou adresse e-mail
+Chercher
+Toutes En attente de code Validée Suspendue Résiliée Révoquée Close
+Tous les types Entreprise Cabinet
+Dénomination
+SIREN
+Type
+État
+Établissements
+Validée le
+SAS Mobile Express 3f6abaff-1b2d…
+005 569 900
+Entreprise
+Validée
+6
+06/12/2026
+SARL Atelier Morel 3f6ad9ee-1b2e…
+001 122 332
+Entreprise
+Suspendue par l'éditeur
+1
+14/03/2027
+Cabinet Exemple 3f6af8dd-1b2f…
+009 900 119
+Cabinet
+Validée
+1
+02/02/2027
+SAS Maison Ferrand 3f6b17cc-1b30…
+007 788 995
+Entreprise
+Validée
+5
+21/05/2027
+SARL Atelier Nord 3f6b36bb-1b31…
+004 118 220
+Entreprise
+En attente de code
+2
+–
+Brasserie du Quai 3f6b55aa-1b32…
+006 371 298
+Entreprise
+Résiliée
+2
+09/09/2026
+Affichage de 1 à 6 sur 6 sociétés · 25 par page.

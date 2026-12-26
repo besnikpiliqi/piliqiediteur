@@ -1,0 +1,14 @@
+- vigilances_lcbft, beneficiaires_effectifs : la relation se désigne par le lien (lien_id), par la clé (societe_id, dossier_id, lien_id) → relations_dossier ; il ne change que quand le dossier se relie sans fin notée (tables-de-la-base-suite.md:19).
+- vigilances_lcbft : le délai de la revue par niveau n'a pas de valeur donnée ; choix : prochaine_revue_le vide tant que le cabinet n'a pas réglé son délai (equipe-du-cabinet.md:51).
+- vigilances_lcbft : l'accord du responsable du dispositif peut venir après la vigilance ; choix : la décision naît « en attente d'accord », puis passe à « acceptée » avec l'accord, ou à « refusée » (equipe-du-cabinet.md:24,30).
+- beneficiaires_effectifs : part en millionièmes, comme les parts d'associés, saisie par le cabinet et sans total exigé (equipe-du-cabinet.md:30).
+- qualites_membres_cabinet : la qualité prend fin au retrait du compte et se déclare de nouveau à sa réintégration, la preuve gardée cinq ans après le retrait (emails-audit-fichiers.md:121).
+- qualites_membres_cabinet, cabinets : l'attestation jointe et la preuve gardée par l'éditeur tiennent dans une même colonne ; la décision s'écrit par la fonction de la base des procédures de l'éditeur, jamais depuis le contexte du cabinet ; quand les deux existent, la ligne garde celle de la décision, l'autre restant au journal d'audit par son empreinte (cabinets.md:22).
+- cabinets : l'abonnement d'un cabinet et la date de son départ sont dans `abonnements` ; cabinets n'en porte rien (cabinets-suite.md:47,48).
+- À TRANCHER · invitations_cabinet : la règle donne 48 heures après la fin d'une invitation et sept jours après un refus, sans nommer une demande retirée ou expirée ; choix : sept jours pour celle-ci aussi, car le délai de 7 × 24 heures avant une nouvelle demande la lit (cabinets.md:96 ; conservation-et-effacements.md:30).
+- invitations_cabinet : une demande de la société ne porte ni cases ni établissements ; choix : le lien naît avec les cases par défaut et tous les établissements, que le propriétaire de la société règle ensuite (cabinets.md:55,62).
+- equipes_dossier : un changement de rôle clôt la ligne et en ouvre une autre, pour garder qui tenait quel rôle à la date d'une signature (equipe-du-cabinet.md:25,54).
+- liens_cabinet : une déclaration rattachée garde sa ligne et son identifiant ; son origine reste « declaration » (cabinets.md:85-90).
+- repartitions_provisions : sur une facture finale, la provision se déduit par la ligne « acompte » de `lignes_facture` ; la table ne sert qu'à la fin du lien (tables-de-la-base-suite.md:23).
+- repartitions_provisions : une facture d'acompte payée en partie ne se répartit qu'après l'avoir de son reste dû (cabinets-suite.md:61).
+- equipes_dossier : dans un dossier au lien terminé, seule la consultation se donne encore, pour l'ancien propriétaire à la transmission de la propriété (comptes-et-equipe.md:107 ; equipe-du-cabinet.md:58).

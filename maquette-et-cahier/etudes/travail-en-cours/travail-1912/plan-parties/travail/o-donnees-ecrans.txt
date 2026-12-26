@@ -1,0 +1,33 @@
+0 3563
+250 3563
+500 3563
+750 3563
+1000 3563
+1250 3563
+1500 3563
+1750 3563
+2000 3563
+2250 3563
+2500 3563
+2750 3563
+3000 3563
+3250 3563
+3500 3563
+3563 écrans relevés, 0 illisibles, 165 sans tableau, champ, terme, carte ni fenêtre
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.1-email-jeton-qui-expire-14-jours.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.1-email-jeton-qui-expire-3-jours.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.2-email-webhook-desactive.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.3-email-alerte-un-jeton-a-ete-cree.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/EM22.4-email-jeton-revoque.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.1-api-et-webhooks-aucun-jeton.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.1-api-et-webhooks-compte-sans-acces.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.1-api-et-webhooks-conditions.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-creer-un-client.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-limite-atteinte.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-lister-les-factures.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-paiement-en-especes-refuse.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.10-console-simuler-un-webhook.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.2-api-et-webhooks-etablissement-aucun-jeton.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.2-api-et-webhooks-etablissement-responsable.html
+SANS DONNÉE RELEVÉE	en-cours/images-module-22/N22.5-jeton-introuvable.html
+SANS DONNÉE RELEVÉE	en-co

@@ -1,0 +1,106 @@
+Contrôles · révision
+Annotation de maquette · ne se code pas
+Corrigé le 20/12/2026 · chaque cycle a son état (en cours, visée niveau 1, visée niveau 2, à revoir, sans objet) et le lien « Ouvrir la feuille » ; le niveau 3 devient la ligne « Révision de l'exercice : niveau 3 » ; la revue analytique cite le pourcentage du cabinet et le seuil de signification, chaque ligne menant à sa feuille ; le seuil se montre, avec « Fixer le seuil » ; le bouton « Viser au niveau 2 » de la page s'efface, un visa se donnant sur la feuille de son cycle (methodes-du-cabinet.md l. 36 et l. 39 à 52).
+Modernisé · Partie « Révision » de l'onglet « Contrôles » du dossier 0427, vue par Paul R., chef de mission.
+Ajout · les cycles de l'exercice, chacun avec son état et ses visas de niveau 1 (collaborateur comptable) et 2 (chef de mission) ; le niveau 3, que seul le signataire donne, est une ligne au-dessus des cartes ; le visa se donne sur la feuille du cycle (methodes-du-cabinet.md l. 42 à 51 ; equipe-du-cabinet.md l. 45).
+Ajout · la revue analytique (variations au-delà du pourcentage du cabinet et du seuil de signification), chaque ligne menant à sa feuille, les points en suspens, chacun avec sa question au client (partie 15), et la supervision du chef de mission (methodes-du-cabinet.md l. 44 et l. 45).
+Données fixes · soldes, seuil du cabinet de 15 % et explications sont fictifs ; les soldes de clients (103 662,00 €) et de fournisseurs (32 148,00 €) sont ceux de la balance de la partie 16.
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Exercice 2027 (en cours) L'exercice précédent se lit tant qu'il n'est pas clos.
+Révision · cycles de l'exercice 2027
+Révision de l'exercice : niveau 3 Le signataire la vise une fois chaque feuille visée au niveau 2. À faire
+Trésorerie 512 Visée niveau 2 Niveau 1 · Inès B. Niveau 2 · Paul R.
+Solde de l'exercice · du précédent 142 318,40 € · 96 870,15 €
+Variation +45 448,25 € (+46 %)
+Rapprochement au 30/11 ; 9 opérations à affecter · 3 pièces jointes
+Ouvrir la feuille
+Clients 411 Visée niveau 2 Niveau 1 · Inès B. Niveau 2 · Paul R.
+Solde de l'exercice · du précédent 103 662,00 € · 91 240,00 €
+Variation +12 422,00 € (+13 %)
+Balance âgée du 03/12 justifiée ; Studio Nord à relancer · 2 pièces jointes
+Ouvrir la feuille
+Fournisseurs 401 · 404 Visée niveau 1 Niveau 1 · Inès B.
+Solde de l'exercice · du précédent 32 148,00 € · 33 400,00 €
+Variation −1 252,00 € (-4 %)
+Factures reçues de novembre en cours de validation · 2 pièces jointes
+Ouvrir la feuille
+Immobilisations 21 · 28 Visée niveau 2 Niveau 1 · Inès B. Niveau 2 · Paul R.
+Solde de l'exercice · du précédent 184 200,00 € · 169 800,00 €
+Variation +14 400,00 € (+8 %)
+Plaqueuse de chants proposée en immobilisation · 1 pièce jointe
+Ouvrir la feuille
+Personnel 42 · 43 · 64 À revoir Niveau 1 · Inès B. · ne compte plus Niveau 2 · Paul R. · ne compte plus
+Solde de l'exercice · du précédent 243 750,00 € · 236 650,00 €
+Variation +7 100,00 € (+3 %)
+À revoir : les soldes ont changé depuis le visa du 03/12/2027 (645000 : 96 420,00 € → 97 210,00 €).
+Ouvrir la feuille
+Stocks et en-cours 3 · 71 Sans objet
+Aucun compte de ce cycle n'a de solde : cette feuille ne se vise pas.
+Ouvrir la feuille
+Autres cycles : État (TVA, IS), capitaux propres et emprunt (164000), liste complète en tableur.
+Revue analytique
+Seuil de signification 4 500,00 €, fixé le 28/11/2027 par Paul R. Fixer le seuil
+Achats de matières premières + 22 % sur 2026 (+ 8 800,00 €), au-delà de 15 % (réglage du cabinet) et du seuil de signification de 4 500,00 € : hausse du carnet de commandes (explication du client, 02/12/2027). Justifiée Ouvrir la feuille
+Charges de personnel + 3 % sur 2026 (+ 7 100,00 €), sous les 15 % du réglage du cabinet. Sous le seuil Ouvrir la feuille
+Locations et charges locatives + 18 % sur 2026 (+ 5 400,00 €), au-delà de 15 % (réglage du cabinet) et du seuil de signification de 4 500,00 € : une facture de régularisation 2026 reçue en 2027. À justifier Ouvrir la feuille
+Points en suspens
+Facture Scierie Durand SD-27-1184 comptabilisée deux fois Question au client posée le 01/12/2027, sans réponse. Voir la question
+Quincaillerie Martel : 223,80 € payés sans facture comptabilisée Question à poser au client. Poser la question au client
+Supervision
+Supervision du chef de mission Cycles relus par Paul R. : 6 sur 8 ; 2 restent à viser au niveau 2. 2 à viser

@@ -1,0 +1,10 @@
+[
+ {
+  "fichier": ".claude/rules/essai-suite.md",
+  "ligne": "nouveau",
+  "avant": "",
+  "apres": "# Essai, suite\n\n- Une règle.\n",
+  "raison": "essai",
+  "questions": []
+ }
+]

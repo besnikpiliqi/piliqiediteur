@@ -1,0 +1,60 @@
+Fiche d'un fournisseur · vue d'un administrateur d'une sélection
+Annotation de maquette · ne se code pas
+Nouveau · N4.2 · La fiche vue par un administrateur d'une sélection d'établissements : le tableau « Achats par établissement » ne montre que les établissements de sa portée, et la phrase grise ne dit rien d'une écriture faite hors de sa portée.
+Note · la fiche a été créée dans un établissement hors de la portée de cet administrateur : la phrase grise ne dit alors ni cet établissement, ni son auteur, ni sa date ; elle ne dit que ce qui s'est passé dans sa portée ( catalogue.md ).
+Source · catalogue.md : la société crée, modifie, archive et restaure ses fournisseurs ; seule cette page archive et restaure.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Distrimobile France
+Distrimobile France
+Modifier Archiver
+Nom
+Distrimobile France
+SIREN
+009 307 554
+SIRET
+009 307 554 87459
+N° de TVA
+FR60009307554
+Adresse
+12 rue de la Réunion, 75020 Paris
+Pays
+France métropolitaine
+Téléphone
+01 55 00 12 34
+E-mail
+[adresse masquée]
+Modifiée le 04/11/2027 dans Montreuil · Croix-de-Chavaux par H. Perrin.
+Achats par établissement
+Établissement
+Factures d'achat
+Avoirs fournisseur
+Total TTC
+Dernière facture
+Montreuil · Croix-de-Chavaux
+2
+0
+1 111,94 €
+13/11/2027
+Vincennes · Château
+1
+1
+286,20 €
+02/11/2027

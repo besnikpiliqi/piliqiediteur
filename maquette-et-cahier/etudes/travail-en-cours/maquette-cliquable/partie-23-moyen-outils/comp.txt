@@ -1,0 +1,178 @@
+## E23.1-fiche-facture-contestation.html | Fiche d’une facture : paiement en ligne contesté
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Lien de paiement[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action]
+## E23.1-fiche-facture-fenetre-lien-cree.html | Fiche d’une facture : lien créé
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Lien de paiement[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; B:Nouveau lien[fi-btn] ; B:Retirer le lien[fi-btn] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action] ; B:Copier le lien[fi-btn] ; B:Fermer[fi-btn]
+## E23.1-fiche-facture-fenetre-nouveau-lien.html | Fiche d’une facture : fenêtre « Nouveau lien »
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Lien de paiement[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; B:Nouveau lien[fi-btn] ; B:Retirer le lien[fi-btn] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action] ; B:Créer un nouveau lien[fi-btn] ; B:Annuler[fi-btn]
+## E23.1-fiche-facture-lien-devis-signe-hors-etablissement.html | Fiche d’une facture : lien refusé sous sept jours
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Lien de paiement[fi-btn] ; B:Avoir[fi-btn] ; B:Créer le lien[fi-btn] ; B:Fermer[fi-btn]
+## E23.1-fiche-facture-paiement-en-attente.html | Fiche d’une facture : paiement en ligne en attente
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Lien de paiement[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; B:Nouveau lien[fi-btn] ; B:Retirer le lien[fi-btn] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action]
+## E23.1-fiche-facture-paiement-en-ligne-recu.html | Fiche d’une facture : payée en ligne
+  B:Factures ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action]
+## E23.1-fiche-facture-remboursement-a-noter.html | Fiche d’une facture : remboursement à noter
+  B:Factures ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; B:Noter le remboursement[fi-btn] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action]
+## E23.1-lien-de-paiement-refus-compte-non-branche.html | Lien de paiement refusé : compte non branché
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action] ; B:Créer le lien[fi-btn] ; B:Fermer[fi-btn]
+## E23.1-lien-de-paiement-refus-devis.html | Lien de paiement refusé : devis
+  B:Devis ; B:Télécharger le PDF[fi-btn] ; B:Nouvelle version[fi-btn] ; B:Renvoyer par e-mail[fi-btn] ; B:Accepter[fi-btn] ; B:Refuser[fi-btn] ; B:Retirer le lien de réponse[fi-btn] ; B:Rappeler au client[fi-btn] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action] ; B:Créer le lien[fi-btn] ; B:Fermer[fi-btn]
+## E23.1-lien-de-paiement-refus-rien-a-payer.html | Lien de paiement refusé : facture soldée
+  B:Factures ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action] ; B:Créer le lien[fi-btn] ; B:Fermer[fi-btn]
+## E23.10-menu-societe-integrations.html | Menu de la société : « Intégrations »Janv. · CA HT : 112 983,75 €Févr.
+  B:Déconnexion[fi-btn] ; A:Voir la liste[bouton] ; A:Confirmer[p20-btn] ; A:Vérifié après appel[p20-btn] ; A:Ouvrir[bouton] ; A:Lire l’avis[bouton] ; A:Voir[bouton] ; A:Lire l’annonce[bouton] ; B:Corriger[fi-btn] ; B:Annuler la nomination[fi-btn] ; B:Garder[fi-btn] ; B:Voir[fi-btn] ; B:Créer ma démonstration[fi-btn] ; B:Modifier[fi-btn] ; B:Indiquer ou voir le crédit de TVA[fi-lk] ; B:Voir les chiffres[fi-lk] ; B:Voir les chiffres[fi-lk] ; B:Voir les chiffres[fi-lk] ; B:Cabinet comptable : Cabinet Exemple[fi-lk] ; B:10[fi-lk] ; B:2 brouillons de facture · 1 devis qui ex[fi-lk] ; B:10[fi-lk] ; B:2 brouillons de facture · 1 devis qui ex[fi-lk] ; B:6[fi-lk] ; B:2 brouillons de facture · 1 devis qui ex[fi-lk]
+## E23.11-journal-d-audit-paiement-en-ligne.html | Journal d’audit : paiement en ligne
+  B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:Afficher[fi-lk] ; B:1[on] ; B:2 ; B:Suivant
+## E23.2-modele-envoi-payer-en-ligne.html | E-mail : envoi d’une facture avec « Payer en ligne »
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; B:Fermer[bouton-fermer] ; A:Payer 295,10 € en ligne[bouton] ; A:Fermer[bouton]
+## E23.2-modele-relance-payer-en-ligne.html | E-mail : relance avec « Payer en ligne »
+  B:Ajouter[fi-btn] ; B:Enregistrer[fi-btn] ; B:Fermer[bouton-fermer] ; A:Payer 129,00 € en ligne[bouton] ; A:Fermer[bouton]
+## E23.3-facture-envoyer-par-e-mail-lien.html | Envoyer par e-mail : joindre le lien de paiement
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; B:Aperçu[fi-btn] ; B:Envoyer[fi-btn] ; B:Annuler[fi-btn]
+## E23.3-facture-relancer-lien.html | Relancer : joindre le lien de paiement
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Relancer[fi-btn] ; B:Avoir[fi-btn] ; B:Relancer[fi-btn] ; B:Annuler[fi-btn]
+## E23.6-menu-etablissement-paiement-en-ligne.html | Menu d’un établissement : « Paiement en ligne »
+  B:Factures ; B:Encaisser[fi-btn] ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action]
+## E23.7-affecter-versement-du-prestataire-attente.html | Affecter une opération : frais en attente
+  A:Importer un relevé[bouton] ; A:Télécharger[bouton] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:ACH-PAR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000097[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:AV-MTR-2027-000014[lien-action] ; A:Affecter[bouton] ; A:AV-VIN-2027-000007[lien-action] ; A:Affecter[bouton] ; A:AV-PAR-2027-000021[lien-action] ; A:Affecter[bouton] ; B:Fermer[bouton-fermer] ; A:Ajouter une part[bouton] ; A:Mettre en attente[bouton] ; A:Annuler[bouton] ; A:Affecter[bouton]
+## E23.7-affecter-versement-du-prestataire-charge.html | Affecter une opération : frais vers la charge de Stripe
+  A:Importer un relevé[bouton] ; A:Télécharger[bouton] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:ACH-PAR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000097[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:AV-MTR-2027-000014[lien-action] ; A:Affecter[bouton] ; A:AV-VIN-2027-000007[lien-action] ; A:Affecter[bouton] ; A:AV-PAR-2027-000021[lien-action] ; A:Affecter[bouton] ; B:Fermer[bouton-fermer] ; A:Ajouter une part[bouton] ; A:Annuler[bouton] ; A:Affecter[bouton]
+## E23.7-affecter-versement-du-prestataire-choix.html | Affecter une opération : versement de Stripe
+  A:Importer un relevé[bouton] ; A:Télécharger[bouton] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:ACH-PAR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000097[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:AV-MTR-2027-000014[lien-action] ; A:Affecter[bouton] ; A:AV-VIN-2027-000007[lien-action] ; A:Affecter[bouton] ; A:AV-PAR-2027-000021[lien-action] ; A:Affecter[bouton] ; B:Fermer[bouton-fermer] ; A:Ajouter une part[bouton] ; A:Annuler[bouton] ; A:Affecter[bouton]
+## E23.7-banque-versements-du-prestataire.html | Banque : versements de Stripe
+  A:Importer un relevé[bouton] ; A:Télécharger[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:ACH-PAR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000097[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:AV-MTR-2027-000014[lien-action] ; A:Affecter[bouton] ; A:AV-VIN-2027-000007[lien-action] ; A:Affecter[bouton] ; A:AV-PAR-2027-000021[lien-action] ; A:Affecter[bouton]
+## E23.8-rembourser-paiement-en-ligne.html | Rembourser : mode « Paiement en ligne »
+  B:Avoirs ; B:Télécharger le PDF[fi-btn] ; B:TK-MTR-2027-007556[fi-lk] ; B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Noter le remboursement[bouton]
+## E23.8-rembourser-prerempli-depuis-la-facture.html | Rembourser : prérempli depuis la facture
+  B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Noter le remboursement[bouton]
+## E23.9-a-faire-etablissement-proprietaire.html | « À faire » de l’établissement : propriétaire
+  B:Nouveau devis[fi-btn] ; B:Facture d’achat[fi-btn] ; B:Déconnexion[fi-btn] ; B:En savoir plus : aujourd’hui[fi-bulle] ; B:Les caisses[fi-lk] ; B:En savoir plus : le chiffre d’affaires[fi-bulle] ; B:Tout13[db-pill] ; B:Urgent2[db-pill] ; B:En attente8[db-pill] ; B:Pour information3[db-pill] ; B:Émettre[fi-btn] ; B:Facturer[fi-btn] ; B:Valider[fi-btn] ; B:Voir[fi-btn] ; B:Noter[fi-btn] ; B:Voir[fi-btn] ; B:Reconnecter[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Toutes les factures[fi-lk] ; B:TK-MTR-2027-008192[fi-lk] ; B:TK-MTR-2027-008191[fi-lk] ; B:TK-MTR-2027-008190[fi-lk] ; B:TK-MTR-2027-008189[fi-lk] ; B:TK-MTR-2027-008188[fi-lk] ; B:TK-MTR-2027-008187[fi-lk] ; B:FAC-MTR-2027-000391[fi-lk] ; B:Voir les factures à encaisser[fi-btn] ; B:Produits en stock bas[fi-lk] ; B:Carte microSD 128 Go[fi-lk] ; B:Voir les avoirs[fi-btn] ; B:Voir les chiffres[fi-lk]
+## E23.9-a-faire-etablissement-responsable.html | « À faire » de l’établissement : responsable
+  B:Caisse[fi-btn] ; B:Nouvelle facture[fi-btn] ; B:Nouveau devis[fi-btn] ; B:Facture d’achat[fi-btn] ; B:Déconnexion[fi-btn] ; B:En savoir plus : aujourd’hui[fi-bulle] ; B:Les caisses[fi-lk] ; B:En savoir plus : le chiffre d’affaires[fi-bulle] ; B:Tout12[db-pill] ; B:Urgent2[db-pill] ; B:En attente7[db-pill] ; B:Pour information3[db-pill] ; B:Émettre[fi-btn] ; B:Facturer[fi-btn] ; B:Valider[fi-btn] ; B:Voir[fi-btn] ; B:Noter[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Voir[fi-btn] ; B:Toutes les factures[fi-lk] ; B:TK-MTR-2027-008192[fi-lk] ; B:TK-MTR-2027-008191[fi-lk] ; B:TK-MTR-2027-008190[fi-lk] ; B:TK-MTR-2027-008189[fi-lk] ; B:TK-MTR-2027-008188[fi-lk] ; B:TK-MTR-2027-008187[fi-lk] ; B:FAC-MTR-2027-000391[fi-lk] ; B:Voir les factures à encaisser[fi-btn] ; B:Produits en stock bas[fi-lk] ; B:Carte microSD 128 Go[fi-lk] ; B:Voir les avoirs[fi-btn]
+## E23.9-a-faire-societe.html | « À faire » de la société : paiement en ligneJanv. · CA HT : 112 983,7
+  B:Déconnexion[fi-btn] ; A:Voir la liste[bouton] ; A:Confirmer[p20-btn] ; A:Vérifié après appel[p20-btn] ; A:Ouvrir[bouton] ; A:Lire l’avis[bouton] ; A:Voir[bouton] ; A:Lire l’annonce[bouton] ; B:Corriger[fi-btn] ; B:Annuler la nomination[fi-btn] ; B:Garder[fi-btn] ; B:Voir[fi-btn] ; A:Affecter[bouton] ; A:Ouvrir[bouton] ; A:Ouvrir[bouton]->../images-module-23/N23.5-integrations-proprietaire.html ; A:Voir[bouton] ; B:Créer ma démonstration[fi-btn] ; B:Modifier[fi-btn] ; B:Indiquer ou voir le crédit de TVA[fi-lk] ; B:Voir les chiffres[fi-lk] ; B:Voir les chiffres[fi-lk] ; B:Voir les chiffres[fi-lk] ; B:Cabinet comptable : Cabinet Exemple[fi-lk] ; B:10[fi-lk] ; B:2 brouillons de facture · 1 devis qui ex[fi-lk] ; B:10[fi-lk] ; B:2 brouillons de facture · 1 devis qui ex[fi-lk] ; B:6[fi-lk] ; B:2 brouillons de facture · 1 devis qui ex[fi-lk]
+## EM23.1-email-paiement-en-ligne-conteste.html | E-mail : paiement en ligne contesté
+  A:Ouvrir la facture[p21-mail__btn]
+## EM23.2-email-compte-a-reconnecter.html | E-mail : compte à reconnecter
+  A:Reconnecter[p21-mail__btn]
+## EM23.3-email-alerte-de-securite-branche.html | E-mail : alerte de sécurité, compte branché
+  A:Ouvrir « Intégrations »[p21-mail__btn]
+## EM23.3-email-alerte-de-securite-coupe.html | E-mail : alerte de sécurité, compte coupé
+  A:Ouvrir « Intégrations »[p21-mail__btn]
+## EM23.3-email-alerte-de-securite-debranche.html | E-mail : alerte de sécurité, compte débranché
+  A:Ouvrir « Intégrations »[p21-mail__btn]
+## F23.1-cloture-du-jour-paiement-en-ligne.html | Clôture du jour : ligne « Paiement en ligne »
+  B:Clôtures de caisse ; B:Télécharger le PDF[fi-btn]
+## F23.1-paiements-liste-filtre-paiement-en-ligne.html | Liste des paiements : filtre « Paiement en ligne »
+  B:Nouveau paiementN[fi-btn] ; B:Paiements8392,40 € reçus[cx-tile] ; B:Aujourd’hui− 117,36 €3 paiements[cx-tile] ; B:Espèces0,00 €Aucun paiement[cx-tile] ; B:Contre-passations11 correction[cx-tile] ; B:Colonnes[fi-btn] ; B:Reçu le↓[on] ; B:Client↕ ; B:Mode↕ ; B:Montant↕ ; B:Clôture↕ ; B:Référence↕ ; B:Enregistré par↕ ; B:Voir le paiement du 03/12/2027[cx-ib] ; B:Voir le paiement du 03/12/2027[cx-ib] ; B:Voir le paiement du 02/12/2027[cx-ib] ; B:Voir le paiement du 02/12/2027[cx-ib] ; B:Voir le paiement du 02/12/2027[cx-ib] ; B:Voir le paiement du 02/12/2027[cx-ib] ; B:1[on] ; B:Suivant
+## N23.1-compte-a-reconnecter.html | Paiement en ligne : compte à reconnecter
+  A:Ouvrir Intégrations[bouton]->N23.5-integrations-proprietaire.html
+## N23.1-compte-branche.html | Paiement en ligne : compte branché
+  A:Ouvrir Intégrations[bouton]->N23.5-integrations-proprietaire.html
+## N23.1-compte-coupe-d-office.html | Paiement en ligne : compte coupé d’office
+  
+## N23.1-compte-coupe.html | Paiement en ligne : compte coupé
+  A:Ouvrir Intégrations[bouton]->N23.5-integrations-proprietaire.html
+## N23.1-compte-debranche.html | Paiement en ligne : compte débranché
+  A:Ouvrir Intégrations[bouton]->N23.5-integrations-proprietaire.html
+## N23.1-compte-en-attente-de-verification.html | Paiement en ligne : en attente de vérification
+  A:Ouvrir Intégrations[bouton]->N23.5-integrations-proprietaire.html
+## N23.1-compte-en-erreur.html | Paiement en ligne : compte en erreur
+  A:Ouvrir Intégrations[bouton]->N23.5-integrations-proprietaire.html
+## N23.1-compte-non-branche.html | Paiement en ligne : compte non branché
+  A:Ouvrir Intégrations[bouton]->N23.5-integrations-proprietaire.html
+## N23.1-compte-poste-reconnu.html | Paiement en ligne : poste reconnu
+  B:Compte[on] ; B:Notifications ; B:Versements
+## N23.1-compte-societe-suspendue.html | Paiement en ligne : société suspendue
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Changer le secret des notifications[bouton] ; A:Couper le compte[bouton]
+## N23.1-compte-vue-du-responsable.html | Paiement en ligne : vue du responsable
+  
+## N23.1-versements.html | Paiement en ligne : versements
+  B:Compte ; B:Notifications ; B:Versements[on]
+## N23.10-banque-versement-du-compte-de-la-societe.html | Banque : versement du compte Stripe de la société
+  A:Importer un relevé[bouton] ; A:Télécharger[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:ACH-PAR-2027-000098[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:ACH-MTR-2027-000097[lien-action] ; B:Contre-passer l’affectation[menu-gestes__geste] ; A:Affecter[bouton] ; A:Affecter[bouton] ; A:AV-MTR-2027-000014[lien-action] ; A:Affecter[bouton] ; A:AV-VIN-2027-000007[lien-action] ; A:Affecter[bouton] ; A:AV-PAR-2027-000021[lien-action] ; A:Affecter[bouton]
+## N23.11-compte-stripe-refuse.html | Retour de Stripe : compte refusé
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Connecter votre compte Stripe[bouton]
+## N23.11-confirmer-le-compte-stripe-nom-different.html | Retour de Stripe : confirmer le compte, nom différent
+  B:Confirmer[bouton] ; A:Ce n’est pas le bon compte[bouton]
+## N23.11-confirmer-le-compte-stripe.html | Retour de Stripe : confirmer le compte
+  B:Confirmer[bouton] ; A:Ce n’est pas le bon compte[bouton]
+## N23.11-connexion-n-a-pas-abouti.html | Retour de Stripe : la connexion n’a pas abouti
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Connecter votre compte Stripe[bouton]
+## N23.12-compte-d-un-etablissement.html | Compte Stripe d’un établissement
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Couper le compte[bouton]
+## N23.13-contre-passer-un-paiement-en-ligne-fenetre.html | Fenêtre « Contre-passer le paiement » d’un paiement en ligne
+  B:Factures ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; B:Contre-passer[fi-lk] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action] ; B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Contre-passer[bouton]
+## N23.13-contre-passer-un-paiement-en-ligne.html | Fiche de facture payée en ligne : contre-passer
+  B:Factures ; B:Télécharger le PDF[fi-btn] ; B:Envoyer par e-mail[fi-btn] ; B:Avoir[fi-btn] ; B:Contre-passer[fi-lk] ; B:Contre-passer[fi-lk] ; A:Voir le message envoyé[lien-action] ; A:Voir le message envoyé[lien-action]
+## N23.2-notifications-vide.html | Paiement en ligne : aucune notification
+  B:Compte ; B:Notifications[on] ; B:Versements
+## N23.2-notifications.html | Paiement en ligne : notifications
+  B:Compte ; B:Notifications[on] ; B:Versements ; B:Tous les types[filtre] ; B:Paiement reçu[filtre] ; B:En attente[filtre] ; B:Refusé[filtre] ; B:Contesté[filtre] ; B:Litige gagné[filtre] ; B:Remboursement signalé[filtre] ; B:Versement[filtre] ; B:Tous les traitements[filtre] ; B:Enregistré[filtre] ; B:Déjà reçu[filtre] ; B:Ignoré[filtre] ; B:Signature refusée[filtre]
+## N23.3-page-du-prestataire.html | Page de paiement de Stripe (fictive)
+  A:Payer 177,06 €[pf-bouton]
+## N23.3-page-publique-a-payer.html | Lien de paiement : à payer
+  B:Accepter[lp-btn] ; B:Refuser[lp-btn] ; A:En savoir plus sur ces traceurs ; A:Payer 177,06 € sur la page de Stripe[lp-btn] ; A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-en-attente.html | Lien de paiement : paiement en attente
+  A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-expiree.html | Lien de paiement : lien expiré
+  A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-indisponible.html | Lien de paiement : paiement indisponible
+  A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-introuvable.html | Lien de paiement : lien introuvable
+  A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-payee.html | Lien de paiement : facture payée
+  A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-reglee-autrement.html | Lien de paiement : facture réglée autrement
+  A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-sept-jours.html | Lien de paiement : devis signé hors de l’établissement
+  A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-traceurs-acceptes.html | Lien de paiement : traceurs acceptés
+  A:Payer 177,06 € sur la page de Stripe[lp-btn] ; A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.3-page-publique-traceurs-refuses.html | Lien de paiement : traceurs refusés
+  A:Payer 177,06 € sur la page de Stripe[lp-btn] ; A:Mentions légales ; A:Politique de confidentialité ; A:Conditions générales d’utilisation ; A:Aide
+## N23.4-retour-en-attente.html | Retour de Stripe : paiement en attente
+  
+## N23.4-retour-refuse.html | Retour de Stripe : paiement non fait
+  
+## N23.4-retour-reussi.html | Retour de Stripe : paiement réussi
+  
+## N23.5-integrations-administrateur.html | Intégrations : vue d’un administrateur
+  A:Ouvrir[bouton] ; A:Ouvrir[bouton]
+## N23.5-integrations-proprietaire.html | Intégrations : vue du propriétaire
+  A:Ouvrir[bouton]->N23.8-compte-de-la-societe-branche.html ; A:Ouvrir[bouton]->N23.12-compte-d-un-etablissement.html ; A:Ouvrir[bouton] ; A:Ouvrir[bouton] ; A:Ouvrir[bouton] ; A:Ouvrir[bouton]
+## N23.6-fenetre-brancher-le-compte.html | Brancher le compte : fenêtre
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Brancher le compte de Mobile Express · M[bouton] ; B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Continuer vers Stripe[bouton]
+## N23.6-fenetre-brancher-titulaire-refuse.html | Brancher le compte : titulaire refusé
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Brancher le compte de Mobile Express · M[bouton] ; B:Fermer[bouton-fermer] ; A:Fermer[bouton] ; A:Reprendre[bouton]
+## N23.6-fenetre-changer-le-secret.html | Changer le secret des notifications
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Changer le secret des notifications[bouton] ; A:Couper le compte[bouton] ; B:Fermer[bouton-fermer] ; B:Copier[fi-btn] ; A:Fermer[bouton]
+## N23.6-fenetre-couper-le-compte.html | Couper le compte : fenêtre
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Changer le secret des notifications[bouton] ; A:Couper le compte[bouton] ; B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Couper[bouton]
+## N23.6-fenetre-double-authentification.html | Double authentification redemandée
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Changer le secret des notifications[bouton] ; A:Couper le compte[bouton] ; B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Confirmer[bouton]
+## N23.7-page-introuvable.html | Page introuvable
+  
+## N23.7-page-non-ouverte-a-votre-compte.html | Paiement en ligne : page non ouverte
+  
+## N23.8-compte-de-la-societe-branche.html | Compte Stripe de la société : branché
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Couper le compte[bouton] ; A:Connecter un autre compte[bouton] ; A:Connecter un autre compte[bouton] ; A:Ouvrir[bouton]->N23.12-compte-d-un-etablissement.html ; A:Ouvrir[bouton] ; A:Ouvrir[bouton]
+## N23.8-compte-de-la-societe-non-branche.html | Compte Stripe de la société : non branché
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Connecter votre compte Stripe[bouton]
+## N23.8-compte-de-la-societe-poste-reconnu.html | Compte Stripe de la société : poste reconnu
+  B:Compte[on] ; B:Notifications ; B:Versements
+## N23.8-fenetre-brancher-le-compte-de-la-societe.html | Brancher le compte : fenêtre
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Connecter votre compte Stripe[bouton] ; B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Continuer vers Stripe[bouton]
+## N23.8-fenetre-couper-le-compte-de-la-societe.html | Couper le compte : fenêtre
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Couper le compte[bouton] ; A:Connecter un autre compte[bouton] ; A:Connecter un autre compte[bouton] ; A:Ouvrir[bouton]->N23.12-compte-d-un-etablissement.html ; A:Ouvrir[bouton] ; A:Ouvrir[bouton] ; B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Couper[bouton]
+## N23.8-fenetre-double-authentification.html | Compte Stripe de la société : double authentification
+  B:Compte[on] ; B:Notifications ; B:Versements ; A:Connecter votre compte Stripe[bouton] ; B:Fermer[bouton-fermer] ; A:Annuler[bouton] ; A:Confirmer[bouton]
+## N23.9-paiement-en-ligne-compte-de-la-societe.html | Paiement en ligne : compte de la société
+  A:Ouvrir Intégrations[bouton]->N23.5-integrations-proprietaire.html
+## R23.1-ventes-et-achats-clotures-paiement-en-ligne.html | Ventes et achats : clôtures avec paiement en ligne
+  A:Dossiers[lien-discret] ; B:Synthèse[filtre] ; B:Fiche[filtre] ; B:Pièces[filtre] ; B:Ventes et achats[filtre] ; B:Charges[filtre] ; B:Banque[filtre] ; B:Écritures[filtre] ; B:Comptes[filtre] ; B:TVA[filtre] ; B:Contrôles[filtre] ; B:Paie et DSN[filtre] ; B:Conseil et IS[filtre] ; B:Mission[filtre] ; B:Échanges[filtre] ; A:Exporter[bouton] ; A:Préparer le ZIP du mois[bouton]
+## R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html | Ventes et achats : encaissements en ligne
+  A:Dossiers[lien-discret] ; B:Synthèse[filtre] ; B:Fiche[filtre] ; B:Pièces[filtre] ; B:Ventes et achats[filtre] ; B:Charges[filtre] ; B:Banque[filtre] ; B:Écritures[filtre] ; B:Comptes[filtre] ; B:TVA[filtre] ; B:Contrôles[filtre] ; B:Conseil et IS[filtre] ; B:Mission[filtre] ; B:Échanges[filtre] ; A:Exporter[bouton] ; A:Préparer le ZIP du mois[bouton] ; A:Afficher les 42 lignes suivantes de la p[bouton]
+## R23.2-banque-versement-du-prestataire-a-affecter.html | Banque du dossier : versement de Stripe à affecter
+  A:Dossiers[lien-discret] ; B:Synthèse[filtre] ; B:Fiche[filtre] ; B:Pièces[filtre] ; B:Ventes et achats[filtre] ; B:Charges[filtre] ; B:Banque[filtre] ; B:Écritures[filtre] ; B:Comptes[filtre] ; B:TVA[filtre] ; B:Contrôles[filtre] ; B:Conseil et IS[filtre] ; B:Mission[filtre] ; B:Échanges[filtre] ; B:À traiter11[filtre] ; B:Affectées24[filtre] ; B:Toutes35[filtre] ; A:Valider les 5 propositions prêtes[bouton] ; A:Valider[bouton] ; A:Affecter[bouton] ; A:Valider[bouton] ; A:Affecter[bouton] ; A:Valider[bouton] ; A:Affecter[bouton] ; A:Voir la pièce[bouton] ; A:Demander au client[bouton] ; A:Affecter[bouton] ; A:Voir la pièce[bouton] ; A:Valider[bouton] ; A:Affecter[bouton] ; A:Valider[bouton] ; A:Affecter[bouton] ; A:Voir la pièce[bouton] ; A:Voir la pièce[bouton] ; A:Voir la pièce[bouton] ; A:Arrêter l’état au 30/11[bouton] ; A:Classer[bouton] ; A:Classer[bouton] ; A:Ouvrir[bouton] ; A:Ouvrir[bouton]
+## R23.2-banque-versement-du-prestataire-affecte.html | Banque du dossier : versement de Stripe affecté
+  A:Dossiers[lien-discret] ; B:Synthèse[filtre] ; B:Fiche[filtre] ; B:Pièces[filtre] ; B:Ventes et achats[filtre] ; B:Charges[filtre] ; B:Banque[filtre] ; B:Écritures[filtre] ; B:Comptes[filtre] ; B:TVA[filtre] ; B:Contrôles[filtre] ; B:Conseil et IS[filtre] ; B:Mission[filtre] ; B:Échanges[filtre] ; B:À traiter10[filtre] ; B:Affectées24[filtre] ; B:Toutes34[filtre] ; A:Valider les 4 propositions prêtes[bouton] ; A:Contre-passer l’affectation[bouton] ; A:Arrêter l’état au 30/11[bouton] ; A:Classer[bouton] ; A:Classer[bouton] ; A:Ouvrir[bouton] ; A:Ouvrir[bouton]

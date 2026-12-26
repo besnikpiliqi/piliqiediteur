@@ -1,0 +1,312 @@
+{
+ "partie": "site-public/aide-et-contact",
+ "ecrans": [
+  {
+   "code": "N13",
+   "galerie": "Pages publiques et courrier",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N13-aide-et-contact-recuperation.html",
+     "titre": "Aide et contact · récupération de l’accès",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/N13-aide-et-contact.html",
+     "titre": "Aide et contact",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Aide et contact",
+     "Les cas les plus fréquents",
+     "Nous écrire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Je n’ai plus accès au compte du propriétaireÉcrivez-nous : l’éditeur enverra un courrier recommandé au représentant légal de la société.Mon ",
+     "Par e-mail[adresse e-mail]",
+     "Par courrier[adresse postale de l’éditeur]"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "affiche",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/N13-aide-et-contact-recuperation.html"
+    }
+   ]
+  },
+  {
+   "code": "E21.5",
+   "galerie": "E21.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/E21.5-n13-aide-et-contact-exercer-mes-droits.html",
+     "titre": "Aide et contact : exercer mes droits",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Aide et contact",
+     "Les cas les plus fréquents",
+     "Nous écrire"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Je n’ai plus accès au compte du propriétaireÉcrivez-nous : l’éditeur enverra un courrier recommandé au représentant légal de la société.Mon ",
+     "Par e-mail[adresse e-mail]",
+     "Par courrier[adresse postale de l’éditeur]"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "affiche",
+     "cible": "E21.5 · Aide et contact : exercer mes droits",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-21/E21.5-n13-aide-et-contact-exercer-mes-droits.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.5-n13-aide-et-contact-exercer-mes-droits.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.5-n13-aide-et-contact-exercer-mes-droits.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.5-n13-aide-et-contact-exercer-mes-droits.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.5-n13-aide-et-contact-exercer-mes-droits.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/E21.5-n13-aide-et-contact-exercer-mes-droits.html"
+    }
+   ]
+  },
+  {
+   "code": "E25.5",
+   "galerie": "E25.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/E25.5-aide-et-contact-demande.html",
+     "titre": "Aide et contact : la demande de récupération ou de transfert",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/E25.5-aide-et-contact-formulaire.html",
+     "titre": "Aide et contact : le formulaire de demande",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Aide et contact",
+     "Les cas les plus fréquents",
+     "Nous écrire",
+     "Demander la récupération ou le transfert"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Je n’ai plus accès au compte du propriétaireÉcrivez-nous : l’éditeur enverra un courrier recommandé au représentant légal de la société.Fair",
+     "Par e-mail[adresse e-mail]",
+     "Par courrier[adresse postale de l’éditeur]"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "affiche",
+     "cible": "E25.5 · Aide et contact : la demande de récupération ou de transfert",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-25/E25.5-aide-et-contact-demande.html"
+    },
+    {
+     "libelle": "Envoyer la demande",
+     "sorte": "affiche",
+     "cible": "E25.5 · Aide et contact : le formulaire de demande",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-25/E25.5-aide-et-contact-formulaire.html"
+    },
+    {
+     "libelle": "Faire la demande",
+     "sorte": "affiche",
+     "cible": "E25.5 · Aide et contact : le formulaire de demande",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/E25.5-aide-et-contact-demande.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.5-aide-et-contact-demande.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.5-aide-et-contact-demande.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.5-aide-et-contact-demande.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.5-aide-et-contact-demande.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/E25.5-aide-et-contact-demande.html"
+    }
+   ]
+  },
+  {
+   "code": "SP10",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP10-aide-et-contact.html",
+     "titre": "PILIQI · Aide et contact",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Une question ? Écrivez à l’éditeur.",
+     "Une adresse e-mail et une adresse postale, sans formulaire",
+     "Par e-mail",
+     "Par courrier",
+     "Les réponses avant de nous écrire",
+     "Essayez PILIQI sans inscription."
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Par e-mail[adresse e-mail]Délai de réponse : [délai de réponse]Par courrier[adresse postale de l’éditeur]Vos droits sur vos données : une ré"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,1134 @@
+{
+ "commission-paiement-en-ligne.md": {
+  "11": [
+   "reste juste",
+   "",
+   "",
+   "Chemin du fichier (`Commission`), sans règle."
+  ],
+  "12": [
+   "reste juste",
+   "",
+   "",
+   "Chemin du fichier (`Commission`), sans règle."
+  ],
+  "14": [
+   "reste juste",
+   "",
+   "",
+   "Titre du fichier."
+  ],
+  "16": [
+   "reste juste",
+   "",
+   "",
+   "Présentation du thème et renvois ; rien sur le trop retenu."
+  ],
+  "20": [
+   "reste juste",
+   "",
+   "",
+   "Ce qui fait une commission (paiement réussi, acompte et solde, litige gagné) ne change pas."
+  ],
+  "21": [
+   "reste juste",
+   "1, 2",
+   "",
+   "La commission garde le prix HT et le taux figés au passage, qui ne servent qu'à la somme retenue (point 1), le taux du jour du paiement et la somme retenue, d'où la facture tire le HT (point 2) ; la précision « le prix HT figé ne sert qu'à la retenue » s'écrit à la l. 23 ; `application_fee.created`, `fee_` et `ch_` ne changent pas."
+  ],
+  "22": [
+   "à changer",
+   "1, 4, 6",
+   "QW30-1, QW30-3, décision de l'éditeur",
+   "Garder la règle de la retenue : prix HT daté, taux du jour de l'ouverture de la page, centime supérieur, figés sur le passage ; 0,24 / 0,22 / 0,20 € (point 1). Marque : ajouter « 0,22 € TTC en Guadeloupe, en Martinique et à La Réunion : décision de l'éditeur » ; ôter « QW30-1 » de la marque de l'arrondi au centime supérieur et des passages expirés (reste décision de Claude, option recommandée) ; ôter « hausse légale du taux : décision de Claude, option recommandée, QW30-3 ». Fin de ligne : « un taux plus bas laisse un trop retenu, rendu comme le dit « Arrondi et trop retenu » ; un taux plus haut ne se réclame jamais à la société, la facture portant, sur ce seul taux, la remise que dit « Facture du mois » » se remplace par : la ligne se facture au taux du jour du paiement, son HT tiré de ce que Stripe a retenu (point 4), rien n'étant rendu ni réclamé, l'éditeur perdant ou gardant quelques centimes."
+  ],
+  "23": [
+   "à changer",
+   "2, 3, 4, 7",
+   "QW30-3, décision de l'éditeur (une ligne par paiement)",
+   "« quantité 1, prix unitaire HT figé au passage » ne vaut plus : le HT et la TVA de chaque taux se tirent de ce que Stripe a retenu sur les lignes de ce taux, B en centimes tel que B + arrondi(B × taux) = total retenu de ce taux, le prix HT figé ne servant qu'à la retenue (point 2) ; un total sans B exact suit la règle de l'arrondi (point 3) ; « chaque taux se compare à ce que Stripe a retenu sur ses seules lignes… », la remise d'une hausse légale du taux et « ce qui reste se rend comme tout trop retenu » s'enlèvent, avec la marque « remise d'une hausse légale du taux : …, QW30-3 » (point 4). Forme des lignes (quantité, prix unitaire, décimales, somme des lignes) : recherche du point 7. « une ligne par paiement » porte la marque « décision de l'éditeur » (P2 acceptée) : passer à une ligne par taux demande une question à l'éditeur, pas un choix de Claude. La facture complémentaire « au même calcul » et la date d'émission restent."
+  ],
+  "24": [
+   "à changer",
+   "2, 3, 5",
+   "QW30-1, QW30-5",
+   "Toute la section perd son objet : trop retenu, « Retenu par Stripe / Trop retenu à rendre », remboursement partiel (`/v1/application_fees/{id}/refunds`), métadonnées (`metadata`), relecture avant chaque tentative (`GET /v1/application_fees/{id}`), clé d'idempotence par tentative, rang et verrou de l'en-tête, tentative reprise au bout d'une heure, `fr_` de PILIQI noté ou qui dépasse le reste (QW30-5), nouvel essai chaque nuit, trente jours, compte déconnecté, virement noté par deux opérateurs, coordonnées jamais gardées, phrase « [x] € de commissions retenues en trop vous seront rendus par l'éditeur. ». La ligne se remplace en place par la règle nouvelle, marque « 0,22 € TTC tout compris : décision de l'éditeur ; calcul : décision de Claude, option recommandée » : TVA de chaque taux = arrondi(B × taux), B tiré du total retenu de ce taux (point 2), sources gardées (ann. II, art. 242 nonies A, I, 11° ; BOI-TVA-DECLA-30-20-20-10 ; BR-CO-17) ; total sans B exact : facturer le total un centime au-dessus avec un montant de l'arrondi (BT-114) de −0,01 €, le montant à payer (BR-CO-16) égal au total retenu, l'éditeur perdant ce centime, ou l'autre voie juste que la recherche trouve, jamais un remboursement (point 3) ; la facture dit « Retenu par Stripe : [x] € » et qu'elle est payée. La détection d'un remboursement de commission fait hors de PILIQI (tout `fr_`, plus besoin de lire les métadonnées) reste, ici ou à « Rapprochement » : jamais noté comme un rendu, une seule entrée dans « À traiter » ; sa suite (avoir de PILIQI ou rien) : question QW30-14."
+  ],
+  "25": [
+   "à changer",
+   "2, 3",
+   "",
+   "Dernière phrase : « ces montants font ensemble le TTC de la facture, jamais la somme retenue » devient fausse : le TTC de chaque taux est ce que Stripe a retenu sur ses lignes, et le montant encaissé de chaque jour, par taux, se lit sur les retenues de ce jour, sans prorata du HT (point 2). Cas du centime d'arrondi (point 3) : TTC = retenu + 0,01 €, encaissé = retenu ; ce que porte alors le statut « Encaissée » se tranche par la recherche. Le reste (territoire, taux, mention « TVA non applicable, art. L. 211-92 du CIBS », exigibilité à l'encaissement) reste juste."
+  ],
+  "26": [
+   "reste juste",
+   "5",
+   "",
+   "P4 gardé : commission due sur un paiement remboursé ou contesté, sans avoir ; litige gagné sans commission."
+  ],
+  "27": [
+   "reste juste",
+   "",
+   "",
+   "Prix HT, pas de remise de 15 %, hors plafond, prix gardé douze mois, annonce de trois mois, prix de 0 € qui prend fin : inchangés ; la retenue à 8,5 % en découle (point 1)."
+  ],
+  "28": [
+   "à changer",
+   "6",
+   "décision de l'éditeur",
+   "Bulle « i » : à 8,5 %, « Chaque paiement réussi par un lien : [somme retenue] TTC pour PILIQI, en plus des frais de Stripe. » (0,22 € ; prix d'un forfait propre : ce que Stripe retient TTC) ; ailleurs « [prix HT] HT » ; marque « 0,22 € TTC dans la bulle : décision de l'éditeur ». La bulle s'affiche sur la page publique et à « Changer vos fonctions et vos options », et son texte sert à « Intégrations » : écrans sans établissement, d'où un texte à trancher pour le public et pour une société qui a des établissements à 8,5 % et ailleurs (écart). Case de la connexion : « [prix HT] HT, plus la TVA du territoire de chaque établissement » ne dit pas les 0,22 € TTC tout compris. Page « Paiement en ligne » : à 8,5 %, « ([prix HT] HT et TVA) » devient faux, le HT facturé n'étant plus le prix HT : « Chaque paiement réussi : [somme retenue] TTC retenus par Stripe pour PILIQI, en plus des frais de Stripe. ». « jamais écrits dans le code », « jamais « transaction » » et le reste restent."
+  ],
+  "29": [
+   "à changer",
+   "2, 5",
+   "",
+   "`commissions_paiement_en_ligne` : la somme rendue, les états « rendue en partie » et « rendue », la contrainte « la somme rendue au plus la somme retenue », le déclencheur « la somme rendue que croître » et l'unicité (societe_id, id) « cible des mouvements du trop retenu » perdent leur objet (point 5), sauf si QW30-14 garde la trace d'un remboursement fait hors de PILIQI ; le prix HT figé reste, nommé prix de la retenue, jamais HT facturé. `commissions_mois` : « somme rendue chez Stripe » et sa tenue « de chaque remboursement de PILIQI noté, jamais par un virement ni par une part rendue hors de PILIQI » s'enlèvent ; « total HT », somme des prix HT figés, n'est plus le HT facturé à 8,5 % ni à un taux qui a monté : l'ôter ou dire ce qu'il compte (point 2)."
+  ],
+  "30": [
+   "à changer",
+   "5",
+   "QW30-1",
+   "Les tables `trop_retenus_commissions` et `trop_retenus_mouvements` disparaissent : colonnes (trop retenu, rendu chez Stripe, rendu par l'éditeur, reste calculé, date du premier échec, rang, tentative en cours, état, uuid de l'entrée), contraintes, unicités, index partiel (état, date du premier échec), déclencheurs, sortes de mouvement, clés d'idempotence, `fr_`, références de virement et uuid des deux opérateurs. La ligne ne s'enlève pas : elle se remplace en place par une règle qui la rend juste (par exemple la suite de la règle nouvelle de la l. 24, ou la détection d'un remboursement fait hors de PILIQI)."
+  ],
+  "31": [
+   "à changer",
+   "5",
+   "",
+   "« les quatre tables » devient les deux ; les droits du rôle de PILIQI sur `trop_retenus_commissions` (lecture, ajout, mise à jour) et `trop_retenus_mouvements` (lecture, ajout) et la fonction qui liste « la file du trop retenu » s'enlèvent. Le reste (RLS forcée, `SECURITY DEFINER`, `search_path`, dix ans, `app:verifier-isolation`) reste."
+  ],
+  "32": [
+   "à changer",
+   "2, 5",
+   "",
+   "Colonnes montrées à l'éditeur : « somme rendue » s'enlève, sauf si QW30-14 la garde pour un remboursement fait hors de PILIQI ; « prix HT » est le prix figé de la retenue, pas le HT facturé à 8,5 % : le nommer ainsi ou l'ôter. Le reste (onglet « Commissions », index, fonction, journal) reste juste."
+  ],
+  "33": [
+   "à changer",
+   "5",
+   "",
+   "« note ou traite, comme le dit « Arrondi et trop retenu », les remboursements de PILIQI qu'elle ne connaît pas encore et ceux faits hors de PILIQI » : il n'y a plus de remboursement de PILIQI ; le rapprochement ne traite que les remboursements faits hors de PILIQI (lecture des événements `application_fee.refunded` gardée, entrée dans « À traiter »), avec le renvoi au nouveau nom de la section de la l. 24. Le reste (commission introuvable, passage, compte connecté, unicités) reste juste."
+  ],
+  "34": [
+   "à changer",
+   "5",
+   "",
+   "S'enlèvent : « le remboursement d'un trop retenu, qui lit les sociétés sur l'index de la file de `trop_retenus_commissions` par la même fonction, puis travaille une société à la fois » et « la note du virement d'un trop retenu, ou de la part qu'un remboursement fait hors de PILIQI en a déjà rendue, procédure de l'éditeur dans le contexte de la seule société visée ». Le reste reste juste."
+  ],
+  "35": [
+   "à changer",
+   "2, 3, 5",
+   "",
+   "« le trop retenu, une fois rendu, la diminuant » s'enlève : la facture du mois a pour montant à payer ce que Stripe a retenu, et son paiement solde `4711` exactement (point 2). Cas du centime d'arrondi (point 3) : la charge importée porte HT + TVA = retenu + 0,01 € et un arrondi de −0,01 € ; dire où va ce centime chez la société (charge diminuée, `758`…), à ajouter à W30-5 pour l'expert-comptable. Remboursement de commission fait hors de PILIQI : selon QW30-14."
+  ],
+  "36": [
+   "reste juste",
+   "",
+   "",
+   "Le cabinet paie la commission de ses paiements en ligne ; ligne sans prix : inchangé."
+  ],
+  "37": [
+   "à changer",
+   "2, 3, 4, 5, 6",
+   "",
+   "S'enlèvent : « un taux plus bas laissant un trop retenu rendu, un taux plus haut une remise… », l'exemple à deux taux (remise de 0,17 € HT, 0,31 € à rendre, « jamais une remise nulle et 0,10 € »), « avec et sans trop retenu, « Trop retenu à rendre » écrit, jamais « rendu » », tous les tests du remboursement partiel, de la relecture, des tentatives, de l'erreur 500 rejouée, des clés, de la tentative reprise au bout d'une heure, des trente jours, du compte déconnecté, du virement et de la part rendue notés par deux opérateurs, de la note refusée, des contraintes des tables du trop retenu, « quatre tables », la concurrence « deux tentatives de remboursement du même trop retenu » et « `application_fee.refunded` pendant une tentative », les gestes « note du virement ou de la part rendue hors de PILIQI ». S'ajoutent : HT et TVA tirés du total retenu par taux (100 paiements à 8,5 % : 20,28 € HT + 1,72 € = 22,00 €), totaux sans HT exact (9, 20, 27, 38, 56 paiements à 0,22 € ; forfait propre à 20 %, par exemple 0,12 € HT retenus 0,15 €), centime d'arrondi (point 3), hausse légale du taux sans remise (point 4), bulle, case et page « Paiement en ligne » à 8,5 % et forfait propre à 8,5 % (point 6), remboursement fait hors de PILIQI vu par la notification et le rapprochement (plus de « relecture »), et sa suite selon QW30-14."
+  ],
+  "38": [
+   "à changer",
+   "3, 5, 6",
+   "",
+   "PDF de la facture des commissions : « trop retenu à rendre » et « remise d'une hausse du taux » s'enlèvent, le centime d'arrondi s'y ajoute (point 3) ; « la phrase du trop retenu de la page « Abonnement » » et « la note du virement ou de la part rendue hors de PILIQI par deux opérateurs » s'enlèvent ; la bulle, la case et la page « Paiement en ligne », dont le texte change à 8,5 % (point 6), gardent leur attente d'image."
+  ]
+ },
+ "abonnements.md": {
+  "15": [
+   "reste juste",
+   "",
+   "",
+   "Renvoi général au fichier de la commission."
+  ],
+  "20": [
+   "reste juste",
+   "",
+   "",
+   "Cabinet qui ne paie que sa commission : inchangé."
+  ],
+  "23": [
+   "reste juste",
+   "",
+   "",
+   "Ligne d'abonnement du cabinet qui porte ses factures des commissions : inchangé."
+  ],
+  "24": [
+   "reste juste",
+   "1",
+   "",
+   "La commission garde « son prix HT par paiement », ligne datée (point 1)."
+  ],
+  "25": [
+   "reste juste",
+   "1",
+   "",
+   "Nouveau prix de la commission, ligne datée et annoncée : inchangé."
+  ],
+  "32": [
+   "reste juste",
+   "",
+   "",
+   "Chaque société paie son abonnement, le cabinet sa commission : inchangé."
+  ],
+  "37": [
+   "reste juste",
+   "6",
+   "",
+   "La page « Paiement en ligne » montre la commission ; son texte se lit à « Annonce » (commission l. 28, à changer)."
+  ],
+  "38": [
+   "dépend",
+   "7",
+   "",
+   "Reste juste si la facture des commissions garde une ligne par paiement, qui nomme l'établissement (décision de l'éditeur, P2) ; sinon la raison « qui nomment chaque établissement compté » ne vaut plus pour elle."
+  ],
+  "43": [
+   "reste juste",
+   "",
+   "",
+   "Facture des commissions à part, chaque mois : inchangé."
+  ],
+  "44": [
+   "reste juste",
+   "",
+   "",
+   "À l'année, la facture des commissions part chaque mois : inchangé."
+  ],
+  "45": [
+   "reste juste",
+   "",
+   "",
+   "Règle de la facture d'abonnement, où la commission n'est jamais."
+  ],
+  "49": [
+   "reste juste",
+   "3",
+   "",
+   "Facture des commissions déjà payée par la retenue : toujours vrai, le montant à payer étant ce que Stripe a retenu, même avec le centime d'arrondi."
+  ],
+  "50": [
+   "dépend",
+   "5",
+   "QW30-14",
+   "Reste juste tant que QW30-14 n'est pas tranchée (P4 : aucune commission gardée n'a d'avoir). Si un remboursement de commission fait hors de PILIQI après la facture se constate par un avoir de PILIQI, « sur une facture payée, il laisse un crédit imputé sur la facture suivante, ou remboursé par l'éditeur » rendrait la somme une seconde fois : à exclure pour cet avoir."
+  ],
+  "51": [
+   "reste juste",
+   "",
+   "",
+   "Territoire de l'établissement du paiement : inchangé."
+  ],
+  "52": [
+   "reste juste",
+   "2, 3",
+   "",
+   "Dit seulement « le montant encaissé par taux » ; le calcul de ce montant, qui change, est à la l. 25 de la commission."
+  ],
+  "54": [
+   "reste juste",
+   "",
+   "",
+   "Réception de la facture des commissions, type « Frais bancaires » : inchangé."
+  ],
+  "58": [
+   "reste juste",
+   "",
+   "",
+   "Commission retenue par Stripe, l'éditeur ne touchant pas l'argent : inchangé."
+  ],
+  "68": [
+   "reste juste",
+   "3",
+   "",
+   "Facture des commissions jamais en retard : vrai, montant à payer = retenu."
+  ],
+  "82": [
+   "reste juste",
+   "",
+   "",
+   "Changement de prix de la commission : inchangé."
+  ],
+  "85": [
+   "à changer",
+   "5",
+   "QW30-1",
+   "S'enlèvent « et la note du virement, fait hors de PILIQI, qui rend à une société un trop retenu de commission, ou de la part qu'un remboursement fait hors de PILIQI en a déjà rendue (voir « Commission du paiement en ligne », QW30-1) » et la marque « virement du trop retenu : décision de Claude, option recommandée » ; un avoir de PILIQI pour un remboursement fait hors de PILIQI, si QW30-14 le retient, est déjà un geste à deux (« l'avoir de PILIQI »)."
+  ],
+  "91": [
+   "reste juste",
+   "2",
+   "",
+   "La tâche lit la date, l'établissement, le territoire et les montants des commissions : de quoi tirer le HT de la retenue."
+  ],
+  "92": [
+   "reste juste",
+   "",
+   "",
+   "Le cabinet : seulement ses commissions."
+  ],
+  "93": [
+   "reste juste",
+   "5",
+   "",
+   "`application_fee.refunded` reste reçu, pour la détection d'un remboursement fait hors de PILIQI."
+  ],
+  "94": [
+   "reste juste",
+   "",
+   "",
+   "La facture des commissions n'entre jamais dans les relances."
+  ],
+  "95": [
+   "reste juste",
+   "6",
+   "",
+   "La page publique lit le prix public de la commission ; le texte à 8,5 % : « Annonce » (commission l. 28) et écart de la bulle."
+  ],
+  "96": [
+   "reste juste",
+   "",
+   "",
+   "Isolation des pages et PDF, facture des commissions comprise."
+  ],
+  "97": [
+   "reste juste",
+   "",
+   "",
+   "Renvois."
+  ],
+  "42": [
+   "reste juste",
+   "",
+   "",
+   "Ligne d'en-tête « L'éditeur émet les factures de PILIQI » (lue en seconde passe)."
+  ],
+  "46": [
+   "reste juste",
+   "",
+   "",
+   "Lignes de la facture d'abonnement (lue en seconde passe)."
+  ],
+  "47": [
+   "reste juste",
+   "",
+   "",
+   "Numéro des factures de PILIQI (lue en seconde passe)."
+  ],
+  "48": [
+   "reste juste",
+   "7",
+   "",
+   "Mentions de l'article 242 nonies A ; la recherche du point 7 relira la mention du prix unitaire HT pour la facture des commissions (W30-3), sans changer cette ligne (lue en seconde passe)."
+  ],
+  "53": [
+   "reste juste",
+   "",
+   "",
+   "Transmission de chaque facture et avoir de PILIQI (lue en seconde passe)."
+  ],
+  "55": [
+   "reste juste",
+   "",
+   "",
+   "Conservation des factures de PILIQI (lue en seconde passe)."
+  ]
+ },
+ "abonnements-formules.md": {
+  "15": [
+   "reste juste",
+   "",
+   "",
+   "Présentation et renvoi au fichier de la commission."
+  ],
+  "20": [
+   "à changer",
+   "6",
+   "décision de l'éditeur",
+   "« (0,20 € HT par paiement en ligne réussi, sauf forfait propre ; voir « Commission du paiement en ligne ») » écrit le montant sans l'exception : ajouter « 0,22 € TTC en Guadeloupe, en Martinique et à La Réunion », et à la marque « 0,22 € TTC : décision de l'éditeur »."
+  ],
+  "26": [
+   "reste juste",
+   "6",
+   "",
+   "« au prix lu au moment de l'affichage », texte de la bulle renvoyé à « Annonce » (commission l. 28, à changer)."
+  ],
+  "27": [
+   "reste juste",
+   "",
+   "",
+   "Cabinet gratuit, hors sa commission."
+  ],
+  "30": [
+   "reste juste",
+   "6",
+   "",
+   "« Changer vos fonctions et vos options » montre la bulle « au prix lu au moment de l'affichage », texte à « Annonce » ; écran sans établissement : voir l'écart de la bulle."
+  ],
+  "31": [
+   "reste juste",
+   "",
+   "",
+   "Garde des fonctions ; cabinet hors sa commission."
+  ],
+  "35": [
+   "reste juste",
+   "",
+   "",
+   "La commission hors de l'abonnement du mois, sans remise."
+  ],
+  "47": [
+   "reste juste",
+   "1",
+   "",
+   "Prix de la commission gardé douze mois : prix HT daté, inchangé."
+  ],
+  "48": [
+   "reste juste",
+   "",
+   "",
+   "Commission hors de la remise de 15 %."
+  ],
+  "53": [
+   "à changer",
+   "6",
+   "décision de l'éditeur",
+   "Les conditions générales disent « son prix HT » : elles doivent dire aussi 0,22 € TTC, tout compris, en Guadeloupe, en Martinique et à La Réunion ; « tous les prix s'affichent hors taxes, PILIQI ne s'adressant qu'à des professionnels » contredit ce prix TTC : une exception à écrire (écart)."
+  ],
+  "55": [
+   "reste juste",
+   "1",
+   "",
+   "`tarifs_abonnement` et `tarifs_propres` tiennent le prix HT de la commission ; la retenue en découle (point 1)."
+  ]
+ },
+ "activites-et-limites.md": {
+  "42": [
+   "à changer",
+   "6",
+   "décision de l'éditeur",
+   "« (0,20 € HT par paiement en ligne réussi, sauf forfait propre ; …) » : ajouter « 0,22 € TTC en Guadeloupe, en Martinique et à La Réunion »."
+  ]
+ },
+ "administration-de-l-editeur.md": {
+  "30": [
+   "à changer",
+   "5",
+   "QW30-1",
+   "S'enlève de la liste des gestes à deux : « note du virement, fait hors de PILIQI, qui rend à une société un trop retenu de commission, ou de la part qu'un remboursement fait hors de PILIQI en a déjà rendue (voir « Commission du paiement en ligne », QW30-1) »."
+  ],
+  "31": [
+   "à changer",
+   "5",
+   "",
+   "« hors celle d'un trop retenu, qui se ferme avec le passage de son en-tête à « rendu » » s'enlève : toute entrée de la commission se ferme par « Marquer traitée »."
+  ],
+  "32": [
+   "reste juste",
+   "1, 3",
+   "",
+   "Le forfait propre fixe le prix HT de la commission (point 1) ; à 8,5 %, la bulle dit ce que Stripe retient TTC (commission l. 28) ; un prix propre peut donner, à tout taux, un total sans HT exact (écart)."
+  ],
+  "46": [
+   "à changer",
+   "2, 5",
+   "",
+   "S'enlèvent « le reste à rendre d'un trop retenu de ses factures des commissions, que dit la seule note de son virement ou de sa part rendue hors de PILIQI » et « trop retenu » de la marque ; colonnes « prix HT » et « somme rendue » : comme commission l. 32 (QW30-14)."
+  ],
+  "69": [
+   "reste juste",
+   "",
+   "",
+   "Total des commissions de chaque mois dans les statistiques : inchangé."
+  ],
+  "73": [
+   "à changer",
+   "5",
+   "",
+   "Droits de la seconde clé : « remboursements des commissions de PILIQI en écriture » s'enlève, PILIQI ne remboursant plus ; la lecture des commissions et de leurs remboursements reste (détection, rapprochement) ; le tableau de bord qui lit « les commissions de PILIQI (`application_fee`) et leurs remboursements » reste. Dire si l'éditeur peut rembourser une commission à la main dans ce tableau de bord, cas que la détection suppose : lié à QW30-14."
+  ],
+  "91": [
+   "à changer",
+   "5",
+   "QW30-1, QW30-5",
+   "S'enlèvent : les alertes « remboursement d'un trop retenu de commission en échec depuis trente jours, bloqué par un compte Stripe déconnecté ou arrêté par un remboursement fait hors de PILIQI » et « un remboursement de PILIQI qui dépasse le reste », les renvois QW30-1 et QW30-5, le texte de l'entrée d'un trop retenu, « ou de PILIQI qui dépasse le reste », la référence « uuid de l'en-tête du trop retenu », la fermeture de cette entrée au passage de l'en-tête à « rendu », « Marquer traitée » refusé sur elle, et leurs tests (fermeture par une note ou un remboursement noté, note refusée ou partielle, remboursement de PILIQI déjà noté revu sans entrée). Restent : les entrées d'un remboursement fait hors de PILIQI (référence `fr_`), d'un écart, d'une commission sans passage et d'un paiement illisible, toutes closes par « Marquer traitée ». « Vérifiez-les à l'onglet « Commissions » avant tout remboursement. » reste (remboursement à la main) ou suit QW30-14."
+  ],
+  "97": [
+   "reste juste",
+   "",
+   "",
+   "Factures de PILIQI et onglet « Commissions », seules données lues hors d'une ouverture."
+  ],
+  "98": [
+   "reste juste",
+   "",
+   "",
+   "Liste des comptes connectés pour une violation (lue en seconde passe)."
+  ]
+ },
+ "cabinets.md": {
+  "97": [
+   "reste juste",
+   "",
+   "",
+   "Cabinet gratuit hors la commission, sans montant écrit."
+  ],
+  "100": [
+   "reste juste",
+   "",
+   "",
+   "Moyens fixes d'un établissement du cabinet, « paiement en ligne, avec sa commission » : inchangé."
+  ]
+ },
+ "catalogue.md": {
+  "48": [
+   "hors sujet",
+   "",
+   "",
+   "Commission de la copie privée."
+  ]
+ },
+ "charges-et-tva.md": {
+  "21": [
+   "dépend",
+   "7",
+   "",
+   "« pour la facture des commissions, l'établissement de chaque paiement en ligne » : reste juste si une ligne par paiement reste (décision de l'éditeur, P2)."
+  ],
+  "32": [
+   "reste juste",
+   "",
+   "",
+   "Type « Frais bancaires » (`627`) proposé à l'import, TVA en `44566` si déductible : inchangé."
+  ],
+  "37": [
+   "dépend",
+   "3",
+   "",
+   "Une charge se calcule par taux depuis le HT ; une facture des commissions avec un montant d'arrondi de −0,01 € a un montant payé d'un centime sous HT + TVA : la place de ce centime à l'import se pose dans « Comptes de la société » (commission l. 35) ; reste juste sans arrondi (lue en seconde passe)."
+  ]
+ },
+ "comptabilite-cloture-banque-et-tresorerie.md": {
+  "37": [
+   "reste juste",
+   "2",
+   "",
+   "La commission attend sa facture en `4711`, que solde le paiement de cette facture : plus exact encore, la facture valant ce qui a été retenu."
+  ],
+  "40": [
+   "reste juste",
+   "",
+   "",
+   "`4711` et commission du dernier mois de l'exercice : inchangés."
+  ],
+  "47": [
+   "reste juste",
+   "",
+   "",
+   "Contrôle de `4711` à la clôture : règle générale ; la commission du dernier mois est à la l. 40."
+  ],
+  "59": [
+   "reste juste",
+   "",
+   "",
+   "Subdivisions de `4711` : règle générale."
+  ]
+ },
+ "conservation-et-effacements.md": {
+  "41": [
+   "hors sujet",
+   "",
+   "",
+   "Pièces jointes des échanges du cabinet (QW30-2)."
+  ],
+  "48": [
+   "à changer",
+   "5",
+   "",
+   "S'enlève « le trop retenu de chaque facture des commissions et ses mouvements (`trop_retenus_commissions`, `trop_retenus_mouvements`) »."
+  ],
+  "47": [
+   "reste juste",
+   "",
+   "",
+   "Notifications de Stripe sans paiement effacées après un an : vaut pour `application_fee.*`, détection d'un remboursement fait hors de PILIQI comprise."
+  ],
+  "52": [
+   "reste juste",
+   "",
+   "",
+   "PILIQI garde ses propres pièces (factures et avoirs de PILIQI) au départ d'une société : inchangé."
+  ]
+ },
+ "demandes-repetees.md": {
+  "31": [
+   "à changer",
+   "5",
+   "QW30-1, QW30-5",
+   "S'enlève la phrase des tentatives de remboursement d'un trop retenu : relecture chez Stripe, clé d'idempotence (facture, commission, rang), métadonnées, remboursement de PILIQI noté une seule fois, celui qui dépasse le reste, part rendue notée par deux opérateurs (QW30-1, QW30-5). Peut rester : un remboursement de commission fait hors de PILIQI, vu par la notification ou le rapprochement, entre une seule fois dans « À traiter », unique par son `fr_` (déjà dit à administration l. 91)."
+  ]
+ },
+ "demonstration.md": {
+  "40": [
+   "reste juste",
+   "6",
+   "",
+   "La bulle de la démonstration dit la commission « au prix de ses données fixes » ; son texte suit « Annonce » (commission l. 28, à changer) ; le fichier ne dit pas le territoire de la société de démonstration."
+  ]
+ },
+ "donnees-personnelles.md": {
+  "39": [
+   "reste juste",
+   "",
+   "",
+   "Stripe destinataire ; commission reçue sans donnée du payeur."
+  ]
+ },
+ "ecrans.md": {
+  "96": [
+   "reste juste",
+   "6",
+   "",
+   "« Paiement en ligne » dit la commission « au prix lu au moment de l'affichage », texte à « Annonce » (commission l. 28, à changer)."
+  ]
+ },
+ "emails-audit-fichiers.md": {
+  "46": [
+   "reste juste",
+   "5",
+   "",
+   "Notifications `application_fee.*` gardées réduites : `application_fee.refunded` reste, pour la détection."
+  ],
+  "49": [
+   "à changer",
+   "5",
+   "",
+   "« chaque facture des commissions émise, avec son trop retenu à rendre, et chaque somme rendue, chez Stripe, par virement ou hors de PILIQI » devient « chaque facture des commissions émise » ; un remboursement fait hors de PILIQI au journal de la société : selon QW30-14."
+  ]
+ },
+ "facture-electronique.md": {
+  "45": [
+   "reste juste",
+   "",
+   "",
+   "Type « Frais bancaires » prérempli à l'import de la facture des commissions."
+  ],
+  "50": [
+   "dépend",
+   "7",
+   "",
+   "« chaque facture de PILIQI, …, ses lignes nommant chacun d'eux » : reste juste pour la facture des commissions si une ligne par paiement reste (P2)."
+  ],
+  "54": [
+   "reste juste",
+   "",
+   "",
+   "Statut « Encaissée » de toute facture ; le cas de la commission est à sa l. 25 (lue en seconde passe)."
+  ]
+ },
+ "guichet-unique-oss.md": {
+  "34": [
+   "hors sujet",
+   "",
+   "",
+   "Commission européenne (taux des pays)."
+  ],
+  "103": [
+   "hors sujet",
+   "",
+   "",
+   "Commission européenne (TEDB)."
+  ]
+ },
+ "integrations-et-paiement-en-ligne.md": {
+  "12": [
+   "reste juste",
+   "",
+   "",
+   "Renvois."
+  ],
+  "16": [
+   "reste juste",
+   "",
+   "",
+   "Stripe retient la commission et la verse au compte de plateforme."
+  ],
+  "18": [
+   "reste juste",
+   "",
+   "",
+   "Hors des services de paiement : inchangé."
+  ],
+  "20": [
+   "à changer",
+   "5",
+   "",
+   "« ou trop retenu de commission rendu qu'il porte » s'enlève ; un remboursement de commission fait hors de PILIQI arrive aussi sur le compte de la société et peut figurer dans un versement : à dire selon QW30-14 ; « l'identifiant de la commission de PILIQI retenue sur ce paiement et ses remboursements » reste (détection)."
+  ],
+  "21": [
+   "à changer",
+   "5",
+   "",
+   "Clause des conditions générales : « rembourser le trop retenu de cette commission » s'enlève, et « et trop retenu » de la marque."
+  ],
+  "24": [
+   "à changer",
+   "6",
+   "",
+   "La case dit « au prix HT lu au moment de l'affichage, plus la TVA du territoire de chaque établissement » : à 8,5 %, c'est 0,22 € TTC tout compris ; un compte de la société peut servir des établissements de plusieurs territoires : le texte suit « Annonce » (commission l. 28)."
+  ],
+  "31": [
+   "reste juste",
+   "",
+   "",
+   "Tests du compte Stripe, renvoi aux tests de la commission."
+  ],
+  "39": [
+   "reste juste",
+   "1, 4",
+   "",
+   "Somme retenue au prix HT et au taux du jour, figés au passage ; passages expirés à un nouveau prix ou taux : gardés (points 1 et 4)."
+  ],
+  "42": [
+   "reste juste",
+   "",
+   "",
+   "Notifications ; `application_fee.*` à l'adresse de la plateforme."
+  ],
+  "45": [
+   "reste juste",
+   "5",
+   "",
+   "P4 : commission due sur un paiement contesté."
+  ],
+  "47": [
+   "reste juste",
+   "5",
+   "",
+   "P4 : commission due sur un paiement remboursé."
+  ],
+  "48": [
+   "à changer",
+   "5",
+   "",
+   "« et trop retenus rendus » et « le trop retenu, une fois rendu, la diminuant » s'enlèvent ; un remboursement de commission fait hors de PILIQI dans un versement : selon QW30-14."
+  ],
+  "49": [
+   "reste juste",
+   "",
+   "",
+   "La commission ne s'ajoute jamais au lien."
+  ],
+  "52": [
+   "reste juste",
+   "",
+   "",
+   "Commission née même dans un établissement fermé."
+  ],
+  "64": [
+   "à changer",
+   "5",
+   "",
+   "« et chaque tentative de remboursement d'un trop retenu, première comprise, qui relit chez Stripe chaque commission de la facture » s'enlève ; le rapprochement qui lit les événements `application_fee.refunded` reste."
+  ]
+ },
+ "isolation-cabinets.md": {
+  "58": [
+   "hors sujet",
+   "",
+   "",
+   "Échanges du cabinet (QW30-2)."
+  ]
+ },
+ "isolation-et-lectures.md": {
+  "42": [
+   "reste juste",
+   "",
+   "",
+   "La société lit `commissions_mois` et ses factures des commissions."
+  ],
+  "78": [
+   "reste juste",
+   "",
+   "",
+   "Renvoi « Paiement en ligne », commission et rapprochement."
+  ],
+  "79": [
+   "à changer",
+   "5",
+   "",
+   "« et remboursement de leur trop retenu » s'enlève."
+  ],
+  "81": [
+   "à changer",
+   "2, 5",
+   "",
+   "Colonnes « prix HT » et « somme rendue » : comme commission l. 32 ; s'enlève « la note du virement qui rend un trop retenu de commission, ou de la part qu'un remboursement fait hors de PILIQI en a déjà rendue, procédure de l'éditeur … jamais `commissions_mois` » ; le renvoi « « Arrondi et trop retenu » » suit le nouveau nom de la section. Le reste reste juste."
+  ]
+ },
+ "livre-de-police-et-occasion.md": {
+  "69": [
+   "hors sujet",
+   "",
+   "",
+   "Commissions de l'achat d'un objet, hors du prix d'achat de la marge."
+  ]
+ },
+ "lois-a-relire.md": {
+  "47": [
+   "hors sujet",
+   "",
+   "",
+   "Commission de la copie privée."
+  ],
+  "182": [
+   "reste juste",
+   "7",
+   "",
+   "S159, mentions des factures de PILIQI ; la relecture de la facture des commissions va dans W30-3 (lois-a-relire-suite.md), jamais ici (lue en seconde passe)."
+  ],
+  "203": [
+   "hors sujet",
+   "",
+   "",
+   "W28-1, ordonnance de 1945."
+  ]
+ },
+ "lois-a-relire-suite.md": {
+  "14": [
+   "reste juste",
+   "",
+   "",
+   "Titre de la section."
+  ],
+  "16": [
+   "à changer",
+   "5",
+   "",
+   "W30-1 : s'enlèvent « remboursement d'une commission et ses métadonnées, clés d'idempotence (réponse rejouée, durée de garde) » ; restent la lecture d'une commission et de ses remboursements et les événements `application_fee` (détection) ; « « Arrondi et trop retenu » » suit le nouveau nom de la section. À changer en place : le lot 2 ajoute en fin de fichier sa propre section (W30-9 à W30-12)."
+  ],
+  "17": [
+   "reste juste",
+   "",
+   "",
+   "W30-2 : facture récapitulative du mois."
+  ],
+  "18": [
+   "à changer",
+   "2, 3, 4, 7",
+   "",
+   "W30-3 : « et remise au niveau de la facture sur un taux, qui en baisse la base » s'enlève (point 4) ; s'ajoutent, à relire : HT et TVA tirés d'un TTC (BR-CO-17 et sa tolérance), montant de l'arrondi (BT-114) et montant à payer (BR-CO-16) dans la norme EN 16931 et les spécifications externes françaises, somme des lignes (BR-CO-10), décimales du prix unitaire (BT-146) et du montant net de ligne (BT-131), mention du prix unitaire hors taxes (CGI, ann. II, art. 242 nonies A) (points 3 et 7). À changer en place plutôt qu'en fin de fichier."
+  ],
+  "19": [
+   "reste juste",
+   "",
+   "",
+   "W30-4 : territoire, taux, exigibilité ; 8,5 % reste le taux dû sur le HT tiré de la retenue."
+  ],
+  "20": [
+   "dépend",
+   "3, 5",
+   "QW30-14",
+   "W30-5 : reste juste sans centime d'arrondi ; avec lui, ajouter l'écriture de ce centime chez la société, à vérifier par un expert-comptable ; et la suite d'un remboursement fait hors de PILIQI (QW30-14)."
+  ],
+  "21": [
+   "reste juste",
+   "",
+   "",
+   "W30-6 : « gratuit » dit avec la commission."
+  ],
+  "22": [
+   "reste juste",
+   "",
+   "",
+   "W30-7 : hors des services de paiement."
+  ],
+  "23": [
+   "reste juste",
+   "",
+   "",
+   "W30-8 : déontologie du cabinet."
+  ]
+ },
+ "nouveau-piliqi.md": {
+  "31": [
+   "à changer",
+   "5",
+   "",
+   "Dans L83 : « remboursement du trop retenu » s'enlève (ou devient « facture tirée de la retenue »)."
+  ],
+  "37": [
+   "reste juste",
+   "6",
+   "",
+   "Site public avec la bulle « i » ; son texte : « Annonce » et écart de la bulle."
+  ],
+  "42": [
+   "à changer",
+   "5, 6",
+   "",
+   "S'enlèvent : « la phrase du trop retenu de commission sur la page « Abonnement » », « les entrées du trop retenu, … d'un remboursement de PILIQI qui dépasse le reste » et « la note du virement ou de la part rendue hors de PILIQI par deux opérateurs ». Restent les entrées d'un remboursement fait hors de PILIQI, d'une commission sans passage, d'un paiement illisible et d'un écart, avec « Marquer traitée ». La bulle, la case et la page « Paiement en ligne » y sont déjà ; leur texte à 8,5 % change l'image attendue."
+  ]
+ },
+ "outillage.md": {
+  "28": [
+   "reste juste",
+   "",
+   "",
+   "Stripe accepté, commission par `application_fee_amount`."
+  ],
+  "55": [
+   "hors sujet",
+   "",
+   "",
+   "Référentiels, Commission européenne."
+  ]
+ },
+ "paiements-et-avoirs.md": {
+  "34": [
+   "reste juste",
+   "",
+   "",
+   "Stripe ne retient que la commission."
+  ],
+  "38": [
+   "à changer",
+   "6",
+   "décision de l'éditeur",
+   "« que sa commission (0,20 € HT, sauf forfait propre ; …), plus la TVA du territoire de l'établissement, que Stripe retient (décision de l'éditeur) » : ajouter 0,22 € TTC, tout compris, en Guadeloupe, en Martinique et à La Réunion (décision de l'éditeur)."
+  ],
+  "40": [
+   "reste juste",
+   "",
+   "",
+   "Renvois."
+  ]
+ },
+ "place-des-documents.md": {
+  "13": [
+   "hors sujet",
+   "",
+   "",
+   "Place des documents (QW30-2)."
+  ],
+  "16": [
+   "hors sujet",
+   "",
+   "",
+   "Place des documents (QW30-4)."
+  ],
+  "17": [
+   "hors sujet",
+   "",
+   "",
+   "Place des documents (QW30-2)."
+  ],
+  "25": [
+   "hors sujet",
+   "",
+   "",
+   "Place du cabinet (QW30-2)."
+  ]
+ },
+ "societe-et-etablissements.md": {
+  "54": [
+   "reste juste",
+   "",
+   "",
+   "Cabinet qui ne paie que sa commission."
+  ],
+  "93": [
+   "reste juste",
+   "",
+   "",
+   "Ligne de la facture des commissions au territoire de l'établissement du paiement."
+  ]
+ },
+ "tableau-de-bord.md": {
+  "59": [
+   "reste juste",
+   "",
+   "",
+   "« changement de prix annoncé » pour la commission du cabinet ; rien sur le trop retenu."
+  ],
+  "47": [
+   "reste juste",
+   "",
+   "",
+   "« À faire » des opérations restées en `4711` : la retenue en sort à l'import de sa facture, le 1er du mois suivant ; inchangé."
+  ]
+ },
+ "tables-de-la-base.md": {
+  "146": [
+   "reste juste",
+   "",
+   "",
+   "Lectures de l'éditeur, onglet « Commissions »."
+  ],
+  "147": [
+   "à changer",
+   "5",
+   "QW30-5",
+   "Reste : la fonction qui écrit une alerte rend, pour une alerte de la commission, celle de même nature et de même référence. S'enlèvent : la fermeture de l'alerte d'un trop retenu dans la transaction de son en-tête « rendu », ses refus et ses tests, la concurrence des deux notes et du remboursement de PILIQI noté, le `fr_` de PILIQI qui dépasse le reste (QW30-5) et ses tests."
+  ],
+  "226": [
+   "à changer",
+   "5",
+   "",
+   "S'enlèvent « `trop_retenus_commissions` et `trop_retenus_mouvements` (tables de la société) » et « « Tables du trop retenu » » ; le prix HT de la commission en ligne datée de `tarifs_abonnement` ou de `tarifs_propres` reste."
+  ]
+ },
+ "tva-sur-la-marge.md": {
+  "22": [
+   "hors sujet",
+   "",
+   "",
+   "Commissions de l'achat, hors du prix d'achat de la marge."
+  ],
+  "35": [
+   "hors sujet",
+   "",
+   "",
+   "Vente « à la commission » refusée pour un dépôt-vente."
+  ]
+ },
+ "vitesse-et-tables-de-totaux.md": {
+  "18": [
+   "reste juste",
+   "",
+   "",
+   "`commissions_mois`, table de la société."
+  ],
+  "84": [
+   "reste juste",
+   "",
+   "",
+   "Comptes Stripe sans rien du trop retenu (lue en entier)."
+  ],
+  "85": [
+   "reste juste",
+   "",
+   "",
+   "Paiements à verser sans rien du trop retenu (lue en entier)."
+  ],
+  "86": [
+   "reste juste",
+   "",
+   "",
+   "Liens et passages sans rien du trop retenu (lue en entier)."
+  ],
+  "87": [
+   "reste juste",
+   "",
+   "",
+   "Index du paiement en ligne sans rien du trop retenu (lue en entier)."
+  ],
+  "88": [
+   "reste juste",
+   "",
+   "",
+   "Naissance de la commission et `commissions_mois` verrouillée en dernier ; aucun index du trop retenu ici."
+  ],
+  "89": [
+   "reste juste",
+   "",
+   "",
+   "La facture des commissions lit `commissions_mois` et `commissions_paiement_en_ligne`."
+  ],
+  "96": [
+   "reste juste",
+   "",
+   "",
+   "Index de l'onglet « Commissions »."
+  ]
+ },
+ "CLAUDE.md": {
+  "37": [
+   "reste juste",
+   "",
+   "",
+   "Ligne du tableau « Vitesse »."
+  ],
+  "48": [
+   "reste juste",
+   "",
+   "",
+   "Ligne du tableau « Cabinets » (changée par le lot 2 pour autre chose)."
+  ],
+  "67": [
+   "reste juste",
+   "",
+   "",
+   "Ligne du tableau « Abonnements »."
+  ],
+  "68": [
+   "reste juste",
+   "",
+   "",
+   "Ligne du tableau « Abonnements, suite »."
+  ],
+  "85": [
+   "à changer",
+   "5, 6",
+   "",
+   "Nécessité absolue : le sommaire nomme « trop retenu à rendre », règle qui disparaît, et dit « 0,20 € HT par paiement réussi par un lien » sans les 0,22 € TTC des départements à 8,5 %. Remplacer par « montant et TVA selon le territoire de l'établissement (0,22 € TTC en Guadeloupe, en Martinique et à La Réunion), facture du mois tirée de la retenue, déjà payée »."
+  ],
+  "89": [
+   "reste juste",
+   "",
+   "",
+   "Ligne du tableau « Administration »."
+  ],
+  "92": [
+   "reste juste",
+   "",
+   "",
+   "Ligne du tableau « Lois à relire, suite »."
+  ]
+ },
+ ".claude/feuille-de-route.md": {
+  "17": [
+   "hors sujet",
+   "",
+   "",
+   "`fr_siren` de SUPER PDP."
+  ],
+  "26": [
+   "reste juste",
+   "",
+   "",
+   "Étape 11 : sessions sans commission jusqu'à l'étape 12."
+  ],
+  "27": [
+   "à changer",
+   "5",
+   "",
+   "Nécessité absolue : l'étape 12 nomme « le remboursement de son trop retenu », travail à coder qui disparaît ; remplacer par « sa facture du mois, tirée de ce que Stripe retient »."
+  ]
+ },
+ "comptabilite.md": {
+  "18": [
+   "reste juste",
+   "",
+   "",
+   "« À faire » de `4711` dans un exercice tenu hors de PILIQI : règle générale, sans rien du trop retenu."
+  ],
+  "49": [
+   "dépend",
+   "3",
+   "",
+   "Écriture d'une charge validée (`627` pour la commission, `44566`, `401` au crédit) : reste juste sans centime d'arrondi ; avec lui, la charge vaut HT + TVA, soit le retenu + 0,01 €, et `401` garde un centime que la retenue ne solde pas : sa place se tranche à commission l. 35 (écart du centime)."
+  ],
+  "68": [
+   "reste juste",
+   "",
+   "",
+   "Définit `4711` « opérations bancaires à classer », où la retenue attend sa facture (comptabilite-cloture l. 37) : inchangé."
+  ]
+ }
+}

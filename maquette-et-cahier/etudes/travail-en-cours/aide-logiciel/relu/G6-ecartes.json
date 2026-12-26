@@ -1,0 +1,29 @@
+{
+ "societe/tva": {
+  "Confirmer le crédit": "bouton d’un comptable, dans le dossier du client",
+  "Enregistrer la correction": "bouton d’un comptable, dans le dossier du client",
+  "Indiquer le crédit de TVA": "bouton d’un comptable, dans le dossier du client",
+  "Préparer la déclaration": "bouton d’un comptable, dans le dossier du client",
+  "Recalculer": "bouton d’un comptable, dans le dossier du client",
+  "Relancer le client": "bouton d’un comptable, dans le dossier du client",
+  "Reprendre la déclaration": "bouton d’un comptable, dans le dossier du client",
+  "Télétransmettre": "bouton d’un comptable, dans le dossier du client",
+  "Valider et envoyer au client": "bouton d’un comptable, dans le dossier du client"
+ },
+ "societe/charges": {
+  "Renvoyer": "bouton d’un comptable, dans le dossier du client",
+  "Renvoyer au client": "bouton d’un comptable, dans le dossier du client",
+  "Valider les 3 charges": "bouton d’un comptable, dans le dossier du client",
+  "Confirmer": "bouton de « Votre profil », hors de cette page",
+  "Déconnecter": "bouton de « Votre profil », hors de cette page",
+  "Déconnecter tous les autres appareils": "bouton de « Votre profil », hors de cette page",
+  "Retirer": "bouton de « Votre profil », hors de cette page",
+  "Enregistrer (profil)": "bouton de « Votre profil », hors de cette page",
+  "Remplacer": "expliqué par la question ajoutée plus-carte-grise",
+  "Choisir un autre fichier": "expliqué par la question ajoutée plus-carte-grise",
+  "Enregistrer (à valider par le cabinet)": "bouton d’un comptable, dans le dossier du client"
+ },
+ "societe/stock-et-occasions": {
+  "Présenter le livre": "expliqué par la question ajoutée plus-presenter-le-livre"
+ }
+}

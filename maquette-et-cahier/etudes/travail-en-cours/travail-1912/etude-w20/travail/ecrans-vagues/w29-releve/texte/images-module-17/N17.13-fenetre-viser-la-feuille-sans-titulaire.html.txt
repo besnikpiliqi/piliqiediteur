@@ -1,0 +1,133 @@
+Viser la feuille · sans collaborateur comptable · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Viser la feuille · sans collaborateur comptable : Dossier sans collaborateur comptable : « Visée aux niveaux 1 et 2 par Paul R. : le dossier n'a pas de collaborateur comptable. » (methodes-du-cabinet.md l. 49 à 51).
+Ajout · le résumé de la feuille (lignes et états, contrôles, diligences, conclusion) et le texte « Le visa fige la feuille telle qu'elle est ; une écriture qui change un solde la remettra à revoir. » ; le niveau 1 se vise par le collaborateur comptable, le niveau 2 par le chef de mission, après lui (methodes-du-cabinet.md l. 49).
+Ajout · sans titulaire du niveau 1, le rôle au-dessus vise, la feuille le disant : « Visée aux niveaux 1 et 2 par Paul R. : le dossier n'a pas de collaborateur comptable. » (methodes-du-cabinet.md l. 50).
+Ajout · chaque visa porte son jeton unique, s'inscrit au journal d'audit du cabinet et à l'historique du dossier, et fige la feuille dans une version en ajout seul ; la fenêtre envoie la version qu'elle a lue (methodes-du-cabinet.md l. 51).
+Données fixes · les noms, les dates et les décomptes du résumé sont inventés.
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Contrôles › Révision 2027 › Trésorerie
+Feuille maîtresse · Trésorerie
+Cycle Trésorerie · comptes 5
+Exercice 2027 (en cours)
+Seuil de signification 4 500,00 € · fixé le 28/11/2027 par Paul R.
+Réglage suivi Réglage de PILIQI du 20/12/2026
+État Prête à viser
+Lignes du cycle
+Un compte des classes 1 à 5 est « À justifier » quand son solde dépasse le seuil de signification de 4 500,00 € ; la justification, des pièces jointes et des renvois la rendent « Justifiée ».
+Compte Intitulé Solde 2027 Solde 2026 Variation % État Justification Gestes
+512000
+Banque Exemple · compte courant
+142 318,40 €
+96 870,15 €
++45 448,25 €
++46,9 %
+Justifiée
+Solde conforme au relevé de novembre ; rapprochement arrêté au 30/11/2027, écart nul.
+Poser une question
+511200
+Chèques à encaisser
+6 450,00 €
+3 120,00 €
++3 330,00 €
++106,7 %
+Justifiée
+Chèques remis en banque en novembre, crédités début décembre.
+Poser une question
+512200
+Banque Exemple · épargne
+12 400,00 €
+12 400,00 €
+0,00 €
+0,0 %
+Justifiée
+Virement vers l'épargne confirmé par le client le 02/12/2027.
+Poser une question
+530000
+Caisse
+2 120,00 €
+1 980,00 €
++140,00 €
++7,1 %
+Sous le seuil
+—
+Justifier
+Contrôles du cycle
+Écart du rapprochement bancaire 0,00 € au 30/11/2027 · calculé le 03/12/2027 à 09:12 Conforme
+Opérations bancaires à affecter 9 opérations du relevé de novembre pas encore comptabilisées · calculé le 03/12/2027 à 09:12
+Explication : Opérations de novembre en attente des factures des fournisseurs ; elles s'affectent avant la clôture. Expliquée
+Solde de caisse créditeur Aucune caisse créditrice · calculé le 03/12/2027 à 09:12 Conforme
+Diligences du programme
+Rapprocher chaque compte bancaire avec le dernier relevé Faite par Inès B. le 02/12/2027. Faite
+Obtenir les confirmations de solde des banques Faite par Inès B. le 03/12/2027. Faite
+Contrôler la caisse au 31/12 Sans objet : caisse sous le seuil de signification. Sans objet
+Points en suspens
+Virement de 12 400,00 € du compte épargne à confirmer Question close le 02/12/2027, après la réponse du client. Clos Voir la question
+Conclusion
+Les comptes de trésorerie sont rapprochés au 30/11/2027 ; les soldes supérieurs au seuil de signification sont justifiés et le point en suspens est clos.
+Changer la conclusion
+Visas et versions
+Niveau 1 · collaborateur comptable Pas encore visé
+Niveau 2 · chef de mission Pas encore visé
+Aucune version : le premier visa fige la feuille.
+Viser au niveau 1
+Viser la feuille Trésorerie aux niveaux 1 et 2
+Exercice 2027
+Visée aux niveaux 1 et 2 par Paul R. : le dossier n'a pas de collaborateur comptable.
+Lignes 3 justifiées · 1 sous le seuil
+Contrôles 3 sur 3 conformes ou expliqués
+Diligences 2 faites · 1 sans objet
+Conclusion Écrite le 03/12/2027
+Le visa fige la feuille telle qu'elle est ; une écriture qui change un solde la remettra à revoir.
+Annuler Viser aux niveaux 1 et 2

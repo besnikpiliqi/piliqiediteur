@@ -1,0 +1,49 @@
+Menu de référence · Paul R., chef de mission
+Annotation de maquette · ne se code pas
+Nouvel écran · REF-12 · page de référence du menu de Paul R., chef de mission, dans l'espace du cabinet : le menu complet de ce compte, pied compris quand l'espace en a un.
+Convention · nouveau-piliqi.md l. 34 : le menu complet de chaque sorte de compte, pied « Règles fiscales … Veille et mises à jour » compris, se dessine sur une page de référence par sorte de compte ; le code donne ce menu à tout écran de ce compte.
+Règle · equipe-du-cabinet.md l. 16 : « Le propriétaire seul crée, suspend, réactive, retire et réintègre les comptes des membres du cabinet et leur redonne l'accès »
+Règle · equipe-du-cabinet.md l. 48 : « Le journal d'audit du cabinet reste au propriétaire »
+Règle · equipe-du-cabinet.md l. 55 : « seul le propriétaire crée un dossier. »
+Règle · ecrans.md l. 88 : « La version des règles fiscales s'affiche en bas du menu, dans l'espace du cabinet comme dans celui de la société, avec un lien vers « Veille et mises à jour ». »
+Règle · ecrans.md l. 98 : « Dans l'espace du cabinet, le menu est le même pour chaque membre, sans les pages de gestion du propriétaire (nouveau dossier ou client, comptes des membres, journal d'audit du cabinet, abonnement, données personnelles, assistance) ; chaque page, « Portefeuille » et « Télécharger les documents » compris, n'y montre que les dossiers où ses rôles l'ouvrent, et « Membres et équipes » et « Identité du cabinet » s'y lisent sans aucun geste (voir « Équipe et dossiers du cabinet ») (décision de Claude, option recommandée, 14/12/2026). »
+Données fixes · Paul R., chef de mission de 7 dossiers (0427, 0512, 0388, 0633, 0655, 0702, 0731) et signataire de 1 (0641) (images-module-13/R13.4, F26.22) ; l'en-tête dit « Membre du cabinet », comme les autres pages de Paul R.
+Retiré · « API et webhooks » n'est pas dans ce menu : un cabinet a ses jetons et ses adresses, créés par son propriétaire, sur sa propre société, et le menu d'un membre n'a pas les pages de gestion du propriétaire (api-et-webhooks.md l. 36 : « un cabinet en a, créés par son propriétaire, sur sa propre société » ; ecrans.md l. 98).
+Retiré · « À traiter » : le tableau de bord est le seul endroit où se rassemble ce qui reste à faire, et aucun menu ne le rassemble ailleurs (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Ajouté · entrée « Juridique » après « Portefeuille », la même pour chaque membre : sa page réunit l'onglet « Juridique » des seuls dossiers où le membre est juriste ou signataire, et ne dit que « Aucun dossier » à qui n'en a pas (missions-du-cabinet.md l. 50 ; QM22, option a).
+Ajout · à la fin de la bande, une ligne dit que l'éditeur ne retient pas l'API publique ni ses webhooks (décision du 15/12/2026, Q22.1 close) : ce que les lignes d'avant disent de l'API, de ses jetons, de ses webhooks ou de api-et-webhooks.md ne vaut plus ; FAC-MTR-2027-000412 est émise à l'écran et ACH-MTR-2027-000087 est reçue par la plateforme agréée (données fixes l. 169) ; les lignes d'avant ne sont pas réécrites (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35 ; donnees-fixes-des-images.md l. 169).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Menu de référence · Paul R., chef de mission
+À quoi sert cette page
+Cette page dessine le menu complet de Paul R., chef de mission de 7 dossiers et signataire de 1 (0641) : le menu d'un membre du cabinet, sans les pages de gestion du propriétaire (nouveau dossier, comptes des membres, journal d'audit, abonnement, données personnelles, assistance). « Membres et équipes » et « Identité du cabinet » s'y lisent sans aucun geste ; la liste « Mes dossiers » ne montre que les dossiers que ses rôles ouvrent.

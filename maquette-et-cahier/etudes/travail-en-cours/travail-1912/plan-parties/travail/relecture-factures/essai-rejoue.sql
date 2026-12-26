@@ -1,0 +1,1385 @@
+-- Essai du SQL de la partie etablissement/factures (plan, section 4 « Données »).
+-- Grappe PostgreSQL 18 jetable. Lancé par : psql -v ON_ERROR_STOP=1 -f essai-factures.sql
+-- Partie 0 : rôles, extensions et squelettes des tables d'autres parties (pour les clés seulement).
+-- Partie 1 : les douze tables de la partie, plus deux tables proposées (points ouverts).
+-- Partie 2 : essais sous le rôle de PILIQI, contexte posé.
+
+\set QUIET on
+SET client_min_messages = notice;
+
+-- ===================================================================
+-- Partie 0. Rôles (noms provisoires, à aligner sur le fichier commun de la base)
+-- ===================================================================
+CREATE ROLE piliqi_migrations NOLOGIN NOBYPASSRLS;
+CREATE ROLE piliqi_app NOLOGIN NOBYPASSRLS;
+CREATE ROLE piliqi_controle NOLOGIN BYPASSRLS;
+GRANT piliqi_migrations TO postgres;
+GRANT piliqi_app TO postgres;
+GRANT piliqi_controle TO postgres;
+REVOKE ALL ON SCHEMA public FROM PUBLIC;
+GRANT USAGE, CREATE ON SCHEMA public TO piliqi_migrations;
+GRANT USAGE ON SCHEMA public TO piliqi_app, piliqi_controle;
+REVOKE TEMPORARY ON DATABASE postgres FROM PUBLIC;
+CREATE EXTENSION pg_trgm;
+CREATE EXTENSION btree_gin;
+
+SET ROLE piliqi_migrations;
+
+-- Fonctions communes (squelettes : elles appartiennent à commun/tables-de-la-base et commun/heures-et-fuseaux)
+CREATE OR REPLACE FUNCTION sans_casse_ni_accents(t text) RETURNS text
+LANGUAGE sql IMMUTABLE PARALLEL SAFE STRICT
+SET search_path = pg_catalog, public, pg_temp
+AS $$ SELECT lower(translate(t, 'ÀÂÄÁÃÇÉÈÊËÍÎÏÔÖÓÕÙÛÜÚŸàâäáãçéèêëíîïôöóõùûüúÿ', 'AAAAACEEEEIIIOOOOUUUUYaaaaaceeeeiiiioooouuuuy')) $$;
+REVOKE ALL ON FUNCTION sans_casse_ni_accents(text) FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION sans_casse_ni_accents(text) TO piliqi_app, piliqi_controle;
+
+CREATE OR REPLACE FUNCTION fuseau_du_territoire(t text) RETURNS text
+LANGUAGE sql IMMUTABLE PARALLEL SAFE STRICT
+SET search_path = pg_catalog, public, pg_temp
+AS $$ SELECT CASE t
+  WHEN 'metropole' THEN 'Europe/Paris' WHEN 'corse' THEN 'Europe/Paris'
+  WHEN 'guadeloupe' THEN 'America/Guadeloupe' WHEN 'martinique' THEN 'America/Martinique'
+  WHEN 'reunion' THEN 'Indian/Reunion' WHEN 'guyane' THEN 'America/Cayenne'
+  WHEN 'mayotte' THEN 'Indian/Mayotte' WHEN 'saint_martin' THEN 'America/Marigot'
+  WHEN 'saint_barthelemy' THEN 'America/St_Barthelemy' WHEN 'saint_pierre_et_miquelon' THEN 'America/Miquelon'
+END $$;
+REVOKE ALL ON FUNCTION fuseau_du_territoire(text) FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION fuseau_du_territoire(text) TO piliqi_app, piliqi_controle;
+
+-- Squelettes des tables d'autres parties (colonnes lues par les clés et les gardes seulement)
+CREATE TABLE societes (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY);
+CREATE TABLE etablissements (
+  id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  societe_id bigint NOT NULL REFERENCES societes (id) ON DELETE RESTRICT,
+  code text NOT NULL, territoire text, proprietaire_vend boolean NOT NULL DEFAULT false,
+  CONSTRAINT etablissements_societe_id_unique UNIQUE (societe_id, id));
+CREATE TABLE users (
+  id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+  societe_id bigint NOT NULL REFERENCES societes (id) ON DELETE RESTRICT,
+  role_societe text NOT NULL, name text NOT NULL,
+  CONSTRAINT users_societe_id_unique UNIQUE (societe_id, id));
+CREATE TABLE clients (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, etablissement_id bigint NOT NULL REFERENCES etablissements (id) ON DELETE RESTRICT, CONSTRAINT clients_etablissement_id_unique UNIQUE (etablissement_id, id));
+CREATE TABLE produits (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, etablissement_id bigint NOT NULL REFERENCES etablissements (id) ON DELETE RESTRICT, CONSTRAINT produits_etablissement_id_unique UNIQUE (etablissement_id, id));
+CREATE TABLE services (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, etablissement_id bigint NOT NULL REFERENCES etablissements (id) ON DELETE RESTRICT, CONSTRAINT services_etablissement_id_unique UNIQUE (etablissement_id, id));
+CREATE TABLE devis (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, etablissement_id bigint NOT NULL REFERENCES etablissements (id) ON DELETE RESTRICT, CONSTRAINT devis_etablissement_id_unique UNIQUE (etablissement_id, id));
+CREATE TABLE consultations_vies (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, etablissement_id bigint NOT NULL REFERENCES etablissements (id) ON DELETE RESTRICT, CONSTRAINT consultations_vies_etablissement_id_unique UNIQUE (etablissement_id, id));
+CREATE TABLE clotures_caisse (id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY, etablissement_id bigint NOT NULL REFERENCES etablissements (id) ON DELETE RESTRICT, CONSTRAINT clotures_caisse_etablissement_id_unique UNIQUE (etablissement_id, id));
+GRANT SELECT ON societes, etablissements, users, clients, produits, services, devis, consultations_vies, clotures_caisse TO piliqi_app, piliqi_controle;
+
+-- Garde commune (squelette : elle appartient à commun/tables-de-la-base) : aucun compte de l'expert-comptable
+-- déclaré n'écrit dans une table d'un établissement (cabinets.md). Le compte d'un cabinet appartient à une
+-- autre société : la clé composée (societe_id, auteur) le refuse déjà.
+CREATE OR REPLACE FUNCTION garde_auteur_de_l_etablissement() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+DECLARE v_auteur bigint := (to_jsonb(NEW) ->> TG_ARGV[0])::bigint;
+BEGIN
+  IF v_auteur IS NOT NULL AND EXISTS (SELECT 1 FROM users u WHERE u.societe_id = NEW.societe_id AND u.id = v_auteur AND u.role_societe = 'expert_comptable') THEN
+    RAISE EXCEPTION '%: un compte de l''expert-comptable déclaré n''écrit jamais dans un établissement', TG_TABLE_NAME USING ERRCODE = 'P0001';
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION garde_auteur_de_l_etablissement() FROM PUBLIC;
+
+-- Garde commune des tables en ajout seul (y compris contre le propriétaire des tables, sauf le rôle des migrations)
+CREATE OR REPLACE FUNCTION garde_ajout_seul() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN
+    IF TG_OP = 'DELETE' THEN RETURN OLD; END IF;
+    RETURN NEW;
+  END IF;
+  RAISE EXCEPTION '%: table en ajout seul, une ligne ne se modifie ni ne se supprime', TG_TABLE_NAME USING ERRCODE = 'P0001';
+END $$;
+REVOKE ALL ON FUNCTION garde_ajout_seul() FROM PUBLIC;
+
+-- Jour de saisie au calendrier du territoire de l'établissement (gardes qui lisent l'horloge)
+CREATE OR REPLACE FUNCTION jour_de_l_etablissement(p_etablissement_id bigint) RETURNS date
+LANGUAGE sql STABLE
+SET search_path = pg_catalog, public, pg_temp
+AS $$ SELECT (now() AT TIME ZONE fuseau_du_territoire(e.territoire))::date FROM etablissements e WHERE e.id = p_etablissement_id $$;
+REVOKE ALL ON FUNCTION jour_de_l_etablissement(bigint) FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION jour_de_l_etablissement(bigint) TO piliqi_app;
+
+-- ===================================================================
+-- Partie 1. Tables de la partie etablissement/factures
+-- ===================================================================
+
+-- ---------- sequences_documents (rang 240) ----------
+CREATE TABLE sequences_documents (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  uuid uuid NOT NULL DEFAULT uuidv7(),
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  serie text NOT NULL,
+  annee smallint,
+  prochain_numero bigint NOT NULL DEFAULT 1,
+  rembourrage smallint NOT NULL DEFAULT 6,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT sequences_documents_pkey PRIMARY KEY (id),
+  CONSTRAINT sequences_documents_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT sequences_documents_uuid_unique UNIQUE (etablissement_id, uuid),
+  CONSTRAINT sequences_documents_serie_annee_unique UNIQUE NULLS NOT DISTINCT (etablissement_id, serie, annee),
+  CONSTRAINT sequences_documents_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT sequences_documents_serie_forme CHECK (serie ~ '^[A-Z]{1,4}$'),
+  CONSTRAINT sequences_documents_annee_bornes CHECK (annee IS NULL OR annee BETWEEN 2026 AND 9999),
+  CONSTRAINT sequences_documents_prochain_numero_positif CHECK (prochain_numero >= 1),
+  CONSTRAINT sequences_documents_rembourrage_bornes CHECK (rembourrage BETWEEN 1 AND 12)
+);
+CREATE INDEX sequences_documents_societe_etablissement_idx ON sequences_documents (societe_id, etablissement_id);
+
+CREATE OR REPLACE FUNCTION sequences_documents_garde() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN RETURN NEW; END IF;
+  IF NEW.id IS DISTINCT FROM OLD.id OR NEW.uuid IS DISTINCT FROM OLD.uuid OR NEW.societe_id IS DISTINCT FROM OLD.societe_id
+     OR NEW.etablissement_id IS DISTINCT FROM OLD.etablissement_id OR NEW.serie IS DISTINCT FROM OLD.serie
+     OR NEW.annee IS DISTINCT FROM OLD.annee OR NEW.rembourrage IS DISTINCT FROM OLD.rembourrage
+     OR NEW.created_at IS DISTINCT FROM OLD.created_at THEN
+    RAISE EXCEPTION 'sequences_documents: seule la suite des numéros avance' USING ERRCODE = 'P0001';
+  END IF;
+  IF NEW.prochain_numero <> OLD.prochain_numero + 1 THEN
+    RAISE EXCEPTION 'sequences_documents: un numéro se prend un par un, sans trou ni retour' USING ERRCODE = 'P0001';
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION sequences_documents_garde() FROM PUBLIC;
+CREATE TRIGGER sequences_documents_garde BEFORE UPDATE ON sequences_documents FOR EACH ROW EXECUTE FUNCTION sequences_documents_garde();
+CREATE TRIGGER sequences_documents_sans_suppression BEFORE DELETE ON sequences_documents FOR EACH ROW EXECUTE FUNCTION garde_ajout_seul();
+
+-- ---------- factures (rang 26) ----------
+CREATE TABLE factures (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  uuid uuid NOT NULL DEFAULT uuidv7(),
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  nature_document text NOT NULL DEFAULT 'facture',
+  type_client text NOT NULL,
+  sans_fiche_nominative boolean NOT NULL DEFAULT false,
+  client_id bigint,
+  devis_id bigint,
+  devis_numero text,
+  devis_accepte_le timestamptz,
+  facture_rectifiee_id bigint,
+  ticket_transforme_id bigint,
+  consultation_vies_id bigint,
+  cloture_caisse_id bigint,
+  nature_operation text NOT NULL DEFAULT 'vente_france',
+  categorie_operation text,
+  option_debits boolean NOT NULL DEFAULT false,
+  franchise_en_base boolean NOT NULL DEFAULT false,
+  mode_restauration text,
+  livraison_en_corse boolean NOT NULL DEFAULT false,
+  travaux_urgence boolean NOT NULL DEFAULT false,
+  certification_sur_la_facture boolean NOT NULL DEFAULT false,
+  immeuble_adresse text,
+  nature_travaux text,
+  date_operation_debut date,
+  date_operation_fin date,
+  client_nom text,
+  client_adresse text,
+  client_complement_adresse text,
+  client_code_postal text,
+  client_ville text,
+  client_pays text,
+  client_siren text,
+  client_siret text,
+  client_numero_tva text,
+  client_numero_tgca text,
+  client_identifiant_etranger text,
+  client_etabli_en_france boolean NOT NULL DEFAULT true,
+  facturation_adresse text,
+  facturation_complement text,
+  facturation_code_postal text,
+  facturation_ville text,
+  facturation_pays text,
+  livraison_adresse text,
+  livraison_complement text,
+  livraison_code_postal text,
+  livraison_ville text,
+  livraison_pays text,
+  transport_par text,
+  votre_reference text,
+  numero_engagement text,
+  code_service text,
+  emetteur_denomination text,
+  emetteur_forme_juridique text,
+  emetteur_capital bigint,
+  emetteur_capital_variable boolean NOT NULL DEFAULT false,
+  emetteur_siren text,
+  emetteur_immatriculation text,
+  emetteur_adresse_siege text,
+  emetteur_numero_tva text,
+  emetteur_numero_tgca text,
+  emetteur_liquidation text,
+  emetteur_exploitation text NOT NULL DEFAULT 'propre',
+  emetteur_assurance text,
+  etablissement_nom text,
+  etablissement_adresse text,
+  etablissement_siret text,
+  etablissement_coordonnees text,
+  mention_penalites text,
+  mention_indemnite text,
+  mention_escompte text,
+  conditions_paiement text,
+  notes text,
+  cree_par bigint NOT NULL,
+  cree_par_nom text NOT NULL,
+  numero text,
+  statut text NOT NULL DEFAULT 'brouillon',
+  date_emission timestamptz,
+  jour_emission date,
+  date_echeance date,
+  remise_sur_le_total bigint NOT NULL DEFAULT 0,
+  total_ht bigint NOT NULL DEFAULT 0,
+  total_tva bigint NOT NULL DEFAULT 0,
+  total_ttc_marge bigint NOT NULL DEFAULT 0,
+  total_ttc bigint NOT NULL DEFAULT 0,
+  total_debours bigint NOT NULL DEFAULT 0,
+  total_taxe_sejour bigint NOT NULL DEFAULT 0,
+  retenue_garantie bigint NOT NULL DEFAULT 0,
+  retenue_payee bigint NOT NULL DEFAULT 0,
+  acomptes_deduits_ttc bigint NOT NULL DEFAULT 0,
+  acomptes_deduits_tva bigint NOT NULL DEFAULT 0,
+  net_a_payer bigint NOT NULL DEFAULT 0,
+  total_paye bigint NOT NULL DEFAULT 0,
+  total_credite bigint NOT NULL DEFAULT 0,
+  restant_du bigint NOT NULL DEFAULT 0,
+  etat_transmission text,
+  client_nom_recherche text COLLATE "C" GENERATED ALWAYS AS (sans_casse_ni_accents(client_nom)) STORED,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT factures_pkey PRIMARY KEY (id),
+  CONSTRAINT factures_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT factures_uuid_unique UNIQUE (etablissement_id, uuid),
+  CONSTRAINT factures_numero_unique UNIQUE (etablissement_id, numero),
+  CONSTRAINT factures_rectifiee_unique UNIQUE (etablissement_id, facture_rectifiee_id),
+  CONSTRAINT factures_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT factures_cree_par_fk FOREIGN KEY (societe_id, cree_par) REFERENCES users (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT factures_client_fk FOREIGN KEY (etablissement_id, client_id) REFERENCES clients (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT factures_devis_fk FOREIGN KEY (etablissement_id, devis_id) REFERENCES devis (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT factures_rectifiee_fk FOREIGN KEY (etablissement_id, facture_rectifiee_id) REFERENCES factures (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT factures_ticket_transforme_fk FOREIGN KEY (etablissement_id, ticket_transforme_id) REFERENCES factures (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT factures_consultation_vies_fk FOREIGN KEY (etablissement_id, consultation_vies_id) REFERENCES consultations_vies (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT factures_cloture_caisse_fk FOREIGN KEY (etablissement_id, cloture_caisse_id) REFERENCES clotures_caisse (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT factures_nature_document_connue CHECK (nature_document IN ('ticket', 'facture', 'facture_acompte', 'recu_acompte')),
+  CONSTRAINT factures_type_client_connu CHECK (type_client IN ('particulier', 'professionnel')),
+  CONSTRAINT factures_acompte_selon_client CHECK ((nature_document <> 'facture_acompte' OR type_client = 'professionnel') AND (nature_document <> 'recu_acompte' OR type_client = 'particulier')),
+  CONSTRAINT factures_acompte_d_un_devis CHECK (nature_document NOT IN ('facture_acompte', 'recu_acompte') OR devis_id IS NOT NULL),
+  CONSTRAINT factures_nature_operation_connue CHECK (nature_operation IN ('vente_france', 'export_hors_ue', 'livraison_autre_territoire', 'livraison_intracommunautaire', 'vente_distance_ue', 'prestation_ue_autoliquidation', 'prestation_hors_ue', 'prestation_particulier_hors_ue', 'sous_traitance_autoliquidee', 'expedition_hors_saint_martin', 'reservation_non_honoree')),
+  CONSTRAINT factures_categorie_operation_connue CHECK (categorie_operation IS NULL OR categorie_operation IN ('livraison_de_biens', 'prestation_de_services', 'les_deux')),
+  CONSTRAINT factures_mode_restauration_connu CHECK (mode_restauration IS NULL OR mode_restauration IN ('sur_place', 'a_emporter')),
+  CONSTRAINT factures_transport_par_connu CHECK (transport_par IS NULL OR transport_par IN ('etablissement', 'acquereur')),
+  CONSTRAINT factures_emetteur_exploitation_connue CHECK (emetteur_exploitation IN ('propre', 'location_gerance', 'gerance_mandat')),
+  CONSTRAINT factures_statut_connu CHECK (statut IN ('brouillon', 'emise', 'envoyee', 'partiellement_payee', 'payee')),
+  CONSTRAINT factures_etat_transmission_connu CHECK (etat_transmission IS NULL OR etat_transmission IN ('a_transmettre', 'deposee', 'transmise', 'rejetee', 'refusee', 'non_transmise')),
+  CONSTRAINT factures_devis_d_origine CHECK ((devis_id IS NULL) = (devis_numero IS NULL) AND (devis_accepte_le IS NULL OR devis_id IS NOT NULL)),
+  CONSTRAINT factures_ticket_transforme_autre CHECK (ticket_transforme_id IS NULL OR (ticket_transforme_id <> id AND nature_document = 'facture')),
+  CONSTRAINT factures_rectifiee_autre CHECK (facture_rectifiee_id IS NULL OR facture_rectifiee_id <> id),
+  CONSTRAINT factures_periode_de_l_operation CHECK (date_operation_debut IS NULL OR (date_operation_fin IS NOT NULL AND date_operation_debut <= date_operation_fin)),
+  CONSTRAINT factures_numero_forme CHECK (numero IS NULL OR numero ~ '^(TK|FAC|RAC)-[A-Z0-9]{1,10}-[0-9]{4}-[0-9]{6,}$'),
+  CONSTRAINT factures_serie_selon_nature CHECK (numero IS NULL OR split_part(numero, '-', 1) = CASE nature_document WHEN 'ticket' THEN 'TK' WHEN 'recu_acompte' THEN 'RAC' ELSE 'FAC' END),
+  CONSTRAINT factures_emise_complete CHECK (
+    (numero IS NULL AND date_emission IS NULL AND jour_emission IS NULL AND statut = 'brouillon')
+    OR (numero IS NOT NULL AND date_emission IS NOT NULL AND jour_emission IS NOT NULL AND statut <> 'brouillon'
+        AND categorie_operation IS NOT NULL AND emetteur_denomination IS NOT NULL AND emetteur_siren IS NOT NULL AND etablissement_siret IS NOT NULL)),
+  CONSTRAINT factures_client_d_une_facture CHECK (numero IS NULL OR nature_document = 'ticket' OR sans_fiche_nominative OR (client_id IS NOT NULL AND client_nom IS NOT NULL)),
+  CONSTRAINT factures_sans_fiche_nominative CHECK (NOT sans_fiche_nominative OR (nature_document = 'facture' AND type_client = 'particulier' AND client_id IS NULL AND client_nom IS NULL)),
+  CONSTRAINT factures_adresse_du_client CHECK (numero IS NULL OR nature_document = 'ticket' OR sans_fiche_nominative
+    OR (client_adresse ~ '\S' AND client_ville ~ '\S' AND (client_code_postal ~ '\S' OR NOT client_etabli_en_france))),
+  CONSTRAINT factures_echeance_d_un_professionnel CHECK (numero IS NULL OR nature_document = 'ticket' OR type_client <> 'professionnel' OR date_echeance IS NOT NULL),
+  CONSTRAINT factures_echeance_apres_emission CHECK (date_echeance IS NULL OR jour_emission IS NULL OR date_echeance >= jour_emission),
+  CONSTRAINT factures_cloture_d_un_document_emis CHECK (cloture_caisse_id IS NULL OR numero IS NOT NULL),
+  CONSTRAINT factures_montants_positifs CHECK (total_ht >= 0 AND total_tva >= 0 AND total_ttc_marge >= 0 AND total_debours >= 0 AND total_taxe_sejour >= 0
+    AND retenue_garantie >= 0 AND acomptes_deduits_ttc >= 0 AND acomptes_deduits_tva >= 0 AND remise_sur_le_total >= 0 AND net_a_payer >= 0 AND total_paye >= 0 AND total_credite >= 0),
+  CONSTRAINT factures_total_ttc_calcule CHECK (total_ttc = total_ht + total_tva + total_ttc_marge),
+  CONSTRAINT factures_net_a_payer_calcule CHECK (net_a_payer = total_ttc + total_debours + total_taxe_sejour - retenue_garantie - acomptes_deduits_ttc),
+  CONSTRAINT factures_restant_du_calcule CHECK (restant_du = net_a_payer - total_paye - total_credite),
+  CONSTRAINT factures_retenue_payee_bornee CHECK (retenue_payee >= 0 AND retenue_payee <= retenue_garantie),
+  CONSTRAINT factures_statut_selon_restant CHECK (numero IS NULL OR ((restant_du <= 0) = (statut = 'payee') AND (statut <> 'partiellement_payee' OR total_paye + total_credite > 0))),
+  CONSTRAINT factures_debours_sur_une_facture CHECK (total_debours = 0 OR nature_document = 'facture'),
+  CONSTRAINT factures_emetteur_capital_positif CHECK (emetteur_capital IS NULL OR emetteur_capital >= 0),
+  CONSTRAINT factures_pays_forme CHECK ((client_pays IS NULL OR client_pays ~ '^[A-Z]{2}$') AND (facturation_pays IS NULL OR facturation_pays ~ '^[A-Z]{2}$') AND (livraison_pays IS NULL OR livraison_pays ~ '^[A-Z]{2}$')),
+  CONSTRAINT factures_identifiants_forme CHECK ((client_siren IS NULL OR client_siren ~ '^[0-9]{9}$') AND (client_siret IS NULL OR client_siret ~ '^[0-9]{14}$')
+    AND (emetteur_siren IS NULL OR emetteur_siren ~ '^[0-9]{9}$') AND (etablissement_siret IS NULL OR etablissement_siret ~ '^[0-9]{14}$')),
+  CONSTRAINT factures_textes_longueur CHECK (
+    char_length(devis_numero) <= 40 AND char_length(immeuble_adresse) <= 500 AND char_length(nature_travaux) <= 500
+    AND char_length(client_nom) <= 255 AND char_length(client_adresse) <= 255 AND char_length(client_complement_adresse) <= 255
+    AND char_length(client_code_postal) <= 20 AND char_length(client_ville) <= 100 AND char_length(client_numero_tva) <= 20
+    AND char_length(client_numero_tgca) <= 30 AND char_length(client_identifiant_etranger) <= 50
+    AND char_length(facturation_adresse) <= 255 AND char_length(facturation_complement) <= 255 AND char_length(facturation_code_postal) <= 20 AND char_length(facturation_ville) <= 100
+    AND char_length(livraison_adresse) <= 255 AND char_length(livraison_complement) <= 255 AND char_length(livraison_code_postal) <= 20 AND char_length(livraison_ville) <= 100
+    AND char_length(votre_reference) <= 100 AND char_length(numero_engagement) <= 50 AND char_length(code_service) <= 100
+    AND char_length(emetteur_denomination) <= 255 AND char_length(emetteur_forme_juridique) <= 100 AND char_length(emetteur_immatriculation) <= 255
+    AND char_length(emetteur_adresse_siege) <= 500 AND char_length(emetteur_numero_tva) <= 20 AND char_length(emetteur_numero_tgca) <= 30
+    AND char_length(emetteur_liquidation) <= 500 AND char_length(emetteur_assurance) <= 1000 AND char_length(etablissement_nom) <= 150
+    AND char_length(etablissement_adresse) <= 500 AND char_length(etablissement_coordonnees) <= 500
+    AND char_length(mention_penalites) <= 500 AND char_length(mention_indemnite) <= 500 AND char_length(mention_escompte) <= 500
+    AND char_length(conditions_paiement) <= 500 AND char_length(notes) <= 2000 AND char_length(cree_par_nom) <= 255)
+);
+-- Index : chacun commence par l'établissement (sauf ceux des clés vers la société)
+CREATE INDEX factures_liste_idx ON factures (etablissement_id, date_emission DESC NULLS FIRST, id DESC);
+CREATE INDEX factures_statut_idx ON factures (etablissement_id, statut, date_emission DESC NULLS FIRST, id DESC);
+CREATE INDEX factures_nature_idx ON factures (etablissement_id, nature_document, date_emission DESC NULLS FIRST, id DESC);
+CREATE INDEX factures_vendeur_idx ON factures (etablissement_id, cree_par, date_emission DESC NULLS FIRST, id DESC);
+CREATE INDEX factures_client_idx ON factures (etablissement_id, client_id, date_emission DESC NULLS FIRST, id DESC);
+CREATE INDEX factures_a_encaisser_idx ON factures (etablissement_id, date_echeance, id) WHERE restant_du > 0 AND numero IS NOT NULL;
+CREATE INDEX factures_tri_ttc_idx ON factures (etablissement_id, total_ttc, id);
+CREATE INDEX factures_tri_restant_du_idx ON factures (etablissement_id, restant_du, id);
+CREATE INDEX factures_tri_echeance_idx ON factures (etablissement_id, date_echeance, id);
+CREATE INDEX factures_tri_client_idx ON factures (etablissement_id, client_nom_recherche, id);
+CREATE INDEX factures_tri_cree_par_idx ON factures (etablissement_id, cree_par_nom, id);
+CREATE INDEX factures_tri_transmission_idx ON factures (etablissement_id, etat_transmission, id);
+CREATE INDEX factures_cloture_idx ON factures (etablissement_id, cloture_caisse_id, id) WHERE cloture_caisse_id IS NOT NULL;
+CREATE INDEX factures_jour_idx ON factures (etablissement_id, jour_emission, id) WHERE jour_emission IS NOT NULL;
+CREATE INDEX factures_devis_idx ON factures (etablissement_id, devis_id) WHERE devis_id IS NOT NULL;
+CREATE INDEX factures_consultation_vies_idx ON factures (etablissement_id, consultation_vies_id) WHERE consultation_vies_id IS NOT NULL;
+CREATE UNIQUE INDEX factures_une_par_ticket_transforme ON factures (etablissement_id, ticket_transforme_id) WHERE ticket_transforme_id IS NOT NULL;
+CREATE INDEX factures_cree_par_fk_idx ON factures (societe_id, cree_par);
+CREATE INDEX factures_societe_etablissement_idx ON factures (societe_id, etablissement_id);
+CREATE INDEX factures_recherche_trgm_idx ON factures USING gin (etablissement_id, client_nom_recherche gin_trgm_ops);
+
+-- Gardes de factures
+CREATE OR REPLACE FUNCTION factures_document_emis() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN
+    IF TG_OP = 'DELETE' THEN RETURN OLD; END IF;
+    RETURN NEW;
+  END IF;
+  IF TG_OP = 'DELETE' THEN
+    IF OLD.numero IS NOT NULL THEN
+      RAISE EXCEPTION 'factures: une facture ou un ticket émis ne se supprime jamais' USING ERRCODE = 'P0001';
+    END IF;
+    RETURN OLD;
+  END IF;
+  IF OLD.cloture_caisse_id IS NOT NULL AND NEW.cloture_caisse_id IS DISTINCT FROM OLD.cloture_caisse_id THEN
+    RAISE EXCEPTION 'factures: la clôture d''un document ne change plus' USING ERRCODE = 'P0001';
+  END IF;
+  IF OLD.numero IS NOT NULL AND public.factures_colonnes_figees(NEW) IS DISTINCT FROM public.factures_colonnes_figees(OLD) THEN
+    RAISE EXCEPTION 'factures: une facture ou un ticket émis ne se modifie plus, seuls son règlement, sa clôture et sa transmission évoluent' USING ERRCODE = 'P0001';
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION factures_document_emis() FROM PUBLIC;
+
+-- La fonction factures_colonnes_figees est écrite par la migration depuis le catalogue :
+-- toutes les colonnes, hors colonnes générées et hors les colonnes qui suivent le document émis.
+DO $$
+DECLARE v_cols text;
+BEGIN
+  SELECT string_agg(format('r.%I', attname), ', ' ORDER BY attnum) INTO v_cols
+  FROM pg_attribute
+  WHERE attrelid = 'public.factures'::regclass AND attnum > 0 AND NOT attisdropped AND attgenerated = ''
+    AND attname NOT IN ('statut', 'total_paye', 'total_credite', 'restant_du', 'retenue_payee', 'cloture_caisse_id', 'etat_transmission', 'updated_at');
+  EXECUTE format('CREATE OR REPLACE FUNCTION public.factures_colonnes_figees(r public.factures) RETURNS record LANGUAGE sql IMMUTABLE SET search_path = pg_catalog, public, pg_temp AS $f$ SELECT ROW(%s) $f$', v_cols);
+END $$;
+REVOKE ALL ON FUNCTION factures_colonnes_figees(factures) FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION factures_colonnes_figees(factures) TO piliqi_app;
+
+CREATE OR REPLACE FUNCTION factures_garde_emission() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+DECLARE v_role text; v_vend boolean; v_territoire text;
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN RETURN NEW; END IF;
+  IF NEW.numero IS NOT NULL AND (TG_OP = 'INSERT' OR OLD.numero IS NULL) THEN
+    SELECT u.role_societe INTO v_role FROM users u WHERE u.societe_id = NEW.societe_id AND u.id = NEW.cree_par;
+    SELECT e.proprietaire_vend, e.territoire INTO v_vend, v_territoire FROM etablissements e WHERE e.societe_id = NEW.societe_id AND e.id = NEW.etablissement_id;
+    IF v_role = 'expert_comptable' THEN
+      RAISE EXCEPTION 'factures: un compte de l''expert-comptable déclaré ne vend jamais' USING ERRCODE = 'P0001';
+    END IF;
+    IF v_role = 'proprietaire' AND NOT v_vend THEN
+      RAISE EXCEPTION 'factures: le propriétaire ne vend que là où il a coché « Je vends moi-même ici »' USING ERRCODE = 'P0001';
+    END IF;
+    IF v_territoire IS NULL THEN
+      RAISE EXCEPTION 'factures: aucun document ne se numérote avant le premier contrôle de l''établissement' USING ERRCODE = 'P0001';
+    END IF;
+    IF NEW.jour_emission <> (NEW.date_emission AT TIME ZONE fuseau_du_territoire(v_territoire))::date THEN
+      RAISE EXCEPTION 'factures: le jour d''émission est celui du calendrier de l''établissement' USING ERRCODE = 'P0001';
+    END IF;
+    IF NEW.sans_fiche_nominative AND NOT EXISTS (SELECT 1 FROM lignes_facture l WHERE l.etablissement_id = NEW.etablissement_id AND l.facture_id = NEW.id AND l.motif_exoneration = 'soins_therapeutiques') THEN
+      RAISE EXCEPTION 'factures: une vente sans fiche nominative porte au moins une ligne de soins exonérés' USING ERRCODE = 'P0001';
+    END IF;
+    IF NOT NEW.sans_fiche_nominative AND NEW.type_client = 'particulier' AND NEW.client_id IS NOT NULL
+        AND EXISTS (SELECT 1 FROM lignes_facture l WHERE l.etablissement_id = NEW.etablissement_id AND l.facture_id = NEW.id AND l.motif_exoneration = 'soins_therapeutiques') THEN
+      RAISE EXCEPTION 'factures: une vente de soins à un particulier ne porte jamais sa fiche' USING ERRCODE = 'P0001';
+    END IF;
+    IF NEW.date_emission > now() + interval '5 minutes' OR NEW.date_emission < now() - interval '1 day' THEN
+      RAISE EXCEPTION 'factures: l''instant d''émission est celui du geste' USING ERRCODE = 'P0001';
+    END IF;
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION factures_garde_emission() FROM PUBLIC;
+
+CREATE TRIGGER factures_document_emis BEFORE UPDATE OR DELETE ON factures FOR EACH ROW EXECUTE FUNCTION factures_document_emis();
+CREATE TRIGGER factures_garde_emission BEFORE INSERT OR UPDATE OF numero ON factures FOR EACH ROW EXECUTE FUNCTION factures_garde_emission();
+CREATE TRIGGER factures_auteur BEFORE INSERT ON factures FOR EACH ROW EXECUTE FUNCTION garde_auteur_de_l_etablissement('cree_par');
+
+-- ---------- lignes_facture (rang 167) ----------
+CREATE TABLE lignes_facture (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  uuid uuid NOT NULL DEFAULT uuidv7(),
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  facture_id bigint NOT NULL,
+  ordre smallint NOT NULL,
+  nature text NOT NULL,
+  produit_id bigint,
+  service_id bigint,
+  reference text,
+  description text NOT NULL,
+  quantite integer NOT NULL,
+  unite_nom text,
+  unite_code text,
+  prix_unitaire_ttc bigint NOT NULL DEFAULT 0,
+  prix_unitaire_ht_millioniemes bigint NOT NULL DEFAULT 0,
+  taux_tva smallint NOT NULL DEFAULT 0,
+  taux_tva_du_prix smallint NOT NULL DEFAULT 0,
+  territoire_tva text NOT NULL,
+  pays_tva text,
+  motif_exoneration text,
+  mention_exoneration text,
+  regime_tva text NOT NULL DEFAULT 'normal',
+  remise_pourcentage smallint,
+  remise bigint NOT NULL DEFAULT 0,
+  part_remise_totale bigint NOT NULL DEFAULT 0,
+  remise_fidelite boolean NOT NULL DEFAULT false,
+  eco_contribution bigint NOT NULL DEFAULT 0,
+  copie_privee bigint NOT NULL DEFAULT 0,
+  montant_ttc bigint NOT NULL,
+  montant_tva bigint NOT NULL,
+  montant_ht bigint NOT NULL,
+  prix_achat_objet bigint,
+  base_marge bigint,
+  part_hors_marge bigint NOT NULL DEFAULT 0,
+  chiffre_affaires_ht bigint NOT NULL,
+  cout_sortie bigint,
+  mode_restauration text,
+  travaux_logement boolean NOT NULL DEFAULT false,
+  reparation_entretien boolean NOT NULL DEFAULT false,
+  travaux_decennale boolean NOT NULL DEFAULT false,
+  operation_metier boolean NOT NULL DEFAULT false,
+  cession_bien_investissement boolean NOT NULL DEFAULT false,
+  tva_sur_prix_total boolean NOT NULL DEFAULT false,
+  reference_piece_debours text,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT lignes_facture_pkey PRIMARY KEY (id),
+  CONSTRAINT lignes_facture_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT lignes_facture_uuid_unique UNIQUE (etablissement_id, uuid),
+  CONSTRAINT lignes_facture_ordre_unique UNIQUE (etablissement_id, facture_id, ordre),
+  CONSTRAINT lignes_facture_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT lignes_facture_facture_fk FOREIGN KEY (etablissement_id, facture_id) REFERENCES factures (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT lignes_facture_produit_fk FOREIGN KEY (etablissement_id, produit_id) REFERENCES produits (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT lignes_facture_service_fk FOREIGN KEY (etablissement_id, service_id) REFERENCES services (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT lignes_facture_nature_connue CHECK (nature IN ('bien', 'service', 'debours', 'taxe_sejour')),
+  CONSTRAINT lignes_facture_origine CHECK ((nature IN ('debours', 'taxe_sejour') AND produit_id IS NULL AND service_id IS NULL)
+    OR (nature IN ('bien', 'service') AND num_nonnulls(produit_id, service_id) = 1)),
+  CONSTRAINT lignes_facture_service_est_un_service CHECK (service_id IS NULL OR nature = 'service'),
+  CONSTRAINT lignes_facture_quantite_au_moins_1 CHECK (quantite >= 1),
+  CONSTRAINT lignes_facture_ordre_positif CHECK (ordre >= 1),
+  CONSTRAINT lignes_facture_unite_code_lisible CHECK (unite_code IS NULL OR unite_code IN ('C62', 'H87', 'PR', 'SET', 'DZN', 'XBX', 'XPK', 'XBO', 'XRO', 'XSA')),
+  CONSTRAINT lignes_facture_taux_bornes CHECK (taux_tva BETWEEN 0 AND 10000 AND taux_tva_du_prix BETWEEN 0 AND 10000),
+  CONSTRAINT lignes_facture_territoire_connu CHECK (territoire_tva IN ('metropole', 'corse', 'guadeloupe', 'martinique', 'reunion', 'guyane', 'mayotte', 'saint_martin', 'saint_barthelemy', 'saint_pierre_et_miquelon', 'union_europeenne')),
+  CONSTRAINT lignes_facture_pays_forme CHECK (pays_tva IS NULL OR pays_tva ~ '^[A-Z]{2}$'),
+  CONSTRAINT lignes_facture_pays_de_l_union CHECK ((territoire_tva = 'union_europeenne') = (pays_tva IS NOT NULL)),
+  CONSTRAINT lignes_facture_regime_connu CHECK (regime_tva IN ('normal', 'marge')),
+  CONSTRAINT lignes_facture_mode_restauration_connu CHECK (mode_restauration IS NULL OR mode_restauration IN ('sur_place', 'a_emporter')),
+  CONSTRAINT lignes_facture_remise_pourcentage_bornes CHECK (remise_pourcentage IS NULL OR remise_pourcentage BETWEEN 0 AND 10000),
+  CONSTRAINT lignes_facture_montants_positifs CHECK (prix_unitaire_ttc >= 0 AND prix_unitaire_ht_millioniemes >= 0 AND remise >= 0 AND part_remise_totale >= 0
+    AND eco_contribution >= 0 AND copie_privee >= 0 AND montant_ttc >= 0 AND montant_tva >= 0 AND montant_ht >= 0 AND part_hors_marge >= 0 AND chiffre_affaires_ht >= 0
+    AND (cout_sortie IS NULL OR cout_sortie >= 0) AND (prix_achat_objet IS NULL OR prix_achat_objet >= 0)),
+  CONSTRAINT lignes_facture_ttc_de_la_ligne CHECK (montant_ttc = montant_ht + montant_tva + part_hors_marge),
+  CONSTRAINT lignes_facture_ttc_sous_les_contributions CHECK (nature NOT IN ('bien', 'service') OR montant_ttc >= eco_contribution + copie_privee),
+  CONSTRAINT lignes_facture_marge_d_un_objet CHECK (
+    (regime_tva = 'normal' AND prix_achat_objet IS NULL AND base_marge IS NULL AND part_hors_marge = 0)
+    OR (regime_tva = 'marge' AND nature = 'bien' AND quantite = 1 AND prix_achat_objet IS NOT NULL AND base_marge IS NOT NULL
+        AND base_marge = GREATEST(montant_ttc - prix_achat_objet, 0) AND base_marge = montant_ht + montant_tva AND NOT tva_sur_prix_total)),
+  CONSTRAINT lignes_facture_hors_vente CHECK (nature NOT IN ('debours', 'taxe_sejour')
+    OR (montant_tva = 0 AND montant_ht = montant_ttc AND chiffre_affaires_ht = 0 AND remise = 0 AND part_remise_totale = 0 AND taux_tva = 0)),
+  CONSTRAINT lignes_facture_chiffre_affaires CHECK (nature NOT IN ('bien', 'service') OR chiffre_affaires_ht = montant_ht + part_hors_marge),
+  CONSTRAINT lignes_facture_debours_avec_piece CHECK ((nature = 'debours') = (reference_piece_debours IS NOT NULL)),
+  CONSTRAINT lignes_facture_exoneration_motivee CHECK ((motif_exoneration IS NULL) = (mention_exoneration IS NULL) AND (motif_exoneration IS NULL OR montant_tva = 0)),
+  CONSTRAINT lignes_facture_textes_longueur CHECK (char_length(reference) <= 60 AND char_length(description) BETWEEN 1 AND 255 AND char_length(unite_nom) <= 30
+    AND char_length(motif_exoneration) <= 40 AND char_length(mention_exoneration) <= 255 AND char_length(reference_piece_debours) <= 100)
+);
+CREATE INDEX lignes_facture_produit_idx ON lignes_facture (etablissement_id, produit_id) WHERE produit_id IS NOT NULL;
+CREATE INDEX lignes_facture_service_idx ON lignes_facture (etablissement_id, service_id) WHERE service_id IS NOT NULL;
+CREATE INDEX lignes_facture_societe_etablissement_idx ON lignes_facture (societe_id, etablissement_id);
+
+CREATE OR REPLACE FUNCTION lignes_facture_document_emis() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+DECLARE v_etab bigint; v_facture bigint; v_numero text;
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN
+    IF TG_OP = 'DELETE' THEN RETURN OLD; END IF;
+    RETURN NEW;
+  END IF;
+  IF TG_OP = 'DELETE' THEN v_etab := OLD.etablissement_id; v_facture := OLD.facture_id;
+  ELSE v_etab := NEW.etablissement_id; v_facture := NEW.facture_id; END IF;
+  SELECT f.numero INTO v_numero FROM factures f WHERE f.etablissement_id = v_etab AND f.id = v_facture;
+  IF v_numero IS NOT NULL THEN
+    RAISE EXCEPTION 'lignes_facture: les lignes d''une facture ou d''un ticket émis ne changent plus' USING ERRCODE = 'P0001';
+  END IF;
+  IF TG_OP = 'UPDATE' AND (NEW.facture_id <> OLD.facture_id OR NEW.etablissement_id <> OLD.etablissement_id) THEN
+    SELECT f.numero INTO v_numero FROM factures f WHERE f.etablissement_id = OLD.etablissement_id AND f.id = OLD.facture_id;
+    IF v_numero IS NOT NULL THEN
+      RAISE EXCEPTION 'lignes_facture: les lignes d''une facture ou d''un ticket émis ne changent plus' USING ERRCODE = 'P0001';
+    END IF;
+  END IF;
+  IF TG_OP = 'DELETE' THEN RETURN OLD; END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION lignes_facture_document_emis() FROM PUBLIC;
+CREATE TRIGGER lignes_facture_document_emis BEFORE INSERT OR UPDATE OR DELETE ON lignes_facture FOR EACH ROW EXECUTE FUNCTION lignes_facture_document_emis();
+
+-- ---------- preuves_operation (rang 49) ----------
+CREATE TABLE preuves_operation (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  uuid uuid NOT NULL DEFAULT uuidv7(),
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  facture_id bigint NOT NULL,
+  type text NOT NULL,
+  reference text NOT NULL,
+  date_document date NOT NULL,
+  emetteur text NOT NULL,
+  note_par bigint NOT NULL,
+  note_par_nom text NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT preuves_operation_pkey PRIMARY KEY (id),
+  CONSTRAINT preuves_operation_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT preuves_operation_uuid_unique UNIQUE (etablissement_id, uuid),
+  CONSTRAINT preuves_operation_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT preuves_operation_facture_fk FOREIGN KEY (etablissement_id, facture_id) REFERENCES factures (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT preuves_operation_note_par_fk FOREIGN KEY (societe_id, note_par) REFERENCES users (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT preuves_operation_type_connu CHECK (type IN ('mrn', 'dau_vise', 'cn23', 'transport_destination', 'declaration_importation', 'document_surveillance', 'document_accise',
+    'cmr', 'connaissement', 'lta', 'facture_transporteur', 'assurance_transport', 'paiement_transport', 'document_officiel', 'recepisse_entreposage', 'declaration_acquereur',
+    'document_transport', 'document_debarquement')),
+  CONSTRAINT preuves_operation_emetteur_requis CHECK (emetteur ~ '\S' AND char_length(emetteur) <= 150),
+  CONSTRAINT preuves_operation_reference_requise CHECK (reference ~ '\S' AND char_length(reference) <= 100),
+  CONSTRAINT preuves_operation_note_par_nom_longueur CHECK (char_length(note_par_nom) BETWEEN 1 AND 255)
+);
+CREATE INDEX preuves_operation_facture_idx ON preuves_operation (etablissement_id, facture_id, created_at, id);
+CREATE INDEX preuves_operation_note_par_idx ON preuves_operation (societe_id, note_par);
+CREATE INDEX preuves_operation_societe_etablissement_idx ON preuves_operation (societe_id, etablissement_id);
+
+CREATE OR REPLACE FUNCTION preuves_operation_garde() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+DECLARE v_numero text;
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN RETURN NEW; END IF;
+  SELECT f.numero INTO v_numero FROM factures f WHERE f.etablissement_id = NEW.etablissement_id AND f.id = NEW.facture_id;
+  IF v_numero IS NULL THEN
+    RAISE EXCEPTION 'preuves_operation: une preuve se note sur une facture émise' USING ERRCODE = 'P0001';
+  END IF;
+  IF NEW.date_document > jour_de_l_etablissement(NEW.etablissement_id) THEN
+    RAISE EXCEPTION 'preuves_operation: la date d''une preuve est au plus tard le jour de la saisie' USING ERRCODE = 'P0001';
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION preuves_operation_garde() FROM PUBLIC;
+CREATE TRIGGER preuves_operation_garde BEFORE INSERT ON preuves_operation FOR EACH ROW EXECUTE FUNCTION preuves_operation_garde();
+CREATE TRIGGER preuves_operation_auteur BEFORE INSERT ON preuves_operation FOR EACH ROW EXECUTE FUNCTION garde_auteur_de_l_etablissement('note_par');
+CREATE TRIGGER preuves_operation_ajout_seul BEFORE UPDATE OR DELETE ON preuves_operation FOR EACH ROW EXECUTE FUNCTION garde_ajout_seul();
+CREATE TRIGGER preuves_operation_sans_vidage BEFORE TRUNCATE ON preuves_operation FOR EACH STATEMENT EXECUTE FUNCTION garde_ajout_seul();
+
+-- ---------- annulations_preuve_operation (rang 50) ----------
+CREATE TABLE annulations_preuve_operation (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  uuid uuid NOT NULL DEFAULT uuidv7(),
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  preuve_operation_id bigint NOT NULL,
+  motif text NOT NULL,
+  annulee_par bigint NOT NULL,
+  annulee_par_nom text NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT annulations_preuve_operation_pkey PRIMARY KEY (id),
+  CONSTRAINT annulations_preuve_operation_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT annulations_preuve_operation_uuid_unique UNIQUE (etablissement_id, uuid),
+  CONSTRAINT annulations_preuve_operation_une_par_preuve UNIQUE (etablissement_id, preuve_operation_id),
+  CONSTRAINT annulations_preuve_operation_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT annulations_preuve_operation_preuve_fk FOREIGN KEY (etablissement_id, preuve_operation_id) REFERENCES preuves_operation (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT annulations_preuve_operation_annulee_par_fk FOREIGN KEY (societe_id, annulee_par) REFERENCES users (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT annulations_preuve_operation_motif_requis CHECK (motif ~ '\S' AND char_length(motif) <= 500),
+  CONSTRAINT annulations_preuve_operation_nom_longueur CHECK (char_length(annulee_par_nom) BETWEEN 1 AND 255)
+);
+CREATE INDEX annulations_preuve_operation_annulee_par_idx ON annulations_preuve_operation (societe_id, annulee_par);
+CREATE INDEX annulations_preuve_operation_societe_etablissement_idx ON annulations_preuve_operation (societe_id, etablissement_id);
+CREATE TRIGGER annulations_preuve_operation_auteur BEFORE INSERT ON annulations_preuve_operation FOR EACH ROW EXECUTE FUNCTION garde_auteur_de_l_etablissement('annulee_par');
+CREATE TRIGGER annulations_preuve_operation_ajout_seul BEFORE UPDATE OR DELETE ON annulations_preuve_operation FOR EACH ROW EXECUTE FUNCTION garde_ajout_seul();
+CREATE TRIGGER annulations_preuve_operation_sans_vidage BEFORE TRUNCATE ON annulations_preuve_operation FOR EACH STATEMENT EXECUTE FUNCTION garde_ajout_seul();
+
+-- ---------- bordereaux_detaxe (rang 47) ----------
+CREATE TABLE bordereaux_detaxe (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  uuid uuid NOT NULL DEFAULT uuidv7(),
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  numero text NOT NULL,
+  total_ttc bigint NOT NULL,
+  premier_ticket_le date NOT NULL,
+  dernier_ticket_le date NOT NULL,
+  visa_au_plus_tard_le date NOT NULL,
+  note_par bigint NOT NULL,
+  note_par_nom text NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT bordereaux_detaxe_pkey PRIMARY KEY (id),
+  CONSTRAINT bordereaux_detaxe_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT bordereaux_detaxe_uuid_unique UNIQUE (etablissement_id, uuid),
+  CONSTRAINT bordereaux_detaxe_numero_unique UNIQUE (etablissement_id, numero),
+  CONSTRAINT bordereaux_detaxe_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT bordereaux_detaxe_note_par_fk FOREIGN KEY (societe_id, note_par) REFERENCES users (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT bordereaux_detaxe_numero_forme CHECK (numero ~ '\S' AND char_length(numero) <= 30),
+  CONSTRAINT bordereaux_detaxe_total_positif CHECK (total_ttc > 0),
+  CONSTRAINT bordereaux_detaxe_trois_jours CHECK (dernier_ticket_le >= premier_ticket_le AND dernier_ticket_le - premier_ticket_le <= 2),
+  CONSTRAINT bordereaux_detaxe_delai_du_visa CHECK (visa_au_plus_tard_le = (date_trunc('month', premier_ticket_le::timestamp) + interval '4 months' - interval '1 day')::date),
+  CONSTRAINT bordereaux_detaxe_nom_longueur CHECK (char_length(note_par_nom) BETWEEN 1 AND 255)
+);
+CREATE INDEX bordereaux_detaxe_note_par_idx ON bordereaux_detaxe (societe_id, note_par);
+CREATE INDEX bordereaux_detaxe_societe_etablissement_idx ON bordereaux_detaxe (societe_id, etablissement_id);
+CREATE INDEX bordereaux_detaxe_a_viser_idx ON bordereaux_detaxe (etablissement_id, visa_au_plus_tard_le, id);
+CREATE TRIGGER bordereaux_detaxe_auteur BEFORE INSERT ON bordereaux_detaxe FOR EACH ROW EXECUTE FUNCTION garde_auteur_de_l_etablissement('note_par');
+CREATE TRIGGER bordereaux_detaxe_ajout_seul BEFORE UPDATE OR DELETE ON bordereaux_detaxe FOR EACH ROW EXECUTE FUNCTION garde_ajout_seul();
+CREATE TRIGGER bordereaux_detaxe_sans_vidage BEFORE TRUNCATE ON bordereaux_detaxe FOR EACH STATEMENT EXECUTE FUNCTION garde_ajout_seul();
+
+-- ---------- tickets_bordereau_detaxe : TABLE PROPOSÉE (point ouvert, absente de parties.json) ----------
+CREATE TABLE tickets_bordereau_detaxe (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  bordereau_detaxe_id bigint NOT NULL,
+  facture_id bigint NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT tickets_bordereau_detaxe_pkey PRIMARY KEY (id),
+  CONSTRAINT tickets_bordereau_detaxe_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT tickets_bordereau_detaxe_paire_unique UNIQUE (etablissement_id, bordereau_detaxe_id, facture_id),
+  CONSTRAINT tickets_bordereau_detaxe_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT tickets_bordereau_detaxe_bordereau_fk FOREIGN KEY (etablissement_id, bordereau_detaxe_id) REFERENCES bordereaux_detaxe (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT tickets_bordereau_detaxe_facture_fk FOREIGN KEY (etablissement_id, facture_id) REFERENCES factures (etablissement_id, id) ON DELETE RESTRICT
+);
+CREATE INDEX tickets_bordereau_detaxe_facture_idx ON tickets_bordereau_detaxe (etablissement_id, facture_id);
+CREATE INDEX tickets_bordereau_detaxe_societe_etablissement_idx ON tickets_bordereau_detaxe (societe_id, etablissement_id);
+
+CREATE OR REPLACE FUNCTION tickets_bordereau_detaxe_garde() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+DECLARE v_nature text; v_numero text; v_restant bigint;
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN RETURN NEW; END IF;
+  -- verrou du ticket : deux bordereaux ne prennent jamais le même ticket en même temps
+  SELECT f.nature_document, f.numero, f.restant_du INTO v_nature, v_numero, v_restant
+  FROM factures f WHERE f.etablissement_id = NEW.etablissement_id AND f.id = NEW.facture_id FOR UPDATE;
+  IF v_nature <> 'ticket' OR v_numero IS NULL OR v_restant > 0 THEN
+    RAISE EXCEPTION 'tickets_bordereau_detaxe: un bordereau ne désigne que des tickets émis et entièrement payés' USING ERRCODE = 'P0001';
+  END IF;
+  IF EXISTS (SELECT 1 FROM tickets_bordereau_detaxe t
+             WHERE t.etablissement_id = NEW.etablissement_id AND t.facture_id = NEW.facture_id AND t.bordereau_detaxe_id <> NEW.bordereau_detaxe_id
+               AND NOT EXISTS (SELECT 1 FROM annulations_bordereau_detaxe a WHERE a.etablissement_id = t.etablissement_id AND a.bordereau_detaxe_id = t.bordereau_detaxe_id)) THEN
+    RAISE EXCEPTION 'tickets_bordereau_detaxe: un ticket n''est que dans un seul bordereau non annulé' USING ERRCODE = 'P0001';
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION tickets_bordereau_detaxe_garde() FROM PUBLIC;
+CREATE TRIGGER tickets_bordereau_detaxe_ajout_seul BEFORE UPDATE OR DELETE ON tickets_bordereau_detaxe FOR EACH ROW EXECUTE FUNCTION garde_ajout_seul();
+
+-- ---------- annulations_bordereau_detaxe (rang 48) ----------
+CREATE TABLE annulations_bordereau_detaxe (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  uuid uuid NOT NULL DEFAULT uuidv7(),
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  bordereau_detaxe_id bigint NOT NULL,
+  date_annulation date NOT NULL,
+  numero_nouveau_bordereau text,
+  annulee_par bigint NOT NULL,
+  annulee_par_nom text NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT annulations_bordereau_detaxe_pkey PRIMARY KEY (id),
+  CONSTRAINT annulations_bordereau_detaxe_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT annulations_bordereau_detaxe_uuid_unique UNIQUE (etablissement_id, uuid),
+  CONSTRAINT annulations_bordereau_detaxe_une_par_bordereau UNIQUE (etablissement_id, bordereau_detaxe_id),
+  CONSTRAINT annulations_bordereau_detaxe_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT annulations_bordereau_detaxe_bordereau_fk FOREIGN KEY (etablissement_id, bordereau_detaxe_id) REFERENCES bordereaux_detaxe (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT annulations_bordereau_detaxe_annulee_par_fk FOREIGN KEY (societe_id, annulee_par) REFERENCES users (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT annulations_bordereau_detaxe_nouveau_forme CHECK (numero_nouveau_bordereau IS NULL OR (numero_nouveau_bordereau ~ '\S' AND char_length(numero_nouveau_bordereau) <= 30)),
+  CONSTRAINT annulations_bordereau_detaxe_nom_longueur CHECK (char_length(annulee_par_nom) BETWEEN 1 AND 255)
+);
+CREATE INDEX annulations_bordereau_detaxe_annulee_par_idx ON annulations_bordereau_detaxe (societe_id, annulee_par);
+CREATE INDEX annulations_bordereau_detaxe_societe_etablissement_idx ON annulations_bordereau_detaxe (societe_id, etablissement_id);
+
+-- ---------- visas_detaxe (rang 271) ----------
+CREATE TABLE visas_detaxe (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  uuid uuid NOT NULL DEFAULT uuidv7(),
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  bordereau_detaxe_id bigint NOT NULL,
+  date_visa date NOT NULL,
+  note_par bigint NOT NULL,
+  note_par_nom text NOT NULL,
+  created_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT visas_detaxe_pkey PRIMARY KEY (id),
+  CONSTRAINT visas_detaxe_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT visas_detaxe_uuid_unique UNIQUE (etablissement_id, uuid),
+  CONSTRAINT visas_detaxe_un_par_bordereau UNIQUE (etablissement_id, bordereau_detaxe_id),
+  CONSTRAINT visas_detaxe_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT visas_detaxe_bordereau_fk FOREIGN KEY (etablissement_id, bordereau_detaxe_id) REFERENCES bordereaux_detaxe (etablissement_id, id) ON DELETE RESTRICT,
+  CONSTRAINT visas_detaxe_note_par_fk FOREIGN KEY (societe_id, note_par) REFERENCES users (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT visas_detaxe_nom_longueur CHECK (char_length(note_par_nom) BETWEEN 1 AND 255)
+);
+CREATE INDEX visas_detaxe_note_par_idx ON visas_detaxe (societe_id, note_par);
+CREATE INDEX visas_detaxe_societe_etablissement_idx ON visas_detaxe (societe_id, etablissement_id);
+
+-- Verrou commun du visa et de l'annulation : les lignes des tickets du bordereau, dans l'ordre des id
+-- (le bordereau est en ajout seul : PILIQI n'a pas le droit UPDATE, donc pas de FOR UPDATE sur lui).
+CREATE OR REPLACE FUNCTION verrouiller_tickets_du_bordereau(p_etablissement_id bigint, p_bordereau_id bigint) RETURNS void
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+BEGIN
+  PERFORM 1 FROM factures f
+  WHERE f.etablissement_id = p_etablissement_id
+    AND f.id IN (SELECT t.facture_id FROM tickets_bordereau_detaxe t WHERE t.etablissement_id = p_etablissement_id AND t.bordereau_detaxe_id = p_bordereau_id)
+  ORDER BY f.id FOR UPDATE;
+END $$;
+REVOKE ALL ON FUNCTION verrouiller_tickets_du_bordereau(bigint, bigint) FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION verrouiller_tickets_du_bordereau(bigint, bigint) TO piliqi_app;
+
+CREATE OR REPLACE FUNCTION visas_detaxe_garde() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+DECLARE b bordereaux_detaxe%ROWTYPE;
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN RETURN NEW; END IF;
+  PERFORM verrouiller_tickets_du_bordereau(NEW.etablissement_id, NEW.bordereau_detaxe_id);
+  SELECT * INTO b FROM bordereaux_detaxe WHERE etablissement_id = NEW.etablissement_id AND id = NEW.bordereau_detaxe_id;
+  IF EXISTS (SELECT 1 FROM annulations_bordereau_detaxe a WHERE a.etablissement_id = NEW.etablissement_id AND a.bordereau_detaxe_id = NEW.bordereau_detaxe_id) THEN
+    RAISE EXCEPTION 'visas_detaxe: un bordereau annulé ne reçoit pas de visa' USING ERRCODE = 'P0001';
+  END IF;
+  IF NEW.date_visa < b.dernier_ticket_le OR NEW.date_visa > b.visa_au_plus_tard_le OR NEW.date_visa > jour_de_l_etablissement(NEW.etablissement_id) THEN
+    RAISE EXCEPTION 'visas_detaxe: le visa se note entre le dernier ticket, le jour de la saisie et la fin du troisième mois' USING ERRCODE = 'P0001';
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION visas_detaxe_garde() FROM PUBLIC;
+CREATE TRIGGER visas_detaxe_garde BEFORE INSERT ON visas_detaxe FOR EACH ROW EXECUTE FUNCTION visas_detaxe_garde();
+CREATE TRIGGER visas_detaxe_auteur BEFORE INSERT ON visas_detaxe FOR EACH ROW EXECUTE FUNCTION garde_auteur_de_l_etablissement('note_par');
+CREATE TRIGGER visas_detaxe_ajout_seul BEFORE UPDATE OR DELETE ON visas_detaxe FOR EACH ROW EXECUTE FUNCTION garde_ajout_seul();
+CREATE TRIGGER visas_detaxe_sans_vidage BEFORE TRUNCATE ON visas_detaxe FOR EACH STATEMENT EXECUTE FUNCTION garde_ajout_seul();
+
+CREATE OR REPLACE FUNCTION annulations_bordereau_detaxe_garde() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+DECLARE b bordereaux_detaxe%ROWTYPE;
+BEGIN
+  IF current_user = 'piliqi_migrations' THEN RETURN NEW; END IF;
+  PERFORM verrouiller_tickets_du_bordereau(NEW.etablissement_id, NEW.bordereau_detaxe_id);
+  SELECT * INTO b FROM bordereaux_detaxe WHERE etablissement_id = NEW.etablissement_id AND id = NEW.bordereau_detaxe_id;
+  IF NEW.date_annulation < b.premier_ticket_le OR NEW.date_annulation > jour_de_l_etablissement(NEW.etablissement_id) THEN
+    RAISE EXCEPTION 'annulations_bordereau_detaxe: l''annulation se date entre le premier ticket et le jour de la saisie' USING ERRCODE = 'P0001';
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION annulations_bordereau_detaxe_garde() FROM PUBLIC;
+CREATE TRIGGER annulations_bordereau_detaxe_garde BEFORE INSERT ON annulations_bordereau_detaxe FOR EACH ROW EXECUTE FUNCTION annulations_bordereau_detaxe_garde();
+CREATE TRIGGER annulations_bordereau_detaxe_auteur BEFORE INSERT ON annulations_bordereau_detaxe FOR EACH ROW EXECUTE FUNCTION garde_auteur_de_l_etablissement('annulee_par');
+CREATE TRIGGER annulations_bordereau_detaxe_ajout_seul BEFORE UPDATE OR DELETE ON annulations_bordereau_detaxe FOR EACH ROW EXECUTE FUNCTION garde_ajout_seul();
+CREATE TRIGGER annulations_bordereau_detaxe_sans_vidage BEFORE TRUNCATE ON annulations_bordereau_detaxe FOR EACH STATEMENT EXECUTE FUNCTION garde_ajout_seul();
+CREATE TRIGGER tickets_bordereau_detaxe_garde BEFORE INSERT ON tickets_bordereau_detaxe FOR EACH ROW EXECUTE FUNCTION tickets_bordereau_detaxe_garde();
+
+-- ---------- totaux_ventes_jour ----------
+CREATE TABLE totaux_ventes_jour (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  jour date NOT NULL,
+  vendeur_id bigint NOT NULL,
+  ht_net bigint NOT NULL DEFAULT 0,
+  ttc_net bigint NOT NULL DEFAULT 0,
+  nombre_tickets integer NOT NULL DEFAULT 0,
+  nombre_factures integer NOT NULL DEFAULT 0,
+  nombre_avoirs integer NOT NULL DEFAULT 0,
+  ht_avoirs bigint NOT NULL DEFAULT 0,
+  ttc_avoirs bigint NOT NULL DEFAULT 0,
+  ht_particuliers bigint NOT NULL DEFAULT 0,
+  ht_professionnels bigint NOT NULL DEFAULT 0,
+  ht_articles bigint NOT NULL DEFAULT 0,
+  ht_services bigint NOT NULL DEFAULT 0,
+  ht_articles_suivis bigint NOT NULL DEFAULT 0,
+  cout_sortie_articles_suivis bigint NOT NULL DEFAULT 0,
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT totaux_ventes_jour_pkey PRIMARY KEY (id),
+  CONSTRAINT totaux_ventes_jour_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT totaux_ventes_jour_cle_unique UNIQUE (etablissement_id, jour, vendeur_id),
+  CONSTRAINT totaux_ventes_jour_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT totaux_ventes_jour_vendeur_fk FOREIGN KEY (societe_id, vendeur_id) REFERENCES users (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT totaux_ventes_jour_nombres_positifs CHECK (nombre_tickets >= 0 AND nombre_factures >= 0 AND nombre_avoirs >= 0 AND ht_avoirs >= 0 AND ttc_avoirs >= 0),
+  CONSTRAINT totaux_ventes_jour_parts_du_ht CHECK (ht_particuliers + ht_professionnels = ht_net AND ht_articles + ht_services = ht_net)
+);
+CREATE INDEX totaux_ventes_jour_vendeur_idx ON totaux_ventes_jour (etablissement_id, vendeur_id, jour);
+CREATE INDEX totaux_ventes_jour_statistiques_idx ON totaux_ventes_jour (jour) INCLUDE (nombre_tickets, nombre_factures, nombre_avoirs);
+CREATE INDEX totaux_ventes_jour_vendeur_fk_idx ON totaux_ventes_jour (societe_id, vendeur_id);
+CREATE INDEX totaux_ventes_jour_societe_etablissement_idx ON totaux_ventes_jour (societe_id, etablissement_id);
+
+-- ---------- totaux_ventes_taux_jour ----------
+CREATE TABLE totaux_ventes_taux_jour (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  jour date NOT NULL,
+  territoire text NOT NULL,
+  taux_tva smallint NOT NULL,
+  nature text NOT NULL,
+  pays text,
+  type_oss text,
+  trimestre_corrige text,
+  base_ht bigint NOT NULL DEFAULT 0,
+  tva bigint NOT NULL DEFAULT 0,
+  encaissements_services_base bigint NOT NULL DEFAULT 0,
+  encaissements_services_tva bigint NOT NULL DEFAULT 0,
+  ttc_marge bigint NOT NULL DEFAULT 0,
+  base_marge bigint NOT NULL DEFAULT 0,
+  ht_marge bigint NOT NULL DEFAULT 0,
+  hors_marge bigint NOT NULL DEFAULT 0,
+  nombre_objets integer NOT NULL DEFAULT 0,
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT totaux_ventes_taux_jour_pkey PRIMARY KEY (id),
+  CONSTRAINT totaux_ventes_taux_jour_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT totaux_ventes_taux_jour_cle_unique UNIQUE NULLS NOT DISTINCT (etablissement_id, jour, territoire, taux_tva, nature, pays, type_oss, trimestre_corrige),
+  CONSTRAINT totaux_ventes_taux_jour_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT totaux_ventes_taux_jour_nature_connue CHECK (nature IN ('biens', 'services', 'marge', 'oss', 'exonere', 'autoliquide', 'hors_champ')),
+  CONSTRAINT totaux_ventes_taux_jour_territoire_connu CHECK (territoire IN ('metropole', 'corse', 'guadeloupe', 'martinique', 'reunion', 'guyane', 'mayotte', 'saint_martin', 'saint_barthelemy', 'saint_pierre_et_miquelon', 'union_europeenne')),
+  CONSTRAINT totaux_ventes_taux_jour_taux_bornes CHECK (taux_tva BETWEEN 0 AND 10000),
+  CONSTRAINT totaux_ventes_taux_jour_oss CHECK ((nature = 'oss') = (pays IS NOT NULL AND type_oss IS NOT NULL) AND (trimestre_corrige IS NULL OR nature = 'oss')),
+  CONSTRAINT totaux_ventes_taux_jour_pays_forme CHECK (pays IS NULL OR pays ~ '^[A-Z]{2}$'),
+  CONSTRAINT totaux_ventes_taux_jour_type_oss_connu CHECK (type_oss IS NULL OR type_oss IN ('biens', 'services')),
+  CONSTRAINT totaux_ventes_taux_jour_trimestre_forme CHECK (trimestre_corrige IS NULL OR trimestre_corrige ~ '^[0-9]{4}-T[1-4]$'),
+  CONSTRAINT totaux_ventes_taux_jour_marge CHECK (nature = 'marge' OR (ttc_marge = 0 AND base_marge = 0 AND ht_marge = 0 AND hors_marge = 0 AND nombre_objets = 0))
+);
+CREATE INDEX totaux_ventes_taux_jour_societe_etablissement_idx ON totaux_ventes_taux_jour (societe_id, etablissement_id);
+CREATE INDEX totaux_ventes_taux_jour_nature_idx ON totaux_ventes_taux_jour (etablissement_id, nature, jour);
+
+-- ---------- totaux_produits_jour ----------
+CREATE TABLE totaux_produits_jour (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  jour date NOT NULL,
+  produit_id bigint NOT NULL,
+  quantite bigint NOT NULL DEFAULT 0,
+  ht bigint NOT NULL DEFAULT 0,
+  cout_sortie bigint NOT NULL DEFAULT 0,
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT totaux_produits_jour_pkey PRIMARY KEY (id),
+  CONSTRAINT totaux_produits_jour_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT totaux_produits_jour_cle_unique UNIQUE (etablissement_id, jour, produit_id),
+  CONSTRAINT totaux_produits_jour_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT totaux_produits_jour_produit_fk FOREIGN KEY (etablissement_id, produit_id) REFERENCES produits (etablissement_id, id) ON DELETE RESTRICT
+);
+CREATE INDEX totaux_produits_jour_produit_idx ON totaux_produits_jour (etablissement_id, produit_id, jour);
+CREATE INDEX totaux_produits_jour_societe_etablissement_idx ON totaux_produits_jour (societe_id, etablissement_id);
+
+-- ---------- totaux_clients_jour ----------
+CREATE TABLE totaux_clients_jour (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  societe_id bigint NOT NULL,
+  etablissement_id bigint NOT NULL,
+  jour date NOT NULL,
+  client_id bigint NOT NULL,
+  ht_net bigint NOT NULL DEFAULT 0,
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT totaux_clients_jour_pkey PRIMARY KEY (id),
+  CONSTRAINT totaux_clients_jour_etablissement_id_unique UNIQUE (etablissement_id, id),
+  CONSTRAINT totaux_clients_jour_cle_unique UNIQUE (etablissement_id, jour, client_id),
+  CONSTRAINT totaux_clients_jour_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT totaux_clients_jour_client_fk FOREIGN KEY (etablissement_id, client_id) REFERENCES clients (etablissement_id, id) ON DELETE RESTRICT
+);
+CREATE INDEX totaux_clients_jour_client_idx ON totaux_clients_jour (etablissement_id, client_id, jour);
+CREATE INDEX totaux_clients_jour_societe_etablissement_idx ON totaux_clients_jour (societe_id, etablissement_id);
+
+-- ---------- totaux_factures_jour : TABLE PROPOSÉE (point ouvert : compte des factures, abonnements-formules.md) ----------
+CREATE TABLE totaux_factures_jour (
+  id bigint GENERATED ALWAYS AS IDENTITY,
+  societe_id bigint NOT NULL,
+  etablissement_id bigint,
+  jour date NOT NULL,
+  nombre integer NOT NULL DEFAULT 0,
+  updated_at timestamptz NOT NULL DEFAULT now(),
+  CONSTRAINT totaux_factures_jour_pkey PRIMARY KEY (id),
+  CONSTRAINT totaux_factures_jour_cle_unique UNIQUE NULLS NOT DISTINCT (societe_id, etablissement_id, jour),
+  CONSTRAINT totaux_factures_jour_societe_fk FOREIGN KEY (societe_id) REFERENCES societes (id) ON DELETE RESTRICT,
+  CONSTRAINT totaux_factures_jour_etablissement_fk FOREIGN KEY (societe_id, etablissement_id) REFERENCES etablissements (societe_id, id) ON DELETE RESTRICT,
+  CONSTRAINT totaux_factures_jour_nombre_positif CHECK (nombre >= 0)
+);
+CREATE INDEX totaux_factures_jour_societe_jour_idx ON totaux_factures_jour (societe_id, jour);
+
+CREATE OR REPLACE FUNCTION totaux_factures_jour_croissant() RETURNS trigger
+LANGUAGE plpgsql SECURITY INVOKER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+BEGIN
+  IF NEW.nombre < OLD.nombre OR NEW.societe_id <> OLD.societe_id OR NEW.etablissement_id IS DISTINCT FROM OLD.etablissement_id OR NEW.jour <> OLD.jour THEN
+    RAISE EXCEPTION 'totaux_factures_jour: le compte des factures ne baisse jamais' USING ERRCODE = 'P0001';
+  END IF;
+  RETURN NEW;
+END $$;
+REVOKE ALL ON FUNCTION totaux_factures_jour_croissant() FROM PUBLIC;
+CREATE TRIGGER totaux_factures_jour_croissant BEFORE UPDATE ON totaux_factures_jour FOR EACH ROW EXECUTE FUNCTION totaux_factures_jour_croissant();
+CREATE TRIGGER totaux_factures_jour_sans_suppression BEFORE DELETE ON totaux_factures_jour FOR EACH ROW EXECUTE FUNCTION garde_ajout_seul();
+
+-- Compte écrit par la base dans la transaction de l'émission (déclencheur SECURITY DEFINER) :
+-- l'établissement l'écrit sans jamais pouvoir le lire (aucun droit de PILIQI sur la table).
+CREATE OR REPLACE FUNCTION factures_compter_emission() RETURNS trigger
+LANGUAGE plpgsql SECURITY DEFINER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+BEGIN
+  IF NEW.numero IS NOT NULL AND (TG_OP = 'INSERT' OR OLD.numero IS NULL) AND NEW.nature_document = 'facture' THEN
+    INSERT INTO public.totaux_factures_jour AS c (societe_id, etablissement_id, jour, nombre)
+    VALUES (NEW.societe_id, NEW.etablissement_id, NEW.jour_emission, 1)
+    ON CONFLICT (societe_id, etablissement_id, jour) DO UPDATE SET nombre = c.nombre + 1, updated_at = now();
+  END IF;
+  RETURN NULL;
+END $$;
+REVOKE ALL ON FUNCTION factures_compter_emission() FROM PUBLIC;
+CREATE TRIGGER factures_compter_emission AFTER INSERT OR UPDATE OF numero ON factures FOR EACH ROW EXECUTE FUNCTION factures_compter_emission();
+
+-- ===================================================================
+-- Sécurité au niveau des lignes et droits
+-- ===================================================================
+DO $$
+DECLARE
+  t text;
+  lisibles text := $q$etablissement_id = ANY (string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles', true), ''), ',')::bigint[])$q$;
+  ecriture text := $q$etablissement_id = ANY (string_to_array(NULLIF(current_setting('piliqi.etablissements_ecriture', true), ''), ',')::bigint[]) AND societe_id = NULLIF(current_setting('piliqi.societe_id', true), '')::bigint$q$;
+BEGIN
+  FOREACH t IN ARRAY ARRAY['sequences_documents', 'factures', 'lignes_facture', 'preuves_operation', 'annulations_preuve_operation', 'bordereaux_detaxe', 'tickets_bordereau_detaxe',
+                           'annulations_bordereau_detaxe', 'visas_detaxe', 'totaux_ventes_jour', 'totaux_ventes_taux_jour', 'totaux_produits_jour', 'totaux_clients_jour'] LOOP
+    EXECUTE format('ALTER TABLE %I ENABLE ROW LEVEL SECURITY', t);
+    EXECUTE format('ALTER TABLE %I FORCE ROW LEVEL SECURITY', t);
+    EXECUTE format('REVOKE ALL ON %I FROM PUBLIC', t);
+    EXECUTE format('CREATE POLICY %I ON %I AS PERMISSIVE FOR SELECT TO piliqi_app USING (%s)', t || '_lecture', t, lisibles);
+    EXECUTE format('CREATE POLICY %I ON %I AS PERMISSIVE FOR INSERT TO piliqi_app WITH CHECK (%s)', t || '_ajout', t, ecriture);
+    EXECUTE format('GRANT SELECT ON %I TO piliqi_controle', t);
+  END LOOP;
+  -- Tables en ajout seul : SELECT et INSERT seulement
+  FOREACH t IN ARRAY ARRAY['preuves_operation', 'annulations_preuve_operation', 'bordereaux_detaxe', 'tickets_bordereau_detaxe', 'annulations_bordereau_detaxe', 'visas_detaxe'] LOOP
+    EXECUTE format('GRANT SELECT, INSERT ON %I TO piliqi_app', t);
+  END LOOP;
+  -- Tables qui changent : SELECT, INSERT, UPDATE (le verrou FOR UPDATE demande UPDATE)
+  FOREACH t IN ARRAY ARRAY['sequences_documents', 'factures', 'lignes_facture', 'totaux_ventes_jour', 'totaux_ventes_taux_jour', 'totaux_produits_jour', 'totaux_clients_jour'] LOOP
+    EXECUTE format('GRANT SELECT, INSERT, UPDATE ON %I TO piliqi_app', t);
+    EXECUTE format('CREATE POLICY %I ON %I AS PERMISSIVE FOR UPDATE TO piliqi_app USING (%s) WITH CHECK (%s)', t || '_modification', t, ecriture, ecriture);
+  END LOOP;
+  -- Suppression : seulement un brouillon de facture et ses lignes
+  GRANT DELETE ON factures, lignes_facture TO piliqi_app;
+  EXECUTE format('CREATE POLICY factures_suppression ON factures AS PERMISSIVE FOR DELETE TO piliqi_app USING (%s AND numero IS NULL)', ecriture);
+  EXECUTE format('CREATE POLICY lignes_facture_suppression ON lignes_facture AS PERMISSIVE FOR DELETE TO piliqi_app USING (%s)', ecriture);
+END $$;
+
+-- Lecture hors portée des statistiques de l'éditeur (fonction de la base, rôle des migrations)
+CREATE POLICY totaux_ventes_jour_statistiques_editeur ON totaux_ventes_jour AS PERMISSIVE FOR SELECT TO piliqi_migrations USING (true);
+CREATE OR REPLACE FUNCTION statistiques_documents_par_jour(p_debut date, p_fin date)
+RETURNS TABLE (jour date, tickets bigint, factures bigint, avoirs bigint)
+LANGUAGE sql STABLE SECURITY DEFINER
+SET search_path = pg_catalog, public, pg_temp
+AS $$
+  SELECT t.jour, sum(t.nombre_tickets), sum(t.nombre_factures), sum(t.nombre_avoirs)
+  FROM public.totaux_ventes_jour t
+  WHERE t.jour BETWEEN p_debut AND p_fin AND p_fin - p_debut <= 366
+  GROUP BY t.jour ORDER BY t.jour
+$$;
+REVOKE ALL ON FUNCTION statistiques_documents_par_jour(date, date) FROM PUBLIC;
+
+-- Compte des factures : aucun droit de PILIQI ; écrit par le déclencheur SECURITY DEFINER (propriétaire : rôle des migrations)
+ALTER TABLE totaux_factures_jour ENABLE ROW LEVEL SECURITY;
+ALTER TABLE totaux_factures_jour FORCE ROW LEVEL SECURITY;
+REVOKE ALL ON totaux_factures_jour FROM PUBLIC;
+CREATE POLICY totaux_factures_jour_compte_emission_lecture ON totaux_factures_jour AS PERMISSIVE FOR SELECT TO piliqi_migrations USING (true);
+CREATE POLICY totaux_factures_jour_compte_emission_ajout ON totaux_factures_jour AS PERMISSIVE FOR INSERT TO piliqi_migrations WITH CHECK (true);
+CREATE POLICY totaux_factures_jour_compte_emission_modification ON totaux_factures_jour AS PERMISSIVE FOR UPDATE TO piliqi_migrations USING (true) WITH CHECK (true);
+GRANT SELECT ON totaux_factures_jour TO piliqi_controle;
+
+RESET ROLE;
+\echo '=== Création : toutes les instructions sont passées ==='
+
+-- ===================================================================
+-- Partie 2. Essais
+-- ===================================================================
+-- Outil d'essai : exécute une instruction qui doit être refusée ; l'essai échoue si elle passe.
+CREATE SCHEMA essai;
+GRANT USAGE ON SCHEMA essai TO PUBLIC;
+CREATE FUNCTION essai.refus(p_sql text, p_nom text) RETURNS void LANGUAGE plpgsql SECURITY INVOKER AS $$
+BEGIN
+  BEGIN
+    EXECUTE p_sql;
+  EXCEPTION WHEN OTHERS THEN
+    RAISE NOTICE 'REFUS ATTENDU [%] : %', p_nom, SQLERRM;
+    RETURN;
+  END;
+  RAISE EXCEPTION 'ÉCHEC DE L''ESSAI [%] : l''instruction est passée', p_nom;
+END $$;
+CREATE FUNCTION essai.egal(p_obtenu bigint, p_attendu bigint, p_nom text) RETURNS void LANGUAGE plpgsql AS $$
+BEGIN
+  IF p_obtenu IS DISTINCT FROM p_attendu THEN RAISE EXCEPTION 'ÉCHEC DE L''ESSAI [%] : % au lieu de %', p_nom, p_obtenu, p_attendu; END IF;
+  RAISE NOTICE 'OK [%] : %', p_nom, p_obtenu;
+END $$;
+GRANT EXECUTE ON ALL FUNCTIONS IN SCHEMA essai TO PUBLIC;
+
+-- Données d'essai (deux sociétés, trois établissements) posées en superutilisateur dans les squelettes
+INSERT INTO societes DEFAULT VALUES; INSERT INTO societes DEFAULT VALUES;           -- 1 et 2
+INSERT INTO etablissements (societe_id, code, territoire, proprietaire_vend) VALUES
+  (1, 'MTR', 'metropole', false), (1, 'LYON1', 'metropole', true), (2, 'AUTRE', 'reunion', true);  -- A=1, A2=2, B=3
+INSERT INTO users (societe_id, role_societe, name) VALUES
+  (1, 'membre', 'Vendeur A'), (1, 'proprietaire', 'Propriétaire A'), (1, 'expert_comptable', 'Comptable déclaré'), (2, 'membre', 'Vendeur B');  -- 1..4
+INSERT INTO clients (etablissement_id) VALUES (1), (2), (3);   -- client 1 dans A, 2 dans A2, 3 dans B
+INSERT INTO produits (etablissement_id) VALUES (1), (3);
+INSERT INTO services (etablissement_id) VALUES (1), (3);
+INSERT INTO clotures_caisse (etablissement_id) VALUES (1), (3);
+INSERT INTO devis (etablissement_id) VALUES (1);
+
+-- Contexte : établissement A (id 1) de la société 1, vendeur 1
+SET ROLE piliqi_app;
+\echo '--- Sans contexte : aucune ligne lisible, aucune écriture ---'
+SELECT essai.egal((SELECT count(*) FROM factures), 0, 'sans contexte, 0 facture');
+SELECT essai.refus($$INSERT INTO sequences_documents (societe_id, etablissement_id, serie, annee) VALUES (1, 1, 'FAC', 2026)$$, 'écriture sans contexte');
+
+SELECT set_config('piliqi.societe_id', '1', false), set_config('piliqi.etablissement_id', '1', false),
+       set_config('piliqi.etablissements_lisibles', '1', false), set_config('piliqi.etablissements_ecriture', '1', false);
+
+\echo '--- Séries et numéros ---'
+INSERT INTO sequences_documents (societe_id, etablissement_id, serie, annee) VALUES (1, 1, 'FAC', 2026), (1, 1, 'TK', 2026), (1, 1, 'RAC', 2026);
+SELECT essai.refus($$INSERT INTO sequences_documents (societe_id, etablissement_id, serie, annee) VALUES (1, 1, 'FAC', 2026)$$, 'série en double');
+SELECT essai.refus($$INSERT INTO sequences_documents (societe_id, etablissement_id, serie, annee) VALUES (1, 3, 'FAC', 2026)$$, 'série dans un autre établissement (B)');
+SELECT essai.refus($$INSERT INTO sequences_documents (societe_id, etablissement_id, serie, annee) VALUES (1, 2, 'FAC', 2026)$$, 'série dans A2, hors des établissements d''écriture');
+SELECT essai.refus($$INSERT INTO sequences_documents (societe_id, etablissement_id, serie, annee) VALUES (1, 1, 'fac', 2026)$$, 'série en minuscules');
+INSERT INTO sequences_documents (societe_id, etablissement_id, serie, annee) VALUES (1, 1, 'LP', NULL);
+SELECT essai.refus($$INSERT INTO sequences_documents (societe_id, etablissement_id, serie, annee) VALUES (1, 1, 'LP', NULL)$$, 'série sans année en double (NULLS NOT DISTINCT)');
+BEGIN;
+SELECT prochain_numero FROM sequences_documents WHERE etablissement_id = 1 AND serie = 'FAC' AND annee = 2026 FOR UPDATE;
+UPDATE sequences_documents SET prochain_numero = prochain_numero + 1, updated_at = now() WHERE etablissement_id = 1 AND serie = 'FAC' AND annee = 2026;
+COMMIT;
+SELECT essai.refus($$UPDATE sequences_documents SET prochain_numero = prochain_numero + 2 WHERE etablissement_id = 1 AND serie = 'FAC'$$, 'saut de numéro');
+SELECT essai.refus($$UPDATE sequences_documents SET prochain_numero = 1 WHERE etablissement_id = 1 AND serie = 'FAC'$$, 'retour de numéro');
+SELECT essai.refus($$DELETE FROM sequences_documents WHERE etablissement_id = 1 AND serie = 'TK'$$, 'suppression d''une série (pas de droit)');
+
+\echo '--- Factures : brouillon, lignes, émission ---'
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, cree_par, cree_par_nom, client_nom, client_adresse, client_code_postal, client_ville)
+VALUES (1, 1, 'facture', 'professionnel', 1, 1, 'Vendeur A', 'Société Cliente Été', '1 rue des Essais', '69001', 'Lyon');   -- facture 1
+INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, service_id, description, quantite, prix_unitaire_ttc, prix_unitaire_ht_millioniemes, taux_tva, taux_tva_du_prix, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht)
+VALUES (1, 1, 1, 1, 'service', 1, 'Conseil', 1, 12000, 100000000, 2000, 2000, 'metropole', 12000, 2000, 10000, 10000);
+INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, description, quantite, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht, reference_piece_debours)
+VALUES (1, 1, 1, 2, 'debours', 'Carte grise', 1, 'metropole', 2976, 0, 2976, 0, 'Reçu préfecture 42');
+SELECT essai.refus($$INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, description, quantite, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht) VALUES (1, 1, 1, 3, 'debours', 'Sans pièce', 1, 'metropole', 100, 0, 100, 0)$$, 'débours sans pièce');
+SELECT essai.refus($$INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, service_id, description, quantite, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht) VALUES (1, 1, 1, 3, 'service', 2, 'Service de B', 1, 'metropole', 100, 17, 83, 83)$$, 'ligne vers un service de B (clé composée)');
+SELECT essai.refus($$INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, service_id, description, quantite, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht) VALUES (1, 1, 1, 3, 'service', 1, 'Faux total', 1, 'metropole', 100, 17, 80, 80)$$, 'TTC différent de HT + TVA');
+SELECT essai.refus($$INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, produit_id, description, quantite, territoire_tva, regime_tva, prix_achat_objet, base_marge, montant_ttc, montant_tva, montant_ht, part_hors_marge, chiffre_affaires_ht) VALUES (1, 1, 1, 3, 'bien', 1, 'Objet', 2, 'metropole', 'marge', 12000, 6000, 18000, 1000, 5000, 12000, 17000)$$, 'ligne sur la marge à quantité 2');
+INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, produit_id, description, quantite, territoire_tva, taux_tva, regime_tva, prix_achat_objet, base_marge, montant_ttc, montant_tva, montant_ht, part_hors_marge, chiffre_affaires_ht)
+VALUES (1, 1, 1, 3, 'bien', 1, 'Objet d''occasion', 1, 'metropole', 2000, 'marge', 12000, 6000, 18000, 1000, 5000, 12000, 17000);
+UPDATE factures SET total_ht = 10000, total_tva = 2000, total_ttc_marge = 18000, total_ttc = 30000, total_debours = 2976, net_a_payer = 32976, restant_du = 32976 WHERE id = 1;
+SELECT essai.refus($$UPDATE factures SET net_a_payer = 30000, restant_du = 30000 WHERE id = 1$$, 'net à payer faux');
+-- émission refusée : propriétaire qui n'a pas coché « Je vends moi-même ici » dans A
+SELECT essai.refus($$UPDATE factures SET cree_par = 2, cree_par_nom = 'Propriétaire A', numero = 'FAC-MTR-2026-000001', statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date, categorie_operation = 'prestation_de_services', date_echeance = (now() AT TIME ZONE 'Europe/Paris')::date + 30, emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE id = 1$$, 'propriétaire sans « Je vends moi-même ici »');
+SELECT essai.refus($$UPDATE factures SET cree_par = 3, cree_par_nom = 'Comptable', numero = 'FAC-MTR-2026-000001', statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date, categorie_operation = 'prestation_de_services', date_echeance = (now() AT TIME ZONE 'Europe/Paris')::date + 30, emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE id = 1$$, 'expert-comptable déclaré qui vend');
+SELECT essai.refus($$UPDATE factures SET numero = 'FAC-MTR-2026-000001', statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date + 1, categorie_operation = 'prestation_de_services', date_echeance = (now() AT TIME ZONE 'Europe/Paris')::date + 30, emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE id = 1$$, 'jour d''émission hors du calendrier de l''établissement');
+SELECT essai.refus($$UPDATE factures SET numero = 'FAC-MTR-2026-000001', statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date, categorie_operation = 'prestation_de_services', emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE id = 1$$, 'facture à un professionnel sans échéance');
+SELECT essai.refus($$UPDATE factures SET numero = 'TK-MTR-2026-000001', statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date, categorie_operation = 'prestation_de_services', date_echeance = (now() AT TIME ZONE 'Europe/Paris')::date + 30, emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE id = 1$$, 'série TK sur une facture');
+UPDATE factures SET numero = 'FAC-MTR-2026-000001', statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date,
+  categorie_operation = 'les_deux', date_echeance = (now() AT TIME ZONE 'Europe/Paris')::date + 30,
+  emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE id = 1;
+\echo '--- Document émis : figé, sauf règlement, clôture, transmission ---'
+SELECT essai.refus($$UPDATE factures SET notes = 'changement' WHERE id = 1$$, 'note changée après émission');
+SELECT essai.refus($$UPDATE factures SET client_nom = 'Autre' WHERE id = 1$$, 'client changé après émission');
+WITH m AS (DELETE FROM factures WHERE id = 1 RETURNING 1) SELECT essai.egal((SELECT count(*) FROM m), 0, 'suppression d''une facture émise : aucune ligne (politique et déclencheur)');
+SELECT essai.refus($$UPDATE lignes_facture SET description = 'Autre' WHERE facture_id = 1 AND ordre = 1$$, 'ligne changée après émission');
+SELECT essai.refus($$DELETE FROM lignes_facture WHERE facture_id = 1 AND ordre = 1$$, 'ligne supprimée après émission');
+SELECT essai.refus($$INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, service_id, description, quantite, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht) VALUES (1, 1, 1, 9, 'service', 1, 'Ajout', 1, 'metropole', 100, 17, 83, 83)$$, 'ligne ajoutée après émission');
+UPDATE factures SET total_paye = 10000, restant_du = 22976, statut = 'partiellement_payee', updated_at = now() WHERE id = 1;
+SELECT essai.refus($$UPDATE factures SET total_paye = 32976, restant_du = 0, statut = 'partiellement_payee' WHERE id = 1$$, 'statut incohérent avec le restant dû');
+UPDATE factures SET etat_transmission = 'deposee' WHERE id = 1;
+UPDATE factures SET cloture_caisse_id = 1 WHERE id = 1;
+SELECT essai.refus($$UPDATE factures SET cloture_caisse_id = NULL WHERE id = 1$$, 'clôture retirée');
+SELECT essai.refus($$UPDATE factures SET cloture_caisse_id = 2 WHERE id = 1$$, 'clôture changée');
+\echo '--- Brouillon supprimable, ticket, transformation, bordereau, visa ---'
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, cree_par, cree_par_nom) VALUES (1, 1, 'ticket', 'particulier', 1, 'Vendeur A');  -- 2
+DELETE FROM factures WHERE id = 2;
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, cree_par, cree_par_nom, total_ht, total_tva, total_ttc, net_a_payer, restant_du)
+VALUES (1, 1, 'ticket', 'particulier', 1, 'Vendeur A', 100000, 20000, 120000, 120000, 120000);  -- 3
+INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, produit_id, description, quantite, taux_tva, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht, cout_sortie)
+VALUES (1, 1, 3, 1, 'bien', 1, 'Montre', 1, 2000, 'metropole', 120000, 20000, 100000, 100000, 60000);
+UPDATE factures SET numero = 'TK-MTR-2026-000001', statut = 'payee', total_paye = 120000, restant_du = 0, date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date,
+  categorie_operation = 'livraison_de_biens', emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE id = 3;
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, ticket_transforme_id, cree_par, cree_par_nom, client_nom) VALUES (1, 1, 'facture', 'particulier', 1, 3, 1, 'Vendeur A', 'Client');  -- 4
+SELECT essai.refus($$INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, ticket_transforme_id, cree_par, cree_par_nom) VALUES (1, 1, 'facture', 'particulier', 1, 3, 1, 'Vendeur A')$$, 'deuxième facture du même ticket');
+DELETE FROM factures WHERE id = 4;
+INSERT INTO bordereaux_detaxe (societe_id, etablissement_id, numero, total_ttc, premier_ticket_le, dernier_ticket_le, visa_au_plus_tard_le, note_par, note_par_nom)
+VALUES (1, 1, 'BDX-1', 120000, (now() AT TIME ZONE 'Europe/Paris')::date, (now() AT TIME ZONE 'Europe/Paris')::date,
+        (date_trunc('month', (now() AT TIME ZONE 'Europe/Paris')::date::timestamp) + interval '4 months' - interval '1 day')::date, 1, 'Vendeur A');  -- bordereau 1
+SELECT essai.refus($$INSERT INTO bordereaux_detaxe (societe_id, etablissement_id, numero, total_ttc, premier_ticket_le, dernier_ticket_le, visa_au_plus_tard_le, note_par, note_par_nom) VALUES (1, 1, 'BDX-2', 100, '2026-12-01', '2026-12-05', '2027-03-31', 1, 'V')$$, 'bordereau sur plus de trois jours');
+SELECT essai.refus($$INSERT INTO bordereaux_detaxe (societe_id, etablissement_id, numero, total_ttc, premier_ticket_le, dernier_ticket_le, visa_au_plus_tard_le, note_par, note_par_nom) VALUES (1, 1, 'BDX-1', 100, '2026-12-01', '2026-12-01', '2027-03-31', 1, 'V')$$, 'numéro de bordereau en double');
+SELECT essai.refus($$INSERT INTO bordereaux_detaxe (societe_id, etablissement_id, numero, total_ttc, premier_ticket_le, dernier_ticket_le, visa_au_plus_tard_le, note_par, note_par_nom) VALUES (1, 1, 'BDX-3', 100, '2026-12-01', '2026-12-01', '2027-04-30', 1, 'V')$$, 'délai du visa faux');
+SELECT essai.refus($$INSERT INTO bordereaux_detaxe (societe_id, etablissement_id, numero, total_ttc, premier_ticket_le, dernier_ticket_le, visa_au_plus_tard_le, note_par, note_par_nom) VALUES (1, 1, 'BDX-4', 100, '2026-12-01', '2026-12-01', '2027-03-31', 3, 'Comptable')$$, 'bordereau noté par l''expert-comptable déclaré');
+INSERT INTO tickets_bordereau_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, facture_id) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-1'), 3);
+SELECT essai.refus($$INSERT INTO tickets_bordereau_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, facture_id) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-1'), 1)$$, 'une facture dans un bordereau (pas un ticket)');
+SELECT essai.refus($$UPDATE bordereaux_detaxe SET total_ttc = 1 WHERE numero = 'BDX-1'$$, 'bordereau modifié (ajout seul)');
+SELECT essai.refus($$DELETE FROM bordereaux_detaxe WHERE numero = 'BDX-1'$$, 'bordereau supprimé (ajout seul)');
+SELECT essai.refus($$INSERT INTO visas_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, date_visa, note_par, note_par_nom) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-1'), (now() AT TIME ZONE 'Europe/Paris')::date + 1, 1, 'Vendeur A')$$, 'visa à une date à venir');
+INSERT INTO visas_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, date_visa, note_par, note_par_nom) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-1'), (now() AT TIME ZONE 'Europe/Paris')::date, 1, 'Vendeur A');
+SELECT essai.refus($$INSERT INTO visas_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, date_visa, note_par, note_par_nom) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-1'), (now() AT TIME ZONE 'Europe/Paris')::date, 1, 'Vendeur A')$$, 'deuxième visa du bordereau');
+INSERT INTO bordereaux_detaxe (societe_id, etablissement_id, numero, total_ttc, premier_ticket_le, dernier_ticket_le, visa_au_plus_tard_le, note_par, note_par_nom)
+VALUES (1, 1, 'BDX-5', 120000, (now() AT TIME ZONE 'Europe/Paris')::date, (now() AT TIME ZONE 'Europe/Paris')::date,
+        (date_trunc('month', (now() AT TIME ZONE 'Europe/Paris')::date::timestamp) + interval '4 months' - interval '1 day')::date, 1, 'Vendeur A');  -- bordereau 2
+SELECT essai.refus($$INSERT INTO tickets_bordereau_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, facture_id) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-5'), 3)$$, 'ticket dans deux bordereaux non annulés');
+INSERT INTO annulations_bordereau_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, date_annulation, numero_nouveau_bordereau, annulee_par, annulee_par_nom)
+VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-1'), (now() AT TIME ZONE 'Europe/Paris')::date, 'BDX-5', 1, 'Vendeur A');
+INSERT INTO tickets_bordereau_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, facture_id) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-5'), 3);
+INSERT INTO annulations_bordereau_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, date_annulation, annulee_par, annulee_par_nom) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-5'), (now() AT TIME ZONE 'Europe/Paris')::date, 1, 'Vendeur A');
+SELECT essai.refus($$INSERT INTO visas_detaxe (societe_id, etablissement_id, bordereau_detaxe_id, date_visa, note_par, note_par_nom) VALUES (1, 1, (SELECT id FROM bordereaux_detaxe WHERE numero = 'BDX-5'), (now() AT TIME ZONE 'Europe/Paris')::date, 1, 'Vendeur A')$$, 'visa d''un bordereau annulé');
+SELECT essai.refus($$UPDATE factures SET cloture_caisse_id = 2 WHERE id = 3$$, 'ticket rattaché à une clôture de B (clé composée)');
+\echo '--- Preuves d''opération ---'
+SELECT essai.refus($$INSERT INTO preuves_operation (societe_id, etablissement_id, facture_id, type, reference, date_document, emetteur, note_par, note_par_nom) VALUES (1, 1, 1, 'mrn', '26FR0001', '2026-12-01', ' ', 1, 'Vendeur A')$$, 'preuve sans « Établie par »');
+SELECT essai.refus($$INSERT INTO preuves_operation (societe_id, etablissement_id, facture_id, type, reference, date_document, emetteur, note_par, note_par_nom) VALUES (1, 1, 1, 'mrn', '26FR0001', (now() AT TIME ZONE 'Europe/Paris')::date + 2, 'Douane', 1, 'Vendeur A')$$, 'preuve datée de demain');
+SELECT essai.refus($$INSERT INTO preuves_operation (societe_id, etablissement_id, facture_id, type, reference, date_document, emetteur, note_par, note_par_nom) VALUES (1, 1, 1, 'photo', '26FR0001', '2026-12-01', 'Douane', 1, 'Vendeur A')$$, 'type de preuve hors liste');
+INSERT INTO preuves_operation (societe_id, etablissement_id, facture_id, type, reference, date_document, emetteur, note_par, note_par_nom) VALUES (1, 1, 1, 'mrn', '26FR0001', '2026-12-01', 'Douane', 1, 'Vendeur A');
+INSERT INTO annulations_preuve_operation (societe_id, etablissement_id, preuve_operation_id, motif, annulee_par, annulee_par_nom) VALUES (1, 1, (SELECT id FROM preuves_operation WHERE reference = '26FR0001'), 'Référence mal saisie', 1, 'Vendeur A');
+SELECT essai.refus($$INSERT INTO annulations_preuve_operation (societe_id, etablissement_id, preuve_operation_id, motif, annulee_par, annulee_par_nom) VALUES (1, 1, (SELECT id FROM preuves_operation WHERE reference = '26FR0001'), 'Encore', 1, 'Vendeur A')$$, 'deuxième annulation de la preuve');
+SELECT essai.refus($$INSERT INTO annulations_preuve_operation (societe_id, etablissement_id, preuve_operation_id, motif, annulee_par, annulee_par_nom) VALUES (1, 1, 1, '  ', 1, 'Vendeur A')$$, 'annulation sans motif');
+SELECT essai.refus($$UPDATE preuves_operation SET reference = 'X' WHERE reference = '26FR0001'$$, 'preuve modifiée (pas de droit)');
+\echo '--- Tables de totaux : écriture par addition, sans ligne supprimée ---'
+INSERT INTO totaux_ventes_jour AS t (societe_id, etablissement_id, jour, vendeur_id, ht_net, ttc_net, nombre_factures, ht_professionnels, ht_services, ht_articles)
+VALUES (1, 1, (now() AT TIME ZONE 'Europe/Paris')::date, 1, 27000, 30000, 1, 27000, 10000, 17000)
+ON CONFLICT (etablissement_id, jour, vendeur_id) DO UPDATE SET ht_net = t.ht_net + EXCLUDED.ht_net, ttc_net = t.ttc_net + EXCLUDED.ttc_net, nombre_factures = t.nombre_factures + EXCLUDED.nombre_factures,
+  ht_professionnels = t.ht_professionnels + EXCLUDED.ht_professionnels, ht_services = t.ht_services + EXCLUDED.ht_services, ht_articles = t.ht_articles + EXCLUDED.ht_articles, updated_at = now();
+INSERT INTO totaux_ventes_jour AS t (societe_id, etablissement_id, jour, vendeur_id, ht_net, ttc_net, nombre_tickets, ht_particuliers, ht_articles, ht_articles_suivis, cout_sortie_articles_suivis)
+VALUES (1, 1, (now() AT TIME ZONE 'Europe/Paris')::date, 1, 100000, 120000, 1, 100000, 100000, 100000, 60000)
+ON CONFLICT (etablissement_id, jour, vendeur_id) DO UPDATE SET ht_net = t.ht_net + EXCLUDED.ht_net, ttc_net = t.ttc_net + EXCLUDED.ttc_net, nombre_tickets = t.nombre_tickets + EXCLUDED.nombre_tickets,
+  ht_particuliers = t.ht_particuliers + EXCLUDED.ht_particuliers, ht_articles = t.ht_articles + EXCLUDED.ht_articles, ht_articles_suivis = t.ht_articles_suivis + EXCLUDED.ht_articles_suivis,
+  cout_sortie_articles_suivis = t.cout_sortie_articles_suivis + EXCLUDED.cout_sortie_articles_suivis, updated_at = now();
+SELECT essai.egal((SELECT ht_net FROM totaux_ventes_jour WHERE etablissement_id = 1), 127000, 'ventes du jour additionnées');
+INSERT INTO totaux_ventes_taux_jour AS t (societe_id, etablissement_id, jour, territoire, taux_tva, nature, pays, type_oss, base_ht, tva)
+VALUES (1, 1, '2026-12-22', 'union_europeenne', 2100, 'oss', 'BE', 'biens', 1000, 210)
+ON CONFLICT (etablissement_id, jour, territoire, taux_tva, nature, pays, type_oss, trimestre_corrige) DO UPDATE SET base_ht = t.base_ht + EXCLUDED.base_ht, tva = t.tva + EXCLUDED.tva;
+INSERT INTO totaux_ventes_taux_jour AS t (societe_id, etablissement_id, jour, territoire, taux_tva, nature, pays, type_oss, base_ht, tva)
+VALUES (1, 1, '2026-12-22', 'union_europeenne', 2100, 'oss', 'BE', 'biens', 1000, 210)
+ON CONFLICT (etablissement_id, jour, territoire, taux_tva, nature, pays, type_oss, trimestre_corrige) DO UPDATE SET base_ht = t.base_ht + EXCLUDED.base_ht, tva = t.tva + EXCLUDED.tva;
+SELECT essai.egal((SELECT count(*) FROM totaux_ventes_taux_jour), 1, 'une seule ligne OSS malgré les vides (NULLS NOT DISTINCT)');
+SELECT essai.egal((SELECT base_ht FROM totaux_ventes_taux_jour), 2000, 'base OSS additionnée');
+SELECT essai.refus($$INSERT INTO totaux_ventes_taux_jour (societe_id, etablissement_id, jour, territoire, taux_tva, nature, base_ht, tva) VALUES (1, 1, '2026-12-22', 'metropole', 2000, 'oss', 100, 20)$$, 'ligne OSS sans pays');
+SELECT essai.refus($$INSERT INTO totaux_ventes_taux_jour (societe_id, etablissement_id, jour, territoire, taux_tva, nature, ttc_marge) VALUES (1, 1, '2026-12-22', 'metropole', 2000, 'biens', 100)$$, 'montant de marge hors nature marge');
+INSERT INTO totaux_ventes_taux_jour (societe_id, etablissement_id, jour, territoire, taux_tva, nature, base_ht, tva, ttc_marge, base_marge, ht_marge, hors_marge, nombre_objets)
+VALUES (1, 1, '2026-12-22', 'metropole', 2000, 'marge', 6000, 1000, 18000, 6000, 5000, 12000, 1);
+INSERT INTO totaux_produits_jour (societe_id, etablissement_id, jour, produit_id, quantite, ht, cout_sortie) VALUES (1, 1, '2026-12-22', 1, 1, 100000, 60000);
+INSERT INTO totaux_produits_jour AS t (societe_id, etablissement_id, jour, produit_id, quantite, ht, cout_sortie) VALUES (1, 1, '2026-12-22', 1, 2, 50000, 30000)
+ON CONFLICT (etablissement_id, jour, produit_id) DO UPDATE SET quantite = t.quantite + EXCLUDED.quantite, ht = t.ht + EXCLUDED.ht, cout_sortie = t.cout_sortie + EXCLUDED.cout_sortie, updated_at = now();
+SELECT essai.egal((SELECT quantite FROM totaux_produits_jour WHERE etablissement_id = 1 AND produit_id = 1 AND jour = '2026-12-22'), 3, 'ventes d''un produit additionnées');
+SELECT essai.refus($$INSERT INTO totaux_produits_jour (societe_id, etablissement_id, jour, produit_id, quantite, ht) VALUES (1, 1, '2026-12-22', 2, 1, 100)$$, 'totaux d''un produit de B (clé composée)');
+SELECT essai.refus($$DELETE FROM totaux_produits_jour WHERE etablissement_id = 1$$, 'suppression d''un total de produit (pas de droit)');
+INSERT INTO totaux_clients_jour (societe_id, etablissement_id, jour, client_id, ht_net) VALUES (1, 1, '2026-12-22', 1, 27000);
+SELECT essai.refus($$INSERT INTO totaux_clients_jour (societe_id, etablissement_id, jour, client_id, ht_net) VALUES (1, 1, '2026-12-22', 3, 100)$$, 'totaux d''un client de B (clé composée)');
+SELECT essai.refus($$DELETE FROM totaux_ventes_jour WHERE etablissement_id = 1$$, 'suppression d''une ligne de totaux (pas de droit)');
+UPDATE totaux_clients_jour SET ht_net = 0, updated_at = now() WHERE etablissement_id = 1 AND client_id = 1;  -- réparation de la nuit : remise à zéro
+\echo '--- Compte des factures : écrit à l''émission, jamais lisible par PILIQI ---'
+SELECT essai.refus($$SELECT nombre FROM totaux_factures_jour$$, 'lecture du compte des factures par PILIQI');
+SELECT essai.refus($$INSERT INTO totaux_factures_jour (societe_id, etablissement_id, jour, nombre) VALUES (1, 1, '2026-12-22', 0)$$, 'écriture directe du compte par PILIQI');
+SELECT essai.refus($$SELECT * FROM statistiques_documents_par_jour('2026-01-01', '2026-12-31')$$, 'statistiques de l''éditeur appelées par PILIQI');
+RESET ROLE;
+SELECT essai.egal((SELECT sum(nombre) FROM totaux_factures_jour WHERE societe_id = 1 AND etablissement_id = 1), 1, 'une facture FAC comptée, le ticket non compté');
+
+\echo '--- Isolation : B ne voit rien de A, A2 ne voit rien de A ---'
+SET ROLE piliqi_app;
+SELECT set_config('piliqi.societe_id', '2', false), set_config('piliqi.etablissement_id', '3', false),
+       set_config('piliqi.etablissements_lisibles', '3', false), set_config('piliqi.etablissements_ecriture', '3', false);
+SELECT essai.egal((SELECT count(*) FROM factures), 0, 'B : aucune facture de A');
+SELECT essai.egal((SELECT count(*) FROM lignes_facture), 0, 'B : aucune ligne de A');
+SELECT essai.egal((SELECT count(*) FROM sequences_documents), 0, 'B : aucune série de A');
+SELECT essai.egal((SELECT count(*) FROM preuves_operation) + (SELECT count(*) FROM bordereaux_detaxe) + (SELECT count(*) FROM visas_detaxe), 0, 'B : aucune preuve ni détaxe de A');
+SELECT essai.egal((SELECT count(*) FROM totaux_ventes_jour) + (SELECT count(*) FROM totaux_ventes_taux_jour) + (SELECT count(*) FROM totaux_produits_jour) + (SELECT count(*) FROM totaux_clients_jour), 0, 'B : aucun total de A');
+SELECT essai.refus($$INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, cree_par, cree_par_nom) VALUES (1, 1, 'ticket', 'particulier', 1, 'X')$$, 'B écrit une facture dans A');
+SELECT essai.refus($$INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, cree_par, cree_par_nom) VALUES (2, 3, 'ticket', 'particulier', 1, 'X')$$, 'B prend un vendeur de A (clé (societe_id, cree_par))');
+WITH m AS (UPDATE factures SET notes = 'x' WHERE id = 1 RETURNING 1) SELECT essai.egal((SELECT count(*) FROM m), 0, 'B ne modifie aucune facture de A');
+SELECT set_config('piliqi.societe_id', '1', false), set_config('piliqi.etablissement_id', '2', false),
+       set_config('piliqi.etablissements_lisibles', '2', false), set_config('piliqi.etablissements_ecriture', '2', false);
+SELECT essai.egal((SELECT count(*) FROM factures), 0, 'A2 : aucune facture de A (même société)');
+SELECT essai.refus($$INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, cree_par, cree_par_nom) VALUES (1, 2, 'facture', 'particulier', 1, 1, 'X')$$, 'A2 vise un client de A (clé composée)');
+-- Lecture permise sur plusieurs établissements (propriétaire : A et A2 lisibles, écriture dans A2 seulement)
+SELECT set_config('piliqi.etablissements_lisibles', '1,2', false);
+SELECT essai.egal((SELECT count(*) FROM factures), 2, 'lecture de A et A2 par qui les voit');
+WITH m AS (UPDATE factures SET etat_transmission = 'transmise' WHERE id = 1 RETURNING 1) SELECT essai.egal((SELECT count(*) FROM m), 0, 'lecture seule dans A : aucune écriture');
+RESET ROLE;
+SELECT essai.refus($$DELETE FROM factures WHERE id = 1$$, 'suppression d''une facture émise hors de la sécurité des lignes (déclencheur)');
+
+\echo '--- Contrôle (rôle de la vérification de la nuit) : lit tout, n''écrit rien ---'
+SET ROLE piliqi_controle;
+SELECT essai.egal((SELECT count(*) FROM factures), 2, 'contrôle : lit toutes les factures');
+SELECT essai.refus($$UPDATE totaux_ventes_jour SET ht_net = 0$$, 'contrôle : n''écrit rien');
+RESET ROLE;
+
+\echo '--- Statistiques de l''éditeur (fonction de la base) ---'
+SET ROLE piliqi_migrations;
+SELECT * FROM statistiques_documents_par_jour(((now() AT TIME ZONE 'Europe/Paris')::date - 1), ((now() AT TIME ZONE 'Europe/Paris')::date + 1));
+RESET ROLE;
+
+\echo '--- Dates de l''opération, retenue de garantie payée, ticket à un professionnel, vente sans fiche nominative ---'
+SET ROLE piliqi_app;
+SELECT set_config('piliqi.societe_id', '1', false), set_config('piliqi.etablissement_id', '1', false),
+       set_config('piliqi.etablissements_lisibles', '1', false), set_config('piliqi.etablissements_ecriture', '1', false);
+-- La donnée d'essai a émis TK-MTR-2026-000001 sans prendre la suite : la suite TK la rattrape ici.
+UPDATE sequences_documents SET prochain_numero = prochain_numero + 1, updated_at = now() WHERE etablissement_id = 1 AND serie = 'TK' AND annee = 2026;
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, cree_par, cree_par_nom, notes, date_operation_fin)
+VALUES (1, 1, 'facture', 'particulier', 1, 1, 'Vendeur A', 'date seule', '2026-12-01');
+SELECT essai.egal((SELECT count(*) FROM factures WHERE notes = 'date seule'), 1, 'date de la livraison ou de la prestation seule : acceptée');
+SELECT essai.refus($$INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, cree_par, cree_par_nom, date_operation_debut) VALUES (1, 1, 'facture', 'particulier', 1, 1, 'Vendeur A', '2026-12-01')$$, 'premier jour sans date de la livraison ou de la prestation');
+SELECT essai.refus($$INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, cree_par, cree_par_nom, date_operation_debut, date_operation_fin) VALUES (1, 1, 'facture', 'particulier', 1, 1, 'Vendeur A', '2026-12-05', '2026-12-01')$$, 'premier jour après la date de la prestation');
+-- Situation de 12 000,00 € TTC, retenue de 600,00 €, net 11 400,00 €
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, cree_par, cree_par_nom, client_nom, client_adresse, client_code_postal, client_ville,
+  total_ht, total_tva, total_ttc, retenue_garantie, net_a_payer, restant_du, notes)
+VALUES (1, 1, 'facture', 'professionnel', 1, 1, 'Vendeur A', 'Maître d''ouvrage', '2 rue des Essais', '69002', 'Lyon', 1090909, 109091, 1200000, 60000, 1140000, 1140000, 'retenue');
+WITH n AS (UPDATE sequences_documents SET prochain_numero = prochain_numero + 1, updated_at = now() WHERE etablissement_id = 1 AND serie = 'FAC' AND annee = 2026 RETURNING prochain_numero - 1 AS pris)
+UPDATE factures SET numero = 'FAC-MTR-2026-' || lpad((SELECT pris FROM n)::text, 6, '0'), statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date,
+  categorie_operation = 'prestation_de_services', date_echeance = (now() AT TIME ZONE 'Europe/Paris')::date + 30,
+  emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE notes = 'retenue';
+UPDATE factures SET total_paye = 1140000, restant_du = 0, statut = 'payee', updated_at = now() WHERE notes = 'retenue';
+UPDATE factures SET retenue_payee = 60000, updated_at = now() WHERE notes = 'retenue';
+SELECT essai.egal((SELECT restant_du FROM factures WHERE notes = 'retenue'), 0, 'retenue de garantie payée : restant dû 0, aucun trop-perçu');
+SELECT essai.refus($$UPDATE factures SET retenue_payee = 60001 WHERE notes = 'retenue'$$, 'retenue payée au-delà de la retenue');
+SELECT essai.refus($$UPDATE factures SET retenue_garantie = 0, net_a_payer = 1200000, restant_du = 60000 WHERE notes = 'retenue'$$, 'retenue changée après émission');
+-- Ticket à un professionnel, sans échéance (la règle ne la demande qu'à une facture)
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, cree_par, cree_par_nom, total_ht, total_tva, total_ttc, net_a_payer, restant_du, notes)
+VALUES (1, 1, 'ticket', 'professionnel', 1, 'Vendeur A', 1000, 200, 1200, 1200, 1200, 'ticket pro');
+WITH n AS (UPDATE sequences_documents SET prochain_numero = prochain_numero + 1, updated_at = now() WHERE etablissement_id = 1 AND serie = 'TK' AND annee = 2026 RETURNING prochain_numero - 1 AS pris)
+UPDATE factures SET numero = 'TK-MTR-2026-' || lpad((SELECT pris FROM n)::text, 6, '0'), statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date,
+  categorie_operation = 'livraison_de_biens', emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE notes = 'ticket pro';
+SELECT essai.egal((SELECT count(*) FROM factures WHERE notes = 'ticket pro' AND numero IS NOT NULL AND date_echeance IS NULL), 1, 'ticket à un professionnel émis sans échéance');
+-- Soins à finalité thérapeutique : facture sans fiche nominative (donnees-personnelles.md:46)
+SELECT essai.refus($$INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, sans_fiche_nominative, cree_par, cree_par_nom) VALUES (1, 1, 'facture', 'particulier', 1, true, 1, 'Vendeur A')$$, 'vente sans fiche nominative qui porte une fiche client');
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, sans_fiche_nominative, cree_par, cree_par_nom, total_ht, total_tva, total_ttc, net_a_payer, restant_du, notes)
+VALUES (1, 1, 'facture', 'particulier', true, 1, 'Vendeur A', 6000, 200, 6200, 6200, 6200, 'soins');
+INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, service_id, description, quantite, territoire_tva, motif_exoneration, mention_exoneration, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht)
+VALUES (1, 1, (SELECT id FROM factures WHERE notes = 'soins'), 1, 'service', 1, 'Séance', 1, 'metropole', 'soins_therapeutiques', 'Exonération de TVA, article L. 213-98 du CIBS', 5000, 0, 5000, 5000);
+INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, service_id, description, quantite, taux_tva, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht)
+VALUES (1, 1, (SELECT id FROM factures WHERE notes = 'soins'), 2, 'service', 1, 'Produit taxé', 1, 2000, 'metropole', 1200, 200, 1000, 1000);
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, sans_fiche_nominative, cree_par, cree_par_nom, total_ht, total_tva, total_ttc, net_a_payer, restant_du, notes)
+VALUES (1, 1, 'facture', 'particulier', true, 1, 'Vendeur A', 1000, 200, 1200, 1200, 1200, 'sans soin');
+INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, service_id, description, quantite, taux_tva, territoire_tva, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht)
+VALUES (1, 1, (SELECT id FROM factures WHERE notes = 'sans soin'), 1, 'service', 1, 'Produit taxé', 1, 2000, 'metropole', 1200, 200, 1000, 1000);
+SELECT essai.refus($$UPDATE factures SET numero = 'FAC-MTR-2026-000099', statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date, categorie_operation = 'prestation_de_services', emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE notes = 'sans soin'$$, 'vente sans fiche nominative sans aucune ligne de soins');
+WITH n AS (UPDATE sequences_documents SET prochain_numero = prochain_numero + 1, updated_at = now() WHERE etablissement_id = 1 AND serie = 'FAC' AND annee = 2026 RETURNING prochain_numero - 1 AS pris)
+UPDATE factures SET numero = 'FAC-MTR-2026-' || lpad((SELECT pris FROM n)::text, 6, '0'), statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date,
+  categorie_operation = 'prestation_de_services', emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE notes = 'soins';
+SELECT essai.egal((SELECT count(*) FROM factures WHERE notes = 'soins' AND numero IS NOT NULL AND client_id IS NULL), 1, 'soins et produit taxé émis sans fiche nominative');
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, client_id, cree_par, cree_par_nom, client_nom, client_adresse, client_code_postal, client_ville, total_ht, total_ttc, net_a_payer, restant_du, notes)
+VALUES (1, 1, 'facture', 'particulier', 1, 1, 'Vendeur A', 'Patient', '1 rue des Essais', '69001', 'Lyon', 5000, 5000, 5000, 5000, 'soins nominatifs');
+INSERT INTO lignes_facture (societe_id, etablissement_id, facture_id, ordre, nature, service_id, description, quantite, territoire_tva, motif_exoneration, mention_exoneration, montant_ttc, montant_tva, montant_ht, chiffre_affaires_ht)
+VALUES (1, 1, (SELECT id FROM factures WHERE notes = 'soins nominatifs'), 1, 'service', 1, 'Séance', 1, 'metropole', 'soins_therapeutiques', 'Exonération de TVA, article L. 213-98 du CIBS', 5000, 0, 5000, 5000);
+SELECT essai.refus($$UPDATE factures SET numero = 'FAC-MTR-2026-000099', statut = 'emise', date_emission = now(), jour_emission = (now() AT TIME ZONE 'Europe/Paris')::date, categorie_operation = 'prestation_de_services', emetteur_denomination = 'Société A', emetteur_siren = '123456789', etablissement_siret = '12345678900011' WHERE notes = 'soins nominatifs'$$, 'soins à un particulier avec sa fiche');
+RESET ROLE;
+
+\echo '--- app:verifier-isolation : chaque requête des fiches rend 0 ligne (rôle du contrôle) ---'
+-- Le rôle du contrôle lit aussi les tables des autres parties (squelettes de l'essai).
+GRANT SELECT ON etablissements, users, clients, produits, services, devis, consultations_vies, clotures_caisse TO piliqi_controle;
+SET ROLE piliqi_controle;
+DO $$
+DECLARE t text; n bigint;
+BEGIN
+  FOREACH t IN ARRAY ARRAY['sequences_documents', 'factures', 'lignes_facture', 'preuves_operation', 'annulations_preuve_operation', 'bordereaux_detaxe', 'tickets_bordereau_detaxe',
+                           'annulations_bordereau_detaxe', 'visas_detaxe', 'totaux_ventes_jour', 'totaux_ventes_taux_jour', 'totaux_produits_jour', 'totaux_clients_jour', 'totaux_factures_jour'] LOOP
+    EXECUTE format('SELECT count(*) FROM %I t JOIN etablissements e ON e.id = t.etablissement_id WHERE e.societe_id <> t.societe_id', t) INTO n;
+    IF n <> 0 THEN RAISE EXCEPTION 'verifier-isolation : % lignes de % hors de leur société', n, t; END IF;
+    SELECT count(*) INTO n FROM pg_class c WHERE c.relname = t AND NOT (c.relrowsecurity AND c.relforcerowsecurity);
+    IF n <> 0 THEN RAISE EXCEPTION 'verifier-isolation : % sans sécurité des lignes forcée', t; END IF;
+  END LOOP;
+  FOREACH t IN ARRAY ARRAY['preuves_operation', 'annulations_preuve_operation', 'bordereaux_detaxe', 'tickets_bordereau_detaxe', 'annulations_bordereau_detaxe', 'visas_detaxe'] LOOP
+    IF has_table_privilege('piliqi_app', t, 'UPDATE') OR has_table_privilege('piliqi_app', t, 'DELETE') THEN
+      RAISE EXCEPTION 'verifier-isolation : % n''est plus en ajout seul', t;
+    END IF;
+  END LOOP;
+  IF has_table_privilege('piliqi_app', 'totaux_factures_jour', 'SELECT') OR has_table_privilege('piliqi_app', 'totaux_factures_jour', 'INSERT') THEN
+    RAISE EXCEPTION 'verifier-isolation : PILIQI a un droit sur le compte des factures';
+  END IF;
+END $$;
+SELECT essai.egal((SELECT count(*) FROM factures f JOIN users u ON u.id = f.cree_par WHERE u.societe_id <> f.societe_id OR u.role_societe = 'expert_comptable'), 0, 'verifier : auteur des factures');
+SELECT essai.egal((SELECT count(*) FROM factures f JOIN clients c ON c.id = f.client_id WHERE c.etablissement_id <> f.etablissement_id)
+  + (SELECT count(*) FROM factures f JOIN devis d ON d.id = f.devis_id WHERE d.etablissement_id <> f.etablissement_id)
+  + (SELECT count(*) FROM factures f JOIN factures o ON o.id = f.ticket_transforme_id WHERE o.etablissement_id <> f.etablissement_id)
+  + (SELECT count(*) FROM factures f JOIN factures o ON o.id = f.facture_rectifiee_id WHERE o.etablissement_id <> f.etablissement_id)
+  + (SELECT count(*) FROM factures f JOIN consultations_vies v ON v.id = f.consultation_vies_id WHERE v.etablissement_id <> f.etablissement_id)
+  + (SELECT count(*) FROM factures f JOIN clotures_caisse k ON k.id = f.cloture_caisse_id WHERE k.etablissement_id <> f.etablissement_id), 0, 'verifier : références des factures');
+SELECT essai.egal((SELECT count(*) FROM factures f WHERE f.numero IS NOT NULL AND split_part(f.numero, '-', 2) <> (SELECT e.code FROM etablissements e WHERE e.id = f.etablissement_id)), 0, 'verifier : code de l''établissement dans le numéro');
+SELECT essai.egal((SELECT count(*) FROM sequences_documents s WHERE EXISTS (SELECT 1 FROM factures f WHERE f.etablissement_id = s.etablissement_id AND f.numero IS NOT NULL
+  AND split_part(f.numero, '-', 1) = s.serie AND split_part(f.numero, '-', 3)::int = s.annee AND split_part(f.numero, '-', 4)::bigint >= s.prochain_numero)), 0, 'verifier : aucun numéro au-delà de la suite');
+SELECT essai.egal((SELECT count(*) FROM lignes_facture l JOIN factures f ON f.id = l.facture_id WHERE f.etablissement_id <> l.etablissement_id OR f.societe_id <> l.societe_id)
+  + (SELECT count(*) FROM lignes_facture l JOIN produits p ON p.id = l.produit_id WHERE p.etablissement_id <> l.etablissement_id)
+  + (SELECT count(*) FROM lignes_facture l JOIN services s ON s.id = l.service_id WHERE s.etablissement_id <> l.etablissement_id), 0, 'verifier : lignes');
+SELECT essai.egal((SELECT count(*) FROM preuves_operation p JOIN factures f ON f.id = p.facture_id WHERE f.etablissement_id <> p.etablissement_id)
+  + (SELECT count(*) FROM preuves_operation p JOIN users u ON u.id = p.note_par WHERE u.societe_id <> p.societe_id OR u.role_societe = 'expert_comptable')
+  + (SELECT count(*) FROM annulations_preuve_operation a JOIN preuves_operation p ON p.id = a.preuve_operation_id WHERE p.etablissement_id <> a.etablissement_id)
+  + (SELECT count(*) FROM annulations_preuve_operation a JOIN users u ON u.id = a.annulee_par WHERE u.societe_id <> a.societe_id OR u.role_societe = 'expert_comptable'), 0, 'verifier : preuves et annulations');
+SELECT essai.egal((SELECT count(*) FROM bordereaux_detaxe b JOIN users u ON u.id = b.note_par WHERE u.societe_id <> b.societe_id OR u.role_societe = 'expert_comptable')
+  + (SELECT count(*) FROM tickets_bordereau_detaxe t JOIN bordereaux_detaxe b ON b.id = t.bordereau_detaxe_id WHERE b.etablissement_id <> t.etablissement_id)
+  + (SELECT count(*) FROM tickets_bordereau_detaxe t JOIN factures f ON f.id = t.facture_id WHERE f.etablissement_id <> t.etablissement_id OR f.nature_document <> 'ticket')
+  + (SELECT count(*) FROM annulations_bordereau_detaxe a JOIN bordereaux_detaxe b ON b.id = a.bordereau_detaxe_id WHERE b.etablissement_id <> a.etablissement_id)
+  + (SELECT count(*) FROM annulations_bordereau_detaxe a JOIN users u ON u.id = a.annulee_par WHERE u.societe_id <> a.societe_id OR u.role_societe = 'expert_comptable')
+  + (SELECT count(*) FROM visas_detaxe v JOIN bordereaux_detaxe b ON b.id = v.bordereau_detaxe_id WHERE b.etablissement_id <> v.etablissement_id)
+  + (SELECT count(*) FROM visas_detaxe v JOIN users u ON u.id = v.note_par WHERE u.societe_id <> v.societe_id OR u.role_societe = 'expert_comptable'), 0, 'verifier : détaxe');
+SELECT essai.egal((SELECT count(*) FROM totaux_ventes_jour t JOIN users u ON u.id = t.vendeur_id WHERE u.societe_id <> t.societe_id)
+  + (SELECT count(*) FROM totaux_produits_jour t JOIN produits p ON p.id = t.produit_id WHERE p.etablissement_id <> t.etablissement_id)
+  + (SELECT count(*) FROM totaux_clients_jour t JOIN clients c ON c.id = t.client_id WHERE c.etablissement_id <> t.etablissement_id), 0, 'verifier : tables de totaux');
+RESET ROLE;
+
+\echo '--- Plans de lecture sous la sécurité des lignes (rôle de PILIQI, beaucoup de lignes) ---'
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, cree_par, cree_par_nom, client_nom, created_at)
+SELECT 1, CASE WHEN g % 3 = 0 THEN 2 ELSE 1 END, CASE WHEN g % 50 = 0 THEN 'ticket' ELSE 'facture' END, 'particulier', 1, 'Vendeur A', 'Client ' || g, now() FROM generate_series(1, 30000) g;
+INSERT INTO factures (societe_id, etablissement_id, nature_document, type_client, cree_par, cree_par_nom, client_nom) SELECT 2, 3, 'ticket', 'particulier', 4, 'Vendeur B', 'Client B ' || g FROM generate_series(1, 30000) g;
+INSERT INTO clients (etablissement_id) SELECT 1 FROM generate_series(1, 200);
+INSERT INTO produits (etablissement_id) SELECT 1 FROM generate_series(1, 200);
+INSERT INTO totaux_clients_jour (societe_id, etablissement_id, jour, client_id, ht_net)
+SELECT 1, 1, d::date, c.id, 1000 FROM generate_series('2025-01-01'::date, '2026-12-21'::date, '1 day') d CROSS JOIN (SELECT id FROM clients WHERE etablissement_id = 1 AND id > 1 LIMIT 100) c;
+INSERT INTO totaux_produits_jour (societe_id, etablissement_id, jour, produit_id, quantite, ht, cout_sortie)
+SELECT 1, 1, d::date, p.id, 1, 1000, 600 FROM generate_series('2025-01-01'::date, '2026-12-21'::date, '1 day') d CROSS JOIN (SELECT id FROM produits WHERE etablissement_id = 1 AND id > 2 LIMIT 100) p;
+INSERT INTO totaux_ventes_jour (societe_id, etablissement_id, jour, vendeur_id, ht_net, ht_particuliers, ht_articles)
+SELECT e.s, e.e, d::date, e.v, 1000, 1000, 1000 FROM generate_series('2020-01-01'::date, '2026-12-21'::date, '1 day') d CROSS JOIN (VALUES (1, 1, 1), (1, 2, 1), (1, 2, 2), (2, 3, 4)) e(s, e, v);
+INSERT INTO totaux_ventes_taux_jour (societe_id, etablissement_id, jour, territoire, taux_tva, nature, base_ht, tva)
+SELECT 1, 1, d::date, 'metropole', t, 'biens', 1000, 200 FROM generate_series('2020-01-01'::date, '2026-12-21'::date, '1 day') d CROSS JOIN (VALUES (2000), (1000), (550), (210)) x(t);
+ANALYZE;
+SET ROLE piliqi_app;
+SELECT set_config('piliqi.societe_id', '1', false), set_config('piliqi.etablissement_id', '1', false),
+       set_config('piliqi.etablissements_lisibles', '1', false), set_config('piliqi.etablissements_ecriture', '1', false);
+\echo 'Chaque lecture filtre aussi explicitement par l''établissement actif (égalité) : l''index rend alors l''ordre sans tri.'
+EXPLAIN (COSTS OFF) SELECT id, numero, client_nom, statut, total_ttc, restant_du, date_echeance FROM factures WHERE etablissement_id = 1 ORDER BY date_emission DESC NULLS FIRST, id DESC LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND statut = 'emise' ORDER BY date_emission DESC NULLS FIRST, id DESC LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND nature_document = 'ticket' ORDER BY date_emission DESC NULLS FIRST, id DESC LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND cree_par = 1 ORDER BY date_emission DESC NULLS FIRST, id DESC LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND date_emission >= '2026-12-01 00:00+01' AND date_emission < '2027-01-01 00:00+01' ORDER BY date_emission DESC NULLS FIRST, id DESC LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND restant_du > 0 AND numero IS NOT NULL AND date_echeance < '2026-12-22' ORDER BY date_echeance, id LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 ORDER BY total_ttc DESC, id DESC LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND (total_ttc, id) < (5000, 100) ORDER BY total_ttc DESC, id DESC LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND numero = 'FAC-MTR-2026-000001';
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND client_nom_recherche >= 'client 12' AND client_nom_recherche < 'client 13' ORDER BY client_nom_recherche, id LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT count(*) FROM factures WHERE etablissement_id = 1 AND statut = 'emise';
+EXPLAIN (COSTS OFF) SELECT id FROM factures WHERE etablissement_id = 1 AND client_id = 1 ORDER BY date_emission DESC NULLS FIRST, id DESC LIMIT 25;
+EXPLAIN (COSTS OFF) SELECT sum(ht_net) FROM totaux_clients_jour WHERE etablissement_id = 1 AND client_id = 1 AND jour >= '2026-01-01';
+EXPLAIN (COSTS OFF) SELECT sum(ht_net), sum(nombre_tickets) FROM totaux_ventes_jour WHERE etablissement_id = 1 AND jour BETWEEN '2026-12-01' AND '2026-12-31';
+EXPLAIN (COSTS OFF) SELECT sum(quantite) FROM totaux_produits_jour WHERE etablissement_id = 1 AND produit_id = 1 AND jour >= '2026-11-24';
+EXPLAIN (COSTS OFF) SELECT taux_tva, sum(base_ht), sum(tva) FROM totaux_ventes_taux_jour WHERE etablissement_id = 1 AND jour BETWEEN '2026-12-01' AND '2026-12-31' GROUP BY taux_tva;
+RESET ROLE;
+\echo '=== Essais : tous passés ==='

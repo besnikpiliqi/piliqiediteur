@@ -1,0 +1,10 @@
+Invitation de votre cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · N13.5 · invitation d'un cabinet suspendu : elle ne s'accepte pas, elle se refuse seulement ; le texte ne dit pas pourquoi (cabinets.md l. 32 ; QW13-5, option a).
+Ajout · « Refuser l'invitation », seul geste : rien n'est créé (cabinets.md l. 32).
+P PILIQI
+Déjà inscrit ? Se connecter
+Invitation de Cabinet Exemple
+Cette invitation ne peut pas être acceptée pour le moment. Vous pouvez la refuser.
+Refuser l'invitation
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

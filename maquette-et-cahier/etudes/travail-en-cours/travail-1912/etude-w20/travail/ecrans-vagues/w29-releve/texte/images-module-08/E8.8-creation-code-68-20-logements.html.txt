@@ -1,0 +1,68 @@
+Créer un établissement
+Annotation de maquette · ne se code pas
+Ajout · E8.8 · Pour un code d'activité 68.20 (location de logements), la création ne propose pas « Location » et la carte « Limites connues » dit la limite : les loyers se facturent en lignes exonérées, sans contrat ni dépôt de PILIQI, et le bail d'habitation n'est pas géré.
+D8 · cahier 4, R81 · location : la part d'un versement qui dépasse les risques couverts n'est pas un dépôt, elle se reçoit comme un acompte du contrat ; une empreinte de carte n'est jamais un dépôt ; la location longue d'un moyen de transport à un client établi hors de France est refusée.
+Q8.5 , recommandation appliquée (a) : la location de logements (code 68.20) est une limite connue : l'activité « Location » ne leur est pas proposée à la création et la limite est dite ; les loyers se facturent en lignes exonérées, motif « location d'un logement, hors hébergement » (règle : societe-et-etablissements.md , « Limites connues »).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Établissements Créer
+Créer un établissement
+Répertoire Sirene Vannes · Locations du Golfe · LGM
+2 Activités Ce qu'il fait
+3 Votre vente Je vends moi-même ici
+4 Récapitulatif Vérifier et créer
+Étape 2 sur 4 Activités Ensuite : Votre vente
+LGM
+Vannes · Locations du Golfe
+8 rue de l'Exemple, 56000 Vannes · SIRET 005 569 900 90939
+Métropole
+68.20G
+Modifier
+Activités de l'établissement
+i
+Chaque case ouvre ce que la loi demande en plus, et les écrans qui vont avec dans le menu de l'établissement.
+Une case ne se décoche plus dès qu'un document de l'établissement en dépend.
+Proposées d'après le code d'activité 68.20G
+0 cochée
+[CASE]
+Revente d'articles
+Stock, achats, inventaire
+[CASE]
+Objets d'occasion
+Livre de police, rachats
+[CASE]
+Restauration
+Sur place ou à emporter
+[CASE]
+Hébergement
+Nuitées, taxe de séjour
+[CASE]
+Chantiers
+Situations, retenue de garantie
+[CASE]
+Location
+Contrats, dépôts de garantie
+Dans tout établissement
+i
+Sans case : services, articles fabriqués ou préparés par l'entreprise (sans stock), devis, acomptes, factures, avoirs, paiements, relances, caisse sécurisée et clôtures, charges, équipe, facture électronique et e-reporting.
+Services Articles fabriqués Devis et factures Caisse et clôtures Charges Facture électronique
+Limites connues
+Location La location de logements (code d'activité 68.20) ne rentre pas dans l'activité « Location » : elle est une limite connue. Les loyers se facturent en lignes exonérées, avec le motif « location d'un logement, hors hébergement », sans contrat ni dépôt de PILIQI ; le bail d'habitation (dépôt plafonné, restitution dans son délai, quittances, révision du loyer, régularisation des charges) n'est pas géré.
+Étape 2 sur 4
+Retour
+Continuer

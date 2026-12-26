@@ -1,0 +1,66 @@
+images-module-11/C11.1-fec-de-l-expert-comptable-declare.html | lot=False | {"cabinet lié": 3} | HEAD lu=True | plus que HEAD={}
+images-module-11/C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare-apres.html | lot=False | {"cabinet lié": 3} | HEAD lu=True | plus que HEAD={}
+images-module-11/C11.1-fenetre-produire-a-nouveau-fec-expert-comptable-declare.html | lot=False | {"cabinet lié": 3} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.1-charges-expert-comptable.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.1-menu-du-compte-expert-comptable-declare.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.2-noter-une-ca3.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.2-tva-credit-a-verifier.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.4-banque-lecture-seule.html | lot=True | {"par le cabinet": 18} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.4-comptabilite-lecture-seule.html | lot=True | {"par le cabinet": 2} | HEAD lu=True | plus que HEAD={}
+images-module-14/E14.4-parametres-fiscaux-en-lecture-seule.html | lot=True | {"votre tva": 1} | HEAD lu=True | plus que HEAD={}
+images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-14/F14.9-types-de-charge-montres-au-comptable.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob.html | lot=True | {"votre crédit": 1, "(propriétaire)": 2} | HEAD lu=True | plus que HEAD={}
+images-module-14/N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-14/N14.2-tva-ca3-notee-vue-expert-comptable-declare.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-classer-sans-ecriture.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-joindre-a-une-ecriture.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-joindre-a-une-operation-bancaire.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-pieces-acces-incomplets.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-pieces-exercice-clos.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-pieces-expert-comptable-declare-apres-classement.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-pieces-expert-comptable-declare-apres-jointure-p-2.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-pieces-expert-comptable-declare-apres-jointure-p.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-16/N16.1-pieces-expert-comptable-declare.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-17/F17.12-E14.1-charges-expert-comptable.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/F17.12-F14.9-types-de-charge-montres-au-comptable.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/F17.4-E14.2-noter-une-ca3.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-17/F17.4-E14.2-tva-credit-a-verifier.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.12-apercu-piece-charge.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.12-correction-charge-validee-formulaire-charge-edit-apres.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.12-correction-charge-validee-formulaire-charge-edit.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.12-suppression-charge-confirmation-apres.html | lot=True | {"par le cabinet": 3} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.12-suppression-charge-confirmation.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.4-correction-credit-tva-depart-champ-edition-apres.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.4-correction-credit-tva-depart-champ-edition.html | lot=True | {"votre crédit": 1, "(propriétaire)": 2} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.4-modification-credit-tva-depart-expert-comptable-apres.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-17/N17.4-modification-credit-tva-depart-expert-comptable.html | lot=True | {"votre crédit": 1, "(propriétaire)": 2} | HEAD lu=True | plus que HEAD={}
+images-module-18/N18.1-expert-comptable-deposer-les-pieces-de-paie.html | lot=True | {"votre expert-comptable": 2} | HEAD lu=True | plus que HEAD={}
+images-module-18/N18.2-expert-comptable-noter-le-depot-de-la-dsn.html | lot=True | {"votre expert-comptable": 2} | HEAD lu=True | plus que HEAD={}
+images-module-18/N18.5-expert-comptable-dsn-notee.html | lot=True | {"votre expert-comptable": 2} | HEAD lu=True | plus que HEAD={}
+images-module-18/N18.5-expert-comptable-remunerations.html | lot=True | {"votre expert-comptable": 2, "cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-14-E14.1-charges-expert-comptable.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-14-E14.2-noter-une-ca3.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-14-E14.2-tva-credit-a-verifier.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-14-E14.4-banque-lecture-seule.html | lot=True | {"par le cabinet": 18} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-14-E14.4-parametres-fiscaux-en-lecture-seule.html | lot=True | {"votre tva": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-14-F14.10-tva-du-mois-votre-tableau-de-bord.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-14-F14.9-types-de-charge-montres-au-comptable.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-16-N16.1-pieces-acces-incomplets.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-16-N16.1-pieces-exercice-clos.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-16-N16.1-pieces-expert-comptable-declare.html | lot=True | {"cabinet lié": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-17-F17.12-E14.1-charges-expert-comptable.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-17-F17.12-F14.9-types-de-charge-montres-au-comptable.html | lot=True | {"par le cabinet": 4} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-17-F17.4-E14.2-noter-une-ca3.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-17-F17.4-E14.2-tva-credit-a-verifier.html | lot=True | {"votre crédit": 1, "(propriétaire)": 1} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-18-N18.1-expert-comptable-deposer-les-pieces-de-paie.html | lot=True | {"votre expert-comptable": 2} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-18-N18.2-expert-comptable-noter-le-depot-de-la-dsn.html | lot=True | {"votre expert-comptable": 2} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-18-N18.5-expert-comptable-dsn-notee.html | lot=True | {"votre expert-comptable": 2} | HEAD lu=True | plus que HEAD={}
+images-module-1d/images-module-18-N18.5-expert-comptable-remunerations.html | lot=True | {"votre expert-comptable": 2, "cabinet lié": 1} | HEAD lu=True | plus que HEAD={}

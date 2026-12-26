@@ -1,0 +1,11 @@
+debut 01:16:10
+essais debut 01:19:25
+portes debut 01:19:48
+w26a code 0 01:20:37
+w26b code 0 01:21:09
+cv code 0 01:21:24
+essais code 0 01:40:41
+clics debut 01:41:05
+essais : sorties identiques à essai-v21 (tout, fenetres, menu, gestes, entete, essai-gestes.json, liens-voile liste/essai/page txt et json)
+clics code 0 01:44:28
+fin 01:49:06

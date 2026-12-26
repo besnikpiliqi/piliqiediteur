@@ -1,0 +1,28 @@
+Fournisseurs de la société : sans revente d'articles
+Annotation de maquette · ne se code pas
+Ajout · La page « sans revente » (N4.1, partie 4) : sa phrase s'explique d'une ligne de plus.
+Ajout · la phrase « Le fournisseur de vos charges s'écrit en texte : PILIQI ne garde ni son compte ni son contact. » : la société sans « Revente d'articles » n'a aucune fiche de fournisseur, le fournisseur d'une charge y est un texte libre (catalogue.md l. 96 ; catalogue.md l. 100).
+Q20.1, recommandation appliquée (a) · les documents et le compte se rangent sur la fiche d'un fournisseur ; sans fiche, il n'y en a pas.
+Données fixes · IBAN fictifs à la clé juste, code banque 99999 qui n'existe pas ; Distrimobile France, SIREN 009 307 554 ; contact, titulaire et documents inventés ; deux fiches d'un même SIREN dans deux sociétés restent deux fiches sans lien.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Fournisseurs
+Exporter Nouveau fournisseur
+Vos établissements ne revendent pas d'articles : vous n'avez pas de fiche de fournisseur.
+Le fournisseur de vos charges s'écrit en texte : PILIQI ne garde ni son compte ni son contact.

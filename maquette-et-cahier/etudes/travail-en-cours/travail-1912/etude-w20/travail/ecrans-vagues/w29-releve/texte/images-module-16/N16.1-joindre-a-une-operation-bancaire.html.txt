@@ -1,0 +1,119 @@
+Pièces · joindre à une opération bancaire
+Annotation de maquette · ne se code pas
+Nouvel écran · N16.1 · fenêtre « Joindre à une opération bancaire », ouverte depuis la pièce sélectionnée : PILIQI propose les opérations sans pièce des comptes de banque que la personne voit, celles du montant de la pièce d'abord, puis celles de son mois (comptabilite-cloture-banque-et-tresorerie.md l. 36, QW15-15 ; comptabilite.md l. 23).
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · le choix joint la pièce à l'opération et à l'écriture de son affectation, sans rien créer d'autre ; le geste porte son jeton et s'inscrit au journal d'audit de la société (comptabilite-cloture-banque-et-tresorerie.md l. 36 ; demandes-repetees.md l. 20).
+Données fixes · la facture de Lambert Avocats de la pièce sélectionnée ; le compte et les trois opérations sont inventés.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Pièces
+Troc Multimédia · les pièces qui attendent un geste, comme dans le dossier d'un cabinet lié
+Exercice
+Exercice 2027
+Exercice 2026
+Mois
+novembre 2027
+octobre 2027
+À traiter · 4
+Classées · 6
+Toutes · 10
+Pièces du mois
+41 documents de PILIQI comptabilisés d'eux-mêmes ce mois · ils ont leur écriture générée
+Ventes et achats
+2 pièces d'octobre sans écriture · fin de mois : elles attendent encore un geste
+Pièces à traiter
+Pièce
+Montant
+Note
+Lambert Avocats FA-2027-088
+29/11 · Facture électronique reçue
+1 200,00 €
+Charge possible
+Énergie Nantes EN-1127
+03/11 · Justificatif déposé par la société
+375,00 €
+Assurance Atlantique AT-4410
+27/11 · Justificatif déposé par la société
+642,00 €
+Journal de paie novembre
+30/11 · Pièce de paie déposée
+—
+Paie
+Pièce sélectionnée
+Lambert Avocats · FACTURE n° FA-2027-088
+29/11/2027 · échéance 29/12/2027 · SARL Troc Multimédia
+Honoraires juridiques : conseil sur le contrat de dépôt-vente 1 000,00 €
+TVA 20 % 200,00 €
+Total TTC 1 200,00 €
+Proposition d'écriture · journal CH (charges)
+Compte
+Libellé du compte
+Débit
+Crédit
+6226
+Honoraires
+1 000,00 €
+–
+44566
+TVA déductible sur autres biens et services
+200,00 €
+–
+401
+Fournisseurs · Lambert Avocats
+–
+1 200,00 €
+Totaux
+1 200,00 €
+1 200,00 €
+Équilibrée : débit et crédit de 1 200,00 €.
+Importer en charge
+Joindre à une écriture
+Joindre à une opération bancaire
+Classer sans écriture
+Poser une question
+« Classer sans écriture » demande un motif écrit.
+Joindre à une opération bancaire
+Lambert Avocats · FA-2027-088 · 1 200,00 €
+Opérations sans pièce des comptes que vous voyez : celles de 1 200,00 € d'abord, puis celles de novembre 2027.
+Date
+Compte
+Libellé
+Montant
+Du même montant
+[CHAMP ]
+01/12/2027
+Compte courant · •••• 7305
+PRLV SEPA LAMBERT AVOCATS
+− 1 200,00 €
+De novembre 2027
+[CHAMP ]
+26/11/2027
+Compte courant · •••• 7305
+CB FOURNITURES BUREAU NANTES
+− 86,40 €
+[CHAMP ]
+18/11/2027
+Compte courant · •••• 7305
+VIR SEPA LOYER NOVEMBRE
+− 950,00 €
+Le choix joint la facture à l'opération et à l'écriture de son affectation, sans rien créer d'autre.
+Ce geste porte un jeton unique, lié à son contenu : un envoi répété ne joint jamais deux fois la même pièce.
+Annuler Joindre la pièce

@@ -1,0 +1,333 @@
+#0 abonnements-formules.md l. 20 [PÉRIMÉ]
+  - encaisser,
+  + encaisser (la caisse au comptoir en option, ci-dessous, « Caisse en option »),
+
+#1 abonnements-formules.md l. 27 [PÉRIMÉ]
+  - formules
+  + formules, sans jamais l'option « Caisse au comptoir »
+
+#2 abonnements-formules.md l. 33 [PÉRIMÉ]
+  - 
+  +  ; la caisse au comptoir de chaque établissement où elle est active, 20 € HT par mois, aucune n'étant comprise (ci-dessous, « Caisse en option »)
+
+#3 abonnements-formules.md l. 35 [PÉRIMÉ]
+  - 
+  +  les caisses actives,
+
+#4 abonnements-formules.md l. 42
+  - 
+  + hors la désactivation d'une caisse au comptoir, à la fin de son jour (ci-dessous, « Caisse en option »), 
+
+#5 abonnements-formules.md l. 51
+  - plus et
+  + plus,
+  - 
+  +  et de caisses actives
+  - créé ou
+  + créé,
+  - 
+  +  ou une caisse activée
+
+#6 abonnements-formules.md l. 52
+  - 
+  +  désactive une caisse,
+
+#7 FIN abonnements-formules.md
+  + - Caisse en option (décision de l'éditeur, précisée par Claude, option recommandée) : la caisse au comptoir d'un établissement (voir « Caisse et clôtures », « Caisse en option ») coûte 20 € HT par mois, au même prix dans chaque formule, aucune n'étant comprise, l'établissement compris payant la sienne comme les autres ; elle se compte par jour comme un établissement en plus (voir « Abonnements », « Jour compté ») ; à l'année, le plus grand nombre de caisses actives atteint se paie douze mois, moins 15 %, une activation au-delà faisant le jour même la facture d'une hausse, et aucune désactivation ne se rembourse ; ses prix se gardent comme ceux des autres options ; sans caisse active, chaque vente est une facture, comptée comme toute facture (ci-dessus, « Factures comptées ») ; un cabinet d'expertise comptable ne la voit jamais.
+
+#8 FIN abonnements-formules.md
+  +   - Écrans (décision de l'éditeur, précisée par Claude, option recommandée) : « Changer votre formule et vos options » a une rangée « Caisses au comptoir », qui liste les établissements ouverts, chacun avec son interrupteur et son prix, puis le total ; les premières étapes et la page « Vérification » en disent le prix, sans case : « Vous choisirez à la validation les établissements qui ont une caisse. », la page de l'invitation d'un cabinet ayant une case par établissement ; la page publique des formules, qui ne fait que montrer, ajoute à « Vos options » « Des caisses au comptoir », un nombre de 0 au nombre d'établissements choisi, 0 par défaut, compté dans le total de chaque formule sans rien envoyer, et à son tableau la ligne « Caisse au comptoir, par établissement : 20,00 € HT par mois » ; « Dans chaque formule » y dit « Caisse sécurisée et clôture du jour, avec ou sans caisse au comptoir » au lieu de « Autant de caisses que vous voulez », et sa partie « Cabinets » qu'un cabinet n'a pas de caisse au comptoir.
+
+#9 FIN abonnements-formules.md
+  + - Ce qui ne sert pas à une société (décision de l'éditeur, précisée par Claude, option recommandée) : aucune formule ne se bloque ; sur « Changer votre formule et vos options » et aux premières étapes, une fonction qui ne sert pas à la société ce jour-là se grise, avec sa raison, sa case de « Ce qu'il vous faut » ne se cochant pas, et la formule proposée ne la compte pas : la comptabilité générale au régime micro sans régime réel à venir (« Au régime micro, la loi vous en dispense. ») ; la TVA de chaque mois et la CA3 en franchise en base sans sortie à venir (« En franchise en base, vous ne déclarez pas de TVA. »), ou quand aucun établissement n'est dans un territoire de la TVA ; les quantités proposées depuis le stock bas quand aucun établissement n'a coché « Revente d'articles » ; choisir une formule plus haute que la formule proposée, dont une fonction est grisée, ouvre une fenêtre qui dit ce qui ne sert pas et ce qui sert encore, avec « Garder la [formule proposée] » et « Choisir la [formule] », sans rien bloquer ; la page publique, qui ne lit aucune donnée d'une société, ne grise rien.
+
+#10 abonnements.md l. 20
+  - 
+  +  ; chaque caisse active se paie de même d'après ses périodes (voir « Abonnements · formules », « Caisse en option »)
+
+#11 abonnements.md l. 27
+  - 
+  +  pour la caisse d'un établissement, un jour compte de même quand elle a été active à un moment de ce jour, l'établissement dans une période d'activité (décision de l'éditeur, précisée par Claude, option recommandée) ;
+
+#12 abonnements.md l. 30
+  - établissement
+  + établissement, caisse au comptoir
+
+#13 abonnements.md l. 31
+  - 
+  + ligne de sa caisse au comptoir, 
+
+#14 abonnements.md l. 33
+  - établissements
+  + établissements, les caisses
+
+#15 abonnements.md l. 34
+  - 
+  + ; elle dit aussi le prix de sa caisse au comptoir, si le propriétaire l'active (« Caisse au comptoir : 20 € HT par mois, si vous l'activez ») 
+
+#16 abonnements.md l. 45
+  - 
+  +  et code figés, du … au …, « n jours sur N ») ; chaque caisse active (son établissement nommé, nom
+
+#17 abonnements.md l. 51
+  - prend
+  + et celle de chaque caisse prennent
+  - cet
+  + leur
+
+#18 abonnements.md l. 81
+  - comptes
+  + comptes, les caisses au comptoir actives
+
+#19 abonnements.md l. 91
+  - établissements,
+  + établissements et les périodes actives de leur caisse,
+
+#20 achats-et-stock.md l. 20
+  - espèces.
+  + espèces, sauf dans un établissement sans caisse active, où la sortie se note « Hors des caisses » (voir « Caisse et clôtures », « Caisse en option »).
+
+#21 activites-et-limites.md l. 37
+  -  caisses personnelles,
+  + 
+  - 
+  + caisse au comptoir et caisses personnelles en option, jamais dans un cabinet (voir « Caisse et clôtures », « Caisse en option ») ; 
+
+#22 administration-de-l-editeur.md l. 46
+  - 
+  +  caisse active ou non,
+
+#23 administration-de-l-editeur.md l. 97
+  - 
+  +  ses caisses actives,
+
+#24 cabinets.md l. 24
+  - agréée).
+  + agréée), sans jamais de caisse au comptoir (voir « Caisse et clôtures », « Caisse en option »).
+
+#25 cabinets.md l. 25
+  - vente
+  + vente, sans caisse personnelle
+
+#26 caisse-et-clotures.md l. 16 [PÉRIMÉ]
+  - établissement.
+  + établissement, en option et désactivée à la création de l'établissement (ci-dessous, « Caisse en option »).
+
+#27 caisse-et-clotures.md l. 17 [PÉRIMÉ]
+  - 
+  +  avec ou sans caisse au comptoir active,
+
+#28 caisse-et-clotures.md l. 18 [PÉRIMÉ]
+  - 
+  +  dont la caisse est active
+
+#29 caisse-et-clotures.md l. 24
+  - Claude).
+  + Claude) ; sans caisse active, la page se réduit à ces moyens et s'appelle « Moyens de paiement » (décision de Claude, option recommandée).
+
+#30 caisse-et-clotures.md l. 38 [PÉRIMÉ]
+  - 
+  +  dont la caisse est active
+
+#31 caisse-et-clotures.md l. 84 [PÉRIMÉ]
+  - Le
+  + Dans un établissement dont la caisse est active, ou qui en a eu une, le
+
+#32 caisse-et-clotures.md l. 85 [PÉRIMÉ]
+  - 
+  + qui a ou a eu une caisse, 
+
+#33 caisse-et-clotures.md l. 108 [PÉRIMÉ]
+  - sa
+  + ses
+  - caisse
+  + clôtures
+  - reprend
+  + reprennent
+  - totaux.
+  + totaux, et sa caisse au comptoir dans l'état où il l'a laissée (ci-dessous, « Caisse en option »).
+
+#34 caisse-et-clotures.md l. 115
+  - »,
+  + » (« Registre sécurisé » au menu d'un établissement sans caisse active, ci-dessous, « Caisse en option »),
+
+#35 caisse-et-clotures.md l. 119 [PÉRIMÉ]
+  - Un
+  + Dans un établissement dont la caisse est active, un
+  - »
+  + », comme tout paiement d'un établissement sans caisse active (ci-dessous, « Caisse en option »)
+
+#36 FIN caisse-et-clotures.md
+  + - Caisse en option (voir aussi « Abonnements · formules », « Caisse en option ») :
+
+#37 FIN caisse-et-clotures.md
+  +   - La caisse au comptoir est une option de chaque établissement d'une société « Entreprise », désactivée à sa création et proposée à la validation (décision de l'éditeur, précisée par Claude, option recommandée) : écran « Caisse », tickets, caisses personnelles, fond de caisse et comptage, ventes en attente, tables et addition, « Mettre sur la chambre », remise du ticket et ticket de 80 mm, « Retrouver un ticket », « Ma caisse » et « Les caisses », bouton de la clôture du jour, bons d'avoir et détaxe, qui ne portent que sur des tickets.
+
+#38 FIN caisse-et-clotures.md
+  +   - Sans caisse active, l'établissement garde, sans rien payer de plus, la caisse sécurisée : registre signé et ses six suites, journal des événements, clôture du jour faite d'elle-même à son minuit et son ticket Z, clôtures du mois et de l'exercice, grands totaux, archives, attestation et e-reporting, toute facture payée par un particulier y passant (BOI-TVA-DECLA-30-10-30, § 1, 30 et 40) ; ses menus les nomment « Registre sécurisé » et « Clôtures » (décision de Claude, option recommandée).
+
+#39 FIN caisse-et-clotures.md
+  +   - Un cabinet d'expertise comptable n'a jamais de caisse au comptoir : rien ne la lui propose, ni à sa validation, ni dans ses établissements, ni dans ses options, et la base refuse toute période de caisse d'un établissement d'un cabinet ; son établissement de facturation tient la caisse sécurisée sans elle (décision de l'éditeur).
+
+#40 FIN caisse-et-clotures.md
+  +   - La caisse s'active par périodes datées, table d'un établissement en ajout seul (début, fin, qui active, qui désactive), une seule ouverte à la fois, ce que la base garantit, comme elle refuse une période avant la validation de la société ou dans un établissement cédé (décision de Claude, option recommandée).
+
+#41 FIN caisse-et-clotures.md
+  +   - Proposition, qui ne bloque jamais rien (décision de l'éditeur, précisée par Claude, option recommandée) : à la validation, l'écran « Votre abonnement commence » montre au propriétaire une case non cochée par établissement ouvert, avec son prix, et « Activer la caisse », qui ouvre la fenêtre de l'activation ; une société invitée par son cabinet coche ces cases sur la page de son invitation, avec sa formule, et ses caisses s'activent à l'acceptation, qui la valide, sans autre code ; les premières étapes, la page « Vérification » et la création d'un établissement en disent seulement le prix ; un établissement créé ou rouvert dans une société validée se voit proposer sa caisse dans l'« À faire », une fois son contrôle au répertoire Sirene concluant.
+
+#42 FIN caisse-et-clotures.md
+  +   - Tant qu'un établissement ouvert d'une société validée n'a ni caisse active ni réponse « Pas de caisse ici », l'« À faire » de l'espace de la société le dit au propriétaire, « [Établissement] vend-il au comptoir ? Sa caisse coûte [prix] HT par mois. », avec « Activer la caisse » et « Pas de caisse ici », qui retire la ligne sans rien changer à l'abonnement, et à l'administrateur qui a accès à tous les établissements, sans bouton, avec « Seul le propriétaire active la caisse. » ; pour un établissement « Restauration », la ligne ajoute que les tables et l'addition demandent la caisse ; la cloche n'en dit rien ; la liste et la fiche des établissements gardent « Activer la caisse » (décision de Claude, option recommandée).
+
+#43 FIN caisse-et-clotures.md
+  +   - Le propriétaire seul l'active et la désactive, sur ces écrans, sur la liste et la fiche des établissements de l'espace de la société ou dans « Changer votre formule et vos options », avec les gardes d'une option (voir « Abonnements · formules », « Changer la formule ») : double authentification redemandée, jamais depuis un poste reconnu, jeton, journal d'audit de la société, journal des événements de l'établissement et e-mail au propriétaire ; les cases de la page de l'invitation suivent la formule choisie sur cette page ; un administrateur lit la proposition sans case, « Seul le propriétaire active la caisse. » ; dans une société ou un établissement en lecture seule, l'activer est refusé, la désactiver reste permis (décision de Claude, option recommandée).
+
+#44 FIN caisse-et-clotures.md
+  +   - L'activation prend effet aussitôt ; la désactivation à la fin du jour, au calendrier de l'établissement, après sa clôture du jour, qui ferme les caisses personnelles encore ouvertes et abandonne paniers et tables, sans jamais être refusée, et elle s'annule jusque-là ; le jour compte dans les deux cas (décision de Claude, option recommandée).
+
+#45 FIN caisse-et-clotures.md
+  +   - Désactivée, la caisse n'efface rien : relevés, tickets, clôtures, comptages et journaux se lisent et se téléchargent dix ans, « Les caisses » restant en lecture ; un ticket se transforme en facture, reçoit son avoir, se paie ou se contre-passe s'il reste dû et se réimprime depuis sa fiche ; le visa d'un bordereau de détaxe et son remboursement se notent encore ; un bon d'avoir garde son crédit, imputé sur une facture de l'établissement ou remboursé ; chacun de ces mouvements en espèces va dans « Hors des caisses » ; réactivée, la caisse reprend le même registre, les mêmes séries et les mêmes grands totaux (décision de Claude, option recommandée).
+
+#46 FIN caisse-et-clotures.md
+  +   - Pendant la fermeture d'un établissement, sa caisse garde son état sans qu'aucun jour ne compte ; elle se désactive pour toujours à sa cession (décision de Claude, option recommandée).
+
+#47 FIN caisse-et-clotures.md
+  +   - Sans caisse active : aucun ticket, les ventes sont des factures, « Sur place » et « À emporter » compris ; la journée se clôt d'elle-même à minuit, sans bouton ; « Je vends moi-même ici » et les autorisations de vente valent pour les factures et leurs paiements, sans caisse personnelle ; tout mouvement en espèces (paiement, acompte, remboursement, dépôt de garantie reçu ou rendu, paiement d'un rachat, règlement d'un déposant) se note depuis sa fiche, sous ses plafonds, au nom de qui le note, et va dans « Hors des caisses » de la clôture du jour ; une route de la caisse rend « La caisse au comptoir n'est pas activée dans cet établissement. », le propriétaire y lisant aussi « Activer la caisse », qui mène à l'espace de la société, et, dans un établissement d'un cabinet, « Page introuvable. » (décision de Claude, option recommandée).
+
+#48 comptes-et-equipe.md l. 33
+  - et
+  + et, là où la caisse de l'établissement est active,
+
+#49 comptes-et-equipe.md l. 93
+  - Caisse
+  + Caisse, là où elle est active
+
+#50 demandes-repetees.md l. 14
+  - 
+  + activation, désactivation d'une caisse au comptoir ou annulation de sa désactivation, 
+
+#51 FIN demonstration.md
+  + - La démonstration montre un établissement avec caisse au comptoir et un établissement sans caisse, chacun avec son menu, et la page publique des formules son option « Caisse au comptoir » (voir « Abonnements · formules », « Caisse en option ») (décision de Claude, option recommandée).
+
+#52 documents-de-vente.md l. 30
+  - 
+  + caisse, seulement dans un établissement dont la 
+  - 
+  + est active (voir « Caisse et clôtures », « Caisse en option ») 
+
+#53 documents-de-vente.md l. 45
+  - possibles.
+  + possibles là où la caisse est active.
+
+#54 documents-de-vente.md l. 103
+  - facture
+  + facture,
+  - 
+  +  là où la caisse est active,
+
+#55 ecrans.md l. 101
+  - clôtures, « Les caisses »
+  + clôtures
+  - compris
+  + compris, et ceux de la caisse au comptoir là où elle est active, jamais dans un cabinet
+  - 
+  +  », « Caisse en option
+
+#56 emails-audit-fichiers.md l. 38
+  - activités
+  + activités, l'activation de leur caisse
+
+#57 facture-electronique.md l. 100
+  - clôture journalière
+  + journée
+  - 
+  +  à la date de chaque vente, et les paiements par jour d'encaissement, jamais d'après le contenu d'une clôture, avec ou sans caisse au comptoir (décision de Claude, option recommandée) ; elles sont
+
+#58 hebergement-chantiers-location.md l. 55
+  - l'encaisser
+  + l'encaisser, ou, sans caisse active, la page du séjour par « Ajouter une consommation » (décision de Claude, option recommandée)
+
+#59 hebergement-chantiers-location.md l. 57
+  - facture,
+  + facture (une facture sans caisse active),
+
+#60 inscription-et-verification.md l. 51
+  - cabinet.
+  + cabinet ; aucune caisse au comptoir ne s'active avant la validation (voir « Caisse et clôtures », « Caisse en option »).
+
+#61 inscription-et-verification.md l. 71
+  - 
+  + sans caisse au comptoir, 
+
+#62 inscription-et-verification.md l. 72
+  - compris.
+  + compris, avec ou sans caisse au comptoir (voir « Caisse et clôtures », « Caisse en option »).
+
+#63 FIN isolation-espace-de-la-societe.md
+  +   - Dans l'espace de la société, pour le propriétaire et l'administrateur qui a accès à tous les établissements : l'état de la caisse au comptoir de chaque établissement de sa portée (active ou non, depuis quand, désactivation à venir), lu dans les périodes de caisse par une requête filtrée par la société et ces établissements, pour la liste et la fiche des établissements, « Changer votre formule et vos options », la proposition de la validation et l'« À faire » ; seul le propriétaire écrit une période, dans le contexte de l'établissement visé, relu dans la société active avant l'écriture (voir « Caisse et clôtures », « Caisse en option ») (décision de Claude, option recommandée).
+
+#64 livre-de-police-et-occasion.md l. 86
+  - note
+  + note, ou « Hors des caisses » sans caisse active,
+
+#65 lois-a-relire.md l. 64
+  - 
+  + L. 216-40 est le numéro de l'ordonnance n° 2026-671 ; l'art. 286 du CGI reste en vigueur (ordonnance n° 2025-1247, art. 15 ; BOI-RES-TVA-000253, § 2.1 et 2.3) ; l'art. 1770 duodecies réécrit et le LPF, L. 80 O, ne nomment que le « certificat ». 
+
+#66 FIN lois-a-relire.md
+  + 
+
+#67 FIN lois-a-relire.md
+  + ### Caisse en option (lot qui la code)
+
+#68 FIN lois-a-relire.md
+  + 
+
+#69 FIN lois-a-relire.md
+  + - **W27-1** · BOI-TVA-DECLA-30-10-30, § 1, 30, 40 et 170 (BOFiP), avec le CIBS, art. L. 216-40, et le CGI, art. 286, I, 3° bis : un logiciel de facturation qui enregistre les paiements de particuliers est un système de caisse, avec ou sans caisse au comptoir, et la tolérance sur les clôtures. Règle : `caisse-et-clotures.md`, « Caisse en option ».
+
+#70 paiements-et-avoirs.md l. 17
+  - 
+  + caisse, ou dans ses « Moyens de paiement » sans 
+  - 
+  +  active
+
+#71 paiements-et-avoirs.md l. 29
+  - 
+  + caisse, ou dans les « Moyens de paiement » sans 
+  - 
+  +  active
+
+#72 paiements-et-avoirs.md l. 63
+  - 
+  + ou, sans caisse active, se note « Hors des caisses », 
+
+#73 paiements-et-avoirs.md l. 66
+  - 3)
+  + 3), et « Hors des caisses » quand la caisse a été désactivée depuis le ticket (voir « Caisse et clôtures », « Caisse en option »)
+
+#74 paiements-et-avoirs.md l. 69
+  - 
+  +  ou, la caisse désactivée, sur une facture de l'établissement,
+
+#75 paiements-et-avoirs.md l. 83
+  - part
+  + part, ou « Hors des caisses » sans caisse active
+
+#76 societe-et-etablissements.md l. 21
+  - 
+  +  ou désactiver sa caisse
+  - 
+  + activation de sa caisse, 
+
+#77 societe-et-etablissements.md l. 96
+  - caisse,
+  + caisse quand elle est active,
+
+#78 tableau-de-bord.md l. 26
+  - »,
+  + » là où elle est active,
+
+#79 tableau-de-bord.md l. 27
+  - caisses
+  + caisses, là où la caisse est active
+

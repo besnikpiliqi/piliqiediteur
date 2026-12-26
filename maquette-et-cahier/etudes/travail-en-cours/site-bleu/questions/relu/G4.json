@@ -1,0 +1,699 @@
+[
+ {
+  "id": "facture-achat",
+  "r": [
+   "Saisissez-la dans « Factures d’achat » : le stock n’entre qu’à la validation. Seules les marchandises à revendre vont ici ; vos frais vont dans les charges, avec la fonction « Charges »."
+  ],
+  "pas": [
+   "Ouvrez « Factures d’achat », puis « Nouvelle facture d’achat ».",
+   "Saisissez le fournisseur, le numéro, la date, les produits et la TVA.",
+   "Joignez la facture en PDF ou en photo.",
+   "Choisissez « Créer » : le brouillon est gardé.",
+   "Relisez-le, puis choisissez « Valider »."
+  ],
+  "mots": [
+   "facturette",
+   "entrée de marchandises",
+   "bon de livraison",
+   "réception",
+   "grossiste"
+  ],
+  "lien": {
+   "href": "SP2-ce-que-fait-piliqi.html#acheter",
+   "texte": "Acheter avec PILIQI"
+  },
+  "regles": [
+   "ACS22",
+   "ACS23",
+   "ACS25",
+   "ACS27",
+   "AFO22"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "produits-automatiques",
+  "r": [
+   "Non. Quand vous validez une facture d’achat, PILIQI crée les produits qui n’existaient pas, avec leur prix de vente si le calcul automatique est activé. L’inventaire d’ouverture et le livre de police en créent aussi.",
+   "Les services et les articles que vous fabriquez, eux, se créent à la main ou s’importent d’un fichier."
+  ],
+  "pas": [],
+  "mots": [
+   "fiche article",
+   "catalogue",
+   "référence",
+   "importer ma liste",
+   "saisie des articles"
+  ],
+  "lien": {
+   "href": "SP2-ce-que-fait-piliqi.html#acheter",
+   "texte": "Acheter avec PILIQI"
+  },
+  "regles": [
+   "ACS22",
+   "PTV22",
+   "PTV38",
+   "CAT38",
+   "CAT55",
+   "PTV23",
+   "CAT76",
+   "CAT77"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "corriger-achat",
+  "r": [
+   "Ouvrez la facture, choisissez « Modifier », corrigez, puis « Enregistrer » : le stock et les totaux suivent.",
+   "Elle ne se modifie plus si un avoir fournisseur ou un rachat la vise, si le livre de police l’a créée, ou si elle a été reçue automatiquement. Pour des marchandises rendues, saisissez l’avoir du fournisseur."
+  ],
+  "pas": [],
+  "mots": [
+   "rectifier",
+   "me suis trompé",
+   "mauvaise quantité",
+   "mauvais montant",
+   "annuler un achat"
+  ],
+  "lien": null,
+  "regles": [
+   "ACS42",
+   "ACS112",
+   "ACS49",
+   "LDP55"
+  ],
+  "doute": "Que faire d’une erreur sur une facture reçue automatiquement ou déjà visée par un avoir : les règles ne le disent pas clairement."
+ },
+ {
+  "id": "avoir-fournisseur",
+  "r": [
+   "Dans « Avoirs fournisseur », ou depuis la fiche de la facture d’achat. Choisissez les produits et les quantités rendus, puis « Émettre l’avoir » : le stock sort.",
+   "Sans la note du fournisseur, il attend en « Note d’avoir à recevoir » et la TVA ne baisse pas encore. À son arrivée, choisissez « Noter la note d’avoir »."
+  ],
+  "pas": [],
+  "mots": [
+   "retour de marchandise",
+   "remboursement fournisseur",
+   "article défectueux",
+   "renvoi",
+   "note de crédit"
+  ],
+  "lien": null,
+  "regles": [
+   "ACS48",
+   "ACS49",
+   "ACS51",
+   "PTA25"
+  ],
+  "doute": "Un avoir de prix sans marchandise rendue : les règles ne disent pas clairement comment le saisir."
+ },
+ {
+  "id": "commander",
+  "r": [
+   "Dans un établissement « Revente d’articles », la commande part au fournisseur par e-mail. Elle ne change ni le stock ni la TVA."
+  ],
+  "pas": [
+   "Ouvrez « Factures d’achat », puis « Commandes ».",
+   "Choisissez « Nouvelle commande ».",
+   "Indiquez le fournisseur, puis les produits, à la main ou avec « Proposer depuis le stock bas ».",
+   "Choisissez « Envoyer la commande ».",
+   "À la livraison, choisissez « Reprendre une commande » dans la facture d’achat."
+  ],
+  "mots": [
+   "bon de commande",
+   "réapprovisionner",
+   "grossiste",
+   "rupture",
+   "passer commande"
+  ],
+  "lien": null,
+  "regles": [
+   "ACS113",
+   "ACT28"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "payer-achat",
+  "r": [
+   "Notez-le sur la facture d’achat : elle passe à « Payée ». PILIQI garde la trace, il n’envoie pas d’argent.",
+   "Les espèces ne se notent pas ici. Une erreur se corrige avec « Retirer ce paiement », tant que la banque ne l’a pas confirmé."
+  ],
+  "pas": [
+   "Ouvrez la facture dans « Factures d’achat ».",
+   "Choisissez « Noter le paiement ».",
+   "Indiquez la date et le mode (virement, prélèvement, chèque ou carte), puis confirmez."
+  ],
+  "mots": [
+   "régler mon fournisseur",
+   "échéance",
+   "à payer",
+   "virement fournisseur",
+   "dette"
+  ],
+  "lien": null,
+  "regles": [
+   "PTA22"
+  ],
+  "doute": "Un achat payé en espèces : « Noter le paiement » l’exclut, les règles ne disent pas où le noter."
+ },
+ {
+  "id": "prix-de-vente",
+  "r": [
+   "Quand un produit naît d’un achat ou de l’inventaire d’ouverture, PILIQI prend son prix d’achat, ajoute votre bénéfice et la TVA, puis arrondit si vous le voulez.",
+   "Réglez cela dans « Prix de vente », avec « Calculer automatiquement le prix de vente » coché. « Essayer le barème » montre le résultat avant d’enregistrer."
+  ],
+  "pas": [],
+  "mots": [
+   "marge",
+   "coefficient",
+   "calcul du tarif",
+   "prix public",
+   "PV",
+   "automatique"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#commerce",
+   "texte": "Les prix dans un commerce"
+  },
+  "regles": [
+   "PTV22",
+   "PTV25",
+   "PTV27",
+   "PTV30",
+   "PTV38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "changer-prix",
+  "r": [
+   "Oui. Ouvrez la fiche du produit, choisissez « Modifier », saisissez le prix, puis « Sauvegarder les modifications ». Sous votre prix d’achat, PILIQI vous avertit : la revente à perte est interdite, sauf exceptions.",
+   "Après un nouvel achat, rien ne change tout seul : « Prix à revoir » s’affiche si le barème donne un autre prix."
+  ],
+  "pas": [],
+  "mots": [
+   "tarif",
+   "augmenter",
+   "modifier le montant",
+   "étiquette",
+   "promotion"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#commerce",
+   "texte": "Les prix dans un commerce"
+  },
+  "regles": [
+   "CAT54",
+   "CAT70",
+   "PTV22",
+   "PTV29",
+   "PTV35"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "mots-cles",
+  "r": [
+   "Ils réservent un bénéfice à certains produits. Dans « Prix de vente », écrivez « coque » à droite d’une ligne : elle vaut alors pour les seuls produits dont le nom contient ce mot, sous le prix d’achat de cette ligne, et passe avant les lignes sans mot.",
+   "Les majuscules, les accents et un « s » ou un « x » final ne comptent pas."
+  ],
+  "pas": [],
+  "mots": [
+   "palier",
+   "catégorie de marge",
+   "accessoires",
+   "coefficient différent",
+   "tarif par famille"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#commerce",
+   "texte": "Les prix dans un commerce"
+  },
+  "regles": [
+   "PTV38"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "compter-stock",
+  "r": [
+   "Avec une fiche de comptage, pour tout le stock ou une partie, hors objets d’occasion. À la validation, PILIQI ajuste le stock. Un gros écart demande une note.",
+   "Le stock que vous avez au départ se saisit dans « Inventaire d’ouverture »."
+  ],
+  "pas": [
+   "Ouvrez « Produits », puis « Nouveau comptage ».",
+   "Saisissez les quantités comptées.",
+   "Choisissez « Valider le comptage »."
+  ],
+  "mots": [
+   "inventaire",
+   "recensement",
+   "différence",
+   "fin d’année",
+   "douchette"
+  ],
+  "lien": {
+   "href": "SP2-ce-que-fait-piliqi.html#stock",
+   "texte": "Le stock dans PILIQI"
+  },
+  "regles": [
+   "ACS72",
+   "ACS75",
+   "ACS76",
+   "ACS77",
+   "ACS22",
+   "ACS37"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "stock-vide",
+  "r": [
+   "Oui, si votre compte a l’autorisation de vendre sans stock : PILIQI vous avertit avant de valider, et la quantité reste négative jusqu’à un achat ou un comptage. Sans elle, la vente est refusée.",
+   "Un objet d’occasion ne se vend jamais sans stock. Les articles que vous fabriquez se vendent sans contrôle de stock."
+  ],
+  "pas": [],
+  "mots": [
+   "rupture",
+   "quantité à zéro",
+   "stock négatif",
+   "épuisé",
+   "vente bloquée"
+  ],
+  "lien": null,
+  "regles": [
+   "ACS67",
+   "ACS69",
+   "ACS70"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "article-casse",
+  "r": [
+   "Faites une fiche de casse. PILIQI sort le produit du stock et calcule la TVA à reverser quand il y en a."
+  ],
+  "pas": [
+   "Ouvrez « Produits », puis « Nouvelle fiche de casse ».",
+   "Ajoutez le produit et la quantité.",
+   "Choisissez « Destruction », « Perte » ou « Vol », et donnez les précisions demandées.",
+   "Joignez la pièce utile : constat, photo ou récépissé de plainte.",
+   "Choisissez « Valider la fiche »."
+  ],
+  "mots": [
+   "périmé",
+   "démarque",
+   "abîmé",
+   "cambriolage",
+   "jeter"
+  ],
+  "lien": {
+   "href": "SP2-ce-que-fait-piliqi.html#stock",
+   "texte": "Le stock dans PILIQI"
+  },
+  "regles": [
+   "ACS72",
+   "ACS75",
+   "ACS78",
+   "ACS79"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "ajouter-service",
+  "r": [
+   "Un service se crée dans « Services » et n’a pas de stock. Son prix de référence est celui que la vente reprend."
+  ],
+  "pas": [
+   "Ouvrez « Services », puis « Nouveau service ».",
+   "Saisissez son nom, son prix et sa TVA.",
+   "Choisissez « Créer »."
+  ],
+  "mots": [
+   "main d’œuvre",
+   "forfait",
+   "réparation",
+   "tarif horaire",
+   "acte"
+  ],
+  "lien": null,
+  "regles": [
+   "CAT35",
+   "CAT55",
+   "CAT59",
+   "PTV73",
+   "PTV40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "grouper-modeles",
+  "r": [
+   "Un modèle réunit les fiches qui ne diffèrent que par la taille et la couleur. Chacune garde son prix et son stock."
+  ],
+  "pas": [
+   "Ouvrez « Produits », puis « Grouper par modèle ».",
+   "Choisissez « Nouveau modèle », puis « Créer le modèle ».",
+   "Rattachez chaque produit avec « Rattacher à un modèle »."
+  ],
+  "mots": [
+   "déclinaisons",
+   "variantes",
+   "pointure",
+   "famille",
+   "coloris"
+  ],
+  "lien": null,
+  "regles": [
+   "CAT51",
+   "CAT52"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "retirer-produit",
+  "r": [
+   "Archivez sa fiche : elle n’est plus proposée, reste lisible sur les anciens documents et peut se restaurer. Elle ne se supprime pas.",
+   "Pour un service, décochez « Proposé à la caisse ». Un objet d’occasion vendu quitte de lui-même les produits à vendre."
+  ],
+  "pas": [
+   "Ouvrez « Produits » et la fiche à retirer.",
+   "Choisissez « Archiver »."
+  ],
+  "mots": [
+   "supprimer un article",
+   "effacer",
+   "désactiver",
+   "fin de série",
+   "masquer"
+  ],
+  "lien": null,
+  "regles": [
+   "CAT31",
+   "CAT35",
+   "CAT36",
+   "CAT42"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "acheter-particulier",
+  "r": [
+   "Inscrivez-le au livre de police le jour même, avec la pièce d’identité du vendeur. Avant le premier, ouvrez ce livre avec le récépissé de la préfecture.",
+   "Si le prix dépasse 1 000 €, ou pour un métal acheté pour sa matière, rien ne se paie en espèces. Saisissez ensuite le prix de vente."
+  ],
+  "pas": [
+   "Dans un établissement « Objets d’occasion », ouvrez « Livre de police », puis « Nouveau rachat ».",
+   "Saisissez le vendeur, sa pièce, l’objet, le prix et le paiement, puis « Inscrire le rachat ».",
+   "Imprimez le bon, faites-le signer et joignez-le."
+  ],
+  "mots": [
+   "brocante",
+   "reprise",
+   "rachat cash",
+   "IMEI",
+   "téléphone d’occasion"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#occasion",
+   "texte": "L’occasion dans PILIQI"
+  },
+  "regles": [
+   "LDP29",
+   "LDP40",
+   "LDP50",
+   "LDP51",
+   "LDP72",
+   "LDP74",
+   "LDP14",
+   "LDP16",
+   "LDP17"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "depot-vente",
+  "r": [
+   "Inscrivez-le au livre de police, ouvert avec le récépissé de la préfecture. L’objet reste au déposant jusqu’à sa vente, faite à votre nom.",
+   "La TVA éventuelle porte sur la marge : prix de vente moins somme due au déposant."
+  ],
+  "pas": [
+   "Dans un établissement « Objets d’occasion », ouvrez « Livre de police », puis « Nouveau rachat », nature « Dépôt ».",
+   "Saisissez le déposant, sa pièce, la valeur estimée et les conditions, puis « Inscrire le rachat ».",
+   "Imprimez, faites signer et joignez le contrat.",
+   "Après la vente, choisissez « Régler le déposant »."
+  ],
+  "mots": [
+   "consignation",
+   "vendre pour un tiers",
+   "commission",
+   "mandat de vente",
+   "déposer un article"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#occasion",
+   "texte": "L’occasion dans PILIQI"
+  },
+  "regles": [
+   "LDP30",
+   "LDP79",
+   "LDP80",
+   "LDP82",
+   "LDP86",
+   "TVM19",
+   "TVM35",
+   "LDP14",
+   "LDP16",
+   "LDP17"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "tva-occasion",
+  "r": [
+   "Pour un objet acheté à un particulier, la TVA porte sur la marge : prix de vente moins prix d’achat. Acheté 120 € et revendu 180 € à 20 %, le taux du neuf : marge 60 €, dont 10 € de TVA. Sans marge, pas de TVA.",
+   "PILIQI fait le calcul, et vos documents ne la montrent pas au client. Se taxent sur le prix total : l’objet d’un lot acheté avec TVA, l’objet rénové ou transformé, celui acheté pour sa matière. En franchise en base, aucune TVA."
+  ],
+  "pas": [],
+  "mots": [
+   "seconde main",
+   "reconditionné",
+   "brocante",
+   "revente",
+   "TVA sur marge"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#occasion",
+   "texte": "L’occasion dans PILIQI"
+  },
+  "regles": [
+   "TVM19",
+   "TVM20",
+   "TVM21",
+   "TVM23",
+   "TVM26",
+   "TVM28",
+   "TVM34",
+   "LDP67",
+   "PTV138",
+   "TVM31",
+   "LDP42",
+   "LDP75"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "sur-place-emporter",
+  "r": [
+   "Dans un établissement « Restauration », choisissez « Sur place » ou « À emporter » : PILIQI applique le taux de la fiche. En métropole, hors Corse, sur place : 10 %, et 20 % pour l’alcool.",
+   "À emporter : 10 % à consommer tout de suite, 5,5 % pour un aliment qui se conserve, 20 % pour l’alcool et quelques produits, comme les confiseries. La Corse et l’outre-mer ont leurs taux."
+  ],
+  "pas": [],
+  "mots": [
+   "restaurant",
+   "boulangerie",
+   "snack",
+   "boisson",
+   "livraison de repas"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#restauration",
+   "texte": "La restauration dans PILIQI"
+  },
+  "regles": [
+   "PTV50",
+   "PTV51",
+   "PTV52",
+   "PTV53",
+   "PTV56"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "taxe-de-sejour",
+  "r": [
+   "Dans un établissement « Hébergement », PILIQI calcule la taxe au réel, par personne et par nuit, et l’ajoute au ticket ou à la facture, sans TVA. Certaines collectivités d’outre-mer ont leurs règles."
+  ],
+  "pas": [
+   "Ouvrez « Taxe de séjour », puis « Ajouter un hébergement ».",
+   "Saisissez les tarifs votés, ou choisissez « Proposer les tarifs du catalogue ».",
+   "À la caisse, saisissez les nuitées, puis « Valider le séjour ».",
+   "En fin de période, choisissez « Établir l’état ».",
+   "Après le versement, choisissez « Noter le reversement »."
+  ],
+  "mots": [
+   "hôtel",
+   "gîte",
+   "meublé",
+   "chambre d’hôtes",
+   "commune"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#hebergement",
+   "texte": "L’hébergement dans PILIQI"
+  },
+  "regles": [
+   "HCL24",
+   "HCL25",
+   "HCL26",
+   "HCL31",
+   "HCL34",
+   "HCL38",
+   "HCL45",
+   "HCL47",
+   "TER19",
+   "TER38",
+   "ACT31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "chantier-situations",
+  "r": [
+   "Dans un établissement « Chantiers », avec des situations : des factures qui suivent l’avancement, acomptes déduits. La dernière se fait avec « Facture de solde ». Une retenue de garantie, s’il y en a une, fait 5 % au plus et se paie un an après la réception."
+  ],
+  "pas": [
+   "Dans « Chantiers », choisissez « Ouvrir un chantier » à partir du devis accepté.",
+   "Choisissez « Nouvelle situation ».",
+   "Saisissez l’avancement de chaque ligne depuis le début.",
+   "Choisissez « Émettre la situation »."
+  ],
+  "mots": [
+   "travaux",
+   "BTP",
+   "paiement échelonné",
+   "pourcentage",
+   "artisan"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#batiment",
+   "texte": "Le bâtiment dans PILIQI"
+  },
+  "regles": [
+   "HCL66",
+   "HCL67",
+   "HCL69",
+   "HCL72",
+   "HCL75",
+   "HCL76",
+   "HCL77",
+   "ACT32"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "contrat-location",
+  "r": [
+   "Dans un établissement « Location », le contrat réunit le bien, la durée, le prix, les loyers, le dépôt et la restitution. À chaque échéance, PILIQI prépare la facture du loyer en brouillon ; vous l’émettez.",
+   "Avec la fonction « Devis en ligne », votre client peut l’accepter par un lien."
+  ],
+  "pas": [
+   "Ouvrez « Contrats de location », puis « Nouveau contrat ».",
+   "Remplissez-le, puis « Enregistrer le brouillon ».",
+   "Imprimez-le, faites-le signer, puis « Noter la signature sur papier »."
+  ],
+  "mots": [
+   "bail",
+   "louer du matériel",
+   "caution",
+   "loueur",
+   "véhicule"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#location",
+   "texte": "La location dans PILIQI"
+  },
+  "regles": [
+   "HCL113",
+   "HCL114",
+   "HCL115",
+   "AFO21",
+   "ACT33"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "outre-mer",
+  "r": [
+   "Cela dépend de la commune de votre établissement. Guadeloupe, Martinique et La Réunion : TVA, à 8,5 % par défaut. Guyane et Mayotte : pas de TVA.",
+   "Saint-Martin : pas de TVA, mais la TGCA, une taxe locale sur les ventes, à 4 % par défaut. Saint-Barthélemy et Saint-Pierre-et-Miquelon : aucune taxe sur les ventes."
+  ],
+  "pas": [],
+  "mots": [
+   "DOM",
+   "Antilles",
+   "octroi de mer",
+   "Cayenne",
+   "collectivité"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#outre-mer",
+   "texte": "La Corse et l’outre-mer"
+  },
+  "regles": [
+   "TER16",
+   "TER17",
+   "TER19",
+   "TER20",
+   "TER21",
+   "TER37",
+   "PTV40"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "client-etranger",
+  "r": [
+   "Un bien expédié hors de l’Union se vend sans TVA française, avec sa preuve de sortie. Depuis la métropole, un bien expédié à un professionnel de l’Union aussi, si son numéro de TVA est valide ce jour-là sur VIES, le service européen.",
+   "À un particulier de l’Union, sans guichet unique (OSS), la TVA française s’applique ; PILIQI refuse ces ventes à distance au-delà de 10 000 € HT par an."
+  ],
+  "pas": [
+   "Sur la facture, choisissez la nature de la vente.",
+   "Ajoutez vos preuves avec « Noter une preuve »."
+  ],
+  "mots": [
+   "export",
+   "étranger",
+   "intracommunautaire",
+   "Belgique",
+   "Suisse",
+   "livraison internationale"
+  ],
+  "lien": {
+   "href": "SP5-pour-votre-activite.html#commerce",
+   "texte": "Vendre hors de France"
+  },
+  "regles": [
+   "TER48",
+   "TER49",
+   "TER51",
+   "TER70",
+   "TER73",
+   "TER85",
+   "TER91",
+   "TER67"
+  ],
+  "doute": ""
+ }
+]

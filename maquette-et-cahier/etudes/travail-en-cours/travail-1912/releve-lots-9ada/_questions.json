@@ -1,0 +1,1230 @@
+[
+ {
+  "fichier": ".claude/feuille-de-route.md",
+  "ligne": 27,
+  "marque": "Attend l'accord écrit",
+  "numeros": [
+   "Q24.4",
+   "Q24.5",
+   "S096",
+   "S253"
+  ],
+  "extrait": ". Attend l'accord écrit de l'éditeur sur son prestataire d'encaissement (Q24.4) et sur la plateforme agréée de ses factures (Q24.5), ouvertes (`abonnements.md`) : ses écrans se dessinent dans la maquette, son code ne s'é"
+ },
+ {
+  "fichier": ".claude/feuille-de-route.md",
+  "ligne": 28,
+  "marque": "Attend la réponse écrite",
+  "numeros": [
+   "Q25.7",
+   "Q25.10"
+  ],
+  "extrait": ". Attend la réponse écrite de l'éditeur sur les outils extérieurs d'administration, de surveillance, de journaux ou de statistiques (Q25.7, ouverte, `outillage.md`) et sur l'annulation d'une cession (Q25.10, ouverte, `ad"
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 19,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S138"
+  ],
+  "extrait": "; comptes en plus de celui du propriétaire, tiré de la décision de l'éditeur du 19/12/2026 (« le propriétaire ne compte pas ») : décision de Claude, option recommandée, 19/12/2026, S138, question posée à l'éditeur"
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 20,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S141",
+   "S067"
+  ],
+  "extrait": "(décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026 ; relances : décision de Claude, option recommandée, 19/12/2026, QM157 ; réglages fiscaux : décision de Claude, option recommandée, 19/12/2026, "
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 23,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067",
+   "S067"
+  ],
+  "extrait": "(décision de l'éditeur du 18/12/2026 ; comptable : décision de Claude, option recommandée, 19/12/2026, QM156 ; livres du régime micro : décision de l'éditeur du 19/12/2026, S067 ; après le régime micro : décision de Clau"
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 33,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S097",
+   "S097",
+   "S108"
+  ],
+  "extrait": "(décision de l'éditeur du 16/12/2026 et décision de l'éditeur du 17/12/2026 ; 20 factures comprises, factures ajoutées au forfait à 0,20 € HT chacune et, au-delà des factures du forfait, 0,30 € HT : décision de l'éditeur"
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 34,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S097",
+   "S133"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, QM173 ; décision de Claude, option recommandée, 19/12/2026, S097, question posée à l'éditeur ; isolation de la formule propre : décision de Claude, option recommandée,"
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 38,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S138",
+   "S138"
+  ],
+  "extrait": "(établissement fermé ou cédé : décision de l'éditeur du 19/12/2026, S138 ; compte suspendu, compte de plusieurs établissements, membre du cabinet et alerte : décision de Claude, option recommandée, 19/12/2026, S138, ques"
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 48,
+  "marque": "question ouverte",
+  "numeros": [],
+  "extrait": "; question ouverte (piste de l'éditeur du 19/12/2026) : à l'année, compter les factures sur l'année payée, douze fois le nombre choisi du mois (240 sans l'option), chaque facture comptée s'en déduisant quel que soit son "
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 48,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S097"
+  ],
+  "extrait": "(question posée à l'éditeur, 19/12/2026, S097)"
+ },
+ {
+  "fichier": "abonnements-formules.md",
+  "ligne": 52,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S103"
+  ],
+  "extrait": "(décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, QM170 ; décision de Claude, option recommandée, 19/12/2026, S103, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "abonnements.md",
+  "ligne": 15,
+  "marque": "attend l'accord écrit",
+  "numeros": [
+   "Q24.4",
+   "Q24.5",
+   "Q24.2",
+   "Q24.3",
+   "Q24.6",
+   "Q24.13"
+  ],
+  "extrait": ". Le code de l'abonnement attend l'accord écrit de l'éditeur sur le prestataire d'encaissement (Q24.4) et sur la plateforme agréée de ses factures (Q24.5), toutes deux ouvertes (voir « Outillage ») : d'ici là, ses écrans"
+ },
+ {
+  "fichier": "abonnements.md",
+  "ligne": 15,
+  "marque": "toutes deux ouvertes",
+  "numeros": [
+   "Q24.4",
+   "Q24.5",
+   "Q24.2",
+   "Q24.3",
+   "Q24.6",
+   "Q24.13"
+  ],
+  "extrait": ". Le code de l'abonnement attend l'accord écrit de l'éditeur sur le prestataire d'encaissement (Q24.4) et sur la plateforme agréée de ses factures (Q24.5), toutes deux ouvertes (voir « Outillage ») : d'ici là, ses écrans"
+ },
+ {
+  "fichier": "abonnements.md",
+  "ligne": 28,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S096",
+   "S136",
+   "S103"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S096, S136, question posée à l'éditeur ; suspension : décision de l'éditeur du 19/12/2026, S103)"
+ },
+ {
+  "fichier": "abonnements.md",
+  "ligne": 31,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S103",
+   "S136"
+  ],
+  "extrait": "(décision de Claude du 13/12/2026 ; remboursement à l'année d'une suspension sans faute : décision de l'éditeur du 17/12/2026 ; décision de Claude, option recommandée, 19/12/2026, S103, S136, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "abonnements.md",
+  "ligne": 53,
+  "marque": "(Q24.5, ouverte)",
+  "numeros": [
+   "Q24.5"
+  ],
+  "extrait": "- Transmission : chaque facture et chaque avoir de PILIQI se déposent sur la plateforme agréée de l'éditeur (Q24.5, ouverte), par un compte à son nom, distinct de ceux des sociétés, le jour de leur émission, à l'adresse "
+ },
+ {
+  "fichier": "abonnements.md",
+  "ligne": 58,
+  "marque": "(Q24.4, ouverte)",
+  "numeros": [
+   "Q24.4"
+  ],
+  "extrait": "- L'éditeur encaisse ses propres factures, comme créancier, chez son prestataire d'encaissement (Q24.4, ouverte), établissement de paiement agréé : prélèvement SEPA de base sur un mandat que la société signe sur la page "
+ },
+ {
+  "fichier": "abonnements.md",
+  "ligne": 91,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S135",
+   "S136"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S135, S136, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "administration-de-l-editeur.md",
+  "ligne": 14,
+  "marque": "attend l'accord écrit",
+  "numeros": [
+   "Q25.7"
+  ],
+  "extrait": ". Le code de l'espace de l'éditeur attend l'accord écrit de l'éditeur sur les outils extérieurs d'administration, de surveillance, de journaux ou de statistiques (Q25.7, ouverte"
+ },
+ {
+  "fichier": "administration-de-l-editeur.md",
+  "ligne": 14,
+  "marque": "(Q25.10, ouverte)",
+  "numeros": [
+   "Q25.10"
+  ],
+  "extrait": "; voir « Outillage »), et l'annulation d'une cession attend sa réponse (Q25.10, ouverte) : d'ici là, leurs écrans se dessinent seulement dans la maquette, celui de l'annulation d'une cession marqué « Question ouverte »"
+ },
+ {
+  "fichier": "administration-de-l-editeur.md",
+  "ligne": 14,
+  "marque": "Question ouverte",
+  "numeros": [
+   "Q25.10"
+  ],
+  "extrait": "; voir « Outillage »), et l'annulation d'une cession attend sa réponse (Q25.10, ouverte) : d'ici là, leurs écrans se dessinent seulement dans la maquette, celui de l'annulation d'une cession marqué « Question ouverte »"
+ },
+ {
+  "fichier": "administration-de-l-editeur.md",
+  "ligne": 30,
+  "marque": "(Q25.10, ouverte)",
+  "numeros": [
+   "Q25.10",
+   "S133",
+   "S134"
+  ],
+  "extrait": "- Gestes à deux personnes (décision de Claude du 13/12/2026) : révocation d'une société, correction d'un SIREN, libération d'un SIRET, annulation d'une cession si l'éditeur la garde (Q25.10, ouverte), retrait d'un ticket"
+ },
+ {
+  "fichier": "administration-de-l-editeur.md",
+  "ligne": 58,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S103"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S103, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "administration-de-l-editeur.md",
+  "ligne": 73,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257",
+   "S257-Q5"
+  ],
+  "extrait": "(compte de plateforme : décision de l'éditeur du 19/12/2026, S257 ; détail : décision de Claude, option recommandée, 19/12/2026, S257-Q5, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "administration-de-l-editeur.md",
+  "ligne": 98,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "api-et-webhooks.md",
+  "ligne": 16,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q1"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q1, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "cabinets.md",
+  "ligne": 35,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S205",
+   "S205"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S205 ; états d'un cabinet actif : S205, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 44,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(voir « Paiements et avoirs, demandes répétées », « Paiement en ligne » ; décision de Claude ; compte débranché : décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 46,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S057",
+   "S045",
+   "S057"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S057 ; espèces et caisses : S045, S057, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "caisse-et-clotures.md",
+  "ligne": 91,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(micro : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "charges-et-tva.md",
+  "ligne": 17,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S064",
+   "S064",
+   "S205"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S064 ; cabinet actif : S064, S205, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "charges-et-tva.md",
+  "ligne": 38,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S093",
+   "S093"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S093 ; « Tenue dans PILIQI » seulement : S093, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "charges-et-tva.md",
+  "ligne": 82,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S016",
+   "S018"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S016, S018, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "charges-et-tva.md",
+  "ligne": 84,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S016",
+   "S018"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S016, S018, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "charges-et-tva.md",
+  "ligne": 131,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S047",
+   "S064",
+   "S205"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S047, S064 ; cabinet actif : S205, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite-cloture-banque-et-tresorerie.md",
+  "ligne": 14,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite-cloture-banque-et-tresorerie.md",
+  "ligne": 24,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite-cloture-banque-et-tresorerie.md",
+  "ligne": 28,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite-cloture-banque-et-tresorerie.md",
+  "ligne": 33,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S068",
+   "S068"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S068 ; « Tenue dans PILIQI » seulement : S068, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 18,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S065"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S065, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 38,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(régime micro : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 52,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S042",
+   "S054",
+   "S054",
+   "S065"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S042 ; S054, question posée à l'éditeur ; Tenue hors de PILIQI : S054, S065, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 52,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S042",
+   "S054",
+   "S054",
+   "S065"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S042 ; S054, question posée à l'éditeur ; Tenue hors de PILIQI : S054, S065, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 80,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 81,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 84,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 87,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 92,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 93,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 94,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 98,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptabilite.md",
+  "ligne": 99,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "comptes-et-equipe.md",
+  "ligne": 99,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "connexion-et-securite.md",
+  "ligne": 31,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "connexion-et-securite.md",
+  "ligne": 43,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "connexion-et-securite.md",
+  "ligne": 51,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "conservation-et-effacements.md",
+  "ligne": 47,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S251",
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S251, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "demandes-repetees.md",
+  "ligne": 31,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "developpement.md",
+  "ligne": 57,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S251",
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S251, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "documents-de-vente.md",
+  "ligne": 121,
+  "marque": "question posée à l'éditeur",
+  "numeros": [],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, H2, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "donnees-personnelles.md",
+  "ligne": 39,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "donnees-personnelles.md",
+  "ligne": 42,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S251",
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S251, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "ecrans.md",
+  "ligne": 56,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S243",
+   "S257",
+   "S257-Q1"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S243, S257, S257-Q1, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "emails-audit-fichiers.md",
+  "ligne": 34,
+  "marque": "leur service soumis",
+  "numeros": [],
+  "extrait": "- L'adresse de collecte d'un dossier et la réception des e-mails viennent dans un lot à part, leur service soumis à l'éditeur (`outillage.md`)."
+ },
+ {
+  "fichier": "emails-audit-fichiers.md",
+  "ligne": 46,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "emails-audit-fichiers.md",
+  "ligne": 64,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(trimestre, ventes et services, identité du client : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "inscription-et-verification.md",
+  "ligne": 34,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S152",
+   "S152"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S152 ; un seul nouveau dépôt : décision de Claude, option recommandée, 19/12/2026, S152, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 12,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 16,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 19,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q2"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q2, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 20,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q1"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q1, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 21,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q6"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q6, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 23,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q4"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q4, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 24,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257",
+   "S257-Q1"
+  ],
+  "extrait": "(Stripe Connect : décision de l'éditeur du 19/12/2026, S257 ; détail : décision de Claude, option recommandée, 19/12/2026, S257-Q1, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 24,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 25,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q1",
+   "S257-Q4"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q1, S257-Q4, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 26,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 27,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 28,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q3"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q3, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 30,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 31,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 31,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 40,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 42,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q3",
+   "S257-Q4"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q3, S257-Q4, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 46,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 47,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 53,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 62,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q4"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q4, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 64,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q3"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q3, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 65,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "integrations-et-paiement-en-ligne.md",
+  "ligne": 69,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q4"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q4, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-cabinets.md",
+  "ligne": 28,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S190",
+   "S192",
+   "S198"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S190 ; dépôt qui répond à une demande : S192, S198, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-cabinets.md",
+  "ligne": 44,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S205"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S205, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-cabinets.md",
+  "ligne": 47,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S202",
+   "S095"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S202, S095, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-cabinets.md",
+  "ligne": 51,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S064",
+   "S205"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S064, S205, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-espace-de-la-societe.md",
+  "ligne": 26,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-espace-de-la-societe.md",
+  "ligne": 32,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-et-lectures.md",
+  "ligne": 46,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S198",
+   "S192",
+   "S198"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S198 ; dépôt qui répond à une demande : S192, S198, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-et-lectures.md",
+  "ligne": 78,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-et-lectures.md",
+  "ligne": 91,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q4"
+  ],
+  "extrait": "(identifiant d'un compte Stripe : décision de Claude, option recommandée, 19/12/2026, S257-Q4, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "isolation-et-lectures.md",
+  "ligne": 96,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q4"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257-Q4, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "lois-a-relire.md",
+  "ligne": 176,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q2"
+  ],
+  "extrait": "(S257-Q2, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "outillage.md",
+  "ligne": 28,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257-Q1"
+  ],
+  "extrait": "(PILIQI n'offre aucun OAuth ; il n'est que client de celui de Stripe pour connecter le compte d'une société : décision de Claude, option recommandée, 19/12/2026, S257-Q1, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "outillage.md",
+  "ligne": 28,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257",
+   "S257-Q1"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, S257-Q1, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "outillage.md",
+  "ligne": 69,
+  "marque": "Question ouverte",
+  "numeros": [],
+  "extrait": ". Question ouverte : passer les paquets à leur dernière version, version majeure comprise (Filament 5, Livewire 4, Pest 5 avec PHPUnit 13), au premier lot du code (L01), puis chaque version corrective d'une faille publié"
+ },
+ {
+  "fichier": "outillage.md",
+  "ligne": 69,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S256"
+  ],
+  "extrait": "(question posée à l'éditeur, 19/12/2026, S256)"
+ },
+ {
+  "fichier": "outillage.md",
+  "ligne": 80,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S264"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S264, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "paiements-et-avoirs.md",
+  "ligne": 35,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(compte débranché : décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "paiements-et-avoirs.md",
+  "ligne": 55,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "prix-et-tva.md",
+  "ligne": 55,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S016"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S016, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "prix-et-tva.md",
+  "ligne": 66,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S018",
+   "S018"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S018 ; d'office : S018, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "prix-et-tva.md",
+  "ligne": 132,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S016",
+   "S018",
+   "S016"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S016, S018, question posée à l'éditeur ; franchise en base : S016, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "prix-et-tva.md",
+  "ligne": 132,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S016",
+   "S018",
+   "S016"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S016, S018, question posée à l'éditeur ; franchise en base : S016, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "prix-et-tva.md",
+  "ligne": 134,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S016",
+   "S018"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S016, S018, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "societe-et-etablissements.md",
+  "ligne": 76,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "tableau-de-bord.md",
+  "ligne": 58,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "tableau-de-bord.md",
+  "ligne": 89,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S260",
+   "S260"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S260 ; fichier fait par le serveur : décision de Claude, option recommandée, 19/12/2026, S260, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "tva-exigible-et-regimes.md",
+  "ligne": 74,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S067"
+  ],
+  "extrait": "(régime d'imposition des bénéfices : décision de Claude, option recommandée, 19/12/2026, S067, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 18,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S191",
+   "S109"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S191 ; `lignes_a_lettrer` : question posée à l'éditeur, B-Q2 ; compte des factures : décision de Claude, option recommandée, 19/12/2026, S109, question posée à l'édite"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 18,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S191",
+   "S109"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S191 ; `lignes_a_lettrer` : question posée à l'éditeur, B-Q2 ; compte des factures : décision de Claude, option recommandée, 19/12/2026, S109, question posée à l'édite"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 44,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S192",
+   "S198"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S192, S198, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 46,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S192",
+   "S198"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S192, S198, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 72,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S191"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S191, question posée à l'éditeur, B-Q2)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 83,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S252",
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S252 ; S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 84,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S252",
+   "S257-Q3",
+   "S257-Q4"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S252 ; S257-Q3, S257-Q4, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 84,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 87,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 88,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S252",
+   "S257"
+  ],
+  "extrait": "(décision de Claude, option recommandée, 19/12/2026, S252 ; S257, question posée à l'éditeur)"
+ },
+ {
+  "fichier": "vitesse-et-tables-de-totaux.md",
+  "ligne": 89,
+  "marque": "question posée à l'éditeur",
+  "numeros": [
+   "S109"
+  ],
+  "extrait": "(ci-dessus, « Chaque table de totaux est une table » ; décision de Claude, option recommandée, 19/12/2026, S109, question posée à l'éditeur)"
+ }
+]

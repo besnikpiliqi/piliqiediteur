@@ -1,0 +1,2 @@
+# code	effet	declencheurs
+W30	« Paiement par lien » sort des fonctions payantes et entre dans le forfait, à 0,20 € HT par paiement Stripe pour tous, commissions montrées dans l'espace de l'éditeur ; abonnements-formules.md:19, abonnements-formules.md:26 et activites-et-limites.md:42 en font encore une fonction	Paiement par lien|lien Stripe|par un lien Stripe

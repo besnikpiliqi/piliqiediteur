@@ -1,0 +1,135 @@
+{
+ "partie": "editeur/abonnements",
+ "ecrans": [
+  {
+   "code": "N25.16",
+   "galerie": "N25.16",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-25/N25.16-avoir-de-piliqi.html",
+     "titre": "Émettre un avoir de PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-facture-de-piliqi.html",
+     "titre": "Facture de PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-virement-recu.html",
+     "titre": "Noter un virement reçu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-25/N25.16-vue-du-mois.html",
+     "titre": "Abonnements et factures",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Émettre un avoir de PILIQI",
+     "Avant",
+     "Après",
+     "Ce que verra la société",
+     "Facture de PILIQI",
+     "Facture K7Q2XD9M4PTH8WRC-000010",
+     "Noter un virement reçu",
+     "Abonnements et factures",
+     "Factures et avoirs de PILIQI"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Facture",
+       "Société",
+       "Émise le",
+       "État",
+       "Total",
+       ""
+      ],
+      "exemple": [
+       "K7Q2XD9M4PTH8WRC-000012",
+       "SAS Mobile Express",
+       "01/12/2027",
+       "Prélèvement prévu",
+       "308,12 € TTC",
+       "Ouvrir"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Code de votre application d’authentification",
+      "type": "text",
+      "nom": "confirmation"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Émettre un avoir de PILIQIFactureK7Q2XD9M4PTH8WRC-000010Lignes à corrigerAbonnement d’octobre 2027 · un établissement en plus compté deux fo",
+     "Facture K7Q2XD9M4PTH8WRC-000010SociétéSAS Mobile ExpressÉmise le01/11/2027Échéance15/11/2027Total294,00 € TTCCorrigée parAvoir 000011 du 22/",
+     "Noter un virement reçuFactureK7Q2XD9M4PTH8WRC-000010Date de réception03/12/2027Montant reçu270,00 €RéférenceVIR 2027-12-03-8841Recevoir ce q",
+     "Factures et avoirs de PILIQIMoisOctobre 2027Novembre 2027Décembre 2027ÉtatToutesEn retardRejetéesSuspension pour impayéFactureSociétéÉmise l"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Noter le virement",
+     "sorte": "affiche",
+     "cible": "N25.16 · Facture de PILIQI",
+     "partie_cible": "editeur/abonnements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.16-virement-recu.html"
+    },
+    {
+     "libelle": "Noter un virement reçu",
+     "sorte": "affiche",
+     "cible": "N25.16 · Noter un virement reçu",
+     "partie_cible": "editeur/abonnements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.16-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N25.16 · Facture de PILIQI",
+     "partie_cible": "editeur/abonnements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.16-vue-du-mois.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-25/N25.16-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Émettre un avoir de PILIQI",
+     "sorte": "affiche",
+     "cible": "N25.16 · Émettre un avoir de PILIQI",
+     "partie_cible": "editeur/abonnements",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-25/N25.16-facture-de-piliqi.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : formulaire",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-25/N25.16-avoir-de-piliqi.html"
+    }
+   ]
+  }
+ ]
+}

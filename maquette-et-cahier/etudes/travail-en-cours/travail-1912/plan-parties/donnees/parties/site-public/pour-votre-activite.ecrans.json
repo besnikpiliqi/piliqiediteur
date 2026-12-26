@@ -1,0 +1,65 @@
+{
+ "partie": "site-public/pour-votre-activite",
+ "ecrans": [
+  {
+   "code": "SP5",
+   "galerie": "Pour votre activité",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP5-pour-votre-activite.html",
+     "titre": "Pour votre activité"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "PILIQI connaît votre métier",
+     "Commerce : chaque article a son bon prix",
+     "Un mot choisit le bénéfice",
+     "Vos paliers, vos montants",
+     "Un prix rond, ou pas",
+     "Vos prix restent les vôtres",
+     "Vous vendez hors de France",
+     "À un professionnel de l’Union",
+     "À un particulier de l’Union",
+     "À un voyageur, en détaxe",
+     "Bâtiment : du devis au chantier, situation par situation",
+     "Travaux dans un logement",
+     "Sous-traitance et assurance",
+     "Restauration : sur place ou à emporter, le bon taux",
+     "Toutes vos tables ouvertes",
+     "Un menu, deux taux de TVA",
+     "Les titres-restaurant",
+     "Une réservation non honorée",
+     "Hébergement : chaque séjour, sa taxe de séjour",
+     "Une réservation payée d’avance",
+     "Un client qui ne vient pas",
+     "Location : le dépôt de garantie, jusqu’au dernier euro",
+     "Occasion : un livre de police toujours à jour",
+     "Les garde-fous de la loi",
+     "Le dépôt-vente aussi",
+     "Une reprise règle la vente",
+     "Ce que lit votre comptable",
+     "Professions libérales, services : chaque statut, sa règle",
+     "Franchise en base",
+     "Micro-entrepreneur",
+     "Enseignement, logements loués",
+     "Agriculture",
+     "Associations",
+     "Corse et outre-mer : vos taux et votre heure",
+     "Corse, Guadeloupe, Martinique, La Réunion",
+     "Guyane et Mayotte",
+     "Saint-Martin, Saint-Barthélemy, Saint-Pierre-et-Miquelon",
+     "Découvrez PILIQI pour votre métier"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Franchise en basePILIQI suit vos plafonds sur vos ventes, réduits la première année : pour un début le 1er juillet 2027, 93 500 € deviennent"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

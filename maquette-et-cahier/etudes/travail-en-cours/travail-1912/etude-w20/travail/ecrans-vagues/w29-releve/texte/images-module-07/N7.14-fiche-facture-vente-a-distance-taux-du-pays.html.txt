@@ -1,0 +1,109 @@
+Facture · vente à distance au taux de la Belgique
+Annotation de maquette · ne se code pas
+Nouvel écran · N7.14 · fiche d'une facture de vente à distance dans l'Union, au taux de la Belgique : chaque ligne garde le pays et le taux choisis, jamais recalculés ; « TVA par taux » sépare le taux de chaque pays (guichet-unique-oss.md l. 35 et l. 39).
+Ajout · la facture suit les règles françaises, sans mention propre au guichet : la section « Mentions » de l'export part ; le pays s'imprime avec l'adresse du client (guichet-unique-oss.md l. 46).
+Ajout · la ligne entre dans la déclaration du trimestre où sa TVA devient exigible, à la livraison du bien ou à l'acompte reçu avant ; un avoir garde le pays et le taux de la ligne qu'il corrige (guichet-unique-oss.md l. 49 et l. 53).
+Données fixes · FAC-MTR-2027-000402 du 01/12/2027 à 15:12, l'une des factures 000400 à 000407 que la série ne montrait pas (donnees-fixes-des-images.md l. 124), payée ; J. Peeters, particulier de Liège (Belgique), inventé ; Écouteurs Bluetooth (ECO-BT) et Coque silicone iPhone 15 (COQ-IP15), aux prix de Montreuil, 39,90 € et 19,90 € TTC en France.
+Repris · la fiche de la facture de F7.7-fiche-facture-nature-de-l-operation.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000402
+Facture FAC-MTR-2027-000402
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000402
+Statut
+Payée
+Client
+J. Peeters · Belgique
+Émise le
+01/12/2027 à 15:12
+Échéance
+—
+Créée par
+H. Perrin
+Nature de l'opération
+Vente à distance dans l'Union
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+ECO-BT
+Écouteurs Bluetooth
+1
+33,25 €
+40,23 €
+—
+21 % · Belgique
+33,25 €
+6,98 €
+40,23 €
+COQ-IP15
+Coque silicone iPhone 15
+1
+16,58 €
+20,06 €
+—
+21 % · Belgique
+16,58 €
+3,48 €
+20,06 €
+TVA par taux
+Taux
+Base HT
+TVA
+21 % · Belgique
+49,83 €
+10,46 €
+Totaux et règlement
+Total HT
+49,83 €
+Total TVA
+10,46 €
+Total TTC
+60,29 €

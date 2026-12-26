@@ -1,0 +1,44 @@
+Rémunérations : accès corrigé (page d'accès refusé)
+Annotation de maquette · ne se code pas
+Correction proposée · page d'accès refusé : l'annotation de la page dit que « Rémunérations » ne s'ouvre qu'au propriétaire et à l'administrateur de tous les établissements ; l'écran ne change pas, seule la phrase de l'annotation est fausse. Correction exigée par la règle citée : elle s'applique, sauf si vous dites non. Si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · l'annotation « la page ne s'ouvre qu'au propriétaire et à l'administrateur de tous les établissements qui ont « Paie » » devient « la page s'ouvre au propriétaire et à l'administrateur qui a « Paie » : celui de tous les établissements, parmi les finances ; celui d'une sélection d'établissements, seule page des finances qu'il ouvre, pour ses seuls établissements employeurs » (F21.3 ; comptes-et-equipe.md l. 66).
+Q21.3, recommandation appliquée (a) · l'administrateur d'une sélection d'établissements qui a « Paie » ouvre « Rémunérations » filtrée sur ses établissements employeurs, mais ni « Mon cabinet » ni les échanges « Paie » (comptes-et-equipe.md l. 65 ; echanges-cabinet-client.md l. 21).
+Données fixes · l'écran, tel que la partie 18 l'a dessiné, ne change pas : la vue d'un administrateur d'une sélection est dessinée en E21.3.
+P PILIQI Espace client (proposé)
+Rechercher Ctrl K
+1
+SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls
+Tableau de bord
+La société
+Comptes
+Établissements
+Journal d'audit
+Finances
+Charges
+TVA
+Trésorerie
+Impôts et taxes
+Associés et dividendes
+Activité
+Ventes
+Achats et dépenses
+Mon cabinet
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+La société
+Identité et paramètres fiscaux
+Comptes et rôles
+Journal d'audit
+Propriétaire
+« Mon cabinet » réunit tout le travail du cabinet, banque comprise. « Le dossier vu par le cabinet » montre les mêmes écrans que votre comptable, en lecture.
+Page introuvable.
+Cette page n'existe pas ou n'est pas dans votre périmètre.

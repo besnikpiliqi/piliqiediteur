@@ -1,0 +1,1120 @@
+Partie 26 · images
+Partie 26 · écrans communs et finition
+77 pages, 266 images au facteur 2 (modes clair et sombre, 1 280 px et 390 px, sauf les pages « téléphone » à 390 px seulement et les feuilles A4 d'impression), plus 74 images « Tel qu'il est » : 26 pages d'ajouts aux écrans existants, 11 corrections proposées, 5 écrans modernisés et 35 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Ajouts aux écrans existants
+E26.1 · Menu du compte de l'établissement
+E26.2 · Menu du compte de la société
+E26.5 · Listes sur téléphone, en cartes
+E26.6 · Journal d'audit : l'heure répétée
+E26.8 · « La société » vue d'un établissement
+E26.10 · Livre de police : le champ de photo
+Corrections proposées
+F26.2 · Codes d'activité des images de la partie 3 et de la partie 18
+E26.11 · Palette « Rechercher, aller à… » (Ctrl K)
+F26.17 · Tableau de bord de la société
+F26.20 · Menu du compte du panneau d'un établissement
+F26.21 · Espace de l'éditeur : « Déconnexion »
+Écrans modernisés
+R26.1 · Menu du compte du cabinet
+R26.2 · Cloche et cartes du cabinet
+Écrans nouveaux
+N26.1 · Erreur du serveur
+N26.2 · Maintenance
+N26.3 · Trop de demandes
+N26.4 · Connexion perdue et revenue
+N26.5 · Carte de notification de la cloche
+N26.6 · Impression d'une liste et d'une fiche
+N26.8 · Maintenances, espace de l'éditeur
+Ajouts aux écrans existants
+Écran existant, ou déjà complété par une partie précédente, gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu'il est ».
+E26.1 · Menu du compte de l'établissement : « Votre profil », « Aide et contact » et « Informations légales », menu fermé, ouvert, informations légales dépliées.
+Menu du compte du panneau d'un établissement : fermé
+Ajout E26.1-menu-du-compte-etablissement-ferme
+La barre du haut de Montreuil, menu du compte fermé, gardée telle quelle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.1-menu-du-compte-etablissement-ferme
+Clair · 1280 px
+Clair · 390 px
+Menu du compte du panneau d'un établissement : informations légales
+Ajout E26.1-menu-du-compte-etablissement-informations-legales
+« Informations légales » déplié dans le menu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.1-menu-du-compte-etablissement-informations-legales
+Clair · 1280 px
+Clair · 390 px
+Menu du compte du panneau d'un établissement : ouvert
+Ajout E26.1-menu-du-compte-etablissement-ouvert
+Le menu ouvert : « Votre profil », « Aide et contact » et « Informations légales » s'ajoutent. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.1-menu-du-compte-etablissement-ouvert
+Clair · 1280 px
+Clair · 390 px
+E26.2 · Menu du compte de la société : Les trois mêmes entrées dans l'espace de la société, « Mes établissements » gardé.
+Menu du compte de l'espace de la société : informations légales
+Ajout E26.2-menu-du-compte-societe-informations-legales
+« Informations légales » déplié. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.2-menu-du-compte-societe-informations-legales
+Clair · 1280 px
+Clair · 390 px
+Nomination annulée
+Nouveau N26.2-annulation-nomination-responsable-administrateur
+L'« À faire » du propriétaire après « Annuler la nomination » : la carte de la nomination de K. Benali a disparu et un message bref dit que K. Benali redevient vendeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Nomination d'un responsable gardée par le propriétaire
+Nouveau N26.2-nomination-responsable-gardee-proprietaire
+L'« À faire » de l'espace de la société après « Garder » : la carte de la nomination de K. Benali en est partie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Palette Ctrl K ouverte, vue par S. Haddad
+Nouveau N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire
+La palette « Rechercher, aller à… » ouverte par « Rechercher » (Ctrl K) liste les écrans permis à S. Haddad, propriétaire de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Menu du compte de l'espace de la société : ouvert
+Ajout E26.2-menu-du-compte-societe-ouvert
+Le menu ouvert, avec « Mes établissements » tel qu'il est et les trois entrées ajoutées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.2-menu-du-compte-societe-ouvert
+Clair · 1280 px
+Clair · 390 px
+E26.5 · Listes sur téléphone, en cartes : Une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles, à 390 px.
+« Factures d'achat » sur téléphone, en cartes
+Ajout E26.5-liste-achats-telephone
+La liste « Factures d'achat » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-achats-telephone
+Clair · 390 px
+« Avoirs fournisseur » sur téléphone, en cartes
+Ajout E26.5-liste-avf-telephone
+La liste « Avoirs fournisseur » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-avf-telephone
+Clair · 390 px
+« Avoirs » sur téléphone, en cartes
+Ajout E26.5-liste-avoirs-telephone
+La liste « Avoirs » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-avoirs-telephone
+Clair · 390 px
+« Clients » sur téléphone, en cartes
+Ajout E26.5-liste-clients-telephone
+La liste « Clients » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-clients-telephone
+Clair · 390 px
+« Clôtures de caisse » sur téléphone, en cartes
+Ajout E26.5-liste-clotures-telephone
+La liste « Clôtures de caisse » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-clotures-telephone
+Clair · 390 px
+« Devis » sur téléphone, en cartes
+Ajout E26.5-liste-devis-telephone
+La liste « Devis » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-devis-telephone
+Clair · 390 px
+« E-reporting » sur téléphone, en cartes
+Ajout E26.5-liste-ereporting-telephone
+La liste « E-reporting » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-ereporting-telephone
+Clair · 390 px
+« Factures » sur téléphone, en cartes
+Ajout E26.5-liste-factures-telephone
+La liste « Factures » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-factures-telephone
+Clair · 390 px
+Modèles de factures répétées
+Nouveau N26.5-modeles-factures-repetees
+La liste des modèles répétés de Montreuil · Croix-de-Chavaux, vue par H. Perrin : chacun prépare à sa date prévue le brouillon d'une facture qui revient. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Fournisseurs » sur téléphone, en cartes
+Ajout E26.5-liste-fournisseurs-telephone
+La liste « Fournisseurs » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-fournisseurs-telephone
+Clair · 390 px
+« Inventaire d'ouverture » sur téléphone, en cartes
+Ajout E26.5-liste-inventaire-telephone
+La liste « Inventaire d'ouverture » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-inventaire-telephone
+Clair · 390 px
+« Paiements » sur téléphone, en cartes
+Ajout E26.5-liste-paiements-telephone
+La liste « Paiements » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-paiements-telephone
+Clair · 390 px
+« Livre de police » sur téléphone, en cartes
+Ajout E26.5-liste-police-telephone
+La liste « Livre de police » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-police-telephone
+Clair · 390 px
+« Postes reconnus » sur téléphone, en cartes
+Ajout E26.5-liste-postes-telephone
+La liste « Postes reconnus » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-postes-telephone
+Clair · 390 px
+« Produits » sur téléphone, en cartes
+Ajout E26.5-liste-produits-telephone
+La liste « Produits » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-produits-telephone
+Clair · 390 px
+« Caisse sécurisée » sur téléphone, en cartes
+Ajout E26.5-liste-registre-telephone
+La liste « Caisse sécurisée » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-registre-telephone
+Clair · 390 px
+« Les caisses » sur téléphone, en cartes
+Ajout E26.5-liste-releves-telephone
+La liste « Les caisses » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-releves-telephone
+Clair · 390 px
+« Services » sur téléphone, en cartes
+Ajout E26.5-liste-services-telephone
+La liste « Services » à 390 px : une carte par ligne, le tri en pastilles. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.5-liste-services-telephone
+Clair · 390 px
+E26.6 · Journal d'audit : l'heure répétée : « (heure d'été) » et « (heure d'hiver) » le 31/10/2027 à 02:30.
+Journal d'audit : l'heure répétée
+Ajout E26.6-journal-d-audit-heure-repetee
+Deux entrées à 02:30 le 31/10/2027, « (heure d'été) » puis « (heure d'hiver) ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.6-journal-d-audit-heure-repetee
+Clair · 1280 px
+Clair · 390 px
+E26.8 · « La société » vue d'un établissement : Type de société, code d'activité de l'établissement avec son libellé, activités cochées.
+« La société » de Lyon · Les Halles
+Ajout E26.8-la-societe-lyon
+Le code d'activité de l'établissement, son libellé et ses activités cochées, sur le modèle de E3.3. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.8-la-societe-lyon
+Clair · 1280 px
+Clair · 390 px
+Menu du compte · responsable de Lyon
+Nouveau N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon
+Le menu du compte ouvert sous la barre du haut, vu par M. Joseph, responsable de Lyon · Les Halles. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Palette Ctrl K · responsable de Lyon
+Nouveau N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable
+La palette « Rechercher, aller à… » ouverte au-dessus de la page, avec les écrans permis à M. Joseph, responsable de Lyon · Les Halles. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Coordonnées » du panneau de Lyon · Les Halles, vue par M. Joseph, responsable de Lyon · Les Halles
+Nouveau N26.8-ecran-coordonnees-menu-mj-m-joseph-responsable-e
+Les coordonnées de l'établissement imprimées sur ses documents et ses e-mails, avec leur bouton « Enregistrer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cloche ouverte avec sa carte, vue par M. Joseph, responsable de Lyon · Les Halles
+Nouveau N26.8-cloche-ouverte-avec-sa-carte-vue-m-joseph-respon
+Une notification arrivée pendant que la page est ouverte glisse en carte, en haut à droite, sous la barre du haut. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« La société » de Vincennes · Château
+Ajout E26.8-la-societe-vincennes
+Le code d'activité de l'établissement, son libellé et ses activités cochées, sur le modèle de E3.3. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.8-la-societe-vincennes
+Clair · 1280 px
+Clair · 390 px
+Menu du compte · vendeur de Vincennes
+Nouveau N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes
+Le menu du compte ouvert sous la barre du haut, vu par T. Girard, vendeur de Vincennes · Château. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Palette Ctrl K · vendeur de Vincennes
+Nouveau N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc
+La palette « Rechercher, aller à… » ouverte au-dessus de la page, avec les écrans permis à T. Girard, vendeur de Vincennes · Château. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cloche ouverte avec sa carte, vue par T. Girard, vendeur de Vincennes · Château
+Nouveau N26.8-cloche-ouverte-avec-sa-carte-vue-t-girard-vendeu
+Une notification arrivée pendant que la page est ouverte glisse en carte, en haut à droite, sous la barre du haut. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E26.10 · Livre de police : le champ de photo : La fenêtre du système à 390 px.
+Livre de police : le champ de photo, sur téléphone
+Ajout E26.10-photo-de-l-objet-telephone
+À 390 px, le champ de fichier ouvert par le système, sans attribut qui force l'appareil photo. Ouvrir la page
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.10-photo-de-l-objet-telephone
+Clair · 390 px
+Corrections proposées
+Écrans de la maquette unique que la partie 26 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu'il est ».
+F26.2 · Codes d'activité des images de la partie 3 et de la partie 18 : Libellés de la NAF 2025.
+Fiche du dossier, échéance : code d'activité de Maison Ferrand
+Correction proposée F26.2-dossier-fiche-echeance-maison-ferrand
+Le libellé de code d'activité remplacé par celui de la NAF 2025. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.2-dossier-fiche-echeance-maison-ferrand
+Clair · 1280 px
+Clair · 390 px
+Palette Ctrl K · propriétaire du cabinet
+Nouveau N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c
+La palette « Rechercher, aller à… » ouverte au-dessus de la page, avec les écrans permis à Claire D., propriétaire du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche du dossier, fiscalité et réglages : code d'activité de Maison Ferrand
+Correction proposée F26.2-dossier-fiche-fiscalite-maison-ferrand
+Le libellé de code d'activité remplacé par celui de la NAF 2025. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.2-dossier-fiche-fiscalite-maison-ferrand
+Clair · 1280 px
+Clair · 390 px
+Fiche du chef de mission : code d'activité d'Atelier Morel
+Correction proposée F26.2-fiche-chef-de-mission-atelier-morel
+Le libellé de code d'activité remplacé par celui de la NAF 2025. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.2-fiche-chef-de-mission-atelier-morel
+Clair · 1280 px
+Clair · 390 px
+Carte de la cloche · membre du cabinet
+Nouveau N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c
+Une notification de la cloche arrivée pendant que la page est ouverte, en haut à droite sous la barre du haut, vue par Paul R., membre du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Menu du compte ouvert, vu par Paul R., membre du cabinet
+Nouveau N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet
+Le menu du compte s'ouvre sous la barre du haut, avec les entrées que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Palette Ctrl K ouverte, vue par Paul R.
+Nouveau N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet
+La palette « Rechercher, aller à… » ouverte par « Rechercher » (Ctrl K) liste les écrans permis à Paul R., membre du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une collaboratrice : code d'activité de Troc Multimédia
+Correction proposée F26.2-fiche-collaboratrice-troc-multimedia
+Le libellé de code d'activité remplacé par celui de la NAF 2025. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.2-fiche-collaboratrice-troc-multimedia
+Clair · 1280 px
+Clair · 390 px
+Menu du compte · membre du cabinet
+Nouveau N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet
+Le menu du compte ouvert sous la barre du haut, vu par Inès B., membre du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Palette Ctrl K · membre du cabinet
+Nouveau N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet
+La palette « Rechercher, aller à… » ouverte au-dessus de la page, avec les écrans permis à Inès B., membre du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cloche ouverte avec sa carte, vue par Inès B., membre du cabinet
+Nouveau N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c
+Une notification arrivée pendant que la page est ouverte glisse en carte, en haut à droite, sous la barre du haut. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E26.11 · Palette « Rechercher, aller à… » (Ctrl K) : Existe dans la maquette vivante : lignes de la démonstration retirées, champ « Un écran… ».
+Palette Ctrl K : aucun résultat
+Correction proposée E26.11-palette-aucun-resultat
+Palette sans résultat : « Aucun résultat ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.11-palette-aucun-resultat
+Clair · 1280 px
+Clair · 390 px
+Palette Ctrl K : ouverte
+Correction proposée E26.11-palette-ouverte
+Palette Ctrl K ouverte : les écrans permis à H. Perrin dans le panneau de Montreuil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.11-palette-ouverte
+Clair · 1280 px
+Clair · 390 px
+Palette Ctrl K : saisie
+Correction proposée E26.11-palette-saisie
+Palette avec « fact » saisi : les écrans dont le nom ou le groupe le contient. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E26.11-palette-saisie
+Clair · 1280 px
+Clair · 390 px
+F26.17 · Tableau de bord de la société : La carte « Ma démonstration » se retire.
+Tableau de bord de la société : carte « Ma démonstration » retirée
+Correction proposée F26.17-tableau-de-bord-societe-ma-demonstration
+La carte « Ma démonstration » du tableau de bord de la société se retire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.17-tableau-de-bord-societe-ma-demonstration
+Clair · 1280 px
+Clair · 390 px
+F26.20 · Menu du compte du panneau d'un établissement : « Administration de la société » et « Changer d'établissement » se retirent.
+Menu du compte du panneau d'un établissement : entrées de la société retirées (administrateur)
+Correction proposée F26.20-menu-du-compte-panneau-administrateur
+Le menu du compte sans « Administration de la société » ni « Changer d'établissement » dans le panneau de Montreuil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.20-menu-du-compte-panneau-administrateur
+Clair · 1280 px
+Clair · 390 px
+Livre de police · administrateur
+Nouveau N26.20-livre-police-panneau-etablissement-vue-fontaine
+L'écran « Livre de police » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Avoirs fournisseur · administrateur
+Nouveau N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon
+L'écran « Avoirs fournisseur » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fournisseurs · administrateur
+Nouveau N26.20-fournisseurs-panneau-etablissement-vue-fontaine
+L'écran « Fournisseurs » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Produits · administrateur
+Nouveau N26.20-produits-panneau-etablissement-vue-fontaine-admi
+L'écran « Produits » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-reporting · administrateur
+Nouveau N26.20-e-reporting-panneau-etablissement-vue-fontaine-a
+L'écran « E-reporting » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Les caisses · administrateur
+Nouveau N26.20-caisses-panneau-etablissement-vue-fontaine-admin
+L'écran « Les caisses » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Avoirs · administrateur
+Nouveau N26.20-avoirs-panneau-etablissement-vue-fontaine-admini
+L'écran « Avoirs » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Devis · administrateur
+Nouveau N26.20-devis-panneau-etablissement-vue-fontaine-adminis
+L'écran « Devis » du menu du panneau, vu par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Carte de la cloche · administrateur
+Nouveau N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini
+Une notification de la cloche arrivée pendant que la page est ouverte, en haut à droite sous la barre du haut, vue par L. Fontaine, administrateur de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Coordonnées » du panneau de Montreuil · Croix-de-Chavaux, vue par L. Fontaine, administrateur
+Nouveau N26.20-coordonnees-panneau-etablissement-vue-fontaine-a
+Les coordonnées de l'établissement imprimées sur ses documents et ses e-mails, avec leur bouton « Enregistrer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Inventaire d'ouverture » du panneau de l'établissement, vue par L. Fontaine, administrateur
+Nouveau N26.20-inventaire-ouverture-panneau-etablissement-vue-f
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Factures d'achat » du panneau de l'établissement, vue par L. Fontaine, administrateur
+Nouveau N26.20-factures-achat-panneau-etablissement-vue-fontain
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Services » du panneau de l'établissement, vue par L. Fontaine, administrateur
+Nouveau N26.20-services-panneau-etablissement-vue-fontaine-admi
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Caisse sécurisée » du panneau de l'établissement, vue par L. Fontaine, administrateur
+Nouveau N26.20-caisse-securisee-panneau-etablissement-vue-fonta
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Clôtures de caisse » du panneau de l'établissement, vue par L. Fontaine, administrateur
+Nouveau N26.20-clotures-caisse-panneau-etablissement-vue-fontai
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Paiements » du panneau de l'établissement, vue par L. Fontaine, administrateur
+Nouveau N26.20-paiements-panneau-etablissement-vue-fontaine-adm
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Factures » du panneau de l'établissement, vue par L. Fontaine, administrateur
+Nouveau N26.20-factures-panneau-etablissement-vue-fontaine-admi
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Clients » du panneau de l'établissement, vue par L. Fontaine, administrateur
+Nouveau N26.20-clients-panneau-etablissement-vue-fontaine-admin
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Palette Ctrl K ouverte, vue par L. Fontaine
+Nouveau N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate
+La palette « Rechercher, aller à… » ouverte par « Rechercher » (Ctrl K) liste les écrans permis à L. Fontaine, administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Menu du compte du panneau d'un établissement : entrées de la société retirées (propriétaire)
+Correction proposée F26.20-menu-du-compte-panneau-proprietaire
+Le menu du compte sans « Administration de la société » ni « Changer d'établissement » dans le panneau de Montreuil. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.20-menu-du-compte-panneau-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Postes reconnus · propriétaire
+Nouveau N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd
+L'écran « Postes reconnus » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livre de police · propriétaire
+Nouveau N26.20-livre-police-panneau-etablissement-vue-s-haddad
+L'écran « Livre de police » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Avoirs fournisseur · propriétaire
+Nouveau N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h
+L'écran « Avoirs fournisseur » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Produits · propriétaire
+Nouveau N26.20-produits-panneau-etablissement-vue-s-haddad-prop
+L'écran « Produits » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-reporting · propriétaire
+Nouveau N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p
+L'écran « E-reporting » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiements · propriétaire
+Nouveau N26.20-paiements-panneau-etablissement-vue-s-haddad-pro
+L'écran « Paiements » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Devis · propriétaire
+Nouveau N26.20-devis-panneau-etablissement-vue-s-haddad-proprie
+L'écran « Devis » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+La société · propriétaire
+Nouveau N26.20-societe-panneau-etablissement-vue-s-haddad-propr
+L'écran « La société » du menu du panneau, vu par S. Haddad, propriétaire, dans le panneau de Montreuil · Croix-de-Chavaux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Coordonnées » du panneau de Montreuil · Croix-de-Chavaux, vue par S. Haddad, propriétaire
+Nouveau N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p
+Les coordonnées de l'établissement imprimées sur ses documents et ses e-mails, avec leur bouton « Enregistrer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Inventaire d'ouverture » du panneau de l'établissement, vue par S. Haddad, propriétaire
+Nouveau N26.20-inventaire-ouverture-panneau-etablissement-vue-s
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Services » du panneau de l'établissement, vue par S. Haddad, propriétaire
+Nouveau N26.20-services-panneau-etablissement-vue-s-haddad-prop
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Caisse sécurisée » du panneau de l'établissement, vue par S. Haddad, propriétaire
+Nouveau N26.20-caisse-securisee-panneau-etablissement-vue-s-had
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Clôtures de caisse » du panneau de l'établissement, vue par S. Haddad, propriétaire
+Nouveau N26.20-clotures-caisse-panneau-etablissement-vue-s-hadd
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Avoirs » du panneau de l'établissement, vue par S. Haddad, propriétaire
+Nouveau N26.20-avoirs-panneau-etablissement-vue-s-haddad-propri
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+« Clients » du panneau de l'établissement, vue par S. Haddad, propriétaire
+Nouveau N26.20-clients-panneau-etablissement-vue-s-haddad-propr
+La liste de l'établissement de la session, avec les gestes que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F26.21 · Espace de l'éditeur : « Déconnexion » : « Se déconnecter » devient « Déconnexion ».
+Espace de l'éditeur : « Déconnexion »
+Correction proposée F26.21-deconnexion-espace-de-l-editeur
+« Se déconnecter » devient « Déconnexion » dans l'espace de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.21-deconnexion-espace-de-l-editeur
+Clair · 1280 px
+Clair · 390 px
+Menu du compte · opérateur de l'éditeur
+Nouveau N26.21-menu-compte-ouvert-vu-operateur-editeur
+Le menu du compte ouvert sous la barre du haut, vu par Opérateur A, administrateur de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Votre profil · opérateur de l'éditeur
+Nouveau N26.21-profil-operateur-editeur
+Profil : nom, identifiant, e-mail, mot de passe, double authentification exigée sans code de secours, appareils et connexions Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Palette Ctrl K · opérateur de l'éditeur
+Nouveau N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur
+La palette « Rechercher, aller à… » ouverte au-dessus de la page, avec les écrans permis à l'opérateur A, administrateur de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Cloche ouverte avec sa carte, vue par Opérateur A, administrateur de l'éditeur
+Nouveau N26.21-cloche-ouverte-avec-sa-carte-vue-operateur-edite
+Une notification arrivée pendant que la page est ouverte glisse en carte, en haut à droite, sous la barre du haut. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écrans modernisés
+Écrans de l'espace du cabinet, au style de R25.1 et R25.2 : marque « Modernisé ». Chaque page se compare à son image « Tel qu'il est ».
+R26.1 · Menu du compte du cabinet : « Votre profil », « Aide et contact » et « Informations légales ».
+Menu du compte du cabinet : informations légales
+Modernisé R26.1-menu-du-compte-du-cabinet-informations-legales
+Le menu du compte du cabinet, avec « Votre profil », « Aide et contact » et « Informations légales ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R26.1-menu-du-compte-du-cabinet-informations-legales
+Clair · 1280 px
+Clair · 390 px
+Panneau d'un établissement du cabinet
+Nouveau N26.1-panneau-etablissement-cabinet-ou-il-facture-ses
+Le tableau de bord de l'établissement où le cabinet facture ses honoraires, ouvert par Claire D., propriétaire du cabinet, depuis « Mes établissements » : le même écran que le panneau d'un établissement de société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Revue annuelle de la vigilance d'un dossier du cabinet
+Nouveau N26.1-revue-annuelle-vigilance-dossier-cabinet
+Fenêtre ouverte par « Ouvrir » sur la ligne « 1 vigilance à revoir » de l'accueil, pour le dossier 0427 · SAS Atelier Morel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Menu du compte du cabinet : ouvert
+Modernisé R26.1-menu-du-compte-du-cabinet-ouvert
+Le menu du compte du cabinet, avec « Votre profil », « Aide et contact » et « Informations légales ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R26.1-menu-du-compte-du-cabinet-ouvert
+Clair · 1280 px
+Clair · 390 px
+R26.2 · Cloche et cartes du cabinet : Une carte, trois cartes, ouverture de session.
+Carte de notification de la cloche, cabinet : ouverture de session
+Modernisé R26.2-carte-de-notification-cabinet-ouverture-de-session
+La carte de notification dans l'espace du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R26.2-carte-de-notification-cabinet-ouverture-de-session
+Clair · 1280 px
+Clair · 390 px
+Carte de notification de la cloche, cabinet : trois cartes
+Modernisé R26.2-carte-de-notification-cabinet-trois-cartes
+La carte de notification dans l'espace du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R26.2-carte-de-notification-cabinet-trois-cartes
+Clair · 1280 px
+Clair · 390 px
+Carte de notification de la cloche, cabinet : une carte
+Modernisé R26.2-carte-de-notification-cabinet-une-carte
+La carte de notification dans l'espace du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R26.2-carte-de-notification-cabinet-une-carte
+Clair · 1280 px
+Clair · 390 px
+Écrans nouveaux
+Écrans, fenêtres, PDF, pages publiques et e-mails qui n'existent pas encore : marque « Nouvel écran ».
+N26.1 · Erreur du serveur : Dans chacun des quatre espaces et hors session.
+Erreur du serveur : cabinet
+Nouvel écran N26.1-erreur-du-serveur-cabinet
+La page d'erreur du serveur dans cet espace. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Erreur du serveur : editeur
+Nouvel écran N26.1-erreur-du-serveur-editeur
+La page d'erreur du serveur dans cet espace. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Erreur du serveur : etab
+Nouvel écran N26.1-erreur-du-serveur-etab
+La page d'erreur du serveur dans cet espace. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Erreur du serveur : hors session
+Nouvel écran N26.1-erreur-du-serveur-hors-session
+La page d'erreur du serveur sans session ouverte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Erreur du serveur : societe
+Nouvel écran N26.1-erreur-du-serveur-societe
+La page d'erreur du serveur dans cet espace. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N26.2 · Maintenance : Bandeau des 48 heures (métropole, outre-mer, société, cabinet, connexion), page pendant la maintenance, caisse 15 minutes avant et pendant.
+Maintenance annoncée : bandeau cabinet
+Nouvel écran N26.2-maintenance-bandeau-cabinet
+Bandeau dans l'espace du cabinet, pendant les 48 heures qui précèdent la maintenance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenance annoncée : page de connexion
+Nouvel écran N26.2-maintenance-bandeau-connexion
+Bandeau de maintenance sur la page de connexion. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenance annoncée : bandeau etablissement metropole
+Nouvel écran N26.2-maintenance-bandeau-etablissement-metropole
+Bandeau dans le panneau d'un établissement de métropole, pendant les 48 heures qui précèdent la maintenance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenance annoncée : bandeau etablissement outre mer
+Nouvel écran N26.2-maintenance-bandeau-etablissement-outre-mer
+Bandeau dans le panneau d'un établissement d'outre-mer, pendant les 48 heures qui précèdent la maintenance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Coordonnées · responsable de Fort-de-France
+Nouveau N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e
+L'écran « Coordonnées » du menu, vu par P. Lucien, responsable de Fort-de-France · Martinique : l'identité de l'établissement en lecture seule, puis le téléphone et l'adresse e-mail imprimés sur ses documents. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Coordonnées enregistrées · responsable de Fort-de-France
+Nouveau N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e-apres
+L'écran « Coordonnées » après « Enregistrer » : un message bref dit que les coordonnées sont enregistrées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Carte de la cloche · responsable de Fort-de-France
+Nouveau N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon
+Une notification de la cloche arrivée pendant que la page est ouverte, en haut à droite sous la barre du haut, vue par P. Lucien, responsable de Fort-de-France · Martinique. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Menu du compte ouvert, vu par P. Lucien, responsable de Fort-de-France · Martinique
+Nouveau N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort
+Le menu du compte s'ouvre sous la barre du haut, avec les entrées que ce compte a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Palette Ctrl K ouverte, vue par P. Lucien
+Nouveau N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable
+La palette « Rechercher, aller à… » ouverte par « Rechercher » (Ctrl K) liste les écrans permis à P. Lucien, responsable de l'établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenance annoncée : bandeau societe
+Nouvel écran N26.2-maintenance-bandeau-societe
+Bandeau dans l'espace de la société, pendant les 48 heures qui précèdent la maintenance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Caisse : 15 minutes avant la maintenance
+Nouvel écran N26.2-maintenance-caisse-15-minutes
+Caisse : 15 minutes avant la maintenance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Caisse : pendant la maintenance
+Nouvel écran N26.2-maintenance-caisse-pendant
+Caisse : pendant la maintenance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenance en cours : la page
+Nouvel écran N26.2-maintenance-page-pendant
+La page de maintenance, sans aucun geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N26.3 · Trop de demandes : L'alerte dans un écran de l'établissement, de la société et du cabinet.
+Trop de demandes : cabinet
+Nouvel écran N26.3-trop-de-demandes-cabinet
+L'alerte « Trop de demandes » dans cet espace. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Trop de demandes : etab
+Nouvel écran N26.3-trop-de-demandes-etab
+L'alerte « Trop de demandes » dans cet espace. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Trop de demandes : societe
+Nouvel écran N26.3-trop-de-demandes-societe
+L'alerte « Trop de demandes » dans cet espace. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N26.4 · Connexion perdue et revenue : Les deux bandeaux, et le bouton « Enregistrement… ».
+Bouton « Enregistrement… »
+Nouvel écran N26.4-bouton-enregistrement
+Le bouton qui écrit, pendant l'envoi. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion perdue : cabinet
+Nouvel écran N26.4-connexion-cabinet-perdue
+Le bandeau « connexion perdue ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion perdue : etablissement
+Nouvel écran N26.4-connexion-etablissement-perdue
+Le bandeau « connexion perdue ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion revenue : etablissement
+Nouvel écran N26.4-connexion-etablissement-revenue
+Le bandeau « connexion revenue ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion perdue : societe
+Nouvel écran N26.4-connexion-societe-perdue
+Le bandeau « connexion perdue ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N26.5 · Carte de notification de la cloche : Une carte, trois cartes, ouverture de session, établissement et société.
+Carte de notification de la cloche, établissement : ouverture de session
+Nouvel écran N26.5-carte-de-notification-etablissement-ouverture-de-session
+La carte de notification en haut à droite (ouverture de session). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N26.5-carte-de-notification-etablissement-ouverture-de-session
+Clair · 1280 px
+Clair · 390 px
+Carte de notification de la cloche, établissement : trois cartes
+Nouvel écran N26.5-carte-de-notification-etablissement-trois-cartes
+La carte de notification en haut à droite (trois cartes). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N26.5-carte-de-notification-etablissement-trois-cartes
+Clair · 1280 px
+Clair · 390 px
+Carte de notification de la cloche, établissement : une carte
+Nouvel écran N26.5-carte-de-notification-etablissement-une-carte
+La carte de notification en haut à droite (une carte). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N26.5-carte-de-notification-etablissement-une-carte
+Clair · 1280 px
+Clair · 390 px
+Carte de notification de la cloche, société : une carte
+Nouvel écran N26.5-carte-de-notification-societe-une-carte
+La carte de notification dans l'espace de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N26.5-carte-de-notification-societe-une-carte
+Clair · 1280 px
+Clair · 390 px
+N26.6 · Impression d'une liste et d'une fiche : Feuille A4 en portrait, sans règle : à accepter par l'éditeur.
+Impression d'une fiche : une facture
+Nouvel écran N26.6-impression-fiche-d-une-facture
+La feuille A4 d'une fiche imprimée. Ouvrir la page
+Feuille A4 en portrait
+Impression d'une liste : les factures
+Nouvel écran N26.6-impression-liste-des-factures
+La feuille A4 d'une liste imprimée. Ouvrir la page
+Feuille A4 en portrait
+N26.8 · Maintenances, espace de l'éditeur : Liste vide, annoncée, en cours, terminée, formulaire d'annonce, les deux refus, annulation.
+Annoncer une maintenance : le formulaire
+Nouvel écran N26.8-annoncer-une-maintenance
+Le formulaire d'annonce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenances : annulation avec confirmation
+Nouvel écran N26.8-annulation-confirmation
+La confirmation avant d'annuler une maintenance annoncée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenances : annoncée
+Nouvel écran N26.8-maintenances-annoncee
+Une maintenance annoncée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenances : en cours
+Nouvel écran N26.8-maintenances-en-cours
+Une maintenance en cours et une terminée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenances : liste vide
+Nouvel écran N26.8-maintenances-liste-vide
+La liste des maintenances est vide. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Maintenances : terminée
+Nouvel écran N26.8-maintenances-terminee
+Une maintenance annoncée et une terminée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Annoncer une maintenance : refus des 48 heures
+Nouvel écran N26.8-refus-48-heures
+Refus d'une annonce faite moins de 48 heures avant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Annoncer une maintenance : refus de la journée ouvrée
+Nouvel écran N26.8-refus-journee-ouvree
+Refus d'une annonce en journée ouvrée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Administration de la société du cabinet, vue par Claire D., propriétaire
+Nouveau N25.2-administration-societe-cabinet-vue-proprietaire
+Le tableau de bord de l'espace de la société de Cabinet Exemple, que « Ouvrir l'administration de la société » ouvre dans le même onglet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

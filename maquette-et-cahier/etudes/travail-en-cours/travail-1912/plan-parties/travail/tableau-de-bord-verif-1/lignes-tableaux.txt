@@ -1,0 +1,361 @@
+### tableau-de-bord.md:78 clé='Propriétaire sans cette case' candidats=1
+  col3 AVANT: l'équipe à surveiller, aucun geste de vente à faire (point ouvert 21)
+  col3 APRES: l'équipe à surveiller, aucun geste de vente à faire (écart de la maquette, E11.1)
+   mots absents après: ['(point', 'ouvert', '21)']
+### tableau-de-bord.md:84 clé="Propriétaire ou membre autorisé d'un cabinet, dans son établissement" candidats=1
+  col6 AVANT: factures, avoirs, paiements seuls (`cabinets.md:102`), même sans « Chiffres clés » (`abonnements-formules.md:31`, point ouvert 6)
+  col6 APRES: factures, avoirs, paiements seuls (`cabinets.md:102`), même sans « Chiffres clés » (`abonnements-formules.md:27`, point ouvert 2)
+   mots absents après: ['31`', '6)']
+### tableau-de-bord.md:95 clé='A4, A5, A8, W1 (avec « Chiffres clés »)' candidats=1
+  col8 AVANT: propriétaire ; membre : case (point ouvert 6)
+  col8 APRES: propriétaire ; membre : case (point ouvert 2)
+   mots absents après: ['6)']
+### tableau-de-bord.md:96 clé='A6, A10, L1, W2, W3' candidats=1
+  col3 AVANT: non (point ouvert 20)
+  col3 APRES: non (écart de la maquette, E22.9)
+   mots absents après: ['(point', 'ouvert', '20)']
+### tableau-de-bord.md:102 clé='N12c des factures reçues' candidats=1
+  col8 AVANT: case (point ouvert 28)
+  col8 APRES: case (point ouvert 7)
+   mots absents après: ['28)']
+### tableau-de-bord.md:107 clé='N13' candidats=2
+  NB CELLULES 9 7
+  col1 AVANT: garde du geste visé
+  col1 APRES: « Émettre », « Facturer », « Valider », « Compter », « Répondre », et hors relevé « Reprendre », « Relancer », « Noter », « Reconnecter » 12 + 13
+   mots absents après: ['garde', 'du', 'geste', 'visé']
+  col2 AVANT: vente refusée (point ouvert 21)
+  col2 APRES: mène à l'écran du geste, qui le fait avec sa garde, son jeton et son journal : brouillon de facture (factures), transformation du devis (factures), facture d'achat ou facture reçue (factures-d-achat), fiche de comptage N19.2 (produits), réponse N15.5 (factures-d-achat), brouillon repris, relance (relances), remboursement à noter (paiement-en-ligne) ; « Reconnecter » ne se code pas dans le panneau (point ouvert 4)
+   mots absents après: ['vente', 'refusée', '21)']
+  col3 AVANT: garde
+  col3 APRES: la garde du geste visé
+   mots absents après: []
+  col4 AVANT: garde
+  col4 APRES: rien ici
+   mots absents après: ['garde']
+  col5 AVANT: garde
+  col5 APRES: non ici
+   mots absents après: ['garde']
+  col6 AVANT: garde
+  col6 APRES: non ici
+   mots absents après: ['garde']
+### tableau-de-bord.donnees.md:21 clé="« Aujourd'hui »" candidats=1
+  col3 AVANT: `totaux_ventes_jour` (factures), `totaux_encaissements_jour` (paiements), relevés (les-caisses)
+  col3 APRES: `totaux_ventes_jour` (factures), `totaux_encaissements_jour` (paiements) ; état des caisses : dernier relevé (les-caisses), puis vente (factures) ou encaissement (paiements) postérieur (point ouvert 9)
+   mots absents après: ['relevés']
+### tableau-de-bord.donnees.md:26 clé='Factures à encaisser' candidats=1
+  col3 AVANT: `totaux_a_encaisser`, nature facture (paiements) ; lignes : `factures`
+  col3 APRES: `totaux_a_encaisser`, nature facture, lignes non soldées (paiements) ; lignes : `factures`
+   mots absents après: []
+### tableau-de-bord.donnees.md:30 clé='Quatre chiffres clés, filtres, dix-neuf graphiques' candidats=1
+  col2 AVANT: « Chiffres clés » ; établissement d'un cabinet : sans elle (point ouvert 6)
+  col2 APRES: « Chiffres clés » ; établissement d'un cabinet : sans elle (point ouvert 2)
+   mots absents après: ['6)']
+  col4 AVANT: `tableau-de-bord.md:84`, `:86` ; `abonnements-formules.md:24`, `:31`
+  col4 APRES: `tableau-de-bord.md:84`, `:86` ; `abonnements-formules.md:24`, `:27`
+   mots absents après: ['31`']
+### tableau-de-bord.donnees.md:40 clé='« TVA en temps réel »' candidats=1
+  col1 AVANT: sans elle, la TVA du mois se cache (`abonnements-formules.md:44`) : chiffre clé et graphique de la TVA avec « Chiffres clés » et « TVA en temps réel » (point ouvert 5)
+  col1 APRES: sans elle, la TVA du mois se cache (`abonnements-formules.md:44`) : chiffre clé et graphique de la TVA avec « Chiffres clés » et « TVA en temps réel » (point ouvert 1)
+   mots absents après: ['5)']
+### tableau-de-bord.donnees.md:45 clé="établissement d'un cabinet" candidats=1
+  col1 AVANT: le forfait, les fonctions et leurs gardes ne valent que pour une société « Entreprise » (`abonnements-formules.md:27`) ; chiffres clés et graphiques montrés tant que la page de son abonnement ne dit pas ce qu'il prend (`:31`, point ouvert 6)
+  col1 APRES: le forfait, les fonctions et leurs gardes ne valent que pour une société « Entreprise » (`abonnements-formules.md:27`) ; chiffres clés et graphiques montrés tant que la page de son abonnement ne dit pas ce qu'il prend (`:27`, point ouvert 2)
+   mots absents après: ['31`', '6)']
+### tableau-de-bord.donnees.md:59 clé='`totaux_a_encaisser`' candidats=1
+  col2 AVANT: nombre, restant dû, dont contre-passé, par vendeur, jour d'échéance, facture ou retenue ; retard calculé à la lecture
+  col2 APRES: nombre, restant dû, dont contre-passé, par vendeur, jour d'échéance, facture ou retenue ; retard calculé à la lecture ; lignes non soldées seulement (`nombre > 0`)
+   mots absents après: []
+  col5 AVANT: unicité (etablissement_id, vendeur_id, jour_echeance, nature)
+  col5 APRES: unicité (etablissement_id, vendeur_id, jour_echeance, nature), qui relit les lignes soldées gardées à zéro (essai B10) ; lecture : `totaux_a_encaisser_ouverts_idx`, demandé
+   mots absents après: []
+### tableau-de-bord.donnees.md:60 clé='`totaux_avoirs_ouverts`' candidats=1
+  col5 AVANT: unicité (etablissement_id, avoir ou client)
+  col5 APRES: unicité (etablissement_id, avoir ou client), qui relit les bons soldés (B18) ; lecture : `totaux_avoirs_ouverts_restants_idx`, demandé
+   mots absents après: []
+### tableau-de-bord.donnees.md:61 clé='`TvaDeLaPeriode` (lecture)' candidats=1
+  col4 AVANT: `tableau-de-bord.md:72`, `:85` ; point ouvert 23
+  col4 APRES: `tableau-de-bord.md:72`, `:85` ; point ouvert 6
+   mots absents après: ['23']
+### tableau-de-bord.donnees.md:62 clé='`factures_achat` validées, `lignes_achat`' candidats=1
+  col5 AVANT: à demander (« Index à demander »)
+  col5 APRES: demandés (« Index à demander ») : les achats validés de la période, puis leurs seules lignes par leur clé (`facture_achat_id = ANY`, G09b) ; jamais une jointure, qui relit toutes les lignes de l'établissement (G09)
+   mots absents après: []
+### tableau-de-bord.donnees.md:64 clé='`factures` (tickets compris)' candidats=1
+  col2 AVANT: uuid, numéro, nom du client figé, `date_emission`, `cree_par`, TTC, statut, `restant_du`, `date_echeance`
+  col2 APRES: uuid, numéro, nom du client figé, `client_id`, `date_emission`, `cree_par`, TTC, statut, `restant_du`, `date_echeance`, `etat_transmission`
+   mots absents après: []
+  col3 AVANT: dernières ventes (six), lignes à encaisser, brouillons, entrée « en retard »
+  col3 APRES: dernières ventes (six), lignes à encaisser, brouillons, entrées « en retard », « facture rejetée, refusée ou non transmise » (`tableau-de-bord.md:64`) et trop-perçu, vente après le dernier relevé, documents d'une fiche à anonymiser
+   mots absents après: ['entrée']
+  col4 AVANT: `tableau-de-bord.md:20`, `:30`, `:34`
+  col4 APRES: `tableau-de-bord.md:20`, `:30`, `:34`, `:64`
+   mots absents après: []
+  col5 AVANT: `factures_liste_idx (etablissement_id, date_emission DESC NULLS FIRST, id DESC)` ; vendeur : `factures_vendeur_idx (etablissement_id, cree_par, …)` ; brouillons : `factures_statut_idx (etablissement_id, statut, …)` ; `factures_a_encaisser_idx (etablissement_id, date_echeance, id) WHERE restant_du > 0 AND numero IS NOT NULL`
+  col5 APRES: `factures_liste_idx (etablissement_id, date_emission DESC NULLS FIRST, id DESC)` avec `date_emission IS NOT NULL` (B08) ; vendeur : `factures_vendeur_idx` (B09, B05d) ; brouillons : `factures_brouillons_idx` et `factures_brouillons_vendeur_idx` (F02, F03), jamais `factures_statut_idx` ; `factures_a_encaisser_idx (etablissement_id, date_echeance, id) WHERE restant_du > 0 AND numero IS NOT NULL` (B12), vendeur : `factures_a_encaisser_vendeur_idx`, demandé (B13d) ; `factures_tri_transmission_idx` (F11) ; `factures_tri_restant_du_idx` (trop-perçu, F12) ; `factures_client_idx` (F14)
+   mots absents après: ['`factures_vendeur_idx', 'cree_par', ')`', '`factures_statut_idx', 'statut', ')`']
+### tableau-de-bord.donnees.md:65 clé='`devis`' candidats=1
+  col2 AVANT: uuid, numéro, statut, `date_validite`, `accepte_le`
+  col2 APRES: uuid (colonne demandée, point ouvert 15), numéro, statut, `date_validite`, `accepte_le`
+   mots absents après: []
+  col5 AVANT: à demander
+  col5 APRES: `devis_a_suivre_idx`, demandé (F04) ; anonymisation devenue possible : `devis_client_en_cours_idx`, demandé (F15d)
+   mots absents après: ['à', 'demander']
+### tableau-de-bord.donnees.md:66 clé='`produits`' candidats=1
+  col5 AVANT: (etablissement_id, dernier_comptage_le) (`cahier/2`) ; stock à surveiller : à demander
+  col5 APRES: (etablissement_id, dernier_comptage_le) (`cahier/2`) ; stock à surveiller : `produits_stock_a_surveiller_idx`, demandé (B16, B17), la requête répétant tout le prédicat de l'index (sinon B16b : 18 200 lignes relues)
+   mots absents après: ['demander']
+### tableau-de-bord.donnees.md:68 clé='`clotures_caisse_personnelles`' candidats=1
+  col5 AVANT: à demander
+  col5 APRES: `clotures_caisse_personnelles_derniere_idx`, demandé : un `LATERAL … ORDER BY jusqu_au DESC LIMIT 1` par vendeur affecté (B05d), jamais `DISTINCT ON` (B05b)
+   mots absents après: ['à', 'demander']
+### tableau-de-bord.donnees.md:69 clé='`clients`' candidats=1
+  col5 AVANT: partiel (etablissement_id, derniere_activite_le) des particuliers non anonymisés (`cahier/2`)
+  col5 APRES: partiel (etablissement_id, derniere_activite_le) des particuliers non anonymisés (`cahier/2`, F14) ; anonymisation devenue possible : colonne et partiel demandés (point ouvert 15), avec `factures_client_ouvertes_idx` et `devis_client_en_cours_idx` (F15d)
+   mots absents après: ['2`)']
+### tableau-de-bord.donnees.md:70 clé='`preuves_operation`, état de preuve, `bordereaux_detaxe`, `visas_detaxe`' candidats=1
+  col5 AVANT: état : `etats_preuve_facture`, partiel (etablissement_id, etat, echeance), proposé par etablissement/factures ; `bordereaux_detaxe_a_viser_idx (etablissement_id, visa_au_plus_tard_le, id)`
+  col5 APRES: état : `etats_preuve_facture`, partiel (etablissement_id, etat, echeance), proposé par etablissement/factures (point ouvert 15, F09) ; `bordereaux_detaxe_a_viser_idx (etablissement_id, visa_au_plus_tard_le, id)`, visas et annulations par leur unicité, cherchés pour chaque bordereau (F10b ; `NOT EXISTS` relit tous les visas, F10)
+   mots absents après: []
+### tableau-de-bord.donnees.md:71 clé='`transmissions_pdp` (Établissement)' candidats=1
+  col2 AVANT: factures émises rejetées, refusées ou non transmises
+  col2 APRES: rien : l'état d'une facture émise (rejetée, refusée, non transmise) se lit sur `factures.etat_transmission`, que tient etablissement/factures (ligne `factures` ci-dessus, F11) ; l'index `transmissions_pdp_a_suivre_idx` n'est plus demandé
+   mots absents après: ['émises', 'rejetées', 'refusées', 'ou', 'transmises']
+  col3 AVANT: entrée
+  col3 APRES: —
+   mots absents après: ['entrée']
+  col5 AVANT: à demander
+  col5 APRES: —
+   mots absents après: ['à', 'demander']
+### tableau-de-bord.donnees.md:72 clé='`remboursements_signales`, `paiements_en_ligne`' candidats=1
+  col2 AVANT: remboursements à noter ou en échec, contestations
+  col2 APRES: remboursements à noter ou en échec (colonne de l'échec demandée, point ouvert 15), contestations
+   mots absents après: []
+  col5 AVANT: partiels (etablissement_id, signale_le), (etablissement_id, conteste_le) (`vitesse-et-tables-de-totaux.md:87`)
+  col5 APRES: partiels (etablissement_id, signale_le), (etablissement_id, conteste_le) (`vitesse-et-tables-de-totaux.md:87`, F12)
+   mots absents après: ['87`)']
+### tableau-de-bord.donnees.md:73 clé='`questions_pieces` (Lien)' candidats=1
+  col5 AVANT: (societe_id, lien_id, etablissement_id, statut) (`vitesse-et-tables-de-totaux.md:45`)
+  col5 APRES: (societe_id, lien_id, etablissement_id, statut) (`vitesse-et-tables-de-totaux.md:45`) : le panneau la lit sans le lien, par le saut de PostgreSQL 18 (F08b, N15.5) ; `etablissement_id` absent de `cahier/2` (point ouvert 15)
+   mots absents après: []
+### tableau-de-bord.donnees.md:74 clé='`demandes_personnes` (Société)' candidats=1
+  col5 AVANT: (societe_id, etablissement_id) (`vitesse-et-tables-de-totaux.md:78`)
+  col5 APRES: (societe_id, etablissement_id) (`vitesse-et-tables-de-totaux.md:78`) relit les demandes closes (F13 : 1 600 lues pour 2) ; partiel demandé (F13b)
+   mots absents après: []
+### tableau-de-bord.donnees.md:77 clé='`regimes_tva_societe` (Société)' candidats=1
+  col5 AVANT: celui de sa partie
+  col5 APRES: celui de sa partie, essayé sous la forme (societe_id, date_effet DESC, created_at DESC) (B19, F16)
+   mots absents après: []
+### tableau-de-bord.donnees.md:78 clé="fin de l'exercice en cours" candidats=1
+  col5 AVANT: aucune table : point ouvert 25
+  col5 APRES: aucune table : point ouvert 13 ; `fins_exercice` proposée, deux dernières lignes (B21)
+   mots absents après: ['25']
+### tableau-de-bord.donnees.md:79 clé='`preferences_tableau_de_bord` (Société)' candidats=1
+  col5 AVANT: unicité (societe_id, user_id, ecran)
+  col5 APRES: unicité (societe_id, user_id, ecran) (B20)
+   mots absents après: []
+### tableau-de-bord.donnees.md:80 clé='`fonctions_societe` (Société)' candidats=1
+  col4 AVANT: `abonnements-formules.md:55` ; point ouvert 12
+  col4 APRES: `abonnements-formules.md:55` ; point ouvert 3
+   mots absents après: ['12']
+### tableau-de-bord.donnees.md:93 clé='TVA à payer (chiffre clé, « estimation ») ; TVA' candidats=1
+  col1 AVANT: `TvaDeLaPeriode`, filtrée par l'établissement (point ouvert 23)
+  col1 APRES: `TvaDeLaPeriode`, filtrée par l'établissement (point ouvert 6)
+   mots absents après: ['23)']
+### tableau-de-bord.donnees.md:97 clé='Meilleurs produits ; meilleurs clients (à qui voit les fiches clients)' candidats=1
+  col1 AVANT: `totaux_produits_jour`, `totaux_clients_jour`
+  col1 APRES: `totaux_produits_jour`, `totaux_clients_jour` ; à l'ouverture, les dix premiers de chaque période, calculés par la base (point ouvert 16)
+   mots absents après: []
+### tableau-de-bord.donnees.md:100 clé="Écart des prix d'achat (avec « Revente d'articles », à qui voit les achats)" candidats=1
+  col1 AVANT: lignes des achats validés de la période, par un index, seule exception
+  col1 APRES: lignes des achats validés de la période, lues par leur clé (G09b), seule exception
+   mots absents après: ['un', 'index']
+### tableau-de-bord.donnees.md:117 clé="Factures en retard de paiement ; d'honoraires dans un cabinet (Urgent)" candidats=1
+  col2 AVANT: unicité de la table
+  col2 APRES: `totaux_a_encaisser_ouverts_idx`, demandé (F01)
+   mots absents après: ['unicité', 'de', 'la', 'table']
+### tableau-de-bord.donnees.md:118 clé='Brouillons de facture (En attente)' candidats=1
+  col2 AVANT: `factures_statut_idx`, `statut = 'brouillon'`
+  col2 APRES: `factures_brouillons_idx` ; vendeur : `factures_brouillons_vendeur_idx` (F02, F03)
+   mots absents après: ['`factures_statut_idx`', '`statut', "'brouillon'`"]
+### tableau-de-bord.donnees.md:119 clé='Brouillon de devis, devis envoyé à 7 jours de sa fin, devis accepté (En attente)' candidats=1
+  col2 AVANT: à demander
+  col2 APRES: `devis_a_suivre_idx`, demandé (F04)
+   mots absents après: ['à', 'demander']
+### tableau-de-bord.donnees.md:120 clé="Brouillons de facture d'achat, d'avoir fournisseur, d'inventaire d'ouverture ; a" candidats=1
+  col2 AVANT: partiel (etablissement_id, date_facture) où `piece_manquante` (`cahier/2`) ; brouillons : à demander
+  col2 APRES: partiel (etablissement_id, date_facture) où `piece_manquante` (`cahier/2`) ; brouillons : `factures_achat_brouillons_idx`, demandé (F05)
+   mots absents après: ['à', 'demander']
+### tableau-de-bord.donnees.md:121 clé='Factures reçues à traiter' candidats=1
+  col1 AVANT: onglet « Reçues » de « Factures d'achat » (factures-d-achat, facture électronique reçue)
+  col1 APRES: onglet « Reçues » de « Factures d'achat » (factures-d-achat, facture électronique reçue) : `transmissions_pdp` de direction reçue (societe/facture-electronique, `cahier/2`), statut « à traiter » que fixe sa partie
+   mots absents après: []
+  col2 AVANT: celui de sa partie, à demander avec L40
+  col2 APRES: celui de sa partie, à demander avec L40 : partiel des reçues à traiter, non essayé
+   mots absents après: []
+  col3 AVANT: qui voit les achats, avec ou sans « Revente d'articles » (`ecrans.md:101`) ; cabinet : point ouvert 28
+  col3 APRES: qui voit les achats, avec ou sans « Revente d'articles » (`ecrans.md:101`) ; cabinet : point ouvert 7
+   mots absents après: ['28']
+### tableau-de-bord.donnees.md:122 clé='Produits en stock bas (Pour information)' candidats=1
+  col2 AVANT: à demander
+  col2 APRES: `produits_stock_a_surveiller_idx`, demandé (B16)
+   mots absents après: ['à', 'demander']
+### tableau-de-bord.donnees.md:123 clé='Fiche de stock en brouillon, inventaire à 11 mois puis urgent à 12, don sans att' candidats=1
+  col2 AVANT: partiels brouillon et don ; (etablissement_id, complet, valide_le) ; (etablissement_id, dernier_comptage_le)
+  col2 APRES: partiels brouillon et don ; (etablissement_id, complet, valide_le) ; (etablissement_id, dernier_comptage_le) ; première entrée en stock : première ligne de `totaux_stock_jour` (F06)
+   mots absents après: []
+### tableau-de-bord.donnees.md:124 clé='Avoirs non utilisés (Pour information)' candidats=1
+  col2 AVANT: unicité de la table
+  col2 APRES: `totaux_avoirs_ouverts_restants_idx`, demandé (B18b)
+   mots absents après: ['unicité', 'de', 'la', 'table']
+### tableau-de-bord.donnees.md:125 clé='Caisse à fermer ; caisses encore ouvertes (Pour information)' candidats=1
+  col1 AVANT: `clotures_caisse_personnelles`, `totaux_encaissements_jour` (les-caisses, paiements)
+  col1 APRES: `clotures_caisse_personnelles` (les-caisses), `factures` (factures), `paiements` (paiements) ; un total du jour ne dit pas l'heure du relevé
+   mots absents après: ['`totaux_encaissements_jour`', '(les-caisses', 'paiements)']
+  col2 AVANT: à demander ; point ouvert 9
+  col2 APRES: `clotures_caisse_personnelles_derniere_idx`, `factures_vendeur_idx`, `paiements_vendeur_idx` (B05d) ; point ouvert 9
+   mots absents après: ['à', 'demander']
+### tableau-de-bord.donnees.md:126 clé='Modèle répété à revoir' candidats=1
+  col1 AVANT: etablissement/factures
+  col1 APRES: `preparations_modele_repete` (factures, proposée : point ouvert 14)
+   mots absents après: ['etablissement', 'factures']
+  col2 AVANT: point ouvert 27
+  col2 APRES: `preparations_modele_repete_a_revoir_idx`, demandé (T4)
+   mots absents après: ['point', 'ouvert', '27']
+### tableau-de-bord.donnees.md:127 clé="Taxe de séjour, retenue échue, attestation d'assurance, dépôt de garantie à rend" candidats=1
+  col1 AVANT: taxe-de-sejour ; `totaux_a_encaisser`, nature retenue ; attestations-d-assurance ; contrats-de-location
+  col1 APRES: taxe-de-sejour : `periodes_taxe_sejour` ; `totaux_a_encaisser`, nature retenue, qu'une opposition notée retire (chantiers : `oppositions_retenue`, non lue ici) ; attestations-d-assurance : `attestations_assurance_etablissements`, `attestations_assurance` (societe/identite, qui les dépose) ; contrats-de-location : `depots_garantie`, `contrats_location` ; tables proposées (point ouvert 14)
+   mots absents après: []
+  col2 AVANT: retenue : unicité de la table ; autres : point ouvert 27
+  col2 APRES: retenue : `totaux_a_encaisser_ouverts_idx` (B14) ; taxe : `periodes_taxe_sejour_a_suivre_idx` (T1) ; attestation : désignations de l'établissement, puis l'attestation par sa clé (T2) ; dépôt : `depots_garantie_a_rendre_idx`, puis le contrat par sa clé (T3b), jamais par les dépôts ouverts joints aux contrats (T3)
+   mots absents après: ['unicité', 'la', 'table', 'autres', 'point', 'ouvert', '27']
+### tableau-de-bord.donnees.md:128 clé='Dépôt-vente échu, somme due au déposant' candidats=1
+  col1 AVANT: etablissement/livre-de-police
+  col1 APRES: `contrats_depot`, `rachats.nature` (livre-de-police, proposées : point ouvert 14)
+   mots absents après: ['etablissement', 'livre-de-police']
+  col2 AVANT: point ouvert 27
+  col2 APRES: `contrats_depot_a_echeance_idx`, demandé (T5)
+   mots absents après: ['point', 'ouvert', '27']
+### tableau-de-bord.donnees.md:129 clé='Questions de votre comptable' candidats=1
+  col2 AVANT: (societe_id, lien_id, etablissement_id, statut)
+  col2 APRES: (societe_id, lien_id, etablissement_id, statut) (F08b)
+   mots absents après: []
+### tableau-de-bord.donnees.md:130 clé='Preuves et visas à suivre' candidats=1
+  col2 AVANT: partiel (etablissement_id, etat, echeance) ; `bordereaux_detaxe_a_viser_idx`
+  col2 APRES: partiel (etablissement_id, etat, echeance) (F09, table proposée : point ouvert 15) ; `bordereaux_detaxe_a_viser_idx`, visa et annulation cherchés pour chaque bordereau (F10b)
+   mots absents après: []
+  col5 AVANT: L29 (point ouvert 13)
+  col5 APRES: L29 (`tableau-de-bord.md`, section 8)
+   mots absents après: ['(point', 'ouvert', '13)']
+### tableau-de-bord.donnees.md:131 clé='Rétractation : avoir à émettre, remboursement' candidats=1
+  col1 AVANT: devis, avoirs
+  col1 APRES: `devis` « Rétracté » et sa facture (`factures.devis_id`), date de réception proposée (`devis.retractation_recue_le`, point ouvert 14) ; l'avoir et son remboursement (avoirs)
+   mots absents après: ['devis', 'avoirs']
+  col2 AVANT: à demander avec les entrées des devis
+  col2 APRES: à demander avec les entrées des devis, non essayé
+   mots absents après: []
+### tableau-de-bord.donnees.md:132 clé='Facture rejetée, refusée ou non transmise' candidats=1
+  col1 AVANT: `transmissions_pdp` (societe/facture-electronique)
+  col1 APRES: `factures.etat_transmission` (factures)
+   mots absents après: ['`transmissions_pdp`', '(societe', 'facture-electronique)']
+  col2 AVANT: à demander
+  col2 APRES: `factures_tri_transmission_idx` (F11)
+   mots absents après: ['à', 'demander']
+### tableau-de-bord.donnees.md:133 clé='Paiement par lien : contestation, trop-perçu, remboursement à noter ou en échec' candidats=1
+  col2 AVANT: partiels (etablissement_id, conteste_le), (etablissement_id, signale_le)
+  col2 APRES: partiels (etablissement_id, conteste_le), (etablissement_id, signale_le) ; trop-perçu : `factures_tri_restant_du_idx` (F12)
+   mots absents après: []
+### tableau-de-bord.donnees.md:134 clé="Demande d'une personne notée depuis une fiche" candidats=1
+  col2 AVANT: (societe_id, etablissement_id)
+  col2 APRES: partiel des demandes ouvertes, demandé (F13b)
+   mots absents après: ['(societe_id', 'etablissement_id)']
+### tableau-de-bord.donnees.md:135 clé='Fiches à anonymiser ; anonymisation devenue possible' candidats=1
+  col2 AVANT: partiel des particuliers inactifs
+  col2 APRES: partiel des particuliers inactifs (F14) ; anonymisation devenue possible : partiel demandé, puis facture ouverte et devis en cours cherchés pour chaque fiche par `factures_client_ouvertes_idx` et `devis_client_en_cours_idx`, demandés (F15d)
+   mots absents après: []
+### tableau-de-bord.donnees.md:136 clé='Régime de TVA à choisir' candidats=1
+  col2 AVANT: celui de sa partie
+  col2 APRES: celui de sa partie (F16)
+   mots absents après: []
+### tableau-de-bord.donnees.md:156 clé='État des caisses' candidats=1
+  col1 AVANT: relevés et encaissements du jour par vendeur
+  col1 APRES: dernier relevé de chaque vendeur affecté, puis vente ou encaissement postérieur
+   mots absents après: ['relevés', 'et', 'encaissements', 'du', 'jour', 'par']
+  col2 AVANT: point ouvert 9
+  col2 APRES: `clotures_caisse_personnelles_derniere_idx`, `factures_vendeur_idx`, `paiements_vendeur_idx` (B05d) ; point ouvert 9
+   mots absents après: []
+### tableau-de-bord.donnees.md:158 clé='Dernières ventes' candidats=2
+  NB CELLULES 3 5
+  col1 AVANT: `factures`
+  col1 APRES: qui voit les factures ; vendeur : les siennes
+   mots absents après: ['`factures`']
+  col2 AVANT: `factures_liste_idx` (vendeur : `factures_vendeur_idx`), six lignes
+  col2 APRES: forfait
+   mots absents après: ['`factures_liste_idx`', '(vendeur', '`factures_vendeur_idx`)', 'six', 'lignes']
+### tableau-de-bord.donnees.md:159 clé='Factures à encaisser : total, nombre, en retard, à échoir, contre-passées' candidats=1
+  col1 AVANT: `totaux_a_encaisser`, nature facture ; lignes : `factures`
+  col1 APRES: `totaux_a_encaisser`, nature facture, non soldées ; lignes : `factures`
+   mots absents après: []
+  col2 AVANT: unicité ; `factures_a_encaisser_idx`
+  col2 APRES: `totaux_a_encaisser_ouverts_idx` (B10c, B11c) ; `factures_a_encaisser_idx`, vendeur `factures_a_encaisser_vendeur_idx` (B12, B13d)
+   mots absents après: ['unicité']
+### tableau-de-bord.donnees.md:160 clé='Retenues à encaisser : total, part échue, « Voir les retenues »' candidats=1
+  col1 AVANT: `totaux_a_encaisser`, nature retenue
+  col1 APRES: `totaux_a_encaisser`, nature retenue, non soldées
+   mots absents après: []
+  col2 AVANT: unicité ; échue calculée à la lecture
+  col2 APRES: `totaux_a_encaisser_ouverts_idx` (B14) ; échue calculée à la lecture
+   mots absents après: ['unicité']
+### tableau-de-bord.donnees.md:161 clé='Valeur du stock (au coût, hors TVA)' candidats=1
+  col2 AVANT: unicité (etablissement_id, jour)
+  col2 APRES: unicité (etablissement_id, jour) (B15)
+   mots absents après: []
+### tableau-de-bord.donnees.md:162 clé='En rupture ; sous le seuil ; liste du stock à surveiller' candidats=1
+  col2 AVANT: compte et liste sur `produits_stock_a_surveiller_idx` (à demander)
+  col2 APRES: compte et liste sur `produits_stock_a_surveiller_idx`, demandé (B16, B17)
+   mots absents après: ['(à', 'demander)']
+### tableau-de-bord.donnees.md:163 clé='Avoirs non utilisés : nombre et montant' candidats=1
+  col1 AVANT: `totaux_avoirs_ouverts`
+  col1 APRES: `totaux_avoirs_ouverts` non soldés
+   mots absents après: []
+  col2 AVANT: unicité
+  col2 APRES: `totaux_avoirs_ouverts_restants_idx`, demandé (B18b)
+   mots absents après: ['unicité']
+### tableau-de-bord.donnees.md:167 clé='Bornes de la période « Exercice »' candidats=1
+  col2 AVANT: point ouvert 25
+  col2 APRES: point ouvert 13 (B21)
+   mots absents après: ['25']
+### tableau-de-bord.donnees.md:168 clé='Message « Les totaux de cette page ont été refaits cette nuit… », 30 jours ; « C' candidats=1
+  col1 AVANT: trace de la vérification de chaque nuit (L91)
+  col1 APRES: `EtatDesTotaux`, sur la trace de chaque reprise (L91)
+   mots absents après: ['vérification', 'nuit']
+  col2 AVANT: `vitesse-et-tables-de-totaux.md:19` ; point ouvert 24
+  col2 APRES: `vitesse-et-tables-de-totaux.md:19` ; point ouvert 12 (B22)
+   mots absents après: ['24']
+### tableau-de-bord.donnees.md:169 clé='Fenêtre « Fiches à anonymiser » : nom, dernière activité, documents, « N fiches ' candidats=1
+  col2 AVANT: partiel des particuliers inactifs ; compte par l'index des documents du client ; « cochées » dans le navigateur
+  col2 APRES: partiel des particuliers inactifs (F14) ; compte par `factures_client_idx` (F14) ; « cochées » dans le navigateur
+   mots absents après: ["l'index", 'documents', 'du', 'client']
+### tableau-de-bord.donnees.md:170 clé='N15.5 : pièce, fournisseur, date, montant, question, date attendue' candidats=1
+  col2 AVANT: (societe_id, lien_id, etablissement_id, statut)
+  col2 APRES: (societe_id, lien_id, etablissement_id, statut), sans le lien par le saut de PostgreSQL 18 (N15.5)
+   mots absents après: []
+### tableau-de-bord.donnees.md:171 clé='N7.5 : quatre groupes et leurs compteurs, document, client, date, nature, ce qui' candidats=1
+  col2 AVANT: partiel (etablissement_id, etat, echeance) ; `bordereaux_detaxe_a_viser_idx` ; filtres dans le navigateur
+  col2 APRES: partiel (etablissement_id, etat, echeance) (F09) ; `bordereaux_detaxe_a_viser_idx`, visa et annulation cherchés pour chaque bordereau (F10b) ; filtres dans le navigateur
+   mots absents après: []
+### tableau-de-bord.ecrans.md:36 clé='L1' candidats=1
+  col3 AVANT: anonymiser : propriétaire ou responsable de l'établissement (`catalogue.md:33`), jamais un administrateur (point ouvert 20)
+  col3 APRES: anonymiser : propriétaire ou responsable de l'établissement (`catalogue.md:33`), jamais un administrateur (écart de la maquette, E22.9)
+   mots absents après: ['(point', 'ouvert', '20)']
+### tableau-de-bord.ecrans.md:39 clé='W3' candidats=1
+  col4 AVANT: aucune colonne : point ouvert 7
+  col4 APRES: aucune colonne : point ouvert 8
+   mots absents après: ['7']
+### tableau-de-bord.ecrans.md:51 clé='N12a à N12n' candidats=1
+  col2 AVANT: la fiche quand il n'y a qu'un document, sinon la liste filtrée exacte (`tableau-de-bord.md:19`) : a factures (E6.2 : en retard, brouillons, facture rejetée ; honoraires d'un cabinet), b devis (E7.1), c factures d'achat (E5.4, onglet « Reçues » ; sans « Revente d'articles », les seules factures reçues), d produits et stock (E5.1 filtrée « stock bas », E19.1 ; fiches de stock en brouillon et don sans attestation : liste des fiches d'etablissement/produits filtrée), e avoirs (E6.4, jamais « Nouvel avoir »), f caisses (E6.6, les-caisses), g retenues (N8.6, retenues-a-encaisser), h taxe de séjour (N8.1, taxe-de-sejour), i attestation (N8.10, attestations-d-assurance), j contrats (N8.7, contrats-de-location), k N15.5 (cette partie), l N7.5 (cette partie), m dépôt-vente (point ouvert 8), n N21.1 (societe/donnees-personnelles)
+  col2 APRES: la fiche quand il n'y a qu'un document, sinon la liste filtrée exacte (`tableau-de-bord.md:19`) : a factures (E6.2 : en retard, brouillons, facture rejetée ; honoraires d'un cabinet), b devis (E7.1), c factures d'achat (E5.4, onglet « Reçues » ; sans « Revente d'articles », les seules factures reçues), d produits et stock (E5.1 filtrée « stock bas », E19.1 ; fiches de stock en brouillon et don sans attestation : liste des fiches d'etablissement/produits filtrée), e avoirs (E6.4, jamais « Nouvel avoir »), f caisses (E6.6, les-caisses), g retenues (N8.6, retenues-a-encaisser), h taxe de séjour (N8.1, taxe-de-sejour), i attestation (N8.10, attestations-d-assurance), j contrats (N8.7, contrats-de-location), k N15.5 (cette partie), l N7.5 (cette partie), m dépôt-vente (le dépôt dans le livre de police de l'établissement, etablissement/livre-de-police ; écart de la maquette, E12.6), n N21.1 (societe/donnees-personnelles)
+   mots absents après: ['(point', 'ouvert', '8)']
+### tableau-de-bord.ecrans.md:53 clé='N13' candidats=2
+  col2 AVANT: mène à l'écran du geste, qui le fait avec sa garde, son jeton et son journal : brouillon de facture (factures), transformation du devis (factures), facture d'achat ou facture reçue (factures-d-achat), fiche de comptage N19.2 (produits), réponse N15.5 (factures-d-achat), brouillon repris, relance (relances), remboursement à noter (paiement-en-ligne) ; « Reconnecter » ne se code pas dans le panneau (point ouvert 19)
+  col2 APRES: mène à l'écran du geste, qui le fait avec sa garde, son jeton et son journal : brouillon de facture (factures), transformation du devis (factures), facture d'achat ou facture reçue (factures-d-achat), fiche de comptage N19.2 (produits), réponse N15.5 (factures-d-achat), brouillon repris, relance (relances), remboursement à noter (paiement-en-ligne) ; « Reconnecter » ne se code pas dans le panneau (point ouvert 4)
+   mots absents après: ['19)']

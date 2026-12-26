@@ -1,0 +1,224 @@
+=== C1 : un vendeur sans « voir celles de toute l'équipe » trie par TTC ou par client ===
+INSERT 0 1
+INSERT 0 30
+ANALYZE
+SET
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 1          | 1          | 1          | 1
+(1 row)
+
+                                                                                                          QUERY PLAN                                                                                                          
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Sort
+         Sort Key: total_ttc DESC, id DESC
+         ->  Index Scan using factures_vendeur_idx on factures
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 5))
+(5 rows)
+
+                                                                                                          QUERY PLAN                                                                                                          
+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Limit
+   ->  Sort
+         Sort Key: client_nom_recherche COLLATE "C", id
+         ->  Index Scan using factures_vendeur_idx on factures
+               Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1) AND (cree_par = 5))
+(5 rows)
+
+RESET
+=== C4 : politiques sur totaux_factures_jour ===
+                    policyname                     |        roles        |  cmd   | qual | with_check 
+---------------------------------------------------+---------------------+--------+------+------------
+ totaux_factures_jour_compte_emission_ajout        | {piliqi_migrations} | INSERT |      | true
+ totaux_factures_jour_compte_emission_lecture      | {piliqi_migrations} | SELECT | true | 
+ totaux_factures_jour_compte_emission_modification | {piliqi_migrations} | UPDATE | true | true
+(3 rows)
+
+=== C5 : le rôle de PILIQI lit-il le compte des factures (contexte de la société, deux établissements lisibles) ? ===
+SET
+ set_config 
+------------
+ 1,2
+(1 row)
+
+NOTICE:  REFUS : permission denied for table totaux_factures_jour
+DO
+ set_config 
+------------
+ 1
+(1 row)
+
+RESET
+=== C6 : colonnes de factures pour une facture remplacée ou rectifiée ===
+     column_name      
+----------------------
+ facture_rectifiee_id
+(1 row)
+
+=== C8 : noms de plus de 63 octets ===
+ sorte | nom 
+-------+-----
+(0 rows)
+
+=== C9 : fonctions de public exécutables par PUBLIC ===
+ proname 
+---------
+(0 rows)
+
+=== C2b : recherche « contient » rare, seqscan coupé : superutilisateur ===
+SET
+                          QUERY PLAN                           
+---------------------------------------------------------------
+ Bitmap Heap Scan on factures
+   Recheck Cond: (client_nom_recherche ~~ '%29999%'::text)
+   Filter: (etablissement_id = 1)
+   ->  Bitmap Index Scan on factures_recherche_trgm_idx
+         Index Cond: (client_nom_recherche ~~ '%29999%'::text)
+(5 rows)
+
+=== C2c : même requête sous le rôle de PILIQI ===
+SET
+SET
+                                                                                             QUERY PLAN                                                                                              
+-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ Bitmap Heap Scan on factures
+   Recheck Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+   Filter: (client_nom_recherche ~~ '%29999%'::text)
+   ->  Bitmap Index Scan on factures_rectifiee_unique
+         Index Cond: ((etablissement_id = ANY ((string_to_array(NULLIF(current_setting('piliqi.etablissements_lisibles'::text, true), ''::text), ','::text))::bigint[])) AND (etablissement_id = 1))
+(5 rows)
+
+RESET
+=== C2d : LIKE et % étanches ? ===
+ oprname |    proname    | proleakproof 
+---------+---------------+--------------
+ %       | similarity_op | f
+ ~~      | textlike      | f
+(2 rows)
+
+=== C10 : rôle des migrations, politique USING (true) : index trigrammes ? ===
+GRANT
+CREATE POLICY
+SET
+ set_config 
+------------
+ 1
+(1 row)
+
+SET
+                                                                                     QUERY PLAN                                                                                      
+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ CTE Scan on m
+   CTE m
+     ->  Bitmap Heap Scan on factures f
+           Recheck Cond: ((etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint) AND (client_nom_recherche ~~ '%29999%'::text))
+           ->  Bitmap Index Scan on factures_recherche_trgm_idx
+                 Index Cond: ((etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint) AND (client_nom_recherche ~~ '%29999%'::text))
+(6 rows)
+
+RESET
+DROP POLICY
+=== C11 : rôle des migrations, politique limitée à l'établissement du contexte : index trigrammes ? ===
+CREATE POLICY
+SET
+SET
+                                                             QUERY PLAN                                                              
+-------------------------------------------------------------------------------------------------------------------------------------
+ CTE Scan on m
+   CTE m
+     ->  Bitmap Heap Scan on factures f
+           Recheck Cond: (etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint)
+           Filter: (client_nom_recherche ~~ '%29999%'::text)
+           ->  Bitmap Index Scan on factures_societe_etablissement_idx
+                 Index Cond: (etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint)
+(7 rows)
+
+RESET
+DROP POLICY
+CREATE POLICY
+=== C12 : fonction SECURITY DEFINER du rôle des migrations appelée par PILIQI (politique factures_recherche_par_nom USING (true)) ===
+CREATE FUNCTION
+ALTER FUNCTION
+REVOKE
+GRANT
+LOAD
+SET
+SET
+SET
+SET
+SET
+LOG:  duration: 0.006 ms  plan:
+Query Text: SELECT set_config('piliqi.societe_id', '1', false), set_config('piliqi.etablissement_id', '1', false),
+       set_config('piliqi.etablissements_lisibles', '1', false), set_config('piliqi.etablissements_ecriture', '1', false);
+Result  (cost=0.00..0.02 rows=1 width=128)
+ set_config | set_config | set_config | set_config 
+------------+------------+------------+------------
+ 1          | 1          | 1          | 1
+(1 row)
+
+SET
+LOG:  duration: 0.011 ms  plan:
+Query Text:  SELECT lower(translate(t, 'ÀÂÄÁÃÇÉÈÊËÍÎÏÔÖÓÕÙÛÜÚŸàâäáãçéèêëíîïôöóõùûüúÿ', 'AAAAACEEEEIIIOOOOUUUUYaaaaaceeeeiiiioooouuuuy')) 
+Query Parameters: $1 = 'Client 29999'
+Result  (cost=0.00..0.01 rows=1 width=32)
+LOG:  duration: 7.317 ms  plan:
+Query Text: 
+  WITH m AS MATERIALIZED (
+    SELECT f.id FROM public.factures f
+    WHERE f.etablissement_id = NULLIF(current_setting('piliqi.etablissement_id', true), '')::bigint
+      AND f.client_nom_recherche LIKE '%' || replace(replace(replace(public.sans_casse_ni_accents(p_texte), '\', '\\'), '%', '\%'), '_', '\_') || '%'
+  ) SELECT id FROM m 
+Query Parameters: $1 = 'Client 29999'
+CTE Scan on m  (cost=974.63..974.67 rows=2 width=8)
+  CTE m
+    ->  Bitmap Heap Scan on factures f  (cost=966.75..974.63 rows=2 width=8)
+          Recheck Cond: ((etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint) AND (client_nom_recherche ~~ '%client 29999%'::text))
+          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..966.74 rows=2 width=0)
+                Index Cond: ((etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint) AND (client_nom_recherche ~~ '%client 29999%'::text))
+LOG:  duration: 8.606 ms  plan:
+Query Text: SELECT count(*) AS trouvees FROM public.factures_chercher_par_nom('Client 29999');
+Aggregate  (cost=12.75..12.76 rows=1 width=8)
+  ->  Function Scan on factures_chercher_par_nom  (cost=0.25..10.25 rows=1000 width=0)
+ trouvees 
+----------
+        1
+(1 row)
+
+LOG:  duration: 0.005 ms  plan:
+Query Text: SELECT set_config('piliqi.etablissement_id', '3', false);
+Result  (cost=0.00..0.01 rows=1 width=32)
+ set_config 
+------------
+ 3
+(1 row)
+
+LOG:  duration: 0.008 ms  plan:
+Query Text:  SELECT lower(translate(t, 'ÀÂÄÁÃÇÉÈÊËÍÎÏÔÖÓÕÙÛÜÚŸàâäáãçéèêëíîïôöóõùûüúÿ', 'AAAAACEEEEIIIOOOOUUUUYaaaaaceeeeiiiioooouuuuy')) 
+Query Parameters: $1 = 'Client 29999'
+Result  (cost=0.00..0.01 rows=1 width=32)
+LOG:  duration: 2.930 ms  plan:
+Query Text: 
+  WITH m AS MATERIALIZED (
+    SELECT f.id FROM public.factures f
+    WHERE f.etablissement_id = NULLIF(current_setting('piliqi.etablissement_id', true), '')::bigint
+      AND f.client_nom_recherche LIKE '%' || replace(replace(replace(public.sans_casse_ni_accents(p_texte), '\', '\\'), '%', '\%'), '_', '\_') || '%'
+  ) SELECT id FROM m 
+Query Parameters: $1 = 'Client 29999'
+CTE Scan on m  (cost=978.51..978.57 rows=3 width=8)
+  CTE m
+    ->  Bitmap Heap Scan on factures f  (cost=966.75..978.51 rows=3 width=8)
+          Recheck Cond: ((etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint) AND (client_nom_recherche ~~ '%client 29999%'::text))
+          ->  Bitmap Index Scan on factures_recherche_trgm_idx  (cost=0.00..966.75 rows=3 width=0)
+                Index Cond: ((etablissement_id = (NULLIF(current_setting('piliqi.etablissement_id'::text, true), ''::text))::bigint) AND (client_nom_recherche ~~ '%client 29999%'::text))
+LOG:  duration: 3.276 ms  plan:
+Query Text: SELECT count(*) AS trouvees_dans_b FROM public.factures_chercher_par_nom('Client 29999');
+Aggregate  (cost=12.75..12.76 rows=1 width=8)
+  ->  Function Scan on factures_chercher_par_nom  (cost=0.25..10.25 rows=1000 width=0)
+ trouvees_dans_b 
+-----------------
+               0
+(1 row)
+
+RESET
+=== FIN ===

@@ -1,0 +1,4 @@
+643 lignes écrites dans o-onglets.txt
+————————————————————
+ÉCRIT : {'bande_ajoutée': 160, 'bande_remplacée': 181, 'bande_retirée': 3, 'barre_div': 296, 'barre_nav': 6, 'ecrites': 341, 'onglets': 575, 'pages': 341, 'pages_bande_corrigee': 181, 'pages_barre': 302}
+décalages : 302 pages, 302 (page, partie)

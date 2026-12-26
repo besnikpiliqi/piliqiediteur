@@ -1,0 +1,9 @@
+OK    /dev/shm/vt4/head/images-module-21__F21.1-077-livre-de-police-completer-la-piece-d-identite.html : onglet [1] ; filtre « Pièce manquante » 1 ; lignes sans pièce 1
+OK    /dev/shm/vt4/head/images-module-21__F21.1-206-livre-de-police-completer-la-piece-d-identite.html : onglet [1] ; filtre « Pièce manquante » 1 ; lignes sans pièce 1
+OK    /dev/shm/vt4/head/images-module-21__N21.1-cloture-livre-police-etablissement.html : onglet [1] ; filtre « Pièce manquante » 1 ; lignes sans pièce 1
+OK    /dev/shm/vt4/head/images-module-22__F21b.3-livre-de-police-phrase-du-cabinet.html : onglet [1] ; filtre « Pièce manquante » 1 ; lignes sans pièce 1
+ÉCART /dev/shm/vt4/head/images-module-22__F21b.4-stock-et-occasions-phrase-du-cabinet.html : onglet [1] ; filtre « Pièce manquante » None ; lignes sans pièce 0
+OK    /dev/shm/vt4/head/images-module-22__N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph.html : onglet [1] ; filtre « Pièce manquante » 1 ; lignes sans pièce 1
+OK    /dev/shm/vt4/head/images-module-22__N21b.3-cloture-livre-police-etablissement-confirmation-apres.html : onglet [1] ; filtre « Pièce manquante » 1 ; lignes sans pièce 1
+OK    /dev/shm/vt4/head/images-module-22__N21b.3-cloture-livre-police-etablissement-confirmation.html : onglet [1] ; filtre « Pièce manquante » 1 ; lignes sans pièce 1
+pages qui montrent l’onglet : 8 ; écarts : 1

@@ -1,0 +1,273 @@
+administration-de-l-editeur.md:60              0 synthese                 - Ce que voient le cabinet lié et l'expert-comptable déclaré : l'état 
+cabinet-hors-des-etablissements.md:15          0 ventes-et-achats         - Le cabinet hors des établissements de son client : aucun compte d'un
+cabinet-hors-des-etablissements.md:17          2 ventes-et-achats         - Ils ne voient ni les fiches des clients, des fournisseurs, des produ
+cabinet-hors-des-etablissements.md:18          2 ventes-et-achats         - Ils voient dans leur espace tous les documents de leur client que le
+cabinet-hors-des-etablissements.md:19          2 ventes-et-achats         - Un rachat au livre de police est une pièce du journal des achats, « 
+cabinet-hors-des-etablissements.md:20          4 ventes-et-achats         - La facture d'achat « Créée par le dépôt-vente » se lit de même sous 
+cabinet-hors-des-etablissements.md:21          2 ventes-et-achats         - Ils ne saisissent rien dans un établissement (ni vente, ni achat, ni
+cabinet-hors-des-etablissements.md:22          2 ventes-et-achats         - Ni le cabinet lié ni l'expert-comptable déclaré ne voient les chiffr
+cabinet-hors-des-etablissements.md:23          2 ventes-et-achats         - « Ventes et achats » du dossier a trois vues (« Journaux », « Mois p
+cabinet-hors-des-etablissements.md:24          4 ventes-et-achats         - Le ZIP du mois d'un journal passe par la préparation du téléchargeme
+cabinet-hors-des-etablissements.md:25          4 ventes-et-achats         - Sur un rachat, le cabinet n'est alerté que quand le bon de rachat si
+cabinet-hors-des-etablissements.md:26          4 ventes-et-achats         - Les journaux suivent ceux de la comptabilité : « Ventes » (factures,
+cabinet-hors-des-etablissements.md:27          4 ventes-et-achats         - L'export d'un journal, pour un mois ou un exercice, se fait en CSV p
+cabinet-hors-des-etablissements.md:28          4 ventes-et-achats         - L'export d'un journal ne demande que la case des pièces qu'il liste,
+cabinet-hors-des-etablissements.md:29          4 ventes-et-achats         - Chemin d'une pièce (décision de Claude) : qui peut la marquer « Trai
+cabinet-hors-des-etablissements.md:30          6 ventes-et-achats         - Y comptent aussi un fichier ou un document joint ajouté à une factur
+cabinet-hors-des-etablissements.md:31          4 ventes-et-achats         - « À faire » du suivi (décision de Claude) : « Réponse de [nom] sur [
+cabinet-hors-des-etablissements.md:32          4 ventes-et-achats         - Une case fermée laisse son journal visible, grisé, « Non accordé par
+cabinet-hors-des-etablissements.md:33          4 ventes-et-achats         - Tant que le lien ou la déclaration dure, la lecture, le suivi et les
+cabinet-hors-des-etablissements.md:34          6 ventes-et-achats         - Le bandeau ne dit jamais le motif d'une suspension, ni une mise en d
+cabinet-hors-des-etablissements.md:35          4 ventes-et-achats         - Le suivi et les questions appartiennent à leur lien ou à leur déclar
+cabinet-hors-des-etablissements.md:36          2 echanges                 - Répond à une question du cabinet lié ou de l'expert-comptable déclar
+cabinet-hors-des-etablissements.md:39          2 dossiers                 - La production du cabinet (dossiers, exercices, écritures, rapprochem
+cabinet-hors-des-etablissements.md:40          4 dossiers                 - En « Tenue dans PILIQI », les écritures que le cabinet passe sont ce
+cabinet-hors-des-etablissements.md:41          2 echanges                 - Messagerie et autres échanges entre le comptable et la société : voi
+cabinet-hors-des-etablissements.md:42          2 ecritures-et-comptes     - Comptabilité des dossiers du cabinet : voir `production-comptable-du
+cabinet-hors-des-etablissements.md:43          2 paie-et-dsn              - Paie et DSN, approbation des comptes et décisions des associés, divi
+cabinets.md:17                                 0 ventes-et-achats         - Le cabinet hors des établissements de son client : voir `cabinet-hor
+cabinets.md:18                                 0 verification-du-cabinet  - Cabinets d'expertise comptable : un cabinet est une société PILIQI d
+cabinets.md:19                                 2 verification-du-cabinet  - Un cabinet s'inscrit et se valide comme toute société qui s'inscrit 
+cabinets.md:20                                 2 verification-du-cabinet  - Son code d'activité au répertoire Sirene doit être 69.20Y (NAF 2025,
+cabinets.md:21                                 2 verification-du-cabinet  - Son inscription au tableau de l'Ordre des experts-comptables est vér
+cabinets.md:22                                 4 verification-du-cabinet  - Procédure de l'éditeur (décision de Claude) : le propriétaire du cab
+cabinets.md:23                                 4 verification-du-cabinet  - Revérification (décision de Claude, option recommandée) : chaque ann
+cabinets.md:24                                 2 identite-du-cabinet      - Établissement et honoraires : comme toute société, un cabinet naît a
+cabinets.md:25                                 4 identite-du-cabinet      - Y vendent son propriétaire, là où il coche « Je vends moi-même ici »
+cabinets.md:26                                 4 identite-du-cabinet      - La fiche client de son établissement se crée depuis la lettre de mis
+cabinets.md:27                                 6 identite-du-cabinet      - « Reprendre l'identité du dossier », sur la fiche d'un client lié, r
+cabinets.md:28                                 4 identite-du-cabinet      - La facture d'honoraires arrive chez le client comme toute facture d'
+cabinets.md:29                                 4 identite-du-cabinet      - « Honoraires à facturer », les mentions de la facture d'honoraires e
+cabinets.md:30                                 2 verification-du-cabinet  - Après l'inscription, le propriétaire du cabinet arrive dans l'espace
+cabinets.md:31                                 2 verification-du-cabinet  - Un cabinet validé crée et travaille ses dossiers non liés avant sa v
+cabinets.md:32                                 2 verification-du-cabinet  - Tant qu'il est suspendu, aucun client n'accepte son invitation ni sa
+cabinets.md:33                                 2 verification-du-cabinet  - Une correction de son SIREN par la procédure de l'éditeur remet à fa
+cabinets.md:34                                 2 verification-du-cabinet  - Sa révocation, ou sa radiation de l'Ordre constatée par l'éditeur, m
+cabinets.md:35                                 4 verification-du-cabinet  - Un lien est actif de sa naissance (acceptation d'une invitation ou d
+cabinets.md:36                                 2 equipe                   - Un compte d'un cabinet appartient au cabinet, seule exception à « un
+cabinets.md:37                                 2 dossiers                 - Un expert-comptable accède à un client par le lien de son cabinet ou
+cabinets.md:38                                 2 dossiers                 - Un cabinet ne lit d'une société inscrite que ce qu'un client lié aut
+cabinets.md:41                                 2 dossiers                 - Un client est une société PILIQI de type « Entreprise » ; il ne voit
+cabinets.md:42                                 4 dossiers                 - Une société a au plus un lien actif ou une déclaration en cours, ce 
+cabinets.md:43                                 2 dossiers                 - Du côté du cabinet, seul son propriétaire voit les invitations et le
+cabinets.md:44                                 2 dossiers                 - Il invite depuis le dossier du client, uniquement par son SIREN et l
+cabinets.md:45                                 2 dossiers                 - Une invitation ou une demande sans réponse expire 7 × 24 heures aprè
+cabinets.md:46                                 4 dossiers                 - Une invitation que PILIQI rend caduque se montre au cabinet « Close 
+cabinets.md:47                                 2 dossiers                 - (a) Entreprise pas encore inscrite : PILIQI contrôle au répertoire S
+cabinets.md:48                                 4 dossiers                 - La société invitée est de type « Entreprise ». En invitant, le cabin
+cabinets.md:49                                 4 dossiers                 - L'adresse de l'invitation devient son adresse de connexion. Si elle 
+cabinets.md:50                                 4 dossiers                 - En acceptant, la personne devient propriétaire de la société, qui es
+cabinets.md:51                                 4 dossiers                 - Les données légales de la société (dénomination, forme juridique, ca
+cabinets.md:52                                 4 dossiers                 - Sur la page de son invitation, la personne choisit aussi sa formule,
+cabinets.md:53                                 2 dossiers                 - (b) Société déjà inscrite : quand le SIREN invité est déjà pris, l'i
+cabinets.md:54                                 4 dossiers                 - Une demande de rattachement reçue par une société hors de la Complèt
+cabinets.md:55                                 2 dossiers                 - Le propriétaire d'une société inscrite, dans la Complète et non rési
+cabinets.md:56                                 2 dossiers                 - Un rattachement ne valide jamais une société qui attend son code : l
+cabinets.md:57                                 2 dossiers                 - Le lien et les demandes d'une société non validée prennent fin quand
+cabinets.md:58                                 2 dossiers                 - Le téléchargement des documents par période ne lui est jamais accord
+cabinets.md:96                                 2 dossiers                 - Au plus 50 invitations et demandes de lien par cabinet sur les 24 he
+cabinets.md:98                                 0 equipe                   - Équipe du cabinet (membres, qualités, responsable du dispositif, rôl
+echanges-cabinet-client.md:15                  0 echanges                 - Échanges entre la société et son expert-comptable, cabinet lié ou ex
+echanges-cabinet-client.md:16                  2 echanges                 - Messagerie : un fil par sujet, rattaché au dossier ; un compte du ca
+echanges-cabinet-client.md:17                  2 echanges                 - Les échanges sont les questions sur les pièces (« Ventes et achats »
+echanges-cabinet-client.md:18                  2 echanges                 - Chaque nouvel échange du comptable prévient par la cloche chaque com
+echanges-cabinet-client.md:19                  2 echanges                 - Du côté du cabinet, tout membre de l'équipe du dossier écrit des mes
+echanges-cabinet-client.md:20                  4 echanges                 - Les demandes ouvertes d'un membre retiré de l'équipe restent ouverte
+echanges-cabinet-client.md:21                  2 echanges                 - Un fil, une demande ou une question du dossier qui touche la paie po
+echanges-cabinet-client.md:22                  2 echanges                 - L'expert-comptable déclaré lit et écrit les échanges « Paie » seulem
+echanges-cabinet-client.md:23                  2 echanges                 - L'expert-comptable déclaré a les mêmes échanges que le cabinet lié (
+echanges-cabinet-client.md:24                  4 echanges                 - Au rattachement, chaque fil, demande et question du dossier ouverts 
+echanges-cabinet-client.md:25                  2 echanges                 - L'« À faire » de l'accueil du cabinet rassemble aussi les échanges d
+echanges-cabinet-client.md:26                  2 echanges                 - Dans le panneau d'un établissement, tout compte qui voit une pièce l
+echanges-cabinet-client.md:27                  2 echanges                 - Les échanges (questions, demandes, fils, messages, réponses, pièces 
+echanges-cabinet-client.md:28                  2 echanges                 - Un dépôt se retire, « Retirer », tant que le comptable n'en a rien f
+echanges-cabinet-client.md:29                  2 echanges                 - À la fin du lien, une tâche de PILIQI, lancée dans la transaction de
+emails-audit-fichiers.md:34                    2 suivi-des-pieces         - L'adresse de collecte d'un dossier et la réception des e-mails vienn
+emails-audit-fichiers.md:44                    2 journaux-d-audit         - Le journal d'audit du cabinet entier se consulte par le propriétaire
+equipe-du-cabinet.md:15                        0 equipe                   - Équipe du cabinet : un cabinet n'a ni administrateur, ni responsable
+equipe-du-cabinet.md:16                        2 equipe                   - Le propriétaire seul crée, suspend, réactive, retire et réintègre le
+equipe-du-cabinet.md:17                        2 equipe                   - La double authentification est obligatoire pour tout compte d'un cab
+equipe-du-cabinet.md:18                        2 equipe                   - Qualité d'un membre du cabinet ou du propriétaire : expert-comptable
+equipe-du-cabinet.md:19                        4 equipe                   - Le propriétaire la déclare avec le n° d'inscription et le conseil ré
+equipe-du-cabinet.md:20                        4 equipe                   - Le n° d'inscription est unique dans le cabinet, jamais dans tout le 
+equipe-du-cabinet.md:21                        4 equipe                   - La radiation ou la suspension constatée par l'annuaire ou par l'édit
+equipe-du-cabinet.md:22                        4 equipe                   - Une qualité déclarée et non vérifiée ne sort jamais du cabinet : le 
+equipe-du-cabinet.md:23                        4 equipe                   - Chaque qualité, sa vérification et chacun de ses changements s'enreg
+equipe-du-cabinet.md:24                        2 equipe                   - Responsable du dispositif anti-blanchiment, seul rôle donné au nivea
+equipe-du-cabinet.md:25                        2 equipe                   - Rôles d'un dossier : signataire, chef de mission, collaborateur comp
+equipe-du-cabinet.md:26                        2 equipe                   - Signataire : un seul par dossier, responsable de la mission ; c'est 
+equipe-du-cabinet.md:27                        4 equipe                   - Un signataire est valable quand sa qualité est vérifiée et en cours 
+equipe-du-cabinet.md:28                        4 equipe                   - Il signe seul pour le cabinet la lettre de mission, l'attestation de
+equipe-du-cabinet.md:29                        4 equipe                   - Il fait seul la clôture définitive de l'exercice et vise la révision
+equipe-du-cabinet.md:30                        4 equipe                   - Il tient la vigilance anti-blanchiment du dossier : identification d
+equipe-du-cabinet.md:31                        4 equipe                   - Chaque télétransmission d'une CA3 et chaque note d'une DSN déposée h
+equipe-du-cabinet.md:32                        6 equipe                   - La CA3 passe par le partenaire EDI de PILIQI, nommé au client, et se
+equipe-du-cabinet.md:33                        2 equipe                   - Sans signataire valable, un dossier n'accepte que la collecte des pi
+equipe-du-cabinet.md:34                        4 equipe                   - Tant qu'un dossier n'a pas de signataire, chaque entrée de son « À f
+equipe-du-cabinet.md:35                        2 equipe                   - Les autres rôles d'un dossier :
+equipe-du-cabinet.md:36                        4 equipe                   - chef de mission (un au plus) : supervise, valide, vise au niveau 2, 
+equipe-du-cabinet.md:37                        6 equipe                   - Dans un dossier sans chef de mission, le signataire, qui a les droit
+equipe-du-cabinet.md:38                        4 equipe                   - collaborateur comptable : traite les pièces (les marque traitées, po
+equipe-du-cabinet.md:39                        4 equipe                   - assistant : collecte et trie les pièces, saisit en brouillard, saisi
+equipe-du-cabinet.md:40                        4 equipe                   - consultation : lit le dossier, pièces et charges comprises, sans rie
+equipe-du-cabinet.md:41                        4 equipe                   - gestionnaire de paie : la paie, la DSN et les données des salariés d
+equipe-du-cabinet.md:42                        2 equipe                   - Dans toutes les règles : « rôles qui lisent les pièces » et « rôles 
+equipe-du-cabinet.md:43                        2 equipe                   - Le téléchargement des documents par période que le client accorde se
+equipe-du-cabinet.md:44                        4 equipe                   - Dans l'onglet « Mission » du dossier, le signataire et le chef de mi
+equipe-du-cabinet.md:45                        4 equipe                   - Le client lié ne lit du temps passé que son total par mission et par
+equipe-du-cabinet.md:46                        4 equipe                   - La rentabilité d'un dossier, par mission et par exercice, est le rap
+equipe-du-cabinet.md:47                        2 equipe                   - Un membre du cabinet ne voit que les dossiers où il a un rôle, et da
+equipe-du-cabinet.md:48                        4 equipe                   - Chaque membre voit, sur chacun de ses dossiers, son rôle ; un geste 
+equipe-du-cabinet.md:49                        2 dossiers                 - La vigilance anti-blanchiment d'un dossier ne se lit que par son sig
+equipe-du-cabinet.md:50                        4 dossiers                 - Pour un client lié, le signataire reprend d'un geste, dans la vigila
+equipe-du-cabinet.md:51                        4 dossiers                 - Le propriétaire ou le responsable du dispositif fixe, dans les régla
+equipe-du-cabinet.md:52                        2 methodes-du-cabinet      - Le propriétaire règle seul les méthodes du cabinet (plans standards,
+equipe-du-cabinet.md:53                        4 methodes-du-cabinet      - Le « Journal des dossiers » réunit, pour chaque membre, l'historique
+equipe-du-cabinet.md:54                        2 equipe                   - Chaque geste sur un rôle ou une qualité s'inscrit au journal d'audit
+equipe-du-cabinet.md:55                        2 equipe                   - Un avis, jamais un refus, prévient le propriétaire sur la page de l'
+equipe-du-cabinet.md:56                        2 equipe                   - Un membre du cabinet suspendu garde ses rôles, sans accès ; un membr
+equipe-du-cabinet.md:57                        4 equipe                   - Avant de valider le retrait, le propriétaire voit les dossiers où le
+equipe-du-cabinet.md:58                        2 equipe                   - La propriété d'un cabinet se transmet comme celle d'une société, à u
+equipe-du-cabinet.md:59                        0 dossiers                 - Dossiers du cabinet : un cabinet tient ses dossiers par SIREN, liés 
+equipe-du-cabinet.md:60                        2 dossiers                 - Créer un dossier ne lit jamais les sociétés inscrites : le dossier n
+equipe-du-cabinet.md:61                        2 dossiers                 - Un dossier est non lié, en invitation, lié ou au lien terminé. L'acc
+equipe-du-cabinet.md:62                        4 dossiers                 - PILIQI peut lui proposer une équipe (lui-même signataire quand sa qu
+equipe-du-cabinet.md:63                        2 dossiers                 - Chaque dossier porte un établissement de facturation du cabinet, cho
+equipe-du-cabinet.md:64                        4 dossiers                 - Le dossier garde l'historique de ses établissements de facturation, 
+equipe-du-cabinet.md:65                        4 dossiers                 - La fiche client d'un dossier se crée par le propriétaire du cabinet 
+equipe-du-cabinet.md:66                        2 mission                  - La lettre de mission d'un nouveau dossier porte, l'une ou l'autre ex
+equipe-du-cabinet.md:67                        2 mission                  - Lettre de mission (décision de Claude) : au modèle du cabinet, elle 
+equipe-du-cabinet.md:68                        4 mission                  - Chaque lettre est une version datée ; signée des deux côtés, elle se
+equipe-du-cabinet.md:69                        4 mission                  - Le signataire signe d'abord, avec la double authentification redeman
+equipe-du-cabinet.md:70                        4 mission                  - Tant qu'aucune lettre n'est signée des deux côtés, le dossier dit « 
+equipe-du-cabinet.md:71                        2 dossiers                 - Un dossier, une invitation, une demande, un membre, une qualité, une
+equipe-du-cabinet.md:72                        2 dossiers                 - À la fin d'un lien, le dossier et son équipe restent au cabinet, san
+equipe-du-cabinet.md:73                        2 dossiers                 - PILIQI est le sous-traitant de chaque société, cabinet compris. La s
+equipe-du-cabinet.md:74                        2 dossiers                 - Dossiers, équipes, rôles et leur historique se gardent dix ans, sans
+equipe-du-cabinet.md:75                        4 dossiers                 - Les échanges avec le client (fils, messages, demandes, questions du 
+equipe-du-cabinet.md:76                        4 dossiers                 - La vigilance anti-blanchiment d'un dossier (identification du client
+equipe-du-cabinet.md:77                        4 dossiers                 - Les lettres de mission et leurs versions, les temps passés, les éché
+facture-electronique.md:28                     2 suivi-des-pieces         - Le cabinet peut recevoir, pour ses dossiers non liés, les factures d
+lois-a-relire.md:140                           0 verification-du-cabinet  ### L46 · Inscription et vérification du cabinet
+lois-a-relire.md:142                           0 verification-du-cabinet  - **S232** · Décret n° 2012-432, art. 147, 148, 151, 151-2, 151-3, 154
+lois-a-relire.md:144                           0 equipe                   ### L47 · Équipe du cabinet
+lois-a-relire.md:146                           0 equipe                   - **S228** (source non officielle) · Code monétaire et financier, L. 5
+lois-a-relire.md:148                           0 ecritures-et-comptes     ### L54 · Plan comptable, tiers et journaux (M02)
+lois-a-relire.md:150                           0 ecritures-et-comptes     - **S082** · Règlement ANC n° 2014-03 (plan comptable général) à jour 
+lois-a-relire.md:152                           0 juridique                ### L68 · Approbation et dépôt au greffe (M16)
+lois-a-relire.md:154                           0 juridique                - **S229** · Code de commerce, L. 223-26, L. 223-27, L. 223-31, L. 225
+lois-a-relire.md:155                           0 juridique                - **S230** · Code de commerce, R. 221-3 (procès-verbaux d'une SNC ; R.
+lois-a-relire.md:157                           0 paie-et-dsn              ### L71 · Social et paie (M19)
+lois-a-relire.md:159                           0 paie-et-dsn              - **S220** · Code de la sécurité sociale, R. 133-14 et R. 243-6 (Légif
+lois-a-relire.md:161                           0 juridique                ### L72 · Juridique des sociétés (M20)
+lois-a-relire.md:163                           0 juridique                - **S223** · CGI, art. 117 quater, 242 ter et 1671 C, et ann. III, art
+lois-a-relire.md:164                           0 juridique                - **S224** (source non officielle) · Code de la sécurité sociale, L. 1
+lois-a-relire.md:198                           0 methodes-du-cabinet      ### Méthodes du cabinet (lots L47, L55, L57, L63 et L69)
+lois-a-relire.md:200                           0 methodes-du-cabinet      - **W22-1** (source non officielle) · Arrêté du 30/05/2024 portant agr
+lois-a-relire.md:201                           0 methodes-du-cabinet      - **W22-2** · Décret n° 2012-432, art. 150 (rédaction du décret n° 202
+lois-a-relire.md:202                           0 methodes-du-cabinet      - **W22-3** · CGI, art. 271, II, 1, a, relu avec le CIBS : déduction d
+methodes-du-cabinet.md:15                      0 methodes-du-cabinet      - Règles communes des méthodes :
+methodes-du-cabinet.md:16                      2 methodes-du-cabinet      - Les méthodes du cabinet (modèles d'écritures, règles d'affectation, 
+methodes-du-cabinet.md:17                      2 methodes-du-cabinet      - Seul le propriétaire du cabinet les crée, les change, les désactive 
+methodes-du-cabinet.md:18                      2 methodes-du-cabinet      - Chaque changement d'une méthode crée une version datée, en ajout seu
+methodes-du-cabinet.md:19                      2 methodes-du-cabinet      - Une méthode changée, désactivée ou réactivée ne touche ni une écritu
+methodes-du-cabinet.md:20                      2 methodes-du-cabinet      - Chaque geste sur une méthode (créer, changer, désactiver, réactiver,
+methodes-du-cabinet.md:21                      2 methodes-du-cabinet      - Les modèles d'écritures et les règles d'affectation ne valent que da
+methodes-du-cabinet.md:22                      0 methodes-du-cabinet      - Modèles d'écritures :
+methodes-du-cabinet.md:23                      2 methodes-du-cabinet      - Un modèle porte un nom (100 caractères au plus), un libellé d'écritu
+methodes-du-cabinet.md:24                      2 methodes-du-cabinet      - Dans « Écritures » d'un dossier, « Depuis un modèle », pour les rôle
+methodes-du-cabinet.md:25                      2 methodes-du-cabinet      - Un modèle ne crée d'écriture qu'à son application, une date à la foi
+methodes-du-cabinet.md:26                      0 methodes-du-cabinet      - Règles d'affectation :
+methodes-du-cabinet.md:27                      2 methodes-du-cabinet      - Une règle porte un nom (100 caractères au plus), son rang, ses condi
+methodes-du-cabinet.md:28                      2 methodes-du-cabinet      - Une règle ne propose jamais de TVA : une opération qui en porte une 
+methodes-du-cabinet.md:29                      2 methodes-du-cabinet      - Une règle ne crée rien : dans « Banque » d'un dossier, pour une opér
+methodes-du-cabinet.md:30                      2 methodes-du-cabinet      - « Valider », seule ou dans « Valider les [n] propositions prêtes », 
+methodes-du-cabinet.md:31                      2 methodes-du-cabinet      - Règles du dossier : le chef de mission et le signataire d'un dossier
+methodes-du-cabinet.md:32                      0 methodes-du-cabinet      - Réglage des cycles de révision :
+methodes-du-cabinet.md:33                      2 methodes-du-cabinet      - Le réglage du cabinet part de celui de PILIQI, référentiel daté du s
+methodes-du-cabinet.md:34                      2 methodes-du-cabinet      - Un cycle porte un nom (60 caractères au plus), son rang, ses racines
+methodes-du-cabinet.md:35                      2 methodes-du-cabinet      - Chaque contrôle de PILIQI (voir `comptabilite-cloture-banque-et-tres
+methodes-du-cabinet.md:36                      2 methodes-du-cabinet      - Le propriétaire règle aussi, datés, en ajout seul : le pourcentage d
+methodes-du-cabinet.md:37                      2 methodes-du-cabinet      - La révision d'un exercice suit la version du réglage en vigueur tant
+methodes-du-cabinet.md:38                      0 controles-et-revision    - Seuil de signification d'un exercice :
+methodes-du-cabinet.md:39                      2 controles-et-revision    - Facultatif, il se fixe par le chef de mission ou le signataire, dans
+methodes-du-cabinet.md:40                      2 controles-et-revision    - Il ne change plus dès qu'une feuille de l'exercice est visée au nive
+methodes-du-cabinet.md:41                      0 controles-et-revision    - Feuille maîtresse d'un cycle :
+methodes-du-cabinet.md:42                      2 controles-et-revision    - Chaque cycle d'un exercice révisé a sa feuille maîtresse, page du do
+methodes-du-cabinet.md:43                      2 controles-et-revision    - Tant qu'un visa ne la fige pas, ses soldes se lisent à l'ouverture d
+methodes-du-cabinet.md:44                      2 controles-et-revision    - État d'une ligne : un compte des classes 1 à 5 est « À justifier » q
+methodes-du-cabinet.md:45                      2 controles-et-revision    - La revue analytique de l'exercice réunit les lignes des classes 6 et
+methodes-du-cabinet.md:46                      2 controles-et-revision    - Un contrôle du cycle en anomalie s'explique par écrit sur la feuille
+methodes-du-cabinet.md:47                      2 controles-et-revision    - Une feuille sans aucune ligne est « Sans objet » et ne se vise pas (
+methodes-du-cabinet.md:48                      0 controles-et-revision    - Visas de la révision :
+methodes-du-cabinet.md:49                      2 controles-et-revision    - Niveau 1, par le collaborateur comptable, quand aucune ligne n'est «
+methodes-du-cabinet.md:50                      2 controles-et-revision    - Un niveau se vise par le titulaire de son rôle dans le dossier ; san
+methodes-du-cabinet.md:51                      2 controles-et-revision    - Chaque visa porte son jeton unique et s'inscrit au journal d'audit d
+methodes-du-cabinet.md:52                      2 controles-et-revision    - Une feuille visée dont un solde lu diffère de sa dernière version, o
+methodes-du-cabinet.md:53                      2 controles-et-revision    - Le chef de mission ou le signataire rouvre une feuille visée avec un
+methodes-du-cabinet.md:54                      2 controles-et-revision    - Quand la lettre de mission signée du dossier prévoit la présentation
+methodes-du-cabinet.md:55                      2 controles-et-revision    - Dans la vue miroir de « Mon cabinet », le client lié lit de la révis
+methodes-du-cabinet.md:56                      0 methodes-du-cabinet      - Modèles de lettres de mission :
+methodes-du-cabinet.md:57                      2 methodes-du-cabinet      - Le cabinet a un ou plusieurs modèles, chacun avec un nom (100 caract
+methodes-du-cabinet.md:58                      2 methodes-du-cabinet      - Pour la présentation des comptes, le modèle porte aussi, chacune en 
+methodes-du-cabinet.md:59                      2 methodes-du-cabinet      - PILIQI ne remplit que ce que le dossier sait (identité du cabinet, s
+methodes-du-cabinet.md:60                      2 mission                  - « Préparer la lettre », par le chef de mission ou le signataire, fai
+methodes-du-cabinet.md:61                      2 mission                  - Une nouvelle version d'une lettre part de la précédente ; « Repartir
+missions-du-cabinet.md:15                      0 mission                  - Missions d'un dossier (décision de Claude) : les onglets « Paie et D
+missions-du-cabinet.md:16                      2 mission                  - Une mission juridique ou de conseil, dans une lettre qui ne prévoit 
+missions-du-cabinet.md:17                      2 mission                  - PILIQI ne paie aucune dette du client : un paiement de cotisations o
+missions-du-cabinet.md:18                      0 paie-et-dsn              - Où vivent la paie et la vie sociale (décision de Claude, option reco
+missions-du-cabinet.md:19                      0 paie-et-dsn              - Paie (décision de Claude, option recommandée) : PILIQI ne calcule au
+missions-du-cabinet.md:20                      2 paie-et-dsn              - Pour chaque mois et chaque établissement employeur, un établissement
+missions-du-cabinet.md:21                      2 paie-et-dsn              - Déposent : le propriétaire, l'expert-comptable déclaré sous le parta
+missions-du-cabinet.md:22                      2 paie-et-dsn              - L'écriture de paie se saisit au brouillard depuis le journal de paie
+missions-du-cabinet.md:23                      2 paie-et-dsn              - Les variables du mois se demandent et se reçoivent par un échange « 
+missions-du-cabinet.md:25                      2 paie-et-dsn              - Les pièces de paie se gardent dix ans, le double des bulletins jamai
+missions-du-cabinet.md:26                      2 paie-et-dsn              - PILIQI ne lit, n'extrait, n'affiche ni ne cherche jamais le numéro d
+missions-du-cabinet.md:27                      0 paie-et-dsn              - DSN (décision de Claude) : la DSN d'un mois est due le 5 du mois sui
+missions-du-cabinet.md:28                      2 paie-et-dsn              - Chaque DSN d'un mois et d'un établissement employeur est « à déposer
+missions-du-cabinet.md:29                      2 paie-et-dsn              - Un dépôt fait hors de PILIQI se note avec sa date et son compte rend
+missions-du-cabinet.md:30                      2 paie-et-dsn              - Les organismes prélèvent les cotisations et le prélèvement à la sour
+missions-du-cabinet.md:31                      2 paie-et-dsn              - Le canal par lequel une DSN partirait de PILIQI attend l'éditeur : t
+missions-du-cabinet.md:32                      0 juridique                - Approbation des comptes et décisions des associés (décision de Claud
+missions-du-cabinet.md:34                      2 juridique                - PILIQI ne tient pas les registres légaux et ne fait signer aucun pro
+missions-du-cabinet.md:35                      2 juridique                - Le délai passé sans décision déposée ni, pour l'associé unique dirig
+missions-du-cabinet.md:36                      2 juridique                - Les formalités (dépôt des comptes, bénéficiaires effectifs, modifica
+missions-du-cabinet.md:43                      0 conseil-et-is            - Impôt sur les sociétés (décision de Claude) : l'estimation de l'impô
+missions-du-cabinet.md:44                      2 conseil-et-is            - Les acomptes sont ceux que le cabinet a calculés sur le dernier exer
+missions-du-cabinet.md:45                      2 conseil-et-is            - Le chef de mission ou le signataire remet l'estimation ; une estimat
+missions-du-cabinet.md:46                      0 conseil-et-is            - Foyer fiscal d'un dirigeant (décision de Claude ; ce que tient son d
+missions-du-cabinet.md:47                      2 conseil-et-is            - Il ne tient que des pièces, des notes et des échéances (déclaration 
+missions-du-cabinet.md:48                      0 conseil-et-is            - Conseil, missions particulières et déclarations complémentaires (déc
+missions-du-cabinet.md:50                      0 juridique                - Le menu de l'espace du cabinet a, après « Portefeuille », une entrée
+production-comptable-du-cabinet.md:15          0 ecritures-et-comptes     - Comptabilité d'un dossier du cabinet (suite de « Le cabinet hors des
+production-comptable-du-cabinet.md:16          2 ecritures-et-comptes     - Le cabinet tient dans le dossier la comptabilité d'un client non lié
+production-comptable-du-cabinet.md:17          2 ecritures-et-comptes     - Cette comptabilité suit le même code et les mêmes règles que celle d
+production-comptable-du-cabinet.md:18          2 ecritures-et-comptes     - Son plan de comptes est le plan standard du cabinet, que son proprié
+production-comptable-du-cabinet.md:19          4 ecritures-et-comptes     - Le plan standard d'un cabinet part de la liste datée des comptes de 
+production-comptable-du-cabinet.md:20          2 ecritures-et-comptes     - Chacun de ses mois se fige pour toujours, comme ceux de la société, 
+production-comptable-du-cabinet.md:21          2 ecritures-et-comptes     - Le nom d'un compte auxiliaire du dossier (`CompAuxLib`) est celui qu
+production-comptable-du-cabinet.md:22          2 ecritures-et-comptes     - Elle se garde dix ans à compter de la clôture de l'exercice qu'elle 
+production-comptable-du-cabinet.md:23          0 suivi-des-pieces         - « Tenue par mon cabinet » (décision de Claude, option recommandée) :
+production-comptable-du-cabinet.md:24          2 suivi-des-pieces         - Chaque document de PILIQI que le lien ouvre donne, dans « Pièces » d
+production-comptable-du-cabinet.md:25          2 cloture                  - Le FEC de l'exercice passe, avant sa remise, les contrôles du FEC de
+production-comptable-du-cabinet.md:26          0 cloture                  - FEC d'un dossier : il suit le tableau de l'article A. 47 A-1 du LPF 
+production-comptable-du-cabinet.md:27          0 banque                   - « Recettes et dépenses » d'un dossier au régime de la déclaration co
+production-comptable-du-cabinet.md:28          0 honoraires-et-temps      - Honoraires du cabinet (décision de Claude, option recommandée) : la 
+production-comptable-du-cabinet.md:29          2 honoraires-et-temps      - La facture d'honoraires est une facture ordinaire de cet établisseme
+production-comptable-du-cabinet.md:30          2 honoraires-et-temps      - Un cabinet qui prélève ses honoraires le fait hors de PILIQI, par sa
+production-comptable-du-cabinet.md:31          0 echeancier               - Échéances d'un dossier (décision de Claude) : chaque dossier a ses é
+production-comptable-du-cabinet.md:32          2 echeancier               - Chacune est « à faire », « faite » (liée à la déclaration acceptée, 
+production-comptable-du-cabinet.md:33          2 echeancier               - Passée sans dépôt, elle entre dans l'« À faire » du chef de mission 
+production-comptable-du-cabinet.md:34          2 echeancier               - Règles légales : liasse et déclaration de résultat de l'impôt sur le
+production-comptable-du-cabinet.md:35          0 cloture                  - Livrables de fin d'exercice (décision de Claude) :
+production-comptable-du-cabinet.md:36          2 cloture                  - Ordre : les comptes arrêtés (voir `comptabilite-cloture-banque-et-tr
+production-comptable-du-cabinet.md:37          2 cloture                  - « Remettre au client », par le chef de mission ou le signataire, cop
+production-comptable-du-cabinet.md:38          2 cloture                  - En « Tenue par mon cabinet », les comptes annuels et la liasse remis
+production-comptable-du-cabinet.md:39          2 cloture                  - PILIQI ne dépose ni la liasse, ni la déclaration de résultats, ni le
+tableau-de-bord.md:50                          2 accueil                  - Production du cabinet, dans l'« À faire » (décision de Claude) : au 
+tableau-de-bord.md:51                          2 accueil                  - Autres missions, dans l'« À faire » (décision de Claude) : chaque en
+tableau-de-bord.md:52                          4 accueil                  - DSN, au lieu du chef de mission : au tableau de bord du cabinet pour
+tableau-de-bord.md:53                          4 accueil                  - Vie sociale, aussi au juriste et au signataire du dossier, à l'exper
+tableau-de-bord.md:90                          0 accueil                  - Accueil de l'espace d'un cabinet d'expertise comptable : un bloc « V
+tableau-de-bord.md:91                          2 accueil                  - Dans un cabinet d'expertise comptable, les entrées de l'« À faire » 

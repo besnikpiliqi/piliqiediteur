@@ -1,0 +1,38 @@
+Ajouter une adresse IP autorisée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Ajouter une adresse IP autorisée : le formulaire du geste à deux : l'adresse, sa désignation et le code de l'application d'authentification, avant « Préparer » (administration-de-l-editeur.md l. 30 et l. 72).
+Ajout · l'ajout d'une adresse à la liste est un geste à deux : il se prépare ici, un autre opérateur l'approuve depuis sa propre session dans les 24 heures, double authentification redemandée (administration-de-l-editeur.md l. 26 et l. 30).
+Ajout · chaque administrateur de l'éditeur est alerté d'une adresse nouvelle de la liste (administration-de-l-editeur.md l. 72).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 3
+Ouvertures 2
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Ajouter une adresse IP autorisée
+Geste à deux opérateurs, mot de passe et code redemandés
+Ajouter une adresse IP autorisée
+Adresse
+203.0.113.27
+Une adresse, ou une plage comme 198.51.100.0/28.
+Désignation
+Poste de l'Opérateur C
+Hors de la liste, l'adresse de l'éditeur rend « Page introuvable. ». Chaque administrateur de l'éditeur est alerté quand une adresse s'ajoute à la liste.
+Ce geste se prépare ici ; un autre opérateur l'approuve depuis sa propre session, dans les 24 heures, sinon il échoit.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Préparer Annuler

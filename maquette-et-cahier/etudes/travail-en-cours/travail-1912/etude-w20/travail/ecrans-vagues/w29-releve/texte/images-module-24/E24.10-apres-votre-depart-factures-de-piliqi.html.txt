@@ -1,0 +1,56 @@
+Après votre départ : les factures de PILIQI
+Annotation de maquette · ne se code pas
+Ajout · Page « Après votre départ » de la société résiliée, vue par J. Masson, propriétaire : les factures de PILIQI et ce qui retarde « Effacer maintenant ».
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · section « Factures de PILIQI » : « Vos factures d'abonnement restent téléchargeables ici ; l'éditeur les garde dix ans. » (abonnements.md l. 48).
+Ajout · si un reste est dû : « Votre export et votre attestation ne dépendent pas de ce paiement. » (abonnements.md l. 75).
+Ajout · sous « Effacer maintenant », tant que la réception continue : « Possible quand votre nouvelle plateforme agréée reçoit vos factures, ou à partir du 15/11/2028. » (donnees-personnelles.md l. 51 ; caisse-et-clotures.md l. 147).
+D7 · les pièces de l'éditeur se gardent dix ans, même après « Effacer maintenant » (caisse-et-clotures.md l. 143).
+Données fixes · Troc Multimédia (J. Masson), résiliée le 15/11/2027, est la société de N21.8 ; sa dernière facture couvre 15 jours : 24,50 € HT, 4,90 € de TVA, 29,40 € TTC ; la série et le numéro sont inventés.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Après votre départ
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Après votre départ
+Troc Multimédia
+Résiliée · conservation légale. Votre société a résilié son abonnement le 15/11/2027 : elle se lit encore, mais aucune vente ne s'y fait plus.
+Export complet
+Prêt · l'export complet a été préparé le 02/12/2027.
+Télécharger l'export complet
+Factures de PILIQI
+Vos factures d'abonnement restent téléchargeables ici ; l'éditeur les garde dix ans.
+29,40 € TTC restent dus · facture T5N9XW2K7QDV4M8R-000011 du 01/12/2027, échéance le 15/12/2027. Votre export et votre attestation ne dépendent pas de ce paiement.
+Régler maintenant Voir les factures de PILIQI
+Après votre départ
+Choisissez ce que devient votre société dans PILIQI. Le choix s'inscrit au journal de l'éditeur.
+[CHAMP ] Garder jusqu'aux délais légaux (choix par défaut) · chaque donnée reste jusqu'au terme que la loi lui donne : documents et comptabilité dix ans, pièces de paie dix ans, identité du livre de police dix ans après l'inscription.
+[CHAMP ] Effacer maintenant · votre instruction écrite : toutes les données de votre activité s'effacent aussitôt ; il ne reste que la ligne de la société et de ses établissements (SIREN, SIRET, codes, dates d'inscription, de résiliation et d'effacement) et les pièces propres de PILIQI. Possible quand votre nouvelle plateforme agréée reçoit vos factures, ou à partir du 15/11/2028 : PILIQI reçoit vos factures jusque-là.
+Enregistrer mon choix

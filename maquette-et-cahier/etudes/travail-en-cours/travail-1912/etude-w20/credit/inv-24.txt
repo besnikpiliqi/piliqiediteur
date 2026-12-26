@@ -1,0 +1,4 @@
+partie 24 : 140 pages (0 retirées écartées), 4214 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2583 (61 %) ; à décider : 1631 (39 %) en 175 gestes distincts
+  par règle : {"5": 570, "3": 1890, "7": 71, "4": 40, "2": 10, "6": 2}
+  5.9 s

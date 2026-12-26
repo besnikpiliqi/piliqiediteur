@@ -1,0 +1,119 @@
+Fichier des écritures · EI au BNC · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Fichier des écritures · EI au BNC : la page « Fichier des écritures » de A. Marchal, propriétaire de STUDIO MARCHAL : les écritures de l'exercice en cours au 03/12/2027, les premières lignes de l'extraction, la description du FEC (comptabilite.md l. 72).
+Ajout · le FEC se produit pour un exercice clos ; l'exercice ouvert donne « Écritures de l'exercice en cours », dix-huit champs séparés par une tabulation ; un brouillard n'entre pas dans l'extraction (comptabilite.md l. 72).
+Ajout · description du FEC : « Comptabilité tenue par PILIQI · description », en PDF ; PILIQI en produit une nouvelle version à chaque changement de ses règles de génération (comptabilite.md l. 76 ; comptabilite.md l. 77).
+Ajout · les premières lignes sont les à-nouveaux de l'exercice 2027 : la tablette graphique (compte 2183, 600,00), son amortissement déjà constaté (28183, 100,00) et le compte de l'exploitant (108, 500,00) ; le nombre de lignes et d'écritures est un exemple inventé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Fichier des écritures
+Télécharger la description (PDF)
+Le FEC se produit pour un exercice clos.
+Écritures de l'exercice en cours
+Ouvert
+Extraction 412 lignes · 138 écritures validées
+Au 03/12/2027
+Nom du fichier ecritures-exercice-en-cours.txt
+Brouillards Aucun : un brouillard n'entre pas dans l'extraction
+Télécharger les écritures
+Premières lignes
+JournalCode
+JournalLib
+EcritureNum
+EcritureDate
+CompteNum
+CompteLib
+CompAuxNum
+CompAuxLib
+PieceRef
+PieceDate
+EcritureLib
+Debit
+Credit
+EcritureLet
+DateLet
+ValidDate
+Montantdevise
+Idevise
+AN
+À-nouveaux
+000001
+20270101
+2183
+Matériel de bureau et matériel informatique
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+600,00
+0,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+28183
+Amortissements du matériel de bureau et du matériel informatique
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+0,00
+100,00
+–
+–
+20270101
+–
+–
+AN
+À-nouveaux
+000001
+20270101
+108
+Compte de l'exploitant
+–
+–
+Bilan d'ouverture
+20270101
+Bilan d'ouverture · repris du FEC de l'exercice 2026
+0,00
+500,00
+–
+–
+20270101
+–
+–
+Lignes 1 à 3 sur 412.
+Description du FEC
+Les champs, les journaux, les codes et les valeurs convenues, dans « Comptabilité tenue par PILIQI · description », version du 12/12/2026.
+Télécharger la description (PDF)

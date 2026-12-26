@@ -1,0 +1,866 @@
+{
+ "lot": "W20m",
+ "ecrans": [
+  {
+   "id": "E054",
+   "ecran": "« Comptes » de Troc Multimédia, vu par J. Masson",
+   "page_nouvelle": "N21.3-comptes-troc-multimedia-vu-j-masson",
+   "dossier": "images-module-21",
+   "nb_boutons": 11,
+   "parties": {
+    "21": 11
+   },
+   "depart": {
+    "page": "E21.3-084-remunerations-pieces-d-un-salarie",
+    "chemin": "images-module-1d/images-module-21-E21.3-084-remunerations-pieces-d-un-salarie.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Comptes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l’écran « Comptes » n’est dessiné que pour S. Haddad ; aucune page du compte de J. Masson",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie »"
+    },
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie » (administrateur d’une sélection)"
+    },
+    {
+     "page": "09:E9.10-comptes-autorisations-facture-electronique",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes et rôles · autorisations de la facture électronique"
+    },
+    {
+     "page": "2:T9-transmission-en-attente",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Transmission · en attente, vue du propriétaire"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "21",
+     "page": "E21.3-084-remunerations-pieces-d-un-salarie-fenetre",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "F21.3-E18.3-remunerations-pieces-et-dsn",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "N21.8-apres-votre-depart-export-en-preparation",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "N21.8-apres-votre-depart-export-pret",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "N21.8-effacer-maintenant",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "N21.9-pdf-attestation-de-depart",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "N21.11-pieces-d-un-salarie-expire-societe",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "N21.11-pieces-d-un-salarie-inconnu-societe",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "N21.11-pieces-d-un-salarie-preparation-societe",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    },
+    {
+     "partie": "21",
+     "page": "N21.11-pieces-d-un-salarie-pret-societe",
+     "libelle": "Comptes",
+     "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia"
+    }
+   ]
+  },
+  {
+   "id": "E151",
+   "ecran": "Fenêtre « Créer un administrateur »",
+   "page_nouvelle": "N9.10-fenetre-creer-administrateur",
+   "dossier": "images-module-21",
+   "nb_boutons": 3,
+   "parties": {
+    "09": 1,
+    "21": 2
+   },
+   "depart": {
+    "page": "E9.10-comptes-autorisations-facture-electronique",
+    "chemin": "images-module-1d/images-module-09-E9.10-comptes-autorisations-facture-electronique.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Créer un administrateur N",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre cette fenêtre",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "21",
+     "page": "E21.2-101-comptes-colonne-paie",
+     "libelle": "Créer un administrateur N",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "21",
+     "page": "E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+     "libelle": "Créer un administrateur N",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E215",
+   "ecran": "« Comptes » de la société, vu par C. Lemoine (administrateur de tous les établissements)",
+   "page_nouvelle": "N21.3-comptes-societe-vu-c-lemoine-administrateur-tous",
+   "dossier": "images-module-21",
+   "nb_boutons": 2,
+   "parties": {
+    "21": 2
+   },
+   "depart": {
+    "page": "E21.3-084-remunerations-administrateur-d-une-selection",
+    "chemin": "images-module-1d/images-module-21-E21.3-084-remunerations-administrateur-d-une-selection.html",
+    "compte": "CL C. Lemoine Administrateur · SAS Mobile Express",
+    "libelle": "Comptes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l’écran « Comptes » n’est dessiné que pour S. Haddad ; aucune page du compte de C. Lemoine",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie »"
+    },
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie » (administrateur d’une sélection)"
+    },
+    {
+     "page": "09:E9.10-comptes-autorisations-facture-electronique",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes et rôles · autorisations de la facture électronique"
+    },
+    {
+     "page": "2:T9-transmission-en-attente",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Transmission · en attente, vue du propriétaire"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "21",
+     "page": "N21.1-donnees-personnelles-compte-sans-acces",
+     "libelle": "Comptes",
+     "compte": "CL C. Lemoine Administrateur · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E331",
+   "ecran": "« Comptes » de Lebrun Mobile, vu par N. Lebrun",
+   "page_nouvelle": "N21.1-comptes-lebrun-mobile-vu-n-lebrun",
+   "dossier": "images-module-21",
+   "nb_boutons": 1,
+   "parties": {
+    "21": 1
+   },
+   "depart": {
+    "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+    "chemin": "images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+    "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+    "libelle": "Comptes",
+    "zone": "menu",
+    "a_fenetre": true
+   },
+   "raison": "règle 7 : l’écran « Comptes » n’est dessiné que pour S. Haddad ; aucune page du compte de N. Lebrun",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie »"
+    },
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie » (administrateur d’une sélection)"
+    },
+    {
+     "page": "09:E9.10-comptes-autorisations-facture-electronique",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes et rôles · autorisations de la facture électronique"
+    },
+    {
+     "page": "2:T9-transmission-en-attente",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Transmission · en attente, vue du propriétaire"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E332",
+   "ecran": "Clôture du livre de police d’un établissement",
+   "page_nouvelle": "N21.1-cloture-livre-police-etablissement",
+   "dossier": "images-module-21",
+   "nb_boutons": 1,
+   "parties": {
+    "21": 1
+   },
+   "depart": {
+    "page": "F21.1-077-livre-de-police-completer-la-piece-d-identite",
+    "chemin": "images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html",
+    "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+    "libelle": "Clore",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la clôture d’un livre de police (même décision qu’en partie 12)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E333",
+   "ecran": "« Comptes » d’Atelier Morel, vu par J. Morel",
+   "page_nouvelle": "N21.3-comptes-atelier-morel-vu-j-morel",
+   "dossier": "images-module-21",
+   "nb_boutons": 1,
+   "parties": {
+    "21": 1
+   },
+   "depart": {
+    "page": "F21.3-E18.3-remunerations-atelier-morel",
+    "chemin": "images-module-21/F21.3-E18.3-remunerations-atelier-morel.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Comptes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l’écran « Comptes » n’est dessiné que pour S. Haddad ; aucune page du compte de J. Morel",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie »"
+    },
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie » (administrateur d’une sélection)"
+    },
+    {
+     "page": "09:E9.10-comptes-autorisations-facture-electronique",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes et rôles · autorisations de la facture électronique"
+    },
+    {
+     "page": "2:T9-transmission-en-attente",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Transmission · en attente, vue du propriétaire"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E334",
+   "ecran": "« Données personnelles » d’Atelier Morel, vu par J. Morel",
+   "page_nouvelle": "N21.3-donnees-personnelles-atelier-morel-vu-j-morel",
+   "dossier": "images-module-21",
+   "nb_boutons": 1,
+   "parties": {
+    "21": 1
+   },
+   "depart": {
+    "page": "F21.3-E18.3-remunerations-atelier-morel",
+    "chemin": "images-module-21/F21.3-E18.3-remunerations-atelier-morel.html",
+    "compte": "JM J. Morel Propriétaire · SAS Atelier Morel",
+    "libelle": "Données personnelles",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la page « Données personnelles » n’est dessinée que pour S. Haddad ; aucune page du compte de J. Morel",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "21:N21.1-contrat-de-sous-traitance",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Données personnelles : contrat de sous-traitance"
+    },
+    {
+     "page": "21:N21.1-donnees-personnelles-aucune-demande",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Données personnelles : aucune demande"
+    },
+    {
+     "page": "21:N21.1-donnees-personnelles-cabinet",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Données personnelles : espace du cabinet"
+    },
+    {
+     "page": "21:N21.1-donnees-personnelles-demandes",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Données personnelles : les demandes"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E335",
+   "ecran": "« Comptes » d’Atelier Morel, vu par N. Bernard (administrateur)",
+   "page_nouvelle": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu",
+   "dossier": "images-module-21",
+   "nb_boutons": 1,
+   "parties": {
+    "21": 1
+   },
+   "depart": {
+    "page": "F21.3-E18.3-remunerations-correction-acces",
+    "chemin": "images-module-1d/images-module-21-F21.3-E18.3-remunerations-correction-acces.html",
+    "compte": "NB N. Bernard Administrateur · SAS Atelier Morel",
+    "libelle": "Comptes",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : l’écran « Comptes » n’est dessiné que pour S. Haddad ; aucune page du compte de N. Bernard",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie »"
+    },
+    {
+     "page": "21:E21.2-101-comptes-colonne-paie-administrateur-d-une-selection",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes : colonne « Paie » (administrateur d’une sélection)"
+    },
+    {
+     "page": "09:E9.10-comptes-autorisations-facture-electronique",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Comptes et rôles · autorisations de la facture électronique"
+    },
+    {
+     "page": "2:T9-transmission-en-attente",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Transmission · en attente, vue du propriétaire"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E336",
+   "ecran": "« Données personnelles » d’Atelier Morel, vu par N. Bernard (administrateur)",
+   "page_nouvelle": "N21.3-donnees-personnelles-atelier-morel-vu-n-bernard",
+   "dossier": "images-module-21",
+   "nb_boutons": 1,
+   "parties": {
+    "21": 1
+   },
+   "depart": {
+    "page": "F21.3-E18.3-remunerations-correction-acces",
+    "chemin": "images-module-1d/images-module-21-F21.3-E18.3-remunerations-correction-acces.html",
+    "compte": "NB N. Bernard Administrateur · SAS Atelier Morel",
+    "libelle": "Données personnelles",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "règle 7 : la page « Données personnelles » n’est dessinée que pour S. Haddad ; aucune page du compte de N. Bernard",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "21:N21.1-contrat-de-sous-traitance",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Données personnelles : contrat de sous-traitance"
+    },
+    {
+     "page": "21:N21.1-donnees-personnelles-aucune-demande",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Données personnelles : aucune demande"
+    },
+    {
+     "page": "21:N21.1-donnees-personnelles-cabinet",
+     "compte": "CD Claire D. Propriétaire du cabinet",
+     "titre": "Données personnelles : espace du cabinet"
+    },
+    {
+     "page": "21:N21.1-donnees-personnelles-demandes",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Données personnelles : les demandes"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E337",
+   "ecran": "Fenêtre « Noter une demande » de l’espace du cabinet",
+   "page_nouvelle": "N21.1-fenetre-noter-demande-espace-cabinet",
+   "dossier": "images-module-21",
+   "nb_boutons": 1,
+   "parties": {
+    "21": 1
+   },
+   "depart": {
+    "page": "N21.1-donnees-personnelles-cabinet",
+    "chemin": "images-module-21/N21.1-donnees-personnelles-cabinet.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Noter une demande",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la page « Données personnelles » du cabinet n’a que la liste ; la fenêtre « Noter une demande » du cabinet n’est dessinée que pour une société (règle 7 : pas de lien d’un cabinet vers une société)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E338",
+   "ecran": "Après votre départ : les données de l’activité effacées (il ne reste que la ligne de la société)",
+   "page_nouvelle": "N21.8-apres-votre-depart-donnees-activite-effacees-il",
+   "dossier": "images-module-21",
+   "nb_boutons": 1,
+   "parties": {
+    "21": 1
+   },
+   "depart": {
+    "page": "N21.8-effacer-maintenant",
+    "chemin": "images-module-21/N21.8-effacer-maintenant.html",
+    "compte": "JM J. Masson Propriétaire · SARL Troc Multimédia",
+    "libelle": "Effacer maintenant",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre l’état d’une société dont les données de l’activité viennent d’être effacées",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E031",
+   "ecran": "Profil après le retrait d’un appareil de confiance (la ligne disparaît)",
+   "page_nouvelle": "N2b-profil-apres-retrait-appareil-confiance-ligne-di",
+   "dossier": "images-module-2b",
+   "nb_boutons": 18,
+   "parties": {
+    "2b": 18
+   },
+   "depart": {
+    "page": "N14-confirmer-double-authentification",
+    "chemin": "images-module-1d/images-module-2b-N14-confirmer-double-authentification.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la liste des appareils de confiance après un retrait",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "N14-confirmer-double-authentification-attente",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "N14-confirmer-double-authentification-refus",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P13-profil-changer-application",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P13-profil-changer-application-attente",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P13-profil-changer-application-code-refuse",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P13-profil-changer-application-mot-de-passe-refuse",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P14-profil-nouveaux-codes-etape-1",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P14-profil-nouveaux-codes-etape-2",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P14-profil-nouveaux-codes-etape-2-gardes",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P14-profil-nouveaux-codes-refus",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P15-profil-appareils-connexions",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E047",
+   "ecran": "Aperçu du PDF des conditions générales (version du 03/12/2027)",
+   "page_nouvelle": "N24.9-apercu-pdf-conditions-generales-version-03-12-20",
+   "dossier": "images-module-2b",
+   "nb_boutons": 13,
+   "parties": {
+    "24": 1,
+    "2b": 12
+   },
+   "depart": {
+    "page": "E24.9-conditions-changent-prix",
+    "chemin": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Télécharger (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'aperçu d'un PDF des conditions générales",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "A3-inscription-anti-robot-echec",
+     "libelle": "Télécharger (PDF)",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "A3-inscription-anti-robot-en-cours",
+     "libelle": "Télécharger (PDF)",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "A3-inscription-proprietaire-v2",
+     "libelle": "Télécharger (PDF)",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "K1-code-saisie-v2",
+     "libelle": "Télécharger (PDF)",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "K2-code-faux-v2",
+     "libelle": "Télécharger (PDF)",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "K3-code-trop-de-saisies-v2",
+     "libelle": "Télécharger (PDF)",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "K4-code-mot-de-passe-v2",
+     "libelle": "Télécharger (PDF)",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "K5-code-validation-impossible-v2",
+     "libelle": "Télécharger (PDF)",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "C6-conditions-changent",
+     "libelle": "Télécharger (PDF)",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "C6-conditions-changent-acceptees",
+     "libelle": "Télécharger (PDF)",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P16-profil-telecharger-mes-donnees",
+     "libelle": "Télécharger (PDF)",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E105",
+   "ecran": "Liste des appareils connectés après la déconnexion d’un seul appareil",
+   "page_nouvelle": "N2b-liste-appareils-connectes-apres-deconnexion-seul",
+   "dossier": "images-module-2b",
+   "nb_boutons": 6,
+   "parties": {
+    "2b": 6
+   },
+   "depart": {
+    "page": "P15-profil-appareils-connexions",
+    "chemin": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Déconnecter",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la liste après la déconnexion d’un seul appareil (la liste vide montre seulement « tous les autres »)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "P15-profil-appareils-connexions",
+     "libelle": "Déconnecter",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P15-profil-deconnecter-tous",
+     "libelle": "Déconnecter",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P15-profil-deconnecter-tous",
+     "libelle": "Déconnecter",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P15-profil-deconnecter-tous-refus",
+     "libelle": "Déconnecter",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P15-profil-deconnecter-tous-refus",
+     "libelle": "Déconnecter",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E145",
+   "ecran": "Aperçu du PDF de la version acceptée des conditions générales (01/09/2027)",
+   "page_nouvelle": "N24.9-apercu-pdf-version-acceptee-conditions-generales",
+   "dossier": "images-module-2b",
+   "nb_boutons": 4,
+   "parties": {
+    "24": 1,
+    "2b": 3
+   },
+   "depart": {
+    "page": "E24.9-conditions-changent-prix",
+    "chemin": "images-module-1d/images-module-24-E24.9-conditions-changent-prix.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Version acceptée (PDF)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l'aperçu d'un PDF des conditions générales",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "C6-conditions-changent",
+     "libelle": "Version acceptée (PDF)",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "C6-conditions-changent-acceptees",
+     "libelle": "Version acceptée (PDF)",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "P1-profil-proprietaire-v2",
+     "libelle": "Télécharger (PDF)",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E182",
+   "ecran": "Confirmation par un code de secours à la place du code de l’application",
+   "page_nouvelle": "N2b-confirmation-code-secours-place-code-application",
+   "dossier": "images-module-2b",
+   "nb_boutons": 3,
+   "parties": {
+    "2b": 3
+   },
+   "depart": {
+    "page": "N14-confirmer-double-authentification",
+    "chemin": "images-module-1d/images-module-2b-N14-confirmer-double-authentification.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Utiliser un code de secours",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "la fenêtre n’est dessinée qu’avec le code de l’application",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "N14-confirmer-double-authentification-attente",
+     "libelle": "Utiliser un code de secours",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2b",
+     "page": "N14-confirmer-double-authentification-refus",
+     "libelle": "Utiliser un code de secours",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E183",
+   "ecran": "Aperçu du PDF d’une version des conditions générales",
+   "page_nouvelle": "N2b-apercu-pdf-version-conditions-generales",
+   "dossier": "images-module-2b",
+   "nb_boutons": 3,
+   "parties": {
+    "2b": 3
+   },
+   "depart": {
+    "page": "N11-conditions-generales",
+    "chemin": "images-module-2b/N11-conditions-generales.html",
+    "compte": "",
+    "libelle": "PDF",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d’aucune partie ne montre l’aperçu du PDF des conditions générales ; les conditions elles-mêmes sont à la page N11",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "N11-conditions-generales",
+     "libelle": "PDF",
+     "compte": ""
+    },
+    {
+     "partie": "2b",
+     "page": "N11-conditions-generales",
+     "libelle": "PDF",
+     "compte": ""
+    }
+   ]
+  },
+  {
+   "id": "E412",
+   "ecran": "Résultat du geste confirmé par le code de la double authentification (il dépend du geste qui a demandé le code)",
+   "page_nouvelle": "N2b-resultat-geste-confirme-code-double-authentifica",
+   "dossier": "images-module-2b",
+   "nb_boutons": 1,
+   "parties": {
+    "2b": 1
+   },
+   "depart": {
+    "page": "N14-confirmer-double-authentification",
+    "chemin": "images-module-1d/images-module-2b-N14-confirmer-double-authentification.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Confirmer",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "la fenêtre sert à plusieurs gestes (désactiver, changer d’application, nouveaux codes, comptes de paiement…) : aucune page ne montre ce que « Confirmer » fait ici",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E413",
+   "ecran": "Fenêtre « Télécharger mes données » de l’expert-comptable déclaré (S. Marchetti)",
+   "page_nouvelle": "N2b-fenetre-telecharger-mes-donnees-expert-comptable",
+   "dossier": "images-module-2b",
+   "nb_boutons": 1,
+   "parties": {
+    "2b": 1
+   },
+   "depart": {
+    "page": "P10-profil-expert-comptable-v2",
+    "chemin": "images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html",
+    "compte": "SM S. Marchetti Expert-comptable · SAS Maison Ferrand",
+    "libelle": "Télécharger mes données",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre est dessinée pour le propriétaire (P16) ; le compte de l’expert-comptable est du côté du cabinet : un lien de contenu ne passe pas à un compte de société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E414",
+   "ecran": "Fenêtre « Ajouter un véhicule » du profil (type, puissance, immatriculation, carte grise)",
+   "page_nouvelle": "N2b-fenetre-ajouter-vehicule-profil-type-puissance-i",
+   "dossier": "images-module-2b",
+   "nb_boutons": 1,
+   "parties": {
+    "2b": 1
+   },
+   "depart": {
+    "page": "P15-profil-appareils-connexions",
+    "chemin": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Ajouter un véhicule",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d’aucune partie ne montre cette fenêtre ; les champs sont fixés par charges-et-tva.md « Véhicule »",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

@@ -1,0 +1,1531 @@
+{
+ "partie": "cabinet/methodes-du-cabinet",
+ "ecrans": [
+  {
+   "code": "N16.7",
+   "galerie": "N16.7",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision-apres.html",
+     "titre": "Méthodes · cycle désactivé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision-avec-caisse.html",
+     "titre": "Méthodes · cycles · cycle Caisse · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision.html",
+     "titre": "Méthodes · cycles de révision · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard-apres.html",
+     "titre": "Plan standard après l’ajout · Claire D. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard.html",
+     "titre": "Ajouter une subdivision · Claire D. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-apres.html",
+     "titre": "Cycle de révision · enregistré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-refus-racine.html",
+     "titre": "Cycle de révision · racine refusée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-refus-version.html",
+     "titre": "Cycle de révision · version changée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-vide.html",
+     "titre": "Cycle de révision · nouveau · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision.html",
+     "titre": "Cycle de révision · changer · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-designer-compte-plan-standard-apres.html",
+     "titre": "Plan standard après la désignation · Claire D. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-designer-compte-plan-standard.html",
+     "titre": "Désigner un autre compte · Claire D. · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-apres.html",
+     "titre": "Modèle d’écriture · enregistré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-refus-montants.html",
+     "titre": "Modèle d’écriture · montants fixes refusés · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-refus-version.html",
+     "titre": "Modèle d’écriture · version changée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-vide.html",
+     "titre": "Modèle d’écriture · nouveau · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture.html",
+     "titre": "Modèle d’écriture · changer · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-apres.html",
+     "titre": "Règle d’affectation · enregistrée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-refus-tiers.html",
+     "titre": "Règle d’affectation · compte de tiers refusé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-refus-version.html",
+     "titre": "Règle d’affectation · version changée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-vide.html",
+     "titre": "Règle d’affectation · nouvelle · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation.html",
+     "titre": "Règle d’affectation · changer · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-apres.html",
+     "titre": "Seuils de révision · enregistrés · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-refus.html",
+     "titre": "Seuils de révision · pourcentage refusé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-vide.html",
+     "titre": "Seuils de révision · à régler · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision.html",
+     "titre": "Seuils de révision · changer · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modele-de-la-plaquette-apres.html",
+     "titre": "Modèle de la plaquette · enregistré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modele-de-la-plaquette.html",
+     "titre": "Modèle de la plaquette · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-apres.html",
+     "titre": "Méthodes · modèle de lettre enregistré · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-refus-version.html",
+     "titre": "Méthodes · modèle de lettre · version changée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-vide.html",
+     "titre": "Méthodes · modèle de lettre · nouveau · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission.html",
+     "titre": "Méthodes · modèle de lettre · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures-apres.html",
+     "titre": "Méthodes · modèle désactivé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures-vide.html",
+     "titre": "Méthodes · modèles d’écritures · aucun modèle · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures.html",
+     "titre": "Méthodes · modèles d’écritures · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission-apres.html",
+     "titre": "Méthodes · modèle de lettre désactivé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission-vide.html",
+     "titre": "Méthodes · lettres de mission · aucun modèle · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission.html",
+     "titre": "Méthodes · lettres de mission · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-plan-standard-du-cabinet.html",
+     "titre": "Plan standard du cabinet",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation-apres.html",
+     "titre": "Méthodes · règles · ordre changé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation-vide.html",
+     "titre": "Méthodes · règles d’affectation · aucune règle · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation.html",
+     "titre": "Méthodes · règles d’affectation · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Méthodes du cabinet",
+     "Seuils",
+     "Cycles",
+     "Règles du cabinet",
+     "Règles des dossiers",
+     "Couverture",
+     "Sections",
+     "Modèle",
+     "Textes communs",
+     "Types de mission",
+     "Rubriques de la mission de présentation",
+     "Ce que PILIQI remplit dans la lettre"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Rang",
+       "Cycle",
+       "Racines",
+       "Diligences",
+       "État",
+       "Gestes"
+      ],
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Compte de PILIQI",
+       "Intitulé",
+       "Vos subdivisions",
+       "Compte des propositions",
+       "Depuis le",
+       "Gestes"
+      ],
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Nom",
+       "Journal",
+       "Lignes",
+       "Version du",
+       "État",
+       "Gestes"
+      ],
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Rang",
+       "Nom",
+       "Sens",
+       "Le libellé contient",
+       "Montant",
+       "Compte proposé",
+       "État",
+       "Gestes"
+      ],
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Rang",
+       "Nom",
+       "Sens",
+       "Le libellé contient",
+       "Montant",
+       "Compte proposé",
+       "État"
+      ],
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Tâche",
+       "Cabinet ou client",
+       "Gestes"
+      ],
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Nom",
+       "Missions",
+       "Rubriques vides",
+       "Version du",
+       "État",
+       "Gestes"
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un compte",
+      "type": "search"
+     },
+     {
+      "libelle": "Nom du cabinet",
+      "type": "text",
+      "nom": "nom-cabinet"
+     },
+     {
+      "libelle": "Détail du bilan et du compte de résultat avec l’exercice précédent",
+      "type": "checkbox",
+      "nom": "plaq-detail"
+     },
+     {
+      "libelle": "Soldes intermédiaires de gestion",
+      "type": "checkbox",
+      "nom": "plaq-sig"
+     },
+     {
+      "libelle": "Page de commentaires du cabinet",
+      "type": "checkbox",
+      "nom": "plaq-comm"
+     },
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "lm-nom"
+     },
+     {
+      "libelle": "Droits et obligations de chacun",
+      "type": "textarea",
+      "nom": "tc-droits"
+     },
+     {
+      "libelle": "Renvoi au code de déontologie et aux normes de l’Ordre",
+      "type": "textarea",
+      "nom": "tc-deonto"
+     },
+     {
+      "libelle": "Étendue du mandat",
+      "type": "textarea",
+      "nom": "tc-mandat"
+     },
+     {
+      "libelle": "Durée et renouvellement",
+      "type": "textarea",
+      "nom": "tc-duree"
+     },
+     {
+      "libelle": "Conditions des honoraires",
+      "type": "textarea",
+      "nom": "tc-hono"
+     },
+     {
+      "libelle": "Conditions générales",
+      "type": "textarea",
+      "nom": "tc-cg"
+     },
+     {
+      "libelle": "Tenue de la comptabilité",
+      "type": "checkbox",
+      "nom": "tm-tenue"
+     },
+     {
+      "libelle": "Présentation des comptes annuels",
+      "type": "checkbox",
+      "nom": "tm-pres"
+     },
+     {
+      "libelle": "Ce qu’elle comprend",
+      "type": "textarea",
+      "nom": "pr-comp"
+     },
+     {
+      "libelle": "Pièces à fournir et délais",
+      "type": "textarea",
+      "nom": "pr-pieces"
+     },
+     {
+      "libelle": "Qui",
+      "type": "select",
+      "nom": "pt0",
+      "choix": [
+       "Cabinet",
+       "Client"
+      ]
+     },
+     {
+      "libelle": "Qui",
+      "type": "select",
+      "nom": "pt1",
+      "choix": [
+       "Cabinet",
+       "Client"
+      ]
+     },
+     {
+      "libelle": "Nature et objectif de la mission : ni audit ni examen limité",
+      "type": "textarea",
+      "nom": "np1"
+     },
+     {
+      "libelle": "Responsabilités de chacun",
+      "type": "textarea",
+      "nom": "np2"
+     },
+     {
+      "libelle": "Renvoi au code de déontologie et à la norme",
+      "type": "textarea",
+      "nom": "np3"
+     },
+     {
+      "libelle": "La mission ne vise pas à déceler les erreurs, actes illégaux ou autres irrégularités",
+      "type": "textarea",
+      "nom": "np4"
+     },
+     {
+      "libelle": "Limites des diligences",
+      "type": "textarea",
+      "nom": "np5"
+     },
+     {
+      "libelle": "Responsabilité de l’entité sur les informations fournies",
+      "type": "textarea",
+      "nom": "np6"
+     },
+     {
+      "libelle": "Référentiel comptable",
+      "type": "textarea",
+      "nom": "np7"
+     },
+     {
+      "libelle": "Conclusion par une attestation",
+      "type": "textarea",
+      "nom": "np8"
+     },
+     {
+      "libelle": "Déclarations fiscales",
+      "type": "checkbox",
+      "nom": "tm-decl"
+     },
+     {
+      "libelle": "Paie et DSN",
+      "type": "checkbox",
+      "nom": "tm-paie"
+     },
+     {
+      "libelle": "Ce qu’elle comprend",
+      "type": "textarea",
+      "nom": "pa-comp"
+     },
+     {
+      "libelle": "Pièces à fournir et délais",
+      "type": "textarea",
+      "nom": "pa-pieces"
+     },
+     {
+      "libelle": "Qui",
+      "type": "select",
+      "nom": "pp0",
+      "choix": [
+       "Cabinet",
+       "Client"
+      ]
+     },
+     {
+      "libelle": "Qui",
+      "type": "select",
+      "nom": "pp1",
+      "choix": [
+       "Cabinet",
+       "Client"
+      ]
+     },
+     {
+      "libelle": "Clauses de l’article 28 du RGPD",
+      "type": "textarea",
+      "nom": "pa-rgpd"
+     },
+     {
+      "libelle": "Juridique",
+      "type": "checkbox",
+      "nom": "tm-jur"
+     },
+     {
+      "libelle": "Conseil",
+      "type": "checkbox",
+      "nom": "tm-cons"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Le réglage des cycles dit dans quel cycle de révision chaque compte tombe : un compte appartient au cycle de sa plus longue racine. Il vaut ",
+     "CyclesRéglage du cabinet · version du 03/12/2027.Nouveau cycleRangCycleRacinesDiligencesÉtatGestes1Trésorerie50ActifChangerDésactiver2Ventes",
+     "CyclesRéglage du cabinet · version du 03/12/2027.Nouveau cycleRangCycleRacinesDiligencesÉtatGestes1Trésorerie52ActifChangerDésactiver2Caisse",
+     "CyclesRéglage de PILIQI du 20/12/2026, que vous pouvez changer.Nouveau cycleRangCycleRacinesDiligencesÉtatGestes1Trésorerie50ActifChangerDés",
+     "Les dossiers que votre cabinet tient suivent ce plan. Il part de la liste datée des comptes de PILIQI, gardée entière, et de vos subdivision",
+     "Cycle enregistré.Le réglage des cycles dit dans quel cycle de révision chaque compte tombe : un compte appartient au cycle de sa plus longue",
+     "Un modèle prépare un brouillard dans un dossier ; il ne valide rien et ne change aucune écriture déjà créée.Modèle enregistré.Nouveau modèle",
+     "Un modèle prépare un brouillard dans un dossier ; il ne valide rien et ne change aucune écriture déjà créée.Nouveau modèleNomJournalLignesVe",
+     "Un modèle prépare un brouillard dans un dossier ; il ne valide rien et ne change aucune écriture déjà créée.Nouveau modèleAucun modèle d’écr",
+     "Une règle propose un compte pour une opération bancaire sans document de PILIQI ; elle ne crée rien et ne propose jamais de TVA. Les règles ",
+     "Règles du cabinetRangNomSensLe libellé contientMontantCompte proposéÉtatGestes1Frais bancairesDébitFRAISentre 1,00 € et 60,00 €627000 Servic",
+     "Règles des dossiersEn lecture : chaque dossier règle les siennes, qui passent avant celles du cabinet.0427 SAS Atelier Morel · chef de missi",
+     "Règles du cabinetAucune règle d’affectation : créez la première.",
+     "Règles des dossiersEn lecture : chaque dossier règle les siennes, qui passent avant celles du cabinet.Aucune règle n’est réglée dans les dos",
+     "Seuils enregistrés.Le réglage des cycles dit dans quel cycle de révision chaque compte tombe : un compte appartient au cycle de sa plus long",
+     "Le modèle donne la couverture de la plaquette et les sections cochées d’office ; chaque dossier les change à la composition. Seul le proprié",
+     "CouvertureNom du cabinetLogoCE celui de vos documents de venteCECabinet ExempleNom de la sociétéComptes annuels",
+     "SectionsCes quatre sections sont toujours dans la plaquette.CouvertureSommaireAttestation de l’expert-comptableComptes annuelsBilan, compte ",
+     "ModèleNom100 caractères au plus.",
+     "Textes communsDroits et obligations de chacun 113 caractèresLe client remet ses pièces avant le 10 du mois suivant ; le cabinet répond à ses",
+     "Types de missionCocher un type de mission montre ou cache son bloc.Tenue de la comptabilitéPrésentation des comptes annuelsCe qu’elle compre",
+     "Textes communsDroits et obligations de chacunVide 0 caractèreRenvoi au code de déontologie et aux normes de l’OrdreVide 0 caractèreÉtendue d",
+     "Un modèle prépare un brouillard dans un dossier ; il ne valide rien et ne change aucune écriture déjà créée.Modèle désactivé.Nouveau modèleN",
+     "Un modèle donne les textes d’une lettre de mission ; PILIQI remplit ce que le dossier sait et n’écrit aucune clause. Une lettre déjà préparé",
+     "Règles du cabinetRangNomSensLe libellé contientMontantCompte proposéÉtatGestes1URSSAFDébitURSSAF—431000 Sécurité socialeActiveDescendreChang"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Ajouter une subdivision",
+     "intitules": [
+      "Ajouter une subdivision"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Compte de PILIQI",
+       "type": "select",
+       "nom": "parent",
+       "choix": [
+        "6226 · Honoraires",
+        "401 · Fournisseurs",
+        "411 · Clients",
+        "512 · Banques",
+        "5118 · Paiements en ligne, à encaisser",
+        "6037 · Variation des stocks de marchandises",
+        "44566 · TVA sur autres biens et services"
+       ]
+      },
+      {
+       "libelle": "Numéro de la subdivision",
+       "type": "input",
+       "nom": "numero"
+      },
+      {
+       "libelle": "Intitulé",
+       "type": "input",
+       "nom": "intitule"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Cycle de révision · Trésorerie",
+     "intitules": [
+      "Cycle de révision · Trésorerie",
+      "Programme de travail",
+      "Contrôles de PILIQI rangés dans ce cycle"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom",
+       "type": "text",
+       "nom": "c-nom"
+      },
+      {
+       "libelle": "Racines",
+       "type": "text",
+       "nom": "c-rac"
+      },
+      {
+       "libelle": "Diligence 1",
+       "type": "text",
+       "nom": "d0"
+      },
+      {
+       "libelle": "Diligence 2",
+       "type": "text",
+       "nom": "d1"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouveau cycle de révision",
+     "intitules": [
+      "Nouveau cycle de révision",
+      "Programme de travail",
+      "Contrôles de PILIQI rangés dans ce cycle"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom",
+       "type": "text",
+       "nom": "c-nom"
+      },
+      {
+       "libelle": "Racines",
+       "type": "text",
+       "nom": "c-rac"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Désigner un autre compte",
+     "intitules": [
+      "Désigner un autre compte"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nouveau compte des propositions",
+       "type": "select",
+       "nom": "compte",
+       "choix": [
+        "401000",
+        "401100"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Modèle d’écriture · Loyer mensuel",
+     "intitules": [
+      "Modèle d’écriture · Loyer mensuel"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom",
+       "type": "text",
+       "nom": "m-nom"
+      },
+      {
+       "libelle": "Libellé de l’écriture",
+       "type": "text",
+       "nom": "m-lib"
+      },
+      {
+       "libelle": "Journal proposé",
+       "type": "select",
+       "nom": "m-jr",
+       "choix": [
+        "OD",
+        "IN"
+       ]
+      },
+      {
+       "libelle": "Compte",
+       "type": "text",
+       "nom": "mc1"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "ms1",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Libellé (facultatif)",
+       "type": "text",
+       "nom": "ml1"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "mt1",
+       "choix": [
+        "Fixe",
+        "À saisir",
+        "Équilibre"
+       ]
+      },
+      {
+       "libelle": "Montant fixe",
+       "type": "text",
+       "nom": "mm1"
+      },
+      {
+       "libelle": "Compte",
+       "type": "text",
+       "nom": "mc2"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "ms2",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Libellé (facultatif)",
+       "type": "text",
+       "nom": "ml2"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "mt2",
+       "choix": [
+        "Fixe",
+        "À saisir",
+        "Équilibre"
+       ]
+      },
+      {
+       "libelle": "Montant fixe",
+       "type": "text",
+       "nom": "mm2"
+      },
+      {
+       "libelle": "Compte",
+       "type": "text",
+       "nom": "mc3"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "ms3",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Libellé (facultatif)",
+       "type": "text",
+       "nom": "ml3"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "mt3",
+       "choix": [
+        "Fixe",
+        "À saisir",
+        "Équilibre"
+       ]
+      },
+      {
+       "libelle": "Montant fixe",
+       "type": "text",
+       "nom": "mm3"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouveau modèle d’écriture",
+     "intitules": [
+      "Nouveau modèle d’écriture"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom",
+       "type": "text",
+       "nom": "m-nom"
+      },
+      {
+       "libelle": "Libellé de l’écriture",
+       "type": "text",
+       "nom": "m-lib"
+      },
+      {
+       "libelle": "Journal proposé",
+       "type": "select",
+       "nom": "m-jr",
+       "choix": [
+        "OD",
+        "IN"
+       ]
+      },
+      {
+       "libelle": "Compte",
+       "type": "text",
+       "nom": "mc1"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "ms1",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Libellé (facultatif)",
+       "type": "text",
+       "nom": "ml1"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "mt1",
+       "choix": [
+        "Fixe",
+        "À saisir",
+        "Équilibre"
+       ]
+      },
+      {
+       "libelle": "Compte",
+       "type": "text",
+       "nom": "mc2"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "ms2",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Libellé (facultatif)",
+       "type": "text",
+       "nom": "ml2"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "mt2",
+       "choix": [
+        "Fixe",
+        "À saisir",
+        "Équilibre"
+       ]
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Règle d’affectation · Loyer SCI",
+     "intitules": [
+      "Règle d’affectation · Loyer SCI"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom",
+       "type": "text",
+       "nom": "r-nom"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "r-sens",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Texte 1",
+       "type": "text",
+       "nom": "r-t1"
+      },
+      {
+       "libelle": "Texte 2 (facultatif)",
+       "type": "text",
+       "nom": "r-t2"
+      },
+      {
+       "libelle": "Texte 3 (facultatif)",
+       "type": "text",
+       "nom": "r-t3"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "r-mt",
+       "choix": [
+        "Aucun",
+        "Égal à",
+        "Entre… et…"
+       ]
+      },
+      {
+       "libelle": "Compte proposé",
+       "type": "text",
+       "nom": "r-compte"
+      },
+      {
+       "libelle": "Libellé de l’écriture (facultatif)",
+       "type": "text",
+       "nom": "r-lib"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Règle d’affectation · Frais bancaires",
+     "intitules": [
+      "Règle d’affectation · Frais bancaires"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom",
+       "type": "text",
+       "nom": "r-nom"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "r-sens",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Texte 1",
+       "type": "text",
+       "nom": "r-t1"
+      },
+      {
+       "libelle": "Texte 2 (facultatif)",
+       "type": "text",
+       "nom": "r-t2"
+      },
+      {
+       "libelle": "Texte 3 (facultatif)",
+       "type": "text",
+       "nom": "r-t3"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "r-mt",
+       "choix": [
+        "Aucun",
+        "Égal à",
+        "Entre… et…"
+       ]
+      },
+      {
+       "libelle": "De",
+       "type": "text",
+       "nom": "r-m1"
+      },
+      {
+       "libelle": "À",
+       "type": "text",
+       "nom": "r-m2"
+      },
+      {
+       "libelle": "Compte proposé",
+       "type": "text",
+       "nom": "r-compte"
+      },
+      {
+       "libelle": "Libellé de l’écriture (facultatif)",
+       "type": "text",
+       "nom": "r-lib"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Nouvelle règle d’affectation",
+     "intitules": [
+      "Nouvelle règle d’affectation"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nom",
+       "type": "text",
+       "nom": "r-nom"
+      },
+      {
+       "libelle": "Sens",
+       "type": "select",
+       "nom": "r-sens",
+       "choix": [
+        "Débit",
+        "Crédit"
+       ]
+      },
+      {
+       "libelle": "Texte 1",
+       "type": "text",
+       "nom": "r-t1"
+      },
+      {
+       "libelle": "Texte 2 (facultatif)",
+       "type": "text",
+       "nom": "r-t2"
+      },
+      {
+       "libelle": "Texte 3 (facultatif)",
+       "type": "text",
+       "nom": "r-t3"
+      },
+      {
+       "libelle": "Montant",
+       "type": "select",
+       "nom": "r-mt",
+       "choix": [
+        "Aucun",
+        "Égal à",
+        "Entre… et…"
+       ]
+      },
+      {
+       "libelle": "Compte proposé",
+       "type": "text",
+       "nom": "r-compte"
+      },
+      {
+       "libelle": "Libellé de l’écriture (facultatif)",
+       "type": "text",
+       "nom": "r-lib"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Seuils de la révision",
+     "intitules": [
+      "Seuils de la révision",
+      "Bases du seuil de signification"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Pourcentage de la revue analytique",
+       "type": "text",
+       "nom": "s-pct"
+      },
+      {
+       "libelle": "Chiffre d’affaires net",
+       "type": "checkbox",
+       "nom": "b-ca"
+      },
+      {
+       "libelle": "Pourcentage",
+       "type": "text",
+       "nom": "b-ca-p"
+      },
+      {
+       "libelle": "Total du bilan",
+       "type": "checkbox",
+       "nom": "b-bi"
+      },
+      {
+       "libelle": "Pourcentage",
+       "type": "text",
+       "nom": "b-bi-p"
+      },
+      {
+       "libelle": "Résultat de l’exercice",
+       "type": "checkbox",
+       "nom": "b-re"
+      },
+      {
+       "libelle": "Pourcentage",
+       "type": "text",
+       "nom": "b-re-p"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Ajouter une subdivision",
+     "sorte": "affiche",
+     "cible": "N16.7 · Ajouter une subdivision · Claire D. · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard-apres.html"
+    },
+    {
+     "libelle": "Ajouter une tâche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-modele-de-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "affiche",
+     "cible": "N16.7 · Cycle de révision · changer · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Changer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-cycle-de-revision-apres.html"
+    },
+    {
+     "libelle": "Changer les seuils",
+     "sorte": "affiche",
+     "cible": "N16.7 · Seuils de révision · changer · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Cycles de révision",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Cycles de révision",
+     "sorte": "affiche",
+     "cible": "N16.7 · Méthodes · cycles de révision · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard-apres.html"
+    },
+    {
+     "libelle": "Descendre",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-regle-d-affectation-apres.html"
+    },
+    {
+     "libelle": "Désactiver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Désactiver",
+     "sorte": "affiche",
+     "cible": "N16.7 · Méthodes · cycle désactivé · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-avec-caisse.html"
+    },
+    {
+     "libelle": "Désigner un autre compte",
+     "sorte": "affiche",
+     "cible": "N16.7 · Désigner un autre compte · Claire D. · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard-apres.html"
+    },
+    {
+     "libelle": "Désigner un compte",
+     "sorte": "affiche",
+     "cible": "N16.7 · Désigner un autre compte · Claire D. · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard-apres.html"
+    },
+    {
+     "libelle": "Enregistrer le modèle",
+     "sorte": "affiche",
+     "cible": "N16.7 · Modèle de la plaquette · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-modele-de-la-plaquette-apres.html"
+    },
+    {
+     "libelle": "Enregistrer le modèle",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-modele-de-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Lettres de mission",
+     "sorte": "affiche",
+     "cible": "N16.7 · Méthodes · lettres de mission · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Lettres de mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-modele-de-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Modèle de la plaquette",
+     "sorte": "affiche",
+     "cible": "N16.7 · Modèle de la plaquette · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Modèle de la plaquette",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-modele-de-la-plaquette-apres.html"
+    },
+    {
+     "libelle": "Modèles d’écritures",
+     "sorte": "affiche",
+     "cible": "N16.7 · Méthodes · modèles d’écritures · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Modèles d’écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-modele-d-ecriture-apres.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-regle-d-affectation-apres.html"
+    },
+    {
+     "libelle": "Monter",
+     "sorte": "affiche",
+     "cible": "N16.7 · Méthodes · règles · ordre changé · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-regle-d-affectation-refus-tiers.html"
+    },
+    {
+     "libelle": "Méthodes du cabinet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-modele-de-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Nouveau cycle",
+     "sorte": "affiche",
+     "cible": "N16.7 · Cycle de révision · nouveau · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Nouveau modèle",
+     "sorte": "affiche",
+     "cible": "N16.7 · Modèle d’écriture · nouveau · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-modele-d-ecriture-apres.html"
+    },
+    {
+     "libelle": "Nouvelle règle",
+     "sorte": "affiche",
+     "cible": "N16.7 · Règle d’affectation · nouvelle · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-regle-d-affectation-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N16.7 · Méthodes · modèle de lettre · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-modeles-de-lettres-de-mission-apres.html"
+    },
+    {
+     "libelle": "Plan standard",
+     "sorte": "affiche",
+     "cible": "N16.7 · Plan standard du cabinet",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Plan standard",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard-apres.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-modele-de-lettre-de-mission-apres.html"
+    },
+    {
+     "libelle": "Règles d’affectation",
+     "sorte": "affiche",
+     "cible": "N16.7 · Méthodes · règles d’affectation · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Règles d’affectation",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-regle-d-affectation-apres.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "affiche",
+     "cible": "N16.7 · Méthodes · cycles de révision · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-cycles-de-revision-apres.html"
+    },
+    {
+     "libelle": "Réactiver",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-modeles-d-ecritures.html"
+    },
+    {
+     "libelle": "Ajouter la subdivision",
+     "sorte": "affiche",
+     "cible": "N16.7 · Plan standard après l’ajout · Claire D. · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard.html"
+    },
+    {
+     "libelle": "Ajouter une diligence",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-cycle-de-revision-refus-racine.html"
+    },
+    {
+     "libelle": "Ajouter une ligne",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-modele-d-ecriture-refus-montants.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N16.7 · Plan standard du cabinet",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard.html"
+    },
+    {
+     "libelle": "Désigner ce compte",
+     "sorte": "affiche",
+     "cible": "N16.7 · Plan standard après la désignation · Claire D. · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-designer-compte-plan-standard.html"
+    },
+    {
+     "libelle": "Enregistrer la règle",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-regle-d-affectation-refus-tiers.html"
+    },
+    {
+     "libelle": "Enregistrer la règle",
+     "sorte": "affiche",
+     "cible": "N16.7 · Règle d’affectation · enregistrée · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-regle-d-affectation-vide.html"
+    },
+    {
+     "libelle": "Enregistrer le cycle",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-cycle-de-revision-refus-racine.html"
+    },
+    {
+     "libelle": "Enregistrer le cycle",
+     "sorte": "affiche",
+     "cible": "N16.7 · Cycle de révision · enregistré · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-cycle-de-revision-vide.html"
+    },
+    {
+     "libelle": "Enregistrer le modèle",
+     "sorte": "affiche",
+     "cible": "N16.7 · Modèle d’écriture · enregistré · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-modele-d-ecriture-vide.html"
+    },
+    {
+     "libelle": "Enregistrer les seuils",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.7-fenetre-seuils-de-revision-refus.html"
+    },
+    {
+     "libelle": "Enregistrer les seuils",
+     "sorte": "affiche",
+     "cible": "N16.7 · Seuils de révision · enregistrés · PILIQI",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-seuils-de-revision-vide.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N16.7 · Plan standard du cabinet",
+     "partie_cible": "cabinet/methodes-du-cabinet",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard.html"
+    }
+   ]
+  }
+ ]
+}

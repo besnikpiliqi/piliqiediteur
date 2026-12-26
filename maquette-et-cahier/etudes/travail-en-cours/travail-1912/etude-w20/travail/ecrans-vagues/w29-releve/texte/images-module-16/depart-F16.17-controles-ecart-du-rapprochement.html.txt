@@ -1,0 +1,70 @@
+Comptabilité du dossier · tenue par le cabinet · contrôles
+Annotation de maquette · ne se code pas
+Modernisé · écran 152 « Contrôles » du dossier de Lebrun Mobile (comptabilité tenue par le cabinet), au style de l'espace du cabinet.
+Changé · les trois compteurs (« Satisfaisants », « À surveiller », « Anomalies »), la note « En clair », les contrôles regroupés et « Corriger » sont gardés ; « Corriger » ne s'affiche qu'aux rôles qui écrivent.
+Note · l'image montre trois des cinq groupes (Ventes et clients, Immobilisations se lisent sur la page, comme à l'écran 152).
+Retiré · le bandeau « Écran proposé par le cahier des charges » (démonstration).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0633
+0633
+SAS Lebrun Mobile
+Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés
+CD PR IB ML
+Espace relié depuis le 08/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Stock et occasions
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable
+Satisfaisants 7
+À surveiller 3
+Anomalies 1
+En clair · PILIQI relance ces contrôles à chaque nouvelle écriture : une anomalie corrigée disparaît aussitôt, sans attendre la clôture.
+Achats et fournisseurs
+Pièces reçues non comptabilisées 5 pièces en attente de validation Corriger
+Factures en double Aucun doublon détecté
+Fournisseurs en solde débiteur Aucun fournisseur débiteur
+Trésorerie
+Rapprochement bancaire au 30/11 13 opérations à traiter · écart 22 218,19 € Corriger
+Compte d'attente 471 Soldé
+Stock et occasions
+Livre de police (rachats à des particuliers) Rachat n° 2027-147 du 26/11/2027 : pièce d'identité du vendeur non enregistrée Corriger
+Rachats payés en espèces Aucun rachat payé en espèces au-delà de 1 000 €

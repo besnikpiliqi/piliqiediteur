@@ -1,0 +1,86 @@
+w20.json : déplacée : N13.3-page-accueil-vue-ib-ines-b #57 -> #69 « Ouvrir »
+w20.json : déplacée : N13.3-page-accueil-vue-ib-ines-b #58 -> #70 « Ouvrir »
+w20.json : retirée (élément disparu) : N13.3-page-accueil-vue-ib-ines-b #59 « Ouvrir » (page)
+w20.json : retirée (élément disparu) : N13.3-page-accueil-vue-ib-ines-b #60 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N13.3-page-accueil-vue-ib-ines-b #61 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N13.3-page-accueil-vue-ib-ines-b #62 « Ouvrir » (page)
+w20.json : retirée (élément disparu) : N13.3-page-accueil-vue-ib-ines-b #63 « Ouvrir » (page)
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #98 -> #105 « Fermer »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #99 -> #106 « Annuler »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #100 -> #107 « Noter la date »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #89 -> #92 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #90 -> #93 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #91 -> #95 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #92 -> #97 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #93 -> #100 « Ouvrir »
+w20.json : retirée (élément disparu) : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #94 « Ouvrir » (hors)
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #95 -> #102 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #96 -> #103 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont #97 -> #104 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #88 -> #101 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #89 -> #102 « Ouvrir »
+w20.json : déplacée : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #90 -> #103 « Ouvrir »
+w20.json : retirée (élément disparu) : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #91 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #92 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #93 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #94 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #95 « Ouvrir » (page)
+w20.json : retirée (élément disparu) : N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres #96 « Ouvrir » (page)
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #30 -> #38 « Ouvrir l’administration de la société »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #36 -> #44 « Ouvrir les échanges »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #37 -> #45 « Ouvrir les échanges »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #38 -> #46 « Ouvrir les échanges »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #39 -> #47 « Ouvrir les échanges »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #40 -> #48 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #41 -> #49 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #42 -> #50 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #43 -> #51 « Composer l’équipe »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #44 -> #52 « Ouvrir les échanges »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #45 -> #53 « Ouvrir les échanges »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #46 -> #54 « Ouvrir les échanges »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #47 -> #55 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #48 -> #56 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #49 -> #57 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #50 -> #58 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #51 -> #59 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #52 -> #60 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #53 -> #61 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #54 -> #62 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #55 -> #63 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #56 -> #64 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #57 -> #65 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #58 -> #66 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #59 -> #67 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #60 -> #68 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #61 -> #69 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #64 -> #72 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #65 -> #73 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #66 -> #74 « Voir la fiche »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #67 -> #75 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #68 -> #76 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #69 -> #77 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #70 -> #78 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #71 -> #79 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #72 -> #80 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #73 -> #81 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #74 -> #82 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #75 -> #83 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #76 -> #84 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #77 -> #85 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #79 -> #87 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #80 -> #88 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #81 -> #89 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #82 -> #90 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #83 -> #91 « Échéancier »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #89 -> #110 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #90 -> #111 « Ouvrir »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #91 -> #112 « Ouvrir »
+w20.json : retirée (élément disparu) : R13.1-accueil-proprietaire-etapes-depliees #92 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : R13.1-accueil-proprietaire-etapes-depliees #93 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : R13.1-accueil-proprietaire-etapes-depliees #94 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : R13.1-accueil-proprietaire-etapes-depliees #95 « Ouvrir » (hors)
+w20.json : retirée (élément disparu) : R13.1-accueil-proprietaire-etapes-depliees #96 « Ouvrir » (page)
+w20.json : retirée (élément disparu) : R13.1-accueil-proprietaire-etapes-depliees #97 « Ouvrir » (page)
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #62 -> #70 « Accepter »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #78 -> #86 « Noter la date »
+w20.json : déplacée : R13.1-accueil-proprietaire-etapes-depliees #63 -> #71 « Refuser »

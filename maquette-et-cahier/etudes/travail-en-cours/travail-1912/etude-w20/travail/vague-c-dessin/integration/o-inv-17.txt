@@ -1,0 +1,4 @@
+partie 17 : 168 pages (0 retirées écartées), 8581 éléments dont 0 notes ignorées
+  décidés mécaniquement : 5444 (63 %) ; à décider : 3137 (37 %) en 198 gestes distincts
+  par règle : {"5": 965, "3": 4068, "7": 306, "2": 45, "4": 52, "6": 8}
+  13.5 s

@@ -1,0 +1,37 @@
+[
+ {
+  "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+  "libelle": "Résilier",
+  "cible": "24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres"
+ },
+ {
+  "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+  "libelle": "Aujourd’hui, 03/12/2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+  "libelle": "À une autre date : 31/12/2027",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+  "libelle": "Retapez le nom de la société",
+  "cible": "affichage"
+ },
+ {
+  "page": "N24.1-fenetre-resilier-abonnement-cabinet-exemple",
+  "libelle": "Code de votre application d’authentification",
+  "cible": "affichage"
+ }
+]

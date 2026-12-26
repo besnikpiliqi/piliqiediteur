@@ -1,0 +1,32 @@
+Transmission de la propriété · en attente (v2)
+Annotation de maquette · ne se code pas
+Ajout · Une phrase dit que le nouveau lien remplace le précédent.
+M13 · le renvoi d'un lien remplace le précédent.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+ME MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Transmission de la propriété
+SAS Mobile Express · SIREN 005 569 900
+En attente
+Une transmission est en attente
+Rien ne change tant que L. Fontaine n'a pas suivi le lien : vous restez propriétaire, avec tous vos droits.
+Où en est la proposition
+Proposition envoyée à L. Fontaine 03/12/2027 à 10:05
+En attente de son acceptation Le lien vaut jusqu'au 04/12/2027 à 10:05
+La propriété passe S. Haddad devient administrateur
+« Renvoyer le lien » en envoie un nouveau, valable 24 heures : le précédent ne vaut plus.
+Annuler la transmission Renvoyer le lien

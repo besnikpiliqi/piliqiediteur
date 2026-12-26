@@ -1,0 +1,17 @@
+[
+ {
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "libelle": "Fermer",
+  "cible": "depart"
+ },
+ {
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "libelle": "Clore le livre",
+  "cible": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres"
+ }
+]

@@ -1,0 +1,31 @@
+QW15-17 · Texte à ajouter
+
+Fichier : .claude/rules/charges-et-tva.md
+Ligne : 32, la puce « - La liste de PILIQI compte « Matières premières et fournitures » (`601`) et « Autres approvisionnements » (`602`), […] (PCG, art. 1011-5 et 1221-60) (décision de Claude du 13/12/2026). »
+Où : à la fin de la ligne, après « (décision de Claude du 13/12/2026). », dans la même puce ; le texte commence par une espace.
+
+Texte exact (entre les deux lignes de tirets, sans elles) :
+----------
+ La liste de PILIQI, datée, donne à chaque type son compte du PCG en vigueur : « Matières premières et fournitures » `601`, « Autres approvisionnements » `602`, « Sous-traitance » `604`, « Fournitures » `606`, « Électricité », « Gaz », « Eau » et « Carburant » `6061`, « Loyer » `6132`, « Location de matériel » et « Location d'un véhicule de tourisme » `6135`, « Entretien et réparations » `615`, « Entretien d'un véhicule de tourisme » `6155`, « Assurances » `616`, « Formation » `6185`, « Honoraires » `6226`, « Publicité » `623`, « Cadeaux » `6234`, « Transport de marchandises » `624`, « Repas et réceptions » `625`, « Transport de personnes » et « Indemnités kilométriques » `6251`, « Hébergement » `6256`, « Téléphone et internet » `626`, « Frais bancaires » `627`, « Autres » `628`, « Impôts et taxes » `635` et « Abonnements et logiciels » `6511`. Le mois de TVA suit la règle des biens pour « Matières premières et fournitures », « Autres approvisionnements », « Fournitures », « Carburant » et « Cadeaux », celle des services pour les autres ; portent la marque « achat » les types dont le compte commence par `601`, `602` ou `606`. Chaque type propose « toute autre nature », sauf « Carburant » (carburant, selon le véhicule et le carburant), les deux types du véhicule de tourisme (véhicule de tourisme ou mixte), « Hébergement » (logement), « Transport de personnes » (transport de personnes) et « Cadeaux » (cadeau) ; « Assurances », « Impôts et taxes » et « Indemnités kilométriques » proposent « sans TVA », ce dernier ne se choisissant qu'au dépôt d'un trajet, sans type de la société sous lui. L'achat d'un véhicule ou d'un logiciel utilisé au-delà de l'exercice n'est pas une charge : il se saisit sur une ligne cochée « Immobilisation » (PCG, art. 211-6, 611-2, 1121-1, 1221-60, 1221-61/62 et 1221-63) (décision de Claude, option recommandée, 20/12/2026, QW15-17, question posée à l'éditeur).
+----------
+
+QW15-17 · Changement obligatoire de la ligne 75 du même fichier
+
+Sans ce changement, la ligne 75 contredirait le texte ci-dessus : elle met l'eau dans les biens, et nomme encore « véhicule » parmi les biens alors que les deux types du véhicule de tourisme sont des services. Le changement garde ce que font aujourd'hui l'électricité et le gaz (mois du paiement), avec sa source légale (ce sont des biens fournis par abonnement, dont la TVA devient exigible à la fin de la période de consommation, à la facture sous l'option pour les débits, et dès l'encaissement d'un acompte : BOI-TVA-BASE-20-40, § 40 à 80), et y fait entrer l'eau, au même régime. C'est un remplacement de la ligne entière, non un ajout.
+
+Ligne 75 actuelle :
+----------
+    - Le mois de TVA proposé est celui de la pièce pour des biens (fournitures, carburant, véhicule, cadeaux, eau) ; pour des services (loyer, électricité et gaz, téléphone, honoraires, entretien…), celui du paiement s'il est saisi, sinon celui de la pièce, « à confirmer au paiement ».
+----------
+
+Ligne 75 nouvelle (remplace la ligne entière) :
+----------
+    - Le mois de TVA proposé est celui de la pièce pour des biens (fournitures, carburant, véhicule acheté, cadeaux) ; pour des services (loyer, téléphone, honoraires, entretien…), celui du paiement s'il est saisi, sinon celui de la pièce, « à confirmer au paiement » ; l'électricité, le gaz et l'eau suivent la règle des services (ancien CGI, art. 269, 1, a bis, et 2, a, article du CIBS relu au lot qui le code ; BOI-TVA-BASE-20-40, § 40 à 80) (décision de Claude, option recommandée, 20/12/2026, QW15-17, question posée à l'éditeur).
+----------
+
+Tailles (LC_ALL=C.UTF-8 wc -m), mesurées sur une copie du fichier :
+- charges-et-tva.md aujourd'hui : 37 600 caractères ;
+- après l'ajout à la ligne 32 seul : 39 513 (ajout de 1 913 caractères) ;
+- après l'ajout à la ligne 32 et le changement de la ligne 75 (286 caractères remplacés par 536) : 39 763, sous 40 000 (237 de marge).
+
+Si la ligne 75 ne change pas : ajouter seulement le texte de la ligne 32 en y mettant « Eau » parmi les biens (« … pour « Matières premières et fournitures », « Autres approvisionnements », « Fournitures », « Eau », « Carburant » et « Cadeaux » … »), pour que rien ne contredise la ligne 75 actuelle ; l'eau garde alors le mois de la pièce.

@@ -1,0 +1,93 @@
+Membres et équipes · équipes des dossiers
+Annotation de maquette · ne se code pas
+Modernisé · les équipes des dossiers : « Affectation des dossiers » de 219 devient l'onglet « Équipes des dossiers ».
+F13.10 · Changé · colonnes « Expert-comptable signataire / Chef de mission / Comptable au quotidien / Gestionnaire de paie / Juriste / Accès au dossier » deviennent « Signataire / Chef de mission / Autres rôles » (collaborateur comptable, assistant, consultation, gestionnaire de paie, juriste).
+F13.18 · Changé · l'équipe est celle que le propriétaire a composée : le propriétaire n'est plus signataire d'office de chaque dossier ni chef de mission par défaut ; un dossier peut n'avoir aucun signataire, ce que la bannière dit.
+Ajout · bannière « Sans signataire » ; « Équipe du dossier » ouvre la fenêtre de composition (N13.2). (règle : equipe-du-cabinet.md l. 32).
+Changé · la note « En clair » (ce que le client voit dans « Mon cabinet ») reste, avec la qualité vérifiée du signataire.
+Retiré · rien d'autre : les sept lignes de 219 sont reprises ; Boulangerie des Quais et Café Rivoli y ont leur ligne comme dossiers du menu.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Membres et équipes
+Cabinet Exemple · SIREN 009 900 119
+Nouveau membre
+Membres 7
+Équipes des dossiers 9
+Un dossier est sans signataire
+Maison Ferrand n'a pas de signataire : ni validation, ni CA3, ni clôture. Composez son équipe.
+Dossier Signataire Chef de mission Autres rôles
+0427 SAS Atelier Morel Dossier lié
+CD Claire D.
+PR Paul R.
+Collaboratrice comptable · Inès B. Assistante · Sarah V. Gestionnaire de paie · Sarah V. Juriste · Marc L.
+Équipe du dossier
+0512 SARL Hôtel des Tilleuls Dossier lié
+CD Claire D.
+PR Paul R.
+Collaboratrice comptable · Inès B. Juriste · Marc L.
+Équipe du dossier
+0388 Dr A. K., médecin Demande de lien reçue
+CD Claire D.
+PR Paul R.
+—
+Équipe du dossier
+0633 SAS Lebrun Mobile Dossier lié
+CD Claire D.
+PR Paul R.
+Collaboratrice comptable · Inès B. Juriste · Marc L.
+Équipe du dossier
+0641 SAS Mobile Express Dossier lié
+PR Paul R.
+CD Claire D.
+Collaboratrice comptable · Inès B. Juriste · Marc L.
+Équipe du dossier
+0655 SARL Troc Multimédia Dossier lié
+CD Claire D.
+CD Claire D.
+Collaboratrice comptable · Inès B.
+Équipe du dossier
+0702 SAS Maison Ferrand Dossier lié
+Sans signataire
+PR Paul R.
+Collaboratrice comptable · Inès B. Juriste · Marc L.
+Équipe du dossier
+0719 SARL Boulangerie des Quais Invitation envoyée
+CD Claire D.
+—
+—
+Équipe du dossier
+0731 SARL Café Rivoli Lien terminé
+CD Claire D.
+—
+—
+Équipe du dossier
+En clair · le client voit dans « Mon cabinet » les personnes affectées à son dossier et leur rôle, avec la qualité vérifiée du signataire. Il ne voit jamais les droits internes ni le temps passé par personne.

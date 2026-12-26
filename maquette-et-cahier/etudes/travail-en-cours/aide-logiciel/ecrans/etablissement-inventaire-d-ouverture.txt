@@ -1,0 +1,50 @@
+### N26.20-inventaire-ouverture-panneau-etablissement-vue-s
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | Inventaire d’ouverture | [Nouvel inventaire d’ouverture] | L’inventaire d’ouverture de l’établissement est validé : le stock bouge désormais par les factures d’achat, les ventes et les avoirs. | Numéro | Statut | Date du comptage | Produits | Valeur du stock HT | Saisi par | Validé le | Actions | INV-MTR-2027-0001 | Validé | 11/01/2027 | 10 | 5 147,73 € | H. Perrin | 12/01/2027 | [Afficher] | Affichage de 1 à 1 sur 1 résultat
+### N26.20-inventaire-ouverture-panneau-etablissement-vue-f
+[ Rechercher Ctrl K ] [ 1 ] [ LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux ]
+### E19.4-inventaire-saisie
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Nantes · Commerce ] Nouvel inventaire d’ouverture | [Enregistrer le brouillon] [Valider l’inventaire] | En-tête | {Donné à la validation} | Jamais après aujourd’hui. | Note facultatif | Produits comptés | Le prix de vente proposé suit le barème de l’établissement, arrondi par la formule choisie ; il ne descend jamais sous le seuil de revente à perte. | Produit | Quantité | Coût unitaire HT | TVA déduite à l’achat | Prix de vente TTC proposé | Valeur HT | Câble USB-C 1 m CAB-USBC1 | 3,2500 € | 14,00 € taux 20 % | 130,00 € | Chargeur USB-C 20 W CHG-USBC20 | 8,9000 € | 20,00 € taux 20 % | 222,50 € | Écouteurs Bluetooth ECO-BT | 20,6200 € | 43,00 € taux 20 % | 247,44 € | Smartphone Galaxy A15 128 Go SMS-A15 | 99,5000 € | 167,00 € taux 20 % | 597,00 € | Référence COQ-IP16 Catégorie Protection | Unité unité | 8,9000 € | 21,00 € taux 20 % | 106,80 € | [Ajouter un produit] | Produits 4 | Unités 83 | Total HT de l’inventaire 1 196,94 € au coût saisi | [Supprimer le brouillon]
+### images-module-19-E19.4-liste-inventaires-avant-vente
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] | [Importer un fichier] [Nouvel inventaire d’ouverture] | [Inventaires d’ouverture] [Comptages et casses]
+### E19.4-apres-premiere-vente
+[ Rechercher Ctrl K ] [ HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux ] Nouvel inventaire d’ouverture | Votre établissement a déjà vendu un produit suivi en stock : un inventaire d’ouverture n’est plus possible. Vos produits entrent désormais par vos factures d’achat. Vos écarts se corrigent désormais par une fiche de comptage. | [Voir les factures d’achat] [Retour à l’inventaire]
+### images-module-19-E19.4-liste-inventaires-apres-vente
+
+### images-module-26-E26.5-liste-inventaire-telephone
+
+### F19.2-bandeau-inventaire
+L’inventaire d’ouverture de l’établissement est validé : le stock bouge désormais par vos achats, vos ventes, vos avoirs, vos avoirs fournisseur, vos fiches de comptage et de casse et le livre de police.
+### F19.4-liste-inventaires-raison-du-bouton
+Votre établissement a déjà vendu un produit suivi en stock : un inventaire d’ouverture n’est plus possible. Vos écarts se corrigent désormais par une fiche de comptage.
+### F5.11-inventaire-bouton-actif
+
+### F5.13-bandeau-inventaire
+L’inventaire d’ouverture de l’établissement est validé : le stock bouge désormais par vos achats, vos ventes, vos avoirs, vos avoirs fournisseur et le livre de police.
+### F5.19-numero-d-inventaire
+
+### images-module-05-E5.8-fiche-inventaire
+Inventaire INV-MTR-2027-0001 | Validé par | S. Haddad | Notes | Stock compté à l’ouverture de l’établissement. | Lignes | Référence | COQ-IP15 | [Coque silicone iPhone 15] | 14 | 8,62 € | 120,68 € | VTR-IP15 | [Verre trempé iPhone 15] | 7,20 € | 43,20 € | CHG-USBC20 | [Chargeur USB-C 20 W] | 25 | 12,87 € | 321,75 € | CAB-USBC1 | [Câble USB-C 1 m] | 17 | 5,48 € | 93,16 € | ECO-BT | [Écouteurs Bluetooth] | 20,62 € | 185,58 € | BAT-EXT10 | [Batterie externe 10 000 mAh] | 28 | 14,45 € | 404,60 € | SMS-A15 | [Smartphone Galaxy A15 128 Go] | 20 | 99,50 € | 1 990,00 € | SMS-RN13 | [Smartphone Redmi Note 13] | 18 | 93,51 € | 1 683,18 € | SUP-VOIT | [Support voiture magnétique] | 26 | 9,12 € | 237,12 € | SD-128 | [Carte microSD 128 Go] | 9,78 € | 68,46 €
+### images-module-05-E5.8-liste-inventaires
+
+### N5.2-inventaire-saisie
+
+### N5.2-apres-premiere-vente
+Votre établissement a déjà vendu un produit suivi en stock : un inventaire d’ouverture n’est plus possible. Vos produits entrent désormais par vos factures d’achat.
+### N5.2-inventaire-validation
+Valider l’inventaire | Nouvel inventaire d’ouverture · comptage du 30/11/2027 | Les produits de cet inventaire entrent en stock au coût saisi. Un inventaire validé ne se modifie plus. | Valeur HT 1 196,94 € | [Annuler] [Valider l’inventaire]
+### N19.7-import-inventaire-apercu
+Importer un inventaire d’ouverture | Un brouillon d’inventaire, jamais un produit | 1 Fichier | 2 Aperçu | 3 Résultat | 8 lignes lues 4 prêtes 2 à vérifier 2 refusées | N° | Réf. | Nom | Code-barres | Qté | Coût HT | Taux | TVA déduite | Catégorie | Unité | Contrôle | Câble USB-C 1 m | 2713831339468 | 21 | 5,4800 € | 20 % | 1,0960 € | Accessoires | unité | Prête | Chargeur USB-C 20 W | 2711952099049 | 31 | 12,8700 € | 20 % | 2,5740 € | Accessoires | unité | Prête | Écouteurs Bluetooth | 2713898449940 | 20 % | 4,1240 € | Audio | unité | Prête | Verre trempé iPhone 15 | 2712019209517 | 24 | 7,2000 € | 20 % | 1,4400 € | Protection | unité | Prête | Coque silicone iPhone 15 | 2712086319997 | 31 | 8,6200 € | 20 % | 1,7240 € | Protection | unité | À vérifier Référence déjà sur un produit de l’établissement | Support voiture magnétique | 2714233016582 | 9,1200 € | 20 % | 1,8240 € | Accessoires | unité | À vérifier Code-barres déjà sur un produit de l’établissement | GANT-TAC | Gants tactiles | 2700045678117 | 2,5 | 3,1000 € | 20 % | 0,6200 € | Accessoires | paire | Refusée Quantité : un nombre entier | BOX-USB | Boîte de rangement USB | 2700045678285 | 12 | 2,12345 € | 20 % | Accessoires | boîte | Refusée Coût : quatre décimales au plus, avec une virgule | Les lignes refusées sont écartées avec leur raison, les lignes à vérifier restent à cocher : rien n’est créé avant « Créer le brouillon d’inventaire ». | [Annuler] [Créer le brouillon d’inventaire]
+### N19.7-import-inventaire-deja-importe
+Ce fichier a déjà été importé le 02/12/2027. | [ Télécharger le modèle Un fichier CSV avec les colonnes de l’inventaire d’ouverture et un exemple de ligne. ] Déposez votre fichier ici | ou choisissez-le sur votre appareil · CSV, 5 Mo et 20 000 lignes au plus | [Choisir un fichier] | Les produits naissent à la validation du brouillon, jusqu’à la première vente. Le fichier d’un inventaire d’ouverture appliqué se garde dix ans avec l’inventaire ; celui d’un import abandonné s’efface trente jours après l’abandon. | [Annuler]
+### N19.7-import-inventaire-deja-vendu
+Votre établissement a déjà vendu un produit suivi en stock : un inventaire d’ouverture n’est plus possible. | Vos écarts se corrigent par une fiche de comptage ; un nouveau produit entre par une facture d’achat. | [Fermer]
+### N19.7-import-inventaire-en-cours
+Import en cours : 1 500 lignes sur 12 000. Vous pouvez fermer cette fenêtre. | Au-delà de 500 lignes, le contrôle et l’application passent par une tâche en file d’attente, par paquets de 500 lignes ; sa fin vous est annoncée.
+### N19.7-import-inventaire-fichier
+
+### N19.7-import-inventaire-repris
+L’import a été interrompu par une erreur : il reprend au premier paquet non écrit, le quatrième sur vingt-quatre. Rien n’est écrit deux fois.
+### N19.7-import-inventaire-resultat-partiel
+Brouillon d’inventaire créé : 4 lignes. | Lignes lues 8 | Lignes dans le brouillon 4 | Lignes refusées écartées avec leur rang et leur raison, dans le rapport 2 | Lignes à vérifier non choisies 2 | [ Télécharger les lignes refusées Le rapport, avec le rang et la raison de chaque ligne. ] | Le brouillon se complète et se valide dans « Inventaire d’ouverture » : les produits naissent à sa validation. Le fichier d’un inventaire d’ouverture appliqué se garde dix ans avec l’inventaire ; celui d’un import abandonné s’efface trente jours après l’abandon. | [Fermer] [Ouvrir le brouillon]
+### N19.7-import-inventaire-fichier-refuse-modele
+Ce fichier n’est pas au modèle : la colonne « code_barres » manque.

@@ -1,0 +1,6 @@
+temoin	code=0	essai-annexes.sql : 22 blocs des annexes ; 820 morceaux
+sans-notifications-dans-la-liste	code=1	AssertionError: [{'sessions', 'cache', 'cache_locks', 'job_batches'}, {'sessions', 'cache', 'cache_locks', 'job_batches'}]
+table-de-plus-dans-la-liste	code=1	AssertionError: [{'cache', 'job_batches', 'sessions', 'cache_locks'}, {'sessions', 'cache', 'sessions_editeur', 'notifications', 'job_batches', 'cache_locks'}]
+id-hors-uuid-autre-table	code=1	AssertionError: ['sessions_editeur']
+id-hors-uuid-sans-type	code=1	AssertionError: V09 : « id hors uuid » de la table de tables-de-la-base.md:58
+titre-sans-regle-58	code=1	AssertionError: clé primaire sur id seul, en bigint GENERATED ALWAYS AS IDENTITY (hors les clés texte de Laravel, liste de ReglesDIsolation), uuid NOT NULL DEFA

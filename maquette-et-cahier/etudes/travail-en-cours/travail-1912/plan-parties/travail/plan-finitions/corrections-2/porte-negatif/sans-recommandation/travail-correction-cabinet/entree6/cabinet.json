@@ -1,0 +1,5678 @@
+{
+ "groupe": "cabinet",
+ "parties": [
+  {
+   "id": "cabinet/accueil",
+   "titre": "Accueil",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Accueil",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; le bloc « Votre société » et les entrées de l’abonnement, des données personnelles et de l’éditeur au propriétaire seul"
+    },
+    {
+     "libelle": "Espace du cabinet (menu du compte)",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet, depuis le panneau de l'établissement du cabinet ou l'espace de sa société"
+    }
+   ],
+   "vient_de": [
+    "cabinet/accueil"
+   ],
+   "description": "Accueil de l'espace du cabinet : « À faire » de la production et des autres missions, files de chaque rôle, bloc « Votre société » du propriétaire, menu du cabinet ; on y arrive aussi par « Espace du cabinet » du menu du compte. La revue de la vigilance et la date de fin de relation qu'il ouvre sont à cabinet/identification-du-client, le moyen de paiement à societe/abonnement, l'opposition à societe/journal-d-audit.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Accueil*",
+    "app/Domain/Cabinets/**/AFaire*",
+    "app/Domain/TableauDeBord/**/*Cabinet*",
+    "tests/Feature/Cabinets/Accueil*",
+    "tests/Browser/Cabinet/Accueil*"
+   ],
+   "communs": [
+    "commun/a-faire",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L46",
+    "L48",
+    "L63",
+    "L69",
+    "L71"
+   ]
+  },
+  {
+   "id": "cabinet/dossiers",
+   "titre": "Dossiers",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire voit tous les dossiers ; un membre, les dossiers qu'il ouvre par ses rôles"
+    },
+    {
+     "libelle": "Portefeuille",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet, propriétaire compris : les seuls dossiers où il tient lui-même un rôle, avec ce rôle"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Liste des dossiers du cabinet et de leurs états (non lié, en invitation, lié, lien terminé), avec ses filtres « Tous », « Liés », « Non liés », « Invitations envoyées » et « Liens terminés » ; les invitations et demandes de lien en attente, leur expiration et leur retrait par le propriétaire, et l'acceptation d'une demande de lien. « Portefeuille » ouvre la même liste, bornée aux dossiers où le compte tient lui-même un rôle, chacun avec ce rôle, sans autre chiffre.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Dossiers*",
+    "app/Filament/Cabinet/Pages/Portefeuille*",
+    "app/Filament/Cabinet/Resources/Dossier*",
+    "app/Domain/Cabinets/**/RetirerUneInvitation*",
+    "app/Domain/Cabinets/**/LienCabinet*",
+    "app/Domain/Cabinets/**/DemandeDeLien*",
+    "app/Domain/Cabinets/Models/DossierCabinet.php",
+    "app/Domain/Production/**/Portefeuille*",
+    "app/Policies/DossierCabinetPolicy.php",
+    "database/migrations/*_dossiers_cabinet_table.php",
+    "database/migrations/*_liens_cabinet_table.php",
+    "tests/Feature/Cabinets/Dossiers*",
+    "tests/Feature/Cabinets/Portefeuille*",
+    "tests/Browser/Cabinet/Dossiers*",
+    "tests/Browser/Cabinet/Portefeuille*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L48",
+    "L53",
+    "L69",
+    "L70"
+   ]
+  },
+  {
+   "id": "cabinet/juridique",
+   "titre": "Juridique",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Juridique",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet et membres qui ont un rôle juridique dans au moins un dossier"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier dont la lettre de mission prévoit la mission juridique, selon son rôle"
+    },
+    {
+     "libelle": "Juridique (sous-menu « Mon cabinet », espace de la société)",
+     "sorte": "sous-menu",
+     "comptes": "Propriétaire de la société cliente liée ; administrateur de tous les établissements en lecture seule"
+    },
+    {
+     "libelle": "Juridique (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a"
+    }
+   ],
+   "vient_de": [
+    "cabinet/juridique"
+   ],
+   "description": "Juridique des sociétés : approbation des comptes, décisions des associés, dépôt au greffe noté, portefeuille juridique du cabinet et onglet « Juridique » du dossier ; la société lit les mêmes données dans « Juridique » de « Mon cabinet » et l'onglet du miroir.",
+   "paths": [
+    "app/Domain/Juridique/**",
+    "app/Filament/Cabinet/Pages/Juridique*",
+    "app/Filament/Cabinet/**/Dossier/Juridique*",
+    "tests/Feature/Juridique/**",
+    "tests/Browser/Cabinet/Juridique*"
+   ],
+   "communs": [
+    "commun/a-faire",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/juridique-du-dossier",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L68",
+    "L72"
+   ]
+  },
+  {
+   "id": "cabinet/echeancier",
+   "titre": "Échéancier",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Échéancier",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; chacun pour les dossiers où il a un rôle"
+    },
+    {
+     "libelle": "Déclarations (sous-menu « Mon cabinet », espace de la société)",
+     "sorte": "sous-menu",
+     "comptes": "Propriétaire de la société cliente liée ; administrateur de tous les établissements en lecture seule"
+    }
+   ],
+   "vient_de": [
+    "cabinet/echeancier"
+   ],
+   "description": "Échéances fiscales et juridiques de chaque dossier, déclarations complémentaires détectées, leurs états (à faire, faite, sans objet) et leur passage dans l'« À faire » ; la société lit les échéances et dépôts de son dossier dans « Déclarations » de « Mon cabinet ».",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Echeancier*",
+    "app/Domain/Production/**/Echeance*",
+    "database/migrations/*_echeances_dossier*.php",
+    "tests/Feature/Production/Echeance*",
+    "tests/Browser/Cabinet/Echeancier*"
+   ],
+   "communs": [
+    "commun/a-faire",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L60",
+    "L66",
+    "L69",
+    "L77"
+   ]
+  },
+  {
+   "id": "cabinet/echanges",
+   "titre": "Messagerie",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Messagerie",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; un compte ne lit que les fils des dossiers où il a un rôle"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre ; les échanges « Paie » au gestionnaire de paie et au signataire"
+    },
+    {
+     "libelle": "Messages (sous-menu « Mon cabinet », espace de la société)",
+     "sorte": "sous-menu",
+     "comptes": "Propriétaire de la société cliente liée ; administrateur de tous les établissements en lecture seule"
+    },
+    {
+     "libelle": "Documents (sous-menu « Mon cabinet », espace de la société)",
+     "sorte": "sous-menu",
+     "comptes": "Propriétaire de la société cliente liée ; administrateur de tous les établissements en lecture seule"
+    },
+    {
+     "libelle": "« À faire » de « Mon cabinet » et « Mon expert-comptable » (espace de la société)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire de la société et comptes de la société à qui s'adressent les demandes et questions du dossier"
+    },
+    {
+     "libelle": "Échanges (menu de l’expert-comptable déclaré)",
+     "sorte": "entrée de menu",
+     "comptes": "Expert-comptable déclaré de la société, selon sa déclaration et ses partages ; les échanges « Paie » sous le partage « paie »"
+    },
+    {
+     "libelle": "Justificatifs (menu de l’expert-comptable déclaré)",
+     "sorte": "entrée de menu",
+     "comptes": "Expert-comptable déclaré de la société, selon sa déclaration et ses partages, en lecture, par mois"
+    },
+    {
+     "libelle": "Échanges (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a"
+    }
+   ],
+   "vient_de": [
+    "cabinet/echanges"
+   ],
+   "description": "Échanges entre le cabinet et son client : fils de messages, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances. Vue du cabinet (« Messagerie » et onglet « Échanges ») et vue de la société (« Messages » et « Documents » de « Mon cabinet », « Mon expert-comptable », « Échanges » et « Justificatifs » de l'expert-comptable déclaré, onglet « Échanges » du miroir en lecture seule).",
+   "paths": [
+    "app/Domain/Cabinets/**/Echange*",
+    "app/Domain/Cabinets/**/Message*",
+    "app/Domain/Cabinets/**/DemandeDeDocument*",
+    "app/Domain/Cabinets/**/QuestionDuDossier*",
+    "app/Domain/Cabinets/**/Depot*",
+    "app/Filament/Cabinet/Pages/Messagerie*",
+    "app/Filament/Cabinet/**/Dossier/Echanges*",
+    "app/Filament/Societe/**/MonCabinet/Messages*",
+    "app/Filament/Societe/**/MonCabinet/Documents*",
+    "tests/Feature/Cabinets/Echange*",
+    "tests/Browser/Cabinet/Messagerie*",
+    "tests/Browser/Cabinet/Echanges*"
+   ],
+   "communs": [
+    "commun/a-faire",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L49",
+    "L52",
+    "L56",
+    "L70"
+   ]
+  },
+  {
+   "id": "cabinet/nouveau-dossier",
+   "titre": "Nouveau dossier",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet seul"
+    },
+    {
+     "libelle": "Mise en place",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire du cabinet et équipe du dossier pendant sa mise en place, chacun selon son rôle"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Création d'un dossier par son SIREN (la société, la mission, l'équipe, ce que PILIQI paramètre seul), puis la page « Mise en place » qui suit ses étapes, mandats et accès compris.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/NouveauDossier*",
+    "app/Filament/Cabinet/**/Dossier/MiseEnPlace*",
+    "app/Domain/Cabinets/**/CreerUnDossier*",
+    "app/Domain/Production/**/MiseEnPlace*",
+    "tests/Feature/Cabinets/NouveauDossier*",
+    "tests/Browser/Cabinet/NouveauDossier*",
+    "tests/Browser/Cabinet/MiseEnPlace*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L48",
+    "L53"
+   ]
+  },
+  {
+   "id": "cabinet/identification-du-client",
+   "titre": "Identification du client",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Vérifier l’identité",
+     "sorte": "étape",
+     "comptes": "Signataire du dossier, responsable du dispositif anti-blanchiment et propriétaire du cabinet ; le chef de mission et le collaborateur comptable y déposent sans lire"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Étape 1 de la mise en place : identification du client et de son bénéficiaire effectif, niveau de risque, vigilance anti-blanchiment du dossier, avant d'accepter la mission.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Vigilance*",
+    "app/Domain/Cabinets/**/Vigilance*",
+    "database/migrations/*_vigilances_dossier*.php",
+    "tests/Feature/Cabinets/Vigilance*",
+    "tests/Browser/Cabinet/Vigilance*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L47",
+    "L53"
+   ]
+  },
+  {
+   "id": "cabinet/bilan-d-ouverture",
+   "titre": "Bilan d’ouverture",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Préparer le bilan d’ouverture",
+     "sorte": "étape",
+     "comptes": "Équipe du dossier selon son rôle ; validation par le chef de mission ou le signataire"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Étape 3 de la mise en place : bilan d'ouverture du premier exercice tenu dans PILIQI, importé d'un FEC ou d'une balance, ou saisi, contrôlé puis validé.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/BilanDOuverture*",
+    "app/Domain/Production/**/BilanDOuverture*",
+    "tests/Feature/Production/BilanDOuverture*",
+    "tests/Browser/Cabinet/BilanDOuverture*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/cloture-et-comptes-annuels",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L53"
+   ]
+  },
+  {
+   "id": "cabinet/inviter-le-client",
+   "titre": "Inviter le client",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Inviter le client",
+     "sorte": "étape",
+     "comptes": "Propriétaire du cabinet seul"
+    },
+    {
+     "libelle": "Inviter sur PILIQI",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire du cabinet seul, depuis le dossier d’un client non lié"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers"
+   ],
+   "description": "Étape 5 de la mise en place : invitation du client sur PILIQI par son SIREN et une adresse e-mail, établissements et activités choisis, ou demande de rattachement d'une société déjà inscrite, dans la limite de 50 par 24 heures. La page d'acceptation /invitation-cabinet/{jeton} est à societe/cabinet-comptable.",
+   "paths": [
+    "app/Domain/Cabinets/**/Inviter*",
+    "app/Domain/Cabinets/**/Invitation*",
+    "app/Filament/Cabinet/**/Dossier/Inviter*",
+    "database/migrations/*_invitations_cabinet_table.php",
+    "database/migrations/*_invitations_cabinet_etablissements_table.php",
+    "tests/Feature/Cabinets/Invitation*",
+    "tests/Browser/Cabinet/InviterLeClient*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/isolation-espace-de-la-societe",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L48"
+   ]
+  },
+  {
+   "id": "cabinet/membres-et-equipes",
+   "titre": "Membres et équipes",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Membres et équipes",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet (gestes) ; chaque membre en lecture, sans aucun geste"
+    },
+    {
+     "libelle": "Composer l’équipe (accueil et page d’un dossier sans équipe)",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire du cabinet seul"
+    }
+   ],
+   "vient_de": [
+    "cabinet/equipe"
+   ],
+   "description": "Membres du cabinet, leurs comptes, qualités et leur vérification, responsable du dispositif anti-blanchiment, équipes de chaque dossier, suspension, retrait et réintégration. « Composer l’équipe », depuis l’accueil ou la page d’un dossier, ouvre l’équipe du dossier ; « Valider cette équipe » l’enregistre et mène à la fiche du dossier (cabinet/fiche).",
+   "paths": [
+    "app/Filament/Cabinet/Pages/MembresEtEquipes*",
+    "app/Filament/Cabinet/Resources/Membre*",
+    "app/Domain/Cabinets/**/Membre*",
+    "app/Domain/Cabinets/**/Qualite*",
+    "app/Domain/Cabinets/**/Equipe*",
+    "app/Policies/EquipeDossierPolicy.php",
+    "database/migrations/*_equipes_dossier_table.php",
+    "tests/Feature/Cabinets/Equipe*",
+    "tests/Browser/Cabinet/MembresEtEquipes*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L47"
+   ]
+  },
+  {
+   "id": "cabinet/identite-du-cabinet",
+   "titre": "Identité du cabinet",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Identité du cabinet",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet (gestes) ; chaque membre en lecture"
+    }
+   ],
+   "vient_de": [
+    "cabinet/identite-du-cabinet"
+   ],
+   "description": "Identité du cabinet et de ses établissements, où il facture ses honoraires avec le moteur de vente de PILIQI.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/IdentiteDuCabinet*",
+    "app/Domain/Cabinets/**/Identite*",
+    "tests/Feature/Cabinets/Identite*",
+    "tests/Browser/Cabinet/IdentiteDuCabinet*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L46"
+   ]
+  },
+  {
+   "id": "cabinet/verification",
+   "titre": "Vérification",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Vérification",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet (gestes) ; chaque membre en lecture"
+    }
+   ],
+   "vient_de": [
+    "cabinet/verification-du-cabinet"
+   ],
+   "description": "Vérification du cabinet : code 69.20Y, inscription à l'Ordre et sa revérification, courrier recommandé, dépôt de pièces, suspension, révocation et radiation.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/Verification*",
+    "app/Domain/Cabinets/**/Verification*",
+    "app/Integrations/Ordre/**",
+    "database/migrations/*_cabinets_table.php",
+    "app/Policies/CabinetPolicy.php",
+    "tests/Feature/Cabinets/Verification*",
+    "tests/Browser/Cabinet/Verification*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L46"
+   ]
+  },
+  {
+   "id": "cabinet/honoraires-a-facturer",
+   "titre": "Honoraires à facturer",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Honoraires à facturer",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet pour tout le cabinet ; signataire et chef de mission pour leurs dossiers"
+    }
+   ],
+   "vient_de": [
+    "cabinet/honoraires-et-temps"
+   ],
+   "description": "Honoraires à facturer : préparation des factures d'honoraires de chaque dossier, émises comme toute facture de l'établissement de facturation du cabinet.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/HonorairesAFacturer*",
+    "app/Domain/Production/**/Honoraire*",
+    "tests/Feature/Production/Honoraire*",
+    "tests/Browser/Cabinet/HonorairesAFacturer*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/calculs",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L69"
+   ]
+  },
+  {
+   "id": "cabinet/mon-temps",
+   "titre": "Mon temps",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Mon temps",
+     "sorte": "entrée de menu",
+     "comptes": "Chaque compte du cabinet qui saisit son temps passé, pour ses seuls dossiers"
+    }
+   ],
+   "vient_de": [
+    "cabinet/honoraires-et-temps"
+   ],
+   "description": "Saisie du temps passé par semaine, sa correction et son retrait en ajout seul.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/MonTemps*",
+    "app/Domain/Production/**/Temps*",
+    "database/migrations/*_temps_passes*.php",
+    "tests/Feature/Production/Temps*",
+    "tests/Browser/Cabinet/MonTemps*"
+   ],
+   "communs": [
+    "commun/a-faire",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L69"
+   ]
+  },
+  {
+   "id": "cabinet/journal-d-audit",
+   "titre": "Journal d’audit",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Journal d’audit",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet seul"
+    }
+   ],
+   "vient_de": [
+    "cabinet/journaux-d-audit"
+   ],
+   "description": "Journal d'audit du cabinet entier, actes de l'éditeur et événements de liaison compris, lu par le propriétaire ; le mécanisme du journal (ajout seul, chaînage) est celui de la société (commun/emails-audit-et-fichiers).",
+   "paths": [
+    "app/Filament/Cabinet/Pages/JournalDAudit*",
+    "tests/Feature/Cabinets/JournalDAudit*",
+    "tests/Browser/Cabinet/JournalDAudit*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L51"
+   ]
+  },
+  {
+   "id": "cabinet/journal-des-dossiers",
+   "titre": "Journal des dossiers",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Journal des dossiers",
+     "sorte": "entrée de menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; chacun pour les seuls dossiers où il a un rôle (le propriétaire : tous)"
+    }
+   ],
+   "vient_de": [
+    "cabinet/journaux-d-audit"
+   ],
+   "description": "Historique des dossiers où le compte a un rôle, par période et par dossier, 50 lignes par page.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/JournalDesDossiers*",
+    "app/Domain/Cabinets/**/JournalDesDossiers*",
+    "tests/Feature/Cabinets/JournalDesDossiers*",
+    "tests/Browser/Cabinet/JournalDesDossiers*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L51"
+   ]
+  },
+  {
+   "id": "cabinet/methodes-du-cabinet",
+   "titre": "Méthodes du cabinet",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Méthodes du cabinet",
+     "sorte": "entrée de menu",
+     "comptes": "Propriétaire du cabinet seul pour les gestes"
+    }
+   ],
+   "vient_de": [
+    "cabinet/methodes-du-cabinet"
+   ],
+   "description": "Méthodes du cabinet : plan standard, modèle de la plaquette, modèles d'écritures, règles d'affectation, réglage des cycles de révision et seuils, modèles de lettres de mission.",
+   "paths": [
+    "app/Filament/Cabinet/Pages/MethodesDuCabinet*",
+    "app/Domain/Production/**/Methode*",
+    "app/Domain/Production/**/ModeleDEcriture*",
+    "app/Domain/Production/**/RegleDAffectation*",
+    "app/Domain/Production/**/CycleDeRevision*",
+    "app/Domain/Production/**/PlanStandard*",
+    "tests/Feature/Production/Methode*",
+    "tests/Browser/Cabinet/MethodesDuCabinet*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/controles-comptables",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/plan-de-comptes-et-editions",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L47",
+    "L54",
+    "L55",
+    "L57",
+    "L63",
+    "L69"
+   ]
+  },
+  {
+   "id": "cabinet/synthese",
+   "titre": "Synthèse",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Synthèse",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    },
+    {
+     "libelle": "Dossiers du menu (numéro et nom de chaque dossier)",
+     "sorte": "sous-menu",
+     "comptes": "Tout compte du cabinet : le propriétaire et chaque membre, selon ses rôles ; chacun voit les dossiers où il a un rôle, qui s’ouvrent sur leur synthèse"
+    },
+    {
+     "libelle": "Synthèse (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/synthese"
+   ],
+   "description": "Synthèse du dossier : tuiles, graphique, « À faire » de la comptabilité et états du dossier selon sa tenue et son lien ; la société la lit en lecture seule, onglet « Synthèse » du miroir, où « Le dossier vu par le cabinet » s'ouvre.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Synthese*",
+    "app/Domain/Production/**/Synthese*",
+    "tests/Feature/Production/Synthese*",
+    "tests/Browser/Cabinet/Synthese*"
+   ],
+   "communs": [
+    "commun/a-faire",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/vitesse-et-tables-de-totaux"
+   ],
+   "lots": [
+    "L53",
+    "L63",
+    "L84"
+   ]
+  },
+  {
+   "id": "cabinet/fiche",
+   "titre": "Fiche",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Fiche",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    },
+    {
+     "libelle": "Fiche du dossier",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire du cabinet et équipe du dossier pendant sa mise en place"
+    },
+    {
+     "libelle": "Mettre fin au lien",
+     "sorte": "page hors menu",
+     "comptes": "Propriétaire du cabinet seul"
+    },
+    {
+     "libelle": "Fiche (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a"
+    }
+   ],
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/equipe"
+   ],
+   "description": "Fiche du dossier : identité, fiscalité, mission et équipe, lien avec le client, huit cases et cinq partages, dossier permanent, établissement de facturation et fin du lien ; la page du dossier qui vient d'être lié, équipe proposée puis validée ; onglet « Fiche » du miroir en lecture seule.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Fiche*",
+    "app/Domain/Cabinets/**/FicheDuDossier*",
+    "app/Domain/Cabinets/**/MettreFinAuLien*",
+    "tests/Feature/Cabinets/FicheDuDossier*",
+    "tests/Browser/Cabinet/Fiche*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/isolation-espace-de-la-societe",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L48",
+    "L49",
+    "L53",
+    "L70"
+   ]
+  },
+  {
+   "id": "cabinet/foyer-fiscal",
+   "titre": "Foyer fiscal",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Foyer fiscal",
+     "sorte": "page hors menu",
+     "comptes": "Équipe du dossier du foyer fiscal et propriétaire du cabinet"
+    },
+    {
+     "libelle": "Fiche (onglet du foyer fiscal)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier du foyer fiscal"
+    },
+    {
+     "libelle": "Pièces (onglet du foyer fiscal)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier du foyer fiscal"
+    },
+    {
+     "libelle": "Notes (onglet du foyer fiscal)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier du foyer fiscal"
+    },
+    {
+     "libelle": "Échéances (onglet du foyer fiscal)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier du foyer fiscal"
+    },
+    {
+     "libelle": "Équipe (onglet du foyer fiscal)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire du cabinet"
+    },
+    {
+     "libelle": "Ma déclaration de revenus (espace de la société)",
+     "sorte": "entrée de menu",
+     "comptes": "Le seul dirigeant concerné, dans l’espace de sa société"
+    }
+   ],
+   "vient_de": [
+    "cabinet/conseil-et-is",
+    "cabinet/dossiers"
+   ],
+   "description": "Dossier du foyer fiscal d'un dirigeant, tenu à part des dossiers par SIREN : pièces, notes et échéances, sans rien lire de la société ; le dirigeant concerné le lit dans « Ma déclaration de revenus » de l'espace de sa société. Ses onglets sont des sous-onglets de son écran.",
+   "paths": [
+    "app/Domain/Conseil/**/FoyerFiscal*",
+    "app/Filament/Cabinet/**/FoyerFiscal*",
+    "app/Filament/Societe/**/MaDeclarationDeRevenus*",
+    "tests/Feature/Conseil/FoyerFiscal*",
+    "tests/Browser/Cabinet/FoyerFiscal*",
+    "tests/Browser/Societe/MaDeclarationDeRevenus*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L74"
+   ]
+  },
+  {
+   "id": "cabinet/pieces",
+   "titre": "Pièces",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Pièces",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    },
+    {
+     "libelle": "Pièces (menu de l’expert-comptable déclaré)",
+     "sorte": "entrée de menu",
+     "comptes": "Expert-comptable déclaré de la société, selon sa déclaration et ses partages, quand il tient la comptabilité de la société"
+    },
+    {
+     "libelle": "Pièces (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a"
+    }
+   ],
+   "vient_de": [
+    "cabinet/suivi-des-pieces"
+   ],
+   "description": "Pièces du dossier : collecte, propositions d'écriture de la « Tenue par mon cabinet », factures reçues d'autres plateformes pour un dossier non lié ; même page pour l'expert-comptable déclaré qui tient la comptabilité, et onglet « Pièces » du miroir en lecture seule.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Pieces*",
+    "app/Domain/Production/**/Piece*",
+    "app/Domain/Production/**/Proposition*",
+    "tests/Feature/Production/Piece*",
+    "tests/Browser/Cabinet/Pieces*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/facture-electronique",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L49",
+    "L56"
+   ]
+  },
+  {
+   "id": "cabinet/ventes-et-achats",
+   "titre": "Ventes et achats",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre, selon les huit cases que coche le client"
+    },
+    {
+     "libelle": "Ventes et achats (menu de l’expert-comptable déclaré)",
+     "sorte": "entrée de menu",
+     "comptes": "Expert-comptable déclaré de la société, selon sa déclaration et ses partages, selon les huit cases"
+    }
+   ],
+   "vient_de": [
+    "cabinet/ventes-et-achats"
+   ],
+   "description": "Ventes et achats du client lié, en lecture : journaux, mois par mois, suivi des pièces, pièce ouverte, questions au client et export CSV, selon les huit cases ; même écran pour l'expert-comptable déclaré dans l'espace de la société. L'état du stock, les comptages et les casses qu'il ouvre sont à societe/stock-et-occasions.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/VentesEtAchats*",
+    "app/Domain/Cabinets/**/SuiviDesPieces*",
+    "app/Domain/Cabinets/**/QuestionPiece*",
+    "database/migrations/*_suivis_pieces_cabinet_table.php",
+    "database/migrations/*_questions_pieces_table.php",
+    "tests/Feature/Cabinets/VentesEtAchats*",
+    "tests/Browser/Cabinet/VentesEtAchats*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/isolation-espace-de-la-societe",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L49",
+    "L56"
+   ]
+  },
+  {
+   "id": "cabinet/recettes-et-depenses",
+   "titre": "Recettes et dépenses",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe d’un dossier au régime de la déclaration contrôlée"
+    }
+   ],
+   "vient_de": [
+    "cabinet/banque",
+    "cabinet/ventes-et-achats"
+   ],
+   "description": "Livre des recettes et dépenses d'un dossier BNC au régime de la déclaration contrôlée, outil du cabinet.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/RecettesEtDepenses*",
+    "app/Domain/Production/**/RecetteDepense*",
+    "tests/Feature/Production/RecettesEtDepenses*",
+    "tests/Browser/Cabinet/RecettesEtDepenses*"
+   ],
+   "communs": [
+    "commun/banque-et-rapprochement",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/calculs",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L76"
+   ]
+  },
+  {
+   "id": "cabinet/declaration",
+   "titre": "Déclaration 2035",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Déclaration 2035 (onglet du dossier en BNC)",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe d’un dossier au régime de la déclaration contrôlée"
+    }
+   ],
+   "vient_de": [
+    "cabinet/conseil-et-is"
+   ],
+   "description": "Déclaration 2035 d'un dossier BNC : préparation, dépôt noté et livrables d'un client non lié.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Declaration*",
+    "app/Domain/Production/**/Declaration2035*",
+    "tests/Feature/Production/Declaration2035*",
+    "tests/Browser/Cabinet/Declaration*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/calculs",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L66",
+    "L76"
+   ]
+  },
+  {
+   "id": "cabinet/banque",
+   "titre": "Banque",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre ; en « Tenue dans PILIQI », la banque de la société sous le partage « banque en lecture seule »"
+    },
+    {
+     "libelle": "Banque (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a"
+    }
+   ],
+   "vient_de": [
+    "cabinet/banque"
+   ],
+   "description": "Banque du dossier : relevés, opérations à affecter, règles d'affectation du dossier et rapprochement ; onglet « Banque » du miroir en lecture seule.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Banque*",
+    "app/Domain/Production/**/Banque*",
+    "app/Domain/Production/**/Rapprochement*",
+    "tests/Feature/Production/Banque*",
+    "tests/Browser/Cabinet/Banque*"
+   ],
+   "communs": [
+    "commun/banque-et-rapprochement",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L57"
+   ]
+  },
+  {
+   "id": "cabinet/ecritures",
+   "titre": "Écritures",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Écritures",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    },
+    {
+     "libelle": "Écritures (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a"
+    }
+   ],
+   "vient_de": [
+    "cabinet/cloture",
+    "cabinet/ecritures-et-comptes"
+   ],
+   "description": "Écritures du dossier : brouillards, saisie, écriture depuis un modèle, écriture de paie, mois figés, travaux d'inventaire, extournes, éditions et FEC du dossier ; onglet « Écritures » du miroir en lecture seule. Le code des écritures est celui de la société (commun/ecritures-comptables).",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Ecritures*",
+    "app/Domain/Production/**/Ecriture*",
+    "app/Domain/Production/**/Fec*",
+    "tests/Feature/Production/Ecriture*",
+    "tests/Feature/Production/Fec*",
+    "tests/Browser/Cabinet/Ecritures*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/cloture-et-comptes-annuels",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/fichier-des-ecritures",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/plan-de-comptes-et-editions"
+   ],
+   "lots": [
+    "L53",
+    "L55",
+    "L59",
+    "L62",
+    "L65"
+   ]
+  },
+  {
+   "id": "cabinet/comptes",
+   "titre": "Comptes",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Comptes",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre"
+    },
+    {
+     "libelle": "Comptes (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a"
+    }
+   ],
+   "vient_de": [
+    "cabinet/ecritures-et-comptes"
+   ],
+   "description": "Comptes du dossier tenu par le cabinet : grand livre, balance, clients et fournisseurs, lettrage, balance âgée et éditions ; onglet « Comptes » du miroir en lecture seule.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Comptes*",
+    "app/Domain/Production/**/Edition*",
+    "app/Domain/Production/**/BalanceAgee*",
+    "app/Domain/Production/**/Tiers*",
+    "tests/Feature/Production/Comptes*",
+    "tests/Browser/Cabinet/Comptes*"
+   ],
+   "communs": [
+    "commun/banque-et-rapprochement",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/plan-de-comptes-et-editions",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L54",
+    "L58",
+    "L59"
+   ]
+  },
+  {
+   "id": "cabinet/controles",
+   "titre": "Contrôles",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Contrôles",
+     "sorte": "onglet du dossier",
+     "comptes": "L'équipe du dossier (signataire, chef de mission, collaborateur comptable, assistant, consultation) et le propriétaire du cabinet, chacun selon ce que son rôle ouvre ; visas selon le niveau de chaque rôle"
+    },
+    {
+     "libelle": "Contrôles (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire et administrateur de tous les établissements de la société cliente liée, en lecture seule ; l'onglet n'apparaît que si le dossier l'a ; de la révision, les feuilles et leurs visas"
+    }
+   ],
+   "vient_de": [
+    "cabinet/cloture",
+    "cabinet/controles-et-revision"
+   ],
+   "description": "Contrôles et révision du dossier : seuil de signification, feuilles maîtresses, visas, et étapes de la clôture de l'exercice ; la révision vue par la société, onglet « Contrôles » du miroir en lecture seule.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Controles*",
+    "app/Domain/Production/**/Revision*",
+    "app/Domain/Production/**/FeuilleMaitresse*",
+    "app/Domain/Production/**/Cloture*",
+    "tests/Feature/Production/Revision*",
+    "tests/Feature/Production/Cloture*",
+    "tests/Browser/Cabinet/Controles*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/cloture-et-comptes-annuels",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/controles-comptables",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L62",
+    "L63",
+    "L64"
+   ]
+  },
+  {
+   "id": "cabinet/paie-et-dsn",
+   "titre": "Paie et DSN",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "onglet du dossier",
+     "comptes": "Gestionnaire de paie et signataire du dossier dont la lettre de mission prévoit la paie"
+    },
+    {
+     "libelle": "Paie (sous-menu « Mon cabinet », espace de la société)",
+     "sorte": "sous-menu",
+     "comptes": "Propriétaire de la société cliente liée, qui seul y écrit ; administrateur de tous les établissements qui a l'autorisation « Paie », en lecture"
+    },
+    {
+     "libelle": "Paie et DSN (onglet du miroir, espace de la société)",
+     "sorte": "onglet du dossier",
+     "comptes": "Propriétaire de la société cliente liée ; administrateur de tous les établissements qui a l'autorisation « Paie » ; en lecture seule"
+    }
+   ],
+   "vient_de": [
+    "cabinet/paie-et-dsn"
+   ],
+   "description": "Paie et DSN du dossier : journaux de paie déposés, écriture de paie, DSN à déposer et dépôts notés. La société lit et dépose les mêmes données dans « Paie » de « Mon cabinet » et l'onglet du miroir, en lecture seule hors du dépôt.",
+   "paths": [
+    "app/Domain/Paie/**",
+    "app/Filament/Cabinet/**/Dossier/PaieEtDsn*",
+    "tests/Feature/Paie/**",
+    "tests/Browser/Cabinet/PaieEtDsn*"
+   ],
+   "communs": [
+    "commun/a-faire",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/paie-du-dossier",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L71"
+   ]
+  },
+  {
+   "id": "cabinet/conseil-et-is",
+   "titre": "Conseil et IS",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "onglet du dossier",
+     "comptes": "Équipe du dossier dont la lettre de mission prévoit le conseil ; remise par le chef de mission ou le signataire"
+    }
+   ],
+   "vient_de": [
+    "cabinet/conseil-et-is"
+   ],
+   "description": "Estimation de l'impôt sur les sociétés et de ses acomptes, liasse et dépôt noté, livrables de fin d'exercice (plaquette, attestation), notes de conseil.",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/ConseilEtIs*",
+    "app/Domain/Conseil/**/EstimationIs*",
+    "app/Domain/Conseil/**/NoteDeConseil*",
+    "app/Domain/Conseil/**/Plaquette*",
+    "app/Domain/Production/**/Liasse*",
+    "app/Domain/Production/**/Livrable*",
+    "tests/Feature/Conseil/EstimationIs*",
+    "tests/Feature/Conseil/NoteDeConseil*",
+    "tests/Feature/Conseil/Plaquette*",
+    "tests/Browser/Cabinet/ConseilEtIs*"
+   ],
+   "communs": [
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/calculs",
+    "commun/cloture-et-comptes-annuels",
+    "commun/comptabilite-du-dossier",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/ecritures-comptables",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/organisation",
+    "commun/outillage",
+    "commun/versions-des-regles-fiscales"
+   ],
+   "lots": [
+    "L66",
+    "L67",
+    "L68",
+    "L73",
+    "L75",
+    "L77"
+   ]
+  },
+  {
+   "id": "cabinet/mission",
+   "titre": "Mission",
+   "espace": "cabinet",
+   "boutons": [
+    {
+     "libelle": "Mission",
+     "sorte": "onglet du dossier",
+     "comptes": "Signataire et chef de mission (lettre, temps et rentabilité) ; chaque membre pour son temps"
+    },
+    {
+     "libelle": "Lettre de mission",
+     "sorte": "onglet du dossier",
+     "comptes": "Chef de mission et signataire du dossier pendant sa mise en place"
+    },
+    {
+     "libelle": "Mission et honoraires (sous-menu « Mon cabinet », espace de la société)",
+     "sorte": "sous-menu",
+     "comptes": "Propriétaire de la société cliente liée ; administrateur de tous les établissements en lecture seule ; la signature de la lettre par le propriétaire seul, aussi depuis l'« À faire »"
+    }
+   ],
+   "vient_de": [
+    "cabinet/mission"
+   ],
+   "description": "Mission du dossier : lettre de mission et ses versions, signature, dépôt hors de PILIQI, missions qui ouvrent les onglets, temps passé et budget, attestation particulière remise comme un livrable. La société lit la lettre, la signe et voit ses factures d'honoraires dans « Mission et honoraires » de « Mon cabinet ».",
+   "paths": [
+    "app/Filament/Cabinet/**/Dossier/Mission*",
+    "app/Domain/Production/**/LettreDeMission*",
+    "app/Domain/Production/**/Mission*",
+    "tests/Feature/Production/LettreDeMission*",
+    "tests/Browser/Cabinet/Mission*"
+   ],
+   "communs": [
+    "commun/a-faire",
+    "commun/cabinet-hors-des-etablissements",
+    "commun/cabinets-et-liens",
+    "commun/conservation",
+    "commun/demandes-repetees",
+    "commun/developpement-et-securite",
+    "commun/dossiers-du-cabinet",
+    "commun/ecrans-et-gestes",
+    "commun/emails-audit-et-fichiers",
+    "commun/equipe-du-cabinet",
+    "commun/isolation",
+    "commun/isolation-cabinets",
+    "commun/methodes-du-cabinet",
+    "commun/organisation",
+    "commun/outillage"
+   ],
+   "lots": [
+    "L47",
+    "L69",
+    "L75"
+   ]
+  }
+ ],
+ "parties_d_autres_espaces": [
+  {
+   "bouton": "Charges (onglet du dossier, espace du cabinet ; et onglet « Charges » du miroir, espace de la société)",
+   "partie": "societe/charges",
+   "raison": "L'onglet « Charges » du dossier est la même page que « Charges » de l'espace de la société, sur ses données (charges-et-tva.md) ; ses 24 écrans du cabinet y sont réaffectés. L'onglet « Charges » du miroir de la société montre la même page en lecture seule."
+  },
+  {
+   "bouton": "TVA (onglet du dossier, espace du cabinet ; et onglet « TVA » du miroir, espace de la société)",
+   "partie": "societe/tva",
+   "raison": "La page « TVA » et la CA3 que prépare le cabinet lié vivent dans la société (declaration-de-tva.md, « Page « TVA » », « Déclaration de TVA (CA3) ») ; ses 26 écrans du cabinet y sont réaffectés, dossier non lié compris (CA3 notée). L'onglet « TVA » du miroir de la société montre la même page en lecture seule."
+  },
+  {
+   "bouton": "Comptabilité (onglet du dossier en « Tenue dans PILIQI », espace du cabinet), et ses sous-onglets",
+   "partie": "societe/ecritures",
+   "raison": "En « Tenue dans PILIQI », le cabinet tient la comptabilité de la société dans son grand livre (cabinet-hors-des-etablissements.md:40, :44) : l'onglet « Comptabilité » remplace « Écritures » et « Comptes » et ouvre les pages de la société, « Écritures » d'abord, puis Grand livre, Balance, Lettrage, Immobilisations, Travaux d'inventaire, Clôture, Comptes annuels et liasse, Fichier des écritures, chacune partie de la société du même nom. Ses 10 écrans du cabinet au sous-onglet « Écritures » (et les états lien insuffisant, lien terminé, exercice clos) vont à societe/ecritures ; les trois qui produisent le FEC (F17.12-N13.4 et N13.4 double authentification, N17.12 extraction produite) vont à societe/fichier-des-ecritures."
+  },
+  {
+   "bouton": "Télécharger les documents (menu de l’espace du cabinet)",
+   "partie": "etablissement/telecharger-les-documents",
+   "raison": "Même préparation du téléchargement des documents par période ; dans le cabinet, la page ne montre que les dossiers où les rôles du compte l'ouvrent et les clients qui l'accordent (equipe-du-cabinet.md:43, ecrans.md)."
+  },
+  {
+   "bouton": "Données personnelles (menu de l’espace du cabinet)",
+   "partie": "societe/donnees-personnelles",
+   "raison": "Les données personnelles du cabinet sont celles de sa société ; la page se montre dans l'espace du cabinet à son propriétaire (tableau-de-bord.md:91)."
+  },
+  {
+   "bouton": "Abonnement (menu de l’espace du cabinet)",
+   "partie": "societe/abonnement",
+   "raison": "L'abonnement d'un cabinet suit sa formule comme celui de toute société (cabinets.md:97) ; la page se montre dans l'espace du cabinet à son propriétaire."
+  },
+  {
+   "bouton": "Assistance de PILIQI (menu de l’espace du cabinet)",
+   "partie": "societe/assistance",
+   "raison": "Même page d'assistance que celle de la société (N25.2, N25.19), au propriétaire du cabinet."
+  },
+  {
+   "bouton": "Veille et mises à jour (menu de l’espace du cabinet, et le lien « Règles fiscales 2027.4 » au pied du menu)",
+   "partie": "commun/veille-et-mises-a-jour",
+   "raison": "Même page des versions des règles fiscales dans tous les espaces (E3.4, F3.10 à F3.13, N3.9) ; ses règles sont au fichier commun commun/versions-des-regles-fiscales."
+  },
+  {
+   "bouton": "Ouvrir l’administration de la société (bloc « Votre société » de l’accueil)",
+   "partie": "societe/tableau-de-bord",
+   "raison": "Mène à l'espace de la société du cabinet, dans le même onglet (tableau-de-bord.md:90)."
+  },
+  {
+   "bouton": "Fichier des écritures (sous-onglet de « Comptabilité » du dossier en « Tenue dans PILIQI », espace du cabinet)",
+   "partie": "societe/fichier-des-ecritures",
+   "raison": "Produire le FEC de la société depuis le dossier (double authentification, extraction produite) : même page que « Fichier des écritures » de la société ; ses trois écrans du cabinet y sont réaffectés."
+  },
+  {
+   "bouton": "Changer le moyen de paiement (« À faire » de l'accueil du cabinet)",
+   "partie": "societe/abonnement",
+   "raison": "La fenêtre N24.2-fenetre-changer-moyen-paiement-cabinet-exemple écrit le moyen de paiement de l'abonnement de la société du cabinet."
+  },
+  {
+   "bouton": "Opposition (« À faire » de l'accueil du cabinet)",
+   "partie": "societe/journal-d-audit",
+   "raison": "Les écrans N25.20 de l'opposition vue par le propriétaire du cabinet sont la même page que ceux de la société (annotation : « la même page pour le cabinet »)."
+  },
+  {
+   "bouton": "État du stock à une date, comptages et casses (depuis « Ventes et achats » du dossier)",
+   "partie": "societe/stock-et-occasions",
+   "raison": "Écrans E19.13, N14.2 et N19.1 du cabinet : le stock de la société lu en lecture ; avec eux, les écrans de l'onglet « Stock et occasions » retiré du dossier (R14.3, annotation qui ne se code pas, et F21.1-198, 202, 206)."
+  }
+ ],
+ "communs_proposes": [
+  {
+   "id": "commun/equipe-du-cabinet",
+   "sujet": "Équipe du cabinet : comptes des membres, double authentification, qualités et leur vérification, responsable du dispositif anti-blanchiment, rôles d'un dossier, signataire valable, dossier sans signataire, ce que chaque rôle ouvre, vigilance d'un dossier, méthodes réglées par le propriétaire, Journal des dossiers, retrait d'un membre et transmission de la propriété (equipe-du-cabinet.md:15 et toutes ses sous-puces)",
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/equipe",
+    "cabinet/methodes-du-cabinet"
+   ],
+   "paths": [
+    "app/Domain/Cabinets/**",
+    "app/Domain/Authorization/**",
+    "app/Filament/Cabinet/**",
+    "app/Policies/*Dossier*Policy.php",
+    "tests/Feature/Cabinets/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "taille_estimee": 16032
+  },
+  {
+   "id": "commun/dossiers-du-cabinet",
+   "sujet": "Dossiers du cabinet : création par SIREN, états d'un dossier, établissement de facturation, lettre de mission d'un dossier, uuid, fin du lien, sous-traitance, conservation (equipe-du-cabinet.md:59 et toutes ses sous-puces). La production du cabinet et la vue miroir (cabinet-hors-des-etablissements.md:39-40) sont dans commun/cabinet-hors-des-etablissements.",
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/mission"
+   ],
+   "paths": [
+    "app/Domain/Cabinets/**",
+    "app/Domain/Production/**",
+    "app/Filament/Cabinet/**",
+    "database/migrations/*_dossiers_cabinet_table.php",
+    "tests/Feature/Cabinets/**",
+    "tests/Feature/Production/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "taille_estimee": 8119
+  },
+  {
+   "id": "commun/methodes-du-cabinet",
+   "sujet": "Méthodes du cabinet : règles communes (propriétaire seul, versions datées en ajout seul, rien d'enregistré ne change), modèles d'écritures, règles d'affectation du cabinet et du dossier, réglage des cycles de révision et seuils, modèles de lettres de mission et préparation d'une lettre (methodes-du-cabinet.md:15-37 et 56-61) ; réglées sur la page « Méthodes du cabinet », appliquées dans « Banque », « Écritures », « Contrôles » et « Mission »",
+   "vient_de": [
+    "cabinet/methodes-du-cabinet",
+    "cabinet/mission"
+   ],
+   "paths": [
+    "app/Domain/Production/**",
+    "app/Filament/Cabinet/Pages/MethodesDuCabinet*",
+    "app/Filament/Cabinet/**/Dossier/**",
+    "tests/Feature/Production/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "taille_estimee": 12184
+  },
+  {
+   "id": "commun/comptabilite-du-dossier",
+   "sujet": "Comptabilité d'un dossier du cabinet : tenue, même code que la société, plan standard, mois figés, compte auxiliaire, conservation, « Tenue par mon cabinet », FEC d'un dossier et livrables de fin d'exercice (production-comptable-du-cabinet.md:15-26 et 35-39). Le renvoi de cabinet-hors-des-etablissements.md:42 est dans commun/cabinet-hors-des-etablissements.",
+   "vient_de": [
+    "cabinet/cloture",
+    "cabinet/ecritures-et-comptes",
+    "cabinet/suivi-des-pieces"
+   ],
+   "paths": [
+    "app/Domain/Comptabilite/**",
+    "app/Domain/Production/**",
+    "app/Filament/Cabinet/**/Dossier/**",
+    "tests/Feature/Production/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "taille_estimee": 7468
+  },
+  {
+   "id": "commun/cabinets-et-liens",
+   "sujet": "Cabinets d'expertise comptable et leurs liens (cabinets.md:17-97, la ligne mère « Cabinets d'expertise comptable » et toutes ses sous-puces) : inscription, code 69.20Y et vérification à l'Ordre, établissement et honoraires du cabinet, comptes du cabinet, accès par le lien, espace du cabinet, clients, invitations et demandes de lien et leur expiration, rattachement, téléchargement accordé, ce que règle le propriétaire du client (huit cases, établissements, partages), fin du lien, expert-comptable déclaré et ses comptes, limite de 50 invitations, abonnement d'un cabinet. Lu par chaque partie du groupe cabinet et par les parties de la société qui tiennent le lien et l'expert-comptable déclaré.",
+   "vient_de": [
+    "cabinet/dossiers",
+    "cabinet/equipe",
+    "cabinet/verification-du-cabinet",
+    "cabinet/identite-du-cabinet"
+   ],
+   "paths": [
+    "app/Domain/Cabinets/**",
+    "app/Filament/Cabinet/**",
+    "app/Filament/Societe/**/CabinetComptable*",
+    "app/Filament/Societe/**/LiaisonEtPartage*",
+    "app/Filament/Societe/**/InvitationCabinet*",
+    "app/Integrations/Ordre/**",
+    "tests/Feature/Cabinets/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "taille_estimee": 33021
+  },
+  {
+   "id": "commun/cabinet-hors-des-etablissements",
+   "sujet": "Le cabinet hors des établissements de son client (cabinet-hors-des-etablissements.md:15-44, la ligne mère et toutes ses sous-puces) : aucun compte d'un cabinet ni de l'expert-comptable déclaré n'ouvre le panneau d'un établissement ; huit cases, ni fiche, ni saisie, ni chiffres clés ; « Ventes et achats » du dossier (trois vues, ZIP, journaux, export, chemin d'une pièce, « À faire » du suivi, case fermée, bandeau) ; réponse aux questions ; partages du dossier ; production du cabinet et vue miroir ; renvois vers les échanges, la comptabilité des dossiers, les autres missions et la « Tenue dans PILIQI ». Fichier à part de commun/isolation-cabinets, qui dépasserait 40 000 caractères avec ces lignes.",
+   "vient_de": [
+    "cabinet/ventes-et-achats"
+   ],
+   "paths": [
+    "app/Domain/Cabinets/**",
+    "app/Domain/Production/**",
+    "app/Filament/Cabinet/**",
+    "app/Filament/Societe/**/MonCabinet/**",
+    "tests/Feature/Cabinets/**",
+    "tests/Feature/Production/**",
+    "tests/Browser/Cabinet/**"
+   ],
+   "taille_estimee": 16323
+  },
+  {
+   "id": "commun/a-faire",
+   "sujet": "Vendeurs, tableau de bord et « À faire » de chaque espace (tableau-de-bord.md:13-66, la ligne mère « Vendeurs » et toutes ses sous-puces) : factures et relevé de caisse d'un vendeur, « À faire » et « À surveiller » de l'établissement, chiffres et raccourcis du tableau de bord, entrées de l'« À faire » de la société (achats, médiateur, TVA, comptabilité), de la production du cabinet et des autres missions (DSN, vie sociale), des données personnelles, du paiement en ligne, de l'abonnement, de l'éditeur et de la facture électronique, avoirs non utilisés.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/TableauDeBord/**",
+    "app/Filament/App/**/TableauDeBord*",
+    "app/Filament/Societe/**/TableauDeBord*",
+    "app/Filament/Cabinet/Pages/Accueil*",
+    "tests/**/AFaire*",
+    "tests/**/TableauDeBord*"
+   ],
+   "taille_estimee": 18665
+  },
+  {
+   "id": "commun/paie-du-dossier",
+   "sujet": "Paie d'un dossier (missions-du-cabinet.md:19-26, la ligne mère « Paie » et toutes ses sous-puces) : pièces de paie de chaque mois et de chaque établissement employeur, qui dépose, écriture de paie au brouillard, variables par un échange « Paie », lecture côté société, conservation, jamais le numéro de sécurité sociale. Lu par l'onglet « Paie et DSN » du dossier et par « Rémunérations » de la société.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Paie/**",
+    "app/Filament/Cabinet/**/Dossier/PaieEtDsn*",
+    "app/Filament/Societe/**/Remunerations*",
+    "tests/Feature/Paie/**",
+    "tests/**/Remunerations*"
+   ],
+   "taille_estimee": 2812
+  },
+  {
+   "id": "commun/juridique-du-dossier",
+   "sujet": "Approbation des comptes et décisions des associés (missions-du-cabinet.md:32-36, la ligne mère et toutes ses sous-puces) : délai, associés et titres tenus sur la société, ni registre légal ni signature dans PILIQI, délai passé, formalités notées. Lu par « Juridique » du cabinet et par « Associés et dividendes » de la société.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Juridique/**",
+    "app/Filament/Cabinet/Pages/Juridique*",
+    "app/Filament/Cabinet/**/Dossier/Juridique*",
+    "app/Filament/Societe/**/AssociesEtDividendes*",
+    "tests/Feature/Juridique/**",
+    "tests/**/AssociesEtDividendes*"
+   ],
+   "taille_estimee": 2018
+  },
+  {
+   "id": "commun/facture-electronique",
+   "sujet": "Facture électronique par SUPER PDP (facture-electronique.md:14-123, la ligne mère et toutes ses sous-puces) : obligation d'émettre et de recevoir, connexion et accord formel, adresses de l'annuaire, réception par le cabinet pour ses dossiers non liés, attribution d'une facture reçue, émission, statuts, e-reporting. Lu par « Facture électronique » de la société, par les parties de l'établissement qui émettent, reçoivent ou déclarent (factures d'achat, e-reporting) et par « Pièces » du dossier.",
+   "vient_de": [],
+   "paths": [
+    "app/Integrations/Pdp/**",
+    "app/Domain/Facturation/**/FactureElectronique*",
+    "app/Domain/Facturation/**/EReporting*",
+    "app/Filament/Societe/**/FactureElectronique*",
+    "app/Filament/App/**/EReporting*",
+    "app/Filament/Cabinet/**/Dossier/Pieces*",
+    "tests/**/FactureElectronique*",
+    "tests/**/EReporting*"
+   ],
+   "taille_estimee": 34646
+  },
+  {
+   "id": "commun/cloture-et-comptes-annuels",
+   "sujet": "Comptes annuels, liasse fiscale, bilan d'ouverture, clôture et à-nouveaux, travaux d'inventaire (comptabilite-cloture-banque-et-tresorerie.md:12-32, cinq lignes mères et leurs sous-puces). La comptabilité d'un dossier suit le même code et les mêmes règles que celle de la société (production-comptable-du-cabinet.md:17) : lu par « Clôture de l'exercice » et « Tenue de l'exercice » de la société, et par « Contrôles », « Bilan d'ouverture » et « Conseil et IS » du dossier. Vient de societe/cloture-de-l-exercice et societe/tenue-de-l-exercice, déplacées ligne par ligne (aucune ancienne partie de la société n'est coupée).",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Comptabilite/**/Cloture*",
+    "app/Domain/Comptabilite/**/ComptesAnnuels*",
+    "app/Domain/Comptabilite/**/Liasse*",
+    "app/Domain/Comptabilite/**/BilanDOuverture*",
+    "app/Domain/Comptabilite/**/TravauxDInventaire*",
+    "app/Domain/Production/**/Cloture*",
+    "app/Domain/Production/**/BilanDOuverture*",
+    "app/Domain/Production/**/Liasse*",
+    "app/Filament/Societe/**/ClotureDeLExercice*",
+    "app/Filament/Societe/**/TenueDeLExercice*",
+    "app/Filament/Cabinet/**/Dossier/Controles*",
+    "app/Filament/Cabinet/**/Dossier/BilanDOuverture*",
+    "tests/**/Cloture*",
+    "tests/**/BilanDOuverture*",
+    "tests/**/ComptesAnnuels*"
+   ],
+   "taille_estimee": 9384
+  },
+  {
+   "id": "commun/banque-et-rapprochement",
+   "sujet": "Banque, rapprochement, compte d'attente et lettrage (comptabilite-cloture-banque-et-tresorerie.md:34-46, la ligne mère « Banque » et toutes ses sous-puces). Lu par « Banque » de la société et par les onglets « Banque » et « Recettes et dépenses » du dossier. Vient de societe/banque, déplacée ligne par ligne.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Comptabilite/**/Banque*",
+    "app/Domain/Comptabilite/**/Rapprochement*",
+    "app/Domain/Comptabilite/**/Lettrage*",
+    "app/Domain/Production/**/Banque*",
+    "app/Domain/Production/**/Rapprochement*",
+    "app/Filament/Societe/**/Banque*",
+    "app/Filament/Cabinet/**/Dossier/Banque*",
+    "tests/**/Banque*",
+    "tests/**/Rapprochement*"
+   ],
+   "taille_estimee": 5571
+  },
+  {
+   "id": "commun/controles-comptables",
+   "sujet": "Contrôles de la comptabilité (comptabilite-cloture-banque-et-tresorerie.md:47) : les contrôles de la société sont ceux du dossier d'un cabinet, calculés par le même code. Lu par « Contrôles » de la société, par l'onglet « Contrôles » du dossier et par les parties qui nomment commun/methodes-du-cabinet (methodes-du-cabinet.md:35 y renvoie). Vient de societe/controles.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Comptabilite/**/Controle*",
+    "app/Domain/Production/**/Revision*",
+    "app/Filament/Societe/**/Controles*",
+    "app/Filament/Cabinet/**/Dossier/Controles*",
+    "tests/**/Controles*"
+   ],
+   "taille_estimee": 836
+  },
+  {
+   "id": "commun/plan-de-comptes-et-editions",
+   "sujet": "Plan de comptes de la société, subdivisions et désignations, grand livre et balance (comptabilite-cloture-banque-et-tresorerie.md:55-61, la ligne mère et toutes ses sous-puces). Lu par « Grand livre » et « Balance » de la société, et par les onglets « Comptes » et « Écritures » du dossier et « Méthodes du cabinet » (plan standard). Vient de societe/grand-livre-et-balance.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Comptabilite/**/PlanDeComptes*",
+    "app/Domain/Comptabilite/**/GrandLivre*",
+    "app/Domain/Comptabilite/**/Balance*",
+    "app/Domain/Production/**/PlanStandard*",
+    "app/Domain/Production/**/Edition*",
+    "app/Filament/Societe/**/GrandLivre*",
+    "app/Filament/Societe/**/Balance*",
+    "app/Filament/Cabinet/**/Dossier/Comptes*",
+    "tests/**/GrandLivre*",
+    "tests/**/Balance*"
+   ],
+   "taille_estimee": 3578
+  },
+  {
+   "id": "commun/fichier-des-ecritures",
+   "sujet": "FEC de la société et extraction « Écritures de l'exercice » (comptabilite.md:14 et 71-76) : qui le produit et le télécharge, dix-huit champs, numéros, contrôles avant remise, description jointe. Lu par « Fichier des écritures » de la société et par l'onglet « Écritures » du dossier (FEC d'un dossier, production-comptable-du-cabinet.md:25-26). Vient de societe/fichier-des-ecritures.",
+   "vient_de": [],
+   "paths": [
+    "app/Domain/Comptabilite/**/Fec*",
+    "app/Domain/Production/**/Fec*",
+    "app/Filament/Societe/**/FichierDesEcritures*",
+    "app/Filament/Cabinet/**/Dossier/Ecritures*",
+    "tests/**/Fec*",
+    "tests/**/FichierDesEcritures*"
+   ],
+   "taille_estimee": 2409
+  }
+ ],
+ "ecrans": [
+  {
+   "chemin": "en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html",
+   "partie": "cabinet/nouveau-dossier"
+  },
+  {
+   "chemin": "en-cours/images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html",
+   "partie": "cabinet/bilan-d-ouverture"
+  },
+  {
+   "chemin": "en-cours/images-module-09/R9.4-bilan-d-ouverture-du-dossier.html",
+   "partie": "cabinet/bilan-d-ouverture"
+  },
+  {
+   "chemin": "en-cours/images-module-09/R9.4-identification-du-client-vigilance-apres.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-09/R9.4-identification-du-client-vigilance.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-declarer-la-qualite.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html",
+   "partie": "cabinet/synthese"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre-apres.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fenetre-redonner-acces-membre-presence-membre.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fiche-d-un-membre.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fiche-membre-qualite-radiee.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fiche-membre-retire.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fiche-membre-sans-role.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.1-fiche-membre-suspendu.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-equipe-du-dossier-qualite-perdue.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-equipe-du-dossier.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-lg-garnier.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-page-identite-cabinet-vue-lg-garnier.html",
+   "partie": "cabinet/identite-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-page-identite-cabinet-vue-sv-sarah-v.html",
+   "partie": "cabinet/identite-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-lg-garnier.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-pr-paul-r.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.2-page-membres-equipes-vue-sv-sarah-v.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.3-page-0702-maison-ferrand-vue-ib-ines-b.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.3-page-0731-cafe-rivoli-vue-ib-ines-b.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.3-page-identite-cabinet-vue-ib-ines-b.html",
+   "partie": "cabinet/identite-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.3-retirer-un-membre.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-double-authentification.html",
+   "partie": "societe/fichier-des-ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-exercice-clos.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-lien-insuffisant.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-lien-termine.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-remise-du-fec.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-sans-signataire.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-dans-piliqi.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-13/N13.6-portefeuille-proprietaire.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-dossier-equipe-proposee.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-dossier-lien-termine.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-dossiers-membre.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-dossiers-proprietaire.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-dossiers-vide.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-inviter-limite-du-jour.html",
+   "partie": "cabinet/inviter-le-client"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-inviter-sur-piliqi.html",
+   "partie": "cabinet/inviter-le-client"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-mettre-fin-au-lien.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.3-nouveau-dossier.html",
+   "partie": "cabinet/nouveau-dossier"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.4-designer-responsable.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.4-equipes-des-dossiers.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.4-membres-avis-quinze-fois.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.4-membres-vue-membre.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.4-membres.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.4-nouveau-membre.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.5-identite-du-cabinet-membre.html",
+   "partie": "cabinet/identite-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.5-identite-du-cabinet.html",
+   "partie": "cabinet/identite-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.6-journal-d-audit-periode-vide.html",
+   "partie": "cabinet/journal-d-audit"
+  },
+  {
+   "chemin": "en-cours/images-module-13/R13.6-journal-d-audit.html",
+   "partie": "cabinet/journal-d-audit"
+  },
+  {
+   "chemin": "en-cours/images-module-14/N14.2-etat-du-stock-cabinet.html",
+   "partie": "societe/stock-et-occasions"
+  },
+  {
+   "chemin": "en-cours/images-module-14/N14.4-lien-sans-tous-les-etablissements.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-14/N14.4-tva-sur-la-marge-cabinet.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-14/N14.5-guichet-unique-oss-cabinet.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-avant-votre-lien.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-cabinet-non-verifie.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-case-close.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-export.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-cloture-de-caisse.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-encaissements.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-facture-d-achat.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-facture.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-paiement-du-rachat.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-piece-en-question.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-apres.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-cloture.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-plusieurs.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question-texte-manquant.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-poser-une-question.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-rachat.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-ticket.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-fenetre-ventes-au-comptoir.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-huit-cases-fermees.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-journal-achats.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-journal-clotures.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-journal-encaissements.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-journal-ventes.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-mois-par-mois-exercice.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-mois-par-mois.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-mois-sans-piece.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-piece-et-questions.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-role-assistante.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-societe-suspendue.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-suivi-des-pieces.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-ticket-ouvert.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.1-zip-du-mois.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-apercu-piece-charge.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-charges-assistante.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-charges-collaboratrice.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-charges-sans-report-du-credit.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-charges-sans-signataire.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-apres.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-assistante-apres.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-assistante.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-sans-signataire-apres.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-sans-signataire.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-signataire-apres.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge-signataire.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-ajouter-une-charge.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-charges-d-une-case.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-corriger-une-charge-apres.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-corriger-une-charge.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-supprimer-une-charge-apres.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-fenetre-supprimer-une-charge.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-renvoyer-une-charge.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.2-role-sans-acces.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-14/R14.3-stock-et-occasions-retire.html",
+   "partie": "societe/stock-et-occasions"
+  },
+  {
+   "chemin": "en-cours/images-module-15/F15.7-098-administrateur.html",
+   "partie": "cabinet/synthese"
+  },
+  {
+   "chemin": "en-cours/images-module-15/F15.7-098-echanges-lecture-seule.html",
+   "partie": "cabinet/echanges"
+  },
+  {
+   "chemin": "en-cours/images-module-15/N15.7-dossier-vu-cabinet-vu-fontaine-administrateur.html",
+   "partie": "cabinet/synthese"
+  },
+  {
+   "chemin": "en-cours/images-module-16/F16.16-comptabilite-assistant.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/F16.16-comptabilite-sans-signataire.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/F16.16-comptabilite-tenue-dans-piliqi.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/F16.17-banque-etat-de-rapprochement.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.1-journal-dossiers-vu-ib-ines-b.html",
+   "partie": "cabinet/journal-des-dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.1-portefeuille-cabinet-entree-menu.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-apres.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-mois-fige.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele-vide.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.11-fenetre-ecriture-depuis-un-modele.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-banque-regle-du-dossier-creee.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-apres.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-depuis-une-operation.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier-refus-version.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-fenetre-regle-du-dossier.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-refus.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-vide.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier-vue-par-ines.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.12-regles-du-dossier.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-desequilibree.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-mois-fige.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-prete.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.2-saisie-ecriture-sans-piece.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-balance-agee-et-relance.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin-apres.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-choix-ecriture-laquelle-joindre-piece-cote-cabin.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece-apres.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-choix-operation-bancaire-laquelle-joindre-piece.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-frais-importes-charge-depuis-piece-cote-cabinet.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-journal-dossiers-vu-sv-sarah-v.html",
+   "partie": "cabinet/journal-des-dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-lettrage-partiel.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-lettrage-total.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-liste-apres-validation-lot-propositions-pretes.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-piece-classee-sans-ecriture-motif-demande-cote-c-apres.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-piece-classee-sans-ecriture-motif-demande-cote-c.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.3-piece-rejetee-avec-son-motif-onglet-rejetees.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.4-banque-apres-validation-proposition-affectation.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet-apres-2.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet-apres.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.4-fenetre-affecter-operation-cote-cabinet.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.4-importer-un-releve-deja-importe.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.4-importer-un-releve.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.4-operation-classee-attente-compte-4711-cote-cabin.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.4-releves-et-continuite.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-edition-livre-journal.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-editions-du-dossier.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel-apres.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-agee-meme-modele-que-cel.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-meme-modele-que-celle-li-apres.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-balance-meme-modele-que-celle-li.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-centralisateur-mensuel-meme-mode-apres.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-centralisateur-mensuel-meme-mode.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-grand-livre-meme-modele-que-cell-apres.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-edition-grand-livre-meme-modele-que-cell.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet-apres.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fenetre-figer-novembre-dossier-cote-cabinet.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.5-fichier-pdf-livre-journal-novembre-telechargemen.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.6-fiche-ecriture-brouillard.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.6-fiche-ecriture-validee.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision-avec-caisse.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-cycles-de-revision.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-ajouter-subdivision-plan-standard.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-refus-racine.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-refus-version.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision-vide.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-cycle-de-revision.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-designer-compte-plan-standard-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-designer-compte-plan-standard.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-refus-montants.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-refus-version.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture-vide.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-modele-d-ecriture.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-refus-tiers.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-refus-version.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation-vide.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-regle-d-affectation.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-refus.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision-vide.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-fenetre-seuils-de-revision.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modele-de-la-plaquette-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modele-de-la-plaquette.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-refus-version.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission-vide.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modele-de-lettre-de-mission.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures-vide.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modeles-d-ecritures.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission-vide.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-modeles-de-lettres-de-mission.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-plan-standard-du-cabinet.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation-apres.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation-vide.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/N16.7-regles-d-affectation.html",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "chemin": "en-cours/images-module-16/Q16.1-tenue-hors-de-piliqi-d-un-client-lie.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.2-fiche-chef-de-mission.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.2-fiche-collaboratrice.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.3-pieces-assistante.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.3-pieces-sans-signataire.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.3-pieces-tenue-dans-piliqi.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.3-pieces-tenue-par-mon-cabinet.html",
+   "partie": "cabinet/pieces"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.4-banque-non-partagee.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.4-banque-tenue-dans-piliqi.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.4-banque-tenue-par-mon-cabinet.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.4-recettes-et-depenses.html",
+   "partie": "cabinet/recettes-et-depenses"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.5-ecritures-brouillards.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.5-ecritures-copie-au-rattachement.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.5-ecritures-exercice-clos.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.5-ecritures-validees-et-extourne.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.6-comptes-balance.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.6-comptes-clients.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.6-comptes-fournisseurs.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.6-comptes-grand-livre-sans-mouvement.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.6-comptes-grand-livre.html",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-membre.html",
+   "partie": "cabinet/journal-des-dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-periode-vide.html",
+   "partie": "cabinet/journal-des-dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-16/R16.7-journal-des-dossiers-proprietaire.html",
+   "partie": "cabinet/journal-des-dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-assistant.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-sans-signataire.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-F16.16-comptabilite-tenue-dans-piliqi.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-assistant-brouillard.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-double-authentification.html",
+   "partie": "societe/fichier-des-ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-remise-du-fec.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-sans-signataire.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-tenue-dans-piliqi.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-R14.2-charges-collaboratrice.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.12-R14.2-renvoyer-une-charge.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-17/F17.22-F15.7-098-administrateur.html",
+   "partie": "cabinet/synthese"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-etape-1-controles-bloquants.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-etape-2-rapprochements-et-lettrages.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-etape-3-inventaire-et-extournes.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-etape-4-revision-visee.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-etape-5-comptes-arretes.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-etape-5-revision-sans-objet.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-etape-6-cloture-definitive.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-exercice-clos.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-lien-termine.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-role-refuse.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-sans-signataire.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-cloture-societe-suspendue.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.12-fec-produit-dossier-telechargement-etat-fec-prod.html",
+   "partie": "societe/fichier-des-ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.12-fec-produit-remis-societe-etat-fec-remis.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.12-modification-charge-formulaire-edition-apres.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.12-modification-charge-formulaire-edition.html",
+   "partie": "societe/charges"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.12-mois-novembre-fige-confirmation-etat-fige.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.12-saisie-ecriture-formulaire-nouvelle-ecriture.html",
+   "partie": "societe/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.15-fenetre-viser-la-revision-niveau-3-apres.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-apres.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-premiere-lettre.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-refus.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission-sans-modele.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.16-fenetre-preparer-la-lettre-de-mission.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.17-revision-vue-par-la-societe-aucune-revision.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.17-revision-vue-par-la-societe-visee-niveau-3.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.17-revision-vue-par-la-societe.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.2-liasse-deposee-et-notee.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.2-liasse-preparee.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.2-noter-le-depot-de-la-liasse.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.3-attestation-refusee.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.3-fenetre-composer-la-plaquette.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.3-livrables-client-non-lie.html",
+   "partie": "cabinet/declaration"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.3-livrables-composer-et-attestation.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.3-livrables-remis-et-remplaces.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.3-remettre-au-client.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html",
+   "partie": "cabinet/mon-temps"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.4-mon-temps-corrigee-retiree-facturee.html",
+   "partie": "cabinet/mon-temps"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.4-mon-temps-duree-refusee.html",
+   "partie": "cabinet/mon-temps"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.4-mon-temps-saisie-et-semaine.html",
+   "partie": "cabinet/mon-temps"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.4-retrait-saisie-temps-confirmation.html",
+   "partie": "cabinet/mon-temps"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.4-temps-passe-du-dossier-par-membre.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.5-honoraires-a-facturer-liste.html",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.5-honoraires-emettre-une-facture.html",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures.html",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.5-honoraires-lecture-sans-droit-de-vendre.html",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.5-honoraires-mettre-de-cote.html",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-envoyer-au-client-et-versions.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-modele-et-rubriques.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet-apres.html",
+   "partie": "cabinet/mon-temps"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet.html",
+   "partie": "cabinet/mon-temps"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-a-preparer.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-accord-donne.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-dossier-non-lie.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-envoyee-pour-accord.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-lettre-de-mission-non-signee.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-lien-partiel.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-lien-termine.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-noter-le-depot.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-preparee.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-rectificative-a-la-baisse.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-rectificative-apres-la-date-limite.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-rejetee.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-relance-envoyee.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-remplace-un-depot.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-sans-chef-de-mission.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-sans-signataire.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-societe-suspendue.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-teletransmise.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union.html",
+   "partie": "societe/tva"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.3-declaration-2035-a-preparer.html",
+   "partie": "cabinet/declaration"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.3-declaration-2035-deposee-et-notee.html",
+   "partie": "cabinet/declaration"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.3-declaration-2035-noter-le-depot.html",
+   "partie": "cabinet/declaration"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.3-declaration-2035-preparee.html",
+   "partie": "cabinet/declaration"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.4-mission-chef-de-mission.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.4-mission-collaboratrice-son-temps.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.4-mission-lettre-non-signee.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.4-mission-signataire-lettre-a-signer.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.4-mission-signee-hors-de-piliqi.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-17/R17.4-mission-temps-au-dela-du-budget.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-18/F18.2-R16.2-fiche-chef-de-mission.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-18/F18.2-R16.2-fiche-collaboratrice.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-18/F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet.html",
+   "partie": "cabinet/mission"
+  },
+  {
+   "chemin": "en-cours/images-module-18/F18.9-F17.22-F15.7-098-administrateur.html",
+   "partie": "cabinet/synthese"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.1-notes-conseil-cours-modification-apres.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.1-notes-conseil-cours-modification.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.2-revue-annuelle-vigilance-dossier.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal-apres.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-fenetre-noter-echeance-foyer-fiscal.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-deposer-une-piece.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-echeances-et-notes.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-fiche.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-hors-equipe.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-foyer-fiscal-pieces.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-notes-foyer-fiscal-cours-modification-apres.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.7-notes-foyer-fiscal-cours-modification.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/N18.8-saisie-ecriture-de-paie.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-18/Q18.4-apercu-piece-foyer-fiscal-societe.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/Q18.4-foyer-fiscal-dans-la-societe-option-a.html",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-dispense-du-4e-acompte.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-dossier-non-lie.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-estimation-preparee.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-estimation-remise.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-conseil-et-is-taux-normal-conditions-non-cochees.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-onglets-lettre-de-mission-sans-conseil.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-onglets-sans-role-page-introuvable.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-18/R18.1-onglets-societe-suspendue.html",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "chemin": "en-cours/images-module-19/E19.13-etat-du-stock-cabinet.html",
+   "partie": "societe/stock-et-occasions"
+  },
+  {
+   "chemin": "en-cours/images-module-19/N19.1-comptages-et-casses-cabinet.html",
+   "partie": "societe/stock-et-occasions"
+  },
+  {
+   "chemin": "en-cours/images-module-19/N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul.html",
+   "partie": "societe/stock-et-occasions"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-13-R13.3-dossier-equipe-validee.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "chemin": "en-cours/images-module-1d/images-module-26b-F26.22-R13.3-dossier-lien-termine.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-20/E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-21/F21.1-198-livre-de-police-completer-la-piece-d-identite.html",
+   "partie": "societe/stock-et-occasions"
+  },
+  {
+   "chemin": "en-cours/images-module-21/F21.1-202-livre-de-police-completer-la-piece-d-identite.html",
+   "partie": "societe/stock-et-occasions"
+  },
+  {
+   "chemin": "en-cours/images-module-21/F21.1-206-livre-de-police-completer-la-piece-d-identite.html",
+   "partie": "societe/stock-et-occasions"
+  },
+  {
+   "chemin": "en-cours/images-module-22/F21b.2-F15.7-098-administrateur-bande.html",
+   "partie": "cabinet/synthese"
+  },
+  {
+   "chemin": "en-cours/images-module-22/F21b.2-F15.7-098-echanges-lecture-seule-bande.html",
+   "partie": "cabinet/echanges"
+  },
+  {
+   "chemin": "en-cours/images-module-22/N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul.html",
+   "partie": "cabinet/controles"
+  },
+  {
+   "chemin": "en-cours/images-module-23/R23.1-ventes-et-achats-clotures-paiement-en-ligne.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-23/R23.1-ventes-et-achats-encaissements-paiement-en-ligne.html",
+   "partie": "cabinet/ventes-et-achats"
+  },
+  {
+   "chemin": "en-cours/images-module-23/R23.2-banque-versement-du-prestataire-a-affecter.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-23/R23.2-banque-versement-du-prestataire-affecte.html",
+   "partie": "cabinet/banque"
+  },
+  {
+   "chemin": "en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-24/N24.14-dossiers-invitation-en-attente.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-24/N24.2-fenetre-changer-moyen-paiement-cabinet-exemple.html",
+   "partie": "societe/abonnement"
+  },
+  {
+   "chemin": "en-cours/images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html",
+   "partie": "cabinet/inviter-le-client"
+  },
+  {
+   "chemin": "en-cours/images-module-25/N25.20-opposition-cabinet.html",
+   "partie": "societe/journal-d-audit"
+  },
+  {
+   "chemin": "en-cours/images-module-25/N25.20-opposition-opposee-vue-proprietaire-cabinet-clai.html",
+   "partie": "societe/journal-d-audit"
+  },
+  {
+   "chemin": "en-cours/images-module-25/R25.1-journal-du-cabinet-actes-de-l-editeur.html",
+   "partie": "cabinet/journal-d-audit"
+  },
+  {
+   "chemin": "en-cours/images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-26/F26.2-dossier-fiche-fiscalite-maison-ferrand.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+   "partie": "cabinet/fiche"
+  },
+  {
+   "chemin": "en-cours/images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-26b/F18.19-saisie-ecriture-de-paie.html",
+   "partie": "cabinet/ecritures"
+  },
+  {
+   "chemin": "en-cours/images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-26b/N26.22-noter-date-fin-relation-avec-client.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html",
+   "partie": "cabinet/dossiers"
+  },
+  {
+   "chemin": "en-cours/images-module-26b/N26.22-revue-annuelle-vigilance-dossier-apres.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-26b/N26.22-revue-annuelle-vigilance-dossier.html",
+   "partie": "cabinet/identification-du-client"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC1-verification-cabinet-v2.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC2-bulle-inscription.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC2-verification-cabinet-69-20Y-attestation.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC2-verification-cabinet-verifiee.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC3-code-expire-bientot.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC3-courrier-attente.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC3-courrier-epuise.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC3-depot-de-pieces.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC3-nouveau-courrier.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC3-piece-deposee.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC4-attestation.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC4-declarer.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC4-modifier.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC4-ordre-a-declarer.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC4-ordre-a-reverifier.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC4-ordre-en-attente.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC4-ordre-introuvable.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC4-ordre-radiee.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC5-code-en-attente.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC6-cabinet-resilie.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC6-cabinet-revoque.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC6-cabinet-suspendu.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC7-membre-a-declarer.html",
+   "partie": "cabinet/verification"
+  },
+  {
+   "chemin": "en-cours/images-module-2d/VC7-membre-verifiee.html",
+   "partie": "cabinet/verification"
+  }
+ ],
+ "regles": [
+  {
+   "id": "cabinet-hors-des-etablissements.md:15",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:16",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:17",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:18",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:19",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:20",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:21",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:22",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:23",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:24",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:25",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:26",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:27",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:28",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:29",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:30",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:31",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:32",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:33",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:34",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:35",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:36",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:37",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:38",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:39",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:40",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:41",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:42",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:43",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinet-hors-des-etablissements.md:44",
+   "partie": "commun/cabinet-hors-des-etablissements"
+  },
+  {
+   "id": "cabinets.md:17",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:18",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:19",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:20",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:21",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:22",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:23",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:24",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:25",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:26",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:27",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:28",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:29",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:30",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:31",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:32",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:33",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:34",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:35",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:36",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:37",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:38",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:39",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:40",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:41",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:42",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:43",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:44",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:45",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:46",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:47",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:48",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:49",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:50",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:51",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:52",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:53",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:54",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:55",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:56",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:57",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:58",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:59",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:60",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:61",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:62",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:63",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:64",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:65",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:66",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:67",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:68",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:69",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:70",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:71",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:72",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:73",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:74",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:75",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:76",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:77",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:78",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:79",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:80",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:81",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:82",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:83",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:84",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:85",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:86",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:87",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:88",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:89",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:90",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:91",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:92",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:93",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:94",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:95",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:96",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:97",
+   "partie": "commun/cabinets-et-liens"
+  },
+  {
+   "id": "cabinets.md:98",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:12",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:13",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:14",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:15",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:16",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:17",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:18",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:19",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:20",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:21",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:22",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:23",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:24",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:25",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:26",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:27",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:28",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:29",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:30",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:31",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:32",
+   "partie": "commun/cloture-et-comptes-annuels"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:34",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:35",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:36",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:37",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:38",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:39",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:40",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:41",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:42",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:43",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:44",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:45",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:46",
+   "partie": "commun/banque-et-rapprochement"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:47",
+   "partie": "commun/controles-comptables"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:55",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:56",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:57",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:58",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:59",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:60",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite-cloture-banque-et-tresorerie.md:61",
+   "partie": "commun/plan-de-comptes-et-editions"
+  },
+  {
+   "id": "comptabilite.md:14",
+   "partie": "commun/fichier-des-ecritures"
+  },
+  {
+   "id": "comptabilite.md:71",
+   "partie": "commun/fichier-des-ecritures"
+  },
+  {
+   "id": "comptabilite.md:72",
+   "partie": "commun/fichier-des-ecritures"
+  },
+  {
+   "id": "comptabilite.md:73",
+   "partie": "commun/fichier-des-ecritures"
+  },
+  {
+   "id": "comptabilite.md:74",
+   "partie": "commun/fichier-des-ecritures"
+  },
+  {
+   "id": "comptabilite.md:75",
+   "partie": "commun/fichier-des-ecritures"
+  },
+  {
+   "id": "comptabilite.md:76",
+   "partie": "commun/fichier-des-ecritures"
+  },
+  {
+   "id": "emails-audit-fichiers.md:34",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:38",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:39",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:40",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:41",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:42",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:43",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:44",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:45",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:46",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:47",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:48",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:49",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:50",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:51",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:52",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "emails-audit-fichiers.md:53",
+   "partie": "commun/emails-audit-et-fichiers"
+  },
+  {
+   "id": "equipe-du-cabinet.md:15",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:16",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:17",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:18",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:19",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:20",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:21",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:22",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:23",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:24",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:25",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:26",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:27",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:28",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:29",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:30",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:31",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:32",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:33",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:34",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:35",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:36",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:37",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:38",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:39",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:40",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:41",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:42",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:43",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:44",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:45",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:46",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:47",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:48",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:49",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:50",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:51",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:52",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:53",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:54",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:55",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:56",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:57",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:58",
+   "partie": "commun/equipe-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:59",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:60",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:61",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:62",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:63",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:64",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:65",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:66",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:67",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:68",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:69",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:70",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:71",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:72",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:73",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:74",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:75",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:76",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "equipe-du-cabinet.md:77",
+   "partie": "commun/dossiers-du-cabinet"
+  },
+  {
+   "id": "facture-electronique.md:14",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:15",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:16",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:17",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:18",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:19",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:20",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:21",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:22",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:23",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:24",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:25",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:26",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:27",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:28",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:29",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:30",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:31",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:32",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:33",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:34",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:35",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:36",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:37",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:38",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:39",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:40",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:41",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:42",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:43",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:44",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:45",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:46",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:47",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:48",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:49",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:50",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:51",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:52",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:53",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:54",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:55",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:56",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:57",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:58",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:59",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:60",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:61",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:62",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:63",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:64",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:65",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:66",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:67",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:68",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:69",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:70",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:71",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:72",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:73",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:74",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:75",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:76",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:77",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:78",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:79",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:80",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:81",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:82",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:83",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:84",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:85",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:86",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:87",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:88",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:89",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:90",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:91",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:92",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:93",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:94",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:95",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:96",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:97",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:98",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:99",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:100",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:101",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:102",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:103",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:104",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:105",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:106",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:107",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:108",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:109",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:110",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:111",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:112",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:113",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:114",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:115",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:116",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:117",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:118",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:119",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:120",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:121",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:122",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "facture-electronique.md:123",
+   "partie": "commun/facture-electronique"
+  },
+  {
+   "id": "lois-a-relire.md:140",
+   "partie": "cabinet/verification"
+  },
+  {
+   "id": "lois-a-relire.md:142",
+   "partie": "cabinet/verification"
+  },
+  {
+   "id": "lois-a-relire.md:144",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "id": "lois-a-relire.md:146",
+   "partie": "cabinet/membres-et-equipes"
+  },
+  {
+   "id": "lois-a-relire.md:148",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "id": "lois-a-relire.md:150",
+   "partie": "cabinet/comptes"
+  },
+  {
+   "id": "lois-a-relire.md:198",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "id": "lois-a-relire.md:200",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "id": "lois-a-relire.md:201",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "id": "lois-a-relire.md:202",
+   "partie": "cabinet/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:15",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:16",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:17",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:18",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:19",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:20",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:21",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:22",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:23",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:24",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:25",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:26",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:27",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:28",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:29",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:30",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:31",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:32",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:33",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:34",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:35",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:36",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:37",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:56",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:57",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:58",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:59",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:60",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "methodes-du-cabinet.md:61",
+   "partie": "commun/methodes-du-cabinet"
+  },
+  {
+   "id": "missions-du-cabinet.md:15",
+   "partie": "cabinet/mission"
+  },
+  {
+   "id": "missions-du-cabinet.md:16",
+   "partie": "cabinet/mission"
+  },
+  {
+   "id": "missions-du-cabinet.md:17",
+   "partie": "cabinet/mission"
+  },
+  {
+   "id": "missions-du-cabinet.md:19",
+   "partie": "commun/paie-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:20",
+   "partie": "commun/paie-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:21",
+   "partie": "commun/paie-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:22",
+   "partie": "commun/paie-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:23",
+   "partie": "commun/paie-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:24",
+   "partie": "commun/paie-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:25",
+   "partie": "commun/paie-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:26",
+   "partie": "commun/paie-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:32",
+   "partie": "commun/juridique-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:33",
+   "partie": "commun/juridique-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:34",
+   "partie": "commun/juridique-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:35",
+   "partie": "commun/juridique-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:36",
+   "partie": "commun/juridique-du-dossier"
+  },
+  {
+   "id": "missions-du-cabinet.md:43",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "id": "missions-du-cabinet.md:44",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "id": "missions-du-cabinet.md:45",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "id": "missions-du-cabinet.md:46",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "id": "missions-du-cabinet.md:47",
+   "partie": "cabinet/foyer-fiscal"
+  },
+  {
+   "id": "missions-du-cabinet.md:48",
+   "partie": "cabinet/conseil-et-is"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:15",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:16",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:17",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:18",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:19",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:20",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:21",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:22",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:23",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:24",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:25",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:26",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:27",
+   "partie": "cabinet/recettes-et-depenses"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:28",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:29",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:30",
+   "partie": "cabinet/honoraires-a-facturer"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:35",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:36",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:37",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:38",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "production-comptable-du-cabinet.md:39",
+   "partie": "commun/comptabilite-du-dossier"
+  },
+  {
+   "id": "tableau-de-bord.md:13",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:14",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:15",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:16",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:17",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:18",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:19",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:20",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:21",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:22",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:23",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:24",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:25",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:26",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:27",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:28",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:29",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:30",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:31",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:32",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:33",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:34",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:35",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:36",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:37",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:38",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:39",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:40",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:41",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:42",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:43",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:44",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:45",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:46",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:47",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:48",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:49",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:50",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:51",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:52",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:53",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:54",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:55",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:56",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:57",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:58",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:59",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:60",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:61",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:62",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:63",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:64",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:65",
+   "partie": "commun/a-faire"
+  },
+  {
+   "id": "tableau-de-bord.md:66",
+   "partie": "commun/a-faire"
+  }
+ ],
+ "remarques": [
+  "Une partie par bouton : chaque entrée du menu de l'espace du cabinet et chaque onglet du dossier ; deux boutons qui ouvrent les mêmes données forment une partie (« Messagerie » et l'onglet « Échanges » ; le menu « Juridique » et l'onglet « Juridique » ; « Dossiers » et « Portefeuille » ; « Nouveau dossier » et la page « Mise en place » ; « Fiche » et « Fiche du dossier » ; « Mission » et « Lettre de mission »). Les étapes de la mise en place qui ouvrent des données à elles sont des parties : « Vérifier l’identité » (cabinet/identification-du-client), « Préparer le bilan d’ouverture » (cabinet/bilan-d-ouverture), « Inviter le client » (cabinet/inviter-le-client) ; l'étape « Lettre de mission » ouvre cabinet/mission ; « Mandats et accès » se coche sur la page « Mise en place » ; l'étape « Banque » n'a pas de bouton.",
+  "Une partie décrit ses deux vues : les entrées de la société qui ouvrent une partie du cabinet sont des boutons de cette partie (« Messages », « Documents », « Paie », « Juridique », « Mission et honoraires », « Déclarations » de « Mon cabinet » ; « Ventes et achats », « Échanges », « Justificatifs », « Pièces » de l'expert-comptable déclaré ; « Ma déclaration de revenus » ; « Espace du cabinet » du menu du compte), et chaque onglet du miroir (« Le dossier vu par le cabinet ») est un bouton de la partie de son onglet, ses écrans avec lui. societe/le-dossier-vu-par-le-cabinet garde son entrée, « Poser une question sur cet écran » et la page « lien terminé ». Charges et TVA du miroir ouvrent societe/charges et societe/tva (parties_d_autres_espaces).",
+  "Sous-puces : chaque ligne reste avec toutes ses sous-puces. Blocs mis dans des fichiers communs parce que plusieurs parties les lisent : cabinets.md:17-97 (commun/cabinets-et-liens, nouveau), cabinet-hors-des-etablissements.md:15-44 (commun/cabinet-hors-des-etablissements, nouveau, à part de commun/isolation-cabinets qui passerait 40 000 caractères), tableau-de-bord.md:13-66 (commun/a-faire), missions-du-cabinet.md:19-26 (commun/paie-du-dossier) et :32-36 (commun/juridique-du-dossier), facture-electronique.md:14-123 (commun/facture-electronique), emails-audit-fichiers.md:34 et :38-53 (commun/emails-audit-et-fichiers, avec leur mère :14 ou leur bloc), equipe-du-cabinet.md:15-58 (commun/equipe-du-cabinet), :59-77 (commun/dossiers-du-cabinet), methodes-du-cabinet.md:15-37 et :56-61 (commun/methodes-du-cabinet), production-comptable-du-cabinet.md:15-26 et :35-39 (commun/comptabilite-du-dossier). Restent dans une partie : methodes-du-cabinet.md:38-55 (cabinet/controles), echanges-cabinet-client.md:15-29 (cabinet/echanges), missions-du-cabinet.md:15-17 (cabinet/mission), :43-45 et :48 (cabinet/conseil-et-is), :46-47 (cabinet/foyer-fiscal), tableau-de-bord.md:90-91 (cabinet/accueil).",
+  "Comptabilité : la comptabilité d'un dossier suit le même code et les mêmes règles que celle de la société (production-comptable-du-cabinet.md:17). Ses règles passent des parties de la société à des fichiers communs que nomment les deux côtés : commun/ecritures-comptables (déjà proposé par le groupe de la société), commun/cloture-et-comptes-annuels (comptabilite-cloture-banque-et-tresorerie.md:12-32), commun/banque-et-rapprochement (:34-46), commun/controles-comptables (:47), commun/plan-de-comptes-et-editions (:55-61), commun/fichier-des-ecritures (comptabilite.md:14 et 71-76). comptabilite-cloture-banque-et-tresorerie.md:33 (immobilisations) reste à societe/immobilisations : un dossier hors « Tenue dans PILIQI » n'a pas de fiche d'immobilisation, et L61 (Immobilisations, M09) est un lot de societe/immobilisations.",
+  "À faire par le groupe de la société (decoupage/societe.json, qui passe après le cabinet et l'emporte), pour que ces déplacements s'appliquent sans « ligne réaffectée deux fois » ni sous-puce séparée de sa ligne mère : retirer de « regles » cabinet-hors-des-etablissements.md:16, 37-38 ; cabinets.md:59-95 ; comptabilite-cloture-banque-et-tresorerie.md:55-61 ; tableau-de-bord.md:42-49, 60 ; retirer de « ecrans » les 11 écrans réaffectés ici (N17.17-revision-vue-par-la-societe, N17.17-revision-vue-par-la-societe-aucune-revision, N17.17-revision-vue-par-la-societe-visee-niveau-3, N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul → cabinet/controles ; F15.7-098-echanges-lecture-seule, F21b.2-F15.7-098-echanges-lecture-seule-bande → cabinet/echanges ; F15.7-098-administrateur, F17.22-F15.7-098-administrateur, F18.9-F17.22-F15.7-098-administrateur, F21b.2-F15.7-098-administrateur-bande, N15.7-dossier-vu-cabinet-vu-fontaine-administrateur → cabinet/synthese) ; nommer les communs dans les parties qui lisent ces lignes : commun/cabinets-et-liens (societe/cabinet-comptable, societe/bonjour, societe/abonnement, societe/le-dossier-vu-par-le-cabinet), commun/cabinet-hors-des-etablissements (societe/cabinet-comptable, societe/le-dossier-vu-par-le-cabinet, societe/tenue-de-l-exercice, societe/bonjour), commun/a-faire (societe/tableau-de-bord, societe/bonjour, societe/donnees-personnelles, societe/abonnement, societe/facture-electronique), commun/paie-du-dossier (societe/remunerations), commun/juridique-du-dossier (societe/associes-et-dividendes), commun/facture-electronique (societe/facture-electronique), commun/cloture-et-comptes-annuels (societe/cloture-de-l-exercice, societe/tenue-de-l-exercice), commun/banque-et-rapprochement (societe/banque), commun/controles-comptables (societe/controles), commun/plan-de-comptes-et-editions (societe/grand-livre-et-balance), commun/fichier-des-ecritures (societe/fichier-des-ecritures) ; resserrer les chemins larges qui recouvrent ceux du cabinet : societe/le-dossier-vu-par-le-cabinet (« app/Domain/Production/** », « app/Domain/Cabinets/** » → « app/Domain/Production/**/Miroir* »), societe/remunerations (« app/Domain/Paie/** » → ses classes propres), societe/associes-et-dividendes (« app/Domain/Juridique/** » → « app/Domain/Juridique/**/Dividende* », « app/Domain/Juridique/**/Associe* »), societe/bonjour et societe/cabinet-comptable (« app/Domain/Cabinets/** »), societe/tableau-de-bord (« app/Domain/TableauDeBord/** »), societe/journal-d-audit (« app/Domain/Tenancy/** ») ; laisser le lien « Règles fiscales 2027.4 » au seul commun/veille-et-mises-a-jour et le retirer de societe/tableau-de-bord. Deux tables sont réclamées des deux côtés : liens_cabinet (cabinet/dossiers et societe/cabinet-comptable) et invitations_cabinet, invitations_cabinet_etablissements (cabinet/inviter-le-client et societe/cabinet-comptable) : le cabinet les écrit à l'envoi, la société à l'acceptation ; à trancher à la phase « base ».",
+  "À faire par le groupe de l'établissement (decoupage/etablissement.json, qui passe après le cabinet et l'emporte) : retirer de « regles » tableau-de-bord.md:13-15, 58 : tableau-de-bord.md:13 est la ligne mère de tout le bloc 13-66, qui ne se partage pas et va en entier à commun/a-faire ; nommer commun/a-faire dans etablissement/tableau-de-bord, etablissement/equipe-de-l-etablissement, etablissement/factures, etablissement/les-caisses, etablissement/paiement-en-ligne et dans les communs qui lisaient ces lignes (commun/documents-de-vente, commun/lien-de-paiement), et commun/facture-electronique dans etablissement/factures-d-achat et etablissement/e-reporting.",
+  "À faire par le groupe des autres espaces (decoupage/autres.json) : retirer de « regles » cabinets.md:39-40 (sous-puces de cabinets.md:18, qui va en entier à commun/cabinets-et-liens) ; commun/ecrans-et-gestes peut nommer commun/cabinets-et-liens pour l'espace du cabinet ; remplacer « societe/mon-cabinet », ancienne partie, par « societe/cabinet-comptable » là où une remarque le nomme encore.",
+  "Invitations : l'envoi (« Inviter le client », étape de la mise en place, ou « Inviter sur PILIQI » du dossier d'un client non lié) et ses tables (invitations_cabinet, invitations_cabinet_etablissements) sont à cabinet/inviter-le-client ; la liste des invitations envoyées (filtre de la page « Dossiers »), leur expiration et leur retrait sont à cabinet/dossiers ; la page d'acceptation /invitation-cabinet/{jeton} est à societe/cabinet-comptable. Toutes les règles des invitations sont dans commun/cabinets-et-liens.",
+  "Fin du lien : le bouton « Mettre fin au lien » est sur l'onglet « Fiche » ; la fenêtre et les pages du dossier au lien terminé vont à cabinet/fiche. Ses règles sont dans commun/cabinets-et-liens (cabinets.md:68-72) et commun/dossiers-du-cabinet (equipe-du-cabinet.md:72).",
+  "Clôture : l'ancienne partie cabinet/cloture se partage par l'onglet actif de chaque écran : étapes de la clôture et visa du niveau 3 à cabinet/controles, remise du FEC du dossier à cabinet/ecritures, pages de l'onglet « Comptabilité » (Tenue dans PILIQI) à societe/ecritures, production du FEC de la société à societe/fichier-des-ecritures ; ses règles (FEC d'un dossier, livrables) vont à commun/comptabilite-du-dossier.",
+  "« Stock et occasions » : onglet retiré du dossier ; aucune partie du cabinet. Son annotation R14.3-stock-et-occasions-retire (ne se code pas) et les corrections F21.1-198, 202, 206 de ses pages vont à societe/stock-et-occasions, avec l'état du stock, les comptages et les casses que lit le cabinet. Des barres de la maquette le montrent encore (14 + 12 + 2 + 1 + 1 pages).",
+  "Lots : chaque lot cité a son titre dans cahier/5. L61 (Immobilisations, M09) n'est porté par aucune partie du cabinet : un dossier hors « Tenue dans PILIQI » n'a pas de fiche d'immobilisation ; il revient à societe/immobilisations (groupe de la société). L84 reste à cabinet/synthese : il code ce que voient le cabinet lié et l'expert-comptable déclaré d'une société suspendue (administration-de-l-editeur.md:60, seule ligne de la partie).",
+  "missions-du-cabinet.md:15 (ligne changée, vérifiée) reste à cabinet/mission, réaffectée explicitement puisque l'ancienne partie cabinet/mission est coupée ; elle règle la barre d'onglets de chaque dossier selon ses missions.",
+  "Banque : l'onglet reste au cabinet (relevés importés, règles du dossier, rapprochement, L57) ; son état « Tenue dans PILIQI » (R16.4-banque-tenue-dans-piliqi) montre la banque de la société sous le partage « banque en lecture seule » et reste ici comme état de l'onglet.",
+  "Les identifiants societe/charges, societe/tva, societe/ecritures, societe/fichier-des-ecritures, societe/stock-et-occasions, societe/journal-d-audit, societe/donnees-personnelles, societe/abonnement, societe/assistance, societe/tableau-de-bord, societe/cabinet-comptable et etablissement/telecharger-les-documents sont ceux des groupes de la société et de l'établissement ."
+ ]
+}

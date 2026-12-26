@@ -1,0 +1,394 @@
+Ventes au comptoir · fenêtre de lecture · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Ventes au comptoir du 01/11/2027 : la fenêtre que le numéro Z-LYO-2027-000250 ouvre dans le journal « Ventes » du dossier 0702, sur la disposition de l'écran d'origine (en-tête de l'établissement à gauche, type de la pièce, numéro et date à droite ; nombre de tickets ; TVA par taux et totaux) (cabinet-hors-des-etablissements.md l. 23).
+Ajout · La liste des tickets de la journée (numéro, heure, mode de paiement, TTC), chaque ticket s'ouvrant en lecture comme une facture ; la phrase de l'origine sur la caisse sécurisée est remplacée par « Chaque ticket s'ouvre en lecture ; la clôture de la journée arrête ces totaux. » (cabinet-hors-des-etablissements.md l. 23).
+Ajout · Les ventes au comptoir n'ont pas d'état à elles, seule la clôture de leur journée le porte : ni pastille d'état, ni « Marquer traitée », ni « Poser une question » ; « Voir la clôture Z-LYO-2027-000250 » ouvre la clôture (cabinet-hors-des-etablissements.md l. 23).
+Ajout · Les 46 tickets et leurs 1 962,37 € TTC font la somme des lignes de la clôture du jour ; la liste défile dans la fenêtre (cabinet-hors-des-etablissements.md l. 23).
+Changé · Barre des onglets du dossier 0702, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » dit que la lettre de mission ne le prévoit pas. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés
+PR IB ML SV
+Espace relié depuis le 04/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Votre rôle dans ce dossier : Chef de mission marque les pièces, valide les charges, prépare le ZIP
+Seulement les pièces comptables des établissements : ni la liste des clients, ni celle des fournisseurs.
+i
+Votre lien ouvre les pièces que le client a cochées, dans les établissements qu'il a choisis. Un nom n'apparaît que tel qu'il est écrit sur la pièce.
+Journaux Mois par mois Suivi des pièces 11
+Exercice 2027 Tous les établissements
+Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. en cours
+Ventes 60
+Achats 6
+Encaissements 158
+Clôtures de caisse 52
+Ventes · novembre 2027
+i
+Les factures, les tickets regroupés par journée avec la clôture de caisse qui les arrête, et les avoirs des clients.
+VT
+Préparer le ZIP du mois
+Exporter
+Date
+Pièce
+Établissement
+Journal
+Libellé
+Nom sur la pièce
+HT
+TVA
+TTC
+01/11/2027
+Z-LYO-2027-000250
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 46 tickets au comptoir
+Ventes au comptoir
+1 757,47 €
+204,90 €
+1 962,37 €
+01/11/2027
+Z-FDF-2027-000237
+Fort-de-France · Martinique
+CA-ESP-FDF
+Clôture du jour 15 tickets au comptoir
+Ventes au comptoir
+726,25 €
+54,50 €
+780,75 €
+02/11/2027
+Z-LYO-2027-000251
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 43 tickets au comptoir
+Ventes au comptoir
+1 847,64 €
+194,14 €
+2 041,78 €
+02/11/2027
+Z-FDF-2027-000238
+Fort-de-France · Martinique
+CA-ESP-FDF
+Clôture du jour 22 tickets au comptoir
+Ventes au comptoir
+797,46 €
+60,33 €
+857,79 €
+02/11/2027
+FAC-LYO-2027-000391
+Lyon · Les Halles
+VT-LYO
+Facture
+Brasserie des Terreaux
+243,00 €
+34,82 €
+277,82 €
+03/11/2027
+Z-LYO-2027-000252
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 45 tickets au comptoir
+Ventes au comptoir
+1 884,82 €
+199,13 €
+2 083,95 €
+03/11/2027
+Z-FDF-2027-000239
+Fort-de-France · Martinique
+CA-ESP-FDF
+Clôture du jour 19 tickets au comptoir
+Ventes au comptoir
+800,70 €
+58,92 €
+859,62 €
+04/11/2027
+Z-LYO-2027-000253
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 42 tickets au comptoir
+Ventes au comptoir
+1 882,94 €
+198,94 €
+2 081,88 €
+04/11/2027
+Z-FDF-2027-000240
+Fort-de-France · Martinique
+CA-ESP-FDF
+Clôture du jour 11 tickets au comptoir
+Ventes au comptoir
+851,73 €
+65,30 €
+917,03 €
+05/11/2027
+Z-LYO-2027-000254
+Lyon · Les Halles
+CA-ESP-LYO
+Clôture du jour 46 tickets au comptoir
+Ventes au comptoir
+1 931,27 €
+221,16 €
+2 152,43 €
+Total · 60 lignes
+71 582,31 €
+7 179,45 €
+78 761,76 €
+Afficher les 40 lignes suivantes de la page
+Page 1 sur 2
+TVA collectée par taux et par territoire
+i
+Chaque taux se lit à part pour chaque territoire : ils ne vont pas sur la même ligne de la CA3.
+Métropole 20 % base 19 640,75 € · TVA 3 928,13 € 5,5 % base 29 728,92 € · TVA 1 635,10 € 2,1 % base 629,20 € · TVA 13,23 €
+Guadeloupe, Martinique, La Réunion 8,5 % base 17 964,71 € · TVA 1 526,98 € 2,1 % base 3 618,73 € · TVA 76,01 €
+Ventes au comptoir du 01/11/2027
+MAISON FERRAND
+Lyon · Les Halles
+102 cours Lafayette, 69003 Lyon
+Ventes au comptoir
+Journée du 01/11/2027
+Z-LYO-2027-000250
+Tickets de caisse 46 tickets
+Ticket
+Heure
+Paiement
+TTC
+TK-LYO-2027-011380
+09:22
+Carte bancaire
+34,17 €
+TK-LYO-2027-011381
+09:29
+Carte bancaire
+65,21 €
+TK-LYO-2027-011382
+09:31
+Carte bancaire
+32,10 €
+TK-LYO-2027-011383
+09:33
+Carte bancaire
+43,75 €
+TK-LYO-2027-011384
+09:43
+Carte bancaire
+69,35 €
+TK-LYO-2027-011385
+09:45
+Carte bancaire
+21,31 €
+TK-LYO-2027-011386
+10:25
+Carte bancaire
+52,99 €
+TK-LYO-2027-011387
+10:27
+Carte bancaire
+25,75 €
+TK-LYO-2027-011388
+11:12
+Carte bancaire
+33,49 €
+TK-LYO-2027-011389
+11:15
+Espèces
+26,99 €
+TK-LYO-2027-011390
+11:24
+Espèces
+12,01 €
+TK-LYO-2027-011391
+11:25
+Espèces
+50,63 €
+TK-LYO-2027-011392
+12:13
+Espèces
+9,29 €
+TK-LYO-2027-011393
+12:14
+Carte bancaire
+91,17 €
+TK-LYO-2027-011394
+12:31
+Carte bancaire
+76,39 €
+TK-LYO-2027-011395
+12:41
+Carte bancaire
+57,89 €
+TK-LYO-2027-011396
+12:47
+Espèces
+35,13 €
+TK-LYO-2027-011397
+13:01
+Carte bancaire
+92,57 €
+TK-LYO-2027-011398
+13:10
+Carte bancaire
+36,69 €
+TK-LYO-2027-011399
+13:14
+Espèces
+31,15 €
+TK-LYO-2027-011400
+13:32
+Carte bancaire
+19,69 €
+TK-LYO-2027-011401
+13:48
+Carte bancaire
+65,45 €
+TK-LYO-2027-011402
+13:57
+Carte bancaire
+14,53 €
+TK-LYO-2027-011403
+14:11
+Espèces
+13,67 €
+TK-LYO-2027-011404
+14:31
+Espèces
+40,73 €
+TK-LYO-2027-011405
+14:32
+Espèces
+13,75 €
+TK-LYO-2027-011406
+15:01
+Carte bancaire
+45,49 €
+TK-LYO-2027-011407
+15:20
+Carte bancaire
+76,21 €
+TK-LYO-2027-011408
+15:50
+Carte bancaire
+10,57 €
+TK-LYO-2027-011409
+16:03
+Espèces
+15,59 €
+TK-LYO-2027-011410
+16:15
+Chèque
+17,89 €
+TK-LYO-2027-011411
+16:24
+Carte bancaire
+14,91 €
+TK-LYO-2027-011412
+16:46
+Carte bancaire
+87,87 €
+TK-LYO-2027-011413
+17:00
+Carte bancaire
+41,75 €
+TK-LYO-2027-011414
+17:01
+Espèces
+48,53 €
+TK-LYO-2027-011415
+17:12
+Espèces
+14,71 €
+TK-LYO-2027-011416
+17:19
+Carte bancaire
+185,67 €
+TK-LYO-2027-011417
+17:20
+Carte bancaire
+15,43 €
+TK-LYO-2027-011418
+17:49
+Carte bancaire
+41,41 €
+TK-LYO-2027-011419
+17:56
+Carte bancaire
+10,27 €
+TK-LYO-2027-011420
+18:07
+Carte bancaire
+31,45 €
+TK-LYO-2027-011421
+18:17
+Carte bancaire
+86,17 €
+TK-LYO-2027-011422
+18:28
+Carte bancaire
+7,41 €
+TK-LYO-2027-011423
+18:31
+Espèces
+98,93 €
+TK-LYO-2027-011424
+18:37
+Carte bancaire
+35,85 €
+TK-LYO-2027-011425
+18:45
+Carte bancaire
+10,41 €
+Taux
+Base HT
+TVA
+20 %
+746,48 €
+149,30 €
+5,5 %
+1 010,99 €
+55,60 €
+Total HT 1 757,47 €
+TVA 204,90 €
+Total TTC 1 962,37 €
+Chaque ticket s'ouvre en lecture ; la clôture de la journée arrête ces totaux.
+Voir la clôture Z-LYO-2027-000250
+Lecture seule : la pièce est telle que l'établissement l'a émise ou reçue.
+Fermer

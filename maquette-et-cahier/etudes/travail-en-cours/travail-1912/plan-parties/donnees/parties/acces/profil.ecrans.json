@@ -1,0 +1,2565 @@
+{
+ "partie": "acces/profil",
+ "ecrans": [
+  {
+   "code": "EM03",
+   "galerie": "E-mail · nouvelle adresse (à la nouvelle)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM03-nouvelle-adresse.html",
+     "titre": "E-mail · nouvelle adresse (à la nouvelle)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Confirmez votre nouvelle adresse de connexion"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand.nouvelle@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Confirmez votre nouvelle adresse de connexion"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Confirmer cette adresse",
+     "sorte": "mène à",
+     "cible": "P11 · Votre adresse est confirmée (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM03-nouvelle-adresse.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM03-nouvelle-adresse.html"
+    }
+   ]
+  },
+  {
+   "code": "EM03b",
+   "galerie": "E-mail · nouvelle adresse (à l’ancienne)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM03b-ancienne-adresse.html",
+     "titre": "E-mail · nouvelle adresse (à l’ancienne)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L’adresse de connexion de votre compte PILIQI change"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "c.ferrand@exemple.fr"
+     ],
+     [
+      "Objet",
+      "L’adresse de connexion de votre compte PILIQI change"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide et contact",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM03b-ancienne-adresse.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/EM03b-ancienne-adresse.html"
+    }
+   ]
+  },
+  {
+   "code": "N2",
+   "galerie": "Double authentification · expert-comptable déclaré",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/N2-fenetre-mettre-service-double-authentification-e.html",
+     "titre": "Double authentification · expert-comptable déclaré"
+    },
+    {
+     "chemin": "en-cours/images-module-2/N2-profil-apres-retrait-appareil-confiance-ligne-di.html",
+     "titre": "Appareil de confiance retiré · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre rôle exige la double authentification.",
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Appareils de confiance",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre rôle exige la double authentification.Vous lisez et tenez les comptes de la société qui vous a déclaré : la double authentification es",
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Activer la double authentification",
+     "sorte": "écran à dessiner",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2/N2-fenetre-mettre-service-double-authentification-e.html"
+    },
+    {
+     "libelle": "Me déconnecter",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/N2-fenetre-mettre-service-double-authentification-e.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "2:P6-profil-codes-de-secours.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/N2-profil-apres-retrait-appareil-confiance-ligne-di.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2/N2-profil-apres-retrait-appareil-confiance-ligne-di.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "2:P4-profil-mot-de-passe.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/N2-profil-apres-retrait-appareil-confiance-ligne-di.html"
+    },
+    {
+     "libelle": "Voir mes codes de secours",
+     "sorte": "mène à",
+     "cible": "2:P6-profil-codes-de-secours.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/N2-profil-apres-retrait-appareil-confiance-ligne-di.html"
+    },
+    {
+     "libelle": "Désactiver",
+     "sorte": "mène à",
+     "cible": "2:P8-profil-2fa-desactiver.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/N2-profil-apres-retrait-appareil-confiance-ligne-di.html"
+    }
+   ]
+  },
+  {
+   "code": "N2b",
+   "galerie": "Profil · un appareil déconnecté · PILIQI",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html",
+     "titre": "Profil · un appareil déconnecté · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-2b/N2b-profil-apres-retrait-appareil-confiance-ligne-di.html",
+     "titre": "Profil · appareil de confiance retiré · PILIQI"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Appareils de confiance",
+     "Vos appareils et connexions",
+     "Connectés maintenant",
+     "Vos 20 dernières connexions",
+     "Mes véhicules",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "P15 · Vos appareils et connexions",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "mène à",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N2b · Profil · appareil de confiance retiré · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "affiche",
+     "cible": "N2b · Profil · un appareil déconnecté · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Déconnecter tous les autres appareils",
+     "sorte": "mène à",
+     "cible": "P15 · Déconnecter tous les autres appareils",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Ajouter un véhicule",
+     "sorte": "mène à",
+     "cible": "N2b · Ajouter un véhicule · PILIQI",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-liste-appareils-connectes-apres-deconnexion-seul.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "mène à",
+     "cible": "N14 · Confirmez avec la double authentification",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/N2b-profil-apres-retrait-appareil-confiance-ligne-di.html"
+    }
+   ]
+  },
+  {
+   "code": "P1",
+   "galerie": "Votre profil : phrase de « Vos données »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-22/F22.2-P1-profil-vos-donnees-phrase.html",
+     "titre": "Votre profil : phrase de « Vos données »"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P1-profil-proprietaire-v2.html",
+     "titre": "Votre profil · propriétaire (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Vos données",
+     "Conditions générales acceptées",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P1-profil-vos-donnees-phrase.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P1-profil-vos-donnees-phrase.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P1-profil-vos-donnees-phrase.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "mène à",
+     "cible": "P5 · Votre profil · mettre en service la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P1-profil-vos-donnees-phrase.html"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "mène à",
+     "cible": "P16 · Télécharger mes données : phrase de la fenêtre",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P1-profil-vos-donnees-phrase.html"
+    },
+    {
+     "libelle": "Lire",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P1-profil-vos-donnees-phrase.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P1-profil-vos-donnees-phrase.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P1 · Votre profil · propriétaire (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P1-profil-proprietaire-v2.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 01/09/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P1-profil-proprietaire-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "P10",
+   "galerie": "Votre profil · expert-comptable déclaré",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html",
+     "titre": "Votre profil · expert-comptable déclaré"
+    },
+    {
+     "chemin": "en-cours/images-module-1c/images-module-2b-P10-profil-expert-comptable-v2.html",
+     "titre": "Votre profil · expert-comptable déclaré"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail professionnelle",
+     "Mot de passe",
+     "Double authentification",
+     "Vos données"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail professionnelle",
+      "type": "email",
+      "nom": "pro"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteSMS. MarchettiExpert-comptableVotre identifiant de connexion58 204 917Dernière connexion01/12/2027 à 09:12Votre nomNomIl s’affic"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P10 · Votre profil · expert-comptable déclaré",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P10-profil-expert-comptable-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "P11",
+   "galerie": "Votre adresse est confirmée (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/P11-adresse-confirmee-v2.html",
+     "titre": "Votre adresse est confirmée (v2)"
+    },
+    {
+     "chemin": "en-cours/images-module-2/P11-adresse-connexion-requise.html",
+     "titre": "Confirmer la nouvelle adresse"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre adresse est confirmée",
+     "Confirmer votre nouvelle adresse"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Identifiant ou adresse e-mail",
+      "type": "text",
+      "nom": "ident"
+     },
+     {
+      "libelle": "Mot de passe",
+      "type": "password",
+      "nom": "mdp"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre adresse est confirméeVotre adresse de connexion est désormais c.ferrand.nouvelle@exemple.fr : connectez-vous avec elle.Par prudence, «",
+     "Confirmer votre nouvelle adresseCe lien se suit en étant connecté au compte auquel il est destiné : connectez-vous avec votre identifiant de"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P11-adresse-confirmee-v2.html"
+    },
+    {
+     "libelle": "Me connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion (v2)",
+     "partie_cible": "acces/connexion",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P11-adresse-confirmee-v2.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P11-adresse-confirmee-v2.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P11-adresse-confirmee-v2.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P11-adresse-confirmee-v2.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P11-adresse-confirmee-v2.html"
+    },
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/P11-adresse-connexion-requise.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2/P11-adresse-connexion-requise.html"
+    },
+    {
+     "libelle": "Me connecter",
+     "sorte": "mène à",
+     "cible": "2:P11-adresse-confirmee.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/P11-adresse-connexion-requise.html"
+    }
+   ]
+  },
+  {
+   "code": "P12",
+   "galerie": "Adresse professionnelle confirmée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2/P12-adresse-expert-confirmee.html",
+     "titre": "Adresse professionnelle confirmée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre adresse est confirmée"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Votre adresse est confirméeVotre adresse professionnelle est désormais s.marchetti@exemple.fr : les liens de votre mot de passe y partiront."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "P PILIQI",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/P12-adresse-expert-confirmee.html"
+    },
+    {
+     "libelle": "Me connecter",
+     "sorte": "mène à",
+     "cible": "2:C1-connexion.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-2/P12-adresse-expert-confirmee.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "site-public/mentions-legales",
+     "zone": "page",
+     "premiere_page": "images-module-2/P12-adresse-expert-confirmee.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "site-public/politique-de-confidentialite",
+     "zone": "page",
+     "premiere_page": "images-module-2/P12-adresse-expert-confirmee.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-2/P12-adresse-expert-confirmee.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "N13 · Aide et contact",
+     "partie_cible": "site-public/aide-et-contact",
+     "zone": "page",
+     "premiere_page": "images-module-2/P12-adresse-expert-confirmee.html"
+    }
+   ]
+  },
+  {
+   "code": "P13",
+   "galerie": "Changer d’application · réussite",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P13-profil-application-changee.html",
+     "titre": "Changer d’application · réussite"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P13-profil-changer-application.html",
+     "titre": "Changer d’application d’authentification"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P13-profil-changer-application-attente.html",
+     "titre": "Changer d’application · attente"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P13-profil-changer-application-code-refuse.html",
+     "titre": "Changer d’application · code refusé"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P13-profil-changer-application-mot-de-passe-refuse.html",
+     "titre": "Changer d’application · mot de passe refusé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Appareils de confiance",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer d’application d’authentification",
+     "intitules": [
+      "Changer d’application d’authentification",
+      "Code à six chiffres"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      },
+      {
+       "libelle": "Code de votre application actuelle ou code de secours",
+       "type": "text",
+       "nom": "code-actuel"
+      },
+      {
+       "libelle": "Chiffre 1 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 2 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 3 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 4 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 5 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 6 sur 6",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P13 · Changer d’application · réussite",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-application-changee.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-application-changee.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-application-changee.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "mène à",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-application-changee.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-application-changee.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "affiche",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-changer-application.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N2b · Profil · appareil de confiance retiré · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-changer-application.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "P7 · Votre profil · double authentification en service (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-changer-application.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-changer-application.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "P7 · Votre profil · double authentification en service (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-changer-application.html"
+    },
+    {
+     "libelle": "Remplacer l’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application · réussite",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-changer-application.html"
+    },
+    {
+     "libelle": "Remplacer l’application",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-changer-application-attente.html"
+    },
+    {
+     "libelle": "Remplacer l’application",
+     "sorte": "affiche",
+     "cible": "P13 · Changer d’application · code refusé",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P13-profil-changer-application-code-refuse.html"
+    }
+   ]
+  },
+  {
+   "code": "P14",
+   "galerie": "Nouveaux codes de secours · étape 1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html",
+     "titre": "Nouveaux codes de secours · étape 1"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2.html",
+     "titre": "Nouveaux codes de secours · étape 2"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2-gardes.html",
+     "titre": "Nouveaux codes de secours · codes gardés"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P14-profil-nouveaux-codes-refus.html",
+     "titre": "Nouveaux codes de secours · mot de passe refusé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Appareils de confiance",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Nouveaux codes de secours",
+     "intitules": [
+      "Nouveaux codes de secours"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      },
+      {
+       "libelle": "Code de votre application",
+       "type": "text",
+       "nom": "code-app"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Vos nouveaux codes de secours",
+     "intitules": [
+      "Vos nouveaux codes de secours"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "J’ai gardé ces codes en lieu sûr.",
+       "type": "checkbox",
+       "nom": "gardes"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "affiche",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N2b · Profil · appareil de confiance retiré · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "P7 · Votre profil · double authentification en service (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "P7 · Votre profil · double authentification en service (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "mène à",
+     "cible": "P14 · Nouveaux codes de secours · étape 2",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-1.html"
+    },
+    {
+     "libelle": "Copier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2.html"
+    },
+    {
+     "libelle": "Imprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2.html"
+    },
+    {
+     "libelle": "Terminer",
+     "sorte": "désactivé",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2.html"
+    },
+    {
+     "libelle": "Terminer",
+     "sorte": "mène à",
+     "cible": "P7 · Votre profil · double authentification en service (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P14-profil-nouveaux-codes-etape-2-gardes.html"
+    }
+   ]
+  },
+  {
+   "code": "P15",
+   "galerie": "Vos appareils et connexions",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P15-profil-appareils-connexions.html",
+     "titre": "Vos appareils et connexions"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P15-profil-appareils-connexions-vide.html",
+     "titre": "Vos appareils et connexions · aucun autre appareil"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P15-profil-deconnecter-tous.html",
+     "titre": "Déconnecter tous les autres appareils"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P15-profil-deconnecter-tous-refus.html",
+     "titre": "Déconnecter tous les autres appareils · refus"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Appareils de confiance",
+     "Vos appareils et connexions",
+     "Connectés maintenant",
+     "Vos 20 dernières connexions",
+     "Mes véhicules",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Confirmez avec votre mot de passe",
+     "intitules": [
+      "Confirmez avec votre mot de passe"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P15 · Vos appareils et connexions",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "mène à",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N2b · Profil · appareil de confiance retiré · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "mène à",
+     "cible": "N2b · Profil · un appareil déconnecté · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Déconnecter tous les autres appareils",
+     "sorte": "mène à",
+     "cible": "P15 · Déconnecter tous les autres appareils",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Ajouter un véhicule",
+     "sorte": "mène à",
+     "cible": "N2b · Ajouter un véhicule · PILIQI",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-appareils-connexions.html"
+    },
+    {
+     "libelle": "Déconnecter tous les autres appareils",
+     "sorte": "affiche",
+     "cible": "P15 · Déconnecter tous les autres appareils",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-deconnecter-tous.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "P15 · Vos appareils et connexions",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-deconnecter-tous.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-deconnecter-tous.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "P15 · Vos appareils et connexions",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-deconnecter-tous.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "mène à",
+     "cible": "P15 · Vos appareils et connexions · aucun autre appareil",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-deconnecter-tous.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "affiche",
+     "cible": "P15 · Déconnecter tous les autres appareils · refus",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P15-profil-deconnecter-tous-refus.html"
+    }
+   ]
+  },
+  {
+   "code": "P16",
+   "galerie": "Télécharger mes données : phrase de la fenêtre",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html",
+     "titre": "Télécharger mes données : phrase de la fenêtre"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P16-profil-telecharger-mes-donnees.html",
+     "titre": "Télécharger mes données"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Vos données",
+     "Conditions générales acceptées",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Télécharger mes données",
+     "intitules": [
+      "Télécharger mes données",
+      "Format"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "JSONLisible par un autre logiciel.",
+       "type": "checkbox",
+       "nom": "f-json"
+      },
+      {
+       "libelle": "PDFLisible par vous.",
+       "type": "checkbox",
+       "nom": "f-pdf"
+      },
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "mène à",
+     "cible": "P5 · Votre profil · mettre en service la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "affiche",
+     "cible": "P16 · Télécharger mes données : phrase de la fenêtre",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Lire",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "P1 · Votre profil : phrase de « Vos données »",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "P1 · Votre profil : phrase de « Vos données »",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-22/F22.2-P16-telecharger-mes-donnees-phrase.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P16 · Télécharger mes données",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P16-profil-telecharger-mes-donnees.html"
+    },
+    {
+     "libelle": "Télécharger (PDF)",
+     "sorte": "mène à",
+     "cible": "N24.9 · Aperçu du PDF des conditions générales du 03/12/2027 · PILIQI",
+     "partie_cible": "site-public/conditions-generales",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P16-profil-telecharger-mes-donnees.html"
+    }
+   ]
+  },
+  {
+   "code": "P2",
+   "galerie": "Votre profil · adresse en attente (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P2-profil-adresse-en-attente-v2.html",
+     "titre": "Votre profil · adresse en attente (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P2 · Votre profil · adresse en attente (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P2-profil-adresse-en-attente-v2.html"
+    },
+    {
+     "libelle": "Renvoyer le lien",
+     "sorte": "mène à",
+     "cible": "P3 · Profil enregistré",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P2-profil-adresse-en-attente-v2.html"
+    },
+    {
+     "libelle": "Annuler le changement",
+     "sorte": "mène à",
+     "cible": "P1 · Votre profil · propriétaire (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P2-profil-adresse-en-attente-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P2-profil-adresse-en-attente-v2.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "mène à",
+     "cible": "P5 · Votre profil · mettre en service la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P2-profil-adresse-en-attente-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "P3",
+   "galerie": "Profil enregistré",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-P3-profil-adresse-lien-envoye.html",
+     "titre": "Profil enregistré"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-P3-profil-changer-adresse.html",
+     "titre": "Profil"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2-P3-profil-inscription-close.html",
+     "titre": "Profil"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Votre nom",
+     "Double authentification",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     },
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Adresse e-mail de connexionA",
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan",
+     "Votre compteJLJ. LambertPropriétaireVotre identifiant de connexion61 304 728Dernière connexion05/12/2027 à 09:12Adresse e-mail de connexionL"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer d’adresse de connexion",
+     "intitules": [
+      "Changer d’adresse de connexion"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nouvelle adresse e-mail de connexion",
+       "type": "email",
+       "nom": "nouvelle"
+      },
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Renvoyer le lien",
+     "sorte": "affiche",
+     "cible": "P3 · Profil enregistré",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-adresse-lien-envoye.html"
+    },
+    {
+     "libelle": "Annuler le changement",
+     "sorte": "mène à",
+     "cible": "2:P1-profil-proprietaire.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-adresse-lien-envoye.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "2:P4-profil-mot-de-passe.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-adresse-lien-envoye.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-changer-adresse.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "affiche",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-changer-adresse.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "mène à",
+     "cible": "2:P5-profil-2fa-activer.html",
+     "partie_cible": "?",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-changer-adresse.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "2:P1-profil-proprietaire.html",
+     "partie_cible": "?",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-changer-adresse.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-changer-adresse.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "2:P1-profil-proprietaire.html",
+     "partie_cible": "?",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-changer-adresse.html"
+    },
+    {
+     "libelle": "Envoyer le lien",
+     "sorte": "mène à",
+     "cible": "P3 · Profil enregistré",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-changer-adresse.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "affiche",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2-P3-profil-inscription-close.html"
+    }
+   ]
+  },
+  {
+   "code": "P4",
+   "galerie": "Votre profil · changer le mot de passe (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html",
+     "titre": "Votre profil · changer le mot de passe (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Changer le mot de passe",
+     "intitules": [
+      "Changer le mot de passe",
+      "Voie courte",
+      "Voie longue"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      },
+      {
+       "libelle": "Nouveau mot de passe",
+       "type": "password",
+       "nom": "nv"
+      },
+      {
+       "libelle": "Confirmez-le",
+       "type": "password",
+       "nom": "nv2"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "affiche",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "mène à",
+     "cible": "P5 · Votre profil · mettre en service la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "P1 · Votre profil · propriétaire (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "P1 · Votre profil · propriétaire (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P1 · Votre profil · propriétaire (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P4-profil-mot-de-passe-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "P5",
+   "galerie": "Votre profil · mettre en service la double authentification (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html",
+     "titre": "Votre profil · mettre en service la double authentification (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Mettre en service la double authentification",
+     "intitules": [
+      "Mettre en service la double authentification",
+      "Code à six chiffres"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      },
+      {
+       "libelle": "Chiffre 1 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 2 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 3 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 4 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 5 sur 6",
+       "type": "input"
+      },
+      {
+       "libelle": "Chiffre 6 sur 6",
+       "type": "input"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P5 · Votre profil · mettre en service la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "affiche",
+     "cible": "P5 · Votre profil · mettre en service la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "P1 · Votre profil · propriétaire (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "P1 · Votre profil · propriétaire (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html"
+    },
+    {
+     "libelle": "Activer",
+     "sorte": "mène à",
+     "cible": "P6 · Vos codes de secours · propriétaire (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P5-profil-2fa-activer-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "P6",
+   "galerie": "Vos codes de secours · responsable (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/P6-profil-codes-de-secours-autre-compte.html",
+     "titre": "Vos codes de secours · responsable (v2)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html",
+     "titre": "Vos codes de secours · propriétaire (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de contact (facultative)",
+     "Mot de passe",
+     "Double authentification",
+     "Postes reconnus",
+     "Adresse e-mail de connexion",
+     "Appareils de confiance"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de contact (facultative)",
+      "type": "email",
+      "nom": "contact"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteMJM. JosephResponsableVotre identifiant de connexion73 019 482Dernière connexion02/12/2027 à 17:40Votre nomNomIl s’affiche dans ",
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Vos codes de secours",
+     "intitules": [
+      "Vos codes de secours"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "J’ai gardé ces codes en lieu sûr.",
+       "type": "checkbox",
+       "nom": "gardes"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P6 · Vos codes de secours · responsable (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Désactiver",
+     "sorte": "mène à",
+     "cible": "P8 · Votre profil · désactiver la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Copier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Imprimer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Terminer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P6-profil-codes-de-secours-autre-compte.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "mène à",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N2b · Profil · appareil de confiance retiré · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "P7 · Votre profil · double authentification en service (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html"
+    },
+    {
+     "libelle": "Terminer",
+     "sorte": "mène à",
+     "cible": "P7 · Votre profil · double authentification en service (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-2b-P6-profil-codes-de-secours-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "P7",
+   "galerie": "Votre profil · double authentification en service (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html",
+     "titre": "Votre profil · double authentification en service (v2)"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-2b-P7-profil-2fa-peu-de-codes.html",
+     "titre": "Votre profil · il reste trois codes de secours"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de connexion",
+     "Mot de passe",
+     "Double authentification",
+     "Appareils de confiance",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de connexion",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteCFC. FerrandPropriétaireVotre identifiant de connexion47 026 851Dernière connexion02/12/2027 à 18:04Votre nomNomIl s’affiche dan"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P7 · Votre profil · double authentification en service (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html"
+    },
+    {
+     "libelle": "Changer d’adresse",
+     "sorte": "mène à",
+     "cible": "P3 · Profil",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "mène à",
+     "cible": "P4 · Votre profil · changer le mot de passe (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "mène à",
+     "cible": "P14 · Nouveaux codes de secours · étape 1",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "mène à",
+     "cible": "P13 · Changer d’application d’authentification",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "mène à",
+     "cible": "N2b · Profil · appareil de confiance retiré · PILIQI",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-2b-P7-profil-2fa-en-service-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "P8",
+   "galerie": "Votre profil · désactiver la double authentification (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/P8-profil-2fa-desactiver-v2.html",
+     "titre": "Votre profil · désactiver la double authentification (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de contact (facultative)",
+     "Mot de passe",
+     "Double authentification",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de contact (facultative)",
+      "type": "email",
+      "nom": "contact"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteMJM. JosephResponsableVotre identifiant de connexion73 019 482Dernière connexion02/12/2027 à 17:40Votre nomNomIl s’affiche dans "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Désactiver la double authentification",
+     "intitules": [
+      "Désactiver la double authentification"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mot de passe actuel",
+       "type": "password",
+       "nom": "actuel"
+      },
+      {
+       "libelle": "Code de votre application ou code de secours",
+       "type": "text",
+       "nom": "code"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P8 · Votre profil · désactiver la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    },
+    {
+     "libelle": "Générer de nouveaux codes",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    },
+    {
+     "libelle": "Changer d’application",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    },
+    {
+     "libelle": "Désactiver",
+     "sorte": "affiche",
+     "cible": "P8 · Votre profil · désactiver la double authentification (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    },
+    {
+     "libelle": "Désactiver",
+     "sorte": "mène à",
+     "cible": "P9 · Votre profil · membre (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "fenetre",
+     "premiere_page": "images-module-2b/P8-profil-2fa-desactiver-v2.html"
+    }
+   ]
+  },
+  {
+   "code": "P9",
+   "galerie": "Votre profil · membre (v2)",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/P9-profil-membre-v2.html",
+     "titre": "Votre profil · membre (v2)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail de contact (facultative)",
+     "Mot de passe",
+     "Double authentification",
+     "Vos données",
+     "Postes reconnus"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail de contact (facultative)",
+      "type": "email",
+      "nom": "contact"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteMJM. JosephResponsableVotre identifiant de connexion73 019 482Dernière connexion02/12/2027 à 17:40Votre nomNomIl s’affiche dans "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "P9 · Votre profil · membre (v2)",
+     "partie_cible": "acces/profil",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P9-profil-membre-v2.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P9-profil-membre-v2.html"
+    },
+    {
+     "libelle": "Mettre en service",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P9-profil-membre-v2.html"
+    },
+    {
+     "libelle": "Télécharger mes données",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-2b/P9-profil-membre-v2.html"
+    }
+   ]
+  }
+ ]
+}

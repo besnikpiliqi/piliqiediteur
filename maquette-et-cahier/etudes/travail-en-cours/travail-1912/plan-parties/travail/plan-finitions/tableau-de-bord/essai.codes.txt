@@ -1,0 +1,4 @@
+psql=0
+arret=0
+espace=0
+efface=0 ; reste=0

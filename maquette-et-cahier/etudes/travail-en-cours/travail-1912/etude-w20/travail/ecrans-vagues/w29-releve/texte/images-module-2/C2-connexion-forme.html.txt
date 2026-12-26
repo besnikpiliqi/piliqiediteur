@@ -1,0 +1,14 @@
+Connexion · identifiant mal formé
+P PILIQI
+Se connecter
+Avec votre identifiant de 8 chiffres, ou, pour le propriétaire, son adresse e-mail.
+Identifiant ou adresse e-mail
+[CHAMP 4702685]
+L'identifiant compte 8 chiffres.
+Mot de passe
+Mot de passe oublié ?
+[CHAMP ••••••••]
+[CASE] Rester connecté Compte du propriétaire seulement, sur un appareil personnel. Jamais sur un poste reconnu d'un établissement.
+Se connecter
+Votre société n'est pas encore dans PILIQI ? Inscrire ma société
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

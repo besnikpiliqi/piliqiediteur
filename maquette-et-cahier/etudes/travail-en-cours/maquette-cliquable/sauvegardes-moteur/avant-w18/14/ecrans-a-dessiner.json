@@ -1,0 +1,875 @@
+{
+ "partie": "14",
+ "nombre_ecrans": 2,
+ "nombre_boutons": 4,
+ "ecrans": [
+  {
+   "ecran": "TVA après « Confirmer le crédit » : bandeau « à vérifier » retiré, crédit marqué vérifié",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E14.2-noter-une-ca3",
+     "index": 18,
+     "libelle": "Confirmer le crédit",
+     "source": "regle",
+     "raison": "aucune page ne montre la TVA après la confirmation du crédit de départ (charges-et-tva.md l. 112)"
+    },
+    {
+     "page": "E14.2-tva-credit-a-verifier",
+     "index": 18,
+     "libelle": "Confirmer le crédit",
+     "source": "regle",
+     "raison": "aucune page ne montre la TVA après la confirmation du crédit de départ (charges-et-tva.md l. 112)"
+    }
+   ]
+  },
+  {
+   "ecran": "Fenêtre pour corriger le crédit de TVA de départ avec un motif obligatoire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "E14.2-noter-une-ca3",
+     "index": 19,
+     "libelle": "Corriger",
+     "source": "regle",
+     "raison": "aucune page ne montre cette fenêtre (charges-et-tva.md l. 112)"
+    },
+    {
+     "page": "E14.2-tva-credit-a-verifier",
+     "index": 19,
+     "libelle": "Corriger",
+     "source": "regle",
+     "raison": "aucune page ne montre cette fenêtre (charges-et-tva.md l. 112)"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "R14.1-avant-votre-lien",
+   "index": 29,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-avant-votre-lien",
+   "index": 33,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-avant-votre-lien",
+   "index": 39,
+   "libelle": "Journaux",
+   "cible": "R14.1-journal-encaissements",
+   "raison": "onglet « Journaux » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-avant-votre-lien",
+   "index": 40,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 33,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 37,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 44,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 45,
+   "libelle": "Suivi des pièces",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-case-close",
+   "index": 31,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-case-close",
+   "index": 44,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-case-close",
+   "index": 45,
+   "libelle": "Suivi des pièces 3",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 3 » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-export",
+   "index": 41,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-export",
+   "index": 42,
+   "libelle": "Suivi des pièces",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-export",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "R14.1-journal-ventes",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "R14.1-export",
+   "index": 44,
+   "libelle": "Annuler",
+   "cible": "R14.1-journal-ventes",
+   "raison": "« Annuler » : la page sous la fenêtre : le journal d’où s’ouvre la fenêtre (même compte, même dossier)"
+  },
+  {
+   "page": "R14.1-journal-achats",
+   "index": 29,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-journal-achats",
+   "index": 33,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-journal-achats",
+   "index": 40,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-journal-achats",
+   "index": 42,
+   "libelle": "Exporter",
+   "cible": "R14.1-export",
+   "raison": "« Exporter » : la fenêtre d’export (CSV ou XLSX), dessinée pour Paul R. (autres données)"
+  },
+  {
+   "page": "R14.1-journal-achats",
+   "index": 43,
+   "libelle": "Préparer le ZIP du mois",
+   "cible": "R14.1-zip-du-mois",
+   "raison": "« Préparer le ZIP du mois » : la fenêtre de préparation, dessinée pour Paul R. (autres données)"
+  },
+  {
+   "page": "R14.1-journal-clotures",
+   "index": 31,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-journal-clotures",
+   "index": 35,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-journal-clotures",
+   "index": 43,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-journal-clotures",
+   "index": 44,
+   "libelle": "Suivi des pièces 23",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 23 » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-journal-clotures",
+   "index": 45,
+   "libelle": "Exporter",
+   "cible": "R14.1-export",
+   "raison": "« Exporter » : la fenêtre d’export (CSV ou XLSX), dessinée pour Paul R. (autres données)"
+  },
+  {
+   "page": "R14.1-journal-clotures",
+   "index": 46,
+   "libelle": "Préparer le ZIP du mois",
+   "cible": "R14.1-zip-du-mois",
+   "raison": "« Préparer le ZIP du mois » : la fenêtre de préparation, dessinée pour Paul R. (autres données)"
+  },
+  {
+   "page": "R14.1-journal-encaissements",
+   "index": 42,
+   "libelle": "Exporter",
+   "cible": "R14.1-export",
+   "raison": "« Exporter » : la fenêtre d’export (CSV ou XLSX), dessinée pour Paul R. (autres données)"
+  },
+  {
+   "page": "R14.1-journal-encaissements",
+   "index": 43,
+   "libelle": "Préparer le ZIP du mois",
+   "cible": "R14.1-zip-du-mois",
+   "raison": "« Préparer le ZIP du mois » : la fenêtre de préparation, dessinée pour Paul R. (autres données)"
+  },
+  {
+   "page": "R14.1-journal-ventes",
+   "index": 41,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-journal-ventes",
+   "index": 42,
+   "libelle": "Suivi des pièces 11",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 11 » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-mois-par-mois",
+   "index": 44,
+   "libelle": "Exporter",
+   "cible": "R14.1-export",
+   "raison": "« Exporter » : la fenêtre d’export (CSV ou XLSX), dessinée pour Paul R. (autres données)"
+  },
+  {
+   "page": "R14.1-mois-sans-piece",
+   "index": 29,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-mois-sans-piece",
+   "index": 33,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-mois-sans-piece",
+   "index": 39,
+   "libelle": "Journaux",
+   "cible": "R14.1-journal-encaissements",
+   "raison": "onglet « Journaux » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-mois-sans-piece",
+   "index": 40,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-piece-et-questions",
+   "index": 29,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-piece-et-questions",
+   "index": 33,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-piece-et-questions",
+   "index": 40,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-piece-et-questions",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "R14.1-piece-et-questions",
+   "index": 43,
+   "libelle": "Remettre à traiter",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche"
+  },
+  {
+   "page": "R14.1-piece-et-questions",
+   "index": 44,
+   "libelle": "Poser une question",
+   "cible": "R14.1-piece-et-questions",
+   "raison": "la question posée se lit dans le fil de la même fenêtre"
+  },
+  {
+   "page": "R14.1-piece-et-questions",
+   "index": 45,
+   "libelle": "Marquer traitée",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche"
+  },
+  {
+   "page": "R14.1-role-assistante",
+   "index": 27,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-role-assistante",
+   "index": 34,
+   "libelle": "Journaux",
+   "cible": "R14.1-journal-encaissements",
+   "raison": "onglet « Journaux » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-role-assistante",
+   "index": 35,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-role-assistante",
+   "index": 37,
+   "libelle": "Poser une question",
+   "cible": "R14.1-piece-et-questions",
+   "raison": "fenêtre de la pièce avec le fil des questions : dessinée pour Inès B., dossier Troc Multimédia (autres données)"
+  },
+  {
+   "page": "R14.1-societe-suspendue",
+   "index": 41,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-societe-suspendue",
+   "index": 42,
+   "libelle": "Suivi des pièces",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-suivi-des-pieces",
+   "index": 29,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-suivi-des-pieces",
+   "index": 33,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-suivi-des-pieces",
+   "index": 40,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-suivi-des-pieces",
+   "index": 43,
+   "libelle": "Remettre à traiter",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche"
+  },
+  {
+   "page": "R14.1-suivi-des-pieces",
+   "index": 44,
+   "libelle": "Marquer traitées",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche"
+  },
+  {
+   "page": "R14.1-ticket-ouvert",
+   "index": 31,
+   "libelle": "Charges",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-ticket-ouvert",
+   "index": 35,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-ticket-ouvert",
+   "index": 43,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-ticket-ouvert",
+   "index": 44,
+   "libelle": "Suivi des pièces 23",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 23 » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-ticket-ouvert",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "R14.1-journal-clotures",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "R14.1-ticket-ouvert",
+   "index": 47,
+   "libelle": "Fermer",
+   "cible": "R14.1-journal-clotures",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "R14.1-zip-du-mois",
+   "index": 41,
+   "libelle": "Mois par mois",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-zip-du-mois",
+   "index": 42,
+   "libelle": "Suivi des pièces",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.1-zip-du-mois",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "R14.1-journal-ventes",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "R14.1-zip-du-mois",
+   "index": 44,
+   "libelle": "Annuler",
+   "cible": "R14.1-journal-ventes",
+   "raison": "« Annuler » : la page sous la fenêtre : le journal d’où s’ouvre la fenêtre (même compte, même dossier)"
+  },
+  {
+   "page": "R14.2-charges-assistante",
+   "index": 27,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.2-charges-assistante",
+   "index": 40,
+   "libelle": "Supprimer",
+   "cible": "R14.2-charges-assistante",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "R14.2-charges-assistante",
+   "index": 43,
+   "libelle": "Supprimer",
+   "cible": "R14.2-charges-assistante",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "R14.2-charges-collaboratrice",
+   "index": 38,
+   "libelle": "Télécharger",
+   "cible": "R14.4-clients-du-membre",
+   "raison": "« Télécharger » du dossier : la page « Télécharger les documents » du cabinet dessinée pour un autre compte (autres données)"
+  },
+  {
+   "page": "R14.2-charges-collaboratrice",
+   "index": 54,
+   "libelle": "Supprimer",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "R14.2-charges-collaboratrice",
+   "index": 55,
+   "libelle": "Valider",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)"
+  },
+  {
+   "page": "R14.2-charges-collaboratrice",
+   "index": 61,
+   "libelle": "Supprimer",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "R14.2-charges-collaboratrice",
+   "index": 62,
+   "libelle": "Valider",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)"
+  },
+  {
+   "page": "R14.2-charges-sans-report-du-credit",
+   "index": 29,
+   "libelle": "Ventes et achats",
+   "cible": "R14.1-journal-ventes",
+   "raison": "onglet « Ventes et achats » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.2-charges-sans-report-du-credit",
+   "index": 50,
+   "libelle": "Renvoyer",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "fenêtre « Renvoyer au client » : dessinée pour Inès B. (autres données)"
+  },
+  {
+   "page": "R14.2-charges-sans-report-du-credit",
+   "index": 51,
+   "libelle": "Supprimer",
+   "cible": "R14.2-charges-sans-report-du-credit",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "R14.2-charges-sans-report-du-credit",
+   "index": 52,
+   "libelle": "Valider",
+   "cible": "R14.2-charges-sans-report-du-credit",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)"
+  },
+  {
+   "page": "R14.2-renvoyer-une-charge",
+   "index": 38,
+   "libelle": "Télécharger",
+   "cible": "R14.4-clients-du-membre",
+   "raison": "« Télécharger » du dossier : la page « Télécharger les documents » du cabinet dessinée pour un autre compte (autres données)"
+  },
+  {
+   "page": "R14.2-renvoyer-une-charge",
+   "index": 54,
+   "libelle": "Supprimer",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "R14.2-renvoyer-une-charge",
+   "index": 55,
+   "libelle": "Valider",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)"
+  },
+  {
+   "page": "R14.2-renvoyer-une-charge",
+   "index": 61,
+   "libelle": "Supprimer",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "R14.2-renvoyer-une-charge",
+   "index": 62,
+   "libelle": "Valider",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)"
+  },
+  {
+   "page": "R14.2-renvoyer-une-charge",
+   "index": 66,
+   "libelle": "Renvoyer au client",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "la charge passe à « Renvoyée au client » (case rouge) : la liste des charges, même compte"
+  },
+  {
+   "page": "R14.2-role-sans-acces",
+   "index": 26,
+   "libelle": "Ventes et achats",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Ventes et achats » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.2-role-sans-acces",
+   "index": 31,
+   "libelle": "TVA",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  },
+  {
+   "page": "R14.4-telecharger-les-documents",
+   "index": 28,
+   "libelle": "Préparer le téléchargement",
+   "cible": "R14.4-telechargement-pret-et-expire",
+   "raison": "le téléchargement se prépare : la liste « Vos téléchargements », dessinée pour Paul R. (autres données)"
+  },
+  {
+   "page": "E14.1-charges-expert-comptable",
+   "index": 18,
+   "libelle": "Valider les 3 charges",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "les trois charges passent à « Validée par le cabinet » : la même page, au plus proche"
+  },
+  {
+   "page": "E14.1-charges-expert-comptable",
+   "index": 170,
+   "libelle": "Valider",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)"
+  },
+  {
+   "page": "E14.1-charges-expert-comptable",
+   "index": 171,
+   "libelle": "Renvoyer",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "fenêtre « Renvoyer au client » : dessinée pour Inès B. (autre compte du côté cabinet ; autres données)"
+  },
+  {
+   "page": "E14.1-charges-expert-comptable",
+   "index": 172,
+   "libelle": "Valider",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)"
+  },
+  {
+   "page": "E14.1-charges-expert-comptable",
+   "index": 173,
+   "libelle": "Renvoyer",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "fenêtre « Renvoyer au client » : dessinée pour Inès B. (autre compte du côté cabinet ; autres données)"
+  },
+  {
+   "page": "E14.1-charges-expert-comptable",
+   "index": 174,
+   "libelle": "Valider",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)"
+  },
+  {
+   "page": "E14.1-charges-expert-comptable",
+   "index": 175,
+   "libelle": "Renvoyer",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "fenêtre « Renvoyer au client » : dessinée pour Inès B. (autre compte du côté cabinet ; autres données)"
+  },
+  {
+   "page": "E14.2-noter-une-ca3",
+   "index": 21,
+   "libelle": "Modifier",
+   "cible": "E14.2-noter-une-ca3",
+   "raison": "« Modifier » la CA3 notée : la fenêtre « Noter une CA3 », au plus proche"
+  },
+  {
+   "page": "E14.2-tva-credit-a-verifier",
+   "index": 21,
+   "libelle": "Modifier",
+   "cible": "E14.2-noter-une-ca3",
+   "raison": "« Modifier » la CA3 notée : la fenêtre « Noter une CA3 », au plus proche"
+  },
+  {
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 168,
+   "libelle": "Supprimer",
+   "cible": "F14.9-types-de-charge-montres-au-comptable",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 171,
+   "libelle": "Supprimer",
+   "cible": "F14.9-types-de-charge-montres-au-comptable",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 174,
+   "libelle": "Supprimer",
+   "cible": "F14.9-types-de-charge-montres-au-comptable",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 168,
+   "libelle": "Supprimer",
+   "cible": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 171,
+   "libelle": "Supprimer",
+   "cible": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 174,
+   "libelle": "Supprimer",
+   "cible": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-case-fermee",
+   "index": 20,
+   "libelle": "Ventes",
+   "cible": "R14.1-journal-ventes",
+   "raison": "journal « Ventes » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-journaux",
+   "index": 20,
+   "libelle": "Ventes",
+   "cible": "R14.1-journal-ventes",
+   "raison": "journal « Ventes » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-journaux",
+   "index": 22,
+   "libelle": "Encaissements",
+   "cible": "R14.1-journal-encaissements",
+   "raison": "journal « Encaissements » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-journaux",
+   "index": 23,
+   "libelle": "Clôtures de caisse",
+   "cible": "R14.1-journal-clotures",
+   "raison": "journal « Clôtures de caisse » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-journaux",
+   "index": 24,
+   "libelle": "Exporter",
+   "cible": "R14.1-export",
+   "raison": "« Exporter » : la fenêtre d’export, dessinée pour Paul R. (autre compte du côté cabinet : l’expert-comptable déclaré en est ; autres données)"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-journaux",
+   "index": 25,
+   "libelle": "Préparer le ZIP du mois",
+   "cible": "R14.1-zip-du-mois",
+   "raison": "« Préparer le ZIP du mois » : la fenêtre de préparation, dessinée pour Paul R. (autre compte du côté cabinet : l’expert-comptable déclaré en est ; autres données)"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-piece-ouverte",
+   "index": 20,
+   "libelle": "Fermer",
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-piece-ouverte",
+   "index": 21,
+   "libelle": "Remettre à traiter",
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-piece-ouverte",
+   "index": 22,
+   "libelle": "Poser une question",
+   "cible": "N14.1-ventes-et-achats-piece-ouverte",
+   "raison": "la question posée se lit dans le fil de la même fenêtre"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-piece-ouverte",
+   "index": 23,
+   "libelle": "Marquer traitée",
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "index": 21,
+   "libelle": "Remettre à traiter",
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche"
+  },
+  {
+   "page": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "index": 22,
+   "libelle": "Marquer traitées",
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche"
+  },
+  {
+   "page": "N14.2-etat-du-stock-cabinet",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "N14.2-etat-du-stock-cabinet",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "N14.2-etat-du-stock-expert-comptable",
+   "index": 21,
+   "libelle": "Fermer",
+   "cible": "N14.1-ventes-et-achats-mois-par-mois",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "N14.2-etat-du-stock-expert-comptable",
+   "index": 22,
+   "libelle": "Fermer",
+   "cible": "N14.1-ventes-et-achats-mois-par-mois",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "N14.2-etat-du-stock-sans-produit",
+   "index": 21,
+   "libelle": "Fermer",
+   "cible": "N14.1-ventes-et-achats-mois-par-mois",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "N14.2-etat-du-stock-sans-produit",
+   "index": 22,
+   "libelle": "Fermer",
+   "cible": "N14.1-ventes-et-achats-mois-par-mois",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)"
+  },
+  {
+   "page": "N14.4-lien-sans-tous-les-etablissements",
+   "index": 29,
+   "libelle": "Ventes et achats",
+   "cible": "R14.1-journal-ventes",
+   "raison": "onglet « Ventes et achats » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)"
+  }
+ ]
+}

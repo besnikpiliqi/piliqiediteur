@@ -1,0 +1,36 @@
+Page de paiement de Stripe (fictive)
+Annotation de maquette · ne se code pas
+Nouvel écran · Page où le client est mené en cliquant « Payer » : c'est la page du prestataire fictif, pas une page de PILIQI.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · page hébergée par le prestataire, à son adresse « pay.prestataire-fictif.example », à son aspect, sans le pied ni les couleurs de PILIQI ; bandeau « PAGE D'ESSAI · aucun vrai paiement · carte d'essai » et carte d'essai visiblement fausse (integrations-et-paiement-en-ligne.md l. 21).
+Ajout · montant 177,06 €, le restant dû fixé au passage ; les moyens : carte bancaire, depuis ma banque, PayPal, jamais le prélèvement SEPA ; page valable une heure (integrations-et-paiement-en-ligne.md l. 36 ; integrations-et-paiement-en-ligne.md l. 37).
+Q23.4, recommandation appliquée (a) · la page du prestataire ne propose jamais le prélèvement SEPA (integrations-et-paiement-en-ligne.md l. 37).
+D1 · PILIQI ne voit ni la carte ni le compte du client ; il n'envoie au prestataire que le montant, la référence du passage et les adresses de retour (integrations-et-paiement-en-ligne.md l. 19).
+Doute · cette page est dessinée pour le décor de la maquette : c'est le prestataire qui la dessine, PILIQI n'en code aucune ligne ; la carte 9999 0000 1111 2222 est fausse, ce n'est pas une carte d'essai d'un vrai prestataire.
+Changé · « PF Prestataire de paiement (fictif) » → « ST Stripe » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « Carte bancaire Depuis ma banque PayPal » → « Carte bancaire Apple Pay Google Pay » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « pay.prestataire-fictif.example » → « checkout.stripe.com » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « page du prestataire, pas de PILIQI » → « page de Stripe, pas de PILIQI » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « cette page est celle du prestataire » → « cette page est celle de Stripe » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « Prestataire de paiement (fictif) » → « Stripe », partout où l'écran le nomme encore (1 fois) (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Ajout · L'éditeur accepte Stripe (décision du 15/12/2026, Q23.1 close) : « le prestataire » et « Prestataire de paiement (fictif) » des lignes d'avant sont Stripe ; sa page ne propose que la carte bancaire, Apple Pay et Google Pay compris (QP2), ni le paiement depuis la banque ni PayPal ; les lignes d'avant ne sont pas réécrites (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · <title> et description « Page du prestataire de paiement (fictif) » → « Page de paiement de Stripe (fictive) » ; l'écran (« Vous payez Mobile Express · Montreuil · Croix-de-Chavaux ») ne change pas, il suit les pages publiques N23.3 et l. 25 (integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c'est Stripe) et l. 28 (les écrans nomment le prestataire) ; integrations-et-paiement-en-ligne.md l. 25).
+Changé · couleur du « ST » du logo (pf-logo) au contraste AA, en sombre : texte #b7c3d3 sur fond #14b8a6 → texte #04201c sur le même fond #14b8a6 (1,39 → 6,87 ; ecrans.md l. 64 et l. 65).
+Changé · couleur de la ligne « Vous payez Mobile Express · Montreuil · Croix-de-Chavaux » (sous « Stripe ») au contraste AA, en sombre : #4a5568 → #b7c3d3 sur le fond #16212d de la carte (2,16 → 9,12 ; ecrans.md l. 64 et l. 65).
+🔒 checkout.stripe.com · page de Stripe, pas de PILIQI
+PAGE D'ESSAI · aucun vrai paiement · carte d'essai
+ST
+Stripe Vous payez Mobile Express · Montreuil · Croix-de-Chavaux
+Facture FAC-MTR-2027-000394
+177,06 €
+Carte bancaire Apple Pay Google Pay
+Numéro de carte
+9999 0000 1111 2222 · ESSAI
+Expiration
+12 / 29
+Code
+000
+Payer 177,06 €
+Cette page reste valable une heure, jusqu'à 15:05. Les frais du paiement sont à la charge de Mobile Express · Montreuil · Croix-de-Chavaux, jamais les vôtres.
+Stripe · cette page est celle de Stripe. Retour à la facture : « Revenir à Mobile Express ».

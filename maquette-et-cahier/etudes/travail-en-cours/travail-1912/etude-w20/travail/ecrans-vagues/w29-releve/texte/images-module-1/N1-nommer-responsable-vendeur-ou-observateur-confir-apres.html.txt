@@ -1,0 +1,93 @@
+Responsable nommé · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Équipe après la nomination : D. Roux devient responsable : étiquette « Responsable », « Tous les droits ici », rangé avec les responsables (comptes-et-equipe.md l. 50 ; comptes-et-equipe.md l. 76).
+Ajout · son identifiant et son historique ne changent pas ; la nomination s'inscrit au journal d'audit (comptes-et-equipe.md l. 76 ; comptes-et-equipe.md l. 85).
+Ajout · message de confirmation du geste : « Le compte est nommé responsable de l'établissement. » (comptes-et-equipe.md l. 50).
+Ajout · un responsable n'a plus « Nommer responsable » dans son menu « ⋯ » (comptes-et-equipe.md l. 76).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Le compte est nommé responsable de l'établissement.
+Équipe de l'établissement
+i
+Un compte ne vaut que pour cet établissement, qu'il ne quitte jamais. Son identifiant de 8 chiffres ne change jamais, même quand son rôle change.
+Lyon · Les Halles · 3 comptes
+[CHAMP ] /
+Créer un compte N
+CF
+C. Ferrand vous Propriétaire
+Tous les droits 35719046
+Je vends moi-même ici
+i
+Cochée, elle vous donne ici les autorisations de vente (créer et émettre un ticket ou une facture, enregistrer un encaissement, utiliser un bon d'avoir, vendre sans stock) et une caisse personnelle.
+Votre mot de passe est redemandé pour la cocher. Elle se décoche quand votre caisse personnelle est fermée.
+Vous ne vendez pas ici
+Tout 3
+Responsables 2
+Vendeurs 0
+Observateurs 1
+À surveiller 1
+DR
+D. Roux
+Responsable 91836240
+Dernière connexion le 29/11/2027 à 10:02
+Actif
+Autorisations Tous les droits ici
+Télécharger les documents
+Mot de passe : encore son identifiant
+Rôle et autorisations
+Redonner l'accès
+Suspendre
+Retirer de la société
+MJ
+M. Joseph
+Responsable 46091825
+Dernière connexion aujourd'hui à 08:31
+Actif
+Autorisations Tous les droits ici
+Télécharger les documents
+Rôle et autorisations
+Redonner l'accès
+Suspendre
+Retirer de la société
+AV
+A. Vidal
+Observateur 82876040
+Dernière connexion le 01/12/2027 à 15:10
+Actif
+Autorisations 8 sur 51
+Rôle et autorisations
+Nommer responsable
+Redonner l'accès
+Suspendre
+Retirer de la société

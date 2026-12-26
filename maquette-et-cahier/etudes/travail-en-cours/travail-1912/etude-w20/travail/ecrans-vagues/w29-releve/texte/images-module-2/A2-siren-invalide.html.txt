@@ -1,0 +1,22 @@
+Inscription · SIREN invalide
+P PILIQI
+Déjà inscrit ? Se connecter
+Votre demande
+Après votre e-mail
+Activité
+2 Entreprise
+3 Propriétaire
+4 Établissements
+5 Votre vente
+6 Confirmation
+Étape 2 sur 6 Demande
+Entreprise
+Votre entreprise
+Entrez votre SIREN : PILIQI lit votre entreprise au répertoire Sirene de l'INSEE, que tout le monde peut consulter.
+Votre activité : Entreprise
+SIREN de votre entreprise
+[CHAMP 00637129]
+Ce SIREN n'est pas valide : il compte 9 chiffres, sans espace, et sa clé de contrôle ne correspond pas.
+Lire au répertoire Sirene
+Retour Continuer
+Mentions légales Politique de confidentialité Conditions générales d'utilisation Aide

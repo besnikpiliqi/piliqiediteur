@@ -1,0 +1,153 @@
+Banque de la société
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.7 · La page « Banque de la société » de la partie 10 (N10.5), à laquelle la partie 11 ajoute l'état de chaque opération (« À affecter », « Affectée », « À classer »), son document, le geste « Affecter » et la carte « Remboursements à rapprocher ». Page dessinée au 03/12/2027.
+Ajout · N11.7 · les cadres en tirets montrent ce que la partie 11 ajoute à N10.5 : la colonne « État » et ses puces, la colonne « Affectée à », le geste « Affecter », puis la carte « Remboursements à rapprocher ».
+D2 · cahier 4, R95 · écritures générées : une par facture, avoir, paiement, remboursement noté, facture d'achat, charge, déclaration de TVA et affectation bancaire, les tickets par clôture du jour ; leurs comptes sont ceux de la liste datée de PILIQI ( 445711… , 44585 , 4674 …) ; une règle qui change ne touche aucune écriture enregistrée.
+D3 · cahier 4, R96 · remboursement noté d'un avoir : 411 au débit ; au crédit 530 (espèces), 5115 (carte), 5118 (en ligne) ou 4674 « Remboursements aux clients à rapprocher » (chèque, virement), jamais 5112 ni 5116 ; il se compte à part des encaissements et attend son rapprochement avec la banque, sauf en espèces ; jamais une charge ni une TVA déductible.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Banque de la société
+Importer un relevé Télécharger
+Les relevés se déposent par la société : aucun service extérieur ne synchronise la banque.
+Il reste à classer en 4711 : 3 opérations, 412,80 €.
+Comptes
+Compte
+Solde au dernier relevé
+Cabinet
+Banque Exemple · compte professionnel
+FR76 •••• •••• •••• 6411
+170 553,73 €
+au dernier relevé, le 02/12/2027
+Partagé avec le cabinet · lecture seule
+Relevés importés
+Période
+Format
+Opérations
+Importé par
+Importé le
+01/11/2027 – 30/11/2027
+CAMT.053
+86
+S. Haddad
+02/12/2027
+01/10/2027 – 31/10/2027
+CAMT.053
+91
+S. Haddad
+03/11/2027
+01/09/2027 – 30/09/2027
+OFX
+79
+S. Haddad
+04/10/2027
+Opérations
+Toutes À affecter Affectées À classer
+Date
+Libellé
+Montant
+État
+Affectée à
+Gestes
+02/12/2027
+VIR SEPA Opérateur Mobile Exemple · FAC-MTR-2027-000391 FAC-PAR-2027-000301
++ 4 353,20 €
+À affecter
+–
+Affecter
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-MTR-2027-000098
+− 1 750,22 €
+Affectée
+ACH-MTR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+VIR SEPA Reconditionneur Atlantique · ACH-PAR-2027-000098
+− 1 973,46 €
+Affectée
+ACH-PAR-2027-000098
+Contre-passer l'affectation
+30/11/2027
+CB Fournitures Bureau Express
+− 200,00 €
+À classer
+Compte 4711
+Affecter
+29/11/2027
+VIR SEPA Accessoires Pro Distribution · ACH-MTR-2027-000097
+− 2 131,68 €
+Affectée
+ACH-MTR-2027-000097
+Contre-passer l'affectation
+26/11/2027
+PRLV Autoroutes de l'Est · télépéage de novembre
+− 191,80 €
+À classer
+Compte 4711
+Affecter
+24/11/2027
+CB Station du Port
+− 21,00 €
+À classer
+Compte 4711
+Affecter
+Remboursements à rapprocher
+i
+la liste « Remboursements à rapprocher » montre chaque remboursement hors espèces que la banque n'a pas encore soldé ; au-delà de 30 jours, il entre à l'« À faire » de qui voit la banque de la société.
+Date
+Établissement
+Avoir
+Mode
+Montant
+Âge
+Gestes
+21/10/2027
+Montreuil · Croix-de-Chavaux
+AV-MTR-2027-000014
+Virement
+180,00 €
+43 jours
+Affecter
+26/10/2027
+Vincennes · Château
+AV-VIN-2027-000007
+Chèque
+312,00 €
+38 jours
+Affecter
+22/11/2027
+Paris 11e · Oberkampf
+AV-PAR-2027-000021
+Virement
+146,00 €
+11 jours
+Affecter
+Remboursement de 180,00 € par virement du 21/10 : toujours pas rapproché de la banque.
+Remboursement de 312,00 € par chèque du 26/10 : toujours pas rapproché de la banque.
+Remboursements notés par chèque ou par virement que la banque n'a pas encore soldés : 638,00 € au total, sur le compte 4674. Les espèces n'y figurent jamais.

@@ -1,0 +1,76 @@
+{'boutons': 2336, 'boutons_refuses': 40, 'liens': 1722, 'liens_introuvables': 380, 'depart': 3902, 'modele': 206, 'reste_a_dessiner': 61, 'cible_absente': 2, 'proche': 735, 'menu_autre_compte': 254, 'autre_cote': 53, 'doublons': 849, 'reparees': 1898, 'regles_corrigees': 15}
+790 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-preparer.txt
+téléchargements : 88 boutons dans 8 parties
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-telechargements.txt
+03 : 45 entrées W20 (éléments 350 -> 350)
+04 : 157 entrées W20 (éléments 408 -> 408)
+05 : 266 entrées W20 (éléments 1117 -> 1265)
+06 : 273 entrées W20 (éléments 375 -> 393)
+07 : 168 entrées W20 (éléments 481 -> 492)
+08 : 136 entrées W20 (éléments 1113 -> 1113)
+09 : 823 entrées W20 (éléments 1336 -> 1337)
+09-exemples : 59 entrées W20 (éléments 88 -> 88)
+1 : 157 entrées W20 (éléments 264 -> 264)
+10 : 416 entrées W20 (éléments 2094 -> 2158)
+11 : 590 entrées W20 (éléments 1233 -> 1233)
+12 : 93 entrées W20 (éléments 780 -> 871)
+13 : 778 entrées W20 (éléments 1783 -> 1783)
+14 : 8 entrées W20 (éléments 103 -> 111)
+15 : 98 entrées W20 (éléments 464 -> 464)
+16 : 687 entrées W20 (éléments 956 -> 956)
+17 : 352 entrées W20 (éléments 481 -> 768)
+18 : 614 entrées W20 (éléments 2166 -> 2166)
+19 : 204 entrées W20 (éléments 1597 -> 1733)
+1b : 87 entrées W20 (éléments 197 -> 197)
+1c : 16 entrées W20 (éléments 169 -> 169)
+2 : 56 entrées W20 (éléments 245 -> 245)
+20 : 628 entrées W20 (éléments 1797 -> 2305)
+20b : 1185 entrées W20 (éléments 4122 -> 4122)
+21 : 91 entrées W20 (éléments 89 -> 175)
+22 : 12 entrées W20 (éléments 34 -> 34)
+23 : 66 entrées W20 (éléments 349 -> 391)
+24 : 265 entrées W20 (éléments 985 -> 985)
+25 : 45 entrées W20 (éléments 208 -> 208)
+26 : 1236 entrées W20 (éléments 2011 -> 2011)
+26b : 343 entrées W20 (éléments 688 -> 688)
+2b : 112 entrées W20 (éléments 227 -> 327)
+2c : 16 entrées W20 (éléments 77 -> 77)
+0 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-appliquer.txt
+appliquer ok
+parties : 03 04 05 06 07 08 09-exemples 09 1 10 11 12 13 14 15 16 17 18 19 1b 1c 2 20 20b 21 22 23 24 25 26 26b 2b 2c 
+03 : RÉSULTAT : OK
+04 : 
+05 : RÉSULTAT : OK
+06 : 
+07 : RÉSULTAT : OK
+08 : RÉSULTAT : OK
+09-exemples : 
+09 : RÉSULTAT : OK
+1 : RÉSULTAT : OK
+10 : RÉSULTAT : OK
+11 : 
+12 : 
+13 : RÉSULTAT : OK
+14 : RÉSULTAT : OK
+15 : RÉSULTAT : OK
+16 : 
+17 : 
+18 : RÉSULTAT : OK
+19 : RÉSULTAT : OK
+1b : RÉSULTAT : OK
+1c : RÉSULTAT : OK
+2 : RÉSULTAT : OK
+20 : 
+20b : RÉSULTAT : OK
+21 : RÉSULTAT : OK
+22 : RÉSULTAT : OK
+23 : 
+24 : RÉSULTAT : OK
+25 : RÉSULTAT : OK
+26 : RÉSULTAT : OK
+26b : RÉSULTAT : OK
+2b : RÉSULTAT : OK
+2c : RÉSULTAT : OK
+relier code 1
+Partie 17 : decisions.json en erreur, lancer verifier.py
+fin 143

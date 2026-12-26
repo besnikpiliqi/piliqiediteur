@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/cabinets",
+ "ecrans": [
+  {
+   "code": "SP6",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP6-cabinets.html",
+     "titre": "PILIQI · Cabinets d’expertise comptable",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

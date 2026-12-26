@@ -1,0 +1,243 @@
+TVA · noter le dépôt
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · le fond suit la disposition de l'écran du modèle, comme la page R17.1-tva-dossier-non-lie refaite dans ce lot ; la fenêtre, le menu ou le bandeau ouvert dessus ne change pas (declaration-de-tva.md l. 22).
+Modernisé · Fenêtre « Noter le dépôt » de la CA3 d'un dossier non lié (0719), vue par Claire D., signataire du dossier.
+Ajout · la note de dépôt : période, date, montant de la ligne 28, accusé en pièce jointe, double authentification ; elle ne s'efface jamais, une erreur se corrige par une nouvelle note avec un motif (declaration-de-tva.md l. 52).
+Q17.8, recommandation appliquée (a) · le cabinet note le dépôt et l'accusé d'une CA3 déposée hors de PILIQI.
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Changé · page vue par Claire D., propriétaire du cabinet, signataire et seule membre de l'équipe de 0719 (R13.4) : en-tête « Claire D. Propriétaire du cabinet », menu de l'espace du cabinet de la page de référence (avec « Juridique »), « Boulangerie des Quais » marquée sous « Dossiers » ; la pastille d'équipe ne compte qu'elle, son rôle est « Signataire » et la CA3 est « validée par Claire D. » (equipe-du-cabinet.md l. 44 ; ecrans.md l. 98 ; QM17, option a).
+Changé · Calcul de la TVA de novembre de 0427 : la ligne « − TVA récupérée sur les achats de marchandises 1 695,30 € » part et son montant passe dans la ligne des charges, dont « 1 036,00 € » → « 2 731,30 € » (ligne 20 de la CA3 : 2 731 €, inchangée ; TVA à payer 7 854,70 €, inchangée). Sans « Revente d'articles », Atelier Morel n'a pas d'achats de marchandises : ses matières sont des charges (societe-et-etablissements.md l. 119 ; comptabilite.md l. 22 ; donnees-fixes-des-images.md l. 101 (QM46, option a)).
+Changé · Barre des onglets du dossier 0719, vue par Claire D., propriétaire du cabinet, signataire : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » mènent à la page de la mission ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · pastille « Validée », en orange → en vert, sa couleur dans tout PILIQI (validée : fait) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · « dans 18 jours » → « dans 4 jours » : cet état est du 17/12/2027, jour de son dernier geste daté, et l'échéance vers le 21/12/2027 se compte depuis lui ; « dans 18 jours » ne vaut que pour l'état du 03/12/2027 (nouveau-piliqi.md l. 36).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d'audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0719
+0719
+SARL Boulangerie des Quais
+Boulangerie-pâtisserie · 4 salariés
+CD
+Invitation envoyée
+Synthèse
+Fiche
+Pièces
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Client non lié
+La comptabilité est celle de votre dossier.
+Votre rôle dans ce dossier : Signataire signe pour le cabinet et fait les gestes du chef de mission, absent ici
+Crédit de TVA de la déclaration de janvier 2027, ou d'une plus récente, à indiquer
+Tant qu'il manque, le montant à payer de la société est une estimation sans crédit : il peut changer. Il se déclare pour n'importe quel mois depuis son arrivée (janvier 2027).
+Indiquer le crédit de TVA
+TVA de novembre 2027 · CA3
+novembre 2027 · échéance vers le 21 décembre 2027
+i
+La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr.
+Sans jour saisi par la société : « à la date de votre espace professionnel sur impots.gouv.fr ».
+Montant à payer 7 854,70 €
+TVA de la période
+7 854,70 €
+À payer · ventes, achats et charges validés
+Période déclarée
+Aucune estimation : la TVA de la période est celle de sa CA3.
+État de la déclaration
+Validée
+Circuit en six étapes
+Échéance
+vers le 21
+décembre 2027 · dans 4 jours
+1 À préparer
+2 Préparée Préparée le 10/12/2027
+3 Envoyée au client Validée le 14/12/2027 par Claire D.
+4 Accord du client
+5 Télétransmise
+6 Accusé DGFiP
+Noter le dépôt
+TVA de la période, calculée par PILIQI sur les ventes et les charges enregistrées
+Montants figés à la préparation, le 10/12/2027.
+Ligne
+Libellé, et ce qu'elle veut dire
+Base HT
+TVA
+A1
+Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période.
+71 430 €
+08
+Taux normal de 20 %
+71 430 €
+14 286 €
+16
+Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l'État.
+14 286 €
+19
+TVA déductible sur immobilisations
+3 700 €
+20
+TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées.
+2 731 €
+22
+Report du crédit de TVA de la période précédente Pas de crédit à reporter.
+0 €
+23
+Total de la TVA déductible
+6 431 €
+28
+TVA nette due
+7 855 €
+32
+Total à payer Payée hors de PILIQI.
+7 855 €
+Comment ce montant est calculé
+TVA collectée à 20 % 14 286,00 €
+= TVA due 14 286,00 €
+− TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 2 731,30 €
+− TVA récupérée sur les investissements 3 700,00 €
+= TVA à payer 7 854,70 €
+Chiffre d'affaires déclaré = chiffre d'affaires comptabilisé, à chaque période.
+Estimation en centimes ; la CA3 se prépare arrondie à l'euro le plus proche, une fois.
+Règles appliquées
+CA3 mensuelle, sur option.
+Cadeaux : TVA récupérable jusqu'à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %.
+Règles 2027.4, mises à jour automatiquement le 01/12/2027.
+Le crédit de TVA de la société
+Indiquez le crédit de TVA de l'une des déclarations déposées de la société, du mois d'arrivée (janvier 2027) ou d'un mois suivant. PILIQI calcule sa TVA à partir du mois qui suit celui de la déclaration.
+Vérifiez ce montant sur la déclaration de la société.
+Il figure à la ligne « Crédit de TVA à reporter » de sa déclaration. Une erreur fausse toute la TVA à payer qui suit.
+Aucun crédit de TVA indiqué pour le moment : tant qu'il manque, la TVA à payer est une estimation sans crédit.
+Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n'en avez pas. »
+Ligne 26 · remboursement demandé : aucune demande de remboursement notée pour 2027.
+Indiquer le crédit de TVA
+Déclarations de TVA 2027
+Période
+Ventes HT
+Collectée
+Déductible
+Payée ou crédit
+État
+novembre 2027 Déclaration de la période en cours
+71 430 €
+14 286 €
+6 431 €
+7 855 €
+Validée
+octobre 2027 Déposée le 19/11/2027 · copiée dans la société
+71 500 €
+14 300 €
+6 982 €
+7 318 €
+Déposée
+septembre 2027 Déposée le 19/10/2027 · copiée dans la société
+76 800 €
+15 360 €
+10 865 €
+4 495 €
+Déposée
+août 2027 Déposée le 20/09/2027 · copiée dans la société
+28 400 €
+5 680 €
+3 068 €
+2 612 €
+Déposée
+juillet 2027 Déposée le 19/08/2027 · copiée dans la société
+63 200 €
+12 640 €
+8 745 €
+3 895 €
+Déposée
+juin 2027 Déposée le 20/07/2027 · copiée dans la société
+81 600 €
+16 320 €
+11 349 €
+4 971 €
+Déposée
+mai 2027 Déposée le 18/06/2027 · copiée dans la société
+74 300 €
+14 860 €
+11 899 €
+2 961 €
+Déposée
+avril 2027 Déposée le 19/05/2027 · copiée dans la société
+68 900 €
+13 780 €
+11 646 €
+2 134 €
+Déposée
+mars 2027 Déposée le 20/04/2027 · copiée dans la société
+72 400 €
+14 480 €
+12 688 €
+1 792 €
+Déposée
+février 2027 Déposée le 19/03/2027 · copiée dans la société
+61 800 €
+12 360 €
+10 291 €
+2 069 €
+Déposée
+janvier 2027 Déposée le 20/02/2027 · copiée dans la société
+54 200 €
+10 840 €
+4 615 €
+6 225 €
+Déposée
+Noter le dépôt de la CA3
+Boulangerie des Quais · novembre 2027
+Période
+[CHAMP novembre 2027]
+Date du dépôt
+[CHAMP 17/12/2027]
+TVA nette due déposée
+[CHAMP 1 842 €]
+Montant de la ligne 28 de la CA3 déposée.
+Accusé de la DGFiP
+accuse-2027-12-0719.pdf · 48 Ko · en pièce jointe
+Code de votre application d'authentification
+[CHAMP ]
+Double authentification : le code change toutes les 30 secondes.
+Annuler Enregistrer la note

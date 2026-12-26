@@ -1,0 +1,5 @@
+tour 1 : reliure changée dans : 24
+23 RÉSULTAT : OK
+24 RÉSULTAT : OK
+25 RÉSULTAT : OK
+{'relies': 36692, 'relies_meme_sorte': 13342, 'relies_meme_cote': 3633, 'hors_menu': 58943, 'sans_page_du_meme_compte': 4, 'exclus': 1488, 'seulement_dans_la_partie': 0, 'contenu_hors': 28721, 'contenu_relies': 20680, 'contenu_meme_sorte': 3802, 'contenu_meme_cote': 3981, 'contenu_sans_cible': 124, 'contenu_refuses': 134, 'deconnexion': 14, 'deconnexion_dans_la_partie': 0, 'menu_cible_proposee': 346, 'cartes': 1404, 'cartes_sans_accueil_relie': 4, 'cartes_cible_proposee': 80, 'accueils_des_dossiers': 3340, 'entrees_du_menu_fixees': 84}

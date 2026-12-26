@@ -1,0 +1,17 @@
+1 partie(s) assemblée(s) ; 14 problème(s) ; 0 avis
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : ImporterEnChargeAction
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : EnvoyerDesFichiersEnControleAction
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : charges_a_valider_des_liens_du_cabinet
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : retirer_de_la_place
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : GardeDesFonctions
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : ReglerLesTypesHabituelsAction
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : TvaDeLaPeriode
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : GenererLesEcritures
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : CreerUneImmobilisationAction
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : EnregistrerJeton
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : InscrireAuJournal
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : AvertirParLaCloche
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : sans_casse_ni_accents
+PROBLÈME	societe/charges : nom absent de donnees/noms-partages.tsv : forme_compacte
+societe/charges	35957
+

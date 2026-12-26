@@ -1,0 +1,124 @@
+90	(QM37, option a)
+90	(QM38, option a)
+90	(QM42, option a)
+96	(QM41, option a)
+97	(page à part E16.1 après le retrait ; QM40, option a)
+100	(QM45, option a)
+101	(QM46, option a)
+102	(QM51, option a)
+104	(QM50, option a)
+105	(QM44, option a ; un Z par jour, dimanches compris, numéroté dans l'année sur six chiffres)
+110	(QM49, option a)
+111	(QM61, option a)
+112	(QM60, option a)
+113	(QM61, option a)
+115	(QM62, option a)
+116	(QM63, option a)
+120	(QM48, option a ; QM70 et QM71, option a)
+123	(QM72, option a)
+124	(QM64 et QM74, option a)
+125	(QM64, option a)
+126	(QM64 et QM74, option a)
+129	(QM76, option a)
+130	(QM77, option a)
+131	(QM78, option a)
+133	(QM79, option a)
+134	(ligne 114 : code contrôlé le 26/12/2026, inscription vérifiée le 29/12/2026)
+134	(QM80, option a)
+135	(QM81 et QM82, option a)
+136	(QM83, option a)
+137	(QM84, option a)
+138	(QM84, option a)
+141	(QM85, option a)
+145	(QM87, option a)
+146	(QM86, option a)
+147	(QM90, option a)
+149	(QM91, option a)
+149	plan U
+149	(QM88 et QM91, option a)
+150	(QM88, option a)
+150	plan U
+150	(QM88)
+151	- Étude U, conflits C01 à C10 du registre :
+152	- Étude U, conflit C03 :
+153	- Étude U, conflits C11 et C12 :
+154	- Étude U, conflit C13 :
+155	- Étude U, conflit C14 :
+156	(QM92, décision de Claude, option recommandée ; étude U, conflit C15)
+157	(QM93, décision de Claude, option recommandée ; étude U, conflit C16)
+158	(QM93, décision de Claude, option recommandée)
+159	- Étude U, conflit C17 :
+160	(QM94, décision de Claude, option recommandée)
+161	(étude U)
+162	(étude U)
+163	(étude U)
+164	(étude U)
+166	(étude U)
+167	- Étude U, numéros et dates sans source (décision de Claude, option recommandée) :
+168	- Étude U, dossier 0388 et bordereau de détaxe (QM97 et QM98, décision de Claude, option recommandée) :
+169	(étude U, point U16 ; `api-et-webhooks.md` l. 21 et `outillage.md` l. 30, décision de l’éditeur du 15/12/2026)
+170	(étude U, point U17 ; QP1 à QP3, décisions de Claude, options recommandées, et QM99 ; `integrations-et-paiement-en-ligne.md` l. 17 à l. 22 et l. 72 ; `abonnements.md` l. 34)
+171	(étude U, QM96, décision de Claude, option recommandée)
+171	plan U
+171	plan à part
+172	(étude U)
+173	(15/12/2026)
+173	plan U
+174	(QM100, décision de Claude, option recommandée ; étude U, « Douteux »)
+174	plan U
+175	(QL1)
+175	(N6.13, N6.14, N6.15 ; décision de Claude, option recommandée, 14/12/2026, QL1)
+176	(QL1)
+176	(N6.13 à N6.15 ; décision de Claude, option recommandée, 14/12/2026, QL1)
+177	(QL2)
+177	(N19.11 à N19.14 ; décision de Claude, option recommandée, 14/12/2026, QL2)
+178	(QL3)
+178	(N10.7 ; décision de Claude, option recommandée, 14/12/2026, QL3)
+179	(QL3)
+179	(décision de Claude, option recommandée, 14/12/2026, QL3)
+180	(QL4)
+180	(N5.11 à N5.15 ; décision de Claude, option recommandée, 14/12/2026, QL4)
+181	(QL5)
+181	(N7.10, N7.11 ; décision de Claude, option recommandée, 14/12/2026, QL5)
+182	(QL6)
+182	(N10.8 à N10.11 ; décision de Claude, option recommandée, 14/12/2026, QL6)
+183	(QL6)
+183	(décision de Claude, option recommandée, 14/12/2026, QL6)
+184	(QL7)
+184	(décision de Claude, option recommandée, 14/12/2026, QL7)
+185	(QL8)
+185	(N6.16 ; décision de Claude, option recommandée, 14/12/2026, QL8)
+186	(QL9)
+186	(décision de Claude, option recommandée, 14/12/2026, QL9)
+187	(QL10)
+187	(R26.1, NC1 ; décision de Claude, option recommandée, 14/12/2026, QL10)
+188	(QL3, QL4, QL8)
+188	(décision de Claude, option recommandée, 14/12/2026, QL3, QL4 et QL8)
+189	(QL6)
+189	(décision de Claude, option recommandée, 14/12/2026, QL6)
+190	(étude V, P22 ; précise la l. 66 sans la réécrire)
+191	(étude V, QM103, décision de Claude, option recommandée ; remplace, pour `images-module-07/N7.4-preuves-export-en-retard`, la mention de FAC-MTR-2027-000262 de la l. 167)
+192	(étude V, P13 ; précise la l. 167)
+193	(étude V, P13 ; précise la l. 138)
+194	(étude V, P17)
+195	QM210 à QM216 
+196	(étude W, lot W8, S257 ; QM210 ; `integrations-et-paiement-en-ligne.md`, « Sur une ligne “Paiement en ligne”, “Contre-passer” ne se montre pas » ; `paiements-et-avoirs.md`, « La contestation d'un paiement en ligne » et « Une contre-passation saisie par un compte porte un motif »)
+197	(étude W, lot W8, décision de l’éditeur du 19/12/2026, S067 ; QM217 à QM220 ; `comptabilite.md`, « Régime micro et régime réel d'une entreprise individuelle », « Régime micro, alertes », « Régime réel, date d'effet », « Régime réel, avant la date d'effet » ; `societe-et-etablissements.md`, « Régime d'imposition des bénéfices » ; précise la ligne de R. Lemoine du tableau des comptes sans la réécrire)
+197	(QM217)
+198	lot W8
+198	QM217 
+199	(étude W, lot W8 ; précise le tableau « Comptes que la base n'a pas » sans le réécrire)
+200	lot W13
+200	(étude W13, 20/12/2026 ; `cabinets.md` l. 50 et l. 52)
+201	lot W14
+201	(étude W14, 20/12/2026 ; `cabinets.md` l. 52)
+202	lot W15
+202	(étude W15, 20/12/2026 ; `societe-et-etablissements.md` l. 96, `caisse-et-clotures.md` l. 64 et l. 120, `charges-et-tva.md` l. 31, `cabinet-hors-des-etablissements.md` l. 38, `ecrans.md` l. 100, `comptabilite-cloture-banque-et-tresorerie.md` l. 30, l. 36 et l. 38, `cabinets.md` l. 73, `declaration-de-tva.md` l. 36, `equipe-du-cabinet.md` l. 43, `echanges-cabinet-client.md` l. 19, `donnees-personnelles.md` l. 21)
+203	lot W16
+203	(étude W16, 20/12/2026 ; `documents-de-vente.md` l. 32, l. 34, l. 110 et l. 111, `nouveau-piliqi.md` l. 36, `achats-et-stock.md` l. 83, `charges-et-tva.md` l. 32, `facture-electronique.md` l. 45 et l. 50, `ecrans.md` l. 43)
+204	lot W17
+204	(étude W17, 20/12/2026 ; `paiements-et-avoirs.md` l. 16 et l. 34, `integrations-et-paiement-en-ligne.md` l. 34 et l. 35, `demandes-repetees.md` l. 31)
+205	lot W18
+205	(étude W18, 20/12/2026 ; `integrations-et-paiement-en-ligne.md` l. 34, `demandes-repetees.md` l. 31, `emails-audit-fichiers.md` l. 16 et l. 26, `tableau-de-bord.md` l. 63, `facture-electronique.md` l. 101 et l. 107, `caisse-et-clotures.md` l. 47)
+206	lot W19
+206	(étude W19, 20/12/2026 ; `guichet-unique-oss.md` l. 21, l. 22, l. 28, l. 29, l. 35, l. 40, l. 54, l. 59 à l. 63, l. 68 à l. 70, l. 74 et l. 88)

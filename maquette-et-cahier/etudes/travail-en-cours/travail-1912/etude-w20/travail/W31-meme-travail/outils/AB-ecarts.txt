@@ -1,0 +1,396 @@
+A cabinets.md 15 | différence admise 2 | Rien. | Les rôles du dossier sont un outil interne du cabinet.
+
+A cabinets.md 15 | écart | Rendre la double authentification obligatoire aussi pour les comptes de l'expert-comptable déclaré (ou soumettre la différence à l'éditeur). | Obligatoire pour l'un, seulement proposée à l'autre : ni un cabinet vérifié ni un outil interne ne l'explique.
+
+A cabinets.md 16 | différence admise 1 | Rien pour la « Tenue par mon cabinet » et la télétransmission. | Elles exigent un espace de cabinet vérifié et un signataire vérifié.
+
+A cabinets.md 16 | différence admise 2 | Rien pour l'équipe, les rôles et la vue miroir. | Outils internes du cabinet.
+
+A cabinets.md 16 | différence admise 1 | Rien pour le déclaré. | Noter remplace la télétransmission faute de cabinet vérifié.
+
+A cabinets.md 16 | écart | Dire que la préparation de la CA3, les échéances et l'estimation d'impôt ne sont pas réservées au cabinet lié : mêmes données, rangées sur la société. | « Sa production » est trop large : la préparation n'est pas la télétransmission.
+
+A cabinets.md 16 | écart | Permettre aussi au cabinet lié (et au propriétaire) de noter une CA3 déposée hors de PILIQI, ou soumettre à l'éditeur ; aujourd'hui declaration-de-tva.md l. 52-53 la réserve à la société sans cabinet lié. | Le déclaré peut noter, le cabinet lié non : après le rattachement ce geste disparaît.
+
+A cabinets.md 26 | différence admise 2 | Rien. | Facturation des honoraires du cabinet.
+
+A cabinets.md 27 | différence admise 2 | Rien. | Fiche de facturation du cabinet ; « recopie » de l'identité légale, sans lien avec le rattachement.
+
+A cabinets.md 66 | différence admise 1 | Rien ; les actions passées gardent leur auteur « expert-comptable déclaré » après le rattachement. | Sans cabinet vérifié, l'auteur ne peut pas être présenté comme un cabinet.
+
+A cabinets.md 67 | écart | Le même message va dans le fil commun du client, lien ou déclaration, en plus de l'« À faire » de chacun. | Le cabinet lié a un message gardé dans le fil, le déclaré seulement une entrée d'« À faire » : après le rattachement, l'historique manque.
+
+A cabinets.md 68 | écart | Dire si l'expert-comptable déclaré peut lui aussi mettre fin de son côté (comme le cabinet), ou soumettre la différence à l'éditeur (voir l. 88). | Le cabinet peut se retirer ; la déclaration ne finit que par le propriétaire du client. Écart mineur.
+
+A cabinets.md 70 | écart | Prévenir de même les personnes de l'expert-comptable déclaré à la fin de la déclaration (retrait ou remplacement). | Le cabinet quitté est prévenu ; rien ne le dit pour le déclaré. Écart mineur.
+
+A cabinets.md 71 | différence admise 2 | Rien. | Honoraires du cabinet (outil interne) ; « copie » désigne ici les copies remises, sans lien avec le rattachement.
+
+A cabinets.md 74 | écart | Déclarer et gérer la déclaration demandent le code de la double authentification, comme « gérer le lien avec un cabinet » (connexion-et-securite.md l. 33 et 47). | Le même accès s'ouvre avec le seul mot de passe pour l'un, avec la double authentification pour l'autre.
+
+A cabinets.md 74 | écart | Aligner : ou bien la désignation d'un cabinet exige aussi la société validée, ou bien la déclaration est permise comme elle ; à soumettre à l'éditeur. | Une société qui attend son code peut avoir un cabinet lié (l. 57) mais ne peut pas déclarer.
+
+A cabinets.md 80 | écart | Ajouter à son « À faire » les échéances passées sans dépôt, que le chef de mission lit (tableau-de-bord.md l. 50). | La liste donnée ne contient pas les échéances passées ; la page « Impôts et taxes » les montre seulement si on l'ouvre.
+
+A cabinets.md 83 | table à part | Une seule liste d'échéances et de dépôts par société cliente, que le déclaré écrit et que le dossier du cabinet lit et complète (echeances_dossier aujourd'hui dans les tables du cabinet). | Le déclaré note dans la société, le cabinet tient l'échéancier dans son dossier puis le remet : ce que le déclaré a noté n'y apparaît pas.
+
+A cabinets.md 85 | différence admise 1 | Rien. | Sa qualité n'est pas vérifiée : il ne signe, n'atteste ni ne vise.
+
+A cabinets.md 89 | écart | Préciser « avec les mêmes cases, les mêmes établissements et les mêmes partages » ; rien d'autre ne change. | Le rattachement ne doit changer que la place : les autorisations ne disent rien des établissements ni des partages.
+
+A cabinets.md 90 | différence admise 2 | Rien pour le placement dans l'équipe. | L'équipe du dossier est un outil interne du cabinet.
+
+A cabinets.md 90 | écart | Ajouter que les questions, demandes et brouillards ouverts par les comptes retirés reviennent au chef de mission ou au signataire, comme pour un membre retiré. | Les comptes se ferment et rien ne dit qui reprend leur travail en cours.
+
+A cabinets.md 92 | copie | Retirer la copie : le cabinet ouvre par le lien la comptabilité, les charges et la TVA de la société, rangées une seule fois ; la tenue de l'exercice reste au choix du propriétaire. | N'existe qu'à cause du rattachement ; un cabinet lié dès le premier jour n'a aucune copie.
+
+A cabinets.md 93 | copie | Retirer l'archive et sa mention « Copie du JJ/MM/AAAA ». | N'existe qu'à cause du rattachement.
+
+A cabinets-suite.md 18 | différence admise 2 | Rien. | Facturation et honoraires du cabinet.
+
+A cabinets-suite.md 19 | différence admise 2 | Rien. | Fiche de facturation du cabinet ; « recopie du SIREN » sans lien avec le rattachement.
+
+A cabinets-suite.md 21 | différence admise 2 | Rien. | Facturation du cabinet.
+
+A cabinets-suite.md 22 | différence admise 2 | Rien. | Facturation du cabinet.
+
+A cabinets-suite.md 38 | écart | La résiliation met fin à la déclaration comme au lien (comptes retirés), ou bien la différence est soumise à l'éditeur. | Après une résiliation, le déclaré lit encore et le cabinet lié non : ni cabinet vérifié ni outil interne ne l'explique.
+
+A cabinets-suite.md 43 | copie | Avec des échanges rangés une seule fois, la société les relit dans la table commune et le cabinet dans son dossier au lien terminé : retirer la copie remise à la fin du lien. | La fin d'une déclaration ne fait aucune copie (la société relit ses lignes) ; la copie ne vient que du rangement chez le cabinet.
+
+A cabinets-suite.md 53 | copie | Si les copies de fin de lien sont retirées, retirer aussi cette condition (à signaler au travail sur le départ). | Dépend de la copie des échanges ; le départ lui-même n'est pas relevé.
+
+A cabinets-suite.md 59 | différence admise 2 | Rien. | Tests de la facturation du cabinet.
+
+A cabinets-suite.md 60 | différence admise 2 | Rien. | Tests de la fiche de facturation du cabinet.
+
+A cabinets-suite.md 65 | écart | Ajouter les tests du rattachement sans copie : après lui, mêmes écrans et mêmes données qu'un cabinet lié dès le premier jour, aucune ligne recopiée. | Aucun test ne prouve qu'après le rattachement tout reste pareil.
+
+A missions-du-cabinet.md 15 | différence admise 2 | Rien. | Onglets et rôles du dossier, outils internes du cabinet.
+
+A missions-du-cabinet.md 15 | différence admise 1 | Rien à retirer, mais à dire à l'éditeur : après le rattachement, « Paie et DSN », « Juridique » et « Conseil et IS » attendent la lettre signée, les données restant sur la société. | La lettre de mission est signée par le signataire vérifié du cabinet et un cabinet lié dès le premier jour l'attend aussi ; la consigne ne la nomme pas.
+
+A missions-du-cabinet.md 16 | différence admise 2 | Rien. | Avertissement de la lettre de mission du cabinet.
+
+A missions-du-cabinet.md 17 | différence admise 1 | Rien. | Le mandat est donné à un cabinet vérifié.
+
+A missions-du-cabinet.md 18 | table à part | Sortir l'estimation d'impôt de la « production » : elle se range sur la société, comme celle notée par le déclaré (voir l. 45). | La même estimation est rangée à deux endroits selon qui la fait.
+
+A missions-du-cabinet.md 29 | différence admise 1 | Rien. | Même geste ; le cabinet le fait au titre du mandat d'un signataire vérifié.
+
+A missions-du-cabinet.md 35 | écart | Ajouter l'expert-comptable déclaré qui a le partage « juridique ». | tableau-de-bord.md l. 53 lui donne cette alerte ; les deux textes se contredisent.
+
+A missions-du-cabinet.md 43 | écart | Offrir au déclaré la même feuille d'estimation, rangée sur la société (estimations_is_societe), ou soumettre à l'éditeur de réserver la feuille au cabinet. | Le déclaré ne peut que noter des montants ; la feuille n'est pas dans les outils internes admis.
+
+A missions-du-cabinet.md 45 | table à part | Une seule estimation rangée sur la société ; le dossier du cabinet lit aussi celles notées par le déclaré. | Le cabinet lié dès le premier jour aurait toutes les estimations dans son dossier ; après le rattachement, celles du déclaré n'y sont pas.
+
+A missions-du-cabinet.md 46 | différence admise 2 | Rien. | Foyer fiscal : dossier du cabinet, rien de la société ne s'y lit ; « rattaché » au sens de classement.
+
+A missions-du-cabinet.md 48 | table à part | Ranger ces échéances avec celles de la société (voir cabinets.md l. 83), lisibles et notables par le déclaré. | Échéances tenues dans le dossier du cabinet d'un côté, notées sur la société de l'autre.
+
+A missions-du-cabinet.md 49 | écart | Ajouter l'expert-comptable déclaré qui a le partage « juridique » (comme tableau-de-bord.md l. 53). | Le déclaré fait le juridique comme le cabinet lié mais n'est pas cité.
+
+A missions-du-cabinet.md 50 | différence admise 2 | Rien. | Menu propre au cabinet, qui réunit plusieurs dossiers.
+
+A cabinet-hors-des-etablissements.md 28 | différence admise 2 | Rien. | Répartition par rôles du dossier ; le déclaré exporte aussi (l. 37).
+
+A cabinet-hors-des-etablissements.md 31 | écart | Préciser qu'après le rattachement la réponse à une question posée par un compte retiré va au chef de mission ou au signataire. | La règle est la même pour les deux, mais le destinataire disparaît au rattachement (cabinets.md l. 90).
+
+A cabinet-hors-des-etablissements.md 33 | écart | La résiliation met fin de même à la déclaration ; retirer l'exception. | Différence à la résiliation que ni (1) ni (2) n'explique.
+
+A cabinet-hors-des-etablissements.md 39 | différence admise 2 | Rien. | La vue miroir est un outil du cabinet.
+
+A cabinet-hors-des-etablissements.md 44 | différence admise 1 | Rien. | Mêmes droits ; seule la « Tenue par mon cabinet » est propre au cabinet vérifié.
+
+A equipe-du-cabinet.md 18 | différence admise 2 | Rien. | Qualités des membres, pas la déclaration.
+
+A equipe-du-cabinet.md 19 | différence admise 2 | Rien. | « Déclare » au sens de la qualité d'un membre.
+
+A equipe-du-cabinet.md 22 | différence admise 2 | Rien. | Qualités des membres.
+
+A equipe-du-cabinet.md 26 | différence admise 1 | Rien. | Qualité vérifiée exigée pour signer.
+
+A equipe-du-cabinet.md 31 | différence admise 1 | Rien. | Mandat d'un signataire vérifié.
+
+A equipe-du-cabinet.md 32 | différence admise 1 | Rien. | Télétransmission sous lettre de mission signée par un signataire vérifié.
+
+A equipe-du-cabinet.md 42 | différence admise 2 | Rien. | Rôles du dossier.
+
+A equipe-du-cabinet.md 45 | différence admise 2 | Rien. | Temps passé, outil interne.
+
+A equipe-du-cabinet.md 49 | différence admise 2 | Rien. | Vigilance, outil interne.
+
+A equipe-du-cabinet.md 50 | différence admise 2 | Rien. | Vigilance, outil interne.
+
+A equipe-du-cabinet.md 55 | différence admise 2 | Rien. | Gestion de l'équipe.
+
+A equipe-du-cabinet.md 59 | différence admise 2 | Rien. | Le dossier est l'outil du cabinet ; « se rattache » vise le foyer.
+
+A equipe-du-cabinet.md 63 | différence admise 2 | Rien. | Règle d'honoraires du cabinet, nécessaire faute de fenêtre où choisir ; aucun état ni copie sur la société.
+
+A equipe-du-cabinet.md 69 | différence admise 1 | Rien. | Contrat signé avec le signataire vérifié.
+
+A equipe-du-cabinet.md 70 | écart | Tant que la télétransmission attend la lettre signée, laisser noter une CA3 déposée hors de PILIQI (à soumettre à l'éditeur). | Entre le rattachement et la signature, la CA3 ne peut être ni télétransmise ni notée dans PILIQI, alors que le déclaré pouvait la noter.
+
+A equipe-du-cabinet.md 72 | écart | Préciser que le cabinet au lien terminé garde la lecture des lignes d'échanges communes de son lien. | Chacun doit relire ses échanges ; avec une table commune, la phrase les fermerait.
+
+A equipe-du-cabinet.md 75 | table à part | Ranger ces échanges avec la société cliente, avec la référence du lien ou de la déclaration, lisibles par l'équipe du dossier après la fin du lien et jamais par un nouveau cabinet. | Les échanges sont ici gardés du côté du cabinet, ceux du déclaré du côté de la société.
+
+A equipe-du-cabinet.md 76 | différence admise 2 | Rien. | Vigilance ; « copies » désigne des pièces d'identification.
+
+A methodes-du-cabinet.md 21 | différence admise 2 | Rien. | Les méthodes sont un outil interne du cabinet.
+
+A methodes-du-cabinet.md 55 | différence admise 2 | Rien. | Vue miroir et notes internes.
+
+A comptes-et-equipe.md 69 | écart | Écrire « du cabinet ou de l'expert-comptable déclaré », comme cabinet-hors l. 36. | Le déclaré est oublié ; cabinet-hors l. 36 donne la règle complète. Écart mineur de rédaction.
+
+A comptes-et-equipe.md 96 | différence admise 1 | Rien. | La télétransmission demande un signataire vérifié.
+
+A comptes-et-equipe.md 98 | différence admise 1 | Rien. | Contrat avec un cabinet vérifié.
+
+A connexion-et-securite.md 33 | écart | Ajouter les comptes de l'expert-comptable de la société à la liste des obligatoires. | Ils lisent les mêmes données qu'un membre de cabinet.
+
+A connexion-et-securite.md 33 | écart | Ajouter « et déclarer un expert-comptable ou gérer la déclaration ». | La déclaration ouvre le même accès que le lien.
+
+A connexion-et-securite.md 34 | écart | Même mise en service à la première connexion pour le déclaré. | Suite de la l. 33.
+
+A connexion-et-securite.md 35 | différence admise 2 | Rien ; à dire à l'éditeur que le déclaré, tenu au même secret, ne voit pas ce rappel. | Rappel porté sur la fiche du membre, gestion de l'équipe du cabinet.
+
+A connexion-et-securite.md 41 | différence admise 1 | Rien. | Contrat avec un cabinet vérifié.
+
+A connexion-et-securite.md 47 | écart | Ajouter « ou la déclaration » aux gestes où le code se redemande. | Même point que cabinets.md l. 74.
+
+A abonnements-formules.md 22 | écart | Une seule préparation de la CA3 pour les deux : le déclaré voit et prépare les mêmes lignes que le cabinet lié ; seule la télétransmission reste au cabinet (aligner declaration-de-tva.md l. 24 et 27). | declaration-de-tva.md l. 27 : sans cabinet lié, la CA3 ne se prépare pas dans PILIQI, alors que cette ligne annonce des lignes préparées ; la préparation n'est pas une différence admise.
+
+A abonnements-formules.md 23 | différence admise 1 | Rien sur le fond ; préciser « avec un cabinet lié » (le déclaré a « Votre comptable » sans cette tenue). | La « Tenue par mon cabinet » exige un cabinet.
+
+A abonnements-formules.md 28 | copie | Retirer la « copie à la fin du lien » : les échanges communs restent lisibles. | La fin d'une déclaration n'en fait pas.
+
+A abonnements-formules.md 29 | écart | Même sort pour la déclaration que pour le lien. | Différence à la résiliation.
+
+A abonnements-formules.md 30 | copie | Remplacer « copie des échanges » par « échanges ». | Suite du retrait de la copie.
+
+A abonnements-formules.md 32 | écart | Ouvrir la préparation de la CA3 au déclaré aux mêmes conditions (fonctions prises) ; ne réserver au cabinet que la télétransmission. | La préparation est réservée au cabinet lié ; seule la télétransmission est admise.
+
+A abonnements-formules.md 32 | différence admise 2 | Rien. | Vue miroir et révision.
+
+A abonnements-formules.md 32 | différence admise 1 | Rien. | La télétransmission demande un cabinet et un signataire vérifiés.
+
+A abonnements-formules.md 44 | copie | Retirer « avec la copie des échanges » et dire que la déclaration finit le même jour. | Copie née du seul rangement chez le cabinet ; la phrase oublie aussi la déclaration.
+
+A abonnements-formules.md 45 | copie | Retirer « copie des échanges » de la liste. | Même raison.
+
+A place-des-documents.md 13 | table à part | Une seule règle « pièces jointes des échanges du client », rangées sur la société cliente, sans « ligne d'envoi » ni rangement chez le cabinet. | Deux rangements et deux façons de compter pour le même échange.
+
+A place-des-documents.md 14 | copie | Retirer cette exception avec la copie. | La copie disparaît avec les tables communes.
+
+A place-des-documents.md 17 | table à part | Retirer la ligne d'envoi : la pièce jointe s'efface et se décompte comme toute ligne de la société. | Mécanisme né du seul rangement chez le cabinet, sans équivalent avec le déclaré.
+
+A place-des-documents.md 25 | table à part | Choisir une seule règle de compte pour les pièces jointes du comptable dans un échange (lié ou déclaré) et la faire trancher par l'éditeur ; les retirer de la place propre du cabinet si elles sont rangées chez le client. | La pièce du cabinet compte chez le cabinet, celle du déclaré chez le client.
+
+A place-des-documents.md 26 | table à part | Réécrire ces tests (ligne d'envoi, échange « Paie ») pour une seule table d'échanges et un seul compte de la place. | Les tests figent les deux rangements.
+
+A tableau-de-bord.md 48 | écart | Une seule condition : « un expert-comptable, lié ou déclaré, qui tient la comptabilité ». | Le déclaré « actif » reçoit les entrées même si sa déclaration n'ouvre pas la comptabilité (comptabilite.md l. 19-20). Écart mineur.
+
+A tableau-de-bord.md 50 | écart | Donner au déclaré la même entrée « échéance passée sans dépôt » (les CA3 rejetées, la lettre et le budget de temps restent au cabinet). | Le déclaré suit les échéances mais son « À faire » ne les rappelle pas.
+
+A tableau-de-bord.md 50 | différence admise 2 | Rien. | Lettre, temps passé et honoraires du cabinet ; CA3 rejetée propre à la télétransmission.
+
+A CLAUDE.md 55 | table à part | Retirer « échanges de l'expert-comptable déclaré » et « copie à la fin du lien » quand les tables sont communes. | Le sommaire annonce un régime à part.
+
+B echanges-cabinet-client.md 16 | écart | Rattacher le fil au lien ou à la déclaration, dans la société cliente ; le cabinet le lit par son dossier, qui tient ce lien. | Un expert-comptable déclaré n'a pas de dossier : ce rattachement oblige à une seconde table.
+
+B echanges-cabinet-client.md 16 | différence admise 2 | Rien : l'équipe du dossier reste l'outil du cabinet. | Équipe et rôles du dossier.
+
+B echanges-cabinet-client.md 16 | écart | Écrire « sur « Mon cabinet » ou « Mon expert-comptable » », avec les mêmes droits. | La règle ne nomme que la page du cabinet lié.
+
+B echanges-cabinet-client.md 17 | écart | Dire « à la fin du lien ou de la déclaration », avec un seul état pour les deux, jamais posé au rattachement. | La fin d'une déclaration n'a pas d'état prévu.
+
+B echanges-cabinet-client.md 18 | écart | Dire une seule règle d'avis et de relance pour les deux : même e-mail de PILIQI, même plafond ; « autres comptes » veut seulement dire hors l'auteur. | Les plafonds diffèrent aujourd'hui (société ou cabinet, emails-audit-fichiers.md) ; point à confirmer si la place des comptes le justifie.
+
+B echanges-cabinet-client.md 18 | écart | Ajouter « et sur la page « Bonjour » de l'expert-comptable déclaré ». | Le déclaré n'a aucun rappel des retards, le cabinet si.
+
+B echanges-cabinet-client.md 19 | différence admise 2 | Rien : les rôles du dossier restent au cabinet. | Équipe et rôles du dossier.
+
+B echanges-cabinet-client.md 19 | écart | Dire que l'expert-comptable déclaré, seul, a tous ces gestes : créer, relancer, clore et annuler une demande ou une question. | Son droit de créer, relancer et annuler n'est pas écrit dans ces lignes.
+
+B echanges-cabinet-client.md 20 | différence admise 2 | Rien sur le retrait d'un membre. | Rôles du dossier.
+
+B echanges-cabinet-client.md 20 | écart | Dire qui reprend les demandes et questions ouvertes du déclaré quand ses comptes sont retirés au rattachement : elles restent ouvertes et reviennent au chef de mission ou au signataire. | Rien ne le dit une fois la fermeture « Repris par » supprimée.
+
+B echanges-cabinet-client.md 21 | écart | L'échange est toujours tenu par la société cliente : la pose s'inscrit à son journal (et à celui du cabinet quand c'est lui qui pose). | Aujourd'hui « qui tient » vaut le cabinet pour un lien et la société pour une déclaration.
+
+B echanges-cabinet-client.md 21 | différence admise 2 | Rien ; le partage manquant est relevé à la ligne 22. | Rôles propres au cabinet.
+
+B echanges-cabinet-client.md 22 | écart | Écrire la même condition pour l'expert-comptable de la société, cabinet lié ou déclaré : sans le partage « paie », pas d'échange « Paie ». | La ligne 21 ne demande pas ce partage au cabinet lié.
+
+B echanges-cabinet-client.md 23 | table à part | Une seule table par échange (fils, messages, demandes, questions du dossier) au niveau de la société cliente, avec (societe_id, lien_id) pour le lien ou la déclaration ; retirer les quatre tables « _declaration ». Ne pas déduire le côté de l'auteur d'un cabinet_id vide : au rattachement la même ligne de lien reçoit un cabinet. | Ces tables n'existent que parce que le cabinet lié range ses échanges ailleurs. Le modèle questions_pieces (un lien, deux côtés d'auteur) convient, hors sa contrainte et son contrôle de nuit sur cabin
+
+B echanges-cabinet-client.md 23 | copie | Supprimer : le cabinet lit les lignes d'origine par le lien, qui est la même ligne. | Copie qui n'existe qu'à cause du rattachement.
+
+B echanges-cabinet-client.md 24 | copie | Supprimer toute la ligne : ni fermeture, ni état « Repris par », ni copie ; les fils, demandes et questions restent ouverts, avec le même uuid, et la société y répond sur « Mon cabinet ». Les auteurs gardent leur nom figé, « expert-comptable déclaré ». | État et copie nés du seul rattachement.
+
+B echanges-cabinet-client.md 25 | écart | Donner à la page « Bonjour » du déclaré les mêmes lignes (réponses reçues, demandes en retard, dépôts nouveaux, fils non lus) ; le filtre par dossier reste au cabinet. | cabinets.md, ligne 80, ne met que les « réponses reçues » sur « Bonjour ». Le regroupement de plusieurs clients seul est propre au cabinet.
+
+B echanges-cabinet-client.md 27 | table à part | Ranger les échanges une seule fois dans la société cliente : elle les lit toujours, le cabinet lit ceux de son lien, en lecture seule après sa fin, un nouveau cabinet ne lit rien (autre lien). Journal des effacements : la société cliente. | Deux rangements différents selon le comptable ; la société d'un cabinet lié ne garde pas ses fils.
+
+B echanges-cabinet-client.md 27 | écart | Écrire « à la fin du lien ou de la déclaration » : le propriétaire lit ses échanges dans les deux cas. | La lecture directe n'est donnée aujourd'hui qu'au déclaré.
+
+B echanges-cabinet-client.md 29 | copie | Retirer la copie PDF : la société lit directement ses échanges et leurs pièces, comme à la fin d'une déclaration ; mettre à jour place-des-documents.md (copie figée, pièces jointes « rangées chez le cabinet »). Si l'éditeur veut un PDF, le même à la fin des deux. | Copie entre dossier et société qui n'existe que parce que les échanges sont chez le cabinet ; fin du lien, pas départ d'un cabinet.
+
+B production-comptable-du-cabinet.md 16 | différence admise 1 | Rien : en « Tenue dans PILIQI », il tient déjà la comptabilité de la société sans copie. | « Tenue par mon cabinet ».
+
+B production-comptable-du-cabinet.md 16 | copie | Supprimer ce membre de phrase (avec cabinets.md, lignes 92 et 93). | Copie et archive nées du seul rattachement.
+
+B production-comptable-du-cabinet.md 17 | différence admise 1 | Rien. | Comptabilité « Tenue par mon cabinet », tenue dans l'espace du cabinet.
+
+B production-comptable-du-cabinet.md 18 | différence admise 2 | Rien. | Méthodes du cabinet, pour la seule tenue dans son dossier.
+
+B production-comptable-du-cabinet.md 19 | différence admise 2 | Rien. | Méthodes du cabinet.
+
+B production-comptable-du-cabinet.md 20 | différence admise 1 | Rien : le verrou de travail ne touche que la comptabilité du dossier. | « Tenue par mon cabinet ».
+
+B production-comptable-du-cabinet.md 23 | différence admise 1 | Rien. | « Tenue par mon cabinet ».
+
+B production-comptable-du-cabinet.md 24 | différence admise 1 | Rien. | « Tenue par mon cabinet ».
+
+B production-comptable-du-cabinet.md 25 | différence admise 1 | Rien : la copie du FEC vient de la tenue au cabinet, pas du rattachement. | « Tenue par mon cabinet ».
+
+B production-comptable-du-cabinet.md 26 | différence admise 1 | Rien. | FEC de la tenue au cabinet ; le FEC à dix-huit champs de la société est à part (comptabilite.md).
+
+B production-comptable-du-cabinet.md 27 | écart | Ranger les lignes classées dans la société et ouvrir le même outil au déclaré, sous le partage de la banque ; sinon, l'éditeur le déclare outil interne du cabinet. | Travail de préparation chez le client, hors des deux sortes admises ; point à trancher.
+
+B production-comptable-du-cabinet.md 28 | différence admise 2 | Rien. | Honoraires.
+
+B production-comptable-du-cabinet.md 29 | différence admise 2 | Rien. | Honoraires.
+
+B production-comptable-du-cabinet.md 30 | différence admise 2 | Rien. | Honoraires.
+
+B production-comptable-du-cabinet.md 31 | écart | Faire naître les échéances dans la société cliente, une seule table, pour le cabinet lié comme pour le déclaré ; le lien ou la déclaration n'ouvre que l'accès. | Le déclaré ne les a pas : il les note à la main, et ses notes ne suivent pas au rattachement.
+
+B production-comptable-du-cabinet.md 32 | écart | Mêmes états et même montant pour les deux, sur la ligne d'échéance de la société. | États réservés au dossier du cabinet.
+
+B production-comptable-du-cabinet.md 33 | écart | Mettre l'échéance passée dans l'« À faire » du comptable des deux cas, « Bonjour » compris pour le déclaré. | Le déclaré n'a qu'un message sur la page « Impôts et taxes ».
+
+B production-comptable-du-cabinet.md 33 | copie | Retirer la remise : la société lit la ligne elle-même, avec le nom du cabinet comme auteur. | Copie entre dossier et société (échéance rangée deux fois), même hors rattachement.
+
+B production-comptable-du-cabinet.md 36 | différence admise 1 | Rien : la révision visée est une méthode du cabinet, l'attestation demande un signataire vérifié. | Attestation d'un cabinet vérifié.
+
+B production-comptable-du-cabinet.md 37 | copie | En « Tenue dans PILIQI », ne pas copier comptes annuels, liasse, FEC ni dépôt noté, qui sont déjà à la société : la remise ne fait que les marquer remis ; la copie ne reste que pour ce que le cabinet produit dans son dossier. | Ce qui est à la société doit être rangé une seule fois, même hors rattachement.
+
+B production-comptable-du-cabinet.md 37 | différence admise 1 | Rien. | Plaquette avec attestation, couverture et modèle du cabinet.
+
+B production-comptable-du-cabinet.md 38 | différence admise 1 | Rien. | « Tenue par mon cabinet » et attestation.
+
+B production-comptable-du-cabinet.md 39 | écart | Le cabinet lié note le dépôt sur l'échéance de la société, comme le déclaré, sans note dans le dossier ni remise. | Le même geste est rangé à deux endroits.
+
+B production-comptable-du-cabinet.md 40 | différence admise 2 | Rien. | Honoraires.
+
+B production-comptable-du-cabinet.md 41 | différence admise 2 | Rien. | Honoraires.
+
+B production-comptable-du-cabinet.md 42 | différence admise 2 | Rien ; la partie sur le départ n'est pas relevée. | Honoraires.
+
+B comptabilite.md 17 | différence admise 1 | Rien. | « Tenue par mon cabinet ».
+
+B comptabilite.md 21 | différence admise 2 | Rien ; le déclaré, seul, les a tous. | Rôles du dossier ; « sans signataire valable » tient au cabinet vérifié.
+
+B comptabilite.md 26 | copie | Retirer « ou copiée » quand la CA3 sera rangée une seule fois dans la société : l'écriture naît à la CA3 notée ou acceptée. | Dépend de la copie de la CA3 (declaration-de-tva.md, ligne 28).
+
+B comptabilite.md 27 | différence admise 2 | Rien. | Seul l'assistant diffère, rôle du dossier.
+
+B comptabilite.md 39 | différence admise 2 | Rien. | Plan standard, méthode du cabinet, pour la seule « Tenue par mon cabinet ».
+
+B comptabilite.md 52 | copie | Une seule CA3 dans la société : l'écriture se tire de la CA3 notée ou acceptée, sans « copiée ». | Dépend de la copie de la CA3.
+
+B comptabilite.md 76 | différence admise 1 | Rien. | « Tenue par mon cabinet ».
+
+B comptabilite-cloture-banque-et-tresorerie.md 16 | écart | Dire « par qui tient la comptabilité, cabinet lié compris » : mêmes PDF sans bloc de signature. | La phrase oublie le cabinet lié, qui tient aussi la comptabilité de la société.
+
+B comptabilite-cloture-banque-et-tresorerie.md 16 | différence admise 1 | Rien : seule l'attestation d'un signataire vérifié s'ajoute pour le cabinet. | Attestation réservée à un cabinet vérifié.
+
+B comptabilite-cloture-banque-et-tresorerie.md 20 | différence admise 1 | Rien. | « Tenue par mon cabinet ».
+
+B comptabilite-cloture-banque-et-tresorerie.md 23 | copie | Le cabinet lié note sur la même ligne de la société que le déclaré ; retirer la remise. | Deux rangements et une copie pour le même geste.
+
+B comptabilite-cloture-banque-et-tresorerie.md 47 | différence admise 2 | Rien. | Cycles et visas : méthodes de révision du cabinet.
+
+B comptabilite-cloture-banque-et-tresorerie.md 51 | écart | La page montre les échéances de la société, une seule table, que le cabinet lié ou le déclaré tient. | Pour le cabinet ce sont des remises, pour le déclaré des notes.
+
+B comptabilite-cloture-banque-et-tresorerie.md 52 | écart | Mêmes échéances, nées des régimes, mêmes états et mêmes gestes pour les deux (voir production, lignes 31 à 33). | Le déclaré note à la main ce que le cabinet reçoit tout prêt.
+
+B comptabilite-cloture-banque-et-tresorerie.md 53 | écart | Une seule table des estimations dans la société, écrite par le cabinet lié ou le déclaré, avec la même phrase et l'auteur ; retirer la remise (missions-du-cabinet.md, ligne 45). | Remise d'un côté, note de l'autre.
+
+B comptabilite-cloture-banque-et-tresorerie.md 54 | écart | Montrer la ligne 32 de la CA3 préparée, par le cabinet lié ou le déclaré. | Le déclaré ne prépare pas la CA3 (declaration-de-tva.md, ligne 27).
+
+B comptabilite-cloture-banque-et-tresorerie.md 55 | écart | Écrire « à la fin d'un lien ou d'une déclaration ». | La fin de la déclaration n'est pas nommée.
+
+B comptabilite-cloture-banque-et-tresorerie.md 59 | écart | Écrire « à la fin d'un lien ou d'une déclaration ». | La fin de la déclaration n'est pas nommée.
+
+B charges-et-tva.md 17 | différence admise 1 | Rien : la condition du signataire valable tient au cabinet vérifié. | Signataire vérifié d'un cabinet.
+
+B charges-et-tva.md 20 | différence admise 2 | Rien. | Rôles du dossier.
+
+B charges-et-tva.md 94 | différence admise 1 | Rien. | État et signataire du cabinet vérifié.
+
+B prorata-et-credit-de-tva.md 33 | copie | Une seule CA3 dans la société : retirer « copiée » et « une copie qui remplace une note » ; la préparation vaut pour le cabinet lié et le déclaré. | Dépend de la copie de la CA3.
+
+B prorata-et-credit-de-tva.md 34 | écart | Refuser de même dans la CA3 préparée par le déclaré. | Préparation réservée au cabinet lié ; « copiée » dépend aussi de la copie de la CA3.
+
+B prorata-et-credit-de-tva.md 44 | écart | Comparer dès que la comptabilité, de la société ou du dossier, a cette déclaration, et montrer l'écart au comptable des deux cas. | Le déclaré, qui tient la comptabilité de la société, n'a pas ce contrôle.
+
+B declaration-de-tva.md 22 | écart | Ouvrir « préparer » et « envoyer pour accord » au déclaré sur la page « TVA », comme au cabinet dans l'onglet du dossier. | La préparation ne demande pas de cabinet vérifié.
+
+B declaration-de-tva.md 22 | différence admise 1 | Rien pour la télétransmission. | Télétransmission sous mandat d'un signataire vérifié.
+
+B declaration-de-tva.md 24 | écart | Montrer la CA3 de la période, ses lignes et ses étapes avec un comptable lié ou déclaré (sans l'étape de télétransmission pour le déclaré). | Le déclaré n'a ni CA3 préparée ni lignes expliquées.
+
+B declaration-de-tva.md 27 | écart | Dire « l'expert-comptable de la société, cabinet lié ou déclaré, prépare la CA3 », rangée dans la société ; le déclaré la dépose hors de PILIQI puis la note. | cabinets.md, lignes 15 et 16, ne réserve au cabinet que la télétransmission.
+
+B declaration-de-tva.md 27 | différence admise 1 | Rien. | Télétransmission sous mandat d'un signataire vérifié.
+
+B declaration-de-tva.md 28 | copie | Ranger la CA3 une seule fois dans la société (préparation, circuit, accusé) ; le cabinet la lit par son lien, aucune copie. | Copie qui ne vient pas du rattachement, mais contraire à « rangé une seule fois » ; point à trancher avec l'éditeur.
+
+B declaration-de-tva.md 29 | différence admise 1 | Rien. | Télétransmission.
+
+B declaration-de-tva.md 31 | différence admise 1 | Rien : le refus porte sur la télétransmission. | Mandat du signataire.
+
+B declaration-de-tva.md 32 | écart | Même garde pour la préparation par le déclaré. | Suit l'ouverture de la préparation (ligne 27).
+
+B declaration-de-tva.md 33 | écart | Même circuit pour les deux ; pour le déclaré, après l'accord, « déposée hors de PILIQI » par la note. | Circuit réservé au cabinet lié.
+
+B declaration-de-tva.md 36 | écart | Le propriétaire donne aussi son accord, ou pose une question, sur la CA3 préparée par le déclaré. | Suit l'ouverture de la préparation (ligne 27).
+
+B declaration-de-tva.md 36 | différence admise 1 | Rien : la télétransmission reste au cabinet. | Télétransmission.
+
+B declaration-de-tva.md 37 | différence admise 2 | Rien. | Rôles du dossier.
+
+B declaration-de-tva.md 38 | écart | Dire « le comptable la recalcule » : même règle pour la CA3 préparée par le déclaré. | Suit l'ouverture de la préparation.
+
+B declaration-de-tva.md 40 | différence admise 1 | Rien. | Télétransmission.
+
+B declaration-de-tva.md 42 | différence admise 1 | Rien pour le circuit télétransmis ; le déclaré corrige par une nouvelle note. | Télétransmission.
+
+B declaration-de-tva.md 43 | copie | La CA3 acceptée de la période est la ligne de la société elle-même ; les précédentes restent, « Remplacée ». | Dépend de la copie de la ligne 28.
+
+B declaration-de-tva.md 46 | différence admise 1 | Rien. | Télérèglement joint à une CA3 télétransmise.
+
+B declaration-de-tva.md 47 | écart | Signaler le changement de la même façon aux deux comptables, dans le fil commun et l'« À faire ». | cabinets.md, ligne 67, met le message dans le fil du dossier pour le cabinet, et dans le seul « À faire » pour le déclaré.
+
+B declaration-de-tva.md 52 | écart | Permettre la note d'une CA3 déposée hors de PILIQI avec un cabinet lié aussi (rôles qui préparent la TVA). | Noter ne demande aucun cabinet vérifié ; point à trancher.
+
+B declaration-de-tva.md 53 | écart | Ajouter le cabinet lié : après le rattachement, il doit pouvoir corriger par une nouvelle note la CA3 notée par le déclaré. | Après le rattachement, personne au cabinet ne peut corriger ces notes ; point à trancher.
+
+B declaration-de-tva.md 66 | écart | Dire « que le comptable saisit » : cabinet lié ou déclaré. | Suit l'ouverture de la préparation.
+
+B declaration-de-tva.md 74 | écart | La CA3 préparée par l'un ou l'autre comptable reprend ces écritures, saisies et lettrées dans la comptabilité de la société ou du dossier. | Les écritures du déclaré ne sont reprises nulle part.
+
+B tva-exigible-et-regimes.md 30 | écart | Dire « le lettrage de qui tient la comptabilité ». | Le lettrage du déclaré, dans la société, n'est pas nommé.
+
+B tva-exigible-et-regimes.md 70 | copie | Dire « déposée ou notée » une fois la CA3 rangée une seule fois dans la société. | Dépend de la copie de la CA3.
+
+B achats-et-stock.md 68 | écart | Écrire « ni un cabinet lié ni l'expert-comptable de la société ne l'ont jamais ». | Seul le cabinet lié est nommé (cabinets.md, lignes 60 et 61, refuse les deux).
+
+B facture-electronique.md 48 | différence admise 2 | Rien. | Honoraires du cabinet inscrit.
+
+B facture-electronique.md 63 | écart | Dire « la CA3 du comptable » et « le lettrage de qui tient la comptabilité ». | Le déclaré n'est pas nommé.
+

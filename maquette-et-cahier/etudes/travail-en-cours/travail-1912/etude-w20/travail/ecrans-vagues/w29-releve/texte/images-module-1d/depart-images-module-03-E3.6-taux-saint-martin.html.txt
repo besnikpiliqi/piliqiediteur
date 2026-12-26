@@ -1,0 +1,90 @@
+Nouveau produit
+Annotation de maquette · ne se code pas
+Ajout · E3.6 · Dans un établissement de Saint-Martin : les taux de la TGCA, 4 % par défaut, 2 % pour des travaux de logements abordables.
+Ajout · l'écran existant garde son aspect, figé tel qu'il est dans la maquette actuelle ; seuls les blocs encadrés en pointillés s'y ajoutent.
+Note · l'établissement de cette image est fictif : le bandeau reprend la page de la maquette, avec son nom changé.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Marigot · Rue de la République
+MT Marigot · Rue de la République MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Créer
+Nouveau produit
+[CHAMP ]
+Produit
+Référence [CHAMP ] Laissez vide pour une référence générée automatiquement.
+Code-barres [CHAMP ]
+Nom * [CHAMP ]
+Taille [CHAMP ]
+Couleur [CHAMP ]
+Prix
+Prix de vente TTC * [CHAMP ] €
+TGCA (%) *
+4 %
+2 %
+Taux de la TGCA de Saint-Martin : 4 % par défaut ; 2 % seulement pour des travaux qui accroissent le parc de logements abordables, avec la qualification du logement.
+CMUP HT
+—
+Le coût moyen unitaire pondéré, recalculé à chaque facture d'achat validée.
+Stock
+[CASE cochee] Suivre le stock
+Seuil d'alerte [CHAMP 3] Une alerte part quand le stock descend à ce niveau.
+Fournisseur
+Aucun
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Celui de sa dernière facture d'achat validée ; vous pouvez le changer.
+Stock actuel
+0
+Il ne se modifie pas ici : il bouge par les factures d'achat, l'inventaire d'ouverture, les ventes et les avoirs.
+Créer
+Annuler

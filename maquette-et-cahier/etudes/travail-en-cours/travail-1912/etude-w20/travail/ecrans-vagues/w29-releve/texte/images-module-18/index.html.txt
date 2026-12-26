@@ -1,0 +1,1670 @@
+Partie 18 · images
+Partie 18 · paie, juridique, impôt sur les sociétés et foyer fiscal
+101 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (404 images, au facteur 2, plus 140 images « Tel qu'il est ») : 32 écrans du cabinet modernisés, 10 ajouts aux écrans de la société, 28 corrections proposées, 29 écrans nouveaux et 2 questions ouvertes. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Écrans du cabinet modernisés
+R18.1 · Onglet « Conseil et IS » du dossier
+R18.2 · Onglet « Paie et DSN » du dossier
+R18.3 · Onglet « Juridique » du dossier
+R18.4 · Page « Juridique » du portefeuille
+Ajouts aux écrans existants
+E18.1 · « Paie » de « Mon cabinet » (095)
+E18.2 · « Juridique » de « Mon cabinet » (096)
+E18.3 · « Rémunérations » (084)
+E18.4 · « Associés et dividendes » (085)
+Corrections proposées
+E18.1 · « Paie » de « Mon cabinet » (095)
+E18.2 · « Juridique » de « Mon cabinet » (096)
+E18.3 · « Rémunérations » (084)
+F18.2 · Tâche de DSN et paie montrées au chef de mission (parties 13 et 16)
+F18.3 · Onglets « Paie et DSN » et « Juridique » offerts à tout rôle (partie 16)
+F18.14 · DSN « déposée par le cabinet · prélèvement automatique » (parties 13, 15, 16 et 17)
+F18.9 · Bulletins « publiés » (parties 15 à 17)
+F18.8 · Estimation de l'impôt sur les sociétés (083, partie 17)
+D6 · Signature de la lettre de mission (partie 17)
+Écrans nouveaux
+N18.1 · Déposer les pièces de paie
+N18.2 · Noter le dépôt de la DSN
+N18.3 · Décision, distribution et 2777
+N18.4 · Variables du mois
+N18.5 · « Rémunérations » de l'expert-comptable déclaré
+N18.6 · « Associés et dividendes » de l'expert-comptable déclaré
+N18.7 · Foyer fiscal d'un dirigeant
+N18.8 · Saisir l'écriture de paie
+N18.9 · Écriture d'affectation et de distribution
+Questions ouvertes
+Q18.2 · Qui dépose la DSN
+Q18.4 · Le foyer fiscal dans la société
+Écrans du cabinet modernisés
+Écrans de l'espace du cabinet, modernisés dans le style de la partie 17, avec toutes leurs fonctionnalités. Chaque page se compare à son image « Tel qu'il est ».
+R18.1 · Onglet « Conseil et IS » du dossier : L'estimation de l'impôt sur les sociétés (120 et ses jumeaux), les notes de conseil, et ce que valent les trois onglets de mission : rôle, lettre de mission, partage, lien terminé.
+Conseil et IS · estimation préparée
+Modernisé R18.1-conseil-et-is-estimation-preparee
+Conseil et IS · estimation préparée (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-conseil-et-is-estimation-preparee
+Clair · 1280 px
+Clair · 390 px
+Notes de conseil · en cours de modification · PILIQI
+Nouveau N18.1-notes-conseil-cours-modification
+Notes en cours de modification : la page « Conseil et IS » du dossier 0427 quand « Modifier les notes » est ouvert : le texte des notes de conseil devient modifiable, avec « Enregistrer les notes » et « Annuler » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0427 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0427-paul-r
+L'onglet « Juridique » du dossier 0427 Atelier Morel, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0427 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0427-paul-r
+L'onglet « Paie et DSN » du dossier 0427 Atelier Morel, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Notes de conseil · en cours de enregistrées · PILIQI
+Nouveau N18.1-notes-conseil-cours-modification-apres
+Notes enregistrées : la page « Conseil et IS » du dossier 0427 quand « Modifier les notes » est ouvert : les notes enregistrées remplacent les précédentes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conseil et IS · taux normal, conditions non cochées
+Modernisé R18.1-conseil-et-is-taux-normal-conditions-non-cochees
+Conseil et IS · taux normal, conditions non cochées (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-conseil-et-is-taux-normal-conditions-non-cochees
+Clair · 1280 px
+Clair · 390 px
+Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice
+Modernisé R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice
+Conseil et IS · Hôtel des Tilleuls, vu par la collaboratrice (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-conseil-et-is-hotel-des-tilleuls-collaboratrice
+Clair · 1280 px
+Clair · 390 px
+Juridique · 0512 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0512-ines-b
+L'onglet « Juridique » du dossier 0512 Hôtel des Tilleuls, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0512 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0512-ines-b
+L'onglet « Paie et DSN » du dossier 0512 Hôtel des Tilleuls, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conseil et IS · les acomptes versés couvrent l'impôt
+Modernisé R18.1-conseil-et-is-dispense-du-4e-acompte
+Conseil et IS · les acomptes versés couvrent l'impôt (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-conseil-et-is-dispense-du-4e-acompte
+Clair · 1280 px
+Clair · 390 px
+Juridique · 0633 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0633-paul-r
+L'onglet « Juridique » du dossier 0633 Lebrun Mobile, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0633 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0633-paul-r
+L'onglet « Paie et DSN » du dossier 0633 Lebrun Mobile, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conseil et IS · estimation remise au client
+Modernisé R18.1-conseil-et-is-estimation-remise
+Conseil et IS · estimation remise au client (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-conseil-et-is-estimation-remise
+Clair · 1280 px
+Clair · 390 px
+Conseil et IS · dossier non lié
+Modernisé R18.1-conseil-et-is-dossier-non-lie
+Conseil et IS · dossier non lié (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-conseil-et-is-dossier-non-lie
+Clair · 1280 px
+Clair · 390 px
+Onglets · la lettre de mission ne prévoit pas le conseil
+Modernisé R18.1-onglets-lettre-de-mission-sans-conseil
+Onglets · la lettre de mission ne prévoit pas le conseil (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-lettre-de-mission-sans-conseil
+Clair · 1280 px
+Clair · 390 px
+Juridique · 0702 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0702-paul-r
+L'onglet « Juridique » du dossier 0702 Maison Ferrand, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0702 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0702-paul-r
+L'onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Onglets · le client ne partage pas sa paie
+Modernisé R18.1-onglets-partage-ferme-paie
+Onglets · le client ne partage pas sa paie (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-partage-ferme-paie
+Clair · 1280 px
+Clair · 390 px
+Onglets · la lettre de mission ne prévoit pas la paie
+Modernisé R18.1-onglets-lettre-de-mission-sans-paie
+Onglets · la lettre de mission ne prévoit pas la paie (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-lettre-de-mission-sans-paie
+Clair · 1280 px
+Clair · 390 px
+Juridique · 0633 · Claire D. · mission non prévue
+Nouveau R18.1-onglets-sans-mission-juridique-0633-claire-d
+L'onglet « Juridique » du dossier 0633 Lebrun Mobile, ouvert par Claire D., propriétaire du cabinet, signataire : la lettre de mission ne prévoit pas le juridique, rien du client ne se lit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Onglets · la lettre de mission ne prévoit pas le juridique
+Modernisé R18.1-onglets-lettre-de-mission-sans-juridique
+Onglets · la lettre de mission ne prévoit pas le juridique (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-lettre-de-mission-sans-juridique
+Clair · 1280 px
+Clair · 390 px
+Conseil et IS · 0633 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0633-marc-l
+L'onglet « Conseil et IS » du dossier 0633 Lebrun Mobile, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0633 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0633-marc-l
+L'onglet « Paie et DSN » du dossier 0633 Lebrun Mobile, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Onglets · le client ne partage pas son juridique
+Modernisé R18.1-onglets-partage-ferme-juridique
+Onglets · le client ne partage pas son juridique (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-partage-ferme-juridique
+Clair · 1280 px
+Clair · 390 px
+Conseil et IS · 0512 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0512-marc-l-juriste
+L'onglet « Conseil et IS » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0512 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste
+L'onglet « Paie et DSN » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Onglets · le lien est terminé
+Modernisé R18.1-onglets-lien-termine
+Onglets · le lien est terminé (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-lien-termine
+Clair · 1280 px
+Clair · 390 px
+Paie et DSN · 0731 · Claire D. · lien terminé
+Nouveau R18.1-onglets-lien-termine-paie-0731-claire-d
+L'onglet « Paie et DSN » du dossier 0731 Café Rivoli, ouvert par Claire D., propriétaire du cabinet, signataire : le lien avec le client a pris fin le 30/11/2027, sa paie ne se lit plus ici. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Onglets · dossier sans signataire
+Modernisé R18.1-onglets-dossier-sans-signataire
+Onglets · dossier sans signataire (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-dossier-sans-signataire
+Clair · 1280 px
+Clair · 390 px
+Conseil et IS · 0702 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0702-marc-l
+L'onglet « Conseil et IS » du dossier 0702 Maison Ferrand, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0702 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0702-marc-l
+L'onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Onglets · société suspendue
+Modernisé R18.1-onglets-societe-suspendue
+Onglets · société suspendue (R18.1). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-societe-suspendue
+Clair · 1280 px
+Clair · 390 px
+Onglets · sans rôle dans le dossier : page introuvable
+Modernisé R18.1-onglets-sans-role-page-introuvable
+Page introuvable pour un membre sans rôle dans le dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.1-onglets-sans-role-page-introuvable
+Clair · 1280 px
+Clair · 390 px
+R18.2 · Onglet « Paie et DSN » du dossier : Les pièces de paie déposées, les totaux repris du journal, l'état de la DSN et les variables du mois (222 et ses jumeaux).
+Paie et DSN · DSN de novembre à déposer
+Modernisé R18.2-paie-et-dsn-dsn-a-deposer
+Paie et DSN · DSN de novembre à déposer (R18.2). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.2-paie-et-dsn-dsn-a-deposer
+Clair · 1280 px
+Clair · 390 px
+Juridique · 0427 · Sarah V. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0427-sarah-v
+L'onglet « Juridique » du dossier 0427 Atelier Morel, ouvert par Sarah V., assistante et gestionnaire de paie : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Compte rendu de DSN · aperçu · PILIQI
+Nouveau N18.2-apercu-compte-rendu-dsn-pdf
+Aperçu du compte rendu de DSN : la fenêtre de lecture qui s'ouvre depuis « Ouvrir le compte rendu » de « DSN des mois passés », au-dessus de « Paie et DSN » du dossier 0427 : le compte rendu en PDF de la DSN d'octobre 2027, déposée le 12/11/2027 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · DSN déposée et notée
+Modernisé R18.2-paie-et-dsn-dsn-deposee
+Paie et DSN · DSN déposée et notée (R18.2). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.2-paie-et-dsn-dsn-deposee
+Clair · 1280 px
+Clair · 390 px
+Paie et DSN · DSN rejetée
+Modernisé R18.2-paie-et-dsn-dsn-rejetee
+Paie et DSN · DSN rejetée (R18.2). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.2-paie-et-dsn-dsn-rejetee
+Clair · 1280 px
+Clair · 390 px
+Paie et DSN · un dépôt remplace le précédent
+Modernisé R18.2-paie-et-dsn-depot-remplace
+Paie et DSN · un dépôt remplace le précédent (R18.2). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.2-paie-et-dsn-depot-remplace
+Clair · 1280 px
+Clair · 390 px
+Paie et DSN · établissements employeurs
+Modernisé R18.2-paie-et-dsn-etablissements-employeurs
+Paie et DSN · établissements employeurs (R18.2). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.2-paie-et-dsn-etablissements-employeurs
+Clair · 1280 px
+Clair · 390 px
+Paie et DSN · aucune paie ce mois
+Modernisé R18.2-paie-et-dsn-aucune-paie
+Paie et DSN · aucune paie ce mois (R18.2). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.2-paie-et-dsn-aucune-paie
+Clair · 1280 px
+Clair · 390 px
+Conseil et IS · 0641 · Sarah V. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0641-sarah-v
+L'onglet « Conseil et IS » du dossier 0641 Mobile Express, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0641 · Sarah V. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0641-sarah-v
+L'onglet « Juridique » du dossier 0641 Mobile Express, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · propriétaire sans rôle de paie
+Modernisé R18.2-paie-et-dsn-proprietaire-sans-role
+Paie et DSN · propriétaire sans rôle de paie (R18.2). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.2-paie-et-dsn-proprietaire-sans-role
+Clair · 1280 px
+Clair · 390 px
+Juridique · 0641 · Claire D. · lecture seule
+Nouveau R18.1-onglets-proprietaire-juridique-0641-claire-d
+Le juridique du dossier 0641 Mobile Express lu par Claire D., propriétaire du cabinet, chef de mission : la vie sociale, les associés et les réglages, sans aucun geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0641 · Claire D. · récépissé en lecture
+Nouveau R18.1-onglets-proprietaire-juridique-0641-claire-d-recepisse
+Le récépissé du dépôt des comptes 2026 du dossier 0641 Mobile Express, ouvert en lecture par Claire D., propriétaire du cabinet, chef de mission, avec « Fermer » seulement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0641 · Claire D. · décision en lecture
+Nouveau R18.1-onglets-proprietaire-juridique-0641-claire-d-decision
+La décision des associés du 25/06/2027 du dossier 0641 Mobile Express, ouverte en lecture par Claire D., propriétaire du cabinet, chef de mission : le PDF déposé, avec « Fermer » seulement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+R18.3 · Onglet « Juridique » du dossier : Approbation des comptes, décisions des associés, dividendes et formalités (226 et ses jumeaux).
+Juridique · comptes 2027 à approuver
+Modernisé R18.3-juridique-comptes-a-approuver
+Juridique · comptes 2027 à approuver (R18.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.3-juridique-comptes-a-approuver
+Clair · 1280 px
+Clair · 390 px
+Conseil et IS · 0641 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0641-marc-l
+L'onglet « Conseil et IS » du dossier 0641 Mobile Express, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0641 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0641-marc-l
+L'onglet « Paie et DSN » du dossier 0641 Mobile Express, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Décision des associés déposée · aperçu · PILIQI
+Nouveau N18.3-apercu-document-juridique-depose-recepisse-depot
+Aperçu d'un document juridique déposé : la fenêtre de lecture qui s'ouvre depuis « Ouvrir la décision » de « Vie sociale », au-dessus de « Juridique » du dossier 0641 : la décision signée des associés, en PDF Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · décision des associés déposée
+Modernisé R18.3-juridique-comptes-approuves
+Juridique · décision des associés déposée (R18.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.3-juridique-comptes-approuves
+Clair · 1280 px
+Clair · 390 px
+Conseil et IS · 0427 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0427-marc-l
+L'onglet « Conseil et IS » du dossier 0427 Atelier Morel, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0427 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0427-marc-l
+L'onglet « Paie et DSN » du dossier 0427 Atelier Morel, ouvert par Marc L., juriste : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · le délai d'approbation est passé
+Modernisé R18.3-juridique-delai-passe
+Juridique · le délai d'approbation est passé (R18.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.3-juridique-delai-passe
+Clair · 1280 px
+Clair · 390 px
+Juridique · dividendes décidés, payés et 2777 déposées
+Modernisé R18.3-juridique-distribution
+Juridique · dividendes décidés, payés et 2777 déposées (R18.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.3-juridique-distribution
+Clair · 1280 px
+Clair · 390 px
+Juridique · noter une distribution
+Modernisé R18.3-juridique-fenetre-distribution
+Juridique · noter une distribution (R18.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.3-juridique-fenetre-distribution
+Clair · 1280 px
+Clair · 390 px
+Juridique · associé unique et dirigeant
+Modernisé R18.3-juridique-associe-unique-dirigeant
+Juridique · associé unique et dirigeant (R18.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.3-juridique-associe-unique-dirigeant
+Clair · 1280 px
+Clair · 390 px
+Juridique · programmer l'approbation des comptes
+Modernisé R18.3-juridique-fenetre-programmer
+Juridique · programmer l'approbation des comptes (R18.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.3-juridique-fenetre-programmer
+Clair · 1280 px
+Clair · 390 px
+Juridique · noter une formalité
+Modernisé R18.3-juridique-fenetre-formalite
+Juridique · noter une formalité (R18.3). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.3-juridique-fenetre-formalite
+Clair · 1280 px
+Clair · 390 px
+R18.4 · Page « Juridique » du portefeuille : Les dossiers du juriste ou du signataire, leur « À faire » (229).
+Juridique du portefeuille · vu par un juriste
+Modernisé R18.4-juridique-portefeuille-juriste
+Page « Juridique » (229) du menu du cabinet, vue par Marc L., juriste : quatre dossiers (0633 Lebrun Mobile retiré : sa lettre de mission ne prévoit pas le juridique, selon QW26a-1), jamais 0655 Troc Multimédia, où il n'a aucun rôle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.4-juridique-portefeuille-juriste
+Clair · 1280 px
+Clair · 390 px
+Juridique du portefeuille · vu par la propriétaire
+Modernisé R18.4-juridique-portefeuille-signataire
+229, vue par Claire D., propriétaire et signataire : tous les dossiers, un état par ligne, sa qualité sur chacun. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R18.4-juridique-portefeuille-signataire
+Clair · 1280 px
+Clair · 390 px
+Ajouts aux écrans existants
+Écran de la société gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ».
+E18.1 · « Paie » de « Mon cabinet » (095) : L'écran de la société gardé tel quel ; en liseré, les variables, les pièces déposées et la DSN à noter.
+Paie · absences, entrées et sorties
+Ajout E18.1-paie-variables-absences-entrees-sorties
+095 Paie : variables de décembre avec la nature des absences, les entrées et les sorties. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.1-paie-variables-absences-entrees-sorties
+Clair · 1280 px
+Clair · 390 px
+Paie · pièces déposées, DSN à déposer
+Ajout E18.1-paie-pieces-deposees-et-dsn-a-deposer
+095 Paie : les pièces de novembre déposées par le cabinet et la DSN à noter. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.1-paie-pieces-deposees-et-dsn-a-deposer
+Clair · 1280 px
+Clair · 390 px
+Pièce de paie déposée · aperçu · PILIQI
+Nouveau N18.1-apercu-piece-paie-deposee-bulletins-journal-paie
+Aperçu d'une pièce de paie déposée : la fenêtre de lecture qui s'ouvre depuis « Ouvrir » de « Pièces de paie de novembre », vue par J. Morel : ici le journal de paie de novembre 2027, d'où sont repris les montants de chaque salarié Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie · DSN déposée et historique
+Ajout E18.1-paie-dsn-deposee-et-historique
+095 Paie : la DSN de novembre notée et l'historique des DSN. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.1-paie-dsn-deposee-et-historique
+Clair · 1280 px
+Clair · 390 px
+Paie · compte rendu de la DSN
+Nouveau E18.1-apercu-compte-rendu-dsn-societe
+La DSN de novembre 2027 déposée le 13/12/2027 : mois, établissement, « Notée par Sarah V., au titre du mandat de Claire D. », compte rendu en PDF, aucun numéro de sécurité sociale. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E18.2 · « Juridique » de « Mon cabinet » (096) : L'écran de la société gardé tel quel ; en liseré, la décision déposée, les formalités et le délai passé.
+Juridique · décision déposée et formalités
+Ajout E18.2-juridique-decision-deposee-et-formalites
+096 Juridique : décision signée déposée et formalités notées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.2-juridique-decision-deposee-et-formalites
+Clair · 1280 px
+Clair · 390 px
+Juridique · décision des associés
+Nouveau E18.2-apercu-document-juridique-depose-societe
+La décision signée du 24/06/2027 en PDF, déposée par Marc L. le 25/06/2027, avec le récépissé de dépôt des comptes au greffe listé comme autre pièce ; aucun registre légal. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une formalité · Juridique · PILIQI
+Nouveau N18.2-fenetre-noter-formalite-cote-societe
+Noter une formalité : la fenêtre qui s'ouvre depuis « Noter une formalité » de « Formalités » de « Juridique » de « Mon cabinet », vue par J. Morel, propriétaire : la formalité, la date de son dépôt et son récépissé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Formalité notée · Juridique · PILIQI
+Nouveau N18.2-fenetre-noter-formalite-cote-societe-apres
+Formalité notée : « Formalités » de « Juridique » après « Noter la formalité » : la ligne « Bénéficiaires effectifs » porte sa date et son récépissé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · le délai est passé
+Ajout E18.2-juridique-delai-passe
+096 Juridique : message du délai passé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.2-juridique-delai-passe
+Clair · 1280 px
+Clair · 390 px
+E18.3 · « Rémunérations » (084) : L'écran de la société gardé tel quel ; en liseré, les pièces de paie et les DSN.
+Rémunérations · pièces de paie et DSN
+Ajout E18.3-remunerations-pieces-et-dsn
+084 Rémunérations : pièces de paie déposées et DSN à noter, sur Troc Multimédia. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.3-remunerations-pieces-et-dsn
+Clair · 1280 px
+Clair · 390 px
+Juridique de Mon cabinet · J. Masson · PILIQI
+Nouveau N18.3-juridique-espace-jm-j-masson-proprietaire-sarl-t
+« Juridique » de l'espace de J. Masson, propriétaire : l'entrée « Juridique » de « Mon cabinet » ouverte par J. Masson, propriétaire : la vie sociale de SARL Troc Multimédia, lue dans la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations · paie faite par le cabinet
+Ajout E18.3-remunerations-atelier-morel
+084 Rémunérations : totaux du mois déposés par le cabinet, sur Atelier Morel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.3-remunerations-atelier-morel
+Clair · 1280 px
+Clair · 390 px
+E18.4 · « Associés et dividendes » (085) : L'écran de la société gardé tel quel ; en liseré, les décisions, la distribution et la 2777.
+Associés et dividendes · réglages et décisions
+Ajout E18.4-associes-et-dividendes-reglages-et-decisions
+085 Associés et dividendes : réglages juridiques et décisions déposées, sur Atelier Morel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.4-associes-et-dividendes-reglages-et-decisions
+Clair · 1280 px
+Clair · 390 px
+Modifier les réglages juridiques · PILIQI
+Nouveau N18.4-reglages-juridiques-societe-modification-associe
+Réglages juridiques en modification : la fenêtre qui s'ouvre depuis « Modifier les réglages » de « Associés et dividendes », vue par J. Morel, propriétaire : associé unique, dirigeant associé unique, délai des statuts, consultation écrite prévue Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Réglages juridiques enregistrés · PILIQI
+Nouveau N18.4-reglages-juridiques-societe-modification-associe-apres
+Réglages juridiques enregistrés : « Réglages juridiques » de « Associés et dividendes » après « Enregistrer les réglages » : « Consultation écrite ou acte signé prévu par les statuts » passe à « Oui » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Associés et dividendes · associé unique et dirigeant
+Ajout E18.4-associes-et-dividendes-associe-unique
+085 Associés et dividendes : associé unique, dépôt valant approbation, sur Troc Multimédia. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.4-associes-et-dividendes-associe-unique
+Clair · 1280 px
+Clair · 390 px
+Associés et dividendes · distribution et 2777
+Ajout E18.4-associes-et-dividendes-distribution-et-2777
+085 Associés et dividendes : distribution payée et 2777 déposées, sur Hôtel des Tilleuls. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.4-associes-et-dividendes-distribution-et-2777
+Clair · 1280 px
+Clair · 390 px
+Juridique de Mon cabinet · S. Renaud · PILIQI
+Nouveau N18.4-juridique-espace-sr-s-renaud-proprietaire-sarl-h
+« Juridique » de l'espace de S. Renaud, propriétaire : l'entrée « Juridique » de « Mon cabinet » ouverte par S. Renaud, propriétaire : la vie sociale de SARL Hôtel des Tilleuls, lue dans la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corrections proposées
+Écrans de la maquette actuelle ou déjà dessinés (parties 13 à 17), gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à l'image de départ.
+E18.1 · « Paie » de « Mon cabinet » (095) : L'écran de la société gardé tel quel ; en liseré, les variables, les pièces déposées et la DSN à noter.
+Paie · correction des bulletins publiés
+Correction proposée E18.1-paie-correction
+095 Paie : correction des passages faux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.1-paie-correction
+Clair · 1280 px
+Clair · 390 px
+E18.2 · « Juridique » de « Mon cabinet » (096) : L'écran de la société gardé tel quel ; en liseré, la décision déposée, les formalités et le délai passé.
+Juridique · correction des registres et de la signature en ligne
+Correction proposée E18.2-juridique-correction
+096 Juridique : correction des passages faux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.2-juridique-correction
+Clair · 1280 px
+Clair · 390 px
+E18.3 · « Rémunérations » (084) : L'écran de la société gardé tel quel ; en liseré, les pièces de paie et les DSN.
+Rémunérations · correction du dépôt et du prélèvement
+Correction proposée E18.3-remunerations-correction
+084 Rémunérations : correction des états faux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.3-remunerations-correction
+Clair · 1280 px
+Clair · 390 px
+Rémunérations · correction de l'accès
+Correction proposée E18.3-remunerations-correction-acces
+084 Rémunérations : page introuvable pour un compte sans l'accès à tous les établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E18.3-remunerations-correction-acces
+Clair · 1280 px
+Clair · 390 px
+Juridique de Mon cabinet · N. Bernard · PILIQI
+Nouveau N18.3-juridique-espace-nb-n-bernard-administrateur-sas
+« Juridique » de l'espace de N. Bernard, administrateur : l'entrée « Juridique » de « Mon cabinet » ouverte par N. Bernard, administrateur : la vie sociale de SAS Atelier Morel, lue dans la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Associés et dividendes · N. Bernard · PILIQI
+Nouveau N18.3-associes-dividendes-espace-nb-n-bernard-administ
+« Associés et dividendes » de l'espace de N. Bernard, administrateur : l'entrée « Associés et dividendes » de « Finances » ouverte par N. Bernard, administrateur : les associés, les réglages juridiques, les décisions déposées et les dividendes de SAS Atelier Morel, en lecture Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F18.2 · Tâche de DSN et paie montrées au chef de mission (parties 13 et 16) : La DSN va au gestionnaire de paie et au signataire ; la paie et le juridique ne se lisent pas à tout rôle.
+Accueil du cabinet · chef de mission · correction
+Correction proposée F18.2-R13.2-accueil-chef-de-mission
+Correction de la page « R13.2-accueil-chef-de-mission » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.2-R13.2-accueil-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+F18.3 · Onglets « Paie et DSN » et « Juridique » offerts à tout rôle (partie 16) : Un onglet ne s'ouvre qu'aux rôles qui le lisent ; la même correction vaut pour chaque page d'un dossier.
+Fiche · chef de mission · correction
+Correction proposée F18.2-R16.2-fiche-chef-de-mission
+Correction de la page « R16.2-fiche-chef-de-mission » (partie 16). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.2-R16.2-fiche-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+Fiche · collaboratrice comptable · correction
+Correction proposée F18.2-R16.2-fiche-collaboratrice
+Correction de la page « R16.2-fiche-collaboratrice » (partie 16). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.2-R16.2-fiche-collaboratrice
+Clair · 1280 px
+Clair · 390 px
+Juridique · 0655 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0655-ines-b
+L'onglet « Juridique » du dossier 0655 Troc Multimédia, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0655 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0655-ines-b
+L'onglet « Paie et DSN » du dossier 0655 Troc Multimédia, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F18.14 · DSN « déposée par le cabinet · prélèvement automatique » (parties 13, 15, 16 et 17) : Une DSN est « à déposer », « déposée » ou « rejetée » ; PILIQI ne paie rien.
+Accueil du cabinet · propriétaire · correction
+Correction proposée F18.2-R13.1-accueil-proprietaire
+Correction de la page « R13.1-accueil-proprietaire » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.2-R13.1-accueil-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Revue de la vigilance · dossier 0427 · PILIQI
+Nouveau N18.2-revue-annuelle-vigilance-dossier
+Revue annuelle de la vigilance : la fenêtre qui s'ouvre depuis « Ouvrir » de « 1 vigilance à revoir » de « Mes signatures » à l'accueil de Claire D., propriétaire et signataire du dossier 0427 : identité du client, bénéficiaire effectif, niveau de risque, décision de garder la mission et date de la prochaine revue Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Revue de vigilance enregistrée · accueil · PILIQI
+Nouveau N18.2-revue-annuelle-vigilance-dossier-apres
+Revue de vigilance enregistrée : l'accueil du propriétaire après « Enregistrer la revue » : « 1 vigilance à revoir » quitte « Mes signatures », la revue datant la suivante au 03/12/2028 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil du cabinet · assistante · correction
+Correction proposée F18.2-R13.2-accueil-assistante-paie
+Correction de la page « R13.2-accueil-assistante-paie » (partie 13). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.2-R13.2-accueil-assistante-paie
+Clair · 1280 px
+Clair · 390 px
+À faire de l'accueil du cabinet · propriétaire · correction
+Correction proposée F18.2-R15.2-a-faire-du-cabinet
+Correction de la page « R15.2-a-faire-du-cabinet » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.2-R15.2-a-faire-du-cabinet
+Clair · 1280 px
+Clair · 390 px
+À faire du cabinet · filtré par dossier · correction
+Correction proposée F18.2-R15.2-a-faire-filtre-par-dossier
+Correction de la page « R15.2-a-faire-filtre-par-dossier » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.2-R15.2-a-faire-filtre-par-dossier
+Clair · 1280 px
+Clair · 390 px
+À traiter retiré : où va son contenu · correction
+Correction proposée F18.2-R15.2-a-traiter-retire
+Correction de la page « R15.2-a-traiter-retire » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.2-R15.2-a-traiter-retire
+Clair · 1280 px
+Clair · 390 px
+Déclarations (094) · correction
+Correction proposée F18.14-F17.20-094-declarations
+Correction de la page « F17.20-094-declarations » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.14-F17.20-094-declarations
+Clair · 1280 px
+Clair · 390 px
+Déclarations · accord donné, prélèvement prévu · correction
+Correction proposée F18.14-E17.1-declarations-accord-donne-et-prelevement-prevu
+Correction de la page « E17.1-declarations-accord-donne-et-prelevement-prevu » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.14-E17.1-declarations-accord-donne-et-prelevement-prevu
+Clair · 1280 px
+Clair · 390 px
+Déclarations · dépôt qui remplace, rectificative · correction
+Correction proposée F18.14-E17.1-declarations-depot-qui-remplace-et-rectificative
+Correction de la page « E17.1-declarations-depot-qui-remplace-et-rectificative » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.14-E17.1-declarations-depot-qui-remplace-et-rectificative
+Clair · 1280 px
+Clair · 390 px
+Déclarations · CA3 en attente de votre accord · correction
+Correction proposée F18.14-E17.1-declarations-en-attente-de-votre-accord
+Correction de la page « E17.1-declarations-en-attente-de-votre-accord » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.14-E17.1-declarations-en-attente-de-votre-accord
+Clair · 1280 px
+Clair · 390 px
+Déclarations · CA3 rejetée · correction
+Correction proposée F18.14-E17.1-declarations-rejetee-par-la-dgfip
+Correction de la page « E17.1-declarations-rejetee-par-la-dgfip » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.14-E17.1-declarations-rejetee-par-la-dgfip
+Clair · 1280 px
+Clair · 390 px
+Déclarations · CA3 télétransmise · correction
+Correction proposée F18.14-E17.1-declarations-teletransmise-par-le-partenaire-edi
+Correction de la page « E17.1-declarations-teletransmise-par-le-partenaire-edi » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.14-E17.1-declarations-teletransmise-par-le-partenaire-edi
+Clair · 1280 px
+Clair · 390 px
+F18.9 · Bulletins « publiés » (parties 15 à 17) : PILIQI ne calcule ni ne publie aucun bulletin : les pièces de paie se déposent.
+Synthèse · tenue par mon cabinet · correction
+Correction proposée F18.9-R16.1-synthese-tenue-par-mon-cabinet
+Correction de la page « R16.1-synthese-tenue-par-mon-cabinet » (partie 16). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.9-R16.1-synthese-tenue-par-mon-cabinet
+Clair · 1280 px
+Clair · 390 px
+Vue d'ensemble · Mon cabinet · correction · correction
+Correction proposée F18.9-F17.22-E15.1-088-vue-d-ensemble
+Correction de la page « F17.22-E15.1-088-vue-d-ensemble » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.9-F17.22-E15.1-088-vue-d-ensemble
+Clair · 1280 px
+Clair · 390 px
+Vue d'ensemble · correction · correction
+Correction proposée F18.9-F17.22-E15.1-088-cabinet-non-verifie
+Correction de la page « F17.22-E15.1-088-cabinet-non-verifie » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.9-F17.22-E15.1-088-cabinet-non-verifie
+Clair · 1280 px
+Clair · 390 px
+Poser une question sur cet écran · correction · correction
+Correction proposée F18.9-F17.22-F15.6-098-poser-une-question
+Correction de la page « F17.22-F15.6-098-poser-une-question » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.9-F17.22-F15.6-098-poser-une-question
+Clair · 1280 px
+Clair · 390 px
+Miroir · administrateur · correction · correction
+Correction proposée F18.9-F17.22-F15.7-098-administrateur
+Correction de la page « F17.22-F15.7-098-administrateur » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.9-F17.22-F15.7-098-administrateur
+Clair · 1280 px
+Clair · 390 px
+Juridique de Mon cabinet · R. Lambert · PILIQI
+Nouveau N18.9-juridique-espace-rl-r-lambert-administrateur-tou
+« Juridique » de l'espace de R. Lambert, administrateur de tous les établissements : l'entrée « Juridique » de « Mon cabinet » ouverte par R. Lambert, administrateur de tous les établissements : la vie sociale de SAS Atelier Morel, lue dans la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie de Mon cabinet · R. Lambert · PILIQI
+Nouveau N18.9-paie-espace-rl-r-lambert-administrateur-tous-eta
+« Paie » de l'espace de R. Lambert, administrateur de tous les établissements : l'entrée « Paie » de « Mon cabinet » ouverte par R. Lambert, administrateur de tous les établissements : les pièces de paie, la DSN du mois et les montants de chaque salarié de SAS Atelier Morel, lus dans la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Associés et dividendes · R. Lambert · PILIQI
+Nouveau N18.9-associes-dividendes-espace-rl-r-lambert-administ
+« Associés et dividendes » de l'espace de R. Lambert, administrateur de tous les établissements : l'entrée « Associés et dividendes » de « Finances » ouverte par R. Lambert, administrateur de tous les établissements : les associés, les réglages juridiques, les décisions déposées et les dividendes de SAS Atelier Morel, en lecture Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Bonjour J. Morel · correction
+Correction proposée F18.9-E15.7-075-mon-cabinet
+Correction de la page « E15.7-075-mon-cabinet » (partie 15). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.9-E15.7-075-mon-cabinet
+Clair · 1280 px
+Clair · 390 px
+F18.8 · Estimation de l'impôt sur les sociétés (083, partie 17) : La société lit l'estimation remise, jamais un calcul de PILIQI ; pas de taux réduit d'office.
+Impôts et taxes (083) · correction
+Correction proposée F18.8-F17.20-083-impots-et-taxes
+Correction de la page « F17.20-083-impots-et-taxes » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.8-F17.20-083-impots-et-taxes
+Clair · 1280 px
+Clair · 390 px
+Impôts et taxes (083) · Troc Multimédia · correction
+Correction proposée F18.8-F17.20-083-impots-et-taxes-troc-multimedia
+Correction de la page « F17.20-083-impots-et-taxes-troc-multimedia » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.8-F17.20-083-impots-et-taxes-troc-multimedia
+Clair · 1280 px
+Clair · 390 px
+Impôts et taxes · expert-comptable déclaré · correction
+Correction proposée F18.8-N17.10-impots-et-taxes-expert-comptable-declare
+Correction de la page « N17.10-impots-et-taxes-expert-comptable-declare » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.8-N17.10-impots-et-taxes-expert-comptable-declare
+Clair · 1280 px
+Clair · 390 px
+D6 · Signature de la lettre de mission (partie 17) : Avertissement de l'article 22 de l'ordonnance de 1945, sans bloquer.
+Lettre de mission · signer pour le cabinet · correction
+Correction proposée F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet
+Correction de la page « N17.6-lettre-de-mission-signer-pour-le-cabinet » (partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.6-N17.6-lettre-de-mission-signer-pour-le-cabinet
+Clair · 1280 px
+Clair · 390 px
+Écrans nouveaux
+Écrans qui n'existent pas encore : style de l'espace du cabinet ou de l'espace de la société, marque « Nouvel écran ».
+N18.1 · Déposer les pièces de paie : Le dépôt du gestionnaire de paie, du propriétaire et de l'expert-comptable déclaré ; l'écart entre le brut et le net ; le dépôt qui en remplace un autre.
+Paie · déposer les pièces du mois
+Nouvel écran N18.1-cabinet-deposer-les-pieces-de-paie
+Paie · déposer les pièces du mois Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie · écart entre le brut et le net
+Nouvel écran N18.1-cabinet-ecart-entre-le-brut-et-le-net
+Paie · écart entre le brut et le net Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie · le dépôt remplace le précédent
+Nouvel écran N18.1-cabinet-le-depot-remplace-le-precedent
+Paie · le dépôt remplace le précédent Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations · déposer les pièces du mois
+Nouvel écran N18.1-societe-deposer-les-pieces-de-paie
+N18.1 depuis « Rémunérations » (E18.3), vu par J. Masson, propriétaire de Troc Multimédia. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations · déposer les pièces du mois (expert-comptable déclaré)
+Nouvel écran N18.1-expert-comptable-deposer-les-pieces-de-paie
+N18.1 vu par Jean P., expert-comptable déclaré de Troc Multimédia : mêmes champs, mêmes gestes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N18.2 · Noter le dépôt de la DSN : Déposée ou rejetée, au titre du mandat du signataire ; sans signataire ; côté société et expert-comptable déclaré.
+DSN · noter le dépôt
+Nouvel écran N18.2-cabinet-noter-le-depot-de-la-dsn
+DSN · noter le dépôt Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+DSN · noter un rejet
+Nouvel écran N18.2-cabinet-dsn-rejetee
+DSN · noter un rejet Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+DSN · dossier sans signataire
+Nouvel écran N18.2-cabinet-dossier-sans-signataire
+DSN · dossier sans signataire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conseil et IS · 0702 · Sarah V. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0702-sarah-v
+L'onglet « Conseil et IS » du dossier 0702 Maison Ferrand, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0702 · Sarah V. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0702-sarah-v
+L'onglet « Juridique » du dossier 0702 Maison Ferrand, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0702 · Sarah V. · dossier sans signataire
+Nouveau R18.1-onglets-paie-0702-sarah-v
+L'onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Sarah V., gestionnaire de paie : la paie et la DSN de novembre d'un dossier sans signataire, aucune fenêtre ouverte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations · noter le dépôt de la DSN
+Nouvel écran N18.2-societe-noter-le-depot-de-la-dsn
+N18.2 vu par J. Masson, propriétaire de Troc Multimédia. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations · noter le dépôt de la DSN (expert-comptable déclaré)
+Nouvel écran N18.2-expert-comptable-noter-le-depot-de-la-dsn
+N18.2 vu par Jean P., expert-comptable déclaré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N18.3 · Décision, distribution et 2777 : Déposer la décision signée, noter la distribution, le paiement et la 2777.
+Juridique · déposer une décision, noter une distribution
+Nouvel écran N18.3-cabinet-deposer-une-decision-et-noter-une-distribution
+Juridique · déposer une décision, noter une distribution Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · noter le paiement et la 2777
+Nouvel écran N18.3-cabinet-noter-le-paiement-et-la-2777
+Juridique · noter le paiement et la 2777 Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Associés et dividendes · déposer une décision
+Nouvel écran N18.3-societe-deposer-une-decision
+N18.3 depuis « Associés et dividendes » (E18.4), vu par J. Masson, propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écriture d'affectation et de distribution · PILIQI
+Nouveau N18.3-ecriture-affectation-distribution-proposee-vue-s
+Écriture d'affectation et de distribution proposée : la fenêtre qui s'ouvre depuis « Saisir l'écriture » de « Déposer une décision signée », vue par J. Masson, propriétaire : l'écriture que PILIQI propose, la décision pour pièce Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écriture saisie au brouillard · PILIQI
+Nouveau N18.3-ecriture-affectation-distribution-proposee-vue-s-apres
+Écriture saisie au brouillard : la fenêtre « Déposer une décision signée » après « Saisir au brouillard » : le bouton « Saisir l'écriture » laisse place à la confirmation de l'écriture saisie au brouillard Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Associés et dividendes · noter le paiement et la 2777
+Nouvel écran N18.3-societe-noter-le-paiement-et-la-2777
+N18.3 vu par J. Masson, propriétaire : le paiement, la dispense et la 2777. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N18.4 · Variables du mois : La demande du cabinet, la réponse du propriétaire dans l'échange « Paie », et le compte « Paie » en lecture seule.
+Paie · demander les variables du mois
+Nouvel écran N18.4-cabinet-demander-les-variables-du-mois
+Paie · demander les variables du mois Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations · variables de décembre
+Nouvel écran N18.4-societe-variables-du-mois
+N18.4 vu par J. Masson, propriétaire de Troc Multimédia : il remplit les variables que le gestionnaire de paie demande. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie de Mon cabinet · J. Masson · PILIQI
+Nouveau N18.4-paie-espace-jm-j-masson-proprietaire-sarl-troc-m
+« Paie » de l'espace de J. Masson, propriétaire : l'entrée « Paie » de « Mon cabinet » ouverte par J. Masson, propriétaire : les pièces de paie, la DSN du mois et les montants de chaque salarié de SARL Troc Multimédia, lus dans la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Échanges · fil « Paie » en lecture seule
+Nouvel écran N18.4-societe-compte-paie-en-lecture-seule
+N18.4 vu par un compte de Troc Multimédia qui a l'autorisation « Paie » : il lit l'échange, il n'y écrit pas. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique de Mon cabinet · C. Perrin · PILIQI
+Nouveau N18.4-juridique-espace-cp-c-perrin-administrateur-sarl
+« Juridique » de l'espace de C. Perrin, administrateur : l'entrée « Juridique » de « Mon cabinet » ouverte par C. Perrin, administrateur : la vie sociale de SARL Troc Multimédia, lue dans la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie de Mon cabinet · C. Perrin · PILIQI
+Nouveau N18.4-paie-espace-cp-c-perrin-administrateur-sarl-troc
+« Paie » de l'espace de C. Perrin, administrateur : l'entrée « Paie » de « Mon cabinet » ouverte par C. Perrin, administrateur : les pièces de paie, la DSN du mois et les montants de chaque salarié de SARL Troc Multimédia, lus dans la société Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Échanges · variables de décembre (expert-comptable déclaré)
+Nouvel écran N18.4-expert-comptable-variables-du-mois
+N18.4 vu par Jean P., expert-comptable déclaré : il demande les variables et les lit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Relance envoyée · échange Paie · PILIQI
+Nouveau N18.4-relance-demande-variables-envoyee-echange-paie
+Relance envoyée : l'échange « Paie » après « Relancer » : la relance se fait à la main, une fois par jour et par échange au plus, et renvoie le même avis ; aucune relance ne part d'elle-même Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Demander les variables de décembre · expert-comptable déclaré · PILIQI
+Nouveau N18.4-fenetre-demander-variables-decembre-vue-expert-c
+Demander les variables de décembre : la fenêtre qui s'ouvre depuis « Demander les variables à J. Masson » de l'échange « Paie », vue par Jean P., expert-comptable déclaré : date limite et message Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Demande de variables envoyée · expert-comptable déclaré · PILIQI
+Nouveau N18.4-fenetre-demander-variables-decembre-vue-expert-c-apres
+Demande de variables envoyée : l'échange « Paie » après « Envoyer la demande » : la demande du 03/12/2027 s'ajoute au fil ; le propriétaire est prévenu par la cloche et par un e-mail sans texte ni pièce Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N18.5 · « Rémunérations » de l'expert-comptable déclaré : La paie des établissements de sa déclaration et les DSN qu'il note.
+Rémunérations · vue par l'expert-comptable déclaré
+Nouvel écran N18.5-expert-comptable-remunerations
+N18.5 : « Rémunérations » vue par Jean P., expert-comptable déclaré de Troc Multimédia. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations · DSN notée par l'expert-comptable déclaré
+Nouvel écran N18.5-expert-comptable-dsn-notee
+N18.5 : la DSN de novembre notée par Jean P. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N18.6 · « Associés et dividendes » de l'expert-comptable déclaré : Les associés, les réglages juridiques, les décisions et les distributions.
+Associés et dividendes · vue par l'expert-comptable déclaré
+Nouvel écran N18.6-expert-comptable-associes-et-reglages
+N18.6 : « Associés et dividendes » vue par Jean P., expert-comptable déclaré de Troc Multimédia. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Associés et dividendes · modifier les réglages juridiques
+Nouveau N18.6-fenetre-modifier-reglages-juridiques-expert-comptable
+Les quatre réglages de SARL Troc Multimédia (associé unique, dirigeant associé unique, délai des statuts, consultation écrite prévue), « Annuler » et « Enregistrer les réglages ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Déposer une décision signée · expert-comptable déclaré · PILIQI
+Nouveau N18.6-fenetre-deposer-decision-signee-vue-expert-compt
+Déposer une décision signée : la fenêtre qui s'ouvre depuis « Déposer une décision signée » de « Associés et dividendes », vue par Jean P., expert-comptable déclaré : mêmes champs que pour le propriétaire Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Décision signée déposée · expert-comptable déclaré · PILIQI
+Nouveau N18.6-fenetre-deposer-decision-signee-vue-expert-compt-apres
+Décision signée déposée : « Décisions des associés » après « Déposer la décision » : la décision du 03/12/2027 s'ajoute avec sa date et son dépositaire, « Jean P., expert-comptable déclaré » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une distribution · expert-comptable déclaré · PILIQI
+Nouveau N18.6-fenetre-noter-distribution-vue-expert-comptable
+Noter une distribution : la fenêtre qui s'ouvre depuis « Noter une distribution » de « Associés et dividendes », vue par Jean P., expert-comptable déclaré, sous le partage « juridique » : montant, date de mise en paiement et part de chaque associé Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Associés et dividendes · distribution et 2777 (expert-comptable déclaré)
+Nouvel écran N18.6-expert-comptable-distribution-et-2777
+N18.6 : la distribution, le paiement et la 2777 notés par Jean P. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter le paiement et la 2777 · expert-comptable déclaré · PILIQI
+Nouveau N18.6-fenetre-noter-paiement-2777-vue-expert-comptable
+Noter le paiement et la 2777 : la fenêtre qui s'ouvre depuis « Noter la 2777 » de « Associés et dividendes », vue par Jean P., expert-comptable déclaré : le paiement à l'associé, la dispense de prélèvement, la date de la 2777 déposée et ses montants Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paiement et 2777 notés · expert-comptable déclaré · PILIQI
+Nouveau N18.6-fenetre-noter-paiement-2777-vue-expert-comptable-apres
+Paiement et 2777 notés : « Distribution » après « Noter » : le paiement et la 2777 déposée de J. Masson, avec la base, le prélèvement et les prélèvements sociaux notés Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N18.7 · Foyer fiscal d'un dirigeant : La fiche, les pièces, les échéances et les notes, le dépôt d'une pièce et la page introuvable hors équipe.
+Foyer fiscal · fiche
+Nouvel écran N18.7-foyer-fiscal-fiche
+Fiche du dossier du foyer fiscal de J. Masson, vue par Claire D., propriétaire du cabinet : les membres du foyer et l'équipe du dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Foyer fiscal · pièces
+Nouvel écran N18.7-foyer-fiscal-pieces
+Pièces du dossier du foyer fiscal, vues par Inès B., membre de l'équipe du dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Pièce du foyer fiscal · aperçu · PILIQI
+Nouveau N18.7-apercu-piece-foyer-fiscal-avis-declaration-ifu
+Aperçu d'une pièce du foyer fiscal : la fenêtre de lecture qui s'ouvre depuis « Ouvrir » de « Pièces » du foyer fiscal de J. Masson : l'avis d'impôt sur le revenu 2026 reçu le 03/09/2027, en PDF Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Foyer fiscal · échéances et notes
+Nouvel écran N18.7-foyer-fiscal-echeances-et-notes
+Échéances et notes du dossier du foyer fiscal, vues par Claire D. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Notes du foyer fiscal · en cours de modification · PILIQI
+Nouveau N18.7-notes-foyer-fiscal-cours-modification
+Notes en cours de modification : la page « Échéances et notes » du foyer fiscal de J. Masson quand « Modifier les notes » est ouvert : le texte des notes devient modifiable, avec « Enregistrer les notes » et « Annuler » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Notes du foyer fiscal · en cours de enregistrées · PILIQI
+Nouveau N18.7-notes-foyer-fiscal-cours-modification-apres
+Notes enregistrées : la page « Échéances et notes » du foyer fiscal de J. Masson quand « Modifier les notes » est ouvert : les notes enregistrées remplacent les précédentes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une échéance · foyer fiscal · PILIQI
+Nouveau N18.7-fenetre-noter-echeance-foyer-fiscal
+Noter une échéance du foyer fiscal : la fenêtre qui s'ouvre depuis « Noter une échéance » de « Échéances » du foyer fiscal de J. Masson : l'échéance, son état et, selon l'état, sa pièce ou son motif Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Échéance notée · foyer fiscal · PILIQI
+Nouveau N18.7-fenetre-noter-echeance-foyer-fiscal-apres
+Échéance du foyer fiscal notée : « Échéances » du foyer fiscal après « Noter l'échéance » : l'impôt sur la fortune immobilière 2028 est « sans objet », avec son motif Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Foyer fiscal · déposer une pièce
+Nouvel écran N18.7-foyer-fiscal-deposer-une-piece
+Fenêtre « Déposer une pièce » du dossier du foyer fiscal. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Foyer fiscal · page introuvable hors de l'équipe
+Nouvel écran N18.7-foyer-fiscal-hors-equipe
+Page introuvable pour un membre hors de l'équipe du foyer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N18.8 · Saisir l'écriture de paie : L'écriture de paie du mois, ouverte par « Saisir l'écriture de paie » de l'onglet « Paie et DSN » (R18.2).
+Saisir l'écriture de paie
+Nouvel écran N18.8-saisie-ecriture-de-paie
+Écriture de paie de novembre 2027 du dossier 0427 Atelier Morel, saisie au brouillard par l'assistante et gestionnaire de paie, avec le journal de paie pour pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N18.9 · Écriture d'affectation et de distribution : L'écriture que PILIQI propose avec la décision des associés, à saisir au brouillard.
+Écriture d'affectation et de distribution
+Nouvel écran N18.9-ecriture-d-affectation-et-de-distribution
+Écriture proposée par PILIQI pour la distribution 2026 de l'Hôtel des Tilleuls, la décision des associés pour pièce, que le signataire saisit au brouillard. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Questions ouvertes
+Questions sans réponse écrite : l'option a est dessinée pour que l'éditeur voie, elle ne s'applique pas.
+Q18.2 · Qui dépose la DSN : Question ouverte : l'option a est dessinée, non appliquée.
+DSN · option a : PILIQI télétransmet
+Question ouverte Q18.2-dsn-qui-depose-option-a
+Option a de Q18.2 : la DSN télétransmise par un partenaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+DSN télétransmise · option a de la question Q18.2 · PILIQI
+Nouveau N18.2-dsn-teletransmise-piliqi-option-question-q18-2
+DSN télétransmise par PILIQI : la page du dossier 0655 après « Télétransmettre la DSN », option a de la question Q18.2 : l'état « Télétransmise le 13/12/2027 », le mandat du signataire et l'accusé de réception, sans le bouton qui vient de servir Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conseil et IS · 0655 · Sarah V. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0655-sarah-v
+L'onglet « Conseil et IS » du dossier 0655 Troc Multimédia, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0655 · Sarah V. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0655-sarah-v
+L'onglet « Juridique » du dossier 0655 Troc Multimédia, ouvert par Sarah V., gestionnaire de paie : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Q18.4 · Le foyer fiscal dans la société : Question ouverte : l'option a est dessinée, non appliquée.
+Foyer fiscal · option a : le dirigeant seul
+Question ouverte Q18.4-foyer-fiscal-dans-la-societe-option-a
+Option a de Q18.4 : « Ma déclaration de revenus », lue par le dirigeant concerné seul. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Foyer fiscal · IFU 2026
+Nouveau Q18.4-apercu-piece-foyer-fiscal-societe
+L'IFU 2026 remis par la société en PDF, l'avis d'impôt sur le revenu 2026 déposé par le cabinet listé comme autre pièce ; aucun calcul d'impôt. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0702 · Claire D. · totaux et DSN
+Nouveau R18.1-onglets-proprietaire-paie-0702-claire-d
+La paie du dossier 0702 Maison Ferrand lue par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : les totaux de novembre et l'état de la DSN seulement, sans pièce, sans ligne d'un salarié et sans geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0702 · Claire D. · lecture seule
+Nouveau R18.1-onglets-proprietaire-juridique-0702-claire-d
+Le juridique du dossier 0702 Maison Ferrand lu par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : la vie sociale, les associés et les réglages, sans aucun geste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conseil et IS · 0702 · Claire D. · mission non prévue
+Nouveau R18.1-onglets-sans-mission-conseil-0702-claire-d
+L'onglet « Conseil et IS » du dossier 0702 Maison Ferrand, ouvert par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : la lettre de mission ne prévoit pas le conseil, rien du client ne se lit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0633 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0633-ines-b
+L'onglet « Paie et DSN » du dossier 0633 Lebrun Mobile, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0633 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0633-ines-b
+L'onglet « Juridique » du dossier 0633 Lebrun Mobile, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0512 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0512-paul-r
+L'onglet « Paie et DSN » du dossier 0512 Hôtel des Tilleuls, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0512 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0512-paul-r
+L'onglet « Juridique » du dossier 0512 Hôtel des Tilleuls, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0512 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation
+L'onglet « Paie et DSN » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., en consultation : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0512 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0512-marc-l-consultation
+L'onglet « Juridique » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., en consultation : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conseil et IS · 0512 · Marc L. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-conseil-0512-marc-l-consultation
+L'onglet « Conseil et IS » du dossier 0512 Hôtel des Tilleuls, ouvert par Marc L., en consultation : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0731 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0731-ines-b
+L'onglet « Paie et DSN » du dossier 0731 Café Rivoli, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0731 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0731-ines-b
+L'onglet « Juridique » du dossier 0731 Café Rivoli, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0702 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0702-ines-b
+L'onglet « Paie et DSN » du dossier 0702 Maison Ferrand, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0702 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0702-ines-b
+L'onglet « Juridique » du dossier 0702 Maison Ferrand, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Conseil et IS · 0702 · Inès B. · mission non prévue
+Nouveau R18.1-onglets-sans-mission-conseil-0702-ines-b
+L'onglet « Conseil et IS » du dossier 0702 Maison Ferrand, ouvert par Inès B., collaboratrice comptable : la lettre de mission ne prévoit pas le conseil, rien du client ne se lit. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0641 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0641-ines-b
+L'onglet « Paie et DSN » du dossier 0641 Mobile Express, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0641 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0641-ines-b
+L'onglet « Juridique » du dossier 0641 Mobile Express, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0655 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0655-paul-r
+L'onglet « Paie et DSN » du dossier 0655 Troc Multimédia, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0655 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0655-paul-r
+L'onglet « Juridique » du dossier 0655 Troc Multimédia, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0427 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0427-ines-b
+L'onglet « Paie et DSN » du dossier 0427 Atelier Morel, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0427 · Inès B. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0427-ines-b
+L'onglet « Juridique » du dossier 0427 Atelier Morel, ouvert par Inès B., collaboratrice comptable : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Paie et DSN · 0731 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-paie-0731-paul-r
+L'onglet « Paie et DSN » du dossier 0731 Café Rivoli, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Juridique · 0731 · Paul R. · page refusée
+Nouveau R18.1-onglets-role-sans-acces-juridique-0731-paul-r
+L'onglet « Juridique » du dossier 0731 Café Rivoli, ouvert par Paul R., chef de mission : la page dit seulement « Cette page n'est pas ouverte à votre compte. », sans rien lire du client. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

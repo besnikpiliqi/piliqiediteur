@@ -1,0 +1,1225 @@
+{
+ "lot": "W20c",
+ "ecrans": [
+  {
+   "id": "E056",
+   "ecran": "Palette Ctrl K ouverte, vue par Claire D., propriétaire du cabinet",
+   "page_nouvelle": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+   "dossier": "images-module-26",
+   "nb_boutons": 11,
+   "parties": {
+    "26": 11
+   },
+   "depart": {
+    "page": "F26.2-dossier-fiche-echeance-maison-ferrand",
+    "chemin": "images-module-26/F26.2-dossier-fiche-echeance-maison-ferrand.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Rechercher Ctrl K",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "la palette n’est dessinée que pour H. Perrin ; même écran pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26",
+     "page": "F26.2-dossier-fiche-fiscalite-maison-ferrand",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "R26.1-menu-du-compte-du-cabinet-ouvert",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "R26.2-carte-de-notification-cabinet-ouverture-de-session",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "R26.2-carte-de-notification-cabinet-trois-cartes",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "R26.2-carte-de-notification-cabinet-une-carte",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "N26.1-erreur-du-serveur-cabinet",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "N26.2-maintenance-bandeau-cabinet",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "N26.3-trop-de-demandes-cabinet",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "N26.4-connexion-cabinet-perdue",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E063",
+   "ecran": "Palette Ctrl K ouverte, vue par l’opérateur A de l’éditeur",
+   "page_nouvelle": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+   "dossier": "images-module-26",
+   "nb_boutons": 10,
+   "parties": {
+    "26": 10
+   },
+   "depart": {
+    "page": "F26.21-deconnexion-espace-de-l-editeur",
+    "chemin": "images-module-26/F26.21-deconnexion-espace-de-l-editeur.html",
+    "compte": "OA Opérateur A Administrateur de l’éditeur",
+    "libelle": "Rechercher Ctrl K",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "la palette n’est dessinée que pour H. Perrin ; même écran pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26",
+     "page": "N26.1-erreur-du-serveur-editeur",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-annoncer-une-maintenance",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-annulation-confirmation",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-maintenances-annoncee",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-maintenances-en-cours",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-maintenances-liste-vide",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-maintenances-terminee",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-refus-48-heures",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-refus-journee-ouvree",
+     "libelle": "Rechercher Ctrl K",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    }
+   ]
+  },
+  {
+   "id": "E065",
+   "ecran": "Menu du compte ouvert, vu par l’opérateur A de l’éditeur",
+   "page_nouvelle": "N26.21-menu-compte-ouvert-vu-operateur-editeur",
+   "dossier": "images-module-26",
+   "nb_boutons": 10,
+   "parties": {
+    "26": 10
+   },
+   "depart": {
+    "page": "F26.21-deconnexion-espace-de-l-editeur",
+    "chemin": "images-module-26/F26.21-deconnexion-espace-de-l-editeur.html",
+    "compte": "OA Opérateur A Administrateur de l’éditeur",
+    "libelle": "OA Opérateur A Administrateur de l’éditeur",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "le menu du compte ouvert n’est dessiné que pour H. Perrin, S. Haddad et Claire D. ; mêmes trois entrées pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26",
+     "page": "N26.1-erreur-du-serveur-editeur",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-annoncer-une-maintenance",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-annulation-confirmation",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-maintenances-annoncee",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-maintenances-en-cours",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-maintenances-liste-vide",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-maintenances-terminee",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-refus-48-heures",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    },
+    {
+     "partie": "26",
+     "page": "N26.8-refus-journee-ouvree",
+     "libelle": "OA Opérateur A Administrateur de l’éditeur",
+     "compte": "OA Opérateur A Administrateur de l’éditeur"
+    }
+   ]
+  },
+  {
+   "id": "E088",
+   "ecran": "Annulation de la nomination d’un responsable par un administrateur",
+   "page_nouvelle": "N26.2-annulation-nomination-responsable-administrateur",
+   "dossier": "images-module-26",
+   "nb_boutons": 7,
+   "parties": {
+    "26": 7
+   },
+   "depart": {
+    "page": "E26.2-menu-du-compte-societe-informations-legales",
+    "chemin": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-informations-legales.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Annuler la nomination",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre l’état après l’annulation (même description qu’en parties 23 et 24)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26",
+     "page": "E26.2-menu-du-compte-societe-ouvert",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "26",
+     "page": "F26.17-tableau-de-bord-societe-ma-demonstration",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "26",
+     "page": "N26.2-maintenance-bandeau-societe",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "26",
+     "page": "N26.3-trop-de-demandes-societe",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "26",
+     "page": "N26.4-connexion-societe-perdue",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "26",
+     "page": "N26.5-carte-de-notification-societe-une-carte",
+     "libelle": "Annuler la nomination",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E147",
+   "ecran": "Panneau d’un établissement du cabinet (où il facture ses honoraires), vu par la propriétaire du cabinet",
+   "page_nouvelle": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses",
+   "dossier": "images-module-26",
+   "nb_boutons": 4,
+   "parties": {
+    "26": 4
+   },
+   "depart": {
+    "page": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+    "chemin": "images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-informations-legales.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Cabinet Exemple · Lyon 2e",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "même écran que le panneau d’un établissement de société, dessiné pour H. Perrin",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26",
+     "page": "R26.1-menu-du-compte-du-cabinet-informations-legales",
+     "libelle": "Cabinet Exemple · Lyon 7e",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "R26.1-menu-du-compte-du-cabinet-ouvert",
+     "libelle": "Cabinet Exemple · Lyon 2e",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26",
+     "page": "R26.1-menu-du-compte-du-cabinet-ouvert",
+     "libelle": "Cabinet Exemple · Lyon 7e",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E360",
+   "ecran": "Palette Ctrl K ouverte, vue par M. Joseph, responsable (Lyon)",
+   "page_nouvelle": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "E26.8-la-societe-lyon",
+    "chemin": "images-module-26/E26.8-la-societe-lyon.html",
+    "compte": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+    "libelle": "Rechercher Ctrl K",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "la palette n’est dessinée que pour H. Perrin ; même écran pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E362",
+   "ecran": "Menu du compte ouvert, vu par M. Joseph, responsable (Lyon)",
+   "page_nouvelle": "N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "E26.8-la-societe-lyon",
+    "chemin": "images-module-26/E26.8-la-societe-lyon.html",
+    "compte": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+    "libelle": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "le menu du compte ouvert n’est dessiné que pour H. Perrin, S. Haddad et Claire D. ; mêmes trois entrées pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E364",
+   "ecran": "Palette Ctrl K ouverte, vue par T. Girard, vendeur (Vincennes)",
+   "page_nouvelle": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "E26.8-la-societe-vincennes",
+    "chemin": "images-module-26/E26.8-la-societe-vincennes.html",
+    "compte": "TG T. Girard Vendeur · établissement Vincennes · Château",
+    "libelle": "Rechercher Ctrl K",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "la palette n’est dessinée que pour H. Perrin ; même écran pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E366",
+   "ecran": "Menu du compte ouvert, vu par T. Girard, vendeur (Vincennes)",
+   "page_nouvelle": "N26.8-menu-compte-ouvert-vu-t-girard-vendeur-vincennes",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "E26.8-la-societe-vincennes",
+    "chemin": "images-module-26/E26.8-la-societe-vincennes.html",
+    "compte": "TG T. Girard Vendeur · établissement Vincennes · Château",
+    "libelle": "TG T. Girard Vendeur · établissement Vincennes · Château",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "le menu du compte ouvert n’est dessiné que pour H. Perrin, S. Haddad et Claire D. ; mêmes trois entrées pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E368",
+   "ecran": "Cloche ouverte avec sa carte, vue par Paul R., membre du cabinet",
+   "page_nouvelle": "N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.2-fiche-chef-de-mission-atelier-morel",
+    "chemin": "images-module-26/F26.2-fiche-chef-de-mission-atelier-morel.html",
+    "compte": "PR Paul R. Membre du cabinet",
+    "libelle": "5",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "la carte de la cloche n’est dessinée que pour H. Perrin, S. Haddad et Claire D. ; même écran pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E370",
+   "ecran": "Palette Ctrl K ouverte, vue par Inès B., membre du cabinet",
+   "page_nouvelle": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.2-fiche-collaboratrice-troc-multimedia",
+    "chemin": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "Rechercher Ctrl K",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "la palette n’est dessinée que pour H. Perrin ; même écran pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E372",
+   "ecran": "Menu du compte ouvert, vu par Inès B., membre du cabinet",
+   "page_nouvelle": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.2-fiche-collaboratrice-troc-multimedia",
+    "chemin": "images-module-26/F26.2-fiche-collaboratrice-troc-multimedia.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "IB Inès B. Membre du cabinet",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "le menu du compte ouvert n’est dessiné que pour H. Perrin, S. Haddad et Claire D. ; mêmes trois entrées pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E374",
+   "ecran": "Cloche ouverte avec sa carte, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "1",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "la carte de la cloche n’est dessinée que pour H. Perrin, S. Haddad et Claire D. ; même écran pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E376",
+   "ecran": "« Devis » du panneau de l’établissement, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-devis-panneau-etablissement-vue-fontaine-adminis",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "Devis",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-devis-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Devis » sur téléphone, en cartes"
+    },
+    {
+     "page": "07:E7.1-devis-colonne-envoi",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Devis · colonne « Envoi »"
+    },
+    {
+     "page": "07:E7.1-devis-etat-retracte",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Devis · devis rétracté"
+    },
+    {
+     "page": "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Devis · état « Rétracté » et filtre « Signé hors de l’établissement »"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E378",
+   "ecran": "« Avoirs » du panneau de l’établissement, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-avoirs-panneau-etablissement-vue-fontaine-admini",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "Avoirs",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-avoirs-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Avoirs » sur téléphone, en cartes"
+    },
+    {
+     "page": "06:E6.10-avoir-apercu-de-l-imputation",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouvel avoir · aperçu de l’imputation du crédit"
+    },
+    {
+     "page": "06:E6.10-avoir-d-acompte",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouvel avoir · avoir d’acompte"
+    },
+    {
+     "page": "06:E6.10-avoir-detaxe",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouvel avoir · ticket avec bordereau de détaxe"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E380",
+   "ecran": "« Les caisses » du panneau de l’établissement, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-caisses-panneau-etablissement-vue-fontaine-admin",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "Les caisses",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-releves-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Les caisses » sur téléphone, en cartes"
+    },
+    {
+     "page": "06:E6.13-caisses-de-la-societe-derniere-cloture",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Les caisses de la société · dernière clôture du jour"
+    },
+    {
+     "page": "06:E6.13-caisses-de-la-societe-ecarts-du-jour",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Les caisses de la société · écarts de caisse du jour"
+    },
+    {
+     "page": "06:E6.13-caisses-de-la-societe-z-manquant",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+     "titre": "Les caisses de la société · ticket Z manquant"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E382",
+   "ecran": "« E-reporting » du panneau de l’établissement, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-e-reporting-panneau-etablissement-vue-fontaine-a",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "E-reporting",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-ereporting-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« E-reporting » sur téléphone, en cartes"
+    },
+    {
+     "page": "09:E9.1-e-reporting-lyon",
+     "compte": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+     "titre": "E-reporting de l’établissement · Lyon"
+    },
+    {
+     "page": "09:E9.1-e-reporting-montreuil",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "E-reporting de l’établissement · états des journées"
+    },
+    {
+     "page": "09:E9.1-e-reporting-montreuil-journees-transmises",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "E-reporting de l’établissement · journées déposées puis transmises"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E384",
+   "ecran": "« Produits » du panneau de l’établissement, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-produits-panneau-etablissement-vue-fontaine-admi",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "Produits",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-produits-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Produits » sur téléphone, en cartes"
+    },
+    {
+     "page": "03:E3.6-taux-a-une-date",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau produit · taux qui change à une date publiée"
+    },
+    {
+     "page": "03:E3.6-taux-corse",
+     "compte": "HP H. Perrin Responsable de l’établissement Ajaccio · Cours Napoléon",
+     "titre": "Nouveau produit · taux d’un établissement de Corse"
+    },
+    {
+     "page": "03:E3.6-taux-guyane-sans-champ",
+     "compte": "HP H. Perrin Responsable de l’établissement Cayenne · Centre",
+     "titre": "Nouveau produit · établissement de Guyane, aucun champ de taux"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E386",
+   "ecran": "« Fournisseurs » du panneau de l’établissement, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-fournisseurs-panneau-etablissement-vue-fontaine",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "Fournisseurs",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-fournisseurs-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Fournisseurs » sur téléphone, en cartes"
+    },
+    {
+     "page": "04:E4.7-fournisseurs-colonne-siren-et-pays",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fournisseurs de l’établissement · colonne « SIREN » et pays en clair"
+    },
+    {
+     "page": "04:E4.8-fiche-fournisseur-de-l-etablissement",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’un fournisseur dans l’établissement · SIREN, achats de l’établissement seulement"
+    },
+    {
+     "page": "04:E4.8-nouveau-fournisseur-siren-de-la-societe",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau fournisseur · SIREN de la société elle-même"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E388",
+   "ecran": "« Avoirs fournisseur » du panneau de l’établissement, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-avoirs-fournisseur-panneau-etablissement-vue-fon",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "Avoirs fournisseur",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-avf-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Avoirs fournisseur » sur téléphone, en cartes"
+    },
+    {
+     "page": "05:E5.7-fiche-avoir-a-recevoir",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’un avoir fournisseur · note d’avoir à recevoir"
+    },
+    {
+     "page": "05:E5.7-liste-avoirs-fournisseur",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Avoirs fournisseur · nouvel avoir, note à recevoir, dates, sans retour"
+    },
+    {
+     "page": "05:F5.10-bouton-nouvel-avoir-fournisseur",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Avoirs fournisseur · le bouton « Nouvel avoir fournisseur »"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E390",
+   "ecran": "« Livre de police » du panneau de l’établissement, vue par L. Fontaine, administrateur",
+   "page_nouvelle": "N26.20-livre-police-panneau-etablissement-vue-fontaine",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-administrateur",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-administrateur.html",
+    "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+    "libelle": "Livre de police",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-police-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Livre de police » sur téléphone, en cartes"
+    },
+    {
+     "page": "12:C12.1-ligne-du-livre",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Livre de police · une ligne de société avec son représentant"
+    },
+    {
+     "page": "12:E12.1-livre",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Le livre de police : consultations, achats de métaux, déménagement et étiquette"
+    },
+    {
+     "page": "12:E12.1-livre-vendeur-autorise",
+     "compte": "TG T. Girard Vendeur · établissement Vincennes · Château",
+     "titre": "Le livre vu par un vendeur autorisé : sans les identités, sauf celles du jour"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E392",
+   "ecran": "« La société » du panneau de l’établissement, vue par S. Haddad, propriétaire",
+   "page_nouvelle": "N26.20-societe-panneau-etablissement-vue-s-haddad-propr",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-proprietaire",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "La société",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.8-la-societe-lyon",
+     "compte": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+     "titre": "« La société » de Lyon · Les Halles"
+    },
+    {
+     "page": "26:E26.8-la-societe-vincennes",
+     "compte": "TG T. Girard Vendeur · établissement Vincennes · Château",
+     "titre": "« La société » de Vincennes · Château"
+    },
+    {
+     "page": "26:N26.2-maintenance-bandeau-etablissement-outre-mer",
+     "compte": "PL P. Lucien Responsable de l’établissement Fort-de-France · Martinique",
+     "titre": "Maintenance annoncée : bandeau etablissement outre mer"
+    },
+    {
+     "page": "03:E3.3-la-societe-depuis-debits-type-et-activite",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "La société (établissement) · régime daté, option pour les débits, type et code d’activité"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E394",
+   "ecran": "« Devis » du panneau de l’établissement, vue par S. Haddad, propriétaire",
+   "page_nouvelle": "N26.20-devis-panneau-etablissement-vue-s-haddad-proprie",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-proprietaire",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Devis",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-devis-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Devis » sur téléphone, en cartes"
+    },
+    {
+     "page": "07:E7.1-devis-colonne-envoi",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Devis · colonne « Envoi »"
+    },
+    {
+     "page": "07:E7.1-devis-etat-retracte",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Devis · devis rétracté"
+    },
+    {
+     "page": "07:E7.1-devis-filtres-retracte-et-hors-etablissement",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Devis · état « Rétracté » et filtre « Signé hors de l’établissement »"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E396",
+   "ecran": "« Paiements » du panneau de l’établissement, vue par S. Haddad, propriétaire",
+   "page_nouvelle": "N26.20-paiements-panneau-etablissement-vue-s-haddad-pro",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-proprietaire",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Paiements",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-paiements-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Paiements » sur téléphone, en cartes"
+    },
+    {
+     "page": "06:E6.11-paiement-aucun-document-du",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau paiement · aucun document dû"
+    },
+    {
+     "page": "06:E6.11-paiement-en-ligne-choisi",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau paiement · mode « Paiement en ligne » choisi"
+    },
+    {
+     "page": "06:E6.11-paiement-en-ligne-sans-compte-stripe",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau paiement · paiement en ligne grisé, sans compte Stripe connecté"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E398",
+   "ecran": "« E-reporting » du panneau de l’établissement, vue par S. Haddad, propriétaire",
+   "page_nouvelle": "N26.20-e-reporting-panneau-etablissement-vue-s-haddad-p",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-proprietaire",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "E-reporting",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-ereporting-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« E-reporting » sur téléphone, en cartes"
+    },
+    {
+     "page": "09:E9.1-e-reporting-lyon",
+     "compte": "MJ M. Joseph Responsable de l’établissement Lyon · Les Halles",
+     "titre": "E-reporting de l’établissement · Lyon"
+    },
+    {
+     "page": "09:E9.1-e-reporting-montreuil",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "E-reporting de l’établissement · états des journées"
+    },
+    {
+     "page": "09:E9.1-e-reporting-montreuil-journees-transmises",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "E-reporting de l’établissement · journées déposées puis transmises"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E400",
+   "ecran": "« Produits » du panneau de l’établissement, vue par S. Haddad, propriétaire",
+   "page_nouvelle": "N26.20-produits-panneau-etablissement-vue-s-haddad-prop",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-proprietaire",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Produits",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-produits-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Produits » sur téléphone, en cartes"
+    },
+    {
+     "page": "03:E3.6-taux-a-une-date",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Nouveau produit · taux qui change à une date publiée"
+    },
+    {
+     "page": "03:E3.6-taux-corse",
+     "compte": "HP H. Perrin Responsable de l’établissement Ajaccio · Cours Napoléon",
+     "titre": "Nouveau produit · taux d’un établissement de Corse"
+    },
+    {
+     "page": "03:E3.6-taux-guyane-sans-champ",
+     "compte": "HP H. Perrin Responsable de l’établissement Cayenne · Centre",
+     "titre": "Nouveau produit · établissement de Guyane, aucun champ de taux"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E402",
+   "ecran": "« Avoirs fournisseur » du panneau de l’établissement, vue par S. Haddad, propriétaire",
+   "page_nouvelle": "N26.20-avoirs-fournisseur-panneau-etablissement-vue-s-h",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-proprietaire",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Avoirs fournisseur",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-avf-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Avoirs fournisseur » sur téléphone, en cartes"
+    },
+    {
+     "page": "05:E5.7-fiche-avoir-a-recevoir",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Fiche d’un avoir fournisseur · note d’avoir à recevoir"
+    },
+    {
+     "page": "05:E5.7-liste-avoirs-fournisseur",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Avoirs fournisseur · nouvel avoir, note à recevoir, dates, sans retour"
+    },
+    {
+     "page": "05:F5.10-bouton-nouvel-avoir-fournisseur",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Avoirs fournisseur · le bouton « Nouvel avoir fournisseur »"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E404",
+   "ecran": "« Livre de police » du panneau de l’établissement, vue par S. Haddad, propriétaire",
+   "page_nouvelle": "N26.20-livre-police-panneau-etablissement-vue-s-haddad",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-proprietaire",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Livre de police",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-police-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Livre de police » sur téléphone, en cartes"
+    },
+    {
+     "page": "12:C12.1-ligne-du-livre",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Livre de police · une ligne de société avec son représentant"
+    },
+    {
+     "page": "12:E12.1-livre",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Le livre de police : consultations, achats de métaux, déménagement et étiquette"
+    },
+    {
+     "page": "12:E12.1-livre-vendeur-autorise",
+     "compte": "TG T. Girard Vendeur · établissement Vincennes · Château",
+     "titre": "Le livre vu par un vendeur autorisé : sans les identités, sauf celles du jour"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E406",
+   "ecran": "« Postes reconnus » du panneau de l’établissement, vue par S. Haddad, propriétaire",
+   "page_nouvelle": "N26.20-postes-reconnus-panneau-etablissement-vue-s-hadd",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "F26.20-menu-du-compte-panneau-proprietaire",
+    "chemin": "images-module-26/F26.20-menu-du-compte-panneau-proprietaire.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Postes reconnus",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "écran de liste dessiné pour H. Perrin ; aucune page de ce compte",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:E26.5-liste-postes-telephone",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "« Postes reconnus » sur téléphone, en cartes"
+    },
+    {
+     "page": "2c:PR1-postes-reconnus-administrateur",
+     "compte": "LF L. Fontaine Administrateur · Montreuil · Croix-de-Chavaux",
+     "titre": "Postes reconnus · l’administrateur"
+    },
+    {
+     "page": "2c:PR1-postes-reconnus-bulle",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+     "titre": "Postes reconnus · la bulle « i » ouverte"
+    },
+    {
+     "page": "2c:PR1-postes-reconnus-proprietaire",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+     "titre": "Postes reconnus · le propriétaire"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E408",
+   "ecran": "Cloche ouverte avec sa carte, vue par P. Lucien, responsable (Fort-de-France)",
+   "page_nouvelle": "N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "N26.2-maintenance-bandeau-etablissement-outre-mer",
+    "chemin": "images-module-26/N26.2-maintenance-bandeau-etablissement-outre-mer.html",
+    "compte": "PL P. Lucien Responsable de l’établissement Fort-de-France · Martinique",
+    "libelle": "Notifications",
+    "zone": "entete",
+    "a_fenetre": false
+   },
+   "raison": "la carte de la cloche n’est dessinée que pour H. Perrin, S. Haddad et Claire D. ; même écran pour ce compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E410",
+   "ecran": "Écran « Coordonnées » du menu (PL P. Lucien Responsable de l’établissement Fort-d)",
+   "page_nouvelle": "N26.2-ecran-coordonnees-menu-pl-p-lucien-responsable-e",
+   "dossier": "images-module-26",
+   "nb_boutons": 1,
+   "parties": {
+    "26": 1
+   },
+   "depart": {
+    "page": "N26.2-maintenance-bandeau-etablissement-outre-mer",
+    "chemin": "images-module-26/N26.2-maintenance-bandeau-etablissement-outre-mer.html",
+    "compte": "PL P. Lucien Responsable de l’établissement Fort-de-France · Martinique",
+    "libelle": "Coordonnées",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "26:N26.4-bouton-enregistrement",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "Bouton « Enregistrement… »"
+    }
+   ],
+   "autres_boutons": []
+  }
+ ]
+}

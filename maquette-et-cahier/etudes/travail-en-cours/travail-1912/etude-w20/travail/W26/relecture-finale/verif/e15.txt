@@ -1,0 +1,15 @@
+PROBLÈME : 13:N13.4-comptabilite-tenue-par-le-cabinet-controles #28 « Ventes et achats »
+PROBLÈME : 13:N13.4-comptabilite-tenue-par-le-cabinet-controles #29 « Charges »
+PROBLÈME : 13:N13.4-comptabilite-tenue-par-le-cabinet-controles #33 « TVA »
+PROBLÈME : 16:F16.17-controles-ecart-du-rapprochement #27 « Ventes et achats »
+PROBLÈME : 16:F16.17-controles-ecart-du-rapprochement #28 « Charges »
+PROBLÈME : 16:F16.17-controles-ecart-du-rapprochement #29 « Banque »
+PROBLÈME : 16:F16.17-controles-ecart-du-rapprochement #32 « TVA »
+PROBLÈME : 17:F17.7-F16.17-controles-ecart-du-rapprochement #27 « Ventes et achats »
+PROBLÈME : 17:F17.7-F16.17-controles-ecart-du-rapprochement #28 « Charges »
+PROBLÈME : 17:F17.7-F16.17-controles-ecart-du-rapprochement #29 « Banque »
+PROBLÈME : 17:F17.7-F16.17-controles-ecart-du-rapprochement #32 « TVA »
+PROBLÈME : 17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #28 « Ventes et achats »
+PROBLÈME : 17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #29 « Charges »
+PROBLÈME : 17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #30 « Banque »
+PROBLÈME : 17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #33 « TVA »

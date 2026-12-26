@@ -1,0 +1,74 @@
+« À attribuer » : la facture de PILIQI
+Annotation de maquette · ne se code pas
+Ajout · Page « À attribuer » vue par S. Haddad, propriétaire : la facture de PILIQI du 01/12/2027, adressée au seul SIREN de la société, arrive ici.
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · la facture de PILIQI K7Q2XD9M4PTH8WRC-000012 (316,24 € TTC) arrive par la plateforme de l'éditeur, adressée au seul SIREN de la société, et se range ici comme toute facture reçue : elle ne se montre qu'au propriétaire et à l'administrateur de tous les établissements (facture-electronique.md l. 51 ; abonnements.md l. 47).
+Changé · le bandeau « 3 factures reçues attendent leur établissement. » devient « … attendent leur établissement ou la société. » (facture-electronique.md l. 51).
+Données fixes · « 3 factures » devient « 4 factures » : la facture de PILIQI en plus.
+D3 · la facture de PILIQI est déposée sur la plateforme agréée de l'éditeur et la société la reçoit comme toute autre facture (abonnements.md l. 46 et l. 47).
+Données fixes · l'éditeur est entre crochets : rien n'est choisi ; le bouton « Importer en charge de toute la société » est celui de la page précédente et se montre sur chaque ligne adressée au seul SIREN.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Facture électronique
+Plateforme À attribuer E-reporting À rattraper
+4 factures reçues attendent leur établissement ou la société.
+Facture
+Date
+TTC
+Adresse reçue
+Pourquoi
+[Dénomination de l'éditeur] K7Q2XD9M4PTH8WRC-000012
+01/12/2027
+316,24 €
+005569900
+Adressée au seul SIREN de la société.
+Attribuer à Ouvrir Importer en charge de toute la société
+Distrimobile France DM-2027-118511
+03/12/2027
+705,60 €
+005569900
+Adressée au seul SIREN de la société.
+Attribuer à Ouvrir Importer en charge de toute la société
+Accessoires Pro Distribution APD-27-009788
+02/12/2027
+432,00 €
+005569900_COMPTA-NANTES
+Code de routage inconnu.
+Attribuer à Ouvrir
+Caisse Pro Solutions CPS-2027-1209
+01/12/2027
+154,80 €
+005569900_00556990053796
+Le SIRET et l'adresse de facturation ne désignent pas le même établissement.
+Attribuer à Ouvrir

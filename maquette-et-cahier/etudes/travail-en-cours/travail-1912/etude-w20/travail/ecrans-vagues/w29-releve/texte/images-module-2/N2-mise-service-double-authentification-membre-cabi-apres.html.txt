@@ -1,0 +1,34 @@
+Codes de secours · membre du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Codes de secours d'un membre du cabinet : les dix codes de secours, montrés une seule fois, après la mise en service ; « Terminer » mène au rappel du secret professionnel (connexion-et-securite.md l. 35).
+Ajout · juste après la mise en service, le membre d'un cabinet voit une fois le rappel du secret professionnel et de la discrétion (connexion-et-securite.md l. 35).
+Ajout · dix codes de secours à usage unique, montrés une seule fois ; un lot n'est en service qu'après « Terminer » (connexion-et-securite.md l. 33 ; connexion-et-securite.md l. 37).
+Données fixes · les codes sont de démonstration.
+P PILIQI Espace du cabinet
+1
+LG L. Garnier Membre du cabinet · Cabinet Exemple
+Votre cabinet exige la double authentification
+Les comptes d'un cabinet d'expertise comptable ouvrent les dossiers de ses clients : la double authentification est obligatoire pour s'y connecter.
+Installez une application d'authentification
+Par exemple FreeOTP, Aegis, Google Authenticator ou Microsoft Authenticator, sur votre téléphone.
+Scannez le QR code de PILIQI
+Vous le verrez à l'étape suivante, avec dix codes de secours à garder.
+Saisissez le code à six chiffres
+Il confirme que l'application est bien réglée.
+Activer la double authentification Me déconnecter
+Vos codes de secours
+La double authentification est en service
+Gardez ces codes hors de cet ordinateur : chacun ne sert qu'une fois, et ils ne s'afficheront plus. Sans application ni code, l'accès se redonne selon les règles de l'accès redonné.
+T4KD-9WQ2
+H7MX-3PLB
+R2NC-8VYA
+F9ZE-5KQD
+W6BT-1JGU
+M3XA-7RSN
+Y8HV-2CEP
+L5QD-6TFK
+B1UJ-4NZW
+D9GR-3YMH
+Copier Imprimer Télécharger
+[CASE cochee] J'ai gardé ces codes en lieu sûr.
+Terminer

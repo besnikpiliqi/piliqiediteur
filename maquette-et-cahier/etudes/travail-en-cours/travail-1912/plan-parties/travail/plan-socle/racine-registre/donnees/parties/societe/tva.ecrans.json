@@ -1,0 +1,3403 @@
+{
+ "partie": "societe/tva",
+ "ecrans": [
+  {
+   "code": "N14.4",
+   "galerie": "N14.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/N14.4-lien-sans-tous-les-etablissements.html",
+     "titre": "TVA · lien sans tous les établissements",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.4-tva-sur-la-marge-cabinet.html",
+     "titre": "TVA · TVA sur la marge",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html",
+     "titre": "TVA · ventes dans l’Union et e-reporting",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.4-tva-sur-la-marge-expert-comptable.html",
+     "titre": "TVA · TVA sur la marge",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable.html",
+     "titre": "TVA · Union et e-reporting",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Mobile Express",
+     "TVA sur la marge, par mois et par taux",
+     "SAS Lebrun Mobile",
+     "Ventes dans l’Union européenne",
+     "E-reporting du mois",
+     "TVA"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Mois",
+       "Objets vendus",
+       "Prix de vente TTC",
+       "Prix d’achat",
+       "Marge TTC",
+       "TVA sur la marge · 20 %",
+       "Marge HT"
+      ],
+      "exemple": [
+       "Septembre 2027",
+       "41",
+       "21 740,00 €",
+       "17 310,00 €",
+       "4 430,00 €",
+       "738,33 €",
+       "3 691,67 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Pays",
+       "Livraisons",
+       "Montant HT",
+       "Régime"
+      ],
+      "exemple": [
+       "Belgique",
+       "4",
+       "6 120,00 €",
+       "Livraison intracommunautaire, exonérée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Flux",
+       "Période",
+       "Montant HT",
+       "État"
+      ],
+      "exemple": [
+       "Ventes à des particuliers",
+       "novembre 2027",
+       "43 821,00 €",
+       "Transmis le 03/12/2027"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "TVA sur la marge, par mois et par tauxParis 11e · Oberkampf et Montreuil · Croix-de-Chavaux : la marge de ces deux établissements se lit ; l",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "TVA sur la marge, par mois et par tauxiLa TVA sur la marge est calculée objet par objet, puis additionnée par mois et par taux.MoisObjets ve",
+     "Ventes dans l’Union européennePaysLivraisonsMontant HTRégimeBelgique46 120,00 €Livraison intracommunautaire, exonéréeAllemagne34 880,00 €Liv",
+     "E-reporting du moisFluxPériodeMontant HTÉtatVentes à des particuliersnovembre 202743 821,00 €Transmis le 03/12/2027Ventes dans l’Unionnovemb",
+     "TVA sur la marge, par mois et par tauxMoisObjets vendusPrix de vente TTCPrix d’achatMarge TTCTVA sur la marge · 20 %Marge HTSeptembre 202741"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.4-lien-sans-tous-les-etablissements.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · vue par la collaboratrice comptable · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-lien-sans-tous-les-etablissements.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-lien-sans-tous-les-etablissements.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue hors de PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-lien-sans-tous-les-etablissements.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "Q16.1 · Tenue hors de PILIQI d’un client lié",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-lien-sans-tous-les-etablissements.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.4-tva-sur-la-marge-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N14.5",
+   "galerie": "N14.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/N14.5-guichet-unique-oss-cabinet.html",
+     "titre": "TVA · guichet unique (OSS)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Ventes dans l’Union européenne",
+     "Guichet unique (OSS)",
+     "E-reporting du mois"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Pays",
+       "Livraisons",
+       "Montant HT",
+       "Régime"
+      ],
+      "exemple": [
+       "Belgique",
+       "4",
+       "6 120,00 €",
+       "Livraison intracommunautaire, exonérée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Trimestre",
+       "Date limite",
+       "TVA à payer",
+       "État"
+      ],
+      "exemple": [
+       "4e trimestre 2027",
+       "31/01/2028",
+       "—",
+       "En cours"
+      ]
+     },
+     {
+      "colonnes": [
+       "3e trimestre 2027",
+       "Taux",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "Allemagne",
+       "19 %",
+       "860,00 €",
+       "163,40 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Flux",
+       "Période",
+       "Montant HT",
+       "État"
+      ],
+      "exemple": [
+       "Ventes à des particuliers",
+       "novembre 2027",
+       "43 821,00 €",
+       "Transmis le 03/12/2027"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Ventes dans l’Union européennePaysLivraisonsMontant HTRégimeBelgique46 120,00 €Livraison intracommunautaire, exonéréeAllemagne34 880,00 €Liv",
+     "Guichet unique (OSS)Inscrite au guichet unique depuis le 01/07/2027 : ses ventes à distance dans l’Union se déclarent chaque trimestre.Trime",
+     "E-reporting du moisFluxPériodeMontant HTÉtatVentes à des particuliersnovembre 202743 821,00 €Transmis le 03/12/2027Ventes dans l’Unionnovemb"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Règles du dossier · vue par la collaboratrice comptable · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · membre",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · collaboratrice comptable",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.5-guichet-unique-oss-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.1",
+   "galerie": "R17.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html",
+     "titre": "TVA · CA3 déposée et notée · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Boulangerie des Quais",
+     "TVA de novembre 2027 · CA3",
+     "TVA de la période, calculée par PILIQI sur les ventes et les charges enregistrées",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Le crédit de TVA de la société",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "71 430 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "novembre 2027Déposée le 17/12/2027 · notée par le cabinet",
+       "71 430 €",
+       "14 286 €",
+       "6 431 €",
+       "7 855 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0719SARL Boulangerie des QuaisBoulangerie-pâtisserie · 4 salariésCD",
+     "TVA de la période, calculée par PILIQI sur les ventes et les charges enregistréesMontants figés à la préparation, le 10/12/2027.LigneLibellé",
+     "Comment ce montant est calculéTVA collectée à 20 %14 286,00 €= TVA due14 286,00 €− TVA récupérée sur les chargesCharges validées par le cabi",
+     "Règles appliquéesCA3 mensuelle, sur option.Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôt",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 2027Déposée le 17/12/2027 · notée par le cabinet71 43"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · dossier non lié",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · lien terminé",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · le lien est terminé",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien terminé",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html"
+    }
+   ]
+  },
+  {
+   "code": "R17.1",
+   "galerie": "R17.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-a-preparer.html",
+     "titre": "TVA · à préparer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-accord-donne.html",
+     "titre": "TVA · accord donné",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html",
+     "titre": "TVA · préparée, vue par la collaboratrice comptable",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-dossier-non-lie.html",
+     "titre": "TVA · dossier non lié",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-envoyee-pour-accord.html",
+     "titre": "TVA · envoyée pour accord",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-lettre-de-mission-non-signee.html",
+     "titre": "TVA · lettre de mission non signée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-lien-partiel.html",
+     "titre": "TVA · le lien n’ouvre pas toute la TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-lien-termine.html",
+     "titre": "TVA · lien terminé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-noter-le-depot.html",
+     "titre": "TVA · noter le dépôt",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-preparee.html",
+     "titre": "TVA · préparée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-rectificative-a-la-baisse.html",
+     "titre": "TVA · rectificative à la baisse",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-rectificative-apres-la-date-limite.html",
+     "titre": "TVA · rectificative",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-rejetee-apres-l-echeance.html",
+     "titre": "TVA · rejetée après l’échéance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-rejetee.html",
+     "titre": "TVA · rejetée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-relance-envoyee.html",
+     "titre": "TVA · relance envoyée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-remplace-un-depot.html",
+     "titre": "TVA · dépôt qui remplace le précédent",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-sans-chef-de-mission.html",
+     "titre": "TVA · dossier sans chef de mission",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-sans-signataire.html",
+     "titre": "TVA · dossier sans signataire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-societe-suspendue.html",
+     "titre": "TVA · société suspendue",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-teletransmise.html",
+     "titre": "TVA · télétransmise",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union.html",
+     "titre": "TVA · trimestrielle, marge et ventes dans l’Union",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "TVA de novembre 2027 · CA3",
+     "TVA de la période, calculée par PILIQI sur les ventes et les charges enregistrées",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Le crédit de TVA de la société",
+     "Déclarations de TVA 2027",
+     "SARL Boulangerie des Quais",
+     "SAS Lebrun Mobile",
+     "TVA de novembre 2027",
+     "SARL Café Rivoli",
+     "TVA de septembre 2027 · CA3",
+     "Rectificative de septembre 2027",
+     "TVA de octobre 2027 · CA3",
+     "Rectificative de octobre 2027",
+     "Historique des dépôts de la période",
+     "SAS Maison Ferrand",
+     "SARL Hôtel des Tilleuls",
+     "SARL Troc Multimédia",
+     "TVA du 4e trimestre 2027 · CA3",
+     "TVA sur la marge",
+     "Ventes dans l’Union",
+     "E-reporting du mois"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "71 430 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "novembre 2027Déclaration de la période en cours",
+       "71 430 €",
+       "14 286 €",
+       "6 431 €",
+       "7 855 €",
+       "À préparer"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "TVA de la période, calculée par PILIQI sur les ventes et les charges enregistréesLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et ",
+     "Comment ce montant est calculéTVA collectée à 20 %14 286,00 €= TVA due14 286,00 €− TVA récupérée sur les chargesCharges validées par le cabi",
+     "Règles appliquéesCA3 mensuelle, sur option.Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôt",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 2027Déclaration de la période en cours71 430 €14 286 ",
+     "TVA de la période, calculée par PILIQI sur les ventes et les charges enregistréesMontants figés à la préparation, le 10/12/2027.LigneLibellé",
+     "0719SARL Boulangerie des QuaisBoulangerie-pâtisserie · 4 salariésCD",
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Le lien ne vous ouvre pas toute la TVA de la société : la CA3 ne se prépare pas ici. Seul le propriétaire de Lebrun Mobile peut l’ouvrir.Vou",
+     "0731SARL Café RivoliCafé-restaurant · 5 salariésCDPRIB",
+     "Votre production sur ce dossier reste en lecture ; ni CA3, ni accord, ni remise.",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027Déposée le 19/11/2027 · copiée dans la société71 5",
+     "Rectificative de septembre 2027CA3 déposée le 19/10/2027TVA nette due : 4 495 € · payée 4 495 €DéposéeRectificative de la CA3 du 19/10/2027T",
+     "Comment ce montant est calculéCA3 déposée le 19/10/2027TVA nette due4 495 €− TVA déductible oubliéesur une facture de matériel de 3 000 € HT",
+     "Rectificative de octobre 2027CA3 déposée le 19/11/2027TVA nette due : 7 318 € · payée 7 318 €DéposéeRectificative de la CA3 du 19/11/2027Tou",
+     "Comment ce montant est calculéCA3 déposée le 19/11/2027TVA nette due7 318 €+ TVA collectée sur une recette omiserecette omise de 21 000 € HT",
+     "Historique des dépôts de la périodeRectificative de la CA3 du 19/11/2027À préparer · nouvel accord de J. Morel requisÀ préparerCA3 déposée l",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027Rectificative de la CA3 du 19/11/2027 · à préparer",
+     "TVA de la période, calculée par PILIQI sur les ventes et les charges enregistréesMontants figés à la préparation, le 16/12/2027.LigneLibellé",
+     "Historique des dépôts de la périodeDépôt du 17/12/2027Remplace le dépôt du 14/12/2027.En vigueurDépôt du 14/12/2027Accusé n° 2712-0427-0093R",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 2027Déposée le 17/12/2027 · remplace le dépôt du 14/1",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDIBSVML",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "La société Hôtel des Tilleuls déclare sa TVA elle-même, hors de PILIQI.",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 2027Déposée le 14/12/2027 · copiée dans la société71 ",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "Règles appliquéesCA3 trimestrielle.Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des d",
+     "TVA sur la margeVentes d’occasion et dépôt-vente du moisMarge TTC des ventes de novembre 2027 · TVA sur la marge au taux de 20 %12 880,00 €L",
+     "Ventes dans l’UnionÉtat récapitulatif des ventes dans l’UnionAucune livraison intracommunautaire en novembre 2027 : l’état est sans objet.Sa",
+     "E-reporting du moisVentes aux particuliers · novembre 2027Transmis par la plateforme agréée à partir des tickets Z de caisse.Transmis"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter le dépôt de la CA3",
+     "intitules": [
+      "Noter le dépôt de la CA3"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Période",
+       "type": "text"
+      },
+      {
+       "libelle": "Date du dépôt",
+       "type": "text"
+      },
+      {
+       "libelle": "TVA nette due déposée",
+       "type": "text"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-lien-termine.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-lien-termine.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "affiche",
+     "cible": "R17.1 · TVA · noter le dépôt",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Recalculer",
+     "sorte": "affiche",
+     "cible": "R17.1 · TVA · préparée, vue par la collaboratrice comptable",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html"
+    },
+    {
+     "libelle": "Relancer le client",
+     "sorte": "affiche",
+     "cible": "R17.1 · TVA · relance envoyée",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.1-tva-envoyee-pour-accord.html"
+    },
+    {
+     "libelle": "Reprendre la déclaration",
+     "sorte": "affiche",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.1-tva-rejetee-apres-l-echeance.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Télécharger la CA3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Télécharger le compte rendu du partenaire EDI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-teletransmise.html"
+    },
+    {
+     "libelle": "Télécharger les deux dépôts",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-remplace-un-depot.html"
+    },
+    {
+     "libelle": "Télétransmettre",
+     "sorte": "affiche",
+     "cible": "R17.1 · TVA · télétransmise",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.1-tva-accord-donne.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-sans-chef-de-mission.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · dossier sans signataire",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "F17.12 · Charges · collaboratrice comptable · correction",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · dossier non lié",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · lien terminé",
+     "partie_cible": "cabinet/cloture",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · le lien est terminé",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-sans-chef-de-mission.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · la lettre de mission ne prévoit pas la paie",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-sans-chef-de-mission.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "N16.3 · Liste après la validation du lot · Inès B. · PILIQI",
+     "partie_cible": "cabinet/suivi-des-pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html"
+    },
+    {
+     "libelle": "Préparer la déclaration",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · à préparer",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Répondre à la question",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · chef de mission",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-envoyee-pour-accord.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "Q16.2 · Question ouverte · tuiles et graphique de la synthèse",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0702 Maison Ferrand · Inès B. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien terminé",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-dossier-non-lie.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "F17.12 · Comptabilité du dossier · tenue par le cabinet · écritures · correction",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-a-preparer.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-collaboratrice-prepare-sans-valider.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.1-tva-sans-chef-de-mission.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R17.1 · TVA · dossier non lié",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.1-tva-noter-le-depot.html"
+    },
+    {
+     "libelle": "Enregistrer la note",
+     "sorte": "affiche",
+     "cible": "N17.1 · TVA · CA3 déposée et notée · PILIQI",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/R17.1-tva-noter-le-depot.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R17.1 · TVA · dossier non lié",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.1-tva-noter-le-depot.html"
+    }
+   ]
+  },
+  {
+   "code": "C10.3",
+   "galerie": "C10.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes des ven",
+       "83 697 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Aucun crédit (0,00 €)",
+       "Vérifié par le comptable",
+       "Saisi par Paul R. le 21/10/2027.Vérifié par Paul R. le 21/10",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "N10.3 · Modifier le crédit de TVA de départ · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/C10.3-tva-ca3-avoirs-en-b5-et-ligne-21.html"
+    }
+   ]
+  },
+  {
+   "code": "E10.3",
+   "galerie": "E10.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/E10.3-tva-ligne-19-immobilisations.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/E10.3-tva-regularisation-et-retard.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/E10.3-tva-remboursement-forfaitaire-agricole.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/E10.3-tva-simplifie-agricole.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-10/E10.3-tva-societe-suspendue.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027",
+     "Cadre réservé à la correspondance",
+     "Encaissements de livraisons de biens à des assujettis",
+     "Déclaration annuelle 2027",
+     "La TVA de chaque mois",
+     "TVA de novembre 2027 · estimation",
+     "Report du crédit de TVA"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes des ven",
+       "83 097 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Aucun crédit (0,00 €)",
+       "Vérifié par le comptable",
+       "Saisi par Paul R. le 21/10/2027.Vérifié par Paul R. le 21/10",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Encaissé le",
+       "Client assujetti",
+       "Facture",
+       "Montant encaissé"
+      ],
+      "exemple": [
+       "18/11/2027",
+       "Coopérative du Val",
+       "F-2027-0412",
+       "84,00 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "Collectée",
+       "Déductible",
+       "TVA du mois"
+      ],
+      "exemple": [
+       "Janvier 2027",
+       "1 620 €",
+       "1 140 €",
+       "480 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Crédit reporté (ligne 22)",
+       "Crédit (ligne 25)",
+       "Remboursement demandé (ligne 26)",
+       "À reporter (ligne 27)",
+       "TVA à payer (ligne 28)"
+      ],
+      "exemple": [
+       "septembre 2027",
+       "0 €",
+       "3 906 €",
+       "1 800 € · voir",
+       "2 106 €",
+       "0 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "À payer",
+       "Crédit",
+       "Déposée le",
+       "Origine",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "7 805 €",
+       "—",
+       "19/11/2027",
+       "Notée",
+       "Notée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2",
+     "Encaissements de livraisons de biens à des assujettisEncaissé leClient assujettiFactureMontant encaissé18/11/2027Coopérative du ValF-2027-04",
+     "Déclaration annuelle 2027PériodeAnnée 2027DépôtÀ la date de votre espace professionnel sur impots.gouv.frÉtatÀ préparer",
+     "La TVA de chaque moisMoisCollectéeDéductibleTVA du moisJanvier 20271 620 €1 140 €480 €Février 20271 980 €2 260 €Crédit de 280 €Mars 20272 34",
+     "Report du crédit de TVAPériodeCrédit reporté (ligne 22)Crédit (ligne 25)Remboursement demandé (ligne 26)À reporter (ligne 27)TVA à payer (li",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductibleÀ payerCréditDéposée leOrigineÉtatoctobre 2027112 196 €23 965 €14 054 €7 805 €—19"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/E10.3-tva-copiee-du-cabinet.html"
+    },
+    {
+     "libelle": "Noter une CA3",
+     "sorte": "affiche",
+     "cible": "N10.1 · TVA",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-10/E10.3-tva-ecart-avec-la-note.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "N10.3 · Modifier le crédit de TVA de départ · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/E10.3-tva-copiee-du-cabinet.html"
+    },
+    {
+     "libelle": "voir",
+     "sorte": "mène à",
+     "cible": "N10.2 · Remboursement du crédit de TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/E10.3-tva-ecart-avec-la-note.html"
+    }
+   ]
+  },
+  {
+   "code": "E14.2",
+   "galerie": "E14.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/E14.2-tva-credit-a-verifier.html",
+     "titre": "TVA · crédit de départ à vérifier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "Noter une CA3",
+     "TVA du 4e trimestre 2027 · CA3",
+     "Déclaration CA3 · estimation de la période en cours",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "21 802,16 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "3e trimestre 2027point de départ du report",
+       "-613,89 €",
+       "À vérifier par votre comptable",
+       "Saisi par J. Masson (propriétaire) le 04/10/2027.",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "3e trimestre 2027",
+       "47 212 €",
+       "9 996 €",
+       "10 610 €",
+       "Crédit 614 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Noter une CA3Quand la CA3 du 3e trimestre 2027 est déposée auprès de l’administration, vous la notez ici avec ce qu’elle a déclaré : le mont",
+     "Déclaration CA3 · estimation de la période en coursLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de servicesLe tota",
+     "Comment ce montant est calculéTVA collectée à 20 %2 434,00 €TVA sur marge des occasions9 632,16 € de marge hors taxes, calculée objet par ob",
+     "Règles appliquéesCA3 trimestrielle : chiffre d’affaires, acquisitions taxables comprises, d’au plus 1 000 000 € l’an passé et 1 100 000 € ce",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtat3e trimestre 202747 212 €9 996 €10 610 €Crédit 614 €Déposée2e "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/E14.2-tva-credit-a-verifier.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "affiche",
+     "cible": "N14.2 · TVA · corriger le crédit de départ · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-14/E14.2-tva-credit-a-verifier.html"
+    },
+    {
+     "libelle": "Confirmer le crédit",
+     "sorte": "mène à",
+     "cible": "N14.2 · TVA · crédit confirmé · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.2-tva-credit-a-verifier.html"
+    },
+    {
+     "libelle": "Noter une CA3",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · noter une CA3",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/E14.2-tva-credit-a-verifier.html"
+    }
+   ]
+  },
+  {
+   "code": "E17.1",
+   "galerie": "E17.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord.html",
+     "titre": "TVA de la société · en attente de votre accord",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/E17.1-tva-de-la-societe-rejetee.html",
+     "titre": "TVA de la société · rejetée",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "71 430,00 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %14 286,00 €= TVA due14 286,00 €− TVA récupérée sur les achats de marchandises1 695,30 €− T",
+     "Règles appliquéesCA3 mensuelle, sur option.Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôt",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202771 500 €14 300 €6 982 €7 318 €Déposéeseptembre 202"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord.html"
+    },
+    {
+     "libelle": "Donner mon accord",
+     "sorte": "mène à",
+     "cible": "N17.8 · Accord sur la CA3 · compte et montant",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord.html"
+    },
+    {
+     "libelle": "Indiquer mon crédit de TVA",
+     "sorte": "mène à",
+     "cible": "N17.1 · TVA · indiquer mon crédit de TVA · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "F17.22 · Poser une question sur cet écran · correction",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/E17.1-tva-de-la-societe-en-attente-de-votre-accord.html"
+    }
+   ]
+  },
+  {
+   "code": "E3.10",
+   "galerie": "E3.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.10-tva-societe-jour-de-depot-non-saisi.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.10-tva-societe-sans-tva.html",
+     "titre": "TVA",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-03/E3.10-tva-societe-simplifie-jusqu-a-la-cloture.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "Règles appliquées",
+     "TVA du 4e trimestre 2027 · CA3",
+     "Déclaration CA3 · estimation de la période en cours",
+     "Comment ce montant est calculé",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "59 014,32 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "3e trimestre 2027",
+       "103 264 €",
+       "21 700 €",
+       "12 803 €",
+       "8 896 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Règles appliquéesCA3 trimestrielle, depuis le 01/01/2027Option pour les débits, depuis le 01/07/2027Règles fiscales 2027.4, en vigueur depui",
+     "Déclaration CA3 · estimation de la période en coursLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de servicesLe tota",
+     "Comment ce montant est calculéTVA collectée à 20 %11 075,60 €TVA sur marge des occasions3 636,32 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 trimestrielle : chiffre d’affaires, acquisitions taxables comprises, d’au plus 1 000 000 € l’an passé et 1 100 000 € ce",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtat3e trimestre 2027103 264 €21 700 €12 803 €8 896 €Déposée2e tri",
+     "La société est en franchise en base : aucune TVA ne s’affiche, ni carte, ni tableau, ni zéro."
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.10-tva-societe-jour-de-depot-non-saisi.html"
+    },
+    {
+     "libelle": "Indiquer mon crédit de TVA",
+     "sorte": "mène à",
+     "cible": "N3.5 · Indiquer mon crédit de TVA · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/E3.10-tva-societe-jour-de-depot-non-saisi.html"
+    }
+   ]
+  },
+  {
+   "code": "E7.9",
+   "galerie": "E7.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/E7.9-tva-de-la-societe-ventes-dans-l-union.html",
+     "titre": "TVA de la société",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Ventes dans l’Union",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "83 096,93 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Aucun crédit (0,00 €)",
+       "Vérifié par le comptable",
+       "Saisi par Paul R. le 21/10/2027.Vérifié par Paul R. le 21/10",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Ventes dans l’UnionLes livraisons intracommunautaires et les services autoliquidés de chaque mois, par client et par numéro de TVA, pour vot",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/E7.9-tva-de-la-societe-ventes-dans-l-union.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "E10.1 · Charges",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.9-tva-de-la-societe-ventes-dans-l-union.html"
+    },
+    {
+     "libelle": "Ventes dans l’Union",
+     "sorte": "mène à",
+     "cible": "N7.9 · Ventes dans l’Union",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.9-tva-de-la-societe-ventes-dans-l-union.html"
+    },
+    {
+     "libelle": "Ventes à distance dans l’Union",
+     "sorte": "mène à",
+     "cible": "N7.8 · Ventes à distance dans l’Union",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-07/E7.9-tva-de-la-societe-ventes-dans-l-union.html"
+    }
+   ]
+  },
+  {
+   "code": "F10.10",
+   "galerie": "F10.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/F10.10-tva-regles-appliquees.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "83 097 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Aucun crédit (0,00 €)",
+       "Vérifié par le comptable",
+       "Saisi par Paul R. le 21/10/2027.Vérifié par Paul R. le 21/10",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/F10.10-tva-regles-appliquees.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "N10.3 · Modifier le crédit de TVA de départ · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/F10.10-tva-regles-appliquees.html"
+    }
+   ]
+  },
+  {
+   "code": "F10.2",
+   "galerie": "F10.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée depuis vos ventes, vos achats et vos charges enregistrés dans PILIQI",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "83 096,93 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Aucun crédit (0,00 €)",
+       "Vérifié par le comptable",
+       "Saisi par Paul R. le 21/10/2027.Vérifié par Paul R. le 21/10",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée depuis vos ventes, vos achats et vos charges enregistrés dans PILIQILigneLibellé, et ce qu’elle veut direBase HTT",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "N10.3 · Modifier le crédit de TVA de départ · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/F10.2-tva-declaration-calculee-depuis-vos-pieces.html"
+    }
+   ]
+  },
+  {
+   "code": "F10.3",
+   "galerie": "F10.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/F10.3-tva-estimation-unique.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "83 096,93 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "Septembre 2027point de départ du report",
+       "Aucun crédit (0,00 €)",
+       "Vérifié par le comptable",
+       "Saisi par Paul R. le 21/10/2027.Vérifié par Paul R. le 21/10",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "112 196 €",
+       "23 965 €",
+       "14 054 €",
+       "9 911 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %16 278,00 €TVA sur marge des occasions1 706,93 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €.Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du C",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 2027112 196 €23 965 €14 054 €9 911 €Déposéeseptembre 2"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-10/F10.3-tva-estimation-unique.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "mène à",
+     "cible": "N10.3 · Modifier le crédit de TVA de départ · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/F10.3-tva-estimation-unique.html"
+    }
+   ]
+  },
+  {
+   "code": "F10.4",
+   "galerie": "F10.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-10/F10.4-tva-ligne-26-remboursement-demande.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "Déclaration CA3 · extrait des lignes 16 à 27"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "16",
+       "Total de la TVA brute dueLa TVA facturée aux clients et auto",
+       "",
+       "27 255 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · extrait des lignes 16 à 27LigneLibellé, et ce qu’elle veut direBase HTTVA16Total de la TVA brute dueLa TVA facturée aux cl"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Voir la demande et la décision",
+     "sorte": "mène à",
+     "cible": "N10.2 · Remboursement du crédit de TVA",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-10/F10.4-tva-ligne-26-remboursement-demande.html"
+    }
+   ]
+  },
+  {
+   "code": "F17.2",
+   "galerie": "F17.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.2-F17.3-F17.4-081-tva-du-mois.html",
+     "titre": "TVA du mois (081)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · montants de la période, calculés par PILIQI",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "71 430,00 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · montants de la période, calculés par PILIQILigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de servi",
+     "Comment ce montant est calculéTVA collectée à 20 %14 286,00 €= TVA due14 286,00 €− TVA récupérée sur les chargesCharges validées par le cabi",
+     "Règles appliquéesCA3 mensuelle, sur option.Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôt",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202771 500 €14 300 €6 982 €7 318 €Déposéeseptembre 202"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.2-F17.3-F17.4-081-tva-du-mois.html"
+    },
+    {
+     "libelle": "Indiquer mon crédit de TVA",
+     "sorte": "mène à",
+     "cible": "N17.1 · TVA · indiquer mon crédit de TVA · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.2-F17.3-F17.4-081-tva-du-mois.html"
+    }
+   ]
+  },
+  {
+   "code": "F17.4",
+   "galerie": "F17.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.4-E14.2-tva-credit-a-verifier.html",
+     "titre": "TVA · crédit de départ à vérifier · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "Noter une CA3",
+     "TVA du 4e trimestre 2027 · CA3",
+     "Déclaration CA3 · estimation de la période en cours",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "21 802,16 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "3e trimestre 2027point de départ du report",
+       "-600,00 €",
+       "À vérifier par votre comptable",
+       "Saisi par J. Masson (propriétaire) le 04/10/2027.",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "3e trimestre 2027",
+       "47 212 €",
+       "9 996 €",
+       "10 610 €",
+       "Crédit 614 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Noter une CA3Quand la CA3 du 3e trimestre 2027 est déposée auprès de l’administration, vous la notez ici avec ce qu’elle a déclaré : le mont",
+     "Déclaration CA3 · estimation de la période en coursLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de servicesLe tota",
+     "Comment ce montant est calculéTVA collectée à 20 %2 434,00 €TVA sur marge des occasions9 632,16 € de marge hors taxes, calculée objet par ob",
+     "Règles appliquéesCA3 trimestrielle : chiffre d’affaires, acquisitions taxables comprises, d’au plus 1 000 000 € l’an passé et 1 100 000 € ce",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtat3e trimestre 202747 212 €9 996 €10 610 €Crédit 614 €Déposée2e "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.4-E14.2-tva-credit-a-verifier.html"
+    },
+    {
+     "libelle": "Modifier",
+     "sorte": "affiche",
+     "cible": "N17.4 · TVA · modifier le crédit de départ · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-17/F17.4-E14.2-tva-credit-a-verifier.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-17/F17.4-E14.2-tva-credit-a-verifier.html"
+    },
+    {
+     "libelle": "Confirmer le crédit",
+     "sorte": "mène à",
+     "cible": "F17.4 · TVA · noter une CA3 · correction",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.4-E14.2-tva-credit-a-verifier.html"
+    },
+    {
+     "libelle": "Noter une CA3",
+     "sorte": "mène à",
+     "cible": "F17.4 · TVA · noter une CA3 · correction",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/F17.4-E14.2-tva-credit-a-verifier.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.15",
+   "galerie": "F3.15",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.15-tva-de-la-societe-echeance-vers-le.html",
+     "titre": "TVA",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA du 4e trimestre 2027 · CA3",
+     "Déclaration CA3 · estimation de la période en cours",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "59 014,32 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "3e trimestre 2027",
+       "103 264 €",
+       "21 700 €",
+       "12 803 €",
+       "8 896 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · estimation de la période en coursLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de servicesLe tota",
+     "Comment ce montant est calculéTVA collectée à 20 %11 075,60 €TVA sur marge des occasions3 636,32 € de marge hors taxes, calculée objet par o",
+     "Règles appliquéesCA3 trimestrielle : chiffre d’affaires, acquisitions taxables comprises, d’au plus 1 000 000 € l’an passé et 1 100 000 € ce",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtat3e trimestre 2027103 264 €21 700 €12 803 €8 896 €Déposée2e tri"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-tva-de-la-societe-echeance-vers-le.html"
+    },
+    {
+     "libelle": "Indiquer mon crédit de TVA",
+     "sorte": "mène à",
+     "cible": "N3.5 · Indiquer mon crédit de TVA · PILIQI",
+     "partie_cible": "societe/tableau-de-bord",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/F3.15-tva-de-la-societe-echeance-vers-le.html"
+    }
+   ]
+  },
+  {
+   "code": "N14.2",
+   "galerie": "E14.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres.html",
+     "titre": "TVA · crédit de départ corrigé · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob.html",
+     "titre": "TVA · corriger le crédit de départ · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-14/N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti.html",
+     "titre": "TVA · crédit confirmé · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "Noter une CA3",
+     "TVA du 4e trimestre 2027 · CA3",
+     "Déclaration CA3 · estimation de la période en cours",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "21 802,16 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "3e trimestre 2027point de départ du report",
+       "-613,89 €",
+       "Vérifié par Jean P.",
+       "Saisi par J. Masson (propriétaire) le 04/10/2027.Corrigé par",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "3e trimestre 2027",
+       "47 212 €",
+       "9 996 €",
+       "10 610 €",
+       "Crédit 614 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Noter une CA3Quand la CA3 du 3e trimestre 2027 est déposée auprès de l’administration, vous la notez ici avec ce qu’elle a déclaré : le mont",
+     "Déclaration CA3 · estimation de la période en coursLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de servicesLe tota",
+     "Comment ce montant est calculéTVA collectée à 20 %2 434,00 €TVA sur marge des occasions9 632,16 € de marge hors taxes, calculée objet par ob",
+     "Règles appliquéesCA3 trimestrielle : chiffre d’affaires, acquisitions taxables comprises, d’au plus 1 000 000 € l’an passé et 1 100 000 € ce",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtat3e trimestre 202747 212 €9 996 €10 610 €Crédit 614 €Déposée2e "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Corriger le crédit de TVA de départ",
+     "intitules": [
+      "Corriger le crédit de TVA de départ"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Déclaration",
+       "type": "input",
+       "nom": "decl"
+      },
+      {
+       "libelle": "Solde de la déclaration (€)Négatif pour un crédit, 0,00 sans crédit. Un montant positif est refusé.",
+       "type": "input",
+       "nom": "solde"
+      },
+      {
+       "libelle": "Motif de la correctionObligatoire : sans motif, le geste est refusé.",
+       "type": "input",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres.html"
+    },
+    {
+     "libelle": "Confirmer le crédit",
+     "sorte": "affiche",
+     "cible": "N14.2 · TVA · crédit confirmé · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "affiche",
+     "cible": "N14.2 · TVA · corriger le crédit de départ · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob.html"
+    },
+    {
+     "libelle": "Noter une CA3",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · noter une CA3",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres.html"
+    },
+    {
+     "libelle": "Enregistrer la correction",
+     "sorte": "affiche",
+     "cible": "N14.2 · TVA · crédit de départ corrigé · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · noter une CA3",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "E14.2 · TVA · noter une CA3",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-14/N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.10",
+   "galerie": "N17.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+     "titre": "Noter un dépôt · expert-comptable déclaré",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Impôts et taxes",
+     "Impôt sur les sociétés 2027",
+     "Échéances fiscales"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Impôt sur les sociétés 2027Estimation de Jean P., expert-comptable déclaré, du 02/12/20271 133 €Acomptes déjà versés1 830 €En clairEstimatio",
+     "Échéances fiscales10déc.E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des Z d"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter un dépôt",
+     "intitules": [
+      "Noter un dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nature",
+       "type": "select",
+       "choix": [
+        "Liasse fiscale 2027 (2065 et annexes)",
+        "Déclaration de résultats (2031 ou 2035)",
+        "Comptes déposés au greffe"
+       ]
+      },
+      {
+       "libelle": "Date du dépôt",
+       "type": "text",
+       "nom": "dp-dt"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Noter un dépôt",
+     "sorte": "affiche",
+     "cible": "N17.10 · Noter un dépôt · expert-comptable déclaré",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Enregistrer le dépôt",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "N17.10 · Impôts et taxes · expert-comptable déclaré",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "N17.10 · Impôts et taxes · expert-comptable déclaré",
+     "partie_cible": "societe/impots-et-taxes",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.4",
+   "galerie": "F17.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.4-correction-credit-tva-depart-champ-edition-apres.html",
+     "titre": "TVA · crédit corrigé par le comptable · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.4-correction-credit-tva-depart-champ-edition.html",
+     "titre": "TVA · correction du crédit de départ · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.4-modification-credit-tva-depart-expert-comptable-apres.html",
+     "titre": "TVA · crédit modifié par le comptable · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.4-modification-credit-tva-depart-expert-comptable.html",
+     "titre": "TVA · modifier le crédit de départ · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "Noter une CA3",
+     "TVA du 4e trimestre 2027 · CA3",
+     "Déclaration CA3 · estimation de la période en cours",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "21 802,16 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Déclaration",
+       "Solde",
+       "État",
+       "Gestes",
+       "Actions"
+      ],
+      "exemple": [
+       "3e trimestre 2027point de départ du report",
+       "-613,89 €",
+       "Vérifié par Jean P.",
+       "Saisi par J. Masson (propriétaire) le 04/10/2027.Corrigé par",
+       "Modifier"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "3e trimestre 2027",
+       "47 212 €",
+       "9 996 €",
+       "10 610 €",
+       "Crédit 614 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Noter une CA3Quand la CA3 du 3e trimestre 2027 est déposée auprès de l’administration, vous la notez ici avec ce qu’elle a déclaré : le mont",
+     "Déclaration CA3 · estimation de la période en coursLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de servicesLe tota",
+     "Comment ce montant est calculéTVA collectée à 20 %2 434,00 €TVA sur marge des occasions9 632,16 € de marge hors taxes, calculée objet par ob",
+     "Règles appliquéesCA3 trimestrielle : chiffre d’affaires, acquisitions taxables comprises, d’au plus 1 000 000 € l’an passé et 1 100 000 € ce",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtat3e trimestre 202747 212 €9 996 €10 610 €Crédit 614 €Déposée2e "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Corriger le crédit de TVA de départ",
+     "intitules": [
+      "Corriger le crédit de TVA de départ"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Déclaration",
+       "type": "input",
+       "nom": "decl"
+      },
+      {
+       "libelle": "Solde de la déclaration (€)Négatif pour un crédit, 0,00 sans crédit. Un montant positif est refusé.",
+       "type": "input",
+       "nom": "solde"
+      },
+      {
+       "libelle": "Motif de la correctionObligatoire : sans motif, le geste est refusé.",
+       "type": "input",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Modifier le crédit de TVA de départ",
+     "intitules": [
+      "Modifier le crédit de TVA de départ"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Déclaration",
+       "type": "input",
+       "nom": "decl"
+      },
+      {
+       "libelle": "Solde de la déclaration (€)Négatif pour un crédit, 0,00 sans crédit. Un montant positif est refusé.",
+       "type": "input",
+       "nom": "solde"
+      },
+      {
+       "libelle": "Motif de la modificationObligatoire : sans motif, le geste est refusé.",
+       "type": "input",
+       "nom": "motif"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.4-correction-credit-tva-depart-champ-edition-apres.html"
+    },
+    {
+     "libelle": "Confirmer le crédit",
+     "sorte": "mène à",
+     "cible": "F17.4 · TVA · noter une CA3 · correction",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-correction-credit-tva-depart-champ-edition.html"
+    },
+    {
+     "libelle": "Noter une CA3",
+     "sorte": "mène à",
+     "cible": "F17.4 · TVA · noter une CA3 · correction",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-correction-credit-tva-depart-champ-edition-apres.html"
+    },
+    {
+     "libelle": "Enregistrer la correction",
+     "sorte": "affiche",
+     "cible": "N17.4 · TVA · crédit corrigé par le comptable · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-correction-credit-tva-depart-champ-edition.html"
+    },
+    {
+     "libelle": "Enregistrer la modification",
+     "sorte": "affiche",
+     "cible": "N17.4 · TVA · crédit modifié par le comptable · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-modification-credit-tva-depart-expert-comptable.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "F17.4 · TVA · noter une CA3 · correction",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-correction-credit-tva-depart-champ-edition.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "F17.4 · TVA · noter une CA3 · correction",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.4-correction-credit-tva-depart-champ-edition.html"
+    }
+   ]
+  },
+  {
+   "code": "N17.8",
+   "galerie": "N17.8",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html",
+     "titre": "Accord sur une rectificative à la baisse",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "TVA",
+     "TVA de novembre 2027 · CA3",
+     "Déclaration CA3 · calculée en direct depuis la comptabilité",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Votre crédit de TVA",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "71 430,00 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Déclaration CA3 · calculée en direct depuis la comptabilitéLigneLibellé, et ce qu’elle veut direBase HTTVAA1Ventes et prestations de service",
+     "Comment ce montant est calculéTVA collectée à 20 %14 286,00 €= TVA due14 286,00 €− TVA récupérée sur les chargesCharges validées par le cabi",
+     "Règles appliquéesCA3 mensuelle, sur option.Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôt",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202771 500 €14 300 €6 982 €7 318 €Déposéeseptembre 202"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Donner mon accord sur la CA3",
+     "intitules": [
+      "Donner mon accord sur la CA3"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Compte courant · •••• 4821Aucun nouveau prélèvement : la rectificative baisse le montant dû",
+       "type": "radio",
+       "nom": "ac"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text",
+       "nom": "confirmation"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html"
+    },
+    {
+     "libelle": "Indiquer mon crédit de TVA",
+     "sorte": "mène à",
+     "cible": "N17.1 · TVA · indiquer mon crédit de TVA · PILIQI",
+     "partie_cible": "societe/credit-de-tva-et-prorata",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E17.1 · TVA de la société · rejetée",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html"
+    },
+    {
+     "libelle": "Donner mon accord",
+     "sorte": "mène à",
+     "cible": "E17.1 · Déclarations · accord donné, prélèvement prévu",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "F17.22 · Poser une question sur cet écran · correction",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "fenetre",
+     "precision": "",
+     "premiere_page": "images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html"
+    }
+   ]
+  },
+  {
+   "code": "N7.9",
+   "galerie": "N7.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-07/N7.9-ventes-dans-l-union-aucune-vente.html",
+     "titre": "Ventes dans l’Union",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-07/N7.9-ventes-dans-l-union.html",
+     "titre": "Ventes dans l’Union",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Ventes dans l’Union",
+     "Livraisons intracommunautaires",
+     "Services autoliquidés par le client"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "N° de TVA du client",
+       "Client",
+       "Montant HT du mois",
+       "Régularisations",
+       "Net"
+      ],
+      "exemple": [
+       "DE812345676",
+       "Handyteile Berlin GmbH",
+       "600,00 €",
+       "− 120,00 €",
+       "480,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Télécharger (CSV)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.9-ventes-dans-l-union-aucune-vente.html"
+    },
+    {
+     "libelle": "Télécharger (XLSX)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-07/N7.9-ventes-dans-l-union-aucune-vente.html"
+    }
+   ]
+  }
+ ]
+}

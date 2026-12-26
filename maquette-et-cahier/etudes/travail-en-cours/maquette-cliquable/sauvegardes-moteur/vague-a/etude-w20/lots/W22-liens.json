@@ -1,0 +1,1117 @@
+[
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Modèles d’écritures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Nouveau modèle",
+  "cible": "16:N16.7-fenetre-modele-d-ecriture-vide"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Changer",
+  "cible": "16:N16.7-fenetre-modele-d-ecriture"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Désactiver",
+  "cible": "16:N16.7-modeles-d-ecritures-apres"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures",
+  "libelle": "Réactiver",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Nouveau modèle",
+  "cible": "16:N16.7-fenetre-modele-d-ecriture-vide"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Changer",
+  "cible": "16:N16.7-fenetre-modele-d-ecriture"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Désactiver",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modeles-d-ecritures-apres",
+  "libelle": "Réactiver",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Modèles d’écritures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Enregistrer le modèle",
+  "cible": "16:N16.7-fenetre-modele-d-ecriture-apres"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Retirer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture",
+  "libelle": "Ajouter une ligne",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "libelle": "Nouveau modèle",
+  "cible": "16:N16.7-fenetre-modele-d-ecriture-vide"
+ },
+ {
+  "page": "N16.7-fenetre-modele-d-ecriture-apres",
+  "libelle": "Changer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Règles d’affectation",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Nouvelle règle",
+  "cible": "16:N16.7-fenetre-regle-d-affectation-vide"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Changer",
+  "cible": "16:N16.7-fenetre-regle-d-affectation"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Désactiver",
+  "cible": "16:N16.7-regles-d-affectation-apres"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Monter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-regles-d-affectation",
+  "libelle": "Descendre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Nouvelle règle",
+  "cible": "16:N16.7-fenetre-regle-d-affectation-vide"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Changer",
+  "cible": "16:N16.7-fenetre-regle-d-affectation"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Désactiver",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Monter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-regles-d-affectation-apres",
+  "libelle": "Descendre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Règles d’affectation",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Enregistrer la règle",
+  "cible": "16:N16.7-fenetre-regle-d-affectation-apres"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation",
+  "libelle": "Monter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Monter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Nouvelle règle",
+  "cible": "16:N16.7-fenetre-regle-d-affectation-vide"
+ },
+ {
+  "page": "N16.7-fenetre-regle-d-affectation-apres",
+  "libelle": "Changer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Cycles de révision",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Nouveau cycle",
+  "cible": "16:N16.7-fenetre-cycle-de-revision-vide"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Changer",
+  "cible": "16:N16.7-fenetre-cycle-de-revision"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Désactiver",
+  "cible": "16:N16.7-cycles-de-revision-apres"
+ },
+ {
+  "page": "N16.7-cycles-de-revision",
+  "libelle": "Changer les seuils",
+  "cible": "16:N16.7-fenetre-seuils-de-revision"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Cycles de révision",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Nouveau cycle",
+  "cible": "16:N16.7-fenetre-cycle-de-revision-vide"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Changer",
+  "cible": "16:N16.7-fenetre-cycle-de-revision"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Désactiver",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Réactiver",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-cycles-de-revision-apres",
+  "libelle": "Changer les seuils",
+  "cible": "16:N16.7-fenetre-seuils-de-revision"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Cycles de révision",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Enregistrer le cycle",
+  "cible": "16:N16.7-fenetre-cycle-de-revision-apres"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Retirer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Ajouter une diligence",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision",
+  "libelle": "Monter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "libelle": "Cycles de révision",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "libelle": "Nouveau cycle",
+  "cible": "16:N16.7-fenetre-cycle-de-revision-vide"
+ },
+ {
+  "page": "N16.7-fenetre-cycle-de-revision-apres",
+  "libelle": "Changer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "libelle": "Cycles de révision",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision",
+  "libelle": "Enregistrer les seuils",
+  "cible": "16:N16.7-fenetre-seuils-de-revision-apres"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision-apres",
+  "libelle": "Cycles de révision",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision-apres",
+  "libelle": "Lettres de mission",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-fenetre-seuils-de-revision-apres",
+  "libelle": "Changer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Lettres de mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Nouveau modèle",
+  "cible": "16:N16.7-modele-de-lettre-de-mission-vide"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Ouvrir",
+  "cible": "16:N16.7-modele-de-lettre-de-mission"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission",
+  "libelle": "Désactiver",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission-apres"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Lettres de mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Nouveau modèle",
+  "cible": "16:N16.7-modele-de-lettre-de-mission-vide"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Ouvrir",
+  "cible": "16:N16.7-modele-de-lettre-de-mission"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Désactiver",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modeles-de-lettres-de-mission-apres",
+  "libelle": "Réactiver",
+  "cible": "16:N16.7-modeles-de-lettres-de-mission"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Lettres de mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Enregistrer le modèle",
+  "cible": "16:N16.7-modele-de-lettre-de-mission-apres"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Retirer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission",
+  "libelle": "Ajouter une tâche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Plan standard",
+  "cible": "16:N16.7-plan-standard-du-cabinet"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Modèle de la plaquette",
+  "cible": "16:N16.7-modele-de-la-plaquette"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Modèles d’écritures",
+  "cible": "16:N16.7-modeles-d-ecritures"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Règles d’affectation",
+  "cible": "16:N16.7-regles-d-affectation"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Cycles de révision",
+  "cible": "16:N16.7-cycles-de-revision"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Lettres de mission",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Enregistrer le modèle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Retirer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.7-modele-de-lettre-de-mission-apres",
+  "libelle": "Ajouter une tâche",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele",
+  "libelle": "Créer le brouillard",
+  "cible": "16:N16.11-fenetre-ecriture-depuis-un-modele-apres"
+ },
+ {
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele",
+  "libelle": "Depuis un modèle",
+  "cible": "16:N16.11-fenetre-ecriture-depuis-un-modele"
+ },
+ {
+  "page": "N16.11-fenetre-ecriture-depuis-un-modele-apres",
+  "libelle": "Depuis un modèle",
+  "cible": "16:N16.11-fenetre-ecriture-depuis-un-modele"
+ },
+ {
+  "page": "N16.12-regles-du-dossier",
+  "libelle": "Nouvelle règle",
+  "cible": "16:N16.12-fenetre-regle-du-dossier"
+ },
+ {
+  "page": "N16.12-regles-du-dossier",
+  "libelle": "Changer",
+  "cible": "16:N16.12-fenetre-regle-du-dossier"
+ },
+ {
+  "page": "N16.12-regles-du-dossier",
+  "libelle": "Désactiver",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.12-regles-du-dossier",
+  "libelle": "Monter",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.12-regles-du-dossier",
+  "libelle": "Descendre",
+  "cible": "affichage"
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier",
+  "libelle": "Enregistrer la règle",
+  "cible": "16:N16.12-fenetre-regle-du-dossier-apres"
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier",
+  "libelle": "Nouvelle règle",
+  "cible": "16:N16.12-fenetre-regle-du-dossier"
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier-apres",
+  "libelle": "Nouvelle règle",
+  "cible": "16:N16.12-fenetre-regle-du-dossier"
+ },
+ {
+  "page": "N16.12-fenetre-regle-du-dossier-apres",
+  "libelle": "Changer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "libelle": "Justifier",
+  "cible": "17:N17.13-fenetre-justifier-une-ligne"
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "libelle": "Viser au niveau 1",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "libelle": "Poser une question",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "libelle": "Voir la question",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "libelle": "Expliquer",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "libelle": "Faite",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "libelle": "Sans objet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.13-feuille-maitresse-d-un-cycle",
+  "libelle": "Enregistrer la conclusion",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.13-fenetre-justifier-une-ligne",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.13-fenetre-justifier-une-ligne",
+  "libelle": "Enregistrer la justification",
+  "cible": "17:N17.13-fenetre-justifier-une-ligne-apres"
+ },
+ {
+  "page": "N17.13-fenetre-viser-la-feuille",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.13-fenetre-viser-la-feuille",
+  "libelle": "Viser au niveau 1",
+  "cible": "17:N17.13-fenetre-viser-la-feuille-apres"
+ },
+ {
+  "page": "N17.13-fenetre-rouvrir-la-feuille",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.13-fenetre-rouvrir-la-feuille",
+  "libelle": "Rouvrir la feuille",
+  "cible": "17:N17.13-fenetre-rouvrir-la-feuille-apres"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification",
+  "libelle": "Fixer le seuil",
+  "cible": "17:N17.14-fenetre-seuil-de-signification-apres"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification",
+  "libelle": "Ouvrir la feuille",
+  "cible": "17:N17.13-feuille-maitresse-d-un-cycle"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification",
+  "libelle": "Voir la question",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification",
+  "libelle": "Poser la question au client",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification-apres",
+  "libelle": "Fixer le seuil",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification-apres",
+  "libelle": "Ouvrir la feuille",
+  "cible": "17:N17.13-feuille-maitresse-d-un-cycle"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification-apres",
+  "libelle": "Voir la question",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.14-fenetre-seuil-de-signification-apres",
+  "libelle": "Poser la question au client",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3",
+  "libelle": "Viser la révision au niveau 3",
+  "cible": "17:N17.15-fenetre-viser-la-revision-niveau-3-apres"
+ },
+ {
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3",
+  "libelle": "Viser au niveau 3",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3",
+  "libelle": "Étape précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3",
+  "libelle": "Étape suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+  "libelle": "Étape précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+  "libelle": "Étape suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission",
+  "libelle": "Annuler",
+  "cible": "depart"
+ },
+ {
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission",
+  "libelle": "Préparer la lettre",
+  "cible": "17:N17.16-fenetre-preparer-la-lettre-de-mission-apres"
+ },
+ {
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission",
+  "libelle": "Repartir du modèle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission",
+  "libelle": "Signer pour le cabinet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission",
+  "libelle": "Enregistrer le brouillon",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+  "libelle": "Repartir du modèle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+  "libelle": "Signer pour le cabinet",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+  "libelle": "Enregistrer le brouillon",
+  "cible": "affichage"
+ },
+ {
+  "page": "N17.17-revision-vue-par-la-societe",
+  "libelle": "Répondre",
+  "cible": "affichage"
+ }
+]

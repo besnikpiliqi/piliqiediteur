@@ -1,0 +1,144 @@
+Palette Ctrl K · propriétaire du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Palette Ctrl K · propriétaire du cabinet : la palette « Rechercher, aller à… » ouverte au-dessus de la page, avec les écrans permis à Claire D., propriétaire du cabinet (ecrans.md l. 69 ; isolation-et-lectures.md l. 29).
+Ajout · la liste ne montre que les écrans du menu du cabinet : ni dossier, ni personne, ni autre cabinet n'y est cherché ni nommé (isolation-et-lectures.md l. 29 ; ecrans.md l. 69).
+Ajout · elle s'ouvre par « Rechercher » ou Ctrl K, sans appel au serveur ; les écrans que le compte n'a pas ne sont pas dans la liste, la première ligne est choisie (ecrans.md l. 69).
+Changé · « Comptable au quotidien » sous Inès B. devient « Collaboratrice comptable » : c'est le nom de son rôle dans le dossier (equipe-du-cabinet.md l. 25).
+Changé · Barre des onglets du dossier 0702, vue par Claire D., propriétaire du cabinet, sans rôle dans ce dossier : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » ne montre que les totaux du mois et l'état des DSN ; « Juridique » se lit sans aucun geste ; « Conseil et IS » dit que la lettre de mission ne le prévoit pas. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Portefeuille
+Juridique
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Honoraires à facturer
+Mon temps
+Journal d'audit
+Données personnelles
+Abonnement
+Assistance de PILIQI
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers
+› Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 04/01/2027 PR IB ML SV
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Fiche du dossier
+Identité, régimes, mission et dossier permanent, tenus à jour par l'annuaire des entreprises, la liaison Piliqi et les règles 2027.4.
+Identité
+Dénomination SAS Maison Ferrand
+Forme SAS au capital de 50 000 €
+SIREN 007 788 995
+Activité 47.27H · Commerce de détail spécialisé d'autres produits d'épicerie et d'autres produits alimentaires n.c.a.
+Siège 102 cours Lafayette, Lyon 3e
+Dirigeant C. Ferrand, président
+Associés C. Ferrand (60 %) et L. Ferrand (40 %)
+Établissements Lyon · Les Halles · Fort-de-France · Martinique · Marigot · Boutique et location de voitures · Gustavia · Hôtel (fermé le 24/10/2027) · Saint-Pierre · Gîte
+Fiscalité
+Régime Impôt sur les sociétés · BIC
+TVA CA3 mensuelle · échéance vers le 24 du mois
+i
+La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr.
+Exercice 01/01/2027 – 31/12/2027
+Déclaration annuelle Liasse 2065 et annexes
+Crédit de TVA de départ 1 250,00 € · vérifié
+Taux des DOM Achats dans l'Union Exportations
+Mission et équipe
+Tenue de la comptabilité des 5 établissements et TVA mensuelle
+Déclarations OSS trimestrielles
+Comptes annuels et liasse
+Juridique annuel
+Paie et DSN (6 salariés)
+Honoraires 780 € HT par mois (5 établissements, OSS, paie)
+Budget temps 104 h passées sur 130 h prévues
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+ML Marc L. Juriste
+SV Sarah V. Gestionnaire de paie
+Gérer l'équipe
+Chaque personne de l'équipe ouvre ce client, avec son rôle ; vos autres collaborateurs ne le voient pas.
+Social
+Effectif 6 salariés
+Paie Tenue par le cabinet · Sarah V., gestionnaire de paie
+DSN Mensuelle, le 15
+Lien avec le client
+Relié depuis le 04/01/2027
+Factures Pièces Banque Paie Juridique
+Désignation par le client, actif depuis le 04/01/2027 · demandé par C. Ferrand · accepté par Claire D.
+7 autorisations accordées à votre cabinet
+Avoirs : voir
+Avoirs fournisseur : voir
+Charges : voir, ajouter, saisir et valider
+Clôtures de caisse : voir toutes celles de l'établissement
+Factures : voir toutes celles de l'établissement
+Factures d'achat : voir
+Paiements : voir
+Mettre fin au lien
+Dossier permanent
+7/7
+Statuts à jour
+Extrait Kbis de moins de trois mois
+Pièce d'identité du dirigeant et bénéficiaires effectifs
+Lettre de mission signée
+Mandat de télétransmission (EDI)
+Mandat SEPA et relevé d'identité bancaire
+Bail commercial
+Prochaines obligations
+15 déc. DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien 5 575 € Dans 12 jours
+15 déc. Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 1 900 € Dans 12 jours
+15 déc. CFE 2027 (solde) Un avis par commune d'implantation · prélèvement à l'échéance Dans 12 jours
+24 déc. TVA de novembre (CA3) Estimation à date · préparée par le cabinet, télétransmise après l'accord du client 6 507 € Dans 21 jours
+24 janv. 2028 TVA de décembre (CA3) Préparée par le cabinet Planifié
+Rechercher, aller à…
+[CHAMP ]
+Accueil Cabinet Exemple
+Dossiers Cabinet Exemple
+Portefeuille Cabinet Exemple
+Juridique Cabinet Exemple
+Échéancier Cabinet Exemple
+Messagerie Cabinet Exemple
+Nouveau dossier Cabinet Exemple
+Membres et équipes Cabinet Exemple
+Identité du cabinet Cabinet Exemple
+Vérification Cabinet Exemple
+Télécharger les documents Cabinet Exemple
+Honoraires à facturer Cabinet Exemple

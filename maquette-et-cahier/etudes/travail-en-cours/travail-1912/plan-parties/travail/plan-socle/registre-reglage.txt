@@ -1,0 +1,11 @@
+ÉCRIT	sortie/societe/charges.noms.tsv
+ÉCRIT	sortie/etablissement/factures.noms.tsv
+ÉCRIT	sortie/etablissement/tableau-de-bord.noms.tsv
+ÉCRIT	donnees/noms-partages.tsv
+ÉCRIT	sortie/societe/charges.tables-proposees.json
+ÉCRIT	sortie/etablissement/factures.tables-proposees.json
+ÉCRIT	sortie/etablissement/tableau-de-bord.tables-proposees.json
+ÉCRIT	donnees/tables-proposees.tsv
+ÉCRIT	travail/plan-socle/demandes-de-tables.json
+ÉCRIT	sortie/etablissement/factures.donnees.md
+ÉCRIT	sortie/etablissement/tableau-de-bord.donnees.md

@@ -1,0 +1,39 @@
+ERREURS (38) :
+- .claude/rules/abonnements-formules.md:28 : reste « le cabinet gardant son dossier, sans lien » : « …r où le retrait prend effet, le cabinet gardant son dossier, sans lien ; une société invitée par son cabinet a… »
+- .claude/rules/abonnements-formules.md:29 : reste lien qui continue dans une société résiliée : « …- La suspension et la résiliation ne retirent aucune fonction : le lien ou la déclaration qui dure continue en … »
+- .claude/rules/cabinet-hors-des-etablissements.md:33 : reste lien qui continue dans une société résiliée : « …, la lecture, le suivi et les questions continuent dans une société suspendue ou résiliée, un bandeau disant son état (décision d… »
+- .claude/rules/cabinet-hors-des-etablissements.md:40 : reste « non lié » (aucun dossier hors des clients liés) : « …comptabilité de ses dossiers : dossiers non liés et exercices « Tenue par mon cabinet » … »
+- .claude/rules/cabinets.md:26 : reste client « qui n'est pas sur PILIQI » chez un cabinet : « …lient lié, dans son identité légale, ou se tape pour un client qui n'est pas sur PILIQI. Dans un établ… »
+- .claude/rules/cabinets.md:26 : reste fiche client tapée à la main dans un établissement d'un cabinet : « …opose d'abord « Depuis un dossier », la saisie à la main restant possible (décision de Claude, option recommandée… »
+- .claude/rules/cabinets.md:31 : reste « non lié » (aucun dossier hors des clients liés) : « …t validé crée et travaille ses dossiers non liés avant sa vérification ; tant qu'il n'es… »
+- .claude/rules/cabinets.md:31 : reste création d'un dossier à la main : « …  - Un cabinet validé crée et travaille ses dossiers non liés avant sa vérification ; tant q… »
+- .claude/rules/cabinets.md:34 : reste résiliation d'un cabinet qui suspend seulement l'accès : « … et cabinet prévenus ; sa suspension ou sa résiliation suspend seulement l'accès.… »
+- .claude/rules/cabinets.md:39 : reste « dossiers, liés ou non » : « …un établissement, le sien compris : ses dossiers, liés ou non, avec leur production et, pour un clien… »
+- .claude/rules/cabinets.md:44 : reste invitation « depuis le dossier » : « …  - Il invite depuis le dossier du client, uniquement par son SIREN et … »
+- .claude/rules/cabinets.md:51 : reste téléphone saisi par le cabinet : « …de, option recommandée). L'e-mail et le téléphone que le cabinet a saisis dans son dossier ne remplissent que ce… »
+- .claude/rules/declaration-de-tva.md:32 : reste « non lié » (aucun dossier hors des clients liés) : « … son propriétaire ; la CA3 d'un dossier non lié se prépare dans la comptabilité du doss… »
+- .claude/rules/demandes-repetees.md:23 : reste création d'un dossier d'un cabinet : « …e sur un lien, aussi celui du client) : la création d'un dossier d'un cabinet, la composition de son équipe et chaque… »
+- .claude/rules/demandes-repetees.md:26 : reste lettre de mission « signée hors de PILIQI » : « …par le client, et le dépôt d'une lettre signée hors de PILIQI ; la saisie, la correction et le retrai… »
+- .claude/rules/ecrans.md:100 : reste « Nouveau dossier » (aucun dossier ne se crée à la main) : « …s les pages de gestion du propriétaire (nouveau dossier ou client, comptes des membres, journal d'audit d… »
+- .claude/rules/emails-audit-fichiers.md:86 : reste lettre de mission « signée hors de PILIQI » : « …(rejet ou accusé), la lettre de mission signée hors de PILIQI et l'accusé ou le récépissé d'un dépôt … »
+- .claude/rules/equipe-du-cabinet.md:16 : reste création d'un dossier à la main : « …chacun, donne et retire tous les rôles, crée les dossiers et compose l'équipe de chacun ; aucun r… »
+- .claude/rules/equipe-du-cabinet.md:59 : reste « dossiers, liés ou non » : « …siers du cabinet : un cabinet tient ses dossiers par SIREN, liés ou non, et, à part, le foyer fiscal d'un dirig… »
+- .claude/rules/equipe-du-cabinet.md:59 : reste création d'un dossier à la main : « …sa propre équipe ; seul le propriétaire crée un dossier. Le SIREN d'un dossier est unique dans … »
+- .claude/rules/equipe-du-cabinet.md:60 : reste « non lié » (aucun dossier hors des clients liés) : « …es sociétés inscrites : le dossier naît non lié et ne contient que ce que le cabinet sa… »
+- .claude/rules/equipe-du-cabinet.md:60 : reste « Inviter sur PILIQI » (le geste est « Inviter un client ») : « … que le cabinet saisit. Seul le geste « Inviter sur PILIQI » apprend que le SIREN est inscrit, l'i… »
+- .claude/rules/equipe-du-cabinet.md:60 : reste création d'un dossier à la main : « …  - Créer un dossier ne lit jamais les sociétés inscrites : … »
+- .claude/rules/equipe-du-cabinet.md:61 : reste « non lié » (aucun dossier hors des clients liés) : « …  - Un dossier est non lié, en invitation, lié ou au lien terminé.… »
+- .claude/rules/equipe-du-cabinet.md:61 : reste dossier « en invitation » (un dossier est « lié » ou « au lien terminé ») : « …  - Un dossier est non lié, en invitation, lié ou au lien terminé. L'acceptation … »
+- .claude/rules/equipe-du-cabinet.md:63 : reste création d'un dossier à la main : « … du cabinet, choisi par le propriétaire à la création du dossier, proposé d'office quand le cabinet n'en… »
+- .claude/rules/equipe-du-cabinet.md:69 : reste client « qui n'est pas sur PILIQI » chez un cabinet : « …été signe la lettre de mission. ») ; un client qui n'est pas sur PILIQI la signe hors de PILIQI, le signataire … »
+- .claude/rules/equipe-du-cabinet.md:69 : reste lettre de mission « signée hors de PILIQI » : « …te de cette signature, et la page dit « Signée hors de PILIQI le JJ/MM/AAAA » (signature du client : … »
+- .claude/rules/facture-electronique.md:28 : reste « non lié » (aucun dossier hors des clients liés) : « …abinet peut recevoir, pour ses dossiers non liés, les factures d'une ou de plusieurs aut… »
+- .claude/rules/isolation-cabinets.md:33 : reste état « résiliée » ou « close » d'un client lié : « …eul état de la société d'un client lié (active, suspendue, résiliée, close), lu dans la société par le lien actif … »
+- .claude/rules/isolation-cabinets.md:54 : reste foyer fiscal tenu à part des dossiers : « … jamais le foyer fiscal d'un dirigeant, dossier du cabinet sans lien avec la société (voir « Autres missions du cabinet ») (… »
+- .claude/rules/isolation-et-lectures.md:36 : reste « dossiers, liés ou non » : « …ble du dispositif anti-blanchiment, ses dossiers, liés ou non, leurs équipes et leurs rôles, la vigil… »
+- .claude/rules/isolation-et-lectures.md:72 : reste téléphone saisi par le cabinet : « …t, de son dossier, le seul e-mail et le seul téléphone saisis par le cabinet, copiés à l'activation … »
+- .claude/rules/isolation-et-lectures.md:83 : reste création d'un dossier à la main : « …et qui invite ce SIREN (jamais quand il crée un dossier, qui ne lit aucune société inscrite) et… »
+- .claude/rules/methodes-du-cabinet.md:21 : reste « non lié » (aucun dossier hors des clients liés) : « …ns la comptabilité d'un dossier (client non lié, ou exercice « Tenue par mon cabinet »)… »
+- .claude/rules/missions-du-cabinet.md:18 : reste « non lié » (aucun dossier hors des clients liés) : « …tion, remise en copie ; pour un dossier non lié, la paie et la vie sociale sont des don… »
+- .claude/rules/missions-du-cabinet.md:46 : reste foyer fiscal tenu à part des dossiers : « … dossier du foyer, que le cabinet tient à part de ses dossiers par SIREN, avec sa propre équipe (voir … »
+- .claude/rules/production-comptable-du-cabinet.md:16 : reste « non lié » (aucun dossier hors des clients liés) : « … le dossier la comptabilité d'un client non lié et, pour un client lié, celle d'un exer… »

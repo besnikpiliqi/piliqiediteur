@@ -1,0 +1,90 @@
+Contrats de location
+Annotation de maquette · ne se code pas
+Nouveau · N8.7 · Un établissement fermé ou suspendu consulte ses contrats et exporte la liste : ni « Nouveau contrat » ni « À émettre » ; le bandeau dit ce qui continue (le rendu d'un dépôt).
+D8 · cahier 4, R81 · location : la part d'un versement qui dépasse les risques couverts n'est pas un dépôt, elle se reçoit comme un acompte du contrat ; une empreinte de carte n'est jamais un dépôt ; la location longue d'un moyen de transport à un client établi hors de France est refusée.
+Q8.4 , recommandation appliquée (a) : un contrat numéroté (série « CTR », par établissement et par année, à sa signature) et imprimé, signé sur papier ou accepté par le lien d'un devis, des loyers préparés en brouillon à chaque échéance et émis d'un geste par la liste « À émettre » (règle : hebergement-chantiers-location.md , « Contrat de location »).
+Q8.8 , choix par défaut a : en lecture seule continuent l'état et le reversement de la taxe de séjour, la note d'une réception ou d'une opposition, l'encaissement d'une retenue échue et le rendu d'un dépôt ; aucune vente, aucune situation, aucun contrat, aucun dépôt reçu, aucun e-mail ; un bandeau le dit.
+Changé · avatar du sélecteur « LL » → « LO » (Lorient · Location : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Lorient · Location
+LO Lorient · Location MOBILE EXPRESS · LOR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Location
+Contrats de location
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Contrats de location
+Exporter la liste
+Cet établissement est en lecture seule : aucune vente, aucune situation, aucun contrat, aucun dépôt reçu et aucun e-mail ne partent plus. Les états et le reversement de la taxe de séjour, la note d'une réception ou d'une opposition, l'encaissement d'une retenue échue et le rendu d'un dépôt continuent.
+Contrat
+Client
+Objet
+Période
+Prochaine échéance
+Dépôt
+État
+CTR-LOR-2027-000014
+Atelier Menuiserie Le Gall
+Mini-pelle 1,8 t
+01/11/2027 au 31/01/2028
+01/01/2028
+Reçu 500,00 € Rendu 0,00 € · gardé 0,00 €
+En cours
+CTR-LOR-2027-000013
+Mme Nathalie Guyomard
+Remorque bagagère
+20/11/2027 au 28/11/2027
+—
+Reçu 150,00 € Rendu 150,00 € · gardé 0,00 €
+Clos
+CTR-LOR-2027-000012
+M. Yann Kerjean
+Échafaudage roulant
+15/10/2027 au 15/11/2027
+—
+Reçu 500,00 € Rendu 0,00 € · gardé 0,00 €
+Dépôt à rendre
+CTR-LOR-2027-000011
+SARL Bretagne Événements
+Tonnelle 6 × 3 m
+04/12/2027 au 06/12/2027
+—
+Aucun dépôt reçu
+Signé
+Brouillon
+Mme Anne Le Roux
+Bétonnière 160 L
+10/12/2027 au 12/12/2027
+—
+Aucun dépôt reçu
+Brouillon

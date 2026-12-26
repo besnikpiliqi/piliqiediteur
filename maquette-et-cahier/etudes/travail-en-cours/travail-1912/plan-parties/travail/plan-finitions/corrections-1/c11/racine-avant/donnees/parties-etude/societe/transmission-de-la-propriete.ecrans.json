@@ -1,0 +1,149 @@
+{
+ "partie": "societe/transmission-de-la-propriete",
+ "ecrans": [
+  {
+   "code": "EM06",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM06-transmission-proposition.html",
+     "titre": "E-mail · transmission, la proposition",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Le propriétaire de la SAS Mobile Express vous propose la propriété"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "l.fontaine@exemple.fr"
+     ],
+     [
+      "Objet",
+      "Le propriétaire de la SAS Mobile Express vous propose la propriété"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM06-transmission-proposition.html"
+    },
+    {
+     "libelle": "Voir la proposition",
+     "sorte": "mène à",
+     "cible": "T1 · Transmission de la propriété",
+     "partie_cible": "societe/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM06-transmission-proposition.html"
+    }
+   ]
+  },
+  {
+   "code": "EM06b",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM06b-transmission-refus.html",
+     "titre": "E-mail · transmission, le refus",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L. Fontaine a refusé la propriété"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "s.haddad@exemple.fr"
+     ],
+     [
+      "Objet",
+      "L. Fontaine a refusé la propriété"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM06b-transmission-refus.html"
+    }
+   ]
+  },
+  {
+   "code": "EM06c",
+   "galerie": "E-mails",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-2b/EM06c-transmission-acceptation.html",
+     "titre": "E-mail · transmission, l’acceptation",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "L. Fontaine a accepté la propriété"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [
+     [
+      "De",
+      "PILIQI [adresse d’envoi]"
+     ],
+     [
+      "À",
+      "s.haddad@exemple.fr"
+     ],
+     [
+      "Objet",
+      "L. Fontaine a accepté la propriété"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "N10 · Politique de confidentialité",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-2b/EM06c-transmission-acceptation.html"
+    }
+   ]
+  }
+ ]
+}

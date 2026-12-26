@@ -1,0 +1,63 @@
+« Inventaire d'ouverture » sur téléphone, en cartes
+Annotation de maquette · ne se code pas
+Correction proposée · E26.5 · Sur cet écran, 1 couleur est sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : pastille verte 3,15:1 ; lien 6,02:1. Proposé : pastille verte 4,79:1 ; lien 7,56:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Ajout · « Inventaire d'ouverture » de Montreuil · Croix-de-Chavaux, à 390 px, vu par H. Perrin : une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles.
+Ajout · à 390 px, la liste « Inventaire d'ouverture » s'affiche en cartes (une carte par ligne, le libellé à gauche, la valeur à droite, le tri en pastilles) ; les autres tableaux défilent de côté dans leur cadre (ecrans.md l. 36).
+Changé · le tableau à colonnes qui défilait de côté dans son cadre est remplacé par les cartes : mêmes colonnes (Numéro, Statut, Produits, Valeur du stock HT, Saisi par, Validé le, Actions), mêmes gestes (case à cocher, nom ou numéro, icônes de la ligne) ; le tri par colonne devient les pastilles « Trier par », la liste du tri est celle des en-têtes du tableau (aucune colonne de cette liste ne se trie) (ecrans.md l. 36).
+Écran touché · Les 1 lignes de la liste sont dessinées.
+Écran touché · le reste de l'écran (menu, en-tête, tuiles, filtres, pagination) est gardé tel quel (ecrans.md l. 17) ; image « Tel qu'il est » : la maquette vivante à 390 px, la liste en tableau dans son cadre.
+Écran touché · les éléments de la démonstration (bandeau, « Qui regarde », « Changer de personne (démonstration) ») ne sont pas dans PILIQI (ecrans.md l. 19)
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+Nouvel inventaire d'ouverture
+L'inventaire d'ouverture de l'établissement est validé : le stock bouge désormais par les factures d'achat, les ventes et les avoirs.
+INV-MTR-2027-0001
+Statut
+Validé
+Produits
+10
+Valeur du stock HT
+5 147,73 €
+Saisi par
+H. Perrin
+Validé le
+12/01/2027
+Afficher
+Affichage de 1 à 1 sur 1 résultat

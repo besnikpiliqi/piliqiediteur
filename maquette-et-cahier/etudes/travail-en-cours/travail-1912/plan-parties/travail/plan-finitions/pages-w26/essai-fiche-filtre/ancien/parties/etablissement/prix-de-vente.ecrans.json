@@ -1,0 +1,468 @@
+{
+ "partie": "etablissement/prix-de-vente",
+ "ecrans": [
+  {
+   "code": "E5.9",
+   "galerie": "E5.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/E5.9-essai-arrondi-au-dessus.html",
+     "titre": "Prix de vente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/E5.9-prix-de-vente-lecture-seule.html",
+     "titre": "Prix de vente",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-05/E5.9-prix-de-vente.html",
+     "titre": "Prix de vente",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Prix de vente",
+     "Bénéfice par palier",
+     "Essai"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Prix d’achat HT inférieur à",
+       "Bénéfice ajouté",
+       "Retirer"
+      ],
+      "exemple": [
+       "€ HT",
+       "€ HT",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Calculer automatiquement le prix de vente",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Seuil du palier 1",
+      "type": "input",
+      "nom": "s0"
+     },
+     {
+      "libelle": "Bénéfice du palier 1",
+      "type": "input",
+      "nom": "b0"
+     },
+     {
+      "libelle": "Seuil du palier 2",
+      "type": "input",
+      "nom": "s1"
+     },
+     {
+      "libelle": "Bénéfice du palier 2",
+      "type": "input",
+      "nom": "b1"
+     },
+     {
+      "libelle": "Seuil du palier 3",
+      "type": "input",
+      "nom": "s2"
+     },
+     {
+      "libelle": "Bénéfice du palier 3",
+      "type": "input",
+      "nom": "b2"
+     },
+     {
+      "libelle": "Bénéfice au-delà du dernier palier€ HT",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Arrondir le prix de vente",
+      "type": "checkbox",
+      "nom": "arrondi"
+     },
+     {
+      "libelle": "Formule d’arrondi",
+      "type": "select",
+      "nom": "formule",
+      "choix": [
+       "Prix en 9",
+       "Euro le plus proche",
+       "Multiple de 5 €"
+      ]
+     },
+     {
+      "libelle": "Prix d’achat HT€",
+      "type": "input"
+     },
+     {
+      "libelle": "TVA",
+      "type": "select",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Ajouter un palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "E5.9 · Prix de vente",
+     "partie_cible": "etablissement/prix-de-vente",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-05/E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Retirer le palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/E5.9-essai-arrondi-au-dessus.html"
+    },
+    {
+     "libelle": "Ajouter un palier",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-05/E5.9-prix-de-vente-lecture-seule.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-05/E5.9-prix-de-vente-lecture-seule.html"
+    },
+    {
+     "libelle": "Retirer le palier",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-05/E5.9-prix-de-vente-lecture-seule.html"
+    }
+   ]
+  },
+  {
+   "code": "F5.6",
+   "galerie": "F5.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-05/F5.6-formules-d-arrondi.html",
+     "titre": "Prix de vente",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Prix de vente",
+     "Bénéfice par palier",
+     "Essai"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Prix d’achat HT inférieur à",
+       "Bénéfice ajouté",
+       "Retirer"
+      ],
+      "exemple": [
+       "€ HT",
+       "€ HT",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Calculer automatiquement le prix de vente",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Seuil du palier 1",
+      "type": "input",
+      "nom": "s0"
+     },
+     {
+      "libelle": "Bénéfice du palier 1",
+      "type": "input",
+      "nom": "b0"
+     },
+     {
+      "libelle": "Seuil du palier 2",
+      "type": "input",
+      "nom": "s1"
+     },
+     {
+      "libelle": "Bénéfice du palier 2",
+      "type": "input",
+      "nom": "b1"
+     },
+     {
+      "libelle": "Seuil du palier 3",
+      "type": "input",
+      "nom": "s2"
+     },
+     {
+      "libelle": "Bénéfice du palier 3",
+      "type": "input",
+      "nom": "b2"
+     },
+     {
+      "libelle": "Bénéfice au-delà du dernier palier€ HT",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Arrondir le prix de vente",
+      "type": "checkbox",
+      "nom": "arrondi"
+     },
+     {
+      "libelle": "Formule d’arrondi",
+      "type": "select",
+      "nom": "formule",
+      "choix": [
+       "Prix en 9 (ex. 24,99 € → 29 €)",
+       "Euro le plus proche (ex. 24,60 € → 25 €)",
+       "Multiple de 5 € le plus proche (ex. 23,00 € → 25 €"
+      ]
+     },
+     {
+      "libelle": "Prix d’achat HT€",
+      "type": "input"
+     },
+     {
+      "libelle": "TVA",
+      "type": "select",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Ajouter un palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "F5.6 · Prix de vente",
+     "partie_cible": "etablissement/prix-de-vente",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    },
+    {
+     "libelle": "Retirer le palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-05/F5.6-formules-d-arrondi.html"
+    }
+   ]
+  },
+  {
+   "code": "N6.10",
+   "galerie": "F6.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html",
+     "titre": "Prix de vente vu par S. Haddad · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Prix de vente",
+     "Bénéfice par palier",
+     "Essai"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Prix d’achat HT inférieur à",
+       "Bénéfice ajouté",
+       "Retirer"
+      ],
+      "exemple": [
+       "€ HT",
+       "€ HT",
+       ""
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Calculer automatiquement le prix de vente",
+      "type": "checkbox",
+      "nom": "actif"
+     },
+     {
+      "libelle": "Seuil du palier 1",
+      "type": "input",
+      "nom": "s0"
+     },
+     {
+      "libelle": "Bénéfice du palier 1",
+      "type": "input",
+      "nom": "b0"
+     },
+     {
+      "libelle": "Seuil du palier 2",
+      "type": "input",
+      "nom": "s1"
+     },
+     {
+      "libelle": "Bénéfice du palier 2",
+      "type": "input",
+      "nom": "b1"
+     },
+     {
+      "libelle": "Seuil du palier 3",
+      "type": "input",
+      "nom": "s2"
+     },
+     {
+      "libelle": "Bénéfice du palier 3",
+      "type": "input",
+      "nom": "b2"
+     },
+     {
+      "libelle": "Bénéfice au-delà du dernier palier€ HT",
+      "type": "text",
+      "nom": "au"
+     },
+     {
+      "libelle": "Arrondir le prix de vente",
+      "type": "checkbox",
+      "nom": "arrondi"
+     },
+     {
+      "libelle": "Formule d’arrondi",
+      "type": "select",
+      "nom": "formule",
+      "choix": [
+       "Finir par ,90 (ex. 24,90 €)",
+       "Finir par ,99 (ex. 24,99 €)",
+       "À l’euro supérieur (ex. 25,00 €)"
+      ]
+     },
+     {
+      "libelle": "Prix d’achat HT€",
+      "type": "input"
+     },
+     {
+      "libelle": "TVA",
+      "type": "select",
+      "choix": [
+       "20 %",
+       "10 %",
+       "5,5 %",
+       "2,1 %",
+       "0 %"
+      ]
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Ajouter un palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    },
+    {
+     "libelle": "Retirer le palier",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-06/N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p.html"
+    }
+   ]
+  }
+ ]
+}

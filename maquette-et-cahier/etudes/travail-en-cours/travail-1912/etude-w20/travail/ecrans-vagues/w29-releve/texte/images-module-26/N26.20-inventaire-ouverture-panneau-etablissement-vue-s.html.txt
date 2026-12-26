@@ -1,0 +1,59 @@
+Inventaire d'ouverture · S. Haddad · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Inventaire d'ouverture » du panneau de l'établissement, vue par S. Haddad, propriétaire : la liste de l'établissement de la session, avec les gestes que ce compte a (ecrans.md l. 73).
+Ajout · même écran que pour le responsable de l'établissement : le menu de S. Haddad est celui de l'établissement de la session, et la liste en est lue sans rien montrer d'un autre établissement (ecrans.md l. 73).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Inventaire d'ouverture
+Nouvel inventaire d'ouverture
+L'inventaire d'ouverture de l'établissement est validé : le stock bouge désormais par les factures d'achat, les ventes et les avoirs.
+Numéro
+Statut
+Date du comptage
+Produits
+Valeur du stock HT
+Saisi par
+Validé le
+Actions
+INV-MTR-2027-0001
+Validé
+11/01/2027
+10
+5 147,73 €
+H. Perrin
+12/01/2027
+Afficher
+Affichage de 1 à 1 sur 1 résultat

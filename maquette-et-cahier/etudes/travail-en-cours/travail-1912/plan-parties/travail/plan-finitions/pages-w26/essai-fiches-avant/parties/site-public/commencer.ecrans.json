@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/commencer",
+ "ecrans": [
+  {
+   "code": "SP9",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP9-commencer.html",
+     "titre": "PILIQI · Commencer",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

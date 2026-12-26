@@ -1,0 +1,34 @@
+Adresse IP préparée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Ajouter une adresse IP autorisée : geste préparé : l'écran après « Préparer » : le geste attend l'approbation d'un autre opérateur, qui peut le retirer tant qu'il n'est pas approuvé (administration-de-l-editeur.md l. 34 et l. 26).
+Ajout · « Retirer ma préparation » : l'opérateur qui a préparé le geste le retire avant l'approbation (administration-de-l-editeur.md l. 34).
+P PILIQI Espace de l'éditeur
+Rechercher Ctrl K
+1
+OA Opérateur A Administrateur de l'éditeur
+OA Opérateur A Administrateur de l'éditeur
+Session jusqu'à 17:42 Déconnexion
+Tableau de bord
+Sociétés
+À traiter 7
+Récupérations 3
+Ouvertures 2
+Abonnements
+Attestations
+Violations et demandes
+Journal de l'éditeur
+Opérateurs
+Journaux du système
+Statistiques
+Opérateur A · Administrateur de l'éditeur · Session jusqu'à 17:42 · Déconnexion
+Ajouter une adresse IP autorisée
+Geste à deux · préparé par vous
+Geste préparé. Un autre opérateur l'approuve depuis sa propre session, dans les 24 heures, sinon il échoit.
+Le geste
+Action Ajouter une adresse IP autorisée
+Adresse 203.0.113.27
+Désignation Poste de l'Opérateur C
+Préparé par Opérateur A
+Préparé le 03/12/2027 à 09:30
+Expire le 04/12/2027 à 09:30
+Retirer ma préparation

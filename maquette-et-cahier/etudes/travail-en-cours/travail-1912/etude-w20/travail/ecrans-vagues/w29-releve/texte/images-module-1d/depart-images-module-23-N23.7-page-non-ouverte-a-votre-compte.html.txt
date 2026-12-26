@@ -1,0 +1,45 @@
+Paiement en ligne : page non ouverte
+Annotation de maquette · ne se code pas
+Nouvel écran · Un vendeur qui ouvre l'adresse de la page « Paiement en ligne » : elle n'est pas ouverte à son compte.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · alerte « Cette page n'est pas ouverte à votre compte. » : le menu de ce compte n'a pas l'entrée, le serveur refuse l'adresse (comptes-et-equipe.md l. 94).
+Messages · erreur métier : alerte claire, en français, jamais une erreur technique (ecrans.md).
+Données fixes · R. Diallo, vendeur, est le vendeur de la maquette.
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Cette page n'est pas ouverte à votre compte.

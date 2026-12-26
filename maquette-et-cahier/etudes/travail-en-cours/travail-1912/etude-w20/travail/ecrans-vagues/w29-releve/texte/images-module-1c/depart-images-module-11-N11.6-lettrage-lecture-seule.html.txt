@@ -1,0 +1,81 @@
+Lettrage
+Annotation de maquette · ne se code pas
+Q11.2 , décision de l'éditeur du 12/12/2026 : le propriétaire et l'expert-comptable de la société, déclaré ou cabinet lié, tiennent la comptabilité (saisir, valider, extourner, lettrer, affecter la banque, figer un mois, faire l'inventaire, arrêter les comptes, clôturer, produire le FEC) avec les mêmes droits ; le cabinet lié agit depuis le dossier de son client, dans l'espace de son cabinet, et l'expert-comptable déclaré dans l'espace de la société ; la double authentification est exigée des deux pour clôturer et pour produire le FEC ; l'administrateur de tous les établissements la lit ; jamais un responsable, un vendeur, un observateur ni un administrateur d'une sélection d'établissements. Cette page est dessinée pour le propriétaire ; l'expert-comptable déclaré figure sur les pages C11.1 ; la comptabilité d'un client dans le dossier de son cabinet est dessinée en partie 13.
+Nouveau · N11.6 · Le lettrage vu par L. Fontaine, administrateur de tous les établissements : il lit, sans « Lettrer », « Délettrer » ni « Proposer ».
+D1 · cahier 4, R94 · écritures : une écriture enregistrée n'est jamais modifiée ni supprimée, numérotée sans trou par journal et par exercice ; une écriture saisie naît au brouillard, validée elle ne change plus et se corrige par une extourne ; chaque mois se fige d'un geste ou de lui-même au plus tard le dernier jour du mois qui le suit ; une opération d'un mois figé prend le premier jour du mois ouvert.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+LF L. Fontaine Administrateur · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Lettrage
+Vous lisez la comptabilité de la société : seuls le propriétaire et l'expert-comptable de la société la tiennent.
+Compte de tiers
+Compte
+411 · Clients
+4117 · Clients, retenues de garantie
+401 · Fournisseurs
+4191 · Clients, acomptes reçus
+Compte auxiliaire
+[CHAMP OPEX · Opérateur Mobile Exemple]
+Lignes non lettrées
+Non lettrée
+Date
+Numéro
+Libellé
+Débit
+Crédit
+[CASE]
+23/10/2027
+VT-MTR 000354
+Facture FAC-MTR-2027-000391 · Opérateur Mobile Exemple
+1 353,20
+–
+[CASE]
+02/11/2027
+VT-PAR 000302
+Facture FAC-PAR-2027-000301 · Opérateur Mobile Exemple
+3 000,00
+–
+Lignes lettrées
+Date
+Numéro
+Libellé
+Débit
+Crédit
+Lettre
+[CASE]
+27/11/2027
+VT-MTR 000396
+Facture FAC-MTR-2027-000393 · Opérateur Mobile Exemple
+157,51
+–
+EE
+[CASE]
+30/11/2027
+CA-CHQ-MTR 000085
+Paiement de FAC-MTR-2027-000393 par chèque · Opérateur Mobile Exemple
+–
+157,51
+EE

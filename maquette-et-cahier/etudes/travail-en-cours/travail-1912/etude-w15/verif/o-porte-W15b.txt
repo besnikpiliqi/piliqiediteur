@@ -1,0 +1,47 @@
+W15b : 5 pages ; 0 problèmes ; 6 avertissements ; base c34554af ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 4, etats 12, filtre-couleur 0, identifiants 31, ordre-annonce 0, ordre 0, par-page 0, personnes 1, stripe 0, totaux 0 (avant : base-W15)
+  à relire fichier de EC changé hors des pages : images-module-15/R15.1-echanges-question-close-et-fil-clos.html.avant-retouches-w15
+  à relire fichier de EC changé hors des pages : images-module-16/N16.1-justificatifs-expert-comptable-declare.html.avant-retouches-w15
+  à relire fichier de EC changé hors des pages : images-module-1b/N1.3-equipe-redonner-l-acces.html.avant-retouches-w15
+  à relire fichiers changés hors de EC (aucun n’est une page ; pas de l’ouvrage des lots W15) : "maquette-et-cahier/etudes/ (1), maquette-et-cahier/cahier/ (1), maquette-et-cahier/etudes/ (3372), maquette-et-cahier/maquette/ (1)
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : etats 0 → 12
+  à relire compte monté (avertissement seulement, décision du 19/12/2026) : identifiants 26 → 31
+  (38 phrases hors porte : voir le compte rendu)
+nsignes lues sans vérification possible) :
+  hors porte l. 206 : Ajoute `.marque` si elles manquent. [précision de la façon] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 207 : Compte : Jean P., expert-comptable déclaré de SARL Troc Multimédia (Cabinet Voisin), dans l'espace de la société, comme… [compte, scène ou données : la porte ne les vérifie pas] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 208 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 215 : Retirée de l'écran : la carte `<section class="card"><div class="ch"><h3>Pièces du mois</h3></div>…`, en entier, avec «… [entier] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 216 : Retirée de l'écran : la carte `<section class="card"><div class="ch"><h3>Pièce sélectionnée</h3></div>…`, en entier, av… [entier facture Lambert Avocats proposition d'écriture phrase] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 219 : Retirées de l'écran : les quatre lignes « Lambert Avocats FA-2027-088 », « Énergie Nantes EN-1127 », « Assurance Atlant… [quatre montants notes] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 220 : À leur place, quatre lignes, chacune dans le balisage de la première : `<tr><td class="" data-l="Fichier"><b>loyer-nove… [quatre balisage première] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 222 : « energie-nantes-EN-1127.pdf » · « Hors d’une demande · déposé par J. Masson le 03/11/2027 » · puce warn : « Nouveau » [puce warn] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 223 : « releve-banque-octobre-2027.pdf » · « Demande de documents du 05/11/2027 · déposé par J. Masson le 08/11/2027 » · puce… [puce ok] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 224 : « assurance-atlantique-AT-4410.pdf » · « Hors d’une demande · déposé par J. Masson le 27/11/2027 » · puce warn : « Nouv… [puce warn] · N16.1-justificatifs-expert-comptable-declare.html
+  hors porte l. 236 : Ajoute `.marque` si elles manquent. [précision de la façon] · N16.1-joindre-a-une-ecriture.html
+  hors porte l. 237 : Compte : Jean P., expert-comptable déclaré, comme W15b-1. [compte, scène ou données : la porte ne les vérifie pas] · N16.1-joindre-a-une-ecriture.html
+  hors porte l. 238 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N16.1-joindre-a-une-ecriture.html
+  hors porte l. 240 : Fenêtre, juste après la zone principale, comme celle de `images-module-16/F16.12-affecter-mettre-en-attente.html` : `</… [zone principale comme] · N16.1-joindre-a-une-ecriture.html
+  hors porte l. 244 : première ligne, cochée : « 29/11/2027 », « CH », « Honoraires juridiques : contrat de dépôt-vente », « 1 200,00 € » et,… [puce warn] · N16.1-joindre-a-une-ecriture.html
+  hors porte l. 245 : seconde ligne : « 26/11/2027 », « OD », « Régularisation du loyer de novembre », « 950,00 € » et, en puce warn : « Pièc… [puce warn] · N16.1-joindre-a-une-ecriture.html
+  hors porte l. 248 : pied : « Annuler » (secondaire) et « Joindre la pièce » (principal). [secondaire principal] · N16.1-joindre-a-une-ecriture.html
+  hors porte l. 258 : Ajoute `.marque` si elles manquent. [précision de la façon] · N16.1-joindre-a-une-operation-bancaire.html
+  hors porte l. 259 : Compte : Jean P., expert-comptable déclaré, comme W15b-1. [compte, scène ou données : la porte ne les vérifie pas] · N16.1-joindre-a-une-operation-bancaire.html
+  hors porte l. 260 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N16.1-joindre-a-une-operation-bancaire.html
+  hors porte l. 262 : Fenêtre, juste après la zone principale, comme celle de `images-module-16/F16.12-affecter-mettre-en-attente.html` : `</… [zone principale comme] · N16.1-joindre-a-une-operation-bancaire.html
+  hors porte l. 266 : rangée de groupe « Du même montant », puis la ligne cochée : « 01/12/2027 », « Compte courant · •••• 7305 », « PRLV SEP… [cochée] · N16.1-joindre-a-une-operation-bancaire.html
+  hors porte l. 267 : rangée de groupe « De novembre 2027 », puis deux lignes : « 26/11/2027 », « Compte courant · •••• 7305 », « CB FOURNITU… [deux] · N16.1-joindre-a-une-operation-bancaire.html
+  hors porte l. 270 : pied : « Annuler » (secondaire) et « Joindre la pièce » (principal). [secondaire principal] · N16.1-joindre-a-une-operation-bancaire.html
+  hors porte l. 280 : Ajoute `.marque` si elles manquent. [précision de la façon] · N16.1-classer-sans-ecriture.html
+  hors porte l. 281 : Compte : Jean P., expert-comptable déclaré, comme W15b-1. [compte, scène ou données : la porte ne les vérifie pas] · N16.1-classer-sans-ecriture.html
+  hors porte l. 282 : (le reste de la page de départ ne change pas) [intitulé de l’écran] · N16.1-classer-sans-ecriture.html
+  hors porte l. 284 : Fenêtre, juste après la zone principale, comme celle de `images-module-16/F16.12-affecter-mettre-en-attente.html` : `</… [zone principale comme] · N16.1-classer-sans-ecriture.html
+  hors porte l. 286 : champ « Motif * », sur trois lignes, valeur : « Facture reçue en double : la même facture est déjà comptabilisée le 29/… [trois valeur] · N16.1-classer-sans-ecriture.html
+  hors porte l. 289 : pied : « Annuler » (secondaire) et « Classer sans écriture » (principal). [secondaire principal] · N16.1-classer-sans-ecriture.html
+  hors porte l. 290 : Le champ s'écrit dans le balisage du champ de motif de la mise en attente de F16.12, sans le cadre de correction : `<te… [s'écrit balisage motif mise attente F16 12 sans cadre correction] · N16.1-classer-sans-ecriture.html
+  hors porte l. 194 (ligne du lot) : Données fixes communes (de `images-module-16/N16.1-pieces-expert-comptable-declare.html`) :
+  hors porte l. 195 (ligne du lot) : - société : SARL Troc Multimédia (TROC MULTIMÉDIA, SIREN 006 679 310), propriétaire J. Masson ; expert-comptable déclaré : Jean P., Cabinet Voisin ; …
+  hors porte l. 196 (ligne du lot) : - pièce sélectionnée : la facture électronique reçue de Lambert Avocats, FA-2027-088, du 29/11/2027, 1 000,00 € HT, TVA 200,00 €, 1 200,00 € TTC ;
+  hors porte l. 197 (ligne du lot) : - compte de banque : « Compte courant · •••• 7305 ».
+  hors porte l. 198 (ligne du lot) : - Fenêtres de W15b-2 à W15b-4 : chacune s'ouvre sur la page « Pièces », qui ne change pas ; elle se place juste après la zone principale, `</main></d…
+  hors porte l. 199 (ligne du lot) : - Captures, depuis EC : `bash /tmp/claude-0/s/776445562285/scratchpad/dessin-1d/outils/cap-lot.sh ECH-W15b images-module-16 N16.1-justificatifs-exper…
+  hors porte l. 200 (ligne du lot) : - LISEZMOI : `images-module-1d/LISEZMOI-ECH-W15b.md`, cinq lignes (les quatre pages et la galerie).

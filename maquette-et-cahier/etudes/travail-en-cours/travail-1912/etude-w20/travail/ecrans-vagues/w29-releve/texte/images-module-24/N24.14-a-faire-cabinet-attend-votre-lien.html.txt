@@ -1,0 +1,36 @@
+À faire : Cabinet Exemple attend votre lien
+Annotation de maquette · ne se code pas
+Nouvel écran · N24.14 · « À faire » du propriétaire, dans l'espace d'une société validée sans la Complète, dont l'invitation de son cabinet est « En attente » : « Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète. », avec « Changer votre formule et vos options » (cabinets.md l. 52 ; tableau-de-bord.md l. 59 ; abonnements-formules.md l. 28).
+Ajout · l'entrée ne se montre qu'au propriétaire, dans l'espace de la société, jamais dans un établissement ; elle s'arrête quand l'invitation prend fin ou devient le lien ; chaque bouton suit la garde de son geste, que seul le propriétaire fait (cabinets.md l. 52 ; cabinets.md l. 59 ; tableau-de-bord.md l. 59 ; abonnements-formules.md l. 43).
+Ajout · « Refuser l'invitation », second bouton de l'entrée : le propriétaire refuse l'invitation depuis son espace (cabinets.md l. 52 ; QW14-1, option a).
+Changé · « Pour information » → « En attente » : l'entrée attend un geste du propriétaire (tableau-de-bord.md l. 24 ; tableau-de-bord.md l. 17 ; QW14-3, option a).
+Retiré · « Cabinet comptable », « Mon cabinet » et ses neuf entrées du menu : le comptable et « Mon cabinet » ne sont que dans la Complète, et le menu ne montre que les entrées de la formule en vigueur (abonnements-formules.md l. 30 ; abonnements-formules.md l. 23 ; nouveau-piliqi.md l. 35).
+Données fixes · SARL Boulangerie des Quais, SIREN 004 981 270, invitée par Cabinet Exemple, validée le 06/12/2027 à l'acceptation, avec l'Étendue, payée chaque mois ; son propriétaire, E. Collin, est inventé.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+EC E. Collin Propriétaire · SARL Boulangerie des Quais
+BQ BOULANGERIE DES QUAIS SIREN 004 981 270
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+BOULANGERIE DES QUAIS
+EC
+Bonjour E. Collin
+Propriétaire de BOULANGERIE DES QUAIS
+Déconnexion
+À faire
+En attente
+Abonnement · Cabinet Exemple attend votre lien : le lien avec un cabinet est dans la Complète.
+Avec la Complète, l'invitation de Cabinet Exemple devient votre lien ; vous pouvez aussi la refuser.
+Changer votre formule et vos options Refuser l'invitation

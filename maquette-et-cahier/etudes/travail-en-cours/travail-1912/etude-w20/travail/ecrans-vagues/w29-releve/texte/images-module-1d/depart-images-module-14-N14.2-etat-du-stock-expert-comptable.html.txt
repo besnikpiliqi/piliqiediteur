@@ -1,0 +1,60 @@
+État du stock à une date
+Annotation de maquette · ne se code pas
+Nouvel écran · Fenêtre « État du stock à une date » de l'espace de l'expert-comptable déclaré, ouverte depuis « Mois par mois ».
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Règle · le stock se lit sans case à cocher ; ni vendeur, ni déposant, ni IMEI (cabinets.md, ligne 20 ; isolation-cabinets.md, ligne 26 ; livre-de-police-et-occasion.md, « Lecture du livre »).
+Ajout · téléchargement CSV ou XLSX, noté au journal d'audit de la société (E14.5).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · mois par mois
+Journaux
+Mois par mois
+Suivi des pièces
+Voir l'état du stock à une date
+État du stock à une date
+À la date du [CHAMP 03/12/2027]
+Établissement
+Nantes · Talensac
+Famille
+Origine
+Quantité
+Valeur d'achat
+Smartphones d'occasion
+Rachat
+118
+42 100,00 €
+Consoles d'occasion
+Rachat
+41
+18 930,00 €
+Objets du dépôt-vente
+Dépôt-vente
+36
+24 500,00 €
+Accessoires neufs
+—
+260
+3 800,00 €
+Total au 03/12/2027
+455
+89 330,00 €
+Sans nom de vendeur ni de déposant : un nom ne se lit qu'avec sa pièce.
+Fermer
+Télécharger en XLSX
+Télécharger en CSV

@@ -1,0 +1,449 @@
+{
+ "id": "approuver-les-comptes",
+ "titre": "Approuver les comptes et verser un dividende",
+ "page": "Associés et dividendes",
+ "partie": "societe/associes-et-dividendes",
+ "moment": "an",
+ "fonction": "",
+ "seul": "Les associés décident. Vous déposez la décision signée, saisissez l’écriture et notez les paiements.",
+ "avec": "Avec le partage « juridique », votre comptable peut déposer la décision. En « Tenue par mon expert-comptable », lui seul saisit l’écriture.",
+ "but": "Après la clôture, les associés approuvent les comptes et décident où va le bénéfice. Une entreprise individuelle n’a ni associés à réunir ni comptes à déposer au greffe.",
+ "avant": [
+  "Les comptes annuels arrêtés et le montant du bénéfice",
+  "La décision des associés, signée, en PDF",
+  "Pour un acompte sur dividende : un bilan certifié, en PDF",
+  "Après un paiement : la déclaration 2777 déposée (impôts sur les dividendes)"
+ ],
+ "etapes": [
+  "Clôturez l’exercice : le bénéfice arrive alors au compte 120.",
+  "Les associés approuvent les comptes et signent leur décision, hors de PILIQI.",
+  "Ouvrez « Associés et dividendes », puis « Déposer une décision signée », puis « Déposer la décision ».",
+  "Avec « Comptabilité » : « Saisir l’écriture », puis « Saisir au brouillard » (à relire), puis validez dans « Écritures ».",
+  "Versez à chaque associé, personne physique, son dividende moins les retenues. La dispense ne vise que l’impôt : les prélèvements sociaux restent retenus. Puis « Noter une distribution ».",
+  "Déclarez la 2777 et payez les sommes retenues, hors de PILIQI, au plus tard le 15 du mois suivant. Puis notez-les.",
+  "Déposez les comptes sur le guichet unique. Puis « Impôts et taxes », « Noter un dépôt », « Comptes déposés au greffe » : le rappel s’arrête."
+ ],
+ "groupes": [
+  {
+   "t": "Les réglages juridiques (une fois)",
+   "champs": [
+    {
+     "c": "Associé unique",
+     "q": "Cochez si la société n’a qu’un associé.",
+     "o": "Vos statuts (le contrat de la société).",
+     "e": "Non cochée pour une SAS à deux associés",
+     "a": ""
+    },
+    {
+     "c": "L’associé unique est le seul dirigeant (président ou gérant)",
+     "q": "Cochez si cet associé, une personne, dirige seul. Déposer les comptes signés dans le délai vaut alors approbation.",
+     "o": "Vos statuts et votre extrait d’immatriculation.",
+     "e": "Non cochée",
+     "a": ""
+    },
+    {
+     "c": "La consultation écrite ou l’acte signé de tous les associés est prévu par les statuts",
+     "q": "Cochez seulement si vos statuts permettent de décider sans réunion.",
+     "o": "Vos statuts.",
+     "e": "Cochée",
+     "a": "Sans cette case, ces deux formes de décision ne sont pas proposées."
+    },
+    {
+     "c": "Nom",
+     "q": "Le nom de chaque associé. « Ajouter un associé » ouvre une ligne de plus.",
+     "o": "Vos statuts, ou votre registre des mouvements de titres.",
+     "e": "J. Morel",
+     "a": ""
+    },
+    {
+     "c": "Part",
+     "q": "La part du capital de cet associé, en pourcentage.",
+     "o": "Vos statuts.",
+     "e": "85 %",
+     "a": "Le total des parts des associés présents fait 100 %."
+    },
+    {
+     "c": "Sorti le",
+     "q": "Seulement quand l’associé a vendu ou cédé toutes ses parts : la date. Sinon, laissez vide.",
+     "o": "L’acte de cession.",
+     "e": "Vide",
+     "a": "Ne supprimez pas la ligne : la date suffit."
+    },
+    {
+     "c": "Délai d’approbation des statuts (autre SAS)",
+     "q": "Pour une SAS à plusieurs associés : le délai que vos statuts donnent pour approuver les comptes.",
+     "o": "Vos statuts.",
+     "e": "Six mois",
+     "a": "Sans saisie, PILIQI retient « six mois, à vérifier dans vos statuts »."
+    }
+   ]
+  },
+  {
+   "t": "La décision des associés",
+   "champs": [
+    {
+     "c": "Exercice",
+     "q": "L’année des comptes approuvés.",
+     "o": "La décision.",
+     "e": "2027",
+     "a": "Ce n’est pas l’année où vous signez."
+    },
+    {
+     "c": "Nature",
+     "q": "« Approbation des comptes », ou « Autre » (par exemple un acompte sur dividende, versé avant l’approbation).",
+     "o": "Le titre de la décision.",
+     "e": "Approbation des comptes",
+     "a": "Un acompte sur dividende demande un bilan certifié : voyez d’abord un expert-comptable."
+    },
+    {
+     "c": "Date de la décision",
+     "q": "Le jour où la décision est prise.",
+     "o": "En tête ou au bas de la décision signée.",
+     "e": "15/05/2028",
+     "a": "SARL, SA, associé unique : six mois après la fin de l’exercice (30/06/2028 pour 2027)."
+    },
+    {
+     "c": "Forme",
+     "q": "Comment la décision a été prise : assemblée, acte signé, associé unique, ou décision du gérant pour un acompte.",
+     "o": "La décision.",
+     "e": "Assemblée",
+     "a": "Un acompte sur dividende se décide par le gérant, le conseil d’administration ou le directoire."
+    },
+    {
+     "c": "Décision signée (PDF)",
+     "q": "Déposez la décision, signée par ceux qui doivent la signer.",
+     "o": "Votre dossier.",
+     "e": "decision-associes-2027.pdf",
+     "a": "PILIQI ne fait signer aucun procès-verbal (compte rendu de la décision)."
+    },
+    {
+     "c": "Bilan certifié (PDF)",
+     "q": "Seulement pour un acompte sur dividende : le bilan certifié sur lequel il se décide.",
+     "o": "Votre commissaire aux comptes, ou qui certifie le bilan.",
+     "e": "bilan-intermediaire.pdf",
+     "a": "L’acompte ne dépasse pas le bénéfice de ce bilan."
+    },
+    {
+     "c": "Réserve légale proposée",
+     "q": "La part du bénéfice que la loi oblige à garder : au moins 5 %, tant que la réserve n’atteint pas 10 % du capital. Les pertes d’avant se retirent du bénéfice.",
+     "o": "PILIQI la propose.",
+     "e": "500,00",
+     "a": ""
+    },
+    {
+     "c": "Dividende de",
+     "q": "La part du bénéfice versée à chaque associé. PILIQI propose selon les parts de chacun.",
+     "o": "La décision signée.",
+     "e": "5 100,00",
+     "a": "Changer le montant demande un motif."
+    },
+    {
+     "c": "Date de mise en paiement",
+     "q": "Le jour prévu pour verser le dividende.",
+     "o": "La décision.",
+     "e": "01/06/2028",
+     "a": "Au plus tard neuf mois après la fin de l’exercice (30/09/2028 pour 2027), sauf décision de justice."
+    }
+   ]
+  },
+  {
+   "t": "L’écriture d’affectation (où va le bénéfice)",
+   "champs": [
+    {
+     "c": "Pièce",
+     "q": "Le document qui justifie l’écriture : la décision déposée.",
+     "o": "PILIQI le propose.",
+     "e": "Décision des associés du 15/05/2028",
+     "a": ""
+    },
+    {
+     "c": "Date de l’écriture",
+     "q": "La date de la décision. PILIQI la propose.",
+     "o": "La décision.",
+     "e": "15/05/2028",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Le paiement et la 2777",
+   "champs": [
+    {
+     "c": "Paiement à",
+     "q": "Le jour du paiement et le dividende de cet associé. La banque verse ce montant moins les retenues.",
+     "o": "La décision et votre relevé de banque.",
+     "e": "Payé le 01/06/2028",
+     "a": ""
+    },
+    {
+     "c": "Dispense de prélèvement demandée le",
+     "q": "Seulement si l’associé a demandé à ne pas subir l’impôt prélevé à la source : la date de sa demande.",
+     "o": "La demande de l’associé.",
+     "e": "Vide",
+     "a": "Elle ne supprime pas les prélèvements sociaux : retenez-les quand même."
+    },
+    {
+     "c": "2777 déposée le",
+     "q": "La date du dépôt de la déclaration 2777, qui déclare les impôts sur les dividendes.",
+     "o": "L’accusé de dépôt.",
+     "e": "10/07/2028",
+     "a": "Déclarez et payez au plus tard le 15 du mois qui suit le paiement."
+    },
+    {
+     "c": "Base",
+     "q": "Le montant de base écrit sur la 2777 déposée.",
+     "o": "La 2777.",
+     "e": "",
+     "a": "PILIQI ne le calcule pas."
+    },
+    {
+     "c": "Prélèvement",
+     "q": "Le prélèvement d’impôt écrit sur la 2777.",
+     "o": "La 2777.",
+     "e": "",
+     "a": "PILIQI ne le calcule pas."
+    },
+    {
+     "c": "Prélèvements sociaux",
+     "q": "Les cotisations sociales prélevées, écrites sur la 2777.",
+     "o": "La 2777.",
+     "e": "",
+     "a": "PILIQI ne les calcule pas."
+    },
+    {
+     "c": "Pièce (PDF)",
+     "q": "Joignez la déclaration déposée.",
+     "o": "Votre espace des impôts.",
+     "e": "2777-juin-2028.pdf",
+     "a": ""
+    }
+   ]
+  },
+  {
+   "t": "Le dépôt des comptes au greffe",
+   "champs": [
+    {
+     "c": "Formalité",
+     "q": "Ce que vous avez fait sur le guichet unique (le site des formalités des entreprises). Le greffe (au tribunal) garde les comptes.",
+     "o": "La liste de la fenêtre.",
+     "e": "Dépôt des comptes 2027 au greffe",
+     "a": "Cette note garde le récépissé. Le rappel, lui, s’arrête avec « Impôts et taxes », « Noter un dépôt »."
+    },
+    {
+     "c": "Date du dépôt",
+     "q": "Le jour du dépôt réel.",
+     "o": "Le récépissé.",
+     "e": "10/06/2028",
+     "a": "Au plus un mois après l’approbation, deux mois par voie électronique."
+    },
+    {
+     "c": "Récépissé (PDF)",
+     "q": "Joignez le récépissé (la preuve du dépôt).",
+     "o": "Le guichet unique.",
+     "e": "recepisse-depot-comptes.pdf",
+     "a": ""
+    }
+   ]
+  }
+ ],
+ "reperes": [
+  {
+   "t": "Les délais",
+   "tete": [
+    "Quoi",
+    "Quand"
+   ],
+   "lignes": [
+    [
+     "Approuver les comptes (SARL, SA, associé unique)",
+     "Six mois après la fin de l’exercice : 30/06/2028 pour un exercice fini le 31/12/2027"
+    ],
+    [
+     "Approuver (autre SAS)",
+     "Le délai de vos statuts"
+    ],
+    [
+     "Déposer les comptes au greffe",
+     "Un mois après l’approbation, deux mois par voie électronique"
+    ],
+    [
+     "Verser le dividende",
+     "Neuf mois après la fin de l’exercice : 30/09/2028 pour un exercice fini le 31/12/2027"
+    ],
+    [
+     "2777 et son paiement",
+     "Le 15 du mois qui suit le paiement"
+    ],
+    [
+     "IFU (déclaration annuelle des sommes versées)",
+     "Au plus tard le 15 février de l’année suivante"
+    ]
+   ]
+  },
+  {
+   "t": "Les comptes employés",
+   "tete": [
+    "Compte",
+    "En clair"
+   ],
+   "lignes": [
+    [
+     "120",
+     "Le bénéfice à répartir"
+    ],
+    [
+     "1061",
+     "Réserve légale"
+    ],
+    [
+     "1068",
+     "Autres réserves"
+    ],
+    [
+     "110",
+     "Bénéfice laissé en attente (report à nouveau)"
+    ],
+    [
+     "457",
+     "Dividendes à payer, un associé par ligne"
+    ],
+    [
+     "1209 et 4579",
+     "Acompte sur dividende"
+    ],
+    [
+     "4423",
+     "Impôts et cotisations retenus sur le dividende"
+    ]
+   ]
+  },
+  {
+   "t": "Bon à savoir",
+   "tete": [
+    "Situation",
+    "Effet"
+   ],
+   "lignes": [
+    [
+     "Classer le virement dans « Banque »",
+     "« Compte » 457 pour le dividende, et une part négative sur « Compte » 4423 pour les retenues."
+    ],
+    [
+     "Classer le paiement de la 2777",
+     "« Compte » 4423."
+    ],
+    [
+     "Dirigeant travailleur indépendant (gérant majoritaire, par exemple)",
+     "La part au-delà de 10 % paie des cotisations sociales. Base des 10 % : capital, primes d’émission (payées en plus des parts) et compte courant (prêt à la société)."
+    ],
+    [
+     "Micro-entreprise au sens des comptes",
+     "La société peut demander que ses comptes ne soient pas publics."
+    ],
+    [
+     "Délai dépassé sans décision déposée",
+     "« Les comptes … ne sont pas approuvés : le délai est passé. »"
+    ]
+   ]
+  }
+ ],
+ "exemples": [
+  {
+   "t": "Une SAS au capital de 20 000 € partage 10 000 € de bénéfice",
+   "champs": [
+    [
+     "Exercice",
+     "2027"
+    ],
+    [
+     "Nature",
+     "Approbation des comptes"
+    ],
+    [
+     "Date de la décision",
+     "15/05/2028"
+    ],
+    [
+     "Forme",
+     "Assemblée"
+    ],
+    [
+     "Réserve légale proposée",
+     "500,00"
+    ],
+    [
+     "Dividende de",
+     "J. Morel 5 100,00 · A. Morel 900,00"
+    ],
+    [
+     "Date de mise en paiement",
+     "01/06/2028"
+    ]
+   ],
+   "ecriture": [
+    [
+     "120",
+     "Résultat de l’exercice (bénéfice)",
+     "10 000,00",
+     ""
+    ],
+    [
+     "1061",
+     "Réserve légale",
+     "",
+     "500,00"
+    ],
+    [
+     "457",
+     "Dividendes à payer · J. Morel",
+     "",
+     "5 100,00"
+    ],
+    [
+     "457",
+     "Dividendes à payer · A. Morel",
+     "",
+     "900,00"
+    ],
+    [
+     "1068",
+     "Autres réserves",
+     "",
+     "3 500,00"
+    ]
+   ],
+   "note": "La réserve légale est supposée vide avant cette décision. PILIQI propose l’écriture, sans jamais l’enregistrer seul."
+  }
+ ],
+ "suite": [
+  "La décision apparaît dans « Décisions des associés ».",
+  "Chaque associé passe « payée », puis « 2777 déposée ».",
+  "Gardez le récépissé du greffe dans « Formalités »."
+ ],
+ "regles": [
+  "CCB17",
+  "CCB18",
+  "CCB19",
+  "CCB29",
+  "MIS32",
+  "MIS33",
+  "MIS34",
+  "MIS35",
+  "MIS36",
+  "MIS37",
+  "MIS38",
+  "MIS39",
+  "MIS40",
+  "MIS41",
+  "MIS42",
+  "MIS49",
+  "PRO39"
+ ],
+ "ecrans": [
+  "833",
+  "834",
+  "835",
+  "838",
+  "840"
+ ]
+}

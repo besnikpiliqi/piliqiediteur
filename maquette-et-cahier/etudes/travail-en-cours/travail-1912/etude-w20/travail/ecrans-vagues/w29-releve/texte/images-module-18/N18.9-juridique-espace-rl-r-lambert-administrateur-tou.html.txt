@@ -1,0 +1,101 @@
+Juridique de Mon cabinet · R. Lambert · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Juridique » de l'espace de R. Lambert, administrateur de tous les établissements : l'entrée « Juridique » de « Mon cabinet » ouverte par R. Lambert, administrateur de tous les établissements : la vie sociale de SAS Atelier Morel, lue dans la société (missions-du-cabinet.md l. 33 ; comptes-et-equipe.md l. 66).
+Ajout · « Décision déposée » : la décision signée en PDF avec sa date, sa forme et l'affectation du résultat ; PILIQI ne tient aucun registre légal et ne fait signer aucun procès-verbal (missions-du-cabinet.md l. 34).
+Ajout · « Les formalités se font sur le guichet unique, hors de PILIQI. » : chaque formalité se note avec son récépissé (missions-du-cabinet.md l. 36).
+Ajout · aucun bouton d'écriture : l'administrateur de tous les établissements lit « Mon cabinet » comme le propriétaire, sans rien changer (comptes-et-equipe.md l. 66).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Charges
+TVA
+Facture électronique
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Données personnelles
+Intégrations
+Abonnement
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Juridique
+La vie de votre société : approbation des comptes, décisions des associés, formalités.
+Votre société
+Forme SAS au capital de 20 000 €
+Dirigeant J. Morel, président
+Associés J. Morel (85 %) et A. Morel (15 %)
+SIREN 001 122 332
+Siège ZA des Grands Champs, lot 12
+Approbation des comptes
+Étape
+Date
+Comptes 2026 approuvés
+24/06/2027
+Fait
+Affectation du résultat 2026
+Bénéfice 2026 de 58 640 € affecté en autres réserves
+Dépôt au greffe
+15/07/2027
+Fait
+Approbation des comptes 2027
+Avant le 30/06/2028
+À programmer par le cabinet
+En clair Le cabinet prépare les projets de décision ; la décision signée de vos associés se dépose en PDF sur la page « Associés et dividendes ». Les formalités se font sur le guichet unique, hors de PILIQI.
+Décision déposée
+Procès-verbal des décisions des associés du 24/06/2027, déposé en PDF par Marc L., juriste du cabinet, le 25/06/2027.
+Forme Procès-verbal d'assemblée
+Date de la décision 24/06/2027
+Affectation du résultat Bénéfice 2026 de 58 640 € affecté en autres réserves
+PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal : la décision signée se dépose en PDF.
+Ouvrir la décision
+Documents juridiques
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 24/06/2027
+Ouvrir
+Formalités
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Formalité
+Date
+Récépissé
+Dépôt des comptes 2026 au greffe
+15/07/2027
+Ouvrir
+Bénéficiaires effectifs
+à noter avec son récépissé
+Lecture seule
+Seul le propriétaire écrit au cabinet. Vous lisez cette page comme le propriétaire la voit.

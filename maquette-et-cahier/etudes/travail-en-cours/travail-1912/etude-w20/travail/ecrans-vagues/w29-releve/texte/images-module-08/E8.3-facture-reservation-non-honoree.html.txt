@@ -1,0 +1,76 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+Ajout · E8.3 · La nature « Réservation non honorée » : le prix de la prestation réservée, au taux de l'hébergement (10 %), sans ligne « Taxe de séjour » ; la ligne dit « Réservation du … au … non honorée » ; PILIQI ne reçoit pas d'arrhes.
+D4 · cahier 4, R77 · réservation non honorée : le prix de la prestation réservée, émis en facture de nature « Réservation non honorée », au taux de l'hébergement ou de la restauration sur place, sans taxe de séjour ; PILIQI ne reçoit pas d'arrhes.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+Mme Sophie Le Goff
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Réservation non honorée
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+Le prix de la prestation réservée, au taux de l'hébergement, sans taxe de séjour ; PILIQI ne reçoit pas d'arrhes.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP Réservation du 10/12/2027 au 12/12/2027 non honorée] RESA-NH
+Quantité * [CHAMP 2]
+PU HT [CHAMP 100.00]
+PU TTC * [CHAMP 110.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 200,00 € · TVA 20,00 € · Total TTC 220,00 €
+Créer
+Créer & Ajouter un autre
+Annuler

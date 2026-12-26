@@ -1,0 +1,79 @@
+Choisir la déclinaison
+Annotation de maquette · ne se code pas
+Nouvel écran · choix de la déclinaison à la caisse de Paris 11e · Oberkampf, panier pas encore encaissé ; état “refus”
+Ajout · nouvel écran : choix de la déclinaison à la caisse de Paris 11e · Oberkampf, panier pas encore encaissé ; état « refus » ; à 390 px : la fenêtre prend tout l'écran (catalogue.md l. 52)
+Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l'établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d'un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+Retiré · le panier de la page de départ : « Référence : SMS-RN13 », « Total HT 954,17 € · TVA 190,83 € · Total TTC 1 145,00 € », « Soit 57,25 € TTC, répartis sur les lignes ; le total à payer devient 1 087,75 €. », « Total à payer 1 145,00 € » (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « Plus de stock pour cette déclinaison dans l'établissement. » (catalogue.md l. 52)
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Mettre en attente
+En attente (2)
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Client comptoir
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 0,00 € · TVA 0,00 € · Total TTC 0,00 €
+Règlement
+Remise sur le total [CHAMP 0] %
+Total à payer 0,00 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP ] €
+Ajouter un mode de paiement
+Encaisser
+Choisir la déclinaison
+Coque cuir iPhone 15
+Une seule fiche par taille et couleur : chaque déclinaison a sa référence, son code-barres et son stock.
+Plus de stock pour cette déclinaison dans l'établissement.
+Déclinaison
+[CHAMP ] Noir · 6 CCU-IP15-NOI 29,90 €
+[CHAMP ] Marron · 4 CCU-IP15-MAR 29,90 €
+[CHAMP ] Bleu · 0 CCU-IP15-BLE · aucune en stock 29,90 €
+Annuler Choisir Bleu

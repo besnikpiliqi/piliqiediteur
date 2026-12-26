@@ -1,0 +1,121 @@
+# Passe C : pages d’abonnement hors de la passe
+
+Décision de l’éditeur du 19/12/2026 : aucun travail sur les abonnements, il va les changer. Ces pages sortent de la passe C et restent telles qu’au commit de base de la maquette (c88b3302), sans aucun changement ni ligne de bande ; elles prendront la palette (passes P et C du plan V) à leur redessin. Elles ne se recapturent pas non plus à la recapture finale du plan V (porte-recapture.py). Recherche : module 24 (Abonnements) et ses copies dans 1c et 1d, écrans dont le nom dit l’abonnement, et écrans dont le titre ou l’en-tête dit l’abonnement, sa résiliation, son impayé ou les factures de PILIQI (palette_c.abonnement()). Restent dans la passe les écrans d’un autre sujet qui montrent l’abonnement en passant : carte « À faire » ou bandeau « Ajoutez un moyen de paiement à votre abonnement », ligne du journal d’audit, société suspendue par l’éditeur ou révoquée, écran d’un module en lecture seule pendant une suspension.
+
+108 pages (dont 1 galerie) :
+
+- images-module-1c/images-module-24-E24.1-verification-validee-abonnement-administrateur.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html
+- images-module-1c/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html
+- images-module-1c/images-module-24-E24.6-a-faire-vue-de-l-administrateur.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-1d/images-module-24-E24.6-a-faire-vue-de-l-administrateur.html
+- images-module-1c/images-module-24-E24.7-a-attribuer-sans-le-bouton.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-1d/images-module-24-E24.7-a-attribuer-sans-le-bouton.html
+- images-module-1c/images-module-24-N24.1-abonnement-compte-sans-acces.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/N24.1-abonnement-compte-sans-acces.html
+- images-module-1c/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/N24.1-abonnement-vue-de-l-administrateur.html
+- images-module-1d/images-module-2-S2-societe-resiliee.html : écran d’abonnement : tableau de bord d’une société résiliée (résiliation de l’abonnement)
+- images-module-1d/images-module-24-E24.1-verification-validee-abonnement-administrateur.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.1-verification-validee-abonnement-proprietaire.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.10-apres-votre-depart-factures-de-piliqi.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.2-societe-suspendue-par-l-editeur.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-administrateur.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.2-societe-suspendue-pour-impaye-proprietaire.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.3-societe-resiliee-factures-et-reactivation.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.5-creation-derniere-etape-apres-la-validation.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.5-creation-derniere-etape-avant-la-validation.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.6-a-faire-changement-de-prix.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.6-a-faire-moyen-de-paiement.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.6-a-faire-plateforme-a-designer.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.6-a-faire-retard-et-suspension.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.6-a-faire-vue-de-l-administrateur.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.7-a-attribuer-facture-de-piliqi.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.7-a-attribuer-importer-en-charge-de-toute-la-societe.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.7-a-attribuer-sans-le-bouton.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.8-premieres-etapes-rien-n-est-facture.html : copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/N24.1-abonnement-cabinet-espace-du-cabinet.html
+- images-module-1d/images-module-24-N24.1-abonnement-cabinet.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/N24.1-abonnement-cabinet.html
+- images-module-1d/images-module-24-N24.1-abonnement-compte-sans-acces.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/N24.1-abonnement-compte-sans-acces.html
+- images-module-1d/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/N24.1-abonnement-vue-de-l-administrateur.html
+- images-module-1d/images-module-24-R24.1-inviter-sur-piliqi-qui-paie.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html
+- images-module-1d/images-module-24-R24.2-accueil-du-cabinet-espace-du-cabinet.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html
+- images-module-1d/images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire.html : copie d’un écran du module 24 (Abonnements) ; copie identique de images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html
+- images-module-24/E24.9-conditions-changent-prix.html : écran du module 24 (Abonnements) ; écran gardé de la maquette unique
+- images-module-24/E24.9-conditions-generales-abonnement.html : écran du module 24 (Abonnements) ; écran gardé de la maquette unique
+- images-module-24/EM24.1-email-votre-facture-carte.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.1-email-votre-facture-prelevement.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.10-email-rappel-designer-plateforme.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.10-email-resiliation-de-votre-abonnement.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.11-email-le-prix-change.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.12-email-alerte-moyen-de-paiement-change.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.2-email-paiement-refuse.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.3-email-facture-en-retard.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.4-email-rappel-facture-carte.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.4-email-rappel-facture.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.5-email-mise-en-demeure-resolution.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.5-email-mise-en-demeure.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.6-email-societe-suspendue-pour-impaye.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.7-email-societe-de-nouveau-active.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.8-email-carte-expire-bientot.html : écran du module 24 (Abonnements)
+- images-module-24/EM24.9-email-mandat-n-est-plus-valable.html : écran du module 24 (Abonnements)
+- images-module-24/F24.1-societe-suspendue-declaration-de-tva.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-actif.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-cabinet-espace-du-cabinet.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-cabinet.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-carte-expire.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-compte-sans-acces.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-en-retard.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-mandat-revoque.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-paiement-echoue.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-poste-reconnu.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-prix-annonce.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-resiliation-a-venir.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-resiliee.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-suspendue-par-l-editeur.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-suspendue-pour-impaye.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-suspension-annoncee.html : écran du module 24 (Abonnements)
+- images-module-24/N24.1-abonnement-vue-de-l-administrateur.html : écran du module 24 (Abonnements)
+- images-module-24/N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du.html : écran du module 24 (Abonnements)
+- images-module-24/N24.2-factures-de-piliqi-vide.html : écran du module 24 (Abonnements)
+- images-module-24/N24.3-fenetre-carte.html : écran du module 24 (Abonnements)
+- images-module-24/N24.3-fenetre-code-incorrect.html : écran du module 24 (Abonnements)
+- images-module-24/N24.3-fenetre-prelevement-sepa.html : écran du module 24 (Abonnements)
+- images-module-24/N24.3-regler-maintenant-choix.html : écran du module 24 (Abonnements)
+- images-module-24/N24.3-regler-maintenant-rien-a-payer.html : écran du module 24 (Abonnements)
+- images-module-24/N24.3-regler-maintenant-virement.html : écran du module 24 (Abonnements)
+- images-module-24/N24.4-resilier-date-future.html : écran du module 24 (Abonnements)
+- images-module-24/N24.4-resilier-fenetre.html : écran du module 24 (Abonnements)
+- images-module-24/N24.4-resilier-refus-code.html : écran du module 24 (Abonnements)
+- images-module-24/N24.4-resilier-refus-nom.html : écran du module 24 (Abonnements)
+- images-module-24/N24.4-resilier-refus-poste-reconnu.html : écran du module 24 (Abonnements)
+- images-module-24/N24.5-reactiver-fenetre.html : écran du module 24 (Abonnements)
+- images-module-24/N24.5-reactiver-refus-societe-effacee.html : écran du module 24 (Abonnements)
+- images-module-24/N24.5-reactiver-refus-societe-revoquee.html : écran du module 24 (Abonnements)
+- images-module-24/N24.6-avoir-de-piliqi.html : écran du module 24 (Abonnements)
+- images-module-24/N24.6-facture-de-piliqi-deux-territoires.html : écran du module 24 (Abonnements)
+- images-module-24/N24.8-changement-de-prix.html : écran du module 24 (Abonnements)
+- images-module-24/N24.8-plateforme-a-designer.html : écran du module 24 (Abonnements)
+- images-module-24/N24.8-prelevement-rejete.html : écran du module 24 (Abonnements)
+- images-module-24/N24.8-sans-moyen.html : écran du module 24 (Abonnements)
+- images-module-24/N24.8-suspension-annoncee.html : écran du module 24 (Abonnements)
+- images-module-24/N24.9-enregistrement-en-cours.html : écran du module 24 (Abonnements)
+- images-module-24/N24.9-moyen-enregistre.html : écran du module 24 (Abonnements)
+- images-module-24/N24.9-moyen-refuse.html : écran du module 24 (Abonnements)
+- images-module-24/N24.9-paiement-en-cours-de-confirmation.html : écran du module 24 (Abonnements)
+- images-module-24/N24.9-rien-enregistre.html : écran du module 24 (Abonnements)
+- images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html : écran du module 24 (Abonnements)
+- images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html : écran du module 24 (Abonnements)
+- images-module-24/R24.2-accueil-du-cabinet-espace-du-cabinet.html : écran du module 24 (Abonnements)
+- images-module-24/R24.2-accueil-du-cabinet-menu-et-a-faire.html : écran du module 24 (Abonnements)
+- images-module-24/index.html : galerie du module 24 (Abonnements)
+- images-module-25/N25.16-facture-de-piliqi.html : écran d’abonnement : facture de PILIQI (abonnement), vue de l’éditeur
+- images-module-25/N25.16-vue-du-mois.html : écran d’abonnement : « Abonnements et factures », vue de l’éditeur
+- images-module-25/N25.4-fiche-societe-resiliee.html : écran d’abonnement : fiche d’une société résiliée (résiliation de l’abonnement), vue de l’éditeur
+- images-module-25/N25.4-fiche-societe-suspendue-impaye.html : écran d’abonnement : fiche d’une société suspendue pour impayé (abonnement), vue de l’éditeur
+- images-module-25/N25.4-fiche-societe-validee-abonnement.html : écran d’abonnement (nom de la page)
+- images-module-2c/VC6-cabinet-resilie.html : écran d’abonnement : vérification d’un cabinet résilié (résiliation de l’abonnement)
+- images-module-2d/VC6-cabinet-resilie.html : écran d’abonnement : vérification d’un cabinet résilié (résiliation de l’abonnement) ; copie identique de images-module-2c/VC6-cabinet-resilie.html
+
+Pages des lots V qui sont aussi des pages d’abonnement : 4. Déjà hors de la passe C (exclues avec leur lot), elles n’en reviennent jamais (--avec-lots-v, --galeries-des-lots-v) ; la même décision vaut pour leur lot V (V5, V6), à qui le signaler :
+
+- images-module-1d/images-module-24-E24.11-journal-d-audit-abonnement.html : page du lot V6 ; copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.5-etablissements-compte-ce-mois.html : page du lot V5 ; copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html : page du lot V5 ; copie d’un écran du module 24 (Abonnements)
+- images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html : page du lot V5 ; copie d’un écran du module 24 (Abonnements)

@@ -1,0 +1,139 @@
+Menu du compte · Paul R., membre du cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Corrigé le 21/12/2026 · le fond reprend la fiche complétée depuis l'écran d'origine ; la fenêtre ou le menu ne change pas (equipe-du-cabinet.md l. 61).
+Corrigé le 21/12/2026 · le fond suit la disposition de l'écran du modèle, comme la page R16.2-fiche-chef-de-mission (Paul R.) refaite dans ce lot ; la fenêtre, le menu ou le bandeau ouvert dessus ne change pas (nouveau-piliqi.md l. 19).
+Nouvel écran · Menu du compte ouvert, vu par Paul R., membre du cabinet : le menu du compte s'ouvre sous la barre du haut, avec les entrées que ce compte a (ecrans.md l. 74).
+Ajout · « Votre profil » ouvre le profil du compte ; « Aide et contact » ouvre dans un nouvel onglet la page publique ; « Écrire à l'éditeur » ouvre la messagerie de l'appareil, sujet « Question de Cabinet Exemple » ; « Informations légales » se déplie dans le menu, sans appel au serveur (ecrans.md l. 74 ; ecrans.md l. 76).
+Ajout · le menu d'un membre n'a ni « Administration de la société », réservée au propriétaire du cabinet, ni « Mes établissements » (ecrans.md l. 103).
+Ajout · « Thème clair ou sombre » et « Déconnexion » gardent leur texte et leur ordre (ecrans.md l. 74 ; ecrans.md l. 79).
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Fiche du dossier
+Identité, régimes, mission et dossier permanent, tenus à jour par l'annuaire des entreprises, la liaison Piliqi et les règles 2027.4.
+Identité
+i
+Identité légale et réglages fiscaux communs d'un client lié : ils se lisent dans la société par le lien, avec « lu le 03/12/2027 » ; ceux d'un dossier non lié se saisissent.
+Dénomination SAS Atelier Morel
+Forme SAS au capital de 20 000 €
+SIREN 001 122 332
+Activité 43.32G · Travaux de menuiserie bois et PVC
+Siège ZA des Grands Champs, lot 12
+Dirigeant J. Morel, président
+Associés J. Morel (85 %) et A. Morel (15 %)
+Fiscalité
+Régime Impôt sur les sociétés · BIC
+TVA CA3 mensuelle · échéance le 21 du mois
+Exercice 01/01/2027 – 31/12/2027
+Déclaration annuelle Liasse 2065 et annexes
+Mission et équipe
+Présentation des comptes annuels
+Paie et DSN (7 salariés)
+Juridique annuel
+Honoraires 890 € HT par mois (comptabilité, paie, juridique)
+Budget temps 118,5 h passées sur 142 h prévues
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+IB Inès B. Collaboratrice comptable
+SV Sarah V. Assistante · Gestionnaire de paie
+ML Marc L. Juriste
+L'équipe donne l'accès à ce client : le propriétaire du cabinet la compose.
+Social
+Effectif 7 salariés
+Paie Pièces de paie et DSN : lues par le gestionnaire de paie et le signataire
+DSN Mensuelle, le 15
+Lien avec le client
+Relié depuis le 11/01/2027
+Demande de rattachement acceptée · demandée par Claire D. · acceptée par le propriétaire de la société · lu le 03/12/2027
+Les huit cases que la société a cochées
+[CASE cochee grisee] Factures : voir toutes celles de l'établissement
+[CASE cochee grisee] Paiements : voir
+[CASE cochee grisee] Avoirs : voir
+[CASE cochee grisee] Clôtures de caisse : voir toutes celles de l'établissement
+[CASE grisee] Factures d'achat : voir
+[CASE grisee] Avoirs fournisseur : voir
+[CASE cochee grisee] Charges : voir, ajouter, saisir et valider
+[CASE grisee] Documents : télécharger les documents par période (ZIP ou CSV)
+Établissements ouverts : 1
+Les cinq partages
+Banque en lecture seule Justificatifs déposés Factures électroniques reçues Paie Juridique : non partagé
+Mettre fin au lien
+Dossier permanent
+5/5
+Statuts à jour
+Extrait Kbis de moins de trois mois
+Lettre de mission signée
+Mandat de télétransmission (EDI)
+Mandat SEPA et relevé d'identité bancaire
+Prochaines obligations
+15 déc. 0427 DSN de novembre et cotisations sociales À déposer avant le 15/12 · PILIQI ne paie rien 13 463 € Dans 12 jours
+15 déc. 0427 Acompte d'impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours
+15 déc. 0427 CFE 2027 (solde) Avis dans l'espace professionnel · prélèvement à l'échéance Dans 12 jours
+21 déc. 0427 TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après l'accord du client 6 464 € Dans 18 jours
+17 janv. 2028 0427 DSN de décembre Déposée par le cabinet (le 15 tombe un samedi) Planifié
+21 janv. 2028 0427 TVA de décembre (CA3) Préparée par le cabinet Planifié
+Comptabilité
+Exercice 2027 · du 01/01/2027 au 31/12/2027 Ouvert · dernier mois figé : octobre
+Exercice 2026 Clos le 20/02/2027
+Tenue Tenue par mon cabinet
+Plan de comptes Plan standard du cabinet, tenu par le cabinet
+Journaux VT-ATM Ventes · CH Charges · BQ01 Banque · TV TVA · OD Opérations diverses · IN Inventaire · AN À-nouveaux
+Banques
+Compte principal Banque Exemple · IBAN FR76 •••• •••• •••• 4471 8
+Entrée des relevés Importés par le cabinet · « Importer un relevé » (N16.4)
+Dernier relevé 30/11/2027
+Relevé manquant aucun
+Paul R. Membre du cabinet
+Votre profil
+Thème clair ou sombre
+Aide et contact
+Écrire à l'éditeur
+Informations légales
+Déconnexion

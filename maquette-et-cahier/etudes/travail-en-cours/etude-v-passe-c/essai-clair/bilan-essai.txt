@@ -1,0 +1,41 @@
+essai de la passe C : 14 pages ; alertes « contraste » après la passe : 0 ; alertes nouvelles d’une autre sorte : 0 ; pages sans rapport de capture : 0 []
+images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html : contraste 3 → 0 ; autres alertes 0 → 0
+    avant  [light 1280] contraste : 4.39 « 0702 » nd
+    avant  [dark 1280] contraste : 2.99 « 7 autorisations accordées à votre cabine » SUMMARY
+    avant  [dark 390] contraste : 2.99 « 7 autorisations accordées à votre cabine » SUMMARY
+images-module-04/F4.11-client-numero-xi-et-grece.html : contraste 4 → 0 ; autres alertes 2 → 2
+    avant  [light 1280] contraste : 4.32 « Ses identifiants et son adresse dès la c » SMALL
+    avant  [light 390] contraste : 4.32 « Ses identifiants et son adresse dès la c » SMALL
+    avant  [dark 1280] contraste : 3.67 « * » req ; 3.67 « * » req ; 3.67 « * » req
+    avant  [dark 390] contraste : 3.67 « * » req ; 3.67 « * » req ; 3.67 « * » req
+images-module-04/F4.7-client-modifier-selon-l-autorisation.html : contraste 2 → 0 ; autres alertes 2 → 2
+    avant  [dark 1280] contraste : 3.20 « Synthèse » on ; 2.82 « compta@sasnettoyagepr.example » A
+    avant  [dark 390] contraste : 3.20 « Synthèse » on ; 2.82 « compta@sasnettoyagepr.example » A
+images-module-06/F6.6-paiement-tous-les-clients.html : contraste 2 → 0 ; autres alertes 2 → 2
+    avant  [dark 1280] contraste : 3.67 « * » SUP
+    avant  [dark 390] contraste : 3.67 « * » SUP
+images-module-07/F7.9-factures-et-devis-delai-fin-de-mois-trop-long.html : contraste 0 → 0 ; autres alertes 2 → 2
+images-module-08/C8.7-sejour-refuse-sans-motif.html : contraste 0 → 0 ; autres alertes 0 → 0
+images-module-12/C12.1-ligne-du-livre.html : contraste 2 → 0 ; autres alertes 4 → 4
+    avant  [light 1280] contraste : 4.39 « 9 » n ; 4.39 « 0 » n
+    avant  [light 390] contraste : 4.39 « 9 » n ; 4.39 « 0 » n
+images-module-12/C12.1-nouveau-rachat-personne-morale.html : contraste 2 → 0 ; autres alertes 4 → 4
+    avant  [dark 1280] contraste : 2.43 « MTR-086 » mono lp-on ; 2.82 « Ajouter » SPAN
+    avant  [dark 390] contraste : 2.43 « MTR-086 » mono lp-on ; 2.82 « Ajouter » SPAN
+images-module-19/N19.7-import-inventaire-apercu.html : contraste 1 → 0 ; autres alertes 0 → 0
+    avant  [dark 1280] contraste : 4.23 « Référence déjà sur un produit de l’établ » apercu__raison ; 4.23 « Code-barres déjà sur un produit de l’éta » apercu__raison
+images-module-1d/images-module-04-E4.8-nouveau-fournisseur-siren-de-la-societe.html : contraste 0 → 0 ; autres alertes 2 → 2
+images-module-1d/images-module-23-N23.1-versements.html : contraste 0 → 0 ; autres alertes 4 → 4
+images-module-1d/images-module-26-E26.5-liste-police-telephone.html : contraste 4 → 0 ; autres alertes 4 → 4
+    avant  [light 1280] contraste : 4.39 « 9 » n ; 4.39 « 0 » n
+    avant  [light 390] contraste : 4.39 « 9 » n ; 4.39 « 0 » n
+    avant  [dark 1280] contraste : 2.82 « D’où viennent ces informations ? » SUMMARY ; 2.98 « Nouveau rachat » b p ; 2.82 « MTR-085 » lk mono lp-nlk ; 2.82 « MTR-084 » lk mono lp-nlk
+    avant  [dark 390] contraste : 2.82 « D’où viennent ces informations ? » SUMMARY ; 2.98 « Nouveau rachat » b p ; 2.82 « MTR-085 » lk mono lp-nlk ; 2.82 « MTR-084 » lk mono lp-nlk
+images-module-1d/images-remises-p1-p2-B-autorisations-observateur.html : contraste 2 → 0 ; autres alertes 8 → 8
+    avant  [dark 1280] contraste : 2.77 « 1 » badge ; 2.43 « Nom » rf-tri ; 2.43 « Identifiant » num rf-auto rf-tri ; 2.43 « Rôle » rf-tri
+    avant  [dark 390] contraste : 2.77 « 1 » badge ; 2.43 « Nom » rf-tri ; 2.43 « Identifiant » num rf-auto rf-tri ; 2.43 « Rôle » rf-tri
+images-module-21/F21.1-077-livre-de-police-completer-la-piece-d-identite.html : contraste 4 → 0 ; autres alertes 2 → 2
+    avant  [light 1280] contraste : 3.77 « D’où viennent ces informations ? » SUMMARY ; 3.77 « Nouveau rachat » b p ; 4.39 « 24 » n ; 4.39 « 0 » n
+    avant  [light 390] contraste : 3.77 « D’où viennent ces informations ? » SUMMARY ; 3.77 « Nouveau rachat » b p ; 4.39 « 24 » n ; 4.39 « 0 » n
+    avant  [dark 1280] contraste : 1.05 « Lyon 3e · Guillotière » B ; 2.41 « 24 lignes » SMALL
+    avant  [dark 390] contraste : 1.05 « Lyon 3e · Guillotière » B ; 2.41 « 24 lignes » SMALL

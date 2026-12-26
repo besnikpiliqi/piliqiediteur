@@ -1,0 +1,6 @@
+- sessions, jobs, cache, cache_locks : les instants que Laravel écrit en secondes sont en `bigint` ; en `integer`, ils ne s'écrivent plus après janvier 2038, dans la durée de conservation des documents.
+- sessions : les colonnes de PILIQI sont vides permises, car l'enregistreur de Laravel n'écrit que les siennes ; celui de PILIQI les remplit à la connexion. Choix : une session d'un compte sans instant de connexion est tenue pour échue (connexion-et-securite.md:31).
+- sessions : aucune clé vers users ni vers postes_reconnus, ce niveau n'en ayant pas ; un compte retiré et un poste retiré ferment leurs sessions par leur numéro et par leur uuid (connexion-et-securite.md:77).
+- failed_jobs : Laravel écrit le message de l'exception ; l'enregistreur des échecs de PILIQI n'écrit que la classe et la trace (tables-de-la-base.md:32).
+- jobs, failed_jobs : aucune table de lots de tâches (`job_batches`) n'est dans la liste fermée ; PILIQI n'emploie donc pas `Bus::batch`.
+- migrations : Laravel la crée et l'écrit par le rôle des migrations ; le programme ne la crée pas, et le rôle de PILIQI n'y a que la lecture (tables-de-la-base.md:157).

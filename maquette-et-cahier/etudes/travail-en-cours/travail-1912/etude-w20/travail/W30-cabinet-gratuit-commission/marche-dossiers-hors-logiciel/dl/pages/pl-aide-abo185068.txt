@@ -1,0 +1,217 @@
+Les abonnements Pennylane pour les entreprises | Centre d'aide Pennylane
+Passer au contenu principal
+CommunautéPennylane Academy
+FrançaisDeutschEspañol
+FrançaisRechercher⌘K
+Débuter sur Pennylane
+Compte Pro
+Dépôt de capital
+Application mobile
+Banques
+Ventes
+Achats
+Pilotage & Analyses
+Collaboration comptable
+Gestion interne
+Paramètres des dossiers
+Saisie comptable
+Imports / Exports
+Révision
+Déclarations
+États financiers
+Collaboration client
+Général
+Intégrations, MCP et API
+Réforme facturation électronique
+Toutes les collectionsGénéralAbonnement et facturationLes abonnements Pennylane pour les entreprises
+Les abonnements Pennylane pour les entreprises
+GESTION - Comparez les différents abonnements de Pennylane destinés aux entreprises.
+Mis à jour cette semaine
+Copier pour LLM
+Pennylane est à la fois un outil de gestion financière et une plateforme facilitant la collaboration entre les entreprises et leur comptable.
+Cet article présente cinq formules d'abonnement mensuel destinées aux entreprises, toutes sans engagement, dont le plan Collaboratif accessible par l'intermédiaire d'un cabinet comptable :
+Starter (payant)
+Collaboratif (facturé par le cabinet)
+Basique (payant)
+Essentiel (payant)
+Premium (payant)
+Le prix de votre abonnement dépend du plan et du palier d'utilisateurs souscrits (1, 5, 10 utilisateurs ou plus), selon les besoins de votre entreprise — et non du nombre d'utilisateurs réellement actifs à un instant donné. Le montant que vous payez peut donc différer de la grille tarifaire actuelle si vous bénéficiez d'un ancien tarif préférentiel conservé tant que vous ne changez ni de plan ni de palier (voir la section « À propos des changements d'abonnement » plus bas). Pour connaître le détail exact de votre facturation actuelle, consultez votre dernière facture ou contactez le support.
+Utilisateurs et rôles
+ℹ️ Chaque palier d'abonnement définit un nombre maximal d'utilisateurs, dont une partie peut disposer d'un rôle Gestion :
+1 utilisateur : jusqu'à 1 utilisateur Gestion ;
+5 utilisateurs : jusqu'à 2 utilisateurs Gestion ;
+10 utilisateurs : jusqu'à 5 utilisateurs Gestion.
+Les places Gestion non utilisées peuvent être attribuées à des utilisateurs Employés.
+Par exemple, avec le palier 5 utilisateurs, vous pouvez avoir 2 utilisateurs Gestion et 3 utilisateurs Employés, ou 1 utilisateur Gestion et 4 utilisateurs Employés.
+Si vous avez besoin d'un troisième utilisateur Gestion, vous devez passer au palier 10 utilisateurs, même si vous n'avez pas atteint la limite de 5 utilisateurs au total.
+Pour comparer le coût et le contenu de nos abonnements payants, consultez la grille tarifaire Pennylane pour les entreprises. Dans Pennylane, vous pouvez aussi ouvrir Gestion abonnement (icône 🚀) > Comparer les plans.
+Collaboratif
+L'abonnement Collaboratif est réservé aux entreprises invitées sur Pennylane par leur cabinet comptable. Cet abonnement est généralement payé par le cabinet à l'origine de l'invitation.
+​
+Si vous ouvrez un compte Pennylane en autonomie, vous devrez payer votre abonnement de votre poche.
+​
+Si votre dossier est déjà rattaché à un cabinet comptable mais que vous payez actuellement un abonnement personnel (Basique, Essentiel...), le passage au plan Collaboratif ne peut pas être demandé directement par l'entreprise. C'est votre cabinet comptable qui doit activer ce plan de son côté et prendre en charge la facturation. Contactez votre cabinet pour qu'il effectue cette démarche.
+La visibilité du cabinet comptable rattaché à votre dossier ne dépend pas du plan choisi (Essentiel ou Collaboratif). Lorsqu'un cabinet est rattaché à un dossier, vous pouvez identifier cet accès depuis Paramètres entreprise > Gestion de l'équipe. Ce rattachement est propre au dossier sélectionné : il ne s'applique pas automatiquement à toutes les entreprises accessibles avec le même identifiant.
+Le plan Collaboratif vous permet de :
+Collaborer avec votre comptable au plus près de vos opérations.
+Agréger et suivre toutes vos transactions bancaires au même endroit.
+Dématérialiser et regrouper vos factures clients et fournisseurs.
+Avec l'abonnement Collaboratif, vous pouvez aussi tester les fonctionnalités de gestion de Pennylane, comme l'éditeur de factures (création illimitée de factures et de devis) et le suivi de trésorerie.
+Contenu du plan Collaboratif
+Voici ce qui est compris dans notre abonnement Collaboratif.
+Collaboration comptable
+Transmission automatique de vos opérations et justificatifs à votre comptable
+Espace de partage de documents pour vous et votre comptable
+Échange de messages avec votre comptable et vos collaborateurs
+Connexion à vos services de stockage en ligne (Google Drive/Dropbox)
+Importation de factures par transfert d'e-mail vers une adresse spéciale
+Synchronisation avec vos comptes bancaires (100+ banques)
+Vue centralisée de vos transactions bancaires (agrégation)
+Ajout de justificatifs/commentaires à vos transactions
+Suggestion de rapprochements entre vos transactions et vos factures
+Gestion des achats
+Importation et centralisation de vos factures fournisseurs
+Scan de justificatifs papier via l'application mobile Pennylane
+Compatibilité Factur-X
+Gestion des ventes
+Importation et centralisation de vos factures clients
+1 modèle de devis et 1 modèle de factures personnalisables
+Création de devis en illimité
+Création de factures clients en illimité
+Création de modèles d'e-mails en illimité
+Format de facture compatible avec la facturation électronique
+Liste de vos clients, de vos fournisseurs et de vos produits
+Ce qui n'est pas inclus dans le plan Collaboratif
+Les modules suivants ne sont pas accessibles avec un abonnement Collaboratif :
+Compte pro et cartes de paiement Pennylane
+Paiement des factures clients par e-virement ou Stripe
+Saisie et remboursement des notes de frais
+Tableau de bord financier
+Connexion API et Marketplace intégrations
+Rapports comptables avancés
+ℹ️ Les connexions bancaires sont incluses dans tous les abonnements. En revanche, les connexions API et intégrations avec des outils tiers ne sont pas incluses dans les plans Collaboratif, Starter et Basique. Elles sont disponibles à partir du plan Essentiel.
+Starter (payant)
+L'abonnement Starter s'adresse aux indépendants, notamment ceux qui effectuent leur dépôt de capital sur Pennylane ainsi qu'aux utilisateurs existants qui disposent jusqu'ici d'un plan Collaboratif et qui veulent bénéficier d'un Compte Pro intégré à leur outil.
+⚠️ L'ouverture d'un Compte Pro Pennylane est obligatoire dans les 30 jours qui suivent la souscription au plan Starter.
+Passé ce délai, l'abonnement sera automatiquement basculé vers le plan Basique (14€HT/mois pour 1 utilisateur) et votre facture sera ajustée en conséquence.
+📖 Consultez notre article dédié pour connaître le détail de l'abonnement Starter.
+Basique (payant)
+L'abonnement Basique s'adresse aux entreprises qui souhaitent centraliser leurs opérations essentielles, tout en bénéficiant d'options bancaires plus avancées et d'une gestion des paiements fournisseurs plus complète.
+Contenu du plan Basique
+En plus de tout ce qui est compris dans notre abonnement Collaboratif, voici ce qui est inclus dans le cadre de notre abonnement Basique.
+Compte Pro et cartes
+IBAN/RIB français (disponible au format PDF)
+Dépôts couverts par la garantie du FGDR (jusqu'à 100 000 €)
+Commande de cartes physiques Mastercard en illimité
+Cartes Premium
+Création de cartes virtuelles en illimité
+Création de cartes éphémères en illimité (1 paiement/carte)
+Virements SEPA (entrants et sortants) illimités
+Paiements par prélèvements SEPA (core ou B2B) illimités
+Avance de trésorerie sous 48 heures
+Notification à chaque paiement avec une carte Pennylane
+Relance automatique des collaborateurs si justificatifs manquants
+Gestion des achats
+Paiement des factures fournisseurs en 1-clic (via Compte Pro, services bancaires tiers et export de fichier XML)
+Virements sortants groupés via import XML
+Suivi des paiements fournisseurs en retard
+Fiches fournisseurs, clients et produits
+Contrôle de cohérence entre les IBAN sur les fiches fournisseurs et ceux sur les factures
+Paramétrage des modes et délais de paiements des fournisseurs depuis leurs fiches
+Réconciliation achats et transactions
+Paiement à échéance automatique des factures
+Justificatifs des transactions réalisées par carte
+Gestion des ventes
+2 modèles de devis et 2 modèles de factures personnalisables
+Création de factures en illimité (y compris proforma)
+Création d'avoirs pour vos clients en illimité
+Centralisation de la gestion de votre comptabilité
+Ce qui n'est pas inclus dans l'abonnement Basique
+Les modules suivants ne sont pas accessibles avec un abonnement Basique :
+Saisie, import, soumission (y compris depuis l'application mobile) et remboursement des notes de frais
+Tableau de bord financier
+Connexion API et Marketplace intégrations
+Rapports comptables avancés
+Essentiel (payant)
+L'abonnement Essentiel vous donne accès à la signature électronique des devis, aux notes de frais, au prévisionnel de trésorerie, et à la connexion API et Marketplace intégrations — soit l'accès à des centaines de logiciels : solutions de paie, outils RH, e-commerce, encaissement, reporting…
+Contenu du plan Essentiel
+En plus de tout ce qui est compris dans notre abonnement Basique, voici ce qui est inclus dans le cadre de notre abonnement Essentiel.
+Gestion des achats
+Export de fichiers XML pour paiements de factures groupés
+Gestion de notes de frais
+Indemnités kilométriques
+Circuits de validation à un niveau des notes de frais
+Gestion des ventes
+Signature électronique des devis (25 demandes de signature par mois)
+Création de factures récurrentes pour un client donné (abonnement)
+Création de séquences de relances par e-mail en cas d'impayés
+5 modèles de devis et 5 modèles de factures personnalisables
+Ce qui n'est pas inclus dans le plan Essentiel
+Les modules suivants ne sont pas accessibles avec un abonnement Essentiel :
+Tableau de bord financier
+Rapports comptables avancés
+Premium (payant)
+L'abonnement Premium débloque des rapports comptables et des tableaux de bord personnalisables vous permettant de suivre vos indicateurs financiers.
+✍️ L'abonnement Premium avec comptabilité internalisée reprend toutes les fonctionnalités de l'abonnement Premium. Il donne également accès aux modules comptables côté entreprise : Saisie, Révision, Fiscalité (déclarations fiscales, dont la TVA), États de synthèse et outils de pilotage et d'analyse, selon le paramétrage du dossier.
+Pour les utiliser, attribuez le rôle Comptable interne à l'utilisateur concerné.
+​
+Pour souscrire à l'abonnement Premium internalisé, contactez l'équipe support. Votre cabinet d'expertise comptable peut également contacter leur interlocuteur commercial Pennylane pour l'activer pour vous. Important : ce changement n'est jamais disponible en libre-service depuis Gestion d'abonnement, même si l'écran de changement de plan semble le proposer. Il nécessite systématiquement l'intervention d'un conseiller ou d'un Account Manager Pennylane, ainsi que l'accord écrit du cabinet comptable si le dossier lui est rattaché.
+📖 Pour paramétrer l'accès du comptable interne, consultez l'article Ajouter ou supprimer des utilisateurs.
+Les rapports de rendez-vous bilan font toutefois exception : ils sont accessibles en lecture seule dans le cadre du Premium internalisé, tant côté entreprise que côté comptabilité.
+⚠️ Si votre dossier est rattaché à un cabinet d'expertise comptable, le passage en Premium internalisé nécessite son accord. Après votre demande, notre équipe recueille l'accord écrit de votre cabinet sur ce changement et sur la reprise de votre historique comptable. Elle peut le contacter directement si vous lui communiquez son adresse e-mail, ou vous demander de transmettre dans la conversation son accord écrit (un simple e-mail suffit, par exemple sous forme de capture d'écran). Si c'est votre cabinet qui fait la demande alors que l'abonnement est à votre charge, votre accord explicite est également demandé. Si votre cabinet ne valide pas la reprise de l'historique, la comptabilité internalisée démarre sur un dossier vierge. S'il refuse le changement ou ne répond pas, la demande ne peut pas aboutir : rapprochez-vous de lui pour en discuter. Si votre abonnement est payé par votre cabinet, c'est lui qui doit faire la demande.
+ℹ️ Le rôle Comptable interne n'est pas disponible avec l'abonnement Premium standard. Il nécessite un abonnement Premium avec comptabilité internalisée.
+Le rôle Comptable interne ne peut pas être cumulé avec le rôle Dirigeant / Admin sur un même compte utilisateur : un utilisateur ne peut avoir qu'un seul rôle à la fois. Pour qu'une même personne conserve une vue Dirigeant tout en accédant à l'interface Comptabilité, il serait possible de créer un second compte utilisateur (avec une autre adresse e-mail) auquel attribuer le rôle Comptable interne, dans la limite d'un comptable interne par entreprise.
+Le compte Comptable interne et le compte Dirigeant sont comptés comme deux utilisateurs Gestion distincts, même s'ils appartiennent à la même personne ou si le dirigeant ne fait que consulter. Le palier à 1 utilisateur ne permet donc pas d'avoir les deux accès : il faut un palier qui inclut au moins 2 utilisateurs Gestion, comme le palier à 5 utilisateurs (jusqu'à 2 utilisateurs Gestion et 3 utilisateurs Employé).
+Il est réservé à un salarié de l'entreprise elle-même. Un cabinet d'expertise comptable ne peut pas être désigné comme comptable interne : son lien avec l'entreprise passe par le plan Collaboratif (synchronisation bancaire, facturation, collaboration). Si un cabinet souhaite obtenir un accès comptable plus étendu sur un dossier client, il doit se rapprocher de son interlocuteur commercial pour faire évoluer le plan concerné.
+Contenu du plan Premium
+En plus de tout ce qui est compris dans notre abonnement Essentiel, voici ce qui est inclus dans le cadre de notre abonnement Premium.
+Tableau de bord
+Solde de trésorerie
+Chiffre d'affaires
+Encours client
+Marge brute
+Excédent brut d'exploitation (EBE)
+Résultat net
+Rapports comptables : bilan, compte de résultats, annexes…
+Module Reporting (menu Pilotage & analyses > Reporting)
+Gestion des achats
+Circuits de validation à plusieurs niveaux des notes de frais
+Circuits de validation des factures fournisseurs et des demandes d'achat (à un ou plusieurs niveaux)
+Personnalisation du barème kilométrique des indemnités kilométriques
+Connecteur SFTP
+Ajout de pièces jointes aux factures
+​
+Gestion des ventes
+Signature électronique des devis (50 demandes de signature par mois)
+Modèles de devis et de factures en illimité
+Accès comptable (uniquement inclus dans l'abonnement Premium internalisé)
+Saisie
+Révision
+Fiscalité (déclarations, dont TVA)
+Etats de synthèse
+Outils de pilotage et d'analyse
+✍️ L'historique des déclarations de TVA n'est pas disponible dans l'interface Gestion. Pour le consulter, basculez vers l'interface Comptabilité, puis accédez au menu Fiscalité > module Déclarations de TVA.
+À propos des changements d'abonnement
+Le prix de votre abonnement Pennylane dépend de la formule et du palier d'utilisateurs souscrits (1, 5, 10 utilisateurs ou plus). Il ne varie pas automatiquement lorsque vous ajoutez ou retirez des utilisateurs.
+Pour modifier le nombre d'utilisateurs inclus dans votre abonnement, vous devez changer de palier. La date anniversaire de votre abonnement reste inchangée lorsque vous changez de formule.
+ℹ️ Si vous bénéficiez d'un ancien tarif, celui-ci est conservé tant que vous ne changez pas de plan ou de palier d'utilisateurs. Un changement de plan ou de palier entraîne l'application de la tarification en vigueur.
+📖 Pour toute la démarche à suivre, consultez l'article Modifier son abonnement Pennylane.
+Avez-vous trouvé la réponse à votre question ?
+Réaction de déceptionRéaction neutreSmiley de réaction
+Articles connexes
+Changer d'abonnement Pennylane
+Modifier son abonnement Pennylane
+Questions fréquentes des entreprises sur la nouvelle tarification
+Donner accès aux fonctionnalités comptables
+À propos de la nouvelle tarification Pennylane
+Sur cette page
+Utilisateurs et rôles
+Collaboratif
+Starter (payant)
+Basique (payant)
+Essentiel (payant)
+Premium (payant)
+À propos des changements d'abonnement
+Centre d'aide Pennylane
+Communauté
+Academy

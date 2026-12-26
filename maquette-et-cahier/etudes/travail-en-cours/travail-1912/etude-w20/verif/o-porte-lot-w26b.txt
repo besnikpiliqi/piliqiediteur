@@ -1,0 +1,68 @@
+Porte du lot W26b : 97 décisions pour 104 boutons, 5 pages nouvelles dessinées sur 5, 10 pages à corriger
+A. décisions : 0 problème
+B. cibles et droits : 0 problème
+C. pages nouvelles : 0 problème
+D. pages corrigées : 0 problème
+E. reliure dans la maquette cliquable : 0 problème
+F. finitions après la relecture finale : 0 problème
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/E3.11-dossier-fiche-fiscalite-reglages-de-la-societe.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/F3.15-dossier-fiche-echeance-vers-le.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-03/N3.9-veille-et-mises-a-jour-vue-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-banque-dossier-apres-validation-propositions-ope.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-assistant-brouillard.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-double-authentification.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-exercice-clos.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-lien-insuffisant.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-lien-termine.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-remise-du-fec.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-sans-signataire.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-dans-piliqi.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-banque.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-comptes.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-13/N13.4-comptabilite-tenue-par-le-cabinet-ecritures.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-clair-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-clair-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-sombre-1280.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/E14.1-menu-du-compte-expert-comptable-declare-sombre-390.webp
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.2-etat-du-stock-cabinet.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.4-lien-sans-tous-les-etablissements.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.4-tva-sur-la-marge-cabinet.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.4-ventes-dans-l-union-et-e-reporting-cabinet.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/N14.5-guichet-unique-oss-cabinet.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-avant-votre-lien.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-cabinet-non-verifie.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-export.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-cloture-de-caisse.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-encaissements.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-facture-d-achat-piece-manquante.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-facture-d-achat.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-facture.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-paiement-du-rachat.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-piece-en-question.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question-apres.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question-cloture.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question-plusieurs.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question-texte-manquant.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-poser-une-question.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-rachat.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-ticket.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-fenetre-ventes-au-comptoir.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-huit-cases-fermees.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-journal-achats.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-journal-clotures.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-journal-encaissements.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-journal-ventes.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-mois-par-mois-exercice.html
+avertissement : fichier suivi changé (peut-être un autre lot) : maquette-et-cahier/en-cours/images-module-14/R14.1-mois-par-mois.html
+0 problème, 339 avertissements

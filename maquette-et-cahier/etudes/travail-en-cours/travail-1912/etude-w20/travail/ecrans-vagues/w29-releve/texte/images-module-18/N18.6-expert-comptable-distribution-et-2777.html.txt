@@ -1,0 +1,67 @@
+Associés et dividendes · distribution et 2777 (expert-comptable déclaré)
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Associés et dividendes » (N18.6) avec la distribution du 03/12/2027 payée et sa 2777 notée (état illustratif de janvier 2028), vue par Jean P., expert-comptable déclaré.
+Changé · Menu de gauche de l'expert-comptable déclaré : celui de la référence REF-5, l'entrée allumée restant celle de la page ; « Factures reçues », « Paie » et « Juridique » disparaissent là où ils étaient, « Échanges », « Impôts et taxes », « Pièces », « Contrôles », « Rémunérations » et « Associés et dividendes » y sont (ecrans.md l. 99 ; cabinets.md l. 83 et l. 84).
+Ajout · « Payé le JJ/MM », « 2777 déposée le JJ/MM » et l'avertissement du travailleur indépendant pour J. Masson, gérant associé unique (D4 ; missions-du-cabinet.md l. 38 ; missions-du-cabinet.md l. 41).
+Ajout · « PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux… » et l'IFU au plus tard le 15 février (D4 ; missions-du-cabinet.md l. 40 ; missions-du-cabinet.md l. 39).
+Données fixes · dates de décembre 2027 et de janvier 2028 postérieures à l'ancre : l'écran montre l'état d'après.
+Retiré · l'entrée « Factures reçues » du menu de Jean P., expert-comptable déclaré : il n'a pas d'entrée « Factures reçues », les factures électroniques reçues que la société lui partage se lisent dans « Ventes et achats » et, quand il tient la comptabilité, dans « Pièces » (ecrans.md l. 97 ; facture-electronique.md l. 37).
+Données fixes · « Payé le 15/12/2027 » → « Payé le 03/12/2027 » ; « 2777 déposée le 12/01/2028 » → « 2777 déposée le 03/12/2027 » (donnees-fixes-des-images.md l. 164).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « état illustratif de janvier 2028 » (première ligne de la bande) et « l'écran montre l'état d'après » (ligne « Données fixes » sur les dates postérieures à l'ancre) ne valent plus : l'écran est du 03/12/2027, la distribution est payée et la 2777 déposée ce jour, comme l'écran le montre (lignes d'avant non réécrites) (donnees-fixes-des-images.md l. 164).
+Changé · couleur de « Noter la 2777 » (bouton « .b.p.s ») au contraste AA : fond et bordure en --p600 (#059669) → --p700 (#047857), survol #065F46, texte blanc ; en sombre le bouton garde sa couleur (3,77 → 5,48 ; ecrans.md l. 64 et l. 65).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Échanges
+Charges
+TVA
+Impôts et taxes
+Comptabilité
+Pièces
+Contrôles
+Banque
+Justificatifs
+Rémunérations
+Associés et dividendes
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Associés et dividendes
+Le capital, les comptes courants et les distributions.
+Capital et associés
+Forme SARL au capital de 8 000 €
+Associés J. Masson (100 %)
+Dirigeant J. Masson, gérant
+Comptes courants d'associés 9 000,00 €
+Dividendes
+Résultat 2026 Bénéfice 2026 de 22 900 € affecté en réserves
+Résultat 2027 Distribution possible après l'approbation des comptes (avant le 30/06/2028)
+En clair Les dividendes sont soumis au prélèvement forfaitaire unique (impôt et prélèvements sociaux), sauf option pour le barème progressif. Le cabinet compare avec vous rémunération et dividendes une fois le résultat connu.
+Réglages juridiques
+Associé unique Oui
+L'associé unique est le seul dirigeant Oui
+Délai d'approbation des statuts (autre SAS) non saisi · « six mois, à vérifier dans vos statuts »
+Consultation écrite ou acte signé prévu par les statuts Non
+Seuls le propriétaire et, sous le partage « juridique », le cabinet écrivent ces réglages.
+Modifier les réglages
+Distribution du 03/12/2027
+Acompte sur dividende décidé le 03/12/2027 sur bilan certifié, déposé par Jean P., expert-comptable déclaré · mise en paiement avant le 30/09/2028 (neuf mois après la clôture).
+Associé
+Titres
+Dividende
+Paiement
+2777
+J. Masson
+100 %
+10 000,00 €
+Payé le 03/12/2027
+2777 déposée le 03/12/2027
+Pour J. Masson
+Pour J. Masson, travailleur indépendant, la part des dividendes au-delà de 10 % du capital, des primes d'émission et de ses comptes courants d'associé est soumise aux cotisations sociales.
+PILIQI ne calcule ni ce prélèvement ni les prélèvements sociaux : la société les déclare sur la 2777 et les paie au plus tard le 15 du mois qui suit le paiement.
+Rappel : IFU 2027 à déposer au plus tard le 15/02/2028.
+Noter la 2777

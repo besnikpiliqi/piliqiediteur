@@ -1,0 +1,23 @@
+Commandes
+Annotation de maquette · ne se code pas
+Nouvel écran · liste “Commandes” de Montreuil, ouverte depuis “Factures d'achat” ; état “refus” ; vu par R. Diallo · Vendeur · Montreuil · Croix-de-Chavaux
+Ajout · nouvel écran : liste « Commandes » de Montreuil, ouverte depuis « Factures d'achat » ; état « refus » ; vu par R. Diallo · Vendeur · Montreuil · Croix-de-Chavaux (SAS Mobile Express ; m01.js l. 129 ; un vendeur n'a pas « Factures d'achat : voir ») ; à 390 px : chaque commande en carte (achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d'achat : voir »))
+Changé · en-tête et menu de R. Diallo, vendeur de Montreuil · Croix-de-Chavaux : avatar « RD », « Vendeur de l'établissement » (m01.js l. 129), menu du vendeur comme celui de N. Roux sur N10.4-mes-notes-de-frais (seulement dans cet état) (ecrans.md l. 71 ; donnees-fixes-des-images.md l. 156)
+Changé · « Factures d'achat » (titre) → « Commandes » ; « Nouvelle facture d'achat » → « Nouvelle commande » (achats-et-stock.md l. 117)
+Retiré · les tuiles des factures d'achat (« 9 548,43 € validés », « 1 276,91 € en brouillon », « Pièce manquante 1 » et les suivantes), leurs filtres et la liste de ACH-MTR-2027-000086 à 000093 avec « Affichage de 1 à 9 sur 9 résultats » et « Total TTC : 9 825,34 € » (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « Cette page n'est pas ouverte à votre compte. » (achats-et-stock.md l. 117 ; abonnements-formules.md l. 36 ; ecrans.md l. 71 (refus : R. Diallo, vendeur, sans « Factures d'achat : voir »))
+P PILIQI Établissement
+Rechercher Ctrl K
+RD R. Diallo Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+Commandes
+Nouvelle commande
+Cette page n'est pas ouverte à votre compte.

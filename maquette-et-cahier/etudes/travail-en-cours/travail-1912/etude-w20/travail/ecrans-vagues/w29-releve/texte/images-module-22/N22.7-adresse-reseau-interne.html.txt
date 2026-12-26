@@ -1,0 +1,88 @@
+Ajouter une adresse : réseau interne
+Annotation de maquette · ne se code pas
+Nouvel écran · N22.7 · refus du serveur : l'adresse se résout vers un réseau interne.
+Q22.1, en attente de l'éditeur : cet écran n'existera que s'il accepte l'API.
+Ajout · refus « Cette adresse mène à un réseau interne : PILIQI ne peut pas y envoyer. » : toute adresse privée, locale, de bouclage, de lien local ou de métadonnées est refusée, sans dire laquelle (api-et-webhooks.md l. 48).
+D5 · adresse en https:// seulement, aucune adresse interne, signature et secret montré une seule fois (api-et-webhooks.md l. 48 ; api-et-webhooks.md l. 49 ; api-et-webhooks.md l. 50).
+Données fixes · le texte du refus vient de l'étude 22 ; il suit la règle citée : à relire.
+Données fixes · SAS Mobile Express, S. Haddad, L. Fontaine, C. Lemoine, Montreuil · Croix-de-Chavaux, Vincennes · Château ; noms d'outils inventés sur le domaine .example ; jetons et secrets visiblement faux ; dates ancrées au vendredi 03/12/2027, expirations calculées sur 30, 90, 180 ou 365 jours.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+API et webhooks
+API et webhooks
+Un jeton permet à un outil (site de vente, logiciel de gestion) de lire ou d'écrire dans PILIQI à votre nom. Un webhook prévient cet outil quand un document change.
+Documentation de l'API Ajouter une adresse
+Jetons
+Webhooks
+Conditions d'utilisation
+Tous
+Actifs
+En échec
+Désactivées
+Adresse
+Portée
+Créée par
+Dernier envoi réussi
+État
+boutique.example
+Facture émise · Facture soldée · Paiement noté
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+03/12/2027 à 09:07
+Actif
+compta.example
+Clôture du jour faite · Facture d'achat validée
+Toute la société
+S. Haddad
+01/12/2027 à 21:05
+En échec
+stock.example
+Facture d'achat validée
+Vincennes · Château
+L. Fontaine
+24/11/2027 à 16:20
+Désactivée
+Ajouter une adresse de webhook
+PILIQI préviendra cet outil quand un document change.
+Adresse de l'outil
+https://intranet.example/piliqi
+Cette adresse mène à un réseau interne : PILIQI ne peut pas y envoyer.
+Portée
+Toute la société Paris 11e · Oberkampf Montreuil · Croix-de-Chavaux Vincennes · Château
+Événements
+[CASE] Facture créée
+[CASE cochee] Facture émise
+[CASE] Facture envoyée
+[CASE cochee] Facture soldée
+[CASE] Avoir créé
+[CASE] Avoir émis
+[CASE] Avoir envoyé
+[CASE] Avoir soldé
+[CASE cochee] Paiement noté
+[CASE] Devis accepté
+[CASE] Facture d'achat validée
+[CASE] Clôture du jour faite
+Seuls ceux que votre compte voit. Un événement ne porte que des identifiants : l'outil lit le reste par l'API.
+Description
+Site de vente en ligne
+Code de votre application d'authentification
+[CHAMP 482 913]
+Confirmez l'enregistrement avec le code à 6 chiffres. Sans double authentification, PILIQI demande votre mot de passe.
+Annuler Ajouter l'adresse

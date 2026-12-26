@@ -1,0 +1,2 @@
+K1 : 4 pages ; 0 problèmes ; 1 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 0, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 0 (avant : porte-C)
+  à relire essai sur 4 page(s) du lot seulement (--pages)

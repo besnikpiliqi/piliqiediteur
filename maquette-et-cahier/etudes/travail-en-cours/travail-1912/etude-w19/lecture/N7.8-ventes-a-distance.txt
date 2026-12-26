@@ -1,0 +1,57 @@
+
+Ventes à distance dans l’Union
+Annotation de maquette · ne se code pas
+Nouveau
+ · 
+N7.8
+ · Deux tuiles, le cumul hors taxe de l’année précédente et de l’année en cours face au seuil de 10 000 €, sans détail par établissement ni par pays ; vert sous 8 000 € ; la case datée « Le seuil de 10 000 € HT des ventes à distance est dépassé » et la phrase des limites.
+R73
+ · ventes dans l’Union (D11) : liste mensuelle par client et numéro de TVA, avoirs compris, téléchargeable ; PILIQI ne dépose rien.
+Changé
+ · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé
+ · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P
+PILIQI
+Administration de la société
+Rechercher
+Ctrl K
+1
+SH
+S. Haddad
+Propriétaire · SAS Mobile Express
+MO
+MOBILE EXPRESS
+SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d’audit
+Ventes à distance dans l’Union
+Le seuil de 10 000 € HT de vos ventes à distance de biens aux particuliers des autres pays de l’Union, tous établissements réunis.
+Année 2026
+3 420,00 € 
+HT
+0 €
+8 000 €
+10 000 €
+Sous le seuil de 10 000 € : le régime des petits vendeurs à distance s’applique.
+Année 2027
+2 150,00 € 
+HT
+0 €
+8 000 €
+10 000 €
+Sous le seuil de 10 000 € : aucun avertissement.
+Seuil dépassé hors de PILIQI
+Le seuil de 10 000 € HT des ventes à distance est dépassé
+Cocher la case
+PILIQI additionne les ventes à distance de la société et ses services électroniques, de télécommunication ou de radiodiffusion à des particuliers de l’Union. Il ne voit pas les ventes faites ailleurs ; au-delà de 10 000 €, la TVA est celle du pays du client, déclarée par le guichet unique (OSS), que PILIQI ne dépose pas.

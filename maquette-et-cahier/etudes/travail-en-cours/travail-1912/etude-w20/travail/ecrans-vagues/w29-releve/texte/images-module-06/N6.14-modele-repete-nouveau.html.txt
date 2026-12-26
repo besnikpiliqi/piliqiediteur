@@ -1,0 +1,69 @@
+Modèle répété
+Annotation de maquette · ne se code pas
+Nouvel écran · création et fiche du modèle répété de SAS Nettoyage Pro Est ; état “vide”
+Ajout · nouvel écran : création et fiche du modèle répété de SAS Nettoyage Pro Est ; état « vide » ; à 390 px : formulaire en une colonne (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l'établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d'un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+Retiré · le contrat CTR-LOR-2027-000014 de la page de départ (« Atelier Menuiserie Le Gall », la mini-pelle, son prix, le dépôt de garantie et ses mouvements) et ses boutons (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « Nouveau modèle » ; « Client * » ; « Le client comptoir ne peut pas avoir de modèle répété. » (documents-de-vente.md l. 115 à l. 120, l. 25 et l. 39 ; prix-et-tva.md l. 65 ; demandes-repetees.md l. 34)
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Modèles répétés
+Nouveau modèle
+Nouveau modèle
+Modèle
+Client *
+Choisir un client
+SAS Nettoyage Pro Est
+SARL Café Oberkampf
+Le client comptoir ne peut pas avoir de modèle répété.
+Service ou produit *
+Choisir
+Entretien de la flotte de téléphones (forfait mensuel)
+Rythme
+Mensuel
+Trimestriel
+Semestriel
+Annuel
+Jour du mois
+Le 3
+Première date
+[CHAMP 03/11/2027]
+Fin
+Sans fin
+À une date
+Après un nombre de factures
+Annuler Créer le modèle

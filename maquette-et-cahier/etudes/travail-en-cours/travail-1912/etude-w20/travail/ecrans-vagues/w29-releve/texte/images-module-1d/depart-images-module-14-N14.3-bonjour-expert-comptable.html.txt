@@ -1,0 +1,46 @@
+Bonjour · expert-comptable déclaré
+Annotation de maquette · ne se code pas
+Nouvel écran · Page d'accueil « Bonjour » de l'expert-comptable déclaré dans l'espace de la société.
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Ajout · le menu de l'expert-comptable (à gauche) : Bonjour, Ventes et achats, Charges, TVA, Comptabilité, Banque, Justificatifs, Factures reçues, Paie, Juridique, Télécharger les documents (case « Documents »), La société (lecture), version des règles ; une entrée sans droit disparaît.
+Ajout · accueil sans chiffre clé ni graphique : « À faire » (pièces à traiter, réponses reçues, charges à valider, crédit de départ à vérifier), factures à encaisser par établissement sans nom de client, part des pièces traitées (declaration-de-tva.md, « Bonjour »).
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Bonjour Jean
+Expert-comptable déclaré de Troc Multimédia · Cabinet Voisin
+À faire
+4 pièces à traiter en novembre 2027
+Ouvrir le suivi
+1 réponse reçue du client à une question
+Lire la réponse
+3 charges attendent votre validation
+Ouvrir les charges
+Crédit de TVA de départ à vérifier
+Ouvrir la TVA
+Factures à encaisser
+Établissement
+Factures à encaisser
+Restant dû
+En retard
+Nantes · Talensac
+6
+4 826,20 €
+3 215,30 € · 3 factures
+Seulement le nombre, le restant dû et le retard : ni nom de client, ni numéro de document.
+Part des pièces traitées
+Pièces traitées en novembre : 8 sur 12

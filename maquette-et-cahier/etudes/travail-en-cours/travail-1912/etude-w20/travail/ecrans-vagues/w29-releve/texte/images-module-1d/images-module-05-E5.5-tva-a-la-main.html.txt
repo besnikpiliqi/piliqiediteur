@@ -1,0 +1,129 @@
+Nouvelle facture d'achat
+Annotation de maquette · ne se code pas
+Correction proposée · E5.5 · Sur cet écran, 1 couleur est sous le contraste AA (4,5:1 pour le texte) ; la palette de PILIQI le corrige sans changer de famille de couleur : texte des pastilles, fond des boutons et liens en couleur 700 au lieu de 600, nombre des filtres sans transparence, « Parcourir » en 700 ; liens et « Parcourir » en 400 en sombre ; chaque état garde sa couleur et son mot, aucun texte ne change. Aujourd'hui : « Parcourir » 6,02:1 ; « Parcourir » en sombre 2,62:1 ; lien 6,02:1 ; bouton 6,29:1 ; bouton en sombre 6,29:1. Proposé : « Parcourir » 7,56:1 ; « Parcourir » en sombre 5,53:1 ; lien 7,56:1 ; bouton 7,90:1 ; bouton en sombre 7,90:1. Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit (ecrans.md l. 64 (contraste AA : 4,5:1 pour le texte, 3:1 pour les grands textes) ; ecrans.md l. 17 (l'écran de la maquette unique reste tel quel, sa correction va sur une page à part) ; nouveau-piliqi.md l. 35 (zéro erreur) ; QM101, option a).
+Ajout · E5.5 · Une TVA autoliquidée que PILIQI ne sait pas calculer se saisit à la main, avec l'autorisation « Achats : saisir la TVA à la main » et un motif obligatoire, inscrit au journal d'audit.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · achats-et-stock.md et prix-et-tva-des-achats.md : saisie d'une facture d'achat, achats hors de France, doublon, escompte, tolérances.
+Note · le « + » pour créer un fournisseur depuis cet écran est déjà dessiné par le module 4 (E4.11) : il n'est pas redessiné ici.
+Source · prix-et-tva-des-achats.md : autorisation « Achats : saisir la TVA à la main », d'office au propriétaire et aux responsables ; jamais à un cabinet ni à l'expert-comptable déclaré.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Ajout · après « Date de la facture du fournisseur * », le champ facultatif « Échéance » et son aide « La date d'échéance écrite sur la facture du fournisseur, s'il en a une. » (prix-et-tva-des-achats.md l. 22 (échéance facultative, celle qu'écrit la facture du fournisseur))
+Ajout · après « N° de facture du fournisseur * », le champ facultatif « N° du bon de commande » (achats-et-stock.md l. 117 (« Reprendre une commande » recopie son numéro dans le champ du bon de commande))
+Ajout · bouton « Reprendre une commande » en tête du formulaire, à côté du fournisseur (achats-et-stock.md l. 117)
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Reprendre une commande
+N° de facture du fournisseur * [CHAMP GM-DE-78215]
+N° du bon de commande [CHAMP ]
+Date de la facture du fournisseur * [CHAMP 03/12/2027]
+Échéance [CHAMP ] La date d'échéance écrite sur la facture du fournisseur, s'il en a une.
+Escompte obtenu [CHAMP ] € HT, s'il figure sur la facture.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+SMS-A15 · Smartphone Galaxy A15 128 Go
+4
+99,50 €
+20 %
+398,00 €
+Retirer
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP ]
+Total du lot hors TVA [CHAMP ] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Ajouter le lot
+Total de la facture d'achat (à payer au fournisseur) : 398,00 € (398,00 € HT, 0,00 € de TVA)
+TVA autoliquidée
+Saisir la TVA à la main Pour une TVA autoliquidée que PILIQI ne sait pas calculer. [CASE cochee]
+Base HT autoliquidée
+[CHAMP 398,00]
+TVA saisie
+[CHAMP 79,60]
+Motif
+[CHAMP Prestation imposable en France, taux particulier]
+Obligatoire ; inscrit au journal d'audit.
+Réservé aux comptes qui ont l'autorisation « Achats : saisir la TVA à la main ».
+Créer
+Annuler

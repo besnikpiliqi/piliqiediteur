@@ -1,0 +1,126 @@
+Facture
+Annotation de maquette · ne se code pas
+Nouveau · N7.7 · Une preuve notée depuis l'ouverture de la fenêtre : « Une preuve a été notée : vérifiez le statut avant de régulariser. », rien n'est émis.
+R71 · preuves d'exonération (D9) : liste fermée par nature, déclaration de l'acquéreur au plus tard le 10 du mois qui suit la livraison, état gardé à côté de la facture.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000262
+Facture FAC-MTR-2027-000262
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000262
+Statut
+Payée
+Client
+Sunrise Trading Ltd · Royaume-Uni
+Émise le
+06/07/2027
+Échéance
+—
+Créée par
+H. Perrin
+Nature de l'opération
+Export vers un territoire tiers expédié par l'établissement
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+ECR-A15
+Écran de remplacement Galaxy A15
+10
+60,00 €
+60,00 €
+—
+0 %
+600,00 €
+0,00 €
+600,00 €
+Mentions
+Livraison exonérée de TVA : article 262 ter, I du CGI.
+TVA par taux
+Taux
+Base HT
+TVA
+0 %
+600,00 €
+0,00 €
+Totaux et règlement
+Total HT
+600,00 €
+Total TVA
+0,00 €
+Total TTC
+600,00 €
+Preuves de l'opération
+À fournir Une preuve de sortie manque.
+Facture du 06/07/2027 : 150 jours aujourd'hui.
+Aucune preuve notée.
+Noter une preuve
+Régulariser la vente
+Régulariser la vente
+Facture FAC-MTR-2027-000262 · Sunrise Trading Ltd · 06/07/2027
+Sans preuve de sortie 150 jours après la vente, PILIQI émet un avoir sans retour en stock, puis une facture à la TVA française.
+[CHAMP ] Au même prix TTC : 600,00 € TTC, soit 500,00 € HT et 100,00 € de TVA à 20 %.
+[CHAMP ] Le client paie la TVA en plus : 600,00 € HT, 120,00 € de TVA, soit 720,00 € TTC.
+Document
+Avoir
+Facture
+Montant TTC
+− 600,00 €
+600,00 €
+dont HT
+− 600,00 €
+500,00 €
+dont TVA
+0,00 €
+100,00 €
+Une preuve a été notée : vérifiez le statut avant de régulariser.
+Émettre l'avoir et la facture
+Annuler

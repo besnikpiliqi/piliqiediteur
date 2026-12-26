@@ -1,0 +1,84 @@
+PDF du volet 2 signé de l'attestation · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · PDF du volet 2 signé : le fichier PDF que donne « Télécharger le volet 2 signé » de l'écran de l'attestation, lu dans une fenêtre : l'établissement, la version, le signataire, la date et l'heure de la signature (caisse-et-clotures.md l. 118).
+Ajout · le volet 2 est signé par le représentant légal de la société, dans l'application par le propriétaire qui a validé la société en saisissant le code du courrier recommandé (caisse-et-clotures.md l. 118).
+Ajout · les mêmes références de loi que l'attestation de l'éditeur (caisse-et-clotures.md l. 117).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse sécurisée
+Attestation
+Attestation de la caisse sécurisée
+Attestation individuelle de l'éditeur
+Établissement Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 00029
+Version de PILIQI 1.4.0
+Établie le 15/01/2027
+Télécharger l'attestation (PDF)
+Volet 2 · signature du représentant légal
+Signataire S. Haddad, représentant légal
+Signé le 15/01/2027 à 10:42
+État Signé
+Télécharger le volet 2 signé
+Ce que dit la loi
+L'obligation de la caisse sécurisée est celle de l'art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve par l'attestation est celle des art. 286, I, 3° bis et 1770 duodecies du CGI, dans leur rédaction issue de la loi n° 2026-103 du 19/02/2026 et, pour l'art. 286, de la loi n° 2026-534 du 25/06/2026.
+Volet 2 signé · attestation de la caisse sécurisée
+Fichier PDF téléchargé : attestation-volet-2-signe-MTR-1.4.0.pdf
+Attestation de la caisse sécurisée Volet 2 · signé
+PILIQI Version 1.4.0
+Établissement
+Société
+SAS Mobile Express · SIREN 005 569 900
+Établissement
+Montreuil · Croix-de-Chavaux
+SIRET
+005 569 900 00029
+Version de PILIQI
+1.4.0 (version majeure 1)
+Attestation de l'éditeur établie le
+15/01/2027
+Volet 2 · signature du représentant légal de la société
+Signataire
+S. Haddad, représentant légal de SAS Mobile Express
+Signé le
+15/01/2027 à 10:42
+Manière de signer
+Dans l'application, avec le code du courrier recommandé envoyé au nom du représentant légal
+État
+Signé
+L'obligation de la caisse sécurisée est celle de l'art. L. 216-40 du CIBS (ancien art. 286, I, 3° bis du CGI) ; la preuve par l'attestation est celle des art. 286, I, 3° bis et 1770 duodecies du CGI, dans leur rédaction issue de la loi n° 2026-103 du 19/02/2026 et, pour l'art. 286, de la loi n° 2026-534 du 25/06/2026.
+Volet 2 signé, à conserver avec l'attestation de l'éditeur (volet 1) de la version majeure 1 de PILIQI.
+Fermer

@@ -1,0 +1,67 @@
+Modèle répété suspendu · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · modèle répété « SAS Nettoyage Pro Est » juste après « Suspendre » : état « Suspendu », plus aucun brouillon préparé tant qu'il l'est, boutons « Reprendre » et « Arrêter », bandeau de réussite (documents-de-vente.md l. 118).
+Ajout · un modèle répété se suspend, reprend ou s'arrête, et ne se supprime jamais ; la préparation des brouillons ne lit que les modèles actifs (documents-de-vente.md l. 116 et l. 118).
+Ajout · le brouillon déjà préparé le 03/12/2027 reste dans « Factures préparées » (documents-de-vente.md l. 118).
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Le modèle est suspendu : PILIQI ne prépare plus de brouillon tant qu'il l'est.
+Modèles répétés
+SAS Nettoyage Pro Est
+SAS Nettoyage Pro Est
+Reprendre Arrêter
+Modèle
+Suspendu
+Client SAS Nettoyage Pro Est
+Ligne Entretien de la flotte de téléphones (forfait mensuel)
+Prix TTC 94,80 € (79,00 € HT, TVA 20 % : 15,80 €)
+Rythme Mensuel
+Jour Le 3
+Période de la prestation À échoir
+Première date Depuis le 03/11/2027
+Fin Sans fin
+Factures préparées
+Facture
+Période
+État
+FAC-PAR-2027-000303
+du 03/11/2027 au 02/12/2027
+Payée
+Brouillon
+du 03/12/2027 au 02/01/2028
+À émettre
+Tant que le modèle est suspendu, PILIQI ne prépare aucun brouillon ; les factures déjà préparées restent, et aucune facture ne s'émet d'elle-même.

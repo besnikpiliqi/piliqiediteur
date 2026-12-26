@@ -1,0 +1,35 @@
+Pager usage is off.
+BEGIN
+SET
+SET
+C1 envois en contrôle depuis plus d'une heure (fiche : fichiers_en_controle_societe_attente_idx)
+                                         QUERY PLAN                                          
+---------------------------------------------------------------------------------------------
+ Index Scan using fichiers_en_controle_societe_attente_idx on fichiers_en_controle_societe f
+   Index Cond: (envoye_le < (now() - '01:00:00'::interval))
+(2 rows)
+
+C2 place des pièces de charge d'une société (fiche : pieces_de_charge_place_idx, index seul)
+                                 QUERY PLAN                                 
+----------------------------------------------------------------------------
+ Aggregate
+   ->  Index Only Scan using pieces_de_charge_place_idx on pieces_de_charge
+         Index Cond: (societe_id = 1)
+(3 rows)
+
+C3 indexdef des index de place et d'attente
+                   indexrelid                    |                                                                                                                                            pg_get_indexdef                                                                                                                                             
+-------------------------------------------------+--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+ pieces_de_charge_meme_fichier_unique            | CREATE UNIQUE INDEX pieces_de_charge_meme_fichier_unique ON public.pieces_de_charge USING btree (societe_id, charge_id, empreinte) WHERE (retiree_le IS NULL)
+ pieces_de_charge_place_idx                      | CREATE INDEX pieces_de_charge_place_idx ON public.pieces_de_charge USING btree (societe_id) INCLUDE (taille) WHERE compte_dans_la_place
+ fichiers_en_controle_societe_envoi_ordre_unique | CREATE UNIQUE INDEX fichiers_en_controle_societe_envoi_ordre_unique ON public.fichiers_en_controle_societe USING btree (societe_id, envoi, ordre)
+ fichiers_en_controle_societe_attente_idx        | CREATE INDEX fichiers_en_controle_societe_attente_idx ON public.fichiers_en_controle_societe USING btree (societe_id, envoye_le) WHERE (etat = 'en_controle'::text)
+ fichiers_en_controle_societe_place_idx          | CREATE INDEX fichiers_en_controle_societe_place_idx ON public.fichiers_en_controle_societe USING btree (societe_id) INCLUDE (taille) WHERE (compte_dans_la_place AND (etat <> 'refuse'::text) AND (piece_de_charge_id IS NULL) AND (piece_jointe_fournisseur_id IS NULL) AND (NOT jointe_au_vehicule))
+(5 rows)
+
+ROLLBACK
+ tables_rls_force 
+------------------
+                8
+(1 row)
+

@@ -1,0 +1,2659 @@
+{
+ "partie": "cabinet/paie-et-dsn",
+ "ecrans": [
+  {
+   "code": "N18.1",
+   "galerie": "N18.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html",
+     "titre": "Paie · déposer les pièces du mois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.1-cabinet-ecart-entre-le-brut-et-le-net.html",
+     "titre": "Paie · écart entre le brut et le net",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html",
+     "titre": "Paie · le dépôt remplace le précédent",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.1-apercu-piece-paie-deposee-bulletins-journal-paie.html",
+     "titre": "Pièce de paie déposée · aperçu · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Troc Multimédia",
+     "DSN de novembre · échéance le 15/12/2027",
+     "Paie",
+     "Décembre 2027 : vos variables",
+     "Novembre 2027",
+     "Pièces de paie de novembre",
+     "DSN de novembre",
+     "Bulletins de novembre 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Prime (€)",
+       "Heures sup.",
+       "Absences (jours)"
+      ],
+      "exemple": [
+       "J. MorelPrésident (assimilé salarié)",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé"
+      ],
+      "exemple": [
+       "J. MorelPrésident (assimilé salarié)",
+       "6 000,00 €",
+       "1 290,00 €",
+       "478,33 €",
+       "4 231,67 €"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Prime de J. Morel",
+      "type": "input",
+      "nom": "p_jm"
+     },
+     {
+      "libelle": "Heures supplémentaires de J. Morel",
+      "type": "input",
+      "nom": "h_jm"
+     },
+     {
+      "libelle": "Jours d’absence de J. Morel",
+      "type": "input",
+      "nom": "a_jm"
+     },
+     {
+      "libelle": "Prime de L. Garnier",
+      "type": "input",
+      "nom": "p_lg"
+     },
+     {
+      "libelle": "Heures supplémentaires de L. Garnier",
+      "type": "input",
+      "nom": "h_lg"
+     },
+     {
+      "libelle": "Jours d’absence de L. Garnier",
+      "type": "input",
+      "nom": "a_lg"
+     },
+     {
+      "libelle": "Prime de T. Bernard",
+      "type": "input",
+      "nom": "p_tb"
+     },
+     {
+      "libelle": "Heures supplémentaires de T. Bernard",
+      "type": "input",
+      "nom": "h_tb"
+     },
+     {
+      "libelle": "Jours d’absence de T. Bernard",
+      "type": "input",
+      "nom": "a_tb"
+     },
+     {
+      "libelle": "Prime de K. Diallo",
+      "type": "input",
+      "nom": "p_kd"
+     },
+     {
+      "libelle": "Heures supplémentaires de K. Diallo",
+      "type": "input",
+      "nom": "h_kd"
+     },
+     {
+      "libelle": "Jours d’absence de K. Diallo",
+      "type": "input",
+      "nom": "a_kd"
+     },
+     {
+      "libelle": "Prime de M. Petit",
+      "type": "input",
+      "nom": "p_mp"
+     },
+     {
+      "libelle": "Heures supplémentaires de M. Petit",
+      "type": "input",
+      "nom": "h_mp"
+     },
+     {
+      "libelle": "Jours d’absence de M. Petit",
+      "type": "input",
+      "nom": "a_mp"
+     },
+     {
+      "libelle": "Prime de N. Faure",
+      "type": "input",
+      "nom": "p_nf"
+     },
+     {
+      "libelle": "Heures supplémentaires de N. Faure",
+      "type": "input",
+      "nom": "h_nf"
+     },
+     {
+      "libelle": "Jours d’absence de N. Faure",
+      "type": "input",
+      "nom": "a_nf"
+     },
+     {
+      "libelle": "Prime de C. Roux",
+      "type": "input",
+      "nom": "p_cr"
+     },
+     {
+      "libelle": "Heures supplémentaires de C. Roux",
+      "type": "input",
+      "nom": "h_cr"
+     },
+     {
+      "libelle": "Jours d’absence de C. Roux",
+      "type": "input",
+      "nom": "a_cr"
+     },
+     {
+      "libelle": "Message pour Sarah V.",
+      "type": "textarea",
+      "nom": "note"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "DSN de novembre · échéance le 15/12/2027Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)ÉtatÀ déposer avant le 15/12/2027Les",
+     "Décembre 2027 : vos variablesSalariéPrime (€)Heures sup.Absences (jours)J. MorelPrésident (assimilé salarié)L. GarnierChef d'atelier · CDIT.",
+     "Novembre 2027Bulletins7 bulletins publiés le 26/11Net versé le 29/1117 144,23 €DSN de novembrePrête · dépôt avant le 15/12Charges sociales p",
+     "Bulletins de novembre 2027SalariéBrutCotisations salarialesPrélèvement à la sourceNet verséJ. MorelPrésident (assimilé salarié)6 000,00 €1 2"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer les pièces de paie de novembre",
+     "intitules": [
+      "Déposer les pièces de paie de novembre"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Salarié",
+        "Brut",
+        "Cotisations salariales",
+        "Prélèvement à la source",
+        "Net versé"
+       ],
+       "exemple": []
+      }
+     ],
+     "champs": [
+      {
+       "libelle": "Établissement employeur",
+       "type": "text"
+      },
+      {
+       "libelle": "Mois",
+       "type": "text"
+      },
+      {
+       "libelle": "Bulletins de paie (PDF)",
+       "type": "text"
+      },
+      {
+       "libelle": "Journal de paie (PDF)",
+       "type": "text"
+      },
+      {
+       "libelle": "Fichier de la DSN",
+       "type": "text"
+      },
+      {
+       "libelle": "Compte rendu de la DSN",
+       "type": "text"
+      },
+      {
+       "libelle": "Cotisations patronales du mois (€)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Journal de paie de novembre 2027",
+     "intitules": [
+      "Journal de paie de novembre 2027"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Salarié",
+        "Brut",
+        "Cotisations salariales",
+        "Prélèvement à la source",
+        "Net versé"
+       ],
+       "exemple": [
+        "J. MorelPrésident (assimilé salarié)",
+        "6 000,00 €",
+        "1 290,00 €",
+        "478,33 €",
+        "4 231,67 €"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "affiche",
+     "cible": "N18.1 · Paie · déposer les pièces du mois",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation remise au client",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · associé unique et dirigeant",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "F18.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "mène à",
+     "cible": "N18.2 · DSN · noter le dépôt",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.1-cabinet-le-depot-remplace-le-precedent.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "Q18.2 · DSN · option a : PILIQI télétransmet",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "Q18.2 · DSN · option a : PILIQI télétransmet",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.1-cabinet-deposer-les-pieces-de-paie.html"
+    },
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.1-apercu-piece-paie-deposee-bulletins-journal-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "N18.1 · Pièce de paie déposée · aperçu · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/N18.1-apercu-piece-paie-deposee-bulletins-journal-paie.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E18.1 · Paie · pièces déposées, DSN à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.1-apercu-piece-paie-deposee-bulletins-journal-paie.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.2",
+   "galerie": "R18.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html",
+     "titre": "Compte rendu de DSN · aperçu · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.2-cabinet-dossier-sans-signataire.html",
+     "titre": "DSN · dossier sans signataire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.2-cabinet-dsn-rejetee.html",
+     "titre": "DSN · noter un rejet",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.2-cabinet-noter-le-depot-de-la-dsn.html",
+     "titre": "DSN · noter le dépôt",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html",
+     "titre": "DSN télétransmise · option a de la question Q18.2 · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "À faire",
+     "DSN de novembre · échéance le 15/12/2027iLa DSN est due le 15 du mois suivant ; le 5 pour un employeur d’au moins cinqua",
+     "Décembre 2027 : variables",
+     "Pièces de paie de novembre 2027 · déposées le 26/11/2027iLe journal de paie se fait dans le logiciel du cabinet, de l’ex",
+     "DSN des mois passés",
+     "SAS Maison Ferrand",
+     "DSN de novembre · échéance le 15/12/2027",
+     "SARL Troc Multimédia"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé",
+       ""
+      ],
+      "exemple": [
+       "Julien M.Président (assimilé salarié)",
+       "6 000,00 €",
+       "1 290,00 €",
+       "478,33 €",
+       "4 231,67 €",
+       "Ouvrir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "État",
+       "Compte rendu"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "Déposée le 12/11/2027",
+       "Ouvrir le compte rendu"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "À faireDSN de novembre à déposer avant le 15/12Atelier Morel · gestionnaire de paie et signataire du dossier ; l’entrée s’arrête quand le dé",
+     "DSN de novembre · échéance le 15/12/2027iLa DSN est due le 15 du mois suivant ; le 5 pour un employeur d’au moins cinquante salariés qui pai",
+     "Décembre 2027 : variablesEn attente des variables de décembreLe propriétaire les envoie par l’échange « Paie » : primes, heures supplémentai",
+     "Pièces de paie de novembre 2027 · déposées le 26/11/2027iLe journal de paie se fait dans le logiciel du cabinet, de l’expert-comptable ou du",
+     "DSN des mois passésMoisÉtatCompte renduoctobre 2027Déposée le 12/11/2027Ouvrir le compte renduseptembre 2027Déposée le 12/10/2027Ouvrir le c",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "DSN de novembre · échéance le 15/12/2027Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)ÉtatÀ déposer avant le 15/12/2027Les",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "DSN de novembre · échéance le 15/12/2027Pièces de paie déposéesÀ déposer avant le 15/12Télétransmise le 13/12ÉtatTélétransmise le 13/12/2027"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Compte rendu de la DSN d’octobre 2027",
+     "intitules": [
+      "Compte rendu de la DSN d’octobre 2027",
+      "Compte rendu de la déclaration sociale nominative"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Mois principal déclaré"
+       ],
+       "exemple": [
+        "Mois principal déclaré",
+        "octobre 2027"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Noter le dépôt de la DSN de novembre",
+     "intitules": [
+      "Noter le dépôt de la DSN de novembre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Mois",
+       "type": "text"
+      },
+      {
+       "libelle": "Établissement employeur",
+       "type": "text"
+      },
+      {
+       "libelle": "Date du dépôt",
+       "type": "text"
+      },
+      {
+       "libelle": "Compte rendu (pièce jointe)",
+       "type": "text"
+      },
+      {
+       "libelle": "État",
+       "type": "text"
+      },
+      {
+       "libelle": "Motif du rejet",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "affiche",
+     "cible": "N18.2 · DSN · noter le dépôt",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Ouvrir le compte rendu",
+     "sorte": "affiche",
+     "cible": "N18.2 · Compte rendu de DSN · aperçu · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.2-dsn-teletransmise-piliqi-option-question-q18-2.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Demander les variables à J. Morel",
+     "sorte": "mène à",
+     "cible": "N18.4 · Paie · demander les variables du mois",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · un dépôt remplace le précédent",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R21.2 · Paie et DSN : pièces d’un salarié",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Ouvrir l’échange « Paie »",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · rôle d’assistante",
+     "partie_cible": "cabinet/pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Saisir l’écriture de paie",
+     "sorte": "mène à",
+     "cible": "N18.8 · Saisir l’écriture de paie · novembre 2027",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · rôle d’assistante",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N18.8 · Saisir l’écriture de paie · novembre 2027",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "Q18.2 · DSN · option a : PILIQI télétransmet",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.2-cabinet-dsn-rejetee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.2-apercu-compte-rendu-dsn-pdf.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "affiche",
+     "cible": "N18.2 · DSN · dossier sans signataire",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "même page",
+     "premiere_page": "images-module-18/N18.2-cabinet-dossier-sans-signataire.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.4",
+   "galerie": "N18.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html",
+     "titre": "Paie · demander les variables du mois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-paie-espace-cp-c-perrin-administrateur-sarl-troc.html",
+     "titre": "Paie de Mon cabinet · C. Perrin · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/N18.4-paie-espace-jm-j-masson-proprietaire-sarl-troc-m.html",
+     "titre": "Paie de Mon cabinet · J. Masson · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Troc Multimédia",
+     "DSN de novembre · échéance le 15/12/2027",
+     "Paie",
+     "Décembre 2027 : vos variables",
+     "Novembre 2027",
+     "Pièces de paie de novembre",
+     "DSN de novembre",
+     "Montants de novembre 2027 · repris du journal de paie déposé le 26/11"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé"
+      ],
+      "exemple": [
+       "Hugo B.Vendeur · CDI",
+       "2 300,00 €",
+       "506,00 €",
+       "0,00 €",
+       "1 794,00 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "DSN de novembre · échéance le 15/12/2027Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)ÉtatÀ déposer avant le 15/12/2027Les",
+     "Décembre 2027 : vos variablesVariables de décembre 2027 envoyées le 02/12/2027 par J. Masson, par l’échange « Paie » : une prime, une absenc",
+     "Novembre 2027Pièces de paieDéposées le 26/11 par Sarah V.Net versé le 29/113 281,00 €DSN de novembreÀ déposer avant le 15/12Total que les or",
+     "Pièces de paie de novembreDéposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet. PILIQI ne calcule aucun bulletin : le journa",
+     "DSN de novembreÀ déposer avant le 15/12/2027Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la socié",
+     "Montants de novembre 2027 · repris du journal de paie déposé le 26/11SalariéBrutCotisations salarialesPrélèvement à la sourceNet verséHugo B"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Demander les variables de décembre",
+     "intitules": [
+      "Demander les variables de décembre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Date limite de réponse",
+       "type": "text"
+      },
+      {
+       "libelle": "Message",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "mène à",
+     "cible": "N18.1 · Paie · déposer les pièces du mois",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "mène à",
+     "cible": "N18.2 · DSN · noter le dépôt",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "Q18.2 · DSN · option a : PILIQI télétransmet",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "Q18.2 · DSN · option a : PILIQI télétransmet",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-18/N18.4-cabinet-demander-les-variables-du-mois.html"
+    }
+   ]
+  },
+  {
+   "code": "N21.11",
+   "galerie": "N21.11",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html",
+     "titre": "Pièces d’un salarié : expiré (cabinet)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.11-pieces-d-un-salarie-inconnu-cabinet.html",
+     "titre": "Pièces d’un salarié : salarié inconnu (cabinet)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.11-pieces-d-un-salarie-preparation-cabinet.html",
+     "titre": "Pièces d’un salarié : en préparation (cabinet)",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.11-pieces-d-un-salarie-saisie-cabinet.html",
+     "titre": "Pièces d’un salarié : saisie (cabinet)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Mobile Express",
+     "À faire",
+     "Établissements employeurs de Mobile Express",
+     "Paris 11e · SIRET 005 569 900 00011",
+     "DSN de novembre · échéance le 15/12",
+     "Montreuil · SIRET 005 569 900 00029",
+     "Vincennes",
+     "Pièces d’un salarié"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "À faireDSN d’octobre : l’échéance du 15/11 est passée et aucun dépôt n’est noté.Mobile Express · Paris 11eÀ faireDSN de novembre à déposer a",
+     "Établissements employeurs de Mobile ExpressLa paie se dépose et se note établissement par établissement ; le cabinet ne lit que ceux que le ",
+     "DSN de novembre · échéance le 15/12Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)Effectif · brut · net3 salariés7 900,00 €",
+     "DSN de novembre · échéance le 15/12Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)Effectif · brut · net2 salariés5 100,00 €",
+     "VincennesÉtablissement non ouvert au cabinet par Mobile Express : sa paie ne se lit pas ici. SIRET 005 569 900 00037.",
+     "Pièces d’un salariéPour remettre à la société ou à un salarié les bulletins d’un salarié nommé : un nom, des mois, et les établissements emp"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Pièces d’un salarié",
+     "intitules": [
+      "Pièces d’un salarié"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Préparer les pièces d’un salarié",
+     "sorte": "affiche",
+     "cible": "N21.11 · Pièces d’un salarié : saisie (cabinet)",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "mène à",
+     "cible": "N18.1 · Paie · déposer les pièces du mois",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "mène à",
+     "cible": "N18.2 · DSN · noter le dépôt",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R21.2 · Paie et DSN : pièces d’un salarié",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Préparer de nouveau",
+     "sorte": "affiche",
+     "cible": "N21.11 · Pièces d’un salarié : en préparation (cabinet)",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-expire-cabinet.html"
+    },
+    {
+     "libelle": "Préparer le ZIP",
+     "sorte": "affiche",
+     "cible": "N21.11 · Pièces d’un salarié : en préparation (cabinet)",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-saisie-cabinet.html"
+    },
+    {
+     "libelle": "Préparer le ZIP",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "sans effet (désactivé dans le dessin)",
+     "premiere_page": "images-module-21/N21.11-pieces-d-un-salarie-inconnu-cabinet.html"
+    }
+   ]
+  },
+  {
+   "code": "Q18.2",
+   "galerie": "Q18.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/Q18.2-dsn-qui-depose-option-a.html",
+     "titre": "DSN · option a : PILIQI télétransmet",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SARL Troc Multimédia",
+     "DSN de novembre · échéance le 15/12/2027"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV",
+     "DSN de novembre · échéance le 15/12/2027Pièces de paie déposéesÀ déposer avant le 15/12Télétransmise le 13/12ÉtatTélétransmise le 13/12/2027"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/Q18.2-dsn-qui-depose-option-a.html"
+    }
+   ]
+  },
+  {
+   "code": "R18.1",
+   "galerie": "R18.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html",
+     "titre": "Onglets · la lettre de mission ne prévoit pas la paie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-partage-ferme-paie.html",
+     "titre": "Onglets · le client ne partage pas sa paie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html",
+     "titre": "Paie et DSN · 0731 · Claire D. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-paie-0702-sarah-v.html",
+     "titre": "Paie et DSN · 0702 · Sarah V. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-proprietaire-paie-0702-claire-d.html",
+     "titre": "Paie et DSN · 0702 · Claire D. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0427-ines-b.html",
+     "titre": "Paie et DSN · 0427 · Inès B. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0427-marc-l.html",
+     "titre": "Paie et DSN · 0427 · Marc L. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0427-paul-r.html",
+     "titre": "Paie et DSN · 0427 · Paul R. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0512-ines-b.html",
+     "titre": "Paie et DSN · 0512 · Inès B. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0512-marc-l-consultation.html",
+     "titre": "Paie et DSN · 0512 · Marc L. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0512-marc-l-juriste.html",
+     "titre": "Paie et DSN · 0512 · Marc L. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0512-paul-r.html",
+     "titre": "Paie et DSN · 0512 · Paul R. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0633-ines-b.html",
+     "titre": "Paie et DSN · 0633 · Inès B. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0633-marc-l.html",
+     "titre": "Paie et DSN · 0633 · Marc L. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0633-paul-r.html",
+     "titre": "Paie et DSN · 0633 · Paul R. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0641-ines-b.html",
+     "titre": "Paie et DSN · 0641 · Inès B. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0641-marc-l.html",
+     "titre": "Paie et DSN · 0641 · Marc L. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0655-ines-b.html",
+     "titre": "Paie et DSN · 0655 · Inès B. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0655-paul-r.html",
+     "titre": "Paie et DSN · 0655 · Paul R. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0702-ines-b.html",
+     "titre": "Paie et DSN · 0702 · Inès B. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0702-marc-l.html",
+     "titre": "Paie et DSN · 0702 · Marc L. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0702-paul-r.html",
+     "titre": "Paie et DSN · 0702 · Paul R. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0731-ines-b.html",
+     "titre": "Paie et DSN · 0731 · Inès B. · PILIQI",
+     "etat": "hors relevé"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0731-paul-r.html",
+     "titre": "Paie et DSN · 0731 · Paul R. · PILIQI",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Lebrun Mobile",
+     "Ce que le cabinet ne lit pas",
+     "SAS Atelier Morel",
+     "SARL Café Rivoli",
+     "SAS Maison Ferrand",
+     "DSN de novembre · échéance le 15/12/2027",
+     "Paie de novembre 2027",
+     "DSN de novembre · Lyon · Les Halles",
+     "SARL Hôtel des Tilleuls",
+     "SAS Mobile Express",
+     "SARL Troc Multimédia"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0633SAS Lebrun MobileBoutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariésCDPRIBML",
+     "Ce que le cabinet ne lit pasRien du client ne se lit tant que ce qui manque ne l’est pas : ni montant, ni pièce, ni ligne d’un salarié.",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "0731SARL Café RivoliCafé-restaurant · 5 salariésCDPRIB",
+     "0702SAS Maison FerrandÉpicerie fine et cave, location de voitures, hôtel et gîte : 5 établissements · 6 salariésPRIBMLSV",
+     "DSN de novembre · échéance le 15/12/2027Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)ÉtatÀ déposer avant le 15/12/2027Les",
+     "DSN de novembre · Lyon · Les HallesPièces de paie déposées2À déposer avant le 15/123Déposée (notée)ÉtatÀ déposer avant le 15/12/2027",
+     "Cette page n’est pas ouverte à votre compte.",
+     "0512SARL Hôtel des TilleulsHôtel 3 étoiles (24 chambres) et restaurant · 14 salariésCDPRIBML",
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "0655SARL Troc MultimédiaAchat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariésCDPRIBSV"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · estimation remise au client",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html"
+    },
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "F18.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lettre-de-mission-sans-paie.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Comptabilité",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0512-ines-b.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0427-ines-b.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0512-ines-b.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-paie-0702-sarah-v.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "affiche",
+     "cible": "N18.2 · DSN · dossier sans signataire",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/R18.1-onglets-paie-0702-sarah-v.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Stock et occasions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0512-paul-r.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0633-ines-b.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0512-ines-b.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0512-paul-r.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0427-marc-l.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-proprietaire-paie-0702-claire-d.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "R16.4 · Banque · tenue dans PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0512-ines-b.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "F16.17 · Comptabilité du dossier · tenue par le cabinet · banque",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0633-ines-b.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · assistante",
+     "partie_cible": "societe/charges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-paie-0702-sarah-v.html"
+    },
+    {
+     "libelle": "Comptabilité",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien insuffisant",
+     "partie_cible": "societe/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0512-paul-r.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · comptes",
+     "partie_cible": "cabinet/comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0633-ines-b.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "R18.1 · Conseil et IS · 0702 · Sarah V. · PILIQI",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-paie-0702-sarah-v.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0427-paul-r.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.1 · Clôture · lien terminé",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-paie-0702-sarah-v.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue par le cabinet · contrôles",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0633-ines-b.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "N17.13 · Feuille maîtresse · visée · PILIQI",
+     "partie_cible": "cabinet/controles",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0641-ines-b.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-proprietaire-paie-0702-claire-d.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "F18.2 · Fiche · chef de mission · correction",
+     "partie_cible": "cabinet/fiche",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0427-paul-r.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.1 · Onglets · le lien est terminé",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Juridique",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · décision des associés déposée",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0427-marc-l.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · rôle d’assistante",
+     "partie_cible": "cabinet/pieces",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-paie-0702-sarah-v.html"
+    },
+    {
+     "libelle": "Stock et occasions",
+     "sorte": "mène à",
+     "cible": "R14.3 · Stock et occasions · retiré",
+     "partie_cible": "societe/stock-et-occasions",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0633-ines-b.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · lien terminé",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "N13.2 · Dossier sans signataire · propriétaire",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-proprietaire-paie-0702-claire-d.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "F18.9 · Synthèse · tenue par mon cabinet · correction",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0427-paul-r.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "N17.1 · TVA · CA3 déposée et notée · PILIQI",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans chef de mission",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-proprietaire-paie-0702-claire-d.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Suivi des pièces · rôle d’assistante",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-paie-0702-sarah-v.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · lien terminé",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N18.8 · Saisir l’écriture de paie · novembre 2027",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-paie-0702-sarah-v.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · copie au rattachement",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-proprietaire-paie-0702-claire-d.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N16.6 · Fiche d’une écriture · validée et lettrée",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0427-ines-b.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · tenue dans PILIQI",
+     "partie_cible": "societe/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.1-onglets-role-sans-acces-paie-0633-paul-r.html"
+    }
+   ]
+  },
+  {
+   "code": "R18.2",
+   "galerie": "R18.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-aucune-paie.html",
+     "titre": "Paie et DSN · aucune paie ce mois",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-depot-remplace.html",
+     "titre": "Paie et DSN · un dépôt remplace le précédent",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html",
+     "titre": "Paie et DSN · DSN de novembre à déposer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-dsn-deposee.html",
+     "titre": "Paie et DSN · DSN déposée et notée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-dsn-rejetee.html",
+     "titre": "Paie et DSN · DSN rejetée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-etablissements-employeurs.html",
+     "titre": "Paie et DSN · établissements employeurs",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/R18.2-paie-et-dsn-proprietaire-sans-role.html",
+     "titre": "Paie et DSN · propriétaire sans rôle de paie",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Mobile Express",
+     "Établissement de Vincennes · SIRET 005 569 900 00037",
+     "SAS Atelier Morel",
+     "DSN de novembre · échéance le 15/12/2027iLa DSN est due le 15 du mois suivant ; le 5 pour un employeur d’au moins cinqua",
+     "Pièces de paie de novembre 2027 · déposées le 02/12/2027iLe journal de paie se fait dans le logiciel du cabinet, de l’ex",
+     "DSN des mois passés",
+     "À faire",
+     "Décembre 2027 : variables",
+     "Pièces de paie de novembre 2027 · déposées le 26/11/2027iLe journal de paie se fait dans le logiciel du cabinet, de l’ex",
+     "Décembre 2027 : variables reçues",
+     "Établissements employeurs de Mobile Express",
+     "Paris 11e · SIRET 005 569 900 00011",
+     "DSN de novembre · échéance le 15/12",
+     "Montreuil · SIRET 005 569 900 00029",
+     "Vincennes",
+     "Paie de novembre 2027",
+     "DSN de novembre · Paris 11e",
+     "DSN de novembre · Montreuil"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé",
+       ""
+      ],
+      "exemple": [
+       "Julien M.Président (assimilé salarié)",
+       "6 000,00 €",
+       "1 290,00 €",
+       "478,33 €",
+       "4 231,67 €",
+       "Ouvrir"
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "État",
+       "Compte rendu"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "Déposée le 12/11/2027",
+       "Ouvrir le compte rendu"
+      ]
+     },
+     {
+      "colonnes": [
+       "Salarié",
+       "Prime",
+       "Heures sup.",
+       "Absence, entrée ou sortie"
+      ],
+      "exemple": [
+       "Julien M.Président (assimilé salarié)",
+       "–",
+       "–",
+       "–"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "Établissement de Vincennes · SIRET 005 569 900 00037Aucune paie en novembre2À déposer avant le 15/123Déposée (notée)Aucune paie ce mois : la",
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "DSN de novembre · échéance le 15/12/2027iLa DSN est due le 15 du mois suivant ; le 5 pour un employeur d’au moins cinquante salariés qui pai",
+     "Pièces de paie de novembre 2027 · déposées le 02/12/2027iLe journal de paie se fait dans le logiciel du cabinet, de l’expert-comptable ou du",
+     "DSN des mois passésMoisÉtatCompte renduoctobre 2027Déposée le 12/11/2027Ouvrir le compte renduseptembre 2027Déposée le 12/10/2027Ouvrir le c",
+     "À faireDSN de novembre à déposer avant le 15/12Atelier Morel · gestionnaire de paie et signataire du dossier ; l’entrée s’arrête quand le dé",
+     "Décembre 2027 : variablesEn attente des variables de décembreLe propriétaire les envoie par l’échange « Paie » : primes, heures supplémentai",
+     "Pièces de paie de novembre 2027 · déposées le 26/11/2027iLe journal de paie se fait dans le logiciel du cabinet, de l’expert-comptable ou du",
+     "Décembre 2027 : variables reçuesVariables reçues de J. Morel le 02/12/2027, par l’échange « Paie ».SalariéPrimeHeures sup.Absence, entrée ou",
+     "À faireDSN de novembre rejetée : une rubrique du contrat d’un salarié est incomplète.Atelier Morel · elle revient « à déposer » avant le 15/",
+     "À faireDSN d’octobre : l’échéance du 15/11 est passée et aucun dépôt n’est noté.Mobile Express · Paris 11eÀ faireDSN de novembre à déposer a",
+     "Établissements employeurs de Mobile ExpressLa paie se dépose et se note établissement par établissement ; le cabinet ne lit que ceux que le ",
+     "DSN de novembre · échéance le 15/12Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)Effectif · brut · net3 salariés7 900,00 €",
+     "DSN de novembre · échéance le 15/12Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)Effectif · brut · net2 salariés5 100,00 €",
+     "VincennesÉtablissement non ouvert au cabinet par Mobile Express : sa paie ne se lit pas ici. SIRET 005 569 900 00037.",
+     "DSN de novembre · Paris 11ePièces de paie déposées2À déposer avant le 15/123Déposée (notée)ÉtatÀ déposer avant le 15/12/2027",
+     "DSN de novembre · MontreuilPièces de paie déposées2À déposer avant le 15/123Déposée (notée)ÉtatÀ déposer avant le 15/12/2027"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Déposer les pièces de paie de novembre",
+     "intitules": [
+      "Déposer les pièces de paie de novembre"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Journal de paie (PDF)",
+       "type": "text"
+      },
+      {
+       "libelle": "Fichier de la DSN",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "affiche",
+     "cible": "R18.2 · Paie et DSN · un dépôt remplace le précédent",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html"
+    },
+    {
+     "libelle": "Ouvrir le compte rendu",
+     "sorte": "affiche",
+     "cible": "N18.2 · Compte rendu de DSN · aperçu · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-aucune-paie.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "F18.6 · Lettre de mission · signer pour le cabinet · correction",
+     "partie_cible": "cabinet/mission",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-dsn-deposee.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R21.2 · Paie et DSN : pièces d’un salarié",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html"
+    },
+    {
+     "libelle": "Ouvrir le compte rendu",
+     "sorte": "mène à",
+     "cible": "N18.2 · Compte rendu de DSN · aperçu · PILIQI",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html"
+    },
+    {
+     "libelle": "Ouvrir l’échange « Paie »",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html"
+    },
+    {
+     "libelle": "Saisir l’écriture de paie",
+     "sorte": "mène à",
+     "cible": "N18.8 · Saisir l’écriture de paie · novembre 2027",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-dsn-a-deposer.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · société suspendue",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-dsn-deposee.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "N18.8 · Saisir l’écriture de paie · novembre 2027",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html"
+    },
+    {
+     "libelle": "Déposer en remplaçant le précédent",
+     "sorte": "affiche",
+     "cible": "R18.2 · Paie et DSN · DSN déposée et notée",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R18.2 · Paie et DSN · DSN de novembre à déposer",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/R18.2-paie-et-dsn-depot-remplace.html"
+    }
+   ]
+  },
+  {
+   "code": "R21.2",
+   "galerie": "R21.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html",
+     "titre": "Paie et DSN : pièces d’un salarié, ZIP prêt",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html",
+     "titre": "Paie et DSN : pièces d’un salarié",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Mobile Express",
+     "À faire",
+     "Établissements employeurs de Mobile Express",
+     "Paris 11e · SIRET 005 569 900 00011",
+     "DSN de novembre · échéance le 15/12",
+     "Montreuil · SIRET 005 569 900 00029",
+     "Vincennes",
+     "Pièces d’un salarié",
+     "Décembre 2027 : variables"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0641SAS Mobile Express3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariésPRCDIBMLSV",
+     "À faireDSN d’octobre : l’échéance du 15/11 est passée et aucun dépôt n’est noté.Mobile Express · Paris 11eÀ faireDSN de novembre à déposer a",
+     "Établissements employeurs de Mobile ExpressLa paie se dépose et se note établissement par établissement ; le cabinet ne lit que ceux que le ",
+     "DSN de novembre · échéance le 15/12Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)Effectif · brut · net3 salariés7 900,00 €",
+     "DSN de novembre · échéance le 15/12Pièces de paie déposées2À déposer avant le 15/123Déposée (notée)Effectif · brut · net2 salariés5 100,00 €",
+     "VincennesÉtablissement non ouvert au cabinet par Mobile Express : sa paie ne se lit pas ici. SIRET 005 569 900 00037.",
+     "Pièces d’un salariéPour remettre à la société ou à un salarié les bulletins d’un salarié nommé : un nom, des mois, et les établissements emp",
+     "Décembre 2027 : variablesEn attente des variables de décembreLe propriétaire les envoie par l’échange « Paie » : primes, heures supplémentai"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Pièces d’un salarié",
+     "intitules": [
+      "Pièces d’un salarié"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Banque",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Paie et DSN",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Préparer les pièces d’un salarié",
+     "sorte": "affiche",
+     "cible": "N21.11 · Pièces d’un salarié : saisie (cabinet)",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Déposer les pièces de paie",
+     "sorte": "mène à",
+     "cible": "N18.1 · Paie · déposer les pièces du mois",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Noter le dépôt de la DSN",
+     "sorte": "mène à",
+     "cible": "N18.2 · DSN · noter le dépôt",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Ouvrir l’échange « Paie »",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · gestionnaire de paie",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie.html"
+    },
+    {
+     "libelle": "Préparer les pièces d’un salarié",
+     "sorte": "mène à",
+     "cible": "N21.11 · Pièces d’un salarié : saisie (cabinet)",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R21.2 · Paie et DSN : pièces d’un salarié",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    },
+    {
+     "libelle": "Télécharger le ZIP",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret.html"
+    }
+   ]
+  },
+  {
+   "code": "E18.1",
+   "galerie": "E18.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/E18.1-apercu-compte-rendu-dsn-societe.html",
+     "titre": "Paie · compte rendu de la DSN de novembre 2027 · aperçu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/E18.1-paie-correction.html",
+     "titre": "Paie · correction des bulletins publiés",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/E18.1-paie-dsn-deposee-et-historique.html",
+     "titre": "Paie · DSN déposée et historique",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/E18.1-paie-pieces-deposees-et-dsn-a-deposer.html",
+     "titre": "Paie · pièces déposées, DSN à déposer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/E18.1-paie-variables-absences-entrees-sorties.html",
+     "titre": "Paie · absences, entrées et sorties",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paie",
+     "Décembre 2027 : vos variables",
+     "Novembre 2027",
+     "Pièces de paie de novembre",
+     "DSN de novembre",
+     "DSN des mois passés",
+     "Bulletins de novembre 2027",
+     "Montants de novembre 2027 · repris du journal de paie déposé le 26/11",
+     "Absences, entrées et sorties"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Prime (€)",
+       "Heures sup.",
+       "Absences (jours)"
+      ],
+      "exemple": [
+       "J. MorelPrésident (assimilé salarié)",
+       "",
+       "",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Mois",
+       "État",
+       "Compte rendu"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "Déposée le 12/11/2027",
+       "Ouvrir le compte rendu"
+      ]
+     },
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé"
+      ],
+      "exemple": [
+       "J. MorelPrésident (assimilé salarié)",
+       "6 000,00 €",
+       "1 290,00 €",
+       "478,33 €",
+       "4 231,67 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Salarié",
+       "Nature de l’absence",
+       "Dates"
+      ],
+      "exemple": [
+       "K. Diallo",
+       "Congés payés",
+       "20/12/2027 · 1 jour"
+      ]
+     },
+     {
+      "colonnes": [
+       "Salarié",
+       "Entrée ou sortie",
+       "Date",
+       "Contrat"
+      ],
+      "exemple": [
+       "H. Lambert",
+       "Entrée",
+       "03/01/2028",
+       "CDI"
+      ]
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Prime de J. Morel",
+      "type": "input",
+      "nom": "p_jm"
+     },
+     {
+      "libelle": "Heures supplémentaires de J. Morel",
+      "type": "input",
+      "nom": "h_jm"
+     },
+     {
+      "libelle": "Jours d’absence de J. Morel",
+      "type": "input",
+      "nom": "a_jm"
+     },
+     {
+      "libelle": "Prime de L. Garnier",
+      "type": "input",
+      "nom": "p_lg"
+     },
+     {
+      "libelle": "Heures supplémentaires de L. Garnier",
+      "type": "input",
+      "nom": "h_lg"
+     },
+     {
+      "libelle": "Jours d’absence de L. Garnier",
+      "type": "input",
+      "nom": "a_lg"
+     },
+     {
+      "libelle": "Prime de T. Bernard",
+      "type": "input",
+      "nom": "p_tb"
+     },
+     {
+      "libelle": "Heures supplémentaires de T. Bernard",
+      "type": "input",
+      "nom": "h_tb"
+     },
+     {
+      "libelle": "Jours d’absence de T. Bernard",
+      "type": "input",
+      "nom": "a_tb"
+     },
+     {
+      "libelle": "Prime de K. Diallo",
+      "type": "input",
+      "nom": "p_kd"
+     },
+     {
+      "libelle": "Heures supplémentaires de K. Diallo",
+      "type": "input",
+      "nom": "h_kd"
+     },
+     {
+      "libelle": "Jours d’absence de K. Diallo",
+      "type": "input",
+      "nom": "a_kd"
+     },
+     {
+      "libelle": "Prime de M. Petit",
+      "type": "input",
+      "nom": "p_mp"
+     },
+     {
+      "libelle": "Heures supplémentaires de M. Petit",
+      "type": "input",
+      "nom": "h_mp"
+     },
+     {
+      "libelle": "Jours d’absence de M. Petit",
+      "type": "input",
+      "nom": "a_mp"
+     },
+     {
+      "libelle": "Prime de N. Faure",
+      "type": "input",
+      "nom": "p_nf"
+     },
+     {
+      "libelle": "Heures supplémentaires de N. Faure",
+      "type": "input",
+      "nom": "h_nf"
+     },
+     {
+      "libelle": "Jours d’absence de N. Faure",
+      "type": "input",
+      "nom": "a_nf"
+     },
+     {
+      "libelle": "Prime de C. Roux",
+      "type": "input",
+      "nom": "p_cr"
+     },
+     {
+      "libelle": "Heures supplémentaires de C. Roux",
+      "type": "input",
+      "nom": "h_cr"
+     },
+     {
+      "libelle": "Jours d’absence de C. Roux",
+      "type": "input",
+      "nom": "a_cr"
+     },
+     {
+      "libelle": "Message pour Sarah V.",
+      "type": "textarea",
+      "nom": "note"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Décembre 2027 : vos variablesSalariéPrime (€)Heures sup.Absences (jours)J. MorelPrésident (assimilé salarié)L. GarnierChef d'atelier · CDIT.",
+     "Novembre 2027Bulletins7 bulletins publiés le 26/11Net versé le 29/1117 144,23 €DSN de novembrePrête · dépôt avant le 15/12Charges sociales p",
+     "DSN des mois passésMoisÉtatCompte renduoctobre 2027Déposée le 12/11/2027Ouvrir le compte renduseptembre 2027Déposée le 12/10/2027Ouvrir le c",
+     "Bulletins de novembre 2027SalariéBrutCotisations salarialesPrélèvement à la sourceNet verséJ. MorelPrésident (assimilé salarié)6 000,00 €1 2",
+     "Novembre 2027BulletinsPièces de paie déposées le 26/11 par Sarah V.Net versé le 29/1117 144,23 €DSN de novembreÀ déposer avant le 15/12Total",
+     "Montants de novembre 2027 · repris du journal de paie déposé le 26/11SalariéBrutCotisations salarialesPrélèvement à la sourceNet verséJ. Mor"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Compte rendu de la DSN de novembre 2027",
+     "intitules": [
+      "Compte rendu de la DSN de novembre 2027",
+      "Compte rendu de la déclaration sociale nominative"
+     ],
+     "tableaux": [
+      {
+       "colonnes": [
+        "Mois principal déclaré"
+       ],
+       "exemple": [
+        "Mois principal déclaré",
+        "novembre 2027"
+       ]
+      }
+     ],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/E18.1-apercu-compte-rendu-dsn-societe.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "affiche",
+     "cible": "E18.1 · Paie · compte rendu de la DSN de novembre 2027 · aperçu",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-18/E18.1-apercu-compte-rendu-dsn-societe.html"
+    },
+    {
+     "libelle": "Ouvrir le compte rendu",
+     "sorte": "affiche",
+     "cible": "E18.1 · Paie · compte rendu de la DSN de novembre 2027 · aperçu",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/E18.1-paie-dsn-deposee-et-historique.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "E18.1 · Paie · DSN déposée et historique",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/E18.1-apercu-compte-rendu-dsn-societe.html"
+    },
+    {
+     "libelle": "Télécharger",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/E18.1-apercu-compte-rendu-dsn-societe.html"
+    }
+   ]
+  },
+  {
+   "code": "N18.9",
+   "galerie": "F18.9",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/N18.9-paie-espace-rl-r-lambert-administrateur-tous-eta.html",
+     "titre": "Paie de Mon cabinet · R. Lambert · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paie",
+     "Décembre 2027 : vos variables",
+     "Novembre 2027",
+     "Pièces de paie de novembre",
+     "DSN de novembre",
+     "Montants de novembre 2027 · repris du journal de paie déposé le 26/11"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Salarié",
+       "Brut",
+       "Cotisations salariales",
+       "Prélèvement à la source",
+       "Net versé"
+      ],
+      "exemple": [
+       "J. MorelPrésident (assimilé salarié)",
+       "6 000,00 €",
+       "1 290,00 €",
+       "478,33 €",
+       "4 231,67 €"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Décembre 2027 : vos variablesVariables de décembre 2027 : à envoyer par le propriétaire avant le 20/12, par l’échange « Paie ».",
+     "Novembre 2027Pièces de paieDéposées le 26/11 par Sarah V.Net versé le 29/1117 144,23 €DSN de novembreÀ déposer avant le 15/12Total que les o",
+     "Pièces de paie de novembreDéposées le 26/11/2027 par Sarah V., gestionnaire de paie du cabinet. PILIQI ne calcule aucun bulletin : le journa",
+     "DSN de novembreÀ déposer avant le 15/12/2027Les organismes prélèvent les cotisations et le prélèvement à la source sur le compte de la socié",
+     "Montants de novembre 2027 · repris du journal de paie déposé le 26/11SalariéBrutCotisations salarialesPrélèvement à la sourceNet verséJ. Mor"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

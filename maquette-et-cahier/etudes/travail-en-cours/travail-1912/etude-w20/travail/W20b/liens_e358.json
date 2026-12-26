@@ -1,0 +1,22 @@
+[
+ {
+  "page": "N26.5-modeles-factures-repetees",
+  "libelle": "Tous",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.5-modeles-factures-repetees",
+  "libelle": "Actifs",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.5-modeles-factures-repetees",
+  "libelle": "Suspendus",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.5-modeles-factures-repetees",
+  "libelle": "Arrêtés",
+  "cible": "affichage"
+ }
+]

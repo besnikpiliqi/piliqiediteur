@@ -1,0 +1,25 @@
+{
+ "partie": "site-public/securite-et-donnees",
+ "ecrans": [
+  {
+   "code": "SP7",
+   "galerie": "",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP7-securite-et-donnees.html",
+     "titre": "PILIQI · Sécurité et données",
+     "etat": "hors relevé"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

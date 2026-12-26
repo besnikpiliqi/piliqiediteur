@@ -1,0 +1,547 @@
+[
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Ce mois",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Mois dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Trimestre en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Trimestre dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Exercice en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Tout sélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Tout désélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Page précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Page suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir ACH-MTR-2027-000087",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir ACH-PAR-2027-000085",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir ACH-VIN-2027-000083",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir LOY-11-MTR",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir LOY-11-PAR",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir LOY-11-VIN",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007736",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007737",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007738",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007739",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007740",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007741",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007742",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007743",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007744",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007745",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007746",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007747",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-PAR-2027-008929",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-PAR-2027-008930",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-PAR-2027-008931",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-PAR-2027-008932",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-PAR-2027-008933",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-PAR-2027-008934",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-PAR-2027-008935",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Ventes (factures et tickets)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Avoirs des clients",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Factures d’achat",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Avoirs fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Clôtures du jour (tickets Z)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Relevé des encaissements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Charges (pièces)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Saisie manuelle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Reçues automatiquement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Seulement les charges validées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Toutes les charges, quel que soit leur état",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Toute la société (charges sans établissement)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Paris 11e · Oberkampf (PAR)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Vincennes · Château (VIN)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "PDF (ZIP)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.12-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Récapitulatif (CSV)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Ce mois",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Mois dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Trimestre en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Trimestre dernier",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Exercice en cours",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Exercice précédent",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Tout sélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Tout désélectionner",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Page précédente",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Page suivante",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Télécharger",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir ACH-MTR-2027-000087",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir ACH-VIN-2027-000083",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir LOY-11-MTR",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir LOY-11-VIN",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007736",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007737",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007738",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007739",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007740",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007741",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007742",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007743",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007744",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007745",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007746",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-MTR-2027-007747",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005201",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005202",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005203",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005204",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005205",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005206",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005207",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005208",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Choisir TK-VIN-2027-005209",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Ventes (factures et tickets)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Avoirs des clients",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Factures d’achat",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Avoirs fournisseur",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Clôtures du jour (tickets Z)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Relevé des encaissements",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Charges (pièces)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Toutes",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Saisie manuelle",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Reçues automatiquement",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Seulement ceux dont la pièce du fournisseur manque",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Seulement les charges validées",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Toutes les charges, quel que soit leur état",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Toute la société (charges sans établissement)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Montreuil · Croix-de-Chavaux (MTR)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Vincennes · Château (VIN)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "PDF (ZIP)",
+  "cible": "affichage"
+ },
+ {
+  "page": "N11.4-telecharger-documents-societe-lu-administrateur",
+  "libelle": "Récapitulatif (CSV)",
+  "cible": "affichage"
+ }
+]

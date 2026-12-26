@@ -1,0 +1,86 @@
+Nouveau paiement · envoyer le lien de paiement par e-mail
+Annotation de maquette · ne se code pas
+Ajout · E6.11 · « Envoyer par e-mail » de la fenêtre du lien : l'adresse du client de la facture, modifiable, l'objet « Payer la facture FAC-MTR-2027-000394 en ligne », et en pièces jointes le PDF de la facture et le QR code du lien en image (integrations-et-paiement-en-ligne.md l. 34, QW17-4).
+Ajout · l'envoi porte son jeton et compte comme l'envoi d'un document : il se garde avec son destinataire, son objet, son message, ses pièces jointes et leur empreinte (demandes-repetees.md l. 31, QW17-4 ; emails-audit-fichiers.md l. 26).
+Repris · la page « Nouveau paiement » de images-module-06-E6.11-paiement-en-ligne-choisi, dessous ; la forme de la fenêtre, de images-module-23-E23.1-fiche-facture-fenetre-lien-cree ; ses lectures, de images-module-23-E23.1-message-envoye-recu-de-paiement.
+Changé · pièces jointes : « FAC-MTR-2027-000394.pdf et le QR code du lien, en image » → « Le QR code du lien, en image » : la facture est déjà partie au client le 19/11/2027, avec son lien ; l'e-mail du lien ne joint le PDF de la facture, et ne compte alors comme son envoi, que si elle n'est encore partie au client ni par e-mail ni par la plateforme agréée et que le client n'a pas demandé ses factures sur papier, car la facture se remet dès la vente, jamais après le paiement ; la ligne « Ajout » d'avant qui dit le PDF joint ne vaut plus (integrations-et-paiement-en-ligne.md l. 34, QW17-4).
+Changé · « L'e-mail compte comme un envoi de la facture… » → l'e-mail sans PDF se garde dans les envois de la facture, envoi de nature « lien de paiement », sous le jeton de l'envoi ; dès que Stripe confirme le paiement, PILIQI envoie de lui-même au client, à cette adresse, le reçu du paiement en PDF (integrations-et-paiement-en-ligne.md l. 34, QW17-4 ; demandes-repetees.md l. 31 ; emails-audit-fichiers.md l. 26).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiements
+Créer
+Nouveau paiement
+Encaisser un acompte
+Paiement
+Client *
+Choisir
+Place de marché en ligne
+SAS Nettoyage Pro Est
+Opérateur Mobile Exemple
+Éco-organisme (bonus réparation)
+Atelier Mobile Bruxelles SRL
+Mode de paiement *
+Espèces
+Carte bancaire
+Chèque
+Virement
+Prélèvement
+Titres-restaurant
+Chèques-vacances
+Paiement en ligne
+Le client paie par carte, sur la page de Stripe, en scannant le QR code du lien avec son téléphone ou depuis l'e-mail qui le lui envoie. Rien ne s'enregistre ici : PILIQI enregistre le paiement dès que Stripe le confirme. Une part payée dans un autre mode s'enregistre avant ou après : le lien propose ce qui reste dû.
+Facture à payer en ligne
+Choisissez la facture : le lien paie tout son restant dû, sans montant à saisir.
+Facture
+Échéance
+Reste dû
+[CHAMP ]
+FAC-MTR-2027-000394
+03/01/2028
+177,06 €
+Montrer le lien et le QR code
+Annuler
+Envoyer le lien par e-mail
+Facture FAC-MTR-2027-000394 · SAS Nettoyage Pro Est
+Adresse e-mail [CHAMP [adresse masquée]] L'adresse du client de la facture : vous pouvez la changer.
+Objet Payer la facture FAC-MTR-2027-000394 en ligne
+Pièce jointe Le QR code du lien, en image
+Message Le lien de paiement, ses 177,06 € et son QR code : le client clique sur le lien, ou scanne le QR code avec son téléphone.
+La facture est déjà partie au client le 19/11/2027 : son PDF ne se joint pas.
+L'e-mail se garde dans les envois de la facture, avec son QR code. Dès que Stripe confirme le paiement, PILIQI envoie au client, à cette adresse, le reçu du paiement en PDF.
+Envoyer
+Retour

@@ -1,0 +1,39 @@
+.claude/feuille-de-route.md : 30 lignes avant, 30 après, 23944 caractères
+.claude/rules/abonnements-formules.md : 57 lignes avant, 57 après, 37737 caractères
+.claude/rules/abonnements.md : 98 lignes avant, 98 après, 38593 caractères
+.claude/rules/activites-et-limites.md : 63 lignes avant, 63 après, 12139 caractères
+.claude/rules/administration-de-l-editeur.md : 98 lignes avant, 98 après, 38790 caractères
+.claude/rules/cabinet-hors-des-etablissements.md : 44 lignes avant, 44 après, 17382 caractères
+.claude/rules/cabinets-suite.md : nouveau, 25121 caractères
+.claude/rules/cabinets.md : 102 lignes avant, 102 après, 39989 caractères
+.claude/rules/catalogue.md : 106 lignes avant, 106 après, 32458 caractères
+.claude/rules/commission-paiement-en-ligne.md : 38 lignes avant, 38 après, 39727 caractères
+.claude/rules/comptabilite-cloture-banque-et-tresorerie.md : 61 lignes avant, 61 après, 25359 caractères
+.claude/rules/comptabilite.md : 79 lignes avant, 79 après, 28652 caractères
+.claude/rules/conservation-et-effacements.md : 53 lignes avant, 53 après, 14051 caractères
+.claude/rules/declaration-de-tva.md : 74 lignes avant, 74 après, 25167 caractères
+.claude/rules/demandes-repetees.md : 37 lignes avant, 37 après, 21767 caractères
+.claude/rules/documents-de-vente.md : 144 lignes avant, 144 après, 32999 caractères
+.claude/rules/donnees-personnelles.md : 64 lignes avant, 66 après, 20752 caractères
+.claude/rules/echanges-cabinet-client.md : 29 lignes avant, 29 après, 10047 caractères
+.claude/rules/ecrans.md : 106 lignes avant, 106 après, 35662 caractères
+.claude/rules/emails-audit-fichiers.md : 124 lignes avant, 124 après, 34095 caractères
+.claude/rules/equipe-du-cabinet.md : 77 lignes avant, 77 après, 30862 caractères
+.claude/rules/facture-electronique.md : 124 lignes avant, 124 après, 36214 caractères
+.claude/rules/inscription-et-verification.md : 78 lignes avant, 78 après, 16029 caractères
+.claude/rules/integrations-et-paiement-en-ligne.md : 69 lignes avant, 69 après, 38764 caractères
+.claude/rules/isolation-cabinets.md : 83 lignes avant, 83 après, 34824 caractères
+.claude/rules/isolation-et-lectures.md : 98 lignes avant, 98 après, 30384 caractères
+.claude/rules/lois-a-relire-suite.md : 23 lignes avant, 28 après, 11441 caractères
+.claude/rules/methodes-du-cabinet.md : 61 lignes avant, 61 après, 19423 caractères
+.claude/rules/missions-du-cabinet.md : 50 lignes avant, 50 après, 20350 caractères
+.claude/rules/nouveau-piliqi.md : 42 lignes avant, 43 après, 18799 caractères
+.claude/rules/paiements-et-avoirs.md : 91 lignes avant, 91 après, 23726 caractères
+.claude/rules/place-des-documents.md : 26 lignes avant, 26 après, 25772 caractères
+.claude/rules/production-comptable-du-cabinet.md : 41 lignes avant, 42 après, 21057 caractères
+.claude/rules/tableau-de-bord.md : 91 lignes avant, 91 après, 27403 caractères
+.claude/rules/tables-de-la-base-suite.md : nouveau, 19257 caractères
+.claude/rules/tables-de-la-base.md : 226 lignes avant, 226 après, 38816 caractères
+.claude/rules/vitesse-et-tables-de-totaux.md : 97 lignes avant, 97 après, 39907 caractères
+CLAUDE.md : 129 lignes avant, 131 après, 24298 caractères
+appliqué 141 entrées sur 38 fichiers

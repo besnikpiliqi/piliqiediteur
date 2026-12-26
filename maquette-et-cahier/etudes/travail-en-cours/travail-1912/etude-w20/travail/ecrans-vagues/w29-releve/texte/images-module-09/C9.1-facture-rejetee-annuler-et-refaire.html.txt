@@ -1,0 +1,167 @@
+Facture FAC-MTR-2027-000394
+Annotation de maquette · ne se code pas
+C9.1, recommandation appliquée (a) : une facture rejetée ou refusée pour un autre motif que l'erreur de routage s'annule par un avoir interne non transmis, puis se refait en nouvelle facture, au lieu du redépôt sous le même numéro ; seul un rapport de validation en erreur avant tout dépôt, ou le refus ROUTAGE_ERR, garde le même numéro. (règle : facture-electronique.md, « Annuler et refaire » : toute facture rejetée (213) ou refusée par le client (210) autre que pour erreur de routage ou erreur de conversion s'annule par un avoir interne, jamais transmis, puis se refait ; décision de Claude, option recommandée, 13/12/2026.)
+Ajout · C9.1 · La fiche d'une facture rejetée par la plateforme : l'alerte dit « Annulez-la par un avoir et refaites-la. » et le geste est « Annuler et refaire » à la place de « Redéposer ».
+D4 · cahier 4, R85 · cycle de vie : chaque document transmis montre son état (« Déposée », « Rejetée », « Refusée par le client », « Approuvée », « Encaissée »…) ; une facture se redépose sous le même numéro seulement après une erreur trouvée avant tout dépôt (« Refusée par la conversion ») ou un refus pour erreur de routage ; toute autre facture rejetée (213) ou refusée par le client (210) s'annule par un avoir interne, jamais transmis, puis se refait (« Annuler et refaire ») ; un refus de facture reçue porte un motif de la liste officielle et ne se reprend pas (règle : facture-electronique.md ).
+Changé · colonne « État » : « En préparation », écrit sans pastille (1 ligne) → le même mot dans sa pastille bleue ( fi-badge info ) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · colonne « État » : « Rejetée », écrit sans pastille (1 ligne) → le même mot dans sa pastille rouge ( fi-badge danger ) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+Changé · le numéro du reçu de paiement « REC-… » devient celui de la série RP de l'établissement, au format préfixe, code de l'établissement, année et numéro sur six chiffres (documents-de-vente.md l. 32 et l. 34).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Annuler et refaire
+Encaisser
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture rejetée par la plateforme : le code de routage du client n'est pas à l'annuaire de la plateforme. Annulez-la par un avoir et refaites-la.
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Partiellement payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+118,04 €
+Crédité par avoir
+0,00 €
+Restant dû
+177,06 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+RP-MTR-2027-000001
+Contre-passer
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+État de la transmission
+Rejetée
+Référence de dépôt
+SPDP-20271119-000394
+Motif en clair
+Le code de routage du client n'est pas à l'annuaire de la plateforme.
+Historique de la transmission
+Quand
+État
+Détail
+19/11/2027 à 11:23
+En préparation
+Conversion en Factur-X
+19/11/2027 à 11:24
+Rejetée
+statut 213 · Le code de routage du client n'est pas à l'annuaire de la plateforme.

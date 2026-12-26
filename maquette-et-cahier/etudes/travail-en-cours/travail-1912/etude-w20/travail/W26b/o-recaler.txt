@@ -1,0 +1,12 @@
+2:X1-inscription-close-menu-du-compte #0 « Ouvrir le menu » : plus sur la page (retiré par la correction ?)
+2:X1-inscription-close-menu-du-compte #1 « 1 » : plus sur la page (retiré par la correction ?)
+2:X1-inscription-close-menu-du-compte #3 « Inscrire la société de nouveau » : plus sur la page (retiré par la correction ?)
+2:X1-inscription-close-menu-du-compte #4 « Me déconnecter » : plus sur la page (retiré par la correction ?)
+13:N13.4-comptabilite-tenue-par-le-cabinet-controles #41 « Corriger » : « hors » sans cible notée, laissé à relier.py
+13:N13.4-comptabilite-tenue-par-le-cabinet-controles #42 « Corriger » : « hors » sans cible notée, laissé à relier.py
+13:N13.4-comptabilite-tenue-par-le-cabinet-controles #43 « Corriger » : « hors » sans cible notée, laissé à relier.py
+16:F16.17-controles-ecart-du-rapprochement #42 « Corriger » : plus sur la page (retiré par la correction ?)
+17:F17.7-F16.17-controles-ecart-du-rapprochement #42 « Corriger » : plus sur la page (retiré par la correction ?)
+17:F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles #43 « Corriger » : plus sur la page (retiré par la correction ?)
+575 décisions recalées sur 10 pages corrigées ; 0 à relire
+écrit /tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W26/decisions-w26b-recalees.json

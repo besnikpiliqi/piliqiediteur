@@ -1,0 +1,4 @@
+partie 08 : 170 pages (0 retirées écartées), 6728 éléments dont 0 notes ignorées
+  décidés mécaniquement : 5045 (75 %) ; à décider : 1683 (25 %) en 193 gestes distincts
+  par règle : {"5": 534, "3": 4116, "4": 28, "6": 58, "7": 300, "2": 9}
+  23.0 s

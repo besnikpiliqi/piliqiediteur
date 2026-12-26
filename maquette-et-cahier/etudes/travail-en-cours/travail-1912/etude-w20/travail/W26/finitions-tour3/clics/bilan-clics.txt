@@ -1,0 +1,66 @@
+OK  1:N1-reactiver-compte-suspendu-confirmation-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  1:N1-reactiver-compte-suspendu-confirmation-apres · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 11:E11.1-tableau-de-bord-du-proprietaire | r6 
+OK  1b:N1.3-equipe-etablissement-apres-redonner-acces-vidal · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  1b:N1.3-equipe-etablissement-apres-redonner-acces-vidal · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 11:E11.1-tableau-de-bord-du-proprietaire | r6 
+OK  1b:N1.1-liste-etablissements-apres-changement-etablissem · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  1b:N1.1-liste-etablissements-apres-changement-etablissem · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 03:E3.8-a-faire-regimes-et-exercice | r1 N. Lebrun Propriétaire · SAS Lebrun Mobile
+OK  1b:N1.2-liste-etablissements-apres-changement-siret-lyon · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  1b:N1.2-liste-etablissements-apres-changement-siret-lyon · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 03:E3.8-a-faire-regimes-et-exercice | r1 N. Lebrun Propriétaire · SAS Lebrun Mobile
+OK  2:N2-profil-apres-retrait-appareil-confiance-ligne-di · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  2:N2-profil-apres-retrait-appareil-confiance-ligne-di · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 03:E3.8-a-faire-regimes-et-exercice | r1 N. Lebrun Propriétaire · SAS Lebrun Mobile
+OK  04:N4.7-modification-service-formulaire-nouveau-service · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  04:N4.7-modification-service-formulaire-nouveau-service · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 04:E4.1-a-faire-fiches-a-anonymiser | r8 
+OK  07:N7.6-fiche-ticket-annulation-bordereau-notee · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  07:N7.6-fiche-ticket-annulation-bordereau-notee · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 07:E7.9-tableau-de-bord-a-faire | r8 
+OK  11:N11.9-liste-travaux-inventaire-apres-marquer-sans-obje · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  11:N11.9-liste-travaux-inventaire-apres-marquer-sans-obje · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 11:E11.5-accueil-de-la-societe | r1 
+OK  11:N11.9-travail-inventaire-repris-sans-objet-faire-avant · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  11:N11.9-travail-inventaire-repris-sans-objet-faire-avant · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 11:E11.5-accueil-de-la-societe | r1 
+OK  13:N13.2-reintegration-personne-retiree-expert-comptable-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  13:N13.2-reactivation-personne-expert-comptable-declare-c-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  13:N13.2-suspension-personne-expert-comptable-declare-con-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  13:N13.2-fenetre-corriger-adresse-personne-invitee-expert-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  13:N13.2-nouveau-lien-envoye-personne-expert-comptable-de-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  13:N13.2-retrait-personne-expert-comptable-declare-confir-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  13:N13.2-page-cabinet-comptable-apres-designation-autre-c · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  13:N13.1-fenetre-redonner-acces-membre-presence-membre-apres · Rechercher (en-tête) · attendu ailleurs · mène ailleurs → 26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c | r11 
+OK  17:N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de · Rechercher (en-tête) · attendu ailleurs · mène ailleurs → 26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c | r11 
+OK  17:N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de · Accueil (menu) · attendu ailleurs · mène ailleurs → 13:R13.1-accueil-proprietaire-etapes-depliees | r11 
+OK  17:N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de · Synthèse (onglet) · attendu ailleurs · mène ailleurs → 16:R16.1-synthese-lien-termine | r11 
+OK  17:N17.12-fec-produit-dossier-telechargement-etat-fec-prod · Dossiers (menu) · attendu ailleurs · mène ailleurs → 13:N13.2-page-dossiers-vue-pr-paul-r | r12 
+OK  17:N17.12-fec-produit-dossier-telechargement-etat-fec-prod · Synthèse (onglet) · attendu sur place (affichage) · reste sur place
+OK  17:N17.12-mois-novembre-fige-confirmation-etat-fige · Dossiers (menu) · attendu ailleurs · mène ailleurs → 13:N13.2-page-dossiers-vue-pr-paul-r | r12 
+OK  17:N17.12-mois-novembre-fige-confirmation-etat-fige · Synthèse (onglet) · attendu sur place (affichage) · reste sur place
+OK  17:N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres · Dossiers (menu) · attendu ailleurs · mène ailleurs → 13:N13.2-page-dossiers-vue-pr-paul-r | r12 
+OK  17:N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres · Synthèse (onglet) · attendu sur place (affichage) · reste sur place
+OK  17:N17.12-fec-produit-remis-societe-etat-fec-remis · Dossiers (menu) · attendu ailleurs · mène ailleurs → 13:N13.2-page-dossiers-vue-pr-paul-r | r12 
+OK  17:N17.12-fec-produit-remis-societe-etat-fec-remis · Synthèse (onglet) · attendu sur place (affichage) · reste sur place
+OK  18:R18.1-onglets-role-sans-acces-conseil-0702-sarah-v · Dossiers (menu) · attendu ailleurs · mène ailleurs → 13:N13.2-page-dossiers-vue-sv-sarah-v | r12 Sarah V. Membre du cabinet
+OK  18:R18.1-onglets-role-sans-acces-conseil-0702-sarah-v · Synthèse (onglet) · attendu ailleurs · mène ailleurs → 16:N16.1-dossier-maison-ferrand-vu-ib-ines-b | r12 Inès B. Membre du cabinet
+OK  18:R18.1-onglets-role-sans-acces-juridique-0702-sarah-v · Dossiers (menu) · attendu ailleurs · mène ailleurs → 13:N13.2-page-dossiers-vue-sv-sarah-v | r12 Sarah V. Membre du cabinet
+OK  18:R18.1-onglets-role-sans-acces-juridique-0702-sarah-v · Synthèse (onglet) · attendu ailleurs · mène ailleurs → 16:N16.1-dossier-maison-ferrand-vu-ib-ines-b | r12 Inès B. Membre du cabinet
+OK  18:R18.1-onglets-paie-0702-sarah-v · Dossiers (menu) · attendu ailleurs · mène ailleurs → 13:N13.2-page-dossiers-vue-sv-sarah-v | r12 Sarah V. Membre du cabinet
+OK  18:R18.1-onglets-paie-0702-sarah-v · Synthèse (onglet) · attendu ailleurs · mène ailleurs → 16:N16.1-dossier-maison-ferrand-vu-ib-ines-b | r12 Inès B. Membre du cabinet
+OK  20:N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  20:N20.6-fenetre-corriger-charge-validee-motif-obligatoir-apres · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 11:E11.1-tableau-de-bord-d-un-etablissement | r8 
+OK  20:N20.1-fil-comptable-clos · Rechercher (en-tête) · attendu ailleurs · mène ailleurs → 26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c | r11 
+OK  20:N20.1-fil-comptable-clos · Accueil (menu) · attendu ailleurs · mène ailleurs → 13:R13.1-accueil-proprietaire-etapes-depliees | r11 
+OK  20:N20.1-fil-comptable-clos · Synthèse (onglet) · attendu ailleurs · mène ailleurs → 16:R16.1-synthese-tenue-par-mon-cabinet | r12 
+OK  20:N20.1-relance-envoyee-demande-comptable · Rechercher (en-tête) · attendu ailleurs · mène ailleurs → 26:N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c | r11 
+OK  20:N20.1-relance-envoyee-demande-comptable · Accueil (menu) · attendu ailleurs · mène ailleurs → 13:R13.1-accueil-proprietaire-etapes-depliees | r11 
+OK  20:N20.1-relance-envoyee-demande-comptable · Synthèse (onglet) · attendu ailleurs · mène ailleurs → 16:R16.1-synthese-tenue-par-mon-cabinet | r12 
+OK  20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  20b:N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif-apres · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 11:E11.1-tableau-de-bord-d-un-etablissement | r8 
+OK  20b:N20.6-confirmation-suppression-charge-valider-apres · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  20b:N20.6-confirmation-suppression-charge-valider-apres · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 11:E11.1-tableau-de-bord-d-un-etablissement | r8 
+OK  23:N23.1-fiche-facture-avec-lien-retire-section-paiement · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  23:N23.1-fiche-facture-avec-lien-retire-section-paiement · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 23:E23.9-a-faire-etablissement-responsable | r8 
+OK  23:N23.7-banque-societe-apres-affectation-versement-strip · Rechercher (en-tête) · attendu ailleurs · ouvre une fenêtre sur place
+OK  23:N23.7-banque-societe-apres-affectation-versement-strip · Tableau de bord (menu) · attendu ailleurs · mène ailleurs → 23:E23.9-a-faire-societe | r1 
+
+4 ('en-tête', 'ailleurs', 'mène ailleurs', True)
+21 ('en-tête', 'ailleurs', 'ouvre une fenêtre sur place', True)
+24 ('menu', 'ailleurs', 'mène ailleurs', True)
+6 ('onglet', 'ailleurs', 'mène ailleurs', True)
+4 ('onglet', 'sur place (affichage)', 'reste sur place', True)
+cas 59 ; erreurs JS 0 ; fenêtres ouvertes avant le clic 0

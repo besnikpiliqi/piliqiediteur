@@ -1,0 +1,145 @@
+À faire de Mon cabinet · signer la lettre de mission · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Signer la lettre de mission : la fenêtre qui s'ouvre depuis « Lire et signer » de « À faire » de « Mon cabinet », vue par J. Morel, propriétaire : la lettre se lit puis se signe, avec la double authentification (equipe-du-cabinet.md l. 69 ; comptes-et-equipe.md l. 98).
+Ajout · la lettre de mission lue dans la fenêtre : le cabinet, le client, chaque mission, les droits et obligations, les règles professionnelles de l'Ordre, le mandat, la durée, les honoraires et, pour la paie, les clauses de l'article 28 du RGPD (equipe-du-cabinet.md l. 67).
+Ajout · le propriétaire de la société la signe seul, dans « Mon cabinet », avec son nom et sa qualité tapés et le code de la double authentification (equipe-du-cabinet.md l. 69 ; connexion-et-securite.md l. 41).
+Ajout · la signature du cabinet est rappelée avec sa qualité : la lettre se signe d'abord pour le cabinet (equipe-du-cabinet.md l. 69).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+À faire
+5 demandes du cabinet, dont 1 question sur une pièce. Répondez ici : le cabinet est prévenu aussitôt.
+Question Avant le 10/12 IB Inès B. · 30/11 à 11:05
+Avenant au crédit-bail du fourgon
+Bonjour, Loc'Utilitaires a modifié le loyer en octobre. Pouvez-vous déposer l'avenant signé pour que nous mettions à jour l'échéancier ?
+[CHAMP q1]
+Votre réponse Voici l'avenant signé : le loyer passe à 412 € HT par mois depuis octobre.
+Joindre un fichier [CHAMP ]
+[CASE cochee] Joindre l'exemple « avenant-credit-bail-fourgon.pdf »
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun.
+Envoyer la réponse
+Je n'ai pas ce document
+Signature Avant le 17/12 CD Claire D. · 02/12 à 16:20
+Lettre de mission 2028 à signer
+Votre lettre de mission est renouvelée pour 2028. Nouveauté : le cabinet pilote votre facturation électronique et le e-reporting, obligatoires pour les PME depuis le 1er septembre 2027. Honoraires inchangés.
+Lettre de mission 2028
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+890 € HT par mois (comptabilité, paie, juridique)
+Cabinet Exemple (Claire D.) Signée 02/12 à 16:20
+Le client En attente
+Lire et signer
+Justificatif bancaire En retard · 01/12 Relancé le 03/12/2027 PR Paul R. · 24/11 à 09:30
+Relevé de novembre du compte Crédit Mutuel
+Le relevé de novembre manque pour rapprocher les opérations du mois.
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse
+Je n'ai pas ce document
+Question sur une pièce Avant le 08/12 IB Inès B. · 01/12 à 15:20
+Pièce n° 2027-1184 · Martel Bois
+La TVA de la pose est à 10 % sur la facture : est-ce un local d'habitation de plus de deux ans ?
+Pièce n° 2027-1184 du 18/11/2027 · 1 240,00 € · établissement « Atelier · ZA des Grands Champs ».
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse
+Question Paie Avant le 08/12 SV Sarah V. · 01/12 à 09:20
+Absence de M. Perrin du 15 au 19 novembre
+Merci de confirmer les dates pour le bulletin de novembre.
+Votre réponse
+Joindre des fichiers [CHAMP ]
+PDF, JPEG, PNG ou photo d'iPhone · dix fichiers au plus · 10 Mo chacun
+Envoyer la réponse
+Déjà traité
+Accord de la TVA d'octobre Accord TVA · demandé par Paul R. le 08/11/2027 Traitée
+Partage du compte Crédit Mutuel Partage bancaire · annulée par Paul R. le 20/11/2027 Annulée
+Voir tout
+Lire et signer la lettre de mission 2028
+Cabinet Exemple · SIREN 009 900 119
+Cabinet Exemple Expert-comptable · SIREN 009 900 119
+Tableau de l'Ordre de Lyon
+Lettre de mission 2028 Version 2
+Le client
+SAS Atelier Morel · SIREN 001 122 332
+Missions et ce qu'elles comprennent
+Présentation des comptes annuels
+Paie et DSN (7 bulletins)
+Juridique annuel
+Droits et obligations de chacun
+Le client dépose ses pièces dans PILIQI et répond aux demandes du cabinet avant la date attendue ; le cabinet les traite et prévient le client de ce qui lui manque.
+Règles professionnelles
+La mission s'exerce selon les règles professionnelles de l'Ordre des experts-comptables.
+Mandat
+Le cabinet télétransmet les CA3 du client par le partenaire EDI de PILIQI, après l'accord du client pour chacune, avec le télérèglement que le client choisit. Les déclarations que le cabinet dépose hors de PILIQI y sont nommées.
+Durée et renouvellement
+Année 2028, renouvelée par la présente lettre.
+Honoraires
+Forfait de 890,00 € HT par mois (comptabilité, paie, juridique).
+Paie
+Pour la paie, le cabinet agit comme sous-traitant du client, selon les clauses de l'article 28 du RGPD.
+Signée par le cabinet le 02/12/2027 à 16:20 par Claire D., expert-comptable, tableau de l'Ordre de Lyon, n° 14-0042871.
+Votre nom
+[CHAMP J. Morel]
+Votre qualité
+[CHAMP Gérant]
+Tapez votre qualité : président, gérant, directeur général…
+[CASE cochee] J'ai lu la lettre de mission et je l'accepte au nom de SAS Atelier Morel.
+Code de votre application d'authentification
+[CHAMP ]
+Confirmez l'enregistrement avec le code à 6 chiffres.
+Poser une question au cabinet Annuler Signer la lettre

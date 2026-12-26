@@ -1,0 +1,72 @@
+Chantier · Mme Dubreuil
+Annotation de maquette · ne se code pas
+Nouveau · N8.4 · Un chantier dont la retenue est sous opposition : la puce « Opposition », la date et le motif ; « Encaisser la retenue » disparaît, « Lever l'opposition » la rend due le jour même.
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+Données fixes · « DEV-RRN-2026-000064 » → « DEV-RRN-2027-000051 » ; « DEC-2026-31877 » → « DEC-2027-48120 » (numéros de 2027 des chantiers de Rennes) (donnees-fixes-des-images.md l. 157 (QM93) ; inscription-et-verification.md l. 48 (aucune opération commerciale réelle avant la validation)).
+Données fixes · « du 01/01/2026 au 31/12/2026 » → « du 01/01/2027 au 31/12/2027 » ; « 11/02/2026 » → « 24/03/2027 » ; « 23/02/2026 » → « 05/04/2027 » ; « 10/09/2026 » → « 30/04/2027 » ; « 10/09/2027 » → « 30/04/2028 » (dates des chantiers de Rennes en 2027 ; écran du 03/12/2027) (donnees-fixes-des-images.md l. 157 et l. 158 (QM93) ; hebergement-chantiers-location.md l. 97).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Chantiers
+Mme Dubreuil
+Chantier · Mme Dubreuil
+Chantier
+Opposition
+Client Mme Dubreuil
+Adresse du chantier 5 impasse de l'Exemple, 35200 Rennes
+Devis initial DEV-RRN-2027-000051 · accepté le 24/03/2027
+Ouvert le 05/04/2027
+Retenue de garantie 5 % déduits de chaque situation
+Attestation d'assurance de l'ouverture Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, du 01/01/2027 au 31/12/2027
+Lever l'opposition
+Voir le devis
+Situations et solde
+Facturé TTC
+Payé
+Retenue
+9 600,00 €
+9 120,00 €
+480,00 €
+Réception et retenue
+Réception 30/04/2027, sans réserve
+Échéance de la retenue 30/04/2028
+Retenue de garantie 480,00 € (5 %)
+Situation Opposition
+Opposition Notifiée le 02/09/2027 · inexécution des obligations de l'entreprise

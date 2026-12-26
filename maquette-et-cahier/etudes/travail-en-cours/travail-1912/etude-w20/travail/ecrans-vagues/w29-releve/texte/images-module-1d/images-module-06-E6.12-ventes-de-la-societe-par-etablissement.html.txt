@@ -1,0 +1,215 @@
+Ventes
+Annotation de maquette · ne se code pas
+Ajout · E6.12 · Une liste des dernières ventes avec la colonne « Établissement » et son filtre ; chaque numéro ouvre le document dans son établissement. Les totaux se lisent dans la table des totaux du jour, jamais dans tous les documents.
+Correction proposée · l'entrée « Ventes » de la page ouverte s'ajoute au menu, marquée ouverte : l'entrée de la page ouverte est toujours au menu (nouveau-piliqi.md l. 34 ; isolation-espace-de-la-societe.md l. 39). Elle s'applique, sauf si vous dites non.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Changé · titre « Ventes et caisses » devient « Ventes », comme l'entrée du menu : l'espace de la société a un écran « Ventes » (isolation-espace-de-la-societe.md l. 39 ; societe-et-etablissements.md l. 34).
+Données fixes · « FAC-MTR-2027-000394 27/11/2027 SAS Nettoyage Pro Est 295,10 € » devient « FAC-MTR-2027-000394 19/11/2027 SAS Nettoyage Pro Est 295,10 € » ; « FAC-PAR-2027-000212 02/12/2027 SAS Nettoyage Pro Est 1 180,40 € » devient « FAC-PAR-2027-000333 02/12/2027 SAS Nettoyage Pro Est 1 180,40 € » ; chaque ligne à sa place dans l'ordre des dates (documents-de-vente.md l. 27 et l. 33 ; donnees-fixes-des-images.md l. 124 ; donnees-fixes-des-images.md l. 126).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ventes
+Les ventes des caisses certifiées et de la boutique en ligne, par nature et par établissement. Les Z arrivent seuls au cabinet chaque soir.
+Facture à un professionnel
+Ventes hors taxes de novembre 2027 par nature
+Nature
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Total
+Réparations (main-d'œuvre et pièces)
+11 550 €
+9 020 €
+6 710 €
+27 280 €
+Services (transfert de données, configuration)
+1 430 €
+990 €
+770 €
+3 190 €
+Ventes de téléphones neufs
+29 480 €
+17 600 €
+14 300 €
+61 380 €
+Ventes de téléphones d'occasion (régime de la marge) Régime de la marge : prix de vente moins TVA sur marge
+1 343 €
+2 271 €
+2 499 €
+6 112 €
+Ventes d'accessoires
+8 160 €
+6 160 €
+4 730 €
+19 050 €
+Ventes de pièces détachées
+1 210 €
+990 €
+770 €
+2 970 €
+Total
+53 173 €
+37 031 €
+29 779 €
+119 982 €
+Dont 6 Zs de fin de mois transmis et en cours de comptabilisation au cabinet.
+Dernières ventes
+Établissement
+Tous
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Établissement
+Numéro
+Date
+Client
+TTC
+Montreuil · Croix-de-Chavaux
+TK-MTR-2027-008192
+03/12/2027 à 09:07
+Client comptoir
+39,80 €
+Vincennes · Château
+TK-VIN-2027-004871
+03/12/2027 à 09:04
+Client comptoir
+27,41 €
+Paris 11e · Oberkampf
+FAC-PAR-2027-000333
+02/12/2027
+SAS Nettoyage Pro Est
+1 180,40 €
+Montreuil · Croix-de-Chavaux
+FAC-MTR-2027-000394
+19/11/2027
+SAS Nettoyage Pro Est
+295,10 €
+Z de caisse de novembre
+Z
+Date
+Établissement
+Total TTC
+E-reporting
+Au cabinet
+Z-11-5-MTR
+30/11/2027
+Montreuil · Croix-de-Chavaux
+2 974,00 €
+Transmis
+Reçu · en cours
+Z-11-5-PAR
+30/11/2027
+Paris 11e · Oberkampf
+3 938,00 €
+Transmis
+Reçu · en cours
+Z-11-5-VIN
+30/11/2027
+Vincennes · Château
+2 764,90 €
+Transmis
+Reçu · en cours
+Z-11-4-MTR
+28/11/2027
+Montreuil · Croix-de-Chavaux
+10 988,90 €
+Transmis
+Reçu · en cours
+Z-11-4-PAR
+28/11/2027
+Paris 11e · Oberkampf
+13 768,00 €
+Transmis
+Reçu · en cours
+Z-11-4-VIN
+28/11/2027
+Vincennes · Château
+8 530,80 €
+Transmis
+Reçu · en cours
+Z-11-3-MTR
+21/11/2027
+Montreuil · Croix-de-Chavaux
+10 550,90 €
+Transmis
+Comptabilisé
+Z-11-3-PAR
+21/11/2027
+Paris 11e · Oberkampf
+14 021,90 €
+Transmis
+Comptabilisé
+Z-11-3-VIN
+21/11/2027
+Vincennes · Château
+8 252,90 €
+Transmis
+Comptabilisé
+Z-11-2-MTR
+14/11/2027
+Montreuil · Croix-de-Chavaux
+11 334,70 €
+Transmis
+Comptabilisé
+Z-11-2-PAR
+14/11/2027
+Paris 11e · Oberkampf
+14 028,90 €
+Transmis
+Comptabilisé
+Z-11-2-VIN
+14/11/2027
+Vincennes · Château
+8 034,00 €
+Transmis
+Comptabilisé
+Z-11-1-MTR
+07/11/2027
+Montreuil · Croix-de-Chavaux
+11 166,70 €
+Transmis
+Comptabilisé
+Z-11-1-PAR
+07/11/2027
+Paris 11e · Oberkampf
+14 768,70 €
+Transmis
+Comptabilisé
+Z-11-1-VIN
+07/11/2027
+Vincennes · Château
+9 493,60 €
+Transmis
+Comptabilisé
+En clair Chaque soir, la caisse certifiée envoie son Z au cabinet sous forme de données : ventes par taux, occasions au régime de la marge, recharges vendues pour l'opérateur. Le e-reporting des ventes aux particuliers part automatiquement par la plateforme agréée.

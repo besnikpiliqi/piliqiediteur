@@ -1,0 +1,89 @@
+Retenues à encaisser
+Annotation de maquette · ne se code pas
+Nouveau · N8.6 · La fenêtre « Encaisser la retenue » : le chantier, la facture, le montant échu (1 240,00 €), le payeur « Client », la date, le mode de paiement ; la TVA exigible à l'encaissement (112,73 € sur 1 240,00 € à 10 %, HT 1 127,27 €) s'affiche ; la fenêtre ne s'ouvre que pour une retenue échue sans opposition.
+D7 · cahier 4, R80 · chantier : l'avenant est un devis rattaché au chantier ; la réception, avec ou sans réserves, fixe l'échéance de la retenue ; une opposition motivée la suspend jusqu'à sa levée ; une retenue consignée se paie par le consignataire, une retenue remplacée par une caution ne se déduit pas.
+Données fixes · « FAC-RRN-2026-000177 » → « FAC-RRN-2027-000047 » ; « FAC-RRN-2026-000188 » → « FAC-RRN-2027-000044 » (numéros de 2027 des chantiers de Rennes) (donnees-fixes-des-images.md l. 157 (QM93) ; inscription-et-verification.md l. 48 (aucune opération commerciale réelle avant la validation)).
+Données fixes · « 05/11/2027 » → « 05/05/2028 » ; « 12/11/2027 » → « 12/05/2028 » (dates des chantiers de Rennes en 2027 ; écran du 16/05/2028, jour illustratif de la l. 158) (donnees-fixes-des-images.md l. 157 et l. 158 (QM93) ; hebergement-chantiers-location.md l. 97).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Retenues à encaisser
+Exporter la liste
+Retenues à encaisser 4 870,00 €
+Échues 1 940,00 €
+Pas encore dues 2 450,00 €
+Sous opposition 480,00 €
+Toutes Échues Pas encore dues Opposition Caution
+Chantier
+Facture
+Retenue
+Échéance
+Payeur prévu
+État
+M. et Mme Guéguen Extension de la maison
+FAC-RRN-2027-000044
+1 240,00 €
+12/05/2028
+Client
+Échue
+Encaisser
+SARL Bati Ouest Entrepôt, dalle et bardage
+FAC-RRN-2027-000047
+700,00 €
+05/05/2028
+Étude notariale Prigent, Rennes
+Échue Consignée
+Encaisser
+Encaisser la retenue
+Chantier M. et Mme Guéguen
+Chantier M. et Mme Guéguen · Extension de la maison
+Facture FAC-RRN-2027-000044
+Retenue échue le 12/05/2028
+Montant à encaisser 1 240,00 €
+[CHAMP pay-client] Client M. et Mme Guéguen
+[CHAMP pay-consignataire] Consignataire Seulement si la retenue est consignée
+Date de l'encaissement
+[CHAMP 03/12/2027]
+Mode de paiement
+Virement
+Chèque
+Carte bancaire
+La TVA de la retenue devient exigible à son encaissement : 112,73 € sur 1 240,00 € à 10 % (HT 1 127,27 €).
+Annuler Enregistrer l'encaissement

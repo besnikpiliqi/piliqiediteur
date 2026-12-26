@@ -1,0 +1,89 @@
+Fiche client : fenêtre « Limiter l'utilisation »
+Annotation de maquette · ne se code pas
+Ajout · Fiche d'un client : la fenêtre « Limiter l'utilisation », avec la liste fermée des motifs.
+Ajout · fenêtre « Limiter l'utilisation » : un motif choisi dans la liste de « Données personnelles » (exactitude contestée, traitement illicite dont la personne refuse l'effacement, données gardées pour un droit en justice de la personne, opposition en cours d'examen) (donnees-personnelles.md l. 32 ; catalogue.md l. 34).
+D2 · la limitation est un geste de la fiche, par les comptes qui anonymisent ou traitent la demande ; elle dure jusqu'à sa levée notée.
+Données fixes · la phrase explicative de la fenêtre est écrite par Claude, à relire.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+CR
+Clients
+Afficher
+Camille Roux
+Particulier Montreuil Client depuis le 06/11/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+Données personnelles
+Archiver
+Facturé en 2027 0,00 € 0 facture émise
+À encaisser 0,00 € Tout est réglé
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat — Aucune facture pour l'instant
+Synthèse
+Fiche
+Documents 0
+À encaisser
+Rien à encaisser : toutes ses factures sont réglées.
+Activité récente
+Aucune opération : ses factures, devis, avoirs et paiements apparaîtront ici.
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+06 97 81 82 83
+Adresse
+21 avenue de la République
+93100 Montreuil
+Pays
+FR
+Paiement
+Délai de paiement
+Délai par défaut de l'établissement (30 jours)
+Mode de paiement préféré
+Carte bancaire
+Limiter l'utilisation
+Camille Roux · fiche du client
+Fiche
+Camille Roux · client particulier
+Motif de la limitation
+[CHAMP ] Exactitude contestée
+[CHAMP ] Traitement illicite : la personne refuse l'effacement
+[CHAMP ] Données gardées pour un droit en justice de la personne
+[CHAMP ] Opposition en cours d'examen
+Une fiche limitée ne se choisit plus sur un document nouveau, hors l'avoir d'un de ses documents. Ses documents déjà émis ne changent pas. Elle se lève quand la limitation est notée comme levée.
+Annuler Limiter l'utilisation

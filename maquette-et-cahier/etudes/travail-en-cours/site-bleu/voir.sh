@@ -1,0 +1,3 @@
+#!/bin/bash
+# Construit, contrôle et ne montre que les défauts. bash voir.sh PAGE ...
+cd "$(dirname "$0")"; bash passer.sh "$@" | grep -v "\[\],\[\]\] *$\|[0-9],\[\]\] *$\| Ko$"; echo contrôle fini

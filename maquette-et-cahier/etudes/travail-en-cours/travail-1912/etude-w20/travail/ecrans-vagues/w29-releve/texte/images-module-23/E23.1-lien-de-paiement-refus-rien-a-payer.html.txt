@@ -1,0 +1,169 @@
+Lien de paiement refusé : facture soldée
+Annotation de maquette · ne se code pas
+Ajout · Fenêtre « Lien de paiement » : le serveur refuse le geste (facture soldée) ; la fenêtre reste ouverte et « Créer le lien » est grisé.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · alerte « Cette facture n'a plus rien à payer. » : la facture est soldée : le restant dû n'est plus positif (integrations-et-paiement-en-ligne.md l. 30).
+Messages · erreur métier : alerte claire, en français, jamais une erreur technique (ecrans.md) ; la garde du serveur prime sur l'écran.
+Données fixes · FAC-MTR-2027-000394 (295,10 € TTC, payée 118,04 € par virement le 27/11/2027, restant dû 177,06 €) est celle de E7.6 ; le lien créé le 19/11/2027 avec l'envoi de la facture, les passages du 30/11 et du 02/12/2027 et le compte branché le 15/11/2027 sont inventés.
+Données fixes · facture soldée : statut « Payée », « Payé 295,10 € », « Restant dû 0,00 € » et plus de bouton « Encaisser » ni « Lien de paiement », comme sur les fiches payées de E6.3.
+Doute · aucune règle ne dit que « Encaisser » disparaît d'une facture soldée : choix de Claude, d'après les fiches payées de E6.3 ; à relire.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+FAC-MTR-2027-000394
+Facture FAC-MTR-2027-000394
+Télécharger le PDF
+Envoyer par e-mail
+Avoir
+Facture
+Numéro
+FAC-MTR-2027-000394
+Statut
+Payée
+Client
+SAS Nettoyage Pro Est
+Émise le
+19/11/2027 à 11:23
+Échéance
+03/01/2028
+Créée par
+H. Perrin
+Devis d'origine
+—
+Nature de l'opération
+Vente en France
+Lignes
+Référence
+Article
+Quantité
+PU HT
+PU TTC
+Remise
+Taux TVA
+Total HT
+TVA
+Total TTC
+Service
+Frais de port
+1
+5,75 €
+6,90 €
+—
+20 %
+5,75 €
+1,15 €
+6,90 €
+CAB-USBC1
+Câble USB-C 1 m
+10
+10,75 €
+12,90 €
+—
+20 %
+107,50 €
+21,50 €
+129,00 €
+COQ-IP15
+Coque silicone iPhone 15
+8
+16,58 €
+19,90 €
+—
+20 %
+132,67 €
+26,53 €
+159,20 €
+TVA par taux
+Taux
+Base HT
+TVA
+20 %
+245,92 €
+49,18 €
+Totaux et règlement
+Total HT
+245,92 €
+Total TVA
+49,18 €
+Total TTC
+295,10 €
+Payé
+295,10 €
+Crédité par avoir
+0,00 €
+Restant dû
+0,00 €
+Paiements reçus
+Nature
+Reçu le
+Mode
+Montant imputé
+Référence
+N° du reçu
+Actions
+Paiement
+27/11/2027
+Virement
+118,04 €
+VIR 20271127-685
+REC-MTR-00665
+Contre-passer
+Envois
+Date et heure
+Nature
+Destinataire
+État
+27/11/2027 à 14:05
+Reçu de paiement
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+19/11/2027 à 11:41
+Facture, premier envoi
+[adresse masquée]
+Remis au serveur du destinataire
+Voir le message envoyé
+Transmission électronique
+Circuit réglementaire
+Facture électronique, par la plateforme agréée
+Statut de transmission
+Pas encore transmise : la plateforme agréée se connecte à l'étape 2.
+Lien de paiement
+FAC-MTR-2027-000394 · SAS Nettoyage Pro Est
+Cette facture n'a plus rien à payer.
+Créer le lien
+Fermer

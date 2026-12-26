@@ -1,0 +1,43 @@
+Ventes et achats · pièce ouverte
+Annotation de maquette · ne se code pas
+Nouvel écran · Pièce ouverte dans le suivi, avec son bon de rachat et le fil des questions (même fenêtre que R14.1-piece-et-questions).
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Règle · la question reste « Question » après la réponse (cabinets.md, ligne 30).
+D1 · le bon de rachat est lu avec la pièce, jamais le numéro de pièce d'identité.
+D2 · droits relus au clic.
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · suivi des pièces de novembre 2027
+Journaux
+Mois par mois
+Suivi des pièces
+Rachat n° RB-NTE-2027-0415
+Bon de rachat n° BR-2027-0415
+05/11/2027 · SARL Troc Multimédia · Nantes · Talensac
+Console de salon d'occasion 98,00 €
+Vendeur : Anaïs Bonnet
+Relevé au livre de police n° 2027-0415 ; le numéro de la pièce d'identité n'est pas lu par votre espace.
+Question de Jean P. · 03/12/2027
+Le bon n° 0415 est resté sans papier signé. Pouvez-vous le retrouver ?
+Réponse de Troc Multimédia · 03/12/2027
+Bon retrouvé, il est ajouté à la pièce.
+Votre question [CHAMP ]
+Remettre à traiter
+Poser une question
+Marquer traitée

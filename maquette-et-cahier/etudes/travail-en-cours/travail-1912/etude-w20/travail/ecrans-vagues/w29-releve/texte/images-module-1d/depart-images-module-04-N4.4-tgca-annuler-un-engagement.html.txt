@@ -1,0 +1,126 @@
+TGCA et engagement stock · annuler un engagement
+Annotation de maquette · ne se code pas
+Nouveau · N4.4 · Un engagement noté par erreur s'annule avec son motif : la ligne reste, avec la puce « Annulé » et le motif ; rien ne s'efface.
+Source · catalogue.md et territoires-et-ventes-hors-de-france.md : la fiche d'un client professionnel d'un établissement de Saint-Martin garde son n° TGCA et ses engagements, en ajout seul.
+Q4.4 , choix par défaut a : un client se recrée dans chaque établissement ; aucune fenêtre « Copier vers un autre établissement » n'est dessinée.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Marigot · Rue de la République
+MT Marigot · Rue de la République MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+LC
+Clients
+Afficher
+Les Cayes Marine SARL
+Professionnel SIREN 003 046 893 Marigot Client depuis le 13/01/2027
+Nouvelle facture
+Nouveau devis
+Modifier
+⋯
+Facturé en 2027 5 002,50 € 3 factures émises
+À encaisser 177,06 € 1 facture ouverte
+Crédit d'avoir 0,00 € Aucun crédit en attente
+Dernier achat 19/11/2027 Il y a 14 jours
+Synthèse
+Fiche
+Documents 9
+À encaisser
+FAC-MTR-2027-000394
+Émise le 19/11/2027 · échéance 03/01/2028
+177,06 € Partiellement payée
+Activité récente
+Paiement virement
+27/11/2027
+118,04 € Reçu
+Paiement virement
+24/11/2027
+2 672,70 € Reçu
+Devis DEV-MTR-2027-000074
+23/11/2027
+488,80 € Envoyé
+Facture FAC-MTR-2027-000394
+19/11/2027
+295,10 € Partiellement payée
+Facture FAC-MTR-2027-000390
+19/10/2027
+2 672,70 € Payée
+Paiement virement
+18/10/2027
+2 034,70 € Reçu
+Devis DEV-MTR-2027-000078
+14/10/2027
+223,90 € Transformé en facture
+Facture FAC-MTR-2027-000387
+01/10/2027
+2 034,70 € Payée
+Coordonnées
+E-mail
+[adresse masquée]
+Téléphone
+01 46 55 62 61
+Adresse
+34 rue du Commerce
+93100 Marigot
+Pays
+FR
+Identifiants
+Établi en France
+Oui
+SIREN
+003 046 893
+SIRET
+—
+N° TVA intracommunautaire
+—
+Paiement
+Délai de paiement
+45 jours
+Mode de paiement préféré
+Virement
+TGCA et engagement stock
+Les Cayes Marine SARL · fiche du client
+N° d'identification TGCA
+[CHAMP TGCA 0201 2345]
+Il prouve que ce client est un assujetti de Saint-Martin.
+Engagements « comptabiliser en stock les biens achetés »
+i
+Une ligne « stock » sans TGCA ne se vend qu'à un client qui a les deux.
+Engagement du 14/09/2027 Noté par H. Perrin le 14/09/2027
+En vigueur
+Engagement du 02/03/2027 Noté par H. Perrin le 02/03/2027 Annulé : Noté par erreur : le client n'achète pas ces biens pour son stock.
+Annulé
+Motif de l'annulation
+[CHAMP Noté par erreur : le client n'achète pas ces biens pour son stock.]
+Garder l'engagement Annuler l'engagement
+Fermer Enregistrer le n° Noter un engagement

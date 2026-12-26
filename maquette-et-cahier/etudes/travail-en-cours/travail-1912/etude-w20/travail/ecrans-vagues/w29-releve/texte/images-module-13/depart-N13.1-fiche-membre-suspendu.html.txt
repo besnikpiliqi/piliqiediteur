@@ -1,0 +1,80 @@
+Fiche d'un membre suspendu · tel qu'il est
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Collaborateurs
+Créer un collaborateur N
+[CHAMP ] /
+Nom
+Identifiant
+Statut
+Clients confiés
+À surveiller
+Actions
+Inès B.
+61937205
+Actif
+6
+—
+Fiche
+L. Garnier
+28406157
+Actif
+0
+Mot de passe : l'identifiant Jamais connecté
+Fiche
+Marc L.
+87160342
+Actif
+5
+—
+Fiche
+Paul R.
+40718263
+Actif
+6
+—
+Fiche
+R. Blanc
+93051746
+Retiré
+0
+—
+Fiche
+Sarah V.
+25849031
+Actif
+1
+—
+Fiche
+Affichage de 1 à 6 sur 6 résultats
+par page
+10

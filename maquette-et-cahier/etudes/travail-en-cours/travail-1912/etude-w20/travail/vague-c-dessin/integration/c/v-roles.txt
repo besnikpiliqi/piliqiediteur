@@ -1,0 +1,8 @@
+partie roles · pages construites : 13 (index compris : 14)
+  éléments cliquables contrôlés : 415 ; décisions : 358 mécaniques, 14 par règle, 43 par élément, 0 à décider
+  marques : affichage 41, hors 4, lien-partie 369, manque 1
+  entrées de menu reliées à une autre partie : 369
+  atteignables depuis index.html : 14 / 14
+  atteignables depuis « Commencer » par les seuls liens des pages : 1 / 13
+
+RÉSULTAT : OK

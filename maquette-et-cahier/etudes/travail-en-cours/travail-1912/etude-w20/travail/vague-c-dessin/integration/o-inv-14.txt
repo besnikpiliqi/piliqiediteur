@@ -1,0 +1,4 @@
+partie 14 : 74 pages (0 retirées écartées), 6977 éléments dont 0 notes ignorées
+  décidés mécaniquement : 2666 (38 %) ; à décider : 4311 (62 %) en 168 gestes distincts
+  par règle : {"5": 769, "3": 1767, "2": 12, "7": 48, "6": 26, "4": 44}
+  8.5 s

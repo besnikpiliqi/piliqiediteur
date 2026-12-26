@@ -1,0 +1,222 @@
+Aller au contenu Cabinets d’expertise comptable Se connecter
+P PILIQI Ce que fait PILIQI Pour votre activité Facture électronique Caisse sécurisée Abonnements Inscrire ma société Essayer la démonstration
+Menu Ce que fait PILIQI Pour votre activité Facture électronique Caisse sécurisée Abonnements Cabinets d’expertise comptable Se connecter Inscrire ma société
+Annotation de maquette · ne se code pas
+Demande de l’éditeur du 17/12/2026 : un autre modèle que les formules, sans formule. Par défaut, le forfait : 1 établissement, 1 compte et 20 factures par mois compris, avec tout ce qui est « dans chaque formule » des autres pages, ici « dans votre forfait ». Chaque fonction s’ajoute à part, une par une, avec son prix par mois.
+Décision de l’éditeur du 17/12/2026, après la première image : les devis sont dans le forfait, leur groupe s’ajoute à « Dans votre forfait » ; « Devis en ligne » reste une fonction à part, sans lien avec rien ; « Votre comptable » coûte 15 € HT par mois. Huit fonctions restent. Puis l’éditeur garde les prix proposés pour les six autres : tous les prix sont décidés.
+Les lignes de « Dans votre forfait » sont celles de « Dans chaque formule », relues : elles restent telles quelles, avec le groupe « Devis » des formules en plus. Les lignes de chaque fonction sont celles de sa famille dans les formules ; quelques-unes sont ajustées, parce qu’une fonction prise seule n’a pas les autres : la validation des charges par le comptable, la TVA déductible des charges, la déclaration de TVA déposée par le cabinet, la TVA estimée de la « Trésorerie », le paiement par Internet.
+Demande de l’éditeur du 17/12/2026 : « Votre comptable » dit en plus ce que la société fait et échange avec son comptable (lui écrire, répondre à ses questions et à ses demandes, être prévenue) : les lignes suivent echanges-cabinet-client.md, les mêmes dans la Complète des quatre formules. « Tout de suite » : la cloche regarde toutes les 30 secondes (ecrans.md). On parle toujours de comptes, jamais de vendeurs ; les titres ne disent plus « une à une ».
+Décision de l’éditeur du 17/12/2026 : payer chaque mois ou à l’année ; à l’année, 15 % de moins sur tout le prix : la formule ou le forfait et ses fonctions, les établissements, les comptes et les factures choisies, 12 mois payés d’avance. Sur les deux modèles. abonnements.md l. 38 (« Aucune remise à l’année ») et l. 53 (une facture par mois, pour le mois écoulé) sont à changer.
+Décision de l’éditeur du 17/12/2026 : à l’année aussi, les factures au-delà du nombre choisi restent à 0,30 € HT, comptées et payées chaque mois, sans remise.
+Décision de l’éditeur du 17/12/2026 : à l’année, rien n’est remboursé. Baisser (une formule, une fonction, des établissements, des comptes, des factures) ou résilier en cours d’année prend donc effet à la fin de l’année payée ; tout reste ouvert jusque-là. Chaque mois, rien ne change. abonnements.md l. 87 (résiliation à tout moment, à la fin du jour choisi, les jours comptés s’arrêtant ce jour-là) est à changer pour l’année ; les conditions générales (N11) doivent le dire avant le paiement. L’abonnement étant pris par un professionnel pour son activité, rien ne l’interdit (abonnements.md l. 88).
+Décision de l’éditeur du 17/12/2026 : en cours d’année, monter (une formule, une fonction, des établissements, des comptes, des factures) prend effet le jour même et se paie pour les jours qui restent de l’année, avec ses 15 % de moins.
+Décision de l’éditeur du 18/12/2026 : la comptabilité n’est pas dans la base : ni dans la Simple, ni dans le forfait de la page « à la carte ». Elle est dans la Complète seule, avec le comptable et le paiement par lien ; à la carte, « Comptabilité » est une fonction à part, à 15 € HT par mois (proposés : l’Essentielle et 12 € ; l’éditeur choisit la Complète et 15 €). Ses lignes : la comptabilité générale (écritures, lettrage, rapprochement bancaire, grand livre, balance), les immobilisations, la clôture, les comptes annuels et la liasse fiscale, le FEC. Le régime de TVA reste dans la base, dans « Vendre » : chaque facture en dépend. Sans elle, l’exercice est « Tenue hors de PILIQI par mon expert-comptable » (comptabilite.md l. 17) : les écritures se font toujours (l. 37) et s’exportent au format du FEC, sans le nom légal d’un FEC ; la TVA en temps réel, la CA3, les charges et la « Trésorerie » de l’Étendue marchent donc sans elle. Avec elle : « Tenue dans PILIQI », ou « Tenue par mon cabinet » avec le comptable. Le micro-entrepreneur garde son livre des recettes dans la base (l. 89). comptabilite.md l. 12 (« PILIQI tient toute la comptabilité générale de chaque société ») et abonnements.md l. 26 sont à changer.
+Ici, neuf fonctions : « Comptabilité » se place avant « Votre comptable », à 15 € HT par mois (prix de l’éditeur du 18/12/2026) ; les autres prix restent ceux du 17/12/2026 : tous les prix sont décidés.
+Les pages abonnements-quatre-formules.html et exemples-formules.html ne changent pas : ce modèle est à comparer avec elles ; la page des quatre formules a le même paiement à l’année.
+Abonnements · à la carte
+Votre forfait à 13 € HT par mois pour votre société, avec 20 factures.
+Un forfait avec un établissement, un compte, 20 factures par mois et vos devis compris. Ajoutez les fonctions qu’il vous faut : chacune a son prix par mois, et votre total s’affiche, hors taxes.
+Votre prix
+Votre forfait, 13 € HT par mois ; plus les fonctions que vous ajoutez, chacune à son prix, votre forfait et vos fonctions ne coûtant jamais plus de 79 € HT par mois ; chaque autre établissement, 20 € HT par mois ; chaque autre compte, 5 € HT par mois ; chaque autre facture, 0,20 € HT, par 10. Ce que vous choisissez est un forfait, payé chaque mois, ou à l’année avec 15 % de moins sur tout. Tous les prix sont hors taxes : la TVA s’ajoute au moment du paiement.
+Vos fonctions
+Prenez seulement celles qu’il vous faut :
+TVA en temps réel
+Charges
+Chiffres clés
+Trésorerie
+Stock et fidélité
+Devis en ligne
+Comptabilité
+Votre comptable
+Paiement par lien
+Avec « TVA en temps réel » ou « Comptabilité », « Charges » s’ajoute d’elle-même. Ajoutée, une fonction est là tout de suite ; retirée, elle part au mois suivant.
+Vos comptes
+Un compte est compris dans votre forfait ; chaque autre, 5 € HT par mois. Un compte par membre de votre société : il compte une fois, même s’il travaille dans plusieurs de vos établissements. Les comptes de votre cabinet comptable ne comptent pas.
+Vos factures
+20 factures par mois sont comprises dans votre forfait, émises ou reçues, pour toute votre société; vos avoirs et vos factures d’acompte ne comptent pas. Il vous en faut plus ? Ajoutez-en par 10 : chaque autre facture coûte 0,20 € HT, soit 2 € HT les 10, au forfait. Au-delà de votre nombre, chaque facture coûte 0,30 € HT. Plus de factures : tout de suite ; moins : au mois suivant. Rien ne s’arrête, ni vos factures ni leur réception. 500 factures ou plus par mois : nous vous faisons un devis.
+Dans votre forfait
+Vendre
+Factures avec les mentions de la loi, calculées une seule fois, ligne par ligne
+Votre régime de TVA suivi, avec sa date d’effet
+Avoirs : une erreur se corrige par un avoir, laissé en crédit ou remboursé
+Factures répétées, bons de commande et bons de livraison
+Votre logo sur vos documents
+Vos factures envoyées par e-mail, gardées dix ans avec leur état de remise
+Relances de vos factures impayées, chacune à son délai
+Devis
+Créer vos devis et les émettre : remis en main propre, imprimés ou envoyés par vous
+Noter l’accord ou le refus de votre client
+Transformer un devis accepté en facture, en un geste
+Les acomptes de vos devis, déduits de la facture finale
+Le devis de dépannage et le devis signé chez le client, avec le droit de rétractation
+Chantiers : situations, retenue de garantie, réception
+Encaisser
+Caisse sécurisée : ticket Z chaque jour, clôtures du mois et de l’exercice, attestation de l’éditeur
+Autant de caisses que vous voulez
+Espèces, carte, chèque, virement, titre-restaurant, chèque-vacances, en un ou plusieurs modes
+Vos produits trouvés par leur nom ou leur code-barres scanné
+Un ticket payé transformé en facture en un geste
+Retours : avoir imputé, bon d’avoir ou remboursement noté
+Acheter et stocker
+Clients, produits et leurs variantes, fournisseurs
+Commandes à vos fournisseurs
+Factures d’achat avec la pièce du fournisseur : le stock naît de vos achats validés
+Facture reçue par la plateforme importée en brouillon d’achat
+Marchandise reçue avant sa facture
+Factures saisies deux fois et comptes bancaires de fournisseur à confirmer, signalés
+Prix de vente tiré du coût d’achat et de votre barème, arrondi ; étiquettes
+Alerte quand une remise passe sous le prix d’achat
+Inventaire, casse, état du stock à une date, en PDF et en Excel
+Facture électronique
+Réception de vos factures électroniques, à l’adresse de chaque établissement, jamais bloquée
+Émission de vos factures par la plateforme agréée
+E-reporting de vos ventes et de vos encaissements, chaque jour
+Factures reçues rangées dans leur établissement, ou « À attribuer »
+Équipe et établissements
+Un compte par personne, ses droits cochés un par un, établissement par établissement
+Comptes sans e-mail : identifiant de 8 chiffres, poste reconnu
+Chaque établissement chez lui : sa caisse, son stock, sa numérotation
+L’« À faire » de la société
+Double authentification et alertes de sécurité
+Votre activité
+Revente : détaxe, ventes hors de France et dans l’Union, numéro de TVA vérifié
+Objets d’occasion : livre de police, TVA sur la marge
+Restauration : sur place ou à emporter, tables ouvertes, menus
+Hébergement : taxe de séjour, son état et son reversement
+Location : contrats à durée, dépôts de garantie
+Soins, enseignement : exonérations avec leur motif, débours
+Micro-entrepreneur et franchise en base : livre des recettes, plafonds suivis
+Agriculture : liste des encaissements pour votre remboursement forfaitaire
+Corse et outre-mer : leur TVA, l’heure locale, la TGCA, la taxe de séjour
+Garder
+Vos documents par période, en PDF ou en CSV
+Pièces en PDF ou en photo, jusqu’à dix fichiers chacune
+Journal d’audit de la société
+Courrier recommandé de la vérification de la société
+Export complet au départ
+Votre forfait et vos fonctions
+Ajoutez les fonctions qu’il vous faut
+Votre forfait a déjà tout ce qui est « dans votre forfait ». Chaque fonction cochée ajoute sa ligne et son prix par mois à votre total.
+Votre forfait
+13 € HT par mois pour votre société
+1 établissement compris
+1 compte compris
+20 factures par mois comprises
+Tout ce qui est « dans votre forfait »
+Votre paiement
+Chaque mois
+À l’année : 15 % de moins sur tout
+Vos fonctions en plus
+Cochez une fonction pour l’ajouter à votre forfait ; décochez-la pour la retirer. Votre forfait et vos fonctions : jamais plus de 79 € HT par mois.
+TVA en temps réel 8 € HT par mois
+La TVA de chaque mois en temps réel, estimée jusqu’à votre déclaration
+Votre crédit de TVA suivi et reporté
+Votre déclaration de TVA (CA3) : ses lignes préparées, déposée par vous, ou par votre cabinet avec « Votre comptable » et « Charges »
+« Charges » s’ajoute avec elle, à son prix : la TVA déductible de vos charges, comptée chaque mois
+Charges 8 € HT par mois
+La page « Charges » : chaque charge avec sa pièce, sa TVA déductible proposée selon la loi
+Le tableau de vos charges, type de charge par mois, et leur liste du mois
+Vos charges en PDF et en Excel : le tableau, la liste, la TVA de chaque mois
+Vous validez vous-même vos charges ; avec « Votre comptable », il les valide à votre place
+Notes de frais : chaque compte autorisé dépose les siennes
+Indemnités kilométriques : les trajets avec un véhicule personnel, calculés au barème
+Une facture reçue de frais importée en charge
+Chiffres clés 5 € HT par mois
+Vos chiffres clés et vos graphiques, comparés à l’année précédente
+Votre marge brute et vos meilleurs produits, par établissement ou pour tous
+Trésorerie 5 € HT par mois
+« Trésorerie » : banque, espèces, factures à encaisser ; avec « TVA en temps réel », la TVA estimée
+Les semaines à venir de votre trésorerie
+Stock et fidélité 5 € HT par mois
+Quantités à commander proposées depuis le stock bas
+Remise de fidélité pour vos clients
+Devis en ligne 8 € HT par mois
+Vos devis envoyés par e-mail, avec leur lien
+Votre client accepte et signe son devis en ligne : son nom tapé et « Bon pour accord »
+Vos contrats de location acceptés par le même lien
+Comptabilité 15 € HT par mois
+Comptabilité générale : écritures faites d’elles-mêmes, lettrage, rapprochement bancaire, grand livre, balance
+Immobilisations, clôture, comptes annuels et liasse fiscale, préparés pour votre dépôt
+Fichier des écritures comptables (FEC)
+« Charges » s’ajoute avec elle, à son prix : vos charges dans vos comptes, votre liasse et votre FEC
+Votre comptable 15 € HT par mois
+Votre cabinet d’expertise comptable lié, ou votre expert-comptable déclaré
+Ce qu’il voit, choisi par vous : vos établissements, vos partages
+Vous écrivez à votre comptable quand vous voulez, dans PILIQI : un fil de messages par sujet
+Ses questions sur une pièce s’affichent sur la pièce : vous y répondez par un texte ou une pièce jointe
+Ses demandes de documents, avec leur date : vous déposez le document, ou répondez « Je n’ai pas ce document »
+Chaque question, demande ou message de votre comptable prévient tout de suite vos comptes qui peuvent y répondre : par la cloche de PILIQI et par e-mail
+Ce qui attend votre réponse est dans votre « À faire », « En retard » après sa date
+Tous vos échanges gardés dix ans ; à la fin du lien, vous en recevez la copie en PDF
+Avec « Charges » : votre comptable valide vos charges à votre place
+« Mon cabinet » : livrables, échéances, lettre de mission ; avec « Comptabilité », vos écritures et leur révision
+Paiement par lien 20 € HT par mois
+Vos factures payées par Internet : par carte, avec un lien (Apple Pay et Google Pay compris), avec Stripe
+Vos établissements, vos comptes, vos factures
+Des établissements en plus
+Vos établissements, en tout
+−
++
+Un établissement est compris dans votre forfait ; chaque autre : 20 € HT par mois.
+Des comptes en plus
+Vos comptes, en tout : chaque membre de votre société compte une fois, dans tous vos établissements
+−
++
+Un compte est compris dans votre forfait ; chaque autre : 5 € HT par mois.
+Des factures en plus
+Vos factures par mois, en tout, par 10 : émises ou reçues, pour toute votre société
+−
++
+20 factures sont comprises dans votre forfait ; les autres se prennent par 10, à 0,20 € HT chacune, soit 2 € HT les 10. Au-delà de votre nombre : 0,30 € HT la facture. 500 factures ou plus par mois : sur devis.
+Votre forfait et vos fonctions
+Votre forfait 13,00 € HT
+Votre forfait 13,00 € HT
+Votre prix par mois 13,00 € HT
+Au-delà de 20 factures par mois : 0,30 € HT la facture.
+Ce que vous choisissez est un forfait : votre forfait, vos fonctions, vos établissements, vos comptes et votre nombre de factures se paient chaque mois, ou à l’année avec 15 % de moins sur tout, même si vous faites moins de factures. Vos factures se comptent à la fin du mois : chacune au-delà de votre nombre coûte 0,30 € HT, et rien ne s’arrête, ni vos factures ni leur réception. Une fonction ajoutée, ou plus de factures : tout de suite ; une fonction retirée, ou moins de factures : au mois suivant. À l’année, vos 12 mois sont payés d’avance et ne sont pas remboursés : ce que vous ajoutez est là tout de suite et se paie pour les jours qui restent de l’année, avec 15 % de moins ; ce que vous retirez, ou votre arrêt, prend effet à la fin de l’année payée ; tout reste ouvert jusque-là. Tous les prix sont hors taxes : la TVA s’ajoute au moment du paiement. Ces choix ne changent que l’affichage : rien n’est envoyé.
+Note de travail · ne va pas sur le site
+Prix décidés par l’éditeur le 17/12/2026 : Paiement par lien 20 € et Votre comptable 15 € HT par mois, ses prix ; les autres, proposés et gardés : TVA en temps réel 8 €, Charges 8 €, Chiffres clés 5 €, Trésorerie 5 €, Stock et fidélité 5 €, Devis en ligne 8 € HT par mois. Prix de l’éditeur du 18/12/2026 : Comptabilité, 15 € HT par mois. Les devis sont dans le forfait. Toutes les fonctions prises : 102 € HT par mois sans plafond. Décision de l’éditeur du 19/12/2026 : votre forfait et vos fonctions ne coûtent jamais plus de 79 € HT par mois, le prix de la Complète ; les établissements, les comptes et les factures s’ajoutent ; à l’année, les 15 % se prennent sur ce prix.
+Avec les quatre formules, les devis dans chacune (décision du 17/12/2026) : le contenu de l’Essentielle, ses 2 comptes compris, revient ici à 26 € HT (25 € HT en formule) ; le contenu de l’Étendue, ses 3 comptes compris, revient ici à 62 € HT (45 € HT en formule) ; le contenu de la Complète, ses 3 comptes compris, revient ici à 89 € HT (79 € HT en formule). Prendre les fonctions à part coûte plus que la formule quand on en prend beaucoup, moins quand on en prend peu ; le plafond arrête l’écart à la Complète aux comptes en plus.
+Ce qui vous reste : le forfait seul, avec ses 20 factures et un établissement, 5,50 € (42 %), payé à l’année 3,55 € (32 %), après 0,15 € par facture et 4,50 € d’e-reporting au pire ; une fonction ne passe pas par la plateforme : son prix vous reste, hors hébergement. Les établissements, les comptes et les factures laissent ce qu’ils laissent dans les formules, à l’année aussi : 10 factures en plus, 1,70 € HT, vous laissent 0,20 €.
+Décision de l’éditeur du 19/12/2026 : « Charges » s’ajoute d’elle-même, à son prix, avec « TVA en temps réel » ou « Comptabilité » ; sans elle, la TVA des charges manquerait à la déclaration (ligne 20) et les charges aux comptes annuels, à la liasse et au FEC. Elle ne se décoche pas tant que l’une d’elles est prise ; quand plus aucune ne l’est, elle part, sauf si elle avait été cochée avant. Aucune autre fonction n’en ajoute une : « Devis en ligne » se prend seule, les devis étant dans le forfait. Les lignes ajustées le disent : le comptable ne valide les charges qu’avec « Charges » ; le cabinet ne dépose la déclaration de TVA qu’avec « Votre comptable » et « Charges » ; « Mon cabinet » n’a les écritures et leur révision qu’avec « Comptabilité » ; la « Trésorerie » ne montre la TVA estimée qu’avec « TVA en temps réel ».
+Une fonction ajoutée prend effet tout de suite ; retirée, au mois suivant, comme le nombre de factures : proposé, à confirmer.
+Décisions de l’éditeur du 19/12/2026 : les avoirs et les factures d’acompte ne comptent pas dans les factures, corriger une erreur restant gratuit (abonnements.md l. 27 le dit déjà) ; les relances restent dans la base, Simple comprise ; sans « Votre comptable », pas de lien avec le cabinet : la société lui donne ses documents et ses écritures exportés, et la déclaration de TVA se dépose par elle-même ; abonnements.md l. 42 (la formule ne change jamais ce que lisent ou font le cabinet lié et l’expert-comptable déclaré) est à changer. Les acomptes et les chantiers sont ici dans le forfait, avec les devis.
+Tous les prix
+Chaque prix, ligne par ligne
+Votre forfait, chaque fonction et chaque option, par mois et hors taxes.
+Ce que vous prenez Prix
+Votre forfait : 1 établissement, 1 compte, 20 factures par mois 13 € HT par mois
+Vos devis, transformés en facture Compris
+Fonction : TVA en temps réel 8 € HT par mois
+Fonction : Charges 8 € HT par mois
+Fonction : Chiffres clés 5 € HT par mois
+Fonction : Trésorerie 5 € HT par mois
+Fonction : Stock et fidélité 5 € HT par mois
+Fonction : Devis en ligne 8 € HT par mois
+Fonction : Comptabilité 15 € HT par mois
+Fonction : Votre comptable 15 € HT par mois
+Fonction : Paiement par lien 20 € HT par mois
+Votre forfait et vos fonctions, au plus 79 € HT par mois
+Chaque établissement en plus 20 € HT par mois
+Chaque compte en plus 5 € HT par mois
+Chaque facture en plus, par 10, au forfait 0,20 € HT
+Chaque facture au-delà de votre nombre 0,30 € HT
+Payé à l’année, sur tout votre prix 15 % de moins
+500 factures ou plus par mois Sur devis
+E-reporting de votre caisse, chaque jour Compris
+P PILIQI Vos données et leurs sauvegardes sont hébergées en France, chez Scaleway.
+Ce site ne charge rien d'un autre site et ne mesure pas votre visite ; il n'a pas de bandeau de cookies, car il ne pose que des témoins exemptés de consentement, listés dans « Cookies et traceurs » .
+Fondé sur les lois en vigueur, suivies à leur date.
+Pages du site
+Sécurité et données
+Avec votre comptable
+Commencer
+Aide et contact
+Démonstration
+État du service
+Pages légales
+Mentions légales
+Politique de confidentialité
+Conditions générales
+Cookies et traceurs
+Texte à jour au 03/12/2027.

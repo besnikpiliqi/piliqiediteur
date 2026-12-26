@@ -1,0 +1,315 @@
+Journal d'audit : l'abonnement
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Avec votre cabinet proposé
+Vue d'ensemble
+À faire
+Messages
+Documents
+Banque
+Comptabilité
+Déclarations
+Registres et occasions
+Trésorerie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Ces écrans n'existent pas encore dans PILIQI : ils sont proposés par le cahier des charges de l'espace cabinet. Les nombres n'y sont que dans la proposition : PILIQI n'en met aucun dans ses menus.
+Journal d'audit
+32 entrées. Une entrée ne change jamais ; vous ne voyez que ce que votre portée montre.
+Catégorie
+Tous
+Accès
+Opérations
+Vérification
+Établissement
+Tous
+La société (hors établissement)
+Paris 11e · Oberkampf
+Montreuil · Croix-de-Chavaux
+Vincennes · Château
+Origine
+Tous
+Une personne
+L'éditeur
+Le système
+L'autre société
+Un client, par son lien
+[CHAMP ] /
+Date (heure de Paris)
+Catégorie
+Action
+Établissement
+Auteur
+Actions
+03/12/2027 10:52
+Opérations
+Fichier retiré d'un brouillon : facture-F93283-page-3.jpg, pièce de l'achat F-2027-0412
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+03/12/2027 10:41
+Opérations
+Fichier refusé : plan-atelier.gif, 96 Ko, type non accepté
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+03/12/2027 10:38
+Opérations
+Fichier ajouté : facture-F93283.pdf, pièce de l'achat F-2027-0412
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+03/12/2027 10:31
+Opérations
+IBAN affiché : Distrimobile France, compte •••• 8945
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 10:05
+Opérations
+Compte bancaire enregistré : Distrimobile France, compte •••• 7868, à confirmer
+La société (hors établissement)
+T. Girard
+Afficher
+03/12/2027 09:40
+Opérations
+Contact modifié : Distrimobile France (la valeur ne s'inscrit pas)
+La société (hors établissement)
+T. Girard
+Afficher
+03/12/2027 09:15
+Opérations
+Abonnement résilié (fin le 31/12/2027)
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 09:12
+Opérations
+Copie lisible ajoutée : facture-F93283-lisible.pdf, pièce de l'achat F-2027-0412
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+02/12/2027 15:10
+Opérations
+Compte bancaire confirmé : Accessoires Pro Distribution, compte •••• 7727
+La société (hors établissement)
+S. Haddad
+Afficher
+02/12/2027 11:02
+Opérations
+Compte bancaire refusé : Distrimobile France, compte •••• 7868, motif écrit
+La société (hors établissement)
+S. Haddad
+Afficher
+02/12/2027 10:42
+Opérations
+Moyen de paiement de l'abonnement changé : prélèvement SEPA, compte ••••1234
+La société (hors établissement)
+S. Haddad
+Afficher
+02/12/2027 08:50
+Opérations
+Document de fournisseur ajouté : RIB-distrimobile-2027.pdf (RIB), Distrimobile France
+La société (hors établissement)
+T. Girard
+Afficher
+03/12/2027 09:12
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 08:58
+Accès
+Connexion depuis « Qui regarde »
+La société (hors établissement)
+S. Haddad
+Afficher
+03/12/2027 10:05
+Facture électronique
+Facture rejetée redéposée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+03/12/2027 09:31
+Facture électronique
+Période d'e-reporting rectifiée
+La société (hors établissement)
+L. Fontaine
+Afficher
+02/12/2027 16:20
+Facture électronique
+Facture reçue contestée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+01/12/2027 11:42
+Facture électronique
+Facture reçue refusée
+Montreuil · Croix-de-Chavaux
+L. Fontaine
+Afficher
+01/12/2027 09:05
+Opérations
+Abonnement réactivé
+La société (hors établissement)
+S. Haddad
+Afficher
+30/11/2027 14:08
+Facture électronique
+Facture reçue attribuée à un établissement
+Vincennes · Château
+S. Haddad
+Afficher
+30/11/2027 00:00
+Opérations
+Compte de paiement en ligne coupé · coupé d'office à la fermeture de l'établissement
+Lyon
+Le système
+Afficher
+25/11/2027 16:20
+Opérations
+Résiliation à venir annulée
+La société (hors établissement)
+S. Haddad
+Afficher
+25/11/2027 15:30
+Opérations
+Lien de paiement retiré · facture FAC-MTR-2027-000388
+Montreuil · Croix-de-Chavaux
+R. Diallo
+Afficher
+20/11/2027 10:15
+Opérations
+Secret des notifications changé · compte de Montreuil · Croix-de-Chavaux
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+19/11/2027 11:41
+Opérations
+Lien de paiement créé · facture FAC-MTR-2027-000394
+Montreuil · Croix-de-Chavaux
+H. Perrin
+Afficher
+15/11/2027 09:50
+Opérations
+Moyen de paiement de l'abonnement ajouté : carte •••• 4242
+La société (hors établissement)
+S. Haddad
+Afficher
+15/11/2027 09:02
+Opérations
+Compte de paiement en ligne branché · Prestataire de paiement (fictif)
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+10/11/2027 11:30
+Opérations
+Moyen de paiement de l'abonnement retiré : prélèvement SEPA, compte ••••8802
+La société (hors établissement)
+S. Haddad
+Afficher
+02/11/2027 10:31
+Opérations
+Suspension levée (paiement reçu)
+La société (hors établissement)
+Le système
+Afficher
+02/11/2027 10:30
+Opérations
+Facture de PILIQI réglée : K7Q2XD9M4PTH8WRC-000009, 235,20 €
+La société (hors établissement)
+S. Haddad
+Afficher
+02/11/2027 08:00
+Opérations
+Société suspendue pour impayé
+La société (hors établissement)
+Le système
+Afficher
+30/09/2027 10:14
+Facture électronique
+Adresse de réception inscrite
+Montreuil · Croix-de-Chavaux
+Le système
+Afficher
+30/09/2027 10:12
+Facture électronique
+Plateforme agréée connectée
+La société (hors établissement)
+S. Haddad
+Afficher
+29/09/2027 17:45
+Facture électronique
+Accord formel enregistré
+La société (hors établissement)
+S. Haddad
+Afficher
+14/06/2027 09:20
+Facture électronique
+Taille de l'entreprise déclarée
+La société (hors établissement)
+S. Haddad
+Afficher
+13/01/2027 12:00
+Accès
+Compte créé
+La société (hors établissement)
+S. Haddad
+Afficher
+15/01/2027 12:00
+Accès
+Compte créé
+Vincennes · Château
+S. Haddad
+Afficher
+14/01/2027 12:00
+Accès
+Compte créé
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Paris 11e · Oberkampf
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Montreuil · Croix-de-Chavaux
+S. Haddad
+Afficher
+09/01/2027 11:00
+Opérations
+Établissement créé
+Vincennes · Château
+S. Haddad
+Afficher
+09/01/2027 10:30
+Accès
+Première connexion
+La société (hors établissement)
+S. Haddad
+Afficher
+Affichage de 1 à 9 sur 9 résultats
+par page
+25

@@ -1,0 +1,10 @@
+[
+ {
+  "fichier": ".claude/rules/equipe-du-cabinet.md",
+  "ligne": 76,
+  "avant": "    - La vigilance anti-blanchiment d'un dossier (identification du client et de son bénéficiaire effectif, copies et extraits, niveau de risque, revues, décisions, accords du responsable du dispositif) se garde cinq ans après la fin de la relation avec le client ou le refus de la mission, puis s'efface ; la fin de la relation est la date que le propriétaire ou le signataire note dans le dossier, et que l'« À faire » du propriétaire lui demande à la fin d'un lien (CMF, L. 561-12 ; règlement (UE) 2024/1624, art. 77, à partir du 10/07/2027 ; RGPD, art. 5, § 1, e) (décision de Claude, option recommandée).",
+  "apres": "    - La vigilance anti-blanchiment d'un dossier (identification du client et de son bénéficiaire effectif, copies et extraits, niveau de risque, revues, décisions, accords du responsable du dispositif) dure cinq ans après la fin de la relation avec le client ou le refus de la mission, puis s'efface ; la fin de la relation est la date que le propriétaire ou le signataire note dans le dossier, et que l'« À faire » du propriétaire lui demande à la fin d'un lien (CMF, L. 561-12 ; règlement (UE) 2024/1624, art. 77, à partir du 10/07/2027 ; RGPD, art. 5, § 1, e) (décision de Claude, option recommandée).",
+  "raison": "essai",
+  "questions": []
+ }
+]

@@ -1,0 +1,121 @@
+Nouvelle facture d'achat · saisie en grille
+Annotation de maquette · ne se code pas
+Nouvel écran · saisie en grille dans “Nouvelle facture d'achat” de Paris 11e, pas encore enregistrée ; état “refus”
+Ajout · nouvel écran : saisie en grille dans « Nouvelle facture d'achat » de Paris 11e, pas encore enregistrée ; état « refus » ; à 390 px : une ligne par case remplie (catalogue.md l. 52 ; achats-et-stock.md l. 117 (rien) ; CLAUDE.md, « Rappels »)
+Changé · en-tête du panneau de Paris 11e · Oberkampf : avatar « KB », « K. Benali », « Responsable de l'établissement », sélecteur « PA » « Paris 11e · Oberkampf », « MOBILE EXPRESS · PAR » (m01.js l. 127 ; donnees-fixes-des-images.md l. 156) ; menu du responsable d'un établissement de SAS Mobile Express, celui de images-module-1d/images-module-06-E6.2-factures-nature-et-recherche.html (donnees-fixes-des-images.md l. 156)
+Retiré · « CHG-USBC20 · Chargeur USB-C 20 W », « CAB-USBC1 · Câble USB-C 1 m », leurs quantités, PU HT et totaux, « Total de la facture d'achat (à payer au fournisseur) : 1 035,24 € (862,70 € HT, 172,54 € de TVA) » et la ligne 20 % du tableau « TVA par taux » : la facture d'achat de Paris 11e n'a encore aucune ligne ; la grille s'ouvre par-dessus le formulaire (nouveau-piliqi.md l. 41 (erreur visible sur un seul écran))
+Ajout · textes de cet état : « La quantité est un nombre entier. » (catalogue.md l. 52 ; achats-et-stock.md l. 117 (rien) ; CLAUDE.md, « Rappels »)
+P PILIQI Établissement
+Rechercher Ctrl K
+KB K. Benali Responsable de l'établissement Paris 11e · Oberkampf
+PA Paris 11e · Oberkampf MOBILE EXPRESS · PAR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+Reprendre une commande
+N° de facture du fournisseur * [CHAMP ]
+N° du bon de commande [CHAMP ]
+Date de la facture du fournisseur * [CHAMP 03/12/2027]
+Échéance [CHAMP ] La date d'échéance écrite sur la facture du fournisseur, s'il en a une.
+Escompte obtenu [CHAMP ] € HT, s'il figure sur la facture.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+Aucune ligne pour le moment.
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Saisir en grille
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP ]
+Total du lot hors TVA [CHAMP ] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Ajouter le lot
+Total de la facture d'achat (à payer au fournisseur) : 0,00 € (0,00 € HT, 0,00 € de TVA)
+Créer
+Annuler
+Saisir en grille
+Quantités par taille et par couleur · Accessoires Pro Distribution
+Modèle
+Coque cuir iPhone 15
+PU HT de la facture
+[CHAMP 11,20]
+Sans taille
+Noir [CHAMP 2,5]
+Marron [CHAMP 2]
+Bleu [CHAMP 6]
+La quantité est un nombre entier.
+Annuler Ajouter à la facture

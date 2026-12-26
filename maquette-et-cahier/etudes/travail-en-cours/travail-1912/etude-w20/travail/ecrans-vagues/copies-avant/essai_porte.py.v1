@@ -1,0 +1,135 @@
+"""Essai de verif/porte-lot-w29.py sur un dessin simulé, sans toucher la maquette.
+
+Trois entrées se « dessinent » par script dans un dossier superposé (essai/<cas>/ec) avec leur copie « avant »
+(essai/<cas>/avant) : W29i-C4 (menu seul), W29f-C9 (texte de T3), W29d-C18 (index du module 1b). Le cas « juste » doit donner
+0 problème en C, D et E ; chaque cas falsifié doit être refusé par le motif attendu.
+Les adresses e-mail fictives des pages copiées sont masquées (« adresse-masquee ») dans les copies de l'essai ; les fichiers
+de chaque cas sont réécrits à chaque passage, jamais effacés.
+Lancer : python3 -I -B essai_porte.py
+"""
+import json
+import os
+import re
+import subprocess
+import sys
+import time
+
+R = '/tmp/claude-0/s/776445562285/scratchpad/'
+EC = R + 'maquette/maquette-et-cahier/en-cours/'
+W = R + 'etude-w20/'
+ICI = os.path.dirname(os.path.abspath(__file__)) + '/'
+PORTE = W + 'verif/porte-lot-w29.py'
+VERROU = W + 'verif/porte.lock'
+ADRESSE = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9-]+(?:\.[A-Za-z0-9-]+)+')
+
+
+def entree(lot, ident):
+    d = json.load(open(W + 'lots/%s.json' % lot, encoding='utf-8'))
+    return d, next(e for e in d['pages_a_corriger'] if e['id'] == ident)
+
+
+def ligne_changee(texte):
+    return '<li><b class="marque marque--change">Changé</b> · %s</li>' % texte[len('Changé · '):]
+
+
+def ajoute_ligne(s, texte):
+    return re.sub(r'(<ul class="annotation__liste">)', r'\1' + ligne_changee(texte).replace('\\', '\\\\'), s, count=1)
+
+
+def dessine_menu(s, apres_clients=False):
+    m = re.search(r'<button class="ni"[^>]*>(?:(?!</button>).)*<span class="nl">Clients</span></button>', s, re.S)
+    caisse = m.group(0).replace('"t":"clients"', '"t":"caisse"').replace('<span class="nl">Clients</span>', '<span class="nl">Caisse</span>')
+    if apres_clients:
+        return s[:m.end()] + caisse + s[m.end():]
+    return s[:m.start()] + caisse + s[m.start():]
+
+
+def dessine_t3(s):
+    return re.sub(r'<li\b[^>]*>(?:(?!</li>|<li\b).)*Cochez « Je vends moi-même ici »(?:(?!</li>).)*</li>', '', s, count=1, flags=re.S)
+
+
+def dessine_index_1b(s):
+    return re.sub(r'\s*<a\b[^>]*href="[^"]*A-creation-etape-3\.html"[^>]*>(?:(?!</a>).)*</a>,?', '', s, count=1, flags=re.S)
+
+
+def prepare(cas, falsif):
+    base = ICI + cas + '/'
+    for lot, ident in (('W29i', 'W29i-C4'), ('W29f', 'W29f-C9'), ('W29d', 'W29d-C18')):
+        d, e = entree(lot, ident)
+        c = e['chemin']
+        s = ADRESSE.sub('adresse-masquee', open(EC + c, encoding='utf-8').read())
+        avant = base + 'avant/' + d['copies_avant'] + c.replace('/', '__')
+        os.makedirs(os.path.dirname(avant), exist_ok=True)
+        open(avant, 'w', encoding='utf-8').write(s)
+        if ident == 'W29i-C4':
+            s = dessine_menu(s, apres_clients=(falsif == 'caisse-mal-placee'))
+            if falsif != 'sans-ligne-change':
+                s = ajoute_ligne(s, e['ligne_changee_proposee'][0])
+        elif ident == 'W29f-C9':
+            s = dessine_t3(s)
+            s = ajoute_ligne(s, e['ligne_changee_proposee'][0])
+            if falsif == 'case-dans-attribut':
+                s = s.replace('<section', '<section aria-label="Je vends moi-même ici"', 1)
+            if falsif == 'lien-retire':
+                s = s.replace('</section>', '<a href="../images-module-2/L2-lien-vente.html">Votre étape</a></section>', 1)
+        else:
+            if falsif != 'index-non-corrige':
+                s = dessine_index_1b(s)
+            else:
+                s = s.replace('</body>', '<!-- -->\n</body>', 1)
+        page = base + 'ec/' + c
+        os.makedirs(os.path.dirname(page), exist_ok=True)
+        open(page, 'w', encoding='utf-8').write(s)
+        if not c.endswith('/index.html'):
+            futur = time.time() + 10
+            for v_ in ('clair-1280', 'clair-390', 'sombre-1280', 'sombre-390'):
+                im = os.path.join(os.path.dirname(page), '%s-%s.webp' % (e['page'], v_))
+                open(im, 'wb').close()
+                os.utime(im, (futur, futur))
+    for lot in ('W29i', 'W29f', 'W29d'):
+        os.makedirs(base + 'rapports/ECH-%s' % lot, exist_ok=True)
+        open(base + 'rapports/ECH-%s/rapport-cumule.json' % lot, 'w', encoding='utf-8').write('{}')
+    return base
+
+
+def lance(base):
+    sortie = base + 'o-porte.txt'
+    r = subprocess.run(['flock', VERROU, sys.executable, '-I', PORTE, '--superpose', base + 'ec', '--avant', base + 'avant',
+                        '--rapports', base + 'rapports', '--sortie', sortie, '--empreintes', base + 'empreintes.json'],
+                       capture_output=True, text=True, timeout=600)
+    return r.returncode, open(sortie, encoding='utf-8').read()
+
+
+def section(texte, k):
+    m = re.search(r'^== %s\. [^\n]*?: (\d+) problème' % k, texte, re.M)
+    return int(m.group(1)) if m else -1
+
+
+CAS = [
+    ('juste', None, []),
+    ('caisse-mal-placee', 'caisse-mal-placee', ['W29i-C4 : menu différent du menu cible', 'W29i-C4 : « Caisse » n’est pas en tête de « Ventes »']),
+    ('case-dans-attribut', 'case-dans-attribut', ['W29f-C9 : « moi-même ici » reste dans le HTML']),
+    ('lien-retire', 'lien-retire', ['W29f-C9 : lien vers la page retirée L2-lien-vente']),
+    ('index-non-corrige', 'index-non-corrige', ['W29d-C18 : « A-creation-etape-1 A-creation-etape-3 A-creation-etape-4 » est encore sur la page',
+                                                'W29d-C18 : lien vers la page retirée']),
+    ('sans-ligne-change', 'sans-ligne-change', ['W29i-C4 : la bande n’a pas de nouvelle ligne « Changé »']),
+]
+bilan = []
+ok = True
+for cas, falsif, attendus in CAS:
+    base = prepare(cas, falsif)
+    code, texte = lance(base)
+    b, c, d_, e_ = section(texte, 'B'), section(texte, 'C'), section(texte, 'D'), section(texte, 'E')
+    restants = [x for x in ('W29i-C4 ', 'W29f-C9 ', 'W29d-C18 ') if re.search(r'^   %s.*copie avant absente' % re.escape(x), texte, re.M)]
+    if cas == 'juste':
+        bon = b == 0 and c == 0 and d_ == 0 and e_ == 0 and not restants
+    else:
+        bon = b == 0 and all(a in texte for a in attendus)
+    ok = ok and bon
+    bilan.append('%-20s %s  B=%d C=%d D=%d E=%d code=%d%s' % (cas, 'OK ' if bon else 'ÉCHEC', b, c, d_, e_, code,
+                                                             '' if bon else ' ; attendu : ' + ' | '.join(a for a in attendus if a not in texte) + ' ; restants : ' + ','.join(restants)))
+    if not bon:
+        bilan += ['    ' + l_ for l_ in texte.split('\n') if l_.startswith('   W29') and 'copie avant absente' not in l_][:12]
+open(ICI + 'bilan-essai.txt', 'w', encoding='utf-8').write('\n'.join(bilan) + '\n')
+print('\n'.join(bilan))
+sys.exit(0 if ok else 1)

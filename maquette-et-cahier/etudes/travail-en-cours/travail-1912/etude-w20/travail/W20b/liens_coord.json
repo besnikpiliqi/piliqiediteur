@@ -1,0 +1,72 @@
+[
+ {
+  "page": "N26.8-ecran-coordonnees-menu-mj-m-joseph-responsable-e",
+  "libelle": "Adresse e-mail",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-ecran-coordonnees-menu-mj-m-joseph-responsable-e",
+  "libelle": "Téléphone",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-ecran-coordonnees-menu-mj-m-joseph-responsable-e",
+  "libelle": "Ajouter une référence",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.8-ecran-coordonnees-menu-mj-m-joseph-responsable-e",
+  "libelle": "Enregistrer",
+  "cible": "26:N26.4-bouton-enregistrement"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-fontaine-a",
+  "libelle": "Adresse e-mail",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-fontaine-a",
+  "libelle": "Téléphone",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-fontaine-a",
+  "libelle": "Ajouter une référence",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-fontaine-a",
+  "libelle": "Retirer CLI-2473",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-fontaine-a",
+  "libelle": "Enregistrer",
+  "cible": "26:N26.4-bouton-enregistrement"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+  "libelle": "Adresse e-mail",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+  "libelle": "Téléphone",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+  "libelle": "Ajouter une référence",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+  "libelle": "Retirer CLI-2473",
+  "cible": "affichage"
+ },
+ {
+  "page": "N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p",
+  "libelle": "Enregistrer",
+  "cible": "26:N26.4-bouton-enregistrement"
+ }
+]

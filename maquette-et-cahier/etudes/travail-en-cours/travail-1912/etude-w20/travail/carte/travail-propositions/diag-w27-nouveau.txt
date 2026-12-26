@@ -1,0 +1,163 @@
+=== new #0 abonnements-formules.md 42
+   [insert] -«» +«hors le retrait de la caisse d'un établissement, à la fin de son jour (ci-dessous, « Caisse de l'établissement »), »
+  MINE changes vs HEAD:
+   [replace] -«la» +«les»
+   [replace] -«formule,» +«fonctions,»
+   [replace] -«la» +«le»
+   [replace] -«Simple,» +«forfait seul,»
+   [replace] -«rien» +«aucune»
+   [replace] -«coché,» +«fonction cochée,»
+   [replace] -«la» +««»
+   [replace] -«Complète» +«Votre»
+   [replace] -«proposée» +«comptable » cochée»
+   [replace] -«de» +«ce»
+   [delete] -« de formule» +«»
+   [replace] -«votre» +«vos»
+   [replace] -«formule» +«fonctions»
+   [replace] -«la» +«les»
+   [replace] -«formule,» +«fonctions,»
+   [replace] -«monter» +«ajouter une fonction»
+   [replace] -«prendre» +«des factures en»
+   [delete] -« de factures» +«»
+   [replace] -«baisser» +«retirer une fonction ou des factures en plus»
+   [insert] -«» +«un établissement fermé, un compte retiré et une caisse d'établissement retirée s'arrêtent comme le disent leurs règles (ci-dessus, « Établissements du forfait » et « Comptes du forfait » ; ci-dessous, « Caisse de l'établissement ») ; »
+   [replace] -«d'une» +«d'un»
+   [replace] -«hausse» +«ajout»
+   [replace] -«à» +«avec»
+   [replace] -«la» +«ce»
+   [replace] -«plus» +«qui»
+   [replace] -«haute» +«est»
+   [replace] -«des deux formules» +«ajouté»
+=== new #1 abonnements-formules.md 51
+   [replace] -«plus et» +«plus,»
+   [insert] -«» +« et de caisses des établissements»
+   [replace] -«créé ou» +«créé,»
+   [insert] -«» +« ou une caisse ajoutée»
+  MINE changes vs HEAD:
+   [replace] -«plus et» +«plus,»
+   [insert] -«» +« et de caisses des établissements»
+   [replace] -«créé ou» +«créé,»
+   [insert] -«» +« ou une caisse ajoutée»
+=== new #2 abonnements-formules.md 52
+   [insert] -«» +« établissement, retire la caisse d'un»
+  MINE changes vs HEAD:
+   [replace] -«baisse,» +«retire une fonction ou des factures en plus,»
+   [insert] -«» +« établissement, retire la caisse d'un»
+=== new #3 abonnements.md 20
+   [insert] -«» +« ; la caisse de chaque établissement se paie de même d'après ses périodes (voir « Abonnements · formules », « Caisse de l'établissement »)»
+  MINE changes vs HEAD:
+   [insert] -«» +«chaque caisse de l'établissement se paie de même d'après ses périodes (voir « Abonnements · forfait et fonctions », « Caisse de l'établissement ») ; »
+   [replace] -«société, hors un cabinet d'expertise comptable qui a au moins un lien actif avec un client,» +«société»
+   [replace] -«ouvert» +«ouvert, un cabinet d'expertise comptable suivant sa page dédiée (voir « Abonnements · forfait et fonctions », « Un cabinet d'expertise comptable a son abonnement à part »)»
+=== new #5 abonnements.md 30
+   [insert] -«» +« établissement, caisse d'un»
+  MINE changes vs HEAD:
+   [delete] -«du forfait » +«»
+   [replace] -«établissement» +«fonction, établissement, caisse de l'établissement»
+   [delete] -« formule montée,» +«»
+   [replace] -«fois» +«fois, le forfait et les fonctions ramenés au plafond par sa ligne (voir « Abonnements · forfait et fonctions », « Plafond »)»
+=== new #9 abonnements.md 45
+   [insert] -«» +« et code figés, du … au …, « n jours sur N ») ; la caisse de chaque établissement qui l'a (son établissement nommé, nom»
+  MINE changes vs HEAD:
+   [replace] -«la» +«le»
+   [replace] -«formule,» +«forfait,»
+   [replace] -«chaque établissement» +«l'établissement»
+   [insert] -«» +«fonction, avec ses jours ; la ligne « Plafond de 79 € HT par mois », en négatif, quand elle s'applique (voir « Abonnements · forfait et fonctions », « Plafond ») ; chaque »
+   [insert] -«» +« et code figés, du … au …, « n jours sur N ») ; chaque caisse de l'établissement (son établissement nommé, nom»
+   [insert] -«» +«la ligne du plafond ramenant le forfait et les fonctions à 79 € × 12, »
+=== new #12 abonnements.md 91
+   [replace] -«établissements,» +«établissements et les périodes de leur caisse,»
+  MINE changes vs HEAD:
+   [delete] -« formule,» +«»
+   [insert] -«» +«de ses fonctions, les périodes »
+   [replace] -«établissements,» +«établissements et les périodes actives de leur caisse,»
+=== new #15 administration-de-l-editeur.md 32
+   [replace] -«490» +«480»
+  MINE changes vs HEAD:
+   [replace] -«Une» +«Un»
+   [replace] -«formule» +«forfait»
+   [replace] -«formules» +«forfait et fonctions»
+   [replace] -«votre» +«vos»
+   [replace] -«formule» +«fonctions»
+   [replace] -«la» +«le»
+   [replace] -«elle» +«il»
+   [replace] -«Elle» +«Il»
+   [replace] -«de» +«du»
+   [replace] -«la» +«forfait»
+   [replace] -«formule» +«et des fonctions»
+   [replace] -«dont» +«qu'il»
+   [replace] -«elle garde les fonctions,» +«garde,»
+   [insert] -«» +« son plafond,»
+   [replace] -«elle» +«une fonction s'y ajoute ou s'en retire à son prix public, sous le plafond du devis (décision de Claude, option recommandée) ; il»
+   [replace] -«retirée,» +«retiré,»
+   [replace] -«suit» +«garde»
+   [replace] -«la» +«ses»
+   [replace] -«formule» +«fonctions,»
+   [replace] -«dont» +«au»
+   [replace] -«elle» +«forfait»
+   [replace] -«part,» +«public et»
+   [delete] -«quand le propriétaire choisit une des quatre formules dans « Changer votre formule et vos options », elle prend fin le jour où ce changement prend effet ; » +«»
+   [replace] -«la» +«le»
+   [replace] -«écrite» +«écrit»
+   [replace] -«la» +«le»
+   [replace] -«votre» +«vos»
+   [replace] -«formule» +«fonctions»
+   [replace] -«la» +«le»
+   [replace] -«la» +«le»
+   [replace] -«une» +«le»
+   [replace] -«des» +«forfait»
+   [replace] -«quatre» +«public,»
+   [replace] -«formules» +«dans « Changer vos fonctions et vos options »,»
+   [replace] -«une» +«un»
+   [replace] -«baisse,» +«retrait,»
+   [replace] -«490» +«480»
+=== new #18 cabinet-hors-des-etablissements.md 16
+   [delete] -« de caisse» +«»
+  MINE: none
+=== new #21 cabinets.md 64
+   [delete] -« de caisse» +«»
+  MINE: none
+=== new #23 caisse-et-clotures.md 52
+   [replace] -«qui» +«que»
+   [replace] -«est» +«l'e-reporting de»
+   [replace] -«base» +«journée»
+   [replace] -«de l'e-reporting,» +«recoupe,»
+  MINE: none
+=== new #25 caisse-et-clotures.md 124
+   [insert] -«» +« ; ses menus nomment la caisse sécurisée « Registre sécurisé », ses clôtures « Clôtures » et ses moyens de paiement « Moyens de paiement », sans « Caisse », « Ma caisse », « Les caisses » ni « Ventes en attente »»
+  MINE: none
+=== new #26 caisse-et-clotures.md 127
+   [insert] -«» +«ou se contre-passe »
+   [insert] -«» +« ; le visa d'un bordereau de détaxe et son remboursement se notent encore»
+  MINE: none
+=== new #27 comptabilite.md 17
+   [replace] -«clôtures de caisse,» +«clôtures,»
+  MINE changes vs HEAD:
+   [insert] -«» +« avec « Votre comptable » et»
+=== new #29 comptes-et-equipe.md 39
+   [replace] -«catalogue,» +«catalogue et, là où l'établissement a sa caisse,»
+  MINE: none
+=== new #59 tableau-de-bord.md 15
+   [replace] -«Le» +«Là où l'établissement a sa caisse, le»
+  MINE: none
+=== new #32 demonstration.md fin
+  NEW: - La démonstration montre un établissement qui a sa caisse et un établissement sans caisse, chacun avec son menu, et la page publique des abonnements son option « Caisse de l'établissement » (voir « Abonnements · formules », « Caisse de l'établissement ») (décision de Claude, option recommandée).
+=== new #47 lois-a-relire.md fin
+  NEW: 
+=== new #49 lois-a-relire.md fin
+  NEW: 
+=== new #11 abonnements.md 81
+   [replace] -«comptes» +«comptes, les caisses de ses établissements»
+  MINE changes vs HEAD:
+   [replace] -«dans» +«avec»
+   [replace] -«la» +«le»
+   [replace] -«formule, avec» +«forfait,»
+   [replace] -«comptes» +«fonctions, les comptes, les caisses des établissements»
+   [replace] -«au» +«aux»
+   [replace] -«de la formule datée» +«datés»
+=== new #17 administration-de-l-editeur.md 97
+   [insert] -«» +« ses établissements, les caisses de»
+  MINE changes vs HEAD:
+   [replace] -«sa» +«son»
+   [replace] -«formule,» +«forfait, ses fonctions prises avec leurs dates, son forfait propre s'il en a un,»
+   [insert] -«» +« établissements, ses caisses des»

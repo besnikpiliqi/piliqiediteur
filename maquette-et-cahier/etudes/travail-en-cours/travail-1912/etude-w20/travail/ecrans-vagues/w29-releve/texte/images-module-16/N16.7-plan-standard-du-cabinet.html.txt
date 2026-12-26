@@ -1,0 +1,96 @@
+Plan standard du cabinet
+Annotation de maquette · ne se code pas
+Corrigé le 20/12/2026 · l'entrée de menu « Plan standard » devient « Méthodes du cabinet », le titre de la page aussi, et la barre d'onglets compte les six onglets (Plan standard, Modèle de la plaquette, Modèles d'écritures, Règles d'affectation, Cycles de révision, Lettres de mission) ; l'annotation sur l'attente des autres méthodes se retire (methodes-du-cabinet.md l. 17 ; equipe-du-cabinet.md l. 52).
+Corrigé le 20/12/2026 · la phrase sur la comptabilité d'une société dit qu'elle suit son propre plan, la liste de PILIQI et ses subdivisions ; la rangée d'onglets « Plan standard » et « Modèle de la plaquette » s'ajoute en tête du contenu, pour le propriétaire seul (production-comptable-du-cabinet.md l. 18 ; comptabilite-cloture-banque-et-tresorerie.md l. 55 ; equipe-du-cabinet.md l. 52).
+Nouvel écran · N16.7 · le plan standard du cabinet, que seul le propriétaire règle : la liste datée des comptes de PILIQI, gardée entière, ses subdivisions et, pour chaque compte, le compte des propositions désigné dans une table datée, en ajout seul (production-comptable-du-cabinet.md l. 19 ; equipe-du-cabinet.md l. 52).
+Ajout · entrée « Méthodes du cabinet » du menu du cabinet, pour le propriétaire seul : une seule page pour les six méthodes (equipe-du-cabinet.md l. 52).
+Ajout · le plan d'un dossier tenu par le cabinet est ce plan standard ; la comptabilité d'une société tenue dans PILIQI suit son propre plan, la liste de PILIQI et ses subdivisions (production-comptable-du-cabinet.md l. 18 ; comptabilite-cloture-banque-et-tresorerie.md l. 55).
+Ajout · un compte de PILIQI ne se retire jamais : aucun geste de retrait ; une désignation s'ajoute, datée, sans changer aucune écriture enregistrée (production-comptable-du-cabinet.md l. 19 ; comptabilite.md l. 65).
+Données fixes · un extrait de sept comptes, dont 5118, subdivision de PILIQI sous 511 ; la liste entière n'est pas montrée ; les subdivisions à six chiffres et leurs dates sont inventées (comptabilite.md l. 67).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Méthodes du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Méthodes du cabinet
+Cabinet Exemple · SIREN 009 900 119
+Plan standard
+Modèle de la plaquette
+Modèles d'écritures
+Règles d'affectation
+Cycles de révision
+Lettres de mission
+Les dossiers que votre cabinet tient suivent ce plan. Il part de la liste datée des comptes de PILIQI, gardée entière, et de vos subdivisions. Pour chaque compte de PILIQI, vous pouvez désigner l'une de vos subdivisions comme compte des propositions : une proposition prend ce compte, sinon celui de PILIQI.
+Un compte de PILIQI ne se retire jamais de ce plan. Une désignation s'ajoute, datée ; elle ne change aucune écriture enregistrée. La comptabilité d'une société tenue dans PILIQI suit son propre plan : la liste de PILIQI et ses subdivisions.
+[CHAMP ]
+Ajouter une subdivision
+Extrait · liste des comptes de PILIQI en vigueur depuis le 12/12/2026
+Compte de PILIQI Intitulé Vos subdivisions Compte des propositions Depuis le Gestes
+401
+Fournisseurs
+401000, 401100
+401000
+01/01/2027
+Désigner un autre compte
+411
+Clients
+411000
+411000
+01/01/2027
+Désigner un autre compte
+512
+Banques
+512000
+512000
+01/01/2027
+Désigner un autre compte
+5118
+Paiements en ligne, à encaisser
+511800
+511800
+01/01/2027
+Désigner un autre compte
+6037
+Variation des stocks de marchandises
+—
+— (compte de PILIQI)
+—
+Désigner un compte
+6226
+Honoraires
+622600
+622600
+01/01/2027
+Désigner un autre compte
+44566
+TVA sur autres biens et services
+445660
+445660
+01/01/2027
+Désigner un autre compte

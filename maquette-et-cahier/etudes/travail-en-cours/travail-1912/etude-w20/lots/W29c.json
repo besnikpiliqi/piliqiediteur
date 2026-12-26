@@ -1,0 +1,1137 @@
+{
+ "lot": "W29c",
+ "objet": "Création et fiche d'un établissement : le bloc et l'étape « Votre vente » s'ôtent, la création passe de 4 à 3 étapes et garde son mot de passe ; l'index du module 09 suit.",
+ "vague": "A",
+ "apres_le_lot": "W26 (commit de la maquette 9e5a6807) ; règles de W29 au commit 84734c3d. Chaque page se dessine une seule fois, avec tous les changements qui la touchent (travail/ecrans-vagues/vague-a.md).",
+ "copies_avant": "travail/W29-proprietaire-vend/avant/W29c/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante (elle a alors sa propre entrée, « variante à corriger ») ; sinon elle est figée et ne se touche pas (champ « figees » et « exclus »). Une copie « depart-… » ne se touche jamais.",
+ "consignes_communes": [
+  "Avant de toucher une page, la copier telle quelle dans etude-w20/<copies_avant>/<chemin avec / remplacé par __>.",
+  "Aucune mention « Je vends moi-même ici » ne reste sur la page, ni dans son texte, ni dans sa bande, ni dans un attribut (bulle, aria-label, title).",
+  "La bande reçoit une nouvelle ligne « Changé » qui cite une des règles de la raison de l'entrée ; ligne proposée dans ligne_changee_proposee (elle ne cite jamais la case par son nom).",
+  "menu_cible est le menu attendu après le dessin, entrée par entrée (« #… » : titre de groupe) ; le pied « Règles fiscales … » n'y est pas compté.",
+  "Les textes de doit_disparaitre et doit_apparaitre se lisent dans le texte visible de la page (bande, scripts et styles ôtés) ; html_doit_contenir dans le HTML entier (bulle).",
+  "Chaque page changée se recapture : quatre images webp (clair et sombre, 1280 et 390), plus récentes que la page ; une page index n'a ni bande ni image.",
+  "Ne jamais écrire « magasin » ; aucune citation de règle ni de question hors de la bande."
+ ],
+ "nombres": {
+  "pages_vivantes": 24,
+  "variantes_a_corriger": 0,
+  "entrees": 24,
+  "variantes_figees": 17
+ },
+ "ecrans": [],
+ "pages_a_corriger": [
+  {
+   "id": "W29c-C1",
+   "page": "E8.8-creation-code-68-20-logements",
+   "chemin": "images-module-08/E8.8-creation-code-68-20-logements.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif »."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 2 sur 4"
+    },
+    {
+     "texte": "Ensuite : Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 2 sur 3"
+    },
+    {
+     "texte": "Ensuite : Récapitulatif"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C2",
+   "page": "E8.8-creation-limites-connues",
+   "chemin": "images-module-08/E8.8-creation-limites-connues.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif »."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 2 sur 4"
+    },
+    {
+     "texte": "Ensuite : Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 2 sur 3"
+    },
+    {
+     "texte": "Ensuite : Récapitulatif"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C3",
+   "page": "E8.8-creation-premier-hebergement",
+   "chemin": "images-module-08/E8.8-creation-premier-hebergement.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif »."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 2 sur 4"
+    },
+    {
+     "texte": "Ensuite : Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 2 sur 3"
+    },
+    {
+     "texte": "Ensuite : Récapitulatif"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C4",
+   "page": "F8.2-creation-code-55-restauration",
+   "chemin": "images-module-08/F8.2-creation-code-55-restauration.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif »."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 2 sur 4"
+    },
+    {
+     "texte": "Ensuite : Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 2 sur 3"
+    },
+    {
+     "texte": "Ensuite : Récapitulatif"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C5",
+   "page": "N9.12-fiche-gestion-etablissement-bouton-gerer-apres",
+   "chemin": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer-apres.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente : la case n'est plus une modification d'un établissement)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C6",
+   "page": "N9.12-fiche-gestion-etablissement-bouton-gerer",
+   "chemin": "images-module-09/N9.12-fiche-gestion-etablissement-bouton-gerer.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente : la case n'est plus une modification d'un établissement)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "activités cochées, « Je vends moi-même ici », gestes",
+     "consigne": "la ligne « Nouvel écran » dit « … activités cochées, gestes « Changer de SIRET » … »"
+    }
+   ],
+   "bande_doit_apparaitre": [
+    {
+     "texte": "activités cochées, gestes"
+    }
+   ],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C7",
+   "page": "index",
+   "chemin": "images-module-09/index.html",
+   "sorte": "index",
+   "variante_de": null,
+   "who": "aucun (index du module)",
+   "ce_qui_change": [
+    "Légende de N9.12 : ôter « « Je vends moi-même ici », » de la liste de ce que montre la fiche de gestion."
+   ],
+   "raison": "comptes-et-equipe.md l. 33",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "activités cochées, « Je vends moi-même ici », gestes"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "activités cochées, gestes"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C8",
+   "page": "images-module-1-A-creation-bulle",
+   "chemin": "images-module-1d/images-module-1-A-creation-bulle.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 1 sur 4 » devient « Étape 1 sur 3 » (aux deux endroits)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-module-1/A-creation-bulle.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 1 sur 4"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 1 sur 3"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C9",
+   "page": "images-module-1-A-creation-etape-1",
+   "chemin": "images-module-1d/images-module-1-A-creation-etape-1.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 1 sur 4 » devient « Étape 1 sur 3 » (aux deux endroits)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-module-1/A-creation-etape-1.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 1 sur 4"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 1 sur 3"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C10",
+   "page": "images-module-1-A-creation-etape-4",
+   "chemin": "images-module-1d/images-module-1-A-creation-etape-4.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Frise : ôter l'étape « Votre vente · Vous vendez ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 4 sur 4 » devient « Étape 3 sur 3 » (aux deux endroits). Récapitulatif : ôter le bloc « Votre vente » (titre, « Modifier », « Je vends moi-même ici : cochée »). Ajouter juste avant « Créer » le champ « Votre mot de passe * » avec l'aide « Redonnez votre mot de passe pour créer l'établissement. » : le mot de passe de la création, qui n'était qu'à l'étape retirée, passe au récapitulatif (questions.md Q22)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-module-1/A-creation-etape-4.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Vous vendez ici"
+    },
+    {
+     "texte": "Étape 4 sur 4"
+    },
+    {
+     "texte": "Votre vente Modifier Je vends moi-même ici : cochée"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 3 sur 3"
+    },
+    {
+     "texte": "Votre mot de passe"
+    },
+    {
+     "texte": "Redonnez votre mot de passe pour créer l'établissement."
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C11",
+   "page": "images-module-1-A-creation-guyane",
+   "chemin": "images-module-1d/images-module-1-A-creation-guyane.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 1 sur 4 » devient « Étape 1 sur 3 » (aux deux endroits)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-module-1/A-creation-guyane.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 1 sur 4"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 1 sur 3"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C12",
+   "page": "images-module-1-A-creation",
+   "chemin": "images-module-1d/images-module-1-A-creation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif »."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-module-1/A-creation.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 2 sur 4"
+    },
+    {
+     "texte": "Ensuite : Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 2 sur 3"
+    },
+    {
+     "texte": "Ensuite : Récapitulatif"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C13",
+   "page": "images-module-1-A-modification-decocher-occasion",
+   "chemin": "images-module-1d/images-module-1-A-modification-decocher-occasion.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente : la case n'est plus une modification d'un établissement)",
+   "figees": [
+    "images-module-1/A-modification-decocher-occasion.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C14",
+   "page": "images-module-1-A-modification-decocher-revente",
+   "chemin": "images-module-1d/images-module-1-A-modification-decocher-revente.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente : la case n'est plus une modification d'un établissement)",
+   "figees": [
+    "images-module-1/A-modification-decocher-revente.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C15",
+   "page": "images-module-1-A-modification",
+   "chemin": "images-module-1d/images-module-1-A-modification.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente : la case n'est plus une modification d'un établissement)",
+   "figees": [
+    "images-module-1/A-modification.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C16",
+   "page": "images-module-1-C3-refus-activite-utilisee",
+   "chemin": "images-module-1d/images-module-1-C3-refus-activite-utilisee.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Fiche de l'établissement : ôter toute la carte « Votre vente » (titre, interrupteur « Je vends moi-même ici », bulle « i », état « Vous ne vendez pas ici » et son lien « Équipe ») ; les cartes voisines remontent, rien d'autre ne change."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente : la case n'est plus une modification d'un établissement)",
+   "figees": [
+    "images-module-1/C3-refus-activite-utilisee.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Elle se coche et se décoche dans « Équipe de l'établissement », en redonnant votre mot de passe."
+    },
+    {
+     "texte": "Vous ne vendez pas ici"
+    }
+   ],
+   "doit_apparaitre": [],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [
+    {
+     "attribut": "aria-label",
+     "valeur": "Explication : Je vends moi-même ici",
+     "consigne": "l'attribut s'ôte avec l'élément qui le porte, ou se récrit sans la case"
+    }
+   ],
+   "ligne_changee_proposee": [
+    "Changé · la carte de la vente du propriétaire s'ôte de la fiche : il vend d'office dans chaque établissement, sans case ni geste (comptes-et-equipe.md l. 33)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C17",
+   "page": "images-module-1-C4-refus-occasion-sans-revente",
+   "chemin": "images-module-1d/images-module-1-C4-refus-occasion-sans-revente.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif »."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-module-1/C4-refus-occasion-sans-revente.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 2 sur 4"
+    },
+    {
+     "texte": "Ensuite : Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 2 sur 3"
+    },
+    {
+     "texte": "Ensuite : Récapitulatif"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C18",
+   "page": "images-module-12-E12.6-limites-occasion",
+   "chemin": "images-module-1d/images-module-12-E12.6-limites-occasion.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Mobile Express",
+   "ce_qui_change": [
+    "Frise de la création : ôter l'étape « 3 Votre vente · Je vends moi-même ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 2 sur 4 » devient « Étape 2 sur 3 » (aux deux endroits) ; « Ensuite : Votre vente » devient « Ensuite : Récapitulatif ».",
+    "Barre courte (vue à 390 px) : à l’étape 2 sur 3, le deuxième trait est fait, comme sur les autres pages de la même étape ; la classe « ajout--pleine », restée seule sans « ajout », s’ôte."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-module-12/E12.6-limites-occasion.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "3 Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Étape 2 sur 4"
+    },
+    {
+     "texte": "Ensuite : Votre vente"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 2 sur 3"
+    },
+    {
+     "texte": "Ensuite : Récapitulatif"
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C19",
+   "page": "images-module-24-E24.5-creation-derniere-etape-avant-la-validation",
+   "chemin": "images-module-1d/images-module-24-E24.5-creation-derniere-etape-avant-la-validation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Frise : ôter l'étape « Votre vente · Vous vendez ici » ; « Récapitulatif » devient l'étape 3 ; « Étape 4 sur 4 » devient « Étape 3 sur 3 » (aux deux endroits). Récapitulatif : ôter le bloc « Votre vente » (titre, « Modifier », « Je vends moi-même ici : cochée »). Ajouter juste avant « Créer » le champ « Votre mot de passe * » avec l'aide « Redonnez votre mot de passe pour créer l'établissement. » : le mot de passe de la création, qui n'était qu'à l'étape retirée, passe au récapitulatif (questions.md Q22)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-module-24/E24.5-creation-derniere-etape-avant-la-validation.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Vous vendez ici"
+    },
+    {
+     "texte": "Étape 4 sur 4"
+    },
+    {
+     "texte": "Votre vente Modifier Je vends moi-même ici : cochée"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 Récapitulatif Vérifier et créer Étape 3 sur 3"
+    },
+    {
+     "texte": "Votre mot de passe"
+    },
+    {
+     "texte": "Redonnez votre mot de passe pour créer l'établissement."
+    }
+   ],
+   "bande_doit_disparaitre": [],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · la création passe de 4 à 3 étapes : l'étape de la vente s'ôte (comptes-et-equipe.md l. 33) ; le mot de passe de la création reste (societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C20",
+   "page": "images-remises-p1-p2-A-creation-bulle",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation-bulle.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » et son texte) ; ajouter juste avant « Créer » le champ « Votre mot de passe * », vide, avec l'aide « Redonnez votre mot de passe pour créer l'établissement. », comme sur images-module-1d/images-remises-p1-p2-A-creation-etape-4.html après ce lot (questions.md Q20)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-remises-p1-p2/A-creation-bulle.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Sans elle, vous supervisez sans vendre."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre mot de passe"
+    },
+    {
+     "texte": "Redonnez votre mot de passe pour créer l'établissement."
+    }
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · rien : tout l’écran d’origine est gardé.",
+     "consigne": "la ligne entière « Retiré · rien … » s’efface : le bloc de la vente s’ôte du formulaire, la nouvelle ligne « Changé » le dit"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C21",
+   "page": "images-remises-p1-p2-A-creation-etape-1",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation-etape-1.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » et son texte) ; ajouter juste avant « Créer » le champ « Votre mot de passe * », vide, avec l'aide « Redonnez votre mot de passe pour créer l'établissement. », comme sur images-module-1d/images-remises-p1-p2-A-creation-etape-4.html après ce lot (questions.md Q20)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-remises-p1-p2/A-creation-etape-1.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Sans elle, vous supervisez sans vendre."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre mot de passe"
+    },
+    {
+     "texte": "Redonnez votre mot de passe pour créer l'établissement."
+    }
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · rien : tout l’écran d’origine est gardé.",
+     "consigne": "la ligne entière « Retiré · rien … » s’efface : le bloc de la vente s’ôte du formulaire, la nouvelle ligne « Changé » le dit"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C22",
+   "page": "images-remises-p1-p2-A-creation-etape-4",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation-etape-4.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » cochée et son texte) ; garder le champ « Votre mot de passe * » rempli (points), sorti du bloc et placé juste avant « Créer », avec l'aide « Redonnez votre mot de passe pour créer l'établissement. » (questions.md Q21)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-remises-p1-p2/A-creation-etape-4.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Sans elle, vous supervisez sans vendre."
+    },
+    {
+     "texte": "Redonnez votre mot de passe pour cocher « Je vends moi-même ici »."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Redonnez votre mot de passe pour créer l'établissement."
+    }
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · rien : tout l’écran d’origine est gardé.",
+     "consigne": "la ligne entière « Retiré · rien … » s’efface : le bloc de la vente s’ôte du formulaire, la nouvelle ligne « Changé » le dit"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C23",
+   "page": "images-remises-p1-p2-A-creation",
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » et son texte) ; ajouter juste avant « Créer » le champ « Votre mot de passe * », vide, avec l'aide « Redonnez votre mot de passe pour créer l'établissement. », comme sur images-module-1d/images-remises-p1-p2-A-creation-etape-4.html après ce lot (questions.md Q20)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-remises-p1-p2/A-creation.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Sans elle, vous supervisez sans vendre."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre mot de passe"
+    },
+    {
+     "texte": "Redonnez votre mot de passe pour créer l'établissement."
+    }
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · rien : tout l’écran d’origine est gardé.",
+     "consigne": "la ligne entière « Retiré · rien … » s’efface : le bloc de la vente s’ôte du formulaire, la nouvelle ligne « Changé » le dit"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  },
+  {
+   "id": "W29c-C24",
+   "page": "images-remises-p1-p2-C4-refus-occasion-sans-revente",
+   "chemin": "images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html",
+   "sorte": "page vivante",
+   "variante_de": null,
+   "who": "Propriétaire · SAS Maison Ferrand",
+   "ce_qui_change": [
+    "Ôter le bloc « Votre vente » (titre, case « Je vends moi-même ici » et son texte) ; ajouter juste avant « Créer » le champ « Votre mot de passe * », vide, avec l'aide « Redonnez votre mot de passe pour créer l'établissement. », comme sur images-module-1d/images-remises-p1-p2-A-creation-etape-4.html après ce lot (questions.md Q20)."
+   ],
+   "raison": "comptes-et-equipe.md l. 33 (plus de case de vente à la création) ; societe-et-etablissements.md l. 45 (la création contrôle le mot de passe)",
+   "figees": [
+    "images-remises-p1-p2/C4-refus-occasion-sans-revente.html"
+   ],
+   "doit_disparaitre": [
+    {
+     "texte": "Votre vente Je vends moi-même ici"
+    },
+    {
+     "texte": "Sans elle, vous supervisez sans vendre."
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "Votre mot de passe"
+    },
+    {
+     "texte": "Redonnez votre mot de passe pour créer l'établissement."
+    }
+   ],
+   "bande_doit_disparaitre": [
+    {
+     "texte": "Retiré · rien : tout l’écran d’origine est gardé.",
+     "consigne": "la ligne entière « Retiré · rien … » s’efface : le bloc de la vente s’ôte du formulaire, la nouvelle ligne « Changé » le dit"
+    }
+   ],
+   "bande_doit_apparaitre": [],
+   "html_doit_contenir": [],
+   "attributs_a_corriger": [],
+   "ligne_changee_proposee": [
+    "Changé · le bloc de la vente s'ôte du formulaire ; le mot de passe de la création reste, demandé pour créer l'établissement (comptes-et-equipe.md l. 33 ; societe-et-etablissements.md l. 45)."
+   ],
+   "bande_a_creer": false
+  }
+ ],
+ "pages_a_retirer": [
+  {
+   "chemin": "images-module-1/A-creation-etape-3.html",
+   "images": [
+    "images-module-1/A-creation-etape-3-clair-1280.webp",
+    "images-module-1/A-creation-etape-3-clair-390.webp",
+    "images-module-1/A-creation-etape-3-sombre-1280.webp",
+    "images-module-1/A-creation-etape-3-sombre-390.webp"
+   ],
+   "raison": "étape « Votre vente » de la création, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-module-1d/images-module-1-A-creation-etape-3.html",
+   "images": [
+    "images-module-1d/images-module-1-A-creation-etape-3-clair-1280.webp",
+    "images-module-1d/images-module-1-A-creation-etape-3-clair-390.webp",
+    "images-module-1d/images-module-1-A-creation-etape-3-sombre-1280.webp",
+    "images-module-1d/images-module-1-A-creation-etape-3-sombre-390.webp"
+   ],
+   "raison": "étape « Votre vente » de la création, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-module-1d/images-remises-p1-p2-A-creation-etape-3.html",
+   "images": [
+    "images-module-1d/images-remises-p1-p2-A-creation-etape-3-clair-1280.webp",
+    "images-module-1d/images-remises-p1-p2-A-creation-etape-3-clair-390.webp",
+    "images-module-1d/images-remises-p1-p2-A-creation-etape-3-sombre-1280.webp",
+    "images-module-1d/images-remises-p1-p2-A-creation-etape-3-sombre-390.webp"
+   ],
+   "raison": "étape « Votre vente » de la création, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  },
+  {
+   "chemin": "images-remises-p1-p2/A-creation-etape-3.html",
+   "images": [
+    "images-remises-p1-p2/A-creation-etape-3-clair-1280.webp",
+    "images-remises-p1-p2/A-creation-etape-3-clair-390.webp",
+    "images-remises-p1-p2/A-creation-etape-3-sombre-1280.webp",
+    "images-remises-p1-p2/A-creation-etape-3-sombre-390.webp"
+   ],
+   "raison": "étape « Votre vente » de la création, qui disparaît (comptes-et-equipe.md l. 33) ; questions.md Q18 pour les variantes que le lot ne cite pas",
+   "qui": "le coordinateur, après le dessin du lot (le dessinateur ne retire rien)"
+  }
+ ],
+ "boutons_otes": [
+  {
+   "partie": "1",
+   "page": "A-creation-etape-4",
+   "libelle": "Modifier",
+   "index_avant": 29,
+   "raison": "« Modifier » du bloc « Votre vente » du récapitulatif, qui s'ôte avec le bloc (questions.md Q10)"
+  }
+ ],
+ "liens": "lots/W29-liens.json (cibles des liens qui menaient aux pages retirées)",
+ "exclus": [
+  {
+   "chemin": "images-module-1/A-creation-bulle.html",
+   "raison": "variante figée de images-module-1d/images-module-1-A-creation-bulle.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/A-creation-etape-1.html",
+   "raison": "variante figée de images-module-1d/images-module-1-A-creation-etape-1.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/A-creation-etape-4.html",
+   "raison": "variante figée de images-module-1d/images-module-1-A-creation-etape-4.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/A-creation-guyane.html",
+   "raison": "variante figée de images-module-1d/images-module-1-A-creation-guyane.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/A-creation.html",
+   "raison": "variante figée de images-module-1d/images-module-1-A-creation.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/A-modification-decocher-occasion.html",
+   "raison": "variante figée de images-module-1d/images-module-1-A-modification-decocher-occasion.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/A-modification-decocher-revente.html",
+   "raison": "variante figée de images-module-1d/images-module-1-A-modification-decocher-revente.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/A-modification.html",
+   "raison": "variante figée de images-module-1d/images-module-1-A-modification.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/C3-refus-activite-utilisee.html",
+   "raison": "variante figée de images-module-1d/images-module-1-C3-refus-activite-utilisee.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-1/C4-refus-occasion-sans-revente.html",
+   "raison": "variante figée de images-module-1d/images-module-1-C4-refus-occasion-sans-revente.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-12/E12.6-limites-occasion.html",
+   "raison": "variante figée de images-module-1d/images-module-12-E12.6-limites-occasion.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-module-24/E24.5-creation-derniere-etape-avant-la-validation.html",
+   "raison": "variante figée de images-module-1d/images-module-24-E24.5-creation-derniere-etape-avant-la-validation.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-remises-p1-p2/A-creation-bulle.html",
+   "raison": "variante figée de images-module-1d/images-remises-p1-p2-A-creation-bulle.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-remises-p1-p2/A-creation-etape-1.html",
+   "raison": "variante figée de images-module-1d/images-remises-p1-p2-A-creation-etape-1.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-remises-p1-p2/A-creation-etape-4.html",
+   "raison": "variante figée de images-module-1d/images-remises-p1-p2-A-creation-etape-4.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-remises-p1-p2/A-creation.html",
+   "raison": "variante figée de images-module-1d/images-remises-p1-p2-A-creation.html (texte visible différent de la page vivante) : ne se touche pas"
+  },
+  {
+   "chemin": "images-remises-p1-p2/C4-refus-occasion-sans-revente.html",
+   "raison": "variante figée de images-module-1d/images-remises-p1-p2-C4-refus-occasion-sans-revente.html (texte visible différent de la page vivante) : ne se touche pas"
+  }
+ ]
+}

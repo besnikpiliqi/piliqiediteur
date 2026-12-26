@@ -1,0 +1,53 @@
+Paiement en ligne : compte débranché
+Annotation de maquette · ne se code pas
+Nouvel écran · page “Paiement en ligne” de Montreuil · Croix-de-Chavaux, compte coupé le 20/11/2027 puis débranché chez Stripe le 02/12/2027 ; état “débranché”
+Ajout · nouvel écran : la page « Paiement en ligne » de Montreuil · Croix-de-Chavaux, lue par le propriétaire, son compte propre coupé le 20/11/2027 puis débranché chez Stripe par la société le 02/12/2027 ; à 390 px : une colonne (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe » ; integrations-et-paiement-en-ligne.md, « “Couper le compte” (propriétaire »)
+Changé · pastille d'état « Coupé » → « Débranché » (orange, comme « À reconnecter » : l'état va à l'« À faire » du propriétaire, avec le même message ; QM213) (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe »)
+Changé · « Coupé le 20/11/2027 par S. Haddad. » → « Coupé le 20/11/2027 par S. Haddad, puis débranché chez Stripe le 02/12/2027 à 17:30. » (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe »)
+Changé · « Les contestations, les remboursements et les versements de vos paiements passés se lisent encore jusqu'au 20/02/2029 ; PILIQI débranche ensuite le compte chez Stripe. » → « Votre compte Stripe n'est plus connecté à PILIQI : les contestations et les remboursements de ses paiements n'arriveront plus. Reconnectez-le, ou notez-les vous-même. » (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe »)
+Ajout · textes de cet état : « Débranché » ; « puis débranché chez Stripe le 02/12/2027 à 17:30 » ; « Votre compte Stripe n'est plus connecté à PILIQI » ; « Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l'espace de la société. » (integrations-et-paiement-en-ligne.md, « États, chacun lu chez Stripe » ; integrations-et-paiement-en-ligne.md, « “Couper le compte” (propriétaire »)
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Stripe : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+ST
+Compte chez Stripe
+Compte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express
+Débranché
+Coupé le 20/11/2027 par S. Haddad, puis débranché chez Stripe le 02/12/2027 à 17:30. Votre compte Stripe n'est plus connecté à PILIQI : les contestations et les remboursements de ses paiements n'arriveront plus. Reconnectez-le, ou notez-les vous-même.
+Ce compte se connecte, se coupe et se reconnecte dans Intégrations, dans l'espace de la société.
+Ouvrir Intégrations

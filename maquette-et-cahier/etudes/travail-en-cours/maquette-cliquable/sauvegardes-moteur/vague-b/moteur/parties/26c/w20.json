@@ -1,0 +1,15 @@
+{
+ "partie": "26c",
+ "entrees": [
+  {
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "W29 : le menu du compte d’un administrateur reste celui de la v21 (panneau d’un administrateur, même sorte de compte)",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "E18.3-remunerations-correction-acces",
+   "index": 3,
+   "libelle": "NB N. Bernard Administrateur · SAS Atelier Morel"
+  }
+ ]
+}

@@ -1,0 +1,75 @@
+[
+  {
+    "table": "baremes_kilometriques",
+    "partie_proprietaire": "societe/charges",
+    "niveau": "Site",
+    "regle": "outillage.md:60",
+    "extrait": "Ils tiennent aussi le barème kilométrique, par date de publication et par année de revenus qu'il vise",
+    "colonnes": "id, uuid, publie_le (date de publication), annee_revenus, type_vehicule (automobile, deux_roues, cyclomoteur), puissance_min, puissance_max, tranche_min_km, tranche_max_km, coefficient (millièmes), somme_fixe (centimes), majoration_electrique_pourcent (20), source (CGI, annexe IV, art. 6 B ; BOI-BAREME-000001), lu_le, created_at ; unicité (publie_le, type_vehicule, puissance_min, tranche_min_km) ; ajout seul",
+    "raison": "référentiel du site du barème kilométrique, sans table au découpage ; premier écrivain : L100 de cette partie (validation d'un trajet, copié dans trajets.bareme sans clé, isolation-et-lectures.md:55)"
+  },
+  {
+    "table": "types_de_charge_piliqi",
+    "partie_proprietaire": "societe/charges",
+    "niveau": "Site",
+    "regle": "comptabilite.md:49",
+    "extrait": "le compte de son type (table datée des types de charge)",
+    "colonnes": "id, code (28 codes de charges_type_connu), libelle, compte_pcg, debut, fin (nulle en vigueur), source, created_at ; unicité (code, debut) ; ajout seul",
+    "raison": "liste datée des types de PILIQI et de leur compte du PCG (charges-et-tva.md:32 « La liste de PILIQI, datée, donne à chaque type son compte du PCG en vigueur »), lue par GenererLesEcritures à la date de la pièce ; aucune table ne la porte"
+  },
+  {
+    "table": "tva_collectee_des_cadeaux",
+    "partie_proprietaire": "societe/charges",
+    "niveau": "Société",
+    "regle": "charges-et-tva.md:73",
+    "extrait": "Chaque cadeau du même cumul d'une charge déjà validée, dont la TVA était déjà déduite, reçoit alors, sur la déclaration en cours, une TVA collectée",
+    "colonnes": "id, uuid, societe_id, etablissement_id (nul : « Toute la société »), ligne_de_charge_id (clé composée (societe_id, ligne_de_charge_id)), charge_declenchante_id, beneficiaire, annee, mois_tva, base_ht, taux, tva_collectee (centimes, arrondie une fois), created_at ; unicité (societe_id, ligne_de_charge_id)",
+    "raison": "la charge validée est figée : la TVA collectée qu'un cadeau suivant fait naître sur ses cadeaux déjà déduits ne peut s'écrire sur elle ; elle s'écrit à part, désigne sa charge et entre dans la CA3 en cours"
+  },
+  {
+    "table": "factures_recues",
+    "partie_proprietaire": "societe/facture-electronique",
+    "niveau": "Société",
+    "regle": "facture-electronique.md:50",
+    "extrait": "Une facture reçue de frais adressée au seul SIREN de la société s'importe aussi, depuis « À attribuer », en charge « à valider » de « Toute la société »",
+    "colonnes": "id, uuid, societe_id, etablissement_id (nul tant qu'elle est « À attribuer »), transmission_pdp_id, fournisseur, numero, date, montants, etat (dont « Importée en charge »), charge_id (clé composée (societe_id, charge_id) vers charges)",
+    "raison": "transmissions_pdp est une table d'établissement (etablissement_id non nul) : une facture reçue au seul SIREN, « À attribuer », n'a pas de table, ni le lien d'une charge vers sa facture d'origine (geste L5, ImporterEnChargeAction)"
+  },
+  {
+    "table": "ecritures_de_la_societe",
+    "partie_proprietaire": "societe/ecritures",
+    "niveau": "Société",
+    "regle": "comptabilite.md:26",
+    "extrait": "Une écriture générée naît validée, dans la transaction du document ou de l'événement qui la fait",
+    "colonnes": "id, uuid, societe_id, etablissement_id, journal, date, piece (document d'origine par uuid et sorte), libelle, valide_le, extourne_de_id ; lignes à part (compte, débit, crédit, centimes)",
+    "raison": "la validation d'une charge génère ses écritures (comptabilite.md:49) ; la table ecritures est celle du cabinet (cabinet/ecritures) et societe/ecritures n'a que soldes_comptes_jour"
+  },
+  {
+    "table": "prorata_deduction",
+    "partie_proprietaire": "societe/credit-de-tva-et-prorata",
+    "niveau": "Société",
+    "regle": "prorata-et-credit-de-tva.md:21",
+    "extrait": "Le prorata, son prévisionnel, ses confirmations et ses régularisations sont des données de la société (`BelongsToSociete`)",
+    "colonnes": "id, uuid, societe_id, annee, previsionnel (centièmes de point), definitif, confirme_le, regularisation, created_at ; unicité (societe_id, annee)",
+    "raison": "une ligne « mixte » d'une charge applique le prorata de l'année (lignes_de_charge.prorata_applique, geste L6) ; aucune table ne le porte"
+  },
+  {
+    "table": "users",
+    "partie_proprietaire": "societe/comptes",
+    "niveau": "Société",
+    "regle": "comptabilite.md:49",
+    "extrait": "la note de frais d'un compte que la société déclare « dirigeant non salarié » va au crédit de `4682`",
+    "colonnes": "dirigeant_non_salarie boolean NOT NULL DEFAULT false",
+    "raison": "l'écriture d'une note de frais validée dépend de cette déclaration du compte, sans colonne",
+    "colonne_seule": true
+  },
+  {
+    "table": "immobilisations_de_la_societe",
+    "partie_proprietaire": "societe/immobilisations",
+    "niveau": "Société",
+    "regle": "comptabilite-cloture-banque-et-tresorerie.md:33",
+    "extrait": "une ligne de charge cochée « Immobilisation » validée crée, dans un exercice « Tenue dans PILIQI » seulement, une fiche d'immobilisation (compte, libellé, base HT et TVA non déductible comprise, date de mise en service saisie, durée saisie), donnée de la société",
+    "colonnes": "id, uuid, societe_id, ligne_de_charge_id (clé composée (societe_id, ligne_de_charge_id) vers lignes_de_charge), compte (numéro du compte du PCG, en texte, comme ecritures_de_la_societe), libelle, fournisseur, acquise_le, mise_en_service_le, valeur_ht (base HT et TVA non déductible comprise, centimes), quantite, localisation, mode, duree_mois, composant_de_id, vehicule_tourisme, sortie_le, nature_sortie, prix_cession, auteurs, created_at, updated_at ; comme la fiche immobilisations du cahier/2, sans dossier_id, piece_dossier_id ni compte_id (clé vers comptes_dossier, plan de comptes d'un dossier du cabinet)",
+    "raison": "la validation d'une ligne cochée « Immobilisation » crée la fiche (charges-et-tva.md:38), donnée de la société ; or immobilisations du cahier/2 est au niveau « Cabinet (société du cabinet) » avec dossier_id non nul : soit cette table, soit le niveau de immobilisations revu par societe/immobilisations"
+  }
+]

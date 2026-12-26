@@ -1,0 +1,2906 @@
+{
+ "P2": [
+  {
+   "page": "images-module-03/E3.5-menu-de-la-societe-version-des-regles.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-03-E3.5-menu-de-la-societe-version-des-regles.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-03-E3.5-menu-de-la-societe-version-des-regles.html se corrige"
+  },
+  {
+   "page": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "cabinet",
+   "cible": "images-module-03/E3.5-menu-du-cabinet-version-des-regles.html"
+  },
+  {
+   "page": "images-module-03/E3.8-a-faire-franchise-documents-et-versions.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-03-E3.8-a-faire-franchise-documents-et-versions.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-03-E3.8-a-faire-franchise-documents-et-versions.html se corrige"
+  },
+  {
+   "page": "images-module-03/E3.8-a-faire-regimes-et-exercice.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-03-E3.8-a-faire-regimes-et-exercice.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-03-E3.8-a-faire-regimes-et-exercice.html se corrige"
+  },
+  {
+   "page": "images-module-05/N5.9-achats-a-verifier-cest-verifie.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-05/N5.9-achats-a-verifier-cest-verifie.html"
+  },
+  {
+   "page": "images-module-05/N5.9-achats-a-verifier-liste.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-05/N5.9-achats-a-verifier-liste.html"
+  },
+  {
+   "page": "images-module-05/N5.9-carte-achats-a-verifier.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-05/N5.9-carte-achats-a-verifier.html"
+  },
+  {
+   "page": "images-module-07/E7.9-tableau-de-bord-de-la-societe-a-faire.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-07-E7.9-tableau-de-bord-de-la-societe-a-faire.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-07-E7.9-tableau-de-bord-de-la-societe-a-faire.html se corrige"
+  },
+  {
+   "page": "images-module-09/E9.8-a-faire-de-la-societe-non-connectee.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe-non-connectee.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-09-E9.8-a-faire-de-la-societe-non-connectee.html se corrige"
+  },
+  {
+   "page": "images-module-09/E9.8-a-faire-de-la-societe.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.3-a-faire-ca3-non-deposee.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.3-a-faire-ca3-non-deposee.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.3-a-faire-ca3-non-deposee.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.3-a-faire-ca3-sans-majoration.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.3-a-faire-ca3-sans-majoration.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.3-a-faire-ca3-sans-majoration.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.3-a-faire-janvier.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.3-a-faire-janvier.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.3-a-faire-janvier.html se corrige"
+  },
+  {
+   "page": "images-module-11/E11.5-accueil-de-la-societe-fin-d-annee.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-11-E11.5-accueil-de-la-societe-fin-d-annee.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-11-E11.5-accueil-de-la-societe-fin-d-annee.html se corrige"
+  },
+  {
+   "page": "images-module-11/E11.5-accueil-de-la-societe.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-11-E11.5-accueil-de-la-societe.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-11-E11.5-accueil-de-la-societe.html se corrige"
+  },
+  {
+   "page": "images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html"
+  },
+  {
+   "page": "images-module-11/F11.5-valeur-negative-des-graphiques.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/F11.5-valeur-negative-des-graphiques.html"
+  },
+  {
+   "page": "images-module-11/F11.6-achats-ht-du-mois.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/F11.6-achats-ht-du-mois.html"
+  },
+  {
+   "page": "images-module-12/E12.6-a-faire-demenagement.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-12-E12.6-a-faire-demenagement.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-12-E12.6-a-faire-demenagement.html se corrige"
+  },
+  {
+   "page": "images-module-15/E15.7-075-mon-expert-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-15-E15.7-075-mon-expert-comptable.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-15-E15.7-075-mon-expert-comptable.html se corrige"
+  },
+  {
+   "page": "images-module-19/E19.5-a-faire-comptable-don.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html se corrige"
+  },
+  {
+   "page": "images-module-1c/images-module-11-F11.4-graphiques-et-tva-d-un-administrateur.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "copie de images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html",
+   "cible": "images-module-1c/images-module-11-F11.4-graphiques-et-tva-d-un-administrateur.html"
+  },
+  {
+   "page": "images-module-1d/images-module-03-E3.5-menu-de-la-societe-version-des-regles.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-03-E3.5-menu-de-la-societe-version-des-regles.html"
+  },
+  {
+   "page": "images-module-1d/images-module-03-E3.8-a-faire-franchise-documents-et-versions.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-03-E3.8-a-faire-franchise-documents-et-versions.html"
+  },
+  {
+   "page": "images-module-1d/images-module-03-E3.8-a-faire-regimes-et-exercice.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-03-E3.8-a-faire-regimes-et-exercice.html"
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.9-tableau-de-bord-de-la-societe-a-faire.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-07-E7.9-tableau-de-bord-de-la-societe-a-faire.html"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe-non-connectee.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe-non-connectee.html"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-09-E9.8-a-faire-de-la-societe.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-a-faire-ca3-non-deposee.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.3-a-faire-ca3-non-deposee.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-a-faire-ca3-sans-majoration.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.3-a-faire-ca3-sans-majoration.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-a-faire-janvier.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.3-a-faire-janvier.html"
+  },
+  {
+   "page": "images-module-1d/images-module-11-E11.5-accueil-de-la-societe-fin-d-annee.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-11-E11.5-accueil-de-la-societe-fin-d-annee.html"
+  },
+  {
+   "page": "images-module-1d/images-module-11-E11.5-accueil-de-la-societe.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-11-E11.5-accueil-de-la-societe.html"
+  },
+  {
+   "page": "images-module-1d/images-module-11-F11.4-graphiques-et-tva-d-un-administrateur.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "copie de images-module-11/F11.4-graphiques-et-tva-d-un-administrateur.html",
+   "cible": "images-module-1d/images-module-11-F11.4-graphiques-et-tva-d-un-administrateur.html"
+  },
+  {
+   "page": "images-module-1d/images-module-12-E12.6-a-faire-demenagement.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-12-E12.6-a-faire-demenagement.html"
+  },
+  {
+   "page": "images-module-1d/images-module-15-E15.7-075-mon-expert-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-15-E15.7-075-mon-expert-comptable.html"
+  },
+  {
+   "page": "images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-19-E19.5-a-faire-comptable-don.html"
+  },
+  {
+   "page": "images-module-1d/images-module-20-N20.4-carte-comptes-bancaires-a-verifier-administrateur.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "copie de images-module-20/N20.4-carte-comptes-bancaires-a-verifier-administrateur.html",
+   "cible": "images-module-1d/images-module-20-N20.4-carte-comptes-bancaires-a-verifier-administrateur.html"
+  },
+  {
+   "page": "images-module-1d/images-module-21-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-21-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html"
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.10-menu-societe-integrations.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.10-menu-societe-integrations.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.9-a-faire-societe.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.9-a-faire-societe.html"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-informations-legales.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-informations-legales.html"
+  },
+  {
+   "page": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-ouvert.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-ouvert.html"
+  },
+  {
+   "page": "images-module-20/N20.4-aucun-compte-a-verifier.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20/N20.4-aucun-compte-a-verifier.html"
+  },
+  {
+   "page": "images-module-20/N20.4-carte-comptes-bancaires-a-verifier-administrateur.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20/N20.4-carte-comptes-bancaires-a-verifier-administrateur.html"
+  },
+  {
+   "page": "images-module-20/N20.4-carte-comptes-bancaires-a-verifier-proprietaire.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20/N20.4-carte-comptes-bancaires-a-verifier-proprietaire.html"
+  },
+  {
+   "page": "images-module-21/E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-21-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-21-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles.html se corrige"
+  },
+  {
+   "page": "images-module-22/E22.1-075-tableau-de-bord-menu-api-et-webhooks.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-22-E22.1-075-tableau-de-bord-menu-api-et-webhooks.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-22-E22.9-075-tableau-de-bord-a-faire-jeton-et-webhook.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-23/E23.10-menu-societe-integrations.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.10-menu-societe-integrations.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.10-menu-societe-integrations.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.9-a-faire-societe.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.9-a-faire-societe.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.9-a-faire-societe.html se corrige"
+  },
+  {
+   "page": "images-module-24/E24.4-menu-societe-abonnement.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-24-E24.4-menu-societe-abonnement.html se corrige"
+  },
+  {
+   "page": "images-module-24/N24.8-changement-de-prix.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.8-changement-de-prix.html"
+  },
+  {
+   "page": "images-module-24/N24.8-prelevement-rejete.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.8-prelevement-rejete.html"
+  },
+  {
+   "page": "images-module-24/N24.8-sans-moyen.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.8-sans-moyen.html"
+  },
+  {
+   "page": "images-module-24/N24.8-suspension-annoncee.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.8-suspension-annoncee.html"
+  },
+  {
+   "page": "images-module-26/E26.2-menu-du-compte-societe-informations-legales.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-informations-legales.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-26-E26.2-menu-du-compte-societe-informations-legales.html se corrige"
+  },
+  {
+   "page": "images-module-26/E26.2-menu-du-compte-societe-ouvert.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-26-E26.2-menu-du-compte-societe-ouvert.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-26-E26.2-menu-du-compte-societe-ouvert.html se corrige"
+  },
+  {
+   "page": "images-module-26/F26.17-tableau-de-bord-societe-ma-demonstration.html",
+   "occurrences": 1,
+   "textes": [
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-26/F26.17-tableau-de-bord-societe-ma-demonstration.html"
+  },
+  {
+   "page": "images-module-26/N26.2-maintenance-bandeau-societe.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-26/N26.2-maintenance-bandeau-societe.html"
+  },
+  {
+   "page": "images-module-26/N26.3-trop-de-demandes-societe.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-26/N26.3-trop-de-demandes-societe.html"
+  },
+  {
+   "page": "images-module-26/N26.4-connexion-societe-perdue.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-26/N26.4-connexion-societe-perdue.html"
+  },
+  {
+   "page": "images-module-26/N26.5-carte-de-notification-societe-une-carte.html",
+   "occurrences": 2,
+   "textes": [
+    "Créer ma démonstration",
+    "Ma démonstration"
+   ],
+   "facon": "claude",
+   "cible": "images-module-26/N26.5-carte-de-notification-societe-une-carte.html"
+  },
+  {
+   "page": "images-module-26/index.html",
+   "occurrences": 3,
+   "textes": [
+    "Ma démonstration"
+   ],
+   "facon": "galerie",
+   "cible": "images-module-26/index.html"
+  }
+ ],
+ "P13": [
+  {
+   "page": "images-module-04/E4.12-charges-fournisseur-de-la-societe.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-04-E4.12-charges-fournisseur-de-la-societe.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-04-E4.12-charges-fournisseur-de-la-societe.html se corrige"
+  },
+  {
+   "page": "images-module-04/F4.12-charges-aide-du-fournisseur.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-04/F4.12-charges-aide-du-fournisseur.html"
+  },
+  {
+   "page": "images-module-10/C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece.html"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-article-283.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-article-283.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-article-283.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-bien-union.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-bien-union.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-bien-union.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-cadeau.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-cadeau.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-cadeau.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-carburant.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-carburant.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-carburant.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-debits-et-immobilisation.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-debits-et-immobilisation.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-debits-et-immobilisation.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-hotel-en-deplacement.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-hotel-en-deplacement.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-hotel-en-deplacement.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-ligne-mixte.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-ligne-mixte.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-ligne-mixte.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-saint-martin.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-saint-martin.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-saint-martin.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-service-hors-de-france.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-service-hors-de-france.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-service-hors-de-france.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.1-ajouter-une-charge-sous-traitance.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-sous-traitance.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.1-ajouter-une-charge-sous-traitance.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.2-ajouter-une-charge-etablissement.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.2-ajouter-une-charge-etablissement.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.2-ajouter-une-charge-etablissement.html se corrige"
+  },
+  {
+   "page": "images-module-10/F10.13-ajouter-une-charge-autoliquidation.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/F10.13-ajouter-une-charge-autoliquidation.html"
+  },
+  {
+   "page": "images-module-10/F10.8-ajouter-une-charge-taux.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/F10.8-ajouter-une-charge-taux.html"
+  },
+  {
+   "page": "images-module-10/F10.9-ajouter-une-charge-nature-de-la-ligne.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/F10.9-ajouter-une-charge-nature-de-la-ligne.html"
+  },
+  {
+   "page": "images-module-14/E14.1-charges-expert-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-14-E14.1-charges-expert-comptable.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-14-E14.1-charges-expert-comptable.html se corrige"
+  },
+  {
+   "page": "images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html"
+  },
+  {
+   "page": "images-module-14/F14.9-types-de-charge-montres-au-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-14/F14.9-types-de-charge-montres-au-comptable.html"
+  },
+  {
+   "page": "images-module-17/F17.12-E14.1-charges-expert-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/F17.12-E14.1-charges-expert-comptable.html"
+  },
+  {
+   "page": "images-module-17/F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html"
+  },
+  {
+   "page": "images-module-17/F17.12-F14.9-types-de-charge-montres-au-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/F17.12-F14.9-types-de-charge-montres-au-comptable.html"
+  },
+  {
+   "page": "images-module-1d/images-module-04-E4.12-charges-fournisseur-de-la-societe.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-04-E4.12-charges-fournisseur-de-la-societe.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-article-283.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-article-283.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-bien-union.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-bien-union.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-cadeau.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-cadeau.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-carburant.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-carburant.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-debits-et-immobilisation.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-debits-et-immobilisation.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-hotel-en-deplacement.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-hotel-en-deplacement.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-ligne-mixte.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-ligne-mixte.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-saint-martin.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-saint-martin.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-service-hors-de-france.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-service-hors-de-france.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-sous-traitance.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.1-ajouter-une-charge-sous-traitance.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.2-ajouter-une-charge-etablissement.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.2-ajouter-une-charge-etablissement.html"
+  },
+  {
+   "page": "images-module-1d/images-module-14-E14.1-charges-expert-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-14-E14.1-charges-expert-comptable.html"
+  },
+  {
+   "page": "images-module-1d/images-module-14-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "copie de images-module-14/F14.10-tva-du-mois-votre-tableau-de-bord.html",
+   "cible": "images-module-1d/images-module-14-F14.10-tva-du-mois-votre-tableau-de-bord.html"
+  },
+  {
+   "page": "images-module-1d/images-module-14-F14.9-types-de-charge-montres-au-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "copie de images-module-14/F14.9-types-de-charge-montres-au-comptable.html",
+   "cible": "images-module-1d/images-module-14-F14.9-types-de-charge-montres-au-comptable.html"
+  },
+  {
+   "page": "images-module-1d/images-module-17-F17.12-E14.1-charges-expert-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "copie de images-module-17/F17.12-E14.1-charges-expert-comptable.html",
+   "cible": "images-module-1d/images-module-17-F17.12-E14.1-charges-expert-comptable.html"
+  },
+  {
+   "page": "images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "copie de images-module-17/F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html",
+   "cible": "images-module-1d/images-module-17-F17.12-F14.10-tva-du-mois-votre-tableau-de-bord.html"
+  },
+  {
+   "page": "images-module-1d/images-module-17-F17.12-F14.9-types-de-charge-montres-au-comptable.html",
+   "occurrences": 2,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "copie de images-module-17/F17.12-F14.9-types-de-charge-montres-au-comptable.html",
+   "cible": "images-module-1d/images-module-17-F17.12-F14.9-types-de-charge-montres-au-comptable.html"
+  },
+  {
+   "page": "images-module-20/F20.2-E10.1-ajouter-une-charge-carburant-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20/F20.2-E10.1-ajouter-une-charge-carburant-pieces.html"
+  },
+  {
+   "page": "images-module-20/F20.2-E10.2-ajouter-une-charge-etablissement-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20/F20.2-E10.2-ajouter-une-charge-etablissement-pieces.html"
+  },
+  {
+   "page": "images-module-20/F20.2-E4.12-charges-fournisseur-de-la-societe-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20/F20.2-E4.12-charges-fournisseur-de-la-societe-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-article-283-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-article-283-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-bien-union-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-bien-union-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-cadeau-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-cadeau-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-debits-et-immobilisation-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-debits-et-immobilisation-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-hotel-en-deplacement-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-hotel-en-deplacement-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-ligne-mixte-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-ligne-mixte-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-saint-martin-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-saint-martin-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-service-hors-de-france-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-service-hors-de-france-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-sous-traitance-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-E10.1-ajouter-une-charge-sous-traitance-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-F10.13-ajouter-une-charge-autoliquidation-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-F10.13-ajouter-une-charge-autoliquidation-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-F10.8-ajouter-une-charge-taux-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-F10.8-ajouter-une-charge-taux-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-F10.9-ajouter-une-charge-nature-de-la-ligne-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-F10.9-ajouter-une-charge-nature-de-la-ligne-pieces.html"
+  },
+  {
+   "page": "images-module-20b/F20b.1-F4.12-charges-aide-du-fournisseur-pieces.html",
+   "occurrences": 1,
+   "textes": [
+    "Véhicule de tourisme (achat, location, entretien)"
+   ],
+   "facon": "claude",
+   "cible": "images-module-20b/F20b.1-F4.12-charges-aide-du-fournisseur-pieces.html"
+  }
+ ],
+ "P1": [
+  {
+   "page": "images-module-06/E6.3-encaisser-titres-restaurant-et-date.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-06-E6.3-encaisser-titres-restaurant-et-date.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-06-E6.3-encaisser-titres-restaurant-et-date.html se corrige"
+  },
+  {
+   "page": "images-module-06/E6.3-fiche-facture-acomptes-deduits.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-06-E6.3-fiche-facture-acomptes-deduits.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-06-E6.3-fiche-facture-acomptes-deduits.html se corrige"
+  },
+  {
+   "page": "images-module-07/E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html se corrige"
+  },
+  {
+   "page": "images-module-07/E7.6-fiche-facture-envois.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-07-E7.6-fiche-facture-envois.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-07-E7.6-fiche-facture-envois.html se corrige"
+  },
+  {
+   "page": "images-module-07/N7.3-modele-envoi-d-une-facture.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "claude",
+   "cible": "images-module-07/N7.3-modele-envoi-d-une-facture.html"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-facture-chantier.html",
+   "occurrences": 3,
+   "textes": [
+    "ACC-RRN-2027-000019",
+    "REC-RRN-00118"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-08-E8.4-fiche-facture-chantier.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-08-E8.4-fiche-facture-chantier.html se corrige"
+  },
+  {
+   "page": "images-module-08/E8.4-fiche-facture-retenue-echue.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-RRN-00051"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html se corrige"
+  },
+  {
+   "page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/C9.1-annuler-et-refaire-fenetre.html"
+  },
+  {
+   "page": "images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html"
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-refusee-par-la-conversion.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html se corrige"
+  },
+  {
+   "page": "images-module-09/E9.3-fiche-facture-rejetee.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "copie de images-module-09/C9.1-facture-rejetee-annuler-et-refaire.html",
+   "cible": "images-module-09/E9.3-fiche-facture-rejetee.html"
+  },
+  {
+   "page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.7-redeposer-code-de-routage-vide.html"
+  },
+  {
+   "page": "images-module-09/N9.7-redeposer-la-facture-rejetee.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.7-redeposer-la-facture-rejetee.html"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.3-encaisser-titres-restaurant-et-date.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-06-E6.3-encaisser-titres-restaurant-et-date.html"
+  },
+  {
+   "page": "images-module-1d/images-module-06-E6.3-fiche-facture-acomptes-deduits.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-06-E6.3-fiche-facture-acomptes-deduits.html"
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-07-E7.6-facture-envoyer-par-e-mail-premier-envoi.html"
+  },
+  {
+   "page": "images-module-1d/images-module-07-E7.6-fiche-facture-envois.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-07-E7.6-fiche-facture-envois.html"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.4-fiche-facture-chantier.html",
+   "occurrences": 3,
+   "textes": [
+    "ACC-RRN-2027-000019",
+    "REC-RRN-00118"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-08-E8.4-fiche-facture-chantier.html"
+  },
+  {
+   "page": "images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-RRN-00051"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-08-E8.4-fiche-facture-retenue-echue.html"
+  },
+  {
+   "page": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-09-E9.3-fiche-facture-refusee-par-la-conversion.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-nouveau-lien.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-nouveau-lien.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-fiche-facture-remboursement-a-noter.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-remboursement-a-noter.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-trop-percu.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-compte-non-branche.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-compte-non-branche.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-rien-a-payer.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-rien-a-payer.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.3-facture-envoyer-par-e-mail-lien.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.3-facture-envoyer-par-e-mail-lien.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+  },
+  {
+   "page": "images-module-23/E23.1-fiche-facture-contestation.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.1-fiche-facture-contestation.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.1-fiche-facture-fenetre-lien-cree.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-lien-cree.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.1-fiche-facture-fenetre-nouveau-lien.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-nouveau-lien.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.1-fiche-facture-fenetre-nouveau-lien.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.1-fiche-facture-paiement-en-attente.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-attente.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.1-fiche-facture-paiement-en-ligne-recu.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.1-fiche-facture-paiement-en-ligne-recu.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.1-fiche-facture-remboursement-a-noter.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-fiche-facture-remboursement-a-noter.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.1-fiche-facture-remboursement-a-noter.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.1-lien-de-paiement-refus-compte-non-branche.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-compte-non-branche.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-compte-non-branche.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.1-lien-de-paiement-refus-rien-a-payer.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-rien-a-payer.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.1-lien-de-paiement-refus-rien-a-payer.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.2-modele-envoi-payer-en-ligne.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.2-modele-envoi-payer-en-ligne.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.3-facture-envoyer-par-e-mail-lien.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.3-facture-envoyer-par-e-mail-lien.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.3-facture-envoyer-par-e-mail-lien.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.6-menu-etablissement-paiement-en-ligne.html",
+   "occurrences": 1,
+   "textes": [
+    "REC-MTR-00665"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html se corrige"
+  },
+  {
+   "page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "claude",
+   "cible": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne-fenetre.html"
+  },
+  {
+   "page": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne.html",
+   "occurrences": 2,
+   "textes": [
+    "REC-MTR-00665",
+    "REC-MTR-00671"
+   ],
+   "facon": "claude",
+   "cible": "images-module-23/N23.13-contre-passer-un-paiement-en-ligne.html"
+  }
+ ],
+ "P4a": [
+  {
+   "page": "images-module-09-exemples/X9.7-refuser-doublon.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09-exemples/X9.7-refuser-doublon.html"
+  },
+  {
+   "page": "images-module-09/C9.1-annuler-et-refaire-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/C9.1-annuler-et-refaire-fenetre.html"
+  },
+  {
+   "page": "images-module-09/C9.3-tout-rattraper.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/C9.3-tout-rattraper.html"
+  },
+  {
+   "page": "images-module-09/N9.1-ajouter-un-code-de-routage.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.1-ajouter-un-code-de-routage.html"
+  },
+  {
+   "page": "images-module-09/N9.1-declarer-la-taille.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.1-declarer-la-taille.html"
+  },
+  {
+   "page": "images-module-09/N9.4-contester-la-facture.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.4-contester-la-facture.html"
+  },
+  {
+   "page": "images-module-09/N9.4-refuser-la-facture.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.4-refuser-la-facture.html"
+  },
+  {
+   "page": "images-module-09/N9.5-attribuer.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.5-attribuer.html"
+  },
+  {
+   "page": "images-module-09/N9.6-rectifier-la-periode.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.6-rectifier-la-periode.html"
+  },
+  {
+   "page": "images-module-09/N9.7-redeposer-code-de-routage-vide.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.7-redeposer-code-de-routage-vide.html"
+  },
+  {
+   "page": "images-module-09/N9.7-redeposer-la-facture-rejetee.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.7-redeposer-la-facture-rejetee.html"
+  },
+  {
+   "page": "images-module-09/N9.7-retransmettre-la-facture-refusee.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.7-retransmettre-la-facture-refusee.html"
+  },
+  {
+   "page": "images-module-09/N9.8-tout-transmettre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-09/N9.8-tout-transmettre.html"
+  },
+  {
+   "page": "images-module-10/E10.3-regime-sans-tva-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.3-regime-sans-tva-fenetre.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.3-regime-sans-tva-fenetre.html se corrige"
+  },
+  {
+   "page": "images-module-10/E10.5-noter-une-echeance.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.5-noter-une-echeance.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-10-E10.5-noter-une-echeance.html se corrige"
+  },
+  {
+   "page": "images-module-10/N10.1-noter-une-ca3-credit.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.1-noter-une-ca3-credit.html"
+  },
+  {
+   "page": "images-module-10/N10.1-noter-une-ca3-nouvelle-note.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.1-noter-une-ca3-nouvelle-note.html"
+  },
+  {
+   "page": "images-module-10/N10.1-noter-une-ca3-refus-26-27.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.1-noter-une-ca3-refus-26-27.html"
+  },
+  {
+   "page": "images-module-10/N10.1-noter-une-ca3-refus-date.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.1-noter-une-ca3-refus-date.html"
+  },
+  {
+   "page": "images-module-10/N10.1-noter-une-ca3-refus-due-et-credit.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.1-noter-une-ca3-refus-due-et-credit.html"
+  },
+  {
+   "page": "images-module-10/N10.1-noter-une-ca3-sous-le-seuil.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.1-noter-une-ca3-sous-le-seuil.html"
+  },
+  {
+   "page": "images-module-10/N10.1-noter-une-ca3-tva-due.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.1-noter-une-ca3-tva-due.html"
+  },
+  {
+   "page": "images-module-10/N10.2-fenetre-noter-la-decision.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.2-fenetre-noter-la-decision.html"
+  },
+  {
+   "page": "images-module-10/N10.2-fenetre-parts-differentes.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.2-fenetre-parts-differentes.html"
+  },
+  {
+   "page": "images-module-10/N10.2-fenetre-periode-sans-la-part.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.2-fenetre-periode-sans-la-part.html"
+  },
+  {
+   "page": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.3-fenetre-corriger-avec-un-motif.html"
+  },
+  {
+   "page": "images-module-10/N10.3-fenetre-previsionnel.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.3-fenetre-previsionnel.html"
+  },
+  {
+   "page": "images-module-10/N10.5-fichier-illisible.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.5-fichier-illisible.html"
+  },
+  {
+   "page": "images-module-10/N10.5-importer-un-releve.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.5-importer-un-releve.html"
+  },
+  {
+   "page": "images-module-10/N10.5-partager-avec-mon-cabinet.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.5-partager-avec-mon-cabinet.html"
+  },
+  {
+   "page": "images-module-10/N10.5-releve-deja-importe.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-10/N10.5-releve-deja-importe.html"
+  },
+  {
+   "page": "images-module-11/C11.5-exercice-en-cours-a-l-arrivee.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/C11.5-exercice-en-cours-a-l-arrivee.html"
+  },
+  {
+   "page": "images-module-11/N11.1-changer-la-tenue.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.1-changer-la-tenue.html"
+  },
+  {
+   "page": "images-module-11/N11.1-reprendre-l-exercice.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.1-reprendre-l-exercice.html"
+  },
+  {
+   "page": "images-module-13/E13.1-liaison-et-partage-code-de-double-authentification.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.1-liaison-et-partage-code-de-double-authentification.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-13-E13.1-liaison-et-partage-code-de-double-authentification.html se corrige"
+  },
+  {
+   "page": "images-module-13/E13.2-ajouter-une-personne.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-13-E13.2-ajouter-une-personne.html se corrige"
+  },
+  {
+   "page": "images-module-13/E13.2-declarer-un-autre-expert-comptable.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html se corrige"
+  },
+  {
+   "page": "images-module-13/E13.2-designer-un-autre-cabinet.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html se corrige"
+  },
+  {
+   "page": "images-module-13/E13.2-fin-du-lien.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.2-fin-du-lien.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-13-E13.2-fin-du-lien.html se corrige"
+  },
+  {
+   "page": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+  },
+  {
+   "page": "images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html"
+  },
+  {
+   "page": "images-module-17/N17.7-lettre-de-mission-signature-du-client.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/N17.7-lettre-de-mission-signature-du-client.html"
+  },
+  {
+   "page": "images-module-17/N17.8-accord-sur-la-ca3-compte-et-montant.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/N17.8-accord-sur-la-ca3-compte-et-montant.html"
+  },
+  {
+   "page": "images-module-17/N17.8-accord-sur-la-ca3-paiement-partiel.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/N17.8-accord-sur-la-ca3-paiement-partiel.html"
+  },
+  {
+   "page": "images-module-17/N17.8-accord-sur-la-ca3-sans-compte.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/N17.8-accord-sur-la-ca3-sans-compte.html"
+  },
+  {
+   "page": "images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/N17.8-accord-sur-une-rectificative-a-la-baisse.html"
+  },
+  {
+   "page": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/N17.8-ajouter-un-compte-de-paiement-des-impots.html"
+  },
+  {
+   "page": "images-module-17/Q17.7-arreter-les-comptes-option-a.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-17/Q17.7-arreter-les-comptes-option-a.html"
+  },
+  {
+   "page": "images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-1c/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-1c/images-module-25-N25.20-opposition-en-cours-administrateur.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "copie de images-module-25/N25.20-opposition-en-cours-administrateur.html",
+   "cible": "images-module-1c/images-module-25-N25.20-opposition-en-cours-administrateur.html"
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-contester-la-facture.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-09-N9.4-contester-la-facture.html"
+  },
+  {
+   "page": "images-module-1d/images-module-09-N9.4-refuser-la-facture.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-09-N9.4-refuser-la-facture.html"
+  },
+  {
+   "page": "images-module-1d/images-module-09-exemples-X9.7-refuser-doublon.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "copie de images-module-09-exemples/X9.7-refuser-doublon.html",
+   "cible": "images-module-1d/images-module-09-exemples-X9.7-refuser-doublon.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.3-regime-sans-tva-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.3-regime-sans-tva-fenetre.html"
+  },
+  {
+   "page": "images-module-1d/images-module-10-E10.5-noter-une-echeance.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-10-E10.5-noter-une-echeance.html"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.1-liaison-et-partage-code-de-double-authentification.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.1-liaison-et-partage-code-de-double-authentification.html"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.2-ajouter-une-personne.html"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.2-declarer-un-autre-expert-comptable.html"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.2-designer-un-autre-cabinet.html"
+  },
+  {
+   "page": "images-module-1d/images-module-13-E13.2-fin-du-lien.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-13-E13.2-fin-du-lien.html"
+  },
+  {
+   "page": "images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "copie de images-module-17/N17.10-noter-un-depot-fenetre-expert-comptable-declare.html",
+   "cible": "images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-expert-comptable-declare.html"
+  },
+  {
+   "page": "images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-proprietaire.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "copie de images-module-17/N17.10-noter-un-depot-fenetre-proprietaire.html",
+   "cible": "images-module-1d/images-module-17-N17.10-noter-un-depot-fenetre-proprietaire.html"
+  },
+  {
+   "page": "images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-22-N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html"
+  },
+  {
+   "page": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html"
+  },
+  {
+   "page": "images-module-1d/images-module-25-N25.20-opposition-en-cours-administrateur.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "copie de images-module-25/N25.20-opposition-en-cours-administrateur.html",
+   "cible": "images-module-1d/images-module-25-N25.20-opposition-en-cours-administrateur.html"
+  },
+  {
+   "page": "images-module-21/N21.6-effacer-un-exercice-annee-fausse.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-21/N21.6-effacer-un-exercice-annee-fausse.html"
+  },
+  {
+   "page": "images-module-21/N21.6-effacer-un-exercice.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-21/N21.6-effacer-un-exercice.html"
+  },
+  {
+   "page": "images-module-21/N21.8-effacer-maintenant.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-21/N21.8-effacer-maintenant.html"
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.3-creer-un-jeton-administrateur-365-jours.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-aucune-case.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.3-creer-un-jeton-aucune-case.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-cases-grisees.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.3-creer-un-jeton-cases-grisees.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-premier-jeton.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.3-creer-un-jeton-premier-jeton.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-proprietaire-sans-vente.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.3-creer-un-jeton-proprietaire-sans-vente.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.3-creer-un-jeton-refus-du-nom.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.3-creer-un-jeton-refus-du-nom.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-avec-identifiant.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.7-adresse-avec-identifiant.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-reseau-interne.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.7-adresse-reseau-interne.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.7-adresse-sans-https.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.7-adresse-sans-https.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.7-ajouter-une-adresse.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.7-ajouter-une-adresse.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-22/N22.7-changer-le-secret.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-22/N22.7-changer-le-secret.html",
+   "exclue": "partie 22 (API refusée)"
+  },
+  {
+   "page": "images-module-24/E24.5-fermer-un-etablissement-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-24-E24.5-fermer-un-etablissement-fenetre.html se corrige"
+  },
+  {
+   "page": "images-module-24/E24.5-rouvrir-un-etablissement-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-24-E24.5-rouvrir-un-etablissement-fenetre.html se corrige"
+  },
+  {
+   "page": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.10-changer-votre-formule-fenetre.html"
+  },
+  {
+   "page": "images-module-24/N24.10-changer-votre-formule-formule-propre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.10-changer-votre-formule-formule-propre.html"
+  },
+  {
+   "page": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html"
+  },
+  {
+   "page": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.10-prendre-plus-de-factures-a-l-annee.html"
+  },
+  {
+   "page": "images-module-24/N24.13-passer-a-l-annee-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.13-passer-a-l-annee-fenetre.html"
+  },
+  {
+   "page": "images-module-24/N24.13-revenir-au-mois-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.13-revenir-au-mois-fenetre.html"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-carte.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.3-fenetre-carte.html"
+  },
+  {
+   "page": "images-module-24/N24.3-fenetre-prelevement-sepa.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.3-fenetre-prelevement-sepa.html"
+  },
+  {
+   "page": "images-module-24/N24.3-regler-maintenant-choix.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.3-regler-maintenant-choix.html"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-a-l-annee.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.4-resilier-a-l-annee.html"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-date-future.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.4-resilier-date-future.html"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.4-resilier-fenetre.html"
+  },
+  {
+   "page": "images-module-24/N24.4-resilier-refus-nom.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.4-resilier-refus-nom.html"
+  },
+  {
+   "page": "images-module-24/N24.5-reactiver-fenetre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-24/N24.5-reactiver-fenetre.html"
+  },
+  {
+   "page": "images-module-25/N25.14-changer-le-role.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.14-changer-le-role.html"
+  },
+  {
+   "page": "images-module-25/N25.14-desactiver-dernier-administrateur.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.14-desactiver-dernier-administrateur.html"
+  },
+  {
+   "page": "images-module-25/N25.14-desactiver.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.14-desactiver.html"
+  },
+  {
+   "page": "images-module-25/N25.14-inviter.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.14-inviter.html"
+  },
+  {
+   "page": "images-module-25/N25.14-trop-de-gestes-graves.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.14-trop-de-gestes-graves.html"
+  },
+  {
+   "page": "images-module-25/N25.15-signer-le-modele.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.15-signer-le-modele.html"
+  },
+  {
+   "page": "images-module-25/N25.16-avoir-de-piliqi.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.16-avoir-de-piliqi.html"
+  },
+  {
+   "page": "images-module-25/N25.19-assistance-aucune.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.19-assistance-aucune.html"
+  },
+  {
+   "page": "images-module-25/N25.20-opposition-cabinet.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "cabinet",
+   "cible": "images-module-25/N25.20-opposition-cabinet.html"
+  },
+  {
+   "page": "images-module-25/N25.20-opposition-en-cours-administrateur.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.20-opposition-en-cours-administrateur.html"
+  },
+  {
+   "page": "images-module-25/N25.20-opposition-en-cours.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.20-opposition-en-cours.html"
+  },
+  {
+   "page": "images-module-25/N25.20-opposition-transfert-en-cours.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.20-opposition-transfert-en-cours.html"
+  },
+  {
+   "page": "images-module-25/N25.21-ecrire-formule-propre.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.21-ecrire-formule-propre.html"
+  },
+  {
+   "page": "images-module-25/N25.21-geste-formule-propre-en-attente.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.21-geste-formule-propre-en-attente.html"
+  },
+  {
+   "page": "images-module-25/N25.7-geste-en-attente.html",
+   "occurrences": 1,
+   "textes": [
+    "Sans double authentification, PILIQI demande votre mot de passe."
+   ],
+   "facon": "claude",
+   "cible": "images-module-25/N25.7-geste-en-attente.html"
+  }
+ ],
+ "P8": [
+  {
+   "page": "images-module-11/N11.5-balance-ecart.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.5-balance-ecart.html"
+  },
+  {
+   "page": "images-module-11/N11.5-balance-un-etablissement.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.5-balance-un-etablissement.html"
+  },
+  {
+   "page": "images-module-11/N11.5-balance.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.5-balance.html"
+  },
+  {
+   "page": "images-module-11/N11.7-affecter-a-classer.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.7-affecter-a-classer.html"
+  },
+  {
+   "page": "images-module-11/N11.7-affecter-parts-differentes.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.7-affecter-parts-differentes.html"
+  },
+  {
+   "page": "images-module-11/N11.7-affecter-une-operation.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.7-affecter-une-operation.html"
+  },
+  {
+   "page": "images-module-11/N11.7-banque-lecture-seule.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.7-banque-lecture-seule.html"
+  },
+  {
+   "page": "images-module-11/N11.7-banque-operations-a-affecter.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.7-banque-operations-a-affecter.html"
+  },
+  {
+   "page": "images-module-11/N11.7-contre-passer-l-affectation.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.7-contre-passer-l-affectation.html"
+  },
+  {
+   "page": "images-module-11/N11.7-remboursements-a-rapprocher.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-11/N11.7-remboursements-a-rapprocher.html"
+  },
+  {
+   "page": "images-module-11/index.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "galerie",
+   "cible": "images-module-11/index.html",
+   "exclue": "page du lot W15"
+  },
+  {
+   "page": "images-module-16/F16.12-affecter-mettre-en-attente.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-16/F16.12-affecter-mettre-en-attente.html"
+  },
+  {
+   "page": "images-module-1c/images-module-11-N11.7-banque-lecture-seule.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "copie de images-module-11/N11.7-banque-lecture-seule.html",
+   "cible": "images-module-1c/images-module-11-N11.7-banque-lecture-seule.html"
+  },
+  {
+   "page": "images-module-1d/images-module-11-N11.7-banque-lecture-seule.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "copie de images-module-11/N11.7-banque-lecture-seule.html",
+   "cible": "images-module-1d/images-module-11-N11.7-banque-lecture-seule.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html"
+  },
+  {
+   "page": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html"
+  },
+  {
+   "page": "images-module-23/E23.7-affecter-versement-du-prestataire-attente.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-attente.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.7-affecter-versement-du-prestataire-charge.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-charge.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.7-affecter-versement-du-prestataire-choix.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.7-affecter-versement-du-prestataire-choix.html se corrige"
+  },
+  {
+   "page": "images-module-23/E23.7-banque-versements-du-prestataire.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "part",
+   "cible": "images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html",
+   "exclue": "écran de la maquette unique : sa page à part images-module-1d/images-module-23-E23.7-banque-versements-du-prestataire.html se corrige"
+  },
+  {
+   "page": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html",
+   "occurrences": 1,
+   "textes": [
+    "4674"
+   ],
+   "facon": "claude",
+   "cible": "images-module-23/N23.10-banque-versement-du-compte-de-la-societe.html"
+  }
+ ]
+}

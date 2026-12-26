@@ -1,0 +1,182 @@
+{
+ "partie": "cabinet/honoraires-a-facturer",
+ "ecrans": [
+  {
+   "code": "N17.5",
+   "galerie": "N17.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.5-honoraires-a-facturer-liste.html",
+     "titre": "Honoraires à facturer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.5-honoraires-emettre-une-facture.html",
+     "titre": "Honoraires · émettre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures.html",
+     "titre": "Honoraires · cinq factures émises · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.5-honoraires-lecture-sans-droit-de-vendre.html",
+     "titre": "Honoraires · lecture sans droit de vendre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.5-honoraires-mettre-de-cote.html",
+     "titre": "Honoraires · mettre de côté",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Honoraires à facturer",
+     "À émettre · 6 lignes",
+     "Émises à l’instant · 5 factures",
+     "À émettre · 1 ligne"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "Période",
+       "Nature",
+       "Montant HT",
+       "État",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "À émettre · 6 lignesDossierPériodeNatureMontant HTÉtat0427 Atelier Moreldécembre 2027Forfait mensuel890,00 €PrêteÉmettreMettre de côté0512 H",
+     "Émises à l’instant · 5 facturesDossierPériodeNatureMontant HTÉtat0427 Atelier Moreldécembre 2027Forfait mensuel890,00 €ÉmiseFAC-CAB-2027-000",
+     "À émettre · 1 ligneDossierPériodeNatureMontant HTÉtat0641 Mobile Expressnovembre 2027Temps passé · 6,5 h à 92,00 €598,00 €À préciserÉmettreM",
+     "À émettre · 6 lignesDossierPériodeNatureMontant HTÉtat0427 Atelier Moreldécembre 2027Forfait mensuel890,00 €Prête0512 Hôtel des Tilleulsdéce"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Émettre la facture d’honoraires",
+     "intitules": [
+      "Émettre la facture d’honoraires"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [
+      [
+       "Client",
+       "Atelier Morel"
+      ],
+      [
+       "Lignes",
+       "Honoraires de décembre 2027 · forfait mensuel"
+      ],
+      [
+       "Montant HT",
+       "890,00 €"
+      ],
+      [
+       "TVA 20 %",
+       "178,00 €"
+      ],
+      [
+       "Montant TTC",
+       "1 068,00 €"
+      ],
+      [
+       "Série",
+       "FAC"
+      ]
+     ],
+     "cartes": []
+    },
+    {
+     "titre": "Mettre de côté",
+     "intitules": [
+      "Mettre de côté"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Motif",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Mettre de côté",
+     "sorte": "affiche",
+     "cible": "N17.5 · Honoraires · mettre de côté",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Émettre",
+     "sorte": "affiche",
+     "cible": "N17.5 · Honoraires · émettre",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Émettre les 5 factures prêtes",
+     "sorte": "affiche",
+     "cible": "N17.5 · Honoraires · cinq factures émises · PILIQI",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.5-honoraires-a-facturer-liste.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.5-honoraires-emettre-une-facture.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.5-honoraires-emettre-une-facture.html"
+    },
+    {
+     "libelle": "Mettre de côté",
+     "sorte": "affiche",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.5-honoraires-mettre-de-cote.html"
+    },
+    {
+     "libelle": "Émettre la facture",
+     "sorte": "affiche",
+     "cible": "N17.5 · Honoraires à facturer",
+     "partie_cible": "cabinet/honoraires-a-facturer",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.5-honoraires-emettre-une-facture.html"
+    }
+   ]
+  }
+ ]
+}

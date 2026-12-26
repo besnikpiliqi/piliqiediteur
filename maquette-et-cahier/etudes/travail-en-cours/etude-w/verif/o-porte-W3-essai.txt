@@ -1,0 +1,3 @@
+W3 : 1 pages ; 0 problèmes ; 2 avertissements ; base 7464d804 ; comptes api 0, bande-ecran 0, calculs 0, cellule-etat 0, compteurs 16, contraste 0, dates-calculees 0, dates 0, documents 0, dossiers 0, etablissements 0, etats 0, filtre-couleur 0, identifiants 0, ordre-annonce 0, ordre 0, par-page 0, personnes 0, stripe 0, totaux 28 (avant : porte-C)
+  à relire essai sur 1 page(s) du lot seulement (--pages)
+  à relire fichiers changés des lots AB1 (1), dessinés en même temps (leur porte les vérifie)

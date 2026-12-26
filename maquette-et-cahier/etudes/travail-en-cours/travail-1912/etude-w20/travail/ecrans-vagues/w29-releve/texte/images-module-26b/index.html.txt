@@ -1,0 +1,413 @@
+Défauts de dessin · images
+Derniers défauts des images · corrections et ajouts
+31 pages, 124 images au facteur 2 (modes clair et sombre, 1 280 px et 390 px), plus 60 images « Tel qu'il est » : 24 corrections proposées, 6 ajouts et 1 écran nouveau. Les pages « modifiées » de chaque partie sont corrigées sur place dans leur dossier ; ce dossier garde une page par cas, avec son avant. Le détail, la liste des 92 pages de F14.11a et les règles citées sont dans LISEZMOI.md .
+Corrections proposées
+F14.11b · Identité de la société (écran 100) : le type d'activité
+F16.10 · Dr A. K. · Échanges (écran 141)
+F26.22 · Membres et équipes · équipes des dossiers
+F26.22 · Fiche du dossier 0655 · Équipe du dossier
+F26.22 · Membres et équipes · membres
+F26.22 · Équipe du dossier (fenêtre, N13.2)
+F26.22 · Accueil du propriétaire · « Mon rôle »
+F26.22 · Dossiers · état et rôle
+F26.22 · Synthèse du dossier 0655 · Équipe du dossier
+F26.22 · Juridique · portefeuille
+F26.22 · Dossier 0655 · « Votre rôle dans ce dossier »
+F26.22 · Fiche de Paul R. · Rôles dans les dossiers
+F26.22 · Retirer Paul R. · ses rôles à reprendre
+F26.22 · Accueil de Paul R. · chef de mission
+F26.22 · Télécharger les documents · liste des clients de Paul R.
+F26.22 · À faire de Paul R. · dossier 0655
+F26.22 · Journal des dossiers lu par Paul R.
+F26.22 · Échéancier de Paul R.
+F26.22 · Dossiers vus par Inès B. · pastille d'équipe
+F26.22 · Menu « Mes dossiers » de Paul R.
+F26.22 · Dossier 0731 · Équipe du dossier
+F26.22 · Dossier 0731 · Échanges au lien terminé
+F26.22 · TVA du dossier 0731 vue par Paul R.
+F26.22 · Menu « Mes dossiers » d'Inès B.
+Ajouts
+F14.11a · Partie 16 · Synthèse du dossier 0427
+F14.11a · Partie 17 · TVA du dossier 0427
+F14.11a · Partie 18 · Paie et DSN du dossier 0427
+F14.11a · Partie 23 · Banque du dossier 0427
+F14.11a · Partie 26 · Fiche du dossier 0427
+F18.19 · Paie et DSN · « Saisir l'écriture de paie »
+Écrans nouveaux
+F18.19 · Saisir l'écriture de paie (N18.8)
+Corrections proposées
+Écrans dessinés que les règles rendent faux, corrigés dans la page ; la ligne « Changé » ou « Correction proposée » de la bande cite la règle. Chaque page se compare à son image « Tel qu'il est ».
+F14.11b · Identité de la société (écran 100) : le type d'activité
+Correction proposée F14.11b-identite-type-d-activite
+« Commerce ou atelier » devient « Entreprise » (inscription-et-verification.md l. 60 à 63). Même valeur dans E7.9, E8.7, F8.1, E9.9 et E14.4, sur place. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F14.11b-identite-type-d-activite
+Clair · 1280 px
+Clair · 390 px
+F16.10 · Dr A. K. · Échanges (écran 141)
+Correction proposée F16.10-echanges-dossier-non-relie
+Plus de relevés « catégorisés automatiquement » : la banque entre par l'import et chaque classement est validé (production-comptable-du-cabinet.md l. 26 ; comptabilite.md l. 90). Le bloc du lien devient celui de R16.1 : demande reçue, « Accepter » et « Refuser ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F16.10-echanges-dossier-non-relie
+Clair · 1280 px
+Clair · 390 px
+Dossier · refuser la demande de lien
+Nouveau N16.10-refus-demande-lien-dr-k
+confirmation du refus de la demande du Dr A. K., délai de 7 × 24 heures Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossier · demande refusée
+Nouveau N16.10-refus-demande-lien-dr-k-apres
+dossier 0388 « Demande refusée », date du nouveau délai Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F26.22 · Membres et équipes · équipes des dossiers
+Correction proposée F26.22-R13.4-equipes-des-dossiers
+Dossier 0655 : le chef de mission est Paul R., Claire D. restant signataire (equipe-du-cabinet.md l. 25). Dossier 0731 au lien terminé : son équipe reste au cabinet, Claire D. signataire, Paul R. chef de mission, Inès B. collaboratrice (equipe-du-cabinet.md l. 66). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R13.4-equipes-des-dossiers
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Fiche du dossier 0655 · Équipe du dossier
+Correction proposée F26.22-F26.2-fiche-collaboratrice-troc-multimedia
+Même correction dans le bloc « Équipe du dossier » et la pastille d'équipe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-F26.2-fiche-collaboratrice-troc-multimedia
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Membres et équipes · membres
+Correction proposée F26.22-R13.4-membres
+Rôles recomptés d'après les équipes corrigées : Claire D. signataire de 7 dossiers et chef de mission de 1 ; Paul R. chef de mission de 7 (0731 comprise) et signataire de 1 ; Inès B. collaboratrice de 7. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R13.4-membres
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Équipe du dossier (fenêtre, N13.2)
+Correction proposée F26.22-N13.2-equipe-du-dossier
+Les lignes 0655 (chef de mission Paul R.) et 0731 (équipe du lien terminé) du tableau d'arrière-plan (deux autres pages N13.2 : mêmes lignes, sans avant et après). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-N13.2-equipe-du-dossier
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Accueil du propriétaire · « Mon rôle »
+Correction proposée F26.22-R13.1-accueil-proprietaire
+Dossier 0655 : « Signataire » seul (18 pages qui reprennent cette ligne : liste dans le LISEZMOI). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R13.1-accueil-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Accueil · revue de la vigilance
+Nouveau N26.22-revue-annuelle-vigilance-dossier
+revue annuelle de la vigilance du dossier 0427 : décision de garder la mission Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil · vigilance revue
+Nouveau N26.22-revue-annuelle-vigilance-dossier-apres
+ligne « 1 vigilance à revoir » retirée de « Mes signatures » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil · noter la date de fin de relation
+Nouveau N26.22-noter-date-fin-relation-avec-client
+date de fin de la relation avec Café Rivoli, conservation de la vigilance Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Accueil · date de fin notée
+Nouveau N26.22-noter-date-fin-relation-avec-client-apres
+ligne retirée de l'« À faire », compteurs à jour Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Administration de la société · Comptes
+Nouveau N26.22-administration-societe-cabinet-page-comptes
+page « Comptes » de la société du cabinet : les membres du cabinet, « Transmettre la propriété » seul Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F26.22 · Dossiers · état et rôle
+Correction proposée F26.22-R13.3-dossiers-proprietaire
+Dossier 0655 : « Signataire » seul, pastille d'équipe CD PR IB ; dossier 0731 : pastille CD PR IB (R13.3-nouveau-dossier et R24.1 : même ligne, sans avant et après). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R13.3-dossiers-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Dossiers · retirer une invitation
+Nouveau N26.22-retrait-invitation-ou-demande-rattachement-envoy
+confirmation du retrait de l'invitation envoyée à SARL Boulangerie des Quais Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Dossiers · invitation retirée
+Nouveau N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres
+invitation sortie de la liste, dossier 0719 « Non lié », filtres à jour Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+F26.22 · Synthèse du dossier 0655 · Équipe du dossier
+Correction proposée F26.22-R16.1-synthese-tenue-dans-piliqi
+Chef de mission : Paul R. (R16.2 et F18.2 : même bloc, sans avant et après). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R16.1-synthese-tenue-dans-piliqi
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Juridique · portefeuille
+Correction proposée F26.22-R18.4-juridique-portefeuille-signataire
+Dossier 0655, colonne « Votre rôle » : « Signataire » seul. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R18.4-juridique-portefeuille-signataire
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Dossier 0655 · « Votre rôle dans ce dossier »
+Correction proposée F26.22-N18.1-cabinet-le-depot-remplace-le-precedent
+Claire D. : « Signataire » seul (N18.3 ×2 et R18.3 : même ligne, sans avant et après). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-N18.1-cabinet-le-depot-remplace-le-precedent
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Fiche de Paul R. · Rôles dans les dossiers
+Correction proposée F26.22-N13.1-fiche-d-un-membre
+Paul R. est aussi chef de mission du dossier 0655 et du dossier 0731 au lien terminé, d'après « Équipes des dossiers » (la fiche d'un membre radié a les mêmes lignes, sans avant et après). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-N13.1-fiche-d-un-membre
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Retirer Paul R. · ses rôles à reprendre
+Correction proposée F26.22-N13.3-retirer-un-membre
+La fenêtre compte huit dossiers : 0655 et 0731 s'ajoutent. Un remplaçant qui a déjà un rôle dans le dossier le quitte pour celui qu'il reprend, et la ligne dit le rôle qui reste vide (equipe-du-cabinet.md l. 25) ; la règle du retrait cite la l. 52. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-N13.3-retirer-un-membre
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Accueil de Paul R. · chef de mission
+Correction proposée F26.22-R13.2-accueil-chef-de-mission
+Troc Multimédia entre dans ses dossiers : menu, lignes 0655 et 0731 (lien terminé) dans « Mes dossiers » (8 dossiers) et chiffres du haut de page ; la citation du retrait de « Reversement aux déposants » ajoute production-comptable-du-cabinet.md l. 30. L'exemple « dossier hors de l'équipe de Paul R. » disparaît de la bande (la page de la partie 18 reprend les mêmes données, sans avant et après). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R13.2-accueil-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Télécharger les documents · liste des clients de Paul R.
+Correction proposée F26.22-R14.4-clients-du-membre
+La liste suit ses rôles : 0641 signataire ; 0427, 0512, 0633, 0655 et 0702 chef de mission (elle le disait collaborateur comptable de 0633 et 0655) ; 0731, au lien terminé, n'a plus rien à télécharger (equipe-du-cabinet.md l. 66) et n'y figure pas ; le menu le compte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R14.4-clients-du-membre
+Clair · 1280 px
+Clair · 390 px
+F26.22 · À faire de Paul R. · dossier 0655
+Correction proposée F26.22-R15.2-a-faire-borne-au-role
+Quatre lignes de Troc Multimédia entrent dans son « À faire » (29 actions). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R15.2-a-faire-borne-au-role
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Journal des dossiers lu par Paul R.
+Correction proposée F26.22-R16.7-journal-des-dossiers-membre
+Le dossier cité comme « sans rôle » devient 0719 ; le menu compte 0655. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R16.7-journal-des-dossiers-membre
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Échéancier de Paul R.
+Correction proposée F26.22-R17.5-echeancier-chef-de-mission
+Huit dossiers au lieu de six ; 0655, trimestriel, et 0731, au lien terminé, n'ont aucune échéance dans les vingt jours ; la citation du retrait de « Reversement aux déposants » ajoute production-comptable-du-cabinet.md l. 30. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R17.5-echeancier-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Dossiers vus par Inès B. · pastille d'équipe
+Correction proposée F26.22-R13.3-dossiers-membre
+Liste d'Inès B. : 0731 Café Rivoli (lien terminé) entre dans ses dossiers, 7 au total ; pastille d'équipe de 0655 : CD, PR, IB (16 autres pages la reprennent : liste dans le LISEZMOI). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R13.3-dossiers-membre
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Menu « Mes dossiers » de Paul R.
+Correction proposée F26.22-R16.2-fiche-chef-de-mission
+Exemple du menu : 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé) s'ajoutent (82 autres pages de Paul R., sans avant et après : liste dans le LISEZMOI). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R16.2-fiche-chef-de-mission
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Dossier 0731 · Équipe du dossier
+Correction proposée F26.22-R13.3-dossier-lien-termine
+L'équipe du dossier au lien terminé reste au cabinet : Claire D. signataire, Paul R. chef de mission, Inès B. collaboratrice (equipe-du-cabinet.md l. 66). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R13.3-dossier-lien-termine
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Dossier 0731 · Échanges au lien terminé
+Correction proposée F26.22-R15.1-echanges-lien-termine
+La note ne dit plus que le dossier n'a ni chef de mission ni collaboratrice ; la pastille d'équipe compte CD, PR, IB (4 autres pages de 0731 : même pastille, sans avant et après). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R15.1-echanges-lien-termine
+Clair · 1280 px
+Clair · 390 px
+F26.22 · TVA du dossier 0731 vue par Paul R.
+Correction proposée F26.22-R17.1-tva-lien-termine
+Paul R. voit 0731 dans son menu et dans la pastille d'équipe du dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R17.1-tva-lien-termine
+Clair · 1280 px
+Clair · 390 px
+F26.22 · Menu « Mes dossiers » d'Inès B.
+Correction proposée F26.22-R14.1-mois-par-mois
+Exemple du menu d'Inès B. : 0731 Café Rivoli (lien terminé) s'ajoute (54 autres pages d'Inès B., sans avant et après : liste dans le LISEZMOI). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F26.22-R14.1-mois-par-mois
+Clair · 1280 px
+Clair · 390 px
+Ajouts
+Écrans existants complétés : l'onglet « Ventes et achats » et le bouton de la saisie de paie. Chaque page se compare à son image « Tel qu'il est ».
+F14.11a · Partie 16 · Synthèse du dossier 0427
+Ajout F14.11a-R16.1-synthese-tenue-par-mon-cabinet
+L'onglet « Ventes et achats » entre « Pièces » et « Charges ». Les 25 autres pages de 0427 et les 5 de 0512 de la partie 16 le prennent de même. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F14.11a-R16.1-synthese-tenue-par-mon-cabinet
+Clair · 1280 px
+Clair · 390 px
+F14.11a · Partie 17 · TVA du dossier 0427
+Ajout F14.11a-R17.1-tva-preparee
+Même onglet (41 pages de 0427 et 2 de 0512 en partie 17). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F14.11a-R17.1-tva-preparee
+Clair · 1280 px
+Clair · 390 px
+F14.11a · Partie 18 · Paie et DSN du dossier 0427
+Ajout F14.11a-R18.2-paie-et-dsn-dsn-a-deposer
+Même onglet (11 pages de 0427 et 4 de 0512 en partie 18). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F14.11a-R18.2-paie-et-dsn-dsn-a-deposer
+Clair · 1280 px
+Clair · 390 px
+F14.11a · Partie 23 · Banque du dossier 0427
+Ajout F14.11a-R23.2-banque-versement-du-prestataire-affecte
+Même onglet (2 pages). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F14.11a-R23.2-banque-versement-du-prestataire-affecte
+Clair · 1280 px
+Clair · 390 px
+F14.11a · Partie 26 · Fiche du dossier 0427
+Ajout F14.11a-F26.2-fiche-chef-de-mission-atelier-morel
+Même onglet (1 page). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F14.11a-F26.2-fiche-chef-de-mission-atelier-morel
+Clair · 1280 px
+Clair · 390 px
+F18.19 · Paie et DSN · « Saisir l'écriture de paie »
+Ajout F18.19-R18.2-paie-et-dsn-dsn-a-deposer
+Le bouton qui ouvre la saisie au brouillard, le journal de paie déposé pour pièce (missions-du-cabinet.md l. 22 ; comptabilite.md l. 26). Son « Tel qu'il est » est la page avec l'onglet de F14.11a. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F18.19-R18.2-paie-et-dsn-dsn-a-deposer
+Clair · 1280 px
+Clair · 390 px
+Écrans nouveaux
+Écran qui n'existe pas encore : marque « Nouvel écran ».
+F18.19 · Saisir l'écriture de paie (N18.8)
+Nouvel écran F18.19-saisie-ecriture-de-paie
+La saisie ouverte par ce bouton, vue par Sarah V. : 30 607,00 € au débit et au crédit, « Enregistrer au brouillard » sans « Valider ». Écran nouveau, sans « Tel qu'il est ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

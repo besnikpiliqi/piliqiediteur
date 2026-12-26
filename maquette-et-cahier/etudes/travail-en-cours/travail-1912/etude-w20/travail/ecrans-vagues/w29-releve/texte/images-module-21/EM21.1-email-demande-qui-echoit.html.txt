@@ -1,0 +1,15 @@
+E-mail : une demande échoit
+Annotation de maquette · ne se code pas
+Nouvel écran · EM21.1 · e-mail au propriétaire à huit jours de l'échéance d'une demande.
+Ajout · objet « Une demande sur des données personnelles échoit le 11/12/2027 » ; le corps nomme la personne, les natures, l'échéance et « Ouvrir la demande » (donnees-personnelles.md l. 18 ; tableau-de-bord.md l. 53).
+Données fixes · adresses sur le domaine .example ; personnes, dates et chiffres inventés, ancrés au vendredi 03/12/2027 ; le texte autour de l'objet imposé est écrit par Claude, à relire.
+D1 · à huit jours de l'échéance, un e-mail prévient le propriétaire (donnees-personnelles.md l. 23).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+E-mail envoyé au propriétaire de la société huit jours avant l'échéance d'une demande
+De : PILIQI <[adresse masquée]> À : S. Haddad <[adresse masquée]> Objet : Une demande sur des données personnelles échoit le 11/12/2027
+Bonjour S. Haddad,
+La demande de Camille Roux (accès · portabilité), reçue le 11/11/2027 par e-mail, échoit le 11/12/2027 , dans 8 jours.
+C'est votre société qui répond : PILIQI suit l'échéance et vous aide à préparer l'export et la réponse.
+Ouvrir la demande
+Une prolongation de deux mois au plus se note avant l'échéance, avec son motif.

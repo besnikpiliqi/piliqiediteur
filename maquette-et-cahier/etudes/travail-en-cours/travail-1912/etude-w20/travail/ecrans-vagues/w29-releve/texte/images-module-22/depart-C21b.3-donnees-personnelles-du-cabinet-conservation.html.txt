@@ -1,0 +1,63 @@
+Données personnelles : espace du cabinet
+Annotation de maquette · ne se code pas
+Nouvel écran · N21.1 · la même page dans l'espace du cabinet, pour son propriétaire : les données du cabinet (pas celles de ses clients).
+Ajout · page « Données personnelles » de l'espace du cabinet, pour son propriétaire seul (donnees-personnelles.md l. 20).
+D1 · la société répond des données de son activité ; PILIQI suit l'échéance et ne répond jamais à sa place (donnees-personnelles.md l. 18 ; donnees-personnelles.md l. 21).
+Données fixes · Hélène Garnier, dirigeante d'un client du cabinet, est inventée ; le cabinet ne voit jamais une demande d'une société cliente.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Données personnelles
+Cabinet Exemple · données du cabinet
+Noter une demande
+Demandes
+Registre des traitements
+Conservation
+Violations signalées
+Sous-traitants de PILIQI
+Contrat de sous-traitance
+Toutes
+Ouvertes
+Faites
+Refusées
+Personne
+Demande
+Reçue le
+Échéance
+État
+Hélène Garnier
+E-mail
+Accès
+25/11/2027
+25/12/2027
+Dans 22 jours
+Reçue

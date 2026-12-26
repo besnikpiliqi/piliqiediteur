@@ -1,0 +1,2290 @@
+{
+ "accueil-c-209": {
+  "h1": [
+   "Cabinet Exemple"
+  ],
+  "actif": [],
+  "h2": [
+   "Bonjour Claire D.",
+   "Vos étapes",
+   "Ma démonstration",
+   "Vérification du cabinet",
+   "Vos clients"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Client",
+   "SIREN",
+   "Statut",
+   "Fin d’exercice",
+   "Établissements",
+   "Factures à encaisser",
+   "Charges",
+   "Lié depuis",
+   "Ouvrir"
+  ],
+  "boutons": [
+   "Déconnexion",
+   "Saisir le code du courrier recommandé",
+   "Faire contrôler votre code d’activité 69.20Z",
+   "Faire vérifier votre inscription au tableau de l’Ordre",
+   "Créer vos collaborateurs",
+   "Inviter vos clients",
+   "Ouvrir ma démonstration",
+   "Créer ma démonstration",
+   "2 charges à valider",
+   "Ouvrir",
+   "5 charges à valider",
+   "3 charges à valider",
+   "Crédit de TVA de départ à vérifier"
+  ],
+  "cartes": 5,
+  "tableaux": 1,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "header.fi-hd(div.tt(h1)) div.fi-stack(section.fi-sec.nohd(div.sb) section.fi-sec(div.sh2 div.sb) div(section.fi-sec) section.fi-sec(div.sh2 div.sb) section.fi-sec(div.sh2 div.sb))",
+  "texte": "Cabinet Exemple CD Bonjour Claire D. Propriétaire du cabinet Cabinet Exemple Déconnexion Vos étapes Saisir le code du courrier recommandé Validé le 14/12/2026. Faire contrôler votre code d’activité 69.20Z Contrôlé : 69.20Z. Faire vérifier votre inscription au tableau de l’Ordre Vérifiée le 15/12/2026. Créer vos collaborateurs 5 collaborateurs Inviter vos clients 6 clients liés Ouvrir ma démonstration Essayez un cabinet fictif, sans rien de votre vrai cabinet. Ma démonstration Un cabinet fictif, déjà rempli : ses collaborateurs, ses clients et ce qu’ils vous autorisent. Rien de votre vrai cabinet n’y entre. Créer ma démonstration Chaque création, renouvellement, ouverture et nouveau départ s’inscrit au journal d’audit du cabinet, sans jamais le lien. Vérification du cabinet Votre cabinet est validé, contrôlé 69.20Z et vérifié à l’Ordre : il peut inviter et lier ses clients. SIREN : 009900119 Vos clients Client SIREN Statut Fin d’exercice Établissements Factures à encaisser Charges Lié depuis Ouvrir LEBRUN MOBILE 004459954 Validée Décembre 1 11 · 8 041,13 €, dont 3 013,45 € en retard 2 charges à valider 08/01/2027 Ouvrir MAISON FERRAND 007788995 Validée Décembre 2 20 · 3 814,39 €, dont 245,55 € en retard 5 charges à valider 04/01/2027 Ouvrir MOBILE EXPRESS 005569900 Validée Décembre 3 23 · 22 324,35 €, dont 1 353,20 € en retard 5 charges à valider 05/01/2027 Ouvrir SARL Hôtel des Tilleuls 002233443 Validée Décembre 0 — 2 charges à valider 15/03/2027 Ouvrir SAS Atelier Morel 001122332 Validée Décembre 0 — 5 charges à valider 11/01/2027 Ouvrir TROC MULTIMEDIA 006679310 Validée Décembre 1 6 · 4 826,20 €, dont 3 215,30 € en retard 3 charges à valider Crédit de TVA de départ à vérifier 01/02/2027 Ouvrir Les écritures, l’export comptable, l’état de TVA et les rapports de chaque client s’afficheront ici avec les prochaines étapes de PILIQI.",
+  "hauteur": 1984,
+  "route": "{\"v\":\"c\",\"t\":\"dash\"}",
+  "compte": "claire"
+ },
+ "accueil-portefeuille-110": {
+  "h1": [
+   "Bonjour Claire"
+  ],
+  "actif": [],
+  "h2": [
+   "Vos priorités",
+   "Échéances à venir",
+   "Activité récente"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [
+   "À traiter 30 4 prioritaires",
+   "Pièces à comptabiliser 50 Reçues des clients et de la plateforme",
+   "Opérations bancaires 67 À rapprocher ou à catégoriser",
+   "Échéances sous 20 jours 24 81 858 € pour vos clients"
+  ],
+  "th": [],
+  "boutons": [
+   "Nouveau client",
+   "Rechercher",
+   "Tout voir",
+   "Ouvrir",
+   "Voir les 30 actions",
+   "Échéancier"
+  ],
+  "cartes": 3,
+  "tableaux": 0,
+  "listes": 3,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub) div.pha(button.b.p button.b.q)) div.tiles(div.tile(div.tl div.tv div.ts) div.tile(div.tl div.tv div.ts) div.tile(div.tl div.tv div.ts) div.tile(div.tl div.tv div.ts)) div.grid.g2(section.card(div.ch ul.tasks button.lnk) section.card(div.ch ul.ech)) section.card(div.ch(h3) ul.log(li li li li li li li li))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Bonjour Claire vendredi 3 décembre 2027 · 30 actions à mener sur vos dossiers Nouveau client Rechercher À traiter 30 4 prioritaires Pièces à comptabiliser 50 Reçues des clients et de la plateforme Opérations bancaires 67 À rapprocher ou à catégoriser Échéances sous 20 jours 24 81 858 € pour vos clients Vos priorités Tout voir 0427 Déposer la DSN de novembre (échéance 15/12) Ouvrir 0512 Réponse reçue : Z de caisse du 22 au 30 novembre Ouvrir 0388 Inviter le Dr A. K. à relier son espace Piliqi (relevés manquants) Ouvrir 0655 Crédit de TVA de départ à vérifier (600,00 € saisis par J. Masson) Ouvrir 0427 8 pièces à comptabiliser Ouvrir 0427 10 opérations bancaires à rapprocher Ouvrir 0512 9 pièces à comptabiliser Ouvrir Voir les 30 actions Échéances à venir Échéancier 10 déc. 0633 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l’éco-organisme Dans 7 jours 10 déc. 0641 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l’éco-organisme Dans 7 jours 10 déc. 0655 Reversement aux déposants (objets vendus en novembre) Virements préparés depuis le registre des dépôts Dans 7 jours 15 déc. 0427 DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours 15 déc. 0427 Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours 15 déc. 0427 CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 1 846 € Dans 12 jours Activité récente CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour signature 0427 02/12 à 16:20 IB Inès B. a comptabilisé les factures de vente et d’achat de novembre reçues par la plateforme 0427 02/12 à 15:40 IB Inès B. a rapproché les opérations bancaires de novembre au fil de l’eau 0427 02/12 à 15:05 SV Sarah V. a préparé la DSN de novembre (prête à déposer) 0427 01/12 à 10:15 SV Sarah V. a publié les 7 bulletins de paie de novembre 0427 26/11 à 14:30 PR Paul R. a télétransmis la TVA d’octobre (7 318 €) : acceptée par la DGFiP 0427 16/11 à 10:02 IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20 PR Paul R. a télétransmis la TVA d’octobre : acceptée par la DGFiP 0512 16/11 à 10:20",
+  "hauteur": 1562,
+  "route": "{\"v\":\"home\"}",
+  "compte": "claire"
+ },
+ "collaborateurs-210": {
+  "h1": [
+   "Collaborateurs"
+  ],
+  "actif": [],
+  "h2": [],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Nom",
+   "Identifiant",
+   "Statut",
+   "Clients confiés",
+   "À surveiller",
+   "Actions"
+  ],
+  "boutons": [
+   "Créer un collaborateur N",
+   "Fiche"
+  ],
+  "cartes": 0,
+  "tableaux": 1,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "Rechercher",
+   "Par page"
+  ],
+  "squelette": "header.fi-hd(div.tt(h1) div.acts(button.fi-btn)) div.fi-stack(div.fi-ta(div.tb div.tw div.ft))",
+  "texte": "Collaborateurs Créer un collaborateur N / Nom Identifiant Statut Clients confiés À surveiller Actions Inès B. 61937205 Actif 6 — Fiche L. Garnier 28406157 Actif 0 Mot de passe : l’identifiant Jamais connecté Fiche Marc L. 87160342 Actif 5 — Fiche Paul R. 40718263 Actif 6 — Fiche R. Blanc 93051746 Retiré 0 — Fiche Sarah V. 25849031 Actif 1 — Fiche Affichage de 1 à 6 sur 6 résultats par page 10",
+  "hauteur": 808,
+  "route": "{\"v\":\"c\",\"t\":\"collab\"}",
+  "compte": "claire"
+ },
+ "verification-211": {
+  "h1": [
+   "Vérification du cabinet"
+  ],
+  "actif": [],
+  "h2": [
+   "Où en est votre cabinet",
+   "Code d’activité",
+   "Inscription au tableau de l’Ordre des experts-comptables"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [],
+  "cartes": 3,
+  "tableaux": 0,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "header.fi-hd(div.tt(h1)) div.fi-stack(section.fi-sec(div.sh2 div.sb) section.fi-sec(div.sh2 div.sb) section.fi-sec(div.sh2 div.sb))",
+  "texte": "Vérification du cabinet Où en est votre cabinet Votre cabinet est validé depuis le 14/12/2026. Votre cabinet invitera et liera ses clients une fois validé, son code d’activité contrôlé et son inscription au tableau de l’Ordre vérifiée. Code d’activité Code lu au répertoire Sirene : 69.20Z (NAFRev2). Contrôlé le 15/12/2026. Inscription au tableau de l’Ordre des experts-comptables N° d’inscription : 14-0042871 · conseil régional : Auvergne-Rhône-Alpes. Vérifiée le 15/12/2026 par l’annuaire de l’Ordre.",
+  "hauteur": 808,
+  "route": "{\"v\":\"c\",\"t\":\"verif\"}",
+  "compte": "claire"
+ },
+ "identite-212": {
+  "h1": [
+   "Identité du cabinet"
+  ],
+  "actif": [],
+  "h2": [
+   "Identité légale",
+   "Siège social"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Enregistrer"
+  ],
+  "cartes": 2,
+  "tableaux": 0,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "INPUT",
+   "SELECT",
+   "INPUT",
+   "RCS Lyon",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT",
+   "INPUT"
+  ],
+  "squelette": "header.fi-hd(div.tt(h1)) div.fi-stack(form.fi-form.pg-stack(section.fi-sec section.fi-sec div))",
+  "texte": "Identité du cabinet Identité légale SIREN 009900119 Type d’activité Cabinet d’expertise comptable Choisi à l’inscription, il ne change jamais. Raison sociale Forme juridique SARL EURL SAS SASU SA SCA SE SNC SCS Entrepreneur individuel (micro-entrepreneur compris) Autre forme Libellé exact de la forme Pour une variante (SELARL, SA coopérative...) ou une autre forme : le libellé imprimé sur vos documents. Capital social € Obligatoire pour toute société commerciale ; imprimé sur vos documents quand il est renseigné. Capital variable Immatriculation RCS suivi de la ville du greffe (ex. RCS Lyon), RM suivi du département pour un artisan (ex. RM 69), ou la mention de la dispense qui s’applique. N° TVA intracommunautaire Siège social Adresse Complément d’adresse Code postal Ville Enregistrer",
+  "hauteur": 1246,
+  "route": "{\"v\":\"c\",\"t\":\"id\"}",
+  "compte": "claire"
+ },
+ "clients-213": {
+  "h1": [
+   "Clients"
+  ],
+  "actif": [],
+  "h2": [
+   "Invitations et demandes",
+   "Demandes reçues des clients",
+   "Invitations envoyées",
+   "Demandes de rattachement envoyées"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Nouveau client N",
+   "Inviter par SIREN",
+   "Tous",
+   "Reliés",
+   "En attente de liaison",
+   "Non reliés",
+   "SAS Atelier Morel",
+   "Dr A. K., médecin",
+   "SARL Hôtel des Tilleuls",
+   "SAS Lebrun Mobile",
+   "SAS Maison Ferrand",
+   "SAS Mobile Express",
+   "SARL Troc Multimédia",
+   "Accepter",
+   "Refuser",
+   "Retirer"
+  ],
+  "cartes": 2,
+  "tableaux": 0,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [
+   "Nom, code, SIREN, ville, dirigeant"
+  ],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.fi-hd(div.tt(h1 p.sh) div.acts(button.fi-btn button.fi-btn.gray)) div.fi-stack(section.fi-sec.nohd(div.sb) section.fi-sec.ccl-inv(div.sh2 div.sb))",
+  "texte": "Écran repensé : la liste des clients ouvre directement le dossier, où se trouve tout le reste (synthèse, fiche, pièces, charges, banque, TVA). Plus de fiche client à part. Clients 7 clients suivis par le cabinet · un clic ouvre le dossier. Nouveau client N Inviter par SIREN Tous Reliés En attente de liaison Non reliés Client Espace client Novembre TVA Prochaine échéance Équipe 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés Relié depuis le 11/01/2027 60 % de novembre traité À préparer mensuelle (CA3) 15 déc. DSN de novembre et cotisations sociales dans 12 jours CD PR IB SV +1 118,5 h sur 142 h 0388 Dr A. K., médecin Médecin généraliste, secteur 1 · sans salarié Demande reçue le 01/12/2027 — sans liaison Exonérée soins médicaux 15 déc. CFE 2027 (solde) dans 12 jours CD PR IB 3,5 h sur 24 h 0512 SARL Hôtel des Tilleuls Hôtel 3 étoiles (24 chambres) et restaurant · 14 salariés Relié depuis le 15/03/2027 Banque non partagée 23 % de novembre traité À préparer mensuelle (CA3) 15 déc. Acompte d’impôt sur les sociétés n°4 dans 12 jours CD PR IB ML 171 h sur 196 h 0633 SAS Lebrun Mobile Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés Relié depuis le 08/01/2027 76 % de novembre traité T4 en cours trimestrielle · CA3 en janvier 10 déc. Remboursement des bonus réparation de novembre dans 7 jours CD PR IB ML 81 h sur 96 h 0702 SAS Maison Ferrand Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés Relié depuis le 04/01/2027 53 % de novembre traité À préparer mensuelle (CA3) 15 déc. DSN de novembre et cotisations sociales dans 12 jours CD PR IB ML 104 h sur 130 h 0641 SAS Mobile Express 3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés Relié depuis le 05/01/2027 58 % de novembre traité À préparer mensuelle (CA3) 10 déc. Remboursement des bonus réparation de novembre dans 7 jours CD PR IB ML 128 h sur 150 h 0655 SARL Troc Multimédia Achat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés Relié depuis le 01/02/2027 78 % de novembre traité T4 en cours trimestrielle · CA3 en janvier 10 déc. Reversement aux déposants (objets vendus en novembre) dans 7 jours CD PR IB 61 h sur 80 h Invitations et demandes Demandes reçues des clients Les entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jours. Dr A. K., médecin · SIREN 003344553 Reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser Invitations envoyées Les entreprises pas encore inscrites que votre cabinet a invitées. Une invitation close disparaît 48 heures après sa fin, une invitation refusée 7 jours après. SIREN 498127653 · contact@boulangerie-des-quais.example Envoyée le 29/11/2027 par Claire D. · expire le 06/12/2027 · Ouverte Retirer SIREN 527340918 · gerance@atelier-velo.example Envoyée le 18/11/2027 par Claire D. · expire le 25/11/2027 · Refusée Demandes de rattachement envoyées Les SIREN déjà inscrits que votre cabinet a invités : leur propriétaire répond dans son espace. Vous n’en voyez que le SIREN tant que le lien n’est pas actif. Une demande refusée, retirée ou expirée reste ici 7 jours. SIREN 531902774 Envoyée le 30/11/2027 · expire le 07/12/2027 · En cours Retirer SIREN 402118539 Envoyée le 20/11/2027 · Refusée le 30/11/2027",
+  "hauteur": 1608,
+  "route": "{\"v\":\"c\",\"t\":\"clients\"}",
+  "compte": "claire"
+ },
+ "invitations": {
+  "h1": [
+   "Clients"
+  ],
+  "actif": [],
+  "h2": [
+   "Invitations et demandes",
+   "Demandes reçues des clients",
+   "Invitations envoyées",
+   "Demandes de rattachement envoyées"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Nouveau client N",
+   "Inviter par SIREN",
+   "Tous",
+   "Reliés",
+   "En attente de liaison",
+   "Non reliés",
+   "SAS Atelier Morel",
+   "Dr A. K., médecin",
+   "SARL Hôtel des Tilleuls",
+   "SAS Lebrun Mobile",
+   "SAS Maison Ferrand",
+   "SAS Mobile Express",
+   "SARL Troc Multimédia",
+   "Accepter",
+   "Refuser",
+   "Retirer"
+  ],
+  "cartes": 2,
+  "tableaux": 0,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [
+   "Nom, code, SIREN, ville, dirigeant"
+  ],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.fi-hd(div.tt(h1 p.sh) div.acts(button.fi-btn button.fi-btn.gray)) div.fi-stack(section.fi-sec.nohd(div.sb) section.fi-sec.ccl-inv(div.sh2 div.sb))",
+  "texte": "Écran repensé : la liste des clients ouvre directement le dossier, où se trouve tout le reste (synthèse, fiche, pièces, charges, banque, TVA). Plus de fiche client à part. Clients 7 clients suivis par le cabinet · un clic ouvre le dossier. Nouveau client N Inviter par SIREN Tous Reliés En attente de liaison Non reliés Client Espace client Novembre TVA Prochaine échéance Équipe 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés Relié depuis le 11/01/2027 60 % de novembre traité À préparer mensuelle (CA3) 15 déc. DSN de novembre et cotisations sociales dans 12 jours CD PR IB SV +1 118,5 h sur 142 h 0388 Dr A. K., médecin Médecin généraliste, secteur 1 · sans salarié Demande reçue le 01/12/2027 — sans liaison Exonérée soins médicaux 15 déc. CFE 2027 (solde) dans 12 jours CD PR IB 3,5 h sur 24 h 0512 SARL Hôtel des Tilleuls Hôtel 3 étoiles (24 chambres) et restaurant · 14 salariés Relié depuis le 15/03/2027 Banque non partagée 23 % de novembre traité À préparer mensuelle (CA3) 15 déc. Acompte d’impôt sur les sociétés n°4 dans 12 jours CD PR IB ML 171 h sur 196 h 0633 SAS Lebrun Mobile Boutique de téléphonie : neuf, occasion, pièces, accessoires, réparations · 3 salariés Relié depuis le 08/01/2027 76 % de novembre traité T4 en cours trimestrielle · CA3 en janvier 10 déc. Remboursement des bonus réparation de novembre dans 7 jours CD PR IB ML 81 h sur 96 h 0702 SAS Maison Ferrand Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés Relié depuis le 04/01/2027 53 % de novembre traité À préparer mensuelle (CA3) 15 déc. DSN de novembre et cotisations sociales dans 12 jours CD PR IB ML 104 h sur 130 h 0641 SAS Mobile Express 3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés Relié depuis le 05/01/2027 58 % de novembre traité À préparer mensuelle (CA3) 10 déc. Remboursement des bonus réparation de novembre dans 7 jours CD PR IB ML 128 h sur 150 h 0655 SARL Troc Multimédia Achat-revente d’occasion (consoles, smartphones, ordinateurs) et dépôt-vente · 2 salariés Relié depuis le 01/02/2027 78 % de novembre traité T4 en cours trimestrielle · CA3 en janvier 10 déc. Reversement aux déposants (objets vendus en novembre) dans 7 jours CD PR IB 61 h sur 80 h Invitations et demandes Demandes reçues des clients Les entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jours. Dr A. K., médecin · SIREN 003344553 Reçue le 01/12/2027 · expire le 08/12/2027 Accepter Refuser Invitations envoyées Les entreprises pas encore inscrites que votre cabinet a invitées. Une invitation close disparaît 48 heures après sa fin, une invitation refusée 7 jours après. SIREN 498127653 · contact@boulangerie-des-quais.example Envoyée le 29/11/2027 par Claire D. · expire le 06/12/2027 · Ouverte Retirer SIREN 527340918 · gerance@atelier-velo.example Envoyée le 18/11/2027 par Claire D. · expire le 25/11/2027 · Refusée Demandes de rattachement envoyées Les SIREN déjà inscrits que votre cabinet a invités : leur propriétaire répond dans son espace. Vous n’en voyez que le SIREN tant que le lien n’est pas actif. Une demande refusée, retirée ou expirée reste ici 7 jours. SIREN 531902774 Envoyée le 30/11/2027 · expire le 07/12/2027 · En cours Retirer SIREN 402118539 Envoyée le 20/11/2027 · Refusée le 30/11/2027",
+  "hauteur": 1608,
+  "route": "{\"v\":\"c\",\"t\":\"inv\"}",
+  "compte": "claire"
+ },
+ "telecharger-214": {
+  "h1": [
+   "Télécharger les documents"
+  ],
+  "actif": [],
+  "h2": [
+   "Période et documents",
+   "Documents trouvés : 1482",
+   "Format et téléchargement",
+   "Vos téléchargements des sept derniers jours"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Choisir",
+   "Type",
+   "Établissement",
+   "Numéro",
+   "Date",
+   "Tiers",
+   "TTC"
+  ],
+  "boutons": [
+   "Ce mois",
+   "Mois dernier",
+   "Trimestre en cours",
+   "Trimestre dernier",
+   "Exercice en cours",
+   "Exercice précédent",
+   "Tout sélectionner",
+   "Tout désélectionner",
+   "Page précédente",
+   "Page suivante",
+   "Télécharger"
+  ],
+  "cartes": 5,
+  "tableaux": 1,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "SELECT"
+  ],
+  "squelette": "header.fi-hd(div.tt(h1)) div.fi-stack(section.fi-sec.nohd(div.sb) section.fi-sec(div.sh2 div.sb) section.fi-sec(div.sh2 div.sb) section.fi-sec(div.sh2 div.sb) section.fi-sec(div.sh2 div.sb))",
+  "texte": "Télécharger les documents Client MOBILE EXPRESS (005569900) Période et documents Du Au Ce mois Mois dernier Trimestre en cours Trimestre dernier Exercice en cours Exercice précédent Les jours sont ceux du calendrier de chaque établissement : le jour d’émission d’une vente ou d’un avoir, la date de la facture du fournisseur d’un achat, la journée d’une clôture, le jour d’enregistrement d’un paiement. Les charges se choisissent par leur mois de TVA : celles des mois que la période touche, même en partie. Types de documents Ventes (factures et tickets) Avoirs des clients Factures d’achat Avoirs fournisseur Clôtures du jour (tickets Z) Relevé des encaissements Charges (pièces) Origine des factures d’achat et des avoirs fournisseurs Toutes Saisie manuelle Reçues automatiquement Seulement ceux dont la pièce du fournisseur manque Charges Seulement les charges validées Toutes les charges, quel que soit leur état Établissements Toute la société (charges sans établissement) Paris 11e · Oberkampf (PAR) Montreuil · Croix-de-Chavaux (MTR) Vincennes · Château (VIN) Documents trouvés : 1482 Tout sélectionner Tout désélectionner Choisir Type Établissement Numéro Date Tiers TTC Facture d’achat (Reçue automatiquement) Montreuil · Croix-de-Chavaux ACH-MTR-2027-000087 01/11/2027 Accessoires Pro Distribution 585,49 € Facture d’achat (Reçue automatiquement) Paris 11e · Oberkampf ACH-PAR-2027-000085 01/11/2027 Accessoires Pro Distribution 464,01 € Facture d’achat (Reçue automatiquement) Vincennes · Château ACH-VIN-2027-000083 01/11/2027 Accessoires Pro Distribution 293,82 € Charge Pièce manquante Montreuil · Croix-de-Chavaux LOY-11-MTR 01/11/2027 Foncière de l’Est 3 480,00 € Charge Pièce manquante Paris 11e · Oberkampf LOY-11-PAR 01/11/2027 SCI Oberkampf 5 040,00 € Charge Pièce manquante Vincennes · Château LOY-11-VIN 01/11/2027 SCI du Château 3 960,00 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007736 01/11/2027 Client comptoir 6,90 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007737 01/11/2027 Client comptoir 39,80 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007738 01/11/2027 Client comptoir 59,80 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007739 01/11/2027 Client comptoir 39,80 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007740 01/11/2027 Client comptoir 99,60 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007741 01/11/2027 Client comptoir 89,60 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007742 01/11/2027 Client comptoir 487,80 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007743 01/11/2027 Client comptoir 29,80 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007744 01/11/2027 Client comptoir 497,80 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007745 01/11/2027 Client comptoir 89,60 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007746 01/11/2027 Client comptoir 483,80 € Vente Montreuil · Croix-de-Chavaux TK-MTR-2027-007747 01/11/2027 Client comptoir 458,00 € Vente Paris 11e · Oberkampf TK-PAR-2027-008929 01/11/2027 Client comptoir 79,80 € Vente Paris 11e · Oberkampf TK-PAR-2027-008930 01/11/2027 Client comptoir 69,00 € Vente Paris 11e · Oberkampf TK-PAR-2027-008931 01/11/2027 Client comptoir 6,90 € Vente Paris 11e · Oberkampf TK-PAR-2027-008932 01/11/2027 Client comptoir 204,00 € Vente Paris 11e · Oberkampf TK-PAR-2027-008933 01/11/2027 Client comptoir 108,90 € Vente Paris 11e · Oberkampf TK-PAR-2027-008934 01/11/2027 Client comptoir 91,41 € Vente Paris 11e · Oberkampf TK-PAR-2027-008935 01/11/2027 Client comptoir 54,80 € Page précédente Page 1 sur 60 Page suivante Sélection : 0 document, 0,00 € TTC Format et téléchargement PDF (ZIP) Récapitulatif (CSV) Télécharger Le fichier se prépare en arrière-plan : une notification vous prévient quand il est prêt, et son lien vaut sept jours, pour vous seul. Vos téléchargements des sept derniers jours Aucun téléchargement.",
+  "hauteur": 2998,
+  "route": "{\"v\":\"c\",\"t\":\"dl\"}",
+  "compte": "claire"
+ },
+ "journal-audit-215": {
+  "h1": [
+   "Journal d’audit"
+  ],
+  "actif": [],
+  "h2": [],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Date (heure de Paris)",
+   "Catégorie",
+   "Action",
+   "Auteur",
+   "Actions"
+  ],
+  "boutons": [
+   "Afficher"
+  ],
+  "cartes": 0,
+  "tableaux": 1,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "SELECT",
+   "SELECT",
+   "Rechercher",
+   "Par page"
+  ],
+  "squelette": "header.fi-hd(div.tt(h1)) div.fi-stack(div.pg-filtres.pg-mb(label label) div.fi-ta(div.tb div.tw div.ft))",
+  "texte": "Journal d’audit Catégorie Toutes Opérations Accès Vérification Origine Toutes Une personne L’éditeur Le système L’autre société Un client, par son lien / Date (heure de Paris) Catégorie Action Auteur Actions 01/12/2027 10:20 Accès Collaborateur du cabinet créé Claire D. Afficher 30/11/2027 18:12 Accès Rattachement à un cabinet refusé SIREN 402118539 Afficher 30/11/2027 11:05 Accès Rattachement à un cabinet demandé Claire D. Afficher 29/11/2027 09:31 Accès Invitation d’un client envoyée Claire D. Afficher 27/11/2027 16:02 Accès Invitation du cabinet refusée SIREN 527340918 Afficher 20/11/2027 10:14 Accès Rattachement à un cabinet demandé Claire D. Afficher 18/11/2027 15:40 Accès Invitation d’un client envoyée Claire D. Afficher 30/09/2027 17:15 Accès Compte retiré de la société Claire D. Afficher 15/03/2027 09:40 Accès Lien avec un cabinet actif Claire D. Afficher 01/02/2027 09:40 Accès Lien avec un cabinet actif J. Masson (TROC MULTIMEDIA) Afficher 11/01/2027 09:40 Accès Lien avec un cabinet actif Claire D. Afficher 08/01/2027 09:40 Accès Lien avec un cabinet actif N. Lebrun (LEBRUN MOBILE) Afficher 05/01/2027 09:40 Accès Lien avec un cabinet actif S. Haddad (MOBILE EXPRESS) Afficher 04/01/2027 11:03 Accès Clients confiés à un collaborateur modifiés Claire D. Afficher 04/01/2027 11:02 Accès Clients confiés à un collaborateur modifiés Claire D. Afficher 04/01/2027 11:01 Accès Clients confiés à un collaborateur modifiés Claire D. Afficher 04/01/2027 11:00 Accès Clients confiés à un collaborateur modifiés Claire D. Afficher 04/01/2027 10:34 Accès Collaborateur du cabinet créé Claire D. Afficher 04/01/2027 10:33 Accès Collaborateur du cabinet créé Claire D. Afficher 04/01/2027 10:32 Accès Collaborateur du cabinet créé Claire D. Afficher 04/01/2027 10:31 Accès Collaborateur du cabinet créé Claire D. Afficher 04/01/2027 10:30 Accès Collaborateur du cabinet créé Claire D. Afficher 04/01/2027 09:40 Accès Lien avec un cabinet actif C. Ferrand (MAISON FERRAND) Afficher 15/12/2026 10:02 Vérification Inscription à l’Ordre vérifiée Le système Afficher 15/12/2026 09:58 Vérification Code d’activité du cabinet contrôlé L’éditeur Afficher 14/12/2026 08:47 Vérification Société validée Claire D. Afficher Affichage de 1 à 26 sur 26 résultats par page 25",
+  "hauteur": 1701,
+  "route": "{\"v\":\"c\",\"t\":\"audit\"}",
+  "compte": "claire"
+ },
+ "a-traiter-216": {
+  "h1": [
+   "À traiter"
+  ],
+  "actif": [],
+  "h2": [
+   "Urgent 4",
+   "Cette semaine 15",
+   "À planifier 11"
+  ],
+  "onglets": [],
+  "puces": [
+   "Tous 30",
+   "Atelier Morel 5",
+   "Hôtel des Tilleuls 5",
+   "Dr A. K. 1",
+   "Lebrun Mobile 4",
+   "Mobile Express 5",
+   "Troc Multimédia 5",
+   "Maison Ferrand 5"
+  ],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Tous 30",
+   "Atelier Morel 5",
+   "Hôtel des Tilleuls 5",
+   "Dr A. K. 1",
+   "Lebrun Mobile 4",
+   "Mobile Express 5",
+   "Troc Multimédia 5",
+   "Maison Ferrand 5",
+   "Ouvrir"
+  ],
+  "cartes": 3,
+  "tableaux": 0,
+  "listes": 3,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub)) div.fcs(button.fc.on(span) button.fc(span) button.fc(span) button.fc(span) button.fc(span) button.fc(span) button.fc(span) button.fc(span)) section.card(div.ch(h3) ul.tasks(li li li li)) section.card(div.ch(h3) ul.tasks(li li li li li li li li li li li li li li)) section.card(div.ch(h3) ul.tasks(li li li li li li li li li li li))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. À traiter Calculé en direct à partir de l’état des dossiers : une action faite disparaît de la liste. Tous 30 Atelier Morel 5 Hôtel des Tilleuls 5 Dr A. K. 1 Lebrun Mobile 4 Mobile Express 5 Troc Multimédia 5 Maison Ferrand 5 Urgent 4 0427 Déposer la DSN de novembre (échéance 15/12) SAS Atelier Morel Ouvrir 0512 Réponse reçue : Z de caisse du 22 au 30 novembre SARL Hôtel des Tilleuls Ouvrir 0388 Inviter le Dr A. K. à relier son espace Piliqi (relevés manquants) Dr A. K., médecin Ouvrir 0655 Crédit de TVA de départ à vérifier (600,00 € saisis par J. Masson) SARL Troc Multimédia Ouvrir Cette semaine 15 0427 8 pièces à comptabiliser SAS Atelier Morel Ouvrir 0427 10 opérations bancaires à rapprocher SAS Atelier Morel Ouvrir 0512 9 pièces à comptabiliser SARL Hôtel des Tilleuls Ouvrir 0633 5 pièces à comptabiliser SAS Lebrun Mobile Ouvrir 0633 16 opérations bancaires à rapprocher SAS Lebrun Mobile Ouvrir 0641 13 pièces à comptabiliser SAS Mobile Express Ouvrir 0641 22 opérations bancaires à rapprocher SAS Mobile Express Ouvrir 0655 5 pièces à comptabiliser SARL Troc Multimédia Ouvrir 0655 6 opérations bancaires à rapprocher SARL Troc Multimédia Ouvrir 0702 10 pièces à comptabiliser SAS Maison Ferrand Ouvrir 0702 13 opérations bancaires à rapprocher SAS Maison Ferrand Ouvrir 0633 2 charges à valider (déposées par la société) SAS Lebrun Mobile Ouvrir 0641 4 charges à valider (déposées par la société) SAS Mobile Express Ouvrir 0655 3 charges à valider (déposées par la société) SARL Troc Multimédia Ouvrir 0702 5 charges à valider (déposées par la société) SAS Maison Ferrand Ouvrir À planifier 11 0427 Préparer la TVA de novembre (échéance 21/12) SAS Atelier Morel Ouvrir 0512 Préparer la TVA de novembre (échéance 17/12) SARL Hôtel des Tilleuls Ouvrir 0512 Proposer le partage de la banque (relevé de novembre manquant) SARL Hôtel des Tilleuls Ouvrir 0641 Préparer la TVA de novembre (échéance 19/12) SAS Mobile Express Ouvrir 0702 Préparer la TVA de novembre (échéance 24/12) SAS Maison Ferrand Ouvrir 0427 Programmer l’approbation des comptes 2027 SAS Atelier Morel Ouvrir 0512 Programmer l’approbation des comptes 2027 SARL Hôtel des Tilleuls Ouvrir 0633 Programmer l’approbation des comptes 2027 SAS Lebrun Mobile Ouvrir 0641 Programmer l’approbation des comptes 2027 SAS Mobile Express Ouvrir 0655 Programmer l’approbation des comptes 2027 SARL Troc Multimédia Ouvrir 0702 Programmer l’approbation des comptes 2027 SAS Maison Ferrand Ouvrir",
+  "hauteur": 2264,
+  "route": "{\"v\":\"queue\"}",
+  "compte": "claire"
+ },
+ "echeancier-217": {
+  "h1": [
+   "Échéancier"
+  ],
+  "actif": [],
+  "h2": [
+   "Décembre 2027",
+   "Janvier 2028",
+   "Mai 2028",
+   "Juin 2028"
+  ],
+  "onglets": [],
+  "puces": [
+   "Toutes 53",
+   "Social 6",
+   "Fiscal 37",
+   "Juridique 6",
+   "Local 1",
+   "Ventes 3"
+  ],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Toutes 53",
+   "Social 6",
+   "Fiscal 37",
+   "Juridique 6",
+   "Local 1",
+   "Ventes 3"
+  ],
+  "cartes": 4,
+  "tableaux": 0,
+  "listes": 4,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub)) div.fcs(button.fc.on(span) button.fc(span) button.fc(span) button.fc(span) button.fc(span) button.fc(span)) section.card(div.ch(h3) ul.ech(li li li li li li li li li li li li li li)) section.card(div.ch(h3) ul.ech(li li li li li li li li li)) section.card(div.ch(h3) ul.ech(li li li li li li li li li)) section.card(div.ch(h3) ul.ech(li li li li li li))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Échéancier Toutes les échéances fiscales, sociales et juridiques de vos clients, calculées selon les règles 2027. Toutes 53 Social 6 Fiscal 37 Juridique 6 Local 1 Ventes 3 Décembre 2027 10 déc. 0633 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait 10 déc. 0633 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l’éco-organisme Dans 7 jours 10 déc. 0641 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait 10 déc. 0641 Remboursement des bonus réparation de novembre Demande déposée sur la plateforme de l’éco-organisme Dans 7 jours 10 déc. 0655 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait 10 déc. 0655 Reversement aux déposants (objets vendus en novembre) Virements préparés depuis le registre des dépôts Dans 7 jours 10 déc. 0702 E-reporting des ventes aux particuliers (novembre) Transmis automatiquement par la plateforme agréée à partir des Z de caisse Fait 15 déc. 0427 DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours 15 déc. 0427 Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours 15 déc. 0427 CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 1 846 € Dans 12 jours 15 déc. 0512 Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 942 € Dans 12 jours 15 déc. 0512 CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 2 960 € Dans 12 jours 15 déc. 0388 CFE 2027 (solde) Avis dans l’espace professionnel 512 € Dans 12 jours 15 déc. 0633 DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 2 733 € Dans 12 jours 15 déc. 0633 Acompte d’impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l’impôt estimé (à confirmer avec le cabinet) 0 € Planifié 15 déc. 0633 CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 640 € Dans 12 jours 15 déc. 0641 DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 8 710 € Dans 12 jours 15 déc. 0641 Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 2 850 € Dans 12 jours 15 déc. 0641 CFE 2027 (solde) Un avis par commune d’implantation · prélèvement à l’échéance 2 940 € Dans 12 jours 15 déc. 0655 DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 1 836 € Dans 12 jours 15 déc. 0655 Acompte d’impôt sur les sociétés n°4 Dispense possible : les acomptes versés couvrent l’impôt estimé (à confirmer avec le cabinet) 0 € Planifié 15 déc. 0655 CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 520 € Dans 12 jours 15 déc. 0702 DSN de novembre et cotisations sociales Déposée par le prestataire de paie · prélèvement automatique 8 454 € Dans 12 jours 15 déc. 0702 Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 1 900 € Dans 12 jours 15 déc. 0702 CFE 2027 (solde) Un avis par commune d’implantation · prélèvement à l’échéance 2 060 € Dans 12 jours 17 déc. 0512 TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 249 € Dans 14 jours 20 déc. 0641 TVA de novembre (CA3) Estimation à date · préparée par le cabinet, télétransmise après votre accord 16 309 € Dans 17 jours 21 déc. 0427 TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours 24 déc. 0702 TVA de novembre (CA3) Estimation à date · préparée par le cabinet, télétransmise après votre accord 6 507 € Dans 21 jours ",
+  "hauteur": 4312,
+  "route": "{\"v\":\"ech\"}",
+  "compte": "paul"
+ },
+ "messagerie-218": {
+  "h1": [
+   "Messagerie"
+  ],
+  "actif": [],
+  "h2": [
+   "SAS Atelier Morel"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "0427 SAS Atelier Morel Inès B. : Merci ! Je termine novembre cette semaine. Vous recevr…",
+   "0512 SARL Hôtel des Tilleuls Inès B. : Vous pouvez aussi partager votre compte en lecture seu…",
+   "0388 Dr A. K., médecin Espace non relié",
+   "0633 SAS Lebrun Mobile Aucun message",
+   "0641 SAS Mobile Express Paul R. : Merci. Les 6 Z de fin novembre sont arrivés par la cai…",
+   "0655 SARL Troc Multimédia Inès B. : Nous le vérifions avec la déclaration du 3e trimestre …",
+   "0702 SAS Maison Ferrand Inès B. : Merci. À 150 € TTC par chef, la TVA n’est pas récupéra…",
+   "Envoyer"
+  ],
+  "cartes": 1,
+  "tableaux": 0,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub)) div.msgs(div.cvl(button.cv.on button.cv button.cv button.cv button.cv button.cv button.cv) div.cvt(section.card))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Messagerie Les messages sont rattachés au dossier : toute l’équipe du cabinet les voit, le client les retrouve dans « Mon cabinet ». 0427 SAS Atelier Morel Inès B. : Merci ! Je termine novembre cette semaine. Vous recevr… 0512 SARL Hôtel des Tilleuls Inès B. : Vous pouvez aussi partager votre compte en lecture seu… 0388 Dr A. K., médecin Espace non relié 0633 SAS Lebrun Mobile Aucun message 0641 SAS Mobile Express Paul R. : Merci. Les 6 Z de fin novembre sont arrivés par la cai… 0655 SARL Troc Multimédia Inès B. : Nous le vérifions avec la déclaration du 3e trimestre … 0702 SAS Maison Ferrand Inès B. : Merci. À 150 € TTC par chef, la TVA n’est pas récupéra… SAS Atelier Morel JM J. Morel 29/11 à 18:02 Bonjour Inès, j'ai déposé la facture Martel et mes tickets de novembre. Le chèque pour Menuiserie Fabre est parti ce matin. IB Inès B. 30/11 à 08:47 Merci ! Je termine novembre cette semaine. Vous recevrez la TVA de novembre pour accord avant le 15/12. Votre message Envoyer",
+  "hauteur": 808,
+  "route": "{\"v\":\"msgs\"}",
+  "compte": "claire"
+ },
+ "equipe-droits-219": {
+  "h1": [
+   "Équipe et droits"
+  ],
+  "actif": [],
+  "h2": [
+   "Droits par personne",
+   "Affectation des dossiers"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Personne",
+   "Production comptable",
+   "Télétransmission (EDI)",
+   "Signature des missions",
+   "Paie et DSN",
+   "Juridique",
+   "Inviter un client",
+   "Publier un conseil",
+   "Gérer l’équipe",
+   "Dossier",
+   "Expert-comptable signataire",
+   "Chef de mission",
+   "Comptable au quotidien",
+   "Gestionnaire de paie",
+   "Juriste",
+   "Accès au dossier"
+  ],
+  "boutons": [
+   "Modifier",
+   "Autorisé",
+   "—",
+   "Consulter"
+  ],
+  "cartes": 2,
+  "tableaux": 2,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub)) section.card(div.ch(h3) div.tw(table.t)) section.card(div.ch(h3) div.tw(table.t)) div.clair(span.clair-k span)",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Équipe et droits Vous pouvez modifier les droits en cliquant sur une case. Les écrans et les boutons s’adaptent aussitôt. Droits par personne Personne Production comptable Télétransmission (EDI) Signature des missions Paie et DSN Juridique Inviter un client Publier un conseil Gérer l’équipe CD Claire D. Expert-comptable associée Modifier Autorisé Autorisé Modifier Modifier Autorisé Autorisé Autorisé PR Paul R. Chef de mission Modifier Autorisé — Consulter Consulter Autorisé Autorisé — IB Inès B. Collaboratrice comptable Modifier — — — — — — — SV Sarah V. Gestionnaire de paie — — — Modifier — — — — ML Marc L. Juriste — — — — Modifier — — — Affectation des dossiers Dossier Expert-comptable signataire Chef de mission Comptable au quotidien Gestionnaire de paie Juriste Accès au dossier 0427 SAS Atelier Morel CD Claire D. PR Paul R. IB Inès B. SV Sarah V. ML Marc L. — 0512 SARL Hôtel des Tilleuls CD Claire D. PR Paul R. IB Inès B. — ML Marc L. — 0388 Dr A. K., médecin CD Claire D. PR Paul R. IB Inès B. — — — 0633 SAS Lebrun Mobile CD Claire D. PR Paul R. IB Inès B. — ML Marc L. — 0641 SAS Mobile Express CD Claire D. PR Paul R. IB Inès B. — ML Marc L. — 0655 SARL Troc Multimédia CD Claire D. PR Paul R. IB Inès B. — — — 0702 SAS Maison Ferrand CD Claire D. PR Paul R. IB Inès B. — ML Marc L. — EN CLAIR Le client voit dans « Mon cabinet » les personnes affectées à son dossier et leur rôle. Il ne voit jamais les droits internes ni le temps passé par personne.",
+  "hauteur": 1336,
+  "route": "{\"v\":\"team\"}",
+  "compte": "claire"
+ },
+ "veille-params": {
+  "h1": [
+   "Veille et mises à jour"
+  ],
+  "actif": [],
+  "h2": [
+   "Règles appliquées aujourd’hui",
+   "Journal des mises à jour",
+   "Ce qui se met à jour tout seul"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Domaine",
+   "Règle",
+   "Depuis",
+   "Dossiers concernés"
+  ],
+  "boutons": [],
+  "cartes": 3,
+  "tableaux": 1,
+  "listes": 7,
+  "callouts": [
+   "Prochaine mise à jour : loi de finances pour 2028 Elle est appliquée à sa publication, après validation par l’"
+  ],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub) div.pha(span.chip.ok)) div.co.info(svg(circle path) div.cot(b p)) div.grid.g2w(section.card(div.ch div.tw.compact) div.col(section.card section.card))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Veille et mises à jour Les règles fiscales, sociales et comptables sont tenues à jour par Piliqi : chaque changement de loi met à jour les calculs, les contrôles, les échéances et les explications de tous les dossiers, sans rien installer. Règles 2027.4 · 01/12/2027 Prochaine mise à jour : loi de finances pour 2028 Elle est appliquée à sa publication, après validation par l’équipe de veille : taux, seuils et barèmes changent dans tous les dossiers au 1er janvier 2028. Chaque changement est signalé ici et dans les dossiers concernés. Règles appliquées aujourd’hui Domaine Règle Depuis Dossiers concernés TVA CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires (1,1 M€ l’année en cours) ; régime simplifié supprimé 01/01/2027 Tous les dossiers à la TVA TVA Articles de loi sur la TVA dans le CIBS (livre II) ; renvois au CGI admis sur les factures jusqu’au 30/06/2028 01/01/2027 Tous les dossiers à la TVA TVA Régime de la marge des biens d’occasion (CIBS, art. L. 252-2 à L. 252-14 ; ancien art. 297 A du CGI) En vigueur Lebrun Mobile, Mobile Express, Troc Multimédia TVA Taux de Guadeloupe, Martinique et La Réunion : 8,5 % et 2,1 % (CIBS, art. L. 213-151) En vigueur Maison Ferrand (Fort-de-France) TVA Ventes à distance dans l’Union : seuil de 10 000 € HT, guichet unique OSS facultatif En vigueur Maison Ferrand TVA Cadeaux : récupération jusqu’à 73 € TTC par objet, par an et par bénéficiaire (art. 28-00 A de l’annexe IV du CGI) En vigueur Tous TVA Logement du personnel et véhicules de tourisme : non récupérable ; gazole et essence des véhicules de tourisme : 80 % En vigueur Tous Factures Réception des factures électroniques 01/09/2026 Tous Factures Émission et e-reporting pour les PME et micro-entreprises 01/09/2027 Tous Commerce Livre de police des objets achetés à des particuliers (art. 321-7 du code pénal) En vigueur Lebrun Mobile, Mobile Express, Troc Multimédia Impôt IS : taux réduit de 15 % jusqu’à 42 500 € de bénéfice (PME), 25 % au-delà En vigueur Toutes les sociétés à l’IS Impôt Liasse fiscale : 2e jour ouvré après le 1er mai, 15 jours de plus en EDI Exercice 2027 Toutes les sociétés Social DSN le 15 du mois (moins de 50 salariés) En vigueur Dossiers avec salariés Comptabilité Plan comptable général (règlement ANC n° 2022-06) Exercices ouverts depuis le 01/01/2025 Tous Journal des mises à jour 2027.4 01/12/2027 Acomptes d’impôt sur les sociétés du 15 décembre : calcul et dispense éventuelle E-reporting : contrôle des transmissions de novembre dans chaque dossier Échéancier 2028 généré pour tous les dossiers 2027.3 01/09/2027 Facturation électronique : émission obligatoire pour les PME et les micro-entreprises E-reporting des ventes aux particuliers, des achats et des ventes à l’étranger Nouveau contrôle : facture reçue hors plateforme agréée 2027.2 01/06/2027 Approbation des comptes : modèles de décisions 2027 Barème kilométrique 2027 appliqué aux notes de frais 2027.1 01/01/2027 Fin du régime simplifié de TVA (CA12) : CA3 mensuelle, ou trimestrielle jusqu’à 1 M€ de chiffre d’affaires La TVA passe du CGI au CIBS (livre II), à droit constant : la loi est citée dans le CIBS, les annexes du CGI restent en vigueur Saisie du crédit de TVA de départ, vérifié par le cabinet Taux et seuils 2027 (IS, TVA, cotisations) 2026.3 01/09/2026 Réception des factures électroniques obligatoire pour toutes les entreprises Grandes entreprises et ETI : émission obligatoire Ce qui se met à jour tout seul Les calculs : CA3, TVA sur marge, autoliquidation, IS, acomptes. Les contrôles de chaque dossier et leurs explications « En clair ». L’échéancier de chaque client, au jour près. Les écrans de la société : ce qu’elle voit change en même temps que ce que voit le cabinet.",
+  "hauteur": 1871,
+  "route": "{\"v\":\"params\"}",
+  "compte": "claire"
+ },
+ "juridique-229": {
+  "h1": [
+   "Juridique"
+  ],
+  "actif": [],
+  "h2": [
+   "Approbation des comptes",
+   "Dernières actions"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Société",
+   "Dirigeant",
+   "Comptes 2026",
+   "Comptes 2027",
+   ""
+  ],
+  "boutons": [
+   "0427 SAS Atelier Morel",
+   "Ouvrir",
+   "0512 SARL Hôtel des Tilleuls",
+   "0633 SAS Lebrun Mobile",
+   "0641 SAS Mobile Express",
+   "0655 SARL Troc Multimédia",
+   "0702 SAS Maison Ferrand"
+  ],
+  "cartes": 2,
+  "tableaux": 1,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub)) section.card(div.ch(h3) div.tw(table.t)) section.card(div.ch(h3) div.empty(svg span))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Juridique Approbation des comptes, dépôt au greffe et registres des sociétés clientes. Approbation des comptes Société Dirigeant Comptes 2026 Comptes 2027 0427 SAS Atelier Morel J. Morel, président Approuvés le 24/06/2027 · déposés le 15/07/2027 À programmer avant le 30/06/2028 Ouvrir 0512 SARL Hôtel des Tilleuls S. Renaud, gérant majoritaire Approuvés le 28/06/2027 · déposés le 22/07/2027 À programmer avant le 30/06/2028 Ouvrir 0633 SAS Lebrun Mobile N. Lebrun, président Approuvés le 21/06/2027 · déposés le 12/07/2027 À programmer avant le 30/06/2028 Ouvrir 0641 SAS Mobile Express S. Haddad, président Approuvés le 25/06/2027 · déposés le 20/07/2027 À programmer avant le 30/06/2028 Ouvrir 0655 SARL Troc Multimédia J. Masson, gérant Approuvés le 28/06/2027 · déposés le 26/07/2027 À programmer avant le 30/06/2028 Ouvrir 0702 SAS Maison Ferrand C. Ferrand, président Approuvés le 24/06/2027 · déposés le 19/07/2027 À programmer avant le 30/06/2028 Ouvrir Dernières actions Aucune activité pour le moment",
+  "hauteur": 808,
+  "route": "{\"v\":\"jur\"}",
+  "compte": "marc"
+ },
+ "journal-dossiers-221": {
+  "h1": [
+   "Journal d’audit"
+  ],
+  "actif": [],
+  "h2": [
+   "Dernières actions"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [],
+  "cartes": 1,
+  "tableaux": 0,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub)) section.card(div.ch(h3) ul.log(li li li li li li li li li li li li li li))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Journal d’audit Chaque action faite sur un dossier, par le cabinet comme par le client, horodatée et conservée. Rien ne s’efface : une correction est une nouvelle ligne. Dernières actions CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour signature 0427 02/12 à 16:20 IB Inès B. a comptabilisé les factures de vente et d’achat de novembre reçues par la plateforme 0427 02/12 à 15:40 IB Inès B. a rapproché les opérations bancaires de novembre au fil de l’eau 0427 02/12 à 15:05 IB Inès B. a comptabilisé les Z de caisse du 1er au 21 novembre 0512 02/12 à 11:20 IB Inès B. a comptabilisé les Z du 1er au 21 novembre des 3 boutiques 0641 01/12 à 16:30 SV Sarah V. a préparé la DSN de novembre (prête à déposer) 0427 01/12 à 10:15 PR Paul R. a ouvert le dossier 2027 et préparé l’invitation à relier l’espace Piliqi 0388 29/11 à 17:45 PR Paul R. a renvoyé au client la facture « casque audio » (au nom d’un particulier) 0641 29/11 à 10:05 SV Sarah V. a publié les 7 bulletins de paie de novembre 0427 26/11 à 14:30 PR Paul R. a télétransmis la TVA d’octobre : acceptée par la DGFiP 0702 21/11 à 10:12 PR Paul R. a télétransmis la TVA d’octobre : acceptée par la DGFiP 0512 16/11 à 10:20 PR Paul R. a télétransmis la TVA d’octobre (7 318 €) : acceptée par la DGFiP 0427 16/11 à 10:02 PR Paul R. a télétransmis la TVA d’octobre : acceptée par la DGFiP 0641 16/11 à 09:40 PR Paul R. a télétransmis la TVA du 3e trimestre (crédit reporté) : acceptée par la DGFiP 0655 14/10 à 15:45 PR Paul R. a télétransmis la TVA du 3e trimestre : acceptée par la DGFiP 0633 14/10 à 15:20 PR Paul R. a vérifié le crédit de TVA de départ saisi par C. Ferrand (1 250 €) 0702 14/01 à 11:00",
+  "hauteur": 1288,
+  "route": "{\"v\":\"audit\"}",
+  "compte": "claire"
+ },
+ "dos-synthese": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Synthèse"
+  ],
+  "h2": [
+   "Chiffre d’affaires par mois",
+   "Avancement de novembre",
+   "Prochaines échéances",
+   "Équipe du dossier",
+   "Contrôles en continu",
+   "Mission 2027",
+   "Activité sur le dossier"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [
+   "Chiffre d’affaires 2027 724 530 € −4,7 % sur 11 mois par rapport à 2026",
+   "Résultat provisoire 73 653 € Au 30/11, avant amortissements et impôt",
+   "Trésorerie 72 926 € Banque et caisse en comptabilité",
+   "Clients à encaisser 103 662 € Factures non réglées",
+   "Fournisseurs à payer 32 148 € Factures non réglées",
+   "TVA de novembre 6 464 € À préparer",
+   "4 satisfaisants",
+   "",
+   "3 à surveiller",
+   "",
+   "2 anomalies",
+   ""
+  ],
+  "th": [
+   "Mois",
+   "2027",
+   "2026"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Tout voir",
+   "Voir tous les contrôles"
+  ],
+  "cartes": 7,
+  "tableaux": 1,
+  "listes": 6,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.tiles(div.tile div.tile div.tile div.tile div.tile div.tile) div.grid.g2w(section.card div.col) div.grid.g3(section.card section.card section.card) section.card(div.ch ul.log))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Chiffre d’affaires 2027 724 530 € −4,7 % sur 11 mois par rapport à 2026 Résultat provisoire 73 653 € Au 30/11, avant amortissements et impôt Trésorerie 72 926 € Banque et caisse en comptabilité Clients à encaisser 103 662 € Factures non réglées Fournisseurs à payer 32 148 € Factures non réglées TVA de novembre 6 464 € À préparer Chiffre d’affaires par mois 2026 dans l’info-bulle et le tableau 0 50 k€ 100 k€ janv. févr. mars avr. mai juin juil. août sept. oct. 71,43 k€ nov. déc. Voir le tableau Avancement de novembre 60 % Pièces et factures 17 / 25 traitées Banque 24 / 33 opérations rapprochées TVA de novembre À préparer Prochaines échéances Tout voir 15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours 15 déc. Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours 15 déc. CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 1 846 € Dans 12 jours 21 déc. TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours Équipe du dossier CD Claire D. Expert-comptable signataire · propriétaire du cabinet PR Paul R. Chef de mission IB Inès B. Comptable au quotidien SV Sarah V. Gestionnaire de paie ML Marc L. Juriste Contrôles en continu 4 satisfaisants 3 à surveiller 2 anomalies Factures en double Scierie Durand SD-27-1184 : déjà comptabilisée (même numéro, même montant) Fournisseurs en solde débiteur Quincaillerie Martel : 223,80 € payés sans facture comptabilisée Pièces reçues non comptabilisées 8 pièces en attente de validation Voir tous les contrôles Mission 2027 Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel 890 € HT par mois (comptabilité, paie, juridique) Activité sur le dossier CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour signature 02/12 à 16:20 IB Inès B. a comptabilisé les factures de vente et d’achat de novembre reçues par la plateforme 02/12 à 15:40 IB Inès B. a rapproché les opérations bancaires de novembre au fil de l’eau 02/12 à 15:05 SV Sarah V. a préparé la DSN de novembre (prête à déposer) 01/12 à 10:15 SV Sarah V. a publié les 7 bulletins de paie de novembre 26/11 à 14:30 PR Paul R. a télétransmis la TVA d’octobre (7 318 €) : acceptée par la DGFiP 16/11 à 10:02",
+  "hauteur": 2483,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"syn\"}",
+  "compte": "paul"
+ },
+ "dos-fiche": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Fiche"
+  ],
+  "h2": [
+   "Fiche du dossier",
+   "Identité",
+   "Fiscalité",
+   "Mission et équipe",
+   "Social",
+   "Lien avec le client",
+   "Dossier permanent",
+   "Prochaines obligations"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "cartes": 7,
+  "tableaux": 0,
+  "listes": 9,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.ph2(div) div.grid.g2(section.card section.card) div.grid.g2(section.card div) div.grid.g2(section.card section.card))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Fiche du dossier Identité, régimes, mission et dossier permanent, tenus à jour par l’annuaire des entreprises, la liaison Piliqi et les règles 2027.4. Identité Dénomination SAS Atelier Morel Forme SAS au capital de 20 000 € SIREN 001 122 332 Activité 43.32A · Travaux de menuiserie bois et PVC Siège ZA des Grands Champs, lot 12 Dirigeant J. Morel, président Associés J. Morel (85 %) et A. Morel (15 %) Fiscalité Régime Impôt sur les sociétés · BIC TVA CA3 mensuelle · échéance le 21 du mois Exercice 01/01/2027 – 31/12/2027 Déclaration annuelle Liasse 2065 et annexes Mission et équipe Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel Honoraires 890 € HT par mois (comptabilité, paie, juridique) Budget temps 118,5 h passées sur 142 h prévues CD Claire D. Expert-comptable signataire · propriétaire du cabinet PR Paul R. Chef de mission IB Inès B. Comptable au quotidien SV Sarah V. Gestionnaire de paie ML Marc L. Juriste L’équipe donne l’accès à ce client : le propriétaire du cabinet la compose. Social Effectif 7 salariés Paie Bulletins et DSN faits par le cabinet DSN Mensuelle, le 15 Lien avec le client Relié depuis le 11/01/2027 Factures Pièces Banque Paie Juridique Invitation du cabinet acceptée, actif depuis le 11/01/2027 · demandé par Claire D. · accepté par J. Morel. 5 autorisations accordées à votre cabinet Dossier permanent 6/6 Statuts à jour Extrait Kbis de moins de trois mois Pièce d’identité du dirigeant et bénéficiaires effectifs Lettre de mission signée Mandat de télétransmission (EDI) Mandat SEPA et relevé d’identité bancaire Prochaines obligations 15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours 15 déc. Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours 15 déc. CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 1 846 € Dans 12 jours 21 déc. TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours 17 janv. 2028 DSN de décembre Déposée par le cabinet (le 15 tombe un samedi) Planifié 21 janv. 2028 TVA de décembre (CA3) Préparée par le cabinet Planifié",
+  "hauteur": 1887,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"fiche\"}",
+  "compte": "paul"
+ },
+ "dos-pieces": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Pièces"
+  ],
+  "h2": [
+   "Scierie Durand AV-27-0091",
+   "Écriture proposée · journal des achats"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [
+   "À traiter 8",
+   "Comptabilisées 0",
+   "Rejetées 0",
+   "Toutes 8"
+  ],
+  "tuiles": [],
+  "th": [
+   "Désignation",
+   "HT",
+   "TVA"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "À traiter 8",
+   "Comptabilisées 0",
+   "Rejetées 0",
+   "Toutes 8",
+   "Scierie Durand AV-27-0091 · 30/11 · Facture électronique Avoir -312,00 €",
+   "Télécom Pro TP-11-2027 · 28/11 · Facture électronique 95,99 €",
+   "Outillage Pro Lyon OPL-77812 · 24/11 · Facture électronique Immobilisation 7 776,00 €",
+   "Restaurant L'Établi NE-2311-118 · 23/11 · Photo (application mobile) Commentaire 104,00 €",
+   "Station du Pont T-221127-0457 · 21/11 · Photo (application mobile) Lecture 88 % 126,00 €",
+   "Scierie Durand SD-27-1184 · 04/11 · Déposée par le client Doublon 3 744,00 €",
+   "Quincaillerie Martel QM-5631 · 09/11 · Déposée par le client 223,80 €",
+   "Énergie Locale EL-2027-118843 · 03/11 · Facture électronique 375,00 €",
+   "Valider l’écriture",
+   "Rejeter"
+  ],
+  "cartes": 0,
+  "tableaux": 1,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "SELECT",
+   "SELECT"
+  ],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.bar(div.fcs span.sp span.muted.small) div.split(div.plist div.pdet))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges À traiter 8 Comptabilisées 0 Rejetées 0 Toutes 8 15 factures de novembre déjà comptabilisées automatiquement (plateforme agréée, ventes Piliqi) Scierie Durand AV-27-0091 · 30/11 · Facture électronique Avoir -312,00 € Télécom Pro TP-11-2027 · 28/11 · Facture électronique 95,99 € Outillage Pro Lyon OPL-77812 · 24/11 · Facture électronique Immobilisation 7 776,00 € Restaurant L'Établi NE-2311-118 · 23/11 · Photo (application mobile) Commentaire 104,00 € Station du Pont T-221127-0457 · 21/11 · Photo (application mobile) Lecture 88 % 126,00 € Scierie Durand SD-27-1184 · 04/11 · Déposée par le client Doublon 3 744,00 € Quincaillerie Martel QM-5631 · 09/11 · Déposée par le client 223,80 € Énergie Locale EL-2027-118843 · 03/11 · Facture électronique 375,00 € Scierie Durand AV-27-0091 Facture électronique · reçue le 30/11/2027 · AV-27-0091.xml Données structurées reçues de la plateforme agréée : rien à lire ni à ressaisir Scierie Durand AVOIR n° AV-27-0091 Date : 30/11/2027 Échéance : 04/12/2027 Client : SAS Atelier Morel Désignation HT TVA Avoir : planches de chêne retournées (défaut de séchage) -260,00 20 % Total HT -260,00 TVA -52,00 Total TTC -312,00 Écriture proposée · journal des achats Compte 205000 · Logiciels 207000 · Fonds commercial 211000 · Terrains 213500 · Installations générales, agencements 215400 · Matériel industriel 215500 · Outillage industriel (atelier de réparation) 218200 · Matériel de transport 218300 · Matériel de bureau et informatique 218400 · Mobilier 231300 · Constructions et agencements en cours 601000 · Achats de matières premières (bois, panneaux) 601100 · Achats de denrées alimentaires 602200 · Fournitures consommables 603700 · Variation des stocks de marchandises 604000 · Prestations incorporées (façonnage) 606100 · Énergie (électricité, gaz) 606110 · Électricité 606140 · Carburant 606300 · Petit équipement et outillage 606400 · Fournitures administratives 606800 · Produits d'accueil et d'entretien 607010 · Achats d’épicerie fine 607020 · Achats de vins et spiritueux 607040 · Achats de rhums et vins · Martinique 607050 · Achats d’épicerie · Martinique 607100 · Achats de boissons alcoolisées 607200 · Achats de boissons sans alcool 607300 · Achats de téléphones neufs 607400 · Achats de téléphones d’occasion (régime de la marge) 607410 · Achats de consoles et jeux d’occasion (régime de la marge) 607420 · Achats d’ordinateurs et tablettes d’occasion (régime de la marge) 607500 · Achats de pièces détachées 607600 · Achats d’accessoires 607800 · Achats de jeux vidéo et consoles neufs 612200 · Crédit-bail mobilier 613200 · Loyers immobiliers 613500 · Locations de matériel 615200 · Entretien des locaux et de la climatisation 615500 · Entretien et réparations 616000 · Primes d'assurance 616100 · Assurance multirisque 622200 · Commissions de réservation 622600 · Honoraires 622800 · Commissions de la place de marché 623000 · Publicité 623400 · Cadeaux à la clientèle 624100 · Transports sur achats et dédouanement 624200 · Transports sur ventes 625100 · Déplacements 625110 · Voyages et déplacements 625600 · Missions (hébergement) 625700 · Réceptions 626000 · Télécommunications 627000 · Services bancaires 627800 · Commissions sur cartes bancaires 628100 · Abonnements (caisse certifiée, outils de diagnostic) 628400 · Blanchisserie 635110 · Cotisation foncière des entreprises 635120 · Taxe foncière Montant HT TVA Sans TVA 5,5 % 10 % 20 % Fournisseur : Scierie Durand (F0042 · compte 401000) Date 30/11/2027 · échéance 04/12/2027 Total HT -260,00 € TVA déductible -52,00 € Total TTC -312,00 € Concorde avec le total du d",
+  "hauteur": 1241,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"pieces\"}",
+  "compte": "paul"
+ },
+ "dos-charges": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Charges"
+  ],
+  "h2": [
+   "Ce qui est déjà saisi",
+   "Charges de novembre 2027",
+   "La TVA du mois"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [
+   "Charges validées en 2027 105 125,40 € Hors taxes · 124 charges validées",
+   "TVA récupérée 19 810,70 € Sur les charges validées",
+   "À valider 5 Déposées, à vous de valider",
+   "Renvoyées à la société 0 Aucune",
+   "TVA collectée 14 286,00 € ventes nettes des avoirs",
+   "TVA déductible 6 431,30 € achats 5 298,00 € + charges validées 1 133,30 €",
+   "TVA du mois (estimation) 7 712,64 € avec 142,06 € de TVA de charges à valider"
+  ],
+  "th": [
+   "Type",
+   "Janv.",
+   "Févr.",
+   "Mars",
+   "Avr.",
+   "Mai",
+   "Juin",
+   "Juil.",
+   "Août",
+   "Sept.",
+   "Oct.",
+   "Nov.",
+   "Déc.",
+   "ÉTAT",
+   "TYPE ET DATE",
+   "FOURNISSEUR ET N°",
+   "TTC",
+   "TVA DÉDUCTIBLE",
+   "GESTES",
+   "",
+   "TVA collectée",
+   "TVA déductible",
+   "TVA du mois",
+   "Crédit reporté de la période d’avant",
+   "TVA à payer",
+   "Crédit de TVA à reporter",
+   "Réelle",
+   "Estimation, avec les charges à valider"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Télécharger",
+   "Ajouter une charge",
+   "Types de charge",
+   "Ajouter un type",
+   "✓",
+   "·",
+   "!",
+   "✓ 2",
+   "✓ 3",
+   "! 2",
+   "Janv.",
+   "Févr.",
+   "Mars",
+   "Avr.",
+   "Mai",
+   "Juin",
+   "Juil.",
+   "Août",
+   "Sept.",
+   "Oct.",
+   "Nov.",
+   "Déc.",
+   "Corriger",
+   "Valider"
+  ],
+  "cartes": 3,
+  "tableaux": 3,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "SELECT",
+   "SELECT",
+   "SELECT"
+  ],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.fi-stack(dl.piliqi-charges__tuiles.pc-totaux div.pc-filt div.pc-actions section.fi-sec section.fi-sec.pc-liste section.fi-sec))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Charges validées en 2027 105 125,40 € Hors taxes · 124 charges validées TVA récupérée 19 810,70 € Sur les charges validées À valider 5 Déposées, à vous de valider Renvoyées à la société 0 Aucune Période Année 2027 Année 2026 Vue Toutes les charges À valider Renvoyées au client Télécharger Ajouter une charge Types de charge Ajouter un type Ce qui est déjà saisi Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois. Type Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. Loyer ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Électricité ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ! · Téléphone et internet ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ! · Assurances ✓ 2 ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Honoraires ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Entretien et réparations ✓ · ✓ ✓ · ✓ · ✓ ✓ ✓ · · Fournitures ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ 3 ! 2 · Carburant ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ! · Repas et réceptions · · · · · · · · · · ! · Transport de personnes ✓ ✓ ✓ ✓ ✓ ✓ ✓ · ✓ ✓ · · Frais bancaires ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · · Publicité · ✓ · · ✓ · · · ✓ · · · Sous-traitance · ✓ ✓ · ✓ ✓ · · ✓ ✓ ✓ · Location de matériel ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · ◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi Charges de novembre 2027 Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi. Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. ÉTAT TYPE ET DATE FOURNISSEUR ET N° TTC TVA DÉDUCTIBLE GESTES ✓ Validée Validée par le cabinet Loyer Pièce du 02/11/2027 SCI Les Charpentiers N° LOY-2711 Plateforme agréée 3 120,00 € 520,00 € Corriger ! À valider Électricité Pièce du 03/11/2027 Énergie Locale N° EL-2027-118843 Plateforme agréée 375,00 € 62,50 € Valider ! À valider Téléphone et internet Pièce du 28/11/2027 Télécom Pro N° TP-11-2027 Plateforme agréée 95,99 € 16,00 € Valider ✓ Validée Validée par le cabinet Assurances Pièce du 05/11/2027 Banque (sans facture) N° REL-11 Saisie du comptable 412,00 € 0,00 € Corriger ✓ Validée Validée par le cabinet Honoraires Pièce du 18/11/2027 Cabinet Exemple N° CE-2027-11-0427 Plateforme agréée 1 068,00 € 178,00 € Corriger ! À valider Fournitures Pièce du 09/11/2027 Quincaillerie Martel N° QM-5631 Saisie du client · J. Morel 223,80 € 37,30 € Valider ✓ Validée Validée par le cabinet Fournitures Pièce du 05/11/2027 Colles & Vernis Pro N° CVP-3310 Plateforme agréée 583,80 € 97,30 € Corriger ! À valider Carburant Pièce du 21/11/2027 Station du Pont N° T-221127-0457 Saisie du client · J. Morel 126,00 € 16,80 € sur 21,00 € Valider ! À valider Repas et réceptions Pièce du 23/11/2027 Restaurant L'Établi N° NE-2311-118 Saisie du client · J. Morel 104,01 € 9,46 € Valider ✓ Validée Validée par le cabinet Sous-traitance Pièce du 26/11/2027 Menuiserie Fabre N° MF-0412 Saisie du client 1 260,00 € 210,00 € Corriger ✓ Validée Validée par le cabinet Location de matériel Pièce du 15/11/2027 Loc'Utilitaires N° LU-2711 Plateforme agréée 768,00 € 128,00 € Corriger Total du mois 8 136,60 € 1 275,36 € La TVA du mois Telle que votre tableau de bord la compte : les ventes, les achats et les charges validées, puis l’estimation avec les charges à valider. Mois Janvier 2027 Février 2027 Mars 2027 Avril 2027 Mai 2027 Juin 2027 Juillet 2027 Août 2027 Septembre 2027 Octobre 2027 Novembre 2027 Décembre 2027 TVA collectée 14 286,00 € ventes nettes des avoirs TVA déductible 6 431,30 € achats 5 298,00 € + charges val",
+  "hauteur": 3199,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"charges\"}",
+  "compte": "paul"
+ },
+ "dos-banque": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Banque"
+  ],
+  "h2": [
+   "Opérations bancaires",
+   "État de rapprochement"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [
+   "À traiter 10",
+   "Rapprochées 24",
+   "Toutes 34"
+  ],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "À traiter 10",
+   "Rapprochées 24",
+   "Toutes 34",
+   "Valider les 4 propositions prêtes",
+   "Valider",
+   "Affecter",
+   "Voir la pièce",
+   "Demander au client"
+  ],
+  "cartes": 2,
+  "tableaux": 0,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.grid.g2w(section.card section.card))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Opérations bancaires À traiter 10 Rapprochées 24 Toutes 34 Valider les 4 propositions prêtes 01/12 PRLV SEPA SCI LES CHARPENTIERS LOYER DEC Loyer mensuel (bail, quittance de décembre) → 613200 Loyers immobiliers −3 120,00 € Valider Affecter 30/11 FRAIS TENUE DE COMPTE NOVEMBRE Frais bancaires (règle habituelle) → 627000 Services bancaires −18,00 € Valider Affecter 29/11 PRLV SEPA TELECOM PRO TP-11-2027 Pièce reçue, à comptabiliser d’abord : Télécom Pro TP-11-2027 −95,99 € Voir la pièce 26/11 CB MARKETPLACE PRO 25/11 Aucune facture ni pièce correspondante −642,50 € Demander au client Affecter 26/11 CB OUTILLAGE PRO LYON 24/11 Pièce reçue, à comptabiliser d’abord : Outillage Pro Lyon OPL-77812 −7 776,00 € Voir la pièce 26/11 VIR SEPA AGENCE LUMEN F2027-0201 Facture F2027-0201 · Agence Lumen : lettrage automatique +14 880,00 € Valider Affecter 26/11 VIR SEPA PHARMACIE DES HALLES F2027-0206 Facture F2027-0206 · Pharmacie des Halles : lettrage automatique +13 560,00 € Valider Affecter 24/11 CB RESTAURANT L'ETABLI 23/11 Pièce reçue, à comptabiliser d’abord : Restaurant L'Établi NE-2311-118 −104,00 € Voir la pièce 22/11 CB STATION DU PONT 21/11 Pièce reçue, à comptabiliser d’abord : Station du Pont T-221127-0457 −126,00 € Voir la pièce 18/11 PRLV SEPA ENERGIE LOCALE EL-2027-118843 Pièce reçue, à comptabiliser d’abord : Énergie Locale EL-2027-118843 −375,00 € Voir la pièce État de rapprochement Solde du relevé bancaire au 30/11/2027 93 488,17 € Opérations du relevé pas encore comptabilisées (9) -19 302,51 € Chèques émis, pas encore débités (1) -1 260,00 € Solde du compte 512 « Banque » en comptabilité 72 925,66 € Écart inexpliqué 0,00 € EN CLAIR Le relevé et la comptabilité concordent : la différence vient seulement des opérations encore à traiter et des chèques émis, pas encore encaissés.",
+  "hauteur": 1480,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"banque\"}",
+  "compte": "paul"
+ },
+ "dos-ecritures": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Écritures"
+  ],
+  "h2": [
+   "Écritures"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Compte",
+   "Intitulé",
+   "Débit",
+   "Crédit"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Filtrer",
+   "Nouvelle écriture",
+   "Afficher 40 de plus"
+  ],
+  "cartes": 1,
+  "tableaux": 40,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "SELECT",
+   "SELECT",
+   "Libellé, pièce, compte, tiers…"
+  ],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(section.card(div.ch form.bar.wrap p.muted.small div.erl-list div.acts))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Écritures Journal Tous les journaux Ventes Achats Banque Paie Opérations diverses À-nouveaux Mois Toute l’année 2027 janvier février mars avril mai juin juillet août septembre octobre novembre décembre Rechercher Filtrer Nouvelle écriture 117 écritures · 4 348 431,41 € au débit. Cliquez sur une écriture pour voir ses lignes. 30/11 PA Paie de novembre 2027 · 7 bulletins PA-11 · Comptabilisée 30 607,00 € 29/11 BQ Chèque n°0004471 · Menuiserie Fabre MF-0412 CHQ-0004471 · Comptabilisée 1 260,00 € 29/11 BQ Salaires de novembre (virements) REL-11 · Comptabilisée 17 144,23 € 29/11 VT Crèche Les Lutins · Mobilier enfants sur mesure F2027-0208 · Facture émise dans Piliqi par la société 4 980,00 € 26/11 AC Menuiserie Fabre · Façonnage de panneaux MF-0412 · Pièce déposée par le client 1 260,00 € 25/11 BQ Prélèvement honoraires Cabinet Exemple REL-11 · Comptabilisée 1 068,00 € 25/11 BQ Règlement Quincaillerie Martel QM-5631 REL-11 · Comptabilisée 223,80 € 25/11 VT Agence Lumen · Rayonnages d'archives F2027-0207 · Facture émise dans Piliqi par la société 6 336,00 € 22/11 BQ Règlement Boulangerie Vasseur F2027-0188 REL-11 · Comptabilisée 1 650,00 € 22/11 BQ TVA d’octobre (CA3) REL-11 · Comptabilisée 7 318,00 € 19/11 BQ Règlement Optique Martin F2027-0190 REL-11 · Comptabilisée 17 160,00 € 19/11 BQ Règlement Quincaillerie Martel QM-5510 REL-11 · Comptabilisée 372,00 € 19/11 VT Pharmacie des Halles · Agencement de l'officine, situation n°1 F2027-0206 · Facture émise dans Piliqi par la société 13 560,00 € 18/11 AC Cabinet Exemple · Honoraires de novembre (forfait mensuel) CE-2027-11-0427 · Facture électronique reçue (plateforme agréée) 1 068,00 € 16/11 VT Cabinet dentaire Roussel · Agencement de la salle d'attente F2027-0205 · Facture émise dans Piliqi par la société 9 180,00 € 15/11 BQ Règlement Librairie du Parvis F2027-0187 REL-11 · Comptabilisée 11 340,00 € 15/11 BQ Règlement Panneaux Rhône Bois PRB-8841 REL-11 · Comptabilisée 2 712,00 € 15/11 BQ Prélèvement Loc'Utilitaires REL-11 · Comptabilisée 768,00 € 15/11 BQ Échéance du prêt « matériel » REL-11 · Comptabilisée 1 100,00 € 15/11 BQ Échéance du prêt « nouvel atelier » REL-11 · Comptabilisée 1 439,61 € 15/11 BQ Prélèvement à la source d’octobre (DSN) REL-11 · Comptabilisée 802,37 € 15/11 BQ Retraite complémentaire et prévoyance d’octobre (DSN) REL-11 · Comptabilisée 3 209,60 € 15/11 BQ Cotisations Urssaf d’octobre (DSN) REL-11 · Comptabilisée 9 539,20 € 15/11 AC Loc'Utilitaires · Crédit-bail du fourgon, novembre LU-2711 · Facture électronique reçue (plateforme agréée) 768,00 € 12/11 BQ Règlement Maintenance Machines Bois REL-11 · Comptabilisée 3 768,00 € 12/11 BQ Règlement Agence Lumen F2027-0189 REL-11 · Comptabilisée 14 880,00 € 12/11 VT Boulangerie Vasseur · Comptoir de vente sur mesure F2027-0204 · Facture émise dans Piliqi par la société 17 040,00 € 10/11 BQ Règlement Agence Lumen F2027-0186 REL-11 · Comptabilisée 16 320,00 € 10/11 AC Panneaux Rhône Bois · Panneaux MDF et stratifiés PRB-8907 · Facture électronique reçue (plateforme agréée) 5 844,00 € 08/11 BQ Règlement Garage Moderne F2027-0185 REL-11 · Comptabilisée 9 600,00 € 08/11 AC Bâtir Ouest · Construction du nouvel atelier, situation n°8 BO-SIT8 · Facture électronique reçue (plateforme agréée) 22 200,00 € 08/11 VT SCI Les Marronniers · Remplacement des portes palières F2027-0203 · Facture émise dans Piliqi par la société 8 220,00 € 05/11 BQ Règlement Colles & Vernis Pro CVP-3255 REL-11 · Comptabilisée 1 716,00 € 05/11 BQ Règlement Scierie Durand SD-27-1102 REL-11 · Comptabilisée 4 776,00 € 05/11 BQ Assurance flotte et atel",
+  "hauteur": 2944,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"ecr\"}",
+  "compte": "paul"
+ },
+ "dos-comptes": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Comptes"
+  ],
+  "h2": [
+   "Balance générale au 03/12/2027"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [
+   "Balance",
+   "Grand livre",
+   "Clients",
+   "Fournisseurs"
+  ],
+  "tuiles": [],
+  "th": [
+   "Compte",
+   "Intitulé",
+   "Total débit",
+   "Total crédit",
+   "Solde débiteur",
+   "Solde créditeur"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Balance",
+   "Grand livre",
+   "Fournisseurs",
+   "101300",
+   "106100",
+   "106800",
+   "120000",
+   "164000",
+   "211000",
+   "215400",
+   "218200",
+   "218300",
+   "231300",
+   "275000",
+   "281540",
+   "281820",
+   "281830",
+   "310000",
+   "331000",
+   "401000",
+   "404000",
+   "408100",
+   "411000",
+   "421000",
+   "428200",
+   "431000",
+   "437100",
+   "438200",
+   "442100",
+   "444000",
+   "445510",
+   "445620",
+   "445660",
+   "445710",
+   "455100",
+   "486000",
+   "512000",
+   "601000",
+   "602200",
+   "604000",
+   "606100",
+   "606140",
+   "606300",
+   "612200",
+   "613200"
+  ],
+  "cartes": 1,
+  "tableaux": 1,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.bar(div.fcs) section.card(div.ch div.tw))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Balance Grand livre Clients Fournisseurs Balance générale au 03/12/2027 Compte Intitulé Total débit Total crédit Solde débiteur Solde créditeur Classe 1 · Capitaux 101300 Capital souscrit, appelé, versé 0,00 € 20 000,00 € 20 000,00 € 106100 Réserve légale 0,00 € 2 000,00 € 2 000,00 € 106800 Autres réserves 0,00 € 155 020,00 € 155 020,00 € 120000 Résultat de l'exercice précédent 58 640,00 € 58 640,00 € 164000 Emprunts auprès des établissements de crédit 18 147,20 € 231 200,00 € 213 052,80 € Classe 2 · Immobilisations 211000 Terrains 85 000,00 € 0,00 € 85 000,00 € 215400 Matériel industriel 74 500,00 € 0,00 € 74 500,00 € 218200 Matériel de transport 32 000,00 € 0,00 € 32 000,00 € 218300 Matériel de bureau et informatique 4 400,00 € 0,00 € 4 400,00 € 231300 Constructions et agencements en cours 190 000,00 € 0,00 € 190 000,00 € 275000 Dépôts et cautionnements versés 5 200,00 € 0,00 € 5 200,00 € 281540 Amortissements du matériel industriel 0,00 € 29 616,48 € 29 616,48 € 281820 Amortissements du matériel de transport 0,00 € 19 200,00 € 19 200,00 € 281830 Amortissements du matériel de bureau 0,00 € 2 200,00 € 2 200,00 € Classe 3 · Stocks et en-cours 310000 Stocks de matières premières 18 420,00 € 0,00 € 18 420,00 € 331000 En-cours de production 6 850,00 € 0,00 € 6 850,00 € Classe 4 · Tiers 401000 Fournisseurs 372 464,11 € 382 412,11 € 9 948,00 € 404000 Fournisseurs d'immobilisations 205 800,00 € 228 000,00 € 22 200,00 € 408100 Fournisseurs, factures non parvenues 2 150,00 € 2 150,00 € 411000 Clients 911 116,00 € 807 454,00 € 103 662,00 € 421000 Personnel, rémunérations dues 189 342,08 € 189 342,08 € 428200 Dettes provisionnées pour congés payés 0,00 € 14 300,00 € 14 300,00 € 431000 Urssaf 104 961,00 € 114 434,24 € 9 473,24 € 437100 Retraite complémentaire et prévoyance 35 417,00 € 38 604,16 € 3 187,16 € 438200 Charges sociales sur congés payés 0,00 € 5 860,00 € 5 860,00 € 442100 Prélèvement à la source 9 249,15 € 10 051,52 € 802,37 € 444000 État, impôt sur les sociétés 14 620,00 € 4 210,00 € 10 410,00 € 445510 TVA à décaisser 46 390,60 € 46 390,60 € 445620 TVA déductible sur immobilisations 38 000,00 € 34 300,00 € 3 700,00 € 445660 TVA déductible sur autres biens et services 60 578,70 € 57 847,40 € 2 731,30 € 445710 TVA collectée (20 %) 130 620,00 € 144 906,00 € 14 286,00 € 455100 Associés, comptes courants 0,00 € 15 000,00 € 15 000,00 € 486000 Charges constatées d'avance 1 240,00 € 1 240,00 € Classe 5 · Financier 512000 Banque 1 080 298,48 € 1 007 372,82 € 72 925,66 € Classe 6 · Charges 601000 Achats de matières premières (bois, panneaux) 203 840,01 € 2 150,00 € 201 690,01 € 602200 Fournitures consommables 13 548,50 € 0,00 € 13 548,50 € 604000 Prestations incorporées (façonnage) 15 450,00 € 0,00 € 15 450,00 € 606100 Énergie (électricité, gaz) 3 580,00 € 0,00 € 3 580,00 € 606140 Carburant 5 460,00 € 0,00 € 5 460,00 € 606300 Petit équipement et outillage 4 180,00 € 0,00 € 4 180,00 € 612200 Crédit-bail mobilier 7 040,00 € 0,00 € 7 040,00 € 613200 Loyers immobiliers 28 600,00 € 0,00 € 28 600,00 € 615500 Entretien et réparations 6 230,00 € 0,00 € 6 230,00 € 616000 Primes d'assurance 5 772,00 € 0,00 € 5 772,00 € 622600 Honoraires 12 190,00 € 0,00 € 12 190,00 € 623000 Publicité 1 150,00 € 0,00 € 1 150,00 € 625100 Déplacements 825,00 € 0,00 € 825,00 € 626000 Télécommunications 799,90 € 0,00 € 799,90 € 627000 Services bancaires 300,00 € 0,00 € 300,00 € 635120 Taxe foncière 680,00 € 0,00 € 680,00 € 641100 Salaires 253 620,00 € 0,00 € 253 620,00 € 645100 Cotisations Urssaf 65 747,76 € 0,00 € 65 747,76 € 645300 Cotisations de retraite complém",
+  "hauteur": 2821,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"comptes\"}",
+  "compte": "paul"
+ },
+ "dos-tva": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "TVA"
+  ],
+  "h2": [
+   "TVA de novembre 2027 · CA3",
+   "Déclaration CA3 · calculée en direct depuis la comptabilité",
+   "Comment ce montant est calculé",
+   "Règles appliquées",
+   "Le crédit de TVA de la société",
+   "Déclarations de TVA 2027"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [
+   "Selon la comptabilité 7 854,70 € À payer · écritures validées",
+   "Avec les pièces en attente 6 464,44 € À payer · 8 pièces pas encore validées",
+   "État de la déclaration À préparer",
+   "Échéance 21/12/2027 Dans 18 jours"
+  ],
+  "th": [
+   "Ligne",
+   "Libellé, et ce qu’elle veut dire",
+   "Base HT",
+   "TVA",
+   "Période",
+   "Ventes HT",
+   "Collectée",
+   "Déductible",
+   "Payée ou crédit",
+   "État"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Indiquer le crédit de TVA",
+   "Voir les pièces",
+   "Préparer la déclaration"
+  ],
+  "cartes": 5,
+  "tableaux": 2,
+  "listes": 3,
+  "callouts": [
+   "Crédit de TVA de la déclaration de janvier 2027, ou d’une plus récente, à indiquer Tant qu’il manque, le monta",
+   "8 pièces de la période pas encore comptabilisées Comptabilisez-les avant de préparer, sinon la TVA sera incomp"
+  ],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.pc-credit-haut(div.piliqi-credit__message.piliqi-credit__message--warning) div.ph2(div div.big-amt) div.tiles(div.tile div.tile.warn div.tile div.tile) ol.steps(li.cur li li li li li) div.co.warn(svg div.cot) div.acts(button.b.p) div.grid.g2w(section.card div.col) div(section.fi-sec) section.card(div.ch div.tw.compact))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Crédit de TVA de la déclaration de janvier 2027, ou d’une plus récente, à indiquer Tant qu’il manque, le montant à payer de la société est une estimation sans crédit : il peut changer. Il se déclare pour n’importe quel mois depuis son arrivée (janvier 2027). Indiquer le crédit de TVA TVA de novembre 2027 · CA3 novembre 2027 · échéance le mardi 21 décembre 2027 Montant à payer 7 854,70 € Selon la comptabilité 7 854,70 € À payer · écritures validées Avec les pièces en attente 6 464,44 € À payer · 8 pièces pas encore validées État de la déclaration À préparer Échéance 21/12/2027 Dans 18 jours 1 À préparer 2 Préparée 3 Envoyée au client 4 Accord du client 5 Télétransmise 6 Accusé DGFiP 8 pièces de la période pas encore comptabilisées Comptabilisez-les avant de préparer, sinon la TVA sera incomplète. Vous pouvez aussi préparer maintenant et recalculer ensuite. Voir les pièces Préparer la déclaration Déclaration CA3 · calculée en direct depuis la comptabilité Ligne Libellé, et ce qu’elle veut dire Base HT TVA A1 Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période. 71 430,00 € 08 Taux normal de 20 % 71 430,00 € 14 286,00 € 16 Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l’État. 14 286,00 € 19 TVA déductible sur immobilisations 3 700,00 € 20 TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées. 2 731,30 € 22 Report du crédit de TVA de la période précédente Pas de crédit à reporter. 0,00 € 23 Total de la TVA déductible 6 431,30 € 28 TVA nette due 7 854,70 € 32 Total à payer Prélevé sur le compte de la société à l’échéance. 7 854,70 € Comment ce montant est calculé TVA collectée à 20 % 14 286,00 € = TVA due 14 286,00 € − TVA récupérée sur les achats de marchandises 1 695,30 € − TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 1 036,00 € − TVA récupérée sur les investissements 3 700,00 € = TVA à payer 7 854,70 € Chiffre d’affaires déclaré = chiffre d’affaires comptabilisé, à chaque période. Règles appliquées CA3 mensuelle, sur option. Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %. Règles 2027.4, mises à jour automatiquement le 01/12/2027. Le crédit de TVA de la société Indiquez le crédit de TVA de l’une des déclarations déposées de la société, du mois d’arrivée (janvier 2027) ou d’un mois suivant. PILIQI calcule sa TVA à partir du mois qui suit celui de la déclaration. Vérifiez ce montant sur la déclaration de la société. Il figure à la ligne « Crédit de TVA à reporter » de sa déclaration. Une erreur fausse toute la TVA à payer qui suit. Aucun crédit de TVA indiqué pour le moment : tant qu’il manque, la TVA à payer est une estimation sans crédit. Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n’en avez pas. » Indiquer le crédit de TVA Déclarations de TVA 2027 Période Ventes HT Collectée Déductible Payée ou crédit État octobre 2027 71 500 € 14 300 € 6 982 € 7 318 € Déposée septembre 2027 76 800 € 15 360 € 10 865 € 4 495 € Déposée août 2027 28 400 € 5 680 € 3 068 € 2 612 € Déposée juillet 2027 63 200 € 12 640 € 8 745 € 3 895 € Déposée juin 2027 81 600 € 16 320 € 11 349 € 4 971 € Déposée mai 2027 74 300 € 14 860 € 11 899",
+  "hauteur": 2889,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"tva\"}",
+  "compte": "paul"
+ },
+ "dos-controles": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Contrôles"
+  ],
+  "h2": [
+   "Achats et fournisseurs",
+   "Trésorerie",
+   "Ventes et clients",
+   "Immobilisations",
+   "Personnel",
+   "État : TVA et IS"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [
+   "Satisfaisants 4 À surveiller 3 Anomalies 2",
+   "Satisfaisants 4",
+   "À surveiller 3",
+   "Anomalies 2"
+  ],
+  "th": [],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Corriger"
+  ],
+  "cartes": 6,
+  "tableaux": 0,
+  "listes": 6,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.tiles.s3(div.tile.ok div.tile.warn div.tile.bad) div.clair(span.clair-k span) section.card(div.ch ul.ctl) section.card(div.ch ul.ctl) section.card(div.ch ul.ctl) section.card(div.ch ul.ctl) section.card(div.ch ul.ctl) section.card(div.ch ul.ctl))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Satisfaisants 4 À surveiller 3 Anomalies 2 EN CLAIR Piliqi relance ces contrôles à chaque nouvelle écriture : une anomalie corrigée disparaît aussitôt, sans attendre la clôture. Achats et fournisseurs Pièces reçues non comptabilisées 8 pièces en attente de validation Corriger Factures en double Scierie Durand SD-27-1184 : déjà comptabilisée (même numéro, même montant) Corriger Fournisseurs en solde débiteur Quincaillerie Martel : 223,80 € payés sans facture comptabilisée Corriger Trésorerie Rapprochement bancaire au 30/11 9 opérations à traiter · écart 20 562,51 € Corriger Compte d’attente 471 Soldé Ventes et clients Créances échues depuis plus de 30 jours Studio Nord F2027-0176 : 3 576,00 € (42 j) Corriger Immobilisations Achats de plus de 500 € HT passés en charges Aucun : la plaqueuse de chants est proposée en immobilisation Personnel Cohérence charges sociales / salaires Taux moyen 33,24 % (stable sur 11 mois) État : TVA et IS Chiffre d’affaires déclaré et comptabilisé Janvier à octobre : CA3 déposées = chiffre d’affaires comptabilisé (écart 0 €)",
+  "hauteur": 1563,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"ctrl\"}",
+  "compte": "paul"
+ },
+ "dos-paie": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Paie et DSN"
+  ],
+  "h2": [
+   "DSN de novembre · échéance le 15/12",
+   "Décembre 2027",
+   "Bulletins de novembre 2027 · publiés le 26/11"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [
+   "Salariés 7 6 salariés et le président assimilé salarié",
+   "Brut de novembre 22 970 €",
+   "Net versé le 29/11 17 144 €",
+   "Charges patronales 7 637 €"
+  ],
+  "th": [
+   "Salarié",
+   "Brut",
+   "Cotisations salariales",
+   "Prélèvement à la source",
+   "Net versé"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Déposer la DSN",
+   "Relancer J. Morel"
+  ],
+  "cartes": 3,
+  "tableaux": 1,
+  "listes": 2,
+  "callouts": [
+   "En attente des variables de décembre J. Morel indique primes, heures supplémentaires et absences dans « Mon ca"
+  ],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab)) div.tabp(div.tiles(div.tile div.tile div.tile div.tile) div.grid.g2(section.card section.card) section.card(div.ch div.tw))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Salariés 7 6 salariés et le président assimilé salarié Brut de novembre 22 970 € Net versé le 29/11 17 144 € Charges patronales 7 637 € DSN de novembre · échéance le 15/12 Bulletins publiés le 26/11 2 DSN contrôlée, prête 3 Déposée sur net-entreprises Cotisations Urssaf 9 473,24 € Retraite complémentaire et prévoyance 3 187,16 € Prélèvement à la source 802,37 € Prélevé le 15/12 13 462,77 € Déposer la DSN Décembre 2027 En attente des variables de décembre J. Morel indique primes, heures supplémentaires et absences dans « Mon cabinet › Paie » (ou envoie un document). Date limite : 20/12, bulletins prêts le 23/12, virements le 29/12. Relancer J. Morel Bulletins de novembre 2027 · publiés le 26/11 Salarié Brut Cotisations salariales Prélèvement à la source Net versé J. Morel Président (assimilé salarié) 6 000,00 € 1 290,00 € 478,33 € 4 231,67 € L. Garnier Chef d'atelier · CDI 3 650,00 € 803,00 € 150,50 € 2 696,50 € T. Bernard Menuisier · CDI 2 900,00 € 638,00 € 56,27 € 2 205,73 € K. Diallo Menuisier · CDI 2 430,00 € 534,60 € 0,00 € 1 895,40 € M. Petit Menuisière poseuse · CDI 2 900,00 € 638,00 € 75,03 € 2 186,97 € N. Faure Poseur · CDI 2 750,00 € 605,00 € 42,24 € 2 102,76 € C. Roux Assistante · CDI 80 % 2 340,00 € 514,80 € 0,00 € 1 825,20 € Total 22 970,00 € 5 023,40 € 802,37 € 17 144,23 €",
+  "hauteur": 1373,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"paie\"}",
+  "compte": "claire"
+ },
+ "dos-juridique": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Juridique"
+  ],
+  "h2": [
+   "Vie sociale",
+   "Fiche juridique"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Juridique",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Événement",
+   "Date",
+   ""
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Juridique",
+   "Mission",
+   "Échanges",
+   "Programmer l’approbation des comptes 2027"
+  ],
+  "cartes": 2,
+  "tableaux": 1,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab.on button.tab button.tab)) div.tabp(div.grid.g2(section.card section.card))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Juridique Mission Échanges Vie sociale Événement Date Approbation des comptes 2026 · décisions des associés 24/06/2027 Fait Affectation du résultat 2026 Bénéfice 2026 de 58 640 € affecté en autres réserves Dépôt des comptes 2026 au greffe 15/07/2027 Fait Approbation des comptes 2027 Avant le 30/06/2028 À programmer Programmer l’approbation des comptes 2027 Fiche juridique Forme SAS au capital de 20 000 € Dirigeant J. Morel, président Associés J. Morel (85 %) et A. Morel (15 %) SIREN 001 122 332 Siège ZA des Grands Champs, lot 12 Clôture 31 décembre Résultat 2027 provisoire 73 653 € au 30/11",
+  "hauteur": 808,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"juridique\"}",
+  "compte": "marc"
+ },
+ "dos-conseil": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Conseil et IS"
+  ],
+  "h2": [
+   "Estimation de l’impôt sur les sociétés 2027",
+   "Pistes pour 2028"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Publier dans l’espace du client"
+  ],
+  "cartes": 2,
+  "tableaux": 0,
+  "listes": 2,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab)) div.tabp(div.grid.g2(section.card section.card))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Estimation de l’impôt sur les sociétés 2027 Résultat estimé de décembre (€) Par défaut : moyenne des 11 premiers mois Amortissements de l’année (€) Calculés à partir du tableau des immobilisations Réintégrations fiscales (€) Amendes, part non déductible… Résultat comptable au 30/11 73 652,91 € + Résultat estimé de décembre 6 695,72 € − Amortissements de l’année 18 509,53 € + Réintégrations fiscales 0,00 € Bénéfice fiscal estimé 61 839,00 € Impôt : 15 % jusqu’à 42 500 €, 25 % au-delà 11 210,00 € Acomptes déjà versés (mars, juin, septembre) 10 410,00 € 4e acompte du 15/12 (limité) 800,00 € au lieu de 3 470,00 € Solde estimé au 15/05/2028 0,00 € Message au client Publier dans l’espace du client Pistes pour 2028 Constituer une réserve de trésorerie pour le solde d’IS du 15/05/2028. Comparer rémunération et dividendes pour le dirigeant, une fois le résultat connu. Suivre le chantier en cours : la mise en service déclenche l’amortissement. EN CLAIR Le conseil est une estimation : il est recalculé à la clôture avec les écritures d’inventaire (stocks, provisions, charges à payer).",
+  "hauteur": 1248,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"conseil\"}",
+  "compte": "paul"
+ },
+ "dos-declaration-2035": {
+  "h1": [
+   "Dr A. K., médecin"
+  ],
+  "actif": [
+   "Déclaration 2035"
+  ],
+  "h2": [
+   "Le Dr A. K. n’a pas encore relié son espace Piliqi"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Recettes et dépenses",
+   "Déclaration 2035",
+   "Contrôles",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Recettes et dépenses",
+   "Déclaration 2035",
+   "Contrôles",
+   "Mission",
+   "Échanges",
+   "Inviter le Dr A. K. à relier son espace"
+  ],
+  "cartes": 1,
+  "tableaux": 0,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-c div.dtt) div.dmeta(span.chip.bad span.team) nav.tabs(button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab)) div.tabp(section.hero-co(div.hci div.hct))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0388 0388 Dr A. K., médecin Médecin généraliste, secteur 1 · sans salarié · BNC (2035) · exonéré de TVA Espace client non relié CD PR IB Synthèse Fiche Recettes et dépenses Déclaration 2035 Contrôles Mission Échanges Le Dr A. K. n’a pas encore relié son espace Piliqi Le dossier 2027 est ouvert, mais rien n’arrive automatiquement au cabinet : aucun relevé bancaire depuis janvier, aucune recette ni dépense. Sans liaison, il faudrait réclamer onze relevés et tout saisir au printemps. Une fois relié, les onze mois de relevés arrivent d’un coup et sont catégorisés automatiquement : Assurance maladie, Urssaf, CARMF, loyer… Le médecin choisit ce qu’il partage et peut arrêter à tout moment. Le cabinet ne peut faire aucun paiement. La déclaration 2035 se prépare au fil de l’eau au lieu d’être faite en urgence en avril. Inviter le Dr A. K. à relier son espace",
+  "hauteur": 808,
+  "route": "{\"v\":\"dos\",\"d\":\"0388\",\"t\":\"bnc\"}",
+  "compte": "paul"
+ },
+ "dos-mission": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Mission"
+  ],
+  "h2": [
+   "Lettre de mission",
+   "Lettre de mission 2028",
+   "Temps passé en 2027",
+   "Honoraires facturés"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [
+   "Facture",
+   "Mois",
+   "Montant HT",
+   ""
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "cartes": 4,
+  "tableaux": 1,
+  "listes": 4,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab.on button.tab)) div.tabp(div.grid.g2(div.col div.col))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Lettre de mission Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel Honoraires 890 € HT par mois (comptabilité, paie, juridique) Lettre 2027 Signée le 12/01/2027 Lettre de mission 2028 Cabinet Exemple (Claire D.) Signée 02/12 à 16:20 Le client En attente EN CLAIR Nouveauté 2028 : pilotage de la facturation électronique et du e-reporting, obligatoires pour les PME depuis le 1er septembre 2027. Honoraires inchangés. Temps passé en 2027 118,5 h sur 142 h budgétées IB Inès B. 68,7 h SV Sarah V. 20,1 h PR Paul R. 19 h CD Claire D. 5,9 h ML Marc L. 4,7 h Interne au cabinet : le client ne voit pas le temps passé. Honoraires facturés 11 factures de 890 € HT, prélevées le 25 du mois : 9 790 € HT depuis janvier. Facture Mois Montant HT CE-2027-11-0427 novembre 890,00 € Payée CE-2027-10-0427 octobre 890,00 € Payée CE-2027-09-0427 septembre 890,00 € Payée CE-2027-08-0427 août 890,00 € Payée",
+  "hauteur": 1010,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"mission\"}",
+  "compte": "paul"
+ },
+ "dos-echanges": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Échanges"
+  ],
+  "h2": [
+   "Demandes au client",
+   "Nouvelle demande au client",
+   "Messages avec J. Morel"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Envoyer"
+  ],
+  "cartes": 3,
+  "tableaux": 0,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab.on)) div.tabp(div.grid.g2(div.col section.card))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Demandes au client Signature En attente du client Claire D. · 02/12 à 16:20 · avant le 17/12 Lettre de mission 2028 à signer Votre lettre de mission est renouvelée pour 2028. Nouveauté : le cabinet pilote votre facturation électronique et le e-reporting, obligatoires pour les PME depuis le 1er septembre 2027. Honoraires inchangés. Question En attente du client Inès B. · 30/11 à 11:05 · avant le 10/12 Avenant au crédit-bail du fourgon Bonjour, Loc'Utilitaires a modifié le loyer en octobre. Pouvez-vous déposer l'avenant signé pour que nous mettions à jour l'échéancier ? Nouvelle demande au client Objet Message Réponse attendue avant le Envoyer Messages avec J. Morel JM J. Morel 29/11 à 18:02 Bonjour Inès, j'ai déposé la facture Martel et mes tickets de novembre. Le chèque pour Menuiserie Fabre est parti ce matin. IB Inès B. 30/11 à 08:47 Merci ! Je termine novembre cette semaine. Vous recevrez la TVA de novembre pour accord avant le 15/12. Votre message Envoyer",
+  "hauteur": 1142,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"echanges\"}",
+  "compte": "claire"
+ },
+ "dos-ventes-achats": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Synthèse"
+  ],
+  "h2": [
+   "Chiffre d’affaires par mois",
+   "Avancement de novembre",
+   "Prochaines échéances",
+   "Équipe du dossier",
+   "Contrôles en continu",
+   "Mission 2027",
+   "Activité sur le dossier"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [
+   "Chiffre d’affaires 2027 724 530 € −4,7 % sur 11 mois par rapport à 2026",
+   "Résultat provisoire 73 653 € Au 30/11, avant amortissements et impôt",
+   "Trésorerie 72 926 € Banque et caisse en comptabilité",
+   "Clients à encaisser 103 662 € Factures non réglées",
+   "Fournisseurs à payer 32 148 € Factures non réglées",
+   "TVA de novembre 6 464 € À préparer",
+   "4 satisfaisants",
+   "",
+   "3 à surveiller",
+   "",
+   "2 anomalies",
+   ""
+  ],
+  "th": [
+   "Mois",
+   "2027",
+   "2026"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Tout voir",
+   "Voir tous les contrôles"
+  ],
+  "cartes": 7,
+  "tableaux": 1,
+  "listes": 6,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.tiles(div.tile div.tile div.tile div.tile div.tile div.tile) div.grid.g2w(section.card div.col) div.grid.g3(section.card section.card section.card) section.card(div.ch ul.log))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Chiffre d’affaires 2027 724 530 € −4,7 % sur 11 mois par rapport à 2026 Résultat provisoire 73 653 € Au 30/11, avant amortissements et impôt Trésorerie 72 926 € Banque et caisse en comptabilité Clients à encaisser 103 662 € Factures non réglées Fournisseurs à payer 32 148 € Factures non réglées TVA de novembre 6 464 € À préparer Chiffre d’affaires par mois 2026 dans l’info-bulle et le tableau 0 50 k€ 100 k€ janv. févr. mars avr. mai juin juil. août sept. oct. 71,43 k€ nov. déc. Voir le tableau Avancement de novembre 60 % Pièces et factures 17 / 25 traitées Banque 24 / 33 opérations rapprochées TVA de novembre À préparer Prochaines échéances Tout voir 15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours 15 déc. Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours 15 déc. CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 1 846 € Dans 12 jours 21 déc. TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours Équipe du dossier CD Claire D. Expert-comptable signataire · propriétaire du cabinet PR Paul R. Chef de mission IB Inès B. Comptable au quotidien SV Sarah V. Gestionnaire de paie ML Marc L. Juriste Contrôles en continu 4 satisfaisants 3 à surveiller 2 anomalies Factures en double Scierie Durand SD-27-1184 : déjà comptabilisée (même numéro, même montant) Fournisseurs en solde débiteur Quincaillerie Martel : 223,80 € payés sans facture comptabilisée Pièces reçues non comptabilisées 8 pièces en attente de validation Voir tous les contrôles Mission 2027 Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel 890 € HT par mois (comptabilité, paie, juridique) Activité sur le dossier CD Claire D. a signé la lettre de mission 2028 et l’a envoyée pour signature 02/12 à 16:20 IB Inès B. a comptabilisé les factures de vente et d’achat de novembre reçues par la plateforme 02/12 à 15:40 IB Inès B. a rapproché les opérations bancaires de novembre au fil de l’eau 02/12 à 15:05 SV Sarah V. a préparé la DSN de novembre (prête à déposer) 01/12 à 10:15 SV Sarah V. a publié les 7 bulletins de paie de novembre 26/11 à 14:30 PR Paul R. a télétransmis la TVA d’octobre (7 318 €) : acceptée par la DGFiP 16/11 à 10:02",
+  "hauteur": 2483,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"vach\"}",
+  "compte": "paul"
+ },
+ "dos-banque-bnc": {
+  "h1": [
+   "Dr A. K., médecin"
+  ],
+  "actif": [
+   "Recettes et dépenses"
+  ],
+  "h2": [
+   "Le Dr A. K. n’a pas encore relié son espace Piliqi"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Recettes et dépenses",
+   "Déclaration 2035",
+   "Contrôles",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Recettes et dépenses",
+   "Déclaration 2035",
+   "Contrôles",
+   "Mission",
+   "Échanges",
+   "Inviter le Dr A. K. à relier son espace"
+  ],
+  "cartes": 1,
+  "tableaux": 0,
+  "listes": 1,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-c div.dtt) div.dmeta(span.chip.bad span.team) nav.tabs(button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab)) div.tabp(section.hero-co(div.hci div.hct))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0388 0388 Dr A. K., médecin Médecin généraliste, secteur 1 · sans salarié · BNC (2035) · exonéré de TVA Espace client non relié CD PR IB Synthèse Fiche Recettes et dépenses Déclaration 2035 Contrôles Mission Échanges Le Dr A. K. n’a pas encore relié son espace Piliqi Le dossier 2027 est ouvert, mais rien n’arrive automatiquement au cabinet : aucun relevé bancaire depuis janvier, aucune recette ni dépense. Sans liaison, il faudrait réclamer onze relevés et tout saisir au printemps. Une fois relié, les onze mois de relevés arrivent d’un coup et sont catégorisés automatiquement : Assurance maladie, Urssaf, CARMF, loyer… Le médecin choisit ce qu’il partage et peut arrêter à tout moment. Le cabinet ne peut faire aucun paiement. La déclaration 2035 se prépare au fil de l’eau au lieu d’être faite en urgence en avril. Inviter le Dr A. K. à relier son espace",
+  "hauteur": 808,
+  "route": "{\"v\":\"dos\",\"d\":\"0388\",\"t\":\"banque\"}",
+  "compte": "paul"
+ },
+ "soc-charges": {
+  "h1": [
+   "Charges"
+  ],
+  "actif": [],
+  "h2": [
+   "Ce qui est déjà saisi",
+   "Charges de novembre 2027",
+   "La TVA du mois"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [
+   "Charges validées en 2027 156 855,23 € Hors taxes · 164 charges validées",
+   "TVA récupérée 28 740,80 € Sur les charges validées",
+   "À valider par le cabinet 5 dont 1 pièce sans chiffres",
+   "Renvoyées par le cabinet 1 En attente d’une correction",
+   "TVA collectée 16 619,37 € ventes nettes des avoirs",
+   "TVA déductible 5 356,80 € achats 2 890,00 € + charges validées 2 466,80 €",
+   "TVA du mois (estimation) 11 242,73 € avec 19,84 € de TVA de charges à valider"
+  ],
+  "th": [
+   "Type",
+   "Janv.",
+   "Févr.",
+   "Mars",
+   "Avr.",
+   "Mai",
+   "Juin",
+   "Juil.",
+   "Août",
+   "Sept.",
+   "Oct.",
+   "Nov.",
+   "Déc.",
+   "ÉTAT",
+   "TYPE ET DATE",
+   "FOURNISSEUR ET N°",
+   "ÉTABLISSEMENT",
+   "TTC",
+   "TVA DÉDUCTIBLE",
+   "GESTES",
+   "",
+   "TVA collectée",
+   "TVA déductible",
+   "TVA du mois",
+   "Crédit reporté de la période d’avant",
+   "TVA à payer",
+   "Crédit de TVA à reporter",
+   "Réelle",
+   "Estimation, avec les charges à valider"
+  ],
+  "boutons": [
+   "Télécharger",
+   "Ajouter une charge",
+   "Types de charge",
+   "Ajouter un type",
+   "Supprimer un type",
+   "✓ 3",
+   "·",
+   "✓",
+   "↩",
+   "!",
+   "◦",
+   "Janv.",
+   "Févr.",
+   "Mars",
+   "Avr.",
+   "Mai",
+   "Juin",
+   "Juil.",
+   "Août",
+   "Sept.",
+   "Oct.",
+   "Nov.",
+   "Déc.",
+   "Écrire les chiffres"
+  ],
+  "cartes": 3,
+  "tableaux": 3,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "SELECT",
+   "SELECT",
+   "SELECT",
+   "SELECT"
+  ],
+  "squelette": "header.fi-hd(div.tt(h1)) div.fi-stack(dl.piliqi-charges__tuiles.pc-totaux(div.piliqi-charges__tuile div.piliqi-charges__tuile div.piliqi-charges__tuile div.piliqi-charges__tuile) div.pc-filt(label.fi-fld label.fi-fld label.fi-fld div.pc-dl) div.pc-actions(button.fi-btn button.fi-btn.gray button.fi-btn.gray button.fi-btn.gray) section.fi-sec(div.sh2 div.sb) section.fi-sec.pc-liste(div.sh2 div.sb) section.fi-sec(div.sh2 div.sb))",
+  "texte": "Charges Charges validées en 2027 156 855,23 € Hors taxes · 164 charges validées TVA récupérée 28 740,80 € Sur les charges validées À valider par le cabinet 5 dont 1 pièce sans chiffres Renvoyées par le cabinet 1 En attente d’une correction Période Année 2027 Année 2026 Vue Toutes les charges À valider Renvoyées au client Établissement Toute la société et tous les établissements Toute la société seulement Paris 11e · Oberkampf Montreuil · Croix-de-Chavaux Vincennes · Château Télécharger Ajouter une charge Types de charge Ajouter un type Supprimer un type Ce qui est déjà saisi Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois. Type Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. Loyer ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 · Électricité ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 · Téléphone et internet ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Assurances ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Honoraires ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Entretien et réparations ✓ · ✓ · ✓ · ✓ · ✓ · · · Fournitures · · · · · · · · · · ↩ · Carburant ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ! · Hébergement · · · · · · · · · · ! · Repas et réceptions · · · · · · · · · · ! · Cadeaux · · · · · · · · · · ! · Transport de personnes · · · · · · · · · · ◦ · Frais bancaires ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · · Publicité ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · · Abonnements et logiciels ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 · · ◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi Charges de novembre 2027 Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi. Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. ÉTAT TYPE ET DATE FOURNISSEUR ET N° ÉTABLISSEMENT TTC TVA DÉDUCTIBLE GESTES ✓ Validée Validée par le cabinet Loyer Pièce du 01/11/2027 Foncière de l’Est N° LOY-11-MTR Plateforme agréée Montreuil · Croix-de-Chavaux 3 480,00 € 580,00 € ✓ Validée Validée par le cabinet Loyer Pièce du 01/11/2027 SCI Oberkampf N° LOY-11-PAR Plateforme agréée Paris 11e · Oberkampf 5 040,00 € 840,00 € ✓ Validée Validée par le cabinet Loyer Pièce du 01/11/2027 SCI du Château N° LOY-11-VIN Plateforme agréée Vincennes · Château 3 960,00 € 660,00 € ✓ Validée Validée par le cabinet Électricité Pièce du 06/11/2027 Énergie Locale N° EL-11-MTR Plateforme agréée Montreuil · Croix-de-Chavaux 246,00 € 41,00 € ✓ Validée Validée par le cabinet Électricité Pièce du 06/11/2027 Énergie Locale N° EL-11-PAR Plateforme agréée Paris 11e · Oberkampf 312,00 € 52,00 € ✓ Validée Validée par le cabinet Électricité Pièce du 06/11/2027 Énergie Locale N° EL-11-VIN Plateforme agréée Vincennes · Château 216,00 € 36,00 € ✓ Validée Validée par le cabinet Téléphone et internet Pièce du 20/11/2027 Télécom Pro N° TP-11-2027-ME Plateforme agréée Toute la société 226,80 € 37,80 € ✓ Validée Validée par le cabinet Assurances Pièce du 05/11/2027 Assurance Commerce Plus N° ACP-2027-11-ME Saisie du client Toute la société 410,00 € 0,00 € ✓ Validée Validée par le cabinet Honoraires Pièce du 18/11/2027 Cabinet Exemple N° CE-2027-11-0641 Plateforme agréée Toute la société 1 320,00 € 220,00 € ↩ Renvoyée au client Mot du comptable : La facture est au nom d’un particulier et non de SAS Mobile Express : demandez au vendeur une facture au nom de la société (avec son numéro SIREN), puis déposez-la ici. Sans elle, la TVA ne peut pas être récupérée. Fournitures Pièce du 23/11/2027 Boutique en ligne N° BL-77120 Saisie du client · L. Fontaine Vincennes · Château 129,90 € 21,65 € Écrire les chiffres ! À valider Carburant Pièce du 27/11/2027 Station du Canal N° SC-0091877 Saisie du client · H. Perrin Montreuil · Croix-de-Chavaux 84,00 € 11,20 € sur 14,00 € Écrire les chiffres ! À valider Hébergement Pièce du 25/11/2027 Hôtel du Parc des Expositions N° HPE-2",
+  "hauteur": 3548,
+  "route": "{\"v\":\"fin\",\"t\":\"charges\"}",
+  "compte": "shaddad"
+ },
+ "soc-tva": {
+  "h1": [
+   "TVA"
+  ],
+  "actif": [],
+  "h2": [
+   "TVA de novembre 2027 · CA3",
+   "Déclaration CA3 · calculée en direct depuis la comptabilité",
+   "Comment ce montant est calculé",
+   "Règles appliquées",
+   "Votre crédit de TVA",
+   "Déclarations de TVA 2027"
+  ],
+  "onglets": [],
+  "puces": [],
+  "tuiles": [
+   "Selon la comptabilité 11 262,57 € À payer · écritures validées",
+   "Avec les pièces en attente 16 309,03 € À payer · 12 pièces pas encore validées",
+   "État de la déclaration À préparer",
+   "Échéance 20/12/2027 Dans 17 jours"
+  ],
+  "th": [
+   "Ligne",
+   "Libellé, et ce qu’elle veut dire",
+   "Base HT",
+   "TVA",
+   "Déclaration",
+   "Solde",
+   "État",
+   "Gestes",
+   "Actions",
+   "Période",
+   "Ventes HT",
+   "Collectée",
+   "Déductible",
+   "Payée ou crédit"
+  ],
+  "boutons": [
+   "Modifier"
+  ],
+  "cartes": 5,
+  "tableaux": 3,
+  "listes": 3,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) header.ph(div.pht(h1 p.sub)) div.ph2(div(h2 p.sub) div.big-amt(small b)) div.tiles(div.tile(div.tl div.tv div.ts) div.tile.warn(div.tl div.tv div.ts) div.tile(div.tl div.tv) div.tile(div.tl div.tv div.ts)) ol.steps(li.cur(span.sn span.sl) li(span.sn span.sl) li(span.sn span.sl) li(span.sn span.sl) li(span.sn span.sl) li(span.sn span.sl)) div.acts(span.muted(svg)) div.grid.g2w(section.card(div.ch div.tw) div.col(section.card section.card)) div(section.fi-sec(div.sh2 div.sb)) section.card(div.ch(h3) div.tw.compact(table.t))",
+  "texte": "Écran proposé par le cahier des charges de l’espace cabinet : il n’existe pas encore dans PILIQI. TVA SAS Mobile Express · CA3 mensuelle, préparée par le cabinet, déposée après votre accord. Vous voyez le même écran que votre comptable. TVA de novembre 2027 · CA3 novembre 2027 · échéance le lundi 20 décembre 2027 Montant à payer 11 262,57 € Selon la comptabilité 11 262,57 € À payer · écritures validées Avec les pièces en attente 16 309,03 € À payer · 12 pièces pas encore validées État de la déclaration À préparer Échéance 20/12/2027 Dans 17 jours 1 À préparer 2 Préparée 3 Envoyée au client 4 Accord du client 5 Télétransmise 6 Accusé DGFiP Le cabinet prépare la déclaration à partir de la comptabilité. Déclaration CA3 · calculée en direct depuis la comptabilité Ligne Libellé, et ce qu’elle veut dire Base HT TVA A1 Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période, dont la marge des occasions. 83 096,93 € E2 Autres opérations non imposables Occasions : la part du prix de vente qui n’est pas de la marge (le prix d’achat, ou tout le prix d’un objet vendu à perte). 2 920,00 € 08 Taux normal de 20 % Dont la marge hors taxes des occasions : 1 706,93 €. 83 096,93 € 16 619,37 € 16 Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l’État. 16 619,37 € 19 TVA déductible sur immobilisations Aucun investissement sur la période. 0,00 € 20 TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées. 5 356,80 € 22 Report du crédit de TVA de la période précédente Pas de crédit à reporter. 0,00 € 23 Total de la TVA déductible 5 356,80 € 28 TVA nette due 11 262,57 € 32 Total à payer Prélevé sur le compte de la société à l’échéance. 11 262,57 € Comment ce montant est calculé TVA collectée à 20 % 16 278,00 € TVA sur marge des occasions 1 706,93 € de marge hors taxes, calculée objet par objet 341,37 € = TVA due 16 619,37 € − TVA récupérée sur les achats de marchandises 2 890,00 € − TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 2 466,80 € = TVA à payer 11 262,57 € Chiffre d’affaires déclaré = chiffre d’affaires comptabilisé, à chaque période. Règles appliquées CA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €. Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d’occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d’occasion ». Recharges vendues au nom et pour le compte de l’opérateur (mandat écrit, sommes en compte 467, relevé rendu à l’opérateur) : hors chiffre d’affaires, seule la commission est taxée. Achats dans l’Union et importations : TVA autoliquidée, due et déductible du même montant. Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %. Règles 2027.4, mises à jour automatiquement le 01/12/2027. Votre crédit de TVA Indiquez le crédit de TVA de l’une de vos déclarations déposées, du mois d’arrivée (janvier 2027) ou d’un mois suivant. PILIQI calcule votre TVA à partir du mois qui suit celui de la déclaration. Faites vérifier ce montant par votre expert-comptable. Il figure à la ligne « Crédit de TVA à reporter » de votre déclaration. Une erreur fausse toute la TVA à payer qui suit. Déclaration Solde État Gestes Actions Septembre 2027 point de départ du report Aucun crédit (0,00 €) Vérifié par le comptable Saisi par Paul R. le 21/10/2027. Vérifié par Paul R. le 21/10/2027. Modifier Un montant positif est refusé : « Une TVA à payer de votre déclaration a été payée avec elle : elle ne se reporte pas. Saisissez votre crédit en négatif, ou 0 € si vous n’en avez pas. » Pour ch",
+  "hauteur": 2692,
+  "route": "{\"v\":\"fin\",\"t\":\"tva\"}",
+  "compte": "shaddad"
+ },
+ "dos-charges-0641": {
+  "h1": [
+   "SAS Mobile Express"
+  ],
+  "actif": [
+   "Charges"
+  ],
+  "h2": [
+   "Ce qui est déjà saisi",
+   "Charges de novembre 2027",
+   "La TVA du mois"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Ventes et achats",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Stock et occasions",
+   "Contrôles",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [
+   "Charges validées en 2027 156 855,23 € Hors taxes · 164 charges validées",
+   "TVA récupérée 28 740,80 € Sur les charges validées",
+   "À valider 5 dont 1 pièce sans chiffres",
+   "Renvoyées à la société 1 En attente d’une correction",
+   "TVA collectée 16 619,37 € ventes nettes des avoirs",
+   "TVA déductible 5 356,80 € achats 2 890,00 € + charges validées 2 466,80 €",
+   "TVA du mois (estimation) 11 242,73 € avec 19,84 € de TVA de charges à valider"
+  ],
+  "th": [
+   "Type",
+   "Janv.",
+   "Févr.",
+   "Mars",
+   "Avr.",
+   "Mai",
+   "Juin",
+   "Juil.",
+   "Août",
+   "Sept.",
+   "Oct.",
+   "Nov.",
+   "Déc.",
+   "ÉTAT",
+   "TYPE ET DATE",
+   "FOURNISSEUR ET N°",
+   "ÉTABLISSEMENT",
+   "TTC",
+   "TVA DÉDUCTIBLE",
+   "GESTES",
+   "",
+   "TVA collectée",
+   "TVA déductible",
+   "TVA du mois",
+   "Crédit reporté de la période d’avant",
+   "TVA à payer",
+   "Crédit de TVA à reporter",
+   "Réelle",
+   "Estimation, avec les charges à valider"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Ventes et achats",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Stock et occasions",
+   "Contrôles",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Télécharger",
+   "Ajouter une charge",
+   "Types de charge",
+   "Ajouter un type",
+   "Supprimer un type",
+   "✓ 3",
+   "·",
+   "✓",
+   "↩",
+   "!",
+   "◦",
+   "Janv.",
+   "Févr.",
+   "Mars",
+   "Avr.",
+   "Mai",
+   "Juin",
+   "Juil.",
+   "Août",
+   "Sept.",
+   "Oct.",
+   "Nov.",
+   "Déc.",
+   "Corriger",
+   "Écrire les chiffres",
+   "Valider"
+  ],
+  "cartes": 3,
+  "tableaux": 3,
+  "listes": 0,
+  "callouts": [],
+  "recherche": [
+   "SELECT",
+   "SELECT",
+   "SELECT",
+   "SELECT"
+  ],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-e div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.fi-stack(dl.piliqi-charges__tuiles.pc-totaux div.pc-filt div.pc-actions section.fi-sec section.fi-sec.pc-liste section.fi-sec))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0641 0641 SAS Mobile Express 3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 05/01/2027 CD PR IB ML Synthèse Fiche Pièces Ventes et achats Charges Banque Écritures Comptes TVA Stock et occasions Contrôles Juridique Conseil et IS Mission Échanges Charges validées en 2027 156 855,23 € Hors taxes · 164 charges validées TVA récupérée 28 740,80 € Sur les charges validées À valider 5 dont 1 pièce sans chiffres Renvoyées à la société 1 En attente d’une correction Période Année 2027 Année 2026 Vue Toutes les charges À valider Renvoyées au client Établissement Toute la société et tous les établissements Toute la société seulement Paris 11e · Oberkampf Montreuil · Croix-de-Chavaux Vincennes · Château Télécharger Ajouter une charge Types de charge Ajouter un type Supprimer un type Ce qui est déjà saisi Une case par charge du mois : verte quand elle est validée, orange quand elle attend sa validation, grise quand la pièce est déposée sans ses chiffres, rouge quand elle est renvoyée au client. Cliquez sur une case pour ouvrir ses charges, sur un point pour en ajouter une à ce mois. Type Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. Loyer ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 · Électricité ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 · Téléphone et internet ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Assurances ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Honoraires ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · Entretien et réparations ✓ · ✓ · ✓ · ✓ · ✓ · · · Fournitures · · · · · · · · · · ↩ · Carburant ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ! · Hébergement · · · · · · · · · · ! · Repas et réceptions · · · · · · · · · · ! · Cadeaux · · · · · · · · · · ! · Transport de personnes · · · · · · · · · · ◦ · Frais bancaires ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · · Publicité ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ ✓ · · Abonnements et logiciels ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 ✓ 3 · · ◦ Pièce sans chiffres ! À valider ✓ Validée ↩ Renvoyée au client · Rien de saisi Charges de novembre 2027 Toutes les charges du mois, type par type, avec leurs gestes. Choisissez le mois ici ; un clic sur une case du tableau le choisit aussi. Janv. Févr. Mars Avr. Mai Juin Juil. Août Sept. Oct. Nov. Déc. ÉTAT TYPE ET DATE FOURNISSEUR ET N° ÉTABLISSEMENT TTC TVA DÉDUCTIBLE GESTES ✓ Validée Validée par le cabinet Loyer Pièce du 01/11/2027 Foncière de l’Est N° LOY-11-MTR Plateforme agréée Montreuil · Croix-de-Chavaux 3 480,00 € 580,00 € Corriger ✓ Validée Validée par le cabinet Loyer Pièce du 01/11/2027 SCI Oberkampf N° LOY-11-PAR Plateforme agréée Paris 11e · Oberkampf 5 040,00 € 840,00 € Corriger ✓ Validée Validée par le cabinet Loyer Pièce du 01/11/2027 SCI du Château N° LOY-11-VIN Plateforme agréée Vincennes · Château 3 960,00 € 660,00 € Corriger ✓ Validée Validée par le cabinet Électricité Pièce du 06/11/2027 Énergie Locale N° EL-11-MTR Plateforme agréée Montreuil · Croix-de-Chavaux 246,00 € 41,00 € Corriger ✓ Validée Validée par le cabinet Électricité Pièce du 06/11/2027 Énergie Locale N° EL-11-PAR Plateforme agréée Paris 11e · Oberkampf 312,00 € 52,00 € Corriger ✓ Validée Validée par le cabinet Électricité Pièce du 06/11/2027 Énergie Locale N° EL-11-VIN Plateforme agréée Vincennes · Château 216,00 € 36,00 € Corriger ✓ Validée Validée par le cabinet Téléphone et internet Pièce du 20/11/2027 Télécom Pro N° TP-11-2027-ME Plateforme agréée Toute la société 226,80 € 37,80 € Corriger ✓ Validée Validée par le cabinet Assurances Pièce du 05/11/2027 Assurance Commerce Plus N° ACP-2027-11-ME Saisie du client Toute la société 410,00 € 0,00 € Corriger ✓ Validée Validée par le cabinet Honoraires Pièce du 18/11/2027 Cabinet Exemple N° CE-2027-11-0641 Plateforme agréée Toute la société 1 320,00 € 220,00 € Corriger ↩ Renvoyée au client Mot du comptable : La facture est au nom d’un particulier et non de SAS Mobile Express : demandez au vendeur une facture a",
+  "hauteur": 3798,
+  "route": "{\"v\":\"dos\",\"d\":\"0641\",\"t\":\"charges\"}",
+  "compte": "paul"
+ },
+ "dos-tva-0641": {
+  "h1": [
+   "SAS Mobile Express"
+  ],
+  "actif": [
+   "TVA"
+  ],
+  "h2": [
+   "TVA de novembre 2027 · CA3",
+   "Déclaration CA3 · calculée en direct depuis la comptabilité",
+   "Comment ce montant est calculé",
+   "Règles appliquées",
+   "Le crédit de TVA de la société",
+   "Déclarations de TVA 2027"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Ventes et achats",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Stock et occasions",
+   "Contrôles",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [
+   "Selon la comptabilité 11 262,57 € À payer · écritures validées",
+   "Avec les pièces en attente 16 309,03 € À payer · 12 pièces pas encore validées",
+   "État de la déclaration À préparer",
+   "Échéance 20/12/2027 Dans 17 jours"
+  ],
+  "th": [
+   "Ligne",
+   "Libellé, et ce qu’elle veut dire",
+   "Base HT",
+   "TVA",
+   "Déclaration",
+   "Solde",
+   "État",
+   "Gestes",
+   "Actions",
+   "Période",
+   "Ventes HT",
+   "Collectée",
+   "Déductible",
+   "Payée ou crédit"
+  ],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Ventes et achats",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Stock et occasions",
+   "Contrôles",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Voir les pièces",
+   "Préparer la déclaration",
+   "Corriger"
+  ],
+  "cartes": 5,
+  "tableaux": 3,
+  "listes": 3,
+  "callouts": [
+   "13 pièces de la période pas encore comptabilisées Comptabilisez-les avant de préparer, sinon la TVA sera incom"
+  ],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-e div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.ph2(div div.big-amt) div.tiles(div.tile div.tile.warn div.tile div.tile) ol.steps(li.cur li li li li li) div.co.warn(svg div.cot) div.acts(button.b.p) div.grid.g2w(section.card div.col) div(section.fi-sec) section.card(div.ch div.tw.compact))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0641 0641 SAS Mobile Express 3 boutiques de téléphonie (Paris 11e, Montreuil, Vincennes) · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 05/01/2027 CD PR IB ML Synthèse Fiche Pièces Ventes et achats Charges Banque Écritures Comptes TVA Stock et occasions Contrôles Juridique Conseil et IS Mission Échanges TVA de novembre 2027 · CA3 novembre 2027 · échéance le lundi 20 décembre 2027 Montant à payer 11 262,57 € Selon la comptabilité 11 262,57 € À payer · écritures validées Avec les pièces en attente 16 309,03 € À payer · 12 pièces pas encore validées État de la déclaration À préparer Échéance 20/12/2027 Dans 17 jours 1 À préparer 2 Préparée 3 Envoyée au client 4 Accord du client 5 Télétransmise 6 Accusé DGFiP 13 pièces de la période pas encore comptabilisées Comptabilisez-les avant de préparer, sinon la TVA sera incomplète. Vous pouvez aussi préparer maintenant et recalculer ensuite. Voir les pièces Préparer la déclaration Déclaration CA3 · calculée en direct depuis la comptabilité Ligne Libellé, et ce qu’elle veut dire Base HT TVA A1 Ventes et prestations de services Le total hors taxes de ce que la société a vendu sur la période, dont la marge des occasions. 83 096,93 € E2 Autres opérations non imposables Occasions : la part du prix de vente qui n’est pas de la marge (le prix d’achat, ou tout le prix d’un objet vendu à perte). 2 920,00 € 08 Taux normal de 20 % Dont la marge hors taxes des occasions : 1 706,93 €. 83 096,93 € 16 619,37 € 16 Total de la TVA brute due La TVA facturée aux clients (et autoliquidée) : elle appartient à l’État. 16 619,37 € 19 TVA déductible sur immobilisations Aucun investissement sur la période. 0,00 € 20 TVA déductible sur autres biens et services La TVA payée sur les achats et les charges, règles de récupération appliquées. 5 356,80 € 22 Report du crédit de TVA de la période précédente Pas de crédit à reporter. 0,00 € 23 Total de la TVA déductible 5 356,80 € 28 TVA nette due 11 262,57 € 32 Total à payer Prélevé sur le compte de la société à l’échéance. 11 262,57 € Comment ce montant est calculé TVA collectée à 20 % 16 278,00 € TVA sur marge des occasions 1 706,93 € de marge hors taxes, calculée objet par objet 341,37 € = TVA due 16 619,37 € − TVA récupérée sur les achats de marchandises 2 890,00 € − TVA récupérée sur les charges Charges validées par le cabinet, règles de récupération appliquées 2 466,80 € = TVA à payer 11 262,57 € Chiffre d’affaires déclaré = chiffre d’affaires comptabilisé, à chaque période. Règles appliquées CA3 mensuelle : chiffre d’affaires de plus de 1 000 000 €. Régime de la marge (CIBS, art. L. 252-12 ; ancien art. 297 A du CGI) pour les biens d’occasion achetés à des particuliers : TVA = marge TTC × 20/120, calculée objet par objet ; une marge négative ne se compense pas ; facture sans TVA apparente, avec la mention « Régime particulier – Biens d’occasion ». Recharges vendues au nom et pour le compte de l’opérateur (mandat écrit, sommes en compte 467, relevé rendu à l’opérateur) : hors chiffre d’affaires, seule la commission est taxée. Achats dans l’Union et importations : TVA autoliquidée, due et déductible du même montant. Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôtel des dirigeants et du personnel, véhicules de tourisme et leur entretien : non récupérable. Gazole et essence des véhicules de tourisme : 80 %. Règles 2027.4, mises à jour automatiquement le 01/12/2027. Le crédit de TVA de la société Indiquez le crédit de TVA de l’une des déclarations déposées de la société, du mois d’arrivée (janvier 2027) ou d’un mois suivant. PILIQI calcule sa TVA à partir du mois qui suit celui de la déclaration. Vérifiez ce montant sur la déclaration de la société. Il figure à la ligne « Crédit de TVA à reporter » de sa déclaration. Une erreur fausse toute la TVA à payer qui su",
+  "hauteur": 2995,
+  "route": "{\"v\":\"dos\",\"d\":\"0641\",\"t\":\"tva\"}",
+  "compte": "paul"
+ },
+ "client-fiche": {
+  "h1": [
+   "SAS Atelier Morel"
+  ],
+  "actif": [
+   "Fiche"
+  ],
+  "h2": [
+   "Fiche du dossier",
+   "Identité",
+   "Fiscalité",
+   "Mission et équipe",
+   "Social",
+   "Lien avec le client",
+   "Dossier permanent",
+   "Prochaines obligations"
+  ],
+  "onglets": [
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges"
+  ],
+  "puces": [],
+  "tuiles": [],
+  "th": [],
+  "boutons": [
+   "Clients",
+   "Synthèse",
+   "Fiche",
+   "Pièces",
+   "Charges",
+   "Banque",
+   "Écritures",
+   "Comptes",
+   "TVA",
+   "Contrôles",
+   "Paie et DSN",
+   "Juridique",
+   "Conseil et IS",
+   "Mission",
+   "Échanges",
+   "Gérer l’équipe",
+   "Mettre fin au lien"
+  ],
+  "cartes": 7,
+  "tableaux": 0,
+  "listes": 9,
+  "callouts": [],
+  "recherche": [],
+  "squelette": "div.fi-prop(svg(path) div(b)) div.dhead(div.crumb(button.lnk span span) div.dtop(span.dcode.c-a div.dtt) div.dmeta(span.chip.ok span.team) nav.tabs(button.tab button.tab.on button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab button.tab)) div.tabp(div.ph2(div) div.grid.g2(section.card section.card) div.grid.g2(section.card div) div.grid.g2(section.card section.card))",
+  "texte": "Écran proposé par le cahier des charges : il n’existe pas encore dans PILIQI. Les écrans réels du cabinet sont en haut du menu. Clients › Dossier 0427 0427 SAS Atelier Morel Menuiserie et agencement · 7 salariés · IS · TVA mensuelle (CA3) Espace relié depuis le 11/01/2027 CD PR IB SV ML Synthèse Fiche Pièces Charges Banque Écritures Comptes TVA Contrôles Paie et DSN Juridique Conseil et IS Mission Échanges Fiche du dossier Identité, régimes, mission et dossier permanent, tenus à jour par l’annuaire des entreprises, la liaison Piliqi et les règles 2027.4. Identité Dénomination SAS Atelier Morel Forme SAS au capital de 20 000 € SIREN 001 122 332 Activité 43.32A · Travaux de menuiserie bois et PVC Siège ZA des Grands Champs, lot 12 Dirigeant J. Morel, président Associés J. Morel (85 %) et A. Morel (15 %) Fiscalité Régime Impôt sur les sociétés · BIC TVA CA3 mensuelle · échéance le 21 du mois Exercice 01/01/2027 – 31/12/2027 Déclaration annuelle Liasse 2065 et annexes Mission et équipe Présentation des comptes annuels Paie et DSN (7 bulletins) Juridique annuel Honoraires 890 € HT par mois (comptabilité, paie, juridique) Budget temps 118,5 h passées sur 142 h prévues CD Claire D. Expert-comptable signataire · propriétaire du cabinet PR Paul R. Chef de mission IB Inès B. Comptable au quotidien SV Sarah V. Gestionnaire de paie ML Marc L. Juriste Gérer l’équipe Chaque personne de l’équipe ouvre ce client, avec son rôle ; vos autres collaborateurs ne le voient pas. Social Effectif 7 salariés Paie Bulletins et DSN faits par le cabinet DSN Mensuelle, le 15 Lien avec le client Relié depuis le 11/01/2027 Factures Pièces Banque Paie Juridique Invitation du cabinet acceptée, actif depuis le 11/01/2027 · demandé par Claire D. · accepté par J. Morel. 5 autorisations accordées à votre cabinet Mettre fin au lien Dossier permanent 6/6 Statuts à jour Extrait Kbis de moins de trois mois Pièce d’identité du dirigeant et bénéficiaires effectifs Lettre de mission signée Mandat de télétransmission (EDI) Mandat SEPA et relevé d’identité bancaire Prochaines obligations 15 déc. DSN de novembre et cotisations sociales Déposée par le cabinet · prélèvement automatique 13 463 € Dans 12 jours 15 déc. Acompte d’impôt sur les sociétés n°4 Paiement en ligne préparé par le cabinet 3 470 € Dans 12 jours 15 déc. CFE 2027 (solde) Avis dans l’espace professionnel · prélèvement à l’échéance 1 846 € Dans 12 jours 21 déc. TVA de novembre (CA3) Estimation à date · Préparée par le cabinet, télétransmise après votre accord 6 464 € Dans 18 jours 17 janv. 2028 DSN de décembre Déposée par le cabinet (le 15 tombe un samedi) Planifié 21 janv. 2028 TVA de décembre (CA3) Préparée par le cabinet Planifié",
+  "hauteur": 1915,
+  "route": "{\"v\":\"dos\",\"d\":\"0427\",\"t\":\"fiche\"}",
+  "compte": "claire"
+ }
+}

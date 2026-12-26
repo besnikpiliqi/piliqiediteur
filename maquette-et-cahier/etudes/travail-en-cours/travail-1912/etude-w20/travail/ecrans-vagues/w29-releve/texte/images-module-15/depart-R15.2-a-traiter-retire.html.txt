@@ -1,0 +1,105 @@
+Tel qu'il est · D216
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+À traiter
+Calculé en direct à partir de l'état des dossiers : une action faite disparaît de la liste.
+Tous 30
+Atelier Morel 5
+Hôtel des Tilleuls 5
+Dr A. K. 1
+Lebrun Mobile 4
+Mobile Express 5
+Troc Multimédia 5
+Maison Ferrand 5
+Urgent 4
+0427 Déposer la DSN de novembre (échéance 15/12) SAS Atelier Morel
+Ouvrir
+0512 Réponse reçue : Z de caisse du 22 au 30 novembre SARL Hôtel des Tilleuls
+Ouvrir
+0388 Inviter le Dr A. K. à relier son espace Piliqi (relevés manquants) Dr A. K., médecin
+Ouvrir
+0655 Crédit de TVA de départ à vérifier (600,00 € saisis par J. Masson) SARL Troc Multimédia
+Ouvrir
+Cette semaine 15
+0427 8 pièces à comptabiliser SAS Atelier Morel
+Ouvrir
+0427 10 opérations bancaires à rapprocher SAS Atelier Morel
+Ouvrir
+0512 9 pièces à comptabiliser SARL Hôtel des Tilleuls
+Ouvrir
+0633 5 pièces à comptabiliser SAS Lebrun Mobile
+Ouvrir
+0633 16 opérations bancaires à rapprocher SAS Lebrun Mobile
+Ouvrir
+0641 13 pièces à comptabiliser SAS Mobile Express
+Ouvrir
+0641 22 opérations bancaires à rapprocher SAS Mobile Express
+Ouvrir
+0655 5 pièces à comptabiliser SARL Troc Multimédia
+Ouvrir
+0655 6 opérations bancaires à rapprocher SARL Troc Multimédia
+Ouvrir
+0702 10 pièces à comptabiliser SAS Maison Ferrand
+Ouvrir
+0702 13 opérations bancaires à rapprocher SAS Maison Ferrand
+Ouvrir
+0633 2 charges à valider (déposées par la société) SAS Lebrun Mobile
+Ouvrir
+0641 4 charges à valider (déposées par la société) SAS Mobile Express
+Ouvrir
+0655 3 charges à valider (déposées par la société) SARL Troc Multimédia
+Ouvrir
+0702 5 charges à valider (déposées par la société) SAS Maison Ferrand
+Ouvrir
+À planifier 11
+0427 Préparer la TVA de novembre (échéance 21/12) SAS Atelier Morel
+Ouvrir
+0512 Préparer la TVA de novembre (échéance 17/12) SARL Hôtel des Tilleuls
+Ouvrir
+0512 Proposer le partage de la banque (relevé de novembre manquant) SARL Hôtel des Tilleuls
+Ouvrir
+0641 Préparer la TVA de novembre (échéance 19/12) SAS Mobile Express
+Ouvrir
+0702 Préparer la TVA de novembre (échéance 24/12) SAS Maison Ferrand
+Ouvrir
+0427 Programmer l'approbation des comptes 2027 SAS Atelier Morel
+Ouvrir
+0512 Programmer l'approbation des comptes 2027 SARL Hôtel des Tilleuls
+Ouvrir
+0633 Programmer l'approbation des comptes 2027 SAS Lebrun Mobile
+Ouvrir
+0641 Programmer l'approbation des comptes 2027 SAS Mobile Express
+Ouvrir
+0655 Programmer l'approbation des comptes 2027 SARL Troc Multimédia
+Ouvrir
+0702 Programmer l'approbation des comptes 2027 SAS Maison Ferrand
+Ouvrir

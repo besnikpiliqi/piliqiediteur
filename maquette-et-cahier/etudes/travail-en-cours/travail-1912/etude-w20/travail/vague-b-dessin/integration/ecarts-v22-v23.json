@@ -1,0 +1,2076 @@
+[
+{
+"page": "05:N5.13-proposer-depuis-le-stock-bas",
+"zone": "contenu",
+"libelle": "Proposer depuis le stock bas",
+"sorte": "cible changée",
+"avant": [
+"05:N5.13-proposer-depuis-le-stock-bas-formule-legere",
+false
+],
+"apres": [
+"05:N5.13-proposer-depuis-le-stock-bas",
+false
+],
+"compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croi"
+},
+{
+"page": "05:N5.13-proposer-depuis-le-stock-bas-formule-legere",
+"sorte": "page retirée"
+},
+{
+"page": "11:N11.1-tenue-sortie-du-micro",
+"zone": "contenu",
+"libelle": "Ajouter cette fonction",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+true
+]
+},
+{
+"page": "11:N11.1-tenue-sortie-du-micro",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.1-abonnement-actif",
+true
+]
+},
+{
+"page": "11:N11.1-tenue-sortie-du-micro",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.1-abonnement-actif",
+true
+],
+"apres": null
+},
+{
+"page": "11:N11.15-a-faire-passage-au-reel-formule",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.1-abonnement-actif",
+true
+]
+},
+{
+"page": "11:N11.15-a-faire-passage-au-reel-formule",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.1-abonnement-actif",
+true
+],
+"apres": null
+},
+{
+"page": "13:N13.5-invitation-du-cabinet-votre-abonnement-commence",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "13:N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "1c:images-module-24-E24.1-verification-validee-abonnement-administrateur",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "1c:images-module-24-N24.1-abonnement-vue-de-l-administrateur",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "23:N23.1-compte-a-reconnecter",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "23:N23.1-compte-branche",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "23:N23.1-compte-branche-cayenne",
+"sorte": "page nouvelle"
+},
+{
+"page": "23:N23.1-compte-branche-sans-commission",
+"sorte": "page nouvelle"
+},
+{
+"page": "23:N23.1-compte-coupe",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "23:N23.1-compte-coupe-d-office",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "23:N23.1-compte-debranche",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "23:N23.1-compte-en-attente-de-verification",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "23:N23.1-compte-en-erreur",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "23:N23.1-compte-non-branche",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "23:N23.6-fenetre-brancher-case-cochee",
+"sorte": "page nouvelle"
+},
+{
+"page": "23:N23.9-paiement-en-ligne-compte-de-la-societe",
+"zone": "menu",
+"libelle": "Caisse",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"06:E6.1-caisse-retrouver-un-ticket",
+true
+]
+},
+{
+"page": "24:C08-fonction-non-prise-proprietaire",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C08b-fonction-non-prise-autre-compte",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C10-devis-sans-devis-en-ligne",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C11-societe-au-forfait-seul",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C11b-etablissement-au-forfait-seul",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C12-autorisations-hors-abonnement",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C20-charges-apres-retrait",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C21-tva-apres-retrait",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C22-comptabilite-apres-retrait",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C23-depot-refuse-place-pleine",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C23b-depot-refuse-place-pleine-espace-de-la-societe",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C24-a-faire-place-a-80",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C25-tresorerie-sans-tva",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:C27-charge-en-attente-de-sa-piece",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:E24.1-verification-validee-abonnement-administrateur",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:E24.1-verification-validee-abonnement-proprietaire",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:E24.5-creation-derniere-etape-apres-la-validation",
+"zone": "contenu",
+"libelle": "Modifier",
+"sorte": "élément retiré",
+"avant": [
+"08:E8.8-creation-limites-connues",
+true
+],
+"apres": null
+},
+{
+"page": "24:E24.8-premieres-etapes-rien-n-est-facture",
+"zone": "contenu",
+"libelle": "Choisir vos fonctions",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.11-premieres-etapes-votre-formule",
+false
+]
+},
+{
+"page": "24:E24.8-premieres-etapes-rien-n-est-facture",
+"zone": "contenu",
+"libelle": "Choisir votre formule",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.11-premieres-etapes-votre-formule",
+false
+],
+"apres": null
+},
+{
+"page": "24:E24.8-premieres-etapes-rien-n-est-facture",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:E24.8-premieres-etapes-rien-n-est-facture",
+"zone": "menu",
+"libelle": "Cabinet comptable",
+"sorte": "élément retiré",
+"avant": [
+"13:N13.1-page-cabinet-comptable-vue-jm-j-morel-proprietai",
+true
+],
+"apres": null
+},
+{
+"page": "24:E24.8-premieres-etapes-rien-n-est-facture",
+"zone": "menu",
+"libelle": "Charges",
+"sorte": "élément retiré",
+"avant": [
+"10:N10.3-charges-societe-m-brunet-ferme-val-regime-agrico",
+true
+],
+"apres": null
+},
+{
+"page": "24:E24.8-premieres-etapes-rien-n-est-facture",
+"zone": "menu",
+"libelle": "TVA",
+"sorte": "élément retiré",
+"avant": [
+"10:E10.3-tva-lignes-de-la-ca3",
+true
+],
+"apres": null
+},
+{
+"page": "24:EM24.17-email-place-des-documents-a-80",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:EM24.18-email-place-des-documents-pleine",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.1-abonnement-a-l-annee",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+]
+},
+{
+"page": "24:N24.1-abonnement-a-l-annee",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-a-l-annee",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-a-l-annee",
+"zone": "contenu",
+"libelle": "Prendre plus de factures",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-actif",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-actif",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-actif",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-annee-qui-se-renouvelle",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+]
+},
+{
+"page": "24:N24.1-abonnement-annee-qui-se-renouvelle",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-annee-qui-se-renouvelle",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-annee-qui-se-renouvelle",
+"zone": "contenu",
+"libelle": "Prendre plus de factures",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-au-dela-du-nombre",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+]
+},
+{
+"page": "24:N24.1-abonnement-au-dela-du-nombre",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-au-dela-du-nombre",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-baisse-a-venir",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-baisse-a-venir",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-baisse-a-venir",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-carte-expire",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-carte-expire",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-carte-expire",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-en-retard",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-en-retard",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-en-retard",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-fonction-ajoutee",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.1-abonnement-forfait-seul",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.1-abonnement-formule-propre",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-formule-propre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-formule-propre",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-formule-propre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-formule-propre",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-mandat-revoque",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-mandat-revoque",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-mandat-revoque",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-nombre-de-factures-proche",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+]
+},
+{
+"page": "24:N24.1-abonnement-nombre-de-factures-proche",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-nombre-de-factures-proche",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-paiement-echoue",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-paiement-echoue",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-paiement-echoue",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-place-a-80",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.1-abonnement-place-au-dela",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.1-abonnement-poste-reconnu",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-prix-annonce",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-prix-annonce",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-prix-annonce",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-resiliation-a-venir",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-resiliation-a-venir",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-resiliation-a-venir",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-resiliee",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-suspendue-par-l-editeur",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-suspendue-pour-impaye",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-suspension-annoncee",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-suspension-annoncee",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.1-abonnement-suspension-annoncee",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.1-abonnement-vue-de-l-administrateur",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-ajouter-une-fonction-fenetre",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.10-changer-vos-fonctions-charges-ajoutee",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.10-changer-vos-fonctions-comptabilite-grisee",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.10-changer-vos-fonctions-plafond-atteint",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.10-changer-votre-formule-fenetre",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-fenetre",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.10-changer-votre-formule-fenetre",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-fenetre",
+"zone": "fenetre",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-formule-propre",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-formule-propre",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-formule-propre",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-formule-propre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.10-changer-votre-formule-formule-propre",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-formule-propre",
+"zone": "fenetre",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-refus-poste-reconnu",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-sous-la-complete",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-sous-la-complete",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.10-changer-votre-formule-sous-la-complete",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-changer-votre-formule-sous-la-complete",
+"zone": "fenetre",
+"libelle": "Enregistrer le changement",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.1-abonnement-baisse-a-venir",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.10-changer-votre-formule-sous-la-complete",
+"zone": "fenetre",
+"libelle": "Retirer « Devis en ligne »",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.1-abonnement-baisse-a-venir",
+false
+]
+},
+{
+"page": "24:N24.10-prendre-plus-de-factures-a-l-annee",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+false
+]
+},
+{
+"page": "24:N24.10-prendre-plus-de-factures-a-l-annee",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.10-prendre-plus-de-factures-a-l-annee",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-prendre-plus-de-factures-a-l-annee",
+"zone": "fenetre",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.10-retirer-stockage-place-au-dela",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.10-retirer-votre-comptable",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.11-premieres-etapes-micro-entrepreneur",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.11-premieres-etapes-votre-formule",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.11-premieres-etapes-votre-formule",
+"zone": "menu",
+"libelle": "Cabinet comptable",
+"sorte": "élément retiré",
+"avant": [
+"13:N13.1-page-cabinet-comptable-vue-jm-j-morel-proprietai",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.11-premieres-etapes-votre-formule",
+"zone": "menu",
+"libelle": "Charges",
+"sorte": "élément retiré",
+"avant": [
+"10:N10.3-charges-societe-m-brunet-ferme-val-regime-agrico",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.11-premieres-etapes-votre-formule",
+"zone": "menu",
+"libelle": "TVA",
+"sorte": "élément retiré",
+"avant": [
+"10:E10.3-tva-lignes-de-la-ca3",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.13-passer-a-l-annee-fenetre",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.13-passer-a-l-annee-fenetre",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.13-passer-a-l-annee-fenetre",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.13-revenir-au-mois-fenetre",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+]
+},
+{
+"page": "24:N24.13-revenir-au-mois-fenetre",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.13-revenir-au-mois-fenetre",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.14-a-faire-cabinet-attend-votre-lien",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.14-changer-votre-formule-prendre-la-complete",
+false
+]
+},
+{
+"page": "24:N24.14-a-faire-cabinet-attend-votre-lien",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.14-changer-votre-formule-prendre-la-complete",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.14-a-faire-cabinet-attend-votre-lien",
+"zone": "menu",
+"libelle": "Abonnement",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.1-abonnement-fonction-ajoutee",
+false
+]
+},
+{
+"page": "24:N24.14-a-faire-cabinet-attend-votre-lien",
+"zone": "menu",
+"libelle": "Fournisseurs",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"04:N4.1-fournisseurs-de-la-societe",
+true
+]
+},
+{
+"page": "24:N24.14-changer-votre-formule-prendre-la-complete",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.14-changer-votre-formule-prendre-la-complete",
+false
+]
+},
+{
+"page": "24:N24.14-changer-votre-formule-prendre-la-complete",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.14-changer-votre-formule-prendre-la-complete",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.14-changer-votre-formule-prendre-la-complete",
+"zone": "fenetre",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.14-changer-votre-formule-prendre-la-complete",
+"zone": "menu",
+"libelle": "Abonnement",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.1-abonnement-fonction-ajoutee",
+false
+]
+},
+{
+"page": "24:N24.14-changer-votre-formule-prendre-la-complete",
+"zone": "menu",
+"libelle": "Fournisseurs",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"04:N4.1-fournisseurs-de-la-societe",
+true
+]
+},
+{
+"page": "24:N24.14-demande-de-rattachement-sans-votre-comptable",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.14-designer-un-cabinet-sans-votre-comptable",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.14-refuser-l-invitation-fenetre",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.14-changer-votre-formule-prendre-la-complete",
+false
+]
+},
+{
+"page": "24:N24.14-refuser-l-invitation-fenetre",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.14-changer-votre-formule-prendre-la-complete",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.14-refuser-l-invitation-fenetre",
+"zone": "menu",
+"libelle": "Abonnement",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.1-abonnement-fonction-ajoutee",
+false
+]
+},
+{
+"page": "24:N24.14-refuser-l-invitation-fenetre",
+"zone": "menu",
+"libelle": "Fournisseurs",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"04:N4.1-fournisseurs-de-la-societe",
+true
+]
+},
+{
+"page": "24:N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+"zone": "contenu",
+"libelle": "Télécharger le PDF",
+"sorte": "cible changée",
+"avant": [
+"24:N24.6-facture-de-piliqi-deux-territoires",
+true
+],
+"apres": [
+"24:N24.6-avoir-d-une-commission-remboursee",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "24:N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+"zone": "contenu",
+"libelle": "Télécharger le PDF",
+"sorte": "cible changée",
+"avant": [
+"24:N24.6-facture-de-piliqi-deux-territoires",
+false
+],
+"apres": [
+"24:N24.6-facture-des-commissions",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "24:N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+"zone": "contenu",
+"libelle": "Télécharger le PDF",
+"sorte": "cible changée",
+"avant": [
+"24:N24.6-avoir-de-piliqi",
+false
+],
+"apres": [
+"24:N24.6-facture-de-piliqi-deux-territoires",
+true
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "24:N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+"zone": "contenu",
+"libelle": "Télécharger le PDF",
+"sorte": "cible changée",
+"avant": [
+"24:N24.6-facture-de-piliqi-deux-territoires",
+true
+],
+"apres": [
+"24:N24.6-facture-de-piliqi-deux-territoires",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "24:N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+"zone": "contenu",
+"libelle": "Télécharger le PDF",
+"sorte": "cible changée",
+"avant": [
+"24:N24.6-facture-de-piliqi-deux-territoires",
+true
+],
+"apres": [
+"24:N24.6-avoir-de-piliqi",
+false
+],
+"compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+},
+{
+"page": "24:N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+"zone": "contenu",
+"libelle": "Télécharger le PDF",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.6-facture-de-piliqi-deux-territoires",
+true
+]
+},
+{
+"page": "24:N24.2-factures-de-piliqi-avec-factures-avoir-et-reste-du",
+"zone": "contenu",
+"libelle": "Télécharger le PDF",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.6-facture-de-piliqi-deux-territoires",
+true
+]
+},
+{
+"page": "24:N24.3-fenetre-carte",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.3-fenetre-carte",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.3-fenetre-carte",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.3-fenetre-code-incorrect",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.3-fenetre-code-incorrect",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.3-fenetre-code-incorrect",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.3-fenetre-prelevement-sepa",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.3-fenetre-prelevement-sepa",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.3-fenetre-prelevement-sepa",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.3-regler-maintenant-choix",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.3-regler-maintenant-choix",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.3-regler-maintenant-choix",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.3-regler-maintenant-rien-a-payer",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.3-regler-maintenant-rien-a-payer",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.3-regler-maintenant-rien-a-payer",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.3-regler-maintenant-virement",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.3-regler-maintenant-virement",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.3-regler-maintenant-virement",
+"zone": "contenu",
+"libelle": "i",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-a-l-annee",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+]
+},
+{
+"page": "24:N24.4-resilier-a-l-annee",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-prendre-plus-de-factures-a-l-annee",
+true
+],
+"apres": null
+},
+{
+"page": "24:N24.4-resilier-a-l-annee",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-date-future",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-date-future",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.4-resilier-date-future",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-fenetre",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-fenetre",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.4-resilier-fenetre",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-refus-code",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-refus-code",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.4-resilier-refus-code",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-refus-nom",
+"zone": "contenu",
+"libelle": "Changer vos fonctions et vos options",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-refus-nom",
+"zone": "contenu",
+"libelle": "Changer votre formule et vos options",
+"sorte": "élément retiré",
+"avant": [
+"24:N24.10-changer-votre-formule-fenetre",
+false
+],
+"apres": null
+},
+{
+"page": "24:N24.4-resilier-refus-nom",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.4-resilier-refus-poste-reconnu",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.5-reactiver-fenetre",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.5-reactiver-refus-societe-effacee",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.5-reactiver-refus-societe-revoquee",
+"zone": "contenu",
+"libelle": "En savoir plus : Paiement par lien",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "24:N24.6-avoir-d-une-commission-remboursee",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.6-facture-complementaire-des-commissions",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:N24.6-facture-des-commissions",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:W30-alerte-fin-de-stockage",
+"sorte": "page nouvelle"
+},
+{
+"page": "24:W30-alerte-place-pleine-envoi-du-comptable",
+"sorte": "page nouvelle"
+},
+{
+"page": "25:N25.16-avoir-d-une-commission-remboursee",
+"sorte": "page nouvelle"
+},
+{
+"page": "25:N25.16-avoir-de-piliqi",
+"zone": "contenu",
+"libelle": "Avoir d’une commission remboursée",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"25:N25.16-avoir-d-une-commission-remboursee",
+false
+]
+},
+{
+"page": "25:N25.16-commissions-liste-du-mois",
+"sorte": "page nouvelle"
+},
+{
+"page": "25:N25.16-commissions-refus-approbation",
+"sorte": "page nouvelle"
+},
+{
+"page": "25:N25.16-commissions-totaux-du-mois",
+"sorte": "page nouvelle"
+},
+{
+"page": "25:N25.16-vue-du-mois",
+"zone": "contenu",
+"libelle": "Commissions",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"25:N25.16-commissions-totaux-du-mois",
+true
+]
+},
+{
+"page": "25:N25.16-vue-du-mois",
+"zone": "contenu",
+"libelle": "Factures et avoirs",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"affichage",
+false
+]
+},
+{
+"page": "25:N25.16-vue-du-mois",
+"zone": "contenu",
+"libelle": "Ouvrir",
+"sorte": "cible changée",
+"avant": [
+"25:N25.16-facture-de-piliqi",
+false
+],
+"apres": [
+"25:N25.16-facture-de-piliqi",
+true
+],
+"compte": "OA Opérateur A Administrateur de l’éditeur"
+},
+{
+"page": "25:N25.16-vue-du-mois",
+"zone": "contenu",
+"libelle": "Ouvrir",
+"sorte": "cible changée",
+"avant": [
+"25:N25.16-facture-de-piliqi",
+true
+],
+"apres": [
+"25:N25.16-facture-de-piliqi",
+false
+],
+"compte": "OA Opérateur A Administrateur de l’éditeur"
+},
+{
+"page": "25:N25.16-vue-du-mois",
+"zone": "contenu",
+"libelle": "Ouvrir",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"25:N25.16-facture-de-piliqi",
+true
+]
+},
+{
+"page": "25:N25.21-fiche-abonnement-sans-formule-propre",
+"zone": "contenu",
+"libelle": "Écrire un forfait propre",
+"sorte": "élément nouveau",
+"avant": null,
+"apres": [
+"25:N25.21-ecrire-formule-propre",
+false
+]
+},
+{
+"page": "25:N25.21-fiche-abonnement-sans-formule-propre",
+"zone": "contenu",
+"libelle": "Écrire une formule propre",
+"sorte": "élément retiré",
+"avant": [
+"25:N25.21-ecrire-formule-propre",
+false
+],
+"apres": null
+},
+{
+"page": "25:N25.7-a-traiter-commissions",
+"sorte": "page nouvelle"
+}
+]

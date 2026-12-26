@@ -1,0 +1,87 @@
+Remise de fidélité appliquée · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · caisse de Montreuil juste après « Appliquer 5 % » : la remise de fidélité inscrite sur le total, marquée « Fidélité », le total du ticket recalculé une seule fois, ligne par ligne (catalogue.md l. 83 ; prix-et-tva.md l. 75 à l. 77).
+Ajout · la remise de 5 % sur le total (2,99 € sur 59,80 €) se répartit sur les lignes au prorata de leur TTC, par cumul, au centime : −2,00 € sur les écouteurs (39,90 € → 37,90 €) et −0,99 € sur la coque (19,90 € → 18,91 €) (prix-et-tva.md l. 77).
+Ajout · le calcul reste ligne par ligne, en centimes entiers : écouteurs HT 31,58 € + TVA 6,32 € ; coque HT 15,76 € + TVA 3,15 € ; total HT 47,34 € · TVA 9,47 € · TTC 56,81 € (prix-et-tva.md l. 75 et l. 76).
+Ajout · marque « Fidélité » sur la remise du total ; le bouton « Appliquer 5 % » disparaît une fois la remise inscrite ; la remise faite ne se recalcule jamais (catalogue.md l. 83).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Mettre en attente
+En attente (2)
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Lucas Bernard
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Produit
+Produit [CHAMP Écouteurs Bluetooth] Référence : ECO-BT Fidélité −2,00 € · TTC de la ligne 37,90 €
+Quantite * [CHAMP 1]
+PU HT [CHAMP 33.25]
+PU TTC * [CHAMP 39.90]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Produit
+Produit [CHAMP Coque silicone iPhone 15] Référence : COQ-IP15 Fidélité −0,99 € · TTC de la ligne 18,91 €
+Quantite * [CHAMP 1]
+PU HT [CHAMP 16.58]
+PU TTC * [CHAMP 19.90]
+TVA %
+[CHAMP 20]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 47,34 € · TVA 9,47 € · Total TTC 56,81 €
+Règlement
+Remise de fidélité appliquée : 5 %
+Lucas Bernard : 512,50 € HT depuis le 01/11/2027 · Seuil 500,00 €
+Fidélité −2,99 € sur 59,80 € · total à payer 56,81 €
+Remise sur le total Fidélité [CHAMP 5] %
+Total à payer 56,81 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 56,81] €
+Ajouter un mode de paiement
+Encaisser

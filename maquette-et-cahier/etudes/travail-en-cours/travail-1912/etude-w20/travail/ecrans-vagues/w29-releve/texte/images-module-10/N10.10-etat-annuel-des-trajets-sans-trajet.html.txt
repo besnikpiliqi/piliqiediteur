@@ -1,0 +1,30 @@
+État annuel des trajets
+Annotation de maquette · ne se code pas
+Nouvel écran · “État annuel des trajets” 2027 de N. Roux pour GE-418-KT ; état “vide”
+Ajout · nouvel écran : « État annuel des trajets » 2027 de N. Roux pour GE-418-KT ; état « vide » ; à 390 px : tableau en cartes (charges-et-tva.md l. 53 et l. 54)
+Changé · en-tête et menu de N. Roux, vendeur de Montreuil · Croix-de-Chavaux, ceux de images-module-10/N10.4-mes-notes-de-frais.html (donnees-fixes-des-images.md l. 189) (donnees-fixes-des-images.md l. 156)
+Changé · « Mes notes de frais » (titre) → « État annuel des trajets » ; Retiré · la liste des notes de frais et le bouton de dépôt (charges-et-tva.md l. 54)
+Ajout · textes de cet état : « 2027 » ; « GE-418-KT » ; « 4 800 km indemnisés hors de PILIQI » ; « Aucun trajet dans PILIQI » (charges-et-tva.md l. 53 et l. 54)
+P PILIQI Établissement
+Rechercher Ctrl K
+NR N. Roux Vendeur de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Mes notes de frais
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Paiements
+État annuel des trajets
+Montreuil · Croix-de-Chavaux
+Ajouter un trajet
+Trajets de 2027
+Année 2027
+Véhicule GE-418-KT · Peugeot 208
+Aucun trajet dans PILIQI
+Les trajets que vous déposez avec ce véhicule en 2027 s'affichent ici, avec leur montant une fois validés.
+Cumul de l'année
+4 800 km indemnisés hors de PILIQI 3 052,80 €
+Ces kilomètres ont été saisis une seule fois pour ce véhicule : ils ne changent plus.

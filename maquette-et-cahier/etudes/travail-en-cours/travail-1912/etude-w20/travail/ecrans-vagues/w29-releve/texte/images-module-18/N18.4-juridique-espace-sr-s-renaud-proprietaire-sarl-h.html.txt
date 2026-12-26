@@ -1,0 +1,97 @@
+Juridique de Mon cabinet · S. Renaud · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Juridique » de l'espace de S. Renaud, propriétaire : l'entrée « Juridique » de « Mon cabinet » ouverte par S. Renaud, propriétaire : la vie sociale de SARL Hôtel des Tilleuls, lue dans la société (missions-du-cabinet.md l. 33 ; comptes-et-equipe.md l. 66).
+Ajout · « Décision déposée » : la décision signée en PDF avec sa date, sa forme et l'affectation du résultat ; PILIQI ne tient aucun registre légal et ne fait signer aucun procès-verbal (missions-du-cabinet.md l. 34).
+Ajout · « Les formalités se font sur le guichet unique, hors de PILIQI. » : chaque formalité se note avec son récépissé (missions-du-cabinet.md l. 36).
+Ajout · « Noter une formalité » : le propriétaire de la société note les formalités (missions-du-cabinet.md l. 33).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+SR S. Renaud Propriétaire · SARL Hôtel des Tilleuls
+HO HOTEL DES TILLEULS SIREN 002 233 443
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Juridique
+La vie de votre société : approbation des comptes, décisions des associés, formalités.
+Votre société
+Forme SARL au capital de 50 000 €
+Dirigeant S. Renaud, gérant majoritaire
+Associés S. Renaud (60 %) et M. Renaud (40 %)
+SIREN 002 233 443
+Approbation des comptes
+Étape
+Date
+Comptes 2026 approuvés
+28/06/2027
+Fait
+Affectation du résultat 2026
+Bénéfice 2026 de 64 300 € : 44 300 € en réserves, 20 000 € de dividendes
+Approbation des comptes 2027
+Avant le 30/06/2028
+À programmer par le cabinet
+En clair Le cabinet prépare les projets de décision ; la décision signée de vos associés se dépose en PDF sur la page « Associés et dividendes ». Les formalités se font sur le guichet unique, hors de PILIQI.
+Décision déposée
+Procès-verbal des décisions des associés du 28/06/2027, déposé en PDF par Claire D., signataire du cabinet, le 28/06/2027.
+Forme Procès-verbal d'assemblée
+Date de la décision 28/06/2027
+Affectation du résultat Bénéfice 2026 de 64 300 € : 44 300 € en réserves, 20 000 € de dividendes
+PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal : la décision signée se dépose en PDF.
+Ouvrir la décision
+Documents juridiques
+Procès-verbal des décisions des associés du 28/06/2027 28/06/2027
+Ouvrir
+Formalités
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Formalité
+Date
+Récépissé
+Bénéficiaires effectifs
+à noter avec son récépissé
+Noter une formalité

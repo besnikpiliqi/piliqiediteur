@@ -1,0 +1,6 @@
+etablissement/factures-et-devis	etablissements	fin_de_mois	case « Fin de mois » du délai de paiement de l’établissement, qui le limite à 45 jours (F7.9)	documents-de-vente.md:24
+etablissement/factures-et-devis	etablissements	conditions_paiement_devis	« Conditions de paiement par défaut » (1 000 caractères au plus, comme devis.conditions_paiement), préremplies sur chaque nouveau devis (E7.4)	écran E7.4 ; aucune règle
+etablissement/factures-et-devis	etablissements	retenue_taux_defaut	« Taux de retenue de garantie par défaut », 5 % au plus, repris par chaque nouveau chantier (E8.12)	écran E8.12 ; hebergement-chantiers-location.md:75
+etablissement/factures-et-devis	etablissements	retenue_mode_defaut	« Mode par défaut » de la retenue : déduite, caution bancaire ou consignation (E8.12)	écran E8.12 ; hebergement-chantiers-location.md:100
+etablissement/relances	etablissements	textes_relance	« Texte de chaque relance », un texte par palier, saisi par l’établissement (E7.5, N6.10)	écran E7.5 ; aucune règle
+etablissement/taxe-de-sejour	etablissements	plateformes_habilitees	« Plateformes utilisées » des réglages de la taxe de séjour, avec celle qui collecte la taxe sur habilitation (N8.1)	écran N8.1 ; hebergement-chantiers-location.md:48

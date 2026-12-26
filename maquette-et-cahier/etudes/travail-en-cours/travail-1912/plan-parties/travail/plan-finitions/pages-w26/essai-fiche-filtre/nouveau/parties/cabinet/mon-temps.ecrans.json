@@ -1,0 +1,288 @@
+{
+ "partie": "cabinet/mon-temps",
+ "ecrans": [
+  {
+   "code": "N17.4",
+   "galerie": "N17.4",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html",
+     "titre": "Mon temps · corriger une saisie · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.4-mon-temps-corrigee-retiree-facturee.html",
+     "titre": "Mon temps · corrigée, retirée, facturée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.4-mon-temps-duree-refusee.html",
+     "titre": "Mon temps · durée refusée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.4-mon-temps-saisie-et-semaine.html",
+     "titre": "Mon temps · saisie et semaine",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/N17.4-retrait-saisie-temps-confirmation.html",
+     "titre": "Mon temps · retirer une saisie · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mon temps",
+     "Saisir un temps",
+     "Ma semaine · 29/11 au 03/12/2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Dossier",
+       "Mission",
+       "Durée",
+       "Note",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Date",
+      "type": "text"
+     },
+     {
+      "libelle": "Durée",
+      "type": "text"
+     },
+     {
+      "libelle": "Note (facultatif)",
+      "type": "text"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir un tempsDossier0427 Atelier MorelMissionComptabilitéDateDuréePar exemple 1 h 45 ou 1,75 : la durée se contrôle ici, sans attendre le ",
+     "Ma semaine · 29/11 au 03/12/2027DateDossierMissionDuréeNotelun. 29/11Atelier MorelComptabilité2 h 30Saisie des factures de novembreCorrigerR",
+     "Ma semaine · 29/11 au 03/12/2027DateDossierMissionDuréeNotelun. 29/11Atelier MorelComptabilité2 h 30Saisie des factures de novembreReprise d",
+     "Saisir un tempsDossier0427 Atelier MorelMissionComptabilitéDateDuréeUne journée compte au plus 24 h : corrigez la durée.Note (facultatif)Ajo"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Corriger la saisie de temps",
+     "intitules": [
+      "Corriger la saisie de temps"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Dossier",
+       "type": "text"
+      },
+      {
+       "libelle": "Mission",
+       "type": "text"
+      },
+      {
+       "libelle": "Date",
+       "type": "text"
+      },
+      {
+       "libelle": "Durée",
+       "type": "text"
+      },
+      {
+       "libelle": "Note (facultatif)",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    },
+    {
+     "titre": "Retirer la saisie de temps",
+     "intitules": [
+      "Retirer la saisie de temps"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Ajouter le temps",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · saisie et semaine",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · corrigée, retirée, facturée",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · retirer une saisie · PILIQI",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-17/N17.4-mon-temps-corrigee-retiree-facturee.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "hors",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "dessiné dans une autre partie, non relié",
+     "premiere_page": "images-module-17/N17.4-mon-temps-corrigee-retiree-facturee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · saisie et semaine",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html"
+    },
+    {
+     "libelle": "Enregistrer la correction",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · corrigée, retirée, facturée",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · saisie et semaine",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-correction-saisie-temps-ligne-semaine-edition.html"
+    },
+    {
+     "libelle": "Retirer la saisie",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · corrigée, retirée, facturée",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/N17.4-retrait-saisie-temps-confirmation.html"
+    }
+   ]
+  },
+  {
+   "code": "R17.1",
+   "galerie": "R17.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet-apres.html",
+     "titre": "Temps ajouté · mon temps du propriétaire du cabinet · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet.html",
+     "titre": "Mon temps · propriétaire du cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Mon temps",
+     "Saisir un temps",
+     "Ma semaine · 29/11 au 03/12/2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Dossier",
+       "Mission",
+       "Durée",
+       "Note",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Date",
+      "type": "text"
+     },
+     {
+      "libelle": "Durée",
+      "type": "text"
+     },
+     {
+      "libelle": "Note (facultatif)",
+      "type": "text"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Saisir un tempsDossier0512 Hôtel des TilleulsMissionComptabilitéDateDuréePar exemple 1 h 45 ou 1,75 : la durée se contrôle ici, sans attendr",
+     "Ma semaine · 29/11 au 03/12/2027DateDossierMissionDuréeNotelun. 29/11Atelier MorelComptabilité1 h 30Visa de la révision de novembreCorrigerR"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ajouter le temps",
+     "sorte": "affiche",
+     "cible": "R17.1 · Temps ajouté · mon temps du propriétaire du cabinet · PILIQI",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-17/R17.1-mon-temps-proprietaire-du-cabinet-apres.html"
+    },
+    {
+     "libelle": "Corriger",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · corriger une saisie · PILIQI",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-17/R17.1-mon-temps-proprietaire-du-cabinet-apres.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N17.4 · Mon temps · retirer une saisie · PILIQI",
+     "partie_cible": "cabinet/honoraires-et-temps",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-17/R17.1-mon-temps-proprietaire-du-cabinet-apres.html"
+    }
+   ]
+  }
+ ]
+}

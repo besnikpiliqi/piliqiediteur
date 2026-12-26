@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000053310536</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/53/31/05/LEGIARTI000053310536.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L222-5-1</NUM>
+
+<ETAT>VIGUEUR</ETAT>
+
+<DATE_DEBUT>2026-06-19</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227021">Livre II : FORMATION ET ÉXECUTION DES CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226893">Titre II : RÈGLES DE FORMATION ET D'EXÉCUTION DE CERTAINS CONTRATS</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2026-06-19" id="LEGISCTA000032226813">Chapitre II : Dispositions particulières aux contrats conclus à distance portant sur des services financiers</TITRE_TM>
+<TITRE_TM debut="2026-06-19" fin="2999-01-01" id="LEGISCTA000053310526">Chapitre II : Contrats conclus à distance portant sur des services financiers</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226801">Section 2 : Obligation d'information précontractuelle</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="VIGUEUR">
+<LIEN_ART debut="2026-06-19" etat="VIGUEUR" fin="2999-01-01" id="LEGIARTI000053310536" num="L222-5-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, ces dispositions, dans leur rédaction résultant de l'ordonnance précitée, entrent en vigueur le 19 juin 2026.</p>
+<p>Conformément au II de l'article 26 de l'ordonnance n° 2026-2 du 5 janvier 2026, les contrats en cours au 19 juin 2026 restent régis par les dispositions pertinentes du code des assurances, du code de la consommation, du code monétaire et financier, du code de la mutualité et du code de la sécurité sociale dans leur rédaction antérieure à l'entrée en vigueur de l'ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p align="left">Le professionnel fournit au consommateur, gratuitement et préalablement à la conclusion du contrat, des explications adéquates concernant les contrats de services financiers proposés, qui comprennent notamment les éléments suivants : </p>
+<p align="left">1° Les informations précontractuelles mentionnées à l'article L. 222-5 ; </p>
+<p align="left">2° Les caractéristiques essentielles du contrat proposé, y compris les éventuels services accessoires ; </p>
+<p align="left">3° Les effets spécifiques que le contrat proposé peut avoir sur le consommateur, y compris, le cas échéant, les conséquences pour lui d'un défaut de paiement ou d'un retard de paiement ; </p>
+<p align="left">4° Toute autre information qui permette au consommateur d'évaluer si le contrat et, le cas échéant, les services accessoires sont adaptés à ses besoins et à sa situation financière. </p>
+<p align="left">Dans le cas où le professionnel utilise des outils en ligne, le consommateur doit pouvoir s'adresser à une personne humaine et dialoguer avec elle dans la langue utilisée pour la fourniture des informations précontractuelles avant la conclusion du contrat, ainsi qu'après la conclusion de celui-ci lorsque cela est nécessaire à sa bonne compréhension ou à son exécution. </p>
+<p align="left">La charge de la preuve du respect des exigences en matière d'explications adéquates mentionnées au présent article incombe au professionnel. </p>
+<p align="left">Le présent article ne s'applique pas si le produit, instrument financier ou service proposé est régi par des dispositions spécifiques relatives aux explications adéquates à fournir au consommateur.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000053298845" datesignatexte="2026-01-05" id="LEGIARTI000053299994" naturetexte="ORDONNANCE" nortexte="ECOT2529576R" num="7" numtexte="2026-2" sens="cible" typelien="CREE">Ordonnance n°2026-2 du 5 janvier 2026 - art. 7</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032221407" naturetexte="CODE" nortexte="" num="L222-5" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L222-5</LIEN>
+</LIENS>
+</ARTICLE>

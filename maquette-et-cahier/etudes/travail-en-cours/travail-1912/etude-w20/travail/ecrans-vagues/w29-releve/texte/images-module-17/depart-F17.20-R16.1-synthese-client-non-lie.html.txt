@@ -1,0 +1,80 @@
+Synthèse · client non lié (BNC)
+Annotation de maquette · ne se code pas
+Modernisé · Synthèse du dossier 0388 Dr A. K., médecin (BNC), client non lié, demande de lien reçue, vue par Claire D., signataire (135).
+Changé · la pastille « Espace client non relié » devient « Demande reçue », le libellé exact de R13.3 (F16.21) ; la carte lit « Demande de lien reçue le 01/12/2027 · expire le 08/12/2027 » avec « Accepter » et « Refuser », comme l'accueil de R13.1. Le dossier reste « Client non lié · La comptabilité est celle de votre dossier. » tant que la demande n'est pas acceptée.
+Changé · la promesse « les onze mois de relevés arrivent d'un coup et sont catégorisés automatiquement » devient « Une fois la demande acceptée, et la banque partagée, vous lisez les relevés que le Dr A. K. importe ; PILIQI propose une catégorie pour chaque opération, que vous validez. » (F16.10).
+Ajout · bandeau « Client non lié · La comptabilité est celle de votre dossier. », carte « Recettes et dépenses » avec la phrase de D6, ligne « Votre rôle dans ce dossier : Signataire ».
+Retiré · le bandeau « Écran proposé par le cahier des charges » (F16.1) ; « Comptable au quotidien » (F16.4) : Inès B. n'a pas de rôle sur ce dossier, l'équipe n'en montre que deux.
+D6 · le cabinet tient « Recettes et dépenses » comme un outil du cabinet, jamais comme le livre-journal de l'article 99.
+F16.2 · honoraires lus : le signataire les lit.
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Propriétaire du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Journal d'audit
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0719 Boulangerie des Quais
+0731 Café Rivoli
+Nouveau dossier
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0388
+0388
+Dr A. K., médecin
+Médecin généraliste, secteur 1 · sans salarié
+CD PR
+Demande reçue
+Synthèse
+Fiche
+Recettes et dépenses
+Déclaration 2035
+Contrôles
+Mission
+Échanges
+Client non lié
+La comptabilité est celle de votre dossier.
+Votre rôle dans ce dossier : Signataire arrête les comptes et clôture l'exercice
+Le Dr A. K. demande à relier son espace PILIQI
+Demande de lien reçue le 01/12/2027 · expire le 08/12/2027. Tant qu'elle n'est pas acceptée, le dossier 2027 est ouvert, mais rien n'arrive automatiquement au cabinet : aucun relevé bancaire depuis janvier, aucune recette ni dépense.
+Une fois la demande acceptée, et la banque partagée, vous lisez les relevés que le Dr A. K. importe ; PILIQI propose une catégorie pour chaque opération, que vous validez.
+Le médecin choisit ce qu'il partage et peut arrêter à tout moment. Le cabinet ne peut faire aucun paiement.
+La déclaration 2035 se prépare au fil de l'eau au lieu d'être faite en urgence en avril.
+Accepter Refuser
+Recettes et dépenses
+Aucune recette ni dépense pour l'instant.
+Ce relevé ne remplace pas votre livre-journal des recettes et des dépenses : il ne dit ni l'identité de chaque client ni la forme de chaque versement.
+Mission 2027
+Tenue BNC (recettes et dépenses)
+Déclaration 2035 et annexes
+Aide à la déclaration de revenus
+180 € HT par mois (forfait annuel de 2 160 €) · lettre de mission à signer après la liaison
+Prochaines échéances
+Tout voir
+15 déc. 0388 CFE 2027 (solde) Avis dans l'espace professionnel 512 € Dans 12 jours
+03 mai 0388 Déclaration 2035 des revenus 2027 Télétransmise par le cabinet · délai jusqu'au 18/05/2028 en EDI Planifié
+31 mai 0388 Déclaration de revenus (2042 C PRO) Report du bénéfice BNC, date selon le calendrier 2028 Planifié
+Équipe du dossier
+CD Claire D. Signataire
+PR Paul R. Chef de mission
+Activité sur le dossier
+PR Paul R. a ouvert le dossier 2027 et préparé l'invitation à relier l'espace PILIQI 29/11 à 17:45

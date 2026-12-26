@@ -1,0 +1,1212 @@
+{
+ "partie": "1b",
+ "entrees": [
+  {
+   "page": "F1.1-menu-espace-client-administrateur",
+   "index": 3,
+   "libelle": "CL C. Lemoine Administrateur · SAS Mobile Express",
+   "w20": "W26-finitions",
+   "w16": "nouveau",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot",
+   "decision": "hors",
+   "cible_hors": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "candidats_hors": [],
+   "au_plus_proche": true,
+   "passe": "explicite"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 41,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 47,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-retirer-compte-societe-confirmation",
+   "raison": "W20 : écran dessiné (E015, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 53,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 40,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 46,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E019, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 52,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 44,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 : écran dessiné (E037, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 50,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-creer-compte-dans-etablissement-role-identifiant",
+   "raison": "W20 : écran dessiné (E075, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 31,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "raison": "W20 : écran dessiné (E211, W20p)",
+   "w20": "W20p",
+   "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "index": 21,
+   "libelle": "Ne plus l’indiquer comme établissement principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "raison": "W20 : écran dessiné (E211, W20p)",
+   "w20": "W20p",
+   "page": "F1.4-a-modification",
+   "index": 21,
+   "libelle": "Ne plus l’indiquer comme établissement principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 26,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 28,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 27,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 29,
+   "libelle": "Ne plus l’indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-etablissements",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 19,
+   "libelle": "Établissements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 24,
+   "libelle": "Enregistrer les activités",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 25,
+   "libelle": "Sauvegarder les modifications",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+   "index": 21,
+   "libelle": "Indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-etablissements",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+   "index": 19,
+   "libelle": "Établissements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+   "index": 24,
+   "libelle": "Enregistrer les activités",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+   "index": 25,
+   "libelle": "Sauvegarder les modifications",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "raison": "W20 : écran dessiné (E325, W20p)",
+   "w20": "W20p",
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 56,
+   "libelle": "Indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 30,
+   "libelle": "Indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 41,
+   "libelle": "Indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "W20 : lien du lot",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 51,
+   "libelle": "Indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-1",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 18,
+   "libelle": "Créer un établissement N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 27,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 29,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 31,
+   "libelle": "Fermer l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 32,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 33,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 35,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 36,
+   "libelle": "Fermer l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 37,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 38,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 40,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 42,
+   "libelle": "Fermer l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 43,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 44,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-rouvrir-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 46,
+   "libelle": "Rouvrir l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 47,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 48,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 50,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 52,
+   "libelle": "Fermer l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 53,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "raison": "W20 : écran dessiné (E326, W20p)",
+   "w20": "W20p",
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 56,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:A-creation-etape-1",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 18,
+   "libelle": "Créer un établissement N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 27,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 29,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 30,
+   "libelle": "Fermer l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 31,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 32,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 34,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 35,
+   "libelle": "Indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 36,
+   "libelle": "Fermer l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 37,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 38,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 40,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 41,
+   "libelle": "Indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 42,
+   "libelle": "Fermer l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 43,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 44,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-rouvrir-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 46,
+   "libelle": "Rouvrir l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 47,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F1.4-a-modification",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 48,
+   "libelle": "Gérer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 50,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.1-etablissements-indiquer-comme-principal",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 51,
+   "libelle": "Indiquer comme principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "24:E24.5-fermer-un-etablissement-fenetre",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 52,
+   "libelle": "Fermer l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "19:E19.9-ceder-etablissement",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 53,
+   "libelle": "Céder l’établissement",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "raison": "W20 : écran dessiné (E327, W20p)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 56,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "11:E11.1-tableau-de-bord-de-lyon",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 4,
+   "libelle": "LY Lyon · Les Halles MAISON FERRAND · LYO",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:B-autorisations-vendeur",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 37,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 39,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:B-autorisations-vendeur",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 42,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 45,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:B-autorisations-observateur",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 48,
+   "libelle": "Rôle et autorisations",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.3-equipe-redonner-l-acces",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 51,
+   "libelle": "Redonner l’accès",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 31,
+   "libelle": "Créer un compte N",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 41,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 47,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20p",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 53,
+   "libelle": "Retirer de la société",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:M4-mot-de-passe-refus-v2",
+   "candidats_hors": [],
+   "raison": "W25 : comme l’élément pareil de la page jumelle 2b:M4-premier-mot-de-passe-v2 (#7)",
+   "w20": "W25-jumeau",
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 7,
+   "libelle": "Choisir mon mot de passe",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1.3-equipe-redonner-l-acces",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "a_dessiner",
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement",
+   "w20": "W29",
+   "w16": "nouveau",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 7,
+   "libelle": "Caisse"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "raison": "W20 suite : écran dessiné (E211, W20p)",
+   "w20": "suite",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 21,
+   "libelle": "Ne plus l’indiquer comme établissement principal",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 manuel : « Suspendre » le compte d'un membre de l'équipe : la confirmation de la suspension (même compte, C. Ferrand propriétaire)",
+   "w20": "manuel",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 40,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 manuel : « Nommer responsable » un vendeur ou un observateur : la confirmation (même compte, C. Ferrand propriétaire)",
+   "w20": "manuel",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 44,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 manuel : « Suspendre » le compte d'un membre de l'équipe : la confirmation de la suspension (même compte, C. Ferrand propriétaire)",
+   "w20": "manuel",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 46,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "raison": "W20 manuel : « Nommer responsable » un vendeur ou un observateur : la confirmation (même compte, C. Ferrand propriétaire)",
+   "w20": "manuel",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 50,
+   "libelle": "Nommer responsable",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "1:N1-suspendre-compte-etablissement-confirmation",
+   "raison": "W20 manuel : « Suspendre » le compte d'un membre de l'équipe : la confirmation de la suspension (même compte, C. Ferrand propriétaire)",
+   "w20": "manuel",
+   "page": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "index": 52,
+   "libelle": "Suspendre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 manuel : « Changer de SIRET » ouvre l’écran déjà dessiné de la même partie, même compte (N1.2)",
+   "w20": "manuel",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 20,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N1.2-etablissements-changer-de-siret",
+   "raison": "W20 manuel : « Changer de SIRET » ouvre l’écran déjà dessiné de la même partie, même compte (N1.2)",
+   "w20": "manuel",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+   "index": 20,
+   "libelle": "Changer de SIRET",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E1.1-journal-d-audit-periode-et-export",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E1.1-journal-d-audit-menu-d-export",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E1.1-journal-d-audit-export-en-preparation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E1.2-identite-societe-en-liquidation",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E1.2-identite-societe-en-liquidation-cochee",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c-apres",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "raison": "La page dessinée pour ce geste",
+   "cible_hors": "2b:N10-politique-de-confidentialite",
+   "page": "D1.2-premier-mot-de-passe-journal-d-audit",
+   "index": 6,
+   "libelle": "politique de confidentialité",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N1.1-etablissements-indiquer-comme-principal",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N1.2-etablissements-changer-de-siret",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:E15.3-090-fil-paie",
+   "candidats_hors": [
+    "15:E15.3-090-fil-vide",
+    "15:E15.3-090-messages",
+    "15:E15.4-091-depots-retirer",
+    "15:N15.3-fenetre-nouveau-fil-client-j-morel-j-masson-suje-apres",
+    "15:N15.7-messages-mon-cabinet-vus-r-lambert-administrateu"
+   ],
+   "raison": "Décision de ce bouton",
+   "page": "F1.4-a-modification",
+   "index": 7,
+   "libelle": "Échanges",
+   "w20": "v25",
+   "w16": "nouveau"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+### AJOUT hebergement-chantiers-location.md:42 S=['S011']
+APRES:     - Une formule à prix unique d'un hébergement dont la nuitée est exonérée se partage comme un menu (voir « Prix et TVA des ventes », « Restauration ») : la part de l'hébergement est une ligne exonérée, avec le motif « Location d'un logement, hors hébergement », les repas des lignes de leur taux ; la taxe de séjour prend le HT de la ligne d'hébergement ; sans ce motif déclaré, la formule ne se vend pas, avec le message de la nuitée (décision de Claude, option recommandée, 19/12/2026, S011).
+

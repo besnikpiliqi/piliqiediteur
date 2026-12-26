@@ -1,0 +1,83 @@
+Produits
+Annotation de maquette · ne se code pas
+Ajout · E5.1 · Une liste sans produit : le message dit que les produits naissent des factures d'achat, de l'inventaire d'ouverture et du livre de police ; les articles fabriqués se créent ici.
+Ajout · seule la partie encadrée est nouvelle ; le reste de l'écran est celui de la maquette actuelle, sans changement.
+Source · catalogue.md : une fiche d'article ne se supprime jamais, elle s'archive et se restaure ; l'article fabriqué n'a ni stock ni coût d'achat.
+Source · catalogue.md (texte à valider) : « Vos produits naissent de vos factures d'achat, de votre inventaire d'ouverture et du livre de police. »
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Nouvel article fabriqué
+Exporter (CSV ou Excel)
+État du stock à une date
+Nouveau produit N
+Produits 0 10 suivis en stock
+À réapprovisionner 0 Au seuil d'alerte ou en dessous
+En rupture 0 Aucune rupture
+Valeur du stock 7 696,74 € HT, au coût moyen pondéré
+Archivés 0 Retirés de la liste
+Statut du stock
+Tous
+En stock
+Stock bas
+En rupture
+Non suivi
+Fournisseur
+Tous
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+[CHAMP ] /
+Colonnes
+Vos produits naissent de vos factures d'achat, de votre inventaire d'ouverture et du livre de police. Vos articles fabriqués se créent ici.
+Nouvel article fabriqué

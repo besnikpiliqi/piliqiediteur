@@ -1,0 +1,84 @@
+Écritures après avoir figé novembre · Paul R. · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · écritures du dossier 0427, vues par Paul R., chef de mission, une fois novembre figé : la bande des mois lit « Nov. Figé » et le mois courant devient décembre ; le geste « Figer novembre » disparaît (comptabilite.md l. 33).
+Ajout · bandeau de réussite : un mois figé ne reçoit plus aucune écriture (comptabilite.md l. 33).
+Changé · Barre des onglets du dossier 0427, vue par Paul R., chef de mission : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Chef de mission fige les mois, valide les travaux d'inventaire et produit le FEC
+Écritures de l'exercice 2027
+Journal : tous Mois : tous État : tous
+[CHAMP ]
+Nouvelle écriture
+117 écritures · 4 348 431,41 € au débit · 3 brouillards
+Janv. Figé Févr. Figé Mars Figé Avr. Figé Mai Figé Juin Figé Juil. Figé Août Figé Sept. Figé Oct. Figé Nov. Figé Déc. Ouvert
+Novembre est figé : aucune écriture n'y entrera plus. Une opération de novembre arrivée plus tard prendra le 1er décembre.
+03/12 OD Loyer de décembre brouillon n° 118 · Sarah V., Cabinet Exemple Déséquilibrée : il manque 120,00 € au crédit. Brouillard Déséquilibrée 3 120,00 €
+613200 Loyers immobiliers 3 120,00
+512000 Banque 3 000,00
+02/12 OD Indemnités kilométriques de novembre · J. Morel brouillon n° 117 · Inès B., Cabinet Exemple Indiquez la pièce de cette écriture : un document, un fichier ou une pièce interne. Brouillard Pièce à indiquer 1 260,00 €
+625100 Voyages et déplacements 1 260,00
+455000 Associés · comptes courants · J. Morel 1 260,00
+30/11 OD Loyer de novembre brouillon n° 112 · Sarah V., Cabinet Exemple Modifié par Paul R. le 02/12 Brouillard 1 260,00 €
+02/12 VT-ATM Facture FAC-ATM-2027-000214 Crèche Les Lutins FAC-ATM-2027-000214 · Proposée par PILIQI, validée par Inès B. Validée 4 980,00 €
+01/12 VT-ATM Facture FAC-ATM-2027-000201 Agence Lumen FAC-ATM-2027-000201 · Proposée par PILIQI, validée par Inès B. Validée 14 880,00 €
+18/11 CH Cabinet Exemple · Honoraires de novembre (forfait mensuel) FAC-CAB-2027-000289 · Proposée par PILIQI, validée par Inès B. Validée 1 068,00 €
+622600 Honoraires 890,00
+445660 TVA déductible sur autres biens et services 178,00
+401000 Fournisseurs · Cabinet Exemple 1 068,00
+09/11 CH Quincaillerie Martel QM-5631 Proposée par PILIQI, validée par Paul R. Validée 223,80 €
+Affichage de 1 à 7 sur 117 écritures · 40 par page
+Afficher 40 de plus
+Remise du FEC à la société
+Exercice 2026 FEC remis à la société le 21/02/2027 par Cabinet Exemple
+Exercice 2027 Pas encore : le FEC se produit après la clôture de l'exercice
+Produire le FEC de 2026 Remettre le FEC de 2027
+Le FEC que vous remettez devient celui de la société. Il se produit avec un code de double authentification, par le chef de mission.

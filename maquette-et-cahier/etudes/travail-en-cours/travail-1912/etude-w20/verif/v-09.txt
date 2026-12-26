@@ -1,0 +1,59 @@
+partie 09 · pages construites : 105 (index compris : 106)
+  éléments cliquables contrôlés : 5240 ; décisions : 2946 mécaniques, 958 par règle, 1243 par élément, 93 à décider
+  marques : a-decider 93, affichage 571, hors 711, lien 1184, lien-exemple 90, lien-partie 2570, manque 10, sans-effet 11
+  entrées de menu reliées à une autre partie : 2570
+  atteignables depuis index.html : 106 / 106
+  atteignables depuis « Commencer » par les seuls liens des pages : 62 / 105
+
+ERREURS (51) :
+   N9.1-plateforme-connectee #10 « Établissements » : encore à décider
+   N9.1-plateforme-connectee #13 « Charges » : encore à décider
+   N9.1-plateforme-adresse-retiree #10 « Établissements » : encore à décider
+   N9.1-plateforme-adresse-retiree #13 « Charges » : encore à décider
+   N9.1-plateforme-non-connectee #10 « Établissements » : encore à décider
+   N9.1-plateforme-non-connectee #13 « Charges » : encore à décider
+   N9.1-connecter #10 « Établissements » : encore à décider
+   N9.1-connecter #13 « Charges » : encore à décider
+   N9.1-connecter-mot-de-passe-incorrect #10 « Établissements » : encore à décider
+   N9.1-connecter-mot-de-passe-incorrect #13 « Charges » : encore à décider
+   N9.1-plateforme-en-attente-de-l-accord #10 « Établissements » : encore à décider
+   N9.1-plateforme-en-attente-de-l-accord #13 « Charges » : encore à décider
+   N9.1-plateforme-societe-non-validee #10 « Établissements » : encore à décider
+   N9.1-plateforme-societe-non-validee #13 « Charges » : encore à décider
+   N9.1-plateforme-hors-territoires-de-la-tva #10 « Établissements » : encore à décider
+   N9.1-plateforme-hors-territoires-de-la-tva #13 « Charges » : encore à décider
+   N9.1-plateforme-ne-repond-pas #10 « Établissements » : encore à décider
+   N9.1-plateforme-ne-repond-pas #13 « Charges » : encore à décider
+   N9.1-plateforme-deconnectee #10 « Établissements » : encore à décider
+   N9.1-plateforme-deconnectee #13 « Charges » : encore à décider
+   N9.1-declarer-la-taille #10 « Établissements » : encore à décider
+   N9.1-declarer-la-taille #13 « Charges » : encore à décider
+   N9.1-ajouter-un-code-de-routage #10 « Établissements » : encore à décider
+   N9.1-ajouter-un-code-de-routage #13 « Charges » : encore à décider
+   N9.2-deconnecter-la-plateforme #10 « Établissements » : encore à décider
+   N9.2-deconnecter-la-plateforme #13 « Charges » : encore à décider
+   N9.2-deconnecter-nom-incorrect #10 « Établissements » : encore à décider
+   N9.2-deconnecter-nom-incorrect #13 « Charges » : encore à décider
+   N9.2-deconnecter-mot-de-passe-incorrect #10 « Établissements » : encore à décider
+   N9.2-deconnecter-mot-de-passe-incorrect #13 « Charges » : encore à décider
+   N9.5-a-attribuer #10 « Établissements » : encore à décider
+   N9.5-a-attribuer #13 « Charges » : encore à décider
+   N9.5-a-attribuer-vide #10 « Établissements » : encore à décider
+   N9.5-a-attribuer-vide #13 « Charges » : encore à décider
+   N9.5-attribuer #10 « Établissements » : encore à décider
+   N9.5-attribuer #13 « Charges » : encore à décider
+   N9.6-e-reporting-transactions #10 « Établissements » : encore à décider
+   N9.6-e-reporting-transactions #13 « Charges » : encore à décider
+   N9.6-e-reporting-paiements #10 « Établissements » : encore à décider
+   N9.6-e-reporting-paiements #13 « Charges » : encore à décider
+   N9.6-e-reporting-periode-rejetee #10 « Établissements » : encore à décider
+   N9.6-e-reporting-periode-rejetee #13 « Charges » : encore à décider
+   N9.6-e-reporting-periode-en-retard #10 « Établissements » : encore à décider
+   N9.6-e-reporting-periode-en-retard #13 « Charges » : encore à décider
+   N9.6-e-reporting-attente-de-la-cloture #10 « Établissements » : encore à décider
+   N9.6-e-reporting-attente-de-la-cloture #13 « Charges » : encore à décider
+   N9.6-e-reporting-detail-de-la-periode #10 « Établissements » : encore à décider
+   N9.6-e-reporting-detail-de-la-periode #13 « Charges » : encore à décider
+   N9.6-rectifier-la-periode #10 « Établissements » : encore à décider
+   N9.6-rectifier-la-periode #13 « Charges » : encore à décider
+   … et 43 autres éléments à décider

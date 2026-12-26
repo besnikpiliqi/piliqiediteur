@@ -1,0 +1,109 @@
+Banque du dossier : versement de Stripe à affecter
+Annotation de maquette · ne se code pas
+Modernisé · Banque du dossier 0427 SAS Atelier Morel, tenue par mon cabinet, vue par Inès B., collaboratrice comptable : un versement du prestataire de paiement en ligne proposé à l'affectation.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · opération « VIR SEPA Prestataire de paiement (fictif) · VERS-5N8M-1202 » proposée à « Valider » : « Versement du prestataire de paiement en ligne · SAS Atelier Morel · Nantes · VERS-5N8M-1202 », avec ses parts : 5118 pour 1 420,06 € et les frais de 28,60 € vers la charge du prestataire (integrations-et-paiement-en-ligne.md l. 45).
+Données fixes · compteurs : « À traiter » 11, « Toutes » 35, « Valider les 5 propositions prêtes », « Affichage de 1 à 11 sur 11 » (10, 34 et 4 avant).
+Ajout · le cabinet lié affecte lui-même ce versement parce qu'il tient la comptabilité de la société ; sinon il le lit seulement (comptabilite.md l. 92 ; integrations-et-paiement-en-ligne.md l. 51).
+D4 · le versement se propose à l'affectation d'une opération de banque de même montant : 512 au débit du net, 5118 au crédit des paiements, les frais vers la charge du prestataire ou en attente en 4711 (integrations-et-paiement-en-ligne.md l. 45).
+Données fixes · le dossier 0427 SAS Atelier Morel, Inès B. et les dix autres opérations sont ceux de R16.4 ; l'établissement « Nantes », la référence VERS-5N8M-1202 et les montants sont inventés : 1 420,06 € − 28,60 € = 1 391,46 €.
+Ajout · l'onglet « Ventes et achats » s'ajoute entre « Pièces » et « Charges » : le cabinet lit les pièces des établissements de son client dans le dossier, et les rôles qui lisent les pièces y ont accès (cabinets.md l. 17 et 25 ; isolation-cabinets.md l. 23) (F14.11).
+Retiré · l'entrée de menu « À traiter » : l'écran 216 est retiré, ce qui reste à faire se rassemble dans l'« À faire » de l'accueil du cabinet (tableau-de-bord.md l. 31 ; Q15.2, option a).
+Données fixes · « compte 512 » → « compte 512000 » et « Banque Exemple · compte courant · 512 » → « Banque Exemple · compte courant · 512000 », et « 627000 » et « 613200 » restent : dans un dossier, le compte de banque du plan standard de Cabinet Exemple est 512000 (production-comptable-du-cabinet.md l. 18 ; nouveau-piliqi.md l. 34 ; donnees-fixes-des-images.md l. 91).
+Changé · « 5118 » devient « 511800 » : le dossier 0427 est tenu sur le plan standard de Cabinet Exemple, à six chiffres ; c'est le compte des paiements en ligne que solde la remise du prestataire. Les mentions « 5118 » des lignes de bande plus haut (« 5118 pour 1 420,06 € », « 5118 au crédit des paiements », « parts : 5118 ») ne valent plus pour cette page (production-comptable-du-cabinet.md l. 18 ; comptabilite.md l. 52 ; donnees-fixes-des-images.md l. 91).
+Données fixes · « SAS Atelier Morel · Nantes » devient « Atelier Morel · Grands Champs », le seul établissement de 0427 ; la ligne « l'établissement « Nantes », la référence VERS-5N8M-1202 et les montants sont inventés » ne vaut plus pour « Nantes » (la référence et les montants restent inventés : 1 420,06 € − 28,60 € = 1 391,46 €) (maquette/demo/fictif/m01.js l. 93).
+Changé · Forme des numéros de facture d'Atelier Morel · Grands Champs : « F2027-0201 » devient « FAC-ATM-2027-000201 », « F2027-0206 » devient « FAC-ATM-2027-000206 » (chaque numéro à l'écran de cette page) (documents-de-vente.md l. 27, l. 28, l. 33 et l. 37).
+Changé · Barre des onglets du dossier 0427, vue par Inès B., collaboratrice comptable : « Paie et DSN », « Juridique » et « Conseil et IS » y sont pour chaque membre, après « Contrôles » et avant « Mission » ; « Paie et DSN » et « Juridique » disent seulement « Cette page n'est pas ouverte à votre compte. » ; « Conseil et IS » s'ouvre. La barre est « Synthèse · Fiche · Pièces · Ventes et achats · Charges · Banque · Écritures · Comptes · TVA · Contrôles · Paie et DSN · Juridique · Conseil et IS · Mission · Échanges » (missions-du-cabinet.md l. 15 ; équipes du dossier de R13.4-equipes-des-dossiers).
+Changé · « Versement du prestataire de paiement en ligne » → « Versement de Stripe » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « vers la charge du prestataire » → « vers la charge de Stripe » (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · « Prestataire de paiement (fictif) » → « Stripe », partout où l'écran le nomme encore (1 fois) (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Ajout · L'éditeur accepte Stripe (décision du 15/12/2026, Q23.1 close) : « le prestataire » et « Prestataire de paiement (fictif) » des lignes d'avant sont Stripe ; sa page ne propose que la carte bancaire, Apple Pay et Google Pay compris (QP2), ni le paiement depuis la banque ni PayPal ; les lignes d'avant ne sont pas réécrites (integrations-et-paiement-en-ligne.md l. 17 et l. 18 (QP2) ; outillage.md l. 30 ; donnees-fixes-des-images.md l. 170).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · <title> et description « Banque du dossier : versement du prestataire à affecter » → « Banque du dossier : versement de Stripe à affecter » (integrations-et-paiement-en-ligne.md l. 17 (Stripe accepté le 15/12/2026 ; « le prestataire », c'est Stripe) et l. 28 (les écrans nomment le prestataire)).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+IB Inès B. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+Échéancier
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Dossiers › Dossier 0427
+0427
+SAS Atelier Morel
+Menuiserie et agencement · 7 salariés
+CD PR IB SV ML
+Lié depuis le 11/01/2027
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Paie et DSN
+Juridique
+Conseil et IS
+Mission
+Échanges
+Tenue par mon cabinet
+Vous tenez la comptabilité dans votre dossier ; le FEC que vous remettez devient celui de la société.
+Votre rôle dans ce dossier : Collaboratrice comptable saisit, valide, extourne, lettre et affecte la banque
+Banque Exemple · compte courant · 512000 Dernier relevé : 30/11/2027
+Aucun relevé ne couvre le 03/12/2027 pour le compte Banque Exemple · compte courant. L'état de rapprochement se fait au 30/11/2027, date du dernier relevé.
+Opérations bancaires
+À traiter 11
+Affectées 24
+Toutes 35
+Valider les 5 propositions prêtes
+02/12 · VIR SEPA Stripe · VERS-5N8M-1202 · +1 391,46 € Versement de Stripe · Atelier Morel · Grands Champs · VERS-5N8M-1202 → 511800 : paiements 1 420,06 € ; frais 28,60 € vers la charge de Stripe Valider Affecter
+01/12 · PRLV SEPA SCI LES CHARPENTIERS LOYER DEC · −3 120,00 € Loyer mensuel (bail, quittance de décembre) → 613200 Loyers immobiliers Valider Affecter
+30/11 · FRAIS TENUE DE COMPTE NOVEMBRE · −18,00 € Frais bancaires (règle habituelle) → 627000 Services bancaires Valider Affecter
+29/11 · PRLV SEPA TELECOM PRO TP-11-2027 · −95,99 € Pièce reçue, à comptabiliser d'abord : Télécom Pro TP-11-2027 Voir la pièce
+26/11 · CB MARKETPLACE PRO 25/11 · −642,50 € Aucune facture ni pièce correspondante Demander au client Affecter
+26/11 · CB OUTILLAGE PRO LYON 24/11 · −7 776,00 € Pièce reçue, à comptabiliser d'abord : Outillage Pro Lyon OPL-77812 Voir la pièce
+26/11 · VIR SEPA AGENCE LUMEN FAC-ATM-2027-000201 · +14 880,00 € Facture FAC-ATM-2027-000201 · Agence Lumen : lettrage automatique Valider Affecter
+26/11 · VIR SEPA PHARMACIE DES HALLES FAC-ATM-2027-000206 · +13 560,00 € Facture FAC-ATM-2027-000206 · Pharmacie des Halles : lettrage automatique Valider Affecter
+24/11 · CB RESTAURANT L'ETABLI 23/11 · −104,00 € Pièce reçue, à comptabiliser d'abord : Restaurant L'Établi NE-2311-118 Voir la pièce
+22/11 · CB STATION DU PONT 21/11 · −126,00 € Pièce reçue, à comptabiliser d'abord : Station du Pont T-221127-0457 Voir la pièce
+18/11 · PRLV SEPA ENERGIE LOCALE EL-2027-118843 · −375,00 € Pièce reçue, à comptabiliser d'abord : Énergie Locale EL-2027-118843 Voir la pièce
+Affichage de 1 à 11 sur 11 opérations à traiter · 50 par page
+État de rapprochement
+i
+L'état est daté et rattaché à un relevé : le solde du relevé, moins ce qui n'est pas encore comptabilisé, moins les chèques émis non débités, est le solde du compte 512000. L'écart d'un état correct est nul ; sinon il s'explique par écrit.
+Solde du relevé bancaire au 30/11/2027 93 488,17 €
+Opérations du relevé pas encore comptabilisées (9) −19 302,51 €
+Chèques émis, pas encore débités (1) −1 260,00 €
+Solde du compte 512000 « Banque » en comptabilité 72 925,66 €
+Écart inexpliqué 0,00 €
+En clair : le relevé et la comptabilité concordent ; la différence vient seulement des opérations encore à affecter et des chèques émis, pas encore encaissés.
+Arrêter l'état au 30/11
+Compte d'attente 4711
+i
+« Mettre en attente » demande un motif écrit ; PILIQI ne propose jamais le compte d'attente par défaut. Le compte 4711 se solde avant la clôture : « Le compte 4711 n'est pas soldé : [n] opérations à classer avant la clôture. »
+26/11 · CB MARKETPLACE PRO 25/11 · −642,50 € Motif : en attente de la facture du fournisseur Classer
+14/10 · VIR SEPA M. DURAND · +480,00 € Motif : en attente de l'avis de virement du client Classer
+2 opérations bancaires d'octobre ou d'avant attendent encore leur compte : elles se soldent avant la clôture.
+États arrêtés
+État au 31/10/2027 · écart 0,00 € Arrêté par Inès B. le 02/11/2027 · relevé d'octobre Ouvrir
+État au 30/09/2027 · écart 0,00 € Arrêté par Inès B. le 04/10/2027 · relevé de septembre Ouvrir

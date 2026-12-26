@@ -1,0 +1,108 @@
+Documents de Mon cabinet · copie des échanges
+Annotation de maquette · ne se code pas
+Ajout · écran 091 « Documents » de « Mon cabinet » gardé tel qu'il est ; seules les parties entourées de tirets s'ajoutent.
+Q15.4, recommandation appliquée (a) · Ajout · à la fin du lien, PILIQI remet à la société une copie figée de ses échanges (PDF « Échanges avec [dénomination du cabinet] du JJ/MM/AAAA au JJ/MM/AAAA » : fils et messages, demandes et questions avec leurs réponses et dates, liste des pièces déposées), rangée comme un livrable remis ; les échanges « Paie » dans une copie à part, lue par les seuls comptes qui lisent la paie (D2). Elle se garde dix ans (D1).
+Note · après la fin du lien, la société n'a plus de page « Mon cabinet » : elle retrouve cette copie dans la liste des documents de la société de la partie 13 ; elle est dessinée ici, sur la même liste « Documents du cabinet », pour montrer son contenu.
+Retiré · rien : tout l'écran d'origine est gardé.
+Correction proposée · en-tête et menu de l'espace de la société selon les pages de référence : l'écran ne change pas, seuls son en-tête et son menu. Elle s'applique, sauf si vous dites non.
+Changé · en-tête « Espace client (proposé) » : « Administration de la société », nom de l'espace de la société, comme sur les pages de référence REF-1, REF-3 et REF-4 (nouveau-piliqi.md l. 34 ; ecrans.md l. 72 et l. 101).
+Changé · menu remplacé par celui de la page de référence REF-1 de son compte, entrées et ordre compris : « Comptes et rôles » devient « Comptes », « Identité et paramètres fiscaux » devient « Identité » et « Paramètres fiscaux », « Charges » et « TVA » quittent « Finances », les groupes « La société » et « Activité » se défont, « Achats et dépenses » suit « Recettes », le groupe « Mon cabinet » a les entrées de la règle, sans « À faire » ni « Banque », et la note de pied « « Mon cabinet » réunit tout le travail du cabinet, banque comprise… » est retirée (nouveau-piliqi.md l. 34 ; ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 72 ; tableau-de-bord.md l. 31 ; QM23 et QM24, option a).
+Données fixes · menu de REF-1 pour J. Morel, propriétaire de SAS Atelier Morel : sans « Stock et occasions », la société n'ayant pas d'établissement « Objets d'occasion » ; « Paie » dans « Mon cabinet », la lettre de mission du dossier 0427 la prévoyant (donnees-fixes-des-images.md ; nouveau-piliqi.md l. 34).
+Changé · avatar du sélecteur « AM » → « AT » (ATELIER MOREL : deux premières lettres de la raison sociale sans sa forme, en capitales) (donnees-fixes-des-images.md l. 156 (QM92)).
+Retiré · l'entrée « API et webhooks » du menu → aucune entrée (les autres entrées gardent leur ordre) ; partout où l'écran la nomme encore (texte d'une page de référence d'un menu), elle s'ôte aussi (api-et-webhooks.md l. 21 ; outillage.md l. 30 ; nouveau-piliqi.md l. 40 ; abonnements.md l. 35).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+2
+JM J. Morel Propriétaire · SAS Atelier Morel
+AT ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Ventes
+Recettes
+Achats et dépenses
+Fournisseurs
+Charges
+TVA
+Facture électronique
+Télécharger les documents
+Journal d'audit
+Finances
+Banque
+Trésorerie
+Impôts et taxes
+Rémunérations
+Associés et dividendes
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Contrôles
+Clôture de l'exercice
+Fichier des écritures
+Données personnelles
+Intégrations
+Abonnement
+Assistance de PILIQI
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Documents
+Ce que vous envoyez au cabinet, et ce qu'il vous renvoie : déclarations, bulletins, procès-verbaux, comptes annuels.
+Une facture, un ticket de dépense ?
+Ils se déposent dans « Charges », avec leur pièce : le cabinet les reçoit aussitôt et les valide. Une seule entrée pour toutes vos dépenses.
+Ajouter une charge
+Ouvrir les charges
+Vos dépôts
+23/11 photo-note-restaurant.jpg Restaurant L'Établi · 104,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+Retirer
+Tant que le cabinet n'en a rien fait : le dépôt quitte ses listes ; le fichier se garde dix ans.
+22/11 photo-ticket-carburant.jpg Station du Pont · 126,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+12/11 scierie-durand-novembre.pdf Scierie Durand · 3 744,00 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+10/11 facture-martel-QM5631.pdf Quincaillerie Martel · 223,80 € Reçu par le cabinet
+Le cabinet l'a bien reçu. Inès B. le vérifiera et le comptabilisera.
+24/11 photo-ticket-carburant-doublon.jpg Station du Pont · 126,00 € Retiré par J. Morel le 24/11/2027
+Ce dépôt a été retiré avant que le cabinet en fasse quelque chose : il ne compte plus pour lui, et le fichier reste gardé.
+23 factures fournisseur reçues directement par la plateforme agréée en 2027 : rien à déposer pour celles-là.
+Documents du cabinet
+Échanges avec Cabinet Exemple du 11/01/2027 au 02/12/2027 Copie figée (PDF) · remise à la fin du lien
+Ouvrir
+Échanges « Paie » avec Cabinet Exemple du 11/01/2027 au 02/12/2027 Copie figée (PDF) · lue par les comptes qui lisent la paie
+Ouvrir
+Bulletins de paie de novembre 2027 (7) Paie · 26/11/2027
+Ouvrir
+TVA d'octobre 2027 (CA3) · accusé de réception de la DGFiP Déclaration · 16/11/2027
+Ouvrir
+Comptes annuels 2026 · récépissé de dépôt au greffe (compte de résultat confidentiel) Juridique · 15/07/2027
+Ouvrir
+Procès-verbal des décisions des associés du 24/06/2027 Juridique · 24/06/2027
+Ouvrir
+Liasse fiscale 2026 (2065 et annexes) · accusé EDI Déclaration · 30/04/2027
+Ouvrir
+Comptes annuels 2026 et attestation de l'expert-comptable Comptes · 21/04/2027
+Ouvrir
+Lettre de mission 2027 (signée) Mission · 12/01/2027
+Ouvrir

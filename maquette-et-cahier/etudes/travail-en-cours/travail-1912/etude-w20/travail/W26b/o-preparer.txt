@@ -1,0 +1,2 @@
+{'boutons': 0, 'boutons_refuses': 0, 'liens': 25, 'liens_introuvables': 0, 'depart': 3, 'modele': 1, 'reste_a_dessiner': 16, 'cible_absente': 0, 'proche': 43, 'doublons': 80, 'reparees': 1568, 'regles_corrigees': 13}
+16 lignes de journal -> /tmp/claude-0/s/776445562285/scratchpad/etude-w20/verif/o-integrer-preparer.txt

@@ -1,0 +1,192 @@
+{
+ "partie": "site-public/sous-traitance",
+ "ecrans": [
+  {
+   "code": "N21.10",
+   "galerie": "N21.10",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html",
+     "titre": "Page publique : contrat de sous-traitance",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce.html",
+     "titre": "Page publique : sous-traitants de PILIQI, changement annoncé",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-21/N21.10-sous-traitants-de-piliqi-page-publique.html",
+     "titre": "Page publique : sous-traitants de PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Contrat de sous-traitance",
+     "Objet et durée",
+     "Instructions et confidentialité",
+     "Sous-traitants ultérieurs",
+     "Aide",
+     "Fin du contrat",
+     "Audits",
+     "Sous-traitants de PILIQI",
+     "La liste",
+     "Changements annoncés",
+     "Ce qui n’est pas un sous-traitant"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Aide",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Audits",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Ce qui n’est pas un sous-traitant",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce.html"
+    },
+    {
+     "libelle": "Changements annoncés",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce.html"
+    },
+    {
+     "libelle": "Fin du contrat",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Instructions",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "La liste",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce.html"
+    },
+    {
+     "libelle": "Objet",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Sous-traitants",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "liste publiée",
+     "sorte": "affiche",
+     "cible": "N21.10 · Page publique : sous-traitants de PILIQI",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Aide",
+     "sorte": "mène à",
+     "cible": "E21.5 · Aide et contact : exercer mes droits",
+     "partie_cible": "societe/assistance",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Conditions générales d’utilisation",
+     "sorte": "mène à",
+     "cible": "N11 · Conditions générales d’utilisation",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Mentions légales",
+     "sorte": "mène à",
+     "cible": "N9 · Mentions légales",
+     "partie_cible": "editeur/recuperations",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "PPILIQI",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Politique de confidentialité",
+     "sorte": "mène à",
+     "cible": "E21.6 · Politique de confidentialité : données personnelles",
+     "partie_cible": "site-public/pages-legales",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    },
+    {
+     "libelle": "Se connecter",
+     "sorte": "mène à",
+     "cible": "C1 · Connexion",
+     "partie_cible": "acces/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-21/N21.10-contrat-de-sous-traitance-page-publique.html"
+    }
+   ]
+  }
+ ]
+}

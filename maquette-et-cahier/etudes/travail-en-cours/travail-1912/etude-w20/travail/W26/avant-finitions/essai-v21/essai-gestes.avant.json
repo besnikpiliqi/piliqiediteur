@@ -1,0 +1,2108 @@
+{
+ "res": [
+  {
+   "sorte": "a||||",
+   "page": "03:E3.13-a-traiter-changement-de-reglage-fiscal",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "a||||",
+   "page": "03:F3.15-a-traiter-echeance-vers-le",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "a||||",
+   "page": "04:N4.1-fournisseurs-de-la-societe-administrateur",
+   "libelle": "Exporter",
+   "change": false,
+   "bulle": "Fichier téléchargé.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "a||||",
+   "page": "04:N4.1-fournisseurs-de-la-societe-archives",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "a|||dial|",
+   "page": "03:N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "libelle": "Choisir un fichier",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "a|||dial|",
+   "page": "03:N3.1-regime-de-tva-activite-exoneree",
+   "libelle": "Choisir un fichier",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "a|||dial|",
+   "page": "03:N3.1-regime-de-tva-concurrence",
+   "libelle": "Choisir un fichier",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "a|||dial|",
+   "page": "03:N3.1-regime-de-tva-deja-prevu",
+   "libelle": "Choisir un fichier",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button||||",
+   "page": "03:E3.13-a-traiter-changement-de-reglage-fiscal",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||||",
+   "page": "03:F3.15-a-traiter-echeance-vers-le",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||||",
+   "page": "03:N3.7-historique-des-reglages-fiscaux-corriger",
+   "libelle": "Tout",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button||||",
+   "page": "03:N3.7-historique-des-reglages-fiscaux-refus",
+   "libelle": "Tout",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button||||ham",
+   "page": "03:E3.13-a-traiter-changement-de-reglage-fiscal",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||||ham",
+   "page": "03:F3.15-a-traiter-echeance-vers-le",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||||ham",
+   "page": "13:N13.1-declarer-la-qualite",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||||ham",
+   "page": "13:N13.1-fiche-d-un-membre",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||||on",
+   "page": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||||on",
+   "page": "03:F3.15-dossier-fiche-echeance-vers-le",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||||on",
+   "page": "03:N3.9-veille-et-mises-a-jour-loi-retroactive",
+   "libelle": "Règles fiscales 2027.4Veille et mises à jour",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button||||on",
+   "page": "03:N3.9-veille-et-mises-a-jour-sans-version-a-venir",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|||dial|",
+   "page": "06:E6.11-paiement-en-ligne-lien-et-qr-code",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|||dial|",
+   "page": "09:N9.1-connecter-mot-de-passe-incorrect",
+   "libelle": "Afficher le mot de passe",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|||dial|",
+   "page": "09:N9.1-connecter",
+   "libelle": "Afficher le mot de passe",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|||dial|",
+   "page": "09:N9.2-deconnecter-la-plateforme",
+   "libelle": "Afficher le mot de passe",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button||menuitem||",
+   "page": "04:E4.5-services-exporter-importer-et-categories",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||menuitem||",
+   "page": "19:E19.1-produits-aucun-inventaire",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||menuitem||",
+   "page": "19:E19.1-produits-menu-ouvert",
+   "libelle": "Exporter (CSV ou Excel)",
+   "change": false,
+   "bulle": "Fichier téléchargé.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button||menuitem||",
+   "page": "19:E19.1-produits",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||switch||",
+   "page": "1:A-creation-etape-3",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||switch||",
+   "page": "1:B-autorisations-observateur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||switch||",
+   "page": "1:B-autorisations-vendeur-occasion",
+   "libelle": "",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button||switch||",
+   "page": "1:B-autorisations-vendeur",
+   "libelle": "",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button||tab||",
+   "page": "05:E5.2-fiche-produit-achats",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||tab||",
+   "page": "05:E5.2-fiche-produit-mouvements",
+   "libelle": "Mouvements",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button||tab||",
+   "page": "05:E5.2-fiche-produit-prix-a-revoir",
+   "libelle": "Achats",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button||tab||",
+   "page": "05:E5.2-fiche-produit-prix",
+   "libelle": "Mouvements",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button||tab||on",
+   "page": "1c:images-module-24-N24.1-abonnement-vue-de-l-administrateur",
+   "libelle": "Abonnement",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button||tab||on",
+   "page": "21:N21.1-contrat-de-sous-traitance",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||tab||on",
+   "page": "21:N21.1-donnees-personnelles-aucune-demande",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button||tab||on",
+   "page": "21:N21.1-donnees-personnelles-cabinet",
+   "libelle": "Demandes",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|achlot|||",
+   "page": "04:E4.11-nouvelle-facture-d-achat-fournisseur-archive",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|achlot|||",
+   "page": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|achlot|||",
+   "page": "05:E5.5-acquisition-ue",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|achlot|||",
+   "page": "05:E5.5-code-barres",
+   "libelle": "Ajouter le lot",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|avch|||",
+   "page": "06:E6.10-avoir-apercu-de-l-imputation",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|avch|||",
+   "page": "06:E6.10-avoir-d-acompte",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|avch|||",
+   "page": "06:E6.10-avoir-detaxe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|avch|||",
+   "page": "06:E6.10-avoir-motif-en-liste",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|bulle|||fi-bulle",
+   "page": "03:E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|bulle|||fi-bulle",
+   "page": "04:E4.1-a-faire-fiches-a-anonymiser",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|bulle|||fi-bulle",
+   "page": "04:E4.11-nouvelle-facture-d-achat-fournisseur-archive",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|bulle|||fi-bulle",
+   "page": "04:E4.11-nouvelle-facture-d-achat-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|bulle||dial|fi-bulle",
+   "page": "12:C12.1-nouveau-rachat-personne-morale",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|bulle||dial|fi-bulle",
+   "page": "12:E12.1-nouveau-depot-estimation",
+   "libelle": "En savoir plus : un vendeur professionnel",
+   "change": true,
+   "bulle": "",
+   "info": true,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|bulle||dial|fi-bulle",
+   "page": "12:E12.1-nouveau-depot",
+   "libelle": "En savoir plus : un vendeur professionnel",
+   "change": true,
+   "bulle": "",
+   "info": true,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|bulle||dial|fi-bulle",
+   "page": "12:E12.1-nouveau-rachat-achat",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|capadd|||",
+   "page": "05:E5.10-caisse-contributions-et-avertissements",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|capadd|||",
+   "page": "06:E6.1-caisse-client-non-resident",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|capadd|||",
+   "page": "06:E6.1-caisse-connexion-perdue",
+   "libelle": "Ajouter un mode de paiement",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|capadd|||",
+   "page": "06:E6.1-caisse-garantie-legale",
+   "libelle": "Ajouter un mode de paiement",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|chcase|||",
+   "page": "10:C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chcase|||",
+   "page": "10:E10.1-ajouter-une-charge-article-283",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chcase|||",
+   "page": "10:E10.1-ajouter-une-charge-bien-union",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chcase|||",
+   "page": "10:E10.1-ajouter-une-charge-cadeau",
+   "libelle": "Loyer, janvier 2027 : Validée (3 charges) ✓3",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|chdel|||",
+   "page": "04:E4.12-charges-fournisseur-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chdel|||",
+   "page": "04:F4.12-charges-aide-du-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chetat|||",
+   "page": "04:E4.12-charges-fournisseur-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chetat|||",
+   "page": "04:F4.12-charges-aide-du-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chetat|||",
+   "page": "10:C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chetat|||",
+   "page": "10:E10.1-ajouter-une-charge-article-283",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chgladd||dial|",
+   "page": "04:E4.12-charges-fournisseur-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chgladd||dial|",
+   "page": "04:F4.12-charges-aide-du-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chgladd||dial|",
+   "page": "10:C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chgladd||dial|",
+   "page": "10:E10.1-ajouter-une-charge-article-283",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chgldel||dial|",
+   "page": "04:E4.12-charges-fournisseur-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chgldel||dial|",
+   "page": "04:F4.12-charges-aide-du-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chgldel||dial|",
+   "page": "10:F10.13-ajouter-une-charge-autoliquidation",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chgldel||dial|",
+   "page": "10:F10.8-ajouter-une-charge-taux",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chlm|||",
+   "page": "04:E4.12-charges-fournisseur-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chlm|||",
+   "page": "04:F4.12-charges-aide-du-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chlm|||",
+   "page": "09:E9.7-ajouter-un-type-de-charge",
+   "libelle": "Janvier 2027 Janv.",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|chlm|||",
+   "page": "09:E9.7-charges-a-valider-d-une-facture-recue",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chlm|||on",
+   "page": "04:E4.12-charges-fournisseur-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chlm|||on",
+   "page": "04:F4.12-charges-aide-du-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chlm|||on",
+   "page": "09:E9.7-ajouter-un-type-de-charge",
+   "libelle": "Novembre 2027 Nov.",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|chlm|||on",
+   "page": "09:E9.7-charges-a-valider-d-une-facture-recue",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chsc|||",
+   "page": "04:E4.12-charges-fournisseur-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chsc|||",
+   "page": "04:F4.12-charges-aide-du-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chview|||",
+   "page": "14:F14.10-tva-du-mois-votre-tableau-de-bord",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|chview|||",
+   "page": "14:F14.9-types-de-charge-montres-au-comptable",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clcols|||",
+   "page": "04:E4.1-clients-exporter-importer-et-statut",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clcols|||",
+   "page": "04:E4.1-clients-societe-non-validee",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clcols|||",
+   "page": "04:N4.7-importer-des-clients-apercu",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clcols|||",
+   "page": "04:N4.7-importer-des-clients-fichier-refuse",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clf|||",
+   "page": "04:E4.1-clients-exporter-importer-et-statut",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clf|||",
+   "page": "04:E4.1-clients-societe-non-validee",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clf|||",
+   "page": "04:N4.7-importer-des-clients-apercu",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clf|||",
+   "page": "04:N4.7-importer-des-clients-fichier-refuse",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clf|||on",
+   "page": "04:E4.1-clients-exporter-importer-et-statut",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clf|||on",
+   "page": "04:E4.1-clients-societe-non-validee",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clf|||on",
+   "page": "04:N4.7-importer-des-clients-apercu",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clf|||on",
+   "page": "04:N4.7-importer-des-clients-fichier-refuse",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clmenu|||",
+   "page": "04:E4.1-clients-exporter-importer-et-statut",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clmenu|||",
+   "page": "04:E4.1-clients-societe-non-validee",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clmenu|||",
+   "page": "04:N4.7-importer-des-clients-apercu",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clmenu|||",
+   "page": "04:N4.7-importer-des-clients-fichier-refuse",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clmenu2|||",
+   "page": "04:E4.3-fiche-client-anonymisee",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clmenu2|||",
+   "page": "04:E4.3-fiche-client-doublon-archive",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clmenu2|||",
+   "page": "04:E4.3-fiche-client-professionnel",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clmenu2|||",
+   "page": "04:E4.3-fiche-client-reprendre-l-identite",
+   "libelle": "Autres actions ⋯",
+   "change": false,
+   "bulle": "Cet écran n’est pas encore dessiné.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|clsom|||",
+   "page": "04:E4.2-creer-client-entite-publique",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clsom|||",
+   "page": "04:E4.2-creer-client-particulier",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|clsom|||",
+   "page": "04:E4.2-creer-client-refus",
+   "libelle": "1Identité",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|clsom|||",
+   "page": "04:E4.2-creer-client-saint-martin",
+   "libelle": "1Identité",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|cltri|||",
+   "page": "04:E4.1-clients-exporter-importer-et-statut",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|cltri|||",
+   "page": "04:E4.1-clients-societe-non-validee",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|cltri|||",
+   "page": "04:N4.7-importer-des-clients-apercu",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|cltri|||",
+   "page": "04:N4.7-importer-des-clients-fichier-refuse",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|cltri|||on",
+   "page": "04:E4.1-clients-exporter-importer-et-statut",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|cltri|||on",
+   "page": "04:E4.1-clients-societe-non-validee",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|cltri|||on",
+   "page": "04:N4.7-importer-des-clients-apercu",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|cltri|||on",
+   "page": "04:N4.7-importer-des-clients-fichier-refuse",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|crefx|||",
+   "page": "26:N26.4-bouton-enregistrement",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dbfilt|||",
+   "page": "03:E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dbfilt|||",
+   "page": "04:E4.1-a-faire-fiches-a-anonymiser",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dbfilt|||",
+   "page": "04:N4.6-fiches-a-anonymiser-vide",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dbfilt|||",
+   "page": "04:N4.6-fiches-a-anonymiser",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dbfilt|||on",
+   "page": "03:E3.8-tableau-de-bord-etablissement-regime-non-choisi",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dbfilt|||on",
+   "page": "04:E4.1-a-faire-fiches-a-anonymiser",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dbfilt|||on",
+   "page": "04:N4.6-fiches-a-anonymiser-vide",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dbfilt|||on",
+   "page": "04:N4.6-fiches-a-anonymiser",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dlpage|||",
+   "page": "05:E5.12-pdf-etat-du-stock",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dlpage|||",
+   "page": "05:E5.12-telecharger-etat-du-stock",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dlpage|||",
+   "page": "05:E5.12-telecharger-pieces-originales",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dlpage|||",
+   "page": "08:E8.11-telecharger-chantiers",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dlracc|||",
+   "page": "05:E5.12-pdf-etat-du-stock",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dlracc|||",
+   "page": "05:E5.12-telecharger-etat-du-stock",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dlracc|||",
+   "page": "05:E5.12-telecharger-pieces-originales",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dlracc|||",
+   "page": "08:E8.11-telecharger-chantiers",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dltout|||",
+   "page": "05:E5.12-pdf-etat-du-stock",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dltout|||",
+   "page": "05:E5.12-telecharger-etat-du-stock",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dltout|||",
+   "page": "05:E5.12-telecharger-pieces-originales",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|dltout|||",
+   "page": "08:E8.11-telecharger-chantiers",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|go|||",
+   "page": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "libelle": "Produits",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|||",
+   "page": "03:E3.13-echeancier-sans-jour-de-depot",
+   "libelle": "Tableau de bord",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|||",
+   "page": "03:F3.15-dossier-fiche-echeance-vers-le",
+   "libelle": "La société",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|||",
+   "page": "03:F3.15-echeancier-vers-le",
+   "libelle": "Veille et mises à jour",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|||on",
+   "page": "03:E3.1-parametres-fiscaux-activite-exoneree",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|go|||on",
+   "page": "03:E3.1-parametres-fiscaux-ajouts",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|go|||on",
+   "page": "03:E3.1-parametres-fiscaux-exercice-2026-simplifie",
+   "libelle": "Paramètres fiscaux",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|||on",
+   "page": "03:E3.1-parametres-fiscaux-hors-territoire-tva",
+   "libelle": "Paramètres fiscaux",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|tab||",
+   "page": "04:E4.3-fiche-client-anonymisee",
+   "libelle": "Fiche",
+   "change": false,
+   "bulle": "Cet écran n’est pas encore dessiné.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|go|tab||",
+   "page": "04:E4.3-fiche-client-archivee",
+   "libelle": "Fiche",
+   "change": false,
+   "bulle": "Cet écran n’est pas encore dessiné.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|go|tab||",
+   "page": "04:E4.3-fiche-client-doublon-archive",
+   "libelle": "Fiche",
+   "change": false,
+   "bulle": "Cet écran n’est pas encore dessiné.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|go|tab||",
+   "page": "04:E4.3-fiche-client-particulier-menu",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|go|tab||on",
+   "page": "04:E4.3-fiche-client-anonymisee",
+   "libelle": "Synthèse",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|tab||on",
+   "page": "04:E4.3-fiche-client-archivee",
+   "libelle": "Synthèse",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|tab||on",
+   "page": "04:E4.3-fiche-client-doublon-archive",
+   "libelle": "Synthèse",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|go|tab||on",
+   "page": "04:E4.3-fiche-client-particulier-menu",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grdesc|||",
+   "page": "03:E3.5-menu-de-la-societe-version-des-regles",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grdesc|||",
+   "page": "03:E3.8-a-faire-franchise-documents-et-versions",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grdesc|||",
+   "page": "03:E3.8-a-faire-regimes-et-exercice",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grdesc|||",
+   "page": "05:N5.9-achats-a-verifier-cest-verifie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grmonte|||",
+   "page": "03:E3.5-menu-de-la-societe-version-des-regles",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grmonte|||",
+   "page": "03:E3.8-a-faire-franchise-documents-et-versions",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grmonte|||",
+   "page": "03:E3.8-a-faire-regimes-et-exercice",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grmonte|||",
+   "page": "05:N5.9-achats-a-verifier-cest-verifie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grmvoir|||",
+   "page": "11:E11.1-tableau-de-bord-du-proprietaire",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grmvoir|||",
+   "page": "12:E12.6-a-faire-depots",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grmvoir|||",
+   "page": "22:E22.9-tableau-de-bord-d-un-etablissement-a-faire",
+   "libelle": "Voir les chiffres",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|grretire|||",
+   "page": "03:E3.5-menu-de-la-societe-version-des-regles",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grretire|||",
+   "page": "03:E3.8-a-faire-franchise-documents-et-versions",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grretire|||",
+   "page": "03:E3.8-a-faire-regimes-et-exercice",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grretire|||",
+   "page": "05:N5.9-achats-a-verifier-cest-verifie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grvoir|||",
+   "page": "03:E3.5-menu-de-la-societe-version-des-regles",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grvoir|||",
+   "page": "03:E3.8-a-faire-franchise-documents-et-versions",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grvoir|||",
+   "page": "03:E3.8-a-faire-regimes-et-exercice",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|grvoir|||",
+   "page": "05:N5.9-achats-a-verifier-cest-verifie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpficheimp||dial|",
+   "page": "12:C12.8-fiche-d-un-rachat",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpficheimp||dial|",
+   "page": "12:E12.1-fiche-rachat",
+   "libelle": "Imprimer la fiche",
+   "change": false,
+   "bulle": "Impression lancée.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|lpficheimp||dial|",
+   "page": "12:F12.1-fiche-controle",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpficheimp||dial|",
+   "page": "12:F12.3-fiche-et-bon",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpfilt|||",
+   "page": "12:C12.1-ligne-du-livre",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpfilt|||",
+   "page": "12:C12.1-nouveau-rachat-personne-morale",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpfilt|||",
+   "page": "12:C12.8-fiche-d-un-rachat",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpfilt|||",
+   "page": "12:E12.1-bon-de-rachat-mineur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpfilt|||on",
+   "page": "12:C12.1-ligne-du-livre",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpfilt|||on",
+   "page": "12:C12.1-nouveau-rachat-personne-morale",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpfilt|||on",
+   "page": "12:C12.8-fiche-d-un-rachat",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpfilt|||on",
+   "page": "12:E12.1-bon-de-rachat-mineur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpobjadd||dial|",
+   "page": "26:E26.10-photo-de-l-objet-telephone",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lppresimp||dial|",
+   "page": "12:E12.1-presenter-le-livre",
+   "libelle": "Imprimer",
+   "change": false,
+   "bulle": "Impression lancée.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|lpprespdf||dial|",
+   "page": "12:E12.1-presenter-le-livre",
+   "libelle": "Télécharger le PDF",
+   "change": false,
+   "bulle": "Fichier téléchargé.",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|lpsel|||",
+   "page": "12:E12.2-avant-recepisse",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpsel|||",
+   "page": "12:E12.2-livre-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpsel|||",
+   "page": "12:E12.2-ouvrir-un-livre",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpsel|||",
+   "page": "21:F21.1-198-livre-de-police-completer-la-piece-d-identite",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpsel|||on",
+   "page": "12:E12.2-avant-recepisse",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpsel|||on",
+   "page": "12:E12.2-livre-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpsel|||on",
+   "page": "12:E12.2-ouvrir-un-livre",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lpsel|||on",
+   "page": "21:F21.1-077-livre-de-police-completer-la-piece-d-identite",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxcols|||",
+   "page": "04:E4.5-services-exporter-importer-et-categories",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxcols|||",
+   "page": "04:E4.7-fournisseurs-colonne-siren-et-pays",
+   "libelle": "Colonnes",
+   "change": true,
+   "bulle": "",
+   "info": true,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|lxcols|||",
+   "page": "04:F4.3-fournisseurs-sans-tuile-archives",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxcols|||",
+   "page": "04:F4.4-fournisseurs-hors-de-france-et-de-monaco",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxf|||",
+   "page": "06:E6.2-factures-lecture-seule",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxf|||",
+   "page": "06:E6.2-factures-liste-vide",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxf|||",
+   "page": "06:E6.2-factures-nature-et-recherche",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxf|||",
+   "page": "06:E6.2-factures-puces-transforme-et-cheque-impaye",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxf|||on",
+   "page": "06:E6.2-factures-lecture-seule",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxf|||on",
+   "page": "06:E6.2-factures-liste-vide",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxf|||on",
+   "page": "06:E6.2-factures-nature-et-recherche",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxf|||on",
+   "page": "06:E6.2-factures-puces-transforme-et-cheque-impaye",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxpage|||",
+   "page": "09:E9.1-e-reporting-lyon",
+   "libelle": "2",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|lxpage|||",
+   "page": "09:E9.1-e-reporting-montreuil-journees-transmises",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxpage|||",
+   "page": "09:E9.1-e-reporting-montreuil",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxpage|||",
+   "page": "20:E20.12-journal-d-audit-evenements-des-fichiers-et-des-comptes",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxpage|||on",
+   "page": "06:E6.2-factures-lecture-seule",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxpage|||on",
+   "page": "06:E6.2-factures-nature-et-recherche",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxpage|||on",
+   "page": "06:E6.2-factures-puces-transforme-et-cheque-impaye",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxpage|||on",
+   "page": "06:E6.5-paiements-encaisser-un-acompte",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxt|||",
+   "page": "04:E4.5-services-exporter-importer-et-categories",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxt|||",
+   "page": "04:E4.7-fournisseurs-colonne-siren-et-pays",
+   "libelle": "Prix fixé à la vente1Saisi par un vendeur autorisé",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|lxt|||",
+   "page": "04:F4.3-fournisseurs-sans-tuile-archives",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxt|||",
+   "page": "04:F4.4-fournisseurs-hors-de-france-et-de-monaco",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxt|||on",
+   "page": "04:E4.5-services-exporter-importer-et-categories",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxt|||on",
+   "page": "04:E4.7-fournisseurs-colonne-siren-et-pays",
+   "libelle": "Services66 proposés à la caisse",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|lxt|||on",
+   "page": "04:F4.3-fournisseurs-sans-tuile-archives",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxt|||on",
+   "page": "04:F4.4-fournisseurs-hors-de-france-et-de-monaco",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxtri|||",
+   "page": "04:E4.5-services-exporter-importer-et-categories",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxtri|||",
+   "page": "04:E4.7-fournisseurs-colonne-siren-et-pays",
+   "libelle": "Proposé à la caisse↕",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|lxtri|||",
+   "page": "04:F4.3-fournisseurs-sans-tuile-archives",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxtri|||",
+   "page": "04:F4.4-fournisseurs-hors-de-france-et-de-monaco",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxtri|||on",
+   "page": "04:E4.5-services-exporter-importer-et-categories",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxtri|||on",
+   "page": "04:E4.7-fournisseurs-colonne-siren-et-pays",
+   "libelle": "Service↑",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|lxtri|||on",
+   "page": "04:F4.3-fournisseurs-sans-tuile-archives",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|lxtri|||on",
+   "page": "04:F4.4-fournisseurs-hors-de-france-et-de-monaco",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|m1filtre|||",
+   "page": "09:E9.12-etablissements-adresse-de-reception",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|m1filtre|||",
+   "page": "09:E9.12-etablissements-ceder-adresse-retiree",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|m1filtre|||",
+   "page": "19:C19.12-documents-de-la-cession-deux-documents",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|m1filtre|||",
+   "page": "19:E19.10-carte-cedee",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|nav|||ham",
+   "page": "03:E3.1-parametres-fiscaux-activite-exoneree",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|nav|||ham",
+   "page": "03:E3.1-parametres-fiscaux-ajouts",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|nav|||ham",
+   "page": "03:E3.1-parametres-fiscaux-exercice-2026-simplifie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|nav|||ham",
+   "page": "03:E3.1-parametres-fiscaux-hors-territoire-tva",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|notifs|||",
+   "page": "26:N26.5-carte-de-notification-etablissement-ouverture-de-session",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|notifs|||",
+   "page": "26:N26.5-carte-de-notification-etablissement-trois-cartes",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|notifs|||",
+   "page": "26:N26.5-carte-de-notification-etablissement-une-carte",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|notifs|||",
+   "page": "26:N26.5-carte-de-notification-societe-une-carte",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|palette|||",
+   "page": "26:E26.11-palette-aucun-resultat",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|palette|||",
+   "page": "26:E26.11-palette-ouverte",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|palette|||",
+   "page": "26:E26.11-palette-saisie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|palrun||dial|",
+   "page": "26:E26.11-palette-ouverte",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|palrun||dial|",
+   "page": "26:E26.11-palette-saisie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|palrun||dial|on",
+   "page": "26:E26.11-palette-ouverte",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|palrun||dial|on",
+   "page": "26:E26.11-palette-saisie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|ppadd|||",
+   "page": "05:E5.9-essai-arrondi-au-dessus",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|ppadd|||",
+   "page": "05:E5.9-prix-de-vente",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|ppadd|||",
+   "page": "05:F5.6-formules-d-arrondi",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|ppx|||",
+   "page": "05:E5.9-essai-arrondi-au-dessus",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|ppx|||",
+   "page": "05:E5.9-prix-de-vente",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|ppx|||",
+   "page": "05:F5.6-formules-d-arrondi",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pradd|||",
+   "page": "07:E7.5-relances-apres-cheque-impaye",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pradd|||",
+   "page": "07:E7.5-relances-entite-publique",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pradd|||",
+   "page": "07:E7.5-relances-texte-des-paliers",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pradd|||",
+   "page": "07:N7.3-modele-relance-cheque-rejete",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|prx|||",
+   "page": "07:E7.5-relances-apres-cheque-impaye",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|prx|||",
+   "page": "07:E7.5-relances-entite-publique",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|prx|||",
+   "page": "07:E7.5-relances-texte-des-paliers",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|prx|||",
+   "page": "07:N7.3-modele-relance-cheque-rejete",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvclcherche|||",
+   "page": "04:E4.10-creer-facture-adresse-et-reference",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvclcherche|||",
+   "page": "04:E4.10-creer-facture-adresse-manquante",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvclcherche|||",
+   "page": "04:E4.10-creer-facture-entite-publique",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvclcherche|||",
+   "page": "04:E4.10-creer-facture-vies-indisponible",
+   "libelle": "Chercher un client",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|pvclpick|||",
+   "page": "04:E4.10-creer-facture-adresse-et-reference",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvclpick|||",
+   "page": "04:E4.10-creer-facture-adresse-manquante",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvclpick|||",
+   "page": "04:E4.10-creer-facture-entite-publique",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvclpick|||",
+   "page": "04:E4.10-creer-facture-vies-indisponible",
+   "libelle": "SAS Nettoyage Pro Est",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|pvdel|||",
+   "page": "06:E6.1-caisse-client-non-resident",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvdel|||",
+   "page": "06:E6.1-caisse-connexion-perdue",
+   "libelle": "Supprimer",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|pvdel|||",
+   "page": "06:E6.1-caisse-garantie-legale",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvdel|||",
+   "page": "06:E6.1-caisse-journee-cloturee",
+   "libelle": "Supprimer",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|pvprod|||",
+   "page": "04:E4.10-creer-facture-adresse-et-reference",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvprod|||",
+   "page": "04:E4.10-creer-facture-adresse-manquante",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvprod|||",
+   "page": "04:E4.10-creer-facture-entite-publique",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvprod|||",
+   "page": "04:E4.10-creer-facture-vies-indisponible",
+   "libelle": "Ajouter un produit",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|pvserv|||",
+   "page": "04:E4.10-creer-facture-adresse-et-reference",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvserv|||",
+   "page": "04:E4.10-creer-facture-adresse-manquante",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvserv|||",
+   "page": "04:E4.10-creer-facture-entite-publique",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|pvserv|||",
+   "page": "04:E4.10-creer-facture-vies-indisponible",
+   "libelle": "Ajouter un service",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "button|theme|||",
+   "page": "26:E26.1-menu-du-compte-etablissement-informations-legales",
+   "libelle": "Thème clair ou sombre",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|theme|||",
+   "page": "26:E26.1-menu-du-compte-etablissement-ouvert",
+   "libelle": "Thème clair ou sombre",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|theme|||",
+   "page": "26:E26.2-menu-du-compte-societe-informations-legales",
+   "libelle": "Thème clair ou sombre",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "button|theme|||",
+   "page": "26:E26.2-menu-du-compte-societe-ouvert",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|umenu|||",
+   "page": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "button|umenu|||",
+   "page": "26:F26.20-menu-du-compte-panneau-proprietaire",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|m1fermerfenetre-fond|||voile",
+   "page": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|mclose-bg|||ov",
+   "page": "04:E4.12-charges-fournisseur-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|mclose-bg|||ov",
+   "page": "04:F4.12-charges-aide-du-fournisseur",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|mclose-bg|||ov",
+   "page": "07:E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|mclose-bg|||ov",
+   "page": "07:E7.2-devis-envoyer-par-e-mail-message-trop-long",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|mclose-bg||dial|ov",
+   "page": "12:C12.1-nouveau-rachat-personne-morale",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|mclose-bg||dial|ov",
+   "page": "12:C12.8-fiche-d-un-rachat",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|mclose-bg||dial|ov",
+   "page": "12:E12.1-fiche-rachat",
+   "libelle": "Fiche du rachat · n° MTR-085 Fiche du rachatn° MTR",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 1,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "div|mclose-bg||dial|ov",
+   "page": "12:E12.1-nouveau-depot-estimation",
+   "libelle": "Nouveau rachat · Montreuil · Croix-de-Chavaux Numé",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 1,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "div|navclose|||scrim",
+   "page": "03:E3.1-parametres-fiscaux-activite-exoneree",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|navclose|||scrim",
+   "page": "03:E3.1-parametres-fiscaux-ajouts",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|navclose|||scrim",
+   "page": "03:E3.1-parametres-fiscaux-exercice-2026-simplifie",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "div|navclose|||scrim",
+   "page": "03:E3.1-parametres-fiscaux-hors-territoire-tva",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "input||switch||",
+   "page": "05:E5.12-telecharger-pieces-originales",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "input||switch||",
+   "page": "05:E5.5-facture-a-recevoir",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "input||switch||",
+   "page": "05:E5.5-totaux-tva-a-verifier",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "input||switch||",
+   "page": "05:E5.5-tva-a-la-main",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "input||switch|dial|",
+   "page": "05:E5.5-creer-produit-prix-impose",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "input||switch|dial|",
+   "page": "05:F5.8-avoir-numero-facultatif",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "input||switch|dial|",
+   "page": "05:N5.3-avoir-avec-retour",
+   "libelle": "",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "input||switch|dial|",
+   "page": "05:N5.3-avoir-sans-retour",
+   "libelle": "",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "span||tab||",
+   "page": "19:E19.13-etat-du-stock-cabinet",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "span||tab||",
+   "page": "19:N19.1-comptages-et-casses-cabinet",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "span||tab||",
+   "page": "20:E20.10-r14-1-piece-ouverte-fichiers-recus-et-documents-joints",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "span||tab||",
+   "page": "23:R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "span||tab||on",
+   "page": "14:N14.2-etat-du-stock-cabinet",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "span||tab||on",
+   "page": "14:R14.1-avant-votre-lien",
+   "libelle": "Suivi des pièces0",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "span||tab||on",
+   "page": "14:R14.1-cabinet-non-verifie",
+   "libelle": "Journaux",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "span||tab||on",
+   "page": "14:R14.1-case-close",
+   "libelle": "Journaux",
+   "change": false,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "rien"
+  },
+  {
+   "sorte": "summary||||",
+   "page": "03:E3.1-parametres-fiscaux-ajouts",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "summary||||",
+   "page": "03:E3.1-parametres-fiscaux-micro-entrepreneur",
+   "libelle": "À propos de la fin de l’exercice i",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "summary||||",
+   "page": "03:E3.1-parametres-fiscaux-saint-martin-et-societe-mixte",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "summary||||",
+   "page": "03:E3.11-dossier-fiche-fiscalite-reglages-de-la-societe",
+   "etat": "introuvable"
+  },
+  {
+   "sorte": "summary|||dial|",
+   "page": "03:N3.1-regime-de-tva-activite-exoneree-sans-motif",
+   "libelle": "À propos de « Réel normal » i",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "summary|||dial|",
+   "page": "03:N3.1-regime-de-tva-activite-exoneree",
+   "libelle": "À propos de « Réel normal » i",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "summary|||dial|",
+   "page": "03:N3.1-regime-de-tva-concurrence",
+   "libelle": "À propos de « Réel normal » i",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  },
+  {
+   "sorte": "summary|||dial|",
+   "page": "03:N3.1-regime-de-tva-deja-prevu",
+   "libelle": "À propos de « Réel normal » i",
+   "change": true,
+   "bulle": "",
+   "info": false,
+   "ferme": 0,
+   "url": "",
+   "etat": "réagit"
+  }
+ ],
+ "erreurs": []
+}

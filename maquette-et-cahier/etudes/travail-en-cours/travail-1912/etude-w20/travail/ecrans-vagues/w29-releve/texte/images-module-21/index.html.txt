@@ -1,0 +1,912 @@
+Partie 21 · images
+Partie 21 · données personnelles, conservation et effacements
+93 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (372 images, au facteur 2, plus 70 images « Tel qu'il est ») : 17 ajouts aux écrans existants, 7 corrections proposées, 3 écrans modernisés et 66 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Ajouts aux écrans existants
+E21.1 · 075 « Tableau de bord » de la société
+E21.2 · 101 « Comptes et rôles »
+E21.3 · 084 « Rémunérations »
+E21.4 · Fiche d'un client
+E21.5 · N13 « Aide et contact »
+E21.6 · N10 « Politique de confidentialité »
+Corrections proposées
+F21.1 · Livre de police : phrase sur les données personnelles (077, 198, 202, 206)
+F21.3 · E18.3, accès à « Rémunérations »
+Écrans modernisés
+R21.1 · Menu de l'espace du cabinet
+R21.2 · 222 « Paie et DSN » d'un dossier
+Écrans nouveaux
+N21.1 · Page « Données personnelles »
+N21.2 · Fenêtre « Noter une demande »
+N21.3 · Fiche d'une demande
+N21.4 · PDF « Réponse à votre demande »
+N21.5 · PDF « Registre des traitements »
+N21.6 · Onglet « Conservation »
+N21.7 · « Violations signalées »
+N21.8 · « Après votre départ »
+N21.9 · PDF « Attestation de départ »
+N21.10 · Pages publiques
+N21.11 · Fenêtre « Pièces d'un salarié »
+EM21.1 · E-mail : une demande échoit
+EM21.2 · E-mail : une violation de données
+EM21.3 · E-mails : demande transmise, nouveau sous-traitant
+EM21.4 · E-mail : votre attestation de départ
+Ajouts aux écrans existants
+Écran existant, ou déjà complété par une partie précédente, gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu'il est ».
+E21.1 · 075 « Tableau de bord » de la société : Les cartes de l'« À faire » : demandes ouvertes, violation, exercice clos depuis dix ans, nouveau sous-traitant.
+Tableau de bord : « À faire » des données personnelles
+Ajout E21.1-075-tableau-de-bord-a-faire-donnees-personnelles
+Quatre cartes de l'« À faire » du propriétaire : demandes ouvertes, violation signalée, exercice clos depuis dix ans, nouveau sous-traitant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.1-075-tableau-de-bord-a-faire-donnees-personnelles
+Clair · 1280 px
+Clair · 390 px
+E21.2 · 101 « Comptes et rôles » : La colonne « Paie » et l'administrateur d'une sélection d'établissements.
+Comptes : colonne « Paie »
+Ajout E21.2-101-comptes-colonne-paie
+La colonne « Paie » de la liste des comptes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.2-101-comptes-colonne-paie
+Clair · 1280 px
+Clair · 390 px
+Comptes : colonne « Paie » (administrateur d'une sélection)
+Ajout E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+La colonne « Paie » de la liste des comptes, avec un administrateur d'une sélection d'établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.2-101-comptes-colonne-paie-administrateur-d-une-selection
+Clair · 1280 px
+Clair · 390 px
+E21.3 · 084 « Rémunérations » : La section « Pièces d'un salarié » et la vue de l'administrateur d'une sélection.
+Rémunérations : administrateur d'une sélection d'établissements
+Ajout E21.3-084-remunerations-administrateur-d-une-selection
+La page « Rémunérations » vue par l'administrateur d'une sélection d'établissements : ses établissements employeurs, « Ouvrir la paie » retiré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.3-084-remunerations-administrateur-d-une-selection
+Clair · 1280 px
+Clair · 390 px
+Comptes · vu par C. Lemoine
+Nouveau N21.3-comptes-societe-vu-c-lemoine-administrateur-tous
+Comptes · vue de C. Lemoine : liste « Comptes » de SAS Mobile Express lue par C. Lemoine, administrateur d'une sélection d'établissements (Paris 11e · Oberkampf et Montreuil · Croix-de-Chavaux) : son propre compte et les comptes de membre de sa portée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations : pièces d'un salarié
+Ajout E21.3-084-remunerations-pieces-d-un-salarie
+La section « Pièces d'un salarié » de la page « Rémunérations ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.3-084-remunerations-pieces-d-un-salarie
+Clair · 1280 px
+Clair · 390 px
+Comptes · vu par J. Masson
+Nouveau N21.3-comptes-troc-multimedia-vu-j-masson
+Comptes · vue de J. Masson : liste « Comptes » de SARL Troc Multimédia lue par J. Masson, propriétaire : tous ses comptes, avec les colonnes « Paie » et « À surveiller » et la case « Mot de passe encore l'identifiant » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations : fenêtre « Pièces d'un salarié »
+Ajout E21.3-084-remunerations-pieces-d-un-salarie-fenetre
+La fenêtre « Pièces d'un salarié » ouverte sur « Rémunérations ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.3-084-remunerations-pieces-d-un-salarie-fenetre
+Clair · 1280 px
+Clair · 390 px
+E21.4 · Fiche d'un client : Demandes nées de la fiche, « Limiter l'utilisation », anonymisation refusée, entrepreneur individuel, soins.
+Créer Facture : soins sans fiche nominative
+Ajout E21.4-creer-facture-soins-sans-fiche-nominative
+Créer Facture dans un établissement qui vend des soins : sans fiche nominative. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-creer-facture-soins-sans-fiche-nominative
+Clair · 1280 px
+Clair · 390 px
+Données personnelles du client : anonymisation refusée
+Ajout E21.4-donnees-personnelles-du-client-anonymisation-refusee
+Le refus de l'anonymisation d'une fiche qui a une facture due. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-donnees-personnelles-du-client-anonymisation-refusee
+Clair · 1280 px
+Clair · 390 px
+Fiche client : demandes de cette personne
+Ajout E21.4-fiche-client-demandes-de-cette-personne
+La carte des demandes notées depuis la fiche. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-fiche-client-demandes-de-cette-personne
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un client entrepreneur individuel : anonymisation confirmée
+Ajout E21.4-fiche-client-entrepreneur-individuel-anonymiser
+La confirmation d'anonymisation d'une fiche d'entrepreneur individuel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-fiche-client-entrepreneur-individuel-anonymiser
+Clair · 1280 px
+Clair · 390 px
+Fiche d'un client entrepreneur individuel : menu « ⋯ »
+Ajout E21.4-fiche-client-entrepreneur-individuel-menu
+Le menu « ⋯ » d'une fiche d'entrepreneur individuel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-fiche-client-entrepreneur-individuel-menu
+Clair · 1280 px
+Clair · 390 px
+Fiche client : fenêtre « Limiter l'utilisation »
+Ajout E21.4-fiche-client-limiter-l-utilisation
+La fenêtre « Limiter l'utilisation » et ses quatre motifs. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-fiche-client-limiter-l-utilisation
+Clair · 1280 px
+Clair · 390 px
+Fiche client : menu « Noter une demande » et « Limiter l'utilisation »
+Ajout E21.4-fiche-client-menu-noter-une-demande-et-limiter
+Le menu « ⋯ » de la fiche d'un client reçoit « Noter une demande » et « Limiter l'utilisation ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-fiche-client-menu-noter-une-demande-et-limiter
+Clair · 1280 px
+Clair · 390 px
+Fiche client : fenêtre « Noter une demande »
+Ajout E21.4-fiche-client-noter-une-demande
+La fenêtre « Noter une demande » ouverte depuis la fiche. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-fiche-client-noter-une-demande
+Clair · 1280 px
+Clair · 390 px
+Fiche client : utilisation limitée
+Ajout E21.4-fiche-client-utilisation-limitee
+Une fiche limitée : bandeau, pastille et « Lever la limitation ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.4-fiche-client-utilisation-limitee
+Clair · 1280 px
+Clair · 390 px
+E21.5 · N13 « Aide et contact » : La carte sur les soins et la note d'honoraires nominative.
+Aide et contact : exercer mes droits
+Ajout E21.5-n13-aide-et-contact-exercer-mes-droits
+La carte « Exercer mes droits sur mes données » de la page « Aide et contact ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.5-n13-aide-et-contact-exercer-mes-droits
+Clair · 1280 px
+Clair · 390 px
+E21.6 · N10 « Politique de confidentialité » : Le délégué, la partie « entreprises », la demande à une entreprise, les durées nouvelles.
+Politique de confidentialité : données personnelles
+Ajout E21.6-n10-politique-de-confidentialite-donnees-personnelles
+Les phrases PC21.1 à PC21.10 de la politique de confidentialité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E21.6-n10-politique-de-confidentialite-donnees-personnelles
+Clair · 1280 px
+Clair · 390 px
+Corrections proposées
+Écrans déjà dessinés ou de la maquette unique que la partie 21 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu'il est ».
+F21.1 · Livre de police : phrase sur les données personnelles (077, 198, 202, 206) : Le cabinet ne lit jamais l'identité du livre ; elle s'efface dix ans après l'inscription.
+Livre de police : compléter la pièce d'identité (077)
+Correction proposée F21.1-077-livre-de-police-completer-la-piece-d-identite
+La phrase des données personnelles de la fenêtre « Compléter la pièce d'identité » et le champ de copie de la pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21.1-077-livre-de-police-completer-la-piece-d-identite
+Clair · 1280 px
+Clair · 390 px
+Livre de police · clore le livre
+Nouveau N21.1-cloture-livre-police-etablissement
+Clore le livre de police : confirmation de la clôture du livre de police de Lyon 3e · Guillotière par le propriétaire : le livre ne recevra plus de rachat, reste consultable, et ses lignes se gardent dix ans Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · vu par N. Lebrun
+Nouveau N21.1-comptes-lebrun-mobile-vu-n-lebrun
+Comptes · vue de N. Lebrun : liste « Comptes » de SAS Lebrun Mobile lue par N. Lebrun, propriétaire : tous ses comptes, avec les colonnes « Paie » et « À surveiller » et la case « Mot de passe encore l'identifiant » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Livre de police : compléter la pièce d'identité (198)
+Retirée de la revue (R14.3) F21.1-198-livre-de-police-completer-la-piece-d-identite
+La phrase des données personnelles de la fenêtre « Compléter la pièce d'identité » et le champ de copie de la pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21.1-198-livre-de-police-completer-la-piece-d-identite
+Clair · 1280 px
+Clair · 390 px
+Livre de police : compléter la pièce d'identité (202)
+Retirée de la revue (R14.3) F21.1-202-livre-de-police-completer-la-piece-d-identite
+La phrase des données personnelles de la fenêtre « Compléter la pièce d'identité » et le champ de copie de la pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21.1-202-livre-de-police-completer-la-piece-d-identite
+Clair · 1280 px
+Clair · 390 px
+Livre de police : compléter la pièce d'identité (206)
+Retirée de la revue (R14.3) F21.1-206-livre-de-police-completer-la-piece-d-identite
+La phrase des données personnelles de la fenêtre « Compléter la pièce d'identité » et le champ de copie de la pièce. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21.1-206-livre-de-police-completer-la-piece-d-identite
+Clair · 1280 px
+Clair · 390 px
+F21.3 · E18.3, accès à « Rémunérations » : La bande dit que la page ne s'ouvre qu'au propriétaire et à l'administrateur de tous les établissements.
+Rémunérations : accès corrigé (Atelier Morel)
+Correction proposée F21.3-E18.3-remunerations-atelier-morel
+L'annotation de la page « Rémunérations » de la partie 18 corrigée : l'administrateur d'une sélection y accède pour ses établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21.3-E18.3-remunerations-atelier-morel
+Clair · 1280 px
+Clair · 390 px
+Données personnelles · J. Morel
+Nouveau N21.3-donnees-personnelles-atelier-morel-vu-j-morel
+Données personnelles · vue de J. Morel : page « Données personnelles » de SAS Atelier Morel lue par J. Morel, propriétaire : onglet « Demandes », aucune demande notée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · vu par J. Morel
+Nouveau N21.3-comptes-atelier-morel-vu-j-morel
+Comptes · vue de J. Morel : liste « Comptes » de SAS Atelier Morel lue par J. Morel, propriétaire : tous ses comptes, avec les colonnes « Paie » et « À surveiller » et la case « Mot de passe encore l'identifiant » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations : accès corrigé (page d'accès refusé)
+Correction proposée F21.3-E18.3-remunerations-correction-acces
+L'annotation de la page « Rémunérations » de la partie 18 corrigée : l'administrateur d'une sélection y accède pour ses établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21.3-E18.3-remunerations-correction-acces
+Clair · 1280 px
+Clair · 390 px
+Données personnelles · N. Bernard
+Nouveau N21.3-donnees-personnelles-atelier-morel-vu-n-bernard
+Données personnelles · vue de N. Bernard : page « Données personnelles » de SAS Atelier Morel lue par N. Bernard, administrateur de tous les établissements : onglet « Demandes », aucune demande notée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · vu par N. Bernard
+Nouveau N21.3-comptes-atelier-morel-vu-n-bernard-administrateu
+Comptes · vue de N. Bernard : liste « Comptes » de SAS Atelier Morel lue par N. Bernard, administrateur de tous les établissements, sans l'autorisation « Paie » : son propre compte et les comptes de membre de sa portée Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Rémunérations : accès corrigé (Troc Multimédia)
+Correction proposée F21.3-E18.3-remunerations-pieces-et-dsn
+L'annotation de la page « Rémunérations » de la partie 18 corrigée : l'administrateur d'une sélection y accède pour ses établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F21.3-E18.3-remunerations-pieces-et-dsn
+Clair · 1280 px
+Clair · 390 px
+Écrans modernisés
+Écrans de l'espace du cabinet, au style des écrans du cabinet de la partie 18 : marque « Modernisé ». Chaque page se compare à son image « Tel qu'il est ».
+R21.1 · Menu de l'espace du cabinet : L'entrée « Données personnelles », pour le propriétaire.
+Menu du cabinet : « Données personnelles »
+Modernisé R21.1-menu-du-cabinet-donnees-personnelles
+Le menu de l'espace du cabinet reçoit « Données personnelles », pour son propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R21.1-menu-du-cabinet-donnees-personnelles
+Clair · 1280 px
+Clair · 390 px
+R21.2 · 222 « Paie et DSN » d'un dossier : La carte « Pièces d'un salarié ».
+Paie et DSN : pièces d'un salarié
+Modernisé R21.2-222-paie-et-dsn-pieces-d-un-salarie
+La carte « Pièces d'un salarié » du dossier, pour le gestionnaire de paie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie
+Clair · 1280 px
+Clair · 390 px
+Paie et DSN : pièces d'un salarié, ZIP prêt
+Modernisé R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret
+La fenêtre « Pièces d'un salarié » avec son ZIP prêt, dans le dossier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R21.2-222-paie-et-dsn-pieces-d-un-salarie-pret
+Clair · 1280 px
+Clair · 390 px
+Écrans nouveaux
+Écrans, fenêtres, PDF, pages publiques et e-mails qui n'existent pas encore : marque « Nouvel écran ».
+N21.1 · Page « Données personnelles » : Les onglets, les demandes, le responsable d'un établissement, un compte sans accès, une société en lecture seule, le cabinet.
+Données personnelles : contrat de sous-traitance
+Nouvel écran N21.1-contrat-de-sous-traitance
+L'onglet « Contrat de sous-traitance ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : aucune demande
+Nouvel écran N21.1-donnees-personnelles-aucune-demande
+L'onglet « Demandes » quand aucune demande n'est notée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : espace du cabinet
+Nouvel écran N21.1-donnees-personnelles-cabinet
+La page « Données personnelles » dans l'espace du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles · noter une demande
+Nouveau N21.1-fenetre-noter-demande-espace-cabinet
+Noter une demande · espace du cabinet : fenêtre « Noter une demande » ouverte depuis « Données personnelles » du cabinet : personne, adresse, droits demandés, date de réception et canal, avec l'échéance au mois suivant Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles · demande notée
+Nouveau N21.1-fenetre-noter-demande-espace-cabinet-apres
+Demande notée · espace du cabinet : liste des demandes du cabinet après « Noter la demande » : la demande de Léa Fabre, « Reçue », avec son échéance Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : compte sans accès
+Nouvel écran N21.1-donnees-personnelles-compte-sans-acces
+Le message d'un compte qui n'a pas accès à la page. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : les demandes
+Nouvel écran N21.1-donnees-personnelles-demandes
+La page « Données personnelles » de l'espace de la société, onglet « Demandes » : une demande reçue, prolongée, faite, faite en partie, refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : demandes ouvertes
+Nouvel écran N21.1-donnees-personnelles-demandes-ouvertes
+Le filtre « Ouvertes » : trois demandes dont une échue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : demandes refusées
+Nouvel écran N21.1-donnees-personnelles-demandes-refusees
+Le filtre « Refusées » : une demande refusée, avec son motif. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : vue du responsable d'un établissement
+Nouvel écran N21.1-donnees-personnelles-responsable-de-l-etablissement
+La vue du responsable d'un établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : société en lecture seule
+Nouvel écran N21.1-donnees-personnelles-societe-en-lecture-seule
+La page vue d'une société suspendue : les demandes restent actives. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : registre des traitements
+Nouvel écran N21.1-registre-des-traitements
+L'onglet « Registre des traitements ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : sous-traitants de PILIQI
+Nouvel écran N21.1-sous-traitants-de-piliqi
+L'onglet « Sous-traitants de PILIQI » sans changement annoncé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : nouveau sous-traitant annoncé
+Nouvel écran N21.1-sous-traitants-de-piliqi-nouveau-sous-traitant-annonce
+L'onglet « Sous-traitants de PILIQI » quand un nouveau sous-traitant est annoncé trente jours avant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.2 · Fenêtre « Noter une demande » : Les états : vide, remplie, échéance calculée, refus, transmise par PILIQI.
+Noter une demande : aucune nature cochée
+Nouvel écran N21.2-noter-une-demande-aucune-nature
+Aucune nature cochée : message. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une demande : date de réception à venir
+Nouvel écran N21.2-noter-une-demande-reception-a-venir
+Une date à venir est refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une demande : réception le 31/01/2028
+Nouvel écran N21.2-noter-une-demande-reception-le-31-janvier-2028
+Reçue le 31/01/2028 : l'échéance est le 29/02/2028 (année bissextile). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une demande : fenêtre remplie
+Nouvel écran N21.2-noter-une-demande-remplie
+Une personne qui n'est pas cliente : deux natures, reçue hier par courrier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une demande : transmise par PILIQI
+Nouvel écran N21.2-noter-une-demande-transmise-par-piliqi
+La demande transmise par l'éditeur se note avec le canal « Transmise par PILIQI ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une demande : fenêtre vide
+Nouvel écran N21.2-noter-une-demande-vide
+La fenêtre à son ouverture : la date du jour est proposée, l'échéance se calcule. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.3 · Fiche d'une demande : Ouverte, prolongée, échue, export, anonymiser, prévenir mon cabinet, faite, faite en partie, refusée.
+Anonymiser : refus pour facture due
+Nouvel écran N21.3-anonymiser-refus-facture-due
+Le refus d'anonymiser une fiche à facture due. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une demande : échéance passée
+Nouvel écran N21.3-demande-echeance-passee
+La fiche d'une demande échue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une demande : faite
+Nouvel écran N21.3-demande-faite
+La fiche d'une demande faite. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une demande : faite en partie
+Nouvel écran N21.3-demande-faite-en-partie
+La fiche d'une demande faite en partie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Demande introuvable
+Nouvel écran N21.3-demande-introuvable
+Le message d'une demande inconnue ou d'ailleurs. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une demande : reçue
+Nouvel écran N21.3-demande-ouverte
+La fiche d'une demande reçue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une demande : prolongée
+Nouvel écran N21.3-demande-prolongee
+La fiche d'une demande prolongée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une demande : refusée
+Nouvel écran N21.3-demande-refusee
+La fiche d'une demande refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Export en préparation
+Nouvel écran N21.3-export-en-preparation
+L'export est en préparation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Export expiré
+Nouvel écran N21.3-export-expire
+L'export s'est effacé au septième jour. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Export prêt
+Nouvel écran N21.3-export-pret
+L'export est prêt, valable sept jours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Préparer l'export
+Nouvel écran N21.3-preparer-l-export
+La fenêtre « Préparer l'export » : fiches cochées, établissement par établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prévenir mon cabinet
+Nouvel écran N21.3-prevenir-mon-cabinet
+La fenêtre « Prévenir mon cabinet ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prolonger de deux mois
+Nouvel écran N21.3-prolonger-de-deux-mois
+La fenêtre « Prolonger de deux mois ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prolonger refusé après l'échéance
+Nouvel écran N21.3-prolonger-refuse-apres-l-echeance
+Le refus d'une prolongation après l'échéance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.4 · PDF « Réponse à votre demande » : Une réponse qui garde des données et une réponse d'accès avec l'export joint.
+PDF « Réponse à votre demande » : accès avec l'export joint
+Nouvel écran N21.4-pdf-reponse-a-votre-demande-acces-avec-export
+L'aperçu du PDF d'une réponse à une demande d'accès, avec l'export joint. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+PDF « Réponse à votre demande » : faite en partie
+Nouvel écran N21.4-pdf-reponse-a-votre-demande-faite-en-partie
+L'aperçu du PDF d'une réponse qui garde des données : chaque donnée gardée, son motif, son terme. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+PDF : lettre de prolongation
+Nouvel écran N21.4-pdf-lettre-de-prolongation
+L'aperçu du PDF qui annonce à la personne la prolongation de deux mois, avec son motif et ses deux échéances. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.5 · PDF « Registre des traitements » : Le registre prérempli, une page par traitement.
+PDF « Registre des traitements faits dans PILIQI »
+Nouvel écran N21.5-pdf-registre-des-traitements
+L'aperçu du PDF du registre des traitements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.6 · Onglet « Conservation » : Les durées, les exercices clos depuis dix ans et la confirmation de l'effacement.
+Données personnelles : conservation
+Nouvel écran N21.6-conservation
+L'onglet « Conservation » : toutes les durées et l'exercice 2016, clos depuis dix ans. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Données personnelles : conservation, aucun exercice à effacer
+Nouvel écran N21.6-conservation-aucun-exercice
+L'onglet « Conservation » sans exercice clos depuis dix ans. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Effacer un exercice
+Nouvel écran N21.6-effacer-un-exercice
+La fenêtre « Effacer l'exercice 2016 » : l'année à retaper et le code de la double authentification. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Effacer un exercice : année fausse
+Nouvel écran N21.6-effacer-un-exercice-annee-fausse
+Le refus quand l'année retapée n'est pas celle de l'exercice. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Effacer un exercice : code faux
+Nouvel écran N21.6-effacer-un-exercice-code-faux
+Le refus quand le code de la double authentification est faux. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.7 · « Violations signalées » : Aucune, la liste des avis, un avis non lu et un avis lu.
+Violations signalées : un avis lu
+Nouvel écran N21.7-avis-de-violation-lu
+La fiche d'un avis lu, avec son lecteur et l'instant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Violations signalées : un avis non lu
+Nouvel écran N21.7-avis-de-violation-non-lu
+La fiche d'un avis : étapes datées, personnes touchées dans la société seulement, mesures, contact, « Marquer comme lu ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Violations signalées : aucune
+Nouvel écran N21.7-violations-signalees-aucune
+L'onglet « Violations signalées » sans avis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Violations signalées : la liste des avis
+Nouvel écran N21.7-violations-signalees-liste
+La liste des avis : date, nature, « Lu » ou « Non lu ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.8 · « Après votre départ » : Une société résiliée : export en préparation, prêt, choix, « Effacer maintenant ».
+Après votre départ : export en préparation
+Nouvel écran N21.8-apres-votre-depart-export-en-preparation
+L'écran d'une société résiliée, export en préparation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Après votre départ : export prêt et choix
+Nouvel écran N21.8-apres-votre-depart-export-pret
+L'export prêt et le choix de départ. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Après votre départ : effacer maintenant
+Nouvel écran N21.8-effacer-maintenant
+La confirmation de « Effacer maintenant ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Après votre départ · société effacée
+Nouveau N21.8-apres-votre-depart-donnees-activite-effacees-il
+Après votre départ · données effacées : page « Après votre départ » après « Effacer maintenant » : la société est effacée, il ne reste que sa ligne et celles de ses établissements, les pièces propres de PILIQI et l'attestation de départ annoncée par e-mail Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.9 · PDF « Attestation de départ » : Par catégorie, effacé le, gardé jusqu'au, pourquoi.
+PDF « Attestation de départ »
+Nouvel écran N21.9-pdf-attestation-de-depart
+L'aperçu du PDF de l'attestation de départ. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.10 · Pages publiques : Le contrat de sous-traitance et la liste des sous-traitants de PILIQI.
+Page publique : contrat de sous-traitance
+Nouvel écran N21.10-contrat-de-sous-traitance-page-publique
+La page publique du contrat de sous-traitance. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page publique : sous-traitants de PILIQI
+Nouvel écran N21.10-sous-traitants-de-piliqi-page-publique
+La liste publique des sous-traitants, sans changement annoncé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Page publique : sous-traitants de PILIQI, changement annoncé
+Nouvel écran N21.10-sous-traitants-de-piliqi-page-publique-changement-annonce
+La liste publique avec un nouveau sous-traitant annoncé trente jours avant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N21.11 · Fenêtre « Pièces d'un salarié » : Les états de la fenêtre, dans la société et dans le cabinet.
+Pièces d'un salarié : expiré (cabinet)
+Nouvel écran N21.11-pieces-d-un-salarie-expire-cabinet
+La fenêtre « Pièces d'un salarié » : expiré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N21.11-pieces-d-un-salarie-expire-cabinet
+Clair · 1280 px
+Clair · 390 px
+Pièces d'un salarié : expiré (société)
+Nouvel écran N21.11-pieces-d-un-salarie-expire-societe
+La fenêtre « Pièces d'un salarié » : expiré. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N21.11-pieces-d-un-salarie-expire-societe
+Clair · 1280 px
+Clair · 390 px
+Pièces d'un salarié : salarié inconnu (cabinet)
+Nouvel écran N21.11-pieces-d-un-salarie-inconnu-cabinet
+La fenêtre « Pièces d'un salarié » : salarié inconnu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N21.11-pieces-d-un-salarie-inconnu-cabinet
+Clair · 1280 px
+Clair · 390 px
+Pièces d'un salarié : salarié inconnu (société)
+Nouvel écran N21.11-pieces-d-un-salarie-inconnu-societe
+La fenêtre « Pièces d'un salarié » : salarié inconnu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N21.11-pieces-d-un-salarie-inconnu-societe
+Clair · 1280 px
+Clair · 390 px
+Pièces d'un salarié : en préparation (cabinet)
+Nouvel écran N21.11-pieces-d-un-salarie-preparation-cabinet
+La fenêtre « Pièces d'un salarié » : en préparation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N21.11-pieces-d-un-salarie-preparation-cabinet
+Clair · 1280 px
+Clair · 390 px
+Pièces d'un salarié : en préparation (société)
+Nouvel écran N21.11-pieces-d-un-salarie-preparation-societe
+La fenêtre « Pièces d'un salarié » : en préparation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N21.11-pieces-d-un-salarie-preparation-societe
+Clair · 1280 px
+Clair · 390 px
+Pièces d'un salarié : ZIP prêt (société)
+Nouvel écran N21.11-pieces-d-un-salarie-pret-societe
+La fenêtre « Pièces d'un salarié » : ZIP prêt. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N21.11-pieces-d-un-salarie-pret-societe
+Clair · 1280 px
+Clair · 390 px
+Pièces d'un salarié : saisie (cabinet)
+Nouvel écran N21.11-pieces-d-un-salarie-saisie-cabinet
+La fenêtre « Pièces d'un salarié » : saisie. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-N21.11-pieces-d-un-salarie-saisie-cabinet
+Clair · 1280 px
+Clair · 390 px
+EM21.1 · E-mail : une demande échoit : Huit jours avant l'échéance.
+E-mail : une demande échoit
+Nouvel écran EM21.1-email-demande-qui-echoit
+Le propriétaire est prévenu huit jours avant l'échéance d'une demande. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM21.2 · E-mail : une violation de données : Dans les 24 heures de la connaissance.
+E-mail : une violation de données
+Nouvel écran EM21.2-email-violation-de-donnees
+Le propriétaire est prévenu d'une violation dans les 24 heures. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM21.3 · E-mails : demande transmise, nouveau sous-traitant : Deux e-mails.
+E-mail : une demande transmise par PILIQI
+Nouvel écran EM21.3-email-demande-transmise-par-piliqi
+Le propriétaire reçoit une demande que l'éditeur a reçue pour sa société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : un nouveau sous-traitant
+Nouvel écran EM21.3-email-nouveau-sous-traitant
+Le propriétaire est prévenu trente jours avant un nouveau sous-traitant. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM21.4 · E-mail : votre attestation de départ : Lien valable 30 jours.
+E-mail : votre attestation de départ
+Nouvel écran EM21.4-email-attestation-de-depart
+Le propriétaire reçoit le lien de son attestation de départ. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · créer un administrateur
+Nouveau N9.10-fenetre-creer-administrateur
+Créer un administrateur : fenêtre ouverte par « Créer un administrateur » de la page « Comptes » : le nom complet et l'accès, à tous les établissements ou à une sélection, avant que PILIQI donne son identifiant à 8 chiffres Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Comptes · administrateur créé
+Nouveau N9.10-fenetre-creer-administrateur-apres
+Administrateur créé : la liste « Comptes » après « Créer l'administrateur » : la ligne de C. Lemoine, administrateur d'une sélection d'établissements, et le compte de dix comptes Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

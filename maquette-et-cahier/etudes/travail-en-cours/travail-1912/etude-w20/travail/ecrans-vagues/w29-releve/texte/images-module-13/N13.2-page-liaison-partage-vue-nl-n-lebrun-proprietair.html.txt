@@ -1,0 +1,72 @@
+Liaison et partage · cabinet lié · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Liaison et partage · cabinet lié : la page « Liaison et partage » de N. Lebrun (SAS Lebrun Mobile), lié au Cabinet Exemple depuis le 10/01/2027 : ce que le cabinet voit et ce qu'il ne peut pas faire (cabinets.md l. 60).
+Ajout · le partage « Compte bancaire, en lecture seule » est décoché : c'est ce qui manque à la tenue de la comptabilité, comme le dit la page « Cabinet comptable » (cabinets.md l. 63).
+Ajout · chaque changement d'un partage demande le code de double authentification du propriétaire (cabinets.md l. 60).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+NL N. Lebrun Propriétaire · SAS Lebrun Mobile
+LE LEBRUN MOBILE SIREN 004 459 954
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Mon cabinet · Cabinet Exemple
+Liaison et partage
+Vous décidez de ce que le cabinet voit. Chaque changement s'applique immédiatement.
+Espace relié au Cabinet Exemple depuis le 10/01/2027
+Dossier n° 0633 · expert-comptable : Claire D. · chef de mission : Paul R.
+Ce que vous partagez
+[CASE] Compte bancaire, en lecture seule
+Compte bancaire, en lecture seule
+Les opérations de votre compte professionnel, chaque jour. Aucun paiement possible.
+Non partagé
+[CASE cochee] Justificatifs déposés
+Justificatifs déposés
+Les photos et PDF que vous déposez : tickets, factures papier, notes de frais.
+Partagé
+[CASE cochee] Factures électroniques
+Factures électroniques
+Vos factures reçues et émises par la plateforme agréée.
+Partagé
+[CASE cochee] Paie
+Paie
+Les variables du mois et les documents du personnel.
+Partagé
+[CASE cochee] Juridique
+Juridique
+Associés et dividendes : associés, décisions déposées, distributions.
+Partagé
+Code de votre application d'authentification [CHAMP ]
+Chaque changement d'un partage demande ce code, même sur un appareil de confiance.
+Ce que le cabinet peut faire
+Voir ce que vous partagez, et rien d'autre.
+Vous envoyer des demandes, des messages et des documents.
+Préparer vos déclarations : la TVA n'est déposée qu'après votre accord.
+Tenir votre comptabilité dans PILIQI, et produire votre FEC.
+Télétransmettre vos déclarations de TVA, après votre accord pour chacune, par Partenaire EDI Exemple. Vous les retrouvez ensuite dans votre espace professionnel sur impots.gouv.fr.
+Faire un paiement ou un virement.
+Modifier vos factures émises.
+Recevoir ou garder vos identifiants de l'espace professionnel des impôts.
+Se connecter à votre place.
+Historique
+Espace relié le 10/01/2027. Aucun changement depuis.

@@ -1,0 +1,7 @@
+porte superposée : code 1
+== D. Liens et documents : 0 problème(s)
+TEXTES.md : lignes cat 8, pil 92, adapté 13, prop 369 ; en-tête (total, catalogue, repris, adaptés, proposés) [482, 8, 92, 13, 369]
+LISEZMOI.md du module 2 : lignes adapté 13, prop 369 (comme TEXTES.md : True)
+remise.json : JSON lisible, 40 écrans, forme gardée (json.dumps indent=1, sans saut final : True)
+« moi-même ici » dans les documents changés : aucun
+ESSAI OK

@@ -1,0 +1,210 @@
+{
+ "partie": "22",
+ "entrees": [
+  {
+   "decision": "page",
+   "cible": "N21b.2-onglet-controles-dossier-vu-cabinet-lecture-seul",
+   "raison": "W20 : écran dessiné (E339, W20j)",
+   "w20": "W20j",
+   "page": "F21b.2-F15.7-098-administrateur-bande",
+   "index": 58,
+   "libelle": "Voir tous les contrôles",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 : écran dessiné (E340, W20j)",
+   "w20": "W20j",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 32,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 71,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 73,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 72,
+   "libelle": "Ouvrir le fichier",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20j",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 74,
+   "libelle": "Imprimer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 : écran dessiné (E341, W20j)",
+   "w20": "W20j",
+   "page": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "index": 38,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 72,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 71,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 73,
+   "libelle": "Clore le livre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "au_plus_proche": true,
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)",
+   "w20": "W20j",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 31,
+   "libelle": "Lyon 3e · Guillotière Clos le 03/12/2027",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "F21b.3-livre-de-police-phrase-du-cabinet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)",
+   "w20": "reparation",
+   "page": "F21b.4-stock-et-occasions-phrase-du-cabinet",
+   "index": 29,
+   "libelle": "Livre de police 1",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 32,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E341, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "index": 38,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+   "index": 32,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "raison": "W20 suite : écran dessiné (E340, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 32,
+   "libelle": "Voir le récépissé",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N21b.3-cloture-livre-police-etablissement-confirmation",
+   "raison": "W20 suite : écran dessiné (E341, W20j)",
+   "w20": "suite",
+   "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+   "index": 38,
+   "libelle": "Clore",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#31)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 30,
+   "libelle": "Registre des traitements",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#33)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 32,
+   "libelle": "Violations signalées",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#34)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 33,
+   "libelle": "Sous-traitants de PILIQI",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 21:N21.1-donnees-personnelles-cabinet (#35)",
+   "w20": "W25-jumeau",
+   "page": "C21b.3-donnees-personnelles-du-cabinet-conservation",
+   "index": 34,
+   "libelle": "Contrat de sous-traitance",
+   "w16": "nouveau"
+  }
+ ]
+}

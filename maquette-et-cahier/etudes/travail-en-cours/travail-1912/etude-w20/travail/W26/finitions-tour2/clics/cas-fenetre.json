@@ -1,0 +1,245 @@
+[
+[
+"Échanges Jean P.",
+"14",
+"E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"14",
+"E14.2-noter-une-ca3",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"14",
+"N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"14",
+"N14.1-ventes-et-achats-piece-ouverte",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"14",
+"N14.2-etat-du-stock-expert-comptable",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"14",
+"N14.2-etat-du-stock-sans-produit",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"15",
+"N15.2-nouvelle-demande-expert-comptable",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"16",
+"N16.1-joindre-a-une-ecriture",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"16",
+"N16.1-joindre-a-une-operation-bancaire",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"16",
+"N16.1-classer-sans-ecriture",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"17",
+"F17.4-E14.2-noter-une-ca3",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"17",
+"N17.4-modification-credit-tva-depart-expert-comptable",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"17",
+"N17.4-correction-credit-tva-depart-champ-edition",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"17",
+"N17.12-correction-charge-validee-formulaire-charge-edit",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"17",
+"N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"17",
+"N17.12-suppression-charge-confirmation",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"17",
+"N17.12-apercu-piece-charge",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"17",
+"N17.10-noter-un-depot-fenetre-expert-comptable-declare",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.1-expert-comptable-deposer-les-pieces-de-paie",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.2-expert-comptable-noter-le-depot-de-la-dsn",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.4-fenetre-demander-variables-decembre-vue-expert-c",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-modifier-reglages-juridiques-expert-comptable",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-deposer-decision-signee-vue-expert-compt",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-noter-distribution-vue-expert-comptable",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"18",
+"N18.6-fenetre-noter-paiement-2777-vue-expert-comptable",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"19",
+"E19.13-etat-du-stock-expert-comptable",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+],
+[
+"Échanges Jean P.",
+"20",
+"E20.10-n14-1-piece-ouverte-fichiers-recus-et-documents-joints",
+"a.ni, button.ni",
+"Échanges",
+0,
+"15:N15.1-echanges-expert-comptable"
+]
+]

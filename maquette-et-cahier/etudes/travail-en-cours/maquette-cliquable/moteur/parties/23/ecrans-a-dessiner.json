@@ -1,0 +1,532 @@
+{
+ "partie": "23",
+ "nombre_ecrans": 2,
+ "nombre_boutons": 2,
+ "ecrans": [
+  {
+   "ecran": "Écran « CA Cayenne · Centre MOBILE EXPRESS · CAY » du menu (SH S. Haddad Propriétaire · SAS Mobile Express)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N23.1-compte-branche-cayenne",
+     "index": 4,
+     "libelle": "CA Cayenne · Centre MOBILE EXPRESS · CAY",
+     "source": "mecanique",
+     "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)"
+    }
+   ]
+  },
+  {
+   "ecran": "Écran « LY Lyon · Vaise LOGISTIQUE RIVAGE · LYV » du menu (CD C. Delmas Propriétaire · SAS Logistique Rivage)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N23.1-compte-branche-sans-commission",
+     "index": 4,
+     "libelle": "LY Lyon · Vaise LOGISTIQUE RIVAGE · LYV",
+     "source": "mecanique",
+     "raison": "menu : aucune page dessinée ne montre cet écran (route sans page)"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "E23.1-fiche-facture-contestation",
+   "index": 40,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 42,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.1-fiche-facture-fenetre-lien-cree",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "Vague C : la décision de la version 23 reste"
+  },
+  {
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "Vague C : la décision de la version 23 reste"
+  },
+  {
+   "page": "E23.1-fiche-facture-fenetre-nouveau-lien",
+   "index": 46,
+   "libelle": "Annuler",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "Vague C : la décision de la version 23 reste"
+  },
+  {
+   "page": "E23.1-fiche-facture-lien-devis-signe-hors-etablissement",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-contestation",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.1-fiche-facture-lien-devis-signe-hors-etablissement",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-contestation",
+   "raison": "comme l'autre « Fermer » de la même fenêtre : la fiche de facture sous la fenêtre n'est pas dessinée, la plus proche est celle-ci"
+  },
+  {
+   "page": "E23.1-fiche-facture-paiement-en-attente",
+   "index": 42,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "index": 38,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.1-fiche-facture-remboursement-a-noter",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.1-fiche-facture-trop-percu",
+   "index": 38,
+   "libelle": "Rembourser",
+   "cible": "E23.8-rembourser-prerempli-depuis-la-facture",
+   "raison": "« Rembourser » ouvre la fenêtre de E23.8 préremplie depuis le crédit (annotation de la page) : celle dessinée porte le crédit de 177,06 € d'un avoir sur la même facture et le même client, le trop-perçu étant de 118,04 € (même établissement, autres montants)"
+  },
+  {
+   "page": "E23.1-fiche-facture-trop-percu",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu du virement : la fenêtre de l'envoi dessinée sur une autre facture payée en ligne (même compte, autres données)"
+  },
+  {
+   "page": "E23.1-lien-de-paiement-refus-compte-non-branche",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.1-lien-de-paiement-refus-compte-non-branche",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E23.6-menu-etablissement-paiement-en-ligne",
+   "raison": "Vague C : la décision de la version 23 reste"
+  },
+  {
+   "page": "E23.1-lien-de-paiement-refus-compte-non-branche",
+   "index": 43,
+   "libelle": "Fermer",
+   "cible": "E23.6-menu-etablissement-paiement-en-ligne",
+   "raison": "Vague C : la décision de la version 23 reste"
+  },
+  {
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 41,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.1-lien-de-paiement-refus-devis",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.1-lien-de-paiement-refus-rien-a-payer",
+   "index": 38,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.1-lien-de-paiement-refus-rien-a-payer",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.1-message-envoye-payer-en-ligne",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "« Fermer » ferme la fenêtre : la fiche de la facture sous la fenêtre, état dessiné le plus proche (même facture, même compte), comme sur la page de départ"
+  },
+  {
+   "page": "E23.1-message-envoye-payer-en-ligne",
+   "index": 46,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "« Fermer » ferme la fenêtre : la fiche de la facture sous la fenêtre, état dessiné le plus proche (même facture, même compte), comme sur la page de départ"
+  },
+  {
+   "page": "E23.1-message-envoye-recu-de-paiement",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "« Fermer » ferme la fenêtre : la fiche de la facture sous la fenêtre, état dessiné le plus proche (même facture, même compte)"
+  },
+  {
+   "page": "E23.1-message-envoye-recu-de-paiement",
+   "index": 45,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-attente",
+   "raison": "« Fermer » ferme la fenêtre : la fiche de la facture sous la fenêtre, état dessiné le plus proche (même facture, même compte)"
+  },
+  {
+   "page": "E23.1-message-envoye-recu-paiement-en-ligne",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : même geste, même compte que sur la page de départ E23.1-fiche-facture-paiement-en-ligne-recu"
+  },
+  {
+   "page": "E23.1-message-envoye-recu-paiement-en-ligne",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "« Fermer » ferme la fenêtre : la fiche de la même facture payée en ligne, état dessiné le plus proche (même compte, sans la rangée du reçu envoyé de lui-même)"
+  },
+  {
+   "page": "E23.1-message-envoye-recu-paiement-en-ligne",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "« Fermer » ferme la fenêtre : la fiche de la même facture payée en ligne, état dessiné le plus proche (même compte, sans la rangée du reçu envoyé de lui-même)"
+  },
+  {
+   "page": "E23.2-modele-envoi-payer-en-ligne",
+   "index": 39,
+   "libelle": "Fermer",
+   "cible": "E23.3-facture-envoyer-par-e-mail-lien",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.2-modele-envoi-payer-en-ligne",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "E23.3-facture-envoyer-par-e-mail-lien",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.2-modele-relance-payer-en-ligne",
+   "index": 38,
+   "libelle": "Fermer",
+   "cible": "E23.3-facture-relancer-lien",
+   "raison": "l'aperçu du message de relance s'ouvre depuis la fenêtre « Relancer : joindre le lien de paiement » : c'est la page d'où l'on vient"
+  },
+  {
+   "page": "E23.2-modele-relance-payer-en-ligne",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E23.3-facture-relancer-lien",
+   "raison": "l'aperçu du message de relance s'ouvre depuis la fenêtre « Relancer : joindre le lien de paiement » : c'est la page d'où l'on vient"
+  },
+  {
+   "page": "E23.3-facture-envoyer-par-e-mail-lien",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E23.6-menu-etablissement-paiement-en-ligne",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.3-facture-envoyer-par-e-mail-lien",
+   "index": 43,
+   "libelle": "Annuler",
+   "cible": "E23.6-menu-etablissement-paiement-en-ligne",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.3-facture-relancer-lien",
+   "index": 40,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.3-facture-relancer-lien",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "comme « Fermer » de la même fenêtre « Relancer » : la fiche de facture sous la fenêtre n'est pas dessinée, la plus proche est celle-ci"
+  },
+  {
+   "page": "E23.6-menu-etablissement-paiement-en-ligne",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "E23.7-affecter-versement-du-prestataire-attente",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 30,
+   "libelle": "VERS-7Q2F-1202",
+   "cible": "E23.7-affecter-versement-du-prestataire-charge",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N23.7-banque-societe-apres-affectation-versement-strip",
+   "index": 43,
+   "libelle": "Contre-passer l’affectation",
+   "cible": "E23.1-fiche-facture-paiement-en-ligne-recu",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "E23.7-affecter-versement-du-prestataire-charge",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.7-affecter-versement-du-prestataire-choix",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "E23.7-banque-versements-du-prestataire",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.8-rembourser-paiement-en-ligne",
+   "index": 36,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-remboursement-a-noter",
+   "raison": "la fiche de l'avoir sous la fenêtre n'est pas dessinée dans la partie ; la fenêtre « Rembourser » s'ouvre aussi depuis la fiche de facture « remboursement à noter » : état dessiné le plus proche"
+  },
+  {
+   "page": "E23.8-rembourser-paiement-en-ligne",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "E23.1-fiche-facture-remboursement-a-noter",
+   "raison": "la fiche de l'avoir sous la fenêtre n'est pas dessinée dans la partie ; la fenêtre « Rembourser » s'ouvre aussi depuis la fiche de facture « remboursement à noter » : état dessiné le plus proche"
+  },
+  {
+   "page": "E23.8-rembourser-prerempli-depuis-la-facture",
+   "index": 33,
+   "libelle": "Fermer",
+   "cible": "E23.1-fiche-facture-remboursement-a-noter",
+   "raison": "la fenêtre « Rembourser » préremplie s'ouvre depuis « Noter le remboursement » de cette fiche de facture : c'est la page d'où l'on vient"
+  },
+  {
+   "page": "E23.8-rembourser-prerempli-depuis-la-facture",
+   "index": 35,
+   "libelle": "Annuler",
+   "cible": "E23.1-fiche-facture-remboursement-a-noter",
+   "raison": "fermer la fenêtre : l'état exact de la page dessous n'est pas dessiné, la page la plus proche (règle 4)"
+  },
+  {
+   "page": "E23.9-a-faire-etablissement-proprietaire",
+   "index": 49,
+   "libelle": "Voir",
+   "cible": "E23.1-fiche-facture-trop-percu",
+   "raison": "« Voir » ouvre la fiche de la facture à trop-perçu : la fiche dessinée (FAC-MTR-2027-000394, trop-perçu de 118,04 €), même établissement, autres données"
+  },
+  {
+   "page": "E23.9-a-faire-etablissement-responsable",
+   "index": 50,
+   "libelle": "Voir",
+   "cible": "E23.1-fiche-facture-trop-percu",
+   "raison": "« Voir » ouvre la fiche de la facture à trop-perçu : la fiche dessinée (FAC-MTR-2027-000394, trop-perçu de 118,04 €), même établissement, autres données"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 28,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 47,
+   "libelle": "Ventes 140",
+   "cible": "14:R14.1-journal-ventes",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-journal-clotures (#45) : journal « Ventes » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 48,
+   "libelle": "Achats 22",
+   "cible": "14:R14.1-case-close",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 49,
+   "libelle": "Encaissements 310",
+   "cible": "14:R14.1-journal-encaissements",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-journal-clotures (#47) : journal « Encaissements » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 50,
+   "libelle": "Clôtures de caisse 4",
+   "cible": "14:R14.1-journal-clotures",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-journal-clotures (#48) : journal « Clôtures de caisse » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 52,
+   "libelle": "Préparer le ZIP du mois",
+   "cible": "14:R14.1-zip-du-mois",
+   "raison": "W25 : « Préparer le ZIP du mois » ouvre la fenêtre de préparation du ZIP (F14.4) ; dessinée pour Paul R. (même côté : cabinet), au plus proche, comme sur les autres journaux."
+  },
+  {
+   "page": "R23.1-ventes-et-achats-clotures-paiement-en-ligne",
+   "index": 53,
+   "libelle": "Exporter",
+   "cible": "14:R14.1-export",
+   "raison": "W25 : « Exporter » ouvre la fenêtre d’export du journal (CSV ou XLSX) ; dessinée pour Paul R. (même côté : cabinet), au plus proche, comme sur les autres journaux."
+  },
+  {
+   "page": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne",
+   "index": 43,
+   "libelle": "Ventes 120",
+   "cible": "14:R14.1-journal-ventes",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-journal-encaissements (#42) : journal « Ventes » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne",
+   "index": 44,
+   "libelle": "Achats 14",
+   "cible": "14:R14.1-case-close",
+   "raison": "Vague C : la page visée est remplacée"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne",
+   "index": 45,
+   "libelle": "Encaissements 158",
+   "cible": "14:R14.1-journal-encaissements",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-journal-encaissements (#44) : journal « Encaissements » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "R23.1-ventes-et-achats-encaissements-paiement-en-ligne",
+   "index": 46,
+   "libelle": "Clôtures de caisse 26",
+   "cible": "14:R14.1-journal-clotures",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 14:R14.1-journal-encaissements (#45) : journal « Clôtures de caisse » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "18:F18.9-R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "La page dessinée pour ce geste"
+  },
+  {
+   "page": "R23.2-banque-versement-du-prestataire-a-affecter",
+   "index": 50,
+   "libelle": "Demander au client",
+   "cible": "15:N15.2-nouvelle-demande",
+   "raison": "W25 : « Demander au client » ouvre la fenêtre « Nouvelle demande au client » (partie 15), dessinée pour Claire D. (même côté : cabinet), au plus proche ; même cible que sur la banque d’Inès B."
+  },
+  {
+   "page": "N23.8-compte-de-la-societe-branche",
+   "index": 26,
+   "libelle": "Ouvrir",
+   "cible": "N23.12-compte-d-un-etablissement",
+   "raison": "même écran « Compte Stripe d'un établissement », dessiné pour Montreuil · Croix-de-Chavaux (même société, état connecté, autres données) : état dessiné le plus proche"
+  },
+  {
+   "page": "N23.8-fenetre-couper-le-compte-de-la-societe",
+   "index": 26,
+   "libelle": "Ouvrir",
+   "cible": "N23.12-compte-d-un-etablissement",
+   "raison": "même écran « Compte Stripe d'un établissement », dessiné pour Montreuil · Croix-de-Chavaux (même société, état connecté, autres données) : état dessiné le plus proche"
+  },
+  {
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 33,
+   "libelle": "Affecter",
+   "cible": "E23.7-affecter-versement-du-prestataire-choix",
+   "raison": "même fenêtre « Affecter une opération » d'un versement de Stripe, dessinée pour le versement du prestataire (même compte, autres montants) : état dessiné le plus proche"
+  },
+  {
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 34,
+   "libelle": "Affecter",
+   "cible": "E23.7-affecter-versement-du-prestataire-choix",
+   "raison": "même fenêtre « Affecter une opération » d'un versement de Stripe, dessinée pour le versement du prestataire (même compte, autres montants) : état dessiné le plus proche"
+  },
+  {
+   "page": "N23.10-banque-versement-du-compte-de-la-societe",
+   "index": 36,
+   "libelle": "Affecter",
+   "cible": "E23.7-affecter-versement-du-prestataire-choix",
+   "raison": "même fenêtre « Affecter une opération » d'un versement de Stripe, dessinée pour le versement du prestataire (même compte, autres montants) : état dessiné le plus proche"
+  },
+  {
+   "page": "N23.12-fenetre-couper-compte-compte-propre-etablissemen",
+   "index": 22,
+   "libelle": "Couper le compte",
+   "cible": "N23.12-fenetre-couper-compte-compte-propre-etablissemen-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N23.13-contre-passer-un-paiement-en-ligne",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "N23.13-contre-passer-un-paiement-en-ligne-fenetre",
+   "index": 39,
+   "libelle": "Voir le message envoyé",
+   "cible": "E23.1-message-envoye-recu-de-paiement",
+   "raison": "« Voir le message envoyé » sur l'envoi du reçu de paiement : la fenêtre de l'envoi dessinée sur la fiche de la facture de la page de départ (même compte, autre état de la facture)"
+  },
+  {
+   "page": "N23.5-integrations-administrateur",
+   "index": 3,
+   "libelle": "AB A. Bernard Administrateur de tous les établissements",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N23.5-integrations-proprietaire",
+   "index": 23,
+   "libelle": "Ouvrir",
+   "cible": "N23.12-compte-d-un-etablissement",
+   "raison": "même écran « Compte Stripe d'un établissement », dessiné pour Montreuil · Croix-de-Chavaux (même société, état connecté, autres données) : état dessiné le plus proche"
+  }
+ ]
+}

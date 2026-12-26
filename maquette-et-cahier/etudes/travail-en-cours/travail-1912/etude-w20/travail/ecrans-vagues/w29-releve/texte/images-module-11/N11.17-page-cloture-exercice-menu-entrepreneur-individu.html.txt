@@ -1,0 +1,43 @@
+Clôture de l'exercice · entrepreneur individuel au BNC · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Clôture de l'exercice : les six étapes de la clôture de 2027 d'EI Studio Marchal, vues par A. Marchal, propriétaire : la première est bloquée, car décembre n'est pas figé (comptabilite.md l. 19).
+Ajout · qui tient la comptabilité (le propriétaire, avec la double authentification) clôture l'exercice ; la clôture génère au journal AN de l'exercice suivant les à-nouveaux des comptes des classes 1 à 5 (comptabilite-cloture-banque-et-tresorerie.md l. 29).
+Ajout · la clôture est refusée tant que le compte 4711 n'est pas soldé (comptabilite-cloture-banque-et-tresorerie.md l. 40).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+AM A. Marchal Propriétaire · EI Studio Marchal
+ST STUDIO MARCHAL SIREN 009 245 630
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Comptabilité
+Tenue de l'exercice
+Écritures
+Grand livre
+Balance
+Lettrage
+Immobilisations
+Clôture de l'exercice
+Fichier des écritures
+Télécharger les documents
+Journal d'audit
+Clôture de l'exercice
+Décembre n'est pas figé.
+Exercice 2027
+En clôture
+Exercice du 01/01/2027 au 31/12/2027 · terminé le 31/12/2027
+Les six étapes
+1 Tous les mois figés, aucun brouillard Janvier à novembre 2027 sont figés ; décembre ne l'est pas. Bloquée Voir les écritures
+2 Toutes les opérations de banque affectées Le compte 4711 doit être soldé. À venir
+3 Travaux d'inventaire validés Stocks, factures non parvenues et à établir, charges constatées d'avance, dotations. À venir
+4 Balance contrôlée Totaux égaux colonne à colonne, égale aux écritures. À venir
+5 Comptes annuels arrêtés Bilan, compte de résultat et annexe. À venir
+6 Clôture : FEC et à-nouveaux Le FEC se produit, les à-nouveaux de 2028 s'écrivent au journal AN. À venir

@@ -1,0 +1,113 @@
+# Protocole de rigueur (prioritaire sur toutes les autres règles)
+
+Il prime sur la maquette, le cahier, `.claude/rules/` et les consignes de Laravel Boost. Le détail d'un point, rangé dans un thème avec le renvoi à son numéro, a la même priorité que lui. Les numéros 1 à 9 ne changent jamais.
+
+1. Jamais de raccourci : pas de `// ...`, de « reste inchangé », de TODO, de fonction vide ni de code incomplet. Chaque fichier écrit est complet.
+2. À chaque modification, vérifier l'isolation des sociétés et des établissements.
+   - Modèles : tout modèle de données d'un établissement utilise `BelongsToEtablissement`, tout modèle de données propre à une société `BelongsToSociete`.
+   - Requêtes : toute requête qui contourne `EtablissementScope` ou `SocieteScope` (`withoutGlobalScopes`, `DB::table`, requête brute, job, commande planifiée, route hors panneau) filtre explicitement par établissement ou par société.
+   - Règles `unique`/`exists` : limitées à l'établissement ou à la société, sauf les unicités voulues dans tout le logiciel (SIREN, SIRET réservé, identifiant de connexion, adresse e-mail de connexion d'un propriétaire), qu'aucun écran ni aucun message ne révèle à un tiers, hors les exceptions de `isolation-et-lectures.md`.
+   - Clés : en base, toute référence d'une table d'un établissement vers une autre table d'un établissement est une clé composée (etablissement_id, …) vers une unicité (etablissement_id, id) ; vers une fiche de sa société (un fournisseur), une clé composée (societe_id, …) vers une unicité (societe_id, id).
+   - Fiches : une action qui reçoit une fiche déjà chargée la relit avant toute écriture, un client ou un produit dans l'établissement actif, un fournisseur dans la société active.
+3. Tests : Claude ne lance aucun test sur sa machine. Chaque lot écrit les tests ciblés de tous les cas possibles de son travail : cas permis et refusés, limites de part et d'autre, isolation de chaque donnée et de chaque saisie (sociétés, établissements, comptes, clients d'un cabinet), concurrence (groupe `concurrence`) et chaque geste de chaque écran en navigateur (`tests/Browser`). La CI de GitHub les passe tous, complets et obligatoires, à chaque envoi. Avant le commit, seuls Pint et Larastan se lancent. Un lot n'est fait que quand sa CI est verte. Détail : `organisation-du-travail.md`.
+4. Si un test échoue dans la CI, corriger soi-même la cause et renvoyer jusqu'à ce que la CI soit verte. Ne jamais supprimer, affaiblir ou réécrire un test pour le faire passer. Si l'échec révèle une règle métier à trancher (calcul, arrondi, obligation légale), la soumettre à l'utilisateur au lieu de choisir.
+5. Avant chaque commit, lancer `vendor/bin/pint --dirty --format agent`.
+6. Semis : supprimé (décision de l'éditeur du 08/12/2026) ; aucun lot n'en recrée. La vérification de l'isolation de toute la base (`php artisan app:verifier-isolation`) reste, tenue à jour par chaque lot qui crée ou change une table. Détail : `developpement.md`.
+7. Types : jamais de `@var`, `@phpstan-var` ni `@psalm-var` ailleurs que devant la déclaration d'une propriété ou d'une constante, jamais de `@phpstan-ignore` ni de `ignoreErrors` : `php tests/Qualite/qualite.php seuils` les refuse et la CI échoue (« type donné en ligne par un commentaire »). Détail : `developpement.md`.
+8. Écrans et gestes : pas de maquette, hors la maquette du nouveau PILIQI, dont les écrans sont acceptés ; tout autre écran ne se code qu'une fois son image acceptée par l'éditeur. Un geste qui ne change que l'affichage n'appelle jamais le serveur. Chaque geste de chaque écran a son test en navigateur. Détail : `ecrans.md`, `organisation-du-travail.md`.
+9. Modèles des agents (paramètres `model` et `effort` de chaque agent) : ceux de `organisation-du-travail.md`. Fiscalité, finances et TVA : le code suit les lois en vigueur, cherchées sur Internet (Légifrance, BOFiP, impots.gouv.fr), et applique d'elles-mêmes, à leur date, les lois à venir déjà publiées.
+
+# Où sont les règles
+
+Au début de chaque session, lire la note de reprise (`git show origin/claude/pilotage-reprise:notes/REPRISE-2026-11-23.md`), puis `.claude/rules/organisation-du-travail.md` en entier ; au début de chaque lot, aussi `.claude/feuille-de-route.md` et `.claude/rules/nouveau-piliqi.md`.
+
+Les décisions de l'éditeur sont dans `.claude/rules/`, un fichier par thème (tableau ci-dessous), chargé de lui-même quand Claude lit, écrit ou modifie un fichier de son domaine.
+
+- Avant tout travail sur un thème (plan d'un lot, code, test, relecture, question de droit), lire aussi son fichier en entier, même si aucun fichier du domaine n'est encore ouvert, et le relire après un compactage. Son texte prime sur les rappels de ce fichier-ci.
+- Une règle s'y écrit courte et claire : la décision seule, sans la discussion qui l'a amenée (ni citation, ni heure, ni explication inutile), sans jamais perdre une règle. Une nouvelle décision de l'éditeur s'écrit dans le fichier de son thème, et dans les rappels ci-dessous si elle vaut partout. Ce fichier-ci reste un sommaire.
+- Un fichier de règles reste sous 40 000 caractères (`wc -m`), sinon il se partage en deux, le tableau et ses chemins (`paths`) mis à jour.
+- Les consignes de Laravel Boost (`laravel-boost/laravel-boost.md`) se chargent pour tout fichier PHP.
+
+| Le lire avant tout travail sur… | Fichier |
+|---|---|
+| Organisation, au début de chaque session et de chaque lot : agents, CI, commits, questions, notes, sauvegardes, comptes rendus | `organisation-du-travail.md` |
+| Le nouveau PILIQI : maquette, cahier, plan des lots | `nouveau-piliqi.md` |
+| Développement : repartir de zéro, semis, isolation de la base, types, vitesse, sécurité | `developpement.md` |
+| Isolation : lectures permises hors portée (hors l'espace de la société et les cabinets), unicités voulues dans tout le logiciel, liens secrets sans unicité | `isolation-et-lectures.md` |
+| Isolation, suite : lectures permises aux cabinets et entre cabinets et sociétés (espace du cabinet, « Mon cabinet », liens) | `isolation-cabinets.md` |
+| Isolation, suite : lectures permises dans l'espace de la société (« Société », téléchargements par période, chiffres clés, charges, crédit de TVA) | `isolation-espace-de-la-societe.md` |
+| Comptes et équipe : rôles, autorisations, inscription du propriétaire, transmission de la propriété | `comptes-et-equipe.md` |
+| Connexion et sécurité des comptes : identifiant, connexion, double authentification, sessions et appareils, mots de passe, profil, postes reconnus, accès perdu, alertes de sécurité | `connexion-et-securite.md` |
+| Société et établissements : SIREN et SIRET, territoires, régime de TVA, réglages communs, activités, suspension, fermeture, cession | `societe-et-etablissements.md` |
+| Activités de l'établissement et limites connues, suite de « Société et établissements » | `activites-et-limites.md` |
+| Inscription et vérification de la société : courrier recommandé, validation, propriétaire, contrôle de chaque établissement au répertoire Sirene, type et code d'activité | `inscription-et-verification.md` |
+| Cabinets d'expertise comptable et expert-comptable déclaré | `cabinets.md` |
+| Le cabinet hors des établissements de son client, suite de « Cabinets d'expertise comptable » | `cabinet-hors-des-etablissements.md` |
+| Autres missions du cabinet : paie et DSN, approbation des comptes et décisions des associés, dividendes, estimation de l'impôt sur les sociétés, foyer fiscal, conseil et déclarations complémentaires | `missions-du-cabinet.md` |
+| Équipe et dossiers du cabinet : membres, qualités, responsable du dispositif, rôles d'un dossier, signataire, vigilance et sa conservation, dossiers, établissement de facturation | `equipe-du-cabinet.md` |
+| Échanges entre le comptable et la société : messagerie, demandes de documents, questions du dossier, dépôts et leur retrait, échanges « Paie », avis et relances, échanges de l'expert-comptable déclaré, conservation, copie à la fin du lien | `echanges-cabinet-client.md` |
+| Production comptable du cabinet : comptabilité d'un dossier, mois figés, propositions de la « Tenue par mon cabinet », FEC d'un dossier, recettes et dépenses d'un BNC, honoraires du cabinet, échéances d'un dossier, livrables de fin d'exercice | `production-comptable-du-cabinet.md` |
+| Démonstration publique : la maquette | `demonstration.md` |
+| Clients, produits, fournisseurs | `catalogue.md` |
+| Documents de vente : mentions, PDF, date de la livraison ou de la prestation, acomptes, ticket transformé en facture | `documents-de-vente.md` |
+| Devis : états, envoi et lien, réponse du client, rétractation, devis de dépannage, devis signé hors de l'établissement, transformation | `devis.md` |
+| Prix et TVA des ventes : calcul, taux, remises, barème et seuil de revente à perte, éco-contribution et copie privée | `prix-et-tva.md` |
+| Prix et TVA des achats : montants de la facture du fournisseur, escompte, TVA non récupérable, TVA de l'avoir fournisseur | `prix-et-tva-des-achats.md` |
+| Hébergement (taxe de séjour, son état et son reversement, hébergements), réservation non honorée, chantiers (situations, retenue de garantie, avenants, réception, opposition, mention de certification, attestation d'assurance décennale), location (dépôts de garantie, moyen de transport) | `hebergement-chantiers-location.md` |
+| Territoires (DOM, Guyane, Mayotte, Saint-Martin et sa TGCA, Saint-Barthélemy, Saint-Pierre-et-Miquelon) et ventes hors de France | `territoires-et-ventes-hors-de-france.md` |
+| Paiements et avoirs, demandes répétées | `paiements-et-avoirs.md` |
+| Demandes répétées, suite de « Paiements et avoirs » : jeton unique lié au contenu de la demande, liste des gestes qui le portent, journal d'audit de ces gestes | `demandes-repetees.md` |
+| Abonnements : formule et prix, établissements comptés, factures de PILIQI et leur TVA, paiement de l'abonnement, impayé et suspension, résiliation, réactivation, changement de prix | `abonnements.md` |
+| Abonnements, suite : les quatre formules et leurs fonctions, options (établissements, comptes, factures en plus), forfait, factures comptées et alertes, changement de formule, ce que cache une baisse, prix gardés, paiement à l'année ; ses lignes remplacent celles d'« Abonnements » qu'elles nomment | `abonnements-formules.md` |
+| Vendeurs, « À faire », graphiques du tableau de bord | `tableau-de-bord.md` |
+| Achats et stock | `achats-et-stock.md` |
+| Livre de police et objets d'occasion : déclaration préalable, rachats, numéro d'ordre, consultations et présentation du livre, dépôt-vente, produit d'occasion | `livre-de-police-et-occasion.md` |
+| Comptabilité de la société : comptabilité générale, écritures, journaux, clôture, comptes annuels, FEC | `comptabilite.md` |
+| Charges, prorata, report et crédit de TVA | `charges-et-tva.md` |
+| Déclaration de TVA : message de la TVA, page « TVA », déclaration de TVA (CA3) | `declaration-de-tva.md` |
+| TVA d'une période, exigibilité et répartition des encaissements, régimes de TVA, rythme de la CA3, fin du régime simplifié | `tva-exigible-et-regimes.md` |
+| Caisse sécurisée et clôtures, conservation et effacements | `caisse-et-clotures.md` |
+| Facture électronique et e-reporting (SUPER PDP) | `facture-electronique.md` |
+| Écrans : maquette et images, gestes, pages de refus et d'erreur du serveur, menu du compte, cloche et cartes, en-têtes de sécurité, langue, accessibilité, traceurs du navigateur | `ecrans.md` |
+| API et webhooks : jetons, ressources et forme de l'API v1, limites, journaux, webhooks et leurs envois, lectures permises hors portée (si l'éditeur accepte l'API) | `api-et-webhooks.md` |
+| Intégrations et paiement en ligne : compte chez le prestataire, lien de paiement, notifications, contestations, versements, services extérieurs non acceptés (si l'éditeur accepte le prestataire) | `integrations-et-paiement-en-ligne.md` |
+| E-mails, journal d'audit, téléchargement des documents par période, fichiers reçus | `emails-audit-fichiers.md` |
+| Données personnelles : demandes des personnes, ce que fait chaque droit, export d'une personne, limitation, demande reçue par l'éditeur, contrat de sous-traitance et sous-traitants, registres, violation côté société, données protégées, effacement au bout des dix ans, départ, délégué | `donnees-personnelles.md` |
+| Administration de l'éditeur : opérateurs, journal de l'éditeur, accès aux données d'une société, récupération et transfert forcé, suspension par l'éditeur, procédures à l'écran, statistiques, journaux du système, sécurité de son espace, maintenances | `administration-de-l-editeur.md` |
+| Outillage : paquets, versions, base PostgreSQL, heures et fuseaux, tests, déploiement | `outillage.md` |
+
+# Règles du projet
+
+## Produit
+
+- Logiciel indépendant (SaaS) vendu à des entreprises — sociétés ou entrepreneurs individuels, un SIREN chacune, appelées « sociétés » dans le logiciel — pour leurs établissements (un SIRET chacun), chacune du type choisi à son inscription, « Entreprise » ou « Cabinet d'expertise comptable », chacun de ses établissements avec les activités qu'il coche : son créateur en est l'éditeur, il n'a ni société ni établissement. Un cabinet d'expertise comptable y est une société de type « Cabinet d'expertise comptable », qui a, comme toute société, au moins un établissement, où il facture ses honoraires, et qui suit ses clients sans jamais ouvrir leurs établissements (voir « Cabinets d'expertise comptable »).
+- Chaque société est strictement isolée des autres, et dans une société chaque établissement est strictement isolé ; les seules lectures hors de l'établissement ou de la société courants sont celles de `isolation-et-lectures.md`, à relire avant toute requête qui contourne un scope.
+- Aucun écran ni aucun message du panneau d'un établissement ne laisse deviner qu'il existe d'autres établissements de la société ni d'autres sociétés : ni nom, ni nombre, ni identifiant, ni refus qui révélerait qu'une donnée appartient à un autre établissement ou à une autre société ; une ligne ne s'y désigne jamais par son `id`, seulement par son uuid (`isolation-et-lectures.md`).
+
+## Décisions de l'éditeur
+
+Règles métier tranchées par l'éditeur : elles s'appliquent à tout le code.
+
+### Rappels qui valent partout (le texte du thème prime)
+
+- Vocabulaire (décision du 07/12/2026) : PILIQI parle d'établissements, jamais de magasins (`societe-et-etablissements.md`).
+- Le propriétaire ne vend que dans les établissements où il a coché « Je vends moi-même ici » (`comptes-et-equipe.md`, `cabinets.md`).
+- Une facture émise ne change plus jamais et se corrige par un avoir, que le vendeur laisse en crédit ou rembourse dans le mode qu'il choisit, PILIQI notant le remboursement sans faire aucune opération de banque (décision de l'éditeur du 12/12/2026) ; ni une société, ni un établissement, ni une fiche ne se suppriment (`documents-de-vente.md`, `paiements-et-avoirs.md`, `societe-et-etablissements.md`, `catalogue.md`).
+- Toute vente (ticket, facture, avoir ou devis) se calcule une seule fois, ligne par ligne (`prix-et-tva.md`, `hebergement-chantiers-location.md`, `territoires-et-ventes-hors-de-france.md`).
+- Les montants se calculent en centimes entiers, et rien d'enregistré ne se recalcule, hors les exceptions de leur thème (`charges-et-tva.md`, `declaration-de-tva.md`, `tva-exigible-et-regimes.md`, `prix-et-tva.md`, `hebergement-chantiers-location.md`, `prix-et-tva-des-achats.md`, `territoires-et-ventes-hors-de-france.md`).
+- Une ligne « Sur place » d'un établissement « Restauration » est une prestation de services (`prix-et-tva.md`, `tva-exigible-et-regimes.md`).
+- Un produit suivi en stock naît seulement de la validation d'une facture d'achat, d'un inventaire d'ouverture ou du livre de police (`achats-et-stock.md`, `livre-de-police-et-occasion.md`).
+- Aucune opération commerciale réelle avant la validation de la société, ni avant le choix du régime de TVA là où il se choisit (`societe-et-etablissements.md`, `tva-exigible-et-regimes.md`, `territoires-et-ventes-hors-de-france.md`).
+- Le calendrier d'un établissement est celui de son territoire ; ticket Z, conservation de 10 ans et effacements : `caisse-et-clotures.md`.
+- Chaque émission, vente à la caisse, émission de devis et autre geste de la liste de `paiements-et-avoirs.md` porte un jeton unique, lié au contenu de la demande.
+- Une erreur métier s'affiche partout en alerte claire, en français, jamais en erreur technique (`ecrans.md`).
+- Les instants s'enregistrent, se comparent et se calculent en UTC ; PHP 8.5 et PostgreSQL 18 seulement (`outillage.md`).
+- Vitesse (décision du 09/12/2026) : aucun écran ne lit plus que ce qu'il montre ; graphiques et chiffres clés lisent des tables de totaux, jamais tous les documents (`developpement.md`).
+
+## Feuille de route
+
+Le développeur (Claude) mène le projet en autonomie jusqu'à un logiciel prêt pour la production. Chaque étape suit le protocole de rigueur, puis : relecture adversariale, commit, push, CI verte. Cocher une étape seulement quand elle est terminée.
+
+- Les étapes dans leur ordre, avec ce qui est fait, sont dans `.claude/feuille-de-route.md` : à lire au début de chaque lot ; c'est là qu'une étape se coche.
+- La maquette ne sert qu'aux écrans, avec des données fictives fixes ; sa base dans le navigateur, ses tests et les cahiers 6 et 7 sont arrêtés ; les règles s'écrivent une seule fois, dans `.claude/rules/` ; la maquette se complète avant le code : étude de ce qui manque à chaque partie, écrans manquants dessinés, écrans déjà dans `maquette-et-cahier/` gardés tels quels, chacun analysé et seulement complété d'une fonctionnalité qui manque, hors ceux de l'espace du cabinet, qui se modernisent (décision du 10/12/2026), chaque image acceptée par l'éditeur (décisions du 09/12/2026). Aucun code de PILIQI ne s'écrit avant que l'éditeur dise « commence à créer le code » ; ensuite le code suit le plan, lot par lot. Le protocole de rigueur prime sur les règles, qui priment sur les documents de travail du cahier ; une contradiction, ou un point qu'aucune règle ne tranche, se soumet à l'éditeur (`nouveau-piliqi.md`).
+- Rien ne reste seulement sur la machine : `notes/installation/sauvegarder.sh` à la fin de chaque tour (`organisation-du-travail.md`).

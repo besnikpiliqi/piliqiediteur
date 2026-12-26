@@ -1,0 +1,28 @@
+Bon de livraison
+Annotation de maquette · ne se code pas
+Nouvel écran · bon de livraison imprimé (aperçu du navigateur) ; état “rempli”
+Ajout · nouvel écran : bon de livraison imprimé (aperçu du navigateur) ; état « rempli » ; à 390 px : aperçu réduit (documents-de-vente.md l. 129 et l. 19)
+Changé · « Facture FAC-MTR-2027-000391 » → « Bon de livraison » ; Retiré · le reste de la facture FAC-MTR-2027-000391 (« Opérateur Mobile Exemple », statut, échéance, prix, TVA, totaux, règlement) : le bon de FAC-MTR-2027-000394 ne porte que les biens et leurs quantités (documents-de-vente.md l. 129 ; donnees-fixes-des-images.md l. 184)
+Ajout · textes de cet état : « Bon de livraison » ; « SAS Nettoyage Pro Est » ; « 34 rue du Commerce, 93100 Montreuil » ; « Facture FAC-MTR-2027-000394 du 19/11/2027 » ; « Câble USB-C 1 m » ; « Coque silicone iPhone 15 » ; « Reçu le » ; « Nom » ; « Signature » (documents-de-vente.md l. 129 et l. 19)
+Bon de livraison
+Mobile Express · Montreuil · Croix-de-Chavaux
+Client
+SAS Nettoyage Pro Est
+Adresse de livraison
+34 rue du Commerce, 93100 Montreuil
+Document d'origine
+Facture FAC-MTR-2027-000394 du 19/11/2027
+Biens livrés
+Référence
+Article
+Quantité
+CAB-USBC1
+Câble USB-C 1 m
+10
+COQ-IP15
+Coque silicone iPhone 15
+8
+Reçu le
+Nom
+Signature
+Bon de livraison · sans valeur de facture Page 1 sur 1

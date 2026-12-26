@@ -1,0 +1,76 @@
+Postes reconnus · établissement suspendu
+Annotation de maquette · ne se code pas
+Ajout · l'équipe de l'établissement se gère encore : « Retirer » et « Reconnaître ce navigateur » restent.
+Q13 , choix par défaut a : « Retirer » reste toujours permis ; « Reconnaître ce navigateur » ne se montre que là où l'équipe de l'établissement se gère encore (suspension, fermeture temporaire, résiliation), jamais dans un établissement cédé ou fermé pour cessation.
+A10 · le bandeau de lecture seule est celui du panneau ; le texte « suspendu » est écrit sur le modèle de « cédé » et « fermé » (voir LISEZMOI).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CF C. Ferrand Propriétaire · SAS Maison Ferrand
+LY Lyon · Les Halles MAISON FERRAND · LYO
+Tableau de bord
+La société
+Ventes
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Postes reconnus
+Un compte dont le mot de passe est encore son identifiant ne s'ouvre que sur un poste reconnu de l'établissement.
+i
+Sur un poste reconnu, un compte de l'établissement dont le mot de passe est encore son identifiant peut s'ouvrir.
+« Rester connecté » et « Ne plus demander le code » n'y sont jamais proposés.
+Seuls le propriétaire et les responsables de l'établissement reconnaissent et retirent un poste. Chacun voit dans son profil les postes qui le concernent.
+Reconnaître ce navigateur
+Cet établissement est suspendu : il est en lecture seule. La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Comptoir arrière Actif
+M. Joseph
+28/01/2027
+02/12/2027
+—
+Retirer
+Caisse 1 Actif
+M. Joseph
+08/01/2027
+03/12/2027
+—
+Retirer
+Ordinateur du bureau Retiré d'office
+M. Joseph
+15/09/2026
+20/10/2026
+Le 20/11/2027 par PILIQI
+Ancienne tablette Retiré
+C. Ferrand
+08/01/2027
+29/06/2027
+Le 30/06/2027 par C. Ferrand
+Affichage de 1 à 4 sur 4 résultats

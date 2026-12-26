@@ -1,0 +1,4696 @@
+[
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-6",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-vide.html",
+  "cible": "2c:PR3-reconnaitre-refus-vide",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-6",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-10",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-6",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-bulle",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-7",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-bulle",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-vide.html",
+  "cible": "2c:PR3-reconnaitre-refus-vide",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-7",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-10",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-bulle",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-7",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-deja-pris",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-8",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-deja-pris",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-deja-pris.html",
+  "cible": "2c:PR3-reconnaitre-refus-deja-pris",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-8",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-8",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-deja-pris",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-8",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-long",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-9",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-long",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-long.html",
+  "cible": "2c:PR3-reconnaitre-refus-long",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-9",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-9",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-long",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-9",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-vide",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-10",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-vide",
+  "rang": 1,
+  "libelle": "Reconnaître",
+  "href": "PR3-reconnaitre-refus-vide.html",
+  "cible": "2c:PR3-reconnaitre-refus-vide",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-10",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-10",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR3-reconnaitre-refus-vide",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-10",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-11",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-11",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-11",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-ce-navigateur",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-12",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-ce-navigateur",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-12",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-ce-navigateur",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-12",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-deja-retire",
+  "rang": 0,
+  "libelle": "",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-deja-retire",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "PR4-retirer-deja-retire.html",
+  "cible": "2c:PR4-retirer-deja-retire",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-13",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "2c",
+  "page": "PR4-retirer-deja-retire",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "PR1-postes-reconnus-responsable.html",
+  "cible": "2c:PR1-postes-reconnus-responsable",
+  "clic": "ok",
+  "avant": "/essai.html#p-2c-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-2c-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.12-charges-fournisseur-de-la-societe",
+  "rang": 0,
+  "libelle": "",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-68",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.12-charges-fournisseur-de-la-societe",
+  "rang": 1,
+  "libelle": "Enregistrer (à valider par le comptable)",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-68",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.12-charges-fournisseur-de-la-societe",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-68",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "F4.12-charges-aide-du-fournisseur",
+  "rang": 0,
+  "libelle": "",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-77",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "F4.12-charges-aide-du-fournisseur",
+  "rang": 1,
+  "libelle": "Enregistrer (à valider par le comptable)",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-77",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "F4.12-charges-aide-du-fournisseur",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-77",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+  "rang": 0,
+  "libelle": "Annuler",
+  "href": "E4.13-101-comptes-portee-et-autorisations-de-societe.html",
+  "cible": "04:E4.13-101-comptes-portee-et-autorisations-de-societe",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-83",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-04-83",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "04",
+  "page": "E4.13-101-comptes-portee-et-autorisations-de-societe",
+  "rang": 1,
+  "libelle": "Enregistrer",
+  "href": "N4.13-fiche-administrateur-apres-enregistrement-sa-por.html",
+  "cible": "04:N4.13-fiche-administrateur-apres-enregistrement-sa-por",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-83",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-04-82",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-retirer-le-lien-confirmation",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-101",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-99",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-retirer-le-lien-confirmation",
+  "rang": 1,
+  "libelle": "Confirmer",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-101",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-99",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-retirer-le-lien-confirmation",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-101",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-99",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.2-fiche-devis-brouillon.html",
+  "cible": "07:E7.2-fiche-devis-brouillon",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-103",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-98",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+  "rang": 1,
+  "libelle": "Aperçu",
+  "href": "N7.3-modele-envoi-d-un-devis.html",
+  "cible": "07:N7.3-modele-envoi-d-un-devis",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-103",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-26",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+  "rang": 2,
+  "libelle": "Envoyer",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-103",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-99",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E7.2-fiche-devis-brouillon.html",
+  "cible": "07:E7.2-fiche-devis-brouillon",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-103",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-98",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.2-fiche-devis-brouillon.html",
+  "cible": "07:E7.2-fiche-devis-brouillon",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-104",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-98",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+  "rang": 1,
+  "libelle": "Envoyer",
+  "href": "E7.2-fiche-devis-envoye-envois.html",
+  "cible": "07:E7.2-fiche-devis-envoye-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-104",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-99",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.2-devis-envoyer-par-e-mail-message-trop-long",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.2-fiche-devis-brouillon.html",
+  "cible": "07:E7.2-fiche-devis-brouillon",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-104",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-98",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-refuse-sept-jours",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-123",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-122",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-refuse-sept-jours",
+  "rang": 1,
+  "libelle": "Encaisser",
+  "href": "E7.6-facture-encaisser-refuse-sept-jours.html",
+  "cible": "07:E7.6-facture-encaisser-refuse-sept-jours",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-123",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-123",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-refuse-sept-jours",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-123",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-122",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-intervention-urgente",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-124",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-122",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-intervention-urgente",
+  "rang": 1,
+  "libelle": "Encaisser",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-124",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-125",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-encaisser-intervention-urgente",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-124",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-122",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-126",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-125",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+  "rang": 1,
+  "libelle": "Aperçu",
+  "href": "N7.3-modele-envoi-d-une-facture.html",
+  "cible": "07:N7.3-modele-envoi-d-une-facture",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-126",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-29",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+  "rang": 2,
+  "libelle": "Envoyer",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-126",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-125",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-par-e-mail-premier-envoi",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-126",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-125",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-prefere-le-papier",
+  "rang": 0,
+  "libelle": "",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-127",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-122",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-prefere-le-papier",
+  "rang": 1,
+  "libelle": "Envoyer",
+  "href": "E7.6-fiche-facture-envois.html",
+  "cible": "07:E7.6-fiche-facture-envois",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-127",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-125",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "07",
+  "page": "E7.6-facture-envoyer-prefere-le-papier",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E7.6-fiche-facture-devis-signe-hors-etablissement.html",
+  "cible": "07:E7.6-fiche-facture-devis-signe-hors-etablissement",
+  "clic": "ok",
+  "avant": "/essai.html#p-07-127",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-07-122",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 1,
+  "libelle": "Ajouter une mention",
+  "href": "E12.1-mention-correction.html",
+  "cible": "12:E12.1-mention-correction",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 2,
+  "libelle": "Fermer",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 3,
+  "libelle": "Imprimer le bon de rachat",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-fiche-rachat",
+  "rang": 4,
+  "libelle": "Imprimer l’étiquette",
+  "href": "E12.1-etiquette.html",
+  "cible": "12:E12.1-etiquette",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-2",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-4",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-presenter-le-livre",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-7",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-presenter-le-livre",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-7",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.1-nouveau-rachat-personne-morale",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "C12.1-ligne-du-livre.html",
+  "cible": "12:C12.1-ligne-du-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-14",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-achat",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-15",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-reprise",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-16",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-don",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-nouveau-rachat-don.html",
+  "cible": "12:E12.1-nouveau-rachat-don",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-17",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat-mineur.html",
+  "cible": "12:E12.1-bon-de-rachat-mineur",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-24",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-mineur",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-nouveau-rachat-mineur.html",
+  "cible": "12:E12.1-nouveau-rachat-mineur",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-18",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-18",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-matiere",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-nouveau-rachat-matiere.html",
+  "cible": "12:E12.1-nouveau-rachat-matiere",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-19",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-19",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-rachat-etat-neuf",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-20",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-21",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-21",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-21",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot",
+  "rang": 3,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-21",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot-estimation",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-22",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot-estimation",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-22",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot-estimation",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-22",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.1-nouveau-depot-estimation",
+  "rang": 3,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-nouveau-depot-estimation.html",
+  "cible": "12:E12.1-nouveau-depot-estimation",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-22",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-22",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise",
+  "rang": 0,
+  "libelle": "",
+  "href": "../06/E6.3-fiche-facture-acomptes-deduits.html",
+  "cible": "06:E6.3-fiche-facture-acomptes-deduits",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-57",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-06-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise",
+  "rang": 1,
+  "libelle": "Encaisser",
+  "href": "../06/F6.16-fiche-facture-numero-du-recu.html",
+  "cible": "06:F6.16-fiche-facture-numero-du-recu",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-57",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-06-136",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../06/E6.3-fiche-facture-acomptes-deduits.html",
+  "cible": "06:E6.3-fiche-facture-acomptes-deduits",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-57",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-06-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise-deja-utilisee",
+  "rang": 0,
+  "libelle": "",
+  "href": "../06/E6.3-fiche-facture-acomptes-deduits.html",
+  "cible": "06:E6.3-fiche-facture-acomptes-deduits",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-58",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-06-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise-deja-utilisee",
+  "rang": 1,
+  "libelle": "Encaisser",
+  "href": "E12.6-facture-reprise-deja-utilisee.html",
+  "cible": "12:E12.6-facture-reprise-deja-utilisee",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-58",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-58",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "E12.6-facture-reprise-deja-utilisee",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../06/E6.3-fiche-facture-acomptes-deduits.html",
+  "cible": "06:E6.3-fiche-facture-acomptes-deduits",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-58",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-06-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.8-fiche-d-un-rachat",
+  "rang": 0,
+  "libelle": "",
+  "href": "F12.1-controle-du-cabinet.html",
+  "cible": "12:F12.1-controle-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-68",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-69",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.8-fiche-d-un-rachat",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "F12.1-controle-du-cabinet.html",
+  "cible": "12:F12.1-controle-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-68",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-69",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "C12.8-fiche-d-un-rachat",
+  "rang": 2,
+  "libelle": "Imprimer le bon de rachat",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-68",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.1-fiche-controle",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-70",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.1-fiche-controle",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-70",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.1-fiche-controle",
+  "rang": 2,
+  "libelle": "Imprimer le bon de rachat",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-70",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-copie-de-la-piece",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-72",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-fiche-et-bon",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-73",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-fiche-et-bon",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-73",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.3-fiche-et-bon",
+  "rang": 2,
+  "libelle": "Imprimer le bon de rachat",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-73",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.4-imei",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "F12.4-imei.html",
+  "cible": "12:F12.4-imei",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-74",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-74",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-75",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-75",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-75",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-75",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.5-plafond-du-lot",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "F12.5-plafond-du-lot.html",
+  "cible": "12:F12.5-plafond-du-lot",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-75",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-75",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-76",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-76",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-76",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-76",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-partage-du-prix",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-76",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 0,
+  "libelle": "",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-77",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 1,
+  "libelle": "Ajouter un objet au lot",
+  "href": "F12.6-partage-du-prix.html",
+  "cible": "12:F12.6-partage-du-prix",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-77",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-76",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 2,
+  "libelle": "Voir et imprimer le bon",
+  "href": "E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-77",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E12.1-livre.html",
+  "cible": "12:E12.1-livre",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-77",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "12",
+  "page": "F12.6-lot-heterogene",
+  "rang": 4,
+  "libelle": "Inscrire le rachat",
+  "href": "E12.1-fin-inscription.html",
+  "cible": "12:E12.1-fin-inscription",
+  "clic": "ok",
+  "avant": "/essai.html#p-12-77",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20",
+  "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+  "rang": 0,
+  "libelle": "",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20-31",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20",
+  "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+  "rang": 1,
+  "libelle": "Enregistrer (à valider par le comptable)",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20-31",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20",
+  "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20-31",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20b",
+  "page": "F20b.1-F4.12-charges-aide-du-fournisseur-pieces",
+  "rang": 0,
+  "libelle": "",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20b-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20b",
+  "page": "F20b.1-F4.12-charges-aide-du-fournisseur-pieces",
+  "rang": 1,
+  "libelle": "Enregistrer (à valider par le comptable)",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20b-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "20b",
+  "page": "F20b.1-F4.12-charges-aide-du-fournisseur-pieces",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../10/E10.1-charges-entete-et-tva-du-mois.html",
+  "cible": "10:E10.1-charges-entete-et-tva-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-20b-13",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-61",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "21",
+  "page": "N21.1-cloture-livre-police-etablissement",
+  "rang": 0,
+  "libelle": "Clore le livre",
+  "href": "../22/N21b.3-cloture-livre-police-etablissement-confirmation-apres.html",
+  "cible": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "clic": "ok",
+  "avant": "/essai.html#p-21-19",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-22-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "rang": 0,
+  "libelle": "",
+  "href": "F21b.3-livre-de-police-phrase-du-cabinet.html",
+  "cible": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-4",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-22-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "rang": 1,
+  "libelle": "Annuler",
+  "href": "F21b.3-livre-de-police-phrase-du-cabinet.html",
+  "cible": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-4",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-22-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-cloture-livre-police-etablissement-confirmation",
+  "rang": 2,
+  "libelle": "Clore le livre",
+  "href": "N21b.3-cloture-livre-police-etablissement-confirmation-apres.html",
+  "cible": "22:N21b.3-cloture-livre-police-etablissement-confirmation-apres",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-4",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-22-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "rang": 0,
+  "libelle": "",
+  "href": "F21b.3-livre-de-police-phrase-du-cabinet.html",
+  "cible": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-6",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-22-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "22",
+  "page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph",
+  "rang": 1,
+  "libelle": "Fermer",
+  "href": "F21b.3-livre-de-police-phrase-du-cabinet.html",
+  "cible": "22:F21b.3-livre-de-police-phrase-du-cabinet",
+  "clic": "ok",
+  "avant": "/essai.html#p-22-6",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-22-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-envoyer-par-e-mail-lien",
+  "rang": 0,
+  "libelle": "",
+  "href": "E23.6-menu-etablissement-paiement-en-ligne.html",
+  "cible": "23:E23.6-menu-etablissement-paiement-en-ligne",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-23-20",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-envoyer-par-e-mail-lien",
+  "rang": 1,
+  "libelle": "Aperçu",
+  "href": "E23.2-modele-envoi-payer-en-ligne.html",
+  "cible": "23:E23.2-modele-envoi-payer-en-ligne",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-23-15",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-envoyer-par-e-mail-lien",
+  "rang": 2,
+  "libelle": "Envoyer",
+  "href": "E23.1-fiche-facture-paiement-en-attente.html",
+  "cible": "23:E23.1-fiche-facture-paiement-en-attente",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-23-5",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-envoyer-par-e-mail-lien",
+  "rang": 3,
+  "libelle": "Annuler",
+  "href": "E23.6-menu-etablissement-paiement-en-ligne.html",
+  "cible": "23:E23.6-menu-etablissement-paiement-en-ligne",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-17",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-23-20",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-relancer-lien",
+  "rang": 0,
+  "libelle": "",
+  "href": "E23.1-fiche-facture-paiement-en-ligne-recu.html",
+  "cible": "23:E23.1-fiche-facture-paiement-en-ligne-recu",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-18",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-23-6",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-relancer-lien",
+  "rang": 1,
+  "libelle": "Relancer",
+  "href": "N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance.html",
+  "cible": "23:N23.3-fiche-facture-fac-mtr-2027-000391-apres-relance",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-18",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-23-19",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "23",
+  "page": "E23.3-facture-relancer-lien",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E23.1-fiche-facture-paiement-en-ligne-recu.html",
+  "cible": "23:E23.1-fiche-facture-paiement-en-ligne-recu",
+  "clic": "ok",
+  "avant": "/essai.html#p-23-18",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-23-6",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "24",
+  "page": "C12-autorisations-hors-abonnement",
+  "rang": 0,
+  "libelle": "",
+  "href": "../1/B-equipe.html",
+  "cible": "1:B-equipe",
+  "clic": "ok",
+  "avant": "/essai.html#p-24-155",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-1-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "24",
+  "page": "C12-autorisations-hors-abonnement",
+  "rang": 1,
+  "libelle": "Enregistrer",
+  "href": "../1/B-equipe.html",
+  "cible": "1:B-equipe",
+  "clic": "ok",
+  "avant": "/essai.html#p-24-155",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-1-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "24",
+  "page": "C12-autorisations-hors-abonnement",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "../1/B-equipe.html",
+  "cible": "1:B-equipe",
+  "clic": "ok",
+  "avant": "/essai.html#p-24-155",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-1-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-s-haddad-proprietaire",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.2-menu-du-compte-societe-informations-legales.html",
+  "cible": "26:E26.2-menu-du-compte-societe-informations-legales",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-6",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.8-la-societe-lyon.html",
+  "cible": "26:E26.8-la-societe-lyon",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-27",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 1,
+  "libelle": "Tableau de bord Lyon · Les Halles",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 2,
+  "libelle": "Charges de l’établissement Lyon · Les Halles",
+  "href": "../10/E10.2-charges-etablissement-ferme.html",
+  "cible": "10:E10.2-charges-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-10-75",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 3,
+  "libelle": "La société Lyon · Les Halles",
+  "href": "E26.8-la-societe-lyon.html",
+  "cible": "26:E26.8-la-societe-lyon",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-27",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 4,
+  "libelle": "Caisse Ventes · Lyon · Les Halles",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-82",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 5,
+  "libelle": "Clients Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-clients-telephone.html",
+  "cible": "26:E26.5-liste-clients-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-11",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 6,
+  "libelle": "Devis Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-devis-telephone.html",
+  "cible": "26:E26.5-liste-devis-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-13",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 7,
+  "libelle": "Factures Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-factures-telephone.html",
+  "cible": "26:E26.5-liste-factures-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-15",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 8,
+  "libelle": "Avoirs Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-avoirs-telephone.html",
+  "cible": "26:E26.5-liste-avoirs-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-10",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 9,
+  "libelle": "Paiements Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-paiements-telephone.html",
+  "cible": "26:E26.5-liste-paiements-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-19",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 10,
+  "libelle": "Les caisses Ventes · Lyon · Les Halles",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-82",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 11,
+  "libelle": "Clôtures de caisse Ventes · Lyon · Les Halles",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-82",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-m-joseph-responsable",
+  "rang": 12,
+  "libelle": "E-reporting Ventes · Lyon · Les Halles",
+  "href": "E26.5-liste-ereporting-telephone.html",
+  "cible": "26:E26.5-liste-ereporting-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-29",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-14",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.8-la-societe-vincennes.html",
+  "cible": "26:E26.8-la-societe-vincennes",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-32",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 1,
+  "libelle": "Tableau de bord Vincennes · Château",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 2,
+  "libelle": "La société Vincennes · Château",
+  "href": "E26.8-la-societe-vincennes.html",
+  "cible": "26:E26.8-la-societe-vincennes",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-32",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 3,
+  "libelle": "Caisse Ventes · Vincennes · Château",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-82",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 4,
+  "libelle": "Clients Ventes · Vincennes · Château",
+  "href": "E26.5-liste-clients-telephone.html",
+  "cible": "26:E26.5-liste-clients-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-11",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 5,
+  "libelle": "Devis Ventes · Vincennes · Château",
+  "href": "E26.5-liste-devis-telephone.html",
+  "cible": "26:E26.5-liste-devis-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-13",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 6,
+  "libelle": "Factures Ventes · Vincennes · Château",
+  "href": "E26.5-liste-factures-telephone.html",
+  "cible": "26:E26.5-liste-factures-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-15",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 7,
+  "libelle": "Avoirs Ventes · Vincennes · Château",
+  "href": "E26.5-liste-avoirs-telephone.html",
+  "cible": "26:E26.5-liste-avoirs-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-10",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 8,
+  "libelle": "Paiements Ventes · Vincennes · Château",
+  "href": "E26.5-liste-paiements-telephone.html",
+  "cible": "26:E26.5-liste-paiements-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-19",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 9,
+  "libelle": "Ma caisse Ventes · Vincennes · Château",
+  "href": "../12/F12.9-caisse.html",
+  "cible": "12:F12.9-caisse",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-82",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 10,
+  "libelle": "Produits Catalogue · Vincennes · Château",
+  "href": "E26.5-liste-produits-telephone.html",
+  "cible": "26:E26.5-liste-produits-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-22",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 11,
+  "libelle": "Services Catalogue · Vincennes · Château",
+  "href": "E26.5-liste-services-telephone.html",
+  "cible": "26:E26.5-liste-services-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-25",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.8-palette-ctrl-k-ouverte-vue-t-girard-vendeur-vinc",
+  "rang": 12,
+  "libelle": "Livre de police Occasions · Vincennes · Château",
+  "href": "E26.5-liste-police-telephone.html",
+  "cible": "26:E26.5-liste-police-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-20",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.10-photo-de-l-objet-telephone",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.5-liste-police-telephone.html",
+  "cible": "26:E26.5-liste-police-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-36",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-20",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.10-photo-de-l-objet-telephone",
+  "rang": 1,
+  "libelle": "Voir et imprimer le bon",
+  "href": "../12/E12.1-bon-de-rachat.html",
+  "cible": "12:E12.1-bon-de-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-36",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-23",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.10-photo-de-l-objet-telephone",
+  "rang": 2,
+  "libelle": "Annuler",
+  "href": "E26.5-liste-police-telephone.html",
+  "cible": "26:E26.5-liste-police-telephone",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-36",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-20",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.10-photo-de-l-objet-telephone",
+  "rang": 3,
+  "libelle": "Inscrire le rachat",
+  "href": "../12/E12.1-fiche-rachat.html",
+  "cible": "12:E12.1-fiche-rachat",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-36",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-12-2",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.2-dossier-fiche-echeance-maison-ferrand.html",
+  "cible": "26:F26.2-dossier-fiche-echeance-maison-ferrand",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-37",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 1,
+  "libelle": "Accueil Cabinet Exemple",
+  "href": "../26b/F26.22-R13.1-accueil-proprietaire.html",
+  "cible": "26b:F26.22-R13.1-accueil-proprietaire",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26b-6",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 2,
+  "libelle": "Portefeuille Cabinet Exemple",
+  "href": "../13/N13.6-portefeuille-proprietaire.html",
+  "cible": "13:N13.6-portefeuille-proprietaire",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-13-95",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 3,
+  "libelle": "Juridique Cabinet Exemple",
+  "href": "../18/R18.3-juridique-associe-unique-dirigeant.html",
+  "cible": "18:R18.3-juridique-associe-unique-dirigeant",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-18-34",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 4,
+  "libelle": "Échéancier Cabinet Exemple",
+  "href": "../17/R17.5-echeancier-etats-et-natures.html",
+  "cible": "17:R17.5-echeancier-etats-et-natures",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-17-69",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c",
+  "rang": 5,
+  "libelle": "Messagerie Cabinet Exemple",
+  "href": "../15/R15.3-messagerie.html",
+  "cible": "15:R15.3-messagerie",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-38",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-15-17",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.2-fiche-chef-de-mission-atelier-morel.html",
+  "cible": "26:F26.2-fiche-chef-de-mission-atelier-morel",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-43",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-40",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 0,
+  "libelle": "",
+  "href": "../26b/F26.22-F26.2-fiche-collaboratrice-troc-multimedia.html",
+  "cible": "26b:F26.22-F26.2-fiche-collaboratrice-troc-multimedia",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-45",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26b-3",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 1,
+  "libelle": "Accueil Cabinet Exemple",
+  "href": "../13/R13.1-accueil-sans-dossier.html",
+  "cible": "13:R13.1-accueil-sans-dossier",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-45",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-13-8",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 2,
+  "libelle": "Portefeuille Cabinet Exemple",
+  "href": "../16/N16.1-portefeuille-cabinet-entree-menu.html",
+  "cible": "16:N16.1-portefeuille-cabinet-entree-menu",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-45",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-16-1",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 3,
+  "libelle": "Échéancier Cabinet Exemple",
+  "href": "../17/R17.5-echeancier-etats-et-natures.html",
+  "cible": "17:R17.5-echeancier-etats-et-natures",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-45",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-17-69",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 4,
+  "libelle": "Messagerie Cabinet Exemple",
+  "href": "../15/R15.3-messagerie.html",
+  "cible": "15:R15.3-messagerie",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-45",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-15-17",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet",
+  "rang": 5,
+  "libelle": "Veille et mises à jour Cabinet · Cabinet Exemple",
+  "href": "../03/E3.4-veille-du-cabinet-versions.html",
+  "cible": "03:E3.4-veille-du-cabinet-versions",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-45",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-03-67",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.11-palette-aucun-resultat",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-47",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.11-palette-ouverte",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-48",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "E26.11-palette-saisie",
+  "rang": 0,
+  "libelle": "",
+  "href": "E26.1-menu-du-compte-etablissement-ferme.html",
+  "cible": "26:E26.1-menu-du-compte-etablissement-ferme",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-49",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-0",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.20-palette-ctrl-k-ouverte-vue-fontaine-administrate",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.20-menu-du-compte-panneau-administrateur.html",
+  "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-71",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-51",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 0,
+  "libelle": "",
+  "href": "F26.21-deconnexion-espace-de-l-editeur.html",
+  "cible": "26:F26.21-deconnexion-espace-de-l-editeur",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-87",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 1,
+  "libelle": "Tableau de bord Espace de l’éditeur",
+  "href": "../25/N25.2-tableau-de-bord-administrateur.html",
+  "cible": "25:N25.2-tableau-de-bord-administrateur",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-30",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 2,
+  "libelle": "Sociétés Espace de l’éditeur",
+  "href": "../25/N25.3-societes-liste.html",
+  "cible": "25:N25.3-societes-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-34",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 3,
+  "libelle": "À traiter Espace de l’éditeur",
+  "href": "../25/N25.7-a-traiter-gestes-a-approuver.html",
+  "cible": "25:N25.7-a-traiter-gestes-a-approuver",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-58",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 4,
+  "libelle": "Récupérations Espace de l’éditeur",
+  "href": "../25/N25.9-recuperations-liste.html",
+  "cible": "25:N25.9-recuperations-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-115",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 5,
+  "libelle": "Ouvertures Espace de l’éditeur",
+  "href": "../25/N25.11-ouvertures-liste.html",
+  "cible": "25:N25.11-ouvertures-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-135",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 6,
+  "libelle": "Abonnements Espace de l’éditeur",
+  "href": "../25/N25.16-vue-du-mois.html",
+  "cible": "25:N25.16-vue-du-mois",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-170",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 7,
+  "libelle": "Attestations Espace de l’éditeur",
+  "href": "../25/N25.15-attestations-liste.html",
+  "cible": "25:N25.15-attestations-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-162",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 8,
+  "libelle": "Violations et demandes Espace de l’éditeur",
+  "href": "../25/N25.17-demandes-liste.html",
+  "cible": "25:N25.17-demandes-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-177",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 9,
+  "libelle": "Journal de l’éditeur Espace de l’éditeur",
+  "href": "../25/N25.12-journal-liste.html",
+  "cible": "25:N25.12-journal-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-147",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 10,
+  "libelle": "Opérateurs Espace de l’éditeur",
+  "href": "../25/N25.14-operateurs-liste.html",
+  "cible": "25:N25.14-operateurs-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-158",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 11,
+  "libelle": "Journaux du système Espace de l’éditeur",
+  "href": "../25/N25.13-journaux-liste.html",
+  "cible": "25:N25.13-journaux-liste",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-148",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.21-palette-ctrl-k-ouverte-vue-operateur-editeur",
+  "rang": 12,
+  "libelle": "Statistiques Espace de l’éditeur",
+  "href": "../25/N25.18-statistiques-jour.html",
+  "cible": "25:N25.18-statistiques-jour",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-91",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-25-181",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "voile",
+  "partie": "26",
+  "page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable",
+  "rang": 0,
+  "libelle": "",
+  "href": "N26.2-maintenance-bandeau-etablissement-outre-mer.html",
+  "cible": "26:N26.2-maintenance-bandeau-etablissement-outre-mer",
+  "clic": "ok",
+  "avant": "/essai.html#p-26-113",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-26-108",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok"
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 0,
+  "libelle": "Tableau de bordMontreuil · Croix-de-Chavaux",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-04-34",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 1,
+  "libelle": "Charges de l’établissementMontreuil · Croix-de-Chavaux",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-04-34",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "04",
+  "page": "E4.1-clients-exporter-importer-et-statut",
+  "rang": 2,
+  "libelle": "La sociétéMontreuil · Croix-de-Chavaux",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-04-34",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-04-34",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 0,
+  "libelle": "Tableau de bordMOBILE EXPRESS",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-11-152",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-11-152",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 1,
+  "libelle": "Mon expert-comptableMOBILE EXPRESS",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-11-152",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-11-152",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ },
+ {
+  "sorte": "palette",
+  "partie": "11",
+  "page": "E11.1-tableau-de-bord-du-proprietaire",
+  "rang": 2,
+  "libelle": "ComptesMOBILE EXPRESS",
+  "element": "bouton affichage",
+  "clic": "ok",
+  "avant": "/essai.html#p-11-152",
+  "apres": {
+   "chemin": "/essai.html",
+   "hash": "#p-11-152",
+   "bulle": ""
+  },
+  "documents": [],
+  "http": [],
+  "erreurs_js": [],
+  "verdict": "ok (geste, reste dans la maquette)"
+ }
+]

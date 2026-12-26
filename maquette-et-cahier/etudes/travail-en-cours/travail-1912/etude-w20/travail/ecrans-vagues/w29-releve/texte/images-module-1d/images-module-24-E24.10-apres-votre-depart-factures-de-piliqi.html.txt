@@ -1,0 +1,60 @@
+Après votre départ : les factures de PILIQI
+Annotation de maquette · ne se code pas
+Ajout · Page « Après votre départ » de la société résiliée, vue par J. Masson, propriétaire : les factures de PILIQI et ce qui retarde « Effacer maintenant ».
+Q24.1, Q24.4 et Q24.5 , en attente de l'éditeur : le prix, le prestataire d'encaissement et la plateforme montrés ici sont des exemples ; le code attend son accord.
+Ajout · section « Factures de PILIQI » : « Vos factures d'abonnement restent téléchargeables ici ; l'éditeur les garde dix ans. » (abonnements.md l. 48).
+Ajout · si un reste est dû : « Votre export et votre attestation ne dépendent pas de ce paiement. » (abonnements.md l. 75).
+Ajout · sous « Effacer maintenant », tant que la réception continue : « Possible quand votre nouvelle plateforme agréée reçoit vos factures, ou à partir du 15/11/2028. » (donnees-personnelles.md l. 51 ; caisse-et-clotures.md l. 147).
+D7 · les pièces de l'éditeur se gardent dix ans, même après « Effacer maintenant » (caisse-et-clotures.md l. 143).
+Données fixes · Troc Multimédia (J. Masson), résiliée le 15/11/2027, est la société de N21.8 ; sa dernière facture couvre 15 jours : 24,50 € HT, 4,90 € de TVA, 29,40 € TTC ; la série et le numéro sont inventés.
+Correction proposée · menu de l'espace de la société selon la règle de « Mon cabinet » : l'écran ne change pas, seul son menu. Elle s'applique, sauf si vous dites non.
+Changé · le groupe « Avec votre cabinet », sa marque « proposé » et sa note « Ces écrans n'existent pas encore… » devient le groupe « Mon cabinet », sans marque ni note, avec les entrées que la règle lui donne, dans son ordre : il s'ouvre au propriétaire et, en lecture, à l'administrateur de tous les établissements d'une société liée (ecrans.md l. 103 ; cabinets.md l. 83 ; isolation-cabinets.md l. 49 ; QM23, option a).
+Retiré · « À faire » du groupe : ce qui reste à faire se rassemble dans l'« À faire » du tableau de bord (tableau-de-bord.md l. 31 ; QM24, option a).
+Retiré · « Banque » et « Trésorerie » du groupe : elles ne sont que dans « Finances » (ecrans.md l. 103).
+Retiré · « Registres et occasions » du groupe : l'entrée devient « Stock et occasions », hors de « Mon cabinet », après « Fournisseurs », pour qui lit le livre de police, jamais le cabinet lié (ecrans.md l. 103 ; isolation-espace-de-la-societe.md l. 46 ; QM27, option a).
+Données fixes · l'en-tête « J. Masson Propriétaire · Troc Multimédia » devient « J. Masson Propriétaire · SARL Troc Multimédia », infobulle de l'avatar comprise, comme N21.8-effacer-maintenant et les autres pages de J. Masson ; le texte de la page ne change pas (nouveau-piliqi.md l. 34).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · « 50,40 € TTC restent dus » ; facture T5N9XW2K7QDV4M8R-000011 : la Complète et 1 compte en plus, du 01 au 15/11/2027, 42,00 € HT (abonnements-formules.md l. 49, l. 53)
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+JM J. Masson Propriétaire · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Après votre départ
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Après votre départ
+Troc Multimédia
+Résiliée · conservation légale. Votre société a résilié son abonnement le 15/11/2027 : elle se lit encore, mais aucune vente ne s'y fait plus.
+Export complet
+Prêt · l'export complet a été préparé le 02/12/2027.
+Télécharger l'export complet
+Factures de PILIQI
+Vos factures d'abonnement restent téléchargeables ici ; l'éditeur les garde dix ans.
+50,40 € TTC restent dus · facture T5N9XW2K7QDV4M8R-000011 du 01/12/2027, échéance le 15/12/2027. Votre export et votre attestation ne dépendent pas de ce paiement.
+Régler maintenant Voir les factures de PILIQI
+Après votre départ
+Choisissez ce que devient votre société dans PILIQI. Le choix s'inscrit au journal de l'éditeur.
+[CHAMP ] Garder jusqu'aux délais légaux (choix par défaut) · chaque donnée reste jusqu'au terme que la loi lui donne : documents et comptabilité dix ans, pièces de paie dix ans, identité du livre de police dix ans après l'inscription.
+[CHAMP ] Effacer maintenant · votre instruction écrite : toutes les données de votre activité s'effacent aussitôt ; il ne reste que la ligne de la société et de ses établissements (SIREN, SIRET, codes, dates d'inscription, de résiliation et d'effacement) et les pièces propres de PILIQI. Possible quand votre nouvelle plateforme agréée reçoit vos factures, ou à partir du 15/11/2028 : PILIQI reçoit vos factures jusque-là.
+Enregistrer mon choix

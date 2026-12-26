@@ -1,0 +1,180 @@
+{'menu hors': 329, 'main': 286, 'même bouton': 113, 'menu partie': 105}
+35 main contenu Suspendre page N13.2-suspension-personne-expert-comptable-declare-con | 13:E13.2-ajouter-une-personne#21
+16 main contenu Invitations et demandes hors 24:N24.14-dossiers-invitation-en-attente | 13:R13.1-accueil-proprietaire-etapes-depliees#73
+14 main contenu Enregistrer page F13.19-code-avant-enregistrer-et-fin-du-lien | 13:E13.2-ajouter-une-personne#30
+14 main contenu Déclarer un autre expert-comptable page E13.2-declarer-un-autre-expert-comptable | 13:E13.2-ajouter-une-personne#31
+13 main contenu Remplacer page E13.2-ajouter-une-personne | 13:N13.2-reintegration-personne-retiree-expert-comptable#19
+12 main contenu Retirer page N13.2-retrait-personne-expert-comptable-declare-confir | 13:E13.2-ajouter-une-personne#22
+8 main contenu Retirer page N26.22-retrait-invitation-ou-demande-rattachement-envoy | 26b:N16.10-refus-demande-lien-dr-k#35
+7 main contenu Télécharger affichage  | 17:E17.2-mission-et-honoraires-lettre-signee-par-les-deux-#44
+7 main contenu ⋯ affichage  | 26:WC3-nouveau-client-depuis-un-dossier#40
+6 main contenu Ajouter des honoraires page WC7-ajouter-des-honoraires | 17:N17.5-honoraires-a-facturer-liste#33
+5 main fenetre Fermer affichage  | 13:WC5-noter-le-refus-de-la-mission#52
+5 main contenu Autorisations affichage  | 26:WC2-equipe-de-l-etablissement-du-cabinet#26
+4 main contenu Ajouter un palier affichage  | 05:E5.9-prix-de-vente#33
+4 main contenu Retirer le palier 4 affichage  | 05:E5.9-prix-de-vente#37
+4 main contenu Retirer le palier 5 affichage  | 05:E5.9-prix-de-vente#38
+4 main contenu Retirer le palier 6 affichage  | 05:E5.9-prix-de-vente#39
+4 main contenu Retirer le palier 7 affichage  | 05:E5.9-prix-de-vente#40
+4 main contenu Essayer le barème affichage  | 05:E5.9-prix-de-vente-lecture-seule#33
+4 main contenu Préciser et émettre page N17.5-honoraires-emettre-une-facture | 17:N17.5-honoraires-a-facturer-liste#43
+4 main contenu Télécharger le PDF affichage  | 24:N24.1-fenetre-resilier-abonnement-cabinet-exemple#35
+3 main contenu Dossiers hors 26b:F26.22-R13.3-dossiers-proprietaire | 11:N11.1-fenetre-contre-passer-l-affectation-expert-compta#33
+3 main contenu Faire vérifier votre inscription à l’Ord hors 2d:VC4-ordre-a-declarer | 13:R13.1-accueil-cabinet-non-actif#26
+3 main contenu Suspendre affichage  | 13:N13.2-suspension-personne-expert-comptable-declare-con#21
+3 main fenetre Annuler affichage  | 13:WC5-noter-le-refus-de-la-mission#53
+3 main contenu Annuler affichage  | 24:WC12-date-du-depart-la-ou-un-lien-naitrait#7
+2 main contenu Lire la lettre page N17.7-lecture-pdf-lettre-mission-version-2 | 17:E17.2-mission-et-honoraires-lettre-signee-par-les-deux-#43
+2 main fenetre Enregistrer affichage  | 26:WC2-equipe-de-l-etablissement-du-cabinet#33
+1 main contenu Essayer le barème page E5.9-essai-arrondi-au-dessus | 05:E5.9-prix-de-vente#41
+1 main contenu Enregistrer hors 13:F13.19-code-avant-enregistrer-et-fin-du-lien | 09:E9.14-liaison-et-partage-facture-electronique#19
+1 main contenu Mettre fin au lien hors 13:E13.2-fin-du-lien | 09:E9.14-liaison-et-partage-facture-electronique#20
+1 main contenu Déclarer un autre expert-comptable hors 13:E13.2-declarer-un-autre-expert-comptable | 09:E9.14-liaison-et-partage-facture-electronique#21
+1 main contenu L’inviter à créer son espace hors 13:E13.2-inviter-votre-expert-comptable | 09:E9.14-liaison-et-partage-facture-electronique#22
+1 main fenetre Reprendre l’identité légale affichage  | 09:R9.4-identification-du-client-vigilance#44
+1 main contenu Remplacer affichage  | 13:E13.2-ajouter-une-personne#19
+1 main fenetre Remplacer page E13.2-cabinet-comptable-expert-comptable-declare | 13:E13.2-ajouter-une-personne#35
+1 main contenu Retirer affichage  | 13:N13.2-retrait-personne-expert-comptable-declare-confir#22
+1 main fenetre Retirer Yann G. page N13.2-retrait-personne-expert-comptable-declare-confir-apres | 13:N13.2-retrait-personne-expert-comptable-declare-confir#36
+1 main contenu Refuser la mission affichage  | 13:WC5-noter-le-refus-de-la-mission#51
+1 main fenetre Refuser la mission affichage  | 13:WC5-noter-le-refus-de-la-mission#54
+1 main contenu Mon dossier affichage  | 14:E14.4-identite-en-lecture-seule#12
+1 main contenu Noter la CA3 affichage  | 14:N14.3-bonjour-expert-comptable#16
+1 main contenu Ouvrir « Échanges » page E15.3-090-messages | 15:E15.7-075-administrateur#32
+1 main contenu Choisir la catégorie affichage  | 16:R16.4-recettes-et-depenses#42
+1 main contenu Toutes les opérations de 2027 affichage  | 16:R16.4-recettes-et-depenses#46
+1 main contenu Préciser et émettre affichage  | 17:N17.5-honoraires-emettre-une-facture#43
+1 main fenetre Préciser et émettre page N17.5-honoraires-facturer-apres-emission-cinq-factures | 17:N17.5-honoraires-emettre-une-facture#51
+1 main contenu Déposer une ancienne lettre papier affichage  | 17:N17.6-lettre-de-mission-deposer-hors-de-piliqi#41
+1 main contenu Ajouter des honoraires affichage  | 17:WC7-ajouter-des-honoraires#33
+1 main fenetre Ajouter les honoraires page N17.5-honoraires-a-facturer-liste | 17:WC7-ajouter-des-honoraires#52
+1 main contenu Factures hors 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-facture | 17:WC9-repartir-une-provision-non-imputee#24
+1 main contenu Répartir la provision affichage  | 17:WC9-repartir-une-provision-non-imputee#25
+1 main contenu Envoyer par e-mail affichage  | 17:WC9-repartir-une-provision-non-imputee#27
+1 main contenu Avoir a_dessiner Avoir d’une facture d’honoraires du cabinet | 17:WC9-repartir-une-provision-non-imputee#28
+1 main fenetre Noter la répartition affichage  | 17:WC9-repartir-une-provision-non-imputee#31
+1 main contenu Noter la fin de la relation hors 26b:N26.22-noter-date-fin-relation-avec-client | 18:R18.1-onglets-lien-termine-paie-0731-claire-d#38
+1 main contenu Rattacher à un autre dossier page WC6-foyer-fiscal-changer-le-dossier-de-rattachement | 18:N18.7-foyer-fiscal-fiche#39
+1 main contenu Échéances page N18.7-foyer-fiscal-echeances-et-notes | 18:WC6-foyer-fiscal-changer-le-dossier-de-rattachement#37
+1 main contenu Rattacher à un autre dossier affichage  | 18:WC6-foyer-fiscal-changer-le-dossier-de-rattachement#39
+1 main contenu Lire la lettre hors 17:N17.7-lecture-pdf-lettre-mission-version-2 | 1c:images-module-17-N17.7-lettre-de-mission-lecture-par-un#37
+1 main contenu Revenir à la facture page N23.3-page-publique-a-payer | 23:N23.4-retour-refuse#0
+1 main fenetre Accepter hors 13:R13.3-dossier-equipe-proposee | 24:R24.1-dossiers-invitations-envoyees-qui-paie#41
+1 main contenu Quitter PILIQI affichage  | 24:N24.1-fenetre-resilier-abonnement-cabinet-exemple#37
+1 main fenetre Quitter PILIQI page N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres | 24:N24.1-fenetre-resilier-abonnement-cabinet-exemple#40
+1 main contenu Annuler le départ page N24.1-abonnement-cabinet-espace-du-cabinet | 24:N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres#35
+1 main contenu Quitter PILIQI page N24.1-fenetre-resilier-abonnement-cabinet-exemple | 24:N24.1-abonnement-cabinet-espace-du-cabinet#37
+1 main contenu Refuser l’invitation affichage  | 24:WC12-date-du-depart-la-ou-un-lien-naitrait#2
+1 main contenu Continuer affichage  | 24:WC12-date-du-depart-la-ou-un-lien-naitrait#3
+1 main contenu Accepter en ajustant affichage  | 24:WC12-date-du-depart-la-ou-un-lien-naitrait#5
+1 main contenu Ajouter « Votre comptable » affichage  | 24:WC12-date-du-depart-la-ou-un-lien-naitrait#8
+1 main contenu Désigner ce cabinet affichage  | 24:WC12-date-du-depart-la-ou-un-lien-naitrait#10
+1 main contenu Voir les factures de PILIQI page N24.1-onglet-factures-piliqi-cabinet-exemple | 24:WC13-reactivation-refusee-depart-en-cours#37
+1 main contenu Nouvelle facture a_dessiner Nouvelle facture d’honoraires du cabinet | 26:N26.1-panneau-etablissement-cabinet-ou-il-facture-ses#24
+1 main contenu Nouvelle facture N a_dessiner Nouvelle facture d’honoraires du cabinet | 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-factu#12
+1 main contenu Voir FAC-CAB-2027-000294 a_dessiner Fiche d’une facture d’honoraires du cabinet | 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-factu#25
+1 main contenu Voir FAC-CAB-2027-000293 a_dessiner Fiche d’une facture d’honoraires du cabinet | 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-factu#26
+1 main contenu Voir FAC-CAB-2027-000292 a_dessiner Fiche d’une facture d’honoraires du cabinet | 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-factu#27
+1 main contenu Voir FAC-CAB-2027-000291 a_dessiner Fiche d’une facture d’honoraires du cabinet | 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-factu#28
+1 main contenu Voir FAC-CAB-2027-000290 a_dessiner Fiche d’une facture d’honoraires du cabinet | 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-factu#29
+1 main contenu Voir FAC-CAB-2027-000289 a_dessiner Fiche d’une facture d’honoraires du cabinet | 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-factu#30
+1 main contenu Voir FAC-CAB-2027-000268 a_dessiner Fiche d’une facture d’honoraires du cabinet | 26:WC1-etablissement-du-cabinet-vu-par-un-membre-qui-factu#31
+1 main contenu Nom affichage  | 26:WC2-equipe-de-l-etablissement-du-cabinet#24
+1 main contenu Identifiant affichage  | 26:WC2-equipe-de-l-etablissement-du-cabinet#25
+1 main contenu Nouveau client N affichage  | 26:WC3-nouveau-client-depuis-un-dossier#24
+1 main contenu Tous 7 affichage  | 26:WC3-nouveau-client-depuis-un-dossier#29
+1 main contenu Particuliers 0 affichage  | 26:WC3-nouveau-client-depuis-un-dossier#30
+1 main contenu Professionnels 7 affichage  | 26:WC3-nouveau-client-depuis-un-dossier#31
+1 main contenu Colonnes affichage  | 26:WC3-nouveau-client-depuis-un-dossier#32
+1 main contenu Client ↑ affichage  | 26:WC3-nouveau-client-depuis-un-dossier#33
+1 main contenu À encaisser ↕ affichage  | 26:WC3-nouveau-client-depuis-un-dossier#34
+1 main contenu Solde créditeur ↕ affichage  | 26:WC3-nouveau-client-depuis-un-dossier#35
+1 main contenu Dernier achat ↕ affichage  | 26:WC3-nouveau-client-depuis-un-dossier#36
+1 main contenu SAS Atelier Morel hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#37
+1 main contenu Voir SAS Atelier Morel hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#38
+1 main contenu Modifier SAS Atelier Morel hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#39
+1 main contenu SARL Café Rivoli hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#41
+1 main contenu Voir SARL Café Rivoli hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#42
+1 main contenu Modifier SARL Café Rivoli hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#43
+1 main contenu SARL Hôtel des Tilleuls hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#45
+1 main contenu Voir SARL Hôtel des Tilleuls hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#46
+1 main contenu Modifier SARL Hôtel des Tilleuls hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#47
+1 main contenu SAS Lebrun Mobile hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#49
+1 main contenu Voir SAS Lebrun Mobile hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#50
+1 main contenu Modifier SAS Lebrun Mobile hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#51
+1 main contenu SAS Maison Ferrand hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#53
+1 main contenu Voir SAS Maison Ferrand hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#54
+1 main contenu Modifier SAS Maison Ferrand hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#55
+1 main contenu SAS Mobile Express hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#57
+1 main contenu Voir SAS Mobile Express hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#58
+1 main contenu Modifier SAS Mobile Express hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#59
+1 main contenu SARL Troc Multimédia hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#61
+1 main contenu Voir SARL Troc Multimédia hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#62
+1 main contenu Modifier SARL Troc Multimédia hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#63
+1 main fenetre Fermer hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#65
+1 main fenetre Annuler hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#66
+1 main fenetre Créer la fiche hors 04:E4.3-fiche-client-reprendre-l-identite | 26:WC3-nouveau-client-depuis-un-dossier#67
+1 main contenu Factures affichage  | 26:WC4-facture-refusee-client-non-lie#24
+1 main contenu Supprimer affichage  | 26:WC4-facture-refusee-client-non-lie#25
+1 main contenu Télécharger l’export complet affichage  | 2d:VC6-cabinet-resilie#32
+1 main contenu Réactiver hors 24:WC13-reactivation-refusee-depart-en-cours | 2d:VC6-cabinet-resilie#33
+1 main contenu Enregistrer mon choix affichage  | 2d:VC6-cabinet-resilie#34
+11 même bouton contenu Écritures page R16.5-ecritures-brouillards | 16:N16.1-dossier-troc-multimedia-vu-pr-paul-r#34
+10 même bouton contenu Ouvrir page R18.2-paie-et-dsn-dsn-a-deposer | 18:F18.2-R15.2-a-faire-du-cabinet#67
+8 même bouton contenu Ouvrir hors 18:R18.2-paie-et-dsn-dsn-deposee | 26:R26.1-menu-du-compte-du-cabinet-informations-legales#69
+6 même bouton contenu Retirer hors 26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy | 13:R13.3-inviter-limite-du-jour#35
+5 même bouton contenu Ouvrir page F14.11a-R18.2-paie-et-dsn-dsn-a-deposer | 26b:F26.22-R13.1-accueil-proprietaire#67
+4 même bouton contenu Dossiers hors 26b:F26.22-R13.3-dossiers-proprietaire | 14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob#33
+4 même bouton contenu Ouvrir hors 16:R16.3-pieces-tenue-par-mon-cabinet | 26b:F26.22-R13.2-accueil-chef-de-mission#36
+3 même bouton contenu Envoyer un nouveau lien page N13.2-nouveau-lien-envoye-personne-expert-comptable-de | 13:N13.2-fenetre-corriger-adresse-personne-invitee-expert#21
+3 même bouton contenu Suspendre page N13.2-reactivation-personne-expert-comptable-declare-c-apres | 13:E13.2-inviter-votre-expert-comptable#21
+3 même bouton contenu Déposer une décision signée page N18.3-societe-deposer-une-decision | 18:E18.2-apercu-document-juridique-depose-societe#45
+3 même bouton contenu Inviter un client hors 13:R13.3-inviter-sur-piliqi | 18:F18.2-R15.2-a-faire-du-cabinet#33
+3 même bouton contenu 2 charges à valider hors 14:R14.2-charges-collaboratrice | 18:F18.2-R15.2-a-faire-du-cabinet#92
+3 même bouton contenu Indiquer mon crédit de TVA hors 17:N17.1-saisie-ou-modification-credit-tva-societe-son-pr | 18:F18.14-E17.1-declarations-accord-donne-et-prelevement-p#43
+2 même bouton contenu Accepter page R13.3-dossier-equipe-proposee | 13:R13.3-inviter-limite-du-jour#33
+2 même bouton contenu Modifier les réglages page E18.4-associes-et-dividendes-reglages-et-decisions | 18:E18.2-apercu-document-juridique-depose-societe#43
+2 même bouton contenu Retirer page F26.22-N13.3-retirer-un-membre | 26b:N26.22-retrait-invitation-ou-demande-rattachement-envoy#36
+1 même bouton contenu Ouvrir hors 18:R18.2-paie-et-dsn-dsn-a-deposer | 13:R13.1-accueil-cabinet-suspendu#35
+1 même bouton contenu Ouvrir hors 16:R16.1-synthese-tenue-par-mon-cabinet | 13:R13.1-accueil-proprietaire-etapes-depliees#72
+1 même bouton contenu Inviter un client page R13.3-inviter-sur-piliqi | 13:R13.3-inviter-limite-du-jour#32
+1 même bouton contenu Refuser hors 15:R15.1-echanges-du-dossier | 13:R13.3-inviter-limite-du-jour#34
+1 même bouton fenetre Afficher le mot de passe affichage  | 13:R13.3-inviter-limite-du-jour#39
+1 même bouton fenetre Annuler hors 26b:F26.22-R13.3-dossiers-proprietaire | 13:R13.3-inviter-limite-du-jour#40
+1 même bouton fenetre Envoyer l’invitation hors 26b:F26.22-R13.3-dossiers-proprietaire | 13:R13.3-inviter-limite-du-jour#41
+1 même bouton contenu Inviter un client affichage  | 13:R13.3-inviter-sur-piliqi#32
+1 même bouton contenu Refuser hors 26b:N16.10-refus-demande-lien-dr-k-apres | 13:R13.3-inviter-sur-piliqi#34
+1 même bouton contenu Réactiver affichage  | 13:N13.2-suspension-personne-expert-comptable-declare-con-#20
+1 même bouton contenu Envoyer un nouveau lien affichage  | 13:N13.2-nouveau-lien-envoye-personne-expert-comptable-de#21
+1 même bouton contenu Remplacer hors 10:N10.4-remplacer-la-piece | 13:E13.2-inviter-votre-expert-comptable#19
+1 même bouton contenu Retirer page N13.2-reactivation-personne-expert-comptable-declare-c-apres | 13:E13.2-inviter-votre-expert-comptable#22
+1 même bouton contenu Enregistrer hors 17:N17.8-retirer-un-compte-de-paiement-fenetre | 13:E13.2-inviter-votre-expert-comptable#30
+1 même bouton contenu Déclarer un autre expert-comptable page E13.2-declarer-un-autre-expert-comptable | 13:E13.2-inviter-votre-expert-comptable#31
+1 même bouton contenu Mettre fin au lien page R13.3-mettre-fin-au-lien | 13:WC5-noter-le-refus-de-la-mission#50
+1 même bouton contenu Ventes et achats affichage  | 14:N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob#37
+1 même bouton fenetre Fermer page R14.1-journal-achats | 14:N14.1-ventes-et-achats-piece-ouverte#27
+1 même bouton contenu Fils 3 affichage  | 15:E15.4-091-depots-retirer#43
+1 même bouton contenu Ouvrir « Échanges » page E15.1-088-cabinet-non-verifie | 15:E15.7-075-mon-cabinet#48
+1 même bouton contenu Écritures affichage  | 16:R16.1-synthese-tenue-dans-piliqi#33
+1 même bouton contenu Ouvrir page N16.7-modele-de-lettre-de-mission | 16:R16.7-journal-des-dossiers-proprietaire#33
+1 même bouton contenu Synthèse page R16.1-synthese-tenue-par-mon-cabinet | 16:N16.1-justificatifs-expert-comptable-declare#34
+1 même bouton contenu Banque page R16.4-banque-tenue-par-mon-cabinet | 16:N16.1-justificatifs-expert-comptable-declare#39
+1 même bouton contenu Contrôles page N17.1-cloture-etape-1-controles-bloquants | 17:F17.4-E14.2-tva-credit-a-verifier#43
+1 même bouton contenu Conseil et IS hors 18:R18.1-conseil-et-is-estimation-preparee | 17:F17.4-E14.2-tva-credit-a-verifier#46
+1 même bouton contenu Mission page R17.4-mission-signataire-lettre-a-signer | 17:F17.4-E14.2-tva-credit-a-verifier#47
+1 même bouton contenu Modifier les réglages page N18.4-reglages-juridiques-societe-modification-associe | 18:N18.2-fenetre-noter-formalite-cote-societe-apres#43
+1 même bouton contenu Ouvrir le dossier hors 16:R16.1-synthese-sans-signataire | 18:F18.2-R15.2-a-faire-du-cabinet#82
+1 même bouton contenu 4 charges à valider hors 14:R14.2-charges-collaboratrice | 18:F18.2-R15.2-a-faire-du-cabinet#99
+1 même bouton contenu 3 charges à valider hors 14:R14.2-charges-collaboratrice | 18:F18.2-R15.2-a-faire-du-cabinet#101
+1 même bouton contenu Crédit de TVA de départ à vérifier hors 14:E14.2-tva-credit-a-verifier | 18:F18.2-R15.2-a-faire-du-cabinet#102
+1 même bouton contenu 5 charges à valider hors 14:R14.2-charges-collaboratrice | 18:F18.2-R15.2-a-faire-du-cabinet#104
+1 même bouton contenu Paie et DSN affichage  | 18:N18.6-fenetre-modifier-reglages-juridiques-expert-compt#44
+1 même bouton contenu Conseil et IS page R18.1-conseil-et-is-estimation-remise | 18:N18.6-fenetre-modifier-reglages-juridiques-expert-compt#46
+1 même bouton contenu Ouvrir la décision page N18.3-apercu-document-juridique-depose-recepisse-depot | 18:N18.6-fenetre-modifier-reglages-juridiques-expert-compt#49
+1 même bouton contenu Ouvrir le récépissé page N18.3-apercu-document-juridique-depose-recepisse-depot | 18:N18.6-fenetre-modifier-reglages-juridiques-expert-compt#50
+1 même bouton contenu Programmer l’approbation des comptes 202 page R18.3-juridique-fenetre-programmer | 18:N18.6-fenetre-modifier-reglages-juridiques-expert-compt#51
+1 même bouton contenu Noter une formalité page R18.3-juridique-fenetre-formalite | 18:N18.6-fenetre-modifier-reglages-juridiques-expert-compt#54
+1 même bouton contenu Générer de nouveaux codes affichage  | 1c:images-module-2b-P10-profil-expert-comptable-v2#15
+1 même bouton contenu Changer d’application affichage  | 1c:images-module-2b-P10-profil-expert-comptable-v2#16
+--- reste
+écrit 833

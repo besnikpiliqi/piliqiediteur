@@ -1,0 +1,124 @@
+Facture reçue CE-2027-1147
+Annotation de maquette · ne se code pas
+Exemple · La pièce porte « Option pour le paiement de la taxe d'après les débits » : le fournisseur a opté, la charge cochera « Fournisseur qui a opté pour les débits » (règle « Charges et TVA »).
+Exemple · Le cabinet lié est un fournisseur comme un autre pour la société : sa facture arrive par la plateforme agréée et se traite ici.
+Proposition de Claude · Le geste « Importer en charge » n'est écrit dans aucune règle (la règle dit seulement qu'une facture de frais reste une facture reçue, à consulter, refuser ou contester, puis à comptabiliser à l'étape 5) : il range la facture en charge « à valider » de la société, avec ses montants, sans rien créer d'autre.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Reçues
+CE-2027-1147
+Reçues
+Facture reçue · CE-2027-1147
+Importer en charge Refuser Contester
+Document
+Cabinet Exemple SAS d'expertise comptable au capital de 150 000 € · RCS Lyon, inscrite au tableau de l'Ordre 9 rue de la République, 69001 Lyon SIREN 000 996 538 · SIRET 000 996 538 00427 N° de TVA FR86000996538
+FACTURE
+N° CE-2027-1147 Date d'émission : 19/11/2027 Mission de novembre 2027
+Client
+SAS Mobile Express
+12 rue de Paris, 93100 Montreuil
+SIREN 005 569 900
+N° de TVA FR07005569900
+Établissement destinataire et nature
+Montreuil · Croix-de-Chavaux
+SIRET 005 569 900 67341
+Place de la Croix-de-Chavaux, 93100 Montreuil
+Nature de l'opération : Prestation de services
+Réf.
+Désignation
+Qté
+PU HT
+Remise
+TVA
+Total HT
+HON
+Honoraires de la mission courante, novembre 2027 : tenue des comptes et déclaration de TVA
+1
+450,00
+—
+20 %
+450,00 €
+Taux
+Base HT
+TVA
+TTC
+20 %
+450,00 €
+90,00 €
+540,00 €
+Total HT 450,00 €
+Total TVA 90,00 €
+Net à payer 540,00 €
+Échéance : 19/12/2027 · Règlement : Virement
+Pénalités de retard : trois fois le taux d'intérêt légal. Indemnité forfaitaire pour frais de recouvrement : 40 €. Pas d'escompte pour paiement anticipé.
+Option pour le paiement de la taxe d'après les débits.
+Télécharger
+Données de la facture
+Fournisseur Cabinet Exemple
+SIREN du fournisseur 000 996 538
+Numéro CE-2027-1147
+Date 19/11/2027
+Reçue le 19/11/2027
+Nature Services
+Adresse de réception 005569900_00556990067341
+État À traiter
+Lignes et totaux par taux
+Ligne
+HT
+Taux
+TVA
+TTC
+Honoraires de la mission courante, novembre 2027 : tenue des comptes et déclaration de TVA
+450,00 €
+20 %
+90,00 €
+540,00 €
+Total
+450,00 €
+90,00 €
+540,00 €
+Historique des statuts
+Date
+Statut
+Détail
+19/11/2027
+Déposée par le fournisseur
+statut 200
+19/11/2027
+Attribuée à l'établissement
+adresse de réception exacte

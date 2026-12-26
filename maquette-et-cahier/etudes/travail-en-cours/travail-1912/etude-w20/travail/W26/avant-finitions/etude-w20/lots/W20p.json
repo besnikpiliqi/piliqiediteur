@@ -1,0 +1,1608 @@
+{
+ "lot": "W20p",
+ "ecrans": [
+  {
+   "id": "E015",
+   "ecran": "Retirer un compte de la société (confirmation)",
+   "page_nouvelle": "N1-retirer-compte-societe-confirmation",
+   "dossier": "images-module-1",
+   "nb_boutons": 23,
+   "parties": {
+    "1": 20,
+    "1b": 3
+   },
+   "depart": {
+    "page": "B-equipe",
+    "chemin": "images-module-1/B-equipe.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Retirer de la société",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "1",
+     "page": "B-equipe",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-equipe",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur-occasion",
+     "libelle": "Retirer de la société",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur-occasion",
+     "libelle": "Retirer de la société",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "1",
+     "page": "B-cocher-je-vends",
+     "libelle": "Retirer de la société",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E019",
+   "ecran": "Suspendre un compte de l'établissement (confirmation)",
+   "page_nouvelle": "N1-suspendre-compte-etablissement-confirmation",
+   "dossier": "images-module-1",
+   "nb_boutons": 22,
+   "parties": {
+    "1": 19,
+    "1b": 3
+   },
+   "depart": {
+    "page": "B-equipe",
+    "chemin": "images-module-1/B-equipe.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Suspendre",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "1",
+     "page": "B-equipe",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-equipe",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur-occasion",
+     "libelle": "Suspendre",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "1",
+     "page": "B-cocher-je-vends",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-cocher-je-vends",
+     "libelle": "Suspendre",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E037",
+   "ecran": "Nommer responsable un vendeur ou un observateur (confirmation)",
+   "page_nouvelle": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+   "dossier": "images-module-1",
+   "nb_boutons": 15,
+   "parties": {
+    "1": 13,
+    "1b": 2
+   },
+   "depart": {
+    "page": "B-equipe",
+    "chemin": "images-module-1/B-equipe.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Nommer responsable",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "1",
+     "page": "B-equipe",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur-occasion",
+     "libelle": "Nommer responsable",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "1",
+     "page": "B-cocher-je-vends",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-cocher-je-vends",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "C1-refus-caisse-ouverte",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "C1-refus-caisse-ouverte",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "C2-refus-mot-de-passe",
+     "libelle": "Nommer responsable",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E075",
+   "ecran": "Créer un compte dans l'établissement (rôle, identifiant, premier mot de passe)",
+   "page_nouvelle": "N1-creer-compte-dans-etablissement-role-identifiant",
+   "dossier": "images-module-1",
+   "nb_boutons": 8,
+   "parties": {
+    "1": 7,
+    "1b": 1
+   },
+   "depart": {
+    "page": "B-equipe",
+    "chemin": "images-module-1/B-equipe.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Créer un compte N",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le formulaire de création d'un compte de l'établissement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur",
+     "libelle": "Créer un compte N",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-observateur",
+     "libelle": "Créer un compte N",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "B-autorisations-vendeur-occasion",
+     "libelle": "Créer un compte N",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "1",
+     "page": "B-cocher-je-vends",
+     "libelle": "Créer un compte N",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "C1-refus-caisse-ouverte",
+     "libelle": "Créer un compte N",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1",
+     "page": "C2-refus-mot-de-passe",
+     "libelle": "Créer un compte N",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "1b",
+     "page": "N1.3-equipe-redonner-l-acces",
+     "libelle": "Créer un compte N",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E252",
+   "ecran": "Réactiver un compte suspendu (confirmation)",
+   "page_nouvelle": "N1-reactiver-compte-suspendu-confirmation",
+   "dossier": "images-module-1",
+   "nb_boutons": 1,
+   "parties": {
+    "1": 1
+   },
+   "depart": {
+    "page": "B-autorisations-vendeur-occasion",
+    "chemin": "images-module-1/B-autorisations-vendeur-occasion.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Réactiver",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce geste du menu « ⋯ » d'un compte suspendu",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E043",
+   "ecran": "Fiche de casse validée (perte, vol ou destruction accidentelle), en lecture seule",
+   "page_nouvelle": "N19.2-fiche-casse-validee-perte-vol-ou-destruction-acc",
+   "dossier": "images-module-19",
+   "nb_boutons": 14,
+   "parties": {
+    "19": 14
+   },
+   "depart": {
+    "page": "E19.2-fiche-produit-mouvements",
+    "chemin": "images-module-1d/images-module-19-E19.2-fiche-produit-mouvements.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Casse n° CAS-MTR-2027-0002 · Destruction",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "[manque pour la maquette seulement] lien vers la fiche CAS-MTR-2027-0002 : seules les fiches de casse en brouillon et le don validé sont dessinés ; le code sait la montrer (achats-et-stock.md l. 80 : une fiche validée ne se change plus)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses",
+     "libelle": "CAS-MTR-2027-0005",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses",
+     "libelle": "CAS-MTR-2027-0004",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses",
+     "libelle": "CAS-MTR-2027-0002",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-lecture-seule",
+     "libelle": "CAS-MTR-2027-0005",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-lecture-seule",
+     "libelle": "CAS-MTR-2027-0004",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-lecture-seule",
+     "libelle": "CAS-MTR-2027-0002",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.4-casse-destruction-avec-piece",
+     "libelle": "Valider la fiche",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.4-casse-destruction-invendu-neuf",
+     "libelle": "Valider la fiche",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.4-casse-vol-sans-plainte",
+     "libelle": "Valider la fiche",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.4-casse-vol-avec-plainte",
+     "libelle": "Valider la fiche",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.4-casse-perte",
+     "libelle": "Valider la fiche",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E053",
+   "ecran": "Fiche validée de comptage ou de casse vue par un compte sans la valeur du stock",
+   "page_nouvelle": "N19.2-fiche-validee-comptage-ou-casse-vue-compte-sans",
+   "dossier": "images-module-19",
+   "nb_boutons": 11,
+   "parties": {
+    "19": 11
+   },
+   "depart": {
+    "page": "E19.2-fiche-produit-sans-valeur",
+    "chemin": "images-module-1d/images-module-19-E19.2-fiche-produit-sans-valeur.html",
+    "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Comptage n° CMP-MTR-2027-0002 (écart −1)",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "[manque pour la maquette seulement] lien vers la fiche CMP-MTR-2027-0002 : aucune page ne la montre sans la valeur pour le vendeur R. Diallo ; la fiche du responsable montre valeurs et TVA, donc pas un « Autre exemple » fidèle",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "19",
+     "page": "E19.2-fiche-produit-sans-valeur",
+     "libelle": "Casse n° CAS-MTR-2027-0002 · Destruction",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "E19.2-fiche-produit-sans-valeur",
+     "libelle": "Don n° CAS-MTR-2027-0001",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-sans-valeur",
+     "libelle": "CAS-MTR-2027-0005",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-sans-valeur",
+     "libelle": "CAS-MTR-2027-0004",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-sans-valeur",
+     "libelle": "CAS-MTR-2027-0003",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-sans-valeur",
+     "libelle": "CMP-MTR-2027-0002",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-sans-valeur",
+     "libelle": "CAS-MTR-2027-0002",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-sans-valeur",
+     "libelle": "CAS-MTR-2027-0001",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-sans-valeur",
+     "libelle": "CMP-MTR-2027-0001",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "19",
+     "page": "N19.3-valider-comptage-sans-valeur",
+     "libelle": "Valider le comptage",
+     "compte": "RD R. Diallo Vendeur · établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E086",
+   "ecran": "Fiche de comptage ou de casse validée, lue en lecture seule par le cabinet lié",
+   "page_nouvelle": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul",
+   "dossier": "images-module-19",
+   "nb_boutons": 7,
+   "parties": {
+    "19": 7
+   },
+   "depart": {
+    "page": "N19.1-comptages-et-casses-cabinet",
+    "chemin": "images-module-19/N19.1-comptages-et-casses-cabinet.html",
+    "compte": "IB Inès B. Membre du cabinet",
+    "libelle": "CAS-MTR-2027-0005",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "[manque pour la maquette seulement] lien vers la fiche CAS-MTR-2027-0005 : aucune page ne la montre pour ce compte ; un lien vers la fiche du responsable d’établissement est refusé (cabinet ↔ société, politique du 20/12/2026) ; le code sait la montrer sans bouton qui écrit (achats-et-stock.md, fiches validées lisibles par le cabinet)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-cabinet",
+     "libelle": "CAS-MTR-2027-0004",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-cabinet",
+     "libelle": "CAS-MTR-2027-0003",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-cabinet",
+     "libelle": "CMP-MTR-2027-0002",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-cabinet",
+     "libelle": "CAS-MTR-2027-0002",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-cabinet",
+     "libelle": "CAS-MTR-2027-0001",
+     "compte": "IB Inès B. Membre du cabinet"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-cabinet",
+     "libelle": "CMP-MTR-2027-0001",
+     "compte": "IB Inès B. Membre du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E087",
+   "ecran": "Fiche de comptage ou de casse validée, lue en lecture seule par l’expert-comptable déclaré",
+   "page_nouvelle": "N19.1-fiche-comptage-ou-casse-validee-lue-lecture-seul-2",
+   "dossier": "images-module-19",
+   "nb_boutons": 7,
+   "parties": {
+    "19": 7
+   },
+   "depart": {
+    "page": "N19.1-comptages-et-casses-expert-comptable",
+    "chemin": "images-module-1d/images-module-19-N19.1-comptages-et-casses-expert-comptable.html",
+    "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+    "libelle": "CAS-MTR-2027-0005",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "[manque pour la maquette seulement] lien vers la fiche CAS-MTR-2027-0005 : aucune page ne la montre pour ce compte ; un lien vers la fiche du responsable d’établissement est refusé (cabinet ↔ société, politique du 20/12/2026) ; le code sait la montrer sans bouton qui écrit (achats-et-stock.md, fiches validées lisibles par le cabinet)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-expert-comptable",
+     "libelle": "CAS-MTR-2027-0004",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-expert-comptable",
+     "libelle": "CAS-MTR-2027-0003",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-expert-comptable",
+     "libelle": "CMP-MTR-2027-0002",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-expert-comptable",
+     "libelle": "CAS-MTR-2027-0002",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-expert-comptable",
+     "libelle": "CAS-MTR-2027-0001",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    },
+    {
+     "partie": "19",
+     "page": "N19.1-comptages-et-casses-expert-comptable",
+     "libelle": "CMP-MTR-2027-0001",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin"
+    }
+   ]
+  },
+  {
+   "id": "E324",
+   "ecran": "Don validé dont l’attestation du bénéficiaire est jointe",
+   "page_nouvelle": "N19.4-don-valide-dont-attestation-beneficiaire-est-joi",
+   "dossier": "images-module-19",
+   "nb_boutons": 1,
+   "parties": {
+    "19": 1
+   },
+   "depart": {
+    "page": "N19.4-don-valide-attestation-attendue",
+    "chemin": "images-module-19/N19.4-don-valide-attestation-attendue.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Joindre l’attestation",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "[manque pour la maquette seulement] joindre l’attestation : la fiche du don sans la puce « Attestation attendue » n’est dessinée nulle part ; le code le sait (achats-et-stock.md l. 80 : le don attend son attestation)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E172",
+   "ecran": "Profil après le retrait d’un appareil de confiance (la ligne disparaît de la liste)",
+   "page_nouvelle": "N2-profil-apres-retrait-appareil-confiance-ligne-di",
+   "dossier": "images-module-2",
+   "nb_boutons": 3,
+   "parties": {
+    "2": 3
+   },
+   "depart": {
+    "page": "P6-profil-codes-de-secours",
+    "chemin": "images-module-1d/images-module-2-P6-profil-codes-de-secours.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la liste après le retrait d’un appareil de confiance",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2",
+     "page": "P7-profil-2fa-en-service",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "2",
+     "page": "P8-profil-2fa-desactiver",
+     "libelle": "Retirer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E212",
+   "ecran": "Écran « Justificatifs » de l’expert-comptable déclaré (S. Marchetti)",
+   "page_nouvelle": "N2-ecran-justificatifs-expert-comptable-declare-s-m",
+   "dossier": "images-module-2",
+   "nb_boutons": 2,
+   "parties": {
+    "2": 1,
+    "2b": 1
+   },
+   "depart": {
+    "page": "P10-profil-expert-comptable",
+    "chemin": "images-module-1d/images-module-2-P10-profil-expert-comptable.html",
+    "compte": "SM S. Marchetti Expert-comptable · SAS Maison Ferrand",
+    "libelle": "Justificatifs",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page d’aucune partie n’est un écran « Justificatifs » (« Pièces », partie 16, est une autre entrée du même menu) ; les règles disent que l’expert-comptable déclaré lit les justificatifs déposés (cabinet-hors-des-etablissements.md l. 38, isolation-cabinets.md l. 28)",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "16:N16.1-justificatifs-expert-comptable-declare",
+     "compte": "JP Jean P. Expert-comptable · Cabinet Voisin",
+     "titre": "Justificatifs · expert-comptable déclaré"
+    }
+   ],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "P10-profil-expert-comptable-v2",
+     "libelle": "Justificatifs",
+     "compte": "SM S. Marchetti Expert-comptable · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E213",
+   "ecran": "Fenêtre « Changer le mot de passe » de l’expert-comptable déclaré (S. Marchetti)",
+   "page_nouvelle": "N2-fenetre-changer-mot-passe-expert-comptable-decla",
+   "dossier": "images-module-2",
+   "nb_boutons": 2,
+   "parties": {
+    "2": 1,
+    "2b": 1
+   },
+   "depart": {
+    "page": "P10-profil-expert-comptable",
+    "chemin": "images-module-1d/images-module-2-P10-profil-expert-comptable.html",
+    "compte": "SM S. Marchetti Expert-comptable · SAS Maison Ferrand",
+    "libelle": "Changer le mot de passe",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre est dessinée pour le propriétaire (P4) ; le compte de l’expert-comptable est du côté du cabinet : un lien de contenu ne passe pas à un compte de société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "P10-profil-expert-comptable-v2",
+     "libelle": "Changer le mot de passe",
+     "compte": "SM S. Marchetti Expert-comptable · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E214",
+   "ecran": "Fenêtre « Mettre en service la double authentification » de l’expert-comptable déclaré (S. Marchetti)",
+   "page_nouvelle": "N2-fenetre-mettre-service-double-authentification-e",
+   "dossier": "images-module-2",
+   "nb_boutons": 2,
+   "parties": {
+    "2": 1,
+    "2b": 1
+   },
+   "depart": {
+    "page": "P10-profil-expert-comptable",
+    "chemin": "images-module-1d/images-module-2-P10-profil-expert-comptable.html",
+    "compte": "SM S. Marchetti Expert-comptable · SAS Maison Ferrand",
+    "libelle": "Mettre en service",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la fenêtre est dessinée pour le propriétaire (P5) ; le compte de l’expert-comptable est du côté du cabinet : un lien de contenu ne passe pas à un compte de société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "2b",
+     "page": "P10-profil-expert-comptable-v2",
+     "libelle": "Mettre en service",
+     "compte": "SM S. Marchetti Expert-comptable · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E328",
+   "ecran": "Mise en service de la double authentification d’un membre du cabinet (fenêtre du profil)",
+   "page_nouvelle": "N2-mise-service-double-authentification-membre-cabi",
+   "dossier": "images-module-2",
+   "nb_boutons": 1,
+   "parties": {
+    "2": 1
+   },
+   "depart": {
+    "page": "D5-2fa-obligatoire",
+    "chemin": "images-module-1d/images-module-2-D5-2fa-obligatoire.html",
+    "compte": "LG L. Garnier Membre du cabinet · Cabinet Exemple",
+    "libelle": "Activer la double authentification",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "le profil et sa fenêtre sont dessinés pour une société (C. Ferrand), jamais pour un compte du cabinet : un lien de contenu ne passe pas du cabinet à la société",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E179",
+   "ecran": "Refus de la demande de lien du Dr A. K.",
+   "page_nouvelle": "N16.10-refus-demande-lien-dr-k",
+   "dossier": "images-module-26b",
+   "nb_boutons": 3,
+   "parties": {
+    "26b": 3
+   },
+   "depart": {
+    "page": "F16.10-echanges-dossier-non-relie",
+    "chemin": "images-module-26b/F16.10-echanges-dossier-non-relie.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Refuser",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le refus d'une demande de lien reçue",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26b",
+     "page": "F26.22-R13.1-accueil-proprietaire",
+     "libelle": "Refuser",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26b",
+     "page": "F26.22-R13.3-dossiers-proprietaire",
+     "libelle": "Refuser",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E180",
+   "ecran": "Administration de la société du cabinet (page « Comptes »)",
+   "page_nouvelle": "N26.22-administration-societe-cabinet-page-comptes",
+   "dossier": "images-module-26b",
+   "nb_boutons": 3,
+   "parties": {
+    "26b": 3
+   },
+   "depart": {
+    "page": "F26.22-R13.1-accueil-proprietaire",
+    "chemin": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Ouvrir l’administration de la société",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "l'administration de la société du cabinet n'est dessinée pour aucun compte de cabinet",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26b",
+     "page": "F26.22-N13.1-fiche-d-un-membre",
+     "libelle": "l’administration de la société, page « Comptes »",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26b",
+     "page": "F26.22-N13.3-retirer-un-membre",
+     "libelle": "l’administration de la société, page « Comptes »",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E181",
+   "ecran": "Retrait d’une invitation ou d’une demande de rattachement envoyée",
+   "page_nouvelle": "N26.22-retrait-invitation-ou-demande-rattachement-envoy",
+   "dossier": "images-module-26b",
+   "nb_boutons": 3,
+   "parties": {
+    "26b": 3
+   },
+   "depart": {
+    "page": "F26.22-R13.3-dossiers-proprietaire",
+    "chemin": "images-module-26b/F26.22-R13.3-dossiers-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Retirer",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre le retrait d'une invitation ou d'une demande",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26b",
+     "page": "F26.22-R13.3-dossiers-proprietaire",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    },
+    {
+     "partie": "26b",
+     "page": "F26.22-R13.3-dossiers-proprietaire",
+     "libelle": "Retirer",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E221",
+   "ecran": "Noter la date de fin de la relation avec un client",
+   "page_nouvelle": "N26.22-noter-date-fin-relation-avec-client",
+   "dossier": "images-module-26b",
+   "nb_boutons": 2,
+   "parties": {
+    "26b": 2
+   },
+   "depart": {
+    "page": "F26.22-R13.1-accueil-proprietaire",
+    "chemin": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Noter la date",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la fenêtre ou le résultat de « Noter la date »",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "26b",
+     "page": "F26.22-R13.3-dossier-lien-termine",
+     "libelle": "Noter la date",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E411",
+   "ecran": "Revue annuelle de la vigilance d’un dossier",
+   "page_nouvelle": "N26.22-revue-annuelle-vigilance-dossier",
+   "dossier": "images-module-26b",
+   "nb_boutons": 1,
+   "parties": {
+    "26b": 1
+   },
+   "depart": {
+    "page": "F26.22-R13.1-accueil-proprietaire",
+    "chemin": "images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Ouvrir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la revue de la vigilance",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E003",
+   "ecran": "Fenêtre pour écrire les chiffres d'une charge déposée sans chiffres (saisie du client)",
+   "page_nouvelle": "N20.6-fenetre-ecrire-chiffres-charge-deposee-sans-chif",
+   "dossier": "images-module-20b",
+   "nb_boutons": 99,
+   "parties": {
+    "20": 15,
+    "20b": 84
+   },
+   "depart": {
+    "page": "E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers",
+    "chemin": "images-module-1d/images-module-20-E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Écrire les chiffres",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre cette saisie (charges-et-tva.md l. 44 et l. 56) ; la fenêtre « Ajouter une charge » en donne les champs",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20",
+     "page": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+     "libelle": "Écrire les chiffres",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+     "libelle": "Écrire les chiffres",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E004",
+   "ecran": "Confirmation de suppression d'une charge à valider",
+   "page_nouvelle": "N20.6-confirmation-suppression-charge-valider",
+   "dossier": "images-module-20b",
+   "nb_boutons": 99,
+   "parties": {
+    "20": 15,
+    "20b": 84
+   },
+   "depart": {
+    "page": "E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers",
+    "chemin": "images-module-1d/images-module-20-E20.6-charges-lecture-d-une-piece-en-plusieurs-fichiers.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Supprimer",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre ce résultat (une charge validée ne s'efface jamais : charges-et-tva.md l. 46)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20",
+     "page": "E20.6-charges-lecture-d-une-piece-illisible-corriger",
+     "libelle": "Supprimer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E10.2-ajouter-une-charge-etablissement-pieces",
+     "libelle": "Supprimer",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20",
+     "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+     "libelle": "Supprimer",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E034",
+   "ecran": "Fenêtre « Types de charge » de la société (la liste des types de la société)",
+   "page_nouvelle": "N20.2-fenetre-types-charge-societe-liste-types-societe",
+   "dossier": "images-module-20b",
+   "nb_boutons": 16,
+   "parties": {
+    "20": 2,
+    "20b": 14
+   },
+   "depart": {
+    "page": "F20.2-E10.1-ajouter-une-charge-carburant-pieces",
+    "chemin": "images-module-20/F20.2-E10.1-ajouter-une-charge-carburant-pieces.html",
+    "compte": "SH S. Haddad Propriétaire · SAS Mobile Express",
+    "libelle": "Types de charge",
+    "zone": "contenu",
+    "a_fenetre": true
+   },
+   "raison": "aucune page de la maquette ne montre cette fenêtre (charges-et-tva.md l. 31)",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20",
+     "page": "F20.2-E4.12-charges-fournisseur-de-la-societe-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-article-283-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-bien-union-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-cadeau-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-debits-et-immobilisation-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-hotel-en-deplacement-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-ligne-mixte-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-saint-martin-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-service-hors-de-france-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.1-E10.1-ajouter-une-charge-sous-traitance-pieces",
+     "libelle": "Types de charge",
+     "compte": "SH S. Haddad Propriétaire · SAS Mobile Express"
+    }
+   ]
+  },
+  {
+   "id": "E051",
+   "ecran": "Fenêtre « Reprendre une commande » (choix d'une commande fournisseur à recevoir)",
+   "page_nouvelle": "N20b.2-fenetre-reprendre-commande-choix-commande-fourni",
+   "dossier": "images-module-20b",
+   "nb_boutons": 12,
+   "parties": {
+    "20b": 12
+   },
+   "depart": {
+    "page": "F20b.2-E5.5-acquisition-ue-piece",
+    "chemin": "images-module-20b/F20b.2-E5.5-acquisition-ue-piece.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+    "libelle": "Reprendre une commande",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page de la galerie ne la montre : les pages N5.15 de la partie 05 ne sont plus listées par sa galerie",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-code-barres-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-creer-produit-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-creer-produit-prix-impose-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-doublon-averti-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-doublon-refuse-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-escompte-franchise-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-facture-a-recevoir-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-importation-usd-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-mentions-et-refus-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-totaux-tva-a-verifier-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    },
+    {
+     "partie": "20b",
+     "page": "F20b.2-E5.5-tva-a-la-main-piece",
+     "libelle": "Reprendre une commande",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux"
+    }
+   ]
+  },
+  {
+   "id": "E025",
+   "ecran": "Saisie ou modification du crédit de TVA de départ de la société par son propriétaire",
+   "page_nouvelle": "N3.5-saisie-ou-modification-credit-tva-depart-societe",
+   "dossier": "images-module-03",
+   "nb_boutons": 18,
+   "parties": {
+    "03": 18
+   },
+   "depart": {
+    "page": "E3.5-menu-de-la-societe-version-des-regles",
+    "chemin": "images-module-1d/images-module-03-E3.5-menu-de-la-societe-version-des-regles.html",
+    "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile",
+    "libelle": "Saisir",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre la saisie du crédit de TVA côté société (même décision qu'en partie 17) [manque pour la maquette seulement]",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "03",
+     "page": "E3.5-menu-de-la-societe-version-des-regles",
+     "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.5-menu-de-la-societe-version-des-regles",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.5-menu-de-la-societe-version-des-regles",
+     "libelle": "Indiquer ou voir le crédit de TVA",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.8-a-faire-regimes-et-exercice",
+     "libelle": "Saisir",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.8-a-faire-regimes-et-exercice",
+     "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.8-a-faire-regimes-et-exercice",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.8-a-faire-regimes-et-exercice",
+     "libelle": "Indiquer ou voir le crédit de TVA",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.8-a-faire-franchise-documents-et-versions",
+     "libelle": "Saisir",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.8-a-faire-franchise-documents-et-versions",
+     "libelle": "Votre TVA avant PILIQI : avez-vous un crédit de TVA ?",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.8-a-faire-franchise-documents-et-versions",
+     "libelle": "Indiquer mon crédit de TVA",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    },
+    {
+     "partie": "03",
+     "page": "E3.8-a-faire-franchise-documents-et-versions",
+     "libelle": "Indiquer ou voir le crédit de TVA",
+     "compte": "NL N. Lebrun Propriétaire · SAS Lebrun Mobile"
+    }
+   ]
+  },
+  {
+   "id": "E123",
+   "ecran": "Changement du numéro TGCA ou de l'état (mensuel / trimestriel) de la TGCA d'une société",
+   "page_nouvelle": "N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri",
+   "dossier": "images-module-03",
+   "nb_boutons": 4,
+   "parties": {
+    "03": 4
+   },
+   "depart": {
+    "page": "N3.6-tgca-de-saint-martin",
+    "chemin": "images-module-03/N3.6-tgca-de-saint-martin.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Changer",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "seule l'exigibilité a sa ligne en édition dessinée [manque pour la maquette seulement]",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "03",
+     "page": "N3.6-tgca-de-saint-martin",
+     "libelle": "Changer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "03",
+     "page": "N3.6-tgca-de-saint-martin-changer",
+     "libelle": "Changer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    },
+    {
+     "partie": "03",
+     "page": "N3.6-tgca-de-saint-martin-changer",
+     "libelle": "Changer",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E184",
+   "ecran": "Documents à vérifier d'un dossier, vue du cabinet",
+   "page_nouvelle": "N3.4-documents-verifier-dossier-vue-cabinet",
+   "dossier": "images-module-03",
+   "nb_boutons": 2,
+   "parties": {
+    "03": 2
+   },
+   "depart": {
+    "page": "E3.4-veille-du-cabinet-versions",
+    "chemin": "images-module-03/E3.4-veille-du-cabinet-versions.html",
+    "compte": "CD Claire D. Propriétaire du cabinet",
+    "libelle": "Voir les documents à vérifier",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "la liste des documents à vérifier n'est dessinée que côté société (N3.11) ; lien de cabinet vers société refusé [manque pour la maquette seulement]",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "03",
+     "page": "E3.4-veille-du-cabinet-aucune-version-a-venir",
+     "libelle": "Voir les documents à vérifier",
+     "compte": "CD Claire D. Propriétaire du cabinet"
+    }
+   ]
+  },
+  {
+   "id": "E222",
+   "ecran": "« La société » d'un établissement de Corse (Ajaccio)",
+   "page_nouvelle": "N3.6-societe-etablissement-corse-ajaccio",
+   "dossier": "images-module-03",
+   "nb_boutons": 1,
+   "parties": {
+    "03": 1
+   },
+   "depart": {
+    "page": "E3.6-taux-corse",
+    "chemin": "images-module-1d/images-module-03-E3.6-taux-corse.html",
+    "compte": "HP H. Perrin Responsable de l’établissement Ajaccio · Cours Napoléon",
+    "libelle": "La société",
+    "zone": "menu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre « La société » pour ce compte d'établissement de Corse (les autres établissements ont la leur : E3.3) [manque pour la maquette seulement]",
+   "modeles_vus_par_un_autre_compte": [
+    {
+     "page": "03:E3.3-la-societe-depuis-debits-type-et-activite",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "La société (établissement) · régime daté, option pour les débits, type et code d’activité"
+    },
+    {
+     "page": "03:E3.3-la-societe-guyane-sans-regime",
+     "compte": "HP H. Perrin Responsable de l’établissement Cayenne · Centre",
+     "titre": "La société (établissement de Guyane) · mention L. 211-7, sans régime"
+    },
+    {
+     "page": "03:E3.3-la-societe-saint-martin-tgca",
+     "compte": "HP H. Perrin Responsable de l’établissement Marigot · Rue de la République",
+     "titre": "La société (établissement de Saint-Martin) · numéro TGCA"
+    },
+    {
+     "page": "03:F3.6-la-societe-lecture-seule-et-administrateur-autorise",
+     "compte": "HP H. Perrin Responsable de l’établissement Montreuil · Croix-de-Chavaux",
+     "titre": "La société · qui change les réglages"
+    }
+   ],
+   "autres_boutons": []
+  },
+  {
+   "id": "E211",
+   "ecran": "Ne plus indiquer l'établissement comme principal (confirmation)",
+   "page_nouvelle": "N1.3-ne-plus-indiquer-etablissement-comme-principal-c",
+   "dossier": "images-module-1b",
+   "nb_boutons": 2,
+   "parties": {
+    "1b": 2
+   },
+   "depart": {
+    "page": "E1.3-fiche-etablissement-exploitation-du-fonds",
+    "chemin": "images-module-1d/images-module-1b-E1.3-fiche-etablissement-exploitation-du-fonds.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Ne plus l’indiquer comme établissement principal",
+    "zone": "contenu",
+    "a_fenetre": false
+   },
+   "raison": "aucune page ne montre ce geste ni son résultat",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": [
+    {
+     "partie": "1b",
+     "page": "F1.4-a-modification",
+     "libelle": "Ne plus l’indiquer comme établissement principal",
+     "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand"
+    }
+   ]
+  },
+  {
+   "id": "E325",
+   "ecran": "Liste des établissements après le changement d'établissement principal (Fort-de-France · Martinique devient principal à la place de Lyon · Les Halles)",
+   "page_nouvelle": "N1.1-liste-etablissements-apres-changement-etablissem",
+   "dossier": "images-module-1b",
+   "nb_boutons": 1,
+   "parties": {
+    "1b": 1
+   },
+   "depart": {
+    "page": "N1.1-etablissements-indiquer-comme-principal",
+    "chemin": "images-module-1b/N1.1-etablissements-indiquer-comme-principal.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Indiquer comme principal",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la liste après le changement ; l'annotation de N1.1 dit le résultat et son audit : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E326",
+   "ecran": "Liste des établissements après le changement de SIRET de Lyon · Les Halles (nouveau SIRET 007 788 995 00038, même établissement, même historique)",
+   "page_nouvelle": "N1.2-liste-etablissements-apres-changement-siret-lyon",
+   "dossier": "images-module-1b",
+   "nb_boutons": 1,
+   "parties": {
+    "1b": 1
+   },
+   "depart": {
+    "page": "N1.2-etablissements-changer-de-siret",
+    "chemin": "images-module-1b/N1.2-etablissements-changer-de-siret.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Changer de SIRET",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre la liste après le changement ; l'annotation de N1.2 dit le résultat : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  },
+  {
+   "id": "E327",
+   "ecran": "Équipe de l'établissement après « Redonner l'accès » à A. Vidal (accès redonné, message de confirmation)",
+   "page_nouvelle": "N1.3-equipe-etablissement-apres-redonner-acces-vidal",
+   "dossier": "images-module-1b",
+   "nb_boutons": 1,
+   "parties": {
+    "1b": 1
+   },
+   "depart": {
+    "page": "N1.3-equipe-redonner-l-acces",
+    "chemin": "images-module-1b/N1.3-equipe-redonner-l-acces.html",
+    "compte": "CF C. Ferrand Propriétaire · SAS Maison Ferrand",
+    "libelle": "Redonner l’accès",
+    "zone": "fenetre",
+    "a_fenetre": true
+   },
+   "raison": "aucune page ne montre l'équipe après le geste ; l'annotation de N1.3 dit le résultat : manque pour la maquette seulement",
+   "modeles_vus_par_un_autre_compte": [],
+   "autres_boutons": []
+  }
+ ]
+}

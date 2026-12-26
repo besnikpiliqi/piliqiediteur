@@ -1,0 +1,87 @@
+Créer Facture
+Annotation de maquette · ne se code pas
+C2, recommandation appliquée (a) : le taux réduit sans certification du client dans trois cas, chacun avec sa mention : une facture de réparation ou d'entretien de moins de 1 000,00 € TTC (case « Réparation ou entretien », mention allégée, § 90) ; des travaux d'urgence (case « Travaux d'urgence », mention du prestataire, § 170, au taux de 10 % seulement) ; un client qui a remis son attestation annuelle d'opérateur, gardée sur sa fiche avec son année et son fichier (§ 105). À 1 000,00 € TTC ou plus sans certification, le taux normal revient. Règle : prix-et-tva.md , « Travaux dans un logement », et hebergement-chantiers-location.md , « Mention de certification ».
+Ajout · E8.3 · Une facture de réparation de 999,99 € TTC à 10 % sans certification du client : la mention allégée remplace la certification (nom et adresse du client et de l'immeuble, nature des travaux, « Immeuble achevé depuis plus de deux ans »).
+D5 · cahier 4, R78 · mention de certification des travaux dans un logement : le modèle du BOFiP en vigueur à la date du document, choisi d'après le document (devis ou facture) et le taux, deux mentions quand les deux taux s'y trouvent.
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Rennes · Rénovation
+RR Rennes · Rénovation MOBILE EXPRESS · RRN
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Chantiers
+Chantiers
+Retenues à encaisser
+Attestations d'assurance
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures
+Créer
+Créer Facture
+[CHAMP facture]
+Facture
+Client *
+M. Hamon
+Échéance
+Fixée à l'émission : date d'émission + 30 jours
+Nature de l'opération *
+Vente en France
+Export hors UE expédié par l'établissement
+Livraison vers un DOM
+TVA française, quel que soit le client : tickets, remises dans l'établissement, livraisons en France, en Corse ou à Monaco.
+Date de la livraison ou de la prestation [CHAMP ] Imprimée sur la facture quand elle n'est pas le jour de son émission ; obligatoire pour une livraison intracommunautaire. Pour une prestation de plusieurs jours, son dernier jour.
+Premier jour de la prestation [CHAMP ] Seulement pour une prestation de plusieurs jours : la date devient la période « du premier au dernier jour ».
+Conditions de paiement Un acompte reçu avant la facture ne s'enregistre pas encore dans PILIQI.
+Notes
+Lignes
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP Réparation d'une fuite sous évier] REP-01
+Quantité * [CHAMP 1]
+PU HT [CHAMP 909.08]
+PU TTC * [CHAMP 999.99]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Ajouter un produit
+Ajouter un service
+Totaux
+Total HT 909,08 € · TVA 90,91 € · Total TTC 999,99 €
+Mention allégée
+Réparation ou entretien de moins de 1 000,00 € TTC
+Sans certification du client : le document imprime « Immeuble achevé depuis plus de deux ans », le nom et l'adresse du client et de l'immeuble, et la nature des travaux.
+Client et immeuble [CHAMP M. Hamon · 9 rue de l'Exemple, 35000 Rennes (immeuble : même adresse)]
+Nature des travaux [CHAMP Réparation d'une fuite sous évier]
+À 1 000,00 € TTC ou plus sans certification, le taux normal revient.
+Attestation d'assurance
+Attestation d'assurance décennale jointe : Mutuelle du Bâtiment de l'Ouest · DEC-2027-48120, en vigueur au 03/12/2027 ; son PDF s'achève par elle, l'e-mail la joint.
+Créer
+Créer & Ajouter un autre
+Annuler

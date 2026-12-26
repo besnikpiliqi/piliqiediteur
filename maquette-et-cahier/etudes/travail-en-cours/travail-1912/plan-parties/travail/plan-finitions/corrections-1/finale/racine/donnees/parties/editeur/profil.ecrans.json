@@ -1,0 +1,103 @@
+{
+ "partie": "editeur/profil",
+ "ecrans": [
+  {
+   "code": "N26.21",
+   "galerie": "N26.21",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26/N26.21-profil-operateur-editeur.html",
+     "titre": "Votre profil · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Votre profil",
+     "Votre compte",
+     "Votre nom",
+     "Adresse e-mail",
+     "Mot de passe",
+     "Double authentification",
+     "Vos appareils et connexions",
+     "Connectés maintenant",
+     "Vos 20 dernières connexions"
+    ],
+    "tableaux": [],
+    "champs": [
+     {
+      "libelle": "Nom",
+      "type": "text",
+      "nom": "nom"
+     },
+     {
+      "libelle": "Adresse e-mail",
+      "type": "email",
+      "nom": "email"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Votre compteOAOpérateur AAdministrateur de l’éditeurVotre identifiant de connexion58 204 713Connexion précédente03/12/2027 à 09:19Votre nomN"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Changer d’application",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.21-profil-operateur-editeur.html"
+    },
+    {
+     "libelle": "Changer le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.21-profil-operateur-editeur.html"
+    },
+    {
+     "libelle": "Déconnecter",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.21-profil-operateur-editeur.html"
+    },
+    {
+     "libelle": "Déconnecter tous les autres appareils",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.21-profil-operateur-editeur.html"
+    },
+    {
+     "libelle": "Enregistrer",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26/N26.21-profil-operateur-editeur.html"
+    },
+    {
+     "libelle": "Déconnexion",
+     "sorte": "mène à",
+     "cible": "N25.1 · Connexion de l’opérateur : session fermée",
+     "partie_cible": "editeur/connexion",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26/N26.21-profil-operateur-editeur.html"
+    }
+   ]
+  }
+ ]
+}

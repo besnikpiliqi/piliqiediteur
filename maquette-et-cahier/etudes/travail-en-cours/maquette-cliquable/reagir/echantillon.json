@@ -1,0 +1,3256 @@
+[
+{
+"sorte": [
+"a",
+"",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 5,
+"page": "N4.1-fournisseurs-de-la-societe-administrateur"
+},
+{
+"nn": "04",
+"i": 2,
+"page": "N4.1-fournisseurs-de-la-societe-archives"
+},
+{
+"nn": "04",
+"i": 4,
+"page": "N4.1-fournisseurs-de-la-societe-sans-revente"
+},
+{
+"nn": "04",
+"i": 3,
+"page": "N4.1-fournisseurs-de-la-societe-vide"
+}
+]
+},
+{
+"sorte": [
+"a",
+"",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 4,
+"page": "N3.1-regime-de-tva-activite-exoneree-sans-motif"
+},
+{
+"nn": "03",
+"i": 5,
+"page": "N3.1-regime-de-tva-activite-exoneree"
+},
+{
+"nn": "03",
+"i": 11,
+"page": "N3.1-regime-de-tva-concurrence"
+},
+{
+"nn": "03",
+"i": 10,
+"page": "N3.1-regime-de-tva-deja-prevu"
+}
+]
+},
+{
+"sorte": [
+"button",
+"",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 40,
+"page": "N3.7-historique-des-reglages-fiscaux-corriger"
+},
+{
+"nn": "03",
+"i": 41,
+"page": "N3.7-historique-des-reglages-fiscaux-refus"
+},
+{
+"nn": "03",
+"i": 39,
+"page": "N3.7-historique-des-reglages-fiscaux-vide"
+},
+{
+"nn": "03",
+"i": 38,
+"page": "N3.7-historique-des-reglages-fiscaux"
+}
+]
+},
+{
+"sorte": [
+"button",
+"",
+"",
+"",
+"ham"
+],
+"pages": [
+{
+"nn": "11",
+"i": 42,
+"page": "N11.1-fenetre-contre-passer-l-affectation-expert-comptable"
+},
+{
+"nn": "13",
+"i": 66,
+"page": "N13.1-declarer-la-qualite"
+},
+{
+"nn": "13",
+"i": 7,
+"page": "N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien"
+},
+{
+"nn": "13",
+"i": 68,
+"page": "N13.1-fenetre-redonner-acces-membre-presence-membre-apres"
+}
+]
+},
+{
+"sorte": [
+"button",
+"",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "03",
+"i": 47,
+"page": "N3.9-veille-et-mises-a-jour-loi-retroactive"
+},
+{
+"nn": "03",
+"i": 46,
+"page": "N3.9-veille-et-mises-a-jour-sans-version-a-venir"
+},
+{
+"nn": "03",
+"i": 45,
+"page": "N3.9-veille-et-mises-a-jour"
+},
+{
+"nn": "04",
+"i": 5,
+"page": "N4.1-fournisseurs-de-la-societe-administrateur"
+}
+]
+},
+{
+"sorte": [
+"button",
+"",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 79,
+"page": "N4.13-transmission-propriete-societe-administrateur-fo"
+},
+{
+"nn": "06",
+"i": 120,
+"page": "E6.11-paiement-en-ligne-lien-et-qr-code"
+},
+{
+"nn": "09",
+"i": 4,
+"page": "N9.1-connecter-mot-de-passe-incorrect"
+},
+{
+"nn": "09",
+"i": 3,
+"page": "N9.1-connecter"
+}
+]
+},
+{
+"sorte": [
+"button",
+"",
+"menuitem",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 52,
+"page": "E4.5-services-exporter-importer-et-categories"
+},
+{
+"nn": "05",
+"i": 33,
+"page": "E5.1-liste-produits-archives"
+},
+{
+"nn": "05",
+"i": 32,
+"page": "E5.1-liste-produits-menu-ouvert"
+},
+{
+"nn": "05",
+"i": 34,
+"page": "E5.1-liste-produits-vide"
+}
+]
+},
+{
+"sorte": [
+"button",
+"",
+"switch",
+"",
+""
+],
+"pages": [
+{
+"nn": "13",
+"i": 17,
+"page": "N13.2-page-identite-cabinet-vue-lg-garnier"
+},
+{
+"nn": "13",
+"i": 12,
+"page": "N13.2-page-identite-cabinet-vue-sv-sarah-v"
+},
+{
+"nn": "13",
+"i": 24,
+"page": "N13.3-page-identite-cabinet-vue-ib-ines-b"
+},
+{
+"nn": "13",
+"i": 42,
+"page": "R13.5-identite-du-cabinet-membre"
+}
+]
+},
+{
+"sorte": [
+"button",
+"",
+"tab",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 40,
+"page": "E5.2-fiche-produit-achats"
+},
+{
+"nn": "05",
+"i": 37,
+"page": "E5.2-fiche-produit-mouvements"
+},
+{
+"nn": "05",
+"i": 42,
+"page": "E5.2-fiche-produit-prix-a-revoir"
+},
+{
+"nn": "05",
+"i": 41,
+"page": "E5.2-fiche-produit-prix"
+}
+]
+},
+{
+"sorte": [
+"button",
+"",
+"tab",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "1c",
+"i": 43,
+"page": "images-module-24-N24.1-abonnement-vue-de-l-administrateur"
+},
+{
+"nn": "21",
+"i": 31,
+"page": "N21.1-contrat-de-sous-traitance"
+},
+{
+"nn": "21",
+"i": 32,
+"page": "N21.1-donnees-personnelles-aucune-demande"
+},
+{
+"nn": "21",
+"i": 33,
+"page": "N21.1-donnees-personnelles-cabinet"
+}
+]
+},
+{
+"sorte": [
+"button",
+"achlot",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 67,
+"page": "E4.11-nouvelle-facture-d-achat-fournisseur-archive"
+},
+{
+"nn": "04",
+"i": 66,
+"page": "E4.11-nouvelle-facture-d-achat-fournisseur"
+},
+{
+"nn": "05",
+"i": 50,
+"page": "E5.5-acquisition-ue"
+},
+{
+"nn": "05",
+"i": 61,
+"page": "E5.5-code-barres"
+}
+]
+},
+{
+"sorte": [
+"button",
+"autcol",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "24",
+"i": 157,
+"page": "C12-autorisations-hors-abonnement"
+}
+]
+},
+{
+"sorte": [
+"button",
+"autmodele",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "24",
+"i": 157,
+"page": "C12-autorisations-hors-abonnement"
+}
+]
+},
+{
+"sorte": [
+"button",
+"auttout",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "24",
+"i": 157,
+"page": "C12-autorisations-hors-abonnement"
+}
+]
+},
+{
+"sorte": [
+"button",
+"avch",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "06",
+"i": 109,
+"page": "E6.10-avoir-apercu-de-l-imputation"
+},
+{
+"nn": "06",
+"i": 113,
+"page": "E6.10-avoir-d-acompte"
+},
+{
+"nn": "06",
+"i": 112,
+"page": "E6.10-avoir-detaxe"
+},
+{
+"nn": "06",
+"i": 108,
+"page": "E6.10-avoir-motif-en-liste"
+}
+]
+},
+{
+"sorte": [
+"button",
+"bulle",
+"",
+"",
+"fi-bulle"
+],
+"pages": [
+{
+"nn": "03",
+"i": 82,
+"page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi"
+},
+{
+"nn": "04",
+"i": 36,
+"page": "E4.1-a-faire-fiches-a-anonymiser"
+},
+{
+"nn": "04",
+"i": 67,
+"page": "E4.11-nouvelle-facture-d-achat-fournisseur-archive"
+},
+{
+"nn": "04",
+"i": 66,
+"page": "E4.11-nouvelle-facture-d-achat-fournisseur"
+}
+]
+},
+{
+"sorte": [
+"button",
+"bulle",
+"",
+"dial",
+"fi-bulle"
+],
+"pages": [
+{
+"nn": "12",
+"i": 13,
+"page": "C12.1-nouveau-rachat-personne-morale"
+},
+{
+"nn": "12",
+"i": 22,
+"page": "E12.1-nouveau-depot-estimation"
+},
+{
+"nn": "12",
+"i": 21,
+"page": "E12.1-nouveau-depot"
+},
+{
+"nn": "12",
+"i": 15,
+"page": "E12.1-nouveau-rachat-achat"
+}
+]
+},
+{
+"sorte": [
+"button",
+"capadd",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 78,
+"page": "E5.10-caisse-contributions-et-avertissements"
+},
+{
+"nn": "06",
+"i": 67,
+"page": "E6.1-caisse-bon-d-avoir"
+},
+{
+"nn": "06",
+"i": 57,
+"page": "E6.1-caisse-client-non-resident"
+},
+{
+"nn": "06",
+"i": 60,
+"page": "E6.1-caisse-connexion-perdue"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chcase",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+},
+{
+"nn": "10",
+"i": 122,
+"page": "C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece"
+},
+{
+"nn": "10",
+"i": 54,
+"page": "E10.1-ajouter-une-charge-article-283"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chdel",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chetat",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+},
+{
+"nn": "09",
+"i": 74,
+"page": "N9.7-lecture-piece-charge-ecran-lecture-pieces"
+},
+{
+"nn": "10",
+"i": 122,
+"page": "C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chgladd",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+},
+{
+"nn": "10",
+"i": 122,
+"page": "C10.2-ajouter-une-charge-saint-martin-ht-et-taxe-de-la-piece"
+},
+{
+"nn": "10",
+"i": 54,
+"page": "E10.1-ajouter-une-charge-article-283"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chgldel",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+},
+{
+"nn": "10",
+"i": 121,
+"page": "F10.13-ajouter-une-charge-autoliquidation"
+},
+{
+"nn": "10",
+"i": 117,
+"page": "F10.8-ajouter-une-charge-taux"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chlm",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+},
+{
+"nn": "09",
+"i": 76,
+"page": "E9.7-ajouter-un-type-de-charge"
+},
+{
+"nn": "09",
+"i": 71,
+"page": "E9.7-charges-a-valider-d-une-facture-recue"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chlm",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+},
+{
+"nn": "09",
+"i": 76,
+"page": "E9.7-ajouter-un-type-de-charge"
+},
+{
+"nn": "09",
+"i": 71,
+"page": "E9.7-charges-a-valider-d-une-facture-recue"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chsc",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+},
+{
+"nn": "14",
+"i": 44,
+"page": "R14.2-fenetre-ajouter-une-charge-apres"
+},
+{
+"nn": "14",
+"i": 45,
+"page": "R14.2-fenetre-charges-d-une-case"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chsc",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "14",
+"i": 45,
+"page": "R14.2-fenetre-charges-d-une-case"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chtyadd",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "17",
+"i": 88,
+"page": "F17.12-R14.2-charges-collaboratrice"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chtypes",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "17",
+"i": 88,
+"page": "F17.12-R14.2-charges-collaboratrice"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chval",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "14",
+"i": 45,
+"page": "R14.2-fenetre-charges-d-une-case"
+},
+{
+"nn": "17",
+"i": 98,
+"page": "N17.12-charge-validee-collaboratrice"
+},
+{
+"nn": "17",
+"i": 100,
+"page": "N17.12-modification-charge-formulaire-edition-apres"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chval",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "14",
+"i": 45,
+"page": "R14.2-fenetre-charges-d-une-case"
+}
+]
+},
+{
+"sorte": [
+"button",
+"chview",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "14",
+"i": 40,
+"page": "R14.2-apercu-piece-charge"
+},
+{
+"nn": "14",
+"i": 44,
+"page": "R14.2-fenetre-ajouter-une-charge-apres"
+},
+{
+"nn": "14",
+"i": 43,
+"page": "R14.2-fenetre-ajouter-une-charge"
+},
+{
+"nn": "14",
+"i": 45,
+"page": "R14.2-fenetre-charges-d-une-case"
+}
+]
+},
+{
+"sorte": [
+"button",
+"clcols",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 34,
+"page": "E4.1-clients-exporter-importer-et-statut"
+},
+{
+"nn": "04",
+"i": 35,
+"page": "E4.1-clients-societe-non-validee"
+},
+{
+"nn": "04",
+"i": 29,
+"page": "N4.7-importer-des-clients-apercu"
+},
+{
+"nn": "04",
+"i": 28,
+"page": "N4.7-importer-des-clients-fichier-refuse"
+}
+]
+},
+{
+"sorte": [
+"button",
+"clf",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 34,
+"page": "E4.1-clients-exporter-importer-et-statut"
+},
+{
+"nn": "04",
+"i": 35,
+"page": "E4.1-clients-societe-non-validee"
+},
+{
+"nn": "04",
+"i": 29,
+"page": "N4.7-importer-des-clients-apercu"
+},
+{
+"nn": "04",
+"i": 28,
+"page": "N4.7-importer-des-clients-fichier-refuse"
+}
+]
+},
+{
+"sorte": [
+"button",
+"clf",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "04",
+"i": 34,
+"page": "E4.1-clients-exporter-importer-et-statut"
+},
+{
+"nn": "04",
+"i": 35,
+"page": "E4.1-clients-societe-non-validee"
+},
+{
+"nn": "04",
+"i": 29,
+"page": "N4.7-importer-des-clients-apercu"
+},
+{
+"nn": "04",
+"i": 28,
+"page": "N4.7-importer-des-clients-fichier-refuse"
+}
+]
+},
+{
+"sorte": [
+"button",
+"clmenu",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 34,
+"page": "E4.1-clients-exporter-importer-et-statut"
+},
+{
+"nn": "04",
+"i": 35,
+"page": "E4.1-clients-societe-non-validee"
+},
+{
+"nn": "04",
+"i": 29,
+"page": "N4.7-importer-des-clients-apercu"
+},
+{
+"nn": "04",
+"i": 28,
+"page": "N4.7-importer-des-clients-fichier-refuse"
+}
+]
+},
+{
+"sorte": [
+"button",
+"clmenu2",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 48,
+"page": "E4.3-fiche-client-anonymisee"
+},
+{
+"nn": "04",
+"i": 47,
+"page": "E4.3-fiche-client-doublon-archive"
+},
+{
+"nn": "04",
+"i": 24,
+"page": "N4.5-anonymiser-la-fiche"
+},
+{
+"nn": "04",
+"i": 23,
+"page": "N4.5-donnees-personnelles-du-client"
+}
+]
+},
+{
+"sorte": [
+"button",
+"clnew",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 145,
+"page": "WC3-nouveau-client-depuis-un-dossier"
+}
+]
+},
+{
+"sorte": [
+"button",
+"clsom",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 38,
+"page": "E4.2-creer-client-entite-publique"
+},
+{
+"nn": "04",
+"i": 37,
+"page": "E4.2-creer-client-particulier"
+},
+{
+"nn": "04",
+"i": 39,
+"page": "E4.2-creer-client-refus"
+},
+{
+"nn": "04",
+"i": 42,
+"page": "E4.2-creer-client-saint-martin"
+}
+]
+},
+{
+"sorte": [
+"button",
+"cltri",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 34,
+"page": "E4.1-clients-exporter-importer-et-statut"
+},
+{
+"nn": "04",
+"i": 35,
+"page": "E4.1-clients-societe-non-validee"
+},
+{
+"nn": "04",
+"i": 29,
+"page": "N4.7-importer-des-clients-apercu"
+},
+{
+"nn": "04",
+"i": 28,
+"page": "N4.7-importer-des-clients-fichier-refuse"
+}
+]
+},
+{
+"sorte": [
+"button",
+"cltri",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "04",
+"i": 34,
+"page": "E4.1-clients-exporter-importer-et-statut"
+},
+{
+"nn": "04",
+"i": 35,
+"page": "E4.1-clients-societe-non-validee"
+},
+{
+"nn": "04",
+"i": 29,
+"page": "N4.7-importer-des-clients-apercu"
+},
+{
+"nn": "04",
+"i": 28,
+"page": "N4.7-importer-des-clients-fichier-refuse"
+}
+]
+},
+{
+"sorte": [
+"button",
+"crefx",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 62,
+"page": "N26.20-coordonnees-panneau-etablissement-vue-fontaine-a"
+},
+{
+"nn": "26",
+"i": 80,
+"page": "N26.20-coordonnees-panneau-etablissement-vue-s-haddad-p"
+},
+{
+"nn": "26",
+"i": 122,
+"page": "N26.4-bouton-enregistrement"
+}
+]
+},
+{
+"sorte": [
+"button",
+"dbfilt",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 82,
+"page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi"
+},
+{
+"nn": "04",
+"i": 36,
+"page": "E4.1-a-faire-fiches-a-anonymiser"
+},
+{
+"nn": "04",
+"i": 26,
+"page": "N4.6-fiches-a-anonymiser-vide"
+},
+{
+"nn": "04",
+"i": 25,
+"page": "N4.6-fiches-a-anonymiser"
+}
+]
+},
+{
+"sorte": [
+"button",
+"dbfilt",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "03",
+"i": 82,
+"page": "E3.8-tableau-de-bord-etablissement-regime-non-choisi"
+},
+{
+"nn": "04",
+"i": 36,
+"page": "E4.1-a-faire-fiches-a-anonymiser"
+},
+{
+"nn": "04",
+"i": 26,
+"page": "N4.6-fiches-a-anonymiser-vide"
+},
+{
+"nn": "04",
+"i": 25,
+"page": "N4.6-fiches-a-anonymiser"
+}
+]
+},
+{
+"sorte": [
+"button",
+"dlgo",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "11",
+"i": 34,
+"page": "N11.1-telecharger-documents-societe-micro-entrepreneur"
+},
+{
+"nn": "11",
+"i": 125,
+"page": "N11.11-page-telecharger-documents-societe-entrepreneur"
+},
+{
+"nn": "11",
+"i": 121,
+"page": "N11.11-page-telecharger-documents-societe-micro-entrepr"
+},
+{
+"nn": "11",
+"i": 10,
+"page": "N11.12-telecharger-documents-societe-lu-administrateur"
+}
+]
+},
+{
+"sorte": [
+"button",
+"dlpage",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 82,
+"page": "E5.12-pdf-etat-du-stock"
+},
+{
+"nn": "05",
+"i": 80,
+"page": "E5.12-telecharger-etat-du-stock"
+},
+{
+"nn": "05",
+"i": 81,
+"page": "E5.12-telecharger-pieces-originales"
+},
+{
+"nn": "05",
+"i": 101,
+"page": "N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi"
+}
+]
+},
+{
+"sorte": [
+"button",
+"dlracc",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 82,
+"page": "E5.12-pdf-etat-du-stock"
+},
+{
+"nn": "05",
+"i": 80,
+"page": "E5.12-telecharger-etat-du-stock"
+},
+{
+"nn": "05",
+"i": 81,
+"page": "E5.12-telecharger-pieces-originales"
+},
+{
+"nn": "05",
+"i": 101,
+"page": "N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi"
+}
+]
+},
+{
+"sorte": [
+"button",
+"dlrien",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "11",
+"i": 34,
+"page": "N11.1-telecharger-documents-societe-micro-entrepreneur"
+},
+{
+"nn": "11",
+"i": 125,
+"page": "N11.11-page-telecharger-documents-societe-entrepreneur"
+},
+{
+"nn": "11",
+"i": 121,
+"page": "N11.11-page-telecharger-documents-societe-micro-entrepr"
+},
+{
+"nn": "11",
+"i": 10,
+"page": "N11.12-telecharger-documents-societe-lu-administrateur"
+}
+]
+},
+{
+"sorte": [
+"button",
+"dltout",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 82,
+"page": "E5.12-pdf-etat-du-stock"
+},
+{
+"nn": "05",
+"i": 80,
+"page": "E5.12-telecharger-etat-du-stock"
+},
+{
+"nn": "05",
+"i": 81,
+"page": "E5.12-telecharger-pieces-originales"
+},
+{
+"nn": "05",
+"i": 101,
+"page": "N5.12-fichier-pdf-etat-stock-date-telecharge-piece-joi"
+}
+]
+},
+{
+"sorte": [
+"button",
+"dvenv",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "07",
+"i": 103,
+"page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie"
+}
+]
+},
+{
+"sorte": [
+"button",
+"ecrire",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 44,
+"page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet"
+},
+{
+"nn": "26",
+"i": 113,
+"page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort"
+},
+{
+"nn": "26",
+"i": 42,
+"page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet"
+},
+{
+"nn": "26",
+"i": 156,
+"page": "N26.23-aide-comptable-guide"
+}
+]
+},
+{
+"sorte": [
+"button",
+"go",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 87,
+"page": "E3.13-echeancier-sans-jour-de-depot"
+},
+{
+"nn": "03",
+"i": 102,
+"page": "F3.15-echeancier-vers-le"
+},
+{
+"nn": "03",
+"i": 75,
+"page": "N3.6-societe-etablissement-corse-ajaccio"
+},
+{
+"nn": "05",
+"i": 84,
+"page": "E5.14-stock-et-occasions-valeur-du-stock"
+}
+]
+},
+{
+"sorte": [
+"button",
+"go",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "03",
+"i": 63,
+"page": "E3.1-parametres-fiscaux-activite-exoneree"
+},
+{
+"nn": "03",
+"i": 54,
+"page": "E3.1-parametres-fiscaux-ajouts"
+},
+{
+"nn": "03",
+"i": 62,
+"page": "E3.1-parametres-fiscaux-exercice-2026-simplifie"
+},
+{
+"nn": "03",
+"i": 58,
+"page": "E3.1-parametres-fiscaux-hors-territoire-tva"
+}
+]
+},
+{
+"sorte": [
+"button",
+"go",
+"tab",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 48,
+"page": "E4.3-fiche-client-anonymisee"
+},
+{
+"nn": "04",
+"i": 46,
+"page": "E4.3-fiche-client-archivee"
+},
+{
+"nn": "04",
+"i": 47,
+"page": "E4.3-fiche-client-doublon-archive"
+},
+{
+"nn": "04",
+"i": 45,
+"page": "E4.3-fiche-client-particulier-menu"
+}
+]
+},
+{
+"sorte": [
+"button",
+"go",
+"tab",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "04",
+"i": 48,
+"page": "E4.3-fiche-client-anonymisee"
+},
+{
+"nn": "04",
+"i": 46,
+"page": "E4.3-fiche-client-archivee"
+},
+{
+"nn": "04",
+"i": 47,
+"page": "E4.3-fiche-client-doublon-archive"
+},
+{
+"nn": "04",
+"i": 45,
+"page": "E4.3-fiche-client-particulier-menu"
+}
+]
+},
+{
+"sorte": [
+"button",
+"grdesc",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 70,
+"page": "E3.5-menu-de-la-societe-version-des-regles"
+},
+{
+"nn": "03",
+"i": 81,
+"page": "E3.8-a-faire-franchise-documents-et-versions"
+},
+{
+"nn": "03",
+"i": 80,
+"page": "E3.8-a-faire-regimes-et-exercice"
+},
+{
+"nn": "03",
+"i": 72,
+"page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres"
+}
+]
+},
+{
+"sorte": [
+"button",
+"grmonte",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 70,
+"page": "E3.5-menu-de-la-societe-version-des-regles"
+},
+{
+"nn": "03",
+"i": 81,
+"page": "E3.8-a-faire-franchise-documents-et-versions"
+},
+{
+"nn": "03",
+"i": 80,
+"page": "E3.8-a-faire-regimes-et-exercice"
+},
+{
+"nn": "03",
+"i": 72,
+"page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres"
+}
+]
+},
+{
+"sorte": [
+"button",
+"grmvoir",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "11",
+"i": 157,
+"page": "E11.1-ajouter-un-graphique"
+},
+{
+"nn": "11",
+"i": 154,
+"page": "E11.1-tableau-de-bord-du-proprietaire"
+},
+{
+"nn": "11",
+"i": 156,
+"page": "E11.1-tableau-de-bord-graphiques"
+},
+{
+"nn": "12",
+"i": 62,
+"page": "E12.6-a-faire-depots"
+}
+]
+},
+{
+"sorte": [
+"button",
+"grretire",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 70,
+"page": "E3.5-menu-de-la-societe-version-des-regles"
+},
+{
+"nn": "03",
+"i": 81,
+"page": "E3.8-a-faire-franchise-documents-et-versions"
+},
+{
+"nn": "03",
+"i": 80,
+"page": "E3.8-a-faire-regimes-et-exercice"
+},
+{
+"nn": "03",
+"i": 72,
+"page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres"
+}
+]
+},
+{
+"sorte": [
+"button",
+"grvoir",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 70,
+"page": "E3.5-menu-de-la-societe-version-des-regles"
+},
+{
+"nn": "03",
+"i": 81,
+"page": "E3.8-a-faire-franchise-documents-et-versions"
+},
+{
+"nn": "03",
+"i": 80,
+"page": "E3.8-a-faire-regimes-et-exercice"
+},
+{
+"nn": "03",
+"i": 72,
+"page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres"
+}
+]
+},
+{
+"sorte": [
+"button",
+"invnew",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 63,
+"page": "N26.20-inventaire-ouverture-panneau-etablissement-vue-f"
+},
+{
+"nn": "26",
+"i": 81,
+"page": "N26.20-inventaire-ouverture-panneau-etablissement-vue-s"
+}
+]
+},
+{
+"sorte": [
+"button",
+"legal",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 44,
+"page": "N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet"
+},
+{
+"nn": "26",
+"i": 113,
+"page": "N26.2-menu-compte-ouvert-vu-p-lucien-responsable-fort"
+},
+{
+"nn": "26",
+"i": 42,
+"page": "N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet"
+},
+{
+"nn": "26",
+"i": 28,
+"page": "N26.8-menu-compte-ouvert-vu-m-joseph-responsable-lyon"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lpdeclimp",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "22",
+"i": 6,
+"page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lpficheimp",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "12",
+"i": 68,
+"page": "C12.8-fiche-d-un-rachat"
+},
+{
+"nn": "12",
+"i": 2,
+"page": "E12.1-fiche-rachat"
+},
+{
+"nn": "12",
+"i": 70,
+"page": "F12.1-fiche-controle"
+},
+{
+"nn": "12",
+"i": 73,
+"page": "F12.3-fiche-et-bon"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lpfilt",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "12",
+"i": 14,
+"page": "C12.1-ligne-du-livre"
+},
+{
+"nn": "12",
+"i": 13,
+"page": "C12.1-nouveau-rachat-personne-morale"
+},
+{
+"nn": "12",
+"i": 68,
+"page": "C12.8-fiche-d-un-rachat"
+},
+{
+"nn": "12",
+"i": 24,
+"page": "E12.1-bon-de-rachat-mineur"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lpfilt",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "12",
+"i": 14,
+"page": "C12.1-ligne-du-livre"
+},
+{
+"nn": "12",
+"i": 13,
+"page": "C12.1-nouveau-rachat-personne-morale"
+},
+{
+"nn": "12",
+"i": 68,
+"page": "C12.8-fiche-d-un-rachat"
+},
+{
+"nn": "12",
+"i": 24,
+"page": "E12.1-bon-de-rachat-mineur"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lpobjadd",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 36,
+"page": "E26.10-photo-de-l-objet-telephone"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lppresimp",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "12",
+"i": 7,
+"page": "E12.1-presenter-le-livre"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lpprespdf",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "12",
+"i": 7,
+"page": "E12.1-presenter-le-livre"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lpsel",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "12",
+"i": 27,
+"page": "E12.2-avant-recepisse"
+},
+{
+"nn": "12",
+"i": 25,
+"page": "E12.2-livre-societe"
+},
+{
+"nn": "12",
+"i": 26,
+"page": "E12.2-ouvrir-un-livre"
+},
+{
+"nn": "12",
+"i": 28,
+"page": "N12.2-historique-recepisses-declaration-prealable"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lpsel",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "12",
+"i": 27,
+"page": "E12.2-avant-recepisse"
+},
+{
+"nn": "12",
+"i": 25,
+"page": "E12.2-livre-societe"
+},
+{
+"nn": "12",
+"i": 26,
+"page": "E12.2-ouvrir-un-livre"
+},
+{
+"nn": "12",
+"i": 28,
+"page": "N12.2-historique-recepisses-declaration-prealable"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxcols",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 52,
+"page": "E4.5-services-exporter-importer-et-categories"
+},
+{
+"nn": "04",
+"i": 55,
+"page": "E4.7-fournisseurs-colonne-siren-et-pays"
+},
+{
+"nn": "04",
+"i": 70,
+"page": "F4.3-fournisseurs-sans-tuile-archives"
+},
+{
+"nn": "04",
+"i": 71,
+"page": "F4.4-fournisseurs-hors-de-france-et-de-monaco"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxf",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "06",
+"i": 71,
+"page": "E6.2-factures-lecture-seule"
+},
+{
+"nn": "06",
+"i": 70,
+"page": "E6.2-factures-liste-vide"
+},
+{
+"nn": "06",
+"i": 68,
+"page": "E6.2-factures-nature-et-recherche"
+},
+{
+"nn": "06",
+"i": 69,
+"page": "E6.2-factures-puces-transforme-et-cheque-impaye"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxf",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "06",
+"i": 71,
+"page": "E6.2-factures-lecture-seule"
+},
+{
+"nn": "06",
+"i": 70,
+"page": "E6.2-factures-liste-vide"
+},
+{
+"nn": "06",
+"i": 68,
+"page": "E6.2-factures-nature-et-recherche"
+},
+{
+"nn": "06",
+"i": 69,
+"page": "E6.2-factures-puces-transforme-et-cheque-impaye"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxpage",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "06",
+"i": 141,
+"page": "N6.10-clotures-caisse-etablissement-montreuil-vu-s-had"
+},
+{
+"nn": "06",
+"i": 143,
+"page": "N6.10-paiements-etablissement-montreuil-vu-s-haddad-pr"
+},
+{
+"nn": "07",
+"i": 154,
+"page": "N7.5-factures-vu-observateur-etablissement-c-morel-le"
+},
+{
+"nn": "09",
+"i": 53,
+"page": "E9.1-e-reporting-lyon"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxpage",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "06",
+"i": 71,
+"page": "E6.2-factures-lecture-seule"
+},
+{
+"nn": "06",
+"i": 68,
+"page": "E6.2-factures-nature-et-recherche"
+},
+{
+"nn": "06",
+"i": 69,
+"page": "E6.2-factures-puces-transforme-et-cheque-impaye"
+},
+{
+"nn": "06",
+"i": 87,
+"page": "E6.5-paiements-encaisser-un-acompte"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxt",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 52,
+"page": "E4.5-services-exporter-importer-et-categories"
+},
+{
+"nn": "04",
+"i": 55,
+"page": "E4.7-fournisseurs-colonne-siren-et-pays"
+},
+{
+"nn": "04",
+"i": 70,
+"page": "F4.3-fournisseurs-sans-tuile-archives"
+},
+{
+"nn": "04",
+"i": 71,
+"page": "F4.4-fournisseurs-hors-de-france-et-de-monaco"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxt",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "04",
+"i": 52,
+"page": "E4.5-services-exporter-importer-et-categories"
+},
+{
+"nn": "04",
+"i": 55,
+"page": "E4.7-fournisseurs-colonne-siren-et-pays"
+},
+{
+"nn": "04",
+"i": 70,
+"page": "F4.3-fournisseurs-sans-tuile-archives"
+},
+{
+"nn": "04",
+"i": 71,
+"page": "F4.4-fournisseurs-hors-de-france-et-de-monaco"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxtri",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 52,
+"page": "E4.5-services-exporter-importer-et-categories"
+},
+{
+"nn": "04",
+"i": 55,
+"page": "E4.7-fournisseurs-colonne-siren-et-pays"
+},
+{
+"nn": "04",
+"i": 70,
+"page": "F4.3-fournisseurs-sans-tuile-archives"
+},
+{
+"nn": "04",
+"i": 71,
+"page": "F4.4-fournisseurs-hors-de-france-et-de-monaco"
+}
+]
+},
+{
+"sorte": [
+"button",
+"lxtri",
+"",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "04",
+"i": 52,
+"page": "E4.5-services-exporter-importer-et-categories"
+},
+{
+"nn": "04",
+"i": 55,
+"page": "E4.7-fournisseurs-colonne-siren-et-pays"
+},
+{
+"nn": "04",
+"i": 70,
+"page": "F4.3-fournisseurs-sans-tuile-archives"
+},
+{
+"nn": "04",
+"i": 71,
+"page": "F4.4-fournisseurs-hors-de-france-et-de-monaco"
+}
+]
+},
+{
+"sorte": [
+"button",
+"m1filtre",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "09",
+"i": 86,
+"page": "E9.12-etablissements-adresse-de-reception"
+},
+{
+"nn": "09",
+"i": 87,
+"page": "E9.12-etablissements-ceder-adresse-retiree"
+},
+{
+"nn": "19",
+"i": 99,
+"page": "C19.12-documents-de-la-cession-deux-documents"
+},
+{
+"nn": "19",
+"i": 26,
+"page": "E19.10-carte-cedee"
+}
+]
+},
+{
+"sorte": [
+"button",
+"mclose",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "21",
+"i": 20,
+"page": "N21.1-cloture-livre-police-etablissement"
+}
+]
+},
+{
+"sorte": [
+"button",
+"nav",
+"",
+"",
+"ham"
+],
+"pages": [
+{
+"nn": "03",
+"i": 63,
+"page": "E3.1-parametres-fiscaux-activite-exoneree"
+},
+{
+"nn": "03",
+"i": 54,
+"page": "E3.1-parametres-fiscaux-ajouts"
+},
+{
+"nn": "03",
+"i": 62,
+"page": "E3.1-parametres-fiscaux-exercice-2026-simplifie"
+},
+{
+"nn": "03",
+"i": 58,
+"page": "E3.1-parametres-fiscaux-hors-territoire-tva"
+}
+]
+},
+{
+"sorte": [
+"button",
+"notifs",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 96,
+"page": "N26.1-panneau-etablissement-cabinet-ou-il-facture-ses"
+},
+{
+"nn": "26",
+"i": 112,
+"page": "N26.2-cloche-ouverte-avec-sa-carte-vue-p-lucien-respon"
+},
+{
+"nn": "26",
+"i": 61,
+"page": "N26.20-cloche-ouverte-avec-sa-carte-vue-fontaine-admini"
+},
+{
+"nn": "26",
+"i": 67,
+"page": "N26.20-clotures-caisse-panneau-etablissement-vue-fontai"
+}
+]
+},
+{
+"sorte": [
+"button",
+"palette",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "11",
+"i": 152,
+"page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc"
+},
+{
+"nn": "21",
+"i": 21,
+"page": "N21.1-comptes-lebrun-mobile-vu-n-lebrun"
+},
+{
+"nn": "21",
+"i": 24,
+"page": "N21.3-comptes-atelier-morel-vu-j-morel"
+},
+{
+"nn": "21",
+"i": 27,
+"page": "N21.3-comptes-atelier-morel-vu-n-bernard-administrateu"
+}
+]
+},
+{
+"sorte": [
+"button",
+"palrun",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 48,
+"page": "E26.11-palette-ouverte"
+},
+{
+"nn": "26",
+"i": 49,
+"page": "E26.11-palette-saisie"
+},
+{
+"nn": "26",
+"i": 38,
+"page": "N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c"
+},
+{
+"nn": "26",
+"i": 45,
+"page": "N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet"
+}
+]
+},
+{
+"sorte": [
+"button",
+"palrun",
+"",
+"dial",
+"on"
+],
+"pages": [
+{
+"nn": "26",
+"i": 48,
+"page": "E26.11-palette-ouverte"
+},
+{
+"nn": "26",
+"i": 49,
+"page": "E26.11-palette-saisie"
+},
+{
+"nn": "26",
+"i": 114,
+"page": "N26.2-palette-ctrl-k-ouverte-vue-p-lucien-responsable"
+},
+{
+"nn": "26",
+"i": 43,
+"page": "N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet"
+}
+]
+},
+{
+"sorte": [
+"button",
+"pdf",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "22",
+"i": 6,
+"page": "N21b.3-apercu-recepisse-declaration-prealable-pdf-ou-ph"
+}
+]
+},
+{
+"sorte": [
+"button",
+"ppadd",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 77,
+"page": "E5.9-essai-arrondi-au-dessus"
+},
+{
+"nn": "05",
+"i": 75,
+"page": "E5.9-prix-de-vente"
+},
+{
+"nn": "05",
+"i": 89,
+"page": "F5.6-formules-d-arrondi"
+},
+{
+"nn": "06",
+"i": 139,
+"page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p"
+}
+]
+},
+{
+"sorte": [
+"button",
+"ppessayer",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 77,
+"page": "E5.9-essai-arrondi-au-dessus"
+},
+{
+"nn": "05",
+"i": 76,
+"page": "E5.9-prix-de-vente-lecture-seule"
+},
+{
+"nn": "05",
+"i": 89,
+"page": "F5.6-formules-d-arrondi"
+},
+{
+"nn": "06",
+"i": 139,
+"page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p"
+}
+]
+},
+{
+"sorte": [
+"button",
+"ppx",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 77,
+"page": "E5.9-essai-arrondi-au-dessus"
+},
+{
+"nn": "05",
+"i": 75,
+"page": "E5.9-prix-de-vente"
+},
+{
+"nn": "05",
+"i": 89,
+"page": "F5.6-formules-d-arrondi"
+},
+{
+"nn": "06",
+"i": 139,
+"page": "N6.10-prix-vente-etablissement-montreuil-vu-s-haddad-p"
+}
+]
+},
+{
+"sorte": [
+"button",
+"pradd",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "06",
+"i": 138,
+"page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro"
+},
+{
+"nn": "07",
+"i": 120,
+"page": "E7.5-relances-apres-cheque-impaye"
+},
+{
+"nn": "07",
+"i": 121,
+"page": "E7.5-relances-entite-publique"
+},
+{
+"nn": "07",
+"i": 119,
+"page": "E7.5-relances-texte-des-paliers"
+}
+]
+},
+{
+"sorte": [
+"button",
+"prx",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "06",
+"i": 138,
+"page": "N6.10-relances-etablissement-montreuil-vu-s-haddad-pro"
+},
+{
+"nn": "07",
+"i": 120,
+"page": "E7.5-relances-apres-cheque-impaye"
+},
+{
+"nn": "07",
+"i": 121,
+"page": "E7.5-relances-entite-publique"
+},
+{
+"nn": "07",
+"i": 119,
+"page": "E7.5-relances-texte-des-paliers"
+}
+]
+},
+{
+"sorte": [
+"button",
+"pvclcherche",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 61,
+"page": "E4.10-creer-facture-adresse-et-reference"
+},
+{
+"nn": "04",
+"i": 62,
+"page": "E4.10-creer-facture-adresse-manquante"
+},
+{
+"nn": "04",
+"i": 63,
+"page": "E4.10-creer-facture-entite-publique"
+},
+{
+"nn": "04",
+"i": 65,
+"page": "E4.10-creer-facture-vies-indisponible"
+}
+]
+},
+{
+"sorte": [
+"button",
+"pvclpick",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 61,
+"page": "E4.10-creer-facture-adresse-et-reference"
+},
+{
+"nn": "04",
+"i": 62,
+"page": "E4.10-creer-facture-adresse-manquante"
+},
+{
+"nn": "04",
+"i": 63,
+"page": "E4.10-creer-facture-entite-publique"
+},
+{
+"nn": "04",
+"i": 65,
+"page": "E4.10-creer-facture-vies-indisponible"
+}
+]
+},
+{
+"sorte": [
+"button",
+"pvdel",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "06",
+"i": 67,
+"page": "E6.1-caisse-bon-d-avoir"
+},
+{
+"nn": "06",
+"i": 57,
+"page": "E6.1-caisse-client-non-resident"
+},
+{
+"nn": "06",
+"i": 60,
+"page": "E6.1-caisse-connexion-perdue"
+},
+{
+"nn": "06",
+"i": 58,
+"page": "E6.1-caisse-garantie-legale"
+}
+]
+},
+{
+"sorte": [
+"button",
+"pvprod",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 61,
+"page": "E4.10-creer-facture-adresse-et-reference"
+},
+{
+"nn": "04",
+"i": 62,
+"page": "E4.10-creer-facture-adresse-manquante"
+},
+{
+"nn": "04",
+"i": 63,
+"page": "E4.10-creer-facture-entite-publique"
+},
+{
+"nn": "04",
+"i": 65,
+"page": "E4.10-creer-facture-vies-indisponible"
+}
+]
+},
+{
+"sorte": [
+"button",
+"pvserv",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "04",
+"i": 61,
+"page": "E4.10-creer-facture-adresse-et-reference"
+},
+{
+"nn": "04",
+"i": 62,
+"page": "E4.10-creer-facture-adresse-manquante"
+},
+{
+"nn": "04",
+"i": 63,
+"page": "E4.10-creer-facture-entite-publique"
+},
+{
+"nn": "04",
+"i": 65,
+"page": "E4.10-creer-facture-vies-indisponible"
+}
+]
+},
+{
+"sorte": [
+"button",
+"regexp",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "06",
+"i": 99,
+"page": "E6.8-registre-attestation-et-archives"
+},
+{
+"nn": "06",
+"i": 101,
+"page": "E6.8-registre-chaine-rompue"
+},
+{
+"nn": "06",
+"i": 102,
+"page": "E6.8-registre-export-xlsx"
+},
+{
+"nn": "06",
+"i": 103,
+"page": "E6.8-registre-fiche-d-une-ligne"
+}
+]
+},
+{
+"sorte": [
+"button",
+"regverif",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 66,
+"page": "N26.20-caisse-securisee-panneau-etablissement-vue-fonta"
+},
+{
+"nn": "26",
+"i": 83,
+"page": "N26.20-caisse-securisee-panneau-etablissement-vue-s-had"
+}
+]
+},
+{
+"sorte": [
+"button",
+"theme",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "26",
+"i": 1,
+"page": "E26.1-menu-du-compte-etablissement-informations-legales"
+},
+{
+"nn": "26",
+"i": 2,
+"page": "E26.1-menu-du-compte-etablissement-ouvert"
+},
+{
+"nn": "26",
+"i": 3,
+"page": "E26.2-menu-du-compte-societe-informations-legales"
+},
+{
+"nn": "26",
+"i": 7,
+"page": "E26.2-menu-du-compte-societe-ouvert"
+}
+]
+},
+{
+"sorte": [
+"button",
+"umenu",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "11",
+"i": 152,
+"page": "N11.17-page-ecritures-menu-entrepreneur-individuel-bnc"
+},
+{
+"nn": "2",
+"i": 75,
+"page": "X1-inscription-close-menu-du-compte"
+},
+{
+"nn": "23",
+"i": 30,
+"page": "E23.9-a-faire-etablissement-proprietaire"
+},
+{
+"nn": "26",
+"i": 51,
+"page": "F26.20-menu-du-compte-panneau-administrateur"
+}
+]
+},
+{
+"sorte": [
+"div",
+"",
+"menuitemradio",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 70,
+"page": "E3.5-menu-de-la-societe-version-des-regles"
+},
+{
+"nn": "03",
+"i": 81,
+"page": "E3.8-a-faire-franchise-documents-et-versions"
+},
+{
+"nn": "03",
+"i": 80,
+"page": "E3.8-a-faire-regimes-et-exercice"
+},
+{
+"nn": "03",
+"i": 72,
+"page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres"
+}
+]
+},
+{
+"sorte": [
+"div",
+"",
+"menuitemradio",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "03",
+"i": 70,
+"page": "E3.5-menu-de-la-societe-version-des-regles"
+},
+{
+"nn": "03",
+"i": 81,
+"page": "E3.8-a-faire-franchise-documents-et-versions"
+},
+{
+"nn": "03",
+"i": 80,
+"page": "E3.8-a-faire-regimes-et-exercice"
+},
+{
+"nn": "03",
+"i": 72,
+"page": "N3.5-saisie-ou-modification-credit-tva-depart-societe-apres"
+}
+]
+},
+{
+"sorte": [
+"div",
+"m1fermerfenetre-fond",
+"",
+"",
+"voile"
+],
+"pages": [
+{
+"nn": "04",
+"i": 83,
+"page": "E4.13-101-comptes-portee-et-autorisations-de-societe"
+}
+]
+},
+{
+"sorte": [
+"div",
+"mclose-bg",
+"",
+"",
+"ov"
+],
+"pages": [
+{
+"nn": "04",
+"i": 68,
+"page": "E4.12-charges-fournisseur-de-la-societe"
+},
+{
+"nn": "04",
+"i": 77,
+"page": "F4.12-charges-aide-du-fournisseur"
+},
+{
+"nn": "07",
+"i": 103,
+"page": "E7.2-devis-envoyer-par-e-mail-apercu-et-copie"
+},
+{
+"nn": "07",
+"i": 104,
+"page": "E7.2-devis-envoyer-par-e-mail-message-trop-long"
+}
+]
+},
+{
+"sorte": [
+"div",
+"mclose-bg",
+"",
+"dial",
+"ov"
+],
+"pages": [
+{
+"nn": "12",
+"i": 13,
+"page": "C12.1-nouveau-rachat-personne-morale"
+},
+{
+"nn": "12",
+"i": 68,
+"page": "C12.8-fiche-d-un-rachat"
+},
+{
+"nn": "12",
+"i": 2,
+"page": "E12.1-fiche-rachat"
+},
+{
+"nn": "12",
+"i": 22,
+"page": "E12.1-nouveau-depot-estimation"
+}
+]
+},
+{
+"sorte": [
+"div",
+"navclose",
+"",
+"",
+"scrim"
+],
+"pages": [
+{
+"nn": "03",
+"i": 63,
+"page": "E3.1-parametres-fiscaux-activite-exoneree"
+},
+{
+"nn": "03",
+"i": 54,
+"page": "E3.1-parametres-fiscaux-ajouts"
+},
+{
+"nn": "03",
+"i": 62,
+"page": "E3.1-parametres-fiscaux-exercice-2026-simplifie"
+},
+{
+"nn": "03",
+"i": 58,
+"page": "E3.1-parametres-fiscaux-hors-territoire-tva"
+}
+]
+},
+{
+"sorte": [
+"input",
+"",
+"switch",
+"",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 81,
+"page": "E5.12-telecharger-pieces-originales"
+},
+{
+"nn": "05",
+"i": 64,
+"page": "E5.5-facture-a-recevoir"
+},
+{
+"nn": "05",
+"i": 58,
+"page": "E5.5-totaux-tva-a-verifier"
+},
+{
+"nn": "05",
+"i": 63,
+"page": "E5.5-tva-a-la-main"
+}
+]
+},
+{
+"sorte": [
+"input",
+"",
+"switch",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "05",
+"i": 60,
+"page": "E5.5-creer-produit-prix-impose"
+},
+{
+"nn": "05",
+"i": 91,
+"page": "F5.8-avoir-numero-facultatif"
+},
+{
+"nn": "05",
+"i": 10,
+"page": "N5.3-avoir-avec-retour"
+},
+{
+"nn": "05",
+"i": 11,
+"page": "N5.3-avoir-sans-retour"
+}
+]
+},
+{
+"sorte": [
+"span",
+"",
+"tab",
+"",
+""
+],
+"pages": [
+{
+"nn": "14",
+"i": 17,
+"page": "R14.1-fenetre-cloture-de-caisse"
+},
+{
+"nn": "14",
+"i": 32,
+"page": "R14.1-fenetre-encaissements-carte-troc-nantes"
+},
+{
+"nn": "14",
+"i": 12,
+"page": "R14.1-fenetre-encaissements"
+},
+{
+"nn": "14",
+"i": 8,
+"page": "R14.1-fenetre-facture-d-achat-piece-manquante"
+}
+]
+},
+{
+"sorte": [
+"span",
+"",
+"tab",
+"",
+"on"
+],
+"pages": [
+{
+"nn": "14",
+"i": 61,
+"page": "N14.2-etat-du-stock-cabinet"
+},
+{
+"nn": "14",
+"i": 0,
+"page": "R14.1-avant-votre-lien"
+},
+{
+"nn": "14",
+"i": 1,
+"page": "R14.1-cabinet-non-verifie"
+},
+{
+"nn": "14",
+"i": 2,
+"page": "R14.1-case-close"
+}
+]
+},
+{
+"sorte": [
+"summary",
+"",
+"",
+"",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 54,
+"page": "E3.1-parametres-fiscaux-ajouts"
+},
+{
+"nn": "03",
+"i": 56,
+"page": "E3.1-parametres-fiscaux-micro-entrepreneur"
+},
+{
+"nn": "03",
+"i": 55,
+"page": "E3.1-parametres-fiscaux-saint-martin-et-societe-mixte"
+},
+{
+"nn": "03",
+"i": 86,
+"page": "E3.11-dossier-fiche-fiscalite-reglages-de-la-societe"
+}
+]
+},
+{
+"sorte": [
+"summary",
+"",
+"",
+"dial",
+""
+],
+"pages": [
+{
+"nn": "03",
+"i": 4,
+"page": "N3.1-regime-de-tva-activite-exoneree-sans-motif"
+},
+{
+"nn": "03",
+"i": 5,
+"page": "N3.1-regime-de-tva-activite-exoneree"
+},
+{
+"nn": "03",
+"i": 11,
+"page": "N3.1-regime-de-tva-concurrence"
+},
+{
+"nn": "03",
+"i": 10,
+"page": "N3.1-regime-de-tva-deja-prevu"
+}
+]
+}
+]

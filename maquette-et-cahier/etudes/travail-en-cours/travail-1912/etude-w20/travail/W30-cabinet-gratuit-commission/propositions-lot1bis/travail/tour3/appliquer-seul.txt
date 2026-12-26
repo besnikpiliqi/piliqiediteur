@@ -1,0 +1,18 @@
+.claude/feuille-de-route.md : 30 lignes avant, 30 après, 23944 caractères
+.claude/rules/abonnements-formules.md : 57 lignes avant, 57 après, 37391 caractères
+.claude/rules/abonnements.md : 98 lignes avant, 98 après, 38383 caractères
+.claude/rules/activites-et-limites.md : 63 lignes avant, 63 après, 12139 caractères
+.claude/rules/administration-de-l-editeur.md : 98 lignes avant, 98 après, 38790 caractères
+.claude/rules/commission-paiement-en-ligne.md : 38 lignes avant, 38 après, 39727 caractères
+.claude/rules/comptabilite-cloture-banque-et-tresorerie.md : 61 lignes avant, 61 après, 25359 caractères
+.claude/rules/conservation-et-effacements.md : 53 lignes avant, 53 après, 13799 caractères
+.claude/rules/demandes-repetees.md : 37 lignes avant, 37 après, 21070 caractères
+.claude/rules/emails-audit-fichiers.md : 124 lignes avant, 124 après, 34071 caractères
+.claude/rules/integrations-et-paiement-en-ligne.md : 69 lignes avant, 69 après, 38764 caractères
+.claude/rules/isolation-et-lectures.md : 98 lignes avant, 98 après, 30099 caractères
+.claude/rules/lois-a-relire-suite.md : 23 lignes avant, 23 après, 8817 caractères
+.claude/rules/nouveau-piliqi.md : 42 lignes avant, 42 après, 17342 caractères
+.claude/rules/paiements-et-avoirs.md : 91 lignes avant, 91 après, 23574 caractères
+.claude/rules/tables-de-la-base.md : 226 lignes avant, 226 après, 38816 caractères
+CLAUDE.md : 129 lignes avant, 129 après, 23409 caractères
+appliqué 52 entrées sur 17 fichiers

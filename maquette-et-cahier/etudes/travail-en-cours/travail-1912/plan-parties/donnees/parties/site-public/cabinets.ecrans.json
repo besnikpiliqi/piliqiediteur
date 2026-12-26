@@ -1,0 +1,58 @@
+{
+ "partie": "site-public/cabinets",
+ "ecrans": [
+  {
+   "code": "SP6",
+   "galerie": "Cabinets d’expertise comptable",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP6-cabinets.html",
+     "titre": "Cabinets d’expertise comptable"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "PILIQI est gratuit pour votre cabinet",
+     "Vos clients entrent par un lien",
+     "Vous invitez par le SIREN",
+     "Il choisit son abonnement",
+     "Le lien fait naître le dossier",
+     "Une pièce, un état",
+     "La lettre de mission se signe en ligne",
+     "Le dossier, de l’écriture au livrable",
+     "Les pièces",
+     "Les écritures",
+     "La révision",
+     "Les livrables",
+     "La TVA et l’impôt",
+     "Chacun son rôle, dossier par dossier",
+     "Tout ce qui entoure le dossier",
+     "La vigilance",
+     "La paie et la DSN",
+     "Le juridique",
+     "Vos honoraires",
+     "Le temps et les échéances",
+     "Vos méthodes",
+     "Ce que PILIQI ne fait pas pour vous",
+     "Votre client garde la main",
+     "Inscrivez votre cabinet"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Une pièce, un état« À traiter », « Question » ou « Traitée ». Votre question arrive au client sur la pièce elle-même, et sa réponse revient ",
+     "La lettre de mission se signe en ligneVotre signataire d’abord, votre client ensuite, chacun avec la double authentification. La lettre sign",
+     "La vigilanceLa vigilance anti-blanchiment de chaque client se tient dans son dossier. Votre client ne la voit jamais.",
+     "La paie et la DSNLes variables du mois se demandent dans un échange « Paie », que seuls lisent le gestionnaire de paie et le signataire. Il ",
+     "Le juridiqueActes, formalités, approbation des comptes et décisions des associés.",
+     "Vos honorairesIls se préparent depuis la lettre de mission signée et se facturent dans votre établissement, à vos clients liés.",
+     "Le temps et les échéancesLe temps passé par dossier, et l’échéancier de tous vos clients sur une page.",
+     "Vos méthodesModèles d’écritures, cycles de révision, seuils et lettres de mission : vous les réglez une fois, vos dossiers les reprennent."
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

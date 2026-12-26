@@ -1,0 +1,503 @@
+{
+ "partie": "etablissement/paiement-en-ligne",
+ "ecrans": [
+  {
+   "code": "E23.6",
+   "galerie": "Menu d’un établissement : « Paiement en ligne »",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html",
+     "titre": "Menu d’un établissement : « Paiement en ligne »"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Facture FAC-MTR-2027-000394",
+     "Facture",
+     "Lignes",
+     "TVA par taux",
+     "Totaux et règlement",
+     "Paiements reçus",
+     "Envois",
+     "Transmission électronique"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Référence",
+       "Article",
+       "Quantité",
+       "PU HT",
+       "PU TTC",
+       "Remise",
+       "Taux TVA",
+       "Total HT",
+       "TVA",
+       "Total TTC"
+      ],
+      "lignes": 3,
+      "exemple": [
+       "Service",
+       "Frais de port",
+       "1",
+       "5,75 €",
+       "6,90 €",
+       "—",
+       "20 %",
+       "5,75 €",
+       "1,15 €",
+       "6,90 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Taux",
+       "Base HT",
+       "TVA"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "20 %",
+       "245,92 €",
+       "49,18 €"
+      ]
+     },
+     {
+      "colonnes": [
+       "Nature",
+       "Reçu le",
+       "Mode",
+       "Montant imputé",
+       "Référence",
+       "N° du reçu",
+       "Actions"
+      ],
+      "lignes": 1,
+      "exemple": [
+       "Paiement",
+       "27/11/2027",
+       "Virement",
+       "118,04 €",
+       "VIR 20271127-685",
+       "RP-MTR-2027-000001",
+       "Contre-passer"
+      ]
+     },
+     {
+      "colonnes": [
+       "Date et heure",
+       "Nature",
+       "Destinataire",
+       "État",
+       ""
+      ],
+      "lignes": 2,
+      "exemple": [
+       "27/11/2027 à 14:05",
+       "Reçu de paiement",
+       "compta@sasnettoyagepr.example",
+       "Remis au serveur du destinataire",
+       "Voir le message envoyé"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [
+     [
+      "Numéro",
+      "FAC-MTR-2027-000394"
+     ],
+     [
+      "Statut",
+      "Partiellement payée"
+     ],
+     [
+      "Client",
+      "SAS Nettoyage Pro Est"
+     ],
+     [
+      "Émise le",
+      "19/11/2027 à 11:23"
+     ],
+     [
+      "Échéance",
+      "03/01/2028"
+     ],
+     [
+      "Créée par",
+      "H. Perrin"
+     ],
+     [
+      "Devis d’origine",
+      "—"
+     ],
+     [
+      "Nature de l’opération",
+      "Vente en France"
+     ],
+     [
+      "Total HT",
+      "245,92 €"
+     ],
+     [
+      "Total TVA",
+      "49,18 €"
+     ],
+     [
+      "Total TTC",
+      "295,10 €"
+     ],
+     [
+      "Payé",
+      "118,04 €"
+     ],
+     [
+      "Crédité par avoir",
+      "0,00 €"
+     ],
+     [
+      "Restant dû",
+      "177,06 €"
+     ],
+     [
+      "Circuit réglementaire",
+      "Facture électronique, par la plateforme agréée"
+     ],
+     [
+      "Statut de transmission",
+      "Rejetée"
+     ]
+    ],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Factures",
+     "sorte": "mène à",
+     "cible": "E6.2 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Encaisser",
+     "sorte": "mène à",
+     "cible": "E6.3 · Encaisser",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Télécharger le PDF",
+     "sorte": "mène à",
+     "cible": "F12.9 · Factures",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Envoyer par e-mail",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Avoir",
+     "sorte": "mène à",
+     "cible": "E6.10 · Nouvel avoir",
+     "partie_cible": "etablissement/avoirs",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Contre-passer",
+     "sorte": "mène à",
+     "cible": "E6.3 · Contre-passer",
+     "partie_cible": "etablissement/paiements",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+    },
+    {
+     "libelle": "Voir le message envoyé",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-E23.6-menu-etablissement-paiement-en-ligne.html"
+    }
+   ]
+  },
+  {
+   "code": "EM23.1",
+   "galerie": "E-mail : paiement en ligne contesté",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/EM23.1-email-paiement-en-ligne-conteste.html",
+     "titre": "E-mail : paiement en ligne contesté"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir la facture",
+     "sorte": "mène à",
+     "cible": "E23.1 · Fiche d’une facture : paiement en ligne contesté",
+     "partie_cible": "etablissement/factures",
+     "zone": "page",
+     "premiere_page": "images-module-23/EM23.1-email-paiement-en-ligne-conteste.html"
+    }
+   ]
+  },
+  {
+   "code": "EM23.2",
+   "galerie": "E-mail : compte à reconnecter",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/EM23.2-email-compte-a-reconnecter.html",
+     "titre": "E-mail : compte à reconnecter"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Reconnecter",
+     "sorte": "mène à",
+     "cible": "N23.5 · Intégrations : vue du propriétaire",
+     "partie_cible": "societe/integrations",
+     "zone": "page",
+     "premiere_page": "images-module-23/EM23.2-email-compte-a-reconnecter.html"
+    }
+   ]
+  },
+  {
+   "code": "EM23.3",
+   "galerie": "E-mail : alerte de sécurité, compte branché",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/EM23.3-email-alerte-de-securite-branche.html",
+     "titre": "E-mail : alerte de sécurité, compte branché"
+    },
+    {
+     "chemin": "en-cours/images-module-23/EM23.3-email-alerte-de-securite-coupe.html",
+     "titre": "E-mail : alerte de sécurité, compte coupé"
+    },
+    {
+     "chemin": "en-cours/images-module-23/EM23.3-email-alerte-de-securite-debranche.html",
+     "titre": "E-mail : alerte de sécurité, compte débranché"
+    }
+   ],
+   "page": {
+    "intitules": [],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Ouvrir « Intégrations »",
+     "sorte": "mène à",
+     "cible": "N23.5 · Intégrations : vue du propriétaire",
+     "partie_cible": "societe/integrations",
+     "zone": "page",
+     "premiere_page": "images-module-23/EM23.3-email-alerte-de-securite-branche.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.1",
+   "galerie": "Paiement en ligne : compte à reconnecter",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html",
+     "titre": "Paiement en ligne : compte à reconnecter"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-N23.1-compte-branche.html",
+     "titre": "Paiement en ligne : compte branché"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-branche-cayenne.html",
+     "titre": "Paiement en ligne · Cayenne · Centre · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-branche-sans-commission.html",
+     "titre": "Paiement en ligne sans commission · PILIQI"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-N23.1-compte-coupe.html",
+     "titre": "Paiement en ligne : compte coupé"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-N23.1-compte-coupe-d-office.html",
+     "titre": "Paiement en ligne : compte coupé d’office"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-debranche.html",
+     "titre": "Paiement en ligne : compte débranché"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-N23.1-compte-en-attente-de-verification.html",
+     "titre": "Paiement en ligne : en attente de vérification"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-N23.1-compte-en-erreur.html",
+     "titre": "Paiement en ligne : compte en erreur"
+    },
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-N23.1-compte-non-branche.html",
+     "titre": "Paiement en ligne : compte non branché"
+    },
+    {
+     "chemin": "en-cours/images-module-23/N23.1-compte-vue-du-responsable.html",
+     "titre": "Paiement en ligne : vue du responsable"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiement en ligne",
+     "Compte chez Stripe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressÀ reconnecterL’accès de PILIQI à vo",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressConnectéConnecté le15/11/2027 à 09:",
+     "STCompte chez StripeCompte de la société SAS Mobile Express, connecté dans Intégrations de l’espace de la sociétéConnectéConnecté le22/11/20",
+     "STCompte chez StripeCompte de la société SAS Logistique Rivage, connecté dans Intégrations de l’espace de la sociétéConnectéConnecté le04/01",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressCoupéCoupé le 20/11/2027 par S. Had",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressCoupéCompte coupé d’office depuis l",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressDébranchéCoupé le 20/11/2027 par S.",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressÀ compléter chez StripeStripe atten",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressEn erreurStripe refuse les appels d",
+     "STCompte chez StripeCompte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile ExpressNon connectéAucun compte n’est conn"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html"
+    },
+    {
+     "libelle": "Ouvrir Intégrations",
+     "sorte": "mène à",
+     "cible": "N23.5 · Intégrations : vue du propriétaire",
+     "partie_cible": "societe/integrations",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-N23.1-compte-a-reconnecter.html"
+    },
+    {
+     "libelle": "Ouvrir Intégrations",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.1-compte-branche-sans-commission.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.7",
+   "galerie": "Paiement en ligne : page non ouverte",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-23-N23.7-page-non-ouverte-a-votre-compte.html",
+     "titre": "Paiement en ligne : page non ouverte"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiement en ligne"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-23-N23.7-page-non-ouverte-a-votre-compte.html"
+    }
+   ]
+  },
+  {
+   "code": "N23.9",
+   "galerie": "Paiement en ligne : compte de la société",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html",
+     "titre": "Paiement en ligne : compte de la société"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Paiement en ligne",
+     "Compte chez Stripe"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "STCompte chez StripeCompte de la société SAS Mobile Express, connecté dans Intégrations de l’espace de la sociétéConnectéConnecté le22/11/20"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html"
+    },
+    {
+     "libelle": "Ouvrir Intégrations",
+     "sorte": "mène à",
+     "cible": "N23.5 · Intégrations : vue du propriétaire",
+     "partie_cible": "societe/integrations",
+     "zone": "page",
+     "premiere_page": "images-module-23/N23.9-paiement-en-ligne-compte-de-la-societe.html"
+    }
+   ]
+  }
+ ]
+}

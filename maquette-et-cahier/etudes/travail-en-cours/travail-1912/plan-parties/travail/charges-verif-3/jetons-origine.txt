@@ -1,0 +1,12 @@
+avant 1766 jetons, après 1974 ; disparus 11 ; nouveaux 219
+DISPARU cit abonnements-formules.md:32
+DISPARU cit outillage.md:53
+DISPARU code $fillable = ['etablissement_id', 'type', 'type_de_la_societe_id', 'fournisseur', 'fournisseur_id', 'numero_piece', 'date_piece', 'date_paiement', 'date_livraison', 'mois_tva', 'autoliquidation', 'fournisseur_opte_debits', 'note', 'ttc_annonce', 'motif_correction', 'motif_renvoi']
+DISPARU code $fillable = ['nature', 'affectation', 'taux', 'sans_tva', 'ht', 'taxe_de_la_piece', 'tva', 'tva_deductible', 'immobilisation', 'immeuble', 'beneficiaire', 'nature_article']
+DISPARU code abonnements-formules.md:32
+DISPARU code commun/ecritures-comptables
+DISPARU code essai-charges-corrige.sortie.txt
+DISPARU code outillage.md:53
+DISPARU code plan-parties/travail/correction-charges/essai-charges-corrige.sql
+DISPARU guill les charges, notes de frais et indemnités déjà faites restent lisibles
+DISPARU guill régler les types habituels

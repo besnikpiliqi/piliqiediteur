@@ -1,0 +1,452 @@
+{
+ "partie": "cabinet/declaration",
+ "ecrans": [
+  {
+   "code": "R17.1",
+   "galerie": "TVA · Corriger la déclaration déposée",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html",
+     "titre": "TVA · Corriger la déclaration déposée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "SAS Atelier Morel",
+     "TVA de novembre 2027 · CA3",
+     "TVA de la période, calculée par PILIQI sur les ventes et les charges enregistrées",
+     "Comment ce montant est calculé",
+     "Règles appliquées",
+     "Le crédit de TVA de la société",
+     "Déclarations de TVA 2027"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Ligne",
+       "Libellé, et ce qu’elle veut dire",
+       "Base HT",
+       "TVA"
+      ],
+      "lignes": 9,
+      "exemple": [
+       "A1",
+       "Ventes et prestations de servicesLe total hors taxes de ce q",
+       "71 430 €",
+       ""
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "lignes": 11,
+      "exemple": [
+       "novembre 2027Déposée le 14/12/2027",
+       "71 430 €",
+       "14 286 €",
+       "6 431 €",
+       "7 855 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0427SAS Atelier MorelMenuiserie et agencement · 7 salariésCDPRIBSVML",
+     "TVA de la période, calculée par PILIQI sur les ventes et les charges enregistréesMontants figés à la préparation, le 10/12/2027.LigneLibellé",
+     "Comment ce montant est calculéTVA collectée à 20 %14 286,00 €= TVA due14 286,00 €− TVA récupérée sur les chargesCharges validées par le cabi",
+     "Règles appliquéesCA3 mensuelle, sur option.Cadeaux : TVA récupérable jusqu’à 73 € TTC par objet, par an et par bénéficiaire. Logement ou hôt",
+     "Déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 2027Déposée le 14/12/202771 430 €14 286 €6 431 €7 855"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Corriger la déclaration déposée",
+     "intitules": [
+      "Corriger la déclaration déposée",
+      "Comment corriger"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Remplacer le dépôtUn nouveau dépôt remplace le précédent jusqu’au 18/12/2027 environ ; ensuite, une ",
+       "type": "radio",
+       "nom": "correction"
+      },
+      {
+       "libelle": "Déposer une rectificativeToute la période se redépose, marquée « Rectificative de la CA3 du 14/12/20",
+       "type": "radio",
+       "nom": "correction"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "Q16.2 · Synthèse du dossier · tuiles et chiffre d’affaires par mois",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "mène à",
+     "cible": "R16.2 · Fiche · chef de mission",
+     "partie_cible": "cabinet/fiche",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Pièces",
+     "sorte": "mène à",
+     "cible": "R16.3 · Pièces · sans signataire",
+     "partie_cible": "cabinet/pieces",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Ventes et achats",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · journal des ventes",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Charges",
+     "sorte": "mène à",
+     "cible": "R14.2 · Charges · sans le report du crédit",
+     "partie_cible": "societe/charges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Banque",
+     "sorte": "mène à",
+     "cible": "N16.12 · Banque · règle du dossier créée · PILIQI",
+     "partie_cible": "cabinet/banque",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Écritures",
+     "sorte": "mène à",
+     "cible": "R16.5 · Écritures · brouillards et validées",
+     "partie_cible": "cabinet/ecritures",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Comptes",
+     "sorte": "mène à",
+     "cible": "N16.3 · Lettrage · lettrage partiel",
+     "partie_cible": "cabinet/comptes",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "TVA",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · chef de mission",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Conseil et IS",
+     "sorte": "mène à",
+     "cible": "N17.2 · Liasse · préparée",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "mène à",
+     "cible": "R17.4 · Mission · chef de mission",
+     "partie_cible": "cabinet/mission",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · membre retiré",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Indiquer le crédit de TVA",
+     "sorte": "autre exemple",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "i",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Télécharger le compte rendu du partenaire EDI",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Corriger la déclaration",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · télétransmise",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · télétransmise",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    },
+    {
+     "libelle": "Préparer la nouvelle déclaration",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · à préparer",
+     "partie_cible": "societe/tva",
+     "zone": "fenetre",
+     "premiere_page": "images-module-1d/images-module-17-R17.1-fenetre-corriger-la-declaration-deposee.html"
+    }
+   ]
+  },
+  {
+   "code": "R17.3",
+   "galerie": "Déclaration 2035 · à préparer",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/R17.3-declaration-2035-a-preparer.html",
+     "titre": "Déclaration 2035 · à préparer"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.3-declaration-2035-deposee-et-notee.html",
+     "titre": "Déclaration 2035 · déposée et notée"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.3-declaration-2035-noter-le-depot.html",
+     "titre": "Déclaration 2035 · noter le dépôt"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.3-declaration-2035-preparee.html",
+     "titre": "Déclaration 2035 · préparée"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "EI A. K., professeur de musique",
+     "Déclaration 2035 des revenus 2027",
+     "Rubriques de la 2035 et de ses annexes"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "0388EI A. K., professeur de musiqueProfesseur de musique · sans salariéCDPR",
+     "Déclaration 2035 des revenus 2027ÉtatLes dépenses de l’exercice ne sont pas toutes classées : 4 restent à classerÀ préparerÉchéance : date l",
+     "Rubriques de la 2035 et de ses annexesRecettes encaisséesCase 1 de la 2035 · honoraires des relevés classés112 840,00 €Dépenses professionne",
+     "Déclaration 2035 des revenus 2027ÉtatDéposée le 29/04/2028 par le cabinet, hors de PILIQI · accusé de dépôt en pièce jointeDéposée le 29/04/",
+     "Déclaration 2035 des revenus 2027ÉtatPréparée le 30/03/2028PréparéeÉchéance : date légale : le deuxième jour ouvré qui suit le 1er mai, à co",
+     "Déclaration 2035 des revenus 2027ÉtatPréparée le 30/03/2028 par Paul R., depuis « Recettes et dépenses » classé et validéPréparéeÉchéance : "
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Noter le dépôt",
+     "intitules": [
+      "Noter le dépôt"
+     ],
+     "tableaux": [],
+     "champs": [
+      {
+       "libelle": "Nature",
+       "type": "text"
+      },
+      {
+       "libelle": "Date du dépôt",
+       "type": "text"
+      },
+      {
+       "libelle": "Code de votre application d’authentification",
+       "type": "text"
+      }
+     ],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Dossiers",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossiers",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Synthèse",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue dans PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Fiche",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Recettes et dépenses",
+     "sorte": "mène à",
+     "cible": "R16.4 · Recettes et dépenses · dossier 0388 (déclaration contrôlée)",
+     "partie_cible": "cabinet/recettes-et-depenses",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Déclaration 2035",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Contrôles",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · dossier BNC",
+     "partie_cible": "cabinet/controles",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Mission",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Échanges",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · signataire",
+     "partie_cible": "cabinet/echanges",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Préparer la 2035",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · préparée",
+     "partie_cible": "cabinet/declaration",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-a-preparer.html"
+    },
+    {
+     "libelle": "Télécharger (PDF et tableur)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-deposee-et-notee.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "affiche",
+     "cible": "R17.3 · Déclaration 2035 · noter le dépôt",
+     "partie_cible": "cabinet/declaration",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-noter-le-depot.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · préparée",
+     "partie_cible": "cabinet/declaration",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-noter-le-depot.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · préparée",
+     "partie_cible": "cabinet/declaration",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-noter-le-depot.html"
+    },
+    {
+     "libelle": "Enregistrer le dépôt",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · déposée et notée",
+     "partie_cible": "cabinet/declaration",
+     "zone": "fenetre",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-noter-le-depot.html"
+    },
+    {
+     "libelle": "Noter le dépôt",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · noter le dépôt",
+     "partie_cible": "cabinet/declaration",
+     "zone": "page",
+     "premiere_page": "images-module-17/R17.3-declaration-2035-preparee.html"
+    }
+   ]
+  }
+ ]
+}

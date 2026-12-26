@@ -1,0 +1,50 @@
+{
+ "partie": "2",
+ "nombre_ecrans": 1,
+ "nombre_boutons": 1,
+ "ecrans": [
+  {
+   "ecran": "Mise en service de la double authentification d’un membre du cabinet (fenêtre du profil)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N2-fenetre-mettre-service-double-authentification-e",
+     "index": 1,
+     "libelle": "Activer la double authentification",
+     "source": "regle",
+     "raison": "le profil et sa fenêtre sont dessinés pour une société (C. Ferrand), jamais pour un compte du cabinet : un lien de contenu ne passe pas du cabinet à la société"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "A2-inscription-cabinet",
+   "index": 3,
+   "libelle": "Retour",
+   "cible": "A1-inscription-type-choisi",
+   "raison": "étape précédente : le type choisi"
+  },
+  {
+   "page": "A2-inscription-cabinet",
+   "index": 4,
+   "libelle": "Continuer",
+   "cible": "A3-inscription-proprietaire",
+   "raison": "étape 3 : le propriétaire"
+  },
+  {
+   "page": "L1-lien-etablissements",
+   "index": 1,
+   "libelle": "Saisir un NIC",
+   "cible": "L1-lien-nic-refuse",
+   "raison": "le champ du NIC saisi à la main, dessiné avec ses refus (page proche : L1-lien-diffusion-partielle pour une autre société)"
+  },
+  {
+   "page": "T9-transmission-en-attente",
+   "index": 18,
+   "libelle": "Annuler la transmission",
+   "cible": "T8-transmission-proposer",
+   "raison": "la proposition est annulée : plus de proposition, on peut en refaire une"
+  }
+ ]
+}

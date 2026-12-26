@@ -1,0 +1,79 @@
+Juridique de Mon cabinet · C. Perrin · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · « Juridique » de l'espace de C. Perrin, administrateur : l'entrée « Juridique » de « Mon cabinet » ouverte par C. Perrin, administrateur : la vie sociale de SARL Troc Multimédia, lue dans la société (missions-du-cabinet.md l. 33 ; comptes-et-equipe.md l. 66).
+Ajout · « Décision déposée » : la décision signée en PDF avec sa date, sa forme et l'affectation du résultat ; PILIQI ne tient aucun registre légal et ne fait signer aucun procès-verbal (missions-du-cabinet.md l. 34).
+Ajout · « Les formalités se font sur le guichet unique, hors de PILIQI. » : chaque formalité se note avec son récépissé (missions-du-cabinet.md l. 36).
+Ajout · aucun bouton d'écriture : l'administrateur de tous les établissements lit « Mon cabinet » comme le propriétaire, sans rien changer (comptes-et-equipe.md l. 66).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+CP C. Perrin Administrateur · SARL Troc Multimédia
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Tableau de bord
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Mon cabinet
+Vue d'ensemble
+Messages
+Documents
+Comptabilité
+Déclarations
+Paie
+Juridique
+Mission et honoraires
+Le dossier vu par le cabinet
+Liaison et partage
+Règles fiscales 2027.4 Veille et mises à jour
+Mon cabinet · Cabinet Exemple
+Juridique
+La vie de votre société : approbation des comptes, décisions des associés, formalités.
+Votre société
+Forme SARL au capital de 8 000 €
+Dirigeant J. Masson, gérant
+Associés J. Masson (100 %)
+SIREN 006 679 310
+Approbation des comptes
+Étape
+Date
+Comptes 2026 approuvés
+28/06/2027
+Fait
+Affectation du résultat 2026
+Bénéfice 2026 de 22 900 € affecté en réserves
+Dépôt au greffe
+26/07/2027
+Fait
+Approbation des comptes 2027
+Avant le 30/06/2028
+À programmer par le cabinet
+En clair Dépôt des comptes signés avant le 30/06/2028 : il vaut approbation. J. Masson est l'associé unique et le seul gérant. Le cabinet prépare les projets de décision ; la décision signée de vos associés se dépose en PDF sur la page « Associés et dividendes ». Les formalités se font sur le guichet unique, hors de PILIQI.
+Décision déposée
+Décision de l'associé unique du 28/06/2027, déposée en PDF par Claire D., signataire du cabinet, le 29/06/2027.
+Forme Décision de l'associé unique
+Date de la décision 28/06/2027
+Affectation du résultat Bénéfice 2026 de 22 900 € affecté en réserves
+PILIQI ne tient pas les registres légaux et ne fait signer aucun procès-verbal : la décision signée se dépose en PDF.
+Ouvrir la décision
+Documents juridiques
+Comptes annuels 2026 · récépissé de dépôt au greffe 26/07/2027
+Ouvrir
+Décision de l'associé unique du 28/06/2027 28/06/2027
+Ouvrir
+Formalités
+Les formalités se font sur le guichet unique, hors de PILIQI.
+Formalité
+Date
+Récépissé
+Dépôt des comptes 2026 au greffe
+26/07/2027
+Ouvrir
+Bénéficiaires effectifs
+à noter avec son récépissé
+Lecture seule
+Seul le propriétaire écrit au cabinet. Vous lisez cette page comme le propriétaire la voit.

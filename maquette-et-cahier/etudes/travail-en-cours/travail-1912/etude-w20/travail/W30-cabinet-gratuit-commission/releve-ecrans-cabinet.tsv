@@ -1,0 +1,201 @@
+chemin	groupe	changement
+en-cours/images-module-03/E3.13-a-traiter-changement-de-reglage-fiscal.html	a	RÉÉCRIRE : lignes 0388/0719 ôtées du filtre et de la liste, totaux refaits
+en-cours/images-module-03/E3.13-echeancier-sans-jour-de-depot.html	a	RÉÉCRIRE : échéances du 0388 ôtées (aucun dossier), compteurs refaits ; ou Dr A. K. lié (point ouvert 6)
+en-cours/images-module-03/F3.15-a-traiter-echeance-vers-le.html	a	RÉÉCRIRE : lignes 0388/0719 ôtées du filtre et de la liste, totaux refaits
+en-cours/images-module-03/F3.15-echeancier-vers-le.html	a	RÉÉCRIRE : échéances du 0388 ôtées (aucun dossier), compteurs refaits ; ou Dr A. K. lié (point ouvert 6)
+en-cours/images-module-03/R3.5-menu-du-cabinet-version-des-regles.html	a	RÉÉCRIRE : lignes 0388/0719 ôtées du filtre et de la liste, totaux refaits
+en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont-apres.html	a	RÉÉCRIRE le fond (accueil) ; la fenêtre reste
+en-cours/images-module-13/N13.1-fenetre-noter-date-fin-relation-avec-client-dont.html	a	RÉÉCRIRE le fond (accueil) ; la fenêtre reste
+en-cours/images-module-13/N13.2-equipe-du-dossier-deja-un-signataire.html	a	RÉÉCRIRE : lignes 0388/0719 ôtées (une équipe ne se compose qu'après l'acceptation)
+en-cours/images-module-13/N13.2-equipe-du-dossier-qualite-perdue.html	a	RÉÉCRIRE : lignes 0388/0719 ôtées (une équipe ne se compose qu'après l'acceptation)
+en-cours/images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html	a	RÉÉCRIRE : filtres « Non liés » et « Invitations envoyées » et lignes 0388/0719 ôtés, compteurs refaits
+en-cours/images-module-13/N13.6-portefeuille-proprietaire.html	a	RÉÉCRIRE : filtres « Non liés » et « Invitations envoyées » et lignes 0388/0719 ôtés, compteurs refaits
+en-cours/images-module-13/R13.1-accueil-cabinet-suspendu.html	a	RÉÉCRIRE : phrase ôtée
+en-cours/images-module-13/R13.1-accueil-proprietaire-etapes-depliees.html	a	RÉÉCRIRE : « Nouveau dossier » remplacé par « Inviter un client » ; filtres et lignes non liées ôtés ; « Inviter le Dr A. K. » ôtée de « À faire » ; la demande reçue ouvre la liste des demandes
+en-cours/images-module-13/R13.3-dossiers-vide.html	a	RÉÉCRIRE : état vide qui mène à « Inviter un client » (un dossier naît quand le client accepte)
+en-cours/images-module-13/R13.6-journal-d-audit.html	a	GARDER : la trace d'une invitation existe sans dossier
+en-cours/images-module-15/R15.1-echanges-dossier-non-relie.html	a	RETIRER
+en-cours/images-module-16/N16.1-portefeuille-cabinet-entree-menu.html	a	RÉÉCRIRE : filtres « Non liés » et « Invitations envoyées » et lignes 0388/0719 ôtés, compteurs refaits
+en-cours/images-module-16/Q16.2-tuiles-et-graphique-de-la-synthese.html	a	RÉÉCRIRE : la mention « dossier non lié » s'ôte
+en-cours/images-module-16/R16.4-recettes-et-depenses.html	a	RÉÉCRIRE : dossier d'un client BNC lié (Dr A. K. après acceptation, ou un autre), en-tête « Client non lié » ôté (point ouvert 6)
+en-cours/images-module-16/R16.7-journal-des-dossiers-proprietaire.html	a	RÉÉCRIRE : ligne ôtée ou remplacée par l'invitation, sans dossier
+en-cours/images-module-17/F17.20-R16.1-synthese-client-non-lie.html	a	RETIRER
+en-cours/images-module-17/N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de.html	a	RETIRER
+en-cours/images-module-17/N17.3-livrables-client-non-lie.html	a	RETIRER
+en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet-apres.html	a	RÉÉCRIRE : ligne ôtée (aucun temps avant l'acceptation), total refait
+en-cours/images-module-17/R17.1-mon-temps-proprietaire-du-cabinet.html	a	RÉÉCRIRE : ligne ôtée (aucun temps avant l'acceptation), total refait
+en-cours/images-module-17/R17.1-tva-dossier-non-lie.html	a	RETIRER
+en-cours/images-module-17/R17.1-tva-noter-le-depot.html	a	RÉÉCRIRE sur un dossier lié (le geste reste pour un cabinet qui dépose hors de PILIQI) ou RETIRER s'il est déjà dessiné sur un dossier lié
+en-cours/images-module-17/R17.2-controles-dossier-bnc.html	a	RÉÉCRIRE : dossier d'un client BNC lié (Dr A. K. après acceptation, ou un autre), en-tête « Client non lié » ôté (point ouvert 6)
+en-cours/images-module-17/R17.3-declaration-2035-a-preparer.html	a	RÉÉCRIRE : dossier d'un client BNC lié (Dr A. K. après acceptation, ou un autre), en-tête « Client non lié » ôté (point ouvert 6)
+en-cours/images-module-17/R17.3-declaration-2035-deposee-et-notee.html	a	RÉÉCRIRE : dossier d'un client BNC lié (Dr A. K. après acceptation, ou un autre), en-tête « Client non lié » ôté (point ouvert 6)
+en-cours/images-module-17/R17.3-declaration-2035-noter-le-depot.html	a	RÉÉCRIRE : dossier d'un client BNC lié (Dr A. K. après acceptation, ou un autre), en-tête « Client non lié » ôté (point ouvert 6)
+en-cours/images-module-17/R17.3-declaration-2035-preparee.html	a	RÉÉCRIRE : dossier d'un client BNC lié (Dr A. K. après acceptation, ou un autre), en-tête « Client non lié » ôté (point ouvert 6)
+en-cours/images-module-17/R17.5-echeancier-dates-2028-a-confirmer.html	a	RÉÉCRIRE : échéances du 0388 ôtées (aucun dossier), compteurs refaits ; ou Dr A. K. lié (point ouvert 6)
+en-cours/images-module-18/F18.2-R15.2-a-faire-filtre-par-dossier.html	a	RÉÉCRIRE : deux dossiers ôtés du filtre, total refait
+en-cours/images-module-18/F18.2-R15.2-a-traiter-retire.html	a	RÉÉCRIRE : ligne devenue sans objet
+en-cours/images-module-18/F18.2-R16.2-fiche-collaboratrice.html	a	RÉÉCRIRE la phrase (plus de dossier non lié) ; le reste de la fiche reste
+en-cours/images-module-18/N18.2-revue-annuelle-vigilance-dossier-apres.html	a	RÉÉCRIRE le fond ; la fenêtre reste (bandeau « moyen de paiement » ôté là où il paraît)
+en-cours/images-module-18/N18.2-revue-annuelle-vigilance-dossier.html	a	RÉÉCRIRE le fond ; la fenêtre reste (bandeau « moyen de paiement » ôté là où il paraît)
+en-cours/images-module-18/R18.1-conseil-et-is-dossier-non-lie.html	a	RETIRER
+en-cours/images-module-1d/REF-11-menu-proprietaire-espace-du-cabinet.html	a	RÉÉCRIRE : « Inviter un client » à la place de « Nouveau dossier »
+en-cours/images-module-1d/images-module-13-N13.1-fiche-membre-qualite-radiee.html	a	RÉÉCRIRE : ligne « 0388 Dr A. K. » ôtée tant que le client n'est pas lié (ou Dr A. K. lié : point ouvert 6)
+en-cours/images-module-1d/images-module-13-R13.1-accueil-cabinet-non-actif.html	a	RÉÉCRIRE : un cabinet non validé n'a ni dossier ni client ; seuls membres, méthodes et modèles
+en-cours/images-module-1d/images-module-13-R13.1-accueil-sans-dossier.html	a	RÉÉCRIRE : « Invitez votre premier client déjà sur PILIQI ou qui s'y inscrit »
+en-cours/images-module-1d/images-module-18-F18.2-R15.2-a-faire-du-cabinet.html	a	RÉÉCRIRE : ligne d'invitation et échéances 0388/0719 ôtées ; la demande reçue et l'expiration d'invitation ouvrent la liste des invitations
+en-cours/images-module-1d/images-module-21-R21.1-menu-du-cabinet-donnees-personnelles.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier »
+en-cours/images-module-1d/images-module-22-R22.1-menu-du-cabinet-api-et-webhooks.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier »
+en-cours/images-module-1d/images-module-24-R24.2-accueil-du-cabinet-espace-du-cabinet.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier »
+en-cours/images-module-1d/images-module-24-R24.2-accueil-du-cabinet-menu-et-a-faire.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-25-R25.2-menu-du-cabinet-assistance-de-piliqi.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26-N26.2-maintenance-bandeau-cabinet.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26-N26.3-trop-de-demandes-cabinet.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26-N26.4-connexion-cabinet-perdue.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-informations-legales.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26-R26.1-menu-du-compte-du-cabinet-ouvert.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-ouverture-de-session.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-trois-cartes.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26-R26.2-carte-de-notification-cabinet-une-carte.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-1d/images-module-26b-F26.22-N13.1-fiche-d-un-membre.html	a	RÉÉCRIRE : ligne « 0388 Dr A. K. » ôtée tant que le client n'est pas lié (ou Dr A. K. lié : point ouvert 6)
+en-cours/images-module-1d/images-module-26b-F26.22-N13.3-retirer-un-membre.html	a	RÉÉCRIRE : ligne « 0388 Dr A. K. » ôtée tant que le client n'est pas lié (ou Dr A. K. lié : point ouvert 6)
+en-cours/images-module-1d/images-module-26b-F26.22-R13.1-accueil-proprietaire.html	a	RÉÉCRIRE : « Nouveau dossier » remplacé par « Inviter un client » ; filtres et lignes non liées ôtés ; « Inviter le Dr A. K. » ôtée de « À faire » ; la demande reçue ouvre la liste des demandes
+en-cours/images-module-24/N24.2-fenetre-changer-moyen-paiement-cabinet-exemple.html	a	RÉÉCRIRE le fond : accueil sans dossier non lié ni « Nouveau dossier » ; bandeau « Ajoutez un moyen de paiement à votre abonnement » et ligne « À faire » ôtés (cabinet gratuit)
+en-cours/images-module-25/R25.1-journal-du-cabinet-actes-de-l-editeur.html	a	GARDER : la trace d'une invitation existe sans dossier
+en-cours/images-module-26/N26.1-revue-annuelle-vigilance-dossier-cabinet.html	a	RÉÉCRIRE le fond ; la fenêtre reste (bandeau « moyen de paiement » ôté là où il paraît)
+en-cours/images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-ines-b-membre-c.html	a	RÉÉCRIRE le fond (phrase de la fiche) ; le menu reste
+en-cours/images-module-26/N26.2-cloche-ouverte-avec-sa-carte-vue-paul-r-membre-c.html	a	RÉÉCRIRE le fond (phrase de la fiche) ; le menu reste
+en-cours/images-module-26/N26.2-menu-compte-ouvert-vu-ines-b-membre-cabinet.html	a	RÉÉCRIRE le fond (phrase de la fiche) ; le menu reste
+en-cours/images-module-26/N26.2-menu-compte-ouvert-vu-paul-r-membre-cabinet.html	a	RÉÉCRIRE le fond (phrase de la fiche) ; le menu reste
+en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-claire-proprietaire-c.html	a	RÉÉCRIRE : « Nouveau dossier » ôtée, « Inviter un client » à la place
+en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-ines-b-membre-cabinet.html	a	RÉÉCRIRE le fond (phrase de la fiche) ; le menu reste
+en-cours/images-module-26/N26.2-palette-ctrl-k-ouverte-vue-paul-r-membre-cabinet.html	a	RÉÉCRIRE le fond (phrase de la fiche) ; le menu reste
+en-cours/images-module-26b/F14.11a-F26.2-fiche-chef-de-mission-atelier-morel.html	a	RÉÉCRIRE la phrase (plus de dossier non lié) ; le reste de la fiche reste
+en-cours/images-module-26b/F16.10-echanges-dossier-non-relie.html	a	RETIRER
+en-cours/images-module-26b/F26.22-F26.2-fiche-collaboratrice-troc-multimedia.html	a	RÉÉCRIRE la phrase (plus de dossier non lié) ; le reste de la fiche reste
+en-cours/images-module-26b/F26.22-N13.2-equipe-du-dossier.html	a	RÉÉCRIRE : lignes 0388/0719 ôtées (une équipe ne se compose qu'après l'acceptation)
+en-cours/images-module-26b/F26.22-R13.2-accueil-chef-de-mission.html	a	RÉÉCRIRE : « Nouveau dossier » remplacé par « Inviter un client » ; filtres et lignes non liées ôtés ; « Inviter le Dr A. K. » ôtée de « À faire » ; la demande reçue ouvre la liste des demandes
+en-cours/images-module-26b/F26.22-R13.3-dossiers-membre.html	a	RÉÉCRIRE : filtres « Non liés » et « Invitations envoyées » et lignes 0388/0719 ôtés, compteurs refaits
+en-cours/images-module-26b/F26.22-R13.3-dossiers-proprietaire.html	a	RÉÉCRIRE : « Nouveau dossier » remplacé par « Inviter un client » ; filtres « Non liés » et « Invitations envoyées » ôtés ; 0388 et 0719 vers la liste des invitations et demandes ; 9 dossiers deviennent 7 (6 liés, 1 lien terminé)
+en-cours/images-module-26b/F26.22-R13.4-equipes-des-dossiers.html	a	RÉÉCRIRE : lignes 0388/0719 ôtées (une équipe ne se compose qu'après l'acceptation)
+en-cours/images-module-26b/F26.22-R16.2-fiche-chef-de-mission.html	a	RÉÉCRIRE la phrase (plus de dossier non lié) ; le reste de la fiche reste
+en-cours/images-module-26b/F26.22-R16.7-journal-des-dossiers-membre.html	a	RÉÉCRIRE : ligne ôtée ou remplacée par l'invitation, sans dossier
+en-cours/images-module-26b/F26.22-R17.5-echeancier-chef-de-mission.html	a	RÉÉCRIRE : échéances du 0388 ôtées (aucun dossier), compteurs refaits ; ou Dr A. K. lié (point ouvert 6)
+en-cours/images-module-26b/N26.22-noter-date-fin-relation-avec-client-apres.html	a	RÉÉCRIRE le fond (accueil) ; la fenêtre reste
+en-cours/images-module-26b/N26.22-noter-date-fin-relation-avec-client.html	a	RÉÉCRIRE le fond (accueil) ; la fenêtre reste
+en-cours/images-module-26b/N26.22-revue-annuelle-vigilance-dossier-apres.html	a	RÉÉCRIRE le fond ; la fenêtre reste (bandeau « moyen de paiement » ôté là où il paraît)
+en-cours/images-module-26b/N26.22-revue-annuelle-vigilance-dossier.html	a	RÉÉCRIRE le fond ; la fenêtre reste (bandeau « moyen de paiement » ôté là où il paraît)
+en-cours/images-module-09/F9.4-dossier-du-cabinet-date-de-l-obligation.html	b	RÉÉCRIRE : la mise en place commence à l'acceptation ; étape « Espace PILIQI du client · Inviter le client » ôtée (compteur refait) ; la vigilance faite hors de PILIQI avant l'invitation se dépose ensuite
+en-cours/images-module-09/R9.4-bilan-d-ouverture-du-dossier-apres.html	b	RÉÉCRIRE : la mise en place commence à l'acceptation ; étape « Espace PILIQI du client · Inviter le client » ôtée (compteur refait) ; la vigilance faite hors de PILIQI avant l'invitation se dépose ensuite
+en-cours/images-module-09/R9.4-bilan-d-ouverture-du-dossier.html	b	RÉÉCRIRE : la mise en place commence à l'acceptation ; étape « Espace PILIQI du client · Inviter le client » ôtée (compteur refait) ; la vigilance faite hors de PILIQI avant l'invitation se dépose ensuite
+en-cours/images-module-09/R9.4-identification-du-client-vigilance-apres.html	b	RÉÉCRIRE : la mise en place commence à l'acceptation ; étape « Espace PILIQI du client · Inviter le client » ôtée (compteur refait) ; la vigilance faite hors de PILIQI avant l'invitation se dépose ensuite
+en-cours/images-module-09/R9.4-identification-du-client-vigilance.html	b	RÉÉCRIRE : la mise en place commence à l'acceptation ; étape « Espace PILIQI du client · Inviter le client » ôtée (compteur refait) ; la vigilance faite hors de PILIQI avant l'invitation se dépose ensuite
+en-cours/images-module-13/N13.1-dossier-dr-k-apres-acceptation-sa-demande-lien.html	b	RÉÉCRIRE : le dossier NAÎT à l'acceptation (numéro, équipe à composer, aucun travail antérieur)
+en-cours/images-module-13/N13.1-dossier-dr-k-apres-refus-sa-demande-lien.html	b	RETIRER : un refus ne laisse aucun dossier
+en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html	b	RÉÉCRIRE : l'invitation retirée sort de la liste des invitations ; compteurs « Non liés » ôtés ; aucune ligne de dossier
+en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html	b	RÉÉCRIRE : le retrait part de la liste des invitations et demandes ; aucun « dossier non lié » ne reste ; le texte « le dossier reste dans vos dossiers, non lié » disparaît
+en-cours/images-module-13/N13.5-invitation-cabinet-refusee-client-confirmation.html	b	GARDER
+en-cours/images-module-13/N13.5-invitation-du-cabinet-adresse-deja-utilisee.html	b	GARDER
+en-cours/images-module-13/N13.5-invitation-du-cabinet-cabinet-suspendu.html	b	GARDER
+en-cours/images-module-13/N13.5-invitation-du-cabinet-lien-plus-valable.html	b	GARDER
+en-cours/images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence-sans-la-complete.html	b	GARDER pour le lot cabinet (aucun « 3 mois offerts » ; textes de formules à refaire avec le passage à la carte)
+en-cours/images-module-13/N13.5-invitation-du-cabinet-votre-abonnement-commence.html	b	GARDER pour le lot cabinet (aucun « 3 mois offerts » ; textes de formules à refaire avec le passage à la carte)
+en-cours/images-module-13/N13.5-invitation-du-cabinet.html	b	RÉÉCRIRE : ni coordonnées ni dossier du cabinet avant le lien (SIREN et e-mail seulement) ; établissements choisis par le cabinet : point ouvert 1
+en-cours/images-module-16/N16.1-demande-lien-dr-k-refusee.html	b	RETIRER (même raison) ; le refus se lit dans la liste des invitations et demandes et dans le journal
+en-cours/images-module-17/N17.6-lettre-de-mission-deposer-hors-de-piliqi.html	b	RETIRER : la lettre de mission se signe dans PILIQI, tous les clients y étant (critique B1, Q8)
+en-cours/images-module-17/R17.4-mission-signee-hors-de-piliqi.html	b	RETIRER : la lettre de mission se signe dans PILIQI, tous les clients y étant (critique B1, Q8)
+en-cours/images-module-1c/images-module-2d-VC7-membre-a-declarer.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-1c/images-module-2d-VC7-membre-verifiee.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-1d/images-module-13-R13.3-dossier-equipe-proposee.html	b	GARDER : c'est la naissance du dossier après l'acceptation ; seul le moment de la création change dans les règles
+en-cours/images-module-1d/images-module-13-R13.3-dossier-equipe-validee.html	b	GARDER : c'est la naissance du dossier après l'acceptation ; seul le moment de la création change dans les règles
+en-cours/images-module-1d/images-module-13-R13.3-inviter-limite-du-jour.html	b	RÉÉCRIRE : même refus dans la fenêtre « Inviter un client » sans dossier
+en-cours/images-module-1d/images-module-13-R13.3-inviter-sur-piliqi.html	b	RÉÉCRIRE : fenêtre « Inviter un client » ouverte depuis la liste, sans dossier (SIREN et adresse e-mail, option a de Q8) ; « qui paie » reste le client ; bloc « Établissements à ouvrir au lien » : point ouvert 1
+en-cours/images-module-1d/images-module-13-R13.3-nouveau-dossier.html	b	RETIRER : plus aucun dossier créé à la main ; la fenêtre et le bouton cèdent la place à « Inviter un client » ; l'établissement d'honoraires se choisit après l'acceptation
+en-cours/images-module-1d/images-module-24-R24.1-inviter-sur-piliqi-qui-paie.html	b	RÉÉCRIRE : fenêtre « Inviter un client » ouverte depuis la liste, sans dossier (SIREN et adresse e-mail, option a de Q8) ; « qui paie » reste le client ; bloc « Établissements à ouvrir au lien » : point ouvert 1
+en-cours/images-module-1d/images-module-2d-VC7-membre-a-declarer.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-1d/images-module-2d-VC7-membre-verifiee.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-1d/images-remises-p1-p2-VS2-verification-invitation-cabinet.html	b	GARDER
+en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html	b	RÉÉCRIRE : l'invitation retirée sort de la liste des invitations ; compteurs « Non liés » ôtés ; aucune ligne de dossier
+en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html	b	RÉÉCRIRE : le retrait part de la liste des invitations et demandes ; aucun « dossier non lié » ne reste ; le texte « le dossier reste dans vos dossiers, non lié » disparaît
+en-cours/images-module-24/N24.14-a-faire-cabinet-attend-votre-lien.html	b	GARDER (société) ; textes de formules à refaire avec le passage à la carte
+en-cours/images-module-24/N24.14-changer-votre-formule-prendre-la-complete.html	b	GARDER (société) ; textes de formules à refaire avec le passage à la carte
+en-cours/images-module-24/N24.14-dossiers-invitation-en-attente.html	b	RÉÉCRIRE : l'invitation en attente se lit dans la liste des invitations (sans dossier ni numéro) ; la liste des dossiers ne porte que les clients liés ou au lien terminé ; texte sur la formule du client à reprendre avec le passage à la carte
+en-cours/images-module-24/N24.14-faire-apres-refus-sans-entree-avec-invitation-ca.html	b	GARDER (société) ; textes de formules à refaire avec le passage à la carte
+en-cours/images-module-24/N24.14-mon-cabinet-sarl-boulangerie-quais-avec-lien-ne.html	b	GARDER (société) ; textes de formules à refaire avec le passage à la carte
+en-cours/images-module-24/N24.14-refuser-l-invitation-fenetre.html	b	GARDER (société) ; textes de formules à refaire avec le passage à la carte
+en-cours/images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html	b	RÉÉCRIRE : l'invitation en attente se lit dans la liste des invitations (sans dossier ni numéro) ; la liste des dossiers ne porte que les clients liés ou au lien terminé ; texte sur la formule du client à reprendre avec le passage à la carte
+en-cours/images-module-26b/N16.10-refus-demande-lien-dr-k-apres.html	b	RÉÉCRIRE : refus depuis la liste des demandes, sans dossier
+en-cours/images-module-26b/N16.10-refus-demande-lien-dr-k.html	b	RÉÉCRIRE : refus depuis la liste des demandes, sans dossier
+en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html	b	RÉÉCRIRE : l'invitation retirée sort de la liste des invitations ; compteurs « Non liés » ôtés ; aucune ligne de dossier
+en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html	b	RÉÉCRIRE : le retrait part de la liste des invitations et demandes ; aucun « dossier non lié » ne reste ; le texte « le dossier reste dans vos dossiers, non lié » disparaît
+en-cours/images-module-2c/VS2-verification-invitation-cabinet.html	b	GARDER
+en-cours/images-module-2d/VC1-verification-cabinet-v2.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC2-bulle-inscription.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC2-verification-cabinet-69-20Y-attestation.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC2-verification-cabinet-verifiee.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC3-code-expire-bientot.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC3-courrier-attente.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC3-courrier-epuise.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC3-depot-de-pieces.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC3-nouveau-courrier.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC3-piece-deposee.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC4-attestation.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC4-declarer.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC4-modifier.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC4-ordre-a-declarer.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC4-ordre-a-reverifier.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC4-ordre-en-attente.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC4-ordre-introuvable.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC4-ordre-radiee.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC5-code-en-attente.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC6-cabinet-resilie.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC6-cabinet-revoque.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-2d/VC6-cabinet-suspendu.html	b	RÉÉCRIRE la phrase : avant la vérification, le cabinet prépare son équipe, ses méthodes et ses modèles ; il n'invite, ne lie ni ne travaille aucun client ; aucun dossier
+en-cours/images-module-17/N17.5-honoraires-facturer-apres-emission-cinq-factures.html	c	RÉÉCRIRE : quatre factures, numéros refaits sans trou
+en-cours/images-module-17/N17.5-honoraires-mettre-de-cote.html	c	RÉÉCRIRE : ligne 0388 ôtée (on ne facture qu'un client lié), « 6 » devient 5, « Émettre les 5 factures prêtes » devient 4 ; qui émet : ligne commune avec W29
+en-cours/images-module-1d/REF-13-menu-proprietaire-panneau-du-cabinet.html	c	RÉÉCRIRE : « Clients » n'ajoute qu'un client depuis un dossier lié ; la mention de la case « moi-même ici » disparaît (W29) [commun W29]
+en-cours/images-module-1d/images-module-04-E4.3-fiche-client-reprendre-l-identite.html	c	GARDER le bouton (client né d'un dossier lié) ; incohérence de la maquette à corriger : écran posé sur un établissement de société avec un responsable [commun W29]
+en-cours/images-module-1d/images-module-17-E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre.html	c	GARDER
+en-cours/images-module-1d/images-module-17-N17.5-honoraires-a-facturer-liste.html	c	RÉÉCRIRE : ligne 0388 ôtée (on ne facture qu'un client lié), « 6 » devient 5, « Émettre les 5 factures prêtes » devient 4 ; qui émet : ligne commune avec W29
+en-cours/images-module-1d/images-module-17-N17.5-honoraires-emettre-une-facture.html	c	RÉÉCRIRE : ligne 0388 ôtée (on ne facture qu'un client lié), « 6 » devient 5, « Émettre les 5 factures prêtes » devient 4 ; qui émet : ligne commune avec W29 [commun W29]
+en-cours/images-module-1d/images-module-17-N17.5-honoraires-lecture-sans-droit-de-vendre.html	c	RÉÉCRIRE : ligne 0388 ôtée (on ne facture qu'un client lié), « 6 » devient 5, « Émettre les 5 factures prêtes » devient 4 ; qui émet : ligne commune avec W29 [commun W29]
+en-cours/images-module-26/N26.1-panneau-etablissement-cabinet-ou-il-facture-ses.html	c	RÉÉCRIRE : un devis ne vise qu'un client lié, ou le bouton s'ôte (point ouvert 5) ; « Nouvelle facture » (W29) n'accepte qu'un client lié [commun W29]
+en-cours/images-module-11/N11.1-lien-termine.html	d	GARDER
+en-cours/images-module-13/N13.3-page-0731-cafe-rivoli-vue-ib-ines-b.html	d	GARDER : déjà en lecture seule
+en-cours/images-module-13/N13.4-comptabilite-lien-termine.html	d	GARDER : déjà en lecture seule
+en-cours/images-module-16/N16.1-dossier-cafe-rivoli-vu-ib-ines-b.html	d	GARDER : déjà en lecture seule
+en-cours/images-module-16/R16.1-synthese-lien-termine.html	d	GARDER : déjà en lecture seule
+en-cours/images-module-17/N17.1-cloture-lien-termine.html	d	GARDER : déjà en lecture seule
+en-cours/images-module-17/N17.17-revision-vue-par-la-societe-lien-termine.html	d	GARDER
+en-cours/images-module-18/R18.1-onglets-lien-termine-paie-0731-claire-d.html	d	RÉÉCRIRE l'en-tête : « Lien terminé » (plus de « client non lié »)
+en-cours/images-module-18/R18.1-onglets-lien-termine.html	d	RÉÉCRIRE l'en-tête : « Lien terminé » (plus de « client non lié »)
+en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0731-ines-b.html	d	GARDER
+en-cours/images-module-18/R18.1-onglets-role-sans-acces-juridique-0731-paul-r.html	d	GARDER
+en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0731-ines-b.html	d	GARDER
+en-cours/images-module-18/R18.1-onglets-role-sans-acces-paie-0731-paul-r.html	d	GARDER
+en-cours/images-module-1d/images-module-13-E13.2-fin-du-lien.html	d	GARDER
+en-cours/images-module-1d/images-module-15-N15.5-fiche-lien-termine.html	d	GARDER : déjà en lecture seule
+en-cours/images-module-1d/images-module-16-E16.1-comptabilite-fin-du-lien.html	d	GARDER : déjà en lecture seule
+en-cours/images-module-1d/images-module-26b-F26.22-R13.3-dossier-lien-termine.html	d	GARDER : modèle du dossier en lecture seule (Q9)
+en-cours/images-module-26b/F26.22-R15.1-echanges-lien-termine.html	d	GARDER : déjà en lecture seule
+en-cours/images-module-26b/F26.22-R17.1-tva-lien-termine.html	d	RÉÉCRIRE l'en-tête : « Lien terminé » (plus de « client non lié »)
+en-cours/images-module-1d/images-module-24-E24.9-conditions-generales-abonnement.html	e	RÉÉCRIRE : clause « gratuit pour les cabinets » et commission de 0,20 € HT ; le reste suit le passage à la carte
+en-cours/images-module-1d/images-module-24-N24.1-abonnement-cabinet-espace-du-cabinet.html	e	RÉÉCRIRE en page « PILIQI est gratuit pour les cabinets » : ni formule, ni membres, ni place, ni prix ; commission de 0,20 € HT par paiement de lien Stripe sur ses honoraires, factures de PILIQI de ces commissions
+en-cours/images-module-1d/images-module-24-N24.1-abonnement-cabinet.html	e	RÉÉCRIRE en page « PILIQI est gratuit pour les cabinets » : ni formule, ni membres, ni place, ni prix ; commission de 0,20 € HT par paiement de lien Stripe sur ses honoraires, factures de PILIQI de ces commissions
+en-cours/images-module-2/A2-inscription-cabinet.html	e	RÉÉCRIRE : annoncer que PILIQI est gratuit pour les cabinets ; 6 étapes deviennent 5 (W29 : « Votre vente » ôtée) [commun W29]
+en-cours/images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine-apres.html	e	RETIRER (aucune formule ni option à changer)
+en-cours/images-module-24/N24.1-fenetre-changer-votre-formule-vos-options-cabine.html	e	RETIRER (aucune formule ni option à changer)
+en-cours/images-module-24/N24.1-fenetre-passer-annee-cabinet-exemple-apres.html	e	RETIRER (rien à payer à l'année)
+en-cours/images-module-24/N24.1-fenetre-passer-annee-cabinet-exemple.html	e	RETIRER (rien à payer à l'année)
+en-cours/images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple-apres.html	e	RETIRER, ou RÉÉCRIRE en « quitter PILIQI » si la résiliation reste (point ouvert 4)
+en-cours/images-module-24/N24.1-fenetre-resilier-abonnement-cabinet-exemple.html	e	RETIRER, ou RÉÉCRIRE en « quitter PILIQI » si la résiliation reste (point ouvert 4)
+en-cours/images-module-24/N24.1-onglet-factures-piliqi-cabinet-exemple.html	e	RÉÉCRIRE : factures des seules commissions, état vide sans abonnement
+en-cours/images-module-24/N24.9-apercu-pdf-version-conditions-generales.html	e	RÉÉCRIRE : clause « gratuit pour les cabinets » et commission de 0,20 € HT ; le reste suit le passage à la carte
+en-cours/images-module-2b/N24.9-apercu-pdf-conditions-generales-version-03-12-20.html	e	RÉÉCRIRE : clause « gratuit pour les cabinets » et commission de 0,20 € HT ; le reste suit le passage à la carte
+en-cours/images-module-2b/N24.9-apercu-pdf-version-acceptee-conditions-generales.html	e	RÉÉCRIRE : clause « gratuit pour les cabinets » et commission de 0,20 € HT ; le reste suit le passage à la carte
+/tmp/claude-0/s/776445562285/scratchpad/etude-w20/travail/W28-abonnement/page/SP17-abonnement-des-cabinets.html	f	RÉÉCRIRE en entier : gratuit, sans condition ni limite de membres ni de place ; travail et honoraires avec les seuls clients sur PILIQI ; 0,20 € HT par paiement de lien Stripe ; FAQ des clients hors de PILIQI et des dossiers non liés retirées
+en-cours/site-public/SP1-accueil.html	f	GARDER
+en-cours/site-public/SP13-avec-votre-comptable.html	f	GARDER
+en-cours/site-public/SP2-ce-que-fait-piliqi.html	f	GARDER
+en-cours/site-public/SP6-cabinets.html	f	RÉÉCRIRE : « ou non » ôté ; PILIQI gratuit pour les cabinets, sans limite ; un client hors de PILIQI n'est pas géré ; « avec un client sur PILIQI » devient inutile ; établissements à l'invitation : point ouvert 1
+en-cours/site-public/SP8-abonnements.html	f	RÉÉCRIRE : les cabinets ont PILIQI gratuit (lien vers leur page) ; la page suit aussi le passage à la carte
+en-cours/site-public/SP9-commencer.html	f	GARDER

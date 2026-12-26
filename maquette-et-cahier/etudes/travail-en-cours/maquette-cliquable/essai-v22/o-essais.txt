@@ -1,0 +1,13 @@
+serveur 200
+1041 pages à fenêtre
+tout code 0 ; erreurs aucune
+fenetres : erreurs aucune
+104 sortes 380 essais
+menu : erreurs JS 0 []
+gestes : TOTAL {"réagit":181,"rien":118,"introuvable":81,"erreur":0} erreurs JS 0 []
+entete : erreurs JS 0 []
+liens dans un voile « affichage » : 260 sur 66 pages ; 0 vers une page absente de la maquette
+liens dans le voile (essai.html) code 0 : essai.html liens essayés 266 {"voile · ok":260,"palette · ok (geste, reste dans la maquette)":6} ; erreurs 0
+liens dans le voile (page.html) code 0 : page.html liens essayés 266 {"voile · ok":260,"palette · ok (geste, reste dans la maquette)":6} ; erreurs 0
+fin des essais
+code 0

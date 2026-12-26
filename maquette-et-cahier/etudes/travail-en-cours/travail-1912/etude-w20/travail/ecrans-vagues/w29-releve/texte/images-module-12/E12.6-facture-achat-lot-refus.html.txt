@@ -1,0 +1,108 @@
+L'occasion dans les autres écrans
+Annotation de maquette · ne se code pas
+Ajout · E12.6 · La même ligne quand la case de la mention n'est pas cochée : « Ajouter le lot » est refusé avec le message de la règle, en alerte claire sous la case ; le lot n'ouvre pas la marge tant que le fournisseur n'a pas rectifié sa facture.
+D10 · R113 · lot d'un professionnel sans TVA : son motif (« Régime de la marge du fournisseur » ou « Fournisseur non redevable de la TVA ») et la mention de la marge exigée ; sinon le lot n'ouvre pas la marge.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Factures d'achat
+Créer
+Nouvelle facture d'achat
+Facture du fournisseur
+Fournisseur *
+Choisir
+Distrimobile France
+Accessoires Pro Distribution
+Mobilteile Großhandel GmbH
+Reconditionneur Atlantique
+SCI Oberkampf
+Foncière de l'Est
+SCI du Château
+Énergie Locale
+Télécom Pro
+Caisse Pro Solutions
+Assurance Commerce Plus
+Cabinet Exemple
+Imprimerie Rapide
+Clim Service
+Station du Canal
+Restaurant Le Comptoir
+Hôtel du Parc des Expositions
+Fleurs et Coffrets
+Parking Saint-Ambroise
+N° de facture du fournisseur * [CHAMP ]
+Date de la facture du fournisseur * [CHAMP 03/12/2027]
+Escompte obtenu [CHAMP ] € HT, s'il figure sur la facture.
+Notes
+Pièce du fournisseur
+[CHAMP ] Glissez-déposez vos fichiers ou Parcourir
+Le PDF ou la photo de la facture reçue : sans elle, la facture d'achat reste signalée « pièce manquante ».
+Produits reçus
+Produit
+Quantité
+PU HT
+TVA
+Total HT
+Retirer
+Aucun produit.
+Ajouter un produit
+Choisir
+COQ-IP15 · Coque silicone iPhone 15
+VTR-IP15 · Verre trempé iPhone 15
+CHG-USBC20 · Chargeur USB-C 20 W
+CAB-USBC1 · Câble USB-C 1 m
+ECO-BT · Écouteurs Bluetooth
+BAT-EXT10 · Batterie externe 10 000 mAh
+SMS-A15 · Smartphone Galaxy A15 128 Go
+SMS-RN13 · Smartphone Redmi Note 13
+SUP-VOIT · Support voiture magnétique
+SD-128 · Carte microSD 128 Go
+Lot d'occasion à inscrire au livre de police
+Description du lot [CHAMP Lot de smartphones reconditionnés]
+Total du lot hors TVA [CHAMP 640,00] €
+TVA sur sa facture
+Pas de TVA (régime de la marge)
+TVA facturée
+Motif de l'absence de TVA
+Régime de la marge du fournisseur
+Fournisseur non redevable de la TVA
+[CASE] La facture porte la mention du régime de la marge
+Sans la mention du régime de la marge sur sa facture, ce lot n'ouvre pas la marge : demandez une facture rectifiée au fournisseur.
+Sans cette mention, le lot ne s'ouvre pas à la marge : le prix d'achat de chacun de ses objets ne s'en déduit pas.
+Ajouter le lot
+Total de la facture d'achat (à payer au fournisseur) : 0,00 € (0,00 € HT, 0,00 € de TVA)
+Créer
+Annuler

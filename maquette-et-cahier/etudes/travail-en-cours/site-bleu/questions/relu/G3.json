@@ -1,0 +1,773 @@
+[
+ {
+  "id": "faire-devis",
+  "r": [
+   "Un devis se prépare en brouillon dans « Devis », puis s’émet une fois votre société validée et son régime de TVA choisi. Pour l’envoyer par e-mail depuis PILIQI, il faut la fonction « Devis en ligne »."
+  ],
+  "pas": [
+   "Ouvrez « Devis », puis « Nouveau devis ».",
+   "Choisissez le client et ajoutez vos produits ou services.",
+   "Cliquez sur « Créer » pour garder le brouillon.",
+   "Cliquez sur « Émettre » pour le numéroter et le remettre à votre client."
+  ],
+  "mots": [
+   "chiffrage",
+   "estimation",
+   "proposition de prix",
+   "offre commerciale"
+  ],
+  "lien": {
+   "href": "SP2-ce-que-fait-piliqi.html#vendre",
+   "texte": "Vendre, du devis à l’avoir"
+  },
+  "regles": [
+   "DVS20",
+   "DVS27",
+   "DVS29",
+   "AFO21",
+   "DVS73",
+   "INS51"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "devis-accepte",
+  "r": [
+   "Avec la fonction « Devis en ligne », votre client répond depuis un lien reçu par e-mail. Il peut aussi refuser, et vous êtes prévenu. Sans cette fonction, vous notez son accord sur le devis."
+  ],
+  "pas": [
+   "Ouvrez le devis, puis « Envoyer par e-mail ».",
+   "Votre client ouvre le lien et lit le devis.",
+   "Il tape son nom, coche « Bon pour accord » et choisit « Vérifier ma réponse ».",
+   "Il confirme son acceptation."
+  ],
+  "mots": [
+   "signature",
+   "signer à distance",
+   "valider un devis"
+  ],
+  "lien": {
+   "href": "SP2-ce-que-fait-piliqi.html#vendre",
+   "texte": "Le devis signé par un lien"
+  },
+  "regles": [
+   "DVS38",
+   "DVS40",
+   "DVS41",
+   "DVS53",
+   "DVS73",
+   "AFO21"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "devis-en-facture",
+  "r": [
+   "Un devis accepté devient une facture en un geste, avec ses lignes et ses prix, une seule fois. Pour un chantier, vous facturez par situations, selon l’avancement des travaux."
+  ],
+  "pas": [
+   "Ouvrez le devis dans « Devis ».",
+   "Si son acceptation n’est pas encore enregistrée, choisissez « Noter l’acceptation ».",
+   "Cliquez sur « Transformer en facture ».",
+   "Relisez la facture, puis « Émettre »."
+  ],
+  "mots": [
+   "convertir",
+   "conversion",
+   "devis signé",
+   "bon pour accord"
+  ],
+  "lien": null,
+  "regles": [
+   "DVS53",
+   "DVS70",
+   "DVS71",
+   "DOC25",
+   "HCL72"
+  ],
+  "doute": "Les règles ne disent pas en toutes lettres que « Transformer en facture » crée un brouillon : c’est déduit des tables écrites (aucune série de numéros)."
+ },
+ {
+  "id": "demander-acompte",
+  "r": [
+   "PILIQI enregistre l’acompte reçu sur un devis émis ou accepté, puis la facture finale le déduit. Un professionnel reçoit une facture d’acompte, un particulier un reçu. Un devis ne se paie pas en ligne. Signé chez un particulier, il ne reçoit aucun paiement pendant sept jours, sauf intervention urgente."
+  ],
+  "pas": [
+   "Faites et émettez le devis.",
+   "Une fois l’argent reçu, ouvrez « Paiements », puis « Encaisser un acompte ».",
+   "Indiquez le devis, le montant et le mode de paiement.",
+   "Validez avec « Encaisser l’acompte »."
+  ],
+  "mots": [
+   "arrhes",
+   "avance",
+   "provision",
+   "versement à la commande"
+  ],
+  "lien": null,
+  "regles": [
+   "PAI37",
+   "PAI42",
+   "PAI48",
+   "DOC110",
+   "DOC114",
+   "PAI47",
+   "DVS68"
+  ],
+  "doute": "Les règles ne décrivent aucun document de « demande d’acompte » : la réponse parle de l’enregistrement de l’acompte reçu."
+ },
+ {
+  "id": "faire-facture",
+  "r": [
+   "Une facture se prépare dans « Factures » et reçoit son numéro à l’émission. Une fois émise, elle ne change plus. Votre société doit d’abord être validée."
+  ],
+  "pas": [
+   "Ouvrez « Factures », puis « Nouvelle facture ».",
+   "Choisissez le client et ajoutez vos produits ou services.",
+   "Cliquez sur « Créer », relisez, puis « Émettre ».",
+   "Si le client paie aussitôt, choisissez « Émettre et encaisser »."
+  ],
+  "mots": [
+   "facturer",
+   "établir une note",
+   "facturation"
+  ],
+  "lien": {
+   "href": "SP2-ce-que-fait-piliqi.html#vendre",
+   "texte": "Vendre, du devis à l’avoir"
+  },
+  "regles": [
+   "DOC16",
+   "DOC25",
+   "DOC103",
+   "INS51"
+  ],
+  "doute": "La place d’« Émettre et encaisser » (brouillon ou écran de création) dépend de l’écran."
+ },
+ {
+  "id": "corriger-facture",
+  "r": [
+   "Une facture émise ne se modifie pas : vous la corrigez par un avoir, le document qui l’annule en tout ou en partie. Si besoin, vous faites ensuite une nouvelle facture juste."
+  ],
+  "pas": [
+   "Ouvrez « Avoirs », puis « Nouvel avoir ».",
+   "Choisissez la facture et ce qui doit être corrigé.",
+   "Pour la somme qui reste au client, choisissez « Avoir » ou « Remboursement ».",
+   "Cliquez sur « Émettre l’avoir »."
+  ],
+  "mots": [
+   "erreur",
+   "modifier",
+   "mauvais montant",
+   "rectifier",
+   "annulation"
+  ],
+  "lien": null,
+  "regles": [
+   "DOC16",
+   "PAI59",
+   "FEL110"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "supprimer-facture",
+  "r": [
+   "Non, pas une facture émise : elle ne change plus et ne se supprime pas. Pour l’annuler, faites un avoir.",
+   "Une facture encore en brouillon, sans numéro, se supprime en entier, d’un geste."
+  ],
+  "pas": [],
+  "mots": [
+   "effacer",
+   "enlever",
+   "retirer",
+   "détruire"
+  ],
+  "lien": null,
+  "regles": [
+   "DOC16",
+   "DOC25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "avoir-rembourse",
+  "r": [
+   "Non. PILIQI ne fait aucune opération de banque : vous rendez l’argent vous-même à votre client, puis vous notez le remboursement, avec son mode, sa date, son montant et sa référence.",
+   "Vous le notez avec l’avoir, ou plus tard avec « Rembourser ». Le crédit de l’avoir règle d’abord ce qui reste dû sur la facture corrigée."
+  ],
+  "pas": [],
+  "mots": [
+   "rendre l’argent",
+   "virement automatique",
+   "restitution",
+   "retour d’article"
+  ],
+  "lien": null,
+  "regles": [
+   "PAI59",
+   "PAI61",
+   "PAI62"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "avoir-en-credit",
+  "r": [
+   "Il règle d’abord ce qui reste dû sur la facture corrigée, puis les autres factures impayées du client, de la plus ancienne à la plus récente. Ce qui reste demeure à son crédit.",
+   "Pour une vente sans fiche client, l’avoir sert de bon d’avoir, à utiliser sur une prochaine vente à la caisse. Vous pouvez aussi rembourser le crédit restant."
+  ],
+  "pas": [],
+  "mots": [
+   "solde client",
+   "avance à déduire",
+   "à valoir",
+   "note de crédit"
+  ],
+  "lien": null,
+  "regles": [
+   "PAI59",
+   "PAI60",
+   "PAI62",
+   "PAI69"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "facture-repetee",
+  "r": [
+   "Créez un modèle répété : PILIQI prépare un brouillon à chaque date prévue, et vous l’émettez. Aucune facture ne s’émet d’elle-même."
+  ],
+  "pas": [
+   "Ouvrez « Factures », puis « Modèles répétés » et « Nouveau modèle ».",
+   "Choisissez le client, les lignes, le rythme et la première date.",
+   "Cliquez sur « Créer le modèle ».",
+   "Le moment venu, relisez le brouillon dans « À émettre ».",
+   "Cochez-le, puis « Émettre la sélection »."
+  ],
+  "mots": [
+   "abonnement",
+   "récurrente",
+   "loyer",
+   "forfait mensuel",
+   "automatique"
+  ],
+  "lien": {
+   "href": "SP15-aide-emettre-les-factures-repetees.html",
+   "texte": "Émettre les factures répétées"
+  },
+  "regles": [
+   "DOC116",
+   "DOC117",
+   "DOC121"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "bon-de-livraison",
+  "r": [
+   "Le bon de livraison s’imprime depuis une facture émise, ou un devis accepté, qui contient des biens. Il ne montre pas les prix. PILIQI n’en garde rien : conservez l’exemplaire signé."
+  ],
+  "pas": [
+   "Ouvrez la facture ou le devis.",
+   "Choisissez « Imprimer un bon de livraison ».",
+   "Réduisez au besoin les quantités livrées, puis imprimez.",
+   "Faites signer votre client."
+  ],
+  "mots": [
+   "BL",
+   "bordereau",
+   "réception de marchandise",
+   "colis"
+  ],
+  "lien": null,
+  "regles": [
+   "DOC130"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "numero-facture",
+  "r": [
+   "Non. PILIQI numérote chaque facture à son émission, à la suite et sans trou. Chaque établissement a sa série, année par année, par exemple « FAC-MTR-2027-000123 ».",
+   "Un brouillon n’a pas encore de numéro : vous pouvez le modifier ou le supprimer."
+  ],
+  "pas": [],
+  "mots": [
+   "numérotation",
+   "séquence",
+   "référence",
+   "compteur"
+  ],
+  "lien": null,
+  "regles": [
+   "DOC25",
+   "DOC28",
+   "DOC29",
+   "DOC34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "envoyer-facture",
+  "r": [
+   "La facture part par e-mail depuis sa fiche, avec son PDF. Quand elle doit passer par la plateforme agréée (le service des factures électroniques), l’e-mail ne la remplace pas."
+  ],
+  "pas": [
+   "Ouvrez la facture dans « Factures ».",
+   "Choisissez « Envoyer par e-mail ».",
+   "Vérifiez le destinataire et le message ; cochez « M’envoyer une copie » si vous le voulez.",
+   "Confirmez l’envoi."
+  ],
+  "mots": [
+   "courrier électronique",
+   "courriel",
+   "transmettre",
+   "pièce jointe"
+  ],
+  "lien": null,
+  "regles": [
+   "EAF26",
+   "EAF29",
+   "EAF31"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "relancer",
+  "r": [
+   "Sur la facture, « Relancer » envoie par e-mail un rappel de ce qui reste à payer. PILIQI peut aussi relancer de lui-même, avec vos délais et vos textes ; les particuliers, si vous le cochez."
+  ],
+  "pas": [
+   "Ouvrez « Factures », puis la facture impayée.",
+   "Cliquez sur « Relancer ».",
+   "Pour l’automatique, ouvrez « Relances », réglez, puis « Enregistrer »."
+  ],
+  "mots": [
+   "impayé",
+   "retard",
+   "retardataire",
+   "recouvrement",
+   "débiteur"
+  ],
+  "lien": null,
+  "regles": [
+   "EAF18",
+   "EAF19",
+   "CAT66",
+   "CAT67"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "mentions-obligatoires",
+  "r": [
+   "PILIQI imprime les mentions à partir de vos informations : identité de votre société, fiche du client et réglages. À vous de les compléter.",
+   "Pour un professionnel, il ajoute les pénalités de retard, l’indemnité de 40 € et l’absence d’escompte (remise pour paiement anticipé). Sans adresse du client, la facture ne s’émet pas."
+  ],
+  "pas": [],
+  "mots": [
+   "SIRET",
+   "conformité",
+   "mentions légales",
+   "pied de page",
+   "TVA intracommunautaire"
+  ],
+  "lien": null,
+  "regles": [
+   "DOC18",
+   "DOC45",
+   "DOC46",
+   "DOC62"
+  ],
+  "doute": "Les règles ne promettent pas que toute mention est couverte dans chaque cas (assurance obligatoire pour les chantiers, par exemple) : la réponse ne dit pas « toutes »."
+ },
+ {
+  "id": "aspect-factures",
+  "r": [
+   "Vous pouvez y ajouter le logo de votre établissement, dans « Factures et devis », avec « Déposer un logo ».",
+   "Il s’imprime en haut des documents au format A4, pas sur le ticket imprimé à la caisse. Il vaut pour les documents émis ensuite : les anciens ne changent pas."
+  ],
+  "pas": [],
+  "mots": [
+   "personnaliser",
+   "couleurs",
+   "modèle",
+   "mise en page",
+   "design"
+  ],
+  "lien": null,
+  "regles": [
+   "DOC63",
+   "CAC104"
+  ],
+  "doute": "Les règles ne prévoient que le logo ; elles ne disent pas en toutes lettres que couleurs et mise en page ne se changent pas."
+ },
+ {
+  "id": "enregistrer-paiement",
+  "r": [
+   "Le paiement s’enregistre depuis « Paiements », avec son mode et sa date de réception, ou depuis la facture avec « Encaisser »."
+  ],
+  "pas": [
+   "Ouvrez « Paiements », puis « Nouveau paiement ».",
+   "Choisissez le client et les factures réglées.",
+   "Indiquez le montant, le mode et la date de réception.",
+   "Cliquez sur « Créer »."
+  ],
+  "mots": [
+   "virement",
+   "chèque",
+   "espèces",
+   "règlement",
+   "encaissement"
+  ],
+  "lien": {
+   "href": "SP16-aide-enregistrer-un-paiement-recu.html",
+   "texte": "Enregistrer un paiement reçu"
+  },
+  "regles": [
+   "PAI14",
+   "PAI16",
+   "PAI21",
+   "DOC106"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "payer-par-lien",
+  "r": [
+   "Connectez d’abord votre compte Stripe, le prestataire de paiement. Votre client paie ensuite par carte, Apple Pay ou Google Pay."
+  ],
+  "pas": [
+   "Ouvrez la facture émise.",
+   "Choisissez « Envoyer par e-mail » et laissez cochée « Joindre le lien de paiement en ligne ».",
+   "Pour donner le lien vous-même, ouvrez « Lien de paiement », puis « Créer le lien ».",
+   "Sur place, faites scanner le QR code affiché."
+  ],
+  "mots": [
+   "carte bancaire à distance",
+   "payer en ligne",
+   "URL",
+   "CB"
+  ],
+  "lien": {
+   "href": "SP2-ce-que-fait-piliqi.html#encaisser",
+   "texte": "Payée à distance, par un lien"
+  },
+  "regles": [
+   "IPL16",
+   "IPL17",
+   "IPL33",
+   "IPL34"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "connecter-stripe",
+  "r": [
+   "La connexion se fait dans « Intégrations », depuis votre compte de propriétaire, une fois la société validée et son régime de TVA choisi."
+  ],
+  "pas": [
+   "Ouvrez « Intégrations » et cochez l’acceptation de la commission.",
+   "Cliquez sur « Connecter votre compte Stripe » et passez la double authentification.",
+   "Chez Stripe, choisissez votre compte ou créez-en un.",
+   "De retour, cochez que ce compte est celui de votre société, puis « Confirmer »."
+  ],
+  "mots": [
+   "brancher",
+   "paiement en ligne",
+   "prestataire",
+   "activer la carte"
+  ],
+  "lien": null,
+  "regles": [
+   "IPL23",
+   "IPL24",
+   "IPL25"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "cout-lien",
+  "r": [
+   "Chaque paiement réussi par un lien coûte 0,20 € TTC pour PILIQI, en plus des frais de Stripe. PILIQI ne prend rien sur un paiement qui n’aboutit pas.",
+   "Votre client ne paie rien de plus. Un acompte puis un solde payés par lien comptent pour deux paiements."
+  ],
+  "pas": [],
+  "mots": [
+   "tarif",
+   "commission",
+   "frais bancaires",
+   "prix de la transaction"
+  ],
+  "lien": {
+   "href": "SP8-abonnements.html#forfait",
+   "texte": "Ce que comprend le forfait"
+  },
+  "regles": [
+   "COP20",
+   "COP22",
+   "IPL49",
+   "PAI38"
+  ],
+  "doute": "Les frais de Stripe ne sont pas chiffrés dans les règles."
+ },
+ {
+  "id": "argent-du-lien",
+  "r": [
+   "PILIQI ne fixe pas cette date : l’argent va sur votre compte Stripe, puis Stripe le verse à votre banque. Vous suivez ces versements dans votre espace Stripe.",
+   "Dès que Stripe confirme que la somme est à votre disposition, PILIQI enregistre le paiement sur la facture."
+  ],
+  "pas": [],
+  "mots": [
+   "délai",
+   "virement",
+   "versement",
+   "RIB",
+   "encaissement"
+  ],
+  "lien": null,
+  "regles": [
+   "IPL16",
+   "IPL18",
+   "IPL41",
+   "IPL48"
+  ],
+  "doute": "Aucun délai de versement de Stripe vers la banque n’est écrit dans les règles : la réponse ne donne aucune date."
+ },
+ {
+  "id": "paiement-conteste",
+  "r": [
+   "Payé par lien : quand Stripe retire la somme, PILIQI annule de lui-même le paiement. La facture redevient due et vous êtes prévenu. Si la somme vous est rendue, un nouveau paiement s’enregistre.",
+   "Payé sur votre terminal : ouvrez le paiement dans « Paiements », puis « Contre-passer » (annuler par un paiement inverse), motif « Paiement par carte contesté »."
+  ],
+  "pas": [],
+  "mots": [
+   "litige",
+   "opposition",
+   "fraude",
+   "rétrofacturation",
+   "chargeback"
+  ],
+  "lien": null,
+  "regles": [
+   "IPL45",
+   "PAI35",
+   "PAI53",
+   "PAI55"
+  ],
+  "doute": "Les règles ne disent pas comment répondre à la banque du client (dans Stripe ou auprès de sa propre banque)."
+ },
+ {
+  "id": "cheque-impaye",
+  "r": [
+   "Ouvrez le paiement dans « Paiements », choisissez « Contre-passer » (un paiement inverse), motif « Chèque impayé », à la date du rejet. La facture redevient due : relancez votre client.",
+   "Les frais de rejet ne se retiennent sur aucun paiement. Pour les faire payer, facturez-les à part."
+  ],
+  "pas": [],
+  "mots": [
+   "sans provision",
+   "rejet bancaire",
+   "chèque refusé",
+   "chèque en bois"
+  ],
+  "lien": null,
+  "regles": [
+   "PAI53",
+   "PAI55",
+   "PAI56",
+   "PAI57",
+   "PAI74"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "corriger-paiement",
+  "r": [
+   "Un paiement ne se modifie pas : vous l’annulez par un paiement inverse, puis vous saisissez le bon. Un paiement en ligne ne s’annule pas ainsi à la main."
+  ],
+  "pas": [
+   "Ouvrez le paiement dans « Paiements ».",
+   "Choisissez « Contre-passer », motif « Erreur de saisie ».",
+   "Gardez la date du paiement à corriger.",
+   "Saisissez le bon avec « Nouveau paiement »."
+  ],
+  "mots": [
+   "erreur de montant",
+   "mauvais mode",
+   "supprimer",
+   "modifier"
+  ],
+  "lien": null,
+  "regles": [
+   "PAI53",
+   "PAI55",
+   "PAI56",
+   "IPL46"
+  ],
+  "doute": "Un paiement en ligne se contre-passe à la main dans un cas rare (compte Stripe débranché), non mentionné."
+ },
+ {
+  "id": "emettre-quand",
+  "r": [
+   "Depuis le 1er septembre 2026 pour les grandes entreprises et les entreprises de taille intermédiaire, à partir du 1er septembre 2027 pour les PME et les microentreprises. Vous pouvez commencer plus tôt.",
+   "Cela vaut avec un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion."
+  ],
+  "pas": [],
+  "mots": [
+   "obligation",
+   "calendrier",
+   "échéance",
+   "réforme",
+   "date limite"
+  ],
+  "lien": {
+   "href": "SP3-facture-electronique.html#loi",
+   "texte": "Les deux dates à connaître"
+  },
+  "regles": [
+   "FEL15",
+   "FEL17"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "activer-electronique",
+  "r": [
+   "La connexion se fait une fois pour toute la société, depuis votre compte de propriétaire. Rien ne part ni n’arrive avant l’accord signé, et rien ne part avant la validation de votre société."
+  ],
+  "pas": [
+   "Ouvrez « Facture électronique ».",
+   "Si la page vous la demande, indiquez la taille de votre entreprise avec « Déclarer la taille ».",
+   "Cliquez sur « Connecter » et redonnez votre mot de passe.",
+   "Signez l’accord chez SUPER PDP, la plateforme agréée : représentant légal ou personne mandatée."
+  ],
+  "mots": [
+   "activer",
+   "paramétrer",
+   "Factur-X",
+   "inscription à l’annuaire",
+   "e-invoicing"
+  ],
+  "lien": {
+   "href": "SP3-facture-electronique.html",
+   "texte": "La facture électronique"
+  },
+  "regles": [
+   "FEL14",
+   "FEL22",
+   "FEL23",
+   "FEL27",
+   "SOC73"
+  ],
+  "doute": "L’ordre entre la déclaration de la taille et la connexion n’est pas imposé par les règles lues ; « Déclarer la taille » ne concerne que les sociétés ayant un établissement dans un territoire de la TVA."
+ },
+ {
+  "id": "ventes-particuliers",
+  "r": [
+   "Oui, par l’e-reporting, la déclaration de ce qui ne passe pas en facture électronique. Dès la date où vous devez émettre en électronique, une fois la société connectée, PILIQI transmet les ventes de chaque journée et les paiements des services (sauf si votre TVA est due dès la facture). Suivez-les dans « E-reporting ».",
+   "Restent à part certaines activités exonérées, comme les soins, et les établissements de Guyane, Mayotte, Saint-Martin, Saint-Barthélemy et Saint-Pierre-et-Miquelon."
+  ],
+  "pas": [],
+  "mots": [
+   "B2C",
+   "tickets de caisse",
+   "administration fiscale",
+   "transmission des recettes"
+  ],
+  "lien": {
+   "href": "SP3-facture-electronique.html#fait",
+   "texte": "Ce que PILIQI fait à votre place"
+  },
+  "regles": [
+   "FEL14",
+   "FEL23",
+   "FEL55",
+   "FEL61",
+   "FEL92",
+   "FEL94",
+   "FEL100",
+   "FEL17"
+  ],
+  "doute": "La date de départ de l’e-reporting se déduit de FEL100 et de l’écran N9.1 ; les règles ne disent pas s’il commence plus tôt pour une société qui anticipe l’émission."
+ },
+ {
+  "id": "facture-rejetee",
+  "r": [
+   "Rejetée ou refusée par votre client : sur la facture, « Annuler et refaire » crée un avoir interne et prépare la nouvelle, à corriger puis émettre.",
+   "Erreur d’adresse de réception : quand votre client l’a corrigée, « Retransmettre ». « Refusée par la conversion » (à l’envoi) : corrigez les données d’envoi, puis « Redéposer ». Après une panne, PILIQI réessaie de lui-même."
+  ],
+  "pas": [],
+  "mots": [
+   "statut",
+   "erreur de transmission",
+   "refus du client",
+   "facture bloquée"
+  ],
+  "lien": null,
+  "regles": [
+   "FEL110",
+   "FEL111",
+   "FEL113",
+   "FEL114"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "factures-recues",
+  "r": [
+   "Une fois la société connectée, vos factures électroniques arrivent dans « Factures d’achat », onglet « Reçues », de l’établissement concerné. Chaque établissement a sa propre adresse de réception.",
+   "Quand le destinataire n’est pas certain, la facture attend dans « À attribuer », sur la page « Facture électronique » de la société."
+  ],
+  "pas": [],
+  "mots": [
+   "achats",
+   "boîte de réception",
+   "factures entrantes",
+   "plateforme agréée"
+  ],
+  "lien": {
+   "href": "SP3-facture-electronique.html#fait",
+   "texte": "Ce que PILIQI fait à votre place"
+  },
+  "regles": [
+   "FEL14",
+   "FEL23",
+   "FEL30",
+   "FEL31",
+   "FEL37",
+   "FEL120",
+   "FEL15"
+  ],
+  "doute": ""
+ },
+ {
+  "id": "facturer-mairie",
+  "r": [
+   "Enregistrez-la comme « Entité publique », puis facturez-la. Tant que la plateforme agréée ne la transmet pas, vous la déposez sur Chorus Pro, le portail des factures publiques : PILIQI vous le dit."
+  ],
+  "pas": [
+   "Ouvrez « Clients », puis « Nouveau client ».",
+   "Choisissez « Professionnel », puis le statut « Entité publique », et saisissez les 14 chiffres du SIRET.",
+   "Faites la facture, avec le code service et le n° d’engagement si vous les avez.",
+   "Déposez-la sur Chorus Pro."
+  ],
+  "mots": [
+   "commune",
+   "collectivité",
+   "secteur public",
+   "marché public",
+   "hôpital"
+  ],
+  "lien": {
+   "href": "SP3-facture-electronique.html#vous",
+   "texte": "Ce qui reste à votre main"
+  },
+  "regles": [
+   "CAT23",
+   "DOC48",
+   "FEL66"
+  ],
+  "doute": ""
+ }
+]

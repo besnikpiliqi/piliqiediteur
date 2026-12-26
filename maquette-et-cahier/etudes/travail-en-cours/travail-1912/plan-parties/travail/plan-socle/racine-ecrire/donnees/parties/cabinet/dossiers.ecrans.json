@@ -1,0 +1,1420 @@
+{
+ "partie": "cabinet/dossiers",
+ "ecrans": [
+  {
+   "code": "N13.2",
+   "galerie": "R13.2",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-lg-garnier.html",
+     "titre": "Dossiers · membre sans rôle · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html",
+     "titre": "Dossiers · chef de mission · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.2-page-dossiers-vue-sv-sarah-v.html",
+     "titre": "Dossiers · assistante et gestionnaire de paie · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dossiers",
+     "Mes dossiers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     },
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "Prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Mes dossiers0 dossierVous n’avez aucun rôle dans un dossier.Vous ne voyez aucun dossier. Le propriétaire du cabinet vous en confie un en com"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html"
+    },
+    {
+     "libelle": "Tous8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.2 · Dossier sans signataire · membre",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.2-page-dossiers-vue-pr-paul-r.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.3",
+   "galerie": "R13.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html",
+     "titre": "Dossiers · après le retrait de l’invitation · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html",
+     "titre": "Dossiers · retirer l’invitation · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dossiers",
+     "Invitations et demandes",
+     "Demandes reçues des clients",
+     "Invitations envoyées",
+     "Demandes de rattachement envoyées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Invitations et demandesDemandes reçues des clientsLes entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jou"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Retirer l’invitation",
+     "intitules": [
+      "Retirer l’invitation"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Invitations envoyées0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Non liés2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "affiche",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.2 · Dossier sans signataire · propriétaire",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N16.10 · Refuser la demande de lien · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html"
+    },
+    {
+     "libelle": "Retirer l’invitation",
+     "sorte": "affiche",
+     "cible": "N13.3 · Dossiers · après le retrait de l’invitation · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-13/N13.3-retrait-invitation-envoyee-cabinet-confirmation.html"
+    }
+   ]
+  },
+  {
+   "code": "N13.6",
+   "galerie": "N13.6",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/N13.6-portefeuille-proprietaire.html",
+     "titre": "Portefeuille · propriétaire",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Portefeuille"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.6-portefeuille-proprietaire.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.6-portefeuille-proprietaire.html"
+    },
+    {
+     "libelle": "Liés5",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.6-portefeuille-proprietaire.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.6-portefeuille-proprietaire.html"
+    },
+    {
+     "libelle": "Tous8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-13/N13.6-portefeuille-proprietaire.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-13/N13.6-portefeuille-proprietaire.html"
+    }
+   ]
+  },
+  {
+   "code": "N16.1",
+   "galerie": "R16.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-16/N16.1-portefeuille-cabinet-entree-menu.html",
+     "titre": "Portefeuille · Paul R. · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Portefeuille"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": []
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Invitations envoyées0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-portefeuille-cabinet-entree-menu.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-portefeuille-cabinet-entree-menu.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-portefeuille-cabinet-entree-menu.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-portefeuille-cabinet-entree-menu.html"
+    },
+    {
+     "libelle": "Tous8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-16/N16.1-portefeuille-cabinet-entree-menu.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue par mon cabinet",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/N16.1-portefeuille-cabinet-entree-menu.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.1 · Dossier 0655 Troc Multimédia · Paul R. · PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-16/N16.1-portefeuille-cabinet-entree-menu.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.1",
+   "galerie": "R24.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html",
+     "titre": "Invitation du cabinet retirée · PILIQI",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html",
+     "titre": "Retrait d’une invitation du cabinet · PILIQI",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dossiers",
+     "Invitations et demandes",
+     "Demandes reçues des clients",
+     "Invitations envoyées",
+     "Demandes de rattachement envoyées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Invitations et demandesDemandes reçues des clientsLes entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jou"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Retirer l’invitation",
+     "intitules": [
+      "Retirer l’invitation"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "affiche",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N24.1 · Retrait d’une invitation du cabinet · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · clôtures de caisse",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "F9.4 · Mise en place du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N13.1 · Dossier du Dr A. K. · après le refus · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation-apres.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N16.10 · Refuser la demande de lien · PILIQI",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html"
+    },
+    {
+     "libelle": "Retirer l’invitation",
+     "sorte": "affiche",
+     "cible": "N24.1 · Invitation du cabinet retirée · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/N24.1-retrait-invitation-envoyee-cabinet-confirmation.html"
+    }
+   ]
+  },
+  {
+   "code": "N24.14",
+   "galerie": "N24.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/N24.14-dossiers-invitation-en-attente.html",
+     "titre": "Dossiers : invitation en attente",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dossiers",
+     "Invitations et demandes",
+     "Demandes reçues des clients",
+     "Invitations envoyées",
+     "Demandes de rattachement envoyées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Invitations et demandesDemandes reçues des clientsLes entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jou"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "affiche",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N24.1 · Retrait d’une invitation du cabinet · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · clôtures de caisse",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "F9.4 · Mise en place du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N13.1 · Dossier du Dr A. K. · après le refus · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/N24.14-dossiers-invitation-en-attente.html"
+    }
+   ]
+  },
+  {
+   "code": "N26.22",
+   "galerie": "N26.22",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html",
+     "titre": "Invitation retirée · PILIQI",
+     "etat": "sans original (dossier 26b)"
+    },
+    {
+     "chemin": "en-cours/images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html",
+     "titre": "Retirer une invitation · PILIQI",
+     "etat": "sans original (dossier 26b)"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dossiers",
+     "Invitations et demandes",
+     "Demandes reçues des clients",
+     "Invitations envoyées",
+     "Demandes de rattachement envoyées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Invitations et demandesDemandes reçues des clientsLes entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jou"
+    ]
+   },
+   "fenetres": [
+    {
+     "titre": "Retirer l’invitation",
+     "intitules": [
+      "Retirer l’invitation"
+     ],
+     "tableaux": [],
+     "champs": [],
+     "termes": [],
+     "cartes": []
+    }
+   ],
+   "boutons": [
+    {
+     "libelle": "Invitations envoyées0",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Non liés2",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "affiche",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "mène à",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "F16.10 · Échanges du dossier · non relié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Inviter sur PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · lien terminé",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy-apres.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R13.3 · Dossiers · propriétaire",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "ferme la fenêtre",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html"
+    },
+    {
+     "libelle": "Retirer l’invitation",
+     "sorte": "affiche",
+     "cible": "N26.22 · Invitation retirée · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-26b/N26.22-retrait-invitation-ou-demande-rattachement-envoy.html"
+    }
+   ]
+  },
+  {
+   "code": "R13.3",
+   "galerie": "R13.3",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-13/R13.3-dossiers-membre.html",
+     "titre": "Dossiers · membre",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.3-dossiers-proprietaire.html",
+     "titre": "Dossiers · propriétaire",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-13/R13.3-dossiers-vide.html",
+     "titre": "Dossiers · aucun dossier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dossiers",
+     "Invitations et demandes",
+     "Demandes reçues des clients",
+     "Invitations envoyées",
+     "Demandes de rattachement envoyées",
+     "Vos dossiers"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Invitations et demandesDemandes reçues des clientsLes entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jou",
+     "Vos dossiersAucun dossier.Créez le dossier d’un client pour commencer, puis invitez-le sur PILIQI depuis son dossier.Nouveau dossier"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  },
+  {
+   "code": "R24.1",
+   "galerie": "R24.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html",
+     "titre": "Dossiers : invitations envoyées, qui paie",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Dossiers",
+     "Invitations et demandes",
+     "Demandes reçues des clients",
+     "Invitations envoyées",
+     "Demandes de rattachement envoyées"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Dossier",
+       "État et mon rôle",
+       "Pièces du mois",
+       "TVA et prochaine échéance",
+       "Équipe",
+       ""
+      ],
+      "exemple": []
+     }
+    ],
+    "champs": [
+     {
+      "libelle": "Rechercher un dossier",
+      "type": "search"
+     }
+    ],
+    "termes": [],
+    "cartes": [
+     "Invitations et demandesDemandes reçues des clientsLes entreprises qui ont désigné votre cabinet. Une demande sans réponse expire après 7 jou"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Invitations envoyées1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Inviter sur PILIQI",
+     "sorte": "affiche",
+     "cible": "R24.1 · Inviter sur PILIQI : qui paie l’abonnement",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "même page",
+     "premiere_page": "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html"
+    },
+    {
+     "libelle": "Liens terminés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Liés6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Non liés1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Nouveau dossier",
+     "sorte": "affiche",
+     "cible": "R13.3 · Nouveau dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Retirer",
+     "sorte": "affiche",
+     "cible": "N24.1 · Retrait d’une invitation du cabinet · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "fenêtre ouverte sur place",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Tous9",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Accepter",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Composer l’équipe",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · cabinet non vérifié",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N16.4 · Relevés · continuité et états arrêtés",
+     "partie_cible": "cabinet/banque",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R13.3 · Dossier · équipe proposée",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "R14.1 · Ventes et achats · clôtures de caisse",
+     "partie_cible": "cabinet/ventes-et-achats",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "E3.11 · Fiche du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "F9.4 · Mise en place du dossier",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Ouvrir",
+     "sorte": "mène à",
+     "cible": "N13.4 · Comptabilité du dossier · lien terminé",
+     "partie_cible": "cabinet/ecritures-et-comptes",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Refuser",
+     "sorte": "mène à",
+     "cible": "N13.1 · Dossier du Dr A. K. · après le refus · PILIQI",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-24/R24.1-dossiers-invitations-envoyees-qui-paie.html"
+    },
+    {
+     "libelle": "Afficher le mot de passe",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "fenetre",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html"
+    },
+    {
+     "libelle": "Annuler",
+     "sorte": "affiche",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html"
+    },
+    {
+     "libelle": "Envoyer l’invitation",
+     "sorte": "affiche",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html"
+    },
+    {
+     "libelle": "Fermer",
+     "sorte": "affiche",
+     "cible": "R24.1 · Dossiers : invitations envoyées, qui paie",
+     "partie_cible": "cabinet/dossiers",
+     "zone": "fenetre",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-24/R24.1-inviter-sur-piliqi-qui-paie.html"
+    }
+   ]
+  }
+ ]
+}

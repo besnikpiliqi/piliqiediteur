@@ -1,0 +1,1746 @@
+Partie 25 · images
+Partie 25 · administration de l'éditeur
+213 pages, chacune en mode clair et sombre, à 1 280 px et à 390 px (852 images, au facteur 2, plus 40 images « Tel qu'il est ») : 16 ajouts aux écrans existants, 2 corrections proposées, 2 écrans modernisés et 193 écrans nouveaux. Les notes qui valent pour toutes les pages sont dans LISEZMOI.md .
+Ajouts aux écrans existants
+E25.1 · Journal d'audit de la société
+E25.2 · Société suspendue par l'éditeur
+E25.3 · Société révoquée
+E25.4 · « Plus d'application ni de code » du propriétaire
+E25.5 · « Aide et contact »
+E25.6 · Page du code d'une procédure
+E25.7 · Établissements
+F25.7 · Journal d'audit : filtre « Origine : L'éditeur »
+E25.8 · Tableau de bord : « À faire »
+E25.9 · Attestation de l'éditeur
+Corrections proposées
+F25.1 · « Plus de code » : le texte de D6
+F25.10 · Attestation de l'éditeur
+Écrans modernisés
+R25.1 · Journal du cabinet
+R25.2 · Accueil du cabinet
+Écrans nouveaux
+N25.1 · Connexion de l'opérateur
+N25.2 · Tableau de bord de l'éditeur
+N25.3 · Sociétés
+N25.4 · Fiche d'une société
+N25.5 · Fiche d'un compte
+N25.6 · Modèle de procédure
+N25.7 · Gestes à deux opérateurs
+N25.8 · Procédures de l'éditeur
+N25.9 · Récupérations et transferts
+N25.10 · Suspension et levée
+N25.11 · Ouvertures
+N25.12 · Journal de l'éditeur
+N25.13 · Journaux du système
+N25.14 · Opérateurs
+N25.15 · Attestations de l'éditeur
+N25.16 · Abonnements et factures
+N25.17 · Violations et demandes transmises
+N25.18 · Statistiques
+N25.19 · « Assistance de PILIQI »
+N25.20 · Opposition
+N25.21 · Formule propre à une société
+EM25 · Courrier recommandé
+EM25.1 · E-mail : l'éditeur consulte votre société
+EM25.2 · E-mail : l'accès est fermé
+EM25.3 · E-mail : accès pour répondre à une autorité
+EM25.4 · E-mail : votre demande
+EM25.5 · E-mail : opposition possible
+EM25.6 · E-mail : procédure arrêtée
+EM25.7 · E-mail : fin de la procédure
+EM25.8 · E-mail : mise en demeure
+EM25.9 · E-mail : suspension
+EM25.10 · E-mail : actes exceptionnels
+EM25.11 · E-mail : alertes de l'éditeur
+EM25.12 · E-mail : compte d'opérateur
+Ajouts aux écrans existants
+Écran existant, ou déjà complété par une partie précédente, gardé tel qu'il est ; seul ce qui s'ajoute est entouré d'un liseré en tirets et marqué « Ajout ». Chaque page se compare à son image « Tel qu'il est ».
+E25.1 · Journal d'audit de la société : Les actes de l'éditeur, auteur « L'éditeur », et le bloc « Intervention de l'éditeur ».
+Journal d'audit : les actes de l'éditeur
+Ajout E25.1-journal-d-audit-actes-de-l-editeur
+Les actes de l'éditeur dans le journal d'audit de la société. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.1-journal-d-audit-actes-de-l-editeur
+Clair · 1280 px
+Clair · 390 px
+Journal d'audit : intervention de l'éditeur
+Ajout E25.1-journal-d-audit-intervention-de-l-editeur
+Le bloc « Intervention de l'éditeur ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.1-journal-d-audit-intervention-de-l-editeur
+Clair · 1280 px
+Clair · 390 px
+E25.2 · Société suspendue par l'éditeur : Le motif, la mise en demeure, la levée.
+Société : mise en demeure de l'éditeur
+Ajout E25.2-societe-mise-en-demeure
+La mise en demeure de l'éditeur sur le tableau de bord. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.2-societe-mise-en-demeure
+Clair · 1280 px
+Clair · 390 px
+Société suspendue par l'éditeur : le motif, propriétaire
+Ajout E25.2-societe-suspendue-par-l-editeur-motif-proprietaire
+Le motif d'une suspension, pour le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.2-societe-suspendue-par-l-editeur-motif-proprietaire
+Clair · 1280 px
+Clair · 390 px
+Société : suspension levée par l'éditeur
+Ajout E25.2-societe-suspension-levee
+La levée d'une suspension. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.2-societe-suspension-levee
+Clair · 1280 px
+Clair · 390 px
+E25.3 · Société révoquée : La variante « Révoquée » de la société résiliée.
+Société révoquée
+Ajout E25.3-societe-revoquee
+La société révoquée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.3-societe-revoquee
+Clair · 1280 px
+Clair · 390 px
+E25.4 · « Plus d'application ni de code » du propriétaire : Les cinq étapes de la récupération.
+Plus de code : les étapes de la récupération
+Ajout E25.4-plus-de-code-proprietaire-les-etapes
+Les étapes de la récupération. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.4-plus-de-code-proprietaire-les-etapes
+Clair · 1280 px
+Clair · 390 px
+E25.5 · « Aide et contact » : La carte « Le dirigeant a changé » et le formulaire de la demande.
+Aide et contact : la demande de récupération ou de transfert
+Ajout E25.5-aide-et-contact-demande
+Aide et contact : la demande. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.5-aide-et-contact-demande
+Clair · 1280 px
+Clair · 390 px
+Aide et contact : le formulaire de demande
+Ajout E25.5-aide-et-contact-formulaire
+Le formulaire de la demande. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.5-aide-et-contact-formulaire
+Clair · 1280 px
+Clair · 390 px
+E25.6 · Page du code d'une procédure : Le message après un code juste : l'opposition de sept jours.
+Page du code : récupération, code reconnu
+Ajout E25.6-code-du-courrier-recuperation-code-reconnu
+La page du code, après un code juste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.6-code-du-courrier-recuperation-code-reconnu
+Clair · 1280 px
+Clair · 390 px
+E25.7 · Établissements : « Suspendu par l'éditeur », sa liste et son bandeau.
+Établissement : bandeau « Suspendu par l'éditeur »
+Ajout E25.7-etablissement-bandeau-suspendu
+Le bandeau d'un établissement suspendu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.7-etablissement-bandeau-suspendu
+Clair · 1280 px
+Clair · 390 px
+Établissements : suspendu par l'éditeur
+Ajout E25.7-etablissements-suspendu-par-l-editeur
+Un établissement suspendu par l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.7-etablissements-suspendu-par-l-editeur
+Clair · 1280 px
+Clair · 390 px
+F25.7 · Journal d'audit : filtre « Origine : L'éditeur » : Le filtre existait ; les actes de l'éditeur s'y ajoutent.
+Journal d'audit : filtre « Origine : L'éditeur »
+Ajout F25.7-journal-d-audit-filtre-origine-l-editeur
+Le filtre « Origine : L'éditeur », déjà dans la maquette, montre les actes de l'éditeur (Ajout). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F25.7-journal-d-audit-filtre-origine-l-editeur
+Clair · 1280 px
+Clair · 390 px
+E25.8 · Tableau de bord : « À faire » : Opposition, accès de l'éditeur, mise en demeure, attestation.
+À faire : les actes de l'éditeur, administrateur
+Ajout E25.8-a-faire-actes-de-l-editeur-administrateur
+L'« À faire » de l'administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.8-a-faire-actes-de-l-editeur-administrateur
+Clair · 1280 px
+Clair · 390 px
+À faire : les actes de l'éditeur, propriétaire
+Ajout E25.8-a-faire-actes-de-l-editeur-proprietaire
+L'« À faire » avec les actes de l'éditeur, propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.8-a-faire-actes-de-l-editeur-proprietaire
+Clair · 1280 px
+Clair · 390 px
+E25.9 · Attestation de l'éditeur : La version majeure, la date d'acquisition, le signataire.
+Attestation de l'éditeur : version majeure et signataire
+Ajout E25.9-attestation-version-majeure-et-signataire
+Attestation : version majeure et signataire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-E25.9-attestation-version-majeure-et-signataire
+Clair · 1280 px
+Clair · 390 px
+Aperçu du PDF · attestation individuelle de l'éditeur · PILIQI
+Nouveau N25.9-pdf-attestation-individuelle-editeur-version-maj
+PDF · attestation individuelle de l'éditeur : l'attestation de la version majeure 1 pour Montreuil · Croix-de-Chavaux, au nom du représentant légal de l'éditeur, avec la date d'acquisition (caisse-et-clotures.md l. 114 et l. 115). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corrections proposées
+Écrans de la maquette unique que la partie 25 rend faux, gardés ; seule la partie à corriger est encadrée et marquée « Correction proposée ». Chaque page se compare à son image « Tel qu'il est ».
+F25.1 · « Plus de code » : le texte de D6 : Un code juste ne connecte personne.
+Plus de code : ce que fait le code du courrier
+Correction proposée F25.1-plus-de-code-proprietaire-le-code-du-courrier
+Correction du texte de D6. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F25.1-plus-de-code-proprietaire-le-code-du-courrier
+Clair · 1280 px
+Clair · 390 px
+F25.10 · Attestation de l'éditeur : « Version de PILIQI 1.4.0 » devient une version majeure.
+Attestation : version majeure, pas version du logiciel
+Correction proposée F25.10-attestation-version-majeure
+Correction : version majeure. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-F25.10-attestation-version-majeure
+Clair · 1280 px
+Clair · 390 px
+Écrans modernisés
+Écrans de l'espace du cabinet, au style des écrans du cabinet de la partie 18 : marque « Modernisé ». Chaque page se compare à son image « Tel qu'il est ».
+R25.1 · Journal du cabinet : Les actes de l'éditeur sur le cabinet.
+Journal du cabinet : les actes de l'éditeur
+Modernisé R25.1-journal-du-cabinet-actes-de-l-editeur
+Les actes de l'éditeur dans le journal du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R25.1-journal-du-cabinet-actes-de-l-editeur
+Clair · 1280 px
+Clair · 390 px
+R25.2 · Accueil du cabinet : « Assistance de PILIQI » et l'opposition dans l'« À faire ».
+Menu du cabinet : Assistance de PILIQI et opposition
+Modernisé R25.2-menu-du-cabinet-assistance-de-piliqi
+Le menu du cabinet et son « À faire ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tel qu'il est Ouvrir la page depart-R25.2-menu-du-cabinet-assistance-de-piliqi
+Clair · 1280 px
+Clair · 390 px
+Assistance de PILIQI du cabinet · PILIQI
+Nouveau N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie
+Assistance de PILIQI du cabinet : accès fermé, vu par Claire D. : l'écran après « Fermer l'accès » : l'accès est fermé, avec son origine, son motif, son début et sa fin « par vous » (administration-de-l-editeur.md l. 44). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI du cabinet · PILIQI
+Nouveau N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin
+Assistance de PILIQI du cabinet, vue par Claire D. : l'écran que ouvre « Assistance de PILIQI » au menu du cabinet : l'accès de l'éditeur en cours, son origine, son motif, son début et sa fin, avec « Pages lues » et « Fermer l'accès » (administration-de-l-editeur.md l. 41 et l. 44). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écrans nouveaux
+Écrans, fenêtres, PDF, pages publiques et e-mails qui n'existent pas encore : marque « Nouvel écran ».
+N25.1 · Connexion de l'opérateur : Formulaire, échec, trop d'essais, session fermée, clé de sécurité, compte suspendu, mot de passe, première connexion.
+Connexion de l'opérateur : clé de sécurité
+Nouvel écran N25.1-connexion-cle-de-securite
+La page « clé de sécurité ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion de l'opérateur : compte suspendu
+Nouvel écran N25.1-connexion-compte-suspendu
+La page « compte suspendu ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion de l'opérateur : échec
+Nouvel écran N25.1-connexion-echec
+La page « échec ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion de l'opérateur : formulaire
+Nouvel écran N25.1-connexion-formulaire
+La page « formulaire ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion de l'opérateur : mot de passe à changer
+Nouvel écran N25.1-connexion-mot-de-passe-a-changer
+La page « mot de passe à changer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Première connexion : engagement et avis de journalisation
+Nouvel écran N25.1-connexion-premiere-connexion-avis
+La page « engagement et avis de journalisation ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Première connexion : invitation, mot de passe, second facteur
+Nouvel écran N25.1-connexion-premiere-connexion-invitation
+La page « invitation, mot de passe, second facteur ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion de l'opérateur : session fermée
+Nouvel écran N25.1-connexion-session-expiree
+La page « session fermée ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Connexion de l'opérateur : trop d'essais
+Nouvel écran N25.1-connexion-trop-d-essais
+La page « trop d'essais ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.2 · Tableau de bord de l'éditeur : Administrateur, opérateur, rien à traiter.
+Tableau de bord de l'éditeur : vu par l'administrateur
+Nouvel écran N25.2-tableau-de-bord-administrateur
+Le tableau de bord de l'éditeur, administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord de l'éditeur : vu par un opérateur
+Nouvel écran N25.2-tableau-de-bord-operateur
+Le tableau de bord de l'éditeur, operateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Tableau de bord de l'éditeur : rien à traiter
+Nouvel écran N25.2-tableau-de-bord-rien-a-traiter
+Le tableau de bord de l'éditeur, rien a traiter. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.3 · Sociétés : Recherche et résultats.
+Sociétés : aucun résultat
+Nouvel écran N25.3-societes-aucun-resultat
+La page « Sociétés » : aucun resultat. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Sociétés : liste
+Nouvel écran N25.3-societes-liste
+La page « Sociétés » : liste. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Sociétés : recherche trop courte
+Nouvel écran N25.3-societes-trop-court
+La page « Sociétés » : trop court. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Sociétés : aucune société
+Nouvel écran N25.3-societes-vide
+La page « Sociétés » : vide. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.4 · Fiche d'une société : Chaque état : inscription, validée, suspendue, résiliée, révoquée, mise en demeure.
+Fiche d'une société : En attente de code
+Nouvel écran N25.4-fiche-societe-attente
+La fiche de SARL Atelier Nord, état « En attente de code », onglet « Identité et état ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Inscription close
+Nouvel écran N25.4-fiche-societe-close
+La fiche de SAS Cobalt Atelier, état « Inscription close », onglet « Identité et état ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Validée · mise en demeure envoyée
+Nouvel écran N25.4-fiche-societe-mise-en-demeure
+La fiche de SAS Maison Ferrand, état « Validée · mise en demeure envoyée », onglet « Identité et état ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Résiliée le 30/11/2027
+Nouvel écran N25.4-fiche-societe-resiliee
+La fiche de Brasserie du Quai, état « Résiliée le 30/11/2027 », onglet « Identité et état ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Révoquée le 29/11/2027
+Nouvel écran N25.4-fiche-societe-revoquee
+La fiche de SARL Delta Services, état « Révoquée le 29/11/2027 », onglet « Identité et état ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Suspendue par l'éditeur
+Nouvel écran N25.4-fiche-societe-suspendue-editeur
+La fiche de SARL Atelier Morel, état « Suspendue par l'éditeur », onglet « Identité et état ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Suspendue pour impayé
+Nouvel écran N25.4-fiche-societe-suspendue-impaye
+La fiche de SAS Garage Delmas, état « Suspendue pour impayé », onglet « Identité et état ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Validée
+Nouvel écran N25.4-fiche-societe-validee
+La fiche de SAS Mobile Express, état « Validée », onglet « Identité et état ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Validée · Abonnement
+Nouvel écran N25.4-fiche-societe-validee-abonnement
+La fiche de SAS Mobile Express, état « Validée », onglet « Abonnement ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Validée · Comptes
+Nouvel écran N25.4-fiche-societe-validee-comptes
+La fiche de SAS Mobile Express, état « Validée », onglet « Comptes ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Validée · Établissements
+Nouvel écran N25.4-fiche-societe-validee-etablissements
+La fiche de SAS Mobile Express, état « Validée », onglet « Établissements ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Validée · Ouvertures
+Nouvel écran N25.4-fiche-societe-validee-ouvertures
+La fiche de SAS Mobile Express, état « Validée », onglet « Ouvertures ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Validée · Procédures
+Nouvel écran N25.4-fiche-societe-validee-procedures
+La fiche de SAS Mobile Express, état « Validée », onglet « Procédures ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Validée · Vérification
+Nouvel écran N25.4-fiche-societe-validee-verification
+La fiche de SAS Mobile Express, état « Validée », onglet « Vérification ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.5 · Fiche d'un compte : Propriétaire et administrateur, sans activité.
+Fiche d'un compte : administrateur de tous les établissements
+Nouvel écran N25.5-fiche-compte-administrateur
+La fiche d'un compte, administrateur de tous les établissements. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'un compte : propriétaire
+Nouvel écran N25.5-fiche-compte-proprietaire
+La fiche d'un compte, propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.6 · Modèle de procédure : Préparer, refus par un contrôle, en attente, fait.
+Modèle d'une procédure : brouillon
+Nouvel écran N25.6-modele-brouillon
+Le modèle d'une procédure : brouillon. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Modèle d'une procédure : en attente d'un second opérateur
+Nouvel écran N25.6-modele-en-attente
+Le modèle d'une procédure : en attente. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Modèle d'une procédure : fait
+Nouvel écran N25.6-modele-fait
+Le modèle d'une procédure : fait. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Modèle d'une procédure : refusé par un contrôle
+Nouvel écran N25.6-modele-refuse-par-un-controle
+Le modèle d'une procédure : refuse par un controle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.7 · Gestes à deux opérateurs : « À traiter » et les états d'un geste.
+À traiter : gestes à approuver
+Nouvel écran N25.7-a-traiter-gestes-a-approuver
+La file « À traiter » : les gestes à approuver. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : approuvé et fait
+Nouvel écran N25.7-geste-approuve
+Un geste à deux : approuve. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : en attente, vu par le second opérateur
+Nouvel écran N25.7-geste-en-attente
+Un geste à deux : en attente. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : expiré
+Nouvel écran N25.7-geste-expire
+Un geste à deux : expire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : vu par l'opérateur qui l'a préparé
+Nouvel écran N25.7-geste-premier-operateur
+Un geste à deux : premier operateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : refus du serveur au premier opérateur
+Nouvel écran N25.7-geste-refus-premier
+Un geste à deux : refus premier. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : refusé
+Nouvel écran N25.7-geste-refuse
+Un geste à deux : refuse. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : refusé par le contrôle
+Nouvel écran N25.7-geste-situation-changee
+Un geste à deux : situation changee. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : un seul opérateur actif
+Nouvel écran N25.7-geste-un-seul-operateur
+Un geste à deux : un seul operateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.8 · Procédures de l'éditeur : Chacune : brouillon et refus.
+Annuler une cession
+Nouvel écran N25.8-annuler-une-cession
+La procédure « Annuler une cession ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Annuler une cession : refus
+Nouvel écran N25.8-annuler-une-cession-refus
+La procédure « Annuler une cession », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Changer légalement la fin de l'exercice
+Nouvel écran N25.8-changer-la-fin-d-exercice
+La procédure « Changer légalement la fin de l'exercice ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Changer légalement la fin de l'exercice : refus
+Nouvel écran N25.8-changer-la-fin-d-exercice-refus
+La procédure « Changer légalement la fin de l'exercice », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charger un référentiel du site
+Nouvel écran N25.8-charger-un-referentiel
+La procédure « Charger un référentiel du site ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Charger un référentiel du site : refus
+Nouvel écran N25.8-charger-un-referentiel-refus
+La procédure « Charger un référentiel du site », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clore une inscription
+Nouvel écran N25.8-clore-une-inscription
+La procédure « Clore une inscription ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Clore une inscription : refus
+Nouvel écran N25.8-clore-une-inscription-refus
+La procédure « Clore une inscription », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Contrôler le type et le code d'activité
+Nouvel écran N25.8-controler-le-code-d-activite
+La procédure « Contrôler le type et le code d'activité ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Contrôler le type et le code d'activité : refus
+Nouvel écran N25.8-controler-le-code-d-activite-refus
+La procédure « Contrôler le type et le code d'activité », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corriger le territoire d'un établissement sans document
+Nouvel écran N25.8-corriger-le-territoire
+La procédure « Corriger le territoire d'un établissement sans document ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corriger le territoire d'un établissement sans document : refus
+Nouvel écran N25.8-corriger-le-territoire-refus
+La procédure « Corriger le territoire d'un établissement sans document », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corriger un SIREN
+Nouvel écran N25.8-corriger-un-siren
+La procédure « Corriger un SIREN ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Corriger un SIREN : refus
+Nouvel écran N25.8-corriger-un-siren-refus
+La procédure « Corriger un SIREN », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Envoyer un nouveau courrier
+Nouvel écran N25.8-envoyer-un-courrier
+La procédure « Envoyer un nouveau courrier ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Envoyer un nouveau courrier : refus
+Nouvel écran N25.8-envoyer-un-courrier-refus
+La procédure « Envoyer un nouveau courrier », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Examiner les pièces déposées
+Nouvel écran N25.8-examiner-les-pieces
+La procédure « Examiner les pièces déposées ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Examiner les pièces déposées : refus
+Nouvel écran N25.8-examiner-les-pieces-refus
+La procédure « Examiner les pièces déposées », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Examiner un SIREN
+Nouvel écran N25.8-examiner-un-siren
+La procédure « Examiner un SIREN ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Examiner un SIREN : refus
+Nouvel écran N25.8-examiner-un-siren-refus
+La procédure « Examiner un SIREN », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Libérer le SIRET d'un établissement fermé pour cessation
+Nouvel écran N25.8-liberer-le-siret-d-un-etablissement
+La procédure « Libérer le SIRET d'un établissement fermé pour cessation ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Libérer le SIRET d'un établissement fermé pour cessation : refus
+Nouvel écran N25.8-liberer-le-siret-d-un-etablissement-refus
+La procédure « Libérer le SIRET d'un établissement fermé pour cessation », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Libérer un SIRET saisi par erreur
+Nouvel écran N25.8-liberer-un-siret-saisi-par-erreur
+La procédure « Libérer un SIRET saisi par erreur ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Libérer un SIRET saisi par erreur : refus
+Nouvel écran N25.8-liberer-un-siret-saisi-par-erreur-refus
+La procédure « Libérer un SIRET saisi par erreur », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Les procédures de l'éditeur
+Nouvel écran N25.8-liste-des-procedures
+La liste des procédures de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérifier l'inscription d'un cabinet à l'Ordre
+Nouvel écran N25.8-ordre-des-experts-comptables
+La procédure « Vérifier l'inscription d'un cabinet à l'Ordre ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Vérifier l'inscription d'un cabinet à l'Ordre : refus
+Nouvel écran N25.8-ordre-des-experts-comptables-refus
+La procédure « Vérifier l'inscription d'un cabinet à l'Ordre », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retirer un ticket Z non signé
+Nouvel écran N25.8-retirer-un-ticket-z-non-signe
+La procédure « Retirer un ticket Z non signé ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Retirer un ticket Z non signé : refus
+Nouvel écran N25.8-retirer-un-ticket-z-non-signe-refus
+La procédure « Retirer un ticket Z non signé », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Révoquer une société qui a pris le SIREN d'un autre
+Nouvel écran N25.8-revoquer-une-societe
+La procédure « Révoquer une société qui a pris le SIREN d'un autre ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Révoquer une société qui a pris le SIREN d'un autre : refus
+Nouvel écran N25.8-revoquer-une-societe-refus
+La procédure « Révoquer une société qui a pris le SIREN d'un autre », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmettre une demande d'une personne
+Nouvel écran N25.8-transmettre-une-demande
+La procédure « Transmettre une demande d'une personne ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmettre une demande d'une personne : refus
+Nouvel écran N25.8-transmettre-une-demande-refus
+La procédure « Transmettre une demande d'une personne », refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.9 · Récupérations et transferts : La liste et chaque état.
+Récupération : décision à préparer
+Nouvel écran N25.9-recuperation-a-decider
+La procédure : décision à préparer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupération : abandonnée, code non saisi en 30 jours
+Nouvel écran N25.9-recuperation-abandonnee
+La procédure : abandonnée, code non saisi en 30 jours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupération : arrêtée par une opposition
+Nouvel écran N25.9-recuperation-arretee-par-une-opposition
+La procédure : arrêtée par une opposition. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupération : close, propriété transmise par le propriétaire
+Nouvel écran N25.9-recuperation-close-propriete-transmise
+La procédure : close, propriété transmise par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupération : courrier envoyé
+Nouvel écran N25.9-recuperation-courrier-envoye
+La procédure : courrier envoyé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupération : décidée
+Nouvel écran N25.9-recuperation-decidee
+La procédure : décidée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transfert forcé : décision refusée, le propriétaire a changé
+Nouvel écran N25.9-recuperation-decision-refusee-proprietaire-change
+La procédure : décision refusée, le propriétaire a changé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupération : code saisi, opposition en cours
+Nouvel écran N25.9-recuperation-opposition-en-cours
+La procédure : code saisi, opposition en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupération : demande reçue, à examiner
+Nouvel écran N25.9-recuperation-recue
+La procédure : demande reçue, à examiner. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Pièce du demandeur · extrait Kbis · PILIQI
+Nouveau N25.9-piece-demandeur-ouverte-dans-page-kbis-piece-ide
+Pièce du demandeur ouverte dans la page : l'extrait Kbis du demandeur (S. Haddad), lu dans une fenêtre de la page sans téléchargement ; la pièce d'identité et le mandat s'ouvrent de la même façon (administration-de-l-editeur.md l. 48). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupération : refusée
+Nouvel écran N25.9-recuperation-refusee
+La procédure : refusée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transfert forcé : compte désigné, administrateur actif
+Nouvel écran N25.9-recuperation-transfert-compte-existant
+La procédure : compte désigné, administrateur actif. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transfert forcé : compte nouveau par invitation
+Nouvel écran N25.9-recuperation-transfert-compte-nouveau
+La procédure : compte nouveau par invitation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Récupérations et transferts : liste
+Nouvel écran N25.9-recuperations-liste
+La liste des récupérations et des transferts forcés. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.10 · Suspension et levée : Société, établissement, sans préavis, états.
+Suspension : levée
+Nouvel écran N25.10-etat-levee
+État de la suspension : levée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Suspension : mise en demeure envoyée
+Nouvel écran N25.10-etat-mise-en-demeure-envoyee
+État de la suspension : mise en demeure envoyée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Suspension : prête à suspendre
+Nouvel écran N25.10-etat-prete-a-suspendre
+État de la suspension : prête à suspendre. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Suspension : suspendue
+Nouvel écran N25.10-etat-suspendue
+État de la suspension : suspendue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Suspendre un établissement
+Nouvel écran N25.10-suspension-etablissement
+La suspension : etablissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Lever une suspension
+Nouvel écran N25.10-suspension-levee
+La suspension : levee. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Suspendre une société : refus, procédure en cours
+Nouvel écran N25.10-suspension-refus-procedure-en-cours
+La suspension : refus procedure en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Suspendre une société : sans préavis
+Nouvel écran N25.10-suspension-sans-preavis
+La suspension : sans preavis. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Suspendre une société : formulaire
+Nouvel écran N25.10-suspension-societe
+La suspension : societe. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.11 · Ouvertures : Liste, demandes, cadre rouge, pages interdites, réquisition.
+Ouverture : demandée
+Nouvel écran N25.11-etat-demandee
+État d'une ouverture : demandée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture : échue
+Nouvel écran N25.11-etat-expiree
+État d'une ouverture : échue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture : ouverte
+Nouvel écran N25.11-etat-ouverte
+État d'une ouverture : ouverte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture : pages lues
+Nouvel écran N25.11-etat-pages-lues
+État d'une ouverture : fermée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture : refermée
+Nouvel écran N25.11-etat-refermee
+État d'une ouverture : fermée par le propriétaire. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture : lecture dans le cadre rouge
+Nouvel écran N25.11-ouverte-cadre-rouge
+La lecture d'une société dans le cadre rouge. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture · Identité
+Nouveau N25.11-cadre-rouge-identite
+Page « Identité » de la société : identité légale, taille de l'entreprise, siège, assurance, en lecture Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture · Paramètres fiscaux
+Nouveau N25.11-cadre-rouge-parametres-fiscaux
+Page « Paramètres fiscaux » de la société : régime de TVA, rythme de l'e-reporting, débits, fin d'exercice, assujetti unique, en lecture Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture · TVA
+Nouveau N25.11-cadre-rouge-tva
+Page « TVA » de la société : CA3 du mois, cadre de correspondance, crédit de TVA et déclarations de l'année, sans « Modifier » Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture · Charges
+Nouveau N25.11-cadre-rouge-charges
+Page « Charges » de SAS Mobile Express : totaux, tableau des mois, charges de novembre et « La TVA du mois », sans bouton d'écriture, sans « Télécharger », sans pièce ni mot du comptable Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouvertures : liste
+Nouvel écran N25.11-ouvertures-liste
+La liste des ouvertures. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouvrir un accès : incident
+Nouvel écran N25.11-ouvrir-un-acces-incident
+Le formulaire « Ouvrir un accès : incident ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouvrir un accès : réquisition
+Nouvel écran N25.11-ouvrir-un-acces-requisition
+Le formulaire « Ouvrir un accès : réquisition ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture : page jamais ouverte
+Nouvel écran N25.11-page-interdite
+Une page interdite pendant une ouverture. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Prendre la demande du propriétaire
+Nouvel écran N25.11-prendre-la-demande
+Le formulaire « Prendre la demande du propriétaire ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ouverture : réquisition cachée à la société
+Nouvel écran N25.11-requisition-cachee
+Une réquisition cachée à la société, avec son export limité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.12 · Journal de l'éditeur : Liste, ligne, connexion, aucun résultat, chaîne rompue.
+Journal de l'éditeur
+Nouvel écran N25.12-journal-aucun-resultat
+Aucun résultat dans le journal. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Journal de l'éditeur
+Nouvel écran N25.12-journal-chaine-rompue
+Rupture de chaîne. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Acte du 02/12/2027 à 11:05
+Nouvel écran N25.12-journal-ligne
+Une ligne du journal de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Échec de connexion du 30/11/2027
+Nouvel écran N25.12-journal-ligne-connexion
+Une ligne de connexion. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Journal de l'éditeur
+Nouvel écran N25.12-journal-liste
+Le journal de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.13 · Journaux du système : Non lus d'abord, tout lu, refus à un opérateur simple.
+Journaux du système
+Nouvel écran N25.13-journaux-liste
+Les journaux du système. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Journaux du système : refusé à un opérateur simple
+Nouvel écran N25.13-journaux-operateur-simple
+Refus au rôle Opérateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Journaux du système
+Nouvel écran N25.13-journaux-tout-lu
+Journaux du système tout lus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.14 · Opérateurs : Liste, invitation, rôle, désactivation, refus, revue, adresses IP, second facteur perdu.
+Adresses IP autorisées
+Nouvel écran N25.14-adresses-ip
+Adresses IP autorisées. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Ajouter une adresse IP autorisée · PILIQI
+Nouveau N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de
+Ajouter une adresse IP autorisée : le formulaire du geste à deux : l'adresse, sa désignation et le code de l'application d'authentification, avant « Préparer » (administration-de-l-editeur.md l. 30 et l. 72). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Adresse IP préparée · PILIQI
+Nouveau N25.14-ajouter-adresse-ip-autorisee-formulaire-geste-de-apres
+Ajouter une adresse IP autorisée : geste préparé : l'écran après « Préparer » : le geste attend l'approbation d'un autre opérateur, qui peut le retirer tant qu'il n'est pas approuvé (administration-de-l-editeur.md l. 34 et l. 26). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Changer le rôle d'un opérateur
+Nouvel écran N25.14-changer-le-role
+Le geste : changer le rôle d'un opérateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Désactiver un opérateur
+Nouvel écran N25.14-desactiver
+Le geste : désactiver un opérateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Désactiver un opérateur : refus
+Nouvel écran N25.14-desactiver-dernier-administrateur
+Le geste : désactiver un opérateur : refus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inviter un opérateur
+Nouvel écran N25.14-inviter
+Le geste : inviter un opérateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Opérateurs
+Nouvel écran N25.14-operateurs-liste
+Les opérateurs. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Revue des comptes
+Nouvel écran N25.14-revue
+La revue des comptes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Second facteur perdu
+Nouvel écran N25.14-second-facteur-perdu
+Second facteur perdu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Inviter un opérateur : refus, trop de gestes
+Nouvel écran N25.14-trop-de-gestes-graves
+Le geste : inviter un opérateur : refus, trop de gestes. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.15 · Attestations de l'éditeur : Modèle, signature, copie.
+Attestations de l'éditeur
+Nouvel écran N25.15-attestations-liste
+Les attestations. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Aperçu du PDF · modèle d'attestation de l'éditeur · PILIQI
+Nouveau N25.15-pdf-modele-attestation-editeur-version-majeure-1
+PDF · modèle d'attestation de l'éditeur : le modèle de la version majeure 1, que le représentant légal de l'éditeur signe une fois ; les champs de l'établissement se remplissent à la délivrance de chaque attestation (caisse-et-clotures.md l. 114 ; administration-de-l-editeur.md l. 67). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Redonner une copie
+Nouvel écran N25.15-redonner-une-copie
+Copie d'attestation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Signer le modèle d'une version majeure
+Nouvel écran N25.15-signer-le-modele
+Signature du modèle. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.16 · Abonnements et factures : Vue du mois, facture, avoir de PILIQI, virement reçu.
+Émettre un avoir de PILIQI
+Nouvel écran N25.16-avoir-de-piliqi
+Émission d'un avoir de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Facture de PILIQI
+Nouvel écran N25.16-facture-de-piliqi
+Une facture de PILIQI. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter un virement reçu
+Nouvel écran N25.16-virement-recu
+Un virement reçu. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Abonnements et factures
+Nouvel écran N25.16-vue-du-mois
+Le mois d'abonnement vu par l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.17 · Violations et demandes transmises : Registre, fiche, demandes, refus.
+Transmettre une demande : refus
+Nouvel écran N25.17-demande-refus
+Transmettre une demande : refus. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Transmettre une demande
+Nouvel écran N25.17-demande-transmettre
+Transmettre une demande. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Violations et demandes transmises
+Nouvel écran N25.17-demandes-liste
+Les demandes transmises. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Violation V-2027-002
+Nouvel écran N25.17-violation-fiche
+La fiche d'une violation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Noter une violation
+Nouvel écran N25.17-violation-noter
+Noter une violation. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Violations et demandes transmises
+Nouvel écran N25.17-violations-registre
+Le registre des violations. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.18 · Statistiques : Par jour, par territoire et par activité, « moins de 10 ».
+Statistiques
+Nouvel écran N25.18-statistiques-jour
+Les statistiques du site. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Statistiques : refusé à un opérateur simple
+Nouvel écran N25.18-statistiques-refus-operateur
+Refus au rôle Opérateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Statistiques
+Nouvel écran N25.18-statistiques-territoires
+Statistiques par territoire et par activité. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.19 · « Assistance de PILIQI » : Côté société : tous les états de l'accès de l'éditeur.
+Assistance de PILIQI : refusé à un administrateur
+Nouvel écran N25.19-assistance-administrateur
+Refus à l'administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI : aucun accès
+Nouvel écran N25.19-assistance-aucune
+Assistance de PILIQI : aucun accès. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI : demandée
+Nouvel écran N25.19-assistance-demandee
+Assistance : demandée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI : échue
+Nouvel écran N25.19-assistance-echue
+Assistance : échue. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI : en cours
+Nouvel écran N25.19-assistance-en-cours
+Assistance : en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI : fermée
+Nouvel écran N25.19-assistance-fermee
+Assistance : fermée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI : ouvert par l'éditeur pour un incident
+Nouvel écran N25.19-assistance-incident
+Assistance : incident. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI : pages lues
+Nouvel écran N25.19-assistance-pages-lues
+Assistance : pages lues. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Assistance de PILIQI : réquisition révélée
+Nouvel écran N25.19-assistance-requisition-revelee
+Assistance : réquisition révélée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.20 · Opposition : Côté société et cabinet : en cours, opposée, terminée, arrêtée.
+Opposition : arrêtée par un autre compte
+Nouvel écran N25.20-opposition-arretee-par-un-autre-compte
+Opposition : arretee par un autre compte. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Opposition : le cabinet
+Nouvel écran N25.20-opposition-cabinet
+Opposition du cabinet. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Opposition faite par le cabinet · PILIQI
+Nouveau N25.20-opposition-opposee-vue-proprietaire-cabinet-clai
+Opposition : opposée, vue par Claire D. : l'écran après « Je m'oppose » : la récupération de l'accès du propriétaire du cabinet est arrêtée, avec la date de l'opposition (administration-de-l-editeur.md l. 50). Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Opposition : récupération en cours
+Nouvel écran N25.20-opposition-en-cours
+Opposition : en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Opposition : récupération en cours, administrateur
+Nouvel écran N25.20-opposition-en-cours-administrateur
+Opposition : en cours administrateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Opposition : opposée
+Nouvel écran N25.20-opposition-opposee
+Opposition : opposee. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Opposition : procédure terminée
+Nouvel écran N25.20-opposition-terminee
+Opposition : terminee. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Opposition : transfert en cours
+Nouvel écran N25.20-opposition-transfert-en-cours
+Opposition : transfert en cours. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+N25.21 · Formule propre à une société : Fiche, formulaire et geste à deux.
+Fiche d'une société : Abonnement, sans formule propre
+Nouvel écran N25.21-fiche-abonnement-sans-formule-propre
+Fiche de l'éditeur, onglet « Abonnement » : « Formule propre » à l'état « Aucune » et le bouton « Écrire une formule propre ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Écrire une formule propre à une société
+Nouvel écran N25.21-ecrire-formule-propre
+Formulaire du geste à deux : formule de base, factures par mois du devis, prix, date d'effet, justification, pièce, aperçu, « Préparer ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : formule propre, en attente, vu par le second opérateur
+Nouvel écran N25.21-geste-formule-propre-en-attente
+Le second opérateur relit le geste et choisit « Approuver » ou « Refuser ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Geste à deux : formule propre, refus pour l'opérateur qui l'a préparé
+Nouvel écran N25.21-geste-formule-propre-refus-meme-operateur
+« Un autre opérateur doit approuver ce geste. » ; pas de bouton « Approuver » pour qui a préparé. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Fiche d'une société : Abonnement, formule propre en vigueur
+Nouvel écran N25.21-fiche-abonnement-formule-propre-en-vigueur
+La formule propre en vigueur, datée, et les gestes « Préparer un changement » et « Préparer le retrait ». Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25 · Courrier recommandé : Récupération et transfert.
+Courrier recommandé : récupération de l'accès du propriétaire
+Nouvel écran EM25-courrier-recommande-recuperation
+Courrier recommandé de la procédure. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+Courrier recommandé : transfert de la propriété
+Nouvel écran EM25-courrier-recommande-transfert
+Courrier recommandé de la procédure. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.1 · E-mail : l'éditeur consulte votre société : Demande du propriétaire et incident.
+E-mail : l'éditeur consulte votre société
+Nouvel écran EM25.1-email-l-editeur-consulte-votre-societe
+Le propriétaire est prévenu au début d'un accès. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : l'éditeur consulte votre société, incident
+Nouvel écran EM25.1-email-l-editeur-consulte-votre-societe-incident
+Variante de l'e-mail du début d'un accès, pour un incident. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.2 · E-mail : l'accès est fermé : Au propriétaire.
+E-mail : l'accès de l'éditeur est fermé
+Nouvel écran EM25.2-email-l-acces-de-l-editeur-est-ferme
+Le propriétaire est prévenu de la fin d'un accès. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.3 · E-mail : accès pour répondre à une autorité : À la fin de l'interdiction.
+E-mail : un accès pour répondre à une autorité
+Nouvel écran EM25.3-email-un-acces-pour-repondre-a-une-autorite
+Le propriétaire apprend, à la fin de l'interdiction, qu'une réquisition a été honorée. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.4 · E-mail : votre demande : Reçue, refusée, courrier recommandé.
+E-mail : un courrier recommandé part
+Nouvel écran EM25.4-email-courrier-recommande-part
+La demande est recevable : un courrier part. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : votre demande est reçue
+Nouvel écran EM25.4-email-recue
+Accusé de réception de la demande. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : votre demande est refusée
+Nouvel écran EM25.4-email-refusee
+Refus de la demande. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.5 · E-mail : opposition possible : Récupération et transfert.
+E-mail : récupération de l'accès du propriétaire en cours
+Nouvel écran EM25.5-email-recuperation
+Les comptes de la société sont prévenus et peuvent s'opposer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : transfert de la propriété demandé
+Nouvel écran EM25.5-email-transfert
+Les comptes de la société sont prévenus et peuvent s'opposer. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.6 · E-mail : procédure arrêtée : Sans le nom de qui s'est opposé.
+E-mail : la procédure est arrêtée par une opposition
+Nouvel écran EM25.6-email-la-procedure-est-arretee-par-une-opposition
+Les mêmes comptes et le demandeur apprennent l'arrêt de la procédure. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.7 · E-mail : fin de la procédure : Adresse à confirmer, accès rendu, propriété changée.
+E-mail : confirmez votre adresse de connexion
+Nouvel écran EM25.7-email-confirmez-votre-adresse-de-connexion
+Le propriétaire confirme sa nouvelle adresse de connexion. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : l'accès du propriétaire a été rendu
+Nouvel écran EM25.7-email-l-acces-du-proprietaire-a-ete-rendu
+Les comptes prévenus apprennent la fin de la récupération. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : la propriété de la société a changé
+Nouvel écran EM25.7-email-la-propriete-de-la-societe-a-change
+Les comptes prévenus apprennent le transfert de la propriété. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.8 · E-mail : mise en demeure : Au propriétaire.
+E-mail : mise en demeure de l'éditeur
+Nouvel écran EM25.8-email-mise-en-demeure-de-l-editeur
+La mise en demeure qui précède une suspension. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.9 · E-mail : suspension : Société, établissement, levée.
+E-mail : un établissement est suspendu
+Nouvel écran EM25.9-email-l-etablissement-est-suspendu
+Suspension d'un seul établissement. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : la suspension est levée
+Nouvel écran EM25.9-email-la-suspension-est-levee
+Levée d'une suspension. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : votre société est suspendue par l'éditeur
+Nouvel écran EM25.9-email-votre-societe-est-suspendue-par-l-editeur
+Suspension d'une société, notifiée le jour même. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.10 · E-mail : actes exceptionnels : SIREN corrigé, SIRET libéré, révocation, inscription close.
+E-mail : votre inscription est close
+Nouvel écran EM25.10-email-inscription-close
+E-mail de l'éditeur sur un acte exceptionnel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : votre SIREN a été corrigé
+Nouvel écran EM25.10-email-siren-corrige
+E-mail de l'éditeur sur un acte exceptionnel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : le SIRET d'un établissement a été libéré
+Nouvel écran EM25.10-email-siret-libere
+E-mail de l'éditeur sur un acte exceptionnel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : votre société est révoquée
+Nouvel écran EM25.10-email-societe-revoquee
+E-mail de l'éditeur sur un acte exceptionnel. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.11 · E-mail : alertes de l'éditeur : Adresse IP nouvelle, rupture de chaîne, ticket Z.
+E-mail : connexion depuis une adresse IP nouvelle
+Nouvel écran EM25.11-email-ip-nouvelle
+Alerte de l'espace de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : rupture de la chaîne du journal
+Nouvel écran EM25.11-email-rupture-de-chaine
+Alerte de l'espace de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+E-mail : ticket Z non signé
+Nouvel écran EM25.11-email-ticket-z-non-signe
+Alerte de l'espace de l'éditeur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px
+EM25.12 · E-mail : compte d'opérateur : Invitation.
+E-mail : votre compte d'opérateur de l'éditeur
+Nouvel écran EM25.12-email-votre-compte-d-operateur-de-l-editeur
+L'invitation d'un nouvel opérateur. Ouvrir la page
+Clair · 1280 px
+Sombre · 1280 px
+Clair · 390 px
+Sombre · 390 px

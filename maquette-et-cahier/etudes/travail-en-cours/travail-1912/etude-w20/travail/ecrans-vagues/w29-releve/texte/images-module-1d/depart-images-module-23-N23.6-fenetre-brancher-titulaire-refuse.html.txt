@@ -1,0 +1,61 @@
+Brancher le compte : titulaire refusé
+Annotation de maquette · ne se code pas
+Nouvel écran · Retour du prestataire : le titulaire lu n'est pas la société, le compte est refusé.
+Q23.1 , en attente de l'éditeur : cet écran n'existera que s'il accepte un prestataire de paiement en ligne.
+Ajout · alerte « Ce compte n'est pas au nom de SAS MOBILE EXPRESS : branchez le compte de votre entreprise. » : le SIREN du titulaire n'est pas celui de la société ; aucune recherche dans d'autres sociétés (integrations-et-paiement-en-ligne.md l. 24).
+D6 · le message ne dit ni quelle autre société porte ce compte, ni si elle existe (isolation : aucun écran ne révèle une autre société).
+Données fixes · le nom « SAS MOBILE EXPRESS » est la dénomination de la société ; « Reprendre » est un bouton de Claude.
+P PILIQI Établissement
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Paiement en ligne
+Paiement en ligne
+Mobile Express · Montreuil · Croix-de-Chavaux
+Vos clients paient vos factures en ligne, par carte, depuis leur banque ou par PayPal. L'argent va directement sur le compte de Mobile Express · Montreuil · Croix-de-Chavaux chez Prestataire de paiement (fictif) : PILIQI ne le touche jamais et ne prend rien dessus. Prestataire de paiement (fictif) vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+Compte
+Notifications
+Versements
+PF
+Compte chez Prestataire de paiement (fictif)
+Compte de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express
+Non branché
+Aucun compte n'est branché.
+Brancher le compte de Mobile Express · Montreuil · Croix-de-Chavaux
+Brancher le compte
+Mobile Express · Montreuil · Croix-de-Chavaux
+Ce compte n'est pas au nom de SAS MOBILE EXPRESS : branchez le compte de votre entreprise.
+Titulaire lu chez Prestataire de paiement (fictif) : un autre nom que celui de votre société. Rien n'est branché.
+Fermer Reprendre

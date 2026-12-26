@@ -1,0 +1,174 @@
+### images-module-12-E12.5-reglage-globalisation
+P PILIQI Administration de la société | [ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] | Paramètres fiscaux de la société | Régime de TVA * Réel normal, déclaration mensuelle (CA3) | Réel normal, déclaration trimestrielle (CA3) | Franchise en base de TVA | Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l’année précédente et 1 100 000 € l’année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n’existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l’e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas. | Option pour les débits | Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d’après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises. | Mois de fin d’exercice * Janvier | Février | Mars | Avril | Mai | Juin | Juillet | Août | Septembre | Octobre | Novembre | Décembre | Verrouillé depuis la première vente de l’un de vos établissements. | La société est membre d’un assujetti unique (groupe TVA, art. 256 C du CGI) | PILIQI ne gère pas encore les sociétés membres d’un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n’est possible. | [Enregistrer] | Globalisation de la marge | Réglage facultatif de toute la société, pour tous ses objets sur la marge : la TVA se calcule à la clôture de chaque période de déclaration, par un relevé numéroté, sur l’ensemble des ventes et des achats de la période. Il prend effet le premier jour d’une période de déclaration. | Globaliser la marge · depuis le 01/12/2027 · noté le 20/11/2027 par S. Haddad | [Ajouter un réglage daté] | Un réglage se note sans jamais s’effacer : un nouveau réglage, avec sa date d’effet, remplace le précédent pour l’avenir.
+### images-module-12-E12.5-reglage-globalisation-fenetre
+Aucun réglage : la TVA sur la marge se calcule objet par objet. | Le réglage Globaliser la marge | Ne plus globaliser | Date d’effet {} Cette date toucherait des documents déjà émis : choisissez le 01/12/2027 ou une date plus tardive. | La période de déclaration de la société est le mois : la date d’effet est le premier jour d’un mois. | [Annuler] [Enregistrer]
+### images-module-03-E3.1-parametres-fiscaux-activite-exoneree
+[ Rechercher Ctrl K ] [ 1 ] [ NL N. Lebrun Propriétaire · SAS Lebrun Mobile ] | Régime simplifié agricole | Remboursement forfaitaire agricole | Activité exonérée | Depuis le 01/01/2027 [Changer] | Motif déclaré : Exonération de TVA, article L. 213-98 du CIBS. Vos achats de services à l’étranger restent soumis à la TVA, que vous déclarez vous-même : PILIQI ne fait pas cette déclaration. [Motifs d’exonération]
+### images-module-03-E3.1-parametres-fiscaux-ajouts
+Depuis le 01/01/2027 · À venir : réel normal mensuel le 01/01/2028 [Changer] | Rythme de la CA3 Mensuel | Trimestriel | Depuis le 01/01/2027 · À venir : mensuel le 01/01/2028 | [Changer le rythme] | Ne concerne que les prestations de services normalement soumises à la TVA sur les encaissements. Activée, la mention « Option pour le paiement de la taxe d’après les débits » est imprimée sur vos factures et avoirs. Laissez désactivé si vous ne savez pas, ou si votre activité est principalement de la vente de marchandises. Option depuis le 01/07/2027 · l’option se change par une fenêtre datée | Fin de l’exercice en cours : 31/12/2027 i | Seul un changement légal de la date de clôture, sur procès-verbal, le modifie, par la procédure de l’éditeur. | [Confirmer la date] | PILIQI ne gère pas encore les sociétés membres d’un assujetti unique (groupe TVA) : aucune vente, facture, avoir, encaissement ni devis numéroté réel n’est possible. Aucune entrée enregistrée · la date d’entrée se saisit dans une fenêtre | [Motifs d’exonération] [Franchise en base] [Historique des réglages]
+### images-module-03-E3.1-parametres-fiscaux-exercice-2026-simplifie
+Votre exercice ouvert en 2026 se clôt le 30/09/2027 : vous restez au régime simplifié jusqu’à cette clôture. Dernière CA12E dans les 3 mois de la clôture, au plus tard le 30/12/2027 ; première CA3 au titre du trimestre du 01/10/2027 au 31/12/2027 ; acompte de juillet 2027 dû seulement si la TVA exigible de l’exercice précédent dépasse 1 000 € ; aucun acompte en décembre 2027.
+### images-module-03-E3.1-parametres-fiscaux-hors-territoire-tva
+Aucun de vos établissements n’est dans un territoire de la TVA : vous n’avez pas de régime de TVA à choisir. Vos factures portent : TVA non applicable, article L. 211-7 du CIBS.
+### images-module-03-E3.1-parametres-fiscaux-micro-entrepreneur
+[ Rechercher Ctrl K ] [ 1 ] [ RL R. Lemoine Propriétaire · EI Atelier Lemoine ] | Depuis le 01/01/2027 | Mois de fin d’exercice * Décembre | L’exercice d’une entreprise individuelle au régime micro est l’année civile. | Régime d’imposition des bénéfices Micro-BIC · depuis le 01/01/2025 · enregistré par R. Lemoine le 06/01/2025 | Réel simplifié (BIC) · Plafond du micro dépassé · à partir du 01/01/2028 · enregistré par R. Lemoine le 03/12/2027 À venir | [Ajouter un régime] | Le régime micro ouvre le livre des recettes et le registre des achats. Un régime réel prend effet un 1er janvier.
+### images-module-03-E3.1-parametres-fiscaux-regime-non-choisi
+Le régime de TVA de la société n’est pas encore choisi. | À faire | Choisir le régime de TVA de la société | Tant qu’il n’est pas choisi, aucun de vos établissements d’un territoire de la TVA ne peut vendre. | Régime de TVA * — Choisir — | Réel normal, déclaration mensuelle (CA3)
+### images-module-03-E3.1-parametres-fiscaux-saint-martin-et-societe-mixte
+[Motifs d’exonération] [Franchise en base] [TGCA de Saint-Martin] [Historique des réglages] [Prorata de déduction]
+### images-module-03-E3.1-parametres-fiscaux-societe-non-validee
+Vos réglages se font dès maintenant ; vos ventes attendent la validation de la société.
+### images-module-03-E3.1-parametres-fiscaux-lecture-seule
+En lecture seule : le propriétaire de la société, ou un administrateur qu’il y autorise, change ces réglages.
+### images-module-09-E9.9-parametres-fiscaux-rythme-de-l-e-reporting
+Rythme de l’e-reporting Par décade pour les transactions, chaque mois pour les paiements | Il découle du régime de TVA et change avec lui, à la date du changement : le réel normal mensuel transmet les transactions par décade et les paiements chaque mois.
+### F3.1-parametres-fiscaux-cinq-regimes-et-rythme
+Régime de TVA * Réel normal | Au réel normal seulement, sans valeur par défaut.
+### F3.2-parametres-fiscaux-mentions-du-cibs
+Obligatoire avant toute vente, facture, avoir, encaissement ou devis numéroté : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l’année précédente et 1 100 000 € l’année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n’existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l’e-reporting de tous vos établissements. En franchise, aucune TVA sur vos ventes, qui portent la mention « TVA non applicable, article L. 233-3 du CIBS » (ancien art. 293 B du CGI) ; le prix TTC de vos produits ne change pas. | La société est membre d’un assujetti unique (groupe TVA, article L. 234-2 du CIBS (ancien art. 256 C du CGI))
+### F3.3-parametres-fiscaux-regime-exige-avant-la-premiere-vente
+Exigé avant la première vente d’un établissement en métropole, en Corse, en Guadeloupe, en Martinique ou à La Réunion : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l’année précédente et 1 100 000 € l’année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n’existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l’e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos produits ne change pas.
+### F3.5-parametres-fiscaux-enregistrer-ouvre-la-fenetre-datee
+
+### N17.8-compte-de-paiement-retire
+[ Rechercher Ctrl K ] [ JM J. Masson Propriétaire · SARL Troc Multimédia ] | Comptes de paiement des impôts | Un à trois comptes, qui paient la TVA par le télérèglement joint à la CA3. PILIQI ne vérifie pas ce compte : il doit être déclaré dans votre espace professionnel sur impots.gouv.fr, avec le mandat de prélèvement signé auprès de votre banque. | Compte courant · SARL Troc Multimédia Titulaire : SARL Troc Multimédia · •••• 7305 [Retirer] | Compte de TVA · SARL Troc Multimédia Titulaire : SARL Troc Multimédia · •••• 1190 Retiré le 03/12/2027 | [Ajouter un compte] | Votre cabinet et votre expert-comptable déclaré ne lisent ces comptes que par leurs quatre derniers chiffres, jamais en entier ; ils ne sont pas un réglage fiscal commun.
+### N17.8-reglages-fiscaux-comptes-de-paiement-des-impots
+Compte de TVA · SARL Troc Multimédia Titulaire : SARL Troc Multimédia · •••• 1190 [Retirer]
+### N17.8-ajouter-un-compte-de-paiement-des-impots
+Ajouter un compte de paiement des impôts | SARL Troc Multimédia · SIREN 006 679 310 | Titulaire du compte | IBAN | La clé de l’IBAN se contrôle ; l’IBAN se garde chiffré et ne se relit que par ses quatre derniers chiffres. | BIC | PILIQI ne vérifie pas ce compte : il doit être déclaré dans votre espace professionnel sur impots.gouv.fr, avec le mandat de prélèvement signé auprès de votre banque. | Code de votre application d’authentification | {000 000} Confirmez l’enregistrement avec le code à 6 chiffres. | [Annuler] [Enregistrer le compte]
+### N17.8-retirer-un-compte-de-paiement-fenetre
+Retirer un compte de paiement des impôts | Compte de TVA · SARL Troc Multimédia Titulaire : SARL Troc Multimédia · •••• 1190 | Le compte reste dans la liste, marqué « Retiré le 03/12/2027 » : il ne se modifie ni ne s’efface. Un accord sur une CA3 qui l’a choisi tombe : la CA3 ne se télétransmet pas, et l’accord se redonne avec un autre compte. | {000 000} Confirmez le retrait avec le code à 6 chiffres : il se demande même sur un appareil de confiance. | [Annuler] [Retirer le compte]
+### N3.5-franchise-en-base
+[ Rechercher Ctrl K ] [ 1 ] [ NL N. Lebrun Propriétaire · SAS Lebrun Mobile ] Franchise en base | Vos plafonds, ce que vous avez déclaré, et ce que PILIQI ne voit pas. | [Certifier mes ventes faites ailleurs] [Signaler un dépassement] [Ma profession] | Toutes vos ventes i | Comptent : vos ventes taxables, la restauration sur place et l’hébergement avec les biens, les exports et les livraisons dans l’Union. Ne comptent pas : les services à un professionnel établi hors de France, les débours, la taxe de séjour et les dépôts de garantie. PILIQI ne voit pas vos ventes faites ailleurs : certifiez-les ci-dessous. | Tous vos établissements, TVA non comprise | Cette année 31 240,00 € sur 93 500,00 € | L’année dernière 28 900,00 € sur 85 000,00 € | Vos services i | Comptent : vos prestations de services taxables. Ne comptent pas : les services à un professionnel établi hors de France, les débours, la taxe de séjour. PILIQI ne voit pas vos ventes faites ailleurs. | Prestations de services seulement | Cette année 12 460,00 € sur 41 250,00 € | L’année dernière 11 300,00 € sur 37 500,00 € | Vos déclarations | Ventes faites ailleurs certifiées sous les plafonds Le 13/01/2027 · N. Lebrun | Ventes faites ailleurs certifiées sous les plafonds Le 01/07/2027 · N. Lebrun
+### N3.5-franchise-en-base-annee-de-debut
+Cette année 18 240,00 € sur 47 134,25 € | L’année dernière 0,00 € sur 42 849,32 € | Proratisé : 184 jours | Cette année 7 460,00 € sur 20 835,62 € | L’année dernière 0,00 € sur 18 678,08 € | Proratisé : 184 jours
+### N3.5-franchise-en-base-finie
+[Choisir le régime de TVA] | La franchise a pris fin le 18/11/2027. [Choisir le régime de TVA] | Cette année 94 180,00 € sur 93 500,00 € | L’année dernière 82 400,00 € sur 85 000,00 € | Cette année 30 100,00 € sur 41 250,00 € | L’année dernière 28 600,00 € sur 37 500,00 € | Plafond de l’année en cours dépassé le 18/11/2027 Déclaré le 20/11/2027 · N. Lebrun
+### N3.5-franchise-en-base-hors-territoire
+Vos établissements sont hors des territoires de la TVA : la franchise ne vous concerne pas.
+### N3.5-franchise-en-base-jamais
+Votre société n’est pas en franchise en base. | [Voir l’historique des réglages]
+### N3.5-franchise-en-base-profession
+Vos opérations de métier i | Avocat · plafonds de l’article L. 233-10 | Cette année 31 240,00 € sur 55 000,00 € | L’année dernière 28 900,00 € sur 50 000,00 € | Vos autres opérations i | Avocat · plafonds de l’article L. 233-11 | Cette année 6 200,00 € sur 38 500,00 € | L’année dernière 5 100,00 € sur 35 000,00 € | Profession déclarée : avocat Le 13/01/2027 · N. Lebrun
+### N3.5-franchise-en-base-certifier
+Certifier mes ventes faites ailleurs | SAS Lebrun Mobile · SIREN 004 459 954 | Je certifie que mes ventes de l’année dernière et de cette année, faites dans PILIQI et ailleurs, sont sous les plafonds de la franchise. | Certification datée du 03/12/2027 | [Annuler] [Certifier]
+### N3.5-franchise-en-base-ma-profession
+Ma profession | Aucune de ces professions | Avocat | Auteur d’œuvres de l’esprit | Artiste-interprète | Plafonds de ces professions : 50 000 € et 55 000 € pour le métier, 35 000 € et 38 500 € pour les autres opérations.
+### N3.5-franchise-en-base-signaler-annee-en-cours
+Signaler un dépassement | Un plafond de l’année en cours a été dépassé le | Date du dépassement | Une date de l’année en cours, au plus tard aujourd’hui. | L’année 2026 a fini au-delà du plafond de l’année précédente | Dès la déclaration, toute vente en franchise est refusée. Vous choisirez ensuite votre régime de TVA, avec effet à la date du dépassement. | [Annuler] [Signaler]
+### N3.5-franchise-en-base-signaler-annee-precedente
+La franchise a cessé le 01/01/2027 | Dès la déclaration, toute vente en franchise est refusée. Vous choisirez ensuite votre régime de TVA, avec effet au 01/01/2027.
+### N3.7-historique-des-reglages-fiscaux
+[ Rechercher Ctrl K ] [ 1 ] [ NL N. Lebrun Propriétaire · SAS Lebrun Mobile ] Historique des réglages fiscaux | Un réglage se change toujours par une nouvelle ligne, avec sa date d’effet. Une saisie faite par erreur s’annule tant qu’aucun document ni aucune déclaration ne l’a lue. | Ce qui a été réglé, quand, et par qui. Une ligne ne s’efface jamais. | [Tout] [Régime] [Rythme] [Débits] [Motifs] [Franchise] [TGCA] [Exercice] [Assujetti unique] | Rythme de la CA3 | Mensuel | Depuis le 01/01/2028 · Option pour la déclaration mensuelle | Enregistré le 02/12/2027 par N. Lebrun | À venir | [Corriger] | Option en vigueur | Depuis le 01/07/2027 · Choix | Enregistré le 28/06/2027 par N. Lebrun | En vigueur | Régime de TVA | Réel normal | Depuis le 01/01/2027 · Premier choix | Enregistré le 15/01/2027 par N. Lebrun | Lettre du service des impôts.pdf | En vigueur | Régime de TVA | Franchise en base | Depuis le 01/03/2026 · Premier choix | Enregistré le 13/01/2027 par N. Lebrun | Annulée le 16/01/2027 par N. Lebrun : saisie faite par erreur, la société était au réel normal. | Annulée
+### N3.7-historique-des-reglages-fiscaux-vide
+Aucun réglage fiscal enregistré pour l’instant.
+### N3.7-historique-des-reglages-fiscaux-corriger
+Corriger une saisie | Motif | Obligatoire : il s’inscrit dans l’historique et au journal d’audit. | [Fermer] [Annuler cette saisie]
+### N3.7-historique-des-reglages-fiscaux-refus
+Ce réglage a déjà servi à des documents émis : il ne s’annule plus. Ajoutez un nouveau réglage, avec sa date d’effet.
+### R13.1-regime-de-tva-societe-du-cabinet-apres
+[ Rechercher Ctrl K ] [ 1 ] [ CD Claire D. Propriétaire · Cabinet Exemple ] | Régime de TVA enregistré : réel normal, déclaration trimestrielle (CA3), à compter du 01/01/2027. | Obligatoire avant toute facture, tout avoir ou tout encaissement : il dit comment PILIQI calcule votre TVA et à quel rythme vous la déclarez. Déclaration trimestrielle tant que votre chiffre d’affaires, majoré des acquisitions taxables, ne dépasse pas 1 000 000 € l’année précédente et 1 100 000 € l’année en cours ; mensuelle au-delà, ou sur option. Le régime simplifié n’existe plus depuis le 1er janvier 2027 (loi n° 2025-127, art. 38). Le régime donne aussi la cadence de l’e-reporting de tous vos établissements. En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI » ; le prix TTC de vos honoraires ne change pas. | Verrouillé depuis la première facture de l’un de vos établissements. | PILIQI ne gère pas encore les sociétés membres d’un assujetti unique (groupe TVA) : aucune facture, aucun avoir ni aucun encaissement réel n’est possible.
+### R13.1-regime-de-tva-societe-du-cabinet
+Tant qu’il n’est pas choisi, aucun de vos établissements d’un territoire de la TVA ne peut facturer. | Cabinet Exemple · SIREN 009 900 119 | Régime de TVA Réel normal Vous facturez la TVA et la déclarez chaque mois ou chaque trimestre. i | Chaque vente porte sa TVA, que PILIQI déclare à votre rythme (formulaire CA3) ; vous récupérez la TVA de vos achats. Le rythme se choisit juste dessous. | Franchise en base Vous ne facturez pas de TVA, sous des plafonds de ventes. i | Aucune TVA sur vos ventes, tant que vos ventes de l’année dernière et de cette année restent sous les plafonds. Vos documents portent la mention « TVA non applicable, article L. 233-3 du CIBS ». | Régime simplifié agricole Exploitant agricole : une déclaration par an et des acomptes. i | Réservé aux exploitants agricoles : une déclaration de TVA par an, avec deux acomptes dans l’année. | Remboursement forfaitaire agricole Exploitant agricole sous 46 000 € de recettes : pas de TVA sur vos ventes. i | Vous ne facturez pas de TVA ; l’État vous rembourse un forfait sur vos achats. Réservé aux exploitants dont les recettes restent sous 46 000 €. | Activité exonérée Toutes vos ventes sont exonérées : aucune TVA, chaque ligne avec son motif. i | Pour une société dont toutes les opérations sont exonérées de TVA par la loi (santé, enseignement, assurance…). Chaque vente porte le motif de son exonération. | Rythme de la CA3 i | Trimestriel tant que votre chiffre d’affaires ne dépasse pas 1 000 000 € l’année dernière et 1 100 000 € cette année ; mensuel au-delà, ou sur option. Sans démarche, le service des impôts applique le trimestriel. | Date d’effet | Un jour civil de la société, que chaque établissement applique à son minuit local. | Pourquoi ce changement ? | Premier choix | J’ai opté pour payer la TVA | J’ai dépassé un plafond de la franchise | Date fixée par le service des impôts | Pièce | Lettre ou accusé du service des impôts Facultatif · PDF, JPG ou PNG · gardée dix ans, lisible dans l’historique | [Choisir un fichier] | {000 000} Confirmez l’enregistrement avec le code à 6 chiffres, même sur un appareil de confiance.
+### images-module-10-E10.3-regime-sans-tva-fenetre
+Choisir un régime sans TVA | Le crédit de TVA qui reste peut être remboursé en entier, sur demande au service des impôts (CGI, ann. II, art. 242-0 G). | En franchise, vos ventes sont à 0 % avec la mention « TVA non applicable, art. 293 B du CGI ». | [Annuler] [Choisir ce régime]
+### F20b.4-N3.1-regime-de-tva-activite-exoneree-justificatif
+Motif déclaré i | Vos achats de services à l’étranger restent soumis à la TVA, que vous déclarez vous-même : PILIQI ne fait pas cette déclaration. | Exonération de TVA, article L. 213-98 du CIBS Depuis le 01/01/2027 | Vos achats de services à l’étranger restent soumis à la TVA, que vous déclarez vous-même : PILIQI ne fait pas cette déclaration. | Lettre ou accusé du service des impôts Facultatif · PDF, JPEG, PNG ou photo d’iPhone · gardée dix ans, lisible dans l’historique
+### F20b.4-N3.1-regime-de-tva-concurrence-justificatif
+Ce réglage vient d’être changé par une autre personne : rechargez la page.
+### F20b.4-N3.1-regime-de-tva-deja-prevu-justificatif
+Un changement est déjà prévu le 01/01/2028 : corrigez-le dans l’historique. [Ouvrir l’historique]
+### F20b.4-N3.1-regime-de-tva-franchise-justificatif
+Plafonds de la franchise | [Avocat, auteur ou artiste-interprète ?] | Vos ventes porteront la mention « TVA non applicable, article L. 233-3 du CIBS » Ancien article 293 B du CGI, que les factures peuvent encore citer jusqu’au 30/06/2028. | Premier jour d’une période : vous pouvez aussi saisir une autre date.
+### F20b.4-N3.1-regime-de-tva-justificatif
+Au plus tôt le 04/12/2027 : le lendemain de votre dernière vente.
+### F20b.4-N3.1-regime-de-tva-option-pour-la-tva-justificatif
+Votre option vous engage jusqu’au 31/12/2028 : vous ne pourrez pas revenir à la franchise avant. Sans dénonciation au service des impôts, elle se renouvelle pour deux ans. | Premier jour du mois où l’option a été déclarée au service des impôts.
+### F20b.4-N3.1-regime-de-tva-remboursement-forfaitaire-justificatif
+La vente sur un marché à place fixe avec du personnel dédié, dans un établissement agencé pour la vente au détail, sous une marque avec de la publicité, ou de biens transformés par des méthodes industrielles, sort de la franchise agricole et est taxable, sauf usage habituel et normal de l’agriculture (article L. 255-16 du CIBS). Si vous faites de telles ventes, choisissez un régime qui les taxe.
+### F20b.4-N3.1-regime-de-tva-simplifie-agricole-justificatif
+Une déclaration de TVA par an, et des acomptes : au-delà de 1 000 € d’acompte, PILIQI vous les rappelle. Le rythme mensuel ou trimestriel n’existe pas dans ce régime.
+### N3.1-regime-de-tva
+
+### N3.1-regime-de-tva-activite-exoneree
+
+### N3.1-regime-de-tva-concurrence
+
+### N3.1-regime-de-tva-deja-prevu
+
+### N3.1-regime-de-tva-franchise
+
+### N3.1-regime-de-tva-option-pour-la-tva
+
+### N3.1-regime-de-tva-remboursement-forfaitaire
+
+### N3.1-regime-de-tva-simplifie-agricole
+
+### F20b.4-N3.1-regime-de-tva-activite-exoneree-sans-motif-justificatif
+Déclarez d’abord au moins un motif d’exonération. | [Motifs d’exonération]
+### F20b.4-N3.1-regime-de-tva-refus-date-documents-justificatif
+Cette date toucherait des documents déjà émis : choisissez le 04/12/2027 ou une date plus tardive.
+### F20b.4-N3.1-regime-de-tva-refus-date-justificatif
+Cette date toucherait une déclaration déjà déposée : PILIQI ne refait jamais une déclaration déposée. Choisissez le 01/10/2027 ou une date plus tardive.
+### F20b.4-N3.1-regime-de-tva-retour-franchise-refuse-justificatif
+Votre option pour payer la TVA vous engage jusqu’au 31/12/2028.
+### N3.1-regime-de-tva-activite-exoneree-sans-motif
+
+### N3.1-regime-de-tva-refus-date
+
+### N3.1-regime-de-tva-refus-date-documents
+
+### N3.1-regime-de-tva-retour-franchise-refuse
+
+### N3.10-assujetti-unique-entree
+Entrée dans un assujetti unique | Entrée dans un assujetti unique le | Premier jour de l’année : la loi fixe l’entrée au 1er janvier. | À partir de cette date, PILIQI refuse toute vente, facture, avoir, encaissement et devis numéroté de la société. | [Annuler] [Enregistrer l’entrée]
+### N3.10-assujetti-unique-sortie
+Sortie d’un assujetti unique | Sortie le | La date de sortie. | À partir de cette date, les ventes de la société reprennent, avec les autres contrôles de PILIQI. | [Annuler] [Enregistrer la sortie]
+### N3.11-documents-a-verifier-assujetti-unique
+Documents à vérifier | La société est entrée dans un assujetti unique le 01/01/2027 ; 2 documents ont été émis depuis cette date. Vérifiez-les avec votre comptable. | Numéro Date Établissement Client Montant TTC | F-2027-0044 08/03/2027 Montreuil Mme Colin 312,00 € | F-2027-0161 17/06/2027 Vincennes M. Roux 78,40 € | Rien n’a été recalculé. i | Rien n’a été recalculé. Un avoir et une nouvelle facture corrigent un document, si votre comptable le juge utile. | [Fermer] [C’est vérifié]
+### N3.11-documents-a-verifier-franchise
+4 documents ont été émis en franchise après la fin de la franchise, le 18/11/2027. Vérifiez-les avec votre comptable. | F-2027-0412 19/11/2027 Montreuil Mme Colin 120,00 € | F-2027-0415 22/11/2027 Montreuil M. Roux 89,90 € | F-2027-0419 27/11/2027 Vincennes SARL Dupin Bâtiment 450,00 € | T-2027-3310 01/12/2027 Vincennes Client de passage 35,00 €
+### N3.11-documents-a-verifier-loi-retroactive
+La loi du 19/02/2026 a changé le taux de certains services de gestion des déchets à 5,5 % à partir du 01/01/2026. 3 documents émis avant sa publication portent l’ancienne valeur. | F-2026-0007 12/01/2026 Montreuil Mme Colin 126,50 € | F-2026-0011 30/01/2026 Montreuil M. Roux 63,25 € | F-2026-0016 14/02/2026 Vincennes SARL Dupin Bâtiment 211,00 €
+### N3.12-fenetre-regime-d-imposition-des-benefices
+Ajouter un régime d’imposition des bénéfices | EI Atelier Lemoine · SIREN 008 123 465 | Régime d’imposition des bénéfices Micro-BIC Commerçant ou artisan : vous déclarez vos recettes, sans bilan. | Micro-BNC Profession libérale : vous déclarez vos recettes, sans bilan. | Réel simplifié (BIC) Commerçant ou artisan : comptabilité d’engagement et liasse simplifiée. | Réel normal (BIC) Commerçant ou artisan : comptabilité complète et liasse détaillée. | Déclaration contrôlée (BNC) Profession libérale : comptabilité des recettes et des dépenses. | Plafond du micro dépassé | Option pour le régime réel | Prend effet le | Un régime réel prend effet un 1er janvier, ou le jour du début d’activité ; il s’enregistre même passé, au 1er janvier de l’année en cours ou de la précédente.
+### N3.2-rythme-de-la-ca3-option-mensuel
+Option pour la déclaration mensuelle | Seuil dépassé en novembre 2027 | Retour au trimestriel | Premier jour d’un trimestre civil, au plus tôt le 01/01/2028. | Jour habituel de dépôt facultatif i | La date exacte change selon les mois : vérifiez-la dans votre espace professionnel sur impots.gouv.fr. | Le jour lu dans votre espace professionnel : PILIQI dira « vers le … » et vous demandera de le vérifier. | E-reporting : Transactions par décade, paiements chaque mois
+### N3.2-rythme-de-la-ca3-passage-d-office
+Le chiffre d’affaires de la société a dépassé en novembre le seuil de la déclaration trimestrielle : la TVA se déclare chaque mois dès novembre. Votre première déclaration mensuelle reprend toutes les opérations depuis le 01/10/2027. PILIQI ne voit ni vos acquisitions taxables ni vos ventes faites ailleurs. | Premier jour du mois du dépassement. | [Annuler] [Passer au mensuel]
+### N3.2-rythme-de-la-ca3-retour-trimestriel
+Vos ventes de l’année dernière sont restées sous 1 000 000 € : vous pouvez demander à revenir à la déclaration trimestrielle. | E-reporting : Transactions et paiements chaque mois
+### N3.2-rythme-de-la-ca3-refus-date
+L’option pour la déclaration mensuelle prend effet le premier jour d’un trimestre civil, au plus tôt le 01/01/2028.
+### N3.3-option-pour-les-debits-opter
+Pour vos prestations de services, la TVA sera due à la facture, et non plus à l’encaissement. | Mention imprimée i | L’option vaut pour tous les services de tous vos établissements. | Option pour le paiement de la taxe d’après les débits Elle figure sur vos factures tant que l’option dure. | Premier jour d’un mois, au plus tôt le 01/01/2028. | [Annuler] [Opter]
+### N3.3-option-pour-les-debits-renoncer
+Pour vos prestations de services, la TVA sera de nouveau due à l’encaissement. | Option en vigueur depuis le 01/07/2027. Renonciation : premier jour d’un mois, au plus tôt le 01/01/2028. | [Annuler] [Renoncer à l’option]
+### N3.3-option-pour-les-debits-refus
+L’option pour les débits prend effet le premier jour d’un mois, au plus tôt le 01/01/2028.
+### N3.4-motifs-d-exoneration
+Motifs d’exonération | Vos motifs | Soins à finalité thérapeutique des professions de santé Exonération de TVA, article L. 213-98 du CIBS · Depuis le 01/01/2027 | [Retirer] | Ajouter un motif | Prothèses dentaires Exonération de TVA, article L. 213-100 du CIBS i | Dentistes et prothésistes dentaires. | Enseignement scolaire, supérieur et organismes listés Exonération de TVA, articles L. 213-87 à L. 213-89 du CIBS i | Établissements d’enseignement et organismes que la loi liste. | Location d’un logement, hors hébergement Exonération de TVA, article L. 231-21 du CIBS i | Location nue ou meublée d’un logement à usage d’habitation. | [Fermer] [Déclarer]
+### N3.4-motifs-d-exoneration-dernier-motif
+Votre régime demande au moins un motif : changez d’abord de régime.
+### N3.4-motifs-d-exoneration-societe-mixte
+Société mixte : vos achats seront déduits selon un prorata. [Voir la page TVA]
+### N3.4-motifs-d-exoneration-retrait-refuse
+Ce motif est sur des documents émis jusqu’au 03/12/2027 : retirez-le à partir du 04/12/2027. | Prothèses dentaires Exonération de TVA, article L. 213-100 du CIBS · Depuis le 01/07/2027
+### N3.4-motifs-d-exoneration-vide
+Aucun motif déclaré pour l’instant. | Soins à finalité thérapeutique des professions de santé Exonération de TVA, article L. 213-98 du CIBS i | Santé, ostéopathes, chiropracteurs, psychologues, psychothérapeutes et psychanalystes.
+### N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri
+[ Rechercher Ctrl K ] [ 1 ] [ CF C. Ferrand Propriétaire · SAS Maison Ferrand ] | Changer le numéro ou l’état | TGCA de Saint-Martin · SAS Maison Ferrand · SIREN 007 788 995 | Numéro d’identification TGCA | Actuel : 97 000 0123 456 · depuis le 01/01/2027. | État de la TGCA | Trimestriel Permis quand la TGCA de l’année est inférieure à 2 000 €. | Premier jour d’un mois. Actuel : trimestriel depuis le 01/01/2027.
+### N3.6-tgca-de-saint-martin
+TGCA de Saint-Martin | SAS Maison Ferrand · SIREN 007 788 995 | Numéro d’identification TGCA 97 000 0123 456 · Depuis le 01/01/2027 [Changer] | Exigibilité À l’encaissement · Depuis le 01/01/2027 [Changer] | État de la TGCA i | Permis quand la TGCA de l’année est inférieure à 2 000 €. | Trimestriel · Depuis le 01/01/2027 [Changer] | [Fermer]
+### N3.6-tgca-de-saint-martin-changer
+Exigibilité | À l’encaissement | D’après les débits, sur option, à partir du premier jour du mois qui suit | État de la TGCA Trimestriel · Depuis le 01/01/2027 [Changer]
+### N3.6-changement-numero-tgca-ou-etat-mensuel-trimestri-apres
+L’état de la TGCA est changé : mensuel à partir du 01/01/2028. | Mensuel · À partir du 01/01/2028 (trimestriel depuis le 01/01/2027) [Changer]
+### N3.8-fin-de-l-exercice-en-cours
+Fin de l’exercice en cours | Votre exercice en cours finit le | Proposée d’après votre mois de fin d’exercice : décembre. | Elle fixe votre première déclaration de TVA. Seule la procédure de l’éditeur la change ensuite, pour un exercice raccourci. | [Annuler] [Confirmer]
+### N3.8-fin-de-l-exercice-en-cours-premier-exercice
+Un premier exercice dépasse rarement cette date : vérifiez vos statuts.
+### N3.8-fin-de-l-exercice-en-cours-quatre-dates
+Votre société reste au régime simplifié jusqu’à cette clôture. Quatre dates à retenir : | la dernière déclaration annuelle (CA12E), à déposer dans les 3 mois de la clôture, soit au plus tard le 30/12/2027 ; | la première CA3, au titre du trimestre qui suit la clôture, du 01/10/2027 au 31/12/2027 ; | l’acompte de juillet 2027, dû seulement si la TVA exigible de l’exercice précédent dépasse 1 000 € ; | aucun acompte en décembre 2027.
+### images-module-03-E3.1-parametres-fiscaux-page-fermee
+P PILIQI Établissement | [ Rechercher Ctrl K ] [ YB Y. Bernard Responsable de l’établissement Lyon 3e · Guillotière ] | Cette page n’est pas ouverte à votre compte.

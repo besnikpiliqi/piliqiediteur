@@ -1,0 +1,49 @@
+{
+ "partie": "site-public/securite-et-donnees",
+ "ecrans": [
+  {
+   "code": "SP7",
+   "galerie": "Sécurité et données",
+   "pages": [
+    {
+     "chemin": "en-cours/site-public/SP7-securite-et-donnees.html",
+     "titre": "Sécurité et données"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Vos données restent en France, et elles restent à vous",
+     "Vos données",
+     "Leurs sauvegardes",
+     "Si une panne arrive",
+     "Qui entre, et comment vous le savez",
+     "Chaque établissement est isolé",
+     "Un code pour ce qui compte",
+     "Un e-mail vous prévient",
+     "Un journal qui ne se réécrit pas",
+     "PILIQI veille, même quand vous dormez",
+     "Vos totaux",
+     "Votre stock",
+     "Votre établissement",
+     "Vos fichiers",
+     "Dix ans, même si vous partez au bout de trois",
+     "Les données de vos clients",
+     "Le jour où vous partez",
+     "Les textes en entier",
+     "Commencez par 14 jours gratuits"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Chaque établissement est isoléUne équipe ne voit que son établissement : ses clients, ses ventes, son stock. Rien des autres. Vous, propriét",
+     "Un code pour ce qui compteIl se redemande toujours pour l’accord sur une déclaration de TVA, le lien avec un cabinet ou une signature.",
+     "Un e-mail vous prévientAppareil jamais vu, mot de passe changé, double authentification désactivée. Un compte retiré est déconnecté aussitôt",
+     "Un journal qui ne se réécrit pasLes opérations importantes s’y inscrivent, enchaînées l’une à l’autre. Seul le propriétaire le consulte. Cha"
+    ]
+   },
+   "fenetres": [],
+   "boutons": []
+  }
+ ]
+}

@@ -1,0 +1,42 @@
+Fenêtre couper le compte propre d'un établissement · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Couper le compte propre d'un établissement : la confirmation qui s'ouvre depuis « Couper le compte » de la page du compte propre de Montreuil · Croix-de-Chavaux ; elle ne touche que ses liens, jamais ceux des autres établissements (integrations-et-paiement-en-ligne.md l. 28).
+Ajout · le code à 6 chiffres : le propriétaire seul coupe, sa double authentification redemandée, jamais depuis un poste reconnu (integrations-et-paiement-en-ligne.md l. 23).
+Ajout · couper le compte d'un établissement ferme ses seuls liens ; ses paiements passés se lisent encore quinze mois (jusqu'au 03/03/2029), puis PILIQI débranche le compte chez Stripe (integrations-et-paiement-en-ligne.md l. 28).
+P PILIQI Administration de la société
+Rechercher Ctrl K
+SH S. Haddad Propriétaire · SAS Mobile Express
+MO MOBILE EXPRESS SIREN 005 569 900
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Fournisseurs
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Données personnelles
+Intégrations
+Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux
+SAS Mobile Express
+Vos clients paient vos factures en ligne, par carte bancaire, Apple Pay et Google Pay compris. L'argent va directement sur le compte Stripe de SAS Mobile Express : PILIQI ne le touche jamais et ne prend rien dessus. Stripe vous facture ses frais ; ils ne s'ajoutent jamais au montant que paie votre client.
+ST
+Compte Stripe de Mobile Express · Montreuil · Croix-de-Chavaux
+Compte propre de Mobile Express · Montreuil · Croix-de-Chavaux, au nom de SAS Mobile Express
+Connecté
+Identifiant chez Stripe acct_…7Q2F
+Nom lu chez Stripe SAS Mobile Express
+Connecté le 15/11/2027 à 09:02 par S. Haddad
+Couper le compte
+Couper le compte
+Mobile Express · Montreuil · Croix-de-Chavaux
+Les liens ouverts de Mobile Express · Montreuil · Croix-de-Chavaux se ferment et aucun nouveau ne s'ouvre. Les autres établissements ne sont pas touchés. Les contestations, les remboursements et les versements de vos paiements passés se liront encore jusqu'au 03/03/2029 ; PILIQI débranchera ensuite le compte chez Stripe.
+Vous pourrez reconnecter le compte plus tard.
+Pour couper ce compte, saisissez le code de votre application d'authentification, même si cet appareil est de confiance.
+Code à 6 chiffres [CHAMP ]
+Annuler Couper

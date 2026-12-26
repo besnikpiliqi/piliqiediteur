@@ -1,0 +1,2548 @@
+                                                     Baromètre
+                                                     France Num
+                                                     Résultats de l’enquête 2026
+
+
+
+Illustration générée par intelligence artificielle
+
+
+23/09/2026                                                 Direction générale des Entreprises - Baromètre France Num 2026   1
+    Plan
+
+      1.     Objectifs du Baromètre France Num                  8. Intelligence artificielle
+      2. Méthodologie                                           9. Cybersécurité
+      3. Résumé                                                 10. Sobriété numérique
+      4. Connaissance des TPE PME                               11. Souveraineté numérique
+      5. Perception du numérique                                12. Dépenses et projets numériques
+      6. Promotion et développement                             13. Compétences numériques et
+         commercial sur internet                                    accompagnement
+      7. Gestion et pilotage de l’entreprise avec 14. Typologie
+         le numérique
+                                                  15. Annexes
+
+
+
+23/09/2026                    Direction générale des Entreprises - Baromètre France Num 2026         2
+             1. Objectifs du
+             Baromètre France Num
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   3
+     1. Objectifs du Baromètre France Num
+
+     > Partager la même vision de la maturité numérique des TPE PME, et plus
+       spécifiquement des TPE
+
+     > Etudier la perception et les pratiques des TPE PME face à certains sujets (vente en
+       ligne, facturation électronique, IA, sobriété numérique, compétences,
+       accompagnement…)
+
+     > Comprendre les freins et identifier des leviers pour accélérer la numérisation des
+       TPE PME
+
+     > Mesurer l’évolution annuelle et la progression depuis 2020 sur quelques chiffres
+       clés
+
+
+
+
+23/09/2026                   Direction générale des Entreprises - Baromètre France Num 2026   4
+             2. Méthodologie
+
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   5
+     2. Méthodologie
+      > Champ des entreprises interrogées
+              > Un échantillon de TPE PME ayant une activité économique
+              > Les entités publiques, les organisations professionnelles/syndicats, n’ont pas été retenus dans le panel
+              > Le panel a donc été sélectionné parmi un ensemble d’environ 2,4 millions d’entreprises
+
+      > 9 655 entreprises ont répondu en 2026 (contre 11 021 en 2025, 10 125 en 2024 et 9 453 en 2023),
+        garantissant une très forte robustesse statistique des résultats.
+              > 2 869 PME
+              > 6 786 TPE, dont 799 de 0 salarié
+                                                                                               Calcul de la marge d'erreur
+      > Recueil de l’information du 23/03 au 18/04/2026
+                                                                             La marge d’erreur évalue le degré de précision d’une enquête. Plus
+              > 8 843 réponses obtenues en ligne (10 219 en 2025)            elle est faible, plus on peut considérer que les résultats sont
+              > 812 réponses obtenues par téléphone (802 en 2025)            fiables. Plus elle est élevée, plus les résultats risquent de diverger
+                                                                             de la réalité vécue par la population totale.
+                                                                             Le calcul de la marge d’erreur dépend de plusieurs facteurs, tels
+      > Redressement des données selon 3 axes                                que la taille de l’échantillon, l’estimation statistique de la
+                                                                             population totale et le niveau de confiance souhaité.
+              > Taille (6 tranches de taille)
+              > Secteur d'activité (12 secteurs)                             Pour cette étude, avec un échantillon de 9 655 répondants, une
+              > Région (13 régions France métropolitaine)                    population totale de 2,4 millions de TPE PME en France, et un
+                                                                             niveau de confiance à 95%, la marge d'erreur est inférieure à 1%.
+
+
+
+23/09/2026                           Direction générale des Entreprises - Baromètre France Num 2026                                               6
+     2. Méthodologie                                                                Section 5 – Impact du numérique
+                                                                                    (part des clients internet, part du chiffre d’affaires
+     Structure du questionnaire                                                     réalisé grâce au numérique, réforme de la
+                                                                                    facturation électronique)
+
+             Section 1 – Connaissance des TPE PME
+                                                                                    Section 6 – Compétences et projets numériques
+             (date de création, type d’activité, taille, âge
+             dirigeant, sexe, fonction, niveau de formation)                        (compétences en interne, en externe, formations,
+                                                                                    difficultés pour trouver une formation, un
+                                                                                    prestataire numérique, priorités à 2 ans, budget,
+             Section 2 – Projets et motivations                                     sources de financement envisagées)
+             (projets à trois ans)
+
+                                                                                    Section 7 – Développement durable & numérique
+             Section 3 – Attitude vis-à-vis du numérique
+                                                                                    (actions en faveur de la sobriété numérique)
+             (niveau d’expertise, perception des
+             bénéfices/risques du numérique)
+                                                                                    Section 8 – Souveraineté numérique
+             Section 4 – Équipements et solutions numériques                        (choix du prestataire dans le cadre des acquisitions
+             (matériel, commercial, communication, gestion,                         de services, matériels, logiciels)
+             comptabilité, paiement, production, achats,
+             logistique, organisation du travail, gestion et
+             analyse des données, outils de l'IA, connexion                         Section 9– Accompagnement à la transformation
+             internet, mesures de sécurité informatique)                            numérique
+                                                                                    (aides et conseils auprès de quels acteurs,
+                                                                                    connaissance des acteurs, et notamment de France
+                                                                                    Num et de ses actions)
+
+23/09/2026                             Direction générale des Entreprises - Baromètre France Num 2026                                        7
+   2. Méthodologie
+   Répartition des 9 655 établissements répondants (en brut) : au moins 300 réponses par strate, garantissant une
+   forte robustesse statistique des résultats
+                      Par secteur                                                          Par région (France
+                                                                                           métropolitaine)
+
+
+
+
+                                                            Par                                                                    *
+                                                            taille                                                * La Corse, avec seulement 46
+                                                                                                                  répondants, a été regroupée
+                                                                                                                  avec la région Provence Alpes
+                                                                                                                  Côte d'Azur (PACA).
+
+
+
+
+                                                                                                   Base : échantillon total, soit 9 655 répondants
+
+23/09/2026                        Direction générale des Entreprises - Baromètre France Num 2026                                              8
+    2. Méthodologie - Secteurs d’activité et correspondance codes INSEE
+             Secteurs de l'étude France Num        Détail (NACE 38, INSEE)
+             Activités financières / Assurances    KZ - Activités financières et d'assurances
+             Agriculture                           AB - Agriculture
+             Bâtiment / Construction               FZ - Construction
+                                                   GA - Commerce et répararion automobile
+             Commerce (détail et gros)             GB - Commerce de gros
+                                                   GC - Commerce de détail
+             Hébergement / Restauration            IZ - Hébergement et restauration
+             IAA                                   AC - Industrie agroalimentaire
+                                                   CB - Textile, habillement, cuir, chaussure
+                                                   CC - Travail du bois, papier, imprimerie
+                                                   CE - Indusrie chimique, pharmaceutique et raffinage
+                                                   CG - Caoutchouc, platique et minéraux non métalliques
+             Industrie (hors IAA)                  CH - Métallurgie et produits métalliques
+                                                   CK - Equipement électrique, électronique, informatique et machines et équipements
+                                                                                                                                       *
+                                                   CL - Matériel de transport
+                                                   CM - Autres industries manufacturières
+                                                   DE - Industries extractives, énergie et gestion des déchets
+             NTIC                                  JZ - Information et communication
+                                                   OP - Administration publique, enseignement
+             Services à la personne
+                                                   QZ - Santé humaine et action sociale
+                                                   LZ - Activités immobilières
+             Services spécialisés / techniques
+                                                   MN - Services scientifiques, techniques, administratifs, de soutien
+             Transport / Logistique                HZ - Transports et entreposage
+
+
+
+23/09/2026                                Direction générale des Entreprises - Baromètre France Num 2026                                   9
+             3. Résumé
+
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   10
+   3. Résumé
+   > Près des trois quarts des TPE PME ont une perception positive du numérique mais cette perception se dégrade
+     chez les TPE
+         > 71 % des dirigeants de TPE PME interrogés estiment que le numérique apporte un bénéfice réel à leur entreprise. Ce niveau qui
+           demeure élevé, est inférieur au pic observé en 2022 (81 %), et supérieur au niveau mesuré en 2020 (68 %). Cette perception s’érode
+           chez les TPE (-9 points)
+         > Les effets du numérique sur la performance économique sont également reconnus, mais dans une moindre mesure qu’en 2025.
+           35 % des dirigeants considèrent que le numérique contribue à l’augmentation du chiffre d’affaires (-5 points par rapport à 2025) et
+           31% estiment qu’il favorise l’accroissement des bénéfices (-3 points).
+   > Pourtant, le numérique s’impose progressivement dans le modèle d’affaires des TPE PME
+         > La part des entreprises déclarant qu’au moins 5 % de leur clientèle provient d’Internet atteint 49 %, soit une hausse de +6 points
+           par rapport à 2022.
+         > Et la proportion de TPE PME réalisant plus de la moitié de leur chiffre d’affaires en ligne progresse pour atteindre 18 %, en
+           augmentation de 7 points depuis 2022.
+   > Les TPE PME sont largement équipées en solutions numériques
+         > En 2026, les taux d’équipement en solutions de visibilité et de commercialisation en ligne demeurent globalement stables. 85 %
+           des TPE PME disposent d’outils favorisant leur visibilité sur Internet (+1 point par rapport à 2025), 25 % sont équipées de solutions
+           de vente en ligne (-2 points) et 35 % soit d’une solution de vente en ligne soit de paiement en ligne.
+         > 52 % disposent d’un nom de domaine propre à leur entreprise ou à leur marque.
+         > L’usage des outils de gestion poursuit sa progression. 90 % des entreprises déclarent utiliser au moins un outil de gestion (+2
+           points), notamment un logiciel de facturation (72 %, +3 points) ou un logiciel comptable (71 %, +3 points). 70 % des TPE PME
+           indiquent que leurs logiciels comptables, de facturation ou de caisse sont compatibles avec les nouvelles obligations imposées par
+           la réforme de la facturation électronique.
+
+23/09/2026                                Direction générale des Entreprises - Baromètre France Num 2026                                      11
+     3. Résumé
+   > Les logiciels métiers au cœur du pilotage des données
+        > 77 % des TPE PME exploitent leurs données pour piloter l'activité. Les logiciels métiers ERP / CRM constituent le plus souvent la
+          solution la plus utilisée. L'IA n'est pas identifiée comme une solution d'exploitation des données.
+   > Les TPE PME ont quitté l’ADSL au profit de la fibre optique
+        > Le nombre de TPE PME raccordées à la fibre optique a bondi à 87 % (+ 14 points depuis 2024). Les écarts entre territoires
+          apparaissent limités : le taux de TPE PME raccordées s’élève à 88 % en zone urbaine et à 85 % en zone rurale.
+   > Une adoption rapide des solutions d’intelligence artificielle
+        > L’utilisation des outils d’intelligence artificielle poursuit sa progression. En 2026, 39 % des TPE-PME déclarent recourir à au moins
+          une solution d’intelligence artificielle, contre 13 % en 2024, soit une proportion multipliée par trois en deux ans.
+        > Les usages les plus répandus concernent les outils de génération de contenus (texte, voix ou image), utilisés par 34 % des
+          entreprises (+12 points), ainsi que les assistants conversationnels et chatbots, adoptés par 23 % des entreprises (+9 points).
+   > Plus de la moitié des TPE PME ont peur du piratage et plus d’un tiers ont été confrontées à un incident cyber
+        > La peur du piratage ou de la perte de données reste très élevée : 52 % des dirigeants déclarent craindre ce type d’incident, un
+          niveau stable par rapport à 2025, mais nettement supérieur à celui observé en 2020 (36 %). 39 % ont été confrontés à au moins un
+          incident de cybersécurité dans les douze derniers mois.
+        > 84 % de TPE PME déclarent disposer d’au moins une mesure de protection, une proportion inchangée depuis 2025. Si la grande
+          majorité des TPE PME sont équipées d’antivirus et de solutions de sauvegarde externe des données, les autres mesures de
+          protection concernent une proportion moindre de TPE PME. Cependant, l’adoption de l’authentification multifactorielle poursuit
+          sa progression et concerne désormais 47 % des entreprises (+ 9 points depuis 2024) parmi celles qui ont adopté des mesures de
+          sécurité.
+
+
+23/09/2026                                Direction générale des Entreprises - Baromètre France Num 2026                                    12
+     3. Résumé
+     > Un recul de l’attention portée à la sobriété et à la souveraineté numériques
+             > La proportion de TPE PME accordant de l’importance aux enjeux de sobriété numérique faiblit. Parmi les actions proposées, le
+               recyclage des équipements numériques demeure la pratique la plus fréquemment citée (51 %, -2 points), devant la réduction de
+               la consommation énergétique (38 %, -20 points), qui enregistre le recul le plus marqué.
+             > Les préoccupations liées à la souveraineté numérique sont élevées mais connaissent un léger tassement. 79 % des entreprises
+               déclarent prendre en compte l’origine française des services numériques lors de leurs acquisitions (-2 points) et 61 % accordent
+               de l’importance à ce critère lors de l’acquisition de logiciels (-4 points).
+     > Des dépenses numériques en retrait et la facturation électronique citée comme priorité 2026-2027
+             > La part des entreprises ayant consacré un budget spécifique au numérique en 2025 s’établit à 67 % (-8 points).
+             > Pour 2026-2027, 77% des TPE PME (+7 points) ont des projets et parmi elles, 39 % citent la préparation à la généralisation de la
+               facturation électronique comme priorité, en hausse de 11 points par rapport à 2025.
+             > Ce contexte renforce le lien entre les dirigeants de TPE PME et leur expert-comptable, en effet ils sont 40 % à déclarer privilégier
+               leur expert-comptable (+22 points) pour être conseillés.
+     > Des compétences numériques solides, une formation en très légère hausse
+             > 67 % des entreprises estiment disposer de compétences en numérique en interne ou en externe (-3 points).
+             > 21 % des entreprises ont suivi une formation numérique en 2025. (+1 point).
+     > Une augmentation de la notoriété de France Num
+             > 21 % des TPE PME interrogées connaissent France Num (+3 points).
+
+
+
+23/09/2026                                   Direction générale des Entreprises - Baromètre France Num 2026                                       13
+             4. Connaissance des
+             TPE PME
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   14
+    3. Connaissance des TPE PME. Sexe, niveau d’étude, âge
+    Les dirigeants des TPE PME sont plus souvent des hommes, d’âge moyen 50 ans, majoritairement d’un niveau
+    d’études supérieur au bac.
+
+                                                                                                          L’âge moyen est de 50 ans
+               58 % des dirigeants                                                                                 (stable)
+                sont des hommes
+                     (+ 1 pt)                           75 % ont un niveau                                          plus de                  30 ans et
+                                                   strictement supérieur au bac                                     71 ans,                   moins,
+          Ne
+        souhaite                                              (stable)                                  entre 61      3%                        3%
+                                                                                                       et 70 ans,                                  entre 31
+          pas
+                                                                                                          14%                                     et 40 ans,
+       répondre,
+                                                                                 Inférieur                                                           15%
+           1%
+                                     Un homme,                                    au Bac,
+                                                   Supérieur                       13%
+                                        58%
+                                                   à Bac + 3,
+                                                      41%                               Bac, 13%
+     Une
+   femme,
+     41%
+                                                                                                        entre 51
+                                                                                                       et 60 ans,                                 entre 41
+                                                                                     Bac + 2              38%                                    et 50 ans,
+                                                                                    ou Bac +                                                        27%
+                                                                                     3, 34%
+
+
+
+                                                                                                       Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                            Direction générale des Entreprises - Baromètre France Num 2026                                                     15
+          3. Connaissance des TPE PME. Projet d’entreprise
+          En 2026, 53 % des TPE PME prévoient d’augmenter leur activité, dont 10% avec des changements majeurs.
+
+
+            Comment vous projetez-vous personnellement
+                 dans les 3 prochaines années ?*
+
+ Je souhaite poursuivre le développement de…                                          43%
+                                                                                     42%
+
+                                                               10%
+                                                                                                    53 % souhaitent poursuivre ou développer leur activité (stable /
+Je souhaite développer mon activité avec des…                   11%
+                                                                                                    2023)
+    Je souhaite garder mon niveau d’activité…                                28%
+                                                                          22%                                  Cette proportion de 43% varie avec :
+                                                               10%
+ Je vais céder ou transmettre mon entreprise                                                                    • Le secteur : Industrie et fabrication artisanale 55%, Commerce 49%,
+                                                                                                                  Numérique 46% / Hébergement-Restauration 39%, Bâtiment-
+    Je vais cesser mon activité sans cession ni…          5%
+                                                                                                                  Construction 33%, Agriculture 33%
+                                                          4%
+                                                                                                                • La taille des entreprises : 50 à 249 salariés 65%, 20 à 49 sal. 60%, 10 à 19
+      Je souhaite plutôt réduire mon activité            3%                                                       sal. 52%, 5 à 9 sal. 50% / 0 salarié 41%, 1 à 4 sal. 38%
+                                                                                                                • L'âge du dirigeant : 31 à 40 ans 58%, <30 ans 53%, 41 à 50 ans 50% / >71
+                                 Je ne sais pas                9%                                                 ans 23%,
+                                                  0%                20%        40%          60%   80%   100%    • 61 à 70 ans 21%
+                                                                                                                • Le niveau de formation du dirigeant : >Bac+3 48% / Bac 37%, <Bac 30%
+                                                  2026         2023                                             • Le type de clients : Mixte 47%, BtoB 46% / BtoC 38%
+                                                                                                                • La connaissance de France Num : Oui 48%
+
+
+     (* question posée différemment en 2023, non posée ni en 2024 ni en 2025)
+                                                                                                                                                  Base : échantillon total, soit 9 655 répondants
+
+
+    23/09/2026                                                            Direction générale des Entreprises - Baromètre France Num 2026                                                       16
+    3. Connaissance des TPE PME. Age de l’entreprise, marchés
+    Les entreprises qui ont répondu ont en moyenne 22 ans d’existence, et travaillent autant en BtoC qu’en BtoB.
+
+
+
+
+         56 % des entreprises ont été créées                                                39 % travaillent exclusivement
+                     après 2010                                                                        en BtoC
+                      (+10 pts)                                                                         (+6 pts)
+                  Avant 1950, 3%   1951 - 1970, 3%
+
+                                             1971 - 1990, 9%
+                                                                                                                                      Mixte, 28%
+    Après 2011,
+       56%                                                                             BtoC, 39%
+
+
+
+
+                                                 1991 - 2010,
+                                                    29%
+
+
+
+                                                                                                                                    BtoB, 33%
+
+
+
+
+                                                                                                            Base : échantillon total, soit 9 655 répondants
+
+23/09/2026                                 Direction générale des Entreprises - Baromètre France Num 2026                                                17
+             5. Perception du
+             numérique
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   18
+          5. Perception du numérique – Bénéfices depuis 2020
+          En 2026, la perception positive du numérique recule chez les dirigeants de TPE (- 8 points).
+
+
+
+
+                Le numérique aujourd'hui représente                         Le numérique me permet d'augmenter                           Le numérique me permet
+                un bénéfice réel pour mon entreprise                        mon chiffre d'affaires                                      d'augmenter mes bénéfices
+
+
+100%                                                                100%                                              100%
+
+
+80%                                                                  80%                                                  80%
+
+
+60%                                                                  60%                                                  60%
+
+
+40%                 78%    81%     76%    79%     78%                40%                                                  40%
+         68%                                                71%
+
+20%                                                                  20%           40%                   35%
+                                                                                                                          20%
+                                                                                                                                           34%                       31%
+
+ 0%                                                                   0%                                                  0%
+         2020      2021    2022   2023    2024    2025      2026                   2025                  2026                             2025                      2026
+
+       Cette baisse concerne :
+       - Tous les secteurs, sauf le Numérique (stable)
+       - Davantage les TPE (-8 pts) mais moins les PME (-1 pt)
+       - Les dirigeants plus âgés : -11 pts pour les 51-60 ans, -3 pts
+         pour les < 40 ans
+       - Tous les dirigeants quel que soit leur niveau de formation                                                             Base : échantillon total, soit 9 655 répondants
+
+
+   23/09/2026                                            Direction générale des Entreprises - Baromètre France Num 2026                                                      19
+   5. Perception du numérique – Bénéfices réels perçus
+   La perception d’un bénéfice réel induit par le numérique est plus élevée dans les secteurs Numérique,
+   Services spécialisés / techniques et Services à la personne, au sein des PME et des indépendants, des
+   entreprises en BtotB, et chez les dirigeants jeunes et diplômés.
+
+  Le numérique aujourd'hui représente un bénéfice réel
+                 pour mon entreprise
+                                                                      Cette proportion de 38% varie avec :
+            Ni en accord ni                                            • Le secteur : Numérique 71%, Services spécialisés / techniques 45%, Services
+            en désaccord,                                                à la personne 44% / Bâtiment-Construction 26%, Transport Logistique 26%,
+                 20%                                                     IAA 25%, Agriculture 20%
+              +4 pts                                                   • La taille : 50 à 249 salariés 52%, 20 à 49 sal. 45%, 0 sal. 42% / 1 à 4 salariés
+                                                      Tout à fait
+                                                                         25%
+                                                    d'accord, 38%      • L'âge du dirigeant : <30 ans 49%, de 31 à 40 ans 45% / de 50 à 60 ans 34%,
+  Pas du tout                                                            de 61 à 70 ans 34%
+ d'accord, 4%                                          -6 pts
+                                                                       • Le niveau de formation : >Bac+3 49% / Bac+2+3 33%, Bac 27%, <Bac 25%
+    +1 pt                                                              • Le type de client : BtoB 46% / BtoC 34%, Mixte 33%
+  Plutôt pas                                                           • La connaissance de France Num : Oui 46%
+ d'accord, 5%
+   +2 pts
+
+
+                             Plutôt
+                         d'accord, 33%             71%
+                              -1 pt
+
+                                                                                                              Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                               Direction générale des Entreprises - Baromètre France Num 2026                                                    20
+     5. Perception du numérique – Bénéfices sur le CA
+     La perception d’une augmentation du chiffre d’affaires grâce au numérique est plus forte notamment pour les
+     secteurs Numérique et Hébergement-restauration et en BtoB. Elle est plus faible dans les plus de 50 salariés.
+
+           Le numérique me permet d’augmenter
+                  mon chiffre d’affaires                         Cette proportion de 14% varie avec :
+                                                                  • Le secteur : Numérique 36%, Hébergement-Restauration 18% / Transport-
+                                                                    Logistique 10%, IAA 10%, Bâtiment - Construction 8%, Agriculture 4%
+                                      Tout à fait                 • La taille : 10 à 19 salariés 18% / 50 à 249 salariés 10%
+                                    d'accord, 14%                 • L'âge du dirigeant : <30 ans 22%, de 31 à 40 ans 20% / >71 ans 9%
+Ni en accord                          -3 pts                      • Le niveau de formation : >Bac+3 18% / Bac 10%
+    ni en                                                         • Le type de client : BtoB 17%
+                                                          35%     • La connaissance de France Num : Oui 19%
+ désaccord,
+    37%
+  stable                                     Plutôt
+                                         d'accord, 21%
+                                            -2 pts
+
+
+
+
+         Pas du tout                        Plutôt pas
+        d'accord, 14%                     d'accord, 14%
+                                               +2 pts
+               +3 pts
+
+
+                                                                                                      Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                          Direction générale des Entreprises - Baromètre France Num 2026                                                21
+      5. Perception du numérique – Augmentation des bénéfices
+      La perception d’une augmentation des bénéfices financiers grâce au numérique est plus forte pour les
+      secteurs Numérique et Hébergement-restauration et pour les PME de moins de 50 salariés.
+
+                                                                   Cette proportion de 13% varie avec :
+                Le numérique me permet                              • Le secteur : Numérique 33%, Hébergement-Restauration 16% / Bâtiment-
+               d’augmenter mes bénéfices                              Construction 9%, Agriculture 4%
+                                                                    • La taille : 10 à 49 salariés 17%
+                                                                    • L’âge du dirigeant : <30 ans 23%, 31 à 40 ans 20% / >70 ans 8%
+                                      Tout à fait                   • Le niveau de formation : >Bac+3 17% / <Bac 9%
+                                    d'accord, 13%                   • La connaissance de France Num : Oui 17%
+                                         -1 pt
+
+Ni en accord
+                                                             31%
+    ni en
+ désaccord,
+                                                 Plutôt
+    40%
+  -1 pt                                      d'accord, 18%
+                                                 -2 pts
+
+
+
+
+                                               Plutôt pas
+                                             d'accord, 15%
+                Pas du tout                         +2 pts
+               d'accord, 14%
+                   +3 pts
+                                                                                                          Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                            Direction générale des Entreprises - Baromètre France Num 2026                                                   22
+     5. Perception du numérique. Avantage concurrentiel
+     36% des entreprises estiment que le numérique leur permet de se démarquer de la concurrence.
+     Toutefois, 38% des entreprises n’ont pas d’opinion précise à ce sujet (manque de connaissance, de visibilité,
+     difficulté d’évaluation de l’impact du numérique…).
+
+                                           Le numérique permet de se démarquer
+                                                     de la concurrence
+
+
+                                                                                  Tout à fait
+                                                                                d'accord, 14%                  Cette proportion de 36% varie avec :
+La proportion de ceux ni en
+accord ni en désaccord (38%)                                                       -2 pts                       • Le secteur : Numérique 50%,
+varie avec :                       Ni en accord                                                          36%      Hébergement-Restauration 45% /
+  • Le secteur : Transport-            ni en                                                                      Transport-Logistique 29%, Agriculture 19%
+                                    désaccord,                                                                  • La taille : 50 à 249 salariés 55%, 20 à 49
+    Logistique 46% / Numérique
+                                       38%
+    32%                              -2 pts                                                                       sal. 46%, 10 à 19 sal. 43% / 1 à 4 sal. 33%
+  • La taille : 50 à 249                                                                    Plutôt              • L’âge du dirigeant : <30 ans 46%, 31 à 40
+    salariés 34%, 0 sal. 34%                                                            d'accord, 22%             ans 46% / >70 ans 23%, 61 à 70 ans 32%
+  • L’âge du dirigeant : >70 ans                                                            stable              • Le niveau de formation : >Bac+3 41% /
+    48% / <30 ans 29%                                                                                             <Bac 28%
+  • La connaissance de France                                                                                   • La connaissance de France Num : Oui 44%
+    Num : Oui 33%
+                                                                                          Plutôt pas
+                                               Pas du tout
+                                                                                        d'accord, 13%
+                                              d'accord, 13%
+                                                    +2 pts                                      +2 pts
+                                                                                                                       Base : échantillon total, soit 9 655 répondants
+
+
+  23/09/2026                                      Direction générale des Entreprises - Baromètre France Num 2026                                                   23
+             6. Promotion et
+             développement
+             commercial sur internet
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   24
+    6. Développement commercial. Clients apportés par internet
+    La dynamique de conquête de clients grâce à internet repart à la hausse après un cruex en 2025.
+
+
+                       Quelle est, selon vous, la part de vos clients qui vient d’internet ?
+                                            (réponse : au moins 5 %)
+
+                             100%
+
+
+                              80%
+
+
+                              60%
+
+
+                              40%
+
+                                                   51%        56%
+                                       43%                               44%        49%
+                              20%
+
+
+                               0%
+                                       2022       2023        2024       2025       2026
+
+
+
+
+                                                                                                     Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                          Direction générale des Entreprises - Baromètre France Num 2026                                               25
+          6. Développement commercial. Clients apportés par internet
+          49 % des entreprises déclarent qu’au moins 5 % de leurs clients provient d’internet (+5 points).
+
+
+           Quelle est, selon vous, la part de vos clients
+                       qui vient d’internet ?
+
+                Je ne souhaite
+               pas répondre, 7%
+               -6 pts                        De 5 à 19%, 22%
+                                                  +1 pt
+
+                                                                             Cette proportion de 49% varie avec :
+                                                                      49%
+                                                                               • Le secteur : Hébergement-Restauration 72%, Services à la
+                                                                                 personne 54% / IAA 36%, Industrie 33%, Agriculture 31%,
+                                                                                 Transport-Logistique 27%
+                                                   De 20 à 49%, 12%            • La taille : 0 salarié 52% / 20 à 49 salariés 38%, 50 à 249 sal. 37%
+Moins de 5%,                                                                   • L'âge du dirigeant : <30 ans 56% / 51 à 60 ans 45%, 61 à 70 ans 44%
+   44%                                                +1 pt
+                                                                               • Le niveau de formation du dirigeant : < Bac 40%
+  +1 pt                                                                        • Le type de clients : Mixte 57%, BtoC 53% / BtoB 33%
+                                                                               • La connaissance de France Num : Oui 54%
+
+                                       50% et plus, 15%
+                                        +3 pts
+
+                                                                                                                 Base : échantillon total, soit 9 655 répondants
+
+
+   23/09/2026                                Direction générale des Entreprises - Baromètre France Num 2026                                                  26
+    6. Développement commercial. Equipement en site internet
+    L'équipement en site internet demeure stable depuis 2024 (17 % de TPE PME ont un site
+    marchand et 65 % un site non marchand).
+
+
+
+
+             TPE PME ayant un site internet présentant                     TPE PME ayant un site internet marchand
+                     l'activité de l'entreprise                                       de vente en ligne
+             100%
+                                                                                 100%
+              80%
+                                                                                  80%
+              60%
+                                                                                  60%
+              40%
+                    68%    67%    65%    65%    65%                               40%
+              20%
+                                                                                  20%
+               0%                                                                       20%     19%    17%     17%       17%
+                                                                                   0%
+                    2022   2023   2024   2025   2026
+                                                                                        2022    2023   2024    2025      2026
+
+
+
+
+                                                                                                              Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                                 Direction générale des Entreprises - Baromètre France Num 2026                                                  27
+    6. Développement commercial. Visibilité et vente en ligne
+    Visibilité en ligne : 85 % des entreprises utilisent au moins une solution de visibilité en ligne.
+    Réseaux sociaux : avec 68 % de TPE PME qui les utilisent, ils devancent le recours au site internet (65 %).
+    Vente en ligne : 25 % des entreprises disposent d’au moins une solution. Le site marchand est la solution la plus utilisée (17 %).
+
+
+
+
+             Visibilité en ligne : 85%, +1pt                                                            Vente en ligne : 25%, -2pts
+
+      Compte sur les réseaux sociaux
+                                                                                                       Site internet marchand de
+      gratuits (Facebook, Instagram,                              68%     +2 pts                                                               17%                  stable
+                                                                                                              vente en ligne
+               Linkedin, X …)
+    Site internet présentant l'activité
+                                                                                                       Solution de commande en
+        de l'entreprise (hors pages                               65%     stable                                                          10%                        -2 pts
+                                                                                                       ligne et retrait en magasin
+              réseaux sociaux)
+    Inscription gratuite à un annuaire
+                                                                                                            Vente sur les réseaux
+      internet (Google My Business,                         49%           -1 pt                                                           8%                         -1 pt
+                                                                                                                  sociaux
+              Pages Jaunes …)
+    Inscription payante à un annuaire
+                                                                                                          Vente sur les places de
+       internet (Pages Jaunes …) ou             17%                       -2 pts                                                          7%                          -1 pt
+                                                                                                                 marché
+      référencement payant sur un…
+
+                                          0%   20%    40%   60%    80%   100%                                                        0%   20%        40%   60%   80% 100%
+
+
+
+                                                                                                                               Base : échantillon total, soit 9 655 répondants
+
+
+
+23/09/2026                                              Direction générale des Entreprises - Baromètre France Num 2026                                                        28
+    6. Développement commercial. Visibilité en ligne
+    Les PME continuent à s'équiper en site internet avec 84 % de taux d’équipement (+3 points) et 80 % en compte sur
+    les réseaux sociaux (+4 points). Les indépendants ont de moins en moins de site internet (-8 points).
+
+                    Possédez-vous ces outils au sein de votre entreprise, à des fins professionnelles ?
+                                                                          PME
+               Site internet présentant l'activité de l'entreprise
+                                                                                                PME                         84%      +3 pts
+                          (hors pages réseaux sociaux)
+                                                                                        TPE                  62%                     +1 pt
+                                                                           0 salarié                      55%                        -8 pts
+
+                                                                          PME
+                                                                                                PME                     80%          +4 pts
+             Compte sur les réseaux sociaux gratuits (Facebook,
+                                                                                        TPE                     66%                  +2 pts
+                         Instagram, Linkedin, X …)
+                                                                          0 salarié                             67%                  stable
+
+
+                                                                          PME             PME           49%                          -2 pts
+             Inscription gratuite à un annuaire internet (Google
+                                                                                  TPE                   49%                          stable                       PME
+                         My Business, Pages Jaunes …)                                                                                                               PME
+                                                                      0 salarié                       45%                            -4 pts
+
+
+             Inscription payante à un annuaire internet (Pages          PME     20%                                                  -5 pts
+             Jaunes …) ou référencement payant sur un moteur          TPE     16%                                                    -1 pt
+                          de recherche (Google …)                     0 sal. 14%                                                     -5 pts
+
+                                                                     0%           20%         40%         60%         80%         100%
+
+
+                                                                                                Bases : PME : 2 869 répondants / TPE (hors 0 salarié) : 5 987 répondants / 0 salarié :
+                                                                                                799 répondants
+
+23/09/2026                                         Direction générale des Entreprises - Baromètre France Num 2026                                                                        29
+    6. Développement commercial. Nom de domaine
+    52 % des TPE PME déclarent avoir un nom de domaine spécifique et l'utiliser.
+
+
+
+     Possédez-vous un nom de domaine spécifique au
+     nom de votre entreprise ou de votre marque ? *
+
+
+    Oui, j'ai un nom de domaine et je                                              Cette proportion de 52% varie avec :
+                                                          52%
+                   l'utilise
+                                                                                    • Le secteur : Numérique 82%, Industrie et fabrication artisanale 68%,
+                                                                      63% ont un      Services spécialisés-techniques 65% / Transport-Logistique 46%, Bâtiment-
+                                                                      nom de          Construction 43%, IAA 39%, Agriculture 16%
+        Oui, j'ai un nom de domaine                                   domaine       • La taille : 20 à 49 salariés 83%, 50 à 249 sal. 78%, 10 à 19 sal. 71%, 5 à 9 sal.
+                                             11%
+           mais je ne l'utilise pas
+                                                                                      60% / 0 salarié 46%, 1 à 4 sal. 44%
+                                                                                    • L'âge du dirigeant : de 31 à 40 ans 58%, <30 ans 57% / >70 ans 32%
+                                                                                    • Le niveau de formation du dirigeant : >Bac+3 63% / Bac 38%, <Bac 32%
+          Non, je n'ai pas de nom de                                                • Le type de clients : BtoB 66%, Mixte 56% / BtoC 38%
+                                                    37%
+                   domaine                                                          • La connaissance de France Num : Oui 65%
+
+                                        0%   20%   40%    60%   80%   100%
+
+
+                   (*nouvelle question en 2026)
+
+                                                                                                                                  Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                                           Direction générale des Entreprises - Baromètre France Num 2026                                                       30
+     6. Développement commercial. Nom de domaine
+     Parmi les TPE PME ayant un nom de domaine, 83% l’associent à leur adresse mail.
+
+
+
+         Utilisez-vous ce nom de domaine pour vos
+              adresses mail professionnelles ? *
+
+
+ Non, je ne l'utilise
+     pas, 17%
+
+
+                                                                                  Cette proportion de 83% varie avec :
+                                                                                   • Le secteur : Numérique 94%, Transport-Logistique 91%, Services spécialisés-
+                                                                                     techniques 90%, Activités financières 90%, Industrie et fabrication
+                                                                                     artisanale 88% / IAA 79%, Hébergement-Restauration 71%, Agriculture 64%
+                                                                                   • La taille : 20 à 49 salariés 94%, 50 à 249 sal. 94%, 10 à 19 sal. 89% / 0 salarié
+                                                                                     81%, 1 à 4 sal. 79%
+                                                             Oui, je l'utilise,    • Le niveau de formation du dirigeant : >Bac+3 88% / Bac 78%, <Bac 72%
+                                                                   83%             • Le type de clients : BtoB 92% / BtoC 75%
+
+
+
+
+                        (*nouvelle question en 2026)
+                                                                                                             Base : entreprises ayant un nom de domaine, soit 6 535 répondants
+
+
+
+23/09/2026                                             Direction générale des Entreprises - Baromètre France Num 2026                                                    31
+       6. Développement commercial. Vente et paiement en ligne
+       25 % des entreprises disposent au moins d’une solution de vente en ligne (-2 points).
+       35 % des entreprises disposent au moins d’une solution de vente/paiement en ligne (-2 points). Cette proportion
+       est de 39 % pour les PME (-1 point) et 34 % pour les TPE (-2 points)
+
+              Possédez-vous ces outils au sein de
+         votre entreprise, à des fins professionnelles ?
+                                                                                           Site internet marchand : cette proportion globale de 17% varie avec :
+                                                                                            • Le secteur : Hébergement-Restauration 35%, IAA 25%, Commerce (détail et
+                                                                                              gros) 24% / Services à la personne 11%, Industrie 11%, Transport-Logistique 10%,
+ Solution de paiement en ligne                26%             stable                          Agriculture 9%, Services spécialisés 9%, Bâtiment-Construction 3%
+                                                                                            • La taille des entreprises : 10 à 19 salariés 23%
+    Site internet marchand de                                                               • Le niveau de formation du dirigeant : <Bac 12%, Bac 10%
+           vente en ligne
+                                            17%               stable
+                                                                                            • Le type de clients : Mixte 25% / BtoB 10%
+                                                                             35% ont au     • La connaissance de France Num : Oui 21%
+    Solution de commande en                                                  moins une
+    ligne et retrait en magasin
+                                       10%                    -2 pts         solution de
+                                                                             vente /
+ Vente sur les réseaux sociaux         8%                     -1 pt          paiement
+                                                                             en ligne
+
+Vente sur les places de marché         7%                     -1 pt                           NB : 10% des TPE-PME ont une solution de paiement en ligne,
+                                                                                                   mais ne vendent pas en ligne.
+                                  0%   20%        40%   60%   80%     100%
+
+
+
+                                                                                                                                      Base : échantillon total, soit 9 655 répondants
+
+
+  23/09/2026                                                   Direction générale des Entreprises - Baromètre France Num 2026                                                     32
+    6. Développement commercial – Part du chiffre d’affaires en
+    ligne
+    18% des TPE PME qui disposent d’une solution de vente en ligne réalisent plus de 50% de leur CA par ce canal
+    (+3 pts)
+
+
+      Quelle est approximativement la part du chiffre                                                 50% et + du chiffre d’affaires réalisé via la
+      d’affaires réalisé via la vente en ligne par votre                                                     vente en ligne depuis 2022
+                         entreprise ?
+        Je ne souhaite pas                                                                      25%
+          répondre, 12%
+             -1 pt
+                                                                                                20%
+
+
+ 50% et plus, 18%                                               Moins de 5%,                    15%
+    +3 pts                                                          44%
+                                                                      -4 pts                    10%
+                                                                                                                                          18%
+                                                                                                                            16%    15%
+                                                                                                        11%          12%
+                                                                                                 5%
+
+        De 20 à 49%, 10%
+                                                                                                 0%
+              +1 pt
+                                                                                                        2022         2023   2024   2025   2026
+                              De 5 à 19%, 16%
+                                  +1 pt
+          Base : entreprises vendant en ligne (réseaux sociaux ou
+          site marchand ou places de marché), soit 2 371 répondants
+
+
+23/09/2026                                          Direction générale des Entreprises - Baromètre France Num 2026                               33
+     6. Développement commercial. Raisons de ne pas vendre en ligne
+     76 % des TPE PME ne vendent pas en ligne car elles estiment avant tout que ce n’est pas pertinent pour leur
+     métier/secteur d'activité (-8 points).
+
+   Quelles sont aujourd'hui les raisons pour lesquelles vous ne vendez pas en ligne ?*
+              Ce n''est pas perrtinent pour mon                                           76%
+                        métier/secteur                                                         84%      -8 pts / 2024
+
+
+ Cela demande un effort continu de mise à jour
+                                                                10%
+                                                                8%                                   Cette proportion de 76% varie avec :
+
+     Je n'ai pas les moyens pour financer un tel
+                                                                                                       • Le secteur : Numérique 87%, Bâtiment-Construction 82%, Transport-Logistique
+                                                                9%
+                        projet                                  9%                                       82%, Services spécialisés 82% / Hébergement-Restauration 69%, Commerce
+                                                                                                         (détail et gros) 65%, IAA 56%
+                                                                8%                                     • La taille des entreprises : 10 à 19 salariés 82%, 20 à 49 sal. 82%, 50 à 249 sal.
+         Le retour sur investissement est limité
+                                                            7%                                           81%, 0 sal. 80%
+                                                                                                       • L'âge du dirigeant : <30 ans 83%, >71 ans 81 %
+  J'ai d'autres projets à traiter en priorité, mais         7%                                         • Le niveau de formation du dirigeant : <Bac 71%, Bac 69%
+             cela pourrait m'intéresser                     6%
+                                                                                                       • Le type de clients : BtoB 84% / BtoC 71%, Mixte 71%
+  C'est difficile de trouver un professionnel ou
+ une entreprise qui pourrait m'aider à le mettre
+                                                           3%
+                                                           2%
+                      en place
+
+ J'ai peur d'être victime d'actes de malveillance          3%
+                   ou de piratage                          2%
+
+
+                                                      0%             20%   40%    60%    80%         100%
+                                                                                                                                     Base : entreprises ne vendant pas en ligne, soit 7 284 répondants
+                                                 2026           2024
+ (* question non posée en 2025)
+
+23/09/2026                                                             Direction générale des Entreprises - Baromètre France Num 2026                                                              34
+             7. Gestion et pilotage de
+             l’entreprise avec le
+             numérique
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   35
+          7. Gestion et pilotage. Vue d’ensemble des solutions
+          Les taux d’équipement en solutions de facturation, de gestion comptable et de logiciel de caisse augmentent
+          lègèrement tandis que ce taux pour les autres types de solutions demeure stable ou baisse.
+
+
+                    Solutions de                                                          Solutions                                          Solutions de gestion de la production,
+               gestion : 90% (+2 pts)                                            collaboratives : 79% (-2 pts)                              des achats, et de logistique : 38% (-1 pt)
+
+
+
+        Logiciel de facturation                                                 Messagerie instantanée                                             Solution de gestion de
+                                                           72% +3 pts                                                        60%   -1 pt                                              24%       -1 pt
+                                                                                                                                                  commandes clients et/ou…
+                                                                               Plateforme d'échange de                                                  Solution d'achat,
+ Logiciel de gestion comptable                             71%   +3 pts                                                      56%   -2 pts                                             23%       -2 pts
+                                                                                  documents en ligne                                                  d'approvisionnement…
+                                                                               Solution de collaboration                           stable            Solution de gestion de
+             Logiciel de caisse                31%               +1 pt                                                 39%                                                           17%         -1 pt
+                                                                                    professionnelle                                                    production ou de…
+    Logiciel de gestion multi-                                                    Solution de signature                                             Solution de conception,
+                                             22%                 -1 pt                                                35%          -3 pts                                        8%              -1 pt
+   usages, progiciel de gestion…                                                      électronique                                                       modélisation,…
+  Solution de gestion liée au                                                   Intranet et réseau social                                         Solution d'automatisation
+compte bancaire professionnel
+                                         18%                     -1 pt                                               28%           stable                                       5%               -1 pt
+                                                                                      d'entreprise                                                de la production / robots
+
+                                  0%   20%    40%    60%   80% 100%                                         0%   20% 40% 60% 80% 100%                                         0% 20% 40% 60% 80% 100%
+
+
+
+
+                                                                                                                                                        Base : échantillon total, soit 9 655 répondants
+
+
+    23/09/2026                                                           Direction générale des Entreprises - Baromètre France Num 2026                                                              36
+   7. Gestion et pilotage. Vue d’ensemble des solutions
+
+
+                Solutions transverses : 16% (-1 pt)                                                           Solutions de paiement : 51% (+1 pt)
+
+
+
+             Solutions d'échange de                                                                  Terminal de paiement électronique
+                                                  15%                 stable                                                                           35%          +1 pt
+             données, d'interfaçage                                                                               classique
+
+
+
+
+                                                                                                          Solution de paiement en ligne              26%             stable
+
+
+
+       Technologies immersives
+                                            3%                       -1 pt
+    (réalité virtuelle ou augmentée)
+                                                                                                      Terminal de paiement associé à un
+                                                                                                                                               13%                   stable
+                                                                                                         smartphone ou une tablette
+
+
+
+                                       0%        20%    40%    60%     80%     100%                                                       0%   20%    40%    60%    80%     100%
+
+
+
+
+                                                                                                                                     Base : échantillon total, soit 9 655 répondants
+
+23/09/2026                                                    Direction générale des Entreprises - Baromètre France Num 2026                                                       37
+7. Equipements en solutions de gestion : depuis 2021
+Depuis 2022, les taux d'équipement en solutions de gestion sont globalement stables, avec une légère
+progression en 2026 des logiciels directement concernés par la réforme de la facturation électronique.
+
+                                                                       Solutions de gestion
+           100%
+
+
+
+
+           80%
+                                                  72%           73%                     71%
+                         70%               69%                        72%         68%
+                               69%
+                                     67%                                    65%
+
+           60%    57%                                     58%
+
+
+
+
+           40%                                                                                                     32%
+                                                                                                             31%               31%
+                                                                                                                         30%                      26%
+                                                                                                                                                        24%
+                                                                                                                                                              23%
+                                                                                                                                                                    22%
+           20%
+
+
+
+
+            0%
+                        Logiciel de facturation           Logiciel de gestion comptable                Logiciel de caisse            Logiciel de gestion multi-usages, PGI
+
+                                                                 2021       2022        2023   2024   2025     2026
+
+
+
+                                                        23/09/2026                 Direction générale des Entreprises - Baromètre France Num 2026                            38
+7. Equipements en solutions collaboratives : depuis 2021
+Après plusieurs années de croissance, l'équipement en solutions collaboratives se stabilise.
+
+                                                       Solutions collaboratives
+   100%
+
+
+
+
+   80%
+
+
+                                  61%                                      58%
+                            59%          60%
+   60%             57%
+          56%                                                       56%          56%
+
+                51%
+                                                             45%
+                                                43%    43%
+                                                                                                                     39%    39%
+   40%                                                                                                         35%
+                                                                                                        34%
+                                                                                        32%     32%
+                                                                                                                                                               28%      28%
+                                                                                                                                                 27%     27%
+                                                                                                                                           25%
+                                                                                                                                     19%
+   20%
+
+
+
+
+    0%
+                Messagerie instantanée         Plateforme d'échanges de documents en     Solution de collaboration professionnelle   Intranet et réseau social d'entreprise
+                                                                ligne
+
+                                                             2021         2022   2023   2024   2025     2026
+
+
+                                                      23/09/2026                 Direction générale des Entreprises - Baromètre France Num 2026                               39
+7. Equipements en solutions de gestion de la production : depuis 2021
+Après la hausse enregistrée en 2021, les taux d'équipement en solutions de gestion de la production, des achats et de la logistique
+restent relativement stables.
+
+
+
+                            Solutions de gestion de la production, des achats, et de logistique
+         30%
+
+                                       25%                     26%          25%
+                           25%
+                                                                                                    25%
+                                 24%         24%                     24%
+                     23%                                 23%                      23%
+
+
+
+         20%
+                                                                                                           18%    18%
+
+                                                   17%                                                               17%
+
+               14%
+
+
+
+
+         10%                                                                                                                                     9%
+                                                                                                                                                       8%
+
+                                                                                                                                          6%                                      6%
+                                                                                                                                                                                        5%
+                                                                                                                                                                             4%
+
+
+
+
+          0%
+               Solution de gestion de commandes          Solution d'achat,              Solution de gestion de production,     Solution de conception,       Solution d'automatisation de la
+                      clients / expéditions        d'approvisionnement, de stock                 de maintenance              modélisation, d'impression 3D         production, robots
+
+                                                                           2021     2022        2023      2024       2025    2026
+
+
+                                                                      23/09/2026                       Direction générale des Entreprises - Baromètre France Num 2026                          40
+7. Equipement en solutions transverses : depuis 2023
+                                           Solutions transverses
+             30%
+
+
+
+
+             20%
+
+                                           16%
+                          15%      15%              15%
+
+
+
+
+             10%
+
+
+
+                                                                                          4%
+                                                                                                  3%
+
+
+             0%
+                   Solutions d'échange de données, d'interfaçage            Technologies immersives
+
+                                                 2023     2024     2025   2026
+
+
+
+
+                                 23/09/2026                Direction générale des Entreprises - Baromètre France Num 2026   41
+7. Equipement en solutions de paiement : depuis 2021
+                                                Solutions de paiements
+
+           50%
+
+
+                        37%         37%
+           40%
+                                                 35%
+                  34%         34%         34%
+
+           30%                                                                 26%           26%
+                                                                       26%           26%
+
+
+
+           20%
+
+                                                                                                                             13%   13%
+                                                                                                                       12%
+
+           10%
+
+
+
+           0%
+                 Terminal de paiement classique fixe          Solution de paiement en ligne           Terminal de paiement associé à un
+                                                                                                         smartphone ou une tablette
+
+
+
+
+                                          2021         2022     2023         2024     2025         2026
+
+
+
+
+                                      23/09/2026                  Direction générale des Entreprises - Baromètre France Num 2026          42
+     7. Equipement en solutions : variations par secteur.
+                                                                                                                                          Industrie et     Nouvelles
+                                                    Activités                                  Commerce                     Industrie                                                   Services
+                                                                                 Bâtiment /                Hébergement                    fabrication    technologies / Services à la               Transport / Autres
+                                                  financières /   Agriculture                   (détail et                agroalimentai                                               spécialisés /                       Moyenne
+                                                                                Construction               / Restauration               artisanale (hors Information / personne                     Logistique secteurs
+                                                   Assurances                                     gros)                        re                                                     techniques
+                                                                                                                                              IAA)           Com
+
+                    Logiciel de facturation           59%            54%            81%           80%          58%            68%            86%             77%           71%          73%          75%        43%        72%
+                    Logiciel de gestion
+                                                      77%            63%            71%           76%          58%            64%             81%            77%           67%          74%          72%        63%        71%
+                    comptable
+
+                    Logiciel de caisse                18%            12%            9%            57%          78%            62%             14%             8%           21%           10%         13%         31%       31%
+  Solutions de
+gestion : 90% (+2 Logiciel de gestion multi-
+      pts)        usages, progiiciel de               27%             9%            10%           18%          27%            10%            20%             41%           33%          20%          23%         21%       22%
+                    gestion intégrée
+
+                    Solution de gestion liée au
+                                                      21%            11%            18%           19%          18%            9%             22%             27%           16%          24%          20%         12%       18%
+                    compte bancaire
+
+                    Terminal de paiement
+                                                      22%            11%            6%            69%          84%            67%             15%             6%           27%           13%         14%        36%        35%
+                    électronique classique fixe
+
+  Solutions de Solution de paiement en                27%            22%            16%           31%          39%            25%             19%            28%           23%           18%         16%        30%        26%
+ paiement : 51% ligne
+     (+1 pt)    Terminal de paiement
+                    associé à un smartphone           5%             14%            5%            17%          25%            27%             9%              8%           12%           5%          12%        24%        13%
+                    ou une tablette
+
+                    Solutions d'échange de
+                                                      20%             7%            10%           16%          10%            10%             21%            27%           13%           17%         17%         6%        15%
+                    données, d'interfaçage
+    Solutions
+transverses : 16% Technologies immersives
+     ( -1 pt)     (réalité virtuelle ou               2%              1%            3%            3%            3%             1%             3%              4%            3%           3%           2%         2%         3%
+                    augmentée)
+
+
+                                                                                                                                                                           Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                                                           Direction générale des Entreprises - Baromètre France Num 2026                                                                                              43
+         7. Equipement en solutions : variations par secteur.
+                                                                                                                                                Industrie et      Nouvelles
+                                                        Activités                                  Commerce                                                                                   Services
+                                                                                     Bâtiment /                Hébergement       Industrie      fabrication     technologies / Services à                   Transport / Autres
+                                                      financières /   Agriculture                   (détail et                                                                              spécialisés /                       Moyenne
+                                                                                    Construction               / Restauration agroalimentaire artisanale (hors Information / la personne                    Logistique secteurs
+                                                       Assurances                                     gros)                                                                                 techniques
+                                                                                                                                                    IAA)       Communication
+
+                      Messagerie instantanée              69%            55%           52%            59%          49%            42%             59%             79%            65%            68%           60%       65%      60%
+
+                      Plateforme d'échange de
+                                                          55%            37%           49%            49%          50%            41%             56%             80%            62%            65%           49%       60%      56%
+                      documents en ligne
+
+    Solutions         Solution de collaboration
+                                                          55%            17%           25%            36%          21%            23%             49%             69%            45%            53%           32%       31%      39%
+ collaboratives :     professionnelle
+  79% (-2 pts)
+                      Solution de signature
+                                                          57%            25%           38%            31%          26%            20%             40%             50%            34%            51%           35%       20%      35%
+                      électronique
+
+                      Intranet et réseau social
+                                                          44%            11%           20%            31%          20%            18%             31%             39%            35%            29%           28%       21%      28%
+                      d'entreprise
+
+                      Solution de gestion de
+                      commandes clients et/ou             16%            14%            17%           45%          14%            32%             50%             20%            10%            14%           25%       11%      24%
+                      des expéditions
+
+
+   Solutions de Solution d'achat,
+                    d'approvisionnement et/ou de          17%            19%            13%           52%          18%            29%             42%              11%           10%            11%           13%       13%      23%
+   gestion de la gestion des stocks
+ production, des
+  achats et de la Solution de gestion de
+logistique : 38% (- production ou de                      20%            19%            12%           19%          14%            27%             38%             20%            10%            16%           17%       8%       17%
+                    maintenance
+       1 pt)
+                      Solution de conception, de
+                      modélisation, d'impression 3D       6%             2%             10%           6%           2%              4%             32%              12%           7%             11%            2%       4%       8%
+
+                      Solution d'automatisation de
+                      la production / robots              5%             11%            3%            3%           2%             10%             19%              6%            2%             5%             4%       2%       5%
+
+
+
+                                                                                                                                                                                Base : échantillon total, soit 9 655 répondants
+
+
+ 23/09/2026                                                               Direction générale des Entreprises - Baromètre France Num 2026                                                                                               44
+    7. Equipement en solutions : variations par taille.
+                                                                                                                                   de 20 à 49
+                                                             0 salarié   de 1 à 4 salariés de 5 à 9 salariés de 10 à 19 salariés                de 50 à 249 salariés   Moyenne
+                                                                                                                                    salariés
+                         Logiciel de facturation               66%             67%               79%                86%              90%                93%               72%
+                         Logiciel de gestion
+                                                               63%             66%               75%                85%               91%               94%               71%
+                         comptable
+                          Logiciel de caisse                   28%             31%               38%                33%              24%                20%               31%
+   Solutions de gestion :
+       90% (+2 pts)       Logiciel de gestion multi-
+                          usages, progiciel de gestion         15%             17%               27%                38%              52%                48%               22%
+                          intégrée
+                         Solution de gestion liée au
+                                                               22%             16%               17%                20%              23%                35%               18%
+                         compte bancaire
+                         Terminal de paiement
+                                                               30%             36%               43%                35%              24%                24%               35%
+                         électronique classique fixe
+       Solutions de      Solution de paiement en
+                                                               27%             24%               28%                27%              32%                31%               26%
+        paiement :       ligne
+       51% (+1 pt)
+                         Terminal de paiement
+                         associé à un smartphone ou            16%             14%               12%                11%               10%               12%               13%
+                         une tablette
+                         Solutions d'échange de
+                                                               10%             11%               19%                21%              34%                41%               15%
+                         données, d'interfaçage
+   Solutions transverses :
+         16% ( -1 pt)      Technologies immersives
+                           (réalisté virtuelle ou              4%              3%                2%                 2%                3%                6%                 3%
+                           augmentée)
+
+
+
+                                                                                                                                            Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                                               Direction générale des Entreprises - Baromètre France Num 2026                                                                 45
+    7. Equipement en solutions : variation par taille.
+                                                                                 de 1 à 4                       de 10 à 19   de 20 à 49        de 50 à 249
+                                                                     0 salarié              de 5 à 9 salariés                                                     Moyenne
+                                                                                 salariés                        salariés     salariés           salariés
+                            Messagerie instantanée                     63%         56%            63%              69%          73%                80%               60%
+
+                            Plateforme d'échange de documents
+                                                                       54%         52%            59%              66%          66%                79%              56%
+                            en ligne
+
+                            Solution de collaboration
+   Solutions collaboratives professionnelle                            34%         33%            41%              53%          65%                82%              39%
+         : 79% (-2 pts)
+                            Solution de signature électronique         36%         29%            39%              47%          52%                64%              35%
+
+
+                            Intranet et réseau social d'entreprise     20%         22%            33%              47%          55%                67%              28%
+
+
+                            Solution de gestion de commandes
+                                                                       15%         19%            31%              38%          43%                46%              24%
+                            clients et/ou des expéditions
+
+                              Solution d'achat,
+    Solutions de gestion de d'approvisionnement et/ou de               18%         19%            30%              33%          42%                40%              23%
+      la production, des      gestion des stocks
+   achats et de la logistique Solution de gestion de production ou
+          : 38% (-1 pt)                                                14%         11%            21%              32%          39%                44%               17%
+                              de maintenance
+                            Solution de conception, de
+                                                                        9%         7%              8%              12%          14%                16%               8%
+                            modélisation, d'impression 3D
+                            Solution d'automatisation de la
+                                                                        6%         4%              5%              8%           9%                 14%               5%
+                            production / robots
+
+
+
+                                                                                                                                      Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                                              Direction générale des Entreprises - Baromètre France Num 2026                                                            46
+    7. Gestion et pilotage. Facturation électronique
+    En mars/avril 2026, 70 % des TPE PME déclarent avoir un logiciel compatible avec la nouvelle réforme de la facturation
+    électronique.
+
+
+                   Votre logiciel comptable / de facturation / de caisse est-il compatible avec les
+                 obligations liées à la réforme de la facturation électronique en septembre 2026 ?*
+
+
+         Je ne sais pas,                                               Cette proportion de 70% varie avec :
+              19%
+                                                                         • Le secteur : Services spécialisés techniques 78%,Industrie et fabrication
+                                                          Oui, 70%         artisanale 76%, Numérique 76% / Services à la personne 60%
+                                                                         • La taille des entreprises : 20 à 49 salariés 77%, 10 à 19 sal. 74%
+                                                                         • L'âge du dirigeant : 31 à 40 ans 76% / 61 à 70 ans 61%, >71 ans 43%
+                                                                         • Le niveau de formation du dirigeant : <Bac 66%
+    Non, 11%                                                             • Le type de clients : BtoB 76% / BtoC 63%
+                                                                         • La connaissance de France Num : Oui 75%
+
+
+
+
+                    (*nouvelle question en 2026)
+                                                                          Base : entreprises équipées d'un logiciel comptable, de facturation ou de caisse, soit 8 601 répondants
+
+
+23/09/2026                                         Direction générale des Entreprises - Baromètre France Num 2026                                                                   47
+      7. Gestion et pilotage. Facturation électronique
+      Les TPE PME recourent en priorité à l'expert-comptable (64 %) et à l'éditeur de logiciel (27 %) pour les
+      accompagner dans la mise en œuvre de cette nouvelle réforme.
+            Par qui êtes-vous accompagné (ou avez-vous été accompagné)
+                 dans le cadre de cette réforme ?* (plusieurs réponses possibles)
+
+          Par un expert comptable                                    64%
+                                                                                    Cette proportion de 64% varie avec :
+          Par un éditeur de logiciel                 27%
+                                                                                        • Le secteur : Hébergement-Restauration 73%, Agriculture 70%, Commerce (détail
+                      Par la banque          9%                                           et gros) 69%, Bâtiment-Construction 69% / Industrie et fabrication artisanale
+Par une organisation professonnelle      4%
+                                                                                          59%, Numérique 59%, Services à la personne 53%
+                                                                                        • La taille des entreprises : 1 à 4 salariés 68% / 0 salarié 58%, 20 à 49 sal. 45%, 50 à
+       Par la CCI / CMA / Chambre…      1%                                                249 sal. 43%
+                                                                                        • L'âge du dirigeant : 31 à 40 ans 67% / 61 à 70 ans 60%, <30 ans 58%, >71 ans
+      Par l'administration publique     1%
+                                                                                          46%
+Par un autre prestataire de servcies     5%                                             • Le niveau de formation du dirigeant : <Bac 72%, Bac 68% / >Bac+3 60%
+    Par un autre accompagnement         3%
+
+Personne, je me suis débrouillé tout…    5%
+
+    Personne, je n'ai pas entamé de…          10%
+
+  Je ne suis pas au courant de cette…    4%
+
+                   Autres réponses            10%
+                 (sans autres
+                 précisions)       0%          20%     40%     60%         80%   100%
+
+                          (*nouvelle question en 2026)                                                                            Base : échantillon total, soit 9 655 répondants
+
+23/09/2026                                                 Direction générale des Entreprises - Baromètre France Num 2026                                                           48
+    7. Gestion et pilotage. Solutions pour exploiter les données
+    Au global, 77 % des TPE PME exploitent leurs données pour piloter l'activité de leur entreprise. Les logiciels métiers
+    constituent le plus souvent la solution la plus utilisée. L'IA n'est pas identifiée comme une solution d'exploitation
+    des données.
+
+                                     Exploitation
+                                                                      Solution utilisée pour l'exploitation
+                                     des données
+
+                                                                                            Logiciel
+                                                    Logiciel métier                        spécialisé
+                                         Oui                            Tableur                               IA
+                                                      ERP/CRM                             d’analyse de
+                                                                                            données
+
+             Au global                   77%             67%              58%                  24%            6%
+             Comptabilité/finances       65%             38%               25%                  11%           2%
+             Clients/Ventes              54%             35%               17%                  7%            1%
+             RH / Paie                   41%             23%               16%                  7%            1%
+             Fournisseurs / Achats       39%             24%               15%                  5%            1%
+                                                                                                                   Base : utilisateurs des données en :
+             Tableau de bord             31%             12%               19%                  5%            1%   • Comptabilité/finances, soit 6 815 répondants
+             transverse
+                                                                                                                   • Clients/ventes, soit 5 510 répondants
+             Gestion de production       22%             13%               9%                   3%            1%   • RH/Paie, soit 4 671 répondants
+                                                                                                                   • Fournisseurs/Achats, soit 4 145 répondants
+             Catalogue de                20%             12%               7%                   3%            1%   • Tableau de bord transverse, soit 3 456 répondants
+             produits/services
+                                                                                                                   • Gestion/Production, soit 2 518 répondants
+                                                                                                                   • Catalogue de produits/Services, soit 1 979 répondants
+
+
+
+
+23/09/2026                                     Direction générale des Entreprises - Baromètre France Num 2026                                                     49
+    7. Gestion et pilotage. Types de données exploitées par l'entreprise
+    Les données issues de la comptabilité/finances (65%, +1 point) et celles provenant des clients/ventes (54%, +1
+    point) figurent parmi les données plus exploitées pour le pilotage stratégique et opérationnel de l’entreprise.
+
+                  Exploitez-vous les données suivantes de votre entreprise pour piloter l'activité ?
+                                                  (Réponse Oui)
+
+         Comptabilité/finances                                       65%     +1 pt
+
+                                                                                       Cette proportion de 65% varie avec :
+                Clients/Ventes                                 54%           +1 pt
+                                                                                        • Le secteur : Industrie et fabrication artisanale 75%, Numérique 72%, Activités
+                                                                             +1 pt
+                                                                                          financières 70%, Services spécialisés techniques 70% / Agriculture 58%, IAA 56%,
+                       RH/Paie                           41%
+                                                                                          Hébergement-Restauration 53%
+                                                                                        • La taille des entreprises : 50 à 249 salariés 93%, 20 à 49 sal. 92%, 10 à 19 sal. 83%,
+           Fournisseurs/Achats                       39%                     +1 pt
+                                                                                          5 à 9 sal. 72% / 1 à 4 salariés 58%, 0 sal. 58%
+                                                                                        • L'âge du dirigeant : 31 à 40 ans 72%, 41 à 50 ans 69% / 51 à 60 ans 61%, 61 à 70
+                                                                             +1 pt
+    Tableau de bord transverse                     31%                                    ans 59%, >71 ans 59%
+                                                                                        • Le niveau de formation du dirigeant : >Bac+3 74% / Bac 53%, <Bac 43%
+        Gestion de production                22%                             +1 pt      • Le type de clients : BtoB 72% / BtoC 56%
+                                                                                        • La connaissance de France Num : Oui 75%
+ Catalogue de produits/services          20%                               stable
+
+                                  0%   20%         40%         60%     80%      100%
+
+
+
+
+                                                                                                                                   Base : échantillon total, soit 9 655 répondants
+
+23/09/2026                                                 Direction générale des Entreprises - Baromètre France Num 2026                                                            50
+           7. Gestion et pilotage. Connexion internet
+           La fibre optique (+14 points comparé à 2024) et le réseau mobile (stable) sont les deux moyens de connexion les
+           plus présents en entreprise. L'ADSL/VDSL/SDSL est en train de disparaitre au profit de la fibre optique.
+
+
+
+               Quel est le type de connexion internet
+               pour travailler dans votre entreprise ?*
+
+
+                                                                                                 Cette proportion de 87% varie avec :
+                   Fibre optique                                        87%     +14 pts / 2024
+                                                                                                  • Le secteur : Numérique 95%, Services spécialisés-techniques 93%,
+                                                                                                    Services financiers 92% / Services à la personne 82%, Agriculture 73%
+  Réseau mobile (4G/5G mobile)                                          85%                       • La taille : 50 à 249 salariés 92%, 20 à 49 sal. 92%, 5 à 9 sal. 91% / 0
+                                                                                Stable / 2024
+                                                                                                    salarié 80%
+                                                                                                  • L'âge du dirigeant : >70 ans 78%
+          ADSL (ou VDSL / SDSL)                     25%                         -18 pts / 2024    • Le niveau de formation du dirigeant : <Bac 83%, Bac 82%
+                                                                                                  • Assez peu en fonction de la zone : Zone urbaine 88% / Zone rurale 85%
+
+Boucle locale radio ou 4G/5G fixe         8%
+
+
+
+                        Satellite        4%
+
+
+                                    0%        20%     40%   60%   80%    100%
+
+                             (* question non posée en 2025)                                                                             Base : échantillon total, soit 9 655 répondants
+
+
+    23/09/2026                                                Direction générale des Entreprises - Baromètre France Num 2026                                                     51
+             8. Intelligence artificielle
+
+
+
+
+23/09/2026        Direction générale des Entreprises - Baromètre France Num 2026   52
+   8. Intelligence artificielle. TPE PME utilisatrices
+   39 % des TPE PME utilisent des solutions d’intelligence artificielle soit trois fois plus qu’en 2024
+   (+26 points). Ce taux est de 53 % pour les PME.
+
+
+
+                           Utilisez-vous des outils d’Intelligence Artificielle
+                       au sein de votre entreprise, à des fins professionnelles ?
+
+
+                                                                                     TPE 37%
+                                                                                     PME 53%
+
+
+                                                                TPE 24%
+                                                                PME 34%
+                                                                             39%
+                                                  TPE 12%
+                                TPE 4%            PME 16%     26%
+                                PME 6%         13%
+                              5%
+                              2023              2024           2025           2026
+
+
+                                                                                                      Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                           Direction générale des Entreprises - Baromètre France Num 2026                                               53
+        8. Intelligence artificielle. Types d’usage
+        L’usage de l’IA est surtout tiré par les solutions d’IA générative pour produire du texte ou des images (34%, + 12
+        points), ainsi que par le recours aux assistants conversationnels (chatbot) (23%, +9 points).
+
+Utilisez-vous des outils d’Intelligence Artificielle
+      au sein de votre entreprise, à des fins
+                professionnelles ?
+                                                                          TPE       PME         Cette proportion de 39% varie avec :
+   Utilisation des outils d'IA au
+                                                       39%    +13 pts     37%       53%           • Le secteur : Numérique 70%, Services spécialisés techniques 56%, Activités
+     sein de l'entreprise: Oui
+                                                                                                    financières 46% / Bâtiment-Construction 29%, IAA 27%, Transport-
+         Types d'outils utilisés :                                                                  Logistique 26%, Agriculture 18%
+                                                                                                  • La taille : 50-249 salariés 64%, 20-49 sal. 58%, 10-19 sal. 47%, 5-9 sal. 44% / 1-
+Génération de texte, de voix ou                               +12 pts                               4 salariés 34%
+                                                     34%                  34%       35%
+          d'images                                                                                • L'âge du dirigeant : <30 ans 61%, 31-40 ans 49% / 51-60 ans 36%, 61-70 ans
+                                                                                                    31%, > 71 ans 26%
+  Chatbot, assistant, recherche                               +9 pts
+                                                 23%                      22%       25%           • Le niveau de formation du dirigeant : >Bac+3 52% / Bac 25%, <Bac 19%
+        d'informations
+                                                                                                  • Le type de clients : BtoB 47% / BtoC 31%
+      Analyse, classification de                                                                  • La connaissance de France Num : Oui 50%
+                                               13%            +7 pts      12%       16%
+            documents
+
+Analyse de données, prévision,
+                                           11%                +6 pts      10%       12%
+ optimisation des ressources
+
+    Automatisation des tâches              9%                 +4 pts      8%        12%
+
+    Contrôle qualité, détection           4%                  +3 pts      4%        5%
+
+                                     0%    20%       40%     60%   80%   100%                                                                  Base : échantillon total, soit 9 655 répondants
+
+
+   23/09/2026                                                       Direction générale des Entreprises - Baromètre France Num 2026                                                           54
+      8. Intelligence artificielle. Solutions payantes
+      Parmi les TPE PME utilisant l’IA, 46% utilisent des solutions payantes.
+
+
+       Utilisez-vous principalement des solutions
+                         d'IA ? *
+
+         Gratuites                             54%
+
+
+
+                                                                       Cette proportion de 46% varie avec :
+Payantes (licences,                                                     • Le secteur : Numérique 71%, Services spécialisés 55% , Activités financières 51%, Industrie et
+                              18%
+  abonnements)
+                                                     46% utilisent        fabrication artisanale 50% / Hébergement-Restauration 38%, Transport-Logistique
+                                                     des solutions        38%, Services à la personne 36%, Bâtiment-Construction 32%, Agriculture 18%
+                                                     payantes d'IA      • La taille : 50 à 249 salariés 62%, 20 à 49 sal. 60%, 10 à 19 sal. 55% / 0 salarié 43%, 1 à 4
+                                                                          sal. 43%
+          Les deux                  28%                                 • L'âge du dirigeant : 31 à 40 ans 50% / 61 à 70 ans 42%, > 71 ans 33%
+                                                                        • Le niveau de formation du dirigeant : >Bac+3 53% / Bac+2+3 41%, Bac 36%, <Bac 34%
+                                                                        • Le type de clients : BtoB 56% / Mixte 42%, BtoC 38%
+                      0%    20%       40%      60%   80%    100%        • La connaissance de France Num : Oui 58% / Non 42%
+
+
+
+                      (*nouvelle question en
+                      2026)
+
+                                                                                                           Base : entreprises utilisant des outils d'IA, soit 4 049 répondants
+
+
+ 23/09/2026                                          Direction générale des Entreprises - Baromètre France Num 2026                                                          55
+      8. Intelligence artificielle. Compétences
+      Parmi les entreprises utilisant l’IA, un peu plus d’une sur deux (52 %) déclare disposer de compétences en
+      intelligence artificielle, essentiellement en interne (42 %). 18 % cherchent à en acquérir (formation,
+      recrutement en interne, prestataire externe).
+
+         Votre entreprise dispose-t-elle de compétences en IA ? *
+
+Oui, en interne (dirigeants, salariés,                                                    Cette proportion de 42% varie avec :
+                                                                42%
+       apprentis, stagiaires)                                                               • Le secteur : Numérique 64%, Industrie et fabrication artisanale 46% / Services
+                                                                         Oui à                à la personne 37%, Transport-Logistique 35%, Agriculture 34%, Bâtiment-
+    Oui, en externe (prestataires …)          3%                                              Construction 33%, IAA 30%
+                                                                         52%                • La taille : 10 à 19 salariés 48%
+       Oui, en interne et en externe
+                                                                                            • L'âge du dirigeant : <30 ans 58%, 71 ans 55%/ 31 à 40 ans 38%
+                                               7%
+                                                                                            • Le niveau de formation du dirigeant : >Bac+3 46%/ Bac+2+3 38%
+                                                                                            • Le type de clients : BtoB 48% / BtoC 37%
+   Non, mais je suis en train de me
+   former ou former mes salariés
+                                                    15%                                     • La connaissance de France Num : Oui 50%
+
+  Non, mais je recherche un ou des                                       En cours
+                                              2%
+           prestataire(s)                                                à 18%
+      Non, mais je suis en cours de
+                                              1%
+             recrutement
+
+Non et je n’ai pas de projet pour en                                     Non à
+                                                          30%
+              acquérir                                                   30%
+                                         0%        20%    40%      60%   80%     100%
+
+            (*nouvelle question en 2026)                                                                                    Base : entreprises utilisant des outils d'IA, soit 4
+                                                                                                                            049 répondants
+ 23/09/2026                                                      Direction générale des Entreprises - Baromètre France Num 2026                                                    56
+       8. Intelligence artificielle. Perception de l’impact
+       Parmi les entreprises utilisant l’IA, 2 entreprises sur 3 (67 %) considèrent que l'IA a un impact positif sur leur
+       entreprise. Ce taux passe à 84 % pour celles utilisant des solutions d'IA payantes.
+
+       Dans quelle mesure, êtes-vous d'accord avec cette phrase
+            "L'IA a un impact positif sur mon entreprise" ? *
+                                                                       Cette proportion de 26% varie avec :
+                                                                        • Le secteur : Numérique 45%, Activités financières 30%, Services spécialisés
+     Ni en accord
+                                                                          techniques 29% / Transport-Logistique 17%, Bâtiment-Construction 15%, IAA 15%,
+         ni en                                    Tout à fait             IAA 12%, Agriculture 11%
+     désaccord ,                                  d’accord ,
+         29%
+                                                                        • La taille : 50 à 249 salariés 32%
+                                                     26%                • L'âge du dirigeant : <31 à 40 ans 32% / 61 à 70 ans 22%
+                                                                        • Le niveau de formation du dirigeant : >Bac+3 30% / <Bac 21%, Bac 15%
+                                                                        • Le type de clients : BtoB 32% / BtoC 21%
+  Pas d’accord                                                          • La connaissance de France Num : Oui 33%
+  du tout , 1%
+                                                                 67%
+
+
+
+  Plutôt pas                                                                  Cette proportion de 67%, varie avec :
+d’accord , 3%                                       Plutôt
+                                                d’accord , 41%                -  Utilisation de solutions d’IA payantes : 84%
+                                                                              -  Utilisation de solutions d’IA gratuites : 53%
+
+
+                 (*nouvelle question en 2026)
+                                                                                                     Base : entreprises utilisant des outils d'IA, soit 4 049 répondants
+
+
+  23/09/2026                                      Direction générale des Entreprises - Baromètre France Num 2026                                                       57
+    8. Intelligence artificielle. Dépenses
+    Les dépenses engagées pour l'IA sont consacrées majoritairement à des abonnements et
+    licences (43%).
+
+         Avez-vous engagé des dépenses
+         pour l'Intelligence Artificielle ? *
+                     (plusieurs réponses possibles pour le oui)
+
+
+ Oui pour des abonnements / licences                              43%
+                                                                                   Cette proportion de 43% varie avec :
+                                                                                       • Le secteur : Numérique 69%, Services spécialisés-techniques 49%, Activités
+            Oui pour de la formation                12%                                  financières 47% / Services à la personne 36%, IAA 33%, Bâtiment-Construction 31%,
+                                                                                         Hébergement-Restauration 28%, Transport-Logistique 27%, Agriculture 18%
+       Oui pour des développements                                                     • La taille : 50 à 249 salariés 56%, 20 à 49 sal. 55%, 10 à 19 sal. 50% / 1 à 4 salariés 40%,
+                                                8%                                       0 sal. 40%
+                spécifiques
+                                                                                       • L'âge du dirigeant : <30 ans 39%, 61 à 70 ans 39%, > 71 ans 30%
+                                                                                       • Le niveau de formation du dirigeant : >Bac+3 50% / Bac+2+3 35%, Bac 31%, <Bac 32%
+   Oui pour des conseils / prestations         4%                                      • Le type de clients : BtoB 53% / Mixte 38%, BtoC 34%
+                                                                                       • La connaissance de France Num : Oui 54% / Non 39%
+    Non, je n'utilise que des solutions
+                                                                    50%
+                 gratuites
+
+                                          0%        20%     40%     60%   80%   100%
+
+
+
+                 (*nouvelle question en 2026)                                                                             Base : entreprises utilisant des outils d'IA, soit 4 049 répondants
+
+
+
+23/09/2026                                                         Direction générale des Entreprises - Baromètre France Num 2026                                                               58
+             9. Cybersécurité
+
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   59
+     9. Cybersécurité. Perception des menaces
+     En 2026, la peur de la perte de données ou du piratage reste stable et concerne toujours un dirigeant sur deux
+     (+16 points en 7 ans).
+
+
+                                     J'ai peur de perdre ou de me faire pirater des données
+                                                   quand j'utilise le numérique
+
+
+                       100%
+
+
+
+                        80%
+
+
+
+                        60%
+
+
+
+                        40%
+
+
+                                                              48%      49%       52%          52%
+                        20%               44%       44%
+                              36%
+
+
+                         0%
+                              2020        2021      2022     2023      2024      2025         2026
+
+
+                                                                                                        Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                             Direction générale des Entreprises - Baromètre France Num 2026                                                60
+   9. Cybersécurité. Perception des menaces
+   La peur de se faire pirater ou de perdre des données est très largement partagée par toutes les entreprises, à
+   l'exception de celles du secteur Numérique.
+
+    J’ai peur de perdre ou de me faire pirater des données
+                  quand j'utilise le numérique
+                                                                      Cette proportion de 20% varie avec :
+         Ni en accord ni                                               • Le secteur : Agriculture 31%, Transport-Logistique 25%,
+         en désaccord,                                                   Bâtiment-Construction 24% / Numérique 9%
+              24%                                Tout à fait           • La taille : 10 à 19 salariés 14%
+             -1 pt                             d'accord, 20%           • Le niveau de formation : <Bac 35%, Bac 26% / Bac+2+3 17%,
+                                                                         >Bac+3 15%
+                                                  +1 pt
+
+
+
+
+    Pas du tout
+   d'accord, 8%
+                                                                52%
+     stable
+
+
+       Plutôt pas                                Plutôt
+     d'accord, 16%                           d'accord, 32%
+         stable                                stable
+
+                                                                                                    Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                        Direction générale des Entreprises - Baromètre France Num 2026                                                 61
+            9. Cybersécurité. Solutions mises en place
+            84 % des TPE PME déclarent disposer d’une solution de cybersécurité, notamment un antivirus et une sauvegarde
+            des données à l’extérieur. Près de la moitié des entreprises ont mis en place une authentification multi facteurs
+            (+3 pts).
+
+
+                 Mise en place de mesures                                                                                                         Types de mesure
+                     de cybersécurité                                                                                                             de cybersécurité
+                                                                                                                                 Antivirus                                                 95% -1 pt
+
+100%                                                                             Sauvegarde des données à l'extérieur (y compris le cloud)                                           81%          -1 pt
+                                                                                     Mesures et solutions de protection des locaux et des…                                  52%                   -5 pts
+80%                                                                                                        Authentification multifacteurs                                  47%                    +3 pts
+                                                                                                 Formation, sensibilisation de vos équipes                           39%                          stable
+60%
+                                                                                        Présence d'un référent sécurité informatique dans…                         32%                            stable
+
+40%                               81%               82%       84%     84%            Souscription à une assurance contre les incidents de…                     28%                                +2 pts
+          77%         76%
+                                          61%                                          Formalisation des mesures de sécurité et de reprise…                  22%                                  stable
+20%                                                                                       Authentification par une méthode biométrique                       22%                                  +1 pt
+                                                                                                               Autres mesures de sécurité         5%                                              +1 pt
+ 0%
+          2020        2021       2022    2023*      2024      2025    2026                                                                   0%        20%         40%       60%   80%     100%
+
+
+
+
+                  Base : échantillon total, soit 9 655 répondants                                                         Base : entreprises ayant une solution de cybersécurité, soit 8 285 répondants
+       (*posée différemment en 2023)
+
+
+       23/09/2026                                               Direction générale des Entreprises - Baromètre France Num 2026                                                                     62
+     9. Cybersécurité. Incidents
+     39 % des TPE PME ont déjà été confrontées à au moins un incident de cybersécurité au cours des douze
+     derniers mois. Les deux incidents les plus cités sont le hameçonnage/phishing (20 %) et les virus/logiciels
+     malveillants (9 %).
+
+    Avez-vous été confronté, au cours des 12 derniers mois, à des
+incidents de cybersécurité, avec un impact sur votre entreprise, tels
+                              que …. ?*
+      Hameçonnage / Phishing (tromperie pour obtenir des informations…                                      20%     -1 pt         Cette proportion de 20% varie
+                                              Virus / logiciels malveillants                   9%                   -7 pts         • La taille : 20 à 49 salariés 32% / 0 salarié 17%
+    Attaques de serveurs (attaques par déni de service / DDoS, attaques…                 3%
+                                                                                                                                   • L'âge du dirigeant : <30 ans 14%
+
+                                               Usurpation de site internet           2%
+
+          Ingénierie sociale (manipulation psychologique pour inciter les…           2%
+
+ Violations de données (accès non autorisé à des informations sensibles)             2%
+
+    Rançongiciel (logiciel malveillant qui chiffre les données de la victime…       1%
+
+   Fuites de données internes (divulgation accidentelle ou intentionnelle…          1%
+
+                                  Exploitation de vulnérabilités logicielles        1%
+
+                                                                    Autres           2%
+
+                                                                               0%        5%   10%   15%   20%     25%       30%
+
+
+  plusieurs réponses possibles
+                                                      (* question posée différemment en                                                            Base : échantillon total, soit 9 655 répondants
+                                                      2025)
+23/09/2026                                                             Direction générale des Entreprises - Baromètre France Num 2026                                                          63
+    9. Cybersécurité. Résolution des incidents
+    Dans 7 cas sur 10, la TPE PME résout les incidents de cybersécurité en interne.
+
+
+ Quand votre entreprise a été confrontée à des incidents,
+    comment ont-ils été principalement résolus …. ? *
+
+        Avec un
+    organisme public
+    (ANSSI, CSIRT, C
+                                                                                Cette proportion de 68% varie avec :
+    ybermalveillance                                                              • Le secteur : Numérique 84%, Hébergement-Restauration 74% /
+    .gouv.fr, 17Cyber
+                                                                                    Industrie et fabrication artisanale 61%, Services spécialisés-
+       Police) , 4%
+                                                                                    techniques 58%, Activités financières 56%
+                                                          En interne , 68%        • La taille : 50 à 249 salariés 76%, 0 sal. 73% / 10 à 19 salariés 64%, 20
+                                                                                    à 49 sal. 56%
+            Avec un                                                               • L'âge du dirigeant : 31 à 40 ans 75%, 61 à 70 ans 74%, > 71 ans 74% /
+          prestataire                                                               51 à 60 ans 62%, <30 ans 59%
+       externe (assistan                                                          • Le niveau de formation du dirigeant : <Bac 62%
+         ce technique,                                                            • Le type de clients : BtoC 64%
+            expert,                                                               • La connaissance de France Num : Oui 64%
+        assureur) , 28%
+
+
+
+
+                           (*nouvelle question en 2026)
+                                                                                                  Base : entreprises ayant eu un incident de cybersécurité, soit 3 733 répondants
+
+
+23/09/2026                                        Direction générale des Entreprises - Baromètre France Num 2026                                                            64
+             10. Sobriété numérique
+
+
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   65
+    10. Sobriété numérique. Types d’action
+    64 % (-8 pts) des entreprises réalisent au moins une action en faveur de la sobriété numérique.
+    Le recyclage des équipements varie beaucoup selon la taille de l’entreprise et l'âge du dirigeant.
+
+
+      Réalisez-vous les actions suivantes en faveur de la
+   sobriété numérique dans votre activité professionnelle ?
+                                        (réponse oui)
+
+
+
+
+                                                                                           Cette proportion de 51% varie avec :
+         Recyclage des équipements                            51%     -2 pts
+                                                                                             • Le secteur : Numérique 62%, Services à la personne 55% /
+                                                                                               Bâtiment-Construction 44%, Transport-Logistique 44%,
+      Réduction de la consommation                                                             Agriculture 43%
+                                                        38%           -20 pts                • La taille des entreprises : 50 à 249 salariés 69%, 20 à 49 sal. 64%,
+              énergétique
+                                                                                               10 à 19 sal. 57% / 0 salarié 46%
+                                                                                             • L'âge du dirigeant : <30 ans 61%, 41 à 50 ans 56%, 31 à 40 ans
+     Achat de matériel reconditionné              26%                     -1 pt                55% / 61 à 70 ans 46%, >71 ans 36%
+                                                                                             • Le niveau de formation du dirigeant : >Bac+3 56%, Bac+2+3 60%
+                                                                                               / Bac 43%, <Bac 34%
+         Éco conception de solutions
+                numériques
+                                              18%                     -2 pts
+
+
+                                       0%   20%     40%       60%   80%    100%
+
+
+                                                                                                                               Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                                              Direction générale des Entreprises - Baromètre France Num 2026                                                   66
+    10. Sobriété numérique. Intentions de faire
+    Chacune des 4 actions réalisées en faveur de la sobriété numérique a baissé par rapport à l'année
+    précédente, notamment la réduction de la consommation énergétique (-20 points). En 2026, le recyclage
+    devient l'action la plus réalisée devant la réduction de la consommation énergétique (51% contre 38%).
+
+        Réalisez-vous les actions suivantes en faveur de la sobriété numérique dans votre activité professionnelle ?
+
+
+                              Recyclage des équipements                        51%                            19%                   30%
+
+
+
+
+                Réduction de la consommation énergétique                 38%                         24%                      38%
+
+
+
+
+                          Achat de matériel reconditionné          26%                 20%                              54%
+
+
+                                                                   stable
+                  Éco conception de solutions numériques         18%                 26%                               56%
+
+
+
+                                                            0%           20%                 40%             60%              80%         100%
+
+                                Oui       Non, mais je pense en mettre en œuvre            Non, et je ne pense pas en mettre en œuvre
+
+
+
+                                                                                                                                           Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                                     Direction générale des Entreprises - Baromètre France Num 2026                                                                        67
+             11. Souveraineté numérique
+
+
+
+
+23/09/2026       Direction générale des Entreprises - Baromètre France Num 2026   68
+          11. Souveraineté numérique. Fournisseurs de proximité
+          79% des TPE PME déclarent privilégier un prestataire français pour les services, dont 45% un prestataire de
+          proximité. Pour les logiciels et le matériel, ces proportions sont inférieures.
+
+
+                                Parmi les acquisitions suivantes, privilégiez-vous un prestataire pour les ... ?
+
+                      Services                                                                  Logiciels                                                                Matériel
+
+
+
+                 Local                          45%                                   Local           19%                                                  Local               30%
+
+                                                        79%                                                               61%                                                                  59%
+  Français (hors local)                   34%          -2 pts          Français (hors local)                      42%     -4 pts            Français (hors local)              29%
+
+
+             Européen          5%                                                Européen           11%                                                Européen          11%
+
+
+Ce n'est pas un critère             16%                             Ce n'est pas un critère               28%                             Ce n'est pas un critère              30%
+
+
+                          0%    20%       40%    60%   80%   100%                              0%   20%     40%     60%   80%      100%                             0%   20%   40%    60%     80%    100%
+
+
+
+
+                                                                                                                                                          Base : échantillon total, soit 9 655 répondants
+
+
+    23/09/2026                                                      Direction générale des Entreprises - Baromètre France Num 2026                                                                   69
+             12. Dépenses et projets
+             numériques
+
+
+23/09/2026       Direction générale des Entreprises - Baromètre France Num 2026   70
+     12. Dépenses et projets numériques – Dépenses 2025
+     En 2025, 67 % des TPE PME ont consacré un budget au numérique (-8 pts).
+
+
+
+En 2025, quel budget annuel avez-vous consacré au numérique ?
+     (matériel et logiciels, hors formation et recrutements)
+
+
+  Plus de 5000 euros        13%
+
+                                                > 1 000 € : 38%       Cette proportion de 33% varie avec :
+De 2000 à 5000 euros        13%                        -4 pts
+                                                                        • Le secteur : Transport-Logistique 45%, IAA 45%, Bâtiment-Construction
+                                                                          44%, Agriculture 40%, Hébergement-Restauration 38% / Industrie et
+De 1000 à 2000 euros        12%
+                                                                          fabrication artisanale 28%, Services à la personne 28%, Services
+                                                                          spécialisés techniques 27%, Numérique 16%
+ De 500 à 1000 euros        13%                  < 1 000 € : 29%        • La taille des entreprises : 1 à 4 salariés 37% / 5 à 9 salariés 29%, 10 à 19
+                                                        -4 pts            sal. 20%, 20 à 49 sal. 20%, 50 à 249 sal. 19%
+  Moins de 500 euros         16%                                        • L'âge du dirigeant : >71 ans 51%, 61 à 70 ans 41%, <30 ans 37% / 31 à 40
+                                                                          ans 27%, 41 à 50 ans 29%
+                                               Aucun budget : 33%       • Le niveau de formation du dirigeant : <Bac 50%, Bac 47% / >Bac+3 23%
+      Aucun budget                 33%
+                                                      +8 pts            • Le type de clients : BtoC 38% / BtoB 27%
+                       0%    20%   40%   60%       80%       100%       • La connaissance de France Num : Oui 24%
+
+
+                                                                                                               Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                               Direction générale des Entreprises - Baromètre France Num 2026                                                     71
+            12. Dépenses et projets numériques – Priorités 2 prochaines années
+            Parmi les 77 % d’entreprises ayant des projets en matière de numérique (+ 7 pts), être prêt pour l'échéance de la facture
+            électronique est la principale priorité (39 %, + 11 points), suivi de l'acquisition ou l'amélioration à la fois des
+            solutions logicielles (25 %) et des équipements matériels (20 %).
+Quelles sont les priorités pour votre entreprise dans les 2 prochaines années, en matière de numérique ?
+                                                                                             (3 réponses possibles)
+                                                                                                                                  Cette proportion de 39% varie avec :
+                                                                                                                                    • Le secteur : Agriculture 52%, Commerce (détail et gros) 47%,
+                                                                                                                                      IAA 46%, Industrie et fabrication artisanale 45% / Numérique
+      Etre prêt pour l'échéance de la facture électronique                                                     39%    + 11 pts        35%, Services à la personne 27%
+Acquérir ou améliorer mes solutions numériques (logiciels)                                        25%                               • La taille des entreprises : 5 à 9 salariés 44% / 50 à 249 salariés
+                                                                                                                      - 3 pts
+                                                                                                                                      35%, 20 à 49 sal. 35%
+      Acquérir ou améliorer mes équipements numériques…                                     20%                       - 2 pts       • L'âge du dirigeant : 51 à 60 ans 44% / < 30 ans 29%, >70 ans 26%
+                         Développer ma présence en ligne                              16%                             - 5 pts
+                                                                                                                                    • Le type de clients : Mixte 43%, BtoB 43% / BtoC 34%
+                                Me protéger (cybersécurité)                           16%                             - 1 pt
+       Intégrer l’intelligence artificielle (IA) pour gagner en…                       18%                            - 1 pt      77% ont au moins
+                           Me former ou former les salariés                             19%
+                                                                                                                                  une priorité
+                                                                                                                      + 2 pts
+                                       Amélorer ma gestion                      11%
+                                                                                                                      + 1 pt
+Améliorer la gestion de mes données pour mieux connaître…                 7%
+                                                                                                                      stable
+                                            Vendre en ligne          4%
+                                                                                                                      - 1 pt
+                                             Autres réponses        2%
+                                                                                                                      stable
+                                                                                                                                 Pour mémoire, 84% des entreprises sont équipées en solution de
+                                                               0%         10%          20%         30%       40%          50%
+                                                                                                                                 cybersécurité.
+
+                                                                                                                                                             Base : échantillon total, soit 9 655 répondants
+
+
+     23/09/2026                                                                Direction générale des Entreprises - Baromètre France Num 2026                                                              72
+    12. Dépenses et projets numériques – Prévisions
+    Les entreprises ayant des projets en matière de numérique n'envisagent pas d'augmenter leurs dépenses dans le
+    numérique : 40% prévoient de dépenser plus de 1 000 € (-6 points), dont 12% plus de 5 000 €.
+
+                          Quel budget prévoyez-vous pour le financement de ces
+                                projets (hors formation et recrutements) ?
+
+                                          Plus de 5000 euros         12%
+
+
+                                        De 2000 à 5000 euros         14%           > 1 000 € : 40%
+                                                                                       -6 pts
+
+                                        De 1000 à 2000 euros         14%
+
+
+                                         De 500 à 1000 euros          17%
+                                                                                   < 1 000 € : 37%
+                                                                                       +5 pts
+                                          Moins de 500 euros           20%
+
+
+                          Je ne peux pas projeter d'enveloppe              23%     Ne sait pas : 23%
+                                                                                        +1 pt
+                                                                0%   20%     40%   60%    80%     100%
+
+
+
+                                                                                                     Base : entreprises ayant des projets numériques, soit 6 203
+                                                                                                     répondants
+
+23/09/2026                             Direction générale des Entreprises - Baromètre France Num 2026                                                              73
+    12. Dépenses réalisées l’année précédente : depuis 2021
+    Les dépenses numériques se polarisent, avec une progression des entreprises sans budget et de celles investissant
+    plus de 1 000 €.
+
+                                     L'année dernière, quel budget annuel avez-vous
+                                                consacré au numérique ?
+                                         (matériel et logiciels, hors formation et recrutements)
+                       50%
+
+                                                                                                                                              42%
+                                                                                                                            41%
+                                                                                            39%                                         40%
+                       40%                                                                                                        39%               38%
+                                                                                      37%
+                                                                        35%     35%                                  35%
+                                                           33%                                    33%
+                             30%
+                                                                                                        29%
+                       30%
+                                                     25%
+                                   24%   24%
+                                               21%
+                       20%
+
+
+
+                       10%                                                                                                                                Base : entreprises ayant des projets
+                                                                                                                                                          numériques, soit 6 203 répondants
+
+
+                        0%
+                                    Aucun budget                              Moins de 1 000 euros                         Plus de 1 000 euros
+                                              2021               2022            2023       2024              2025          2026
+
+
+
+23/09/2026                               Direction générale des Entreprises - Baromètre France Num 2026                                                                                          74
+             13. Compétences
+             numériques et
+             accompagnement
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   75
+    13. Compétences et accompagnement. Compétences numériques
+    67 % (-3 points) des entreprises estiment disposer de compétences en numérique, en interne (+1 point) et/ou
+    en externe (-11 points).
+
+
+Votre entreprise dispose-t-elle de compétences dans le
+                     numérique ?
+                            (plusieurs réponses possibles)
+                                                                                      Cette proportion de 56% varie avec :
+                                                                                       • Le secteur : Numérique 87%, Services spécialisés techniques 62% /
+                  Oui, en interne                           56%         +1 pt            Bâtiment-Construction 44%, Industrie et fabrication artisanale 43%,
+                                                                                         Transport-Logistique 38%, Agriculture 38%
+                                                                                       • La taille des entreprises : 50 à 249 salariés 72%, 20 à 49 sal. 67%
+  Oui, en externe (prestataires…)                   26%                 -11 pts        • L'âge du dirigeant : <30 ans 64%
+                                                                                       • Le niveau de formation du dirigeant : >Bac+3 64% / Bac 48%, <Bac 33%
+                                                                                       • Le type de clients : BtoB 59% / BtoC 50%
+ Non, mais je suis en train de me                                                      • La connaissance de France Num : Oui 69%
+   former ou de former mes               4%
+             salariés
+                                                                                      NB : les répondants avaient la possibilité de répondre V compétences internes W et
+   Non, mais je recherche un ou                                                       V compétences externes W
+                                         1%                                           •    56% déclarent avoir des compétences en interne
+        des prestataire(s)
+                                                                                      •    26% déclarent avoir des compétences externes
+                                                                                      •    Parmi cet ensemble, 15% ont coché les 2 options
+     Non et je n’ai pas de projet                                                     -> D’où un total ayant des compétences internes et/ou externes de 56% + 26% – 15% = 67%
+                                                    27%                 +1 pt
+         pour en acquérir
+
+
+                                    0%        20%    40%   60%    80%   100%
+                                                                                                                               Base : échantillon total, soit 9 655 répondants
+
+23/09/2026                                                   Direction générale des Entreprises - Baromètre France Num 2026                                                      76
+    13. Compétences et accompagnement. Acteurs de référence
+    En 2026, année de la réforme de la facturation électronique, les TPE PME plébiscitent les experts-comptables
+    pour les accompagner dans leur transformation numérique.
+    , les TPE PME plébiscitent les
+       Selon vous, qui serait à même de vous conseiller
+           dans votre transformation numérique ?
+                                    (2 réponses possibles)
+
+
+              Mon expert-comptable                                           40%         +22 pts   Cette proportion de 40% varie avec :
+         Mes réseaux professsionnels…                                  35%               -3 pts     • Le secteur : Agriculture 59%, Bâtiment-Construction 49%, Commerce
+                                                                                                      (détail et gros) 49%, Hébergement-Restauration 49%, Transport-
+       Mes réseaux personnels et/ou…                 10%                                 stable       Logistique 46%, IAA 45% / Activités financières 31%, Services à la
+                                                                                                      personne 29%, Numérique 21%,
+       La CCI, la CMA ou la Chambre…                 9%                                  -4 pts     • La taille des entreprises : 1 à 4 salariés 44% / 10 à 19 salariés 35%, 20 à 49
+                                                                                                      sal. 24%, 50 à 249 sal. 14%
+      Une association ou un syndicat…               8%                                   +2 pts     • L'âge du dirigeant : 51 à 60 ans 46% / 31 à 40 ans 35%, 40 à 50 ans 35%,
+                                                                                         -7 pts
+                                                                                                      <30 ans 30%
+    France Num, l’initiative de la DGE…             7%
+                                                                                                    • Le niveau de formation du dirigeant : <Bac 64%, Bac 50% / Bac+2+3
+                        Mon banquier           4%                                                      38%, >Bac+3 31%
+                                                                                                    • Le type de clients : Mixte 44% / BtoB 35%
+        Les collectivités territoriales        3%                                                   • La connaissance de France Num : Oui 35%
+
+        Un géant du numérique (type…           3%
+
+                     Autres réponses            5%
+                                                                                                                                  Base : échantillon total, soit 9 655 répondants
+                                          0%    10%        20%   30%   40%         50%
+
+23/09/2026                                                  Direction générale des Entreprises - Baromètre France Num 2026                                                          77
+          13. Compétences et accompagnement. Prestataires de proximité
+          79 % des TPE PME déclarent privilégier un prestataire français pour les services, dont 45% un prestataire de
+          proximité. Pour les logiciels et le matériel, cette préférence est moins marquée.
+
+
+
+                                Parmi les acquisitions suivantes, privilégiez-vous un prestataire pour les ... ?
+
+                      Services                                                                  Logiciels                                                                Matériel
+
+
+
+                 Local                          45%                                   Local           19%                                                  Local               30%
+
+                                                        79%                                                               61%                                                                  59%
+  Français (hors local)                   34%          -2 pts          Français (hors local)                      42%     -4 pts            Français (hors local)              29%
+
+
+             Européen          5%                                                Européen           11%                                                Européen          11%
+
+
+Ce n'est pas un critère             16%                             Ce n'est pas un critère               28%                             Ce n'est pas un critère              30%
+
+
+                          0%    20%       40%    60%   80%   100%                              0%   20%     40%     60%   80%      100%                             0%   20%   40%    60%     80%    100%
+
+
+
+
+                                                                                                                                                          Base : échantillon total, soit 9 655 répondants
+
+
+    23/09/2026                                                      Direction générale des Entreprises - Baromètre France Num 2026                                                                   78
+     13. Compétences et accompagnement. Formations au numérique
+     La formation au numérique prend de plus en plus d’importance. La proportion d’entreprises ayant suivi une
+     formation spécifiquement sur le numérique est plus élevé pour les PME, les jeunes dirigeants et certains
+     secteurs d'activité tels que le numérique, les activités financières et les services spécialisés ou techniques.
+
+        Avez-vous (vous ou vos collaborateurs) suivi une
+              formation au cours des 12 derniers
+                     mois ? (réponse oui)
+                                                                                            Cette proportion de 15% varie avec :
+    Spécifiquement sur le                                   21% ont suivi une
+                                    15%     +1 pt               formation                     • Le secteur : Numérique 31%, Activités financières 23%, Services
+         numérique
+                                                          spécifiquement sur le                 spécialisés / techniques 22% / Hébergement-Restauration 9%, IAA 7%
+                                                               numérique                      • La taille des entreprises : PME 25% / TPE 13%
+                                                           et/ou une formation                • L'âge du dirigeant : < 50 ans 17%, > 50 ans 14%
+                                                                 incluant                     • Le niveau de formation du dirigeant : >Bac+3 21% / Bac 11%, <Bac 7%
+Sur un autre sujet incluant                             la dimension numérique                • La connaissance de France Num : Oui 24% / Non 13%
+                                    16% stable
+ la dimension numérique
+
+
+
+
+   Sur un autre sujet (hors
+                                          29% -6 pts
+         numérique)
+
+
+
+                              0%   20%    40%   60%    80%   100%
+                                                                                                                           Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                                                    Direction générale des Entreprises - Baromètre France Num 2026                                                 79
+           13. Compétences et accompagnement. Prescripteurs
+           Pour renforcer ou améliorer leurs compétences digitales, les TPE PME ont identifié des formations principalement
+           grâce à un professionnel de la formation, mais également à un prestataire de services numériques et une
+           organisation professionnelle. On remarque le renforcement du rôle des experts comptables.
+
+    Pour ce qui concerne les formations sur le
+ numérique, grâce à qui les avez-vous identifiées ?
+
+     Un professionnel de la formation                                     39%     -4 pts
+                                                                                                 Cette proportion de 39% varie avec :
+Un prestataire de services numériques                        22%                  -5pts            • Le secteur : Numérique 88%, Activités financières 67%, Services
+                                                                                                     spécialisés techniques 61% / Bâtiment-Construction 22%,
+      Une organisation professionnelle                15%                         Stable             Hébergement-Restauration 20%, IAA 12%
+                                                                                                   • La taille des entreprises : 50 à 249 salariés 53%, 20 à 49 salariés 51% / 1
+               Mon expert-comptable                   15%                         +5pts              à 4 salariés 36%
+                                                                                                   • Le niveau de formation du dirigeant : >Bac+3 43% / Bac 30%, <Bac 29%
+Une CCI / CMA / chambre d’agriculture                                             -1pt
+                                                10%                                                • La connaissance de France Num : Oui 42% / Non 38%
+ Un géant du numérique (type Google,
+                                          5%
+  Amazon, Facebook, , Microsoft, ...)
+
+                          France Num     3%
+
+
+                                Autre                       20%
+
+                             -10%             10%                  30%          50%
+                                                                                                                               Base : échantillon ayant suivi une formation
+                                                                                                                               spécifiquement sur le numérique, soit 1 742 répondants
+
+
+     23/09/2026                                                    Direction générale des Entreprises - Baromètre France Num 2026                                                  80
+     13. Compétences et accompagnement. Notoriété de France Num
+     Une TPE PME sur 5 connait France Num (21 %) (+6 points en 2 ans).
+
+
+
+             Connaissez-vous France Num ?
+
+      30%                                               +3pts
+
+                                         +3pts                        Cette proportion de 21% varie avec :
+                                                                21%
+                                                                        • Le secteur : Numérique 39% / Bâtiment-Construction 17%,
+      20%                                        18%                      Agriculture 17%, Transport-Logistique 17%, Services à la personne
+                                  15%
+                                                                          17%
+                    14%    14%                                          • La taille des entreprises : 50 à 249 salariés 28%
+                                                                        • L'âge du dirigeant : >70 ans 14%
+      10%
+                                                                        • Le niveau de formation du dirigeant : Bac+3 25%, <Bac 16%, Bac
+             7%                                                           17%
+
+
+
+       0%
+             2021   2022   2023   2024           2025       2026
+
+
+
+
+                                                                                                       Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                               Direction générale des Entreprises - Baromètre France Num 2026                                                  81
+    13. Compétences et accompagnement. Actions France Num
+    18 % (+1 point) des entreprises connaissent au moins une action de France Num, la plus connue étant le site
+    internet France Num. Globalement, l’avis porté sur ces actions est positif à 89 % (-3 points).
+
+ Quelles actions connaissez-vous parmi la liste                                                                       Quel est votre avis sur ces actions ?
+                  suivante ? *
+        Site internet France Num                   15%                                                                         89% d’avis positif / très positif
+
+          Formations France Num               3%                                                                             Très négatif ,
+                                                                                                                                  2%                              Très positif, 7%
+                                                                                                                                 +1 pt                                 -4 pts
+     Intervention de France Num…            2%                                                                  Plutôt négatif,
+                                                                                                                     9%
+                                                                                                                   +2 pts
+         Activateurs France Num             1%
+
+          Ambassadeurs IA / Plan…           1%
+
+                 Tour France Num            1%
+
+                             Autres         1%
+
+                                       0%        20%     40%   60%   80%   100%                                                                                          Plutôt positif,
+    (* question posée différemment en 2026)                                                                                                                                   82%
+                                                                                                                                                                             +1 pt
+
+             Base : échantillon total, soit 9 655 répondants                                             Base : entreprises connaissant au moins une action France Num, soit 1 462
+                                                                                                         répondants
+
+Globalement, 23% (+1 point) des TPE PME connaissent, en cumulé, soit la marque France Num (21%),
+soit au moins une des actions mises en place par France Num (18%).
+
+23/09/2026                                                      Direction générale des Entreprises - Baromètre France Num 2026                                                         82
+     13. Compétences et accompagnement. Notoriété du site France Num
+     La notoriété déclarée du site France Num progresse régulièrement, passant de 3 % en 2022 à 15 % en 2026.
+
+
+
+
+             Connaissance du site France Num
+
+
+
+                                               +6 pts
+
+
+
+                                 +4 pts
+                                                                 Cette proportion de 15% varie avec :
+                                                                   • Le secteur : Numérique 39% / Bâtiment-Construction 17%,
+                                                                     Agriculture 17%, Transport-Logistique 17%, Services à la personne
+                                                                     17%
+                                                                   • La taille des entreprises : 50 à 249 salariés 28%
+                                                                   • L'âge du dirigeant : >70 ans 14%
+                                                                   • Le niveau de formation du dirigeant : Bac+3 25%, <Bac 16%, Bac
+                                                                     17%
+
+
+
+
+                                                                                                  Base : échantillon total, soit 9 655 répondants
+
+
+23/09/2026                          Direction générale des Entreprises - Baromètre France Num 2026                                                  83
+             14. Typologie
+
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   84
+                              TYPOLOGIE 2026
+                              4 groupes distincts, selon le niveau d’équipement et la dynamique de projets en cours (tous types de projets).
+                              (Axe horizontal : Comment vous projetez-vous personnellement dans les 3 prochaines années ? /Axe vertical : Indices d'équipement
+                              numérique )
+
+                                        Les entreprises « matures »                                            Les entreprises « dynamiques »
+                                        -> 12% des entreprises                                                 -> 29% des entreprises
+                                         Plus équipées                                                            Plus équipées et avec plus souvent des projets numériques
+                                         N'ayant pas de projets (de tous types) en cours                           (dont intégration des outils d’IA)
+                                        Elles sont sur-représentées parmi les entreprises :                     Ayant des projets (de tous types) en cours
+                                         Des secteurs Commerce, Hébergement-Restauration                      Elles sont sur-représentées parmi les entreprises :
+                                         Davantage de taille ‘intermédiaire’ (5-9 et 10-20 sal)                Des Numérique, Industrie, Commerce
+                                         Dont les dirigeants sont un peu plus âgés et de niveau de             Davantage de plus grande taille (PME)
+         Niveau de numérisation
+
+
+
+
+                                             formation un peu plus élevé                                        Dont les dirigeants sont un peu plus jeunes et de niveau de
+                                         Un peu plus utilisatrices des outils d'Intelligence Artificielle          formation plus élevé
+                                                                                                                Bien davantage utilisatrices des outils d’Intelligence Artificielle
+
+                                        Les entreprises « réticentes »                                         Les entreprises « en potentiel »
+                                        -> 36% des entreprises                                                 -> 23% des entreprises
+                                         Moins équipées et souvent sans projets numériques                     Moins équipées et ayant plus souvent des projets numériques
+                                         N'ayant pas de projets (de tous types) en cours                       Ayant des projets (de tous types) en cours
+                                        Elles sont sur-représentées parmi les entreprises :                    Elles sont sur-représentées parmi les entreprises :
+                                         De l’Agriculture, du BTP, des Services à la personne                  Surtout de de l’Agriculture, du BTP, des Services à la personne
+                                         De 1 à 4 salariés                                                     Plus souvent des entreprises de < 5 salariés
+                                         Dont les dirigeants sont plus âgés et de niveau de                    Dont les dirigeants sont plus jeunes
+                                             formation moindre                                                  Un peu moins utilisatrices des outils d’Intelligence artificielle
+                                         Très peu utilisatrices des outils d’Intelligence Artificielle
+
+
+                                                                                 Perspectives de développement, projets de développement
+
+22/05/2025                                                          Direction générale des Entreprises - Baromètre France Num 2026                                                     85
+             15. Annexes
+
+
+
+23/09/2026      Direction générale des Entreprises - Baromètre France Num 2026   86
+    Plan détaillé
+1. Objectifs du Baromètre France Num                           7. Gestion et pilotage de l’entreprise                        9. Cybersécurité
+                                                                                                                                > Perception des menaces : depuis 2020
+2. Méthodologie                                                    > Equipement en solutions : vue d’ensemble                   > Perception des menaces : variation par secteurs, taille…
+                                                                                                                                > Mesures depuis 2020 et types de solutions
+                                                                   > Equipement en solutions : historique depuis 2021           > Incidents dans les 12 derniers mois
+3. Résumé                                                                 • Solutions de gestion                                > Résolution des incidents
+                                                                          • Solutions collaboratives
+4. Connaissance des TPE PME                                               • Solutions de gestion de la production            10. Sobriété numérique
+   > Sexe, âge, niveau d’étude                                            • Solutions transverses                               > Types d’action : variations par taille, secteur…
+   > Projet d’entreprise                                                  • Technologies immersives                             > Types d’actions : intention de faire
+   > Age de l’entreprise, marchés                                         • Solutions de paiement
+                                                                                                                             11. Souveraineté numérique
+5. Perception du numérique                                         > Equipement en solutions : variation par secteurs           > Prestataires : confiance et proximité
+   > Bénéfices apportés par le numérique : vision d’ensemble
+     depuis 2020                                                   > Equipement en solutions : variation par taille          12. Dépenses et projets numériques
+   > Bénéfices réels perçus                                                                                                     > Dépenses réalisées en 2025
+   > Bénéfices perçus sur le CA                                    > Facturation électronique                                   > Priorités 2026-2027
+   > Perception de l’impact sur l’augmentation des bénéfices              • Compatibilité avec la réforme des solutions de      > Prévisions de dépenses 2026-2027
+   > Avantage concurrentiel perçu                                             gestion                                           > Dépenses réalisées l’année précédente: depuis 2021
+                                                                          • Acteurs qui accompagnent l’entreprise
+6. Promotion et développement commercial sur internet                                                                        13. Compétences numériques et accompagnement
+   > Clients apportés par internet depuis 2022                     > Données de l’entreprise
+                                                                         • Solutions pour exploiter les données                 > Compétences numériques
+   > Clients apportés par internet, variations
+                                                                         • Types de données exploitées                          > Acteurs de référence
+   > Equipement en site internet depuis 2022
+                                                                                                                                > Importance accordée à la proximité du prestataire (local,
+   > Visibilité et vente en ligne (tous moyens)
+                                                                   > Connectivité : fibre, ADSL                                   national, européen)
+   > Visibilité en ligne par taille d’entreprise
+                                                                                                                                > Formation au numérique
+   > Nom de domaine (DNS)
+                                                                                                                                > Prescripteurs des formations
+   > Nom de domaine (DNS) utilisé pour les adresses de         8. Intelligence artificielle
+                                                                                                                                > Notoriété de la marque France Num
+     courriel                                                      > TPE PME utilisatrices
+                                                                                                                                > Notoriété des actions France Num et avis
+   > Vente et paiement en ligne                                    > Types d’usage
+                                                                                                                                > Notoriété du site France Num depuis 2022
+   > Part du CA en ligne                                           > Utilisation de solutions payantes
+   > Raison de ne pas vendre en ligne                              > Compétences
+                                                                   > Perception de l’impact                                  14. Typologie
+                                                                   > Dépenses engagées                                          > Typologie 2026 des entreprises au regard de la
+                                                                                                                                  transformation numérique
+
+
+                                                               23/09/2026               Direction générale des Entreprises - Baromètre France Num 2026                                       87
+     Etudes précédentes
+             > Résultats des enquêtes précédentes :
+
+
+                > Baromètre France Num 2025, CREDOC
+
+                > Baromètre France Num 2024, CREDOC
+
+                > Baromètre France Num 2023, CREDOC
+
+                > Baromètre France Num 2022, CREDOC
+
+                > Baromètre France Num 2021, CREDOC
+
+
+
+             > Explorez les données du baromètre France Num sur data.economie.gouv.fr
+
+
+
+
+23/09/2026                         Direction générale des Entreprises - Baromètre France Num 2026   88
+Contacter France Num:           Retrouvez-nous sur les                       Vous inscrire à notre newsletter :
+fnum.dge@finances.gouv.fr       réseaux sociaux :                            https://lettres-infos.bercy.gouv.fr/DGE-
+                                                                             FRANCE-NUM/inscription
+                                     Page LinkedIn francenum
+
+                                     Groupe LinkedIn France Num
+
+                                     Page Facebook @francenumofficiel
+
+                                     Groupe Facebook France Num
+
+                                     Chaîne YouTube francenum
+
+                                     Compte Instagram francenum
+
+                                     Compte X @francenumfr
+
+
+
+
+                            Direction générale des Entreprises - Baromètre France Num 2026                              89
+

@@ -1,0 +1,78 @@
+Fiche d'un fournisseur dans l'établissement : contact
+Annotation de maquette · ne se code pas
+Ajout · Fiche d'un fournisseur dans l'établissement (E4.8, complétée par la partie 4) : le contact de la fiche, avec « Appeler » et « Écrire » (liens du téléphone et du courrier, sans appel au serveur). La fiche n'a ni compte bancaire ni document : ils sont dans l'espace de la société.
+Ajout · « Contact » : nom et fonction, à côté de l'identité, lus et modifiés comme elle (Q20.3 ; catalogue.md l. 98).
+Q20.3, recommandation appliquée (a) · un seul contact par fiche, son nom et sa fonction, sans liste ni autre donnée de cette personne (catalogue.md l. 98).
+D3 · la société traite ce contact sur la base de son intérêt légitime ; le nom et la fonction s'effacent trois ans après l'archivage de la fiche (caisse-et-clotures.md l. 133).
+IL20.1 · le compte bancaire et les documents de la fiche ne se lisent jamais dans un établissement ni par un comptable : ils sont dans l'espace de la société (catalogue.md l. 100).
+Données fixes · contact inventé ; adresse électronique sur le domaine .example.
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Fournisseurs
+Mobilteile Großhandel GmbH
+Mobilteile Großhandel GmbH
+Modifier
+Archiver
+SIREN
+007 968 845
+Nom
+Mobilteile Großhandel GmbH
+SIRET
+00796884517957
+N° TVA
+FR24007968845
+Adresse
+Vincennes
+Pays
+DE
+Téléphone
+—
+E-mail
+[adresse masquée]
+Contact Nadia Weber · Responsable commerciale
+Appeler Écrire
+Factures d'achat
+Numéro
+N° fournisseur
+Statut
+TTC
+Actions
+ACH-MTR-2027-000088
+F93283
+Validée
+1 111,94 €
+Afficher

@@ -1,0 +1,4046 @@
+{
+ "partie": "14",
+ "commencer": "N14.3-bonjour-expert-comptable",
+ "regles": [
+  {
+   "cle": "contenu|!|chcase",
+   "decision": "affichage",
+   "raison": "choisit le mois montré dans la liste du dessous (« Charges de novembre 2027 ») : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|achats|",
+   "cible": "N14.1-ventes-et-achats-journaux",
+   "decision": "page",
+   "raison": "onglet « Achats » de « Ventes et achats » : la page de la partie, même compte",
+   "pages": [
+    "N14.1-ventes-et-achats-case-fermee"
+   ]
+  },
+  {
+   "cle": "contenu|achats|",
+   "decision": "affichage",
+   "raison": "onglet déjà ouvert",
+   "pages": [
+    "N14.1-ventes-et-achats-journaux"
+   ]
+  },
+  {
+   "cle": "contenu|afficher les lignes suivantes de la page|",
+   "decision": "affichage",
+   "raison": "affiche la suite des lignes de la page déjà chargée : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|afficher|go",
+   "cible_hors": "1b:E1.1-journal-d-audit-periode-et-export",
+   "decision": "hors",
+   "raison": "détail d’une entrée du journal d’audit : écran du journal dessiné en partie 1b (candidat à relire)"
+  },
+  {
+   "cle": "contenu|ajouter un type|chtyadd",
+   "decision": "sans_effet",
+   "raison": "retiré pour l’expert-comptable déclaré (F14.9, charges-et-tva.md l. 31) : le dessin le montre comme l’écran existant, il n’agit pas pour lui"
+  },
+  {
+   "cle": "contenu|ajouter une charge|",
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe",
+   "decision": "hors",
+   "raison": "formulaire « Ajouter une charge » : dessiné en partie 04 (société du propriétaire, même côté)"
+  },
+  {
+   "cle": "contenu|ajouter une charge|chadd",
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe",
+   "decision": "hors",
+   "raison": "formulaire « Ajouter une charge » : dessiné en partie 04 (société du propriétaire, même côté)"
+  },
+  {
+   "cle": "contenu|ce mois|dlracc",
+   "decision": "affichage",
+   "raison": "choix de la période, sélection ou page de la liste : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|charges|",
+   "au_plus_proche": true,
+   "cible": "R14.2-charges-collaboratrice",
+   "decision": "page",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "pages": [
+    "R14.1-avant-votre-lien",
+    "R14.1-journal-achats",
+    "R14.1-mois-sans-piece",
+    "R14.1-piece-et-questions",
+    "R14.1-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|charges|",
+   "cible": "R14.2-charges-collaboratrice",
+   "decision": "page",
+   "raison": "onglet « Charges » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "pages": [
+    "N14.2-etat-du-stock-cabinet",
+    "N14.4-tva-sur-la-marge-cabinet",
+    "N14.4-ventes-dans-l-union-et-e-reporting-cabinet",
+    "R14.1-huit-cases-fermees",
+    "R14.1-journal-encaissements",
+    "R14.1-mois-par-mois",
+    "R14.1-mois-par-mois-exercice"
+   ]
+  },
+  {
+   "cle": "contenu|clôtures de caisse|",
+   "au_plus_proche": true,
+   "cible": "R14.1-journal-clotures",
+   "decision": "page",
+   "raison": "journal « Clôtures de caisse » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "cle": "contenu|confirmer le crédit|",
+   "decision": "a_dessiner",
+   "ecran": "TVA après « Confirmer le crédit » : bandeau « à vérifier » retiré, crédit marqué vérifié",
+   "raison": "aucune page ne montre la TVA après la confirmation du crédit de départ (charges-et-tva.md l. 112)"
+  },
+  {
+   "cle": "contenu|corriger|",
+   "cible_hors": "17:F17.12-E14.1-charges-expert-comptable",
+   "decision": "hors",
+   "raison": "fenêtre « Corriger » une charge : dessinée en partie 17 (F17.12, correction de E14.1)",
+   "pages": [
+    "E14.1-charges-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|corriger|",
+   "cible_hors": "17:F17.12-R14.2-charges-collaboratrice",
+   "decision": "hors",
+   "raison": "fenêtre « Corriger » une charge : dessinée en partie 17 (F17.12, correction de R14.2)",
+   "pages": [
+    "R14.2-charges-collaboratrice",
+    "R14.2-charges-sans-report-du-credit",
+    "R14.2-renvoyer-une-charge"
+   ]
+  },
+  {
+   "cle": "contenu|corriger|",
+   "decision": "a_dessiner",
+   "ecran": "Fenêtre pour corriger le crédit de TVA de départ avec un motif obligatoire",
+   "raison": "aucune page ne montre cette fenêtre (charges-et-tva.md l. 112)",
+   "pages": [
+    "E14.2-noter-une-ca3",
+    "E14.2-tva-credit-a-verifier"
+   ]
+  },
+  {
+   "cle": "contenu|dossiers|",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "decision": "hors",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers du cabinet, partie 13",
+   "pages": [
+    "N14.2-etat-du-stock-cabinet",
+    "N14.4-lien-sans-tous-les-etablissements",
+    "N14.4-tva-sur-la-marge-cabinet",
+    "N14.4-ventes-dans-l-union-et-e-reporting-cabinet",
+    "R14.1-avant-votre-lien",
+    "R14.1-export",
+    "R14.1-huit-cases-fermees",
+    "R14.1-journal-achats",
+    "R14.1-journal-encaissements",
+    "R14.1-journal-ventes",
+    "R14.1-mois-par-mois",
+    "R14.1-mois-par-mois-exercice",
+    "R14.1-mois-sans-piece",
+    "R14.1-piece-et-questions",
+    "R14.1-role-assistante",
+    "R14.1-societe-suspendue",
+    "R14.1-suivi-des-pieces",
+    "R14.1-zip-du-mois",
+    "R14.2-charges-assistante",
+    "R14.2-charges-collaboratrice",
+    "R14.2-charges-sans-report-du-credit",
+    "R14.2-charges-sans-signataire",
+    "R14.2-renvoyer-une-charge",
+    "R14.2-role-sans-acces",
+    "R14.3-stock-et-occasions-retire"
+   ]
+  },
+  {
+   "cle": "contenu|dossiers|",
+   "cible_hors": "13:R13.3-dossiers-proprietaire",
+   "decision": "hors",
+   "raison": "fil d’Ariane « Dossiers » : la liste des dossiers du cabinet, partie 13",
+   "pages": [
+    "R14.1-cabinet-non-verifie",
+    "R14.1-case-close",
+    "R14.1-journal-clotures",
+    "R14.1-ticket-ouvert"
+   ]
+  },
+  {
+   "cle": "contenu|encaissements|",
+   "au_plus_proche": true,
+   "cible": "R14.1-journal-encaissements",
+   "decision": "page",
+   "raison": "journal « Encaissements » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "cle": "contenu|enregistrer|",
+   "decision": "sans_effet",
+   "raison": "page en lecture seule pour l’expert-comptable déclaré : le bouton n’agit pas"
+  },
+  {
+   "cle": "contenu|exercice en cours|dlracc",
+   "decision": "affichage",
+   "raison": "choix de la période, sélection ou page de la liste : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|exercice précédent|dlracc",
+   "decision": "affichage",
+   "raison": "choix de la période, sélection ou page de la liste : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|exporter|",
+   "au_plus_proche": true,
+   "cible": "R14.1-export",
+   "decision": "page",
+   "raison": "« Exporter » : la fenêtre d’export (CSV ou XLSX), dessinée pour Paul R. (autres données)",
+   "pages": [
+    "R14.1-journal-achats",
+    "R14.1-journal-clotures",
+    "R14.1-journal-encaissements",
+    "R14.1-mois-par-mois"
+   ]
+  },
+  {
+   "cle": "contenu|exporter|",
+   "au_plus_proche": true,
+   "cible": "R14.1-export",
+   "decision": "page",
+   "raison": "« Exporter » : la fenêtre d’export, dessinée pour Paul R. (autre compte du côté cabinet : l’expert-comptable déclaré en est ; autres données)",
+   "pages": [
+    "N14.1-ventes-et-achats-journaux"
+   ]
+  },
+  {
+   "cle": "contenu|exporter|",
+   "cible": "R14.1-export",
+   "decision": "page",
+   "raison": "« Exporter » : la fenêtre d’export (CSV ou XLSX), même compte (Paul R.)",
+   "pages": [
+    "R14.1-journal-ventes"
+   ]
+  },
+  {
+   "cle": "contenu|journaux|",
+   "cible": "N14.1-ventes-et-achats-journaux",
+   "decision": "page",
+   "raison": "onglet « Journaux » de « Ventes et achats » : la page de la partie, même compte",
+   "pages": [
+    "N14.1-ventes-et-achats-mois-par-mois",
+    "N14.1-ventes-et-achats-piece-ouverte",
+    "N14.1-ventes-et-achats-suivi-des-pieces",
+    "N14.2-etat-du-stock-expert-comptable",
+    "N14.2-etat-du-stock-sans-produit"
+   ]
+  },
+  {
+   "cle": "contenu|journaux|",
+   "decision": "affichage",
+   "raison": "onglet déjà ouvert",
+   "pages": [
+    "N14.1-ventes-et-achats-case-fermee",
+    "N14.1-ventes-et-achats-journaux"
+   ]
+  },
+  {
+   "cle": "contenu|lire la réponse|",
+   "cible": "N14.1-ventes-et-achats-piece-ouverte",
+   "decision": "page",
+   "raison": "« Lire la réponse » de l’accueil : la page de la partie, même compte (Jean P.)"
+  },
+  {
+   "cle": "contenu|marquer traitées|",
+   "au_plus_proche": true,
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "decision": "page",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche",
+   "pages": [
+    "N14.1-ventes-et-achats-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|marquer traitées|",
+   "au_plus_proche": true,
+   "cible": "R14.1-suivi-des-pieces",
+   "decision": "page",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche",
+   "pages": [
+    "R14.1-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|modifier|",
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe",
+   "decision": "hors",
+   "raison": "« Modifier » une charge : le formulaire de charge, dessiné en partie 04 (société du propriétaire, même côté ; candidat à relire)"
+  },
+  {
+   "cle": "contenu|modifier|crmod",
+   "au_plus_proche": true,
+   "cible": "E14.2-noter-une-ca3",
+   "decision": "page",
+   "raison": "« Modifier » la CA3 notée : la fenêtre « Noter une CA3 », au plus proche"
+  },
+  {
+   "cle": "contenu|mois dernier|dlracc",
+   "decision": "affichage",
+   "raison": "choix de la période, sélection ou page de la liste : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|mois par mois|",
+   "cible": "N14.1-ventes-et-achats-mois-par-mois",
+   "decision": "page",
+   "raison": "onglet « Mois par mois » de « Ventes et achats » : la page de la partie, même compte",
+   "pages": [
+    "N14.1-ventes-et-achats-case-fermee",
+    "N14.1-ventes-et-achats-journaux",
+    "N14.1-ventes-et-achats-piece-ouverte",
+    "N14.1-ventes-et-achats-suivi-des-pieces",
+    "N14.2-etat-du-stock-expert-comptable",
+    "N14.2-etat-du-stock-sans-produit"
+   ]
+  },
+  {
+   "cle": "contenu|mois par mois|",
+   "cible": "R14.1-mois-par-mois",
+   "decision": "page",
+   "raison": "onglet « Mois par mois » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "pages": [
+    "R14.1-journal-encaissements"
+   ]
+  },
+  {
+   "cle": "contenu|mois par mois|",
+   "decision": "affichage",
+   "raison": "onglet déjà ouvert",
+   "pages": [
+    "N14.1-ventes-et-achats-mois-par-mois"
+   ]
+  },
+  {
+   "cle": "contenu|noter une ca|",
+   "cible": "E14.2-noter-une-ca3",
+   "decision": "page",
+   "raison": "« Noter une CA3 » : la fenêtre, même compte (Jean P.)"
+  },
+  {
+   "cle": "contenu|ouvrir la tva|",
+   "cible": "E14.2-tva-credit-a-verifier",
+   "decision": "page",
+   "raison": "« Ouvrir la TVA » de l’accueil : la page de la partie, même compte (Jean P.)"
+  },
+  {
+   "cle": "contenu|ouvrir le suivi|",
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "decision": "page",
+   "raison": "« Ouvrir le suivi » de l’accueil : la page de la partie, même compte (Jean P.)"
+  },
+  {
+   "cle": "contenu|ouvrir les charges|",
+   "cible": "E14.1-charges-expert-comptable",
+   "decision": "page",
+   "raison": "« Ouvrir les charges » de l’accueil : la page de la partie, même compte (Jean P.)"
+  },
+  {
+   "cle": "contenu|ouvrir « mois par mois »|",
+   "cible": "R14.1-mois-par-mois",
+   "decision": "page",
+   "raison": "« Ouvrir Mois par mois » : la vue du même dossier (Lebrun Mobile), même compte"
+  },
+  {
+   "cle": "contenu|page suivante|dlpage",
+   "decision": "affichage",
+   "raison": "choix de la période, sélection ou page de la liste : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|pièce|",
+   "decision": "affichage",
+   "raison": "ouvre le fichier de la pièce du fournisseur : aucun écran de PILIQI"
+  },
+  {
+   "cle": "contenu|poser une question|",
+   "au_plus_proche": true,
+   "cible": "R14.1-piece-et-questions",
+   "decision": "page",
+   "raison": "fenêtre de la pièce avec le fil des questions : dessinée pour Inès B., dossier Troc Multimédia (autres données)",
+   "pages": [
+    "R14.1-role-assistante"
+   ]
+  },
+  {
+   "cle": "contenu|poser une question|",
+   "cible": "N14.1-ventes-et-achats-piece-ouverte",
+   "decision": "page",
+   "raison": "fenêtre de la pièce avec le fil des questions : même compte, même dossier",
+   "pages": [
+    "N14.1-ventes-et-achats-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|poser une question|",
+   "cible": "R14.1-piece-et-questions",
+   "decision": "page",
+   "raison": "fenêtre de la pièce avec le fil des questions : même compte, même dossier",
+   "pages": [
+    "R14.1-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|préparer le téléchargement|",
+   "au_plus_proche": true,
+   "cible": "R14.4-telechargement-pret-et-expire",
+   "decision": "page",
+   "raison": "le téléchargement se prépare : la liste « Vos téléchargements », dessinée pour Paul R. (autres données)",
+   "pages": [
+    "R14.4-telecharger-les-documents"
+   ]
+  },
+  {
+   "cle": "contenu|préparer le téléchargement|",
+   "cible": "R14.4-telechargement-pret-et-expire",
+   "decision": "page",
+   "raison": "le téléchargement se prépare : la liste « Vos téléchargements », même compte (Paul R.)",
+   "pages": [
+    "R14.4-clients-du-membre"
+   ]
+  },
+  {
+   "cle": "contenu|préparer le zip du mois|",
+   "au_plus_proche": true,
+   "cible": "R14.1-zip-du-mois",
+   "decision": "page",
+   "raison": "« Préparer le ZIP du mois » : la fenêtre de préparation, dessinée pour Paul R. (autre compte du côté cabinet : l’expert-comptable déclaré en est ; autres données)",
+   "pages": [
+    "N14.1-ventes-et-achats-journaux"
+   ]
+  },
+  {
+   "cle": "contenu|préparer le zip du mois|",
+   "au_plus_proche": true,
+   "cible": "R14.1-zip-du-mois",
+   "decision": "page",
+   "raison": "« Préparer le ZIP du mois » : la fenêtre de préparation, dessinée pour Paul R. (autres données)",
+   "pages": [
+    "R14.1-journal-achats",
+    "R14.1-journal-clotures",
+    "R14.1-journal-encaissements"
+   ]
+  },
+  {
+   "cle": "contenu|préparer le zip du mois|",
+   "cible": "R14.1-zip-du-mois",
+   "decision": "page",
+   "raison": "« Préparer le ZIP du mois » : la fenêtre de préparation, même compte (Paul R.)",
+   "pages": [
+    "R14.1-journal-ventes"
+   ]
+  },
+  {
+   "cle": "contenu|remettre à traiter|",
+   "au_plus_proche": true,
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "decision": "page",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche",
+   "pages": [
+    "N14.1-ventes-et-achats-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|remettre à traiter|",
+   "au_plus_proche": true,
+   "cible": "R14.1-suivi-des-pieces",
+   "decision": "page",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche",
+   "pages": [
+    "R14.1-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|renvoyer|",
+   "au_plus_proche": true,
+   "cible": "R14.2-renvoyer-une-charge",
+   "decision": "page",
+   "raison": "fenêtre « Renvoyer au client » : dessinée pour Inès B. (autre compte du côté cabinet ; autres données)",
+   "pages": [
+    "E14.1-charges-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|renvoyer|",
+   "au_plus_proche": true,
+   "cible": "R14.2-renvoyer-une-charge",
+   "decision": "page",
+   "raison": "fenêtre « Renvoyer au client » : dessinée pour Inès B. (autres données)",
+   "pages": [
+    "R14.2-charges-sans-report-du-credit"
+   ]
+  },
+  {
+   "cle": "contenu|renvoyer|",
+   "cible": "R14.2-renvoyer-une-charge",
+   "decision": "page",
+   "raison": "fenêtre « Renvoyer au client » : même compte, même dossier",
+   "pages": [
+    "R14.2-charges-collaboratrice",
+    "R14.2-renvoyer-une-charge"
+   ]
+  },
+  {
+   "cle": "contenu|suivi des pièces|",
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "decision": "page",
+   "raison": "onglet « Suivi des pièces » de « Ventes et achats » : la page de la partie, même compte",
+   "pages": [
+    "N14.1-ventes-et-achats-case-fermee",
+    "N14.1-ventes-et-achats-journaux",
+    "N14.1-ventes-et-achats-mois-par-mois",
+    "N14.1-ventes-et-achats-piece-ouverte",
+    "N14.2-etat-du-stock-expert-comptable",
+    "N14.2-etat-du-stock-sans-produit"
+   ]
+  },
+  {
+   "cle": "contenu|suivi des pièces|",
+   "cible": "R14.1-suivi-des-pieces",
+   "decision": "page",
+   "raison": "onglet « Suivi des pièces 0 » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "pages": [
+    "R14.1-huit-cases-fermees"
+   ]
+  },
+  {
+   "cle": "contenu|suivi des pièces|",
+   "decision": "affichage",
+   "raison": "onglet déjà ouvert",
+   "pages": [
+    "N14.1-ventes-et-achats-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|supprimer|",
+   "au_plus_proche": true,
+   "cible": "R14.2-charges-assistante",
+   "decision": "page",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)",
+   "pages": [
+    "R14.2-charges-assistante"
+   ]
+  },
+  {
+   "cle": "contenu|supprimer|",
+   "au_plus_proche": true,
+   "cible": "R14.2-charges-collaboratrice",
+   "decision": "page",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)",
+   "pages": [
+    "R14.2-charges-collaboratrice"
+   ]
+  },
+  {
+   "cle": "contenu|supprimer|",
+   "au_plus_proche": true,
+   "cible": "R14.2-charges-sans-report-du-credit",
+   "decision": "page",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)",
+   "pages": [
+    "R14.2-charges-sans-report-du-credit"
+   ]
+  },
+  {
+   "cle": "contenu|supprimer|",
+   "au_plus_proche": true,
+   "cible": "R14.2-renvoyer-une-charge",
+   "decision": "page",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)",
+   "pages": [
+    "R14.2-renvoyer-une-charge"
+   ]
+  },
+  {
+   "cle": "contenu|supprimer|chdel",
+   "au_plus_proche": true,
+   "cible": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "decision": "page",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)",
+   "pages": [
+    "F14.10-tva-du-mois-votre-tableau-de-bord"
+   ]
+  },
+  {
+   "cle": "contenu|supprimer|chdel",
+   "au_plus_proche": true,
+   "cible": "F14.9-types-de-charge-montres-au-comptable",
+   "decision": "page",
+   "raison": "la charge supprimée disparaît de la liste : la même page, sans la ligne (état voisin, au plus proche)",
+   "pages": [
+    "F14.9-types-de-charge-montres-au-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|tout sélectionner|dltout",
+   "decision": "affichage",
+   "raison": "choix de la période, sélection ou page de la liste : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|trimestre dernier|dlracc",
+   "decision": "affichage",
+   "raison": "choix de la période, sélection ou page de la liste : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|trimestre en cours|dlracc",
+   "decision": "affichage",
+   "raison": "choix de la période, sélection ou page de la liste : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|tva|",
+   "au_plus_proche": true,
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "decision": "page",
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "pages": [
+    "R14.1-avant-votre-lien",
+    "R14.1-journal-achats",
+    "R14.1-mois-sans-piece",
+    "R14.1-piece-et-questions",
+    "R14.1-suivi-des-pieces"
+   ]
+  },
+  {
+   "cle": "contenu|tva|",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "decision": "page",
+   "raison": "onglet « TVA » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "pages": [
+    "N14.2-etat-du-stock-cabinet",
+    "R14.1-huit-cases-fermees",
+    "R14.1-journal-encaissements",
+    "R14.1-mois-par-mois",
+    "R14.1-mois-par-mois-exercice",
+    "R14.2-charges-collaboratrice",
+    "R14.2-renvoyer-une-charge"
+   ]
+  },
+  {
+   "cle": "contenu|types de charge|chtypes",
+   "decision": "sans_effet",
+   "raison": "retiré pour l’expert-comptable déclaré (F14.9, charges-et-tva.md l. 31) : le dessin le montre comme l’écran existant, il n’agit pas pour lui"
+  },
+  {
+   "cle": "contenu|télécharger|",
+   "au_plus_proche": true,
+   "cible": "R14.4-clients-du-membre",
+   "decision": "page",
+   "raison": "« Télécharger » du dossier : la page « Télécharger les documents » du cabinet dessinée pour un autre compte (autres données)",
+   "pages": [
+    "R14.2-charges-collaboratrice",
+    "R14.2-renvoyer-une-charge"
+   ]
+  },
+  {
+   "cle": "contenu|télécharger|",
+   "cible": "R14.4-aucun-dossier",
+   "decision": "page",
+   "raison": "« Télécharger » du dossier : la page « Télécharger les documents », même compte",
+   "pages": [
+    "R14.2-charges-assistante"
+   ]
+  },
+  {
+   "cle": "contenu|télécharger|",
+   "cible": "R14.4-clients-du-membre",
+   "decision": "page",
+   "raison": "« Télécharger » du dossier : la page « Télécharger les documents », même compte",
+   "pages": [
+    "R14.2-charges-sans-report-du-credit",
+    "R14.2-charges-sans-signataire"
+   ]
+  },
+  {
+   "cle": "contenu|télécharger|",
+   "decision": "affichage",
+   "raison": "télécharge le fichier prêt : aucun écran",
+   "pages": [
+    "R14.4-telechargement-pret-et-expire"
+   ]
+  },
+  {
+   "cle": "contenu|télécharger|",
+   "decision": "affichage",
+   "raison": "télécharge le fichier que la fenêtre ou la liste montre : aucun autre écran",
+   "pages": [
+    "E14.3-telechargement-expire"
+   ]
+  },
+  {
+   "cle": "contenu|télécharger|chetat",
+   "cible": "E14.3-telecharger-etat-du-stock",
+   "decision": "page",
+   "raison": "« Télécharger » : la page « Télécharger les documents » de la société, même compte"
+  },
+  {
+   "cle": "contenu|valider les charges|",
+   "au_plus_proche": true,
+   "cible": "E14.1-charges-expert-comptable",
+   "decision": "page",
+   "raison": "les trois charges passent à « Validée par le cabinet » : la même page, au plus proche"
+  },
+  {
+   "cle": "contenu|valider|",
+   "au_plus_proche": true,
+   "cible": "E14.1-charges-expert-comptable",
+   "decision": "page",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)",
+   "pages": [
+    "E14.1-charges-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|valider|",
+   "au_plus_proche": true,
+   "cible": "R14.2-charges-collaboratrice",
+   "decision": "page",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)",
+   "pages": [
+    "R14.2-charges-collaboratrice"
+   ]
+  },
+  {
+   "cle": "contenu|valider|",
+   "au_plus_proche": true,
+   "cible": "R14.2-charges-sans-report-du-credit",
+   "decision": "page",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)",
+   "pages": [
+    "R14.2-charges-sans-report-du-credit"
+   ]
+  },
+  {
+   "cle": "contenu|valider|",
+   "au_plus_proche": true,
+   "cible": "R14.2-renvoyer-une-charge",
+   "decision": "page",
+   "raison": "la charge passe à « Validée par le cabinet » : la même liste, avec la ligne dans l’état voisin (au plus proche)",
+   "pages": [
+    "R14.2-renvoyer-une-charge"
+   ]
+  },
+  {
+   "cle": "contenu|ventes et achats|",
+   "cible": "R14.1-journal-ventes",
+   "decision": "page",
+   "raison": "onglet « Ventes et achats » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "pages": [
+    "R14.2-charges-sans-signataire"
+   ]
+  },
+  {
+   "cle": "contenu|ventes et achats|",
+   "cible": "R14.1-mois-par-mois",
+   "decision": "page",
+   "raison": "onglet « Ventes et achats » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "pages": [
+    "N14.4-tva-sur-la-marge-cabinet",
+    "N14.4-ventes-dans-l-union-et-e-reporting-cabinet",
+    "R14.2-charges-collaboratrice",
+    "R14.2-renvoyer-une-charge"
+   ]
+  },
+  {
+   "cle": "contenu|ventes|",
+   "au_plus_proche": true,
+   "cible": "R14.1-journal-ventes",
+   "decision": "page",
+   "raison": "journal « Ventes » : le même écran, dessiné pour un autre compte du côté cabinet (l’expert-comptable déclaré en est) : autres données"
+  },
+  {
+   "cle": "contenu|voir la pièce : facture-garage-du-port.pdf|chview",
+   "decision": "affichage",
+   "raison": "ouvre le fichier de la pièce du fournisseur : aucun écran de PILIQI"
+  },
+  {
+   "cle": "contenu|voir la pièce : marketplace-commissions-novembre-pdf|chview",
+   "decision": "affichage",
+   "raison": "ouvre le fichier de la pièce du fournisseur : aucun écran de PILIQI"
+  },
+  {
+   "cle": "contenu|voir la pièce : rpo--xml|chview",
+   "decision": "affichage",
+   "raison": "ouvre le fichier de la pièce du fournisseur : aucun écran de PILIQI"
+  },
+  {
+   "cle": "contenu|voir les charges à valider|",
+   "decision": "affichage",
+   "raison": "filtre « À valider » de la vue : change l’affichage seulement"
+  },
+  {
+   "cle": "contenu|voir l’état du stock à une date|",
+   "cible": "N14.2-etat-du-stock-cabinet",
+   "decision": "page",
+   "raison": "fenêtre « État du stock à une date » du cabinet : même compte (Inès B.), même dossier",
+   "pages": [
+    "R14.1-mois-par-mois"
+   ]
+  },
+  {
+   "cle": "contenu|voir l’état du stock à une date|",
+   "cible": "N14.2-etat-du-stock-expert-comptable",
+   "decision": "page",
+   "raison": "fenêtre « État du stock à une date » de l’expert-comptable déclaré : même compte (Jean P.)",
+   "pages": [
+    "N14.1-ventes-et-achats-mois-par-mois",
+    "N14.2-etat-du-stock-sans-produit"
+   ]
+  },
+  {
+   "cle": "contenu|voir l’état du stock à une date|",
+   "decision": "affichage",
+   "raison": "la fenêtre est déjà ouverte",
+   "pages": [
+    "N14.2-etat-du-stock-expert-comptable"
+   ]
+  },
+  {
+   "cle": "contenu|·|chadd",
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe",
+   "decision": "hors",
+   "raison": "formulaire « Ajouter une charge » : dessiné en partie 04 (société du propriétaire, même côté)"
+  },
+  {
+   "cle": "contenu|écrire les chiffres|chsc",
+   "cible_hors": "04:E4.12-charges-fournisseur-de-la-societe",
+   "decision": "hors",
+   "raison": "« Écrire les chiffres » d’une pièce déposée sans chiffres : le formulaire de charge, dessiné en partie 04 (candidat à relire)"
+  },
+  {
+   "cle": "contenu|✓|chcase",
+   "decision": "affichage",
+   "raison": "choisit le mois montré dans la liste du dessous (« Charges de novembre 2027 ») : change l’affichage seulement"
+  },
+  {
+   "cle": "fenetre|annuler|",
+   "au_plus_proche": true,
+   "cible": "R14.1-journal-ventes",
+   "decision": "page",
+   "raison": "« Annuler » : la page sous la fenêtre : le journal d’où s’ouvre la fenêtre (même compte, même dossier)"
+  },
+  {
+   "cle": "fenetre|exporter|",
+   "decision": "affichage",
+   "raison": "télécharge le fichier CSV ou XLSX : aucun autre écran"
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "au_plus_proche": true,
+   "cible": "N14.1-ventes-et-achats-mois-par-mois",
+   "decision": "page",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)",
+   "pages": [
+    "N14.2-etat-du-stock-expert-comptable",
+    "N14.2-etat-du-stock-sans-produit"
+   ]
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "au_plus_proche": true,
+   "cible": "R14.1-journal-clotures",
+   "decision": "page",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)",
+   "pages": [
+    "R14.1-ticket-ouvert"
+   ]
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "au_plus_proche": true,
+   "cible": "R14.1-journal-ventes",
+   "decision": "page",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)",
+   "pages": [
+    "R14.1-export",
+    "R14.1-zip-du-mois"
+   ]
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "au_plus_proche": true,
+   "cible": "R14.1-mois-par-mois",
+   "decision": "page",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)",
+   "pages": [
+    "N14.2-etat-du-stock-cabinet"
+   ]
+  },
+  {
+   "cle": "fenetre|fermer|",
+   "au_plus_proche": true,
+   "cible": "R14.1-suivi-des-pieces",
+   "decision": "page",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)",
+   "pages": [
+    "R14.1-piece-et-questions"
+   ]
+  },
+  {
+   "cle": "fenetre|fermer|mclose",
+   "au_plus_proche": true,
+   "cible": "N14.1-ventes-et-achats-mois-par-mois",
+   "decision": "page",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)",
+   "pages": [
+    "N14.2-etat-du-stock-expert-comptable",
+    "N14.2-etat-du-stock-sans-produit"
+   ]
+  },
+  {
+   "cle": "fenetre|fermer|mclose",
+   "au_plus_proche": true,
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "decision": "page",
+   "raison": "« Fermer » : la page sous la fenêtre (ou l’état dessiné le plus proche)",
+   "pages": [
+    "N14.1-ventes-et-achats-piece-ouverte"
+   ]
+  },
+  {
+   "cle": "fenetre|marquer traitée|",
+   "au_plus_proche": true,
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "decision": "page",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche",
+   "pages": [
+    "N14.1-ventes-et-achats-piece-ouverte"
+   ]
+  },
+  {
+   "cle": "fenetre|marquer traitée|",
+   "au_plus_proche": true,
+   "cible": "R14.1-suivi-des-pieces",
+   "decision": "page",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche",
+   "pages": [
+    "R14.1-piece-et-questions"
+   ]
+  },
+  {
+   "cle": "fenetre|noter la ca|",
+   "cible_hors": "10:E10.3-tva-sans-cabinet",
+   "decision": "hors",
+   "raison": "CA3 notée : la TVA de la société avec ses CA3 notées, dessinée en partie 10 (candidat à relire)"
+  },
+  {
+   "cle": "fenetre|poser une question|",
+   "au_plus_proche": true,
+   "cible": "N14.1-ventes-et-achats-piece-ouverte",
+   "decision": "page",
+   "raison": "la question posée se lit dans le fil de la même fenêtre",
+   "pages": [
+    "N14.1-ventes-et-achats-piece-ouverte"
+   ]
+  },
+  {
+   "cle": "fenetre|poser une question|",
+   "au_plus_proche": true,
+   "cible": "R14.1-piece-et-questions",
+   "decision": "page",
+   "raison": "la question posée se lit dans le fil de la même fenêtre",
+   "pages": [
+    "R14.1-piece-et-questions"
+   ]
+  },
+  {
+   "cle": "fenetre|préparer le zip|",
+   "cible": "R14.4-telechargement-pret-et-expire",
+   "decision": "page",
+   "raison": "le ZIP se prépare : la liste « Vos téléchargements » (prêts, en préparation, expirés), même compte (Paul R.)"
+  },
+  {
+   "cle": "fenetre|remettre à traiter|",
+   "au_plus_proche": true,
+   "cible": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "decision": "page",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche",
+   "pages": [
+    "N14.1-ventes-et-achats-piece-ouverte"
+   ]
+  },
+  {
+   "cle": "fenetre|remettre à traiter|",
+   "au_plus_proche": true,
+   "cible": "R14.1-suivi-des-pieces",
+   "decision": "page",
+   "raison": "la pièce change d’état (À traiter / Traitée) : la liste du suivi des pièces qui montre ces états, au plus proche",
+   "pages": [
+    "R14.1-piece-et-questions"
+   ]
+  },
+  {
+   "cle": "fenetre|renvoyer au client|",
+   "au_plus_proche": true,
+   "cible": "R14.2-charges-collaboratrice",
+   "decision": "page",
+   "raison": "la charge passe à « Renvoyée au client » (case rouge) : la liste des charges, même compte"
+  },
+  {
+   "cle": "fenetre|télécharger en csv|",
+   "decision": "affichage",
+   "raison": "télécharge le fichier que la fenêtre ou la liste montre : aucun autre écran"
+  },
+  {
+   "cle": "fenetre|télécharger en xlsx|",
+   "decision": "affichage",
+   "raison": "télécharge le fichier que la fenêtre ou la liste montre : aucun autre écran"
+  },
+  {
+   "cle": "fenetre|télécharger le pdf|",
+   "decision": "affichage",
+   "raison": "télécharge le fichier que la fenêtre ou la liste montre : aucun autre écran"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|atelier morel",
+   "cible_hors": "15:R15.1-echanges-du-dossier",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0427 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|ca cabinet exemple siren",
+   "cible_hors": "13:R13.1-accueil-proprietaire",
+   "decision": "hors",
+   "raison": "tuile du cabinet : l’accueil du cabinet, partie 13 (règle 7 : pas de page du même compte en partie 14)"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|hôtel des tilleuls",
+   "cible_hors": "14:R14.1-avant-votre-lien",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0512 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|lebrun mobile",
+   "cible_hors": "15:R15.1-echanges-sans-echange",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0633 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|nouveau dossier",
+   "cible_hors": "13:R13.3-nouveau-dossier",
+   "decision": "hors",
+   "raison": "« Nouveau dossier » du cabinet : écran de la partie 13"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|portefeuille",
+   "cible_hors": "13:R13.3-dossiers-proprietaire",
+   "decision": "hors",
+   "raison": "« Portefeuille » : la liste des dossiers, partie 13"
+  },
+  {
+   "cle": "menu|CD Claire D. Propriétaire du cabinet|règles fiscales veille et mises à jour",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "decision": "hors",
+   "raison": "veille et mises à jour du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|atelier morel",
+   "cible_hors": "14:R14.1-role-assistante",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0427 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|ca cabinet exemple siren",
+   "cible_hors": "13:R13.2-accueil-chef-de-mission",
+   "decision": "hors",
+   "raison": "tuile du cabinet : l’accueil du cabinet, partie 13 (page du rôle le plus proche ; aucune page de ce compte en partie 14)"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|hôtel des tilleuls",
+   "cible": "R14.1-avant-votre-lien",
+   "decision": "page",
+   "raison": "entrée du dossier 0512 : sa première page de la partie pour le même compte"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|lebrun mobile",
+   "cible": "R14.1-mois-par-mois",
+   "decision": "page",
+   "raison": "entrée du dossier 0633 : sa première page de la partie pour le même compte"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|maison ferrand",
+   "cible_hors": "14:R14.1-journal-ventes",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0702 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|mobile express",
+   "cible_hors": "14:R14.1-journal-clotures",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0641 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|portefeuille",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "decision": "hors",
+   "raison": "« Portefeuille » : la liste des dossiers, partie 13"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|règles fiscales veille et mises à jour",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "decision": "hors",
+   "raison": "veille et mises à jour du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|troc multimédia",
+   "cible": "R14.1-journal-achats",
+   "decision": "page",
+   "raison": "entrée du dossier 0655 : sa première page de la partie pour le même compte"
+  },
+  {
+   "cle": "menu|IB Inès B. Membre du cabinet|télécharger les documents",
+   "cible_hors": "14:R14.4-clients-du-membre",
+   "decision": "hors",
+   "raison": "règle 7 : « Télécharger les documents » est dessinée en partie 14 pour un autre compte du cabinet (rien pour ce compte) ; une entrée de menu ne mène jamais à la page d’un autre compte"
+  },
+  {
+   "cle": "menu|JM J. Masson Propriétaire · SARL Troc Multimédia|charges",
+   "cible_hors": "10:E10.1-charges-entete-et-tva-du-mois",
+   "decision": "hors",
+   "raison": "Charges de la société : dessinées en partie 10 pour le propriétaire de Mobile Express (même côté, autre société) ; en partie 14 seule la page de l’expert-comptable déclaré existe (autre compte, règle 7)"
+  },
+  {
+   "cle": "menu|JM J. Masson Propriétaire · SARL Troc Multimédia|tva",
+   "cible_hors": "14:E14.2-tva-credit-a-verifier",
+   "decision": "hors",
+   "raison": "TVA : la page E14.2 dit « Vous voyez le même écran que votre comptable » ; dessinée pour Jean P. (autre compte, règle 7)"
+  },
+  {
+   "cle": "menu|JM J. Masson Propriétaire · SARL Troc Multimédia|télécharger les documents",
+   "cible_hors": "11:E11.4-telecharger-les-documents-de-la-societe",
+   "decision": "hors",
+   "raison": "Télécharger les documents de la société : écran de la partie 11"
+  },
+  {
+   "cle": "menu|JP Jean P. Expert-comptable · Cabinet Voisin|bonjour",
+   "cible": "N14.3-bonjour-expert-comptable",
+   "decision": "page",
+   "raison": "entrée « Bonjour » : la page de la partie pour le même compte (Jean P.)"
+  },
+  {
+   "cle": "menu|JP Jean P. Expert-comptable · Cabinet Voisin|charges",
+   "cible": "E14.1-charges-expert-comptable",
+   "decision": "page",
+   "raison": "entrée « Charges » : la page de la partie pour le même compte (Jean P.)"
+  },
+  {
+   "cle": "menu|JP Jean P. Expert-comptable · Cabinet Voisin|justificatifs",
+   "decision": "a_dessiner",
+   "ecran": "Justificatifs de la société lus par l’expert-comptable déclaré (liste des justificatifs déposés hors d’une demande)",
+   "raison": "aucune page de aucune partie ne montre « Justificatifs » (le plus proche, « Pièces » du dossier d’un cabinet, partie 16, est la tenue comptable) ; l’entrée est dans le menu de N14.3"
+  },
+  {
+   "cle": "menu|JP Jean P. Expert-comptable · Cabinet Voisin|la société",
+   "cible": "E14.4-identite-en-lecture-seule",
+   "decision": "page",
+   "raison": "entrée « La société » : la page de la partie pour le même compte (Jean P.)"
+  },
+  {
+   "cle": "menu|JP Jean P. Expert-comptable · Cabinet Voisin|tr troc multimédia siren",
+   "cible": "N14.3-bonjour-expert-comptable",
+   "decision": "page",
+   "raison": "entrée « TR TROC MULTIMÉDIA SIREN 006 679 310 » : la page de la partie pour le même compte (Jean P.)"
+  },
+  {
+   "cle": "menu|JP Jean P. Expert-comptable · Cabinet Voisin|tva",
+   "cible": "E14.2-tva-credit-a-verifier",
+   "decision": "page",
+   "raison": "entrée « TVA » : la page de la partie pour le même compte (Jean P.)"
+  },
+  {
+   "cle": "menu|JP Jean P. Expert-comptable · Cabinet Voisin|télécharger les documents",
+   "cible": "E14.3-telecharger-etat-du-stock",
+   "decision": "page",
+   "raison": "entrée « Télécharger les documents » : la page de la partie pour le même compte (Jean P.)"
+  },
+  {
+   "cle": "menu|JP Jean P. Expert-comptable · Cabinet Voisin|ventes et achats",
+   "cible": "N14.1-ventes-et-achats-journaux",
+   "decision": "page",
+   "raison": "entrée « Ventes et achats » : la page de la partie pour le même compte (Jean P.)"
+  },
+  {
+   "cle": "menu|ML Marc L. Membre du cabinet|atelier morel",
+   "cible_hors": "14:R14.1-role-assistante",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0427 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|ML Marc L. Membre du cabinet|ca cabinet exemple siren",
+   "cible_hors": "13:R13.2-accueil-membre-sans-role",
+   "decision": "hors",
+   "raison": "tuile du cabinet : l’accueil du cabinet, partie 13 (page du rôle le plus proche ; aucune page de ce compte en partie 14)"
+  },
+  {
+   "cle": "menu|ML Marc L. Membre du cabinet|hôtel des tilleuls",
+   "cible_hors": "14:R14.1-avant-votre-lien",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0512 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|ML Marc L. Membre du cabinet|maison ferrand",
+   "cible_hors": "14:R14.1-journal-ventes",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0702 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|ML Marc L. Membre du cabinet|mobile express",
+   "cible_hors": "14:R14.1-journal-clotures",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0641 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|ML Marc L. Membre du cabinet|portefeuille",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "decision": "hors",
+   "raison": "« Portefeuille » : la liste des dossiers, partie 13"
+  },
+  {
+   "cle": "menu|ML Marc L. Membre du cabinet|règles fiscales veille et mises à jour",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "decision": "hors",
+   "raison": "veille et mises à jour du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|ML Marc L. Membre du cabinet|télécharger les documents",
+   "cible_hors": "14:R14.4-aucun-dossier",
+   "decision": "hors",
+   "raison": "règle 7 : « Télécharger les documents » est dessinée en partie 14 pour un autre compte du cabinet (rien pour ce compte) ; une entrée de menu ne mène jamais à la page d’un autre compte"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|atelier morel",
+   "cible_hors": "15:R15.1-echanges-sans-paie",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0427 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|ca cabinet exemple siren",
+   "cible_hors": "13:R13.2-accueil-chef-de-mission",
+   "decision": "hors",
+   "raison": "tuile du cabinet : l’accueil du cabinet, partie 13 (page du rôle le plus proche ; aucune page de ce compte en partie 14)"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|hôtel des tilleuls",
+   "cible_hors": "14:R14.1-avant-votre-lien",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0512 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|lebrun mobile",
+   "cible_hors": "14:R14.1-mois-par-mois",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0633 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|maison ferrand",
+   "cible": "R14.1-journal-ventes",
+   "decision": "page",
+   "raison": "entrée du dossier 0702 : sa première page de la partie pour le même compte"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|mobile express",
+   "cible": "R14.2-charges-sans-report-du-credit",
+   "decision": "page",
+   "raison": "entrée du dossier 0641 : sa première page de la partie pour le même compte"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|portefeuille",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "decision": "hors",
+   "raison": "« Portefeuille » : la liste des dossiers, partie 13"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|règles fiscales veille et mises à jour",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "decision": "hors",
+   "raison": "veille et mises à jour du cabinet : dessinée en partie 03"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|troc multimédia",
+   "cible_hors": "14:R14.1-journal-achats",
+   "decision": "hors",
+   "raison": "règle 7 : le dossier 0655 n’a aucune page de ce compte en partie 14 ; écran dessiné pour un autre compte ou en partie 15 (candidat à relire)"
+  },
+  {
+   "cle": "menu|PR Paul R. Membre du cabinet|télécharger les documents",
+   "cible": "R14.4-clients-du-membre",
+   "decision": "page",
+   "raison": "« Télécharger les documents » : la page de la partie pour le même compte"
+  },
+  {
+   "cle": "menu|SV Sarah V. Membre du cabinet|atelier morel",
+   "cible": "R14.1-role-assistante",
+   "decision": "page",
+   "raison": "entrée du dossier 0427 : sa première page de la partie pour le même compte"
+  },
+  {
+   "cle": "menu|SV Sarah V. Membre du cabinet|ca cabinet exemple siren",
+   "cible_hors": "13:R13.2-accueil-assistante-paie",
+   "decision": "hors",
+   "raison": "tuile du cabinet : l’accueil du cabinet, partie 13 (page du rôle le plus proche ; aucune page de ce compte en partie 14)"
+  },
+  {
+   "cle": "menu|SV Sarah V. Membre du cabinet|portefeuille",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "decision": "hors",
+   "raison": "« Portefeuille » : la liste des dossiers, partie 13"
+  },
+  {
+   "cle": "menu|SV Sarah V. Membre du cabinet|règles fiscales veille et mises à jour",
+   "cible_hors": "03:E3.4-veille-du-cabinet-versions",
+   "decision": "hors",
+   "raison": "veille et mises à jour du cabinet : dessinée en partie 03"
+  }
+ ],
+ "elements": [
+  {
+   "decision": "page",
+   "cible": "R14.1-journal-encaissements",
+   "au_plus_proche": true,
+   "raison": "onglet « Journaux » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-avant-votre-lien",
+   "index": 39,
+   "libelle": "Journaux"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-avant-votre-lien",
+   "index": 40,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+   "raison": "onglet « Synthèse » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 29,
+   "libelle": "Synthèse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 31,
+   "libelle": "Pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-charges-collaboratrice",
+   "au_plus_proche": true,
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 33,
+   "libelle": "Charges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 34,
+   "libelle": "Banque"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.6-fiche-ecriture-validee",
+   "raison": "onglet « Écritures » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 35,
+   "libelle": "Écritures"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 36,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "au_plus_proche": true,
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 37,
+   "libelle": "TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.1-cloture-role-refuse",
+   "raison": "onglet « Contrôles » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 38,
+   "libelle": "Contrôles"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-collaboratrice-son-temps",
+   "raison": "onglet « Mission » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 40,
+   "libelle": "Mission"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 44,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "au_plus_proche": true,
+   "raison": "onglet « Suivi des pièces » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-cabinet-non-verifie",
+   "index": 45,
+   "libelle": "Suivi des pièces"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-case-close",
+   "index": 28,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-case-close",
+   "index": 29,
+   "libelle": "Pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-charges-collaboratrice",
+   "au_plus_proche": true,
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-case-close",
+   "index": 31,
+   "libelle": "Charges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-case-close",
+   "index": 34,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-case-close",
+   "index": 44,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "au_plus_proche": true,
+   "raison": "onglet « Suivi des pièces 3 » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-case-close",
+   "index": 45,
+   "libelle": "Suivi des pièces 3"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-export",
+   "index": 41,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "au_plus_proche": true,
+   "raison": "onglet « Suivi des pièces » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-export",
+   "index": 42,
+   "libelle": "Suivi des pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Mois par mois » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.1-huit-cases-fermees",
+   "index": 40,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-journal-achats",
+   "index": 40,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 6 » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.1-journal-achats",
+   "index": 41,
+   "libelle": "Suivi des pièces 6"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+   "raison": "onglet « Synthèse » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-journal-clotures",
+   "index": 27,
+   "libelle": "Synthèse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-journal-clotures",
+   "index": 28,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-charges-collaboratrice",
+   "au_plus_proche": true,
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-journal-clotures",
+   "index": 31,
+   "libelle": "Charges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-journal-clotures",
+   "index": 32,
+   "libelle": "Banque"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-journal-clotures",
+   "index": 34,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "au_plus_proche": true,
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-journal-clotures",
+   "index": 35,
+   "libelle": "TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.2-liasse-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-journal-clotures",
+   "index": 38,
+   "libelle": "Conseil et IS"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-journal-clotures",
+   "index": 43,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "au_plus_proche": true,
+   "raison": "onglet « Suivi des pièces 23 » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-journal-clotures",
+   "index": 44,
+   "libelle": "Suivi des pièces 23"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 8 » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.1-journal-encaissements",
+   "index": 41,
+   "libelle": "Suivi des pièces 8"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-journal-ventes",
+   "index": 41,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "au_plus_proche": true,
+   "raison": "onglet « Suivi des pièces 11 » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-journal-ventes",
+   "index": 42,
+   "libelle": "Suivi des pièces 11"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 8 » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.1-mois-par-mois",
+   "index": 41,
+   "libelle": "Suivi des pièces 8"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 8 » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.1-mois-par-mois-exercice",
+   "index": 41,
+   "libelle": "Suivi des pièces 8"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-journal-encaissements",
+   "au_plus_proche": true,
+   "raison": "onglet « Journaux » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-mois-sans-piece",
+   "index": 39,
+   "libelle": "Journaux"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-mois-sans-piece",
+   "index": 40,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-journal-achats",
+   "raison": "onglet « Journaux » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.1-piece-et-questions",
+   "index": 39,
+   "libelle": "Journaux"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-piece-et-questions",
+   "index": 40,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+   "raison": "onglet « Synthèse » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-role-assistante",
+   "index": 19,
+   "libelle": "Synthèse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-role-assistante",
+   "index": 20,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-role-assistante",
+   "index": 24,
+   "libelle": "Banque"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-role-assistante",
+   "index": 26,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "au_plus_proche": true,
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-role-assistante",
+   "index": 27,
+   "libelle": "TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.2-liasse-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-role-assistante",
+   "index": 30,
+   "libelle": "Conseil et IS"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-journal-encaissements",
+   "au_plus_proche": true,
+   "raison": "onglet « Journaux » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-role-assistante",
+   "index": 34,
+   "libelle": "Journaux"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-role-assistante",
+   "index": 35,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-societe-suspendue",
+   "index": 41,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "au_plus_proche": true,
+   "raison": "onglet « Suivi des pièces » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-societe-suspendue",
+   "index": 42,
+   "libelle": "Suivi des pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-journal-achats",
+   "raison": "onglet « Journaux » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.1-suivi-des-pieces",
+   "index": 39,
+   "libelle": "Journaux"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-suivi-des-pieces",
+   "index": 40,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+   "raison": "onglet « Synthèse » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-ticket-ouvert",
+   "index": 27,
+   "libelle": "Synthèse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-ticket-ouvert",
+   "index": 28,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-charges-collaboratrice",
+   "au_plus_proche": true,
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-ticket-ouvert",
+   "index": 31,
+   "libelle": "Charges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-ticket-ouvert",
+   "index": 32,
+   "libelle": "Banque"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-ticket-ouvert",
+   "index": 34,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "au_plus_proche": true,
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-ticket-ouvert",
+   "index": 35,
+   "libelle": "TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.2-liasse-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.1-ticket-ouvert",
+   "index": 38,
+   "libelle": "Conseil et IS"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-ticket-ouvert",
+   "index": 43,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "au_plus_proche": true,
+   "raison": "onglet « Suivi des pièces 23 » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-ticket-ouvert",
+   "index": 44,
+   "libelle": "Suivi des pièces 23"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Mois par mois » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-zip-du-mois",
+   "index": 41,
+   "libelle": "Mois par mois"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "au_plus_proche": true,
+   "raison": "onglet « Suivi des pièces » du dossier : la page dessinée la plus proche (autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.1-zip-du-mois",
+   "index": 42,
+   "libelle": "Suivi des pièces"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+   "raison": "onglet « Synthèse » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-charges-assistante",
+   "index": 19,
+   "libelle": "Synthèse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-charges-assistante",
+   "index": 20,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-charges-assistante",
+   "index": 24,
+   "libelle": "Banque"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-charges-assistante",
+   "index": 26,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "au_plus_proche": true,
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.2-charges-assistante",
+   "index": 27,
+   "libelle": "TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.2-liasse-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-charges-assistante",
+   "index": 30,
+   "libelle": "Conseil et IS"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-charges-sans-report-du-credit",
+   "index": 27,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-charges-sans-report-du-credit",
+   "index": 28,
+   "libelle": "Pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-journal-ventes",
+   "au_plus_proche": true,
+   "raison": "onglet « Ventes et achats » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.2-charges-sans-report-du-credit",
+   "index": 29,
+   "libelle": "Ventes et achats"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-charges-sans-report-du-credit",
+   "index": 33,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+   "raison": "onglet « Synthèse » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 23,
+   "libelle": "Synthèse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 24,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 25,
+   "libelle": "Pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "au_plus_proche": true,
+   "raison": "onglet « Ventes et achats » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.2-role-sans-acces",
+   "index": 26,
+   "libelle": "Ventes et achats"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "onglet « Banque » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 28,
+   "libelle": "Banque"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.6-fiche-ecriture-validee",
+   "raison": "onglet « Écritures » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 29,
+   "libelle": "Écritures"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 30,
+   "libelle": "Comptes"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "au_plus_proche": true,
+   "raison": "onglet « TVA » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "R14.2-role-sans-acces",
+   "index": 31,
+   "libelle": "TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.1-cloture-role-refuse",
+   "raison": "onglet « Contrôles » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 32,
+   "libelle": "Contrôles"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-collaboratrice-son-temps",
+   "raison": "onglet « Mission » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 34,
+   "libelle": "Mission"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-membre-retire",
+   "raison": "onglet « Échanges » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.2-role-sans-acces",
+   "index": 35,
+   "libelle": "Échanges"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:Q16.2-tuiles-et-graphique-de-la-synthese",
+   "raison": "onglet « Synthèse » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 25,
+   "libelle": "Synthèse"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 26,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 27,
+   "libelle": "Pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Ventes et achats » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 28,
+   "libelle": "Ventes et achats"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 29,
+   "libelle": "Charges"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.4-tva-sur-la-marge-cabinet",
+   "raison": "onglet « TVA » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 33,
+   "libelle": "TVA"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:N17.2-liasse-preparee",
+   "raison": "onglet « Conseil et IS » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 36,
+   "libelle": "Conseil et IS"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:R17.4-mission-collaboratrice-son-temps",
+   "raison": "onglet « Mission » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 37,
+   "libelle": "Mission"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "15:R15.1-echanges-membre-retire",
+   "raison": "onglet « Échanges » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "R14.3-stock-et-occasions-retire",
+   "index": 38,
+   "libelle": "Échanges"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-suivi-des-pieces",
+   "raison": "onglet « Suivi des pièces 8 » du dossier : sa page dessinée pour le même compte et le même dossier",
+   "page": "N14.2-etat-du-stock-cabinet",
+   "index": 41,
+   "libelle": "Suivi des pièces 8"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.2-fiche-chef-de-mission",
+   "raison": "onglet « Fiche » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "N14.4-lien-sans-tous-les-etablissements",
+   "index": 27,
+   "libelle": "Fiche"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:R16.3-pieces-tenue-par-mon-cabinet",
+   "raison": "onglet « Pièces » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "N14.4-lien-sans-tous-les-etablissements",
+   "index": 28,
+   "libelle": "Pièces"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.1-journal-ventes",
+   "au_plus_proche": true,
+   "raison": "onglet « Ventes et achats » du dossier : la page dessinée la plus proche (même onglet, autre dossier ou autre compte du cabinet : autres données)",
+   "page": "N14.4-lien-sans-tous-les-etablissements",
+   "index": 29,
+   "libelle": "Ventes et achats"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "16:N16.3-lettrage-partiel",
+   "raison": "onglet « Comptes » du dossier : écran dessiné dans une autre partie (même cible que les pages d’Inès B.) ; candidat à relire",
+   "page": "N14.4-lien-sans-tous-les-etablissements",
+   "index": 33,
+   "libelle": "Comptes"
+  },
+  {
+   "page": "N14.5-guichet-unique-oss-cabinet",
+   "index": 24,
+   "libelle": "Dossiers",
+   "decision": "hors",
+   "cible_hors": "13:R13.3-dossiers-membre",
+   "raison": "fil d’Ariane « Dossiers » d’un membre du cabinet : la liste de ses dossiers, partie 13 (comme les autres pages « TVA » du dossier)",
+   "w19": "nouveau"
+  },
+  {
+   "page": "N14.5-guichet-unique-oss-cabinet",
+   "index": 28,
+   "libelle": "Ventes et achats",
+   "decision": "page",
+   "cible": "R14.1-mois-par-mois",
+   "raison": "onglet « Ventes et achats » du dossier : la page dessinée la plus proche (comme les autres pages « TVA » du dossier)",
+   "w19": "nouveau",
+   "au_plus_proche": true
+  },
+  {
+   "page": "N14.5-guichet-unique-oss-cabinet",
+   "index": 29,
+   "libelle": "Charges",
+   "decision": "page",
+   "cible": "R14.2-charges-collaboratrice",
+   "raison": "onglet « Charges » du dossier : la page dessinée la plus proche (comme les autres pages « TVA » du dossier)",
+   "w19": "nouveau",
+   "au_plus_proche": true
+  },
+  {
+   "decision": "page",
+   "cible": "N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti",
+   "raison": "W20 : écran dessiné (E200, W20i)",
+   "w20": "W20i",
+   "page": "E14.2-noter-une-ca3",
+   "index": 18,
+   "libelle": "Confirmer le crédit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti",
+   "raison": "W20 : écran dessiné (E200, W20i)",
+   "w20": "W20i",
+   "page": "E14.2-tva-credit-a-verifier",
+   "index": 18,
+   "libelle": "Confirmer le crédit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "raison": "W20 : écran dessiné (E201, W20i)",
+   "w20": "W20i",
+   "page": "E14.2-noter-une-ca3",
+   "index": 19,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "raison": "W20 : écran dessiné (E201, W20i)",
+   "w20": "W20i",
+   "page": "E14.2-tva-credit-a-verifier",
+   "index": 19,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20i",
+   "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "index": 24,
+   "libelle": "Enregistrer la correction",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.2-noter-une-ca3",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20i",
+   "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "index": 23,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.2-noter-une-ca3",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20i",
+   "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "index": 22,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "raison": "W20 : écran dessiné par W20",
+   "w20": "W20i",
+   "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "index": 19,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 166,
+   "libelle": "Fermer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : lien du lot (retour à la page de départ)",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 170,
+   "libelle": "Annuler",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "raison": "W20 : lien du lot",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 169,
+   "libelle": "Ajouter la charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 168,
+   "libelle": "Ajouter un autre taux",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 8,
+   "libelle": "TVA",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 167,
+   "libelle": "Retirer cette ligne",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:F17.12-E14.1-charges-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 157,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:F17.12-E14.1-charges-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 158,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 159,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 160,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 161,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 162,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 163,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 164,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu reliée par relier.py",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "index": 12,
+   "libelle": "Factures reçues",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:F17.12-E14.1-charges-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 157,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:F17.12-E14.1-charges-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 158,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 159,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 160,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 161,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 162,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 163,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 164,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu reliée par relier.py",
+   "w20": "W20u",
+   "page": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare-apres",
+   "index": 12,
+   "libelle": "Factures reçues",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2:P10-profil-expert-comptable",
+   "raison": "W20 : lien du lot",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 165,
+   "libelle": "Votre profil",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 166,
+   "libelle": "Thème clair ou sombre",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:N13-aide-et-contact",
+   "raison": "W20 : lien du lot",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 167,
+   "libelle": "Aide et contact",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 168,
+   "libelle": "Écrire à l’éditeur",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "affichage",
+   "raison": "W20 : lien du lot (geste d’affichage)",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 169,
+   "libelle": "Informations légales",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "2b:C1-connexion-v2",
+   "raison": "W20 : lien du lot",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 170,
+   "libelle": "Déconnexion",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:F17.12-E14.1-charges-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 157,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": "17:F17.12-E14.1-charges-expert-comptable",
+   "candidats_hors": [],
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 158,
+   "libelle": "Corriger",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 159,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 160,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 161,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 162,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-charges-expert-comptable",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 163,
+   "libelle": "Valider",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "R14.2-renvoyer-une-charge",
+   "raison": "W20 : comme l’élément pareil de la page de départ",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 164,
+   "libelle": "Renvoyer",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "hors",
+   "cible_hors": null,
+   "raison": "W20 : entrée de menu reliée par relier.py",
+   "w20": "W20u",
+   "page": "E14.1-menu-du-compte-expert-comptable-declare",
+   "index": 12,
+   "libelle": "Factures reçues",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti",
+   "raison": "W20 suite : écran dessiné (E200, W20i)",
+   "w20": "suite",
+   "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "index": 18,
+   "libelle": "Confirmer le crédit",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.1-ventes-et-achats-piece-ouverte",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.4-tva-sur-la-marge-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.1-ventes-et-achats-case-fermee",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.1-ventes-et-achats-mois-par-mois",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.4-comptabilite-lecture-seule",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.1-ventes-et-achats-suivi-des-pieces",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.3-bonjour-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.2-tva-credit-a-verifier",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.2-tva-apres-confirmer-credit-bandeau-verifier-reti",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.3-telecharger-etat-du-stock",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.3-bonjour-expert-comptable-rien-a-faire",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.2-noter-une-ca3",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.4-parametres-fiscaux-en-lecture-seule",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.4-ventes-dans-l-union-et-e-reporting-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.3-telechargement-expire",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.4-identite-en-lecture-seule",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.1-ventes-et-achats-journaux",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.2-fenetre-corriger-credit-tva-depart-avec-motif-ob-apres",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 19,
+   "libelle": "Ajouter une charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 33,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 44,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 45,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 56,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 57,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 68,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 69,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 81,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 82,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 83,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 84,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 85,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 86,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 87,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 88,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 89,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 90,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 91,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 92,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 93,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 94,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 95,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 96,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 97,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 98,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 99,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 100,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 101,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 102,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 103,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 105,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 116,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 117,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 129,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 140,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 141,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.9-types-de-charge-montres-au-comptable",
+   "index": 153,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.2-etat-du-stock-sans-produit",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "N14.2-etat-du-stock-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 21,
+   "libelle": "Ajouter une charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 35,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 46,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 47,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 58,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 59,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 70,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 71,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 83,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 84,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 85,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 86,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 87,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 88,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 89,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 90,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 91,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 92,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 93,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 94,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 95,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 96,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 97,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 98,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 99,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 100,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 101,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 102,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 103,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 104,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 105,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 107,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 118,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 119,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 131,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 142,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 143,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "E14.1-charges-expert-comptable",
+   "index": 155,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "E14.4-banque-lecture-seule",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-menu-du-compte-expert-comptable-declare",
+   "raison": "W20 manuel : bouton du compte : le menu du compte de l’expert-comptable déclaré (W20u, ecrans.md l. 74)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 3,
+   "libelle": "JP Jean P. Expert-comptable · Cabinet Voisin",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 19,
+   "libelle": "Ajouter une charge",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 33,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 44,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 45,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 56,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 57,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 68,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 69,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 81,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 82,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 83,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 84,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 85,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 86,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 87,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 88,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 89,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 90,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 91,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 92,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 93,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 94,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 95,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 96,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 97,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 98,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 99,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 100,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 101,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 102,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 103,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 105,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 116,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 117,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 129,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 140,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 141,
+   "libelle": "·",
+   "w16": "nouveau"
+  },
+  {
+   "decision": "page",
+   "cible": "E14.1-fenetre-ajouter-une-charge-expert-comptable-declare",
+   "raison": "W20 manuel : case vide ou « Ajouter une charge » : la fenêtre d’ajout d’une charge de l’expert-comptable déclaré (W20u, charges-et-tva.md l. 19, 25)",
+   "w20": "manuel",
+   "page": "F14.10-tva-du-mois-votre-tableau-de-bord",
+   "index": 153,
+   "libelle": "·",
+   "w16": "nouveau"
+  }
+ ]
+}

@@ -1,0 +1,44 @@
+Société suspendue par l'éditeur : le motif, propriétaire
+Annotation de maquette · ne se code pas
+Ajout · Société suspendue par l'éditeur, vue par H. Morel, propriétaire : la catégorie du motif sous le bandeau. Les autres comptes lisent le bandeau seul, déjà dessiné.
+Ajout · « Motif : Fraude ou usage contraire aux conditions. Seul l'éditeur peut lever cette suspension. » pour le propriétaire et les administrateurs de tous les établissements ; les autres comptes ne voient que le bandeau (administration-de-l-editeur.md l. 52).
+Ajout · la suspension se notifie le jour même par e-mail et bandeau, avec la catégorie du motif et « Contacter l'éditeur » (administration-de-l-editeur.md l. 53).
+Écran touché · suspension par l'éditeur, de la partie 24 (E24.2, de Claude) : gardée telle quelle, la ligne du motif s'y ajoute.
+D5 · seul l'éditeur lève sa suspension ; ni un paiement ni une réouverture ne la lèvent (administration-de-l-editeur.md l. 55).
+Données fixes · catégorie du motif d'exemple ; Atelier Morel est la société de E24.2.
+P PILIQI Administration de la société
+Rechercher Ctrl K
+1
+HM H. Morel Propriétaire · SARL Atelier Morel
+Vous êtes connecté. Dernière connexion : 02/12/2027 à 18:04.
+AM ATELIER MOREL SIREN 001 122 332
+Tableau de bord
+Cabinet comptable
+Comptes
+Vérification
+Identité
+Établissements
+Paramètres fiscaux
+Les caisses
+Charges
+TVA
+Télécharger les documents
+Journal d'audit
+Tableau de bord
+Atelier Morel · SIREN 001 122 332
+Suspendue par l'éditeur
+Votre société est suspendue
+Tous vos établissements sont en lecture seule : plus aucune vente ni aucun e-mail aux clients. Vous consultez et téléchargez encore vos documents, vous gérez votre équipe, et vos clôtures, déclarations et preuves continuent jusqu'au bout.
+Suspendue par l'éditeur le 22/11/2027. Aucun paiement ne lève cette suspension : l'éditeur seul la lève.
+Motif : Fraude ou usage contraire aux conditions. Seul l'éditeur peut lever cette suspension.
+Ce qui reste possible
+Consulter et télécharger vos documents, registres et journaux.
+Gérer votre équipe et fermer un établissement.
+Clôturer vos caisses, déposer et faire valider vos déclarations de TVA.
+Payer votre abonnement et télécharger vos factures de PILIQI.
+Recevoir vos factures d'achat.
+Ce qui est arrêté
+Créer un ticket, une facture, un avoir, un devis numéroté ou un encaissement.
+Envoyer un e-mail à un client.
+Créer ou rouvrir un établissement, modifier ses paramètres ou ses activités.
+Une question sur la suspension ? Contacter l'éditeur

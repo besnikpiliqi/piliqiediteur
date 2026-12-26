@@ -1,0 +1,58 @@
+Postes reconnus · navigateur reconnu, établissement d'un cabinet · PILIQI
+Annotation de maquette · ne se code pas
+Nouvel écran · Liste « Postes reconnus » d'un établissement du cabinet après « Reconnaître » : le navigateur de Claire D. figure comme « Bureau du cabinet », « Actif » et « Ce navigateur » (connexion-et-securite.md l. 75 et l. 76).
+Ajout · la ligne du nouveau poste garde sa dernière connexion, renouvelée à chaque connexion réussie depuis ce poste (connexion-et-securite.md l. 75).
+P PILIQI Établissement
+Rechercher Ctrl K
+1
+CD Claire D. Propriétaire · Cabinet Exemple
+CA Cabinet Exemple · Lyon 2e CABINET EXEMPLE · CAB
+Tableau de bord
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Factures d'achat
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Relances
+Postes reconnus
+Sur un poste reconnu, « Rester connecté » et « Ne plus demander le code » ne sont jamais proposés.
+Reconnaître ce navigateur
+Poste
+Ce navigateur
+Reconnu par
+Le
+Dernière connexion
+Retiré
+Actions
+Bureau du cabinet Actif
+Ce navigateur
+Claire D.
+03/12/2027
+03/12/2027
+—
+Retirer
+Poste du cabinet Actif
+Claire D.
+12/03/2027
+03/12/2027
+—
+Retirer
+Affichage de 1 à 2 sur 2 résultats

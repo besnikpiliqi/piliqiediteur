@@ -1,0 +1,2003 @@
+{
+ "lot": "W27d",
+ "objet": "Abonnement de SAS Mobile Express : cinq caisses au comptoir actives (PAR, MTR, VIN, SDE, CAY ; CRS fermé le 30/11/2027), montants recalculés ligne par ligne ; la rangée « Caisses au comptoir » de « Changer votre formule et vos options » ; la désactivation de la caisse de Vincennes · Château.",
+ "apres_le_lot": "W26 (s’il touche une page de ce lot, W27 se dessine sur la page telle que W26 la laisse)",
+ "copies_avant": "travail/W27/avant/W27d/",
+ "regle_des_pages_vivantes": "Quand une page a une copie dans images-module-1d ou images-module-1c, la page vivante est la copie 1d, sinon la copie 1c ; une autre variante ne se corrige que si son texte visible est le même que celui de la page vivante ; sinon elle est figée et ne se touche pas (champ « figees »).",
+ "ecrans": [
+  {
+   "id": "W27d-1",
+   "ecran": "Fenêtre « Désactiver la caisse au comptoir de Vincennes · Château ? », ouverte depuis l'interrupteur de la rangée « Caisses au comptoir » (03/12/2027) : « Elle se désactive ce soir à minuit, après la clôture du jour : les caisses personnelles encore ouvertes se ferment, les ventes en attente et les tables sont abandonnées. Vous pouvez annuler jusque-là. » ; « Tickets, clôtures, relevés et journaux restent à lire et à télécharger dix ans. » ; « Décembre compte 3 jours sur 31 pour cette caisse : 1,94 € HT. À partir de janvier : 325,00 € HT par mois (377,40 € TTC). » ; « Vincennes · Château vendra en factures, sans tickets. » ; code de double authentification à six chiffres (garde d'une option, caisse-et-clotures.md l. 128 ; refusé depuis un poste reconnu) ; « Annuler » et « Désactiver ce soir ».",
+   "page_nouvelle": "N24.18-desactiver-la-caisse-vincennes-fenetre",
+   "dossier": "images-module-24",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express",
+   "depart": {
+    "page": "N24.10-changer-votre-formule-fenetre",
+    "chemin": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+    "compte": "S. Haddad, propriétaire de SAS Mobile Express",
+    "libelle": "Vincennes · Château (interrupteur de la caisse)",
+    "menu": "contenu"
+   },
+   "raison": "caisse-et-clotures.md l. 129 (désactivation à la fin du jour, après la clôture du jour, jamais refusée, annulable, jour compté) ; caisse-et-clotures.md l. 128 (gardes d'une option) ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:N24.4-resilier-fenetre (fenêtre qui annonce un effet futur)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Désactiver ce soir",
+     "cible": "24:N24.18-desactiver-la-caisse-vincennes-apres"
+    },
+    {
+     "libelle": "Annuler",
+     "cible": "24:N24.10-changer-votre-formule-fenetre"
+    }
+   ],
+   "contenu_exige": [
+    "ce soir à minuit",
+    "3 jours sur 31",
+    "1,94 € HT",
+    "325,00 € HT par mois",
+    "377,40 € TTC",
+    "Désactiver ce soir"
+   ],
+   "contenu_interdit": []
+  },
+  {
+   "id": "W27d-2",
+   "ecran": "Page « Abonnement » de SAS Mobile Express après la demande (03/12/2027) : bandeau « La caisse au comptoir de Vincennes · Château se désactive ce soir à minuit. » avec « Annuler la désactivation » ; « Ce mois-ci » : la ligne « Caisse au comptoir · Vincennes · Château » passe à 3 jours sur 31, 1,94 € ; Total HT prévu 326,94 € ; TVA 52,79 € (49,39 € à 20 % sur 246,94 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA) ; Total TTC prévu 379,73 € ; « vos options : 4 établissements, 4 caisses au comptoir à partir du 04/12/2027, 10 comptes et 180 factures en plus ».",
+   "page_nouvelle": "N24.18-desactiver-la-caisse-vincennes-apres",
+   "dossier": "images-module-24",
+   "who": "S. Haddad, propriétaire de SAS Mobile Express",
+   "depart": {
+    "page": "N24.18-desactiver-la-caisse-vincennes-fenetre",
+    "chemin": "images-module-24/N24.18-desactiver-la-caisse-vincennes-fenetre.html",
+    "compte": "S. Haddad, propriétaire de SAS Mobile Express",
+    "libelle": "Désactiver ce soir",
+    "menu": "contenu",
+    "nouvelle": true
+   },
+   "raison": "caisse-et-clotures.md l. 129 (désactivation à la fin du jour, après la clôture du jour, jamais refusée, annulable, jour compté)",
+   "modeles_vus_par_un_autre_compte": [
+    "24:N24.1-abonnement-actif (une fois corrigée)"
+   ],
+   "autres_boutons": [],
+   "liens_attendus": [
+    {
+     "libelle": "Annuler la désactivation",
+     "cible": "24:N24.1-abonnement-actif"
+    }
+   ],
+   "contenu_exige": [
+    "se désactive ce soir à minuit",
+    "Annuler la désactivation",
+    "1,94 €",
+    "326,94 €",
+    "52,79 €",
+    "379,73 €"
+   ],
+   "contenu_interdit": []
+  }
+ ],
+ "pages_a_corriger": [
+  {
+   "id": "W27d-C1",
+   "page": "N24.1-abonnement-actif",
+   "chemin": "images-module-24/N24.1-abonnement-actif.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C2",
+   "page": "N24.1-abonnement-carte-expire",
+   "chemin": "images-module-24/N24.1-abonnement-carte-expire.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C3",
+   "page": "N24.1-abonnement-mandat-revoque",
+   "chemin": "images-module-24/N24.1-abonnement-mandat-revoque.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C4",
+   "page": "N24.1-abonnement-poste-reconnu",
+   "chemin": "images-module-24/N24.1-abonnement-poste-reconnu.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C5",
+   "page": "N24.1-abonnement-resiliation-a-venir",
+   "chemin": "images-module-24/N24.1-abonnement-resiliation-a-venir.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C6",
+   "page": "images-module-24-N24.1-abonnement-vue-de-l-administrateur",
+   "chemin": "images-module-1c/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html",
+   "who": "Rechercher Ctrl K 1 LF L. Fontaine Administrateur de tous les établissements",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C7",
+   "page": "images-module-24-N24.1-abonnement-vue-de-l-administrateur",
+   "chemin": "images-module-1d/images-module-24-N24.1-abonnement-vue-de-l-administrateur.html",
+   "who": "Rechercher Ctrl K 1 LF L. Fontaine Administrateur de tous les établissements",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C8",
+   "page": "N24.1-abonnement-vue-de-l-administrateur",
+   "chemin": "images-module-24/N24.1-abonnement-vue-de-l-administrateur.html",
+   "who": "Rechercher Ctrl K 1 LF L. Fontaine Administrateur de tous les établissements",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C9",
+   "page": "N24.1-abonnement-suspension-annoncee",
+   "chemin": "images-module-24/N24.1-abonnement-suspension-annoncee.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "270,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "366,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C10",
+   "page": "N24.3-fenetre-carte",
+   "chemin": "images-module-24/N24.3-fenetre-carte.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C11",
+   "page": "N24.3-fenetre-code-incorrect",
+   "chemin": "images-module-24/N24.3-fenetre-code-incorrect.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C12",
+   "page": "N24.3-fenetre-prelevement-sepa",
+   "chemin": "images-module-24/N24.3-fenetre-prelevement-sepa.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C13",
+   "page": "N24.4-resilier-date-future",
+   "chemin": "images-module-24/N24.4-resilier-date-future.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C14",
+   "page": "N24.4-resilier-fenetre",
+   "chemin": "images-module-24/N24.4-resilier-fenetre.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C15",
+   "page": "N24.4-resilier-refus-code",
+   "chemin": "images-module-24/N24.4-resilier-refus-code.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C16",
+   "page": "N24.4-resilier-refus-nom",
+   "chemin": "images-module-24/N24.4-resilier-refus-nom.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C17",
+   "page": "N24.4-resilier-refus-poste-reconnu",
+   "chemin": "images-module-24/N24.4-resilier-refus-poste-reconnu.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Ce qui est propre à la page (fenêtre, refus, bandeau) ne change pas.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C18",
+   "page": "N24.1-abonnement-baisse-a-venir",
+   "chemin": "images-module-24/N24.1-abonnement-baisse-a-venir.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Baisse à venir : 235,00 → 335,00 € HT par mois, 275,70 → 389,40 € TTC (les cinq caisses restent).",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54 (prix gardés)",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "235,00 €"
+    },
+    {
+     "texte": "275,70 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "335,00 €"
+    },
+    {
+     "texte": "389,40 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C19",
+   "page": "N24.1-abonnement-prix-annonce",
+   "chemin": "images-module-24/N24.1-abonnement-prix-annonce.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Prix annoncé (Complète à 84,00 € HT) : 250,00 → 350,00 € HT par mois, 407,40 € TTC ; la caisse au comptoir reste à 20,00 € HT.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus) ; abonnements-formules.md l. 54 (prix gardés)",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "250,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "350,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C20",
+   "page": "N24.1-abonnement-en-retard",
+   "chemin": "images-module-24/N24.1-abonnement-en-retard.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci » (novembre 2027), après chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château et Créteil · Soleil, 30 jours sur 30, 20,00 € à 20 % ; Saint-Denis · Centre, 19 jours sur 30, 12,67 € à 8,5 % ; Cayenne · Centre, 29 jours sur 30, 19,33 €, sans TVA. Montants (novembre 2027 prévu) : Total HT prévu 257,00 → 369,00 € ; TVA 46,08 → 63,15 € (61,00 € à 20 % sur 305,00 € et 2,15 € à 8,5 % sur 25,34 € ; Cayenne, sans TVA, 38,66 €) ; TTC prévu 303,08 → 432,15 € ; dernière facture 000010 : 294,00 → 390,00 € TTC (325,00 € HT) ; reste dû 270,00 → 366,00 €. Prix par mois 245,00 → 345,00 € HT. Là où la page cite la facture de novembre 000012 : 308,12 → 437,19 € TTC.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 294,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 257,00 €"
+    },
+    {
+     "texte": "TVA 46,08 €"
+    },
+    {
+     "texte": "Montant prévu 303,08 € TTC"
+    },
+    {
+     "texte": "270,00 €"
+    },
+    {
+     "texte": "308,12"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 390,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 369,00 €"
+    },
+    {
+     "texte": "TVA 63,15 €"
+    },
+    {
+     "texte": "Montant prévu 432,15 € TTC"
+    },
+    {
+     "texte": "366,00 €"
+    },
+    {
+     "texte": "437,19"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C21",
+   "page": "N24.1-abonnement-paiement-echoue",
+   "chemin": "images-module-24/N24.1-abonnement-paiement-echoue.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci » (novembre 2027), après chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château et Créteil · Soleil, 30 jours sur 30, 20,00 € à 20 % ; Saint-Denis · Centre, 19 jours sur 30, 12,67 € à 8,5 % ; Cayenne · Centre, 29 jours sur 30, 19,33 €, sans TVA. Montants (novembre 2027 prévu) : Total HT prévu 257,00 → 369,00 € ; TVA 46,08 → 63,15 € (61,00 € à 20 % sur 305,00 € et 2,15 € à 8,5 % sur 25,34 € ; Cayenne, sans TVA, 38,66 €) ; TTC prévu 303,08 → 432,15 € ; dernière facture 000010 : 294,00 → 390,00 € TTC (325,00 € HT) ; reste dû 270,00 → 366,00 €. Prix par mois 245,00 → 345,00 € HT. Là où la page cite la facture de novembre 000012 : 308,12 → 437,19 € TTC.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 294,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 257,00 €"
+    },
+    {
+     "texte": "TVA 46,08 €"
+    },
+    {
+     "texte": "Montant prévu 303,08 € TTC"
+    },
+    {
+     "texte": "308,12"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 390,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 369,00 €"
+    },
+    {
+     "texte": "TVA 63,15 €"
+    },
+    {
+     "texte": "Montant prévu 432,15 € TTC"
+    },
+    {
+     "texte": "437,19"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C22",
+   "page": "N24.3-regler-maintenant-choix",
+   "chemin": "images-module-24/N24.3-regler-maintenant-choix.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci » (novembre 2027), après chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château et Créteil · Soleil, 30 jours sur 30, 20,00 € à 20 % ; Saint-Denis · Centre, 19 jours sur 30, 12,67 € à 8,5 % ; Cayenne · Centre, 29 jours sur 30, 19,33 €, sans TVA. Montants (novembre 2027 prévu) : Total HT prévu 257,00 → 369,00 € ; TVA 46,08 → 63,15 € (61,00 € à 20 % sur 305,00 € et 2,15 € à 8,5 % sur 25,34 € ; Cayenne, sans TVA, 38,66 €) ; TTC prévu 303,08 → 432,15 € ; dernière facture 000010 : 294,00 → 390,00 € TTC (325,00 € HT) ; reste dû 270,00 → 366,00 €. Prix par mois 245,00 → 345,00 € HT. Là où la page cite la facture de novembre 000012 : 308,12 → 437,19 € TTC.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 294,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 257,00 €"
+    },
+    {
+     "texte": "TVA 46,08 €"
+    },
+    {
+     "texte": "Montant prévu 303,08 € TTC"
+    },
+    {
+     "texte": "270,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 390,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 369,00 €"
+    },
+    {
+     "texte": "TVA 63,15 €"
+    },
+    {
+     "texte": "Montant prévu 432,15 € TTC"
+    },
+    {
+     "texte": "366,00 €"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C23",
+   "page": "N24.3-regler-maintenant-rien-a-payer",
+   "chemin": "images-module-24/N24.3-regler-maintenant-rien-a-payer.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci » (novembre 2027), après chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château et Créteil · Soleil, 30 jours sur 30, 20,00 € à 20 % ; Saint-Denis · Centre, 19 jours sur 30, 12,67 € à 8,5 % ; Cayenne · Centre, 29 jours sur 30, 19,33 €, sans TVA. Montants (novembre 2027 prévu) : Total HT prévu 257,00 → 369,00 € ; TVA 46,08 → 63,15 € (61,00 € à 20 % sur 305,00 € et 2,15 € à 8,5 % sur 25,34 € ; Cayenne, sans TVA, 38,66 €) ; TTC prévu 303,08 → 432,15 € ; dernière facture 000010 : 294,00 → 390,00 € TTC (325,00 € HT) ; reste dû 270,00 → 366,00 €. Prix par mois 245,00 → 345,00 € HT. Là où la page cite la facture de novembre 000012 : 308,12 → 437,19 € TTC.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 294,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 257,00 €"
+    },
+    {
+     "texte": "TVA 46,08 €"
+    },
+    {
+     "texte": "Montant prévu 303,08 € TTC"
+    },
+    {
+     "texte": "270,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 390,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 369,00 €"
+    },
+    {
+     "texte": "TVA 63,15 €"
+    },
+    {
+     "texte": "Montant prévu 432,15 € TTC"
+    },
+    {
+     "texte": "366,00 €"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C24",
+   "page": "N24.3-regler-maintenant-virement",
+   "chemin": "images-module-24/N24.3-regler-maintenant-virement.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci » (novembre 2027), après chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château et Créteil · Soleil, 30 jours sur 30, 20,00 € à 20 % ; Saint-Denis · Centre, 19 jours sur 30, 12,67 € à 8,5 % ; Cayenne · Centre, 29 jours sur 30, 19,33 €, sans TVA. Montants (novembre 2027 prévu) : Total HT prévu 257,00 → 369,00 € ; TVA 46,08 → 63,15 € (61,00 € à 20 % sur 305,00 € et 2,15 € à 8,5 % sur 25,34 € ; Cayenne, sans TVA, 38,66 €) ; TTC prévu 303,08 → 432,15 € ; dernière facture 000010 : 294,00 → 390,00 € TTC (325,00 € HT) ; reste dû 270,00 → 366,00 €. Prix par mois 245,00 → 345,00 € HT. Là où la page cite la facture de novembre 000012 : 308,12 → 437,19 € TTC.",
+   "raison": "abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "24:N24.1-abonnement-actif (une fois corrigée)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 294,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 257,00 €"
+    },
+    {
+     "texte": "TVA 46,08 €"
+    },
+    {
+     "texte": "Montant prévu 303,08 € TTC"
+    },
+    {
+     "texte": "270,00 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000010 · 390,00 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 369,00 €"
+    },
+    {
+     "texte": "TVA 63,15 €"
+    },
+    {
+     "texte": "Montant prévu 432,15 € TTC"
+    },
+    {
+     "texte": "366,00 €"
+    },
+    {
+     "texte": "Caisse au comptoir ·"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C25",
+   "page": "N24.10-changer-votre-formule-fenetre",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-fenetre.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Nouvelle rangée « Caisses au comptoir », sous celle des établissements : une ligne par établissement ouvert avec son interrupteur et son prix — Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château, Saint-Denis · Centre, Cayenne · Centre, toutes actives, 20,00 € HT par mois chacune ; Créteil · Soleil, fermé, sans interrupteur, « Fermé : sa caisse garde son état » ; puis « 5 caisses au comptoir : 100,00 € HT par mois ». Désactiver un interrupteur ouvre la fenêtre de N24.18 ; l'activer, celle de l'activation (code). Les totaux de la fenêtre comptent les caisses : prix actuel 345,00 € HT par mois. Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ».",
+   "raison": "abonnements-formules.md l. 55 ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "24:N24.10-changer-votre-formule-fenetre (rangées d’options existantes)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "235,00 €"
+    },
+    {
+     "texte": "275,70 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "335,00 €"
+    },
+    {
+     "texte": "389,40 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisses au comptoir"
+    },
+    {
+     "texte": "5 caisses au comptoir : 100,00 € HT par mois"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C26",
+   "page": "N24.10-changer-votre-formule-sous-la-complete",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-sous-la-complete.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Nouvelle rangée « Caisses au comptoir », sous celle des établissements : une ligne par établissement ouvert avec son interrupteur et son prix — Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château, Saint-Denis · Centre, Cayenne · Centre, toutes actives, 20,00 € HT par mois chacune ; Créteil · Soleil, fermé, sans interrupteur, « Fermé : sa caisse garde son état » ; puis « 5 caisses au comptoir : 100,00 € HT par mois ». Désactiver un interrupteur ouvre la fenêtre de N24.18 ; l'activer, celle de l'activation (code). Les totaux de la fenêtre comptent les caisses : prix actuel 345,00 € HT par mois. Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Choix d'une formule plus basse (l'Étendue) : « Dès le 01/01/2028 : 211,00 € HT par mois (246,90 € TTC), au lieu de 245,00 € HT » devient « 311,00 € HT par mois (360,60 € TTC), au lieu de 345,00 € HT » (les cinq caisses restent).",
+   "raison": "abonnements-formules.md l. 55 ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "24:N24.10-changer-votre-formule-fenetre (rangées d’options existantes)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    },
+    {
+     "texte": "211,00 €"
+    },
+    {
+     "texte": "246,90 €"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "311,00 €"
+    },
+    {
+     "texte": "360,60 €"
+    },
+    {
+     "texte": "Caisses au comptoir"
+    },
+    {
+     "texte": "5 caisses au comptoir : 100,00 € HT par mois"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C27",
+   "page": "N24.10-changer-votre-formule-refus-poste-reconnu",
+   "chemin": "images-module-24/N24.10-changer-votre-formule-refus-poste-reconnu.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Nouvelle rangée « Caisses au comptoir », sous celle des établissements : une ligne par établissement ouvert avec son interrupteur et son prix — Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux, Vincennes · Château, Saint-Denis · Centre, Cayenne · Centre, toutes actives, 20,00 € HT par mois chacune ; Créteil · Soleil, fermé, sans interrupteur, « Fermé : sa caisse garde son état » ; puis « 5 caisses au comptoir : 100,00 € HT par mois ». Désactiver un interrupteur ouvre la fenêtre de N24.18 ; l'activer, celle de l'activation (code). Les totaux de la fenêtre comptent les caisses : prix actuel 345,00 € HT par mois. Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ».",
+   "raison": "abonnements-formules.md l. 55 ; abonnements.md (jour compté, au jour près) ; abonnements-formules.md l. 54 (comptée par jour comme un établissement en plus)",
+   "modele": "24:N24.10-changer-votre-formule-fenetre (rangées d’options existantes)",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Caisses au comptoir"
+    },
+    {
+     "texte": "5 caisses au comptoir : 100,00 € HT par mois"
+    }
+   ]
+  },
+  {
+   "id": "W27d-C28",
+   "page": "N24.13-passer-a-l-annee-fenetre",
+   "chemin": "images-module-24/N24.13-passer-a-l-annee-fenetre.html",
+   "who": "Rechercher Ctrl K 1 SH S. Haddad Propriétaire · SAS Mobile Express",
+   "ce_qui_change": "Dans « Ce mois-ci », après la ligne de chaque établissement, sa ligne « Caisse au comptoir · [établissement] » : Paris 11e · Oberkampf, Montreuil · Croix-de-Chavaux et Vincennes · Château, 31 jours sur 31, 20,00 € à 20 % ; Saint-Denis · Centre, 31 jours sur 31, 20,00 € à 8,5 % ; Cayenne · Centre, 31 jours sur 31, 20,00 €, sans TVA. Sous « Un établissement en plus se compte au jour près, les jours où il est ouvert. », ajouter « Une caisse au comptoir aussi, les jours où elle est active et son établissement ouvert. » Montants (décembre 2027 prévu au 03/12/2027) : 245,00 → 345,00 € HT par mois ; TVA 42,70 → 56,40 € (« 53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 € (Saint-Denis) ; Cayenne, sans TVA ») ; TTC prévu 287,70 → 401,40 € ; dernière facture 000012 : 308,12 → 437,19 € TTC, « facture de novembre : 373,20 € HT, dont 14 factures au-delà, 4,20 € HT ». Fenêtre « Passer à l'année » : ligne « Caisses au comptoir : 5 × 20,00 € × 12 = 1 200,00 € » ; sans remise 2 940,00 → 4 140,00 € HT ; remise de 15 % 441,00 → 621,00 € ; à payer 2 499,00 → 3 519,00 € HT, TVA 575,28 € (540,60 € à 20 % sur 2 703,00 € ; 34,68 € à 8,5 % sur 408,00 € ; Cayenne, 408,00 € sans TVA), 2 934,54 → 4 094,28 € TTC ; « Le plus grand nombre de caisses actives atteint dans l'année se paie douze mois, moins 15 %. Aucune désactivation ne se rembourse. »",
+   "raison": "abonnements-formules.md l. 54 (à l'année : le plus grand nombre atteint, moins 15 %, rien de remboursé)",
+   "modele": "24:N24.13-passer-a-l-annee-fenetre",
+   "figees": [],
+   "doit_disparaitre": [
+    {
+     "texte": "2 499,00"
+    },
+    {
+     "texte": "2 934,54"
+    },
+    {
+     "texte": "2 940,00"
+    },
+    {
+     "texte": "441,00"
+    },
+    {
+     "texte": "245,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 308,12 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 245,00 €"
+    },
+    {
+     "texte": "TVA 42,70 €"
+    },
+    {
+     "texte": "Total TTC prévu 287,70 €"
+    },
+    {
+     "texte": "Montant prévu 287,70 € TTC"
+    },
+    {
+     "texte": "41,00 € à 20 % sur 205,00 € et 1,70 € à 8,5 % sur 20,00 €"
+    },
+    {
+     "texte": "261,20"
+    }
+   ],
+   "doit_apparaitre": [
+    {
+     "texte": "3 519,00"
+    },
+    {
+     "texte": "4 094,28"
+    },
+    {
+     "texte": "4 140,00"
+    },
+    {
+     "texte": "621,00"
+    },
+    {
+     "texte": "345,00 € HT par mois"
+    },
+    {
+     "texte": "000012 · 437,19 € TTC"
+    },
+    {
+     "texte": "vos options : 4 établissements, 5 caisses au comptoir, 10 comptes et 180 factures en plus"
+    },
+    {
+     "texte": "Total HT prévu 345,00 €"
+    },
+    {
+     "texte": "TVA 56,40 €"
+    },
+    {
+     "texte": "Total TTC prévu 401,40 €"
+    },
+    {
+     "texte": "Montant prévu 401,40 € TTC"
+    },
+    {
+     "texte": "53,00 € à 20 % sur 265,00 € et 3,40 € à 8,5 % sur 40,00 €"
+    },
+    {
+     "texte": "373,20"
+    },
+    {
+     "texte": "Aucune désactivation ne se rembourse."
+    }
+   ]
+  }
+ ]
+}

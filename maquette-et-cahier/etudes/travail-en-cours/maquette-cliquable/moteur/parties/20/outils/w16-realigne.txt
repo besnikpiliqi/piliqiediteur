@@ -1,0 +1,30 @@
+retirée (élément disparu de la page) : N20.4-aucun-compte-a-verifier #33 « Créer ma démonstration » (a_dessiner)
+déplacée : N20.4-aucun-compte-a-verifier #34 -> #33 « Modifier »
+déplacée : N20.4-aucun-compte-a-verifier #35 -> #34 « Indiquer ou voir le crédit de TVA »
+déplacée : N20.4-aucun-compte-a-verifier #38 -> #37 « Voir les chiffres »
+déplacée : N20.4-aucun-compte-a-verifier #42 -> #41 « Voir les chiffres »
+déplacée : N20.4-aucun-compte-a-verifier #45 -> #44 « Voir les chiffres »
+déplacée : N20.4-aucun-compte-a-verifier #47 -> #46 « 10 »
+déplacée : N20.4-aucun-compte-a-verifier #48 -> #47 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : N20.4-aucun-compte-a-verifier #49 -> #48 « 10 »
+déplacée : N20.4-aucun-compte-a-verifier #51 -> #50 « 6 »
+retirée (élément disparu de la page) : N20.4-carte-comptes-bancaires-a-verifier-administrateur #31 « Créer ma démonstration » (a_dessiner)
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #32 -> #31 « Modifier »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #33 -> #32 « Indiquer ou voir le crédit de TVA »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #36 -> #35 « Voir les chiffres »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #40 -> #39 « Voir les chiffres »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #43 -> #42 « Voir les chiffres »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #45 -> #44 « 10 »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #46 -> #45 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #47 -> #46 « 10 »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-administrateur #49 -> #48 « 6 »
+retirée (élément disparu de la page) : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #35 « Créer ma démonstration » (a_dessiner)
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #36 -> #35 « Modifier »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #37 -> #36 « Indiquer ou voir le crédit de TVA »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #40 -> #39 « Voir les chiffres »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #44 -> #43 « Voir les chiffres »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #47 -> #46 « Voir les chiffres »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #49 -> #48 « 10 »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #50 -> #49 « 2 brouillons de facture · 1 devis qui expire · 1 achat à valider · 1 pièce du fournisseur manquante · 1 produit en stock bas · 3 avoirs non utilisés (251,80 €) »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #51 -> #50 « 10 »
+déplacée : N20.4-carte-comptes-bancaires-a-verifier-proprietaire #53 -> #52 « 6 »

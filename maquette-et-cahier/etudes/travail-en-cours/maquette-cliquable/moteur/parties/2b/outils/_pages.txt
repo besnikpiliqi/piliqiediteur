@@ -1,0 +1,214 @@
+A2-diffusion-partielle-v2 | Inscription · diffusion partielle (v2) | 
+    Le texte disait que le courrier part à l’adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ».
+A3-inscription-anti-robot-echec | Inscription · anti-robot refusé | 
+    Deux états de l’anti-robot de l’inscription, sur l’écran v2.
+A3-inscription-anti-robot-en-cours | Inscription · anti-robot en cours | 
+    Deux états de l’anti-robot de l’inscription, sur l’écran v2.
+A3-inscription-proprietaire-v2 | Inscription · le propriétaire (v2) | 
+    Le lien et le PDF des conditions, l’information PC0, les deux voies du mot de passe et l’anti-robot s’ajoutent ; le reste de l’écran est inchangé.
+A3-mot-de-passe-refus-v2 | Inscription · mots de passe refusés (v2) | 
+    Deux refus de plus (trois sortes, mot de passe courant), trois états nouveaux ; les états acceptés sont inchangés.
+K1-code-saisie-v2 | Le code du courrier · la saisie (v2) | 
+    Deux cases, règles du mot de passe, information PC0b et anti-robot s’ajoutent ; le reste de l’écran est inchangé.
+K2-code-faux-v2 | Le code du courrier · code refusé (v2) | 
+    Deux cases, règles du mot de passe, information PC0b et anti-robot s’ajoutent ; le reste de l’écran est inchangé.
+K3-code-trop-de-saisies-v2 | Le code du courrier · trop de saisies (v2) | 
+    Deux cases, règles du mot de passe, information PC0b et anti-robot s’ajoutent ; le reste de l’écran est inchangé.
+K4-code-mot-de-passe-v2 | Le code du courrier · mot de passe de l’inscription (v2) | 
+    Deux cases, règles du mot de passe, information PC0b et anti-robot s’ajoutent ; le reste de l’écran est inchangé.
+K5-code-validation-impossible-v2 | Le code du courrier · validation impossible (v2) | 
+    Deux cases, règles du mot de passe, information PC0b et anti-robot s’ajoutent ; le reste de l’écran est inchangé.
+L1-lien-avertissement-v2 | Lien avec un SIREN · avertissement (v2) | 
+    Le SIRET de l’établissement du Dr A. K. n’était pas celui de son SIREN : il est pris sur 003 344 553 (clé de Luhn valide).
+L1-lien-diffusion-partielle-v2 | Lien avec un SIREN · diffusion partielle (v2) | 
+    Le texte disait que le courrier part à l’adresse du représentant légal, ce qui contredit la règle « adresse officielle du siège ».
+L3-lien-adresse-introuvable | Confirmez votre inscription · courrier impossible | 
+    Écran ou e-mail nouveau de la partie 2.
+V1-premieres-etapes-v2 | Premières étapes (v2) | EG É. Garnier Propriétaire · SAS Br
+    Une première étape « Mettre en service la double authentification » s’ajoute.
+V2-verification-attente-diffusion-partielle | Vérification de la société · diffusion partielle | NP N. Perret Propriétaire · EI Nadi
+    Nouvel état : le destinataire se limite à son nom et à sa commune.
+V2-verification-courrier-impossible | Vérification de la société · courrier impossible | EG É. Garnier Propriétaire · SAS Br
+    Écran ou e-mail nouveau de la partie 2.
+V5-nouveau-courrier-diffusion-partielle | Nouveau courrier recommandé · diffusion partielle | NP N. Perret Propriétaire · EI Nadi
+    Nouvel état : le destinataire se limite à son nom et à sa commune.
+V5-nouveau-courrier-v2 | Nouveau courrier recommandé (v2) | JL J. Lambert Propriétaire · SARL G
+    Le destinataire du courrier était celui de la Brasserie du Quai : c’est celui du Garage Lambert, société de l’écran.
+V7-depot-de-pieces-v2 | Déposer une pièce (v2) | MV M. Vasseur Propriétaire · SAS Li
+    Le format HEIC s’ajoute aux formats acceptés.
+C1-connexion-proprietaire-v2 | Connexion · propriétaire (v2) | 
+    L’aide de « Rester connecté » dit sa durée : 30 jours.
+C1-connexion-session-terminee | Connexion · la session a pris fin | 
+    Nouvel état : la connexion après la fin d’une session.
+C1-connexion-v2 | Connexion (v2) | 
+    L’aide de « Rester connecté » dit sa durée : 30 jours.
+C2-connexion-erreur-v2 | Connexion refusée (v2) | 
+    L’aide de « Rester connecté » dit sa durée : 30 jours.
+C2-connexion-forme-v2 | Connexion · identifiant mal formé (v2) | 
+    L’aide de « Rester connecté » dit sa durée : 30 jours.
+C3-connexion-attente-v2 | Connexion · attente (v2) | 
+    L’aide de « Rester connecté » dit sa durée : 30 jours.
+C4-connexion-poste-non-reconnu-v2 | Connexion refusée (v2) | 
+    L’aide de « Rester connecté » dit sa durée : 30 jours.
+C5-connexion-compte-ferme-v2 | Connexion impossible (v2) | 
+    L’aide de « Rester connecté » dit sa durée : 30 jours.
+C6-conditions-changent | Les conditions générales changent | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+C6-conditions-changent-acceptees | Les conditions générales changent · case cochée | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+D1-2fa-code-v2 | Double authentification · le code de l’application (v2) | 
+    La case « Ne plus demander le code » et son aide s’ajoutent.
+D3-2fa-secours-v2 | Double authentification · un code de secours (v2) | 
+    « il vous restera 6 codes de secours » était fixé à tort : le nombre est lu (ici 9 sur 10) et le texte propose de changer d’application ou de générer de nouveaux codes.
+D4-2fa-appareil-v2 | Double authentification · reconnaître cet appareil (v2) | 
+    La case « Ne plus demander le code » et son aide s’ajoutent.
+D5-2fa-obligatoire-v2 | Double authentification · exigée pour votre rôle (v2) | CF C. Ferrand Propriétaire · SAS Ma
+    Variante pour le propriétaire et les administrateurs, avec le texte « Votre rôle exige… ».
+D6-2fa-plus-de-code-cabinet | Double authentification · vous n’avez plus de code (cabinet) | 
+    Écran ou e-mail nouveau de la partie 2.
+D6-2fa-plus-de-code-expert-comptable | Double authentification · vous n’avez plus de code (expert comptable) | 
+    Écran ou e-mail nouveau de la partie 2.
+D6-2fa-plus-de-code-proprietaire | Double authentification · vous n’avez plus de code (proprietaire) | 
+    Écran ou e-mail nouveau de la partie 2.
+D6-2fa-plus-de-code-responsable | Double authentification · vous n’avez plus de code (responsable) | 
+    Écran ou e-mail nouveau de la partie 2.
+D7-2fa-attente-application | Double authentification · attente (application) | 
+    Écran ou e-mail nouveau de la partie 2.
+D7-2fa-attente-secours | Double authentification · attente (code de secours) | 
+    Écran ou e-mail nouveau de la partie 2.
+N14-confirmer-double-authentification | Confirmez avec la double authentification | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+N14-confirmer-double-authentification-attente | Confirmez avec la double authentification · attente | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+N14-confirmer-double-authentification-refus | Confirmez avec la double authentification · code refusé | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+M1-lien-envoye-v2 | Mot de passe oublié · lien envoyé (v2) | 
+    Une phrase dit que le nouveau lien remplace le précédent.
+M1-mot-de-passe-oublie-v2 | Mot de passe oublié · la demande (v2) | 
+    L’anti-robot et le lien « Aide et contact » s’ajoutent.
+M2-mot-de-passe-enregistre-expert-comptable | Mot de passe enregistré · expert-comptable après un accès redonné | 
+    Variante de l’écran enregistré pour l’expert-comptable après un accès redonné : « Le propriétaire de la société en est prévenu. » reste.
+M2-mot-de-passe-enregistre-v2 | Mot de passe oublié · mot de passe enregistré (v2) | 
+    La phrase « Le propriétaire est prévenu du changement » est retirée quand le propriétaire renouvelle lui-même son mot de passe.
+M2-nouveau-mot-de-passe-refus-v2 | Mot de passe oublié · mot de passe refusé (v2) | 
+    Les règles du mot de passe à deux voies et l’information courte s’ajoutent.
+M2-nouveau-mot-de-passe-v2 | Mot de passe oublié · choisir un nouveau mot de passe (v2) | 
+    Les règles du mot de passe à deux voies et l’information courte s’ajoutent.
+M3-expert-comptable-lien-v2 | Mot de passe · le lien de l’expert-comptable (v2) | 
+    Les règles à deux voies et l’information PC0c s’ajoutent.
+M4-mot-de-passe-refus-v2 | Premier mot de passe · refus : l’identifiant (v2) | MJ M. Joseph Responsable · Lyon · L
+    Les règles du mot de passe à deux voies et l’information courte s’ajoutent.
+M4-premier-mot-de-passe-v2 | Premier mot de passe · un membre doit choisir le sien (v2) | MJ M. Joseph Responsable · Lyon · L
+    Les règles du mot de passe à deux voies et l’information courte s’ajoutent.
+M5-nouveau-mot-de-passe-impose | Nouveau mot de passe imposé | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P1-profil-proprietaire-v2 | Votre profil · propriétaire (v2) | CF C. Ferrand Propriétaire · SAS Ma
+    L’aide du mot de passe, la carte « Vos données » et la carte des conditions acceptées s’ajoutent, et la double authentification est marquée obligatoire.
+P10-profil-expert-comptable-v2 | Votre profil · expert-comptable (v2) | SM S. Marchetti Expert-comptable · 
+    L’aide du mot de passe et la carte « Vos données » s’ajoutent.
+P11-adresse-confirmee-v2 | Votre adresse est confirmée (v2) | 
+    Une phrase dit le délai de 72 heures avant un renouvellement du mot de passe à la nouvelle adresse.
+P13-profil-application-changee | Changer d’application · réussite | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P13-profil-changer-application | Changer d’application d’authentification | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P13-profil-changer-application-attente | Changer d’application · attente | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P13-profil-changer-application-code-refuse | Changer d’application · code refusé | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P13-profil-changer-application-mot-de-passe-refuse | Changer d’application · mot de passe refusé | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P14-profil-nouveaux-codes-etape-1 | Nouveaux codes de secours · étape 1 | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P14-profil-nouveaux-codes-etape-2 | Nouveaux codes de secours · étape 2 | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P14-profil-nouveaux-codes-etape-2-gardes | Nouveaux codes de secours · codes gardés | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P14-profil-nouveaux-codes-refus | Nouveaux codes de secours · mot de passe refusé | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P15-profil-appareils-connexions | Vos appareils et connexions | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P15-profil-appareils-connexions-vide | Vos appareils et connexions · aucun autre appareil | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P15-profil-deconnecter-tous | Déconnecter tous les autres appareils | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P15-profil-deconnecter-tous-refus | Déconnecter tous les autres appareils · refus | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P16-profil-telecharger-mes-donnees | Télécharger mes données | CF C. Ferrand Propriétaire · SAS Ma
+    Écran ou e-mail nouveau de la partie 2.
+P2-profil-adresse-en-attente-v2 | Votre profil · adresse en attente (v2) | CF C. Ferrand Propriétaire · SAS Ma
+    Une phrase dit que le nouveau lien remplace le précédent.
+P4-profil-mot-de-passe-v2 | Votre profil · changer le mot de passe (v2) | CF C. Ferrand Propriétaire · SAS Ma
+    La phrase « le propriétaire est prévenu du changement » contredit la règle pour le propriétaire lui-même ; l’aide et les lignes du mot de passe suivent les nouvelles règles.
+P5-profil-2fa-activer-v2 | Votre profil · mettre en service la double authentification (v2) | CF C. Ferrand Propriétaire · SAS Ma
+    Le mot de passe actuel et l’information courte PC0e s’ajoutent.
+P6-profil-codes-de-secours-autre-compte | Vos codes de secours · responsable (v2) | MJ M. Joseph Responsable · Lyon · L
+    Variante dessinée pour un responsable : aide selon le rôle ou code de l’application demandé.
+P6-profil-codes-de-secours-v2 | Vos codes de secours · propriétaire (v2) | CF C. Ferrand Propriétaire · SAS Ma
+    Aide selon le rôle (propriétaire) et bouton « Générer de nouveaux codes » ; le reste est inchangé.
+P7-profil-2fa-en-service-v2 | Votre profil · double authentification en service (v2) | CF C. Ferrand Propriétaire · SAS Ma
+    « Générer de nouveaux codes », « Changer d’application » et, quand il reste 3 codes, un avertissement s’ajoutent.
+P7-profil-2fa-peu-de-codes | Votre profil · il reste trois codes de secours | CF C. Ferrand Propriétaire · SAS Ma
+    « Générer de nouveaux codes », « Changer d’application » et, quand il reste 3 codes, un avertissement s’ajoutent.
+P8-profil-2fa-desactiver-v2 | Votre profil · désactiver la double authentification (v2) | MJ M. Joseph Responsable · Lyon · L
+    Variante dessinée pour un responsable : aide selon le rôle ou code de l’application demandé.
+P9-profil-membre-v2 | Votre profil · membre (v2) | MJ M. Joseph Responsable · Lyon · L
+    L’aide du mot de passe et la carte « Vos données » s’ajoutent.
+T8-transmission-proposer-refus-v2 | Transmettre la propriété · refus (v2) | SH S. Haddad Propriétaire · SAS Mob
+    « collaborateur actif » devient « membre du cabinet actif », mot de la règle des cabinets.
+T9-transmission-en-attente-v2 | Transmission de la propriété · en attente (v2) | SH S. Haddad Propriétaire · SAS Mob
+    Une phrase dit que le nouveau lien remplace le précédent.
+N10-politique-de-confidentialite | Politique de confidentialité | 
+    Écran ou e-mail nouveau de la partie 2.
+N11-conditions-generales | Conditions générales d’utilisation | 
+    Écran ou e-mail nouveau de la partie 2.
+N12-cookies-et-traceurs | Cookies et traceurs | 
+    Écran ou e-mail nouveau de la partie 2.
+N13-aide-et-contact | Aide et contact | 
+    Écran ou e-mail nouveau de la partie 2.
+N13-aide-et-contact-recuperation | Aide et contact · récupération de l’accès | 
+    Écran ou e-mail nouveau de la partie 2.
+N8-courrier-recommande | Le courrier recommandé | 
+    Écran ou e-mail nouveau de la partie 2.
+N8-courrier-recommande-recuperation | Le courrier recommandé · récupération de l’accès | 
+    Écran ou e-mail nouveau de la partie 2.
+N9-mentions-legales | Mentions légales | 
+    Écran ou e-mail nouveau de la partie 2.
+EM01-lien-inscription | E-mail · lien d’inscription | 
+    Écran ou e-mail nouveau de la partie 2.
+EM02-accuse-de-reception | E-mail · accusé de réception | 
+    Écran ou e-mail nouveau de la partie 2.
+EM03-nouvelle-adresse | E-mail · nouvelle adresse (à la nouvelle) | 
+    Écran ou e-mail nouveau de la partie 2.
+EM03b-ancienne-adresse | E-mail · nouvelle adresse (à l’ancienne) | 
+    Écran ou e-mail nouveau de la partie 2.
+EM04-mot-de-passe-oublie | E-mail · mot de passe oublié | 
+    Écran ou e-mail nouveau de la partie 2.
+EM05-lien-expert-comptable | E-mail · lien de l’expert-comptable | 
+    Écran ou e-mail nouveau de la partie 2.
+EM06-transmission-proposition | E-mail · transmission, la proposition | 
+    Écran ou e-mail nouveau de la partie 2.
+EM06b-transmission-refus | E-mail · transmission, le refus | 
+    Écran ou e-mail nouveau de la partie 2.
+EM06c-transmission-acceptation | E-mail · transmission, l’acceptation | 
+    Écran ou e-mail nouveau de la partie 2.
+EM07-inscription-close | E-mail · clôture de l’inscription | 
+    Écran ou e-mail nouveau de la partie 2.
+EM08-premiere-connexion-compte | E-mail · première connexion d’un compte | 
+    Écran ou e-mail nouveau de la partie 2.
+EM09-acces-redonne | E-mail · accès redonné | 
+    Écran ou e-mail nouveau de la partie 2.
+EM09b-premier-mot-de-passe-choisi | E-mail · premier mot de passe choisi ensuite | 
+    Écran ou e-mail nouveau de la partie 2.
+EM10-alerte-appareil-jamais-vu | E-mail · alerte, appareil jamais vu | 
+    Écran ou e-mail nouveau de la partie 2.
+EM10b-alerte-mot-de-passe-change | E-mail · alerte, mot de passe changé | 
+    Écran ou e-mail nouveau de la partie 2.
+EM10c-alerte-double-authentification | E-mail · alerte, double authentification | 
+    Écran ou e-mail nouveau de la partie 2.
+EM10d-alerte-nouveaux-codes | E-mail · alerte, nouveaux codes de secours | 
+    Écran ou e-mail nouveau de la partie 2.
+EM10e-alerte-echecs-proprietaire | E-mail · alerte, essais manqués | 
+    Écran ou e-mail nouveau de la partie 2.
+EM11-violation-de-donnees | E-mail · violation de données | 
+    Écran ou e-mail nouveau de la partie 2.

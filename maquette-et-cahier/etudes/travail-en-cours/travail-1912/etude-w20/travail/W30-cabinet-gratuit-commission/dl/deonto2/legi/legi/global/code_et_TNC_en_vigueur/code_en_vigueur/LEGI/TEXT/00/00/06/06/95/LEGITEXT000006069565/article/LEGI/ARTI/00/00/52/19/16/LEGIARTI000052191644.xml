@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ARTICLE>
+<META>
+<META_COMMUN>
+<ID>LEGIARTI000052191644</ID>
+<ANCIEN_ID/>
+<ORIGINE>LEGI</ORIGINE>
+<URL>article/LEGI/ARTI/00/00/52/19/16/LEGIARTI000052191644.xml</URL>
+<NATURE>Article</NATURE>
+</META_COMMUN>
+<META_SPEC>
+<META_ARTICLE>
+
+<NUM>L312-35-1</NUM>
+
+<ETAT>VIGUEUR_DIFF</ETAT>
+
+<DATE_DEBUT>2026-11-20</DATE_DEBUT>
+<DATE_FIN>2999-01-01</DATE_FIN>
+
+
+
+<TYPE>AUTONOME</TYPE>
+</META_ARTICLE>
+</META_SPEC>
+</META>
+<CONTEXTE>
+<TEXTE autorite="" cid="LEGITEXT000006069565" date_publi="2999-01-01" date_signature="2999-01-01" ministere="" nature="CODE" nor="" num="" num_parution_jo="">
+<TITRE_TXT c_titre_court="Code de la consommation" debut="1993-07-27" fin="2999-01-01" id_txt="LEGITEXT000006069565">Code de la consommation</TITRE_TXT>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032227360">Partie législative nouvelle</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226222">Livre III : CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226220">Titre Ier : OPÉRATIONS DE CRÉDIT</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226214">Chapitre II : Crédit à la consommation</TITRE_TM>
+<TM>
+<TITRE_TM debut="2016-07-01" fin="2999-01-01" id="LEGISCTA000032226132">Section 7 : Exécution du contrat de crédit</TITRE_TM>
+<TM>
+<TITRE_TM debut="2023-12-30" fin="2999-01-01" id="LEGISCTA000048524319">Sous-section 3 : Mesures de remédiation&#13;
+</TITRE_TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TM>
+</TEXTE>
+</CONTEXTE>
+
+<VERSIONS>
+<VERSION etat="ABROGE_DIFF">
+<LIEN_ART debut="2023-12-30" etat="ABROGE_DIFF" fin="2026-11-20" id="LEGIARTI000048524336" num="L312-35-1" origine="LEGI"/>
+</VERSION>
+<VERSION etat="VIGUEUR_DIFF">
+<LIEN_ART debut="2026-11-20" etat="VIGUEUR_DIFF" fin="2999-01-01" id="LEGIARTI000052191644" num="L312-35-1" origine="LEGI"/>
+</VERSION>
+</VERSIONS>
+<NOTA>
+<CONTENU>
+<p>Conformément au I de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, ces dispositions, dans leur rédaction résultant de l’ordonnance précitée, entrent en vigueur le 20 novembre 2026.<br/>
+<br/>
+Conformément au II de l’article 99 de l’ordonnance n° 2025-880 du 3 septembre 2025, les contrats de crédit en cours au 20 novembre 2026 restent régis par les dispositions du code de la consommation et du code monétaire et financier dans leur rédaction antérieure à l'entrée en vigueur de l’ordonnance précitée.</p>
+</CONTENU>
+</NOTA>
+<BLOC_TEXTUEL>
+<CONTENU>
+<p>Le prêteur s'astreint à respecter un délai raisonnable avant d'engager une procédure d'exécution à l'encontre d'un emprunteur en difficulté financière et lui propose, s'il y a lieu, des mesures de renégociation tenant notamment compte de sa situation personnelle. Ces mesures peuvent être : <br/>
+<br/>1° Le refinancement total ou partiel du contrat de crédit ; <br/>
+<br/>2° La modification des conditions du contrat de crédit, qui peut comprendre entre autres : <br/>
+<br/>a) L'allongement de la durée du contrat de crédit ; <br/>
+<br/>b) La modification du type de contrat de crédit ; <br/>
+<br/>c) Le report de tout ou partie des versements du remboursement pendant une période donnée ; <br/>
+<br/>d) Une réduction du taux débiteur ; <br/>
+<br/>e) Le réaménagement de l'échéancier, notamment la réduction du montant des versements du remboursement ; <br/>
+<br/>f) Des remboursements partiels ; <br/>
+<br/>g) Une remise de dette partielle et la consolidation de la dette ; <br/>
+<br/>h) Une proposition de dispense temporaire de remboursement ; <br/>
+<br/>i) Des conversions de monnaie. <br/>
+<br/>Le prêteur n'est pas tenu de procéder à l'évaluation de solvabilité mentionnée à l'article L. 312-16 lorsqu'il modifie les conditions existantes d'un contrat de crédit conformément au 2°, sous réserve que le montant total dû par l'emprunteur n'augmente pas de manière significative. <br/>
+<br/>Sauf si la situation de l'emprunteur le justifie, le prêteur n'est pas tenu de proposer à plusieurs reprises des mesures de renégociation. <br/>
+<br/>Le prêteur formalise les modifications des clauses et conditions existantes d'un contrat de crédit mentionnées au 2° dans les conditions prévues à l'article L. 312-31-1.</p>
+</CONTENU>
+</BLOC_TEXTUEL>
+<LIENS>
+<LIEN cidtexte="JORFTEXT000052184230" datesignatexte="2025-09-03" id="LEGIARTI000052185375" naturetexte="ORDONNANCE" nortexte="ECOT2515537R" num="38" numtexte="2025-880" sens="cible" typelien="MODIFIE">Ordonnance n°2025-880 du 3 septembre 2025 - art. 38</LIEN>
+
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000032222013" naturetexte="CODE" nortexte="" num="L312-16" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-16</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000048524217" naturetexte="CODE" nortexte="" num="L312-31-1" numtexte="" sens="source" typelien="CITATION">Code de la consommation - art. L312-31-1</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191701" naturetexte="CODE" nortexte="" num="L312-90" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-90 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191707" naturetexte="CODE" nortexte="" num="L312-91" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-91 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191719" naturetexte="CODE" nortexte="" num="L312-93" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-93 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191725" naturetexte="CODE" nortexte="" num="L312-94" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L312-94 (VD)</LIEN>
+<LIEN cidtexte="LEGITEXT000006069565" datesignatexte="2999-01-01" id="LEGIARTI000052191825" naturetexte="CODE" nortexte="" num="L341-12" numtexte="" sens="cible" typelien="CITATION">Code de la consommation - art. L341-12 (VD)</LIEN>
+</LIENS>
+</ARTICLE>

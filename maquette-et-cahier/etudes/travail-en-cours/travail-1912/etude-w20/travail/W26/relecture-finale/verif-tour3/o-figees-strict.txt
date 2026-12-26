@@ -1,0 +1,2 @@
+pages avec un élément inerte (hors bande) : 1039
+pages figées (en-tête ou page inerte) sans fenêtre ni voile : 0

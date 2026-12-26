@@ -1,0 +1,125 @@
+Clôture de l'exercice
+Annotation de maquette · ne se code pas
+Nouveau · N6.5 · La fiche de la clôture de l'exercice 2027, montrée au 02/01/2028 : mêmes totaux que le mois, ses douze clôtures du mois, l'empreinte et la signature ; l'exercice clos donne une archive signée, conservée dix ans.
+R62 · séries de numérotation (D6) : une série par nature de document, par établissement et par année, continue et sans trou : FAC, TK, AV, RP, RAC, IND, ACC, DEV, CLM, CLE.
+Changé · Exercice de la caisse de l'établissement : « 15/01/2027 au 31/12/2027 » devient « 20/03/2027 au 31/12/2027 », du jour de la première vente (le premier ticket Z, « Z-MTR-2027-000001 », est du 20/03/2027) ; les clôtures du mois commencent en mars 2027 (mars « CLM-MTR-2027-000001 », décembre « CLM-MTR-2027-000010 ») : janvier et février n'ont pas de clôture ; « 12 clôtures du mois comptées » devient « 10 clôtures du mois comptées » et « Afficher les 7 autres » devient « Afficher les 5 autres » ; les cinq lignes montrées, de la plus récente à la plus ancienne : « CLM-MTR-2027-000010 » du 01/01/2028 (décembre), « …-000009 » du 01/12/2027 (novembre), « …-000008 » du 01/11/2027 (octobre), « …-000007 » du 01/10/2027 (septembre), « …-000006 » du 01/09/2027 (août) ; « Jour » est le jour de production de la clôture ; les lignes de bande qui disent « 15/01/2027 au 31/12/2027 » ou « douze clôtures du mois » ne valent plus (caisse-et-clotures.md l. 47 ; caisse-et-clotures.md l. 63 ; caisse-et-clotures.md l. 64 ; donnees-fixes-des-images.md l. 112).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+CLE-MTR-2027-000001
+CLE-MTR-2027-000001
+Télécharger le PDF Vérifier la signature
+Clôture
+Numéro CLE-MTR-2027-000001
+Période 20/03/2027 au 31/12/2027
+Produite le 01/01/2028 à 00:00
+Première clôture du jour Z-MTR-2027-000001
+Dernière clôture du jour Z-MTR-2027-000287
+Précédente —
+État Signée
+Totaux de la période
+Ventes aux particuliers
+TTC
+HT
+TVA
+Tickets et factures à 20 %
+41 280,00 €
+34 400,00 €
+6 880,00 €
+Avoirs à 20 %
+− 429,90 €
+− 358,25 €
+− 71,65 €
+Net
+40 850,10 €
+34 041,75 €
+6 808,35 €
+Pour information
+TTC
+HT
+TVA
+Factures aux professionnels (6)
+9 840,00 €
+8 200,00 €
+1 640,00 €
+Encaissements par mode
+Montant
+Carte bancaire
+21 904,10 €
+Espèces
+9 180,50 €
+Chèque
+5 604,30 €
+Virement
+4 161,20 €
+Total
+40 850,10 €
+Grands totaux à la fin de la période
+Ventes TTC, avoirs en moins 398 245,60 €
+Ventes en valeur absolue, avoirs en plus 401 120,40 €
+Crédits d'avoir utilisés 1 437,40 €
+Perpétuels : ils comptent depuis la première vente de l'établissement et ne sont jamais remis à zéro.
+10 clôtures du mois comptées
+Clôture du mois
+Jour
+Produite par
+État
+CLM-MTR-2027-000010
+01/01/2028
+Automatique
+Signée
+CLM-MTR-2027-000009
+01/12/2027
+Automatique
+Signée
+CLM-MTR-2027-000008
+01/11/2027
+Automatique
+Signée
+CLM-MTR-2027-000007
+01/10/2027
+Automatique
+Signée
+CLM-MTR-2027-000006
+01/09/2027
+Automatique
+Signée
+Afficher les 5 autres
+Empreinte et signature
+Empreinte SHA-256 : 9c41e7a2b05d38f1c6a4e90b7d2f5183a64c0e9d71b8f3a25c6e04d9b1a7f832 Signature Ed25519 : 5be0d1a937c24f68e1b30a9c7d5f2e84b6a1c093e7d58f20b4a6c1e9d3f70825

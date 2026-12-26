@@ -1,0 +1,79 @@
+Caisse
+Annotation de maquette · ne se code pas
+Ajout · E8.1 · Sur la caisse d'un établissement « Hébergement » : « Ajouter une nuitée » ouvre la fenêtre « Séjour » (N8.2) ; la nuitée de 110,00 € TTC trois nuits à 10 % et la ligne « Taxe de séjour » de 5,94 € (hors TVA, hors chiffre d'affaires) s'ajoutent ; total à payer 335,94 € ; « Mettre sur la chambre » ajoute les lignes à la note du séjour (Q8.3).
+D1 · cahier 4, R74 · taxe de séjour au réel : la personne domiciliée dans la commune n'est pas assujettie ; les taxes additionnelles du département sont proposées, puis confirmées avec leur date de début ; chaque tarif se contrôle au barème de son année ; chaque hébergement a sa nature et sa catégorie ; une formule à prix unique ne taxe que sa part d'hébergement.
+Q8.3 , recommandation appliquée (a) : un séjour en cours, sans valeur fiscale, ouvert à l'arrivée ; « Mettre sur la chambre » y ajoute une consommation, une ligne ajoutée ne s'efface jamais, elle s'annule par une ligne tracée inscrite au journal des événements ; « Imprimer la note provisoire » ; « Facturer le séjour » émet un seul ticket ou une seule facture ; le ticket Z compte à part les séjours en cours et leur total provisoire (règle : hebergement-chantiers-location.md , « Séjour en cours » ; caisse-et-clotures.md , « Contenu d'une clôture »).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VH Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Caisse
+Retour d'un ticket
+Abandonner la vente
+Client
+Client *
+Mme Sophie Le Goff
+Par défaut : le client comptoir générique, pour une vente anonyme.
+Produits et services
+Scanner ou taper une référence [CHAMP ]
+Service
+Service [CHAMP Nuitée · Hôtel du Golfe] NUIT-GOLFE
+Quantité * [CHAMP 3]
+PU HT [CHAMP 100.00]
+PU TTC * [CHAMP 110.00]
+TVA % [CHAMP 10]
+Remise % [CHAMP 0]
+Taxe de séjour
+Hors TVA, hors chiffre d'affaires
+Ligne calculée [CHAMP Taxe de séjour · 2 personnes taxées · 3 nuits] Part communale 0,90 € et taxe additionnelle du département 0,09 € par personne et par nuit.
+Montant [CHAMP 5,94 €]
+Ajouter un produit
+Ajouter un service
+Ajouter une nuitée
+Totaux
+Total HT 300,00 € · TVA 30,00 € · Taxe de séjour 5,94 € (hors TVA) · Total TTC à payer 335,94 €
+Règlement
+Total à payer 335,94 €
+Mode
+Espèces
+Carte bancaire
+Chèque
+Virement
+Avoir (bon d'avoir)
+Montant [CHAMP 335,94] €
+Ajouter un mode de paiement
+Encaisser
+Mettre sur la chambre

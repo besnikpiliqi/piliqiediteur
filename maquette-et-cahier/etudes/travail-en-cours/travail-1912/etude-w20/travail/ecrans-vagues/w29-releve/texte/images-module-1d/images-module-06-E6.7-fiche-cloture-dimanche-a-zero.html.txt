@@ -1,0 +1,112 @@
+Clôture
+Annotation de maquette · ne se code pas
+Correction proposée · E6.7 · Chaque numéro de ticket Z s'écrit sur six chiffres, comme tous les numéros de documents. Aujourd'hui : « Z-MTR-2027-0258 », quatre chiffres. Proposé : « Z-MTR-2027-000258 ». Elle s'applique, sauf si vous dites non ; si vous dites non, l'écran reste tel qu'il est et la règle se revoit.
+Changé · Numéro de ticket Z sur six chiffres, comme tous les numéros de documents : « Z-MTR-2027-0258 » devient « Z-MTR-2027-000258 » (seule la forme change ; les lignes de bande qui l'écrivent sur quatre chiffres ne valent plus) (documents-de-vente.md l. 32 ; documents-de-vente.md l. 33 ; caisse-et-clotures.md l. 47 ; donnees-fixes-des-images.md l. 112).
+Ajout · E6.7 · Un dimanche sans vente : le ticket Z est produit à zéro, comme chaque jour du calendrier ; les grands totaux ne bougent pas.
+Données fixes · Fiche du Z du dimanche : « Z-MTR-2027-000258 » → « Z-MTR-2027-000254 » (fil, titre et numéro) ; « Dimanche 05/12/2027. » → « Dimanche 28/11/2027. » ; « Journée clôturée 02/12/2027 Clôturée le 03/12/2027 à 00:00 » → « Journée clôturée 28/11/2027 Clôturée le 29/11/2027 à 00:00 » : le 05/12/2027 est après aujourd'hui (03/12/2027), le 02/12/2027 est un jeudi à 23 tickets, et le dimanche 28/11/2027, sans vente, a le Z-MTR-2027-000254 (E26.5). Ses grands totaux changent par V48. Le numéro « Z-MTR-2027-000258 » des lignes d'avant ne vaut plus pour ce dimanche (caisse-et-clotures.md l. 47 ; donnees-fixes-des-images.md l. 112).
+Changé · Grands totaux du Z du dimanche 28/11/2027 (Z-MTR-2027-000254, V37) : « Grand total perpétuel réel 350 062,13 € » → « Grand total perpétuel réel 394 838,88 € » ; « Grand total perpétuel absolu 354 603,38 € » → « Grand total perpétuel absolu 397 713,68 € » : la fin de novembre de N6.5 moins les Z du 29/11 (1 430,71 €) et du 30/11 (1 976,01 €), sans avoir ; un Z à zéro garde les grands totaux de la veille (caisse-et-clotures.md l. 65 ; caisse-et-clotures.md l. 68 ; donnees-fixes-des-images.md l. 112 ; donnees-fixes-des-images.md l. 150).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Clôtures de caisse
+Z-MTR-2027-000254
+Clôture Z-MTR-2027-000254
+Télécharger le PDF
+Dimanche 28/11/2027. Aucune vente ni aucun encaissement : le ticket Z est produit à zéro.
+Clôture
+Numéro
+Z-MTR-2027-000254
+Journée clôturée
+28/11/2027
+Clôturée le
+29/11/2027 à 00:00
+Déclenchée par
+Automatique (planifiée à minuit)
+Ventes et avoirs
+Rubrique
+Nombre
+Total HT
+TVA
+Total TTC
+Tickets
+0
+0,00 €
+0,00 €
+0,00 €
+Factures
+0
+0,00 €
+0,00 €
+0,00 €
+Avoirs
+0
+0,00 €
+0,00 €
+0,00 €
+Total de la journée
+0
+0,00 €
+0,00 €
+0,00 €
+Encaissements
+Mode de paiement
+Paiements
+Contre-passations
+Montant encaissé
+Carte bancaire
+0
+0
+0,00 €
+Espèces
+0
+0
+0,00 €
+Chèque
+0
+0
+0,00 €
+Total
+0
+0
+0,00 €
+Grands totaux
+Cumulés depuis la première vente de l'établissement, jamais remis à zéro : le réel retranche les avoirs, l'absolu les ajoute en valeur absolue.
+Grand total perpétuel réel
+394 838,88 €
+Grand total perpétuel absolu
+397 713,68 €

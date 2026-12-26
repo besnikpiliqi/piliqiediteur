@@ -1,0 +1,96 @@
+[
+ {
+  "table": "modeles_repetes",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "documents-de-vente.md:117",
+  "extrait": "Le modèle est une donnée de l'établissement (`BelongsToEtablissement`), désignée par son uuid",
+  "colonnes": "id bigint identité ; uuid uuid NOT NULL DEFAULT uuidv7(), unique (etablissement_id, uuid) ; societe_id bigint NOT NULL ; etablissement_id bigint NOT NULL, clé composée (societe_id, etablissement_id) → etablissements (societe_id, id) ; unique (etablissement_id, id) ; client_id bigint NOT NULL, clé (etablissement_id, client_id) → clients, jamais le client comptoir (déclencheur) ; rythme text NOT NULL CHECK IN ('mois', 'trimestre', 'semestre', 'annee') ; jour smallint CHECK BETWEEN 1 AND 28 ; dernier_du_mois boolean NOT NULL DEFAULT false, CHECK (jour IS NULL) = dernier_du_mois ; premiere_date date NOT NULL ; fin text NOT NULL CHECK IN ('aucune', 'date', 'nombre') ; fin_le date ; nombre_factures integer CHECK > 0, CHECK accordé à fin ; periode text NOT NULL CHECK IN ('a_echoir', 'echue') ; etat text NOT NULL DEFAULT 'actif' CHECK IN ('actif', 'suspendu', 'arrete') ; prochaine_date date ; cree_par bigint NOT NULL, clé (societe_id, cree_par) → users ; cree_par_nom text NOT NULL ; created_at, updated_at timestamptz NOT NULL ; index modeles_repetes_liste_idx (etablissement_id, etat, prochaine_date, id) (N26.5, onglets et tri) ; index partiel modeles_repetes_a_preparer_idx (etablissement_id, prochaine_date) WHERE etat = 'actif' (tâche de chaque heure) ; RLS de l'établissement",
+  "raison": "Factures répétées (L98, section 9, point 1) : aucune table du découpage ni de cahier/2 ne garde le modèle, son client, son rythme, son jour, sa fin ni sa période ; Modèle ModeleRepete, BelongsToEtablissement, $fillable : client_id, rythme, jour, dernier_du_mois, premiere_date, fin, fin_le, nombre_factures, periode ; écrit par « Créer le modèle » (M1), lu par N26.5, N6.13, N6.14 et la tâche de préparation."
+ },
+ {
+  "table": "lignes_modele_repete",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "documents-de-vente.md:117",
+  "extrait": "ses lignes, chaque produit, article fabriqué ou service visé par sa clé composée (etablissement_id, …)",
+  "colonnes": "id bigint identité ; uuid uuid NOT NULL DEFAULT uuidv7(), unique (etablissement_id, uuid) ; societe_id bigint NOT NULL ; etablissement_id bigint NOT NULL, clé composée (societe_id, etablissement_id) → etablissements (societe_id, id) ; unique (etablissement_id, id) ; modele_repete_id bigint NOT NULL, clé (etablissement_id, modele_repete_id) → modeles_repetes ; ordre integer NOT NULL CHECK > 0, unique (etablissement_id, modele_repete_id, ordre) ; produit_id bigint, clé (etablissement_id, produit_id) → produits ; service_id bigint, clé (etablissement_id, service_id) → services ; CHECK une seule fiche ; quantite integer NOT NULL CHECK ≥ 1 ; prix_unitaire_ttc bigint CHECK ≥ 0 (prix fixé, avec vente.remises_et_prix) ; remise_pourcentage smallint CHECK BETWEEN 0 AND 100 ; created_at, updated_at timestamptz NOT NULL ; index (etablissement_id, produit_id) et (etablissement_id, service_id) partiels (garde d'une fiche vendue) ; RLS de l'établissement",
+  "raison": "Lignes d'un modèle répété (section 9, point 1) : saisie seule, sans montant calculé, copiée dans le brouillon préparé puis calculée à son émission (documents-de-vente.md:121) ; Modèle LigneModeleRepete, BelongsToEtablissement, $fillable : produit_id, service_id, quantite, prix_unitaire_ttc, remise_pourcentage."
+ },
+ {
+  "table": "preparations_modele_repete",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "documents-de-vente.md:119",
+  "extrait": "chaque préparation se garde, en ajout seul, unique par (etablissement_id, modele_repete_id, date prévue)",
+  "colonnes": "id bigint identité ; societe_id bigint NOT NULL ; etablissement_id bigint NOT NULL, clé composée (societe_id, etablissement_id) → etablissements (societe_id, id) ; unique (etablissement_id, id) ; modele_repete_id bigint NOT NULL, clé (etablissement_id, modele_repete_id) → modeles_repetes ; date_prevue date NOT NULL ; periode_debut date NOT NULL ; periode_fin date NOT NULL, CHECK periode_fin ≥ periode_debut ; issue text NOT NULL CHECK IN ('preparee', 'a_revoir') ; raison text, CHECK ((issue = 'a_revoir') = (raison IS NOT NULL)) ; revue_le timestamptz (modèle modifié après l'échec), nul pour une préparation ; unique partiel (etablissement_id, modele_repete_id, date_prevue) WHERE issue = 'preparee' ; unique partiel (etablissement_id, modele_repete_id, date_prevue) WHERE issue = 'a_revoir' AND revue_le IS NULL ; created_at timestamptz NOT NULL ; déclencheur : une préparation en ajout seul, seule revue_le d'une ligne à revoir s'écrit ensuite ; index (etablissement_id, modele_repete_id, periode_debut) (« Factures préparées » de N6.14) ; index partiel preparations_modele_repete_a_revoir_idx (etablissement_id, date_prevue) WHERE issue = 'a_revoir' AND revue_le IS NULL (« À faire ») ; le brouillon préparé la vise par factures.preparation_modele_repete_id (colonne demandée ci-dessous) ; RLS de l'établissement",
+  "raison": "Une préparation par date prévue, gardée même quand son brouillon est supprimé, pour qu'il ne se prépare plus (section 9, point 1) ; écrite par la tâche de chaque heure dans le contexte de chaque établissement, filtrée par lui ; Modèle PreparationModeleRepete, BelongsToEtablissement, $fillable = []. Reprend les colonnes de la même table proposée par etablissement/tableau-de-bord pour « Modèle répété à revoir » (tableau-de-bord.md:22 : issue, raison, revue_le, index partiel), l'unique de la règle ne valant que pour les préparations faites, pour qu'une date manquée se prépare après la correction du modèle."
+ },
+ {
+  "table": "factures",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "documents-de-vente.md:119",
+  "extrait": "un brouillon supprimé ne se prépare plus",
+  "colonnes": "preparation_modele_repete_id bigint NULL, clé (etablissement_id, preparation_modele_repete_id) → preparations_modele_repete (etablissement_id, id), RESTRICT ; index partiel (etablissement_id, preparation_modele_repete_id) WHERE preparation_modele_repete_id IS NOT NULL",
+  "raison": "Le brouillon préparé vise sa préparation (et non l'inverse), pour que la suppression d'un brouillon laisse la préparation en ajout seul ; « Préparation » de N6.15 et « Factures préparées » de N6.14 s'en lisent (factures.donnees.md, fiche factures).",
+  "colonne_seule": true
+ },
+ {
+  "table": "pieces_preuve_operation",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "territoires-et-ventes-hors-de-france.md:96",
+  "extrait": "Une preuve, comme un bordereau de détaxe, peut porter une pièce, facultative, PDF ou image, contrôlée comme tout fichier reçu",
+  "colonnes": "id bigint identité ; uuid uuid NOT NULL DEFAULT uuidv7(), unique (etablissement_id, uuid) ; societe_id bigint NOT NULL ; etablissement_id bigint NOT NULL, clé composée (societe_id, etablissement_id) → etablissements (societe_id, id) ; unique (etablissement_id, id) ; preuve_operation_id bigint NOT NULL, clé (etablissement_id, preuve_operation_id) → preuves_operation, unique (etablissement_id, preuve_operation_id) ; nom text NOT NULL (≤ 255) ; type_mime text NOT NULL CHECK IN ('application/pdf', 'image/jpeg', 'image/png') ; taille bigint NOT NULL CHECK > 0 ; empreinte text NOT NULL (SHA-256) ; chemin text NOT NULL (stockage objet, clé tirée au hasard) ; analysee_le timestamptz NOT NULL (contrôle du fichier reçu) ; ajoutee_par bigint NOT NULL, clé (societe_id, ajoutee_par) → users ; ajoutee_par_nom text NOT NULL ; created_at timestamptz NOT NULL ; déclencheur garde_ajout_seul ; RLS de l'établissement",
+  "raison": "Pièce facultative d'une preuve d'opération (section 9, point 3), gardée dix ans, ouverte par qui voit la facture et comptée dans la place des documents par compte_dans_la_place ; modèle PiecePreuveOperation, BelongsToEtablissement, $fillable = [] ; même forme que pieces_fiche_stock."
+ },
+ {
+  "table": "pieces_bordereau_detaxe",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "territoires-et-ventes-hors-de-france.md:96",
+  "extrait": "comme un bordereau de détaxe, peut porter une pièce, facultative",
+  "colonnes": "id bigint identité ; uuid uuid NOT NULL DEFAULT uuidv7(), unique (etablissement_id, uuid) ; societe_id bigint NOT NULL ; etablissement_id bigint NOT NULL, clé composée (societe_id, etablissement_id) → etablissements (societe_id, id) ; unique (etablissement_id, id) ; bordereau_detaxe_id bigint NOT NULL, clé (etablissement_id, bordereau_detaxe_id) → bordereaux_detaxe, unique (etablissement_id, bordereau_detaxe_id) ; nom text NOT NULL (≤ 255) ; type_mime text NOT NULL CHECK IN ('application/pdf', 'image/jpeg', 'image/png') ; taille bigint NOT NULL CHECK > 0 ; empreinte text NOT NULL (SHA-256) ; chemin text NOT NULL (stockage objet, clé tirée au hasard) ; analysee_le timestamptz NOT NULL (contrôle du fichier reçu) ; ajoutee_par bigint NOT NULL, clé (societe_id, ajoutee_par) → users ; ajoutee_par_nom text NOT NULL ; created_at timestamptz NOT NULL ; déclencheur garde_ajout_seul ; RLS de l'établissement",
+  "raison": "Pièce facultative d'un bordereau de détaxe (section 9, point 3), même forme que pieces_preuve_operation ; modèle PieceBordereauDetaxe, BelongsToEtablissement, $fillable = []."
+ },
+ {
+  "table": "regularisations_detaxe",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "territoires-et-ventes-hors-de-france.md:106",
+  "extrait": "une régularisation qui désigne le ticket et le bordereau porte sa base HT en ligne B5 et sa TVA en ligne 21",
+  "colonnes": "id bigint identité ; societe_id bigint NOT NULL ; etablissement_id bigint NOT NULL, clé composée (societe_id, etablissement_id) → etablissements (societe_id, id) ; unique (etablissement_id, id) ; bordereau_detaxe_id bigint NOT NULL et facture_id bigint NOT NULL, clé (etablissement_id, bordereau_detaxe_id, facture_id) → tickets_bordereau_detaxe (etablissement_id, bordereau_detaxe_id, facture_id) ; visa_detaxe_id bigint NOT NULL, clé (etablissement_id, visa_detaxe_id) → visas_detaxe ; taux_tva smallint NOT NULL ; base_ht bigint NOT NULL CHECK ≥ 0 ; tva bigint NOT NULL CHECK ≥ 0 ; jour date NOT NULL (jour du visa noté, période de la déclaration) ; unique (etablissement_id, bordereau_detaxe_id, facture_id, taux_tva) ; created_at timestamptz NOT NULL ; déclencheur garde_ajout_seul ; index (etablissement_id, jour) (lecture de TvaDeLaPeriode) ; RLS de l'établissement",
+  "raison": "Régularisation de la TVA au visa (section 9, point 4), par ticket et par taux, écrite dans la transaction du visa, jamais recalculée ; lue par TvaDeLaPeriode pour la période où le visa est noté ; modèle RegularisationDetaxe, BelongsToEtablissement, $fillable = []."
+ },
+ {
+  "table": "factures",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "hebergement-chantiers-location.md:66",
+  "extrait": "ses factures s'y rattachent",
+  "colonnes": "chantier_id bigint NULL, clé (etablissement_id, chantier_id) → chantiers (etablissement_id, id), RESTRICT ; index partiel (etablissement_id, chantier_id, id) WHERE chantier_id IS NOT NULL",
+  "raison": "Facture de situation ou de solde d'un chantier (section 9, point 6) ; colonne proposée dans la fiche factures (factures.donnees.md).",
+  "colonne_seule": true
+ },
+ {
+  "table": "factures",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "hebergement-chantiers-location.md:67",
+  "extrait": "porte son numéro de situation",
+  "colonnes": "numero_situation smallint NULL CHECK > 0 ; CHECK (numero_situation IS NULL OR chantier_id IS NOT NULL) ; unique (etablissement_id, chantier_id, numero_situation) parmi les factures émises (index unique partiel WHERE numero IS NOT NULL)",
+  "raison": "Numéro de la situation d'un chantier (section 9, point 6) ; colonne proposée dans la fiche factures (factures.donnees.md).",
+  "colonne_seule": true
+ },
+ {
+  "table": "lignes_facture",
+  "partie_proprietaire": "etablissement/factures",
+  "niveau": "Établissement",
+  "regle": "hebergement-chantiers-location.md:67",
+  "extrait": "l'avancement de chacune de ses lignes",
+  "colonnes": "avancement_cumule integer NULL CHECK BETWEEN 0 AND 10000 (pourcentage cumulé en centièmes), rempli seulement sur une facture de situation (déclencheur)",
+  "raison": "Avancement cumulé de chaque ligne d'une facture de situation (section 9, point 6) ; colonne proposée dans la fiche lignes_facture (factures.donnees-2.md).",
+  "colonne_seule": true
+ }
+]

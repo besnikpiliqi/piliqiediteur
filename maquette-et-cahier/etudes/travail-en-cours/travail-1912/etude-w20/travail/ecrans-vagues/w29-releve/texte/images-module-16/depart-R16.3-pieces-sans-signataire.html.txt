@@ -1,0 +1,133 @@
+Tel qu'il est · D186
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+CD Claire D. Expert-comptable associée
+CA Cabinet Exemple SIREN 009900119
+Tableau de bord
+Collaborateurs
+Vérification
+Identité
+Clients
+Télécharger les documents
+Journal d'audit
+Proposé · cahier des charges
+Portefeuille
+À traiter
+Échéancier
+Messagerie
+Clients
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+Nouveau client
+Cabinet
+Collaborateurs et droits
+Veille et mises à jour
+Journal des dossiers
+Espace du cabinet. Le sélecteur « Qui regarde », en haut, fait passer côté société : chaque action apparaît aussitôt de l'autre côté.
+Clients
+› Dossier 0702
+0702
+SAS Maison Ferrand
+Épicerie fine et cave : Lyon (Halles) et Fort-de-France (Martinique) · 6 salariés · IS · TVA mensuelle (CA3)
+Espace relié depuis le 04/01/2027 CD PR IB ML
+Synthèse
+Fiche
+Pièces
+Ventes et achats
+Charges
+Banque
+Écritures
+Comptes
+TVA
+Contrôles
+Juridique
+Conseil et IS
+Mission
+Échanges
+À traiter 10
+Comptabilisées 0
+Rejetées 0
+Toutes 10
+8 factures de novembre déjà comptabilisées automatiquement (plateforme agréée, ventes Piliqi)
+Caisse · Lyon · Les Halles Z-11-5-LYO · 30/11 · Caisse certifiée (Z transmis) Lyon · Les Halles 4 493,75 €
+Caisse · Fort-de-France · Martinique Z-11-5-FDF · 30/11 · Caisse certifiée (Z transmis) Fort-de-France · Martinique 1 711,62 €
+Restaurant Le Bouchon des Halles BH-30112 · 29/11 · Déposée par le client Lyon · Les Halles Lecture 89 % 140,00 €
+Caisse · Lyon · Les Halles Z-11-4-LYO · 28/11 · Caisse certifiée (Z transmis) Lyon · Les Halles 15 720,25 €
+Caisse · Fort-de-France · Martinique Z-11-4-FDF · 28/11 · Caisse certifiée (Z transmis) Fort-de-France · Martinique 6 032,15 €
+Coffrets Prestige CP-27-0412 · 27/11 · Déposée par le client TVA non récupérable Lyon · Les Halles 900,00 €
+Station des Brotteaux SB-2027-55120 · 23/11 · Déposée par le client TVA à 80 % Lyon · Les Halles 75,00 €
+Hôtel de la Savane HS-1127 · 20/11 · Déposée par le client TVA non récupérable Fort-de-France · Martinique 400,00 €
+Caraïbe Livraisons FC-27-9921 · 20/11 · Facture électronique Fort-de-France · Martinique 694,40 €
+Salumeria Emilia S.r.l. SE-2027-1874 · 15/11 · Déposée par le client Autoliquidation Lyon · Les Halles 3 420,00 €
+Toutes les pièces
+Caisse · Lyon · Les Halles Z-11-5-LYO
+Caisse certifiée (Z transmis) · envoyée par Caisse Pro Solutions le 01/12/2027 · Z-LYO-05-novembre-2027.json
+MAISON FERRAND Lyon · Les Halles · Rapport Z n° 5 · 29 et 30/11
+Ventes d'épicerie fine (5,5 %) HT
+2 050,00
+Ventes de vins et spiritueux (20 %) HT
+1 530,00
+Dégustation sur place (10 %) HT
+330,00
+TVA 20 % sur 1 530,00
+306,00
+TVA 10 % sur 330,00
+33,00
+TVA 5,5 % sur 2 050,00
+112,75
+Ventes à distance UE (OSS) HT
+110,00
+dont TVA des pays de l'Union
+22,00
+TOTAL ENCAISSÉ
+4 493,75
+dont espèces
+449,38
+dont carte bancaire
+4 044,37
+Données transmises par la caisse certifiée : rien à lire ni à ressaisir. Le e-reporting de ces ventes est parti par la plateforme agréée.
+[CHAMP pc43]
+Écriture proposée · journal des ventes
+Compte
+Intitulé
+Débit
+Crédit
+530000
+Caisse
+449,38 €
+511500
+Cartes bancaires à encaisser
+4 044,37 €
+707010
+Ventes d'épicerie fine (5,5 %)
+2 050,00 €
+707020
+Ventes de vins et spiritueux (20 %)
+1 530,00 €
+706210
+Dégustation sur place (10 %)
+330,00 €
+445712
+TVA collectée (20 %)
+306,00 €
+445711
+TVA collectée (10 %)
+33,00 €
+445715
+TVA collectée (5,5 %)
+112,75 €
+707060
+Ventes à distance dans l'Union européenne (TVA du pays de l'acheteur, guichet unique OSS)
+110,00 €
+445718
+TVA due dans d'autres États membres (guichet unique OSS)
+22,00 €
+Équilibrée et conforme au total du Z (4 493,75 €)
+Ventes ventilées par nature et par taux (20 %, 10 %, 5,5 %) ; TVA des ventes à distance dans l'Union déclarée au guichet unique (445718).
+Valider l'écriture

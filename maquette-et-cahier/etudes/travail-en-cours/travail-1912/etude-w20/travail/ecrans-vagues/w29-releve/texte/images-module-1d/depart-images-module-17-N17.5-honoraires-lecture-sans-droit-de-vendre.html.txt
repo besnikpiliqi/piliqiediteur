@@ -1,0 +1,69 @@
+Honoraires · lecture sans droit de vendre
+Annotation de maquette · ne se code pas
+Nouvel écran · Page « Honoraires à facturer » vue par Paul R., chef de mission, qui ne vend pas dans l'établissement de facturation : il lit, il n'émet pas.
+Ajout · seuls le propriétaire et les membres autorisés à vendre dans l'établissement émettent ; les autres lisent (production-comptable-du-cabinet.md l. 27 ; cabinets.md l. 57).
+Données fixes · le message de refus est un texte proposé : la règle ne le dit pas mot pour mot.
+Données fixes · le menu « Mes dossiers » de Paul R. compte aussi 0655 Troc Multimédia et 0731 Café Rivoli (lien terminé), dossiers où il est chef de mission d'après « Équipes des dossiers » (F26.22).
+P PILIQI Espace du cabinet
+Rechercher Ctrl K
+5
+PR Paul R. Membre du cabinet
+CA Cabinet Exemple SIREN 009 900 119
+Accueil
+Dossiers
+Membres et équipes
+Identité du cabinet
+Vérification
+Télécharger les documents
+Portefeuille
+À traiter
+Échéancier
+Honoraires à facturer
+Messagerie
+Mes dossiers
+0427 Atelier Morel
+0512 Hôtel des Tilleuls
+0388 Dr A. K.
+0633 Lebrun Mobile
+0641 Mobile Express
+0655 Troc Multimédia
+0702 Maison Ferrand
+0731 Café Rivoli
+Cabinet
+Veille et mises à jour
+Journal des dossiers
+Règles fiscales 2027.4 Veille et mises à jour
+Honoraires à facturer
+À émettre · 6 lignes
+Dossier Période Nature Montant HT État
+0427 Atelier Morel
+décembre 2027
+Forfait mensuel
+890,00 €
+Prête
+0512 Hôtel des Tilleuls
+décembre 2027
+Forfait mensuel
+1 200,00 €
+Prête
+0633 Lebrun Mobile
+décembre 2027
+Forfait mensuel
+650,00 €
+Prête
+0641 Mobile Express
+novembre 2027
+Temps passé · 6,5 h à 92,00 €
+598,00 €
+À préciser
+0388 Dr A. K.
+décembre 2027
+Forfait mensuel
+220,00 €
+Prête
+0427 Atelier Morel
+novembre 2027
+Honoraires complémentaires · attestation de présentation
+450,00 €
+Prête
+Votre rôle ne permet pas d'émettre une facture dans l'établissement de facturation.

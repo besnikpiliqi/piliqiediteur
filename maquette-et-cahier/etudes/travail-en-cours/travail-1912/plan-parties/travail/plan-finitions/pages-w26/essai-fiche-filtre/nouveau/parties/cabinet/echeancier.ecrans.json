@@ -1,0 +1,838 @@
+{
+ "partie": "cabinet/echeancier",
+ "ecrans": [
+  {
+   "code": "E3.13",
+   "galerie": "E3.13",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.13-echeancier-sans-jour-de-depot.html",
+     "titre": "Échéancier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échéancier",
+     "Décembre 2027",
+     "Janvier 2028",
+     "Mai 2028",
+     "Juin 2028"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Décembre 202710déc.0633 E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des Z d",
+     "Janvier 202817janv. 20280427 DSN de décembreDéposée par le cabinet (le 15 tombe un samedi)Planifié17janv. 20280512 TVA de décembre (CA3)Prép",
+     "Mai 202803mai 20280427 Liasse fiscale 2027 (2065 et annexes)Télétransmise par le cabinet · délai jusqu’au 18/05/2028 en EDIPlanifié03mai 202",
+     "Juin 202830juin 20280427 Approbation des comptes 2027Dans les 6 mois de la clôturePlanifié30juin 20280512 Approbation des comptes 2027Dans l"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Fiscal 37",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Juridique 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Local 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Social 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Toutes 53",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    },
+    {
+     "libelle": "Ventes 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.13-echeancier-sans-jour-de-depot.html"
+    }
+   ]
+  },
+  {
+   "code": "F3.15",
+   "galerie": "F3.15",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/F3.15-echeancier-vers-le.html",
+     "titre": "Échéancier",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échéancier",
+     "Décembre 2027",
+     "Janvier 2028",
+     "Mai 2028",
+     "Juin 2028"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Décembre 202710déc.0633 E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des Z d",
+     "Janvier 202817janv. 20280427 DSN de décembreDéposée par le cabinet (le 15 tombe un samedi)Planifié17janv. 20280512 TVA de décembre (CA3)Prép",
+     "Mai 202803mai 20280427 Liasse fiscale 2027 (2065 et annexes)Télétransmise par le cabinet · délai jusqu’au 18/05/2028 en EDIPlanifié03mai 202",
+     "Juin 202830juin 20280427 Approbation des comptes 2027Dans les 6 mois de la clôturePlanifié30juin 20280512 Approbation des comptes 2027Dans l"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Fiscal 36",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Juridique 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Local 1",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Social 6",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Toutes 52",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    },
+    {
+     "libelle": "Ventes 3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/F3.15-echeancier-vers-le.html"
+    }
+   ]
+  },
+  {
+   "code": "R17.5",
+   "galerie": "R17.5",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-chef-de-mission.html",
+     "titre": "Échéancier · chef de mission",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-dates-2028-a-confirmer.html",
+     "titre": "Échéancier · dates 2028 à confirmer",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-etats-et-natures.html",
+     "titre": "Échéancier · états des échéances",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-gestionnaire-de-paie.html",
+     "titre": "Échéancier · gestionnaire de paie",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/R17.5-echeancier-juriste.html",
+     "titre": "Échéancier · juriste",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Échéancier",
+     "Mes échéances"
+    ],
+    "tableaux": [],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "Mes échéancesÉchéancierLes échéances des dossiers où vous avez un rôle, d’après le calendrier fiscal 2027 lu le 01/12/2027 ; une date pas en"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "Fiscal10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Juridique3",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.5-echeancier-juriste.html"
+    },
+    {
+     "libelle": "Social8",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Toutes10",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Vingt jours précédents",
+     "sorte": "affiche",
+     "cible": "R17.5 · Échéancier · états des échéances",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Vingt jours précédents",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.5-echeancier-etats-et-natures.html"
+    },
+    {
+     "libelle": "Vingt jours suivants",
+     "sorte": "affiche",
+     "cible": "R17.5 · Échéancier · dates 2028 à confirmer",
+     "partie_cible": "cabinet/echeancier",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Vingt jours suivants",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/R17.5-echeancier-dates-2028-a-confirmer.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R17.1 · TVA · dossier sans signataire",
+     "partie_cible": "cabinet/charges-et-tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R17.3 · Déclaration 2035 · à préparer",
+     "partie_cible": "cabinet/conseil-et-is",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R16.1 · Synthèse · tenue hors de PILIQI",
+     "partie_cible": "cabinet/synthese",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.5-echeancier-chef-de-mission.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R17.2 · Contrôles · assistante",
+     "partie_cible": "cabinet/controles-et-revision",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R18.2 · Paie et DSN · établissements employeurs",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "Q18.2 · DSN · option a : PILIQI télétransmet",
+     "partie_cible": "cabinet/paie-et-dsn",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.5-echeancier-gestionnaire-de-paie.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R18.3 · Juridique · décision des associés déposée",
+     "partie_cible": "cabinet/juridique",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.5-echeancier-juriste.html"
+    },
+    {
+     "libelle": "Ouvrir le dossier",
+     "sorte": "mène à",
+     "cible": "R15.1 · Échanges du dossier · consultation",
+     "partie_cible": "cabinet/echanges",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/R17.5-echeancier-juriste.html"
+    }
+   ]
+  },
+  {
+   "code": "E17.1",
+   "galerie": "E17.1",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/E17.1-declarations-accord-donne-et-prelevement-prevu.html",
+     "titre": "Déclarations · accord donné, prélèvement prévu",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/E17.1-declarations-autres-echeances.html",
+     "titre": "Déclarations · autres échéances",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/E17.1-declarations-depot-qui-remplace-et-rectificative.html",
+     "titre": "Déclarations · dépôt qui remplace, rectificative",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/E17.1-declarations-en-attente-de-votre-accord.html",
+     "titre": "Déclarations · CA3 en attente de votre accord",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/E17.1-declarations-liasse-deposee-et-comptes-au-greffe.html",
+     "titre": "Déclarations · liasse déposée, comptes au greffe",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/E17.1-declarations-rejetee-par-la-dgfip.html",
+     "titre": "Déclarations · CA3 rejetée",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-17/E17.1-declarations-teletransmise-par-le-partenaire-edi.html",
+     "titre": "Déclarations · CA3 télétransmise",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Déclarations",
+     "TVA de novembre · novembre 2027",
+     "Impôt sur les sociétés 2027",
+     "Vos déclarations de TVA 2027",
+     "Autres échéances"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Paiement",
+       "Montant",
+       ""
+      ],
+      "exemple": [
+       "15/03/2027",
+       "1er acompte",
+       "3 470,00 €",
+       "Payé"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Déposée le",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "19/11",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPAccord donné le 14/12/2027 ",
+     "Impôt sur les sociétés 2027DatePaiementMontant15/03/20271er acompte3 470,00 €Payé15/06/20272e acompte3 470,00 €Payé15/09/20273e acompte3 470",
+     "Vos déclarations de TVA 2027PériodeDéposée leVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202719/1171 500 €14 300 €6 982 €7 318 €D",
+     "Autres échéances15déc.DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dans 12 jours15déc.Acom",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPLe cabinet prépare votre dé",
+     "Vos déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202771 500 €14 300 €6 982 €7 318 €Déposéeseptembre",
+     "Autres échéances15nov.DSN d’octobre et cotisations socialesÉchéance passée : aucun dépôt n’est enregistré dans PILIQI.remise par Cabinet Exe",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPRemplace le dépôt du 14/12/",
+     "Vos déclarations de TVA 2027PériodeDéposée leVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 202717/1271 430 €14 286 €6 431 €7 855 €",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPEn attente de votre accord.",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPRejetée Rejetée le 14/12/20",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPTélétransmise par [partenai",
+     "Vos déclarations de TVA 2027PériodeDéposée leVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 202714/1271 430 €14 286 €6 431 €7 855 €"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/E17.1-declarations-accord-donne-et-prelevement-prevu.html"
+    },
+    {
+     "libelle": "Donner mon accord",
+     "sorte": "mène à",
+     "cible": "N17.8 · Accord sur la CA3 · compte et montant",
+     "partie_cible": "societe/declaration-ca3",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/E17.1-declarations-en-attente-de-votre-accord.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "F17.22 · Poser une question sur cet écran · correction",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-17/E17.1-declarations-en-attente-de-votre-accord.html"
+    }
+   ]
+  },
+  {
+   "code": "E3.12",
+   "galerie": "E3.12",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-03/E3.12-declarations-cabinet-exercice-2026.html",
+     "titre": "Déclarations",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Déclarations",
+     "TVA du 4e trimestre · 4e trimestre 2027",
+     "Impôt sur les sociétés 2027",
+     "Vos déclarations de TVA 2027",
+     "Autres échéances"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Paiement",
+       "Montant",
+       ""
+      ],
+      "exemple": [
+       "15/03/2027",
+       "1er acompte",
+       "1 680,00 €",
+       "Payé"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "3e trimestre 2027",
+       "103 264 €",
+       "21 700 €",
+       "12 803 €",
+       "8 896 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "TVA du 4e trimestre · 4e trimestre 2027Période en coursLe cabinet préparera la déclaration début janvier, à partir de la comptabilité d’octo",
+     "Impôt sur les sociétés 2027DatePaiementMontant15/03/20271er acompte1 680,00 €Payé15/06/20272e acompte1 680,00 €Payé15/09/20273e acompte1 680",
+     "Vos déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtat3e trimestre 2027103 264 €21 700 €12 803 €8 896 €Déposée2e",
+     "Autres échéances10déc.E-reporting des ventes aux particuliers (novembre)Transmis automatiquement par la plateforme agréée à partir des Z de "
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-03/E3.12-declarations-cabinet-exercice-2026.html"
+    },
+    {
+     "libelle": "Ouvrir ma page TVA",
+     "sorte": "mène à",
+     "cible": "E3.10 · TVA",
+     "partie_cible": "societe/tva",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-03/E3.12-declarations-cabinet-exercice-2026.html"
+    }
+   ]
+  },
+  {
+   "code": "F17.20",
+   "galerie": "F17.20",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-17/F17.20-094-declarations.html",
+     "titre": "Déclarations (094)",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Déclarations",
+     "TVA de novembre · novembre 2027",
+     "Impôt sur les sociétés 2027",
+     "Vos déclarations de TVA 2027",
+     "Autres échéances"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Paiement",
+       "Montant",
+       ""
+      ],
+      "exemple": [
+       "15/03/2027",
+       "1er acompte",
+       "3 470,00 €",
+       "Payé"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPLe cabinet prépare votre dé",
+     "Impôt sur les sociétés 2027DatePaiementMontant15/03/20271er acompte3 470,00 €Payé15/06/20272e acompte3 470,00 €Payé15/09/20273e acompte3 470",
+     "Vos déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202771 500 €14 300 €6 982 €7 318 €Déposéeseptembre",
+     "Autres échéances15déc.DSN de novembre et cotisations socialesDéposée par le cabinet · prélèvement automatique13 463 €Dans 12 jours15déc.Acom"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-17/F17.20-094-declarations.html"
+    }
+   ]
+  },
+  {
+   "code": "F18.14",
+   "galerie": "F18.14",
+   "pages": [
+    {
+     "chemin": "en-cours/images-module-18/F18.14-E17.1-declarations-accord-donne-et-prelevement-prevu.html",
+     "titre": "Déclarations · accord donné, prélèvement prévu · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.14-E17.1-declarations-depot-qui-remplace-et-rectificative.html",
+     "titre": "Déclarations · dépôt qui remplace, rectificative · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.14-E17.1-declarations-en-attente-de-votre-accord.html",
+     "titre": "Déclarations · CA3 en attente de votre accord · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.14-E17.1-declarations-rejetee-par-la-dgfip.html",
+     "titre": "Déclarations · CA3 rejetée · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.14-E17.1-declarations-teletransmise-par-le-partenaire-edi.html",
+     "titre": "Déclarations · CA3 télétransmise · correction",
+     "etat": "écran"
+    },
+    {
+     "chemin": "en-cours/images-module-18/F18.14-F17.20-094-declarations.html",
+     "titre": "Déclarations (094) · correction",
+     "etat": "écran"
+    }
+   ],
+   "page": {
+    "intitules": [
+     "Déclarations",
+     "TVA de novembre · novembre 2027",
+     "Impôt sur les sociétés 2027",
+     "Vos déclarations de TVA 2027",
+     "Autres échéances"
+    ],
+    "tableaux": [
+     {
+      "colonnes": [
+       "Date",
+       "Paiement",
+       "Montant",
+       ""
+      ],
+      "exemple": [
+       "15/03/2027",
+       "1er acompte",
+       "3 470,00 €",
+       "Payé"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Déposée le",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "19/11",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     },
+     {
+      "colonnes": [
+       "Période",
+       "Ventes HT",
+       "Collectée",
+       "Déductible",
+       "Payée ou crédit",
+       "État"
+      ],
+      "exemple": [
+       "octobre 2027",
+       "71 500 €",
+       "14 300 €",
+       "6 982 €",
+       "7 318 €",
+       "Déposée"
+      ]
+     }
+    ],
+    "champs": [],
+    "termes": [],
+    "cartes": [
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPAccord donné le 14/12/2027 ",
+     "Impôt sur les sociétés 2027DatePaiementMontant15/03/20271er acompte3 470,00 €Payé15/06/20272e acompte3 470,00 €Payé15/09/20273e acompte3 470",
+     "Vos déclarations de TVA 2027PériodeDéposée leVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202719/1171 500 €14 300 €6 982 €7 318 €D",
+     "Autres échéances15déc.DSN de novembre et cotisations socialesÀ déposer avant le 15/12 · PILIQI ne paie rien13 463 €Dans 12 jours15déc.Acompt",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPRemplace le dépôt du 14/12/",
+     "Vos déclarations de TVA 2027PériodeDéposée leVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 202717/1271 430 €14 286 €6 431 €7 855 €",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPEn attente de votre accord.",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPRejetée Rejetée le 14/12/20",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPTélétransmise par [partenai",
+     "Vos déclarations de TVA 2027PériodeDéposée leVentes HTCollectéeDéductiblePayée ou créditÉtatnovembre 202714/1271 430 €14 286 €6 431 €7 855 €",
+     "TVA de novembre · novembre 20271À préparer2Préparée3Envoyée au client4Accord du client5Télétransmise6Accusé DGFiPLe cabinet prépare votre dé",
+     "Vos déclarations de TVA 2027PériodeVentes HTCollectéeDéductiblePayée ou créditÉtatoctobre 202771 500 €14 300 €6 982 €7 318 €Déposéeseptembre"
+    ]
+   },
+   "fenetres": [],
+   "boutons": [
+    {
+     "libelle": "(sans libellé)",
+     "sorte": "affiche",
+     "cible": "",
+     "partie_cible": "",
+     "zone": "contenu",
+     "precision": "geste d’affichage",
+     "premiere_page": "images-module-18/F18.14-E17.1-declarations-accord-donne-et-prelevement-prevu.html"
+    },
+    {
+     "libelle": "Donner mon accord",
+     "sorte": "affiche",
+     "cible": "F18.14 · Déclarations · accord donné, prélèvement prévu · correction",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "autre état du même écran (onglet, filtre, fenêtre)",
+     "premiere_page": "images-module-18/F18.14-E17.1-declarations-en-attente-de-votre-accord.html"
+    },
+    {
+     "libelle": "Poser une question",
+     "sorte": "mène à",
+     "cible": "F18.9 · Poser une question sur cet écran · correction · correction",
+     "partie_cible": "societe/mon-cabinet",
+     "zone": "contenu",
+     "precision": "",
+     "premiere_page": "images-module-18/F18.14-E17.1-declarations-en-attente-de-votre-accord.html"
+    }
+   ]
+  }
+ ]
+}

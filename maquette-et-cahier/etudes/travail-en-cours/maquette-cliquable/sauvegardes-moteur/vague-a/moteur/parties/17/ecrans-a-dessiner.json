@@ -1,0 +1,4184 @@
+{
+ "partie": "17",
+ "nombre_ecrans": 4,
+ "nombre_boutons": 4,
+ "ecrans": [
+  {
+   "ecran": "Suite de « Dossiers » (N17.13-fenetre-justifier-une-ligne)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N17.13-fenetre-justifier-une-ligne",
+     "index": 25,
+     "libelle": "Dossiers",
+     "source": "element",
+     "raison": "W20 : aucun élément pareil dans la page de départ ni dans le modèle"
+    }
+   ]
+  },
+  {
+   "ecran": "Suite de « Expliquer » (N17.13-fenetre-justifier-une-ligne)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N17.13-fenetre-justifier-une-ligne",
+     "index": 49,
+     "libelle": "Expliquer",
+     "source": "element",
+     "raison": "W20 : aucun élément pareil dans la page de départ ni dans le modèle"
+    }
+   ]
+  },
+  {
+   "ecran": "Suite de « Dossiers » (N17.13-fenetre-viser-la-feuille)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N17.13-fenetre-viser-la-feuille",
+     "index": 24,
+     "libelle": "Dossiers",
+     "source": "element",
+     "raison": "W20 : aucun élément pareil dans la page de départ ni dans le modèle"
+    }
+   ]
+  },
+  {
+   "ecran": "Suite de « Dossiers » (N17.13-fenetre-rouvrir-la-feuille)",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "N17.13-fenetre-rouvrir-la-feuille",
+     "index": 25,
+     "libelle": "Dossiers",
+     "source": "element",
+     "raison": "W20 : aucun élément pareil dans la page de départ ni dans le modèle"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "R17.1-tva-a-preparer",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-a-preparer",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-a-preparer",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-a-preparer",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-a-preparer",
+   "index": 45,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-collaboratrice-prepare-sans-valider",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-collaboratrice-prepare-sans-valider",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.1-tva-collaboratrice-prepare-sans-valider",
+   "index": 40,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-collaboratrice-prepare-sans-valider",
+   "index": 43,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-preparee",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-preparee",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-preparee",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-preparee",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-preparee",
+   "index": 43,
+   "libelle": "Valider et envoyer au client",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-preparee",
+   "index": 45,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-sans-chef-de-mission",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-sans-chef-de-mission",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-sans-chef-de-mission",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-sans-chef-de-mission",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.1-tva-sans-chef-de-mission",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-sans-chef-de-mission",
+   "index": 48,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-envoyee-pour-accord",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-envoyee-pour-accord",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-envoyee-pour-accord",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-envoyee-pour-accord",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-envoyee-pour-accord",
+   "index": 45,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-accord-donne",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-accord-donne",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-accord-donne",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-accord-donne",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-accord-donne",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-lettre-de-mission-non-signee",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-lettre-de-mission-non-signee",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-lettre-de-mission-non-signee",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-lettre-de-mission-non-signee",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-lettre-de-mission-non-signee",
+   "index": 43,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-teletransmise",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-teletransmise",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-teletransmise",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-teletransmise",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-teletransmise",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rejetee",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rejetee",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rejetee",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rejetee",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rejetee",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rejetee-apres-l-echeance",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rejetee-apres-l-echeance",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rejetee-apres-l-echeance",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rejetee-apres-l-echeance",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rejetee-apres-l-echeance",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-remplace-un-depot",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-remplace-un-depot",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-remplace-un-depot",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-remplace-un-depot",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-remplace-un-depot",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-apres-la-date-limite",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-apres-la-date-limite",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-apres-la-date-limite",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-apres-la-date-limite",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-apres-la-date-limite",
+   "index": 42,
+   "libelle": "Valider et envoyer au client",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-apres-la-date-limite",
+   "index": 43,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-a-la-baisse",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-a-la-baisse",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-a-la-baisse",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-a-la-baisse",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-a-la-baisse",
+   "index": 42,
+   "libelle": "Valider et envoyer au client",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-rectificative-a-la-baisse",
+   "index": 43,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-lien-partiel",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-lien-partiel",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-lien-partiel",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-dossier-non-lie",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-dossier-non-lie",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-dossier-non-lie",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-dossier-non-lie",
+   "index": 49,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-dossier-non-lie",
+   "index": 53,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-noter-le-depot",
+   "index": 49,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-noter-le-depot",
+   "index": 52,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-mon-temps-proprietaire-du-cabinet",
+   "index": 25,
+   "libelle": "Honoraires à facturer",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-mon-temps-proprietaire-du-cabinet-apres",
+   "index": 25,
+   "libelle": "Honoraires à facturer",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+   "index": 11,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+   "index": 15,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+   "index": 16,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+   "index": 25,
+   "libelle": "Honoraires à facturer",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+   "index": 49,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 17:R17.1-tva-dossier-non-lie (#49) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.1-tva-dossier-non-lie-apres-note-depot-ca3-etat-de",
+   "index": 51,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W24 : comme l’élément pareil de la page jumelle 17:R17.1-tva-dossier-non-lie (#53) : W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-trimestrielle-marge-et-ventes-dans-l-union",
+   "index": 46,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-sans-signataire",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-sans-signataire",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-sans-signataire",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-sans-signataire",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-sans-signataire",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-societe-suspendue",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-societe-suspendue",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-societe-suspendue",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-societe-suspendue",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.1-tva-lien-termine",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-lien-termine",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-lien-termine",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-lien-termine",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.1-tva-relance-envoyee",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-relance-envoyee",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-relance-envoyee",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.1-tva-relance-envoyee",
+   "index": 41,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.1-tva-relance-envoyee",
+   "index": 44,
+   "libelle": "Indiquer le crédit de TVA",
+   "cible": "F17.4-E14.2-tva-credit-a-verifier",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.2-controles",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles-collaboratrice-comptable",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles-collaboratrice-comptable",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.2-controles-assistante-lecture",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles-assistante-lecture",
+   "index": 19,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.2-controles-exercice-clos",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles-exercice-clos",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles-exercice-clos",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-revision-cycles-et-visas",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-revision-cycles-et-visas",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-revision-cycles-et-visas",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.14-fenetre-seuil-de-signification",
+   "index": 53,
+   "libelle": "Fermer",
+   "cible": "N17.14-fenetre-seuil-de-signification-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.14-fenetre-seuil-de-signification-apres",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.14-fenetre-seuil-de-signification-apres",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.14-fenetre-seuil-de-signification-apres",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-a-revoir",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-exercice-clos",
+   "index": 42,
+   "libelle": "Révision 2026",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "index": 41,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-refus-role",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-refus-role",
+   "index": 19,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-refus-role",
+   "index": 34,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-refus-role",
+   "index": 35,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-sans-objet",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 32,
+   "libelle": "Écritures",
+   "cible": "F17.12-N13.4-comptabilite-sans-signataire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 34,
+   "libelle": "TVA",
+   "cible": "R17.1-tva-a-preparer",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 38,
+   "libelle": "Conseil et IS",
+   "cible": "N17.2-liasse-preparee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 39,
+   "libelle": "Mission",
+   "cible": "R17.4-mission-chef-de-mission",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 43,
+   "libelle": "Justifier",
+   "cible": "N17.13-fenetre-justifier-une-ligne-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 45,
+   "libelle": "Justifier",
+   "cible": "N17.13-fenetre-justifier-une-ligne-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 48,
+   "libelle": "Justifier",
+   "cible": "N17.13-fenetre-justifier-une-ligne-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 50,
+   "libelle": "Faite",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 51,
+   "libelle": "Sans objet",
+   "cible": "N17.1-cloture-etape-5-revision-sans-objet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 52,
+   "libelle": "Faite",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 53,
+   "libelle": "Sans objet",
+   "cible": "N17.1-cloture-etape-5-revision-sans-objet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 55,
+   "libelle": "Enregistrer la conclusion",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne",
+   "index": 57,
+   "libelle": "Fermer",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 34,
+   "libelle": "TVA",
+   "cible": "R17.1-tva-a-preparer",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 38,
+   "libelle": "Conseil et IS",
+   "cible": "N17.2-liasse-preparee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 39,
+   "libelle": "Mission",
+   "cible": "R17.4-mission-chef-de-mission",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 44,
+   "libelle": "Justifier",
+   "cible": "N17.13-fenetre-justifier-une-ligne",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 47,
+   "libelle": "Justifier",
+   "cible": "N17.13-fenetre-justifier-une-ligne",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 49,
+   "libelle": "Faite",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 50,
+   "libelle": "Sans objet",
+   "cible": "N17.1-cloture-etape-5-revision-sans-objet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 51,
+   "libelle": "Faite",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 52,
+   "libelle": "Sans objet",
+   "cible": "N17.1-cloture-etape-5-revision-sans-objet",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-apres",
+   "index": 54,
+   "libelle": "Enregistrer la conclusion",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-refus",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-refus",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-refus",
+   "index": 50,
+   "libelle": "Faite",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-refus",
+   "index": 51,
+   "libelle": "Sans objet",
+   "cible": "N17.1-cloture-etape-5-revision-sans-objet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-refus",
+   "index": 52,
+   "libelle": "Faite",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-refus",
+   "index": 53,
+   "libelle": "Sans objet",
+   "cible": "N17.1-cloture-etape-5-revision-sans-objet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-refus",
+   "index": 55,
+   "libelle": "Enregistrer la conclusion",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+   "index": 50,
+   "libelle": "Faite",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+   "index": 51,
+   "libelle": "Sans objet",
+   "cible": "N17.1-cloture-etape-5-revision-sans-objet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+   "index": 52,
+   "libelle": "Faite",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+   "index": 53,
+   "libelle": "Sans objet",
+   "cible": "N17.1-cloture-etape-5-revision-sans-objet",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-justifier-une-ligne-remplie",
+   "index": 55,
+   "libelle": "Enregistrer la conclusion",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "R17.2-controles-dossier-bnc",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles-dossier-bnc",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles-dossier-bnc",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.2-controles-dossier-bnc",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.3-declaration-2035-preparee",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-preparee",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-preparee",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-preparee",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.3-declaration-2035-a-preparer",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-a-preparer",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-a-preparer",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-a-preparer",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.3-declaration-2035-deposee-et-notee",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-deposee-et-notee",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-deposee-et-notee",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.3-declaration-2035-deposee-et-notee",
+   "index": 26,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.3-declaration-2035-noter-le-depot",
+   "index": 35,
+   "libelle": "Fermer",
+   "cible": "R17.3-declaration-2035-preparee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "R17.3-declaration-2035-noter-le-depot",
+   "index": 36,
+   "libelle": "Annuler",
+   "cible": "R17.3-declaration-2035-preparee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "R17.4-mission-chef-de-mission",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-chef-de-mission",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-chef-de-mission",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-signataire-lettre-a-signer",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-signataire-lettre-a-signer",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-signataire-lettre-a-signer",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-signataire-lettre-a-signer",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.4-mission-collaboratrice-son-temps",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-collaboratrice-son-temps",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.4-mission-temps-au-dela-du-budget",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-temps-au-dela-du-budget",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-temps-au-dela-du-budget",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-lettre-non-signee",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-lettre-non-signee",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-lettre-non-signee",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-lettre-non-signee",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "R17.4-mission-signee-hors-de-piliqi",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-signee-hors-de-piliqi",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.4-mission-signee-hors-de-piliqi",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-chef-de-mission",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-chef-de-mission",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-chef-de-mission",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-chef-de-mission",
+   "index": 37,
+   "libelle": "Vingt jours précédents",
+   "cible": "R17.5-echeancier-etats-et-natures",
+   "raison": "décale la fenêtre de l'échéancier : la fenêtre précédente est dessinée pour le même compte (états et natures) ; c'est l'état le plus proche, les fenêtres de vingt jours exactes ne sont pas toutes dessinées"
+  },
+  {
+   "page": "R17.5-echeancier-chef-de-mission",
+   "index": 38,
+   "libelle": "Vingt jours suivants",
+   "cible": "R17.5-echeancier-dates-2028-a-confirmer",
+   "raison": "décale la fenêtre de l'échéancier : la fenêtre suivante est dessinée pour le même compte (dates 2028 à confirmer) ; c'est l'état le plus proche, les fenêtres de vingt jours exactes ne sont pas toutes dessinées"
+  },
+  {
+   "page": "R17.5-echeancier-gestionnaire-de-paie",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-dates-2028-a-confirmer",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-dates-2028-a-confirmer",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-dates-2028-a-confirmer",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-dates-2028-a-confirmer",
+   "index": 32,
+   "libelle": "Vingt jours précédents",
+   "cible": "R17.5-echeancier-chef-de-mission",
+   "raison": "décale la fenêtre de l'échéancier : la fenêtre précédente est dessinée pour le même compte (fenêtre du 01/12) ; c'est l'état le plus proche, les fenêtres de vingt jours exactes ne sont pas toutes dessinées"
+  },
+  {
+   "page": "R17.5-echeancier-etats-et-natures",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-etats-et-natures",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-etats-et-natures",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "R17.5-echeancier-etats-et-natures",
+   "index": 33,
+   "libelle": "Vingt jours suivants",
+   "cible": "R17.5-echeancier-chef-de-mission",
+   "raison": "décale la fenêtre de l'échéancier : la fenêtre suivante est dessinée pour le même compte (fenêtre du 01/12) ; c'est l'état le plus proche, les fenêtres de vingt jours exactes ne sont pas toutes dessinées"
+  },
+  {
+   "page": "E17.1-declarations-en-attente-de-votre-accord",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-E17.1-declarations-en-attente-de-votre-accord (#33)"
+  },
+  {
+   "page": "E17.1-declarations-accord-donne-et-prelevement-prevu",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-F17.20-094-declarations (#33)"
+  },
+  {
+   "page": "E17.1-declarations-teletransmise-par-le-partenaire-edi",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-F17.20-094-declarations (#33)"
+  },
+  {
+   "page": "E17.1-declarations-rejetee-par-la-dgfip",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-F17.20-094-declarations (#33)"
+  },
+  {
+   "page": "E17.1-declarations-depot-qui-remplace-et-rectificative",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-F17.20-094-declarations (#33)"
+  },
+  {
+   "page": "E17.1-declarations-autres-echeances",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-F17.20-094-declarations (#33)"
+  },
+  {
+   "page": "E17.1-declarations-liasse-deposee-et-comptes-au-greffe",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-F17.20-094-declarations (#33)"
+  },
+  {
+   "page": "E17.1-tva-de-la-societe-en-attente-de-votre-accord",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-E17.1-declarations-en-attente-de-votre-accord (#33)"
+  },
+  {
+   "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-code-de-double-authentification (#33)"
+  },
+  {
+   "page": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr-apres",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-E17.1-declarations-en-attente-de-votre-accord (#33)"
+  },
+  {
+   "page": "E17.1-tva-de-la-societe-rejetee",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "E17.1-tva-de-la-societe-ca3-notee-par-l-expert-comptable-declare",
+   "index": 19,
+   "libelle": "Modifier",
+   "cible": "N17.1-saisie-ou-modification-credit-tva-societe-son-pr",
+   "raison": "W25 : « Modifier » dans le tableau du crédit de TVA de départ ouvre la même saisie que « Modifier » de l’en-tête (page voisine, J. Morel, même côté : société, au plus proche)."
+  },
+  {
+   "page": "E17.2-mission-et-honoraires-mandat-temps-passe-et-ordre",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "E17.2-mission-et-honoraires-lettre-signee-par-les-deux-cotes",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "F17.2-F17.3-F17.4-081-tva-du-mois",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "index": 23,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "index": 25,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "index": 23,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-credit-tva-depart-champ-edition",
+   "index": 23,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-credit-tva-depart-champ-edition",
+   "index": 25,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-credit-tva-depart-champ-edition-apres",
+   "index": 23,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F17.7-N13.4-comptabilite-tenue-par-le-cabinet-controles",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-assistant-brouillard",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-assistant-brouillard",
+   "index": 19,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-fec-produit-dossier-telechargement-etat-fec-prod",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-mois-novembre-fige-confirmation-etat-fige",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-mois-novembre-fige-confirmation-etat-fige",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-mois-novembre-fige-confirmation-etat-fige",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-saisie-ecriture-formulaire-nouvelle-ecriture-apres",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-fec-produit-remis-societe-etat-fec-remis",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-fec-produit-remis-societe-etat-fec-remis",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-fec-produit-remis-societe-etat-fec-remis",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-sans-signataire",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-sans-signataire",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-sans-signataire",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-tenue-dans-piliqi",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-tenue-dans-piliqi",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-tenue-dans-piliqi",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-N13.4-comptabilite-tenue-par-le-cabinet-ecritures",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 22,
+   "libelle": "Valider les 3 charges",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "les charges validées réécrivent la même page (état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 173,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W25 : charges-et-tva.md : une charge validée se corrige ; fenêtre de Jean P. déjà dessinée (autre ligne)"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 174,
+   "libelle": "Valider",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 176,
+   "libelle": "Valider",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-E14.1-charges-expert-comptable",
+   "index": 178,
+   "libelle": "Valider",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "index": 9,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "index": 22,
+   "libelle": "Valider les 3 charges",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "les charges validées réécrivent la même page (état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+   "index": 9,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+   "index": 22,
+   "libelle": "Valider les 3 charges",
+   "cible": "F17.12-E14.1-charges-expert-comptable",
+   "raison": "les charges validées réécrivent la même page (état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+   "index": 172,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-correction-charge-validee-formulaire-charge-edit-apres",
+   "index": 173,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form",
+   "index": 9,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-saisie-chiffres-piece-deposee-sans-chiffres-form-apres",
+   "index": 9,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-suppression-charge-confirmation",
+   "index": 9,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-suppression-charge-confirmation-apres",
+   "index": 9,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-apercu-piece-charge",
+   "index": 9,
+   "libelle": "TVA",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F17.12-R14.2-charges-collaboratrice",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-R14.2-charges-collaboratrice",
+   "index": 200,
+   "libelle": "Valider",
+   "cible": "F17.12-R14.2-charges-collaboratrice",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 189,
+   "libelle": "Corriger",
+   "cible": "14:R14.2-fenetre-corriger-une-charge",
+   "raison": "Finitions W26 (B11) : fenêtre d’une autre pièce, marquée « Autre exemple »"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 190,
+   "libelle": "Corriger",
+   "cible": "14:R14.2-fenetre-corriger-une-charge",
+   "raison": "Finitions W26 (B11) : fenêtre d’une autre pièce, marquée « Autre exemple »"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 191,
+   "libelle": "Corriger",
+   "cible": "14:R14.2-fenetre-corriger-une-charge",
+   "raison": "Finitions W26 (B11) : fenêtre d’une autre pièce, marquée « Autre exemple »"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 192,
+   "libelle": "Corriger",
+   "cible": "14:R14.2-fenetre-corriger-une-charge",
+   "raison": "Finitions W26 (B11) : fenêtre d’une autre pièce, marquée « Autre exemple »"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 194,
+   "libelle": "Corriger",
+   "cible": "14:R14.2-fenetre-corriger-une-charge",
+   "raison": "Finitions W26 (B11) : fenêtre d’une autre pièce, marquée « Autre exemple »"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 195,
+   "libelle": "Corriger",
+   "cible": "14:R14.2-fenetre-corriger-une-charge",
+   "raison": "Finitions W26 (B11) : fenêtre d’une autre pièce, marquée « Autre exemple »"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 198,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-charge-validee-collaboratrice",
+   "index": 199,
+   "libelle": "Renvoyer au client",
+   "cible": "F17.12-R14.2-renvoyer-une-charge",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 195,
+   "libelle": "Modifier",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition",
+   "index": 201,
+   "libelle": "Modifier",
+   "cible": "N17.4-modification-credit-tva-depart-expert-comptable",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 195,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.12-modification-charge-formulaire-edition-apres",
+   "index": 201,
+   "libelle": "Modifier",
+   "cible": "N17.12-modification-charge-formulaire-edition",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "F17.12-R14.2-renvoyer-une-charge",
+   "index": 196,
+   "libelle": "Renvoyer au client",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F17.12-R14.2-renvoyer-une-charge",
+   "index": 200,
+   "libelle": "Valider",
+   "cible": "F17.12-R14.2-renvoyer-une-charge",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "F17.12-R14.2-renvoyer-une-charge",
+   "index": 202,
+   "libelle": "Renvoyer au client",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "F17.12-F16.16-comptabilite-assistant",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-F16.16-comptabilite-assistant",
+   "index": 19,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "F17.12-F16.16-comptabilite-sans-signataire",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-F16.16-comptabilite-sans-signataire",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-F16.16-comptabilite-tenue-dans-piliqi",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-F16.16-comptabilite-tenue-dans-piliqi",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.12-F17.13-097-mission-et-honoraires-factures",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "F17.20-R16.1-synthese-client-non-lie",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.20-R16.1-synthese-client-non-lie",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.20-R16.1-synthese-client-non-lie",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "F17.20-094-declarations",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 18:F18.14-F17.20-094-declarations (#33)"
+  },
+  {
+   "page": "F17.20-083-impots-et-taxes",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "F17.22-E15.1-088-vue-d-ensemble",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 15:E15.1-088-vue-d-ensemble (#33)"
+  },
+  {
+   "page": "F17.22-E15.1-088-cabinet-non-verifie",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 15:E15.1-088-cabinet-non-verifie (#33)"
+  },
+  {
+   "page": "F17.22-F15.7-098-administrateur",
+   "index": 3,
+   "libelle": "RL R. Lambert Administrateur, tous les établissements · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "F17.22-F15.6-098-poser-une-question",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 15:F15.6-098-poser-une-question (#33)"
+  },
+  {
+   "page": "F17.22-F15.6-098-poser-une-question",
+   "index": 67,
+   "libelle": "Fermer",
+   "cible": "F17.22-F15.7-098-administrateur",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "F17.22-F15.6-098-poser-une-question",
+   "index": 68,
+   "libelle": "Annuler",
+   "cible": "F17.22-F15.7-098-administrateur",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.17-revision-vue-par-la-societe",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 15:F15.7-098-echanges-lecture-seule (#33)"
+  },
+  {
+   "page": "N17.17-revision-vue-par-la-societe-aucune-revision",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 15:F15.7-098-echanges-lecture-seule (#33)"
+  },
+  {
+   "page": "N17.17-revision-vue-par-la-societe-lien-termine",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "N17.17-revision-vue-par-la-societe-visee-niveau-3",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 15:F15.7-098-echanges-lecture-seule (#33)"
+  },
+  {
+   "page": "F17.10-F17.22-097-mission-et-honoraires-equipe",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "N17.1-cloture-etape-1-controles-bloquants",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-1-controles-bloquants",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-1-controles-bloquants",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-1-controles-bloquants",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.1-cloture-etape-2-rapprochements-et-lettrages",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-2-rapprochements-et-lettrages",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-2-rapprochements-et-lettrages",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-2-rapprochements-et-lettrages",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "index": 41,
+   "libelle": "Valider",
+   "cible": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "index": 42,
+   "libelle": "Valider",
+   "cible": "N17.1-cloture-etape-3-inventaire-et-extournes",
+   "raison": "la charge validée réécrit la même page (ligne passée en « Validée », état suivant non dessiné) : au plus proche"
+  },
+  {
+   "page": "N17.1-cloture-etape-5-comptes-arretes",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-5-comptes-arretes",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-5-comptes-arretes",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-5-comptes-arretes",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.1-cloture-etape-4-revision-visee",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-4-revision-visee",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-4-revision-visee",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-4-revision-visee",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.15-fenetre-viser-la-revision-niveau-3",
+   "index": 22,
+   "libelle": "0719 Boulangerie des Quais",
+   "cible": "R17.1-tva-dossier-non-lie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.15-fenetre-viser-la-revision-niveau-3",
+   "index": 47,
+   "libelle": "Fermer",
+   "cible": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "index": 22,
+   "libelle": "0719 Boulangerie des Quais",
+   "cible": "R17.1-tva-dossier-non-lie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.15-fenetre-viser-la-revision-niveau-3-apres",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 45,
+   "libelle": "Ouvrir la feuille",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "raison": "W24 : révision visée au niveau 3, chaque feuille maîtresse est visée : la feuille « visée niveau 2 », dessinée pour Paul R. (autre compte du cabinet)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 46,
+   "libelle": "Ouvrir la feuille",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "raison": "W24 : révision visée au niveau 3, chaque feuille maîtresse est visée : la feuille « visée niveau 2 », dessinée pour Paul R. (autre compte du cabinet)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 47,
+   "libelle": "Ouvrir la feuille",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "raison": "W24 : révision visée au niveau 3, chaque feuille maîtresse est visée : la feuille « visée niveau 2 », dessinée pour Paul R. (autre compte du cabinet)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 48,
+   "libelle": "Ouvrir la feuille",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "raison": "W24 : révision visée au niveau 3, chaque feuille maîtresse est visée : la feuille « visée niveau 2 », dessinée pour Paul R. (autre compte du cabinet)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 49,
+   "libelle": "Ouvrir la feuille",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "raison": "W24 : révision visée au niveau 3, chaque feuille maîtresse est visée : la feuille « visée niveau 2 », dessinée pour Paul R. (autre compte du cabinet)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 51,
+   "libelle": "Ouvrir la feuille",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "raison": "W24 : révision visée au niveau 3, chaque feuille maîtresse est visée : la feuille « visée niveau 2 », dessinée pour Paul R. (autre compte du cabinet)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 52,
+   "libelle": "Ouvrir la feuille",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "raison": "W24 : révision visée au niveau 3, chaque feuille maîtresse est visée : la feuille « visée niveau 2 », dessinée pour Paul R. (autre compte du cabinet)"
+  },
+  {
+   "page": "N17.15-revision-de-l-exercice-visee-niveau-3",
+   "index": 53,
+   "libelle": "Ouvrir la feuille",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-2",
+   "raison": "W24 : révision visée au niveau 3, chaque feuille maîtresse est visée : la feuille « visée niveau 2 », dessinée pour Paul R. (autre compte du cabinet)"
+  },
+  {
+   "page": "N17.1-cloture-etape-5-revision-sans-objet",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-5-revision-sans-objet",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-5-revision-sans-objet",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-etape-5-revision-sans-objet",
+   "index": 22,
+   "libelle": "0719 Boulangerie des Quais",
+   "cible": "R17.1-tva-dossier-non-lie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.1-cloture-etape-6-cloture-definitive",
+   "index": 46,
+   "libelle": "Fermer",
+   "cible": "N17.1-cloture-etape-5-comptes-arretes",
+   "raison": "la fenêtre se ferme sur l'étape 6 sans fenêtre, non dessinée : l'étape d'où l'on vient est l'état le plus proche (même dossier et même compte)"
+  },
+  {
+   "page": "N17.1-cloture-etape-6-cloture-definitive",
+   "index": 47,
+   "libelle": "Annuler",
+   "cible": "N17.1-cloture-etape-5-comptes-arretes",
+   "raison": "la fenêtre se ferme sur l'étape 6 sans fenêtre, non dessinée : l'étape d'où l'on vient est l'état le plus proche (même dossier et même compte)"
+  },
+  {
+   "page": "N17.1-cloture-role-refuse",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-role-refuse",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.1-cloture-sans-signataire",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-sans-signataire",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-sans-signataire",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-societe-suspendue",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-societe-suspendue",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-societe-suspendue",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-lien-termine",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-lien-termine",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-lien-termine",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-exercice-clos",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-exercice-clos",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-exercice-clos",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.1-cloture-exercice-clos",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.2-liasse-preparee",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.2-liasse-preparee",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.2-liasse-preparee",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.2-liasse-deposee-et-notee",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.2-liasse-deposee-et-notee",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.2-liasse-deposee-et-notee",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.2-liasse-deposee-et-notee",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.2-noter-le-depot-de-la-liasse",
+   "index": 44,
+   "libelle": "Fermer",
+   "cible": "N17.2-liasse-preparee",
+   "raison": "la liasse sous la fenêtre, avant le dépôt, est dessinée à l'état « préparée » (page d'où l'on vient)"
+  },
+  {
+   "page": "N17.2-noter-le-depot-de-la-liasse",
+   "index": 45,
+   "libelle": "Annuler",
+   "cible": "N17.2-liasse-preparee",
+   "raison": "la liasse sous la fenêtre, avant le dépôt, est dessinée à l'état « préparée » (page d'où l'on vient)"
+  },
+  {
+   "page": "N17.3-livrables-composer-et-attestation",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-livrables-composer-et-attestation",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-livrables-composer-et-attestation",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-livrables-composer-et-attestation",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.3-attestation-refusee",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-attestation-refusee",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-attestation-refusee",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-attestation-refusee",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.3-remettre-au-client",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "N17.3-livrables-composer-et-attestation",
+   "raison": "les livrables sous la fenêtre sont dessinés à l'état « composer » (page d'où l'on vient)"
+  },
+  {
+   "page": "N17.3-remettre-au-client",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "N17.3-livrables-composer-et-attestation",
+   "raison": "les livrables sous la fenêtre sont dessinés à l'état « composer » (page d'où l'on vient)"
+  },
+  {
+   "page": "N17.3-livrables-remis-et-remplaces",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-livrables-remis-et-remplaces",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-livrables-remis-et-remplaces",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-livrables-remis-et-remplaces",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.3-livrables-client-non-lie",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-livrables-client-non-lie",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.3-livrables-client-non-lie",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 26,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 27,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 30,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 32,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 33,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 34,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 35,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 36,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-saisie-et-semaine",
+   "index": 37,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 26,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 30,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 32,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 34,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-retrait-saisie-temps-confirmation",
+   "index": 36,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 26,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 27,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 30,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 32,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 33,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 34,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 35,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 36,
+   "libelle": "Corriger",
+   "cible": "N17.12-correction-charge-validee-formulaire-charge-edit",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "index": 37,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.4-mon-temps-duree-refusee",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.4-temps-passe-du-dossier-par-membre",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.4-temps-passe-du-dossier-par-membre",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.4-temps-passe-du-dossier-par-membre",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.4-temps-passe-du-dossier-par-membre",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 26,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 27,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 28,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 29,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 30,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 31,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 32,
+   "libelle": "Corriger",
+   "cible": "N17.4-correction-saisie-temps-ligne-semaine-edition",
+   "raison": "W25 : production-comptable-du-cabinet.md, temps passé : une saisie non facturée se corrige ; la fenêtre « Corriger la saisie de temps » d’Inès B. est dessinée (ligne Hôtel des Tilleuls) : au plus proche pour les autres lignes"
+  },
+  {
+   "page": "N17.4-mon-temps-corrigee-retiree-facturee",
+   "index": 33,
+   "libelle": "Retirer",
+   "cible": "N17.4-retrait-saisie-temps-confirmation",
+   "raison": "W25 : une saisie non facturée se retire : fenêtre de confirmation du retrait déjà dessinée pour Inès B."
+  },
+  {
+   "page": "N17.5-honoraires-a-facturer-liste",
+   "index": 16,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.5-honoraires-a-facturer-liste",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.5-honoraires-a-facturer-liste",
+   "index": 21,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.5-honoraires-facturer-apres-emission-cinq-factures",
+   "index": 16,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.5-honoraires-facturer-apres-emission-cinq-factures",
+   "index": 20,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.5-honoraires-facturer-apres-emission-cinq-factures",
+   "index": 21,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.5-honoraires-facturer-apres-emission-cinq-factures",
+   "index": 23,
+   "libelle": "0719 Boulangerie des Quais",
+   "cible": "R17.1-tva-dossier-non-lie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.5-honoraires-emettre-une-facture",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la liste des honoraires sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N17.5-honoraires-emettre-une-facture",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la liste des honoraires sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N17.5-honoraires-emettre-une-facture",
+   "index": 43,
+   "libelle": "Émettre la facture",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la ligne traitée quitte la liste : retour à la liste des honoraires à facturer, même compte (au plus proche)"
+  },
+  {
+   "page": "N17.5-honoraires-mettre-de-cote",
+   "index": 41,
+   "libelle": "Fermer",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la liste des honoraires sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N17.5-honoraires-mettre-de-cote",
+   "index": 42,
+   "libelle": "Annuler",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la liste des honoraires sous la fenêtre (même compte)"
+  },
+  {
+   "page": "N17.5-honoraires-mettre-de-cote",
+   "index": 43,
+   "libelle": "Mettre de côté",
+   "cible": "N17.5-honoraires-a-facturer-liste",
+   "raison": "la ligne traitée quitte la liste : retour à la liste des honoraires à facturer, même compte (au plus proche)"
+  },
+  {
+   "page": "N17.5-honoraires-lecture-sans-droit-de-vendre",
+   "index": 16,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.5-honoraires-lecture-sans-droit-de-vendre",
+   "index": 17,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.5-honoraires-lecture-sans-droit-de-vendre",
+   "index": 22,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-modele-et-rubriques",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-modele-et-rubriques",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-modele-et-rubriques",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-modele-et-rubriques",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.16-fenetre-preparer-la-lettre-de-mission",
+   "index": 22,
+   "libelle": "0719 Boulangerie des Quais",
+   "cible": "R17.1-tva-dossier-non-lie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+   "index": 22,
+   "libelle": "0719 Boulangerie des Quais",
+   "cible": "R17.1-tva-dossier-non-lie",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.16-fenetre-preparer-la-lettre-de-mission-apres",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-envoyer-au-client-et-versions",
+   "index": 15,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-envoyer-au-client-et-versions",
+   "index": 19,
+   "libelle": "0641 Mobile Express",
+   "cible": "16:N16.1-dossier-mobile-express-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-envoyer-au-client-et-versions",
+   "index": 20,
+   "libelle": "0655 Troc Multimédia",
+   "cible": "16:R16.1-synthese-tenue-dans-piliqi",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-envoyer-au-client-et-versions",
+   "index": 29,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-deposer-hors-de-piliqi",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "la mission du client non lié avant le dépôt n'est pas dessinée ; l'état dessiné le plus proche, sans le dépôt fait, est la synthèse du même dossier et du même compte"
+  },
+  {
+   "page": "N17.6-lettre-de-mission-deposer-hors-de-piliqi",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "F17.20-R16.1-synthese-client-non-lie",
+   "raison": "la mission du client non lié avant le dépôt n'est pas dessinée ; l'état dessiné le plus proche, sans le dépôt fait, est la synthèse du même dossier et du même compte"
+  },
+  {
+   "page": "N17.7-lettre-de-mission-signature-du-client",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-code-de-double-authentification (#33)"
+  },
+  {
+   "page": "N17.7-lecture-pdf-lettre-mission-version-2",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 15:N15.3-repondre-envoyee (#33)"
+  },
+  {
+   "page": "N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 3,
+   "libelle": "AR A. Roux Administrateur · SAS Atelier Morel",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 46,
+   "libelle": "Fermer",
+   "cible": "F17.12-F17.13-097-mission-et-honoraires-factures",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.7-lettre-de-mission-lecture-par-un-administrateur",
+   "index": 47,
+   "libelle": "Fermer",
+   "cible": "F17.12-F17.13-097-mission-et-honoraires-factures",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-reglages-fiscaux-comptes-de-paiement-des-impots",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "raison": "« Retirer » le compte courant •••• 7305 : même fenêtre que pour le compte •••• 1190, autres données (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N17.8-ajouter-un-compte-de-paiement-des-impots",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "raison": "« Retirer » le compte courant •••• 7305 : même fenêtre que pour le compte •••• 1190, autres données (lot W15) ; avant : à dessiner"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-compte-et-montant",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-compte-et-montant",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E17.1-tva-de-la-societe-rejetee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-paiement-partiel",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-paiement-partiel",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E17.1-tva-de-la-societe-rejetee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-sans-compte",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "N17.8-accord-sur-la-ca3-sans-compte",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E17.1-tva-de-la-societe-rejetee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-accord-sur-une-rectificative-a-la-baisse",
+   "index": 33,
+   "libelle": "Contrôles",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "W25 : comme l’élément pareil de la page jumelle 13:E13.1-liaison-et-partage-cabinet-lie (#33)"
+  },
+  {
+   "page": "N17.8-accord-sur-une-rectificative-a-la-baisse",
+   "index": 54,
+   "libelle": "Fermer",
+   "cible": "E17.1-tva-de-la-societe-rejetee",
+   "raison": "la page proche proposée par l'inventaire : la page sous la fenêtre ou l'état dessiné le plus proche (règle 4)"
+  },
+  {
+   "page": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "raison": "« Retirer » le compte courant •••• 7305 : même fenêtre que pour le compte •••• 1190, autres données"
+  },
+  {
+   "page": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "index": 31,
+   "libelle": "Fermer",
+   "cible": "N17.8-reglages-fiscaux-comptes-de-paiement-des-impots",
+   "raison": "« Fermer » : la page des réglages sous la fenêtre (avec ses boutons « Modifier », cachés derrière la fenêtre)"
+  },
+  {
+   "page": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "index": 32,
+   "libelle": "Annuler",
+   "cible": "N17.8-reglages-fiscaux-comptes-de-paiement-des-impots",
+   "raison": "« Annuler » : la page des réglages sous la fenêtre (avec ses boutons « Modifier », cachés derrière la fenêtre)"
+  },
+  {
+   "page": "N17.8-compte-de-paiement-retire",
+   "index": 28,
+   "libelle": "Retirer",
+   "cible": "N17.8-retirer-un-compte-de-paiement-fenetre",
+   "raison": "« Retirer » le compte courant •••• 7305, le seul qui reste : la fenêtre « Retirer un compte de paiement des impôts », dessinée pour le compte •••• 1190 (autres données)"
+  },
+  {
+   "page": "N17.9-controles-de-la-comptabilite-expert-comptable-declare",
+   "index": 23,
+   "libelle": "Corriger",
+   "cible": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W25 : Le rapprochement et le compte d’attente se corrigent dans « Banque » : même cible que « Corriger » des contrôles d’Inès B. ; page d’un compte du même côté (cabinet), au plus proche ; la page du moteur (11:N11.7…) est celle d’une société."
+  },
+  {
+   "page": "N17.9-controles-de-la-comptabilite-expert-comptable-declare",
+   "index": 24,
+   "libelle": "Corriger",
+   "cible": "16:R16.4-banque-tenue-par-mon-cabinet",
+   "raison": "W25 : Le rapprochement et le compte d’attente se corrigent dans « Banque » : même cible que « Corriger » des contrôles d’Inès B. ; page d’un compte du même côté (cabinet), au plus proche ; la page du moteur (11:N11.7…) est celle d’une société."
+  },
+  {
+   "page": "Q17.7-arreter-les-comptes-option-a",
+   "index": 42,
+   "libelle": "Fermer",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "la page sous la fenêtre n'est pas dessinée ; les contrôles de la comptabilité du même propriétaire (où l'on arrête les comptes) en sont le plus proche"
+  },
+  {
+   "page": "Q17.7-arreter-les-comptes-option-a",
+   "index": 43,
+   "libelle": "Annuler",
+   "cible": "N17.9-controles-de-la-comptabilite-proprietaire",
+   "raison": "la page sous la fenêtre n'est pas dessinée ; les contrôles de la comptabilité du même propriétaire (où l'on arrête les comptes) en sont le plus proche"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille",
+   "index": 41,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille",
+   "index": 45,
+   "libelle": "Justifier",
+   "cible": "N17.13-fenetre-justifier-une-ligne",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille",
+   "index": 47,
+   "libelle": "Changer la conclusion",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-apres",
+   "index": 14,
+   "libelle": "0427 Atelier Morel",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-apres",
+   "index": 25,
+   "libelle": "Synthèse",
+   "cible": "16:R16.1-synthese-tenue-par-mon-cabinet",
+   "raison": "Finitions W26, tour 2 (point 9) : onglet « Synthèse » sans accueil du dossier pour ce compte : accueil du même dossier d’un autre membre du cabinet, marqué « Autre exemple »"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-apres",
+   "index": 41,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-apres",
+   "index": 43,
+   "libelle": "Voir cette version",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-visee-niveau-1",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-niveau-2",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-niveau-2",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-niveau-2",
+   "index": 44,
+   "libelle": "Voir cette version",
+   "cible": "N17.13-fenetre-viser-la-feuille-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-niveau-2",
+   "index": 48,
+   "libelle": "Viser au niveau 2",
+   "cible": "N17.13-fenetre-viser-la-feuille",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-refus-version",
+   "index": 41,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-refus-version",
+   "index": 45,
+   "libelle": "Justifier",
+   "cible": "N17.13-fenetre-justifier-une-ligne",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-sans-titulaire",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-sans-titulaire",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-sans-titulaire",
+   "index": 48,
+   "libelle": "Changer la conclusion",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-sans-titulaire",
+   "index": 49,
+   "libelle": "Viser au niveau 1",
+   "cible": "N17.13-fenetre-viser-la-feuille",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-viser-la-feuille-sans-titulaire",
+   "index": 50,
+   "libelle": "Fermer",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille",
+   "index": 32,
+   "libelle": "Écritures",
+   "cible": "F17.12-N13.4-comptabilite-sans-signataire",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille",
+   "index": 34,
+   "libelle": "TVA",
+   "cible": "R17.1-tva-a-preparer",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille",
+   "index": 38,
+   "libelle": "Conseil et IS",
+   "cible": "N17.2-liasse-preparee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille",
+   "index": 39,
+   "libelle": "Mission",
+   "cible": "R17.4-mission-chef-de-mission",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille",
+   "index": 44,
+   "libelle": "Voir cette version",
+   "cible": "N17.13-fenetre-viser-la-feuille-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille",
+   "index": 45,
+   "libelle": "Rouvrir",
+   "cible": "N17.13-fenetre-rouvrir-la-feuille-refus-attestation",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 15,
+   "libelle": "0512 Hôtel des Tilleuls",
+   "cible": "16:R16.1-synthese-lien-insuffisant",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 16,
+   "libelle": "0388 Dr A. K.",
+   "cible": "16:R16.1-synthese-client-non-lie",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 21,
+   "libelle": "0731 Café Rivoli",
+   "cible": "16:N16.1-dossier-cafe-rivoli-vu-ib-ines-b",
+   "raison": "Finitions W26 (M1, M6) : entrée de dossier vers l’accueil du dossier (onglet « Synthèse »)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 34,
+   "libelle": "TVA",
+   "cible": "R17.1-tva-a-preparer",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 38,
+   "libelle": "Conseil et IS",
+   "cible": "N17.2-liasse-preparee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 39,
+   "libelle": "Mission",
+   "cible": "R17.4-mission-chef-de-mission",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 46,
+   "libelle": "Justifier",
+   "cible": "N17.13-fenetre-justifier-une-ligne",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 48,
+   "libelle": "Changer la conclusion",
+   "cible": "N17.13-feuille-maitresse-d-un-cycle-prete",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-apres",
+   "index": 49,
+   "libelle": "Voir cette version",
+   "cible": "N17.13-fenetre-viser-la-feuille-apres",
+   "raison": "W20 : page proche proposée par l’inventaire (autre exemple)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-refus-attestation",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-refus-attestation",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-refus-attestation",
+   "index": 44,
+   "libelle": "Voir cette version",
+   "cible": "N17.13-fenetre-viser-la-feuille-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-remplie",
+   "index": 41,
+   "libelle": "Contrôles",
+   "cible": "F17.7-F16.17-controles-ecart-du-rapprochement",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-remplie",
+   "index": 42,
+   "libelle": "Révision 2027",
+   "cible": "N17.1-cloture-etape-4-revision-visee",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  },
+  {
+   "page": "N17.13-fenetre-rouvrir-la-feuille-remplie",
+   "index": 44,
+   "libelle": "Voir cette version",
+   "cible": "N17.13-fenetre-viser-la-feuille-apres",
+   "raison": "W20 : la page d’avant W20 (les pages W20 rendaient le choix ambigu)"
+  }
+ ]
+}

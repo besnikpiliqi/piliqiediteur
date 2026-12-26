@@ -1,0 +1,7 @@
+etablissement/postes-reconnus : 1 problème(s) ; 2 avis ; règles au commit : 84734c3d ; taille assemblée : 9298 (cible 34500, limite 40000)
+annexes : postes-reconnus.donnees-2.md 2229, postes-reconnus.donnees.md 4283
+citations : id 22
+problèmes par contrôle : C06 1
+PROBLÈME	[C06] table connexions_postes_reconnus sans sa fiche (titre « ### connexions_postes_reconnus »)
+AVIS	[C02] mère connexion-et-securite.md:68 (acces/connexion) recopiée en tête de sa sous-puce connexion-et-securite.md:75
+AVIS	[C03] paths du fichier remplacés par ceux du découpage

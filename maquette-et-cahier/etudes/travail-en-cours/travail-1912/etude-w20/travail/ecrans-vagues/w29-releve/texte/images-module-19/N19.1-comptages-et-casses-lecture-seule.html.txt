@@ -1,0 +1,172 @@
+Comptages et casses · lecture seule
+Annotation de maquette · ne se code pas
+Nouvel écran · Liste d'un établissement cédé (ou fermé, ou d'une société suspendue).
+Ajout · les mêmes fiches, sans « Nouveau comptage » ni « Nouvelle fiche de casse » : un établissement fermé, en cession ou cédé montre ces écrans en lecture seule (societe-et-etablissements.md l. 18).
+Ajout · les brouillons restent tels quels, en lecture seule, comme le dit la fenêtre de cession.
+Données fixes · bandeau du code de la maquette ; les fiches de Montreuil servent d'exemple.
+Changé · pastille « Brouillon », en orange → en neutre, sa couleur dans tout PILIQI (pas encore émis ni validé : rien ne compte encore (documents-de-vente.md l. 25)) (ecrans.md l. 65 ; etude-u/etats-et-couleurs.md (QM94) ; donnees-fixes-des-images.md l. 160).
+Retiré · le choix « Transfert » du filtre « Nature » (« Toutes Comptage Casse Transfert ») → « Toutes Comptage Casse » (achats-et-stock.md l. 119 (Q19.2 bis) ; societe-et-etablissements.md l. 96).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Cet établissement est cédé : il est en lecture seule. La consultation et les téléchargements restent possibles ; plus aucune vente ni aucun e-mail aux clients.
+Produits
+Comptages et casses
+Comptages et casses
+Brouillons 2 à valider ou à supprimer
+Pertes du mois 132,37 € décembre 2027 · HT, au coût moyen
+TVA à reverser du mois 26,47 € ligne 15 de la CA3 de décembre
+Dernier inventaire complet 14/01/2027 3 produits comptés depuis
+Fiches de stock
+Nature
+Toutes
+Comptage
+Casse
+Motif
+Tous
+Destruction
+Perte
+Vol
+Don
+État
+Tous
+Brouillon
+Validée
+Période
+Exercice en cours
+Ce mois
+Mois dernier
+Catégorie
+Toutes
+Accessoires
+Audio
+Déplacement
+Livraison
+Packs
+Protection
+Réparation
+Smartphones
+Numéro
+Nature et motif
+Date et auteur
+Écart ou quantité
+Valeur HT
+TVA à reverser
+État
+—
+Comptage · partiel · Accessoires
+5 produits
+03/12/2027
+H. Perrin
+−3 / +1
+23,72 €
+4,75 €
+Brouillon
+—
+Casse · motif à choisir
+1 produit
+03/12/2027
+R. Diallo
+−2
+—
+—
+Brouillon
+CAS-MTR-2027-0005
+Casse · perte
+2 produits
+02/12/2027
+H. Perrin
+−3
+38,86 €
+7,77 €
+Validée
+CAS-MTR-2027-0004
+Casse · vol · sans plainte
+1 produit
+01/12/2027
+H. Perrin
+−1
+93,51 €
+18,70 €
+Validée
+CAS-MTR-2027-0003
+Casse · don
+1 produit
+20/11/2027
+H. Perrin
+−6
+51,72 €
+0,00 €
+Attestation attendue
+CMP-MTR-2027-0002
+Comptage · Comptage partiel · Vitrine
+3 produits
+20/11/2027
+H. Perrin
+−1
+9,78 €
+1,96 €
+Validée
+CAS-MTR-2027-0002
+Casse · destruction · accident
+3 produits
+14/11/2027
+H. Perrin
+−6
+49,78 €
+0,00 €
+Validée
+CAS-MTR-2027-0001
+Casse · don
+2 produits
+09/11/2027
+H. Perrin
+−3
+20,74 €
+0,00 €
+Attestation attendue
+CMP-MTR-2027-0001
+Comptage · Inventaire complet
+2 produits
+14/01/2027
+H. Perrin
+−3
+19,88 €
+0,00 €
+Validée
+Affichage de 1 à 9 sur 9 · exercice 2027

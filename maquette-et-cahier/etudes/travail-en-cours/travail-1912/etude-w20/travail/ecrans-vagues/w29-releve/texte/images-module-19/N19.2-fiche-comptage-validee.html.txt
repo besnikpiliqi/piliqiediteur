@@ -1,0 +1,83 @@
+Fiche de comptage · validée
+Annotation de maquette · ne se code pas
+Nouvel écran · Fiche validée CMP-MTR-2027-0002 : plus de bouton qui écrit.
+Ajout · le numéro donné à la validation, l'écart et la valeur figés ; aucun bouton : une fiche validée ne se change plus, elle se corrige par une fiche suivante (achats-et-stock.md l. 79).
+Données fixes · la fiche est celle de la liste N19.1 (carte microSD, −1 unité à 9,78 €, TVA 1,96 €).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Montreuil · Croix-de-Chavaux
+MT Montreuil · Croix-de-Chavaux MOBILE EXPRESS · MTR
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Occasions
+Livre de police
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Produits
+Comptages et casses
+Comptage partiel · Vitrine
+Comptage partiel · Vitrine
+Validée le 20/11/2027 par H. Perrin
+Fiche de comptage
+Numéro CMP-MTR-2027-0002
+Type Comptage partiel
+Zone Vitrine
+Motif Comptage tournant
+Date 20/11/2027
+Lignes comptées
+3 produits comptés
+Produit
+Catégorie
+Compté
+Livre
+Écart
+Valeur HT
+Carte microSD 128 Go SD-128
+Accessoires
+29
+30
+−1
+−9,78 €
+Écouteurs Bluetooth ECO-BT
+Audio
+14
+14
+0
+0,00 €
+Support voiture magnétique SUP-VOIT
+Accessoires
+10
+10
+0
+0,00 €
+Manquants 1 unité · 9,78 €
+Surplus 0 unité
+TVA à reverser en ligne 15 de la CA3 de novembre 1,96 €

@@ -1,0 +1,126 @@
+Ventes et achats · mois par mois
+Annotation de maquette · ne se code pas
+Nouvel écran · Vue « Mois par mois » de l'espace de l'expert-comptable déclaré (même vue que R14.1-mois-par-mois).
+Nouvel écran · l'expert-comptable déclaré (Jean P., Cabinet Voisin) a les mêmes droits qu'un cabinet lié : cet écran est celui de son espace, dessiné avec les mêmes données et les mêmes gestes que celui du cabinet (R14.1).
+Règle · le stock est lu sans case à cocher, sans nom de vendeur (cabinets.md, ligne 20 ; isolation-cabinets.md, ligne 26).
+Note · les chiffres sont ceux des journaux, sans brouillon ; la journée du jour non clôturée est dite « Journée du 03/12 pas encore clôturée ».
+P PILIQI Expert-comptable déclaré
+Rechercher Ctrl K
+JP Jean P. Expert-comptable · Cabinet Voisin
+TR TROC MULTIMÉDIA SIREN 006 679 310
+Bonjour
+Ventes et achats
+Charges
+TVA
+Comptabilité
+Banque
+Justificatifs
+Factures reçues
+Paie
+Juridique
+Télécharger les documents
+La société
+Règles fiscales 2027.4 Veille et mises à jour
+Ventes et achats
+Troc Multimédia · mois par mois
+Journaux
+Mois par mois
+Suivi des pièces
+Ventes HT
+5 162,33 €
+novembre 2027
+TVA collectée
+980,84 €
+20 % et 5,5 %
+Stock à la fin du mois
+4 716,39 €
+valeur d'achat
+Marge à 20 %
+4 120,00 €
+TVA sur la marge : 687,00 €
+Voir l'état du stock à une date
+Mois par mois · exercice 2027
+Mois
+Ventes HT
+TVA collectée
+Achats HT
+Charges
+Stock fin de mois
+À vérifier
+Janvier 2027
+5 287,51 €
+1 004,62 €
+2 749,50 €
+687,37 €
+4 979,34 €
+—
+Février 2027
+5 255,43 €
+998,53 €
+2 732,82 €
+683,20 €
+4 631,27 €
+—
+Mars 2027
+5 391,31 €
+1 024,34 €
+2 803,48 €
+700,87 €
+5 373,42 €
+2 à vérifier
+Avril 2027
+5 248,40 €
+997,19 €
+2 729,17 €
+682,29 €
+4 506,34 €
+2 à vérifier
+Mai 2027
+5 937,34 €
+1 128,09 €
+3 087,41 €
+771,85 €
+4 131,36 €
+—
+Juin 2027
+4 699,32 €
+892,87 €
+2 443,64 €
+610,91 €
+5 428,24 €
+—
+Juillet 2027
+5 126,29 €
+973,99 €
+2 665,67 €
+666,41 €
+5 454,89 €
+1 à vérifier
+Août 2027
+5 104,39 €
+969,83 €
+2 654,28 €
+663,57 €
+4 993,97 €
+—
+Septembre 2027
+4 932,51 €
+937,17 €
+2 564,90 €
+641,22 €
+4 353,54 €
+2 à vérifier
+Octobre 2027
+5 307,50 €
+1 008,42 €
+2 759,90 €
+689,97 €
+5 524,76 €
+1 à vérifier
+Novembre 2027
+5 162,33 €
+980,84 €
+2 684,41 €
+671,10 €
+4 716,39 €
+—

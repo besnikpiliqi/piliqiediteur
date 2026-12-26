@@ -1,0 +1,259 @@
+{
+ "partie": "1",
+ "nombre_ecrans": 2,
+ "nombre_boutons": 14,
+ "ecrans": [
+  {
+   "ecran": "« Caisse » de l’établissement de Lyon · Les Halles vu par C. Ferrand, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "B-equipe",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-creer-compte-dans-etablissement-role-identifiant",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-creer-compte-dans-etablissement-role-identifiant-apres",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-nommer-responsable-vendeur-ou-observateur-confir",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-nommer-responsable-vendeur-ou-observateur-confir-apres",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-suspendre-compte-etablissement-confirmation",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-suspendre-compte-etablissement-confirmation-apres",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-retirer-compte-societe-confirmation",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-retirer-compte-societe-confirmation-apres",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "B-autorisations-vendeur",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "B-autorisations-observateur",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    }
+   ]
+  },
+  {
+   "ecran": "« Caisse » de l’établissement de Vincennes · Château vu par S. Haddad, propriétaire",
+   "regle": 3,
+   "boutons": [
+    {
+     "page": "B-autorisations-vendeur-occasion",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-reactiver-compte-suspendu-confirmation",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    },
+    {
+     "page": "N1-reactiver-compte-suspendu-confirmation-apres",
+     "index": 7,
+     "libelle": "Caisse",
+     "source": "element",
+     "raison": "W29 : la caisse de ce compte dans cet établissement n’est pas dessinée ; jamais celle d’un autre compte ni d’un autre établissement"
+    }
+   ]
+  }
+ ],
+ "au_plus_proche": [
+  {
+   "page": "A-etablissements",
+   "index": 40,
+   "libelle": "Gérer",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 46,
+   "libelle": "Gérer",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 52,
+   "libelle": "Gérer",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "A-etablissements",
+   "index": 56,
+   "libelle": "Gérer",
+   "cible": "A-modification",
+   "raison": "Gérer un autre établissement : la fiche de Lyon, même écran avec d'autres données"
+  },
+  {
+   "page": "B-equipe",
+   "index": 37,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "A-creation-etape-4",
+   "index": 30,
+   "libelle": "Créer l’établissement",
+   "cible": "A-etablissements",
+   "raison": "Créer l'établissement : la liste des établissements ; le nouvel établissement (Cave Ferrand) n'y est pas dessiné, même écran avec d'autres données"
+  },
+  {
+   "page": "A-creation-guyane",
+   "index": 31,
+   "libelle": "Continuer",
+   "cible": "A-creation",
+   "raison": "« Continuer » depuis Cayenne : l'étape 2 dessinée pour la Cave Ferrand (même écran, autres données)"
+  },
+  {
+   "page": "B-autorisations-vendeur",
+   "index": 37,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "B-autorisations-observateur",
+   "index": 37,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Rôle et autorisations de M. Joseph, responsable : la fenêtre d'un responsable n'est pas dessinée, celle d'un vendeur est la plus proche"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 43,
+   "libelle": "Rôle et autorisations",
+   "cible": "B-autorisations-observateur",
+   "raison": "Rôle et autorisations d'E. Caron (observateur suspendu) : la fenêtre d'un observateur, dessinée pour A. Vidal"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 47,
+   "libelle": "Fermer",
+   "cible": "B-equipe",
+   "raison": "Fermer la fenêtre : l'équipe de l'établissement, sans fenêtre (autre société d'exemple, même écran)"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 51,
+   "libelle": "Revenir au modèle",
+   "cible": "B-autorisations-vendeur",
+   "raison": "Revenir au modèle Vendeur : 17 sur 51 comme le modèle, la fenêtre de D. Roux (autre exemple)"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 52,
+   "libelle": "Annuler",
+   "cible": "B-equipe",
+   "raison": "Fermer la fenêtre : l'équipe de l'établissement, sans fenêtre (autre société d'exemple, même écran)"
+  },
+  {
+   "page": "B-autorisations-vendeur-occasion",
+   "index": 53,
+   "libelle": "Enregistrer",
+   "cible": "B-equipe",
+   "raison": "Enregistrer les autorisations : la fenêtre se ferme sur l'équipe"
+  },
+  {
+   "page": "C5-refus-activites-administrateur",
+   "index": 3,
+   "libelle": "LF L. Ferrand Administrateur · SAS Maison Ferrand",
+   "cible": "26:F26.20-menu-du-compte-panneau-administrateur",
+   "raison": "Finitions W26 : en-tête « compte » d’un administrateur, menu du compte d’un administrateur (Autre exemple), comme avant le lot"
+  },
+  {
+   "page": "A-modification-decocher-revente",
+   "index": 38,
+   "libelle": "Décocher et retirer ces autorisations",
+   "cible": "A-modification",
+   "raison": "Décocher et retirer : la fiche ; l'état « activité décochée » n'est pas dessiné, la fiche de Lyon est l'écran le plus proche"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 34,
+   "libelle": "Enregistrer",
+   "cible": "A-modification",
+   "raison": "Enregistrer le nom, le code, l'e-mail et le téléphone : on reste sur la fiche (le message de confirmation n'est pas dessiné)"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 37,
+   "libelle": "Fermer",
+   "cible": "A-modification",
+   "raison": "Fermer la fenêtre : la fiche sans fenêtre"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 38,
+   "libelle": "Annuler",
+   "cible": "A-modification",
+   "raison": "Annuler : la fiche sans fenêtre"
+  },
+  {
+   "page": "A-modification-decocher-occasion",
+   "index": 39,
+   "libelle": "Décocher et retirer ces autorisations",
+   "cible": "A-modification",
+   "raison": "Décocher et retirer : la fiche ; l'état « activité décochée » n'est pas dessiné, la fiche de Lyon est l'écran le plus proche"
+  }
+ ]
+}

@@ -1,0 +1,22 @@
+### N25.2-assistance-piliqi-cabinet-acces-ferme-vu-proprie
+P PILIQI Espace comptable | [ Rechercher Ctrl K ] [ 5 ] [ CD Claire D. Propriétaire du cabinet ] | Assistance de PILIQI | Cabinet Exemple · propriétaire seul | Accès fermé | Fermé | Origine À votre demande | Motif Aide sur la clôture de l’exercice | Début 03/12/2027 à 09:00 | Fin 03/12/2027 à 11:15, par vous | [Pages lues]
+### N25.2-assistance-piliqi-cabinet-vue-proprietaire-cabin
+Accès en cours | En cours | L’éditeur consulte votre cabinet en lecture seule jusqu’à 18 h. | Fin au plus tard 03/12/2027 à 18:00 | [Pages lues] [Fermer l’accès]
+### images-module-25-N25.19-assistance-administrateur
+P PILIQI Administration de la société | [ Rechercher Ctrl K ] [ 1 ] [ LF L. Fontaine Administrateur de tous les établissements ] Page introuvable. Cette adresse n’existe pas.
+### N25.19-assistance-aucune
+[ Rechercher Ctrl K ] [ 1 ] [ SH S. Haddad Propriétaire · SAS Mobile Express ] Assistance de PILIQI | SAS Mobile Express · propriétaire seul | Permettre à l’éditeur de consulter votre société | Permettre à l’éditeur de consulter votre société en lecture seule, pour 24 heures au plus. | Portée Toute la société | Ou un seul établissement. | Motif Aide sur la TVA du mois | L’éditeur ne lit que ce que vous lisez dans ces pages, sans rien écrire. Il ne lit jamais les mots de passe, les pièces d’identité, les salariés ni vos messages avec le cabinet. | Code de votre application d’authentification | {000 000} Confirmez l’enregistrement avec le code à 6 chiffres. | [Ouvrir l’accès] | Accès de l’éditeur | Aucun accès de l’éditeur pour le moment. Chaque accès, son origine et les pages lues s’inscrivent ici.
+### N25.19-assistance-demandee
+Accès demandé | Demandée | L’éditeur n’a pas encore commencé. | Demandée le 03/12/2027 à 08:55 | Valable Sept jours pour être prise | [Annuler la demande]
+### N25.19-assistance-echue
+Accès expiré | Expirée | La demande n’a pas été prise dans les sept jours. | Demandée le 24/11/2027 | Expirée le 01/12/2027
+### N25.19-assistance-en-cours
+L’éditeur consulte votre société en lecture seule jusqu’à 18:30. | Fin au plus tard 03/12/2027 à 18:30
+### N25.19-assistance-fermee
+Début 02/12/2027 à 14:00 | Fin 02/12/2027 à 15:40, par vous
+### N25.19-assistance-incident
+Ouvert par l’éditeur pour un incident le 30/11/2027. | Origine Incident | Début 30/11/2027 à 11:00 | Fin 30/11/2027 à 11:30
+### N25.19-assistance-pages-lues
+Pages lues par l’éditeur | Chaque page lue s’inscrit, l’objet par son uuid ; la liste se garde trois ans. | Instant | Page | Objet | 03/12/2027 09:04 | TVA | 3f6e5b01-1b4b-43f4-aa00-5c0a1dafc547 | 03/12/2027 09:07 | TVA · déclaration d’octobre | 3f6e79f0-1b4c-43f5-aa01-5c0a1db15e60 | 03/12/2027 09:12 | Charges | 3f6e98df-1b4d-43f6-aa02-5c0a1db2f779 | [Retour]
+### N25.19-assistance-requisition-revelee
+Ouvert le 03/12/2027 pour répondre à la réquisition d’une autorité. | Origine Réquisition d’une autorité | Début 03/12/2027 | Fin 03/12/2027 | Cette ouverture vous est révélée à la fin de l’interdiction d’informer écrite par l’autorité. Vous en lisez l’origine et la date, jamais la pièce.

@@ -1,0 +1,78 @@
+Séjour · M. et Mme Cadoret
+Annotation de maquette · ne se code pas
+Q8.3 , recommandation appliquée (a) : un séjour en cours, sans valeur fiscale, ouvert à l'arrivée ; « Mettre sur la chambre » y ajoute une consommation, une ligne ajoutée ne s'efface jamais, elle s'annule par une ligne tracée inscrite au journal des événements ; « Imprimer la note provisoire » ; « Facturer le séjour » émet un seul ticket ou une seule facture ; le ticket Z compte à part les séjours en cours et leur total provisoire (règle : hebergement-chantiers-location.md , « Séjour en cours » ; caisse-et-clotures.md , « Contenu d'une clôture »).
+Nouveau · N8.11 · Un séjour dont le départ prévu (02/12/2027) est passé : puce orange « Départ passé » ; il passe dans l'« À faire » le lendemain du départ prévu, jusqu'à sa facturation.
+Changé · avatar du sélecteur « VH » → « VG » (Vannes · Hôtel du Golfe : deux premières lettres du code de l'établissement) (donnees-fixes-des-images.md l. 156 (QM92)).
+Changé · palette au contraste AA, en clair : texte des pastilles en couleur 700 de leur famille (vert, orange, rouge, bleu, primaire) au lieu de 600 ; fond 700 sous tout texte blanc posé sur la couleur primaire (boutons, page en cours, avatars) et sous les boutons vert et orange ; liens en 700, et en 400 en sombre ; nombre des filtres sans transparence ; « Parcourir » des champs de fichier en 700, et en 400 en sombre ; aucun texte ni aucune autre couleur ne change (ecrans.md l. 64 et l. 65 ; QM101, option a ; passe P du plan V).
+Changé · contraste AA des couleurs hors de la palette, en clair et en sombre : bouton principal sur le fond 700 de la couleur du panneau en clair, là où le 600 est sous le seuil ; texte posé sur la couleur du panneau en gris 950 en sombre ; textes et liens sous le seuil, au repos ou au survol, en teinte plus foncée de leur famille en clair (700, gris 600 ou 500), en sombre dans la teinte claire de leur famille (400, ou celle que la page donne déjà à son panneau) ; fonds clairs sans règle sombre sur le fond sombre de la page ; pastille de la cloche en sombre comme sur les autres pages ; numéro des étapes de la couleur de son disque ; aucun texte ne change (ecrans.md l. 64 et l. 65 ; passe C du plan V).
+P PILIQI Établissement
+Rechercher Ctrl K
+HP H. Perrin Responsable de l'établissement Vannes · Hôtel du Golfe
+VG Vannes · Hôtel du Golfe MOBILE EXPRESS · VGO
+Tableau de bord
+Charges de l'établissement
+La société
+Ventes
+Caisse
+Clients
+Devis
+Factures
+Avoirs
+Paiements
+Les caisses
+Clôtures de caisse
+E-reporting
+Caisse sécurisée
+Télécharger les documents
+Hébergement
+Taxe de séjour
+Séjours en cours
+Catalogue
+Produits
+Services
+Achats
+Fournisseurs
+Factures d'achat
+Avoirs fournisseur
+Inventaire d'ouverture
+Paramètres
+Coordonnées
+Équipe de l'établissement
+Postes reconnus
+Factures et devis
+Prix de vente
+Relances
+Séjours en cours
+M. et Mme Cadoret
+Séjour · M. et Mme Cadoret
+Le départ prévu de ce séjour était le 02/12/2027 : facturez-le ou changez le départ prévu.
+Séjour
+Départ passé
+Client M. et Mme Cadoret
+Hébergement Hôtel du Golfe · Chambre 3
+Arrivée 28/11/2027
+Départ prévu 02/12/2027
+Personnes 2
+Note du séjour
+Nuitées 440,00 €
+Consommations 36,50 €
+Taxe de séjour 7,92 €
+Total provisoire 484,42 €
+Ligne
+Origine
+Ajoutée le
+TTC
+4 nuitées · Chambre 3 110,00 € par nuit
+Ouverture du séjour
+28/11/2027 15:30
+440,00 €
+Dîner · Sur place
+Caisse du restaurant · C. Roux
+30/11/2027 20:10
+36,50 €
+Taxe de séjour 2 personne(s) × 4 nuit(s) × 0,99 €
+Calculée à la facturation
+—
+7,92 €
+Facturer le séjour Ajouter Annuler une ligne Imprimer la note provisoire
+Une ligne ajoutée ne s'efface jamais : elle s'annule par une ligne tracée, avec qui et quand, inscrite au journal des événements. Un séjour en cours n'est ni un ticket ni une facture.
